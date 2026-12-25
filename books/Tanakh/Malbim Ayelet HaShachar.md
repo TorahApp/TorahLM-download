@@ -61,7 +61,7 @@ footnotes:
 
 And according to the great linguists, light shall shine upon their ways¹¹, there are irregular verbs which only have a two-letter root. And they say that the roots which consist of one of the vowel letters אהו"י- hollow, quiescent, defective, and geminate – all of these have only two-letter roots.
 
-*A regular verb in Hebrew has a three-letter root. But many verbs in Hebrew are irregular, having only two-letter roots. Hollow verbs are verbs in which the second radical is either the letter*י*or the letter*ו*. Quiescent verbs are verbs in which one of their radicals loses its vocalization in one tense or another. Defective verbs are verbs that lose a radical in one tense or another. And geminate verbs are verbs that have identical second and third radicals¹².*
+*A regular verb in Hebrew has a three-letter root. But many verbs in Hebrew are irregular, having only two-letter roots. Hollow verbs are verbs in which the second radical is either the letter* י *or the letter* ו*. Quiescent verbs are verbs in which one of their radicals loses its vocalization in one tense or another. Defective verbs are verbs that lose a radical in one tense or another. And geminate verbs are verbs that have identical second and third radicals¹².*
 
 footnotes:
 ¹¹ Job 22:28.
@@ -702,7 +702,7 @@ Verbs that are designated to a specific limb – like **ולקח ונתן** (tak
 
 But for verbs that teach about the action of a certain thing, like **זרק שפך חלץ כסה**, it is not resolved as to what performs the action and we always learn this from the context and from the verb that is next to it.
 
-*For example, the verb*כרע*, which means kneel, is derived from the noun*כרע*, which means knee, as one kneels with one’s knee. And the verb*קמץ*, which means grasp a handful of something, is derived from the noun*קמץ*, which means handful. And the verb*חפן*, which means to take a handful, is derived from the noun*חפן*, which means handful.*
+*For example, the verb* כרע*, which means kneel, is derived from the noun* כרע*, which means knee, as one kneels with one’s knee. And the verb* קמץ*, which means grasp a handful of something, is derived from the noun* קמץ*, which means handful. And the verb* חפן*, which means to take a handful, is derived from the noun* חפן*, which means handful.*
 
 
 
@@ -1013,9 +1013,9 @@ There is a difference between **הנפעל** (simple passive) and **הבינונ
 
 *Rava* uses this to prove that when it is written ונעלם ממנו (it being hidden from him that he is unclean)⁵⁶ and not והיא עלומה ממנו, it is necessary that it was known to him in the beginning that he was unclean; that with this, the hiddenness applies in a limited time. And even though *Abaye* disputes his *Rava’s* words from where it is written ונעלמה מעיני כל חי (Seeing it is hid from the eyes of all living)⁵⁷ – there is a difference in this between a passive verb which indicates that some other entity performed the action (that then the action applies from the time that the other entity started the action) and a passive verb which does not have any other entity performing the action (that then the changing must apply on its own - that at first he knows and afterwards it is hidden from him).
 
-*Leviticus 5:2 says,*או נפש אשר תגע בכל דבר טמא או בנבלת חיה טמאה או בנבלת בהמה טמאה או בנבלת שרץ טמא ונעלם ממנו והוא טמא ואשם*(or if any one touch any unclean thing, whether it be the carcass of an unclean beast, or the carcass of unclean cattle, or the carcass of unclean swarming things, and be guilty, it being hidden from him that he is unclean), using*ונעלם ממנו*for “it being hidden from him”. Rava uses these words to argue that since*ונעלם*is a passive verb, it is necessary that it was known to him in the beginning that he was unclean; that with this, the hiddenness applies in a limited time.*
+*Leviticus 5:2 says,*או נפש אשר תגע בכל דבר טמא או בנבלת חיה טמאה או בנבלת בהמה טמאה או בנבלת שרץ טמא ונעלם ממנו והוא טמא ואשם *(or if any one touch any unclean thing, whether it be the carcass of an unclean beast, or the carcass of unclean cattle, or the carcass of unclean swarming things, and be guilty, it being hidden from him that he is unclean), using* ונעלם ממנו *for “it being hidden from him”. Rava uses these words to argue that since* ונעלם *is a passive verb, it is necessary that it was known to him in the beginning that he was unclean; that with this, the hiddenness applies in a limited time.*
 
-*Then Abaye uses the following verse to dispute Rava’s argument: Job 28:20-21 says,*והחכמה מאין תבוא ואי זה מקום בינה. ונעלמה מעיני כל חי ומעוף השמים נסתרה*(Whence then comes wisdom? And where is the place of understanding? Seeing it is hid from the eyes of all living, and kept close from the fowls of the air), using ונעלמה מעיני כל חי for “it is hid from the eyes of all living”. Abaye’s claim is that the hiddenness from all living in this verse does not apply in a limited time, even though it uses the passive verb ונעלמה. However, this verse is different than Leviticus 5:2 in that in this verse, the passive verb ונעלמה (hid) indicates that some other entity performed the action, namely God, as God hides wisdom and understanding from the eyes of all living, while in Leviticus 5:2, the passive verb*ונעלם*(hidden) does not have some other entity performing the action of hiding. Hence, the two cases are fundamentally different, so according to the Malbim, Abaye has not disproven Rava’s claim⁵⁸.*
+*Then Abaye uses the following verse to dispute Rava’s argument: Job 28:20-21 says,*והחכמה מאין תבוא ואי זה מקום בינה. ונעלמה מעיני כל חי ומעוף השמים נסתרה *(Whence then comes wisdom? And where is the place of understanding? Seeing it is hid from the eyes of all living, and kept close from the fowls of the air), using ונעלמה מעיני כל חי for “it is hid from the eyes of all living”. Abaye’s claim is that the hiddenness from all living in this verse does not apply in a limited time, even though it uses the passive verb ונעלמה. However, this verse is different than Leviticus 5:2 in that in this verse, the passive verb ונעלמה (hid) indicates that some other entity performed the action, namely God, as God hides wisdom and understanding from the eyes of all living, while in Leviticus 5:2, the passive verb* ונעלם *(hidden) does not have some other entity performing the action of hiding. Hence, the two cases are fundamentally different, so according to the Malbim, Abaye has not disproven Rava’s claim⁵⁸.*
 
 footnotes:
 ⁵⁶ Leviticus 5:2.
@@ -1050,7 +1050,7 @@ footnotes:
 
 And also it informs of the persistence of the action - **שׁוֹבֵר מְשׁבֵּר, מוֹלִיד מְיַלֵּד** – according to Rabbi Solomon Yitzchaki (*Rashi*).
 
-*The word **ודִשנו** means “fertilize”, but in Numbers 4:13,***ודִשנו** את המזבח*means “take away”.*
+*The word **ודִשנו** means “fertilize”, but in Numbers 4:13,* **ודִשנו** את המזבח *means “take away”.*
 
 
 
@@ -1191,13 +1191,13 @@ And moreover,**בנין התפעל** (reflexive conjugation) teaches about three
 
 And the sages of blessed memory interpret these three things about the word והתגלח (then he shall be shaven)⁶² (instead of וגלחו). And all of this is according to Rule 212 explained below.
 
-*Leviticus 13:33 says,*והתגלח ואת הנתק לא יגלח והסגיר הכהן את הנתק שבעת ימים שנית*(then he shall be shaven, but the scall shall he not shave; and the priest shall shut up him that has the scall seven days more), using the word*והתגלח*for “then he shall be shaven”. The sages interpret this word to mean that:*
+*Leviticus 13:33 says,* והתגלח ואת הנתק לא יגלח והסגיר הכהן את הנתק שבעת ימים שנית *(then he shall be shaven, but the scall shall he not shave; and the priest shall shut up him that has the scall seven days more), using the word* והתגלח *for “then he shall be shaven”. The sages interpret this word to mean that:*
 
 *He shaves himself.*
 
 *It does not have to be with a razor. It just has to look as if he shaved with a razor.*
 
-*That he is to always shave, even in times when he might think he does not have to shave, like when he takes a vow to become a*נזיר*(a religious ascetic)⁶³.*
+*That he is to always shave, even in times when he might think he does not have to shave, like when he takes a vow to become a* נזיר *(a religious ascetic)⁶³.*
 
 footnotes:
 ⁶² Leviticus 13:33.
@@ -1306,9 +1306,9 @@ footnotes:
 
 After a transitive verb comes the word את, not the prefix letter מ. And when it is written החתים בשרו מזובו (his flesh be stopped from his issue)⁶⁷, there is a homiletical interpretation.
 
-*A*פועל יוצא*(transitive verb) is a verb that acts on an object. An intransitive verb is a verb that does not act on an object.*
+*A* פועל יוצא *(transitive verb) is a verb that acts on an object. An intransitive verb is a verb that does not act on an object.*
 
-*When Leviticus 15:3 says,*וזאת תהיה טמאתו בזובו רר בשרו את זובו או החתים בשרו מזובו טמאתו הוא*(And this shall be his uncleanness in his issue: whether his flesh run with his issue, or his flesh be stopped from his issue, it is his uncleanness), it uses the prefix letter*מ*before “his issue” in*החתים בשרו מזובו *(his flesh be stopped from his issue) instead of the word*את*, contradicting Rule 33. The homiletical interpretation is that*בשרו*(his flesh) is the subject and reason for it being stopped from his issue, and nothing else⁶⁸.*
+*When Leviticus 15:3 says,* וזאת תהיה טמאתו בזובו רר בשרו את זובו או החתים בשרו מזובו טמאתו הוא *(And this shall be his uncleanness in his issue: whether his flesh run with his issue, or his flesh be stopped from his issue, it is his uncleanness), it uses the prefix letter* מ *before “his issue” in* החתים בשרו מזובו *(his flesh be stopped from his issue) instead of the word* את*, contradicting Rule 33. The homiletical interpretation is that* בשרו *(his flesh) is the subject and reason for it being stopped from his issue, and nothing else⁶⁸.*
 
 footnotes:
 ⁶⁷ Leviticus 15:3.
@@ -1679,11 +1679,11 @@ footnotes:
 
 And sometimes an infinitive comes before a verb to indicate an obligation in a statement, that it is a mistake to think that it only means it is optional. For instance, when imperatives are restricted against a warning (as will be explained later in Rule 228).
 
-*Leviticus 6:23 says,*וכל חטאת אשר יובא מדמה אל אהל מועד לכפר בקדש לא תאכל באש תשרף*(And no sin-offering, whereof any of the blood is brought into the tent of meeting to make atonement in the holy place, shall be eaten; it shall be burnt with fire).*
+*Leviticus 6:23 says,* וכל חטאת אשר יובא מדמה אל אהל מועד לכפר בקדש לא תאכל באש תשרף *(And no sin-offering, whereof any of the blood is brought into the tent of meeting to make atonement in the holy place, shall be eaten; it shall be burnt with fire).*
 
-*And Leviticus 10:18 says,*הן לא הובא את דמה אל הקדש פנימה אכול תאכלו אתה בקדש כאשר צויתי*(Behold, the blood of it was not brought into the sanctuary within; you should certainly have eaten it in the sanctuary, as I commanded).*
+*And Leviticus 10:18 says,* הן לא הובא את דמה אל הקדש פנימה אכול תאכלו אתה בקדש כאשר צויתי *(Behold, the blood of it was not brought into the sanctuary within; you should certainly have eaten it in the sanctuary, as I commanded).*
 
-*This is an example of an imperative that is restricted against a warning. The warning*לא תאכל*, in Leviticus 6:23, is not to eat the sin offering when the blood of it was brought into the holy place. The imperative*אכול תאכלו*, in Leviticus 10:18, is that one must eat the sin offering when the blood of it was not brought into the holy place⁸⁷.*
+*This is an example of an imperative that is restricted against a warning. The warning* לא תאכל*, in Leviticus 6:23, is not to eat the sin offering when the blood of it was brought into the holy place. The imperative* אכול תאכלו*, in Leviticus 10:18, is that one must eat the sin offering when the blood of it was not brought into the holy place⁸⁷.*
 
 footnotes:
 ⁸⁷ Malbim, HaTorah v’HaMitzvah Shemini 57.
@@ -1880,9 +1880,9 @@ And there is a difference between them: The future tense with a reversing ו is 
 
 And this is the foundation that the sages of blessed memory used for several great interpretations. And so when it writes וטמא עד הערב וטהר (and it shall be unclean until the evening; then it shall be clean)⁹⁷, there is an inconsistency in the language, and they interpret this to mean that it was already clean from a certain matter.
 
-*The key to understanding Rule 42 is to understand the difference between perfect and imperfect verbs. (See Rule 12 for the definition of a perfect verb and an imperfect verb.) When the Malbim speaks about past tense and future tense verbs throughout his commentary on the Scripture, he is actually speaking about perfect and imperfect tense verbs, since verbs in the Torah have only two tenses, perfect and imperfect. According to Rule 42, a*ו*that reverses or connects does not change its status as a perfect or imperfect tense verb; it can only change whether the verb is to be interpreted as taking place in the future or in the past.*
+*The key to understanding Rule 42 is to understand the difference between perfect and imperfect verbs. (See Rule 12 for the definition of a perfect verb and an imperfect verb.) When the Malbim speaks about past tense and future tense verbs throughout his commentary on the Scripture, he is actually speaking about perfect and imperfect tense verbs, since verbs in the Torah have only two tenses, perfect and imperfect. According to Rule 42, a* ו *that reverses or connects does not change its status as a perfect or imperfect tense verb; it can only change whether the verb is to be interpreted as taking place in the future or in the past.*
 
-*In the instance of **וסמך ושחט**, it is not really two past tense verbs with a*ו*that reverses the tense to the future, but two perfect tense verbs that will be finished and completed some time in the future. And in the instance of***ואעשך** לגוי גדול **ואברכך***, it is not really two future tense verbs with a*ו*that connects, but two imperfect tense verbs which will become active in the future.*
+*In the instance of **וסמך ושחט**, it is not really two past tense verbs with a* ו *that reverses the tense to the future, but two perfect tense verbs that will be finished and completed some time in the future. And in the instance of* **ואעשך** לגוי גדול **ואברכך***, it is not really two future tense verbs with a* ו *that connects, but two imperfect tense verbs which will become active in the future.*
 
 footnotes:
 ⁹⁷ Leviticus 11:32.
@@ -2221,9 +2221,9 @@ And whenever any species/type comes in singular – the custom of the language i
 
 And from this, the sages of blessed memory conclude that the noun **האזרח** (home-born) is a species/type name in all of the Scripture, except when האזרח is written with respect to סוכה (booths)¹¹⁷; there is a law that Moses received at Mount Sinai that there it is a noun with the status of a verb.
 
-*A definite article is a word that is used with a noun to indicate that the noun is specific. In English, the word “the” is the only definite article. In Hebrew, the prefix*ה*is the only definite article.*
+*A definite article is a word that is used with a noun to indicate that the noun is specific. In English, the word “the” is the only definite article. In Hebrew, the prefix* ה *is the only definite article.*
 
-*Leviticus 16:29 says,*והיתה לכם לחקת עולם בחדש השביעי בעשור לחדש תענו את נפשתיכם וכל מלאכה לא תעשו האזרח והגר הגר בתוככם*(And it shall be a statute for ever to you: in the seventh month, on the tenth day of the month, you shall afflict your souls, and shall do no manner of work, the home-born, or the stranger that resides among you), using the noun האזרח to mean home-born. The*ה*is interpreted to mean that האזרח is a species/type name, indicating that it includes homeborn women as well as men¹¹⁸.*
+*Leviticus 16:29 says,*והיתה לכם לחקת עולם בחדש השביעי בעשור לחדש תענו את נפשתיכם וכל מלאכה לא תעשו האזרח והגר הגר בתוככם *(And it shall be a statute for ever to you: in the seventh month, on the tenth day of the month, you shall afflict your souls, and shall do no manner of work, the home-born, or the stranger that resides among you), using the noun האזרח to mean home-born. The* ה *is interpreted to mean that האזרח is a species/type name, indicating that it includes homeborn women as well as men¹¹⁸.*
 
 *There are laws that Moses received at Mount Sinai, which have no reference in the Scripture, but were nevertheless transmitted orally since the time of Moses. One such law is the interpretation that in Leviticus 23:42, האזרח is a noun with the status of a verb.*
 
@@ -2245,7 +2245,7 @@ footnotes:
 
 If the name of a species comes without a ה, it teaches about many members of the species, not about all of the members of the species.
 
-*For example, Genesis 32:6 says ויהי לי שור וחמור (And I have oxen, and asses) without the prefix*ה*on שור and חמור, indicating that it is talking about many but not all of the members of the species.*
+*For example, Genesis 32:6 says ויהי לי שור וחמור (And I have oxen, and asses) without the prefix* ה *on שור and חמור, indicating that it is talking about many but not all of the members of the species.*
 
 
 
@@ -2261,7 +2261,7 @@ If the name of a species comes without a ה, it teaches about many members of th
 
 And there is a difference between when it will speak about the name of a species (including the individuals of the species) without the letter ה (**בקר וצאן הקריבו**) and when it will speak with the letter ה and the word מן - (**מן הבהמה מן הבקר ומן הצאן**), that then it always comes to limit, because the letter מ means *part of*.
 
-*For instance, Leviticus 1:14 says,*ואם מן העוף עלה קרבנו ליהוה והקריב מן התרים או מן בני היונה את קרבנו*(And if his offering to the LORD be a burnt-offering of fowls, then he shall bring his offering of turtle-doves, or of young pigeons), using the language* מן העוף *for “of fowls” instead of* עוף *(fowl) This indicates that not all fowls are valid offerings. For instance, it comes to exclude any fowl that is missing a limb¹¹⁹.*
+*For instance, Leviticus 1:14 says,* ואם מן העוף עלה קרבנו ליהוה והקריב מן התרים או מן בני היונה את קרבנו *(And if his offering to the LORD be a burnt-offering of fowls, then he shall bring his offering of turtle-doves, or of young pigeons), using the language* מן העוף *for “of fowls” instead of* עוף *(fowl) This indicates that not all fowls are valid offerings. For instance, it comes to exclude any fowl that is missing a limb¹¹⁹.*
 
 footnotes:
 ¹¹⁹ Malbim, HaTorah v’HaMitzvah Vayikra 71.
@@ -2562,7 +2562,7 @@ The adjectives which express attributes of a man come without the word איש (l
 
 *For instance, when it says in Genesis 6:9, נח איש צדיק (Noah was in his generations a man righteous), the word איש teaches that he was famous and known to be righteous¹³⁶.*
 
-*And when it says in Leviticus 21:18,*איש עור*(blind man), the word איש teaches that it includes men whose eyes are not blind; nevertheless, the man is blind. For instance, if there are white spots on the cornea or water is constantly dripping from the eye¹³⁷.*
+*And when it says in Leviticus 21:18,* איש עור *(blind man), the word איש teaches that it includes men whose eyes are not blind; nevertheless, the man is blind. For instance, if there are white spots on the cornea or water is constantly dripping from the eye¹³⁷.*
 
 footnotes:
 ¹³⁶ Malbim, HaTorah v’HaMitzvah Acharei Mot 56.
@@ -2607,7 +2607,7 @@ And sages of blessed memory explain that this will occur in a place where there 
 
 And moreover, whenever it says **אחת מכל**, (like ועשה **אחת מכל** מצות השם - and does through error any one of all the things which the LORD his God has commanded not to be done¹³⁸), the word אחת is superfluous; the letter מ in the wordמכל already implies “any one of” (like אשר יעשה מכל התועבות - For whosoever shall do any of these abominations¹³⁹). And it is always homiletically interpreted that there is an obligation with respect to each and every one of the things that God has commanded.
 
-*Leviticus 4:22-23 says,*אשר נשיא יחטא ועשה אחת מכל מצות יהוה אלהיו אשר לא תעשינה בשגגה ואשם. או הודע אליו חטאתו אשר חטא בה והביא את קרבנו שעיר עזים זכר תמים*(When a ruler sins, and does through error any one of all the things which the LORD his God has commanded not to be done, and is guilty: if his sin, wherein he has sinned, be known to him, he shall bring for his offering a goat, a male without blemish). The word אחת is there to teach that for each sin, the ruler is obligated to bring a sin-offering.*
+*Leviticus 4:22-23 says,*אשר נשיא יחטא ועשה אחת מכל מצות יהוה אלהיו אשר לא תעשינה בשגגה ואשם. או הודע אליו חטאתו אשר חטא בה והביא את קרבנו שעיר עזים זכר תמים *(When a ruler sins, and does through error any one of all the things which the LORD his God has commanded not to be done, and is guilty: if his sin, wherein he has sinned, be known to him, he shall bring for his offering a goat, a male without blemish). The word אחת is there to teach that for each sin, the ruler is obligated to bring a sin-offering.*
 
 footnotes:
 ¹³⁸ Leviticus 4:22.
@@ -2653,7 +2653,7 @@ And the sages of blessed memory had a rule in language that there is a differenc
 ושם המספר יבוא בשני צורות. בצורת הנפרד [**שנים, שלושה, ארבעה**], ובצורת הסמיכות [**שני, שלושת, ארבעת**]. והמדקדקים קראו לראשון בשם "מספר המחובר אל המתואר" ולשני קראו בשם "מספר המופשט מן המתואר". ויחפשו למצוא ההבדל שבין שני הצורות האלה ולא מצאו.
 
 
-And the name of a number comes in two forms, ordinary cardinal (**שנים, שלושה, ארבעה**) (two, three, four) and construct cardinal (**שני, שלושת, ארבעת**) (two of, three of, four of). And the grammarians call the first type *מספר המחובר אל המתואר* *(a number that is connected to that which it modifies)*. And they call the second type *מספר המופשט מן המתואר* *(a number that is abstracted from that which it modifies)*. And they searched for the difference between these two forms, but they could not find one.
+And the name of a number comes in two forms, ordinary cardinal (**שנים, שלושה, ארבעה**) (two, three, four) and construct cardinal (**שני, שלושת, ארבעת**) (two of, three of, four of). And the grammarians call the first type *מספר המחובר אל המתואר (a number that is connected to that which it modifies)*. And they call the second type *מספר המופשט מן המתואר (a number that is abstracted from that which it modifies)*. And they searched for the difference between these two forms, but they could not find one.
 
 
 ###### Malbim Ayelet HaShachar 68:2
@@ -2902,7 +2902,7 @@ footnotes:
 
 And when it is written ונתן..גורלות גורל אחד..וגורל אחד (And Aaron shall cast lots upon the two goats: one lot for the LORD, and the other lot for Azazel)¹⁴⁸, it mentions the noun that is modified twice, and there is a homiletical interpretation.
 
-*Leviticus 16:8 says,*ונתן אהרן על שני השעירם גורלות גורל אחד ליהוה וגורל אחד לעזאזל*(And Aaron shall cast lots upon the two goats: one lot for the LORD, and the other lot for Azazel). The reason why it repeats the word גורל, which means “lot”, is so that one will not misunderstand and think that he should place the lot of the LORD and the lot of Azazel on one goat and the lot of the LORD and the lot of Azazel on the other goat¹⁴⁹.*
+*Leviticus 16:8 says,* ונתן אהרן על שני השעירם גורלות גורל אחד ליהוה וגורל אחד לעזאזל *(And Aaron shall cast lots upon the two goats: one lot for the LORD, and the other lot for Azazel). The reason why it repeats the word גורל, which means “lot”, is so that one will not misunderstand and think that he should place the lot of the LORD and the lot of Azazel on one goat and the lot of the LORD and the lot of Azazel on the other goat¹⁴⁹.*
 
 footnotes:
 ¹⁴⁸ Leviticus 16:8.
@@ -3106,7 +3106,7 @@ footnotes:
 
 And when it is written כאשר שרף את הפר הראשון (as he burned the first bullock)¹⁵⁵, there is a homiletical interpretation.
 
-*Leviticus 4:21 says,*והוציא את הפר אל מחוץ למחנה ושרף אתו כאשר שרף את הפר הראשון חטאת הקהל הוא *(And he shall carry forth the bullock without the camp, and burn it as he burned the first bullock; it is the sin-offering for the assembly). Why did it mention the word*הפר*, meaning the bullock, a second time, when it could have just said*הראשון*, meaning the first? This is to teach that the bullock comes first and not the idolatry goats¹⁵⁶.*
+*Leviticus 4:21 says,*והוציא את הפר אל מחוץ למחנה ושרף אתו כאשר שרף את הפר הראשון חטאת הקהל הוא *(And he shall carry forth the bullock without the camp, and burn it as he burned the first bullock; it is the sin-offering for the assembly). Why did it mention the word* הפר*, meaning the bullock, a second time, when it could have just said* הראשון*, meaning the first? This is to teach that the bullock comes first and not the idolatry goats¹⁵⁶.*
 
 footnotes:
 ¹⁵⁵ Leviticus 4:21.
@@ -3221,9 +3221,9 @@ And for numbers greater than or equal to ten, the word יום (day) comes - בא
 
 And there is a difference between when it says **בשנה השביעית** שבת שבתון (in the seventh year shall be a sabbath of solemn rest for the land)¹⁶⁰ and when it says **ובשביעית** יצא לחופשי (and in the seventh he shall go out free)¹⁶¹, without the word שנה (year): Any place where it adds the noun שנה, we count according to the Hebrew calendar, beginning on *Rosh Hashanah*.
 
-*Exodus 21:2 says,*כי תקנה עבד עברי שש שנים יעבד ובשבעת יצא לחפשי חנם*(and in the seventh he shall go out free for nothing) without the noun שנה (year). Because of this, the years are counted according to the day in which the Hebrew servant was purchased.*
+*Exodus 21:2 says,* כי תקנה עבד עברי שש שנים יעבד ובשבעת יצא לחפשי חנם *(and in the seventh he shall go out free for nothing) without the noun שנה (year). Because of this, the years are counted according to the day in which the Hebrew servant was purchased.*
 
-*Leviticus 25:4 says,*ובשנה השביעת שבת שבתון יהיה לארץ שבת ליהוה שדך לא תזרע וכרמך לא תזמר*(But in the seventh year shall be a sabbath of solemn rest for the land, a sabbath to the LORD). Because it says the word שנה, we count according to the Hebrew calendar, beginning on the first of the month of Tishrei, Rosh Hashanah.*
+*Leviticus 25:4 says,* ובשנה השביעת שבת שבתון יהיה לארץ שבת ליהוה שדך לא תזרע וכרמך לא תזמר *(But in the seventh year shall be a sabbath of solemn rest for the land, a sabbath to the LORD). Because it says the word שנה, we count according to the Hebrew calendar, beginning on the first of the month of Tishrei, Rosh Hashanah.*
 
 footnotes:
 ¹⁶⁰ Leviticus 25:4.
@@ -3285,7 +3285,7 @@ footnotes:
 
 There is a difference between the noun **מחצית** (half) and the noun **חצי** (half). מחצית is a thing that is carefully divided by a person into two equal parts, but חצי means divided in half on its own, or it is a specific measurement with no current need to be divided, or it is not carefully divided into two equal parts.
 
-*An example of “divided in half on its own” is*חצי הלילה*(half of the night). An example of “a specific measurement with no current need to be divided” is*חצי האמה*(half of a cubit). An example of “it is not carefully divided into two equal parts” is*חצי המלכות*(half of the kingdom)¹⁶⁴.*
+*An example of “divided in half on its own” is* חצי הלילה *(half of the night). An example of “a specific measurement with no current need to be divided” is* חצי האמה *(half of a cubit). An example of “it is not carefully divided into two equal parts” is* חצי המלכות *(half of the kingdom)¹⁶⁴.*
 
 footnotes:
 ¹⁶⁴ Malbim, HaTorah v’HaMitzvah Tzav 44.
@@ -3533,7 +3533,7 @@ footnotes:
 וזה דווקא במקום שיש לפרש שהשם שבו יעשה הפעל בא לדוגמא. אבל במקום שהשם רצוף במושג הפעל כמו "**ושרף באש**", [ולא ידעינן אם שם "באש" בא במובן המדויק ודווקא אש או אם בא במובן הרחב וכולל אף פתילה של אבר וכדומה מתולדות האש] – יהיה בהפך. כשאמר "ושרף באש" שבא שם 'באש' לבאר פעל 'ושרף' (כי השם השני מבאר תמיד את הראשון) – באש דווקא (כי כלל אצלינו שהשם הבא לבאר את הפעל בא בדיוק תמיד). אבל כשאמר "באש תשרף" – שבא הפעל 'תשרף' לבאר את השם 'באש' – אז בא לכלול כל מיני שרפות שבא על ידי האש. כן אומר בפסחים דף עה. (ויקרא ס' רלח)
 
 
-And this is precisely in a place where it is possible to interpret that the noun through which the action is done comes *for example*. But in a place where the noun is right after the verb, like **ושרף באש** (and burn with fire)¹⁸⁶, and we do not know whether the noun **באש** comes in its precise meaning and it is precisely fire or it comes in its broad meaning and it includes even a wick of lead as a subcategory of fire, it will be the opposite. Whenever it says ושרף באש in which the noun באש comes to clarify the verb ושרף, it means precisely with fire. (Because the rule is that a noun that comes to clarify the verb always comes in its precise meaning.) But whenever it says באש תשרף (it shall be burnt with fire), the verb תשרף comes to clarify the noun באש – then it comes to include all types of burning that comes through fire. And moreover, it talks about this in the *Babylonian Talmud Pesachim* *75*.
+And this is precisely in a place where it is possible to interpret that the noun through which the action is done comes *for example*. But in a place where the noun is right after the verb, like **ושרף באש** (and burn with fire)¹⁸⁶, and we do not know whether the noun **באש** comes in its precise meaning and it is precisely fire or it comes in its broad meaning and it includes even a wick of lead as a subcategory of fire, it will be the opposite. Whenever it says ושרף באש in which the noun באש comes to clarify the verb ושרף, it means precisely with fire. (Because the rule is that a noun that comes to clarify the verb always comes in its precise meaning.) But whenever it says באש תשרף (it shall be burnt with fire), the verb תשרף comes to clarify the noun באש – then it comes to include all types of burning that comes through fire. And moreover, it talks about this in the *Babylonian Talmud Pesachim 75*.
 
 footnotes:
 ¹⁸⁶ Leviticus 4:12.
@@ -3682,7 +3682,7 @@ footnotes:
 וכן במ"ש "נדבה תעשה אותו ולנדר לא ירצה" שפירושו "נדבה" וכל שכן נדר, "ולנדר" וכל שכן לנדבה (אמור ס' קיח)
 
 
-And moreover, when it is written נדבה תעשה אותו ולנדר לא ירצה (that may you offer for a freewill-offering; but for a vow it shall not be accepted)¹⁹⁴, it means נדבה and *a fortiori*a נדר, and לנדר and *a fortiori*a נדבה.
+And moreover, when it is written נדבה תעשה אותו ולנדר לא ירצה (that may you offer for a freewill-offering; but for a vow it shall not be accepted)¹⁹⁴, it means נדבה and *a fortiori* a נדר, and לנדר and *a fortiori* a נדבה.
 
 footnotes:
 ¹⁹⁴ Leviticus 22:23.
@@ -3835,13 +3835,13 @@ There is a difference between the word **כי** and the word **אם**: The word 
 
 For example,אדם כי יקריב מכם קרבן...אם עולה קרבנו...ואם מן הצאן...ואם מן העוף (when any man of you brings an offering…if his offering be a burnt-offering…and if his offering be of the flock …and if his offering to the LORD be a burnt-offering of fowls)²⁰¹ – from this, the structure of a section is known so that any place where it begins with the word כי, it is a new topic, and whenever the word אם is said afterwards, they are the particulars of the section.
 
-*Leviticus 1:2 says,*דבר אל בני ישראל ואמרת אלהם אדם כי יקריב מכם קרבן ליהוה מן הבהמה מן הבקר ומן הצאן תקריבו את קרבנכם*(Speak to the children of Israel, and say to them: When any man of you brings an offering to the LORD, you shall bring your offering of the cattle, even of the herd or of the flock), using the word כי for “when”.*
+*Leviticus 1:2 says,*דבר אל בני ישראל ואמרת אלהם אדם כי יקריב מכם קרבן ליהוה מן הבהמה מן הבקר ומן הצאן תקריבו את קרבנכם *(Speak to the children of Israel, and say to them: When any man of you brings an offering to the LORD, you shall bring your offering of the cattle, even of the herd or of the flock), using the word כי for “when”.*
 
-*Then Leviticus 1:3 says,*אם עלה קרבנו מן הבקר זכר תמים יקריבנו אל פתח אהל מועד יקריב אתו לרצנו לפני יהוה*(If his offering be a burnt-offering of the herd…), using the word אם for “if”.*
+*Then Leviticus 1:3 says,*אם עלה קרבנו מן הבקר זכר תמים יקריבנו אל פתח אהל מועד יקריב אתו לרצנו לפני יהוה *(If his offering be a burnt-offering of the herd…), using the word אם for “if”.*
 
-*And Leviticus 1:10 says,*ואם מן הצאן קרבנו מן הכשבים או מן העזים לעלה זכר תמים יקריבנו*(And if his offering be of the flock, whether of the sheep, or of the goats, for a burnt-offering …), using the word אם for “if”.*
+*And Leviticus 1:10 says,* ואם מן הצאן קרבנו מן הכשבים או מן העזים לעלה זכר תמים יקריבנו *(And if his offering be of the flock, whether of the sheep, or of the goats, for a burnt-offering …), using the word אם for “if”.*
 
-*And Leviticus 1:14 says,*ואם מן העוף עלה קרבנו ליהוה והקריב מן התרים או מן בני היונה את קרבנו*(And if his offering to the LORD be a burnt-offering of fowls…), using the word אם for “if”.*
+*And Leviticus 1:14 says,* ואם מן העוף עלה קרבנו ליהוה והקריב מן התרים או מן בני היונה את קרבנו *(And if his offering to the LORD be a burnt-offering of fowls…), using the word אם for “if”.*
 
 *We see from this that the word כי comes at the beginning of the expression as a condition, while the wordאם comes in the specific divisions.*
 
@@ -3891,7 +3891,7 @@ And the reason for this is because the word אם (if) is a word of division. Thi
 
 And when it is written ואם תקריב מנחת ביכורים (And if you bring a meal-offering of first-fruits to the LORD)²⁰⁴, it is peculiar in language, as it should say וכי תקריב. (Since also according to Rabbi Abraham Ben Meir Ibn Ezra, one cannot say that it is divided from the previous statement, because there is a rule that the word which is the foundation of the division is always right after the word אם – whether it is a noun or a verb – as it would have said ואם מנחת ביכורים תקריב.) And the sages of blessed memory explain that the word אם falls on a matter that has in it a possibility from the perspective of time; since in the future, the grain offering might be suspended (through exile) and subsequently be restored, and similarly for the Jubilee Year.
 
-*Leviticus 2:14 says,*ואם תקריב מנחת בכורים ליהוה אביב קלוי באש גרש כרמל תקריב את מנחת בכוריך*(And if you bring a meal-offering of first-fruits to the LORD, you shall bring for the meal-offering of your first-fruits corn in the ear parched with fire, even groats of the fresh ear), using the words*ואם תקריב מנחת ביכורים*for “And if you bring a meal-offering of first-fruits”. The foundation of the division appears to be*מנחת ביכורים*(meal-offering of first-fruits), since various other types of meal-offerings are referred to in Leviticus 2:1-13; hence, it appears that it should have said*ואם מנחת ביכורים תקריב*. The last sentence of Rule 100 explains otherwise²⁰⁵.*
+*Leviticus 2:14 says,* ואם תקריב מנחת בכורים ליהוה אביב קלוי באש גרש כרמל תקריב את מנחת בכוריך *(And if you bring a meal-offering of first-fruits to the LORD, you shall bring for the meal-offering of your first-fruits corn in the ear parched with fire, even groats of the fresh ear), using the words* ואם תקריב מנחת ביכורים *for “And if you bring a meal-offering of first-fruits”. The foundation of the division appears to be* מנחת ביכורים *(meal-offering of first-fruits), since various other types of meal-offerings are referred to in Leviticus 2:1-13; hence, it appears that it should have said* ואם מנחת ביכורים תקריב*. The last sentence of Rule 100 explains otherwise²⁰⁵.*
 
 footnotes:
 ²⁰⁴ Leviticus 2:14.
@@ -3911,7 +3911,7 @@ footnotes:
 
 The words**אם...אם** do not mean the same thing as בין...בין. And when it is writtenאם זכר אם נקבה (whether male or female)²⁰⁶, there is a homiletical interpretation.
 
-*Leviticus 3:1 says,*ואם זבח שלמים קרבנו אם מן הבקר הוא מקריב אם זכר אם נקבה תמים יקריבנו לפני יהוה*(And if his offering be a sacrifice of peace-offerings: if he offer of the herd, whether male or female, he shall offer it without blemish before the LORD), using the words אם זכר אם נקבה with the meaning of בין זכר בין נקבה (whether male or female). The homiletical interpretation is that*אם זכר*means any male, including the offspring, while*אם נקבה*means any female, including a substitute²⁰⁷.*
+*Leviticus 3:1 says,* ואם זבח שלמים קרבנו אם מן הבקר הוא מקריב אם זכר אם נקבה תמים יקריבנו לפני יהוה *(And if his offering be a sacrifice of peace-offerings: if he offer of the herd, whether male or female, he shall offer it without blemish before the LORD), using the words אם זכר אם נקבה with the meaning of בין זכר בין נקבה (whether male or female). The homiletical interpretation is that*אם זכר *means any male, including the offspring, while* אם נקבה *means any female, including a substitute²⁰⁷.*
 
 footnotes:
 ²⁰⁶ Leviticus 3:1.
@@ -4013,7 +4013,7 @@ footnotes:
 
 And when it is written אשר נשיא יחטא (When a ruler sins)²¹⁴, the word אשר comes in place of the word אם. And there is a difference between them in that when the word אשר comes with the meaning of אם, it indicates that He wants the matter to be true, as when it is writtenאת הברכה **אשר** תשמעו..והקללה **אם לא** תשמעו (the blessing, if you shall listen to the commandments of the LORD your God, which I command you this day; and the curse, if you shall not listen to the commandments of the LORD your God)²¹⁵.
 
-*If the word אשר comes when God wants the matter to be true, then why does it come in the verse Leviticus 4:22, which says*אשר נשיא יחטא ועשה אחת מכל מצות יהוה אלהיו אשר לא תעשינה בשגגה ואשם*(When a ruler sins, and does through error any one of all the things which the LORD his God has commanded not to be done, and is guilty)? Does God want a ruler to sin? The answer is no, God does not want a ruler to sin, but if a ruler does sin, God wants him to bring an offering, which he is commanded to bring in the next verse. And this is why the Torah uses the word אשר in this verse²¹⁶.*
+*If the word אשר comes when God wants the matter to be true, then why does it come in the verse Leviticus 4:22, which says* אשר נשיא יחטא ועשה אחת מכל מצות יהוה אלהיו אשר לא תעשינה בשגגה ואשם *(When a ruler sins, and does through error any one of all the things which the LORD his God has commanded not to be done, and is guilty)? Does God want a ruler to sin? The answer is no, God does not want a ruler to sin, but if a ruler does sin, God wants him to bring an offering, which he is commanded to bring in the next verse. And this is why the Torah uses the word אשר in this verse²¹⁶.*
 
 footnotes:
 ²¹⁴ Leviticus 4:22.
@@ -4295,9 +4295,9 @@ And expressions only come by way of division if they are alike in one matter (in
 
 And from this, it is proven that when it is written וכלי חרש אשר תבושל בו (But the earthen vessel wherein it is sodden)²³⁵, it means *אשר תבלע בו* (wherein it is sodden) - that according to this, the garment and the earthenware vessel are similar in the verb, and differ only between the nouns; that a soiled garment shall be washed and a sodden earthenware vessel shall be broken. Not so if it would have meant תבושל (cooking) literally, as then they would also differ in the verb and not come by way of a division at all and it would be proper that the verb comes first, as with all expressions that stand on their own.
 
-*Leviticus 6:20-21 says,*כל אשר יגע בבשרה יקדש ואשר יזה מדמה על הבגד אשר יזה עליה תכבס במקום קדש. וכלי חרש אשר תבשל בו ישבר ואם בכלי נחשת בשלה ומרק ושטף במים*(Whatsoever shall touch the flesh thereof shall be holy; and when there is sprinkled of the blood thereof upon any garment, you shall wash that whereon it was sprinkled in a holy place. But the earthen vessel wherein it is sodden shall be broken; and if it be sodden in a brazen vessel, it shall be scoured, and rinsed in water), using the word*בגד*for “garment” and the words*כלי חרס*for “earthen vessel”.*
+*Leviticus 6:20-21 says,*כל אשר יגע בבשרה יקדש ואשר יזה מדמה על הבגד אשר יזה עליה תכבס במקום קדש. וכלי חרש אשר תבשל בו ישבר ואם בכלי נחשת בשלה ומרק ושטף במים *(Whatsoever shall touch the flesh thereof shall be holy; and when there is sprinkled of the blood thereof upon any garment, you shall wash that whereon it was sprinkled in a holy place. But the earthen vessel wherein it is sodden shall be broken; and if it be sodden in a brazen vessel, it shall be scoured, and rinsed in water), using the word* בגד *for “garment” and the words* כלי חרס *for “earthen vessel”.*
 
-*In both sentences, the noun comes before the verb; therefore, the two sentences come by way of division between*בגד*and*כלי חרס*. Hence, by Rule 114, they must be alike in the verb. The only way in which this is possible is if the word*תבושל*is interpreted as “sodden”²³⁶.*
+*In both sentences, the noun comes before the verb; therefore, the two sentences come by way of division between* בגד *and* כלי חרס*. Hence, by Rule 114, they must be alike in the verb. The only way in which this is possible is if the word* תבושל *is interpreted as “sodden”²³⁶.*
 
 footnotes:
 ²³⁵ Ibid.
@@ -4647,7 +4647,7 @@ footnotes:
 
 And sometimes the infinitive comes without a pronoun - לבלתי **עשות** מחוקות התועבות (that you do not any of these abominable customs)²⁶², **בהפך** את הערים (when He overthrew the cities)²⁶³; therefore, whenever it comes with a pronoun, **בעשותה** אחת (in doing any of the things)²⁶⁴, **בשבתך בביתך** (when you sit in your house)²⁶⁵ – there will be a homiletical interpretation.
 
-*Leviticus 4:27 says,*ואם נפש אחת תחטא בשגגה מעם הארץ בעשתה אחת ממצות יהוה אשר לא תעשינה ואשם*(And if any one of the common people sin through error, in doing any of the things which the LORD has commanded not to be done, and be guilty). The infinitive*בעשתה*(in doing) has a pronoun in order to indicate that the verse is only talking about a person who sins on his own, not a person who sins on account of a Jewish court mistakenly telling him to sin²⁶⁶.*
+*Leviticus 4:27 says,* ואם נפש אחת תחטא בשגגה מעם הארץ בעשתה אחת ממצות יהוה אשר לא תעשינה ואשם *(And if any one of the common people sin through error, in doing any of the things which the LORD has commanded not to be done, and be guilty). The infinitive* בעשתה *(in doing) has a pronoun in order to indicate that the verse is only talking about a person who sins on his own, not a person who sins on account of a Jewish court mistakenly telling him to sin²⁶⁶.*
 
 footnotes:
 ²⁶² Leviticus 18:30.
@@ -5465,7 +5465,7 @@ footnotes:
 
 וכי ירוק...בטהור (And if he that has the issue spit upon him that is clean)³⁰⁹.
 
-*Leviticus 13:4 says,*ואם בהרת לבנה הוא בעור בשרו ועמק אין מראה מן העור ושערה לא הפך לבן והסגיר הכהן את הנגע שבעת ימים*(And if the bright spot be white in the skin of his flesh, and the appearance thereof be not deeper than the skin, and the hair thereof be not turned white, then the priest shall shut up him that has the plague seven days), using the words והסגיר את הנגע for “then the priest shall shut up him that has the plague”. The word הנגע (the plague) is superfluous, since it could use the word*והסגירו*and the reader would understand that the pronoun means “the plague”, from the previous verse. This is to teach that it is only talking about the first seven days of quarantine³¹⁰.*
+*Leviticus 13:4 says,*ואם בהרת לבנה הוא בעור בשרו ועמק אין מראה מן העור ושערה לא הפך לבן והסגיר הכהן את הנגע שבעת ימים *(And if the bright spot be white in the skin of his flesh, and the appearance thereof be not deeper than the skin, and the hair thereof be not turned white, then the priest shall shut up him that has the plague seven days), using the words והסגיר את הנגע for “then the priest shall shut up him that has the plague”. The word הנגע (the plague) is superfluous, since it could use the word* והסגירו *and the reader would understand that the pronoun means “the plague”, from the previous verse. This is to teach that it is only talking about the first seven days of quarantine³¹⁰.*
 
 footnotes:
 ³⁰⁹ Leviticus 15:8.
@@ -6934,13 +6934,13 @@ footnotes:
 
 And moreover, when it is written שרץ טמא (unclean swarming things)³⁸⁰, it is superfluous, to teach that the verb ונעלם (hidden) is referring to it, since it comes in masculine.
 
-*Leviticus 1:14-15 says,*ואם מן העוף עלה קרבנו ליהוה והקריב מן התרים או מן בני היונה את קרבנו. והקריבו הכהן אל המזבח ומלק את ראשו והקטיר המזבחה ונמצה דמו על קיר המזבח*(And if his offering to the LORD be a burnt-offering of fowls, then he shall bring his offering of turtle-doves, or of young pigeons. And the priest shall bring it to the altar, and pinch off its head, and make it smoke on the altar; and the blood thereof shall be drained out on the side of the altar).*
+*Leviticus 1:14-15 says,*ואם מן העוף עלה קרבנו ליהוה והקריב מן התרים או מן בני היונה את קרבנו. והקריבו הכהן אל המזבח ומלק את ראשו והקטיר המזבחה ונמצה דמו על קיר המזבח *(And if his offering to the LORD be a burnt-offering of fowls, then he shall bring his offering of turtle-doves, or of young pigeons. And the priest shall bring it to the altar, and pinch off its head, and make it smoke on the altar; and the blood thereof shall be drained out on the side of the altar).*
 
-*And Leviticus 12:6-7 says,*ובמלאת ימי טהרה לבן או לבת תביא כבש בן שנתו לעלה ובן יונה או תר לחטאת אל פתח אהל מועד אל הכהן. והקריבו לפני יהוה וכפר עליה וטהרה ממקר דמיה זאת תורת הילדת לזכר או לנקבה*(And when the days of her purification are fulfilled, for a son, or for a daughter, she shall bring a lamb of the first year for a burnt-offering, and a young pigeon, or a turtle-dove, for a sin-offering, to the door of the tent of meeting, to the priest. And he shall offer it before the LORD, and make atonement for her; and she shall be cleansed from the fountain of her blood. This is the law for her that bears, whether a male or a female).*
+*And Leviticus 12:6-7 says,*ובמלאת ימי טהרה לבן או לבת תביא כבש בן שנתו לעלה ובן יונה או תר לחטאת אל פתח אהל מועד אל הכהן. והקריבו לפני יהוה וכפר עליה וטהרה ממקר דמיה זאת תורת הילדת לזכר או לנקבה *(And when the days of her purification are fulfilled, for a son, or for a daughter, she shall bring a lamb of the first year for a burnt-offering, and a young pigeon, or a turtle-dove, for a sin-offering, to the door of the tent of meeting, to the priest. And he shall offer it before the LORD, and make atonement for her; and she shall be cleansed from the fountain of her blood. This is the law for her that bears, whether a male or a female).*
 
-*Both verses use the word*והקריבו*for “bring it/offer it”. The pronoun “it” is singular, which indicates that one dove or pigeon is enough.*
+*Both verses use the word* והקריבו *for “bring it/offer it”. The pronoun “it” is singular, which indicates that one dove or pigeon is enough.*
 
-*Leviticus 5:2 says,*או נפש אשר תגע בכל דבר טמא או בנבלת חיה טמאה או בנבלת בהמה טמאה או בנבלת שרץ טמא ונעלם ממנו והוא טמא ואשם*(or if any one touch any unclean thing, whether it be the carcass of an unclean beast, or the carcass of unclean cattle, or the carcass of unclean swarming things, and be guilty, it being hidden from him that he is unclean), using the superfluous noun phrase שרץ טמא (unclean swarming things). It is there to teach that the phrase*ונעלם ממנו*“it being hidden from him” is referring to it exclusively, since the verb ונעלם (hidden) comes in masculine and the noun phrase שרץ טמא comes in masculine, while the noun phrases “carcass of an unclean beast” and “carcass of unclean cattle” come in feminine³⁸¹.*
+*Leviticus 5:2 says,*או נפש אשר תגע בכל דבר טמא או בנבלת חיה טמאה או בנבלת בהמה טמאה או בנבלת שרץ טמא ונעלם ממנו והוא טמא ואשם *(or if any one touch any unclean thing, whether it be the carcass of an unclean beast, or the carcass of unclean cattle, or the carcass of unclean swarming things, and be guilty, it being hidden from him that he is unclean), using the superfluous noun phrase שרץ טמא (unclean swarming things). It is there to teach that the phrase* ונעלם ממנו *“it being hidden from him” is referring to it exclusively, since the verb ונעלם (hidden) comes in masculine and the noun phrase שרץ טמא comes in masculine, while the noun phrases “carcass of an unclean beast” and “carcass of unclean cattle” come in feminine³⁸¹.*
 
 footnotes:
 ³⁸⁰ Leviticus 5:2.
@@ -6997,13 +6997,13 @@ And there is in this a rule that any place where two subjects are equal in rank 
 
 *Consider the Torah passages mentioned above:*
 
-*Genesis 8:18 –*ויצא נח ובניו ואשתו ונשי בניו אתו*(And Noah went forth, and his sons, and his wife, and his sons' wives with him).*
+*Genesis 8:18 –* ויצא נח ובניו ואשתו ונשי בניו אתו *(And Noah went forth, and his sons, and his wife, and his sons' wives with him).*
 
-*Leviticus 9:23 –*ויבא משה ואהרן אל אהל מועד ויצאו ויברכו את העם וירא כבוד יהוה אל כל העם*(And Moses and Aaron went into the tent of meeting, and came out, and blessed the people; and the glory of the LORD appeared to all the people).*
+*Leviticus 9:23 –* ויבא משה ואהרן אל אהל מועד ויצאו ויברכו את העם וירא כבוד יהוה אל כל העם *(And Moses and Aaron went into the tent of meeting, and came out, and blessed the people; and the glory of the LORD appeared to all the people).*
 
-*Genesis 25:9 –*ויקברו אתו יצחק וישמעאל בניו אל מערת המכפלה אל שדה עפרן בן צחר החתי אשר על פני ממרא*(And Isaac and Ishmael his sons buried him in the cave of Machpelah, in the field of Ephron the son of Zohar the Hittite, which is before Mamre).*
+*Genesis 25:9 –* ויקברו אתו יצחק וישמעאל בניו אל מערת המכפלה אל שדה עפרן בן צחר החתי אשר על פני ממרא *(And Isaac and Ishmael his sons buried him in the cave of Machpelah, in the field of Ephron the son of Zohar the Hittite, which is before Mamre).*
 
-*Genesis 34:25 –*ויהי ביום השלישי בהיותם כאבים ויקחו שני בני יעקב שמעון ולוי אחי דינה איש חרבו ויבאו על העיר בטח ויהרגו כל זכר*(And it came to pass on the third day, when they were in pain, that two of the sons of Jacob, Simeon and Levi, Dinah's brethren, took each man his sword, and came upon the city unaware, and slew all the males).*
+*Genesis 34:25 –*ויהי ביום השלישי בהיותם כאבים ויקחו שני בני יעקב שמעון ולוי אחי דינה איש חרבו ויבאו על העיר בטח ויהרגו כל זכר *(And it came to pass on the third day, when they were in pain, that two of the sons of Jacob, Simeon and Levi, Dinah's brethren, took each man his sword, and came upon the city unaware, and slew all the males).*
 
 *In the first two passages mentioned, the verbs are in singular, indicating that the subject that is first mentioned is primary. And in the last two passages mentioned, the verbs are in plural, indicating that the subjects are all equal in the context of the passages.*
 
@@ -7092,7 +7092,7 @@ footnotes:
 
 והיה בעור בשרו לנגע (and it become in the skin of his flesh the plague of leprosy)³⁹² – it teaches that all are combined together.
 
-*Leviticus 13:2 says,*אדם כי יהיה בעור בשרו שאת או ספחת או בהרת והיה בעור בשרו לנגע צרעת והובא אל אהרן הכהן או אל אחד מבניו הכהנים*(When a man shall have in the skin of his flesh a rising, or a scab, or a bright spot, and it become in the skin of his flesh the plague of leprosy, then he shall be brought to Aaron the priest, or to one of his sons the priests), using the singular verb*והיה*for “and it become”. This teaches that a rising, scab, and bright spot may be combined with one another for the purposes of negation of leprosy, confirmation, and quarantine³⁹³.*
+*Leviticus 13:2 says,*אדם כי יהיה בעור בשרו שאת או ספחת או בהרת והיה בעור בשרו לנגע צרעת והובא אל אהרן הכהן או אל אחד מבניו הכהנים *(When a man shall have in the skin of his flesh a rising, or a scab, or a bright spot, and it become in the skin of his flesh the plague of leprosy, then he shall be brought to Aaron the priest, or to one of his sons the priests), using the singular verb* והיה *for “and it become”. This teaches that a rising, scab, and bright spot may be combined with one another for the purposes of negation of leprosy, confirmation, and quarantine³⁹³.*
 
 footnotes:
 ³⁹² Leviticus 13:2.
@@ -7170,7 +7170,7 @@ footnotes:
 
 It is not the way of the Scripture to talk about a situation until a certain point and then switch to another situation. And when it stops talking about one who has issue lying in a bed and then starts talking about one who has issue sitting⁴⁰⁰, there is a homiletical interpretation.
 
-*Leviticus 15:6 says,*והישב על הכלי אשר ישב עליו הזב יכבס בגדיו ורחץ במים וטמא עד הערב*(And he that sits on any thing whereon he that has the issue sat shall wash his clothes, and bathe himself in water, and be unclean until the evening), changing the situation from*משכב*(lying in a bed) in the previous verses to*מושב *(sitting), and thus breaking Rule 173⁴⁰¹.*
+*Leviticus 15:6 says,* והישב על הכלי אשר ישב עליו הזב יכבס בגדיו ורחץ במים וטמא עד הערב*(And he that sits on any thing whereon he that has the issue sat shall wash his clothes, and bathe himself in water, and be unclean until the evening), changing the situation from* משכב *(lying in a bed) in the previous verses to*מושב *(sitting), and thus breaking Rule 173⁴⁰¹.*
 
 footnotes:
 ⁴⁰⁰ Leviticus 15:6.
@@ -7227,9 +7227,9 @@ footnotes:
 ועיין עוד (ויקרא ס' קכט, בחקותי ס' סז, בחקותי ס' ק)
 
 
-*Leviticus 13:55 says,*וראה הכהן אחרי הכבס את הנגע והנה לא הפך הנגע את עינו והנגע לא פשה טמא הוא באש תשרפנו פחתת הוא בקרחתו או בגבחתו*(And the priest shall look, after that the plague is washed; and, behold, if the plague have not changed its colour, and the plague be not spread, it is unclean; you shall burn it in the fire; it is a fret, whether the bareness be within or without), using the words*פחתת היא*for “it is a fret”. Since*פחתת היא*is in feminine, it cannot refer to*הנגע*(the plague), which is in masculine⁴⁰⁴.*
+*Leviticus 13:55 says,*וראה הכהן אחרי הכבס את הנגע והנה לא הפך הנגע את עינו והנגע לא פשה טמא הוא באש תשרפנו פחתת הוא בקרחתו או בגבחתו *(And the priest shall look, after that the plague is washed; and, behold, if the plague have not changed its colour, and the plague be not spread, it is unclean; you shall burn it in the fire; it is a fret, whether the bareness be within or without), using the words* פחתת היא *for “it is a fret”. Since* פחתת היא *is in feminine, it cannot refer to* הנגע *(the plague), which is in masculine⁴⁰⁴.*
 
-*Leviticus 22:9 says,*ושמרו את משמרתי ולא ישאו עליו חטא ומתו בו כי יחללהו אני יהוה מקדשם*(They shall therefore keep My charge, lest they bear sin for it, and die therein, if they profane it: I am the LORD who sanctify them), using the words ולא ישאו עליו חטא for “lest they bear sin for it”. The word משמרתי (My charge) in feminine alludes to the Sanctuary, which comes in masculine. Since the pronoun of עליו comes in masculine, it cannot refer to a carcass or food ritually unfit for eating, which is in the previous sentence, since they come in feminine. Therefore, it must be referring to the Sanctuary⁴⁰⁵.*
+*Leviticus 22:9 says,* ושמרו את משמרתי ולא ישאו עליו חטא ומתו בו כי יחללהו אני יהוה מקדשם *(They shall therefore keep My charge, lest they bear sin for it, and die therein, if they profane it: I am the LORD who sanctify them), using the words ולא ישאו עליו חטא for “lest they bear sin for it”. The word משמרתי (My charge) in feminine alludes to the Sanctuary, which comes in masculine. Since the pronoun of עליו comes in masculine, it cannot refer to a carcass or food ritually unfit for eating, which is in the previous sentence, since they come in feminine. Therefore, it must be referring to the Sanctuary⁴⁰⁵.*
 
 footnotes:
 ⁴⁰⁴ Malbim, HaTorah v’HaMitzvah Tazria 172.
@@ -7344,7 +7344,7 @@ footnotes:
 
 However, whenever it talks afterwards about the subject in a way of decision – the definite article ה will come according to its rules.
 
-*Leviticus 4:3 says,*אם הכהן המשיח יחטא לאשמת העם והקריב על חטאתו אשר חטא פר בן בקר תמים ליהוה לחטאת*(if the anointed priest shall sin so as to bring guilt on the people, then let him offer for his sin, which he has sinned, a young bullock without blemish to the LORD for a sin-offering), using the words הכהן המשיח for “the anointed priest” with the definite articles*ה*, thus breaking Rule 179. The homiletical interpretation is that this indicates that he is the high priest⁴¹³.*
+*Leviticus 4:3 says,*אם הכהן המשיח יחטא לאשמת העם והקריב על חטאתו אשר חטא פר בן בקר תמים ליהוה לחטאת *(if the anointed priest shall sin so as to bring guilt on the people, then let him offer for his sin, which he has sinned, a young bullock without blemish to the LORD for a sin-offering), using the words הכהן המשיח for “the anointed priest” with the definite articles* ה*, thus breaking Rule 179. The homiletical interpretation is that this indicates that he is the high priest⁴¹³.*
 
 footnotes:
 ⁴¹³ Malbim, HaTorah v’HaMitzvah Vayikra 202.
@@ -7425,7 +7425,7 @@ footnotes:
 וכן במ"ש וזבחו זבחי שלמים לה' אותם. שחשבו הרד"ק במכלול עם הסריסים, דרשוהו חז"ל (אחרי ס' צ"ח).
 
 
-And moreover, when it is written וזבחו זבחי שלמים לה' אותם (and sacrifice them for sacrifices of peace-offerings to the LORD)⁴¹⁶, and the *Radak* noted in *Michlol*that it is contorted, while the sages of blessed memory give a homiletical interpretation.
+And moreover, when it is written וזבחו זבחי שלמים לה' אותם (and sacrifice them for sacrifices of peace-offerings to the LORD)⁴¹⁶, and the *Radak* noted in *Michlol* that it is contorted, while the sages of blessed memory give a homiletical interpretation.
 
 footnotes:
 ⁴¹⁶ Leviticus 17:5.
@@ -7929,7 +7929,7 @@ footnotes:
 
 And nevertheless, the custom of the language is that the name of a category comes at the end and the verb (or the noun that comes in place of the verb) precedes it - **קרבנו לעולה** (his offering for a burnt-offering), **קרבנו לזבח שלמים** (his offering for a sacrifice of peace-offerings). And when it is written ואם מן העוף עולה (And if his offering to the LORD be a burnt-offering of fowls)⁴⁵⁰, it deviates from this rule and there is a homiletical interpretation.
 
-*Leviticus 1:14 says,*ואם מן העוף עלה קרבנו ליהוה והקריב מן התרים או מן בני היונה את קרבנו*(And if his offering to the LORD be a burnt-offering of fowls, then he shall bring his offering of turtle-doves, or of young pigeons), using the language ואם מן העוף עלה קרבנו ליהוה for “And if his offering to the LORD be a burnt-offering of fowls”. This verse is not in accordance with Rule 193, as it should have said ואם מן העוף קרבנו לעולה. This is to teach that it is only talking about fowls that are offered as burnt offerings⁴⁵¹.*
+*Leviticus 1:14 says,* ואם מן העוף עלה קרבנו ליהוה והקריב מן התרים או מן בני היונה את קרבנו *(And if his offering to the LORD be a burnt-offering of fowls, then he shall bring his offering of turtle-doves, or of young pigeons), using the language ואם מן העוף עלה קרבנו ליהוה for “And if his offering to the LORD be a burnt-offering of fowls”. This verse is not in accordance with Rule 193, as it should have said ואם מן העוף קרבנו לעולה. This is to teach that it is only talking about fowls that are offered as burnt offerings⁴⁵¹.*
 
 footnotes:
 ⁴⁵⁰ Leviticus 1:14.
@@ -8005,7 +8005,7 @@ footnotes:
 
 And when it is said ואם מן העוף קרבנו..**והקריב** מן התורים (And if his offering to the LORD be a burnt-offering of fowls, then he shall bring his offering of turtle-doves, or of young pigeons)⁴⁵⁴, this is the opposite of the rules of the language, as it should have said מן התורים יקריב, and there is a homiletical interpretation.
 
-*Leviticus 1:14 says,*ואם מן העוף עלה קרבנו ליהוה והקריב מן התרים או מן בני היונה את קרבנו*(And if his offering to the LORD be a burnt-offering of fowls, then he shall bring his offering of turtle-doves, or of young pigeons), using the word והקריב for “he shall bring”. The reason why והקריב comes at the beginning of the conclusion of the conditional statement is to teach that two can bring it in partnership⁴⁵⁵.*
+*Leviticus 1:14 says,* ואם מן העוף עלה קרבנו ליהוה והקריב מן התרים או מן בני היונה את קרבנו *(And if his offering to the LORD be a burnt-offering of fowls, then he shall bring his offering of turtle-doves, or of young pigeons), using the word והקריב for “he shall bring”. The reason why והקריב comes at the beginning of the conclusion of the conditional statement is to teach that two can bring it in partnership⁴⁵⁵.*
 
 footnotes:
 ⁴⁵⁴ Leviticus 1:14.
@@ -8177,7 +8177,7 @@ Sometimes the order is reversed according to the causes and their effects:
 
 As לא תגנבו (You shall not steal), and by that לא תכחשו (neither shall you deal falsely), and by that לא תשקרו (nor lie one to another)⁴⁶³.
 
-*Leviticus 19:11 says,*לא תגנבו ולא תכחשו ולא תשקרו איש בעמיתו*(You shall not steal; neither shall you deal falsely, nor lie one to another). The order is this way because if one steals, in the end he will deny it, and if he denies it, in the end he will lie⁴⁶⁴.*
+*Leviticus 19:11 says,* לא תגנבו ולא תכחשו ולא תשקרו איש בעמיתו *(You shall not steal; neither shall you deal falsely, nor lie one to another). The order is this way because if one steals, in the end he will deny it, and if he denies it, in the end he will lie⁴⁶⁴.*
 
 footnotes:
 ⁴⁶³ Leviticus 19:11.
@@ -8351,7 +8351,7 @@ footnotes:
 
 And when it is written **אש תמיד** תוקד (fire shall be kept burning continually)⁴⁷³, it is proper that the word תמיד should come at the end, and there is a homiletical interpretation.
 
-*Leviticus 6:6 says,*אש תמיד תוקד על המזבח לא תכבה*(Fire shall be kept burning upon the altar continually; it shall not go out), with the word תמיד (continually) not coming at the end, which is against Rule 205. The reason for this is that the words*אש תמיד*have a double meaning - אש שהיא תמיד (fire that is always), so that the word*תמיד*modifies the word*אש*(fire)⁴⁷⁴.*
+*Leviticus 6:6 says,* אש תמיד תוקד על המזבח לא תכבה *(Fire shall be kept burning upon the altar continually; it shall not go out), with the word תמיד (continually) not coming at the end, which is against Rule 205. The reason for this is that the words* אש תמיד *have a double meaning - אש שהיא תמיד (fire that is always), so that the word* תמיד *modifies the word* אש *(fire)⁴⁷⁴.*
 
 footnotes:
 ⁴⁷³ Leviticus 6:6.
@@ -8837,13 +8837,13 @@ footnotes:
 
 And sometimes a division of an expression will have two איברים (limbs) (it means to say that each division includes two things), and then such a division will also only have one noun; thus, the two things will be included with this one noun.
 
-*Leviticus 7:9-10 says,*וכל מנחה אשר תאפה בתנור וכל נעשה במרחשת ועל מחבת לכהן המקריב אתה לו תהיה וכל מנחה בלולה בשמן וחרבה לכל בני אהרן תהיה איש כאחיו*(And every meal-offering that is baked in the oven, and all that is dressed in the stewing-pan, and on the griddle, shall be the priest's that offers it. And every meal-offering, mingled with oil, or dry, shall all the sons of Aaron have, one as well as another).*
+*Leviticus 7:9-10 says,*וכל מנחה אשר תאפה בתנור וכל נעשה במרחשת ועל מחבת לכהן המקריב אתה לו תהיה וכל מנחה בלולה בשמן וחרבה לכל בני אהרן תהיה איש כאחיו *(And every meal-offering that is baked in the oven, and all that is dressed in the stewing-pan, and on the griddle, shall be the priest's that offers it. And every meal-offering, mingled with oil, or dry, shall all the sons of Aaron have, one as well as another).*
 
-*Here are the two divisions, each with two*איברים*:*
+*Here are the two divisions, each with two* איברים*:*
 
-*A)*וכל נעשה במרחשת ועל מחבת*(and all that is dressed in the stewing-pan, and on the griddle).*
+*A)* וכל נעשה במרחשת ועל מחבת *(and all that is dressed in the stewing-pan, and on the griddle).*
 
-*B)*וכל מנחה בלולה בשמן וחרבה*(And every meal-offering, mingled with oil, or dry)⁵⁰⁹.*
+*B)* וכל מנחה בלולה בשמן וחרבה *(And every meal-offering, mingled with oil, or dry)⁵⁰⁹.*
 
 footnotes:
 ⁵⁰⁹ Malbim, HaTorah v’HaMitzvah Tzav 90.
@@ -8876,14 +8876,14 @@ If a category is mentioned and afterwards it distinguishes between its types –
 
 And for an expression that comes with several types and in each type there are details that are found in only one type and details that are found in more than one type, and one detail is found explicitly in one type but is ambiguous in the remainder of types (it does not clarify that it is the opposite in the remainder of types) – we learn that whenever one detail is mentioned explicitly in many types, it is thus the rule that these types share in the other detail that is only mentioned explicitly in one of them.
 
-*Leviticus 7:12 says,* אם על תודה יקריבנו והקריב על זבח התודה חלות מצות בלולת בשמן ורקיקי מצות משחים בשמן וסלת מרבכת חלת בלולת בשמן*(If he offer it for a thanksgiving, then he shall offer with the sacrifice of thanksgiving unleavened cakes mingled with oil, and unleavened wafers spread with oil, and cakes mingled with oil, of fine flour soaked).*
+*Leviticus 7:12 says,* אם על תודה יקריבנו והקריב על זבח התודה חלות מצות בלולת בשמן ורקיקי מצות משחים בשמן וסלת מרבכת חלת בלולת בשמן *(If he offer it for a thanksgiving, then he shall offer with the sacrifice of thanksgiving unleavened cakes mingled with oil, and unleavened wafers spread with oil, and cakes mingled with oil, of fine flour soaked).*
 
 *There are three types:*
-1) חלות מצות בלולת בשמן*(unleavened cakes mingled with oil).*
-2) ורקיקי מצות משחים בשמן*(and unleavened wafers spread with oil).*
-3) וסלת מרבכת חלת בלולת בשמן*(and cakes mingled with oil, of fine flour soaked).*
+1) חלות מצות בלולת בשמן *(unleavened cakes mingled with oil).*
+2) ורקיקי מצות משחים בשמן *(and unleavened wafers spread with oil).*
+3) וסלת מרבכת חלת בלולת בשמן *(and cakes mingled with oil, of fine flour soaked).*
 
-*It uses the word* חלות *for “cakes” in the first and third types; however, the first and third types are different in that the third type is* מורבכת *(soaked) but not the first type, and the third type has*סולת*(fine flour) but is ambiguous in the first type. Hence,*סולת*must also apply in the first type, according to Rule 219⁵¹⁰.*
+*It uses the word* חלות *for “cakes” in the first and third types; however, the first and third types are different in that the third type is* מורבכת *(soaked) but not the first type, and the third type has* סולת *(fine flour) but is ambiguous in the first type. Hence,* סולת *must also apply in the first type, according to Rule 219⁵¹⁰.*
 
 footnotes:
 ⁵¹⁰ Malbim, HaTorah v’HaMitzvah Tzav 103.
@@ -8933,7 +8933,7 @@ footnotes:
 
 And the word which indicates division is the word **אם** (if). But when it is written נגע צרעת כי תהיה באדם (When the plague of leprosy is in a man)⁵¹³ and does not say **ואם שאת** (and if there is a rising) – it is clarified that it is not a division from the previous statement, and it is only an expression in and of itself.
 
-*Leviticus 13:8-9 says,*וראה הכהן והנה פשתה המספחת בעור וטמאו הכהן צרעת הוא. נגע צרעת כי תהיה באדם והובא אל הכהן*(And the priest shall look, and, behold, if the scab be spread in the skin, then the priest shall pronounce him unclean: it is leprosy. When the plague of leprosy is in a man, then he shall be brought to the priest), using the word*כי*for “when” instead of*אם*. This is to indicate that verse Leviticus 13:9 has nothing to do with the previous verse, Leviticus 13:8, i.e., it is an expression in and of itself, a new topic.*
+*Leviticus 13:8-9 says,*וראה הכהן והנה פשתה המספחת בעור וטמאו הכהן צרעת הוא. נגע צרעת כי תהיה באדם והובא אל הכהן *(And the priest shall look, and, behold, if the scab be spread in the skin, then the priest shall pronounce him unclean: it is leprosy. When the plague of leprosy is in a man, then he shall be brought to the priest), using the word* כי *for “when” instead of* אם*. This is to indicate that verse Leviticus 13:9 has nothing to do with the previous verse, Leviticus 13:8, i.e., it is an expression in and of itself, a new topic.*
 
 footnotes:
 ⁵¹³ Leviticus 13:9.
@@ -8967,7 +8967,7 @@ footnotes:
 
 And therefore, when it is written ואם מן הצאן קרבנו (And if his offering be of the flock)⁵¹⁶ and ואם זבח שלמים קרבנו (And if his offering be a sacrifice of peace-offerings)⁵¹⁷, it is proper to sayואם מן הצאן מקריב. And this is the reason why the word קרבנו is given a homiletical interpretation.
 
-*Leviticus 1:10 says,*ואם מן הצאן קרבנו מן הכשבים או מן העזים לעלה זכר תמים יקריבנו*(And if his offering be of the flock, whether of the sheep, or of the goats, for a burnt-offering, he shall offer it a male without blemish), using the word קרבנו for “his offering” instead of the verb מקריב (offer), contradicting Rule 222. The homiletical interpretation is that the word קרבנו is there to exclude offerings that were stolen⁵¹⁸.*
+*Leviticus 1:10 says,* ואם מן הצאן קרבנו מן הכשבים או מן העזים לעלה זכר תמים יקריבנו *(And if his offering be of the flock, whether of the sheep, or of the goats, for a burnt-offering, he shall offer it a male without blemish), using the word קרבנו for “his offering” instead of the verb מקריב (offer), contradicting Rule 222. The homiletical interpretation is that the word קרבנו is there to exclude offerings that were stolen⁵¹⁸.*
 
 footnotes:
 ⁵¹⁶ Leviticus 1:10.
@@ -9087,7 +9087,7 @@ footnotes:
 
 In all of the chapter about afflictions, whenever two conditions come, one will come as a condition and one will come as a novelty.
 
-*Leviticus 13:4 says,*ואם בהרת לבנה הוא בעור בשרו ועמק אין מראה מן העור ושערה לא הפך לבן והסגיר הכהן את הנגע שבעת ימים*(And if the bright spot be white in the skin of his flesh, and the appearance thereof be not deeper than the skin, and the hair thereof be not turned white, then the priest shall shut up him that has the plague seven days). The first condition is “And if the bright spot be white in the skin of his flesh”. And the second condition is “and the appearance thereof be not deeper than the skin, and the hair thereof be not turned white”. In this case, the second condition comes as a novelty and means **even if the appearance thereof be not deeper than the skin, and the hair thereof be not turned white**, he should be quarantined, in accordance with Rule 225⁵²⁵.*
+*Leviticus 13:4 says,*ואם בהרת לבנה הוא בעור בשרו ועמק אין מראה מן העור ושערה לא הפך לבן והסגיר הכהן את הנגע שבעת ימים *(And if the bright spot be white in the skin of his flesh, and the appearance thereof be not deeper than the skin, and the hair thereof be not turned white, then the priest shall shut up him that has the plague seven days). The first condition is “And if the bright spot be white in the skin of his flesh”. And the second condition is “and the appearance thereof be not deeper than the skin, and the hair thereof be not turned white”. In this case, the second condition comes as a novelty and means **even if the appearance thereof be not deeper than the skin, and the hair thereof be not turned white**, he should be quarantined, in accordance with Rule 225⁵²⁵.*
 
 footnotes:
 ⁵²⁵ Malbim, HaTorah v’HaMitzvah Tazria 64.
@@ -9106,7 +9106,7 @@ footnotes:
 
 Two sentences that are linked by cause and effect through the word **כי**, where one sentence is the reason for its associate – they must be talking about the same matter, and it will only warn in the sentence that is effect when it warns in the sentence that is the cause.
 
-*Leviticus 7:23-25 says,* דבר אל בני ישראל לאמר כל חלב שור וכשב ועז לא תאכלו. וחלב נבלה וחלב טרפה יעשה לכל מלאכה ואכל לא תאכלהו. כי כל אכל חלב מן הבהמה אשר יקריב ממנה אשה ליהוה ונכרתה הנפש האכלת מעמיה*(Speak unto the children of Israel, saying: You shall eat no fat, of ox, or sheep, or goat. And the fat of that which dies of itself, and the fat of that which is torn of beasts, may be used for any other service; but you shall in no wise eat of it. For whosoever eats the fat of the beast, of which men present an offering made by fire to the LORD, even the soul that eats it shall be cut off from his people), linking the sentences by cause and effect via the word כי. Thus, by Rule 226 Leviticus 7:23-24 and Leviticus 7:25 must be talking about the same matter, the prohibition of eating fat⁵²⁶.*
+*Leviticus 7:23-25 says,* דבר אל בני ישראל לאמר כל חלב שור וכשב ועז לא תאכלו. וחלב נבלה וחלב טרפה יעשה לכל מלאכה ואכל לא תאכלהו. כי כל אכל חלב מן הבהמה אשר יקריב ממנה אשה ליהוה ונכרתה הנפש האכלת מעמיה *(Speak unto the children of Israel, saying: You shall eat no fat, of ox, or sheep, or goat. And the fat of that which dies of itself, and the fat of that which is torn of beasts, may be used for any other service; but you shall in no wise eat of it. For whosoever eats the fat of the beast, of which men present an offering made by fire to the LORD, even the soul that eats it shall be cut off from his people), linking the sentences by cause and effect via the word כי. Thus, by Rule 226 Leviticus 7:23-24 and Leviticus 7:25 must be talking about the same matter, the prohibition of eating fat⁵²⁶.*
 
 footnotes:
 ⁵²⁶ Malbim, HaTorah v’HaMitzvah Tzav 141.
@@ -9219,7 +9219,7 @@ And there is a difference between the word **כי** (when it is used as “rathe
 שבכל מקום שבא להטיל תנאי בשלילה הקודמת – שלא יהיה הדבר בשום אופן רק באופן זה – בא מילות "כי אם". [שמלת "אם" משמש על התנאי ולרוב יפורש לא יהיה הדבר רק אם יהיה בו תנאי זה, כמו לא "יאכל מן הקדשים כי אם רחץ בשרו במים (יאכל)". וגם במקום שלא נזכר בבירור הוא בכח המאמר: "לא ירשך זה כי אם אשר יצא ממעיך" – רוצה לומר לא יצויר ירושה באופן אחר].
 
 
-Any place where it comes to impose a condition on the previous negation – that it will not be in any manner except in this manner – the words כי אם will come. [The word אם is used with the condition, and it usually means *לא יהיה הדבר רק אם יהיה בו תנאי זה* *(the matter will only be if this condition will be)*, like יאכל מן הקדשים כי אם רחץ בשרו במים (יאכל) לא (and shall not eat of the holy things, unless he bathe his flesh in water)⁵³⁶. And also in a place where the condition is not mentioned explicitly: לא ירשך זה כי אם אשר יצא ממעיך (This man shall not be your heir; but he that shall come forth out of your own bowels shall be your heir)⁵³⁷ – it means to say that inheritance should not be elucidated in any manner other than to his own children.]
+Any place where it comes to impose a condition on the previous negation – that it will not be in any manner except in this manner – the words כי אם will come. [The word אם is used with the condition, and it usually means *לא יהיה הדבר רק אם יהיה בו תנאי זה (the matter will only be if this condition will be)*, like יאכל מן הקדשים כי אם רחץ בשרו במים (יאכל) לא (and shall not eat of the holy things, unless he bathe his flesh in water)⁵³⁶. And also in a place where the condition is not mentioned explicitly: לא ירשך זה כי אם אשר יצא ממעיך (This man shall not be your heir; but he that shall come forth out of your own bowels shall be your heir)⁵³⁷ – it means to say that inheritance should not be elucidated in any manner other than to his own children.]
 
 footnotes:
 ⁵³⁶ Leviticus 22:6.
@@ -9298,7 +9298,7 @@ footnotes:
 וענין הגזירה שוה והבנין אב אין מכריחים כל כך כמו הכללים הנזכרים כאן שהם מיוסדים בלשון הכתוב עצמו, ולכן קראם הרמב"ם 'דברי סופרים'. ובכל זה יגענו תמיד לקרב גם הגז"ש והבנין אב אל השכל כפי היכולת.
 
 
-And the matters of*גזירה שוה*(verbal analogy) and *בנין אב* (inductive inference) are not as compelling as the rules that are mentioned here, since they are founded in the language of the Scripture itself; thus, Maimonides calls them דברי סופרים (words of the scribes). Nevertheless, we have always tried to also bring *גזירה שוה* and *בנין אב* closer to common sense.
+And the matters of*גזירה שוה* (verbal analogy) and *בנין אב* (inductive inference) are not as compelling as the rules that are mentioned here, since they are founded in the language of the Scripture itself; thus, Maimonides calls them דברי סופרים (words of the scribes). Nevertheless, we have always tried to also bring *גזירה שוה* and *בנין אב* closer to common sense.
 
 
 ###### Malbim Ayelet HaShachar 232:4
@@ -9455,7 +9455,7 @@ And there are many great rules in the ways of moral conduct, but there are no pl
 
 And also any place that is known to deviate from the plain meaning and they say their words by way of an אסמכתא (support), we clarified that we do not deviate right or left from the simple plain meaning. As when the sages teach that there is no אונאה (fraud) with respect to land, Nachmanides writes that this is the opposite of the Scripture. And moreover, with the prohibition of work activity during the weekdays of a festival, etc.
 
-*An*אסמכתא*“denotes the use of a biblical text merely as a ‘support’ for a halakhah without suggesting that the halakhah is thus actually derived from this exegesis”*⁵⁴⁰.
+*An* אסמכתא *“denotes the use of a biblical text merely as a ‘support’ for a halakhah without suggesting that the halakhah is thus actually derived from this exegesis”*⁵⁴⁰.
 
 footnotes:
 ⁵⁴⁰ https://www.jewishvirtuallibrary.org/asmakhta
@@ -9775,9 +9775,9 @@ footnotes:
 
 And moreover in the chapter about afflictions, it lengthens, repeats, and adds completely superfluous expressions in order to teach that the laws apply with respect to all types of plagues and quarantines.
 
-*Leviticus 3:16 says,*והקטירם הכהן המזבחה לחם אשה לריח ניחח כל חלב ליהוה*(And the priest shall make them smoke upon the altar; it is the food of the offering made by fire, for a sweet savour; all the fat is the LORD'S), using the language כל חלב להשם for “all the fat is the LORD’s”. This is to include the fat in the prohibition of illegal use of holy property⁵⁴⁶.*
+*Leviticus 3:16 says,* והקטירם הכהן המזבחה לחם אשה לריח ניחח כל חלב ליהוה *(And the priest shall make them smoke upon the altar; it is the food of the offering made by fire, for a sweet savour; all the fat is the LORD'S), using the language כל חלב להשם for “all the fat is the LORD’s”. This is to include the fat in the prohibition of illegal use of holy property⁵⁴⁶.*
 
-*Leviticus 5:8 says,*והביא אתם אל הכהן והקריב את אשר לחטאת ראשונה ומלק את ראשו ממול ערפו ולא יבדיל*(And he shall bring them to the priest, who shall offer that which is for the sin-offering first, and pinch off its head close by its neck, but shall not divide it asunder), using the language*והקריב את אשר לחטאת ראשונה*for “who shall offer that which is for the sin-offering first”. This is to teach that this law applies to all sin offerings that are accompanied by burnt offerings⁵⁴⁷.*
+*Leviticus 5:8 says,* והביא אתם אל הכהן והקריב את אשר לחטאת ראשונה ומלק את ראשו ממול ערפו ולא יבדיל *(And he shall bring them to the priest, who shall offer that which is for the sin-offering first, and pinch off its head close by its neck, but shall not divide it asunder), using the language* והקריב את אשר לחטאת ראשונה *for “who shall offer that which is for the sin-offering first”. This is to teach that this law applies to all sin offerings that are accompanied by burnt offerings⁵⁴⁷.*
 
 footnotes:
 ⁵⁴⁶ Malbim, HaTorah v’HaMitzvah Vayikra 188.
@@ -9845,9 +9845,9 @@ And in every place, it will say **ורחץ במים** (bathe in water), but in e
 ולא נזכר בשום מקום שאחר כך יבוא אל המחנה; רק במשלח לעזאזל ובפרה ובפרים הנשרפים. ויש בו טעם. (אחרי ס' סו)
 
 
-And it is not mentioned anywhere ואחרי כן יבוא אל המחנה (and afterward he may come into the camp); except with sending the *Azazel*(scapegoat)⁵⁵⁰ and with a heifer⁵⁵¹ and with bullocks⁵⁵² that are burned. And there is a reason.
+And it is not mentioned anywhere ואחרי כן יבוא אל המחנה (and afterward he may come into the camp); except with sending the *Azazel* (scapegoat)⁵⁵⁰ and with a heifer⁵⁵¹ and with bullocks⁵⁵² that are burned. And there is a reason.
 
-*In the three places where the Torah says*ואחרי כן יבוא אל המחנה*(and afterward he may come into the camp), it does so right after it says that he must wash his clothes and bathe his flesh in water. This is so that one will not err and think that the command to wash his clothes and bathe his flesh in water is only an edict from the King that has nothing to do with his uncleanness⁵⁵³.*
+*In the three places where the Torah says* ואחרי כן יבוא אל המחנה *(and afterward he may come into the camp), it does so right after it says that he must wash his clothes and bathe his flesh in water. This is so that one will not err and think that the command to wash his clothes and bathe his flesh in water is only an edict from the King that has nothing to do with his uncleanness⁵⁵³.*
 
 footnotes:
 ⁵⁵⁰ Leviticus 16:26.
@@ -10653,7 +10653,7 @@ And with **בשמות המשותפים**(homonyms) they show connections, like t
 [https://torahapp.org/share/book/Malbim%20Ayelet%20HaShachar/r/249:1](https://torahapp.org/share/book/Malbim%20Ayelet%20HaShachar/r/249:1)
 
 
-**הקדמה אל שס"ה כללים הבאים****והשמות הנרדפים** יש לכל אחד גדר מיוחד, אשר על גדרים אלה נבנו המון דרושים אין ספורות למו. וכן **הלשונות השוות** יש בהם הבדל אחרי העיון מתי ישמש בלשון זה ומתי בלשון אחר. וכבר החילונו וגילינו בזה נעלמות רבות בפירוש תנ"ך. ובהקדמת ספר ישעיהו אשר יצא לאור העמדנו מגדול עוז בו ירוץ צדיק ונשגב במליצות הכתובים, לראות שכל מלה ומלה יש לה גדר מיוחד, ולהשכיל ברוח ה' מליצות החוזים על שרשם ומקורם.
+**הקדמה אל שס"ה כללים הבאיםוהשמות הנרדפים** יש לכל אחד גדר מיוחד, אשר על גדרים אלה נבנו המון דרושים אין ספורות למו. וכן **הלשונות השוות** יש בהם הבדל אחרי העיון מתי ישמש בלשון זה ומתי בלשון אחר. וכבר החילונו וגילינו בזה נעלמות רבות בפירוש תנ"ך. ובהקדמת ספר ישעיהו אשר יצא לאור העמדנו מגדול עוז בו ירוץ צדיק ונשגב במליצות הכתובים, לראות שכל מלה ומלה יש לה גדר מיוחד, ולהשכיל ברוח ה' מליצות החוזים על שרשם ומקורם.
 
 
 *Introduction to the 365 rules that follow*:
@@ -10758,9 +10758,9 @@ footnotes:
 שם **איש** בא לציין נושא סתמי – "וישאלו איש לרעהו" שפירושו אחד לרעהו. וכן בא על הכללות – "איש מבית ישראל". לא כן שם **אדם**. ומה שכתוב "אדם מכם" יש בו דרוש. (ויקרא ס' י)
 
 
-The noun **איש** (man) comes to indicate an impersonal subject - וישאלו איש לרעהו (and they asked each other of their welfare)⁵⁷⁸ - it is interpreted that they asked *אחד לרעהו* *(each other)*. And moreover, it applies to laws - איש מבית ישראל (What man soever there be of the house of Israel)⁵⁷⁹. This is not so with the noun **אדם**. And when it is written אדם מכם (When any man of you brings)⁵⁸⁰, there is a homiletical interpretation.
+The noun **איש** (man) comes to indicate an impersonal subject - וישאלו איש לרעהו (and they asked each other of their welfare)⁵⁷⁸ - it is interpreted that they asked *אחד לרעהו (each other)*. And moreover, it applies to laws - איש מבית ישראל (What man soever there be of the house of Israel)⁵⁷⁹. This is not so with the noun **אדם**. And when it is written אדם מכם (When any man of you brings)⁵⁸⁰, there is a homiletical interpretation.
 
-*Leviticus 1:2 says,*דבר אל בני ישראל ואמרת אלהם אדם כי יקריב מכם קרבן ליהוה מן הבהמה מן הבקר ומן הצאן תקריבו את קרבנכם*(Speak to the children of Israel, and say to them: When any man of you brings an offering to the LORD, you shall bring your offering of the cattle, even of the herd or of the flock), using the wordאדם to for “man” as an impersonal subject instead of the word*איש*. The homiletical interpretation is that the word אדם is used in order to indicate that proselytes are also included in the verse⁵⁸¹.*
+*Leviticus 1:2 says,*דבר אל בני ישראל ואמרת אלהם אדם כי יקריב מכם קרבן ליהוה מן הבהמה מן הבקר ומן הצאן תקריבו את קרבנכם *(Speak to the children of Israel, and say to them: When any man of you brings an offering to the LORD, you shall bring your offering of the cattle, even of the herd or of the flock), using the wordאדם to for “man” as an impersonal subject instead of the word* איש*. The homiletical interpretation is that the word אדם is used in order to indicate that proselytes are also included in the verse⁵⁸¹.*
 
 footnotes:
 ⁵⁷⁸ Exodus 18:7.
@@ -10898,7 +10898,7 @@ And with this, a child is also included. And the reason for this is that any pla
 
 However, for a child, it is understood that also with a noun that comes to indicate attribution of property, it will exclude him.
 
-האיש המטהר *(the man that is to be cleansed) is an example in which the noun איש (man) comes to connect the adjective to that which it modifies⁵⁸².*איש עבד *(slave of a man) is an example in which the noun איש (man) comes to give attribution of property⁵⁸³.*
+האיש המטהר *(the man that is to be cleansed) is an example in which the noun איש (man) comes to connect the adjective to that which it modifies⁵⁸².* איש עבד *(slave of a man) is an example in which the noun איש (man) comes to give attribution of property⁵⁸³.*
 
 footnotes:
 ⁵⁸² Malbim, HaTorah v’HaMitzvah Metzora 43.
@@ -11527,7 +11527,7 @@ footnotes:
 
 And בני יונה are the young of the species, like בן ראמים, בני צאן, בני נשר. And since it is always written תורים ובני יונה and it never reverses the order – this implies that תורים (turtledoves) are adults and בני יונה (young pigeons) are young.
 
-*According to Rule 199, the way of the Scripture is to always speak in such a way that if it mentions two things, the novelty will always be mentioned second. So since the Scripture always mentions*תורים *before* בני יונה*, it must mean that*בני יונה*is the novelty. Suppose that*תורים*(turtledoves) were to include young turtledoves. Then*בני יונה*(young pigeons) would not be a novelty, a contradiction. Hence,*תורים*must include only adults whenever it is mentioned with*בני יונה⁵⁹¹.
+*According to Rule 199, the way of the Scripture is to always speak in such a way that if it mentions two things, the novelty will always be mentioned second. So since the Scripture always mentions* תורים *before* בני יונה*, it must mean that* בני יונה *is the novelty. Suppose that* תורים *(turtledoves) were to include young turtledoves. Then* בני יונה *(young pigeons) would not be a novelty, a contradiction. Hence,* תורים *must include only adults whenever it is mentioned with* בני יונה⁵⁹¹.
 
 footnotes:
 ⁵⁹¹ Malbim, HaTorah v’HaMitzvah Vayikra 74.
@@ -12210,7 +12210,7 @@ And moreover, whenever it says **ביום ביום** (every day), it means that 
 
 And when it is written **ביום השבת ביום השבת** יערכנו (Every sabbath day he shall set it in order)⁶⁰⁴, they interpret ביום השבת יערכנו to be the beginning of a new statement.
 
-*Leviticus 24:7-8 says,*ונתת על המערכת לבנה זכה והיתה ללחם לאזכרה אשה ליהוה. ביום השבת ביום השבת יערכנו לפני יהוה תמיד מאת בני ישראל ברית עולם*(And you shall put pure frankincense with each row, that it may be to the bread for a memorial-part, even an offering made by fire to the LORD. Every sabbath day he shall set it in order before the LORD continually; it is from the children of Israel, an everlasting covenant), using the words*ביום השבת ביום השבת*יערכנו for “Every Sabbath day he shall set it in order”. The Malbim is saying in Rule 305 that the sages homiletically interpret the first*ביום השבת*to be part of verse Leviticus 24:7, while the second*ביום השבת*is the beginning of verse Leviticus 24:8⁶⁰⁵.*
+*Leviticus 24:7-8 says,*ונתת על המערכת לבנה זכה והיתה ללחם לאזכרה אשה ליהוה. ביום השבת ביום השבת יערכנו לפני יהוה תמיד מאת בני ישראל ברית עולם *(And you shall put pure frankincense with each row, that it may be to the bread for a memorial-part, even an offering made by fire to the LORD. Every sabbath day he shall set it in order before the LORD continually; it is from the children of Israel, an everlasting covenant), using the words* ביום השבת ביום השבת *יערכנו for “Every Sabbath day he shall set it in order”. The Malbim is saying in Rule 305 that the sages homiletically interpret the first* ביום השבת *to be part of verse Leviticus 24:7, while the second* ביום השבת *is the beginning of verse Leviticus 24:8⁶⁰⁵.*
 
 footnotes:
 ⁶⁰⁴ Leviticus 24:8.
@@ -12538,7 +12538,7 @@ Any place where the verb טמא (unclean) comes as a future imperative verb (lik
 
 And nevertheless, when it says **יטמא** (shall be unclean) as a verb, it is usually referring to first-grade uncleanness, not the *father of uncleanness*, unless it clarifies his uncleanness explicitly, like יכבס בגדיו, יטמא שבעת ימים (shall wash his clothes…he shall remain unclean seven days)⁶¹² or through some other proclamation.
 
-אב הטומאה*, which means “the father of uncleanness” is the highest level of uncleanness besides the uncleanness of a corpse.*ראשון לטומאה*, which translates into “first-grade uncleanness”, is the uncleanness which comes from touching “the father of uncleanness”.*
+אב הטומאה*, which means “the father of uncleanness” is the highest level of uncleanness besides the uncleanness of a corpse.* ראשון לטומאה*, which translates into “first-grade uncleanness”, is the uncleanness which comes from touching “the father of uncleanness”.*
 
 footnotes:
 ⁶¹² Leviticus 15:22-24.
@@ -12744,7 +12744,7 @@ And the proper language is always **קדשי השם** (holy things of the LORD),
 
 And we find the language טהרה (cleanness) with respect to the ceasing of physical uncleanness⁶²³.
 
-*There are two types of cleanness, physical and spiritual. Most of the time when the Torah talks about cleanness, it means spiritual cleanness. However, when Leviticus 15:13 says,*וכי יטהר הזב מזובו*(And when he that has an issue is cleansed of his issue), it is talking about physical cleanness⁶²⁴.*
+*There are two types of cleanness, physical and spiritual. Most of the time when the Torah talks about cleanness, it means spiritual cleanness. However, when Leviticus 15:13 says,*וכי יטהר הזב מזובו *(And when he that has an issue is cleansed of his issue), it is talking about physical cleanness⁶²⁴.*
 
 footnotes:
 ⁶²³ Leviticus 15:13.
@@ -12984,7 +12984,7 @@ The word **דבר** (speak) indicates an expansion of matters in a way of interp
 
 And according to this, it includes proselytes from ואמרת אליהם (and say to them)⁶²⁸, through what I explained at length.
 
-*Leviticus 15:2 says,*דברו אל בני ישראל ואמרתם אלהם איש איש כי יהיה זב מבשרו זובו טמא הוא*(Speak to the children of Israel, and say to them: When any man has an issue out of his flesh, his issue is unclean), using the language דברו אל בני ישראל ואמרתם אליהם for “Speak to the children of Israel, and say to them”. The extra words ואמרתם אליהם* *(and say to them) are there to include proselytes⁶²⁹.*
+*Leviticus 15:2 says,* דברו אל בני ישראל ואמרתם אלהם איש איש כי יהיה זב מבשרו זובו טמא הוא *(Speak to the children of Israel, and say to them: When any man has an issue out of his flesh, his issue is unclean), using the language דברו אל בני ישראל ואמרתם אליהם for “Speak to the children of Israel, and say to them”. The extra words ואמרתם אליהם (and say to them) are there to include proselytes⁶²⁹.*
 
 footnotes:
 ⁶²⁸ Leviticus 15:2.
@@ -13103,13 +13103,13 @@ The word **דְבַר** (matter) sometimes teaches about a complete matter and s
 
 The language **זה הדבר** (this is the matter) does not come anywhere with respect to commandments that apply for all generations. And when it comes in this way with respect to slaughtering outside of the camp⁶³¹ and the heads of the tribes⁶³², it comes for a גזירה שוה (verbal analogy).
 
-*Leviticus 17:2 says,*דבר אל אהרן ואל בניו ואל כל בני ישראל ואמרת אליהם זה הדבר אשר צוה יהוה לאמר*(Speak to Aaron, and to his sons, and to all the children of Israel, and say to them: This is the thing which the LORD has commanded, saying), saying*זה הדבר*for “This is the thing”.*
+*Leviticus 17:2 says,* דבר אל אהרן ואל בניו ואל כל בני ישראל ואמרת אליהם זה הדבר אשר צוה יהוה לאמר *(Speak to Aaron, and to his sons, and to all the children of Israel, and say to them: This is the thing which the LORD has commanded, saying), saying* זה הדבר *for “This is the thing”.*
 
-*Numbers 30:2 says,*וידבר משה אל ראשי המטות לבני ישראל לאמר זה הדבר אשר צוה יהוה*(And Moses spoke to the heads of the tribes of the children of Israel, saying: This is the thing which the LORD has commanded), saying*זה הדבר*for “This is the thing”.*
+*Numbers 30:2 says,* וידבר משה אל ראשי המטות לבני ישראל לאמר זה הדבר אשר צוה יהוה *(And Moses spoke to the heads of the tribes of the children of Israel, saying: This is the thing which the LORD has commanded), saying* זה הדבר *for “This is the thing”.*
 
-*Leviticus 17:7 says,*ולא יזבחו עוד את זבחיהם לשעירם אשר הם זנים אחריהם חקת עולם תהיה זאת להם לדרתם*(This shall be a statute for ever to them throughout their generations).*
+*Leviticus 17:7 says,* ולא יזבחו עוד את זבחיהם לשעירם אשר הם זנים אחריהם חקת עולם תהיה זאת להם לדרתם *(This shall be a statute for ever to them throughout their generations).*
 
-*The sages make a*גזירה שוה *(verbal analogy) that since it said*זה הדבר*in Leviticus 17 pertaining to slaughtering outside of the camp and it applies for all generations, when it says*זה הדבר*in Numbers 30:2, it must also apply for all generations⁶³³.*
+*The sages make a*גזירה שוה *(verbal analogy) that since it said* זה הדבר *in Leviticus 17 pertaining to slaughtering outside of the camp and it applies for all generations, when it says* זה הדבר *in Numbers 30:2, it must also apply for all generations⁶³³.*
 
 footnotes:
 ⁶³¹ Leviticus 17:2.
@@ -13189,7 +13189,7 @@ Any **לי** (for me) or **לו** (for him) that is next to דיבור (speak) m
 
 There is a difference between when the verb אמר comes with the word אל afterwards and the prefix ל afterwards: And the rule goes according to Rabbi Solomon Pappenheim.
 
-*According to Rabbi Solomon Pappenheim, when*אמר*comes with*אל*afterwards, it is referring to extensive and intelligent speech. Not so when the prefix letter*ל*comes afterwards⁶³⁵.*
+*According to Rabbi Solomon Pappenheim, when* אמר *comes with* אל *afterwards, it is referring to extensive and intelligent speech. Not so when the prefix letter* ל *comes afterwards⁶³⁵.*
 
 footnotes:
 ⁶³⁵ Malbim, HaTorah v’HaMitzvah Shemini 28.
@@ -13382,7 +13382,7 @@ Ordinary **כפרה** (atonement) means with blood that is spilled. And any plac
 
 And we also find כפר with words that are a confession.
 
-*Numbers 31:50 says,* ונקרב את קרבן יהוה איש אשר מצא כלי זהב אצעדה וצמיד טבעת עגיל וכומז לכפר על נפשתינו לפני יהוה*(And we have brought the LORD'S offering, what every man has gotten, of jewels of gold, armlets, and bracelets, signet-rings, ear-rings, and girdles, to make atonement for our souls before the LORD). In this case, the atonement was not with blood, so it had to elaborate “to make atonement for our souls”, in accordance with Rule 350⁶³⁶.*
+*Numbers 31:50 says,* ונקרב את קרבן יהוה איש אשר מצא כלי זהב אצעדה וצמיד טבעת עגיל וכומז לכפר על נפשתינו לפני יהוה *(And we have brought the LORD'S offering, what every man has gotten, of jewels of gold, armlets, and bracelets, signet-rings, ear-rings, and girdles, to make atonement for our souls before the LORD). In this case, the atonement was not with blood, so it had to elaborate “to make atonement for our souls”, in accordance with Rule 350⁶³⁶.*
 
 footnotes:
 ⁶³⁶ Malbim, HaTorah v’HaMitzvah Vayikra 32.
@@ -13546,7 +13546,7 @@ And thus, the language סליחה is never found from man to man, because a man 
 
 **הכפרה** (atonement) is associated with the sacrifice that is brought, but **הסליחה** (forgiveness) is associated with the one who forgives. Nevertheless, in a place where forgiveness comes in passive voice and afterwards comes the word לו or לכם - **ונסלח לו** – it will always be through an atonement and an expense that precedes it.
 
-*Leviticus 4:26 says,*ואת כל חלבו יקטיר המזבחה כחלב זבח השלמים וכפר עליו הכהן מחטאתו ונסלח לו*(And all the fat thereof shall he make smoke upon the altar, as the fat of the sacrifice of peace-offerings; and the priest shall make atonement for him as concerning his sin, and he shall be forgiven). In this verse, the expense and atonement precedes the words*ונסלח לו*(and he shall be forgiven), in accordance with Rule 357⁶³⁹.*
+*Leviticus 4:26 says,* ואת כל חלבו יקטיר המזבחה כחלב זבח השלמים וכפר עליו הכהן מחטאתו ונסלח לו *(And all the fat thereof shall he make smoke upon the altar, as the fat of the sacrifice of peace-offerings; and the priest shall make atonement for him as concerning his sin, and he shall be forgiven). In this verse, the expense and atonement precedes the words* ונסלח לו *(and he shall be forgiven), in accordance with Rule 357⁶³⁹.*
 
 footnotes:
 ⁶³⁹ Malbim, HaTorah v’HaMitzvah Vayikra 277.
@@ -13635,7 +13635,7 @@ footnotes:
 
 And there is a difference between **חפץ** (desire) and **רצון** (will): **חפץ** is through the tendency of the soul. On the contrary, רצון is from the free will of the mind and is clean from all tendencies of the soul. And one can conceive of a man who רצה a certain object but does not חפץ it, and vice versa.
 
-*רצון is an intellectual desire, while חפץ is an emotional or physical desire. For example, one can*רצה*to eat only kosher food for the reason that the Torah says to only eat kosher food, but one may still חפץ non-kosher food because he desires the taste.*
+*רצון is an intellectual desire, while חפץ is an emotional or physical desire. For example, one can* רצה *to eat only kosher food for the reason that the Torah says to only eat kosher food, but one may still חפץ non-kosher food because he desires the taste.*
 
 
 
@@ -14393,13 +14393,13 @@ But in three places, the pronoun refers to the sin offering itself, and they int
 
 And we find that the sages of blessed memory explain that when it is written וכל חטאת אשר יובא מדמה (And no sin-offering, whereof any of the blood is brought)⁶⁵⁵ and moreoverמדם חטאת הכפורים (with the blood of the sin-offering of atonement)⁶⁵⁶ that חטאת is a noun derived from the verb חטא in intensive conjugation, and it means *sprinkled blood*.
 
-*Three places in the Torah, the pronoun that comes with the verb*חטא*refers to the sin offering itself⁶⁵⁷:*
+*Three places in the Torah, the pronoun that comes with the verb* חטא *refers to the sin offering itself⁶⁵⁷:*
 
-*Leviticus 6:19 says,*הכהן המחטא אתה יאכלנה במקום קדש תאכל בחצר אהל מועד*(The priest that offers it for sin shall eat it; in a holy place shall it be eaten, in the court of the tent of meeting), using המחטא אותה for “that offers it for sin”.*
+*Leviticus 6:19 says,* הכהן המחטא אתה יאכלנה במקום קדש תאכל בחצר אהל מועד *(The priest that offers it for sin shall eat it; in a holy place shall it be eaten, in the court of the tent of meeting), using המחטא אותה for “that offers it for sin”.*
 
-*Leviticus 9:15 says,*ויקרב את קרבן העם ויקח את שעיר החטאת אשר לעם וישחטהו ויחטאהו כראשון*(And the people's offering was presented; and he took the goat of the sin-offering which was for the people, and slew it, and offered it for sin, as the first), using*ויחטאהו*for “and offered it for sin”.*
+*Leviticus 9:15 says,* ויקרב את קרבן העם ויקח את שעיר החטאת אשר לעם וישחטהו ויחטאהו כראשון *(And the people's offering was presented; and he took the goat of the sin-offering which was for the people, and slew it, and offered it for sin, as the first), using* ויחטאהו *for “and offered it for sin”.*
 
-*2 Chronicles 29:24 says,*וישחטום הכהנים ויחטאו את דמם המזבחה לכפר על כל ישראל כי לכל ישראל אמר המלך העולה והחטאת*(and the priests killed them, and they made a sin-offering with their blood upon the altar, to make atonement for all Israel; for the king commanded that the burnt-offering and the sin-offering should be made for all Israel), using ויחטאו for “and they made a sin-offering”.*
+*2 Chronicles 29:24 says,*וישחטום הכהנים ויחטאו את דמם המזבחה לכפר על כל ישראל כי לכל ישראל אמר המלך העולה והחטאת *(and the priests killed them, and they made a sin-offering with their blood upon the altar, to make atonement for all Israel; for the king commanded that the burnt-offering and the sin-offering should be made for all Israel), using ויחטאו for “and they made a sin-offering”.*
 
 footnotes:
 ⁶⁵⁵ Leviticus 6:23.
@@ -14505,7 +14505,7 @@ When preparing an obstacle before one’s friend without the friend’s knowledg
 
 All gifts of the priesthood that are inside the Holy Temple are gifts ascribed to God or to a priest, while gifts within the limits are ascribed to the owners.
 
-*Deuteronomy 18:3-4 says,*וזה יהיה משפט הכהנים מאת העם מאת זבחי הזבח אם שור אם שה ונתן לכהן הזרע והלחיים והקבה. ראשית דגנך תירשך ויצהרך וראשית גז צאנך תתן לו*(And this shall be the priests' due from the people, from them that offer a sacrifice, whether it be ox or sheep, that they shall give unto the priest the shoulder, and the two cheeks, and the maw. The first-fruits of your corn, of your wine, and of your oil, and the first of the fleece of your sheep, shall you give him), ascribing the gifts to the owners.*
+*Deuteronomy 18:3-4 says,*וזה יהיה משפט הכהנים מאת העם מאת זבחי הזבח אם שור אם שה ונתן לכהן הזרע והלחיים והקבה. ראשית דגנך תירשך ויצהרך וראשית גז צאנך תתן לו *(And this shall be the priests' due from the people, from them that offer a sacrifice, whether it be ox or sheep, that they shall give unto the priest the shoulder, and the two cheeks, and the maw. The first-fruits of your corn, of your wine, and of your oil, and the first of the fleece of your sheep, shall you give him), ascribing the gifts to the owners.*
 
 
 
@@ -14698,7 +14698,7 @@ footnotes:
 [https://torahapp.org/share/book/Malbim%20Ayelet%20HaShachar/r/398:1](https://torahapp.org/share/book/Malbim%20Ayelet%20HaShachar/r/398:1)
 
 
-יש הבדל בין שם **'זכר'** ובין שם **'אזכרתה'** **ו'זכרון'** שבא על כל דבר סימני, טוב או רע.
+יש הבדל בין שם **'זכר'** ובין שם **'אזכרתה' ו'זכרון'** שבא על כל דבר סימני, טוב או רע.
 
 
 There is a difference between the noun **זכר** (remembrance) and the nouns **אזכרתה** and **זכרון** (memorial) which may commemorate anything, good or bad.
@@ -15009,7 +15009,7 @@ And the noun לחם sometimes comes in masculine and sometimes comes in feminine
 
 *Leviticus 24:7-9 says,ונתת על המערכת לבנה זכה והיתה ללחם לאזכרה אשה ליהוה. ביום השבת ביום השבת יערכנו לפני יהוה תמיד מאת בני ישראל ברית עולם. והיתה לאהרן ולבניו ואכלהו במקום קדש כי קדש קדשים הוא לו מאשי יהוה חק עולם (And you shall put pure frankincense with each row, that it may be to the bread for a memorial-part, even an offering made by fire to the LORD. Every sabbath day he shall set it in order before the LORD continually; it is from the children of Israel, an everlasting covenant. And it shall be for Aaron and his sons; and they shall eat it in a holy place; for it is most holy to him of the offerings of the LORD made by fire, a perpetual due).*
 
-*The verb ואכלוהו in the last verse means “and they shall eat it”, where “it” comes in masculine; thus, “it” must refer to*לחם*. And the pronoun והיתה in the first verse, which means “that it may be”, comes in feminine; thus, “it”must refer to the gift-offering⁶⁷¹.*
+*The verb ואכלוהו in the last verse means “and they shall eat it”, where “it” comes in masculine; thus, “it” must refer to* לחם*. And the pronoun והיתה in the first verse, which means “that it may be”, comes in feminine; thus, “it”must refer to the gift-offering⁶⁷¹.*
 
 footnotes:
 ⁶⁷⁰ Leviticus 24:7-9.
@@ -15455,7 +15455,7 @@ The noun **מד** (garment) is distinguished from **בגד שמלה** (garment) 
 
 And the noun **בגד** always comes in masculine. And when it is written על הבגד אשר יזה עליה (upon any garment, you shall wash that whereon it was sprinkled in a holy place)⁶⁷⁶, it comes to teach that it does not come in its precise meaning, only its broad meaning, which includes all clothes, even clothes that are not made of wool or linen.
 
-*Leviticus 6:20 says,*כל אשר יגע בבשרה יקדש ואשר יזה מדמה על הבגד אשר יזה עליה תכבס במקום קדש*(Whatsoever shall touch the flesh thereof shall be holy; and when there is sprinkled of the blood thereof upon any garment, you shall wash that whereon it was sprinkled in a holy place), using feminine language,*אשר יזה עליה*(whereon it was sprinkled). According to the Malbim, this implies that the masculine noun***בגד***comes in its broad meaning⁶⁷⁷.*
+*Leviticus 6:20 says,* כל אשר יגע בבשרה יקדש ואשר יזה מדמה על הבגד אשר יזה עליה תכבס במקום קדש *(Whatsoever shall touch the flesh thereof shall be holy; and when there is sprinkled of the blood thereof upon any garment, you shall wash that whereon it was sprinkled in a holy place), using feminine language,* אשר יזה עליה *(whereon it was sprinkled). According to the Malbim, this implies that the masculine noun* **בגד** *comes in its broad meaning⁶⁷⁷.*
 
 footnotes:
 ⁶⁷⁶ Leviticus 6:20.
@@ -16276,9 +16276,9 @@ When something is permissible for benefit, it uses the language **לכם** (for 
 
 And the language **יעשה למלאכה** does not include using for benefit.
 
-*Leviticus 11:10 says,*וכל אשר אין לו סנפיר וקשקשת בימים ובנחלים מכל שרץ המים ומכל נפש החיה אשר במים שקץ הם לכם*(And all that have not fins and scales in the seas, and in the rivers, of all that swarm in the waters, and of all the living creatures that are in the waters, they are a detestable thing unto you), using the word לכם for “to you”. This means that they are permissible for benefit, according to Rule 459⁶⁹¹.*
+*Leviticus 11:10 says,*וכל אשר אין לו סנפיר וקשקשת בימים ובנחלים מכל שרץ המים ומכל נפש החיה אשר במים שקץ הם לכם *(And all that have not fins and scales in the seas, and in the rivers, of all that swarm in the waters, and of all the living creatures that are in the waters, they are a detestable thing unto you), using the word לכם for “to you”. This means that they are permissible for benefit, according to Rule 459⁶⁹¹.*
 
-*Leviticus 7:24 says,*וחלב נבלה וחלב טרפה יעשה לכל מלאכה ואכל לא תאכלהו*(And the fat of that which dies of itself, and the fat of that which is torn of beasts, may be used for any other service; but you shall in no wise eat of it), using the words*יעשה לכל מלאכה*for “may be used for any other service”. This does not include using for benefit, according to Rule 459⁶⁹².*
+*Leviticus 7:24 says,* וחלב נבלה וחלב טרפה יעשה לכל מלאכה ואכל לא תאכלהו *(And the fat of that which dies of itself, and the fat of that which is torn of beasts, may be used for any other service; but you shall in no wise eat of it), using the words* יעשה לכל מלאכה *for “may be used for any other service”. This does not include using for benefit, according to Rule 459⁶⁹².*
 
 footnotes:
 ⁶⁹¹ Malbim, HaTorah v’HaMitzvah Shemini 81.
@@ -16312,7 +16312,7 @@ footnotes:
 
 And there is a difference between **רגל** (foot) and **כף רגל** (palm of the foot): כף רגל indicates the bottom of the foot, while **רגל** indicates all of it.
 
-*Since in Leviticus 11:27,*כל הולך על כפיו*(whatsoever goes upon its paws), the word כפיו (its paws) comes alone, by Rule 460 it must mean the palms of one’s hands. Then since the only animal that goes upon the palms of its hands is a monkey (its feet are also considered hands, since they can also grab things), it must be talking about a monkey⁶⁹⁴.*
+*Since in Leviticus 11:27,* כל הולך על כפיו *(whatsoever goes upon its paws), the word כפיו (its paws) comes alone, by Rule 460 it must mean the palms of one’s hands. Then since the only animal that goes upon the palms of its hands is a monkey (its feet are also considered hands, since they can also grab things), it must be talking about a monkey⁶⁹⁴.*
 
 footnotes:
 ⁶⁹⁴ Malbim, HaTorah v’HaMitzvah Shemini 103.
@@ -16413,7 +16413,7 @@ There is a difference between **ראשון** (first) and **קדמון** (ancient
 
 There is a difference between **פה** (mouth) and **שפה** (lip): **שפה** is the exterior of the mouth. And the word **פה** indicates words of חכמה (wisdom), while שפה indicates words of דעת (knowledge).
 
-*The difference between*חכמה*and*דעת*according to Rashi is that*חכמה*is what one hears from others and learns, while*דעת*is Divine inspiration. Also, Rashi defines*תבונה*(understanding) as comprehension of a matter with one’s intellect based on what he has already learned⁶⁹⁷.*
+*The difference between* חכמה *and* דעת *according to Rashi is that* חכמה *is what one hears from others and learns, while* דעת *is Divine inspiration. Also, Rashi defines* תבונה *(understanding) as comprehension of a matter with one’s intellect based on what he has already learned⁶⁹⁷.*
 
 footnotes:
 ⁶⁹⁷ Rashi’s Commentary on the Torah, Exodus 31:3.
@@ -16443,7 +16443,7 @@ There is a difference between **נשאר** and **נותר** (remain): **נשאר
 
 And from this, the difference furthermore stands in that **נשאר** was not joint with the whole, while **נותר** was joint with the whole.
 
-*Leviticus 10:12 says,*וידבר משה אל אהרן ואל אלעזר ואל איתמר בניו הנותרים קחו את המנחה הנותרת מאשי יהוה ואכלוה מצות אצל המזבח כי קדש קדשים הוא*(And Moses spoke to Aaron, and to Eleazar and to Ithamar, his sons that were left: 'Take the meal-offering that remains of the offerings of the LORD made by fire, and eat it without leaven beside the altar; for it is most holy). The word*הנותרים*was used for “that were left”and not the word הנשארים, since Eleazar and Ithamar remained alive of their own accord but not intentionally⁶⁹⁸.*
+*Leviticus 10:12 says,* וידבר משה אל אהרן ואל אלעזר ואל איתמר בניו הנותרים קחו את המנחה הנותרת מאשי יהוה ואכלוה מצות אצל המזבח כי קדש קדשים הוא *(And Moses spoke to Aaron, and to Eleazar and to Ithamar, his sons that were left: 'Take the meal-offering that remains of the offerings of the LORD made by fire, and eat it without leaven beside the altar; for it is most holy). The word* הנותרים *was used for “that were left”and not the word הנשארים, since Eleazar and Ithamar remained alive of their own accord but not intentionally⁶⁹⁸.*
 
 footnotes:
 ⁶⁹⁸ Malbim, HaTorah v’HaMitzvah Shemini 41.
@@ -16698,7 +16698,7 @@ And **השאת** (rising) looks swollen, since it is not shiny.
 
 And **הספחת** (scab) is secondary to **בהרת** and **השאת**.
 
-*Leviticus 13:2 says,*אדם כי יהיה בעור בשרו שאת או ספחת או בהרת והיה בעור בשרו לנגע צרעת והובא אל אהרן הכהן או אל אחד מבניו הכהנים*(When a man shall have in the skin of his flesh a rising, or a scab, or a bright spot, and it become in the skin of his flesh the plague of leprosy, then he shall be brought to Aaron the priest, or to one of his sons the priests), using the words*בהרת*for a bright spot,*שאת*for a rising, and*ספחת*for a scab.*
+*Leviticus 13:2 says,*אדם כי יהיה בעור בשרו שאת או ספחת או בהרת והיה בעור בשרו לנגע צרעת והובא אל אהרן הכהן או אל אחד מבניו הכהנים *(When a man shall have in the skin of his flesh a rising, or a scab, or a bright spot, and it become in the skin of his flesh the plague of leprosy, then he shall be brought to Aaron the priest, or to one of his sons the priests), using the words* בהרת *for a bright spot,* שאת *for a rising, and* ספחת *for a scab.*
 
 
 
@@ -17271,7 +17271,7 @@ There is a difference between **ארז - ברוש, ארזים – ברושים**
 
 The noun **דל** (poor) teaches about the reduction of a certain matter from that which it was, in either body, money, or honor, etc. And it is depicted in *Sifra* as someone becoming poor relative to when he was previously very wealthy, although he is not really poor. And when it adds **ואין ידו משגת** (and his means suffice not)⁷¹⁵, it means *completely poor*. And it is depicted in *Sifra* that ואין ידו משגת for another reason; thus, it says דל ואין ידו משגת (he be poor, and his means suffice not)⁷¹⁶.
 
-*According to Sifra, when it says ואין ידו משגת, it could mean that he has the means, but they are not readily available. Thus, it adds the word*דל*so that it means he is completely poor. And according to Sifra, when it says*דל*, it could mean that he is not really poor, just poorer than he once was. Thus, it adds the words ואין ידו משגת so that it means he is completely poor. Hence, both*דל *and*ואין ידו משגת*are needed as conditions in Leviticus 14:21⁷¹⁷.*
+*According to Sifra, when it says ואין ידו משגת, it could mean that he has the means, but they are not readily available. Thus, it adds the word* דל *so that it means he is completely poor. And according to Sifra, when it says* דל*, it could mean that he is not really poor, just poorer than he once was. Thus, it adds the words ואין ידו משגת so that it means he is completely poor. Hence, both*דל *and* ואין ידו משגת *are needed as conditions in Leviticus 14:21⁷¹⁷.*
 
 footnotes:
 ⁷¹⁵ Leviticus 14:21.
@@ -18294,7 +18294,7 @@ And matters of immorality come in the Scripture in a special language– **תו�
 
 And all immorality uses the language **שכיבה** (lying down), and lying with one’s sister or the wife of one’s brother uses **לקיחה**. And there is a reason for this in accordance with its simple meaning. And with respect to uncovering the nakedness of a woman and her mother, it also uses **לקיחה**, and there is something special to learn from this.
 
-*Leviticus 20:14 says,*ואיש אשר יקח את אשה ואת אמה זמה הוא באש ישרפו אתו ואתהן ולא תהיה זמה בתוככם*(And if a man take with his wife also her mother, it is wickedness: they shall be burnt with fire, both he and they; that there be no wickedness among you.), using the verb*יקח*for “take”. This is to teach that the man is liable only because he married a woman and then lay with her daughter. But if he had forced or seduced a woman and then lay with her daughter, the verse would not pertain to him⁷³⁰.*
+*Leviticus 20:14 says,* ואיש אשר יקח את אשה ואת אמה זמה הוא באש ישרפו אתו ואתהן ולא תהיה זמה בתוככם *(And if a man take with his wife also her mother, it is wickedness: they shall be burnt with fire, both he and they; that there be no wickedness among you.), using the verb* יקח *for “take”. This is to teach that the man is liable only because he married a woman and then lay with her daughter. But if he had forced or seduced a woman and then lay with her daughter, the verse would not pertain to him⁷³⁰.*
 
 footnotes:
 ⁷³⁰ Malbim, HaTorah v’HaMitzvah Kedoshim 110.
@@ -18452,7 +18452,7 @@ And there is a difference between **מיתה** (death) and the rest of terminolo
 
 And any place where it is written **דמיהם בם** (their blood shall be upon them), it is referring to death by stoning. And this comes from the plural דמיהם (their blood), and from the language בו (upon him).
 
-*There are four types of death penalty that may be given by a Jewish Court, stoning, strangulation, burning, and death by sword. Stoning is the most severe type of death penalty and is the only type of death penalty which involves blood exiting from many places of the body. This is why the language***דמיהם בם***in plural indicates death by stoning⁷³¹.*
+*There are four types of death penalty that may be given by a Jewish Court, stoning, strangulation, burning, and death by sword. Stoning is the most severe type of death penalty and is the only type of death penalty which involves blood exiting from many places of the body. This is why the language* **דמיהם בם** *in plural indicates death by stoning⁷³¹.*
 
 footnotes:
 ⁷³¹ Malbim, HaTorah v’HaMitzvah Kedoshim 103.
@@ -18588,9 +18588,9 @@ footnotes:
 
 And this is the reason why the seventh day of Passover and the eighth day of the Feast of Tabernacles are called **עצרת** and not the first day of Passover, the Feast of Tabernacles, and the Feast of Weeks: The last days of the festival are called עצרת, since during the weekdays of the festival before them, some creative activity is also prohibited, while on *Yom Tov* one needs to עצר (halt) from all creative activity.
 
-*The holiday of Passover has seven days. On the first day, all creative activity is prohibited. And then from the second day to the sixth day, called Chol HaMoed, only some creative activity is prohibited. Finally, on the seventh day, all creative activity is prohibited. This is called*עצרת.
+*The holiday of Passover has seven days. On the first day, all creative activity is prohibited. And then from the second day to the sixth day, called Chol HaMoed, only some creative activity is prohibited. Finally, on the seventh day, all creative activity is prohibited. This is called* עצרת.
 
-*Similarly, the Feast of Tabernacles has eight days. On the first day, all creative activity is prohibited. And then from the second day to the seventh day, called Chol HaMoed, only some creative activity is prohibited. Finally, on the eighth day, all creative activity is prohibited. This too is called*עצרת.
+*Similarly, the Feast of Tabernacles has eight days. On the first day, all creative activity is prohibited. And then from the second day to the seventh day, called Chol HaMoed, only some creative activity is prohibited. Finally, on the eighth day, all creative activity is prohibited. This too is called* עצרת.
 
 
 
@@ -18606,7 +18606,7 @@ And this is the reason why the seventh day of Passover and the eighth day of the
 
 The noun **חג** (holiday) is used for the holiday offerings that were sacrificed in the days of the appointed times; it means to say שלמי שמחה (peace-offerings of joy). Thus, New Year’s Day and the Day of Atonement are not called by the name חג anywhere.
 
-*On New Year’s Day and the Day of Atonement, God did not command the Israelites to bring up peace-offerings of joy, only on Passover, the Feast of Weeks, and the Feast of Tabernacles. Therefore, the word*חג*does not pertain to New Year’s Day or the Day of Atonement.*
+*On New Year’s Day and the Day of Atonement, God did not command the Israelites to bring up peace-offerings of joy, only on Passover, the Feast of Weeks, and the Feast of Tabernacles. Therefore, the word* חג *does not pertain to New Year’s Day or the Day of Atonement.*
 
 
 
@@ -18636,7 +18636,7 @@ footnotes:
 
 And we also find שבת to refer to a week.
 
-*Leviticus 23:15 says*וספרתם לכם ממחרת השבת מיום הביאכם את עמר התנופה שבע שבתות תמימת תהיינה*(And you shall count to you from the morrow after the day of rest, from the day that you brought the sheaf of the waving; seven weeks shall there be complete), using the language*ממחרת השבת*for “the morrow after the day of rest” and using the word*שבתות*for “weeks”.*
+*Leviticus 23:15 says* וספרתם לכם ממחרת השבת מיום הביאכם את עמר התנופה שבע שבתות תמימת תהיינה *(And you shall count to you from the morrow after the day of rest, from the day that you brought the sheaf of the waving; seven weeks shall there be complete), using the language* ממחרת השבת *for “the morrow after the day of rest” and using the word* שבתות *for “weeks”.*
 
 
 
@@ -18694,7 +18694,7 @@ footnotes:
 
 And ordinary שמן that is mentioned with respect to thanksgiving offerings⁷⁴⁰ is a *log* (a Biblical measure of liquid volume).
 
-*When the Torah says*שמן זית*(olive oil) with respect to the Menorah, the word*זית*(olive) is superfluous, since according to Rule 549, even if the Torah only had said*שמן*, it would still mean olive oil. The homiletical interpretation is that the extra word*זית*is there to indicate that the olives should be so ripe that oil drips from them while they are still attached to the tree⁷⁴¹.*
+*When the Torah says* שמן זית *(olive oil) with respect to the Menorah, the word* זית *(olive) is superfluous, since according to Rule 549, even if the Torah only had said* שמן*, it would still mean olive oil. The homiletical interpretation is that the extra word* זית *is there to indicate that the olives should be so ripe that oil drips from them while they are still attached to the tree⁷⁴¹.*
 
 footnotes:
 ⁷⁴⁰ Leviticus 7:12.
@@ -18714,7 +18714,7 @@ footnotes:
 
 When it is written מכה נפש בהמה **ישלמנה** (And he that smites a beast mortally shall make it good)⁷⁴², it is in a peculiar language, because the verb שלם (pay) should not have a pronoun referring to the thing which causes the obligation of payment. And the sages of blessed memory give a homiletical interpretation.
 
-*The pronoun of the word***ישלמנה***refers to the thing which causes the obligation of payment, namely the beast that one smites mortally. The homiletical interpretation is that the word **ישלמנה** should be interpreted as meaning “make it good”, meaning that the one who smites the beast mortally shall compensate the owner of the beast whatever he owes⁷⁴³.*
+*The pronoun of the word* **ישלמנה** *refers to the thing which causes the obligation of payment, namely the beast that one smites mortally. The homiletical interpretation is that the word **ישלמנה** should be interpreted as meaning “make it good”, meaning that the one who smites the beast mortally shall compensate the owner of the beast whatever he owes⁷⁴³.*
 
 footnotes:
 ⁷⁴² Leviticus 24:18.
@@ -19054,7 +19054,7 @@ footnotes:
 
 And it is typical for the language to say יצא לחפשי (he shall go out free)⁷⁵⁴ or לחפשי ישלחנו (he shall let him go free)⁷⁵⁵. And the language **חופשה** לא ניתן לה (nor was freedom given to her)⁷⁵⁶, is talking about a bill of release.
 
-*According to the sages of blessed memory, the reason why Leviticus 13:9 says*נגע צרעת כי תהיה באדם*(When the plague of leprosy in a man) instead of אדם כי יהיה בו נגע צרעת is to teach that the law applies even when the plague is all over a man⁷⁵⁷.*
+*According to the sages of blessed memory, the reason why Leviticus 13:9 says*נגע צרעת כי תהיה באדם *(When the plague of leprosy in a man) instead of אדם כי יהיה בו נגע צרעת is to teach that the law applies even when the plague is all over a man⁷⁵⁷.*
 
 footnotes:
 ⁷⁵⁴ Exodus 21:2.
@@ -19126,11 +19126,11 @@ Not so with the language **נגד** (against), as it does not indicate something
 
 And the word **מול** (facing) indicates the area adjacent to something, something that is close to it and “sees” it.
 
-*Exodus 25:27 says,*לעמת המסגרת תהיין הטבעת לבתים לבדים לשאת את השלחן*(Close by the border shall the rings be, for places for the staves to bear the table), using the word לעומת for “close by”.*
+*Exodus 25:27 says,* לעמת המסגרת תהיין הטבעת לבתים לבדים לשאת את השלחן *(Close by the border shall the rings be, for places for the staves to bear the table), using the word לעומת for “close by”.*
 
-*Genesis 31:37 says,*כי מששת את כל כלי מה מצאת מכל כלי ביתך שים כה נגד אחי ואחיך ויוכיחו בין שנינו*(Whereas you have felt about all my stuff, what have you found of all your household stuff? Set it here before my brethren and your brethren, that they may judge betwixt us two), using the word נגד for “before”.*
+*Genesis 31:37 says,* כי מששת את כל כלי מה מצאת מכל כלי ביתך שים כה נגד אחי ואחיך ויוכיחו בין שנינו *(Whereas you have felt about all my stuff, what have you found of all your household stuff? Set it here before my brethren and your brethren, that they may judge betwixt us two), using the word נגד for “before”.*
 
-*Leviticus 5:8 says,*והביא אתם אל הכהן והקריב את אשר לחטאת ראשונה ומלק את ראשו ממול ערפו ולא יבדיל*(And he shall bring them to the priest, who shall offer that which is for the sin-offering first, and pinch off its head close by its neck, but shall not divide it asunder), using the word ממול for “close by”.*
+*Leviticus 5:8 says,* והביא אתם אל הכהן והקריב את אשר לחטאת ראשונה ומלק את ראשו ממול ערפו ולא יבדיל *(And he shall bring them to the priest, who shall offer that which is for the sin-offering first, and pinch off its head close by its neck, but shall not divide it asunder), using the word ממול for “close by”.*
 
 
 
@@ -19555,9 +19555,9 @@ And if a verb comes on a primary matter, it will be the same situation in revers
 
 There is a difference between the language **מלבד הרעב הראשון** (beside the first famine)⁷⁶⁰ and the language **לבד מערי הפרזי** (beside the unwalled towns)⁷⁶¹: Any place where it is possible to err and think that a matter is included in a statement, but it means to say that it is not included in the statement – it will say **לבד מן**. But in a place where it is impossible to err and think that a matter is included a statement and it only intends to inform that it is מלבד (in addition to), which says that it was more of a particular matter – it will say the word מלבד.
 
-*Genesis 26:1 says,*ויהי רעב בארץ מלבד הרעב הראשון אשר היה בימי אברהם וילך יצחק אל אבימלך מלך פלשתים גררה*(And there was a famine in the land, beside the first famine that was in the days of Abraham. And Isaac went to Abimelech king of the Philistines to Gerar), using the word **מלבד** (beside) to inform that the famine in the land in the days of Isaac was in addition to the first famine that was in the days of Abraham.*
+*Genesis 26:1 says,*ויהי רעב בארץ מלבד הרעב הראשון אשר היה בימי אברהם וילך יצחק אל אבימלך מלך פלשתים גררה *(And there was a famine in the land, beside the first famine that was in the days of Abraham. And Isaac went to Abimelech king of the Philistines to Gerar), using the word **מלבד** (beside) to inform that the famine in the land in the days of Isaac was in addition to the first famine that was in the days of Abraham.*
 
-*Deuteronomy 3:5 says,*כל אלה ערים בצרות חומה גבהה דלתים ובריח לבד מערי הפרזי הרבה מאד*(All these were fortified cities, with high walls, gates, and bars; beside the unwalled towns a great many), using the word **לבד** (beside) to say that one should not err and think the Torah is including the unwalled towns⁷⁶².*
+*Deuteronomy 3:5 says,* כל אלה ערים בצרות חומה גבהה דלתים ובריח לבד מערי הפרזי הרבה מאד *(All these were fortified cities, with high walls, gates, and bars; beside the unwalled towns a great many), using the word **לבד** (beside) to say that one should not err and think the Torah is including the unwalled towns⁷⁶².*
 
 footnotes:
 ⁷⁶⁰ Genesis 26:1.
@@ -19580,9 +19580,9 @@ There is a difference between **והלאה** (and thenceforth) and **ומעלה*
 
 *The Malbim is referring to the following:*
 
-*Leviticus 22:27 says,*שור או כשב או עז כי יולד והיה שבעת ימים תחת אמו ומיום השמיני והלאה ירצה לקרבן אשה ליהוה*(When a bullock, or a sheep, or a goat, is brought forth, then it shall be seven days under the dam; but from the eighth day and thenceforth it may be accepted for an offering made by fire to the LORD), and uses the word*והלאה*(and thenceforth), so it includes the eighth day.*
+*Leviticus 22:27 says,*שור או כשב או עז כי יולד והיה שבעת ימים תחת אמו ומיום השמיני והלאה ירצה לקרבן אשה ליהוה *(When a bullock, or a sheep, or a goat, is brought forth, then it shall be seven days under the dam; but from the eighth day and thenceforth it may be accepted for an offering made by fire to the LORD), and uses the word* והלאה *(and thenceforth), so it includes the eighth day.*
 
-*Also Leviticus 27:7 says,*ואם מבן ששים שנה ומעלה אם זכר והיה ערכך חמשה עשר שקל ולנקבה עשרה שקלים*(And if it be from sixty years old and upward: if it be a male, then your valuation shall be fifteen shekels, and for the female ten shekels), and uses the word*ומעלה*(and upward), so it does not include the sixtieth year.*
+*Also Leviticus 27:7 says,* ואם מבן ששים שנה ומעלה אם זכר והיה ערכך חמשה עשר שקל ולנקבה עשרה שקלים *(And if it be from sixty years old and upward: if it be a male, then your valuation shall be fifteen shekels, and for the female ten shekels), and uses the word* ומעלה *(and upward), so it does not include the sixtieth year.*
 
 
 
@@ -19828,9 +19828,9 @@ The grammarians write that there is an instance of the word **או** (or) where 
 
 And moreover, when it is written או כי ישוב הבשר החי (But if the raw flesh again be turned into white)⁷⁶⁶, Rabbi Avraham ibn Ezra and the commentators are challenged – the sages of blessed memory explain that it comes to inform that it is not an absolute condition but only a possibility and that they mean to say *anytime* it is turned into white; this is the meaning of the word או, that it comes to inform of a division or a possibility.
 
-*Leviticus 13:12-17 says,*ואם פרוח תפרח הצרעת בעור וכסתה הצרעת את כל עור הנגע מראשו ועד רגליו לכל מראה עיני הכהן. וראה הכהן והנה כסתה הצרעת את כל בשרו וטהר את הנגע כלו הפך לבן טהור הוא. וביום הראות בו בשר חי יטמא. וראה הכהן את הבשר החי וטמאו הבשר החי טמא הוא צרעת הוא. או כי ישוב הבשר החי ונהפך ללבן ובא אל הכהן. וראהו הכהן והנה נהפך הנגע ללבן וטהר הכהן את הנגע טהור הוא.*(**And if** the leprosy break out abroad in the skin, and the leprosy cover all the skin of him that has the plague from his head even to his feet, as far as appears to the priest; then the priest shall look; and, behold, if the leprosy have covered all his flesh, he shall pronounce him clean that has the plague; it is all turned white: he is clean. But whensoever raw flesh appears in him, he shall be unclean. And the priest shall look on the raw flesh, and pronounce him unclean; the raw flesh is unclean: it is leprosy. **But if** the raw flesh again be turned into white, then he shall come to the priest; and the priest shall look on him; and, behold, if the plague be turned into white, then the priest shall pronounce him clean that has the plague: he is clean), using the word*ואם*for “And if” at the beginning and the word*או כי*for “But if”.*
+*Leviticus 13:12-17 says,* ואם פרוח תפרח הצרעת בעור וכסתה הצרעת את כל עור הנגע מראשו ועד רגליו לכל מראה עיני הכהן. וראה הכהן והנה כסתה הצרעת את כל בשרו וטהר את הנגע כלו הפך לבן טהור הוא. וביום הראות בו בשר חי יטמא. וראה הכהן את הבשר החי וטמאו הבשר החי טמא הוא צרעת הוא. או כי ישוב הבשר החי ונהפך ללבן ובא אל הכהן. וראהו הכהן והנה נהפך הנגע ללבן וטהר הכהן את הנגע טהור הוא. *(**And if** the leprosy break out abroad in the skin, and the leprosy cover all the skin of him that has the plague from his head even to his feet, as far as appears to the priest; then the priest shall look; and, behold, if the leprosy have covered all his flesh, he shall pronounce him clean that has the plague; it is all turned white: he is clean. But whensoever raw flesh appears in him, he shall be unclean. And the priest shall look on the raw flesh, and pronounce him unclean; the raw flesh is unclean: it is leprosy. **But if** the raw flesh again be turned into white, then he shall come to the priest; and the priest shall look on him; and, behold, if the plague be turned into white, then the priest shall pronounce him clean that has the plague: he is clean), using the word* ואם *for “And if” at the beginning and the word* או כי *for “But if”.*
 
-*According to the Malbim, if instead of saying*או כי*, the Torah had said*ואם*, then it would be an absolute condition and it would only be known from this that if it turns into white afterwards then he will be clean, but one might also conclude that then he will be clean forever and if afterwards it is revealed to be raw flesh, he will not become unclean since it had already turned to white. The language*או *teaches otherwise⁷⁶⁷.*
+*According to the Malbim, if instead of saying* או כי*, the Torah had said* ואם*, then it would be an absolute condition and it would only be known from this that if it turns into white afterwards then he will be clean, but one might also conclude that then he will be clean forever and if afterwards it is revealed to be raw flesh, he will not become unclean since it had already turned to white. The language*או *teaches otherwise⁷⁶⁷.*
 
 footnotes:
 ⁷⁶⁶ Leviticus 13:16.
@@ -19875,9 +19875,9 @@ The word **אף** (even) always teaches about a matter that is a novelty relativ
 
 The word **אך** indicates a limitation in the second sentence; it means to say in the sentence where the word אך comes. And nevertheless, it is different than the word **רק**, which excludes a matter from the previous sentence.
 
-*Deuteronomy 12:15-16 says,*רק בכל אות נפשך תזבח ואכלת בשר כברכת יהוה אלהיך אשר נתן לך בכל שעריך הטמא והטהור יאכלנו כצבי וכאיל. רק הדם לא תאכלו על הארץ תשפכנו כמים*(Notwithstanding you may kill and eat flesh within all your gates, after all the desire of your soul, according to the blessing of the LORD your God which He has given you; the unclean and the clean may eat thereof, as of the gazelle, and as of the hart. Only you shall not eat the blood), using the word*רק*to mean “only”. Here, blood is excluded from the previous sentence as being permissible to eat.*
+*Deuteronomy 12:15-16 says,*רק בכל אות נפשך תזבח ואכלת בשר כברכת יהוה אלהיך אשר נתן לך בכל שעריך הטמא והטהור יאכלנו כצבי וכאיל. רק הדם לא תאכלו על הארץ תשפכנו כמים *(Notwithstanding you may kill and eat flesh within all your gates, after all the desire of your soul, according to the blessing of the LORD your God which He has given you; the unclean and the clean may eat thereof, as of the gazelle, and as of the hart. Only you shall not eat the blood), using the word* רק *to mean “only”. Here, blood is excluded from the previous sentence as being permissible to eat.*
 
-*Leviticus 11:3-4 says,*כל מפרסת פרסה ושסעת שסע פרסת מעלת גרה בבהמה אתה תאכלו. אך את זה לא תאכלו ממעלי הגרה וממפריסי הפרסה את הגמל כי מעלה גרה הוא ופרסה איננו מפריס טמא הוא לכם*(Whatsoever parts the hoof, and is wholly cloven-footed, and chews the cud, among the beasts, that may you eat. Nevertheless these shall you not eat of them that only chew the cud, or of them that only part the hoof: the camel, because he chews the cud but parts not the hoof, he is unclean to you), using the word*אך*to mean “nevertheless”, which is used to teach that one cannot eat of any type of animal which does not satisfy all of the criteria listed in the first sentence. The camel does not satisfy all of these criteria, since it does not have split hooves, even though it chews its cud⁷⁶⁸.*
+*Leviticus 11:3-4 says,*כל מפרסת פרסה ושסעת שסע פרסת מעלת גרה בבהמה אתה תאכלו. אך את זה לא תאכלו ממעלי הגרה וממפריסי הפרסה את הגמל כי מעלה גרה הוא ופרסה איננו מפריס טמא הוא לכם *(Whatsoever parts the hoof, and is wholly cloven-footed, and chews the cud, among the beasts, that may you eat. Nevertheless these shall you not eat of them that only chew the cud, or of them that only part the hoof: the camel, because he chews the cud but parts not the hoof, he is unclean to you), using the word* אך *to mean “nevertheless”, which is used to teach that one cannot eat of any type of animal which does not satisfy all of the criteria listed in the first sentence. The camel does not satisfy all of these criteria, since it does not have split hooves, even though it chews its cud⁷⁶⁸.*
 
 footnotes:
 ⁷⁶⁸ Malbim, HaTorah v’HaMitzvah Shemini 68.
@@ -19896,9 +19896,9 @@ footnotes:
 
 A warning about the consequence of an action is sometimes indicated with the word **פן** (lest) (ולא תגעו בו פן תמותון - neither shall you touch it, lest you die⁷⁶⁹) and sometimes with the word **לא** – (ושמרתם..ולא יהיה קצת). And after investigation, one finds that the word פן is usually correct with a warning not to do something, while the word לא comes with a warning that one is obligated to do something. And if the consequence of the action obligates on its own – it will use the word לא. And if it does not obligate on its own, it will use the word פן.
 
-*An example of the consequence of an action obligating on its own is if one is about to die and he is given a way to avoid death by performing a certain action. Then it will use the word*לא.
+*An example of the consequence of an action obligating on its own is if one is about to die and he is given a way to avoid death by performing a certain action. Then it will use the word* לא.
 
-*And an example of the consequence of an action not obligating on its own is if one does not do as he is commanded, he will die. Then it will use the word*פן*⁷⁷⁰.*
+*And an example of the consequence of an action not obligating on its own is if one does not do as he is commanded, he will die. Then it will use the word* פן*⁷⁷⁰.*
 
 footnotes:
 ⁷⁶⁹ Genesis 3:3.
@@ -19918,11 +19918,11 @@ footnotes:
 
 The word **לכם** (to/for you, plural) teaches about the benefit (as mentioned in Rule 459) or about the need for an item. Or it comes to exclude others.
 
-*Leviticus 11:8 says,*מבשרם לא תאכלו ובנבלתם לא תגעו טמאים הם לכם *(Of their flesh you shall not eat, and their carcasses you shall not touch; they are unclean to you), using the word*לכם*for “to you”. According to Sifra, this implies that they are permitted for benefit.*
+*Leviticus 11:8 says,*מבשרם לא תאכלו ובנבלתם לא תגעו טמאים הם לכם *(Of their flesh you shall not eat, and their carcasses you shall not touch; they are unclean to you), using the word* לכם *for “to you”. According to Sifra, this implies that they are permitted for benefit.*
 
-*Leviticus 11:38 says,*וכי יתן מים על זרע ונפל מנבלתם עליו טמא הוא לכם *(But if water be put upon the seed, and aught of their carcass fall thereon, it is unclean to you), using the word*לכם*for “to you”. According to Sifra, this implies that anything that is for one’s needs will be unclean.*
+*Leviticus 11:38 says,*וכי יתן מים על זרע ונפל מנבלתם עליו טמא הוא לכם *(But if water be put upon the seed, and aught of their carcass fall thereon, it is unclean to you), using the word* לכם *for “to you”. According to Sifra, this implies that anything that is for one’s needs will be unclean.*
 
-*Leviticus 25:6 says,*והיתה שבת הארץ לכם לאכלה לך *(And the sabbath-produce of the land shall be for food for you) using the word*לך*for “for you”. According to Sifra, this implies “but not for others”.*
+*Leviticus 25:6 says,*והיתה שבת הארץ לכם לאכלה לך *(And the sabbath-produce of the land shall be for food for you) using the word* לך *for “for you”. According to Sifra, this implies “but not for others”.*
 
 
 
@@ -19985,7 +19985,7 @@ The word **והיה** (and it shall be) that comes in a conditional statement ab
 
 The prefix letter ל that is after the word והיה in a place that does not indicate the changing of one thing to another teaches that it has been established to such and such matter.
 
-*Leviticus 13:2 says,*אדם כי יהיה בעור בשרו שאת או ספחת או בהרת והיה בעור בשרו לנגע צרעת והובא אל אהרן הכהן או אל אחד מבניו הכהנים*(When a man shall have in the skin of his flesh a rising, or a scab, or a bright spot, and it become in the skin of his flesh the plague of leprosy, then he shall be brought to Aaron the priest, or to one of his sons the priests), using the word והיה for “and it become” and the word לנגע for “the plague”. This means that the plague of leprosy has been established to be in the skin of his flesh, in accordance with Rule 597⁷⁷².*
+*Leviticus 13:2 says,*אדם כי יהיה בעור בשרו שאת או ספחת או בהרת והיה בעור בשרו לנגע צרעת והובא אל אהרן הכהן או אל אחד מבניו הכהנים *(When a man shall have in the skin of his flesh a rising, or a scab, or a bright spot, and it become in the skin of his flesh the plague of leprosy, then he shall be brought to Aaron the priest, or to one of his sons the priests), using the word והיה for “and it become” and the word לנגע for “the plague”. This means that the plague of leprosy has been established to be in the skin of his flesh, in accordance with Rule 597⁷⁷².*
 
 footnotes:
 ⁷⁷² Malbim, HaTorah v’HaMitzvah Tazria 41.
@@ -20020,7 +20020,7 @@ The word **ויהי** (and there was) teaches that whatever action that was writ
 
 The pronoun**ההוא** (that) always comes to makes things precise. And it is interpreted that one’s sin cannnot be unwilling, unintentional, or mistaken; or it comes to limit.
 
-*When Leviticus 7:20 says,*והנפש אשר תאכל בשר מזבח השלמים אשר ליהוה וטמאתו עליו ונכרתה הנפש ההוא מעמיה*(But the soul that eats of the flesh of the sacrifice of peace-offerings, that pertain to the LORD, having his uncleanness upon him, that soul shall be cut off from his people), it uses the language*הנפש ההוא*(that soul). The Malbim is referring to this when he claims that the sin cannnot be unwilling, unintentional, or mistaken⁷⁷³.*
+*When Leviticus 7:20 says,*והנפש אשר תאכל בשר מזבח השלמים אשר ליהוה וטמאתו עליו ונכרתה הנפש ההוא מעמיה *(But the soul that eats of the flesh of the sacrifice of peace-offerings, that pertain to the LORD, having his uncleanness upon him, that soul shall be cut off from his people), it uses the language* הנפש ההוא *(that soul). The Malbim is referring to this when he claims that the sin cannnot be unwilling, unintentional, or mistaken⁷⁷³.*
 
 *And when Leviticus 17:3-4 says,איש איש מבית ישראל אשר ישחט שור או כשב או עז במחנה או אשר ישחט מחוץ למחנה. ואל פתח אהל מועד לא הביאו להקריב קרבן ליהוה לפני משכן יהוה דם יחשב לאיש ההוא דם שפך ונכרת האיש ההוא מקרב עמו. (What man soever there be of the house of Israel, that kills an ox, or lamb, or goat, in the camp, or that kills it without the camp, and has not brought it to the door of the tent of meeting, to present it as an offering to the LORD before the tabernacle of the LORD, blood shall be imputed to that man; he has shed blood; and that man shall be cut off from among his people), it uses the language האיש ההוא (that man). The Malbim is also referring to this when he claims that the sin cannnot be unwilling, unintentional, or mistaken⁷⁷⁴.*
 
@@ -20143,11 +20143,11 @@ footnotes:
 
 And there is an instance in the Scripture in which the prefix **ו** is missing.
 
-*Leviticus 10:8-9 says,*וידבר יהוה אל אהרן לאמר יין ושכר אל תשת אתה ובניך אתך בבאכם אל אהל מועד ולא תמתו חקת עולם לדרתיכם*(And the LORD spoke to Aaron, saying: Drink no wine nor strong drink, you, nor your sons with you, when you go into the tent of meeting, that you die not; it shall be a statute forever throughout your generation), using the words*יין ושכר אל תשת*for “Drink no wine nor strong drink”. The prefix*ו*clarifies that they should not drink wine as one drinks a strong drink, by way of intoxication.*
+*Leviticus 10:8-9 says,*וידבר יהוה אל אהרן לאמר יין ושכר אל תשת אתה ובניך אתך בבאכם אל אהל מועד ולא תמתו חקת עולם לדרתיכם *(And the LORD spoke to Aaron, saying: Drink no wine nor strong drink, you, nor your sons with you, when you go into the tent of meeting, that you die not; it shall be a statute forever throughout your generation), using the words* יין ושכר אל תשת *for “Drink no wine nor strong drink”. The prefix* ו *clarifies that they should not drink wine as one drinks a strong drink, by way of intoxication.*
 
-*Leviticus 13:10 says,*וראה הכהן והנה שאת לבנה בעור והיא הפכה שער לבן ומחית בשר חי בשאת*(And the priest shall look, and, behold, if there be a white rising in the skin, and it have turned the hair white, and there be quick raw flesh in the rising), where it uses the language*הפכה שער לבן*for “turned the hair white” and the prefix ו comes on ומחית בשר חי (and there be quick raw flesh in the rising). In this case, the prefix*ו*compares – just as “turned the hair white” implies enough space for at least two hairs, so too “quick raw flesh in the rising” implies enough space for at least two hairs.*
+*Leviticus 13:10 says,* וראה הכהן והנה שאת לבנה בעור והיא הפכה שער לבן ומחית בשר חי בשאת *(And the priest shall look, and, behold, if there be a white rising in the skin, and it have turned the hair white, and there be quick raw flesh in the rising), where it uses the language* הפכה שער לבן*for “turned the hair white” and the prefix ו comes on ומחית בשר חי (and there be quick raw flesh in the rising). In this case, the prefix* ו *compares – just as “turned the hair white” implies enough space for at least two hairs, so too “quick raw flesh in the rising” implies enough space for at least two hairs.*
 
-*Leviticus 6:13 says,*זה קרבן אהרן ובניו אשר יקריבו ליהוה ביום המשח אתו עשירת האפה סלת מנחה תמיד מחציתה בבקר ומחציתה בערב *(This is the offering of Aaron and of his sons, which they shall offer to the LORD in the day when he is anointed: the tenth part of an ephah of fine flour for a meal-offering perpetually, half of it in the morning, and half thereof in the evening), using the words מנחה תמיד for “a meal-offering perpetually”. However, it is interpreted as*ומנחה תמיד*; the prefix*ו*is missing.*
+*Leviticus 6:13 says,*זה קרבן אהרן ובניו אשר יקריבו ליהוה ביום המשח אתו עשירת האפה סלת מנחה תמיד מחציתה בבקר ומחציתה בערב *(This is the offering of Aaron and of his sons, which they shall offer to the LORD in the day when he is anointed: the tenth part of an ephah of fine flour for a meal-offering perpetually, half of it in the morning, and half thereof in the evening), using the words מנחה תמיד for “a meal-offering perpetually”. However, it is interpreted as* ומנחה תמיד*; the prefix* ו *is missing.*
 
 
 
@@ -20163,7 +20163,7 @@ And there is an instance in the Scripture in which the prefix **ו** is missing.
 
 There is a difference between the prefix **ל** and the the word **על**: The ל teaches division, while the word על teaches combination. עגלה על שני הנשיאים ושור לאחד (a wagon for every two of the princes and for each one an ox)⁷⁷⁹.
 
-*Numbers 7:3 says,*ויביאו את קרבנם לפני יהוה שש עגלת צב ושני עשר בקר עגלה על שני הנשאים ושור לאחד ויקריבו אותם לפני המשכן*(And they brought their offering before the LORD, six covered wagons, and twelve oxen: a wagon for every two of the princes, and for each one an ox; and they presented them before the tabernacle). The word על teaches that every two of the princes share a wagon (combination), while the prefix ל teaches that each prince gets one ox (division).*
+*Numbers 7:3 says,*ויביאו את קרבנם לפני יהוה שש עגלת צב ושני עשר בקר עגלה על שני הנשאים ושור לאחד ויקריבו אותם לפני המשכן *(And they brought their offering before the LORD, six covered wagons, and twelve oxen: a wagon for every two of the princes, and for each one an ox; and they presented them before the tabernacle). The word על teaches that every two of the princes share a wagon (combination), while the prefix ל teaches that each prince gets one ox (division).*
 
 footnotes:
 ⁷⁷⁹ Numbers 7:3.
@@ -20402,13 +20402,13 @@ And moreover, in a place where the direct object is known but is missing the wor
 
 And in a place where it is proper for the word את or any preposition to be but it is missing, there will be an explanation, as is desired. And thus, when it is written three times וסמך ידו (and he shall lay his hand) without the word את, the sages give three homiletical interpretations, as if it were written וסמך בידו. And the same applies for all situations like this.
 
-*There are three places in the Torah where it is written וסמך ידו without the word*את:
+*There are three places in the Torah where it is written וסמך ידו without the word* את:
 
-*Leviticus 1:4 –*וסמך ידו על ראש העלה ונרצה לו לכפר עליו*(And he shall lay his hand upon the head of the burnt-offering; and it shall be accepted for him to make atonement for him).*
+*Leviticus 1:4 –* וסמך ידו על ראש העלה ונרצה לו לכפר עליו *(And he shall lay his hand upon the head of the burnt-offering; and it shall be accepted for him to make atonement for him).*
 
-*Leviticus 3:2 –*וסמך ידו על ראש קרבנו ושחטו פתח אהל מועד וזרקו בני אהרן הכהנים את הדם על המזבח סביב*(And he shall lay his hand upon the head of his offering, and kill it at the door of the tent of meeting; and Aaron's sons the priests shall dash the blood against the altar round about).*
+*Leviticus 3:2 –* וסמך ידו על ראש קרבנו ושחטו פתח אהל מועד וזרקו בני אהרן הכהנים את הדם על המזבח סביב *(And he shall lay his hand upon the head of his offering, and kill it at the door of the tent of meeting; and Aaron's sons the priests shall dash the blood against the altar round about).*
 
-*Leviticus 4:24 –*וסמך ידו על ראש השעיר ושחט אתו במקום אשר ישחט את העלה לפני יהוה חטאת הוא*(And he shall lay his hand upon the head of the goat, and kill it in the place where they kill the burnt-offering before the LORD; it is a sin-offering).*
+*Leviticus 4:24 –* וסמך ידו על ראש השעיר ושחט אתו במקום אשר ישחט את העלה לפני יהוה חטאת הוא *(And he shall lay his hand upon the head of the goat, and kill it in the place where they kill the burnt-offering before the LORD; it is a sin-offering).*
 
 *In each of these cases, it means to lay his own hand and to not do it through an intermediary⁷⁸⁹.*
 

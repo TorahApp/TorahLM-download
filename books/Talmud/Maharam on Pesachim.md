@@ -642,8 +642,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/20a:2](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/20a:2)
 
 
-**
-כל** שעה פרק שני :
+**כל** שעה פרק שני :
 
 
 
@@ -1096,8 +1095,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/41b:2](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/41b:2)
 
 
-**
-אלו** עוברין פרק שלישי :
+**אלו** עוברין פרק שלישי :
 
 
 
@@ -1343,8 +1341,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/49a:2](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/49a:2)
 
 
-**
-מקום** שנהגו פרק רביעי :
+**מקום** שנהגו פרק רביעי :
 
 
 
@@ -1498,8 +1495,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/55b:2](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/55b:2)
 
 
-**
-תמיד** נשחט פרק חמישי:
+**תמיד** נשחט פרק חמישי:
 
 
 
@@ -1691,8 +1687,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/64b:2](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/64b:2)
 
 
-**
-אלו** דברים פרק ששי :
+**אלו** דברים פרק ששי :
 
 
 
@@ -1969,8 +1964,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/73a:4](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/73a:4)
 
 
-**
-כיצד** צולין פרק שביעי :
+**כיצד** צולין פרק שביעי :
 
 
 
@@ -2171,8 +2165,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/86b:2](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/86b:2)
 
 
-**
-האשה** פרק שמיני :
+**האשה** פרק שמיני :
 
 
 
@@ -2327,8 +2320,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/92a:3](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/92a:3)
 
 
-**
-מי** שהיה פרק תשיעי :
+**מי** שהיה פרק תשיעי :
 
 
 
@@ -2355,8 +2347,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/93a:3](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/93a:3)
 
 
-**
-ערבי** פסחים פרק עשירי :
+**ערבי** פסחים פרק עשירי :
 
 
 

@@ -27,6 +27,6 @@ Version (He): Friedberg Edition (Segments: 1, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Rebels/r/6:3:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Rebels/r/6:3:1)
 
 
-**יראה**
-**לי שאין נזהר בכך אלא בשם שהוא פלא וכו'.** עי' פר"ח בשם הערוך.
+**יראה** 
+ **לי שאין נזהר בכך אלא בשם שהוא פלא וכו'.** עי' פר"ח בשם הערוך.
 

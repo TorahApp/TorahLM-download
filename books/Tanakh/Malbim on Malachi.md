@@ -848,7 +848,7 @@ Version (En): Trans. Betzalel Avraham Feinstein, 2026 (Segments: 65)
 **ויצאתם ופשתם** היינו שתתפשטו **כעגלי מרבק,** שהם העגלים שמכניסים אותם לדוש התבואה שאוכלים ודשים ברגליהם, ומפרש מה היא הדישה אשר ידושו?:
 
 
-**And you shall go forth and spread out** **like calves of the stall**—the calves brought in to thresh the grain, which eat while treading it beneath their feet. He now explains what they will thresh:
+**And you shall go forth and spread out like calves of the stall**—the calves brought in to thresh the grain, which eat while treading it beneath their feet. He now explains what they will thresh:
 
 
 

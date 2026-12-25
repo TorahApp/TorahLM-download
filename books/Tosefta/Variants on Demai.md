@@ -27,7 +27,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:1)
 
 
-**שבדמיי**| ד א שבדמאי.
+**שבדמיי** | ד א שבדמאי.
 
 
 ###### Variants on Demai 1:1:2
@@ -35,7 +35,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:2)
 
 
-**והרימין**| ד והדימין.
+**והרימין** | ד והדימין.
 
 
 ###### Variants on Demai 1:1:3
@@ -43,7 +43,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:3)
 
 
-**והחוזרדין**| א והעוזרדין.
+**והחוזרדין** | א והעוזרדין.
 
 
 ###### Variants on Demai 1:1:4
@@ -51,7 +51,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:4)
 
 
-**ואם היו משתמרין**| א אם היו משומרין.
+**ואם היו משתמרין** | א אם היו משומרין.
 
 
 ###### Variants on Demai 1:1:5
@@ -59,7 +59,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:5)
 
 
-**שדהו**| כ"ה ד א. ב שדה.
+**שדהו** | כ"ה ד א. ב שדה.
 
 
 ###### Variants on Demai 1:1:6
@@ -67,7 +67,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:6)
 
 
-**פטורין**| ב ופטורין ד פטורה א פטור.
+**פטורין** | ב ופטורין ד פטורה א פטור.
 
 
 ###### Variants on Demai 1:1:7
@@ -75,7 +75,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:7)
 
 
-**יוסה**| ד א יוסי.
+**יוסה** | ד א יוסי.
 
 
 ###### Variants on Demai 1:1:8
@@ -83,7 +83,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:8)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Demai 1:1:9
@@ -91,7 +91,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:9)
 
 
-**שבציפורין חייבות**| א שבציפורי חייבין.
+**שבציפורין חייבות** | א שבציפורי חייבין.
 
 
 ###### Variants on Demai 1:1:10
@@ -99,7 +99,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:10)
 
 
-**מפני**| א חסר.
+**מפני** | א חסר.
 
 
 ###### Variants on Demai 1:1:11
@@ -107,7 +107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:11)
 
 
-**משתמרות**| א משתמרין.
+**משתמרות** | א משתמרין.
 
 
 ###### Variants on Demai 1:1:12
@@ -115,7 +115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:12)
 
 
-**בר'**| ד בר.
+**בר'** | ד בר.
 
 
 ###### Variants on Demai 1:1:13
@@ -123,7 +123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:13)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Demai 1:1:14
@@ -131,7 +131,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:14)
 
 
-**שנמכרות**| ד א הנמכרות.
+**שנמכרות** | ד א הנמכרות.
 
 
 ###### Variants on Demai 1:1:15
@@ -139,7 +139,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:15)
 
 
-**התמרים**| ד התמרות א התמרה.
+**התמרים** | ד התמרות א התמרה.
 
 
 ###### Variants on Demai 1:1:16
@@ -147,7 +147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:16)
 
 
-**וחכמים**| א וחכמ'.
+**וחכמים** | א וחכמ'.
 
 
 ###### Variants on Demai 1:1:17
@@ -155,7 +155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:17)
 
 
-**או'**| ד אומרים א אומ'.
+**או'** | ד אומרים א אומ'.
 
 
 ###### Variants on Demai 1:1:18
@@ -163,7 +163,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:18)
 
 
-**יטילו**| ד יטלו.
+**יטילו** | ד יטלו.
 
 
 ###### Variants on Demai 1:1:19
@@ -171,7 +171,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:1:19)
 
 
-**משייטילו**| ד א משיטילו.
+**משייטילו** | ד א משיטילו.
 
 
 
@@ -182,7 +182,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:2:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:2:1)
 
 
-**חייב**| ב ד סתום.
+**חייב** | ב ד סתום.
 
 
 
@@ -193,7 +193,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:1)
 
 
-**הבכרות**| ד הברכות א הבכורות.
+**הבכרות** | ד הברכות א הבכורות.
 
 
 ###### Variants on Demai 1:3:2
@@ -201,7 +201,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:2)
 
 
-**בגנה**| ד א בגינה.
+**בגנה** | ד א בגינה.
 
 
 ###### Variants on Demai 1:3:3
@@ -209,7 +209,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:3)
 
 
-**בבקעה**| א ובבקעה.
+**בבקעה** | א ובבקעה.
 
 
 ###### Variants on Demai 1:3:4
@@ -217,7 +217,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:4)
 
 
-**פטורות**| ד פטורו'.
+**פטורות** | ד פטורו'.
 
 
 ###### Variants on Demai 1:3:5
@@ -225,7 +225,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:5)
 
 
-**אלו**| א ואילו.
+**אלו** | א ואילו.
 
 
 ###### Variants on Demai 1:3:6
@@ -233,7 +233,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:6)
 
 
-**הבכרות**| ד הברכו' א הבכורות.
+**הבכרות** | ד הברכו' א הבכורות.
 
 
 ###### Variants on Demai 1:3:7
@@ -241,7 +241,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:7)
 
 
-**ישיבו**| ד יושיבו א ישימו.
+**ישיבו** | ד יושיבו א ישימו.
 
 
 ###### Variants on Demai 1:3:8
@@ -249,7 +249,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:8)
 
 
-**שומר**| ד שומ'.
+**שומר** | ד שומ'.
 
 
 ###### Variants on Demai 1:3:9
@@ -257,7 +257,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:9)
 
 
-**הסייפות**| ד הסייפו' א והסייפות.
+**הסייפות** | ד הסייפו' א והסייפות.
 
 
 ###### Variants on Demai 1:3:10
@@ -265,7 +265,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:10)
 
 
-**לעיי**| ד אלעאי א אילעאי.
+**לעיי** | ד אלעאי א אילעאי.
 
 
 ###### Variants on Demai 1:3:11
@@ -273,7 +273,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:11)
 
 
-**או'**| ד אמר. א חסר.
+**או'** | ד אמר. א חסר.
 
 
 ###### Variants on Demai 1:3:12
@@ -281,7 +281,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:12)
 
 
-**משם**| ד א משום.
+**משם** | ד א משום.
 
 
 ###### Variants on Demai 1:3:13
@@ -289,7 +289,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:13)
 
 
-**ליעזר**| ד א אליעזר [א אומ'].
+**ליעזר** | ד א אליעזר [א אומ'].
 
 
 ###### Variants on Demai 1:3:14
@@ -297,7 +297,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:14)
 
 
-**הבכורות**| ד הברכות.
+**הבכורות** | ד הברכות.
 
 
 ###### Variants on Demai 1:3:15
@@ -305,7 +305,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:3:15)
 
 
-**משתמרות**| ב ד סתום.
+**משתמרות** | ב ד סתום.
 
 
 
@@ -316,7 +316,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:1)
 
 
-**דמיי**| ד א הדמאי.
+**דמיי** | ד א הדמאי.
 
 
 ###### Variants on Demai 1:4:2
@@ -324,7 +324,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:2)
 
 
-**שיודע**| א שיוודע (ב"פ).
+**שיודע** | א שיוודע (ב"פ).
 
 
 ###### Variants on Demai 1:4:3
@@ -332,7 +332,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:3)
 
 
-**שהוא**| א חסר, והושלם בגליון.
+**שהוא** | א חסר, והושלם בגליון.
 
 
 ###### Variants on Demai 1:4:4
@@ -340,7 +340,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:4)
 
 
-**(שהוא... שיודע)**| המוקף חסר ד א.
+**(שהוא... שיודע)** | המוקף חסר ד א.
 
 
 ###### Variants on Demai 1:4:5
@@ -348,7 +348,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:5)
 
 
-**שהוא**| א [לך] שהוא.
+**שהוא** | א [לך] שהוא.
 
 
 ###### Variants on Demai 1:4:6
@@ -356,7 +356,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:6)
 
 
-**חזקת**| ד חזק'.
+**חזקת** | ד חזק'.
 
 
 ###### Variants on Demai 1:4:7
@@ -364,7 +364,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:7)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Demai 1:4:8
@@ -372,7 +372,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:8)
 
 
-**עליהן**| א עליהם.
+**עליהן** | א עליהם.
 
 
 ###### Variants on Demai 1:4:9
@@ -380,7 +380,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:9)
 
 
-**דמיי**| ד א דמאי.
+**דמיי** | ד א דמאי.
 
 
 ###### Variants on Demai 1:4:10
@@ -388,7 +388,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:10)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Demai 1:4:11
@@ -396,7 +396,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:11)
 
 
-**בידוע**| ד בידו'.
+**בידוע** | ד בידו'.
 
 
 ###### Variants on Demai 1:4:12
@@ -404,7 +404,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:12)
 
 
-**הפירות**| ד הפירו' א פירות.
+**הפירות** | ד הפירו' א פירות.
 
 
 ###### Variants on Demai 1:4:13
@@ -412,7 +412,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:13)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Demai 1:4:14
@@ -420,7 +420,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:14)
 
 
-**אמ'**| ד אמר א [אם] אמ'.
+**אמ'** | ד אמר א [אם] אמ'.
 
 
 ###### Variants on Demai 1:4:15
@@ -428,7 +428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:15)
 
 
-**מעושרין**| ד א מעושרין [הן].
+**מעושרין** | ד א מעושרין [הן].
 
 
 ###### Variants on Demai 1:4:16
@@ -436,7 +436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:4:16)
 
 
-**שהתיר**| א שהיתיר. ב ד סתום.
+**שהתיר** | א שהיתיר. ב ד סתום.
 
 
 
@@ -447,7 +447,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:5:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:5:1)
 
 
-**שני**| א שיני (ב"פ).
+**שני** | א שיני (ב"פ).
 
 
 ###### Variants on Demai 1:5:2
@@ -455,7 +455,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:5:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:5:2)
 
 
-**ואמ'**| ד ואמר א אמ'.
+**ואמ'** | ד ואמר א אמ'.
 
 
 ###### Variants on Demai 1:5:3
@@ -463,7 +463,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:5:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:5:3)
 
 
-**של**| א משנת.
+**של** | א משנת.
 
 
 ###### Variants on Demai 1:5:4
@@ -471,7 +471,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:5:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:5:4)
 
 
-**נאמן**| ב ד סתום.
+**נאמן** | ב ד סתום.
 
 
 
@@ -482,7 +482,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:1)
 
 
-**פירות**| א חסר.
+**פירות** | א חסר.
 
 
 ###### Variants on Demai 1:6:2
@@ -490,7 +490,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:2)
 
 
-**בשנת**| ד חסר.
+**בשנת** | ד חסר.
 
 
 ###### Variants on Demai 1:6:3
@@ -498,7 +498,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:3)
 
 
-**עני**| כ"ה ד א. ב שני.
+**עני** | כ"ה ד א. ב שני.
 
 
 ###### Variants on Demai 1:6:4
@@ -506,7 +506,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:4)
 
 
-**ואמ'**| ד ואמר.
+**ואמ'** | ד ואמר.
 
 
 ###### Variants on Demai 1:6:5
@@ -514,7 +514,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:5)
 
 
-**של**| ד חסר. א משנת.
+**של** | ד חסר. א משנת.
 
 
 ###### Variants on Demai 1:6:6
@@ -522,7 +522,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:6)
 
 
-**שני**| א שיני.
+**שני** | א שיני.
 
 
 ###### Variants on Demai 1:6:7
@@ -530,7 +530,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:7)
 
 
-**הן**| ד זה.
+**הן** | ד זה.
 
 
 ###### Variants on Demai 1:6:8
@@ -538,7 +538,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:8)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Demai 1:6:9
@@ -546,7 +546,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:9)
 
 
-**שני**| א שיני.
+**שני** | א שיני.
 
 
 ###### Variants on Demai 1:6:10
@@ -554,7 +554,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:10)
 
 
-**ואמ' מעושרין הן נאמן שהפה**| ד ואמר מעשר עני נאמ' שהפ'.
+**ואמ' מעושרין הן נאמן שהפה** | ד ואמר מעשר עני נאמ' שהפ'.
 
 
 ###### Variants on Demai 1:6:11
@@ -562,7 +562,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:6:11)
 
 
-**שהתיר**| א שהיתיר. ב סתום.
+**שהתיר** | א שהיתיר. ב סתום.
 
 
 
@@ -573,7 +573,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:7:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:7:1)
 
 
-**ואמ'**| ד ואמר א וא'.
+**ואמ'** | ד ואמר א וא'.
 
 
 ###### Variants on Demai 1:7:2
@@ -581,7 +581,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:7:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:7:2)
 
 
-**במעשר**| א במעשרות.
+**במעשר** | א במעשרות.
 
 
 ###### Variants on Demai 1:7:3
@@ -589,7 +589,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:7:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:7:3)
 
 
-**בביעור**| ב ד סתום.
+**בביעור** | ב ד סתום.
 
 
 
@@ -600,7 +600,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:1)
 
 
-**בערב**| א במוצאי.
+**בערב** | א במוצאי.
 
 
 ###### Variants on Demai 1:8:2
@@ -608,7 +608,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:2)
 
 
-**ואמ'**| ד ואמר א וא'.
+**ואמ'** | ד ואמר א וא'.
 
 
 ###### Variants on Demai 1:8:3
@@ -616,7 +616,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:3)
 
 
-**מוצאי**| א חסר.
+**מוצאי** | א חסר.
 
 
 ###### Variants on Demai 1:8:4
@@ -624,7 +624,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:4)
 
 
-**מן המעשר**| א ממעשרות.
+**מן המעשר** | א ממעשרות.
 
 
 ###### Variants on Demai 1:8:5
@@ -632,7 +632,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:5)
 
 
-**ופטור**| א חסר.
+**ופטור** | א חסר.
 
 
 ###### Variants on Demai 1:8:6
@@ -640,7 +640,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:6)
 
 
-**מן הביעור**| א ומביעור.
+**מן הביעור** | א ומביעור.
 
 
 ###### Variants on Demai 1:8:7
@@ -648,7 +648,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:7)
 
 
-**שכל**| ד כל ד א [דבר].
+**שכל** | ד כל ד א [דבר].
 
 
 ###### Variants on Demai 1:8:8
@@ -656,7 +656,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:8)
 
 
-**פטורה**| ד פטור'.
+**פטורה** | ד פטור'.
 
 
 ###### Variants on Demai 1:8:9
@@ -664,7 +664,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:8:9)
 
 
-**פטור**| ב סתום.
+**פטור** | ב סתום.
 
 
 
@@ -675,7 +675,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:1)
 
 
-**ארץ**| ד הארץ.
+**ארץ** | ד הארץ.
 
 
 ###### Variants on Demai 1:9:2
@@ -683,7 +683,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:2)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Demai 1:9:3
@@ -691,7 +691,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:3)
 
 
-**חוצה**| ד חוצ'.
+**חוצה** | ד חוצ'.
 
 
 ###### Variants on Demai 1:9:4
@@ -699,7 +699,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:4)
 
 
-**חייבין**| ד [הרי אלו] חייבין.
+**חייבין** | ד [הרי אלו] חייבין.
 
 
 ###### Variants on Demai 1:9:5
@@ -707,7 +707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:5)
 
 
-**פירות**| א ופירות.
+**פירות** | א ופירות.
 
 
 ###### Variants on Demai 1:9:6
@@ -715,7 +715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:6)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Demai 1:9:7
@@ -723,7 +723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:7)
 
 
-**הרי אלו**| א חסר.
+**הרי אלו** | א חסר.
 
 
 ###### Variants on Demai 1:9:8
@@ -731,7 +731,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:8)
 
 
-**וחכמים**| א וחכמ'.
+**וחכמים** | א וחכמ'.
 
 
 ###### Variants on Demai 1:9:9
@@ -739,7 +739,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:9)
 
 
-**או'**| ד אומרים א אומר.
+**או'** | ד אומרים א אומר.
 
 
 ###### Variants on Demai 1:9:10
@@ -747,7 +747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:10)
 
 
-**אף דברים**| א על הדברים.
+**אף דברים** | א על הדברים.
 
 
 ###### Variants on Demai 1:9:11
@@ -755,7 +755,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:11)
 
 
-**האגוזין**| ד האגוזים א אגוזין.
+**האגוזין** | ד האגוזים א אגוזין.
 
 
 ###### Variants on Demai 1:9:12
@@ -763,7 +763,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:12)
 
 
-**ודורמסקניות**| ד והורמסקיניו' א ודורמסקיות.
+**ודורמסקניות** | ד והורמסקיניו' א ודורמסקיות.
 
 
 ###### Variants on Demai 1:9:13
@@ -771,7 +771,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:13)
 
 
-**ופסיליה**| ד חסר. א ופסליא.
+**ופסיליה** | ד חסר. א ופסליא.
 
 
 ###### Variants on Demai 1:9:14
@@ -779,7 +779,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:14)
 
 
-**פטורין**| א פטורים.
+**פטורין** | א פטורים.
 
 
 ###### Variants on Demai 1:9:15
@@ -787,7 +787,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:15)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Demai 1:9:16
@@ -795,7 +795,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:16)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Demai 1:9:17
@@ -803,7 +803,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:9:17)
 
 
-**חכמים**| א חכמ'.
+**חכמים** | א חכמ'.
 
 
 
@@ -814,7 +814,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:1)
 
 
-**המוגירות**| ד המגדת.
+**המוגירות** | ד המגדת.
 
 
 ###### Variants on Demai 1:10:2
@@ -822,7 +822,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:2)
 
 
-**בצידן**| א בצידון.
+**בצידן** | א בצידון.
 
 
 ###### Variants on Demai 1:10:3
@@ -830,7 +830,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:3)
 
 
-**המוגירות**| א המוגרות.
+**המוגירות** | א המוגרות.
 
 
 ###### Variants on Demai 1:10:4
@@ -838,7 +838,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:4)
 
 
-**בצור**| ד בצו'.
+**בצור** | ד בצו'.
 
 
 ###### Variants on Demai 1:10:5
@@ -846,7 +846,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:5)
 
 
-**החמרת**| ד החמר'.
+**החמרת** | ד החמר'.
 
 
 ###### Variants on Demai 1:10:6
@@ -854,7 +854,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:6)
 
 
-**בצידן**| א בצידון.
+**בצידן** | א בצידון.
 
 
 ###### Variants on Demai 1:10:7
@@ -862,7 +862,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:7)
 
 
-**יוסה בי ר'**| ד א יוסי ברבי (א בר').
+**יוסה בי ר'** | ד א יוסי ברבי (א בר').
 
 
 ###### Variants on Demai 1:10:8
@@ -870,7 +870,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:8)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 1:10:9
@@ -878,7 +878,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:9)
 
 
-**המוגירות**| ד המוגורות א המוגרות.
+**המוגירות** | ד המוגורות א המוגרות.
 
 
 ###### Variants on Demai 1:10:10
@@ -886,7 +886,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:10)
 
 
-**בצור**| א בצידון.
+**בצור** | א בצידון.
 
 
 ###### Variants on Demai 1:10:11
@@ -894,7 +894,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:11)
 
 
-**פטור**| ד חסר.
+**פטור** | ד חסר.
 
 
 ###### Variants on Demai 1:10:12
@@ -902,7 +902,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:12)
 
 
-**מחמר**| א מן חמר.
+**מחמר** | א מן חמר.
 
 
 ###### Variants on Demai 1:10:13
@@ -910,7 +910,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:13)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 1:10:14
@@ -918,7 +918,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:14)
 
 
-**חמרת**| א החמרת.
+**חמרת** | א החמרת.
 
 
 ###### Variants on Demai 1:10:15
@@ -926,7 +926,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:15)
 
 
-**חייבת**| ד חייב.
+**חייבת** | ד חייב.
 
 
 ###### Variants on Demai 1:10:16
@@ -934,7 +934,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:16)
 
 
-**וחכמים**| א וחכמ'.
+**וחכמים** | א וחכמ'.
 
 
 ###### Variants on Demai 1:10:17
@@ -942,7 +942,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:17)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Demai 1:10:18
@@ -950,7 +950,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:18)
 
 
-**בחזקתה**| ד בחזקות.
+**בחזקתה** | ד בחזקות.
 
 
 ###### Variants on Demai 1:10:19
@@ -958,7 +958,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:19)
 
 
-**פטורה**| א חסר.
+**פטורה** | א חסר.
 
 
 ###### Variants on Demai 1:10:20
@@ -966,7 +966,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:20)
 
 
-**שתיודע**| א שתיוודע.
+**שתיודע** | א שתיוודע.
 
 
 ###### Variants on Demai 1:10:21
@@ -974,7 +974,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:10:21)
 
 
-**הוא**| ד א היא. ב סתום.
+**הוא** | ד א היא. ב סתום.
 
 
 
@@ -985,7 +985,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:1)
 
 
-**בקסרי**| א בציפורי.
+**בקסרי** | א בציפורי.
 
 
 ###### Variants on Demai 1:11:2
@@ -993,7 +993,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:2)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Demai 1:11:3
@@ -1001,7 +1001,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:3)
 
 
-**כופת**| ד כיפת.
+**כופת** | ד כיפת.
 
 
 ###### Variants on Demai 1:11:4
@@ -1009,7 +1009,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:4)
 
 
-**הישוב**| ד חיישוב.
+**הישוב** | ד חיישוב.
 
 
 ###### Variants on Demai 1:11:5
@@ -1017,7 +1017,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:5)
 
 
-**וכופת**| ד וכיפת.
+**וכופת** | ד וכיפת.
 
 
 ###### Variants on Demai 1:11:6
@@ -1025,7 +1025,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:6)
 
 
-**אנטיפטרס**| ד אנטיפרס.
+**אנטיפטרס** | ד אנטיפרס.
 
 
 ###### Variants on Demai 1:11:7
@@ -1033,7 +1033,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:7)
 
 
-**פטרוס**| ד פטרים א פטריס.
+**פטרוס** | ד פטרים א פטריס.
 
 
 ###### Variants on Demai 1:11:8
@@ -1041,7 +1041,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:8)
 
 
-**דמיי**| ד א דמאי.
+**דמיי** | ד א דמאי.
 
 
 ###### Variants on Demai 1:11:9
@@ -1049,7 +1049,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:9)
 
 
-**רבותינו אמרו**| א אמרו רבותינו.
+**רבותינו אמרו** | א אמרו רבותינו.
 
 
 ###### Variants on Demai 1:11:10
@@ -1057,7 +1057,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:10)
 
 
-**הכותיים**| ד הכותים א כותיים.
+**הכותיים** | ד הכותים א כותיים.
 
 
 ###### Variants on Demai 1:11:11
@@ -1065,7 +1065,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:11)
 
 
-**התבואה**| א תבואה.
+**התבואה** | א תבואה.
 
 
 ###### Variants on Demai 1:11:12
@@ -1073,7 +1073,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:12)
 
 
-**והקטנית**| ד והקטניות א וקיטנית.
+**והקטנית** | ד והקטניות א וקיטנית.
 
 
 ###### Variants on Demai 1:11:13
@@ -1081,7 +1081,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:13)
 
 
-**דמיי**| ד א דמאי.
+**דמיי** | ד א דמאי.
 
 
 ###### Variants on Demai 1:11:14
@@ -1089,7 +1089,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:14)
 
 
-**שחזקתן מהר המלך שהן**| ד שהן של ישראל. א חסר.
+**שחזקתן מהר המלך שהן** | ד שהן של ישראל. א חסר.
 
 
 ###### Variants on Demai 1:11:15
@@ -1097,7 +1097,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:15)
 
 
-**משתמשין**| א שמשתמשות.
+**משתמשין** | א שמשתמשות.
 
 
 ###### Variants on Demai 1:11:16
@@ -1105,7 +1105,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:11:16)
 
 
-**ודאי**| ד סתום.
+**ודאי** | ד סתום.
 
 
 
@@ -1116,7 +1116,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:1)
 
 
-**אוצר**| ד אוצ'.
+**אוצר** | ד אוצ'.
 
 
 ###### Variants on Demai 1:12:2
@@ -1124,7 +1124,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:2)
 
 
-**שישראל**| ד א של ישראל.
+**שישראל** | ד א של ישראל.
 
 
 ###### Variants on Demai 1:12:3
@@ -1132,7 +1132,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:3)
 
 
-**וגוים**| ד וגוי'.
+**וגוים** | ד וגוי'.
 
 
 ###### Variants on Demai 1:12:4
@@ -1140,7 +1140,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:4)
 
 
-**לתוכו**| א בו.
+**לתוכו** | א בו.
 
 
 ###### Variants on Demai 1:12:5
@@ -1148,7 +1148,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:5)
 
 
-**ואם רוב ישראל**| א אם רוב ישר'.
+**ואם רוב ישראל** | א אם רוב ישר'.
 
 
 ###### Variants on Demai 1:12:6
@@ -1156,7 +1156,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:6)
 
 
-**דמאי**| א ודאי.
+**דמאי** | א ודאי.
 
 
 ###### Variants on Demai 1:12:7
@@ -1164,7 +1164,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:7)
 
 
-**ודאי**| א וודאי.
+**ודאי** | א וודאי.
 
 
 ###### Variants on Demai 1:12:8
@@ -1172,7 +1172,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:8)
 
 
-**וחכמים**| א וחכמ'.
+**וחכמים** | א וחכמ'.
 
 
 ###### Variants on Demai 1:12:9
@@ -1180,7 +1180,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:9)
 
 
-**או'**| ד אומרים א אומ'.
+**או'** | ד אומרים א אומ'.
 
 
 ###### Variants on Demai 1:12:10
@@ -1188,7 +1188,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:10)
 
 
-**כולו**| א כולם.
+**כולו** | א כולם.
 
 
 ###### Variants on Demai 1:12:11
@@ -1196,7 +1196,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:11)
 
 
-**וישראל**| ד א וישר'.
+**וישראל** | ד א וישר'.
 
 
 ###### Variants on Demai 1:12:12
@@ -1204,7 +1204,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:12)
 
 
-**מטיל**| ד מטייל.
+**מטיל** | ד מטייל.
 
 
 ###### Variants on Demai 1:12:13
@@ -1212,7 +1212,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:12:13)
 
 
-**דמיי**| ד א דמאי. ד סתום.
+**דמיי** | ד א דמאי. ד סתום.
 
 
 
@@ -1223,7 +1223,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:1)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Demai 1:13:2
@@ -1231,7 +1231,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:2)
 
 
-**יוסה**| ד א יוסי.
+**יוסה** | ד א יוסי.
 
 
 ###### Variants on Demai 1:13:3
@@ -1239,7 +1239,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:3)
 
 
-**במי... אמורים**| ד בד"א א במה... אמו'.
+**במי... אמורים** | ד בד"א א במה... אמו'.
 
 
 ###### Variants on Demai 1:13:4
@@ -1247,7 +1247,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:4)
 
 
-**של**| א חסר (ב"פ).
+**של** | א חסר (ב"פ).
 
 
 ###### Variants on Demai 1:13:5
@@ -1255,7 +1255,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:5)
 
 
-**[אמר... הרוב]**| כ"ה ד. ב א חסר.
+**[אמר... הרוב]** | כ"ה ד. ב א חסר.
 
 
 ###### Variants on Demai 1:13:6
@@ -1263,7 +1263,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:6)
 
 
-**אמרו**| א אמ'.
+**אמרו** | א אמ'.
 
 
 ###### Variants on Demai 1:13:7
@@ -1271,7 +1271,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:7)
 
 
-**אחר**| ד אחרי.
+**אחר** | ד אחרי.
 
 
 ###### Variants on Demai 1:13:8
@@ -1279,7 +1279,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:8)
 
 
-**אוצר**| ד אוצרות.
+**אוצר** | ד אוצרות.
 
 
 ###### Variants on Demai 1:13:9
@@ -1287,7 +1287,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:9)
 
 
-**של**| א חסר.
+**של** | א חסר.
 
 
 ###### Variants on Demai 1:13:10
@@ -1295,7 +1295,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:10)
 
 
-**שלפנים מן**| ד א שלפני.
+**שלפנים מן** | ד א שלפני.
 
 
 ###### Variants on Demai 1:13:11
@@ -1303,7 +1303,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:11)
 
 
-**החומה**| ד מלחמה. א חסר.
+**החומה** | ד מלחמה. א חסר.
 
 
 ###### Variants on Demai 1:13:12
@@ -1311,7 +1311,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:12)
 
 
-**והיה**| ד והיו א היה.
+**והיה** | ד והיו א היה.
 
 
 ###### Variants on Demai 1:13:13
@@ -1319,7 +1319,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:13)
 
 
-**רובו**| ד רובן.
+**רובו** | ד רובן.
 
 
 ###### Variants on Demai 1:13:14
@@ -1327,7 +1327,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:14)
 
 
-**כותים**| א כותיים.
+**כותים** | א כותיים.
 
 
 ###### Variants on Demai 1:13:15
@@ -1335,7 +1335,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:15)
 
 
-**שמטילין**| ד שמטיל א שמיטיל.
+**שמטילין** | ד שמטיל א שמיטיל.
 
 
 ###### Variants on Demai 1:13:16
@@ -1343,7 +1343,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:16)
 
 
-**בו**| א לתוכו.
+**בו** | א לתוכו.
 
 
 ###### Variants on Demai 1:13:17
@@ -1351,7 +1351,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:17)
 
 
-**רגב**| ד א דנב.
+**רגב** | ד א דנב.
 
 
 ###### Variants on Demai 1:13:18
@@ -1359,7 +1359,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:13:18)
 
 
-**חשבון**| ב ד סתום.
+**חשבון** | ב ד סתום.
 
 
 
@@ -1370,7 +1370,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:1)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Demai 1:14:2
@@ -1378,7 +1378,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:2)
 
 
-**קבוסאי**| א קופסאי.
+**קבוסאי** | א קופסאי.
 
 
 ###### Variants on Demai 1:14:3
@@ -1386,7 +1386,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:3)
 
 
-**ימיי**| ד ימי.
+**ימיי** | ד ימי.
 
 
 ###### Variants on Demai 1:14:4
@@ -1394,7 +1394,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:4)
 
 
-**המקרא**| ד מקרא א הפסוק.
+**המקרא** | ד מקרא א הפסוק.
 
 
 ###### Variants on Demai 1:14:5
@@ -1402,7 +1402,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:5)
 
 
-**והזה**| א והיזה.
+**והזה** | א והיזה.
 
 
 ###### Variants on Demai 1:14:6
@@ -1410,7 +1410,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:6)
 
 
-**הטהור**| פ הטהר.
+**הטהור** | פ הטהר.
 
 
 ###### Variants on Demai 1:14:7
@@ -1418,7 +1418,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:7)
 
 
-**מצאתיו**| ד מצא ידיו.
+**מצאתיו** | ד מצא ידיו.
 
 
 ###### Variants on Demai 1:14:8
@@ -1426,7 +1426,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:8)
 
 
-**של**| א חסר.
+**של** | א חסר.
 
 
 ###### Variants on Demai 1:14:9
@@ -1434,7 +1434,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:9)
 
 
-**יבנה**| ד יבנ' ד א [בלבד].
+**יבנה** | ד יבנ' ד א [בלבד].
 
 
 ###### Variants on Demai 1:14:10
@@ -1442,7 +1442,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:10)
 
 
-**ומאוצרה של יבנה למדתי**| א ומאוצר יבנה מצאתי.
+**ומאוצרה של יבנה למדתי** | א ומאוצר יבנה מצאתי.
 
 
 ###### Variants on Demai 1:14:11
@@ -1450,7 +1450,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:11)
 
 
-**אפי'**| ד אפילו. א חסר.
+**אפי'** | ד אפילו. א חסר.
 
 
 ###### Variants on Demai 1:14:12
@@ -1458,7 +1458,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:14:12)
 
 
-**טמאים**| א טמאין.
+**טמאים** | א טמאין.
 
 
 
@@ -1477,7 +1477,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:15:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:15:2)
 
 
-**פירות**| ד פרות.
+**פירות** | ד פרות.
 
 
 ###### Variants on Demai 1:15:3
@@ -1485,7 +1485,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:15:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:15:3)
 
 
-**למכרן**| א למוכרן.
+**למכרן** | א למוכרן.
 
 
 ###### Variants on Demai 1:15:4
@@ -1493,7 +1493,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:15:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:15:4)
 
 
-**ימכרם**| ד ימכרנו.
+**ימכרם** | ד ימכרנו.
 
 
 ###### Variants on Demai 1:15:5
@@ -1501,7 +1501,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:15:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:15:5)
 
 
-**לבהמת אחרים**| א [לא] לבהמת חבירו.
+**לבהמת אחרים** | א [לא] לבהמת חבירו.
 
 
 ###### Variants on Demai 1:15:6
@@ -1509,7 +1509,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:15:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:15:6)
 
 
-**עישר**| ד עוש'. סתום.
+**עישר** | ד עוש'. סתום.
 
 
 
@@ -1520,7 +1520,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:16:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:16:1)
 
 
-**שנפל**| א שנפלו.
+**שנפל** | א שנפלו.
 
 
 ###### Variants on Demai 1:16:2
@@ -1528,7 +1528,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:16:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:16:2)
 
 
-**שנתנו**| ד שנותנו א שניתנו.
+**שנתנו** | ד שנותנו א שניתנו.
 
 
 ###### Variants on Demai 1:16:3
@@ -1536,7 +1536,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:16:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:16:3)
 
 
-**ימכרם**| ד ימכרנ'.
+**ימכרם** | ד ימכרנ'.
 
 
 ###### Variants on Demai 1:16:4
@@ -1544,7 +1544,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:16:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:16:4)
 
 
-**לבהמת אחרים**| א [לא] לבהמת חבירו.
+**לבהמת אחרים** | א [לא] לבהמת חבירו.
 
 
 ###### Variants on Demai 1:16:5
@@ -1552,7 +1552,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:16:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:16:5)
 
 
-**עישר**| ד עשר.
+**עישר** | ד עשר.
 
 
 
@@ -1563,7 +1563,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:17:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:17:1)
 
 
-**משצמחה**| ד [לפני] שצימחה א שצימחה.
+**משצמחה** | ד [לפני] שצימחה א שצימחה.
 
 
 ###### Variants on Demai 1:17:2
@@ -1571,7 +1571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:17:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:17:2)
 
 
-**עד**| א חסר.
+**עד** | א חסר.
 
 
 ###### Variants on Demai 1:17:3
@@ -1579,7 +1579,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:17:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:17:3)
 
 
-**לא צמחה**| ד א שלא צימיחה.
+**לא צמחה** | ד א שלא צימיחה.
 
 
 ###### Variants on Demai 1:17:4
@@ -1587,7 +1587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:17:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:17:4)
 
 
-**וכן**| א חסר.
+**וכן** | א חסר.
 
 
 ###### Variants on Demai 1:17:5
@@ -1595,7 +1595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:17:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:17:5)
 
 
-**מישראל במוצאי**| א מיש' למוצאי. ובגליון. משביע' (כלומר. המלה "מיש'" תוקנה. משביעית).
+**מישראל במוצאי** | א מיש' למוצאי. ובגליון. משביע' (כלומר. המלה "מיש'" תוקנה. משביעית).
 
 
 ###### Variants on Demai 1:17:6
@@ -1603,7 +1603,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:17:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:17:6)
 
 
-**שביעית**| ד שביעי'.
+**שביעית** | ד שביעי'.
 
 
 ###### Variants on Demai 1:17:7
@@ -1611,7 +1611,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:17:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:17:7)
 
 
-**משצמחה... צמחה**| ד א חסר.
+**משצמחה... צמחה** | ד א חסר.
 
 
 ###### Variants on Demai 1:17:8
@@ -1619,7 +1619,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:17:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:17:8)
 
 
-**חושש**| ב ד סתום.
+**חושש** | ב ד סתום.
 
 
 
@@ -1630,7 +1630,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:18:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:18:1)
 
 
-**לוקחין זרע**| א הלוקח לזרע.
+**לוקחין זרע** | א הלוקח לזרע.
 
 
 ###### Variants on Demai 1:18:2
@@ -1638,7 +1638,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:18:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:18:2)
 
 
-**כלה**| ד פתוח.
+**כלה** | ד פתוח.
 
 
 ###### Variants on Demai 1:18:3
@@ -1646,7 +1646,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:18:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:18:3)
 
 
-**ואין**| ד ואי'.
+**ואין** | ד ואי'.
 
 
 ###### Variants on Demai 1:18:4
@@ -1654,7 +1654,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:18:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:18:4)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Demai 1:18:5
@@ -1662,7 +1662,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:18:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:18:5)
 
 
-**צמחה**| ד צימחה א צימיחה.
+**צמחה** | ד צימחה א צימיחה.
 
 
 ###### Variants on Demai 1:18:6
@@ -1670,7 +1670,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:18:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:18:6)
 
 
-**חייב משצמחה**| ד חסר. א חייב משצימחה.
+**חייב משצמחה** | ד חסר. א חייב משצימחה.
 
 
 ###### Variants on Demai 1:18:7
@@ -1678,7 +1678,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:18:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:18:7)
 
 
-**אבד**| ד אבדה. סתום.
+**אבד** | ד אבדה. סתום.
 
 
 
@@ -1689,7 +1689,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:19:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:19:1)
 
 
-**לחיה**| ד א ולחיה.
+**לחיה** | ד א ולחיה.
 
 
 ###### Variants on Demai 1:19:2
@@ -1697,7 +1697,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:19:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:19:2)
 
 
-**ולעופות**| א ולעוף.
+**ולעופות** | א ולעוף.
 
 
 ###### Variants on Demai 1:19:3
@@ -1705,7 +1705,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:19:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:19:3)
 
 
-**הדמיי**| ד א הדמאי. ב ד סתום.
+**הדמיי** | ד א הדמאי. ב ד סתום.
 
 
 
@@ -1716,7 +1716,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:20:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:20:1)
 
 
-**יקשור**| ד יקשור [אדם].
+**יקשור** | ד יקשור [אדם].
 
 
 ###### Variants on Demai 1:20:2
@@ -1724,7 +1724,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:20:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:20:2)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Demai 1:20:3
@@ -1732,7 +1732,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:20:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:20:3)
 
 
-**אם**| ד שאם. א חסר.
+**אם** | ד שאם. א חסר.
 
 
 ###### Variants on Demai 1:20:4
@@ -1740,7 +1740,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:20:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:20:4)
 
 
-**הלכה**| ד אכלה.
+**הלכה** | ד אכלה.
 
 
 ###### Variants on Demai 1:20:5
@@ -1748,7 +1748,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:20:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:20:5)
 
 
-**בהמתו מאליה**| א בהמה מאיליה.
+**בהמתו מאליה** | א בהמה מאיליה.
 
 
 
@@ -1759,7 +1759,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:21:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:21:1)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Demai 1:21:2
@@ -1767,7 +1767,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:21:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:21:2)
 
 
-**עמו**| ד עליה.
+**עמו** | ד עליה.
 
 
 ###### Variants on Demai 1:21:3
@@ -1775,7 +1775,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:21:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:21:3)
 
 
-**שעורין תהא מטיל**| א שעורים תהא מיטיל.
+**שעורין תהא מטיל** | א שעורים תהא מיטיל.
 
 
 ###### Variants on Demai 1:21:4
@@ -1783,7 +1783,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:21:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:21:4)
 
 
-**מטיל**| א מיטיל ד א [לפניה]. ב סתום.
+**מטיל** | א מיטיל ד א [לפניה]. ב סתום.
 
 
 
@@ -1794,7 +1794,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:22:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:22:1)
 
 
-**שאמ'**| ד א שאמר.
+**שאמ'** | ד א שאמר.
 
 
 ###### Variants on Demai 1:22:2
@@ -1802,7 +1802,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:22:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:22:2)
 
 
-**לישראל**| א [לו] לישר'.
+**לישראל** | א [לו] לישר'.
 
 
 ###### Variants on Demai 1:22:3
@@ -1810,7 +1810,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:22:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:22:3)
 
 
-**מכתי**| ד מכתו.
+**מכתי** | ד מכתו.
 
 
 ###### Variants on Demai 1:22:4
@@ -1818,7 +1818,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:22:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:22:4)
 
 
-**בודיי**| ד בודאי א ודאי.
+**בודיי** | ד בודאי א ודאי.
 
 
 ###### Variants on Demai 1:22:5
@@ -1826,7 +1826,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:22:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:22:5)
 
 
-**ובדמיי**| ד ובדמאי א דמאי.
+**ובדמיי** | ד ובדמאי א דמאי.
 
 
 ###### Variants on Demai 1:22:6
@@ -1834,7 +1834,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:22:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:22:6)
 
 
-**משפשפו**| א משפשה.
+**משפשפו** | א משפשה.
 
 
 ###### Variants on Demai 1:22:7
@@ -1842,7 +1842,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:22:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:22:7)
 
 
-**חושש**| ב סתום.
+**חושש** | ב סתום.
 
 
 
@@ -1853,7 +1853,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:23:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:23:1)
 
 
-**טבלה של שייש**| ד טבלא של שיש.
+**טבלה של שייש** | ד טבלא של שיש.
 
 
 ###### Variants on Demai 1:23:2
@@ -1861,7 +1861,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:23:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:23:2)
 
 
-**להתעגיל**| ד א להתעגל.
+**להתעגיל** | ד א להתעגל.
 
 
 ###### Variants on Demai 1:23:3
@@ -1869,7 +1869,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:23:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:23:3)
 
 
-**לישראל**| א לישר'.
+**לישראל** | א לישר'.
 
 
 ###### Variants on Demai 1:23:4
@@ -1877,7 +1877,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:23:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:23:4)
 
 
-**לישב**| ד ליסב.
+**לישב** | ד ליסב.
 
 
 
@@ -1888,7 +1888,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:1)
 
 
-**המוריס**| ד המוריוס א המורייס.
+**המוריס** | ד המוריוס א המורייס.
 
 
 ###### Variants on Demai 1:24:2
@@ -1896,7 +1896,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:2)
 
 
-**לעשות**| ד לעשותו.
+**לעשות** | ד לעשותו.
 
 
 ###### Variants on Demai 1:24:3
@@ -1904,7 +1904,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:3)
 
 
-**אילנתית**| א אלונתית.
+**אילנתית** | א אלונתית.
 
 
 ###### Variants on Demai 1:24:4
@@ -1912,7 +1912,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:4)
 
 
-**וכרשנין**| ד וכרשינין א כרשינין.
+**וכרשנין** | ד וכרשינין א כרשינין.
 
 
 ###### Variants on Demai 1:24:5
@@ -1920,7 +1920,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:5)
 
 
-**לעשותן**| א לעשות.
+**לעשותן** | א לעשות.
 
 
 ###### Variants on Demai 1:24:6
@@ -1928,7 +1928,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:6)
 
 
-**בדמיי**| ד א בדמאי.
+**בדמיי** | ד א בדמאי.
 
 
 ###### Variants on Demai 1:24:7
@@ -1936,7 +1936,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:7)
 
 
-**ואין... בדמיי**| א חסר.
+**ואין... בדמיי** | א חסר.
 
 
 ###### Variants on Demai 1:24:8
@@ -1944,7 +1944,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:8)
 
 
-**לומר**| ד לומ'.
+**לומר** | ד לומ'.
 
 
 ###### Variants on Demai 1:24:9
@@ -1952,7 +1952,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:9)
 
 
-**פטורין מן הדמיי**| ד פטורי' מן הדמאי.
+**פטורין מן הדמיי** | ד פטורי' מן הדמאי.
 
 
 ###### Variants on Demai 1:24:10
@@ -1960,7 +1960,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:10)
 
 
-**וכרשנין**| ד וכרשינין.
+**וכרשנין** | ד וכרשינין.
 
 
 ###### Variants on Demai 1:24:11
@@ -1968,7 +1968,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:11)
 
 
-**בדמיי**| ד בדמאי.
+**בדמיי** | ד בדמאי.
 
 
 ###### Variants on Demai 1:24:12
@@ -1976,7 +1976,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:12)
 
 
-**ור'**| א ר'.
+**ור'** | א ר'.
 
 
 ###### Variants on Demai 1:24:13
@@ -1984,7 +1984,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:13)
 
 
-**שמעון**| א שמע'.
+**שמעון** | א שמע'.
 
 
 ###### Variants on Demai 1:24:14
@@ -1992,7 +1992,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:14)
 
 
-**לעזר**| ד אלעזר (ב"פ) א אלע'... אלעזר.
+**לעזר** | ד אלעזר (ב"פ) א אלע'... אלעזר.
 
 
 ###### Variants on Demai 1:24:15
@@ -2000,7 +2000,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:15)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 1:24:16
@@ -2008,7 +2008,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:16)
 
 
-**לעשותן**| א לעשות.
+**לעשותן** | א לעשות.
 
 
 ###### Variants on Demai 1:24:17
@@ -2016,7 +2016,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:24:17)
 
 
-**הדמיי**| ד א הדמאי. ב ד סתום.
+**הדמיי** | ד א הדמאי. ב ד סתום.
 
 
 
@@ -2027,7 +2027,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:1)
 
 
-**הקילור**| ד הקילו'.
+**הקילור** | ד הקילו'.
 
 
 ###### Variants on Demai 1:25:2
@@ -2035,7 +2035,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:2)
 
 
-**לעשותו**| א לעשות.
+**לעשותו** | א לעשות.
 
 
 ###### Variants on Demai 1:25:3
@@ -2043,7 +2043,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:3)
 
 
-**הדמיי... בודיי**| ד א הדמאי... בודאי (א בוודאי).
+**הדמיי... בודיי** | ד א הדמאי... בודאי (א בוודאי).
 
 
 ###### Variants on Demai 1:25:4
@@ -2051,7 +2051,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:4)
 
 
-**הודיי**| ד הודאי א הוודאי.
+**הודיי** | ד הודאי א הוודאי.
 
 
 ###### Variants on Demai 1:25:5
@@ -2059,7 +2059,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:5)
 
 
-**פטור**| ד פטו'.
+**פטור** | ד פטו'.
 
 
 ###### Variants on Demai 1:25:6
@@ -2067,7 +2067,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:6)
 
 
-**הדמיי... בודיי**| ד א הדמאי... בודאי.
+**הדמיי... בודיי** | ד א הדמאי... בודאי.
 
 
 ###### Variants on Demai 1:25:7
@@ -2075,7 +2075,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:7)
 
 
-**ודיי**| ד א ודאי.
+**ודיי** | ד א ודאי.
 
 
 ###### Variants on Demai 1:25:8
@@ -2083,7 +2083,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:8)
 
 
-**לתוכו**| א שם.
+**לתוכו** | א שם.
 
 
 ###### Variants on Demai 1:25:9
@@ -2091,7 +2091,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:9)
 
 
-**עורות**| ד עורו'.
+**עורות** | ד עורו'.
 
 
 ###### Variants on Demai 1:25:10
@@ -2099,7 +2099,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:10)
 
 
-**לתוכו**| א לתוכן.
+**לתוכו** | א לתוכן.
 
 
 ###### Variants on Demai 1:25:11
@@ -2107,7 +2107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:25:11)
 
 
-**אחרים**| ב סתום.
+**אחרים** | ב סתום.
 
 
 
@@ -2118,7 +2118,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:26:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:26:1)
 
 
-**ערב**| א טוב.
+**ערב** | א טוב.
 
 
 ###### Variants on Demai 1:26:2
@@ -2126,7 +2126,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:26:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:26:2)
 
 
-**שמיי**| ד א שמאי.
+**שמיי** | ד א שמאי.
 
 
 ###### Variants on Demai 1:26:3
@@ -2134,7 +2134,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:26:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:26:3)
 
 
-**הלל**| א הילל (ב"פ).
+**הלל** | א הילל (ב"פ).
 
 
 ###### Variants on Demai 1:26:4
@@ -2142,7 +2142,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:26:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:26:4)
 
 
-**אמ'**| ד אמר א א'.
+**אמ'** | ד אמר א א'.
 
 
 ###### Variants on Demai 1:26:5
@@ -2150,7 +2150,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:26:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:26:5)
 
 
-**נתן**| א יהודה.
+**נתן** | א יהודה.
 
 
 ###### Variants on Demai 1:26:6
@@ -2158,7 +2158,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:26:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:26:6)
 
 
-**פליטון**| א פילייטון.
+**פליטון** | א פילייטון.
 
 
 ###### Variants on Demai 1:26:7
@@ -2166,7 +2166,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:26:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:26:7)
 
 
-**בלבד**| א חסר. ב ד סתום.
+**בלבד** | א חסר. ב ד סתום.
 
 
 
@@ -2177,7 +2177,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:27:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:27:1)
 
 
-**אחרים**| ד אחרי'.
+**אחרים** | ד אחרי'.
 
 
 ###### Variants on Demai 1:27:2
@@ -2185,7 +2185,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:27:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:27:2)
 
 
-**או'**| ד אומרים. א חסר.
+**או'** | ד אומרים. א חסר.
 
 
 ###### Variants on Demai 1:27:3
@@ -2193,7 +2193,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:27:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:27:3)
 
 
-**נתן**| א נתן [אמרו].
+**נתן** | א נתן [אמרו].
 
 
 ###### Variants on Demai 1:27:4
@@ -2201,7 +2201,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:27:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:27:4)
 
 
-**הלל**| א הילל.
+**הלל** | א הילל.
 
 
 ###### Variants on Demai 1:27:5
@@ -2209,7 +2209,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:27:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:27:5)
 
 
-**ורד**| א וורד.
+**ורד** | א וורד.
 
 
 ###### Variants on Demai 1:27:6
@@ -2217,7 +2217,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:27:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:27:6)
 
 
-**ודנין**| ב ד סתום. א חסר.
+**ודנין** | ב ד סתום. א חסר.
 
 
 
@@ -2228,7 +2228,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:1)
 
 
-**וחומשה**| א חומשה.
+**וחומשה** | א חומשה.
 
 
 ###### Variants on Demai 1:28:2
@@ -2236,7 +2236,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:2)
 
 
-**מותר**| א ומותר.
+**מותר** | א ומותר.
 
 
 ###### Variants on Demai 1:28:3
@@ -2244,7 +2244,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:3)
 
 
-**העומר**| א עומר.
+**העומר** | א עומר.
 
 
 ###### Variants on Demai 1:28:4
@@ -2252,7 +2252,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:4)
 
 
-**הבכורין**| א ביכורים.
+**הבכורין** | א ביכורים.
 
 
 ###### Variants on Demai 1:28:5
@@ -2260,7 +2260,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:5)
 
 
-**יהודה**| א יהוד'.
+**יהודה** | א יהוד'.
 
 
 ###### Variants on Demai 1:28:6
@@ -2268,7 +2268,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:6)
 
 
-**או' משם**| ד א אומ' משום.
+**או' משם** | ד א אומ' משום.
 
 
 ###### Variants on Demai 1:28:7
@@ -2276,7 +2276,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:7)
 
 
-**שמעון**| א שמע'.
+**שמעון** | א שמע'.
 
 
 ###### Variants on Demai 1:28:8
@@ -2284,7 +2284,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:8)
 
 
-**שמיי**| ד א שמאי.
+**שמיי** | ד א שמאי.
 
 
 ###### Variants on Demai 1:28:9
@@ -2292,7 +2292,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:9)
 
 
-**וכולם**| ד א וכולן.
+**וכולם** | ד א וכולן.
 
 
 ###### Variants on Demai 1:28:10
@@ -2300,7 +2300,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:10)
 
 
-**שקרא**| א [אם] קרא.
+**שקרא** | א [אם] קרא.
 
 
 ###### Variants on Demai 1:28:11
@@ -2308,7 +2308,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:11)
 
 
-**למעשר**| ד למעש'.
+**למעשר** | ד למעש'.
 
 
 ###### Variants on Demai 1:28:12
@@ -2316,7 +2316,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:12)
 
 
-**שני**| א שיני.
+**שני** | א שיני.
 
 
 ###### Variants on Demai 1:28:13
@@ -2324,7 +2324,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:13)
 
 
-**שלהן**| ד עליהן א שלהם.
+**שלהן** | ד עליהן א שלהם.
 
 
 ###### Variants on Demai 1:28:14
@@ -2332,7 +2332,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:28:14)
 
 
-**עשוי**| ב סתום.
+**עשוי** | ב סתום.
 
 
 
@@ -2343,7 +2343,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:1)
 
 
-**בפת**| א כפת.
+**בפת** | א כפת.
 
 
 ###### Variants on Demai 1:29:2
@@ -2351,7 +2351,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:2)
 
 
-**פטור**| ד פטו' א פטורה.
+**פטור** | ד פטו' א פטורה.
 
 
 ###### Variants on Demai 1:29:3
@@ -2359,7 +2359,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:3)
 
 
-**הודיי**| ד א הודאי.
+**הודיי** | ד א הודאי.
 
 
 ###### Variants on Demai 1:29:4
@@ -2367,7 +2367,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:4)
 
 
-**צורך**| א צריך.
+**צורך** | א צריך.
 
 
 ###### Variants on Demai 1:29:5
@@ -2375,7 +2375,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:5)
 
 
-**לומר**| ד לומ'.
+**לומר** | ד לומ'.
 
 
 ###### Variants on Demai 1:29:6
@@ -2383,7 +2383,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:6)
 
 
-**הדמיי**| ד א הדמאי.
+**הדמיי** | ד א הדמאי.
 
 
 ###### Variants on Demai 1:29:7
@@ -2391,7 +2391,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:7)
 
 
-**גמליאל**| ד גמליאל [או'] א גמל' [אומ'].
+**גמליאל** | ד גמליאל [או'] א גמל' [אומ'].
 
 
 ###### Variants on Demai 1:29:8
@@ -2399,7 +2399,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:8)
 
 
-**אין**| ד אינו א אינה.
+**אין** | ד אינו א אינה.
 
 
 ###### Variants on Demai 1:29:9
@@ -2407,7 +2407,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:9)
 
 
-**מטמא**| א מטמאה.
+**מטמא** | א מטמאה.
 
 
 ###### Variants on Demai 1:29:10
@@ -2415,7 +2415,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:10)
 
 
-**משקה**| א משקין.
+**משקה** | א משקין.
 
 
 ###### Variants on Demai 1:29:11
@@ -2423,7 +2423,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:11)
 
 
-**שמן שהגרדי סך**| א שכן הגרדי הסך.
+**שמן שהגרדי סך** | א שכן הגרדי הסך.
 
 
 ###### Variants on Demai 1:29:12
@@ -2431,7 +2431,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:12)
 
 
-**בדמיי**| ד חסר. א בדמאי.
+**בדמיי** | ד חסר. א בדמאי.
 
 
 ###### Variants on Demai 1:29:13
@@ -2439,7 +2439,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:13)
 
 
-**לצמר**| א בצמר.
+**לצמר** | א בצמר.
 
 
 ###### Variants on Demai 1:29:14
@@ -2447,7 +2447,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:14)
 
 
-**הדמיי**| ד א הדמאי.
+**הדמיי** | ד א הדמאי.
 
 
 ###### Variants on Demai 1:29:15
@@ -2455,7 +2455,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:15)
 
 
-**של**| א חסר.
+**של** | א חסר.
 
 
 ###### Variants on Demai 1:29:16
@@ -2463,7 +2463,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/1:29:16)
 
 
-**ממנו**| א אותו (ב"פ).
+**ממנו** | א אותו (ב"פ).
 
 
 
@@ -2477,7 +2477,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:1)
 
 
-**אורז**| א האורז.
+**אורז** | א האורז.
 
 
 ###### Variants on Demai 2:1:2
@@ -2485,7 +2485,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:2)
 
 
-**בחולת**| ד שבתחילת.
+**בחולת** | ד שבתחילת.
 
 
 ###### Variants on Demai 2:1:3
@@ -2493,7 +2493,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:3)
 
 
-**אנטוכיה**| ד אנטכיא א אנטוכיא.
+**אנטוכיה** | ד אנטכיא א אנטוכיא.
 
 
 ###### Variants on Demai 2:1:4
@@ -2501,7 +2501,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:4)
 
 
-**לעזר בן ר' יוסה**| ד א אלעזר בר' יוסי.
+**לעזר בן ר' יוסה** | ד א אלעזר בר' יוסי.
 
 
 ###### Variants on Demai 2:1:5
@@ -2509,7 +2509,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:5)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 2:1:6
@@ -2517,7 +2517,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:6)
 
 
-**אורז**| א האורז.
+**אורז** | א האורז.
 
 
 ###### Variants on Demai 2:1:7
@@ -2525,7 +2525,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:7)
 
 
-**שבחולת**| ד שבתחילת.
+**שבחולת** | ד שבתחילת.
 
 
 ###### Variants on Demai 2:1:8
@@ -2533,7 +2533,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:8)
 
 
-**אנטוכיא**| ד אנטכיא.
+**אנטוכיא** | ד אנטכיא.
 
 
 ###### Variants on Demai 2:1:9
@@ -2541,7 +2541,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:1:9)
 
 
-**בורו**| ב ד סתום.
+**בורו** | ב ד סתום.
 
 
 
@@ -2552,7 +2552,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:1)
 
 
-**מקבלים**| ד א מקבלין.
+**מקבלים** | ד א מקבלין.
 
 
 ###### Variants on Demai 2:2:2
@@ -2560,7 +2560,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:2)
 
 
-**יתן**| ד ליתן.
+**יתן** | ד ליתן.
 
 
 ###### Variants on Demai 2:2:3
@@ -2568,7 +2568,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:3)
 
 
-**ומעשרות**| ד ומעשרו'.
+**ומעשרות** | ד ומעשרו'.
 
 
 ###### Variants on Demai 2:2:4
@@ -2576,7 +2576,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:4)
 
 
-**טהרות**| ד טהרו' א טהרותיו.
+**טהרות** | ד טהרו' א טהרותיו.
 
 
 ###### Variants on Demai 2:2:5
@@ -2584,7 +2584,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:5)
 
 
-**לעם**| ד א אצל עם.
+**לעם** | ד א אצל עם.
 
 
 ###### Variants on Demai 2:2:6
@@ -2592,7 +2592,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:6)
 
 
-**הארץ**| ד האר'.
+**הארץ** | ד האר'.
 
 
 ###### Variants on Demai 2:2:7
@@ -2600,7 +2600,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:7)
 
 
-**חולין**| א חוליו.
+**חולין** | א חוליו.
 
 
 ###### Variants on Demai 2:2:8
@@ -2608,7 +2608,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:8)
 
 
-**בטהרה**| ב ד פתוח.
+**בטהרה** | ב ד פתוח.
 
 
 ###### Variants on Demai 2:2:9
@@ -2616,7 +2616,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:9)
 
 
-**ואין**| א ואינו.
+**ואין** | א ואינו.
 
 
 ###### Variants on Demai 2:2:10
@@ -2624,7 +2624,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:10)
 
 
-**וחכמים**| א וחכ'.
+**וחכמים** | א וחכ'.
 
 
 ###### Variants on Demai 2:2:11
@@ -2632,7 +2632,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:11)
 
 
-**או'**| ד אומרין א אומ'.
+**או'** | ד אומרין א אומ'.
 
 
 ###### Variants on Demai 2:2:12
@@ -2640,7 +2640,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:12)
 
 
-**להם**| א להן.
+**להם** | א להן.
 
 
 ###### Variants on Demai 2:2:13
@@ -2648,7 +2648,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:13)
 
 
-**יהא נאמן עלי**| א עלי הוא נאמן.
+**יהא נאמן עלי** | א עלי הוא נאמן.
 
 
 ###### Variants on Demai 2:2:14
@@ -2656,7 +2656,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:14)
 
 
-**עלי**| ד על.
+**עלי** | ד על.
 
 
 ###### Variants on Demai 2:2:15
@@ -2664,7 +2664,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:15)
 
 
-**אמ' לו**| ב אמ' להם ד אלו א אמרו לו.
+**אמ' לו** | ב אמ' להם ד אלו א אמרו לו.
 
 
 ###### Variants on Demai 2:2:16
@@ -2672,7 +2672,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:16)
 
 
-**מימיהם**| ד מימיהן.
+**מימיהם** | ד מימיהן.
 
 
 ###### Variants on Demai 2:2:17
@@ -2680,7 +2680,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:17)
 
 
-**בתים... מלהיות**| ד בתי'... מלהיו'.
+**בתים... מלהיות** | ד בתי'... מלהיו'.
 
 
 ###### Variants on Demai 2:2:18
@@ -2688,7 +2688,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:18)
 
 
-**ואע"פ כן**| ד ואעפ"כ א אף על פי כן.
+**ואע"פ כן** | ד ואעפ"כ א אף על פי כן.
 
 
 ###### Variants on Demai 2:2:19
@@ -2696,7 +2696,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:19)
 
 
-**פירותיהן**| א פירות.
+**פירותיהן** | א פירות.
 
 
 ###### Variants on Demai 2:2:20
@@ -2704,7 +2704,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:2:20)
 
 
-**בתיהם**| ד בתיהן.
+**בתיהם** | ד בתיהן.
 
 
 
@@ -2715,7 +2715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:3:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:3:1)
 
 
-**שקבל**| א שקיבל.
+**שקבל** | א שקיבל.
 
 
 ###### Variants on Demai 2:3:2
@@ -2723,7 +2723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:3:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:3:2)
 
 
-**דבר**| ד [כל] דברי א דברי.
+**דבר** | ד [כל] דברי א דברי.
 
 
 ###### Variants on Demai 2:3:3
@@ -2731,7 +2731,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:3:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:3:3)
 
 
-**חבירות**| ד חברות.
+**חבירות** | ד חברות.
 
 
 ###### Variants on Demai 2:3:4
@@ -2739,7 +2739,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:3:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:3:4)
 
 
-**וחכמים**| א וחכמ'.
+**וחכמים** | א וחכמ'.
 
 
 ###### Variants on Demai 2:3:5
@@ -2747,7 +2747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:3:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:3:5)
 
 
-**אומ'**| ד אומרי'.
+**אומ'** | ד אומרי'.
 
 
 ###### Variants on Demai 2:3:6
@@ -2755,7 +2755,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:3:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:3:6)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Demai 2:3:7
@@ -2763,7 +2763,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:3:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:3:7)
 
 
-**בלבד**| ב סתום.
+**בלבד** | ב סתום.
 
 
 
@@ -2774,7 +2774,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:4:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:4:1)
 
 
-**גר שקבל**| א גוי שקיבל.
+**גר שקבל** | א גוי שקיבל.
 
 
 ###### Variants on Demai 2:4:2
@@ -2782,7 +2782,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:4:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:4:2)
 
 
-**כל**| א חסר.
+**כל** | א חסר.
 
 
 ###### Variants on Demai 2:4:3
@@ -2790,7 +2790,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:4:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:4:3)
 
 
-**התורה**| א תורה.
+**התורה** | א תורה.
 
 
 ###### Variants on Demai 2:4:4
@@ -2798,7 +2798,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:4:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:4:4)
 
 
-**אפי'**| ד א אפילו.
+**אפי'** | ד א אפילו.
 
 
 ###### Variants on Demai 2:4:5
@@ -2806,7 +2806,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:4:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:4:5)
 
 
-**על**| א חסר (ויש שם ריוח ונקודות בכת"י).
+**על** | א חסר (ויש שם ריוח ונקודות בכת"י).
 
 
 ###### Variants on Demai 2:4:6
@@ -2814,7 +2814,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:4:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:4:6)
 
 
-**כל**| ד חסר.
+**כל** | ד חסר.
 
 
 ###### Variants on Demai 2:4:7
@@ -2822,7 +2822,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:4:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:4:7)
 
 
-**כישראל**| א כישר'.
+**כישראל** | א כישר'.
 
 
 ###### Variants on Demai 2:4:8
@@ -2830,7 +2830,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:4:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:4:8)
 
 
-**משומד**| ב ד סתום.
+**משומד** | ב ד סתום.
 
 
 
@@ -2841,7 +2841,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:1)
 
 
-**שקבל**| א שקיבל.
+**שקבל** | א שקיבל.
 
 
 ###### Variants on Demai 2:5:2
@@ -2849,7 +2849,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:2)
 
 
-**כל**| א חסר.
+**כל** | א חסר.
 
 
 ###### Variants on Demai 2:5:3
@@ -2857,7 +2857,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:3)
 
 
-**חבירות**| ד חברו'.
+**חבירות** | ד חברו'.
 
 
 ###### Variants on Demai 2:5:4
@@ -2865,7 +2865,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:4)
 
 
-**מדבר**| ד [מן] מדבר.
+**מדבר** | ד [מן] מדבר.
 
 
 ###### Variants on Demai 2:5:5
@@ -2873,7 +2873,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:5)
 
 
-**[גר... אותו]**| השלמתי ע"פ ד א.
+**[גר... אותו]** | השלמתי ע"פ ד א.
 
 
 ###### Variants on Demai 2:5:6
@@ -2881,7 +2881,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:6)
 
 
-**שקיבל**| ד שקבל.
+**שקיבל** | ד שקבל.
 
 
 ###### Variants on Demai 2:5:7
@@ -2889,7 +2889,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:7)
 
 
-**יוסה**| ד א יוסי.
+**יוסה** | ד א יוסי.
 
 
 ###### Variants on Demai 2:5:8
@@ -2897,7 +2897,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:8)
 
 
-**בי ר'**| ד בר א בר'.
+**בי ר'** | ד בר א בר'.
 
 
 ###### Variants on Demai 2:5:9
@@ -2905,7 +2905,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:9)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 2:5:10
@@ -2913,7 +2913,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:10)
 
 
-**אפי'**| ד א אפילו.
+**אפי'** | ד א אפילו.
 
 
 ###### Variants on Demai 2:5:11
@@ -2921,7 +2921,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:11)
 
 
-**קטן מדקדוקי**| א אחד מדיקדוקי.
+**קטן מדקדוקי** | א אחד מדיקדוקי.
 
 
 ###### Variants on Demai 2:5:12
@@ -2929,7 +2929,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:5:12)
 
 
-**סופרים**| ב ד סתום.
+**סופרים** | ב ד סתום.
 
 
 
@@ -2940,7 +2940,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:6:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:6:1)
 
 
-**שקבל**| א שקיבל.
+**שקבל** | א שקיבל.
 
 
 ###### Variants on Demai 2:6:2
@@ -2948,7 +2948,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:6:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:6:2)
 
 
-**(מתנות)**| ד א חסר.
+**(מתנות)** | ד א חסר.
 
 
 ###### Variants on Demai 2:6:3
@@ -2956,7 +2956,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:6:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:6:3)
 
 
-**עבודות**| א עבודת.
+**עבודות** | א עבודת.
 
 
 ###### Variants on Demai 2:6:4
@@ -2964,7 +2964,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:6:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:6:4)
 
 
-**אותו**| ב סתום.
+**אותו** | ב סתום.
 
 
 
@@ -2975,7 +2975,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:1)
 
 
-**שקבל**| א שקיבל.
+**שקבל** | א שקיבל.
 
 
 ###### Variants on Demai 2:7:2
@@ -2983,7 +2983,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:2)
 
 
-**עבודות**| א עבודת.
+**עבודות** | א עבודת.
 
 
 ###### Variants on Demai 2:7:3
@@ -2991,7 +2991,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:3)
 
 
-**שנאמר**| ד א שנ'.
+**שנאמר** | ד א שנ'.
 
 
 ###### Variants on Demai 2:7:4
@@ -2999,7 +2999,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:4)
 
 
-**וג'**| ד וגומר. א חסר.
+**וג'** | ד וגומר. א חסר.
 
 
 ###### Variants on Demai 2:7:5
@@ -3007,7 +3007,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:5)
 
 
-**זריקות**| ד א זריקת.
+**זריקות** | ד א זריקת.
 
 
 ###### Variants on Demai 2:7:6
@@ -3015,7 +3015,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:6)
 
 
-**מניין**| ד א מנין.
+**מניין** | ד א מנין.
 
 
 ###### Variants on Demai 2:7:7
@@ -3023,7 +3023,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:7)
 
 
-**ליציקות**| א יציקות.
+**ליציקות** | א יציקות.
 
 
 ###### Variants on Demai 2:7:8
@@ -3031,7 +3031,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:8)
 
 
-**ובלולות**| ד א ובלילות.
+**ובלולות** | ד א ובלילות.
 
 
 ###### Variants on Demai 2:7:9
@@ -3039,7 +3039,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:9)
 
 
-**והקטרות**| ד וקטרות א וההקטרות.
+**והקטרות** | ד וקטרות א וההקטרות.
 
 
 ###### Variants on Demai 2:7:10
@@ -3047,7 +3047,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:10)
 
 
-**המליקות**| א חסר.
+**המליקות** | א חסר.
 
 
 ###### Variants on Demai 2:7:11
@@ -3055,7 +3055,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:11)
 
 
-**והקבלות**| א וקבלת.
+**והקבלות** | א וקבלת.
 
 
 ###### Variants on Demai 2:7:12
@@ -3063,7 +3063,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:12)
 
 
-**וההזאות**| ד וההזאת א הזאות.
+**וההזאות** | ד וההזאת א הזאות.
 
 
 ###### Variants on Demai 2:7:13
@@ -3071,7 +3071,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:13)
 
 
-**והשקאת**| א השקאת.
+**והשקאת** | א השקאת.
 
 
 ###### Variants on Demai 2:7:14
@@ -3079,7 +3079,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:14)
 
 
-**עגלה**| א העגלה.
+**עגלה** | א העגלה.
 
 
 ###### Variants on Demai 2:7:15
@@ -3087,7 +3087,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:15)
 
 
-**מבפנים ומבחוץ**| א בפנים ובחוץ.
+**מבפנים ומבחוץ** | א בפנים ובחוץ.
 
 
 ###### Variants on Demai 2:7:16
@@ -3095,7 +3095,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:16)
 
 
-**ת"ל**| א תל' לו'.
+**ת"ל** | א תל' לו'.
 
 
 ###### Variants on Demai 2:7:17
@@ -3103,7 +3103,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:17)
 
 
-**אהרן**| ד אהרון.
+**אהרן** | ד אהרון.
 
 
 ###### Variants on Demai 2:7:18
@@ -3111,7 +3111,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:18)
 
 
-**עבודה**| ד עבוד'.
+**עבודה** | ד עבוד'.
 
 
 ###### Variants on Demai 2:7:19
@@ -3119,7 +3119,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:19)
 
 
-**שהיא בבני**| א שבבני.
+**שהיא בבני** | א שבבני.
 
 
 ###### Variants on Demai 2:7:20
@@ -3127,7 +3127,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:20)
 
 
-**אמ'**| ד אמר. א חסר.
+**אמ'** | ד אמר. א חסר.
 
 
 ###### Variants on Demai 2:7:21
@@ -3135,7 +3135,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:21)
 
 
-**שמעון**| א שמעון [אומר].
+**שמעון** | א שמעון [אומר].
 
 
 ###### Variants on Demai 2:7:22
@@ -3143,7 +3143,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:22](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:22)
 
 
-**אתם**| ד אותן א אתו.
+**אתם** | ד אותן א אתו.
 
 
 ###### Variants on Demai 2:7:23
@@ -3151,7 +3151,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:23](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:23)
 
 
-**ממתנות**| א ממתנת.
+**ממתנות** | א ממתנת.
 
 
 ###### Variants on Demai 2:7:24
@@ -3159,7 +3159,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:24](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:24)
 
 
-**מניין**| ד א מנין.
+**מניין** | ד א מנין.
 
 
 ###### Variants on Demai 2:7:25
@@ -3167,7 +3167,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:25](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:25)
 
 
-**ממתנות**| ד ממתנו'.
+**ממתנות** | ד ממתנו'.
 
 
 ###### Variants on Demai 2:7:26
@@ -3175,7 +3175,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:26](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:26)
 
 
-**גבולין**| ב גבילין.
+**גבולין** | ב גבילין.
 
 
 ###### Variants on Demai 2:7:27
@@ -3183,7 +3183,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:27](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:27)
 
 
-**ת"ל**| א תלמ' לומ'.
+**ת"ל** | א תלמ' לומ'.
 
 
 ###### Variants on Demai 2:7:28
@@ -3191,7 +3191,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:28](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:28)
 
 
-**ראשית**| ד ראשי'.
+**ראשית** | ד ראשי'.
 
 
 ###### Variants on Demai 2:7:29
@@ -3199,7 +3199,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:29](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:29)
 
 
-**תירושך... וג'**| א חסר.
+**תירושך... וג'** | א חסר.
 
 
 ###### Variants on Demai 2:7:30
@@ -3207,7 +3207,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:30](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:30)
 
 
-**תירושך**| פ תירשך.
+**תירושך** | פ תירשך.
 
 
 ###### Variants on Demai 2:7:31
@@ -3215,7 +3215,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:31](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:31)
 
 
-**ויצהרך**| ד ויצהריך.
+**ויצהרך** | ד ויצהריך.
 
 
 ###### Variants on Demai 2:7:32
@@ -3223,7 +3223,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:32](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:32)
 
 
-**וג'**| ד וגו'.
+**וג'** | ד וגו'.
 
 
 ###### Variants on Demai 2:7:33
@@ -3231,7 +3231,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:33](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:33)
 
 
-**ה'**| א ה' [אלהיך]. פתוח.
+**ה'** | א ה' [אלהיך]. פתוח.
 
 
 ###### Variants on Demai 2:7:34
@@ -3239,7 +3239,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:34](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:34)
 
 
-**וג'**| ד א חסר.
+**וג'** | ד א חסר.
 
 
 ###### Variants on Demai 2:7:35
@@ -3247,7 +3247,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:35](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:35)
 
 
-**כל**| א חסר.
+**כל** | א חסר.
 
 
 ###### Variants on Demai 2:7:36
@@ -3255,7 +3255,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:36](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:36)
 
 
-**שירות**| ד שירו' א לשרת.
+**שירות** | ד שירו' א לשרת.
 
 
 ###### Variants on Demai 2:7:37
@@ -3263,7 +3263,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:37](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:37)
 
 
-**במתנות**| ד במתנו'.
+**במתנות** | ד במתנו'.
 
 
 ###### Variants on Demai 2:7:38
@@ -3271,7 +3271,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:38](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:38)
 
 
-**כל**| א חסר.
+**כל** | א חסר.
 
 
 ###### Variants on Demai 2:7:39
@@ -3279,7 +3279,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:39](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:39)
 
 
-**שאין**| א ושאין.
+**שאין** | א ושאין.
 
 
 ###### Variants on Demai 2:7:40
@@ -3287,7 +3287,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:40](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:40)
 
 
-**שירות**| א לשרת.
+**שירות** | א לשרת.
 
 
 ###### Variants on Demai 2:7:41
@@ -3295,7 +3295,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:41](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:7:41)
 
 
-**במתנות**| א מתנות.
+**במתנות** | א מתנות.
 
 
 
@@ -3306,7 +3306,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:8:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:8:1)
 
 
-**רצונו של מקום מה נאמר**| א רצון אביהם שבשמים מה כת'.
+**רצונו של מקום מה נאמר** | א רצון אביהם שבשמים מה כת'.
 
 
 ###### Variants on Demai 2:8:2
@@ -3314,7 +3314,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:8:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:8:2)
 
 
-**אתה**| ד אותה א אותם.
+**אתה** | ד אותה א אותם.
 
 
 ###### Variants on Demai 2:8:3
@@ -3322,7 +3322,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:8:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:8:3)
 
 
-**מאישי**| פ מאשי א מאשי [קודש קדשים].
+**מאישי** | פ מאשי א מאשי [קודש קדשים].
 
 
 ###### Variants on Demai 2:8:4
@@ -3330,7 +3330,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:8:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:8:4)
 
 
-**משלי**| א משלו.
+**משלי** | א משלו.
 
 
 ###### Variants on Demai 2:8:5
@@ -3338,7 +3338,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:8:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:8:5)
 
 
-**רצונו של מקום**| א רצון אביהם שבשמים.
+**רצונו של מקום** | א רצון אביהם שבשמים.
 
 
 ###### Variants on Demai 2:8:6
@@ -3346,7 +3346,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:8:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:8:6)
 
 
-**בהם**| ד בהן.
+**בהם** | ד בהן.
 
 
 ###### Variants on Demai 2:8:7
@@ -3354,7 +3354,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:8:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:8:7)
 
 
-**ויסגר**| ד ויסגיר.
+**ויסגר** | ד ויסגיר.
 
 
 ###### Variants on Demai 2:8:8
@@ -3362,7 +3362,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:8:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:8:8)
 
 
-**וגו'**| א חסר. ב ד א סתום.
+**וגו'** | א חסר. ב ד א סתום.
 
 
 
@@ -3373,7 +3373,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:1)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 2:9:2
@@ -3381,7 +3381,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:2)
 
 
-**חזרו**| א חזרו [בהם].
+**חזרו** | א חזרו [בהם].
 
 
 ###### Variants on Demai 2:9:3
@@ -3389,7 +3389,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:3)
 
 
-**אותן**| ד אותו.
+**אותן** | ד אותו.
 
 
 ###### Variants on Demai 2:9:4
@@ -3397,7 +3397,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:4)
 
 
-**במטמורנית**| ד במטמונו' א במטמוניות.
+**במטמורנית** | ד במטמונו' א במטמוניות.
 
 
 ###### Variants on Demai 2:9:5
@@ -3405,7 +3405,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:5)
 
 
-**בן קרחא**| ד בן קרחה. א חסר.
+**בן קרחא** | ד בן קרחה. א חסר.
 
 
 ###### Variants on Demai 2:9:6
@@ -3413,7 +3413,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:6)
 
 
-**או'**| ד אומרים.
+**או'** | ד אומרים.
 
 
 ###### Variants on Demai 2:9:7
@@ -3421,7 +3421,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:7)
 
 
-**(מדין)**| ד א חסר.
+**(מדין)** | ד א חסר.
 
 
 ###### Variants on Demai 2:9:8
@@ -3429,7 +3429,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:8)
 
 
-**בין כך ובין**| א לעולם.
+**בין כך ובין** | א לעולם.
 
 
 ###### Variants on Demai 2:9:9
@@ -3437,7 +3437,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:9)
 
 
-**כך**| ד א חסר.
+**כך** | ד א חסר.
 
 
 ###### Variants on Demai 2:9:10
@@ -3445,7 +3445,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:10)
 
 
-**מקבלין**| ד א מקבלין [אותן].
+**מקבלין** | ד א מקבלין [אותן].
 
 
 ###### Variants on Demai 2:9:11
@@ -3453,7 +3453,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:9:11)
 
 
-**שובבים**| ד שובבים [וגו']. ב ד סתום.
+**שובבים** | ד שובבים [וגו']. ב ד סתום.
 
 
 
@@ -3464,7 +3464,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:1)
 
 
-**מתחלה**| א כתחילה.
+**מתחלה** | א כתחילה.
 
 
 ###### Variants on Demai 2:10:2
@@ -3472,7 +3472,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:2)
 
 
-**בצינעה**| ד בצנעה א בצינעא.
+**בצינעה** | ד בצנעה א בצינעא.
 
 
 ###### Variants on Demai 2:10:3
@@ -3480,7 +3480,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:3)
 
 
-**ואחר כך מלמדין**| א חסר.
+**ואחר כך מלמדין** | א חסר.
 
 
 ###### Variants on Demai 2:10:4
@@ -3488,7 +3488,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:4)
 
 
-**אותו**| ד א חסר.
+**אותו** | ד א חסר.
 
 
 ###### Variants on Demai 2:10:5
@@ -3496,7 +3496,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:5)
 
 
-**מלמדין אותו**| א אין מקבלין אתו.
+**מלמדין אותו** | א אין מקבלין אתו.
 
 
 ###### Variants on Demai 2:10:6
@@ -3504,7 +3504,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:6)
 
 
-**אותו**| א אתו (ג"פ).
+**אותו** | א אתו (ג"פ).
 
 
 ###### Variants on Demai 2:10:7
@@ -3512,7 +3512,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:7)
 
 
-**ר'... אותו**| ד חסר.
+**ר'... אותו** | ד חסר.
 
 
 ###### Variants on Demai 2:10:8
@@ -3520,7 +3520,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:8)
 
 
-**או'**| א אומ'.
+**או'** | א אומ'.
 
 
 ###### Variants on Demai 2:10:9
@@ -3528,7 +3528,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:10:9)
 
 
-**והולכין**| א ב ד סתום (וב א פתוח לפני "והולכין").
+**והולכין** | א ב ד סתום (וב א פתוח לפני "והולכין").
 
 
 
@@ -3539,7 +3539,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:1)
 
 
-**ואחר**| ד ואח'.
+**ואחר** | ד ואח'.
 
 
 ###### Variants on Demai 2:11:2
@@ -3547,7 +3547,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:2)
 
 
-**מקבלין**| א מקבלין [אתו].
+**מקבלין** | א מקבלין [אתו].
 
 
 ###### Variants on Demai 2:11:3
@@ -3555,7 +3555,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:3)
 
 
-**לטהרות**| ד לטהר'.
+**לטהרות** | ד לטהר'.
 
 
 ###### Variants on Demai 2:11:4
@@ -3563,7 +3563,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:4)
 
 
-**אם**| א ואם.
+**אם** | א ואם.
 
 
 ###### Variants on Demai 2:11:5
@@ -3571,7 +3571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:5)
 
 
-**אמ'**| א חסר.
+**אמ'** | א חסר.
 
 
 ###### Variants on Demai 2:11:6
@@ -3579,7 +3579,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:6)
 
 
-**איני**| א אינו.
+**איני** | א אינו.
 
 
 ###### Variants on Demai 2:11:7
@@ -3587,7 +3587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:7)
 
 
-**עלי**| ד א עליו.
+**עלי** | ד א עליו.
 
 
 ###### Variants on Demai 2:11:8
@@ -3595,7 +3595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:8)
 
 
-**אותו**| א אתו.
+**אותו** | א אתו.
 
 
 ###### Variants on Demai 2:11:9
@@ -3603,7 +3603,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:9)
 
 
-**קבל**| א קיבל (ב"פ).
+**קבל** | א קיבל (ב"פ).
 
 
 ###### Variants on Demai 2:11:10
@@ -3611,7 +3611,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:10)
 
 
-**עליו**| ד על.
+**עליו** | ד על.
 
 
 ###### Variants on Demai 2:11:11
@@ -3619,7 +3619,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:11)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Demai 2:11:12
@@ -3627,7 +3627,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:11:12)
 
 
-**נאמן**| ב ד סתום.
+**נאמן** | ב ד סתום.
 
 
 
@@ -3638,7 +3638,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:12:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:12:1)
 
 
-**מתי**| ד מתי'.
+**מתי** | ד מתי'.
 
 
 ###### Variants on Demai 2:12:2
@@ -3646,7 +3646,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:12:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:12:2)
 
 
-**שמיי או'**| ד א שמאי אומר (א אומ').
+**שמיי או'** | ד א שמאי אומר (א אומ').
 
 
 ###### Variants on Demai 2:12:3
@@ -3654,7 +3654,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:12:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:12:3)
 
 
-**לכסות**| א ולכסות.
+**לכסות** | א ולכסות.
 
 
 ###### Variants on Demai 2:12:4
@@ -3662,7 +3662,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:12:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:12:4)
 
 
-**חדש**| א חודש.
+**חדש** | א חודש.
 
 
 ###### Variants on Demai 2:12:5
@@ -3670,7 +3670,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:12:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:12:5)
 
 
-**הלל**| א הילל.
+**הלל** | א הילל.
 
 
 ###### Variants on Demai 2:12:6
@@ -3678,7 +3678,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:12:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:12:6)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 2:12:7
@@ -3686,7 +3686,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:12:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:12:7)
 
 
-**לשלשים**| א שלשים.
+**לשלשים** | א שלשים.
 
 
 
@@ -3697,7 +3697,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:1)
 
 
-**אפי'**| ד א אפילו.
+**אפי'** | ד א אפילו.
 
 
 ###### Variants on Demai 2:13:2
@@ -3705,7 +3705,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:2)
 
 
-**תלמיד**| א חסר (ותלוי בין השורות).
+**תלמיד** | א חסר (ותלוי בין השורות).
 
 
 ###### Variants on Demai 2:13:3
@@ -3713,7 +3713,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:3)
 
 
-**צריך**| ד צרי'.
+**צריך** | ד צרי'.
 
 
 ###### Variants on Demai 2:13:4
@@ -3721,7 +3721,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:4)
 
 
-**היושב**| א שישב.
+**היושב** | א שישב.
 
 
 ###### Variants on Demai 2:13:5
@@ -3729,7 +3729,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:5)
 
 
-**שכבר... עליו**| א חסר.
+**שכבר... עליו** | א חסר.
 
 
 ###### Variants on Demai 2:13:6
@@ -3737,7 +3737,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:6)
 
 
-**תלמיד**| ד תלמי'.
+**תלמיד** | ד תלמי'.
 
 
 ###### Variants on Demai 2:13:7
@@ -3745,7 +3745,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:7)
 
 
-**אף**| א חסר.
+**אף** | א חסר.
 
 
 ###### Variants on Demai 2:13:8
@@ -3753,7 +3753,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:8)
 
 
-**אחרים**| ד אחרי' א שאחרים.
+**אחרים** | ד אחרי' א שאחרים.
 
 
 ###### Variants on Demai 2:13:9
@@ -3761,7 +3761,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:13:9)
 
 
-**בפניו**| א לפניו. ב ד סתום.
+**בפניו** | א לפניו. ב ד סתום.
 
 
 
@@ -3772,7 +3772,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:1)
 
 
-**המקבל בפני**| ד חסר.
+**המקבל בפני** | ד חסר.
 
 
 ###### Variants on Demai 2:14:2
@@ -3780,7 +3780,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:2)
 
 
-**בפני**| א [עליו] בפני.
+**בפני** | א [עליו] בפני.
 
 
 ###### Variants on Demai 2:14:3
@@ -3788,7 +3788,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:3)
 
 
-**צריכין**| ד צריכי'.
+**צריכין** | ד צריכי'.
 
 
 ###### Variants on Demai 2:14:4
@@ -3796,7 +3796,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:4)
 
 
-**אלא מקבלין בפניו**| א אבל לפניו מקבלין.
+**אלא מקבלין בפניו** | א אבל לפניו מקבלין.
 
 
 ###### Variants on Demai 2:14:5
@@ -3804,7 +3804,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:5)
 
 
-**בפניו**| ד בפניו [חבורה].
+**בפניו** | ד בפניו [חבורה].
 
 
 ###### Variants on Demai 2:14:6
@@ -3812,7 +3812,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:6)
 
 
-**שמעון בן גמליאל**| א שמע' בן גמל'.
+**שמעון בן גמליאל** | א שמע' בן גמל'.
 
 
 ###### Variants on Demai 2:14:7
@@ -3820,7 +3820,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:7)
 
 
-**אין**| ד א אינו.
+**אין** | ד א אינו.
 
 
 ###### Variants on Demai 2:14:8
@@ -3828,7 +3828,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:8)
 
 
-**דומה**| ד דומ'.
+**דומה** | ד דומ'.
 
 
 ###### Variants on Demai 2:14:9
@@ -3836,7 +3836,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:14:9)
 
 
-**שקלקל**| א שקילקל (ב"פ). ב ד סתום.
+**שקלקל** | א שקילקל (ב"פ). ב ד סתום.
 
 
 
@@ -3847,7 +3847,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:15:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:15:1)
 
 
-**אחר**| ד א אצל.
+**אחר** | ד א אצל.
 
 
 ###### Variants on Demai 2:15:2
@@ -3855,7 +3855,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:15:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:15:2)
 
 
-**הארץ אין**| ד האר' אי'.
+**הארץ אין** | ד האר' אי'.
 
 
 ###### Variants on Demai 2:15:3
@@ -3863,7 +3863,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:15:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:15:3)
 
 
-**אביו**| א אבי אמו.
+**אביו** | א אבי אמו.
 
 
 ###### Variants on Demai 2:15:4
@@ -3871,7 +3871,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:15:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:15:4)
 
 
-**בטהרות**| ד בטהרו' א טהרות (ב"פ).
+**בטהרות** | ד בטהרו' א טהרות (ב"פ).
 
 
 ###### Variants on Demai 2:15:5
@@ -3879,7 +3879,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:15:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:15:5)
 
 
-**בידוע**| ד יודע.
+**בידוע** | ד יודע.
 
 
 ###### Variants on Demai 2:15:6
@@ -3887,7 +3887,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:15:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:15:6)
 
 
-**הרי זה**| א חסר.
+**הרי זה** | א חסר.
 
 
 ###### Variants on Demai 2:15:7
@@ -3895,7 +3895,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:15:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:15:7)
 
 
-**אסור**| ד אסו'.
+**אסור** | ד אסו'.
 
 
 ###### Variants on Demai 2:15:8
@@ -3903,7 +3903,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:15:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:15:8)
 
 
-**טמא**| ד טמאי' א טמאין.
+**טמא** | ד טמאי' א טמאין.
 
 
 
@@ -3914,7 +3914,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:16:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:16:1)
 
 
-**בת**| ב בית (ונמחקה היו"ד).
+**בת** | ב בית (ונמחקה היו"ד).
 
 
 ###### Variants on Demai 2:16:2
@@ -3922,7 +3922,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:16:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:16:2)
 
 
-**שנשאת**| א שנישאת.
+**שנשאת** | א שנישאת.
 
 
 ###### Variants on Demai 2:16:3
@@ -3930,7 +3930,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:16:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:16:3)
 
 
-**הארץ**| ד האר' (ב"פ).
+**הארץ** | ד האר' (ב"פ).
 
 
 ###### Variants on Demai 2:16:4
@@ -3938,7 +3938,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:16:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:16:4)
 
 
-**שנשאת**| א שנישאת.
+**שנשאת** | א שנישאת.
 
 
 ###### Variants on Demai 2:16:5
@@ -3946,7 +3946,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:16:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:16:5)
 
 
-**עבדו**| א עבד.
+**עבדו** | א עבד.
 
 
 ###### Variants on Demai 2:16:6
@@ -3954,7 +3954,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:16:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:16:6)
 
 
-**של**| א חסר.
+**של** | א חסר.
 
 
 ###### Variants on Demai 2:16:7
@@ -3962,7 +3962,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:16:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:16:7)
 
 
-**צריכין**| ד צריכי.
+**צריכין** | ד צריכי.
 
 
 ###### Variants on Demai 2:16:8
@@ -3970,7 +3970,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:16:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:16:8)
 
 
-**כתחלה**| ד בתחלה א כתחילה. ב ד סתום.
+**כתחלה** | ד בתחלה א כתחילה. ב ד סתום.
 
 
 
@@ -3981,7 +3981,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:1)
 
 
-**שנשאת**| א שנישאת (ב"פ).
+**שנשאת** | א שנישאת (ב"פ).
 
 
 ###### Variants on Demai 2:17:2
@@ -3989,7 +3989,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:2)
 
 
-**עבדו של חבר**| א עבד חבר.
+**עבדו של חבר** | א עבד חבר.
 
 
 ###### Variants on Demai 2:17:3
@@ -3997,7 +3997,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:3)
 
 
-**זה**| א הן.
+**זה** | א הן.
 
 
 ###### Variants on Demai 2:17:4
@@ -4005,7 +4005,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:4)
 
 
-**שיחשדו**| ד שייחשדו.
+**שיחשדו** | ד שייחשדו.
 
 
 ###### Variants on Demai 2:17:5
@@ -4013,7 +4013,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:5)
 
 
-**[ר' שמעון וכו']**| השלמתי ע"פ ד א.
+**[ר' שמעון וכו']** | השלמתי ע"פ ד א.
 
 
 ###### Variants on Demai 2:17:6
@@ -4021,7 +4021,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:6)
 
 
-**אומר**| א או'.
+**אומר** | א או'.
 
 
 ###### Variants on Demai 2:17:7
@@ -4029,7 +4029,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:7)
 
 
-**בתחלה**| א כתחילה.
+**בתחלה** | א כתחילה.
 
 
 ###### Variants on Demai 2:17:8
@@ -4037,7 +4037,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:8)
 
 
-**לעזר**| ד א אלעזר.
+**לעזר** | ד א אלעזר.
 
 
 ###### Variants on Demai 2:17:9
@@ -4045,7 +4045,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:9)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Demai 2:17:10
@@ -4053,7 +4053,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:10)
 
 
-**משם**| א משום.
+**משם** | א משום.
 
 
 ###### Variants on Demai 2:17:11
@@ -4061,7 +4061,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:11)
 
 
-**מעשה**| ד מעש'.
+**מעשה** | ד מעש'.
 
 
 ###### Variants on Demai 2:17:12
@@ -4069,7 +4069,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:12)
 
 
-**שנשאת**| א שנישאת.
+**שנשאת** | א שנישאת.
 
 
 ###### Variants on Demai 2:17:13
@@ -4077,7 +4077,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:13)
 
 
-**ידו**| א ידיו (ב"פ).
+**ידו** | א ידיו (ב"פ).
 
 
 ###### Variants on Demai 2:17:14
@@ -4085,7 +4085,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:14)
 
 
-**תפלין**| ד א תפילין.
+**תפלין** | ד א תפילין.
 
 
 ###### Variants on Demai 2:17:15
@@ -4093,7 +4093,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:15)
 
 
-**נשאת**| א נישאת.
+**נשאת** | א נישאת.
 
 
 ###### Variants on Demai 2:17:16
@@ -4101,7 +4101,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:16)
 
 
-**והיתה קושרת**| א וקשרה.
+**והיתה קושרת** | א וקשרה.
 
 
 ###### Variants on Demai 2:17:17
@@ -4109,7 +4109,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:17:17)
 
 
-**קשורין**| א קשרים. ב ד סתום.
+**קשורין** | א קשרים. ב ד סתום.
 
 
 
@@ -4120,7 +4120,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:18:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:18:1)
 
 
-**בנו**| א בן.
+**בנו** | א בן.
 
 
 ###### Variants on Demai 2:18:2
@@ -4128,7 +4128,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:18:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:18:2)
 
 
-**של**| א חסר.
+**של** | א חסר.
 
 
 ###### Variants on Demai 2:18:3
@@ -4136,7 +4136,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:18:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:18:3)
 
 
-**שהיה למד**| א שלמד (ב"פ).
+**שהיה למד** | א שלמד (ב"פ).
 
 
 ###### Variants on Demai 2:18:4
@@ -4144,7 +4144,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:18:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:18:4)
 
 
-**עבדו של**| א עבד.
+**עבדו של** | א עבד.
 
 
 ###### Variants on Demai 2:18:5
@@ -4152,7 +4152,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:18:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:18:5)
 
 
-**שהיה**| ד שהי'.
+**שהיה** | ד שהי'.
 
 
 ###### Variants on Demai 2:18:6
@@ -4160,7 +4160,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:18:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:18:6)
 
 
-**שיחשדו**| ד שייחשדו. ב א סתום.
+**שיחשדו** | ד שייחשדו. ב א סתום.
 
 
 
@@ -4171,7 +4171,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:19:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:19:1)
 
 
-**בנו... עליהן**| ד א חסר.
+**בנו... עליהן** | ד א חסר.
 
 
 ###### Variants on Demai 2:19:2
@@ -4179,7 +4179,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:19:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:19:2)
 
 
-**בנו של**| א בן.
+**בנו של** | א בן.
 
 
 ###### Variants on Demai 2:19:3
@@ -4187,7 +4187,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:19:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:19:3)
 
 
-**שהיה למד**| ד שלמד א הלמד.
+**שהיה למד** | ד שלמד א הלמד.
 
 
 ###### Variants on Demai 2:19:4
@@ -4195,7 +4195,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:19:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:19:4)
 
 
-**או**| ד א חסר.
+**או** | ד א חסר.
 
 
 ###### Variants on Demai 2:19:5
@@ -4203,7 +4203,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:19:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:19:5)
 
 
-**עבדו של**| א עבד.
+**עבדו של** | א עבד.
 
 
 ###### Variants on Demai 2:19:6
@@ -4211,7 +4211,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:19:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:19:6)
 
 
-**שהיה למד**| א הלמד.
+**שהיה למד** | א הלמד.
 
 
 
@@ -4222,7 +4222,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:20:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:20:1)
 
 
-**חבר**| ד [אדם] חבר.
+**חבר** | ד [אדם] חבר.
 
 
 ###### Variants on Demai 2:20:2
@@ -4230,7 +4230,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:20:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:20:2)
 
 
-**זו ותן לפלני**| א זה והולך לפלוני.
+**זו ותן לפלני** | א זה והולך לפלוני.
 
 
 ###### Variants on Demai 2:20:3
@@ -4238,7 +4238,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:20:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:20:3)
 
 
-**שאין**| א אין.
+**שאין** | א אין.
 
 
 ###### Variants on Demai 2:20:4
@@ -4246,7 +4246,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:20:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:20:4)
 
 
-**טהרות**| ד טהרו'.
+**טהרות** | ד טהרו'.
 
 
 ###### Variants on Demai 2:20:5
@@ -4254,7 +4254,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:20:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:20:5)
 
 
-**הארץ**| ב ד סתום.
+**הארץ** | ב ד סתום.
 
 
 
@@ -4265,7 +4265,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:21:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:21:1)
 
 
-**שאמ'**| ד שאמר.
+**שאמ'** | ד שאמר.
 
 
 ###### Variants on Demai 2:21:2
@@ -4273,7 +4273,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:21:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:21:2)
 
 
-**זו... לפלני**| א זה... לפלוני.
+**זו... לפלני** | א זה... לפלוני.
 
 
 ###### Variants on Demai 2:21:3
@@ -4281,7 +4281,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:21:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:21:3)
 
 
-**לו**| א חסר.
+**לו** | א חסר.
 
 
 
@@ -4292,7 +4292,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:22:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:22:1)
 
 
-**ואוכלנו**| ד ואוכלינו.
+**ואוכלנו** | ד ואוכלינו.
 
 
 ###### Variants on Demai 2:22:2
@@ -4300,7 +4300,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:22:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:22:2)
 
 
-**טהרות**| ד טהרו'.
+**טהרות** | ד טהרו'.
 
 
 ###### Variants on Demai 2:22:3
@@ -4308,7 +4308,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:22:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:22:3)
 
 
-**הארץ**| ד סתום.
+**הארץ** | ד סתום.
 
 
 
@@ -4319,7 +4319,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:1)
 
 
-**ואמ'**| ד ואמר א אמ'.
+**ואמ'** | ד ואמר א אמ'.
 
 
 ###### Variants on Demai 2:23:2
@@ -4327,7 +4327,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:2)
 
 
-**ואוכלנו**| ד א ואוכלינו.
+**ואוכלנו** | ד א ואוכלינו.
 
 
 ###### Variants on Demai 2:23:3
@@ -4335,7 +4335,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:3)
 
 
-**אבטיח**| ד אבטי'.
+**אבטיח** | ד אבטי'.
 
 
 ###### Variants on Demai 2:23:4
@@ -4343,7 +4343,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:4)
 
 
-**וניקר ואמ'**| א שניקר אמ'.
+**וניקר ואמ'** | א שניקר אמ'.
 
 
 ###### Variants on Demai 2:23:5
@@ -4351,7 +4351,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:5)
 
 
-**ונתגלה ואמ'**| א וניתגלה אמ'.
+**ונתגלה ואמ'** | א וניתגלה אמ'.
 
 
 ###### Variants on Demai 2:23:6
@@ -4359,7 +4359,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:6)
 
 
-**לו**| ד א חסר.
+**לו** | ד א חסר.
 
 
 ###### Variants on Demai 2:23:7
@@ -4367,7 +4367,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:7)
 
 
-**[את האדם]**| כ"ה א. ד את האד'. ב חסר.
+**[את האדם]** | כ"ה א. ד את האד'. ב חסר.
 
 
 ###### Variants on Demai 2:23:8
@@ -4375,7 +4375,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:8)
 
 
-**את**| ד א דבר.
+**את** | ד א דבר.
 
 
 ###### Variants on Demai 2:23:9
@@ -4383,7 +4383,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:23:9)
 
 
-**לו**| ד סתום.
+**לו** | ד סתום.
 
 
 
@@ -4394,7 +4394,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:1)
 
 
-**ישראל**| א אדם.
+**ישראל** | א אדם.
 
 
 ###### Variants on Demai 2:24:2
@@ -4402,7 +4402,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:2)
 
 
-**אבר מן החי לבני נח ולא כוס וכו'**| א כוס יין לנזיר ואבר מן החי וכו'.
+**אבר מן החי לבני נח ולא כוס וכו'** | א כוס יין לנזיר ואבר מן החי וכו'.
 
 
 ###### Variants on Demai 2:24:3
@@ -4410,7 +4410,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:3)
 
 
-**מאכילין**| ד מאכלין.
+**מאכילין** | ד מאכלין.
 
 
 ###### Variants on Demai 2:24:4
@@ -4418,7 +4418,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:4)
 
 
-**וכולן**| ד א [ועל] כולן.
+**וכולן** | ד א [ועל] כולן.
 
 
 ###### Variants on Demai 2:24:5
@@ -4426,7 +4426,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:5)
 
 
-**נשאלין**| א [ואין] נשאלין.
+**נשאלין** | א [ואין] נשאלין.
 
 
 ###### Variants on Demai 2:24:6
@@ -4434,7 +4434,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:6)
 
 
-**ובלבד**| א חסר.
+**ובלבד** | א חסר.
 
 
 ###### Variants on Demai 2:24:7
@@ -4442,7 +4442,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:7)
 
 
-**שלא**| א לא.
+**שלא** | א לא.
 
 
 ###### Variants on Demai 2:24:8
@@ -4450,7 +4450,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:8)
 
 
-**אומ'**| ד אומר א [אם] א.
+**אומ'** | ד אומר א [אם] א.
 
 
 ###### Variants on Demai 2:24:9
@@ -4458,7 +4458,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:9)
 
 
-**בזה**| ד א כזה.
+**בזה** | ד א כזה.
 
 
 ###### Variants on Demai 2:24:10
@@ -4466,7 +4466,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:10)
 
 
-**שאלת**| א שאלתה (ב"פ).
+**שאלת** | א שאלתה (ב"פ).
 
 
 ###### Variants on Demai 2:24:11
@@ -4474,7 +4474,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:11)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Demai 2:24:12
@@ -4482,7 +4482,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/2:24:12)
 
 
-**בזה**| ד א כזה.
+**בזה** | ד א כזה.
 
 
 
@@ -4496,7 +4496,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:1)
 
 
-**בן המשולם**| ד בין המשלם.
+**בן המשולם** | ד בין המשלם.
 
 
 ###### Variants on Demai 3:1:2
@@ -4504,7 +4504,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:2)
 
 
-**משם**| א משום (ב"פ).
+**משם** | א משום (ב"פ).
 
 
 ###### Variants on Demai 3:1:3
@@ -4512,7 +4512,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:3)
 
 
-**שאמ'**| ד חסר.
+**שאמ'** | ד חסר.
 
 
 ###### Variants on Demai 3:1:4
@@ -4520,7 +4520,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:4)
 
 
-**לעזר**| ד א אלעזר.
+**לעזר** | ד א אלעזר.
 
 
 ###### Variants on Demai 3:1:5
@@ -4528,7 +4528,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:5)
 
 
-**חסמא**| ד חסמ'.
+**חסמא** | ד חסמ'.
 
 
 ###### Variants on Demai 3:1:6
@@ -4536,7 +4536,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:6)
 
 
-**טהרות**| ד טהרו'.
+**טהרות** | ד טהרו'.
 
 
 ###### Variants on Demai 3:1:7
@@ -4544,7 +4544,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:7)
 
 
-**של**| א חסר.
+**של** | א חסר.
 
 
 ###### Variants on Demai 3:1:8
@@ -4552,7 +4552,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:8)
 
 
-**של**| א חסר.
+**של** | א חסר.
 
 
 ###### Variants on Demai 3:1:9
@@ -4560,7 +4560,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:9)
 
 
-**לתוך כפישה**| א לפי כפישא.
+**לתוך כפישה** | א לפי כפישא.
 
 
 ###### Variants on Demai 3:1:10
@@ -4568,7 +4568,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:10)
 
 
-**זתים**| א זיתי.
+**זתים** | א זיתי.
 
 
 ###### Variants on Demai 3:1:11
@@ -4576,7 +4576,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:11)
 
 
-**של**| א חסר.
+**של** | א חסר.
 
 
 ###### Variants on Demai 3:1:12
@@ -4584,7 +4584,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:12)
 
 
-**תרומ'**| ד א תרומה.
+**תרומ'** | ד א תרומה.
 
 
 ###### Variants on Demai 3:1:13
@@ -4592,7 +4592,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:13)
 
 
-**עושה**| ד עוש'.
+**עושה** | ד עוש'.
 
 
 ###### Variants on Demai 3:1:14
@@ -4600,7 +4600,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:14)
 
 
-**זתים**| (בצילום: ותים ?).
+**זתים** | (בצילום: ותים ?).
 
 
 ###### Variants on Demai 3:1:15
@@ -4608,7 +4608,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:15)
 
 
-**זתים של חולין**| א זיתי חוליו.
+**זתים של חולין** | א זיתי חוליו.
 
 
 ###### Variants on Demai 3:1:16
@@ -4616,7 +4616,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:16)
 
 
-**ונותן**| א [ונוטל] ונותן.
+**ונותן** | א [ונוטל] ונותן.
 
 
 ###### Variants on Demai 3:1:17
@@ -4624,7 +4624,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:17)
 
 
-**את**| א חסר.
+**את** | א חסר.
 
 
 ###### Variants on Demai 3:1:18
@@ -4632,7 +4632,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:1:18)
 
 
-**חבר**| ב ד סתום.
+**חבר** | ב ד סתום.
 
 
 
@@ -4643,7 +4643,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:2:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:2:1)
 
 
-**הארץ**| ד סתום.
+**הארץ** | ד סתום.
 
 
 
@@ -4654,7 +4654,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:1)
 
 
-**תרומת**| ד תרומות.
+**תרומת** | ד תרומות.
 
 
 ###### Variants on Demai 3:3:2
@@ -4662,7 +4662,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:2)
 
 
-**ותרומת**| ד ותרומ'.
+**ותרומת** | ד ותרומ'.
 
 
 ###### Variants on Demai 3:3:3
@@ -4670,7 +4670,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:3)
 
 
-**שנתערבה**| א שנתערבו.
+**שנתערבה** | א שנתערבו.
 
 
 ###### Variants on Demai 3:3:4
@@ -4678,7 +4678,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:4)
 
 
-**למכור**| א ליטול.
+**למכור** | א ליטול.
 
 
 ###### Variants on Demai 3:3:5
@@ -4686,7 +4686,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:5)
 
 
-**את**| א חסר.
+**את** | א חסר.
 
 
 ###### Variants on Demai 3:3:6
@@ -4694,7 +4694,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:6)
 
 
-**חולק**| ד וחולק.
+**חולק** | ד וחולק.
 
 
 ###### Variants on Demai 3:3:7
@@ -4702,7 +4702,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:7)
 
 
-**(עם ישראל)**| א חסר.
+**(עם ישראל)** | א חסר.
 
 
 ###### Variants on Demai 3:3:8
@@ -4710,7 +4710,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:8)
 
 
-**במקום כותי**| א חסר.
+**במקום כותי** | א חסר.
 
 
 ###### Variants on Demai 3:3:9
@@ -4718,7 +4718,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:9)
 
 
-**שהוא כמציל**| א שמציל.
+**שהוא כמציל** | א שמציל.
 
 
 ###### Variants on Demai 3:3:10
@@ -4726,7 +4726,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:10)
 
 
-**ישראל**| ד חסר.
+**ישראל** | ד חסר.
 
 
 ###### Variants on Demai 3:3:11
@@ -4734,7 +4734,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:11)
 
 
-**שמחזיקו**| ד שמחזיקין א שמחזיק.
+**שמחזיקו** | ד שמחזיקין א שמחזיק.
 
 
 ###### Variants on Demai 3:3:12
@@ -4742,7 +4742,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:12)
 
 
-**בכהונה**| א לכהונה.
+**בכהונה** | א לכהונה.
 
 
 ###### Variants on Demai 3:3:13
@@ -4750,7 +4750,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:13)
 
 
-**ישראל**| ד בישראל.
+**ישראל** | ד בישראל.
 
 
 ###### Variants on Demai 3:3:14
@@ -4758,7 +4758,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:14)
 
 
-**במקום**| ד א מקום.
+**במקום** | ד א מקום.
 
 
 ###### Variants on Demai 3:3:15
@@ -4766,7 +4766,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:15)
 
 
-**בו**| א אותו.
+**בו** | א אותו.
 
 
 ###### Variants on Demai 3:3:16
@@ -4774,7 +4774,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:16)
 
 
-**אוכל כהן ישראל**| א אבל כהן חבר.
+**אוכל כהן ישראל** | א אבל כהן חבר.
 
 
 ###### Variants on Demai 3:3:17
@@ -4782,7 +4782,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:17)
 
 
-**כותי**| א עם הארץ.
+**כותי** | א עם הארץ.
 
 
 ###### Variants on Demai 3:3:18
@@ -4790,7 +4790,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:18)
 
 
-**בזמן**| א חסר.
+**בזמן** | א חסר.
 
 
 ###### Variants on Demai 3:3:19
@@ -4798,7 +4798,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:19)
 
 
-**הרי זה**| א חסר.
+**הרי זה** | א חסר.
 
 
 ###### Variants on Demai 3:3:20
@@ -4806,7 +4806,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:20)
 
 
-**עמו**| א ממנו.
+**עמו** | א ממנו.
 
 
 ###### Variants on Demai 3:3:21
@@ -4814,7 +4814,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:21)
 
 
-**בכור**| א עוף.
+**בכור** | א עוף.
 
 
 ###### Variants on Demai 3:3:22
@@ -4822,7 +4822,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:22](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:22)
 
 
-**ומשקה אותו**| א ומשקהו.
+**ומשקה אותו** | א ומשקהו.
 
 
 ###### Variants on Demai 3:3:23
@@ -4830,7 +4830,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:23](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:3:23)
 
 
-**רביעי**| א רבעי ד רבעי [טהור]. ב ד סתום.
+**רביעי** | א רבעי ד רבעי [טהור]. ב ד סתום.
 
 
 
@@ -4841,7 +4841,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:1)
 
 
-**או'**| ד א אומרין.
+**או'** | ד א אומרין.
 
 
 ###### Variants on Demai 3:4:2
@@ -4849,7 +4849,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:2)
 
 
-**שנעשה**| א ונעשה.
+**שנעשה** | א ונעשה.
 
 
 ###### Variants on Demai 3:4:3
@@ -4857,7 +4857,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:3)
 
 
-**גבוי**| ד א וגליון ב גבאי.
+**גבוי** | ד א וגליון ב גבאי.
 
 
 ###### Variants on Demai 3:4:4
@@ -4865,7 +4865,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:4)
 
 
-**מחבורתו**| א מחבירותו.
+**מחבורתו** | א מחבירותו.
 
 
 ###### Variants on Demai 3:4:5
@@ -4873,7 +4873,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:5)
 
 
-**גביי**| ד א גבאי.
+**גביי** | ד א גבאי.
 
 
 ###### Variants on Demai 3:4:6
@@ -4881,7 +4881,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:6)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Demai 3:4:7
@@ -4889,7 +4889,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:7)
 
 
-**פרש**| ד א פירש.
+**פרש** | ד א פירש.
 
 
 ###### Variants on Demai 3:4:8
@@ -4897,7 +4897,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:8)
 
 
-**מגבייתו**| ד מגביותו א מגבייותו.
+**מגבייתו** | ד מגביותו א מגבייותו.
 
 
 ###### Variants on Demai 3:4:9
@@ -4905,7 +4905,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:9)
 
 
-**זה**| ד חסר.
+**זה** | ד חסר.
 
 
 ###### Variants on Demai 3:4:10
@@ -4913,7 +4913,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:4:10)
 
 
-**נאמן**| ד סתום.
+**נאמן** | ד סתום.
 
 
 
@@ -4924,7 +4924,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:1)
 
 
-**שחכר**| ד א שהיה חובר (א חוכר).
+**שחכר** | ד א שהיה חובר (א חוכר).
 
 
 ###### Variants on Demai 3:5:2
@@ -4932,7 +4932,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:2)
 
 
-**עקרי**| ב עקרו (ותוקן. עקרי) ד א עיקרי.
+**עקרי** | ב עקרו (ותוקן. עקרי) ד א עיקרי.
 
 
 ###### Variants on Demai 3:5:3
@@ -4940,7 +4940,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:3)
 
 
-**תאנים**| א תאינים.
+**תאנים** | א תאינים.
 
 
 ###### Variants on Demai 3:5:4
@@ -4948,7 +4948,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:4)
 
 
-**של**| א חסר.
+**של** | א חסר.
 
 
 ###### Variants on Demai 3:5:5
@@ -4956,7 +4956,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:5)
 
 
-**ונותן**| ד ונותנין.
+**ונותן** | ד ונותנין.
 
 
 ###### Variants on Demai 3:5:6
@@ -4964,7 +4964,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:6)
 
 
-**ואין**| א ואינו.
+**ואין** | א ואינו.
 
 
 ###### Variants on Demai 3:5:7
@@ -4972,7 +4972,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:7)
 
 
-**בידו**| א בידיו.
+**בידו** | א בידיו.
 
 
 ###### Variants on Demai 3:5:8
@@ -4980,7 +4980,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:8)
 
 
-**אין**| א אינן.
+**אין** | א אינן.
 
 
 ###### Variants on Demai 3:5:9
@@ -4988,7 +4988,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:9)
 
 
-**אם**| א חסר.
+**אם** | א חסר.
 
 
 ###### Variants on Demai 3:5:10
@@ -4996,7 +4996,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:10)
 
 
-**אמ'**| ד אמר א אומ'.
+**אמ'** | ד אמר א אומ'.
 
 
 ###### Variants on Demai 3:5:11
@@ -5004,7 +5004,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:11)
 
 
-**האכילני**| ד האכילנו.
+**האכילני** | ד האכילנו.
 
 
 ###### Variants on Demai 3:5:12
@@ -5012,7 +5012,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:12)
 
 
-**מעשר**| ד מעש'.
+**מעשר** | ד מעש'.
 
 
 ###### Variants on Demai 3:5:13
@@ -5020,7 +5020,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:5:13)
 
 
-**ומאכילו**| ב ד סתום.
+**ומאכילו** | ב ד סתום.
 
 
 
@@ -5031,7 +5031,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:1)
 
 
-**ישתמש**| ד ישתמ'.
+**ישתמש** | ד ישתמ'.
 
 
 ###### Variants on Demai 3:6:2
@@ -5039,7 +5039,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:2)
 
 
-**ובסעודתו**| כ"ה ד. ב ובס' א ולא בסעודת.
+**ובסעודתו** | כ"ה ד. ב ובס' א ולא בסעודת.
 
 
 ###### Variants on Demai 3:6:3
@@ -5047,7 +5047,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:3)
 
 
-**של**| א חסר.
+**של** | א חסר.
 
 
 ###### Variants on Demai 3:6:4
@@ -5055,7 +5055,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:4)
 
 
-**אם**| ד א אם [כן].
+**אם** | ד א אם [כן].
 
 
 ###### Variants on Demai 3:6:5
@@ -5063,7 +5063,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:5)
 
 
-**היה**| א היו.
+**היה** | א היו.
 
 
 ###### Variants on Demai 3:6:6
@@ -5071,7 +5071,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:6)
 
 
-**מותקן**| ד מתוקן א מתוקנין [הכל].
+**מותקן** | ד מתוקן א מתוקנין [הכל].
 
 
 ###### Variants on Demai 3:6:7
@@ -5079,7 +5079,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:7)
 
 
-**ידו**| א ידיו.
+**ידו** | א ידיו.
 
 
 ###### Variants on Demai 3:6:8
@@ -5087,7 +5087,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:8)
 
 
-**אפי'**| ד אפלו א אפילו.
+**אפי'** | ד אפלו א אפילו.
 
 
 ###### Variants on Demai 3:6:9
@@ -5095,7 +5095,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:9)
 
 
-**אלא**| ד חסר.
+**אלא** | ד חסר.
 
 
 ###### Variants on Demai 3:6:10
@@ -5103,7 +5103,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:10)
 
 
-**מניקות**| ד מינקת א מניקית.
+**מניקות** | ד מינקת א מניקית.
 
 
 ###### Variants on Demai 3:6:11
@@ -5111,7 +5111,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:11)
 
 
-**ששמש**| ד א ששימש.
+**ששמש** | ד א ששימש.
 
 
 ###### Variants on Demai 3:6:12
@@ -5119,7 +5119,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:12)
 
 
-**של עם הארץ**| א חסר.
+**של עם הארץ** | א חסר.
 
 
 ###### Variants on Demai 3:6:13
@@ -5127,7 +5127,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:6:13)
 
 
-**זה**| א זו.
+**זה** | א זו.
 
 
 
@@ -5138,7 +5138,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:1)
 
 
-**יושב**| א מיסב.
+**יושב** | א מיסב.
 
 
 ###### Variants on Demai 3:7:2
@@ -5146,7 +5146,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:2)
 
 
-**במשתאו**| ד במשתאו' א במשתה.
+**במשתאו** | ד במשתאו' א במשתה.
 
 
 ###### Variants on Demai 3:7:3
@@ -5154,7 +5154,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:3)
 
 
-**של עם הארץ (1)**| א חסר.
+**של עם הארץ (1)** | א חסר.
 
 
 ###### Variants on Demai 3:7:4
@@ -5162,7 +5162,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:4)
 
 
-**ובסעודתו של עם**| א וסעודת עם.
+**ובסעודתו של עם** | א וסעודת עם.
 
 
 ###### Variants on Demai 3:7:5
@@ -5170,7 +5170,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:5)
 
 
-**אפי'**| ד אפלו א אפילו.
+**אפי'** | ד אפלו א אפילו.
 
 
 ###### Variants on Demai 3:7:6
@@ -5178,7 +5178,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:6)
 
 
-**נוטל ואוכל מיד**| ד א חסר.
+**נוטל ואוכל מיד** | ד א חסר.
 
 
 ###### Variants on Demai 3:7:7
@@ -5186,7 +5186,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:7)
 
 
-**לו**| א זו.
+**לו** | א זו.
 
 
 ###### Variants on Demai 3:7:8
@@ -5194,7 +5194,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:8)
 
 
-**מוסב**| ד א מיסב.
+**מוסב** | ד א מיסב.
 
 
 ###### Variants on Demai 3:7:9
@@ -5202,7 +5202,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:9)
 
 
-**אצלו**| א עמו.
+**אצלו** | א עמו.
 
 
 ###### Variants on Demai 3:7:10
@@ -5210,7 +5210,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:7:10)
 
 
-**במקום אחר**| ד במקום אחד א במקום אם.
+**במקום אחר** | ד במקום אחד א במקום אם.
 
 
 
@@ -5221,7 +5221,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:1)
 
 
-**יושב**| ד א מיסב.
+**יושב** | ד א מיסב.
 
 
 ###### Variants on Demai 3:8:2
@@ -5229,7 +5229,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:2)
 
 
-**של עם הארץ (1)**| א חסר.
+**של עם הארץ (1)** | א חסר.
 
 
 ###### Variants on Demai 3:8:3
@@ -5237,7 +5237,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:3)
 
 
-**אפי'**| ד אפלו א אפילו.
+**אפי'** | ד אפלו א אפילו.
 
 
 ###### Variants on Demai 3:8:4
@@ -5245,7 +5245,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:4)
 
 
-**רואין**| ד רואי'.
+**רואין** | ד רואי'.
 
 
 ###### Variants on Demai 3:8:5
@@ -5253,7 +5253,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:5)
 
 
-**ושותה מיד**| ד ושותה.
+**ושותה מיד** | ד ושותה.
 
 
 ###### Variants on Demai 3:8:6
@@ -5261,7 +5261,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:6)
 
 
-**אע"פ**| ד א אף על פי.
+**אע"פ** | ד א אף על פי.
 
 
 ###### Variants on Demai 3:8:7
@@ -5269,7 +5269,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:7)
 
 
-**שאמרו**| א שאמ'.
+**שאמרו** | א שאמ'.
 
 
 ###### Variants on Demai 3:8:8
@@ -5277,7 +5277,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:8)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Demai 3:8:9
@@ -5285,7 +5285,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:9)
 
 
-**בחנות**| ד בחנו'.
+**בחנות** | ד בחנו'.
 
 
 ###### Variants on Demai 3:8:10
@@ -5293,7 +5293,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:8:10)
 
 
-**זו**| ד זה.
+**זו** | ד זה.
 
 
 
@@ -5304,7 +5304,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:1)
 
 
-**בחנות**| ד בחנות [של חבר] א בחנות [חבר].
+**בחנות** | ד בחנות [של חבר] א בחנות [חבר].
 
 
 ###### Variants on Demai 3:9:2
@@ -5312,7 +5312,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:2)
 
 
-**אע"פ**| ד א אף על פי.
+**אע"פ** | ד א אף על פי.
 
 
 ###### Variants on Demai 3:9:3
@@ -5320,7 +5320,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:3)
 
 
-**הרי זה**| א חסר.
+**הרי זה** | א חסר.
 
 
 ###### Variants on Demai 3:9:4
@@ -5328,7 +5328,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:4)
 
 
-**ואינו**| א אינו.
+**ואינו** | א אינו.
 
 
 ###### Variants on Demai 3:9:5
@@ -5336,7 +5336,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:5)
 
 
-**החליף**| א מחליף.
+**החליף** | א מחליף.
 
 
 ###### Variants on Demai 3:9:6
@@ -5344,7 +5344,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:6)
 
 
-**אין**| א אינה.
+**אין** | א אינה.
 
 
 ###### Variants on Demai 3:9:7
@@ -5352,7 +5352,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:7)
 
 
-**ממנו**| א הימנו.
+**ממנו** | א הימנו.
 
 
 ###### Variants on Demai 3:9:8
@@ -5360,7 +5360,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:8)
 
 
-**מתארחין**| כ"ה ד א. ב מתאחרין.
+**מתארחין** | כ"ה ד א. ב מתאחרין.
 
 
 ###### Variants on Demai 3:9:9
@@ -5368,7 +5368,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:9)
 
 
-**ואע"פ**| ד ואף על פי א אף על פי.
+**ואע"פ** | ד ואף על פי א אף על פי.
 
 
 ###### Variants on Demai 3:9:10
@@ -5376,7 +5376,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:10)
 
 
-**שאמרו**| כ"ה ד א. ב שאמר.
+**שאמרו** | כ"ה ד א. ב שאמר.
 
 
 ###### Variants on Demai 3:9:11
@@ -5384,7 +5384,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:11)
 
 
-**הוא**| כ"ה ד א. ב היא.
+**הוא** | כ"ה ד א. ב היא.
 
 
 ###### Variants on Demai 3:9:12
@@ -5392,7 +5392,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:12)
 
 
-**הנחש**| א נחש.
+**הנחש** | א נחש.
 
 
 ###### Variants on Demai 3:9:13
@@ -5400,7 +5400,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:13)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Demai 3:9:14
@@ -5408,7 +5408,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:14)
 
 
-**מתארחין**| כ"ה ד א. ב מתאחרין.
+**מתארחין** | כ"ה ד א. ב מתאחרין.
 
 
 ###### Variants on Demai 3:9:15
@@ -5416,7 +5416,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:15)
 
 
-**אין**| ד חסר. א אינו.
+**אין** | ד חסר. א אינו.
 
 
 ###### Variants on Demai 3:9:16
@@ -5432,7 +5432,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:17)
 
 
-**ואחד מעבדיו נאמן**| ד חסר. א אחד מעבדיו.
+**ואחד מעבדיו נאמן** | ד חסר. א אחד מעבדיו.
 
 
 ###### Variants on Demai 3:9:18
@@ -5440,7 +5440,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:18)
 
 
-**נאמן ואחד**| א חסר. ד ואחת.
+**נאמן ואחד** | א חסר. ד ואחת.
 
 
 ###### Variants on Demai 3:9:19
@@ -5448,7 +5448,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:19)
 
 
-**ממשפחותיו**| ד משפחתו א ומשפחותיו.
+**ממשפחותיו** | ד משפחתו א ומשפחותיו.
 
 
 ###### Variants on Demai 3:9:20
@@ -5456,7 +5456,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:20)
 
 
-**נאמנת**| א נאמן.
+**נאמנת** | א נאמן.
 
 
 ###### Variants on Demai 3:9:21
@@ -5464,7 +5464,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:9:21)
 
 
-**אינן רשאין**| א אינו רשאי.
+**אינן רשאין** | א אינו רשאי.
 
 
 
@@ -5475,7 +5475,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:1)
 
 
-**חייבו**| א חייבום.
+**חייבו** | א חייבום.
 
 
 ###### Variants on Demai 3:10:2
@@ -5483,7 +5483,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:2)
 
 
-**אותן**| א חסר.
+**אותן** | א חסר.
 
 
 ###### Variants on Demai 3:10:3
@@ -5491,7 +5491,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:3)
 
 
-**פטורין**| ד ופטורין א ופטור.
+**פטורין** | ד ופטורין א ופטור.
 
 
 ###### Variants on Demai 3:10:4
@@ -5499,7 +5499,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:4)
 
 
-**השני**| א השיני.
+**השני** | א השיני.
 
 
 ###### Variants on Demai 3:10:5
@@ -5507,7 +5507,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:5)
 
 
-**במי**| ד א במה.
+**במי** | ד א במה.
 
 
 ###### Variants on Demai 3:10:6
@@ -5515,7 +5515,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:6)
 
 
-**דברים אמורים**| א דבר' אמו'.
+**דברים אמורים** | א דבר' אמו'.
 
 
 ###### Variants on Demai 3:10:7
@@ -5523,7 +5523,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:7)
 
 
-**חנותו**| א ביתו.
+**חנותו** | א ביתו.
 
 
 ###### Variants on Demai 3:10:8
@@ -5531,7 +5531,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:8)
 
 
-**המוכר בפלטיר**| א מוכר בפלטר.
+**המוכר בפלטיר** | א מוכר בפלטר.
 
 
 ###### Variants on Demai 3:10:9
@@ -5539,7 +5539,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:9)
 
 
-**בחנות**| ד בחנית.
+**בחנות** | ד בחנית.
 
 
 ###### Variants on Demai 3:10:10
@@ -5547,7 +5547,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:10)
 
 
-**הסמוכה**| ד הסמוכ'.
+**הסמוכה** | ד הסמוכ'.
 
 
 ###### Variants on Demai 3:10:11
@@ -5555,7 +5555,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:11)
 
 
-**חייב**| א [הרי זה] חייב.
+**חייב** | א [הרי זה] חייב.
 
 
 ###### Variants on Demai 3:10:12
@@ -5563,7 +5563,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:12)
 
 
-**בשני**| א בשיני.
+**בשני** | א בשיני.
 
 
 ###### Variants on Demai 3:10:13
@@ -5571,7 +5571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:13)
 
 
-**לימדד**| ד א למוד.
+**לימדד** | ד א למוד.
 
 
 ###### Variants on Demai 3:10:14
@@ -5579,7 +5579,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:14)
 
 
-**ומדדו**| ד ומודדו א מודדו.
+**ומדדו** | ד ומודדו א מודדו.
 
 
 ###### Variants on Demai 3:10:15
@@ -5587,7 +5587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:15)
 
 
-**גסה בין דקה**| ד בגס' ובין בדק' א גסה דקה.
+**גסה בין דקה** | ד בגס' ובין בדק' א גסה דקה.
 
 
 ###### Variants on Demai 3:10:16
@@ -5595,7 +5595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:16)
 
 
-**טפילה דקה**| ד דקה טפילה.
+**טפילה דקה** | ד דקה טפילה.
 
 
 ###### Variants on Demai 3:10:17
@@ -5603,7 +5603,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:10:17)
 
 
-**לגסה**| ד לגסה [את שדרכו לימדד בדק' ומדדו בין בדקה בין בגסה טפילה גסה לדק'] א לגסה [את שדרכו למוד בדקה מודדו בין בגסה בין בדקה טפילה גסה לדקה]. ב ד סתום.
+**לגסה** | ד לגסה [את שדרכו לימדד בדק' ומדדו בין בדקה בין בגסה טפילה גסה לדק'] א לגסה [את שדרכו למוד בדקה מודדו בין בגסה בין בדקה טפילה גסה לדקה]. ב ד סתום.
 
 
 
@@ -5614,7 +5614,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:1)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Demai 3:11:2
@@ -5622,7 +5622,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:2)
 
 
-**דברים**| ד דברי'.
+**דברים** | ד דברי'.
 
 
 ###### Variants on Demai 3:11:3
@@ -5630,7 +5630,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:3)
 
 
-**הנמכרין**| א הנמכרים.
+**הנמכרין** | א הנמכרים.
 
 
 ###### Variants on Demai 3:11:4
@@ -5638,7 +5638,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:4)
 
 
-**בגסה**| ד בגס'.
+**בגסה** | ד בגס'.
 
 
 ###### Variants on Demai 3:11:5
@@ -5646,7 +5646,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:5)
 
 
-**אילו**| ד חסר.
+**אילו** | ד חסר.
 
 
 ###### Variants on Demai 3:11:6
@@ -5654,7 +5654,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:6)
 
 
-**תבואות וקטניות**| א תבואה וקיטנית.
+**תבואות וקטניות** | א תבואה וקיטנית.
 
 
 ###### Variants on Demai 3:11:7
@@ -5662,7 +5662,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:7)
 
 
-**דרכן**| ד דרכו.
+**דרכן** | ד דרכו.
 
 
 ###### Variants on Demai 3:11:8
@@ -5670,7 +5670,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:8)
 
 
-**וחכמים**| א וחכמ'.
+**וחכמים** | א וחכמ'.
 
 
 ###### Variants on Demai 3:11:9
@@ -5678,7 +5678,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:9)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 3:11:10
@@ -5686,7 +5686,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:10)
 
 
-**אף**| ד חסר.
+**אף** | ד חסר.
 
 
 ###### Variants on Demai 3:11:11
@@ -5694,7 +5694,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:11)
 
 
-**דברים**| א חסר.
+**דברים** | א חסר.
 
 
 ###### Variants on Demai 3:11:12
@@ -5702,7 +5702,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:12)
 
 
-**שדרכן**| א דרכן.
+**שדרכן** | א דרכן.
 
 
 ###### Variants on Demai 3:11:13
@@ -5710,7 +5710,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:13)
 
 
-**למדד**| ד א לימדד.
+**למדד** | ד א לימדד.
 
 
 ###### Variants on Demai 3:11:14
@@ -5718,7 +5718,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:14)
 
 
-**ומדדן**| א מודדן.
+**ומדדן** | א מודדן.
 
 
 ###### Variants on Demai 3:11:15
@@ -5726,7 +5726,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:15)
 
 
-**משפיעה**| א משפען.
+**משפיעה** | א משפען.
 
 
 ###### Variants on Demai 3:11:16
@@ -5734,7 +5734,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:16)
 
 
-**דמיי**| ד דמים.
+**דמיי** | ד דמים.
 
 
 ###### Variants on Demai 3:11:17
@@ -5742,7 +5742,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:17)
 
 
-**אם**| א חסר.
+**אם** | א חסר.
 
 
 ###### Variants on Demai 3:11:18
@@ -5750,7 +5750,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:18)
 
 
-**מדדן**| א מכרן.
+**מדדן** | א מכרן.
 
 
 ###### Variants on Demai 3:11:19
@@ -5758,7 +5758,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:19)
 
 
-**נחמיה**| א נחמיא.
+**נחמיה** | א נחמיא.
 
 
 ###### Variants on Demai 3:11:20
@@ -5766,7 +5766,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:20)
 
 
-**או'**| ד אומ'.
+**או'** | ד אומ'.
 
 
 ###### Variants on Demai 3:11:21
@@ -5774,7 +5774,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:21)
 
 
-**הוא**| א היא (ב"פ).
+**הוא** | א היא (ב"פ).
 
 
 ###### Variants on Demai 3:11:22
@@ -5782,7 +5782,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:22](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:11:22)
 
 
-**כדקה... כגסה**| ד א בדקה... בגסה.
+**כדקה... כגסה** | ד א בדקה... בגסה.
 
 
 
@@ -5793,7 +5793,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:1)
 
 
-**בי ר'**| ד בר' א בנו של ר'.
+**בי ר'** | ד בר' א בנו של ר'.
 
 
 ###### Variants on Demai 3:12:2
@@ -5801,7 +5801,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:2)
 
 
-**ברוקה**| ד ברוקא.
+**ברוקה** | ד ברוקא.
 
 
 ###### Variants on Demai 3:12:3
@@ -5809,7 +5809,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:3)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 3:12:4
@@ -5817,7 +5817,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:4)
 
 
-**אפי'**| א אפילו.
+**אפי'** | א אפילו.
 
 
 ###### Variants on Demai 3:12:5
@@ -5825,7 +5825,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:5)
 
 
-**לו**| א חסר.
+**לו** | א חסר.
 
 
 ###### Variants on Demai 3:12:6
@@ -5833,7 +5833,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:6)
 
 
-**שמעון בן גמליאל**| א שמע' בן גמל'.
+**שמעון בן גמליאל** | א שמע' בן גמל'.
 
 
 ###### Variants on Demai 3:12:7
@@ -5841,7 +5841,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:7)
 
 
-**או'**| ד אומ'.
+**או'** | ד אומ'.
 
 
 ###### Variants on Demai 3:12:8
@@ -5849,7 +5849,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:8)
 
 
-**משם**| א משום.
+**משם** | א משום.
 
 
 ###### Variants on Demai 3:12:9
@@ -5857,7 +5857,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:9)
 
 
-**יוסה**| ד א יוסי.
+**יוסה** | ד א יוסי.
 
 
 ###### Variants on Demai 3:12:10
@@ -5865,7 +5865,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:10)
 
 
-**קליעה של שום**| א חסר.
+**קליעה של שום** | א חסר.
 
 
 ###### Variants on Demai 3:12:11
@@ -5873,7 +5873,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:11)
 
 
-**וסלי**| א סלי.
+**וסלי** | א סלי.
 
 
 ###### Variants on Demai 3:12:12
@@ -5881,7 +5881,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:12)
 
 
-**וסלי**| ד סלי. א חסר.
+**וסלי** | ד סלי. א חסר.
 
 
 ###### Variants on Demai 3:12:13
@@ -5889,7 +5889,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:13)
 
 
-**ענבים**| א וענבים.
+**ענבים** | א וענבים.
 
 
 ###### Variants on Demai 3:12:14
@@ -5897,7 +5897,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:14)
 
 
-**של**| א חסר.
+**של** | א חסר.
 
 
 ###### Variants on Demai 3:12:15
@@ -5905,7 +5905,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:15)
 
 
-**לימין במדה**| א לימון מידה.
+**לימין במדה** | א לימון מידה.
 
 
 ###### Variants on Demai 3:12:16
@@ -5913,7 +5913,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:16)
 
 
-**מלימין**| ד מילימון א מלימון.
+**מלימין** | ד מילימון א מלימון.
 
 
 ###### Variants on Demai 3:12:17
@@ -5921,7 +5921,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:17)
 
 
-**במדה**| א מידה.
+**במדה** | א מידה.
 
 
 ###### Variants on Demai 3:12:18
@@ -5929,7 +5929,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:18)
 
 
-**במדה... במדה**| א מידה... מידה.
+**במדה... במדה** | א מידה... מידה.
 
 
 ###### Variants on Demai 3:12:19
@@ -5937,7 +5937,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:19)
 
 
-**גמליאל**| א גמל'.
+**גמליאל** | א גמל'.
 
 
 ###### Variants on Demai 3:12:20
@@ -5945,7 +5945,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:20)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Demai 3:12:21
@@ -5953,7 +5953,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:21)
 
 
-**משם**| ד חסר. א משום.
+**משם** | ד חסר. א משום.
 
 
 ###### Variants on Demai 3:12:22
@@ -5961,7 +5961,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:22](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:22)
 
 
-**יסה**| ד א יוסי.
+**יסה** | ד א יוסי.
 
 
 ###### Variants on Demai 3:12:23
@@ -5969,7 +5969,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:23](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:23)
 
 
-**קליעה**| א קליפה.
+**קליעה** | א קליפה.
 
 
 ###### Variants on Demai 3:12:24
@@ -5977,7 +5977,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:24](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:24)
 
 
-**היא**| ד הוא א זו.
+**היא** | ד הוא א זו.
 
 
 ###### Variants on Demai 3:12:25
@@ -5985,7 +5985,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:25](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:25)
 
 
-**כמדת**| ד במדת א מידה.
+**כמדת** | ד במדת א מידה.
 
 
 ###### Variants on Demai 3:12:26
@@ -5993,7 +5993,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:26](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:12:26)
 
 
-**גסה**| ב סתום.
+**גסה** | ב סתום.
 
 
 
@@ -6004,7 +6004,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:13:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:13:1)
 
 
-**למכור**| ד למכו'.
+**למכור** | ד למכו'.
 
 
 ###### Variants on Demai 3:13:2
@@ -6012,7 +6012,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:13:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:13:2)
 
 
-**דמיי**| ד דמאי א [את] הדמיי.
+**דמיי** | ד דמאי א [את] הדמיי.
 
 
 ###### Variants on Demai 3:13:3
@@ -6020,7 +6020,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:13:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:13:3)
 
 
-**בעל הבית**| א חסר.
+**בעל הבית** | א חסר.
 
 
 ###### Variants on Demai 3:13:4
@@ -6028,7 +6028,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:13:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:13:4)
 
 
-**וחכמים**| א וחכמ'.
+**וחכמים** | א וחכמ'.
 
 
 ###### Variants on Demai 3:13:5
@@ -6036,7 +6036,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:13:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:13:5)
 
 
-**אומ'**| ד אומרין.
+**אומ'** | ד אומרין.
 
 
 ###### Variants on Demai 3:13:6
@@ -6044,7 +6044,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:13:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:13:6)
 
 
-**לחבירו**| ד לחברו.
+**לחבירו** | ד לחברו.
 
 
 ###### Variants on Demai 3:13:7
@@ -6052,7 +6052,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:13:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:13:7)
 
 
-**לו**| א חסר.
+**לו** | א חסר.
 
 
 
@@ -6063,7 +6063,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:1)
 
 
-**בין... ובין**| א ביד... וביד.
+**בין... ובין** | א ביד... וביד.
 
 
 ###### Variants on Demai 3:14:2
@@ -6071,7 +6071,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:2)
 
 
-**לחבר**| א חבר.
+**לחבר** | א חבר.
 
 
 ###### Variants on Demai 3:14:3
@@ -6079,7 +6079,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:3)
 
 
-**רבן... להודיע**| א חסר.
+**רבן... להודיע** | א חסר.
 
 
 ###### Variants on Demai 3:14:4
@@ -6087,7 +6087,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:4)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Demai 3:14:5
@@ -6095,7 +6095,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:5)
 
 
-**(עם הארץ)**| ד חסר. ב נמחק ע"י נקודות למעלה.
+**(עם הארץ)** | ד חסר. ב נמחק ע"י נקודות למעלה.
 
 
 ###### Variants on Demai 3:14:6
@@ -6103,7 +6103,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:6)
 
 
-**לחבר**| כ"ה ד. ב לעם הארץ.
+**לחבר** | כ"ה ד. ב לעם הארץ.
 
 
 ###### Variants on Demai 3:14:7
@@ -6111,7 +6111,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:7)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Demai 3:14:8
@@ -6119,7 +6119,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:8)
 
 
-**ששילח**| ד ששלח.
+**ששילח** | ד ששלח.
 
 
 ###### Variants on Demai 3:14:9
@@ -6127,7 +6127,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:9)
 
 
-**לי ר'**| א לר'.
+**לי ר'** | א לר'.
 
 
 ###### Variants on Demai 3:14:10
@@ -6135,7 +6135,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:10)
 
 
-**יוסה**| ד א יוסי.
+**יוסה** | ד א יוסי.
 
 
 ###### Variants on Demai 3:14:11
@@ -6143,7 +6143,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:11)
 
 
-**בי ר'**| ד בי רבי א בר'.
+**בי ר'** | ד בי רבי א בר'.
 
 
 ###### Variants on Demai 3:14:12
@@ -6151,7 +6151,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:12)
 
 
-**גדול**| א חסר.
+**גדול** | א חסר.
 
 
 ###### Variants on Demai 3:14:13
@@ -6159,7 +6159,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:13)
 
 
-**מציפורי**| ד מצפורי א בציפורי.
+**מציפורי** | ד מצפורי א בציפורי.
 
 
 ###### Variants on Demai 3:14:14
@@ -6167,7 +6167,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:14)
 
 
-**בידי**| א לידי.
+**בידי** | א לידי.
 
 
 ###### Variants on Demai 3:14:15
@@ -6175,7 +6175,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:15)
 
 
-**ממנו**| א בו.
+**ממנו** | א בו.
 
 
 ###### Variants on Demai 3:14:16
@@ -6183,7 +6183,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:16)
 
 
-**שלשה**| ד שלש'.
+**שלשה** | ד שלש'.
 
 
 ###### Variants on Demai 3:14:17
@@ -6191,7 +6191,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:17)
 
 
-**אחד**| א חסר.
+**אחד** | א חסר.
 
 
 ###### Variants on Demai 3:14:18
@@ -6199,7 +6199,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:18)
 
 
-**ודיי**| ד ודאי א וודיי.
+**ודיי** | ד ודאי א וודיי.
 
 
 ###### Variants on Demai 3:14:19
@@ -6207,7 +6207,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:19)
 
 
-**ושהיה**| א והיה.
+**ושהיה** | א והיה.
 
 
 ###### Variants on Demai 3:14:20
@@ -6215,7 +6215,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:20)
 
 
-**ושלא**| א ולא.
+**ושלא** | א ולא.
 
 
 ###### Variants on Demai 3:14:21
@@ -6223,7 +6223,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:21)
 
 
-**בידו**| א בידי.
+**בידו** | א בידי.
 
 
 ###### Variants on Demai 3:14:22
@@ -6231,7 +6231,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:22](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:22)
 
 
-**[זה]**| ד א זו. ב חסר.
+**[זה]** | ד א זו. ב חסר.
 
 
 ###### Variants on Demai 3:14:23
@@ -6239,7 +6239,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:23](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:23)
 
 
-**שאילו**| ד שאלו א שאם.
+**שאילו** | ד שאלו א שאם.
 
 
 ###### Variants on Demai 3:14:24
@@ -6247,7 +6247,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:24](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:24)
 
 
-**ממנו**| א חסר.
+**ממנו** | א חסר.
 
 
 ###### Variants on Demai 3:14:25
@@ -6255,7 +6255,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:25](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:14:25)
 
 
-**עליו**| ב סתום.
+**עליו** | ב סתום.
 
 
 
@@ -6266,7 +6266,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:1)
 
 
-**ואמ'**| ד ואמר.
+**ואמ'** | ד ואמר.
 
 
 ###### Variants on Demai 3:15:2
@@ -6274,7 +6274,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:2)
 
 
-**זו... וזו**| ד א זה... וזה.
+**זו... וזו** | ד א זה... וזה.
 
 
 ###### Variants on Demai 3:15:3
@@ -6282,7 +6282,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:3)
 
 
-**אין נאמן**| א חסר.
+**אין נאמן** | א חסר.
 
 
 ###### Variants on Demai 3:15:4
@@ -6290,7 +6290,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:4)
 
 
-**לימכר**| א לימנות.
+**לימכר** | א לימנות.
 
 
 ###### Variants on Demai 3:15:5
@@ -6298,7 +6298,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:5)
 
 
-**דמיי**| ד דמאי.
+**דמיי** | ד דמאי.
 
 
 ###### Variants on Demai 3:15:6
@@ -6306,7 +6306,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:6)
 
 
-**נאמן**| ב ד פתוח.
+**נאמן** | ב ד פתוח.
 
 
 ###### Variants on Demai 3:15:7
@@ -6314,7 +6314,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:7)
 
 
-**חבר**| א [איתמר] חבר.
+**חבר** | א [איתמר] חבר.
 
 
 ###### Variants on Demai 3:15:8
@@ -6322,7 +6322,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:8)
 
 
-**משפיע ומתוקן ונתמנה**| א משפיעין מתוקן נתמנה.
+**משפיע ומתוקן ונתמנה** | א משפיעין מתוקן נתמנה.
 
 
 ###### Variants on Demai 3:15:9
@@ -6330,7 +6330,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:9)
 
 
-**דמיי**| ד א דמאי.
+**דמיי** | ד א דמאי.
 
 
 ###### Variants on Demai 3:15:10
@@ -6338,7 +6338,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:10)
 
 
-**שכל... להודיע**| א חסר.
+**שכל... להודיע** | א חסר.
 
 
 ###### Variants on Demai 3:15:11
@@ -6346,7 +6346,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:11)
 
 
-**דמיי**| ד דמאי.
+**דמיי** | ד דמאי.
 
 
 ###### Variants on Demai 3:15:12
@@ -6354,7 +6354,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:12)
 
 
-**להודיע**| ד להודי'.
+**להודיע** | ד להודי'.
 
 
 ###### Variants on Demai 3:15:13
@@ -6362,7 +6362,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:13)
 
 
-**מאכיל**| ד מאכול.
+**מאכיל** | ד מאכול.
 
 
 ###### Variants on Demai 3:15:14
@@ -6370,7 +6370,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:14)
 
 
-**את**| א חסר.
+**את** | א חסר.
 
 
 ###### Variants on Demai 3:15:15
@@ -6378,7 +6378,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:15)
 
 
-**דמיי**| ד א דמאי.
+**דמיי** | ד א דמאי.
 
 
 ###### Variants on Demai 3:15:16
@@ -6386,7 +6386,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:16)
 
 
-**ואם**| כ"ה ד. א אם ב ואמ'.
+**ואם** | כ"ה ד. א אם ב ואמ'.
 
 
 ###### Variants on Demai 3:15:17
@@ -6394,7 +6394,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:17)
 
 
-**של**| א חסר.
+**של** | א חסר.
 
 
 ###### Variants on Demai 3:15:18
@@ -6402,7 +6402,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:15:18)
 
 
-**בעל הבית מאותו המין**| א שאותו המין בעל הבית.
+**בעל הבית מאותו המין** | א שאותו המין בעל הבית.
 
 
 
@@ -6413,7 +6413,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:16:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:16:1)
 
 
-**קופה אין**| א קופה [ביום טוב] לא היו.
+**קופה אין** | א קופה [ביום טוב] לא היו.
 
 
 ###### Variants on Demai 3:16:2
@@ -6421,7 +6421,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:16:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:16:2)
 
 
-**(ביום טוב)**| ד א חסר.
+**(ביום טוב)** | ד א חסר.
 
 
 ###### Variants on Demai 3:16:3
@@ -6429,7 +6429,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:16:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:16:3)
 
 
-**בצנעה גובין**| ד גובן בצנעה א גובין בצינעא.
+**בצנעה גובין** | ד גובן בצנעה א גובין בצינעא.
 
 
 ###### Variants on Demai 3:16:4
@@ -6437,7 +6437,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:16:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:16:4)
 
 
-**שכונה ושכונה**| כ"ה ד א. ב שכינה ושכינה. ב ד סתום.
+**שכונה ושכונה** | כ"ה ד א. ב שכינה ושכינה. ב ד סתום.
 
 
 
@@ -6448,7 +6448,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:1)
 
 
-**פתחיהן**| א פיתחן.
+**פתחיהן** | א פיתחן.
 
 
 ###### Variants on Demai 3:17:2
@@ -6456,7 +6456,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:2)
 
 
-**וחכמי'**| ד וחכמים א וחכמ'.
+**וחכמי'** | ד וחכמים א וחכמ'.
 
 
 ###### Variants on Demai 3:17:3
@@ -6464,7 +6464,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:3)
 
 
-**או'**| ד אומרין א אומ'.
+**או'** | ד אומרין א אומ'.
 
 
 ###### Variants on Demai 3:17:4
@@ -6472,7 +6472,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:4)
 
 
-**אפי'**| ד אפלו א אפילו.
+**אפי'** | ד אפלו א אפילו.
 
 
 ###### Variants on Demai 3:17:5
@@ -6480,7 +6480,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:5)
 
 
-**נתנו להם**| א ניתנה להן.
+**נתנו להם** | א ניתנה להן.
 
 
 ###### Variants on Demai 3:17:6
@@ -6488,7 +6488,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:6)
 
 
-**אותה**| א חסר.
+**אותה** | א חסר.
 
 
 ###### Variants on Demai 3:17:7
@@ -6496,7 +6496,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:7)
 
 
-**נותנות**| ד מתנות.
+**נותנות** | ד מתנות.
 
 
 ###### Variants on Demai 3:17:8
@@ -6504,7 +6504,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:8)
 
 
-**ובצים**| ד א וביצים.
+**ובצים** | ד א וביצים.
 
 
 ###### Variants on Demai 3:17:9
@@ -6512,7 +6512,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:9)
 
 
-**של**| א חסר.
+**של** | א חסר.
 
 
 ###### Variants on Demai 3:17:10
@@ -6520,7 +6520,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/3:17:10)
 
 
-**אין צריכין**| א אינו צריך.
+**אין צריכין** | א אינו צריך.
 
 
 
@@ -6534,7 +6534,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:1)
 
 
-**כולו**| א חסר.
+**כולו** | א חסר.
 
 
 ###### Variants on Demai 4:1:2
@@ -6542,7 +6542,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:2)
 
 
-**אסור**| ד אסו' א [הרי זה] אסור.
+**אסור** | ד אסו' א [הרי זה] אסור.
 
 
 ###### Variants on Demai 4:1:3
@@ -6550,7 +6550,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:3)
 
 
-**אין**| א אינו (ב"פ).
+**אין** | א אינו (ב"פ).
 
 
 ###### Variants on Demai 4:1:4
@@ -6558,7 +6558,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:4)
 
 
-**שצריך**| ד שצרי'.
+**שצריך** | ד שצרי'.
 
 
 ###### Variants on Demai 4:1:5
@@ -6566,7 +6566,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:5)
 
 
-**ולעשר**| א לעשר.
+**ולעשר** | א לעשר.
 
 
 ###### Variants on Demai 4:1:6
@@ -6574,7 +6574,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:6)
 
 
-**שמחוסר**| ד שמחסר.
+**שמחוסר** | ד שמחסר.
 
 
 ###### Variants on Demai 4:1:7
@@ -6582,7 +6582,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:7)
 
 
-**מניין**| א חסר.
+**מניין** | א חסר.
 
 
 ###### Variants on Demai 4:1:8
@@ -6590,7 +6590,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:8)
 
 
-**וליטול**| א ליטול.
+**וליטול** | א ליטול.
 
 
 ###### Variants on Demai 4:1:9
@@ -6598,7 +6598,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:9)
 
 
-**אחד**| ד א אחד [ולהניח אחד].
+**אחד** | ד א אחד [ולהניח אחד].
 
 
 ###### Variants on Demai 4:1:10
@@ -6606,7 +6606,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:10)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Demai 4:1:11
@@ -6614,7 +6614,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:1:11)
 
 
-**ונמצא**| א נמצא.
+**ונמצא** | א נמצא.
 
 
 
@@ -6625,7 +6625,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:2:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:2:1)
 
 
-**[להחזיר עלי]**| כ"ה ד. א להחזיר על. ב חסר.
+**[להחזיר עלי]** | כ"ה ד. א להחזיר על. ב חסר.
 
 
 ###### Variants on Demai 4:2:2
@@ -6633,7 +6633,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:2:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:2:2)
 
 
-**ירק ולהקל ממשאו**| א ירקו ולהשליך ממשואו.
+**ירק ולהקל ממשאו** | א ירקו ולהשליך ממשואו.
 
 
 ###### Variants on Demai 4:2:3
@@ -6641,7 +6641,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:2:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:2:3)
 
 
-**יוסה**| ד א יוסי.
+**יוסה** | ד א יוסי.
 
 
 ###### Variants on Demai 4:2:4
@@ -6649,7 +6649,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:2:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:2:4)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 4:2:5
@@ -6657,7 +6657,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:2:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:2:5)
 
 
-**בודיי**| ד בודאי א וודאי.
+**בודיי** | ד בודאי א וודאי.
 
 
 ###### Variants on Demai 4:2:6
@@ -6665,7 +6665,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:2:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:2:6)
 
 
-**ובדמיי**| ד ובדמאי א דמאי.
+**ובדמיי** | ד ובדמאי א דמאי.
 
 
 
@@ -6676,7 +6676,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:3:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:3:1)
 
 
-**בדרך**| א בשוק.
+**בדרך** | א בשוק.
 
 
 ###### Variants on Demai 4:3:2
@@ -6684,7 +6684,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:3:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:3:2)
 
 
-**לאכלן**| א לאוכלן.
+**לאכלן** | א לאוכלן.
 
 
 ###### Variants on Demai 4:3:3
@@ -6692,7 +6692,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:3:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:3:3)
 
 
-**יוסה**| ד א יוסי.
+**יוסה** | ד א יוסי.
 
 
 ###### Variants on Demai 4:3:4
@@ -6700,7 +6700,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:3:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:3:4)
 
 
-**אומר**| א אומ'.
+**אומר** | א אומ'.
 
 
 ###### Variants on Demai 4:3:5
@@ -6708,7 +6708,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:3:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:3:5)
 
 
-**בודיי**| ד בודאי א ודאי.
+**בודיי** | ד בודאי א ודאי.
 
 
 ###### Variants on Demai 4:3:6
@@ -6716,7 +6716,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:3:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:3:6)
 
 
-**ובדמיי**| ד ובדמאי א דמאי.
+**ובדמיי** | ד ובדמאי א דמאי.
 
 
 ###### Variants on Demai 4:3:7
@@ -6724,7 +6724,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:3:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:3:7)
 
 
-**מותר**| ד סתום.
+**מותר** | ד סתום.
 
 
 
@@ -6735,7 +6735,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:4:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:4:1)
 
 
-**שבגנה**| א שבגינה.
+**שבגנה** | א שבגינה.
 
 
 ###### Variants on Demai 4:4:2
@@ -6743,7 +6743,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:4:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:4:2)
 
 
-**הרי**| א חסר.
+**הרי** | א חסר.
 
 
 ###### Variants on Demai 4:4:3
@@ -6751,7 +6751,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:4:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:4:3)
 
 
-**ביתו**| א הבית.
+**ביתו** | א הבית.
 
 
 ###### Variants on Demai 4:4:4
@@ -6759,7 +6759,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:4:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:4:4)
 
 
-**מותרת**| ב ד סתום.
+**מותרת** | ב ד סתום.
 
 
 
@@ -6770,7 +6770,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:1)
 
 
-**יוסה**| ד א יוסי.
+**יוסה** | ד א יוסי.
 
 
 ###### Variants on Demai 4:5:2
@@ -6778,7 +6778,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:2)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 4:5:3
@@ -6786,7 +6786,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:3)
 
 
-**כרוב**| כ"ה ד א. ב ברוב.
+**כרוב** | כ"ה ד א. ב ברוב.
 
 
 ###### Variants on Demai 4:5:4
@@ -6794,7 +6794,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:4)
 
 
-**שלקטו**| א שליקטו.
+**שלקטו** | א שליקטו.
 
 
 ###### Variants on Demai 4:5:5
@@ -6802,7 +6802,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:5)
 
 
-**האספרגוס**| א האיספרגוס.
+**האספרגוס** | א האיספרגוס.
 
 
 ###### Variants on Demai 4:5:6
@@ -6810,7 +6810,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:6)
 
 
-**זו**| ד א זה.
+**זו** | ד א זה.
 
 
 ###### Variants on Demai 4:5:7
@@ -6818,7 +6818,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:7)
 
 
-**לקטו לאכלו**| א נטלן לאוכלן.
+**לקטו לאכלו** | א נטלן לאוכלן.
 
 
 ###### Variants on Demai 4:5:8
@@ -6826,7 +6826,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:8)
 
 
-**לא**| ד חסר.
+**לא** | ד חסר.
 
 
 ###### Variants on Demai 4:5:9
@@ -6834,7 +6834,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:9)
 
 
-**שיעשר**| ב ד פתוח.
+**שיעשר** | ב ד פתוח.
 
 
 ###### Variants on Demai 4:5:10
@@ -6842,7 +6842,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:10)
 
 
-**ודיי**| ד א ודאי.
+**ודיי** | ד א ודאי.
 
 
 ###### Variants on Demai 4:5:11
@@ -6850,7 +6850,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:11)
 
 
-**שתיקנו**| ד שתקנו א שתיקנה.
+**שתיקנו** | ד שתקנו א שתיקנה.
 
 
 ###### Variants on Demai 4:5:12
@@ -6858,7 +6858,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:12)
 
 
-**דמיי ודמיי**| ד א דמאי ודמאי.
+**דמיי ודמיי** | ד א דמאי ודמאי.
 
 
 ###### Variants on Demai 4:5:13
@@ -6866,7 +6866,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:13)
 
 
-**שתיקנו**| ד שתקנו א שתיקנה.
+**שתיקנו** | ד שתקנו א שתיקנה.
 
 
 ###### Variants on Demai 4:5:14
@@ -6874,7 +6874,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:14)
 
 
-**ולא**| א חסר.
+**ולא** | א חסר.
 
 
 ###### Variants on Demai 4:5:15
@@ -6882,7 +6882,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:15)
 
 
-**יעקב**| א מאיר.
+**יעקב** | א מאיר.
 
 
 ###### Variants on Demai 4:5:16
@@ -6890,7 +6890,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:16)
 
 
-**יוסה**| ד א יוסי.
+**יוסה** | ד א יוסי.
 
 
 ###### Variants on Demai 4:5:17
@@ -6898,7 +6898,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:17)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 4:5:18
@@ -6906,7 +6906,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:18)
 
 
-**ודיי**| ד א ודאי.
+**ודיי** | ד א ודאי.
 
 
 ###### Variants on Demai 4:5:19
@@ -6914,7 +6914,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:19)
 
 
-**שתיקנו**| ד שתקנו א שתיקנה.
+**שתיקנו** | ד שתקנו א שתיקנה.
 
 
 ###### Variants on Demai 4:5:20
@@ -6922,7 +6922,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:20)
 
 
-**דמיי**| ד א דמאי.
+**דמיי** | ד א דמאי.
 
 
 ###### Variants on Demai 4:5:21
@@ -6930,7 +6930,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:21)
 
 
-**(דמיי... כלום)**| ד א חסר.
+**(דמיי... כלום)** | ד א חסר.
 
 
 ###### Variants on Demai 4:5:22
@@ -6938,7 +6938,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:22](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:22)
 
 
-**דמיי**| ד א דמאי.
+**דמיי** | ד א דמאי.
 
 
 ###### Variants on Demai 4:5:23
@@ -6946,7 +6946,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:23](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:23)
 
 
-**שתיקנו**| ד שתקנו א שתיקנה.
+**שתיקנו** | ד שתקנו א שתיקנה.
 
 
 ###### Variants on Demai 4:5:24
@@ -6954,7 +6954,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:24](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:24)
 
 
-**ותרומתו אין**| א ואין תרומתו.
+**ותרומתו אין** | א ואין תרומתו.
 
 
 ###### Variants on Demai 4:5:25
@@ -6962,7 +6962,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:25](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:25)
 
 
-**תרומה**| ד תרומ'.
+**תרומה** | ד תרומ'.
 
 
 ###### Variants on Demai 4:5:26
@@ -6970,7 +6970,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:26](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:5:26)
 
 
-**[אחר תרומה]**| כ"ה ד א. ב חסר. ב ד סתום.
+**[אחר תרומה]** | כ"ה ד א. ב חסר. ב ד סתום.
 
 
 
@@ -6981,7 +6981,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:1)
 
 
-**דמיי**| ד דמאי א [מוכר] דמאי.
+**דמיי** | ד דמאי א [מוכר] דמאי.
 
 
 ###### Variants on Demai 4:6:2
@@ -6989,7 +6989,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:2)
 
 
-**ואינו**| א ואין.
+**ואינו** | א ואין.
 
 
 ###### Variants on Demai 4:6:3
@@ -6997,7 +6997,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:3)
 
 
-**יודע**| ד נודע.
+**יודע** | ד נודע.
 
 
 ###### Variants on Demai 4:6:4
@@ -7005,7 +7005,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:4)
 
 
-**מאי זה**| א איזה.
+**מאי זה** | א איזה.
 
 
 ###### Variants on Demai 4:6:5
@@ -7013,7 +7013,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:5)
 
 
-**מהן**| א חסר.
+**מהן** | א חסר.
 
 
 ###### Variants on Demai 4:6:6
@@ -7021,7 +7021,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:6)
 
 
-**אסור**| א פתוח.
+**אסור** | א פתוח.
 
 
 ###### Variants on Demai 4:6:7
@@ -7029,7 +7029,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:7)
 
 
-**מפריש**| א הפריש.
+**מפריש** | א הפריש.
 
 
 ###### Variants on Demai 4:6:8
@@ -7037,7 +7037,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:8)
 
 
-**[ומעשר... תרומה]**| כ"ה ד. ב חסר.
+**[ומעשר... תרומה]** | כ"ה ד. ב חסר.
 
 
 ###### Variants on Demai 4:6:9
@@ -7045,7 +7045,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:9)
 
 
-**ומעשר ונותנן**| א ומעשרות נותנן.
+**ומעשר ונותנן** | א ומעשרות נותנן.
 
 
 ###### Variants on Demai 4:6:10
@@ -7053,7 +7053,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:6:10)
 
 
-**שלו**| ד סתום.
+**שלו** | ד סתום.
 
 
 
@@ -7064,7 +7064,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:7:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:7:1)
 
 
-**ואבד**| א אבד.
+**ואבד** | א אבד.
 
 
 ###### Variants on Demai 4:7:2
@@ -7072,7 +7072,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:7:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:7:2)
 
 
-**מהן**| א מהם.
+**מהן** | א מהם.
 
 
 ###### Variants on Demai 4:7:3
@@ -7080,7 +7080,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:7:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:7:3)
 
 
-**ודאי מפריש**| א וודאי הפריש.
+**ודאי מפריש** | א וודאי הפריש.
 
 
 ###### Variants on Demai 4:7:4
@@ -7088,7 +7088,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:7:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:7:4)
 
 
-**ותרומת**| ד ותרומה.
+**ותרומת** | ד ותרומה.
 
 
 ###### Variants on Demai 4:7:5
@@ -7096,7 +7096,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:7:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:7:5)
 
 
-**ונותנן**| א נותנן.
+**ונותנן** | א נותנן.
 
 
 ###### Variants on Demai 4:7:6
@@ -7104,7 +7104,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:7:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:7:6)
 
 
-**שירצה**| ב סתום.
+**שירצה** | ב סתום.
 
 
 
@@ -7115,7 +7115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:8:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:8:1)
 
 
-**שאינו**| ד שאין.
+**שאינו** | ד שאין.
 
 
 ###### Variants on Demai 4:8:2
@@ -7123,7 +7123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:8:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:8:2)
 
 
-**ולקח**| א לקח.
+**ולקח** | א לקח.
 
 
 ###### Variants on Demai 4:8:3
@@ -7131,7 +7131,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:8:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:8:3)
 
 
-**מאי זה מהן**| א אי זה מהם.
+**מאי זה מהן** | א אי זה מהם.
 
 
 ###### Variants on Demai 4:8:4
@@ -7139,7 +7139,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:8:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:8:4)
 
 
-**הרי זה**| א חסר.
+**הרי זה** | א חסר.
 
 
 ###### Variants on Demai 4:8:5
@@ -7147,7 +7147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:8:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:8:5)
 
 
-**אסור**| א סתום.
+**אסור** | א סתום.
 
 
 
@@ -7158,7 +7158,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:9:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:9:1)
 
 
-**מוכרין**| א מוכרן.
+**מוכרין** | א מוכרן.
 
 
 ###### Variants on Demai 4:9:2
@@ -7166,7 +7166,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:9:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:9:2)
 
 
-**נבילה**| ד נבלה.
+**נבילה** | ד נבלה.
 
 
 ###### Variants on Demai 4:9:3
@@ -7174,7 +7174,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:9:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:9:3)
 
 
-**ואינו**| א ואין.
+**ואינו** | א ואין.
 
 
 ###### Variants on Demai 4:9:4
@@ -7182,7 +7182,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:9:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:9:4)
 
 
-**יודע**| ד נודע א ידוע.
+**יודע** | ד נודע א ידוע.
 
 
 ###### Variants on Demai 4:9:5
@@ -7190,7 +7190,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:9:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:9:5)
 
 
-**הרי זה**| א חסר.
+**הרי זה** | א חסר.
 
 
 
@@ -7201,7 +7201,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:10:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:10:1)
 
 
-**[כל... אסור]**| כ"ה ד. ב חסר.
+**[כל... אסור]** | כ"ה ד. ב חסר.
 
 
 ###### Variants on Demai 4:10:2
@@ -7209,7 +7209,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:10:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:10:2)
 
 
-**ואינו**| א ואין.
+**ואינו** | א ואין.
 
 
 ###### Variants on Demai 4:10:3
@@ -7217,7 +7217,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:10:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:10:3)
 
 
-**הרי זה**| א חסר.
+**הרי זה** | א חסר.
 
 
 ###### Variants on Demai 4:10:4
@@ -7225,7 +7225,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:10:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:10:4)
 
 
-**במי וכו'**| ד בד"א א במה וכו'.
+**במי וכו'** | ד בד"א א במה וכו'.
 
 
 ###### Variants on Demai 4:10:5
@@ -7233,7 +7233,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:10:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:10:5)
 
 
-**בזמן שלקח ואינו יודע**| א בשלקח ואין ידוע.
+**בזמן שלקח ואינו יודע** | א בשלקח ואין ידוע.
 
 
 ###### Variants on Demai 4:10:6
@@ -7241,7 +7241,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:10:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:10:6)
 
 
-**בלוקח**| ד הלוקח א לוקח.
+**בלוקח** | ד הלוקח א לוקח.
 
 
 
@@ -7252,7 +7252,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:11:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:11:1)
 
 
-**הלכו**| א הילכו.
+**הלכו** | א הילכו.
 
 
 ###### Variants on Demai 4:11:2
@@ -7260,7 +7260,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:11:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:11:2)
 
 
-**חכמים בהן**| ד א בהן חכמים.
+**חכמים בהן** | ד א בהן חכמים.
 
 
 ###### Variants on Demai 4:11:3
@@ -7268,7 +7268,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:11:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:11:3)
 
 
-**לא**| א ולא.
+**לא** | א ולא.
 
 
 ###### Variants on Demai 4:11:4
@@ -7276,7 +7276,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:11:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:11:4)
 
 
-**(הרוב)**| ד א חסר (וב ב נמחק ע"י נקודות).
+**(הרוב)** | ד א חסר (וב ב נמחק ע"י נקודות).
 
 
 ###### Variants on Demai 4:11:5
@@ -7284,7 +7284,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:11:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:11:5)
 
 
-**הדמים**| ד הדמי'.
+**הדמים** | ד הדמי'.
 
 
 ###### Variants on Demai 4:11:6
@@ -7292,7 +7292,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:11:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:11:6)
 
 
-**בלבד**| א חסר. ב ד סתום.
+**בלבד** | א חסר. ב ד סתום.
 
 
 
@@ -7303,7 +7303,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:12:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:12:1)
 
 
-**זתים**| ד זיתים.
+**זתים** | ד זיתים.
 
 
 ###### Variants on Demai 4:12:2
@@ -7311,7 +7311,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:12:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:12:2)
 
 
-**וחכמים**| א וחכמ'.
+**וחכמים** | א וחכמ'.
 
 
 ###### Variants on Demai 4:12:3
@@ -7319,7 +7319,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:12:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:12:3)
 
 
-**או'**| ד אומרי' א אומ'.
+**או'** | ד אומרי' א אומ'.
 
 
 ###### Variants on Demai 4:12:4
@@ -7327,7 +7327,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:12:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:12:4)
 
 
-**הבד**| א הבוד.
+**הבד** | א הבוד.
 
 
 ###### Variants on Demai 4:12:5
@@ -7335,7 +7335,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:12:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:12:5)
 
 
-**רבו... לא רבו**| א ריבה... ולא ריבה.
+**רבו... לא רבו** | א ריבה... ולא ריבה.
 
 
 ###### Variants on Demai 4:12:6
@@ -7343,7 +7343,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:12:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:12:6)
 
 
-**רבו**| א ריבה (ב"פ).
+**רבו** | א ריבה (ב"פ).
 
 
 ###### Variants on Demai 4:12:7
@@ -7351,7 +7351,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:12:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:12:7)
 
 
-**אסור**| ב ד סתום.
+**אסור** | ב ד סתום.
 
 
 
@@ -7362,7 +7362,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:1)
 
 
-**רבו**| א ריבה (ג"פ).
+**רבו** | א ריבה (ג"פ).
 
 
 ###### Variants on Demai 4:13:2
@@ -7370,7 +7370,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:2)
 
 
-**ובבקעה**| א בבקעה.
+**ובבקעה** | א בבקעה.
 
 
 ###### Variants on Demai 4:13:3
@@ -7378,7 +7378,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:3)
 
 
-**אסור**| ד אסו'.
+**אסור** | ד אסו'.
 
 
 ###### Variants on Demai 4:13:4
@@ -7386,7 +7386,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:4)
 
 
-**רבו**| א ריבה (ג"פ).
+**רבו** | א ריבה (ג"פ).
 
 
 ###### Variants on Demai 4:13:5
@@ -7394,7 +7394,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:5)
 
 
-**ובהר**| א בהר.
+**ובהר** | א בהר.
 
 
 ###### Variants on Demai 4:13:6
@@ -7402,7 +7402,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:6)
 
 
-**אסור**| ב ד פתוח.
+**אסור** | ב ד פתוח.
 
 
 ###### Variants on Demai 4:13:7
@@ -7410,7 +7410,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:7)
 
 
-**לחנוני**| ד א לחנווני.
+**לחנוני** | ד א לחנווני.
 
 
 ###### Variants on Demai 4:13:8
@@ -7418,7 +7418,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:8)
 
 
-**לבעל**| ד א [רבו (א ריבה)] לבעל.
+**לבעל** | ד א [רבו (א ריבה)] לבעל.
 
 
 ###### Variants on Demai 4:13:9
@@ -7426,7 +7426,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:9)
 
 
-**הבית**| ד הבי'.
+**הבית** | ד הבי'.
 
 
 ###### Variants on Demai 4:13:10
@@ -7434,7 +7434,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:10)
 
 
-**לחנוני**| ד א [רבו (א ריבה)] לחנוני.
+**לחנוני** | ד א [רבו (א ריבה)] לחנוני.
 
 
 ###### Variants on Demai 4:13:11
@@ -7442,7 +7442,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:11)
 
 
-**לבעל... לחנוני**| א לחנוני... לבעל.
+**לבעל... לחנוני** | א לחנוני... לבעל.
 
 
 ###### Variants on Demai 4:13:12
@@ -7450,7 +7450,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:12)
 
 
-**שרבו**| א שריבה.
+**שרבו** | א שריבה.
 
 
 ###### Variants on Demai 4:13:13
@@ -7458,7 +7458,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:13)
 
 
-**רבו**| א ריבה (ב"פ).
+**רבו** | א ריבה (ב"פ).
 
 
 ###### Variants on Demai 4:13:14
@@ -7466,7 +7466,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:14)
 
 
-**ונתמעטו חזר**| א ונתמעט חוזר.
+**ונתמעטו חזר** | א ונתמעט חוזר.
 
 
 ###### Variants on Demai 4:13:15
@@ -7474,7 +7474,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:15)
 
 
-**אמ'**| ד אמר א א'.
+**אמ'** | ד אמר א א'.
 
 
 ###### Variants on Demai 4:13:16
@@ -7482,7 +7482,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:16)
 
 
-**יוסה**| ד א יוסי.
+**יוסה** | ד א יוסי.
 
 
 ###### Variants on Demai 4:13:17
@@ -7490,7 +7490,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:17)
 
 
-**שנכנס גורן אחד**| א שנכנסה גרן אחת.
+**שנכנס גורן אחד** | א שנכנסה גרן אחת.
 
 
 ###### Variants on Demai 4:13:18
@@ -7498,7 +7498,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:18)
 
 
-**במירון**| ד במירק.
+**במירון** | ד במירק.
 
 
 ###### Variants on Demai 4:13:19
@@ -7506,7 +7506,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:19)
 
 
-**והתיר**| ד והתירו.
+**והתיר** | ד והתירו.
 
 
 ###### Variants on Demai 4:13:20
@@ -7514,7 +7514,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:20)
 
 
-**אמרו**| ד א אמ'.
+**אמרו** | ד א אמ'.
 
 
 ###### Variants on Demai 4:13:21
@@ -7522,7 +7522,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:21)
 
 
-**לו**| א להן.
+**לו** | א להן.
 
 
 ###### Variants on Demai 4:13:22
@@ -7530,7 +7530,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:22](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:22)
 
 
-**ר'**| א חסר.
+**ר'** | א חסר.
 
 
 ###### Variants on Demai 4:13:23
@@ -7538,7 +7538,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:23](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:23)
 
 
-**נתמעטו**| א נתמעט.
+**נתמעטו** | א נתמעט.
 
 
 ###### Variants on Demai 4:13:24
@@ -7546,7 +7546,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:24](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:24)
 
 
-**וחזר**| ד חוזר.
+**וחזר** | ד חוזר.
 
 
 ###### Variants on Demai 4:13:25
@@ -7554,7 +7554,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:25](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:25)
 
 
-**או'**| ד א אומ'.
+**או'** | ד א אומ'.
 
 
 ###### Variants on Demai 4:13:26
@@ -7562,7 +7562,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:26](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:26)
 
 
-**אפי'**| א אפילו.
+**אפי'** | א אפילו.
 
 
 ###### Variants on Demai 4:13:27
@@ -7570,7 +7570,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:27](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:27)
 
 
-**נכנס**| א נכנסה.
+**נכנס** | א נכנסה.
 
 
 ###### Variants on Demai 4:13:28
@@ -7578,7 +7578,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:28](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:28)
 
 
-**גרן**| ד א גורן.
+**גרן** | ד א גורן.
 
 
 ###### Variants on Demai 4:13:29
@@ -7586,7 +7586,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:29](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:29)
 
 
-**אחד**| א אחת.
+**אחד** | א אחת.
 
 
 ###### Variants on Demai 4:13:30
@@ -7594,7 +7594,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:30](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:13:30)
 
 
-**שרצין**| ד שהן רצין.
+**שרצין** | ד שהן רצין.
 
 
 
@@ -7605,7 +7605,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:14:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:14:1)
 
 
-**מפירות**| ד א פירות.
+**מפירות** | ד א פירות.
 
 
 ###### Variants on Demai 4:14:2
@@ -7613,7 +7613,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:14:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:14:2)
 
 
-**על**| א עם.
+**על** | א עם.
 
 
 ###### Variants on Demai 4:14:3
@@ -7621,7 +7621,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:14:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:14:3)
 
 
-**המעשרות**| ב ד סתום.
+**המעשרות** | ב ד סתום.
 
 
 
@@ -7632,7 +7632,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:15:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:15:1)
 
 
-**מפירות**| ד א פירות.
+**מפירות** | ד א פירות.
 
 
 ###### Variants on Demai 4:15:2
@@ -7640,7 +7640,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:15:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:15:2)
 
 
-**שנייה**| א [הארץ כדי] שנייה (ונמחק המוסגר ע"י נקודות).
+**שנייה** | א [הארץ כדי] שנייה (ונמחק המוסגר ע"י נקודות).
 
 
 ###### Variants on Demai 4:15:3
@@ -7648,7 +7648,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:15:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:15:3)
 
 
-**מעשר**| א המעשר.
+**מעשר** | א המעשר.
 
 
 ###### Variants on Demai 4:15:4
@@ -7656,7 +7656,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:15:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:15:4)
 
 
-**עני**| ד שני. א חסר. ב עני [לפוטרן], ונמחק "לפוטרן" ע"י נקודות. ב ד סתום.
+**עני** | ד שני. א חסר. ב עני [לפוטרן], ונמחק "לפוטרן" ע"י נקודות. ב ד סתום.
 
 
 
@@ -7667,7 +7667,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:16:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:16:1)
 
 
-**מצרפין**| ד מצרפן.
+**מצרפין** | ד מצרפן.
 
 
 ###### Variants on Demai 4:16:2
@@ -7675,7 +7675,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:16:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:16:2)
 
 
-**מפירות**| א פירות.
+**מפירות** | א פירות.
 
 
 ###### Variants on Demai 4:16:3
@@ -7683,7 +7683,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:16:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:16:3)
 
 
-**שלישית**| ד שלישי'.
+**שלישית** | ד שלישי'.
 
 
 ###### Variants on Demai 4:16:4
@@ -7691,7 +7691,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:16:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:16:4)
 
 
-**פירות**| ד פירו'.
+**פירות** | ד פירו'.
 
 
 ###### Variants on Demai 4:16:5
@@ -7699,7 +7699,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:16:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:16:5)
 
 
-**לפוטרן**| ד לפטרן.
+**לפוטרן** | ד לפטרן.
 
 
 ###### Variants on Demai 4:16:6
@@ -7707,7 +7707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:16:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:16:6)
 
 
-**מן**| א חסר.
+**מן** | א חסר.
 
 
 ###### Variants on Demai 4:16:7
@@ -7715,7 +7715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:16:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:16:7)
 
 
-**מעשר**| ד המעשר א ממעשר.
+**מעשר** | ד המעשר א ממעשר.
 
 
 ###### Variants on Demai 4:16:8
@@ -7723,7 +7723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:16:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:16:8)
 
 
-**עני**| ב ד סתום.
+**עני** | ב ד סתום.
 
 
 
@@ -7734,7 +7734,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:17:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:17:1)
 
 
-**פירות... לארץ על**| ד חסר.
+**פירות... לארץ על** | ד חסר.
 
 
 ###### Variants on Demai 4:17:2
@@ -7742,7 +7742,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:17:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:17:2)
 
 
-**לפוטרן**| ד לפטרן.
+**לפוטרן** | ד לפטרן.
 
 
 ###### Variants on Demai 4:17:3
@@ -7750,7 +7750,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:17:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:17:3)
 
 
-**הביעור**| ב ד סתום.
+**הביעור** | ב ד סתום.
 
 
 
@@ -7761,7 +7761,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:18:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:18:1)
 
 
-**מצרפין**| א מצרפ'.
+**מצרפין** | א מצרפ'.
 
 
 ###### Variants on Demai 4:18:2
@@ -7769,7 +7769,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:18:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:18:2)
 
 
-**מפירות**| ד מפרות א פירות.
+**מפירות** | ד מפרות א פירות.
 
 
 ###### Variants on Demai 4:18:3
@@ -7777,7 +7777,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:18:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:18:3)
 
 
-**לפוטרן**| ד לפטרן.
+**לפוטרן** | ד לפטרן.
 
 
 ###### Variants on Demai 4:18:4
@@ -7785,7 +7785,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:18:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:18:4)
 
 
-**המעשרות**| א המעשר. ב ד סתום.
+**המעשרות** | א המעשר. ב ד סתום.
 
 
 
@@ -7796,7 +7796,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:1)
 
 
-**אמ' לו מכור**| ד אמר לו מכרו.
+**אמ' לו מכור** | ד אמר לו מכרו.
 
 
 ###### Variants on Demai 4:19:2
@@ -7804,7 +7804,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:2)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Demai 4:19:3
@@ -7812,7 +7812,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:3)
 
 
-**אשתקד**| א אישתקד.
+**אשתקד** | א אישתקד.
 
 
 ###### Variants on Demai 4:19:4
@@ -7820,7 +7820,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:4)
 
 
-**נאמן**| א נאמן [הוא].
+**נאמן** | א נאמן [הוא].
 
 
 ###### Variants on Demai 4:19:5
@@ -7828,7 +7828,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:5)
 
 
-**נוהג**| ד נהג.
+**נוהג** | ד נהג.
 
 
 ###### Variants on Demai 4:19:6
@@ -7836,7 +7836,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:6)
 
 
-**כשעת**| ד כשע' א בשעת.
+**כשעת** | ד כשע' א בשעת.
 
 
 ###### Variants on Demai 4:19:7
@@ -7844,7 +7844,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:7)
 
 
-**לקיטתו**| ד א לקיחתו.
+**לקיטתו** | ד א לקיחתו.
 
 
 ###### Variants on Demai 4:19:8
@@ -7852,7 +7852,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:8)
 
 
-**ובין**| ד א בין.
+**ובין** | ד א בין.
 
 
 ###### Variants on Demai 4:19:9
@@ -7860,7 +7860,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:19:9)
 
 
-**להחמיר**| ד להחמי'. ב ד סתום.
+**להחמיר** | ד להחמי'. ב ד סתום.
 
 
 
@@ -7871,7 +7871,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:20:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:20:1)
 
 
-**דמיי**| ד א דמאי.
+**דמיי** | ד א דמאי.
 
 
 ###### Variants on Demai 4:20:2
@@ -7879,7 +7879,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:20:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:20:2)
 
 
-**אחד**| ד ואחד.
+**אחד** | ד ואחד.
 
 
 ###### Variants on Demai 4:20:3
@@ -7887,7 +7887,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:20:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:20:3)
 
 
-**ישראל... הכותי**| א הכותי... ישראל.
+**ישראל... הכותי** | א הכותי... ישראל.
 
 
 ###### Variants on Demai 4:20:4
@@ -7895,7 +7895,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:20:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:20:4)
 
 
-**ישראל**| ד הישראל.
+**ישראל** | ד הישראל.
 
 
 ###### Variants on Demai 4:20:5
@@ -7903,7 +7903,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:20:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:20:5)
 
 
-**במי וכו'**| ד בד"א א במה דבר' אמור'.
+**במי וכו'** | ד בד"א א במה דבר' אמור'.
 
 
 ###### Variants on Demai 4:20:6
@@ -7911,7 +7911,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:20:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:20:6)
 
 
-**מישראל**| א מישר'.
+**מישראל** | א מישר'.
 
 
 ###### Variants on Demai 4:20:7
@@ -7919,7 +7919,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:20:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:20:7)
 
 
-**מן... הכותי**| א מגוי ומכותי.
+**מן... הכותי** | א מגוי ומכותי.
 
 
 ###### Variants on Demai 4:20:8
@@ -7927,7 +7927,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:20:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:20:8)
 
 
-**וודאי**| ד א ודאי. ב ד סתום.
+**וודאי** | ד א ודאי. ב ד סתום.
 
 
 
@@ -7938,7 +7938,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:1)
 
 
-**אי זהו**| א איזה הוא.
+**אי זהו** | א איזה הוא.
 
 
 ###### Variants on Demai 4:21:2
@@ -7946,7 +7946,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:2)
 
 
-**ושלש**| ד א ושילש.
+**ושלש** | ד א ושילש.
 
 
 ###### Variants on Demai 4:21:3
@@ -7954,7 +7954,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:3)
 
 
-**ואמ'**| ד ואומ'.
+**ואמ'** | ד ואומ'.
 
 
 ###### Variants on Demai 4:21:4
@@ -7962,7 +7962,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:4)
 
 
-**וזה... ואמ'**| ד חסר.
+**וזה... ואמ'** | ד חסר.
 
 
 ###### Variants on Demai 4:21:5
@@ -7970,7 +7970,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:5)
 
 
-**אין... דמיי**| א אינו... דמאי.
+**אין... דמיי** | א אינו... דמאי.
 
 
 ###### Variants on Demai 4:21:6
@@ -7978,7 +7978,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:6)
 
 
-**מבעל**| א [הלוקח] מבעל.
+**מבעל** | א [הלוקח] מבעל.
 
 
 ###### Variants on Demai 4:21:7
@@ -7986,7 +7986,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:7)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Demai 4:21:8
@@ -7994,7 +7994,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:8)
 
 
-**וודאי**| ב פתוח.
+**וודאי** | ב פתוח.
 
 
 ###### Variants on Demai 4:21:9
@@ -8002,7 +8002,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:9)
 
 
-**גמליאל**| א גמל'.
+**גמליאל** | א גמל'.
 
 
 ###### Variants on Demai 4:21:10
@@ -8010,7 +8010,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:10)
 
 
-**ואמ'**| א וא'.
+**ואמ'** | א וא'.
 
 
 ###### Variants on Demai 4:21:11
@@ -8018,7 +8018,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:11)
 
 
-**ודיי**| ד א ודאי.
+**ודיי** | ד א ודאי.
 
 
 ###### Variants on Demai 4:21:12
@@ -8026,7 +8026,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:12)
 
 
-**מעשר**| א מעושר.
+**מעשר** | א מעושר.
 
 
 ###### Variants on Demai 4:21:13
@@ -8034,7 +8034,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:13)
 
 
-**שני**| א שתי.
+**שני** | א שתי.
 
 
 ###### Variants on Demai 4:21:14
@@ -8042,7 +8042,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:14)
 
 
-**לפוטרו**| ד לפוטרן.
+**לפוטרו** | ד לפוטרן.
 
 
 ###### Variants on Demai 4:21:15
@@ -8050,7 +8050,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:21:15)
 
 
-**התרומ'**| ד א התרומה.
+**התרומ'** | ד א התרומה.
 
 
 
@@ -8061,7 +8061,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:1)
 
 
-**זה**| א הן.
+**זה** | א הן.
 
 
 ###### Variants on Demai 4:22:2
@@ -8069,7 +8069,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:2)
 
 
-**של**| א חסר.
+**של** | א חסר.
 
 
 ###### Variants on Demai 4:22:3
@@ -8077,7 +8077,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:3)
 
 
-**עושה אותן**| א עושם.
+**עושה אותן** | א עושם.
 
 
 ###### Variants on Demai 4:22:4
@@ -8085,7 +8085,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:4)
 
 
-**ומעשר**| א ומעשרות.
+**ומעשר** | א ומעשרות.
 
 
 ###### Variants on Demai 4:22:5
@@ -8093,7 +8093,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:5)
 
 
-**או**| ד חסר.
+**או** | ד חסר.
 
 
 ###### Variants on Demai 4:22:6
@@ -8101,7 +8101,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:6)
 
 
-**קורא**| ד וקורא.
+**קורא** | ד וקורא.
 
 
 ###### Variants on Demai 4:22:7
@@ -8109,7 +8109,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:7)
 
 
-**לתרומה**| ד לתרומ'.
+**לתרומה** | ד לתרומ'.
 
 
 ###### Variants on Demai 4:22:8
@@ -8117,7 +8117,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:8)
 
 
-**ומעשר**| א ולמעשרות.
+**ומעשר** | א ולמעשרות.
 
 
 ###### Variants on Demai 4:22:9
@@ -8125,7 +8125,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:9)
 
 
-**שבהם**| ד שבהן.
+**שבהם** | ד שבהן.
 
 
 ###### Variants on Demai 4:22:10
@@ -8133,7 +8133,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:10)
 
 
-**[טבל... מעשר]**| הושלם ע"פ ד. ב חסר.
+**[טבל... מעשר]** | הושלם ע"פ ד. ב חסר.
 
 
 ###### Variants on Demai 4:22:11
@@ -8141,7 +8141,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:11)
 
 
-**תרומה**| א תרומת.
+**תרומה** | א תרומת.
 
 
 ###### Variants on Demai 4:22:12
@@ -8149,7 +8149,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:12)
 
 
-**על מקום אחר**| א חסר.
+**על מקום אחר** | א חסר.
 
 
 ###### Variants on Demai 4:22:13
@@ -8157,7 +8157,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:13)
 
 
-**לתרומת וכו'**| א לתרומה ולמעשר שבהם.
+**לתרומת וכו'** | א לתרומה ולמעשר שבהם.
 
 
 ###### Variants on Demai 4:22:14
@@ -8165,7 +8165,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:14)
 
 
-**שני**| א שיני.
+**שני** | א שיני.
 
 
 ###### Variants on Demai 4:22:15
@@ -8173,7 +8173,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:15)
 
 
-**מחללן**| ד מחללין א מחללו.
+**מחללן** | ד מחללין א מחללו.
 
 
 ###### Variants on Demai 4:22:16
@@ -8181,7 +8181,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:16)
 
 
-**מחללן**| ד מחללין א מחוללין.
+**מחללן** | ד מחללין א מחוללין.
 
 
 ###### Variants on Demai 4:22:17
@@ -8189,7 +8189,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:17)
 
 
-**השני**| א השיני.
+**השני** | א השיני.
 
 
 ###### Variants on Demai 4:22:18
@@ -8197,7 +8197,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:18)
 
 
-**אמ' לו**| ד אלו.
+**אמ' לו** | ד אלו.
 
 
 ###### Variants on Demai 4:22:19
@@ -8205,7 +8205,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:19)
 
 
-**תחתיהם**| ד תחתיהן (ב"פ).
+**תחתיהם** | ד תחתיהן (ב"פ).
 
 
 ###### Variants on Demai 4:22:20
@@ -8213,7 +8213,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:20)
 
 
-**אם**| א ואם [אי].
+**אם** | א ואם [אי].
 
 
 ###### Variants on Demai 4:22:21
@@ -8221,7 +8221,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:21)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Demai 4:22:22
@@ -8229,7 +8229,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:22](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:22)
 
 
-**אין**| ד א אי.
+**אין** | ד א אי.
 
 
 ###### Variants on Demai 4:22:23
@@ -8237,7 +8237,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:23](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:22:23)
 
 
-**שנטל**| ב ד סתום.
+**שנטל** | ב ד סתום.
 
 
 
@@ -8248,7 +8248,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:1)
 
 
-**במי וכו'**| ד בד"א א במה דבר' אמור'.
+**במי וכו'** | ד בד"א א במה דבר' אמור'.
 
 
 ###### Variants on Demai 4:23:2
@@ -8256,7 +8256,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:2)
 
 
-**את**| א חסר.
+**את** | א חסר.
 
 
 ###### Variants on Demai 4:23:3
@@ -8264,7 +8264,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:3)
 
 
-**המין**| א מין.
+**המין** | א מין.
 
 
 ###### Variants on Demai 4:23:4
@@ -8272,7 +8272,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:4)
 
 
-**עגרון**| ד עגדון א קיסרי.
+**עגרון** | ד עגדון א קיסרי.
 
 
 ###### Variants on Demai 4:23:5
@@ -8280,7 +8280,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:5)
 
 
-**קסרי**| א אגרי.
+**קסרי** | א אגרי.
 
 
 ###### Variants on Demai 4:23:6
@@ -8288,7 +8288,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:6)
 
 
-**קיסרי**| ד [או] קיסרי א [הניח] אגרי.
+**קיסרי** | ד [או] קיסרי א [הניח] אגרי.
 
 
 ###### Variants on Demai 4:23:7
@@ -8296,7 +8296,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:7)
 
 
-**עגרון**| א קיסרי.
+**עגרון** | א קיסרי.
 
 
 ###### Variants on Demai 4:23:8
@@ -8304,7 +8304,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:8)
 
 
-**להן**| א חסר.
+**להן** | א חסר.
 
 
 ###### Variants on Demai 4:23:9
@@ -8312,7 +8312,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:9)
 
 
-**משם**| ד משו' א משום.
+**משם** | ד משו' א משום.
 
 
 ###### Variants on Demai 4:23:10
@@ -8320,7 +8320,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:10)
 
 
-**מעשרות**| ד מעשרו'.
+**מעשרות** | ד מעשרו'.
 
 
 ###### Variants on Demai 4:23:11
@@ -8328,7 +8328,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:23:11)
 
 
-**ומשם**| ד ומשו' א ומשום.
+**ומשם** | ד ומשו' א ומשום.
 
 
 
@@ -8339,7 +8339,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:1)
 
 
-**כותי**| א הכותי.
+**כותי** | א הכותי.
 
 
 ###### Variants on Demai 4:24:2
@@ -8347,7 +8347,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:2)
 
 
-**למעשרות**| ד למעשרו' א למעשר.
+**למעשרות** | ד למעשרו' א למעשר.
 
 
 ###### Variants on Demai 4:24:3
@@ -8355,7 +8355,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:3)
 
 
-**ואם היו**| א אם הן.
+**ואם היו** | א אם הן.
 
 
 ###### Variants on Demai 4:24:4
@@ -8363,7 +8363,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:4)
 
 
-**ומעשר**| א ומעשרות.
+**ומעשר** | א ומעשרות.
 
 
 ###### Variants on Demai 4:24:5
@@ -8371,7 +8371,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:5)
 
 
-**וקורא**| ד וקרא א [או] קורא [להם].
+**וקורא** | ד וקרא א [או] קורא [להם].
 
 
 ###### Variants on Demai 4:24:6
@@ -8379,7 +8379,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:6)
 
 
-**לתרומת מעשר**| ד לתרומ' ומעשר א לתרומה ולמעשר.
+**לתרומת מעשר** | ד לתרומ' ומעשר א לתרומה ולמעשר.
 
 
 ###### Variants on Demai 4:24:7
@@ -8387,7 +8387,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:7)
 
 
-**שבהן**| א שבהם.
+**שבהן** | א שבהם.
 
 
 ###### Variants on Demai 4:24:8
@@ -8395,7 +8395,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:8)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Demai 4:24:9
@@ -8403,7 +8403,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:9)
 
 
-**[טבל... מעשר]**| הושלם ע"פ ד. ב א חסר.
+**[טבל... מעשר]** | הושלם ע"פ ד. ב א חסר.
 
 
 ###### Variants on Demai 4:24:10
@@ -8411,7 +8411,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:10)
 
 
-**שני**| א שיני.
+**שני** | א שיני.
 
 
 ###### Variants on Demai 4:24:11
@@ -8419,7 +8419,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:11)
 
 
-**מחללן**| ד מחללין א מחוללין.
+**מחללן** | ד מחללין א מחוללין.
 
 
 ###### Variants on Demai 4:24:12
@@ -8427,7 +8427,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:12)
 
 
-**מחללן**| ד מחללין א מחוללין.
+**מחללן** | ד מחללין א מחוללין.
 
 
 ###### Variants on Demai 4:24:13
@@ -8435,7 +8435,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:13)
 
 
-**השיני**| ד השני.
+**השיני** | ד השני.
 
 
 ###### Variants on Demai 4:24:14
@@ -8443,7 +8443,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:14)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Demai 4:24:15
@@ -8451,7 +8451,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:15)
 
 
-**והנחתים**| ד א והנחתי.
+**והנחתים** | ד א והנחתי.
 
 
 ###### Variants on Demai 4:24:16
@@ -8459,7 +8459,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:16)
 
 
-**ישנים**| ד ישני'.
+**ישנים** | ד ישני'.
 
 
 ###### Variants on Demai 4:24:17
@@ -8467,7 +8467,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:17)
 
 
-**ישנים תחתיהן ומתוקנין**| א מתוקנים תחתיהם ישנים תחתיהם.
+**ישנים תחתיהן ומתוקנין** | א מתוקנים תחתיהם ישנים תחתיהם.
 
 
 ###### Variants on Demai 4:24:18
@@ -8475,7 +8475,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:18)
 
 
-**הרי זה**| א חסר.
+**הרי זה** | א חסר.
 
 
 ###### Variants on Demai 4:24:19
@@ -8483,7 +8483,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:19)
 
 
-**להן**| א חסר.
+**להן** | א חסר.
 
 
 ###### Variants on Demai 4:24:20
@@ -8491,7 +8491,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:20)
 
 
-**משם... ומשם**| ד א משום... ומשום.
+**משם... ומשם** | ד א משום... ומשום.
 
 
 ###### Variants on Demai 4:24:21
@@ -8499,7 +8499,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:24:21)
 
 
-**מעשרות**| א מעשר.
+**מעשרות** | א מעשר.
 
 
 
@@ -8510,7 +8510,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:25:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:25:1)
 
 
-**משם מעשרות ומשם**| א משום מעשר ומשום.
+**משם מעשרות ומשם** | א משום מעשר ומשום.
 
 
 ###### Variants on Demai 4:25:2
@@ -8518,7 +8518,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:25:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:25:2)
 
 
-**שמעון בן גמליאל**| א שמע' בן גמל' [א'].
+**שמעון בן גמליאל** | א שמע' בן גמל' [א'].
 
 
 ###### Variants on Demai 4:25:3
@@ -8526,7 +8526,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:25:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:25:3)
 
 
-**שמעון**| א שמע'.
+**שמעון** | א שמע'.
 
 
 ###### Variants on Demai 4:25:4
@@ -8534,7 +8534,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:25:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:25:4)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 4:25:5
@@ -8542,7 +8542,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:25:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:25:5)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Demai 4:25:6
@@ -8550,7 +8550,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:25:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:25:6)
 
 
-**את**| כ"ה ד. ב או. א חסר.
+**את** | כ"ה ד. ב או. א חסר.
 
 
 ###### Variants on Demai 4:25:7
@@ -8558,7 +8558,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:25:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:25:7)
 
 
-**פירות**| ד פירו' א לפירות.
+**פירות** | ד פירו' א לפירות.
 
 
 ###### Variants on Demai 4:25:8
@@ -8566,7 +8566,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:25:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:25:8)
 
 
-**דמיי**| ד א דמאי. ב ד סתום.
+**דמיי** | ד א דמאי. ב ד סתום.
 
 
 
@@ -8577,7 +8577,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:1)
 
 
-**המשלח**| א השולח.
+**המשלח** | א השולח.
 
 
 ###### Variants on Demai 4:26:2
@@ -8585,7 +8585,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:2)
 
 
-**עם**| א עמי.
+**עם** | א עמי.
 
 
 ###### Variants on Demai 4:26:3
@@ -8593,7 +8593,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:3)
 
 
-**כותי**| א הכותי.
+**כותי** | א הכותי.
 
 
 ###### Variants on Demai 4:26:4
@@ -8601,7 +8601,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:4)
 
 
-**לא**| ד א חסר.
+**לא** | ד א חסר.
 
 
 ###### Variants on Demai 4:26:5
@@ -8609,7 +8609,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:5)
 
 
-**משם**| ד א משום.
+**משם** | ד א משום.
 
 
 ###### Variants on Demai 4:26:6
@@ -8617,7 +8617,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:6)
 
 
-**מעשרות**| א מעשר.
+**מעשרות** | א מעשר.
 
 
 ###### Variants on Demai 4:26:7
@@ -8625,7 +8625,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:7)
 
 
-**ולא**| א חסר.
+**ולא** | א חסר.
 
 
 ###### Variants on Demai 4:26:8
@@ -8633,7 +8633,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:8)
 
 
-**משם**| ד משו' א ומשום.
+**משם** | ד משו' א ומשום.
 
 
 ###### Variants on Demai 4:26:9
@@ -8641,7 +8641,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:9)
 
 
-**שביעית**| ד שביעי'.
+**שביעית** | ד שביעי'.
 
 
 ###### Variants on Demai 4:26:10
@@ -8649,7 +8649,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:10)
 
 
-**המשלח**| א השולח.
+**המשלח** | א השולח.
 
 
 ###### Variants on Demai 4:26:11
@@ -8657,7 +8657,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:11)
 
 
-**משם... שביעית**| א חסר.
+**משם... שביעית** | א חסר.
 
 
 ###### Variants on Demai 4:26:12
@@ -8665,7 +8665,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:12)
 
 
-**משם... ומשם**| ד משום... ומשו'.
+**משם... ומשם** | ד משום... ומשו'.
 
 
 ###### Variants on Demai 4:26:13
@@ -8673,7 +8673,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:13)
 
 
-**גוים**| ד גוי'.
+**גוים** | ד גוי'.
 
 
 ###### Variants on Demai 4:26:14
@@ -8681,7 +8681,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:14)
 
 
-**המודדים**| ד המודדי' א [שהן] מדיירין.
+**המודדים** | ד המודדי' א [שהן] מדיירין.
 
 
 ###### Variants on Demai 4:26:15
@@ -8689,7 +8689,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:15)
 
 
-**מן הגרן**| א חסר. ד מן הגורן.
+**מן הגרן** | א חסר. ד מן הגורן.
 
 
 ###### Variants on Demai 4:26:16
@@ -8697,7 +8697,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:16)
 
 
-**לעיר**| א בעיר.
+**לעיר** | א בעיר.
 
 
 ###### Variants on Demai 4:26:17
@@ -8705,7 +8705,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:17)
 
 
-**לא... שביעית**| א חסר.
+**לא... שביעית** | א חסר.
 
 
 ###### Variants on Demai 4:26:18
@@ -8713,7 +8713,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:18)
 
 
-**משם... משם**| ד משום... ומשו'.
+**משם... משם** | ד משום... ומשו'.
 
 
 ###### Variants on Demai 4:26:19
@@ -8721,7 +8721,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:26:19)
 
 
-**שהן בחזקת**| א שבחזקת.
+**שהן בחזקת** | א שבחזקת.
 
 
 
@@ -8732,7 +8732,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:27:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:27:1)
 
 
-**הטוחן**| א הטוען.
+**הטוחן** | א הטוען.
 
 
 ###### Variants on Demai 4:27:2
@@ -8740,7 +8740,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:27:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:27:2)
 
 
-**ואצל**| ד [או] אצל.
+**ואצל** | ד [או] אצל.
 
 
 ###### Variants on Demai 4:27:3
@@ -8748,7 +8748,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:27:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:27:3)
 
 
-**משם**| ד א משום.
+**משם** | ד א משום.
 
 
 ###### Variants on Demai 4:27:4
@@ -8756,7 +8756,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:27:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:27:4)
 
 
-**הגוי**| א גוי.
+**הגוי** | א גוי.
 
 
 ###### Variants on Demai 4:27:5
@@ -8764,7 +8764,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:27:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:27:5)
 
 
-**הרי זה**| א אינו.
+**הרי זה** | א אינו.
 
 
 ###### Variants on Demai 4:27:6
@@ -8772,7 +8772,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:27:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:27:6)
 
 
-**משם טומאה**| א חסר.
+**משם טומאה** | א חסר.
 
 
 
@@ -8783,7 +8783,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:28:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:28:1)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Demai 4:28:2
@@ -8791,7 +8791,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:28:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:28:2)
 
 
-**בה**| ד סתום.
+**בה** | ד סתום.
 
 
 
@@ -8802,7 +8802,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:29:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:29:1)
 
 
-**ומרקדין**| ד א ומרקידין.
+**ומרקדין** | ד א ומרקידין.
 
 
 ###### Variants on Demai 4:29:2
@@ -8810,7 +8810,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:29:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:29:2)
 
 
-**ואצל עושי**| א ואין עושין.
+**ואצל עושי** | א ואין עושין.
 
 
 ###### Variants on Demai 4:29:3
@@ -8818,7 +8818,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:29:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:29:3)
 
 
-**בטומאה**| ד בטומא'.
+**בטומאה** | ד בטומא'.
 
 
 ###### Variants on Demai 4:29:4
@@ -8826,7 +8826,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:29:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:29:4)
 
 
-**אבל אין טוחנין**| א חסר.
+**אבל אין טוחנין** | א חסר.
 
 
 ###### Variants on Demai 4:29:5
@@ -8834,7 +8834,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:29:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:29:5)
 
 
-**לעושין**| א לאוכלי.
+**לעושין** | א לאוכלי.
 
 
 
@@ -8845,7 +8845,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:1)
 
 
-**המשלח**| א השולח.
+**המשלח** | א השולח.
 
 
 ###### Variants on Demai 4:30:2
@@ -8853,7 +8853,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:2)
 
 
-**[ל]חבירו**| כ"ה א ב חבירו ד לחבר.
+**[ל]חבירו** | כ"ה א ב חבירו ד לחבר.
 
 
 ###### Variants on Demai 4:30:3
@@ -8861,7 +8861,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:3)
 
 
-**נהג**| א נוהג.
+**נהג** | א נוהג.
 
 
 ###### Variants on Demai 4:30:4
@@ -8869,7 +8869,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:4)
 
 
-**שהוא**| ד שהן א שהיו.
+**שהוא** | ד שהן א שהיו.
 
 
 ###### Variants on Demai 4:30:5
@@ -8877,7 +8877,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:5)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 4:30:6
@@ -8885,7 +8885,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:6)
 
 
-**חושש אני**| א חיישינן.
+**חושש אני** | א חיישינן.
 
 
 ###### Variants on Demai 4:30:7
@@ -8893,7 +8893,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:7)
 
 
-**חילפן**| ד חולפן.
+**חילפן** | ד חולפן.
 
 
 ###### Variants on Demai 4:30:8
@@ -8901,7 +8901,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:8)
 
 
-**גמליאל**| א גמל'.
+**גמליאל** | א גמל'.
 
 
 ###### Variants on Demai 4:30:9
@@ -8909,7 +8909,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:9)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 4:30:10
@@ -8917,7 +8917,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:10)
 
 
-**היה**| כ"ה א ב ד היו.
+**היה** | כ"ה א ב ד היו.
 
 
 ###### Variants on Demai 4:30:11
@@ -8925,7 +8925,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:11)
 
 
-**עריס**| ד א אריס.
+**עריס** | ד א אריס.
 
 
 ###### Variants on Demai 4:30:12
@@ -8933,7 +8933,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:12)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Demai 4:30:13
@@ -8941,7 +8941,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:13)
 
 
-**מעשרות והביא**| א המעשרות הביאו.
+**מעשרות והביא** | א המעשרות הביאו.
 
 
 ###### Variants on Demai 4:30:14
@@ -8949,7 +8949,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:14)
 
 
-**משלו**| ד א [פירות] משלו.
+**משלו** | ד א [פירות] משלו.
 
 
 ###### Variants on Demai 4:30:15
@@ -8957,7 +8957,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:15)
 
 
-**ואמ'**| ד ואומר.
+**ואמ'** | ד ואומר.
 
 
 ###### Variants on Demai 4:30:16
@@ -8965,7 +8965,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:16)
 
 
-**שלך**| א משלו.
+**שלך** | א משלו.
 
 
 ###### Variants on Demai 4:30:17
@@ -8973,7 +8973,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:17)
 
 
-**מתוקנין**| ד מתוקנות.
+**מתוקנין** | ד מתוקנות.
 
 
 ###### Variants on Demai 4:30:18
@@ -8981,7 +8981,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:18)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Demai 4:30:19
@@ -8989,7 +8989,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:19)
 
 
-**או'**| ד א אומר.
+**או'** | ד א אומר.
 
 
 ###### Variants on Demai 4:30:20
@@ -8997,7 +8997,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:20)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Demai 4:30:21
@@ -9005,7 +9005,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:21)
 
 
-**שהחשוד על דבר**| א שחשוד על הדבר.
+**שהחשוד על דבר** | א שחשוד על הדבר.
 
 
 ###### Variants on Demai 4:30:22
@@ -9013,7 +9013,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:22](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:30:22)
 
 
-**מעידו**| ד סתום.
+**מעידו** | ד סתום.
 
 
 
@@ -9024,7 +9024,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:1)
 
 
-**לשכנתו**| ד לשכינתו א לשכונתו.
+**לשכנתו** | ד לשכינתו א לשכונתו.
 
 
 ###### Variants on Demai 4:31:2
@@ -9032,7 +9032,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:2)
 
 
-**לו**| ד חסר.
+**לו** | ד חסר.
 
 
 ###### Variants on Demai 4:31:3
@@ -9040,7 +9040,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:3)
 
 
-**ועיסה**| א עיסה.
+**ועיסה** | א עיסה.
 
 
 ###### Variants on Demai 4:31:4
@@ -9048,7 +9048,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:4)
 
 
-**לאפות**| ד לאפת.
+**לאפות** | ד לאפת.
 
 
 ###### Variants on Demai 4:31:5
@@ -9056,7 +9056,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:5)
 
 
-**לו**| כ"ה ד. א חסר. ב בו.
+**לו** | כ"ה ד. א חסר. ב בו.
 
 
 ###### Variants on Demai 4:31:6
@@ -9064,7 +9064,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:6)
 
 
-**לשאר**| ד א לשאור.
+**לשאר** | ד א לשאור.
 
 
 ###### Variants on Demai 4:31:7
@@ -9072,7 +9072,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:7)
 
 
-**ותבלין**| ד ותבלי'.
+**ותבלין** | ד ותבלי'.
 
 
 ###### Variants on Demai 4:31:8
@@ -9080,7 +9080,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:8)
 
 
-**משום**| ד משם.
+**משום** | ד משם.
 
 
 ###### Variants on Demai 4:31:9
@@ -9088,7 +9088,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:9)
 
 
-**מעשרות**| ד מעשרו' א מעשר.
+**מעשרות** | ד מעשרו' א מעשר.
 
 
 ###### Variants on Demai 4:31:10
@@ -9096,7 +9096,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:10)
 
 
-**ומשום**| ד ומשם.
+**ומשום** | ד ומשם.
 
 
 ###### Variants on Demai 4:31:11
@@ -9104,7 +9104,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:11)
 
 
-**שביעית**| ד שביעי'.
+**שביעית** | ד שביעי'.
 
 
 ###### Variants on Demai 4:31:12
@@ -9112,7 +9112,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:12)
 
 
-**במי וכו'**| ד בד"א א במה דבר' אמור'.
+**במי וכו'** | ד בד"א א במה דבר' אמור'.
 
 
 ###### Variants on Demai 4:31:13
@@ -9120,7 +9120,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:13)
 
 
-**להן**| א בה.
+**להן** | א בה.
 
 
 ###### Variants on Demai 4:31:14
@@ -9128,7 +9128,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:14)
 
 
-**שאר**| ד א שאור.
+**שאר** | ד א שאור.
 
 
 ###### Variants on Demai 4:31:15
@@ -9136,7 +9136,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:15)
 
 
-**ותבלין**| ד ותבלי'.
+**ותבלין** | ד ותבלי'.
 
 
 ###### Variants on Demai 4:31:16
@@ -9144,7 +9144,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:16)
 
 
-**לא**| א [אבל] לא.
+**לא** | א [אבל] לא.
 
 
 ###### Variants on Demai 4:31:17
@@ -9152,7 +9152,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:17)
 
 
-**להן**| ד לה א בה.
+**להן** | ד לה א בה.
 
 
 ###### Variants on Demai 4:31:18
@@ -9160,7 +9160,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:18)
 
 
-**שאר**| ד שאור (ב"פ).
+**שאר** | ד שאור (ב"פ).
 
 
 ###### Variants on Demai 4:31:19
@@ -9168,7 +9168,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:19)
 
 
-**שאר ותבלין**| א חסר.
+**שאר ותבלין** | א חסר.
 
 
 ###### Variants on Demai 4:31:20
@@ -9176,7 +9176,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:20)
 
 
-**לשאר... שביעית**| א חסר.
+**לשאר... שביעית** | א חסר.
 
 
 ###### Variants on Demai 4:31:21
@@ -9184,7 +9184,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:31:21)
 
 
-**ומשם**| ד ומשום.
+**ומשם** | ד ומשום.
 
 
 
@@ -9195,7 +9195,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:32:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:32:1)
 
 
-**אדם**| ד אד'.
+**אדם** | ד אד'.
 
 
 ###### Variants on Demai 4:32:2
@@ -9203,7 +9203,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:32:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:32:2)
 
 
-**ומנחת**| ד ומנח'.
+**ומנחת** | ד ומנח'.
 
 
 ###### Variants on Demai 4:32:3
@@ -9211,7 +9211,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:32:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:32:3)
 
 
-**את**| ד א חסר.
+**את** | ד א חסר.
 
 
 ###### Variants on Demai 4:32:4
@@ -9219,7 +9219,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:32:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:32:4)
 
 
-**בפניו**| א לפניו.
+**בפניו** | א לפניו.
 
 
 ###### Variants on Demai 4:32:5
@@ -9227,7 +9227,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:32:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:32:5)
 
 
-**ומנערת**| ד א [אם (א ואם)] מנערת.
+**ומנערת** | ד א [אם (א ואם)] מנערת.
 
 
 ###### Variants on Demai 4:32:6
@@ -9235,7 +9235,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:32:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:32:6)
 
 
-**בה**| ד חסר. א בו.
+**בה** | ד חסר. א בו.
 
 
 ###### Variants on Demai 4:32:7
@@ -9243,7 +9243,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:32:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:32:7)
 
 
-**אפלו**| ד אפי' א אפילו.
+**אפלו** | ד אפי' א אפילו.
 
 
 ###### Variants on Demai 4:32:8
@@ -9251,7 +9251,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/4:32:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/4:32:8)
 
 
-**ואינו**| ד א אינו.
+**ואינו** | ד א אינו.
 
 
 
@@ -9265,7 +9265,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:1)
 
 
-**שאין**| ד א שאינו.
+**שאין** | ד א שאינו.
 
 
 ###### Variants on Demai 5:1:2
@@ -9273,7 +9273,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:2)
 
 
-**ואוכל (2)**| א חסר.
+**ואוכל (2)** | א חסר.
 
 
 ###### Variants on Demai 5:1:3
@@ -9281,7 +9281,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:3)
 
 
-**[ביום טוב ואוכל]**| הושלם ע"פ א. ב ד חסר.
+**[ביום טוב ואוכל]** | הושלם ע"פ א. ב ד חסר.
 
 
 ###### Variants on Demai 5:1:4
@@ -9289,7 +9289,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:4)
 
 
-**שאלו**| א שואלו.
+**שאלו** | א שואלו.
 
 
 ###### Variants on Demai 5:1:5
@@ -9297,7 +9297,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:5)
 
 
-**למוצאי**| ד למצאי.
+**למוצאי** | ד למצאי.
 
 
 ###### Variants on Demai 5:1:6
@@ -9305,7 +9305,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:6)
 
 
-**שאלו**| ד א שואלו.
+**שאלו** | ד א שואלו.
 
 
 ###### Variants on Demai 5:1:7
@@ -9313,7 +9313,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:7)
 
 
-**בשבת לשבת**| ד לשבת בשבת.
+**בשבת לשבת** | ד לשבת בשבת.
 
 
 ###### Variants on Demai 5:1:8
@@ -9321,7 +9321,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:8)
 
 
-**בערב**| א ערב.
+**בערב** | א ערב.
 
 
 ###### Variants on Demai 5:1:9
@@ -9329,7 +9329,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:9)
 
 
-**חשיכה**| ד חשכה.
+**חשיכה** | ד חשכה.
 
 
 ###### Variants on Demai 5:1:10
@@ -9337,7 +9337,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:10)
 
 
-**ואמ'**| ד חסר.
+**ואמ'** | ד חסר.
 
 
 ###### Variants on Demai 5:1:11
@@ -9345,7 +9345,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:11)
 
 
-**הלוקח ממנו**| א חסר.
+**הלוקח ממנו** | א חסר.
 
 
 ###### Variants on Demai 5:1:12
@@ -9353,7 +9353,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:1:12)
 
 
-**שיעשר**| ב ד סתום.
+**שיעשר** | ב ד סתום.
 
 
 
@@ -9364,7 +9364,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:1)
 
 
-**של**| ד חסר.
+**של** | ד חסר.
 
 
 ###### Variants on Demai 5:2:2
@@ -9372,7 +9372,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:2)
 
 
-**דמיי**| ד א דמאי.
+**דמיי** | ד א דמאי.
 
 
 ###### Variants on Demai 5:2:3
@@ -9380,7 +9380,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:3)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 5:2:4
@@ -9388,7 +9388,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:4)
 
 
-**שאלו**| ד א שואלו.
+**שאלו** | ד א שואלו.
 
 
 ###### Variants on Demai 5:2:5
@@ -9396,7 +9396,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:5)
 
 
-**יתר**| א יותר.
+**יתר** | א יותר.
 
 
 ###### Variants on Demai 5:2:6
@@ -9404,7 +9404,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:6)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Demai 5:2:7
@@ -9412,7 +9412,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:7)
 
 
-**[ר']**| כ"ה ד א. ב חסר.
+**[ר']** | כ"ה ד א. ב חסר.
 
 
 ###### Variants on Demai 5:2:8
@@ -9420,7 +9420,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:8)
 
 
-**שזורי**| ד שיזורי. א חסר.
+**שזורי** | ד שיזורי. א חסר.
 
 
 ###### Variants on Demai 5:2:9
@@ -9428,7 +9428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:9)
 
 
-**הפורש**| א הפריש.
+**הפורש** | א הפריש.
 
 
 ###### Variants on Demai 5:2:10
@@ -9436,7 +9436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:10)
 
 
-**תרומה**| ד תרומ'.
+**תרומה** | ד תרומ'.
 
 
 ###### Variants on Demai 5:2:11
@@ -9444,7 +9444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:11)
 
 
-**ומעשרות**| א ומעשר.
+**ומעשרות** | א ומעשר.
 
 
 ###### Variants on Demai 5:2:12
@@ -9452,7 +9452,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:12)
 
 
-**ונגנבו פירות**| א חסר.
+**ונגנבו פירות** | א חסר.
 
 
 ###### Variants on Demai 5:2:13
@@ -9460,7 +9460,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:13)
 
 
-**ואוכל**| ד ואכל.
+**ואוכל** | ד ואכל.
 
 
 ###### Variants on Demai 5:2:14
@@ -9468,7 +9468,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:14)
 
 
-**על[יו]**| כ"ה בר"מ ובכפו"פ. ד א על [עם הארץ].
+**על[יו]** | כ"ה בר"מ ובכפו"פ. ד א על [עם הארץ].
 
 
 ###### Variants on Demai 5:2:15
@@ -9476,7 +9476,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:15)
 
 
-**עם... שאמר**| א חסר.
+**עם... שאמר** | א חסר.
 
 
 ###### Variants on Demai 5:2:16
@@ -9484,7 +9484,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:16)
 
 
-**הארץ**| ד חסר.
+**הארץ** | ד חסר.
 
 
 ###### Variants on Demai 5:2:17
@@ -9492,7 +9492,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:17)
 
 
-**תרומה**| ד תרומ'.
+**תרומה** | ד תרומ'.
 
 
 ###### Variants on Demai 5:2:18
@@ -9500,7 +9500,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:18)
 
 
-**וודיי**| ד וודאי א ודאי.
+**וודיי** | ד וודאי א ודאי.
 
 
 ###### Variants on Demai 5:2:19
@@ -9508,7 +9508,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:19)
 
 
-**דמיי**| ד א דמאי.
+**דמיי** | ד א דמאי.
 
 
 ###### Variants on Demai 5:2:20
@@ -9516,7 +9516,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:20)
 
 
-**אע"פ**| ד אף על פי. א חסר.
+**אע"פ** | ד אף על פי. א חסר.
 
 
 ###### Variants on Demai 5:2:21
@@ -9524,7 +9524,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:21)
 
 
-**שאמרו**| א חסר.
+**שאמרו** | א חסר.
 
 
 ###### Variants on Demai 5:2:22
@@ -9532,7 +9532,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:22](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:22)
 
 
-**הדבר**| ד דבר.
+**הדבר** | ד דבר.
 
 
 ###### Variants on Demai 5:2:23
@@ -9540,7 +9540,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:23](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:23)
 
 
-**ישראל על כן**| א ישר' על כך.
+**ישראל על כן** | א ישר' על כך.
 
 
 ###### Variants on Demai 5:2:24
@@ -9548,7 +9548,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:24](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:24)
 
 
-**ציוח**| ד א צווח.
+**ציוח** | ד א צווח.
 
 
 ###### Variants on Demai 5:2:25
@@ -9556,7 +9556,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:25](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:25)
 
 
-**ואמ'**| ד ואומר א ואו'.
+**ואמ'** | ד ואומר א ואו'.
 
 
 ###### Variants on Demai 5:2:26
@@ -9564,7 +9564,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:26](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:26)
 
 
-**באו**| א בואו.
+**באו** | א בואו.
 
 
 ###### Variants on Demai 5:2:27
@@ -9572,7 +9572,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:27](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:27)
 
 
-**פירות**| ד פירו' (ב"פ).
+**פירות** | ד פירו' (ב"פ).
 
 
 ###### Variants on Demai 5:2:28
@@ -9580,7 +9580,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:28](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:28)
 
 
-**עזק**| א עזקה.
+**עזק** | א עזקה.
 
 
 ###### Variants on Demai 5:2:29
@@ -9588,7 +9588,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:29](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:29)
 
 
-**הן**| א הם (ב"פ).
+**הן** | א הם (ב"פ).
 
 
 ###### Variants on Demai 5:2:30
@@ -9596,7 +9596,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:30](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:30)
 
 
-**ערלה**| א עורלה.
+**ערלה** | א עורלה.
 
 
 ###### Variants on Demai 5:2:31
@@ -9604,7 +9604,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:31](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:31)
 
 
-**פירות**| ד פרות.
+**פירות** | ד פרות.
 
 
 ###### Variants on Demai 5:2:32
@@ -9612,7 +9612,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:32](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:32)
 
 
-**הן אין**| א הם אינו.
+**הן אין** | א הם אינו.
 
 
 ###### Variants on Demai 5:2:33
@@ -9620,7 +9620,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:33](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:33)
 
 
-**כמשבח**| א כמשביח.
+**כמשבח** | א כמשביח.
 
 
 ###### Variants on Demai 5:2:34
@@ -9628,7 +9628,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:34](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:34)
 
 
-**אמ'**| ד [אם] אמר.
+**אמ'** | ד [אם] אמר.
 
 
 ###### Variants on Demai 5:2:35
@@ -9636,7 +9636,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:35](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:35)
 
 
-**לו**| א חסר.
+**לו** | א חסר.
 
 
 ###### Variants on Demai 5:2:36
@@ -9644,7 +9644,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:36](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:36)
 
 
-**גוי**| א חסר.
+**גוי** | א חסר.
 
 
 ###### Variants on Demai 5:2:37
@@ -9652,7 +9652,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:37](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:37)
 
 
-**לקחתים**| א לקחתיו.
+**לקחתים** | א לקחתיו.
 
 
 ###### Variants on Demai 5:2:38
@@ -9660,7 +9660,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:38](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:38)
 
 
-**פלני**| ד א פלוני.
+**פלני** | ד א פלוני.
 
 
 ###### Variants on Demai 5:2:39
@@ -9668,7 +9668,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:39](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:39)
 
 
-**לקחתים... הבאתים**| א לקחתיו... הבאתיו.
+**לקחתים... הבאתים** | א לקחתיו... הבאתיו.
 
 
 ###### Variants on Demai 5:2:40
@@ -9676,7 +9676,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:40](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:40)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Demai 5:2:41
@@ -9684,7 +9684,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:41](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:41)
 
 
-**שמעון**| א שמע'.
+**שמעון** | א שמע'.
 
 
 ###### Variants on Demai 5:2:42
@@ -9692,7 +9692,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:42](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:42)
 
 
-**גמליאל**| א גמל'.
+**גמליאל** | א גמל'.
 
 
 ###### Variants on Demai 5:2:43
@@ -9700,7 +9700,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:43](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:43)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 5:2:44
@@ -9708,7 +9708,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:44](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:2:44)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 
@@ -9719,7 +9719,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:1)
 
 
-**שאין**| א שאינו.
+**שאין** | א שאינו.
 
 
 ###### Variants on Demai 5:3:2
@@ -9727,7 +9727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:2)
 
 
-**מעשר... נאמן**| א נאמן... מעשר.
+**מעשר... נאמן** | א נאמן... מעשר.
 
 
 ###### Variants on Demai 5:3:3
@@ -9735,7 +9735,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:3)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Demai 5:3:4
@@ -9743,7 +9743,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:4)
 
 
-**פלני**| ד פלוני א פלוני [נאמן].
+**פלני** | ד פלוני א פלוני [נאמן].
 
 
 ###### Variants on Demai 5:3:5
@@ -9751,7 +9751,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:5)
 
 
-**יוסה**| ד א יוסי.
+**יוסה** | ד א יוסי.
 
 
 ###### Variants on Demai 5:3:6
@@ -9759,7 +9759,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:6)
 
 
-**או'**| ד א אומ'.
+**או'** | ד א אומ'.
 
 
 ###### Variants on Demai 5:3:7
@@ -9767,7 +9767,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:7)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Demai 5:3:8
@@ -9775,7 +9775,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:8)
 
 
-**ממנו**| ד א הימנו.
+**ממנו** | ד א הימנו.
 
 
 ###### Variants on Demai 5:3:9
@@ -9783,7 +9783,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:9)
 
 
-**מודה**| א ומודה.
+**מודה** | א ומודה.
 
 
 ###### Variants on Demai 5:3:10
@@ -9791,7 +9791,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:10)
 
 
-**יוסה**| ד א יוסי.
+**יוסה** | ד א יוסי.
 
 
 ###### Variants on Demai 5:3:11
@@ -9799,7 +9799,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:11)
 
 
-**באומ'**| ד באומר א [שאם] א'.
+**באומ'** | ד באומר א [שאם] א'.
 
 
 ###### Variants on Demai 5:3:12
@@ -9807,7 +9807,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:12)
 
 
-**אכול**| ד אכלו א ואכול.
+**אכול** | ד אכלו א ואכול.
 
 
 ###### Variants on Demai 5:3:13
@@ -9815,7 +9815,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:13)
 
 
-**את**| א חסר.
+**את** | א חסר.
 
 
 ###### Variants on Demai 5:3:14
@@ -9823,7 +9823,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:14)
 
 
-**הככר**| א ככר.
+**הככר** | א ככר.
 
 
 ###### Variants on Demai 5:3:15
@@ -9831,7 +9831,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:15)
 
 
-**רביעית**| א רביעית [יין].
+**רביעית** | א רביעית [יין].
 
 
 ###### Variants on Demai 5:3:16
@@ -9839,7 +9839,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:16)
 
 
-**את דמיו**| א דמיה.
+**את דמיו** | א דמיה.
 
 
 ###### Variants on Demai 5:3:17
@@ -9847,7 +9847,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:3:17)
 
 
-**נאמן**| ב סתום.
+**נאמן** | ב סתום.
 
 
 
@@ -9858,7 +9858,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:1)
 
 
-**והיתה**| א והיה.
+**והיתה** | א והיה.
 
 
 ###### Variants on Demai 5:4:2
@@ -9866,7 +9866,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:2)
 
 
-**מתוך**| ד בתוך. א חסר.
+**מתוך** | ד בתוך. א חסר.
 
 
 ###### Variants on Demai 5:4:3
@@ -9874,7 +9874,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:3)
 
 
-**ידו ואין**| א בידו ואינו.
+**ידו ואין** | א בידו ואינו.
 
 
 ###### Variants on Demai 5:4:4
@@ -9882,7 +9882,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:4)
 
 
-**שום אדם**| ד שם אדם א אדם שם.
+**שום אדם** | ד שם אדם א אדם שם.
 
 
 ###### Variants on Demai 5:4:5
@@ -9890,7 +9890,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:5)
 
 
-**[וכן... אדם]**| הושלם ע"פ ד. ב חסר.
+**[וכן... אדם]** | הושלם ע"פ ד. ב חסר.
 
 
 ###### Variants on Demai 5:4:6
@@ -9898,7 +9898,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:6)
 
 
-**מי שעמד**| א העומד.
+**מי שעמד** | א העומד.
 
 
 ###### Variants on Demai 5:4:7
@@ -9906,7 +9906,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:7)
 
 
-**והיתה... בידו**| א ובידו תרומה.
+**והיתה... בידו** | א ובידו תרומה.
 
 
 ###### Variants on Demai 5:4:8
@@ -9914,7 +9914,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:8)
 
 
-**שם אדם**| א אדם שם.
+**שם אדם** | א אדם שם.
 
 
 ###### Variants on Demai 5:4:9
@@ -9922,7 +9922,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:9)
 
 
-**נשאל**| א משאיל.
+**נשאל** | א משאיל.
 
 
 ###### Variants on Demai 5:4:10
@@ -9930,7 +9930,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:10)
 
 
-**לחבירים**| ד לחברים.
+**לחבירים** | ד לחברים.
 
 
 ###### Variants on Demai 5:4:11
@@ -9938,7 +9938,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:11)
 
 
-**ולעמי**| א ולעם.
+**ולעמי** | א ולעם.
 
 
 ###### Variants on Demai 5:4:12
@@ -9946,7 +9946,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:12)
 
 
-**רבן שמעון בן גמליאל. ר'**| א ר'. רבן שמע' בן גמל'.
+**רבן שמעון בן גמליאל. ר'** | א ר'. רבן שמע' בן גמל'.
 
 
 ###### Variants on Demai 5:4:13
@@ -9954,7 +9954,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:13)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Demai 5:4:14
@@ -9962,7 +9962,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:14)
 
 
-**על התרומ'**| א חסר.
+**על התרומ'** | א חסר.
 
 
 ###### Variants on Demai 5:4:15
@@ -9970,7 +9970,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:4:15)
 
 
-**לחבירים**| ד לחברים.
+**לחבירים** | ד לחברים.
 
 
 
@@ -9981,7 +9981,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:1)
 
 
-**סיעה של**| א חסר.
+**סיעה של** | א חסר.
 
 
 ###### Variants on Demai 5:5:2
@@ -9989,7 +9989,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:2)
 
 
-**ואמ'**| ד ואמר.
+**ואמ'** | ד ואמר.
 
 
 ###### Variants on Demai 5:5:3
@@ -9997,7 +9997,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:3)
 
 
-**מי כן**| ד מכאן (ב"פ).
+**מי כן** | ד מכאן (ב"פ).
 
 
 ###### Variants on Demai 5:5:4
@@ -10005,7 +10005,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:4)
 
 
-**אמ'**| ד אמר א ואמ'.
+**אמ'** | ד אמר א ואמ'.
 
 
 ###### Variants on Demai 5:5:5
@@ -10013,7 +10013,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:5)
 
 
-**אין**| ד חסר. א אינו.
+**אין** | ד חסר. א אינו.
 
 
 ###### Variants on Demai 5:5:6
@@ -10021,7 +10021,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:6)
 
 
-**אמ'**| ד אמר א א'.
+**אמ'** | ד אמר א א'.
 
 
 ###### Variants on Demai 5:5:7
@@ -10029,7 +10029,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:7)
 
 
-**שהוא מעשר**| א מעשר הוא.
+**שהוא מעשר** | א מעשר הוא.
 
 
 ###### Variants on Demai 5:5:8
@@ -10037,7 +10037,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:8)
 
 
-**אין**| ד א חסר.
+**אין** | ד א חסר.
 
 
 ###### Variants on Demai 5:5:9
@@ -10045,7 +10045,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:9)
 
 
-**נאמן**| ד [אין] נאמן.
+**נאמן** | ד [אין] נאמן.
 
 
 ###### Variants on Demai 5:5:10
@@ -10053,7 +10053,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:10)
 
 
-**בבית דין נאמן**| ד א חסר.
+**בבית דין נאמן** | ד א חסר.
 
 
 ###### Variants on Demai 5:5:11
@@ -10061,7 +10061,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:11)
 
 
-**במי**| ד א במה.
+**במי** | ד א במה.
 
 
 ###### Variants on Demai 5:5:12
@@ -10069,7 +10069,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:12)
 
 
-**אמורים**| א אמור'.
+**אמורים** | א אמור'.
 
 
 ###### Variants on Demai 5:5:13
@@ -10077,7 +10077,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:13)
 
 
-**בזמן**| א חסר.
+**בזמן** | א חסר.
 
 
 ###### Variants on Demai 5:5:14
@@ -10085,7 +10085,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:14)
 
 
-**שם אדם**| א אדם שם.
+**שם אדם** | א אדם שם.
 
 
 ###### Variants on Demai 5:5:15
@@ -10093,7 +10093,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:15)
 
 
-**אם היה**| א חסר.
+**אם היה** | א חסר.
 
 
 ###### Variants on Demai 5:5:16
@@ -10101,7 +10101,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:16)
 
 
-**שם אדם**| א אדם שם.
+**שם אדם** | א אדם שם.
 
 
 ###### Variants on Demai 5:5:17
@@ -10109,7 +10109,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:17)
 
 
-**במה וכו'**| ד בד"א.
+**במה וכו'** | ד בד"א.
 
 
 ###### Variants on Demai 5:5:18
@@ -10117,7 +10117,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:18)
 
 
-**במה... המומחה**| א חסר.
+**במה... המומחה** | א חסר.
 
 
 ###### Variants on Demai 5:5:19
@@ -10125,7 +10125,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:19)
 
 
-**בזמן**| ד חסר.
+**בזמן** | ד חסר.
 
 
 ###### Variants on Demai 5:5:20
@@ -10133,7 +10133,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:20)
 
 
-**ששהה**| ד שהה.
+**ששהה** | ד שהה.
 
 
 ###### Variants on Demai 5:5:21
@@ -10141,7 +10141,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:21)
 
 
-**דברים**| א דבר'.
+**דברים** | א דבר'.
 
 
 ###### Variants on Demai 5:5:22
@@ -10149,7 +10149,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:22](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:22)
 
 
-**אמורים**| ד אמורי' א אמור'.
+**אמורים** | ד אמורי' א אמור'.
 
 
 ###### Variants on Demai 5:5:23
@@ -10157,7 +10157,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:23](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:23)
 
 
-**בתרומות**| א בתרומה.
+**בתרומות** | א בתרומה.
 
 
 ###### Variants on Demai 5:5:24
@@ -10165,7 +10165,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:24](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:24)
 
 
-**ובמעשרות**| ד ומעשרו' א ומעשר.
+**ובמעשרות** | ד ומעשרו' א ומעשר.
 
 
 ###### Variants on Demai 5:5:25
@@ -10173,7 +10173,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:25](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:25)
 
 
-**ובטהרות**| ד ובטהרו'.
+**ובטהרות** | ד ובטהרו'.
 
 
 ###### Variants on Demai 5:5:26
@@ -10181,7 +10181,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:26](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:5:26)
 
 
-**אין**| א [הרי זה] אינו.
+**אין** | א [הרי זה] אינו.
 
 
 
@@ -10192,7 +10192,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:1)
 
 
-**וחלה**| א חסר.
+**וחלה** | א חסר.
 
 
 ###### Variants on Demai 5:6:2
@@ -10200,7 +10200,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:2)
 
 
-**היא**| ד הם א הוא.
+**היא** | ד הם א הוא.
 
 
 ###### Variants on Demai 5:6:3
@@ -10208,7 +10208,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:3)
 
 
-**האומ'**| ד א האומר.
+**האומ'** | ד א האומר.
 
 
 ###### Variants on Demai 5:6:4
@@ -10216,7 +10216,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:4)
 
 
-**ממאה ממה שיש כאן**| א במאה במה שיש כן.
+**ממאה ממה שיש כאן** | א במאה במה שיש כן.
 
 
 ###### Variants on Demai 5:6:5
@@ -10224,7 +10224,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:5)
 
 
-**מה**| ד ממה א במה.
+**מה** | ד ממה א במה.
 
 
 ###### Variants on Demai 5:6:6
@@ -10232,7 +10232,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:6)
 
 
-**חולין**| כ"ה ד א. ב חולק.
+**חולין** | כ"ה ד א. ב חולק.
 
 
 ###### Variants on Demai 5:6:7
@@ -10240,7 +10240,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:7)
 
 
-**והשאר**| א ושאר.
+**והשאר** | א ושאר.
 
 
 ###### Variants on Demai 5:6:8
@@ -10248,7 +10248,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:8)
 
 
-**הכל**| ב הכל [חולק] (ונמחק "חולק" ע"י נקודות).
+**הכל** | ב הכל [חולק] (ונמחק "חולק" ע"י נקודות).
 
 
 ###### Variants on Demai 5:6:9
@@ -10256,7 +10256,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:9)
 
 
-**מאה**| א במאה.
+**מאה** | א במאה.
 
 
 ###### Variants on Demai 5:6:10
@@ -10264,7 +10264,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:10)
 
 
-**זה**| א חסר.
+**זה** | א חסר.
 
 
 ###### Variants on Demai 5:6:11
@@ -10272,7 +10272,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:11)
 
 
-**(וה')**| ד א חסר.
+**(וה')** | ד א חסר.
 
 
 ###### Variants on Demai 5:6:12
@@ -10280,7 +10280,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:12)
 
 
-**והשאר חלה**| א חסר.
+**והשאר חלה** | א חסר.
 
 
 ###### Variants on Demai 5:6:13
@@ -10288,7 +10288,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:13)
 
 
-**שיני**| ד שני.
+**שיני** | ד שני.
 
 
 ###### Variants on Demai 5:6:14
@@ -10296,7 +10296,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:14)
 
 
-**ומחולל**| א מחולל.
+**ומחולל** | א מחולל.
 
 
 ###### Variants on Demai 5:6:15
@@ -10304,7 +10304,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:15)
 
 
-**ר' שמעון**| א ור' שמע'.
+**ר' שמעון** | א ור' שמע'.
 
 
 ###### Variants on Demai 5:6:16
@@ -10312,7 +10312,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:16)
 
 
-**דברים אמורים**| א דבר' אמו'.
+**דברים אמורים** | א דבר' אמו'.
 
 
 ###### Variants on Demai 5:6:17
@@ -10320,7 +10320,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:17)
 
 
-**נוטל חלה מכולן**| א חסר.
+**נוטל חלה מכולן** | א חסר.
 
 
 ###### Variants on Demai 5:6:18
@@ -10328,7 +10328,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:18)
 
 
-**מכולן**| ד מכלם.
+**מכולן** | ד מכלם.
 
 
 ###### Variants on Demai 5:6:19
@@ -10336,7 +10336,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:6:19)
 
 
-**מפרישין**| ד מפרשי'.
+**מפרישין** | ד מפרשי'.
 
 
 
@@ -10347,7 +10347,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:7:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:7:1)
 
 
-**פועלין**| ד פועלי' א פועלים.
+**פועלין** | ד פועלי' א פועלים.
 
 
 ###### Variants on Demai 5:7:2
@@ -10355,7 +10355,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:7:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:7:2)
 
 
-**יושבין**| א מסובין.
+**יושבין** | א מסובין.
 
 
 ###### Variants on Demai 5:7:3
@@ -10363,7 +10363,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:7:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:7:3)
 
 
-**וכן אורחין שהיו**| א או שהיו אורחין.
+**וכן אורחין שהיו** | א או שהיו אורחין.
 
 
 ###### Variants on Demai 5:7:4
@@ -10371,7 +10371,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:7:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:7:4)
 
 
-**תחתיהן**| א תחתיהן [והותירו].
+**תחתיהן** | א תחתיהן [והותירו].
 
 
 ###### Variants on Demai 5:7:5
@@ -10379,7 +10379,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:7:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:7:5)
 
 
-**מכל**| א לכל.
+**מכל** | א לכל.
 
 
 ###### Variants on Demai 5:7:6
@@ -10387,7 +10387,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:7:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:7:6)
 
 
-**ואחד**| ב סתום.
+**ואחד** | ב סתום.
 
 
 
@@ -10398,7 +10398,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:1)
 
 
-**עני... ואחד**| ד חסר.
+**עני... ואחד** | ד חסר.
 
 
 ###### Variants on Demai 5:8:2
@@ -10406,7 +10406,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:2)
 
 
-**פת**| א חסר.
+**פת** | א חסר.
 
 
 ###### Variants on Demai 5:8:3
@@ -10414,7 +10414,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:3)
 
 
-**ועשאה**| א ועשאו.
+**ועשאה** | א ועשאו.
 
 
 ###### Variants on Demai 5:8:4
@@ -10422,7 +10422,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:4)
 
 
-**או**| א חסר.
+**או** | א חסר.
 
 
 ###### Variants on Demai 5:8:5
@@ -10430,7 +10430,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:5)
 
 
-**ועשאן**| ד ועשאו.
+**ועשאן** | ד ועשאו.
 
 
 ###### Variants on Demai 5:8:6
@@ -10438,7 +10438,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:6)
 
 
-**אמ'**| ד אמר א א'.
+**אמ'** | ד אמר א א'.
 
 
 ###### Variants on Demai 5:8:7
@@ -10446,7 +10446,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:7)
 
 
-**יהודה**| א יוסי.
+**יהודה** | א יוסי.
 
 
 ###### Variants on Demai 5:8:8
@@ -10454,7 +10454,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:8)
 
 
-**במה וכו'**| ד בד"א א במה דבר' אמור'.
+**במה וכו'** | ד בד"א א במה דבר' אמור'.
 
 
 ###### Variants on Demai 5:8:9
@@ -10462,7 +10462,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:8:9)
 
 
-**ואחד**| ד סתום.
+**ואחד** | ד סתום.
 
 
 
@@ -10473,7 +10473,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:1)
 
 
-**וכן**| ד ובן. א חסר.
+**וכן** | ד ובן. א חסר.
 
 
 ###### Variants on Demai 5:9:2
@@ -10481,7 +10481,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:2)
 
 
-**עני**| א חסר.
+**עני** | א חסר.
 
 
 ###### Variants on Demai 5:9:3
@@ -10489,7 +10489,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:3)
 
 
-**פרוסות**| ד פרוסו' א פרוסה.
+**פרוסות** | ד פרוסו' א פרוסה.
 
 
 ###### Variants on Demai 5:9:4
@@ -10497,7 +10497,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:4)
 
 
-**וגרוגרות**| ד וגרוגרו'.
+**וגרוגרות** | ד וגרוגרו'.
 
 
 ###### Variants on Demai 5:9:5
@@ -10505,7 +10505,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:5)
 
 
-**בתמרים בעמקים... בגרוגרות בשנת**| א בגרוגרות ובשנת... בתמרים ובעמקים.
+**בתמרים בעמקים... בגרוגרות בשנת** | א בגרוגרות ובשנת... בתמרים ובעמקים.
 
 
 ###### Variants on Demai 5:9:6
@@ -10513,7 +10513,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:6)
 
 
-**במקומות**| ד במקומו'.
+**במקומות** | ד במקומו'.
 
 
 ###### Variants on Demai 5:9:7
@@ -10521,7 +10521,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:7)
 
 
-**אחרים**| ד אחרי'.
+**אחרים** | ד אחרי'.
 
 
 ###### Variants on Demai 5:9:8
@@ -10529,7 +10529,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:8)
 
 
-**בשנת שבוע**| א ובשנת השבוע.
+**בשנת שבוע** | א ובשנת השבוע.
 
 
 ###### Variants on Demai 5:9:9
@@ -10537,7 +10537,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:9)
 
 
-**בשאר שני שבוע**| א ובשאר שנים.
+**בשאר שני שבוע** | א ובשאר שנים.
 
 
 ###### Variants on Demai 5:9:10
@@ -10545,7 +10545,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:9:10)
 
 
-**אחת ואחת**| ד א אחד ואחד.
+**אחת ואחת** | ד א אחד ואחד.
 
 
 
@@ -10556,7 +10556,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:10:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:10:1)
 
 
-**ואם היה מביאן וצוברן**| א אם היו מביאין וצוברין.
+**ואם היה מביאן וצוברן** | א אם היו מביאין וצוברין.
 
 
 ###### Variants on Demai 5:10:2
@@ -10564,7 +10564,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:10:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:10:2)
 
 
-**מעשר**| א נוטל ד [נוטל] מעשר.
+**מעשר** | א נוטל ד [נוטל] מעשר.
 
 
 ###### Variants on Demai 5:10:3
@@ -10572,7 +10572,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:10:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:10:3)
 
 
-**וקישות**| ד וקישו'.
+**וקישות** | ד וקישו'.
 
 
 ###### Variants on Demai 5:10:4
@@ -10580,7 +10580,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:10:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:10:4)
 
 
-**תמרה**| ד תמר'.
+**תמרה** | ד תמר'.
 
 
 ###### Variants on Demai 5:10:5
@@ -10588,7 +10588,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:10:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:10:5)
 
 
-**ותמרה**| ב ד סתום.
+**ותמרה** | ב ד סתום.
 
 
 
@@ -10599,7 +10599,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:1)
 
 
-**חנוני**| א החנוני.
+**חנוני** | א החנוני.
 
 
 ###### Variants on Demai 5:11:2
@@ -10607,7 +10607,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:2)
 
 
-**ממנו**| א הימנו.
+**ממנו** | א הימנו.
 
 
 ###### Variants on Demai 5:11:3
@@ -10615,7 +10615,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:3)
 
 
-**שניה**| ד א שנייה.
+**שניה** | ד א שנייה.
 
 
 ###### Variants on Demai 5:11:4
@@ -10623,7 +10623,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:4)
 
 
-**אע"פ**| ד אף על פי א אם.
+**אע"פ** | ד אף על פי א אם.
 
 
 ###### Variants on Demai 5:11:5
@@ -10631,7 +10631,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:5)
 
 
-**שמכיר**| א מכיר.
+**שמכיר** | א מכיר.
 
 
 ###### Variants on Demai 5:11:6
@@ -10639,7 +10639,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:6)
 
 
-**יעשר**| כ"ה ד א. ב יעשה.
+**יעשר** | כ"ה ד א. ב יעשה.
 
 
 ###### Variants on Demai 5:11:7
@@ -10647,7 +10647,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:7)
 
 
-**זה**| ב ד פתוח.
+**זה** | ב ד פתוח.
 
 
 ###### Variants on Demai 5:11:8
@@ -10655,7 +10655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:8)
 
 
-**הסיטון**| ד הסיטוס.
+**הסיטון** | ד הסיטוס.
 
 
 ###### Variants on Demai 5:11:9
@@ -10663,7 +10663,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:9)
 
 
-**יחזיר**| ד יחזור.
+**יחזיר** | ד יחזור.
 
 
 ###### Variants on Demai 5:11:10
@@ -10671,7 +10671,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:10)
 
 
-**במה וכו'**| ד בד"א א במה דבר' אמור'.
+**במה וכו'** | ד בד"א א במה דבר' אמור'.
 
 
 ###### Variants on Demai 5:11:11
@@ -10679,7 +10679,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:11)
 
 
-**דמיי**| ד א דמאי.
+**דמיי** | ד א דמאי.
 
 
 ###### Variants on Demai 5:11:12
@@ -10687,7 +10687,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:12)
 
 
-**ודיי**| ד א ודאי.
+**ודיי** | ד א ודאי.
 
 
 ###### Variants on Demai 5:11:13
@@ -10695,7 +10695,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:13)
 
 
-**באיסר**| ד באיסור (ג"פ).
+**באיסר** | ד באיסור (ג"פ).
 
 
 ###### Variants on Demai 5:11:14
@@ -10703,7 +10703,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:14)
 
 
-**באיסר ירק**| א ירק באיסר.
+**באיסר ירק** | א ירק באיסר.
 
 
 ###### Variants on Demai 5:11:15
@@ -10711,7 +10711,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:15)
 
 
-**באיסר**| א ובאיסר (ב"פ).
+**באיסר** | א ובאיסר (ב"פ).
 
 
 ###### Variants on Demai 5:11:16
@@ -10719,7 +10719,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:16)
 
 
-**רמונין**| א רימונים.
+**רמונין** | א רימונים.
 
 
 ###### Variants on Demai 5:11:17
@@ -10727,7 +10727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:17)
 
 
-**שהוא מתקנן**| א שיתנם (ובין השורות "ק", קרי: שיתקנם).
+**שהוא מתקנן** | א שיתנם (ובין השורות "ק", קרי: שיתקנם).
 
 
 ###### Variants on Demai 5:11:18
@@ -10735,7 +10735,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:18)
 
 
-**דמיי**| ד א דמאי.
+**דמיי** | ד א דמאי.
 
 
 ###### Variants on Demai 5:11:19
@@ -10743,7 +10743,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:11:19)
 
 
-**ודיי**| ד א ודאי.
+**ודיי** | ד א ודאי.
 
 
 
@@ -10754,7 +10754,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:1)
 
 
-**שהוא**| ד שהו א שהיא.
+**שהוא** | ד שהו א שהיא.
 
 
 ###### Variants on Demai 5:12:2
@@ -10762,7 +10762,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:2)
 
 
-**ואם**| ד א אם.
+**ואם** | ד א אם.
 
 
 ###### Variants on Demai 5:12:3
@@ -10770,7 +10770,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:3)
 
 
-**ממקום**| א במקום.
+**ממקום** | א במקום.
 
 
 ###### Variants on Demai 5:12:4
@@ -10778,7 +10778,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:4)
 
 
-**את**| ד את [כל].
+**את** | ד את [כל].
 
 
 ###### Variants on Demai 5:12:5
@@ -10786,7 +10786,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:5)
 
 
-**תרומה**| ד א תרומת.
+**תרומה** | ד א תרומת.
 
 
 ###### Variants on Demai 5:12:6
@@ -10794,7 +10794,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:6)
 
 
-**ומעשרות**| ד א מעשר.
+**ומעשרות** | ד א מעשר.
 
 
 ###### Variants on Demai 5:12:7
@@ -10802,7 +10802,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:7)
 
 
-**שהוא**| ד שהו.
+**שהוא** | ד שהו.
 
 
 ###### Variants on Demai 5:12:8
@@ -10810,7 +10810,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:8)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Demai 5:12:9
@@ -10818,7 +10818,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:9)
 
 
-**ממקום**| ד ממקו'.
+**ממקום** | ד ממקו'.
 
 
 ###### Variants on Demai 5:12:10
@@ -10826,7 +10826,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:10)
 
 
-**מוציא לפי חשבון**| א מביא את החשבון.
+**מוציא לפי חשבון** | א מביא את החשבון.
 
 
 ###### Variants on Demai 5:12:11
@@ -10834,7 +10834,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:11)
 
 
-**כל**| ד א חסר.
+**כל** | ד א חסר.
 
 
 ###### Variants on Demai 5:12:12
@@ -10842,7 +10842,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:12)
 
 
-**חולין**| ד א החולין.
+**חולין** | ד א החולין.
 
 
 ###### Variants on Demai 5:12:13
@@ -10850,7 +10850,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:12:13)
 
 
-**טבל**| א חסר.
+**טבל** | א חסר.
 
 
 
@@ -10861,7 +10861,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:13:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:13:1)
 
 
-**של חולין**| א חסר.
+**של חולין** | א חסר.
 
 
 ###### Variants on Demai 5:13:2
@@ -10869,7 +10869,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:13:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:13:2)
 
 
-**שבשלו**| ד שבשלן א שבישלו.
+**שבשלו** | ד שבשלן א שבישלו.
 
 
 ###### Variants on Demai 5:13:3
@@ -10877,7 +10877,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:13:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:13:3)
 
 
-**בשמן**| א בזמן.
+**בשמן** | א בזמן.
 
 
 ###### Variants on Demai 5:13:4
@@ -10885,7 +10885,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:13:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:13:4)
 
 
-**שהוא**| ד שהו.
+**שהוא** | ד שהו.
 
 
 ###### Variants on Demai 5:13:5
@@ -10893,7 +10893,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:13:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:13:5)
 
 
-**ממקום**| ד ממקו' א במקום.
+**ממקום** | ד ממקו' א במקום.
 
 
 ###### Variants on Demai 5:13:6
@@ -10901,7 +10901,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:13:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:13:6)
 
 
-**דבר**| א בדבר (ב"פ).
+**דבר** | א בדבר (ב"פ).
 
 
 ###### Variants on Demai 5:13:7
@@ -10909,7 +10909,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:13:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:13:7)
 
 
-**שאינו**| א שאינו [נוטל].
+**שאינו** | א שאינו [נוטל].
 
 
 
@@ -10920,7 +10920,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:1)
 
 
-**אומ'**| ד א אומר.
+**אומ'** | ד א אומר.
 
 
 ###### Variants on Demai 5:14:2
@@ -10928,7 +10928,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:2)
 
 
-**לחבירו**| ד לחברו א לחמריו.
+**לחבירו** | ד לחברו א לחמריו.
 
 
 ###### Variants on Demai 5:14:3
@@ -10936,7 +10936,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:3)
 
 
-**צאו**| ד חסר.
+**צאו** | ד חסר.
 
 
 ###### Variants on Demai 5:14:4
@@ -10944,7 +10944,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:4)
 
 
-**ואינו**| א אינו.
+**ואינו** | א אינו.
 
 
 ###### Variants on Demai 5:14:5
@@ -10952,7 +10952,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:5)
 
 
-**לא**| א חסר.
+**לא** | א חסר.
 
 
 ###### Variants on Demai 5:14:6
@@ -10960,7 +10960,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:6)
 
 
-**משם**| ד א משום.
+**משם** | ד א משום.
 
 
 ###### Variants on Demai 5:14:7
@@ -10968,7 +10968,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:7)
 
 
-**מעשרות**| א מעשר.
+**מעשרות** | א מעשר.
 
 
 ###### Variants on Demai 5:14:8
@@ -10976,7 +10976,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:8)
 
 
-**ולא**| א חסר.
+**ולא** | א חסר.
 
 
 ###### Variants on Demai 5:14:9
@@ -10984,7 +10984,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:9)
 
 
-**משם**| ד משום א ומשום.
+**משם** | ד משום א ומשום.
 
 
 ###### Variants on Demai 5:14:10
@@ -10992,7 +10992,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:10)
 
 
-**ולא**| א חסר.
+**ולא** | א חסר.
 
 
 ###### Variants on Demai 5:14:11
@@ -11000,7 +11000,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:11)
 
 
-**משם**| ד משום א ומשום.
+**משם** | ד משום א ומשום.
 
 
 ###### Variants on Demai 5:14:12
@@ -11008,7 +11008,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:12)
 
 
-**אמר**| א א'.
+**אמר** | א א'.
 
 
 ###### Variants on Demai 5:14:13
@@ -11016,7 +11016,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:13)
 
 
-**צאו וכו'**| א צא ואכול ככר זה.
+**צאו וכו'** | א צא ואכול ככר זה.
 
 
 ###### Variants on Demai 5:14:14
@@ -11024,7 +11024,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:14)
 
 
-**אתן**| ד א נותן.
+**אתן** | ד א נותן.
 
 
 ###### Variants on Demai 5:14:15
@@ -11032,7 +11032,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:15)
 
 
-**את**| ד א חסר.
+**את** | ד א חסר.
 
 
 ###### Variants on Demai 5:14:16
@@ -11040,7 +11040,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:16)
 
 
-**צאו ושתו וכו'**| א צא ושתה רביעית [זו].
+**צאו ושתו וכו'** | א צא ושתה רביעית [זו].
 
 
 ###### Variants on Demai 5:14:17
@@ -11048,7 +11048,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:17)
 
 
-**דמיו**| ד א דמיה.
+**דמיו** | ד א דמיה.
 
 
 ###### Variants on Demai 5:14:18
@@ -11056,7 +11056,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:18)
 
 
-**משם**| ד א משום.
+**משם** | ד א משום.
 
 
 ###### Variants on Demai 5:14:19
@@ -11064,7 +11064,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:19)
 
 
-**שביעית**| א מעשר.
+**שביעית** | א מעשר.
 
 
 ###### Variants on Demai 5:14:20
@@ -11072,7 +11072,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:20)
 
 
-**ומשם**| ד א ומשום.
+**ומשם** | ד א ומשום.
 
 
 ###### Variants on Demai 5:14:21
@@ -11080,7 +11080,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:21)
 
 
-**מעשרות**| א שביעית.
+**מעשרות** | א שביעית.
 
 
 ###### Variants on Demai 5:14:22
@@ -11088,7 +11088,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:22](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:22)
 
 
-**ומשם**| ד א ומשום.
+**ומשם** | ד א ומשום.
 
 
 ###### Variants on Demai 5:14:23
@@ -11096,7 +11096,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:23](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:14:23)
 
 
-**נסך**| ב סתום.
+**נסך** | ב סתום.
 
 
 
@@ -11107,7 +11107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:15:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:15:1)
 
 
-**בחומץ של**| א חסר.
+**בחומץ של** | א חסר.
 
 
 ###### Variants on Demai 5:15:2
@@ -11115,7 +11115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:15:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:15:2)
 
 
-**יין**| א ביין.
+**יין** | א ביין.
 
 
 ###### Variants on Demai 5:15:3
@@ -11123,7 +11123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:15:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:15:3)
 
 
-**בא**| א באו.
+**בא** | א באו.
 
 
 
@@ -11134,7 +11134,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:16:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:16:1)
 
 
-**לא יתן וכו'**| סדר ההלכות ב א הן י"ט, כ', ט"ז, י"ז, י"ח במקום ט"ז, י"ז, י"ח, י"ט, כ'.
+**לא יתן וכו'** | סדר ההלכות ב א הן י"ט, כ', ט"ז, י"ז, י"ח במקום ט"ז, י"ז, י"ח, י"ט, כ'.
 
 
 ###### Variants on Demai 5:16:2
@@ -11142,7 +11142,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:16:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:16:2)
 
 
-**אדן**| ד א אדם.
+**אדן** | ד א אדם.
 
 
 ###### Variants on Demai 5:16:3
@@ -11150,7 +11150,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:16:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:16:3)
 
 
-**גיתו [לשומר גיתו]**| כ"ה א. ד ביתו [לשומר ביתו]. המוסגר חסר ב ב.
+**גיתו [לשומר גיתו]** | כ"ה א. ד ביתו [לשומר ביתו]. המוסגר חסר ב ב.
 
 
 ###### Variants on Demai 5:16:4
@@ -11158,7 +11158,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:16:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:16:4)
 
 
-**בכור**| ד בכורי.
+**בכור** | ד בכורי.
 
 
 ###### Variants on Demai 5:16:5
@@ -11166,7 +11166,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:16:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:16:5)
 
 
-**נותן**| ד [רצה] נותן א [רצה] ליתן.
+**נותן** | ד [רצה] נותן א [רצה] ליתן.
 
 
 ###### Variants on Demai 5:16:6
@@ -11174,7 +11174,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:16:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:16:6)
 
 
-**לשם**| ד לשו' א לשום.
+**לשם** | ד לשו' א לשום.
 
 
 ###### Variants on Demai 5:16:7
@@ -11182,7 +11182,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:16:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:16:7)
 
 
-**טובה**| ד סתום.
+**טובה** | ד סתום.
 
 
 
@@ -11193,7 +11193,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:17:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:17:1)
 
 
-**יתן**| א ישכור.
+**יתן** | א ישכור.
 
 
 ###### Variants on Demai 5:17:2
@@ -11201,7 +11201,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:17:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:17:2)
 
 
-**ישראל**| א חסר.
+**ישראל** | א חסר.
 
 
 ###### Variants on Demai 5:17:3
@@ -11209,7 +11209,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:17:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:17:3)
 
 
-**לטבח... לשחוט**| א [לא] לטבח... לשחוט [לו].
+**לטבח... לשחוט** | א [לא] לטבח... לשחוט [לו].
 
 
 ###### Variants on Demai 5:17:4
@@ -11217,7 +11217,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:17:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:17:4)
 
 
-**כהן**| א חסר.
+**כהן** | א חסר.
 
 
 ###### Variants on Demai 5:17:5
@@ -11225,7 +11225,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:17:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:17:5)
 
 
-**להן**| ד להם.
+**להן** | ד להם.
 
 
 ###### Variants on Demai 5:17:6
@@ -11233,7 +11233,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:17:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:17:6)
 
 
-**שכרן**| ב סתום.
+**שכרן** | ב סתום.
 
 
 
@@ -11244,7 +11244,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:1)
 
 
-**ישראל שיאמר**| א ישר' לומר.
+**ישראל שיאמר** | א ישר' לומר.
 
 
 ###### Variants on Demai 5:18:2
@@ -11252,7 +11252,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:2)
 
 
-**זו**| ד זה.
+**זו** | ד זה.
 
 
 ###### Variants on Demai 5:18:3
@@ -11260,7 +11260,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:3)
 
 
-**שמעון**| א שמע'.
+**שמעון** | א שמע'.
 
 
 ###### Variants on Demai 5:18:4
@@ -11268,7 +11268,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:4)
 
 
-**לעזר**| ד אלעזר א אלע'.
+**לעזר** | ד אלעזר א אלע'.
 
 
 ###### Variants on Demai 5:18:5
@@ -11276,7 +11276,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:5)
 
 
-**או' אני**| ד אומר אני [אומר] א או' [או'] אני.
+**או' אני** | ד אומר אני [אומר] א או' [או'] אני.
 
 
 ###### Variants on Demai 5:18:6
@@ -11284,7 +11284,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:6)
 
 
-**בכתנות**| ד א במתנות.
+**בכתנות** | ד א במתנות.
 
 
 ###### Variants on Demai 5:18:7
@@ -11292,7 +11292,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:7)
 
 
-**מקדש**| ד מקודש [בכהנים].
+**מקדש** | ד מקודש [בכהנים].
 
 
 ###### Variants on Demai 5:18:8
@@ -11300,7 +11300,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:8)
 
 
-**אמ'**| ד חסר. א א'.
+**אמ'** | ד חסר. א א'.
 
 
 ###### Variants on Demai 5:18:9
@@ -11308,7 +11308,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:9)
 
 
-**זוז**| א זו.
+**זוז** | א זו.
 
 
 ###### Variants on Demai 5:18:10
@@ -11316,7 +11316,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:10)
 
 
-**לכתנות**| ד [כל] מתנות א מתנות.
+**לכתנות** | ד [כל] מתנות א מתנות.
 
 
 ###### Variants on Demai 5:18:11
@@ -11324,7 +11324,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:11)
 
 
-**רשיי**| ד א רשאי.
+**רשיי** | ד א רשאי.
 
 
 ###### Variants on Demai 5:18:12
@@ -11332,7 +11332,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:12)
 
 
-**שיאמר**| א [ישר'] לומר.
+**שיאמר** | א [ישר'] לומר.
 
 
 ###### Variants on Demai 5:18:13
@@ -11340,7 +11340,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:13)
 
 
-**לו**| א חסר.
+**לו** | א חסר.
 
 
 ###### Variants on Demai 5:18:14
@@ -11348,7 +11348,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:14)
 
 
-**ותנם**| א והנח.
+**ותנם** | א והנח.
 
 
 ###### Variants on Demai 5:18:15
@@ -11356,7 +11356,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:15)
 
 
-**כהן**| ב ד פתוח.
+**כהן** | ב ד פתוח.
 
 
 ###### Variants on Demai 5:18:16
@@ -11364,7 +11364,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:16)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Demai 5:18:17
@@ -11372,7 +11372,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:17)
 
 
-**את**| א חסר.
+**את** | א חסר.
 
 
 ###### Variants on Demai 5:18:18
@@ -11380,7 +11380,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:18)
 
 
-**בששים... מותר**| א חסר.
+**בששים... מותר** | א חסר.
 
 
 ###### Variants on Demai 5:18:19
@@ -11388,7 +11388,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:19)
 
 
-**ואמ'**| ד ואמר.
+**ואמ'** | ד ואמר.
 
 
 ###### Variants on Demai 5:18:20
@@ -11396,7 +11396,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:20)
 
 
-**מותר... מתוקנים**| ד חסר.
+**מותר... מתוקנים** | ד חסר.
 
 
 ###### Variants on Demai 5:18:21
@@ -11404,7 +11404,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:21)
 
 
-**מתוקנים**| א מתוקנין.
+**מתוקנים** | א מתוקנין.
 
 
 ###### Variants on Demai 5:18:22
@@ -11412,7 +11412,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:22](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:22)
 
 
-**ומעשרות שלי מעשרות שלו**| א מעשרותיו מעשרות.
+**ומעשרות שלי מעשרות שלו** | א מעשרותיו מעשרות.
 
 
 ###### Variants on Demai 5:18:23
@@ -11420,7 +11420,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:23](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:23)
 
 
-**מעשרות שלו**| כ"ה ד. ב מעשרות שלי.
+**מעשרות שלו** | כ"ה ד. ב מעשרות שלי.
 
 
 ###### Variants on Demai 5:18:24
@@ -11428,7 +11428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:24](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:24)
 
 
-**ואינו**| ד אינו.
+**ואינו** | ד אינו.
 
 
 ###### Variants on Demai 5:18:25
@@ -11436,7 +11436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:25](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:25)
 
 
-**משם... משם**| ד א משום... משום.
+**משם... משם** | ד א משום... משום.
 
 
 ###### Variants on Demai 5:18:26
@@ -11444,7 +11444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:26](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:26)
 
 
-**משם**| ד א משום.
+**משם** | ד א משום.
 
 
 ###### Variants on Demai 5:18:27
@@ -11452,7 +11452,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:27](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:27)
 
 
-**את**| א חסר.
+**את** | א חסר.
 
 
 ###### Variants on Demai 5:18:28
@@ -11460,7 +11460,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:28](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:18:28)
 
 
-**הקדשים**| א קדשים.
+**הקדשים** | א קדשים.
 
 
 
@@ -11471,7 +11471,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:1)
 
 
-**מפרישי'**| ד א מפרישין.
+**מפרישי'** | ד א מפרישין.
 
 
 ###### Variants on Demai 5:19:2
@@ -11479,7 +11479,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:2)
 
 
-**היוקר**| א יוקר.
+**היוקר** | א יוקר.
 
 
 ###### Variants on Demai 5:19:3
@@ -11487,7 +11487,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:3)
 
 
-**תשעת**| ד תשעה.
+**תשעת** | ד תשעה.
 
 
 ###### Variants on Demai 5:19:4
@@ -11495,7 +11495,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:4)
 
 
-**תשעת**| ד תשעה.
+**תשעת** | ד תשעה.
 
 
 ###### Variants on Demai 5:19:5
@@ -11503,7 +11503,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:5)
 
 
-**או'**| ד אומ'.
+**או'** | ד אומ'.
 
 
 ###### Variants on Demai 5:19:6
@@ -11511,7 +11511,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:6)
 
 
-**תרומת מעשר**| א תרומה ומעשר.
+**תרומת מעשר** | א תרומה ומעשר.
 
 
 ###### Variants on Demai 5:19:7
@@ -11519,7 +11519,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:7)
 
 
-**תשעת כורין**| ד תשעה כור.
+**תשעת כורין** | ד תשעה כור.
 
 
 ###### Variants on Demai 5:19:8
@@ -11527,7 +11527,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:8)
 
 
-**[שבגליל... כרין]**| הושלם ע"פ ד. ב חסר.
+**[שבגליל... כרין]** | הושלם ע"פ ד. ב חסר.
 
 
 ###### Variants on Demai 5:19:9
@@ -11535,7 +11535,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:9)
 
 
-**תרומת מעשר**| א תרומה ומעשר.
+**תרומת מעשר** | א תרומה ומעשר.
 
 
 ###### Variants on Demai 5:19:10
@@ -11543,7 +11543,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:10)
 
 
-**תשעה**| א תשעת.
+**תשעה** | א תשעת.
 
 
 ###### Variants on Demai 5:19:11
@@ -11551,7 +11551,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:11)
 
 
-**כרין**| א כורין.
+**כרין** | א כורין.
 
 
 ###### Variants on Demai 5:19:12
@@ -11559,7 +11559,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:12)
 
 
-**יתר**| א יותר.
+**יתר** | א יותר.
 
 
 ###### Variants on Demai 5:19:13
@@ -11567,7 +11567,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:13)
 
 
-**יש לו**| א חסר.
+**יש לו** | א חסר.
 
 
 ###### Variants on Demai 5:19:14
@@ -11575,7 +11575,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:14)
 
 
-**חבירין**| ד חברי' א חברים.
+**חבירין** | ד חברי' א חברים.
 
 
 ###### Variants on Demai 5:19:15
@@ -11583,7 +11583,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:15)
 
 
-**כורין**| א כורים.
+**כורין** | א כורים.
 
 
 ###### Variants on Demai 5:19:16
@@ -11591,7 +11591,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:16)
 
 
-**ביהודה**| ד ביהוד'.
+**ביהודה** | ד ביהוד'.
 
 
 ###### Variants on Demai 5:19:17
@@ -11599,7 +11599,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:17)
 
 
-**או'**| ד אומר' א א'.
+**או'** | ד אומר' א א'.
 
 
 ###### Variants on Demai 5:19:18
@@ -11607,7 +11607,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:18)
 
 
-**בוא**| א חסר.
+**בוא** | א חסר.
 
 
 ###### Variants on Demai 5:19:19
@@ -11615,7 +11615,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:19)
 
 
-**וטול**| א טול.
+**וטול** | א טול.
 
 
 ###### Variants on Demai 5:19:20
@@ -11623,7 +11623,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:20)
 
 
-**לך**| א חסר.
+**לך** | א חסר.
 
 
 ###### Variants on Demai 5:19:21
@@ -11631,7 +11631,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:21)
 
 
-**בוא**| ד בא. א חסר.
+**בוא** | ד בא. א חסר.
 
 
 ###### Variants on Demai 5:19:22
@@ -11639,7 +11639,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:22](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:22)
 
 
-**וטול**| א טול.
+**וטול** | א טול.
 
 
 ###### Variants on Demai 5:19:23
@@ -11647,7 +11647,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:23](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:23)
 
 
-**לך**| א חסר.
+**לך** | א חסר.
 
 
 ###### Variants on Demai 5:19:24
@@ -11655,7 +11655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:24](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:24)
 
 
-**וחוזר ונוטל**| א חזר ונטל.
+**וחוזר ונוטל** | א חזר ונטל.
 
 
 ###### Variants on Demai 5:19:25
@@ -11663,7 +11663,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:25](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:19:25)
 
 
-**כשער**| ד בשער.
+**כשער** | ד בשער.
 
 
 
@@ -11674,7 +11674,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:1)
 
 
-**אין... הזול**| א חסר.
+**אין... הזול** | א חסר.
 
 
 ###### Variants on Demai 5:20:2
@@ -11682,7 +11682,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:2)
 
 
-**שיני**| ד שני.
+**שיני** | ד שני.
 
 
 ###### Variants on Demai 5:20:3
@@ -11690,7 +11690,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:3)
 
 
-**[אין... הזול]**| הושלם ע"פ ד א. ב חסר.
+**[אין... הזול]** | הושלם ע"פ ד א. ב חסר.
 
 
 ###### Variants on Demai 5:20:4
@@ -11698,7 +11698,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:4)
 
 
-**ולוים**| ד ולויים.
+**ולוים** | ד ולויים.
 
 
 ###### Variants on Demai 5:20:5
@@ -11706,7 +11706,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:5)
 
 
-**בין**| ד מן א בבית.
+**בין** | ד מן א בבית.
 
 
 ###### Variants on Demai 5:20:6
@@ -11714,7 +11714,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:6)
 
 
-**להן**| ד א להם.
+**להן** | ד א להם.
 
 
 ###### Variants on Demai 5:20:7
@@ -11722,7 +11722,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:7)
 
 
-**תרומות ומעשרות**| א תרומה ומעשר.
+**תרומות ומעשרות** | א תרומה ומעשר.
 
 
 ###### Variants on Demai 5:20:8
@@ -11730,7 +11730,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:8)
 
 
-**נתנן**| א נתנו.
+**נתנן** | א נתנו.
 
 
 ###### Variants on Demai 5:20:9
@@ -11738,7 +11738,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:9)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Demai 5:20:10
@@ -11746,7 +11746,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:10)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Demai 5:20:11
@@ -11754,7 +11754,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:11)
 
 
-**ואת**| א את.
+**ואת** | א את.
 
 
 ###### Variants on Demai 5:20:12
@@ -11762,7 +11762,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:12)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Demai 5:20:13
@@ -11770,7 +11770,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:13)
 
 
-**לא תחללו**| א חסר.
+**לא תחללו** | א חסר.
 
 
 ###### Variants on Demai 5:20:14
@@ -11778,7 +11778,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:14)
 
 
-**ואו'**| ד ואמ' א ואומ'.
+**ואו'** | ד ואמ' א ואומ'.
 
 
 ###### Variants on Demai 5:20:15
@@ -11786,7 +11786,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:15)
 
 
-**אמר ה' צבאות**| א חסר. ב ד פתוח.
+**אמר ה' צבאות** | א חסר. ב ד פתוח.
 
 
 ###### Variants on Demai 5:20:16
@@ -11794,7 +11794,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:16)
 
 
-**יתר**| א יותר.
+**יתר** | א יותר.
 
 
 ###### Variants on Demai 5:20:17
@@ -11802,7 +11802,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:17)
 
 
-**אינן**| ד אין א אינה.
+**אינן** | ד אין א אינה.
 
 
 ###### Variants on Demai 5:20:18
@@ -11810,7 +11810,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:18)
 
 
-**ומעשרותן**| ד ומעשרותיהן.
+**ומעשרותן** | ד ומעשרותיהן.
 
 
 ###### Variants on Demai 5:20:19
@@ -11818,7 +11818,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:19)
 
 
-**אין**| ד א אינן.
+**אין** | ד א אינן.
 
 
 ###### Variants on Demai 5:20:20
@@ -11826,7 +11826,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:20)
 
 
-**שבקשו**| א שביקשו.
+**שבקשו** | א שביקשו.
 
 
 ###### Variants on Demai 5:20:21
@@ -11834,7 +11834,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:21)
 
 
-**להפריש**| א משלם.
+**להפריש** | א משלם.
 
 
 ###### Variants on Demai 5:20:22
@@ -11842,7 +11842,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:22](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:22)
 
 
-**תרומה**| ד תרומה [משלהן]. א חסר.
+**תרומה** | ד תרומה [משלהן]. א חסר.
 
 
 ###### Variants on Demai 5:20:23
@@ -11850,7 +11850,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:23](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:23)
 
 
-**ועליהן**| א ועליהם.
+**ועליהן** | א ועליהם.
 
 
 ###### Variants on Demai 5:20:24
@@ -11858,7 +11858,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:24](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:24)
 
 
-**אמ' הכתו'**| ד א הכתוב אומר (א אומ').
+**אמ' הכתו'** | ד א הכתוב אומר (א אומ').
 
 
 ###### Variants on Demai 5:20:25
@@ -11866,7 +11866,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:25](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:25)
 
 
-**בשחד**| א בשוחד.
+**בשחד** | א בשוחד.
 
 
 ###### Variants on Demai 5:20:26
@@ -11874,7 +11874,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:26](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:26)
 
 
-**ישפטו**| ד א ישפוטו.
+**ישפטו** | ד א ישפוטו.
 
 
 ###### Variants on Demai 5:20:27
@@ -11882,7 +11882,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:27](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:27)
 
 
-**וכהניה**| א חסר.
+**וכהניה** | א חסר.
 
 
 ###### Variants on Demai 5:20:28
@@ -11890,7 +11890,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:28](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:28)
 
 
-**וגו'**| א וג'.
+**וגו'** | א וג'.
 
 
 ###### Variants on Demai 5:20:29
@@ -11898,7 +11898,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:29](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:29)
 
 
-**הביא עליהן המקום**| א הקב"ה מביא עליהם.
+**הביא עליהן המקום** | א הקב"ה מביא עליהם.
 
 
 ###### Variants on Demai 5:20:30
@@ -11906,7 +11906,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:30](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:30)
 
 
-**שלש**| א ג'.
+**שלש** | א ג'.
 
 
 ###### Variants on Demai 5:20:31
@@ -11914,7 +11914,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:31](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:31)
 
 
-**עבירות**| ד א עבירות [שבידם].
+**עבירות** | ד א עבירות [שבידם].
 
 
 ###### Variants on Demai 5:20:32
@@ -11922,7 +11922,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:32](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:32)
 
 
-**שנא'**| ד א שנ'.
+**שנא'** | ד א שנ'.
 
 
 ###### Variants on Demai 5:20:33
@@ -11930,7 +11930,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:33](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:20:33)
 
 
-**תחרש**| ד א תחרש [וגו' (א וג')]. ד סתום.
+**תחרש** | ד א תחרש [וגו' (א וג')]. ד סתום.
 
 
 
@@ -11941,7 +11941,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:1)
 
 
-**על של ישראל וכו'**| מכאן ואילך עד תרומות פ"ב שורה 14 חסר ב ב, והדפסתי ע"פ א. ומכאן עד סוף הפרק כתוב ב א בכל מקום "ישר' " "מישר' " וכו', במקום "ישראל" "מישראל" וכו' (חוץ משורה 103 שאף שם: בישראל).
+**על של ישראל וכו'** | מכאן ואילך עד תרומות פ"ב שורה 14 חסר ב ב, והדפסתי ע"פ א. ומכאן עד סוף הפרק כתוב ב א בכל מקום "ישר' " "מישר' " וכו', במקום "ישראל" "מישראל" וכו' (חוץ משורה 103 שאף שם: בישראל).
 
 
 ###### Variants on Demai 5:21:2
@@ -11949,7 +11949,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:2)
 
 
-**כותי**| ד כותיים (ב"פ).
+**כותי** | ד כותיים (ב"פ).
 
 
 ###### Variants on Demai 5:21:3
@@ -11957,7 +11957,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:3)
 
 
-**של**| ד חסר.
+**של** | ד חסר.
 
 
 ###### Variants on Demai 5:21:4
@@ -11965,7 +11965,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:4)
 
 
-**שמע'**| ד שמעון.
+**שמע'** | ד שמעון.
 
 
 ###### Variants on Demai 5:21:5
@@ -11973,7 +11973,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:5)
 
 
-**של**| ד משל.
+**של** | ד משל.
 
 
 ###### Variants on Demai 5:21:6
@@ -11981,7 +11981,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:6)
 
 
-**ושל גוים**| ד ומשל גוים.
+**ושל גוים** | ד ומשל גוים.
 
 
 ###### Variants on Demai 5:21:7
@@ -11989,7 +11989,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:7)
 
 
-**ושל כותי**| ד ומשל כותיים.
+**ושל כותי** | ד ומשל כותיים.
 
 
 ###### Variants on Demai 5:21:8
@@ -11997,7 +11997,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:8)
 
 
-**כותי**| ד כותיים.
+**כותי** | ד כותיים.
 
 
 ###### Variants on Demai 5:21:9
@@ -12005,7 +12005,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:9)
 
 
-**מישראל**| ד [משל] ישראל.
+**מישראל** | ד [משל] ישראל.
 
 
 ###### Variants on Demai 5:21:10
@@ -12013,7 +12013,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:21:10)
 
 
-**ועל... ישראל**| ד ולא משל גוים על ישראל ולא משל כותים על ישראל ולא משל ישראל על של כותיים.
+**ועל... ישראל** | ד ולא משל גוים על ישראל ולא משל כותים על ישראל ולא משל ישראל על של כותיים.
 
 
 
@@ -12024,7 +12024,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:1)
 
 
-**א' ר' שמע' שזורי**| ד אמר רבי שמעון שיזורי.
+**א' ר' שמע' שזורי** | ד אמר רבי שמעון שיזורי.
 
 
 ###### Variants on Demai 5:22:2
@@ -12032,7 +12032,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:2)
 
 
-**לי... טבלים**| ד לו... טבלין.
+**לי... טבלים** | ד לו... טבלין.
 
 
 ###### Variants on Demai 5:22:3
@@ -12040,7 +12040,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:3)
 
 
-**ואמ'**| ד אמר.
+**ואמ'** | ד אמר.
 
 
 ###### Variants on Demai 5:22:4
@@ -12048,7 +12048,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:4)
 
 
-**לך**| ד חסר.
+**לך** | ד חסר.
 
 
 ###### Variants on Demai 5:22:5
@@ -12056,7 +12056,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:5)
 
 
-**אומ'**| ד אוסר.
+**אומ'** | ד אוסר.
 
 
 ###### Variants on Demai 5:22:6
@@ -12064,7 +12064,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:6)
 
 
-**בשל כותים**| ד [אף] משל כותי.
+**בשל כותים** | ד [אף] משל כותי.
 
 
 ###### Variants on Demai 5:22:7
@@ -12072,7 +12072,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:7)
 
 
-**אין**| ד ואין.
+**אין** | ד ואין.
 
 
 ###### Variants on Demai 5:22:8
@@ -12080,7 +12080,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:8)
 
 
-**מעשרין פירות כותי דמאי**| ד עשו פירו' כותים ודאי [אחר רובן].
+**מעשרין פירות כותי דמאי** | ד עשו פירו' כותים ודאי [אחר רובן].
 
 
 ###### Variants on Demai 5:22:9
@@ -12088,7 +12088,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:22:9)
 
 
-**זה**| ד א סתום.
+**זה** | ד א סתום.
 
 
 
@@ -12099,7 +12099,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:1)
 
 
-**גמל' או'**| ד גמליאל אומר.
+**גמל' או'** | ד גמליאל אומר.
 
 
 ###### Variants on Demai 5:23:2
@@ -12107,7 +12107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:2)
 
 
-**אף**| ד חסר.
+**אף** | ד חסר.
 
 
 ###### Variants on Demai 5:23:3
@@ -12115,7 +12115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:3)
 
 
-**במקום**| ד במקו'.
+**במקום** | ד במקו'.
 
 
 ###### Variants on Demai 5:23:4
@@ -12123,7 +12123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:4)
 
 
-**כותי**| ד הכותי.
+**כותי** | ד הכותי.
 
 
 ###### Variants on Demai 5:23:5
@@ -12131,7 +12131,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:5)
 
 
-**של כפר**| ד שבכפר.
+**של כפר** | ד שבכפר.
 
 
 ###### Variants on Demai 5:23:6
@@ -12139,7 +12139,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:6)
 
 
-**הטבל**| ד הטבלין (ב"פ).
+**הטבל** | ד הטבלין (ב"פ).
 
 
 ###### Variants on Demai 5:23:7
@@ -12147,7 +12147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:7)
 
 
-**במה וכו'**| ד בד"א.
+**במה וכו'** | ד בד"א.
 
 
 ###### Variants on Demai 5:23:8
@@ -12155,7 +12155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:8)
 
 
-**במוצא פירות לתוך**| ד המוציא פי' בתוך.
+**במוצא פירות לתוך** | ד המוציא פי' בתוך.
 
 
 ###### Variants on Demai 5:23:9
@@ -12163,7 +12163,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:9)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Demai 5:23:10
@@ -12171,7 +12171,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:10)
 
 
-**בהם**| ד בהן.
+**בהם** | ד בהן.
 
 
 ###### Variants on Demai 5:23:11
@@ -12179,7 +12179,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:23:11)
 
 
-**דמאי**| ד א סתום.
+**דמאי** | ד א סתום.
 
 
 
@@ -12190,7 +12190,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:1)
 
 
-**שמע' או'**| ד שמעון אמ'.
+**שמע' או'** | ד שמעון אמ'.
 
 
 ###### Variants on Demai 5:24:2
@@ -12198,7 +12198,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:2)
 
 
-**גזירות**| ד גזרות.
+**גזירות** | ד גזרות.
 
 
 ###### Variants on Demai 5:24:3
@@ -12206,7 +12206,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:3)
 
 
-**שנכנסו**| ד שנתכנסו.
+**שנכנסו** | ד שנתכנסו.
 
 
 ###### Variants on Demai 5:24:4
@@ -12214,7 +12214,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:4)
 
 
-**לעיירות של כותים**| ד לעיירו' של כותיים.
+**לעיירות של כותים** | ד לעיירו' של כותיים.
 
 
 ###### Variants on Demai 5:24:5
@@ -12222,7 +12222,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:5)
 
 
-**הדרך הביאו**| ד הירדן והביאו.
+**הדרך הביאו** | ד הירדן והביאו.
 
 
 ###### Variants on Demai 5:24:6
@@ -12230,7 +12230,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:6)
 
 
-**ועישרן**| ד ועשרו.
+**ועישרן** | ד ועשרו.
 
 
 ###### Variants on Demai 5:24:7
@@ -12238,7 +12238,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:7)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Demai 5:24:8
@@ -12246,7 +12246,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:8)
 
 
-**גמליאל**| ד גמליאל [עקיבא].
+**גמליאל** | ד גמליאל [עקיבא].
 
 
 ###### Variants on Demai 5:24:9
@@ -12254,7 +12254,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:9)
 
 
-**ליבך**| ד לבך.
+**ליבך** | ד לבך.
 
 
 ###### Variants on Demai 5:24:10
@@ -12262,7 +12262,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:10)
 
 
-**חביריך**| ד חבריך.
+**חביריך** | ד חבריך.
 
 
 ###### Variants on Demai 5:24:11
@@ -12270,7 +12270,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:11)
 
 
-**א'**| ד אמר.
+**א'** | ד אמר.
 
 
 ###### Variants on Demai 5:24:12
@@ -12278,7 +12278,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:12)
 
 
-**א' לו**| ד חסר.
+**א' לו** | ד חסר.
 
 
 ###### Variants on Demai 5:24:13
@@ -12286,7 +12286,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:13)
 
 
-**עישרתי**| ד עשרתי.
+**עישרתי** | ד עשרתי.
 
 
 ###### Variants on Demai 5:24:14
@@ -12294,7 +12294,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:14)
 
 
-**א'**| ד אמר.
+**א'** | ד אמר.
 
 
 ###### Variants on Demai 5:24:15
@@ -12302,7 +12302,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:15)
 
 
-**שקבעתה**| ד [לך] שקבעת.
+**שקבעתה** | ד [לך] שקבעת.
 
 
 ###### Variants on Demai 5:24:16
@@ -12310,7 +12310,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:16)
 
 
-**בישראל**| א ביש'.
+**בישראל** | א ביש'.
 
 
 ###### Variants on Demai 5:24:17
@@ -12318,7 +12318,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:17)
 
 
-**שעישרתה**| ד שעשרתה.
+**שעישרתה** | ד שעשרתה.
 
 
 ###### Variants on Demai 5:24:18
@@ -12326,7 +12326,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:18)
 
 
-**וכשבא... ביניהם**| ד כשהלך... לביניהן.
+**וכשבא... ביניהם** | ד כשהלך... לביניהן.
 
 
 ###### Variants on Demai 5:24:19
@@ -12334,7 +12334,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:19)
 
 
-**תבואה**| ד תבואות.
+**תבואה** | ד תבואות.
 
 
 ###### Variants on Demai 5:24:20
@@ -12342,7 +12342,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:20)
 
 
-**וקיטנית**| ד וקטניו'.
+**וקיטנית** | ד וקטניו'.
 
 
 ###### Variants on Demai 5:24:21
@@ -12350,7 +12350,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:21)
 
 
-**שלהן**| ד חסר.
+**שלהן** | ד חסר.
 
 
 ###### Variants on Demai 5:24:22
@@ -12358,7 +12358,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:22](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:22)
 
 
-**פירותיהם וודאי**| ד פירותיהן ודאי.
+**פירותיהם וודאי** | ד פירותיהן ודאי.
 
 
 ###### Variants on Demai 5:24:23
@@ -12366,7 +12366,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:23](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:23)
 
 
-**וכשחזר רבן שמעון בן גמל'**| ד כשחזר ר"ג.
+**וכשחזר רבן שמעון בן גמל'** | ד כשחזר ר"ג.
 
 
 ###### Variants on Demai 5:24:24
@@ -12374,7 +12374,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:24](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:24:24)
 
 
-**ביניהם ראה שנתקלקלו ועשו**| ד לביניהן וראה שנתלקלו עשה.
+**ביניהם ראה שנתקלקלו ועשו** | ד לביניהן וראה שנתלקלו עשה.
 
 
 
@@ -12385,7 +12385,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:25:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:25:1)
 
 
-**במעשר**| ד במעשרות.
+**במעשר** | ד במעשרות.
 
 
 ###### Variants on Demai 5:25:2
@@ -12393,7 +12393,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:25:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:25:2)
 
 
-**ותרומתו אינה מדמעת**| ד תרומתן ואין מדמעות.
+**ותרומתו אינה מדמעת** | ד תרומתן ואין מדמעות.
 
 
 ###### Variants on Demai 5:25:3
@@ -12401,7 +12401,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/5:25:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/5:25:3)
 
 
-**עליה**| ד עליהן.
+**עליה** | ד עליהן.
 
 
 
@@ -12415,7 +12415,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:1:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:1:1)
 
 
-**אמ'... גמליא'**| ד אמר רשב"ג.
+**אמ'... גמליא'** | ד אמר רשב"ג.
 
 
 ###### Variants on Demai 6:1:2
@@ -12423,7 +12423,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:1:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:1:2)
 
 
-**הגוי**| ד הגוי [הזה].
+**הגוי** | ד הגוי [הזה].
 
 
 
@@ -12434,7 +12434,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:2:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:2:1)
 
 
-**או'**| ד אומ'.
+**או'** | ד אומ'.
 
 
 ###### Variants on Demai 6:2:2
@@ -12442,7 +12442,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:2:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:2:2)
 
 
-**לישראל**| ד לישר'.
+**לישראל** | ד לישר'.
 
 
 ###### Variants on Demai 6:2:3
@@ -12450,7 +12450,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:2:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:2:3)
 
 
-**שוכר... חוכר... החוכר**| ד השוכר... והחוכר... החובר.
+**שוכר... חוכר... החוכר** | ד השוכר... והחוכר... החובר.
 
 
 ###### Variants on Demai 6:2:4
@@ -12458,7 +12458,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:2:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:2:4)
 
 
-**שמכרו של ישראל**| ד שמכרה לישראל אחר.
+**שמכרו של ישראל** | ד שמכרה לישראל אחר.
 
 
 ###### Variants on Demai 6:2:5
@@ -12466,7 +12466,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:2:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:2:5)
 
 
-**של ישראל**| א של ישר'.
+**של ישראל** | א של ישר'.
 
 
 ###### Variants on Demai 6:2:6
@@ -12474,7 +12474,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:2:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:2:6)
 
 
-**חוזר**| ד חסר.
+**חוזר** | ד חסר.
 
 
 ###### Variants on Demai 6:2:7
@@ -12482,7 +12482,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:2:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:2:7)
 
 
-**ונוהג בו**| ד נוהג בה.
+**ונוהג בו** | ד נוהג בה.
 
 
 
@@ -12493,7 +12493,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:3:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:3:1)
 
 
-**לאוצר**| ד ואוצר.
+**לאוצר** | ד ואוצר.
 
 
 ###### Variants on Demai 6:3:2
@@ -12501,7 +12501,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:3:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:3:2)
 
 
-**לקיטרון**| ד לקטרון.
+**לקיטרון** | ד לקטרון.
 
 
 
@@ -12512,7 +12512,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:4:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:4:1)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Demai 6:4:2
@@ -12520,7 +12520,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:4:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:4:2)
 
 
-**המעשר**| ד המעשרות.
+**המעשר** | ד המעשרות.
 
 
 ###### Variants on Demai 6:4:3
@@ -12528,7 +12528,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:4:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:4:3)
 
 
-**תחתיי**| ד תחתי.
+**תחתיי** | ד תחתי.
 
 
 ###### Variants on Demai 6:4:4
@@ -12536,7 +12536,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:4:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:4:4)
 
 
-**פטריני**| ד פוטרני.
+**פטריני** | ד פוטרני.
 
 
 ###### Variants on Demai 6:4:5
@@ -12544,7 +12544,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:4:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:4:5)
 
 
-**לחבירו... מאתים... ופול תחתיי**| ד לחברו... מאתי'... וכול תחתי.
+**לחבירו... מאתים... ופול תחתיי** | ד לחברו... מאתי'... וכול תחתי.
 
 
 ###### Variants on Demai 6:4:6
@@ -12552,7 +12552,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:4:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:4:6)
 
 
-**אומ' לו פוטריני**| ד אומר לו פוטרני.
+**אומ' לו פוטריני** | ד אומר לו פוטרני.
 
 
 ###### Variants on Demai 6:4:7
@@ -12560,7 +12560,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:4:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:4:7)
 
 
-**האומנות**| ד סתום.
+**האומנות** | ד סתום.
 
 
 
@@ -12571,7 +12571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:1)
 
 
-**אומ' מעשר**| ד אומר מעש'.
+**אומ' מעשר** | ד אומר מעש'.
 
 
 ###### Variants on Demai 6:5:2
@@ -12579,7 +12579,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:2)
 
 
-**יהודה או'**| ד יהוד' אומר.
+**יהודה או'** | ד יהוד' אומר.
 
 
 ###### Variants on Demai 6:5:3
@@ -12587,7 +12587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:3)
 
 
-**מאותה שדה**| ד מאות' השדה.
+**מאותה שדה** | ד מאות' השדה.
 
 
 ###### Variants on Demai 6:5:4
@@ -12595,7 +12595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:4)
 
 
-**ואם**| ד חסר.
+**ואם** | ד חסר.
 
 
 ###### Variants on Demai 6:5:5
@@ -12603,7 +12603,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:5)
 
 
-**אחרת**| ד אחר'.
+**אחרת** | ד אחר'.
 
 
 ###### Variants on Demai 6:5:6
@@ -12611,7 +12611,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:6)
 
 
-**נתן לו**| ד חסר.
+**נתן לו** | ד חסר.
 
 
 ###### Variants on Demai 6:5:7
@@ -12619,7 +12619,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:7)
 
 
-**וחכמ'**| ד וחכמים.
+**וחכמ'** | ד וחכמים.
 
 
 ###### Variants on Demai 6:5:8
@@ -12627,7 +12627,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:8)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Demai 6:5:9
@@ -12635,7 +12635,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:9)
 
 
-**בין ממין... בין מאותו**| ד בין מאותו... בין ממין.
+**בין ממין... בין מאותו** | ד בין מאותו... בין ממין.
 
 
 ###### Variants on Demai 6:5:10
@@ -12643,7 +12643,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:10)
 
 
-**ואם**| ד אם.
+**ואם** | ד אם.
 
 
 ###### Variants on Demai 6:5:11
@@ -12651,7 +12651,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:11)
 
 
-**מעשר**| כ"ה ד. א תורם.
+**מעשר** | כ"ה ד. א תורם.
 
 
 ###### Variants on Demai 6:5:12
@@ -12659,7 +12659,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:12)
 
 
-**קיבל**| ד קבל.
+**קיבל** | ד קבל.
 
 
 ###### Variants on Demai 6:5:13
@@ -12667,7 +12667,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:13)
 
 
-**לתת**| ד ליתן.
+**לתת** | ד ליתן.
 
 
 ###### Variants on Demai 6:5:14
@@ -12675,7 +12675,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:14)
 
 
-**ממקום**| ד מקום.
+**ממקום** | ד מקום.
 
 
 ###### Variants on Demai 6:5:15
@@ -12683,7 +12683,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:15)
 
 
-**שיויו**| ד חסר.
+**שיויו** | ד חסר.
 
 
 ###### Variants on Demai 6:5:16
@@ -12691,7 +12691,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:16)
 
 
-**קיבל ממנו**| ד קבל הימנו.
+**קיבל ממנו** | ד קבל הימנו.
 
 
 ###### Variants on Demai 6:5:17
@@ -12699,7 +12699,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:5:17)
 
 
-**לגורן**| ד חסר.
+**לגורן** | ד חסר.
 
 
 
@@ -12710,7 +12710,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:6:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:6:1)
 
 
-**שקיבל וכו'**| ד שקבל מחברו שדה לקצר.
+**שקיבל וכו'** | ד שקבל מחברו שדה לקצר.
 
 
 ###### Variants on Demai 6:6:2
@@ -12718,7 +12718,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:6:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:6:2)
 
 
-**כשהוא**| ד חסר.
+**כשהוא** | ד חסר.
 
 
 ###### Variants on Demai 6:6:3
@@ -12726,7 +12726,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:6:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:6:3)
 
 
-**בחיטין**| ד בחטין.
+**בחיטין** | ד בחטין.
 
 
 
@@ -12737,7 +12737,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:7:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:7:1)
 
 
-**שאמ'**| ד חסר.
+**שאמ'** | ד חסר.
 
 
 ###### Variants on Demai 6:7:2
@@ -12745,7 +12745,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:7:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:7:2)
 
 
-**משום נתן**| ד משם [רבי] נתן.
+**משום נתן** | ד משם [רבי] נתן.
 
 
 ###### Variants on Demai 6:7:3
@@ -12753,7 +12753,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:7:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:7:3)
 
 
-**שא' משום ר' אלעזר חסמא**| ד שאמר משם ר' אלעזר [בן] חסמ'.
+**שא' משום ר' אלעזר חסמא** | ד שאמר משם ר' אלעזר [בן] חסמ'.
 
 
 ###### Variants on Demai 6:7:4
@@ -12761,7 +12761,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:7:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:7:4)
 
 
-**בזיתים שנותן**| ד לזיתים נותן.
+**בזיתים שנותן** | ד לזיתים נותן.
 
 
 
@@ -12772,7 +12772,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:1)
 
 
-**אינו**| ד אין.
+**אינו** | ד אין.
 
 
 ###### Variants on Demai 6:8:2
@@ -12780,7 +12780,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:2)
 
 
-**לומר**| ד שיאמר.
+**לומר** | ד שיאמר.
 
 
 ###### Variants on Demai 6:8:3
@@ -12788,7 +12788,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:3)
 
 
-**חיטים**| ד חטים (ב"פ).
+**חיטים** | ד חטים (ב"פ).
 
 
 ###### Variants on Demai 6:8:4
@@ -12796,7 +12796,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:4)
 
 
-**פלוני**| ד פלני.
+**פלוני** | ד פלני.
 
 
 ###### Variants on Demai 6:8:5
@@ -12804,7 +12804,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:5)
 
 
-**פלוני**| ד פלני (ג"פ).
+**פלוני** | ד פלני (ג"פ).
 
 
 ###### Variants on Demai 6:8:6
@@ -12812,7 +12812,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:6)
 
 
-**[אלא... פלוני]**| הושלם ע"פ ד. א חסר.
+**[אלא... פלוני]** | הושלם ע"פ ד. א חסר.
 
 
 ###### Variants on Demai 6:8:7
@@ -12820,7 +12820,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:7)
 
 
-**לעם**| ד לעמי.
+**לעם** | ד לעמי.
 
 
 ###### Variants on Demai 6:8:8
@@ -12828,7 +12828,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:8)
 
 
-**לחברים**| ד לחברי'.
+**לחברים** | ד לחברי'.
 
 
 ###### Variants on Demai 6:8:9
@@ -12836,7 +12836,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:8:9)
 
 
-**בלבד**| ד סתום.
+**בלבד** | ד סתום.
 
 
 
@@ -12847,7 +12847,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:1)
 
 
-**היניח**| ד הניח.
+**היניח** | ד הניח.
 
 
 ###### Variants on Demai 6:9:2
@@ -12855,7 +12855,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:2)
 
 
-**שיני**| ד שני.
+**שיני** | ד שני.
 
 
 ###### Variants on Demai 6:9:3
@@ -12863,7 +12863,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:3)
 
 
-**אינו**| ד אין.
+**אינו** | ד אין.
 
 
 ###### Variants on Demai 6:9:4
@@ -12871,7 +12871,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:4)
 
 
-**חיטים**| ד חטים.
+**חיטים** | ד חטים.
 
 
 ###### Variants on Demai 6:9:5
@@ -12879,7 +12879,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:5)
 
 
-**ואני**| ד ואני [אטול].
+**ואני** | ד ואני [אטול].
 
 
 ###### Variants on Demai 6:9:6
@@ -12887,7 +12887,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:6)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Demai 6:9:7
@@ -12895,7 +12895,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:7)
 
 
-**חיטין**| ד חטים.
+**חיטין** | ד חטים.
 
 
 ###### Variants on Demai 6:9:8
@@ -12903,7 +12903,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:8)
 
 
-**שעורים**| ד שעורין.
+**שעורים** | ד שעורין.
 
 
 ###### Variants on Demai 6:9:9
@@ -12911,7 +12911,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:9)
 
 
-**אתה**| ד [טול] אתה.
+**אתה** | ד [טול] אתה.
 
 
 ###### Variants on Demai 6:9:10
@@ -12919,7 +12919,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:9:10)
 
 
-**מעות**| ד מעו'.
+**מעות** | ד מעו'.
 
 
 
@@ -12930,7 +12930,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:10:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:10:1)
 
 
-**המעשרות**| ד המעשרו'.
+**המעשרות** | ד המעשרו'.
 
 
 ###### Variants on Demai 6:10:2
@@ -12938,7 +12938,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:10:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:10:2)
 
 
-**שיאמר**| ד שיאמ'.
+**שיאמר** | ד שיאמ'.
 
 
 ###### Variants on Demai 6:10:3
@@ -12946,7 +12946,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:10:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:10:3)
 
 
-**חיטין**| ד חטין.
+**חיטין** | ד חטין.
 
 
 ###### Variants on Demai 6:10:4
@@ -12954,7 +12954,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:10:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:10:4)
 
 
-**שעורים**| ד שעורין.
+**שעורים** | ד שעורין.
 
 
 ###### Variants on Demai 6:10:5
@@ -12962,7 +12962,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:10:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:10:5)
 
 
-**פירות**| ד שמן.
+**פירות** | ד שמן.
 
 
 ###### Variants on Demai 6:10:6
@@ -12970,7 +12970,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:10:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:10:6)
 
 
-**לעשות**| ד לעשו'.
+**לעשות** | ד לעשו'.
 
 
 ###### Variants on Demai 6:10:7
@@ -12978,7 +12978,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:10:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:10:7)
 
 
-**כן**| ד סתום.
+**כן** | ד סתום.
 
 
 
@@ -12989,7 +12989,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:1)
 
 
-**ועביט**| ד עביט.
+**ועביט** | ד עביט.
 
 
 ###### Variants on Demai 6:11:2
@@ -12997,7 +12997,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:2)
 
 
-**ומעוטן**| ד ומעטן.
+**ומעוטן** | ד ומעטן.
 
 
 ###### Variants on Demai 6:11:3
@@ -13005,7 +13005,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:3)
 
 
-**מעשר... מעשר**| ד מעשר [את]... מעשר [את].
+**מעשר... מעשר** | ד מעשר [את]... מעשר [את].
 
 
 ###### Variants on Demai 6:11:4
@@ -13013,7 +13013,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:4)
 
 
-**לקחו**| ד לקח.
+**לקחו** | ד לקח.
 
 
 ###### Variants on Demai 6:11:5
@@ -13021,7 +13021,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:5)
 
 
-**שיתפו**| ד שתפו.
+**שיתפו** | ד שתפו.
 
 
 ###### Variants on Demai 6:11:6
@@ -13029,7 +13029,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:6)
 
 
-**שהביא וכו'**| ד הביא שהרי שבלין שלו.
+**שהביא וכו'** | ד הביא שהרי שבלין שלו.
 
 
 ###### Variants on Demai 6:11:7
@@ -13037,7 +13037,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:7)
 
 
-**וזה וכו'**| ד וז' הביא שהרי שבלי' שלו.
+**וזה וכו'** | ד וז' הביא שהרי שבלי' שלו.
 
 
 ###### Variants on Demai 6:11:8
@@ -13045,7 +13045,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:8)
 
 
-**זיתים**| ד זיתי' (ב"פ).
+**זיתים** | ד זיתי' (ב"פ).
 
 
 ###### Variants on Demai 6:11:9
@@ -13053,7 +13053,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:9)
 
 
-**הביא**| ד הבי'.
+**הביא** | ד הבי'.
 
 
 ###### Variants on Demai 6:11:10
@@ -13061,7 +13061,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:10)
 
 
-**ענבים**| ד ענבי'.
+**ענבים** | ד ענבי'.
 
 
 ###### Variants on Demai 6:11:11
@@ -13069,7 +13069,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:11)
 
 
-**כרמיהן**| ד [את] כרמיהם.
+**כרמיהן** | ד [את] כרמיהם.
 
 
 ###### Variants on Demai 6:11:12
@@ -13077,7 +13077,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:12)
 
 
-**לתוך**| ד בתוך.
+**לתוך** | ד בתוך.
 
 
 ###### Variants on Demai 6:11:13
@@ -13085,7 +13085,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:13)
 
 
-**אינו**| ד שאינו.
+**אינו** | ד שאינו.
 
 
 ###### Variants on Demai 6:11:14
@@ -13093,7 +13093,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:11:14)
 
 
-**חלק חבירו**| ד חלקו [של] חברו.
+**חלק חבירו** | ד חלקו [של] חברו.
 
 
 
@@ -13104,7 +13104,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:12:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:12:1)
 
 
-**לומר**| ד שיאמר.
+**לומר** | ד שיאמר.
 
 
 ###### Variants on Demai 6:12:2
@@ -13112,7 +13112,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:12:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:12:2)
 
 
-**צלמים**| ד צלמין.
+**צלמים** | ד צלמין.
 
 
 
@@ -13123,7 +13123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:1)
 
 
-**אונקלוס**| ד אנקלוס.
+**אונקלוס** | ד אנקלוס.
 
 
 ###### Variants on Demai 6:13:2
@@ -13131,7 +13131,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:2)
 
 
-**החמיר... והוליך**| ד והחמי'... הוליך.
+**החמיר... והוליך** | ד והחמי'... הוליך.
 
 
 ###### Variants on Demai 6:13:3
@@ -13139,7 +13139,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:3)
 
 
-**מרחץ**| ד [את] המרחץ.
+**מרחץ** | ד [את] המרחץ.
 
 
 ###### Variants on Demai 6:13:4
@@ -13147,7 +13147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:4)
 
 
-**שיאמר**| ד שיאמ'.
+**שיאמר** | ד שיאמ'.
 
 
 ###### Variants on Demai 6:13:5
@@ -13155,7 +13155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:5)
 
 
-**טול**| ד תהא.
+**טול** | ד תהא.
 
 
 ###### Variants on Demai 6:13:6
@@ -13163,7 +13163,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:6)
 
 
-**אתה**| ד חסר. א אתה [מרחץ] (ונמחק "מרחץ" ע"י נקודות).
+**אתה** | ד חסר. א אתה [מרחץ] (ונמחק "מרחץ" ע"י נקודות).
 
 
 ###### Variants on Demai 6:13:7
@@ -13171,7 +13171,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:7)
 
 
-**ואני**| ד חסר.
+**ואני** | ד חסר.
 
 
 ###### Variants on Demai 6:13:8
@@ -13179,7 +13179,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:8)
 
 
-**בחול**| ד וחול.
+**בחול** | ד וחול.
 
 
 ###### Variants on Demai 6:13:9
@@ -13187,7 +13187,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:9)
 
 
-**שלקחו**| כ"ה ד. א שירשו.
+**שלקחו** | כ"ה ד. א שירשו.
 
 
 ###### Variants on Demai 6:13:10
@@ -13195,7 +13195,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:10)
 
 
-**בית**| ד ביתו [של].
+**בית** | ד ביתו [של].
 
 
 ###### Variants on Demai 6:13:11
@@ -13203,7 +13203,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:11)
 
 
-**אינו**| ד אין.
+**אינו** | ד אין.
 
 
 ###### Variants on Demai 6:13:12
@@ -13211,7 +13211,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:12)
 
 
-**אתה צלמים**| ד את צלמן.
+**אתה צלמים** | ד את צלמן.
 
 
 ###### Variants on Demai 6:13:13
@@ -13219,7 +13219,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:13)
 
 
-**מרחץ אינו**| ד [את] המרחץ אין.
+**מרחץ אינו** | ד [את] המרחץ אין.
 
 
 ###### Variants on Demai 6:13:14
@@ -13227,7 +13227,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:14)
 
 
-**היתנה**| ד התנה.
+**היתנה** | ד התנה.
 
 
 ###### Variants on Demai 6:13:15
@@ -13235,7 +13235,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:13:15)
 
 
-**במנת כן**| ד [מתחלה על] מנת [לעשות] כן.
+**במנת כן** | ד [מתחלה על] מנת [לעשות] כן.
 
 
 
@@ -13246,7 +13246,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:14:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:14:1)
 
 
-**ושאינן**| ד ושאין.
+**ושאינן** | ד ושאין.
 
 
 ###### Variants on Demai 6:14:2
@@ -13254,7 +13254,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:14:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:14:2)
 
 
-**שומרין מתוקנין**| ד שומרין מתקנין.
+**שומרין מתוקנין** | ד שומרין מתקנין.
 
 
 ###### Variants on Demai 6:14:3
@@ -13262,7 +13262,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:14:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:14:3)
 
 
-**שאינן מתוקנין**| ד אין מתקנין.
+**שאינן מתוקנין** | ד אין מתקנין.
 
 
 ###### Variants on Demai 6:14:4
@@ -13270,7 +13270,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:14:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:14:4)
 
 
-**לומר**| ד לומ'.
+**לומר** | ד לומ'.
 
 
 ###### Variants on Demai 6:14:5
@@ -13278,7 +13278,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:14:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:14:5)
 
 
-**בחלקינו**| ד בחלקנו.
+**בחלקינו** | ד בחלקנו.
 
 
 ###### Variants on Demai 6:14:6
@@ -13286,7 +13286,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:14:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:14:6)
 
 
-**ודרומה**| ד ודרומו.
+**ודרומה** | ד ודרומו.
 
 
 ###### Variants on Demai 6:14:7
@@ -13294,7 +13294,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/6:14:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/6:14:7)
 
 
-**חשבון**| ד החשבון.
+**חשבון** | ד החשבון.
 
 
 
@@ -13308,7 +13308,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:1:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:1:1)
 
 
-**שקיבל שדהו**| ד שקבל שדה.
+**שקיבל שדהו** | ד שקבל שדה.
 
 
 ###### Variants on Demai 7:1:2
@@ -13316,7 +13316,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:1:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:1:2)
 
 
-**שקיבלו**| ד שקבל.
+**שקיבלו** | ד שקבל.
 
 
 ###### Variants on Demai 7:1:3
@@ -13324,7 +13324,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:1:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:1:3)
 
 
-**או ישראל**| א או ישר'.
+**או ישראל** | א או ישר'.
 
 
 ###### Variants on Demai 7:1:4
@@ -13332,7 +13332,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:1:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:1:4)
 
 
-**שקיבלו**| ד שקבל.
+**שקיבלו** | ד שקבל.
 
 
 ###### Variants on Demai 7:1:5
@@ -13340,7 +13340,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:1:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:1:5)
 
 
-**לומר**| ד חסר.
+**לומר** | ד חסר.
 
 
 ###### Variants on Demai 7:1:6
@@ -13348,7 +13348,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:1:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:1:6)
 
 
-**ולהתנות**| ד להתנות.
+**ולהתנות** | ד להתנות.
 
 
 ###### Variants on Demai 7:1:7
@@ -13356,7 +13356,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:1:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:1:7)
 
 
-**שהמעשרות**| ד שהמעשר'.
+**שהמעשרות** | ד שהמעשר'.
 
 
 
@@ -13367,7 +13367,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:1)
 
 
-**שקיבל**| ד שקבל.
+**שקיבל** | ד שקבל.
 
 
 ###### Variants on Demai 7:2:2
@@ -13375,7 +13375,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:2)
 
 
-**ושיני**| ד [ומעשר] שני.
+**ושיני** | ד [ומעשר] שני.
 
 
 ###### Variants on Demai 7:2:3
@@ -13383,7 +13383,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:3)
 
 
-**בשוה**| ד ביניהן.
+**בשוה** | ד ביניהן.
 
 
 ###### Variants on Demai 7:2:4
@@ -13391,7 +13391,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:4)
 
 
-**[קבל... בינהן]**| הושלם ע"פ ד. א חסר.
+**[קבל... בינהן]** | הושלם ע"פ ד. א חסר.
 
 
 ###### Variants on Demai 7:2:5
@@ -13399,7 +13399,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:5)
 
 
-**שקיבל**| ד שקבל.
+**שקיבל** | ד שקבל.
 
 
 ###### Variants on Demai 7:2:6
@@ -13407,7 +13407,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:6)
 
 
-**מעשר**| ד ומעשר.
+**מעשר** | ד ומעשר.
 
 
 ###### Variants on Demai 7:2:7
@@ -13415,7 +13415,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:7)
 
 
-**ושיני**| ד [ומעשר] שני.
+**ושיני** | ד [ומעשר] שני.
 
 
 ###### Variants on Demai 7:2:8
@@ -13423,7 +13423,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:8)
 
 
-**בשוה**| ד ביניהן.
+**בשוה** | ד ביניהן.
 
 
 ###### Variants on Demai 7:2:9
@@ -13431,7 +13431,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:2:9)
 
 
-**[כהן... ביניהן]**| הושלם ע"פ ד. א חסר.
+**[כהן... ביניהן]** | הושלם ע"פ ד. א חסר.
 
 
 
@@ -13442,7 +13442,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:3:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:3:1)
 
 
-**שקיבל**| ד שקבל.
+**שקיבל** | ד שקבל.
 
 
 ###### Variants on Demai 7:3:2
@@ -13450,7 +13450,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:3:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:3:2)
 
 
-**(תרומה לכהן)**| ד חסר.
+**(תרומה לכהן)** | ד חסר.
 
 
 ###### Variants on Demai 7:3:3
@@ -13458,7 +13458,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:3:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:3:3)
 
 
-**ואמ'... שהמעשרות**| ד אמר... שהמעשר.
+**ואמ'... שהמעשרות** | ד אמר... שהמעשר.
 
 
 ###### Variants on Demai 7:3:4
@@ -13466,7 +13466,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:3:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:3:4)
 
 
-**אסור**| ד סתום.
+**אסור** | ד סתום.
 
 
 
@@ -13477,7 +13477,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:1)
 
 
-**שקיבל**| ד שקבל.
+**שקיבל** | ד שקבל.
 
 
 ###### Variants on Demai 7:4:2
@@ -13485,7 +13485,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:2)
 
 
-**מישראל**| א מישר'.
+**מישראל** | א מישר'.
 
 
 ###### Variants on Demai 7:4:3
@@ -13493,7 +13493,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:3)
 
 
-**ואמ' לו**| ד חסר.
+**ואמ' לו** | ד חסר.
 
 
 ###### Variants on Demai 7:4:4
@@ -13501,7 +13501,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:4)
 
 
-**שהמעשר**| ד שהמעשרות.
+**שהמעשר** | ד שהמעשרות.
 
 
 ###### Variants on Demai 7:4:5
@@ -13509,7 +13509,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:5)
 
 
-**שהמעשר**| ד [על מנת] שהמעשרות.
+**שהמעשר** | ד [על מנת] שהמעשרות.
 
 
 ###### Variants on Demai 7:4:6
@@ -13517,7 +13517,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:6)
 
 
-**או**| ד אסור.
+**או** | ד אסור.
 
 
 ###### Variants on Demai 7:4:7
@@ -13525,7 +13525,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:7)
 
 
-**שלי**| ד [על מנת שהמעשרות] שלי.
+**שלי** | ד [על מנת שהמעשרות] שלי.
 
 
 ###### Variants on Demai 7:4:8
@@ -13533,7 +13533,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:8)
 
 
-**קיבל... שמקבלין**| ד קבל... המקבלין.
+**קיבל... שמקבלין** | ד קבל... המקבלין.
 
 
 ###### Variants on Demai 7:4:9
@@ -13541,7 +13541,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:9)
 
 
-**עליהן**| ד חסר.
+**עליהן** | ד חסר.
 
 
 ###### Variants on Demai 7:4:10
@@ -13549,7 +13549,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:10)
 
 
-**מותר**| ד מות'.
+**מותר** | ד מות'.
 
 
 ###### Variants on Demai 7:4:11
@@ -13557,7 +13557,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:4:11)
 
 
-**אסור**| ד סתום.
+**אסור** | ד סתום.
 
 
 
@@ -13568,7 +13568,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:1)
 
 
-**שקיבל**| ד שקבל.
+**שקיבל** | ד שקבל.
 
 
 ###### Variants on Demai 7:5:2
@@ -13576,7 +13576,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:2)
 
 
-**ואמ'**| ד אמר.
+**ואמ'** | ד אמר.
 
 
 ###### Variants on Demai 7:5:3
@@ -13584,7 +13584,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:3)
 
 
-**לו**| ד חסר.
+**לו** | ד חסר.
 
 
 ###### Variants on Demai 7:5:4
@@ -13592,7 +13592,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:4)
 
 
-**שיטול**| ד שאטול.
+**שיטול** | ד שאטול.
 
 
 ###### Variants on Demai 7:5:5
@@ -13600,7 +13600,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:5)
 
 
-**ויטלם**| ד ואתנם.
+**ויטלם** | ד ואתנם.
 
 
 ###### Variants on Demai 7:5:6
@@ -13608,7 +13608,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:6)
 
 
-**אסור**| ד פתוח.
+**אסור** | ד פתוח.
 
 
 ###### Variants on Demai 7:5:7
@@ -13616,7 +13616,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:7)
 
 
-**על**| ד [ישראל שקבל שדה מכהן אמר] על.
+**על** | ד [ישראל שקבל שדה מכהן אמר] על.
 
 
 ###### Variants on Demai 7:5:8
@@ -13624,7 +13624,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:8)
 
 
-**שניטלם... וניתנם**| ד שאטול... ונותנם.
+**שניטלם... וניתנם** | ד שאטול... ונותנם.
 
 
 ###### Variants on Demai 7:5:9
@@ -13632,7 +13632,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:9)
 
 
-**לפלוני**| ד לפלני.
+**לפלוני** | ד לפלני.
 
 
 ###### Variants on Demai 7:5:10
@@ -13640,7 +13640,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:5:10)
 
 
-**מותר**| ד סתום.
+**מותר** | ד סתום.
 
 
 
@@ -13651,7 +13651,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:6:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:6:1)
 
 
-**או שחכרו**| ד ושחכרו.
+**או שחכרו** | ד ושחכרו.
 
 
 ###### Variants on Demai 7:6:2
@@ -13659,7 +13659,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:6:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:6:2)
 
 
-**ולוי**| ד ומלוי.
+**ולוי** | ד ומלוי.
 
 
 
@@ -13670,7 +13670,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:7:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:7:1)
 
 
-**ישראל וכו'**| ב ד באה כאן הי"ג שלהלן, ואח"כ ה"ז שלפנינו.
+**ישראל וכו'** | ב ד באה כאן הי"ג שלהלן, ואח"כ ה"ז שלפנינו.
 
 
 ###### Variants on Demai 7:7:2
@@ -13678,7 +13678,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:7:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:7:2)
 
 
-**שקיבל**| ד שקבל.
+**שקיבל** | ד שקבל.
 
 
 ###### Variants on Demai 7:7:3
@@ -13686,7 +13686,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:7:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:7:3)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Demai 7:7:4
@@ -13694,7 +13694,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:7:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:7:4)
 
 
-**אם**| ד [פחתו] או.
+**אם** | ד [פחתו] או.
 
 
 ###### Variants on Demai 7:7:5
@@ -13702,7 +13702,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:7:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:7:5)
 
 
-**ומעשרות**| ד מעשרות.
+**ומעשרות** | ד מעשרות.
 
 
 
@@ -13713,7 +13713,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:8:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:8:1)
 
 
-**שקיבל**| ד שקבל.
+**שקיבל** | ד שקבל.
 
 
 ###### Variants on Demai 7:8:2
@@ -13721,7 +13721,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:8:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:8:2)
 
 
-**מישראל**| א מישר'.
+**מישראל** | א מישר'.
 
 
 ###### Variants on Demai 7:8:3
@@ -13729,7 +13729,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:8:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:8:3)
 
 
-**בהם**| ד בהן.
+**בהם** | ד בהן.
 
 
 ###### Variants on Demai 7:8:4
@@ -13737,7 +13737,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:8:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:8:4)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Demai 7:8:5
@@ -13745,7 +13745,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:8:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:8:5)
 
 
-**אם**| ד חסר (ב"פ).
+**אם** | ד חסר (ב"פ).
 
 
 ###### Variants on Demai 7:8:6
@@ -13753,7 +13753,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:8:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:8:6)
 
 
-**ומעשרות**| ד מעשרות.
+**ומעשרות** | ד מעשרות.
 
 
 
@@ -13764,7 +13764,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:1)
 
 
-**שקיבל**| ד שקבל.
+**שקיבל** | ד שקבל.
 
 
 ###### Variants on Demai 7:9:2
@@ -13772,7 +13772,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:2)
 
 
-**תרומה**| ד תרומ'.
+**תרומה** | ד תרומ'.
 
 
 ###### Variants on Demai 7:9:3
@@ -13780,7 +13780,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:3)
 
 
-**בשוה**| ד ביניהן.
+**בשוה** | ד ביניהן.
 
 
 ###### Variants on Demai 7:9:4
@@ -13788,7 +13788,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:4)
 
 
-**קיבל**| ד קבל.
+**קיבל** | ד קבל.
 
 
 ###### Variants on Demai 7:9:5
@@ -13796,7 +13796,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:5)
 
 
-**מישראל**| א מישר'.
+**מישראל** | א מישר'.
 
 
 ###### Variants on Demai 7:9:6
@@ -13804,7 +13804,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:6)
 
 
-**ביניהם**| ד חסר.
+**ביניהם** | ד חסר.
 
 
 ###### Variants on Demai 7:9:7
@@ -13812,7 +13812,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:7)
 
 
-**קיבל**| ד קבל.
+**קיבל** | ד קבל.
 
 
 ###### Variants on Demai 7:9:8
@@ -13820,7 +13820,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:8)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Demai 7:9:9
@@ -13828,7 +13828,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:9)
 
 
-**בשוה**| ד ביניהן.
+**בשוה** | ד ביניהן.
 
 
 ###### Variants on Demai 7:9:10
@@ -13836,7 +13836,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:10)
 
 
-**נישאת**| ד נשאת.
+**נישאת** | ד נשאת.
 
 
 ###### Variants on Demai 7:9:11
@@ -13844,7 +13844,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:11)
 
 
-**תרומה לכהן**| ד חולקין ביניה'.
+**תרומה לכהן** | ד חולקין ביניה'.
 
 
 ###### Variants on Demai 7:9:12
@@ -13852,7 +13852,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:12)
 
 
-**קיבל**| ד קבל.
+**קיבל** | ד קבל.
 
 
 ###### Variants on Demai 7:9:13
@@ -13860,7 +13860,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:13)
 
 
-**נישאת**| ד נשאת.
+**נישאת** | ד נשאת.
 
 
 ###### Variants on Demai 7:9:14
@@ -13868,7 +13868,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:9:14)
 
 
-**לתחילתה**| ד לתחלתה.
+**לתחילתה** | ד לתחלתה.
 
 
 
@@ -13879,7 +13879,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:1)
 
 
-**פרת**| ד פרתו [של].
+**פרת** | ד פרתו [של].
 
 
 ###### Variants on Demai 7:10:2
@@ -13887,7 +13887,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:2)
 
 
-**שהיית שומה**| ד שהיתה שומא.
+**שהיית שומה** | ד שהיתה שומא.
 
 
 ###### Variants on Demai 7:10:3
@@ -13895,7 +13895,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:3)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Demai 7:10:4
@@ -13903,7 +13903,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:4)
 
 
-**בכור לכהן**| ד הבכור לכהן.
+**בכור לכהן** | ד הבכור לכהן.
 
 
 ###### Variants on Demai 7:10:5
@@ -13911,7 +13911,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:5)
 
 
-**וחכ' אומ'**| ד וחכמים אומר.
+**וחכ' אומ'** | ד וחכמים אומר.
 
 
 ###### Variants on Demai 7:10:6
@@ -13919,7 +13919,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:6)
 
 
-**בכור לשניהם אמ' להם ר' יהודה**| ד הבכור לשניהן אמר להן ר' יהוד'.
+**בכור לשניהם אמ' להם ר' יהודה** | ד הבכור לשניהן אמר להן ר' יהוד'.
 
 
 ###### Variants on Demai 7:10:7
@@ -13927,7 +13927,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:7)
 
 
-**אתם מודים בפירות**| ד [אי] אתם מודי' בפירו'.
+**אתם מודים בפירות** | ד [אי] אתם מודי' בפירו'.
 
 
 ###### Variants on Demai 7:10:8
@@ -13935,7 +13935,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:8)
 
 
-**אמרו**| ד אמ'.
+**אמרו** | ד אמ'.
 
 
 ###### Variants on Demai 7:10:9
@@ -13943,7 +13943,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:9)
 
 
-**אם**| ד חסר.
+**אם** | ד חסר.
 
 
 ###### Variants on Demai 7:10:10
@@ -13951,7 +13951,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:10)
 
 
-**פרה... לשניהם**| ד ופרה... לשניהן.
+**פרה... לשניהם** | ד ופרה... לשניהן.
 
 
 ###### Variants on Demai 7:10:11
@@ -13959,7 +13959,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:10:11)
 
 
-**אם פרה**| ד [אף] פרה אם.
+**אם פרה** | ד [אף] פרה אם.
 
 
 
@@ -13970,7 +13970,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:11:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:11:1)
 
 
-**שדה קבלה**| ד שדהו בקבלה.
+**שדה קבלה** | ד שדהו בקבלה.
 
 
 ###### Variants on Demai 7:11:2
@@ -13978,7 +13978,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:11:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:11:2)
 
 
-**שאין**| ד שאינו.
+**שאין** | ד שאינו.
 
 
 ###### Variants on Demai 7:11:3
@@ -13986,7 +13986,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:11:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:11:3)
 
 
-**ישראל**| ד חסר. א יש'.
+**ישראל** | ד חסר. א יש'.
 
 
 ###### Variants on Demai 7:11:4
@@ -13994,7 +13994,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:11:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:11:4)
 
 
-**צריך**| ד [אף על פי שלא בא לעונת המעשרות] צריך.
+**צריך** | ד [אף על פי שלא בא לעונת המעשרות] צריך.
 
 
 ###### Variants on Demai 7:11:5
@@ -14002,7 +14002,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:11:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:11:5)
 
 
-**לעשר**| ד ליעשר.
+**לעשר** | ד ליעשר.
 
 
 ###### Variants on Demai 7:11:6
@@ -14010,7 +14010,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:11:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:11:6)
 
 
-**ידן**| ד ידו [משבאו לעונת מעשר]. סתום.
+**ידן** | ד ידו [משבאו לעונת מעשר]. סתום.
 
 
 
@@ -14021,7 +14021,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:1)
 
 
-**קבלה**| ד בקבלה.
+**קבלה** | ד בקבלה.
 
 
 ###### Variants on Demai 7:12:2
@@ -14029,7 +14029,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:2)
 
 
-**לעמי**| ד לעם.
+**לעמי** | ד לעם.
 
 
 ###### Variants on Demai 7:12:3
@@ -14037,7 +14037,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:3)
 
 
-**באו**| ד בא.
+**באו** | ד בא.
 
 
 ###### Variants on Demai 7:12:4
@@ -14045,7 +14045,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:4)
 
 
-**ידן משבאו**| ד ידו ומשבאו.
+**ידן משבאו** | ד ידו ומשבאו.
 
 
 ###### Variants on Demai 7:12:5
@@ -14053,7 +14053,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:5)
 
 
-**אינו**| ד אין.
+**אינו** | ד אין.
 
 
 ###### Variants on Demai 7:12:6
@@ -14061,7 +14061,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:6)
 
 
-**ידן**| ד ידו.
+**ידן** | ד ידו.
 
 
 ###### Variants on Demai 7:12:7
@@ -14069,7 +14069,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:7)
 
 
-**כיצד**| ד כיצד [הוא עוש'].
+**כיצד** | ד כיצד [הוא עוש'].
 
 
 ###### Variants on Demai 7:12:8
@@ -14077,7 +14077,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:8)
 
 
-**ומעשר**| ד ונוטל.
+**ומעשר** | ד ונוטל.
 
 
 ###### Variants on Demai 7:12:9
@@ -14085,7 +14085,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:12:9)
 
 
-**למי**| ד למה.
+**למי** | ד למה.
 
 
 
@@ -14096,7 +14096,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:1)
 
 
-**כהן וכו'**| ב ד נמצאת הלכה זו לפני ה"ז שלפנינו.
+**כהן וכו'** | ב ד נמצאת הלכה זו לפני ה"ז שלפנינו.
 
 
 ###### Variants on Demai 7:13:2
@@ -14104,7 +14104,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:2)
 
 
-**שמכרו**| ד שחכרו.
+**שמכרו** | ד שחכרו.
 
 
 ###### Variants on Demai 7:13:3
@@ -14112,7 +14112,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:3)
 
 
-**לישראל**| א לישר'.
+**לישראל** | א לישר'.
 
 
 ###### Variants on Demai 7:13:4
@@ -14120,7 +14120,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:4)
 
 
-**הפריש**| ד מפריש.
+**הפריש** | ד מפריש.
 
 
 ###### Variants on Demai 7:13:5
@@ -14128,7 +14128,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:5)
 
 
-**נותנן**| ד ונתן.
+**נותנן** | ד ונתן.
 
 
 ###### Variants on Demai 7:13:6
@@ -14136,7 +14136,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:6)
 
 
-**שלו**| ד פתוח.
+**שלו** | ד פתוח.
 
 
 ###### Variants on Demai 7:13:7
@@ -14144,7 +14144,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:7)
 
 
-**מירחו**| ד מיריחו.
+**מירחו** | ד מיריחו.
 
 
 ###### Variants on Demai 7:13:8
@@ -14152,7 +14152,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:8)
 
 
-**שלו**| ד [הרי אלו] שלו.
+**שלו** | ד [הרי אלו] שלו.
 
 
 ###### Variants on Demai 7:13:9
@@ -14160,7 +14160,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:9)
 
 
-**משמרחו**| ד משמיריחו.
+**משמרחו** | ד משמיריחו.
 
 
 ###### Variants on Demai 7:13:10
@@ -14168,7 +14168,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:10)
 
 
-**שלהן**| ד [הרי אלו] שלהן.
+**שלהן** | ד [הרי אלו] שלהן.
 
 
 ###### Variants on Demai 7:13:11
@@ -14176,7 +14176,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:13:11)
 
 
-**מעשר... שירצה**| ד מעש'... שירצ'.
+**מעשר... שירצה** | ד מעש'... שירצ'.
 
 
 
@@ -14187,7 +14187,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:1)
 
 
-**לישראל**| א לישר'.
+**לישראל** | א לישר'.
 
 
 ###### Variants on Demai 7:14:2
@@ -14195,7 +14195,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:2)
 
 
-**נאמן**| ד חסר.
+**נאמן** | ד חסר.
 
 
 ###### Variants on Demai 7:14:3
@@ -14203,7 +14203,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:3)
 
 
-**שלי**| ד שלו.
+**שלי** | ד שלו.
 
 
 ###### Variants on Demai 7:14:4
@@ -14211,7 +14211,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:4)
 
 
-**מעשרות**| ד במעשרות.
+**מעשרות** | ד במעשרות.
 
 
 ###### Variants on Demai 7:14:5
@@ -14219,7 +14219,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:5)
 
 
-**שהמעשר**| ד שמעשרות.
+**שהמעשר** | ד שמעשרות.
 
 
 ###### Variants on Demai 7:14:6
@@ -14227,7 +14227,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:6)
 
 
-**לי**| ד חסר.
+**לי** | ד חסר.
 
 
 ###### Variants on Demai 7:14:7
@@ -14235,7 +14235,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:7)
 
 
-**ולבני**| ד לבני.
+**ולבני** | ד לבני.
 
 
 ###### Variants on Demai 7:14:8
@@ -14243,7 +14243,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:8)
 
 
-**לבניו**| ד לבנים.
+**לבניו** | ד לבנים.
 
 
 ###### Variants on Demai 7:14:9
@@ -14251,7 +14251,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:9)
 
 
-**ששדי**| ד ששדה.
+**ששדי** | ד ששדה.
 
 
 ###### Variants on Demai 7:14:10
@@ -14259,7 +14259,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:10)
 
 
-**מכרן... ולקחן**| ד מכרה... ולקחה.
+**מכרן... ולקחן** | ד מכרה... ולקחה.
 
 
 ###### Variants on Demai 7:14:11
@@ -14267,7 +14267,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:14:11)
 
 
-**מעשרות**| ד במעשרות [כלום]. סתום.
+**מעשרות** | ד במעשרות [כלום]. סתום.
 
 
 
@@ -14278,7 +14278,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:1)
 
 
-**שמכר שדה לכהן**| ד שקבל שדה מכהן.
+**שמכר שדה לכהן** | ד שקבל שדה מכהן.
 
 
 ###### Variants on Demai 7:15:2
@@ -14286,7 +14286,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:2)
 
 
-**ואמ'... שהמעשר**| ד אמר... שהמעשרות.
+**ואמ'... שהמעשר** | ד אמר... שהמעשרות.
 
 
 ###### Variants on Demai 7:15:3
@@ -14294,7 +14294,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:3)
 
 
-**ארבע וחמש**| ד ארב' [או] חמש.
+**ארבע וחמש** | ד ארב' [או] חמש.
 
 
 ###### Variants on Demai 7:15:4
@@ -14302,7 +14302,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:4)
 
 
-**שהוא**| ד שהיה.
+**שהוא** | ד שהיה.
 
 
 ###### Variants on Demai 7:15:5
@@ -14310,7 +14310,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:5)
 
 
-**לאחרים**| ד מאחרים.
+**לאחרים** | ד מאחרים.
 
 
 ###### Variants on Demai 7:15:6
@@ -14318,7 +14318,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:6)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Demai 7:15:7
@@ -14326,7 +14326,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:7)
 
 
-**ברשות**| ד [בין] ברשות.
+**ברשות** | ד [בין] ברשות.
 
 
 ###### Variants on Demai 7:15:8
@@ -14334,7 +14334,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:8)
 
 
-**וברשות**| ד [בין] ברשות.
+**וברשות** | ד [בין] ברשות.
 
 
 ###### Variants on Demai 7:15:9
@@ -14342,7 +14342,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:9)
 
 
-**שמע' או'**| ד שמעון אוסרין.
+**שמע' או'** | ד שמעון אוסרין.
 
 
 ###### Variants on Demai 7:15:10
@@ -14350,7 +14350,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:10)
 
 
-**נתן**| ד נותן.
+**נתן** | ד נותן.
 
 
 ###### Variants on Demai 7:15:11
@@ -14358,7 +14358,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:11)
 
 
-**וכהן**| ד כהן.
+**וכהן** | ד כהן.
 
 
 ###### Variants on Demai 7:15:12
@@ -14366,7 +14366,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:12)
 
 
-**לישראל**| א לישר'.
+**לישראל** | א לישר'.
 
 
 ###### Variants on Demai 7:15:13
@@ -14374,7 +14374,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:13)
 
 
-**ואמ'**| ד אמר.
+**ואמ'** | ד אמר.
 
 
 ###### Variants on Demai 7:15:14
@@ -14382,7 +14382,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:14)
 
 
-**שהמעשר**| ד שהמעשרות.
+**שהמעשר** | ד שהמעשרות.
 
 
 ###### Variants on Demai 7:15:15
@@ -14390,7 +14390,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:15)
 
 
-**אינו**| ד אין.
+**אינו** | ד אין.
 
 
 ###### Variants on Demai 7:15:16
@@ -14398,7 +14398,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:16)
 
 
-**לנוטעה**| ד ליטע.
+**לנוטעה** | ד ליטע.
 
 
 ###### Variants on Demai 7:15:17
@@ -14406,7 +14406,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/7:15:17)
 
 
-**סטיס**| ד חטים (ב"פ).
+**סטיס** | ד חטים (ב"פ).
 
 
 
@@ -14420,7 +14420,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:1:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:1:1)
 
 
-**שאמ'**| ד שאמר.
+**שאמ'** | ד שאמר.
 
 
 ###### Variants on Demai 8:1:2
@@ -14428,7 +14428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:1:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:1:2)
 
 
-**תן לי**| ד קח לו.
+**תן לי** | ד קח לו.
 
 
 ###### Variants on Demai 8:1:3
@@ -14436,7 +14436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:1:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:1:3)
 
 
-**תן לי**| ד חסר.
+**תן לי** | ד חסר.
 
 
 ###### Variants on Demai 8:1:4
@@ -14444,7 +14444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:1:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:1:4)
 
 
-**אחת**| ד אחד.
+**אחת** | ד אחד.
 
 
 ###### Variants on Demai 8:1:5
@@ -14452,7 +14452,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:1:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:1:5)
 
 
-**אומ' אינו**| ד אומר אין.
+**אומ' אינו** | ד אומר אין.
 
 
 ###### Variants on Demai 8:1:6
@@ -14460,7 +14460,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:1:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:1:6)
 
 
-**יהודה או'**| ד יהוד' אומר.
+**יהודה או'** | ד יהוד' אומר.
 
 
 ###### Variants on Demai 8:1:7
@@ -14468,7 +14468,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:1:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:1:7)
 
 
-**גמל'**| ד גמליאל.
+**גמל'** | ד גמליאל.
 
 
 ###### Variants on Demai 8:1:8
@@ -14476,7 +14476,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:1:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:1:8)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 
@@ -14487,7 +14487,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:2:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:2:1)
 
 
-**ועשר אגודות**| ד עשר אגודו' [של].
+**ועשר אגודות** | ד עשר אגודו' [של].
 
 
 ###### Variants on Demai 8:2:2
@@ -14495,7 +14495,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:2:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:2:2)
 
 
-**והביא כל**| ד הביא לכל.
+**והביא כל** | ד הביא לכל.
 
 
 ###### Variants on Demai 8:2:3
@@ -14503,7 +14503,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:2:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:2:3)
 
 
-**חברים**| ד חברין.
+**חברים** | ד חברין.
 
 
 ###### Variants on Demai 8:2:4
@@ -14511,7 +14511,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:2:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:2:4)
 
 
-**שבהם אין צריכין**| ד שבהן אין צריכי'.
+**שבהם אין צריכין** | ד שבהן אין צריכי'.
 
 
 ###### Variants on Demai 8:2:5
@@ -14519,7 +14519,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:2:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:2:5)
 
 
-**בלבד**| ד סתום.
+**בלבד** | ד סתום.
 
 
 
@@ -14530,7 +14530,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:3:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:3:1)
 
 
-**חבירים**| ד חבירין.
+**חבירים** | ד חבירין.
 
 
 ###### Variants on Demai 8:3:2
@@ -14538,7 +14538,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:3:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:3:2)
 
 
-**יתירה**| ד יתרה.
+**יתירה** | ד יתרה.
 
 
 ###### Variants on Demai 8:3:3
@@ -14546,7 +14546,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:3:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:3:3)
 
 
-**יהוד' אומ'**| ד יהודה אומר.
+**יהוד' אומ'** | ד יהודה אומר.
 
 
 ###### Variants on Demai 8:3:4
@@ -14554,7 +14554,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:3:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:3:4)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 
@@ -14565,7 +14565,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:1)
 
 
-**המזמן לחבירו לאכול**| ד המזמין [את] חבירו שיאכל.
+**המזמן לחבירו לאכול** | ד המזמין [את] חבירו שיאכל.
 
 
 ###### Variants on Demai 8:4:2
@@ -14573,7 +14573,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:2)
 
 
-**אינו נאמן**| ד אין מאמינו.
+**אינו נאמן** | ד אין מאמינו.
 
 
 ###### Variants on Demai 8:4:3
@@ -14581,7 +14581,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:3)
 
 
-**המעשר אמ'**| ד המעשרות אומר.
+**המעשר אמ'** | ד המעשרות אומר.
 
 
 ###### Variants on Demai 8:4:4
@@ -14589,7 +14589,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:4)
 
 
-**לאכל**| ד להפריש [מחר].
+**לאכל** | ד להפריש [מחר].
 
 
 ###### Variants on Demai 8:4:5
@@ -14597,7 +14597,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:5)
 
 
-**הוא**| ד [הרי] הוא.
+**הוא** | ד [הרי] הוא.
 
 
 ###### Variants on Demai 8:4:6
@@ -14605,7 +14605,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:6)
 
 
-**והשאר... הסמוך**| ד ושאר... סמוך.
+**והשאר... הסמוך** | ד ושאר... סמוך.
 
 
 ###### Variants on Demai 8:4:7
@@ -14613,7 +14613,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:7)
 
 
-**תרומת מעשר**| ד תרומות מעש'.
+**תרומת מעשר** | ד תרומות מעש'.
 
 
 ###### Variants on Demai 8:4:8
@@ -14621,7 +14621,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:8)
 
 
-**מעשר שיני**| ד מעש' שני.
+**מעשר שיני** | ד מעש' שני.
 
 
 ###### Variants on Demai 8:4:9
@@ -14629,7 +14629,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:4:9)
 
 
-**מחולל**| ד ומחולל.
+**מחולל** | ד ומחולל.
 
 
 
@@ -14640,7 +14640,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:1)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Demai 8:5:2
@@ -14648,7 +14648,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:2)
 
 
-**ומודה**| ד מודה.
+**ומודה** | ד מודה.
 
 
 ###### Variants on Demai 8:5:3
@@ -14656,7 +14656,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:3)
 
 
-**שחוזר**| ד בהולך.
+**שחוזר** | ד בהולך.
 
 
 ###### Variants on Demai 8:5:4
@@ -14664,7 +14664,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:4)
 
 
-**מקום שלוקח**| ד ממקום שלקח.
+**מקום שלוקח** | ד ממקום שלקח.
 
 
 ###### Variants on Demai 8:5:5
@@ -14672,7 +14672,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:5)
 
 
-**לו**| ד חסר.
+**לו** | ד חסר.
 
 
 ###### Variants on Demai 8:5:6
@@ -14680,7 +14680,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:6)
 
 
-**ואמ'**| ד ואמר.
+**ואמ'** | ד ואמר.
 
 
 ###### Variants on Demai 8:5:7
@@ -14688,7 +14688,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:7)
 
 
-**והשאר המעשר**| ד ושאר מעש'.
+**והשאר המעשר** | ד ושאר מעש'.
 
 
 ###### Variants on Demai 8:5:8
@@ -14696,7 +14696,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:8)
 
 
-**תרומת**| ד תרומות.
+**תרומת** | ד תרומות.
 
 
 ###### Variants on Demai 8:5:9
@@ -14704,7 +14704,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:5:9)
 
 
-**שיני וכו'**| ד שני בצפון או בדרום ומחולל.
+**שיני וכו'** | ד שני בצפון או בדרום ומחולל.
 
 
 
@@ -14715,7 +14715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:6:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:6:1)
 
 
-**אינו**| ד אין.
+**אינו** | ד אין.
 
 
 ###### Variants on Demai 8:6:2
@@ -14723,7 +14723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:6:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:6:2)
 
 
-**המעשר**| ד המעשרות.
+**המעשר** | ד המעשרות.
 
 
 ###### Variants on Demai 8:6:3
@@ -14731,7 +14731,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:6:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:6:3)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Demai 8:6:4
@@ -14739,7 +14739,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:6:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:6:4)
 
 
-**בית דין**| ד ב"ד.
+**בית דין** | ד ב"ד.
 
 
 ###### Variants on Demai 8:6:5
@@ -14747,7 +14747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:6:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:6:5)
 
 
-**שיני**| ד שני.
+**שיני** | ד שני.
 
 
 
@@ -14758,7 +14758,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:7:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:7:1)
 
 
-**הכותים**| ד הכותיים.
+**הכותים** | ד הכותיים.
 
 
 ###### Variants on Demai 8:7:2
@@ -14766,7 +14766,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:7:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:7:2)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Demai 8:7:3
@@ -14774,7 +14774,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:7:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:7:3)
 
 
-**עשרה וכו'**| ד ועשרה הבאין אחריהן.
+**עשרה וכו'** | ד ועשרה הבאין אחריהן.
 
 
 ###### Variants on Demai 8:7:4
@@ -14782,7 +14782,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:7:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:7:4)
 
 
-**תשעה הבאים**| ד ותשעה הבאין.
+**תשעה הבאים** | ד ותשעה הבאין.
 
 
 ###### Variants on Demai 8:7:5
@@ -14790,7 +14790,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:7:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:7:5)
 
 
-**שיני וכו'**| ד שני מחיל ושתה.
+**שיני וכו'** | ד שני מחיל ושתה.
 
 
 ###### Variants on Demai 8:7:6
@@ -14798,7 +14798,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:7:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:7:6)
 
 
-**שמע' אוסרין**| ד שמעון אוסרן.
+**שמע' אוסרין** | ד שמעון אוסרן.
 
 
 ###### Variants on Demai 8:7:7
@@ -14806,7 +14806,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:7:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:7:7)
 
 
-**יבקע וכו'**| ד יבקעו הנוד ששתה [זה].
+**יבקע וכו'** | ד יבקעו הנוד ששתה [זה].
 
 
 ###### Variants on Demai 8:7:8
@@ -14814,7 +14814,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:7:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:7:8)
 
 
-**לכשיבקע**| ד סתום.
+**לכשיבקע** | ד סתום.
 
 
 
@@ -14825,7 +14825,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:8:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:8:1)
 
 
-**תאינים**| ד תאני'.
+**תאינים** | ד תאני'.
 
 
 ###### Variants on Demai 8:8:2
@@ -14833,7 +14833,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:8:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:8:2)
 
 
-**והוא**| ד והו'.
+**והוא** | ד והו'.
 
 
 ###### Variants on Demai 8:8:3
@@ -14841,7 +14841,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:8:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:8:3)
 
 
-**אומר**| ד אומ'.
+**אומר** | ד אומ'.
 
 
 ###### Variants on Demai 8:8:4
@@ -14849,7 +14849,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:8:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:8:4)
 
 
-**תאינים**| ד תאני'.
+**תאינים** | ד תאני'.
 
 
 ###### Variants on Demai 8:8:5
@@ -14857,7 +14857,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:8:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:8:5)
 
 
-**עשר וכו'**| ד ועשר הבאות אחריהן.
+**עשר וכו'** | ד ועשר הבאות אחריהן.
 
 
 ###### Variants on Demai 8:8:6
@@ -14865,7 +14865,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:8:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:8:6)
 
 
-**תשעה וכו'**| ד ותשע הבאות אחריהן.
+**תשעה וכו'** | ד ותשע הבאות אחריהן.
 
 
 ###### Variants on Demai 8:8:7
@@ -14873,7 +14873,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:8:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:8:7)
 
 
-**שני**| א עני (ובין השורות תלויה "ש". קרי: שני). ד סתום.
+**שני** | א עני (ובין השורות תלויה "ש". קרי: שני). ד סתום.
 
 
 
@@ -14884,7 +14884,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:1)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Demai 8:9:2
@@ -14892,7 +14892,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:2)
 
 
-**למחר**| ד מחר.
+**למחר** | ד מחר.
 
 
 ###### Variants on Demai 8:9:3
@@ -14900,7 +14900,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:3)
 
 
-**ושאר המעשר**| ד ושאר מעשר.
+**ושאר המעשר** | ד ושאר מעשר.
 
 
 ###### Variants on Demai 8:9:4
@@ -14908,7 +14908,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:4)
 
 
-**תרומת**| ד תרומות.
+**תרומת** | ד תרומות.
 
 
 ###### Variants on Demai 8:9:5
@@ -14916,7 +14916,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:5)
 
 
-**עליו**| ד על.
+**עליו** | ד על.
 
 
 ###### Variants on Demai 8:9:6
@@ -14924,7 +14924,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:6)
 
 
-**שיני וכו'**| ד שני בצפון או בדרום ומחולל.
+**שיני וכו'** | ד שני בצפון או בדרום ומחולל.
 
 
 ###### Variants on Demai 8:9:7
@@ -14932,7 +14932,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:7)
 
 
-**(המעשר)**| ד חסר.
+**(המעשר)** | ד חסר.
 
 
 ###### Variants on Demai 8:9:8
@@ -14940,7 +14940,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:8)
 
 
-**המעות**| ד המות'.
+**המעות** | ד המות'.
 
 
 ###### Variants on Demai 8:9:9
@@ -14948,7 +14948,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:9)
 
 
-**אחד**| ד אחת.
+**אחד** | ד אחת.
 
 
 ###### Variants on Demai 8:9:10
@@ -14956,7 +14956,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:9:10)
 
 
-**ואחד**| ד ואחת [תרומה].
+**ואחד** | ד ואחת [תרומה].
 
 
 
@@ -14967,7 +14967,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:10:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:10:1)
 
 
-**המדורה**| ד המדור'.
+**המדורה** | ד המדור'.
 
 
 ###### Variants on Demai 8:10:2
@@ -14975,7 +14975,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:10:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:10:2)
 
 
-**דבר המאבד**| ד דב' המאביד.
+**דבר המאבד** | ד דב' המאביד.
 
 
 ###### Variants on Demai 8:10:3
@@ -14983,7 +14983,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:10:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:10:3)
 
 
-**אלא אם כן**| ד אבל.
+**אלא אם כן** | ד אבל.
 
 
 ###### Variants on Demai 8:10:4
@@ -14991,7 +14991,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:10:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:10:4)
 
 
-**לארץ**| ד סתום.
+**לארץ** | ד סתום.
 
 
 
@@ -15002,7 +15002,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:1)
 
 
-**מי**| ד [כיוצא בו] מי.
+**מי** | ד [כיוצא בו] מי.
 
 
 ###### Variants on Demai 8:11:2
@@ -15010,7 +15010,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:2)
 
 
-**וראה אחת**| ד ראה אחד.
+**וראה אחת** | ד ראה אחד.
 
 
 ###### Variants on Demai 8:11:3
@@ -15018,7 +15018,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:3)
 
 
-**שנתגלתה אומ'**| ד שנתגלת' אומר.
+**שנתגלתה אומ'** | ד שנתגלת' אומר.
 
 
 ###### Variants on Demai 8:11:4
@@ -15026,7 +15026,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:4)
 
 
-**זו**| ד זו [עשויה ].
+**זו** | ד זו [עשויה ].
 
 
 ###### Variants on Demai 8:11:5
@@ -15034,7 +15034,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:5)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Demai 8:11:6
@@ -15042,7 +15042,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:6)
 
 
-**שנכסי**| ד נכסי.
+**שנכסי** | ד נכסי.
 
 
 ###### Variants on Demai 8:11:7
@@ -15050,7 +15050,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:7)
 
 
-**אם אמ'**| ד ואם אמר.
+**אם אמ'** | ד ואם אמר.
 
 
 ###### Variants on Demai 8:11:8
@@ -15058,7 +15058,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:8)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Demai 8:11:9
@@ -15066,7 +15066,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:11:9)
 
 
-**כלום**| ד סתום.
+**כלום** | ד סתום.
 
 
 
@@ -15077,7 +15077,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:12:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:12:1)
 
 
-**תרומת וכו'**| ד תרומה ומעשרות ואמר הריני במה שאמר.
+**תרומת וכו'** | ד תרומה ומעשרות ואמר הריני במה שאמר.
 
 
 ###### Variants on Demai 8:12:2
@@ -15085,7 +15085,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:12:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:12:2)
 
 
-**דבריו**| ד דברי.
+**דבריו** | ד דברי.
 
 
 ###### Variants on Demai 8:12:3
@@ -15093,7 +15093,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:12:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:12:3)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Demai 8:12:4
@@ -15101,7 +15101,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:12:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:12:4)
 
 
-**בית דין**| ד ב"ד.
+**בית דין** | ד ב"ד.
 
 
 ###### Variants on Demai 8:12:5
@@ -15109,7 +15109,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:12:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:12:5)
 
 
-**הוא**| ד סתום.
+**הוא** | ד סתום.
 
 
 
@@ -15120,7 +15120,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:13:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:13:1)
 
 
-**הממעט במעשרות**| ד הממעיט במעשרו'.
+**הממעט במעשרות** | ד הממעיט במעשרו'.
 
 
 ###### Variants on Demai 8:13:2
@@ -15128,7 +15128,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:13:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:13:2)
 
 
-**מתוקנין**| ד סתום.
+**מתוקנין** | ד סתום.
 
 
 
@@ -15139,7 +15139,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:14:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:14:1)
 
 
-**קרא**| ד הקורא.
+**קרא** | ד הקורא.
 
 
 ###### Variants on Demai 8:14:2
@@ -15147,7 +15147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:14:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:14:2)
 
 
-**קורא**| ד הקורא.
+**קורא** | ד הקורא.
 
 
 ###### Variants on Demai 8:14:3
@@ -15155,7 +15155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:14:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:14:3)
 
 
-**מגורה**| כ"ה ב ד ובראשונים. א קדירה.
+**מגורה** | כ"ה ב ד ובראשונים. א קדירה.
 
 
 ###### Variants on Demai 8:14:4
@@ -15163,7 +15163,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:14:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:14:4)
 
 
-**ואוכל**| ד אוכל.
+**ואוכל** | ד אוכל.
 
 
 ###### Variants on Demai 8:14:5
@@ -15171,7 +15171,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:14:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:14:5)
 
 
-**ואוכל**| ד אוכל.
+**ואוכל** | ד אוכל.
 
 
 
@@ -15182,7 +15182,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:15:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:15:1)
 
 
-**נטלה**| כ"ה ד. א בטלה.
+**נטלה** | כ"ה ד. א בטלה.
 
 
 ###### Variants on Demai 8:15:2
@@ -15190,7 +15190,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:15:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:15:2)
 
 
-**מעושרות**| ד [או] מעשרות.
+**מעושרות** | ד [או] מעשרות.
 
 
 ###### Variants on Demai 8:15:3
@@ -15198,7 +15198,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:15:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:15:3)
 
 
-**בשל**| ד של.
+**בשל** | ד של.
 
 
 ###### Variants on Demai 8:15:4
@@ -15206,7 +15206,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:15:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:15:4)
 
 
-**הראשונה**| ד הראשונ'.
+**הראשונה** | ד הראשונ'.
 
 
 ###### Variants on Demai 8:15:5
@@ -15214,7 +15214,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:15:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:15:5)
 
 
-**מעושרת**| ד פתוח.
+**מעושרת** | ד פתוח.
 
 
 ###### Variants on Demai 8:15:6
@@ -15222,7 +15222,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:15:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:15:6)
 
 
-**שתי תאינים**| ד שני תאנים.
+**שתי תאינים** | ד שני תאנים.
 
 
 ###### Variants on Demai 8:15:7
@@ -15230,7 +15230,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:15:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:15:7)
 
 
-**ושני וכו'**| ד שני עשורין ועשורו.
+**ושני וכו'** | ד שני עשורין ועשורו.
 
 
 ###### Variants on Demai 8:15:8
@@ -15238,7 +15238,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:15:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:15:8)
 
 
-**עישור**| ד א סתום.
+**עישור** | ד א סתום.
 
 
 
@@ -15249,7 +15249,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:1)
 
 
-**מעשרותיהם**| ד מעשרותיהן.
+**מעשרותיהם** | ד מעשרותיהן.
 
 
 ###### Variants on Demai 8:16:2
@@ -15257,7 +15257,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:2)
 
 
-**מעשרות**| א פתוח.
+**מעשרות** | א פתוח.
 
 
 ###### Variants on Demai 8:16:3
@@ -15265,7 +15265,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:3)
 
 
-**תאינים מאיזו**| ד תאנים מאזה [מהן].
+**תאינים מאיזו** | ד תאנים מאזה [מהן].
 
 
 ###### Variants on Demai 8:16:4
@@ -15273,7 +15273,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:4)
 
 
-**מאה**| כ"ה ד. א מאתים.
+**מאה** | כ"ה ד. א מאתים.
 
 
 ###### Variants on Demai 8:16:5
@@ -15281,7 +15281,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:5)
 
 
-**מן הקטנה**| ד מקטנה.
+**מן הקטנה** | ד מקטנה.
 
 
 ###### Variants on Demai 8:16:6
@@ -15289,7 +15289,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:6)
 
 
-**מן הגדולה**| ד מגדולה [נוטל].
+**מן הגדולה** | ד מגדולה [נוטל].
 
 
 ###### Variants on Demai 8:16:7
@@ -15297,7 +15297,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:7)
 
 
-**ולא**| ד לא.
+**ולא** | ד לא.
 
 
 ###### Variants on Demai 8:16:8
@@ -15305,7 +15305,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:8)
 
 
-**מן הקטנה**| ד מקטנ' [הוא].
+**מן הקטנה** | ד מקטנ' [הוא].
 
 
 ###### Variants on Demai 8:16:9
@@ -15313,7 +15313,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:9)
 
 
-**שש עשרה**| ד חמש עשר.
+**שש עשרה** | ד חמש עשר.
 
 
 ###### Variants on Demai 8:16:10
@@ -15321,7 +15321,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:10)
 
 
-**מן (הקטנה)**| ד חסר.
+**מן (הקטנה)** | ד חסר.
 
 
 ###### Variants on Demai 8:16:11
@@ -15329,7 +15329,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:11)
 
 
-**הגדולה**| ד מגדולה [הוא].
+**הגדולה** | ד מגדולה [הוא].
 
 
 ###### Variants on Demai 8:16:12
@@ -15337,7 +15337,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:12)
 
 
-**מיכן**| ד מיכאן.
+**מיכן** | ד מיכאן.
 
 
 ###### Variants on Demai 8:16:13
@@ -15345,7 +15345,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:16:13)
 
 
-**חשבון**| ד החשבון.
+**חשבון** | ד החשבון.
 
 
 
@@ -15356,7 +15356,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:1)
 
 
-**שתי וכו'**| ד שני תשיעהא ותשיעהא [של] תשיע.
+**שתי וכו'** | ד שני תשיעהא ותשיעהא [של] תשיע.
 
 
 ###### Variants on Demai 8:17:2
@@ -15364,7 +15364,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:2)
 
 
-**בין... בין**| ד בין... ובין.
+**בין... בין** | ד בין... ובין.
 
 
 ###### Variants on Demai 8:17:3
@@ -15372,7 +15372,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:3)
 
 
-**[הטבל... על]**| הושלם ע"פ ד.
+**[הטבל... על]** | הושלם ע"פ ד.
 
 
 ###### Variants on Demai 8:17:4
@@ -15380,7 +15380,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:4)
 
 
-**מעשר**| ד המעש'.
+**מעשר** | ד המעש'.
 
 
 ###### Variants on Demai 8:17:5
@@ -15388,7 +15388,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:5)
 
 
-**כל**| ד [את] כל.
+**כל** | ד [את] כל.
 
 
 ###### Variants on Demai 8:17:6
@@ -15396,7 +15396,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:6)
 
 
-**תרומת**| ד תרומ'.
+**תרומת** | ד תרומ'.
 
 
 ###### Variants on Demai 8:17:7
@@ -15404,7 +15404,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:7)
 
 
-**(שביעית)**| ד חסר.
+**(שביעית)** | ד חסר.
 
 
 ###### Variants on Demai 8:17:8
@@ -15412,7 +15412,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:8)
 
 
-**טבל**| כ"ה ד. א שכל.
+**טבל** | כ"ה ד. א שכל.
 
 
 ###### Variants on Demai 8:17:9
@@ -15420,7 +15420,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:9)
 
 
-**מעשר**| ד חסר.
+**מעשר** | ד חסר.
 
 
 ###### Variants on Demai 8:17:10
@@ -15428,7 +15428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:10)
 
 
-**עישור**| ד עישו'.
+**עישור** | ד עישו'.
 
 
 ###### Variants on Demai 8:17:11
@@ -15436,7 +15436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:17:11)
 
 
-**אחד**| ד סתום.
+**אחד** | ד סתום.
 
 
 
@@ -15447,7 +15447,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:18:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:18:1)
 
 
-**מעשר**| ד ועשר.
+**מעשר** | ד ועשר.
 
 
 ###### Variants on Demai 8:18:2
@@ -15455,7 +15455,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:18:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:18:2)
 
 
-**תשעים טבל**| ד חסר.
+**תשעים טבל** | ד חסר.
 
 
 ###### Variants on Demai 8:18:3
@@ -15463,7 +15463,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:18:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:18:3)
 
 
-**עישורין מיכן... חשבון**| ד עשורים מכאן... החשבון.
+**עישורין מיכן... חשבון** | ד עשורים מכאן... החשבון.
 
 
 
@@ -15474,7 +15474,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:19:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:19:1)
 
 
-**המפקיד... כיצד**| ד חסר.
+**המפקיד... כיצד** | ד חסר.
 
 
 ###### Variants on Demai 8:19:2
@@ -15482,7 +15482,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:19:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:19:2)
 
 
-**ותשע והוא**| ד ותשעה הוא.
+**ותשע והוא** | ד ותשעה הוא.
 
 
 ###### Variants on Demai 8:19:3
@@ -15490,7 +15490,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:19:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:19:3)
 
 
-**והשאר**| ד ושאר.
+**והשאר** | ד ושאר.
 
 
 ###### Variants on Demai 8:19:4
@@ -15498,7 +15498,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:19:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:19:4)
 
 
-**הכל**| ד סתום.
+**הכל** | ד סתום.
 
 
 
@@ -15509,7 +15509,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:20:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:20:1)
 
 
-**אומר**| ד אומ'.
+**אומר** | ד אומ'.
 
 
 ###### Variants on Demai 8:20:2
@@ -15517,7 +15517,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:20:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:20:2)
 
 
-**הרי זו תרומה**| ד עשוי תרומת [מעשר].
+**הרי זו תרומה** | ד עשוי תרומת [מעשר].
 
 
 ###### Variants on Demai 8:20:3
@@ -15525,7 +15525,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:20:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:20:3)
 
 
-**מינין**| ד מניין.
+**מינין** | ד מניין.
 
 
 ###### Variants on Demai 8:20:4
@@ -15533,7 +15533,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:20:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:20:4)
 
 
-**שבתוך חבית**| ד שבחבית.
+**שבתוך חבית** | ד שבחבית.
 
 
 ###### Variants on Demai 8:20:5
@@ -15541,7 +15541,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:20:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:20:5)
 
 
-**המעשר**| ד מעשר.
+**המעשר** | ד מעשר.
 
 
 ###### Variants on Demai 8:20:6
@@ -15549,7 +15549,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:20:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:20:6)
 
 
-**וזה**| ד זה.
+**וזה** | ד זה.
 
 
 ###### Variants on Demai 8:20:7
@@ -15557,7 +15557,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:20:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:20:7)
 
 
-**שיני**| ד שני.
+**שיני** | ד שני.
 
 
 ###### Variants on Demai 8:20:8
@@ -15565,7 +15565,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:20:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:20:8)
 
 
-**המעות**| ד סתום.
+**המעות** | ד סתום.
 
 
 
@@ -15576,7 +15576,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:1)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Demai 8:21:2
@@ -15584,7 +15584,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:2)
 
 
-**הוא**| ד הן.
+**הוא** | ד הן.
 
 
 ###### Variants on Demai 8:21:3
@@ -15592,7 +15592,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:3)
 
 
-**ולשתות**| ד [ונטל] לשתות.
+**ולשתות** | ד [ונטל] לשתות.
 
 
 ###### Variants on Demai 8:21:4
@@ -15600,7 +15600,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:4)
 
 
-**מעשרן בדרומן**| ד מעשר בדרומו.
+**מעשרן בדרומן** | ד מעשר בדרומו.
 
 
 ###### Variants on Demai 8:21:5
@@ -15608,7 +15608,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:5)
 
 
-**ותרומת וכו'**| ד [עשוי] תרומת מעש' [על] מניין.
+**ותרומת וכו'** | ד [עשוי] תרומת מעש' [על] מניין.
 
 
 ###### Variants on Demai 8:21:6
@@ -15616,7 +15616,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:6)
 
 
-**עליהם**| ד עליהן.
+**עליהם** | ד עליהן.
 
 
 ###### Variants on Demai 8:21:7
@@ -15624,7 +15624,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:7)
 
 
-**למעשרותיהם**| ד למעשרותיהן.
+**למעשרותיהם** | ד למעשרותיהן.
 
 
 ###### Variants on Demai 8:21:8
@@ -15632,7 +15632,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:8)
 
 
-**כיצד**| ד כיצד [קורא שם למעשרותיהן].
+**כיצד** | ד כיצד [קורא שם למעשרותיהן].
 
 
 ###### Variants on Demai 8:21:9
@@ -15640,7 +15640,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:21:9)
 
 
-**ותרומת**| ד ותרומ'.
+**ותרומת** | ד ותרומ'.
 
 
 
@@ -15651,7 +15651,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:1)
 
 
-**ואחת**| ד ואחד.
+**ואחת** | ד ואחד.
 
 
 ###### Variants on Demai 8:22:2
@@ -15659,7 +15659,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:2)
 
 
-**לגינין**| ד לוגין.
+**לגינין** | ד לוגין.
 
 
 ###### Variants on Demai 8:22:3
@@ -15667,7 +15667,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:3)
 
 
-**מן זה**| ד מזה.
+**מן זה** | ד מזה.
 
 
 ###### Variants on Demai 8:22:4
@@ -15675,7 +15675,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:4)
 
 
-**כדי**| ד חסר.
+**כדי** | ד חסר.
 
 
 ###### Variants on Demai 8:22:5
@@ -15683,7 +15683,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:5)
 
 
-**שתיהם**| ד שניהן.
+**שתיהם** | ד שניהן.
 
 
 ###### Variants on Demai 8:22:6
@@ -15691,7 +15691,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:6)
 
 
-**והולך**| ד הולך.
+**והולך** | ד הולך.
 
 
 ###### Variants on Demai 8:22:7
@@ -15699,7 +15699,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:7)
 
 
-**(שתיהן)**| ד חסר.
+**(שתיהן)** | ד חסר.
 
 
 ###### Variants on Demai 8:22:8
@@ -15707,7 +15707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:8)
 
 
-**אומ'**| ד ואומר.
+**אומ'** | ד ואומר.
 
 
 ###### Variants on Demai 8:22:9
@@ -15715,7 +15715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:9)
 
 
-**מן**| ד מין.
+**מן** | ד מין.
 
 
 ###### Variants on Demai 8:22:10
@@ -15723,7 +15723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:10)
 
 
-**בדבר**| ד בדברי.
+**בדבר** | ד בדברי.
 
 
 ###### Variants on Demai 8:22:11
@@ -15731,7 +15731,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:11)
 
 
-**מן**| ד מין.
+**מן** | ד מין.
 
 
 ###### Variants on Demai 8:22:12
@@ -15739,7 +15739,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:12)
 
 
-**(מן) ה' זה**| ד חסר.
+**(מן) ה' זה** | ד חסר.
 
 
 ###### Variants on Demai 8:22:13
@@ -15747,7 +15747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:13)
 
 
-**עשוי**| ד עשוי [כדי].
+**עשוי** | ד עשוי [כדי].
 
 
 ###### Variants on Demai 8:22:14
@@ -15755,7 +15755,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:14)
 
 
-**תרומת**| ד תרומה.
+**תרומת** | ד תרומה.
 
 
 ###### Variants on Demai 8:22:15
@@ -15763,7 +15763,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:15)
 
 
-**מעשר**| ד ומעשר.
+**מעשר** | ד ומעשר.
 
 
 ###### Variants on Demai 8:22:16
@@ -15771,7 +15771,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:16)
 
 
-**[והולך... שתיהן]**| הושלם ע"פ ד.
+**[והולך... שתיהן]** | הושלם ע"פ ד.
 
 
 ###### Variants on Demai 8:22:17
@@ -15779,7 +15779,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:17)
 
 
-**לשיני**| ד לשני.
+**לשיני** | ד לשני.
 
 
 ###### Variants on Demai 8:22:18
@@ -15787,7 +15787,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:18)
 
 
-**שתי**| ד חסר.
+**שתי** | ד חסר.
 
 
 ###### Variants on Demai 8:22:19
@@ -15795,7 +15795,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:22:19)
 
 
-**מתוקנות**| ד סתום.
+**מתוקנות** | ד סתום.
 
 
 
@@ -15806,7 +15806,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:23:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:23:1)
 
 
-**הלגינין**| ד חלגינין.
+**הלגינין** | ד חלגינין.
 
 
 ###### Variants on Demai 8:23:2
@@ -15814,7 +15814,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:23:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:23:2)
 
 
-**כאחד וצריך**| ד כאחת צריך.
+**כאחד וצריך** | ד כאחת צריך.
 
 
 
@@ -15825,7 +15825,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:1](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:1)
 
 
-**טמא**| כ"ה ד. א טהור.
+**טמא** | כ"ה ד. א טהור.
 
 
 ###### Variants on Demai 8:24:2
@@ -15833,7 +15833,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:2](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:2)
 
 
-**ואחת**| ד ואחד.
+**ואחת** | ד ואחד.
 
 
 ###### Variants on Demai 8:24:3
@@ -15841,7 +15841,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:3](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:3)
 
 
-**טהורין**| ד טהורים.
+**טהורין** | ד טהורים.
 
 
 ###### Variants on Demai 8:24:4
@@ -15849,7 +15849,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:4](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:4)
 
 
-**לגינין**| ד לגיני'.
+**לגינין** | ד לגיני'.
 
 
 ###### Variants on Demai 8:24:5
@@ -15857,7 +15857,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:5](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:5)
 
 
-**מזה**| ד מזו.
+**מזה** | ד מזו.
 
 
 ###### Variants on Demai 8:24:6
@@ -15865,7 +15865,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:6](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:6)
 
 
-**על זה**| ד עליה.
+**על זה** | ד עליה.
 
 
 ###### Variants on Demai 8:24:7
@@ -15873,7 +15873,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:7](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:7)
 
 
-**תרומת**| ד תרומות.
+**תרומת** | ד תרומות.
 
 
 ###### Variants on Demai 8:24:8
@@ -15881,7 +15881,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:8](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:8)
 
 
-**על זה**| ד חסר.
+**על זה** | ד חסר.
 
 
 ###### Variants on Demai 8:24:9
@@ -15889,7 +15889,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:9](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:9)
 
 
-**טמא**| ד [מין] טמא.
+**טמא** | ד [מין] טמא.
 
 
 ###### Variants on Demai 8:24:10
@@ -15897,7 +15897,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:10](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:10)
 
 
-**בדבריי**| ד בדברי.
+**בדבריי** | ד בדברי.
 
 
 ###### Variants on Demai 8:24:11
@@ -15905,7 +15905,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:11](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:11)
 
 
-**מזה**| ד חסר.
+**מזה** | ד חסר.
 
 
 ###### Variants on Demai 8:24:12
@@ -15913,7 +15913,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:12](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:12)
 
 
-**תרומת**| ד תרומות.
+**תרומת** | ד תרומות.
 
 
 ###### Variants on Demai 8:24:13
@@ -15921,7 +15921,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:13](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:13)
 
 
-**על זה**| ד עליה.
+**על זה** | ד עליה.
 
 
 ###### Variants on Demai 8:24:14
@@ -15929,7 +15929,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:14](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:14)
 
 
-**הולך... שיני**| ד והולך... השני. בדבריי ד בדברי.
+**הולך... שיני** | ד והולך... השני. בדבריי ד בדברי.
 
 
 ###### Variants on Demai 8:24:15
@@ -15937,7 +15937,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:15](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:15)
 
 
-**מזה**| ד חסר.
+**מזה** | ד חסר.
 
 
 ###### Variants on Demai 8:24:16
@@ -15945,7 +15945,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:16](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:16)
 
 
-**מעשר על זה**| ד מעש' עליה.
+**מעשר על זה** | ד מעש' עליה.
 
 
 ###### Variants on Demai 8:24:17
@@ -15953,7 +15953,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:17](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:17)
 
 
-**קורא**| ד קור'.
+**קורא** | ד קור'.
 
 
 ###### Variants on Demai 8:24:18
@@ -15961,7 +15961,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:18](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:18)
 
 
-**לשיני**| ד לשני.
+**לשיני** | ד לשני.
 
 
 ###### Variants on Demai 8:24:19
@@ -15969,7 +15969,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:19](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:19)
 
 
-**שותה... ושותה... ושותה**| ד שות'... ושות'... שתה.
+**שותה... ושותה... ושותה** | ד שות'... ושות'... שתה.
 
 
 ###### Variants on Demai 8:24:20
@@ -15977,7 +15977,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:20](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:20)
 
 
-**משניהם**| ד משניהן.
+**משניהם** | ד משניהן.
 
 
 ###### Variants on Demai 8:24:21
@@ -15985,5 +15985,5 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:21](https://torahapp.org/share/book/Variants%20on%20Demai/r/8:24:21)
 
 
-**כאחת וצריך**| ד כאחד צריך.
+**כאחת וצריך** | ד כאחד צריך.
 

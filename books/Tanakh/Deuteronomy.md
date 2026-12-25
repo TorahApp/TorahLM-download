@@ -149,7 +149,7 @@ The L-rd our G-d spoke to us in Chorev, saying: You have dwelt in this mountain 
 [https://torahapp.org/share/book/Deuteronomy/r/1:7](https://torahapp.org/share/book/Deuteronomy/r/1:7)
 
 
-פְּנ֣וּ**׀** וּסְע֣וּ לָכֶ֗ם וּבֹ֨אוּ הַ֥ר הָֽאֱמֹרִי֮ וְאֶל־כׇּל־שְׁכֵנָיו֒ בָּעֲרָבָ֥ה בָהָ֛ר וּבַשְּׁפֵלָ֥ה וּבַנֶּ֖גֶב וּבְח֣וֹף הַיָּ֑ם אֶ֤רֶץ הַֽכְּנַעֲנִי֙ וְהַלְּבָנ֔וֹן עַד־הַנָּהָ֥ר הַגָּדֹ֖ל נְהַר־פְּרָֽת׃
+פְּנ֣וּ **׀** וּסְע֣וּ לָכֶ֗ם וּבֹ֨אוּ הַ֥ר הָֽאֱמֹרִי֮ וְאֶל־כׇּל־שְׁכֵנָיו֒ בָּעֲרָבָ֥ה בָהָ֛ר וּבַשְּׁפֵלָ֥ה וּבַנֶּ֖גֶב וּבְח֣וֹף הַיָּ֑ם אֶ֤רֶץ הַֽכְּנַעֲנִי֙ וְהַלְּבָנ֔וֹן עַד־הַנָּהָ֥ר הַגָּדֹ֖ל נְהַר־פְּרָֽת׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -569,7 +569,7 @@ And you caviled in your tents, and you said: In the L-rd's hatred of us [("As yo
 [https://torahapp.org/share/book/Deuteronomy/r/1:28](https://torahapp.org/share/book/Deuteronomy/r/1:28)
 
 
-אָנָ֣ה**׀** אֲנַ֣חְנוּ עֹלִ֗ים אַחֵ֩ינוּ֩ הֵמַ֨סּוּ אֶת־לְבָבֵ֜נוּ לֵאמֹ֗ר עַ֣ם גָּד֤וֹל וָרָם֙ מִמֶּ֔נּוּ עָרִ֛ים גְּדֹלֹ֥ת וּבְצוּרֹ֖ת בַּשָּׁמָ֑יִם וְגַם־בְּנֵ֥י עֲנָקִ֖ים רָאִ֥ינוּ שָֽׁם׃
+אָנָ֣ה **׀** אֲנַ֣חְנוּ עֹלִ֗ים אַחֵ֩ינוּ֩ הֵמַ֨סּוּ אֶת־לְבָבֵ֜נוּ לֵאמֹ֗ר עַ֣ם גָּד֤וֹל וָרָם֙ מִמֶּ֔נּוּ עָרִ֛ים גְּדֹלֹ֥ת וּבְצוּרֹ֖ת בַּשָּׁמָ֑יִם וְגַם־בְּנֵ֥י עֲנָקִ֖ים רָאִ֥ינוּ שָֽׁם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -669,7 +669,7 @@ And in this thing [that He promises to bring you to the land] you do not believe
 [https://torahapp.org/share/book/Deuteronomy/r/1:33](https://torahapp.org/share/book/Deuteronomy/r/1:33)
 
 
-הַהֹלֵ֨ךְ לִפְנֵיכֶ֜ם בַּדֶּ֗רֶךְ לָת֥וּר לָכֶ֛ם מָק֖וֹם לַחֲנֹֽתְכֶ֑ם בָּאֵ֣שׁ**׀** לַ֗יְלָה לַרְאֹֽתְכֶם֙ בַּדֶּ֙רֶךְ֙ אֲשֶׁ֣ר תֵּֽלְכוּ־בָ֔הּ וּבֶעָנָ֖ן יוֹמָֽם׃
+הַהֹלֵ֨ךְ לִפְנֵיכֶ֜ם בַּדֶּ֗רֶךְ לָת֥וּר לָכֶ֛ם מָק֖וֹם לַחֲנֹֽתְכֶ֑ם בָּאֵ֣שׁ **׀** לַ֗יְלָה לַרְאֹֽתְכֶם֙ בַּדֶּ֙רֶךְ֙ אֲשֶׁ֣ר תֵּֽלְכוּ־בָ֔הּ וּבֶעָנָ֖ן יוֹמָֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -829,7 +829,7 @@ And you, turn you back, [instead of going directly north through the land of Edo
 [https://torahapp.org/share/book/Deuteronomy/r/1:41](https://torahapp.org/share/book/Deuteronomy/r/1:41)
 
 
-וַֽתַּעֲנ֣וּ**׀** וַתֹּאמְר֣וּ אֵלַ֗י חָטָ֘אנוּ֮ לַיהֹוָה֒ אֲנַ֤חְנוּ נַעֲלֶה֙ וְנִלְחַ֔מְנוּ כְּכֹ֥ל אֲשֶׁר־צִוָּ֖נוּ יְהֹוָ֣ה אֱלֹהֵ֑ינוּ וַֽתַּחְגְּר֗וּ אִ֚ישׁ אֶת־כְּלֵ֣י מִלְחַמְתּ֔וֹ וַתָּהִ֖ינוּ לַעֲלֹ֥ת הָהָֽרָה׃
+וַֽתַּעֲנ֣וּ **׀** וַתֹּאמְר֣וּ אֵלַ֗י חָטָ֘אנוּ֮ לַיהֹוָה֒ אֲנַ֤חְנוּ נַעֲלֶה֙ וְנִלְחַ֔מְנוּ כְּכֹ֥ל אֲשֶׁר־צִוָּ֖נוּ יְהֹוָ֣ה אֱלֹהֵ֑ינוּ וַֽתַּחְגְּר֗וּ אִ֚ישׁ אֶת־כְּלֵ֣י מִלְחַמְתּ֔וֹ וַתָּהִ֖ינוּ לַעֲלֹ֥ת הָהָֽרָה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -952,7 +952,7 @@ And you abode in Kadesh many days (i.e., years), as the days that you abode [in 
 [https://torahapp.org/share/book/Deuteronomy/r/2:1](https://torahapp.org/share/book/Deuteronomy/r/2:1)
 
 
-וַנֵּ֜פֶן וַנִּסַּ֤ע הַמִּדְבָּ֙רָה֙ דֶּ֣רֶךְ יַם־ס֔וּף כַּאֲשֶׁ֛ר דִּבֶּ֥ר יְהֹוָ֖ה אֵלָ֑י וַנָּ֥סׇב אֶת־הַר־שֵׂעִ֖יר יָמִ֥ים רַבִּֽים׃{ס}
+וַנֵּ֜פֶן וַנִּסַּ֤ע הַמִּדְבָּ֙רָה֙ דֶּ֣רֶךְ יַם־ס֔וּף כַּאֲשֶׁ֛ר דִּבֶּ֥ר יְהֹוָ֖ה אֵלָ֑י וַנָּ֥סׇב אֶת־הַר־שֵׂעִ֖יר יָמִ֥ים רַבִּֽים׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1072,7 +1072,7 @@ Food shall you buy of them with money, and you shall eat; and also water shall y
 [https://torahapp.org/share/book/Deuteronomy/r/2:7](https://torahapp.org/share/book/Deuteronomy/r/2:7)
 
 
-כִּי֩ יְהֹוָ֨ה אֱלֹהֶ֜יךָ בֵּֽרַכְךָ֗ בְּכֹל֙ מַעֲשֵׂ֣ה יָדֶ֔ךָ יָדַ֣ע לֶכְתְּךָ֔ אֶת־הַמִּדְבָּ֥ר הַגָּדֹ֖ל הַזֶּ֑ה זֶ֣ה**׀** אַרְבָּעִ֣ים שָׁנָ֗ה יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ עִמָּ֔ךְ לֹ֥א חָסַ֖רְתָּ דָּבָֽר׃
+כִּי֩ יְהֹוָ֨ה אֱלֹהֶ֜יךָ בֵּֽרַכְךָ֗ בְּכֹל֙ מַעֲשֵׂ֣ה יָדֶ֔ךָ יָדַ֣ע לֶכְתְּךָ֔ אֶת־הַמִּדְבָּ֥ר הַגָּדֹ֖ל הַזֶּ֑ה זֶ֣ה **׀** אַרְבָּעִ֣ים שָׁנָ֗ה יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ עִמָּ֔ךְ לֹ֥א חָסַ֖רְתָּ דָּבָֽר׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1092,7 +1092,7 @@ For the L-rd your G-d has blessed you in all the work of your hand [(Therefore, 
 [https://torahapp.org/share/book/Deuteronomy/r/2:8](https://torahapp.org/share/book/Deuteronomy/r/2:8)
 
 
-וַֽנַּעֲבֹ֞ר מֵאֵ֧ת אַחֵ֣ינוּ בְנֵי־עֵשָׂ֗ו הַיֹּֽשְׁבִים֙ בְּשֵׂעִ֔יר מִדֶּ֙רֶךְ֙ הָֽעֲרָבָ֔ה מֵאֵילַ֖ת וּמֵעֶצְיֹ֣ן גָּ֑בֶר{ס}וַנֵּ֙פֶן֙ וַֽנַּעֲבֹ֔ר דֶּ֖רֶךְ מִדְבַּ֥ר מוֹאָֽב׃
+וַֽנַּעֲבֹ֞ר מֵאֵ֧ת אַחֵ֣ינוּ בְנֵי־עֵשָׂ֗ו הַיֹּֽשְׁבִים֙ בְּשֵׂעִ֔יר מִדֶּ֙רֶךְ֙ הָֽעֲרָבָ֔ה מֵאֵילַ֖ת וּמֵעֶצְיֹ֣ן גָּ֑בֶר {ס} וַנֵּ֙פֶן֙ וַֽנַּעֲבֹ֔ר דֶּ֖רֶךְ מִדְבַּ֥ר מוֹאָֽב׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1213,7 +1213,7 @@ Now, arise and cross over the stream of Zared. And we crossed over the stream of
 [https://torahapp.org/share/book/Deuteronomy/r/2:14](https://torahapp.org/share/book/Deuteronomy/r/2:14)
 
 
-וְהַיָּמִ֞ים אֲשֶׁר־הָלַ֣כְנוּ**׀** מִקָּדֵ֣שׁ בַּרְנֵ֗עַ עַ֤ד אֲשֶׁר־עָבַ֙רְנוּ֙ אֶת־נַ֣חַל זֶ֔רֶד שְׁלֹשִׁ֥ים וּשְׁמֹנֶ֖ה שָׁנָ֑ה עַד־תֹּ֨ם כׇּל־הַדּ֜וֹר אַנְשֵׁ֤י הַמִּלְחָמָה֙ מִקֶּ֣רֶב הַֽמַּחֲנֶ֔ה כַּאֲשֶׁ֛ר נִשְׁבַּ֥ע יְהֹוָ֖ה לָהֶֽם׃
+וְהַיָּמִ֞ים אֲשֶׁר־הָלַ֣כְנוּ **׀** מִקָּדֵ֣שׁ בַּרְנֵ֗עַ עַ֤ד אֲשֶׁר־עָבַ֙רְנוּ֙ אֶת־נַ֣חַל זֶ֔רֶד שְׁלֹשִׁ֥ים וּשְׁמֹנֶ֖ה שָׁנָ֑ה עַד־תֹּ֨ם כׇּל־הַדּ֜וֹר אַנְשֵׁ֤י הַמִּלְחָמָה֙ מִקֶּ֣רֶב הַֽמַּחֲנֶ֔ה כַּאֲשֶׁ֛ר נִשְׁבַּ֥ע יְהֹוָ֖ה לָהֶֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1253,7 +1253,7 @@ And the hand of the L-rd was against them, too, to [hasten to] confound them fro
 [https://torahapp.org/share/book/Deuteronomy/r/2:16](https://torahapp.org/share/book/Deuteronomy/r/2:16)
 
 
-וַיְהִ֨י כַאֲשֶׁר־תַּ֜מּוּ כׇּל־אַנְשֵׁ֧י הַמִּלְחָמָ֛ה לָמ֖וּת מִקֶּ֥רֶב הָעָֽם׃{ס}
+וַיְהִ֨י כַאֲשֶׁר־תַּ֜מּוּ כׇּל־אַנְשֵׁ֧י הַמִּלְחָמָ֛ה לָמ֖וּת מִקֶּ֥רֶב הָעָֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1534,7 +1534,7 @@ As there did for me [re food and drink] the sons of Esav, who dwell in Seir, and
 [https://torahapp.org/share/book/Deuteronomy/r/2:30](https://torahapp.org/share/book/Deuteronomy/r/2:30)
 
 
-וְלֹ֣א אָבָ֗ה סִיחֹן֙ מֶ֣לֶךְ חֶשְׁבּ֔וֹן הַעֲבִרֵ֖נוּ בּ֑וֹ כִּֽי־הִקְשָׁה֩ יְהֹוָ֨ה אֱלֹהֶ֜יךָ אֶת־רוּח֗וֹ וְאִמֵּץ֙ אֶת־לְבָב֔וֹ לְמַ֛עַן תִּתּ֥וֹ בְיָדְךָ֖ כַּיּ֥וֹם הַזֶּֽה׃{ס}
+וְלֹ֣א אָבָ֗ה סִיחֹן֙ מֶ֣לֶךְ חֶשְׁבּ֔וֹן הַעֲבִרֵ֖נוּ בּ֑וֹ כִּֽי־הִקְשָׁה֩ יְהֹוָ֨ה אֱלֹהֶ֜יךָ אֶת־רוּח֗וֹ וְאִמֵּץ֙ אֶת־לְבָב֔וֹ לְמַ֛עַן תִּתּ֥וֹ בְיָדְךָ֖ כַּיּ֥וֹם הַזֶּֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1877,7 +1877,7 @@ The Tziddonim called Chermon Siryon, and the Emori called it S'nir ["snow" (Cher
 [https://torahapp.org/share/book/Deuteronomy/r/3:10](https://torahapp.org/share/book/Deuteronomy/r/3:10)
 
 
-כֹּ֣ל**׀** עָרֵ֣י הַמִּישֹׁ֗ר וְכׇל־הַגִּלְעָד֙ וְכׇל־הַבָּשָׁ֔ן עַד־סַלְכָ֖ה וְאֶדְרֶ֑עִי עָרֵ֛י מַמְלֶ֥כֶת ע֖וֹג בַּבָּשָֽׁן׃
+כֹּ֣ל **׀** עָרֵ֣י הַמִּישֹׁ֗ר וְכׇל־הַגִּלְעָד֙ וְכׇל־הַבָּשָׁ֔ן עַד־סַלְכָ֖ה וְאֶדְרֶ֑עִי עָרֵ֛י מַמְלֶ֥כֶת ע֖וֹג בַּבָּשָֽׁן׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2077,7 +2077,7 @@ Only your wives, your little ones, and your cattle — (for) I know that you hav
 [https://torahapp.org/share/book/Deuteronomy/r/3:20](https://torahapp.org/share/book/Deuteronomy/r/3:20)
 
 
-עַ֠ד אֲשֶׁר־יָנִ֨יחַ יְהֹוָ֥ה׀לַֽאֲחֵיכֶם֮ כָּכֶם֒ וְיָרְשׁ֣וּ גַם־הֵ֔ם אֶת־הָאָ֕רֶץ אֲשֶׁ֨ר יְהֹוָ֧ה אֱלֹהֵיכֶ֛ם נֹתֵ֥ן לָהֶ֖ם בְּעֵ֣בֶר הַיַּרְדֵּ֑ן וְשַׁבְתֶּ֗ם אִ֚ישׁ לִֽירֻשָּׁת֔וֹ אֲשֶׁ֥ר נָתַ֖תִּי לָכֶֽם׃
+עַ֠ד אֲשֶׁר־יָנִ֨יחַ יְהֹוָ֥ה ׀ לַֽאֲחֵיכֶם֮ כָּכֶם֒ וְיָרְשׁ֣וּ גַם־הֵ֔ם אֶת־הָאָ֕רֶץ אֲשֶׁ֨ר יְהֹוָ֧ה אֱלֹהֵיכֶ֛ם נֹתֵ֥ן לָהֶ֖ם בְּעֵ֣בֶר הַיַּרְדֵּ֑ן וְשַׁבְתֶּ֗ם אִ֚ישׁ לִֽירֻשָּׁת֔וֹ אֲשֶׁ֥ר נָתַ֖תִּי לָכֶֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2117,7 +2117,7 @@ And Joshua I charged at that time, saying: Your eyes that have seen all that the
 [https://torahapp.org/share/book/Deuteronomy/r/3:22](https://torahapp.org/share/book/Deuteronomy/r/3:22)
 
 
-לֹ֖א תִּֽירָא֑וּם כִּ֚י יְהֹוָ֣ה אֱלֹֽהֵיכֶ֔ם ה֖וּא הַנִּלְחָ֥ם לָכֶֽם׃{ס}
+לֹ֖א תִּֽירָא֑וּם כִּ֚י יְהֹוָ֣ה אֱלֹֽהֵיכֶ֔ם ה֖וּא הַנִּלְחָ֥ם לָכֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2217,7 +2217,7 @@ And the L-rd was wroth with me because of you, and He did not heed me. And the L
 [https://torahapp.org/share/book/Deuteronomy/r/3:27](https://torahapp.org/share/book/Deuteronomy/r/3:27)
 
 
-עֲלֵ֣ה**׀** רֹ֣אשׁ הַפִּסְגָּ֗ה וְשָׂ֥א עֵינֶ֛יךָ יָ֧מָּה וְצָפֹ֛נָה וְתֵימָ֥נָה וּמִזְרָ֖חָה וּרְאֵ֣ה בְעֵינֶ֑יךָ כִּי־לֹ֥א תַעֲבֹ֖ר אֶת־הַיַּרְדֵּ֥ן הַזֶּֽה׃
+עֲלֵ֣ה **׀** רֹ֣אשׁ הַפִּסְגָּ֗ה וְשָׂ֥א עֵינֶ֛יךָ יָ֧מָּה וְצָפֹ֛נָה וְתֵימָ֥נָה וּמִזְרָ֖חָה וּרְאֵ֣ה בְעֵינֶ֑יךָ כִּי־לֹ֥א תַעֲבֹ֖ר אֶת־הַיַּרְדֵּ֥ן הַזֶּֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2257,7 +2257,7 @@ And charge Joshua [concerning their contentiousness, their heresy, and their cav
 [https://torahapp.org/share/book/Deuteronomy/r/3:29](https://torahapp.org/share/book/Deuteronomy/r/3:29)
 
 
-וַנֵּ֣שֶׁב בַּגָּ֔יְא מ֖וּל בֵּ֥ית פְּעֽוֹר׃{פ}
+וַנֵּ֣שֶׁב בַּגָּ֔יְא מ֖וּל בֵּ֥ית פְּעֽוֹר׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2360,7 +2360,7 @@ But you who cleaved to the L-rd your G-d are all alive this day.
 [https://torahapp.org/share/book/Deuteronomy/r/4:5](https://torahapp.org/share/book/Deuteronomy/r/4:5)
 
 
-רְאֵ֣ה**׀** לִמַּ֣דְתִּי אֶתְכֶ֗ם חֻקִּים֙ וּמִשְׁפָּטִ֔ים כַּאֲשֶׁ֥ר צִוַּ֖נִי יְהֹוָ֣ה אֱלֹהָ֑י לַעֲשׂ֣וֹת כֵּ֔ן בְּקֶ֣רֶב הָאָ֔רֶץ אֲשֶׁ֥ר אַתֶּ֛ם בָּאִ֥ים שָׁ֖מָּה לְרִשְׁתָּֽהּ׃
+רְאֵ֣ה **׀** לִמַּ֣דְתִּי אֶתְכֶ֗ם חֻקִּים֙ וּמִשְׁפָּטִ֔ים כַּאֲשֶׁ֥ר צִוַּ֖נִי יְהֹוָ֣ה אֱלֹהָ֑י לַעֲשׂ֣וֹת כֵּ֔ן בְּקֶ֣רֶב הָאָ֔רֶץ אֲשֶׁ֥ר אַתֶּ֛ם בָּאִ֥ים שָׁ֖מָּה לְרִשְׁתָּֽהּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2740,7 +2740,7 @@ Take heed unto yourselves lest you forget the covenant of the L-rd your G-d that
 [https://torahapp.org/share/book/Deuteronomy/r/4:24](https://torahapp.org/share/book/Deuteronomy/r/4:24)
 
 
-כִּ֚י יְהֹוָ֣ה אֱלֹהֶ֔יךָ אֵ֥שׁ אֹכְלָ֖ה ה֑וּא אֵ֖ל קַנָּֽא׃{פ}
+כִּ֚י יְהֹוָ֣ה אֱלֹהֶ֔יךָ אֵ֥שׁ אֹכְלָ֖ה ה֑וּא אֵ֖ל קַנָּֽא׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2900,7 +2900,7 @@ For a G-d of mercy is the L-rd your G-d. He will not let go of you and He will n
 [https://torahapp.org/share/book/Deuteronomy/r/4:32](https://torahapp.org/share/book/Deuteronomy/r/4:32)
 
 
-כִּ֣י שְׁאַל־נָא֩ לְיָמִ֨ים רִֽאשֹׁנִ֜ים אֲשֶׁר־הָי֣וּ לְפָנֶ֗יךָ לְמִן־הַיּוֹם֙ אֲשֶׁר֩ בָּרָ֨א אֱלֹהִ֤ים׀אָדָם֙ עַל־הָאָ֔רֶץ וּלְמִקְצֵ֥ה הַשָּׁמַ֖יִם וְעַד־קְצֵ֣ה הַשָּׁמָ֑יִם הֲנִֽהְיָ֗ה כַּדָּבָ֤ר הַגָּדוֹל֙ הַזֶּ֔ה א֖וֹ הֲנִשְׁמַ֥ע כָּמֹֽהוּ׃
+כִּ֣י שְׁאַל־נָא֩ לְיָמִ֨ים רִֽאשֹׁנִ֜ים אֲשֶׁר־הָי֣וּ לְפָנֶ֗יךָ לְמִן־הַיּוֹם֙ אֲשֶׁר֩ בָּרָ֨א אֱלֹהִ֤ים ׀ אָדָם֙ עַל־הָאָ֔רֶץ וּלְמִקְצֵ֥ה הַשָּׁמַ֖יִם וְעַד־קְצֵ֣ה הַשָּׁמָ֑יִם הֲנִֽהְיָ֗ה כַּדָּבָ֤ר הַגָּדוֹל֙ הַזֶּ֔ה א֖וֹ הֲנִשְׁמַ֥ע כָּמֹֽהוּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2940,7 +2940,7 @@ Did ever people hear the voice of God speaking out of the midst of the fire, as 
 [https://torahapp.org/share/book/Deuteronomy/r/4:34](https://torahapp.org/share/book/Deuteronomy/r/4:34)
 
 
-א֣וֹ**׀** הֲנִסָּ֣ה אֱלֹהִ֗ים לָ֠ב֠וֹא לָקַ֨חַת ל֣וֹ גוֹי֮ מִקֶּ֣רֶב גּוֹי֒ בְּמַסֹּת֩ בְּאֹתֹ֨ת וּבְמוֹפְתִ֜ים וּבְמִלְחָמָ֗ה וּבְיָ֤ד חֲזָקָה֙ וּבִזְר֣וֹעַ נְטוּיָ֔ה וּבְמוֹרָאִ֖ים גְּדֹלִ֑ים כְּ֠כֹ֠ל אֲשֶׁר־עָשָׂ֨ה לָכֶ֜ם יְהֹוָ֧ה אֱלֹהֵיכֶ֛ם בְּמִצְרַ֖יִם לְעֵינֶֽיךָ׃
+א֣וֹ **׀** הֲנִסָּ֣ה אֱלֹהִ֗ים לָ֠ב֠וֹא לָקַ֨חַת ל֣וֹ גוֹי֮ מִקֶּ֣רֶב גּוֹי֒ בְּמַסֹּת֩ בְּאֹתֹ֨ת וּבְמוֹפְתִ֜ים וּבְמִלְחָמָ֗ה וּבְיָ֤ד חֲזָקָה֙ וּבִזְר֣וֹעַ נְטוּיָ֔ה וּבְמוֹרָאִ֖ים גְּדֹלִ֑ים כְּ֠כֹ֠ל אֲשֶׁר־עָשָׂ֨ה לָכֶ֜ם יְהֹוָ֧ה אֱלֹהֵיכֶ֛ם בְּמִצְרַ֖יִם לְעֵינֶֽיךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3060,7 +3060,7 @@ And you shall know this day, and you shall set it to your heart, that the L-rd, 
 [https://torahapp.org/share/book/Deuteronomy/r/4:40](https://torahapp.org/share/book/Deuteronomy/r/4:40)
 
 
-וְשָׁמַרְתָּ֞ אֶת־חֻקָּ֣יו וְאֶת־מִצְוֺתָ֗יו אֲשֶׁ֨ר אָנֹכִ֤י מְצַוְּךָ֙ הַיּ֔וֹם אֲשֶׁר֙ יִיטַ֣ב לְךָ֔ וּלְבָנֶ֖יךָ אַחֲרֶ֑יךָ וּלְמַ֨עַן תַּאֲרִ֤יךְ יָמִים֙ עַל־הָ֣אֲדָמָ֔ה אֲשֶׁ֨ר יְהֹוָ֧ה אֱלֹהֶ֛יךָ נֹתֵ֥ן לְךָ֖ כׇּל־הַיָּמִֽים׃{פ}
+וְשָׁמַרְתָּ֞ אֶת־חֻקָּ֣יו וְאֶת־מִצְוֺתָ֗יו אֲשֶׁ֨ר אָנֹכִ֤י מְצַוְּךָ֙ הַיּ֔וֹם אֲשֶׁר֙ יִיטַ֣ב לְךָ֔ וּלְבָנֶ֖יךָ אַחֲרֶ֑יךָ וּלְמַ֨עַן תַּאֲרִ֤יךְ יָמִים֙ עַל־הָ֣אֲדָמָ֔ה אֲשֶׁ֨ר יְהֹוָ֧ה אֱלֹהֶ֛יךָ נֹתֵ֥ן לְךָ֖ כׇּל־הַיָּמִֽים׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3200,7 +3200,7 @@ Beyond the Yarden, in the valley over against Bet-pe῾or, in the land of Siĥon
 [https://torahapp.org/share/book/Deuteronomy/r/4:47](https://torahapp.org/share/book/Deuteronomy/r/4:47)
 
 
-וַיִּֽירְשׁ֨וּ אֶת־אַרְצ֜וֹ וְאֶת־אֶ֣רֶץ**׀** ע֣וֹג מֶֽלֶךְ־הַבָּשָׁ֗ן שְׁנֵי֙ מַלְכֵ֣י הָֽאֱמֹרִ֔י אֲשֶׁ֖ר בְּעֵ֣בֶר הַיַּרְדֵּ֑ן מִזְרַ֖ח שָֽׁמֶשׁ׃
+וַיִּֽירְשׁ֨וּ אֶת־אַרְצ֜וֹ וְאֶת־אֶ֣רֶץ **׀** ע֣וֹג מֶֽלֶךְ־הַבָּשָׁ֗ן שְׁנֵי֙ מַלְכֵ֣י הָֽאֱמֹרִ֔י אֲשֶׁ֖ר בְּעֵ֣בֶר הַיַּרְדֵּ֑ן מִזְרַ֖ח שָֽׁמֶשׁ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3240,7 +3240,7 @@ From Aroer, which is by the bank of the stream of Arnon, until Mount Sion, which
 [https://torahapp.org/share/book/Deuteronomy/r/4:49](https://torahapp.org/share/book/Deuteronomy/r/4:49)
 
 
-וְכׇל־הָ֨עֲרָבָ֜ה עֵ֤בֶר הַיַּרְדֵּן֙ מִזְרָ֔חָה וְעַ֖ד יָ֣ם הָעֲרָבָ֑ה תַּ֖חַת אַשְׁדֹּ֥ת הַפִּסְגָּֽה׃{פ}
+וְכׇל־הָ֨עֲרָבָ֜ה עֵ֤בֶר הַיַּרְדֵּן֙ מִזְרָ֔חָה וְעַ֖ד יָ֣ם הָעֲרָבָ֑ה תַּ֖חַת אַשְׁדֹּ֥ת הַפִּסְגָּֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3323,7 +3323,7 @@ Not with our fathers [alone] did the L-rd make this covenant, but with us — we
 [https://torahapp.org/share/book/Deuteronomy/r/5:4](https://torahapp.org/share/book/Deuteronomy/r/5:4)
 
 
-פָּנִ֣ים**׀** בְּפָנִ֗ים דִּבֶּ֨ר יְהֹוָ֧ה עִמָּכֶ֛ם בָּהָ֖ר מִתּ֥וֹךְ הָאֵֽשׁ׃
+פָּנִ֣ים **׀** בְּפָנִ֗ים דִּבֶּ֨ר יְהֹוָ֧ה עִמָּכֶ֛ם בָּהָ֖ר מִתּ֥וֹךְ הָאֵֽשׁ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3343,7 +3343,7 @@ Face to face [and not through an intermediary (whom you might accuse of dissimul
 [https://torahapp.org/share/book/Deuteronomy/r/5:5](https://torahapp.org/share/book/Deuteronomy/r/5:5)
 
 
-אָ֠נֹכִ֠י עֹמֵ֨ד בֵּין־יְהֹוָ֤ה וּבֵֽינֵיכֶם֙ בָּעֵ֣ת הַהִ֔וא לְהַגִּ֥יד לָכֶ֖ם אֶת־דְּבַ֣ר יְהֹוָ֑ה כִּ֤י יְרֵאתֶם֙ מִפְּנֵ֣י הָאֵ֔שׁ וְלֹֽא־עֲלִיתֶ֥ם בָּהָ֖ר לֵאמֹֽר׃{ס}
+אָ֠נֹכִ֠י עֹמֵ֨ד בֵּין־יְהֹוָ֤ה וּבֵֽינֵיכֶם֙ בָּעֵ֣ת הַהִ֔וא לְהַגִּ֥יד לָכֶ֖ם אֶת־דְּבַ֣ר יְהֹוָ֑ה כִּ֤י יְרֵאתֶם֙ מִפְּנֵ֣י הָאֵ֔שׁ וְלֹֽא־עֲלִיתֶ֥ם בָּהָ֖ר לֵאמֹֽר׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3403,7 +3403,7 @@ There shall not be unto you gods of others before My presence [i.e., wherever I 
 [https://torahapp.org/share/book/Deuteronomy/r/5:8](https://torahapp.org/share/book/Deuteronomy/r/5:8)
 
 
-לֹֽ֣א־תַעֲשֶֽׂ֨ה־לְךָ֥֣ פֶ֣֙סֶל֙׀כׇּל־תְּמוּנָ֔֡ה אֲשֶׁ֤֣ר בַּשָּׁמַ֣֙יִם֙׀מִמַּ֔֡עַל וַאֲשֶׁ֥ר֩ בָּאָ֖֨רֶץ מִתָּ֑͏ַ֜חַת וַאֲשֶׁ֥ר בַּמַּ֖֣יִם**׀** מִתַּ֥֣חַת לָאָֽ֗רֶץ׃
+לֹֽ֣א־תַעֲשֶֽׂ֨ה־לְךָ֥֣ פֶ֣֙סֶל֙ ׀ כׇּל־תְּמוּנָ֔֡ה אֲשֶׁ֤֣ר בַּשָּׁמַ֣֙יִם֙ ׀ מִמַּ֔֡עַל וַאֲשֶׁ֥ר֩ בָּאָ֖֨רֶץ מִתָּ֑͏ַ֜חַת וַאֲשֶׁ֥ר בַּמַּ֖֣יִם **׀** מִתַּ֥֣חַת לָאָֽ֗רֶץ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3443,7 +3443,7 @@ You shall not bow down to them and you shall not serve them, for I am the L-rd y
 [https://torahapp.org/share/book/Deuteronomy/r/5:10](https://torahapp.org/share/book/Deuteronomy/r/5:10)
 
 
-וְעֹ֥֤שֶׂה חֶ֖֙סֶד֙ לַֽאֲלָפִ֑֔ים לְאֹהֲבַ֖י וּלְשֹׁמְרֵ֥י (מצותו) [מִצְוֺתָֽי]׃{ס}
+וְעֹ֥֤שֶׂה חֶ֖֙סֶד֙ לַֽאֲלָפִ֑֔ים לְאֹהֲבַ֖י וּלְשֹׁמְרֵ֥י (מצותו) [מִצְוֺתָֽי]׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3463,7 +3463,7 @@ And doing lovingkindness for thousands, for My lovers and the keepers of My mitz
 [https://torahapp.org/share/book/Deuteronomy/r/5:11](https://torahapp.org/share/book/Deuteronomy/r/5:11)
 
 
-לֹ֥א תִשָּׂ֛א אֶת־שֵֽׁם־יְהֹוָ֥ה אֱלֹהֶ֖יךָ לַשָּׁ֑וְא כִּ֣י לֹ֤א יְנַקֶּה֙ יְהֹוָ֔ה אֵ֛ת אֲשֶׁר־יִשָּׂ֥א אֶת־שְׁמ֖וֹ לַשָּֽׁוְא׃{ס}
+לֹ֥א תִשָּׂ֛א אֶת־שֵֽׁם־יְהֹוָ֥ה אֱלֹהֶ֖יךָ לַשָּׁ֑וְא כִּ֣י לֹ֤א יְנַקֶּה֙ יְהֹוָ֔ה אֵ֛ת אֲשֶׁר־יִשָּׂ֥א אֶת־שְׁמ֖וֹ לַשָּֽׁוְא׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3483,7 +3483,7 @@ You shall not take the name of the L-rd your G-d in vain, for the L-rd will not 
 [https://torahapp.org/share/book/Deuteronomy/r/5:12](https://torahapp.org/share/book/Deuteronomy/r/5:12)
 
 
-שָׁמ֛֣וֹר אֶת־י֥וֹם֩ הַשַּׁבָּ֖֨ת לְקַדְּשׁ֑֜וֹ כַּאֲשֶׁ֥ר צִוְּךָ֖֣**׀** יְהֹוָ֥֣ה אֱלֹהֶֽ֗יךָ׃
+שָׁמ֛֣וֹר אֶת־י֥וֹם֩ הַשַּׁבָּ֖֨ת לְקַדְּשׁ֑֜וֹ כַּאֲשֶׁ֥ר צִוְּךָ֖֣ **׀** יְהֹוָ֥֣ה אֱלֹהֶֽ֗יךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3523,7 +3523,7 @@ Six days shall you work, and you shall do all of your labor.
 [https://torahapp.org/share/book/Deuteronomy/r/5:14](https://torahapp.org/share/book/Deuteronomy/r/5:14)
 
 
-וְי֨וֹם֙ הַשְּׁבִיעִ֔֜י שַׁבָּ֖֣ת**׀** לַיהֹוָ֣ה אֱלֹהֶ֑֗יךָ לֹ֣א תַעֲשֶׂ֣ה כׇל־מְלָאכָ֡ה אַתָּ֣ה וּבִנְךָֽ־וּבִתֶּ֣ךָ וְעַבְדְּךָֽ־וַ֠אֲמָתֶ֠ךָ וְשׁוֹרְךָ֨ וַחֲמֹֽרְךָ֜ וְכׇל־בְּהֶמְתֶּ֗ךָ וְגֵֽרְךָ֙ אֲשֶׁ֣ר בִּשְׁעָרֶ֔יךָ לְמַ֗עַן יָנ֛וּחַ עַבְדְּךָ֥ וַאֲמָתְךָ֖ כָּמֽ֑וֹךָ׃
+וְי֨וֹם֙ הַשְּׁבִיעִ֔֜י שַׁבָּ֖֣ת **׀** לַיהֹוָ֣ה אֱלֹהֶ֑֗יךָ לֹ֣א תַעֲשֶׂ֣ה כׇל־מְלָאכָ֡ה אַתָּ֣ה וּבִנְךָֽ־וּבִתֶּ֣ךָ וְעַבְדְּךָֽ־וַ֠אֲמָתֶ֠ךָ וְשׁוֹרְךָ֨ וַחֲמֹֽרְךָ֜ וְכׇל־בְּהֶמְתֶּ֗ךָ וְגֵֽרְךָ֙ אֲשֶׁ֣ר בִּשְׁעָרֶ֔יךָ לְמַ֗עַן יָנ֛וּחַ עַבְדְּךָ֥ וַאֲמָתְךָ֖ כָּמֽ֑וֹךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3543,7 +3543,7 @@ And the seventh day is Sabbath to the L-rd your G-d. You shall not perform any l
 [https://torahapp.org/share/book/Deuteronomy/r/5:15](https://torahapp.org/share/book/Deuteronomy/r/5:15)
 
 
-וְזָכַרְתָּ֗֞ כִּ֣י־עֶ֤֥בֶד הָיִ֣֙יתָ֙**׀** בְּאֶ֣רֶץ מִצְרַ֔֗יִם וַיֹּצִ֨אֲךָ֜֩ יְהֹוָ֤֨ה אֱלֹהֶ֤֙יךָ֙ מִשָּׁ֔ם֙ בְּיָ֥֤ד חֲזָקָ֖ה֙ וּבִזְרֹ֣עַ נְטוּיָ֑֔ה עַל־כֵּ֗ן צִוְּךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ לַעֲשׂ֖וֹת אֶת־י֥וֹם הַשַּׁבָּֽת׃{ס}
+וְזָכַרְתָּ֗֞ כִּ֣י־עֶ֤֥בֶד הָיִ֣֙יתָ֙ **׀** בְּאֶ֣רֶץ מִצְרַ֔֗יִם וַיֹּצִ֨אֲךָ֜֩ יְהֹוָ֤֨ה אֱלֹהֶ֤֙יךָ֙ מִשָּׁ֔ם֙ בְּיָ֥֤ד חֲזָקָ֖ה֙ וּבִזְרֹ֣עַ נְטוּיָ֑֔ה עַל־כֵּ֗ן צִוְּךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ לַעֲשׂ֖וֹת אֶת־י֥וֹם הַשַּׁבָּֽת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3563,7 +3563,7 @@ And you shall remember that you were a slave in the land of Egypt, and that the 
 [https://torahapp.org/share/book/Deuteronomy/r/5:16](https://torahapp.org/share/book/Deuteronomy/r/5:16)
 
 
-כַּבֵּ֤ד אֶת־אָבִ֙יךָ֙ וְאֶת־אִמֶּ֔ךָ כַּאֲשֶׁ֥ר צִוְּךָ֖ יְהֹוָ֣ה אֱלֹהֶ֑יךָ לְמַ֣עַן**׀** יַאֲרִיכֻ֣ן יָמֶ֗יךָ וּלְמַ֙עַן֙ יִ֣יטַב לָ֔ךְ עַ֚ל הָֽאֲדָמָ֔ה אֲשֶׁר־יְהֹוָ֥ה אֱלֹהֶ֖יךָ נֹתֵ֥ן לָֽךְ׃{ס}
+כַּבֵּ֤ד אֶת־אָבִ֙יךָ֙ וְאֶת־אִמֶּ֔ךָ כַּאֲשֶׁ֥ר צִוְּךָ֖ יְהֹוָ֣ה אֱלֹהֶ֑יךָ לְמַ֣עַן **׀** יַאֲרִיכֻ֣ן יָמֶ֗יךָ וּלְמַ֙עַן֙ יִ֣יטַב לָ֔ךְ עַ֚ל הָֽאֲדָמָ֔ה אֲשֶׁר־יְהֹוָ֥ה אֱלֹהֶ֖יךָ נֹתֵ֥ן לָֽךְ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3583,7 +3583,7 @@ Honor your father and your mother, as the L-rd your G-d commanded you [in Marah 
 [https://torahapp.org/share/book/Deuteronomy/r/5:17](https://torahapp.org/share/book/Deuteronomy/r/5:17)
 
 
-לֹ֥֖א תִּֿרְצָ֖͏ֽח׃{ס}וְלֹ֣֖א תִּֿנְאָ֑͏ֽף׃{ס}וְלֹ֣֖א תִּֿגְנֹֽ֔ב׃{ס}וְלֹֽא־תַעֲנֶ֥ה בְרֵֽעֲךָ֖ עֵ֥ד שָֽׁוְא׃{ס}
+לֹ֥֖א תִּֿרְצָ֖͏ֽח׃ {ס} וְלֹ֣֖א תִּֿנְאָ֑͏ֽף׃ {ס} וְלֹ֣֖א תִּֿגְנֹֽ֔ב׃ {ס} וְלֹֽא־תַעֲנֶ֥ה בְרֵֽעֲךָ֖ עֵ֥ד שָֽׁוְא׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3603,7 +3603,7 @@ You shall not kill. And you shall not commit adultery. And you shall not steal. 
 [https://torahapp.org/share/book/Deuteronomy/r/5:18](https://torahapp.org/share/book/Deuteronomy/r/5:18)
 
 
-וְלֹ֥א תַחְמֹ֖ד אֵ֣שֶׁת רֵעֶ֑ךָ{ס}וְלֹ֨א תִתְאַוֶּ֜ה בֵּ֣ית רֵעֶ֗ךָ שָׂדֵ֜הוּ וְעַבְדּ֤וֹ וַאֲמָתוֹ֙ שׁוֹר֣וֹ וַחֲמֹר֔וֹ וְכֹ֖ל אֲשֶׁ֥ר לְרֵעֶֽךָ׃{ס}
+וְלֹ֥א תַחְמֹ֖ד אֵ֣שֶׁת רֵעֶ֑ךָ {ס} וְלֹ֨א תִתְאַוֶּ֜ה בֵּ֣ית רֵעֶ֗ךָ שָׂדֵ֜הוּ וְעַבְדּ֤וֹ וַאֲמָתוֹ֙ שׁוֹר֣וֹ וַחֲמֹר֔וֹ וְכֹ֖ל אֲשֶׁ֥ר לְרֵעֶֽךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3683,7 +3683,7 @@ And you said: Behold, the L-rd our G-d has shown us His glory and His greatness,
 [https://torahapp.org/share/book/Deuteronomy/r/5:22](https://torahapp.org/share/book/Deuteronomy/r/5:22)
 
 
-וְעַתָּה֙ לָ֣מָּה נָמ֔וּת כִּ֣י תֹֽאכְלֵ֔נוּ הָאֵ֥שׁ הַגְּדֹלָ֖ה הַזֹּ֑את אִם־יֹסְפִ֣ים**׀** אֲנַ֗חְנוּ לִ֠שְׁמֹ֠עַ אֶת־ק֨וֹל יְהֹוָ֧ה אֱלֹהֵ֛ינוּ ע֖וֹד וָמָֽתְנוּ׃
+וְעַתָּה֙ לָ֣מָּה נָמ֔וּת כִּ֣י תֹֽאכְלֵ֔נוּ הָאֵ֥שׁ הַגְּדֹלָ֖ה הַזֹּ֑את אִם־יֹסְפִ֣ים **׀** אֲנַ֗חְנוּ לִ֠שְׁמֹ֠עַ אֶת־ק֨וֹל יְהֹוָ֧ה אֱלֹהֵ֛ינוּ ע֖וֹד וָמָֽתְנוּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3723,7 +3723,7 @@ For who is there of all flesh who heard the voice of the living G-d speaking fro
 [https://torahapp.org/share/book/Deuteronomy/r/5:24](https://torahapp.org/share/book/Deuteronomy/r/5:24)
 
 
-קְרַ֤ב אַתָּה֙ וּֽשְׁמָ֔ע אֵ֛ת כׇּל־אֲשֶׁ֥ר יֹאמַ֖ר יְהֹוָ֣ה אֱלֹהֵ֑ינוּ וְאַ֣תְּ**׀** תְּדַבֵּ֣ר אֵלֵ֗ינוּ אֵת֩ כׇּל־אֲשֶׁ֨ר יְדַבֵּ֜ר יְהֹוָ֧ה אֱלֹהֵ֛ינוּ אֵלֶ֖יךָ וְשָׁמַ֥עְנוּ וְעָשִֽׂינוּ׃
+קְרַ֤ב אַתָּה֙ וּֽשְׁמָ֔ע אֵ֛ת כׇּל־אֲשֶׁ֥ר יֹאמַ֖ר יְהֹוָ֣ה אֱלֹהֵ֑ינוּ וְאַ֣תְּ **׀** תְּדַבֵּ֣ר אֵלֵ֗ינוּ אֵת֩ כׇּל־אֲשֶׁ֨ר יְדַבֵּ֜ר יְהֹוָ֧ה אֱלֹהֵ֛ינוּ אֵלֶ֖יךָ וְשָׁמַ֥עְנוּ וְעָשִֽׂינוּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3907,7 +3907,7 @@ So that you fear the L‑rd your G‑d to keep all of His statutes and His mitzv
 [https://torahapp.org/share/book/Deuteronomy/r/6:3](https://torahapp.org/share/book/Deuteronomy/r/6:3)
 
 
-וְשָׁמַעְתָּ֤ יִשְׂרָאֵל֙ וְשָׁמַרְתָּ֣ לַעֲשׂ֔וֹת אֲשֶׁר֙ יִיטַ֣ב לְךָ֔ וַאֲשֶׁ֥ר תִּרְבּ֖וּן מְאֹ֑ד כַּאֲשֶׁר֩ דִּבֶּ֨ר יְהֹוָ֜ה אֱלֹהֵ֤י אֲבֹתֶ֙יךָ֙ לָ֔ךְ אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָֽשׁ׃{פ}
+וְשָׁמַעְתָּ֤ יִשְׂרָאֵל֙ וְשָׁמַרְתָּ֣ לַעֲשׂ֔וֹת אֲשֶׁר֙ יִיטַ֣ב לְךָ֔ וַאֲשֶׁ֥ר תִּרְבּ֖וּן מְאֹ֑ד כַּאֲשֶׁר֩ דִּבֶּ֨ר יְהֹוָ֜ה אֱלֹהֵ֤י אֲבֹתֶ֙יךָ֙ לָ֔ךְ אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָֽשׁ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3927,7 +3927,7 @@ And you shall hear, Israel, and you shall observe to do, so that it be good for 
 [https://torahapp.org/share/book/Deuteronomy/r/6:4](https://torahapp.org/share/book/Deuteronomy/r/6:4)
 
 
-שְׁמַ֖ע יִשְׂרָאֵ֑ל יְהֹוָ֥ה אֱלֹהֵ֖ינוּ יְהֹוָ֥ה׀אֶחָֽד׃
+שְׁמַ֖ע יִשְׂרָאֵ֑ל יְהֹוָ֥ה אֱלֹהֵ֖ינוּ יְהֹוָ֥ה ׀ אֶחָֽד׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4027,7 +4027,7 @@ And you shall bind them as a sign upon your hand [(the arm phylactery)], and the
 [https://torahapp.org/share/book/Deuteronomy/r/6:9](https://torahapp.org/share/book/Deuteronomy/r/6:9)
 
 
-וּכְתַבְתָּ֛ם עַל־מְזֻז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃{ס}
+וּכְתַבְתָּ֛ם עַל־מְזֻז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4047,7 +4047,7 @@ And you shall write them on the doorposts (mezuzoth) of your house ["mezuzoth" i
 [https://torahapp.org/share/book/Deuteronomy/r/6:10](https://torahapp.org/share/book/Deuteronomy/r/6:10)
 
 
-וְהָיָ֞ה כִּ֥י יְבִיאֲךָ֣**׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ אֶל־הָאָ֜רֶץ אֲשֶׁ֨ר נִשְׁבַּ֧ע לַאֲבֹתֶ֛יךָ לְאַבְרָהָ֛ם לְיִצְחָ֥ק וּֽלְיַעֲקֹ֖ב לָ֣תֶת לָ֑ךְ עָרִ֛ים גְּדֹלֹ֥ת וְטֹבֹ֖ת אֲשֶׁ֥ר לֹא־בָנִֽיתָ׃
+וְהָיָ֞ה כִּ֥י יְבִיאֲךָ֣ **׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ אֶל־הָאָ֜רֶץ אֲשֶׁ֨ר נִשְׁבַּ֧ע לַאֲבֹתֶ֛יךָ לְאַבְרָהָ֛ם לְיִצְחָ֥ק וּֽלְיַעֲקֹ֖ב לָ֣תֶת לָ֑ךְ עָרִ֛ים גְּדֹלֹ֥ת וְטֹבֹ֖ת אֲשֶׁ֥ר לֹא־בָנִֽיתָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4148,7 +4148,7 @@ Do not follow after other gods, of the gods of the peoples that are around you [
 [https://torahapp.org/share/book/Deuteronomy/r/6:15](https://torahapp.org/share/book/Deuteronomy/r/6:15)
 
 
-כִּ֣י אֵ֥ל קַנָּ֛א יְהֹוָ֥ה אֱלֹהֶ֖יךָ בְּקִרְבֶּ֑ךָ פֶּן־יֶ֠חֱרֶ֠ה אַף־יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ בָּ֔ךְ וְהִשְׁמִ֣ידְךָ֔ מֵעַ֖ל פְּנֵ֥י הָאֲדָמָֽה׃{ס}
+כִּ֣י אֵ֥ל קַנָּ֛א יְהֹוָ֥ה אֱלֹהֶ֖יךָ בְּקִרְבֶּ֑ךָ פֶּן־יֶ֠חֱרֶ֠ה אַף־יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ בָּ֔ךְ וְהִשְׁמִ֣ידְךָ֔ מֵעַ֖ל פְּנֵ֥י הָאֲדָמָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4228,7 +4228,7 @@ And you shall do what is just and what is good in the eyes of the L‑rd [i.e., 
 [https://torahapp.org/share/book/Deuteronomy/r/6:19](https://torahapp.org/share/book/Deuteronomy/r/6:19)
 
 
-לַהֲדֹ֥ף אֶת־כׇּל־אֹיְבֶ֖יךָ מִפָּנֶ֑יךָ כַּאֲשֶׁ֖ר דִּבֶּ֥ר יְהֹוָֽה׃{ס}
+לַהֲדֹ֥ף אֶת־כׇּל־אֹיְבֶ֖יךָ מִפָּנֶ֑יךָ כַּאֲשֶׁ֖ר דִּבֶּ֥ר יְהֹוָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4288,7 +4288,7 @@ Then you shall say to your son: We were slaves to Pharaoh in Egypt, and the L‑
 [https://torahapp.org/share/book/Deuteronomy/r/6:22](https://torahapp.org/share/book/Deuteronomy/r/6:22)
 
 
-וַיִּתֵּ֣ן יְהֹוָ֡ה אוֹתֹ֣ת וּ֠מֹפְתִ֠ים גְּדֹלִ֨ים וְרָעִ֧ים׀בְּמִצְרַ֛יִם בְּפַרְעֹ֥ה וּבְכׇל־בֵּית֖וֹ לְעֵינֵֽינוּ׃
+וַיִּתֵּ֣ן יְהֹוָ֡ה אוֹתֹ֣ת וּ֠מֹפְתִ֠ים גְּדֹלִ֨ים וְרָעִ֧ים ׀ בְּמִצְרַ֛יִם בְּפַרְעֹ֥ה וּבְכׇל־בֵּית֖וֹ לְעֵינֵֽינוּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4348,7 +4348,7 @@ And the L‑rd commanded us to do all of these statutes to fear the L‑rd our G
 [https://torahapp.org/share/book/Deuteronomy/r/6:25](https://torahapp.org/share/book/Deuteronomy/r/6:25)
 
 
-וּצְדָקָ֖ה תִּֽהְיֶה־לָּ֑נוּ כִּֽי־נִשְׁמֹ֨ר לַעֲשׂ֜וֹת אֶת־כׇּל־הַמִּצְוָ֣ה הַזֹּ֗את לִפְנֵ֛י יְהֹוָ֥ה אֱלֹהֵ֖ינוּ כַּאֲשֶׁ֥ר צִוָּֽנוּ׃{ס}
+וּצְדָקָ֖ה תִּֽהְיֶה־לָּ֑נוּ כִּֽי־נִשְׁמֹ֨ר לַעֲשׂ֜וֹת אֶת־כׇּל־הַמִּצְוָ֣ה הַזֹּ֗את לִפְנֵ֛י יְהֹוָ֥ה אֱלֹהֵ֖ינוּ כַּאֲשֶׁ֥ר צִוָּֽנוּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4371,7 +4371,7 @@ And it shall be [accounted] righteousness to us if we observe to do all of this 
 [https://torahapp.org/share/book/Deuteronomy/r/7:1](https://torahapp.org/share/book/Deuteronomy/r/7:1)
 
 
-כִּ֤י יְבִֽיאֲךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ אֶל־הָאָ֕רֶץ אֲשֶׁר־אַתָּ֥ה בָא־שָׁ֖מָּה לְרִשְׁתָּ֑הּ וְנָשַׁ֣ל גּֽוֹיִם־רַבִּ֣ים׀מִפָּנֶ֡יךָ הַֽחִתִּי֩ וְהַגִּרְגָּשִׁ֨י וְהָאֱמֹרִ֜י וְהַכְּנַעֲנִ֣י וְהַפְּרִזִּ֗י וְהַֽחִוִּי֙ וְהַיְבוּסִ֔י שִׁבְעָ֣ה גוֹיִ֔ם רַבִּ֥ים וַעֲצוּמִ֖ים מִמֶּֽךָּ׃
+כִּ֤י יְבִֽיאֲךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ אֶל־הָאָ֕רֶץ אֲשֶׁר־אַתָּ֥ה בָא־שָׁ֖מָּה לְרִשְׁתָּ֑הּ וְנָשַׁ֣ל גּֽוֹיִם־רַבִּ֣ים ׀ מִפָּנֶ֡יךָ הַֽחִתִּי֩ וְהַגִּרְגָּשִׁ֨י וְהָאֱמֹרִ֜י וְהַכְּנַעֲנִ֣י וְהַפְּרִזִּ֗י וְהַֽחִוִּי֙ וְהַיְבוּסִ֔י שִׁבְעָ֣ה גוֹיִ֔ם רַבִּ֥ים וַעֲצוּמִ֖ים מִמֶּֽךָּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4471,7 +4471,7 @@ But thus shall you do to them: Their [built-up] altars shall you destroy, and th
 [https://torahapp.org/share/book/Deuteronomy/r/7:6](https://torahapp.org/share/book/Deuteronomy/r/7:6)
 
 
-כִּ֣י עַ֤ם קָדוֹשׁ֙ אַתָּ֔ה לַיהֹוָ֖ה אֱלֹהֶ֑יךָ בְּךָ֞ בָּחַ֣ר**׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ לִהְי֥וֹת לוֹ֙ לְעַ֣ם סְגֻלָּ֔ה מִכֹּל֙ הָֽעַמִּ֔ים אֲשֶׁ֖ר עַל־פְּנֵ֥י הָאֲדָמָֽה׃
+כִּ֣י עַ֤ם קָדוֹשׁ֙ אַתָּ֔ה לַיהֹוָ֖ה אֱלֹהֶ֑יךָ בְּךָ֞ בָּחַ֣ר **׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ לִהְי֥וֹת לוֹ֙ לְעַ֣ם סְגֻלָּ֔ה מִכֹּל֙ הָֽעַמִּ֔ים אֲשֶׁ֖ר עַל־פְּנֵ֥י הָאֲדָמָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4571,7 +4571,7 @@ And He pays His haters to his face [He pays him the recompense for his good, in 
 [https://torahapp.org/share/book/Deuteronomy/r/7:11](https://torahapp.org/share/book/Deuteronomy/r/7:11)
 
 
-וְשָׁמַרְתָּ֨ אֶת־הַמִּצְוָ֜ה וְאֶת־הַֽחֻקִּ֣ים וְאֶת־הַמִּשְׁפָּטִ֗ים אֲשֶׁ֨ר אָנֹכִ֧י מְצַוְּךָ֛ הַיּ֖וֹם לַעֲשׂוֹתָֽם׃{פ}
+וְשָׁמַרְתָּ֨ אֶת־הַמִּצְוָ֜ה וְאֶת־הַֽחֻקִּ֣ים וְאֶת־הַמִּשְׁפָּטִ֗ים אֲשֶׁ֨ר אָנֹכִ֧י מְצַוְּךָ֛ הַיּ֖וֹם לַעֲשׂוֹתָֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4591,7 +4591,7 @@ And you shall keep the mitzvah and the statutes and the judgments which I comman
 [https://torahapp.org/share/book/Deuteronomy/r/7:12](https://torahapp.org/share/book/Deuteronomy/r/7:12)
 
 
-וְהָיָ֣ה**׀** עֵ֣קֶב תִּשְׁמְע֗וּן אֵ֤ת הַמִּשְׁפָּטִים֙ הָאֵ֔לֶּה וּשְׁמַרְתֶּ֥ם וַעֲשִׂיתֶ֖ם אֹתָ֑ם וְשָׁמַר֩ יְהֹוָ֨ה אֱלֹהֶ֜יךָ לְךָ֗ אֶֽת־הַבְּרִית֙ וְאֶת־הַחֶ֔סֶד אֲשֶׁ֥ר נִשְׁבַּ֖ע לַאֲבֹתֶֽיךָ׃
+וְהָיָ֣ה **׀** עֵ֣קֶב תִּשְׁמְע֗וּן אֵ֤ת הַמִּשְׁפָּטִים֙ הָאֵ֔לֶּה וּשְׁמַרְתֶּ֥ם וַעֲשִׂיתֶ֖ם אֹתָ֑ם וְשָׁמַר֩ יְהֹוָ֨ה אֱלֹהֶ֜יךָ לְךָ֗ אֶֽת־הַבְּרִית֙ וְאֶת־הַחֶ֔סֶד אֲשֶׁ֥ר נִשְׁבַּ֖ע לַאֲבֹתֶֽיךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4671,7 +4671,7 @@ And the L-rd shall remove from you every ill. And all the sore travails of Egypt
 [https://torahapp.org/share/book/Deuteronomy/r/7:16](https://torahapp.org/share/book/Deuteronomy/r/7:16)
 
 
-וְאָכַלְתָּ֣ אֶת־כׇּל־הָֽעַמִּ֗ים אֲשֶׁ֨ר יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ נֹתֵ֣ן לָ֔ךְ לֹא־תָח֥וֹס עֵֽינְךָ֖ עֲלֵיהֶ֑ם וְלֹ֤א תַעֲבֹד֙ אֶת־אֱלֹ֣הֵיהֶ֔ם כִּֽי־מוֹקֵ֥שׁ ה֖וּא לָֽךְ׃{ס}
+וְאָכַלְתָּ֣ אֶת־כׇּל־הָֽעַמִּ֗ים אֲשֶׁ֨ר יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ נֹתֵ֣ן לָ֔ךְ לֹא־תָח֥וֹס עֵֽינְךָ֖ עֲלֵיהֶ֑ם וְלֹ֤א תַעֲבֹד֙ אֶת־אֱלֹ֣הֵיהֶ֔ם כִּֽי־מוֹקֵ֥שׁ ה֖וּא לָֽךְ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4871,7 +4871,7 @@ The graven images of their gods shall you burn in fire. You shall not covet the 
 [https://torahapp.org/share/book/Deuteronomy/r/7:26](https://torahapp.org/share/book/Deuteronomy/r/7:26)
 
 
-וְלֹא־תָבִ֤יא תֽוֹעֵבָה֙ אֶל־בֵּיתֶ֔ךָ וְהָיִ֥יתָ חֵ֖רֶם כָּמֹ֑הוּ שַׁקֵּ֧ץ׀תְּשַׁקְּצֶ֛נּוּ וְתַעֵ֥ב׀תְּֽתַעֲבֶ֖נּוּ כִּי־חֵ֥רֶם הֽוּא׃{פ}
+וְלֹא־תָבִ֤יא תֽוֹעֵבָה֙ אֶל־בֵּיתֶ֔ךָ וְהָיִ֥יתָ חֵ֖רֶם כָּמֹ֑הוּ שַׁקֵּ֧ץ ׀ תְּשַׁקְּצֶ֛נּוּ וְתַעֵ֥ב ׀ תְּֽתַעֲבֶ֖נּוּ כִּי־חֵ֥רֶם הֽוּא׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5175,7 +5175,7 @@ And your heart be lifted and you forget the L-rd your G-d who took you out of th
 [https://torahapp.org/share/book/Deuteronomy/r/8:15](https://torahapp.org/share/book/Deuteronomy/r/8:15)
 
 
-הַמּוֹלִ֨יכְךָ֜ בַּמִּדְבָּ֣ר**׀** הַגָּדֹ֣ל וְהַנּוֹרָ֗א נָחָ֤שׁ׀שָׂרָף֙ וְעַקְרָ֔ב וְצִמָּא֖וֹן אֲשֶׁ֣ר אֵֽין־מָ֑יִם הַמּוֹצִ֤יא לְךָ֙ מַ֔יִם מִצּ֖וּר הַֽחַלָּמִֽישׁ׃
+הַמּוֹלִ֨יכְךָ֜ בַּמִּדְבָּ֣ר **׀** הַגָּדֹ֣ל וְהַנּוֹרָ֗א נָחָ֤שׁ ׀ שָׂרָף֙ וְעַקְרָ֔ב וְצִמָּא֖וֹן אֲשֶׁ֣ר אֵֽין־מָ֑יִם הַמּוֹצִ֤יא לְךָ֙ מַ֔יִם מִצּ֖וּר הַֽחַלָּמִֽישׁ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5235,7 +5235,7 @@ And you say in your heart: My strength and the might of my hand have wrought thi
 [https://torahapp.org/share/book/Deuteronomy/r/8:18](https://torahapp.org/share/book/Deuteronomy/r/8:18)
 
 
-וְזָֽכַרְתָּ֙ אֶת־יְהֹוָ֣ה אֱלֹהֶ֔יךָ כִּ֣י ה֗וּא הַנֹּתֵ֥ן לְךָ֛ כֹּ֖חַ לַעֲשׂ֣וֹת חָ֑יִל לְמַ֨עַן הָקִ֧ים אֶת־בְּרִית֛וֹ אֲשֶׁר־נִשְׁבַּ֥ע לַאֲבֹתֶ֖יךָ כַּיּ֥וֹם הַזֶּֽה׃{פ}
+וְזָֽכַרְתָּ֙ אֶת־יְהֹוָ֣ה אֱלֹהֶ֔יךָ כִּ֣י ה֗וּא הַנֹּתֵ֥ן לְךָ֛ כֹּ֖חַ לַעֲשׂ֣וֹת חָ֑יִל לְמַ֨עַן הָקִ֧ים אֶת־בְּרִית֛וֹ אֲשֶׁר־נִשְׁבַּ֥ע לַאֲבֹתֶ֖יךָ כַּיּ֥וֹם הַזֶּֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5275,7 +5275,7 @@ And it shall be, if you forget the L-rd your G-d and walk after other gods and s
 [https://torahapp.org/share/book/Deuteronomy/r/8:20](https://torahapp.org/share/book/Deuteronomy/r/8:20)
 
 
-כַּגּוֹיִ֗ם אֲשֶׁ֤ר יְהֹוָה֙ מַאֲבִ֣יד מִפְּנֵיכֶ֔ם כֵּ֖ן תֹּאבֵד֑וּן עֵ֚קֶב לֹ֣א תִשְׁמְע֔וּן בְּק֖וֹל יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃{פ}
+כַּגּוֹיִ֗ם אֲשֶׁ֤ר יְהֹוָה֙ מַאֲבִ֣יד מִפְּנֵיכֶ֔ם כֵּ֖ן תֹּאבֵד֑וּן עֵ֚קֶב לֹ֣א תִשְׁמְע֔וּן בְּק֖וֹל יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5358,7 +5358,7 @@ And you shall know this day that the L-rd your G-d — He crosses over before yo
 [https://torahapp.org/share/book/Deuteronomy/r/9:4](https://torahapp.org/share/book/Deuteronomy/r/9:4)
 
 
-אַל־תֹּאמַ֣ר בִּלְבָבְךָ֗ בַּהֲדֹ֣ף יְהֹוָה֩ אֱלֹהֶ֨יךָ אֹתָ֥ם׀מִלְּפָנֶ֘יךָ֮ לֵאמֹר֒ בְּצִדְקָתִי֙ הֱבִיאַ֣נִי יְהֹוָ֔ה לָרֶ֖שֶׁת אֶת־הָאָ֣רֶץ הַזֹּ֑את וּבְרִשְׁעַת֙ הַגּוֹיִ֣ם הָאֵ֔לֶּה יְהֹוָ֖ה מוֹרִישָׁ֥ם מִפָּנֶֽיךָ׃
+אַל־תֹּאמַ֣ר בִּלְבָבְךָ֗ בַּהֲדֹ֣ף יְהֹוָה֩ אֱלֹהֶ֨יךָ אֹתָ֥ם ׀ מִלְּפָנֶ֘יךָ֮ לֵאמֹר֒ בְּצִדְקָתִי֙ הֱבִיאַ֣נִי יְהֹוָ֔ה לָרֶ֖שֶׁת אֶת־הָאָ֣רֶץ הַזֹּ֑את וּבְרִשְׁעַת֙ הַגּוֹיִ֣ם הָאֵ֔לֶּה יְהֹוָ֖ה מוֹרִישָׁ֥ם מִפָּנֶֽיךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5378,7 +5378,7 @@ Do not say in your heart, when the L-rd your G-d thrusts them from before you: I
 [https://torahapp.org/share/book/Deuteronomy/r/9:5](https://torahapp.org/share/book/Deuteronomy/r/9:5)
 
 
-לֹ֣א בְצִדְקָתְךָ֗ וּבְיֹ֙שֶׁר֙ לְבָ֣בְךָ֔ אַתָּ֥ה בָ֖א לָרֶ֣שֶׁת אֶת־אַרְצָ֑ם כִּ֞י בְּרִשְׁעַ֣ת**׀** הַגּוֹיִ֣ם הָאֵ֗לֶּה יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ מוֹרִישָׁ֣ם מִפָּנֶ֔יךָ וּלְמַ֜עַן הָקִ֣ים אֶת־הַדָּבָ֗ר אֲשֶׁ֨ר נִשְׁבַּ֤ע יְהֹוָה֙ לַאֲבֹתֶ֔יךָ לְאַבְרָהָ֥ם לְיִצְחָ֖ק וּֽלְיַעֲקֹֽב׃
+לֹ֣א בְצִדְקָתְךָ֗ וּבְיֹ֙שֶׁר֙ לְבָ֣בְךָ֔ אַתָּ֥ה בָ֖א לָרֶ֣שֶׁת אֶת־אַרְצָ֑ם כִּ֞י בְּרִשְׁעַ֣ת **׀** הַגּוֹיִ֣ם הָאֵ֗לֶּה יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ מוֹרִישָׁ֣ם מִפָּנֶ֔יךָ וּלְמַ֜עַן הָקִ֣ים אֶת־הַדָּבָ֗ר אֲשֶׁ֨ר נִשְׁבַּ֤ע יְהֹוָה֙ לַאֲבֹתֶ֔יךָ לְאַבְרָהָ֥ם לְיִצְחָ֖ק וּֽלְיַעֲקֹֽב׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5418,7 +5418,7 @@ And you shall know that it is not in your righteousness that the L-rd your G-d g
 [https://torahapp.org/share/book/Deuteronomy/r/9:7](https://torahapp.org/share/book/Deuteronomy/r/9:7)
 
 
-זְכֹר֙ אַל־תִּשְׁכַּ֔ח אֵ֧ת אֲשֶׁר־הִקְצַ֛פְתָּ אֶת־יְהֹוָ֥ה אֱלֹהֶ֖יךָ בַּמִּדְבָּ֑ר לְמִן־הַיּ֞וֹם אֲשֶׁר־יָצָ֣אתָ**׀** מֵאֶ֣רֶץ מִצְרַ֗יִם עַד־בֹּֽאֲכֶם֙ עַד־הַמָּק֣וֹם הַזֶּ֔ה מַמְרִ֥ים הֱיִיתֶ֖ם עִם־יְהֹוָֽה׃
+זְכֹר֙ אַל־תִּשְׁכַּ֔ח אֵ֧ת אֲשֶׁר־הִקְצַ֛פְתָּ אֶת־יְהֹוָ֥ה אֱלֹהֶ֖יךָ בַּמִּדְבָּ֑ר לְמִן־הַיּ֞וֹם אֲשֶׁר־יָצָ֣אתָ **׀** מֵאֶ֣רֶץ מִצְרַ֗יִם עַד־בֹּֽאֲכֶם֙ עַד־הַמָּק֣וֹם הַזֶּ֔ה מַמְרִ֥ים הֱיִיתֶ֖ם עִם־יְהֹוָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5699,7 +5699,7 @@ And against Aaron was the L-rd extremely wroth, [(for having heeded them)], to d
 [https://torahapp.org/share/book/Deuteronomy/r/9:21](https://torahapp.org/share/book/Deuteronomy/r/9:21)
 
 
-וְֽאֶת־חַטַּאתְכֶ֞ם אֲשֶׁר־עֲשִׂיתֶ֣ם אֶת־הָעֵ֗גֶל לָקַ֘חְתִּי֮ וָאֶשְׂרֹ֣ף אֹת֣וֹ׀בָּאֵשׁ֒ וָאֶכֹּ֨ת אֹת֤וֹ טָחוֹן֙ הֵיטֵ֔ב עַ֥ד אֲשֶׁר־דַּ֖ק לְעָפָ֑ר וָֽאַשְׁלִךְ֙ אֶת־עֲפָר֔וֹ אֶל־הַנַּ֖חַל הַיֹּרֵ֥ד מִן־הָהָֽר׃
+וְֽאֶת־חַטַּאתְכֶ֞ם אֲשֶׁר־עֲשִׂיתֶ֣ם אֶת־הָעֵ֗גֶל לָקַ֘חְתִּי֮ וָאֶשְׂרֹ֣ף אֹת֣וֹ ׀ בָּאֵשׁ֒ וָאֶכֹּ֨ת אֹת֤וֹ טָחוֹן֙ הֵיטֵ֔ב עַ֥ד אֲשֶׁר־דַּ֖ק לְעָפָ֑ר וָֽאַשְׁלִךְ֙ אֶת־עֲפָר֔וֹ אֶל־הַנַּ֖חַל הַיֹּרֵ֥ד מִן־הָהָֽר׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5860,7 +5860,7 @@ Lest they [the people of] the land whence you brought us forth say: Because the 
 [https://torahapp.org/share/book/Deuteronomy/r/9:29](https://torahapp.org/share/book/Deuteronomy/r/9:29)
 
 
-וְהֵ֥ם עַמְּךָ֖ וְנַחֲלָתֶ֑ךָ אֲשֶׁ֤ר הוֹצֵ֙אתָ֙ בְּכֹחֲךָ֣ הַגָּדֹ֔ל וּבִֽזְרֹעֲךָ֖ הַנְּטוּיָֽה׃{פ}
+וְהֵ֥ם עַמְּךָ֖ וְנַחֲלָתֶ֑ךָ אֲשֶׁ֤ר הוֹצֵ֙אתָ֙ בְּכֹחֲךָ֣ הַגָּדֹ֔ל וּבִֽזְרֹעֲךָ֖ הַנְּטוּיָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6083,7 +6083,7 @@ And I stood on the mountain [to receive the second tablets] as (I did) the first
 [https://torahapp.org/share/book/Deuteronomy/r/10:11](https://torahapp.org/share/book/Deuteronomy/r/10:11)
 
 
-וַיֹּ֤אמֶר יְהֹוָה֙ אֵלַ֔י ק֛וּם לֵ֥ךְ לְמַסַּ֖ע לִפְנֵ֣י הָעָ֑ם וְיָבֹ֙אוּ֙ וְיִֽירְשׁ֣וּ אֶת־הָאָ֔רֶץ אֲשֶׁר־נִשְׁבַּ֥עְתִּי לַאֲבֹתָ֖ם לָתֵ֥ת לָהֶֽם׃{פ}
+וַיֹּ֤אמֶר יְהֹוָה֙ אֵלַ֔י ק֛וּם לֵ֥ךְ לְמַסַּ֖ע לִפְנֵ֣י הָעָ֑ם וְיָבֹ֙אוּ֙ וְיִֽירְשׁ֣וּ אֶת־הָאָ֔רֶץ אֲשֶׁר־נִשְׁבַּ֥עְתִּי לַאֲבֹתָ֖ם לָתֵ֥ת לָהֶֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6346,7 +6346,7 @@ And you shall love the L-rd your G-d, and you shall keep His keeping and His sta
 [https://torahapp.org/share/book/Deuteronomy/r/11:2](https://torahapp.org/share/book/Deuteronomy/r/11:2)
 
 
-וִֽידַעְתֶּם֮ הַיּוֹם֒ כִּ֣י**׀** לֹ֣א אֶת־בְּנֵיכֶ֗ם אֲשֶׁ֤ר לֹֽא־יָדְעוּ֙ וַאֲשֶׁ֣ר לֹא־רָא֔וּ אֶת־מוּסַ֖ר יְהֹוָ֣ה אֱלֹהֵיכֶ֑ם אֶת־גׇּדְל֕וֹ אֶת־יָדוֹ֙ הַחֲזָקָ֔ה וּזְרֹע֖וֹ הַנְּטוּיָֽה׃
+וִֽידַעְתֶּם֮ הַיּוֹם֒ כִּ֣י **׀** לֹ֣א אֶת־בְּנֵיכֶ֗ם אֲשֶׁ֤ר לֹֽא־יָדְעוּ֙ וַאֲשֶׁ֣ר לֹא־רָא֔וּ אֶת־מוּסַ֖ר יְהֹוָ֣ה אֱלֹהֵיכֶ֑ם אֶת־גׇּדְל֕וֹ אֶת־יָדוֹ֙ הַחֲזָקָ֔ה וּזְרֹע֖וֹ הַנְּטוּיָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6486,7 +6486,7 @@ And you shall keep the entire mitzvah that I command you this day, so that you b
 [https://torahapp.org/share/book/Deuteronomy/r/11:9](https://torahapp.org/share/book/Deuteronomy/r/11:9)
 
 
-וּלְמַ֨עַן תַּאֲרִ֤יכוּ יָמִים֙ עַל־הָ֣אֲדָמָ֔ה אֲשֶׁר֩ נִשְׁבַּ֨ע יְהֹוָ֧ה לַאֲבֹתֵיכֶ֛ם לָתֵ֥ת לָהֶ֖ם וּלְזַרְעָ֑ם אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָֽשׁ׃{ס}
+וּלְמַ֨עַן תַּאֲרִ֤יכוּ יָמִים֙ עַל־הָ֣אֲדָמָ֔ה אֲשֶׁר֩ נִשְׁבַּ֨ע יְהֹוָ֧ה לַאֲבֹתֵיכֶ֛ם לָתֵ֥ת לָהֶ֖ם וּלְזַרְעָ֑ם אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָֽשׁ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6546,7 +6546,7 @@ But the land whither you are crossing to inherit it is a land of mountains and p
 [https://torahapp.org/share/book/Deuteronomy/r/11:12](https://torahapp.org/share/book/Deuteronomy/r/11:12)
 
 
-אֶ֕רֶץ אֲשֶׁר־יְהֹוָ֥ה אֱלֹהֶ֖יךָ דֹּרֵ֣שׁ אֹתָ֑הּ תָּמִ֗יד עֵינֵ֨י יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ בָּ֔הּ מֵֽרֵשִׁית֙ הַשָּׁנָ֔ה וְעַ֖ד אַחֲרִ֥ית שָׁנָֽה׃{ס}
+אֶ֕רֶץ אֲשֶׁר־יְהֹוָ֥ה אֱלֹהֶ֖יךָ דֹּרֵ֣שׁ אֹתָ֑הּ תָּמִ֗יד עֵינֵ֨י יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ בָּ֔הּ מֵֽרֵשִׁית֙ הַשָּׁנָ֔ה וְעַ֖ד אַחֲרִ֥ית שָׁנָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6726,7 +6726,7 @@ And you shall write them on the doorposts of your house and upon your gates.
 [https://torahapp.org/share/book/Deuteronomy/r/11:21](https://torahapp.org/share/book/Deuteronomy/r/11:21)
 
 
-לְמַ֨עַן יִרְבּ֤וּ יְמֵיכֶם֙ וִימֵ֣י בְנֵיכֶ֔ם עַ֚ל הָֽאֲדָמָ֔ה אֲשֶׁ֨ר נִשְׁבַּ֧ע יְהֹוָ֛ה לַאֲבֹתֵיכֶ֖ם לָתֵ֣ת לָהֶ֑ם כִּימֵ֥י הַשָּׁמַ֖יִם עַל־הָאָֽרֶץ¹׃{ס}
+לְמַ֨עַן יִרְבּ֤וּ יְמֵיכֶם֙ וִימֵ֣י בְנֵיכֶ֔ם עַ֚ל הָֽאֲדָמָ֔ה אֲשֶׁ֨ר נִשְׁבַּ֧ע יְהֹוָ֛ה לַאֲבֹתֵיכֶ֖ם לָתֵ֣ת לָהֶ֑ם כִּימֵ֥י הַשָּׁמַ֖יִם עַל־הָאָֽרֶץ¹׃ {ס}
 
 footnotes:
 ¹ (בספרי תימן הָאָֽרֶץ בצד״י גדולה)
@@ -6809,7 +6809,7 @@ Every place where the soles of your feet tread shall be yours. From the desert a
 [https://torahapp.org/share/book/Deuteronomy/r/11:25](https://torahapp.org/share/book/Deuteronomy/r/11:25)
 
 
-לֹא־יִתְיַצֵּ֥ב אִ֖ישׁ בִּפְנֵיכֶ֑ם פַּחְדְּכֶ֨ם וּמוֹרַֽאֲכֶ֜ם יִתֵּ֣ן**׀** יְהֹוָ֣ה אֱלֹֽהֵיכֶ֗ם עַל־פְּנֵ֤י כׇל־הָאָ֙רֶץ֙ אֲשֶׁ֣ר תִּדְרְכוּ־בָ֔הּ כַּאֲשֶׁ֖ר דִּבֶּ֥ר לָכֶֽם׃{ס}
+לֹא־יִתְיַצֵּ֥ב אִ֖ישׁ בִּפְנֵיכֶ֑ם פַּחְדְּכֶ֨ם וּמוֹרַֽאֲכֶ֜ם יִתֵּ֣ן **׀** יְהֹוָ֣ה אֱלֹֽהֵיכֶ֗ם עַל־פְּנֵ֤י כׇל־הָאָ֙רֶץ֙ אֲשֶׁ֣ר תִּדְרְכוּ־בָ֔הּ כַּאֲשֶׁ֖ר דִּבֶּ֥ר לָכֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6869,7 +6869,7 @@ The blessing, so that you hearken to the mitzvoth of the L-rd your G-d, which I 
 [https://torahapp.org/share/book/Deuteronomy/r/11:28](https://torahapp.org/share/book/Deuteronomy/r/11:28)
 
 
-וְהַקְּלָלָ֗ה אִם־לֹ֤א תִשְׁמְעוּ֙ אֶל־מִצְוֺת֙ יְהֹוָ֣ה אֱלֹֽהֵיכֶ֔ם וְסַרְתֶּ֣ם מִן־הַדֶּ֔רֶךְ אֲשֶׁ֧ר אָנֹכִ֛י מְצַוֶּ֥ה אֶתְכֶ֖ם הַיּ֑וֹם לָלֶ֗כֶת אַחֲרֵ֛י אֱלֹהִ֥ים אֲחֵרִ֖ים אֲשֶׁ֥ר לֹֽא־יְדַעְתֶּֽם׃{ס}
+וְהַקְּלָלָ֗ה אִם־לֹ֤א תִשְׁמְעוּ֙ אֶל־מִצְוֺת֙ יְהֹוָ֣ה אֱלֹֽהֵיכֶ֔ם וְסַרְתֶּ֣ם מִן־הַדֶּ֔רֶךְ אֲשֶׁ֧ר אָנֹכִ֛י מְצַוֶּ֥ה אֶתְכֶ֖ם הַיּ֑וֹם לָלֶ֗כֶת אַחֲרֵ֛י אֱלֹהִ֥ים אֲחֵרִ֖ים אֲשֶׁ֥ר לֹֽא־יְדַעְתֶּֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7252,7 +7252,7 @@ But only in the place that the L-rd shall choose, in (the portion of) one of you
 [https://torahapp.org/share/book/Deuteronomy/r/12:15](https://torahapp.org/share/book/Deuteronomy/r/12:15)
 
 
-רַק֩ בְּכׇל־אַוַּ֨ת נַפְשְׁךָ֜ תִּזְבַּ֣ח**׀** וְאָכַלְתָּ֣ בָשָׂ֗ר כְּבִרְכַּ֨ת יְהֹוָ֧ה אֱלֹהֶ֛יךָ אֲשֶׁ֥ר נָֽתַן־לְךָ֖ בְּכׇל־שְׁעָרֶ֑יךָ הַטָּמֵ֤א וְהַטָּהוֹר֙ יֹאכְלֶ֔נּוּ כַּצְּבִ֖י וְכָאַיָּֽל׃
+רַק֩ בְּכׇל־אַוַּ֨ת נַפְשְׁךָ֜ תִּזְבַּ֣ח **׀** וְאָכַלְתָּ֣ בָשָׂ֗ר כְּבִרְכַּ֨ת יְהֹוָ֧ה אֱלֹהֶ֛יךָ אֲשֶׁ֥ר נָֽתַן־לְךָ֖ בְּכׇל־שְׁעָרֶ֑יךָ הַטָּמֵ֤א וְהַטָּהוֹר֙ יֹאכְלֶ֔נּוּ כַּצְּבִ֖י וְכָאַיָּֽל׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7332,7 +7332,7 @@ But only before the L-rd your G-d [within the wall] shall you eat it, in the pla
 [https://torahapp.org/share/book/Deuteronomy/r/12:19](https://torahapp.org/share/book/Deuteronomy/r/12:19)
 
 
-הִשָּׁ֣מֶר לְךָ֔ פֶּֽן־תַּעֲזֹ֖ב אֶת־הַלֵּוִ֑י כׇּל־יָמֶ֖יךָ עַל־אַדְמָתֶֽךָ׃{ס}
+הִשָּׁ֣מֶר לְךָ֔ פֶּֽן־תַּעֲזֹ֖ב אֶת־הַלֵּוִ֑י כׇּל־יָמֶ֖יךָ עַל־אַדְמָתֶֽךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7512,7 +7512,7 @@ And you shall offer your burnt-offerings, the flesh and the blood, on the altar 
 [https://torahapp.org/share/book/Deuteronomy/r/12:28](https://torahapp.org/share/book/Deuteronomy/r/12:28)
 
 
-שְׁמֹ֣ר וְשָׁמַעְתָּ֗ אֵ֚ת כׇּל־הַדְּבָרִ֣ים הָאֵ֔לֶּה אֲשֶׁ֥ר אָנֹכִ֖י מְצַוֶּ֑ךָּ לְמַ֩עַן֩ יִיטַ֨ב לְךָ֜ וּלְבָנֶ֤יךָ אַחֲרֶ֙יךָ֙ עַד־עוֹלָ֔ם כִּ֤י תַעֲשֶׂה֙ הַטּ֣וֹב וְהַיָּשָׁ֔ר בְּעֵינֵ֖י יְהֹוָ֥ה אֱלֹהֶֽיךָ׃{ס}
+שְׁמֹ֣ר וְשָׁמַעְתָּ֗ אֵ֚ת כׇּל־הַדְּבָרִ֣ים הָאֵ֔לֶּה אֲשֶׁ֥ר אָנֹכִ֖י מְצַוֶּ֑ךָּ לְמַ֩עַן֩ יִיטַ֨ב לְךָ֜ וּלְבָנֶ֤יךָ אַחֲרֶ֙יךָ֙ עַד־עוֹלָ֔ם כִּ֤י תַעֲשֶׂה֙ הַטּ֣וֹב וְהַיָּשָׁ֔ר בְּעֵינֵ֖י יְהֹוָ֥ה אֱלֹהֶֽיךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7595,7 +7595,7 @@ You shall not do thus to the L-rd your G-d. For every abomination of the L-rd, w
 [https://torahapp.org/share/book/Deuteronomy/r/13:1](https://torahapp.org/share/book/Deuteronomy/r/13:1)
 
 
-אֵ֣ת כׇּל־הַדָּבָ֗ר אֲשֶׁ֤ר אָנֹכִי֙ מְצַוֶּ֣ה אֶתְכֶ֔ם אֹת֥וֹ תִשְׁמְר֖וּ לַעֲשׂ֑וֹת לֹא־תֹסֵ֣ף עָלָ֔יו וְלֹ֥א תִגְרַ֖ע מִמֶּֽנּוּ׃{פ}
+אֵ֣ת כׇּל־הַדָּבָ֗ר אֲשֶׁ֤ר אָנֹכִי֙ מְצַוֶּ֣ה אֶתְכֶ֔ם אֹת֥וֹ תִשְׁמְר֖וּ לַעֲשׂ֑וֹת לֹא־תֹסֵ֣ף עָלָ֔יו וְלֹ֥א תִגְרַ֖ע מִמֶּֽנּוּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7695,7 +7695,7 @@ After the L-rd your G-d shall you go, and Him shall you fear, and His mitzvoth [
 [https://torahapp.org/share/book/Deuteronomy/r/13:6](https://torahapp.org/share/book/Deuteronomy/r/13:6)
 
 
-וְהַנָּבִ֣יא הַה֡וּא א֣וֹ חֹלֵם֩ הַחֲל֨וֹם הַה֜וּא יוּמָ֗ת כִּ֣י דִבֶּר־סָ֠רָ֠ה עַל־יְהֹוָ֨ה אֱלֹֽהֵיכֶ֜ם הַמּוֹצִ֥יא אֶתְכֶ֣ם**׀** מֵאֶ֣רֶץ מִצְרַ֗יִם וְהַפֹּֽדְךָ֙ מִבֵּ֣ית עֲבָדִ֔ים לְהַדִּֽיחֲךָ֙ מִן־הַדֶּ֔רֶךְ אֲשֶׁ֧ר צִוְּךָ֛ יְהֹוָ֥ה אֱלֹהֶ֖יךָ לָלֶ֣כֶת בָּ֑הּ וּבִֽעַרְתָּ֥ הָרָ֖ע מִקִּרְבֶּֽךָ׃{ס}
+וְהַנָּבִ֣יא הַה֡וּא א֣וֹ חֹלֵם֩ הַחֲל֨וֹם הַה֜וּא יוּמָ֗ת כִּ֣י דִבֶּר־סָ֠רָ֠ה עַל־יְהֹוָ֨ה אֱלֹֽהֵיכֶ֜ם הַמּוֹצִ֥יא אֶתְכֶ֣ם **׀** מֵאֶ֣רֶץ מִצְרַ֗יִם וְהַפֹּֽדְךָ֙ מִבֵּ֣ית עֲבָדִ֔ים לְהַדִּֽיחֲךָ֙ מִן־הַדֶּ֔רֶךְ אֲשֶׁ֧ר צִוְּךָ֛ יְהֹוָ֥ה אֱלֹהֶ֖יךָ לָלֶ֣כֶת בָּ֑הּ וּבִֽעַרְתָּ֥ הָרָ֖ע מִקִּרְבֶּֽךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7715,7 +7715,7 @@ And that prophet or that dreamer of dreams shall be put to death. For of what is
 [https://torahapp.org/share/book/Deuteronomy/r/13:7](https://torahapp.org/share/book/Deuteronomy/r/13:7)
 
 
-כִּ֣י יְסִֽיתְךָ֡ אָחִ֣יךָ בֶן־אִ֠מֶּ֠ךָ אֽוֹ־בִנְךָ֨ אֽוֹ־בִתְּךָ֜ א֣וֹ**׀** אֵ֣שֶׁת חֵיקֶ֗ךָ א֧וֹ רֵֽעֲךָ֛ אֲשֶׁ֥ר כְּנַפְשְׁךָ֖ בַּסֵּ֣תֶר לֵאמֹ֑ר נֵֽלְכָ֗ה וְנַֽעַבְדָה֙ אֱלֹהִ֣ים אֲחֵרִ֔ים אֲשֶׁר֙ לֹ֣א יָדַ֔עְתָּ אַתָּ֖ה וַאֲבֹתֶֽיךָ׃
+כִּ֣י יְסִֽיתְךָ֡ אָחִ֣יךָ בֶן־אִ֠מֶּ֠ךָ אֽוֹ־בִנְךָ֨ אֽוֹ־בִתְּךָ֜ א֣וֹ **׀** אֵ֣שֶׁת חֵיקֶ֗ךָ א֧וֹ רֵֽעֲךָ֛ אֲשֶׁ֥ר כְּנַפְשְׁךָ֖ בַּסֵּ֣תֶר לֵאמֹ֑ר נֵֽלְכָ֗ה וְנַֽעַבְדָה֙ אֱלֹהִ֣ים אֲחֵרִ֔ים אֲשֶׁר֙ לֹ֣א יָדַ֔עְתָּ אַתָּ֖ה וַאֲבֹתֶֽיךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7815,7 +7815,7 @@ And you shall stone him with stones and he shall die; for he sought to turn you 
 [https://torahapp.org/share/book/Deuteronomy/r/13:12](https://torahapp.org/share/book/Deuteronomy/r/13:12)
 
 
-וְכׇ֨ל־יִשְׂרָאֵ֔ל יִשְׁמְע֖וּ וְיִֽרָא֑וּן וְלֹֽא־יוֹסִ֣פוּ לַעֲשׂ֗וֹת כַּדָּבָ֥ר הָרָ֛ע הַזֶּ֖ה בְּקִרְבֶּֽךָ׃{ס}
+וְכׇ֨ל־יִשְׂרָאֵ֔ל יִשְׁמְע֖וּ וְיִֽרָא֑וּן וְלֹֽא־יוֹסִ֣פוּ לַעֲשׂ֗וֹת כַּדָּבָ֥ר הָרָ֛ע הַזֶּ֖ה בְּקִרְבֶּֽךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7955,7 +7955,7 @@ And let naught from the spoil adhere to your hand, so that the L-rd turn from th
 [https://torahapp.org/share/book/Deuteronomy/r/13:19](https://torahapp.org/share/book/Deuteronomy/r/13:19)
 
 
-כִּ֣י תִשְׁמַ֗ע בְּקוֹל֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ לִשְׁמֹר֙ אֶת־כׇּל־מִצְוֺתָ֔יו אֲשֶׁ֛ר אָנֹכִ֥י מְצַוְּךָ֖ הַיּ֑וֹם לַעֲשׂוֹת֙ הַיָּשָׁ֔ר בְּעֵינֵ֖י יְהֹוָ֥ה אֱלֹהֶֽיךָ׃{ס}
+כִּ֣י תִשְׁמַ֗ע בְּקוֹל֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ לִשְׁמֹר֙ אֶת־כׇּל־מִצְוֺתָ֔יו אֲשֶׁ֛ר אָנֹכִ֥י מְצַוְּךָ֖ הַיּ֑וֹם לַעֲשׂוֹת֙ הַיָּשָׁ֔ר בְּעֵינֵ֖י יְהֹוָ֥ה אֱלֹהֶֽיךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7998,7 +7998,7 @@ Children are you to the L-rd your G-d. Do not lacerate yourselves [as the Emorit
 [https://torahapp.org/share/book/Deuteronomy/r/14:2](https://torahapp.org/share/book/Deuteronomy/r/14:2)
 
 
-כִּ֣י עַ֤ם קָדוֹשׁ֙ אַתָּ֔ה לַיהֹוָ֖ה אֱלֹהֶ֑יךָ וּבְךָ֞ בָּחַ֣ר יְהֹוָ֗ה לִֽהְי֥וֹת לוֹ֙ לְעַ֣ם סְגֻלָּ֔ה מִכֹּל֙ הָֽעַמִּ֔ים אֲשֶׁ֖ר עַל־פְּנֵ֥י הָאֲדָמָֽה׃{ס}
+כִּ֣י עַ֤ם קָדוֹשׁ֙ אַתָּ֔ה לַיהֹוָ֖ה אֱלֹהֶ֑יךָ וּבְךָ֞ בָּחַ֣ר יְהֹוָ֗ה לִֽהְי֥וֹת לוֹ֙ לְעַ֣ם סְגֻלָּ֔ה מִכֹּל֙ הָֽעַמִּ֔ים אֲשֶׁ֖ר עַל־פְּנֵ֥י הָאֲדָמָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8118,7 +8118,7 @@ Only this may you not eat of those which chew the cud and of those which have cl
 [https://torahapp.org/share/book/Deuteronomy/r/14:8](https://torahapp.org/share/book/Deuteronomy/r/14:8)
 
 
-וְאֶת־הַ֠חֲזִ֠יר כִּֽי־מַפְרִ֨יס פַּרְסָ֥ה הוּא֙ וְלֹ֣א גֵרָ֔ה טָמֵ֥א ה֖וּא לָכֶ֑ם מִבְּשָׂרָם֙ לֹ֣א תֹאכֵ֔לוּ וּבְנִבְלָתָ֖ם לֹ֥א תִגָּֽעוּ׃{ס}
+וְאֶת־הַ֠חֲזִ֠יר כִּֽי־מַפְרִ֨יס פַּרְסָ֥ה הוּא֙ וְלֹ֣א גֵרָ֔ה טָמֵ֥א ה֖וּא לָכֶ֑ם מִבְּשָׂרָם֙ לֹ֣א תֹאכֵ֔לוּ וּבְנִבְלָתָ֖ם לֹ֥א תִגָּֽעוּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8158,7 +8158,7 @@ This may you eat of all that is in the water: all that have fins and scales may 
 [https://torahapp.org/share/book/Deuteronomy/r/14:10](https://torahapp.org/share/book/Deuteronomy/r/14:10)
 
 
-וְכֹ֨ל אֲשֶׁ֧ר אֵֽין־ל֛וֹ סְנַפִּ֥יר וְקַשְׂקֶ֖שֶׂת לֹ֣א תֹאכֵ֑לוּ טָמֵ֥א ה֖וּא לָכֶֽם׃{ס}
+וְכֹ֨ל אֲשֶׁ֧ר אֵֽין־ל֛וֹ סְנַפִּ֥יר וְקַשְׂקֶ֖שֶׂת לֹ֣א תֹאכֵ֑לוּ טָמֵ֥א ה֖וּא לָכֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8378,7 +8378,7 @@ All clean birds may you eat, [but not the unclean — a positive commandment sup
 [https://torahapp.org/share/book/Deuteronomy/r/14:21](https://torahapp.org/share/book/Deuteronomy/r/14:21)
 
 
-לֹ֣א תֹאכְל֣וּ כׇל־נְ֠בֵלָ֠ה לַגֵּ֨ר אֲשֶׁר־בִּשְׁעָרֶ֜יךָ תִּתְּנֶ֣נָּה וַאֲכָלָ֗הּ א֤וֹ מָכֹר֙ לְנׇכְרִ֔י כִּ֣י עַ֤ם קָדוֹשׁ֙ אַתָּ֔ה לַיהֹוָ֖ה אֱלֹהֶ֑יךָ לֹֽא־תְבַשֵּׁ֥ל גְּדִ֖י בַּחֲלֵ֥ב אִמּֽוֹ׃{פ}
+לֹ֣א תֹאכְל֣וּ כׇל־נְ֠בֵלָ֠ה לַגֵּ֨ר אֲשֶׁר־בִּשְׁעָרֶ֜יךָ תִּתְּנֶ֣נָּה וַאֲכָלָ֗הּ א֤וֹ מָכֹר֙ לְנׇכְרִ֔י כִּ֣י עַ֤ם קָדוֹשׁ֙ אַתָּ֔ה לַיהֹוָ֖ה אֱלֹהֶ֑יךָ לֹֽא־תְבַשֵּׁ֥ל גְּדִ֖י בַּחֲלֵ֥ב אִמּֽוֹ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8418,7 +8418,7 @@ Tithe shall you tithe all the produce of your seed which goes forth from the fie
 [https://torahapp.org/share/book/Deuteronomy/r/14:23](https://torahapp.org/share/book/Deuteronomy/r/14:23)
 
 
-וְאָכַלְתָּ֞ לִפְנֵ֣י**׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ בַּמָּק֣וֹם אֲשֶׁר־יִבְחַר֮ לְשַׁכֵּ֣ן שְׁמ֣וֹ שָׁם֒ מַעְשַׂ֤ר דְּגָֽנְךָ֙ תִּירֹשְׁךָ֣ וְיִצְהָרֶ֔ךָ וּבְכֹרֹ֥ת בְּקָרְךָ֖ וְצֹאנֶ֑ךָ לְמַ֣עַן תִּלְמַ֗ד לְיִרְאָ֛ה אֶת־יְהֹוָ֥ה אֱלֹהֶ֖יךָ כׇּל־הַיָּמִֽים׃
+וְאָכַלְתָּ֞ לִפְנֵ֣י **׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ בַּמָּק֣וֹם אֲשֶׁר־יִבְחַר֮ לְשַׁכֵּ֣ן שְׁמ֣וֹ שָׁם֒ מַעְשַׂ֤ר דְּגָֽנְךָ֙ תִּירֹשְׁךָ֣ וְיִצְהָרֶ֔ךָ וּבְכֹרֹ֥ת בְּקָרְךָ֖ וְצֹאנֶ֑ךָ לְמַ֣עַן תִּלְמַ֗ד לְיִרְאָ֛ה אֶת־יְהֹוָ֥ה אֱלֹהֶ֖יךָ כׇּל־הַיָּמִֽים׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8498,7 +8498,7 @@ And you shall give the money for all that your soul desires ["general"], of herd
 [https://torahapp.org/share/book/Deuteronomy/r/14:27](https://torahapp.org/share/book/Deuteronomy/r/14:27)
 
 
-וְהַלֵּוִ֥י אֲשֶׁר־בִּשְׁעָרֶ֖יךָ לֹ֣א תַֽעַזְבֶ֑נּוּ כִּ֣י אֵ֥ין ל֛וֹ חֵ֥לֶק וְנַחֲלָ֖ה עִמָּֽךְ׃{ס}
+וְהַלֵּוִ֥י אֲשֶׁר־בִּשְׁעָרֶ֖יךָ לֹ֣א תַֽעַזְבֶ֑נּוּ כִּ֣י אֵ֥ין ל֛וֹ חֵ֥לֶק וְנַחֲלָ֖ה עִמָּֽךְ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8518,7 +8518,7 @@ And the Levite who is in your gate, you shall not forsake him [by not giving him
 [https://torahapp.org/share/book/Deuteronomy/r/14:28](https://torahapp.org/share/book/Deuteronomy/r/14:28)
 
 
-מִקְצֵ֣ה**׀** שָׁלֹ֣שׁ שָׁנִ֗ים תּוֹצִיא֙ אֶת־כׇּל־מַעְשַׂר֙ תְּבוּאָ֣תְךָ֔ בַּשָּׁנָ֖ה הַהִ֑וא וְהִנַּחְתָּ֖ בִּשְׁעָרֶֽיךָ׃
+מִקְצֵ֣ה **׀** שָׁלֹ֣שׁ שָׁנִ֗ים תּוֹצִיא֙ אֶת־כׇּל־מַעְשַׂר֙ תְּבוּאָ֣תְךָ֔ בַּשָּׁנָ֖ה הַהִ֑וא וְהִנַּחְתָּ֖ בִּשְׁעָרֶֽיךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8538,7 +8538,7 @@ From the end of three years you shall remove all the tithe of your produce in th
 [https://torahapp.org/share/book/Deuteronomy/r/14:29](https://torahapp.org/share/book/Deuteronomy/r/14:29)
 
 
-וּבָ֣א הַלֵּוִ֡י כִּ֣י אֵֽין־לוֹ֩ חֵ֨לֶק וְנַחֲלָ֜ה עִמָּ֗ךְ וְ֠הַגֵּ֠ר וְהַיָּת֤וֹם וְהָֽאַלְמָנָה֙ אֲשֶׁ֣ר בִּשְׁעָרֶ֔יךָ וְאָכְל֖וּ וְשָׂבֵ֑עוּ לְמַ֤עַן יְבָרֶכְךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ בְּכׇל־מַעֲשֵׂ֥ה יָדְךָ֖ אֲשֶׁ֥ר תַּעֲשֶֽׂה׃{ס}
+וּבָ֣א הַלֵּוִ֡י כִּ֣י אֵֽין־לוֹ֩ חֵ֨לֶק וְנַחֲלָ֜ה עִמָּ֗ךְ וְ֠הַגֵּ֠ר וְהַיָּת֤וֹם וְהָֽאַלְמָנָה֙ אֲשֶׁ֣ר בִּשְׁעָרֶ֔יךָ וְאָכְל֖וּ וְשָׂבֵ֑עוּ לְמַ֤עַן יְבָרֶכְךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ בְּכׇל־מַעֲשֵׂ֥ה יָדְךָ֖ אֲשֶׁ֥ר תַּעֲשֶֽׂה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8661,7 +8661,7 @@ only if thou carefully hearken to the voice of the Lord thy God, to observe to d
 [https://torahapp.org/share/book/Deuteronomy/r/15:6](https://torahapp.org/share/book/Deuteronomy/r/15:6)
 
 
-כִּֽי־יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ בֵּֽרַכְךָ֔ כַּאֲשֶׁ֖ר דִּבֶּר־לָ֑ךְ וְהַֽעֲבַטְתָּ֞ גּוֹיִ֣ם רַבִּ֗ים וְאַתָּה֙ לֹ֣א תַעֲבֹ֔ט וּמָֽשַׁלְתָּ֙ בְּגוֹיִ֣ם רַבִּ֔ים וּבְךָ֖ לֹ֥א יִמְשֹֽׁלוּ׃{ס}
+כִּֽי־יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ בֵּֽרַכְךָ֔ כַּאֲשֶׁ֖ר דִּבֶּר־לָ֑ךְ וְהַֽעֲבַטְתָּ֞ גּוֹיִ֣ם רַבִּ֗ים וְאַתָּה֙ לֹ֣א תַעֲבֹ֔ט וּמָֽשַׁלְתָּ֙ בְּגוֹיִ֣ם רַבִּ֔ים וּבְךָ֖ לֹ֥א יִמְשֹֽׁלוּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8742,7 +8742,7 @@ Take heed unto yourself lest there be in your heart a thing of wantonness, to sa
 [https://torahapp.org/share/book/Deuteronomy/r/15:10](https://torahapp.org/share/book/Deuteronomy/r/15:10)
 
 
-נָת֤וֹן תִּתֵּן֙ ל֔וֹ וְלֹא־יֵרַ֥ע לְבָבְךָ֖ בְּתִתְּךָ֣ ל֑וֹ כִּ֞י בִּגְלַ֣ל**׀** הַדָּבָ֣ר הַזֶּ֗ה יְבָרֶכְךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ בְּכׇֽל־מַעֲשֶׂ֔ךָ וּבְכֹ֖ל מִשְׁלַ֥ח יָדֶֽךָ׃
+נָת֤וֹן תִּתֵּן֙ ל֔וֹ וְלֹא־יֵרַ֥ע לְבָבְךָ֖ בְּתִתְּךָ֣ ל֑וֹ כִּ֞י בִּגְלַ֣ל **׀** הַדָּבָ֣ר הַזֶּ֗ה יְבָרֶכְךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ בְּכׇֽל־מַעֲשֶׂ֔ךָ וּבְכֹ֖ל מִשְׁלַ֥ח יָדֶֽךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8762,7 +8762,7 @@ Give shall you give [(even a hundred times)] to him [privately], and let your he
 [https://torahapp.org/share/book/Deuteronomy/r/15:11](https://torahapp.org/share/book/Deuteronomy/r/15:11)
 
 
-כִּ֛י לֹא־יֶחְדַּ֥ל אֶבְי֖וֹן מִקֶּ֣רֶב הָאָ֑רֶץ עַל־כֵּ֞ן אָנֹכִ֤י מְצַוְּךָ֙ לֵאמֹ֔ר פָּ֠תֹ֠חַ תִּפְתַּ֨ח אֶת־יָדְךָ֜ לְאָחִ֧יךָ לַעֲנִיֶּ֛ךָ וּלְאֶבְיֹנְךָ֖ בְּאַרְצֶֽךָ׃{ס}
+כִּ֛י לֹא־יֶחְדַּ֥ל אֶבְי֖וֹן מִקֶּ֣רֶב הָאָ֑רֶץ עַל־כֵּ֞ן אָנֹכִ֤י מְצַוְּךָ֙ לֵאמֹ֔ר פָּ֠תֹ֠חַ תִּפְתַּ֨ח אֶת־יָדְךָ֜ לְאָחִ֧יךָ לַעֲנִיֶּ֛ךָ וּלְאֶבְיֹנְךָ֖ בְּאַרְצֶֽךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8902,7 +8902,7 @@ Then you shall take the awl and place it in his ear and in the door, and he shal
 [https://torahapp.org/share/book/Deuteronomy/r/15:18](https://torahapp.org/share/book/Deuteronomy/r/15:18)
 
 
-לֹא־יִקְשֶׁ֣ה בְעֵינֶ֗ךָ בְּשַׁלֵּֽחֲךָ֨ אֹת֤וֹ חׇפְשִׁי֙ מֵֽעִמָּ֔ךְ כִּ֗י מִשְׁנֶה֙ שְׂכַ֣ר שָׂכִ֔יר עֲבָֽדְךָ֖ שֵׁ֣שׁ שָׁנִ֑ים וּבֵֽרַכְךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ בְּכֹ֖ל אֲשֶׁ֥ר תַּעֲשֶֽׂה׃{פ}
+לֹא־יִקְשֶׁ֣ה בְעֵינֶ֗ךָ בְּשַׁלֵּֽחֲךָ֨ אֹת֤וֹ חׇפְשִׁי֙ מֵֽעִמָּ֔ךְ כִּ֗י מִשְׁנֶה֙ שְׂכַ֣ר שָׂכִ֔יר עֲבָֽדְךָ֖ שֵׁ֣שׁ שָׁנִ֑ים וּבֵֽרַכְךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ בְּכֹ֖ל אֲשֶׁ֥ר תַּעֲשֶֽׂה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9002,7 +9002,7 @@ In your gates may you eat it, the unclean and the clean together, as the deer an
 [https://torahapp.org/share/book/Deuteronomy/r/15:23](https://torahapp.org/share/book/Deuteronomy/r/15:23)
 
 
-רַ֥ק אֶת־דָּמ֖וֹ לֹ֣א תֹאכֵ֑ל עַל־הָאָ֥רֶץ תִּשְׁפְּכֶ֖נּוּ כַּמָּֽיִם׃{פ}
+רַ֥ק אֶת־דָּמ֖וֹ לֹ֣א תֹאכֵ֑ל עַל־הָאָ֥רֶץ תִּשְׁפְּכֶ֖נּוּ כַּמָּֽיִם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9166,7 +9166,7 @@ And you shall cook [i.e., roast it] and eat it in the place that the L-rd your G
 [https://torahapp.org/share/book/Deuteronomy/r/16:8](https://torahapp.org/share/book/Deuteronomy/r/16:8)
 
 
-שֵׁ֥שֶׁת יָמִ֖ים תֹּאכַ֣ל מַצּ֑וֹת וּבַיּ֣וֹם הַשְּׁבִיעִ֗י עֲצֶ֙רֶת֙ לַיהֹוָ֣ה אֱלֹהֶ֔יךָ לֹ֥א תַעֲשֶׂ֖ה מְלָאכָֽה׃{ס}
+שֵׁ֥שֶׁת יָמִ֖ים תֹּאכַ֣ל מַצּ֑וֹת וּבַיּ֣וֹם הַשְּׁבִיעִ֗י עֲצֶ֙רֶת֙ לַיהֹוָ֣ה אֱלֹהֶ֔יךָ לֹ֥א תַעֲשֶׂ֖ה מְלָאכָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9226,7 +9226,7 @@ And you shall make a festival of weeks (shavuoth) to the L-rd your G-d, the suff
 [https://torahapp.org/share/book/Deuteronomy/r/16:11](https://torahapp.org/share/book/Deuteronomy/r/16:11)
 
 
-וְשָׂמַחְתָּ֞ לִפְנֵ֣י**׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ אַתָּ֨ה וּבִנְךָ֣ וּבִתֶּ֘ךָ֮ וְעַבְדְּךָ֣ וַאֲמָתֶ֒ךָ֒ וְהַלֵּוִי֙ אֲשֶׁ֣ר בִּשְׁעָרֶ֔יךָ וְהַגֵּ֛ר וְהַיָּת֥וֹם וְהָאַלְמָנָ֖ה אֲשֶׁ֣ר בְּקִרְבֶּ֑ךָ בַּמָּק֗וֹם אֲשֶׁ֤ר יִבְחַר֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ לְשַׁכֵּ֥ן שְׁמ֖וֹ שָֽׁם׃
+וְשָׂמַחְתָּ֞ לִפְנֵ֣י **׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ אַתָּ֨ה וּבִנְךָ֣ וּבִתֶּ֘ךָ֮ וְעַבְדְּךָ֣ וַאֲמָתֶ֒ךָ֒ וְהַלֵּוִי֙ אֲשֶׁ֣ר בִּשְׁעָרֶ֔יךָ וְהַגֵּ֛ר וְהַיָּת֥וֹם וְהָאַלְמָנָ֖ה אֲשֶׁ֣ר בְּקִרְבֶּ֑ךָ בַּמָּק֗וֹם אֲשֶׁ֤ר יִבְחַר֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ לְשַׁכֵּ֥ן שְׁמ֖וֹ שָֽׁם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9246,7 +9246,7 @@ And you shall rejoice before the L-rd your G-d: you — your son, your daughter,
 [https://torahapp.org/share/book/Deuteronomy/r/16:12](https://torahapp.org/share/book/Deuteronomy/r/16:12)
 
 
-וְזָ֣כַרְתָּ֔ כִּי־עֶ֥בֶד הָיִ֖יתָ בְּמִצְרָ֑יִם וְשָׁמַרְתָּ֣ וְעָשִׂ֔יתָ אֶת־הַֽחֻקִּ֖ים הָאֵֽלֶּה׃{פ}
+וְזָ֣כַרְתָּ֔ כִּי־עֶ֥בֶד הָיִ֖יתָ בְּמִצְרָ֑יִם וְשָׁמַרְתָּ֣ וְעָשִׂ֔יתָ אֶת־הַֽחֻקִּ֖ים הָאֵֽלֶּה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9326,7 +9326,7 @@ Seven days shall you rejoice before the L-rd your G-d in the place that the L-rd
 [https://torahapp.org/share/book/Deuteronomy/r/16:16](https://torahapp.org/share/book/Deuteronomy/r/16:16)
 
 
-שָׁל֣וֹשׁ פְּעָמִ֣ים׀בַּשָּׁנָ֡ה יֵרָאֶ֨ה כׇל־זְכוּרְךָ֜ אֶת־פְּנֵ֣י**׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ בַּמָּקוֹם֙ אֲשֶׁ֣ר יִבְחָ֔ר בְּחַ֧ג הַמַּצּ֛וֹת וּבְחַ֥ג הַשָּׁבֻע֖וֹת וּבְחַ֣ג הַסֻּכּ֑וֹת וְלֹ֧א יֵרָאֶ֛ה אֶת־פְּנֵ֥י יְהֹוָ֖ה רֵיקָֽם׃
+שָׁל֣וֹשׁ פְּעָמִ֣ים ׀ בַּשָּׁנָ֡ה יֵרָאֶ֨ה כׇל־זְכוּרְךָ֜ אֶת־פְּנֵ֣י **׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ בַּמָּקוֹם֙ אֲשֶׁ֣ר יִבְחָ֔ר בְּחַ֧ג הַמַּצּ֛וֹת וּבְחַ֥ג הַשָּׁבֻע֖וֹת וּבְחַ֣ג הַסֻּכּ֑וֹת וְלֹ֧א יֵרָאֶ֛ה אֶת־פְּנֵ֥י יְהֹוָ֖ה רֵיקָֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9346,7 +9346,7 @@ Three times a year shall appear each of your males in the presence of the L-rd y
 [https://torahapp.org/share/book/Deuteronomy/r/16:17](https://torahapp.org/share/book/Deuteronomy/r/16:17)
 
 
-אִ֖ישׁ כְּמַתְּנַ֣ת יָד֑וֹ כְּבִרְכַּ֛ת יְהֹוָ֥ה אֱלֹהֶ֖יךָ אֲשֶׁ֥ר נָֽתַן־לָֽךְ׃{ס}
+אִ֖ישׁ כְּמַתְּנַ֣ת יָד֑וֹ כְּבִרְכַּ֛ת יְהֹוָ֥ה אֱלֹהֶ֖יךָ אֲשֶׁ֥ר נָֽתַן־לָֽךְ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9407,7 +9407,7 @@ You shall not pervert judgment, and you shall not play favorites, [even during t
 [https://torahapp.org/share/book/Deuteronomy/r/16:20](https://torahapp.org/share/book/Deuteronomy/r/16:20)
 
 
-צֶ֥דֶק צֶ֖דֶק תִּרְדֹּ֑ף לְמַ֤עַן תִּֽחְיֶה֙ וְיָרַשְׁתָּ֣ אֶת־הָאָ֔רֶץ אֲשֶׁר־יְהֹוָ֥ה אֱלֹהֶ֖יךָ נֹתֵ֥ן לָֽךְ׃{ס}
+צֶ֥דֶק צֶ֖דֶק תִּרְדֹּ֑ף לְמַ֤עַן תִּֽחְיֶה֙ וְיָרַשְׁתָּ֣ אֶת־הָאָ֔רֶץ אֲשֶׁר־יְהֹוָ֥ה אֱלֹהֶ֖יךָ נֹתֵ֥ן לָֽךְ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9447,7 +9447,7 @@ You shall not plant for yourself an asheirah (a tree devoted to idolatry) [(One 
 [https://torahapp.org/share/book/Deuteronomy/r/16:22](https://torahapp.org/share/book/Deuteronomy/r/16:22)
 
 
-וְלֹֽא־תָקִ֥ים לְךָ֖ מַצֵּבָ֑ה אֲשֶׁ֥ר שָׂנֵ֖א יְהֹוָ֥ה אֱלֹהֶֽיךָ׃{ס}
+וְלֹֽא־תָקִ֥ים לְךָ֖ מַצֵּבָ֑ה אֲשֶׁ֥ר שָׂנֵ֖א יְהֹוָ֥ה אֱלֹהֶֽיךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9470,7 +9470,7 @@ And you shall not raise up for yourself a monument [one stone, on which to sacri
 [https://torahapp.org/share/book/Deuteronomy/r/17:1](https://torahapp.org/share/book/Deuteronomy/r/17:1)
 
 
-לֹא־תִזְבַּח֩ לַיהֹוָ֨ה אֱלֹהֶ֜יךָ שׁ֣וֹר וָשֶׂ֗ה אֲשֶׁ֨ר יִהְיֶ֥ה בוֹ֙ מ֔וּם כֹּ֖ל דָּבָ֣ר רָ֑ע כִּ֧י תוֹעֲבַ֛ת יְהֹוָ֥ה אֱלֹהֶ֖יךָ הֽוּא׃{ס}
+לֹא־תִזְבַּח֩ לַיהֹוָ֨ה אֱלֹהֶ֜יךָ שׁ֣וֹר וָשֶׂ֗ה אֲשֶׁ֨ר יִהְיֶ֥ה בוֹ֙ מ֔וּם כֹּ֖ל דָּבָ֣ר רָ֑ע כִּ֧י תוֹעֲבַ֛ת יְהֹוָ֥ה אֱלֹהֶ֖יךָ הֽוּא׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9510,7 +9510,7 @@ If there be found in your midst, in one of your cities which the L-rd your G-d g
 [https://torahapp.org/share/book/Deuteronomy/r/17:3](https://torahapp.org/share/book/Deuteronomy/r/17:3)
 
 
-וַיֵּ֗לֶךְ וַֽיַּעֲבֹד֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וַיִּשְׁתַּ֖חוּ לָהֶ֑ם וְלַשֶּׁ֣מֶשׁ**׀** א֣וֹ לַיָּרֵ֗חַ א֛וֹ לְכׇל־צְבָ֥א הַשָּׁמַ֖יִם אֲשֶׁ֥ר לֹא־צִוִּֽיתִי׃
+וַיֵּ֗לֶךְ וַֽיַּעֲבֹד֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וַיִּשְׁתַּ֖חוּ לָהֶ֑ם וְלַשֶּׁ֣מֶשׁ **׀** א֣וֹ לַיָּרֵ֗חַ א֛וֹ לְכׇל־צְבָ֥א הַשָּׁמַ֖יִם אֲשֶׁ֥ר לֹא־צִוִּֽיתִי׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9570,7 +9570,7 @@ Then you shall take out that man or that woman, who did this evil thing, to your
 [https://torahapp.org/share/book/Deuteronomy/r/17:6](https://torahapp.org/share/book/Deuteronomy/r/17:6)
 
 
-עַל־פִּ֣י**׀** שְׁנַ֣יִם עֵדִ֗ים א֛וֹ שְׁלֹשָׁ֥ה עֵדִ֖ים יוּמַ֣ת הַמֵּ֑ת לֹ֣א יוּמַ֔ת עַל־פִּ֖י עֵ֥ד אֶחָֽד׃
+עַל־פִּ֣י **׀** שְׁנַ֣יִם עֵדִ֗ים א֛וֹ שְׁלֹשָׁ֥ה עֵדִ֖ים יוּמַ֣ת הַמֵּ֑ת לֹ֣א יוּמַ֔ת עַל־פִּ֖י עֵ֥ד אֶחָֽד׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9590,7 +9590,7 @@ By the word of two witnesses or three witnesses shall the dead one be put to dea
 [https://torahapp.org/share/book/Deuteronomy/r/17:7](https://torahapp.org/share/book/Deuteronomy/r/17:7)
 
 
-יַ֣ד הָעֵדִ֞ים תִּֽהְיֶה־בּ֤וֹ בָרִאשֹׁנָה֙ לַהֲמִית֔וֹ וְיַ֥ד כׇּל־הָעָ֖ם בָּאַחֲרֹנָ֑ה וּבִֽעַרְתָּ֥ הָרָ֖ע מִקִּרְבֶּֽךָ׃{פ}
+יַ֣ד הָעֵדִ֞ים תִּֽהְיֶה־בּ֤וֹ בָרִאשֹׁנָה֙ לַהֲמִית֔וֹ וְיַ֥ד כׇּל־הָעָ֖ם בָּאַחֲרֹנָ֑ה וּבִֽעַרְתָּ֥ הָרָ֖ע מִקִּרְבֶּֽךָ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9610,7 +9610,7 @@ The hand of the witnesses shall be against him first to put him to death, and th
 [https://torahapp.org/share/book/Deuteronomy/r/17:8](https://torahapp.org/share/book/Deuteronomy/r/17:8)
 
 
-כִּ֣י יִפָּלֵא֩ מִמְּךָ֨ דָבָ֜ר לַמִּשְׁפָּ֗ט בֵּֽין־דָּ֨ם׀לְדָ֜ם בֵּֽין־דִּ֣ין לְדִ֗ין וּבֵ֥ין נֶ֙גַע֙ לָנֶ֔גַע דִּבְרֵ֥י רִיבֹ֖ת בִּשְׁעָרֶ֑יךָ וְקַמְתָּ֣ וְעָלִ֔יתָ אֶ֨ל־הַמָּק֔וֹם אֲשֶׁ֥ר יִבְחַ֛ר יְהֹוָ֥ה אֱלֹהֶ֖יךָ בּֽוֹ׃
+כִּ֣י יִפָּלֵא֩ מִמְּךָ֨ דָבָ֜ר לַמִּשְׁפָּ֗ט בֵּֽין־דָּ֨ם ׀ לְדָ֜ם בֵּֽין־דִּ֣ין לְדִ֗ין וּבֵ֥ין נֶ֙גַע֙ לָנֶ֔גַע דִּבְרֵ֥י רִיבֹ֖ת בִּשְׁעָרֶ֑יךָ וְקַמְתָּ֣ וְעָלִ֔יתָ אֶ֨ל־הַמָּק֔וֹם אֲשֶׁ֥ר יִבְחַ֛ר יְהֹוָ֥ה אֱלֹהֶ֖יךָ בּֽוֹ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9710,7 +9710,7 @@ And the man who shall do wilfully, not to listen to the Cohein who stands there 
 [https://torahapp.org/share/book/Deuteronomy/r/17:13](https://torahapp.org/share/book/Deuteronomy/r/17:13)
 
 
-וְכׇל־הָעָ֖ם יִשְׁמְע֣וּ וְיִרָ֑אוּ וְלֹ֥א יְזִיד֖וּן עֽוֹד׃{ס}
+וְכׇל־הָעָ֖ם יִשְׁמְע֣וּ וְיִרָ֑אוּ וְלֹ֥א יְזִיד֖וּן עֽוֹד׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9850,7 +9850,7 @@ And it shall be with him and he shall read in it all the days of his life, so th
 [https://torahapp.org/share/book/Deuteronomy/r/17:20](https://torahapp.org/share/book/Deuteronomy/r/17:20)
 
 
-לְבִלְתִּ֤י רוּם־לְבָבוֹ֙ מֵֽאֶחָ֔יו וּלְבִלְתִּ֛י ס֥וּר מִן־הַמִּצְוָ֖ה יָמִ֣ין וּשְׂמֹ֑אול לְמַ֩עַן֩ יַאֲרִ֨יךְ יָמִ֧ים עַל־מַמְלַכְתּ֛וֹ ה֥וּא וּבָנָ֖יו בְּקֶ֥רֶב יִשְׂרָאֵֽל׃{ס}
+לְבִלְתִּ֤י רוּם־לְבָבוֹ֙ מֵֽאֶחָ֔יו וּלְבִלְתִּ֛י ס֥וּר מִן־הַמִּצְוָ֖ה יָמִ֣ין וּשְׂמֹ֑אול לְמַ֩עַן֩ יַאֲרִ֨יךְ יָמִ֧ים עַל־מַמְלַכְתּ֛וֹ ה֥וּא וּבָנָ֖יו בְּקֶ֥רֶב יִשְׂרָאֵֽל׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9893,7 +9893,7 @@ There shall not be to the Cohanim, the Levites, the entire tribe of Levi, [both 
 [https://torahapp.org/share/book/Deuteronomy/r/18:2](https://torahapp.org/share/book/Deuteronomy/r/18:2)
 
 
-וְנַחֲלָ֥ה לֹא־יִֽהְיֶה־לּ֖וֹ בְּקֶ֣רֶב אֶחָ֑יו יְהֹוָה֙ ה֣וּא נַחֲלָת֔וֹ כַּאֲשֶׁ֖ר דִּבֶּר־לֽוֹ׃{ס}
+וְנַחֲלָ֥ה לֹא־יִֽהְיֶה־לּ֖וֹ בְּקֶ֣רֶב אֶחָ֑יו יְהֹוָה֙ ה֣וּא נַחֲלָת֔וֹ כַּאֲשֶׁ֖ר דִּבֶּר־לֽוֹ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9953,7 +9953,7 @@ The first [i.e., terumah] of your corn, your wine, and your oil, and the first o
 [https://torahapp.org/share/book/Deuteronomy/r/18:5](https://torahapp.org/share/book/Deuteronomy/r/18:5)
 
 
-כִּ֣י ב֗וֹ בָּחַ֛ר יְהֹוָ֥ה אֱלֹהֶ֖יךָ מִכׇּל־שְׁבָטֶ֑יךָ לַעֲמֹ֨ד לְשָׁרֵ֧ת בְּשֵׁם־יְהֹוָ֛ה ה֥וּא וּבָנָ֖יו כׇּל־הַיָּמִֽים׃{ס}
+כִּ֣י ב֗וֹ בָּחַ֛ר יְהֹוָ֥ה אֱלֹהֶ֖יךָ מִכׇּל־שְׁבָטֶ֑יךָ לַעֲמֹ֨ד לְשָׁרֵ֧ת בְּשֵׁם־יְהֹוָ֛ה ה֥וּא וּבָנָ֖יו כׇּל־הַיָּמִֽים׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10013,7 +10013,7 @@ then, [even if his watch is not officiating], he shall minister in the name of t
 [https://torahapp.org/share/book/Deuteronomy/r/18:8](https://torahapp.org/share/book/Deuteronomy/r/18:8)
 
 
-חֵ֥לֶק כְּחֵ֖לֶק יֹאכֵ֑לוּ לְבַ֥ד מִמְכָּרָ֖יו עַל־הָאָבֽוֹת׃{ס}
+חֵ֥לֶק כְּחֵ֖לֶק יֹאכֵ֑לוּ לְבַ֥ד מִמְכָּרָ֖יו עַל־הָאָבֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10133,7 +10133,7 @@ Whole shall you be with the L-rd your G-d [i.e., If you repose all of your trust
 [https://torahapp.org/share/book/Deuteronomy/r/18:14](https://torahapp.org/share/book/Deuteronomy/r/18:14)
 
 
-כִּ֣י**׀** הַגּוֹיִ֣ם הָאֵ֗לֶּה אֲשֶׁ֤ר אַתָּה֙ יוֹרֵ֣שׁ אוֹתָ֔ם אֶל־מְעֹנְנִ֥ים וְאֶל־קֹסְמִ֖ים יִשְׁמָ֑עוּ וְאַתָּ֕ה לֹ֣א כֵ֔ן נָ֥תַן לְךָ֖ יְהֹוָ֥ה אֱלֹהֶֽיךָ׃
+כִּ֣י **׀** הַגּוֹיִ֣ם הָאֵ֗לֶּה אֲשֶׁ֤ר אַתָּה֙ יוֹרֵ֣שׁ אוֹתָ֔ם אֶל־מְעֹנְנִ֥ים וְאֶל־קֹסְמִ֖ים יִשְׁמָ֑עוּ וְאַתָּ֕ה לֹ֣א כֵ֔ן נָ֥תַן לְךָ֖ יְהֹוָ֥ה אֱלֹהֶֽיךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10293,7 +10293,7 @@ And when you say in your heart, [as you will in the incident of Chananiah ben Az
 [https://torahapp.org/share/book/Deuteronomy/r/18:22](https://torahapp.org/share/book/Deuteronomy/r/18:22)
 
 
-אֲשֶׁר֩ יְדַבֵּ֨ר הַנָּבִ֜יא בְּשֵׁ֣ם יְהֹוָ֗ה וְלֹֽא־יִהְיֶ֤ה הַדָּבָר֙ וְלֹ֣א יָבֹ֔א ה֣וּא הַדָּבָ֔ר אֲשֶׁ֥ר לֹא־דִבְּר֖וֹ יְהֹוָ֑ה בְּזָדוֹן֙ דִּבְּר֣וֹ הַנָּבִ֔יא לֹ֥א תָג֖וּר מִמֶּֽנּוּ׃{ס}
+אֲשֶׁר֩ יְדַבֵּ֨ר הַנָּבִ֜יא בְּשֵׁ֣ם יְהֹוָ֗ה וְלֹֽא־יִהְיֶ֤ה הַדָּבָר֙ וְלֹ֣א יָבֹ֔א ה֣וּא הַדָּבָ֔ר אֲשֶׁ֥ר לֹא־דִבְּר֖וֹ יְהֹוָ֑ה בְּזָדוֹן֙ דִּבְּר֣וֹ הַנָּבִ֔יא לֹ֥א תָג֖וּר מִמֶּֽנּוּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10497,7 +10497,7 @@ If you keep all of this mitzvah to do it, that I command you this day, to love t
 [https://torahapp.org/share/book/Deuteronomy/r/19:10](https://torahapp.org/share/book/Deuteronomy/r/19:10)
 
 
-וְלֹ֤א יִשָּׁפֵךְ֙ דָּ֣ם נָקִ֔י בְּקֶ֣רֶב אַרְצְךָ֔ אֲשֶׁר֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ נֹתֵ֥ן לְךָ֖ נַחֲלָ֑ה וְהָיָ֥ה עָלֶ֖יךָ דָּמִֽים׃{פ}
+וְלֹ֤א יִשָּׁפֵךְ֙ דָּ֣ם נָקִ֔י בְּקֶ֣רֶב אַרְצְךָ֔ אֲשֶׁר֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ נֹתֵ֥ן לְךָ֖ נַחֲלָ֑ה וְהָיָ֥ה עָלֶ֖יךָ דָּמִֽים׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10557,7 +10557,7 @@ Then the elders of his city shall send, and they shall take him from there, and 
 [https://torahapp.org/share/book/Deuteronomy/r/19:13](https://torahapp.org/share/book/Deuteronomy/r/19:13)
 
 
-לֹא־תָח֥וֹס עֵֽינְךָ֖ עָלָ֑יו וּבִֽעַרְתָּ֧ דַֽם־הַנָּקִ֛י מִיִּשְׂרָאֵ֖ל וְט֥וֹב לָֽךְ׃{ס}
+לֹא־תָח֥וֹס עֵֽינְךָ֖ עָלָ֑יו וּבִֽעַרְתָּ֧ דַֽם־הַנָּקִ֛י מִיִּשְׂרָאֵ֖ל וְט֥וֹב לָֽךְ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10577,7 +10577,7 @@ Let your eye not pity him [(Do not say: One has already been killed — why kill
 [https://torahapp.org/share/book/Deuteronomy/r/19:14](https://torahapp.org/share/book/Deuteronomy/r/19:14)
 
 
-לֹ֤א תַסִּיג֙ גְּב֣וּל רֵֽעֲךָ֔ אֲשֶׁ֥ר גָּבְל֖וּ רִאשֹׁנִ֑ים בְּנַחֲלָֽתְךָ֙ אֲשֶׁ֣ר תִּנְחַ֔ל בָּאָ֕רֶץ אֲשֶׁר֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ נֹתֵ֥ן לְךָ֖ לְרִשְׁתָּֽהּ׃{ס}
+לֹ֤א תַסִּיג֙ גְּב֣וּל רֵֽעֲךָ֔ אֲשֶׁ֥ר גָּבְל֖וּ רִאשֹׁנִ֑ים בְּנַחֲלָֽתְךָ֙ אֲשֶׁ֣ר תִּנְחַ֔ל בָּאָ֕רֶץ אֲשֶׁר֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ נֹתֵ֥ן לְךָ֖ לְרִשְׁתָּֽהּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10597,7 +10597,7 @@ You shall not move back [(into his land, thus broadening your own)], the boundar
 [https://torahapp.org/share/book/Deuteronomy/r/19:15](https://torahapp.org/share/book/Deuteronomy/r/19:15)
 
 
-לֹֽא־יָקוּם֩ עֵ֨ד אֶחָ֜ד בְּאִ֗ישׁ לְכׇל־עָוֺן֙ וּלְכׇל־חַטָּ֔את בְּכׇל־חֵ֖טְא אֲשֶׁ֣ר יֶֽחֱטָ֑א עַל־פִּ֣י**׀** שְׁנֵ֣י עֵדִ֗ים א֛וֹ עַל־פִּ֥י שְׁלֹשָֽׁה־עֵדִ֖ים יָק֥וּם דָּבָֽר׃
+לֹֽא־יָקוּם֩ עֵ֨ד אֶחָ֜ד בְּאִ֗ישׁ לְכׇל־עָוֺן֙ וּלְכׇל־חַטָּ֔את בְּכׇל־חֵ֖טְא אֲשֶׁ֣ר יֶֽחֱטָ֑א עַל־פִּ֣י **׀** שְׁנֵ֣י עֵדִ֗ים א֛וֹ עַל־פִּ֥י שְׁלֹשָֽׁה־עֵדִ֖ים יָק֥וּם דָּבָֽר׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10717,7 +10717,7 @@ And the rest shall hear and fear, and they shall not venture to do again as this
 [https://torahapp.org/share/book/Deuteronomy/r/19:21](https://torahapp.org/share/book/Deuteronomy/r/19:21)
 
 
-וְלֹ֥א תָח֖וֹס עֵינֶ֑ךָ נֶ֣פֶשׁ בְּנֶ֗פֶשׁ עַ֤יִן בְּעַ֙יִן֙ שֵׁ֣ן בְּשֵׁ֔ן יָ֥ד בְּיָ֖ד רֶ֥גֶל בְּרָֽגֶל׃{ס}
+וְלֹ֥א תָח֖וֹס עֵינֶ֑ךָ נֶ֣פֶשׁ בְּנֶ֗פֶשׁ עַ֤יִן בְּעַ֙יִן֙ שֵׁ֣ן בְּשֵׁ֔ן יָ֥ד בְּיָ֖ד רֶ֥גֶל בְּרָֽגֶל׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10900,7 +10900,7 @@ Then the officers shall add [to the words of the Cohanim] to speak to the people
 [https://torahapp.org/share/book/Deuteronomy/r/20:9](https://torahapp.org/share/book/Deuteronomy/r/20:9)
 
 
-וְהָיָ֛ה כְּכַלֹּ֥ת הַשֹּׁטְרִ֖ים לְדַבֵּ֣ר אֶל־הָעָ֑ם וּפָ֥קְד֛וּ שָׂרֵ֥י צְבָא֖וֹת בְּרֹ֥אשׁ הָעָֽם׃{ס}
+וְהָיָ֛ה כְּכַלֹּ֥ת הַשֹּׁטְרִ֖ים לְדַבֵּ֣ר אֶל־הָעָ֑ם וּפָ֥קְד֛וּ שָׂרֵ֥י צְבָא֖וֹת בְּרֹ֥אשׁ הָעָֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11081,7 +11081,7 @@ But you shall utterly destroy them: the Chitti, the Emori, the Canaani, the Peri
 [https://torahapp.org/share/book/Deuteronomy/r/20:18](https://torahapp.org/share/book/Deuteronomy/r/20:18)
 
 
-לְמַ֗עַן אֲשֶׁ֨ר לֹֽא־יְלַמְּד֤וּ אֶתְכֶם֙ לַעֲשׂ֔וֹת כְּכֹל֙ תּֽוֹעֲבֹתָ֔ם אֲשֶׁ֥ר עָשׂ֖וּ לֵאלֹֽהֵיהֶ֑ם וַחֲטָאתֶ֖ם לַיהֹוָ֥ה אֱלֹהֵיכֶֽם׃{ס}
+לְמַ֗עַן אֲשֶׁ֨ר לֹֽא־יְלַמְּד֤וּ אֶתְכֶם֙ לַעֲשׂ֔וֹת כְּכֹל֙ תּֽוֹעֲבֹתָ֔ם אֲשֶׁ֥ר עָשׂ֖וּ לֵאלֹֽהֵיהֶ֑ם וַחֲטָאתֶ֖ם לַיהֹוָ֥ה אֱלֹהֵיכֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11121,7 +11121,7 @@ If you besiege a city [(in an optional war)] many days [("days" = two; "many day
 [https://torahapp.org/share/book/Deuteronomy/r/20:20](https://torahapp.org/share/book/Deuteronomy/r/20:20)
 
 
-רַ֞ק עֵ֣ץ אֲשֶׁר־תֵּדַ֗ע כִּֽי־לֹא־עֵ֤ץ מַאֲכָל֙ ה֔וּא אֹת֥וֹ תַשְׁחִ֖ית וְכָרָ֑תָּ וּבָנִ֣יתָ מָצ֗וֹר עַל־הָעִיר֙ אֲשֶׁר־הִ֨וא עֹשָׂ֧ה עִמְּךָ֛ מִלְחָמָ֖ה עַ֥ד רִדְתָּֽהּ׃{פ}
+רַ֞ק עֵ֣ץ אֲשֶׁר־תֵּדַ֗ע כִּֽי־לֹא־עֵ֤ץ מַאֲכָל֙ ה֔וּא אֹת֥וֹ תַשְׁחִ֖ית וְכָרָ֑תָּ וּבָנִ֣יתָ מָצ֗וֹר עַל־הָעִיר֙ אֲשֶׁר־הִ֨וא עֹשָׂ֧ה עִמְּךָ֛ מִלְחָמָ֖ה עַ֥ד רִדְתָּֽהּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11304,7 +11304,7 @@ Be merciful, O Lord, to thy people Yisra᾽el, whom thou hast redeemed, and lay 
 [https://torahapp.org/share/book/Deuteronomy/r/21:9](https://torahapp.org/share/book/Deuteronomy/r/21:9)
 
 
-וְאַתָּ֗ה תְּבַעֵ֛ר הַדָּ֥ם הַנָּקִ֖י מִקִּרְבֶּ֑ךָ כִּֽי־תַעֲשֶׂ֥ה הַיָּשָׁ֖ר בְּעֵינֵ֥י יְהֹוָֽה׃{ס}
+וְאַתָּ֗ה תְּבַעֵ֛ר הַדָּ֥ם הַנָּקִ֖י מִקִּרְבֶּ֑ךָ כִּֽי־תַעֲשֶׂ֥ה הַיָּשָׁ֖ר בְּעֵינֵ֥י יְהֹוָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11404,7 +11404,7 @@ And she shall remove the garment of her captivity from her, [(the gentile women 
 [https://torahapp.org/share/book/Deuteronomy/r/21:14](https://torahapp.org/share/book/Deuteronomy/r/21:14)
 
 
-וְהָיָ֞ה אִם־לֹ֧א חָפַ֣צְתָּ בָּ֗הּ וְשִׁלַּחְתָּהּ֙ לְנַפְשָׁ֔הּ וּמָכֹ֥ר לֹא־תִמְכְּרֶ֖נָּה בַּכָּ֑סֶף לֹא־תִתְעַמֵּ֣ר בָּ֔הּ תַּ֖חַת אֲשֶׁ֥ר עִנִּיתָֽהּ׃{ס}
+וְהָיָ֞ה אִם־לֹ֧א חָפַ֣צְתָּ בָּ֗הּ וְשִׁלַּחְתָּהּ֙ לְנַפְשָׁ֔הּ וּמָכֹ֥ר לֹא־תִמְכְּרֶ֖נָּה בַּכָּ֑סֶף לֹא־תִתְעַמֵּ֣ר בָּ֔הּ תַּ֖חַת אֲשֶׁ֥ר עִנִּיתָֽהּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11465,7 +11465,7 @@ Then it shall be, on the day that he causes his sons to inherit what there shall
 [https://torahapp.org/share/book/Deuteronomy/r/21:17](https://torahapp.org/share/book/Deuteronomy/r/21:17)
 
 
-כִּי֩ אֶת־הַבְּכֹ֨ר בֶּן־הַשְּׂנוּאָ֜ה יַכִּ֗יר לָ֤תֶת לוֹ֙ פִּ֣י שְׁנַ֔יִם בְּכֹ֥ל אֲשֶׁר־יִמָּצֵ֖א ל֑וֹ כִּי־הוּא֙ רֵאשִׁ֣ית אֹנ֔וֹ ל֖וֹ מִשְׁפַּ֥ט הַבְּכֹרָֽה׃{ס}
+כִּי֩ אֶת־הַבְּכֹ֨ר בֶּן־הַשְּׂנוּאָ֜ה יַכִּ֗יר לָ֤תֶת לוֹ֙ פִּ֣י שְׁנַ֔יִם בְּכֹ֥ל אֲשֶׁר־יִמָּצֵ֖א ל֑וֹ כִּי־הוּא֙ רֵאשִׁ֣ית אֹנ֔וֹ ל֖וֹ מִשְׁפַּ֥ט הַבְּכֹרָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11545,7 +11545,7 @@ And they shall say to the elders of his city: This son of ours turns aside and i
 [https://torahapp.org/share/book/Deuteronomy/r/21:21](https://torahapp.org/share/book/Deuteronomy/r/21:21)
 
 
-וּ֠רְגָמֻ֠הוּ כׇּל־אַנְשֵׁ֨י עִיר֤וֹ בָֽאֲבָנִים֙ וָמֵ֔ת וּבִֽעַרְתָּ֥ הָרָ֖ע מִקִּרְבֶּ֑ךָ וְכׇל־יִשְׂרָאֵ֖ל יִשְׁמְע֥וּ וְיִרָֽאוּ׃{ס}
+וּ֠רְגָמֻ֠הוּ כׇּל־אַנְשֵׁ֨י עִיר֤וֹ בָֽאֲבָנִים֙ וָמֵ֔ת וּבִֽעַרְתָּ֥ הָרָ֖ע מִקִּרְבֶּ֑ךָ וְכׇל־יִשְׂרָאֵ֖ל יִשְׁמְע֥וּ וְיִרָֽאוּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11585,7 +11585,7 @@ And if there be in a man a sin whose judgment is death [(the rationale of the ju
 [https://torahapp.org/share/book/Deuteronomy/r/21:23](https://torahapp.org/share/book/Deuteronomy/r/21:23)
 
 
-לֹא־תָלִ֨ין נִבְלָת֜וֹ עַל־הָעֵ֗ץ כִּֽי־קָב֤וֹר תִּקְבְּרֶ֙נּוּ֙ בַּיּ֣וֹם הַה֔וּא כִּֽי־קִלְלַ֥ת אֱלֹהִ֖ים תָּל֑וּי וְלֹ֤א תְטַמֵּא֙ אֶת־אַדְמָ֣תְךָ֔ אֲשֶׁר֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ נֹתֵ֥ן לְךָ֖ נַחֲלָֽה׃{ס}
+לֹא־תָלִ֨ין נִבְלָת֜וֹ עַל־הָעֵ֗ץ כִּֽי־קָב֤וֹר תִּקְבְּרֶ֙נּוּ֙ בַּיּ֣וֹם הַה֔וּא כִּֽי־קִלְלַ֥ת אֱלֹהִ֖ים תָּל֑וּי וְלֹ֤א תְטַמֵּא֙ אֶת־אַדְמָ֣תְךָ֔ אֲשֶׁר֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ נֹתֵ֥ן לְךָ֖ נַחֲלָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11648,7 +11648,7 @@ And if your brother is not near to you, and you do not know him, then you shall 
 [https://torahapp.org/share/book/Deuteronomy/r/22:3](https://torahapp.org/share/book/Deuteronomy/r/22:3)
 
 
-וְכֵ֧ן תַּעֲשֶׂ֣ה לַחֲמֹר֗וֹ וְכֵ֣ן תַּעֲשֶׂה֮ לְשִׂמְלָתוֹ֒ וְכֵ֣ן תַּעֲשֶׂ֗ה לְכׇל־אֲבֵדַ֥ת אָחִ֛יךָ אֲשֶׁר־תֹּאבַ֥ד מִמֶּ֖נּוּ וּמְצָאתָ֑הּ לֹ֥א תוּכַ֖ל לְהִתְעַלֵּֽם׃{ס}
+וְכֵ֧ן תַּעֲשֶׂ֣ה לַחֲמֹר֗וֹ וְכֵ֣ן תַּעֲשֶׂה֮ לְשִׂמְלָתוֹ֒ וְכֵ֣ן תַּעֲשֶׂ֗ה לְכׇל־אֲבֵדַ֥ת אָחִ֛יךָ אֲשֶׁר־תֹּאבַ֥ד מִמֶּ֖נּוּ וּמְצָאתָ֑הּ לֹ֥א תוּכַ֖ל לְהִתְעַלֵּֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11668,7 +11668,7 @@ And so shall you do with his ass, and so shall you do with his garment, and so s
 [https://torahapp.org/share/book/Deuteronomy/r/22:4](https://torahapp.org/share/book/Deuteronomy/r/22:4)
 
 
-לֹא־תִרְאֶה֩ אֶת־חֲמ֨וֹר אָחִ֜יךָ א֤וֹ שׁוֹרוֹ֙ נֹפְלִ֣ים בַּדֶּ֔רֶךְ וְהִתְעַלַּמְתָּ֖ מֵהֶ֑ם הָקֵ֥ם תָּקִ֖ים עִמּֽוֹ׃{ס}
+לֹא־תִרְאֶה֩ אֶת־חֲמ֨וֹר אָחִ֜יךָ א֤וֹ שׁוֹרוֹ֙ נֹפְלִ֣ים בַּדֶּ֔רֶךְ וְהִתְעַלַּמְתָּ֖ מֵהֶ֑ם הָקֵ֥ם תָּקִ֖ים עִמּֽוֹ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11688,7 +11688,7 @@ You shall not see the ass of your brother or his ox fallen on the way and ignore
 [https://torahapp.org/share/book/Deuteronomy/r/22:5](https://torahapp.org/share/book/Deuteronomy/r/22:5)
 
 
-לֹא־יִהְיֶ֤ה כְלִי־גֶ֙בֶר֙ עַל־אִשָּׁ֔ה וְלֹא־יִלְבַּ֥שׁ גֶּ֖בֶר שִׂמְלַ֣ת אִשָּׁ֑ה כִּ֧י תוֹעֲבַ֛ת יְהֹוָ֥ה אֱלֹהֶ֖יךָ כׇּל־עֹ֥שֵׂה אֵֽלֶּה׃{פ}
+לֹא־יִהְיֶ֤ה כְלִי־גֶ֙בֶר֙ עַל־אִשָּׁ֔ה וְלֹא־יִלְבַּ֥שׁ גֶּ֖בֶר שִׂמְלַ֣ת אִשָּׁ֑ה כִּ֧י תוֹעֲבַ֛ת יְהֹוָ֥ה אֱלֹהֶ֖יךָ כׇּל־עֹ֥שֵׂה אֵֽלֶּה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11708,7 +11708,7 @@ A man's garment shall not be upon a woman, [making her appear like a man, so tha
 [https://torahapp.org/share/book/Deuteronomy/r/22:6](https://torahapp.org/share/book/Deuteronomy/r/22:6)
 
 
-כִּ֣י יִקָּרֵ֣א ¹קַן־צִפּ֣וֹר׀לְפָנֶ֡יךָ בַּדֶּ֜רֶךְ בְּכׇל־עֵ֣ץ**׀** א֣וֹ עַל־הָאָ֗רֶץ אֶפְרֹחִים֙ א֣וֹ בֵיצִ֔ים וְהָאֵ֤ם רֹבֶ֙צֶת֙ עַל־הָֽאֶפְרֹחִ֔ים א֖וֹ עַל־הַבֵּיצִ֑ים לֹא־תִקַּ֥ח הָאֵ֖ם עַל־הַבָּנִֽים׃
+כִּ֣י יִקָּרֵ֣א ¹קַן־צִפּ֣וֹר ׀ לְפָנֶ֡יךָ בַּדֶּ֜רֶךְ בְּכׇל־עֵ֣ץ **׀** א֣וֹ עַל־הָאָ֗רֶץ אֶפְרֹחִים֙ א֣וֹ בֵיצִ֔ים וְהָאֵ֤ם רֹבֶ֙צֶת֙ עַל־הָֽאֶפְרֹחִ֔ים א֖וֹ עַל־הַבֵּיצִ֑ים לֹא־תִקַּ֥ח הָאֵ֖ם עַל־הַבָּנִֽים׃
 
 footnotes:
 ¹ (בספרי תימן קַן בקו״ף גדולה)
@@ -11731,7 +11731,7 @@ If there chance before you a bird's nest on the way [(This excludes what is alre
 [https://torahapp.org/share/book/Deuteronomy/r/22:7](https://torahapp.org/share/book/Deuteronomy/r/22:7)
 
 
-שַׁלֵּ֤חַ תְּשַׁלַּח֙ אֶת־הָאֵ֔ם וְאֶת־הַבָּנִ֖ים תִּֽקַּֽח־לָ֑ךְ לְמַ֙עַן֙ יִ֣יטַב לָ֔ךְ וְהַאֲרַכְתָּ֖ יָמִֽים׃{ס}
+שַׁלֵּ֤חַ תְּשַׁלַּח֙ אֶת־הָאֵ֔ם וְאֶת־הַבָּנִ֖ים תִּֽקַּֽח־לָ֑ךְ לְמַ֙עַן֙ יִ֣יטַב לָ֔ךְ וְהַאֲרַכְתָּ֖ יָמִֽים׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11771,7 +11771,7 @@ When thou buildest a new house, then thou shalt make a parapet for thy roof, tha
 [https://torahapp.org/share/book/Deuteronomy/r/22:9](https://torahapp.org/share/book/Deuteronomy/r/22:9)
 
 
-לֹא־תִזְרַ֥ע כַּרְמְךָ֖ כִּלְאָ֑יִם פֶּן־תִּקְדַּ֗שׁ הַֽמְלֵאָ֤ה הַזֶּ֙רַע֙ אֲשֶׁ֣ר תִּזְרָ֔ע וּתְבוּאַ֖ת הַכָּֽרֶם׃{ס}
+לֹא־תִזְרַ֥ע כַּרְמְךָ֖ כִּלְאָ֑יִם פֶּן־תִּקְדַּ֗שׁ הַֽמְלֵאָ֤ה הַזֶּ֙רַע֙ אֲשֶׁ֣ר תִּזְרָ֔ע וּתְבוּאַ֖ת הַכָּֽרֶם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11811,7 +11811,7 @@ You shall not plow [(The same applies to leading them tied together in the carry
 [https://torahapp.org/share/book/Deuteronomy/r/22:11](https://torahapp.org/share/book/Deuteronomy/r/22:11)
 
 
-לֹ֤א תִלְבַּשׁ֙ שַֽׁעַטְנֵ֔ז צֶ֥מֶר וּפִשְׁתִּ֖ים יַחְדָּֽו׃{ס}
+לֹ֤א תִלְבַּשׁ֙ שַֽׁעַטְנֵ֔ז צֶ֥מֶר וּפִשְׁתִּ֖ים יַחְדָּֽו׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11831,7 +11831,7 @@ You shall not wear sha'atnez [a mixture], wool and linen together.
 [https://torahapp.org/share/book/Deuteronomy/r/22:12](https://torahapp.org/share/book/Deuteronomy/r/22:12)
 
 
-גְּדִלִ֖ים תַּעֲשֶׂה־לָּ֑ךְ עַל־אַרְבַּ֛ע כַּנְפ֥וֹת כְּסוּתְךָ֖ אֲשֶׁ֥ר תְּכַסֶּה־בָּֽהּ׃{ס}
+גְּדִלִ֖ים תַּעֲשֶׂה־לָּ֑ךְ עַל־אַרְבַּ֛ע כַּנְפ֥וֹת כְּסוּתְךָ֖ אֲשֶׁ֥ר תְּכַסֶּה־בָּֽהּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11971,7 +11971,7 @@ Then the elders of the city shall take the man and chastise him [with stripes].
 [https://torahapp.org/share/book/Deuteronomy/r/22:19](https://torahapp.org/share/book/Deuteronomy/r/22:19)
 
 
-וְעָנְשׁ֨וּ אֹת֜וֹ מֵ֣אָה כֶ֗סֶף וְנָתְנוּ֙ לַאֲבִ֣י הַֽנַּעֲרָ֔ה כִּ֤י הוֹצִיא֙ שֵׁ֣ם רָ֔ע עַ֖ל בְּתוּלַ֣ת יִשְׂרָאֵ֑ל וְלֽוֹ־תִהְיֶ֣ה לְאִשָּׁ֔ה לֹא־יוּכַ֥ל לְשַׁלְּחָ֖הּ כׇּל־יָמָֽיו׃{ס}
+וְעָנְשׁ֨וּ אֹת֜וֹ מֵ֣אָה כֶ֗סֶף וְנָתְנוּ֙ לַאֲבִ֣י הַֽנַּעֲרָ֔ה כִּ֤י הוֹצִיא֙ שֵׁ֣ם רָ֔ע עַ֖ל בְּתוּלַ֣ת יִשְׂרָאֵ֑ל וְלֽוֹ־תִהְיֶ֣ה לְאִשָּׁ֔ה לֹא־יוּכַ֥ל לְשַׁלְּחָ֖הּ כׇּל־יָמָֽיו׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12011,7 +12011,7 @@ And if the matter were true, [(witnesses and prior warning obtaining that she ha
 [https://torahapp.org/share/book/Deuteronomy/r/22:21](https://torahapp.org/share/book/Deuteronomy/r/22:21)
 
 
-וְהוֹצִ֨יאוּ אֶת־הַֽנַּעֲרָ֜ אֶל־פֶּ֣תַח בֵּית־אָבִ֗יהָ וּסְקָל֩וּהָ֩ אַנְשֵׁ֨י עִירָ֤הּ בָּאֲבָנִים֙ וָמֵ֔תָה כִּֽי־עָשְׂתָ֤ה נְבָלָה֙ בְּיִשְׂרָאֵ֔ל לִזְנ֖וֹת בֵּ֣ית אָבִ֑יהָ וּבִֽעַרְתָּ֥ הָרָ֖ע מִקִּרְבֶּֽךָ׃{ס}
+וְהוֹצִ֨יאוּ אֶת־הַֽנַּעֲרָ֜ אֶל־פֶּ֣תַח בֵּית־אָבִ֗יהָ וּסְקָל֩וּהָ֩ אַנְשֵׁ֨י עִירָ֤הּ בָּאֲבָנִים֙ וָמֵ֔תָה כִּֽי־עָשְׂתָ֤ה נְבָלָה֙ בְּיִשְׂרָאֵ֔ל לִזְנ֖וֹת בֵּ֣ית אָבִ֑יהָ וּבִֽעַרְתָּ֥ הָרָ֖ע מִקִּרְבֶּֽךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12031,7 +12031,7 @@ Then they shall take out the maiden to the door of her father's house [("See the
 [https://torahapp.org/share/book/Deuteronomy/r/22:22](https://torahapp.org/share/book/Deuteronomy/r/22:22)
 
 
-כִּֽי־יִמָּצֵ֨א אִ֜ישׁ שֹׁכֵ֣ב**׀** עִם־אִשָּׁ֣ה בְעֻֽלַת־בַּ֗עַל וּמֵ֙תוּ֙ גַּם־שְׁנֵיהֶ֔ם הָאִ֛ישׁ הַשֹּׁכֵ֥ב עִם־הָאִשָּׁ֖ה וְהָאִשָּׁ֑ה וּבִֽעַרְתָּ֥ הָרָ֖ע מִיִּשְׂרָאֵֽל׃{ס}
+כִּֽי־יִמָּצֵ֨א אִ֜ישׁ שֹׁכֵ֣ב **׀** עִם־אִשָּׁ֣ה בְעֻֽלַת־בַּ֗עַל וּמֵ֙תוּ֙ גַּם־שְׁנֵיהֶ֔ם הָאִ֛ישׁ הַשֹּׁכֵ֥ב עִם־הָאִשָּׁ֖ה וְהָאִשָּׁ֑ה וּבִֽעַרְתָּ֥ הָרָ֖ע מִיִּשְׂרָאֵֽל׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12071,7 +12071,7 @@ If there be a maiden, a virgin, betrothed to a man, and a man find her in the ci
 [https://torahapp.org/share/book/Deuteronomy/r/22:24](https://torahapp.org/share/book/Deuteronomy/r/22:24)
 
 
-וְהוֹצֵאתֶ֨ם אֶת־שְׁנֵיהֶ֜ם אֶל־שַׁ֣עַר**׀** הָעִ֣יר הַהִ֗וא וּסְקַלְתֶּ֨ם אֹתָ֥ם בָּאֲבָנִים֮ וָמֵ֒תוּ֒ אֶת־הַֽנַּעֲרָ֗ עַל־דְּבַר֙ אֲשֶׁ֣ר לֹא־צָעֲקָ֣ה בָעִ֔יר וְאֶ֨ת־הָאִ֔ישׁ עַל־דְּבַ֥ר אֲשֶׁר־עִנָּ֖ה אֶת־אֵ֣שֶׁת רֵעֵ֑הוּ וּבִֽעַרְתָּ֥ הָרָ֖ע מִקִּרְבֶּֽךָ׃{ס}
+וְהוֹצֵאתֶ֨ם אֶת־שְׁנֵיהֶ֜ם אֶל־שַׁ֣עַר **׀** הָעִ֣יר הַהִ֗וא וּסְקַלְתֶּ֨ם אֹתָ֥ם בָּאֲבָנִים֮ וָמֵ֒תוּ֒ אֶת־הַֽנַּעֲרָ֗ עַל־דְּבַר֙ אֲשֶׁ֣ר לֹא־צָעֲקָ֣ה בָעִ֔יר וְאֶ֨ת־הָאִ֔ישׁ עַל־דְּבַ֥ר אֲשֶׁר־עִנָּ֖ה אֶת־אֵ֣שֶׁת רֵעֵ֑הוּ וּבִֽעַרְתָּ֥ הָרָ֖ע מִקִּרְבֶּֽךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12131,7 +12131,7 @@ But to the maiden shall you not do a thing; the maiden does not have a sin of de
 [https://torahapp.org/share/book/Deuteronomy/r/22:27](https://torahapp.org/share/book/Deuteronomy/r/22:27)
 
 
-כִּ֥י בַשָּׂדֶ֖ה מְצָאָ֑הּ צָעֲקָ֗ה הַֽנַּעֲרָ֙ הַמְאֹ֣רָשָׂ֔ה וְאֵ֥ין מוֹשִׁ֖יעַ לָֽהּ׃{ס}
+כִּ֥י בַשָּׂדֶ֖ה מְצָאָ֑הּ צָעֲקָ֗ה הַֽנַּעֲרָ֙ הַמְאֹ֣רָשָׂ֔ה וְאֵ֥ין מוֹשִׁ֖יעַ לָֽהּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12171,7 +12171,7 @@ If a man find a maiden, a virgin, who was not betrothed, and he seize her and li
 [https://torahapp.org/share/book/Deuteronomy/r/22:29](https://torahapp.org/share/book/Deuteronomy/r/22:29)
 
 
-וְ֠נָתַ֠ן הָאִ֨ישׁ הַשֹּׁכֵ֥ב עִמָּ֛הּ לַאֲבִ֥י הַֽנַּעֲרָ֖ חֲמִשִּׁ֣ים כָּ֑סֶף וְלֽוֹ־תִהְיֶ֣ה לְאִשָּׁ֗ה תַּ֚חַת אֲשֶׁ֣ר עִנָּ֔הּ לֹא־יוּכַ֥ל שַׁלְּחָ֖הּ כׇּל־יָמָֽיו׃{ס}
+וְ֠נָתַ֠ן הָאִ֨ישׁ הַשֹּׁכֵ֥ב עִמָּ֛הּ לַאֲבִ֥י הַֽנַּעֲרָ֖ חֲמִשִּׁ֣ים כָּ֑סֶף וְלֽוֹ־תִהְיֶ֣ה לְאִשָּׁ֗ה תַּ֚חַת אֲשֶׁ֣ר עִנָּ֔הּ לֹא־יוּכַ֥ל שַׁלְּחָ֖הּ כׇּל־יָמָֽיו׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12194,7 +12194,7 @@ Then the man who lies with her shall give to the father of the maiden fifty (she
 [https://torahapp.org/share/book/Deuteronomy/r/23:1](https://torahapp.org/share/book/Deuteronomy/r/23:1)
 
 
-לֹא־יִקַּ֥ח אִ֖ישׁ אֶת־אֵ֣שֶׁת אָבִ֑יו וְלֹ֥א יְגַלֶּ֖ה כְּנַ֥ף אָבִֽיו׃{ס}
+לֹא־יִקַּ֥ח אִ֖ישׁ אֶת־אֵ֣שֶׁת אָבִ֑יו וְלֹ֥א יְגַלֶּ֖ה כְּנַ֥ף אָבִֽיו׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12214,7 +12214,7 @@ A man shall not take his father's wife [(Marriage does not "take" in her)], and 
 [https://torahapp.org/share/book/Deuteronomy/r/23:2](https://torahapp.org/share/book/Deuteronomy/r/23:2)
 
 
-לֹֽא־יָבֹ֧א פְצֽוּעַ־דַּכָּ֛א¹ וּכְר֥וּת שׇׁפְכָ֖ה בִּקְהַ֥ל יְהֹוָֽה׃{ס}
+לֹֽא־יָבֹ֧א פְצֽוּעַ־דַּכָּ֛א¹ וּכְר֥וּת שׇׁפְכָ֖ה בִּקְהַ֥ל יְהֹוָֽה׃ {ס}
 
 footnotes:
 ¹ (בספרי ספרד ורוב ספרי אשכנז דַּכָּ֛ה)
@@ -12237,7 +12237,7 @@ A petzua dakkah [one whose testicles have been maimed or crushed] and a keruth s
 [https://torahapp.org/share/book/Deuteronomy/r/23:3](https://torahapp.org/share/book/Deuteronomy/r/23:3)
 
 
-לֹא־יָבֹ֥א מַמְזֵ֖ר בִּקְהַ֣ל יְהֹוָ֑ה גַּ֚ם דּ֣וֹר עֲשִׂירִ֔י לֹא־יָ֥בֹא ל֖וֹ בִּקְהַ֥ל יְהֹוָֽה׃{ס}
+לֹא־יָבֹ֥א מַמְזֵ֖ר בִּקְהַ֣ל יְהֹוָ֑ה גַּ֚ם דּ֣וֹר עֲשִׂירִ֔י לֹא־יָ֥בֹא ל֖וֹ בִּקְהַ֥ל יְהֹוָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12317,7 +12317,7 @@ And the L-rd your G-d did not desire to heed Bilam, and the L-rd your G-d turned
 [https://torahapp.org/share/book/Deuteronomy/r/23:7](https://torahapp.org/share/book/Deuteronomy/r/23:7)
 
 
-לֹא־תִדְרֹ֥שׁ שְׁלֹמָ֖ם וְטֹבָתָ֑ם כׇּל־יָמֶ֖יךָ לְעוֹלָֽם׃{ס}
+לֹא־תִדְרֹ֥שׁ שְׁלֹמָ֖ם וְטֹבָתָ֑ם כׇּל־יָמֶ֖יךָ לְעוֹלָֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12357,7 +12357,7 @@ You shall not [entirely] abominate an Edomi [even though he came out with a swor
 [https://torahapp.org/share/book/Deuteronomy/r/23:9](https://torahapp.org/share/book/Deuteronomy/r/23:9)
 
 
-בָּנִ֛ים אֲשֶׁר־יִוָּלְד֥וּ לָהֶ֖ם דּ֣וֹר שְׁלִישִׁ֑י יָבֹ֥א לָהֶ֖ם בִּקְהַ֥ל יְהֹוָֽה׃{ס}
+בָּנִ֛ים אֲשֶׁר־יִוָּלְד֥וּ לָהֶ֖ם דּ֣וֹר שְׁלִישִׁ֑י יָבֹ֥א לָהֶ֖ם בִּקְהַ֥ל יְהֹוָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12478,7 +12478,7 @@ And you shall have a spade, aside from your other implements, and it shall be, w
 [https://torahapp.org/share/book/Deuteronomy/r/23:15](https://torahapp.org/share/book/Deuteronomy/r/23:15)
 
 
-כִּי֩ יְהֹוָ֨ה אֱלֹהֶ֜יךָ מִתְהַלֵּ֣ךְ**׀** בְּקֶ֣רֶב מַחֲנֶ֗ךָ לְהַצִּֽילְךָ֙ וְלָתֵ֤ת אֹיְבֶ֙יךָ֙ לְפָנֶ֔יךָ וְהָיָ֥ה מַחֲנֶ֖יךָ קָד֑וֹשׁ וְלֹֽא־יִרְאֶ֤ה בְךָ֙ עֶרְוַ֣ת דָּבָ֔ר וְשָׁ֖ב מֵאַחֲרֶֽיךָ׃{ס}
+כִּי֩ יְהֹוָ֨ה אֱלֹהֶ֜יךָ מִתְהַלֵּ֣ךְ **׀** בְּקֶ֣רֶב מַחֲנֶ֗ךָ לְהַצִּֽילְךָ֙ וְלָתֵ֤ת אֹיְבֶ֙יךָ֙ לְפָנֶ֔יךָ וְהָיָ֥ה מַחֲנֶ֖יךָ קָד֑וֹשׁ וְלֹֽא־יִרְאֶ֤ה בְךָ֙ עֶרְוַ֣ת דָּבָ֔ר וְשָׁ֖ב מֵאַחֲרֶֽיךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12518,7 +12518,7 @@ You shall not hand over a slave [of the nations] to his master, who escaped to y
 [https://torahapp.org/share/book/Deuteronomy/r/23:17](https://torahapp.org/share/book/Deuteronomy/r/23:17)
 
 
-עִמְּךָ֞ יֵשֵׁ֣ב בְּקִרְבְּךָ֗ בַּמָּק֧וֹם אֲשֶׁר־יִבְחַ֛ר בְּאַחַ֥ד שְׁעָרֶ֖יךָ בַּטּ֣וֹב ל֑וֹ לֹ֖א תּוֹנֶֽנּוּ׃{ס}
+עִמְּךָ֞ יֵשֵׁ֣ב בְּקִרְבְּךָ֗ בַּמָּק֧וֹם אֲשֶׁר־יִבְחַ֛ר בְּאַחַ֥ד שְׁעָרֶ֖יךָ בַּטּ֣וֹב ל֑וֹ לֹ֖א תּוֹנֶֽנּוּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12558,7 +12558,7 @@ There shall be no harlot from the daughters of Israel, and there shall be no har
 [https://torahapp.org/share/book/Deuteronomy/r/23:19](https://torahapp.org/share/book/Deuteronomy/r/23:19)
 
 
-לֹא־תָבִיא֩ אֶתְנַ֨ן זוֹנָ֜ה וּמְחִ֣יר כֶּ֗לֶב בֵּ֛ית יְהֹוָ֥ה אֱלֹהֶ֖יךָ לְכׇל־נֶ֑דֶר כִּ֧י תוֹעֲבַ֛ת יְהֹוָ֥ה אֱלֹהֶ֖יךָ גַּם־שְׁנֵיהֶֽם׃{ס}
+לֹא־תָבִיא֩ אֶתְנַ֨ן זוֹנָ֜ה וּמְחִ֣יר כֶּ֗לֶב בֵּ֛ית יְהֹוָ֥ה אֱלֹהֶ֖יךָ לְכׇל־נֶ֑דֶר כִּ֧י תוֹעֲבַ֛ת יְהֹוָ֥ה אֱלֹהֶ֖יךָ גַּם־שְׁנֵיהֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12598,7 +12598,7 @@ You shall not give interest to your brother [(an exhortation to the borrower not
 [https://torahapp.org/share/book/Deuteronomy/r/23:21](https://torahapp.org/share/book/Deuteronomy/r/23:21)
 
 
-לַנׇּכְרִ֣י תַשִּׁ֔יךְ וּלְאָחִ֖יךָ לֹ֣א תַשִּׁ֑יךְ לְמַ֨עַן יְבָרֶכְךָ֜ יְהֹוָ֣ה אֱלֹהֶ֗יךָ בְּכֹל֙ מִשְׁלַ֣ח יָדֶ֔ךָ עַל־הָאָ֕רֶץ אֲשֶׁר־אַתָּ֥ה בָא־שָׁ֖מָּה לְרִשְׁתָּֽהּ׃{ס}
+לַנׇּכְרִ֣י תַשִּׁ֔יךְ וּלְאָחִ֖יךָ לֹ֣א תַשִּׁ֑יךְ לְמַ֨עַן יְבָרֶכְךָ֜ יְהֹוָ֣ה אֱלֹהֶ֗יךָ בְּכֹל֙ מִשְׁלַ֣ח יָדֶ֔ךָ עַל־הָאָ֕רֶץ אֲשֶׁר־אַתָּ֥ה בָא־שָׁ֖מָּה לְרִשְׁתָּֽהּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12658,7 +12658,7 @@ But if you forbear to vow, it will not be a sin in you.
 [https://torahapp.org/share/book/Deuteronomy/r/23:24](https://torahapp.org/share/book/Deuteronomy/r/23:24)
 
 
-מוֹצָ֥א שְׂפָתֶ֖יךָ תִּשְׁמֹ֣ר וְעָשִׂ֑יתָ כַּאֲשֶׁ֨ר נָדַ֜רְתָּ לַיהֹוָ֤ה אֱלֹהֶ֙יךָ֙ נְדָבָ֔ה אֲשֶׁ֥ר דִּבַּ֖רְתָּ בְּפִֽיךָ׃{ס}
+מוֹצָ֥א שְׂפָתֶ֖יךָ תִּשְׁמֹ֣ר וְעָשִׂ֑יתָ כַּאֲשֶׁ֨ר נָדַ֜רְתָּ לַיהֹוָ֤ה אֱלֹהֶ֙יךָ֙ נְדָבָ֔ה אֲשֶׁ֥ר דִּבַּ֖רְתָּ בְּפִֽיךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12678,7 +12678,7 @@ What issues from your lips shall you observe and you shall do, as you vowed to t
 [https://torahapp.org/share/book/Deuteronomy/r/23:25](https://torahapp.org/share/book/Deuteronomy/r/23:25)
 
 
-כִּ֤י תָבֹא֙ בְּכֶ֣רֶם רֵעֶ֔ךָ וְאָכַלְתָּ֧ עֲנָבִ֛ים כְּנַפְשְׁךָ֖ שׇׂבְעֶ֑ךָ וְאֶֽל־כֶּלְיְךָ֖ לֹ֥א תִתֵּֽן׃{ס}
+כִּ֤י תָבֹא֙ בְּכֶ֣רֶם רֵעֶ֔ךָ וְאָכַלְתָּ֧ עֲנָבִ֛ים כְּנַפְשְׁךָ֖ שׇׂבְעֶ֑ךָ וְאֶֽל־כֶּלְיְךָ֖ לֹ֥א תִתֵּֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12698,7 +12698,7 @@ If you [a worker] come into the vineyard of your neighbor, you may eat grapes as
 [https://torahapp.org/share/book/Deuteronomy/r/23:26](https://torahapp.org/share/book/Deuteronomy/r/23:26)
 
 
-כִּ֤י תָבֹא֙ בְּקָמַ֣ת רֵעֶ֔ךָ וְקָטַפְתָּ֥ מְלִילֹ֖ת בְּיָדֶ֑ךָ וְחֶרְמֵשׁ֙ לֹ֣א תָנִ֔יף עַ֖ל קָמַ֥ת רֵעֶֽךָ׃{ס}
+כִּ֤י תָבֹא֙ בְּקָמַ֣ת רֵעֶ֔ךָ וְקָטַפְתָּ֥ מְלִילֹ֖ת בְּיָדֶ֑ךָ וְחֶרְמֵשׁ֙ לֹ֣א תָנִ֔יף עַ֖ל קָמַ֥ת רֵעֶֽךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12781,7 +12781,7 @@ And the second man shall hate her [(This is a prognostication)], and he shall wr
 [https://torahapp.org/share/book/Deuteronomy/r/24:4](https://torahapp.org/share/book/Deuteronomy/r/24:4)
 
 
-לֹא־יוּכַ֣ל בַּעְלָ֣הּ הָרִאשׁ֣וֹן אֲשֶֽׁר־שִׁ֠לְּחָ֠הּ לָשׁ֨וּב לְקַחְתָּ֜הּ לִהְי֧וֹת ל֣וֹ לְאִשָּׁ֗ה אַחֲרֵי֙ אֲשֶׁ֣ר הֻטַּמָּ֔אָה כִּֽי־תוֹעֵבָ֥ה הִ֖וא לִפְנֵ֣י יְהֹוָ֑ה וְלֹ֤א תַחֲטִיא֙ אֶת־הָאָ֔רֶץ אֲשֶׁר֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ נֹתֵ֥ן לְךָ֖ נַחֲלָֽה׃{ס}
+לֹא־יוּכַ֣ל בַּעְלָ֣הּ הָרִאשׁ֣וֹן אֲשֶֽׁר־שִׁ֠לְּחָ֠הּ לָשׁ֨וּב לְקַחְתָּ֜הּ לִהְי֧וֹת ל֣וֹ לְאִשָּׁ֗ה אַחֲרֵי֙ אֲשֶׁ֣ר הֻטַּמָּ֔אָה כִּֽי־תוֹעֵבָ֥ה הִ֖וא לִפְנֵ֣י יְהֹוָ֑ה וְלֹ֤א תַחֲטִיא֙ אֶת־הָאָ֔רֶץ אֲשֶׁר֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ נֹתֵ֥ן לְךָ֖ נַחֲלָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12822,7 +12822,7 @@ If a man take a new wife [one who is new to him, even a widow; but not a returne
 [https://torahapp.org/share/book/Deuteronomy/r/24:6](https://torahapp.org/share/book/Deuteronomy/r/24:6)
 
 
-לֹא־יַחֲבֹ֥ל רֵחַ֖יִם וָרָ֑כֶב כִּי־נֶ֖פֶשׁ ה֥וּא חֹבֵֽל׃{ס}
+לֹא־יַחֲבֹ֥ל רֵחַ֖יִם וָרָ֑כֶב כִּי־נֶ֖פֶשׁ ה֥וּא חֹבֵֽל׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12842,7 +12842,7 @@ One shall not take as a pledge [for a debt, in beth-din, something essential to 
 [https://torahapp.org/share/book/Deuteronomy/r/24:7](https://torahapp.org/share/book/Deuteronomy/r/24:7)
 
 
-כִּי־יִמָּצֵ֣א אִ֗ישׁ גֹּנֵ֨ב נֶ֤פֶשׁ מֵאֶחָיו֙ מִבְּנֵ֣י יִשְׂרָאֵ֔ל וְהִתְעַמֶּר־בּ֖וֹ וּמְכָר֑וֹ וּמֵת֙ הַגַּנָּ֣ב הַה֔וּא וּבִֽעַרְתָּ֥ הָרָ֖ע מִקִּרְבֶּֽךָ׃{ס}
+כִּי־יִמָּצֵ֣א אִ֗ישׁ גֹּנֵ֨ב נֶ֤פֶשׁ מֵאֶחָיו֙ מִבְּנֵ֣י יִשְׂרָאֵ֔ל וְהִתְעַמֶּר־בּ֖וֹ וּמְכָר֑וֹ וּמֵת֙ הַגַּנָּ֣ב הַה֔וּא וּבִֽעַרְתָּ֥ הָרָ֖ע מִקִּרְבֶּֽךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12882,7 +12882,7 @@ Be heedful of the plague-spot of leprosy to take great care [not to pluck out th
 [https://torahapp.org/share/book/Deuteronomy/r/24:9](https://torahapp.org/share/book/Deuteronomy/r/24:9)
 
 
-זָכ֕וֹר אֵ֧ת אֲשֶׁר־עָשָׂ֛ה יְהֹוָ֥ה אֱלֹהֶ֖יךָ לְמִרְיָ֑ם בַּדֶּ֖רֶךְ בְּצֵאתְכֶ֥ם מִמִּצְרָֽיִם׃{ס}
+זָכ֕וֹר אֵ֧ת אֲשֶׁר־עָשָׂ֛ה יְהֹוָ֥ה אֱלֹהֶ֖יךָ לְמִרְיָ֑ם בַּדֶּ֖רֶךְ בְּצֵאתְכֶ֥ם מִמִּצְרָֽיִם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12962,7 +12962,7 @@ And if he is a poor man, you shall not lie down with his pledge [in your possess
 [https://torahapp.org/share/book/Deuteronomy/r/24:13](https://torahapp.org/share/book/Deuteronomy/r/24:13)
 
 
-הָשֵׁב֩ תָּשִׁ֨יב ל֤וֹ אֶֽת־הַעֲבוֹט֙ כְּב֣וֹא הַשֶּׁ֔מֶשׁ וְשָׁכַ֥ב בְּשַׂלְמָת֖וֹ וּבֵֽרְכֶ֑ךָּ וּלְךָ֙ תִּהְיֶ֣ה צְדָקָ֔ה לִפְנֵ֖י יְהֹוָ֥ה אֱלֹהֶֽיךָ׃{ס}
+הָשֵׁב֩ תָּשִׁ֨יב ל֤וֹ אֶֽת־הַעֲבוֹט֙ כְּב֣וֹא הַשֶּׁ֔מֶשׁ וְשָׁכַ֥ב בְּשַׂלְמָת֖וֹ וּבֵֽרְכֶ֑ךָּ וּלְךָ֙ תִּהְיֶ֣ה צְדָקָ֔ה לִפְנֵ֖י יְהֹוָ֥ה אֱלֹהֶֽיךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13002,7 +13002,7 @@ You shall not oppress a hired laborer who is poor and needy, of your brothers [(
 [https://torahapp.org/share/book/Deuteronomy/r/24:15](https://torahapp.org/share/book/Deuteronomy/r/24:15)
 
 
-בְּיוֹמוֹ֩ תִתֵּ֨ן שְׂכָר֜וֹ וְֽלֹא־תָב֧וֹא עָלָ֣יו הַשֶּׁ֗מֶשׁ כִּ֤י עָנִי֙ ה֔וּא וְאֵלָ֕יו ה֥וּא נֹשֵׂ֖א אֶת־נַפְשׁ֑וֹ וְלֹֽא־יִקְרָ֤א עָלֶ֙יךָ֙ אֶל־יְהֹוָ֔ה וְהָיָ֥ה בְךָ֖ חֵֽטְא׃{ס}
+בְּיוֹמוֹ֩ תִתֵּ֨ן שְׂכָר֜וֹ וְֽלֹא־תָב֧וֹא עָלָ֣יו הַשֶּׁ֗מֶשׁ כִּ֤י עָנִי֙ ה֔וּא וְאֵלָ֕יו ה֥וּא נֹשֵׂ֖א אֶת־נַפְשׁ֑וֹ וְלֹֽא־יִקְרָ֤א עָלֶ֙יךָ֙ אֶל־יְהֹוָ֔ה וְהָיָ֥ה בְךָ֖ חֵֽטְא׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13022,7 +13022,7 @@ In his day shall you give his wage, and the sun shall not go down upon it; for h
 [https://torahapp.org/share/book/Deuteronomy/r/24:16](https://torahapp.org/share/book/Deuteronomy/r/24:16)
 
 
-לֹֽא־יוּמְת֤וּ אָבוֹת֙ עַל־בָּנִ֔ים וּבָנִ֖ים לֹא־יוּמְת֣וּ עַל־אָב֑וֹת אִ֥ישׁ בְּחֶטְא֖וֹ יוּמָֽתוּ׃{ס}
+לֹֽא־יוּמְת֤וּ אָבוֹת֙ עַל־בָּנִ֔ים וּבָנִ֖ים לֹא־יוּמְת֣וּ עַל־אָב֑וֹת אִ֥ישׁ בְּחֶטְא֖וֹ יוּמָֽתוּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13062,7 +13062,7 @@ You shall not pervert the judgment of a stranger and an orphan [One who does so 
 [https://torahapp.org/share/book/Deuteronomy/r/24:18](https://torahapp.org/share/book/Deuteronomy/r/24:18)
 
 
-וְזָכַרְתָּ֗ כִּ֣י עֶ֤בֶד הָיִ֙יתָ֙ בְּמִצְרַ֔יִם וַֽיִּפְדְּךָ֛ יְהֹוָ֥ה אֱלֹהֶ֖יךָ מִשָּׁ֑ם עַל־כֵּ֞ן אָנֹכִ֤י מְצַוְּךָ֙ לַעֲשׂ֔וֹת אֶת־הַדָּבָ֖ר הַזֶּֽה׃{ס}
+וְזָכַרְתָּ֗ כִּ֣י עֶ֤בֶד הָיִ֙יתָ֙ בְּמִצְרַ֔יִם וַֽיִּפְדְּךָ֛ יְהֹוָ֥ה אֱלֹהֶ֖יךָ מִשָּׁ֑ם עַל־כֵּ֞ן אָנֹכִ֤י מְצַוְּךָ֙ לַעֲשׂ֔וֹת אֶת־הַדָּבָ֖ר הַזֶּֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13082,7 +13082,7 @@ And you shall remember that you were a slave in Egypt, and the L-rd your G-d red
 [https://torahapp.org/share/book/Deuteronomy/r/24:19](https://torahapp.org/share/book/Deuteronomy/r/24:19)
 
 
-כִּ֣י תִקְצֹר֩ קְצִֽירְךָ֨ בְשָׂדֶ֜ךָ וְשָֽׁכַחְתָּ֧ עֹ֣מֶר בַּשָּׂדֶ֗ה לֹ֤א תָשׁוּב֙ לְקַחְתּ֔וֹ לַגֵּ֛ר לַיָּת֥וֹם וְלָאַלְמָנָ֖ה יִהְיֶ֑ה לְמַ֤עַן יְבָרֶכְךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ בְּכֹ֖ל מַעֲשֵׂ֥ה יָדֶֽיךָ׃{ס}
+כִּ֣י תִקְצֹר֩ קְצִֽירְךָ֨ בְשָׂדֶ֜ךָ וְשָֽׁכַחְתָּ֧ עֹ֣מֶר בַּשָּׂדֶ֗ה לֹ֤א תָשׁוּב֙ לְקַחְתּ֔וֹ לַגֵּ֛ר לַיָּת֥וֹם וְלָאַלְמָנָ֖ה יִהְיֶ֑ה לְמַ֤עַן יְבָרֶכְךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ בְּכֹ֖ל מַעֲשֵׂ֥ה יָדֶֽיךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13142,7 +13142,7 @@ When you cut your vineyard, do not glean it after you [i.e., Do not take the ten
 [https://torahapp.org/share/book/Deuteronomy/r/24:22](https://torahapp.org/share/book/Deuteronomy/r/24:22)
 
 
-וְזָ֣כַרְתָּ֔ כִּי־עֶ֥בֶד הָיִ֖יתָ בְּאֶ֣רֶץ מִצְרָ֑יִם עַל־כֵּ֞ן אָנֹכִ֤י מְצַוְּךָ֙ לַעֲשׂ֔וֹת אֶת־הַדָּבָ֖ר הַזֶּֽה׃{ס}
+וְזָ֣כַרְתָּ֔ כִּי־עֶ֥בֶד הָיִ֖יתָ בְּאֶ֣רֶץ מִצְרָ֑יִם עַל־כֵּ֞ן אָנֹכִ֤י מְצַוְּךָ֙ לַעֲשׂ֔וֹת אֶת־הַדָּבָ֖ר הַזֶּֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13226,7 +13226,7 @@ forty [i.e., thirty-nine] shall he smite him, and not more [(an exhortation agai
 [https://torahapp.org/share/book/Deuteronomy/r/25:4](https://torahapp.org/share/book/Deuteronomy/r/25:4)
 
 
-לֹא־תַחְסֹ֥ם שׁ֖וֹר בְּדִישֽׁוֹ׃{ס}
+לֹא־תַחְסֹ֥ם שׁ֖וֹר בְּדִישֽׁוֹ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13346,7 +13346,7 @@ Then his yevamah shall draw near to him before the eyes of the elders, and she s
 [https://torahapp.org/share/book/Deuteronomy/r/25:10](https://torahapp.org/share/book/Deuteronomy/r/25:10)
 
 
-וְנִקְרָ֥א שְׁמ֖וֹ בְּיִשְׂרָאֵ֑ל בֵּ֖ית חֲל֥וּץ הַנָּֽעַל׃{ס}
+וְנִקְרָ֥א שְׁמ֖וֹ בְּיִשְׂרָאֵ֑ל בֵּ֖ית חֲל֥וּץ הַנָּֽעַל׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13386,7 +13386,7 @@ If men strive together, a man and his brother, and the wife of one draw near to 
 [https://torahapp.org/share/book/Deuteronomy/r/25:12](https://torahapp.org/share/book/Deuteronomy/r/25:12)
 
 
-וְקַצֹּתָ֖ה אֶת־כַּפָּ֑הּ לֹ֥א תָח֖וֹס עֵינֶֽךָ׃{ס}
+וְקַצֹּתָ֖ה אֶת־כַּפָּ֑הּ לֹ֥א תָח֖וֹס עֵינֶֽךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13466,7 +13466,7 @@ But thou shalt have a perfect and just weight, a perfect and just measure shalt 
 [https://torahapp.org/share/book/Deuteronomy/r/25:16](https://torahapp.org/share/book/Deuteronomy/r/25:16)
 
 
-כִּ֧י תוֹעֲבַ֛ת יְהֹוָ֥ה אֱלֹהֶ֖יךָ כׇּל־עֹ֣שֵׂה אֵ֑לֶּה כֹּ֖ל עֹ֥שֵׂה עָֽוֶל׃{פ}
+כִּ֧י תוֹעֲבַ֛ת יְהֹוָ֥ה אֱלֹהֶ֖יךָ כׇּל־עֹ֣שֵׂה אֵ֑לֶּה כֹּ֖ל עֹ֥שֵׂה עָֽוֶל׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13526,7 +13526,7 @@ Who chanced upon you on the way and cut off [the membrums] from you [and cast th
 [https://torahapp.org/share/book/Deuteronomy/r/25:19](https://torahapp.org/share/book/Deuteronomy/r/25:19)
 
 
-וְהָיָ֡ה בְּהָנִ֣יחַ יְהֹוָ֣ה אֱלֹהֶ֣יךָ׀לְ֠ךָ֠ מִכׇּל־אֹ֨יְבֶ֜יךָ מִסָּבִ֗יב בָּאָ֙רֶץ֙ אֲשֶׁ֣ר יְהֹוָה־אֱ֠לֹהֶ֠יךָ נֹתֵ֨ן לְךָ֤ נַחֲלָה֙ לְרִשְׁתָּ֔הּ תִּמְחֶה֙ אֶת־זֵ֣כֶר עֲמָלֵ֔ק מִתַּ֖חַת הַשָּׁמָ֑יִם לֹ֖א תִּשְׁכָּֽח׃{פ}
+וְהָיָ֡ה בְּהָנִ֣יחַ יְהֹוָ֣ה אֱלֹהֶ֣יךָ ׀ לְ֠ךָ֠ מִכׇּל־אֹ֨יְבֶ֜יךָ מִסָּבִ֗יב בָּאָ֙רֶץ֙ אֲשֶׁ֣ר יְהֹוָה־אֱ֠לֹהֶ֠יךָ נֹתֵ֨ן לְךָ֤ נַחֲלָה֙ לְרִשְׁתָּ֔הּ תִּמְחֶה֙ אֶת־זֵ֣כֶר עֲמָלֵ֔ק מִתַּ֖חַת הַשָּׁמָ֑יִם לֹ֖א תִּשְׁכָּֽח׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13569,7 +13569,7 @@ And it shall be, when you come to the land that the L-rd your G-d gives to you a
 [https://torahapp.org/share/book/Deuteronomy/r/26:2](https://torahapp.org/share/book/Deuteronomy/r/26:2)
 
 
-וְלָקַחְתָּ֞ מֵרֵאשִׁ֣ית**׀** כׇּל־פְּרִ֣י הָאֲדָמָ֗ה אֲשֶׁ֨ר תָּבִ֧יא מֵֽאַרְצְךָ֛ אֲשֶׁ֨ר יְהֹוָ֧ה אֱלֹהֶ֛יךָ נֹתֵ֥ן לָ֖ךְ וְשַׂמְתָּ֣ בַטֶּ֑נֶא וְהָֽלַכְתָּ֙ אֶל־הַמָּק֔וֹם אֲשֶׁ֤ר יִבְחַר֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ לְשַׁכֵּ֥ן שְׁמ֖וֹ שָֽׁם׃
+וְלָקַחְתָּ֞ מֵרֵאשִׁ֣ית **׀** כׇּל־פְּרִ֣י הָאֲדָמָ֗ה אֲשֶׁ֨ר תָּבִ֧יא מֵֽאַרְצְךָ֛ אֲשֶׁ֨ר יְהֹוָ֧ה אֱלֹהֶ֛יךָ נֹתֵ֥ן לָ֖ךְ וְשַׂמְתָּ֣ בַטֶּ֑נֶא וְהָֽלַכְתָּ֙ אֶל־הַמָּק֔וֹם אֲשֶׁ֤ר יִבְחַר֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ לְשַׁכֵּ֥ן שְׁמ֖וֹ שָֽׁם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13629,7 +13629,7 @@ And the Cohein shall take the basket from your hand [to wave it (The Cohein plac
 [https://torahapp.org/share/book/Deuteronomy/r/26:5](https://torahapp.org/share/book/Deuteronomy/r/26:5)
 
 
-וְעָנִ֨יתָ וְאָמַרְתָּ֜ לִפְנֵ֣י**׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ אֲרַמִּי֙ אֹבֵ֣ד אָבִ֔י וַיֵּ֣רֶד מִצְרַ֔יְמָה וַיָּ֥גׇר שָׁ֖ם בִּמְתֵ֣י מְעָ֑ט וַֽיְהִי־שָׁ֕ם לְג֥וֹי גָּד֖וֹל עָצ֥וּם וָרָֽב׃
+וְעָנִ֨יתָ וְאָמַרְתָּ֜ לִפְנֵ֣י **׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ אֲרַמִּי֙ אֹבֵ֣ד אָבִ֔י וַיֵּ֣רֶד מִצְרַ֔יְמָה וַיָּ֥גׇר שָׁ֖ם בִּמְתֵ֣י מְעָ֑ט וַֽיְהִי־שָׁ֕ם לְג֥וֹי גָּד֖וֹל עָצ֥וּם וָרָֽב׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13749,7 +13749,7 @@ And now, behold, I have brought the first of the fruit of the land, which You, O
 [https://torahapp.org/share/book/Deuteronomy/r/26:11](https://torahapp.org/share/book/Deuteronomy/r/26:11)
 
 
-וְשָׂמַחְתָּ֣ בְכׇל־הַטּ֗וֹב אֲשֶׁ֧ר נָֽתַן־לְךָ֛ יְהֹוָ֥ה אֱלֹהֶ֖יךָ וּלְבֵיתֶ֑ךָ אַתָּה֙ וְהַלֵּוִ֔י וְהַגֵּ֖ר אֲשֶׁ֥ר בְּקִרְבֶּֽךָ׃{ס}
+וְשָׂמַחְתָּ֣ בְכׇל־הַטּ֗וֹב אֲשֶׁ֧ר נָֽתַן־לְךָ֛ יְהֹוָ֥ה אֱלֹהֶ֖יךָ וּלְבֵיתֶ֑ךָ אַתָּה֙ וְהַלֵּוִ֔י וְהַגֵּ֖ר אֲשֶׁ֥ר בְּקִרְבֶּֽךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13829,7 +13829,7 @@ I did not eat in my mourning of it, [it being forbidden to a mourner], and I did
 [https://torahapp.org/share/book/Deuteronomy/r/26:15](https://torahapp.org/share/book/Deuteronomy/r/26:15)
 
 
-הַשְׁקִ֩יפָה֩ מִמְּע֨וֹן קׇדְשְׁךָ֜ מִן־הַשָּׁמַ֗יִם וּבָרֵ֤ךְ אֶֽת־עַמְּךָ֙ אֶת־יִשְׂרָאֵ֔ל וְאֵת֙ הָאֲדָמָ֔ה אֲשֶׁ֥ר נָתַ֖תָּה לָ֑נוּ כַּאֲשֶׁ֤ר נִשְׁבַּ֙עְתָּ֙ לַאֲבֹתֵ֔ינוּ אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָֽשׁ׃{ס}
+הַשְׁקִ֩יפָה֩ מִמְּע֨וֹן קׇדְשְׁךָ֜ מִן־הַשָּׁמַ֗יִם וּבָרֵ֤ךְ אֶֽת־עַמְּךָ֙ אֶת־יִשְׂרָאֵ֔ל וְאֵת֙ הָאֲדָמָ֔ה אֲשֶׁ֥ר נָתַ֖תָּה לָ֑נוּ כַּאֲשֶׁ֤ר נִשְׁבַּ֙עְתָּ֙ לַאֲבֹתֵ֔ינוּ אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָֽשׁ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13910,7 +13910,7 @@ And the L-rd did single you out this day to be to Him as a chosen people, as He 
 [https://torahapp.org/share/book/Deuteronomy/r/26:19](https://torahapp.org/share/book/Deuteronomy/r/26:19)
 
 
-וּֽלְתִתְּךָ֣ עֶלְי֗וֹן עַ֤ל כׇּל־הַגּוֹיִם֙ אֲשֶׁ֣ר עָשָׂ֔ה לִתְהִלָּ֖ה וּלְשֵׁ֣ם וּלְתִפְאָ֑רֶת וְלִֽהְיֹתְךָ֧ עַם־קָדֹ֛שׁ לַיהֹוָ֥ה אֱלֹהֶ֖יךָ כַּאֲשֶׁ֥ר דִּבֵּֽר׃{פ}
+וּֽלְתִתְּךָ֣ עֶלְי֗וֹן עַ֤ל כׇּל־הַגּוֹיִם֙ אֲשֶׁ֣ר עָשָׂ֔ה לִתְהִלָּ֖ה וּלְשֵׁ֣ם וּלְתִפְאָ֑רֶת וְלִֽהְיֹתְךָ֧ עַם־קָדֹ֛שׁ לַיהֹוָ֥ה אֱלֹהֶ֖יךָ כַּאֲשֶׁ֥ר דִּבֵּֽר׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13973,7 +13973,7 @@ And it shall be, on the day that you cross the Jordan to the land that the L-rd 
 [https://torahapp.org/share/book/Deuteronomy/r/27:3](https://torahapp.org/share/book/Deuteronomy/r/27:3)
 
 
-וְכָתַבְתָּ֣ עֲלֵיהֶ֗ן אֶֽת־כׇּל־דִּבְרֵ֛י הַתּוֹרָ֥ה הַזֹּ֖את בְּעׇבְרֶ֑ךָ לְמַ֡עַן אֲשֶׁר֩ תָּבֹ֨א אֶל־הָאָ֜רֶץ אֲֽשֶׁר־יְהֹוָ֥ה אֱלֹהֶ֣יךָ**׀** נֹתֵ֣ן לְךָ֗ אֶ֣רֶץ זָבַ֤ת חָלָב֙ וּדְבַ֔שׁ כַּאֲשֶׁ֥ר דִּבֶּ֛ר יְהֹוָ֥ה אֱלֹהֵֽי־אֲבֹתֶ֖יךָ לָֽךְ׃
+וְכָתַבְתָּ֣ עֲלֵיהֶ֗ן אֶֽת־כׇּל־דִּבְרֵ֛י הַתּוֹרָ֥ה הַזֹּ֖את בְּעׇבְרֶ֑ךָ לְמַ֡עַן אֲשֶׁר֩ תָּבֹ֨א אֶל־הָאָ֜רֶץ אֲֽשֶׁר־יְהֹוָ֥ה אֱלֹהֶ֣יךָ **׀** נֹתֵ֣ן לְךָ֗ אֶ֣רֶץ זָבַ֤ת חָלָב֙ וּדְבַ֔שׁ כַּאֲשֶׁ֥ר דִּבֶּ֛ר יְהֹוָ֥ה אֱלֹהֵֽי־אֲבֹתֶ֖יךָ לָֽךְ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14073,7 +14073,7 @@ And you shall sacrifice peace-offerings and you shall eat there, and you shall r
 [https://torahapp.org/share/book/Deuteronomy/r/27:8](https://torahapp.org/share/book/Deuteronomy/r/27:8)
 
 
-וְכָתַבְתָּ֣ עַל־הָאֲבָנִ֗ים אֶֽת־כׇּל־דִּבְרֵ֛י הַתּוֹרָ֥ה הַזֹּ֖את בַּאֵ֥ר הֵיטֵֽב׃{ס}
+וְכָתַבְתָּ֣ עַל־הָאֲבָנִ֗ים אֶֽת־כׇּל־דִּבְרֵ֛י הַתּוֹרָ֥ה הַזֹּ֖את בַּאֵ֥ר הֵיטֵֽב׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14093,7 +14093,7 @@ And you shall write on the stones all the words of this Torah, well explained [i
 [https://torahapp.org/share/book/Deuteronomy/r/27:9](https://torahapp.org/share/book/Deuteronomy/r/27:9)
 
 
-וַיְדַבֵּ֤ר מֹשֶׁה֙ וְהַכֹּהֲנִ֣ים הַלְוִיִּ֔ם אֶ֥ל כׇּל־יִשְׂרָאֵ֖ל לֵאמֹ֑ר הַסְכֵּ֤ת׀וּשְׁמַע֙ יִשְׂרָאֵ֔ל הַיּ֤וֹם הַזֶּה֙ נִהְיֵ֣יתָֽ לְעָ֔ם לַיהֹוָ֖ה אֱלֹהֶֽיךָ׃
+וַיְדַבֵּ֤ר מֹשֶׁה֙ וְהַכֹּהֲנִ֣ים הַלְוִיִּ֔ם אֶ֥ל כׇּל־יִשְׂרָאֵ֖ל לֵאמֹ֑ר הַסְכֵּ֤ת ׀ וּשְׁמַע֙ יִשְׂרָאֵ֔ל הַיּ֤וֹם הַזֶּה֙ נִהְיֵ֣יתָֽ לְעָ֔ם לַיהֹוָ֖ה אֱלֹהֶֽיךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14113,7 +14113,7 @@ And Moses and the Cohanim, the Levites, spoke to all of Israel, saying: Listen a
 [https://torahapp.org/share/book/Deuteronomy/r/27:10](https://torahapp.org/share/book/Deuteronomy/r/27:10)
 
 
-וְשָׁ֣מַעְתָּ֔ בְּק֖וֹל יְהֹוָ֣ה אֱלֹהֶ֑יךָ וְעָשִׂ֤יתָ אֶת־מִצְוֺתָו֙ וְאֶת־חֻקָּ֔יו אֲשֶׁ֛ר אָנֹכִ֥י מְצַוְּךָ֖ הַיּֽוֹם׃{ס}
+וְשָׁ֣מַעְתָּ֔ בְּק֖וֹל יְהֹוָ֣ה אֱלֹהֶ֑יךָ וְעָשִׂ֤יתָ אֶת־מִצְוֺתָו֙ וְאֶת־חֻקָּ֔יו אֲשֶׁ֛ר אָנֹכִ֥י מְצַוְּךָ֖ הַיּֽוֹם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14193,7 +14193,7 @@ And these shall stand for the curse on Mount Eival: Reuven, Gad, and Asher, and 
 [https://torahapp.org/share/book/Deuteronomy/r/27:14](https://torahapp.org/share/book/Deuteronomy/r/27:14)
 
 
-וְעָנ֣וּ הַלְוִיִּ֗ם וְאָ֥מְר֛וּ אֶל־כׇּל־אִ֥ישׁ יִשְׂרָאֵ֖ל ק֥וֹל רָֽם׃{ס}
+וְעָנ֣וּ הַלְוִיִּ֗ם וְאָ֥מְר֛וּ אֶל־כׇּל־אִ֥ישׁ יִשְׂרָאֵ֖ל ק֥וֹל רָֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14213,7 +14213,7 @@ And the Levites shall lift their voices, and they shall say to all the men of Is
 [https://torahapp.org/share/book/Deuteronomy/r/27:15](https://torahapp.org/share/book/Deuteronomy/r/27:15)
 
 
-אָר֣וּר הָאִ֡ישׁ אֲשֶׁ֣ר יַעֲשֶׂה֩ פֶ֨סֶל וּמַסֵּכָ֜ה תּוֹעֲבַ֣ת יְהֹוָ֗ה מַעֲשֵׂ֛ה יְדֵ֥י חָרָ֖שׁ וְשָׂ֣ם בַּסָּ֑תֶר וְעָנ֧וּ כׇל־הָעָ֛ם וְאָמְר֖וּ אָמֵֽן׃{ס}
+אָר֣וּר הָאִ֡ישׁ אֲשֶׁ֣ר יַעֲשֶׂה֩ פֶ֨סֶל וּמַסֵּכָ֜ה תּוֹעֲבַ֣ת יְהֹוָ֗ה מַעֲשֵׂ֛ה יְדֵ֥י חָרָ֖שׁ וְשָׂ֣ם בַּסָּ֑תֶר וְעָנ֧וּ כׇל־הָעָ֛ם וְאָמְר֖וּ אָמֵֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14233,7 +14233,7 @@ Cursed is the man who makes a graven or a molten image, the abomination of the L
 [https://torahapp.org/share/book/Deuteronomy/r/27:16](https://torahapp.org/share/book/Deuteronomy/r/27:16)
 
 
-אָר֕וּר מַקְלֶ֥ה אָבִ֖יו וְאִמּ֑וֹ וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃{ס}
+אָר֕וּר מַקְלֶ֥ה אָבִ֖יו וְאִמּ֑וֹ וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14253,7 +14253,7 @@ Cursed is he who demeans his father and his mother. And all the people shall say
 [https://torahapp.org/share/book/Deuteronomy/r/27:17](https://torahapp.org/share/book/Deuteronomy/r/27:17)
 
 
-אָר֕וּר מַסִּ֖יג גְּב֣וּל רֵעֵ֑הוּ וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃{ס}
+אָר֕וּר מַסִּ֖יג גְּב֣וּל רֵעֵ֑הוּ וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14273,7 +14273,7 @@ Cursed is he who moves back the boundary marker of his neighbor, [thus stealing 
 [https://torahapp.org/share/book/Deuteronomy/r/27:18](https://torahapp.org/share/book/Deuteronomy/r/27:18)
 
 
-אָר֕וּר מַשְׁגֶּ֥ה עִוֵּ֖ר בַּדָּ֑רֶךְ וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃{ס}
+אָר֕וּר מַשְׁגֶּ֥ה עִוֵּ֖ר בַּדָּ֑רֶךְ וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14316,7 +14316,7 @@ Cursed is he who perverts the judgment of the stranger, the orphan, and the wido
 [https://torahapp.org/share/book/Deuteronomy/r/27:20](https://torahapp.org/share/book/Deuteronomy/r/27:20)
 
 
-אָר֗וּר שֹׁכֵב֙ עִם־אֵ֣שֶׁת אָבִ֔יו כִּ֥י גִלָּ֖ה כְּנַ֣ף אָבִ֑יו וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃{ס}
+אָר֗וּר שֹׁכֵב֙ עִם־אֵ֣שֶׁת אָבִ֔יו כִּ֥י גִלָּ֖ה כְּנַ֣ף אָבִ֑יו וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14336,7 +14336,7 @@ Cursed is he who lies with his father's wife, for he has uncovered his father's 
 [https://torahapp.org/share/book/Deuteronomy/r/27:21](https://torahapp.org/share/book/Deuteronomy/r/27:21)
 
 
-אָר֕וּר שֹׁכֵ֖ב עִם־כׇּל־בְּהֵמָ֑ה וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃{ס}
+אָר֕וּר שֹׁכֵ֖ב עִם־כׇּל־בְּהֵמָ֑ה וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14356,7 +14356,7 @@ Cursed is he who lies with any beast. And all the people shall say: Amen.
 [https://torahapp.org/share/book/Deuteronomy/r/27:22](https://torahapp.org/share/book/Deuteronomy/r/27:22)
 
 
-אָר֗וּר שֹׁכֵב֙ עִם־אֲחֹת֔וֹ בַּת־אָבִ֖יו א֣וֹ בַת־אִמּ֑וֹ וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃{ס}
+אָר֗וּר שֹׁכֵב֙ עִם־אֲחֹת֔וֹ בַּת־אָבִ֖יו א֣וֹ בַת־אִמּ֑וֹ וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14376,7 +14376,7 @@ Cursed is he who lies with his sister, the daughter of his father or the daughte
 [https://torahapp.org/share/book/Deuteronomy/r/27:23](https://torahapp.org/share/book/Deuteronomy/r/27:23)
 
 
-אָר֕וּר שֹׁכֵ֖ב עִם־חֹֽתַנְתּ֑וֹ וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃{ס}
+אָר֕וּר שֹׁכֵ֖ב עִם־חֹֽתַנְתּ֑וֹ וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14396,7 +14396,7 @@ Cursed is he who lies with his mother-in-law. And all the people shall say: Amen
 [https://torahapp.org/share/book/Deuteronomy/r/27:24](https://torahapp.org/share/book/Deuteronomy/r/27:24)
 
 
-אָר֕וּר מַכֵּ֥ה רֵעֵ֖הוּ בַּסָּ֑תֶר וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃{ס}
+אָר֕וּר מַכֵּ֥ה רֵעֵ֖הוּ בַּסָּ֑תֶר וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14416,7 +14416,7 @@ Cursed is he who smites his neighbor [i.e., who slanders him] in secret. And all
 [https://torahapp.org/share/book/Deuteronomy/r/27:25](https://torahapp.org/share/book/Deuteronomy/r/27:25)
 
 
-אָרוּר֙ לֹקֵ֣חַ שֹׁ֔חַד לְהַכּ֥וֹת נֶ֖פֶשׁ דָּ֣ם נָקִ֑י וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃{ס}
+אָרוּר֙ לֹקֵ֣חַ שֹׁ֔חַד לְהַכּ֥וֹת נֶ֖פֶשׁ דָּ֣ם נָקִ֑י וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14436,7 +14436,7 @@ Cursed is he who takes graft to smite a soul of innocent blood. And all the peop
 [https://torahapp.org/share/book/Deuteronomy/r/27:26](https://torahapp.org/share/book/Deuteronomy/r/27:26)
 
 
-אָר֗וּר אֲשֶׁ֧ר לֹא־יָקִ֛ים אֶת־דִּבְרֵ֥י הַתּוֹרָֽה־הַזֹּ֖את לַעֲשׂ֣וֹת אוֹתָ֑ם וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃{פ}
+אָר֗וּר אֲשֶׁ֧ר לֹא־יָקִ֛ים אֶת־דִּבְרֵ֥י הַתּוֹרָֽה־הַזֹּ֖את לַעֲשׂ֣וֹת אוֹתָ֑ם וְאָמַ֥ר כׇּל־הָעָ֖ם אָמֵֽן׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14679,7 +14679,7 @@ And the L-rd shall cause you to remain for the good — in the fruit of your wom
 [https://torahapp.org/share/book/Deuteronomy/r/28:12](https://torahapp.org/share/book/Deuteronomy/r/28:12)
 
 
-יִפְתַּ֣ח יְהֹוָ֣ה׀לְ֠ךָ֠ אֶת־אוֹצָר֨וֹ הַטּ֜וֹב אֶת־הַשָּׁמַ֗יִם לָתֵ֤ת מְטַֽר־אַרְצְךָ֙ בְּעִתּ֔וֹ וּלְבָרֵ֕ךְ אֵ֖ת כׇּל־מַעֲשֵׂ֣ה יָדֶ֑ךָ וְהִלְוִ֙יתָ֙ גּוֹיִ֣ם רַבִּ֔ים וְאַתָּ֖ה לֹ֥א תִלְוֶֽה׃
+יִפְתַּ֣ח יְהֹוָ֣ה ׀ לְ֠ךָ֠ אֶת־אוֹצָר֨וֹ הַטּ֜וֹב אֶת־הַשָּׁמַ֗יִם לָתֵ֤ת מְטַֽר־אַרְצְךָ֙ בְּעִתּ֔וֹ וּלְבָרֵ֕ךְ אֵ֖ת כׇּל־מַעֲשֵׂ֣ה יָדֶ֑ךָ וְהִלְוִ֙יתָ֙ גּוֹיִ֣ם רַבִּ֔ים וְאַתָּ֖ה לֹ֥א תִלְוֶֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14699,7 +14699,7 @@ The L-rd shall open for you His goodly treasure trove, the heavens, to give to y
 [https://torahapp.org/share/book/Deuteronomy/r/28:13](https://torahapp.org/share/book/Deuteronomy/r/28:13)
 
 
-וּנְתָֽנְךָ֨ יְהֹוָ֤ה לְרֹאשׁ֙ וְלֹ֣א לְזָנָ֔ב וְהָיִ֙יתָ֙ רַ֣ק לְמַ֔עְלָה וְלֹ֥א תִהְיֶ֖ה לְמָ֑טָּה כִּֽי־תִשְׁמַ֞ע אֶל־מִצְוֺ֣ת**׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ אֲשֶׁ֨ר אָנֹכִ֧י מְצַוְּךָ֛ הַיּ֖וֹם לִשְׁמֹ֥ר וְלַעֲשֽׂוֹת׃
+וּנְתָֽנְךָ֨ יְהֹוָ֤ה לְרֹאשׁ֙ וְלֹ֣א לְזָנָ֔ב וְהָיִ֙יתָ֙ רַ֣ק לְמַ֔עְלָה וְלֹ֥א תִהְיֶ֖ה לְמָ֑טָּה כִּֽי־תִשְׁמַ֞ע אֶל־מִצְוֺ֣ת **׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ אֲשֶׁ֨ר אָנֹכִ֧י מְצַוְּךָ֛ הַיּ֖וֹם לִשְׁמֹ֥ר וְלַעֲשֽׂוֹת׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14719,7 +14719,7 @@ And the L-rd shall make you a head and not a tail. And you will be only above, a
 [https://torahapp.org/share/book/Deuteronomy/r/28:14](https://torahapp.org/share/book/Deuteronomy/r/28:14)
 
 
-וְלֹ֣א תָס֗וּר מִכׇּל־הַדְּבָרִים֙ אֲשֶׁ֨ר אָנֹכִ֜י מְצַוֶּ֥ה אֶתְכֶ֛ם הַיּ֖וֹם יָמִ֣ין וּשְׂמֹ֑אול לָלֶ֗כֶת אַחֲרֵ֛י אֱלֹהִ֥ים אֲחֵרִ֖ים לְעׇבְדָֽם׃{פ}
+וְלֹ֣א תָס֗וּר מִכׇּל־הַדְּבָרִים֙ אֲשֶׁ֨ר אָנֹכִ֜י מְצַוֶּ֥ה אֶתְכֶ֛ם הַיּ֖וֹם יָמִ֣ין וּשְׂמֹ֑אול לָלֶ֗כֶת אַחֲרֵ֛י אֱלֹהִ֥ים אֲחֵרִ֖ים לְעׇבְדָֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14839,7 +14839,7 @@ Cursed will you be in your coming in and cursed will you be in your going out.
 [https://torahapp.org/share/book/Deuteronomy/r/28:20](https://torahapp.org/share/book/Deuteronomy/r/28:20)
 
 
-יְשַׁלַּ֣ח יְהֹוָ֣ה׀בְּ֠ךָ֠ אֶת־הַמְּאֵרָ֤ה אֶת־הַמְּהוּמָה֙ וְאֶת־הַמִּגְעֶ֔רֶת בְּכׇל־מִשְׁלַ֥ח יָדְךָ֖ אֲשֶׁ֣ר תַּעֲשֶׂ֑ה עַ֣ד הִשָּׁמֶדְךָ֤ וְעַד־אֲבׇדְךָ֙ מַהֵ֔ר מִפְּנֵ֛י רֹ֥עַ מַֽעֲלָלֶ֖יךָ אֲשֶׁ֥ר עֲזַבְתָּֽנִי׃
+יְשַׁלַּ֣ח יְהֹוָ֣ה ׀ בְּ֠ךָ֠ אֶת־הַמְּאֵרָ֤ה אֶת־הַמְּהוּמָה֙ וְאֶת־הַמִּגְעֶ֔רֶת בְּכׇל־מִשְׁלַ֥ח יָדְךָ֖ אֲשֶׁ֣ר תַּעֲשֶׂ֑ה עַ֣ד הִשָּׁמֶדְךָ֤ וְעַד־אֲבׇדְךָ֙ מַהֵ֔ר מִפְּנֵ֛י רֹ֥עַ מַֽעֲלָלֶ֖יךָ אֲשֶׁ֥ר עֲזַבְתָּֽנִי׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14939,7 +14939,7 @@ The L-rd will render the rain of your land dust and sand [through a wind followi
 [https://torahapp.org/share/book/Deuteronomy/r/28:25](https://torahapp.org/share/book/Deuteronomy/r/28:25)
 
 
-יִתֶּנְךָ֨ יְהֹוָ֥ה׀נִגָּף֮ לִפְנֵ֣י אֹיְבֶ֒יךָ֒ בְּדֶ֤רֶךְ אֶחָד֙ תֵּצֵ֣א אֵלָ֔יו וּבְשִׁבְעָ֥ה דְרָכִ֖ים תָּנ֣וּס לְפָנָ֑יו וְהָיִ֣יתָ לְזַֽעֲוָ֔ה לְכֹ֖ל מַמְלְכ֥וֹת הָאָֽרֶץ׃
+יִתֶּנְךָ֨ יְהֹוָ֥ה ׀ נִגָּף֮ לִפְנֵ֣י אֹיְבֶ֒יךָ֒ בְּדֶ֤רֶךְ אֶחָד֙ תֵּצֵ֣א אֵלָ֔יו וּבְשִׁבְעָ֥ה דְרָכִ֖ים תָּנ֣וּס לְפָנָ֑יו וְהָיִ֣יתָ לְזַֽעֲוָ֔ה לְכֹ֖ל מַמְלְכ֥וֹת הָאָֽרֶץ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15539,7 +15539,7 @@ The man of extreme delicacy among you [who would normally recoil from anything o
 [https://torahapp.org/share/book/Deuteronomy/r/28:55](https://torahapp.org/share/book/Deuteronomy/r/28:55)
 
 
-מִתֵּ֣ת**׀** לְאַחַ֣ד מֵהֶ֗ם מִבְּשַׂ֤ר בָּנָיו֙ אֲשֶׁ֣ר יֹאכֵ֔ל מִבְּלִ֥י הִשְׁאִֽיר־ל֖וֹ כֹּ֑ל בְּמָצוֹר֙ וּבְמָצ֔וֹק אֲשֶׁ֨ר יָצִ֥יק לְךָ֛ אֹיִבְךָ֖ בְּכׇל־שְׁעָרֶֽיךָ׃
+מִתֵּ֣ת **׀** לְאַחַ֣ד מֵהֶ֗ם מִבְּשַׂ֤ר בָּנָיו֙ אֲשֶׁ֣ר יֹאכֵ֔ל מִבְּלִ֥י הִשְׁאִֽיר־ל֖וֹ כֹּ֑ל בְּמָצוֹר֙ וּבְמָצ֔וֹק אֲשֶׁ֨ר יָצִ֥יק לְךָ֛ אֹיִבְךָ֖ בְּכׇל־שְׁעָרֶֽיךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15579,7 +15579,7 @@ The woman of extreme delicacy among you, who would not venture to set the sole o
 [https://torahapp.org/share/book/Deuteronomy/r/28:57](https://torahapp.org/share/book/Deuteronomy/r/28:57)
 
 
-וּֽבְשִׁלְיָתָ֞הּ הַיּוֹצֵ֣ת**׀** מִבֵּ֣ין רַגְלֶ֗יהָ וּבְבָנֶ֙יהָ֙ אֲשֶׁ֣ר תֵּלֵ֔ד כִּֽי־תֹאכְלֵ֥ם בְּחֹסֶר־כֹּ֖ל בַּסָּ֑תֶר בְּמָצוֹר֙ וּבְמָצ֔וֹק אֲשֶׁ֨ר יָצִ֥יק לְךָ֛ אֹיִבְךָ֖ בִּשְׁעָרֶֽיךָ׃
+וּֽבְשִׁלְיָתָ֞הּ הַיּוֹצֵ֣ת **׀** מִבֵּ֣ין רַגְלֶ֗יהָ וּבְבָנֶ֙יהָ֙ אֲשֶׁ֣ר תֵּלֵ֔ד כִּֽי־תֹאכְלֵ֥ם בְּחֹסֶר־כֹּ֖ל בַּסָּ֑תֶר בְּמָצוֹר֙ וּבְמָצ֔וֹק אֲשֶׁ֨ר יָצִ֥יק לְךָ֛ אֹיִבְךָ֖ בִּשְׁעָרֶֽיךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15799,7 +15799,7 @@ In the morning you will say: Would that it were evening [of the preceding day], 
 [https://torahapp.org/share/book/Deuteronomy/r/28:68](https://torahapp.org/share/book/Deuteronomy/r/28:68)
 
 
-וֶהֱשִֽׁיבְךָ֨ יְהֹוָ֥ה׀מִצְרַ֘יִם֮ בׇּאֳנִיּוֹת֒ בַּדֶּ֙רֶךְ֙ אֲשֶׁ֣ר אָמַ֣רְתִּֽי לְךָ֔ לֹא־תֹסִ֥יף ע֖וֹד לִרְאֹתָ֑הּ וְהִתְמַכַּרְתֶּ֨ם שָׁ֧ם לְאֹיְבֶ֛יךָ לַעֲבָדִ֥ים וְלִשְׁפָח֖וֹת וְאֵ֥ין קֹנֶֽה׃{ס}
+וֶהֱשִֽׁיבְךָ֨ יְהֹוָ֥ה ׀ מִצְרַ֘יִם֮ בׇּאֳנִיּוֹת֒ בַּדֶּ֙רֶךְ֙ אֲשֶׁ֣ר אָמַ֣רְתִּֽי לְךָ֔ לֹא־תֹסִ֥יף ע֖וֹד לִרְאֹתָ֑הּ וְהִתְמַכַּרְתֶּ֨ם שָׁ֧ם לְאֹיְבֶ֛יךָ לַעֲבָדִ֥ים וְלִשְׁפָח֖וֹת וְאֵ֥ין קֹנֶֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15819,7 +15819,7 @@ And the L-rd will return you to Egypt in boats [in captivity] by the way, of whi
 [https://torahapp.org/share/book/Deuteronomy/r/28:69](https://torahapp.org/share/book/Deuteronomy/r/28:69)
 
 
-אֵ֩לֶּה֩ דִבְרֵ֨י הַבְּרִ֜ית אֲֽשֶׁר־צִוָּ֧ה יְהֹוָ֣ה אֶת־מֹשֶׁ֗ה לִכְרֹ֛ת אֶת־בְּנֵ֥י יִשְׂרָאֵ֖ל בְּאֶ֣רֶץ מוֹאָ֑ב מִלְּבַ֣ד הַבְּרִ֔ית אֲשֶׁר־כָּרַ֥ת אִתָּ֖ם בְּחֹרֵֽב׃{פ}
+אֵ֩לֶּה֩ דִבְרֵ֨י הַבְּרִ֜ית אֲֽשֶׁר־צִוָּ֧ה יְהֹוָ֣ה אֶת־מֹשֶׁ֗ה לִכְרֹ֛ת אֶת־בְּנֵ֥י יִשְׂרָאֵ֖ל בְּאֶ֣רֶץ מוֹאָ֑ב מִלְּבַ֣ד הַבְּרִ֔ית אֲשֶׁר־כָּרַ֥ת אִתָּ֖ם בְּחֹרֵֽב׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15982,7 +15982,7 @@ And we took their land, and we gave it as an inheritance to the Reuveni and to t
 [https://torahapp.org/share/book/Deuteronomy/r/29:8](https://torahapp.org/share/book/Deuteronomy/r/29:8)
 
 
-וּשְׁמַרְתֶּ֗ם אֶת־דִּבְרֵי֙ הַבְּרִ֣ית הַזֹּ֔את וַעֲשִׂיתֶ֖ם אֹתָ֑ם לְמַ֣עַן תַּשְׂכִּ֔ילוּ אֵ֖ת כׇּל־אֲשֶׁ֥ר תַּעֲשֽׂוּן׃{פ}
+וּשְׁמַרְתֶּ֗ם אֶת־דִּבְרֵי֙ הַבְּרִ֣ית הַזֹּ֔את וַעֲשִׂיתֶ֖ם אֹתָ֑ם לְמַ֣עַן תַּשְׂכִּ֔ילוּ אֵ֖ת כׇּל־אֲשֶׁ֥ר תַּעֲשֽׂוּן׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16062,7 +16062,7 @@ So that you pass into the covenant [(The makers of a covenant would make a parti
 [https://torahapp.org/share/book/Deuteronomy/r/29:12](https://torahapp.org/share/book/Deuteronomy/r/29:12)
 
 
-לְמַ֣עַן הָקִֽים־אֹתְךָ֩ הַיּ֨וֹם׀ל֜וֹ לְעָ֗ם וְה֤וּא יִֽהְיֶה־לְּךָ֙ לֵֽאלֹהִ֔ים כַּאֲשֶׁ֖ר דִּבֶּר־לָ֑ךְ וְכַאֲשֶׁ֤ר נִשְׁבַּע֙ לַאֲבֹתֶ֔יךָ לְאַבְרָהָ֥ם לְיִצְחָ֖ק וּֽלְיַעֲקֹֽב׃
+לְמַ֣עַן הָקִֽים־אֹתְךָ֩ הַיּ֨וֹם ׀ ל֜וֹ לְעָ֗ם וְה֤וּא יִֽהְיֶה־לְּךָ֙ לֵֽאלֹהִ֔ים כַּאֲשֶׁ֖ר דִּבֶּר־לָ֑ךְ וְכַאֲשֶׁ֤ר נִשְׁבַּע֙ לַאֲבֹתֶ֔יךָ לְאַבְרָהָ֥ם לְיִצְחָ֖ק וּֽלְיַעֲקֹֽב׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16382,7 +16382,7 @@ And the L-rd drove them off from their land in wrath and fury and great rage, an
 [https://torahapp.org/share/book/Deuteronomy/r/29:28](https://torahapp.org/share/book/Deuteronomy/r/29:28)
 
 
-הַנִּ֨סְתָּרֹ֔ת לַיהֹוָ֖ה אֱלֹהֵ֑ינוּ וְהַנִּגְלֹ֞ת לָ֤ׄנׄוּׄ וּׄלְׄבָׄנֵ֙ׄיׄנׄוּ֙ׄ עַׄד־עוֹלָ֔ם לַעֲשׂ֕וֹת אֶת־כׇּל־דִּבְרֵ֖י הַתּוֹרָ֥ה הַזֹּֽאת׃{ס}
+הַנִּ֨סְתָּרֹ֔ת לַיהֹוָ֖ה אֱלֹהֵ֑ינוּ וְהַנִּגְלֹ֞ת לָ֤ׄנׄוּׄ וּׄלְׄבָׄנֵ֙ׄיׄנׄוּ֙ׄ עַׄד־עוֹלָ֔ם לַעֲשׂ֕וֹת אֶת־כׇּל־דִּבְרֵ֖י הַתּוֹרָ֥ה הַזֹּֽאת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16565,7 +16565,7 @@ And you will return and you will hearken to the voice of the L-rd, and you will 
 [https://torahapp.org/share/book/Deuteronomy/r/30:9](https://torahapp.org/share/book/Deuteronomy/r/30:9)
 
 
-וְהוֹתִֽירְךָ֩ יְהֹוָ֨ה אֱלֹהֶ֜יךָ בְּכֹ֣ל**׀** מַעֲשֵׂ֣ה יָדֶ֗ךָ בִּפְרִ֨י בִטְנְךָ֜ וּבִפְרִ֧י בְהֶמְתְּךָ֛ וּבִפְרִ֥י אַדְמָתְךָ֖ לְטֹבָ֑ה כִּ֣י**׀** יָשׁ֣וּב יְהֹוָ֗ה לָשׂ֤וּשׂ עָלֶ֙יךָ֙ לְט֔וֹב כַּאֲשֶׁר־שָׂ֖שׂ עַל־אֲבֹתֶֽיךָ׃
+וְהוֹתִֽירְךָ֩ יְהֹוָ֨ה אֱלֹהֶ֜יךָ בְּכֹ֣ל **׀** מַעֲשֵׂ֣ה יָדֶ֗ךָ בִּפְרִ֨י בִטְנְךָ֜ וּבִפְרִ֧י בְהֶמְתְּךָ֛ וּבִפְרִ֥י אַדְמָתְךָ֖ לְטֹבָ֑ה כִּ֣י **׀** יָשׁ֣וּב יְהֹוָ֗ה לָשׂ֤וּשׂ עָלֶ֙יךָ֙ לְט֔וֹב כַּאֲשֶׁר־שָׂ֖שׂ עַל־אֲבֹתֶֽיךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16585,7 +16585,7 @@ And the L-rd your G-d will increase you in all the work of your hands, in the fr
 [https://torahapp.org/share/book/Deuteronomy/r/30:10](https://torahapp.org/share/book/Deuteronomy/r/30:10)
 
 
-כִּ֣י תִשְׁמַ֗ע בְּקוֹל֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ לִשְׁמֹ֤ר מִצְוֺתָיו֙ וְחֻקֹּתָ֔יו הַכְּתוּבָ֕ה בְּסֵ֥פֶר הַתּוֹרָ֖ה הַזֶּ֑ה כִּ֤י תָשׁוּב֙ אֶל־יְהֹוָ֣ה אֱלֹהֶ֔יךָ בְּכׇל־לְבָבְךָ֖ וּבְכׇל־נַפְשֶֽׁךָ׃{ס}
+כִּ֣י תִשְׁמַ֗ע בְּקוֹל֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ לִשְׁמֹ֤ר מִצְוֺתָיו֙ וְחֻקֹּתָ֔יו הַכְּתוּבָ֕ה בְּסֵ֥פֶר הַתּוֹרָ֖ה הַזֶּ֑ה כִּ֤י תָשׁוּב֙ אֶל־יְהֹוָ֣ה אֱלֹהֶ֔יךָ בְּכׇל־לְבָבְךָ֖ וּבְכׇל־נַפְשֶֽׁךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16665,7 +16665,7 @@ And it is not across the seas, that one would say: Who will cross the seas for u
 [https://torahapp.org/share/book/Deuteronomy/r/30:14](https://torahapp.org/share/book/Deuteronomy/r/30:14)
 
 
-כִּֽי־קָר֥וֹב אֵלֶ֛יךָ הַדָּבָ֖ר מְאֹ֑ד בְּפִ֥יךָ וּבִֽלְבָבְךָ֖ לַעֲשֹׂתֽוֹ׃{ס}
+כִּֽי־קָר֥וֹב אֵלֶ֛יךָ הַדָּבָ֖ר מְאֹ֑ד בְּפִ֥יךָ וּבִֽלְבָבְךָ֖ לַעֲשֹׂתֽוֹ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16785,7 +16785,7 @@ I call as witness upon you this day heaven and earth [(They endure forever, and 
 [https://torahapp.org/share/book/Deuteronomy/r/30:20](https://torahapp.org/share/book/Deuteronomy/r/30:20)
 
 
-לְאַֽהֲבָה֙ אֶת־יְהֹוָ֣ה אֱלֹהֶ֔יךָ לִשְׁמֹ֥עַ בְּקֹל֖וֹ וּלְדׇבְקָה־ב֑וֹ כִּ֣י ה֤וּא חַיֶּ֙יךָ֙ וְאֹ֣רֶךְ יָמֶ֔יךָ לָשֶׁ֣בֶת עַל־הָאֲדָמָ֗ה אֲשֶׁר֩ נִשְׁבַּ֨ע יְהֹוָ֧ה לַאֲבֹתֶ֛יךָ לְאַבְרָהָ֛ם לְיִצְחָ֥ק וּֽלְיַעֲקֹ֖ב לָתֵ֥ת לָהֶֽם׃{פ}
+לְאַֽהֲבָה֙ אֶת־יְהֹוָ֣ה אֱלֹהֶ֔יךָ לִשְׁמֹ֥עַ בְּקֹל֖וֹ וּלְדׇבְקָה־ב֑וֹ כִּ֣י ה֤וּא חַיֶּ֙יךָ֙ וְאֹ֣רֶךְ יָמֶ֔יךָ לָשֶׁ֣בֶת עַל־הָאֲדָמָ֗ה אֲשֶׁר֩ נִשְׁבַּ֨ע יְהֹוָ֧ה לַאֲבֹתֶ֛יךָ לְאַבְרָהָ֛ם לְיִצְחָ֥ק וּֽלְיַעֲקֹ֖ב לָתֵ֥ת לָהֶֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16848,7 +16848,7 @@ And he said to them: I am one hundred and twenty years old this day [(On this da
 [https://torahapp.org/share/book/Deuteronomy/r/31:3](https://torahapp.org/share/book/Deuteronomy/r/31:3)
 
 
-יְהֹוָ֨ה אֱלֹהֶ֜יךָ ה֣וּא**׀** עֹבֵ֣ר לְפָנֶ֗יךָ הֽוּא־יַשְׁמִ֞יד אֶת־הַגּוֹיִ֥ם הָאֵ֛לֶּה מִלְּפָנֶ֖יךָ וִירִשְׁתָּ֑ם יְהוֹשֻׁ֗עַ ה֚וּא עֹבֵ֣ר לְפָנֶ֔יךָ כַּאֲשֶׁ֖ר דִּבֶּ֥ר יְהֹוָֽה׃
+יְהֹוָ֨ה אֱלֹהֶ֜יךָ ה֣וּא **׀** עֹבֵ֣ר לְפָנֶ֗יךָ הֽוּא־יַשְׁמִ֞יד אֶת־הַגּוֹיִ֥ם הָאֵ֛לֶּה מִלְּפָנֶ֖יךָ וִירִשְׁתָּ֑ם יְהוֹשֻׁ֗עַ ה֚וּא עֹבֵ֣ר לְפָנֶ֔יךָ כַּאֲשֶׁ֖ר דִּבֶּ֥ר יְהֹוָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16908,7 +16908,7 @@ And the L-rd will deliver them before you, and you shall do to them according to
 [https://torahapp.org/share/book/Deuteronomy/r/31:6](https://torahapp.org/share/book/Deuteronomy/r/31:6)
 
 
-חִזְק֣וּ וְאִמְצ֔וּ אַל־תִּֽירְא֥וּ וְאַל־תַּעַרְצ֖וּ מִפְּנֵיהֶ֑ם כִּ֣י**׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ ה֚וּא הַהֹלֵ֣ךְ עִמָּ֔ךְ לֹ֥א יַרְפְּךָ֖ וְלֹ֥א יַעַזְבֶֽךָּ׃{ס}
+חִזְק֣וּ וְאִמְצ֔וּ אַל־תִּֽירְא֥וּ וְאַל־תַּעַרְצ֖וּ מִפְּנֵיהֶ֑ם כִּ֣י **׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ ה֚וּא הַהֹלֵ֣ךְ עִמָּ֔ךְ לֹ֥א יַרְפְּךָ֖ וְלֹ֥א יַעַזְבֶֽךָּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16948,7 +16948,7 @@ And Moses called to Joshua and he said to him before the eyes of all of Israel: 
 [https://torahapp.org/share/book/Deuteronomy/r/31:8](https://torahapp.org/share/book/Deuteronomy/r/31:8)
 
 
-וַיהֹוָ֞ה ה֣וּא**׀** הַהֹלֵ֣ךְ לְפָנֶ֗יךָ ה֚וּא יִהְיֶ֣ה עִמָּ֔ךְ לֹ֥א יַרְפְּךָ֖ וְלֹ֣א יַעַזְבֶ֑ךָּ לֹ֥א תִירָ֖א וְלֹ֥א תֵחָֽת׃
+וַיהֹוָ֞ה ה֣וּא **׀** הַהֹלֵ֣ךְ לְפָנֶ֗יךָ ה֚וּא יִהְיֶ֣ה עִמָּ֔ךְ לֹ֥א יַרְפְּךָ֖ וְלֹ֣א יַעַזְבֶ֑ךָּ לֹ֥א תִירָ֖א וְלֹ֥א תֵחָֽת׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16988,7 +16988,7 @@ And Moses wrote this Torah, and [when he finished writing all of it], he gave it
 [https://torahapp.org/share/book/Deuteronomy/r/31:10](https://torahapp.org/share/book/Deuteronomy/r/31:10)
 
 
-וַיְצַ֥ו מֹשֶׁ֖ה אוֹתָ֣ם לֵאמֹ֑ר מִקֵּ֣ץ**׀** שֶׁ֣בַע שָׁנִ֗ים בְּמֹעֵ֛ד שְׁנַ֥ת הַשְּׁמִטָּ֖ה בְּחַ֥ג הַסֻּכּֽוֹת׃
+וַיְצַ֥ו מֹשֶׁ֖ה אוֹתָ֣ם לֵאמֹ֑ר מִקֵּ֣ץ **׀** שֶׁ֣בַע שָׁנִ֗ים בְּמֹעֵ֛ד שְׁנַ֥ת הַשְּׁמִטָּ֖ה בְּחַ֥ג הַסֻּכּֽוֹת׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17048,7 +17048,7 @@ Assemble the people: the men [to learn], the women [to hear], and the little one
 [https://torahapp.org/share/book/Deuteronomy/r/31:13](https://torahapp.org/share/book/Deuteronomy/r/31:13)
 
 
-וּבְנֵיהֶ֞ם אֲשֶׁ֣ר לֹא־יָדְע֗וּ יִשְׁמְעוּ֙ וְלָ֣מְד֔וּ לְיִרְאָ֖ה אֶת־יְהֹוָ֣ה אֱלֹהֵיכֶ֑ם כׇּל־הַיָּמִ֗ים אֲשֶׁ֨ר אַתֶּ֤ם חַיִּים֙ עַל־הָ֣אֲדָמָ֔ה אֲשֶׁ֨ר אַתֶּ֜ם עֹבְרִ֧ים אֶת־הַיַּרְדֵּ֛ן שָׁ֖מָּה לְרִשְׁתָּֽהּ׃{פ}
+וּבְנֵיהֶ֞ם אֲשֶׁ֣ר לֹא־יָדְע֗וּ יִשְׁמְעוּ֙ וְלָ֣מְד֔וּ לְיִרְאָ֖ה אֶת־יְהֹוָ֣ה אֱלֹהֵיכֶ֑ם כׇּל־הַיָּמִ֗ים אֲשֶׁ֨ר אַתֶּ֤ם חַיִּים֙ עַל־הָ֣אֲדָמָ֔ה אֲשֶׁ֨ר אַתֶּ֜ם עֹבְרִ֧ים אֶת־הַיַּרְדֵּ֛ן שָׁ֖מָּה לְרִשְׁתָּֽהּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17108,7 +17108,7 @@ And the L-rd appeared in the tent in a pillar of cloud, and the pillar of cloud 
 [https://torahapp.org/share/book/Deuteronomy/r/31:16](https://torahapp.org/share/book/Deuteronomy/r/31:16)
 
 
-וַיֹּ֤אמֶר יְהֹוָה֙ אֶל־מֹשֶׁ֔ה הִנְּךָ֥ שֹׁכֵ֖ב עִם־אֲבֹתֶ֑יךָ וְקָם֩ הָעָ֨ם הַזֶּ֜ה וְזָנָ֣ה**׀** אַחֲרֵ֣י**׀** אֱלֹהֵ֣י נֵכַר־הָאָ֗רֶץ אֲשֶׁ֨ר ה֤וּא בָא־שָׁ֙מָּה֙ בְּקִרְבּ֔וֹ וַעֲזָבַ֕נִי וְהֵפֵר֙ אֶת־בְּרִיתִ֔י אֲשֶׁ֥ר כָּרַ֖תִּי אִתּֽוֹ׃
+וַיֹּ֤אמֶר יְהֹוָה֙ אֶל־מֹשֶׁ֔ה הִנְּךָ֥ שֹׁכֵ֖ב עִם־אֲבֹתֶ֑יךָ וְקָם֩ הָעָ֨ם הַזֶּ֜ה וְזָנָ֣ה **׀** אַחֲרֵ֣י **׀** אֱלֹהֵ֣י נֵכַר־הָאָ֗רֶץ אֲשֶׁ֨ר ה֤וּא בָא־שָׁ֙מָּה֙ בְּקִרְבּ֔וֹ וַעֲזָבַ֕נִי וְהֵפֵר֙ אֶת־בְּרִיתִ֔י אֲשֶׁ֥ר כָּרַ֖תִּי אִתּֽוֹ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17188,7 +17188,7 @@ And now, write for yourselves this song [32:1-43] and teach it to the children o
 [https://torahapp.org/share/book/Deuteronomy/r/31:20](https://torahapp.org/share/book/Deuteronomy/r/31:20)
 
 
-כִּֽי־אֲבִיאֶ֜נּוּ אֶֽל־הָאֲדָמָ֣ה**׀** אֲשֶׁר־נִשְׁבַּ֣עְתִּי לַאֲבֹתָ֗יו זָבַ֤ת חָלָב֙ וּדְבַ֔שׁ וְאָכַ֥ל וְשָׂבַ֖ע וְדָשֵׁ֑ן וּפָנָ֞ה אֶל־אֱלֹהִ֤ים אֲחֵרִים֙ וַעֲבָד֔וּם וְנִ֣אֲצ֔וּנִי וְהֵפֵ֖ר אֶת־בְּרִיתִֽי׃
+כִּֽי־אֲבִיאֶ֜נּוּ אֶֽל־הָאֲדָמָ֣ה **׀** אֲשֶׁר־נִשְׁבַּ֣עְתִּי לַאֲבֹתָ֗יו זָבַ֤ת חָלָב֙ וּדְבַ֔שׁ וְאָכַ֥ל וְשָׂבַ֖ע וְדָשֵׁ֑ן וּפָנָ֞ה אֶל־אֱלֹהִ֤ים אֲחֵרִים֙ וַעֲבָד֔וּם וְנִ֣אֲצ֔וּנִי וְהֵפֵ֖ר אֶת־בְּרִיתִֽי׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17268,7 +17268,7 @@ And He charged Joshua the son of Nun, saying: Be strong and firm, for you will b
 [https://torahapp.org/share/book/Deuteronomy/r/31:24](https://torahapp.org/share/book/Deuteronomy/r/31:24)
 
 
-וַיְהִ֣י**׀** כְּכַלּ֣וֹת מֹשֶׁ֗ה לִכְתֹּ֛ב אֶת־דִּבְרֵ֥י הַתּוֹרָֽה־הַזֹּ֖את עַל־סֵ֑פֶר עַ֖ד תֻּמָּֽם׃
+וַיְהִ֣י **׀** כְּכַלּ֣וֹת מֹשֶׁ֗ה לִכְתֹּ֛ב אֶת־דִּבְרֵ֥י הַתּוֹרָֽה־הַזֹּ֖את עַל־סֵ֑פֶר עַ֖ד תֻּמָּֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17388,7 +17388,7 @@ For I know that after my death [i.e., after the death of Joshua, whom Moses cons
 [https://torahapp.org/share/book/Deuteronomy/r/31:30](https://torahapp.org/share/book/Deuteronomy/r/31:30)
 
 
-וַיְדַבֵּ֣ר מֹשֶׁ֗ה בְּאׇזְנֵי֙ כׇּל־קְהַ֣ל יִשְׂרָאֵ֔ל אֶת־דִּבְרֵ֥י הַשִּׁירָ֖ה הַזֹּ֑את עַ֖ד תֻּמָּֽם׃{פ}
+וַיְדַבֵּ֣ר מֹשֶׁ֗ה בְּאׇזְנֵי֙ כׇּל־קְהַ֣ל יִשְׂרָאֵ֔ל אֶת־דִּבְרֵ֥י הַשִּׁירָ֖ה הַזֹּ֑את עַ֖ד תֻּמָּֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17411,7 +17411,7 @@ And Moses spoke in the ears of the entire assembly of Israel the words of this s
 [https://torahapp.org/share/book/Deuteronomy/r/32:1](https://torahapp.org/share/book/Deuteronomy/r/32:1)
 
 
-הַאֲזִ֥ינוּ הַשָּׁמַ֖יִם וַאֲדַבֵּ֑רָהוְתִשְׁמַ֥ע הָאָ֖רֶץ אִמְרֵי־פִֽי׃
+הַאֲזִ֥ינוּ הַשָּׁמַ֖יִם וַאֲדַבֵּ֑רָה וְתִשְׁמַ֥ע הָאָ֖רֶץ אִמְרֵי־פִֽי׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17431,7 +17431,7 @@ Listen, O heavens, and I shall speak, and hear, O earth, the words of my mouth [
 [https://torahapp.org/share/book/Deuteronomy/r/32:2](https://torahapp.org/share/book/Deuteronomy/r/32:2)
 
 
-יַעֲרֹ֤ף כַּמָּטָר֙ לִקְחִ֔יתִּזַּ֥ל כַּטַּ֖ל אִמְרָתִ֑י כִּשְׂעִירִ֣ם עֲלֵי־דֶ֔שֶׁאוְכִרְבִיבִ֖ים עֲלֵי־עֵֽשֶׂב׃
+יַעֲרֹ֤ף כַּמָּטָר֙ לִקְחִ֔י תִּזַּ֥ל כַּטַּ֖ל אִמְרָתִ֑י כִּשְׂעִירִ֣ם עֲלֵי־דֶ֔שֶׁא וְכִרְבִיבִ֖ים עֲלֵי־עֵֽשֶׂב׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17451,7 +17451,7 @@ My doctrine shall drop as the rain, my speech shall distil as the dew, as the sm
 [https://torahapp.org/share/book/Deuteronomy/r/32:3](https://torahapp.org/share/book/Deuteronomy/r/32:3)
 
 
-כִּ֛י שֵׁ֥ם יְהֹוָ֖ה אֶקְרָ֑אהָב֥וּ גֹ֖דֶל לֵאלֹהֵֽינוּ׃
+כִּ֛י שֵׁ֥ם יְהֹוָ֖ה אֶקְרָ֑א הָב֥וּ גֹ֖דֶל לֵאלֹהֵֽינוּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17471,7 +17471,7 @@ When I call the name of the L-rd, ascribe greatness to our G-d [(whence it is de
 [https://torahapp.org/share/book/Deuteronomy/r/32:4](https://torahapp.org/share/book/Deuteronomy/r/32:4)
 
 
-הַצּוּר֙ תָּמִ֣ים פׇּֽעֳל֔וֹכִּ֥י כׇל־דְּרָכָ֖יו מִשְׁפָּ֑ט אֵ֤ל אֱמוּנָה֙ וְאֵ֣ין עָ֔וֶלצַדִּ֥יק וְיָשָׁ֖ר הֽוּא׃
+הַצּוּר֙ תָּמִ֣ים פׇּֽעֳל֔וֹ כִּ֥י כׇל־דְּרָכָ֖יו מִשְׁפָּ֑ט אֵ֤ל אֱמוּנָה֙ וְאֵ֣ין עָ֔וֶל צַדִּ֥יק וְיָשָׁ֖ר הֽוּא׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17491,7 +17491,7 @@ The Rock [Even when He is strong (as a rock), when He brings punishment upon the
 [https://torahapp.org/share/book/Deuteronomy/r/32:5](https://torahapp.org/share/book/Deuteronomy/r/32:5)
 
 
-שִׁחֵ֥ת ל֛וֹ לֹ֖א בָּנָ֣יו מוּמָ֑םדּ֥וֹר עִקֵּ֖שׁ וּפְתַלְתֹּֽל׃
+שִׁחֵ֥ת ל֛וֹ לֹ֖א בָּנָ֣יו מוּמָ֑ם דּ֥וֹר עִקֵּ֖שׁ וּפְתַלְתֹּֽל׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17511,7 +17511,7 @@ They have corrupted [themselves], not Him. [They were] His sons, [and the corrup
 [https://torahapp.org/share/book/Deuteronomy/r/32:6](https://torahapp.org/share/book/Deuteronomy/r/32:6)
 
 
-הַ לְיְהֹוָה֙¹ תִּגְמְלוּ־זֹ֔אתעַ֥ם נָבָ֖ל וְלֹ֣א חָכָ֑ם הֲלוֹא־הוּא֙ אָבִ֣יךָ קָּנֶ֔ךָה֥וּא עָשְׂךָ֖ וַֽיְכֹנְנֶֽךָ׃
+הַ לְיְהֹוָה֙¹ תִּגְמְלוּ־זֹ֔את עַ֥ם נָבָ֖ל וְלֹ֣א חָכָ֑ם הֲלוֹא־הוּא֙ אָבִ֣יךָ קָּנֶ֔ךָ ה֥וּא עָשְׂךָ֖ וַֽיְכֹנְנֶֽךָ׃
 
 footnotes:
 ¹ (בספרי תימן הַֽלְיהֹוָה֙ בתיבה אחת)
@@ -17534,7 +17534,7 @@ Would you thus requite the L-rd, [who has the power to exact punishment of you, 
 [https://torahapp.org/share/book/Deuteronomy/r/32:7](https://torahapp.org/share/book/Deuteronomy/r/32:7)
 
 
-זְכֹר֙ יְמ֣וֹת עוֹלָ֔ם בִּ֖ינוּ שְׁנ֣וֹת דֹּר־וָדֹ֑רשְׁאַ֤ל אָבִ֙יךָ֙ וְיַגֵּ֔דְךָ זְקֵנֶ֖יךָ וְיֹ֥אמְרוּ לָֽךְ׃
+זְכֹר֙ יְמ֣וֹת עוֹלָ֔ם בִּ֖ינוּ שְׁנ֣וֹת דֹּר־וָדֹ֑ר שְׁאַ֤ל אָבִ֙יךָ֙ וְיַגֵּ֔דְךָ זְקֵנֶ֖יךָ וְיֹ֥אמְרוּ לָֽךְ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17554,7 +17554,7 @@ Remember the days of yore [i.e., what He did to the first ones who angered Him];
 [https://torahapp.org/share/book/Deuteronomy/r/32:8](https://torahapp.org/share/book/Deuteronomy/r/32:8)
 
 
-בְּהַנְחֵ֤ל עֶלְיוֹן֙ גּוֹיִ֔םבְּהַפְרִיד֖וֹ בְּנֵ֣י אָדָ֑ם יַצֵּב֙ גְּבֻלֹ֣ת עַמִּ֔יםלְמִסְפַּ֖ר בְּנֵ֥י יִשְׂרָאֵֽל׃
+בְּהַנְחֵ֤ל עֶלְיוֹן֙ גּוֹיִ֔ם בְּהַפְרִיד֖וֹ בְּנֵ֣י אָדָ֑ם יַצֵּב֙ גְּבֻלֹ֣ת עַמִּ֔ים לְמִסְפַּ֖ר בְּנֵ֥י יִשְׂרָאֵֽל׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17574,7 +17574,7 @@ When the Most High caused [the] nations [who angered Him] to "inherit," [He inun
 [https://torahapp.org/share/book/Deuteronomy/r/32:9](https://torahapp.org/share/book/Deuteronomy/r/32:9)
 
 
-כִּ֛י חֵ֥לֶק יְהֹוָ֖ה עַמּ֑וֹיַעֲקֹ֖ב חֶ֥בֶל נַחֲלָתֽוֹ׃
+כִּ֛י חֵ֥לֶק יְהֹוָ֖ה עַמּ֑וֹ יַעֲקֹ֖ב חֶ֥בֶל נַחֲלָתֽוֹ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17594,7 +17594,7 @@ For the Lord’s portion is his people; Ya῾aqov is the lot of his inheritance.
 [https://torahapp.org/share/book/Deuteronomy/r/32:10](https://torahapp.org/share/book/Deuteronomy/r/32:10)
 
 
-יִמְצָאֵ֙הוּ֙ בְּאֶ֣רֶץ מִדְבָּ֔רוּבְתֹ֖הוּ יְלֵ֣ל יְשִׁמֹ֑ן יְסֹבְבֶ֙נְהוּ֙ יְב֣וֹנְנֵ֔הוּיִצְּרֶ֖נְהוּ כְּאִישׁ֥וֹן עֵינֽוֹ׃
+יִמְצָאֵ֙הוּ֙ בְּאֶ֣רֶץ מִדְבָּ֔ר וּבְתֹ֖הוּ יְלֵ֣ל יְשִׁמֹ֑ן יְסֹבְבֶ֙נְהוּ֙ יְב֣וֹנְנֵ֔הוּ יִצְּרֶ֖נְהוּ כְּאִישׁ֥וֹן עֵינֽוֹ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17614,7 +17614,7 @@ He found them [(Jacob's sons) faithful unto Him] in a desert land, [Israel accep
 [https://torahapp.org/share/book/Deuteronomy/r/32:11](https://torahapp.org/share/book/Deuteronomy/r/32:11)
 
 
-כְּנֶ֙שֶׁר֙ יָעִ֣יר קִנּ֔וֹ עַל־גּוֹזָלָ֖יו יְרַחֵ֑ףיִפְרֹ֤שׂ כְּנָפָיו֙ יִקָּחֵ֔הוּ יִשָּׂאֵ֖הוּ עַל־אֶבְרָתֽוֹ׃
+כְּנֶ֙שֶׁר֙ יָעִ֣יר קִנּ֔וֹ עַל־גּוֹזָלָ֖יו יְרַחֵ֑ף יִפְרֹ֤שׂ כְּנָפָיו֙ יִקָּחֵ֔הוּ יִשָּׂאֵ֖הוּ עַל־אֶבְרָתֽוֹ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17634,7 +17634,7 @@ As an eagle stirs up her nest, broods over her young, spreads abroad her wings t
 [https://torahapp.org/share/book/Deuteronomy/r/32:12](https://torahapp.org/share/book/Deuteronomy/r/32:12)
 
 
-יְהֹוָ֖ה בָּדָ֣ד יַנְחֶ֑נּוּוְאֵ֥ין עִמּ֖וֹ אֵ֥ל נֵכָֽר׃
+יְהֹוָ֖ה בָּדָ֣ד יַנְחֶ֑נּוּ וְאֵ֥ין עִמּ֖וֹ אֵ֥ל נֵכָֽר׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17654,7 +17654,7 @@ The L-rd led them [in the desert], alone [and secure], and there was no power [i
 [https://torahapp.org/share/book/Deuteronomy/r/32:13](https://torahapp.org/share/book/Deuteronomy/r/32:13)
 
 
-יַרְכִּבֵ֙הוּ֙ עַל־[בָּ֣מֳתֵי] (במותי) אָ֔רֶץוַיֹּאכַ֖ל תְּנוּבֹ֣ת שָׂדָ֑י וַיֵּנִקֵ֤הֽוּ דְבַשׁ֙ מִסֶּ֔לַעוְשֶׁ֖מֶן מֵחַלְמִ֥ישׁ צֽוּר׃
+יַרְכִּבֵ֙הוּ֙ עַל־[בָּ֣מֳתֵי] (במותי) אָ֔רֶץ וַיֹּאכַ֖ל תְּנוּבֹ֣ת שָׂדָ֑י וַיֵּנִקֵ֤הֽוּ דְבַשׁ֙ מִסֶּ֔לַע וְשֶׁ֖מֶן מֵחַלְמִ֥ישׁ צֽוּר׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17674,7 +17674,7 @@ He made him ride on the high places of the earth [(Eretz Yisrael is the highest 
 [https://torahapp.org/share/book/Deuteronomy/r/32:14](https://torahapp.org/share/book/Deuteronomy/r/32:14)
 
 
-חֶמְאַ֨ת בָּקָ֜ר וַחֲלֵ֣ב צֹ֗אןעִם־חֵ֨לֶב כָּרִ֜ים וְאֵילִ֤ים בְּנֵֽי־בָשָׁן֙ וְעַתּוּדִ֔יםעִם־חֵ֖לֶב כִּלְי֣וֹת חִטָּ֑ה וְדַם־עֵנָ֖ב תִּשְׁתֶּה־חָֽמֶר׃
+חֶמְאַ֨ת בָּקָ֜ר וַחֲלֵ֣ב צֹ֗אן עִם־חֵ֨לֶב כָּרִ֜ים וְאֵילִ֤ים בְּנֵֽי־בָשָׁן֙ וְעַתּוּדִ֔ים עִם־חֵ֖לֶב כִּלְי֣וֹת חִטָּ֑ה וְדַם־עֵנָ֖ב תִּשְׁתֶּה־חָֽמֶר׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17694,7 +17694,7 @@ Cream from the herd and milk from the flock [(as transpired in the days of Solom
 [https://torahapp.org/share/book/Deuteronomy/r/32:15](https://torahapp.org/share/book/Deuteronomy/r/32:15)
 
 
-וַיִּשְׁמַ֤ן יְשֻׁרוּן֙ וַיִּבְעָ֔ט שָׁמַ֖נְתָּ עָבִ֣יתָ כָּשִׂ֑יתָוַיִּטֹּשׁ֙ אֱל֣וֹהַּ עָשָׂ֔הוּ וַיְנַבֵּ֖ל צ֥וּר יְשֻׁעָתֽוֹ׃
+וַיִּשְׁמַ֤ן יְשֻׁרוּן֙ וַיִּבְעָ֔ט שָׁמַ֖נְתָּ עָבִ֣יתָ כָּשִׂ֑יתָ וַיִּטֹּשׁ֙ אֱל֣וֹהַּ עָשָׂ֔הוּ וַיְנַבֵּ֖ל צ֥וּר יְשֻׁעָתֽוֹ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17734,7 +17734,7 @@ They provoked Him with strange [gods]; they angered Him with abominations [like 
 [https://torahapp.org/share/book/Deuteronomy/r/32:17](https://torahapp.org/share/book/Deuteronomy/r/32:17)
 
 
-יִזְבְּח֗וּ לַשֵּׁדִים֙ לֹ֣א אֱלֹ֔הַּ אֱלֹהִ֖ים לֹ֣א יְדָע֑וּםחֲדָשִׁים֙ מִקָּרֹ֣ב בָּ֔אוּ לֹ֥א שְׂעָר֖וּם אֲבֹתֵיכֶֽם׃
+יִזְבְּח֗וּ לַשֵּׁדִים֙ לֹ֣א אֱלֹ֔הַּ אֱלֹהִ֖ים לֹ֣א יְדָע֑וּם חֲדָשִׁים֙ מִקָּרֹ֣ב בָּ֔אוּ לֹ֥א שְׂעָר֖וּם אֲבֹתֵיכֶֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17794,7 +17794,7 @@ And the L-rd saw and He thrust away in anger His sons and His daughters.
 [https://torahapp.org/share/book/Deuteronomy/r/32:20](https://torahapp.org/share/book/Deuteronomy/r/32:20)
 
 
-וַיֹּ֗אמֶר אַסְתִּ֤ירָה פָנַי֙ מֵהֶ֔ם אֶרְאֶ֖ה מָ֣ה אַחֲרִיתָ֑םכִּ֣י ד֤וֹר תַּהְפֻּכֹת֙ הֵ֔מָּה בָּנִ֖ים לֹא־אֵמֻ֥ן בָּֽם׃
+וַיֹּ֗אמֶר אַסְתִּ֤ירָה פָנַי֙ מֵהֶ֔ם אֶרְאֶ֖ה מָ֣ה אַחֲרִיתָ֑ם כִּ֣י ד֤וֹר תַּהְפֻּכֹת֙ הֵ֔מָּה בָּנִ֖ים לֹא־אֵמֻ֥ן בָּֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17814,7 +17814,7 @@ And He said: I shall hide My face from them. I shall see what their end shall be
 [https://torahapp.org/share/book/Deuteronomy/r/32:21](https://torahapp.org/share/book/Deuteronomy/r/32:21)
 
 
-הֵ֚ם קִנְא֣וּנִי בְלֹא־אֵ֔ל כִּעֲס֖וּנִי בְּהַבְלֵיהֶ֑םוַֽאֲנִי֙ אַקְנִיאֵ֣ם בְּלֹא־עָ֔ם בְּג֥וֹי נָבָ֖ל אַכְעִיסֵֽם׃
+הֵ֚ם קִנְא֣וּנִי בְלֹא־אֵ֔ל כִּעֲס֖וּנִי בְּהַבְלֵיהֶ֑ם וַֽאֲנִי֙ אַקְנִיאֵ֣ם בְּלֹא־עָ֔ם בְּג֥וֹי נָבָ֖ל אַכְעִיסֵֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17834,7 +17834,7 @@ They have incited Me with a no-god; they have angered Me with their vanities. An
 [https://torahapp.org/share/book/Deuteronomy/r/32:22](https://torahapp.org/share/book/Deuteronomy/r/32:22)
 
 
-כִּי־אֵשׁ֙ קָדְחָ֣ה בְאַפִּ֔י וַתִּיקַ֖ד עַד־שְׁא֣וֹל תַּחְתִּ֑יתוַתֹּ֤אכַל אֶ֙רֶץ֙ וִֽיבֻלָ֔הּ וַתְּלַהֵ֖ט מוֹסְדֵ֥י הָרִֽים׃
+כִּי־אֵשׁ֙ קָדְחָ֣ה בְאַפִּ֔י וַתִּיקַ֖ד עַד־שְׁא֣וֹל תַּחְתִּ֑ית וַתֹּ֤אכַל אֶ֙רֶץ֙ וִֽיבֻלָ֔הּ וַתְּלַהֵ֖ט מוֹסְדֵ֥י הָרִֽים׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17874,7 +17874,7 @@ I will join evils [i.e., evil upon evil] upon them. I will end [all of] My arrow
 [https://torahapp.org/share/book/Deuteronomy/r/32:24](https://torahapp.org/share/book/Deuteronomy/r/32:24)
 
 
-מְזֵ֥י רָעָ֛ב וּלְחֻ֥מֵי רֶ֖שֶׁף וְקֶ֣טֶב מְרִירִ֑יוְשֶׁן־בְּהֵמֹת֙ אֲשַׁלַּח־בָּ֔ם עִם־חֲמַ֖ת זֹחֲלֵ֥י עָפָֽר׃
+מְזֵ֥י רָעָ֛ב וּלְחֻ֥מֵי רֶ֖שֶׁף וְקֶ֣טֶב מְרִירִ֑י וְשֶׁן־בְּהֵמֹת֙ אֲשַׁלַּח־בָּ֔ם עִם־חֲמַ֖ת זֹחֲלֵ֥י עָפָֽר׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17934,7 +17934,7 @@ I said: I would disclaim them; I would cut off their remembrance from men,
 [https://torahapp.org/share/book/Deuteronomy/r/32:27](https://torahapp.org/share/book/Deuteronomy/r/32:27)
 
 
-לוּלֵ֗י כַּ֤עַס אוֹיֵב֙ אָג֔וּר פֶּֽן־יְנַכְּר֖וּ צָרֵ֑ימוֹפֶּן־יֹֽאמְרוּ֙ יָדֵ֣נוּ רָ֔מָה וְלֹ֥א יְהֹוָ֖ה פָּעַ֥ל כׇּל־זֹֽאת׃
+לוּלֵ֗י כַּ֤עַס אוֹיֵב֙ אָג֔וּר פֶּֽן־יְנַכְּר֖וּ צָרֵ֑ימוֹ פֶּן־יֹֽאמְרוּ֙ יָדֵ֣נוּ רָ֔מָה וְלֹ֥א יְהֹוָ֖ה פָּעַ֥ל כׇּל־זֹֽאת׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17994,7 +17994,7 @@ If they were wise, they would understand this, they would comprehend their [Isra
 [https://torahapp.org/share/book/Deuteronomy/r/32:30](https://torahapp.org/share/book/Deuteronomy/r/32:30)
 
 
-אֵיכָ֞ה יִרְדֹּ֤ף אֶחָד֙ אֶ֔לֶף וּשְׁנַ֖יִם יָנִ֣יסוּ רְבָבָ֑האִם־לֹא֙ כִּֽי־צוּרָ֣ם מְכָרָ֔ם וַֽיהֹוָ֖ה הִסְגִּירָֽם׃
+אֵיכָ֞ה יִרְדֹּ֤ף אֶחָד֙ אֶ֔לֶף וּשְׁנַ֖יִם יָנִ֣יסוּ רְבָבָ֑ה אִם־לֹא֙ כִּֽי־צוּרָ֣ם מְכָרָ֔ם וַֽיהֹוָ֖ה הִסְגִּירָֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18034,7 +18034,7 @@ For their rock is not as our Rock, even our enemies themselves being judges.
 [https://torahapp.org/share/book/Deuteronomy/r/32:32](https://torahapp.org/share/book/Deuteronomy/r/32:32)
 
 
-כִּֽי־מִגֶּ֤פֶן סְדֹם֙ גַּפְנָ֔ם וּמִשַּׁדְמֹ֖ת עֲמֹרָ֑העֲנָבֵ֙מוֹ֙ עִנְּבֵי־ר֔וֹשׁ אַשְׁכְּלֹ֥ת מְרֹרֹ֖ת לָֽמוֹ׃
+כִּֽי־מִגֶּ֤פֶן סְדֹם֙ גַּפְנָ֔ם וּמִשַּׁדְמֹ֖ת עֲמֹרָ֑ה עֲנָבֵ֙מוֹ֙ עִנְּבֵי־ר֔וֹשׁ אַשְׁכְּלֹ֥ת מְרֹרֹ֖ת לָֽמוֹ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18094,7 +18094,7 @@ Is not this laid up in store with me, and sealed up among my treasures?
 [https://torahapp.org/share/book/Deuteronomy/r/32:35](https://torahapp.org/share/book/Deuteronomy/r/32:35)
 
 
-לִ֤י נָקָם֙ וְשִׁלֵּ֔ם לְעֵ֖ת תָּמ֣וּט רַגְלָ֑םכִּ֤י קָרוֹב֙ י֣וֹם אֵידָ֔ם וְחָ֖שׁ עֲתִדֹ֥ת לָֽמוֹ׃
+לִ֤י נָקָם֙ וְשִׁלֵּ֔ם לְעֵ֖ת תָּמ֣וּט רַגְלָ֑ם כִּ֤י קָרוֹב֙ י֣וֹם אֵידָ֔ם וְחָ֖שׁ עֲתִדֹ֥ת לָֽמוֹ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18114,7 +18114,7 @@ With Me is [readied] vengeance, and it shall pay them [in accordance with their 
 [https://torahapp.org/share/book/Deuteronomy/r/32:36](https://torahapp.org/share/book/Deuteronomy/r/32:36)
 
 
-כִּֽי־יָדִ֤ין יְהֹוָה֙ עַמּ֔וֹ וְעַל־עֲבָדָ֖יו יִתְנֶחָ֑םכִּ֤י יִרְאֶה֙ כִּֽי־אָ֣זְלַת יָ֔ד וְאֶ֖פֶס עָצ֥וּר וְעָזֽוּב׃
+כִּֽי־יָדִ֤ין יְהֹוָה֙ עַמּ֔וֹ וְעַל־עֲבָדָ֖יו יִתְנֶחָ֑ם כִּ֤י יִרְאֶה֙ כִּֽי־אָ֣זְלַת יָ֔ד וְאֶ֖פֶס עָצ֥וּר וְעָזֽוּב׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18154,7 +18154,7 @@ Then He will say [about them]: Where are their gods? The rock in whom they sough
 [https://torahapp.org/share/book/Deuteronomy/r/32:38](https://torahapp.org/share/book/Deuteronomy/r/32:38)
 
 
-אֲשֶׁ֨ר חֵ֤לֶב זְבָחֵ֙ימוֹ֙ יֹאכֵ֔לוּ יִשְׁתּ֖וּ יֵ֣ין נְסִיכָ֑םיָק֙וּמוּ֙ וְיַעְזְרֻכֶ֔ם יְהִ֥י עֲלֵיכֶ֖ם סִתְרָֽה׃
+אֲשֶׁ֨ר חֵ֤לֶב זְבָחֵ֙ימוֹ֙ יֹאכֵ֔לוּ יִשְׁתּ֖וּ יֵ֣ין נְסִיכָ֑ם יָק֙וּמוּ֙ וְיַעְזְרֻכֶ֔ם יְהִ֥י עֲלֵיכֶ֖ם סִתְרָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18174,7 +18174,7 @@ who ate the fat of their sacrifices and drank the wine of their libations? Let t
 [https://torahapp.org/share/book/Deuteronomy/r/32:39](https://torahapp.org/share/book/Deuteronomy/r/32:39)
 
 
-רְא֣וּ**׀** עַתָּ֗ה כִּ֣י אֲנִ֤י אֲנִי֙ ה֔וּא וְאֵ֥ין אֱלֹהִ֖ים עִמָּדִ֑יאֲנִ֧י אָמִ֣ית וַאֲחַיֶּ֗ה מָחַ֙צְתִּי֙ וַאֲנִ֣י אֶרְפָּ֔אוְאֵ֥ין מִיָּדִ֖י מַצִּֽיל׃
+רְא֣וּ **׀** עַתָּ֗ה כִּ֣י אֲנִ֤י אֲנִי֙ ה֔וּא וְאֵ֥ין אֱלֹהִ֖ים עִמָּדִ֑י אֲנִ֧י אָמִ֣ית וַאֲחַיֶּ֗ה מָחַ֙צְתִּי֙ וַאֲנִ֣י אֶרְפָּ֔א וְאֵ֥ין מִיָּדִ֖י מַצִּֽיל׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18194,7 +18194,7 @@ See, now, [from the retribution that I brought upon you and from which none coul
 [https://torahapp.org/share/book/Deuteronomy/r/32:40](https://torahapp.org/share/book/Deuteronomy/r/32:40)
 
 
-כִּֽי־אֶשָּׂ֥א אֶל־שָׁמַ֖יִם יָדִ֑יוְאָמַ֕רְתִּי חַ֥י אָנֹכִ֖י לְעֹלָֽם׃
+כִּֽי־אֶשָּׂ֥א אֶל־שָׁמַ֖יִם יָדִ֑י וְאָמַ֕רְתִּי חַ֥י אָנֹכִ֖י לְעֹלָֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18214,7 +18214,7 @@ For [in My wrath] I shall raise My hand [in oath] to heaven [i.e., to Myself], a
 [https://torahapp.org/share/book/Deuteronomy/r/32:41](https://torahapp.org/share/book/Deuteronomy/r/32:41)
 
 
-אִם־שַׁנּוֹתִי֙ בְּרַ֣ק חַרְבִּ֔יוְתֹאחֵ֥ז בְּמִשְׁפָּ֖ט יָדִ֑י אָשִׁ֤יב נָקָם֙ לְצָרָ֔יוְלִמְשַׂנְאַ֖י אֲשַׁלֵּֽם׃
+אִם־שַׁנּוֹתִי֙ בְּרַ֣ק חַרְבִּ֔י וְתֹאחֵ֥ז בְּמִשְׁפָּ֖ט יָדִ֑י אָשִׁ֤יב נָקָם֙ לְצָרָ֔י וְלִמְשַׂנְאַ֖י אֲשַׁלֵּֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18234,7 +18234,7 @@ I shall whet the flash of My sword and My hand shall take hold of justice, [aban
 [https://torahapp.org/share/book/Deuteronomy/r/32:42](https://torahapp.org/share/book/Deuteronomy/r/32:42)
 
 
-אַשְׁכִּ֤יר חִצַּי֙ מִדָּ֔םוְחַרְבִּ֖י תֹּאכַ֣ל בָּשָׂ֑ר מִדַּ֤ם חָלָל֙ וְשִׁבְיָ֔המֵרֹ֖אשׁ פַּרְע֥וֹת אוֹיֵֽב׃
+אַשְׁכִּ֤יר חִצַּי֙ מִדָּ֔ם וְחַרְבִּ֖י תֹּאכַ֣ל בָּשָׂ֑ר מִדַּ֤ם חָלָל֙ וְשִׁבְיָ֔ה מֵרֹ֖אשׁ פַּרְע֥וֹת אוֹיֵֽב׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18254,7 +18254,7 @@ I will make My arrows drunk with blood [of the nations], and My sword shall eat 
 [https://torahapp.org/share/book/Deuteronomy/r/32:43](https://torahapp.org/share/book/Deuteronomy/r/32:43)
 
 
-הַרְנִ֤ינוּ גוֹיִם֙ עַמּ֔וֹכִּ֥י דַם־עֲבָדָ֖יו יִקּ֑וֹם וְנָקָם֙ יָשִׁ֣יב לְצָרָ֔יווְכִפֶּ֥ר אַדְמָת֖וֹ עַמּֽוֹ׃{פ}
+הַרְנִ֤ינוּ גוֹיִם֙ עַמּ֔וֹ כִּ֥י דַם־עֲבָדָ֖יו יִקּ֑וֹם וְנָקָם֙ יָשִׁ֣יב לְצָרָ֔יו וְכִפֶּ֥ר אַדְמָת֖וֹ עַמּֽוֹ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18334,7 +18334,7 @@ And he said to them: Put your hearts to all of these things which I place as tes
 [https://torahapp.org/share/book/Deuteronomy/r/32:47](https://torahapp.org/share/book/Deuteronomy/r/32:47)
 
 
-כִּ֠י לֹא־דָבָ֨ר רֵ֥ק הוּא֙ מִכֶּ֔ם כִּי־ה֖וּא חַיֵּיכֶ֑ם וּבַדָּבָ֣ר הַזֶּ֗ה תַּאֲרִ֤יכוּ יָמִים֙ עַל־הָ֣אֲדָמָ֔ה אֲשֶׁ֨ר אַתֶּ֜ם עֹבְרִ֧ים אֶת־הַיַּרְדֵּ֛ן שָׁ֖מָּה לְרִשְׁתָּֽהּ׃{פ}
+כִּ֠י לֹא־דָבָ֨ר רֵ֥ק הוּא֙ מִכֶּ֔ם כִּי־ה֖וּא חַיֵּיכֶ֑ם וּבַדָּבָ֣ר הַזֶּ֗ה תַּאֲרִ֤יכוּ יָמִים֙ עַל־הָ֣אֲדָמָ֔ה אֲשֶׁ֨ר אַתֶּ֜ם עֹבְרִ֧ים אֶת־הַיַּרְדֵּ֛ן שָׁ֖מָּה לְרִשְׁתָּֽהּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18434,7 +18434,7 @@ because you transgressed against me among the children of Yisra᾽el at the wate
 [https://torahapp.org/share/book/Deuteronomy/r/32:52](https://torahapp.org/share/book/Deuteronomy/r/32:52)
 
 
-כִּ֥י מִנֶּ֖גֶד תִּרְאֶ֣ה אֶת־הָאָ֑רֶץ וְשָׁ֙מָּה֙ לֹ֣א תָב֔וֹא אֶל־הָאָ֕רֶץ אֲשֶׁר־אֲנִ֥י נֹתֵ֖ן לִבְנֵ֥י יִשְׂרָאֵֽל׃{פ}
+כִּ֥י מִנֶּ֖גֶד תִּרְאֶ֣ה אֶת־הָאָ֑רֶץ וְשָׁ֙מָּה֙ לֹ֣א תָב֔וֹא אֶל־הָאָ֕רֶץ אֲשֶׁר־אֲנִ֥י נֹתֵ֖ן לִבְנֵ֥י יִשְׂרָאֵֽל׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18560,7 +18560,7 @@ And He was a king in Yeshurun [i.e., the yoke of His kingdom was upon them] when
 [https://torahapp.org/share/book/Deuteronomy/r/33:6](https://torahapp.org/share/book/Deuteronomy/r/33:6)
 
 
-יְחִ֥י רְאוּבֵ֖ן וְאַל־יָמֹ֑ת וִיהִ֥י מְתָ֖יו מִסְפָּֽר׃{ס}
+יְחִ֥י רְאוּבֵ֖ן וְאַל־יָמֹ֑ת וִיהִ֥י מְתָ֖יו מִסְפָּֽר׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18580,7 +18580,7 @@ Reuven shall live [in this world] and he shall not die [in the world to come (Th
 [https://torahapp.org/share/book/Deuteronomy/r/33:7](https://torahapp.org/share/book/Deuteronomy/r/33:7)
 
 
-וְזֹ֣את לִיהוּדָה֮ וַיֹּאמַר֒ שְׁמַ֤ע יְהֹוָה֙ ק֣וֹל יְהוּדָ֔ה וְאֶל־עַמּ֖וֹ תְּבִיאֶ֑נּוּ יָדָיו֙ רָ֣ב ל֔וֹ וְעֵ֥זֶר מִצָּרָ֖יו תִּהְיֶֽה׃{פ}
+וְזֹ֣את לִיהוּדָה֮ וַיֹּאמַר֒ שְׁמַ֤ע יְהֹוָה֙ ק֣וֹל יְהוּדָ֔ה וְאֶל־עַמּ֖וֹ תְּבִיאֶ֑נּוּ יָדָיו֙ רָ֣ב ל֔וֹ וְעֵ֥זֶר מִצָּרָ֖יו תִּהְיֶֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18660,7 +18660,7 @@ They shall teach Your judgments to Jacob [(they are worthy of doing so)], and Yo
 [https://torahapp.org/share/book/Deuteronomy/r/33:11](https://torahapp.org/share/book/Deuteronomy/r/33:11)
 
 
-בָּרֵ֤ךְ יְהֹוָה֙ חֵיל֔וֹ וּפֹ֥עַל יָדָ֖יו תִּרְצֶ֑ה מְחַ֨ץ מׇתְנַ֧יִם קָמָ֛יו וּמְשַׂנְאָ֖יו מִן־יְקוּמֽוּן׃{ס}
+בָּרֵ֤ךְ יְהֹוָה֙ חֵיל֔וֹ וּפֹ֥עַל יָדָ֖יו תִּרְצֶ֑ה מְחַ֨ץ מׇתְנַ֧יִם קָמָ֛יו וּמְשַׂנְאָ֖יו מִן־יְקוּמֽוּן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18680,7 +18680,7 @@ Bless, O L-rd, his substance, and desire the work of his hands. Break the thighs
 [https://torahapp.org/share/book/Deuteronomy/r/33:12](https://torahapp.org/share/book/Deuteronomy/r/33:12)
 
 
-לְבִנְיָמִ֣ן אָמַ֔ר יְדִ֣יד יְהֹוָ֔ה יִשְׁכֹּ֥ן לָבֶ֖טַח עָלָ֑יו חֹפֵ֤ף עָלָיו֙ כׇּל־הַיּ֔וֹם וּבֵ֥ין כְּתֵפָ֖יו שָׁכֵֽן׃{ס}
+לְבִנְיָמִ֣ן אָמַ֔ר יְדִ֣יד יְהֹוָ֔ה יִשְׁכֹּ֥ן לָבֶ֖טַח עָלָ֑יו חֹפֵ֤ף עָלָיו֙ כׇּל־הַיּ֔וֹם וּבֵ֥ין כְּתֵפָ֖יו שָׁכֵֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18780,7 +18780,7 @@ And of the sweet things of the earth and its fullness, and (of) the favor of the
 [https://torahapp.org/share/book/Deuteronomy/r/33:17](https://torahapp.org/share/book/Deuteronomy/r/33:17)
 
 
-בְּכ֨וֹר שׁוֹר֜וֹ הָדָ֣ר ל֗וֹ וְקַרְנֵ֤י רְאֵם֙ קַרְנָ֔יו בָּהֶ֗ם עַמִּ֛ים יְנַגַּ֥ח יַחְדָּ֖ו אַפְסֵי־אָ֑רֶץ וְהֵם֙ רִבְב֣וֹת אֶפְרַ֔יִם וְהֵ֖ם אַלְפֵ֥י מְנַשֶּֽׁה׃{ס}
+בְּכ֨וֹר שׁוֹר֜וֹ הָדָ֣ר ל֗וֹ וְקַרְנֵ֤י רְאֵם֙ קַרְנָ֔יו בָּהֶ֗ם עַמִּ֛ים יְנַגַּ֥ח יַחְדָּ֖ו אַפְסֵי־אָ֑רֶץ וְהֵם֙ רִבְב֣וֹת אֶפְרַ֔יִם וְהֵ֖ם אַלְפֵ֥י מְנַשֶּֽׁה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18820,7 +18820,7 @@ And of Zevulun he said, Rejoice, Zevulun, in thy going out; and, Yissakhar, in t
 [https://torahapp.org/share/book/Deuteronomy/r/33:19](https://torahapp.org/share/book/Deuteronomy/r/33:19)
 
 
-עַמִּים֙ הַר־יִקְרָ֔אוּ שָׁ֖ם יִזְבְּח֣וּ זִבְחֵי־צֶ֑דֶק כִּ֣י שֶׁ֤פַע יַמִּים֙ יִינָ֔קוּ וּשְׂפֻנֵ֖י טְמ֥וּנֵי חֽוֹל׃{ס}
+עַמִּים֙ הַר־יִקְרָ֔אוּ שָׁ֖ם יִזְבְּח֣וּ זִבְחֵי־צֶ֑דֶק כִּ֣י שֶׁ֤פַע יַמִּים֙ יִינָ֔קוּ וּשְׂפֻנֵ֖י טְמ֥וּנֵי חֽוֹל׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18860,7 +18860,7 @@ And of Gad he said: Blessed is He that broadens Gad, [the territory of Gad broad
 [https://torahapp.org/share/book/Deuteronomy/r/33:21](https://torahapp.org/share/book/Deuteronomy/r/33:21)
 
 
-וַיַּ֤רְא רֵאשִׁית֙ ל֔וֹ כִּי־שָׁ֛ם חֶלְקַ֥ת מְחֹקֵ֖ק סָפ֑וּן וַיֵּתֵא֙ רָ֣אשֵׁי עָ֔ם צִדְקַ֤ת יְהֹוָה֙ עָשָׂ֔ה וּמִשְׁפָּטָ֖יו עִם־יִשְׂרָאֵֽל׃{ס}
+וַיַּ֤רְא רֵאשִׁית֙ ל֔וֹ כִּי־שָׁ֛ם חֶלְקַ֥ת מְחֹקֵ֖ק סָפ֑וּן וַיֵּתֵא֙ רָ֣אשֵׁי עָ֔ם צִדְקַ֤ת יְהֹוָה֙ עָשָׂ֔ה וּמִשְׁפָּטָ֖יו עִם־יִשְׂרָאֵֽל׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18900,7 +18900,7 @@ And of Dan he said: Dan is a lion's whelp [(Dan, too, was close to the border)];
 [https://torahapp.org/share/book/Deuteronomy/r/33:23](https://torahapp.org/share/book/Deuteronomy/r/33:23)
 
 
-וּלְנַפְתָּלִ֣י אָמַ֔ר נַפְתָּלִי֙ שְׂבַ֣ע רָצ֔וֹן וּמָלֵ֖א בִּרְכַּ֣ת יְהֹוָ֑ה יָ֥ם וְדָר֖וֹם יְרָֽשָׁה׃{ס}
+וּלְנַפְתָּלִ֣י אָמַ֔ר נַפְתָּלִי֙ שְׂבַ֣ע רָצ֔וֹן וּמָלֵ֖א בִּרְכַּ֣ת יְהֹוָ֑ה יָ֥ם וְדָר֖וֹם יְרָֽשָׁה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -19020,7 +19020,7 @@ And Israel dwelt secure, alone, [each one under his vine and under his fig tree,
 [https://torahapp.org/share/book/Deuteronomy/r/33:29](https://torahapp.org/share/book/Deuteronomy/r/33:29)
 
 
-אַשְׁרֶ֨יךָ¹ יִשְׂרָאֵ֜ל מִ֣י כָמ֗וֹךָ עַ֚ם נוֹשַׁ֣ע בַּֽיהֹוָ֔ה מָגֵ֣ן עֶזְרֶ֔ךָ וַאֲשֶׁר־חֶ֖רֶב גַּאֲוָתֶ֑ךָ וְיִכָּחֲשׁ֤וּ אֹיְבֶ֙יךָ֙ לָ֔ךְ וְאַתָּ֖ה עַל־בָּמוֹתֵ֥ימוֹ תִדְרֹֽךְ׃{ס}
+אַשְׁרֶ֨יךָ¹ יִשְׂרָאֵ֜ל מִ֣י כָמ֗וֹךָ עַ֚ם נוֹשַׁ֣ע בַּֽיהֹוָ֔ה מָגֵ֣ן עֶזְרֶ֔ךָ וַאֲשֶׁר־חֶ֖רֶב גַּאֲוָתֶ֑ךָ וְיִכָּחֲשׁ֤וּ אֹיְבֶ֙יךָ֙ לָ֔ךְ וְאַתָּ֖ה עַל־בָּמוֹתֵ֥ימוֹ תִדְרֹֽךְ׃ {ס}
 
 footnotes:
 ¹ (בספרי תימן אַשְׁרֶ֨יךָ באל״ף גדולה)

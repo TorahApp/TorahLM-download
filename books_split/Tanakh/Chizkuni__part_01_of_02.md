@@ -615,7 +615,7 @@ Version (En): Chizkuni, translated and annotated by Eliyahu Munk; Sefaria Commun
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/1:11:1](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/1:11:1)
 
 
-**תדשא הארץ** כאן מתחיל לספר מלאכת יום שלישי והלביש את הארץ עשבים ואילנות ביום שהקווה את המים קודם שנתייבש ע״‎י המאורות שנתן ביום רביעי. ד״‎א **יקוו המים**כבר נגמרה מלאכת יום שני על ידי הרקיע שהבדיל ועכשיו מתחיל מלאכת יום שלישי שאם לא יקוו המים מעל פני הארץ איך תראה היבשה בדשא עשב ואילנות.
+**תדשא הארץ** כאן מתחיל לספר מלאכת יום שלישי והלביש את הארץ עשבים ואילנות ביום שהקווה את המים קודם שנתייבש ע״‎י המאורות שנתן ביום רביעי. ד״‎א **יקוו המים** כבר נגמרה מלאכת יום שני על ידי הרקיע שהבדיל ועכשיו מתחיל מלאכת יום שלישי שאם לא יקוו המים מעל פני הארץ איך תראה היבשה בדשא עשב ואילנות.
 
 
 תדשא הארץ, “let the earth sprout vegetation;” at this point the Torah begins with its report of G-d’s creative activity on the third “day”. The major result was that the surface of the earth became covered with different categories of vegetation including trees, in anticipation of G-d’s placing the luminaries in the sky on the fourth day. A different exegesis: the waters had already completed the process of contracting on the second day as part of that day’s activity, aided by the רקיע, horizon/atmosphere blowing itself up on the second day; for if the (upper) waters had not contracted, how could the earth beneath have become visible and already be covered with vegetation including trees?.
@@ -4494,7 +4494,7 @@ Rashi understands the whole verse as describing the seasons of the year which wi
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/12:6:3](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/12:6:3)
 
 
-**והכנעני אז בארץ.**פרש״‎י שהיה הולך וכובש ארץ ישראל מזרעו של שם לפי שחם אביו גדול שנתים משם דודו. עוד פרש״‎י בחלקו של שם עצמו נפלה הארץ כשחלק נח. חז״‎ק שהרי בפרשת שלח ובפרשת עקב פרש״‎י שחם בנה חברון לבנו כנען א״‎כ משמע שארץ כנען נפלה לחלקו של חם, אלא יש לומר לשם שפירש רש״‎י כאן שהיה כובש את א״‎י מזרעו של שם שמא היינו במקצת הארץ ולא בכולה במצר צפוני מזרחי ועלה לחלקו של שם ובאותו חלק היתה ירושלים וארץ בני כנען היתה מתפשטת לצד מצרים אחיהם לדרומו של עולם ובה היתה חברון אבל לפי לשון התלמוד שבמסכת כתובות ניחא אפשר אדם בונה בית לבנו קטן ואח״‎כ לבנו גדול וכו'. דלא בחם מיירי כלל אלא בנח וכך פי׳‎ אפשר דנח בנה חברון לשם בנו הקטן והדר בנה צוען לחם בנו הגדול ממנו בתמיה, אלא מאי בודאי בנה צוען לחם בנו ברישא והדר בנה חברון לשם בנו הקטן ממנו דחם גדול היה משם שתי שנים כדאיתא בפרק בן סורר ומורה. והא דקחשיב שם ברישא דרך חשיבותא קא חשיב. והשתא ניחא שפיר דחברון לחלקו של שם נפלה.
+**והכנעני אז בארץ.** פרש״‎י שהיה הולך וכובש ארץ ישראל מזרעו של שם לפי שחם אביו גדול שנתים משם דודו. עוד פרש״‎י בחלקו של שם עצמו נפלה הארץ כשחלק נח. חז״‎ק שהרי בפרשת שלח ובפרשת עקב פרש״‎י שחם בנה חברון לבנו כנען א״‎כ משמע שארץ כנען נפלה לחלקו של חם, אלא יש לומר לשם שפירש רש״‎י כאן שהיה כובש את א״‎י מזרעו של שם שמא היינו במקצת הארץ ולא בכולה במצר צפוני מזרחי ועלה לחלקו של שם ובאותו חלק היתה ירושלים וארץ בני כנען היתה מתפשטת לצד מצרים אחיהם לדרומו של עולם ובה היתה חברון אבל לפי לשון התלמוד שבמסכת כתובות ניחא אפשר אדם בונה בית לבנו קטן ואח״‎כ לבנו גדול וכו'. דלא בחם מיירי כלל אלא בנח וכך פי׳‎ אפשר דנח בנה חברון לשם בנו הקטן והדר בנה צוען לחם בנו הגדול ממנו בתמיה, אלא מאי בודאי בנה צוען לחם בנו ברישא והדר בנה חברון לשם בנו הקטן ממנו דחם גדול היה משם שתי שנים כדאיתא בפרק בן סורר ומורה. והא דקחשיב שם ברישא דרך חשיבותא קא חשיב. והשתא ניחא שפיר דחברון לחלקו של שם נפלה.
 
 
 והכנעני אז בארץ, “and the Canaanite was at that time in the process of conquering the Holy Land from the descendants of Shem. (according to Rashi) The justification appears to have been that Cham his father was senior to his brother Shem by two years. Rashi explains further that originally that land had been bequeathed by Noach to his son Shem. This is why G-d told Avraham that in due course, He would give that land back to Avraham’s descendants, as he was a descendant of Shem. In Numbers 13,22 as well as in Deuteronomy 11,10 Rashi states that Cham had built the city of Chevron for his son Canaan. According to this it would appear that the land of Canaan (Holy Land) had been given by Noach to his son Cham. We must therefore understand what Rashi wrote here as referring not to Shem personally, but as to one of Shem’s descendants. Perhaps he referred only to part, the northern section of Eretz Yisrael. His section included Jerusalem. The major section of the land of Canaan spread southwards in the direction of Egypt. Chevron was already part of the southern section. However, if we look at the wording in the Talmud in Ketuvot 112, where the Talmud challenges the underlying assumption that Cham built a city for his younger son Canaan before he built a city for his older son Mitzrayim, this sounds peculiar. According to the Torah in Numbers 13,22 Chevron was built seven years before Tzoan of Egypt. Clearly then the Torah had not spoken of Cham having built these cities, but of Noach. We may assume that the interpretation of the passage we quoted from the Talmud is to be understood as a question, i.e. “surely this is unbelievable?” [This is the way it appears in our versions of the Talmud. Ed.] Noach built Chevron for his younger son Shem, and subsequently he built Tzoan for his son who was 2 years older than Shem. The Torah, according to the Talmud, wished to state that the city of Chevron was seven times more successful than the city Tzoan. [The word שנים, usually meaning “years,” may also be used instead of פעמים, “repeated times.” Ed.] If we accept this interpretation, the line that the Canaanites were at that time trying to wrest the land of Shem from him, i.e. to conquer Chevron and Jerusalem, makes much better sense.
@@ -10260,7 +10260,7 @@ The last two letters in the word ואברככה are כה.
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/29:18:3](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/29:18:3)
 
 
-**שבע שנים**היה לו לומר שנה או שנתיים אלא לא היה בדעתו של יעקב שיתנו לו אשה יפה כרחל בשביל עבודה מועטת ולכך אמר שבע שנים.
+**שבע שנים** היה לו לומר שנה או שנתיים אלא לא היה בדעתו של יעקב שיתנו לו אשה יפה כרחל בשביל עבודה מועטת ולכך אמר שבע שנים.
 
 
 שבע שנים, “for seven years.” He should not have offered to serve Lavan for more than a year or maximum two years. Yaakov felt that Lavan would not give him a beautiful girl such as Rachel for a relatively cheap price. He also wanted Rachel to know how highly he prized her as a wife to be. This is why he volunteered seven years of work.
@@ -10348,7 +10348,7 @@ The last two letters in the word ואברככה are כה.
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/29:30:1](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/29:30:1)
 
 
-**ויאהב גם את רחל מלאה**מהו גם [את] אלא נוהג שבעולם אשה ראשונה שאדם בועל אהבתו תקועה בלבו עולמית וכאן יעקב אהב את רחל כשבא אליה יותר מלאה אעפ״‎י שבא אל לאה תחלה וזהו גם.
+**ויאהב גם את רחל מלאה** מהו גם [את] אלא נוהג שבעולם אשה ראשונה שאדם בועל אהבתו תקועה בלבו עולמית וכאן יעקב אהב את רחל כשבא אליה יותר מלאה אעפ״‎י שבא אל לאה תחלה וזהו גם.
 
 
 ויאהב גם את רחל מלאה, “Yaakov also loved Rachel more than (he loved) Leah.” What is the meaning of the word גם, “also,” in this verse? Normally a man’s first wife occupies a permanent place in his heart, more so than any subsequent wives he will take. The Torah tells us that whenever Yaakov spent time with Rachel, he enjoyed that “quality time,” more than when he spent time with Leah. This was so although his first experience of marital intimacy had been with Leah. This is hinted at by the word גם.
@@ -10414,7 +10414,7 @@ The last two letters in the word ואברככה are כה.
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:6:1](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:6:1)
 
 
-**דנני**שנתעקרתי, **וגם שמע בקלי** שזכיתי לבנים.
+**דנני** שנתעקרתי, **וגם שמע בקלי** שזכיתי לבנים.
 
 
 דנני, “He has judged me;” she acknowledges that she had been appropriately punished for having been jealous of her sister. Nonetheless she had also then been rewarded. (Compare Bereshit Rabbah 71,7)
@@ -10546,7 +10546,7 @@ The word: בגד, which is spelled as a single word instead of as two words: i.e
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:25:1](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:25:1)
 
 
-**ויהי כאשר ילדה רחל את יוסף** כלומר כאשר תמו ימי עבדותו שהרי בשבע שנים אחרונות נולדו כל השבטים. ורחל ילדה באחרונה דכתיב ורחל עקרה וכשנולד יוסף תמו י״‎ד שנה של ימי עבדותו לפיכך **ויאמר, שלחני ואלכה**וגו'. ד״‎א **ויאמר, שלחני**אבל קודם שנולד יוסף לא נטל יעקב רשות אמר שמא לא יתן לנו רשות ולא יניחנו ללכת עמו, כי ירא לאמר ישנאנה ויגרשנה לפי שהיא עקרה, תנן התם בסדר עולם אחד עשר שבטים ודינה כולם נולדו בשבע שנים כל אחד ואחד לשבעה חדשים. פי׳‎ לכל אחד ואחד ששה חדשים לעיבור ושבוע לטומאה. והכי קיי״‎ל יולדת לשבעה יולדת למקוטעין.
+**ויהי כאשר ילדה רחל את יוסף** כלומר כאשר תמו ימי עבדותו שהרי בשבע שנים אחרונות נולדו כל השבטים. ורחל ילדה באחרונה דכתיב ורחל עקרה וכשנולד יוסף תמו י״‎ד שנה של ימי עבדותו לפיכך **ויאמר, שלחני ואלכה** וגו'. ד״‎א **ויאמר, שלחני** אבל קודם שנולד יוסף לא נטל יעקב רשות אמר שמא לא יתן לנו רשות ולא יניחנו ללכת עמו, כי ירא לאמר ישנאנה ויגרשנה לפי שהיא עקרה, תנן התם בסדר עולם אחד עשר שבטים ודינה כולם נולדו בשבע שנים כל אחד ואחד לשבעה חדשים. פי׳‎ לכל אחד ואחד ששה חדשים לעיבור ושבוע לטומאה. והכי קיי״‎ל יולדת לשבעה יולדת למקוטעין.
 
 
 ויהי כאשר רחל ילדה יוסף, “it occurred as soon as Rachel had born Joseph,” i.e. when Yaakov’s second term of indenture to Lavan had been completed; now all the 12 sons that were to become the twelve tribes of Israel had been born. [according to Ibn Ezra, who considers Dinah as one of those 12. Ed] Rachel’s giving birth completed this circle, she who had been described as barren in 29,31 finally having overcome her handicap. Yaakov therefore now approached Lavan by announcing that he planned to go home to his parents. A different interpretation: the words “ויאמר שלחני,” Yaakov had not asked Lavan for permission to leave previously because he was afraid that as long as Rachel was still barren, Lavan would suspect him of treating her with disdain on account of this. Now that she too had born him a son, he felt confident that Lavan would permit him to leave. We have found the following text in the book called seder olam: “eleven of the tribes, plus Dinah were born during the seven years of Yaakov serving his second term of seven years. Each one of these was born after a pregnancy of only seven months by his respective mother. The 84 months of these seven years are made up of the mothers being actively pregnant for six months each, and allowing for one week of ritual impurity separating each birth from the next.” [Clearly this is a mystic approach which saw in these 84 months a single preordained sequence, and the mothers all being perceived as if they were only one mother. Ed.] The text in seder olam interprets a statement in the Talmud Rosh hashanah 11 in this sense. [The Talmud there discusses the viability of a fetus that was born after less than 36 weeks’ pregnancy. Ed.]
@@ -10595,7 +10595,7 @@ The word: בגד, which is spelled as a single word instead of as two words: i.e
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:28:1](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:28:1)
 
 
-**ויאמר נקבה שכרך** וגו׳‎ לעיל קאי, כלומר אם נא מצאתי חן בעיניך שידעתי שנתברכתי בגללך **נקבה שכרך עלי**וגו'. והא דכתיב **נקבה שכרך**משום שהפסיק בינתיים בדברים חזר לאמר **ויאמר**, וכפל לשון כזה יש הרבה במקרא.
+**ויאמר נקבה שכרך** וגו׳‎ לעיל קאי, כלומר אם נא מצאתי חן בעיניך שידעתי שנתברכתי בגללך **נקבה שכרך עלי** וגו'. והא דכתיב **נקבה שכרך** משום שהפסיק בינתיים בדברים חזר לאמר **ויאמר**, וכפל לשון כזה יש הרבה במקרא.
 
 
 ויאמר נקבה שכרך, “he said: tell me what you wish to receive as compensation for tending my flocks?” This line refers to when Lavan had told Yaakov that he realised that Yaakov’s presence had been especially beneficial for him. He was interested in keeping Yaakov near him as he had been such a source of blessing for him. The repetition of the word ויאמר in two successive verses is not especially unusual.
@@ -10661,7 +10661,7 @@ The word: בגד, which is spelled as a single word instead of as two words: i.e
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:33:1](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:33:1)
 
 
-**וענתה בי צדקתי**וגו׳‎ סרסהו וענתה לפניך בי צדקתי ביום מחר כי אתה תבא על שכרי לראות מה לקחתי בשכרי.
+**וענתה בי צדקתי** וגו׳‎ סרסהו וענתה לפניך בי צדקתי ביום מחר כי אתה תבא על שכרי לראות מה לקחתי בשכרי.
 
 
 וענתה בי צדקתי, an abbreviated verse; the meaning is: “my truthfulness will be demonstrated on the following day i.e. in the future, (when these animals will produce young) when you have a chance to check on what I have selected as the basis for my wages.
@@ -10672,7 +10672,7 @@ The word: בגד, which is spelled as a single word instead of as two words: i.e
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:33:2](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:33:2)
 
 
-**ביום**בבי״‎ת.
+**ביום** בבי״‎ת.
 
 
 ביום, the letter ב does not have the vowel patach, as Yaakov cannot predict the exact day when this will be proven several months later.
@@ -11556,7 +11556,7 @@ The construction: על צאן לבן, must be understood as similar to Leviticus
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/32:32:1](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/32:32:1)
 
 
-**ויזרח לו השמש** בכל יום ויום מתקופת טבת עד תקופת תמוז מקדים וממהר השמש לזרוח על יום שעבר קרוב לל״‎ו חלקים וכמו כן מאחר הוא ומעכב שקיעתו מיום שעבר קרוב לל״‎ו חלקים בין הכל ע״‎ב חלקים כל יום גדול על יום שעבר. ואסמכתא מהכא **ויזרח לו**לו בגימטריה הכי הוי. כיצד קים לן אין השמש מהלך ביום תקופת טבת רק רוח דרומית ומשם ואילך הולך היום וגדול ומקדים השמש זריחתו מתוך מזרח ומאחר שקיעתו בתוך מערב עד שהוא זורח באמצע מזרח ושוקע באמצע מערב ביום תקופת ניסן שהימים והלילות שוים והולך שתי רוחות בי״‎ב שעות נמצא יום תקופת ניסן גדולשש שעות על יום תקופת טבת א״‎כ מצינו לתקופה אחת שהיא רביעית השנה הזמן רבה רבע יום שהוא שש שעות. ולחדש חמה שהוא שלשים יום ועשר שעות ומחצה הזמן רבה שתי שעות. ולחצי חדש שעה. לרביע החדש שהוא שבעה ימים וארבע עשרה שעות ומחצה וקל״‎ה חלקים הזמן רבה תק״‎מ חלקים שהם חצי שעה. לכ״‎ו שעות וי״‎ט חלקים שהם השביעית מרביע החדש הזמן רבה השביעית מתק״‎מ חלקים שהוא ע״‎ז חלקים. וכנגד שיש לך יתר על יום קרוב לאחת מי״‎ג ידות מהשביעית מרביעית החדש שהוא השתי שעות וי״‎ט חלקים. כנגדו יש לך לסלק קרוב לאחת מהי״‎ג ידות משל ע״‎ז חלקים וישארו ע״‎ב חלקים, שכן היום הולך ורבה על חברו מתקופת טבת עד תקופת תמוז וכמו כן חוזר וחסר מחברו ע״‎ב חלקים בכל יום מתקופת תמוז עד תקופת טבת.
+**ויזרח לו השמש** בכל יום ויום מתקופת טבת עד תקופת תמוז מקדים וממהר השמש לזרוח על יום שעבר קרוב לל״‎ו חלקים וכמו כן מאחר הוא ומעכב שקיעתו מיום שעבר קרוב לל״‎ו חלקים בין הכל ע״‎ב חלקים כל יום גדול על יום שעבר. ואסמכתא מהכא **ויזרח לו** לו בגימטריה הכי הוי. כיצד קים לן אין השמש מהלך ביום תקופת טבת רק רוח דרומית ומשם ואילך הולך היום וגדול ומקדים השמש זריחתו מתוך מזרח ומאחר שקיעתו בתוך מערב עד שהוא זורח באמצע מזרח ושוקע באמצע מערב ביום תקופת ניסן שהימים והלילות שוים והולך שתי רוחות בי״‎ב שעות נמצא יום תקופת ניסן גדולשש שעות על יום תקופת טבת א״‎כ מצינו לתקופה אחת שהיא רביעית השנה הזמן רבה רבע יום שהוא שש שעות. ולחדש חמה שהוא שלשים יום ועשר שעות ומחצה הזמן רבה שתי שעות. ולחצי חדש שעה. לרביע החדש שהוא שבעה ימים וארבע עשרה שעות ומחצה וקל״‎ה חלקים הזמן רבה תק״‎מ חלקים שהם חצי שעה. לכ״‎ו שעות וי״‎ט חלקים שהם השביעית מרביע החדש הזמן רבה השביעית מתק״‎מ חלקים שהוא ע״‎ז חלקים. וכנגד שיש לך יתר על יום קרוב לאחת מי״‎ג ידות מהשביעית מרביעית החדש שהוא השתי שעות וי״‎ט חלקים. כנגדו יש לך לסלק קרוב לאחת מהי״‎ג ידות משל ע״‎ז חלקים וישארו ע״‎ב חלקים, שכן היום הולך ורבה על חברו מתקופת טבת עד תקופת תמוז וכמו כן חוזר וחסר מחברו ע״‎ב חלקים בכל יום מתקופת תמוז עד תקופת טבת.
 
 
 ויזרח לו השמש, “the sun shone for him.” In the In the Western hemisphere, the sun’s rays rise earlier and became stronger on a daily basis starting in the month of Tevet, until in the month of Tammuz the days again start to become shorter and the sun’s rays weaker. Our author tries to show how the season’s variations are hinted at in the words of the Torah here. The reason why the author does this is because he was troubled by the Torah in our verse making it appear as if the sun shone only for Yaakov and not the rest of the world. He uses the numerical value of the word: 36=לו, as the basis of this exegesis. [I have decided to omit the details of this astronomical part of his exegesis of this verse. Ed.]
@@ -16750,7 +16750,7 @@ Reuven, Shimon; the Torah first mentioned the two oldest sons of Yaakov’s seni
 **ותקרא שמו משה** כדברי רבותינו שנתגיירה והיתה לומדת לשון הקודש על שם הנס שנמשה מן המים להזכיר כי מן העברים הוא ולכך אינו נזכר בכל התורה אלא על שם זה. ד״‎א בת פרעה לא היתה יודעת לשון הקודש, אלא כך פשוטו של מקרא, **ותקרא** יוכבד את שמו משה **ותאמר** לה בת פרעה מהו לשון משה והגידה היא לה שהוא לשון המשכה ואז אמרה בת פרעה יפה קראתו כן כי מן המים משיתהו. **משה.** משוי אין כתיב כאן אלא משה, לומר כשם שמשיתיהו כן יהיה הוא מושה אחרים פי׳‎ יהיה מושה ישראל ממצרים.
 
 
-ותקרא שמו משה, “she named him: Moses.” According to our sages this proves that she converted (by immersing herself in the Nile) to Judaism and learned the Hebrew tongue.) She commemorated the miracles of his having been saved from the waters of the Nile by expressing this in her choice of name. An alternate explanation: the daughter of Pharaoh did not know any Hebrew, but the plain meaning of the text is that his mother Yocheved called him Moses. When the daughter of Pharaoh wanted to know the meaning of this name, she explained to her that in Hebrew the word משה derived from המשכה, means drawing something, pulling it. When hearing this, the daughter of Pharaoh agreed wholeheartedly with the name given to this infant, for in her own words: “I have pulled him out of the water.” She added that in the future she hoped that what she had done for that infant he would do for others when he would grow up, that is, that he would pull the Jewish people out of Egypt. (Midrash hagadol)
+ותקרא שמו משה, “she named him: Moses.” According to our sages this proves that she converted (by immersing herself in the Nile) to Judaism and learned the Hebrew tongue.) She commemorated the miracles of his& having been saved from the waters of the Nile by expressing this in her choice of name. An alternate explanation: the daughter of Pharaoh did not know any Hebrew, but the plain meaning of the text is that his mother Yocheved called him Moses. When the daughter of Pharaoh wanted to know the meaning of this name, she explained to her that in Hebrew the word משה derived from המשכה, means drawing something, pulling it. When hearing this, the daughter of Pharaoh agreed wholeheartedly with the name given to this infant, for in her own words: “I have pulled him out of the water.” She added that in the future she hoped that what she had done for that infant he would do for others when he would grow up, that is, that he would pull the Jewish people out of Egypt. (Midrash hagadol)
 
 
 ###### Chizkuni, Exodus 2:12:1
@@ -17139,7 +17139,7 @@ Reuven, Shimon; the Torah first mentioned the two oldest sons of Yaakov’s seni
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/3:11:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/3:11:1)
 
 
-**מי אנכי** משה השיבו להקב״‎ה על ראשון ראשון ועל אחרון אחרון. **כי אהיה עמך** - כנגד **מי אנכי**, **כי אנכי שלחתיך** - כנגד **כי אלך אל פרעה**, **בהוציאך את העם הזה** - כנגד **וכי אוציא את בנ״‎י**.
+**מי אנכי** משה השיבו להקב״‎ה על ראשון ראשון ועל אחרון אחרון. **כי אהיה עמך** - כנגד **מי אנכי** , **כי אנכי שלחתיך** - כנגד **כי אלך אל פרעה** , **בהוציאך את העם הזה** - כנגד **וכי אוציא את בנ״‎י**.
 
 
 ?מי אנכי, “what distinguishes me?” Moses answered G-d point by point in the order of what G-d had said to him. The question of what qualified hm to be chosen for this task was the answer to G-d having said to him: !לכה, “go!” the words: כי אלך אל פרעה, “that I should go,” was the answer to G-d having said to him: ואשלחך אל פרעה, “I am sending you to Pharaoh.” The words: וכי אוציא, “and that I should lead out,” were Moses’ reply to G-d having said to him: והוצא את עמי, “and lead out My people.” G-d in turn, proceeded to answer Moses point by point in order: כי אהיה עמך, “For I will be at your side,” was the answer to Moses’ question: “Why am I qualified etc.” The words: כי אנכי שלחתיך, “for it is I Who have sent you,” is the answer to Moses having said: כי אלך אל פרעה, “that I should go to Pharaoh;” the words: בהוציאך את העם הזה, were the answer to Moses having asked וכי אוציא.
@@ -18531,7 +18531,7 @@ The expression ויחגו which occurs here for the first time is familiar to us
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/9:3:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/9:3:1)
 
 
-**הנה יד ה׳‎ הויה**לפי סברת שקול הדעת יש פתחון פה לבעל דין לחלוק ולומר על מכת דבר וברד שלא שמשו רביע החדש.
+**הנה יד ה׳‎ הויה** לפי סברת שקול הדעת יש פתחון פה לבעל דין לחלוק ולומר על מכת דבר וברד שלא שמשו רביע החדש.
 
 
 הנה יד ה' הויה, “here the hand of Hashem will be active;” according to normal logic there is a reason for people to believe and to say that neither the plague of hail or the plague of pestilence could have lasted for a week each. (death of the afflicted would have occurred immediately)
@@ -20793,7 +20793,7 @@ The answer of the father is that this was a reminder of the haste in which all t
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/13:13:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/13:13:1)
 
 
-**וכל פטר חמר**פרשה זו נשנית בשביל מצות בכור חמור ופדיון חמור שנתחדשו בה.
+**וכל פטר חמר** פרשה זו נשנית בשביל מצות בכור חמור ופדיון חמור שנתחדשו בה.
 
 
 וכל פטר חמור, “and every firstling of a donkey;” this paragraph has been repeated because the laws about the firstlings of donkeys, and the redemption of them was a totally new concept.
@@ -20804,7 +20804,7 @@ The answer of the father is that this was a reminder of the haste in which all t
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/13:13:2](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/13:13:2)
 
 
-**בבניך תפדה**מצוה זו לא נהגה עד לאחר שנתקדשו הלויים בשנה שניה תחת כל בכור בבני ישראל.
+**בבניך תפדה** מצוה זו לא נהגה עד לאחר שנתקדשו הלויים בשנה שניה תחת כל בכור בבני ישראל.
 
 
 בבניך תפדה, “as well as amongst your sons, you have to redeem.” This law did not become applicable until after the Levites had become sanctified in lieu of the firstborn sons during the second year of the Israelites in the desert. (Numbers 3,45)
@@ -21178,7 +21178,7 @@ The answer of the father is that this was a reminder of the haste in which all t
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/14:19:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/14:19:1)
 
 
-**ויסע מלאך האלהים** הוא המוליך את עמוד הענן ומתוך כך ויסע עמוד הענן.**מלאך האלהים** הוא שנאמר וה׳‎ הולך לפניהם, ומפני שהוא שלוחו של הקב״‎ה קורא לו הכתוב ה'. ד״‎א **ויסע מלאך** הכתוב סתם דבריו בתחלתו שלא הודיע מי הוא המלאך ההולך לפניהם ואח״‎כ פי׳‎ שהוא עמוד הענן, והיה החשך בין ישראל ובין מצרים כמו שמפרש והולך.
+**ויסע מלאך האלהים** הוא המוליך את עמוד הענן ומתוך כך ויסע עמוד הענן. **מלאך האלהים** הוא שנאמר וה׳‎ הולך לפניהם, ומפני שהוא שלוחו של הקב״‎ה קורא לו הכתוב ה'. ד״‎א **ויסע מלאך** הכתוב סתם דבריו בתחלתו שלא הודיע מי הוא המלאך ההולך לפניהם ואח״‎כ פי׳‎ שהוא עמוד הענן, והיה החשך בין ישראל ובין מצרים כמו שמפרש והולך.
 
 
 ויסע מלאך האלוקים, “G-d’s angel travelled, etc.” the Torah speaks of the angel that moves the pillar of cloud and the pillar of fire. (Compare comment on 13,21) Previously the Torah had simply spoken of Hashem walking ahead of the Israelites, without mentioning the word “angel.” Seeing that an angel is always a messenger of G-d, the Torah had simply referred to him as “G-d.”A different interpretation: whereas initially the Torah had not given us specifics about what medium G-d employed, it now gives us more detail. [Possibly, seeing we have been told that one angel normally is charged with only one task at a time, here the same angel performed what could be interpreted as more than one task. Ed.] At any rate, as a result of the angel’s activity there was absolute darkness between the camp of the Israelites and that of the Egyptian pursuers. This will be spelled out clearly in the verses following.
@@ -22945,7 +22945,7 @@ The words: שכבת הטל, (especially with the prefix ה indicating that the d
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/18:22:2](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/18:22:2)
 
 
-**והקל מעליך**י״‎מ שהוא לשון צווי והקל המשא מעליך.
+**והקל מעליך** י״‎מ שהוא לשון צווי והקל המשא מעליך.
 
 
 והקל מעליך, “thus you can make it easier for yourself;” according to some commentators this phrase can be understood not only as advice or prediction, but as tantamount to a command.
@@ -23096,7 +23096,7 @@ The words: שכבת הטל, (especially with the prefix ה indicating that the d
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/19:3:2](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/19:3:2)
 
 
-**ותגיד לבנ״‎י**פרש״‎י לזכרים דברים הקשים כגידים, וכדי לדרוש בו כן הוא מלא אבל לפי פשוטו ותגיד לבני ישראל קאי אאתם ראיתם אשר עשיתי וגו׳‎ שלשון אגדה לא תשמש לעולם ענין הבא אלא לשעבר.
+**ותגיד לבנ״‎י** פרש״‎י לזכרים דברים הקשים כגידים, וכדי לדרוש בו כן הוא מלא אבל לפי פשוטו ותגיד לבני ישראל קאי אאתם ראיתם אשר עשיתי וגו׳‎ שלשון אגדה לא תשמש לעולם ענין הבא אלא לשעבר.
 
 
 ותגיד לבני ישראל, “and explain in detail to the Children of Israel!” According to Rashi, the reason for the apparent repetition, the first part of the verse is addressed to the women who will be told in a brief outline, whereas the second part is addressed to the men in far greater detail emphasizing reward and punishment for observance or non observance of the Torah commandments. He derives the word ותגיד which is uncharacteristically spelled with the letter י in the middle as derived from the word גיד, meaning “a tough sinew,” as a hint that some of the commandments will be found to present a real challenge for those willing to observe them. According to the plain meaning of the text, however, the words: ותגד לבני ישראל, refer to verse 4 where G-d tells Moses: אתם ראיתם, ”you have seen, etc.” The reason why this is the preferable version is that homiletic explanations never speak in terms of the future, but always in terms of the past. Here G-d instructs Moses concerning what he is to do in the future when he addresses the people.
@@ -27620,7 +27620,7 @@ The word אל here has been chosen instead of the prefix letter ב, which means 
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:7:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:7:1)
 
 
-**שתי כתפת**כמין שתי רצועות **חברת**זו בצד זו.**יהיה לו**לאפוד **אל שני קצותיו**הכתפות יהיו לו על כל פני שני קצותיו אחת מימין ואחת משמאל ועל שם שזוקפות ועולות עד צוארי הכהן נקראות כתפות.
+**שתי כתפת** כמין שתי רצועות **חברת** זו בצד זו.**יהיה לו** לאפוד **אל שני קצותיו** הכתפות יהיו לו על כל פני שני קצותיו אחת מימין ואחת משמאל ועל שם שזוקפות ועולות עד צוארי הכהן נקראות כתפות.
 
 
 שתי כתפות, “two epaulettes;” these have been mentioned first in verse 7. They looked like short belts joined to one another, and they would be attached to both the front and the back of the ephod. They would rest both over his right shoulder and over his left shoulder. They bore the name “shoulderpieces,” as they stood upright forming a kind of collar around the High Priest’s neck.
@@ -27642,7 +27642,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:7:3](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:7:3)
 
 
-**וחבר**האפוד יהיה מחובר ע״‎י מחט אל הכתפות.
+**וחבר** האפוד יהיה מחובר ע״‎י מחט אל הכתפות.
 
 
 וחבר, this word from the end of verse 7, means that the shoulder pieces were joined to the ephod by means of pins (like safety pins).
@@ -27653,7 +27653,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:8:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:8:1)
 
 
-**וחשב אפדתו**כעין חגורה והוא שנאמר בו ויחגור אותו בחשב האפוד.
+**וחשב אפדתו** כעין חגורה והוא שנאמר בו ויחגור אותו בחשב האפוד.
 
 
 וחשב אפדתו, “and its skillfully woven band;” this was an integral part of the ephod, looking like a belt; this is why it was described in Leviticus 8,7: ויחגור אותו בחשב האפד, “he girded him with the girdle.”
@@ -27664,7 +27664,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:8:2](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:8:2)
 
 
-**אשר עליו**על פני כל היקפו של אפוד היתה מלאכת החשב נראית יוצאת ובולטת כגון חגורה אחת על שאר מלאכת האפוד כעין מלאכת פי המעיל היינו **אשר עליו**פירוש על האפוד.
+**אשר עליו** על פני כל היקפו של אפוד היתה מלאכת החשב נראית יוצאת ובולטת כגון חגורה אחת על שאר מלאכת האפוד כעין מלאכת פי המעיל היינו **אשר עליו** פירוש על האפוד.
 
 
 אשר עליו, “which is upon it;” all around the circumference of the ephod this woven band was visible and protruding as if a single belt looking (its woven pattern) like the cloth parts of the ephod. It looked similar to the workmanship of the robe over which it was worn. In other words: the word עליו, refers to the ephod.
@@ -27675,7 +27675,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:8:3](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:8:3)
 
 
-**ממנו יהיה וגו׳‎**על הסדר כמו שפירשתי לעיל עד ויורדות משני צואריו מעט אל מול פניו של אפוד.
+**ממנו יהיה וגו׳‎** על הסדר כמו שפירשתי לעיל עד ויורדות משני צואריו מעט אל מול פניו של אפוד.
 
 
 ממנו יהיה, “it shall be of the same piece.” (verse 8) Compare my explanation on verse 25, this chapter, until the word: ויורדות, “and hanging down slightly on both sides of his neck, facing the front of the ephod. ”You are to make two additional rings which you will attach to the two lower extremities of the breastplate pointing to the inner part of the ephod, underneath in its forepart of, above the skillfully woven band of the ephod, so that they were on a level with the lower edge of the breastplate. כמעשהו ממנו יהיה, “it shall be of one piece with it.” This is a reference to the woven patterns of the ephod. It shall not be woven as a separate piece of cloth. Afterwards it will be attached to the edge of the ephod. The ephod would have two epaulettes at its two extreme edges and these would be joined, (tied). They would be joined by means of a pin or needle (type of safety pin) so that they would be seen to protrude as if standing, this being the reason why the Torah called them כתפות, “shoulder pieces,” prominent like shoulders. According to a different opinion, these epaulettes were very wide, hence they were compared to shoulders. According to that opinion, this is why they were described as חוברות, for if they had been narrow like thin belts, they could not have been properly attached to the breastplate which would have been in danger of falling down.
@@ -27904,7 +27904,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:25:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:25:1)
 
 
-**ואת שתי קצות שתי העבותות** דוגמא עד יעבור עמך ה׳‎ עד יעבור עם זו קנית נשאו נהרות ה׳‎ נשאו נהרות קולם, ועוד הרבה, פירוש **שתי קצות שתי העבתת**האלה **תתן על שתי המשבצות**האמורות למעלה בין פרשת אפוד לפרשת החשן.
+**ואת שתי קצות שתי העבותות** דוגמא עד יעבור עמך ה׳‎ עד יעבור עם זו קנית נשאו נהרות ה׳‎ נשאו נהרות קולם, ועוד הרבה, פירוש **שתי קצות שתי העבתת** האלה **תתן על שתי המשבצות** האמורות למעלה בין פרשת אפוד לפרשת החשן.
 
 
 ואת שתי קצות העבותות, “and the other two ends of the wreathen chains, etc.;” this somewhat cumbersome formulation is also found in Exodus 15,16, where we read: עד יעבור עמך ה', עד יעבור עם זו קנית, “until Your people of Hashem has passed, until this people You have acquired has passed;” a similar construction is also found in Psalms 93,3: נשאו נהרות ה' נשאו נהרות קולם, “the ocean raises its voice o Lord, the oceans sound their thunder.” These are just a few examples of this type of construction. The meaning of the verse is as follows: the two ends of the two wreathen chains shall be attached to the two golden frames, משבצות, mentioned in verse 13, between the ephod and spread across the breastplate.
@@ -27915,7 +27915,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:25:2](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:25:2)
 
 
-**ונתתה**את שתי המשבצות האלה **על**קצות**כתפות האפד**הנכפלות ויורדות משני צואריו מעט **אל מול פניו**של אפוד, פירוש מול שפתו העליונה על אפוד שבאה מאחוריו ונכפלת מעט לפניו של כהן גדול על ידי החשב שהוא חוגר. למעלה כתב עשיית המשבצות וכאן כתב קביעותם.
+**ונתתה** את שתי המשבצות האלה **על** קצות **כתפות האפד** הנכפלות ויורדות משני צואריו מעט **אל מול פניו** של אפוד, פירוש מול שפתו העליונה על אפוד שבאה מאחוריו ונכפלת מעט לפניו של כהן גדול על ידי החשב שהוא חוגר. למעלה כתב עשיית המשבצות וכאן כתב קביעותם.
 
 
 ונתת, you are to place these two golden frames at the edge of the epaulettes of the ephod which are folded over and hanging down on either side of the High Priest’s neck, slightly protruding forward towards the face of it, i.e. opposite the upper edge which was at his back. It will be partially folded at the front of the High Priests due to the belt and the decorated band which he is tightening with his belt. In the earlier part of this paragraph the construction of these garments was described, whereas here the Torah describes how they were to be worn. [At the end of volume 4, I hope to attach illustrations of all this. Ed.]
@@ -27926,7 +27926,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:26:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:26:1)
 
 
-**ועשית שתי טבעות זהב** אחרות **ושמת אתם על שני קצות החשן על שפתו**התחתונה **אשר אל עבר האפוד ביתה**כלומר בקצות השפתות התחתונות העומדות כנגד קצות האפוד הנכפלות ובאות לפניו מעט כמו שאמרנו, דהיינו בקרני זויותיו הפנימיות הדבוקות למעיל וזהו ביתה.
+**ועשית שתי טבעות זהב** אחרות **ושמת אתם על שני קצות החשן על שפתו** התחתונה **אשר אל עבר האפוד ביתה** כלומר בקצות השפתות התחתונות העומדות כנגד קצות האפוד הנכפלות ובאות לפניו מעט כמו שאמרנו, דהיינו בקרני זויותיו הפנימיות הדבוקות למעיל וזהו ביתה.
 
 
 ועשית שתי טבעות זהב, “you will construct two golden rings;” additional ones. ושמת אותם על שתי כתפות מלמטה ממול פניו, ”attach them to the two ends of the breastplate at its edge, at its inner edge which faces the ephod”. In other words: these rings were attached to the inside of the breastplate so as to be in contact with the ephod. This is the meaning of the word:.ביתה
@@ -27937,7 +27937,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:27:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:27:1)
 
 
-**ועשית**עוד **שתי טבעות זהב ונתת אתם על שתי כתפות מלמטה ממול פניו**כלומר בצד אחוריו של כה״‎ג בקצות התחתונות של כתפות המחוברות מול שפתו העליונה של אפוד שהוא פניו של אפוד, היינו **ממול פניו.**י״‎מ האפוד היה מפניו ומאחוריו של כהן גדול כמין לבוש קצר שקורין קורשיט״‎א, כי איך יתכן שיהיה ממתניו ולמטה לשם קשוט הרי לא מצינו לבוש כענין זה רק במכנסים כדי לכסות בשר ערוה, ועוד הרי החוטין כפולים לעשרים ושמנה כמו שפרש״‎י וכבד הוא מאד וא״‎כ נמצא טורד רגלי הכהן העוסק בעבודה ועוד כשהכהן שוחה עצמו לצדדין הכתפות נשמטות מעל כתפיו לפיכך י״‎מ שהוא ממתניו ולמעלה עד גובה כתפיו כמדת שאר בגדיו.
+**ועשית** עוד **שתי טבעות זהב ונתת אתם על שתי כתפות מלמטה ממול פניו** כלומר בצד אחוריו של כה״‎ג בקצות התחתונות של כתפות המחוברות מול שפתו העליונה של אפוד שהוא פניו של אפוד, היינו **ממול פניו.**י״‎מ האפוד היה מפניו ומאחוריו של כהן גדול כמין לבוש קצר שקורין קורשיט״‎א, כי איך יתכן שיהיה ממתניו ולמטה לשם קשוט הרי לא מצינו לבוש כענין זה רק במכנסים כדי לכסות בשר ערוה, ועוד הרי החוטין כפולים לעשרים ושמנה כמו שפרש״‎י וכבד הוא מאד וא״‎כ נמצא טורד רגלי הכהן העוסק בעבודה ועוד כשהכהן שוחה עצמו לצדדין הכתפות נשמטות מעל כתפיו לפיכך י״‎מ שהוא ממתניו ולמעלה עד גובה כתפיו כמדת שאר בגדיו.
 
 
 ועשית (עוד) שתי טבעות זהב ונתת אותם על שתי כתפות למטה ממול פניו. “You are to make still another two rings and you shall put them on the two epaulettes of the ephod underneath on the front part thereof, close to the coupling thereof. This was at the rear of the High Priest’s back, at the lower end of where it was joined to the decorated band of the ephod. Some commentators claim that the ephod covered both the High Priest’s front and his back, similar to a short skirt known as korshit? They could not imagine that a garment worn beneath one’s loins could be described as “decorative.” We never find such garments except those designed to cover one’s private parts. Furthermore according to Rashi, the yarns used in these garments consisted of 28 threads each, and no one would have worn such heavy underwear. If the High Priest had had to wear such underwear it would have impeded him in carrying out some parts of his priestly duties. When he bent down they would have fallen off his shoulders. Therefore some commentators believe that they could only have covered the upper part of his torso. They would reach up to shoulder height.
@@ -27948,7 +27948,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:27:2](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:27:2)
 
 
-**ממול פניו**בעבר החיצונה של אפוד ולא בעבר הפנימי הדבוק לגבו של כהן וע״‎י שאמר אצל החשן ביתה אמר כאן באפוד ממול פניו.
+**ממול פניו** בעבר החיצונה של אפוד ולא בעבר הפנימי הדבוק לגבו של כהן וע״‎י שאמר אצל החשן ביתה אמר כאן באפוד ממול פניו.
 
 
 ###### Chizkuni, Exodus 28:27:3
@@ -27956,7 +27956,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:27:3](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:27:3)
 
 
-ובאיזה מקום בכתפות תתן טבעות אלו, **לעמת מחברתו**נגד מקום שהאפוד מחובר אל הכתפות ע״‎י תפירתו בחשב **ממעל לחשב האפוד**.
+ובאיזה מקום בכתפות תתן טבעות אלו, **לעמת מחברתו** נגד מקום שהאפוד מחובר אל הכתפות ע״‎י תפירתו בחשב **ממעל לחשב האפוד**.
 
 
 ###### Chizkuni, Exodus 28:28:1
@@ -27964,8 +27964,8 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:28:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:28:1)
 
 
-**וירכסו את החשן מטבעתיו** התחתונות **אל טבעת** הנתונות בשולי כתפות **האפוד** אחורי כהן גדול **בפתיל תכלת להיות** שפתו של חשן התחתונה על חשב האפוד.**
-ולא יזח** לא יסח אותיות שמוצאיהם מקום אחד מתחלפות זו בזו כמו שפרש״‎י בפרשת קדושים.
+**וירכסו את החשן מטבעתיו** התחתונות **אל טבעת** הנתונות בשולי כתפות **האפוד** אחורי כהן גדול **בפתיל תכלת להיות** שפתו של חשן התחתונה על חשב האפוד. 
+**ולא יזח** לא יסח אותיות שמוצאיהם מקום אחד מתחלפות זו בזו כמו שפרש״‎י בפרשת קדושים.
 
 
 וירכסו את החשן מטבעותיו, “They shall bind the breastplate by the rings thereof unto the rings of the ephod with the thread of blue wool so that it will be above the skillfully woven band of the ephod, and so that the breastplate will be prevented from moving around on top of the ephod.” Rashi has explained this in detail in his commentary of Kedoshim (Leviticus 19,16.).
@@ -30804,7 +30804,7 @@ The incense spices, though pure, need purification, as it is written in Ecclesia
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/40:38:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/40:38:1)
 
 
-**לעיני כל בית ישראל בכל מסעיהם** מה שפרש״‎י בכל מסע שהיו נוסעים כו'. היינו בכל חנייה שהיו חונים כמו שפירש הוא בסמוך, אלא פירש לך לישנא דקרא. **חסלת פרשת פקודי.****סליק ספר שמות בעזרת השם.**
+**לעיני כל בית ישראל בכל מסעיהם** מה שפרש״‎י בכל מסע שהיו נוסעים כו'. היינו בכל חנייה שהיו חונים כמו שפירש הוא בסמוך, אלא פירש לך לישנא דקרא. **חסלת פרשת פקודי. סליק ספר שמות בעזרת השם.**
 
 
 לעיני כל בית ישראל בכל מטעיהם, “in view of all the Children of Israel during all their journeys.” According to Rashi, the meaning of this line is that while the Israelites were encamped as opposed to when they were journeying.
@@ -31085,7 +31085,7 @@ The use of the word: עליו in this sense is also found in Psalms 44,23, על�
 [https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/1:5:4](https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/1:5:4)
 
 
-**בני אהרן.**שלא יהיו זקנים מרתתים, כמו שאמרו רבותינו מאימתי כהן פסול משירתת.
+**בני אהרן.** שלא יהיו זקנים מרתתים, כמו שאמרו רבותינו מאימתי כהן פסול משירתת.
 
 
 בני אהרן, “the sons of Aaron.” To exclude elderly priests whose hands might tremble. Our sages in the Talmud tractate Chulin, folio 24 stated that the age or appearance of age, when a priest becomes disqualified from slaughtering is when his hands begin to tremble.
@@ -35965,7 +35965,7 @@ What is clear from verses 46-48 is that merely entering that house during the pe
 [https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/15:16:3](https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/15:16:3)
 
 
-**ורחץ**במים ואפילו במי מקוה.
+**ורחץ** במים ואפילו במי מקוה.
 
 
 ורחץ במים, “he may even immerse himself in a ritual bath;” [does not require spring water. Ed.]
@@ -40786,7 +40786,7 @@ All regular residents in Israel are to dwell in a sukkah during the festival. On
 [https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/26:17:2](https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/26:17:2)
 
 
-**ונגפתם לפני איביכםהיינו ורדו בכם שנאיכם כנגד ונפלו אויביכם לפניכם והיא מכה ששית.**
+**ונגפתם לפני איביכםהיינו ורדו בכם שנאיכם** כנגד ונפלו אויביכם לפניכם והיא מכה ששית.
 
 
 ונגפתם לפני אויביכם, “you will be smitten before your enemies.” This is the reverse of the blessing that “you will pursue and overwhelm those who hate you.” This is the sixth of the seven plagues.
@@ -41572,7 +41572,7 @@ How am I going to do this? ואתכם אזרה בגויים, “I will scatter y
 [https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/27:28:3](https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/27:28:3)
 
 
-**כל חרם קדש קדשים**. פירש״‎י ללמד שחרמי כהנים חלים כו'. כלומר אם כהן אחד אומר על קדשי קדשים או על קדשים קלים של עצמו הרי עלי חרם לכהן ערך קדשים אלו, החרם חל עליהם, ונותן דמי הערך לכהן אחר כמו שפירש רש״‎י אם נדר כו׳‎ אבל אם החרים קדשי חברו מסברא נותן הדמים בין הן נדר בין הן נדבה, כדמשמע בפרק המקדיש שדהו מחרים אדם את קדשיו בין קדשי קדשים בין קדשים קלים אם נדר נותן דמיהם ואם נדבה נותן את טובתה כיצד שור זה עולה אומדים כמה רוצה אדם ליתן בשור זה להעלותו עולה אף על פי שאינו חייב.
+**כל חרם קדש קדשים** . פירש״‎י ללמד שחרמי כהנים חלים כו'. כלומר אם כהן אחד אומר על קדשי קדשים או על קדשים קלים של עצמו הרי עלי חרם לכהן ערך קדשים אלו, החרם חל עליהם, ונותן דמי הערך לכהן אחר כמו שפירש רש״‎י אם נדר כו׳‎ אבל אם החרים קדשי חברו מסברא נותן הדמים בין הן נדר בין הן נדבה, כדמשמע בפרק המקדיש שדהו מחרים אדם את קדשיו בין קדשי קדשים בין קדשים קלים אם נדר נותן דמיהם ואם נדבה נותן את טובתה כיצד שור זה עולה אומדים כמה רוצה אדם ליתן בשור זה להעלותו עולה אף על פי שאינו חייב.
 
 
 ###### Chizkuni, Leviticus 27:29:1
@@ -41624,7 +41624,7 @@ How am I going to do this? ואתכם אזרה בגויים, “I will scatter y
 [https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/27:34:1](https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/27:34:1)
 
 
-**אלה המצות**. אין נביא רשאי לחדש עוד דבר מעתה.
+**אלה המצות** . אין נביא רשאי לחדש עוד דבר מעתה.
 
 
 אלה המצות, “these are the commandments;” no future prophet has the authority to either add to them or to cancel any of them. (Sifra)

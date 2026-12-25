@@ -228,7 +228,7 @@ At the age of forty I was, when time sent me forth from Venice and I came to Rom
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Introduction/r/2](https://torahapp.org/share/book/Sefer%20HaBachur/s/Introduction/r/2)
 
 
-**בשנת**חמשת אלפים ומאתים ושבעים ושבעה ליצירה העיר יי את רוח איש משכיל ומבין בכל מדע אדר יקר תפארת חשמן אגידיאו ירום הודו אשר בקש למצא דברי חפץ וכתוב יושר בספרי לשוננו הקדושה ולי אני עבדו צעיר המדקדקים אליהו הלוי אשכנזי קרא ואמר לי מה לך פה אליהו קום נא ועשה ספר הנותן אמרי שפר בדקדוק לשון הקדש כי כל ספרי המדקדקים אשר ראיתי אין בהם כדי למלאת חשקי ולרוות צמאי בדקדוק כי יש מהם שבא בארוכה מרבה דברים ללא הועיל לחכמה זו ויש מהם שבא בקצרה מניח דברים הצריכים לה ואתה אזור נא כגבר חלציך ובחר מן שתי הקצוות הממצע והגד נא תעלומות חכמה בדקדוק הלשון בדברים אשר לא נכתבו וראויים להכתב וחבר מהם ספר למען יזכו בו הרבים ויעמוד לנס עמים ואליו גוים ידרשו וימצאו מרגוע לנפשם:
+**בשנת** חמשת אלפים ומאתים ושבעים ושבעה ליצירה העיר יי את רוח איש משכיל ומבין בכל מדע אדר יקר תפארת חשמן אגידיאו ירום הודו אשר בקש למצא דברי חפץ וכתוב יושר בספרי לשוננו הקדושה ולי אני עבדו צעיר המדקדקים אליהו הלוי אשכנזי קרא ואמר לי מה לך פה אליהו קום נא ועשה ספר הנותן אמרי שפר בדקדוק לשון הקדש כי כל ספרי המדקדקים אשר ראיתי אין בהם כדי למלאת חשקי ולרוות צמאי בדקדוק כי יש מהם שבא בארוכה מרבה דברים ללא הועיל לחכמה זו ויש מהם שבא בקצרה מניח דברים הצריכים לה ואתה אזור נא כגבר חלציך ובחר מן שתי הקצוות הממצע והגד נא תעלומות חכמה בדקדוק הלשון בדברים אשר לא נכתבו וראויים להכתב וחבר מהם ספר למען יזכו בו הרבים ויעמוד לנס עמים ואליו גוים ידרשו וימצאו מרגוע לנפשם:
 
 
 **In the year** five thousand two hundred and seventy-seven from creation, the Lord stirred the spirit of a wise and understanding man in all knowledge, noble, precious, glorious, Prince Aegidius of Viterbo, may his glory be exalted, who sought to find pleasant words and upright writing in the books of our holy language. And to me, I his servant, the youngest of the grammarians, Elijah the Ashkenazic Levite, he called and said to me: "What are you doing here, Elijah? Arise now and make a book that gives beautiful words in the grammar of the holy language. For all the grammar books that I have seen do not suffice to fulfill my desire or to quench my thirst for grammar, for there are some of them that are long, multiplying words without benefiting this wisdom, and there are some of them that are brief, leaving out things necessary for it. And you—gird your loins like a man and choose from between the two extremes the middle way. And tell the hidden things of wisdom in the grammar of the language, in matters that have not been written and yet deserve to be written. Compose from them a book so that the many may benefit from it, and it will stand as a banner for peoples, and to it nations will seek and find rest for their souls.
@@ -239,7 +239,7 @@ At the age of forty I was, when time sent me forth from Venice and I came to Rom
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Introduction/r/3](https://torahapp.org/share/book/Sefer%20HaBachur/s/Introduction/r/3)
 
 
-**ויהי**בשמעי דבריו כי נעמו קמתי למלא חשקי ונזדרזתי למלאותו והואלתי לעשות הספר הזה קטן הכמות ורב האיכות בכללים קצרים מועילים והכרחים לכל מי שיבא ללמוד דרכי לשון הקדש מבלי שאאריך בדברים אשר כתבו המדקדקים אשר לפני וכל ספרי דקדוק מלאים מהם רק עקר כוונתי בחבור הזה לכתוב קצת כללים ודברים אשר לא קדמני אדם בהם גם קצת הדברים הטובים אשר כתבו חשובי המדקדקים במקומות מפוזרים בספריהם אחת הנה ואחת הנה זער שם זער שם ואני אקבצם ואבארם ואעשה מהם כללים ועקרים יקל זכרונם על התלמידים, וזה לך האות בכל מקום שאבאר ואחדש איזה דבר מלבי תמצא תבנית יד נוגעת על שפתו מבחוץ מראה באצבע לאמור כזה ראה וחדש יחדש לך דבר מה:
+**ויהי** בשמעי דבריו כי נעמו קמתי למלא חשקי ונזדרזתי למלאותו והואלתי לעשות הספר הזה קטן הכמות ורב האיכות בכללים קצרים מועילים והכרחים לכל מי שיבא ללמוד דרכי לשון הקדש מבלי שאאריך בדברים אשר כתבו המדקדקים אשר לפני וכל ספרי דקדוק מלאים מהם רק עקר כוונתי בחבור הזה לכתוב קצת כללים ודברים אשר לא קדמני אדם בהם גם קצת הדברים הטובים אשר כתבו חשובי המדקדקים במקומות מפוזרים בספריהם אחת הנה ואחת הנה זער שם זער שם ואני אקבצם ואבארם ואעשה מהם כללים ועקרים יקל זכרונם על התלמידים, וזה לך האות בכל מקום שאבאר ואחדש איזה דבר מלבי תמצא תבנית יד נוגעת על שפתו מבחוץ מראה באצבע לאמור כזה ראה וחדש יחדש לך דבר מה:
 
 
 **And it came to pass** when I heard his words, for they were pleasing, that I rose to fulfill my desire and hastened to comply with him. I resolved to make this book small in size and rich in quality, with concise rules that are useful and necessary for anyone who comes to learn the ways of the Holy Tongue, without lengthening my discussion with matters already written by the grammarians before me, for all books of grammar are full of them. Rather, my main intent in composing this work is to write certain rules and matters in which no one preceded me, as well as some of the good things written by the distinguished grammarians, scattered in various places throughout their books — here a little and there a little. I shall gather them, explain them, and make from them rules and principles whose remembrance will be easy for students. And this shall be your sign: in every place where I explain or introduce something from my own mind, you will find the image of a hand touching its lip from the outside, pointing with a finger as if to say, “See here — something new is being introduced to you.”
@@ -1508,7 +1508,7 @@ And the second reason is that their meaning is not the same: for one applies to 
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/First%20Treatise/r/3:2](https://torahapp.org/share/book/Sefer%20HaBachur/s/First%20Treatise/r/3:2)
 
 
-**א. עד**הנה דברתי על הַגְּזָרוֹת והבנינים ופעולותיהם בכלל:
+**א. עד** הנה דברתי על הַגְּזָרוֹת והבנינים ופעולותיהם בכלל:
 
 
 **1. Until now** I have spoken in general about the root categories, the verb patterns, and their actions:
@@ -2744,7 +2744,7 @@ And in the Name of Him who is One, and none beside Him, I begin the Second Treat
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/1:7](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/1:7)
 
 
-**ה. הפעול**הפ"א בקמץ ביחיד, כמו פקוד ובשאר הגופים נהפך לשוא כדינו שכתבתי לעיל בעבר, ובכולם העי"ן בשורק כמו פקודים. פקודה. פקודות.
+**ה. הפעול** הפ"א בקמץ ביחיד, כמו פקוד ובשאר הגופים נהפך לשוא כדינו שכתבתי לעיל בעבר, ובכולם העי"ן בשורק כמו פקודים. פקודה. פקודות.
 
 
 **5. The Passive Participle** The first radical (*peʾ*) takes a *qamats* in the singular, as in *paqud*. In the other forms it changes to a *sheva*, according to its rule, as I explained above with the past tense. In all of them the second radical (*ʿayin*) takes a *shuruq*, as in *pequdim*, *pequdah*, *pequdot*.
@@ -2835,7 +2835,7 @@ and similar cases, which are few.
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/1:15](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/1:15)
 
 
-**העבר**כולו (הנו"ן) [בנו"ן] בחיריק בראש ושוא נח חאירה והעי"ן פתוחה כמו נפקד נפקדת וכל נקודתו בדרכי אביו:
+**העבר** כולו (הנו"ן) [בנו"ן] בחיריק בראש ושוא נח חאירה והעי"ן פתוחה כמו נפקד נפקדת וכל נקודתו בדרכי אביו:
 
 
 **The Past.** Throughout, the prefixed *nun* takes *ḥiriq* at the beginning and a following *sheva naḥ*, and the second radical (*ʿayin*) is open with *pataḥ*, as in *nifqad*, *nifqadet*. All of its vocalization follows the patterns of its parent, the *qal* conjugation.
@@ -2857,7 +2857,7 @@ and similar cases, which are few.
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/1:17](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/1:17)
 
 
-**הפעול**איננו פה כאשר ידעת.
+**הפעול** איננו פה כאשר ידעת.
 
 
 **The Passive.** It does not exist here, as you already know.
@@ -2868,7 +2868,7 @@ and similar cases, which are few.
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/1:18](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/1:18)
 
 
-(דפו"ר: **יב.**)**המקור** בא בחסרון נו"ן הבנין, ותמיד הפ"א דגושה להורות על הנו"ן, ועל כן הוצרכו לשום ה"א נוספת קודם הפ"א כמו אחרי הפרד לוט (בראשית יג יד), וזה כדי לעשות הדגש חזק, כי אין דגש חזק בתחילת המלה, כאשר יתבאר בפרק שירה בשיר החמישי.
+(דפו"ר: **יב.**) **המקור** בא בחסרון נו"ן הבנין, ותמיד הפ"א דגושה להורות על הנו"ן, ועל כן הוצרכו לשום ה"א נוספת קודם הפ"א כמו אחרי הפרד לוט (בראשית יג יד), וזה כדי לעשות הדגש חזק, כי אין דגש חזק בתחילת המלה, כאשר יתבאר בפרק שירה בשיר החמישי.
 
 
 (First edition: **12.**) **The Infinitive** It appears with the loss of the *nun* of the conjugation, and the first radical (*peʾ*) is always *dagesh*ed to indicate the missing *nun*. For this reason it was necessary to place an additional *heʾ* before the *peʾ*, as in *aḥarei hipared Lot* (Genesis 13:14). This is in order to strengthen the *dagesh*, since a strong *dagesh* cannot occur at the beginning of a word, as will be explained in the chapter “*Shirah*,” in the fifth song.
@@ -2890,7 +2890,7 @@ And even with the prefix letters *b-k-l-m*, the additional *heʾ* appears, as in
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/1:20](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/1:20)
 
 
-**יב**(דפו"ר: **יג**)**. הצווי** תמיד בה"א כמו הפרד נא מעלי (בראשית יג ט), אבל העתיד אין צריך לה"א כי אותיות אית"ן שבראש יעשו הדגש חזק והכלל כי זה הבנין תמיד הנו"ן והה"א ואותיות אית"ן חרוקים, אפילו האל"ף של אית"ן (פעמים רבות) [על הרוב], כמו אנכי אשבע (בראשית כא כד) מה שאין כן בקל כמו שכתבתי, ותמיד הפ"א בדגש ובקמץ זולת כשהפ"א מאותיות א"ח הע"ר, אז הה"א והאית"ן בצירי, כמו האסף. יעבר וכולי, כמו שיתבאר בפרק שירה בשיר התשיעי:
+**יב** (דפו"ר: **יג**)**. הצווי** תמיד בה"א כמו הפרד נא מעלי (בראשית יג ט), אבל העתיד אין צריך לה"א כי אותיות אית"ן שבראש יעשו הדגש חזק והכלל כי זה הבנין תמיד הנו"ן והה"א ואותיות אית"ן חרוקים, אפילו האל"ף של אית"ן (פעמים רבות) [על הרוב], כמו אנכי אשבע (בראשית כא כד) מה שאין כן בקל כמו שכתבתי, ותמיד הפ"א בדגש ובקמץ זולת כשהפ"א מאותיות א"ח הע"ר, אז הה"א והאית"ן בצירי, כמו האסף. יעבר וכולי, כמו שיתבאר בפרק שירה בשיר התשיעי:
 
 
 **12** (First edition: **13**). **The Imperative** It always appears with an added *heʾ*, as in *hippared naʾ me-ʿalay* (Genesis 13:9). But the future does not require the *heʾ*, because the *ʾe-i-t-n* letters at the beginning produce a strong *dagesh*. The general rule is that in this conjugation the *nun*, the *heʾ*, and the letters of *ʾe-i-t-n* all take a *ḥiriq*, even the *alef* of *ʾe-i-t-n* (for the most part), as in *ʾanokhi ʾishavaʿ* (Genesis 21:24). This is not the case in *qal*, as I explained earlier. And the first radical (*peʾ*) always has a *dagesh* with a *qamats*, except when the *peʾ* is one of the guttural letters *ʾalef–ḥet–ʿayin–resh*, in which case the *heʾ* and the letters of *ʾe-i-t-n* take a *tsere*, as in *heʾasef*, *yeʿavor*, and the like, as will be explained in the chapter “*Shirah*,” in the ninth song.
@@ -2945,7 +2945,7 @@ And even with the prefix letters *b-k-l-m*, the additional *heʾ* appears, as in
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/2:5](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/2:5)
 
 
-**ב**(בדפו"ר: ג)**. המקור** הפ"א בפתח והעי"ן בצירי פקד. [כמו גדל פרע (במדבר ו, כה)]. ואותיות בכל"ם הם בשוא זולת המ"ם שהיא תמיד בחירק כמו בפקד. כפקד. לפקד. מפקד.
+**ב** (בדפו"ר: ג)**. המקור** הפ"א בפתח והעי"ן בצירי פקד. [כמו גדל פרע (במדבר ו, כה)]. ואותיות בכל"ם הם בשוא זולת המ"ם שהיא תמיד בחירק כמו בפקד. כפקד. לפקד. מפקד.
 
 
 **2** (First edition: **3**). **The Infinitive** The first radical (*peʾ*) has a *pataḥ*, and the second radical (*ʿayin*) has a *tsere*, as in *paqed* [as in *gaddel peraʿ* (Numbers 6:25)]. The prefix letters *b-k-l-m* take a *sheva*, except for *mem*, which always takes a *ḥiriq*, as in *be-feqed*, *ke-feqed*, *li-feqed*, *mi-feqed*.
@@ -2956,7 +2956,7 @@ And even with the prefix letters *b-k-l-m*, the additional *heʾ* appears, as in
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/2:6](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/2:6)
 
 
-**הצווי**ליחיד כמו במקור פקד. אבל הרבים והנקבה בשוא נע כמו פקדו. פקדי. וברבות ישוב השוא לצירי כמו פקדנה. ובעתיד תשים אותיות אית"ן על הצווי כמו אפקד. יפקד וכולי, תמיד נקודתם בשוא כמו מ"ם הבינוני:
+**הצווי** ליחיד כמו במקור פקד. אבל הרבים והנקבה בשוא נע כמו פקדו. פקדי. וברבות ישוב השוא לצירי כמו פקדנה. ובעתיד תשים אותיות אית"ן על הצווי כמו אפקד. יפקד וכולי, תמיד נקודתם בשוא כמו מ"ם הבינוני:
 
 
 The imperative (command form) for the singular is like the infinitive, for example: peqod.
@@ -2970,7 +2970,7 @@ And in the future tense, the letters *e-i-t-n* are added to the imperative form,
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/2:7](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/2:7)
 
 
-**ג** (בדפו"ר: ד)**.**וכלל זה תקח בידך בכל בנין אשר בו הבינוני בתוספת מ"ם נקוד האית"ן מבהפעיל שבנחי העי"ן ושם אגלה לך הטעם:
+**ג** (בדפו"ר: ד)**.** וכלל זה תקח בידך בכל בנין אשר בו הבינוני בתוספת מ"ם נקוד האית"ן מבהפעיל שבנחי העי"ן ושם אגלה לך הטעם:
 
 
 **3.** And take this rule firmly in hand for every verbal pattern in which the participle appears with the addition of a *mem*: the letters *e-i-t-n* are vocalized as in *Hif‘il*, with a reduced vowel under the middle root letter; and there I will reveal to you the reason.
@@ -2981,7 +2981,7 @@ And in the future tense, the letters *e-i-t-n* are added to the imperative form,
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/2:8](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/2:8)
 
 
-**ד**(בדפו"ר: ה). ואם עי"ן הפעל אחת מאותיות רא"ע על הרוב יורד הדגש תחת נקודת האות שלפניה, ואם היא חירק יעשנה צירי, ואם היא פתח יעשנה קמץ, כאשר אבאר בפרק שירה בשיר התשיעי.
+**ד** (בדפו"ר: ה). ואם עי"ן הפעל אחת מאותיות רא"ע על הרוב יורד הדגש תחת נקודת האות שלפניה, ואם היא חירק יעשנה צירי, ואם היא פתח יעשנה קמץ, כאשר אבאר בפרק שירה בשיר התשיעי.
 
 
 **4.** And if the middle root letter is one of the letters *RaʿA*, then in most cases the dagesh is removed, and the vowel is transferred to the letter before it. If that vowel is a *hiriq*, it is changed to a *tsere*; and if it is a *pataḥ*, it is changed to a *qamats*, as I will explain in the chapter on poetry, in the ninth poem.
@@ -3025,7 +3025,7 @@ But the letters *he* and *ḥet*, although they generally do not receive a *dage
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/2:12](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/2:12)
 
 
-**הבינוני**ליחיד כמו העבר רק שהעי"ן קמוצה כמו פקד. פקדים וכולי, כמו שבארתי במאמר הראשון בעקר העשירי.
+**הבינוני** ליחיד כמו העבר רק שהעי"ן קמוצה כמו פקד. פקדים וכולי, כמו שבארתי במאמר הראשון בעקר העשירי.
 
 
 **The Participle** For the singular, it is like the past tense, except that the middle root letter takes a *qamats*, as in *pakad*. The plural is *pekadim*, and so on, as I explained in the First Treatise, in the Tenth Principle.
@@ -3102,7 +3102,7 @@ And in the other persons, a *pataḥ* appears in place of the *hiriq* to lighten
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/3:5](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/3:5)
 
 
-**ב**(דפו"ר: ג)**. המקור** בה"א פתוחה בראש להפריש בינו ובין העבר והעין בצירי על הרוב כמו והכבד את לבו. אבל עם בכל"ם הוא החירק כמו להקטין איפה ולהגדיל שקל.
+**ב** (דפו"ר: ג)**. המקור** בה"א פתוחה בראש להפריש בינו ובין העבר והעין בצירי על הרוב כמו והכבד את לבו. אבל עם בכל"ם הוא החירק כמו להקטין איפה ולהגדיל שקל.
 
 
 **2. The Infinitive** It has a *he* with a *pataḥ* at the beginning, in order to distinguish it from the past tense, and the middle root letter is usually with a *tsere*, as in *ve-hakhbed et libbo*. But with the prefixed letters *b-k-l-m*, it takes a *hiriq*, as in *lehakṭin eifah* and *ulehagdl sheqel*.
@@ -3113,7 +3113,7 @@ And in the other persons, a *pataḥ* appears in place of the *hiriq* to lighten
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/3:6](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/3:6)
 
 
-**(ד.)** **[וכן] הצווי** היחיד העין בצירי כמו הפקד את הלוים (במדבר א נ) אבל כשיבא בתוספת ה"א בסוף, העי"ן בחירק, כמו; האזינה. הקשיבה. והרבים והיחידה לעולם בחירק כמו הפקידו. הפקידי. ולרבות הפקדנה וזה נאמר מדרך סברא כי לא נמצא[ו] בפסוק:
+**(ד.) [וכן] הצווי** היחיד העין בצירי כמו הפקד את הלוים (במדבר א נ) אבל כשיבא בתוספת ה"א בסוף, העי"ן בחירק, כמו; האזינה. הקשיבה. והרבים והיחידה לעולם בחירק כמו הפקידו. הפקידי. ולרבות הפקדנה וזה נאמר מדרך סברא כי לא נמצא[ו] בפסוק:
 
 
 **3. The Imperative** For the singular, the middle root letter has a *tsere*, as in *hafqed et ha-Levi’im* (Numbers 1:50). But when it appears with the addition of a *he* at the end, the middle root letter takes a *hiriq*, as in *ha’azinah*, *haqshivah*. And the plural and the feminine singular always take a *hiriq*, as in *hifkidu*, *hifkidi*. And for the feminine plural, *hafqednah*; and this is said by way of reasoning, for it is not found in Scripture.
@@ -3124,7 +3124,7 @@ And in the other persons, a *pataḥ* appears in place of the *hiriq* to lighten
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/3:7](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/3:7)
 
 
-**ג**(דפו"ר: ד)**. העתיד** כבר ידעת שתשים אית"ן על הצווי כמו אפקיד. יפקיד. ודע כי היה ראוי אהפקיד. יהפקיד עם ה"א ההפעיל, אך הפילוה כדי להקל התנועות, והטילו הפתח תחת אות האית"ן וכן בבינוני הטילו הה"א, ואמרו מפקיד והיה ראוי להיות מהפקיד וכן הפעול מפקד והראוי מהפקד. כמו לארבעתם מהקצעות (יחזקאל מו כב), ועל הרוב עין הפעל באית"ן בחירק זולת מעמים הבאים בצירי על משקל הצווי כמו יכרת יי (תהלים יב ד), ועם וי"ו ההפוך הם לעולם בצירי כמו ויבדל אלדים (בראשית א ד):
+**ג** (דפו"ר: ד)**. העתיד** כבר ידעת שתשים אית"ן על הצווי כמו אפקיד. יפקיד. ודע כי היה ראוי אהפקיד. יהפקיד עם ה"א ההפעיל, אך הפילוה כדי להקל התנועות, והטילו הפתח תחת אות האית"ן וכן בבינוני הטילו הה"א, ואמרו מפקיד והיה ראוי להיות מהפקיד וכן הפעול מפקד והראוי מהפקד. כמו לארבעתם מהקצעות (יחזקאל מו כב), ועל הרוב עין הפעל באית"ן בחירק זולת מעמים הבאים בצירי על משקל הצווי כמו יכרת יי (תהלים יב ד), ועם וי"ו ההפוך הם לעולם בצירי כמו ויבדל אלדים (בראשית א ד):
 
 
 **3. The Future** You already know that the letters *e-i-t-n* are placed upon the imperative, as in *afqid*, *yafqid*. And know that it would properly have been *ha’afqid*, *ha-yafqid*, with the *he* of *Hif‘il*; but they dropped it in order to lighten the vowels, and placed a *pataḥ* under the *e-i-t-n* letter. Likewise in the participle they dropped the *he*, saying *mafqid*, whereas it should properly have been *mehfaqid*; and similarly the passive *mufqad*, whereas it should have been *mehfuqad*, just as in *le-arba‘tam mehaqtsu‘ot* (Ezekiel 46:22). And for the most part, the middle root letter with *e-i-t-n* takes a *hiriq*, except in a few cases where it comes with *tsere*, following the pattern of the imperative, as in *yikhret Hashem* (Psalms 12:4). And with the conversive *vav*, it is always with a *tsere*, as in *va-yavdel Elohim* (Genesis 1:4).
@@ -3157,7 +3157,7 @@ And in the other persons, a *pataḥ* appears in place of the *hiriq* to lighten
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/3:10](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/3:10)
 
 
-**ד**(דפו"ר: ו)**. הבינוני** והפעול והצווי אינם בו, והמקור המיעט שבו גם הוא בקמץ חטוף ועי"ן הפעל בצירי כמו; והמלח לא המלחת (יחזקאל ט"ז ד). והחתל לא חתלת (שם), ועם תוספת ה"א רדה והשכבה (שם לב יט), ועם בכל"ם לא נמצא כלל:
+**ד** (דפו"ר: ו)**. הבינוני** והפעול והצווי אינם בו, והמקור המיעט שבו גם הוא בקמץ חטוף ועי"ן הפעל בצירי כמו; והמלח לא המלחת (יחזקאל ט"ז ד). והחתל לא חתלת (שם), ועם תוספת ה"א רדה והשכבה (שם לב יט), ועם בכל"ם לא נמצא כלל:
 
 
 (In the first edition: vav) **The Participle**, the **Passive**, and the **Imperative** do not occur in it. And the small amount of **Infinitive** found in it is likewise with a *ḥataf-qamats*, and the middle root letter (the *ʿayin ha-poʿal*) in a *tsere*, as in: *ve-ha-melaḥ lo himlaḥt* (Ezekiel 16:4), *ve-ha-ḥotel lo ḥittalt* (ibid.). And with an added *he*: *redah* and *hashkēvah* (ibid. 32:19). And with the prefix letters *b-k-l-m* it is not found at all.
@@ -3212,7 +3212,7 @@ And in the other persons, a *pataḥ* appears in place of the *hiriq* to lighten
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/4:4](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/4:4)
 
 
-(דפו"ר: ב.)**הבינוני** בתוספת מ"ם בחיריק בראש ואחריה תי"ו עם שוא נח וגם בו הפילו הה"א כי היה ראוי מהתפקד כמו שכתבתי באית"ן שבבנין הפעיל.
+(דפו"ר: ב.) **הבינוני** בתוספת מ"ם בחיריק בראש ואחריה תי"ו עם שוא נח וגם בו הפילו הה"א כי היה ראוי מהתפקד כמו שכתבתי באית"ן שבבנין הפעיל.
 
 
 **The Participle** It is formed with the addition of a *mem* with a *hiriq* at the beginning, followed by a *tav* with a quiescent *sheva*. Here too they dropped the *he*, for it would properly have been *mehitpaqed*, just as I wrote regarding the *e-i-t-n* letters in the pattern *Hif‘il*.
@@ -3234,7 +3234,7 @@ And in the other persons, a *pataḥ* appears in place of the *hiriq* to lighten
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/4:6](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/4:6)
 
 
-**ב**(דפו"ר ג)**. המקור** הוא כמו העבר, ולא תפול הה"א אפילו עם אותיות בכל"ם.
+**ב** (דפו"ר ג)**. המקור** הוא כמו העבר, ולא תפול הה"א אפילו עם אותיות בכל"ם.
 
 
 **2. The Infinitive** It is like the past tense, and the *he* does not drop, even when combined with the prefixed letters *b-k-l-m*.
@@ -3256,7 +3256,7 @@ And in the other persons, a *pataḥ* appears in place of the *hiriq* to lighten
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/4:8](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/4:8)
 
 
-**ג**(דפו"ר ד). ידוע כי בכל הבנין תמיד תי"ו התפעל קודם פ"א הפעל כמו שכתבתי אבל כשפ"א הפעל אחת מאויתיות זסש"ץ יש לו דינים אחרים וזה שעם הסמ"ך והשי"ן תבא התי"ו אחר פ"א הפעל כמו וישתמר חקות עמרי (מיכה ו טז). ויסתבל החגב (קהלת יב ה), ועם הצדי"ק תהפך לטי"ת כמו ומה נצטדק (בראשית מד טז), ועם הזי"ן תהפך לדל"ת כמו הזדמנתון למאמר (דניאל ב ט):
+**ג** (דפו"ר ד). ידוע כי בכל הבנין תמיד תי"ו התפעל קודם פ"א הפעל כמו שכתבתי אבל כשפ"א הפעל אחת מאויתיות זסש"ץ יש לו דינים אחרים וזה שעם הסמ"ך והשי"ן תבא התי"ו אחר פ"א הפעל כמו וישתמר חקות עמרי (מיכה ו טז). ויסתבל החגב (קהלת יב ה), ועם הצדי"ק תהפך לטי"ת כמו ומה נצטדק (בראשית מד טז), ועם הזי"ן תהפך לדל"ת כמו הזדמנתון למאמר (דניאל ב ט):
 
 
 **3.** It is known that in this entire pattern the *tav* of *Hitpa‘el* normally comes before the first root letter, as I have written. But when the first root letter is one of the letters *zayin*, *samekh*, *shin*, or *tsadi*, it has other rules. With a *samekh* and a *shin*, the *tav* comes after the first root letter, as in *va-yishtamer ḥuqqot ‘Omri* (Micah 6:16), and *va-yistabbel he-ḥagav* (Ecclesiastes 12:5). With a *tsadi*, it changes into a *tet*, as in *u-ma nitzṭaddaq* (Genesis 44:16). And with a *zayin*, it changes into a *dalet*, as in *hizdamaneton le-me’amar* (Daniel 2:9).
@@ -3267,7 +3267,7 @@ And in the other persons, a *pataḥ* appears in place of the *hiriq* to lighten
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/4:9](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/4:9)
 
 
-**ד**(דפו"ר ה). ונראה לי כי אין להביא ראיה מן הזדמנתון, וזה לשתי סיבות האחת כי היא מלה ארמית, והשנית שנמצא במסורת הזדמנתון כתיב, הזדמנתון קרי, והוא חד מן שתי מלין דקריין דלי"ת ולא כתיבין נראה אם כן כי ספק אצלם אם הדלת ראויה להכתב אם לא, אף על פי שמצינו שבעלי התלמוד נהגו לעשות כן, באמרם נזדמן לו צבי נזדקן הדין. לא נעשה כן בלשון עברי, כי כן אמרו רבותינו ז"ל לשון מקרא לחוד לשון משנה לחוד (ע"ז דף נח:):
+**ד** (דפו"ר ה). ונראה לי כי אין להביא ראיה מן הזדמנתון, וזה לשתי סיבות האחת כי היא מלה ארמית, והשנית שנמצא במסורת הזדמנתון כתיב, הזדמנתון קרי, והוא חד מן שתי מלין דקריין דלי"ת ולא כתיבין נראה אם כן כי ספק אצלם אם הדלת ראויה להכתב אם לא, אף על פי שמצינו שבעלי התלמוד נהגו לעשות כן, באמרם נזדמן לו צבי נזדקן הדין. לא נעשה כן בלשון עברי, כי כן אמרו רבותינו ז"ל לשון מקרא לחוד לשון משנה לחוד (ע"ז דף נח:):
 
 
 **4.** And it seems to me that no proof should be brought from *hizdamaneton*, for two reasons. First, because it is an Aramaic word. Second, because in the Masoretic tradition it is found as: written *hizdamaneton*, read *hizdamaneton*; and it is one of the two words that are read with a *dalet* but not written with it. It thus appears that they were in doubt whether the *dalet* ought to be written or not. And although we find that the masters of the Talmud were accustomed to do so, saying *nizdaman lo tsevi*, *nizdaqen ha-din*, this is not done in the Hebrew language, for thus our Rabbis of blessed memory said: the language of Scripture is one thing, and the language of the Mishnah is another (Avodah Zarah 58b).
@@ -3278,7 +3278,7 @@ And in the other persons, a *pataḥ* appears in place of the *hiriq* to lighten
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/4:10](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/4:10)
 
 
-**ה**(דפו"ר ו). גם כאשר חפשתי בכל המקרא לא מצאתי שורש שפ"א הפעל שלו זין שיבנה עליו בנין נפעל בהוראתו השנייה כמבואר במאמר הראשון בעקר בעקר השמיני בסימן ב', ומלת רחצו הזכו (ישעיהו א טז) תמצא בספר ההרכבה, גם והתשוטטנה בגדרות (ירמיהו מט ג) תמצא שם.
+**ה** (דפו"ר ו). גם כאשר חפשתי בכל המקרא לא מצאתי שורש שפ"א הפעל שלו זין שיבנה עליו בנין נפעל בהוראתו השנייה כמבואר במאמר הראשון בעקר בעקר השמיני בסימן ב', ומלת רחצו הזכו (ישעיהו א טז) תמצא בספר ההרכבה, גם והתשוטטנה בגדרות (ירמיהו מט ג) תמצא שם.
 
 
 **5.** Moreover, when I searched throughout all of Scripture, I did not find any root whose first root letter is *zayin* from which the pattern *Nif‘al* is built with its second meaning, as explained in the First Treatise, in the Eighth Principle, section two. And the word *raḥatsu hizakku* (Isaiah 1:16) you will find in the Book of Composition; likewise *ve-hitshotatnah ba-gederot* (Jeremiah 49:3) you will find there as well.
@@ -3377,7 +3377,7 @@ And now I shall turn to explain the defective roots, and afterward the quiescent
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/5:8](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/5:8)
 
 
-**העבר**הגיש הראוי הנגיש, וכן הבינוני מגיש, הפעול מגש, המקור והצווי הגש בצירי הגישו הגישי בחירק כן עם בכל"ם בחירק בהגיש כהגיש וכולי. האיתן אגיש יגיש:
+**העבר** הגיש הראוי הנגיש, וכן הבינוני מגיש, הפעול מגש, המקור והצווי הגש בצירי הגישו הגישי בחירק כן עם בכל"ם בחירק בהגיש כהגיש וכולי. האיתן אגיש יגיש:
 
 
 **The Past** *higgish*, which properly would have been *haniggish*; and likewise the participle *magish*, the passive *mugash*, and the infinitive and the imperative *hagish* with a *tsere*; *higgishu*, *higgishi* with *hiriq*. Likewise with the prefixed letters *b-k-l-m*, it is with a *hiriq*, as in *behaggish*, *kehaggish*, and so on. The *e-i-t-n* forms are *agish*, *yagish*.
@@ -3399,7 +3399,7 @@ And now I shall turn to explain the defective roots, and afterward the quiescent
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/5:10](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/5:10)
 
 
-**העבר**הגש. הגשת וכולי ואין בו בינוני ופעול וצווי, המקור הגש כמו הגד הגד לי (רות ב יא) ועם בכלם לא נמצא והעתיד אגש יגש וכולי:
+**העבר** הגש. הגשת וכולי ואין בו בינוני ופעול וצווי, המקור הגש כמו הגד הגד לי (רות ב יא) ועם בכלם לא נמצא והעתיד אגש יגש וכולי:
 
 
 **The Past** *huggash*, *huggashta*, and so on. It has no participle, passive, or imperative. The infinitive is *huggash*, as in *haggēd haggēd li* (Ruth 2:11), and with the prefixed letters *b-k-l-m* it is not found. The future tense is *uggash*, *yuggash*, and so on.
@@ -3498,10 +3498,10 @@ And in the future tense it comes with a *dagesh*, as in *eqach*, *yiqach*, *tiqa
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/6:4](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/6:4)
 
 
-**[ג.]** **גזרות נחי פ"א יו"ד** כמו ישב:
+**[ג.] גזרות נחי פ"א יו"ד** כמו ישב:
 
 
-**3.** **The Classes of Roots Quiescent in the First Letter *Yod*** such as *yashav*.
+**3. The Classes of Roots Quiescent in the First Letter *Yod*** such as *yashav*.
 
 
 ###### Sefer HaBachur, Second Treatise 6:5
@@ -3509,7 +3509,7 @@ And in the future tense it comes with a *dagesh*, as in *eqach*, *yiqach*, *tiqa
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/6:5](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/6:5)
 
 
-(ג.)**בנין הקל**יבא בשלמות עד המקור גם המקור בכלל וזה כשיחובר אל הפעלים כמו ירד ירדנו. ישוב אשב. אבל כשאינו מחובר אל הפעלים הוא בחסרון יו"ד ובתוספת תי"ו שבת. רדת. דעת ודומיהם, וזה אפילו בלי בכל"ם כמו שכתבתי לעיל:
+(ג.) **בנין הקל** יבא בשלמות עד המקור גם המקור בכלל וזה כשיחובר אל הפעלים כמו ירד ירדנו. ישוב אשב. אבל כשאינו מחובר אל הפעלים הוא בחסרון יו"ד ובתוספת תי"ו שבת. רדת. דעת ודומיהם, וזה אפילו בלי בכל"ם כמו שכתבתי לעיל:
 
 
 **The Pattern Qal** It comes in full form up through the infinitive, the infinitive included, when it is joined to verbal forms, as in *yarad*, *yaradnu*, *yashuv*, *eshav*. But when it is not joined to verbal forms, it appears with the loss of the *yod* and with the addition of a final *tav*, as in *shevet*, *redet*, *da‘at*, and similar forms; and this occurs even without the prefixed letters *b-k-l-m*, as I wrote above.
@@ -3542,7 +3542,7 @@ And in the future tense it comes with a *dagesh*, as in *eqach*, *yiqach*, *tiqa
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/6:8](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/6:8)
 
 
-**[ו.]**(ה.) ולי נראה הטעם לפי שהצדי והסמך קרובים במוצא ובמבטא ובפרט כשהצדי אינה דגושה עד שיש הרבה אנשים שאינם מפרידים ביניהם ובפרט כל אנשי צרפת. ואם היינו אומרים מן יצב. יצק. ויצג, אצב. יצק. תצג. במשפט נחי פ"א יו"ד היה משמע כאילו היה אסב. יסג. תסג. לכן נדגשה הצרי לחזק קריאתה וזהו כלל גדול בדקדוק כשיבא דגש במקום האות החסרה אז נקראת המלה ההיא מהחסרים וכשתבא אחת המתנועות הגדולות במקומה נקראת המלה ההיא מן הנחים:
+**[ו.]** (ה.) ולי נראה הטעם לפי שהצדי והסמך קרובים במוצא ובמבטא ובפרט כשהצדי אינה דגושה עד שיש הרבה אנשים שאינם מפרידים ביניהם ובפרט כל אנשי צרפת. ואם היינו אומרים מן יצב. יצק. ויצג, אצב. יצק. תצג. במשפט נחי פ"א יו"ד היה משמע כאילו היה אסב. יסג. תסג. לכן נדגשה הצרי לחזק קריאתה וזהו כלל גדול בדקדוק כשיבא דגש במקום האות החסרה אז נקראת המלה ההיא מהחסרים וכשתבא אחת המתנועות הגדולות במקומה נקראת המלה ההיא מן הנחים:
 
 
 **6.** And to me the reason appears to be this: because the letters *tsadi* and *samekh* are close to one another in point of articulation and pronunciation, especially when the *tsadi* is not *dagesh*ed, so much so that many people do not distinguish between them, and especially all the people of France. For if we were to say from *yatsav*, *yatsaq*, and *yatsag*: *etsav*, *etsaq*, *tetsag*, according to the rule of roots quiescent in the first letter *yod*, it would sound as though it were *esav*, *yesag*, *tesag*. Therefore the *tsere* was *dagesh*ed in order to strengthen its pronunciation. And this is a great rule in grammar: when a *dagesh* comes in place of a missing letter, that word is called one of the deficient roots; but when one of the full vowels comes in its place, that word is called one of the quiescent roots.
@@ -3553,10 +3553,10 @@ And in the future tense it comes with a *dagesh*, as in *eqach*, *yiqach*, *tiqa
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/6:9](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/6:9)
 
 
-**[ז.]** (ו.)**בנין נפעל** **העבר**כלו הנו"ן עם וי"ו נחה כחולם במקום יו"ד השרש, כמו; נודע. נודעת. נודעתי. וכולי וכן בבינוני נודע. נודעים וכולי אבל בשאר הבנין הוי"ו נעה וכל נקודתו כמו בשלמים מן ידע. הודע. והאית"ן אודע. יודע והאל"ף תמיד בחירק שלא כמשפט כי דינה על הרוב בסגול וזאת לא באה לעולם בסגול ולא ידעתי לזה טעם והומרה היו"ד הוי"ו מפני היות הדגש מורגש יותר בוי"ו מביו"ד:
+**[ז.]** (ו.) **בנין נפעל העבר** כלו הנו"ן עם וי"ו נחה כחולם במקום יו"ד השרש, כמו; נודע. נודעת. נודעתי. וכולי וכן בבינוני נודע. נודעים וכולי אבל בשאר הבנין הוי"ו נעה וכל נקודתו כמו בשלמים מן ידע. הודע. והאית"ן אודע. יודע והאל"ף תמיד בחירק שלא כמשפט כי דינה על הרוב בסגול וזאת לא באה לעולם בסגול ולא ידעתי לזה טעם והומרה היו"ד הוי"ו מפני היות הדגש מורגש יותר בוי"ו מביו"ד:
 
 
-**7. The Pattern Nif‘al** **The Past** Throughout, the *nun* appears with a quiescent *vav* as a *ḥolam* in place of the root *yod*, as in *noda‘*, *noda‘at*, *noda‘ti*, and so on. Likewise in the participle: *noda‘*, *noda‘im*, and so on. But in the rest of the pattern the *vav* is mobile, and all its vocalization is like that of the strong roots, as from *yada‘*: *hoda‘*. And the *e-i-t-n* forms are *oda‘*, *yoda‘*. And the *aleph* is always with a *hiriq*, contrary to the usual rule, for its normal vowel is generally *segol*; yet this form never comes with a *segol*, and I do not know the reason for this. And the *yod* was changed to a *vav* because the *dagesh* is perceived more clearly in a *vav* than in a *yod*.
+**7. The Pattern Nif‘al The Past** Throughout, the *nun* appears with a quiescent *vav* as a *ḥolam* in place of the root *yod*, as in *noda‘*, *noda‘at*, *noda‘ti*, and so on. Likewise in the participle: *noda‘*, *noda‘im*, and so on. But in the rest of the pattern the *vav* is mobile, and all its vocalization is like that of the strong roots, as from *yada‘*: *hoda‘*. And the *e-i-t-n* forms are *oda‘*, *yoda‘*. And the *aleph* is always with a *hiriq*, contrary to the usual rule, for its normal vowel is generally *segol*; yet this form never comes with a *segol*, and I do not know the reason for this. And the *yod* was changed to a *vav* because the *dagesh* is perceived more clearly in a *vav* than in a *yod*.
 
 
 ###### Sefer HaBachur, Second Treatise 6:10
@@ -3564,7 +3564,7 @@ And in the future tense it comes with a *dagesh*, as in *eqach*, *yiqach*, *tiqa
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/6:10](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/6:10)
 
 
-**[ח.]** (ז.)**בנין הפעיל העבר** כלו הה"א בחולם תמורת יו"ד השרש כמו; הושיב. הושבת וכולי וכן בכל הבנין האותיות הנוספות בראש הם בחולם בבינוני מושיב במקור ובצווי הושיב, בעתיד אושיב. יושיב. תושיב, חוץ מבפועל שהמ"ם לעולם בשורק או בקובץ בכל פעול בין בשלמים בין בשאינן שלמים (כמו מפקד, מושב), ונמצאים מעטים המ"ם בקמץ חטוף כמו; שש משזר (שמות כו א). זובח משחת (מלאכי א יד) ונקודת העי"ן בכל (הגזרה) [זה הבנין] כמו בשלמים.
+**[ח.]** (ז.) **בנין הפעיל העבר** כלו הה"א בחולם תמורת יו"ד השרש כמו; הושיב. הושבת וכולי וכן בכל הבנין האותיות הנוספות בראש הם בחולם בבינוני מושיב במקור ובצווי הושיב, בעתיד אושיב. יושיב. תושיב, חוץ מבפועל שהמ"ם לעולם בשורק או בקובץ בכל פעול בין בשלמים בין בשאינן שלמים (כמו מפקד, מושב), ונמצאים מעטים המ"ם בקמץ חטוף כמו; שש משזר (שמות כו א). זובח משחת (מלאכי א יד) ונקודת העי"ן בכל (הגזרה) [זה הבנין] כמו בשלמים.
 
 
 **8. The Pattern Hif‘il — The Past** Throughout, the *he* appears with a *ḥolam* in place of the root *yod*, as in *hoshiv*, *hoshavta*, and so on. And likewise throughout the entire pattern, the prefixed letters at the beginning take a *ḥolam*: in the participle *moshiv*, in the infinitive and the imperative *hoshiv*, and in the future *oshiv*, *yoshiv*, *toshiv*. Except in the passive, where the *mem* is always with a *shuruq* or a *kubuts* in every passive form, whether of strong roots or of those not strong (as in *mufqad*, *mushav*). And a few cases are found where the *mem* has a *ḥataf-qamats*, as in *shesh mashzar* (Exodus 26:1), *zoveaḥ mashḥit* (Malachi 1:14). And the vocalization of the middle root letter in this entire pattern is the same as in the strong roots.
@@ -3586,7 +3586,7 @@ And in the future tense it comes with a *dagesh*, as in *eqach*, *yiqach*, *tiqa
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/6:12](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/6:12)
 
 
-**[י.]** ו**הבינוני**המ"ם בצירי בכל הגופים כמו; מטיב, מטיבים, מטיבה, (אבל) [לא] בנחי העי"ן היחיד לבד בצירי ושאר בשוא כמו מבין. מבינים וכולי. וכן הצווי והמקור והאית"ן ביו"ד נחה אחר הצירי:
+**[י.]** ו**הבינוני** המ"ם בצירי בכל הגופים כמו; מטיב, מטיבים, מטיבה, (אבל) [לא] בנחי העי"ן היחיד לבד בצירי ושאר בשוא כמו מבין. מבינים וכולי. וכן הצווי והמקור והאית"ן ביו"ד נחה אחר הצירי:
 
 
 **10.** And **the Participle**: the *mem* has a *tsere* in all forms, as in *metiv*, *metivim*, *metivah*. But not so in roots quiescent in the middle letter, where only the singular has a *tsere* and the rest have a *sheva*, as in *mevin*, *mevinim*, and so on. And likewise the imperative, the infinitive, and the *e-i-t-n* forms have a quiescent *yod* after the *tsere*.
@@ -3597,7 +3597,7 @@ And in the future tense it comes with a *dagesh*, as in *eqach*, *yiqach*, *tiqa
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/6:13](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/6:13)
 
 
-**[יא.]**(ח.)**בנין הפעול** הה"א בשורק כמו; ויוסף הורד, וכן בנחי העי"ן הוקם, ובכפלים הוטב בשלשתם ההא בשורק ואין הפרש בניהם בנקוד אבל בשאר גופי העבר יש הפרש בין הכפולים ובין נחי פ"א יו"ד ונחי עי"ן וי"ו
+**[יא.]** (ח.) **בנין הפעול** הה"א בשורק כמו; ויוסף הורד, וכן בנחי העי"ן הוקם, ובכפלים הוטב בשלשתם ההא בשורק ואין הפרש בניהם בנקוד אבל בשאר גופי העבר יש הפרש בין הכפולים ובין נחי פ"א יו"ד ונחי עי"ן וי"ו
 
 
 **11. The Pattern Pu‘al** The *he* appears with *shuruq*, as in *va-Yosef hurad*; and likewise with roots quiescent in the middle letter, as in *huqam*; and with doubled roots, as in *hutav*. In all three, the *he* has *shuruq*, and there is no difference between them in vocalization. However, in the other persons of the past tense there is a difference between the doubled roots and the roots quiescent in the first letter *yod* and those quiescent in the middle letter *vav*.
@@ -3619,7 +3619,7 @@ And this difference lies in the *dagesh*, as will be explained in this treatise,
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/6:15](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/6:15)
 
 
-**[יב.]** (ט.)**בנין התפעל** כל זה הבנין יבא בשלמות כמו מן ילד. ויתילדו (במדבר א יח). ומן יעץ. ויתיעצו (תהלים פג ד). ולפעמים תהפך היו"ד לוי"ו נעה כמו מן ידע. בהתודע יוסף (בראשית מה א). ומן ידה והתודה עליו (ויקרא טז כא):
+**[יב.]** (ט.) **בנין התפעל** כל זה הבנין יבא בשלמות כמו מן ילד. ויתילדו (במדבר א יח). ומן יעץ. ויתיעצו (תהלים פג ד). ולפעמים תהפך היו"ד לוי"ו נעה כמו מן ידע. בהתודע יוסף (בראשית מה א). ומן ידה והתודה עליו (ויקרא טז כא):
 
 
 **12. The Pattern Hitpa‘el** This entire pattern appears in full form, as from *yalad*: *va-yityaldu* (Numbers 1:18), and from *ya‘ats*: *va-yitya‘atsu* (Psalms 83:4). And sometimes the *yod* is changed into a mobile *vav*, as from *yada‘*: *be-hitvada‘ Yosef* (Genesis 45:1), and from *yada*: *ve-hitvada ‘alav* (Leviticus 16:21).
@@ -3652,7 +3652,7 @@ Know that every root whose middle letter is a *vav* is quiescent in all patterns
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/7:3](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/7:3)
 
 
-**א. בנין הקל**העבר הפ"א בקמץ כמו קם להודות על הוי"ו הנחה אף על פי שאין דרך הקמץ להורות על וי"ו רק דין החולם להורות עליה ונחלף בכאן לקמץ כדי להשוות זה הקל לשאר העוברים הקלים שבכלם הפ"א בקמץ חוץ מבכפולים כמו שיתבאר בעקר השנים עשר במאמר זה ונמצאה האלף כתובה אחר הקמץ במלת וקאם שאון (הושע י יד) והיא נחה. ובאה נעה במלת וראמה וישבה (זכריה יד י) ושני האלפי"ן הם במקום וי"ו וכן בנסתרים ונסתרה הפ"א קמוצה ובטעם מלעיל להורות על וי"ו הנחה כמו קמו. קמה. אבל בשאר הגופים הפ"א פתוחה כמו קמת. קמתי וכו' וזה מפני השוא הנח ששייך בכל עבר קל שאם היתה הפ"א קמוצה לא היה השוא נח כי אם נע כמו שיתבאר פרק שירה שיר השמיני גם יבא העבר בצירי לגזרת פעל כמו כאשר מת אהרן (דברים לב נ). כי מתו כל האנשים (שמות ד יט). וכן כנים אנחנו (בראשית מב יא). מדוע אתם לנים נגד החומה (נחמיה יג כא). ולגזרת פעול הבקר אור (בראשית מד ג). כי ארו עיני (שמואל א יד כט) ודומיהם מעטים:
+**א. בנין הקל** העבר הפ"א בקמץ כמו קם להודות על הוי"ו הנחה אף על פי שאין דרך הקמץ להורות על וי"ו רק דין החולם להורות עליה ונחלף בכאן לקמץ כדי להשוות זה הקל לשאר העוברים הקלים שבכלם הפ"א בקמץ חוץ מבכפולים כמו שיתבאר בעקר השנים עשר במאמר זה ונמצאה האלף כתובה אחר הקמץ במלת וקאם שאון (הושע י יד) והיא נחה. ובאה נעה במלת וראמה וישבה (זכריה יד י) ושני האלפי"ן הם במקום וי"ו וכן בנסתרים ונסתרה הפ"א קמוצה ובטעם מלעיל להורות על וי"ו הנחה כמו קמו. קמה. אבל בשאר הגופים הפ"א פתוחה כמו קמת. קמתי וכו' וזה מפני השוא הנח ששייך בכל עבר קל שאם היתה הפ"א קמוצה לא היה השוא נח כי אם נע כמו שיתבאר פרק שירה שיר השמיני גם יבא העבר בצירי לגזרת פעל כמו כאשר מת אהרן (דברים לב נ). כי מתו כל האנשים (שמות ד יט). וכן כנים אנחנו (בראשית מב יא). מדוע אתם לנים נגד החומה (נחמיה יג כא). ולגזרת פעול הבקר אור (בראשית מד ג). כי ארו עיני (שמואל א יד כט) ודומיהם מעטים:
 
 
 **1. The Pattern Qal** In the past tense, the first root letter has a *qamats*, as in *qam*, to indicate the quiescent *vav*, even though it is not the usual function of *qamats* to indicate a *vav* (that role properly belongs to a *ḥolam*). Here it was changed to a *qamats* in order to make this *Qal* form conform to the other *Qal* past tenses, in all of which the first root letter has a *qamats*, except for doubled roots, as will be explained in the Twelfth Principle of this treatise. And an *aleph* is found written after the *qamats* in the word *ve-qa’am sha’on* (Hosea 10:14), where it is quiescent. And it appears as mobile in the word *ve-ra’amah ve-yashvah* (Zechariah 14:10), and these two *alephs* stand in place of a *vav*. Likewise in the third-person plural and feminine, the first root letter has a *qamats* and the stress is penultimate, to indicate the quiescent *vav*, as in *qamu*, *qamah*. But in the other persons, the first root letter has a *pataḥ*, as in *qamta*, *qamti*, and so on. This is because of the quiescent *sheva* that belongs to every *Qal* past tense: if the first root letter were with a *qamats*, the *sheva* would not be quiescent but mobile, as will be explained in the chapter on poetry, in the eighth poem. And the past tense also comes with a *tsere* according to the pattern *Paʿal*, as in *ka’asher met Aharon* (Deuteronomy 32:50), *ki metu kol ha-anashim* (Exodus 4:19), and likewise *kenim anakhnu* (Genesis 42:11), *madua‘ atem lanim neged ha-ḥomah* (Nehemiah 13:21). And according to the pattern *Pu‘al*: *ha-boker or* (Genesis 44:3), *ki oru ‘einai* (1 Samuel 14:29), and similar cases are few.
@@ -3685,7 +3685,7 @@ Know that every root whose middle letter is a *vav* is quiescent in all patterns
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/7:6](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/7:6)
 
 
-**המקור**כמו לא אוכל קום (איכה א יד):
+**המקור** כמו לא אוכל קום (איכה א יד):
 
 
 **The Infinitive** As in *lo ukhal qum* (Lamentations 1:14).
@@ -3696,7 +3696,7 @@ Know that every root whose middle letter is a *vav* is quiescent in all patterns
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/7:7](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/7:7)
 
 
-**הצווי**קום קרא וכן הפעול אבל לא נוכל לעשותו מן קום כי הוא פועל עומד אך נעשה אותו מן שום שהוא פועל יוצא ונאמר שום שומים כמו על פי אבשלם היתה שומה שומה שומות ונמצא המקור והצווי בחולם על דרך הכפולים כמו קום יקומו דברי. פור התפוררה ארץ מוט התמוטטה ארץ והצווי כמו ושוב אלי נאם ידוה. מל את בני ישראל:
+**הצווי** קום קרא וכן הפעול אבל לא נוכל לעשותו מן קום כי הוא פועל עומד אך נעשה אותו מן שום שהוא פועל יוצא ונאמר שום שומים כמו על פי אבשלם היתה שומה שומה שומות ונמצא המקור והצווי בחולם על דרך הכפולים כמו קום יקומו דברי. פור התפוררה ארץ מוט התמוטטה ארץ והצווי כמו ושוב אלי נאם ידוה. מל את בני ישראל:
 
 
 **The Imperative** *qum*, *qera*; and likewise the passive. But we cannot form it from *qum*, for it is an intransitive verb; rather, we form it from *sum*, which is a transitive verb, and we say *sum*, *sumim*, as in *‘al pi Avshalom haytah shumah*, *shumah*, *shumot*. And thus the infinitive and the imperative are found with a *ḥolam* following the manner of doubled roots, as in *qum yaqumu devarai*, *por hitporerah erets*, *mot hitmotetah erets*. And the imperative likewise, as in *ve-shuv elai ne’um Hashem*, *mol et benei Yisra’el*.
@@ -3718,7 +3718,7 @@ Know that every root whose middle letter is a *vav* is quiescent in all patterns
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/7:9](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/7:9)
 
 
-**ה.**גם נמצאים בחולם כמו; ואל תקץ. וכן במסורת בל יחוס. תחום בחולם בר מן חד בשורק לא תחוס עינם. וכל אחוס דכוותיה בשורק, ובהפסק יבא העתיד תמיד בחולם, כמו; יחי ראובן ואל ימת. ושלשים שנה וימת. אבל כשיהיו זולת בהפסק, ישוב החולם לקמץ חטף ובפרט עם וי"ו ההפוך, כמו ויקם אברהם וישתחו לעם הארץ. ויקץ מואב. וכן זולת וי"ו ההפוך בהסכמה למלה זערה כמו; ישב נא אפך וחמתך. תשב נא נפש הילד. והקמץ השני מכל אלו נקרא קמץ חטוף וזה יתבאר לך בפרק שירה בשיר אחד עשר:
+**ה.** גם נמצאים בחולם כמו; ואל תקץ. וכן במסורת בל יחוס. תחום בחולם בר מן חד בשורק לא תחוס עינם. וכל אחוס דכוותיה בשורק, ובהפסק יבא העתיד תמיד בחולם, כמו; יחי ראובן ואל ימת. ושלשים שנה וימת. אבל כשיהיו זולת בהפסק, ישוב החולם לקמץ חטף ובפרט עם וי"ו ההפוך, כמו ויקם אברהם וישתחו לעם הארץ. ויקץ מואב. וכן זולת וי"ו ההפוך בהסכמה למלה זערה כמו; ישב נא אפך וחמתך. תשב נא נפש הילד. והקמץ השני מכל אלו נקרא קמץ חטוף וזה יתבאר לך בפרק שירה בשיר אחד עשר:
 
 
 **5.** There are also cases that come with a *ḥolam*, as in *ve-al taqots*. And likewise in the Masoretic tradition: *bal yaḥus*, *taḥum* with *ḥolam*, except for one case with a *shuruq*, *lo taḥus ‘einam*; and every *aḥus* like it is with a *shuruq*. And in pause, the future tense always comes with a *ḥolam*, as in *yeḥi Re’uven ve-al yamut*, and *u-sheloshim shanah va-yamot*. But when they are not in pause, the *ḥolam* returns to a *ḥataf-qamats*, especially with the conversive *vav*, as in *va-yaqam Avraham va-yishtaḥu le-‘am ha-aretz*, and *va-yiqots Mo’av*. And likewise without the conversive *vav*, when joined to a short word, as in *yeshev na appekha ve-ḥamatkha*, *teshev na nefesh ha-yeled*. And the second *qamats* in all these cases is called a *ḥataf-qamats*; this will be explained to you in the chapter on poetry, in the eleventh poem.
@@ -3751,7 +3751,7 @@ Know that every root whose middle letter is a *vav* is quiescent in all patterns
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/7:12](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/7:12)
 
 
-**המקור**והצווי באים בה"א חרוקה בראש ודגש אחריה כמו בשלמים הכון. וכן אכון. יכון. תכון. נכון וכולי:
+**המקור** והצווי באים בה"א חרוקה בראש ודגש אחריה כמו בשלמים הכון. וכן אכון. יכון. תכון. נכון וכולי:
 
 
 **The Infinitive** and the imperative come with a *he* with a *hiriq* at the beginning and a *dagesh* following it, as with the strong roots, as in *hakhon*. And likewise *akhon*, *yakhon*, *takhon*, *nakhon*, and so on.
@@ -3784,7 +3784,7 @@ Know that every root whose middle letter is a *vav* is quiescent in all patterns
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/8:3](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/8:3)
 
 
-**א. העבר**הקל אוכל, אוכלת, לושן, לושנת, שופט, שופטת, הרי ארבע אותיות שרשיות עד כאן לשונם, אכן אני אומר כי אין להביא ראייה משלש אלה כי לא נמצאו רק אותם לבד ואין לבנות בנין בעבורם רק הם בכלל הזרים או המורכבים כאשר יתבאר בספר ההרכבה כל אחת ואחת במקומה.
+**א. העבר** הקל אוכל, אוכלת, לושן, לושנת, שופט, שופטת, הרי ארבע אותיות שרשיות עד כאן לשונם, אכן אני אומר כי אין להביא ראייה משלש אלה כי לא נמצאו רק אותם לבד ואין לבנות בנין בעבורם רק הם בכלל הזרים או המורכבים כאשר יתבאר בספר ההרכבה כל אחת ואחת במקומה.
 
 
 **1. The Past** *okhel*, *okhelet*; *loshen*, *loshenet*; *shofet*, *shofetet* — thus, according to them, there are four root letters. So far is their claim. But I say that no proof should be brought from these three, for they are found only in these instances alone, and one does not establish a verbal pattern on their account. Rather, they belong to the class of anomalous or compound forms, as will be explained in the Book of Composition, each one in its proper place.
@@ -3850,7 +3850,7 @@ And the passive has a *qamats*, as in *ve-hu meḥullal mi-pesha‘einu* (Isaiah
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/8:9](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/8:9)
 
 
-**ד.** **בנין הפעיל** העבר כלו הפ"א בצרי בראש ובשלש גופי הנסתרים הפ"א בחירק כמו; הקים, הקימו, הקימה, ובשאר הגופים בפתח כמו חקמת, הקמתי, וכולי, לפעמים אף בהם הפ"א בחירק אבל הה"א בחטף פתח או בחטף סגול כמו הקימות, הקימותי, הקיצותי כי יהוה יסמכני (תהלים ג ו).
+**ד. בנין הפעיל** העבר כלו הפ"א בצרי בראש ובשלש גופי הנסתרים הפ"א בחירק כמו; הקים, הקימו, הקימה, ובשאר הגופים בפתח כמו חקמת, הקמתי, וכולי, לפעמים אף בהם הפ"א בחירק אבל הה"א בחטף פתח או בחטף סגול כמו הקימות, הקימותי, הקיצותי כי יהוה יסמכני (תהלים ג ו).
 
 
 **4. The Pattern Hif‘il** In the past tense throughout, the first root letter has a *tsere* at the beginning; and in the three concealed persons the first root letter has a *hiriq*, as in *heqim*, *heqimu*, *heqimah*. But in the other persons it has a *pataḥ*, as in *haqemta*, *haqemti*, and so on. Sometimes even in these the first root letter has a *hiriq*, but the *he* has a *ḥataf-pataḥ* or a *ḥataf-segol*, as in *heqimot*, *heqimoti*, *heqitsoti*, as in *ki Hashem yismekheni* (Psalms 3:6).
@@ -3949,7 +3949,7 @@ And remember this rule and treasure it, for it is good, and no one has preceded 
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/8:18](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/8:18)
 
 
-**ז.** **בנין התפעל** כבר כתבתי לעיל בבנין פעל בעקר זה בסימן ב' שדינו לבא כפול בלמד הפעל במקום הדגש כמו; התבונן, התבוננת, וכולי:
+**ז. בנין התפעל** כבר כתבתי לעיל בבנין פעל בעקר זה בסימן ב' שדינו לבא כפול בלמד הפעל במקום הדגש כמו; התבונן, התבוננת, וכולי:
 
 
 **7. The Pattern Hitpa‘el** I have already written above, under the pattern *Paʿal* in this principle, section two, that its rule is to appear with a doubled final root letter in place of the *dagesh*, as in *hitbonen*, *hitbonanta*, and so on.
@@ -3960,7 +3960,7 @@ And remember this rule and treasure it, for it is good, and no one has preceded 
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/8:19](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/8:19)
 
 
-**הבינוני**מתכונן. המקור והצווי, התבונן כמו העבר. העתיד אתבונן, יתבונן, תתבונן, וכולי:
+**הבינוני** מתכונן. המקור והצווי, התבונן כמו העבר. העתיד אתבונן, יתבונן, תתבונן, וכולי:
 
 
 **The Participle** *mitkonen*. The infinitive and the imperative are *hitbonen*, like the past tense. The future tense is *etbonen*, *yitbonen*, *titbonen*, and so on.
@@ -4103,7 +4103,7 @@ And know that in the third-person masculine and feminine, the *he* sometimes cha
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/10:6](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/10:6)
 
 
-**המקור**הפ"א קמוצה והעי"ן בחולם בה"א נחה בסוף כשהוא זולת בכל"ם ומחובר לפני הפעלים, כמו; ראה, ראינו, עשה, יעשה לו, וכשאינו מחובר אל הפעלים הוא בשוא, כמו; ראה פניך לא פללתי (בראשית מח יא), עשה צדקה ומשפט (משלי כא ג), וכן לאחר הפעלים הסכלת עשו (בראשית לא כח), אבל עם בכל"ם תהפך הה"א לוי"ו נחה, ובתוספת תי"ו בסוף כמו; בגלות, כגלות וכולי, גם זולת בכל"ם כמו; גלות הארץ (שופטים יח ל) ודומיהם מעטים, ונמצא אחד מחובר אל הפעל עם התי"ו, כמו היות אהיה כמוך (תהלים נ כא), ואין לו דומה:
+**המקור** הפ"א קמוצה והעי"ן בחולם בה"א נחה בסוף כשהוא זולת בכל"ם ומחובר לפני הפעלים, כמו; ראה, ראינו, עשה, יעשה לו, וכשאינו מחובר אל הפעלים הוא בשוא, כמו; ראה פניך לא פללתי (בראשית מח יא), עשה צדקה ומשפט (משלי כא ג), וכן לאחר הפעלים הסכלת עשו (בראשית לא כח), אבל עם בכל"ם תהפך הה"א לוי"ו נחה, ובתוספת תי"ו בסוף כמו; בגלות, כגלות וכולי, גם זולת בכל"ם כמו; גלות הארץ (שופטים יח ל) ודומיהם מעטים, ונמצא אחד מחובר אל הפעל עם התי"ו, כמו היות אהיה כמוך (תהלים נ כא), ואין לו דומה:
 
 
 **The Infinitive** The first root letter has a *qamats*, and the middle root letter has a *ḥolam*, with a quiescent *he* at the end when the infinitive is not joined to a prefixed letter (*b-k-l-m*) and when it is attached to verbs, as in *ra’ah*, *ra’inu*, *‘asah*, *ya‘aseh lo*. When it is not attached to a verb, the final *he* takes a *sheva*, as in *ra’oh fanekha lo filalti* (Genesis 48:11), *‘asoh tsedaqah u-mishpat* (Proverbs 21:3). Likewise, after verbs, as in *hiskalta ‘asu* (Genesis 31:28). When the infinitive is joined to a prefixed letter (*b-k-l-m*), the *he* changes to a quiescent *vav*, with an added *tav* at the end, as in *be-galot*, *ke-galot*, and so on. It is also found without any prefix, as in *galot ha-aretz* (Judges 18:30), and similar forms, which are rare. One instance is found joined to a verb with the added *tav*, as in *heyot ehyeh kamokha* (Psalms 50:21), and it has no parallel.
@@ -4125,7 +4125,7 @@ And know that in the third-person masculine and feminine, the *he* sometimes cha
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/10:8](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/10:8)
 
 
-**העתיד**תשים אותיות אית"ן על הצווי ותמצאיהו, ונקודתו כבשלמים, והנה כל הכללים שזכרתי בבנין זה בהתהפכות הה"א ליו"ד או לתי"ו, וחסרונה מכל וכל הם כוללים כל ז' הבנינים, ונקודת הפ"א ואותיות הנוספות כמו מ"ם הבינוניים והפעולים, ואותיות בכל"ם ואית"ן של כל הבנינים נקודתם כמו בשלמים, לכן אין צריך לבאר כל אחד ואחד:
+**העתיד** תשים אותיות אית"ן על הצווי ותמצאיהו, ונקודתו כבשלמים, והנה כל הכללים שזכרתי בבנין זה בהתהפכות הה"א ליו"ד או לתי"ו, וחסרונה מכל וכל הם כוללים כל ז' הבנינים, ונקודת הפ"א ואותיות הנוספות כמו מ"ם הבינוניים והפעולים, ואותיות בכל"ם ואית"ן של כל הבנינים נקודתם כמו בשלמים, לכן אין צריך לבאר כל אחד ואחד:
 
 
 **The Future** You place the *e-i-t-n* letters upon the imperative, and you will obtain it; and its vocalization is like that of the strong roots. And behold, all the rules that I have mentioned in this pattern— the changing of the *he* into a *yod* or into a *tav*, or its complete disappearance— apply to all seven verbal patterns. And the vocalization of the first root letter and of the prefixed letters, such as the *mem* of the participles and passives, and the letters *b-k-l-m* and *e-i-t-n* of all the patterns, are vocalized as in the strong roots. Therefore there is no need to explain each one individually.
@@ -4246,7 +4246,7 @@ These are those roots in which the last two letters are identical, such as *saba
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/11:6](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/11:6)
 
 
-**הפעול**לא יבא כי אם בשלמות כמו; ואת שדוד (ירמיהו ד ל), ושלח רצוצים (ישעיהו נח ו) וכולי:
+**הפעול** לא יבא כי אם בשלמות כמו; ואת שדוד (ירמיהו ד ל), ושלח רצוצים (ישעיהו נח ו) וכולי:
 
 
 **The Passive** It occurs only in complete form, as in *ve-at shadud* (Jeremiah 4:30), and *ve-shallaḥ retsutsim* (Isaiah 58:6), and the like.
@@ -4268,7 +4268,7 @@ These are those roots in which the last two letters are identical, such as *saba
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/11:8](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/11:8)
 
 
-**העתיד**אותיות אית"ן בקמץ כמו בנחי העי"ן אבל ההפרש שביניהם שבאלו הפ"א בחולם על רוב, וחנתי את אשר אחן (שמות לג יט), וכן לרבים תשלו לה (רות ב טז), ירנו ישבי סלע (ישעיהו מב יא), וכן יסבו, תסבו, תסבי, (ולרבות תסבינה לרוב התנועות יפול הנח, וכן בצווי סבינה) [והנה תסבינה אלמתיכם (בראשית לז ז), ופרשיו לא ידקנו (ישעיהו כח כח)], ונחי העי"ן בשורק על הרוב כמו שכתבתי שם. ויש אומרים שיבא האית"ן בדגש כמו יתום וכולי, ואדבר בם בבנין נפעל הבא אחר זה:
+**העתיד** אותיות אית"ן בקמץ כמו בנחי העי"ן אבל ההפרש שביניהם שבאלו הפ"א בחולם על רוב, וחנתי את אשר אחן (שמות לג יט), וכן לרבים תשלו לה (רות ב טז), ירנו ישבי סלע (ישעיהו מב יא), וכן יסבו, תסבו, תסבי, (ולרבות תסבינה לרוב התנועות יפול הנח, וכן בצווי סבינה) [והנה תסבינה אלמתיכם (בראשית לז ז), ופרשיו לא ידקנו (ישעיהו כח כח)], ונחי העי"ן בשורק על הרוב כמו שכתבתי שם. ויש אומרים שיבא האית"ן בדגש כמו יתום וכולי, ואדבר בם בבנין נפעל הבא אחר זה:
 
 
 **The Future** The *e-i-t-n* letters take a *qamats*, as with roots quiescent in the middle letter; but the difference between them is that in these the first root letter most often has a *ḥolam*, as in *ve-ḥannoti et asher aḥon* (Exodus 33:19). Likewise in the plural: *teshalu lah* (Ruth 2:16), *yeronnu yoshvei sela‘* (Isaiah 42:11). And likewise *yesovu*, *tesovu*, *tesovi*; and in the feminine plural *tesovnah*, because of the many vowels the quiescent letter drops. And likewise in the imperative *sovnah*, as in *ve-hineh tesovnah alumoteikhem* (Genesis 37:7), and *u-farashav lo yedakkenu* (Isaiah 28:28). But roots quiescent in the middle letter most often have a *shuruq*, as I wrote there. And there are those who say that the *e-i-t-n* letters come with a *dagesh*, as in *yatom* and the like; I will speak of these in the discussion of the *Nif‘al* pattern that follows.
@@ -4301,7 +4301,7 @@ These are those roots in which the last two letters are identical, such as *saba
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/11:11](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/11:11)
 
 
-**המקור**יבא בחולם מעל על דרך נחי העי"ן הבוק תבוק (ישעיהו כד ג), או בצירי כמו המס ימס (שמואל ב יז י), וכן הצווי בחול[ם] על משקל המקור, גם יוכל לבא בפתח כמו שיבא גם כן העתיד כאשר אבאר, כי משפט הצווי ללכת אחר האית"ן כאשר כתבתי פעם ופעמים, ושאר גופי הצווי הם דגושי העי"ן הבוקו, הבוקי, או המסו, המסי:
+**המקור** יבא בחולם מעל על דרך נחי העי"ן הבוק תבוק (ישעיהו כד ג), או בצירי כמו המס ימס (שמואל ב יז י), וכן הצווי בחול[ם] על משקל המקור, גם יוכל לבא בפתח כמו שיבא גם כן העתיד כאשר אבאר, כי משפט הצווי ללכת אחר האית"ן כאשר כתבתי פעם ופעמים, ושאר גופי הצווי הם דגושי העי"ן הבוקו, הבוקי, או המסו, המסי:
 
 
 **The Infinitive** It comes with a *ḥolam* above, following the manner of roots quiescent in the middle letter, as in *boq tavoq* (Isaiah 24:3), or with a *tsere*, as in *ha-mas yimas* (2 Samuel 17:10). And likewise the imperative is with a *ḥolam*, following the pattern of the infinitive. It may also come with a *pataḥ*, just as the future tense may come so, as I shall explain, for the rule of the imperative is to follow the *e-i-t-n* letters, as I have written more than once. And the other forms of the imperative have a doubled middle root letter, as in *boqu*, *boqi*, or *masu*, *masi*.
@@ -4312,7 +4312,7 @@ These are those roots in which the last two letters are identical, such as *saba
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/11:12](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/11:12)
 
 
-**העתיד**גם הוא על דרך נחי העי"ן אשם ואשאף (ישעיהו מב יד), יתום פריו (יחזקאל מז יב), וידם אהרן (ויקרא י ג), והנה גדולה המחלוקת על אלו הדגשים, כי יש אומרים שהם מן הקל בהוכחת ואכת אתו טחון (דברים ט כא), שהוא ודאי מן הקל בראיית אותו, ויש אומרים כי הם מהנפעל בראיית דגש המורה על נו"ן הנפעל. ואומר אני שיש מהם מהקל, ויש מהם מהנפעל, ולפי הענין והכונה תבירם ואין לי להאריך.
+**העתיד** גם הוא על דרך נחי העי"ן אשם ואשאף (ישעיהו מב יד), יתום פריו (יחזקאל מז יב), וידם אהרן (ויקרא י ג), והנה גדולה המחלוקת על אלו הדגשים, כי יש אומרים שהם מן הקל בהוכחת ואכת אתו טחון (דברים ט כא), שהוא ודאי מן הקל בראיית אותו, ויש אומרים כי הם מהנפעל בראיית דגש המורה על נו"ן הנפעל. ואומר אני שיש מהם מהקל, ויש מהם מהנפעל, ולפי הענין והכונה תבירם ואין לי להאריך.
 
 
 **The Future** It too follows the manner of roots quiescent in the middle letter, as in *asham va-esha’af* (Isaiah 42:14), *yitom peryo* (Ezekiel 47:12), *va-yidom Aharon* (Leviticus 10:3). Now there is a great dispute concerning these *dageshim*, for some say that they belong to *Qal*, bringing proof from *va-ekhatt etto taḥon* (Deuteronomy 9:21), which is certainly from *Qal*, as shown by *otto*; and others say that they belong to *Nif‘al*, on account of the *dagesh* which indicates the *nun* of *Nif‘al*. But I say that some of them are from *Qal* and some of them are from *Nif‘al*, and according to the context and the intent you should determine them. I have no need to elaborate further.
@@ -4378,7 +4378,7 @@ But I find difficulty with *u-meḥonnen ‘anavim* (Proverbs 14:21), for it is 
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/12:5](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/12:5)
 
 
-**וההתפעל**בא על הרוב בשלמות כמו; התפלל, התחנן ודומיהם, ולפעמים באים על דרך נחי העי"ן כמו מן מדד, ויתמדד על הילד (מלכים א יז כא). ומן גלל מתגלל בדם (שמואל ב כ יב) ודומיהם:
+**וההתפעל** בא על הרוב בשלמות כמו; התפלל, התחנן ודומיהם, ולפעמים באים על דרך נחי העי"ן כמו מן מדד, ויתמדד על הילד (מלכים א יז כא). ומן גלל מתגלל בדם (שמואל ב כ יב) ודומיהם:
 
 
 **The Hitpa‘el** For the most part it comes in complete form, as in *hitpallel*, *hitḥannen*, and the like. But sometimes it comes according to the manner of roots quiescent in the middle letter, as from *madad*: *va-yitmoded ‘al ha-yeled* (1 Kings 17:21); and from *galal*: *mitgalel ba-dam* (2 Samuel 20:12), and similar cases.
@@ -4477,7 +4477,7 @@ And there is also a pattern in which the *e-i-t-n* letter has a *pataḥ* and a 
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/12:14](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/12:14)
 
 
-**העתיד**יבא בשני פנים, האחד על הרוב אותיות אית"ן בשורק ורפי אחריו, כמו; לחם יודק (ישעיהו כח כח), על כמוץ יוסב, אבל מבצריך יושד (הושע י יד), כהתמך שודד תושד (ישעיהו לג א), הם דגשים עם הנח שלא כדין, ובאופן השני הם בשלש נקודות ובדגש כמו; יכת שער (שם כד יב), מבקר לערב יכתו (איוב ד כ):
+**העתיד** יבא בשני פנים, האחד על הרוב אותיות אית"ן בשורק ורפי אחריו, כמו; לחם יודק (ישעיהו כח כח), על כמוץ יוסב, אבל מבצריך יושד (הושע י יד), כהתמך שודד תושד (ישעיהו לג א), הם דגשים עם הנח שלא כדין, ובאופן השני הם בשלש נקודות ובדגש כמו; יכת שער (שם כד יב), מבקר לערב יכתו (איוב ד כ):
 
 
 **The Future** It comes in two forms. The first, which is the more common, has the *e-i-t-n* letters with a *shuruq* and a following light consonant, as in *leḥem yuddaq* (Isaiah 28:28), *‘al kamots yusav*, *u-mivtsarekha yushad* (Hosea 10:14), *ke-hitmokh shoded tushad* (Isaiah 33:1). These have a *dagesh* together with a quiescent vowel, contrary to the normal rule. The second form has three dots (*qibbuts*) together with a *dagesh*, as in *yukkat sha‘ar* (Isaiah 24:12), *mi-boqer la-‘erev yukkatu* (Job 4:20).
@@ -4565,7 +4565,7 @@ The third is where the first root letter is *yod* and the final root letter is *
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/13:7](https://torahapp.org/share/book/Sefer%20HaBachur/s/Second%20Treatise/r/13:7)
 
 
-**והצווי**כמו יראו את יי קדושיו (תהלים לד י) נחי האל"ף, כי שורק הוי"ו שייך ברי"ש, והאל"ף נחה להבדילו מלשון ראייה, משום שנאמר כי לא יראני האדם וחי (שמות לג כ), ומן ירה, או ירה יירה, ועם בכל"ם לירות במו אופל:
+**והצווי** כמו יראו את יי קדושיו (תהלים לד י) נחי האל"ף, כי שורק הוי"ו שייך ברי"ש, והאל"ף נחה להבדילו מלשון ראייה, משום שנאמר כי לא יראני האדם וחי (שמות לג כ), ומן ירה, או ירה יירה, ועם בכל"ם לירות במו אופל:
 
 
 **The Imperative** As in *yir’u et Hashem qedoshav* (Psalms 34:10), with the *aleph* quiescent; for the *shuruq* of the *vav* belongs to the *resh*, and the *aleph* is quiescent in order to distinguish it from the verb of seeing, since it is said: *ki lo yir’ani ha-adam va-ḥai* (Exodus 33:20). And from *yarah* one says *yereh* or *yorah*; and with the prefixed letters *b-k-l-m*: *lirot be-mo ofel*.
@@ -4882,7 +4882,7 @@ And there are four roots on the pattern *paʿal* that, in the construct state, r
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Third%20Treatise/r/2:8](https://torahapp.org/share/book/Sefer%20HaBachur/s/Third%20Treatise/r/2:8)
 
 
-**ו.**ואותם שהתנועה השניה סגול, כמו; ספר, עגל, עשב ודומיהם, יבוארו בעקר שאחר זה ונמצאים בארבע נקודות, רוצה לומר בשני צרויים כמו; הילל בן שחר (ישעיהו יד יב), תבל וישבי בה (תהלים כד א), ולא יתרבו ולא יכונו. אבל תבל הוא (ויקרא יח כג), שהוא לשון תועבה, הוא בשש נקדות, והסימן; ארבעה הם קטני ארץ (משלי ל כד), שש הנה שנא יי (משלי ו טז), והמשכיל יבין. (ועוד סימן אחר על רוצה לומר כל תבל שהוא לשון ארץ הוא מלרע,) ומעטים נמצאים כשהתנועה הראשונה קמץ והשנית בסגול, כמו; און, מות, עול ודומיהם, ובכלם עי"ן הפעל וי"ו, ולכן ראוי לשומם בחשבון נחי עי"ן וי"ו, כאשר אבאר במאמר הרביעי בעקר הרביעי בסימן ה':
+**ו.** ואותם שהתנועה השניה סגול, כמו; ספר, עגל, עשב ודומיהם, יבוארו בעקר שאחר זה ונמצאים בארבע נקודות, רוצה לומר בשני צרויים כמו; הילל בן שחר (ישעיהו יד יב), תבל וישבי בה (תהלים כד א), ולא יתרבו ולא יכונו. אבל תבל הוא (ויקרא יח כג), שהוא לשון תועבה, הוא בשש נקדות, והסימן; ארבעה הם קטני ארץ (משלי ל כד), שש הנה שנא יי (משלי ו טז), והמשכיל יבין. (ועוד סימן אחר על רוצה לומר כל תבל שהוא לשון ארץ הוא מלרע,) ומעטים נמצאים כשהתנועה הראשונה קמץ והשנית בסגול, כמו; און, מות, עול ודומיהם, ובכלם עי"ן הפעל וי"ו, ולכן ראוי לשומם בחשבון נחי עי"ן וי"ו, כאשר אבאר במאמר הרביעי בעקר הרביעי בסימן ה':
 
 
 **6.** As for those nouns whose second vowel is a *segol*, such as *sefer* (“book”), *ʿegel* (“calf”), *ʿesev* (“grass”), and the like, they will be explained in the next principle. They are found with four vowel-points, that is, with two *tsere*s, as in *Helel ben Shaḥar* (“O morning star, son of the dawn,” Isa. 14:12) and *tevel ve-yoshveha* (“the world and those who dwell in it,” Ps. 24:1), and they do not pluralize and do not take pronominal suffixes. But *tevel hu* (“it is a perversion,” Lev. 18:23), where *tevel* is used in the sense of abomination, is pointed with six vowel-points. And the mnemonic is: “Four things are small upon the earth” (Prov. 30:24), “Six things the LORD hates” (Prov. 6:16), and the discerning will understand. (Another sign is that every *tevel* meaning “earth” is accented on the final syllable.) A few nouns are found where the first vowel is *qamats* and the second is *segol*, such as *ʾaven* (“iniquity”), *mavet* (“death”), and *ʿavel* (“injustice”). In all of these the middle radical is *vav*, and therefore they should be counted among roots with a quiescent middle *vav*, as I will explain in the fourth treatise, Principle Four, Section Five.
@@ -5212,7 +5212,7 @@ And there are four roots on the pattern *paʿal* that, in the construct state, r
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Third%20Treatise/r/8:3](https://torahapp.org/share/book/Sefer%20HaBachur/s/Third%20Treatise/r/8:3)
 
 
-**ב.**והסבה בזה לפי שהקמץ הראשון יהפך לשוא, על כן צריך להפך השוא הראשון לחירק, כמו שכתבתי בעקר ששי, אבל המשקלים האחרים לא ישתנו, כמו; חכמה, חכמתו, גזלה, גזלתו, אכילה, אכילתו ודומיהם:
+**ב.** והסבה בזה לפי שהקמץ הראשון יהפך לשוא, על כן צריך להפך השוא הראשון לחירק, כמו שכתבתי בעקר ששי, אבל המשקלים האחרים לא ישתנו, כמו; חכמה, חכמתו, גזלה, גזלתו, אכילה, אכילתו ודומיהם:
 
 
 **2.** The reason for this is that the first *qamats* changes to a *sheva*; therefore it is necessary to change the first *sheva* into a *ḥiriq*, as I wrote in the Sixth Principle. But the other patterns do not change, as in *ḥokhmah* → *ḥokhmato*, *gezela* → *gezalato*, *ʾakhilah* → *ʾakhilato*, and the like.
@@ -5259,7 +5259,7 @@ And there are four roots on the pattern *paʿal* that, in the construct state, r
 **א. דע** כי השמות הבאים הבאים בלשון נקבות רבות על הרוב יבאו עם תוי"ו בסוף, והאות שלפניה נקוד בחולם עם וי"ו נחה, כמו; צדקות, ברכות, חכמות ודומיהם, ובסמיכות צדקות יי (שופטים ה יא), ברכת אביך (בראשית מט כו), אבל חכמות שרותיה (שופטים ה כט), בפתח מפני אות הגרון:
 
 
-**a.** **Know** that nouns which appear in the feminine plural are, for the most part, formed with a *tav* at the end, and the letter before it is pointed with a *ḥolam* together with a quiescent *vav*, such as *ṣedāqōt*, *berākhōt*, *ḥokhmōt*, and the like. In the construct state, for example: *ṣidqōt Hashem* — “the righteous acts of the LORD” (Judges 5:11), *birkat avikha* — “the blessing of your father” (Genesis 49:26). But in *ḥokhmōt śārōtehā* — “the wisdom of her princesses” (Judges 5:29), the vowel becomes a *pataḥ*, because of the presence of a guttural letter.
+**a. Know** that nouns which appear in the feminine plural are, for the most part, formed with a *tav* at the end, and the letter before it is pointed with a *ḥolam* together with a quiescent *vav*, such as *ṣedāqōt*, *berākhōt*, *ḥokhmōt*, and the like. In the construct state, for example: *ṣidqōt Hashem* — “the righteous acts of the LORD” (Judges 5:11), *birkat avikha* — “the blessing of your father” (Genesis 49:26). But in *ḥokhmōt śārōtehā* — “the wisdom of her princesses” (Judges 5:29), the vowel becomes a *pataḥ*, because of the presence of a guttural letter.
 
 
 ###### Sefer HaBachur, Third Treatise 9:3
@@ -5314,7 +5314,7 @@ And there are four roots on the pattern *paʿal* that, in the construct state, r
 **ב.** ועתה דע כי יש שמות נקביים יבאו בתי"ו בסוף, והאות שלפניה נקודה בסגול, כמו; קטורת, שבולת, ועל הרוב יבאו שני סגולים לפניה כמו; אדרת, עטרת:
 
 
-**2.** **Know** now that there are feminine nouns that appear with a final *tav*, and the letter preceding it is vocalized with a *segol*, such as *qetoret* and *shibolet*. In most cases, two *segol* vowels appear before it, as in *adderet* and *ʿateret*.
+**2. Know** now that there are feminine nouns that appear with a final *tav*, and the letter preceding it is vocalized with a *segol*, such as *qetoret* and *shibolet*. In most cases, two *segol* vowels appear before it, as in *adderet* and *ʿateret*.
 
 
 ###### Sefer HaBachur, Third Treatise 10:4
@@ -5325,7 +5325,7 @@ And there are four roots on the pattern *paʿal* that, in the construct state, r
 **ג.** ודע כי לא יבאו רק בשני משקלים הללו, רוצה לומר בשני סגולים, או בחולם וסגול לפניו תי"ו הנקבה, וכן כשיבאו בתוספת מ"ם בראש מגערת, משקולת, וכן בתוספת תי"ו בראש כמו; תחבושת, תפארת, והנקודה שלפני החולם או הסגול לא תשתנה לעולם בין שאחריה דגש או לא:
 
 
-**3.** **Know** that these feminine nouns occur only in these two patterns: either with two *segol* vowels, or with a *ḥolam* followed by a *segol* before the feminine *tav*. The same holds when a prefixed *mem* is added, as in *migʿeret* and *mishqolet*, and likewise when a prefixed *tav* is added, as in *taḥboshet* and *tifʾeret*. In all such cases, the vowel before the *ḥolam* or the *segol* never changes, whether or not a *dagesh* follows it.
+**3. Know** that these feminine nouns occur only in these two patterns: either with two *segol* vowels, or with a *ḥolam* followed by a *segol* before the feminine *tav*. The same holds when a prefixed *mem* is added, as in *migʿeret* and *mishqolet*, and likewise when a prefixed *tav* is added, as in *taḥboshet* and *tifʾeret*. In all such cases, the vowel before the *ḥolam* or the *segol* never changes, whether or not a *dagesh* follows it.
 
 
 ###### Sefer HaBachur, Third Treatise 10:5
@@ -5336,7 +5336,7 @@ And there are four roots on the pattern *paʿal* that, in the construct state, r
 **ד.** ודרך השתנותם ונקודתם כשיבאו עם אותיות הגרון, וכשיבאו בהפסק, וכל הענינים תלמוד ותבין מן השמות של שלשה אותיות הבאים על משקל אלה שהם בחולם ובסגול, כמו; קטורתי ודומיהם, הולכים על משקל חדש, קדש. רוצה לומר שהחולם ישוב לקמץ חטוף כמו קטרתו, כמו שכתבתי בעקר הרביעי:
 
 
-**4.** **Know** that their manner of vowel change and pointing—when they occur with guttural letters, or when they appear in pause—may all be learned and understood from three-letter nouns of this same pattern, those with *ḥolam* and *segol*, such as *qetoret* and similar forms. They follow the pattern of *ḥadash* and *qodesh*, that is, the *ḥolam* changes to a *ḥaṭaf-qamats*, as in *qetorto*, just as I explained in the Fourth Treatise.
+**4. Know** that their manner of vowel change and pointing—when they occur with guttural letters, or when they appear in pause—may all be learned and understood from three-letter nouns of this same pattern, those with *ḥolam* and *segol*, such as *qetoret* and similar forms. They follow the pattern of *ḥadash* and *qodesh*, that is, the *ḥolam* changes to a *ḥaṭaf-qamats*, as in *qetorto*, just as I explained in the Fourth Treatise.
 
 
 ###### Sefer HaBachur, Third Treatise 10:6
@@ -5344,7 +5344,7 @@ And there are four roots on the pattern *paʿal* that, in the construct state, r
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Third%20Treatise/r/10:6](https://torahapp.org/share/book/Sefer%20HaBachur/s/Third%20Treatise/r/10:6)
 
 
-**ה.**ואותם שהם [בשני] סגולים כמו עטרת, הולכים על משקל אותם של שש נקודות עיין (כמו) [במה] שכתבתי בעקר שלישי ורביעי.
+**ה.** ואותם שהם [בשני] סגולים כמו עטרת, הולכים על משקל אותם של שש נקודות עיין (כמו) [במה] שכתבתי בעקר שלישי ורביעי.
 
 
 **5.** And those nouns whose vowels are two *segol*s, such as *ʿateret*, follow the same pattern as the nouns with *six vowel points*. See what I have written about this in the Third and Fourth Principles.
@@ -5380,7 +5380,7 @@ But know that the first *segol* never changes to a *ḥiriq*, but only to a *pat
 **א. דע** כי אותם שסופם ה"א הנקבה כשיבאו בכנויים תהפך הה"א לתי"ו רפויה, כמו; מן צדקה, צדקתו, צדקתי, צדקתם וכן כלם, אבל אותם שסופם תי"ו יבאו בכל כנויי היחיד בתי"ו דגושה, כמו; מן עטרת, תפארת, נאמר עטרתו, תפארתו, עטרתם, תפארתם. ובזה תכיר אלו מאלו, ובלשון רבות תחסר תי"ו הנקבה כאשר יתבאר, ולכן צריך שנאמר כי מלחמתו, משמרתו ודומיהם הנפרד מהם מלחמת, משמרת, כי אלו היה הנפרד מלחמה, משמרה, היה הכנויי מלחמתו, משמרתו, בתי"ו רפויה (דפו"פ: ואותם שהם עם ה"א נוספת בסוף יבואו בכנוי בחסרון ה"א, כמו; מן מקנה, מקנך מקני וכולי, מקניו, מקניך, מקני וכולי, אבל בשאר הכנוים תנוע הה"א, מקנהו, מקניה, מקניהם, מקניהן):
 
 
-**1.** **Know** that nouns whose feminine ending is a final *he*, when they take pronominal suffixes, change that *he* into a soft *tav*. Thus from *tsedaqah* one says *tsidqato*, *tsidqati*, *tsidqatam*, and so in all cases. But those nouns whose ending is an original *tav* appear in all singular pronominal suffixes with a *dageshed tav*. Thus from *ateret* and *tiferet* one says *aterato*, *tiferato*, *ateratam*, *tiferatam*. By this rule you may distinguish the two classes. Accordingly, forms such as *milḥamto* (“his war”) and *mishmarto* (“his charge”) show that their absolute forms are *milḥemet* and *mishmeret*. For if the absolute forms were *milḥamah* and *mishmerah*, their pronominal forms would be *milḥamato* and *mishmerato* with a soft *tav*. And those nouns that have a merely added a final *he* behave differently in pronominal forms: from *miqneh* one says *miqneka*, *miqni*, and the like; but in the other suffixes the *he* becomes vocalized, as in *miqnehu*, *miqneha*, *miqnehem*, *miqnehon*.
+**1. Know** that nouns whose feminine ending is a final *he*, when they take pronominal suffixes, change that *he* into a soft *tav*. Thus from *tsedaqah* one says *tsidqato*, *tsidqati*, *tsidqatam*, and so in all cases. But those nouns whose ending is an original *tav* appear in all singular pronominal suffixes with a *dageshed tav*. Thus from *ateret* and *tiferet* one says *aterato*, *tiferato*, *ateratam*, *tiferatam*. By this rule you may distinguish the two classes. Accordingly, forms such as *milḥamto* (“his war”) and *mishmarto* (“his charge”) show that their absolute forms are *milḥemet* and *mishmeret*. For if the absolute forms were *milḥamah* and *mishmerah*, their pronominal forms would be *milḥamato* and *mishmerato* with a soft *tav*. And those nouns that have a merely added a final *he* behave differently in pronominal forms: from *miqneh* one says *miqneka*, *miqni*, and the like; but in the other suffixes the *he* becomes vocalized, as in *miqnehu*, *miqneha*, *miqnehem*, *miqnehon*.
 
 
 ###### Sefer HaBachur, Third Treatise 11:3
@@ -5391,7 +5391,7 @@ But know that the first *segol* never changes to a *ḥiriq*, but only to a *pat
 **ב.** ודע כי הנקבות הרבות יבאו עם כנויים בשני סימני הרבוי, ביו"ד רבוי הזכרים, ובתי"ו רבוי הנקבות, כמו; צדקותיו, צדקותיך וכולי. וכן אף הבאים בכנויי היחיד בתי"ו דגושה כמו שכתבתי, הלא המה יבאו בכנויי הרבים בתי"ו רפויה, כמו; מלחמתיו, משמרותיו, וזה לסבת החולם כי אין ראוי לבא אחריו דגש:
 
 
-**2.** **Know** that feminine nouns in plural, when they take pronominal suffixes, may appear with either of the two plural markers: with *yod*, the marker of masculine plurality, or with *tav*, the marker of feminine plurality. Thus one says *tsidqotav*, *tsidqotekha*, and the like. Likewise, even those nouns which in the singular take pronominal suffixes with a *dageshed tav*, as explained above, appear in the plural pronominal forms with a *soft tav*, such as *milḥamotav* and *mishmerotav*. The reason for this is the presence of the *ḥolem*, after which a *dagesh* cannot properly occur.
+**2. Know** that feminine nouns in plural, when they take pronominal suffixes, may appear with either of the two plural markers: with *yod*, the marker of masculine plurality, or with *tav*, the marker of feminine plurality. Thus one says *tsidqotav*, *tsidqotekha*, and the like. Likewise, even those nouns which in the singular take pronominal suffixes with a *dageshed tav*, as explained above, appear in the plural pronominal forms with a *soft tav*, such as *milḥamotav* and *mishmerotav*. The reason for this is the presence of the *ḥolem*, after which a *dagesh* cannot properly occur.
 
 
 ###### Sefer HaBachur, Third Treatise 11:4
@@ -5402,7 +5402,7 @@ But know that the first *segol* never changes to a *ḥiriq*, but only to a *pat
 **ג.** ודע כי השמות שהם בלשון רבות כמו; שפחות, צדקות ודומיהם, יבאו עם כנויי הנסתרים בשני אופנים, האחד עם מ"ם הכנוי אחר וי"ו תי"ו הרבות, כמו; שפחותם, צדקותם. והשני עם ה"א אחר וי"ו תי"ו הרבות, כמו; שפחותיהם, צדקותיהם. אבל שפחתם, צדקתם, הם כנויים של הנקבה היחידה, כמו שכתבתי לעיל, וזהו מה שפירש ר' שלמה ירחי על ותכל תלונתם (במדבר יז כה), וזה לשונו 'ויש חלוק בין תלונתם לתלונותם, תלונתם תלונה אחת, תלונותם שם דבר בלשון יחיד ואפילו הן תלונות הרבה' עד כאן לשונו, והנה לא פירש הרב ההפרש שבין תלונתם לתלונותם.
 
 
-**3.** **Know** that nouns which are already in the plural, such as *shifḥot* (“maidservants”) and *tsidqot* (“righteous deeds”), may take pronominal suffixes for the third person in two different ways. The first way is with a *mem* of the suffix following the plural ending *vav–tav*, as in *shifḥotam* and *tsidqotam*. The second way is with a *he* following the plural ending *vav–tav*, as in *shifḥotehem* and *tsidqotehem*. However, forms such as *shifḥatam* and *tsidqatam* are pronominal forms of the singular feminine, as I explained above. This is what Rabbi Shelomo Yirḥi (Rashi) explained regarding the verse *va-tikhl telunatam* (Numbers 17:25). These are his words: “There is a distinction between *telunatam* and *telunotehem*: *telunatam* refers to a single complaint, whereas *telunotehem* is a noun in the singular form, even if there are many complaints.” Up to here are his words. However, the rabbi did not explicitly explain the grammatical difference between *telunatam* and *telunotehem*.
+**3. Know** that nouns which are already in the plural, such as *shifḥot* (“maidservants”) and *tsidqot* (“righteous deeds”), may take pronominal suffixes for the third person in two different ways. The first way is with a *mem* of the suffix following the plural ending *vav–tav*, as in *shifḥotam* and *tsidqotam*. The second way is with a *he* following the plural ending *vav–tav*, as in *shifḥotehem* and *tsidqotehem*. However, forms such as *shifḥatam* and *tsidqatam* are pronominal forms of the singular feminine, as I explained above. This is what Rabbi Shelomo Yirḥi (Rashi) explained regarding the verse *va-tikhl telunatam* (Numbers 17:25). These are his words: “There is a distinction between *telunatam* and *telunotehem*: *telunatam* refers to a single complaint, whereas *telunotehem* is a noun in the singular form, even if there are many complaints.” Up to here are his words. However, the rabbi did not explicitly explain the grammatical difference between *telunatam* and *telunotehem*.
 
 
 ###### Sefer HaBachur, Third Treatise 11:5
@@ -5501,7 +5501,7 @@ The Twelfth Principle: An elucidation of nouns in which an additional letter is 
 **העקר השלש עשרה. בביאור נקודות השמות אשר בהם תוספת נו"ן או תי"ו או יו"ד בראש ובסוף:**
 
 
-**13.** **The Thirteenth Principle. On the explanation of the vowel patterns of nouns that contain an added *nun*, *tav*, or *yod*, whether at the beginning or at the end.**
+**13. The Thirteenth Principle. On the explanation of the vowel patterns of nouns that contain an added *nun*, *tav*, or *yod*, whether at the beginning or at the end.**
 
 
 ###### Sefer HaBachur, Third Treatise 13:2
@@ -5512,7 +5512,7 @@ The Twelfth Principle: An elucidation of nouns in which an additional letter is 
 **א.** הנו"ן לא תתוסף בראש השמות רק מעטים נמצאים בשמות עצמים, כמו; נפתלי נמרוד, ודומיהם:
 
 
-**1.** **Know** that the letter *nun* is not added at the beginning of nouns, except in a few cases that are proper names, such as *Naftali*, *Nimrod*, and the like.
+**1. Know** that the letter *nun* is not added at the beginning of nouns, except in a few cases that are proper names, such as *Naftali*, *Nimrod*, and the like.
 
 
 ###### Sefer HaBachur, Third Treatise 13:3
@@ -5620,7 +5620,7 @@ The third discourse is completed.
 **א. דע** כי כל שמות חסרי פ"א נו"ן הם בתוספת מ"ם בראש, ותמיד היא פתוחה ודגש אחריה להורות על הנו"ן החסרה, כמו; מטע יי (ישעיהו סא ג), מסע ושריה (איוב מא יח) [שרשם נטע, נסע], וכן מבוע מבול שרשם נבע נבל, ובאים בה"א הנקבה, כמו; מפלה, מטרה, ובצרי כמו; מגפה, מסכה ודומיהם, וכן מצבה מחסרי פ"א יו"ד כי דין אחד להם, ולחסרי פ"א נו"ן כמבואר במאמר שני בעקר ששי בסימן ששי:
 
 
-**1.** **Know** that all nouns whose first radical *nun* is deficient (*ḥaserei peʾah-nun*) appear with an added *mem* at the beginning. This *mem* is always vocalized with a *pataḥ*, and a *dagesh* follows it, in order to indicate the missing *nun*. Thus, for example: *mattaʿ* (“planting”), whose root is *nataʿ*, and *massaʿ* (“journey”), whose root is *nasaʿ*. Likewise *mabboʿa* (“spring”) and *mabbul* (“flood”), whose roots are *navaʿ* and *naval*. These nouns also occur with the feminine *he* ending, such as *mappēla* (“downfall”) and *mattara* (“target”), and with a *tsere*, such as *maggēfa* (“plague”) and *massēkha* (“molten image”), and the like. The same rule applies to nouns deficient in an initial *yod*, for their grammatical treatment is identical to that of nouns deficient in an initial *nun*, as explained in the Second Treatise, Principle Six, Section Six.
+**1. Know** that all nouns whose first radical *nun* is deficient (*ḥaserei peʾah-nun*) appear with an added *mem* at the beginning. This *mem* is always vocalized with a *pataḥ*, and a *dagesh* follows it, in order to indicate the missing *nun*. Thus, for example: *mattaʿ* (“planting”), whose root is *nataʿ*, and *massaʿ* (“journey”), whose root is *nasaʿ*. Likewise *mabboʿa* (“spring”) and *mabbul* (“flood”), whose roots are *navaʿ* and *naval*. These nouns also occur with the feminine *he* ending, such as *mappēla* (“downfall”) and *mattara* (“target”), and with a *tsere*, such as *maggēfa* (“plague”) and *massēkha* (“molten image”), and the like. The same rule applies to nouns deficient in an initial *yod*, for their grammatical treatment is identical to that of nouns deficient in an initial *nun*, as explained in the Second Treatise, Principle Six, Section Six.
 
 
 ###### Sefer HaBachur, Fourth Treatise 1:3
@@ -5631,7 +5631,7 @@ The third discourse is completed.
 **ב.** והנה כבר ידעת כי השמות הדגושים לא ישתנו כמבואר במאמר שלישי בעקר החמישי בסימן א', ועל זה הדרך באים חסרי הפ"א עם נחי הלמד, כמו; מכה, מצה ודומיהם, שרשם נכה, נצה, וההאין לנקבות. אבל קצר המצע (ישעיהו כח כ) שרשו יצע, ומהם בה"א שרשית מטה, והראיה שהיא שרשית שהיא בסגול, וזה יתבאר לך במאמר זה בעקר ששי, וכן מחסרי הרצוות מתן, ובחסרון שני הקצוות מתת:
 
 
-**2.** **Know** that nouns which are *geminated* (i.e., marked by a *dagesh*) do not undergo vowel change, as explained in the Third Treatise, Principle Five, Section One. Accordingly, nouns deficient in the first radical that pattern with *quiescent lamed* behave in the same way, such as *makkeh* and *matsah*, whose roots are *nakah* and *natsah*, and whose final *he* marks the feminine. By contrast, *qatsar ha-matsah* (“the covering is too short”) has the root *yatsaʿ*. Some nouns have a final *he* that is truly part of the root, such as *matteh*; the proof that the *he* is radical is that it is preceded by a *segol*. This will be explained further in this Treatise, Principle Six. Likewise, among nouns deficient at the end we find *mattan*, and among those deficient at both ends *mattet*.
+**2. Know** that nouns which are *geminated* (i.e., marked by a *dagesh*) do not undergo vowel change, as explained in the Third Treatise, Principle Five, Section One. Accordingly, nouns deficient in the first radical that pattern with *quiescent lamed* behave in the same way, such as *makkeh* and *matsah*, whose roots are *nakah* and *natsah*, and whose final *he* marks the feminine. By contrast, *qatsar ha-matsah* (“the covering is too short”) has the root *yatsaʿ*. Some nouns have a final *he* that is truly part of the root, such as *matteh*; the proof that the *he* is radical is that it is preceded by a *segol*. This will be explained further in this Treatise, Principle Six. Likewise, among nouns deficient at the end we find *mattan*, and among those deficient at both ends *mattet*.
 
 
 ###### Sefer HaBachur, Fourth Treatise 1:4
@@ -5642,7 +5642,7 @@ The third discourse is completed.
 **ג.** והכלל כל שם שתמצא במ"ם פתוחה בראש ודגש אחריה [דפו"ר: הרי הוא שם מחסרי נו"ן ונמצאים שנים בתוספת ה"א בראש ודגש אחריה], כמו רוח והצלה (אסתר ד יד), הכרת פניהם (ישעיהו ג ט), שרשם נצל, נכר, ונמצא[ים] שנים בלי תוספת אות בראש והם שיא, ושיג, כמו; יעלה לשמים שיאו (איוב כ ו), וכי שיג לו (מלכים א יח כז), שרשם נשא, ונשג, ואין להביא ראיה מהם כי מעטים הם:
 
 
-**3.** **Know** that every noun you find with an initial *mem* bearing a *pataḥ* and followed by a *dagesh* is a noun deficient in an initial *nun*. There are also two such nouns with an added *he* at the beginning and a *dagesh* following it, such as *ruaḥ ve-hatsalah* (“relief and deliverance”) and *hakkarat penehem* (“the recognition of their faces”), whose roots are *natsal* and *nakhar*. There are also two nouns of this class that appear without any added letter at the beginning, namely *si* and *sig*, as in *ya‘aleh la-shamayim si’o* (“his height rises to the heavens”) and *ve-khi sig lo* (“and when he mocks him”), whose roots are *nasa* and *nasag*. However, no general rule can be derived from these, for they are very few.
+**3. Know** that every noun you find with an initial *mem* bearing a *pataḥ* and followed by a *dagesh* is a noun deficient in an initial *nun*. There are also two such nouns with an added *he* at the beginning and a *dagesh* following it, such as *ruaḥ ve-hatsalah* (“relief and deliverance”) and *hakkarat penehem* (“the recognition of their faces”), whose roots are *natsal* and *nakhar*. There are also two nouns of this class that appear without any added letter at the beginning, namely *si* and *sig*, as in *ya‘aleh la-shamayim si’o* (“his height rises to the heavens”) and *ve-khi sig lo* (“and when he mocks him”), whose roots are *nasa* and *nasag*. However, no general rule can be derived from these, for they are very few.
 
 
 ###### Sefer HaBachur, Fourth Treatise 2:1
@@ -5653,7 +5653,7 @@ The third discourse is completed.
 **העקר השני. בביאור שמות נחלי פ"א אל"ף או יו"ד:**
 
 
-**The second principle.** **On the elucidation of nouns with a quiescent first radical *aleph* or *yod*.**
+**The second principle. On the elucidation of nouns with a quiescent first radical *aleph* or *yod*.**
 
 
 ###### Sefer HaBachur, Fourth Treatise 2:2
@@ -5716,10 +5716,10 @@ A few are found with the *mem* pointed with *shuruk*, such as *musar* (“discip
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Fourth%20Treatise/r/3:2](https://torahapp.org/share/book/Sefer%20HaBachur/s/Fourth%20Treatise/r/3:2)
 
 
-**א.** **דע**כי רוב השמות נחי העי"ן הם בתוספת מ"ם הנקודה בקמץ, כמו; מקום, מלון, מנוס, ובסמיכות ובכנוי ישוב הקמץ לשוא כדינו בשלמים, כמו; מקום, מקומו, מלונו, מנוסי, לכן טועים האומרים בשיר של 'אדון עולם' והוא נסי ומנוסי המ"ם קמוצה, כי דינה בשוא מנוסי, כדין הקמץ המתהפך לשוא בכנויים, וכן נמצא משגבי ומנוסי, אך במשקל השיר הזה לא יתכן כי צריך להיות שם יתד, והוי"ו השרוקה [עם] שוא איננה יתד, לכן הוא טעות נפל בנוסחא ודינו להיות ומנוס לי, והחזנים הורגלו לומר והוא נסי ומנוסי מנת כוסי, כדי לעשות הרוז יפה, וכשיבאו עם ה"א הנקבה תמיד המ"ם שואית ושורק אחריה, כמו; משובה, מלוכה, מבוכה, וכן עם התי"ו בראש, כמו; תקומה, תלונה, ובזולת ה"א הנקבה לא יבאו זה המשקל בתוספת מ"ם או תי"ו לעולם:
+**א. דע** כי רוב השמות נחי העי"ן הם בתוספת מ"ם הנקודה בקמץ, כמו; מקום, מלון, מנוס, ובסמיכות ובכנוי ישוב הקמץ לשוא כדינו בשלמים, כמו; מקום, מקומו, מלונו, מנוסי, לכן טועים האומרים בשיר של 'אדון עולם' והוא נסי ומנוסי המ"ם קמוצה, כי דינה בשוא מנוסי, כדין הקמץ המתהפך לשוא בכנויים, וכן נמצא משגבי ומנוסי, אך במשקל השיר הזה לא יתכן כי צריך להיות שם יתד, והוי"ו השרוקה [עם] שוא איננה יתד, לכן הוא טעות נפל בנוסחא ודינו להיות ומנוס לי, והחזנים הורגלו לומר והוא נסי ומנוסי מנת כוסי, כדי לעשות הרוז יפה, וכשיבאו עם ה"א הנקבה תמיד המ"ם שואית ושורק אחריה, כמו; משובה, מלוכה, מבוכה, וכן עם התי"ו בראש, כמו; תקומה, תלונה, ובזולת ה"א הנקבה לא יבאו זה המשקל בתוספת מ"ם או תי"ו לעולם:
 
 
-**1.** **Know** that most nouns with a quiescent middle letter (*ayin*) occur with an added *mem*, vocalized with a *qamats*, such as *maqom*, *malon*, *manos*. In the construct state and with pronominal suffixes, this *qamats* properly changes to a *sheva*, as in *maqom* → *meqomo*, *malono*, *menusi*, in accordance with the rule for complete forms. For this reason, those who recite in the hymn *Adon Olam* the phrase “*hu nissi u-menusi*” with the *mem* of *menusi* in *qamats* are mistaken, for its correct vocalization is *menusi* with a *sheva*, as required by the transformation of a *qamats* to a *sheva* in pronominal forms. Indeed, we similarly find *misgavi* and *menusi*. However, in the metrical structure of that poem this form cannot stand, since a *yated* (metrical peg) is required there, and a *shuruq* followed by *sheva* does not constitute a *yated*. Therefore, the correct reading must be *u-menos li*. Yet cantors have grown accustomed to saying “*hu nissi u-menusi, manat kosi*” in order to preserve the rhyme. When such nouns occur with a feminine *he* ending, the *mem* always takes a *sheva* and is followed by a *shuruq*, as in *meshuva*, *melukha*, *mevukha*. Likewise, this pattern appears with an added *tav* at the beginning, as in *tequma*, *teluna*. But without a feminine *he* ending, this pattern never appears with an added *mem* or *tav*.
+**1. Know** that most nouns with a quiescent middle letter (*ayin*) occur with an added *mem*, vocalized with a *qamats*, such as *maqom*, *malon*, *manos*. In the construct state and with pronominal suffixes, this *qamats* properly changes to a *sheva*, as in *maqom* → *meqomo*, *malono*, *menusi*, in accordance with the rule for complete forms. For this reason, those who recite in the hymn *Adon Olam* the phrase “*hu nissi u-menusi*” with the *mem* of *menusi* in *qamats* are mistaken, for its correct vocalization is *menusi* with a *sheva*, as required by the transformation of a *qamats* to a *sheva* in pronominal forms. Indeed, we similarly find *misgavi* and *menusi*. However, in the metrical structure of that poem this form cannot stand, since a *yated* (metrical peg) is required there, and a *shuruq* followed by *sheva* does not constitute a *yated*. Therefore, the correct reading must be *u-menos li*. Yet cantors have grown accustomed to saying “*hu nissi u-menusi, manat kosi*” in order to preserve the rhyme. When such nouns occur with a feminine *he* ending, the *mem* always takes a *sheva* and is followed by a *shuruq*, as in *meshuva*, *melukha*, *mevukha*. Likewise, this pattern appears with an added *tav* at the beginning, as in *tequma*, *teluna*. But without a feminine *he* ending, this pattern never appears with an added *mem* or *tav*.
 
 
 ###### Sefer HaBachur, Fourth Treatise 3:3
@@ -6123,7 +6123,7 @@ And *tov* (“good”) comes in the construct state and with pronominal suffixes
 [https://torahapp.org/share/book/Sefer%20HaBachur/s/Fourth%20Treatise/r/11:5](https://torahapp.org/share/book/Sefer%20HaBachur/s/Fourth%20Treatise/r/11:5)
 
 
-**ג.**והמשל מן זך, אם תרצה לדעת מאנה הוא בא, הטל בסופו אות של רבויי, או של כנויי, או ה"א הנקבה, ותמצא זכים, זכיו, זכה. וכן מן חג, חגים, חגו. כלם בדגש אם כן הם מהכפולים, ומן דג, תאמר דגים, דגה הגימ"ל רפויה. אם כן הוא מן הנחים. וכבר נתתי לך סימן במאמר זה בעקר שמיני באיזה אופן תכיר נחי העי"ן מנחי הלמ"ד, ואמרתי כי נחי העי"ן לא ישתנו לעולם, ועל כן מאחר שתאמר מן דגים, דגי הים (בראשית ט ב). שהקמץ נשתנה לשוא, אם כן הוא מנחי הלמ"ד ושרשו גדה, ומן גר, תאמר גרים, גרו הצרי לא ישתנה. אם כן הוא מנחי העי"ן שרשו גור:
+**ג.** והמשל מן זך, אם תרצה לדעת מאנה הוא בא, הטל בסופו אות של רבויי, או של כנויי, או ה"א הנקבה, ותמצא זכים, זכיו, זכה. וכן מן חג, חגים, חגו. כלם בדגש אם כן הם מהכפולים, ומן דג, תאמר דגים, דגה הגימ"ל רפויה. אם כן הוא מן הנחים. וכבר נתתי לך סימן במאמר זה בעקר שמיני באיזה אופן תכיר נחי העי"ן מנחי הלמ"ד, ואמרתי כי נחי העי"ן לא ישתנו לעולם, ועל כן מאחר שתאמר מן דגים, דגי הים (בראשית ט ב). שהקמץ נשתנה לשוא, אם כן הוא מנחי הלמ"ד ושרשו גדה, ומן גר, תאמר גרים, גרו הצרי לא ישתנה. אם כן הוא מנחי העי"ן שרשו גור:
 
 
 **3.** And the example is from *zakh*. If you wish to know from which class it comes, place at its end a letter of plurality, or of a pronominal suffix, or the feminine *he*, and you will find: *zakkim*, *zakkav*, *zakkah*. All of these take a *dagesh*; therefore they belong to the class of *doubled roots*. And from *ḥag* you say *ḥaggim*, *ḥaggo*; all with a *dagesh*, so they too are from the doubled class. But from *dag* you say *dagim*, *dagah*, with the *gimel* remaining soft. Therefore it is from the class of *quiescent roots*. And I have already given you a sign in this treatise, in the Eighth Principle, by which you may distinguish *quiescent middle-letter roots* from *quiescent final-letter roots*. I explained there that *quiescent middle-letter roots* never change their vowel. Thus, since you say *dagim*, *dege ha-yam* (“the fish of the sea”), where the *qamats* changes to a *sheva*, it follows that it is from the class of *quiescent final-letter roots*, and its root is *gadah*. But from *ger* you say *gerim*, *garu*, and the *tsere* does not change. Therefore it belongs to the class of *quiescent middle-letter roots*, and its root is *gur*.
@@ -6148,7 +6148,7 @@ And *tov* (“good”) comes in the construct state and with pronominal suffixes
 **העקר השנים עשר. בביאור השמות מהכפולים הבאים בתוספת מ"ם או תי"ו בראש:**
 
 
-**12.** **The twelfth principle.** **An elucidation of nouns derived from *doubled roots* that occur with an added *mem* or *tav* at the beginning.**
+**12. The twelfth principle. An elucidation of nouns derived from *doubled roots* that occur with an added *mem* or *tav* at the beginning.**
 
 
 ###### Sefer HaBachur, Fourth Treatise 12:2
@@ -6159,7 +6159,7 @@ And *tov* (“good”) comes in the construct state and with pronominal suffixes
 **א. דע** כי הבאים בתוספת מ"ם בראש, על הרוב היא קמוצה במשקל שמות נחי העי"ן, אבל יש הפרש ביניהם שאותם בחולם בסוף כמו; מקום, מכון, מלון, ואלו הם בקמץ או בצרי בסוף כמו; מסך, מגן:
 
 
-**1.** **Know** that nouns which occur with an added *mem* at the beginning are, for the most part, vocalized with a *qamats* on the first letter, following the pattern of nouns with a quiescent middle letter (*naḥei ʿayin*). However, there is a distinction between them: Those nouns of the *naḥei ʿayin* class typically have *ḥolam* in the final syllable, such as *maqom*, *makhon*, *malon*. By contrast, these nouns take either a *qamats* or a *tsere* in the final syllable, such as *masakh* and *magen*.
+**1. Know** that nouns which occur with an added *mem* at the beginning are, for the most part, vocalized with a *qamats* on the first letter, following the pattern of nouns with a quiescent middle letter (*naḥei ʿayin*). However, there is a distinction between them: Those nouns of the *naḥei ʿayin* class typically have *ḥolam* in the final syllable, such as *maqom*, *makhon*, *malon*. By contrast, these nouns take either a *qamats* or a *tsere* in the final syllable, such as *masakh* and *magen*.
 
 
 ###### Sefer HaBachur, Fourth Treatise 12:3
@@ -6214,7 +6214,7 @@ And *tov* (“good”) comes in the construct state and with pronominal suffixes
 **א. דע** כי נמצאים כפולים של ארבע אותיות רוצה לומר שבין שני אותיות כפולות שבסוף, יבא בפעם אחרת פ"א הפעל, כמו; מן ברר, ברבורים. מן בקק, בקבוק. מן צלל, צלצל. מן קדד, קדקד (ודומיהם):
 
 
-**1.** **Know** that there are doubled nouns of four letters—meaning that between the two doubled final radicals, the first radical of the root appears again. Thus, from *barar* comes *barburim*; from *baqaq* comes *baqbuq*; from *tsalal* comes *tsaltsel*; from *qadad* comes *qodqod*, and similar forms.
+**1. Know** that there are doubled nouns of four letters—meaning that between the two doubled final radicals, the first radical of the root appears again. Thus, from *barar* comes *barburim*; from *baqaq* comes *baqbuq*; from *tsalal* comes *tsaltsel*; from *qadad* comes *qodqod*, and similar forms.
 
 
 ###### Sefer HaBachur, Fourth Treatise 13:3

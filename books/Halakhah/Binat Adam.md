@@ -596,8 +596,8 @@ Version (He): Hokhmat Adam, Vilna, 1844 (Segments: 799, License: Public Domain)
 [https://torahapp.org/share/book/Binat%20Adam/s/Shaar%20Rov%20Vechazaka/r/22:1](https://torahapp.org/share/book/Binat%20Adam/s/Shaar%20Rov%20Vechazaka/r/22:1)
 
 
-**חזקה מאיסור לאיסור
-דין בהמה שנולד בודאי ריעותא מחיים אם מוקמינן אחזקה:**
+**חזקה מאיסור לאיסור**
+**דין בהמה שנולד בודאי ריעותא מחיים אם מוקמינן אחזקה:**
 
 
 ###### Binat Adam, Shaar Rov Vechazaka 22:2
@@ -1211,8 +1211,8 @@ Version (He): Hokhmat Adam, Vilna, 1844 (Segments: 799, License: Public Domain)
 [https://torahapp.org/share/book/Binat%20Adam/s/Shaar%20haKavua/r/1:1](https://torahapp.org/share/book/Binat%20Adam/s/Shaar%20haKavua/r/1:1)
 
 
-**אמר המחבר להיות שרוב סי' ק"י וכל דיני ס"ס הוא תלוי ברוב וחזקה ושניהם צמודים זה לזה והם הכל כענין א' אך ליתן ריוח בין הפרקים חלקתי אותו לשער בפני עצמו ואלהים הרועה אותי מעודי יאיר עיני בתורתו להוציא הלכה לאמיתו:
-א**
+**אמר המחבר להיות שרוב סי' ק"י וכל דיני ס"ס הוא תלוי ברוב וחזקה ושניהם צמודים זה לזה והם הכל כענין א' אך ליתן ריוח בין הפרקים חלקתי אותו לשער בפני עצמו ואלהים הרועה אותי מעודי יאיר עיני בתורתו להוציא הלכה לאמיתו:**
+**א**
 
 
 ###### Binat Adam, Shaar haKavua 1:2

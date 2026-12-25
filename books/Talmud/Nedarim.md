@@ -1771,7 +1771,7 @@ The Gemara raises a question with regard to the opinion of Rabbi Elazar HaKappar
 **גְּמָ׳** אִיתְּמַר כִּינּוּיִין, רַבִּי יוֹחָנָן אָמַר: לְשׁוֹן אוּמּוֹת הֵן. רַבִּי שִׁמְעוֹן בֶּן לָקִישׁ אָמַר: לָשׁוֹן שֶׁבָּדוּ לָהֶם חֲכָמִים לִהְיוֹת נוֹדֵר בּוֹ. וְכֵן הוּא אוֹמֵר: ״בַּחֹדֶשׁ אֲשֶׁר בָּדָא מִלִּבּוֹ״.
 
 
-**GEMARA:** **It was stated** that *amora’im* disagreed about **substitutes** for the language of vows. **Rabbi Yoḥanan said: They are** terms from **a language of** other **nations** that mean offering, dedication, naziriteship, or oath. **Rabbi Shimon ben Lakish said:** These terms employ **language that the Sages devised [*badu*] with which** one can **take a vow.** In order to explain the word *badu*, he adds: **And so it states** with regard to Jeroboam: **“In the month that he had devised [*bada*] in his own heart”** (I Kings 12:33).
+**GEMARA: It was stated** that *amora’im* disagreed about **substitutes** for the language of vows. **Rabbi Yoḥanan said: They are** terms from **a language of** other **nations** that mean offering, dedication, naziriteship, or oath. **Rabbi Shimon ben Lakish said:** These terms employ **language that the Sages devised [*badu*] with which** one can **take a vow.** In order to explain the word *badu*, he adds: **And so it states** with regard to Jeroboam: **“In the month that he had devised [*bada*] in his own heart”** (I Kings 12:33).
 
 
 ###### Nedarim 10a:13
@@ -1928,7 +1928,7 @@ The Gemara asks: **What are the circumstances of substitutes for substitute term
 **מַתְנִי׳** הָאוֹמֵר ״לַחוּלִּין שֶׁאוֹכַל לָךְ״, ״לָא כָּשַׁר״ וְ״לָא דְּכֵי״, ״טָהוֹר״ וְ״טָמֵא״, ״נוֹתָר״ וּ״פִיגּוּל״ — אָסוּר.
 
 
-**MISHNA:** **If one says** to another: **That which I eat of yours** shall be considered ***laḥullin*,** it is interpreted as though he said: *La ḥullin*, not non-sacred, and the food is thereby forbidden to him. Similarly, if he said that food shall be considered **not valid** or **not *dekhi*,** i.e., not **ritually pure, or** if he said the food shall be considered an offering that has become **ritually impure, left over [*notar*], or *piggul*,** i.e., an offering that was sacrificed with the intent to consume it after its appointed time, **it is forbidden.**
+**MISHNA: If one says** to another: **That which I eat of yours** shall be considered ***laḥullin*,** it is interpreted as though he said: *La ḥullin*, not non-sacred, and the food is thereby forbidden to him. Similarly, if he said that food shall be considered **not valid** or **not *dekhi*,** i.e., not **ritually pure, or** if he said the food shall be considered an offering that has become **ritually impure, left over [*notar*], or *piggul*,** i.e., an offering that was sacrificed with the intent to consume it after its appointed time, **it is forbidden.**
 
 
 ###### Nedarim 10b:13
@@ -1953,7 +1953,7 @@ If one says that food shall be considered **like the lamb** of the daily offerin
 **גְּמָ׳** סַבְרוּהָ: מַאי ״לַחוּלִּין״ — לָא לְחוּלִּין לֶיהֱוֵי, אֶלָּא קׇרְבָּן.
 
 
-**GEMARA:** **They assumed: What is** the meaning of the term ***laḥullin*?** The individual is saying: **It shall not [*la*] be non-sacred [*ḥullin*]** but **rather** it should have the status of an **offering.**
+**GEMARA: They assumed: What is** the meaning of the term ***laḥullin*?** The individual is saying: **It shall not [*la*] be non-sacred [*ḥullin*]** but **rather** it should have the status of an **offering.**
 
 
 ###### Nedarim 11a:2
@@ -2460,7 +2460,7 @@ The Gemara responds: **This** is **not difficult: This** *baraita* is referring 
 **גְּמָ׳** קָתָנֵי ״קׇרְבָּן״, ״הַקׇּרְבָּן״, ״כַּקׇּרְבָּן שֶׁאוֹכַל לָךְ״ — אָסוּר. סְתָמָא תְּנָא כְּרַבִּי מֵאִיר, דְּלָא שָׁנֵי לֵיהּ בֵּין ״אִימְּרָא״ ״לְאִימְּרָא״.
 
 
-**GEMARA:** **It teaches** in the mishna that if one says: **An offering, the offering,** or **like an offering,** and then adds: **That which I will eat of yours, it is forbidden.** This indicates that **this unattributed** opinion in the **mishna** was **taught in accordance with** the opinion of **Rabbi Meir, for whom there is no difference whether** one says **a lamb [*imra*]** or **as a lamb [*le’imra*].**
+**GEMARA: It teaches** in the mishna that if one says: **An offering, the offering,** or **like an offering,** and then adds: **That which I will eat of yours, it is forbidden.** This indicates that **this unattributed** opinion in the **mishna** was **taught in accordance with** the opinion of **Rabbi Meir, for whom there is no difference whether** one says **a lamb [*imra*]** or **as a lamb [*le’imra*].**
 
 
 ###### Nedarim 13a:15
@@ -2507,7 +2507,7 @@ The mishna **teaches** that if one says: That which **I will not eat of yours is
 **מַתְנִי׳** הָאוֹמֵר לַחֲבֵירוֹ ״קֻוֽנָּם פִּי מְדַבֵּר עִמָּךְ״, ״יָדִי עוֹשָׂה עִמָּךְ״, ״רַגְלִי מְהַלֶּכֶת עִמָּךְ״ — אָסוּר.
 
 
-**MISHNA:** **One who says to another:** It is ***konam*** for me for **my mouth** to **speak with you,** or: It is *konam* for me for **my hand** to **work with you,** or: It is *konam* for me for **my foot** to **walk with you, it is prohibited** for him to speak with, work with, or walk with the other individual.
+**MISHNA: One who says to another:** It is ***konam*** for me for **my mouth** to **speak with you,** or: It is *konam* for me for **my hand** to **work with you,** or: It is *konam* for me for **my foot** to **walk with you, it is prohibited** for him to speak with, work with, or walk with the other individual.
 
 
 ###### Nedarim 13b:4
@@ -2548,7 +2548,7 @@ The mishna **teaches** that if one says: That which **I will not eat of yours is
 **מַתְנִי׳** וְאֵלּוּ מוּתָּרִין: ״חוּלִּין שֶׁאוֹכַל לָךְ״, ״כִּבְשַׂר חֲזִיר״, ״כַּעֲבוֹדָה זָרָה״, ״כְּעוֹרוֹת לְבוּבִין״, ״כִּנְבֵילוֹת וּטְרֵיפוֹת״, ״כִּשְׁקָצִים וּרְמָשִׂים״, ״כְּחַלַּת אַהֲרֹן וְכִתְרוּמָתוֹ״ — מוּתָּר.
 
 
-**MISHNA:** **And these are** the vows in which the one who takes the vow attempts to create a prohibition on an item by associating it with an item in an ineffective manner, rendering the vow void and leaving the item **permitted:** If one says: **That which I will eat of yours** will be **non-sacred [*ḥullin*];** or: That which I will eat of yours will be **like pig meat;** or: **Like** an object of **idol worship;** or: **Like** the **hides** of animal offerings **whose hearts were removed** as a form of idol worship, and it is therefore prohibited to derive benefit from those animals; or: **Like animal carcasses and animals with a wound that will cause them to die within twelve months [*tereifot*];** or: **Like** non-kosher **repugnant creatures and** non-kosher **creeping animals;** or: **Like the *ḥalla* of Aaron,** the first priest, **or like his *teruma*;** in all these cases, the food is **permitted.** Although none of these items may be eaten, they are forbidden by Torah law, not by means of a vow. Therefore, it is impossible to extend their prohibition to other items by means of a vow that associates them with those items.
+**MISHNA: And these are** the vows in which the one who takes the vow attempts to create a prohibition on an item by associating it with an item in an ineffective manner, rendering the vow void and leaving the item **permitted:** If one says: **That which I will eat of yours** will be **non-sacred [*ḥullin*];** or: That which I will eat of yours will be **like pig meat;** or: **Like** an object of **idol worship;** or: **Like** the **hides** of animal offerings **whose hearts were removed** as a form of idol worship, and it is therefore prohibited to derive benefit from those animals; or: **Like animal carcasses and animals with a wound that will cause them to die within twelve months [*tereifot*];** or: **Like** non-kosher **repugnant creatures and** non-kosher **creeping animals;** or: **Like the *ḥalla* of Aaron,** the first priest, **or like his *teruma*;** in all these cases, the food is **permitted.** Although none of these items may be eaten, they are forbidden by Torah law, not by means of a vow. Therefore, it is impossible to extend their prohibition to other items by means of a vow that associates them with those items.
 
 
 ###### Nedarim 13b:8
@@ -2763,7 +2763,7 @@ The Gemara asks: **It is taught** that if he associates the item **with what is 
 **גְּמָ׳** אִיתְּמַר: ״קֻוֽנָּם עֵינַי בְּשֵׁינָה הַיּוֹם אִם אִישַׁן לְמָחָר״, אָמַר רַב יְהוּדָה אָמַר רַב: אַל יִשַׁן הַיּוֹם, שֶׁמָּא יִשַׁן לְמָחָר. וְרַב נַחְמָן אָמַר: יִשַׁן הַיּוֹם, וְלָא חָיְישִׁינַן שֶׁמָּא יִשַׁן לְמָחָר. וּמוֹדֶה רַב יְהוּדָה בְּאוֹמֵר ״קֻוֽנָּם עֵינַי בְּשֵׁינָה לְמָחָר אִם אִישַׁן הַיּוֹם״, שֶׁיִּשַׁן הַיּוֹם.
 
 
-**GEMARA:** **It was stated** that with regard to one who says: **Sleeping is *konam* for my eyes today if I will sleep tomorrow, Rav Yehuda said** that **Rav said: He may not sleep today, lest he sleep tomorrow** and thereby cause the vow to have been violated today, retroactively. **And Rav Naḥman said: He may sleep today,** as there is currently no prohibition, **and we are not concerned that he will perhaps sleep tomorrow,** as he will be careful not to sleep. **And Rav Yehuda concedes** that **in** a case where **he says: Sleeping is *konam* for my eyes tomorrow if I sleep today, he may sleep today.**
+**GEMARA: It was stated** that with regard to one who says: **Sleeping is *konam* for my eyes today if I will sleep tomorrow, Rav Yehuda said** that **Rav said: He may not sleep today, lest he sleep tomorrow** and thereby cause the vow to have been violated today, retroactively. **And Rav Naḥman said: He may sleep today,** as there is currently no prohibition, **and we are not concerned that he will perhaps sleep tomorrow,** as he will be careful not to sleep. **And Rav Yehuda concedes** that **in** a case where **he says: Sleeping is *konam* for my eyes tomorrow if I sleep today, he may sleep today.**
 
 
 
@@ -3058,7 +3058,7 @@ The Gemara answers: The vow does not take effect if it is formulated as cited. R
 **גְּמָ׳** מַנִּי מַתְנִיתִין — רַבִּי מֵאִיר הִיא, דְּאִי רַבִּי יְהוּדָה — לָא שָׁנֵי לֵיהּ ״קׇרְבָּן״ וְלָא שָׁנֵי לֵיהּ ״הַקׇּרְבָּן״.
 
 
-**GEMARA:** **Whose** opinion is expressed in **the mishna? It is** apparently the opinion of **Rabbi Meir. As, if** it is the opinion of **Rabbi Yehuda,** there is a contradiction, because **he does not differentiate** whether one takes a vow by saying: **An offering, and he does not differentiate** whether he takes a vow by saying: **This offering.** In both cases the vow does not take effect, as he did not use the phrase: Like an offering. The mishna, by contrast, indicates that only a vow that is phrased: An offering that I will not eat of yours, or: This offering that I will eat of yours, does not take effect. If it is phrased: An offering I will eat of yours, it takes effect, as it indicates that his eating will be like an offering.
+**GEMARA: Whose** opinion is expressed in **the mishna? It is** apparently the opinion of **Rabbi Meir. As, if** it is the opinion of **Rabbi Yehuda,** there is a contradiction, because **he does not differentiate** whether one takes a vow by saying: **An offering, and he does not differentiate** whether he takes a vow by saying: **This offering.** In both cases the vow does not take effect, as he did not use the phrase: Like an offering. The mishna, by contrast, indicates that only a vow that is phrased: An offering that I will not eat of yours, or: This offering that I will eat of yours, does not take effect. If it is phrased: An offering I will eat of yours, it takes effect, as it indicates that his eating will be like an offering.
 
 
 ###### Nedarim 16a:2
@@ -3102,7 +3102,7 @@ The Gemara answers that this is **not difficult. That** mishna is referring to o
 **גְּמָ׳** מִכְּלָל דְּהָא שְׁבוּעָה שֶׁאוֹכַל לָךְ — דְּלָא אָכֵילְנָא מַשְׁמַע. וּרְמִינְהוּ: שְׁבוּעוֹת שְׁתַּיִם שֶׁהֵן אַרְבַּע. שֶׁאוֹכַל וְשֶׁלֹּא אוֹכַל, שֶׁאָכַלְתִּי וְשֶׁלֹּא אָכַלְתִּי. מִדְּקָאָמַר שֶׁלֹּא אוֹכַל, שֶׁאָכַלְתִּי וְשֶׁלֹּא אָכַלְתִּי, מִכְּלָל דְּשֶׁאוֹכַל לָךְ — דְּאָכֵילְנָא מַשְׁמַע!
 
 
-**GEMARA:** **By inference** from the mishna, it may be derived **that** the statement: **This is an oath that I will eat of yours, indicates that I will not eat. And** the Gemara **raises a contradiction** from a mishna (*Shevuot* 19b): There are **two** basic types of **oaths that are** in fact **four:** An oath **that I will eat, and: That I will not eat;** an oath **that I ate, and: That I did not eat. From** the fact **that** the mishna **states:** That I will eat, in contradistinction to: **That I will not eat; that I ate, and** in contradistinction: **That I did not eat,** it may be derived **by inference that** an oath **that I will eat of yours [*she’okhal lekha*] indicates:** An oath **that I will eat.** This contradicts our mishna.
+**GEMARA: By inference** from the mishna, it may be derived **that** the statement: **This is an oath that I will eat of yours, indicates that I will not eat. And** the Gemara **raises a contradiction** from a mishna (*Shevuot* 19b): There are **two** basic types of **oaths that are** in fact **four:** An oath **that I will eat, and: That I will not eat;** an oath **that I ate, and: That I did not eat. From** the fact **that** the mishna **states:** That I will eat, in contradistinction to: **That I will not eat; that I ate, and** in contradistinction: **That I did not eat,** it may be derived **by inference that** an oath **that I will eat of yours [*she’okhal lekha*] indicates:** An oath **that I will eat.** This contradicts our mishna.
 
 
 ###### Nedarim 16a:6
@@ -3168,7 +3168,7 @@ The Gemara answers that this is **not difficult. That** mishna is referring to o
 **מַתְנִי׳** זֶה חוֹמֶר בַּשְּׁבוּעוֹת מִבַּנְּדָרִים, וְחוֹמֶר בַּנְּדָרִים מִבַּשְּׁבוּעוֹת. כֵּיצַד? אָמַר: ״קֻוֽנָּם סוּכָּה שֶׁאֲנִי עוֹשֶׂה״, ״לוּלָב שֶׁאֲנִי נוֹטֵל״, ״תְּפִילִּין שֶׁאֲנִי מַנִּיחַ״ — בַּנְּדָרִים אָסוּר, בַּשְּׁבוּעוֹת מוּתָּר, שֶׁאֵין נִשְׁבָּעִין לַעֲבוֹר עַל הַמִּצְוֹת.
 
 
-**MISHNA:** **This** rule, that oaths can render actions, which do not have actual substance, either prohibited or obligatory, **is a stringency of oaths vis-à-vis vows,** which do not take effect with regard to matters that do not have actual substance. **And** there is also **a stringency of vows vis-à-vis oaths. How so?** With regard to one who **said: Making a *sukka* is *konam* for me,** or: **Taking a *lulav* is** *konam* **for me,** or: **Donning phylacteries is** *konam* **for me, in** the case of **vows,** the items are rendered **forbidden,** and he may not perform the mitzva until the vow is dissolved. However, **in** the case of similar **oaths,** these items are **permitted, as one cannot take an oath to transgress the mitzvot.**
+**MISHNA: This** rule, that oaths can render actions, which do not have actual substance, either prohibited or obligatory, **is a stringency of oaths vis-à-vis vows,** which do not take effect with regard to matters that do not have actual substance. **And** there is also **a stringency of vows vis-à-vis oaths. How so?** With regard to one who **said: Making a *sukka* is *konam* for me,** or: **Taking a *lulav* is** *konam* **for me,** or: **Donning phylacteries is** *konam* **for me, in** the case of **vows,** the items are rendered **forbidden,** and he may not perform the mitzva until the vow is dissolved. However, **in** the case of similar **oaths,** these items are **permitted, as one cannot take an oath to transgress the mitzvot.**
 
 
 
@@ -3284,7 +3284,7 @@ The Gemara answers that both verses are necessary. **One verse:** “To do evil 
 **מַתְנִי׳** יֵשׁ נֶדֶר בְּתוֹךְ נֶדֶר, וְאֵין שְׁבוּעָה בְּתוֹךְ שְׁבוּעָה. כֵּיצַד? אָמַר: ״הֲרֵינִי נָזִיר אִם אוֹכַל״, ״הֲרֵינִי נָזִיר אִם אוֹכַל״, וְאָכַל — חַיָּיב עַל כׇּל אַחַת וְאַחַת. ״שְׁבוּעָה שֶׁלֹּא אוֹכַל״, ״שְׁבוּעָה שֶׁלֹּא אוֹכַל״, וְאָכַל — אֵינוֹ חַיָּיב אֶלָּא אַחַת.
 
 
-**MISHNA:** **There is a vow within a vow.** It is possible to impose an additional prohibition, by means of a vow, on an item that is already forbidden by means of a vow. **But there is no oath within an oath.** If one takes an oath twice with regard to the same action, the second oath does not take effect. **How so?** If one **said: I am hereby a nazirite if I eat,** and then repeated: **I am hereby a nazirite if I eat, and** then **he ate, he is obligated** to observe naziriteship for thirty days **for each and every one** of the vows, as both vows took effect. However, if he said: I hereby take **an oath that I will not eat,** and repeated: I hereby take **an oath that I will not eat, and** then **he ate, he is liable** to bring an offering **for only one** violation of an oath.
+**MISHNA: There is a vow within a vow.** It is possible to impose an additional prohibition, by means of a vow, on an item that is already forbidden by means of a vow. **But there is no oath within an oath.** If one takes an oath twice with regard to the same action, the second oath does not take effect. **How so?** If one **said: I am hereby a nazirite if I eat,** and then repeated: **I am hereby a nazirite if I eat, and** then **he ate, he is obligated** to observe naziriteship for thirty days **for each and every one** of the vows, as both vows took effect. However, if he said: I hereby take **an oath that I will not eat,** and repeated: I hereby take **an oath that I will not eat, and** then **he ate, he is liable** to bring an offering **for only one** violation of an oath.
 
 
 ###### Nedarim 17a:4
@@ -3295,7 +3295,7 @@ The Gemara answers that both verses are necessary. **One verse:** “To do evil 
 **גְּמָ׳** אָמַר רַב הוּנָא: לֹא שָׁנוּ אֶלָּא דְּאָמַר ״הֲרֵינִי נָזִיר הַיּוֹם״ ״הֲרֵינִי נָזִיר לְמָחָר״, דְּמִיגּוֹ דְּקָא מִיתּוֹסַף יוֹמָא יַתִּירָא — חָיְילָא נְזִירוּת עַל נְזִירוּת. אֲבָל אָמַר ״הֲרֵינִי נָזִיר הַיּוֹם״, ״הֲרֵינִי נָזִיר הַיּוֹם״ — אֵין חָלָה נְזִירוּת עַל נְזִירוּת. וּשְׁמוּאֵל אָמַר: אֲפִילּוּ אָמַר: ״הֲרֵינִי נָזִיר הַיּוֹם״, ״הֲרֵינִי נָזִיר הַיּוֹם״ — חָלָה נְזִירוּת עֲלֵיהּ.
 
 
-**GEMARA:** **Rav Huna said: They taught** that there is a vow within a vow **only where he said: I am hereby a nazirite today,** and then he said: **I am hereby a nazirite tomorrow. As since an additional day** of naziriteship **is added** by the second vow, an additional thirty-day obligation of **naziriteship takes effect upon** the first term of **naziriteship. However,** if **he said: I am hereby a nazirite today,** and then repeated: **I am hereby a nazirite today,** a vow of **naziriteship does not take effect upon** a previous vow of **naziriteship,** and he must observe only one term of naziriteship. **And Shmuel said** that **even** if **he said: I am hereby a nazirite today, I am hereby a nazirite today,** a second vow of **naziriteship takes effect with regard to him,** as one can apply two obligations of naziriteship to himself one after the other.
+**GEMARA: Rav Huna said: They taught** that there is a vow within a vow **only where he said: I am hereby a nazirite today,** and then he said: **I am hereby a nazirite tomorrow. As since an additional day** of naziriteship **is added** by the second vow, an additional thirty-day obligation of **naziriteship takes effect upon** the first term of **naziriteship. However,** if **he said: I am hereby a nazirite today,** and then repeated: **I am hereby a nazirite today,** a vow of **naziriteship does not take effect upon** a previous vow of **naziriteship,** and he must observe only one term of naziriteship. **And Shmuel said** that **even** if **he said: I am hereby a nazirite today, I am hereby a nazirite today,** a second vow of **naziriteship takes effect with regard to him,** as one can apply two obligations of naziriteship to himself one after the other.
 
 
 ###### Nedarim 17a:5
@@ -3524,7 +3524,7 @@ The Gemara refutes this proof: That mishna may be referring to a case **where he
 **מַתְנִי׳** סְתַם נְדָרִים לְהַחֲמִיר, וּפֵירוּשָׁם לְהָקֵל. כֵּיצַד? אָמַר ״הֲרֵי עָלַי כְּבָשָׂר מָלִיחַ״ ״כְּיֵין נֶסֶךְ״, אִם בְּשֶׁל שְׁלָמִים נָדַר — אָסוּר.
 
 
-**MISHNA:** **Unspecified vows** are treated **stringently, but their specification,** if specification is necessary, is treated **leniently. How so?** If one **said: This** item is prohibited **to me like salted meat,** or: This item is prohibited to me **like** the **wine** used for **libations, if he vowed in reference to** meat or libations **of a peace-offering,** i.e., if he claimed that his intention was that the item will be forbidden to him like the salted meat of an offering, or like wine that is used for libations on the altar, it is **forbidden,** as he associated the item of the vow with an item forbidden by means of a vow, i.e., the offering.
+**MISHNA: Unspecified vows** are treated **stringently, but their specification,** if specification is necessary, is treated **leniently. How so?** If one **said: This** item is prohibited **to me like salted meat,** or: This item is prohibited to me **like** the **wine** used for **libations, if he vowed in reference to** meat or libations **of a peace-offering,** i.e., if he claimed that his intention was that the item will be forbidden to him like the salted meat of an offering, or like wine that is used for libations on the altar, it is **forbidden,** as he associated the item of the vow with an item forbidden by means of a vow, i.e., the offering.
 
 
 ###### Nedarim 18b:2
@@ -3929,7 +3929,7 @@ Or one who said: **I am hereby an offering myself [*atzmi*], and** then **said: 
 **גְּמָ׳** הָא גּוּפָא קַשְׁיָא, אָמְרַתְּ: אֵין נִשְׁאָלִין לָהֶן, וַהֲדַר תָּנֵי: אִם נִשְׁאֲלוּ עוֹנְשִׁין אוֹתָן וּמַחְמִירִין עֲלֵיהֶן?
 
 
-**GEMARA:** **This** matter **is itself difficult.** On the one hand, **you said they do not** need to **request** to dissolve **them, and then it is taught** that **if they requested** dissolution, the court **punishes them and treats them stringently,** i.e., the vows took effect and the vows are not dissolved.
+**GEMARA: This** matter **is itself difficult.** On the one hand, **you said they do not** need to **request** to dissolve **them, and then it is taught** that **if they requested** dissolution, the court **punishes them and treats them stringently,** i.e., the vows took effect and the vows are not dissolved.
 
 
 ###### Nedarim 20a:6
@@ -4182,7 +4182,7 @@ The Gemara answers: **That** *baraita* is not referring to a woman who demands i
 **אַרְבָּעָה נְדָרִים** הִתִּירוּ חֲכָמִים: נִדְרֵי זֵרוּזִין, וְנִדְרֵי הֲבַאי, וְנִדְרֵי שְׁגָגוֹת, וְנִדְרֵי אוֹנָסִין. נִדְרֵי זֵרוּזִין כֵּיצַד? הָיָה מוֹכֵר חֵפֶץ, וְאָמַר: ״קֻוֽנָּם שֶׁאֵינִי פּוֹחֵת לְךָ מִן הַסֶּלַע״, וְהַלָּה אוֹמֵר: ״קֻוֽנָּם שֶׁאֵינִי מוֹסִיף לָךְ עַל הַשֶּׁקֶל״,
 
 
-**MISHNA:** **The Sages dissolved four** types of **vows** without the requirement of a request to a halakhic authority: **Vows of exhortation, vows of exaggeration, vows that are unintentional, and vows** whose fulfillment is impeded by **circumstances beyond** one’s **control.** The mishna explains: **Vows of exhortation** are those by which one encourages another using vow terminology that is exaggerated. **How so? One was selling an item and said: I will not lower** the price **for you** to less **than a *sela*,** as **that is *konam*,** forbidden **as if** it were **an offering,** for me. **And the other one,** the buyer, **says: I will not raise** my payment **to you** to **more than a shekel,** as **that is *konam*** for me.
+**MISHNA: The Sages dissolved four** types of **vows** without the requirement of a request to a halakhic authority: **Vows of exhortation, vows of exaggeration, vows that are unintentional, and vows** whose fulfillment is impeded by **circumstances beyond** one’s **control.** The mishna explains: **Vows of exhortation** are those by which one encourages another using vow terminology that is exaggerated. **How so? One was selling an item and said: I will not lower** the price **for you** to less **than a *sela*,** as **that is *konam*,** forbidden **as if** it were **an offering,** for me. **And the other one,** the buyer, **says: I will not raise** my payment **to you** to **more than a shekel,** as **that is *konam*** for me.
 
 
 
@@ -4714,7 +4714,7 @@ The Gemara asks: **And is it dissolved in a case like this,** where the vow was 
 **מַתְנִי׳** רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב אוֹמֵר: אַף הָרוֹצֶה לְהַדִּיר אֶת חֲבֵירוֹ שֶׁיֹּאכַל אֶצְלוֹ, יֹאמַר לוֹ: ״כׇּל נֶדֶר שֶׁאֲנִי עָתִיד לִידּוֹר הוּא בָּטֵל״, וּבִלְבַד שֶׁיְּהֵא זָכוּר בִּשְׁעַת הַנֶּדֶר.
 
 
-**MISHNA:** **Rabbi Eliezer ben Ya’akov says: Even one who wants to take a vow** prohibiting **another** from benefiting from him, but only in order **that he should eat with him,** not intending to take an actual vow, **should say to him** at the outset: **Any vow that I take in the future is void. And** this statement is effective, **provided that he remembers at the time of the vow** that his intent at the beginning of the year was to render it void.
+**MISHNA: Rabbi Eliezer ben Ya’akov says: Even one who wants to take a vow** prohibiting **another** from benefiting from him, but only in order **that he should eat with him,** not intending to take an actual vow, **should say to him** at the outset: **Any vow that I take in the future is void. And** this statement is effective, **provided that he remembers at the time of the vow** that his intent at the beginning of the year was to render it void.
 
 
 ###### Nedarim 23a:9
@@ -4921,7 +4921,7 @@ With regard to the practical conclusion of this dispute, the Gemara asks: **What
 **מַתְנִי׳** נִדְרֵי הֲבַאי, אָמַר: ״קֻוֽנָּם אִם לֹא רָאִיתִי בַּדֶּרֶךְ הַזֶּה כְּעוֹלֵי מִצְרַיִם״, ״אִם לֹא רָאִיתִי נָחָשׁ כְּקוֹרַת בֵּית הַבַּד״.
 
 
-**MISHNA:** **Vows of exaggeration** that the Sages dissolved without a request to a halakhic authority, as described in the first mishna in the chapter, include the following examples. If **one said** concerning a certain item: It is ***konam*** for me **if I did not see on this road** as many people **as those who ascended** from **Egypt,** or if he said: It is *konam* for me **if I did not see a snake** as large **as** the **beam of an olive press,** in these cases the speaker did not intend to vow but used hyperbole to demonstrate a point, and it is understood by others that the expression is not to be taken literally.
+**MISHNA: Vows of exaggeration** that the Sages dissolved without a request to a halakhic authority, as described in the first mishna in the chapter, include the following examples. If **one said** concerning a certain item: It is ***konam*** for me **if I did not see on this road** as many people **as those who ascended** from **Egypt,** or if he said: It is *konam* for me **if I did not see a snake** as large **as** the **beam of an olive press,** in these cases the speaker did not intend to vow but used hyperbole to demonstrate a point, and it is understood by others that the expression is not to be taken literally.
 
 
 ###### Nedarim 24b:4
@@ -4932,7 +4932,7 @@ With regard to the practical conclusion of this dispute, the Gemara asks: **What
 **גְּמָ׳** תָּנָא: נִדְרֵי הֲבַאי — מוּתָּרִין, שָׁבוּעוֹת הֲבַאי — אֲסוּרִין.
 
 
-**GEMARA:** **A Sage taught:** Items rendered forbidden through **vows of exaggeration [*havai*] are permitted;** items rendered forbidden through **oaths of exaggeration are forbidden.** Since oaths are very severe, one does not take an oath unless he intends it seriously. Therefore, it is not viewed as an oath of exaggeration.
+**GEMARA: A Sage taught:** Items rendered forbidden through **vows of exaggeration [*havai*] are permitted;** items rendered forbidden through **oaths of exaggeration are forbidden.** Since oaths are very severe, one does not take an oath unless he intends it seriously. Therefore, it is not viewed as an oath of exaggeration.
 
 
 ###### Nedarim 24b:5
@@ -5180,7 +5180,7 @@ The mishna lists another example of an unintentional vow: **One** who **saw** pe
 **גְּמָ׳** תָּנָא: כְּשֵׁם שֶׁנִּדְרֵי שְׁגָגוֹת מוּתָּרִין, כָּךְ שְׁבוּעוֹת שְׁגָגוֹת מוּתָּרוֹת. הֵיכִי דָּמֵי שְׁבוּעוֹת שְׁגָגוֹת? כְּגוֹן רַב כָּהֲנָא וְרַב אַסִּי, הָדֵין אָמַר: שְׁבוּעֲתָא דְּהָכִי אָמַר רַב, וְהָדֵין אָמַר: שְׁבוּעֲתָא דְּהָכִי אָמַר רַב. דְּכֹל חַד וְחַד אַדַּעְתָּא דְנַפְשֵׁיהּ שַׁפִּיר קָמִישְׁתְּבַע.
 
 
-**GEMARA:** **The Sages taught: Just as vows that are unintentional are dissolved, so too, oaths that are unintentional are dissolved.** The Gemara asks: **What are the circumstances** of **unintentional oaths? For example,** as in the incident of **Rav Kahana and Rav Asi,** who disagreed about a *halakha*. During the dispute **this** one **said:** I take **an oath that Rav said** like **this** opinion that I hold. **And that** one **said:** I take **an oath that Rav said** like **this** opinion that I hold. This is an unintentional oath, **as each one took an oath properly in his own mind** and was sure that he was saying the truth.
+**GEMARA: The Sages taught: Just as vows that are unintentional are dissolved, so too, oaths that are unintentional are dissolved.** The Gemara asks: **What are the circumstances** of **unintentional oaths? For example,** as in the incident of **Rav Kahana and Rav Asi,** who disagreed about a *halakha*. During the dispute **this** one **said:** I take **an oath that Rav said** like **this** opinion that I hold. **And that** one **said:** I take **an oath that Rav said** like **this** opinion that I hold. This is an unintentional oath, **as each one took an oath properly in his own mind** and was sure that he was saying the truth.
 
 
 ###### Nedarim 25b:4
@@ -5577,7 +5577,7 @@ The Gemara concludes: **And the *halakha*** in these cases is as follows: **An *
 **מַתְנִי׳** נוֹדְרִין לֶהָרָגִין וְלֶחָרָמִין וְלַמּוֹכְסִין. שֶׁהִיא תְּרוּמָה, אַף עַל פִּי שֶׁאֵינוֹ תְּרוּמָה. שֶׁהֵן שֶׁל בֵּית הַמֶּלֶךְ, אַף עַל פִּי שֶׁאֵינָן שֶׁל בֵּית הַמֶּלֶךְ. בֵּית שַׁמַּאי אוֹמְרִים: בַּכֹּל נוֹדְרִין,
 
 
-**MISHNA:** **One may take a vow to murderers,** i.e., people suspected of killing others over monetary matters; **or to robbers [*ḥaramin*]; or to tax collectors** who wish to collect tax, **that** the produce in his possession **is *teruma* although it is not *teruma*.** One may also take a vow to them **that** the produce in his possession **belongs to the house of the king, although it does not belong to the house of the king.** One may take a false vow to save himself or his possessions, as a statement of this sort does not have the status of a vow. **Beit Shammai say: One may vow** in such a case, although he has no intention that his words be true, **using every** means of taking a vow or making a prohibition in order to mislead those people,
+**MISHNA: One may take a vow to murderers,** i.e., people suspected of killing others over monetary matters; **or to robbers [*ḥaramin*]; or to tax collectors** who wish to collect tax, **that** the produce in his possession **is *teruma* although it is not *teruma*.** One may also take a vow to them **that** the produce in his possession **belongs to the house of the king, although it does not belong to the house of the king.** One may take a false vow to save himself or his possessions, as a statement of this sort does not have the status of a vow. **Beit Shammai say: One may vow** in such a case, although he has no intention that his words be true, **using every** means of taking a vow or making a prohibition in order to mislead those people,
 
 
 
@@ -6046,7 +6046,7 @@ The Gemara relates: **Rabbi Avin and Rav Yitzḥak, son of Rabbi, sat before Rab
 **מַתְנִי׳** הַנּוֹדֵר מֵרוֹאֵי הַחַמָּה — אָסוּר אַף בַּסּוֹמִין, שֶׁלֹּא נִתְכַּוֵּון זֶה אֶלָּא לְמִי שֶׁהַחַמָּה רוֹאָה אוֹתָן.
 
 
-**MISHNA:** **One who takes a vow** not to derive benefit **from those who see the sun** is **prohibited** from deriving benefit **even from** the **blind,** although they see nothing. This is **because he meant only** to include all **those that the sun sees,** i.e., shines upon with light.
+**MISHNA: One who takes a vow** not to derive benefit **from those who see the sun** is **prohibited** from deriving benefit **even from** the **blind,** although they see nothing. This is **because he meant only** to include all **those that the sun sees,** i.e., shines upon with light.
 
 
 ###### Nedarim 30b:4
@@ -6068,7 +6068,7 @@ The Gemara relates: **Rabbi Avin and Rav Yitzḥak, son of Rabbi, sat before Rab
 **מַתְנִי׳** הַנּוֹדֵר מִשְּׁחוֹרֵי הָרֹאשׁ — אָסוּר בַּקֵּרְחִין, וּבַעֲלִי שֵׂיבוֹת. וּמוּתָּר בַּנָּשִׁים וּבַקְּטַנִּים, שֶׁאֵין נִקְרָאִין ״שְׁחוֹרֵי הָרֹאשׁ״ אֶלָּא אֲנָשִׁים.
 
 
-**MISHNA:** **One who takes a vow** not to derive benefit **from** those that have **dark heads [*sheḥorei harosh*]** is **prohibited** from deriving benefit **from those that are bald,** although they have no hair at all, **and** from the **elderly** who have white hair. This is because the term is not to be understood in its simple meaning but rather in a broader manner. **But** he is **permitted** to derive benefit **from women and from children, because only men are called:** Those with **dark heads.**
+**MISHNA: One who takes a vow** not to derive benefit **from** those that have **dark heads [*sheḥorei harosh*]** is **prohibited** from deriving benefit **from those that are bald,** although they have no hair at all, **and** from the **elderly** who have white hair. This is because the term is not to be understood in its simple meaning but rather in a broader manner. **But** he is **permitted** to derive benefit **from women and from children, because only men are called:** Those with **dark heads.**
 
 
 ###### Nedarim 30b:6
@@ -6079,7 +6079,7 @@ The Gemara relates: **Rabbi Avin and Rav Yitzḥak, son of Rabbi, sat before Rab
 **גְּמָ׳** מַאי טַעְמָא — מִדְּלָא קָאָמַר ״מִבַּעְלֵי שֵׂעָר״.
 
 
-**GEMARA:** **What is the reason** that the term dark heads does not exclude those that are bald? **Because it does not say: From those with hair.**
+**GEMARA: What is the reason** that the term dark heads does not exclude those that are bald? **Because it does not say: From those with hair.**
 
 
 ###### Nedarim 30b:7
@@ -6101,7 +6101,7 @@ The mishna states: **But** he is **permitted** to derive benefit **from women an
 **מַתְנִי׳** הַנּוֹדֵר מִן הַיְּלוּדִים — מוּתָּר בְּנוֹלָדִים. מִן הַנּוֹלָדִים — אָסוּר מִן הַיְּלוּדִים. רַבִּי מֵאִיר מַתִּיר אַף בַּיְּלוּדִים. וַחֲכָמִים אוֹמְרִים: לֹא נִתְכַּוֵּון זֶה אֶלָּא בְּמִי שֶׁדַּרְכּוֹ לְהִוּוֹלֵד.
 
 
-**MISHNA:** **One who takes a vow** not to derive benefit **from those that are born [*yeludim*]** is **permitted** to derive benefit from **those who will be born [*noladim*]** after the time of the vow. But if one takes a vow not to derive benefit **from those who will be born,** he is also **prohibited** from deriving benefit **from those that are** already **born** at the time of the vow. **Rabbi Meir permits** deriving benefit **even from those that are** already **born** at the time of the vow because he holds that the one taking the vow was precise in prohibiting only those that will be born. **And the Rabbis say: He intended** to include with this expression **only one whose nature is to be born.** Therefore, both those who will be born and those who were already born are included in the vow.
+**MISHNA: One who takes a vow** not to derive benefit **from those that are born [*yeludim*]** is **permitted** to derive benefit from **those who will be born [*noladim*]** after the time of the vow. But if one takes a vow not to derive benefit **from those who will be born,** he is also **prohibited** from deriving benefit **from those that are** already **born** at the time of the vow. **Rabbi Meir permits** deriving benefit **even from those that are** already **born** at the time of the vow because he holds that the one taking the vow was precise in prohibiting only those that will be born. **And the Rabbis say: He intended** to include with this expression **only one whose nature is to be born.** Therefore, both those who will be born and those who were already born are included in the vow.
 
 
 ###### Nedarim 30b:9
@@ -6170,7 +6170,7 @@ The mishna states: **And the Rabbis say: He intended** to include with this expr
 **מַתְנִי׳** הַנּוֹדֵר מִשּׁוֹבְתֵי שַׁבָּת — אָסוּר בְּיִשְׂרָאֵל וְאָסוּר בַּכּוּתִים. מֵאוֹכְלֵי שׁוּם — אָסוּר בְּיִשְׂרָאֵל וְאָסוּר בַּכּוּתִים. מֵעוֹלֵי יְרוּשָׁלַיִם — אָסוּר בְּיִשְׂרָאֵל וּמוּתָּר בַּכּוּתִים.
 
 
-**MISHNA:** **One who takes a vow** that deriving benefit **from** those **who rest on Shabbat** is forbidden to him is **prohibited** from deriving benefit **from a Jew, and** he is also **prohibited** from deriving benefit **from Samaritans [*Kutim*]** because they are also Shabbat observers. One who takes a vow that deriving benefit **from those who eat garlic** on Shabbat night is forbidden to him is **prohibited** from deriving benefit **from a Jew, and** he is also **prohibited** from benefiting **from Samaritans.** However, if one takes a vow that deriving benefit **from those who ascend** to **Jerusalem** is forbidden to him, he is **prohibited** from deriving benefit **from a Jew, but** he is **permitted** to benefit **from Samaritans** because they do not ascend to Jerusalem, but rather, to Mount Gerizim.
+**MISHNA: One who takes a vow** that deriving benefit **from** those **who rest on Shabbat** is forbidden to him is **prohibited** from deriving benefit **from a Jew, and** he is also **prohibited** from deriving benefit **from Samaritans [*Kutim*]** because they are also Shabbat observers. One who takes a vow that deriving benefit **from those who eat garlic** on Shabbat night is forbidden to him is **prohibited** from deriving benefit **from a Jew, and** he is also **prohibited** from benefiting **from Samaritans.** However, if one takes a vow that deriving benefit **from those who ascend** to **Jerusalem** is forbidden to him, he is **prohibited** from deriving benefit **from a Jew, but** he is **permitted** to benefit **from Samaritans** because they do not ascend to Jerusalem, but rather, to Mount Gerizim.
 
 
 ###### Nedarim 31a:2
@@ -6269,7 +6269,7 @@ The Gemara asks: **If that is so, say the latter clause** of the mishna: If he t
 **גְּמָ׳** אָמַר שְׁמוּאֵל: הַלּוֹקֵחַ כְּלִי מִן הָאוּמָּן לְבַקְּרוֹ וְנֶאֱנַס בְּיָדוֹ — חַיָּיב. אַלְמָא קָסָבַר הֲנָאַת לוֹקֵחַ הִיא.
 
 
-**GEMARA:** **Shmuel said:** In the case of **one who takes a vessel from a craftsman to examine it, and an accident occurs** to it while it is **in his hand,** e.g. it broke, the one who examined it is **liable** to pay for the damages. Since the one examining the item could have completed the sale at any time, he is treated like a borrower while he examines it, as all the benefit is his. The Gemara comments: **Apparently,** Shmuel **holds** that in every sale **the** primary **benefit** belongs to **the buyer.** The buyer benefits much more than the seller, and therefore he must pay for accidents.
+**GEMARA: Shmuel said:** In the case of **one who takes a vessel from a craftsman to examine it, and an accident occurs** to it while it is **in his hand,** e.g. it broke, the one who examined it is **liable** to pay for the damages. Since the one examining the item could have completed the sale at any time, he is treated like a borrower while he examines it, as all the benefit is his. The Gemara comments: **Apparently,** Shmuel **holds** that in every sale **the** primary **benefit** belongs to **the buyer.** The buyer benefits much more than the seller, and therefore he must pay for accidents.
 
 
 ###### Nedarim 31a:11
@@ -6781,7 +6781,7 @@ The Gemara comments: **And this is as it is written: “And he was priest of God
 **אֵין בֵּין הַמּוּדָּר** הֲנָאָה מֵחֲבֵירוֹ לַמּוּדָּר הֵימֶנּוּ מַאֲכָל אֶלָּא דְּרִיסַת הָרֶגֶל וְכֵלִים שֶׁאֵין עוֹשִׂין בָּהֶם אוֹכֶל נֶפֶשׁ.
 
 
-**MISHNA:** **The difference between one for whom benefit from another is forbidden by vow [*hamuddar hana’a meḥaveiro*] and one for whom** benefit **from his food is forbidden by vow** concerns **only setting foot** on the other person’s property **and** borrowing from that person **utensils that one does not use** in **preparation of food** but for other purposes. Those two benefits are forbidden to the former but permitted to the latter.
+**MISHNA: The difference between one for whom benefit from another is forbidden by vow [*hamuddar hana’a meḥaveiro*] and one for whom** benefit **from his food is forbidden by vow** concerns **only setting foot** on the other person’s property **and** borrowing from that person **utensils that one does not use** in **preparation of food** but for other purposes. Those two benefits are forbidden to the former but permitted to the latter.
 
 
 ###### Nedarim 32b:11
@@ -6803,7 +6803,7 @@ Therefore, with regard to **one for whom** benefit **from another’s food is fo
 **גְּמָ׳** מַאן תְּנָא? אָמַר רַב אַדָּא בַּר אַהֲבָה: רַבִּי אֱלִיעֶזֶר הִיא, דְּתַנְיָא רַבִּי אֱלִיעֶזֶר אוֹמֵר: אֲפִילּוּ וִיתּוּר אָסוּר בְּמוּדַּר הֲנָאָה.
 
 
-**GEMARA:** **Who is the *tanna*** who taught this mishna? **Rav Adda bar Ahava said: It is Rabbi Eliezer, as it is taught** in a *baraita* that **Rabbi Eliezer said: Even overlooking [*vittur*]** a matter for which one is typically indifferent to the actions of others, e.g., people setting foot on one’s property, **is prohibited in** the case of **one prohibited by vow from deriving benefit** from another.
+**GEMARA: Who is the *tanna*** who taught this mishna? **Rav Adda bar Ahava said: It is Rabbi Eliezer, as it is taught** in a *baraita* that **Rabbi Eliezer said: Even overlooking [*vittur*]** a matter for which one is typically indifferent to the actions of others, e.g., people setting foot on one’s property, **is prohibited in** the case of **one prohibited by vow from deriving benefit** from another.
 
 
 ###### Nedarim 32b:13
@@ -6883,7 +6883,7 @@ The Gemara refutes this. **No, actually** the mishna is referring to a case wher
 **מַתְנִי׳** וְכׇל דָּבָר שֶׁאֵין עוֹשִׂין בּוֹ אוֹכֶל נֶפֶשׁ, מָקוֹם שֶׁמַּשְׂכִּירִין כְּיוֹצֵא בָּהֶן — אָסוּר.
 
 
-**MISHNA:** **And** with regard to **any item that one does not use in the preparation of food,** in **a place where one rents** items **of that kind,** that item is **forbidden.** Meaning, one for whom benefit from another is forbidden by vow is prohibited from borrowing this type of item from the one who vowed and imposed the prohibition. This is because one can use the money saved by borrowing the item rather than renting it to purchase food.
+**MISHNA: And** with regard to **any item that one does not use in the preparation of food,** in **a place where one rents** items **of that kind,** that item is **forbidden.** Meaning, one for whom benefit from another is forbidden by vow is prohibited from borrowing this type of item from the one who vowed and imposed the prohibition. This is because one can use the money saved by borrowing the item rather than renting it to purchase food.
 
 
 ###### Nedarim 33a:7
@@ -7239,7 +7239,7 @@ The Gemara comments on this. This dilemma is **like** a dispute between ***tanna
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: הָנֵי כָּהֲנֵי, שְׁלוּחֵי דִידַן הָווּ, אוֹ שְׁלוּחֵי דִשְׁמַיָּא? לְמַאי נָפְקָא מִינַּהּ — לְמוּדָּר הֲנָאָה. אִי אָמְרַתְּ דִּשְׁלוּחֵי דִידַן הָווּ, הָא מְהַנֵּי לֵיהּ וְאָסוּר. וְאִי אָמְרַתְּ שְׁלוּחֵי דִשְׁמַיָּא — שְׁרֵי. מַאי?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: **Are these priests our agents or agents of Heaven** when they perform the Temple service? The Gemara elaborates: **What is the practical difference** whether they are our agents or God’s agents? The Gemara answers: The difference is with regard to **one prohibited by vow from deriving benefit** from another. **If you say that** the priests **are our agents, don’t** the priests provide **benefit** for the one for whom benefit is forbidden by vow, **and** therefore, sacrificing that person’s offering is **prohibited? And if you say that they are agents of Heaven,** it is **permitted. What** is the status of priests?
+**GEMARA: A dilemma was raised before** the Sages: **Are these priests our agents or agents of Heaven** when they perform the Temple service? The Gemara elaborates: **What is the practical difference** whether they are our agents or God’s agents? The Gemara answers: The difference is with regard to **one prohibited by vow from deriving benefit** from another. **If you say that** the priests **are our agents, don’t** the priests provide **benefit** for the one for whom benefit is forbidden by vow, **and** therefore, sacrificing that person’s offering is **prohibited? And if you say that they are agents of Heaven,** it is **permitted. What** is the status of priests?
 
 
 ###### Nedarim 35b:3
@@ -7936,7 +7936,7 @@ Moses was **wealthy,** as it is written: **“Hew for you”** (Exodus 34:1), fr
 **מַתְנִי׳** וְזָן אֶת אִשְׁתּוֹ וְאֶת בָּנָיו, אַף עַל פִּי שֶׁהוּא חַיָּיב בִּמְזוֹנוֹתָן. וְלֹא יָזוּן אֶת בְּהֶמְתּוֹ, בֵּין טְמֵאָה בֵּין טְהוֹרָה. רַבִּי אֱלִיעֶזֶר אוֹמֵר: זָן אֶת הַטְּמֵאָה, וְאֵינוֹ זָן אֶת הַטְּהוֹרָה. אָמְרוּ לוֹ: מָה בֵּין טְמֵאָה לִטְהוֹרָה? אָמַר לְהוּ: שֶׁהַטְּהוֹרָה נַפְשָׁהּ לַשָּׁמַיִם וְגוּפָהּ שֶׁלּוֹ, וּטְמֵאָה
 
 
-**MISHNA:** **And** with regard to one for whom benefit from another is forbidden by vow, that other person **may feed** his **wife and children, although** the one who is bound by the vow **is obligated in their support** and benefits when another supports them. **And he may not feed his animal, whether** it is **a kosher** animal or **whether** it is **a non-kosher** animal. **Rabbi Eliezer says: He may feed the non-kosher** animal, **and he may not feed the kosher** animal. The Rabbis **said to him: What is** the difference **between kosher and non-kosher** animals in this respect? Rabbi Eliezer **said to them: The kosher** animal’s **being** belongs **to Heaven, and** the animal’s **body is** the property of its owner, as he can eat it. Therefore, the owner benefits directly when another feeds his animal. **And a non-kosher** animal,
+**MISHNA: And** with regard to one for whom benefit from another is forbidden by vow, that other person **may feed** his **wife and children, although** the one who is bound by the vow **is obligated in their support** and benefits when another supports them. **And he may not feed his animal, whether** it is **a kosher** animal or **whether** it is **a non-kosher** animal. **Rabbi Eliezer says: He may feed the non-kosher** animal, **and he may not feed the kosher** animal. The Rabbis **said to him: What is** the difference **between kosher and non-kosher** animals in this respect? Rabbi Eliezer **said to them: The kosher** animal’s **being** belongs **to Heaven, and** the animal’s **body is** the property of its owner, as he can eat it. Therefore, the owner benefits directly when another feeds his animal. **And a non-kosher** animal,
 
 
 
@@ -7961,7 +7961,7 @@ both **its being and its body** belong **to Heaven,** as it is prohibited for it
 **גְּמָ׳** אָמַר רַב יִצְחָק בַּר חֲנַנְיָה אָמַר רַב הוּנָא: הַמּוּדָּר הֲנָאָה מֵחֲבֵירוֹ — מוּתָּר לְהַשִּׂיא לוֹ בִּתּוֹ. הָוֵי בַּהּ רַבִּי זֵירָא: בְּמַאי עָסְקִינַן? אִילֵימָא בְּשֶׁנִּכְסֵי אֲבִי כַלָּה אֲסוּרִין עַל הֶחָתָן, הֲרֵי מוֹסֵר לוֹ שִׁפְחָה לְשַׁמְּשׁוֹ!
 
 
-**GEMARA:** **Rav Yitzḥak bar Ḥananya said** that **Rav Huna said:** In the case of **one for whom benefit from another is forbidden by vow, he is permitted to marry his daughter to him. Rabbi Zeira discussed it: With what** case **are we dealing? If we say** that it is a case where **the property of the father of the bride is forbidden to the groom,** this cannot be, as when one marries his daughter to the groom, **he provides him a maidservant to serve him** and thereby benefits him.
+**GEMARA: Rav Yitzḥak bar Ḥananya said** that **Rav Huna said:** In the case of **one for whom benefit from another is forbidden by vow, he is permitted to marry his daughter to him. Rabbi Zeira discussed it: With what** case **are we dealing? If we say** that it is a case where **the property of the father of the bride is forbidden to the groom,** this cannot be, as when one marries his daughter to the groom, **he provides him a maidservant to serve him** and thereby benefits him.
 
 
 ###### Nedarim 38b:3
@@ -8041,7 +8041,7 @@ Similarly, **Rabbi Ya’akov said:** If **one vows** that benefit **from** him i
 **גְּמָ׳** בְּמַאי עָסְקִינַן? אִי בְּשֶׁנִּכְסֵי מְבַקֵּר אֲסוּרִין עַל חוֹלֶה — אֲפִילּוּ יוֹשֵׁב נָמֵי? אִי בְּשֶׁנִּכְסֵי חוֹלֶה אֲסוּרִין עַל הַמְבַקֵּר — אֲפִילּוּ עוֹמֵד נָמֵי לָא! אָמַר שְׁמוּאֵל: לְעוֹלָם בְּשֶׁנִּכְסֵי מְבַקֵּר אֲסוּרִין עַל הַחוֹלֶה, וּבִמְקוֹם שֶׁנּוֹטְלִין שָׂכָר עַל הַיְּשִׁיבָה, וְאֵין נוֹטְלִין שָׂכָר עַל הָעֲמִידָה.
 
 
-**GEMARA:** **With what are we dealing? If** it is a case **where the property of the visitor is forbidden to the ill person, even** if he is **sitting,** this should **also** be permitted. **If** it is a case **where the property of the ill person is forbidden to the visitor, even** if he is **standing,** it should **also not** be permitted, as one derives benefit from entering the house. **Shmuel said: Actually,** it is a case **where the property of the visitor is forbidden to the ill person, and** it is **in a place where one takes payment for** visiting and **sitting** with an ill person **and one does not take payment for** visiting and **standing** with an ill person. Therefore, by sitting with the ill person the visitor provides him forbidden benefit by sparing him the expense of hiring another person to sit with him.
+**GEMARA: With what are we dealing? If** it is a case **where the property of the visitor is forbidden to the ill person, even** if he is **sitting,** this should **also** be permitted. **If** it is a case **where the property of the ill person is forbidden to the visitor, even** if he is **standing,** it should **also not** be permitted, as one derives benefit from entering the house. **Shmuel said: Actually,** it is a case **where the property of the visitor is forbidden to the ill person, and** it is **in a place where one takes payment for** visiting and **sitting** with an ill person **and one does not take payment for** visiting and **standing** with an ill person. Therefore, by sitting with the ill person the visitor provides him forbidden benefit by sparing him the expense of hiring another person to sit with him.
 
 
 ###### Nedarim 39a:2
@@ -8639,7 +8639,7 @@ The Gemara answers: **It is due to** that **which Rav Yehuda said, as Rav Yehuda
 **מַתְנִי׳** וְרוֹחֵץ עִמּוֹ בְּאַמְבָּטִי גְּדוֹלָה, אֲבָל לֹא בִּקְטַנָּה. וְיָשֵׁן עִמּוֹ בַּמִּטָּה.
 
 
-**MISHNA:** **And** with regard to another person who is prohibited from deriving benefit from him, **one may bathe with him in a large bath [*ambati*],** in which his presence does not affect the other person. **However,** he may **not** bathe with him **in a small** bath, as his presence moderates the temperature of water if it is too hot or too cold, thereby benefiting the other person. **And he may sleep with him in** one **bed.**
+**MISHNA: And** with regard to another person who is prohibited from deriving benefit from him, **one may bathe with him in a large bath [*ambati*],** in which his presence does not affect the other person. **However,** he may **not** bathe with him **in a small** bath, as his presence moderates the temperature of water if it is too hot or too cold, thereby benefiting the other person. **And he may sleep with him in** one **bed.**
 
 
 ###### Nedarim 41b:6
@@ -8661,7 +8661,7 @@ The Gemara answers: **It is due to** that **which Rav Yehuda said, as Rav Yehuda
 **גְּמָ׳** תַּנְיָא: לֹא יִרְחַץ עִמּוֹ בְּאַמְבָּטִי, וְלֹא יִשַׁן עִמּוֹ בַּמִּטָּה, בֵּין גְּדוֹלָה בֵּין קְטַנָּה, דִּבְרֵי רַבִּי מֵאִיר. רַבִּי יְהוּדָה אוֹמֵר: גְּדוֹלָה בִּימוֹת הַגְּשָׁמִים, וּקְטַנָּה בִּימוֹת הַחַמָּה — מוּתָּר. רוֹחֵץ עִמּוֹ בְּאַמְבָּטִי גְּדוֹלָה, וּמַזִּיעַ עִמּוֹ בִּקְטַנָּה. אֲבָל מֵיסֵב עִמּוֹ עַל הַמִּטָּה וְאוֹכֵל עִמּוֹ עַל הַשּׁוּלְחָן, אֲבָל לֹא מִן הַתַּמְחוּי. אֲבָל אוֹכֵל הוּא מִן הַתַּמְחוּי הַחוֹזֵר. אָמַר רַבִּי יוֹסֵי בַּר חֲנִינָא: מִן הַתַּמְחוּי הַחוֹזֵר לְבַעַל הַבַּיִת.
 
 
-**GEMARA:** **It is taught** in a *baraita*: **One may neither bathe with him in a bath nor sleep with him in a bed,** and there is no difference **whether** it is a **large** bed or **whether** it is a **small** bed; this is **the statement of Rabbi Meir. Rabbi Yehuda says:** It is **permitted** for him to sleep with him in a **large** bed **during the rainy season and a small** bed **during the days of summer,** as no benefit is derived. **He may bathe with him in a large bath and sweat with him in a small one,** as his presence provides no benefit for the other. However, **he may recline with him on a divan, and he may eat with him at** the same **table but not from a** common **platter. However, he may eat with him from a platter that returns. Rabbi Yosei bar Ḥanina said:** That means **a platter that returns to the host.**
+**GEMARA: It is taught** in a *baraita*: **One may neither bathe with him in a bath nor sleep with him in a bed,** and there is no difference **whether** it is a **large** bed or **whether** it is a **small** bed; this is **the statement of Rabbi Meir. Rabbi Yehuda says:** It is **permitted** for him to sleep with him in a **large** bed **during the rainy season and a small** bed **during the days of summer,** as no benefit is derived. **He may bathe with him in a large bath and sweat with him in a small one,** as his presence provides no benefit for the other. However, **he may recline with him on a divan, and he may eat with him at** the same **table but not from a** common **platter. However, he may eat with him from a platter that returns. Rabbi Yosei bar Ḥanina said:** That means **a platter that returns to the host.**
 
 
 ###### Nedarim 41b:8
@@ -8672,7 +8672,7 @@ The Gemara answers: **It is due to** that **which Rav Yehuda said, as Rav Yehuda
 **מַתְנִי׳** לֹא יֹאכַל עִמּוֹ מִן הָאֵבוּס שֶׁלִּפְנֵי הַפּוֹעֲלִים, וְלֹא יַעֲשֶׂה עִמּוֹ בָּאוּמָן, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: עוֹשֶׂה וְהוּא בָּרָחוֹק מִמֶּנּוּ.
 
 
-**MISHNA:** **One may neither eat with him from the large vessel** of food placed **before the laborers, nor may he work with him in** the same **row in a vineyard;** this is **the statement of Rabbi Meir. And the Rabbis say: He may work** in the same row with him provided that **he is at a distance from him.** If he is close, the other would derive forbidden benefit from him.
+**MISHNA: One may neither eat with him from the large vessel** of food placed **before the laborers, nor may he work with him in** the same **row in a vineyard;** this is **the statement of Rabbi Meir. And the Rabbis say: He may work** in the same row with him provided that **he is at a distance from him.** If he is close, the other would derive forbidden benefit from him.
 
 
 ###### Nedarim 41b:9
@@ -8857,7 +8857,7 @@ We learned in the mishna: **And during the Sabbatical Year he may not enter his 
 **גְּמָ׳** בִּשְׁלָמָא לֹא יַלְוֶנּוּ — דְּקָא מַהֲנֵי לֵיהּ. אֶלָּא לָא יִלְוֶה הֵימֶנּוּ, מַאי קָא מַהֲנֵי לֵיהּ? וּבִשְׁלָמָא לֹא יִלְוֶה הֵימֶנּוּ וְלֹא יִקַּח הֵימֶנּוּ — דְּקָמִיתְהֲנֵי מִינֵּיהּ, אֶלָּא לֹא יִשְׁאַל הֵימֶנּוּ, מַאי קָא מִיתְהֲנֵי מִינֵּיהּ!
 
 
-**GEMARA:** **Granted** that the person from whom benefit is forbidden **may not lend** money **to** the person for whom benefit is forbidden, **as he** thereby **benefits him. However,** with regard to the fact that the former **may not borrow** money **from** the latter, in **what** way **does he benefit him** by borrowing his money? **And** it could even be said, **granted** that **he may neither borrow** money **from him nor purchase** an item **from him, as one benefits** in lending money by preserving the value of that money in case the coins deteriorate, and in selling by ridding oneself an item that is difficult to sell. **However,** with regard to the fact that the person from whom benefit is forbidden **may not borrow** an item **from** the person for whom benefit is forbidden, in **what** way **does** the lender **benefit from him?** The borrower returns the same item to the lender.
+**GEMARA: Granted** that the person from whom benefit is forbidden **may not lend** money **to** the person for whom benefit is forbidden, **as he** thereby **benefits him. However,** with regard to the fact that the former **may not borrow** money **from** the latter, in **what** way **does he benefit him** by borrowing his money? **And** it could even be said, **granted** that **he may neither borrow** money **from him nor purchase** an item **from him, as one benefits** in lending money by preserving the value of that money in case the coins deteriorate, and in selling by ridding oneself an item that is difficult to sell. **However,** with regard to the fact that the person from whom benefit is forbidden **may not borrow** an item **from** the person for whom benefit is forbidden, in **what** way **does** the lender **benefit from him?** The borrower returns the same item to the lender.
 
 
 ###### Nedarim 43a:2
@@ -8879,7 +8879,7 @@ We learned in the mishna: **And during the Sabbatical Year he may not enter his 
 **מַתְנִי׳** אָמַר לוֹ: ״הַשְׁאִילֵנִי פָּרָתְךָ״. אָמַר לוֹ: אֵינָהּ פְּנוּיָה. אָמַר: ״קֻוֽנָּם שָׂדִי שֶׁאֲנִי חוֹרֵשׁ בָּהּ לְעוֹלָם״. אִם הָיָה דַּרְכּוֹ לַחְרוֹשׁ — הוּא אָסוּר, וְכׇל אָדָם מוּתָּרִים. וְאִם אֵין דַּרְכּוֹ לַחְרוֹשׁ — הוּא וְכׇל אָדָם אֲסוּרִין.
 
 
-**MISHNA:** **One said to** another: **Lend me your cow.** The other person **said to him:** My cow **is not available.** The one seeking to borrow the cow responded angrily: **Plowing my field with** this cow **is *konam* forever. If it was his** typical **manner to plow** the field himself, then it is **prohibited** for **him** to plow his field with that cow **but** it is **permitted** for **every** other **person. If it is not his** typical **manner to plow** the field himself, and he has others plow for him, it is **prohibited** for **him and** for **every** other **person** to plow his field with that cow, because his intent was to render benefit from plowing with this cow forbidden.
+**MISHNA: One said to** another: **Lend me your cow.** The other person **said to him:** My cow **is not available.** The one seeking to borrow the cow responded angrily: **Plowing my field with** this cow **is *konam* forever. If it was his** typical **manner to plow** the field himself, then it is **prohibited** for **him** to plow his field with that cow **but** it is **permitted** for **every** other **person. If it is not his** typical **manner to plow** the field himself, and he has others plow for him, it is **prohibited** for **him and** for **every** other **person** to plow his field with that cow, because his intent was to render benefit from plowing with this cow forbidden.
 
 
 ###### Nedarim 43a:4
@@ -9166,7 +9166,7 @@ The Gemara answers that Reish Lakish could have **said to you:** Although **when
 **הַשּׁוּתָּפִין** שֶׁנָּדְרוּ הֲנָאָה זֶה מִזֶּה — אֲסוּרִין לִיכָּנֵס לֶחָצֵר. רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב אוֹמֵר: זֶה נִכְנָס לְתוֹךְ שֶׁלּוֹ, וְזֶה נִכְנָס לְתוֹךְ שֶׁלּוֹ.
 
 
-**MISHNA:** **Partners who vowed** not to derive **benefit from one another are prohibited from entering into a courtyard** that they jointly own, since each one has a portion in it and benefits from the share owned by the other, thereby leading to a violation of the vow. **Rabbi Eliezer ben Ya’akov says:** It is permitted for both to use the courtyard, as it can be said that since each has a portion in the courtyard; **this one enters into his own** portion **and that one enters into his own** portion.
+**MISHNA: Partners who vowed** not to derive **benefit from one another are prohibited from entering into a courtyard** that they jointly own, since each one has a portion in it and benefits from the share owned by the other, thereby leading to a violation of the vow. **Rabbi Eliezer ben Ya’akov says:** It is permitted for both to use the courtyard, as it can be said that since each has a portion in the courtyard; **this one enters into his own** portion **and that one enters into his own** portion.
 
 
 
@@ -9235,7 +9235,7 @@ With regard to one **who says to another: Entering your house is *konam* for me,
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: בְּנָדְרוּ פְּלִיגִי, הִדִּירוּ זֶה אֶת זֶה מַאי? מִי אָמְרִינַן: בְּנָדְרוּ הוּא דִּפְלִיגִי, אֲבָל בְּהִדִּירוּ זֶה אֶת זֶה — מוֹדוּ לֵיהּ רַבָּנַן לְרַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב דְּכִי אֲנוּסִין דָּמוּ. אוֹ דִילְמָא: אֲפִילּוּ בְּהִדִּירוּ זֶה אֶת זֶה פְּלִיגִי רַבָּנַן?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: In the mishna, the Rabbis and Rabbi Eliezer ben Ya’akov **disagree** with regard to the permissibility of entering a jointly owned courtyard **where** the partners **vowed** not to derive benefit from one another. However, if they instead **vowed to prohibit one another** from deriving benefit from them and their property, **what** is the *halakha*? **Do we say that they disagree where** the partners **each vowed** not to benefit from the other, **but where they** each **vowed to prohibit one another** from deriving benefit from them, **the Rabbis concede to Rabbi Eliezer ben Ya’akov, as they are** each **considered to be** forbidden **due to circumstances beyond their control? Or perhaps the Rabbis disagree even in** a case where **each vowed to prohibit one another** from deriving benefit?
+**GEMARA: A dilemma was raised before** the Sages: In the mishna, the Rabbis and Rabbi Eliezer ben Ya’akov **disagree** with regard to the permissibility of entering a jointly owned courtyard **where** the partners **vowed** not to derive benefit from one another. However, if they instead **vowed to prohibit one another** from deriving benefit from them and their property, **what** is the *halakha*? **Do we say that they disagree where** the partners **each vowed** not to benefit from the other, **but where they** each **vowed to prohibit one another** from deriving benefit from them, **the Rabbis concede to Rabbi Eliezer ben Ya’akov, as they are** each **considered to be** forbidden **due to circumstances beyond their control? Or perhaps the Rabbis disagree even in** a case where **each vowed to prohibit one another** from deriving benefit?
 
 
 ###### Nedarim 46a:7
@@ -9657,7 +9657,7 @@ The Gemara recounts: **Sometimes** when Rav Naḥman was asked this question **h
 **גְּמָ׳** תַּנְיָא: רַבִּי יֹאשִׁיָּה אוֹסֵר, וְאַף עַל פִּי שֶׁאֵין רְאָיָה לְדָבָר — זֵכֶר לַדָּבָר, שֶׁנֶּאֱמַר: ״וַיְבַשְּׁלוּ אֶת הַפֶּסַח בָּאֵשׁ כַּמִּשְׁפָּט״.
 
 
-**GEMARA:** **It is taught** in a *baraita*: In the case of one who vowed that cooked foods are forbidden to him, **Rabbi Yoshiya** maintains that he is **prohibited** from eating roasted foods. **And although there is no** biblical **proof of the matter, there is an allusion to the matter, as it is stated: “And they cooked the Paschal offering with fire according to the ordinance”** (II Chronicles 35:13). Since the Paschal offering must be roasted, it is evident that roasting can also be referred to as cooking.
+**GEMARA: It is taught** in a *baraita*: In the case of one who vowed that cooked foods are forbidden to him, **Rabbi Yoshiya** maintains that he is **prohibited** from eating roasted foods. **And although there is no** biblical **proof of the matter, there is an allusion to the matter, as it is stated: “And they cooked the Paschal offering with fire according to the ordinance”** (II Chronicles 35:13). Since the Paschal offering must be roasted, it is evident that roasting can also be referred to as cooking.
 
 
 ###### Nedarim 49a:3
@@ -10230,7 +10230,7 @@ In **what** other context is **ben Elasa** mentioned? He is mentioned in a *bara
 **גְּמָ׳** תַּנְיָא: הַנּוֹדֵר מִן הַיּוֹרֵד לִקְדֵרָה — אָסוּר בַּיּוֹרֵד לְאִלְפָּס, שֶׁכְּבָר יָרַד לִקְדֵרָה קוֹדֶם שֶׁיּוֹרַד לְאִלְפָּס. מִן הַיּוֹרֵד לְאִלְפָּס — מוּתָּר בְּיוֹרֵד לִקְדֵרָה. מִן הַנַּעֲשֶׂה בִּקְדֵרָה — מוּתָּר בְּנַעֲשֶׂה בְּאִלְפָּס. מִן הַנַּעֲשֶׂה בְּאִלְפָּס — מוּתָּר בְּנַעֲשֶׂה בִּקְדֵרָה.
 
 
-**GEMARA:** **It is taught** in a *baraita*: **One who vows** that **that which enters into a dish** is forbidden **to** him is also **prohibited from** eating **that which enters a stewpot, as it has already entered into a dish before it enters into the stewpot.** Food would be cooked in a dish and then it would be cooked some more in a stewpot. However, if one **vowed that that which enters into the stewpot** is forbidden to him, he is **permitted to** eat from **that which enters into a dish,** i.e., food that is cooked only in a regular dish. If one **vows** that **that which is cooked in a dish** is forbidden to him, he is **permitted to** eat **that which is cooked in a stewpot,** as he referred only to foods whose main preparation is in a dish. Similarly, if one **vows** that **that which is cooked in a stewpot** is forbidden to him, he is **permitted to** eat **that which is cooked in a dish.**
+**GEMARA: It is taught** in a *baraita*: **One who vows** that **that which enters into a dish** is forbidden **to** him is also **prohibited from** eating **that which enters a stewpot, as it has already entered into a dish before it enters into the stewpot.** Food would be cooked in a dish and then it would be cooked some more in a stewpot. However, if one **vowed that that which enters into the stewpot** is forbidden to him, he is **permitted to** eat from **that which enters into a dish,** i.e., food that is cooked only in a regular dish. If one **vows** that **that which is cooked in a dish** is forbidden to him, he is **permitted to** eat **that which is cooked in a stewpot,** as he referred only to foods whose main preparation is in a dish. Similarly, if one **vows** that **that which is cooked in a stewpot** is forbidden to him, he is **permitted to** eat **that which is cooked in a dish.**
 
 
 ###### Nedarim 51a:12
@@ -10266,7 +10266,7 @@ In **what** other context is **ben Elasa** mentioned? He is mentioned in a *bara
 **גְּמָ׳** אֲמַר לֵיהּ רַב אַחָא בְּרֵיהּ דְּרַב אַוְיָא לְרַב אָשֵׁי: אָמַר ״דִּכְבִישׁ״, מַאי? ״דִּשְׁלִיק״, מַאי? ״דִּצְלִי״, מַאי? ״דִּמְלִיחַ״, מַאי? הֵיכֵין מַשְׁמַע? תִּיבְּעֵי.
 
 
-**GEMARA:** **Rav Aḥa, son of Rav Avya, said to Rav Ashi:** If one **said:** That **which is pickled** is forbidden to me, **what** is the *halakha*? If one said: That **which is boiled** is forbidden to me, **what** is the *halakha*? If one said: That **which is roasted** is forbidden to me, **what** is the *halakha*? If one said: That **which is salted** is forbidden to me, **what** is the *halakha*? **What** do these expressions **indicate?** Do they refer to specific foods or to all foods prepared in these ways? **The dilemma remains** unresolved.
+**GEMARA: Rav Aḥa, son of Rav Avya, said to Rav Ashi:** If one **said:** That **which is pickled** is forbidden to me, **what** is the *halakha*? If one said: That **which is boiled** is forbidden to me, **what** is the *halakha*? If one said: That **which is roasted** is forbidden to me, **what** is the *halakha*? If one said: That **which is salted** is forbidden to me, **what** is the *halakha*? **What** do these expressions **indicate?** Do they refer to specific foods or to all foods prepared in these ways? **The dilemma remains** unresolved.
 
 
 ###### Nedarim 51b:3
@@ -10299,7 +10299,7 @@ If one says: **Fish** or **fishes** are *konam* for me, and for **that** reason 
 **גְּמָ׳** תַּנְיָא, רַבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר אוֹמֵר: ״דָּג שֶׁאֲנִי טוֹעֵם״ — אָסוּר בִּגְדוֹלִים, וּמוּתָּר בִּקְטַנִּים. ״דָּגָה שֶׁאֲנִי טוֹעֵם״ — אָסוּר בִּקְטַנִּים וּמוּתָּר בִּגְדוֹלִים. ״דָּג דָּגָה שֶׁאֲנִי טוֹעֵם״ — אָסוּר בֵּין בִּגְדוֹלִים בֵּין בִּקְטַנִּים.
 
 
-**GEMARA:** **It is taught** in a *baraita* that **Rabbi Shimon ben Elazar says:** If one says: **Fish [*dag***] is *konam* for me, and for **that** reason **I** will not **taste** it, he **is prohibited from** eating **large** fish **and permitted to** eat **small** fish. If one says: **Fish [*daga*]** is *konam* for me, and for **that** reason **I** will not **taste** it, he is prohibited **from** eating **small** fish **and permitted to eat large ones,** as this term is commonly used with regard to small fish. If one says: **Fish [*dag*]** or **fish [*daga***] are *konam* for me, and for **that** reason **I** will not **taste** them, **he is prohibited from** eating **both large and small** fish.
+**GEMARA: It is taught** in a *baraita* that **Rabbi Shimon ben Elazar says:** If one says: **Fish [*dag***] is *konam* for me, and for **that** reason **I** will not **taste** it, he **is prohibited from** eating **large** fish **and permitted to** eat **small** fish. If one says: **Fish [*daga*]** is *konam* for me, and for **that** reason **I** will not **taste** it, he is prohibited **from** eating **small** fish **and permitted to eat large ones,** as this term is commonly used with regard to small fish. If one says: **Fish [*dag*]** or **fish [*daga***] are *konam* for me, and for **that** reason **I** will not **taste** them, **he is prohibited from** eating **both large and small** fish.
 
 
 ###### Nedarim 51b:6
@@ -10343,7 +10343,7 @@ The mishna teaches that **one who vows** that ***tzaḥana*** is forbidden **to*
 **מַתְנִי׳** הַנּוֹדֵר מִן הֶחָלָב — מוּתָּר בַּקּוֹם, וְרַבִּי יוֹסֵי אוֹסֵר. מִן הַקּוֹם — מוּתָּר בֶּחָלָב. אַבָּא שָׁאוּל אוֹמֵר: הַנּוֹדֵר מִן הַגְּבִינָה — אָסוּר בָּהּ, בֵּין מְלוּחָה וּטְפֵלָה. הַנּוֹדֵר מִן הַבָּשָׂר —
 
 
-**MISHNA:** **One who vows** that **milk** is forbidden **to** him **is permitted to** partake of **whey [*kum*],** the liquid that separates from milk when it is made into cheese. **But Rabbi Yosei prohibits** him from partaking of whey. If one vows that **whey** is forbidden **to** him, **he is permitted to** partake of **milk. Abba Shaul says: One who vows** that **cheese** is forbidden **to** him **is prohibited** from eating **it whether** it is **salted or unsalted. One who vows** that **meat** is forbidden **to** him
+**MISHNA: One who vows** that **milk** is forbidden **to** him **is permitted to** partake of **whey [*kum*],** the liquid that separates from milk when it is made into cheese. **But Rabbi Yosei prohibits** him from partaking of whey. If one vows that **whey** is forbidden **to** him, **he is permitted to** partake of **milk. Abba Shaul says: One who vows** that **cheese** is forbidden **to** him **is prohibited** from eating **it whether** it is **salted or unsalted. One who vows** that **meat** is forbidden **to** him
 
 
 
@@ -10437,7 +10437,7 @@ The Gemara answers: This is **not difficult.** The opinion of this **Sage** is *
 **מַתְנִי׳** הַנּוֹדֵר מִן הָעֲנָבִים — מוּתָּר בְּיַיִן. מִן הַזֵּיתִים — מוּתָּר בְּשֶׁמֶן. אָמַר ״קֻוֽנָּם זֵיתִים וַעֲנָבִים אֵלּוּ שֶׁאֵינִי טוֹעֵם״ — אָסוּר בָּהֶן וּבְיוֹצֵא מֵהֶן.
 
 
-**MISHNA:** **One who vows** that **grapes** are forbidden **to** him is **permitted to** partake of **wine.** One who vows that **olives** are forbidden **to** him **is permitted to** partake of **oil.** However, if one **said: Olives and grapes are *konam*** for me, and for **that** reason **I will not taste these** items, he is **prohibited** from tasting **them and** the wine and oil **that emerge from them.**
+**MISHNA: One who vows** that **grapes** are forbidden **to** him is **permitted to** partake of **wine.** One who vows that **olives** are forbidden **to** him **is permitted to** partake of **oil.** However, if one **said: Olives and grapes are *konam*** for me, and for **that** reason **I will not taste these** items, he is **prohibited** from tasting **them and** the wine and oil **that emerge from them.**
 
 
 ###### Nedarim 52b:6
@@ -10550,7 +10550,7 @@ The Gemara reinterprets the dilemma: **We do not raise the dilemma with regard t
 **מַתְנִי׳** הַנּוֹדֵר מִן הַתְּמָרִים — מוּתָּר בִּדְבַשׁ תְּמָרִים. מִסִּתְוָנִיּוֹת — מוּתָּר בְּחוֹמֶץ סִתְוָנִיּוֹת. רַבִּי יְהוּדָה בֶּן בְּתֵירָא אוֹמֵר: כׇּל שֶׁשֵּׁם תּוֹלַדְתּוֹ קְרוּיָה עָלָיו, וְנוֹדֵר הֵימֶנּוּ — אָסוּר בַּיּוֹצֵא הֵימֶנּוּ, וַחֲכָמִים מַתִּירִים.
 
 
-**MISHNA:** **One who vows** that **dates** are forbidden **to** him **is permitted to** eat **date honey.** One who vows that **late grapes** are forbidden **to** him **is permitted to** eat **vinegar of late grapes. Rabbi Yehuda ben Beteira says:** In the case of **any** food **that the name of its derivative is called after its** name, i.e., the liquid that emerges from it bears its name, e.g., date honey or vinegar of late grapes, **and one vows** that the item itself, e.g., the grape, is forbidden to him, he is also **prohibited from** consuming the liquid **that emerges from it. But the Rabbis permit** this.
+**MISHNA: One who vows** that **dates** are forbidden **to** him **is permitted to** eat **date honey.** One who vows that **late grapes** are forbidden **to** him **is permitted to** eat **vinegar of late grapes. Rabbi Yehuda ben Beteira says:** In the case of **any** food **that the name of its derivative is called after its** name, i.e., the liquid that emerges from it bears its name, e.g., date honey or vinegar of late grapes, **and one vows** that the item itself, e.g., the grape, is forbidden to him, he is also **prohibited from** consuming the liquid **that emerges from it. But the Rabbis permit** this.
 
 
 ###### Nedarim 53a:2
@@ -10594,7 +10594,7 @@ The *baraita* continues: Conversely, with regard to **anything that is not commo
 **מַתְנִי׳** הַנּוֹדֵר מִן הַיַּיִן — מוּתָּר בְּיֵין תַּפּוּחִים. מִן הַשֶּׁמֶן — מוּתָּר בְּשֶׁמֶן שׁוּמְשְׁמִין. מִן הַדְּבַשׁ — מוּתָּר בִּדְבַשׁ תְּמָרִים.
 
 
-**MISHNA:** **One who vows** that **wine** is forbidden **to** him **is permitted** to partake of **apple wine,** i.e., cider, as the unspecified term wine refers only to grape wine. One who vows that **oil is** forbidden **to** him is **permitted** to partake of **sesame oil,** as the unspecified term oil refers only to olive oil. One who vows that **honey** is forbidden to him is **permitted** to eat **date honey,** as the unspecified term honey refers only to bee honey.
+**MISHNA: One who vows** that **wine** is forbidden **to** him **is permitted** to partake of **apple wine,** i.e., cider, as the unspecified term wine refers only to grape wine. One who vows that **oil is** forbidden **to** him is **permitted** to partake of **sesame oil,** as the unspecified term oil refers only to olive oil. One who vows that **honey** is forbidden to him is **permitted** to eat **date honey,** as the unspecified term honey refers only to bee honey.
 
 
 ###### Nedarim 53a:6
@@ -10616,7 +10616,7 @@ One who vows that **vinegar** is forbidden to him is **permitted** to partake of
 **גְּמָ׳** תַּנְיָא: הַנּוֹדֵר מִן הַשֶּׁמֶן, בְּאֶרֶץ יִשְׂרָאֵל — מוּתָּר בְּשֶׁמֶן שׁוּמְשְׁמִין, וְאָסוּר בְּשֶׁמֶן זַיִת. וּבְבָבֶל — אָסוּר בְּשֶׁמֶן שׁוּמְשְׁמִין, וּמוּתָּר בְּשֶׁמֶן זַיִת. מָקוֹם שֶׁמִּסְתַּפְּקִין מִזֶּה וּמִזֶּה — אָסוּר בָּזֶה וּבָזֶה.
 
 
-**GEMARA:** **It is taught** in a *baraita*: With regard to **one who vows** that **oil** is forbidden **to** him, if he is **in Eretz Yisrael** he is **permitted to** eat **sesame oil and** is **prohibited from** eating **olive oil,** as in Eretz Yisrael the unspecified term oil refers to olive oil. **And** if he took the vow **in Babylonia, sesame oil** is **forbidden** to him, as oil in Babylonia was generally made from sesame seeds, **and** it is **permitted** for him **to** eat **olive oil,** which was rarely used there. If he takes the vow in **a locale where** people **use** both **this** type of oil **and that** type, **he is prohibited from** eating both **this** type **and that.**
+**GEMARA: It is taught** in a *baraita*: With regard to **one who vows** that **oil** is forbidden **to** him, if he is **in Eretz Yisrael** he is **permitted to** eat **sesame oil and** is **prohibited from** eating **olive oil,** as in Eretz Yisrael the unspecified term oil refers to olive oil. **And** if he took the vow **in Babylonia, sesame oil** is **forbidden** to him, as oil in Babylonia was generally made from sesame seeds, **and** it is **permitted** for him **to** eat **olive oil,** which was rarely used there. If he takes the vow in **a locale where** people **use** both **this** type of oil **and that** type, **he is prohibited from** eating both **this** type **and that.**
 
 
 ###### Nedarim 53a:8
@@ -10718,7 +10718,7 @@ If one says: ***Ḥitta*,** wheat in singular form, or ***ḥittim*,** wheat in 
 **גְּמָ׳** תַּנְיָא רַבִּי שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: ״חִטָּה שֶׁאֲנִי טוֹעֵם״ — אָסוּר לֶאֱפוֹת וּמוּתָּר לָכוֹס. ״חִטִּים שֶׁאֲנִי טוֹעֵם״ — אָסוּר לָכוֹס וּמוּתָּר לֶאֱפוֹת. ״חִטָּה חִטִּין שֶׁאֲנִי טוֹעֵם״ — אָסוּר בֵּין לָכוֹס בֵּין לֶאֱפוֹת.
 
 
-**GEMARA:** **It is taught** in a *baraita* that **Rabbi Shimon ben Gamliel says** that if one vows: ***Ḥitta*** is *konam* for me, and for **that** reason **I** will not **taste** it, he is **prohibited from** eating **baked** wheat, i.e., baked wheat bread, **but** he is **permitted to chew** wheat grains. If one says: ***Ḥittim*** are *konam* for me, and for **that** reason **I** will not **taste** them, he is **prohibited from chewing** wheat grains **but** is **permitted to bake** them, as this term is referring to grains of wheat. If one says: ***Ḥitta*** or ***ḥittin*** are *konam* for me, and for **that** reason **I** will not **taste** them ,he is **prohibited both from chewing** wheat grains and **from baking** wheat bread.
+**GEMARA: It is taught** in a *baraita* that **Rabbi Shimon ben Gamliel says** that if one vows: ***Ḥitta*** is *konam* for me, and for **that** reason **I** will not **taste** it, he is **prohibited from** eating **baked** wheat, i.e., baked wheat bread, **but** he is **permitted to chew** wheat grains. If one says: ***Ḥittim*** are *konam* for me, and for **that** reason **I** will not **taste** them, he is **prohibited from chewing** wheat grains **but** is **permitted to bake** them, as this term is referring to grains of wheat. If one says: ***Ḥitta*** or ***ḥittin*** are *konam* for me, and for **that** reason **I** will not **taste** them ,he is **prohibited both from chewing** wheat grains and **from baking** wheat bread.
 
 
 ###### Nedarim 53b:8
@@ -11068,7 +11068,7 @@ For **one who vows** that **produce of the land** is forbidden **to** him, it **
 **גְּמָ׳** תַּנְיָא: הַנּוֹדֵר מִן הַכְּסוּת — מוּתָּר בְּשַׂק וּבִירִיעָה וּבַחֲמִילָה, וְאָסוּר בְּפוּנְדָּא וּבִפְסִקְיָא וּבִסְקוּרְטְיָא וּבְקָטָבֻלְיָא וְאַנְפִּלְיָא וּפְלִינְיָא וּמִכְנָסַיִם וְכוֹבַע. מַאי ״אִיסְקוּרְטֵי״? אָמַר רַבָּה בַּר חָנָה: כִּיתּוּנָא דְצַלָּא.
 
 
-**GEMARA:** **It is taught** in a *baraita*: For **one who vows** that a **garment** is forbidden **to** him, it **is permitted to** wear **sackcloth, and to** wear **a sheet and to** wear **a coarse curtain, and** it **is prohibited** for him **to** wear **a money belt [*punda*], or to** wear **a sash [*pesakiyya*], or to** wear **a *sekurtiyya*, or to** wear **a leather spread [*katavliyya*], or to** wear **a leather sock [*anpilya*] or to** wear **a leather apron [*pelinya*], and trousers, and a hat.** The Gemara asks: **What is** the meaning of ***iskurtei*,** mentioned in the *baraita* as *sekurtiyya*? **Rabba bar Ḥana said:** It means **a tanner’s apron.**
+**GEMARA: It is taught** in a *baraita*: For **one who vows** that a **garment** is forbidden **to** him, it **is permitted to** wear **sackcloth, and to** wear **a sheet and to** wear **a coarse curtain, and** it **is prohibited** for him **to** wear **a money belt [*punda*], or to** wear **a sash [*pesakiyya*], or to** wear **a *sekurtiyya*, or to** wear **a leather spread [*katavliyya*], or to** wear **a leather sock [*anpilya*] or to** wear **a leather apron [*pelinya*], and trousers, and a hat.** The Gemara asks: **What is** the meaning of ***iskurtei*,** mentioned in the *baraita* as *sekurtiyya*? **Rabba bar Ḥana said:** It means **a tanner’s apron.**
 
 
 ###### Nedarim 55b:8
@@ -12306,7 +12306,7 @@ If one takes a vow **until the rains,** or **until there are rains,** the vow re
 **גְּמָ׳** תַּנְיָא: הַנּוֹדֵר ״עַד הַקַּיִץ״ בַּגָּלִיל, וְיָרַד לָעֲמָקִים, אַף עַל פִּי שֶׁהִגִּיעַ הַקַּיִץ בָּעֲמָקִים — אָסוּר עַד שֶׁיַּגִּיעַ הַקַּיִץ בַּגָּלִיל.
 
 
-**GEMARA:** **It is taught** in a *baraita*: With regard to **one who vows until the summer in the Galilee and** subsequently **descends to the valleys, even if the summer** season **has** already **arrived in the valleys,** the subject of his vow remains **forbidden** to him **until summer arrives in the Galilee,** in accordance with the mishna’s ruling that the duration of a vow is in accordance with the place where it was made.
+**GEMARA: It is taught** in a *baraita*: With regard to **one who vows until the summer in the Galilee and** subsequently **descends to the valleys, even if the summer** season **has** already **arrived in the valleys,** the subject of his vow remains **forbidden** to him **until summer arrives in the Galilee,** in accordance with the mishna’s ruling that the duration of a vow is in accordance with the place where it was made.
 
 
 ###### Nedarim 62b:8
@@ -12455,7 +12455,7 @@ The Gemara analyzes this *baraita*: Does the latter clause prove **by inference 
 **מַתְנִי׳** רַבִּי יְהוּדָה אוֹמֵר: ״קֻוֽנָּם יַיִן שֶׁאֵינִי טוֹעֵם עַד שֶׁיְּהֵא הַפֶּסַח״ — לֹא נִתְכַּוֵּון זֶה אֶלָּא עַד לֵיל הַפֶּסַח, עַד שָׁעָה שֶׁדֶּרֶךְ בְּנֵי אָדָם לִשְׁתּוֹת יַיִן.
 
 
-**MISHNA:** **Rabbi Yehuda says:** In the case of one who says: **Wine is *konam*** for me, and for **that** reason **I will not taste** it **until it will be Passover,** it is understood that **this** individual **intended** for his vow to apply **only until the night of Passover,** i.e., **until the time when it is customary for people to drink wine** in order to fulfill the mitzva of drinking the four cups, but he did not intend to prevent himself from being able to fulfill this mitzva.
+**MISHNA: Rabbi Yehuda says:** In the case of one who says: **Wine is *konam*** for me, and for **that** reason **I will not taste** it **until it will be Passover,** it is understood that **this** individual **intended** for his vow to apply **only until the night of Passover,** i.e., **until the time when it is customary for people to drink wine** in order to fulfill the mitzva of drinking the four cups, but he did not intend to prevent himself from being able to fulfill this mitzva.
 
 
 ###### Nedarim 63b:4
@@ -12532,7 +12532,7 @@ Similarly, if one **was urging another** to **eat with him,** and the latter **s
 **רַבִּי אֱלִיעֶזֶר אוֹמֵר**: פּוֹתְחִין לְאָדָם בִּכְבוֹד אָבִיו וְאִמּוֹ, וַחֲכָמִים אוֹסְרִין.
 
 
-**MISHNA:** **Rabbi Eliezer says:** When halakhic authorities are approached with regard to the dissolution of a vow, they **may broach** dissolution **with a person** who took a vow **by** raising the issue of how taking the vow ultimately degraded **the honor of his father and mother,** asking him the following: Had you known that your parents would experience public shame due to your lax attitude toward your vow, would you still have taken the vow? **But the Rabbis** disagree with Rabbi Eliezer and **prohibit** broaching dissolution of a vow with this particular question.
+**MISHNA: Rabbi Eliezer says:** When halakhic authorities are approached with regard to the dissolution of a vow, they **may broach** dissolution **with a person** who took a vow **by** raising the issue of how taking the vow ultimately degraded **the honor of his father and mother,** asking him the following: Had you known that your parents would experience public shame due to your lax attitude toward your vow, would you still have taken the vow? **But the Rabbis** disagree with Rabbi Eliezer and **prohibit** broaching dissolution of a vow with this particular question.
 
 
 ###### Nedarim 64a:2
@@ -12739,7 +12739,7 @@ The Gemara cites another proof that one may dissolve such a vow or oath only in 
 **מַתְנִי׳** וְעוֹד אָמַר רַבִּי מֵאִיר: פּוֹתְחִין לוֹ מִן הַכָּתוּב שֶׁבַּתּוֹרָה, וְאוֹמְרִין לוֹ: אִילּוּ הָיִיתָ יוֹדֵעַ שֶׁאַתָּה עוֹבֵר עַל ״לֹא תִקֹּם״, וְעַל ״לֹא תִטֹּר״, וְעַל ״לֹא תִשְׂנָא אֶת אָחִיךָ בִּלְבָבֶךָ״, ״וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ״, ״וְחֵי אָחִיךָ עִמָּךְ״, שֶׁהוּא עָנִי וְאֵין אַתָּה יָכוֹל לְפַרְנָסוֹ. אָמַר: אִילּוּ הָיִיתִי יוֹדֵעַ שֶׁהוּא כֵּן, לֹא הָיִיתִי נוֹדֵר — הֲרֵי זֶה מוּתָּר.
 
 
-**MISHNA:** **And Rabbi Meir further said:** The halakhic authorities **may broach** dissolution **with him from that which is written in the Torah, and** they **may say to him: Had you known that** through your vow **you are transgressing** the prohibition **“you shall not take vengeance”** (Leviticus 19:18) **and** the prohibition **“nor bear any grudge”** (Leviticus 19:18), **and** the prohibition **“you shall not hate your brother in your heart”** (Leviticus 19:17), and **“you shall love your neighbor as yourself”** (Leviticus 19:18), as well as **“and your brother** should **live with you”** (Leviticus 25:36), **as he,** the one prohibited by the vow, **is poor and** now **you are not able to provide him** with a livelihood due to your vow, would you have vowed in that case? If **he said** in reply: **Had I known that it is so,** that my vow involved all these prohibitions, **I would not have vowed; it is dissolved.**
+**MISHNA: And Rabbi Meir further said:** The halakhic authorities **may broach** dissolution **with him from that which is written in the Torah, and** they **may say to him: Had you known that** through your vow **you are transgressing** the prohibition **“you shall not take vengeance”** (Leviticus 19:18) **and** the prohibition **“nor bear any grudge”** (Leviticus 19:18), **and** the prohibition **“you shall not hate your brother in your heart”** (Leviticus 19:17), and **“you shall love your neighbor as yourself”** (Leviticus 19:18), as well as **“and your brother** should **live with you”** (Leviticus 25:36), **as he,** the one prohibited by the vow, **is poor and** now **you are not able to provide him** with a livelihood due to your vow, would you have vowed in that case? If **he said** in reply: **Had I known that it is so,** that my vow involved all these prohibitions, **I would not have vowed; it is dissolved.**
 
 
 ###### Nedarim 65b:3
@@ -12750,7 +12750,7 @@ The Gemara cites another proof that one may dissolve such a vow or oath only in 
 **גְּמָ׳** אָמַר לְהוּ רַב הוּנָא בַּר רַב קַטִּינָא לְרַבָּנַן: נֵימָא, כֹּל דְּמִעֲנֵי לָאו עֲלַי נָפֵיל. מַאי דְּמָטֵי לִי לְפַרְנְסוֹ — בַּהֲדֵי כּוּלֵּי עָלְמָא מְפַרְנַסְנָא לֵיהּ. אָמְרִי לֵיהּ: אֲנִי אוֹמֵר כׇּל הַנּוֹפֵל, אֵינוֹ נוֹפֵל לִידֵי גַבַּאי תְּחִלָּה.
 
 
-**GEMARA:** **Rav Huna bar Rav Ketina said to the Sages:** But **let** the one who stated the vow **say** with regard to the last claim: **All who become poor do not fall upon me;** it is not my responsibility to provide for this specific poor person. **What is placed upon me to provide for him together with everyone else, I will provide** to **him** when I give money to those collecting for the communal charity fund. **They said to him: I say** that **anyone who falls** into poverty and requires assistance **does not fall into the hands of the** charity **collector first.** Rather, his descent begins when he encounters hard times, and it is at this stage that he may require individual, direct support to prevent him from plunging into a state of absolute poverty.
+**GEMARA: Rav Huna bar Rav Ketina said to the Sages:** But **let** the one who stated the vow **say** with regard to the last claim: **All who become poor do not fall upon me;** it is not my responsibility to provide for this specific poor person. **What is placed upon me to provide for him together with everyone else, I will provide** to **him** when I give money to those collecting for the communal charity fund. **They said to him: I say** that **anyone who falls** into poverty and requires assistance **does not fall into the hands of the** charity **collector first.** Rather, his descent begins when he encounters hard times, and it is at this stage that he may require individual, direct support to prevent him from plunging into a state of absolute poverty.
 
 
 ###### Nedarim 65b:4
@@ -13522,7 +13522,7 @@ The Gemara cites a mishna (*Nazir* 20b) to resolve this last question: **Come** 
 **גְּמָ׳** מַאי טַעְמָא — דְּאָמַר קְרָא ״בִּנְעֻרֶיהָ בֵּית אָבִיהָ״.
 
 
-**GEMARA:** **What is the reason,** i.e., what is the source for the fact that the authority over the young woman’s vows does not revert to the husband if her father dies? The source is **that the verse states: “Being in her youth, in her father’s house”** (Numbers 30:17). As long as she is a young woman “in her youth,” she is considered to be “in her father’s house” and under his jurisdiction, even if she is betrothed. Even if her father passes away, she is still considered to be in his house, and her betrothed does not assume authority over her vows.
+**GEMARA: What is the reason,** i.e., what is the source for the fact that the authority over the young woman’s vows does not revert to the husband if her father dies? The source is **that the verse states: “Being in her youth, in her father’s house”** (Numbers 30:17). As long as she is a young woman “in her youth,” she is considered to be “in her father’s house” and under his jurisdiction, even if she is betrothed. Even if her father passes away, she is still considered to be in his house, and her betrothed does not assume authority over her vows.
 
 
 ###### Nedarim 70a:8
@@ -13660,7 +13660,7 @@ Alternatively, **if you wish, say** that the mishna that begins: **A grown woman
 **גְּמָ׳** מְנָלַן דְּאָרוּס אַחֲרוֹן מֵיפֵר נְדָרִים שֶׁנִּרְאוּ לְאָרוּס רִאשׁוֹן? אָמַר שְׁמוּאֵל, אָמַר קְרָא: ״וְאִם הָיוֹ תִהְיֶה לְאִישׁ וּנְדָרֶיהָ עָלֶיהָ״. נְדָרִים שֶׁהָיוּ עָלֶיהָ כְּבָר. דִּלְמָא הָנֵי מִילֵּי שֶׁלֹּא נִרְאוּ לְאָרוּס רִאשׁוֹן, אֲבָל נְדָרִים שֶׁנִּרְאוּ לְאָרוּס רִאשׁוֹן — לָא מָצֵי מֵיפַר אָרוּס אַחֲרוֹן!
 
 
-**GEMARA:** **From where do we** derive **that** her **final betrothed can nullify** her **vows that were disclosed to the first betrothed? Shmuel said** that **the verse states: “And if she be to a husband and her vows are upon** her…and he nullifies her vow” (Numbers 30:7–9), indicating that he can nullify **vows that were upon her already.** The Gemara asks: **Perhaps this statement applies** only to vows **that were not discerned by the first betrothed, but vows that were discerned by the first betrothed,** the **final betrothed cannot nullify.**
+**GEMARA: From where do we** derive **that** her **final betrothed can nullify** her **vows that were disclosed to the first betrothed? Shmuel said** that **the verse states: “And if she be to a husband and her vows are upon** her…and he nullifies her vow” (Numbers 30:7–9), indicating that he can nullify **vows that were upon her already.** The Gemara asks: **Perhaps this statement applies** only to vows **that were not discerned by the first betrothed, but vows that were discerned by the first betrothed,** the **final betrothed cannot nullify.**
 
 
 ###### Nedarim 71a:3
@@ -13834,7 +13834,7 @@ The Gemara rejects this proof: **Say** that **here,** i.e., in the mishna cited,
 **מַתְנִי׳** דֶּרֶךְ תַּלְמִידֵי חֲכָמִים, עַד שֶׁלֹּא הָיְתָה בִּתּוֹ יוֹצְאָה מֵאֶצְלוֹ, אוֹמֵר לָהּ: כׇּל נְדָרִים שֶׁנָּדַרְתְּ בְּתוֹךְ בֵּיתִי — הֲרֵי הֵן מוּפָרִין. וְכֵן הַבַּעַל, עַד שֶׁלֹּא תִּכָּנֵס לִרְשׁוּתוֹ, אוֹמֵר לָהּ: כׇּל נְדָרִים שֶׁנָּדַרְתְּ עַד שֶׁלֹּא תִּכָּנְסִי לִרְשׁוּתִי — הֲרֵי הֵן מוּפָרִין. שֶׁמִּשֶּׁתִּכָּנֵס לִרְשׁוּתוֹ — אֵינוֹ יָכוֹל לְהָפֵר.
 
 
-**MISHNA:** **The practice of Torah scholars** is to ensure that a woman about to be married should not be encumbered by any vows. A father, **before his daughter would leave him** through marriage, **would say to her: All vows that you vowed in my house are hereby nullified. And similarly, the husband, before she would enter his jurisdiction,** i.e., while they were still betrothed, **would say to her: All vows that you vowed before you entered my jurisdiction are hereby nullified.** This was necessary **because once she enters his jurisdiction he cannot nullify** the vows she made before that.
+**MISHNA: The practice of Torah scholars** is to ensure that a woman about to be married should not be encumbered by any vows. A father, **before his daughter would leave him** through marriage, **would say to her: All vows that you vowed in my house are hereby nullified. And similarly, the husband, before she would enter his jurisdiction,** i.e., while they were still betrothed, **would say to her: All vows that you vowed before you entered my jurisdiction are hereby nullified.** This was necessary **because once she enters his jurisdiction he cannot nullify** the vows she made before that.
 
 
 ###### Nedarim 72b:2
@@ -13845,7 +13845,7 @@ The Gemara rejects this proof: **Say** that **here,** i.e., in the mishna cited,
 **גְּמָ׳** בָּעֵי רָמֵי בַּר חָמָא: בַּעַל, מַהוּ שֶׁיָּפֵר בְּלֹא שְׁמִיעָה? ״וְשָׁמַע אִישָׁהּ״ דַּוְקָא הוּא, אוֹ לָאו דַּוְקָא הוּא?
 
 
-**GEMARA:** **Rami bar Ḥama asks:** Concerning **a husband, what is** the *halakha* **with regard** to his **nullifying** a vow **without hearing** it? In other words, can a husband state a general nullification of his wife’s vows without being aware of any particular vow? When the verse states: **“And her husband hears** it, on the day that he hears it, and holds his peace at her, then her vows shall be ratified” (Numbers 30:8), **is** that referring **specifically** to a situation where he actually heard of a vow, and only then he can nullify it? **Or is** it **not specifically** referring to such a situation, and the mention of hearing is merely because the ordinary situation is that the husband nullifies a vow once he hears it?
+**GEMARA: Rami bar Ḥama asks:** Concerning **a husband, what is** the *halakha* **with regard** to his **nullifying** a vow **without hearing** it? In other words, can a husband state a general nullification of his wife’s vows without being aware of any particular vow? When the verse states: **“And her husband hears** it, on the day that he hears it, and holds his peace at her, then her vows shall be ratified” (Numbers 30:8), **is** that referring **specifically** to a situation where he actually heard of a vow, and only then he can nullify it? **Or is** it **not specifically** referring to such a situation, and the mention of hearing is merely because the ordinary situation is that the husband nullifies a vow once he hears it?
 
 
 ###### Nedarim 72b:3
@@ -14038,7 +14038,7 @@ The Gemara rejects this conclusion as well: **Here too,** it is a case **in whic
 **גְּמָ׳** אָמַר רַבָּה: רַבִּי אֱלִיעֶזֶר וּמִשְׁנָה רִאשׁוֹנָה אָמְרוּ דָּבָר אֶחָד. דִּתְנַן: נוֹתְנִין לַבְּתוּלָה שְׁנֵים עָשָׂר חֹדֶשׁ לְפַרְנֵס עַצְמָהּ. הִגִּיעַ שְׁנֵים עָשָׂר חֹדֶשׁ — אוֹכֶלֶת מִשֶּׁלּוֹ, וְאוֹכֶלֶת בִּתְרוּמָה. אֲבָל הַיָּבָם אֵינוֹ מַאֲכִיל בִּתְרוּמָה.
 
 
-**GEMARA:** **Rabba says: Rabbi Eliezer and the initial** version of the **mishna said the same thing, as we learned** in a mishna (*Ketubot* 57a): **A virgin is given twelve months** from the time of her betrothal **to prepare herself,** i.e., to prepare her trousseau. If the end of the **twelve-month** period **arrived,** even if he has not married her, she **partakes of his food,** i.e., he is obligated to provide for her. **And** if she was betrothed to a priest, **she partakes of *teruma*** like a priest’s wife. **However, a man,** i.e., a priest, **whose married brother died childless [*yavam*], does not enable** the woman awaiting levirate marriage to him **to partake of *teruma*** until they are actually married.
+**GEMARA: Rabba says: Rabbi Eliezer and the initial** version of the **mishna said the same thing, as we learned** in a mishna (*Ketubot* 57a): **A virgin is given twelve months** from the time of her betrothal **to prepare herself,** i.e., to prepare her trousseau. If the end of the **twelve-month** period **arrived,** even if he has not married her, she **partakes of his food,** i.e., he is obligated to provide for her. **And** if she was betrothed to a priest, **she partakes of *teruma*** like a priest’s wife. **However, a man,** i.e., a priest, **whose married brother died childless [*yavam*], does not enable** the woman awaiting levirate marriage to him **to partake of *teruma*** until they are actually married.
 
 
 ###### Nedarim 73b:3
@@ -14333,7 +14333,7 @@ The Gemara then asks with regard to the *baraita* itself. **What** is the meanin
 **מַתְנִי׳** הָאוֹמֵר לְאִשְׁתּוֹ ״כׇּל הַנְּדָרִים שֶׁתִּדּוֹרִי מִכָּאן עַד שֶׁאָבֹא מִמָּקוֹם פְּלוֹנִי הֲרֵי הֵן קַיָּימִין״ — לֹא אָמַר כְּלוּם. ״הֲרֵי הֵן מוּפָרִין״ — רַבִּי אֱלִיעֶזֶר אֹמֵר: מוּפָר, וַחֲכָמִים אוֹמְרִים: אֵינוֹ מוּפָר. אָמַר רַבִּי אֱלִיעֶזֶר: אִם הֵפֵר נְדָרִים שֶׁבָּאוּ לִכְלַל אִיסּוּר — לֹא יָפֵר נְדָרִים שֶׁלֹּא בָּאוּ לִכְלַל אִיסּוּר?!
 
 
-**MISHNA:** **One who says to his wife: All vows that you will vow from now until I arrive from such and such a place are hereby ratified, has not said anything,** i.e., the vows are not ratified. However, if he states that all vows that she will take until then **are hereby nullified, Rabbi Eliezer said:** They are **nullified, while the Rabbis say:** They are **not nullified. Rabbi Eliezer said** in explanation: **If one can nullify vows that have reached the status of a prohibition,** i.e., that have already taken effect, **shall he not** be able to **nullify vows that have not reached the status of a prohibition?**
+**MISHNA: One who says to his wife: All vows that you will vow from now until I arrive from such and such a place are hereby ratified, has not said anything,** i.e., the vows are not ratified. However, if he states that all vows that she will take until then **are hereby nullified, Rabbi Eliezer said:** They are **nullified, while the Rabbis say:** They are **not nullified. Rabbi Eliezer said** in explanation: **If one can nullify vows that have reached the status of a prohibition,** i.e., that have already taken effect, **shall he not** be able to **nullify vows that have not reached the status of a prohibition?**
 
 
 ###### Nedarim 75a:6
@@ -14355,7 +14355,7 @@ The Rabbis **said to him** in response: The verse **states:** “Every vow, and 
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: לְרַבִּי אֱלִיעֶזֶר מֵיחָל חָלִין וּבָטְלִין, אוֹ דִלְמָא לָא חָלִין כְּלָל? לְמַאי נָפְקָא מִינַּהּ,
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: **According to Rabbi Eliezer,** do the vows that the husband nullifies in advance **take effect** momentarily **and are** then **canceled** immediately after? **Or perhaps they do not take effect at all.** The Gemara inquires: **In what** case is there **a difference** between these possibilities?
+**GEMARA: A dilemma was raised before** the Sages: **According to Rabbi Eliezer,** do the vows that the husband nullifies in advance **take effect** momentarily **and are** then **canceled** immediately after? **Or perhaps they do not take effect at all.** The Gemara inquires: **In what** case is there **a difference** between these possibilities?
 
 
 
@@ -14529,7 +14529,7 @@ The Gemara answers: **Yes, generally they do teach** *halakhot* based upon an **
 **גְּמָ׳** תַּנְיָא: הֲפָרַת נְדָרִים כׇּל הַיּוֹם. רַבִּי יוֹסֵי בְּרַבִּי יְהוּדָה וְרַבִּי אֶלְעָזָר בְּרַבִּי שִׁמְעוֹן אָמְרוּ: מֵעֵת לְעֵת. מַאי טַעְמָא דְּתַנָּא קַמָּא, אָמַר קְרָא: ״בְּיוֹם שׇׁמְעוֹ״.
 
 
-**GEMARA:** **It is taught** in a *baraita*: The **nullification of vows** can be performed **all day** on the day on which the vow was heard. **Rabbi Yosei, son of Rabbi Yehuda, and Rabbi Elazar, son of Rabbi Shimon, said:** A vow can be nullified **for** a twenty-four-hour **period** from the time it was heard. The Gemara asks: **What is the reason for the** opinion of the **first *tanna*?** The Gemara answers: Since **the verse states:** “But if her husband make them null and void **on the day that he hears them”** (Numbers 30:13), he derives that the husband can nullify his wife’s vow only until the end of the day on which he hears the vow.
+**GEMARA: It is taught** in a *baraita*: The **nullification of vows** can be performed **all day** on the day on which the vow was heard. **Rabbi Yosei, son of Rabbi Yehuda, and Rabbi Elazar, son of Rabbi Shimon, said:** A vow can be nullified **for** a twenty-four-hour **period** from the time it was heard. The Gemara asks: **What is the reason for the** opinion of the **first *tanna*?** The Gemara answers: Since **the verse states:** “But if her husband make them null and void **on the day that he hears them”** (Numbers 30:13), he derives that the husband can nullify his wife’s vow only until the end of the day on which he hears the vow.
 
 
 ###### Nedarim 76b:5
@@ -15113,7 +15113,7 @@ Rav Ashi asks rhetorically: **But why** may he not nullify according to Rabbi Me
 **וְאֵלּוּ נְדָרִים** שֶׁהוּא מֵפֵר: דְּבָרִים שֶׁיֵּשׁ בָּהֶן עִנּוּי נֶפֶשׁ: ״אִם אֶרְחַץ״ וְ״אִם לֹא אֶרְחַץ״, ״אִם אֶתְקַשֵּׁט״ וְ״אִם לֹא אֶתְקַשֵּׁט״.
 
 
-**MISHNA:** **And these are** the **vows that he,** the husband or father, **can nullify:** The first category consists of **matters that involve affliction** for the woman who took the vow. For example, if a woman vowed: **If I bathe, or: If I do not bathe;** if she vowed: **If I adorn myself [*etkashet*], or: If I do not adorn myself.**
+**MISHNA: And these are** the **vows that he,** the husband or father, **can nullify:** The first category consists of **matters that involve affliction** for the woman who took the vow. For example, if a woman vowed: **If I bathe, or: If I do not bathe;** if she vowed: **If I adorn myself [*etkashet*], or: If I do not adorn myself.**
 
 
 
@@ -16106,7 +16106,7 @@ The Gemara counters this argument: **But if** the **benefit of discretion is not
 **גְּמָ׳** אָמַר שְׁמוּאֵל: הֲלָכָה כְּרַבִּי יוֹחָנָן בֶּן נוּרִי. לְמֵימְרָא דְּקָסָבַר שְׁמוּאֵל אָדָם מַקְדִּישׁ דָּבָר שֶׁלֹּא בָּא לְעוֹלָם? וּרְמִינְהִי: הַמַּקְדִּישׁ מַעֲשֵׂה יְדֵי אִשְׁתּוֹ —
 
 
-**GEMARA:** **Shmuel said: The *halakha* is in accordance with** the opinion of **Rabbi Yoḥanan ben Nuri.** The Gemara asks: **Is this to say that Shmuel maintains** that **a person can consecrate an entity that has not** yet **come into the world?** According to Rabbi Yoḥanan ben Nuri, her vow is valid with respect to things she will do after her divorce, even though at present she is not divorced and she has not yet produced anything. **And** the Gemara **raises a contradiction** from a mishna (*Ketubot* 58b): If **one consecrates his wife’s earnings,**
+**GEMARA: Shmuel said: The *halakha* is in accordance with** the opinion of **Rabbi Yoḥanan ben Nuri.** The Gemara asks: **Is this to say that Shmuel maintains** that **a person can consecrate an entity that has not** yet **come into the world?** According to Rabbi Yoḥanan ben Nuri, her vow is valid with respect to things she will do after her divorce, even though at present she is not divorced and she has not yet produced anything. **And** the Gemara **raises a contradiction** from a mishna (*Ketubot* 58b): If **one consecrates his wife’s earnings,**
 
 
 
@@ -16415,7 +16415,7 @@ The Gemara concludes: **And the *halakha*** is: The legal status of a pause or r
 **גְּמָ׳** מַנִּי מַתְנִיתִין? רַבִּי יִשְׁמָעֵאל, דְּתַנְיָא: ״אִישָׁהּ יְקִימֶנּוּ וְאִישָׁהּ יְפֵרֶנּוּ״, אָמְרָה ״קֻוֽנָּם תְּאֵנִים וַעֲנָבִים אֵלּוּ שֶׁאֲנִי טוֹעֶמֶת״, קִיֵּים לִתְאֵנִים — כּוּלּוֹ קַיָּים,
 
 
-**GEMARA:** **Whose** opinion is expressed in **the mishna?** The Gemara answers: It follows the opinion of **Rabbi Yishmael, as it is taught** in a *baraita*: The verse concerning vows that states: **“Her husband may uphold it, or her husband may nullify it”** (Numbers 30:14), may be expounded as follows. If a woman **said: Tasting these figs and grapes is *konam* for me,** and her husband **upheld** her vow **with regard to figs, the entire** vow **is upheld.**
+**GEMARA: Whose** opinion is expressed in **the mishna?** The Gemara answers: It follows the opinion of **Rabbi Yishmael, as it is taught** in a *baraita*: The verse concerning vows that states: **“Her husband may uphold it, or her husband may nullify it”** (Numbers 30:14), may be expounded as follows. If a woman **said: Tasting these figs and grapes is *konam* for me,** and her husband **upheld** her vow **with regard to figs, the entire** vow **is upheld.**
 
 
 
@@ -16520,7 +16520,7 @@ By contrast, **Rabbi Meir maintains: It is written** in that same section: “On
 **גְּמָ׳** אָמַר רַב: לֹא שָׁנוּ אֶלָּא דְּאָמַר לַהּ ״מָה שֶׁאַתְּ נוֹשֵׂאת וְנוֹתֶנֶת בְּפִיךְ״, אֲבָל אָמַר ״מַה שֶּׁתִּרְצִי עֲשִׂי״, קְנָה יָתְהוֹן בַּעַל. וּשְׁמוּאֵל אוֹמֵר: אֲפִילּוּ אָמַר ״מַה שֶּׁתִּרְצִי עֲשִׂי״ — לָא קְנָה יָתְהוֹן בַּעַל. מַתְקֵיף לַהּ רַבִּי זֵירָא:
 
 
-**GEMARA:** **Rav said** that **they taught** this *halakha* **only** in a case **where he** actually **said to her: That which you pick up and place in your mouth** is yours. **But** if **he said: Do as you please** with the money, his stipulation is of no effect, and **the husband acquires** the money. **And Shmuel says** that **even** if **he said: Do as you please** with the money, **the husband does not acquire it. Rabbi Zeira objects to this** statement of Rav:
+**GEMARA: Rav said** that **they taught** this *halakha* **only** in a case **where he** actually **said to her: That which you pick up and place in your mouth** is yours. **But** if **he said: Do as you please** with the money, his stipulation is of no effect, and **the husband acquires** the money. **And Shmuel says** that **even** if **he said: Do as you please** with the money, **the husband does not acquire it. Rabbi Zeira objects to this** statement of Rav:
 
 
 
@@ -16625,7 +16625,7 @@ If **she took a vow while she was under the jurisdiction of** her **husband, he 
 **גְּמָ׳** תַּנְיָא: אַלְמָנָה וּגְרוּשָׁה שֶׁאָמְרָה ״הֲרֵינִי נְזִירָה לִכְשֶׁאִנָּשֵׂא״ וְנִשֵּׂאת, רַבִּי יִשְׁמָעֵאל אוֹמֵר: יָפֵר, וְרַבִּי עֲקִיבָא אוֹמֵר: לֹא יָפֵר. וְסִימָנָא: יְלֵלִי. אֵשֶׁת אִישׁ שֶׁאָמְרָה ״הֲרֵינִי נְזִירָה לִכְשֶׁאֶתְגָּרֵשׁ״ וְנִתְגָּרְשָׁה, רַבִּי יִשְׁמָעֵאל אוֹמֵר: לֹא יָפֵר, וְרַבִּי עֲקִיבָא אוֹמֵר: יָפֵר.
 
 
-**GEMARA:** **It is taught** in a *baraita*: With regard to **a widow or a divorcée who said: I am hereby a nazirite for when I will get married, and she was married, Rabbi Yishmael says** her husband **can nullify** her vow, **whereas Rabbi Akiva says he cannot nullify** it. **And the mnemonic** device for the opinions of Rabbi Yishmael and Rabbi Akiva with regard to this *halakha* and the following one is the Hebrew acronym ***yod*, *lamed*, *lamed*, *yod*:** *Yafer*, *lo yafer*; *lo yafer*, *yafer*, i.e., he can nullify, he cannot nullify; he cannot nullify, he can nullify. As for **a married woman who said** while she was married: **I am hereby a nazirite for when I will get divorced, and she was divorced, Rabbi Yishmael says** her husband **cannot nullify** her vow, **whereas Rabbi Akiva says** he **can nullify** it.
+**GEMARA: It is taught** in a *baraita*: With regard to **a widow or a divorcée who said: I am hereby a nazirite for when I will get married, and she was married, Rabbi Yishmael says** her husband **can nullify** her vow, **whereas Rabbi Akiva says he cannot nullify** it. **And the mnemonic** device for the opinions of Rabbi Yishmael and Rabbi Akiva with regard to this *halakha* and the following one is the Hebrew acronym ***yod*, *lamed*, *lamed*, *yod*:** *Yafer*, *lo yafer*; *lo yafer*, *yafer*, i.e., he can nullify, he cannot nullify; he cannot nullify, he can nullify. As for **a married woman who said** while she was married: **I am hereby a nazirite for when I will get divorced, and she was divorced, Rabbi Yishmael says** her husband **cannot nullify** her vow, **whereas Rabbi Akiva says** he **can nullify** it.
 
 
 ###### Nedarim 89a:3
@@ -16716,7 +16716,7 @@ if she took a vow when she was **a young woman who had not** yet **reached her m
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר רַב: זוֹ דִּבְרֵי רַבִּי יְהוּדָה. אֲבָל חֲכָמִים אוֹמְרִים, שָׁלֹשׁ נְעָרוֹת נִדְרֵיהֶן קַיָּימִין: בּוֹגֶרֶת, וִיתוֹמָה, וִיתוֹמָה בְּחַיֵּי הָאָב.
 
 
-**GEMARA:** **Rav Yehuda said** that **Rav said: This** mishna is **the statement of Rabbi Yehuda,** who spelled out all the cases and listed nine young women whose vows are upheld. **But the Rabbis say** that it is unnecessary to go into such detail. Instead, they simply said: There are **three young women whose vows are upheld** and cannot be nullified: **A grown woman, and an orphan, and an orphan in her father’s lifetime,** i.e., a young woman who was divorced or widowed while her father was still alive and is considered an orphan in that her father no longer has jurisdiction over her.
+**GEMARA: Rav Yehuda said** that **Rav said: This** mishna is **the statement of Rabbi Yehuda,** who spelled out all the cases and listed nine young women whose vows are upheld. **But the Rabbis say** that it is unnecessary to go into such detail. Instead, they simply said: There are **three young women whose vows are upheld** and cannot be nullified: **A grown woman, and an orphan, and an orphan in her father’s lifetime,** i.e., a young woman who was divorced or widowed while her father was still alive and is considered an orphan in that her father no longer has jurisdiction over her.
 
 
 ###### Nedarim 89b:3
@@ -16738,7 +16738,7 @@ if she took a vow when she was **a young woman who had not** yet **reached her m
 **גְּמָ׳** תַּנְיָא: ״שֶׁאֵינִי נֶהֱנֵית לְאַבָּא וּלְאָבִיךְ אִם אֲנִי עוֹשָׂה לְפִיךָ״, רַבִּי נָתָן אוֹמֵר: לֹא יָפֵר. וַחֲכָמִים אוֹמְרִים: יָפֵר.
 
 
-**GEMARA:** **It is taught** in a *baraita*: If a woman said to her husband: **Deriving benefit from** my **father or from your father** is *konam* **for me if I** will **prepare** anything **for you, Rabbi Natan says** her husband **cannot nullify** the vow. She must prepare food for him, as she is obligated to do so by virtue of their being married, and it is prohibited for her to benefit from their respective fathers. The husband cannot nullify a vow that has not yet taken effect and that depends on the fulfillment of a certain condition. **And the Rabbis say** that even in such a case **he can nullify** her vow.
+**GEMARA: It is taught** in a *baraita*: If a woman said to her husband: **Deriving benefit from** my **father or from your father** is *konam* **for me if I** will **prepare** anything **for you, Rabbi Natan says** her husband **cannot nullify** the vow. She must prepare food for him, as she is obligated to do so by virtue of their being married, and it is prohibited for her to benefit from their respective fathers. The husband cannot nullify a vow that has not yet taken effect and that depends on the fulfillment of a certain condition. **And the Rabbis say** that even in such a case **he can nullify** her vow.
 
 
 ###### Nedarim 89b:5
@@ -16909,7 +16909,7 @@ The Gemara **raises** a further **objection** from the second *baraita* cited ab
 **מַתְנִי׳** בָּרִאשׁוֹנָה הָיוּ אוֹמְרִים: שָׁלֹשׁ נָשִׁים יוֹצְאוֹת וְנוֹטְלוֹת כְּתוּבָה: הָאוֹמֶרֶת ״טְמֵאָה אֲנִי לָךְ״, ״שָׁמַיִם בֵּינִי לְבֵינָךְ״, וּ״נְטוּלָה אֲנִי מִן הַיְּהוּדִים״.
 
 
-**MISHNA:** **Initially** the Sages **would say** that **three women are divorced** even against their husbands’ will, **and** nevertheless **they receive** payment of what is due to them according to their **marriage contract.** The first is the wife of a priest **who says** to her husband: **I am defiled to you,** i.e., she claims that she had been raped, so that she is now forbidden to her husband. The second is a woman who says to her husband: **Heaven is between me and you,** i.e., she declares that he is impotent, a claim she cannot prove, as the truth of it is known only to God. **And** the third is a woman who takes a vow, stating: **I am removed from the Jews,** i.e., benefit from sexual intercourse with any Jew, including my husband, is forbidden to me.
+**MISHNA: Initially** the Sages **would say** that **three women are divorced** even against their husbands’ will, **and** nevertheless **they receive** payment of what is due to them according to their **marriage contract.** The first is the wife of a priest **who says** to her husband: **I am defiled to you,** i.e., she claims that she had been raped, so that she is now forbidden to her husband. The second is a woman who says to her husband: **Heaven is between me and you,** i.e., she declares that he is impotent, a claim she cannot prove, as the truth of it is known only to God. **And** the third is a woman who takes a vow, stating: **I am removed from the Jews,** i.e., benefit from sexual intercourse with any Jew, including my husband, is forbidden to me.
 
 
 ###### Nedarim 90b:6
@@ -16931,7 +16931,7 @@ The Gemara **raises** a further **objection** from the second *baraita* cited ab
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: אָמְרָה לְבַעְלָהּ ״טְמֵאָה אֲנִי״, מַהוּ שֶׁתֹּאכַל בִּתְרוּמָה? רַב שֵׁשֶׁת אָמַר: אוֹכֶלֶת, שֶׁלֹּא תּוֹצִיא לַעַז עַל בָּנֶיהָ. רָבָא אָמַר: אֵינָהּ אוֹכֶלֶת, אֶפְשָׁר דְּאָכְלָה חוּלִּין.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages, based on the second ruling of the mishna: If the wife of a priest **said to her husband: I am defiled** to you, **what is** the *halakha* **with regard to** whether **she may partake of *teruma*?** Is the *halakha* that just as she is not believed with regard to divorce, so she is not believed with regard to *teruma*, or is the *halakha* that with regard to *teruma* she is believed, and therefore it is prohibited for her to partake of *teruma*, as is the *halakha* of a woman married to a priest who engages in sexual intercourse with a man other than her husband? **Rav Sheshet said:** She **may partake** of *teruma*, **so that she not cast aspersions on her children.** If she is barred from partaking of *teruma*, people will see this as supporting her claim that she had been raped, and rumors will circulate that her sons are unfit for the priesthood. **Rava said: She may not partake** of *teruma*, as **she can partake of non-sacred** food, and it is preferable that her claim that she is no longer permitted to eat *teruma* be taken into account.
+**GEMARA: A dilemma was raised before** the Sages, based on the second ruling of the mishna: If the wife of a priest **said to her husband: I am defiled** to you, **what is** the *halakha* **with regard to** whether **she may partake of *teruma*?** Is the *halakha* that just as she is not believed with regard to divorce, so she is not believed with regard to *teruma*, or is the *halakha* that with regard to *teruma* she is believed, and therefore it is prohibited for her to partake of *teruma*, as is the *halakha* of a woman married to a priest who engages in sexual intercourse with a man other than her husband? **Rav Sheshet said:** She **may partake** of *teruma*, **so that she not cast aspersions on her children.** If she is barred from partaking of *teruma*, people will see this as supporting her claim that she had been raped, and rumors will circulate that her sons are unfit for the priesthood. **Rava said: She may not partake** of *teruma*, as **she can partake of non-sacred** food, and it is preferable that her claim that she is no longer permitted to eat *teruma* be taken into account.
 
 
 ###### Nedarim 90b:8

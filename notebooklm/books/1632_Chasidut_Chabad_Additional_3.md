@@ -28777,9 +28777,9 @@ Version (He): Kehot Publication Society (Segments: 7639, License: CC-BY-NC)
 [https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Shemot/r/26b:32](https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Shemot/r/26b:32)
 
 
-**והנה השי"ת השיב לו:** באוה"ת שמות ע' עו נמצא קיצור: נ"ב ה. ובגליון נכתב שייך לסי' ג' וכ"ק אדמו"ר זי"ע העיר שם:צ"ע הכוונה, ואולי צ"ל: לפ' א'. כי אח"ז בא קיצור פ"א מד"ה. ע"כ..
+**והנה השי"ת השיב לו:** באוה"ת שמות ע' עו נמצא קיצור: נ"ב ה. ובגליון נכתב שייך לסי' ג' (וכ"ק אדמו"ר זי"ע העיר שם:צ"ע הכוונה, ואולי צ"ל: לפ' א'. כי אח"ז בא קיצור פ"א מד"ה. ע"כ.).
 בפ' זו נתבאר מ"ש בסה"ת שעו"ז הוא שמיטה הב' ונק' שמיטה הפחד ולפני' הי' משיטה א' ממדת החסד. אמנם האריז"ל כתב דענין שמיטה הא' הו"ע עולם התהו ולא שהי' עולם בגשמיות כו', ובנשמות נמשכו משם לתקן שמיטה זו והום חנוך ומשה כו', ע"כ.
-באוה"ת שמות ע' עז נמצא קיצור: שייך לסי' ד' לסי' ד': ראה הערה שלפני ו [=לסי' ג'] וכאן בא בקיצור פ"ב (על תיבת מקפת). — כ"ק אדמו"ר שם. ופ"ג.. נת' ההפרש בין תהו לתיקון שהם עיגולים ויושר, כי עולם התהו הי' עיגולים והוא שבתהו היו נקודות זת"ז, ותיקון פרצופים כמשל רמ"ח כחות הנפש כשהם ברמ"ח איברי הגוף זה מח' זה מח': כנראה צ"ל: תהו מח'. — הערת כ"ק אדמו"ר זי"ע. מקפת.
+באוה"ת שמות ע' עז נמצא קיצור: שייך לסי' ד' (לסי' ד': ראה הערה שלפני ו [=לסי' ג'] וכאן בא בקיצור פ"ב (על תיבת מקפת). — כ"ק אדמו"ר שם. ופ"ג.). נת' ההפרש בין תהו לתיקון שהם עיגולים ויושר, כי עולם התהו הי' עיגולים והוא שבתהו היו נקודות זת"ז, ותיקון פרצופים כמשל רמ"ח כחות הנפש כשהם ברמ"ח איברי הגוף זה מח' (זה מח': כנראה צ"ל: תהו מח'. — הערת כ"ק אדמו"ר זי"ע.) מקפת.
 ומצד התלבשותו בכלים נעשה בחי' נתחב"ס וסוב"ת מבלי שימצא ראש וסוף כו', יש מעלה ברגל מה שאינו בראש, וכן במצות מעשיות כו'. ובחי' זו לא היה בתהו רק בתיקון רביוי הכלים). אוה"ת שמות ע' עז.
 
 
@@ -28852,7 +28852,7 @@ Version (He): Kehot Publication Society (Segments: 7639, License: CC-BY-NC)
 [https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Shemot/r/26b:41](https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Shemot/r/26b:41)
 
 
-**שו"ה נמצא — יחד כו':** בסה"ד קודם הגה"ה המתחיל וע' מ"ש במ"א ע"פ ראוממך כו'. נת' דלכך נת' דלכך: מכאן ואילך קיצור פד"ה. — הערת כ"ק אדמו"ר זי"ע. משה שהי' מתוהו שאורות מרובין והכלים מועטים ע"כ הי' כבד פה ולהיות שהכלים דתיקון יש בהם מעלה נפלאה לכך אמר שלח נא ביד תשלח יהי' מי שיהי' מתיקון כו', והשי"ת השיבו מי שם פה לאדם דתיקון הלא אנכי עצמות אוא"ס וא"כ אנכי אהי' עם פיך שיהי' בך מב' המעלות אורות דתהו וכלים דתיקון, — אוה"ת שמות ע' עז.
+**שו"ה נמצא — יחד כו':** בסה"ד קודם הגה"ה המתחיל וע' מ"ש במ"א ע"פ ראוממך כו'. נת' דלכך (נת' דלכך: מכאן ואילך קיצור פד"ה. — הערת כ"ק אדמו"ר זי"ע.) משה שהי' מתוהו שאורות מרובין והכלים מועטים ע"כ הי' כבד פה ולהיות שהכלים דתיקון יש בהם מעלה נפלאה לכך אמר שלח נא ביד תשלח יהי' מי שיהי' מתיקון כו', והשי"ת השיבו מי שם פה לאדם דתיקון הלא אנכי עצמות אוא"ס וא"כ אנכי אהי' עם פיך שיהי' בך מב' המעלות אורות דתהו וכלים דתיקון, — אוה"ת שמות ע' עז.
 
 
 ###### Sources and References on Torah Ohr, Shemot 26b:42
@@ -28869,7 +28869,7 @@ Version (He): Kehot Publication Society (Segments: 7639, License: CC-BY-NC)
 [https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Shemot/r/26b:43](https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Shemot/r/26b:43)
 
 
-**שו"ה ארוממך — וכדוגמא כו':** ולהבין זה היטב בענין הנ"ל שיש בכלים מעלה יתירה מבאורות תמצא ע"פ לרוקע הארץ ע"פ לרוקע הארץ: כנראה הוא דשנת תקס"ב, הנדפס בסו"ס טעמי המצות להצ"צ. — הערת כ"ק אדמו"ר זי"ע שם. כו'. ונת' ג"כ ענין התחברות אורות דתהו בכלים דתיקון שזהו יסוד תכלית העבודה. — אוה"ת שמות ע' עז.
+**שו"ה ארוממך — וכדוגמא כו':** ולהבין זה היטב בענין הנ"ל שיש בכלים מעלה יתירה מבאורות תמצא ע"פ לרוקע הארץ (ע"פ לרוקע הארץ: כנראה הוא דשנת תקס"ב, הנדפס בסו"ס טעמי המצות להצ"צ. — הערת כ"ק אדמו"ר זי"ע שם.) כו'. ונת' ג"כ ענין התחברות אורות דתהו בכלים דתיקון שזהו יסוד תכלית העבודה. — אוה"ת שמות ע' עז.
 
 
 ###### Sources and References on Torah Ohr, Shemot 26b:44
@@ -62450,7 +62450,7 @@ The width is the explanation of the concept from all angles, with many particula
 The length [of a concept] is the tremendous descent of the concept, to invest it into various different analogies so that it may even be brought within the reach of a small child. This is analogous to a flowing river that draws out to its length. (This concept is explained at length in [Chassidic] manuscripts³ in regard to the matter of the length of the hides.)
 
 footnotes:
-³ See Biurei Zohar (of the Mittler Rebbe), Pekudei  Noach.
+³ See Biurei Zohar (of the Mittler Rebbe), Pekudei & Noach.
 
 
 ###### The Gate of Unity 1:12
@@ -74883,7 +74883,7 @@ That is, it emerges from the concealment of the essential desire, according to [
 כך בחינת כתרים דעשר ספירות דאצילות הן רק בחינת גלוי רצון לגבי העלם עצם הרצון שנקרא רצון לרצון, שהוא בבחינת אדם קדמון כנזכר לעיל
 
 
-Likewise, the aspect of the *Ketarim* (Crowns) of [the world of] *Atzilut*-Emanation, is only the aspect of the **revelation**of the desire, in comparison to the concealed essential desire [itself], which is called “the desire for the desire,” this being the aspect of *Adam Kadmon,* as previously explained.
+Likewise, the aspect of the *Ketarim* (Crowns) of [the world of] *Atzilut*-Emanation, is only the aspect of the **revelation** of the desire, in comparison to the concealed essential desire [itself], which is called “the desire for the desire,” this being the aspect of *Adam Kadmon,* as previously explained.
 
 
 ###### The Gate of Unity 19:42
@@ -79051,7 +79051,7 @@ That is, [these *Sefirot*] bring the influence of *Chessed* and *Gevurah* down.
 Similarly, in various places [the *Sefirot* of] *Netzach* and *Hod* are called²⁶ “the Righteous Scales,” even in reference to the lower emotions that go according to the light of the intellect.
 
 footnotes:
-²⁶ See Introduction of Tikkunei Zohar 17a; Also see Shaarei Orah of Rabbi Yosef Gikatilla, translated as Gates of Light, Shaar 3  4.
+²⁶ See Introduction of Tikkunei Zohar 17a; Also see Shaarei Orah of Rabbi Yosef Gikatilla, translated as Gates of Light, Shaar 3 & 4.
 
 
 ###### The Gate of Unity 25:57
@@ -79866,7 +79866,7 @@ This is because [this unification] is to give birth to souls.
 This is, therefore, specifically the time for the “marital relations of the Sages.”²¹
 
 footnotes:
-²¹ See Introduction to Zohar 14a; Also see Zohar II 136a  204b, and elsewhere.
+²¹ See Introduction to Zohar 14a; Also see Zohar II 136a & 204b, and elsewhere.
 
 
 ###### The Gate of Unity 26:59
@@ -79894,7 +79894,7 @@ This is because they are Torah Scholars who are called “*Kodesh* – Holy” a
 Now, after having explained somewhat in a manner of particulars, about the matter of the lights of *Abba* and *Imma* and their internal and external unifications, as previously explained, we must now explain the specifics of the matter of the lights of *Zeir Anpin*, which are called *Yisroel* and *Yaakov*.¹
 
 footnotes:
-¹ See Etz Chayim, (Shaar HaKelipot) Shaar 48, Ch. 2  3.
+¹ See Etz Chayim, (Shaar HaKelipot) Shaar 48, Ch. 2 & 3.
 
 
 ###### The Gate of Unity 27:2
@@ -83047,7 +83047,7 @@ From the comprehension (*Binah*) of the brain, the emotional arousal in the hear
 This is to say that the thirty-two chambers of the brain, which are called the “thirty-two pathways of *Binah*,” open up to become the intellect of *Zeir Anpin*.⁹
 
 footnotes:
-⁹ See Zohar III (Idra Rabba) 128b, 129a  136a
+⁹ See Zohar III (Idra Rabba) 128b, 129a & 136a
 
 
 ###### The Gate of Unity 32:17
@@ -84008,7 +84008,7 @@ footnotes:
 Now, in the aspect of *Zeir Anpin* of [the world of] *Atzilut* (Emanation) there are two levels, which are called *Yisroel* (Israel) and *Yaakov* (Jacob),¹ as known.
 
 footnotes:
-¹ See Etz Chayim (Shaar HaKelipot) Shaar 48, Ch. 2  3.
+¹ See Etz Chayim (Shaar HaKelipot) Shaar 48, Ch. 2 & 3.
 
 
 ###### The Gate of Unity 34:2
@@ -85175,7 +85175,7 @@ This is in accordance with the statement in *Zohar Bereishit* regarding [the ver
 
 footnotes:
 ³¹ Genesis 1:9
-³² Zohar I 18a  33a.
+³² Zohar I 18a & 33a.
 
 
 ###### The Gate of Unity 35:47
@@ -88322,7 +88322,7 @@ Now, as known regarding the matter of,¹ “The mother lends her clothing to the
 
 footnotes:
 ¹ Introduction to Zohar 2b.
-² The five, “final letters,” of מנצפ״ך, or rather, םןץף״ך, are concluding letters that bring about separation and division between the words. See Sefer Yetzirah and citations in Ma’amarei Admor HaEmtza’ee, Vayikra, Vol. 1, p. 237; Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, The Letters of Creation, Vol. 2  3.
+² The five, “final letters,” of מנצפ״ך, or rather, םןץף״ך, are concluding letters that bring about separation and division between the words. See Sefer Yetzirah and citations in Ma’amarei Admor HaEmtza’ee, Vayikra, Vol. 1, p. 237; Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, The Letters of Creation, Vol. 2 & 3.
 ³ See Ma’amarei Admor HaEmtza’ee, Devarim, Vol. 3, p. 1,023 and on; and Na”Ch, p. 17.
 ⁴ Exodus 28:11
 
@@ -90250,7 +90250,7 @@ This refers to the aspect of the *Chashmal* of *Nogah* that encompasses *Zeir An
 Now, in the Torah scroll of Rabbi Meir² this was written with an *Aleph*-א, that is, “Light-*Ohr-***א**ור.”
 
 footnotes:
-² See Midrash Bereishit Raba 20:12; Shaar HaEmunah 43a; Maamarei Admor HaEmtzaee, Bereishit pg. 450; Bamidbar Vol. 2, pg. 560  p. 757; Devarim Vol. 1, pg. 115; Drushei Chatunah Vol. 1, pg. 66; Hanachot 5577 pg. 253.
+² See Midrash Bereishit Raba 20:12; Shaar HaEmunah 43a; Maamarei Admor HaEmtzaee, Bereishit pg. 450; Bamidbar Vol. 2, pg. 560 & p. 757; Devarim Vol. 1, pg. 115; Drushei Chatunah Vol. 1, pg. 66; Hanachot 5577 pg. 253.
 
 
 ###### The Gate of Unity 45:4
@@ -90479,7 +90479,7 @@ Moreover, it too undergoes one fragmentation after another, until it becomes com
 
 footnotes:
 ¹⁴ Talmud Bavli, Brachot 55b; Torat Chayim, VaYetze 169d; Miketz 216a
-¹⁵ See Maamarei Admor HaZaken, Inyanim p. 431; Torat Chayim, VaYechi p. 245c  248c.
+¹⁵ See Maamarei Admor HaZaken, Inyanim p. 431; Torat Chayim, VaYechi p. 245c & 248c.
 
 
 ###### The Gate of Unity 45:22
@@ -90741,7 +90741,7 @@ However, as mentioned above, in the Torah of Rabbi Meir it was written, “Cloak
 For as known, the aspect of *Tikkun*-Rectification is from the aspect of the *Shem Ma”H HaChadash* – the new name of *Ma”H*-מ”ה-45 [יו״ד ה״א וא״ו ה״א] of *Adam Kadmon*, and as discussed elsewhere, this is the aspect of the eighth king, which is the root of the rectification of *Ma”H*-מ”ה of *Chochmah* etc.¹
 
 footnotes:
-¹ See Etz Chayim (Shaar HaTikun), Shaar 10, Ch. 2  Ch. 3; Also see Torah Or, VaYechi 103b; Maamarei Admor HaEmtza'ee, Devarim Vol. 4, pg. 1,482.
+¹ See Etz Chayim (Shaar HaTikun), Shaar 10, Ch. 2 & Ch. 3; Also see Torah Or, VaYechi 103b; Maamarei Admor HaEmtza'ee, Devarim Vol. 4, pg. 1,482.
 
 
 ###### The Gate of Unity 46:3
@@ -91082,8 +91082,8 @@ This then, is the aspect of the *Nogah* of the ten *Sefirot* in general, that is
 (This is as explained elsewhere regarding the verse,²¹ “Have you seen a man, who wise in his own eyes etc.” and like the verse,²² “And his concubine whose name was Reumah-ראומה,” that is, see-*Re'u*-ראו that I am nullified (*Mah-*מה) etc., or like ecstasy into Godliness that comes in a felt way etc.)
 
 footnotes:
-²¹ Proverbs 26:12; See Maamarei Admor HaZaken, Maamrei RaZa”L p. 216; 5566 p. 91; Derech Mitzvotecha p. 62; Likutei Torah, Acharei 31d; Chukat 66c; Hemshech 5672 Vol.1 p. 177  p. 292.
-²² Genesis 22:24; See Maamarei Admor HaEmtzaee, Devarim Vol. 4, p. 1,493; Torat Chayim, Noach 51a; Ohr HaTorah, Noach Vol. 3, p. 1202; Mevo She'arim, Shaar 6 Ch. 2  Ch. 5.
+²¹ Proverbs 26:12; See Maamarei Admor HaZaken, Maamrei RaZa”L p. 216; 5566 p. 91; Derech Mitzvotecha p. 62; Likutei Torah, Acharei 31d; Chukat 66c; Hemshech 5672 Vol.1 p. 177 & p. 292.
+²² Genesis 22:24; See Maamarei Admor HaEmtzaee, Devarim Vol. 4, p. 1,493; Torat Chayim, Noach 51a; Ohr HaTorah, Noach Vol. 3, p. 1202; Mevo She'arim, Shaar 6 Ch. 2 & Ch. 5.
 
 
 ###### The Gate of Unity 46:30
@@ -91327,7 +91327,7 @@ footnotes:
 For as known regarding the matter of the *Nesirah*-Separation, that at first they were two (ד”ו) *Partzufim-*statures in one,⁹ that is, the aspect of *Malchut* was included in the aspect of the back of *Zeir Anpin*. This is as stated,¹⁰ “Bone of my bones [and flesh of my flesh; she shall be called woman (אשה)] because she was taken from man (איש) etc.”
 
 footnotes:
-⁹ Pri Etz Chayim, Shaar 24, Ch. 1  2
+⁹ Pri Etz Chayim, Shaar 24, Ch. 1 & 2
 ¹⁰ Genesis 2:23
 
 
@@ -91874,7 +91874,7 @@ footnotes:
 In other words, this is in order to draw down anew the aspect of the pleasure and desire for kingship, that is, to awaken anew the aspect of the simple pleasure and desire of the Essential Self of *HaShem-*יהו"ה, the Unlimited One (*Ein Sof*), that,⁷ “I will rule” etc.
 
 footnotes:
-⁷ See Chapter 7  10
+⁷ See Chapter 7 & 10
 
 
 ###### The Gate of Unity 48:7
@@ -92599,7 +92599,7 @@ footnotes:
 [The letters] *Aleph-*א*, Chet-*ח*, Heh-*ה*, Ayin-*ע are from the throat, *Gimel-*ג*, Yod-*י*, Chaf-*כ*, Kof-*ק are from the palate,³ and so forth, so that there are specific letters for each organ, in and of itself.
 
 footnotes:
-³ Sefer Yetzirah 2:1; Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 2  3 (The Letters of Creation) and Vol. 4 (The Vowels of Creation); Maamarei Admor HaEmtzaee Dvarim Vol. 1, p. 105
+³ Sefer Yetzirah 2:1; Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 2 & 3 (The Letters of Creation) and Vol. 4 (The Vowels of Creation); Maamarei Admor HaEmtzaee Dvarim Vol. 1, p. 105
 
 
 ###### The Gate of Unity 50:3
@@ -93107,7 +93107,7 @@ footnotes:
 This is in accordance with what is stated elsewhere about the verse,¹² “This heap of stones shall be witness etc.,” that it is comparable to a heap of stones that separates etc.
 
 footnotes:
-¹² Genesis 31:52; Maamarei Admor HaZaken, Inyanim p. 313; 5567 p. 250; Sefer HaMaamarim 5650 p. 308; Maamarei Admor HaEmtzaee, Drushei Chatunah Vol. 2, p. 505  p. 537; Torat Chayim, Vayetze, 178a.
+¹² Genesis 31:52; Maamarei Admor HaZaken, Inyanim p. 313; 5567 p. 250; Sefer HaMaamarim 5650 p. 308; Maamarei Admor HaEmtzaee, Drushei Chatunah Vol. 2, p. 505 & p. 537; Torat Chayim, Vayetze, 178a.
 
 
 ###### The Gate of Unity 51:11
@@ -93342,7 +93342,7 @@ footnotes:
 In general, this is called²²*HaShem-*יהו"ה and *Adon”ai-*אדנ"י or *HaShem-*יהו"ה and *Elohi”m-*אלהי"ם,²³ referring to [how *HaShem*-יהו"ה] encompasses [and transcends] all worlds (*Sovev Kol Almin*), and how He permeates all worlds (*Memaleh Kol Almin*).²⁴
 
 footnotes:
-²² See Zohar III 129a; Zohar III 11a  11b; Maamarei Admor HaZaken, Parshiot HaTorah Vol. 2, pg. 524; Torat Chayim, Noach 64c.
+²² See Zohar III 129a; Zohar III 11a & 11b; Maamarei Admor HaZaken, Parshiot HaTorah Vol. 2, pg. 524; Torat Chayim, Noach 64c.
 ²³ See Zohar III 129a; Zohar I 22a; Zohar III 65a; Maamarei Admor HaEmtzaee Vayikra Vol. 1, pg. 307.
 ²⁴ See at great length in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of Intrinsic Being (Shaar HaHavayah), The Gate of His Title (Shaar HaKinuy), and The Gate of His Sanctuary (Shaar HaHeichal).
 
@@ -93534,7 +93534,7 @@ This is as known regarding the seven chambers⁴ (*Heichalot*) of *Briyah*-Creat
 footnotes:
 ⁴ Etz Chayim, Shaar 40, Drush 13
 ⁵ See Sefer HaMaamarim 5565, pg. 805; Maamarei Admor HaEmtzaee, BaMidbar Vol. 3, pg. 995 and on.
-⁶ Zohar II (Heichalot) 258b; Etz Chayim, Shaar 46, Ch. 1  5
+⁶ Zohar II (Heichalot) 258b; Etz Chayim, Shaar 46, Ch. 1 & 5
 
 
 ###### The Gate of Unity 52:9
@@ -93816,7 +93816,7 @@ And it is from the aspect of the excretions of the *Ophanim* angels²⁸ that in
 
 footnotes:
 ²⁸ See Maamarei Admor HaEmtzaee, Devarim Vol. 2, pg. 484, Torat Chayim, Noach 59d.
-²⁹ See note of the Rebbe to Sefer HaMaamarim 5708, p. 204 and Igrot Kodesh Vol. 19, p. 239; Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 2  3 (The Letters of Creation).
+²⁹ See note of the Rebbe to Sefer HaMaamarim 5708, p. 204 and Igrot Kodesh Vol. 19, p. 239; Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 2 & 3 (The Letters of Creation).
 
 
 ###### The Gate of Unity 52:30
@@ -93834,7 +93834,7 @@ footnotes:
 ³¹ Talmud Bavli, Shabbat 156a
 ³² Deuteronomy 33:14
 ³³ Talmud Bavli, Chulin 40a
-³⁴ Bereishit Rabba 10:6; Maamarei Admor HaEmtzaee, Devarim Vol. 3, pg. 848  876 and on.
+³⁴ Bereishit Rabba 10:6; Maamarei Admor HaEmtzaee, Devarim Vol. 3, pg. 848 & 876 and on.
 
 
 ###### The Gate of Unity 52:31
@@ -94121,7 +94121,7 @@ footnotes:
 Even though there are many different levels in them, with numerous chainings-down, even those who receive through a multitude of screens, in an aspect of the back of the back of *Elohi״m-*אלהי״ם, from the forty-eight (מ”ח) last combinations [of *Elohi”m-*אלהי״ם] which is called,¹⁶ “the land of the children of Cham (ח”ם-48),” in a way of ultimate concealment and *Tzimtzum*-restraint with various different types of screens and separations, so much so, that it is called a garment of sackcloth and skin, as in the verse,¹⁷ “I will enclothe the heavens with darkness and I will put sackcloth as their covering etc.,” as known, and as stated,¹⁸ “He who separates etc.” Nonetheless it states,¹⁹ “God reigns over the nations etc.,” and,²⁰ “Who will not fear You, O King of the nations etc.,” for,²¹ “His kingdom rules over all.”
 
 footnotes:
-¹⁶ Blessing of “Emet V'Emunah”; Pri Etz Chayim, Shaar Chag HaMatzot, Shaar 21, Ch. 5; Maamarei Admor HaEmtzaee, Vayikra Vol. 1, pg. 327; Devarim Vol. 3, pg. 1,061; Shaar HaEmunah 30a  49a.
+¹⁶ Blessing of “Emet V'Emunah”; Pri Etz Chayim, Shaar Chag HaMatzot, Shaar 21, Ch. 5; Maamarei Admor HaEmtzaee, Vayikra Vol. 1, pg. 327; Devarim Vol. 3, pg. 1,061; Shaar HaEmunah 30a & 49a.
 ¹⁷ Isaiah 50:3; Also see Siddur Im Divrei Elokim Chayim, Milah 45c; Maamarei Admor HaEmtzaee, Vayikra Vol. 2 pg. 896.
 ¹⁸ Havdalah prayer; Shaarei Teshuva 113c
 ¹⁹ Psalms 47:9
@@ -94364,7 +94364,7 @@ This is like [the verse,⁵] “Who knows the strength of Your anger and Your wr
 
 footnotes:
 ⁵ Psalms 7:11
-⁶ Jeremiah 23:19  30:23
+⁶ Jeremiah 23:19 & 30:23
 
 
 ###### The Gate of Unity 54:13
@@ -94493,7 +94493,7 @@ Below in this world, these are destructive creatures, such as snakes or predator
 Therefore, regarding the coming future when evil will be negated, it states,¹⁵ “They will neither injure nor destroy [in all of My sacred mountain; for the earth will be filled with the knowledge of *HaShem*-יהו״ה as the water covers the ocean bed],” because then, the remnants of the seven kings [of *Tohu*], that have not yet been rectified, will have been purified, as known.
 
 footnotes:
-¹⁵ Isaiah 11:9  65:25
+¹⁵ Isaiah 11:9 & 65:25
 
 
 ###### The Gate of Unity 54:23
@@ -94640,7 +94640,7 @@ footnotes:
 This was from the aspect of the envy of the primordial snake,²⁵ [which is] the aspect of, “somethingness for the sake of oneself,” with a minority of evil, even though this envy came about because of his recognition and closeness, as [it states],²⁶ “Envy applies primarily [when the wise envies the wise, the mighty envies the mighty and the wealthy envies the wealthy] etc.”
 
 footnotes:
-²⁵ Talmud Bavli, Sanhedrin 59b; Maamarei Admor HaEmtzaee, Hanachot 5577, pg. 231; Torat Chayim, Bereishit 33a  16a.
+²⁵ Talmud Bavli, Sanhedrin 59b; Maamarei Admor HaEmtzaee, Hanachot 5577, pg. 231; Torat Chayim, Bereishit 33a & 16a.
 ²⁶ Talmud Bavli, Avoda Zarah 55a
 
 

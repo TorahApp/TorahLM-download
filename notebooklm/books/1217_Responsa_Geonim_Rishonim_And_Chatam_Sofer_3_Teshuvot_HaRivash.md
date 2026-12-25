@@ -18,7 +18,49 @@ Version (He): Rivash Responsa, Vilna, 1879 (Segments: 1573, License: Public Doma
 
 Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 14)
 
-> **Note**: Partial section of Teshuvot HaRivash (chapters 108–518 of 518).
+> **Note**: Partial section of Teshuvot HaRivash (chapters 107–518 of 518).
+
+## Teshuva 107
+
+###### Teshuvot HaRivash 107:1
+
+[https://torahapp.org/share/book/Teshuvot%20HaRivash/r/107:1](https://torahapp.org/share/book/Teshuvot%20HaRivash/r/107:1)
+
+
+**עוד** שאלת מי שמת והיו לו שתי נשים והניח בנים מאשת הראשונה שמתה בחייו ובנים מהשניה שנשא אחריה שמת בחייה וצוה והניח חלקים ידועים מסך ידוע מנכסיו לבני הראשונה בתורת מתנה וזכרון ירושה אין בו ולבני השניה שאר נכסיו בתורת ירושה ובאו כלם לגבות בעלי המתנה והירושה והאלמנה טוענת שאינה רוצה להפרע מכתובתה אלא שתזון מהנכסים אשר תפסה והחזיקה בהם ושיפסקו לה מזונותיה והנכסים מרובים מכתובתה ואמרה שלא תתן כלום לא לבעלי המתנה ולא לבעלי הירושה ובעלי המתנה טוענים שמה שהניח להם אביהם במתנה יקחו כי המתנה אינה כדין הירושה ואחר כן יבואו לדין בשאר הנכסים עם אחיהם שיחלקום חלק כחלק ושלא יפסקו לה עתה ממה שתפסה אלא מזון שנים עשר חדשים והשאר תוציא ומה שהיא טוענת המזונות היא עושה כן כדי להפקיעם ממה שהניח להם אביהם וישאר הכל לבניה כי זכותה תעמוד לבניה ואלו הם יתומים מאב ואם וכבר ראית מאמר ר' יצחק (בפרק אלמנה נזונת צו.) שאם תפסה מטלטלין במזונותיה מה שתפסה תפסה והירושלמי וכל מה שכתוב בספר מגיד משנה. האמנם טענת בני הראשונה שמה שהניח להם אביהם הוא מתנה אם נדון אות' כבעל חוב כמטלטלים אהרי שיש כדי לתת לכתובתה ולמתנה וליורשים ותפיסת האלמנה לא תועיל בה ומוציאין ממנה. גם טענתם על שאר הנכסים שישאלו חלקם בירושה נתברר לך שאין להם זכות להוציא מהאלמנה מוסיף לזה טענת בני הראשונה שלהפקיע זכותם היא טוענת שתפסה למזונות ודין זה חמור מאד בעיני כל השומעים להעביר ירושה מהבנים למזונות האשה שאם תפסה יכולה לעכב הכל תחת ידה ואפילו כמה אלפים כי כמה נשים יש שהן שולטות בשל בעליהן יקחו כל הממון ואם היו לאיש בנים מאשה אחרת ישאלו על הפתחים הזה יחשב למשפט וצדק וכבר ראית מה שהשיב הריא"ף ז"ל על התפיסה ושאר המפרשים גם כן ואין דעתך נוחה בהם כי לבם כפתחו של אולם והאדון כמלאך השם מהם ימנה יבאר על ענין זה ועל פיו יצא כל ריב וכל נגע כי כמחנה אלהים הוא:
+
+
+###### Teshuvot HaRivash 107:2
+
+[https://torahapp.org/share/book/Teshuvot%20HaRivash/r/107:2](https://torahapp.org/share/book/Teshuvot%20HaRivash/r/107:2)
+
+
+**תשובה** טענת בני הראשונה המקבלי מתנה לתבוע חלק על הנשאר מן הירושה לבנים האחרים אינה טענה כי לפי הנראה מלשון השאלה שהמת נתן כל שאר נכסיו לבני השניה בתורת ירושה וא"כ אפילו הוריש להם יותר מחלקם הראוי להם מדין ירושה דבריו קיימין כיון שהם ראויין ג"כ ליורשו ומתני' היא (בפ' יש נוחלין קל.) האומר איש פלוני ירשני במקום שיש בת בתי תירשני במקום שיש בן לא אמר כלום ריב"ב אומר אם אמר על מי שראוי ליורשו דבריו קיימין ואפסיקא הלכתא בגמרא כריב"ב ואמרינן דטעמיה משום דאמר קרא והיה ביום הנחילו את בניו התורה נתלה רשות לאב להנחיל לכל מי שירצה זולתי היכא דאיכא בכור שאינו יכול למעט חלקו בלשון ירושה כדמסיק קרא לא יוכל לבכר וכו' כדתנן הרבה לאחד ומעט לאחד והשוה להם את הבכור דבריו קיימין ואם אמר משום ירושה לא אמר כלום וכמ"ש הריא"ף ז"ל בהלכות והרמב"ם ז"ל (בריש פי"ב מה' זכיה ומתנה ופ"י מה' נחלות). ולענין מזונות האלמנה אם תגבה מן המקבלי מתנה אם לא בזה נראה שכיון שבני הראשונה זוכים בנכסים בדבר קצוב ובסך ידוע ובני השניה יורשים בכלל שאר נכסיו כל זכות האלמנה מכתובה ומזונות מוטל עליהם וכ"א בתוספתא האומר תנו מאתים זוז לפלוני ות"ק לפלוני ופלוני יירש שאר נכסי יצתה עליהם כתובת אשה וב"א גובה ממי שיורש שאר נכסיו ע"כ. וכ"כ הרשב"א ז"ל דלגבי היורשים הוו מקבלי מתנות כנכסים משועבדים ונכסי היורש בני חורין ואין נפרעים מנכסים משועבדים במקום שיש בנ"ח כמ"ש זה בשם הרשב"א ז"ל בספר מגיד משנה (פ"י מה' זכיה ומתנה) וכ"כ זה לאחרונים ז"ל ובשם ר"י ז"ל. אמנם אם אין נכסי היורשין מספיקין למזונות האלמנה בזה מגבין ממקבלי מתנות שכ"מ ¹ דאע"ג דקיי"ל (גיטין מח:) דאין מוציאין למזון האשה והבנות מנכסים משועבדים אלא מנכסים בנ"ח אין מתנת שכיב מרע כנכסים משועבדים לפי שאין מתנת ש"מ קונה אלא לאחר מיתה וכבר קדמה זכות האלמנה במזונות וזה מתבאר בפ' יש נוחלין (קנג.) דאמרינן התם ההוא שכיב מרע דאמרו ליה נכסיה למאן דלמא לפלוני אמר להו אלא למאן פירוש ולא ביאר לא לשון מתנה ולא לשון ירושה אמר ר"ה אם ראוי ליורשו נוטלן משום ירושה ואם לאו נוטלן משום מתנה סבר ר"א בר אהבה למימר אם ראוי ליורשו אלמנתו נזונת מנכסיו ואם לאו אין אלמנתו נזונת מנכסיו א"ל רבא מיגרע גרע השתא ומה בירושה דאורייתא אמרת אלמנתו נזונת מנכסיו במתנה דרבנן לא כ"ש פירש במתנת שכ"מ דמדרבנן בעלמא היא שקונה כדי שלא תטרף דעתו עליו כדאיתא (בפ' מי שמת קמז:) וכ' הרי"ף ז"ל אלמא במתנת שכ"מ נמי אלמנה נזונת מנכסיו ואי קשיא לך הא דתנן אין מוציאין לאכילת פירות ולשבח קרקעות ולמזון האשה והבנות מנכסים משועבדים מפני תה"ע והכא אמרינן אלמנתו נזונת מנכסיו ההיא במשעבדי מחיים כגון מתנת בריא ומכירה אבל מתנת ש"מ דלא קניא אלא לאחר גמר מיתה לא דחיא תקנתא דרבנן דמזונות אלמנה זה כתוב בהלכות הרי"ף ז"ל ועוד האריך וכ"כ הרמב"ם ז"ל (פ"ח מה' זכיה ומתנה ופי"ט מהלכות אישות) וכ"כ רבינו שמואל ז"ל בפירושיו וכן בספר ח"מ (בסי' רנ"ב) ואע"ג דאמרינן בכתובות (בפ' מציאת האשה סט.) גבי אחין שמכרו או משכנו מוציאין לפרנסה ואין מוציאין למזונות אע"פ שכבר קדמו מזון האשה והבנות שאני התם שהוא קנין בריא דהוי מדאורייתא אבל מתנת ש"מ דלא קניא אלא מדרבנן כירושה שויוה רבנן ולא הייא כמשעבדי וכן דעת הרב ן' מיגש ז"ל וגם אומר הרב ז"ל דאפי' מלוה על פה גובה ממתנת ש"מ והרמב"ן ז"ל הקשה מההיא דאמרינן ואחריו לפלוני ואחריו לפלוני גובה מן האחרון ומפרשים טעמא בגמרא בפרק הניזקין (גיטין נ:) משום שאין נפרעים מנכסים משועבדים במקום שיש ב"ח אלמא שמתנת שכ"מ כמשועבדין ודחק לתרוצה במתנת שכ"מ במקצת וה"ה לבריא אלא דנקט שכ"מ אורחא דמולתא והרשב"א ז"ל תירץ דשאני התם דליכא פסידא למלוה אלא בין בינונית לזיבורית דמ"מ גובה הוא חובו אבל במקום שיפסיד ב"ח חובו לגמרי ודאי טריף ממתנת שכ"מ וכן במזון האשה והבנות ומלוה על פה דכירושה שויוה רבנן למתנת שכ"מ וכ"כ כל זה בספר מגיד משנה (פ"ח מה' זכיה ומתנה) ויש מביאין ראיה עוד לדברי הרי"ף ז"ל מדאמרינן בכתובות (פ' נערה נד:) קריביה דרבי יוחנן הוה להו איתת אבא דהות מפסדא מזוני אמר להו ר"י זינו אמרו לאבוכון דנייחד לה מזוני ופליג עליה ר"ל דכ"ש שריבה לה מזונות ואם איתא ניסבינהו עצה דליתיב להו נכסיה במתנת שכ"מ ושוב אין לה מזונות דבשלמא מתנת בריא מחיים לא הוה בעי למתן להו. ועוד דא"כ בטלת מזון האשה והבנות כי רוב בני אדם מחלקין נכסיהם בשעת מיתתן ומה הועילו אנשי גליל שאמרו (כתובות נב:) אלמנה נזונת מנכסי יתומים על כרחם כל זמן שתרצה והרי ביד הבעל להפקיע בדבור הקל אלא ודאי מתנת שכ"מ כירושה וגובה מהם מלוה ע"פ ומזון האשה והבנות. ואף כי אין ראיות אלו מוכרחות ויש לי לדחותן כי חלילה לר"י שיתן עצה להפסידה זכות מזונותיה אבל מפני שהיתה מפסדת מזונות ר"ל שהיתה אוכלת יותר מדאי נתן עצה שייחד לה הראוי לה וכן מ"ש מאנשי הגליל הרי הועילו שרוב בני אדם רוצים וחפצים שתזון אלמנתו לכבודה בביתו כל ימי מיגר אלמנותה ושתהיה עולה עמו אפילו לאחר מיתה ובלבד שלא תנשא מ"מ רוב הראשונים והאחרונים ז"ל הסכימו בזה כדבר פשוט. אמנם מצאתי בחדושי ה"ר י"ט אשבילי ז"ל מבתרא שכתב שם בשם ר"י ז"ל דמטלטלי דמתנת שכ"מ לא משתעבדי לב"ח דלא תקנו הגאונים ז"ל אלא ביורשין לבד ולא מצאתי לשאר מחברים שעשו זה החלוק ואפי' לדבריו אפשר לומר דכיון שתפסה אין מוציאין מידה שהרי ההיא דרבי יצחק דאלמנה שתפסה וכו' לדין הגמרא נאמר דאע"ג דמטלטלי דיתמי לא משתעבדי אם תפסה אין מוציאין מידה ה"נ במטלטלין דמתנת שכ"מ אפילו נאמר שהניחום הגאונים לדין התלמוד אם תפסה אין מוציאין מידה והם גובין מתנתם משאר נכסים שלא תפסה. ועוד שאם היתה המתנה מטלטלין ידועים ותפסה אותם היה אפשר לומר שכיון שהיורשים שאר הנכסים חייבים לזונה אין לה לתפוס אלו המטלטלין של מקבלי מתנה שאין שעבודה עליהם אבל בנדון זה שנראה שלא נתן להם מטלטלין ידועים אלא סך ידוע בנכסיו והם מחוסרים גוביינא הנה האלמנה כשתפסה מטלטלי היורשים תפסה ואין כח באלו המקבלי מתנה להוציאם מידה:
+
+footnotes:
+¹ ( רמ"א אה"ע סי' צ"ג ס"כ:)
+
+
+###### Teshuvot HaRivash 107:3
+
+[https://torahapp.org/share/book/Teshuvot%20HaRivash/r/107:3](https://torahapp.org/share/book/Teshuvot%20HaRivash/r/107:3)
+
+
+**ומה** שאמרת שהדין הזה שתוכל האלמנה לתפוס כמה אלפים למזונות ולהפקיע ירושת היורשים שהוא רחוק וזר בעיני השומעים וגם בעיניך יפלא אני אגלה לך טעם הדבר. כבר ידעת שמדין התלמוד אין מזונות האלמנה נגבין ממטלטלי דיתמי ואף לאחר תקנת הגאונים ז"ל שגובה מזונות מן המטלטלין עכ"ז אין מונעין אותם מן היתומים מה שלא תפסה מהן ויש להם רשות למכרם לכתחלה כמ"ש זה הרמב"ם ז"ל (פרק י"ח מהלכות אישות) וגם הקרקעות ג"כ אע"פ שבידה לעכב אותן מלמוכרן מ"מ אם קדמו ומכרו או משכנו אין מוציאין למזונות כמו שמבואר (בפ' מציאת האשה סט.) וא"כ הרי זכותה במזונות מופקע לגמרי ומה הועילו בתנאי ואת תהא יתבא בביתי ומתזנא מנכסי וכו' ולזה ראו חכמים ליפות כחה במטלטלין שאפשר לתפסן שתועיל לה תפיסתה. ואי לאו דמסתפינא הייתי אומר שלא נאמר בגמרא אלמנה שתפסה מטלטלין למזונותיה מה שתפסה תפסה אלא משום דמטלטלי דיתמי לא מישתעבדי לה בדינא דגמרא ולזה חשו להפסידה שהרי אם אין שם קרקע אבדה מזונותיה אבל בתר דתקינו הגאונים ז"ל שתזון מן המטלטלין אע"ג דלא תפסה מה לה לתפוס ולמנוע היתומים מלפקח ולישא וליתן בשלהם וכמו שאם אשת איש תפסה מטלטלין בחיי בעלה למזונות דמחיים הבעל מוציא אותן מידה שהרי הוא חייב לזונה אפי' ממטלטלי דמיניה אפי' מגלימא דעל כתפיה כך עתה כשתפסה מן היתומים כיון שגובה מזונותיה ממטלטלין שלהן כפי תקנת הגאונים ז"ל חזרו היתומים להיות כמו הבעל ומוציאין אותן מידה זולתי מה שצריכה למזונות ששה חדשים דקיי"ל שיכולה למכור קרקע לששה חדשים ולוקח מפרנס אחד לשלשים יום זה היה נ"ל מסברא אבל מה אעשה שלא מצאתי כן לאחד מן הראשונים והאחרונים ז"ל שיאמר כן אבל מלשון הרמב"ם ז"ל (פ' י"ח) נראה הפך מזה שכתב שאף לאחר תקנת הגאונים ז"ל אם הניח בעלה מטלטלין ולא תפסה אותן היורשין נוטלין אותן וכו' נראה מלשון זה שמה שתפסה אין נוטלין ולזה לא אסמוך על סברתי להוציא מידה ואני מבטל דעתי למעשה ואי פקח המוריש כשיהיה מסוכן ויצוה בנכסיו אם אין רצונו שתתפוס אלמנתו מטלטלין יביא לפניו יורשיו אם הם גדולים ואם הם קטנים יביא הרוצה למנות אפטרופוס עליהם וישימו כל המטלטלין והסחורות בתבות ובאוצרות ויסגירו הכל ויתן בידם המפתחות ולא יניח לאשה בידה רק מלבושיה ותכשיטיה ומה שצריך לה לתשמישה ואם לא עשה כן איהו הוא דאפסיד אנפשיה או שרצה שתהיה אשתו שולטת בנכסיו וכן אם נותן מתנה לאחרים ואין הקרקעות מספיקין לכתובה ולמקבלי מתנה ישים סך המתנה ביד שליש כדי שלא תשלח בו האשה יד ותתפוס למזונותיה וגם היורשים עצמם יכולין לסגור כל המטלטלין ולקחת המפתחות בין מיתה לקבורה בעוד שאין לה פנאי לתפסם ואם תמחה בידם האלמנה יעשו זה ע"י ב"ד ואם לא עשו כן אינהו דאפסידו אנפשייהו ואם היתומים קטנים יש לב"ד לעשות כן מעצמם לתועלת היתומים. ודע כי הנכסים שהם בבית הבעל אע"פ שכשמת הבעל נשארו הנכסים בידה ואוהלים כאשר המה אין זו תפיסה של כלום שכל תופס צריך תפיסה גמורה שיקנה הדבר באחת מדרכי הקניות אלא שאין צריך לדעת אחרת מקנה כמ"ש (בפ' הכותב פה.) גבי עובדא דיימר בר חשו אזלו תפסוה אינהו רב פפא ממלח מלוחי ורב הונא בדר"י מתח לה באשלא מר אמר אנא קנינא לה לכולה ומר אמר אנא קנינא לה לכולה וא"כ הבית והתבות והמטלטלין הכל ברשות היורשין ואינה נקראת תופסת מפני תפיסת המפתחו' שאין מסירת מפתח קונה וכ"ש תפיסתו ¹ ולכן אי פקח הדיין וזריז ראוי לו שילך בפתע פתאום לבית המוריש ויראה הנכסים ואם לא עשתה בהם תפיסה המועלת לקנות יחזיקו היורשין והמקבלי מתנה בעד זכותם בענין שלא תוכל האלמנה להפקיע זכותם עוד ועוד צריך בתפיסה זו שתתפוס היא בעצמה ולא ע"י אחר ואפילו עשאתו שליח לתפוס בעדה ¹ משו' דקיי"ל התופס לב"ח במקום שחב לאחרים לא קנה והוכיחו המפרשים ז"ל מההוא עובדא דיימר בר חשו דאפי' בשעשאו שליח לא קנה וכאן הרי יש חוב לבעלי המתנה בתפיסה זו כיון שהנכסים היו מספיקין לכלם אם לא מחמת תפיסה גם כשאין חב לאחרים שקנה דעת הרא"ה ז"ל דדוקא בשעשאו שליח בפירוש לתפוס אבל אם אמר לו גבה חובי אינו רשאי לתפום:
+
+footnotes:
+¹ ( רמ"א אה"ע סי' צג סעי' כג:)
+¹ ( רמ"א אה"ע סי' צג סעי' כג:)
+
+
+###### Teshuvot HaRivash 107:4
+
+[https://torahapp.org/share/book/Teshuvot%20HaRivash/r/107:4](https://torahapp.org/share/book/Teshuvot%20HaRivash/r/107:4)
+
+
+**ולענין** מזונות האלמנה שתהיה נזונת לעולם ואין יכולת ביד היתומים להפקיע מזונותיה בפרעון כתובתה בלא רצונה כבר ידעת שזה מחלוקת במשנה (כתובות נב:) כי אנשי ירושלים היו כותבין כל ימי מיגר אלמנותיך בביתי וכן אנשי הגליל אבל אנשי יהודה היו כותבין עד שירצו היורשים ליתן לה כתובתה ונחלקו בגמרא רב ושמואל רב אמר הלכה כאנשי יהודה ושמואל אמר הלכה כאנשי גליל ואמרינן נמי בבל וכל פרוורהא נהוג כרב נהרדעא וכל פרוורהא נהוג כשמואל והרי"ף ז"ל והרמב"ם ז"ל פסקו כשמואל וכן הסכימו כל האחרונים ז"ל וכ"ה בתוספתא שאר כל הארצות כותבין כאנשי ירושלים וכן בירושלמי רבי אבהו אמר קסרין כיהודה ושאר ארצות כירושלים ולכן מן הסת' יש לנהוג כן אבל אם יש מקום שנהגו כיהודה וכרב הולכין אחר מנהגם כדמשמע מההיא בת מחוזא דהות נסיבא לנהרדעא (שם נד.) וכן ממ"ש בירושלמי דקסרין כיהודה אע"פ שאינה מבבל ופרוורהא דמארץ ישראל היא אלא שכיון שנהגו כן הולכין אחר המנהג שהכותב על דעת המנהג הוא כותב ואנחנו בבואנו בזאת הארץ לא ראינו מנהג בזה כי תושבי הארץ לא היו נוהגין בדיני תורתינו כי אם לפני שופט ישמעאלי' יובא כל ריב וגם קהל מיורקה אשר רוב קהלנו מהם לא היו נוהגין שם כי אם בדין הישמעאלי' ולזה אין להביט במנהגם כי אין להם מנהג לפי דין תורתינו ולזה נהגנו כאנשי גליל כפסק הריא"ף ז"ל והרמב"ם ז"ל והאחרונים ז"ל וכי ראו הקהל שנכסי היחידים מועטים ואם האלמנה תהיה נזונת לעולם לא ישאר דבר ליתומים עשו תקנות בעניני הנשואין הנעשים מהיום ההוא ואילך כי לא ראו לגרוע זכות הנשים בנשואין שנעשו כבר אבל ישארו על דין התלמוד וזה כמו שמונה שנים שנעשו התקנות ההם ומהם שכל זמן שירצו היורשין לפרוע לה כתובתה ולסלקה מזכות מזונותיה שיהא רשות בידם זולתי בג' חדשים ראשונים וכן תקנו לתועלת היתומים שהתוספת הנהוג לכתוב לבתולות שלא יגבו ממנו כלום זולתי אם תתגרש שלא ברצונה אבל במיתת הבעל לא תגבה מן התוספת כלום ודי לה שתגבה עקר כתובה והנדוניא שהכניס' בבגדי' יותר משווים והיא עצמה בלתה אותם וגם המעות הנשארים מן הנדוניא הוציא קצתם בצרכי הנשואין ועתה תגבה הכל האלמנה במעות משלם אין ראוי שתגבה התוספת מן היתומים ועוד תקנו אז תקנות אחרות וכל הנושא מן אז והנה על דעת התקנות ההם הוא נושא וכן כותבין בכתובה כהוגן וכתקון חכמים על פי התקנות שתקנו קהל אל גז"איר יצ"ו:
+
+
 
 ## Teshuva 108
 
@@ -13355,490 +13397,4 @@ footnotes:
 
 
 **תם** ונשלם. שבח לאל בורא עולם. הוגה על ידי בן ציון בלאאמ"ו מו"ה ירמיהו עקיבא זצ"ל אלפס.
-
-
-
----
-
-# Teshuvot haRashba part I
-
-שו"ת הרשב"א חלק א
-
-Link: [https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I](https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I)
-
-שאלות ותשובות מאת רבי שלמה בן אברהם בן אדרת, בן המאה ה-14,המכילות למעלה מ־3000 פסקי הלכה ומצוטטות רבות בשולחן ערוך.
-
-14th-century responsa by the Rashba, a student of the Ramban, with more than 3000 decisions; quoted often in the Shulchan Arukh.
-
-Sections: Teshuva-Paragraph
-
-Location: Responsa/Rishonim/Rashba
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Teshuvot haRashba I, Wien 1812 (Segments: 12, License: Public Domain)
-
-Version (En): Sefaria Responsa Anthology; Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 6)
-
-
-## Teshuva 150
-
-###### Teshuvot haRashba part I 150:1
-
-[https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/150:1](https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/150:1)
-
-
-שאלת מגלה שיש בדף הראשון שלה ברכות ופיוטים פסולה כמגלה הכתובה בין הכתובים אלא אם כן מיתרא או מחסרא פורתא או לא.
-
-
-###### Teshuvot haRashba part I 150:2
-
-[https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/150:2](https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/150:2)
-
-
-תשובה דברים פשוטים אני רואה כאן וכי מפני שיש ברכות בדף ראשון שלה מיפסלא ולא מינכרי שהיא מגלה לא אמרו אלא כשהיא בין הכתובים שבתוך הכרך כלו אינה נכרת המגלה עד דמיחסרא או מיתרא אבל זו בודאי נכר לכל שהיא המגלה שאנו חייבין לקרות בה ואדרבה אין הברכה והפיוט נכרין בה. ומיהו בין ניכרין בין אין ניכרין כשרה היא.
-
-
-###### Teshuvot haRashba part I 150:3
-
-[https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/150:3](https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/150:3)
-
-
-שו"ת הרשב"א חלק א סימן אלף רלז : ואני אומר דודאי באומר אשת פלוני זינתה עמי הוא ואחר מצטרפים להרגה. ומן הטעם שאמרת דתופסין מאי דקאמר זינתה ואין מקבלין מה שהסיק דבריו ואמר עמי. אבל באומר אני באתי על אשת פלוני מיד נתבטלה עדותו לגמרי משום דאי אפשר לומר בזה אלא לרצונו לא לאנסו. לפי שאין קושי אלא מרצון ואם שכב מדעת היה
-
-
-
-## Teshuva 253
-
-###### Teshuvot haRashba part I 253:1
-
-[https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/253:1](https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/253:1)
-
-
-ומה שאמרת הלכה למעשה בדברים שהן במחלוקת בין חכמי הפוסקים שזה אוסר וזה מתיר נאמר כדאי הוא פלוני המיקל לסמוך עליו או נאמר כיון שהרב האלפסי והר"מ במז"ל שוין בכל לדעת אחת זולתי במקומות ישנו דין מן החיוב הוא שנסמוך עליהם בין בקילהן בין בחומריהן ולא נסמוך על פוסק אחר להקל.
-
-
-Regarding biblical law, we follow the stringent position, as [the existence of multiple views is like having] a doubt concerning a biblical law. Regarding rab-binic law, we follow the lenient position, as is found in the first chapter of Avodah Zarah (7a). One who relies on the lenient position regarding biblical law, trans-gresses. He is among those about whom it is said “its stick directs it” (Hoshea 4:12), as we have said. However, if there is a rabbi in their place who has taught them, they follow his words. This is [seen in the case of] the difference between the land of Israel and the land of Bavel re-garding a certain fat on the innards –these prohibit eating it and those permit it. One may even eat it in secret in Bavel, if he plans on returning to be counted among the people of his place [Israel], even though it is a biblically forbidden fat according to those in Bavel.
-
-
-###### Teshuvot haRashba part I 253:2
-
-[https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/253:2](https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/253:2)
-
-
-תשובה תחלת כל דבר אומר שאין אומרין כדאי הוא פלוני לסמוך עליו בזמן שיש גדול ממנו בחכמה ובמנין דהלכה פסוקה היא דהולכי' אחר הגדול בחכמה ובמנין ואפילו בשעת הדחק אין סומכין על הקטן בחכמה ובמנין וכן במקום מחלקת יחיד ורבים אלא אם כן שעת הדחק שיש בו הפסד מרובה או כיוצא בזה וכמו שאמרו בפ' קמא דנדה (דף ט ב) ועשה רבי כרבי אליעזר לאחר שנזכר אמר כדאי הוא ר' אלעזר לסמוך עליו בשעת הדחק ואקשי' מאי לאחר שנזכר אילימא לאחר שנזכר דאין הלכה כרבי אלעזר אלא כרבנן בשעת הדחק היכי עביד כותיה אלא דלא איתמר לא הלכתא כמר ולא הלכתא כמר ומאי לאחר שנזכר דלאו יחיד פליג עליה אלא רבים פליגי עליה אמר כדאי הוא רבי אלעזר לסמוך עליו בשעת הדחק ואמרינן התם מאי שעת הדחק איכא דאמרי שעת בצורת הואי. איכא דאמרי אפיש עובדא וחשו רבנן לפסידא דטהרות. ומכל מקום עיקרי דברים אלו שאמרת יש בהן חלוקין שאין כל הפוסקי' והחכמים שוים ולא כל המקומות שוים מן הדין. כיצד שורת הדין אם שנים הפוסקים באחד זה אוסר וזה מתיר אם נודע האחד גדול בחכמה ובמנין ויצא שמו כן הולכי' אחריו בין להחמיר בין להקל היו שניהם שוין ולא נודע מי גדול משניהם בשל תורה הולכין אחר המחמיר דהוה ליה כספיקא דאוריית' ובשל סופרים הולכין אחר המקל וכדאיתא בריש פרק קמא דעבודה זרה (דף ז). ומי שסומך על המקל בשל תורה עובר וזה מאותן שנאמר עליהן (הושע ד׳:י״ב) ומקלו יגיד לו כמו שאמר' אבל אם היה רב אחד במקומם ולמדם הן הולכים אחר דבריו זהו חלוקת ארץ ישראל ובבל בתרבא דאיתרא דאלו אוסרין ואלו מתירי' ואוכלין בחשאי אפילו בבבל אם דעתו לחזור ולהמנות עם אנשי מקומו ואף על פי שהוא חלב דארייתא לדברי בני בבל. והנה במקומו של רבי אליעזר כורתין עצים לעשות פחמין לעשות אזמל ולא מיחו בידם חכמים לפי שהן עושין כדברי רבם: ובפרק כל הבשר (דף קיו) אמרינן לוי איקלע לבי יוסף רישבא איתיאו ליה רישא דטוסא בחלבא ולא אכל ולא אמר להו ולא מידי. כי אתא קמיה דרב אמר ליה אמאי לא תשמתינהו. אמר ליה אתריה דר' יהודה בן בתירא הוה ואמינא דילמא דרש להו כרבי יוסי הגלילי דאמר יצא בשר עוף שאין לו חלב. וכן רבים. ומן הדרך הזה כל שנהגו לעשות כל מעשיהם על פי אחד מגדולי הפוסקים במקום שנהגו לעשות כל מעשיהם על פי הלכות הרב אלפסי ז"ל ובמקומות שנהגו לעשות כל מעשיהם על פי חבור הר"מ במז"ל והרי עשו אלו הגדולים כרבם. ומיהו אם יש שם אחד חכם וראוי להוראה ורואה ראיה לאסור מה שהם מתירין נוהג בו איסור שאין אלו כרבם ממש דבמקום רבם אלו יעשו שלא כדבריו יקלו בכבוד רבם במקומו תרבא דאיתרא דבארץ ישראל שכלם נוהגין בו היתר כרבם שלמדם כל חלב לרבות חלב שעל הקרב. ובמקום שיש שנים שוים שהולכין אחר המחמי' בשל תורה דוקא בשהם אחד כנגד אחד אבל אם שנים הם כנגד האחד הולכין אחר הרוב. ואם יש תלמיד חכם ראוי להוראה ורואה דברי המקל בזה אפשר שיעשה כקילו מפני שהוא מסכים כהוראתו עם המיק' והם רבים כנגד היחיד. זהו שנראה לי בענינים אלו.
-
-
-In Rabbi Eliezer’s region, they would cut wood [on Shabbat] to make charcoal to make the knife [for circumcision], and the sages did not protest as they were acting like their teacher. And in the chapter Kol HaBasar (Chullin Chapter 8, 116a) it says, “Levi visited the town of Yosef Rishba. They served a head of fowl cooked in milk. He did not eat, and said nothing. When [Levi] returned to Rav, he said, “Why didn’t you excommunicate them?!” He replied, “That is the town of Rabbi Judah ben Beteira. I thought per-haps he expounds like Rabbi Yossi the Galilean’s opinion, who says ‘poultry meat is excluded [from the prohibition of meat and milk] for it does not produce milk.’” And so too in many cases. In a similar way, people who have accus-tomed themselves based on one of the great authorities, [such as] the places where they act in all their actions based on the laws of Rif z”l, and the places where they always act based on Ram-bam’s code -they have made these great ones their teachers. However, if there is a sage worthy of ruling, and he sees a proof to forbid what they permitted, he can forbid it, for this [deceased figure] is not actually their teacher, and if they were to act differently than their actual teacher in his place, it would be lessening the honor of their teacher in his place... In a place where there are two equal ones, they follow the strict one regarding biblical law, but only if it is one against one. However, it if is two against one, we follow the majority. And if a student worthy of issuing halachic rulings agrees with the posi-tion of the lenient one, perhaps they may follow his leniency because he agrees with the ruling of the lenient one and then it is majority against an individual.
-
-
-
-## Teshuva 395
-
-###### Teshuvot haRashba part I 395:1
-
-[https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/395:1](https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/395:1)
-
-
-**מונטפשליד לחכם רבי יעקב בר מכיר**
-
-
-###### Teshuvot haRashba part I 395:2
-
-[https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/395:2](https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/395:2)
-
-
-**כתב** מר כי ראית מה שהשבתי אני בענין הכפרה שעושין לנערי׳ בערבי יום הכפורי׳ ושאסרתי אני והנאך ואתה מוסיף עוד לומר שקרוב לומר שהשחיטה פסולה שזה כמו שוחט לשם חטאתו.
-
-
-###### Teshuvot haRashba part I 395:3
-
-[https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/395:3](https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/395:3)
-
-
-**אני מצאתי** מנהג זה פשוט בעירנו עם שאר דברי׳ שהיו נוהגין כיוצא בזה שהיו שוחטין תרנגול זקן לכפר׳ על הנער היולד וחותכי׳ ראשו ותולי׳ הראש בנוצתו בפתח הבית עם שומים והבלי׳ הרבה שנראו בעיני כדרכי האמורי ודחקתי על זה הרב׳ ובחסד עליון נשמעו דברי ולא נשאר מכל זה ומכיוצא באלו בעירנו מאומה. אף על פי ששמעתי מפי אנשים הגונים מאד מאשכנז היושבים עמנו בבית המדרש שכל רבני ארצם עושין כן ערבי יום הכפורים ושוחטין לכפרה אווזין ותרנגולין. גם שמעתי כי נשאל לרבינו האיי גאון ז"ל ואמר שכן נהגו. ועם כל זה מנעתי המנהג הזה מעירנו ומכל מקום איני רואה לפסול השחיט׳ מפני שלא פסלו אלא השוחט לשם דבר הנדר והנדב ודוקא תמימים אבל בעלי מומין לא לפי שכל הרואה יודע שאין זה לשם עולה ולשם שלמים דוקא אלא דברי הבאי בעלמא ולפיכך כתבתי אני בספרי ספר תורת הבית שהשוחט תרנגולין אווזין לשם אחד מכל אלו ששחיטתן כשרה לפי שהכל יודעין שאין אחד מאלו עולין לקרבן.
-
-
-
-## Teshuva 413
-
-###### Teshuvot haRashba part I 413:1
-
-[https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/413:1](https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/413:1)
-
-
-עוד יש לי מקום עיון בדברי הרב ז"ל שכתב אמרו בפי' כל שיש בו משום רפואה אין בו משום דרכי האמורי. רוצה בזה כל מה שיגזרהו העיון הטבעי הוא מותר וזולתו אסור ע"כ.
-
-
-There is another matter to scrutinize from the words of Maimonides, who wrote (Moreh Nevukhim 3:37): “They stated explicitly: ‘anything that has medicinal properties does not constitute Emorite ways.’ That is, anything that is derived by natural reason is permitted, and anything else is forbidden.”
-
-
-###### Teshuvot haRashba part I 413:2
-
-[https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/413:2](https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/413:2)
-
-
-ואני שואל כמסתפק בדברי הרב ז"ל מהו הדבר שיקראוהו הרב ז"ל שיגזרהו העיון הטבעי אם מה שיגזרהו עיון חכמי' שחברו ספרים בטבע כאריסטו וגאלינוס וחבריה' שחברו ספרים בטבע הסמים והמסעדים המועילים לפי עיונם וכל מה שלא השיג עיונם הוא בכלל איסור דרכי האמורי לפי שעיון חכמים אלו שהשתדלו בחכמת הטבע כולל כל מה שאפשר להיות פעל כל בעל טבע בטבעו ואצל עיון חכמים אלו יפסק מאפשרות העיון הטבעי זה באמת מה שלא יקבלהו השכל כי באמת הדברים הפועלים בסגלה אין פעולתם בפלא מהם אלא בטבע מסוגל רצוני לומר טבע לא ישיגנו עיון החכמים ואולי אפילו החכם שבחכמים לרוב העלם הטבע ההוא מכלל המין האנושי מצד שהוא אדם כסגלת האבן השואבת שהברזל קופץ עליה ויותר מזה מורגל ביורדי הים באניות תוחבין מחט בחתיכת עץ צף על פני המים ומראין לו אבן וישוט על פני המים עד שיפנה אל פני הסדן ושם ינוח ולא ישיג עיון טבע זה כל חכם שבחכמים אלו של חכמת הטבע ואם כן אף כל המינין בעלי הסגולות בטבע הם פועלים כסמים והמסעדים ואין בהם משום דרכי האמורי כמו שאין בדברים המפורסמים המועילים לפי העיון הטבעי של אלו החכמים ואולי עוד לא יגזרהו עיונם גזרו עיון החכם עליו השלום שעשה ספר רפואו' ידבר על הכל מן הארז אשר בלבנון ועד האזוב אשר בקיר וא"כ למה נאסור מה שיאמרוהו מצד הטבע המסוגל ושמא יגזרהו עיון החכם ע"ה ואע"פ שלא יגזרהו עיון אחד מאלו חכמי הטבע.
-
-
-I ask as one who is skeptical of Maimonides’s words: What is that thing that Maimonides would call “derived by natural reason”? Does this mean that it was derived by the study of those sages who composed books about nature, such as Aristotle, Galen, and their peers, who composed books on the nature of effective remedies and medicaments based on their studies, and that anything not attained by their studies is included in the prohibition on Emorite ways? Is it because the study of these sages’ efforts in the science of nature incorporates every natural phenomenon according to its nature? Are these sages the culmination of all possible natural inquiry? This, in truth, is unreasonable. For in truth, the things that work magically do not work by means that are external to them. Rather, their nature is magical, that is, their nature cannot be understood through the inquiry of wise men, perhaps even the wisest of all sages, due to the scope of nature’s concealment from the human race because of its very humanness. An example is the magic of a magnet, to which iron jumps. More than that, it is customary among seafarers to stick a pin through a piece of wood floating on the surface of the water and bring it close to a magnet, and then it will glide over the surface of the water until it points toward the pole; then it will stop. No sage among these sages of the science of nature can comprehend this by studying nature. Therefore, any object in nature with magical properties also functions like medicaments and remedies, and their use is not considered the ways of the Emorites, just like those well-known substances whose efficacy is based on the natural studies of those sages. Moreover, perhaps their studies have yet derived what has been derived from the studies of the wisest man (=King Solomon) to write a medical treatise: “He spoke of trees, from the cedars of Lebanon to the hyssop in the wall” (1 Melakhim 5:13). If so, who should we forbid that which they say comes from magical nature? Perhaps it has been derived from the study of the wisest man even though it has not derived from the studies of one of these sages of nature.
-
-
-###### Teshuvot haRashba part I 413:3
-
-[https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/413:3](https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/413:3)
-
-
-ועוד אני שואל כמסתפק בדברי הרב ז"ל מה שאמרו אביי ורבא כל שיש בו משום רפואה אין בו משום דרכי האמורי אמרו מה שיש בו משום רפואה לפי עיון החכמים האלה שחברו ספרים בטבע בלבד וזולת מה שהשיג עיונם אסור אם כן מה הוא שחדשו לנו אביי ורבא מקרא מלא דבר הכתוב ורפא ירפא מכאן שנתנה רשות לרופאים לרפאות. ולמה הביאו בגמרא דברי אביי ורבא באותה שמועה שדברו בה בדברים שיש בהם משום דרכי האמורי.
-
-
-I further question as one who is skeptical of Maimonides’s words about that which is stated by Abaye and Rava (Hullin 77b), “anything that has medicinal properties does not constitute Emorite ways.” Did they say “anything that has medicinal properties only according to the studies of those sages who composed treatises on nature”? Anything not attained by their studies is forbidden? If so, what is the novelty of what Abaye and Rava said? There is an explicit verse in Scripture, “he shall surely be healed,” from which we derive that physicians may practice medicine. Why did the Talmud cite the statement of Abaye and Rava in context of a passage, which discusses matters that constitute the ways of Emorites?
-
-
-###### Teshuvot haRashba part I 413:4
-
-[https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/413:4](https://torahapp.org/share/book/Teshuvot%20haRashba%20part%20I/r/413:4)
-
-
-ובאמת יראה שהדבר מוכרע ממקומו שהם התירו לרפואה אפילו מה שלא יגזרהו העיון הטבעי של חכמים אלו. ושלמה עליו השלום שעשה ספר רפואות חס ליה לעשות דרכי האמורי ומה שגנזו חזקיה והודו לו אינו משום שהיה בו דרכי האמורי אלא שהחכם בחכמתו עשה ספרו בענינים המועילים הרבה בטבעים הנגלים בין בטבעים המסוגלים עד שהיו העולם סומכים עליהם בחליים ובחליים לא היו דורשים את השם על כן גנזוהו והודו לו. וכענין שכתוב (ד"ה ב' י"ז) גם בחליו לא דרש אלהים כי ברופאים על כן גנזוהו אבל לא שרפוהו כי אין בו משו' דרכי האמורי אע"פ שכיתת נחש הנחושת.
-
-
-In truth, it seems obvious in context that they permitted even medicine that is not derived from these sages’ study of nature. King Solomon, who composed a medical treatise, was not, God forbid, following the ways of the Emorites. The book was hidden away by Hezekiah, and the rabbis praised him for it, not because it went in the ways of the Emorites, but because the wisest of men, in his great wisdom, composed a book on substances that are very effective, from the realm of revealed nature as well as magical nature. Ultimately, the world relied upon them in their illness, and in their illnesses they did not seek out God. Therefore, he hid it, and the rabbis conceded to him. This is similar to the verse (2 Divrei Hayamim 16:12): “Even in his (=King Asa of Judah) illness he did not seek out God, but only physicians.” Therefore they hid [the book], but they did not burn it, because it does not constitute the ways of Emorites, although he pulverized the copper snake.
-
-
-
----
-
-# Pe'er HaDor Teshuvot HaRambam
-
-פאר הדור תשובות הרמב"ם
-
-Link: [https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam)
-
-אוסף מן המאה ה-12 של תשובות הלכתיות ואיגרות בשלל נושאים, בהם משמעות העולם הבא והגדרת הכפירה, מאת רבי משה בן מימון.
-
-12th-century collection of responsa and public letters on topics like the world to come and heresy.
-
-Sections: Teshuva-Paragraph
-
-Location: Responsa/Rishonim/Rambam
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Teshuvot haRambam Vol 2 (Segments: 28, License: unknown)
-
-Version (En): Sefaria Responsa Anthology (Segments: 28)
-
-
-## Teshuva 132
-
-###### Pe'er HaDor Teshuvot HaRambam 132:1
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:1](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:1)
-
-
-שאלה:
-
-
-Question:
-
-
-###### Pe'er HaDor Teshuvot HaRambam 132:2
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:2](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:2)
-
-
-מה יאמר אדוננו בדבר בחור, שקנה שפחה יפת תואר והיא אצלו בחצרו, והחצר גדולה והוא דר עם אשת אביו ושלש בנותיה הקטנות. נפלו דין ודברים בינו ובין אחיו. תבעו (האח) אל השופט ואירעו ביניהם דין ודברים הרבה. אחר כך הלשין אחיו אותו אל השופט, שקנה שפחה נוצריה וגיירה והוא מתיחד עמה. באה השפחה (לפני השופט), ושאלה השופט, מה היא, אמרה: יהודיה. הציע לה הפשעות וסרבה ואמרה: אני, יהודיה בת יהודיה אני. החזיר אותה לו השופט ולקחה לביתו ורננה עליו העיר והיא עכשו נשארה בביתו.
-
-
-What would our master say on the matter of a bachelor who purchased a beautiful (“yefat to’ar”) slave woman, and she lives within his courtyard. The courtyard is large, and he lives there with his father’s wife and her three young daughters. There is a dispute between him and his brothers. They sued the brother before the judge, and many words were exchanged. Later, his brother informed on him to the judge, saying that he bought a Christian slave woman and converted her, and he secludes himself with her. The slave woman came before the judge, and the judge inquired about her status, to which she responded: “I am a Jewish woman.” The judged offered that she could declare to be Muslim, but she refused, saying: “I am a Jewish woman, daughter of a Jewish woman.” The judge restored her to him, and he took her to his home. The city is gossiping about him, and she is now living in his house.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 132:3
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:3](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:3)
-
-
-האם צריכים בית דין להוציאה מביתו משום יחוד, אע"פ שלא יתיחד עמה, משום שנאמר "והייתם נקיים מי"י ומישראל", או נאמר, משום שאשת אביו עמו בחצר, איננו חייבים להוציאה מאצלו. ואם בית דין צריכים להוציאה, מאיזה טעם תהיה הוצאתה, לפי שלא מצינו שאסרו אלא יחוד פנויה ויחוד בגויה, ומאיזה טעם נאסור ישיבתה בביתו? והאם לה דין יפת תואר אם לאו? יורנו רבינו ושכרו כפול מן השמים.
-
-
-Must the rabbinical court remove her from his house, as they are forbidden to seclude themselves, and even if he does not seclude himself with her, because the Torah states: “You shall stand blameless before the Lord and before Israel” (Bamidbar 32:22)? Or may we say that since his father’s wife dwells in the same courtyard, we are not required to remove her from him? And if the rabbinical court must remove her, what would be the reason for her removal? We do not find seclusion forbidden except with an unmarried woman and a non-Jewish woman. Why would we forbid her to live in his house? Does she have the status of a “beautiful captive woman” or not? May our teacher instruct us, and may his heavenly reward be doubled.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 132:4
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:4](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:4)
-
-
-התשובה:
-
-
-Response:
-
-
-###### Pe'er HaDor Teshuvot HaRambam 132:5
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:5](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:5)
-
-
-אין לה דין יפת תואר, לפי שזאת נתייחדה בדין תורה, משום שהותר ליקחה לאשה באותה העת, ר"ל בעת הכבוש, כשהיא בגיותה, מפני שלא דברה תורה אלא כנגד היצר, כמו שהותר להם באותה העת לאכול האסורים "ובתים מלאים כל טוב אפילו קדלי דחזירי", ואין להקיש על זה.
-
-
-She does not have the status of a beautiful captive woman, because this is a unique status conferred by Torah law, which permitted taking her as a wife at that specific time, namely, during a conquest, while she is still a gentile. The Torah spoke to counter the evil inclination, similar to the way it permitted them, at that time, to eat forbidden foods from the “homes fill with all manner of goodness” (Devarim 6:11), even bacon (Hullin 17a). Thus, this case is incomparable.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 132:6
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:6](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:6)
-
-
-וצריכים בית דין אחר זאת השמועה אשר לא טובה (לכפותו) להוציאה, או ישחררה וישאנה לאשה, אעפ"י שיש בזה כעין עברה, לפי שהנטען על השפחה ונשתחררה אסור לו לישאנה לכתחלה, לפי שכבר פסקנו פעמים אחדות בכגון אלו המקרים, שישחררה וישאנה. ועשינו זאת מפני תקנת השבים ואמרנו "מוטב שיאכל רוטב ולא שומן עצמו". וסמכנו על דבריהם ז"ל "עת לעשות לי"י הפרו תורתך". ומסייעין לו לישאנה בעדינות וברוך, ויקבעו לו מועד לישאנה או להוציאה, כמו שעשה עזרא ע"ה.
-
-
-The rabbinical court must, due to this bad report, force him to remove her or to emancipate and marry her. Even though this is akin to a sin, because one who is rumored to have slept with a slave woman may not, ab initio, marry her if she has been emancipated, we have already ruled several times on cases such as this that he should emancipate and marry her. We do this to pave the way for those who wish to repent, and we say that it is better for him to eat the sauce than to eat the actual fats. We rely on the words of the Sages: “It is a time to act for God, for they have breached Your Torah” (Tehilim 119:126; Berakhot 54a). We subtly and softly help him marry her, and we set a time by which he must marry her or remove her, as Ezra did (Ezra 10:10-44).
-
-
-###### Pe'er HaDor Teshuvot HaRambam 132:7
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:7](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:7)
-
-
-והאלהים יתעלה יתקן קלקולנו, כמו שהבטיח ואמר "ואסירה כל בדיליך".
-
-
-May God repair our breakdowns, as he promised: “I will remove all of your impurities” (Yeshayahu 1:25).
-
-
-###### Pe'er HaDor Teshuvot HaRambam 132:8
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:8](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:8)
-
-
-וכתב משה.
-
-
-So writes Moshe.
-
-
-
-## Teshuva 263
-
-###### Pe'er HaDor Teshuvot HaRambam 263:1
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:1](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:1)
-
-
-**שאלה** מה תאמר הדרת כבו' גדו' קדו' יק' מ"ו משה אור העולם מופת הזמן יהי שמו לעולם בר כבו' גדו' מרינו מורנו רב מימון הרב הגדול ז"ל בדבר עיר, שהנהיגו לה חכמיה ומכובדיה לישב בעת קריאת עשר הדברות בספר התורה בציבור, הואיל וזאת העיר היתה מקודם מעוטת החכמה וכאשר בא אליה רב גדול, כונן החכמה בה וגדר בה כמה גדרות.
-
-
-**Question:** What does the great, holy Eminence, our master and teacher Moshe, the light of the world, the wonder of our age, may his fame last forever, the son of our great and honored master, Rabbi Maimon, say regarding a city whose sages and prominent members instituted a custom to sit during the public reading of the Ten Commandments from a Torah scroll. This city was previously one with a dearth of wisdom, and when a great rabbi came, he established wisdom there and instituted several improvements.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:2
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:2](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:2)
-
-
-והיה מנהגם מקודם לפני בוא זה הרב ז"ל, שיעמדו כולם בעת קריאת הדברות בספר התורה בציבור מסיבת הדברות וביטל זה הרב לזה המנהג והנהיג להם לישב בעת קריאתן ומנעם מלעמוד.
-
-
-Before this rabbi arrived, the custom was that all would stand during the public reading of the Ten Commandments from a Torah scroll, in deference to the commandments, but this rabbi abolished that custom and instituted that they sit during the reading, preventing them from standing.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:3
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:3](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:3)
-
-
-ופשט המנהג דור אחר דור.
-
-
-The custom spread from one generation to the next.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:4
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:4](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:4)
-
-
-והופיעה תשובתו בחתימת ידו למי ששאלו בזה, והביא ראיה לדבריו ממה שביטלו רבותינו ז"ל שיקראו אותן עם קרית שמע מפני המינים, לפי שהם אומרים, שלהן מעלה על שאר התורה.
-
-
-A responsum has appeared, with his signature, to someone who asked him about this. He proved his assertion from the fact that the Sages abolished their recitation along with the *Shema* because of the heretics who say that [the Ten Commandments] are more important than the rest of the Torah.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:5
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:5](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:5)
-
-
-ואמר בכלל תשובתו, שכל מי שרוצה לקום בעת קריאת ספר התורה בעשר הדברות, ראוי לגעור בו, לפי שלעשות זאת (הוא מדרכי) המינים, המאמינים שלעשר הדברות מעלה על שאר התורה, לפי שכל דבר, אשר למינים בו אמונה שונה מדעת רבותינו ז"ל, חייבים אנו להתרחק (בו) מהם ולהבדל מהם.
-
-
-He stated in his responsum that in general, one who wishes to stand during the reading of the Ten Commandments from a Torah scroll should be reproached, because to do so is the way of heretics who believe that the Ten Commandments have more importance than the rest of the Torah, and because we must distance and separate ourselves from anything that the heretics believe differently from the Sages.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:6
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:6](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:6)
-
-
-הלא תראה כיצד אומרים עליהם השלום, מטמאין היו כהן השורף את הפרה להוציא מלבם של צדוקים. ובכמה מקומות הם אומרים אל תתנו מקום למינים לרדות, כל שכן בזה, אשר (בו) התרחקו מהם רבותינו מזמן.
-
-
-Witness how [the Sages], peace be upon them, said that the *kohen* who burnt the [red] heifer would be defiled, in order to deflate the morale of the Sadducees. And in several places, [the Sages] instruct us not to give heretics the opportunity to tyrannize—certainly in the present case, which our Sages distanced us from long ago.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:7
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:7](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:7)
-
-
-ובא לזאת העיר ממונה מממוני אחת הערים, ממי שמנהג אנשי עירו לעמוד בעת קריאת י' הדברות, ואין הוא מגיע אל זה הרב בחכמה. הוא נתמנה והתחיל עומד בעת קריאתן, ונמשכו אחריו בזה אנשים. ואמרו לו אנשי העיר: אין ראוי לנו לשנות מנהג אבותינו ואבות אבותינו ולהתרחק מהם במה שהנהיג להם מורם וממונם, והוא הרב, אשר הם ואנחנו ממימיו שותין.
-
-
-A judge from another city, where the local custom was to stand during the reading of the Ten Commandments, was appointed judge and came to this city, and he did not approach this rabbi intelligently. He was appointed judge, and he began standing during the reading, and others followed him. The people of the city said to him: it is not proper for us to change the custom of our fathers and forefathers and to distance ourselves from them regarding what their judge and teacher instituted for them. He is the rabbi, and we and they drink from his waters. Moreover, the Sages stated (*Pesahim* 50b):
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:8
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:8](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:8)
-
-
-וכבר אמרו ז"ל בני בישן נהוג דלא למיתי מצור לצידון במעלי שבתא. אתו בניהו לקמיה דר' יוחנן, אמרי ליה: אבהתן נהוג, אנן לא אפשר לן. אמר להן: כבר קבלו עליהו אבהתכון, וכתיב: שמע בני מוסר אביך וכו'.
-
-
-The people of Bet Shean customarily did not travel from Tyre to Sidon on Friday. Their sons came before R. Yohanan and said to him: “Our fathers had this practice, but it is intolerable for us.” He said to them: “Your fathers have already accepted it upon themselves, and it is written: ‘Heed, my son, the discipline of your father…’ (Mishlei 1:8).
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:9
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:9](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:9)
-
-
-ואמרו ג"כ מנא לן דמנהגא מלתא היא? אמר ר' שמעון בר אבא אמר ר' יוחנן: שמע בני.
-
-
-They further stated: “From where is it derived that custom is significant? R. Shimon b. Aba said in R. Yohanan’s name: ‘Heed, my son…’”
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:10
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:10](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:10)
-
-
-זה, אפילו כשאין בזה קשר מצד הדין, אין אנו יכולים להניח מנהג אבותינו ולהימשך אחרי מנהג עירך, כל שכן כשיש בזה מחלוקת ופרוד בינינו לבין עצמנו בדברי הלכה, וכבר אמרו לא תתגודדו לא תעשו אגדות אגדות. וכל שכן כשההלכה מחזקת אותנו בזה, כי כבר ביטלו מזמן שיאמרון עם קרית שמע, אפילו הוא מיושב, מפני תרעומת המינים, וכל שכן כשאנו מבדילים אותה בעמידה בה משאר התורה, ואף נעשים דומים לקראים, העומדים בעת קריאת התורה.
-
-
-That is, even when it is irrelevant to the legal aspect, we may not ignore the custom of our forefathers and follow the custom of your city. Certainly when it is a matter of dispute and division among us on a matter of *halakha*, they have said: “Do not cut yourself (*lo titgodedu*)” means “do not make factions (*agudot agudot*).” And certainly when the *halakha* supports us on this matter, for long ago they abolished the recitation along with the *Shema*, even for one who is sitting, because of the grievances of the heretics. And certainly when we stand and thus differentiate it from the entire Torah, and even become similar to Karaites, who stand during the reading of the Torah.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:11
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:11](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:11)
-
-
-אמר הוא: כבר מצינו שישראל, כששמעו אותן בעת שדבר (ה' אליהם), היו עומדים, כמ"ש ויתיצבו בתחתית ההר.
-
-
-He replied: We find that the Israelites, when they heard [the commandments] as God spoke them unto them, they were standing, as it is written: “They stood at the base of the mount” (Shemot 19:17).
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:12
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:12](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:12)
-
-
-אמרו: לא היה זה אלא להקביל פניו יתעלה ולשמוע דבריו, כמ"ש ויצא משה את העם לקראת האלהים, ואין זה חובה עלינו. ולו היה זה חובה, היינו מתחייבים כגון זה בקריאת אתם נצבים לפי שהיו עומדים.
-
-
-They said: That was only to receive the Almighty and heed His words, as it is written: “Moses went out with the people to meet God.” It is not binding upon us. And if it were obligatory, we would similarly be obligated to stand during the reading of “You are standing (*Atem nitzavim*),” since they were standing.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:13
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:13](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:13)
-
-
-אמר להם: הנה מצינום בבגדאד עומדים.
-
-
-He said to them: We find that in Baghdad they stand.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:14
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:14](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:14)
-
-
-אמרו לה: זה מפני שראש המתיבה או ראש הקהל הוא אשר יקרא, ויעמדו בפניו ואפשר שעשו כמותה מקצת ערים, לפי שראו חיצוניות מנהגם לעמוד, ואפילו היה זה מנהג אנשי בגדאד, איננו חייבים להימשך אחרי זה.
-
-
-They said to him: That is because the head of the academy or the head of the community is the one reading, and they stand for him. It is possible that some cities follow this practice because they saw the externalities of the custom to stand. Yet even if this would be the custom of the people of Baghdad, we are not obligated to follow it.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:15
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:15](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:15)
-
-
-יורינו אדוננו, אם יש לחוש לזה בזאת העת, ומה היא התרעומת, שחששו לה רבותינו, ואם (המינים) הם הקראים או הכותים, כי מקצתם אוחז בחיצוניות המקרא כולו ומקצתם אוחז בחיצוניות חלק ממנו, ומה מעלתן (של י' הדברות) על שאר התורה, והאם רשאי זה הממונה לבטל מנהג זאת העיר שיימשכו אחרי מנהגו ושנניח מנהג האבות, והאם ראיתו לעמוד מן ויתיצבו (היא) ראיה? יורינו אדוננו ושכרו כפול.
-
-
-Master, instruct us whether we should be concerned about this presently, and what is the grievance that our Sages were concerned about? The Karaites or the Samaritans? For some of them grasp the externalities of all Scripture, and some grasp the externalities of part of it. And what is the value of the Ten Commandments over the rest of the Torah? May this judge abolish the custom of this city so that it may follow his custom, abandoning the ancestral custom? And is his proof for standing from “and they stood” really proof? Teach us, master, and receive double reward.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:16
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:16](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:16)
-
-
-ה**תשובה** זה, אשר הנהיג הרב הנפטר נ"ע לישב, הוא הראוי, וראיותיו ראיות נכונות לפי דיני אנשי העיון, ואין להוסיף עליהן. וכך היה ראוי לעשות, (ר"ל) בכל מקום, שמנהגם לעמוד, צריך למנעם, בגלל מה שמגיע בזה מן ההפסד באמונה (ומה שמדמים), שיש בתורה מדרגות ומקצתה מעולה ממקצתה, וזה רע עד מאד. ומן הראוי לסתום כל הפתחים, שמביאים לזאת האמונה הרעה.
-
-
-**Reply:** That which the deceased rabbi, may he rest in peace, instituted is the proper custom, and his proofs are correct proofs according to the rules of logical men. There is nothing to add to them. It would be proper to do this everywhere that they customarily stand; they must be stopped because of the harm it causes to faith, as some people may imagine that there are various levels of Torah and that some parts are more exalted than other parts. This is a very bad thing. It is proper to block all openings that lead to such unrefined faith.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:17
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:17](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:17)
-
-
-ומה שטען החכם האחר, שבגדאד ומקצת הערים עושות זאת, אין זה ראיה בשום פנים, לפי שאם נמצא אנשים חולים, לא נחליא הבריא מאנשיהם, כדי שיהיו שווים, אלא נשתדל לנתח כל חולה שנוכל.
-
-
-The claim of the other sage that in Baghdad and several other cities they did this does not constitute proof. For if there are sick people, we do not make the healthy sick by those people so that all are equal. Rather, we try to operate on every sick person we can.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:18
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:18](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:18)
-
-
-ואלה הקראים אינם אלה אשר קורין אותם החכמים מינים, אלא קורין אותם צדוקין וביתוסין להוציא הכותים והמינים הם אשר נתפסדו להם האמונות בעיקרי התורה, ומכללם האומרים אין תורה מן השמים וכבר ביארו, שאין הפרש בין המכחיש התורה כולה או מכחיש פסוק אחד ואומר משה מפי עצמו אמרו.
-
-
-The Karaites are not those who the Sages call heretics. Rather, they call them Sadducees and Boethusians, as opposed to the Samaritans and heretics, who lack proper faith in the root of the Torah, for example, by saying that the Torah is not from heaven. We have already explained that there is no difference between one who denies [the divine origin] of the entire Torah and one who denies a single verse and says that Moses said it on his own.
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:19
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:19](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:19)
-
-
-והיה מן המינים מי שהאמין, שאין מן השמים אלא י' הדברות וששאר התורה משה מפי עצמו אמרו, ולכן ביטלו קריאתן בכל יום. ואסור בשום פנים לעשות בתורה מקצתה מעולה ממקצתה, ועיינו בדברינו בזה בפירוש המשנה בפרק חלק.
-
-
-There was a heretic who believed that only the Ten Commandments were from heaven, and the rest of the Torah was said by Moses himself. For this reason, [the Sages] abolished their daily recitation. And it is strictly forbidden to treat part of the Torah as being superior to another. See what we wrote on this in the *Commentary on the Mishna*, on *Helek* (*Sanhedrin* ch. 10).
-
-
-###### Pe'er HaDor Teshuvot HaRambam 263:20
-
-[https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:20](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/263:20)
-
-
-וכתב משה.
-
-
-Moshe has written.
 

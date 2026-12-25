@@ -28,7 +28,7 @@ Version (He): Friedberg Edition (Segments: 2, License: Public Domain)
 
 
 **ואם**
-**הקריבן יראה לי שהורצו.** מאי קמ"ל והיכן מצינו לפסול מן המובחר.
+ **הקריבן יראה לי שהורצו.** מאי קמ"ל והיכן מצינו לפסול מן המובחר.
 
 
 
@@ -42,6 +42,6 @@ Version (He): Friedberg Edition (Segments: 2, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Things%20Forbidden%20on%20the%20Altar/r/3:7:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Things%20Forbidden%20on%20the%20Altar/r/3:7:1)
 
 
-**ויראה**
-**לי שאע"פ שאין כל הפסולים וכו' אם עבר והקריבן אינו לוקה.** עיי"ש בכ"מ.
+**ויראה** 
+ **לי שאע"פ שאין כל הפסולים וכו' אם עבר והקריבן אינו לוקה.** עיי"ש בכ"מ.
 

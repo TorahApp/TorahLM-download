@@ -81,7 +81,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 312, License: Public Doma
 [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Sotah/r/1:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Sotah/r/1:2:3)
 
 
-**כדי טומאה**. פירש הר"ב כדי לצלות כו' באש בינונית. הרמב"ם:
+**כדי טומאה** . פירש הר"ב כדי לצלות כו' באש בינונית. הרמב"ם:
 
 
 ###### Tosafot Yom Tov on Mishnah Sotah 1:2:4

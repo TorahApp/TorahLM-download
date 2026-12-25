@@ -183,7 +183,7 @@ Chapter Two focuses on those instances where improper intent with regard to one 
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/14](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/14)
 
 
-**פרק שלישי**״הקומץ רבה״ — דן בנושאים שונים, תחילתו באופנים בהם אין מחשבה פסולה פוסלת את המנחה, באופנים שונים בהם מנחה יכולה להיפסל, בעיכוב של חלקי המנחה זה את זה, ואגב כך דנים בדברים שונים, בהלכה שהעדר אחד מחלקיהם הריהו מעכב (פוסל) את הכל. ובהרחבה דנה הגמרא בדיני מזוזה ותפילין.
+**פרק שלישי** ״הקומץ רבה״ — דן בנושאים שונים, תחילתו באופנים בהם אין מחשבה פסולה פוסלת את המנחה, באופנים שונים בהם מנחה יכולה להיפסל, בעיכוב של חלקי המנחה זה את זה, ואגב כך דנים בדברים שונים, בהלכה שהעדר אחד מחלקיהם הריהו מעכב (פוסל) את הכל. ובהרחבה דנה הגמרא בדיני מזוזה ותפילין.
 
 
 Chapter Three deals with multiple topics. The beginning of the chapter mentions those instances where improper intent with regard to a meal offering does not disqualify it. The chapter also discusses the parts of meal offerings that are indispensable to the whole, i.e., their absence or invalidation disqualifies the entire offering. In line with this last topic, the *mishnayot* cite various instances where the individual parts of an item are indispensable. It is in this context that the Gemara expands upon the *halakhot* of *mezuza* and phylacteries.
@@ -205,7 +205,7 @@ Chapter Four lists various items whose individual parts are not indispensable to
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/16](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/16)
 
 
-**פרק חמישי**״כל המנחות באות מצה״ — עוסק בכללי עשיית המנחות ופרטיהן.
+**פרק חמישי** ״כל המנחות באות מצה״ — עוסק בכללי עשיית המנחות ופרטיהן.
 
 
 Chapter Five describes the methods of preparation of the various types of meal offerings.
@@ -216,7 +216,7 @@ Chapter Five describes the methods of preparation of the various types of meal o
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/17](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/17)
 
 
-**פרק ששי**״רבי ישמעאל״ — עוסק בעיקר בדיני העומר, דרכי קצירתו התקנתו והקרבתו, ובהיתר התבואה החדשה (״חדש״) לאחר הבאת העומר, ובמקצת גם בדיני שתי הלחם הבאים בעצרת. ולצורך הענין בהוכחות שזמן הקרבת העומר הוא כדברי חכמים ביום שלאחר חג ראשון של פסח.
+**פרק ששי** ״רבי ישמעאל״ — עוסק בעיקר בדיני העומר, דרכי קצירתו התקנתו והקרבתו, ובהיתר התבואה החדשה (״חדש״) לאחר הבאת העומר, ובמקצת גם בדיני שתי הלחם הבאים בעצרת. ולצורך הענין בהוכחות שזמן הקרבת העומר הוא כדברי חכמים ביום שלאחר חג ראשון של פסח.
 
 
 Chapter Six extensively analyzes the halakhot pertaining to the omer meal offering. The chapter discusses the proper manner of harvesting and preparing the grain used for the omer as well as the permissibility of consuming the new crop after the sacrifice of the omer meal offering. The Gemara also cites many of the Sages' proofs that the omer must be sacrificed on the sixteenth of Nisan. Some halakhot relating to the two loaves of bread sacrificed from the new crop on Shavuot are examined as well.
@@ -227,7 +227,7 @@ Chapter Six extensively analyzes the halakhot pertaining to the omer meal offeri
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/18](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/18)
 
 
-**פרק שביעי**״אלו מנחות נקמצות״ — ממשיך את הדיון בכללי עשיית המנחות שונות.
+**פרק שביעי** ״אלו מנחות נקמצות״ — ממשיך את הדיון בכללי עשיית המנחות שונות.
 
 
 Chapter Seven continues the discussion with regard to the preparation and sacrifice of the various meal offerings.
@@ -249,7 +249,7 @@ Chapter Eight addresses the various halakhot of the thanks offering. The topics 
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/20](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/20)
 
 
-**פרק תשיעי**״כל קרבנות הצבור״ — עוסק בעיקר במקומות המובחרים שמהם מביאים מנחות, שמן ויין למזבח, ובדרכים שבהם נוטלים מכל מקום רק את המובחר ביותר.
+**פרק תשיעי** ״כל קרבנות הצבור״ — עוסק בעיקר במקומות המובחרים שמהם מביאים מנחות, שמן ויין למזבח, ובדרכים שבהם נוטלים מכל מקום רק את המובחר ביותר.
 
 
 Chapter Nine describes the optimal locations from which grain should be harvested for use in communal meal offerings, as well as the locations producing the best oil and wine. The methods for producing the best crop are also listed here, as well as those instances in which only the very finest produce would be used for an offering.
@@ -260,7 +260,7 @@ Chapter Nine describes the optimal locations from which grain should be harveste
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/21](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/21)
 
 
-**פרק עשירי**״שתי מדות״ — דן בנושאים שונים, בכלי המדה ודרכי המדידה, באחריותם של מספקי הזבחים והמנחות, וכן במקצת דיני סמיכת הקרבנות.
+**פרק עשירי** ״שתי מדות״ — דן בנושאים שונים, בכלי המדה ודרכי המדידה, באחריותם של מספקי הזבחים והמנחות, וכן במקצת דיני סמיכת הקרבנות.
 
 
 Chapter Ten addresses many topics, including which vessels were used for measuring and the manner of taking proper measurements, the responsibility of those providing the materials for offerings, and some of the halakhot of the requirement to place one's hands upon an offering before its slaughter.
@@ -282,7 +282,7 @@ Chapter Eleven discusses in part the two loaves of bread that were prepared from
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/23](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/23)
 
 
-**פרק שנים עשר**״המנחות והנסכים״ — דן בפדיון קדשים מכל הסוגים, ובעיקר בדיני הקדשת המנחות.
+**פרק שנים עשר** ״המנחות והנסכים״ — דן בפדיון קדשים מכל הסוגים, ובעיקר בדיני הקדשת המנחות.
 
 
 Chapter Twelve presents as its central topic the halakhot pertaining to the redemption of all items of sanctity, and the details of the consecration of meal offerings.
@@ -4916,7 +4916,7 @@ The tractate contains nine chapters in total, each of which deals primarily with
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/19](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/19)
 
 
-**פרק ראשון**״הלוקח עובר חמורו״ — עוסק בדיני ״פטר חמור״, מה הם בכורות החמורים החייבים בפדיון ואלה פטורים מפדיון.
+**פרק ראשון** ״הלוקח עובר חמורו״ — עוסק בדיני ״פטר חמור״, מה הם בכורות החמורים החייבים בפדיון ואלה פטורים מפדיון.
 
 
 Chapter One discusses the halakhot of a firstborn donkey, such as which donkeys are subject to having their offspring counted as a firstborn, and which are not.
@@ -4927,7 +4927,7 @@ Chapter One discusses the halakhot of a firstborn donkey, such as which donkeys 
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/20](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/20)
 
 
-**פרק שני**״הלוקח עובר פרתו״ — דן בבירור הלכתי דומה לגבי בכור בהמה טהורה.
+**פרק שני** ״הלוקח עובר פרתו״ — דן בבירור הלכתי דומה לגבי בכור בהמה טהורה.
 
 
 Chapter Two discusses similar issues with regard to the male firstborn of a kosher animal.
@@ -4938,7 +4938,7 @@ Chapter Two discusses similar issues with regard to the male firstborn of a kosh
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/21](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/21)
 
 
-**פרק שלישי**״הלוקח בהמה״ — עוסק בעיקר במקרה שבו נולד ולד לבהמה טהורה ואין ידוע בודאות אם הוא בכור, וכן באיסור הגיזה של הבכור.
+**פרק שלישי** ״הלוקח בהמה״ — עוסק בעיקר במקרה שבו נולד ולד לבהמה טהורה ואין ידוע בודאות אם הוא בכור, וכן באיסור הגיזה של הבכור.
 
 
 Chapter Three primarily discusses the halakha in situations where a kosher animal gives birth but it is not known with certainty whether or not the offspring is a firstborn, as well as the prohibition against shearing a firstborn animal.
@@ -4949,7 +4949,7 @@ Chapter Three primarily discusses the halakha in situations where a kosher anima
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/22](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/22)
 
 
-**פרק רביעי**״עד כמה״ — דן בעיקר בהעברת הבכור מבעליו הישראלים לרשות הכהן, באופנים בהם מתירים לכהן לשחוט את הבכור כשנפל בו מום, ובכלל זה דיני החשודים על דבר איסור.
+**פרק רביעי** ״עד כמה״ — דן בעיקר בהעברת הבכור מבעליו הישראלים לרשות הכהן, באופנים בהם מתירים לכהן לשחוט את הבכור כשנפל בו מום, ובכלל זה דיני החשודים על דבר איסור.
 
 
 Chapter Four discusses the transfer of a firstborn kosher animal from its Israelite owner to the priest, as well as the ways in which it is permitted for the priest to slaughter the animal when a blemish develops. In this chapter, the halakhot of those individuals who are suspected of violating a prohibition are also discussed.
@@ -4960,7 +4960,7 @@ Chapter Four discusses the transfer of a firstborn kosher animal from its Israel
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/23](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/23)
 
 
-**פרק חמישי**״כל פסולי המוקדשין״ — מהווה המשך לפרק הרביעי, ועוסק באופנים בהם יש חשש או ידיעה על הטלת מום במתכוון בבכור, ובמקרים של שחיטת בכור שלא על פי מומחה.
+**פרק חמישי** ״כל פסולי המוקדשין״ — מהווה המשך לפרק הרביעי, ועוסק באופנים בהם יש חשש או ידיעה על הטלת מום במתכוון בבכור, ובמקרים של שחיטת בכור שלא על פי מומחה.
 
 
 Chapter Five is a continuation of Chapter Four, and addresses situations where there is suspicion or knowledge that a blemish was intentionally caused to a firstborn animal, as well as situations where a firstborn animal was slaughtered without supervision by an expert in the halakhot of blemishes.
@@ -4971,7 +4971,7 @@ Chapter Five is a continuation of Chapter Four, and addresses situations where t
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/24](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/24)
 
 
-**פרק ששי**״על אלו מומין״ — מונה את המומים השונים שיש בבהמות הפוסלים אותן מהקרבה, ומתירים את הבכור בשחיטה מחוץ למקדש.
+**פרק ששי** ״על אלו מומין״ — מונה את המומים השונים שיש בבהמות הפוסלים אותן מהקרבה, ומתירים את הבכור בשחיטה מחוץ למקדש.
 
 
 Chapter Six lists the various blemishes that disqualify an animal from being sacrificed upon the altar and permit a firstborn animal to be slaughtered outside the Temple.
@@ -4982,7 +4982,7 @@ Chapter Six lists the various blemishes that disqualify an animal from being sac
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/25](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/25)
 
 
-**פרק שביעי**״מומין אלו״ — עוסק במומים שבבני אדם, הפוסלים את הכהן מלעבוד במקדש.
+**פרק שביעי** ״מומין אלו״ — עוסק במומים שבבני אדם, הפוסלים את הכהן מלעבוד במקדש.
 
 
 Chapter Seven discusses blemishes found in humans that disqualify a priest from performing the Temple service.
@@ -5004,7 +5004,7 @@ Chapter Eight discusses and defines the two types of human firstborns: A firstbo
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/27](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/27)
 
 
-**פרק תשיעי**״מעשר בהמה״ - מקיף כמעט את כל הדינים של מעשר בהמה.
+**פרק תשיעי** ״מעשר בהמה״ - מקיף כמעט את כל הדינים של מעשר בהמה.
 
 
 Finally, Chapter Nine surveys all of the halakhot related to the mitzva of animal tithe.
@@ -6978,7 +6978,7 @@ Chapter Four details the halakhot of valuations, particularly the issue of deter
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Arakhin,_Introduction%20to%20Arakhin/r/21](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Arakhin,_Introduction%20to%20Arakhin/r/21)
 
 
-**פרק חמישי**״האומר משקלי עלי״ — דן בדרכי האומדן והשומה בנדרי ההקדש, ובאופני גבייתם.
+**פרק חמישי** ״האומר משקלי עלי״ — דן בדרכי האומדן והשומה בנדרי ההקדש, ובאופני גבייתם.
 
 
 Chapter Five considers vows of consecration and the method of the collection of these obligations.
@@ -7000,7 +7000,7 @@ Chapter Six explicates the method of evaluating and collecting land as payment o
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Arakhin,_Introduction%20to%20Arakhin/r/23](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Arakhin,_Introduction%20to%20Arakhin/r/23)
 
 
-**פרק שביעי**״אין מקדישין״ — דן במקדיש שדה אחוזה ובפדיונה.
+**פרק שביעי** ״אין מקדישין״ — דן במקדיש שדה אחוזה ובפדיונה.
 
 
 Chapter Seven focuses on the consecration of an ancestral field and its redemption.
@@ -7011,7 +7011,7 @@ Chapter Seven focuses on the consecration of an ancestral field and its redempti
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Arakhin,_Introduction%20to%20Arakhin/r/24](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Arakhin,_Introduction%20to%20Arakhin/r/24)
 
 
-**פרק שמיני**״המקדיש את שדהו״ — דן בפדיון שדה מידי ההקדש שלא בשעת היובל, וכן בדיני חרמים.
+**פרק שמיני** ״המקדיש את שדהו״ — דן בפדיון שדה מידי ההקדש שלא בשעת היובל, וכן בדיני חרמים.
 
 
 Chapter Eight addresses the redemption of a consecrated field during the periods when the Jubilee Year is not in effect. It also discusses the halakhot of dedications.
@@ -10322,7 +10322,7 @@ Tractate Karetot consists of six chapters.
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/29](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/29)
 
 
-**פרק ראשון**״שלשים ושש״ — עוסק בעבירות עליהן מביאים קרבן חטאת קבועה, ובחטאת היולדת.
+**פרק ראשון** ״שלשים ושש״ — עוסק בעבירות עליהן מביאים קרבן חטאת קבועה, ובחטאת היולדת.
 
 
 Chapter One discusses those transgressions for the unwitting violation of which one must bring a fixed sin offering, and the sin offering of a woman after childbirth.
@@ -10333,7 +10333,7 @@ Chapter One discusses those transgressions for the unwitting violation of which 
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/30](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/30)
 
 
-**פרק שני**״ארבעה מחוסרי כפרה״ — עוסק בשאר קרבנות החטאת לסוגיהם, ובענין שפחה חרופה.
+**פרק שני** ״ארבעה מחוסרי כפרה״ — עוסק בשאר קרבנות החטאת לסוגיהם, ובענין שפחה חרופה.
 
 
 Chapter Two discusses other types of sin offerings, and the guilt offering of an espoused Canaanite maidservant.
@@ -10344,7 +10344,7 @@ Chapter Two discusses other types of sin offerings, and the guilt offering of an
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/31](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/31)
 
 
-**פרק שלישי**״אמרו לו״ — עוסק בידיעה המביאה לחיוב חטאת, וכיצד מביא אדם יותר מחטאת אחת.
+**פרק שלישי** ״אמרו לו״ — עוסק בידיעה המביאה לחיוב חטאת, וכיצד מביא אדם יותר מחטאת אחת.
 
 
 Chapter Three analyzes those cases where informing an individual that he has sinned leads to his liability to bring a sin offering, and in what circumstances a person is obligated to bring more than one sin offering.
@@ -10366,7 +10366,7 @@ Chapter Four focuses on the type of uncertainty for which one must bring a provi
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/33](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/33)
 
 
-**פרק חמישי**״דם שחיטה״ — עוסק בעיקרו באיסור דם.
+**פרק חמישי** ״דם שחיטה״ — עוסק בעיקרו באיסור דם.
 
 
 Chapter Five examines the prohibition against consuming blood.
@@ -10377,7 +10377,7 @@ Chapter Five examines the prohibition against consuming blood.
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/34](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/34)
 
 
-**פרק שישי**״המביא אשם״ — חוזר לדון בענייני אשם תלוי, על מה הוא בא, ובדיני קרבן עולה ויורד.
+**פרק שישי** ״המביא אשם״ — חוזר לדון בענייני אשם תלוי, על מה הוא בא, ובדיני קרבן עולה ויורד.
 
 
 Chapter Six returns to the matter of the provisional guilt offering in order to clarify when it is brought, and it also analyzes the halakhot of the sliding-scale offering.
@@ -10435,7 +10435,7 @@ Moreover the Lord spoke to Moshe, saying, Take thou also to thee the best spices
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Perek%20I/r/5](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Perek%20I/r/5)
 
 
-**וַיְדַבֵּר יְהֹוָה אֶל־מֹשֶׁה לֵּאמֹֽר׃ דַּבֵּר אֶל־בְּנֵי יִשְׂרָאֵל לֵאמֹר אִשָּׁה כִּי תַזְרִיעַ וְיָלְדָה זָכָר וְטָֽמְאָה שִׁבְעַת יָמִים כִּימֵי נִדַּת דְּוֺתָהּ תִּטְמָֽא׃ וּבַיּוֹם הַשְּׁמִינִי יִמּוֹל בְּשַׂר עׇרְלָתֽוֹ׃ וּשְׁלֹשִׁים יוֹם וּשְׁלֹשֶׁת יָמִים תֵּשֵׁב בִּדְמֵי טׇהֳרָהֿ בְּכׇל־קֹדֶשׁ לֹֽא־תִגָּע וְאֶל־הַמִּקְדָּשׁ לֹא תָבֹא עַד־מְלֹאת יְמֵי טׇהֳרָֽהּ׃ וְאִם־נְקֵבָה תֵלֵד וְטָמְאָה שְׁבֻעַיִם כְּנִדָּתָהּ וְשִׁשִּׁים יוֹם וְשֵׁשֶׁת יָמִים תֵּשֵׁב עַל־דְּמֵי טׇהֳרָֽהֿ׃ וּבִמְלֹאת ׀ יְמֵי טׇהֳרָהּ לְבֵן אוֹ לְבַת תָּבִיא כֶּבֶשׂ בֶּן־שְׁנָתוֹ לְעֹלָה וּבֶן־יוֹנָה אוֹ־תֹר לְחַטָּאת אֶל־פֶּתַח אֹֽהֶל־מוֹעֵד אֶל־הַכֹּהֵֽן׃ וְהִקְרִיבוֹ לִפְנֵי יְהֹוָה וְכִפֶּר עָלֶיהָ וְטָהֲרָהֿ מִמְּקֹר דָּמֶיהָ זֹאת תּוֹרַת הַיֹּלֶדֶת לַזָּכָר אוֹ לַנְּקֵבָֽה׃ וְאִם־לֹא תִמְצָא יָדָהּ דֵּי שֶׂה וְלָקְחָה שְׁתֵּֽי־תֹרִים אוֹ שְׁנֵי בְּנֵי יוֹנָה אֶחָד לְעֹלָה וְאֶחָד לְחַטָּאת וְכִפֶּר עָלֶיהָ הַכֹּהֵן וְטָהֵֽרָה׃** (ויקרא יב, א-ח)
+**וַיְדַבֵּר יְהֹוָה אֶל־מֹשֶׁה לֵּאמֹֽר׃ דַּבֵּר אֶל־בְּנֵי יִשְׂרָאֵל לֵאמֹר אִשָּׁה כִּי תַזְרִיעַ וְיָלְדָה זָכָר וְטָֽמְאָה שִׁבְעַת יָמִים כִּימֵי נִדַּת דְּוֺתָהּ תִּטְמָֽא׃ וּבַיּוֹם הַשְּׁמִינִי יִמּוֹל בְּשַׂר עׇרְלָתֽוֹ׃ וּשְׁלֹשִׁים יוֹם וּשְׁלֹשֶׁת יָמִים תֵּשֵׁב בִּדְמֵי טׇהֳרָהֿ בְּכׇל־קֹדֶשׁ לֹֽא־תִגָּע וְאֶל־הַמִּקְדָּשׁ לֹא תָבֹא עַד־מְלֹאת יְמֵי טׇהֳרָֽהּ׃ וְאִם־נְקֵבָה תֵלֵד וְטָמְאָה שְׁבֻעַיִם כְּנִדָּתָהּ וְשִׁשִּׁים יוֹם וְשֵׁשֶׁת יָמִים תֵּשֵׁב עַל־דְּמֵי טׇהֳרָֽהֿ׃ וּבִמְלֹאת ׀ יְמֵי טׇהֳרָהּ לְבֵן אוֹ לְבַת תָּבִיא כֶּבֶשׂ בֶּן־שְׁנָתוֹ לְעֹלָה וּבֶן־יוֹנָה אוֹ־תֹר לְחַטָּאת אֶל־פֶּתַח אֹֽהֶל־מוֹעֵד אֶל־הַכֹּהֵֽן׃ וְהִקְרִיבוֹ לִפְנֵי יְהֹוָה וְכִפֶּר עָלֶיהָ וְטָהֲרָהֿ מִמְּקֹר דָּמֶיהָ זֹאת תּוֹרַת הַיֹּלֶדֶת לַזָּכָר אוֹ לַנְּקֵבָֽה׃ וְאִם־לֹא תִמְצָא יָדָהּ דֵּי שֶׂה וְלָקְחָה שְׁתֵּֽי־תֹרִים אוֹ שְׁנֵי בְּנֵי יוֹנָה אֶחָד לְעֹלָה וְאֶחָד לְחַטָּאת וְכִפֶּר עָלֶיהָ הַכֹּהֵן וְטָהֵֽרָה׃**  (ויקרא יב, א-ח)
 
 
 *And the Lord spoke to Moshe saying, Speak to the children of Yisra᾽el, saying, If a woman have conceived seed, and born a man child: then she shall be unclean seven days; as in the days of her menstrual sickness shall she be unclean. And on the eighth day the flesh of his foreskin shall be circumcised. And she shall then continue in the blood of her purifying for thirty three days: she shall touch no hallowed thing, nor come in to the sanctuary, until the days of her purifying are fulfilled. But if she bear a female child, then she shall be unclean two weeks, as in her menstruation: and she shall continue in the blood of her purifying for sixty six days. And when the days of her purifying are fulfilled, for a son or for a daughter, she shall bring a lamb of the first year for a burnt offering, and a young pigeon, or a turtledove, for a sin offering, to the door of the Tent of Meeting, to the priest: who shall offer it before the Lord, and make atonement for her; and she shall be cleansed from the issue of her blood. This is the Tora for her that has born a male or a female. And if she be not able to bring a lamb, then she shall bring two turtledoves, or two young pigeons; the one for the burnt offering, and the other for a sin offering: and the priest shall make atonement for her, and she shall be clean.* (Leviticus 12:1-8)
@@ -11679,7 +11679,7 @@ This tractate consists of six chapters, each of which focuses on a specific topi
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Meilah,_Introduction%20to%20Meilah/r/10](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Meilah,_Introduction%20to%20Meilah/r/10)
 
 
-**פרק ראשון**״קדשי קדשים״ — עוסק בדין המעילה בקדשי המזבח, קדשי קדשים וקדשים קלים, מתי מועלים בהם ומתי לא.
+**פרק ראשון** ״קדשי קדשים״ — עוסק בדין המעילה בקדשי המזבח, קדשי קדשים וקדשים קלים, מתי מועלים בהם ומתי לא.
 
 
 Chapter One examines the question of when offerings of the most sacred order and offerings of lesser sanctity are and are not subject to the halakhot of misuse.
@@ -11723,7 +11723,7 @@ Chapter Four deals primarily with the issue of different items combining to form
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Meilah,_Introduction%20to%20Meilah/r/14](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Meilah,_Introduction%20to%20Meilah/r/14)
 
 
-**פרק חמישי**״הנהנה מן ההקדש״ — מברר את עיקרי מעשה המעילה, בהנאה מן ההקדש, בפגם ההקדש, ובהוצאת הדבר מרשות ההקדש לרשות חולין.
+**פרק חמישי** ״הנהנה מן ההקדש״ — מברר את עיקרי מעשה המעילה, בהנאה מן ההקדש, בפגם ההקדש, ובהוצאת הדבר מרשות ההקדש לרשות חולין.
 
 
 Chapter Five discusses the definition of the basic acts of misuse: Deriving benefit from consecrated property, degradation of consecrated property, and removing the property from the domain of the Temple treasury to that of an ordinary person.
@@ -11734,7 +11734,7 @@ Chapter Five discusses the definition of the basic acts of misuse: Deriving bene
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Meilah,_Introduction%20to%20Meilah/r/15](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Meilah,_Introduction%20to%20Meilah/r/15)
 
 
-**פרק ששי**״השליח שעשה״ — דן ברובו בחיוב המעילה באופנים שונים הנעשים שלא על ידי הבעלים, אלא על ידי שלוחיו או המחזיקים בפקדונו.
+**פרק ששי** ״השליח שעשה״ — דן ברובו בחיוב המעילה באופנים שונים הנעשים שלא על ידי הבעלים, אלא על ידי שלוחיו או המחזיקים בפקדונו.
 
 
 Chapter Six deals with cases of misuse where the prohibition is not violated directly by the owners, but by their agents or those in possession of the property as a deposit.

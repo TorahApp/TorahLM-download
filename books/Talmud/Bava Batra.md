@@ -30,7 +30,7 @@ Versions (En):
 **הַשּׁוּתָּפִין** שֶׁרָצוּ לַעֲשׂוֹת מְחִיצָה בְּחָצֵר – בּוֹנִין אֶת הַכּוֹתֶל בְּאֶמְצַע. מָקוֹם שֶׁנָּהֲגוּ לִבְנוֹת גְּוִיל, גָּזִית, כְּפִיסִין, לְבֵינִין – בּוֹנִין; הַכֹּל כְּמִנְהַג הַמְּדִינָה.
 
 
-**MISHNA:** **Partners who wished to make a partition [*meḥitza*] in** a jointly owned **courtyard build the wall** for the partition **in the middle** of the courtyard. What is this wall fashioned from? In **a place where it is customary to build** such a wall with **non-chiseled stone [*gevil*],** or **chiseled stone [*gazit*],** or **small bricks [*kefisin*],** or **large bricks [*leveinim*], they must build** the wall with that material. **Everything is in accordance with the regional custom.**
+**MISHNA: Partners who wished to make a partition [*meḥitza*] in** a jointly owned **courtyard build the wall** for the partition **in the middle** of the courtyard. What is this wall fashioned from? In **a place where it is customary to build** such a wall with **non-chiseled stone [*gevil*],** or **chiseled stone [*gazit*],** or **small bricks [*kefisin*],** or **large bricks [*leveinim*], they must build** the wall with that material. **Everything is in accordance with the regional custom.**
 
 
 ###### Bava Batra 2a:2
@@ -1002,7 +1002,7 @@ Rava from Parzika **said to him: Granted,** in **the former clause** the *tanna*
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: הֲלָכָה כְּרַבִּי יוֹסֵי, דְּאָמַר: אִם עָמַד וְגָדַר אֶת הָרְבִיעִית – מְגַלְגְּלִין עָלָיו אֶת הַכֹּל. לָא שְׁנָא עָמַד נִיקָּף, לָא שְׁנָא עָמַד מַקִּיף.
 
 
-**GEMARA:** **Rav Yehuda says** that **Shmuel says:** The ***halakha*** is **in accordance with** the opinion of **Rabbi Yosei, who says** that **if he arose and built a partition** on **the fourth** side of the field, the court **imposes upon** the owner of the inner field the responsibility to pay his share for **all** of the partitions. The Gemara comments: It **is no different** if it was the owner of the **surrounded** field who **arose** and built a partition on the fourth side, and it **is no different** if it was the owner of the **surrounding** field who **arose** and built a partition on the fourth side. The *halakha* is the same in both cases.
+**GEMARA: Rav Yehuda says** that **Shmuel says:** The ***halakha*** is **in accordance with** the opinion of **Rabbi Yosei, who says** that **if he arose and built a partition** on **the fourth** side of the field, the court **imposes upon** the owner of the inner field the responsibility to pay his share for **all** of the partitions. The Gemara comments: It **is no different** if it was the owner of the **surrounded** field who **arose** and built a partition on the fourth side, and it **is no different** if it was the owner of the **surrounding** field who **arose** and built a partition on the fourth side. The *halakha* is the same in both cases.
 
 
 ###### Bava Batra 4b:9
@@ -1181,7 +1181,7 @@ The court **does not obligate** the reluctant neighbor to contribute to the buil
 **גְּמָ׳** אָמַר רֵישׁ לָקִישׁ: הַקּוֹבֵעַ זְמַן לַחֲבֵירוֹ, וְאָמַר לוֹ: ״פְּרַעְתִּיךָ בְּתוֹךְ זְמַנִּי״ – אֵינוֹ נֶאֱמָן; וּלְוַאי שֶׁיִּפְרַע בִּזְמַנּוֹ. אַבָּיֵי וְרָבָא דְּאָמְרִי תַּרְוַיְיהוּ: עֲבִיד אִינִישׁ דְּפָרַע בְּגוֹ זִימְנֵיהּ – זִימְנִין דְּמִתְרְמוּ לֵיהּ זוּזֵי, אָמַר: אֵיזִיל אֶיפְרְעֵיהּ,
 
 
-**GEMARA:** **Reish Lakish says:** If a lender **set a time for another** to repay the loan that he had extended to him **and** when the debt came due the borrower **said to** the lender: **I** already **repaid you within the time, he is not deemed credible,** as people do not ordinarily repay their debts before they are due. The lender would be happy **if** the borrower **would only repay** his debt **on time. Abaye and Rava** disagree with Reish Lakish, **as they both say: A person is apt to repay** his debt **within its time,** i.e., before it is due. This is because **sometimes he happens to have money** and the borrower **says** to himself: **I will go** and **repay** my debt
+**GEMARA: Reish Lakish says:** If a lender **set a time for another** to repay the loan that he had extended to him **and** when the debt came due the borrower **said to** the lender: **I** already **repaid you within the time, he is not deemed credible,** as people do not ordinarily repay their debts before they are due. The lender would be happy **if** the borrower **would only repay** his debt **on time. Abaye and Rava** disagree with Reish Lakish, **as they both say: A person is apt to repay** his debt **within its time,** i.e., before it is due. This is because **sometimes he happens to have money** and the borrower **says** to himself: **I will go** and **repay** my debt
 
 
 
@@ -3054,7 +3054,7 @@ Similarly, the court does **not** divide **a hall [*hateraklin*], a drawing room
 **גְּמָ׳** אָמַר רַבִּי אַסִּי אָמַר רַבִּי יוֹחָנָן: אַרְבַּע אַמּוֹת שֶׁאָמְרוּ – חוּץ מִשֶּׁל פְּתָחִים. תַּנְיָא נָמֵי הָכִי: אֵין חוֹלְקִים אֶת הֶחָצֵר – עַד שֶׁיְּהֵא בָּהּ שְׁמוֹנֶה אַמּוֹת לָזֶה, וּשְׁמוֹנֶה אַמּוֹת לָזֶה. וְהָא אֲנַן תְּנַן: אַרְבַּע אַמּוֹת לָזֶה, וְאַרְבַּע אַמּוֹת לָזֶה! אֶלָּא שְׁמַע מִינַּהּ – כִּדְרַבִּי אַסִּי; שְׁמַע מִינַּהּ.
 
 
-**GEMARA:** **Rabbi Asi says** that **Rabbi Yoḥanan says: The four cubits** of the courtyard **which they said** each of the joint owners must receive is **in addition to** the space in front of **the entrances** to each of the houses that is assigned to the owner of the house for loading and unloading. **That** opinion **is also taught** in a *baraita*: The court **does not divide a courtyard unless** its area is sufficient so that **there will be in it eight cubits for this one and eight cubits for that one.** The Gemara asks: **But didn’t we learn** in the mishna that it suffices that there be **four cubits for this one and four cubits for that one? Rather, conclude from it** that the *baraita* was taught **in accordance with the opinion of Rabbi Asi.** The Gemara affirms: **Conclude from it** that it is so.
+**GEMARA: Rabbi Asi says** that **Rabbi Yoḥanan says: The four cubits** of the courtyard **which they said** each of the joint owners must receive is **in addition to** the space in front of **the entrances** to each of the houses that is assigned to the owner of the house for loading and unloading. **That** opinion **is also taught** in a *baraita*: The court **does not divide a courtyard unless** its area is sufficient so that **there will be in it eight cubits for this one and eight cubits for that one.** The Gemara asks: **But didn’t we learn** in the mishna that it suffices that there be **four cubits for this one and four cubits for that one? Rather, conclude from it** that the *baraita* was taught **in accordance with the opinion of Rabbi Asi.** The Gemara affirms: **Conclude from it** that it is so.
 
 
 ###### Bava Batra 11a:11
@@ -4979,7 +4979,7 @@ The Gemara asks: **But with regard to Miriam it is not written: “By the mouth 
 **מַתְנִי׳** לֹא יַחְפּוֹר אָדָם בּוֹר סָמוּךְ לְבוֹרוֹ שֶׁל חֲבֵירו,ֹ וְלֹא שִׁיח, וְלֹא מְעָרָה, וְלֹא אַמַּת הַמַּיִם, וְלֹא נִבְרֶכֶת כּוֹבְסִין – אֶלָּא אִם כֵּן הִרְחִיק מִכּוֹתֶל חֲבֵירוֹ שְׁלֹשָׁה טְפָחִים, וְסָד בְּסִיד.
 
 
-**MISHNA:** **A person may not dig a pit close to the pit of another,** in order to avoid damaging the latter’s pit. **And** similarly, one **may not** dig **a ditch, nor a cave,** i.e., a covered pit, **nor a water channel, nor a launderer’s pond,** which is a pit used for washing clothes, **unless he distanced** all of these **three handbreadths from the wall of another and he plasters lime** on the place where there is water.
+**MISHNA: A person may not dig a pit close to the pit of another,** in order to avoid damaging the latter’s pit. **And** similarly, one **may not** dig **a ditch, nor a cave,** i.e., a covered pit, **nor a water channel, nor a launderer’s pond,** which is a pit used for washing clothes, **unless he distanced** all of these **three handbreadths from the wall of another and he plasters lime** on the place where there is water.
 
 
 ###### Bava Batra 17a:9
@@ -6056,7 +6056,7 @@ The mishna teaches: **And** there must be a distance of **three** handbreadths *
 **מַתְנִי׳** לֹא יַעֲמִיד אָדָם תַּנּוּר בְּתוֹךְ הַבַּיִת, אֶלָּא אִם כֵּן יֵשׁ עַל גַּבָּיו גּוֹבַהּ אַרְבַּע אַמּוֹת. הָיָה מַעֲמִידוֹ בַּעֲלִיָּיה – צָרִיךְ שֶׁיְּהֵא תַּחְתָּיו מַעֲזִיבָה שְׁלֹשָׁה טְפָחִים. וּבַכִּירָה – טֶפַח.
 
 
-**MISHNA:** **A person may not set up an oven inside a house unless there is a space four cubits high above it,** i.e., between the top of the oven and the ceiling, to avoid burning the ceiling, which serves as the floor of the residence above. If **one was setting up** an oven **in the upper story, there must be a plaster floor beneath it,** which serves as the ceiling of the lower story, at least **three handbreadths** thick, so that the ceiling below does not burn. **And** in the case **of a stove** the plaster floor must be at least one **handbreadth** thick.
+**MISHNA: A person may not set up an oven inside a house unless there is a space four cubits high above it,** i.e., between the top of the oven and the ceiling, to avoid burning the ceiling, which serves as the floor of the residence above. If **one was setting up** an oven **in the upper story, there must be a plaster floor beneath it,** which serves as the ceiling of the lower story, at least **three handbreadths** thick, so that the ceiling below does not burn. **And** in the case **of a stove** the plaster floor must be at least one **handbreadth** thick.
 
 
 ###### Bava Batra 20b:9
@@ -6571,7 +6571,7 @@ On **that day Rav Pappa and Rav Huna, son of Rav Yehoshua, seized Rav Adda bar A
 **מַתְנִי׳** מִי שֶׁהָיָה כּוֹתְלוֹ סָמוּךְ לְכוֹתֶל חֲבֵירוֹ, לֹא יִסְמוֹךְ לוֹ כּוֹתֶל אַחֵר, אֶלָּא אִם כֵּן הִרְחִיק מִמֶּנּוּ אַרְבַּע אַמּוֹת. הַחַלּוֹנוֹת – בֵּין מִלְּמַעְלָן, בֵּין מִלְּמַטָּן, בֵּין כְּנֶגְדָּן – אַרְבַּע אַמּוֹת.
 
 
-**MISHNA:** **One whose wall was close to the wall of another may not** build **another wall close** to the neighbor’s wall **unless he distances it four cubits from** the wall of the neighbor. And one who desires to build a wall opposite **the windows** of a neighbor’s house must distance the wall **four cubits** from the windows, **whether above, below, or opposite.**
+**MISHNA: One whose wall was close to the wall of another may not** build **another wall close** to the neighbor’s wall **unless he distances it four cubits from** the wall of the neighbor. And one who desires to build a wall opposite **the windows** of a neighbor’s house must distance the wall **four cubits** from the windows, **whether above, below, or opposite.**
 
 
 ###### Bava Batra 22a:14
@@ -6695,7 +6695,7 @@ The Gemara suggests: **Come** and **hear** a further difficulty from the mishna 
 **מַתְנִי׳** מַרְחִיקִין אֶת הַסּוּלָּם מִן הַשּׁוֹבָךְ אַרְבַּע אַמּוֹת, כְּדֵי שֶׁלֹּא תִּקְפּוֹץ הַנְּמִיָּיה. וְאֶת הַכּוֹתֶל מִן הַמַּזְחֵילָה אַרְבַּע אַמּוֹת, כְּדֵי שֶׁיְּהֵא זוֹקֵף אֶת הַסּוּלָּם.
 
 
-**MISHNA:** **One must distance** his **ladder four cubits from** a neighbor’s **dovecote so that a mongoose will not** be able to **jump** from the ladder to the dovecote and devour the birds. **And** one must distance his **wall four cubits from a roof gutter, so that** the neighbor **can lean a ladder** in the empty space to clean and repair the gutter.
+**MISHNA: One must distance** his **ladder four cubits from** a neighbor’s **dovecote so that a mongoose will not** be able to **jump** from the ladder to the dovecote and devour the birds. **And** one must distance his **wall four cubits from a roof gutter, so that** the neighbor **can lean a ladder** in the empty space to clean and repair the gutter.
 
 
 ###### Bava Batra 22b:11
@@ -6706,7 +6706,7 @@ The Gemara suggests: **Come** and **hear** a further difficulty from the mishna 
 **גְּמָ׳** לֵימָא מַתְנִיתִין דְּלָא כְּרַבִּי יוֹסֵי? דְּאִי רַבִּי יוֹסֵי, הָא אָמַר: זֶה חוֹפֵר בְּתוֹךְ שֶׁלּוֹ, וְזֶה נוֹטֵעַ בְּתוֹךְ שֶׁלּוֹ!
 
 
-**GEMARA:** **Let us say that the mishna is not in accordance with** the opinion of **Rabbi Yosei, as, if** it were in accordance with the opinion of **Rabbi Yosei, doesn’t** he **say** with regard to planting a tree next to a neighbor’s cistern: **This one digs within his** land, **and that one plants within his** land, and neither individual need consider what is happening in the property of the other?
+**GEMARA: Let us say that the mishna is not in accordance with** the opinion of **Rabbi Yosei, as, if** it were in accordance with the opinion of **Rabbi Yosei, doesn’t** he **say** with regard to planting a tree next to a neighbor’s cistern: **This one digs within his** land, **and that one plants within his** land, and neither individual need consider what is happening in the property of the other?
 
 
 ###### Bava Batra 22b:12
@@ -6764,7 +6764,7 @@ Abaye said to Rav Yosef: **But they have established an acquired privilege** to 
 **מַתְנִי׳** מַרְחִיקִין אֶת הַשּׁוֹבָךְ מִן הָעִיר חֲמִשִּׁים אַמָּה. וְלֹא יַעֲשֶׂה אָדָם שׁוֹבָךְ בְּתוֹךְ שֶׁלּוֹ, אֶלָּא אִם כֵּן יֵשׁ לוֹ חֲמִשִּׁים אַמָּה לְכׇל רוּחַ. רַבִּי יְהוּדָה אוֹמֵר: בֵּית אַרְבַּעַת כּוֹרִין – מְלֹא שֶׁגֶר הַיּוֹנֶה. וְאִם לְקָחוֹ – אֲפִילּוּ בֵּית רוֹבַע, הֲרֵי הוּא בְּחֶזְקָתוֹ.
 
 
-**MISHNA:** **One must distance a dovecote fifty cubits from the city** to prevent doves from eating seeds in the town. **And a person should not establish a dovecote within his own** property **unless he has fifty cubits in each direction** between the dovecote and the edge of his property. **Rabbi Yehuda says** that one must have surrounding the dovecote the **area required for sowing four *kor*** of seed on each side, which generally extends **as far as a dove flies** in a single flight. **And if one bought** the dovecote with the land, **he has the acquired privilege** of its use **even if** it has surrounding it only the **area required for sowing a quarter-*kav* of seed [*beit rova*]** around it, and he need not remove it from there.
+**MISHNA: One must distance a dovecote fifty cubits from the city** to prevent doves from eating seeds in the town. **And a person should not establish a dovecote within his own** property **unless he has fifty cubits in each direction** between the dovecote and the edge of his property. **Rabbi Yehuda says** that one must have surrounding the dovecote the **area required for sowing four *kor*** of seed on each side, which generally extends **as far as a dove flies** in a single flight. **And if one bought** the dovecote with the land, **he has the acquired privilege** of its use **even if** it has surrounding it only the **area required for sowing a quarter-*kav* of seed [*beit rova*]** around it, and he need not remove it from there.
 
 
 ###### Bava Batra 23a:4
@@ -6877,7 +6877,7 @@ The Gemara answers: It was **necessary** for the *tanna* of the mishna to state 
 **גְּמָ׳** אָמַר רַבִּי חֲנִינָא: רוֹב וְקָרוֹב – הוֹלְכִין אַחַר הָרוֹב; וְאַף עַל גַּב דְּרוּבָּא דְּאוֹרָיְיתָא וְקוּרְבָא דְּאוֹרָיְיתָא – אֲפִילּוּ הָכִי, רוּבָּא עֲדִיף.
 
 
-**GEMARA:** **Rabbi Ḥanina says:** When resolving an uncertainty with regard to the halakhic status of an item, e.g., a found item, if the status of the **majority** of like items indicates that it has one status **but** the item in question is **proximate** to a source that indicates otherwise, one **follows the majority. And even though** the *halakha* of **majority** applies **by Torah law and** the *halakha* **of proximity** also applies **by Torah law, even so the majority is preferable.**
+**GEMARA: Rabbi Ḥanina says:** When resolving an uncertainty with regard to the halakhic status of an item, e.g., a found item, if the status of the **majority** of like items indicates that it has one status **but** the item in question is **proximate** to a source that indicates otherwise, one **follows the majority. And even though** the *halakha* of **majority** applies **by Torah law and** the *halakha* **of proximity** also applies **by Torah law, even so the majority is preferable.**
 
 
 ###### Bava Batra 23b:3
@@ -7125,7 +7125,7 @@ The Gemara further relates that **there were these jugs of wine that were found 
 **מַתְנִי׳** מַרְחִיקִין אֶת הָאִילָן מִן הָעִיר עֶשְׂרִים וְחָמֵשׁ אַמָּה, וּבֶחָרוּב וּבַשִּׁקְמָה – חֲמִשִּׁים אַמָּה. אַבָּא שָׁאוּל אוֹמֵר: כׇּל אִילַן סְרָק חֲמִשִּׁים אַמָּה. וְאִם הָעִיר קָדְמָה – קוֹצֵץ, וְאֵינוֹ נוֹתֵן דָּמִים; וְאִם אִילָן קָדַם – קוֹצֵץ, וְנוֹתֵן דָּמִים; סָפֵק זֶה קָדַם וְסָפֵק זֶה קָדַם – קוֹצֵץ, וְאֵינוֹ נוֹתֵן דָּמִים.
 
 
-**MISHNA:** **One must distance a tree twenty-five cubits from the city, and** in the cases **of a carob tree and of a sycamore tree,** which have a great many branches, they must be distanced **fifty cubits. Abba Shaul says: Every barren tree** must be distanced **fifty cubits. And if the city preceded** the tree, as one later planted the tree alongside the city, he **cuts down** the tree, **and** the city **does not give money** to the tree’s owner in compensation. **And if the tree preceded** the city, which expanded after one planted the tree until it reached the tree, he **cuts down** the tree **and** the city **gives money** to its owner. If it is **uncertain whether this one was first or that one was first,** he **cuts down** the tree **and** the city **does not give money.**
+**MISHNA: One must distance a tree twenty-five cubits from the city, and** in the cases **of a carob tree and of a sycamore tree,** which have a great many branches, they must be distanced **fifty cubits. Abba Shaul says: Every barren tree** must be distanced **fifty cubits. And if the city preceded** the tree, as one later planted the tree alongside the city, he **cuts down** the tree, **and** the city **does not give money** to the tree’s owner in compensation. **And if the tree preceded** the city, which expanded after one planted the tree until it reached the tree, he **cuts down** the tree **and** the city **gives money** to its owner. If it is **uncertain whether this one was first or that one was first,** he **cuts down** the tree **and** the city **does not give money.**
 
 
 ###### Bava Batra 24b:3
@@ -7257,7 +7257,7 @@ The Gemara answers: **There,** if it were a case **of certainty** the tree would
 **מַתְנִי׳** מַרְחִיקִין אֶת גּוֹרֶן קָבוּעַ מִן הָעִיר חֲמִשִּׁים אַמָּה. לֹא יַעֲשֶׂה אָדָם גּוֹרֶן קָבוּעַ בְּתוֹךְ שֶׁלּוֹ, אֶלָּא אִם כֵּן יֵשׁ לוֹ חֲמִשִּׁים אַמָּה לְכׇל רוּחַ; וּמַרְחִיק מִנְּטִיעוֹתָיו שֶׁל חֲבֵירוֹ וּמִנִּירוֹ, בִּכְדֵי שֶׁלֹּא יַזִּיק.
 
 
-**MISHNA:** **One must distance a permanent threshing floor fifty cubits from the city,** so that the chaff will not harm the city’s residents. Furthermore, **a person should not establish a permanent threshing floor** even **on his own** property **unless he has fifty cubits** of open space **in every direction. And one must distance** a threshing floor **from the plantings of another and from** another’s **plowed field** far **enough that it does not cause damage.**
+**MISHNA: One must distance a permanent threshing floor fifty cubits from the city,** so that the chaff will not harm the city’s residents. Furthermore, **a person should not establish a permanent threshing floor** even **on his own** property **unless he has fifty cubits** of open space **in every direction. And one must distance** a threshing floor **from the plantings of another and from** another’s **plowed field** far **enough that it does not cause damage.**
 
 
 ###### Bava Batra 24b:15
@@ -7337,7 +7337,7 @@ The Gemara asks with regard to the *baraita*: **Granted,** one must distance his
 **מַתְנִי׳** מַרְחִיקִין אֶת הַנְּבֵלוֹת וְאֶת הַקְּבָרוֹת וְאֶת הַבּוּרְסְקִי מִן הָעִיר – חֲמִשִּׁים אַמָּה. אֵין עוֹשִׂין בּוּרְסְקִי אֶלָּא לְמִזְרַח הָעִיר. רַבִּי עֲקִיבָא אוֹמֵר: לְכׇל רוּחַ הוּא עוֹשֶׂה, חוּץ מִמַּעֲרָבָהּ; וּמַרְחִיק חֲמִשִּׁים אַמָּה. וּמֵרְחִיקִין אֶת הַמִּשְׁרָה מִן הַיָּרָק, וְאֶת הַכְּרֵישִׁין מִן הַבְּצָלִים, וְאֶת הַחַרְדָּל מִן הַדְּבוֹרִים. וְרַבִּי יוֹסֵי מַתִּיר בְּחַרְדָּל.
 
 
-**MISHNA:** **One must distance** animal **carcasses, and graves, and a tannery [*haburseki*],** a place where hides are processed, **fifty cubits from the city. One may establish a tannery only on the east side of the city,** because winds usually blow from the west and the foul smells would therefore be blown away from the residential area. **Rabbi Akiva says: One may establish** a tannery **on any side** of a city **except for the west,** as the winds blowing from that direction will bring the odors into the city, **and one must distance** it **fifty cubits** from the city. **One must distance from vegetables water in which flax is steeped,** because this water ruins them; **and** likewise one must distance **leeks from onions, and mustard from bees. And Rabbi Yosei permits** one not to do so in the case **of mustard.**
+**MISHNA: One must distance** animal **carcasses, and graves, and a tannery [*haburseki*],** a place where hides are processed, **fifty cubits from the city. One may establish a tannery only on the east side of the city,** because winds usually blow from the west and the foul smells would therefore be blown away from the residential area. **Rabbi Akiva says: One may establish** a tannery **on any side** of a city **except for the west,** as the winds blowing from that direction will bring the odors into the city, **and one must distance** it **fifty cubits** from the city. **One must distance from vegetables water in which flax is steeped,** because this water ruins them; **and** likewise one must distance **leeks from onions, and mustard from bees. And Rabbi Yosei permits** one not to do so in the case **of mustard.**
 
 
 ###### Bava Batra 25a:3
@@ -7348,7 +7348,7 @@ The Gemara asks with regard to the *baraita*: **Granted,** one must distance his
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: רַבִּי עֲקִיבָא הֵיכִי קָאָמַר? לְכׇל רוּחַ הוּא עוֹשֶׂה וְסוֹמֵךְ, חוּץ מִמַּעֲרָבָהּ – דְּמַרְחִיק חֲמִשִּׁים אַמָּה וְעוֹשֶׂה; אוֹ דִּלְמָא: לְכׇל רוּחַ הוּא עוֹשֶׂה וּמַרְחִיק חֲמִשִּׁים אַמָּה, חוּץ מִמַּעֲרָבָהּ – דְּאֵינוֹ עוֹשֶׂה כְּלָל?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: With regard to **what** case **is Rabbi Akiva speaking?** Did he mean that **one may establish** a tannery **on any side** of a city, **and** one may even **place** the tannery **close** to the city, **except for the west side,** where **one must establish it at a distance of fifty cubits? Or perhaps** he meant that **one may establish** a tannery **on any side and distance it fifty cubits, except for the west side,** where one **may not establish** a tannery **at all.**
+**GEMARA: A dilemma was raised before** the Sages: With regard to **what** case **is Rabbi Akiva speaking?** Did he mean that **one may establish** a tannery **on any side** of a city, **and** one may even **place** the tannery **close** to the city, **except for the west side,** where **one must establish it at a distance of fifty cubits? Or perhaps** he meant that **one may establish** a tannery **on any side and distance it fifty cubits, except for the west side,** where one **may not establish** a tannery **at all.**
 
 
 ###### Bava Batra 25a:4
@@ -7604,7 +7604,7 @@ The Gemara asks: **But Rabbi Yehoshua ben Levi says** that **the Divine Presence
 **מַתְנִי׳** מַרְחִיקִין אֶת הָאִילָן מִן הַבּוֹר עֶשְׂרִים וְחָמֵשׁ אַמָּה, וּבְחָרוּב וּבַשִּׁקְמָה – חֲמִשִּׁים אַמָּה; בֵּין מִלְּמַעְלָה בֵּין מִן הַצַּד. אִם הַבּוֹר קָדְמָה – קוֹצֵץ וְנוֹתֵן דָּמִים, וְאִם אִילָן קָדַם – לֹא יָקוֹץ. סָפֵק זֶה קָדַם וְסָפֵק זֶה קָדַם – לֹא יָקוֹץ. רַבִּי יוֹסֵי אוֹמֵר: אַף עַל פִּי שֶׁהַבּוֹר קוֹדֶמֶת לָאִילָן – לֹא יָקוֹץ, שֶׁזֶּה חוֹפֵר בְּתוֹךְ שֶׁלּוֹ וְזֶה נוֹטֵעַ בְּתוֹךְ שֶׁלּוֹ.
 
 
-**MISHNA:** **One must distance a tree twenty-five cubits from a cistern, and** in the case **of a carob and of a sycamore tree,** whose roots extend farther, one must distance the tree **fifty cubits.** This is the *halakha* **whether** the cistern or tree **is** located **above or to the side** of the other. **If** the digging of **the cistern preceded** the tree, the owner of the tree **cuts down** the tree **and** the owner of the cistern **pays** him **money. And if the tree preceded** the cistern the owner of the tree need **not cut down** the tree. If it is **uncertain whether this came first or that came first,** the owner of the tree need **not cut down** the tree. **Rabbi Yosei says: Even if the cistern preceded the tree,** the owner of the tree need **not cut down** the tree. This is due to the fact **that this one digs in his own** property, **and that one plants in his own** property.
+**MISHNA: One must distance a tree twenty-five cubits from a cistern, and** in the case **of a carob and of a sycamore tree,** whose roots extend farther, one must distance the tree **fifty cubits.** This is the *halakha* **whether** the cistern or tree **is** located **above or to the side** of the other. **If** the digging of **the cistern preceded** the tree, the owner of the tree **cuts down** the tree **and** the owner of the cistern **pays** him **money. And if the tree preceded** the cistern the owner of the tree need **not cut down** the tree. If it is **uncertain whether this came first or that came first,** the owner of the tree need **not cut down** the tree. **Rabbi Yosei says: Even if the cistern preceded the tree,** the owner of the tree need **not cut down** the tree. This is due to the fact **that this one digs in his own** property, **and that one plants in his own** property.
 
 
 ###### Bava Batra 25b:12
@@ -7706,7 +7706,7 @@ The Gemara asks: **And according to** the opinion of **Ravina,** who rejects thi
 **מַתְנִי׳** לֹא יִטַּע אָדָם אִילָן סָמוּךְ לִשְׂדֵה חֲבֵירוֹ, אֶלָּא אִם כֵּן הִרְחִיק מִמֶּנּוּ אַרְבַּע אַמּוֹת – אֶחָד גְּפָנִים וְאֶחָד כׇּל אִילָן. הָיָה גָּדֵר בֵּינָתַיִם – זֶה סוֹמֵךְ לַגָּדֵר מִכָּאן, וְזֶה סוֹמֵךְ לַגָּדֵר מִכָּאן.
 
 
-**MISHNA:** **A person may not plant a tree near the field of another unless he distances it four cubits from** the field. This is the case **whether** he is planting **grapevines or any** kind of **tree.** If there **was a fence between** them, **this** one **may place,** i.e., plant, his grapevines or trees **close to the fence from here, and that** one **may place,** i.e., plant, his produce **close to the fence from there.**
+**MISHNA: A person may not plant a tree near the field of another unless he distances it four cubits from** the field. This is the case **whether** he is planting **grapevines or any** kind of **tree.** If there **was a fence between** them, **this** one **may place,** i.e., plant, his grapevines or trees **close to the fence from here, and that** one **may place,** i.e., plant, his produce **close to the fence from there.**
 
 
 ###### Bava Batra 26a:6
@@ -8144,7 +8144,7 @@ By contrast, **when Ravin came** from Eretz Yisrael, he related that **Rabbi Yo�
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: אַבָּא שָׁאוּל – אַרֵישָׁא קָאֵי, אוֹ אַסֵּיפָא קָאֵי?
 
 
-**GEMARA:** **A dilemma was raised before them:** Is **Abba Shaul referring to the first clause** of the mishna, which states that a tree extending into a neighbor’s field is cut only to the height of an ox goad, and Abba Shaul maintains that barren trees have the same *halakha* as carob and sycamore trees in that they are cut along the plumb line? **Or** is he **referring to the latter clause,** which discusses an irrigated field, and he permits cutting only barren trees along the plumb line, but not fruit trees?
+**GEMARA: A dilemma was raised before them:** Is **Abba Shaul referring to the first clause** of the mishna, which states that a tree extending into a neighbor’s field is cut only to the height of an ox goad, and Abba Shaul maintains that barren trees have the same *halakha* as carob and sycamore trees in that they are cut along the plumb line? **Or** is he **referring to the latter clause,** which discusses an irrigated field, and he permits cutting only barren trees along the plumb line, but not fruit trees?
 
 
 ###### Bava Batra 27b:14
@@ -8331,7 +8331,7 @@ With regard to **a non-irrigated field,** i.e., one that is watered by rain, in 
 **גְּמָ׳** אָמַר רַבִּי יוֹחָנָן, שָׁמַעְתִּי מֵהוֹלְכֵי אוּשָׁא שֶׁהָיוּ אוֹמְרִים: מִנַּיִן לַחֲזָקָה שָׁלֹשׁ שָׁנִים? מִשּׁוֹר הַמּוּעָד – מָה שׁוֹר הַמּוּעָד, כֵּיוָן שֶׁנָּגַח שָׁלֹשׁ נְגִיחוֹת – נְפַק לֵיהּ מֵחֶזְקַת תָּם, וְקָם לֵיהּ בְּחֶזְקַת מוּעָד; הָכָא נָמֵי, כֵּיוָן דְּאַכְלַהּ תְּלָת שְׁנִין – נְפַק לַהּ מֵרְשׁוּת מוֹכֵר, וְקָיְימָא לַהּ בִּרְשׁוּת לוֹקֵחַ.
 
 
-**GEMARA:** **Rabbi Yoḥanan says: I heard from those who travel to Usha** to study with the Sages there **that they would say: From where** is it derived **that presumptive ownership** is established in **three years? From the forewarned ox: Just as** in the case of **a forewarned ox, once it has** intentionally **gored three gorings, it left** the **presumptive status of an innocuous** ox **and it is established as** having the **presumptive status of a forewarned** ox, **here too, once he has** worked and **profited** from the land for **three years,** the land **left the possession of** the **seller, and it is established** as being **in the possession of** the **buyer.**
+**GEMARA: Rabbi Yoḥanan says: I heard from those who travel to Usha** to study with the Sages there **that they would say: From where** is it derived **that presumptive ownership** is established in **three years? From the forewarned ox: Just as** in the case of **a forewarned ox, once it has** intentionally **gored three gorings, it left** the **presumptive status of an innocuous** ox **and it is established as** having the **presumptive status of a forewarned** ox, **here too, once he has** worked and **profited** from the land for **three years,** the land **left the possession of** the **seller, and it is established** as being **in the possession of** the **buyer.**
 
 
 ###### Bava Batra 28a:7
@@ -10206,7 +10206,7 @@ The assumption that lodging a protest would be effective must be correct, **sinc
 **גְּמָ׳** מַאי קָסָבַר תַּנָּא קַמָּא? אִי קָסָבַר מֶחָאָה שֶׁלֹּא בְּפָנָיו הָוְיָא מֶחָאָה, אֲפִילּוּ יְהוּדָה וְגָלִיל נָמֵי! אִי קָסָבַר מֶחָאָה שֶׁלֹּא בְּפָנָיו לָא הָוְיָא מֶחָאָה, אֲפִילּוּ יְהוּדָה וִיהוּדָה נָמֵי לָא!
 
 
-**GEMARA:** **What does the first *tanna* hold** in ruling that the prior owner and the field need be in the same province in order for the possessor to establish presumptive ownership? **If he holds** that **a protest that is** lodged **not in the presence of** the one possessing the field **is** a valid **protest, even** in the case where one is in **Judea and** one is in the **Galilee,** the protest should be valid **as well. If he holds** that **a protest** lodged **not in his presence is not** a valid **protest, even** in the case where one is in **Judea and** the other one is in **Judea,** the protest should **not** be valid **as well.**
+**GEMARA: What does the first *tanna* hold** in ruling that the prior owner and the field need be in the same province in order for the possessor to establish presumptive ownership? **If he holds** that **a protest that is** lodged **not in the presence of** the one possessing the field **is** a valid **protest, even** in the case where one is in **Judea and** one is in the **Galilee,** the protest should be valid **as well. If he holds** that **a protest** lodged **not in his presence is not** a valid **protest, even** in the case where one is in **Judea and** the other one is in **Judea,** the protest should **not** be valid **as well.**
 
 
 ###### Bava Batra 38a:6
@@ -10675,7 +10675,7 @@ The Gemara explains why the wife does not acquire it as well. **One who observed
 **מַתְנִי׳** כׇּל חֲזָקָה שֶׁאֵין עִמָּהּ טַעֲנָה, אֵינָהּ חֲזָקָה. כֵּיצַד? אָמַר לוֹ: ״מָה אַתָּה עוֹשֶׂה בְּתוֹךְ שֶׁלִּי?״ וְהוּא אָמַר לוֹ: ״שֶׁלֹּא אָמַר לִי אָדָם דָּבָר מֵעוֹלָם״ – אֵינָהּ חֲזָקָה.
 
 
-**MISHNA:** **Any possession that is not accompanied by a claim** explaining how the possessor became the owner **is not** sufficient to establish the **presumption** of ownership. **How so?** If the prior owner **said to** the possessor: **What are you doing in my** land? **And** the possessor **said to him** in response: I am in possession of the land **because no person ever said anything to me** about my being here, i.e., he states no valid claim as to why he would be the owner of the land, his mere use **is not** sufficient to establish the **presumption** of ownership.
+**MISHNA: Any possession that is not accompanied by a claim** explaining how the possessor became the owner **is not** sufficient to establish the **presumption** of ownership. **How so?** If the prior owner **said to** the possessor: **What are you doing in my** land? **And** the possessor **said to him** in response: I am in possession of the land **because no person ever said anything to me** about my being here, i.e., he states no valid claim as to why he would be the owner of the land, his mere use **is not** sufficient to establish the **presumption** of ownership.
 
 
 ###### Bava Batra 41a:3
@@ -10978,7 +10978,7 @@ The Gemara asks: **Is this to say that** with regard to **a buyer,** the transac
 **מַתְנִי׳** הָאוּמָּנִין, וְהַשּׁוּתָּפִין, וְהָאֲרִיסִין, וְהָאַפּוֹטְרוֹפִּין – אֵין לָהֶם חֲזָקָה. לֹא לָאִישׁ חֲזָקָה בְּנִכְסֵי אִשְׁתּוֹ, וְלֹא לָאִשָּׁה חֲזָקָה בְּנִכְסֵי בַּעֲלָהּ; וְלֹא לָאָב בְּנִכְסֵי הַבֵּן, וְלֹא לַבֵּן בְּנִכְסֵי הָאָב.
 
 
-**MISHNA:** **Craftsmen** who are in possession of items that they are repairing, **and partners, and sharecroppers, and stewards [*veha’apotropin*] do not have** the ability to establish the **presumption** of ownership with regard to property in their possession, as their possession is not indicative of ownership. Similarly, **a man does not have** the ability to establish the **presumption** of ownership **with regard to his wife’s property, and a wife does not have** the ability to establish the **presumption** of ownership **with regard to her husband’s property. And a father** similarly **does not have** the ability to establish the **presumption** of ownership **with regard to a son’s property, and a son does not have** the ability to establish the **presumption** of ownership **with regard to a father’s property.** A husband and wife, or son and father, use each other’s property freely. Possession is therefore not indicative of ownership.
+**MISHNA: Craftsmen** who are in possession of items that they are repairing, **and partners, and sharecroppers, and stewards [*veha’apotropin*] do not have** the ability to establish the **presumption** of ownership with regard to property in their possession, as their possession is not indicative of ownership. Similarly, **a man does not have** the ability to establish the **presumption** of ownership **with regard to his wife’s property, and a wife does not have** the ability to establish the **presumption** of ownership **with regard to her husband’s property. And a father** similarly **does not have** the ability to establish the **presumption** of ownership **with regard to a son’s property, and a son does not have** the ability to establish the **presumption** of ownership **with regard to a father’s property.** A husband and wife, or son and father, use each other’s property freely. Possession is therefore not indicative of ownership.
 
 
 ###### Bava Batra 42a:9
@@ -11003,7 +11003,7 @@ The mishna continues: **In what** case **is this statement,** that one establish
 **גְּמָ׳** אֲבוּהּ דִּשְׁמוּאֵל וְלֵוִי תָּנוּ: שׁוּתָּף אֵין לוֹ חֲזָקָה, וְכׇל שֶׁכֵּן אוּמָּן. שְׁמוּאֵל תָּנֵי: אוּמָּן אֵין לוֹ חֲזָקָה, אֲבָל שׁוּתָּף יֵשׁ לוֹ חֲזָקָה. וְאַזְדָּא שְׁמוּאֵל לְטַעְמֵיהּ – דְּאָמַר שְׁמוּאֵל: הַשּׁוּתָּפִין מַחְזִיקִין זֶה עַל זֶה, וּמְעִידִין זֶה עַל זֶה, וְנַעֲשִׂים שׁוֹמְרֵי שָׂכָר זֶה לָזֶה.
 
 
-**GEMARA:** **Shmuel’s father and Levi taught: A partner does not have** the ability to establish the **presumption** of ownership of property in his possession, **and, all the more so,** this inability applies to **a craftsman** as well. But **Shmuel teaches: A craftsman does not have** the ability to establish the **presumption** of ownership of property in his possession, **but a partner** does **have** the ability to establish the **presumption** of ownership. The Gemara comments: **And Shmuel follows his** line of **reasoning, as Shmuel says: Partners establish** the **presumption** of ownership with regard to the property of **each other, and** they **testify for each other and become paid bailees** of their joint property with regard **to each other.** In terms of these issues, Shmuel considers partners to be independent parties.
+**GEMARA: Shmuel’s father and Levi taught: A partner does not have** the ability to establish the **presumption** of ownership of property in his possession, **and, all the more so,** this inability applies to **a craftsman** as well. But **Shmuel teaches: A craftsman does not have** the ability to establish the **presumption** of ownership of property in his possession, **but a partner** does **have** the ability to establish the **presumption** of ownership. The Gemara comments: **And Shmuel follows his** line of **reasoning, as Shmuel says: Partners establish** the **presumption** of ownership with regard to the property of **each other, and** they **testify for each other and become paid bailees** of their joint property with regard **to each other.** In terms of these issues, Shmuel considers partners to be independent parties.
 
 
 ###### Bava Batra 42b:2
@@ -13939,7 +13939,7 @@ The Gemara relates: There was **a certain document that had the signatures of tw
 **מַתְנִי׳** אֵלּוּ דְּבָרִים שֶׁיֵּשׁ לָהֶן חֲזָקָה, וְאֵלּוּ דְּבָרִים שֶׁאֵין לָהֶן חֲזָקָה? הָיָה מַעֲמִיד בְּהֵמָה בֶּחָצֵר; תַּנּוּר, רֵיחַיִם וְכִירַיִים; וּמְגַדֵּל תַּרְנְגוֹלִים; וְנוֹתֵן זִבְלוֹ בֶּחָצֵר – אֵינָהּ חֲזָקָה. אֲבָל עָשָׂה מְחִיצָה לִבְהֶמְתּוֹ – גָּבוֹהַּ עֲשָׂרָה טְפָחִים, וְכֵן לַתַּנּוּר וְכֵן לַכִּירַיִים וְכֵן לָרֵיחַיִם; הִכְנִיס תַּרְנְגוֹלִין לְתוֹךְ הַבַּיִת; וְעָשָׂה מָקוֹם לְזִבְלוֹ – עָמוֹק שְׁלֹשָׁה אוֹ גָבוֹהַּ שְׁלֹשָׁה; הֲרֵי זוֹ חֲזָקָה.
 
 
-**MISHNA:** **These are** uses of property **that have** the means to establish the **presumption** of ownership, **and these are** uses of property **that do not have** the means to establish the **presumption** of ownership: If one **would stand an animal in a courtyard;** or if one would place **an oven, a millstone, or a stove** there; **or** if one **raises chickens** in a courtyard, **or places his fertilizer in a courtyard,** these actions **are not** sufficient to establish the **presumption** of ownership. **But** if one **constructed a partition ten handbreadths high to** contain **his animal, and similarly** if he constructed a partition **for** his **oven, and similarly** if he constructed a partition **for** his **stove, and similarly** if he constructed a partition **for** his **millstone;** or if one **brought chickens into the house, or** if he **fashioned a place** in the ground **for his fertilizer** that is **three** handbreadths **deep or three** handbreadths **high,** these actions **are** sufficient to establish the **presumption** of ownership.
+**MISHNA: These are** uses of property **that have** the means to establish the **presumption** of ownership, **and these are** uses of property **that do not have** the means to establish the **presumption** of ownership: If one **would stand an animal in a courtyard;** or if one would place **an oven, a millstone, or a stove** there; **or** if one **raises chickens** in a courtyard, **or places his fertilizer in a courtyard,** these actions **are not** sufficient to establish the **presumption** of ownership. **But** if one **constructed a partition ten handbreadths high to** contain **his animal, and similarly** if he constructed a partition **for** his **oven, and similarly** if he constructed a partition **for** his **stove, and similarly** if he constructed a partition **for** his **millstone;** or if one **brought chickens into the house, or** if he **fashioned a place** in the ground **for his fertilizer** that is **three** handbreadths **deep or three** handbreadths **high,** these actions **are** sufficient to establish the **presumption** of ownership.
 
 
 ###### Bava Batra 57a:5
@@ -14548,7 +14548,7 @@ Since the mishna cited a dispute with regard to the conditions under which an ow
 **גְּמָ׳** אָמַר רַבִּי אַסִּי אָמַר רַבִּי מָנִי, וְאָמְרִי לָהּ אָמַר רַבִּי יַעֲקֹב אָמַר רַבִּי מָנִי: הֶחְזִיק בְּטֶפַח – הֶחְזִיק בְּאַרְבַּע. מַאי קָאָמַר? אָמַר אַבָּיֵי, הָכִי קָאָמַר: הֶחְזִיק רוֹחַב טֶפַח בְּמֶשֶׁךְ אַרְבַּע – הֶחְזִיק בְּרוֹחַב אַרְבַּע.
 
 
-**GEMARA:** **Rabbi Asi says** that **Rabbi Mani says, and some say** that **Rabbi Ya’akov says** that **Rabbi Mani says:** If one **established an acquired privilege with regard to** a projection of **a handbreadth,** he has **established an acquired privilege with regard to four** handbreadths. The Gemara asks: **What is he saying? Abaye said** that **this** is what he **is saying:** If one **established an acquired privilege** with regard to a projection that measures **one handbreadth wide by four** handbreadths **long,** he has **established an acquired privilege with regard to** extending the projection to **a width** of **four** handbreadths.
+**GEMARA: Rabbi Asi says** that **Rabbi Mani says, and some say** that **Rabbi Ya’akov says** that **Rabbi Mani says:** If one **established an acquired privilege with regard to** a projection of **a handbreadth,** he has **established an acquired privilege with regard to four** handbreadths. The Gemara asks: **What is he saying? Abaye said** that **this** is what he **is saying:** If one **established an acquired privilege** with regard to a projection that measures **one handbreadth wide by four** handbreadths **long,** he has **established an acquired privilege with regard to** extending the projection to **a width** of **four** handbreadths.
 
 
 ###### Bava Batra 59b:3
@@ -14603,7 +14603,7 @@ The Gemara rejects this: **No, everyone** agrees that damage caused by sight **i
 **מַתְנִי׳** לֹא יִפְתַּח אָדָם חַלּוֹנוֹתָיו לַחֲצַר הַשּׁוּתָּפִין. לָקַח בַּיִת בְּחָצֵר אַחֶרֶת – לֹא יִפְתָּחֶנָּה בַּחֲצַר הַשּׁוּתָּפִין. בָּנָה עֲלִיָּיה עַל גַּבֵּי בֵּיתוֹ – לֹא יִפְתָּחֶנָּה לַחֲצַר הַשּׁוּתָּפִין; אֶלָּא אִם רָצָה – בּוֹנֶה אֶת הַחֶדֶר לְפָנִים מִבֵּיתוֹ, וּבוֹנֶה עֲלִיָּיה עַל גַּבֵּי בֵּיתוֹ, וּפוֹתְחָהּ לְתוֹךְ בֵּיתוֹ.
 
 
-**MISHNA:** **A person may not open his windows,** i.e., build an opening in a wall to use as a window, **into a courtyard belonging to partners,** i.e., a courtyard in which he is a partner. If he **purchased a house in another,** adjacent **courtyard,** he **may not open** the house **into a courtyard belonging to partners.** If he **built a loft on top of his house, he may not open it into a courtyard belonging to partners. Rather, if he desired** to build a loft, he may **build a room within his house, or** he may **build a loft on top of his house, and open it into his house,** not directly into the courtyard.
+**MISHNA: A person may not open his windows,** i.e., build an opening in a wall to use as a window, **into a courtyard belonging to partners,** i.e., a courtyard in which he is a partner. If he **purchased a house in another,** adjacent **courtyard,** he **may not open** the house **into a courtyard belonging to partners.** If he **built a loft on top of his house, he may not open it into a courtyard belonging to partners. Rather, if he desired** to build a loft, he may **build a room within his house, or** he may **build a loft on top of his house, and open it into his house,** not directly into the courtyard.
 
 
 ###### Bava Batra 59b:8
@@ -14694,7 +14694,7 @@ The Gemara questions this. But **say the last clause** of the mishna: **Rather, 
 **מַתְנִי׳** לֹא יִפְתַּח אָדָם לַחֲצַר הַשּׁוּתָּפִין פֶּתַח כְּנֶגֶד פֶּתַח וְחַלּוֹן כְּנֶגֶד חַלּוֹן. הָיָה קָטָן – לֹא יַעֲשֶׂנּוּ גָּדוֹל, אֶחָד – לֹא יַעֲשֶׂנּוּ שְׁנַיִם. אֲבָל פּוֹתֵחַ הוּא לִרְשׁוּת הָרַבִּים פֶּתַח כְּנֶגֶד פֶּתַח וְחַלּוֹן כְּנֶגֶד חַלּוֹן. הָיָה קָטָן – עוֹשֶׂה אוֹתוֹ גָּדוֹל, וְאֶחָד – עוֹשֶׂה אוֹתוֹ שְׁנַיִם.
 
 
-**MISHNA:** **A person may not open an entrance opposite** another **entrance or a window opposite** another **window toward a courtyard belonging to partners,** so as to ensure that the residents will enjoy a measure of privacy. If there **was a small** entrance **he may not enlarge it.** If there was **one** entrance **he may not fashion it** into **two. But** one **may open an entrance opposite** another **entrance or a window opposite** another **window toward the public domain.** Similarly, if there **was a small** entrance **he may enlarge it,** and if there was **one** entrance **he may fashion it** into **two.**
+**MISHNA: A person may not open an entrance opposite** another **entrance or a window opposite** another **window toward a courtyard belonging to partners,** so as to ensure that the residents will enjoy a measure of privacy. If there **was a small** entrance **he may not enlarge it.** If there was **one** entrance **he may not fashion it** into **two. But** one **may open an entrance opposite** another **entrance or a window opposite** another **window toward the public domain.** Similarly, if there **was a small** entrance **he may enlarge it,** and if there was **one** entrance **he may fashion it** into **two.**
 
 
 ###### Bava Batra 60a:5
@@ -15060,7 +15060,7 @@ The *baraita* continues: **And anyone who mourns for** the destruction of **Jeru
 **גְּמָ׳** מַאי ״יָצִיעַ״? הָכָא תַּרְגִּימוּ: אַפְּתָא. רַב יוֹסֵף אָמַר: בַּדְקָא חֲלִילָה. לְמַאן דְּאָמַר אַפְּתָא לָא מִזְדַּבְּנָא – כׇּל שֶׁכֵּן בַּדְקָא חֲלִילָה לָא מִזְדַּבְּנָא; לְמַאן דְּאָמַר בַּדְקָא חֲלִילָה – אֲבָל אַפְּתָא מִזְדַּבְּנָא.
 
 
-**GEMARA:** **What is a gallery? Here** in Babylonia **they interpreted** this as referring to **an attic [*apta*]. Rav Yosef said:** It means **a windowed structure [*bidka ḥalila*]** attached to the main building. The Gemara notes that **according to the one who says** that **an attic is not sold** together with a house, **all the more so is a windowed structure** attached to the house **not sold** together with a house, as it is certainly considered a separate entity and not part of the main building. But **according to the one who says** that a gallery is **a windowed structure** attached to the house, it is only such a structure that is not included in the sale of the house, **but an attic is sold** together with a house.
+**GEMARA: What is a gallery? Here** in Babylonia **they interpreted** this as referring to **an attic [*apta*]. Rav Yosef said:** It means **a windowed structure [*bidka ḥalila*]** attached to the main building. The Gemara notes that **according to the one who says** that **an attic is not sold** together with a house, **all the more so is a windowed structure** attached to the house **not sold** together with a house, as it is certainly considered a separate entity and not part of the main building. But **according to the one who says** that a gallery is **a windowed structure** attached to the house, it is only such a structure that is not included in the sale of the house, **but an attic is sold** together with a house.
 
 
 ###### Bava Batra 61a:3
@@ -16240,7 +16240,7 @@ The Gemara clarifies Rav Yosef’s question: **Do not raise this dilemma accordi
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַמּוֹכֵר אֶת הֶחָצֵר – מָכַר בָּתִּים הַחִיצוֹנִים, וּבָתִּים הַפְּנִימִים, וּבֵית הַחוֹלְסָאוֹת. חֲנוּיוֹת פְּתוּחוֹת לְתוֹכָהּ – נִמְכָּרוֹת עִמָּהּ, וְשֶׁאֵין פְּתוּחוֹת לְתוֹכָהּ – אֵין נִמְכָּרוֹת עִמָּהּ. פְּתוּחוֹת לְכָאן וּלְכָאן – [אֵלּוּ] וְאֵלּוּ נִמְכָּרוֹת עִמָּהּ. רַבִּי אֱלִיעֶזֶר אוֹמֵר: הַמּוֹכֵר אֶת הֶחָצֵר – לֹא מָכַר אֶלָּא מִילוּסָא שֶׁל חָצֵר.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* (*Tosefta*, 3:1): One **who sells a courtyard has sold** with it **the outer houses** that can be accessed directly from the courtyard, **and the inner houses** that can be entered only via the outer houses, **and the area of the sand fields [*uveit haḥolsaot*].** As for the **stores,** those **that open into** the courtyard **are sold** along **with it;** those that **do not open into it,** but rather open into the public domain, even if they are located in the courtyard, **are not sold** along **with it;** and those that **open** both **into this** courtyard **and into that** other public domain are grouped together with those that open into this courtyard alone, and both **these and those are sold with it. Rabbi Eliezer says:** One **who sells a courtyard** without specifying what is included in the sale **has sold only the open space of the courtyard.**
+**GEMARA: The Sages taught** in a *baraita* (*Tosefta*, 3:1): One **who sells a courtyard has sold** with it **the outer houses** that can be accessed directly from the courtyard, **and the inner houses** that can be entered only via the outer houses, **and the area of the sand fields [*uveit haḥolsaot*].** As for the **stores,** those **that open into** the courtyard **are sold** along **with it;** those that **do not open into it,** but rather open into the public domain, even if they are located in the courtyard, **are not sold** along **with it;** and those that **open** both **into this** courtyard **and into that** other public domain are grouped together with those that open into this courtyard alone, and both **these and those are sold with it. Rabbi Eliezer says:** One **who sells a courtyard** without specifying what is included in the sale **has sold only the open space of the courtyard.**
 
 
 ###### Bava Batra 67a:4
@@ -16386,7 +16386,7 @@ The Gemara rejects the parallel: **There,** in the case of the ten fields, **the
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַמּוֹכֵר אֶת הַמֶּרְחָץ – מָכַר אֶת בֵּית הַנְּסָרִין, וְאֶת בֵּית הַיְּקָמִין, וְאֶת בֵּית הַסְּפָלִים, וְאֶת בֵּית הַוִּילָאוֹת; אֲבָל לֹא אֶת נְסָרִין עַצְמָן, וְלֹא יְקָמִין עַצְמָן, וְלֹא סְפָלִים עַצְמָן, וְלֹא וִילָאוֹת עַצְמָן. וּבִזְמַן שֶׁאָמַר לוֹ: ״הִיא וְכׇל מַה שֶּׁבְּתוֹכָהּ״ – הֲרֵי כּוּלָּן מְכוּרִין. בֵּין כָּךְ וּבֵין כָּךְ, לֹא מָכַר לוֹ אֶת הַבְּרֵיכוֹת הַמְסַפְּקוֹת לוֹ מַיִם – בֵּין
 
 
-**GEMARA:** **The Sages taught** in a *baraita* (*Tosefta*, 3:3): One **who sells a bathhouse** without specifying what is included in the sale **has sold** with it **the storeroom** for **the boards, and the storeroom** for **the** implements called ***yekamin*, and the storeroom for the basins, and the storeroom for the curtains [*vilaot*], but** he has **not** sold **the boards themselves, nor the *yekamin* themselves, nor the basins themselves, nor the curtains themselves. When** the seller **says to** the buyer: I am selling you **it and everything that is in it, all these** components **are sold** along with the bathhouse. **Both** in **this** case, where he executes the sale without specification, **and** in **that** case, where he adds the phrase that he is selling everything that is in the bathhouse, **he has not sold him the pools that supply him with water, whether**
+**GEMARA: The Sages taught** in a *baraita* (*Tosefta*, 3:3): One **who sells a bathhouse** without specifying what is included in the sale **has sold** with it **the storeroom** for **the boards, and the storeroom** for **the** implements called ***yekamin*, and the storeroom for the basins, and the storeroom for the curtains [*vilaot*], but** he has **not** sold **the boards themselves, nor the *yekamin* themselves, nor the basins themselves, nor the curtains themselves. When** the seller **says to** the buyer: I am selling you **it and everything that is in it, all these** components **are sold** along with the bathhouse. **Both** in **this** case, where he executes the sale without specification, **and** in **that** case, where he adds the phrase that he is selling everything that is in the bathhouse, **he has not sold him the pools that supply him with water, whether**
 
 
 
@@ -16444,7 +16444,7 @@ Rav Yosef **said to him: We learned** in the previously cited *baraita* that **i
 **גְּמָ׳** אֲמַר לֵיהּ רַב אַחָא בְּרֵיהּ דְּרַב אַוְיָא לְרַב אָשֵׁי: שָׁמְעַתְּ מִינַּהּ, עַבְדָּא כְּמִטַּלְטְלָא דָּמֵי; דְּאִי כִּמְקַרְקַע דָּמֵי, נִיזְדַּבַּן אַגַּב מָתָא! וְאֶלָּא מַאי, עַבְדָּא כְּמִטַּלְטְלָא דָּמֵי?! מַאי אֲפִילּוּ?
 
 
-**GEMARA:** **Rav Aḥa, son of Rav Avya, said to Rav Ashi: Learn from** the mishna that the legal status of a Canaanite **slave is like** that of **movable property, as if** it is **like** that of **land,** the slave **should be sold along with the city.** Rav Ashi responded: **Rather, what** do you claim, that the legal status of a Canaanite **slave is like** that of **movable property?** If that is the case, **what** is the meaning of the mishna’s statement that **even** if there were cattle and Canaanite slaves in the city, they are all sold? This is obvious, as the slaves should be treated no differently than the rest of the city’s movable property.
+**GEMARA: Rav Aḥa, son of Rav Avya, said to Rav Ashi: Learn from** the mishna that the legal status of a Canaanite **slave is like** that of **movable property, as if** it is **like** that of **land,** the slave **should be sold along with the city.** Rav Ashi responded: **Rather, what** do you claim, that the legal status of a Canaanite **slave is like** that of **movable property?** If that is the case, **what** is the meaning of the mishna’s statement that **even** if there were cattle and Canaanite slaves in the city, they are all sold? This is obvious, as the slaves should be treated no differently than the rest of the city’s movable property.
 
 
 ###### Bava Batra 68a:6
@@ -17450,7 +17450,7 @@ The Gemara asks: **But let us say** that this is **the dispute between Rabbi Shi
 **הַמּוֹכֵר אֶת הַסְּפִינָה** – מָכַר אֶת הַתּוֹרֶן וְאֶת הַנֵּס וְאֶת הָעוֹגִין, וְאֶת כָּל הַמַּנְהִיגִין אוֹתָהּ. אֲבָל לֹא מָכַר לֹא אֶת הָעֲבָדִים, וְלֹא אֶת הַמַּרְצוּפִין, וְלֹא אֶת הָאַנְתִיקֵי. וּבִזְמַן שֶׁאָמַר לוֹ: ״הִיא וְכׇל מַה שֶּׁבְּתוֹכָהּ״ – הֲרֵי כּוּלָּן מְכוּרִין.
 
 
-**MISHNA:** **One who sells a ship has sold** along with it **the *toren*, and the *nes*, and the *ogin*, and all** of the equipment that is used for **directing it. But he has not sold the slaves** who serve as oarsmen, **nor the packing bags** that are used for transporting goods, **nor the *antikei*** on the ship. **And when one said to** the buyer: You are purchasing **it,** the ship, **and all that it contains, all of these** latter elements **are** also **sold.**
+**MISHNA: One who sells a ship has sold** along with it **the *toren*, and the *nes*, and the *ogin*, and all** of the equipment that is used for **directing it. But he has not sold the slaves** who serve as oarsmen, **nor the packing bags** that are used for transporting goods, **nor the *antikei*** on the ship. **And when one said to** the buyer: You are purchasing **it,** the ship, **and all that it contains, all of these** latter elements **are** also **sold.**
 
 
 ###### Bava Batra 73a:4
@@ -18577,7 +18577,7 @@ This is **like that** incident **where Rav Pappa had** deposited **twelve thousa
 **גְּמָ׳** תָּנֵי רַב תַּחְלִיפָא בַּר מַעְרְבָא קַמֵּיהּ דְּרַבִּי אֲבָהוּ: מָכַר אֶת הַקָּרוֹן – מָכַר אֶת הַפְּרָדוֹת. וְהָא אֲנַן ״לֹא מָכַר״ תְּנַן! אֲמַר לֵיהּ: אִיסְמְיַיהּ? אֲמַר לֵיהּ: לָא, תִּיתַּרְגֵּם מַתְנִיתָיךְ בַּאֲדוּקִין בּוֹ.
 
 
-**GEMARA:** **Rav Taḥlifa, from the West,** i.e., Eretz Yisrael, **taught** a *baraita* **before Rabbi Abbahu.** If one **sold a wagon, he has sold the mules** together with it. Rabbi Abbahu asked: **But didn’t we learn** in the mishna that **he has not sold** the mules? Rav Taḥlifa **said to him:** Should **I erase** this *baraita*, as it is incorrect? Rabbi Abbahu **said to him: No,** do not erase it; you should **explain** that **your *baraita*** is referring to a case **where** the mules **are fastened to** the wagon. In that situation, one who purchases the wagon receives the mules as well.
+**GEMARA: Rav Taḥlifa, from the West,** i.e., Eretz Yisrael, **taught** a *baraita* **before Rabbi Abbahu.** If one **sold a wagon, he has sold the mules** together with it. Rabbi Abbahu asked: **But didn’t we learn** in the mishna that **he has not sold** the mules? Rav Taḥlifa **said to him:** Should **I erase** this *baraita*, as it is incorrect? Rabbi Abbahu **said to him: No,** do not erase it; you should **explain** that **your *baraita*** is referring to a case **where** the mules **are fastened to** the wagon. In that situation, one who purchases the wagon receives the mules as well.
 
 
 ###### Bava Batra 77b:7
@@ -18635,7 +18635,7 @@ The Gemara answers: **What** is the meaning of the mishna **that teaches** that 
 **מַתְנִי׳** הַמּוֹכֵר אֶת הַחֲמוֹר – לֹא מָכַר כֵּלָיו. נַחוּם הַמָּדִי אוֹמֵר: מָכַר כֵּלָיו. רַבִּי יְהוּדָה אוֹמֵר: פְּעָמִים מְכוּרִין, פְּעָמִים אֵינָן מְכוּרִין – כֵּיצַד? הָיָה חֲמוֹר לְפָנָיו, וְכֵלָיו עָלָיו, וְאָמַר לוֹ: ״מְכוֹר לִי חֲמוֹרְךָ זֶה״ – הֲרֵי כֵּלָיו מְכוּרִין. ״חֲמוֹרְךָ הוּא״ – אֵין כֵּלָיו מְכוּרִין.
 
 
-**MISHNA:** **One who sells a donkey has not sold its vessels,** i.e., its equipment, with it. **Naḥum the Mede says:** He has **sold its vessels. Rabbi Yehuda says:** There are **times** when the vessels **are sold,** and there are **times** when **they are not sold. How so? If the donkey was before him and its vessels** were **on it, and** the buyer **said to him: Sell me this donkey of yours, its vessels are sold.** If the buyer said to him: **Is the donkey yours;** I wish to purchase it, **its vessels are not sold.**
+**MISHNA: One who sells a donkey has not sold its vessels,** i.e., its equipment, with it. **Naḥum the Mede says:** He has **sold its vessels. Rabbi Yehuda says:** There are **times** when the vessels **are sold,** and there are **times** when **they are not sold. How so? If the donkey was before him and its vessels** were **on it, and** the buyer **said to him: Sell me this donkey of yours, its vessels are sold.** If the buyer said to him: **Is the donkey yours;** I wish to purchase it, **its vessels are not sold.**
 
 
 ###### Bava Batra 78a:4
@@ -18646,7 +18646,7 @@ The Gemara answers: **What** is the meaning of the mishna **that teaches** that 
 **גְּמָ׳** אָמַר עוּלָּא: מַחֲלוֹקֶת בְּשַׂק וְדִיסַקַּיָּא וְכוּמְנִי – דְּתַנָּא קַמָּא סָבַר: סְתָם חֲמוֹר לִרְכּוֹב קָאֵי, וְנַחוּם הַמָּדִי סָבַר: סְתָם חֲמוֹר לְמַשּׂאוֹי קָאֵי; אֲבָל אוּכָּף וּמַרְדַּעַת, קִילְקְלִי וַחֲבָק – דִּבְרֵי הַכֹּל מְכוּרִין.
 
 
-**GEMARA:** **Ulla says:** The **dispute** in the mishna is referring **to** the donkey’s **sack and** the **saddlebag [*disakkaya*] and** the ***kumni*,** a term explained later in the Gemara. **As the first *tanna* holds: An ordinary donkey is** used primarily **for riding,** and therefore these articles, which are not used for riding but for carrying burdens, are not included in the sale. **And Naḥum the Mede holds: An ordinary donkey is** used **for carrying burdens,** and therefore the items that serve this purpose are sold along with the donkey. **But** with regard to **the saddle and the saddlecloth, the harness and the saddle band, everyone agrees** that **they are sold,** as they are used both for riding and for carrying burdens.
+**GEMARA: Ulla says:** The **dispute** in the mishna is referring **to** the donkey’s **sack and** the **saddlebag [*disakkaya*] and** the ***kumni*,** a term explained later in the Gemara. **As the first *tanna* holds: An ordinary donkey is** used primarily **for riding,** and therefore these articles, which are not used for riding but for carrying burdens, are not included in the sale. **And Naḥum the Mede holds: An ordinary donkey is** used **for carrying burdens,** and therefore the items that serve this purpose are sold along with the donkey. **But** with regard to **the saddle and the saddlecloth, the harness and the saddle band, everyone agrees** that **they are sold,** as they are used both for riding and for carrying burdens.
 
 
 ###### Bava Batra 78a:5
@@ -18825,7 +18825,7 @@ The Gemara provides **a mnemonic** based on the letters of the names of the *tan
 **מַתְנִי׳** הַמּוֹכֵר אֶת הַחֲמוֹר – מָכַר אֶת הַסְּיָח. מָכַר אֶת הַפָּרָה – לֹא מָכַר אֶת בְּנָהּ. מָכַר אַשְׁפָּה – מָכַר זִבְלָהּ. מָכַר בּוֹר – מָכַר מֵימֶיהָ. מָכַר כַּוֶּורֶת – מָכַר דְּבוֹרִים. מָכַר שׁוֹבָךְ – מָכַר יוֹנִים.
 
 
-**MISHNA:** **One who sells** a female **donkey has sold** its **foal** along with it. But one who **sold a cow has not sold its young.** One who **sold a dunghill has sold its manure.** One who **sold a cistern has sold its water.** One who **sold a beehive has sold the bees** in it, and likewise one who **sold a dovecote has sold** the **doves.**
+**MISHNA: One who sells** a female **donkey has sold** its **foal** along with it. But one who **sold a cow has not sold its young.** One who **sold a dunghill has sold its manure.** One who **sold a cistern has sold its water.** One who **sold a beehive has sold the bees** in it, and likewise one who **sold a dovecote has sold** the **doves.**
 
 
 ###### Bava Batra 78b:10
@@ -19142,7 +19142,7 @@ The Gemara asks: **And** does **the *halakha*** concerning a transaction with **
 **מַתְנִי׳** הַלּוֹקֵחַ פֵּירוֹת שׁוֹבָךְ מֵחֲבֵירוֹ – מַפְרִיחַ בְּרִיכָה רִאשׁוֹנָה. פֵּירוֹת כַּוֶּורֶת – נוֹטֵל שְׁלֹשָׁה נְחִילִים, וּמְסָרֵס. חַלּוֹת דְּבַשׁ – מַנִּיחַ שְׁתֵּי חַלּוֹת. זֵיתִים לָקוֹץ – מַנִּיחַ שְׁתֵּי גְרוֹפִיּוֹת.
 
 
-**MISHNA:** **One who buys the produce of a dovecote from another,** i.e., the doves that will hatch over the course of the year in a dovecote, **must leave [*mafriaḥ*]** the **first** pair of doves from the **brood** for the seller. If one buys **the produce of a beehive,** i.e., all the bees produced from a beehive over the course of the year, the buyer **takes three swarms and** then the seller **renders** the bees **impotent,** so that they will stop producing offspring and instead produce only honey. One who buys **honeycombs must leave two combs.** If one buys **olive** trees **for felling, he must leave two shoots** for the seller.
+**MISHNA: One who buys the produce of a dovecote from another,** i.e., the doves that will hatch over the course of the year in a dovecote, **must leave [*mafriaḥ*]** the **first** pair of doves from the **brood** for the seller. If one buys **the produce of a beehive,** i.e., all the bees produced from a beehive over the course of the year, the buyer **takes three swarms and** then the seller **renders** the bees **impotent,** so that they will stop producing offspring and instead produce only honey. One who buys **honeycombs must leave two combs.** If one buys **olive** trees **for felling, he must leave two shoots** for the seller.
 
 
 ###### Bava Batra 80a:2
@@ -19456,7 +19456,7 @@ If one **bought three** trees, he has **acquired** the **ground** along with the
 **גְּמָ׳** תְּנַן הָתָם: הַקּוֹנֶה שְׁנֵי אִילָנוֹת בְּתוֹךְ שֶׁל חֲבֵירוֹ – מֵבִיא וְאֵינוֹ קוֹרֵא. רַבִּי מֵאִיר אוֹמֵר: מֵבִיא וְקוֹרֵא.
 
 
-**GEMARA:** **We learned** in a mishna **elsewhere** (*Bikkurim* 1:6): With regard to **one who buys two trees in** the field **of another, he brings** the first fruits **but does not recite** the passages of thanks to God that appear in the Torah (Deuteronomy 26:1–11), as the land does not belong to him and therefore he cannot state: “I have brought the first of the fruit of the land, which You, Lord, have given me” (Deuteronomy 26:10). **Rabbi Meir says: He brings** the first fruits **and** also **recites** the passage.
+**GEMARA: We learned** in a mishna **elsewhere** (*Bikkurim* 1:6): With regard to **one who buys two trees in** the field **of another, he brings** the first fruits **but does not recite** the passages of thanks to God that appear in the Torah (Deuteronomy 26:1–11), as the land does not belong to him and therefore he cannot state: “I have brought the first of the fruit of the land, which You, Lord, have given me” (Deuteronomy 26:10). **Rabbi Meir says: He brings** the first fruits **and** also **recites** the passage.
 
 
 ###### Bava Batra 81a:5
@@ -20087,7 +20087,7 @@ The Gemara asks: **In what manner** must the three trees be **positioned** for t
 **מַתְנִי׳** הַמּוֹכֵר רֹאשׁ בְּהֵמָה גַּסָּה – לֹא מָכַר אֶת הָרַגְלַיִם, מָכַר אֶת הָרַגְלַיִם – לֹא מָכַר אֶת הָרֹאשׁ. מָכַר אֶת הַקָּנֶה – לֹא מָכַר אֶת הַכָּבֵד, מָכַר אֶת הַכָּבֵד – לֹא מָכַר אֶת הַקָּנֶה. אֲבָל בְּדַקָּה; מָכַר אֶת הָרֹאשׁ – מָכַר אֶת הָרַגְלַיִם, מָכַר אֶת הָרַגְלַיִם – לֹא מָכַר אֶת הָרֹאשׁ. מָכַר אֶת הַקָּנֶה – מָכַר אֶת הַכָּבֵד, מָכַר אֶת הַכָּבֵד – לֹא מָכַר אֶת הַקָּנֶה.
 
 
-**MISHNA:** **One who sells the head** of **a large domesticated animal has not sold** along with it **the forelegs,** as each part is considered important in its own right. All the more so, if one **sold the forelegs he has not sold the head.** Similarly, if one **sold the windpipe** and the lungs **he has not sold the liver,** despite the fact that they are sometimes attached, and if he **sold the liver he has not sold the windpipe** and lungs. **But in** the case of **small** domesticated animals, if one **sold the head he has sold the forelegs,** although if one **sold the legs he has not sold the head.** Likewise, if one **sold the windpipe** and lungs **he has sold the liver,** but if he **sold the liver he has not sold the windpipe** and lungs.
+**MISHNA: One who sells the head** of **a large domesticated animal has not sold** along with it **the forelegs,** as each part is considered important in its own right. All the more so, if one **sold the forelegs he has not sold the head.** Similarly, if one **sold the windpipe** and the lungs **he has not sold the liver,** despite the fact that they are sometimes attached, and if he **sold the liver he has not sold the windpipe** and lungs. **But in** the case of **small** domesticated animals, if one **sold the head he has sold the forelegs,** although if one **sold the legs he has not sold the head.** Likewise, if one **sold the windpipe** and lungs **he has sold the liver,** but if he **sold the liver he has not sold the windpipe** and lungs.
 
 
 ###### Bava Batra 83b:6
@@ -20120,7 +20120,7 @@ If the seller sold **reddish-brown** wheat **and it is found** to be **white,** 
 **גְּמָ׳** אָמַר רַב חִסְדָּא: מָכַר לוֹ שָׁוֶה חָמֵשׁ – בְּשֵׁשׁ, וְהוּקַר וְעָמַד עַל שְׁמֹנֶה, מִי נִתְאַנָּה? לוֹקֵחַ. לוֹקֵחַ יָכוֹל לַחֲזוֹר בּוֹ, וְלֹא מוֹכֵר; מִשּׁוּם
 
 
-**GEMARA:** **Rav Ḥisda says:** If the seller **sold him** an item that was **worth five** dinars **for six** dinars, **and** the item **became more expensive and** its value **stood at eight** dinars, and the seller wished to return the money and cancel the sale because the item’s value had increased, **who was exploited** here? **The buyer;** therefore, **the buyer, but not the seller, can renege on** the sale, despite the fact that in such a situation the seller loses out. This is **because**
+**GEMARA: Rav Ḥisda says:** If the seller **sold him** an item that was **worth five** dinars **for six** dinars, **and** the item **became more expensive and** its value **stood at eight** dinars, and the seller wished to return the money and cancel the sale because the item’s value had increased, **who was exploited** here? **The buyer;** therefore, **the buyer, but not the seller, can renege on** the sale, despite the fact that in such a situation the seller loses out. This is **because**
 
 
 
@@ -20914,7 +20914,7 @@ The Gemara answers: **Come** and **hear** a resolution of this dilemma, **as it 
 **גְּמָ׳** בִּשְׁלָמָא בְּאִיסָּר וָשֶׁמֶן, בְּהָא פְּלִיגִי – דְּרַבָּנַן סָבְרִי: לְאוֹדוֹעֵי שַׁדְּרֵיהּ, וְרַבִּי יְהוּדָה סָבַר: לְשַׁדּוֹרֵי לֵיהּ שַׁדְּרֵיהּ; אֶלָּא שָׁבַר צְלוֹחִית – אֲבֵדָה מִדַּעַת הִיא!
 
 
-**GEMARA:** **Granted, with regard to** the ***issar* and** the **oil,** one can explain that **they disagree over this** matter: **As the Rabbis hold** that the father **sent** his son **to inform** the storekeeper that he needed oil but did not intend for the storekeeper to send the oil with the boy. For this reason, if the storekeeper gave the child the oil he is liable for its loss. **And Rabbi Yehuda holds** that **he sent** his son so that the storekeeper would **send him** back with the oil, and therefore the storekeeper is exempt from liability. **But** if the child **broke the jug,** why do the Rabbis hold that the storekeeper is responsible for it? **It is a deliberate loss** on the part of the father, as he entrusted the jug to his young son, who is not responsible enough to care for it.
+**GEMARA: Granted, with regard to** the ***issar* and** the **oil,** one can explain that **they disagree over this** matter: **As the Rabbis hold** that the father **sent** his son **to inform** the storekeeper that he needed oil but did not intend for the storekeeper to send the oil with the boy. For this reason, if the storekeeper gave the child the oil he is liable for its loss. **And Rabbi Yehuda holds** that **he sent** his son so that the storekeeper would **send him** back with the oil, and therefore the storekeeper is exempt from liability. **But** if the child **broke the jug,** why do the Rabbis hold that the storekeeper is responsible for it? **It is a deliberate loss** on the part of the father, as he entrusted the jug to his young son, who is not responsible enough to care for it.
 
 
 ###### Bava Batra 87b:7
@@ -21082,7 +21082,7 @@ The Gemara asks: **Is that to say** that **because one determined to buy** the p
 **מַתְנִי׳** הַסִּיטוֹן מְקַנֵּחַ מִדּוֹתָיו אֶחָד לִשְׁלשִׁים יוֹם. וּבַעַל הַבַּיִת, אֶחָד לִשְׁנֵים עָשָׂר חֹדֶשׁ. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: חִילּוּף הַדְּבָרִים.
 
 
-**MISHNA:** **A wholesaler [*hassiton*] must clean his measuring** vessels, which are used for measuring liquids such as oil and wine, **once every thirty days,** because the residue of the liquids sticks to the measure and reduces its capacity. **And a homeowner** who sells his goods must clean his measuring vessels only **once every twelve months. Rabban Shimon ben Gamliel says: The matters are reversed.** In the case of one who is constantly using his vessels for selling merchandise the residue does not adhere to the measuring vessel, and therefore a wholesaler must clean his measures only once a year. But in the case of a homeowner, who does not sell as often, the residue adheres to the measuring vessel; therefore, he must clean them every thirty days.
+**MISHNA: A wholesaler [*hassiton*] must clean his measuring** vessels, which are used for measuring liquids such as oil and wine, **once every thirty days,** because the residue of the liquids sticks to the measure and reduces its capacity. **And a homeowner** who sells his goods must clean his measuring vessels only **once every twelve months. Rabban Shimon ben Gamliel says: The matters are reversed.** In the case of one who is constantly using his vessels for selling merchandise the residue does not adhere to the measuring vessel, and therefore a wholesaler must clean his measures only once a year. But in the case of a homeowner, who does not sell as often, the residue adheres to the measuring vessel; therefore, he must clean them every thirty days.
 
 
 ###### Bava Batra 88a:13
@@ -22630,7 +22630,7 @@ The *baraita* continues: **Another great custom** that **was** followed **in Jer
 **גְּמָ׳** תָּאנֵי רַב קַטִּינָא: רוֹבַע קִטְנִית לִסְאָה. וְעַפְרוּרִית לָא?! וְהָאָמַר רַבָּה בַּר חִיָּיא קְטוֹסְפָאָה מִשְּׁמֵיהּ דְּרַבָּה: בּוֹרֵר צְרוֹר מִגׇּרְנוֹ שֶׁל חֲבֵרוֹ –
 
 
-**GEMARA:** **Rav Ketina taught:** When the mishna states that a buyer accepts upon himself that a quarter-*kav* of impurities per *se’a* may be present, that means only that he accepts upon himself the presence of **a quarter-***kav* **of legumes,** but he does not accept upon himself the presence of a quarter-*kav* of dirt. The Gemara asks: **And** is it so that the buyer does **not** also accept upon himself that some quantity of **dirt** might be present in the produce? **But doesn’t Rabba bar Ḥiyya Ketosfa’a say in the name of Rabba:** One who **picks out a pebble from** the wheat on **another’s threshing floor**
+**GEMARA: Rav Ketina taught:** When the mishna states that a buyer accepts upon himself that a quarter-*kav* of impurities per *se’a* may be present, that means only that he accepts upon himself the presence of **a quarter-***kav* **of legumes,** but he does not accept upon himself the presence of a quarter-*kav* of dirt. The Gemara asks: **And** is it so that the buyer does **not** also accept upon himself that some quantity of **dirt** might be present in the produce? **But doesn’t Rabba bar Ḥiyya Ketosfa’a say in the name of Rabba:** One who **picks out a pebble from** the wheat on **another’s threshing floor**
 
 
 
@@ -23735,7 +23735,7 @@ that is **spiced,** which is preserved and of lasting quality, that **I am selli
 **גְּמָ׳** אָמַר רַבִּי יוֹסֵי בְּרַבִּי חֲנִינָא: לֹא שָׁנוּ אֶלָּא בְּקַנְקַנִּים דְּלוֹקֵחַ, אֲבָל בְּקַנְקַנִּים דְּמוֹכֵר – אָמַר לֵיהּ: הָא חַמְרָךְ וְהָא קַנְקַנָּךְ.
 
 
-**GEMARA:** **Rabbi Yosei, son of Rabbi Ḥanina, says:** When **they taught** that the seller does not bear responsibility if the wine sours, that was **only** if it soured while **in** the **jugs of the buyer; but** if it soured **in** the **jugs of the seller,** then the buyer **could say to him: This is your wine and this is your jug;** take it and reimburse me. Since it soured while still in the original jugs, it was clearly flawed from the outset.
+**GEMARA: Rabbi Yosei, son of Rabbi Ḥanina, says:** When **they taught** that the seller does not bear responsibility if the wine sours, that was **only** if it soured while **in** the **jugs of the buyer; but** if it soured **in** the **jugs of the seller,** then the buyer **could say to him: This is your wine and this is your jug;** take it and reimburse me. Since it soured while still in the original jugs, it was clearly flawed from the outset.
 
 
 ###### Bava Batra 98a:3
@@ -23914,7 +23914,7 @@ The mishna delineates the standard dimensions for various other structures. **A 
 **גְּמָ׳** לְמָה לִי לְמִיתְנָא ״בֵּית חַתְנוּת לִבְנוֹ, וּבֵית אַלְמְנוּת לְבִתּוֹ״? לִיתְנֵי ״בֵּית חַתְנוּת לִבְנוֹ וּלְבִתּוֹ, וּבֵית אַלְמְנוּת לִבְנוֹ וּלְבִתּוֹ״! מִלְּתָא אַגַּב אוֹרְחֵיהּ קָא מַשְׁמַע לַן, דְּלָא דַּרְכָּא דְחַתְנָא לְמֵידַר בֵּי חֲמוּהּ –
 
 
-**GEMARA:** **Why do I** need the mishna **to teach** specifically: **A bridal house for his son, and: A widowhood home for his daughter?** Instead, **let it teach: A bridal house for his son or his daughter, and a widowhood home for his son or his daughter.** The Gemara answers: **It teaches us a matter in passing, that it is not the** proper **manner** of conduct **for a son-in-law to live in his father-in-law’s home.** Therefore, it is the father of the groom who generally provides a bridal home for the couple and the bride will return to live near her parents’ house only if she is widowed or divorced.
+**GEMARA: Why do I** need the mishna **to teach** specifically: **A bridal house for his son, and: A widowhood home for his daughter?** Instead, **let it teach: A bridal house for his son or his daughter, and a widowhood home for his son or his daughter.** The Gemara answers: **It teaches us a matter in passing, that it is not the** proper **manner** of conduct **for a son-in-law to live in his father-in-law’s home.** Therefore, it is the father of the groom who generally provides a bridal home for the couple and the bride will return to live near her parents’ house only if she is widowed or divorced.
 
 
 ###### Bava Batra 98b:6
@@ -24115,7 +24115,7 @@ The Gemara asks: **And according to the one who says** they stood as described i
 **מַתְנִי׳** מִי שֶׁיֵּשׁ לוֹ בּוֹר לִפְנִים מִבֵּיתוֹ שֶׁל חֲבֵירוֹ – נִכְנָס בְּשָׁעָה שֶׁדֶּרֶךְ בְּנֵי אָדָם נִכְנָסִין, וְיוֹצֵא בְּשָׁעָה שֶׁדֶּרֶךְ בְּנֵי אָדָם יוֹצְאִין. וְאֵינוֹ מַכְנִיס בְּהֶמְתּוֹ וּמַשְׁקָהּ מִבּוֹרוֹ, אֶלָּא מְמַלֵּא וּמַשְׁקָהּ מִבַּחוּץ. וְזֶה עוֹשֶׂה לוֹ פּוֹתַחַת, וְזֶה עוֹשֶׂה לוֹ פּוֹתַחַת.
 
 
-**MISHNA:** **One who has** ownership of **a cistern** located **beyond the house of another,** i.e., the cistern can be accessed only by entering the property of the other, and also has access rights to that cistern, **may enter** the house to access his cistern only **at a time when it is usual for people to enter, and may leave** only **at a time when it is usual for people to leave. And** in addition, **he may not bring his animal** into the house **and water** it **from his cistern; rather, he** must **fill** a pail with water from the cistern **and water** his animal **outside. And this** one, the owner of the cistern, **constructs for himself a lock** on the entrance to the cistern to prevent the homeowner from drawing water from it, **and that** one, the homeowner, **constructs for himself a lock.**
+**MISHNA: One who has** ownership of **a cistern** located **beyond the house of another,** i.e., the cistern can be accessed only by entering the property of the other, and also has access rights to that cistern, **may enter** the house to access his cistern only **at a time when it is usual for people to enter, and may leave** only **at a time when it is usual for people to leave. And** in addition, **he may not bring his animal** into the house **and water** it **from his cistern; rather, he** must **fill** a pail with water from the cistern **and water** his animal **outside. And this** one, the owner of the cistern, **constructs for himself a lock** on the entrance to the cistern to prevent the homeowner from drawing water from it, **and that** one, the homeowner, **constructs for himself a lock.**
 
 
 ###### Bava Batra 99a:9
@@ -24151,7 +24151,7 @@ He does so **due to a suspicion** that the owner of the cistern might enter the 
 **מַתְנִי׳** מִי שֶׁיֵּשׁ לוֹ גִּינָּה לִפְנִים מִגִּינָּתוֹ שֶׁל חֲבֵרוֹ – נִכְנָס בְּשָׁעָה שֶׁדֶּרֶךְ בְּנֵי אָדָם נִכְנָסִים, וְיוֹצֵא בְּשָׁעָה שֶׁדֶּרֶךְ בְּנֵי אָדָם יוֹצְאִין; וְאֵינוֹ מַכְנִיס לְתוֹכָהּ תַּגָּרִין; וְלֹא יִכָּנֵס מִתּוֹכָהּ לְתוֹךְ שָׂדֶה אַחֶרֶת; וְהַחִיצוֹן זוֹרֵעַ אֶת הַדֶּרֶךְ.
 
 
-**MISHNA:** **One who has** ownership of **a garden** located **beyond the garden of another,** and also has access rights to it, **may enter** his garden only **at a time when it is usual for people to enter, and may leave** only **at a time when it is usual for people to leave.** Furthermore, he **may not bring merchants into** his garden, **and he may not** enter the garden solely in order to use it as a passageway, to **enter from it into another field. And the** owner of the **outer** garden **may sow the path** leading to the inner garden.
+**MISHNA: One who has** ownership of **a garden** located **beyond the garden of another,** and also has access rights to it, **may enter** his garden only **at a time when it is usual for people to enter, and may leave** only **at a time when it is usual for people to leave.** Furthermore, he **may not bring merchants into** his garden, **and he may not** enter the garden solely in order to use it as a passageway, to **enter from it into another field. And the** owner of the **outer** garden **may sow the path** leading to the inner garden.
 
 
 ###### Bava Batra 99b:3
@@ -24173,7 +24173,7 @@ If the court **gave him** an access **path from the side** of the outer garden, 
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: ״אַמָּה בֵּית הַשְּׁלָחִין אֲנִי מוֹכֵר לָךְ״ – נוֹתֵן לוֹ שְׁתֵּי אַמּוֹת לְתוֹכָהּ, וְאַמָּה מִכָּאן וְאַמָּה מִכָּאן לַאֲגַפֶּיהָ. ״אַמָּה בֵּית הַקִּילוֹן אֲנִי מוֹכֵר לָךְ״ – נוֹתֵן לוֹ אַמָּה אַחַת לְתוֹכָהּ, וַחֲצִי אַמָּה מִכָּאן וַחֲצִי אַמָּה מִכָּאן לַאֲגַפֶּיהָ.
 
 
-**GEMARA:** **Rav Yehuda says** that **Shmuel says:** If a field owner says to another: **I am selling you** from my land a water **channel** fit **for** bringing water to **an irrigated field,** he is required to **give him** land **two cubits** wide **for the inside** of the channel, **and** one **cubit on this** side **and** one **cubit on that** side **for its banks.** If he said to him: **I am selling you a shadoof [*kilon*] channel,** he is required to **give him** land **one cubit** wide **for the inside** of the channel **and half a cubit on this** side **and half a cubit on that** side **for its banks.**
+**GEMARA: Rav Yehuda says** that **Shmuel says:** If a field owner says to another: **I am selling you** from my land a water **channel** fit **for** bringing water to **an irrigated field,** he is required to **give him** land **two cubits** wide **for the inside** of the channel, **and** one **cubit on this** side **and** one **cubit on that** side **for its banks.** If he said to him: **I am selling you a shadoof [*kilon*] channel,** he is required to **give him** land **one cubit** wide **for the inside** of the channel **and half a cubit on this** side **and half a cubit on that** side **for its banks.**
 
 
 ###### Bava Batra 99b:5
@@ -24837,7 +24837,7 @@ Similarly, the fact that one ruling **of the Rabbis** is contradicted **by** the
 הָאוֹמֵר לַחֲבֵירוֹ: ״**בֵּית כּוֹר** עָפָר אֲנִי מוֹכֵר לָךְ״ – הָיוּ שָׁם נְקָעִים עֲמוּקִּים עֲשָׂרָה טְפָחִים, אוֹ סְלָעִים גְּבוֹהִין עֲשָׂרָה טְפָחִים – אֵינָן נִמְדָּדִין עִמָּהּ. פָּחוֹת מִכָּאן – נִמְדָּדִין עִמָּהּ. וְאִם אָמַר לוֹ: ״כְּבֵית כּוֹר עָפָר״ – אֲפִילּוּ הָיוּ שָׁם נְקָעִים עֲמוּקִּים יוֹתֵר מֵעֲשָׂרָה טְפָחִים, אוֹ סְלָעִים גְּבוֹהִין יוֹתֵר מֵעֲשָׂרָה טְפָחִים, הֲרֵי אֵלּוּ נִמְדָּדִין עִמָּהּ.
 
 
-**MISHNA:** **If one says to another: I am selling you** a plot of **earth** of the size **required for sowing one *kor* of seed [*beit kor*],** and **there** on that plot **there were crevices** [***neka’im***] **ten handbreadths deep or rocks ten handbreadths high, they are not measured** together **with** the rest of the field. Rather, the buyer must be provided with land measuring a *beit kor* exclusive of those crevices or rocks. If the crevices or rocks measured **less than** ten handbreadths, **they are measured** together **with** the rest of the field. **But if** the seller **said to** the buyer: I am selling you a plot of **earth** that is **about** the size of **a *beit kor*,** then **even if there** on that plot **there were crevices deeper than ten handbreadths or rocks higher than ten handbreadths, they are measured** together **with** the rest of the field.
+**MISHNA: If one says to another: I am selling you** a plot of **earth** of the size **required for sowing one *kor* of seed [*beit kor*],** and **there** on that plot **there were crevices** [***neka’im***] **ten handbreadths deep or rocks ten handbreadths high, they are not measured** together **with** the rest of the field. Rather, the buyer must be provided with land measuring a *beit kor* exclusive of those crevices or rocks. If the crevices or rocks measured **less than** ten handbreadths, **they are measured** together **with** the rest of the field. **But if** the seller **said to** the buyer: I am selling you a plot of **earth** that is **about** the size of **a *beit kor*,** then **even if there** on that plot **there were crevices deeper than ten handbreadths or rocks higher than ten handbreadths, they are measured** together **with** the rest of the field.
 
 
 ###### Bava Batra 102b:10
@@ -24848,7 +24848,7 @@ Similarly, the fact that one ruling **of the Rabbis** is contradicted **by** the
 **גְּמָ׳** תְּנַן הָתָם: הַמַּקְדִּישׁ שָׂדֵהוּ בִּשְׁעַת הַיּוֹבֵל, נוֹתֵן לוֹ לְבֵית זֶרַע חוֹמֶר שְׂעוֹרִים – חֲמִשִּׁים שֶׁקֶל כָּסֶף. הָיוּ שָׁם נְקָעִים עֲמוּקִּים עֲשָׂרָה טְפָחִים, אוֹ סְלָעִים גְּבוֹהִין עֲשָׂרָה טְפָחִים –
 
 
-**GEMARA:** **We learned** in a mishna **elsewhere** (*Arakhin* 25a): With regard to **one who consecrates his** ancestral **field during the time** that the *halakhot* **of the Jubilee** Year are practiced, if he wishes to redeem the field **he must give** the Temple treasurer **fifty silver shekels for** every **place that is fit for sowing a *ḥomer* of barley seed,** which is the biblical equivalent of a *kor*, for all the years of the Jubilee cycle, as this is the sum fixed by the Torah for this purpose (see Leviticus 27:16). But if **there were crevices ten handbreadths deep there,** in the field, **or rocks ten handbreadths high,**
+**GEMARA: We learned** in a mishna **elsewhere** (*Arakhin* 25a): With regard to **one who consecrates his** ancestral **field during the time** that the *halakhot* **of the Jubilee** Year are practiced, if he wishes to redeem the field **he must give** the Temple treasurer **fifty silver shekels for** every **place that is fit for sowing a *ḥomer* of barley seed,** which is the biblical equivalent of a *kor*, for all the years of the Jubilee cycle, as this is the sum fixed by the Torah for this purpose (see Leviticus 27:16). But if **there were crevices ten handbreadths deep there,** in the field, **or rocks ten handbreadths high,**
 
 
 
@@ -25281,7 +25281,7 @@ the words: **Measured** precisely **with a rope, nullify** the words: **More or 
 **גְּמָ׳** אָמַר רַבִּי אַבָּא בַּר מֶמֶל אָמַר רַב: חוֹלְקִין עָלָיו חֲבֵירָיו עַל בֶּן נַנָּס. מַאי קָא מַשְׁמַע לַן? תְּנֵינָא: מַעֲשֶׂה בְּצִיפּוֹרִי, בְּאֶחָד שֶׁשָּׂכַר מֶרְחָץ מֵחֲבֵירוֹ בִּשְׁנֵים עָשָׂר זְהוּבִים לְשָׁנָה – דִּינַר זָהָב לְחֹדֶשׁ;
 
 
-**GEMARA:** **Rabbi Abba bar Memel says** that **Rav says: Ben Nanas’s colleagues disagree with him** with regard to his ruling that one should attend to the final expression. The Gemara asks: **What** new *halakha* **is** Rav **teaching us?** Don’t **we** already **learn** that they disagree from a mishna (*Bava Metzia* 102a): There was once **an incident in Tzippori involving one who rented a bathhouse from another,** and it was stated that the rental fee would be **twelve gold dinars** [***zehuvim***] **a year, one gold** dinar **per month,** and the year was later intercalated, an extra month being added.
+**GEMARA: Rabbi Abba bar Memel says** that **Rav says: Ben Nanas’s colleagues disagree with him** with regard to his ruling that one should attend to the final expression. The Gemara asks: **What** new *halakha* **is** Rav **teaching us?** Don’t **we** already **learn** that they disagree from a mishna (*Bava Metzia* 102a): There was once **an incident in Tzippori involving one who rented a bathhouse from another,** and it was stated that the rental fee would be **twelve gold dinars** [***zehuvim***] **a year, one gold** dinar **per month,** and the year was later intercalated, an extra month being added.
 
 
 ###### Bava Batra 105a:3
@@ -25430,7 +25430,7 @@ The Gemara answers: Nevertheless, it was necessary to state both rulings, as the
 **גְּמָ׳** אִיתְּמַר, רַב הוּנָא אָמַר: שְׁתוּת – כְּפָחוֹת מִשְּׁתוּת. רַב יְהוּדָה אָמַר: שְׁתוּת – כְּיוֹתֵר מִשְּׁתוּת.
 
 
-**GEMARA:** **It was stated** that the *amora’im* disagreed about the following issue: **Rav Huna says:** A difference that is precisely **one-sixth is like** one that is **less than one-sixth,** and the sale is valid. **Rav Yehuda says:** A difference that is precisely **one-sixth is like** one that is **more than one-sixth,** and the difference must be deducted from the purchase price.
+**GEMARA: It was stated** that the *amora’im* disagreed about the following issue: **Rav Huna says:** A difference that is precisely **one-sixth is like** one that is **less than one-sixth,** and the sale is valid. **Rav Yehuda says:** A difference that is precisely **one-sixth is like** one that is **more than one-sixth,** and the difference must be deducted from the purchase price.
 
 
 ###### Bava Batra 106a:3
@@ -25747,7 +25747,7 @@ The Gemara raises a difficulty: **On the contrary,** say that **this land is** i
 **מַתְנִי׳** הָאוֹמֵר לַחֲבֵירוֹ: ״חֲצִי שָׂדֶה אֲנִי מוֹכֵר לָךְ״ – מְשַׁמְּנִין בֵּינֵיהֶן, וְנוֹטֵל חֲצִי שָׂדֵהוּ. ״חֶצְיָהּ בַּדָּרוֹם אֲנִי מוֹכֵר לָךְ״ – מְשַׁמְּנִין בֵּינֵיהֶן, וְנוֹטֵל חֶצְיָהּ בַּדָּרוֹם. וְהוּא מְקַבֵּל עָלָיו מְקוֹם הַגָּדֵר, חָרִיץ וּבֶן חָרִיץ. וְכַמָּה הוּא חָרִיץ? שִׁשָּׁה טְפָחִים. וּבֶן חָרִיץ – שְׁלֹשָׁה.
 
 
-**MISHNA:** **If one says to another: I am selling you half a field,** without specifying which half he is selling, **an assessment is made** of the field, which is then divided **between them, and** the buyer **takes half of** the seller’s **field.** If the seller says: **I am selling you the half that is on the southern side** of the field, **an assessment is made** of the northern and the southern sides of the field, which is then divided **between them, and he takes the half on the southern side. And he accepts upon himself** to provide **the space for the fence** between the two halves of the field out of his own property. He also accepts to provide out of his own property the space for the larger **ditch and the smaller ditch,** which are meant to keep animals out of the field. **And how** wide **is** the larger **ditch? Six handbreadths. And** how wide is **the smaller ditch? Three** handbreadths.
+**MISHNA: If one says to another: I am selling you half a field,** without specifying which half he is selling, **an assessment is made** of the field, which is then divided **between them, and** the buyer **takes half of** the seller’s **field.** If the seller says: **I am selling you the half that is on the southern side** of the field, **an assessment is made** of the northern and the southern sides of the field, which is then divided **between them, and he takes the half on the southern side. And he accepts upon himself** to provide **the space for the fence** between the two halves of the field out of his own property. He also accepts to provide out of his own property the space for the larger **ditch and the smaller ditch,** which are meant to keep animals out of the field. **And how** wide **is** the larger **ditch? Six handbreadths. And** how wide is **the smaller ditch? Three** handbreadths.
 
 
 ###### Bava Batra 107b:7
@@ -25758,7 +25758,7 @@ The Gemara raises a difficulty: **On the contrary,** say that **this land is** i
 **גְּמָ׳** אָמַר רַבִּי חִיָּיא בַּר אַבָּא אָמַר רַבִּי יוֹחָנָן: לוֹקֵחַ נוֹטֵל כָּחוּשׁ שֶׁבּוֹ. אָמַר לֵיהּ רַבִּי חִיָּיא בַּר אַבָּא לְרַבִּי יוֹחָנָן: וְהָא אֲנַן ״מְשַׁמְּנִין בֵּינֵיהֶן״ תְּנַן! אָמַר לֵיהּ: אַדַּאֲכַלְתְּ כַּפְנְיָיתָא בְּבָבֶל – תַּרְגֵּימְנָא מִסֵּיפָא,
 
 
-**GEMARA:** **Rabbi Ḥiyya bar Abba says** that **Rabbi Yoḥanan says:** When one sells half of his field to another person, **the buyer takes the leaner part of** the field, the part that is of lower quality. **Rabbi Ḥiyya bar Abba said to Rabbi Yoḥanan: But didn’t we learn** in the mishna that in such a case **an assessment is made** of the field, which is then divided **between them,** which indicates that the buyer and the seller are given similar parcels of land? How then can you say that the buyer takes the leaner part? Rabbi Yoḥanan **said to him** in a sarcastic manner: **While you were eating dates in Babylonia** and neglecting your studies, **we explained** the matter **based on the latter clause** of the mishna, which proves that my understanding is correct.
+**GEMARA: Rabbi Ḥiyya bar Abba says** that **Rabbi Yoḥanan says:** When one sells half of his field to another person, **the buyer takes the leaner part of** the field, the part that is of lower quality. **Rabbi Ḥiyya bar Abba said to Rabbi Yoḥanan: But didn’t we learn** in the mishna that in such a case **an assessment is made** of the field, which is then divided **between them,** which indicates that the buyer and the seller are given similar parcels of land? How then can you say that the buyer takes the leaner part? Rabbi Yoḥanan **said to him** in a sarcastic manner: **While you were eating dates in Babylonia** and neglecting your studies, **we explained** the matter **based on the latter clause** of the mishna, which proves that my understanding is correct.
 
 
 ###### Bava Batra 107b:8
@@ -25813,7 +25813,7 @@ The Gemara raises a difficulty: **On the contrary,** say that **this land is** i
 **יֵשׁ נוֹחֲלִין** וּמַנְחִילִין, וְיֵשׁ נוֹחֲלִין וְלֹא מַנְחִילִין; מַנְחִילִין וְלֹא נוֹחֲלִין; לֹא נוֹחֲלִין וְלֹא מַנְחִילִין.
 
 
-**MISHNA:** **There are** family members who both **inherit** from **and bequeath** to each other upon their respective deaths; **and there are** those who **inherit** from certain relatives **but do not bequeath** to them; and there are those who **bequeath** to certain relatives **but do not inherit** from them; and there are those who, despite being relatives, **do not inherit** from **nor bequeath** to one another.
+**MISHNA: There are** family members who both **inherit** from **and bequeath** to each other upon their respective deaths; **and there are** those who **inherit** from certain relatives **but do not bequeath** to them; and there are those who **bequeath** to certain relatives **but do not inherit** from them; and there are those who, despite being relatives, **do not inherit** from **nor bequeath** to one another.
 
 
 ###### Bava Batra 108a:4
@@ -27230,7 +27230,7 @@ The Gemara explains: **Actually,** the *tanna* of the mishna **interprets** the 
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״בֵּן״ – אֵין לִי אֶלָּא בֵּן; בֶּן הַבֵּן, אוֹ בַּת הַבֵּן, אוֹ בֶּן בַּת הַבֵּן – מִנַּיִן? תַּלְמוּד לוֹמַר: ״אֵין לוֹ״ – עַיֵּין עָלָיו.
 
 
-**GEMARA:** **The Sages taught:** The verse states: “If a man dies, and has no **son,** then you shall pass his inheritance to his daughter” (Numbers 27:8). **I have** derived **only** that **a son** precedes others with regard to the inheritance of the deceased; **from where** do I derive that **a son of a son, or a daughter of a son, or a son of a daughter of a son** also precedes the deceased’s other relatives? **The verse states:** “If a man dies, and **he has no [*ein lo*]** son.” The word *ein* is written *aleph*, *yod*, *nun*. Therefore, the Sages read it as if it states: **Investigate with regard to him [*ayyein alav*],** to search for descendants of his son, and give the inheritance to them if they are found.
+**GEMARA: The Sages taught:** The verse states: “If a man dies, and has no **son,** then you shall pass his inheritance to his daughter” (Numbers 27:8). **I have** derived **only** that **a son** precedes others with regard to the inheritance of the deceased; **from where** do I derive that **a son of a son, or a daughter of a son, or a son of a daughter of a son** also precedes the deceased’s other relatives? **The verse states:** “If a man dies, and **he has no [*ein lo*]** son.” The word *ein* is written *aleph*, *yod*, *nun*. Therefore, the Sages read it as if it states: **Investigate with regard to him [*ayyein alav*],** to search for descendants of his son, and give the inheritance to them if they are found.
 
 
 ###### Bava Batra 115a:10
@@ -27536,7 +27536,7 @@ The Gemara notes that **so too, it is reasonable** to understand the mishna in t
 **מַתְנִי׳** בְּנוֹת צְלָפְחָד נָטְלוּ שְׁלֹשָׁה חֲלָקִים בַּנַּחֲלָה: חֵלֶק אֲבִיהֶן – שֶׁהָיָה עִם יוֹצְאֵי מִצְרַיִם, וְחֶלְקוֹ עִם אֶחָיו בְּנִכְסֵי חֵפֶר, וְשֶׁהָיָה בְּכוֹר נוֹטֵל שְׁנֵי חֲלָקִים.
 
 
-**MISHNA:** **Zelophehad’s daughters took three portions** of land **in** the **inheritance** of Eretz Yisrael: **Their father’s portion** that he received **because he was among those who left Egypt; and his portion** that he received **with his brothers in** the **property of Hepher,** their father; **and** an additional portion that he received from Hepher **because he was a firstborn,** and a firstborn **takes two portions** of inheritance from his father.
+**MISHNA: Zelophehad’s daughters took three portions** of land **in** the **inheritance** of Eretz Yisrael: **Their father’s portion** that he received **because he was among those who left Egypt; and his portion** that he received **with his brothers in** the **property of Hepher,** their father; **and** an additional portion that he received from Hepher **because he was a firstborn,** and a firstborn **takes two portions** of inheritance from his father.
 
 
 
@@ -28749,7 +28749,7 @@ The Gemara interjects: **It is written** concerning Joshua’s burial: “And th
 **מַתְנִי׳** אֶחָד הַבֵּן וְאֶחָד הַבַּת בַּנַּחֲלָה; אֶלָּא שֶׁהַבֵּן נוֹטֵל פִּי שְׁנַיִם בְּנִכְסֵי הָאָב, וְאֵינוֹ נוֹטֵל פִּי שְׁנַיִם בְּנִכְסֵי הָאֵם. וְהַבָּנוֹת – נִזּוֹנוֹת מִנִּכְסֵי הָאָב, וְאֵינָן נִזּוֹנוֹת מִנִּכְסֵי הָאֵם.
 
 
-**MISHNA:** **Both the son and the daughter** of the deceased are included **in** the *halakhot* of **inheritance. But** the difference is **that the** firstborn **son takes a double** portion **of the property of the father, and he does not take a double** portion **of the property of the mother. And** another difference is that **the daughters are sustained from the property of the father** after he dies, as it is a mandatory condition of their mother’s marriage contract that they are to be sustained even before the estate is disbursed to the children, **but the** daughters **are not sustained from the property of the mother,** which is all inherited by the sons.
+**MISHNA: Both the son and the daughter** of the deceased are included **in** the *halakhot* of **inheritance. But** the difference is **that the** firstborn **son takes a double** portion **of the property of the father, and he does not take a double** portion **of the property of the mother. And** another difference is that **the daughters are sustained from the property of the father** after he dies, as it is a mandatory condition of their mother’s marriage contract that they are to be sustained even before the estate is disbursed to the children, **but the** daughters **are not sustained from the property of the mother,** which is all inherited by the sons.
 
 
 ###### Bava Batra 122b:4
@@ -31763,7 +31763,7 @@ Rav Ilish **was embarrassed** by his mistake. To comfort him, Rav **read** the f
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: מִי פְּלִיגִי רַבָּנַן עֲלֵיהּ דְּרַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל, אוֹ לָא?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: **Do the Rabbis disagree with Rabban Shimon ben Gamliel,** maintaining that depriving one’s children of their inheritance is inappropriate in any event, **or not?**
+**GEMARA: A dilemma was raised before** the Sages: **Do the Rabbis disagree with Rabban Shimon ben Gamliel,** maintaining that depriving one’s children of their inheritance is inappropriate in any event, **or not?**
 
 
 ###### Bava Batra 133b:6
@@ -31964,7 +31964,7 @@ The Gemara adds: **And if the least of them** was **so** prolific, **the greates
 **מַתְנִי׳** הָאוֹמֵר ״זֶה בְּנִי״ – נֶאֱמָן, ״זֶה אָחִי״ – אֵינוֹ נֶאֱמָן, וְיִטּוֹל עִמּוֹ בְּחֶלְקוֹ.
 
 
-**MISHNA:** **One who says: This is my son,** is **deemed credible.** One who says: **This is my brother,** is **not deemed credible** with regard to his other brothers’ obligation to share the inheritance with the subject of his statement. When one claims that this man is his brother, this claim is accepted with regard to the speaker’s own portion, **and** the man in question **takes** a share of their father’s inheritance **with him,** i.e., **from his portion.**
+**MISHNA: One who says: This is my son,** is **deemed credible.** One who says: **This is my brother,** is **not deemed credible** with regard to his other brothers’ obligation to share the inheritance with the subject of his statement. When one claims that this man is his brother, this claim is accepted with regard to the speaker’s own portion, **and** the man in question **takes** a share of their father’s inheritance **with him,** i.e., **from his portion.**
 
 
 ###### Bava Batra 134a:11
@@ -32347,7 +32347,7 @@ The Gemara elaborates: **With regard to enhancement that reaches shoulders,** i.
 **גְּמָ׳** תָּנוּ רַבָּנַן: אֵיזֶה הִיא דְּיָיתֵיקֵי? כֹּל שֶׁכָּתוּב בָּהּ: ״דָּא תְּהֵא לְמֵיקַם וְלִהְיוֹת״. וְאֵיזֶה הִיא מַתָּנָה? כֹּל שֶׁכָּתוּב בָּהּ: ״מֵהַיּוֹם וּלְאַחַר מִיתָה״.
 
 
-**GEMARA:** **The Sages taught** (*Tosefta* 8:10): **Which** deed **is** considered **a *dayetikei*,** and is collected by the designated recipient after the death of the giver? **Any** deed **in which it is written: This will be to stand and exist** after my death. **And which** type **is** considered a deed of **gift? Any** deed **in which it is written: From today and after** my **death.**
+**GEMARA: The Sages taught** (*Tosefta* 8:10): **Which** deed **is** considered **a *dayetikei*,** and is collected by the designated recipient after the death of the giver? **Any** deed **in which it is written: This will be to stand and exist** after my death. **And which** type **is** considered a deed of **gift? Any** deed **in which it is written: From today and after** my **death.**
 
 
 ###### Bava Batra 135b:6
@@ -32504,7 +32504,7 @@ If **the father sold** the property, **it is sold** to the purchaser inasmuch as
 **גְּמָ׳** וְכִי כָּתַב ״מֵהַיּוֹם וּלְאַחַר מִיתָה״, מַאי הָוֵי? הָא תְּנַן: ״מֵהַיּוֹם וּלְאַחַר מִיתָה״ – גֵּט וְאֵינוֹ גֵּט; וְאִם מֵת, חוֹלֶצֶת וְלֹא מִתְיַיבֶּמֶת!
 
 
-**GEMARA:** **And if he wrote:** I give the property **from today and after** my **death, what of it? Didn’t we learn** in a mishna (*Gittin* 72a): If a husband said to his wife: This is your bill of divorce from **today and after** my **death,** it is **a bill of divorce but not** a complete **bill of divorce, and** therefore **if he dies** without children his wife **performs the ritual through which a woman is freed of her levirate bonds [*ḥalitza*],** as perhaps the bill of divorce is invalid and she is bound by the levirate bond and may not remarry without first performing *ḥalitza*. **But she does not enter into levirate marriage,** as perhaps the bill of divorce is valid, and it is forbidden for a divorcée to marry her former husband’s brother.
+**GEMARA: And if he wrote:** I give the property **from today and after** my **death, what of it? Didn’t we learn** in a mishna (*Gittin* 72a): If a husband said to his wife: This is your bill of divorce from **today and after** my **death,** it is **a bill of divorce but not** a complete **bill of divorce, and** therefore **if he dies** without children his wife **performs the ritual through which a woman is freed of her levirate bonds [*ḥalitza*],** as perhaps the bill of divorce is invalid and she is bound by the levirate bond and may not remarry without first performing *ḥalitza*. **But she does not enter into levirate marriage,** as perhaps the bill of divorce is valid, and it is forbidden for a divorcée to marry her former husband’s brother.
 
 
 ###### Bava Batra 136a:7
@@ -33402,7 +33402,7 @@ If **the adult** daughters **married, the minor** daughters **marry,** as the Ge
 **גְּמָ׳** אָמַר רָבָא: הַאי גְּדוֹל אֲחֵי דִּלְבַשׁ וְאִיכַּסִּי מִבֵּיתָא – מַאי דַּעֲבַד עֲבַד.
 
 
-**GEMARA:** **Rava says:** With regard to **this eldest of the brothers who wears** garments **and covers himself from** the common property of **the house, what he did is done,** and the other brothers cannot subtract from his share of the inheritance as a result.
+**GEMARA: Rava says:** With regard to **this eldest of the brothers who wears** garments **and covers himself from** the common property of **the house, what he did is done,** and the other brothers cannot subtract from his share of the inheritance as a result.
 
 
 ###### Bava Batra 139a:9
@@ -34548,7 +34548,7 @@ There was **a certain** man **who said to** those surrounding him: I leave **my 
 **גְּמָ׳** אָמַר רַב חֲבִיבָא בְּרֵיהּ דְּרַב יוֹסֵף בְּרֵיהּ דְּרָבָא, מִשְּׁמֵיהּ דְּרָבָא: לֹא שָׁנוּ אֶלָּא שֶׁשָּׁבְחוּ נְכָסִים מֵחֲמַת נְכָסִים, אֲבָל שָׁבְחוּ נְכָסִים מֵחֲמַת עַצְמָן – הִשְׁבִּיחוּ לְעַצְמָן.
 
 
-**GEMARA:** **Rav Ḥaviva, son of Rav Yosef, son of Rava, says in the name of Rava: They taught** this *halakha* **only** with regard to **where the property was enhanced on account of the property,** i.e., the heirs invested money from the common inheritance in order to enhance the property, and their input was only in the management of its investment. **But** if the **property was enhanced on their account,** i.e., on account of the efforts or expenditure of the adult sons, the *halakha* is that **they enhanced** it **for themselves.**
+**GEMARA: Rav Ḥaviva, son of Rav Yosef, son of Rava, says in the name of Rava: They taught** this *halakha* **only** with regard to **where the property was enhanced on account of the property,** i.e., the heirs invested money from the common inheritance in order to enhance the property, and their input was only in the management of its investment. **But** if the **property was enhanced on their account,** i.e., on account of the efforts or expenditure of the adult sons, the *halakha* is that **they enhanced** it **for themselves.**
 
 
 ###### Bava Batra 143b:10
@@ -34752,7 +34752,7 @@ The Gemara asks: **But shouldn’t they give him** his sustenance **wherever he 
 **גְּמָ׳** וּרְמִינְהִי: שָׁלַח לוֹ אָבִיו שׁוֹשְׁבִינוּת, כְּשֶׁהִיא חוֹזֶרֶת – חוֹזֶרֶת לוֹ. נִשְׁתַּלְּחָה לְאָבִיו שׁוֹשְׁבִינוּת, כְּשֶׁהִיא חוֹזֶרֶת – חוֹזֶרֶת מִן הָאֶמְצַע. אָמַר רַבִּי אַסִּי אָמַר רַבִּי יוֹחָנָן: כִּי תְּנַן נָמֵי מַתְנִיתִין, נִשְׁתַּלְּחָה לְאָבִיו תְּנַן.
 
 
-**GEMARA:** **And** the Gemara **raises a contradiction** between the mishna’s ruling that the gifts of groomsmen are reciprocated to the middle, and the first clause of a *baraita*: If **a father sent** his son with **gifts of groomsmen, when they are reciprocated** when that son gets married, **they are reciprocated to** that son. If **his father was sent gifts of groomsmen** for the wedding of one of his sons, **when they are reciprocated** from the father’s estate, **they are reciprocated from the middle,** i.e., the cost of the gift is divided among the brothers. **Rabbi Asi says** that **Rabbi Yoḥanan says: When we learned the mishna as well, we learned** it as teaching the *halakha* with regard to gifts of groomsmen that **were sent to** the **father** for the wedding of one of his sons, not with regard to gifts of groomsmen sent by the father.
+**GEMARA: And** the Gemara **raises a contradiction** between the mishna’s ruling that the gifts of groomsmen are reciprocated to the middle, and the first clause of a *baraita*: If **a father sent** his son with **gifts of groomsmen, when they are reciprocated** when that son gets married, **they are reciprocated to** that son. If **his father was sent gifts of groomsmen** for the wedding of one of his sons, **when they are reciprocated** from the father’s estate, **they are reciprocated from the middle,** i.e., the cost of the gift is divided among the brothers. **Rabbi Asi says** that **Rabbi Yoḥanan says: When we learned the mishna as well, we learned** it as teaching the *halakha* with regard to gifts of groomsmen that **were sent to** the **father** for the wedding of one of his sons, not with regard to gifts of groomsmen sent by the father.
 
 
 ###### Bava Batra 144b:9
@@ -35303,7 +35303,7 @@ The Gemara replies: **Come** and **hear** a proof from the mishna: If he sent a 
 **גְּמָ׳** מַאן תְּנָא דְּאָזְלִינַן בָּתַר אוּמְדָּנָא? אָמַר רַב נַחְמָן: רַבִּי שִׁמְעוֹן בֶּן מְנַסְיָא הִיא. דְּתַנְיָא: הֲרֵי שֶׁהָלַךְ בְּנוֹ לִמְדִינַת הַיָּם, וְשָׁמַע שֶׁמֵּת בְּנוֹ, וְעָמַד וְכָתַב כׇּל נְכָסָיו לְאַחֵר, וְאַחַר כָּךְ בָּא בְּנוֹ – מַתְּנָתוֹ מַתָּנָה. רַבִּי שִׁמְעוֹן בֶּן מְנַסְיָא אוֹמֵר: אֵין מַתְּנָתוֹ מַתָּנָה, שֶׁאִלְמָלֵא הָיָה יוֹדֵעַ שֶׁבְּנוֹ קַיָּים – לֹא הָיָה כּוֹתְבָן.
 
 
-**GEMARA:** **Who** is the *tanna* who **taught that we follow** the principle of **assessing** a person’s intentions, even when he did not expressly state them? **Rav Naḥman said: This is** the opinion of **Rabbi Shimon ben Menasya, as it is taught** in a *baraita* (*Tosefta*, *Ketubot* 5:9): In a case **where one’s son went overseas and he heard that his son died, and** then he **arose and wrote** a document granting **all of his property to another, and then his son came** back, **his gift** to the other people **is** a valid **gift. Rabbi Shimon ben Menasya says: His gift is not** a valid **gift, as had he known that his son** was **alive he would not have written** a document granting **them** his property.
+**GEMARA: Who** is the *tanna* who **taught that we follow** the principle of **assessing** a person’s intentions, even when he did not expressly state them? **Rav Naḥman said: This is** the opinion of **Rabbi Shimon ben Menasya, as it is taught** in a *baraita* (*Tosefta*, *Ketubot* 5:9): In a case **where one’s son went overseas and he heard that his son died, and** then he **arose and wrote** a document granting **all of his property to another, and then his son came** back, **his gift** to the other people **is** a valid **gift. Rabbi Shimon ben Menasya says: His gift is not** a valid **gift, as had he known that his son** was **alive he would not have written** a document granting **them** his property.
 
 
 ###### Bava Batra 146b:5
@@ -37453,7 +37453,7 @@ The Rabbis **said to** Rabbi Elazar: There was **an incident involving the mothe
 **גְּמָ׳** תַּנְיָא, אָמַר לָהֶן רַבִּי אֱלִיעֶזֶר לַחֲכָמִים: מַעֲשֶׂה בְּמָרוֹנִי אֶחָד שֶׁהָיָה בִּירוּשָׁלַיִם, וְהָיוּ לוֹ מִטַּלְטְלִין הַרְבֵּה וּבִיקֵּשׁ לִיתְּנָם בְּמַתָּנָה. אָמְרוּ לוֹ: אֵין לָהֶם תַּקָּנָה עַד שֶׁיַּקְנֶה עַל גַּב קַרְקַע.
 
 
-**GEMARA:** **It is taught** in a *baraita*: **Rabbi Eliezer said to the Rabbis:** There was **an incident involving a certain** man **of Meron who was in Jerusalem, and he had a lot of movable property. And he desired to give** the movable property **as gifts** to various individuals, but they could not be acquired by pulling. The Rabbis **said to him: There is no remedy for** transferring the property **unless he transfers** the movable property **by means of** transferring the ownership of **land.**
+**GEMARA: It is taught** in a *baraita*: **Rabbi Eliezer said to the Rabbis:** There was **an incident involving a certain** man **of Meron who was in Jerusalem, and he had a lot of movable property. And he desired to give** the movable property **as gifts** to various individuals, but they could not be acquired by pulling. The Rabbis **said to him: There is no remedy for** transferring the property **unless he transfers** the movable property **by means of** transferring the ownership of **land.**
 
 
 ###### Bava Batra 156b:3
@@ -37508,7 +37508,7 @@ The Gemara asks: **Granted,** if it were **saffron** that grew in the vineyard, 
 **מַתְנִי׳** רַבִּי אֱלִיעֶזֶר אוֹמֵר: בַּשַּׁבָּת – דְּבָרָיו קַיָּימִין, מִפְּנֵי שֶׁאֵין יָכוֹל לִכְתּוֹב; אֲבָל לֹא בַּחוֹל. רַבִּי יְהוֹשֻׁעַ אוֹמֵר: בַּשַּׁבָּת אָמְרוּ, קַל וָחוֹמֶר בַּחוֹל.
 
 
-**MISHNA:** **Rabbi Eliezer says: On Shabbat, the** verbal **statement** of a person on his deathbed **stands, as** he **cannot write,** and the Sages instituted that he can effect the transaction verbally lest the inability to do so exacerbate his condition. **But** a verbal instruction does **not** stand if stated **on a weekday. Rabbi Yehoshua says: With regard to Shabbat,** the Sages **stated** that his verbal instruction is sufficient, even though writing is prohibited. One can infer ***a fortiori*** that the same applies **with regard to a weekday,** when writing is permitted.
+**MISHNA: Rabbi Eliezer says: On Shabbat, the** verbal **statement** of a person on his deathbed **stands, as** he **cannot write,** and the Sages instituted that he can effect the transaction verbally lest the inability to do so exacerbate his condition. **But** a verbal instruction does **not** stand if stated **on a weekday. Rabbi Yehoshua says: With regard to Shabbat,** the Sages **stated** that his verbal instruction is sufficient, even though writing is prohibited. One can infer ***a fortiori*** that the same applies **with regard to a weekday,** when writing is permitted.
 
 
 ###### Bava Batra 156b:8
@@ -37577,7 +37577,7 @@ The Gemara asks: **Granted,** if it were **saffron** that grew in the vineyard, 
 **מַתְנִי׳** נָפַל הַבַּיִת עָלָיו וְעַל אָבִיו, אוֹ עָלָיו וְעַל מוֹרִישָׁיו, וְהָיְתָה עָלָיו כְּתוּבַּת אִשָּׁה וּבַעַל חוֹב, יוֹרְשֵׁי הָאָב אוֹמְרִים: הַבֵּן מֵת רִאשׁוֹן, וְאַחַר כָּךְ מֵת הָאָב; וּבַעֲלֵי הַחוֹב אוֹמְרִים: הָאָב מֵת רִאשׁוֹן, וְאַחַר כָּךְ מֵת הַבֵּן.
 
 
-**MISHNA:** **A house collapsed on** a son **and upon his father, or upon** a certain person **and upon those** from **whom he stands to inherit,** and it is unknown who died first. If the son **bore** the responsibility to pay the **marriage contract of** his **wife and** to pay **a creditor,** and the son had no money with which to pay them except that which he might inherit from his father, and **the father’s heirs say: The son died first and afterward the father died,** and therefore the son did not inherit property from his father, **and the creditors say: The father died first and afterward the son died,** resulting in the son’s inheriting his father’s property, enabling the creditors to collect payment from the property even after the son’s death, there is a dispute with regard to how to rule.
+**MISHNA: A house collapsed on** a son **and upon his father, or upon** a certain person **and upon those** from **whom he stands to inherit,** and it is unknown who died first. If the son **bore** the responsibility to pay the **marriage contract of** his **wife and** to pay **a creditor,** and the son had no money with which to pay them except that which he might inherit from his father, and **the father’s heirs say: The son died first and afterward the father died,** and therefore the son did not inherit property from his father, **and the creditors say: The father died first and afterward the son died,** resulting in the son’s inheriting his father’s property, enabling the creditors to collect payment from the property even after the son’s death, there is a dispute with regard to how to rule.
 
 
 ###### Bava Batra 157a:4
@@ -37599,7 +37599,7 @@ Since it cannot be determined who died first, **Beit Shammai say: They divide** 
 **גְּמָ׳** תְּנַן הָתָם: הַמַּלְוֶה אֶת חֲבֵירוֹ בִּשְׁטָר – גּוֹבֶה מִנְּכָסִים מְשׁוּעְבָּדִים. עַל יְדֵי עֵדִים – גּוֹבֶה מִנְּכָסִים בְּנֵי חוֹרִין.
 
 
-**GEMARA:** **We learned** in a mishna **elsewhere** (175a): **One who lends** money **to another with** a promissory **note can collect** the debt even **from liened property** that has been sold. If one lends money only **with witnesses, he can collect** the debt only **from unsold property.**
+**GEMARA: We learned** in a mishna **elsewhere** (175a): **One who lends** money **to another with** a promissory **note can collect** the debt even **from liened property** that has been sold. If one lends money only **with witnesses, he can collect** the debt only **from unsold property.**
 
 
 ###### Bava Batra 157a:6
@@ -39616,7 +39616,7 @@ If it is **written in** the document **above,** in an earlier place in the docum
 **גְּמָ׳** תָּנוּ רַבָּנַן: אָמַר ״כֶּסֶף״ – אֵין פָּחוֹת מִדִּינָר כֶּסֶף. ״כֶּסֶף דִּינָרִין״ וְ״דִינָרִין כֶּסֶף״ – אֵין פָּחוֹת מִשְּׁנֵי דִּינָרִין כֶּסֶף. ״כֶּסֶף בְּדִינָרִין״ – אֵין פָּחוֹת מִבִּשְׁנֵי דִינָרִין דְּהַב, כֶּסֶף.
 
 
-**GEMARA:** **The Sages taught** (*Tosefta* 11:2): If a document **states** that someone owes **silver,** without specifying which silver coin, the amount must be **no less than a silver dinar.** If it states: **Silver dinars, or: Dinars silver,** the amount must be **no less than two silver dinars,** the lowest amount to which that phrase can refer. If it states: **Silver, in dinars,** the amount must be **no less than two golden dinars’** worth of **silver.**
+**GEMARA: The Sages taught** (*Tosefta* 11:2): If a document **states** that someone owes **silver,** without specifying which silver coin, the amount must be **no less than a silver dinar.** If it states: **Silver dinars, or: Dinars silver,** the amount must be **no less than two silver dinars,** the lowest amount to which that phrase can refer. If it states: **Silver, in dinars,** the amount must be **no less than two golden dinars’** worth of **silver.**
 
 
 ###### Bava Batra 165b:20
@@ -39980,7 +39980,7 @@ A scribe may **not write documents** testifying to **arbitration** agreements **
 **גְּמָ׳** מַאי ״וּבִלְבַד שֶׁיְּהֵא מַכִּירָן״? אָמַר רַב יְהוּדָה אָמַר רַב: וּבִלְבַד שֶׁיְּהֵא מַכִּיר שֵׁם הָאִישׁ בַּגֵּט, וְשֵׁם הָאִשָּׁה בַּשּׁוֹבָר.
 
 
-**GEMARA:** **What** is meant by: **Provided that** the scribe **recognizes** the parties requesting the document? **Rav Yehuda says** that **Rav says:** It means **provided that he recognizes the man’s name in the** case of **the bill of divorce and the woman’s name in** the case of **the receipt.**
+**GEMARA: What** is meant by: **Provided that** the scribe **recognizes** the parties requesting the document? **Rav Yehuda says** that **Rav says:** It means **provided that he recognizes the man’s name in the** case of **the bill of divorce and the woman’s name in** the case of **the receipt.**
 
 
 ###### Bava Batra 167b:7
@@ -40247,7 +40247,7 @@ The Gemara rejects this analysis: **No, everyone** in the mishna holds that the 
 **גְּמָ׳** בְּמַאי קָמִיפַּלְגִי? רַבִּי יוֹסֵי סָבַר: אַסְמַכְתָּא קָנְיָא, וְרַבִּי יְהוּדָה סָבַר: אַסְמַכְתָּא לָא קָנְיָא.
 
 
-**GEMARA:** **With regard to what** principle **do** Rabbi Yosei and Rabbi Yehuda **disagree? Rabbi Yosei holds** that **a transaction with inconclusive consent [*asmakhta*] effects acquisition.** In this case, the debtor willingly undertook a penalty if he would not repay the remainder of the debt on time. Yet, he did not think that he would miss the deadline and be held accountable to pay that penalty. Rabbi Yosei holds that he is nevertheless bound by his word. **And Rabbi Yehuda holds** that **an *asmakhta* does not effect acquisition,** i.e., it is not binding.
+**GEMARA: With regard to what** principle **do** Rabbi Yosei and Rabbi Yehuda **disagree? Rabbi Yosei holds** that **a transaction with inconclusive consent [*asmakhta*] effects acquisition.** In this case, the debtor willingly undertook a penalty if he would not repay the remainder of the debt on time. Yet, he did not think that he would miss the deadline and be held accountable to pay that penalty. Rabbi Yosei holds that he is nevertheless bound by his word. **And Rabbi Yehuda holds** that **an *asmakhta* does not effect acquisition,** i.e., it is not binding.
 
 
 ###### Bava Batra 168a:15
@@ -40305,7 +40305,7 @@ The Gemara concludes: **But** in fact the ***halakha*** is **not in accordance w
 **גְּמָ׳** תָּנוּ רַבָּנַן: אֵיזֶהוּ קִיּוּמוֹ? ״בְּמוֹתַב תְּלָתָא הֲוֵינָא אָנוּ פְּלוֹנִי וּפְלוֹנִי וּפְלוֹנִי, הוֹצִיא פְּלוֹנִי בֶּן פְּלוֹנִי שְׁטָר מָחוּק לְפָנֵינוּ בְּיוֹם פְּלוֹנִי, וּפְלוֹנִי וּפְלוֹנִי עֵדָיו״. וְאִם כָּתוּב בּוֹ: ״הוּזְקַקְנוּ לְעֵדוּתָן שֶׁל עֵדִים, וְנִמְצֵאת עֵדוּתָן מְכֻוֶּונֶת״ – גּוֹבֶה, וְאֵינוֹ צָרִיךְ לְהָבִיא רְאָיָה. וְאִם לָאו, צָרִיךְ לְהָבִיא רְאָיָה.
 
 
-**GEMARA:** **The Sages taught** (*Tosefta*, *Bava Metzia* 1:16): **What is** the text of **the ratification** document **of** an erased document? The court writes as follows: **We, so-and-so and so-and-so and so-and-so, were sitting as three** judges, and **so-and-so, son of so-and-so, produced an erased document before us,** which was written **on such and such a date, and so-and-so and so-and-so** were **its witnesses. And if it is written in** this ratification document also: **We engaged in** the investigation of **the testimony of the witnesses and their testimony has been found** to be **congruent,** the creditor can **collect** his debt on the basis of this ratification document, **and he does not need to bring** further **proof. But if** this formula is **not** written, the creditor **needs to bring** further **proof** of the loan in order to collect it.
+**GEMARA: The Sages taught** (*Tosefta*, *Bava Metzia* 1:16): **What is** the text of **the ratification** document **of** an erased document? The court writes as follows: **We, so-and-so and so-and-so and so-and-so, were sitting as three** judges, and **so-and-so, son of so-and-so, produced an erased document before us,** which was written **on such and such a date, and so-and-so and so-and-so** were **its witnesses. And if it is written in** this ratification document also: **We engaged in** the investigation of **the testimony of the witnesses and their testimony has been found** to be **congruent,** the creditor can **collect** his debt on the basis of this ratification document, **and he does not need to bring** further **proof. But if** this formula is **not** written, the creditor **needs to bring** further **proof** of the loan in order to collect it.
 
 
 ###### Bava Batra 168b:3
@@ -40922,7 +40922,7 @@ Rabbi Yitzḥak Nappaḥa **said to** Rabbi Abba: **With regard to this** issue,
 **גְּמָ׳** אָמַר רַב הוּנָא אָמַר רַב: אֵין הֲלָכָה לֹא כְּרַבִּי יְהוּדָה וְלֹא כְּרַבִּי יוֹסֵי; אֶלָּא בֵּית דִּין מְקָרְעִין הַשְּׁטָר, וְכוֹתְבִין לוֹ שְׁטָר אַחֵר מִזְּמַן רִאשׁוֹן.
 
 
-**GEMARA:** **Rav Huna says** that **Rav says:** The ***halakha*** is **not in accordance with** the opinion of **Rabbi Yehuda, nor** is it **in accordance with** the opinion of **Rabbi Yosei. Rather,** the *halakha* is that **the court tears up the** original promissory **note and writes a different** promissory **note for** the creditor, listing the new sum owed, dated **from the time** of the **first** document.
+**GEMARA: Rav Huna says** that **Rav says:** The ***halakha*** is **not in accordance with** the opinion of **Rabbi Yehuda, nor** is it **in accordance with** the opinion of **Rabbi Yosei. Rather,** the *halakha* is that **the court tears up the** original promissory **note and writes a different** promissory **note for** the creditor, listing the new sum owed, dated **from the time** of the **first** document.
 
 
 ###### Bava Batra 170b:4
@@ -41718,7 +41718,7 @@ The mishna teaches: **What should** two people with the same name in a single ci
 **גְּמָ׳** אָמַר רָבָא: ״שְׁטָר לְךָ בְּיָדִי, פָּרוּעַ״ – הַגָּדוֹל פָּרוּעַ וְהַקָּטָן אֵינוֹ פָּרוּעַ. ״חוֹב לְךָ בְּיָדִי, פָּרוּעַ״ – שְׁטָרוֹת כּוּלָּן פְּרוּעִין.
 
 
-**GEMARA:** **Rava says** that if a creditor says to a debtor who borrowed money twice from him: One promissory **note** of the two that I have **of yours in my possession is repaid,** without specifying which one, the one for **the greater** amount **is** considered **repaid, and** the one for **the smaller** amount **is not** considered **repaid,** and can be collected. If the creditor said instead: **The debt of yours** that I have **in my possession is repaid, all** the promissory **notes** this creditor has from this debtor **are** considered **repaid,** as the term debt covers all the loans at once.
+**GEMARA: Rava says** that if a creditor says to a debtor who borrowed money twice from him: One promissory **note** of the two that I have **of yours in my possession is repaid,** without specifying which one, the one for **the greater** amount **is** considered **repaid, and** the one for **the smaller** amount **is not** considered **repaid,** and can be collected. If the creditor said instead: **The debt of yours** that I have **in my possession is repaid, all** the promissory **notes** this creditor has from this debtor **are** considered **repaid,** as the term debt covers all the loans at once.
 
 
 ###### Bava Batra 173a:21
@@ -41751,7 +41751,7 @@ Rava explains: **There, the holder of the document** of sale **is at a disadvant
 **מַתְנִי׳** הַמַּלְוֶה אֶת חֲבֵירוֹ עַל יְדֵי עָרֵב, לֹא יִפָּרַע מִן הֶעָרֵב.
 
 
-**MISHNA:** **One who lends** money **to another with** the assurance of **a guarantor cannot collect** the debt **from the guarantor.**
+**MISHNA: One who lends** money **to another with** the assurance of **a guarantor cannot collect** the debt **from the guarantor.**
 
 
 
@@ -42456,7 +42456,7 @@ The Gemara reformulates Rabba’s statement: **Rather, if** Rabba’s statement 
 **מַתְנִי׳** הַמַּלְוֶה אֶת חֲבֵירוֹ בִּשְׁטָר – גּוֹבֶה מִנְּכָסִים מְשׁוּעְבָּדִים. עַל יְדֵי עֵדִים – גּוֹבִין מִנְּכָסִים בְּנֵי חוֹרִין.
 
 
-**MISHNA:** **One who lends** money **to another by means of** a promissory **note can collect** the debt **from liened property** that had been sold to others by the debtor after the loan was granted. One who lends money **by means of witnesses,** without recording the loan in a promissory note, **can collect** the debt only **from unsold property.**
+**MISHNA: One who lends** money **to another by means of** a promissory **note can collect** the debt **from liened property** that had been sold to others by the debtor after the loan was granted. One who lends money **by means of witnesses,** without recording the loan in a promissory note, **can collect** the debt only **from unsold property.**
 
 
 
@@ -42525,7 +42525,7 @@ Rabbi Yishmael **said to him: Why** not? Ben Nannas **said to him:** If **one wa
 **גְּמָ׳** אָמַר עוּלָּא: דְּבַר תּוֹרָה – אֶחָד מִלְוֶה בִּשְׁטָר, וְאֶחָד מִלְוֶה עַל פֶּה – גּוֹבֶה מִנְּכָסִים מְשׁוּעְבָּדִים. מַאי טַעְמָא? שִׁעְבּוּדָא דְּאוֹרָיְיתָא. וְאֶלָּא מַה טַּעַם אָמְרוּ מִלְוֶה עַל פֶּה אֵינוֹ גּוֹבֶה אֶלָּא מִנְּכָסִין בְּנֵי חוֹרִין? מִשּׁוּם פְּסֵידָא דְלָקוֹחוֹת.
 
 
-**GEMARA:** **Ulla says: By Torah law,** a creditor, **whether** in the case of **a loan with** a promissory **note or** the case of **a loan by oral** contract, can **collect** the debt **from liened property** that has been sold by the debtor subsequent to his receiving the loan. **What is the reason** for this? The property of a debtor at the time of the loan, even an oral loan, is **liened by Torah law. And what is the reason** the Sages **said** that one who gives **a loan by oral** contract can **collect** the debt **only from unsold** property? **Because of the loss** that would be incurred **by purchasers** of land if the seller’s creditors could seize the land they have purchased.
+**GEMARA: Ulla says: By Torah law,** a creditor, **whether** in the case of **a loan with** a promissory **note or** the case of **a loan by oral** contract, can **collect** the debt **from liened property** that has been sold by the debtor subsequent to his receiving the loan. **What is the reason** for this? The property of a debtor at the time of the loan, even an oral loan, is **liened by Torah law. And what is the reason** the Sages **said** that one who gives **a loan by oral** contract can **collect** the debt **only from unsold** property? **Because of the loss** that would be incurred **by purchasers** of land if the seller’s creditors could seize the land they have purchased.
 
 
 ###### Bava Batra 175b:7

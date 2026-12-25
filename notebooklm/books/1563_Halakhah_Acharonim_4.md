@@ -5550,8 +5550,8 @@ footnotes:
 **ובס'** צמח דוד ח"ש אלף הרביעי כתב וז"ל בתחילת מלכות יון הי' חכם א' באטיני עיר החכמה וי"א ברומי והי' דורש ברבים שהעם יסירו את הכובע מעל ראשם בשעת עבודתם וטעמו שמקודם היתה ההכנעה היותר גדולה בהולכי יחפי רגל כענין שנאמר הוא הולך יחף. ובהיות שהראש יותר נכבד מהרגלים יותר ההכנעה יש בפריעת הראש מבפריעת הרגלים. ומזה נתפשט המנהג שהפחות מחבירו או אפי' דומה לו מכניע את עצמו במה שפורע ומגלה את ראשו. אך המנהג הזה בין הנוצרים לבד ולא לזולתם ע"כ:
 
 
-**The final notebook:
-And one needs to cover the head:** See Taz 3 on [Shulchan Arukh, Orach Chaim] Section 8, that one should be careful and not be bareheaded even outside of prayer [times], since the people understand it as lightheadedness and licentiousness. And it is fully forbidden now that it has become a practice among the idolaters always, as soon as they sit down, to remove the hat. And, if so, it is included in the category of *and you shall not follow their customs* [Leviticus 18:3], see there. And at the end of Shabbat [156b], "Cover your head so that you will have the fear of Your master upon you." And likewise, in Kiddushin 33a, "A certain man passed before him and did not cover his head. They said, 'How rude is this man, etc.'" And it is found in Tractate Kallah about a certain infant who passed by the elders and his head was uncovered [that] Rabbi Eliezer said he was a *mamzer*, and Rabbi Yehudah said he was the son of a menstruant, and Rabbi Akiva said that he was a *mamzer* and the son of a menstruant. So he asked his mother, and she admitted to him that it was so. Hence one should distance himself from this more than from their other practices, see there.
+**The final notebook:**
+**And one needs to cover the head:** See Taz 3 on [Shulchan Arukh, Orach Chaim] Section 8, that one should be careful and not be bareheaded even outside of prayer [times], since the people understand it as lightheadedness and licentiousness. And it is fully forbidden now that it has become a practice among the idolaters always, as soon as they sit down, to remove the hat. And, if so, it is included in the category of *and you shall not follow their customs* [Leviticus 18:3], see there. And at the end of Shabbat [156b], "Cover your head so that you will have the fear of Your master upon you." And likewise, in Kiddushin 33a, "A certain man passed before him and did not cover his head. They said, 'How rude is this man, etc.'" And it is found in Tractate Kallah about a certain infant who passed by the elders and his head was uncovered [that] Rabbi Eliezer said he was a *mamzer*, and Rabbi Yehudah said he was the son of a menstruant, and Rabbi Akiva said that he was a *mamzer* and the son of a menstruant. So he asked his mother, and she admitted to him that it was so. Hence one should distance himself from this more than from their other practices, see there.
 And see Bekhor Shor (Shabbat), who wrote, "I have seen those that are exacting, [that] even in the bathhouse, they place a cloth over the head. And I have practiced this from my youth," see there, and also see below in the addenda to Paragraph 249.
 And in the book, Tzemach David, Part II, in the Fourth Millenium, he wrote, and these are his [words]: At the beginning of the Greek empire, there was a sage in Athens, the city of wisdom, and some say in Rome, and he would expound in public that people should remove their hats from upon their heads when they were working. And his reason was that earlier, the greatest humility was from those who would walk barefoot, like the matter that is stated, *and he was walking barefoot* (II Samuel 15:30). But since the head is more honored than the feet, there is more humility in showing the head than from showing the feet. And it is from this that the custom spread that someone lesser than his fellow, or even similar to him, should humble himself by showing and baring his head. However, this custom is only [found] among the Christians and not with anyone besides them. To here [are his words].
 
@@ -5562,7 +5562,7 @@ And in the book, Tzemach David, Part II, in the Fourth Millenium, he wrote, and 
 
 
 **מברך שהחיינו.** ומה שדעת רוב הפוסקים שאין לברך שהחיינו על עשיית מצוה חדשה שלא עשאה מעולם עי' ש"ך סי' כ"ח סק"ה. הלא אין לך שמחה גדולה יותר מזה. ועל פרי חדש או בגד חדש מברכין. לפי דבאמת כל מצוה אפי' ישנה צריכה להיות חדשה בכל יום כמו שאמז"ל על פסוק 
-**והיו** **הדברים וגו' אשר אנכי מצוך היום על לבבך.** בכל יום יהי' בעיניך כדיוטגמא חדשה. ואם יברך על מצוה החדשה שהחיינו נראה דמה שאינו מברך על הישנה הוא משום שאינה אצלו כחדשה א"כ כדי בזיון. ולזה אין מברכין כלל אפי' על מצוה החדשה. ייטב לב (עקב). ועי' ט"ה בליקוטים סעי' ק"פ:
+**והיו הדברים וגו' אשר אנכי מצוך היום על לבבך.** בכל יום יהי' בעיניך כדיוטגמא חדשה. ואם יברך על מצוה החדשה שהחיינו נראה דמה שאינו מברך על הישנה הוא משום שאינה אצלו כחדשה א"כ כדי בזיון. ולזה אין מברכין כלל אפי' על מצוה החדשה. ייטב לב (עקב). ועי' ט"ה בליקוטים סעי' ק"פ:
 
 
 ###### Ta'amei HaMinhagim 11:4
@@ -6089,7 +6089,7 @@ footnotes:
 
 
 **קונטרס אחרון** 
-**בכל יום מאה ברכות¹.** אסור להפסיק באמצע הברכה אפי' לדבר מצוה. ולענין לענות אמן וקדושה יש חילוק אם מברך ברכה ארוכה דהיינו ברכה שמתחלת בברוך ומסיימת בברוך כמו ברכת אשר יצר או ברכת ק"ש וכדומה אזי מותר לענות אמן של האל הקדוש. ושומע תפלה. ואמן של ברכת התורה. ואמן יהא שמיה רבה עד לאחר תיבת יתברך. ואמן שמסיים החזן דאמירן בעלמא. ומודים דרבנן דהיינו שישחה עם החזן ויאמר רק תיבות **מודים אנחנו לך** ולא יותר. ובקדושה לא יאמר רק **קדוש** וכו' עד כבודו וידלג לעומתם וכו' ויענה **ברוך כבוד ד' ממקומו** ולא יותר ואם שומע ברכו יענה ברוך ה' המבורך לעולם ועד. אבל ב"ה וב"ש ושאר אמנים לא יענה. וה"ה אם הקהל אומר ק"ש לא יענה עמהם פסוק ראשון רק יעשה הניגון כקורא עמהם. ואם דיבר באמצע ברכה ארוכה בשוגג א"צ לחזור אלא למקום שפסק אבל בברכה קצרה כמו בברכות השחר מהנותן לשכוי או ברכת הפירות קודם אכילה אם דיבר באמצע הברכה צריך לחזור ולברך לכ"ע. ואם ענה אמן על שאר ברכות צ"ע אם יחזור ויברך. חיי אדם כלל ה' העיף י"ג:
+**בכל יום מאה ברכות**¹. אסור להפסיק באמצע הברכה אפי' לדבר מצוה. ולענין לענות אמן וקדושה יש חילוק אם מברך ברכה ארוכה דהיינו ברכה שמתחלת בברוך ומסיימת בברוך כמו ברכת אשר יצר או ברכת ק"ש וכדומה אזי מותר לענות אמן של האל הקדוש. ושומע תפלה. ואמן של ברכת התורה. ואמן יהא שמיה רבה עד לאחר תיבת יתברך. ואמן שמסיים החזן דאמירן בעלמא. ומודים דרבנן דהיינו שישחה עם החזן ויאמר רק תיבות **מודים אנחנו לך** ולא יותר. ובקדושה לא יאמר רק **קדוש** וכו' עד כבודו וידלג לעומתם וכו' ויענה **ברוך כבוד ד' ממקומו** ולא יותר ואם שומע ברכו יענה ברוך ה' המבורך לעולם ועד. אבל ב"ה וב"ש ושאר אמנים לא יענה. וה"ה אם הקהל אומר ק"ש לא יענה עמהם פסוק ראשון רק יעשה הניגון כקורא עמהם. ואם דיבר באמצע ברכה ארוכה בשוגג א"צ לחזור אלא למקום שפסק אבל בברכה קצרה כמו בברכות השחר מהנותן לשכוי או ברכת הפירות קודם אכילה אם דיבר באמצע הברכה צריך לחזור ולברך לכ"ע. ואם ענה אמן על שאר ברכות צ"ע אם יחזור ויברך. חיי אדם כלל ה' העיף י"ג:
 
 footnotes:
 ¹ צריך האדם להשלים בכל יום מדת צדי"ק שהוא נוטריקון צ' אמנים. ד' קדשות י' קדישים ק' ברכות. ש"ע האריז"ל:
@@ -7773,7 +7773,7 @@ footnotes:
 
 
 **קונטרס אחרון** 
-**באימה ובכוונה.** **וטעם**. כשהכהנים עולים לדוכן מנגנים תמיד ניגון אחד מתחלה ועד סוף. משום דאיכא למיחש לטירוף הדעת (מטה משה אות קצ"ג). **וטעם**. אם הכהן אבל על אביו או אמו אינו נושא כפיו כל י"ב חודש וה"ה בשאר קרובים תוך ל' רק יוצא מביהכ"נ בשעה שקורא הש"ץ כהנים או כשנותנים מים ליטול ידיהם. לפי שאינו שרוי בשמחה וראוי למברך שיהי' שרוי בשמחה כמו שמצינו ביצחק אחר שאכל אמר **ואברכך**. לבוש סי' קכ"ח סעי' מ"ג:
+**באימה ובכוונה. וטעם**. כשהכהנים עולים לדוכן מנגנים תמיד ניגון אחד מתחלה ועד סוף. משום דאיכא למיחש לטירוף הדעת (מטה משה אות קצ"ג). **וטעם**. אם הכהן אבל על אביו או אמו אינו נושא כפיו כל י"ב חודש וה"ה בשאר קרובים תוך ל' רק יוצא מביהכ"נ בשעה שקורא הש"ץ כהנים או כשנותנים מים ליטול ידיהם. לפי שאינו שרוי בשמחה וראוי למברך שיהי' שרוי בשמחה כמו שמצינו ביצחק אחר שאכל אמר **ואברכך**. לבוש סי' קכ"ח סעי' מ"ג:
 
 
 
@@ -12606,10 +12606,10 @@ footnotes:
 
 **בכל מיני מטעמים.** בספר בני יששכר מאמר ג' אות י' כתב על מה שכתב במ"ר ר' אליעזר בשם ר' יוסי אמר מפני האסטנוסות ברכ"ו במטעמים. פי' מי שהוא איסטניס ובימי החול אינו יכול לאכול מאכלים צוננים או חמין הטמונים מיום אתמול לשבת ובטבע איסטניסותו מזיקים לו מאכלים כאלה בחול. בשבת לא ידאג ע"ז **יאכלו ענוים וישבעו**. הגם שמאכלים כאלה הטמונים מיום אתמול מזיקים לגוף בימות החול. כיון שהם נטמונים לשבת שורה בהם הברכה שיהיו מבוסמים. וטעמם כמעדני מלכים ערבים לנפש ולגוף. ומי שהוא מאמין לדברי חכמים יבחין זה ג"כ בחוש הנראה לעין בכל איש הישראלי אפי' החלושי כח. משא"כ המתפלספים אשר ערב לנפשם לחם שקר ואינם מאמינים לדברי חכמים. מאכל שבת להם כמו שער בנפשם. ועי' בבעל המאור שהאוכל למעדנים מאכלים הנהוגים בישראל להטמין לשבת יזכה לתחי' ע"ש: 
 **ובספר** מטה משה סי' ת"ע כתב בשם אבודרהם שמעתי כל מי שאינו אוכל בשבת חמין צריך לעשות בדיקה אם הוא מין. ואם מת יתעסקו בו עממין. ובשם הכלבו סי' ל"א כ' דדוקא שאינו אוכלו מחמת שסובר שאיסור הוא בדבר לזה יש לדקדק עליו שמא הוא מין. אבל מי שאינו אוכלו מחמת שכאב לו אכילת חמין שקורין שאלנ"ט והעונג שלו הוא לאכול צונן קרוב הוא בעיני דאסור לאכול חמין דהא מצער ליה במה שאוכל. מהרב הקדוש והטהור וכו' הרב מוהר"ר **אהרן הגדול** זצוק"ל **מקארלין** נמצא בספר בית אהרן: 
-**יה אכסוף** **נועם** שבת המתאמת ומייחדת בסגולתך. משוך נועם יראתך לעם מבקשי רצונך. קדשם בקדושת השבת המתאחדת בתורתך. פתח להם נועם ורצון לפתוח שערי רצונך. יה אכסוף וכו': 
-**היה הוה** **שמור** שומרי ומצפים שבת קדשך. כאיל תערוג על אפיקי מים נפשם תערוג. לקבל נועם שבת המתאחדת בשם קדשך. הצל מאחרי לפרוש מן השבת לבלתי תהי' סגור מהם ששה ימים המקבלים קדושה משבת קדשך: וטהר לבם באמת ובאמונה לעבדך. יה אכסוף וכו': 
-**ויהיו רחמיך** **מתגוללים** על עם קדשך. להשקות צמאי חסדך מנהר היוצא מעדן. לעטר את ישראל המפארים אותך על ידי שבת קדשך. כל ששה ימים להנחילם נחלת יעקב בחירך. יה אכסוף וכו': 
-**השבת נועם** **הנשמות** והשביעי עונג הרוחות ועדן הנפשות להתעדן באהבתך ויראתך. שבת קודש נפשי חולת אהבתך. שבת קודש נפשות ישראל בצל כנפיך. יחסיון ירויון מדשן ביתך. יה אכסוף וכו'.
+**יה אכסוף נועם** שבת המתאמת ומייחדת בסגולתך. משוך נועם יראתך לעם מבקשי רצונך. קדשם בקדושת השבת המתאחדת בתורתך. פתח להם נועם ורצון לפתוח שערי רצונך. יה אכסוף וכו': 
+**היה הוה שמור** שומרי ומצפים שבת קדשך. כאיל תערוג על אפיקי מים נפשם תערוג. לקבל נועם שבת המתאחדת בשם קדשך. הצל מאחרי לפרוש מן השבת לבלתי תהי' סגור מהם ששה ימים המקבלים קדושה משבת קדשך: וטהר לבם באמת ובאמונה לעבדך. יה אכסוף וכו': 
+**ויהיו רחמיך מתגוללים** על עם קדשך. להשקות צמאי חסדך מנהר היוצא מעדן. לעטר את ישראל המפארים אותך על ידי שבת קדשך. כל ששה ימים להנחילם נחלת יעקב בחירך. יה אכסוף וכו': 
+**השבת נועם הנשמות** והשביעי עונג הרוחות ועדן הנפשות להתעדן באהבתך ויראתך. שבת קודש נפשי חולת אהבתך. שבת קודש נפשות ישראל בצל כנפיך. יחסיון ירויון מדשן ביתך. יה אכסוף וכו'.
 
 
 ###### Ta'amei HaMinhagim 367:6
@@ -14421,7 +14421,7 @@ footnotes:
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/r/464:4](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/r/464:4)
 
 
-**סימן לכל מועדי השנה א"ת. ב"ש. ג"ר. ד"ק. ה"ץ. ו"פ. פי' יום ראשון של פסח יהיה ט' באב והסימן א"ת. ויום שני של פסח יהיה שבועות והסימן ב"ש. ויום שלישי של פסח יהי' ראש השנה והסימן ג"ר. יום רביעי של פסח יהי' יום קנין התורה והוא שמחת תורה והסימן ד"ק. ויום חמישי של פסח יהיה צום כפור והסימן ה"ץ. ויום ו' של פסח הי' פורים שעבר באותה שנה והסימן ו"פ. שם. ולעולם ביום שיהי' פורים יהי' ל"ג בעומר וסימן פל"ג. או"ח סי' תכ"ח סעי' א':**
+**סימן לכל מועדי השנה א"ת. ב"ש. ג"ר. ד"ק. ה"ץ. ו"פ**. פי' יום ראשון של פסח יהיה **ט' באב** והסימן **א"ת**. ויום שני של פסח יהיה **שבועות** והסימן **ב"ש**. ויום שלישי של פסח יהי' **ראש השנה** והסימן **ג"ר**. יום רביעי של פסח יהי' יום **קנין התורה** והוא שמחת תורה והסימן **ד"ק**. ויום חמישי של פסח יהיה **צום כפור** והסימן **ה"ץ**. ויום ו' של פסח הי' **פורים** שעבר באותה שנה והסימן **ו"פ**. שם. ולעולם ביום שיהי' פורים יהי' ל"ג בעומר וסימן **פל"ג**. או"ח סי' תכ"ח סעי' א':
 
 
 ###### Ta'amei HaMinhagim 464:5
@@ -15576,7 +15576,7 @@ footnotes:
 
 
 **קונטרס אחרון** 
-**לפרוס המצה.** **וטעם**. שיקח חלק הגדול לאפיקומן. לפי שאותו החצי' של אפיקומן הוא עיקר המצוה שיאכל באחרונה. ט"ז סי' תע"ג סק"ט:
+**לפרוס המצה. וטעם**. שיקח חלק הגדול לאפיקומן. לפי שאותו החצי' של אפיקומן הוא עיקר המצוה שיאכל באחרונה. ט"ז סי' תע"ג סק"ט:
 
 
 
@@ -17602,7 +17602,7 @@ footnotes:
 
 
 **קונטרס אחרון** 
-**בספר ילקוט האורים בליקוטים כתב בשם ספר עיר בנימין הטעם שלא כתב מיד בא"ב הראשון הפ' קודם לע'.** עפ"י מה דאיתא בסנהדרין דף ק"ד מפני מה הקדים פ' לע' בשביל מרגלים שאמרו בפיהם מה שלא ראו בעיניהם. ובמס' סוטה אי' דמרגלים אמרו וגם זבת חלב ודבש אפס כי עז העם משום שכל שקר שאין אמת בתחילתו אין מתקיים בסופו. ולכך כ' גם בא"ב הראשון כסדר הע' קודם לפ' שגם המרגלים אמרו אמת בתחלתו אבל בא"ב השני שפיר רמז כנ"ל:
+**בספר ילקוט האורים בליקוטים כתב בשם ספר עיר בנימין הטעם** שלא כתב מיד בא"ב הראשון הפ' קודם לע'. עפ"י מה דאיתא בסנהדרין דף ק"ד מפני מה הקדים פ' לע' בשביל מרגלים שאמרו בפיהם מה שלא ראו בעיניהם. ובמס' סוטה אי' דמרגלים אמרו וגם זבת חלב ודבש אפס כי עז העם משום שכל שקר שאין אמת בתחילתו אין מתקיים בסופו. ולכך כ' גם בא"ב הראשון כסדר הע' קודם לפ' שגם המרגלים אמרו אמת בתחלתו אבל בא"ב השני שפיר רמז כנ"ל:
 
 
 
@@ -21756,7 +21756,7 @@ footnotes:
 ¹ כתב הפרמ"ג סי' רפ"ב סק"ג אף דקטן עולה למנין ז' ובימי הש"ס הי' הקטן עולה וקורא בעצמו. אבל קטן העולה לפרשת זכור לא יקרא הוא בעצמו. דהא י"א דקריאת פ' זכור מן התורה ואין יוצאין בקריאת קטן. ועיין ט"ז סי' תרפ"ה סק"ב:
 
 
-**The Reason for the Four Parshiot (Special Torah Readings)** Three of them are in memory of the time that the Temple existed. And they are ***Parshat Shekalim, Parshat Parah Adumah* and Parshat HaChodesh. For we announce [the obligation of] the shekel payment on the first of Adar.** As the Torah stated (Numbers 28:14), "that shall be the monthly burnt offering for each new moon of the year." And from the oral tradition, they learned that it is meaning to say [it is to be] from the first of the month [of Nissan]. And it said monthly (*bechodsho*, which is related to the word for new), meaning to say, renovate and offer a sacrifice from the contribution of the new shekel coins. Hence we announce [it] one month before Nissan, so that each one can prepare his half [shekel coin], and all will be collected and brought to the Temple with the arrival of Nissan. And so when Adar begins during the days of the week, we bring up the announcement to the Shabbat before it. As if we delay it to the next Shabbat, there will not be a complete month until Rosh Chodesh (the first day of) Nissan. But when Rosh Chodesh Adar is on Shabbat, there is no need to bring it up, since there is surely a [whole] month. **And with *Parshat Parah Adumah***, it is to inform the people that are impure from [contact with] the dead that they should purify themselves with the ashes of the heifer. For the distant ones began to go up to Jerusalem on the first day of Nissan. Hence we do not take a break between *Parshat Parah* and *Parshat HaChodesh*. **And Parshat HaChodesh** is to inform the people that the first day of Nissan will be in the coming week, so that they will prepare themselves for the pilgrimage to the festival. **And Parshat Zakhor *The Pri Meggadim****wrote (282:3), "Even though a minor counts for the tally of seven (that read from the Torah on Shabbat) and, in the time of the Talmud, a minor would go up and read on his own, **a minor that goes up for Parshat Zakhor** should not read [it] on his own. For behold **there are some that say that the reading of Parshat Zakhor is [mandated[ by the Torah**, so we would not fulfill [the commandment] with the reading of a minor. And see Taz 685:2."* is because of Purim. As Haman came from the seed of Amalek, and the Torah stated (Deuteronomy 25:17), "Remember what Amalek did to you." And from the oral tradition, they learned that remembering is oral, etc. And we say in the Yerushalmi, "It is proper that we should bring forward *Parshat HaChodesh* before *Parshat Parah Adumah*, since the tabernacle was established on the first of Nissan, and they burned the heifer on the second of it. So why did they say to bring forward the red heifer? Because it is the purification of the Jewish people, meaning from the impurity of the dead, so that they will not be pushed off until the Second Pesach." Abudarham.
+**The Reason for the Four Parshiot (Special Torah Readings)** Three of them are in memory of the time that the Temple existed. And they are ***Parshat Shekalim, Parshat Parah Adumah* and Parshat HaChodesh. For we announce [the obligation of] the shekel payment on the first of Adar.** As the Torah stated (Numbers 28:14), "that shall be the monthly burnt offering for each new moon of the year." And from the oral tradition, they learned that it is meaning to say [it is to be] from the first of the month [of Nissan]. And it said monthly (*bechodsho*, which is related to the word for new), meaning to say, renovate and offer a sacrifice from the contribution of the new shekel coins. Hence we announce [it] one month before Nissan, so that each one can prepare his half [shekel coin], and all will be collected and brought to the Temple with the arrival of Nissan. And so when Adar begins during the days of the week, we bring up the announcement to the Shabbat before it. As if we delay it to the next Shabbat, there will not be a complete month until Rosh Chodesh (the first day of) Nissan. But when Rosh Chodesh Adar is on Shabbat, there is no need to bring it up, since there is surely a [whole] month. **And with *Parshat Parah Adumah***, it is to inform the people that are impure from [contact with] the dead that they should purify themselves with the ashes of the heifer. For the distant ones began to go up to Jerusalem on the first day of Nissan. Hence we do not take a break between *Parshat Parah* and *Parshat HaChodesh*. **And Parshat HaChodesh** is to inform the people that the first day of Nissan will be in the coming week, so that they will prepare themselves for the pilgrimage to the festival. **And Parshat Zakhor *The Pri Meggadim*** *wrote (282:3), "Even though a minor counts for the tally of seven (that read from the Torah on Shabbat) and, in the time of the Talmud, a minor would go up and read on his own, **a minor that goes up for Parshat Zakhor** should not read [it] on his own. For behold **there are some that say that the reading of Parshat Zakhor is [mandated[ by the Torah**, so we would not fulfill [the commandment] with the reading of a minor. And see Taz 685:2."* is because of Purim. As Haman came from the seed of Amalek, and the Torah stated (Deuteronomy 25:17), "Remember what Amalek did to you." And from the oral tradition, they learned that remembering is oral, etc. And we say in the Yerushalmi, "It is proper that we should bring forward *Parshat HaChodesh* before *Parshat Parah Adumah*, since the tabernacle was established on the first of Nissan, and they burned the heifer on the second of it. So why did they say to bring forward the red heifer? Because it is the purification of the Jewish people, meaning from the impurity of the dead, so that they will not be pushed off until the Second Pesach." Abudarham.
 
 
 ###### Ta'amei HaMinhagim 867:2
@@ -22960,7 +22960,7 @@ footnotes:
 
 
 **קונטרס אחרון** 
-**שהוא מצוה חוקית.** ובספר מעשה יחיאל (ויצא) כתב שמעתי דמטעם זה שמו לחוב לשתות יי"ש אחר קידוש לבנה כדי שלא תהי' המצוה היקרה הזאת במגנא:
+ **שהוא מצוה חוקית.** ובספר מעשה יחיאל (ויצא) כתב שמעתי דמטעם זה שמו לחוב לשתות יי"ש אחר קידוש לבנה כדי שלא תהי' המצוה היקרה הזאת במגנא:
 
 
 
@@ -24959,7 +24959,7 @@ footnotes:
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/r/1035:1](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/r/1035:1)
 
 
-**טעם.** **המנהג להברות כל אחד בביצים**. לפי שהם עגולים כלומר גלגל הוא שחוזר בעולם. כל בו. ועי' אמרי ברוך סי' שע"ח בשם שיורי כנה"ג דאבל לא יקלף בעצמו הביצה מפני שנראה כרעבתן:
+**טעם. המנהג להברות כל אחד בביצים**. לפי שהם עגולים כלומר גלגל הוא שחוזר בעולם. כל בו. ועי' אמרי ברוך סי' שע"ח בשם שיורי כנה"ג דאבל לא יקלף בעצמו הביצה מפני שנראה כרעבתן:
 
 
 
@@ -29880,7 +29880,7 @@ footnotes:
 **קח** בעד שמונה העלער **יארי וואַקס**. ובעד שמונה העלער חמאה ויערבם היטב וימשח את זה על נייר באבאלע ויקח ג"כ גלייד עם מעט שמן ומעט חומץ ווערבם וימשח למעלה על הנייר באבאלע על היארי וואקס ויניח על הכויה ויניח כן בכל י"ב שעות:¹
 
 footnotes:
-¹ ולמי שנעשה כויה גדול' בגופו. יקח מקודם 20 פערצענטיגע גאזע ויניח על מקום הכויה ויוכל להיות מונח כך שני ימים מעל"ע. ואח"כ יעשה תחבושת היינו לעשרה דעקי וואזאליהן ה' גראם פריוויאנישען באלזאם ולערבם היטב וימשח מזה על מטלית ויניח על מקום הכויה פ"א בכל י"ב שעות ויוכל להיות ג"כ רק פעם א' בכל כ"ד שעות: לעשות גלייד וואסער
+¹ ולמי שנעשה כויה גדול' בגופו. יקח מקודם 20& פערצענטיגע גאזע ויניח על מקום הכויה ויוכל להיות מונח כך שני ימים מעל"ע. ואח"כ יעשה תחבושת היינו לעשרה דעקי וואזאליהן ה' גראם פריוויאנישען באלזאם ולערבם היטב וימשח מזה על מטלית ויניח על מקום הכויה פ"א בכל י"ב שעות ויוכל להיות ג"כ רק פעם א' בכל כ"ד שעות: לעשות גלייד וואסער
 
 
 ###### Ta'amei HaMinhagim, Segulot 27:2
@@ -29896,7 +29896,7 @@ footnotes:
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Segulot/r/27:3](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Segulot/r/27:3)
 
 
-**עוד להנ"ל** **יקח גלייד וואַסער**¹ ויניח בתוכו מטלית ולא יסחוט היטב. ויניח על מקום הכויה וכאשר יחמם המטלית או בכל עשרה מיניטין יקח מטלית אחר וישרה בהגלייד ויתן על מקום הכויה:
+**עוד להנ"ל יקח גלייד וואַסער**¹ ויניח בתוכו מטלית ולא יסחוט היטב. ויניח על מקום הכויה וכאשר יחמם המטלית או בכל עשרה מיניטין יקח מטלית אחר וישרה בהגלייד ויתן על מקום הכויה:
 
 footnotes:
 ¹ יקח ה' דעקי גלייד וליתן בתוך א' רבע ליטרא חומץ ויתן על האש וירתיח עשרה מינוט. ויתן את זה לתוך כלי אחר. ויקח בכלי א' ליטרא מים וישפוך מעט מעט לתוך הכלי שנתבשל בו הגלייד וישפוך את זה לתוך החומץ שנתבשל עם הגלייד ויניח לקרר אותו הגלייד וואססער הזה טוב מאוד לכל דבר שיש בו חום. הן לעינים. או למי שיש לו איין רויז וכדומה יטבול בו מטלית ולא יסחוט היטב ויניח על מקום ההוא בכל י' או ט"ו מינוט. ובלילה יוכל להניח שם יותר:
@@ -29907,7 +29907,7 @@ footnotes:
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Segulot/r/27:4](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Segulot/r/27:4)
 
 
-**עוד להנ"ל** **יקח אָלעוויאָווע זאלב** וימשח על חרט ויניח על הכויה:
+**עוד להנ"ל יקח אָלעוויאָווע זאלב** וימשח על חרט ויניח על הכויה:
 
 
 ###### Ta'amei HaMinhagim, Segulot 28:1
@@ -30029,7 +30029,7 @@ footnotes:
 
 
 **לחזק את הקבה וכח העכול** 
-**עצת** הרופא המובהק הופעללאנד - לבלוע בכל בקר אליבא ריקנא **ח'** עד **י** **פלפלין לבנים**. ס' בארת המים:
+**עצת** הרופא המובהק הופעללאנד - לבלוע בכל בקר אליבא ריקנא **ח'** עד **י פלפלין לבנים**. ס' בארת המים:
 
 
 ###### Ta'amei HaMinhagim, Segulot 33:2
@@ -30199,7 +30199,7 @@ footnotes:
 
 
 **לחזק השלחופות** 
-**יקח** באפטייק איין **אייזין קאָגיל** בעד 20 העלער ויבשל אותו בא' או בב' ליטרא מים לערך ג' שעות עד שיומק ויעשה לו מרחץ (איין זיטץ וואן) ויתן בתוך המרחץ המים שנתבשל האייזען קאגיל. כן יעשה ל' יום. ויכול לחמם ולרחוץ במים שרחץ בו מקודם עוד ב' או ג' פעמים. בדוק:
+**יקח** באפטייק איין **אייזין קאָגיל** בעד &20 העלער ויבשל אותו בא' או בב' ליטרא מים לערך ג' שעות עד שיומק ויעשה לו מרחץ (איין זיטץ וואן) ויתן בתוך המרחץ המים שנתבשל האייזען קאגיל. כן יעשה ל' יום. ויכול לחמם ולרחוץ במים שרחץ בו מקודם עוד ב' או ג' פעמים. בדוק:
 
 
 ###### Ta'amei HaMinhagim, Segulot 40:1
@@ -30237,7 +30237,7 @@ footnotes:
 
 
 **רפואה למחלת דיפטעריטיס** 
-**מן רופא** אחד מומחה מגאליציען שמו וויטקאווסקי מעיד במכ"ע ניטצליכען בלעטער שנת תר"ן (בחודש דעצעמבער) באופן פשוט בלי כל אסון. רפואה אשר ע"פ בחינות רבות גם אחרי הי' חיי החולה תלואים לו מנגד וכמעט שמה המחלה המסוכנת מחנק לנפשו עשתה אות תועלתה לטובה הרפואה הזאת - כותב הרופא הנזכר - היא גפרית מזוכך (Lac Sulfus) (לאַק סאלפאס) אשר ע"י צנור עשוי מקנה נוצה מבלי הכנות רבות, אנשבהו אל תוך גרון החולה אשר יחדור אל כל מקום גם עד הלוע (קעהל-קאפף) ככה אעשה שלש או ארבע פעמים מלבד זאת יגרגר (גארגעלן) החולה פעם אחר פעם במים פושרים אשר מעט גפרית הושם לתוכם ויען כי קטני החולים לא ידעו אופן הגרגור נוכל להשקותם בכף את מי הגרגור ואם גם יקיאוהו החוצה נשאר עוד מעט מאבק הגפרית דבק לחכם וללשונם וזה ימלא פעולת הגרגיר גם אם השתרעו בועות דיפטעריטיס עד שבילי הנחירים אין נחוץ לעשות הרפואה במקומות פרטיים ההם כי הגפרית מגיע לכל מקום והבועות תמס יהלכון הגפרית ימהר מאוד את פעולתו כי עד שתים עשרי שעות סרות הבועות הדיפטעריטיות מעל העור הרירי ועל ידי גנוח ישעול עם ליחה וטרי' אשר לפעמים קוי דם נראים בתוכן תצאנה החוצה אחרי נשיבת גפרית פעמים רבות כאמור עברה כל סכנה ובלב מלא תנחומות יוכל הרופא לחכות על השתנות המחלה לטובה אשר בא תבא ולא תאחר:
+**מן רופא** אחד מומחה מגאליציען שמו וויטקאווסקי מעיד במכ"ע ניטצליכען בלעטער שנת תר"ן (בחודש דעצעמבער) באופן פשוט בלי כל אסון. רפואה אשר ע"פ בחינות רבות גם אחרי הי' חיי החולה תלואים לו מנגד וכמעט שמה המחלה המסוכנת מחנק לנפשו עשתה אות תועלתה לטובה הרפואה הזאת - כותב הרופא הנזכר - היא גפרית מזוכך (&Lac Sulfus) (לאַק סאלפאס) אשר ע"י צנור עשוי מקנה נוצה מבלי הכנות רבות, אנשבהו אל תוך גרון החולה אשר יחדור אל כל מקום גם עד הלוע (קעהל-קאפף) ככה אעשה שלש או ארבע פעמים מלבד זאת יגרגר (גארגעלן) החולה פעם אחר פעם במים פושרים אשר מעט גפרית הושם לתוכם ויען כי קטני החולים לא ידעו אופן הגרגור נוכל להשקותם בכף את מי הגרגור ואם גם יקיאוהו החוצה נשאר עוד מעט מאבק הגפרית דבק לחכם וללשונם וזה ימלא פעולת הגרגיר גם אם השתרעו בועות דיפטעריטיס עד שבילי הנחירים אין נחוץ לעשות הרפואה במקומות פרטיים ההם כי הגפרית מגיע לכל מקום והבועות תמס יהלכון הגפרית ימהר מאוד את פעולתו כי עד שתים עשרי שעות סרות הבועות הדיפטעריטיות מעל העור הרירי ועל ידי גנוח ישעול עם ליחה וטרי' אשר לפעמים קוי דם נראים בתוכן תצאנה החוצה אחרי נשיבת גפרית פעמים רבות כאמור עברה כל סכנה ובלב מלא תנחומות יוכל הרופא לחכות על השתנות המחלה לטובה אשר בא תבא ולא תאחר:
 
 
 ###### Ta'amei HaMinhagim, Segulot 43:1
@@ -30343,7 +30343,7 @@ footnotes:
 
 
 **נגד ריפפענפעלענטצינדינג** 
-**האפראפעססער** דוחק - מיעץ בזה לחבוש מעטפה קרה על מקום הדקירה ובכל שמונה שעות יניח מעטפה אחרת וביותר ישגיח על מזון וכלכול הגוף במאכלים קלים ונוחים. ויזהר מתחבושת זבוב הספרדי (שפאנישע פליגען פלאסטער. אדער סינאפיזמען) ויתמיד בלקיחת **חינון סולפורקוס** ולפעמים **חינון** מעורב בה **דיגיטאליס** (ושמעתי מהאדאקטער **רייציס** ליקח 2/1 1 גראם חינא ולעשות 6 פראשקיס וליקח א' בבוקר וא' בערב) ומצד הסגולה לגרור תמכא (הנקרא קריין) ולהניח על מקום הדקירה עד שיתחיל לכוות. וירבה בשתיית חלב ומאכלי בשר וביצים מבושלים רפוים:
+**האפראפעססער** דוחק - מיעץ בזה לחבוש מעטפה קרה על מקום הדקירה ובכל שמונה שעות יניח מעטפה אחרת וביותר ישגיח על מזון וכלכול הגוף במאכלים קלים ונוחים. ויזהר מתחבושת זבוב הספרדי (שפאנישע פליגען פלאסטער. אדער סינאפיזמען) ויתמיד בלקיחת **חינון סולפורקוס** ולפעמים **חינון** מעורב בה **דיגיטאליס** (ושמעתי מהאדאקטער **רייציס** ליקח &2/1 &1 גראם חינא ולעשות &6 פראשקיס וליקח א' בבוקר וא' בערב) ומצד הסגולה לגרור תמכא (הנקרא קריין) ולהניח על מקום הדקירה עד שיתחיל לכוות. וירבה בשתיית חלב ומאכלי בשר וביצים מבושלים רפוים:
 
 
 ###### Ta'amei HaMinhagim, Segulot 51:1
@@ -30437,7 +30437,7 @@ footnotes:
 **נגד** שיעול וניחר הגרון **הייזערקייט**. סודה תערובות **סענעגאלגוממי**. נופת **צוקער זיס האָלץ** מטוחן היטב **ומאגינעזיע** וגם מעט **זאַלצ זארעס מארפיום**¹. ע"כ מספר בארות המים:
 
 footnotes:
-¹ עוד רפואה נגד השיעול ליקח בעד ארבעה העללער ליכיסלאנדיקיס טיי' או זעהבארגער טיי' ויבשל שליש מזה בתוך רבע ליטרא חלב. וטוב שישתה מזה איזה פעמים ביום: עוד להנ"ל. יקח באפטייק קארפאטישער קרייטער טיי' וישתה מזה בוקר וערב. עוד להנ"ל. יקח שני דעקי ליכען־פיקסידאטאס Lichen Pyxidatus ולבשל בתוך חצי ליטרא מים ומעט יותר. עס זאל זיין מיטעל גיקאכט ותסנן את המשקה ותשים בתוכה מעט דבש ולשתות בבוקר צנצנת אחת וכן בערב. או בכל שני שעות חצי צנצנת. והוא ג"כ טוב צי קראמפאהאפטען היס אודער קאכ־הוס: עוד להנ"ל. קח סובין של חיטים ותבשל במים צלולים היטב. ואח"כ תניחם עד שיצללו המים ותקח המים הצלולים ותבשל בהם תאנים ולקריץ ותן לשתות ויועיל. מפעלות: לראחים קאטאהר או ניחר הגרון יבשל א' ליטרא קאקריז ארביס עד שיהי' רך ויסנן שישאר א' ליטרא מים ואח"כ יתן בהמים י"ב דעקי צוקער קאנדיל ויתן על האש שירתיח וישתה מזה המים איזה פעמים ביום. וגם טוב דאס ער זאל זיך דער מיט דעם האלז אויס גארגלין ויוטב לו:
+¹ עוד רפואה נגד השיעול ליקח בעד ארבעה העללער ליכיסלאנדיקיס טיי' או זעהבארגער טיי' ויבשל שליש מזה בתוך רבע ליטרא חלב. וטוב שישתה מזה איזה פעמים ביום: עוד להנ"ל. יקח באפטייק קארפאטישער קרייטער טיי' וישתה מזה בוקר וערב. עוד להנ"ל. יקח שני דעקי ליכען־פיקסידאטאס &Lichen Pyxidatus ולבשל בתוך חצי ליטרא מים ומעט יותר. עס זאל זיין מיטעל גיקאכט ותסנן את המשקה ותשים בתוכה מעט דבש ולשתות בבוקר צנצנת אחת וכן בערב. או בכל שני שעות חצי צנצנת. והוא ג"כ טוב צי קראמפאהאפטען היס אודער קאכ־הוס: עוד להנ"ל. קח סובין של חיטים ותבשל במים צלולים היטב. ואח"כ תניחם עד שיצללו המים ותקח המים הצלולים ותבשל בהם תאנים ולקריץ ותן לשתות ויועיל. מפעלות: לראחים קאטאהר או ניחר הגרון יבשל א' ליטרא קאקריז ארביס עד שיהי' רך ויסנן שישאר א' ליטרא מים ואח"כ יתן בהמים י"ב דעקי צוקער קאנדיל ויתן על האש שירתיח וישתה מזה המים איזה פעמים ביום. וגם טוב דאס ער זאל זיך דער מיט דעם האלז אויס גארגלין ויוטב לו:
 
 
 ###### Ta'amei HaMinhagim, Segulot 58:2
@@ -30559,7 +30559,7 @@ footnotes:
 
 
 **צו נערפין. אודער קרעמפפע. אודער הארץ ברענין.** 
-**יקח** באפטייק עשרה גראם **ברום - נאטריאוס**. ויתן בתוך צליחות ויתן לזה עשרים דעקי מים שנתבשלו (געזאטין וואססער) וישתה מזה (איין עס לעפיל שלשה פעמי' ביום. בשעה 11. ובשעה 5. ובלילה:
+**יקח** באפטייק עשרה גראם **ברום - נאטריאוס**. ויתן בתוך צליחות ויתן לזה עשרים דעקי מים שנתבשלו (געזאטין וואססער) וישתה מזה (איין עס לעפיל שלשה פעמי' ביום. בשעה &11. ובשעה &5. ובלילה:
 
 
 ###### Ta'amei HaMinhagim, Segulot 66:1
@@ -30614,7 +30614,7 @@ footnotes:
 
 
 **נגד תחלואי העור (לישֵיי)** 
-**יקח** באפטייק מינים הללו. d 6 oxyd Zing.deki 6 Weis Wasilian. ויערב את הג' מינים ביחד ויכתוש אותם בשעת Talenn venetum 6 d. התערובות הדק היטב ויסוך מזה על האלישיי פעם א' בכל כ"ד שעות. וישמור א"ע מלחכך במקום הזה.¹ ועי' דף נ"ג ע"ב בד"ה נגד:
+**יקח** באפטייק מינים הללו. d &6 oxyd Zing.deki &6 Weis Wasilian.& ויערב את הג' מינים ביחד ויכתוש אותם בשעת &Talenn venetum 6& d. התערובות הדק היטב ויסוך מזה על האלישיי פעם א' בכל כ"ד שעות. וישמור א"ע מלחכך במקום הזה.¹ ועי' דף נ"ג ע"ב בד"ה נגד:
 
 footnotes:
 ¹ בספר דרך פקודיך כתב סיפרו לי מצדיק א' מופלג בדורו שהי' רואה איזה מאנשיו שהי' מתחכך על איזה מכה מצרעת שהי' לו ואמר לו שהחיכוך מזיק ומגדיל הצרעת ח"ו. והשיב שאינו יכול להתאפק כי יש לו הנאה במה שמתחכך. ואמר אותו הצדיק ע"ז שהדבר בזה הוא תולדות הניאוף הגם שיודע בעצמו שמזיק ומפסיד הגוף עכ"ז אינו חוסם תאוותו והנאתו כרגע הבן הדברים עכ"ל:
@@ -30714,7 +30714,7 @@ footnotes:
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Segulot/r/72:2](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Segulot/r/72:2)
 
 
-**ואם** החום הוא ע"י **בויך טיפאס** יעשה מגראם א' שני חלקים וחלק א' יקח בבוקר בשעה 11. וחלק א' בערב בשעה 5. וכך יקח שני ימים או שלשה. ויוכלו ליתן לו רוטב. שליים-זופע חלב. זאהר-מילעך. ומעט יין. ויוכלו ליתן בתוך היין מעט מים. וצריכין להשגיח שיהיה לו יציאה עכ"פ פ"א בתוך שלשים שעות. ויוכלו לעשות לו חוקן עם שמן. ואם יהיה לו יציאה בכל פעם צריכים ליתן רפואה לעצור אותו וטוב שיתנו לו על הבטן בכל שעה איין קאלטין אומשלאג ויסחוט אותו בידו בשעת הנחתו על הבטן. ואם יש לו חולי ראש יתנו לו על ראשו בכל פעם אקאלטין אומשלאג וישכב בכל פעם על צד אחר:
+**ואם** החום הוא ע"י **בויך טיפאס** יעשה מגראם א' שני חלקים וחלק א' יקח בבוקר בשעה &11. וחלק א' בערב בשעה &5. וכך יקח שני ימים או שלשה. ויוכלו ליתן לו רוטב. שליים-זופע חלב. זאהר-מילעך. ומעט יין. ויוכלו ליתן בתוך היין מעט מים. וצריכין להשגיח שיהיה לו יציאה עכ"פ פ"א בתוך שלשים שעות. ויוכלו לעשות לו חוקן עם שמן. ואם יהיה לו יציאה בכל פעם צריכים ליתן רפואה לעצור אותו וטוב שיתנו לו על הבטן בכל שעה איין קאלטין אומשלאג ויסחוט אותו בידו בשעת הנחתו על הבטן. ואם יש לו חולי ראש יתנו לו על ראשו בכל פעם אקאלטין אומשלאג וישכב בכל פעם על צד אחר:
 
 
 ###### Ta'amei HaMinhagim, Segulot 73:1
@@ -31118,8 +31118,8 @@ footnotes:
 **אשה** שהיא קשת רוח בגידול בנים או שאין לה כלל ח"ו תאמר לאחר הדלקת הנרות ההפטורה של יום ראשון דר"ה. וטוב שתבין מה שהיא אומרת ותאמר בכוונה. ויש לה ליתן קודם הדלקת הנרות איזה פרוטות לצדקה ויש לכל אשה לעשות כן. ועי"ז תזכו. לבנים טובים תלמידי חכמים. ספר שערי האמונה בשם ס' זר זהב שעיר הקודש ירושלים יש להם קבלה זו מהאריז"ל:
 
 
-**A charm [*segulah*] for pregnancy and raising children:
-A woman** who is forlorn about raising [her] children or who doesn't have any at all, God forbid, should say the haftarah of the first day of Rosh Hashanah [the story of Hannah miraculously giving birth to Samuel] after she lights candles [at the onset of Shabbat]. She should also give a few coins to charity before lighting the candles, though every woman should do that. And through this, they will merit to have proper children who are Torah scholars. [From] the book, Shaarei Emunah, in the name of the book, Zer Zahav, that there is a tradition about this in the holy city of Jerusalem from Ari, may his memory be blessed.
+**A charm [*segulah*] for pregnancy and raising children:**
+**A woman** who is forlorn about raising [her] children or who doesn't have any at all, God forbid, should say the haftarah of the first day of Rosh Hashanah [the story of Hannah miraculously giving birth to Samuel] after she lights candles [at the onset of Shabbat]. She should also give a few coins to charity before lighting the candles, though every woman should do that. And through this, they will merit to have proper children who are Torah scholars. [From] the book, Shaarei Emunah, in the name of the book, Zer Zahav, that there is a tradition about this in the holy city of Jerusalem from Ari, may his memory be blessed.
 
 
 ###### Ta'amei HaMinhagim, Segulot 90:2
@@ -31243,7 +31243,7 @@ A woman** who is forlorn about raising [her] children or who doesn't have any at
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/3:4](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/3:4)
 
 
-**כשהאדם** הוא במעמד בריאותו. למשל במגודלים יותר מכך 80 דפיקות במינוט. ובילדים עד ב' שנים יותר מן 100 דפיקות ברגע (מינוטע):
+**כשהאדם** הוא במעמד בריאותו. למשל במגודלים יותר מכך &80 דפיקות במינוט. ובילדים עד ב' שנים יותר מן &100 דפיקות ברגע (מינוטע):
 
 
 ###### Ta'amei HaMinhagim, Remedies 3:5
@@ -31251,7 +31251,7 @@ A woman** who is forlorn about raising [her] children or who doesn't have any at
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/3:5](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/3:5)
 
 
-**למען** להכיר כל אלה מהדפק. מהצורך להניח 3-4 אצבעות היד על הדפק (העורק) למען להרגיש אותו ברוחב ד' אצבעות להחזיק את האצבעות משך זמן מינוט אחד ויותר. למען שום לב אל הנקודה המורגשת בעת המישוש ולדחקו. פעם להגדיל הדחיקה ופעם להקטינה. או לשנות הדחיקה ע"י האצבעות למען להרגיש אל נכון את ההכשרה של העורק להדחק אשר לזה צריך הרגל ואימון היד להרגיש.
+**למען** להכיר כל אלה מהדפק. מהצורך להניח 3-4& אצבעות היד על הדפק (העורק) למען להרגיש אותו ברוחב ד' אצבעות להחזיק את האצבעות משך זמן מינוט אחד ויותר. למען שום לב אל הנקודה המורגשת בעת המישוש ולדחקו. פעם להגדיל הדחיקה ופעם להקטינה. או לשנות הדחיקה ע"י האצבעות למען להרגיש אל נכון את ההכשרה של העורק להדחק אשר לזה צריך הרגל ואימון היד להרגיש.
 
 
 ###### Ta'amei HaMinhagim, Remedies 3:6
@@ -31323,7 +31323,7 @@ footnotes:
 
 
 **עוד להנ"ל** 
-**באפטייק** סאיליציל פילווער מחיר 2 פראשקיס 12 העללער. ויקח 1 פראשיק בתוך כף עם מעט מים. ואחר שעה יקח ג"כ פראשיק א' כנ"ל. ויזיע¹
+**באפטייק** סאיליציל פילווער מחיר &2 פראשקיס &12 העללער. ויקח &1 פראשיק בתוך כף עם מעט מים. ואחר שעה יקח ג"כ פראשיק א' כנ"ל. ויזיע¹
 
 footnotes:
 ¹ ונודע מפי רופאים שכל אדם ובהמה וחיה כל גופו וכל איבריו מלאים נקבים דקים קטנים עד שא"א לראותם ולפיכך כשיש לו כאב בבני מעים ואיברים הפנימים וכיו"ב כשהוא מזיע הכאב יוצא ממנו. היינו משום שאותו מוגלא וכאב ומיחוש שבפנים יוצא דרך אותן נקבים ומזיע ונתרפא:
@@ -31369,7 +31369,7 @@ footnotes:
 
 
 **לחולה נופל ל"ע** 
-**יקח** באפטייק שמונה דעקי קאלי בראמאטי מחירו לערך 80 העללער וישים את הנ"ל בתוך ליטער מים עד שיומק. ויקח מזה בבוקר גלעזיל א' וכן בערב וימשוך לקיחתו מזה הליטער חודש אחד. ויקח כזה שנה תמימה. רק צריך לשאול ג"כ לרופא אם יש לו חזה בריאה וחזקה. כי הוא מזיק מאד להחזה. ובדוק שמיום לקיחתו לא יראה עוד את החולאת רק יבוא על גופו נגעים וכדומה ועייניו יהי' דומעות. ואח"כ יתרפא מכל זה. **עוד להנ"ל** קח החולה והעמידהו תחת אילן לוזים וקח מקדח ועשה חור למעלה מראשו באילן ותקצץ שערות מעל ראשו ותחוב בחוך החור הנ"ל וקח עץ ותחוב בתוך החור ויאמר הא לכה חלקכם. וטוב ג"כ למשוגעים ולכל מיני חיצוניות לעשות כן. סגולות ישראל.
+**יקח** באפטייק שמונה דעקי קאלי בראמאטי מחירו לערך &80 העללער וישים את הנ"ל בתוך ליטער מים עד שיומק. ויקח מזה בבוקר גלעזיל א' וכן בערב וימשוך לקיחתו מזה הליטער חודש אחד. ויקח כזה שנה תמימה. רק צריך לשאול ג"כ לרופא אם יש לו חזה בריאה וחזקה. כי הוא מזיק מאד להחזה. ובדוק שמיום לקיחתו לא יראה עוד את החולאת רק יבוא על גופו נגעים וכדומה ועייניו יהי' דומעות. ואח"כ יתרפא מכל זה. **עוד להנ"ל** קח החולה והעמידהו תחת אילן לוזים וקח מקדח ועשה חור למעלה מראשו באילן ותקצץ שערות מעל ראשו ותחוב בחוך החור הנ"ל וקח עץ ותחוב בתוך החור ויאמר הא לכה חלקכם. וטוב ג"כ למשוגעים ולכל מיני חיצוניות לעשות כן. סגולות ישראל.
 
 
 ###### Ta'amei HaMinhagim, Remedies 11:2
@@ -31405,7 +31405,7 @@ footnotes:
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/12:2](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/12:2)
 
 
-**עוד להנ"ל.** וכן למי שיש לו כאב בהכבד או נפוח. וכן לשאר איברים הפנימיים שיש לו בהם כאב או נפוח. יקח מהמים שבביתו (שטוב וואסער) ויתן בהם מלח וכן יתן לתוך ליטרא מים 8 לעפיל יי"ש חזק. ויעשה לו מזה בכל שלש שעות אקאלטין אומשלאג. ובקיץ ביום שהחום גדול יוכל לילך בהקאמפרעס על השוק ג"כ ובלילה יוכל להיוח מונח יותר:
+**עוד להנ"ל.** וכן למי שיש לו כאב בהכבד או נפוח. וכן לשאר איברים הפנימיים שיש לו בהם כאב או נפוח. יקח מהמים שבביתו (שטוב וואסער) ויתן בהם מלח וכן יתן לתוך ליטרא מים &8 לעפיל יי"ש חזק. ויעשה לו מזה בכל שלש שעות אקאלטין אומשלאג. ובקיץ ביום שהחום גדול יוכל לילך בהקאמפרעס על השוק ג"כ ובלילה יוכל להיוח מונח יותר:
 
 
 ###### Ta'amei HaMinhagim, Remedies 13:1
@@ -31444,7 +31444,7 @@ footnotes:
 **יקח** שני פעקליך טוטין חזק וישרו מע"ל ביי"ש חזק ואח"כ ישרו ביי"ש זה טיכליך ויסחוט מעט ויניח על מקום הכאב. בדוק¹:
 
 footnotes:
-¹ ולמי שיש לו הערמאטיס או כאב בוקריזעס יקח באפטייק צלוחית נערוואטיק מחירו 80 העללער וימשח מזה במקום הכואב ויוטב לו:
+¹ ולמי שיש לו הערמאטיס או כאב בוקריזעס יקח באפטייק צלוחית נערוואטיק מחירו &80 העללער וימשח מזה במקום הכואב ויוטב לו:
 
 
 ###### Ta'amei HaMinhagim, Remedies 16:2
@@ -31468,7 +31468,7 @@ footnotes:
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/16:4](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/16:4)
 
 
-**עוד להנ"ל** יקח יי"ש חזק 116 ליטער. פראנצניזישען טערפיטוהן 16/1 ליטער ויערב אותם ביחד ויתן לתוכה 2 ווייסיל מן בצים אין דאס גוט דורך שלאגין ויסוך מזה היטב במקום הכואב ערב ובוקר.
+**עוד להנ"ל** יקח יי"ש חזק &116 ליטער. פראנצניזישען טערפיטוהן &16/1 ליטער ויערב אותם ביחד ויתן לתוכה &2 ווייסיל מן בצים אין דאס גוט דורך שלאגין ויסוך מזה היטב במקום הכואב ערב ובוקר.
 
 
 ###### Ta'amei HaMinhagim, Remedies 16:5
@@ -31512,7 +31512,7 @@ footnotes:
 
 
 **למכה או זאניץ** 
-**יקח** שומשמין (מאהין) בעד 3 העללער וידוך היטב במכחשת. ויקח דבש בעד 2 העללער ויערב אוחם היטב ביחד וימשח מזה על חרט ויניח שם: **עוד להנ"ל**
+**יקח** שומשמין (מאהין) בעד &3 העללער וידוך היטב במכחשת. ויקח דבש בעד &2 העללער ויערב אוחם היטב ביחד וימשח מזה על חרט ויניח שם: **עוד להנ"ל**
 
 
 ###### Ta'amei HaMinhagim, Remedies 20:2
@@ -31520,7 +31520,7 @@ footnotes:
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/20:2](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/20:2)
 
 
-**יקח** בעד 6 העללער **הידראגעניא** וימשח מזה על חרט ויניח שם¹.
+**יקח** בעד &6 העללער **הידראגעניא** וימשח מזה על חרט ויניח שם¹.
 
 footnotes:
 ¹ עוד להנ"ל יקח שמרים שקורין היווין וימשח על חרט ויניח שם. וזה מתיך המורסות הקשות ובמהרה יפתח. ואחר שנפתח המכה יקח הויט שעל החלב ויתן שם מעט נאפט ויערב היטב ויניח שם:
@@ -31532,7 +31532,7 @@ footnotes:
 
 
 **עוד להנ"ל** 
-**יקח** באפטייק. עמפלפאסקאם וגם יקח הידראקראגירי מחיר של שני המינים 10 העללער וילוש אותה היטב ביחד וימשח מזה על חתיכת מטלית ויניח על מקום הכואב פ"א בכל י"ב שעות. או פ"א בכל כ"ד שעות.
+**יקח** באפטייק. עמפלפאסקאם וגם יקח הידראקראגירי מחיר של שני המינים &10 העללער וילוש אותה היטב ביחד וימשח מזה על חתיכת מטלית ויניח על מקום הכואב פ"א בכל י"ב שעות. או פ"א בכל כ"ד שעות.
 
 
 ###### Ta'amei HaMinhagim, Remedies 21:2
@@ -31565,7 +31565,7 @@ footnotes:
 
 
 **ולמי שיש לו שקראפיל ר"ל** 
-**יקח** באפטייק האמבורגער וואנדער פפלאסטער וימשח מזה על מטלית ויניח על מקום השקראפיל ביד או במקום אחר שיש לו השקראפיל ויתרפא במהרה מחירו 80 העללער.
+**יקח** באפטייק האמבורגער וואנדער פפלאסטער וימשח מזה על מטלית ויניח על מקום השקראפיל ביד או במקום אחר שיש לו השקראפיל ויתרפא במהרה מחירו &80 העללער.
 
 
 ###### Ta'amei HaMinhagim, Remedies 23:1
@@ -31613,7 +31613,7 @@ footnotes:
 
 
 **לכל מיני מכות** 
-**וכן** לאשה שיש לה כאב בדדים או נפוח. יקח שבע מינים אלו. **קאניפאני. בורית. שמן. דבש. חמאה. ראם**. כל מין בעד 4 העללער. **בצלים** לפי הערך. הבצלים יחתוך שיהי' דק ויבשל את הבצלים בתוך כלי עד שיהי' רכים. ויוכל ליתן בתוך הבישול מעט מים. ואח"כ יתן כל המינים הנ"ל ביחד לתוך כלי ויבשל אותם היטב ויערב אותם בכל פעם בשעת הבישול. ואח"כ ימשח מזה על מטלית ויניח על מקום הכואב וטוב שיניח בעת שהוא חם מעט. בדוק:
+**וכן** לאשה שיש לה כאב בדדים או נפוח. יקח שבע מינים אלו. **קאניפאני. בורית. שמן. דבש. חמאה. ראם**. כל מין בעד &4 העללער. **בצלים** לפי הערך. הבצלים יחתוך שיהי' דק ויבשל את הבצלים בתוך כלי עד שיהי' רכים. ויוכל ליתן בתוך הבישול מעט מים. ואח"כ יתן כל המינים הנ"ל ביחד לתוך כלי ויבשל אותם היטב ויערב אותם בכל פעם בשעת הבישול. ואח"כ ימשח מזה על מטלית ויניח על מקום הכואב וטוב שיניח בעת שהוא חם מעט. בדוק:
 
 
 ###### Ta'amei HaMinhagim, Remedies 28:1
@@ -31634,7 +31634,7 @@ footnotes:
 **קח** בצל ודבש וכתוש וערב עמו מלח ועשה משחה ומשח הנשיכה ויתרפא בעז"ה¹. שם:
 
 footnotes:
-¹ ראיתי במכ"'ע מחזיקי הדת שנת השתיים עשרה נומר 11 וכתב שם המחלה האיומה הזאת אשר תראה אותותיה אותות חמת שגעון (טאלוואוטה) הבאה לרגלי נשיכת כלב שוטה או חתול זאב וסוס שוטים. נוראה הוא על כל סביבה ותפול זועה ובהלות על כל שומעי שמעה. האיש אשר פגעה בו המחלה הנוראה הזאת כבר אמרו נואש לחייו מאין חכמה ואין עצה נגדה. וכל עמל הרופאים להשיבו לתחיה עלה בתהו. אולם את אשר לא פללנו ראינו בדורינו. כי קם החכם פאסטעהר בפאריז ויגע ומצא תרופה נכונה להציל חולים כאלה מרדת שחת ולהשיבם לאיתנם. מאלפי חולים נשוכי כלבים שוטים אשר נרפאו על פי שיטת פאסטעהר מתי רק שנים או אחד מני אלף. והם אשר אחרו את המועד הנכון לרפואתם: ובשם הרופא ופראפפעסאר ברינגאטעללי מעיר פארמא באוטאליען. שישתמש החולה כזה. אינערליך ואויסערליך קאנצענטרירטע זאלצזיירע. וישתה הנשוך ממים הללו. גם ירחצו הנשיכה כמה פעמים ביום עם מים הללו. וכתב הרופא הגדול הנ"ל שריפא במים הללו נשוכים רבים. ואפי' לא התחילו להשתמש בהם עד אחר עבור ימים רבים מעת שננשך ושהרפואה בחונה ובדוקה. אבל צריך להתעסק ברפואה הזאת ימים רבים תכופים. אבל זה צריך שיעשה הכל עפ"י רופא מומחה כדי לשער כמות צורך דקדוק במים את מים השורפים כאש הנ"ל: בספר רפואות מרופא זמננו כתוב לאמר למי שקרה האסון להינשך מכלב שוטה או מהחשוד בזאת אז אין עצה כי אם להשמיד את הארס במקום הנשיכה. וזה יצלח על היותר בדרך השרפה. יוקח מחט רקמה (שטריק נאדעל) וילהטנו באש ויקדור במקום הנשיכה. ויש להתבונן כי אותם המקומות הזבים אך מעט דם ואינם נראים כל כך אדום הם המסוכנים ביותר. וע"כ צריך ללהטם עמוק עמוק אחר הלהוט צריך לשפוך על כל מקום נשוך מעט חמוץ חומץ (עסיק זוירע) חריף או חומץ סאל פעטער ע"'כ במכ"ע הנ"ל:
+¹ ראיתי במכ"'ע מחזיקי הדת שנת השתיים עשרה נומר &11 וכתב שם המחלה האיומה הזאת אשר תראה אותותיה אותות חמת שגעון (טאלוואוטה) הבאה לרגלי נשיכת כלב שוטה או חתול זאב וסוס שוטים. נוראה הוא על כל סביבה ותפול זועה ובהלות על כל שומעי שמעה. האיש אשר פגעה בו המחלה הנוראה הזאת כבר אמרו נואש לחייו מאין חכמה ואין עצה נגדה. וכל עמל הרופאים להשיבו לתחיה עלה בתהו. אולם את אשר לא פללנו ראינו בדורינו. כי קם החכם פאסטעהר בפאריז ויגע ומצא תרופה נכונה להציל חולים כאלה מרדת שחת ולהשיבם לאיתנם. מאלפי חולים נשוכי כלבים שוטים אשר נרפאו על פי שיטת פאסטעהר מתי רק שנים או אחד מני אלף. והם אשר אחרו את המועד הנכון לרפואתם: ובשם הרופא ופראפפעסאר ברינגאטעללי מעיר פארמא באוטאליען. שישתמש החולה כזה. אינערליך ואויסערליך קאנצענטרירטע זאלצזיירע. וישתה הנשוך ממים הללו. גם ירחצו הנשיכה כמה פעמים ביום עם מים הללו. וכתב הרופא הגדול הנ"ל שריפא במים הללו נשוכים רבים. ואפי' לא התחילו להשתמש בהם עד אחר עבור ימים רבים מעת שננשך ושהרפואה בחונה ובדוקה. אבל צריך להתעסק ברפואה הזאת ימים רבים תכופים. אבל זה צריך שיעשה הכל עפ"י רופא מומחה כדי לשער כמות צורך דקדוק במים את מים השורפים כאש הנ"ל: בספר רפואות מרופא זמננו כתוב לאמר למי שקרה האסון להינשך מכלב שוטה או מהחשוד בזאת אז אין עצה כי אם להשמיד את הארס במקום הנשיכה. וזה יצלח על היותר בדרך השרפה. יוקח מחט רקמה (שטריק נאדעל) וילהטנו באש ויקדור במקום הנשיכה. ויש להתבונן כי אותם המקומות הזבים אך מעט דם ואינם נראים כל כך אדום הם המסוכנים ביותר. וע"כ צריך ללהטם עמוק עמוק אחר הלהוט צריך לשפוך על כל מקום נשוך מעט חמוץ חומץ (עסיק זוירע) חריף או חומץ סאל פעטער ע"'כ במכ"ע הנ"ל:
 
 
 ###### Ta'amei HaMinhagim, Remedies 30:1
@@ -31651,7 +31651,7 @@ footnotes:
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/30:2](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/30:2)
 
 
-**עוד להנ"ל** **יקח** בעד 12 העללער **יאליווע שפירטיס** או **יאליווע זאלב**. וימשח מזה במקום הנפוח שני פעמים ביום:
+**עוד להנ"ל יקח** בעד &12 העללער **יאליווע שפירטיס** או **יאליווע זאלב**. וימשח מזה במקום הנפוח שני פעמים ביום:
 
 
 ###### Ta'amei HaMinhagim, Remedies 31:1
@@ -31677,7 +31677,7 @@ footnotes:
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/32:2](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/32:2)
 
 
-**עוד להנ"ל** **תמשח** המטה במרה של שור מעורבת בחומץ ויברחו כולם. סגולות ישראל.
+**עוד להנ"ל תמשח** המטה במרה של שור מעורבת בחומץ ויברחו כולם. סגולות ישראל.
 
 
 ###### Ta'amei HaMinhagim, Remedies 32:3
@@ -31685,7 +31685,7 @@ footnotes:
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/32:3](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/32:3)
 
 
-**למי** שיש לו אדום או שימעל בצוואר. יקח בעד 20 העללר **באראווע קוואס** ויבשל חצי ליטרא מים ויתן מהנ"ל בשעת הבישול או אח"כ כ"ז שהמים חם שני קאווע לעפעלעך ויערב את זה היטב. ובכל שעה זיך דערמיט אויס גארגלין כמו כן מועיל הנחת **רטיית החרדל. (גארציצע)** או **שאור (זאוערטייג)**.
+**למי** שיש לו אדום או שימעל בצוואר. יקח בעד &20 העללר **באראווע קוואס** ויבשל חצי ליטרא מים ויתן מהנ"ל בשעת הבישול או אח"כ כ"ז שהמים חם שני קאווע לעפעלעך ויערב את זה היטב. ובכל שעה זיך דערמיט אויס גארגלין כמו כן מועיל הנחת **רטיית החרדל. (גארציצע)** או **שאור (זאוערטייג)**.
 
 
 ###### Ta'amei HaMinhagim, Remedies 33:1
@@ -31702,7 +31702,7 @@ footnotes:
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/33:2](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/33:2)
 
 
-**המחלה** נמשכת מן 1 עד 7-14-21-28 ימים. הימים האלה כאשר לרוב בהם תגמר המחלה נקראים גבולים הכרעיים (קריזיס).
+**המחלה** נמשכת מן &1 עד &7-14-21-28 ימים. הימים האלה כאשר לרוב בהם תגמר המחלה נקראים גבולים הכרעיים (קריזיס).
 
 
 ###### Ta'amei HaMinhagim, Remedies 33:3
@@ -31734,7 +31734,7 @@ footnotes:
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/33:6](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/33:6)
 
 
-**האויר** בחדר שהחולה שוכב בו צריך שיהי' תמיד מקורר ונקי. ובזה הוא ממעט תנועת ותגבורת הקדחת ושומר מלעבור לתכונת הדלקת ולרקבון אויר בלתי נקי אויר חם אויר סגור היא בעצמו יוכל לגרום שהמחלת קדחת פשוטה תעבור לקדחת רקבות. מזג האויר לא יהי' יותר מן 13 עד 15 גראדין. והיותר טוב ומועיל לנקות האויר הוא ליתן שיעבור אויר חדש להחדר שהחולה מושכב. וטוב לזלף (אויסשפריצין) החדרים בחומץ ייני (וויין עסיג).
+**האויר** בחדר שהחולה שוכב בו צריך שיהי' תמיד מקורר ונקי. ובזה הוא ממעט תנועת ותגבורת הקדחת ושומר מלעבור לתכונת הדלקת ולרקבון אויר בלתי נקי אויר חם אויר סגור היא בעצמו יוכל לגרום שהמחלת קדחת פשוטה תעבור לקדחת רקבות. מזג האויר לא יהי' יותר מן 13& עד 15& גראדין. והיותר טוב ומועיל לנקות האויר הוא ליתן שיעבור אויר חדש להחדר שהחולה מושכב. וטוב לזלף (אויסשפריצין) החדרים בחומץ ייני (וויין עסיג).
 
 
 ###### Ta'amei HaMinhagim, Remedies 33:7
@@ -31810,7 +31810,7 @@ footnotes:
 
 
 **ראחים קאטאהר** 
-**יקח** בראהזע ויתן א' קאוע לעפיל מלא לתוך 4/1 ליטער מים ואיזה פעמים ביום זיך דערמיט אויסגארגלין.
+**יקח** בראהזע ויתן א' קאוע לעפיל מלא לתוך &4/1 ליטער מים ואיזה פעמים ביום זיך דערמיט אויסגארגלין.
 
 
 ###### Ta'amei HaMinhagim, Remedies 37:2
@@ -31818,7 +31818,7 @@ footnotes:
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/37:2](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/37:2)
 
 
-**עוד להנ"ל** יקח בעד 10 העללער **קוואס-באראווע** ויתן א' קאפע לעפיל לתוך 4/1 ליטער מים וימשוך מזה לתוך החוטם עד שיצא דרך הפה וגם יקח באפטייק באר וואזעלין וימשוך מזה תוך החוטם:
+**עוד להנ"ל** יקח בעד 10& העללער **קוואס-באראווע** ויתן א' קאפע לעפיל לתוך 4/1& ליטער מים וימשוך מזה לתוך החוטם עד שיצא דרך הפה וגם יקח באפטייק באר וואזעלין וימשוך מזה תוך החוטם:
 
 
 ###### Ta'amei HaMinhagim, Remedies 38:1
@@ -31847,7 +31847,7 @@ footnotes:
 
 
 **שיעול** 
-**להוסין** והייזיריקייט. קח סובין של חיטים ותבשל במים צלולים היטב. ואח"כ תניחם עד שיצללו המים. ותקח המים הצלולים ותבשל בהם תאנים ולאקריץ ותן לשתות ויועיל. שם. **עוד להנ"ל** קח **ליכען - טעה. ליכען - קארינע. אייבערשט - ווארצעל**. כל אחד בעד 4 העללער. **זיס - האלץ** בעד 6 העללער. ויקח מכ"א החצי ויבשל בתוך א' וחצי ליטער מים עד שישאר החצי היינו 3/4 וישתה מזה בבוקר ובערב. ויהי' פושרין בשעת השתי' ויועיל בעז"ה.¹
+**להוסין** והייזיריקייט. קח סובין של חיטים ותבשל במים צלולים היטב. ואח"כ תניחם עד שיצללו המים. ותקח המים הצלולים ותבשל בהם תאנים ולאקריץ ותן לשתות ויועיל. שם. **עוד להנ"ל** קח **ליכען - טעה. ליכען - קארינע. אייבערשט - ווארצעל**. כל אחד בעד &4 העללער. **זיס - האלץ** בעד &6 העללער. ויקח מכ"א החצי ויבשל בתוך א' וחצי ליטער מים עד שישאר החצי היינו &3/4 וישתה מזה בבוקר ובערב. ויהי' פושרין בשעת השתי' ויועיל בעז"ה.¹
 
 footnotes:
 ¹ עוד להנ"ל יגרר צנון ולסחוט ולשתות המיץ עם צוקער או עם דבש כן יעשה כמה ימים. וזה מועיל ג"כ למי שהוא קשה לו על הלב. סגולות ישראל: ועיקר הרפואה לשיעול הוא שיראה שלא יהי' רטב ולכן בעת שמתחיל קצת להיות רטב ואין לו פנאי לאכול עתה. יאכל עכ"פ קצת פת כסנין או איזה פרי. וטוב מכולם הוא שתיכף בבוקר יקח בפיו ליקרעציע (בעריג-צוקער) וכן יקח איזה פעמים ביום והוא בדוק ומנוסה: ובכל שיעול (הוסטין) המקשה עורף צריך לעטוף החזה בבגד פלאנעל אשר לפעמים זה בעצמו די צורך הרפואה:
@@ -31867,7 +31867,7 @@ footnotes:
 
 
 **לשיעול ורוקק דם** 
-**טוב** ליקח 1 דעקי **זילאטיהן ווייס**. וזהו ארבעה או חמשה חתיכות ולהרתיח רבע ליטרא מים וליתנם שמה. עס זאל זיך אויף לעהזין. ויתן שמה מעט לימינע זאפט לערך שליש לימינע. ומעמ מאלינע סערפ לערך שני לעפיל כדי שיהי' טוב בהטעם ויניח כך עד שיהי' קר ויקח־ מזה בכל פעם חתיכה:
+**טוב** ליקח &1 דעקי **זילאטיהן ווייס**. וזהו ארבעה או חמשה חתיכות ולהרתיח רבע ליטרא מים וליתנם שמה. עס זאל זיך אויף לעהזין. ויתן שמה מעט לימינע זאפט לערך שליש לימינע. ומעמ מאלינע סערפ לערך שני לעפיל כדי שיהי' טוב בהטעם ויניח כך עד שיהי' קר ויקח־ מזה בכל פעם חתיכה:
 
 
 ###### Ta'amei HaMinhagim, Remedies 41:1
@@ -31965,10 +31965,10 @@ footnotes:
 
 
 **שתן** 
-**מי** שאינו יכול להשתין יקח בעד 4 העללער **גדאהז ווארציל**. ובעד 4 העללער **אייבערשט ווארציל** ויבשל אותם ביחד וישתה מזה איזה פעמיה ביום¹:
+**מי** שאינו יכול להשתין יקח בעד &4 העללער **גדאהז ווארציל**. ובעד &4 העללער **אייבערשט ווארציל** ויבשל אותם ביחד וישתה מזה איזה פעמיה ביום¹:
 
 footnotes:
-¹ למשתין במטה או יקח א' אייזען קאניל מחירו 20 העללער ויבשל אותו בתוך ליטער מים עד שיומק (והוא קשה מאד ע"כ ימשך שעה או שתים עד שיומק) ויעשה להחולה בכל יום אזיטץ וואן במים חמים וישפוך את זה לתוך המים וישב שם חצי שעה וכן יעשה שלשים יום. ובמרחץ א' יוכל לרחוץ א"ע ג"פ. בדוק:
+¹ למשתין במטה או יקח א' אייזען קאניל מחירו &20 העללער ויבשל אותו בתוך ליטער מים עד שיומק (והוא קשה מאד ע"כ ימשך שעה או שתים עד שיומק) ויעשה להחולה בכל יום אזיטץ וואן במים חמים וישפוך את זה לתוך המים וישב שם חצי שעה וכן יעשה שלשים יום. ובמרחץ א' יוכל לרחוץ א"ע ג"פ. בדוק:
 
 
 ###### Ta'amei HaMinhagim, Remedies 43:1
@@ -32017,7 +32017,7 @@ footnotes:
 **יקח** באפטייק ראדיק ספיראטרע ויבשל בחומץ ויקח בפה ויועל בעזר השם.¹
 
 footnotes:
-¹ במכ"ע מחזיקי הדת שנת השתים עשרה נומר 11 כתב רופא אנגלי אחד המציא רפואה לכאב שינים הבא מן המיתרים (נערוועזער צאהנ שמערץ) להטביל אצבעו במים ולשומו אח"כ באבק חינא (חינא פולווער) ולשפשף עם האצבע את השן הכואבת ואז הכאב כליל יחלוף
+¹ במכ"ע מחזיקי הדת שנת השתים עשרה נומר &11 כתב רופא אנגלי אחד המציא רפואה לכאב שינים הבא מן המיתרים (נערוועזער צאהנ שמערץ) להטביל אצבעו במים ולשומו אח"כ באבק חינא (חינא פולווער) ולשפשף עם האצבע את השן הכואבת ואז הכאב כליל יחלוף
 
 
 ###### Ta'amei HaMinhagim, Remedies 45:2
@@ -32025,7 +32025,7 @@ footnotes:
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/45:2](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/45:2)
 
 
-**עוד להנ"ל** יקח באפטייק צליחות **האלנאפאן** מחירו 70 העללער וישפוך מזה מעט על ידו וימשח על הלחי מבחוץ נגד מקום שן הכואב על הצליחות כרוך ג"כ. איין בעשרייבונג:
+**עוד להנ"ל** יקח באפטייק צליחות **האלנאפאן** מחירו &70 העללער וישפוך מזה מעט על ידו וימשח על הלחי מבחוץ נגד מקום שן הכואב על הצליחות כרוך ג"כ. איין בעשרייבונג:
 
 
 ###### Ta'amei HaMinhagim, Remedies 46:1
@@ -32051,7 +32051,7 @@ footnotes:
 
 
 **נגד תחלואי העור (לישיי)** 
-**יקח** בעד 4 העללער גליצירינ-עהל ויסוך מזה מעט על האלישיי ויוטב לו¹ וגם זה טוב למי שנקלף העור מידו. וזה יארע לאיזה אנשים בימי הקיץ:
+**יקח** בעד &4 העללער גליצירינ-עהל ויסוך מזה מעט על האלישיי ויוטב לו¹ וגם זה טוב למי שנקלף העור מידו. וזה יארע לאיזה אנשים בימי הקיץ:
 
 footnotes:
 ¹ במס' שבת דף קל"ג האי מאן דמשי אפיה ולא נגיב טובא נקטרו ניה חספניתא. פרש"י פניו מתבקעות. עוד פי' שהוא מין שחין. ובהגהות שם פי' שהוא כעין קרום הצמח בעור הפנים ומתקלף. מאי תקנתיה לימשו טובא במיא דסילקא פי' מרק תרדין (שקורין בעריקיס):
@@ -32070,7 +32070,7 @@ footnotes:
 [https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/47:3](https://torahapp.org/share/book/Ta%27amei%20HaMinhagim/s/Remedies/r/47:3)
 
 
-**עוד להנ"ל** יקח **צינק-זאלב** בעד 6 העללער וימשח על הלישיי פ"א בתוך כ"ד שעות:
+**עוד להנ"ל** יקח **צינק-זאלב** בעד &6 העללער וימשח על הלישיי פ"א בתוך כ"ד שעות:
 
 
 ###### Ta'amei HaMinhagim, Remedies 48:1

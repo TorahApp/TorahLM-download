@@ -156,7 +156,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Bekhorot/r/31b:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Bekhorot/r/31b:1)
 
 
-**במשנה**נמכרין באטליז ונשחטין באטליז ונשקלין כו' כצ"ל:
+**במשנה** נמכרין באטליז ונשחטין באטליז ונשקלין כו' כצ"ל:
 
 
 ###### Chidushei Agadot on Bekhorot 31b:2

@@ -1077,8 +1077,8 @@ Your other questions concerning the behavior of a physician on the Sabbath are c
 [https://torahapp.org/share/book/Care%20of%20the%20Critically%20Ill/s/Responsa%20of%20Rav%20Moshe%20Feinstein,_Iggeros%20Moshe,%20Choshen%20Mishpat%20II%2074/r/1](https://torahapp.org/share/book/Care%20of%20the%20Critically%20Ill/s/Responsa%20of%20Rav%20Moshe%20Feinstein,_Iggeros%20Moshe,%20Choshen%20Mishpat%20II%2074/r/1)
 
 
-**סימן עד
-בעניני רפואת חולה שא״א לרפאותו לגמרי,**
+**סימן עד**
+**בעניני רפואת חולה שא״א לרפאותו לגמרי,**
 
 
 *a. Medical care of a Patient for Whom no Cure is Possible*

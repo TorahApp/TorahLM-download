@@ -76,8 +76,8 @@ Koren Jerusalem
 [https://torahapp.org/share/book/Community%20of%20Faith/s/Foreword/r/1](https://torahapp.org/share/book/Community%20of%20Faith/s/Foreword/r/1)
 
 
-***Foreword
-Rabbi Dr. Dov Lerner***
+***Foreword***
+***Rabbi Dr. Dov Lerner***
 
 
 ###### Community of Faith, Foreword 2
@@ -4749,7 +4749,7 @@ One writer on the Holocaust records that in his researches he met a rabbi who ha
 
 
 **Holocaust and halakhah**
-But there was a further Jewish response to suffering, different in kind from those we have considered. It was best expressed by Rabbi Joseph Soloveitchik, who discerned two different stances through which evil could be experienced, one passive, the other active. Man suffers: he is an object to whom things happen. But he also acts: he is a subject through whom things happen. As object, he asks “Why has this happened?” As subject, he asks a quite different question: “What then shall I do?” The two stances generate two views of history, as*goral* and *ye’ud*, fate and destiny. The first, in which man-as-object seeks to understand what has happened to him, has its place in Jewish thought as we have seen. But the second, in which man-as-subject seeks to discern how to act, is characteristic of what Soloveitchik sees as the primary mode of Jewish consciousness – *halakhah* or Jewish law. The halakhic personality refuses to be transformed by tragedy from subject to object. Instead it asks: “What shall the sufferer do to live in the midst of his suffering?”³⁹
+But there was a further Jewish response to suffering, different in kind from those we have considered. It was best expressed by Rabbi Joseph Soloveitchik, who discerned two different stances through which evil could be experienced, one passive, the other active. Man suffers: he is an object to whom things happen. But he also acts: he is a subject through whom things happen. As object, he asks “Why has this happened?” As subject, he asks a quite different question: “What then shall I do?” The two stances generate two views of history, as *goral* and *ye’ud*, fate and destiny. The first, in which man-as-object seeks to understand what has happened to him, has its place in Jewish thought as we have seen. But the second, in which man-as-subject seeks to discern how to act, is characteristic of what Soloveitchik sees as the primary mode of Jewish consciousness – *halakhah* or Jewish law. The halakhic personality refuses to be transformed by tragedy from subject to object. Instead it asks: “What shall the sufferer do to live in the midst of his suffering?”³⁹
 
 footnotes:
 ³⁹ Rabbi Joseph Soloveitchik, “Kol Dodi Dofek,” in Divrei Hagut ve-Ha’arakhah (Jerusalem: World Zionist Organisation, 1981), 9–16.
@@ -6038,7 +6038,7 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/31](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/31)
 
 
-This deeply affected the American Jewish community. The civil rights movement, in which many Jews were involved, led some to apply the lessons they learned from their encounter with American blacks to themselves. If black was beautiful, perhaps Jewishness might be as well. The interest in rediscovering “roots” had its effect on Jews too, and led to a significant number of *baalei* *teshuvah*, religious returnees.³¹ The alternative lifestyles explored by the student counter-culture of the 1960s had their Jewish echo in the *chavurah* movement, the flowering of small community groups in which Jewish rituals were explored in fresh ways. The ground was thus prepared for the radicalisation of American Jewish consciousness that took place around the time of Israel’s Six-Day War in 1967. There was a sense, borne of Israel’s isolation and reflections on the Holocaust, that Jews were cast into a singular fate. This new particularism led in turn to a renaissance of Jewish cultural, academic and philanthropic activity. In short, America’s newfound ethnic pluralism created the cultural space in which a more affirmative, particularist approach to Jewish identity was possible.
+This deeply affected the American Jewish community. The civil rights movement, in which many Jews were involved, led some to apply the lessons they learned from their encounter with American blacks to themselves. If black was beautiful, perhaps Jewishness might be as well. The interest in rediscovering “roots” had its effect on Jews too, and led to a significant number of *baalei teshuvah*, religious returnees.³¹ The alternative lifestyles explored by the student counter-culture of the 1960s had their Jewish echo in the *chavurah* movement, the flowering of small community groups in which Jewish rituals were explored in fresh ways. The ground was thus prepared for the radicalisation of American Jewish consciousness that took place around the time of Israel’s Six-Day War in 1967. There was a sense, borne of Israel’s isolation and reflections on the Holocaust, that Jews were cast into a singular fate. This new particularism led in turn to a renaissance of Jewish cultural, academic and philanthropic activity. In short, America’s newfound ethnic pluralism created the cultural space in which a more affirmative, particularist approach to Jewish identity was possible.
 
 footnotes:
 ³¹ See M. Herbert Danzger, Returning to Tradition: The Contemporary Revival of Orthodox Judaism (New Haven, CT: Yale University Press, 1989).
@@ -6352,7 +6352,7 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/62](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/62)
 
 
-No one has been more forceful is exposing these ambivalences than the American scholar Jacob Neusner.⁵⁵ Zionism solved a critical problem for American Jews. It allowed a reconstruction of Jewish identity in the face of the disintegration of the religious base of Jewish peoplehood. Jews in America felt that they were different from other Americans and linked to other Jews throughout the world. But they could not articulate how and why. Zionism provided the answer. Jews were united in their concern for the land. For modern American Jews the transition from Holocaust to Israel is not just history but mythology. It explains who Jews are and why. They are the people who experienced *shoah* *u-gevurah*, Holocaust and heroism, threat and survival, destruction and redemption. But the answer, right for Israelis, is wrong for American Jews. It explains what it is to be a Jew in terms of events that happened to someone else, somewhere else. American Jews did not live through the Holocaust. They choose not to live in Israel. Therefore the story by which they explain the Jewish condition is a vicarious one, and fails to provide meaning to and for themselves.
+No one has been more forceful is exposing these ambivalences than the American scholar Jacob Neusner.⁵⁵ Zionism solved a critical problem for American Jews. It allowed a reconstruction of Jewish identity in the face of the disintegration of the religious base of Jewish peoplehood. Jews in America felt that they were different from other Americans and linked to other Jews throughout the world. But they could not articulate how and why. Zionism provided the answer. Jews were united in their concern for the land. For modern American Jews the transition from Holocaust to Israel is not just history but mythology. It explains who Jews are and why. They are the people who experienced *shoah u-gevurah*, Holocaust and heroism, threat and survival, destruction and redemption. But the answer, right for Israelis, is wrong for American Jews. It explains what it is to be a Jew in terms of events that happened to someone else, somewhere else. American Jews did not live through the Holocaust. They choose not to live in Israel. Therefore the story by which they explain the Jewish condition is a vicarious one, and fails to provide meaning to and for themselves.
 
 footnotes:
 ⁵⁵ The argument is developed through Neusner’s books Stranger at Home (Chicago, IL: University of Chicago Press, 1981); The Jewish War Against the Jews (New York: Ktav, 1984); Israel in America (Boston, MA: Beacon Press, 1985); Who, What and Where Is Israel (Lanham, MD: University Press of America, 1989).
@@ -7895,7 +7895,7 @@ There were two kinds of issue raised by critical biblical scholarship. The first
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/14](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/14)
 
 
-The revolutionary issue was not the problems raised by critical biblical scholarship but the methods it used to solve them. Its unstated axiom was that sacred scriptures were texts like any others. The words of the Bible, whatever else they were, were phenomena of history to be explored by normal criteria of scientific research. Ideas like revelation, miracle and the supernatural had no place in this process. Spinoza’s*Tractatus Theologico-Politicus* is a seminal document, not so much because it anticipated the conclusions of later scholars but because, in three respects, it transferred the Bible to a new intellectual universe. Firstly Spinoza questioned the ideas of a personal God and verbal revelation. Secondly he insisted on applying to the Bible the procedures of historical and scientific research. Thirdly he rejected the authority of tradition in understanding sacred texts. It is, he said, “in every man’s power to wield the supreme right and authority of free judgement…and to explain and interpret religion for himself.”²¹ The displacement of the supernatural by scientific rationality and the primacy of individual judgement over tradition mark the beginnings of an Enlightenment approach to the Bible and to the dethronement of Torah as divine word.
+The revolutionary issue was not the problems raised by critical biblical scholarship but the methods it used to solve them. Its unstated axiom was that sacred scriptures were texts like any others. The words of the Bible, whatever else they were, were phenomena of history to be explored by normal criteria of scientific research. Ideas like revelation, miracle and the supernatural had no place in this process. Spinoza’s *Tractatus Theologico-Politicus* is a seminal document, not so much because it anticipated the conclusions of later scholars but because, in three respects, it transferred the Bible to a new intellectual universe. Firstly Spinoza questioned the ideas of a personal God and verbal revelation. Secondly he insisted on applying to the Bible the procedures of historical and scientific research. Thirdly he rejected the authority of tradition in understanding sacred texts. It is, he said, “in every man’s power to wield the supreme right and authority of free judgement…and to explain and interpret religion for himself.”²¹ The displacement of the supernatural by scientific rationality and the primacy of individual judgement over tradition mark the beginnings of an Enlightenment approach to the Bible and to the dethronement of Torah as divine word.
 
 footnotes:
 ²¹ Ibid., 119.
@@ -8721,7 +8721,7 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/26](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/26)
 
 
-No less significant is the evidence provided by the shape of the biblical canon. Here we touch on the vexed question at stake between Judaism and Christianity: the advent of the messianic age. There can be no doubt that the concept of a final redemption is implicit in the Bible from its very beginning. Substantively and stylistically the Bible presupposes a chiasmic or arching structure of time. Many of its laws and narratives are cast in a chiasmus, an A-B-B-A form in which the second half reverses the order of the first (for example, “He who *sheds* the *blood* of*man* by *man* shall his *blood* be *shed*” [Genesis 9:6]). Form here mirrors content, for the chiasmus suggests that there is a moral order in the universe which may be disrupted but which will eventually be restored. In a chiasmus, the end is implicit in the beginning. The harmony present at the beginning of Genesis will return at the end of time. Exile already contains within itself the promise of ultimate return. From the outset, history holds the possibility of disruption: the sin of Adam, the rebellion of the Israelites. Such is the inevitable result of human free will. But human freedom exists in subtle dialectic with divine providence. Thus disruption is accompanied by the promise of eventual restoration. The story of Israel and of mankind is one of alienation and reconciliation, exile and return. This constitutes the messianic thrust of the biblical literature.
+No less significant is the evidence provided by the shape of the biblical canon. Here we touch on the vexed question at stake between Judaism and Christianity: the advent of the messianic age. There can be no doubt that the concept of a final redemption is implicit in the Bible from its very beginning. Substantively and stylistically the Bible presupposes a chiasmic or arching structure of time. Many of its laws and narratives are cast in a chiasmus, an A-B-B-A form in which the second half reverses the order of the first (for example, “He who *sheds* the *blood* of *man* by *man* shall his *blood* be *shed*” [Genesis 9:6]). Form here mirrors content, for the chiasmus suggests that there is a moral order in the universe which may be disrupted but which will eventually be restored. In a chiasmus, the end is implicit in the beginning. The harmony present at the beginning of Genesis will return at the end of time. Exile already contains within itself the promise of ultimate return. From the outset, history holds the possibility of disruption: the sin of Adam, the rebellion of the Israelites. Such is the inevitable result of human free will. But human freedom exists in subtle dialectic with divine providence. Thus disruption is accompanied by the promise of eventual restoration. The story of Israel and of mankind is one of alienation and reconciliation, exile and return. This constitutes the messianic thrust of the biblical literature.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 27
@@ -9845,7 +9845,7 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/67](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/67)
 
 
-The “new Jewish stand”²⁵ manifests itself in many ways: an understanding of the State of Israel as a response to, though neither an explanation or redemption of, the Holocaust; a resurgent Jewish ethnicity; a return within liberal Judaism to previously discarded forms of particularism such as religious ritual, the Hebrew language, Jewish schooling and even a fresh assessment of halakhah; and the new interest of secular Jews in the Bible. Perhaps the most notable phenomenon has been the renaissance of Orthodoxy as the most vigorous sector of contemporary Jewish life. Since the beginning of the nineteenth century it had been seen as destined for eclipse, but against all predictions, Orthodoxy has risen phoenix-like from the ashes of the Holocaust.²⁶ Its newfound strength is evident in its large and relatively stable families, in the growth of intensive Jewish day schools, the proliferation of *yeshivot*, and the many thousands of *ba’alei* *teshuvah*, Jews who have found their way back to traditional styles of study and life. Intellectually too, most of the leading thinkers of recent years have worked broadly within the Orthodox tradition: Soloveitchik, Leibowitz, Wyschogrod, Berkovits, Greenberg and Hartman. Even the most significant current non-Orthodox thinker, Emil Fackenheim, has dedicated his work to an engagement with the rabbinic tradition as did his precursor, Franz Rosenzweig. Collectively this represents a marked turn from the universalist, rationalist and historicist mood of the nineteenth century.
+The “new Jewish stand”²⁵ manifests itself in many ways: an understanding of the State of Israel as a response to, though neither an explanation or redemption of, the Holocaust; a resurgent Jewish ethnicity; a return within liberal Judaism to previously discarded forms of particularism such as religious ritual, the Hebrew language, Jewish schooling and even a fresh assessment of halakhah; and the new interest of secular Jews in the Bible. Perhaps the most notable phenomenon has been the renaissance of Orthodoxy as the most vigorous sector of contemporary Jewish life. Since the beginning of the nineteenth century it had been seen as destined for eclipse, but against all predictions, Orthodoxy has risen phoenix-like from the ashes of the Holocaust.²⁶ Its newfound strength is evident in its large and relatively stable families, in the growth of intensive Jewish day schools, the proliferation of *yeshivot*, and the many thousands of *ba’alei teshuvah*, Jews who have found their way back to traditional styles of study and life. Intellectually too, most of the leading thinkers of recent years have worked broadly within the Orthodox tradition: Soloveitchik, Leibowitz, Wyschogrod, Berkovits, Greenberg and Hartman. Even the most significant current non-Orthodox thinker, Emil Fackenheim, has dedicated his work to an engagement with the rabbinic tradition as did his precursor, Franz Rosenzweig. Collectively this represents a marked turn from the universalist, rationalist and historicist mood of the nineteenth century.
 
 footnotes:
 ²⁵ A.Roy Eckardt, Jews and Christians: The Contemporary Meeting, (Bloomington, IN: Indiana University Press, 1986), 37–61.
@@ -10407,7 +10407,7 @@ Luz, Ehud, *Parallels Meet: Religion and Nationalism in the Early Zionist Moveme
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Further%20Reading/r/3:13](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Further%20Reading/r/3:13)
 
 
-Oz, Amos,*In the Land of Israel*, Fontana, London, 1983.
+Oz, Amos, *In the Land of Israel*, Fontana, London, 1983.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Further Reading 3:14
@@ -12072,7 +12072,7 @@ The family can be recovered because it is, first and foremost, a moral instituti
 [https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20I%3B%20The%20Moral%20Covenant,_Chapter%204%3B%20The%20Future%20of%20the%20Family/r/23](https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20I%3B%20The%20Moral%20Covenant,_Chapter%204%3B%20The%20Future%20of%20the%20Family/r/23)
 
 
-It is within the family that the three great ethical concerns arise: *welfare*, **or the care of dependents; *education*, or the handing on of accumulated wisdom to the next generation; and *ecology*, or concern with the fate of the world after our own lifetime. As James Q. Wilson has pointed out, the family is our best guarantor of moral courage: studies of those who risked their lives in Nazi Germany to rescue Jews showed them to be people who had been particularly close to their parents and had learned from them the importance of dependability, self-reliance and caring for others. Nothing could be less just than Edmund Leach’s famous verdict, in his 1967 Reith Lectures: “The family, with its narrow privacy and tawdry secrets, is the source of all discontents.” To the contrary, it is the most reliable training ground of sympathy we know.
+It is within the family that the three great ethical concerns arise: *welfare*, or the care of dependents; *education*, or the handing on of accumulated wisdom to the next generation; and *ecology*, or concern with the fate of the world after our own lifetime. As James Q. Wilson has pointed out, the family is our best guarantor of moral courage: studies of those who risked their lives in Nazi Germany to rescue Jews showed them to be people who had been particularly close to their parents and had learned from them the importance of dependability, self-reliance and caring for others. Nothing could be less just than Edmund Leach’s famous verdict, in his 1967 Reith Lectures: “The family, with its narrow privacy and tawdry secrets, is the source of all discontents.” To the contrary, it is the most reliable training ground of sympathy we know.
 
 
 ###### Faith in the Future, Part I; The Moral Covenant, Chapter 4; The Future of the Family 24
@@ -16462,7 +16462,7 @@ Judaism has a complicated relationship with nature. While other ancient peoples 
 [https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20III%3B%20Holy%20Days,_Chapter%2023%3B%20Sukkot,%20Tabernacles%3B%20The%20Canopy%20of%20Faith/r/21](https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20III%3B%20Holy%20Days,_Chapter%2023%3B%20Sukkot,%20Tabernacles%3B%20The%20Canopy%20of%20Faith/r/21)
 
 
-It took an outsider and one who was deeply unsympathetic to Judaism to see what this entailed. Friedrich Nietzsche wrote of Jews that “they made of themselves an antithesis to *natural* conditions – they inverted religion, religious worship, morality, history, psychology, one after the other in an irreparable way into the *contradiction of their natural values.*” **He added: “For precisely this reason the Jews are the most *fateful* nation in world history.” He was correct, for Judaism represents the polar opposite of what he believed in: justice as against power, right instead of might, reverence rather than domination, compassion not control. The state of nature is a war of all against all. It is not where we find God or grace. In nature the weak are preyed on by the strong. In the Torah the strong have responsibilities to the weak. The ethics of Nietzsche and the Hebrew Bible are stark alternatives, and much of human civilisation was and continues to be the story of the conflict between them.
+It took an outsider and one who was deeply unsympathetic to Judaism to see what this entailed. Friedrich Nietzsche wrote of Jews that “they made of themselves an antithesis to *natural* conditions – they inverted religion, religious worship, morality, history, psychology, one after the other in an irreparable way into the *contradiction of their natural values.*” He added: “For precisely this reason the Jews are the most *fateful* nation in world history.” He was correct, for Judaism represents the polar opposite of what he believed in: justice as against power, right instead of might, reverence rather than domination, compassion not control. The state of nature is a war of all against all. It is not where we find God or grace. In nature the weak are preyed on by the strong. In the Torah the strong have responsibilities to the weak. The ethics of Nietzsche and the Hebrew Bible are stark alternatives, and much of human civilisation was and continues to be the story of the conflict between them.
 
 
 ###### Faith in the Future, Part III; Holy Days, Chapter 23; Sukkot, Tabernacles; The Canopy of Faith 22
@@ -17041,7 +17041,7 @@ So the faith of Israel is constructed in the first person plural. Indeed the ver
 [https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20III%3B%20Holy%20Days,_Chapter%2025%3B%20Yom%20Kippur,%20The%20Day%20of%20Atonement%3B%20Coming%20Home/r/25](https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20III%3B%20Holy%20Days,_Chapter%2025%3B%20Yom%20Kippur,%20The%20Day%20of%20Atonement%3B%20Coming%20Home/r/25)
 
 
-Correspondingly, every transgression in Judaism is a way of putting the “I” before the “We.” Whenever we put personal advantage over collective interest, or private inclination before the laws of the community, sooner or later we sin. That is why the severest punishment in Judaism is *karet*, **literally being “cut off” from the community. Atonement consists in reconnecting ourselves with the community, and that is why Yom Kippur is of its essence a shared, collective day.
+Correspondingly, every transgression in Judaism is a way of putting the “I” before the “We.” Whenever we put personal advantage over collective interest, or private inclination before the laws of the community, sooner or later we sin. That is why the severest punishment in Judaism is *karet*, literally being “cut off” from the community. Atonement consists in reconnecting ourselves with the community, and that is why Yom Kippur is of its essence a shared, collective day.
 
 
 ###### Faith in the Future, Part III; Holy Days, Chapter 25; Yom Kippur, The Day of Atonement; Coming Home 26
@@ -19818,7 +19818,7 @@ And so, for twenty years after the Shoah, there was an almost total theological 
 [https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20IV%3B%20Jewish%20Ethics%20and%20Spirituality,_Chapter%2033%3B%20On%20God%20and%20Auschwitz/r/12](https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20IV%3B%20Jewish%20Ethics%20and%20Spirituality,_Chapter%2033%3B%20On%20God%20and%20Auschwitz/r/12)
 
 
-There were, in those years, a few attempts to break the silence. But they only served to show how broken the traditional categories were. The late Rabbi Joel Teitelbaum, leader of the Hassidic community of Satmar and himself a survivor of Bergen-Belsen, invoked biblical theology and declared the Holocaust a punishment for sins. The Jewish people had, according to the Talmud, taken an oath to wait patiently in exile, but secular Zionism had broken this promise by forcing the course of Jewish history, and bringing a premature ingathering to the holy land. The Shoah **was a punishment for Zionism.
+There were, in those years, a few attempts to break the silence. But they only served to show how broken the traditional categories were. The late Rabbi Joel Teitelbaum, leader of the Hassidic community of Satmar and himself a survivor of Bergen-Belsen, invoked biblical theology and declared the Holocaust a punishment for sins. The Jewish people had, according to the Talmud, taken an oath to wait patiently in exile, but secular Zionism had broken this promise by forcing the course of Jewish history, and bringing a premature ingathering to the holy land. The Shoah was a punishment for Zionism.
 
 
 ###### Faith in the Future, Part IV; Jewish Ethics and Spirituality, Chapter 33; On God and Auschwitz 13
@@ -20235,7 +20235,7 @@ Version (He): Bilshon Atid, trans. by Tsur Ehrlich, Maggid Book, 2021 (Segments:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/Prologue/r/29](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/Prologue/r/29)
 
 
-סבורני שאין זה מקרה. **היהדות לא נועדה****ליהודים בלבד**. יש בה מסר לאנושות כולה, ואם מסר זה ימשול בכיפה במאה העשרים ואחת פניה ייראו אחרת לגמרי מכפי שייראו בלעדיו. היהדות היא חלק מהשיחה הכלל־אנושית, וחובתנו לטרוח ולשתף אחרים במחשבותינו, ולתת לאחרים לשתפנו בשלהם. זמן רב מאוד, רוב רובה של ההיסטוריה, הדבר לא היה בגדר האפשר. העולם לא התעניין במה שבפי היהודים. היהודים נועדו לאמץ את דת הרוב או להיטמע, ולחלופין היו "האחר" שיש לשקצו. הדבר השתנה משתי סיבות.
+סבורני שאין זה מקרה. **היהדות לא נועדה ליהודים בלבד**. יש בה מסר לאנושות כולה, ואם מסר זה ימשול בכיפה במאה העשרים ואחת פניה ייראו אחרת לגמרי מכפי שייראו בלעדיו. היהדות היא חלק מהשיחה הכלל־אנושית, וחובתנו לטרוח ולשתף אחרים במחשבותינו, ולתת לאחרים לשתפנו בשלהם. זמן רב מאוד, רוב רובה של ההיסטוריה, הדבר לא היה בגדר האפשר. העולם לא התעניין במה שבפי היהודים. היהודים נועדו לאמץ את דת הרוב או להיטמע, ולחלופין היו "האחר" שיש לשקצו. הדבר השתנה משתי סיבות.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, Prologue 30
@@ -21060,7 +21060,7 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/2%3B%20Is%20There%20Still%20a%20Jewish%20People%3F/r/40](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/2%3B%20Is%20There%20Still%20a%20Jewish%20People%3F/r/40)
 
 
-המן אמר זאת למלך אחשוורוש: "יֶשְׁנוֹ עַם אֶחָד מְפֻזָּר וּמְפֹרָד בֵּין הָעַמִּים בְּכֹל מְדִינוֹת מַלְכוּתֶךָ **וְדָתֵיהֶם שֹׁנוֹת****מִכָּל עָם**" (אסתר ג, ח). כך אמר גם, כעבור אלפי שנים, ז'אן־ז'אק רוסו, בפתק שנמצא בעיזבונו:
+המן אמר זאת למלך אחשוורוש: "יֶשְׁנוֹ עַם אֶחָד מְפֻזָּר וּמְפֹרָד בֵּין הָעַמִּים בְּכֹל מְדִינוֹת מַלְכוּתֶךָ **וְדָתֵיהֶם שֹׁנוֹת מִכָּל עָם**" (אסתר ג, ח). כך אמר גם, כעבור אלפי שנים, ז'אן־ז'אק רוסו, בפתק שנמצא בעיזבונו:
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 2; Is There Still a Jewish People? 41
@@ -24861,7 +24861,7 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/8%3B%20A%20New%20Zionism/r/23](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/8%3B%20A%20New%20Zionism/r/23)
 
 
-העם קיבל על עצמו את התנאים, וההסדר נעשה. מכך נובעות כמה מסקנות. ראשית, מן ההתחלה, בני ישראל קיבלו על עצמם רק את רעיון המונרכיה החוקתית. למלך אין "זכויות אלוהיות": שלטונו אינו מוחלט; סמכותו מוגבלת לתחומים שבהם יש אינטרס לאומי. לכן אליהו, למשל, נזף במלך אחאב על שהחרים את כרם נבות לשימושו הפרטי (מלכים א' כא). שנית, הריבונות שייכת לעם. נקודה זו חשובה במיוחד בדיון על מדינת ישראל המודרנית. הרב אברהם יצחק הכהן קוק, הרב הראשי הראשון לארץ ישראל (בתקופת טרום המדינה), הסביר שכאשר אין מלך הסמכות חוזרת לעם, ולו נתונה הזכות לבחור איך ברצונו להימשל; הוא יכול, בין היתר, להחליט כי רצונו במשטר דמוקרטי־פרלמנטרי.⁸ שלישית, ליהדות יש העדפה בסיסית לממשלה **מוגבלת**מפני שכל העברה של כוח לסמכות מרכזית כרוכה בוויתור על חופש, ומבחינה אידיאלית מוטב שהחופש שלנו לעבוד את האלוהים יהיה גדול ככל האפשר.
+העם קיבל על עצמו את התנאים, וההסדר נעשה. מכך נובעות כמה מסקנות. ראשית, מן ההתחלה, בני ישראל קיבלו על עצמם רק את רעיון המונרכיה החוקתית. למלך אין "זכויות אלוהיות": שלטונו אינו מוחלט; סמכותו מוגבלת לתחומים שבהם יש אינטרס לאומי. לכן אליהו, למשל, נזף במלך אחאב על שהחרים את כרם נבות לשימושו הפרטי (מלכים א' כא). שנית, הריבונות שייכת לעם. נקודה זו חשובה במיוחד בדיון על מדינת ישראל המודרנית. הרב אברהם יצחק הכהן קוק, הרב הראשי הראשון לארץ ישראל (בתקופת טרום המדינה), הסביר שכאשר אין מלך הסמכות חוזרת לעם, ולו נתונה הזכות לבחור איך ברצונו להימשל; הוא יכול, בין היתר, להחליט כי רצונו במשטר דמוקרטי־פרלמנטרי.⁸ שלישית, ליהדות יש העדפה בסיסית לממשלה **מוגבלת** מפני שכל העברה של כוח לסמכות מרכזית כרוכה בוויתור על חופש, ומבחינה אידיאלית מוטב שהחופש שלנו לעבוד את האלוהים יהיה גדול ככל האפשר.
 
 footnotes:
 ⁸ הראי"ה קוק, שו"ת משפט כהן, ירושלים: מוסד הרב קוק, תשכ"ו, עמ' שה–שס.
@@ -24976,7 +24976,7 @@ footnotes:
 
 
 **ההבדל בין מדינה לחברה**
-ההגות הפוליטית לאורך הדורות עסקה בעיקר ב**מדינה**, בשאלה איך אומה נמשלת: מי מושל במי ואיך. המאבקים הפוליטיים הגדולים עמדו בסימן כוח. התנ"ך גדוש בסיפורים כאלה, וכמוהו רוב ספרי ההיסטוריה. המיוחד בתנ"ך, בהקשרו הפוליטי כספר העוסק ביחסים בין בני אדם, הוא שסוגיית המדינה והממשל משנית בו. עניינו העיקרי בהקשר זה הוא **החברה**. החברה היא הזירה שבה עומדים למבחן האידיאלים הגדולים: הצדק, החמלה, כבוד האדם, הרווחה, יחסי עובד־מעביד, החלוקה ההוגנת של העושר—וההכלה החברתית של חסרי הכוח—האלמנה, היתום והגר. כל אלה, גורס המקרא, מצריכים בסיס־דיון אחר, סוג אחר של חשיבה. לעניינים האלה, האמנה החברתית אינה נוגעת. לעניינים אלה דרושה ברית חברתית. במרב הפשטות: **אמנה חברתית יוצרת מדינה**.**ברית חברתית יוצרת חברה**.
+ההגות הפוליטית לאורך הדורות עסקה בעיקר ב**מדינה**, בשאלה איך אומה נמשלת: מי מושל במי ואיך. המאבקים הפוליטיים הגדולים עמדו בסימן כוח. התנ"ך גדוש בסיפורים כאלה, וכמוהו רוב ספרי ההיסטוריה. המיוחד בתנ"ך, בהקשרו הפוליטי כספר העוסק ביחסים בין בני אדם, הוא שסוגיית המדינה והממשל משנית בו. עניינו העיקרי בהקשר זה הוא **החברה**. החברה היא הזירה שבה עומדים למבחן האידיאלים הגדולים: הצדק, החמלה, כבוד האדם, הרווחה, יחסי עובד־מעביד, החלוקה ההוגנת של העושר—וההכלה החברתית של חסרי הכוח—האלמנה, היתום והגר. כל אלה, גורס המקרא, מצריכים בסיס־דיון אחר, סוג אחר של חשיבה. לעניינים האלה, האמנה החברתית אינה נוגעת. לעניינים אלה דרושה ברית חברתית. במרב הפשטות: **אמנה חברתית יוצרת מדינה**. **ברית חברתית יוצרת חברה**.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 8; A New Zionism 37
@@ -25384,7 +25384,7 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/6](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/6)
 
 
-היהדות עניינה גם שיחה. היא הדת היחידה, ככל הידוע לי, שבה בני אדם מדברים אל אלוהים, מתווכחים איתו וכועסים עליו. אברהם מתווכח עם אלוהים. כך גם משה, ירמיהו, יונה ואיוב. בכתבי הקודש של הנוצרים והמוסלמים אין שמץ דבר המתקרב לכדי כך. היהודים גם מתווכחים זה עם זה. היהדות היא הציוויליזציה היחידה שכתבי היסוד שלה הם**אנתולוגיות של מחלוקות**. בתנ"ך, לא רק גיבורי האמונה מתווכחים עם אלוהים. הנביאים מתווכחים עם העם ועם מנהיגיו, כוהניו ומלכיו. הם מדברים אמת אל בעלי השררה, וההיסטוריה המקראית מתקיימת בדיאלקטיקה שבין המשא הנבואי לתגובה האנושית.
+היהדות עניינה גם שיחה. היא הדת היחידה, ככל הידוע לי, שבה בני אדם מדברים אל אלוהים, מתווכחים איתו וכועסים עליו. אברהם מתווכח עם אלוהים. כך גם משה, ירמיהו, יונה ואיוב. בכתבי הקודש של הנוצרים והמוסלמים אין שמץ דבר המתקרב לכדי כך. היהודים גם מתווכחים זה עם זה. היהדות היא הציוויליזציה היחידה שכתבי היסוד שלה הם **אנתולוגיות של מחלוקות**. בתנ"ך, לא רק גיבורי האמונה מתווכחים עם אלוהים. הנביאים מתווכחים עם העם ועם מנהיגיו, כוהניו ומלכיו. הם מדברים אמת אל בעלי השררה, וההיסטוריה המקראית מתקיימת בדיאלקטיקה שבין המשא הנבואי לתגובה האנושית.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 9; The Jewish Conversation 7
@@ -25624,7 +25624,7 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/32](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/32)
 
 
-רְאֵה, אָנֹכִי נֹתֵן לִפְנֵיכֶם הַיּוֹם בְּרָכָה וּקְלָלָה. אֶת הַבְּרָכָה אֲשֶׁר**תִּשְׁמְעוּ**אֶל מִצְו‍ֹת ה' אֱ־לֹהֵיכֶם אֲשֶׁר אָנֹכִי מְצַוֶּה אֶתְכֶם הַיּוֹם, וְהַקְּלָלָה אִם **לֹא תִשְׁמְעוּ**אֶל מִצְו‍ֹת ה' אֱ־לֹהֵיכֶם וְסַרְתֶּם מִן הַדֶּרֶךְ אֲשֶׁר אָנֹכִי מְצַוֶּה אֶתְכֶם הַיּוֹם... (דברים יא, כו–כח).
+רְאֵה, אָנֹכִי נֹתֵן לִפְנֵיכֶם הַיּוֹם בְּרָכָה וּקְלָלָה. אֶת הַבְּרָכָה אֲשֶׁר **תִּשְׁמְעוּ** אֶל מִצְו‍ֹת ה' אֱ־לֹהֵיכֶם אֲשֶׁר אָנֹכִי מְצַוֶּה אֶתְכֶם הַיּוֹם, וְהַקְּלָלָה אִם **לֹא תִשְׁמְעוּ** אֶל מִצְו‍ֹת ה' אֱ־לֹהֵיכֶם וְסַרְתֶּם מִן הַדֶּרֶךְ אֲשֶׁר אָנֹכִי מְצַוֶּה אֶתְכֶם הַיּוֹם... (דברים יא, כו–כח).
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 9; The Jewish Conversation 33
@@ -25648,7 +25648,7 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/35](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/35)
 
 
-**היהדות היא דת של הקשבה, לא של ראייה**. עניין זה הוא לב הדרמה של חטא אדם וחוה בגן עדן — הוא, ולא היצר המיני ולא שום הסבר דמיוני אחר שהודבק לפרשה הזאת. חוה **רואה**: "וַתֵּרֶא הָאִשָּׁה כִּי טוֹב הָעֵץ לְמַאֲכָל וְכִי תַאֲוָה הוּא**לָעֵינַיִם** וְנֶחְמָד הָעֵץ לְהַשְׂכִּיל" (בראשית ג, ו). אך לא חוה ולא אדם לא הקשיבו למצווה שלא לאכול מעץ הגן, ולא נשמעו לה. סיפור החטא הראשון הוא סיפור על מתח בין תרבות של ראייה לתרבות של שמיעה ודיבור.
+**היהדות היא דת של הקשבה, לא של ראייה**. עניין זה הוא לב הדרמה של חטא אדם וחוה בגן עדן — הוא, ולא היצר המיני ולא שום הסבר דמיוני אחר שהודבק לפרשה הזאת. חוה **רואה**: "וַתֵּרֶא הָאִשָּׁה כִּי טוֹב הָעֵץ לְמַאֲכָל וְכִי תַאֲוָה הוּא **לָעֵינַיִם** וְנֶחְמָד הָעֵץ לְהַשְׂכִּיל" (בראשית ג, ו). אך לא חוה ולא אדם לא הקשיבו למצווה שלא לאכול מעץ הגן, ולא נשמעו לה. סיפור החטא הראשון הוא סיפור על מתח בין תרבות של ראייה לתרבות של שמיעה ודיבור.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 9; The Jewish Conversation 36
@@ -25776,7 +25776,7 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/50](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/50)
 
 
-7. **מחלוקת למען האמת ולשם שמיים**
+7. **מחלוקת למען האמת ולשם שמיים** 
 חז"ל יישמו תפיסה זו גם על עצמם, וטבעו את המונח "מחלוקת לשם שמיים". כך ניסחו זאת בפרקי אבות:
 
 
@@ -26238,7 +26238,7 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/10%3B%20Torah%20and%20Wisdom%3B%20Judaism%20and%20the%20World/r/16](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/10%3B%20Torah%20and%20Wisdom%3B%20Judaism%20and%20the%20World/r/16)
 
 
-**מהאוניברסלי לפרטיקולרי**
+**מהאוניברסלי לפרטיקולרי** 
 כבר הערנו כי מבנהו הסיפורי של התנ"ך חריג ורב־משמעות. נושאו העיקרי של סיפור המקרא כמכלול הוא עם ישראל, צאצאי אברהם ושרה. ובכל זאת התורה מתחילה לא באברהם, אלא בארכיטיפים האוניברסליים של האנושות. אנו פוגשים תחילה את אדם וחוה, את קין והבל, את נח והמבול, את מגדל בבל ובוניו. אף לא אחד מאלה עברי, ישראלי או יהודי. הם אנו, בגרעין האוניברסלי שבנו: פיתוי וחטא, יריבות אחים ואלימות, היבריס והרצון להיות כאלוהים. רק אחרי המבוא הזה מצמצמת התורה את שדה הראייה ומתמקדת באדם אחד, במשפחה אחת, ולבסוף באומה אחת ובייעודה הייחודי.
 
 
@@ -26407,7 +26407,7 @@ footnotes:
 
 
 **בריאה, התגלות, גאולה**
-הדברים יתבהרו ביתר דיוק אם ניעזר בממדים השונים של אמונת ישראל. הרמב"ם ניסח שלושה־עשר עיקרי אמונה. רבי שמעון בן צמח דוראן העמיד אותם על שלושה, ופרנץ רוזנצווייג ניסח אותם במונחים מודרניים: בריאה, התגלות וגאולה.¹⁰ ציירו בדעתכם משולש ששלושת קודקודיו הם אלוהים, אדם, עולם. הצלע המחברת אלוהים ועולם היא הבריאה: **מלאכתו** של אלוהים. הצלע המחברת אלוהים ואדם היא התגלות: **דברו**של אלוהים. כאשר ההתגלות פועלת על הבריאה, כלומר דבר ה' מוּחל על מלאכת ה', התוצאה היא גאולה.
+הדברים יתבהרו ביתר דיוק אם ניעזר בממדים השונים של אמונת ישראל. הרמב"ם ניסח שלושה־עשר עיקרי אמונה. רבי שמעון בן צמח דוראן העמיד אותם על שלושה, ופרנץ רוזנצווייג ניסח אותם במונחים מודרניים: בריאה, התגלות וגאולה.¹⁰ ציירו בדעתכם משולש ששלושת קודקודיו הם אלוהים, אדם, עולם. הצלע המחברת אלוהים ועולם היא הבריאה: **מלאכתו** של אלוהים. הצלע המחברת אלוהים ואדם היא התגלות: **דברו** של אלוהים. כאשר ההתגלות פועלת על הבריאה, כלומר דבר ה' מוּחל על מלאכת ה', התוצאה היא גאולה.
 
 footnotes:
 ¹⁰ ראו מנחם קלנר, תורת העיקרים בפילוסופיה היהודית בימי הביניים, ירושלים: ספריית אלינר, תשנ"א; פראנץ רוזנצווייג, כוכב הגאולה, מגרמנית: יהושע עמיר, ירושלים: מוסד ביאליק ומכון ליאו בק, תש"ל.
@@ -26930,7 +26930,7 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/11%3B%20Future%20Tense%3B%20The%20Voice%20of%20Hope%20in%20the%20Conversation%20of%20Humankind/r/10](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/11%3B%20Future%20Tense%3B%20The%20Voice%20of%20Hope%20in%20the%20Conversation%20of%20Humankind/r/10)
 
 
-פירושו של משפט זה הוא שאי אפשר לצפות את מעשיו של ה' ואי אפשר לשלוט בו. הוא אינו נכנס לקטגוריות ואינו נודע מראש. הוא אומר למשה, "אינך יכול לדעת איך אופיע **עד**שאופיע; אינך יכול לדעת איך אפעל **עד**שאפעל. החן והחנינה שלי, הרחמים שלי, ההתערבויות האסטרטגיות שלי בהיסטוריה, אינם יכולים להישלט או להיצפות. אני אהיה מה, מתי ואיך שאבחר להיות. אני אלוהי העתיד שאינו ידוע משורש יסודו. אל ההפתעות. אתם תכירוני כשתראוני, לא קודם לכן".
+פירושו של משפט זה הוא שאי אפשר לצפות את מעשיו של ה' ואי אפשר לשלוט בו. הוא אינו נכנס לקטגוריות ואינו נודע מראש. הוא אומר למשה, "אינך יכול לדעת איך אופיע **עד** שאופיע; אינך יכול לדעת איך אפעל **עד** שאפעל. החן והחנינה שלי, הרחמים שלי, ההתערבויות האסטרטגיות שלי בהיסטוריה, אינם יכולים להישלט או להיצפות. אני אהיה מה, מתי ואיך שאבחר להיות. אני אלוהי העתיד שאינו ידוע משורש יסודו. אל ההפתעות. אתם תכירוני כשתראוני, לא קודם לכן".
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 11; Future Tense; The Voice of Hope in the Conversation of Humankind 11
@@ -26938,7 +26938,7 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/11%3B%20Future%20Tense%3B%20The%20Voice%20of%20Hope%20in%20the%20Conversation%20of%20Humankind/r/11](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/11%3B%20Future%20Tense%3B%20The%20Voice%20of%20Hope%20in%20the%20Conversation%20of%20Humankind/r/11)
 
 
-כמובן, מבחינה מסוימת העתיד קשור לעבר. אלוהים שומר את הבטחתו. זהו יסוד מוסד באמונת ישראל. אבל עצם העובדה הזאת חושפת את ההבדל בין **חיזוי**ל**נאמנות**. עצמים נופלים, גז מתפשט, חלקיקים מתרכבים: הדברים הללו ניתנים לחיזוי. אבל בני אדם ממלאים הבטחות בבחירה חופשית מפני שהם נאמנים. את ההבדל הזה אלוהים אינו נלאה לחזור וללמד את משה ואת הנביאים.
+כמובן, מבחינה מסוימת העתיד קשור לעבר. אלוהים שומר את הבטחתו. זהו יסוד מוסד באמונת ישראל. אבל עצם העובדה הזאת חושפת את ההבדל בין **חיזוי** ל**נאמנות**. עצמים נופלים, גז מתפשט, חלקיקים מתרכבים: הדברים הללו ניתנים לחיזוי. אבל בני אדם ממלאים הבטחות בבחירה חופשית מפני שהם נאמנים. את ההבדל הזה אלוהים אינו נלאה לחזור וללמד את משה ואת הנביאים.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 11; Future Tense; The Voice of Hope in the Conversation of Humankind 12
@@ -27759,7 +27759,7 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/Epilogue/r/26](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/Epilogue/r/26)
 
 
-וזו הבחירה הנצחית, הניצבת בפני הדור הזה כשם שניצבה לפני כל דור ודור: ניטשה או אברהם? אל־קאעידה או ישעיהו? **מי יגבר, הרצון לכוח או הרצון לחיים?**זהו קרב שהיהודים, בדרכים מוזרות, מצאו בו תדיר את עצמם בקו החזית. כזה הוא יהיה גם במאה העשרים ואחת.
+וזו הבחירה הנצחית, הניצבת בפני הדור הזה כשם שניצבה לפני כל דור ודור: ניטשה או אברהם? אל־קאעידה או ישעיהו? **מי יגבר, הרצון לכוח או הרצון לחיים?** זהו קרב שהיהודים, בדרכים מוזרות, מצאו בו תדיר את עצמם בקו החזית. כזה הוא יהיה גם במאה העשרים ואחת.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, Epilogue 27
@@ -28551,7 +28551,7 @@ footnotes:
 [https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/INTRODUCTION%20Cultural%20Climate%20Change/r/51](https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/INTRODUCTION%20Cultural%20Climate%20Change/r/51)
 
 
-עוד דוגמה מהעת האחרונה, שכמעט אין מבחינים בה, היא מיקור־החוץ של **הזיכרון**. כוח זיכרונם של הטלפונים החכמים והמחשבים הניידים גדל והולך — אך באותה שעה כוח הזיכרון שלנו ושל ילדינו מתכווץ. למה לטרוח לזכור משהו אם אפשר לחפש אותו בגוגל או בוויקיפדיה ולמצוא בשבריר שנייה? אלא שיש כאן בלבול בין**היסטוריה** ל**זיכרון**, שאינם היינו הך כלל. ההיסטוריה היא תשובה לשאלה מה קרה; הזיכרון הוא תשובה לשאלה מי אני. ההיסטוריה כוללת עובדות; הזיכרון — זהוּת. ההיסטוריה עוסקת במה שקרה לאחרים, לא־לי. הזיכרון הוא הסיפור שלי, העבר שעשה אותי למי שאני, המורשת שאני הוא השומר שלה אשר יעבירנה לדורות הבאים. בלי זיכרון אין זהות, ובלי זהות אנו רק אבק על קליפתו של האין־סוף.
+עוד דוגמה מהעת האחרונה, שכמעט אין מבחינים בה, היא מיקור־החוץ של **הזיכרון**. כוח זיכרונם של הטלפונים החכמים והמחשבים הניידים גדל והולך — אך באותה שעה כוח הזיכרון שלנו ושל ילדינו מתכווץ. למה לטרוח לזכור משהו אם אפשר לחפש אותו בגוגל או בוויקיפדיה ולמצוא בשבריר שנייה? אלא שיש כאן בלבול בין **היסטוריה** ל**זיכרון**, שאינם היינו הך כלל. ההיסטוריה היא תשובה לשאלה מה קרה; הזיכרון הוא תשובה לשאלה מי אני. ההיסטוריה כוללת עובדות; הזיכרון — זהוּת. ההיסטוריה עוסקת במה שקרה לאחרים, לא־לי. הזיכרון הוא הסיפור שלי, העבר שעשה אותי למי שאני, המורשת שאני הוא השומר שלה אשר יעבירנה לדורות הבאים. בלי זיכרון אין זהות, ובלי זהות אנו רק אבק על קליפתו של האין־סוף.
 
 
 ###### Morality; Restoring the Common Good in Divided Times, INTRODUCTION Cultural Climate Change 52
@@ -31244,7 +31244,7 @@ footnotes:
 [https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20TWO%20Consequences%3B%20The%20Market%20and%20the%20State,_7%3B%20Consuming%20Happiness/r/21](https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20TWO%20Consequences%3B%20The%20Market%20and%20the%20State,_7%3B%20Consuming%20Happiness/r/21)
 
 
-יש ערכים רבים שהשוק מכרסם בהם. קחו למשל את הנאמנות. נאמנות פירושה קיום המחויבות שלנו לאדם או לעניין בזמנים קשים כבזמנים נוחים. נאמנות פירושה **לא**לערוך כל הזמן השוואות בחיפוש אחר המותג החדש, המוצר המשופר או העסקה המושלמת. אך אלו הן ההשוואות שהשוק מעודד אותנו לערוך. הוא מפחת את ערך הנאמנות; בעצם, הוא מגחיך אותה. אלא שמערכות יחסים בנות קיימא, והנישואים בפרט, תלויות בנאמנות. אין אנו אטומים חופשיים המשייטים באוקיינוס של אפשרויות. יש לנו זיקות — למשפחתנו, לחברינו, לעמיתינו, לשכנינו. ההון החברתי, בכל מעגליו, עשוי מנאמנויות. בלעדיהן, כל עולמנו האישי מאבד את עושרו ואת מרקמו.
+יש ערכים רבים שהשוק מכרסם בהם. קחו למשל את הנאמנות. נאמנות פירושה קיום המחויבות שלנו לאדם או לעניין בזמנים קשים כבזמנים נוחים. נאמנות פירושה **לא** לערוך כל הזמן השוואות בחיפוש אחר המותג החדש, המוצר המשופר או העסקה המושלמת. אך אלו הן ההשוואות שהשוק מעודד אותנו לערוך. הוא מפחת את ערך הנאמנות; בעצם, הוא מגחיך אותה. אלא שמערכות יחסים בנות קיימא, והנישואים בפרט, תלויות בנאמנות. אין אנו אטומים חופשיים המשייטים באוקיינוס של אפשרויות. יש לנו זיקות — למשפחתנו, לחברינו, לעמיתינו, לשכנינו. ההון החברתי, בכל מעגליו, עשוי מנאמנויות. בלעדיהן, כל עולמנו האישי מאבד את עושרו ואת מרקמו.
 
 
 ###### Morality; Restoring the Common Good in Divided Times, PART TWO Consequences; The Market and the State, 7; Consuming Happiness 22
@@ -31573,7 +31573,7 @@ footnotes:
 [https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20TWO%20Consequences%3B%20The%20Market%20and%20the%20State,_8%3B%20Democracy%20in%20Danger/r/7](https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20TWO%20Consequences%3B%20The%20Market%20and%20the%20State,_8%3B%20Democracy%20in%20Danger/r/7)
 
 
-אפשר להבין למה. הופעת האינטרנט, התקשורת הגלובלית המיידית, הטלפונים החכמים והמדיה החברתית שחררה מערבולת של כוחות המשנה את העולם בעוצמה נדירה בהיסטוריה. ההשוואה המתבקשת ביותר היא־להמצאת הדפוס באמצע המאה ה־15. התפרצויות כאלו של חדשנות עלולות למוטט סדרים פוליטיים. עצם מהותו של הכוח הפוליטי משתנה: הוא נעשה דיפוזי הרבה יותר.⁴ המוסדות הדמוקרטיים שירשנו נוצרו על פי צרכיו של עידן אחר, בעל קצב שינוי איטי יותר. הטכנולוגיה מתקדמת במהירות, ואילו ההליך הדמוקרטי איטי. הבעיות הכלכליות, החברתיות והסביבתיות שאנו מתמודדים איתן כיום הן גלובליות, אך המבנים הפוליטיים היעילים שלנו הם לכל היותר מדינתיים. בנסיבות כאלו, צריכים היינו להתפלא אם המבנים הדמוקרטיים שלנו **לא**היו מזדעזעים.
+אפשר להבין למה. הופעת האינטרנט, התקשורת הגלובלית המיידית, הטלפונים החכמים והמדיה החברתית שחררה מערבולת של כוחות המשנה את העולם בעוצמה נדירה בהיסטוריה. ההשוואה המתבקשת ביותר היא־להמצאת הדפוס באמצע המאה ה־15. התפרצויות כאלו של חדשנות עלולות למוטט סדרים פוליטיים. עצם מהותו של הכוח הפוליטי משתנה: הוא נעשה דיפוזי הרבה יותר.⁴ המוסדות הדמוקרטיים שירשנו נוצרו על פי צרכיו של עידן אחר, בעל קצב שינוי איטי יותר. הטכנולוגיה מתקדמת במהירות, ואילו ההליך הדמוקרטי איטי. הבעיות הכלכליות, החברתיות והסביבתיות שאנו מתמודדים איתן כיום הן גלובליות, אך המבנים הפוליטיים היעילים שלנו הם לכל היותר מדינתיים. בנסיבות כאלו, צריכים היינו להתפלא אם המבנים הדמוקרטיים שלנו **לא** היו מזדעזעים.
 
 footnotes:
 ⁴ ראו Moses Naim, The End of Power, Basic Books, 2013.
@@ -31908,7 +31908,7 @@ footnotes:
 [https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20TWO%20Consequences%3B%20The%20Market%20and%20the%20State,_9%3B%20Identity%20Politics/r/10](https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20TWO%20Consequences%3B%20The%20Market%20and%20the%20State,_9%3B%20Identity%20Politics/r/10)
 
 
-נזכור נא כי מכל צורותיה של הזהות, העמוקה והעיקשת ביותר הייתה, לאורך ההיסטוריה, הזהות הדתית. כאשר אמונה אחת רווחת באומה כולה, היא מלכדת את בניה יחדיו. מכאן טיבו הטראומטי של המאבק בין זרמי הנצרות במערב לאחר הרפורמציה. כל עוד התנהלו המלחמות **בין**אומות או אימפריות, כבמסעי הצלב למשל, הזהות נטתה להתחזק, לא־להיחלש. אף פעם איננו אלטרואיסטים כפי שהננו בצאתנו למלחמה בשם הקבוצה שלנו: האומה, האימפריה, האמונה. בלהט הקרב יש הקרבה והתמסרות גמורה לכלל. אחריו, גאווה שוררת בקרב המנצחים, ואילו המפסידים מנסים יחד להתאושש. כך או כך, בעת עימות הגבולות ברורים. זה ״אנחנו״ מול ״הם״. לעומת זאת, כאשר המלחמה אוכלת בעם פנימה, כאשר מִקטע אחד ממה שהיה לא מכבר ״אנחנו״ נעשה ל״הם״ חדש, מתחוללת טראומה. כך קרה בקֶרב הנצרות המערבית אחר הרפורמציה, כאשר בתוך תחומי האמונה הנוצרית, ובתוך כל עם ועם, התגלע הקרע בין הקתולים לפרוטסטנטים. על רקע הקרע הזה, במאמץ לאחותו, גמרו אומר הוגי הנאורות **לבטל את הזהות ולהמירה באוניברסליות**.
+נזכור נא כי מכל צורותיה של הזהות, העמוקה והעיקשת ביותר הייתה, לאורך ההיסטוריה, הזהות הדתית. כאשר אמונה אחת רווחת באומה כולה, היא מלכדת את בניה יחדיו. מכאן טיבו הטראומטי של המאבק בין זרמי הנצרות במערב לאחר הרפורמציה. כל עוד התנהלו המלחמות **בין** אומות או אימפריות, כבמסעי הצלב למשל, הזהות נטתה להתחזק, לא־להיחלש. אף פעם איננו אלטרואיסטים כפי שהננו בצאתנו למלחמה בשם הקבוצה שלנו: האומה, האימפריה, האמונה. בלהט הקרב יש הקרבה והתמסרות גמורה לכלל. אחריו, גאווה שוררת בקרב המנצחים, ואילו המפסידים מנסים יחד להתאושש. כך או כך, בעת עימות הגבולות ברורים. זה ״אנחנו״ מול ״הם״. לעומת זאת, כאשר המלחמה אוכלת בעם פנימה, כאשר מִקטע אחד ממה שהיה לא מכבר ״אנחנו״ נעשה ל״הם״ חדש, מתחוללת טראומה. כך קרה בקֶרב הנצרות המערבית אחר הרפורמציה, כאשר בתוך תחומי האמונה הנוצרית, ובתוך כל עם ועם, התגלע הקרע בין הקתולים לפרוטסטנטים. על רקע הקרע הזה, במאמץ לאחותו, גמרו אומר הוגי הנאורות **לבטל את הזהות ולהמירה באוניברסליות**.
 
 
 ###### Morality; Restoring the Common Good in Divided Times, PART TWO Consequences; The Market and the State, 9; Identity Politics 11
@@ -32334,7 +32334,7 @@ footnotes:
 [https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20TWO%20Consequences%3B%20The%20Market%20and%20the%20State,_10%3B%20Time%20and%20Consequence/r/19](https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20TWO%20Consequences%3B%20The%20Market%20and%20the%20State,_10%3B%20Time%20and%20Consequence/r/19)
 
 
-יש לזאת גם השלכות מוסריות. העיקרון המוסרי הידוע ביותר והמצוטט ביותר בתקופה המודרנית הוא אולי עקרון התועלתנות של ג׳רמי בנתם: פעל כדי להפיק את התוצאות הטובות ביותר: את מרב האושר למרב האנשים. אך עיקרון זה שנוי במחלוקת, והוא עורר שאלות רבות. האם כל צורות האושר נחשבות באותה מידה? האפשר לכמת את האושר? איך מאזנים בין אושרו של רוב לזכויותיו של מיעוט? ועוד ועוד. אבל אחת השאלות היסודיות ביותר היא זו שמעלה הבדיחה שלנו: שאלת הזמן. **לכמה זמן**אנחנו אחראים לתוצאות המעשים שלנו? האם רק לתוצאות המיידיות, או גם לאלו הרחוקות? האם רק לאלו שהתכוונו להן, או גם לתוצאות בלתי־מכוונות? האם רק לאלו שיכולנו לחזות, או לכולן?
+יש לזאת גם השלכות מוסריות. העיקרון המוסרי הידוע ביותר והמצוטט ביותר בתקופה המודרנית הוא אולי עקרון התועלתנות של ג׳רמי בנתם: פעל כדי להפיק את התוצאות הטובות ביותר: את מרב האושר למרב האנשים. אך עיקרון זה שנוי במחלוקת, והוא עורר שאלות רבות. האם כל צורות האושר נחשבות באותה מידה? האפשר לכמת את האושר? איך מאזנים בין אושרו של רוב לזכויותיו של מיעוט? ועוד ועוד. אבל אחת השאלות היסודיות ביותר היא זו שמעלה הבדיחה שלנו: שאלת הזמן. **לכמה זמן** אנחנו אחראים לתוצאות המעשים שלנו? האם רק לתוצאות המיידיות, או גם לאלו הרחוקות? האם רק לאלו שהתכוונו להן, או גם לתוצאות בלתי־מכוונות? האם רק לאלו שיכולנו לחזות, או לכולן?
 
 
 ###### Morality; Restoring the Common Good in Divided Times, PART TWO Consequences; The Market and the State, 10; Time and Consequence 20
@@ -32989,7 +32989,7 @@ footnotes:
 [https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20THREE%20Can%20We%20Still%20Reason%20Together%3F,_11%3B%20Post%20Truth/r/28](https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20THREE%20Can%20We%20Still%20Reason%20Together%3F,_11%3B%20Post%20Truth/r/28)
 
 
-ועל דרך זו מובילה אותנו השאלה ״למה מדע?״ חזרה אל הבעיה המוסרית: **למה בכלל מוסר**כשחיים, טבע היסטוריה הם ׳בלתי־מוסריים׳?... בכל זאת **אמונה מטפיזית**היא זו שעליה מיוסדת אמונתנו במדע — שגם אנו, אנשי ההכרה שבהווה, גם אנו חסרי האלוה ומתנגדי המטפיזיקה, גם את האש **שלנו** אנו נוטלים מאותו מוקד אשר הודלק על ידי האמונה בת אלפי השנים, אמונת הנוצרים, שהייתה גם אמונתו של אפלטון, וזה דברה: האלוהים הוא האמת והאמת אלוהית״.¹⁵
+ועל דרך זו מובילה אותנו השאלה ״למה מדע?״ חזרה אל הבעיה המוסרית: **למה בכלל מוסר** כשחיים, טבע היסטוריה הם ׳בלתי־מוסריים׳?... בכל זאת **אמונה מטפיזית** היא זו שעליה מיוסדת אמונתנו במדע — שגם אנו, אנשי ההכרה שבהווה, גם אנו חסרי האלוה ומתנגדי המטפיזיקה, גם את האש **שלנו** אנו נוטלים מאותו מוקד אשר הודלק על ידי האמונה בת אלפי השנים, אמונת הנוצרים, שהייתה גם אמונתו של אפלטון, וזה דברה: האלוהים הוא האמת והאמת אלוהית״.¹⁵
 
 footnotes:
 ¹⁵ פרידריך ניטשה, ״המדע העליז״, סעיף 344, בתוך ניטשה, הולדתה של הטרגדיה; המדע העליז, מגרמנית: ישראל אלדד, ירושלים ותל־אביב: שוקן, תשמ״ו, עמ׳ 358–360.
@@ -34557,7 +34557,7 @@ footnotes:
 [https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20THREE%20Can%20We%20Still%20Reason%20Together%3F,_16%3B%20The%20Death%20of%20Civility/r/13](https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20THREE%20Can%20We%20Still%20Reason%20Together%3F,_16%3B%20The%20Death%20of%20Civility/r/13)
 
 
-**הראשון**הוא אותה התפתחות שאנו עוקבים אחריה לאורך הספר הזה: **האינדיבידואליזם** הגובר בחברות המערביות מאז שנות השישים. מלחמות העולם חוללו תחושת יחד חזקה, שנבטה בהן והחזיקה מעמד עוד זמן מה. הרגשת האחדות לנוכח האויב חזקה כל כך, שמנהיגים לא־דמוקרטיים רבים מאדירים במתכוון רוח רפאים של איום חיצוני כדי לאחד את האוכלוסייה סביבם ולהדעיך כל התנגדות למנהיגותם. אחדות זו היא תגובה אינסטינקטיבית הטבועה באדם עוד מעידן היותנו ציידים־לקטים.
+**הראשון** הוא אותה התפתחות שאנו עוקבים אחריה לאורך הספר הזה: **האינדיבידואליזם** הגובר בחברות המערביות מאז שנות השישים. מלחמות העולם חוללו תחושת יחד חזקה, שנבטה בהן והחזיקה מעמד עוד זמן מה. הרגשת האחדות לנוכח האויב חזקה כל כך, שמנהיגים לא־דמוקרטיים רבים מאדירים במתכוון רוח רפאים של איום חיצוני כדי לאחד את האוכלוסייה סביבם ולהדעיך כל התנגדות למנהיגותם. אחדות זו היא תגובה אינסטינקטיבית הטבועה באדם עוד מעידן היותנו ציידים־לקטים.
 
 
 ###### Morality; Restoring the Common Good in Divided Times, PART THREE Can We Still Reason Together?, 16; The Death of Civility 14
@@ -34573,7 +34573,7 @@ footnotes:
 [https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20THREE%20Can%20We%20Still%20Reason%20Together%3F,_16%3B%20The%20Death%20of%20Civility/r/15](https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20THREE%20Can%20We%20Still%20Reason%20Together%3F,_16%3B%20The%20Death%20of%20Civility/r/15)
 
 
-**הגורם השני**הוא תופעת **האינטרנט** כולה. היא שינתה את מהותה של התקשורת ואת הדרך שאנו רוכשים בה מידע על העולם. עד לא מכבר, צינורות המידע העיקריים של רוב־רובם של האנשים היו העיתונים והטלוויזיה. באלו, בדרך כלל, ניתן ייצוג לקשת של דעות, ונשמרות אמות מידה עיתונאיות המבטיחות איזון ואמת בדיווחים. גם אמצעי תקשורת בעלי נטייה מפלגתית מובהקת שמרו איזו פינה לעמדות אחרות. נוסף על כך, הם סיפקו לקוראים ולצופים שלהם מידע על מאורעות שאינם בתחומי התעניינותם הישירים, וכך הרחיבו את זווית הראייה שלהם.
+**הגורם השני** הוא תופעת **האינטרנט** כולה. היא שינתה את מהותה של התקשורת ואת הדרך שאנו רוכשים בה מידע על העולם. עד לא מכבר, צינורות המידע העיקריים של רוב־רובם של האנשים היו העיתונים והטלוויזיה. באלו, בדרך כלל, ניתן ייצוג לקשת של דעות, ונשמרות אמות מידה עיתונאיות המבטיחות איזון ואמת בדיווחים. גם אמצעי תקשורת בעלי נטייה מפלגתית מובהקת שמרו איזו פינה לעמדות אחרות. נוסף על כך, הם סיפקו לקוראים ולצופים שלהם מידע על מאורעות שאינם בתחומי התעניינותם הישירים, וכך הרחיבו את זווית הראייה שלהם.
 
 
 ###### Morality; Restoring the Common Good in Divided Times, PART THREE Can We Still Reason Together?, 16; The Death of Civility 16
@@ -34720,7 +34720,7 @@ footnotes:
 [https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20THREE%20Can%20We%20Still%20Reason%20Together%3F,_16%3B%20The%20Death%20of%20Civility/r/32](https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20THREE%20Can%20We%20Still%20Reason%20Together%3F,_16%3B%20The%20Death%20of%20Civility/r/32)
 
 
-**הראשון**הוא אותה פסקה מופלאה בספר בראשית שבה ה׳‏ מגלה לאברהם מה הוא עומד לעשות לסדום ועמורה:
+**הראשון** הוא אותה פסקה מופלאה בספר בראשית שבה ה׳‏ מגלה לאברהם מה הוא עומד לעשות לסדום ועמורה:
 
 
 ###### Morality; Restoring the Common Good in Divided Times, PART THREE Can We Still Reason Together?, 16; The Death of Civility 33
@@ -34760,7 +34760,7 @@ footnotes:
 [https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20THREE%20Can%20We%20Still%20Reason%20Together%3F,_16%3B%20The%20Death%20of%20Civility/r/37](https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20THREE%20Can%20We%20Still%20Reason%20Together%3F,_16%3B%20The%20Death%20of%20Civility/r/37)
 
 
-הדבר **השני**הוא מדרש רדיקלי לא פחות, על ויכוח שהתקיים בתודעתו של א־לוהים לפני שברא את האדם:
+הדבר **השני** הוא מדרש רדיקלי לא פחות, על ויכוח שהתקיים בתודעתו של א־לוהים לפני שברא את האדם:
 
 
 ###### Morality; Restoring the Common Good in Divided Times, PART THREE Can We Still Reason Together?, 16; The Death of Civility 38
@@ -36400,7 +36400,7 @@ footnotes:
 [https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20FOUR%20Being%20Human,_20%3B%20Which%20Morality%3F/r/35](https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20FOUR%20Being%20Human,_20%3B%20Which%20Morality%3F/r/35)
 
 
-מאלפים במיוחד, בהקשר זה, ההבדלים בין ה**רגשות**שאנשים חווים כשהם עושים את הרע. אנשים מוכווני מסורת מרגישים **בושה**. אנשים מוכווני פנים מרגישים **אשמה**. ואילו אנשים מוכווני זולת מרגישים **חרדה**. ידוע שמשתמשים כבדים של הרשתות החברתיות נוטים לחוות חרדה. דוח של ׳מכון ברקלי לעתיד הצעירים האמריקנים׳‏ משנת 2019 מלמד ששיעור הסובלים מהפרעות חרדה בקרב הסטודנטים באוניברסיטאות הוכפל מאז שנת 2008, מ־10 אחוזים ל־20. הדוח מייחס זאת לעלייה בזמן השימוש במכשירים דיגיטליים, וברשתות החברתיות בפרט, וכן ללחץ כספי. בין היתר נמצא כי אצל סטודנטים המבלים יותר מעשרים שעות פנאי בשבוע עם מכשירים דיגיטליים, שיעור הלוקים בחרדה גבוה ב־53 אחוז מזה שאצל צעירים המקדישים לכך חמש שעות ומטה.¹¹
+מאלפים במיוחד, בהקשר זה, ההבדלים בין ה**רגשות** שאנשים חווים כשהם עושים את הרע. אנשים מוכווני מסורת מרגישים **בושה**. אנשים מוכווני פנים מרגישים **אשמה**. ואילו אנשים מוכווני זולת מרגישים **חרדה**. ידוע שמשתמשים כבדים של הרשתות החברתיות נוטים לחוות חרדה. דוח של ׳מכון ברקלי לעתיד הצעירים האמריקנים׳‏ משנת 2019 מלמד ששיעור הסובלים מהפרעות חרדה בקרב הסטודנטים באוניברסיטאות הוכפל מאז שנת 2008, מ־10 אחוזים ל־20. הדוח מייחס זאת לעלייה בזמן השימוש במכשירים דיגיטליים, וברשתות החברתיות בפרט, וכן ללחץ כספי. בין היתר נמצא כי אצל סטודנטים המבלים יותר מעשרים שעות פנאי בשבוע עם מכשירים דיגיטליים, שיעור הלוקים בחרדה גבוה ב־53 אחוז מזה שאצל צעירים המקדישים לכך חמש שעות ומטה.¹¹
 
 footnotes:
 ¹¹ Berkeley Institute for the Future of Young Americans, 18 April 2019.
@@ -36608,7 +36608,7 @@ footnotes:
 [https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20FOUR%20Being%20Human,_21%3B%20Religion/r/14](https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20FOUR%20Being%20Human,_21%3B%20Religion/r/14)
 
 
-על מנת שתופענה ציוויליזציות מורכבות צריכה הייתה להיפתר בעיה יסודית זו: איך מארגנים שיתוף פעולה ומכוננים יחסי אמון בהיקף נרחב. ההדדיות יפה לקבוצות קטנות שכולם מכירים בהן את כולם, לא־להתאגדויות גדולות יותר. הקושי צץ כאשר, עם התפתחות החקלאות, התאפשרה התיישבות של אוכלוסיות גדולות בסמיכות מקום. היווצרות הערים הראשונות הביאה בכנפיה את השאלה: **איך בונים אמון בין זרים?**זו הייתה עת הולדתן של הדתות הגדולות הראשונות; לא הולדתן הרוחנית, שאולי הייתה דורות רבים קודם לכן, אלא הולדתן של מערכות דתיות משוכללות ומלאות, עם כוהנים, מקדשים, מיתוסים, פולחנים, וקידושם של מקומות, זמנים ואנשים (כתבתי על כך ביתר הרחבה בספרי ׳השותפות הגדולה׳).¹² הולדת הדת, במובנה זה, הייתה הולדת הציוויליזציה.
+על מנת שתופענה ציוויליזציות מורכבות צריכה הייתה להיפתר בעיה יסודית זו: איך מארגנים שיתוף פעולה ומכוננים יחסי אמון בהיקף נרחב. ההדדיות יפה לקבוצות קטנות שכולם מכירים בהן את כולם, לא־להתאגדויות גדולות יותר. הקושי צץ כאשר, עם התפתחות החקלאות, התאפשרה התיישבות של אוכלוסיות גדולות בסמיכות מקום. היווצרות הערים הראשונות הביאה בכנפיה את השאלה: **איך בונים אמון בין זרים?** זו הייתה עת הולדתן של הדתות הגדולות הראשונות; לא הולדתן הרוחנית, שאולי הייתה דורות רבים קודם לכן, אלא הולדתן של מערכות דתיות משוכללות ומלאות, עם כוהנים, מקדשים, מיתוסים, פולחנים, וקידושם של מקומות, זמנים ואנשים (כתבתי על כך ביתר הרחבה בספרי ׳השותפות הגדולה׳).¹² הולדת הדת, במובנה זה, הייתה הולדת הציוויליזציה.
 
 footnotes:
 ¹² יונתן זקס, השותפות הגדולה: הדת, המדע והחיפוש אחר משמעות, מאנגלית: צור ארליך, ירושלים: מגיד, 2013.
@@ -36630,7 +36630,7 @@ footnotes:
 [https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20FOUR%20Being%20Human,_21%3B%20Religion/r/16](https://torahapp.org/share/book/Morality%3B%20Restoring%20the%20Common%20Good%20in%20Divided%20Times/s/PART%20FOUR%20Being%20Human,_21%3B%20Religion/r/16)
 
 
-המתבונן בתולדות הדת ייווכח כי ככל שחברות נעשות גדולות ומורכבות יותר, יש להן מערכת משוכללת יותר של טקסים דתיים, כוהני דת, בנייה מונומנטלית וארגון הזמן סביב ימים מקודשים. הזיקה בין הדת והמוסר ניכרת לעין יותר ויותר. בניסוחו של הפסיכולוג וחוקר תולדות הדת אָרָה נוֹרֶנזיאן בספרו ׳אלים גדולים׳: ״הדתות הפרו־חברתיות — אלו אשר מאמינות באלים גדולים הצופים בבני האדם, מתערבים בחייהם ודורשים מהם הפגנות־נאמנות שקשה לזייפן — זירזו את היווצרותו של שיתוף הפעולה בקבוצות גדולות של זרים שאינם מכירים זה את זה״.**¹⁴**הדת יצרה את התנאים הדרושים להתרקמות אמון בין זרים, ועל ידי כך אפשרה לבני האדם להיעשות למין היחיד בעולם שהתפתח מקבוצות קטנות ומלוכדות מאוד לחברות גדולות ומאורגנות.
+המתבונן בתולדות הדת ייווכח כי ככל שחברות נעשות גדולות ומורכבות יותר, יש להן מערכת משוכללת יותר של טקסים דתיים, כוהני דת, בנייה מונומנטלית וארגון הזמן סביב ימים מקודשים. הזיקה בין הדת והמוסר ניכרת לעין יותר ויותר. בניסוחו של הפסיכולוג וחוקר תולדות הדת אָרָה נוֹרֶנזיאן בספרו ׳אלים גדולים׳: ״הדתות הפרו־חברתיות — אלו אשר מאמינות באלים גדולים הצופים בבני האדם, מתערבים בחייהם ודורשים מהם הפגנות־נאמנות שקשה לזייפן — זירזו את היווצרותו של שיתוף הפעולה בקבוצות גדולות של זרים שאינם מכירים זה את זה״.**¹⁴** הדת יצרה את התנאים הדרושים להתרקמות אמון בין זרים, ועל ידי כך אפשרה לבני האדם להיעשות למין היחיד בעולם שהתפתח מקבוצות קטנות ומלוכדות מאוד לחברות גדולות ומאורגנות.
 
 footnotes:
 ¹⁴ שם, עמ׳ 8.

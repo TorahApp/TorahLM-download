@@ -269,7 +269,7 @@ Version (He): Vilna Edition (Segments: 232, License: unknown)
 [https://torahapp.org/share/book/Haggahot%20Ya%27avetz%20on%20Shabbat/r/25a:1](https://torahapp.org/share/book/Haggahot%20Ya%27avetz%20on%20Shabbat/r/25a:1)
 
 
-**תוס' ד"ה כרת. שלא ימותו בעבודתן קודם נ'.**נ"ב ואחר חמשים כבר שב מצבא העבודה:
+**תוס' ד"ה כרת. שלא ימותו בעבודתן קודם נ'.** נ"ב ואחר חמשים כבר שב מצבא העבודה:
 
 
 
@@ -337,7 +337,7 @@ Version (He): Vilna Edition (Segments: 232, License: unknown)
 [https://torahapp.org/share/book/Haggahot%20Ya%27avetz%20on%20Shabbat/r/31a:1](https://torahapp.org/share/book/Haggahot%20Ya%27avetz%20on%20Shabbat/r/31a:1)
 
 
-**גמ' לאו עלי דידי קא סמכת כו'.**נ״ב ורמוזה תשובה זו בתורה לא תסור מן הדבר וגו' ימין ושמאל:
+**גמ' לאו עלי דידי קא סמכת כו'.** נ״ב ורמוזה תשובה זו בתורה לא תסור מן הדבר וגו' ימין ושמאל:
 
 
 
@@ -1363,7 +1363,7 @@ Version (He): Vilna Edition (Segments: 232, License: unknown)
 [https://torahapp.org/share/book/Haggahot%20Ya%27avetz%20on%20Shabbat/r/103b:2](https://torahapp.org/share/book/Haggahot%20Ya%27avetz%20on%20Shabbat/r/103b:2)
 
 
-**רש"י ד"ה כיון דאיתא בגלטורי. קלוטורס.**נ"ב נ"ל שהמלה מלשון לעז מגלטור. קורין לכתיבות מקולקלות:
+**רש"י ד"ה כיון דאיתא בגלטורי. קלוטורס.** נ"ב נ"ל שהמלה מלשון לעז מגלטור. קורין לכתיבות מקולקלות:
 
 
 

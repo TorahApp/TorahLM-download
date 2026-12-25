@@ -1708,7 +1708,7 @@ However, as known, there is a difference between the love of *HaShem*-יהו"ה 
 וכלל ההפרש הוא רק בדבר הזה בלבד, שהדביקות הוא חיות והתקשרות הנפש בחיי החיים עצמות אור אין סוף ברוך הוא שנקרא מקור חיי כל הנשמות,
 
 
-The general difference is only in this; that adhesion is the vitality and bond of the soul to the “Life of all Life,” the essence of the Limitless Light of the Unlimited One (Ohr Ein Sof), *HaShem-*יהו"ה **Himself, blessed be He, who is called “The Source of the life of all souls.”
+The general difference is only in this; that adhesion is the vitality and bond of the soul to the “Life of all Life,” the essence of the Limitless Light of the Unlimited One (Ohr Ein Sof), *HaShem-*יהו"ה Himself, blessed be He, who is called “The Source of the life of all souls.”
 
 
 ###### Kuntres HaHitpa'alut 7:13

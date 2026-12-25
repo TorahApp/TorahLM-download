@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English (Segments: 2263)
 **שִׁבְעַת יָמִים** קוֹדֶם יוֹם הַכִּפּוּרִים מַפְרִישִׁין כֹּהֵן גָּדוֹל מִבֵּיתוֹ לְלִשְׁכַּת פַּרְהֶדְרִין. וּמַתְקִינִין לוֹ כֹּהֵן אַחֵר תַּחְתָּיו שֶׁמָּא יֶאֱרַע בּוֹ פְּסוּל.
 
 
-**MISHNA:** **Seven days prior to Yom Kippur** the Sages would **remove the High Priest,** who performs the entire Yom Kippur service, **from his house to the Chamber of *Parhedrin*,** a room in the Temple designated specifically for the High Priest during that period. **And they would designate another priest in his stead** to replace him **lest a disqualification** due to impurity or another circumstance beyond his control prevent him from entering the Temple on Yom Kippur.
+**MISHNA: Seven days prior to Yom Kippur** the Sages would **remove the High Priest,** who performs the entire Yom Kippur service, **from his house to the Chamber of *Parhedrin*,** a room in the Temple designated specifically for the High Priest during that period. **And they would designate another priest in his stead** to replace him **lest a disqualification** due to impurity or another circumstance beyond his control prevent him from entering the Temple on Yom Kippur.
 
 
 ###### Yoma 2a:2
@@ -4154,7 +4154,7 @@ The Gemara raises a different problem with the practice of Rav and Rav Naḥman.
 **מַתְנִי׳** מְסָרוּהוּ זִקְנֵי בֵית דִּין לְזִקְנֵי כְהוּנָּה וְהֶעֱלוּהוּ בֵּית אַבְטִינָס, וְהִשְׁבִּיעוּהוּ, וְנִפְטְרוּ וְהָלְכוּ לָהֶם. וְאָמְרוּ לוֹ: אִישִׁי כֹּהֵן גָּדוֹל! אָנוּ שְׁלוּחֵי בֵּית דִּין, וְאַתָּה שְׁלוּחֵנוּ וּשְׁלִיחַ בֵּית דִּין. מַשְׁבִּיעִין אָנוּ עָלֶיךָ בְּמִי שֶׁשִּׁכֵּן שְׁמוֹ בַּבַּיִת הַזֶּה שֶׁלֹּא תְּשַׁנֶּה דָּבָר מִכׇּל מַה שֶּׁאָמַרְנוּ לָךְ. הוּא פּוֹרֵשׁ וּבוֹכֶה, וְהֵן פּוֹרְשִׁין וּבוֹכִין.
 
 
-**MISHNA:** **The Elders of the court** who read the order of the service of the day before the High Priest **passed him to the Elders of the priesthood, and they took him up to the House of Avtinas. And they administered him an oath and took leave** of him **and went on their way.** When they administered this oath **they said to him: My Master, High Priest. We are agents of the court, and you are our agent and the agent of the court. We administer an oath to you in** the name of **Him who housed His name in this House, that you will not change** even one **matter from all that we have said to you** with regard to the burning of the incense or any other service that you will perform when alone. After this oath, **he would leave** them **and cry, and they would leave** him **and cry** in sorrow that the oath was necessary.
+**MISHNA: The Elders of the court** who read the order of the service of the day before the High Priest **passed him to the Elders of the priesthood, and they took him up to the House of Avtinas. And they administered him an oath and took leave** of him **and went on their way.** When they administered this oath **they said to him: My Master, High Priest. We are agents of the court, and you are our agent and the agent of the court. We administer an oath to you in** the name of **Him who housed His name in this House, that you will not change** even one **matter from all that we have said to you** with regard to the burning of the incense or any other service that you will perform when alone. After this oath, **he would leave** them **and cry, and they would leave** him **and cry** in sorrow that the oath was necessary.
 
 
 ###### Yoma 18b:7
@@ -4515,7 +4515,7 @@ The Gemara relates that **the prominent** men **of Jerusalem would not sleep the
 **מַתְנִי׳** בְּכׇל יוֹם תּוֹרְמִין אֶת הַמִּזְבֵּחַ בִּקְרִיאַת הַגֶּבֶר אוֹ סָמוּךְ לוֹ, בֵּין לְפָנָיו בֵּין לְאַחֲרָיו, וּבְיוֹם הַכִּפּוּרִים מֵחֲצוֹת, וּבָרְגָלִים מֵאַשְׁמוּרָה הָרִאשׁוֹנָה. וְלֹא הָיְתָה קְרִיאַת הַגֶּבֶר מַגַּעַת עַד שֶׁהָיְתָה עֲזָרָה מְלֵאָה מִיִּשְׂרָאֵל.
 
 
-**MISHNA:** **Every day** the priests **would remove** the ashes **from the altar** and place them on the east side of the ramp **at the crow of the rooster or adjacent to it, whether before it or after it,** as there was no insistence on a precise time. **And on Yom Kippur** they would remove the ashes earlier, **from midnight** onward. **And on the Festivals,** the ashes were removed even earlier, at the end of **the first watch. And the call of the rooster would not arrive** on Festivals **until the** Temple **courtyard was full with the Jewish people** who vowed to bring offerings and would fulfill their obligations on the Festivals. Those offerings were sacrificed immediately following the daily offering.
+**MISHNA: Every day** the priests **would remove** the ashes **from the altar** and place them on the east side of the ramp **at the crow of the rooster or adjacent to it, whether before it or after it,** as there was no insistence on a precise time. **And on Yom Kippur** they would remove the ashes earlier, **from midnight** onward. **And on the Festivals,** the ashes were removed even earlier, at the end of **the first watch. And the call of the rooster would not arrive** on Festivals **until the** Temple **courtyard was full with the Jewish people** who vowed to bring offerings and would fulfill their obligations on the Festivals. Those offerings were sacrificed immediately following the daily offering.
 
 
 ###### Yoma 20a:3
@@ -4526,7 +4526,7 @@ The Gemara relates that **the prominent** men **of Jerusalem would not sleep the
 **גְּמָ׳** תְּנַן הָתָם: אֵבָרִים שֶׁפָּקְעוּ מֵעַל גַּבֵּי הַמִּזְבֵּחַ, קוֹדֶם חֲצוֹת — יַחְזִיר, וּמוֹעֲלִין בָּהֶן, לְאַחַר חֲצוֹת — לֹא יַחְזִיר, וְאֵין מוֹעֲלִין בָּהֶן.
 
 
-**GEMARA:** **We learned** in a mishna **there,** in tractate *Zevaḥim*: With regard to **limbs** from offerings **that were forced off the altar** by the heat of the fire, if they fell **before midnight,** these limbs remain sacred; the priest **should return** them to the fire, and one is liable for **misuse of consecrated property** for deriving benefit **from them.** If they fell **after midnight,** the priest **should not return** them to the fire, and one is **not** liable for **misuse of consecrated property** for deriving benefit **from them;** they are considered like ashes.
+**GEMARA: We learned** in a mishna **there,** in tractate *Zevaḥim*: With regard to **limbs** from offerings **that were forced off the altar** by the heat of the fire, if they fell **before midnight,** these limbs remain sacred; the priest **should return** them to the fire, and one is liable for **misuse of consecrated property** for deriving benefit **from them.** If they fell **after midnight,** the priest **should not return** them to the fire, and one is **not** liable for **misuse of consecrated property** for deriving benefit **from them;** they are considered like ashes.
 
 
 ###### Yoma 20a:4
@@ -4958,7 +4958,7 @@ The Gemara responds: This is **not difficult: This** opinion that a wind from th
 **בָּרִאשׁוֹנָה** כׇּל מִי שֶׁרוֹצֶה לִתְרוֹם אֶת הַמִּזְבֵּחַ — תּוֹרֵם. וּבִזְמַן שֶׁהֵן מְרוּבִּין רָצִין וְעוֹלִין בַּכֶּבֶשׁ, כׇּל הַקּוֹדֵם אֶת חֲבֵירוֹ בְּאַרְבַּע אַמּוֹת — זָכָה. וְאִם הָיוּ שְׁנֵיהֶן שָׁוִין, הַמְמוּנֶּה אוֹמֵר לָהֶן: הַצְבִּיעוּ.
 
 
-**MISHNA:** **Initially,** the practice among the priests was that **whoever wishes to remove** the ashes from **the altar removes them. And when there are many** priests who wish to perform that task, the privilege to do so is determined by a race: The priests **run and ascend on the ramp** leading to the top of the altar. **Any** priest **who precedes another** and reaches within **four cubits** of the top of the altar first **is privileged** to remove the ashes. **And if both of them were equal** and neither preceded the other, **the appointed** priest says to all the priests: **Extend** your **fingers,** and a lottery was performed, as will be explained.
+**MISHNA: Initially,** the practice among the priests was that **whoever wishes to remove** the ashes from **the altar removes them. And when there are many** priests who wish to perform that task, the privilege to do so is determined by a race: The priests **run and ascend on the ramp** leading to the top of the altar. **Any** priest **who precedes another** and reaches within **four cubits** of the top of the altar first **is privileged** to remove the ashes. **And if both of them were equal** and neither preceded the other, **the appointed** priest says to all the priests: **Extend** your **fingers,** and a lottery was performed, as will be explained.
 
 
 ###### Yoma 22a:2
@@ -6087,7 +6087,7 @@ Abaye continues: **And were it to enter your mind** that the chamber **had** jus
 **מַתְנִי׳** הַפַּיִיס הַשֵּׁנִי: מִי שׁוֹחֵט, מִי זוֹרֵק, מִי מְדַשֵּׁן מִזְבֵּחַ הַפְּנִימִי, וּמִי מְדַשֵּׁן אֶת הַמְּנוֹרָה, וּמִי מַעֲלֶה אֵבָרִים לַכֶּבֶשׁ.
 
 
-**MISHNA:** **The second lottery** conducted daily among the priests determines the following: **Who slaughters** the daily morning offering, **who sprinkles** its blood, **who removes the ashes** from **the inner altar, and who removes the ashes** and burnt wicks from **the candelabrum, and who takes the limbs** of the daily offering **up to the ramp** to be burned later.
+**MISHNA: The second lottery** conducted daily among the priests determines the following: **Who slaughters** the daily morning offering, **who sprinkles** its blood, **who removes the ashes** from **the inner altar, and who removes the ashes** and burnt wicks from **the candelabrum, and who takes the limbs** of the daily offering **up to the ramp** to be burned later.
 
 
 ###### Yoma 25a:10
@@ -6120,7 +6120,7 @@ This is how the limbs were divided before taking them up to the altar: **The hea
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: כְּשֶׁהֵן מְפַיְּיסִין — לַעֲבוֹדָה אַחַת מְפַיְּיסִין, אוֹ דִילְמָא — לְכׇל עֲבוֹדָה וַעֲבוֹדָה הֵן מְפַיְּיסִין? תָּא שְׁמַע: אַרְבַּע פְּיָיסוֹת הָיוּ שָׁם. וְאִי סָלְקָא דַעְתָּךְ לְכׇל עֲבוֹדָה הֵן מְפַיְּיסִין — טוּבָא הֲווֹ! אָמַר רַב נַחְמָן בַּר יִצְחָק, הָכִי קָאָמַר: אַרְבַּע פְּעָמִים נִכְנָסִין לְהָפִיס, וּלְכׇל חֲדָא וַחֲדָא הָיוּ בַּהּ טוּבָא פְּיָיסוֹת.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: **When the priests performed the lottery, did they perform a lottery for** just **one service,** such as the slaughtering, and the other twelve tasks were divided among the priests adjacent to the chosen one; **or perhaps they performed a** separate **lottery for each and every service** of the thirteen acts listed? The Gemara answers: **Come** and **hear** a proof from that which was taught in the mishna: **There were four lotteries there. And if it were to enter your mind** that **they performed a lottery** for **each and every service** separately, **there would be many** more than four lotteries. **Rav Naḥman bar Yitzḥak said:** That is not a conclusive proof, because one could argue that **this is what** the mishna **is saying:** The priests **gathered four times for a lottery, but each** gathering involved **many lotteries** for many individual services.
+**GEMARA: A dilemma was raised before** the Sages: **When the priests performed the lottery, did they perform a lottery for** just **one service,** such as the slaughtering, and the other twelve tasks were divided among the priests adjacent to the chosen one; **or perhaps they performed a** separate **lottery for each and every service** of the thirteen acts listed? The Gemara answers: **Come** and **hear** a proof from that which was taught in the mishna: **There were four lotteries there. And if it were to enter your mind** that **they performed a lottery** for **each and every service** separately, **there would be many** more than four lotteries. **Rav Naḥman bar Yitzḥak said:** That is not a conclusive proof, because one could argue that **this is what** the mishna **is saying:** The priests **gathered four times for a lottery, but each** gathering involved **many lotteries** for many individual services.
 
 
 
@@ -6514,7 +6514,7 @@ the opinion of **that** *tanna* would be **in accordance with neither** the opin
 **גְּמָ׳** אָמַר רַבִּי אַבָּא וְאִיתֵּימָא רָמֵי בַּר חָמָא, וְאִיתֵּימָא רַבִּי יוֹחָנָן: אֵין מְנַסְּכִין מַיִם בֶּחָג אֶלָּא בְּתָמִיד שֶׁל שַׁחַר. מִמַּאי? מִדְּקָתָנֵי: וּבְשַׁבָּת שֶׁבְּתוֹךְ הֶחָג בְּיַד אֶחָד צְלוֹחִית שֶׁל מַיִם. וְאִי סָלְקָא דַּעְתָּךְ בְּתָמִיד שֶׁל בֵּין הָעַרְבַּיִם מְנַסְּכִין, בַּחוֹל נָמֵי מַשְׁכַּחַתְּ לַהּ.
 
 
-**GEMARA:** **Rabbi Abba, and some say** it was **Rami bar Ḥama, and some say** it was **Rabbi Yoḥanan, said: On the festival** of *Sukkot* **they pour the water libation only** during the sacrifice of **the daily morning offering** and not in the afternoon. **From where** is this derived? It is derived **from** the fact **that it is taught** in the mishna: **And on Shabbat that** occurs **within the festival** of *Sukkot* there is a priest **in whose hand** is a **jug of water,** bringing the number of participating priests to twelve. **And if it should enter your mind** to say that **they pour** water **during the daily afternoon offering** also, if **so, you find** that there were twelve priests on **a weekday as well,** that is, during the intermediate days of the Festival: Nine priests for the daily offering, two to carry the logs, and one to pour the water.
+**GEMARA: Rabbi Abba, and some say** it was **Rami bar Ḥama, and some say** it was **Rabbi Yoḥanan, said: On the festival** of *Sukkot* **they pour the water libation only** during the sacrifice of **the daily morning offering** and not in the afternoon. **From where** is this derived? It is derived **from** the fact **that it is taught** in the mishna: **And on Shabbat that** occurs **within the festival** of *Sukkot* there is a priest **in whose hand** is a **jug of water,** bringing the number of participating priests to twelve. **And if it should enter your mind** to say that **they pour** water **during the daily afternoon offering** also, if **so, you find** that there were twelve priests on **a weekday as well,** that is, during the intermediate days of the Festival: Nine priests for the daily offering, two to carry the logs, and one to pour the water.
 
 
 ###### Yoma 26b:5
@@ -6613,7 +6613,7 @@ The Gemara responds: **That** *baraita* is **not in accordance with** the opinio
 **מַתְנִי׳** אַיִל קָרֵב בְּאַחַד עָשָׂר: הַבָּשָׂר בַּחֲמִשָּׁה, הַקְּרָבַיִים וְהַסּוֹלֶת וְהַיַּיִן בִּשְׁנַיִם שְׁנַיִם. פַּר קָרֵב בְּעֶשְׂרִים וְאַרְבָּעָה: הָרֹאשׁ וְהָרֶגֶל, הָרֹאשׁ בְּאֶחָד וְהָרֶגֶל בִּשְׁנַיִם. הָעוֹקֶץ וְהָרֶגֶל, הָעוֹקֶץ בִּשְׁנַיִם וְהָרֶגֶל בִּשְׁנַיִם. הֶחָזֶה וְהַגֵּרָה, הֶחָזֶה בְּאֶחָד וְהַגֵּרָה בִּשְׁלֹשָׁה. שְׁתֵּי יָדַיִם בִּשְׁנַיִם, וּשְׁתֵּי דְפָנוֹת בִּשְׁנַיִם, הַקְּרָבַיִים וְהַסּוֹלֶת וְהַיַּיִן בִּשְׁלֹשָׁה שְׁלֹשָׁה.
 
 
-**MISHNA:** **A ram** that is brought for a communal burnt-offering **is sacrificed by eleven** priests. **The flesh** on the various limbs is taken **by five** priests, as in the case of the sheep of the daily offering. **The intestines, and the fine flour** of the meal-offering, **and the wine** of the libation are carried by **two** priests **each,** because the meal-offering and wine libation that accompany a ram are larger than those that accompany a sheep. **A bull** is **sacrificed by twenty-four** priests. How so? **The head and the** right **leg** are sacrificed first, but due to its size **the head** is carried **by one** priest **and the leg by two. The tail and the** left **leg** are carried as follows: **The tail** is sacrificed **by two and the leg by two. The breast and the neck** are carried as follows: **The breast** is offered **by one and the neck by three** priests. The **two forelegs** are carried **by two** priests, **and the two flanks** are carried **by two. The intestines and the fine flour and the wine** are carried **by three each,** because the meal-offering and wine libation that accompany a bull are larger than those that accompany a ram.
+**MISHNA: A ram** that is brought for a communal burnt-offering **is sacrificed by eleven** priests. **The flesh** on the various limbs is taken **by five** priests, as in the case of the sheep of the daily offering. **The intestines, and the fine flour** of the meal-offering, **and the wine** of the libation are carried by **two** priests **each,** because the meal-offering and wine libation that accompany a ram are larger than those that accompany a sheep. **A bull** is **sacrificed by twenty-four** priests. How so? **The head and the** right **leg** are sacrificed first, but due to its size **the head** is carried **by one** priest **and the leg by two. The tail and the** left **leg** are carried as follows: **The tail** is sacrificed **by two and the leg by two. The breast and the neck** are carried as follows: **The breast** is offered **by one and the neck by three** priests. The **two forelegs** are carried **by two** priests, **and the two flanks** are carried **by two. The intestines and the fine flour and the wine** are carried **by three each,** because the meal-offering and wine libation that accompany a bull are larger than those that accompany a ram.
 
 
 ###### Yoma 26b:14
@@ -7026,7 +7026,7 @@ The Gemara rejects this proof: The reason the mishna mentions slaughtering is th
 **אָמַר לָהֶם הַמְמוּנֶּה**: צְאוּ וּרְאוּ אִם הִגִּיעַ זְמַן הַשְּׁחִיטָה. אִם הִגִּיעַ, הָרוֹאֶה אוֹמֵר: ״בַּרְקַאי״. מַתְיָא בֶּן שְׁמוּאֵל אוֹמֵר: ״הֵאִיר פְּנֵי כׇּל הַמִּזְרָח עַד שֶׁבְּחֶבְרוֹן?״ וְהוּא אוֹמֵר: ״הֵן!״ וְלָמָּה הוּצְרְכוּ לְכָךְ? שֶׁפַּעַם אַחַת עָלָה מְאוֹר הַלְּבָנָה, וְדִימּוּ שֶׁהֵאִיר מִזְרָח, וְשָׁחֲטוּ אֶת הַתָּמִיד, וְהוֹצִיאוּהוּ לְבֵית הַשְּׂרֵיפָה.
 
 
-**MISHNA:** **The appointed** priest **said to** the other priests: **Go out and observe if** it is day and **the time for slaughter** has **arrived. If** the time has **arrived, the observer says: There is light [*barkai*]. Matya ben Shmuel says** that the appointed priest phrased his question differently: **Is the entire eastern sky illuminated even to Hebron? And** the observer **says: Yes. And why did they need to** ascertain whether or not it is day, which is typically evident to all? It was necessary, **as once, the light of the moon rose, and they imagined that the eastern** sky **was illuminated** with sunlight, **and they slaughtered the daily offering** before its appropriate time. The animal was later **taken out to the place** designated for **burning** and burned because it was slaughtered too early. In order to prevent similar errors in the future, the Sages instituted that they would carefully assess the situation until they were certain that it was day.
+**MISHNA: The appointed** priest **said to** the other priests: **Go out and observe if** it is day and **the time for slaughter** has **arrived. If** the time has **arrived, the observer says: There is light [*barkai*]. Matya ben Shmuel says** that the appointed priest phrased his question differently: **Is the entire eastern sky illuminated even to Hebron? And** the observer **says: Yes. And why did they need to** ascertain whether or not it is day, which is typically evident to all? It was necessary, **as once, the light of the moon rose, and they imagined that the eastern** sky **was illuminated** with sunlight, **and they slaughtered the daily offering** before its appropriate time. The animal was later **taken out to the place** designated for **burning** and burned because it was slaughtered too early. In order to prevent similar errors in the future, the Sages instituted that they would carefully assess the situation until they were certain that it was day.
 
 
 ###### Yoma 28a:11
@@ -7051,7 +7051,7 @@ After the priests announced the start of the day, **they led the High Priest dow
 **גְּמָ׳** תַּנְיָא, רַבִּי יִשְׁמָעֵאל אוֹמֵר: ״בָּרַק בַּרְקַאי״. רַבִּי עֲקִיבָא אוֹמֵר: ״עָלָה בַּרְקַאי״. נְחוּמָא בֶּן אַפְקַשְׁיוֹן אוֹמֵר: ״אַף בַּרְקַאי בְּחֶבְרוֹן״. מַתְיָא בֶּן שְׁמוּאֵל (אוֹמֵר): הַמְמוּנֶּה עַל הַפְּיָיסוֹת אוֹמֵר: ״הֵאִיר פְּנֵי כׇּל הַמִּזְרָח עַד שֶׁבְּחֶבְרוֹן״. רַבִּי יְהוּדָה בֶּן בְּתֵירָא אוֹמֵר: ״הֵאִיר פְּנֵי כׇּל הַמִּזְרָח עַד בְּחֶבְרוֹן, וְיָצְאוּ כׇּל הָעָם אִישׁ אִישׁ לִמְלַאכְתּוֹ״.
 
 
-**GEMARA:** **It was taught** in a *baraita* that the Sages disputed the precise expression that was employed in the Temple. **Rabbi Yishmael says** that the formula is: **The light flashed; Rabbi Akiva says: The light has risen,** which is brighter than a mere flash. **Naḥuma ben Apakshiyon says:** There is **even light in Hebron. Matya ben Shmuel says** that **the appointed** priest in charge of **the lotteries says: The entire eastern sky is illuminated** all the way **to Hebron. Rabbi Yehuda ben Beteira says** that this is what the appointed priest said: **The entire eastern sky is illuminated** all the way **to Hebron and the entire nation has gone out, each and every person to** engage in **his labor.**
+**GEMARA: It was taught** in a *baraita* that the Sages disputed the precise expression that was employed in the Temple. **Rabbi Yishmael says** that the formula is: **The light flashed; Rabbi Akiva says: The light has risen,** which is brighter than a mere flash. **Naḥuma ben Apakshiyon says:** There is **even light in Hebron. Matya ben Shmuel says** that **the appointed** priest in charge of **the lotteries says: The entire eastern sky is illuminated** all the way **to Hebron. Rabbi Yehuda ben Beteira says** that this is what the appointed priest said: **The entire eastern sky is illuminated** all the way **to Hebron and the entire nation has gone out, each and every person to** engage in **his labor.**
 
 
 ###### Yoma 28b:2
@@ -7470,7 +7470,7 @@ The Gemara proceeds to discuss a related topic. **The Sages taught a *halakha* w
 **מַתְנִי׳** אֵין אָדָם נִכְנָס לָעֲזָרָה לַעֲבוֹדָה אֲפִילּוּ טָהוֹר עַד שֶׁיִּטְבּוֹל. חָמֵשׁ טְבִילוֹת וַעֲשָׂרָה קִדּוּשִׁין טוֹבֵל כֹּהֵן גָּדוֹל וּמְקַדֵּשׁ בּוֹ בַּיּוֹם, וְכוּלָּן בַּקֹּדֶשׁ עַל בֵּית הַפַּרְוָה, חוּץ מִזּוֹ בִּלְבַד. פֵּרְסוּ סָדִין שֶׁל בּוּץ בֵּינוֹ לְבֵין הָעָם (קִידֵּשׁ יָדָיו וְרַגְלָיו).
 
 
-**MISHNA:** **A person does not enter the** Temple **courtyard for the** Temple **service, even** if he is **pure, until he immerses. Five immersions and ten sanctifications** the **High Priest immerses and sanctifies** his hands and feet, respectively, **on the day** of Yom Kippur. **And all** of these immersions and sanctifications take place **in the sacred** area, the Temple courtyard, **on** the roof of the **Hall of *Parva*, except for this** first immersion **alone.** As that immersion is not unique to Yom Kippur, it may be performed outside the courtyard. **They spread a sheet of fine linen between him and the people** in the interest of modesty, and then the High Priest immersed and **sanctified his hands and feet.**
+**MISHNA: A person does not enter the** Temple **courtyard for the** Temple **service, even** if he is **pure, until he immerses. Five immersions and ten sanctifications** the **High Priest immerses and sanctifies** his hands and feet, respectively, **on the day** of Yom Kippur. **And all** of these immersions and sanctifications take place **in the sacred** area, the Temple courtyard, **on** the roof of the **Hall of *Parva*, except for this** first immersion **alone.** As that immersion is not unique to Yom Kippur, it may be performed outside the courtyard. **They spread a sheet of fine linen between him and the people** in the interest of modesty, and then the High Priest immersed and **sanctified his hands and feet.**
 
 
 ###### Yoma 30a:7
@@ -7481,7 +7481,7 @@ The Gemara proceeds to discuss a related topic. **The Sages taught a *halakha* w
 **גְּמָ׳** שָׁאֲלוּ אֶת בֶּן זוֹמָא: טְבִילָה זוֹ, לָמָּה? אָמַר לָהֶם: וּמָה הַמְשַׁנֶּה מִקּוֹדֶשׁ לְקוֹדֶשׁ, וּמִמָּקוֹם שֶׁעָנוּשׁ כָּרֵת לְמָקוֹם שֶׁעָנוּשׁ כָּרֵת — טָעוּן טְבִילָה. הַמְשַׁנֶּה מֵחוֹל לְקוֹדֶשׁ, וּמִמָּקוֹם שֶׁאֵין עָנוּשׁ כָּרֵת לְמָקוֹם שֶׁעָנוּשׁ כָּרֵת — אֵינוֹ דִּין שֶׁטָּעוּן טְבִילָה?
 
 
-**GEMARA:** **They asked ben Zoma** with regard to **this immersion: Why** is it a requirement for anyone who enters to perform the Temple service? **He said to them: Just as one who moves from** service in one **sacred** area **to** service in another **sacred** area, i.e., the High Priest on Yom Kippur, who moves from one service to another in the Temple courtyard and the Sanctuary; and likewise one who moves **from** service in **an area that** one who enters while impure **is punished by *karet*,** the courtyard, **to** service in another **area that** one who enters impure **is punished by *karet*,** the Sanctuary or the Holy of Holies, **requires immersion;** so too, with regard to **one who moves from a non-sacred** area **to a sacred** area, **and from a place that** one who enters while impure **is not punished by *karet* to a place that** one who enters while impure **is punished by *karet*, is it not right that he require immersion?** This first immersion was instituted for purposes of sanctity rather than purity.
+**GEMARA: They asked ben Zoma** with regard to **this immersion: Why** is it a requirement for anyone who enters to perform the Temple service? **He said to them: Just as one who moves from** service in one **sacred** area **to** service in another **sacred** area, i.e., the High Priest on Yom Kippur, who moves from one service to another in the Temple courtyard and the Sanctuary; and likewise one who moves **from** service in **an area that** one who enters while impure **is punished by *karet*,** the courtyard, **to** service in another **area that** one who enters impure **is punished by *karet*,** the Sanctuary or the Holy of Holies, **requires immersion;** so too, with regard to **one who moves from a non-sacred** area **to a sacred** area, **and from a place that** one who enters while impure **is not punished by *karet* to a place that** one who enters while impure **is punished by *karet*, is it not right that he require immersion?** This first immersion was instituted for purposes of sanctity rather than purity.
 
 
 ###### Yoma 30a:8
@@ -7776,7 +7776,7 @@ With regard to the immersion, **if the High Priest was old** and found it diffic
 **גְּמָ׳** אַמְרוּהָ רַבָּנַן קַמֵּיהּ דְּרַב פָּפָּא: הָא דְּלָא כְּרַבִּי מֵאִיר. דְּאִי רַבִּי מֵאִיר, כֵּיוָן דְּאָמַר תְּרֵי קִידּוּשֵׁי אַלְּבִישָׁה עָבֵיד לְהוּ — הָכָא נָמֵי לֶיעְבֵּיד תְּרֵי קִידּוּשֵׁי אַלְּבִישָׁה!
 
 
-**GEMARA:** **The Sages said** this matter **before Rav Pappa: This** mishna is **not in accordance with** the opinion of **Rabbi Meir, as, if** it were in accordance with the opinion of **Rabbi Meir, since he said:** The High Priest **performs two sanctifications** of his hands and his feet **upon** each **change of garments,** once before donning the garments and once after donning them, **here too,** in the mishna, **let him perform two sanctifications upon the change of garments.** However, the description in the mishna indicates that he removes his garments and does not sanctify his hands and feet.
+**GEMARA: The Sages said** this matter **before Rav Pappa: This** mishna is **not in accordance with** the opinion of **Rabbi Meir, as, if** it were in accordance with the opinion of **Rabbi Meir, since he said:** The High Priest **performs two sanctifications** of his hands and his feet **upon** each **change of garments,** once before donning the garments and once after donning them, **here too,** in the mishna, **let him perform two sanctifications upon the change of garments.** However, the description in the mishna indicates that he removes his garments and does not sanctify his hands and feet.
 
 
 ###### Yoma 31b:7
@@ -8588,7 +8588,7 @@ The Gemara answers: When Abaye said that Rabbi Yehuda prohibits unintentional ac
 **מַתְנִי׳** הֱבִיאוּהוּ לְבֵית הַפַּרְוָה, וּבַקֹּדֶשׁ הָיָתָה. פֵּרְסוּ סָדִין שֶׁל בּוּץ בֵּינוֹ לְבֵין הָעָם, קִדֵּשׁ יָדָיו וְרַגְלָיו וּפָשַׁט. רַבִּי מֵאִיר אוֹמֵר: פָּשַׁט, קִדֵּשׁ יָדָיו וְרַגְלָיו. יָרַד וְטָבַל, עָלָה וְנִסְתַּפָּג. הֵבִיאוּ לוֹ בִּגְדֵי לָבָן, לָבַשׁ וְקִדֵּשׁ יָדָיו וְרַגְלָיו.
 
 
-**MISHNA:** **They brought** the High Priest to immerse a second time in the **Hall of *Parva*,** which **was in the sacred** area, the Temple courtyard. **They spread a sheet of fine linen between him and the people** in the interest of modesty. **And he sanctified his hands and his feet and removed** his garments. **Rabbi Meir says** that this was the sequence: He first **removed** his garments and then **he sanctified his hands and his feet. He descended and immersed** a second time. **He ascended and dried himself.** And **they** immediately **brought him** the **white garments,** in which **he dressed, and he sanctified his hands and his feet.**
+**MISHNA: They brought** the High Priest to immerse a second time in the **Hall of *Parva*,** which **was in the sacred** area, the Temple courtyard. **They spread a sheet of fine linen between him and the people** in the interest of modesty. **And he sanctified his hands and his feet and removed** his garments. **Rabbi Meir says** that this was the sequence: He first **removed** his garments and then **he sanctified his hands and his feet. He descended and immersed** a second time. **He ascended and dried himself.** And **they** immediately **brought him** the **white garments,** in which **he dressed, and he sanctified his hands and his feet.**
 
 
 ###### Yoma 34b:8
@@ -8613,7 +8613,7 @@ The Gemara answers: When Abaye said that Rabbi Yehuda prohibits unintentional ac
 **גְּמָ׳** מַאי ״פַּרְוָה״? אָמַר רַב יוֹסֵף: פַּרְוָה אַמְגּוּשָׁא.
 
 
-**GEMARA:** **What is** the meaning of the name ***Parva*? Rav Yosef said: *Parva*** is the name of a Persian **sorcerer,** whose name is associated with the chamber due to a particular incident.
+**GEMARA: What is** the meaning of the name ***Parva*? Rav Yosef said: *Parva*** is the name of a Persian **sorcerer,** whose name is associated with the chamber due to a particular incident.
 
 
 ###### Yoma 35a:2
@@ -9149,7 +9149,7 @@ Since the mishna mentions an item designed to enhance the Temple service, it als
 **גְּמָ׳** מִדְּקָאָמַר לִצְפוֹן הַמִּזְבֵּחַ, מִכְּלָל דְּמִזְבֵּחַ לָאו בְּצָפוֹן קָאֵי. מַנִּי? רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב הִיא. דְּתַנְיָא: ״צָפוֹנָה לִפְנֵי ה׳״, שֶׁיְּהֵא צָפוֹן כּוּלּוֹ פָּנוּי, דִּבְרֵי רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב
 
 
-**GEMARA:** **From** the fact **that it says** in the mishna that the priest comes **to** the **north of the altar,** it can be learned **by inference that** the **altar** itself **does not stand in the north** but in the south of the courtyard. The Gemara asks: In accordance with **whose** opinion is the mishna? The Gemara answers: **It is** in accordance with the opinion of **Rabbi Eliezer ben Ya’akov, as it was taught** in a *baraita* that from the verse: “And he shall slaughter it on the side of the altar **northward before God”** (Leviticus 1:11), it is derived **that** the **entire north** side should **be vacant.** The altar is in the south, and the north is vacant. This is **the statement of Rabbi Eliezer ben Ya’akov.**
+**GEMARA: From** the fact **that it says** in the mishna that the priest comes **to** the **north of the altar,** it can be learned **by inference that** the **altar** itself **does not stand in the north** but in the south of the courtyard. The Gemara asks: In accordance with **whose** opinion is the mishna? The Gemara answers: **It is** in accordance with the opinion of **Rabbi Eliezer ben Ya’akov, as it was taught** in a *baraita* that from the verse: “And he shall slaughter it on the side of the altar **northward before God”** (Leviticus 1:11), it is derived **that** the **entire north** side should **be vacant.** The altar is in the south, and the north is vacant. This is **the statement of Rabbi Eliezer ben Ya’akov.**
 
 
 ###### Yoma 37a:8
@@ -9408,7 +9408,7 @@ Also, **Hugras ben Levi knew a chapter** in the art of **music,** as will be exp
 **גְּמָ׳** תָּנוּ רַבָּנַן: בֵּית גַּרְמוּ הָיוּ בְּקִיאִין בְּמַעֲשֵׂה לֶחֶם הַפָּנִים וְלֹא רָצוּ לְלַמֵּד. שָׁלְחוּ חֲכָמִים וְהֵבִיאוּ אוּמָּנִין מֵאֲלֶכְּסַנְדְּרִיָּא שֶׁל מִצְרַיִם. וְהָיוּ יוֹדְעִין לֶאֱפוֹת כְּמוֹתָן, וְלֹא הָיוּ יוֹדְעִין לִרְדּוֹת כְּמוֹתָן. שֶׁהַלָּלוּ מַסִּיקִין מִבַּחוּץ וְאוֹפִין מִבַּחוּץ, וְהַלָּלוּ מַסִּיקִין מִבִּפְנִים וְאוֹפִין מִבִּפְנִים. הַלָּלוּ פִּיתָּן מִתְעַפֶּשֶׁת, וְהַלָּלוּ אֵין פִּיתָּן מִתְעַפֶּשֶׁת.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: The craftsmen of the **House of Garmu were expert in** the **preparation** of **the shewbread, and they did not want to teach** others the secret of its production. **The Sages** dismissed them and **sent for and brought craftsmen from Alexandria in Egypt,** a large city with many experts. **And** those craftsmen **knew** how **to bake like** the members of the House of Garmu did, **but they did not know** how **to remove** the bread from the oven **like they** did. The shewbread was baked in a complex shape, and it was difficult to place it in the oven and remove it without breaking it. The difference was **that these** Alexandrians **light** the fire **outside** the oven **and bake it outside** the oven; **and these** members of the House of Garmu **light** the fire **inside** the oven **and bake** it **inside.** In the case of **these** Alexandrians, **their bread becomes moldy** over the course of the week, **and** in the case of **these** members of the House of Garmu, **their bread does not become moldy.**
+**GEMARA: The Sages taught** in a *baraita*: The craftsmen of the **House of Garmu were expert in** the **preparation** of **the shewbread, and they did not want to teach** others the secret of its production. **The Sages** dismissed them and **sent for and brought craftsmen from Alexandria in Egypt,** a large city with many experts. **And** those craftsmen **knew** how **to bake like** the members of the House of Garmu did, **but they did not know** how **to remove** the bread from the oven **like they** did. The shewbread was baked in a complex shape, and it was difficult to place it in the oven and remove it without breaking it. The difference was **that these** Alexandrians **light** the fire **outside** the oven **and bake it outside** the oven; **and these** members of the House of Garmu **light** the fire **inside** the oven **and bake** it **inside.** In the case of **these** Alexandrians, **their bread becomes moldy** over the course of the week, **and** in the case of **these** members of the House of Garmu, **their bread does not become moldy.**
 
 
 ###### Yoma 38a:8
@@ -9587,7 +9587,7 @@ Also, **Hugras ben Levi knew a chapter** in the art of **music,** as will be exp
 אֲמַר לֵיהּ רָבִינָא לְהָהוּא מֵרַבָּנַן דַּהֲוָה מְסַדַּר אַגָּדָתָא קַמֵּיהּ: מְנַָא הָא מִילְּתָא דַאֲמוּר רַבָּנַן ״זֵכֶר צַדִּיק לִבְרָכָה״? אֲמַר לֵיהּ, דְּהָא כְּתִיב: ״זֵכֶר צַדִּיק לִבְרָכָה״! מִדְּאוֹרָיְיתָא מְנָא לַן? דִּכְתִיב: ״וַה׳ אָמָר הַמְכַסֶּה אֲנִי מֵאַבְרָהָם אֲשֶׁר אֲנִי עוֹשֶׂה״, וּכְתִיב: ״וְאַבְרָהָם הָיוֹ יִהְיֶה לְגוֹי גָּדוֹל וְעָצוּם״.
 
 
-**Ravina said to one of the Sages who would organize aggadic** statements **before him: From where is this matter that the Sages stated: The memory of the righteous shall be for a blessing,** derived?**He said to him: As it is written** explicitly in the book of Proverbs: **“The memory of the righteous shall be for a blessing.”** He then asked him: **From where in the Torah do we** derive this? He said to him: **As it is written: “And God said: Shall I hide from Abraham that which I am doing?”** (Genesis 18:17). **And** as soon as Abraham’s name is mentioned, **it is written: “And Abraham shall surely become a great and mighty nation”** (Genesis 18:18), although there is no clear connection to the previous verse. Apparently, once the name of a righteous person is mentioned, it is followed directly by praise of the individual. That is the Torah source for the statement that the mention of the righteous is for blessing.
+**Ravina said to one of the Sages who would organize aggadic** statements **before him: From where is this matter that the Sages stated: The memory of the righteous shall be for a blessing,** derived? **He said to him: As it is written** explicitly in the book of Proverbs: **“The memory of the righteous shall be for a blessing.”** He then asked him: **From where in the Torah do we** derive this? He said to him: **As it is written: “And God said: Shall I hide from Abraham that which I am doing?”** (Genesis 18:17). **And** as soon as Abraham’s name is mentioned, **it is written: “And Abraham shall surely become a great and mighty nation”** (Genesis 18:18), although there is no clear connection to the previous verse. Apparently, once the name of a righteous person is mentioned, it is followed directly by praise of the individual. That is the Torah source for the statement that the mention of the righteous is for blessing.
 
 
 ###### Yoma 38b:8
@@ -9774,7 +9774,7 @@ Then **he would place** the two lots **upon the two goats,** the lot that arose 
 **גְּמָ׳** לְמָה לִי טָרַף בְּקַלְפִּי? כִּי הֵיכִי דְּלָא נִיכַּוֵּין וְלִישְׁקוֹל.
 
 
-**GEMARA:** **Why do I** need the High Priest to have **mixed** the lots in **a receptacle** before he draws the lots? **In order that he not** be able to **intentionally take** the lot for God specifically with his right hand. Since it is a fortuitous omen for the lot for God to arise in his right hand, there is a concern that he might force the result, in contravention of the requirement that the designation of the goats be made through a random lottery.
+**GEMARA: Why do I** need the High Priest to have **mixed** the lots in **a receptacle** before he draws the lots? **In order that he not** be able to **intentionally take** the lot for God specifically with his right hand. Since it is a fortuitous omen for the lot for God to arise in his right hand, there is a concern that he might force the result, in contravention of the requirement that the designation of the goats be made through a random lottery.
 
 
 ###### Yoma 39a:9
@@ -10691,7 +10691,7 @@ The Gemara asks: **And let us derive** the *halakha* for the parallel case of a 
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: ״וְלַנִּשְׁחָט״ — אַקְּשִׁירָה קָאֵי, אוֹ אַהַעֲמָדָה קָאֵי?
 
 
-**GEMARA:** **A dilemma was raised before them:** The mishna teaches two *halakhot* with regard to the scapegoat: A strip of crimson is tied to it, and it is positioned opposite the place from which it will be dispatched. When the mishna continues: **And** the same is done to **the slaughtered one** opposite its place of slaughter, is it **referring to** the **tying** of a strip of crimson, and it is teaching that a strip is also tied on the goat being sacrificed around the place of its slaughter, i.e., its neck? **Or,** is it **referring to** the **positioning** of the goat, and it is teaching that the goat being sacrificed should be stood opposite the place where it will be slaughtered?
+**GEMARA: A dilemma was raised before them:** The mishna teaches two *halakhot* with regard to the scapegoat: A strip of crimson is tied to it, and it is positioned opposite the place from which it will be dispatched. When the mishna continues: **And** the same is done to **the slaughtered one** opposite its place of slaughter, is it **referring to** the **tying** of a strip of crimson, and it is teaching that a strip is also tied on the goat being sacrificed around the place of its slaughter, i.e., its neck? **Or,** is it **referring to** the **positioning** of the goat, and it is teaching that the goat being sacrificed should be stood opposite the place where it will be slaughtered?
 
 
 ###### Yoma 41b:12
@@ -12371,7 +12371,7 @@ The Gemara asks: **But** if so, with regard to **this** ruling **that Rav Naḥm
 **הוֹצִיאוּ לוֹ** אֶת הַכַּף וְאֶת הַמַּחְתָּה, חָפַן מְלֹא חׇפְנָיו וְנָתַן לְתוֹךְ הַכַּף. הַגָּדוֹל לְפִי גׇדְלוֹ, וְהַקָּטָן לְפִי קׇטְנוֹ. וְכָךְ הָיְתָה מִדָּתָהּ. נָטַל אֶת הַמַּחְתָּה בִּימִינוֹ וְאֶת הַכַּף בִּשְׂמֹאלוֹ.
 
 
-**MISHNA:** **They brought out the spoon and the coal pan** to the High Priest so he may perform the service of the incense. **He scoops his handfuls** from the incense **and places it into the spoon. The** High Priest with **large** hands fills the spoon with incense in an amount **corresponding to the large** size of his hands, **and the** High Priest with **small** hands fills the spoon with incense in an amount **corresponding to the small** size of his hands. **And this was the measure** of the spoon, i.e., it was made to correspond to the size of his hands. **He took the coal pan in his right** hand **and the spoon in his left** hand.
+**MISHNA: They brought out the spoon and the coal pan** to the High Priest so he may perform the service of the incense. **He scoops his handfuls** from the incense **and places it into the spoon. The** High Priest with **large** hands fills the spoon with incense in an amount **corresponding to the large** size of his hands, **and the** High Priest with **small** hands fills the spoon with incense in an amount **corresponding to the small** size of his hands. **And this was the measure** of the spoon, i.e., it was made to correspond to the size of his hands. **He took the coal pan in his right** hand **and the spoon in his left** hand.
 
 
 ###### Yoma 47a:2
@@ -13966,7 +13966,7 @@ The Gemara raises a difficulty: **And in the Torah** itself, **are there no** ot
 **מַתְנִי׳** הַחִיצוֹנָה הָיְתָה פְּרוּפָה מִן הַדָּרוֹם, וּפְנִימִית מִן הַצָּפוֹן. מְהַלֵּךְ בֵּינֵיהֶן, עַד שֶׁמַּגִּיעַ לַצָּפוֹן. הִגִּיעַ לַצָּפוֹן — הוֹפֵךְ פָּנָיו לַדָּרוֹם, מְהַלֵּךְ לִשְׂמֹאלוֹ עִם הַפָּרוֹכֶת עַד שֶׁהוּא מַגִּיעַ לָאָרוֹן,
 
 
-**MISHNA:** **The outer** curtain between the Sanctuary and the Holy of Holies **was hooked [*perufa*]** slightly open **on the south** side of the Sanctuary, **and** the **inner** curtain **hooked** slightly open **on the north** side of the Sanctuary, and therefore the High Priest could not enter the Holy of Holies directly. Rather, he enters through the southern opening and **walks between** the curtains **until he reaches the** opening to the **north.** When **he reaches the** opening to the **north,** he enters the Holy of Holies through that opening, **turns his face to the south,** and **walks to his left along the curtain until he reaches** the area before **the Ark.**
+**MISHNA: The outer** curtain between the Sanctuary and the Holy of Holies **was hooked [*perufa*]** slightly open **on the south** side of the Sanctuary, **and** the **inner** curtain **hooked** slightly open **on the north** side of the Sanctuary, and therefore the High Priest could not enter the Holy of Holies directly. Rather, he enters through the southern opening and **walks between** the curtains **until he reaches the** opening to the **north.** When **he reaches the** opening to the **north,** he enters the Holy of Holies through that opening, **turns his face to the south,** and **walks to his left along the curtain until he reaches** the area before **the Ark.**
 
 
 ###### Yoma 52b:9
@@ -14467,7 +14467,7 @@ The Gemara relates: **Rabbi Ḥanina ben Dosa was walking on the road** when **r
 **מַתְנִי׳** מִשֶּׁנִּיטַּל אָרוֹן, אֶבֶן הָיְתָה שָׁם מִימוֹת נְבִיאִים רִאשׁוֹנִים, וּשְׁתִיָּיה הָיְתָה נִקְרֵאת, גְּבוֹהָה מִן הָאָרֶץ שָׁלֹשׁ אֶצְבָּעוֹת וְעָלֶיהָ הָיָה נוֹתֵן. נָטַל אֶת הַדָּם מִמִּי שֶׁהָיָה מְמָרֵס בּוֹ, נִכְנַס לַמָּקוֹם שֶׁנִּכְנַס, וְעָמַד בַּמָּקוֹם שֶׁעָמַד, וְהִזָּה מִמֶּנּוּ אַחַת לְמַעְלָה וְשֶׁבַע לְמַטָּה.
 
 
-**MISHNA:** **After the Ark was taken** into exile, **there was a rock** in the Holy of Holies **from the days of the early prophets,** David and Samuel, who laid the groundwork for construction of the Temple, **and** this stone **was called** the **foundation** rock. It was **three fingerbreadths higher than the ground, and** the High Priest **would place** the incense **on it.** After the High Priest left the Holy of Holies, **he took the blood** of the bull sacrificed as a sin-offering **from** the one **who was stirring it,** so it would not coagulate. **He entered into the place that he** had previously **entered,** the Holy of Holies, **and stood at the place where he** had previously **stood** to offer the incense, between the staves. **And he sprinkled from** the blood, **one** time **upward and seven** times **downward.**
+**MISHNA: After the Ark was taken** into exile, **there was a rock** in the Holy of Holies **from the days of the early prophets,** David and Samuel, who laid the groundwork for construction of the Temple, **and** this stone **was called** the **foundation** rock. It was **three fingerbreadths higher than the ground, and** the High Priest **would place** the incense **on it.** After the High Priest left the Holy of Holies, **he took the blood** of the bull sacrificed as a sin-offering **from** the one **who was stirring it,** so it would not coagulate. **He entered into the place that he** had previously **entered,** the Holy of Holies, **and stood at the place where he** had previously **stood** to offer the incense, between the staves. **And he sprinkled from** the blood, **one** time **upward and seven** times **downward.**
 
 
 ###### Yoma 53b:11
@@ -15106,7 +15106,7 @@ The Gemara explains: **New shekels, these are** the **shekels of each and every 
 מְנָא לַן? אִילֵּימָא מֵהָא דִּתְנַן: הַלּוֹקֵחַ יַיִן מִבֵּין הַכּוּתִיִּים, עֶרֶב שַׁבָּת עִם חֲשֵׁכָה — עוֹמֵד וְאוֹמֵר: שְׁנֵי לוּגִּין שֶׁאֲנִי עָתִיד לְהַפְרִישׁ הֲרֵי הֵן תְּרוּמָה.
 
 
-The Gemara asks: **From where do we** derive that this is indeed Rabbi Yehuda’s opinion? **If we say** it is derived **from that which we learned** in the following mishna, there is a difficulty. The mishna states: With regard to **one who buys wine from among the Samaritans,** who do not tithe their produce properly, **on Shabbat eve at nightfall** and has no time to separate the tithe before Shabbat and to place the separated portions in distinct locations, he may **arise and say: Two *log*** of the one hundred *log* present here, **which I will separate in the future,** after Shabbat, **shall be** the ***teruma*** *gedola* given to a priest, as the Sages mandated that one-fiftieth of one’s produce constitutes an average measure of *teruma*;
+The Gemara asks: **From where do we** derive that this is indeed Rabbi Yehuda’s opinion? **If we say** it is derived **from that which we learned** in the following mishna, there is a difficulty. The mishna states: With regard to **one who buys wine from among the Samaritans,** who do not tithe their produce properly, **on Shabbat eve at nightfall** and has no time to separate the tithe before Shabbat and to place the separated portions in distinct locations, he may **arise and say: Two *log*** of the one hundred *log* present here, **which I will separate in the future,** after Shabbat, **shall be** the ***teruma** gedola* given to a priest, as the Sages mandated that one-fiftieth of one’s produce constitutes an average measure of *teruma*;
 
 
 
@@ -15806,7 +15806,7 @@ Rav Ḥisda **said to him** in response: **We** already **learned** this matter 
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״וְיָצָא אֶל הַמִּזְבֵּחַ״, מָה תַּלְמוּד לוֹמַר? אָמַר רַבִּי נְחֶמְיָה: לְפִי שֶׁמָּצִינוּ בְּפַר הַבָּא עַל כׇּל הַמִּצְוֹת, שֶׁכֹּהֵן עוֹמֵד חוּץ לַמִּזְבֵּחַ וּמַזֶּה עַל הַפָּרוֹכֶת בְּשָׁעָה שֶׁהוּא מַזֶּה, יָכוֹל אַף זֶה כֵּן,
 
 
-**GEMARA:** **The Sages taught: “And he shall go out to the altar”** (Leviticus 16:18). **What** is the meaning when **the verse states** this? Upon his exit, after sprinkling toward the curtain, the High Priest must necessarily reach the golden altar. **Rabbi Neḥemya said:** It is **because we find with regard to the bull brought for** a violation of **all the mitzvot,** i.e., the bull that must be brought in the event that the community errs with regard to any of the mitzvot, which is called the bull for an unwitting communal sin, **that when the priest sprinkles** toward the curtain **he stands past the altar and sprinkles** back **toward the curtain;** therefore, one **might** have thought **that here, too,** the rite should be performed in **the same** manner.
+**GEMARA: The Sages taught: “And he shall go out to the altar”** (Leviticus 16:18). **What** is the meaning when **the verse states** this? Upon his exit, after sprinkling toward the curtain, the High Priest must necessarily reach the golden altar. **Rabbi Neḥemya said:** It is **because we find with regard to the bull brought for** a violation of **all the mitzvot,** i.e., the bull that must be brought in the event that the community errs with regard to any of the mitzvot, which is called the bull for an unwitting communal sin, **that when the priest sprinkles** toward the curtain **he stands past the altar and sprinkles** back **toward the curtain;** therefore, one **might** have thought **that here, too,** the rite should be performed in **the same** manner.
 
 
 ###### Yoma 58b:5
@@ -16288,7 +16288,7 @@ The Gemara answers: **One** of those phrases comes **to exclude** the blood from
 **מַתְנִי׳** כׇּל מַעֲשֵׂה יוֹם הַכִּפּוּרִים הָאָמוּר — עַל הַסֵּדֶר. אִם הִקְדִּים מַעֲשֶׂה לַחֲבֵירוֹ — לֹא עָשָׂה כְּלוּם. הִקְדִּים דַּם הַשָּׂעִיר לְדַם הַפָּר — יַחְזוֹר וְיַזֶּה מִדַּם הַשָּׂעִיר לְאַחַר דַּם הַפָּר. וְאִם עַד שֶׁלֹּא גָּמַר אֶת הַמַּתָּנוֹת שֶׁבִּפְנִים נִשְׁפַּךְ הַדָּם — יָבִיא דָּם אַחֵר, וְיַחְזוֹר בַּתְּחִילָּה מִבִּפְנִים.
 
 
-**MISHNA:** **Each action** performed in the context of the service **of Yom Kippur stated** in the mishna, as in the Torah, is listed **in order. If** the High Priest **performed** one of the **actions before another, he has done nothing.** If **he performed** the sprinkling of **the blood of the goat before** the sprinkling of **the blood of the bull, he** must **repeat** the action **and sprinkle the blood of the goat after** sprinkling **the blood of the bull,** so that the actions are performed in the proper order. **And if the blood spills before he completed the presentations that** were sprinkled **inside** the Holy of Holies, **he** must slaughter another bull or goat, and **bring other blood, and** then **repeat** all the services **from the beginning inside** the Holy of Holies.
+**MISHNA: Each action** performed in the context of the service **of Yom Kippur stated** in the mishna, as in the Torah, is listed **in order. If** the High Priest **performed** one of the **actions before another, he has done nothing.** If **he performed** the sprinkling of **the blood of the goat before** the sprinkling of **the blood of the bull, he** must **repeat** the action **and sprinkle the blood of the goat after** sprinkling **the blood of the bull,** so that the actions are performed in the proper order. **And if the blood spills before he completed the presentations that** were sprinkled **inside** the Holy of Holies, **he** must slaughter another bull or goat, and **bring other blood, and** then **repeat** all the services **from the beginning inside** the Holy of Holies.
 
 
 ###### Yoma 60a:10
@@ -16310,7 +16310,7 @@ The Gemara answers: **One** of those phrases comes **to exclude** the blood from
 **גְּמָ׳** תָּנוּ: רַבָּנַן כׇּל מַעֲשֵׂה יוֹם הַכִּפּוּרִים הָאָמוּר — עַל הַסֵּדֶר. אִם הִקְדִּים מַעֲשֶׂה לַחֲבֵירוֹ — לֹא עָשָׂה כְּלוּם. אָמַר רַבִּי יְהוּדָה: אֵימָתַי? בִּדְבָרִים הַנַּעֲשִׂין בְּבִגְדֵי לָבָן מִבִּפְנִים, אֲבָל דְּבָרִים הַנַּעֲשִׂין בְּבִגְדֵי לָבָן מִבַּחוּץ, אִם הִקְדִּים מַעֲשֶׂה לַחֲבֵירוֹ — מַה שֶּׁעָשָׂה עָשׂוּי.
 
 
-**GEMARA:** **The Sages taught: Each action** performed in the context of the service **of Yom Kippur stated** in the Torah is listed **in order. If** the High Priest **performed** one of the **actions before another, he has done nothing. Rabbi Yehuda said: When** does this apply? It applies **to those actions performed in white garments inside** the Sanctuary, e.g., burning the incense and sprinkling the blood, which are the essential services of the day. **However,** with regard to **those actions performed in white garments outside,** such as the lottery and the confession, **if he performed** one **action before another, what he did is done** and he need not repeat the rite.
+**GEMARA: The Sages taught: Each action** performed in the context of the service **of Yom Kippur stated** in the Torah is listed **in order. If** the High Priest **performed** one of the **actions before another, he has done nothing. Rabbi Yehuda said: When** does this apply? It applies **to those actions performed in white garments inside** the Sanctuary, e.g., burning the incense and sprinkling the blood, which are the essential services of the day. **However,** with regard to **those actions performed in white garments outside,** such as the lottery and the confession, **if he performed** one **action before another, what he did is done** and he need not repeat the rite.
 
 
 ###### Yoma 60a:12
@@ -16814,7 +16814,7 @@ The Gemara responds: This is no proof, as **perhaps at the time when the first**
 **שְׁנֵי שְׂעִירֵי** יוֹם הַכִּפּוּרִים — מִצְוָתָן שֶׁיִּהְיוּ שְׁנֵיהֶן שָׁוִין בַּמַּרְאֶה וּבַקּוֹמָה וּבַדָּמִים וּבִלְקִיחָתָן כְּאֶחָד. וְאַף עַל פִּי שֶׁאֵין שָׁוִין — כְּשֵׁרִין. לָקַח אֶחָד הַיּוֹם וְאֶחָד לְמָחָר — כְּשֵׁרִין.
 
 
-**MISHNA:** **The mitzva of the two Yom Kippur goats,** the goat sacrificed to God and the goat sent to Azazel that are brought as a pair, **is** as follows, *ab initio*: **That they will both be identical in appearance,** i.e., color, **and in height, and in monetary value, and their acquisition** must be **as one,** i.e., they must be purchased together. **And even if they are not identical,** nevertheless, **they are valid.** And similarly, if **he acquired one today and one tomorrow, they are valid.**
+**MISHNA: The mitzva of the two Yom Kippur goats,** the goat sacrificed to God and the goat sent to Azazel that are brought as a pair, **is** as follows, *ab initio*: **That they will both be identical in appearance,** i.e., color, **and in height, and in monetary value, and their acquisition** must be **as one,** i.e., they must be purchased together. **And even if they are not identical,** nevertheless, **they are valid.** And similarly, if **he acquired one today and one tomorrow, they are valid.**
 
 
 ###### Yoma 62a:9
@@ -16861,7 +16861,7 @@ After that lottery **he utters** a stipulation: **If** the one to be sacrificed 
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״יִקַּח שְׁנֵי שְׂעִירֵי עִזִּים״, מִיעוּט ״שְׂעִירֵי״ — שְׁנַיִם. מָה תַּלְמוּד לוֹמַר ״שְׁנֵי״? שֶׁיִּהְיוּ שְׁנֵיהֶן שָׁוִים. מִנַּיִין אַף עַל פִּי שֶׁאֵין שְׁנֵיהֶן שָׁוִין כְּשֵׁירִין — תַּלְמוּד לוֹמַר: ״שָׂעִיר״ ״שָׂעִיר״ — רִיבָּה.
 
 
-**GEMARA:** **The Sages taught:** It states: **“He shall take two goats”** (Leviticus 16:5). The **minimum** number indicated by a plural term, as the word **goats** is here, is **two.** If so, **what** is the meaning when **the verse states: Two?** It teaches **that the two should be identical.** And **from where** do we derive that **even if the two** goats **are not identical** they are nevertheless **valid? The verses state** and repeat the word **goat, goat** (Leviticus 16:9–10) **to amplify** and indicate that the goats are valid even if they are not identical.
+**GEMARA: The Sages taught:** It states: **“He shall take two goats”** (Leviticus 16:5). The **minimum** number indicated by a plural term, as the word **goats** is here, is **two.** If so, **what** is the meaning when **the verse states: Two?** It teaches **that the two should be identical.** And **from where** do we derive that **even if the two** goats **are not identical** they are nevertheless **valid? The verses state** and repeat the word **goat, goat** (Leviticus 16:9–10) **to amplify** and indicate that the goats are valid even if they are not identical.
 
 
 ###### Yoma 62b:2
@@ -18362,7 +18362,7 @@ with a distance of **ninety *ris*** between them. As there are **seven and a hal
 **גְּמָ׳** תָּנוּ רַבָּנַן: עֶשֶׂר סוּכּוֹת, וּשְׁנֵים עָשָׂר מִילִין הָיוּ, דִּבְרֵי רַבִּי מֵאִיר. רַבִּי יְהוּדָה אוֹמֵר: תֵּשַׁע סוּכּוֹת, וַעֲשָׂרָה מִילִין. רַבִּי יוֹסֵי אוֹמֵר: חָמֵשׁ סוּכּוֹת, וַעֲשָׂרָה מִילִין הָיוּ. וְכוּלָּן עַל יְדֵי עֵירוּב.
 
 
-**GEMARA:** **The Sages taught: There** were **ten booths, and** the distance between Jerusalem and the cliff was **twelve *mil*;** this is **the statement of Rabbi Meir. Rabbi Yehuda says:** There were **nine booths and** the distance was **ten *mil*. Rabbi Yosei says:** There were **five booths and** the distance was **ten *mil*, and all of them** were able to escort the one leading the goat **by** establishing **a joining** of boundaries [*eiruv teḥumin*] before Yom Kippur, allowing those at each booth to walk to the next booth.
+**GEMARA: The Sages taught: There** were **ten booths, and** the distance between Jerusalem and the cliff was **twelve *mil*;** this is **the statement of Rabbi Meir. Rabbi Yehuda says:** There were **nine booths and** the distance was **ten *mil*. Rabbi Yosei says:** There were **five booths and** the distance was **ten *mil*, and all of them** were able to escort the one leading the goat **by** establishing **a joining** of boundaries [*eiruv teḥumin*] before Yom Kippur, allowing those at each booth to walk to the next booth.
 
 
 ###### Yoma 67a:4
@@ -18833,7 +18833,7 @@ The Gemara asks: **What is** the practical difference **between the** opinion of
 **מַתְנִי׳** אָמְרוּ לוֹ לְכֹהֵן גָּדוֹל: הִגִּיעַ שָׂעִיר לַמִּדְבָּר. וּמִנַּיִין הָיוּ יוֹדְעִין שֶׁהִגִּיעַ שָׂעִיר לַמִּדְבָּר? דִּירְכָּאוֹת הָיוּ עוֹשִׂין וּמְנִיפִין בְּסוּדָרִין. וְיוֹדְעִין שֶׁהִגִּיעַ שָׂעִיר לַמִּדְבָּר.
 
 
-**MISHNA:** **They said to the High Priest: The goat has reached the wilderness. And how did they know** in the Temple **that the goat reached the wilderness? They would build platforms [*dirkaot*]** all along the way and people would stand on them **and wave scarves [*sudarin*]** to signal when the goat arrived. **And** therefore **they knew that the goat reached the wilderness.**
+**MISHNA: They said to the High Priest: The goat has reached the wilderness. And how did they know** in the Temple **that the goat reached the wilderness? They would build platforms [*dirkaot*]** all along the way and people would stand on them **and wave scarves [*sudarin*]** to signal when the goat arrived. **And** therefore **they knew that the goat reached the wilderness.**
 
 
 ###### Yoma 68b:8
@@ -18866,7 +18866,7 @@ The Gemara asks: **What is** the practical difference **between the** opinion of
 **גְּמָ׳** אָמַר אַבָּיֵי: שְׁמַע מִינַּהּ בֵּית חֲדוֹדוֹ בַּמִּדְבָּר קָיְימָא, וְהָא קָא מַשְׁמַע לַן דְּקָסָבַר רַבִּי יְהוּדָה: כֵּיוָן שֶׁהִגִּיעַ שָׂעִיר לַמִּדְבָּר — נַעֲשֵׂית מִצְוָתוֹ.
 
 
-**GEMARA:** **Abaye said: Learn from this** that **Beit Ḥiddudo is located in the wilderness, and this** comes to **teach us that Rabbi Yehuda holds that once the goat has reached the wilderness, its mitzva is complete** even before it is pushed off the cliff, and there is no need to wait any longer.
+**GEMARA: Abaye said: Learn from this** that **Beit Ḥiddudo is located in the wilderness, and this** comes to **teach us that Rabbi Yehuda holds that once the goat has reached the wilderness, its mitzva is complete** even before it is pushed off the cliff, and there is no need to wait any longer.
 
 
 ###### Yoma 68b:11
@@ -18885,7 +18885,7 @@ The Gemara asks: **What is** the practical difference **between the** opinion of
 **בָּא לוֹ כֹּהֵן גָּדוֹל** לִקְרוֹת, אִם רָצָה לִקְרוֹת בְּבִגְדֵי בוּץ — קוֹרֵא, וְאִם לָאו — קוֹרֵא בְּאִצְטְלִית לָבָן מִשֶּׁלּוֹ.
 
 
-**MISHNA:** **The High Priest came to read** the Torah. **If he wished to read** the Torah while still dressed **in** the **fine linen garments,** i.e., the priestly vestments he wore during the previous service, **he** may **read** wearing them; **and if not he** is permitted to **read in a white robe of his own,** which is not a priestly vestment.
+**MISHNA: The High Priest came to read** the Torah. **If he wished to read** the Torah while still dressed **in** the **fine linen garments,** i.e., the priestly vestments he wore during the previous service, **he** may **read** wearing them; **and if not he** is permitted to **read in a white robe of his own,** which is not a priestly vestment.
 
 
 ###### Yoma 68b:13
@@ -18938,7 +18938,7 @@ The Mishna comments: **One who sees the High Priest reading** the Torah **does n
 **גְּמָ׳** מִדְּקָתָנֵי בְּאִצְטְלִית לָבָן מִשֶּׁלּוֹ, מִכְּלָל דִּקְרִיאָה לָאו עֲבוֹדָה הִיא.
 
 
-**GEMARA:** **From** the fact **that it is taught** in the mishna that the High Priest is permitted to read **in a white robe of his own,** one may derive **by inference** that the **reading** of the Torah **is not** classified as **a service,** which would have required that he wear priestly vestments.
+**GEMARA: From** the fact **that it is taught** in the mishna that the High Priest is permitted to read **in a white robe of his own,** one may derive **by inference** that the **reading** of the Torah **is not** classified as **a service,** which would have required that he wear priestly vestments.
 
 
 ###### Yoma 68b:17
@@ -19525,7 +19525,7 @@ The Gemara clarifies why this principle might have applied here. **And what mitz
 **מַתְנִי׳** אִם בְּבִגְדֵי בוּץ קוֹרֵא, קִדֵּשׁ יָדָיו וְרַגְלָיו. פָּשַׁט, יָרַד וְטָבַל, עָלָה וְנִסְתַּפַּג, וְהֵבִיאוּ לוֹ בִּגְדֵי זָהָב וְלָבַשׁ, וְקִדֵּשׁ יָדָיו וְרַגְלָיו,
 
 
-**MISHNA:** **If** the High Priest **read** the Torah **in** sacred white **fine linen garments, he** then **sanctified his hands and feet** as he did each time before removing the priestly vestments. He then **removed** the linen garments, **descended** to the ritual bath, **and immersed.** Afterward he **ascended and dried himself** with a towel, **and they brought him** the **golden garments** of the High Priesthood, **and he dressed** in them **and sanctified his hands and feet.**
+**MISHNA: If** the High Priest **read** the Torah **in** sacred white **fine linen garments, he** then **sanctified his hands and feet** as he did each time before removing the priestly vestments. He then **removed** the linen garments, **descended** to the ritual bath, **and immersed.** Afterward he **ascended and dried himself** with a towel, **and they brought him** the **golden garments** of the High Priesthood, **and he dressed** in them **and sanctified his hands and feet.**
 
 
 ###### Yoma 70a:12
@@ -19949,7 +19949,7 @@ The Gemara explains a difficulty with this: The phrasing of: **“And the one wh
 אָתֵי מְשַׁלֵּחַ, מְצָאוֹ בַּשּׁוּק לְכֹהֵן גָּדוֹל, אוֹמֵר לוֹ: אִישִׁי כֹּהֵן גָּדוֹל! עָשִׂינוּ שְׁלִיחוּתְךָ. מְצָאוֹ בְּבֵיתוֹ, אוֹמֵר לוֹ: מְחַיֵּה חַיִּים, עָשִׂינוּ שְׁלִיחוּתוֹ.
 
 
-§ The Gemara describes the eventual meeting between the High Priest and the one who sends the goat to Azazel: When the **one who sends** the goat **comes** on the day following Yom Kippur, if **he finds the High Priest in the market,** which is a public place, **he says to him: My Master, High Priest, we performed your mission,** i.e., we fulfilled the mitzva of sending the goat to Azazel. He refers to the sending as the High Priest’s mission as a public display of respect. But if **he finds him in his house, he says to him: The One Who grants life to the living,** God,**we performed His mission.**
+§ The Gemara describes the eventual meeting between the High Priest and the one who sends the goat to Azazel: When the **one who sends** the goat **comes** on the day following Yom Kippur, if **he finds the High Priest in the market,** which is a public place, **he says to him: My Master, High Priest, we performed your mission,** i.e., we fulfilled the mitzva of sending the goat to Azazel. He refers to the sending as the High Priest’s mission as a public display of respect. But if **he finds him in his house, he says to him: The One Who grants life to the living,** God, **we performed His mission.**
 
 
 ###### Yoma 71a:15
@@ -20062,7 +20062,7 @@ The verse states: **“To you men** [***ishim***] **do I call,** and my voice is
 **גְּמָ׳** תָּנוּ רַבָּנַן, דְּבָרִים שֶׁנֶּאֱמַר בָּהֶן ״שֵׁשׁ״ חוּטָן כָּפוּל שִׁשָּׁה. ״מׇשְׁזָר״ שְׁמוֹנָה. מְעִיל שְׁנֵים עָשָׂר. פָּרוֹכֶת עֶשְׂרִים וְאַרְבָּעָה. חוֹשֶׁן וְאֵפוֹד עֶשְׂרִים וּשְׁמוֹנָה.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: With regard to those **items** of the priestly vestments about which **it is stated** they must be made with **linen [*shesh*], their threads** are spun **six-fold,** as suggested by the use of the term *shesh*, which also means six. When the Torah states that certain items are **twined,** it means their threads are spun **eight**-**fold.**Threads used to weave the **robe** were spun from **twelve** strands. The threads of the **curtain** were spun from **twenty-four** strands. The threads used to weave the **breastplate and ephod** were spun from **twenty-eight** strands.
+**GEMARA: The Sages taught** in a *baraita*: With regard to those **items** of the priestly vestments about which **it is stated** they must be made with **linen [*shesh*], their threads** are spun **six-fold,** as suggested by the use of the term *shesh*, which also means six. When the Torah states that certain items are **twined,** it means their threads are spun **eight**-**fold.** Threads used to weave the **robe** were spun from **twelve** strands. The threads of the **curtain** were spun from **twenty-four** strands. The threads used to weave the **breastplate and ephod** were spun from **twenty-eight** strands.
 
 
 ###### Yoma 71b:6
@@ -23190,7 +23190,7 @@ However, if one item is identical to another in **its ritual impurity but not it
 **גְּמָ׳** אָמַר רֵישׁ לָקִישׁ: מִפְּנֵי מָה לֹא נֶאֶמְרָה אַזְהָרָה בְּעִינּוּי? מִשּׁוּם דְּלָא אֶפְשָׁר. הֵיכִי נִכְתּוֹב? נִכְתּוֹב רַחֲמָנָא ״לֹא יֵאָכֵל״ — אֲכִילָה בִּכְזַיִת! נִכְתּוֹב רַחֲמָנָא ״לֹא תְעוּנֶּה״ — קוּם אֱכוֹל מַשְׁמַע.
 
 
-**GEMARA:** **Reish Lakish said: Why is there no warning stated about affliction;** why did the Torah not state explicitly that it is prohibited to eat and drink on Yom Kippur? It is **because it was not possible** to write it that way. The Gemara explains: **How could** the Merciful One **write it? Let the Merciful One write: One shall not eat** on Yom Kippur. The term eat prohibits **eating the amount of an olive-bulk,** whereas on Yom Kippur the actual prohibited measure is a large date-bulk. **Let the Merciful One write: Do not be afflicted.** That indicates the opposite of affliction, and would **mean: Get up and eat.** Therefore, it is written: “For whatsoever soul it be that shall not be afflicted on that same day, he shall be cut off from his people” (Leviticus 23:29).
+**GEMARA: Reish Lakish said: Why is there no warning stated about affliction;** why did the Torah not state explicitly that it is prohibited to eat and drink on Yom Kippur? It is **because it was not possible** to write it that way. The Gemara explains: **How could** the Merciful One **write it? Let the Merciful One write: One shall not eat** on Yom Kippur. The term eat prohibits **eating the amount of an olive-bulk,** whereas on Yom Kippur the actual prohibited measure is a large date-bulk. **Let the Merciful One write: Do not be afflicted.** That indicates the opposite of affliction, and would **mean: Get up and eat.** Therefore, it is written: “For whatsoever soul it be that shall not be afflicted on that same day, he shall be cut off from his people” (Leviticus 23:29).
 
 
 ###### Yoma 81a:9
@@ -23570,7 +23570,7 @@ The Gemara asks: **And is training called completion?** Doesn’t training mean 
 **גְּמָ׳** תָּנוּ רַבָּנַן: עוּבָּרָה שֶׁהֵרִיחָה בְּשַׂר קוֹדֶשׁ אוֹ בְּשַׂר חֲזִיר — תּוֹחֲבִין לָהּ כּוּשׁ בְּרוֹטֶב, וּמַנִּיחִין לָהּ עַל פִּיהָ, אִם נִתְיַישְּׁבָה דַּעְתָּהּ — מוּטָב, וְאִם לָאו — מַאֲכִילִין אוֹתָהּ רוֹטֶב עַצְמוֹ, וְאִם נִתְיַישְּׁבָה דַּעְתָּהּ — מוּטָב, וְאִם לָאו — מַאֲכִילִין אוֹתָהּ שׁוּמָּן עַצְמוֹ. שֶׁאֵין לְךָ דָּבָר שֶׁעוֹמֵד בִּפְנֵי פִּקּוּחַ נֶפֶשׁ, חוּץ מֵעֲבוֹדָה זָרָה וְגִילּוּי עֲרָיוֹת וּשְׁפִיכוּת דָּמִים.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: With regard to **a pregnant woman who smelled consecrated meat or pig meat** and craved those specific foods, **one inserts a thin reed into the juice** of that item **and places it on her mouth. If her mind become settled** with that, **it is well. And if not, one feeds her the gravy itself** of that forbidden food. **If her mind becomes settled** with that, **it is well. And if not, one feeds her the fat** of the forbidden food **itself, as there is no** *halakha* **that stands in the way of saving a life except for** the prohibitions against **idol worship, and forbidden sexual relationships, and bloodshed.**
+**GEMARA: The Sages taught** in a *baraita*: With regard to **a pregnant woman who smelled consecrated meat or pig meat** and craved those specific foods, **one inserts a thin reed into the juice** of that item **and places it on her mouth. If her mind become settled** with that, **it is well. And if not, one feeds her the gravy itself** of that forbidden food. **If her mind becomes settled** with that, **it is well. And if not, one feeds her the fat** of the forbidden food **itself, as there is no** *halakha* **that stands in the way of saving a life except for** the prohibitions against **idol worship, and forbidden sexual relationships, and bloodshed.**
 
 
 ###### Yoma 82a:10
@@ -23807,7 +23807,7 @@ Similarly, with regard to **one upon whom a rockslide fell,** and there is **unc
 **גְּמָ׳** תָּנוּ רַבָּנַן: מִנַּיִין הָיוּ יוֹדְעִין שֶׁהֵאִירוּ עֵינָיו — מִשֶּׁיַּבְחִין בֵּין טוֹב לָרַע. אָמַר אַבָּיֵי: וּבְטַעְמָא.
 
 
-**GEMARA:** **The Sages taught: From where would they know that his eyes had recovered** their sight? It is **from when he can discern between good and bad** food, since under the influence of *bulmos* one eats food indiscriminately. **Abaye said:** It is **with tasting.** When he can distinguish the tastes of different foods his eyesight must have also recovered. For example, at night, although it is dark, the sign that his eyesight has been restored is that he is able to detect difference in tastes (*Me’iri*).
+**GEMARA: The Sages taught: From where would they know that his eyes had recovered** their sight? It is **from when he can discern between good and bad** food, since under the influence of *bulmos* one eats food indiscriminately. **Abaye said:** It is **with tasting.** When he can distinguish the tastes of different foods his eyesight must have also recovered. For example, at night, although it is dark, the sign that his eyesight has been restored is that he is able to detect difference in tastes (*Me’iri*).
 
 
 ###### Yoma 83a:15
@@ -24559,7 +24559,7 @@ Other *tanna’im* debated this same issue. **Rabbi Yosei, son of Rabbi Yehuda, 
 רַבִּי שִׁמְעוֹן בֶּן מְנַסְיָא אוֹמֵר: ״וְשָׁמְרוּ בְנֵי יִשְׂרָאֵל אֶת הַשַּׁבָּת״, אָמְרָה תּוֹרָה: חַלֵּל עָלָיו שַׁבָּת אַחַת כְּדֵי שֶׁיִּשְׁמוֹר שַׁבָּתוֹת הַרְבֵּה. אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: אִי הֲוַאי הָתָם, הֲוָה אָמֵינָא דִּידִי עֲדִיפָא מִדִּידְהוּ: ״וְחַי בָּהֶם״ — וְלֹא שֶׁיָּמוּת בָּהֶם.
 
 
-**Rabbi Shimon ben Menasya said:** It is stated: **“And the children of Israel shall keep Shabbat,** to observe Shabbat” (Exodus 31:16).**The Torah said: Desecrate one Shabbat on his behalf so he will observe many *Shabbatot*. Rav Yehuda said** that **Shmuel said: If I would** have been **there** among those Sages who debated this question, **I would have said** that **my proof is preferable to theirs,** as it states: “You shall keep My statutes and My ordinances, which a person shall do **and live by them”** (Leviticus 18:5), **and not that he** should **die by them.** In all circumstances, one must take care not to die as a result of fulfilling the mitzvot.
+**Rabbi Shimon ben Menasya said:** It is stated: **“And the children of Israel shall keep Shabbat,** to observe Shabbat” (Exodus 31:16). **The Torah said: Desecrate one Shabbat on his behalf so he will observe many *Shabbatot*. Rav Yehuda said** that **Shmuel said: If I would** have been **there** among those Sages who debated this question, **I would have said** that **my proof is preferable to theirs,** as it states: “You shall keep My statutes and My ordinances, which a person shall do **and live by them”** (Leviticus 18:5), **and not that he** should **die by them.** In all circumstances, one must take care not to die as a result of fulfilling the mitzvot.
 
 
 ###### Yoma 85b:4
@@ -24603,7 +24603,7 @@ The proof **of Rabbi Akiva** can **also** be refuted. He brought the case of rem
 **מַתְנִי׳** חַטָּאת וְאָשָׁם וַדַּאי — מְכַפְּרִין. מִיתָה וְיוֹם הַכִּפּוּרִים — מְכַפְּרִין עִם הַתְּשׁוּבָה. תְּשׁוּבָה — מְכַפֶּרֶת עַל עֲבֵירוֹת קַלּוֹת: עַל עֲשֵׂה, וְעַל לֹא תַעֲשֶׂה. וְעַל הַחֲמוּרוֹת הוּא תּוֹלֶה, עַד שֶׁיָּבֹא יוֹם הַכִּפּוּרִים וִיכַפֵּר. הָאוֹמֵר: אֶחֱטָא וְאָשׁוּב, אֶחֱטָא וְאָשׁוּב — אֵין מַסְפִּיקִין בְּיָדוֹ לַעֲשׂוֹת תְּשׁוּבָה. אֶחֱטָא וְיוֹם הַכִּפּוּרִים מְכַפֵּר — אֵין יוֹם הַכִּפּוּרִים מְכַפֵּר. עֲבֵירוֹת שֶׁבֵּין אָדָם לַמָּקוֹם — יוֹם הַכִּפּוּרִים מְכַפֵּר, עֲבֵירוֹת שֶׁבֵּין אָדָם לַחֲבֵירוֹ — אֵין יוֹם הַכִּפּוּרִים מְכַפֵּר, עַד שֶׁיְּרַצֶּה אֶת חֲבֵירוֹ.
 
 
-**MISHNA:** **A sin-offering,** which atones for unwitting performance of transgressions punishable by *karet*, and **a definite guilt-offering,** which is brought for robbery and misuse of consecrated items, **atone** for those sins. **Death and Yom Kippur atone** for sins when accompanied **by repentance. Repentance** itself **atones for minor transgressions, for** both **positive** mitzvot **and negative** mitzvot. **And** repentance places punishment **for severe** transgressions **in abeyance until Yom Kippur comes and** completely **atones** for the transgression. With regard to **one who says: I will sin and** then **I will repent, I will sin and I will repent,** Heaven **does not provide him the opportunity to repent,** and he will remain a sinner all his days. With regard to one who says: **I will sin and Yom Kippur** will **atone** for my sins, **Yom Kippur does not atone** for his sins. Furthermore, for **transgressions between a person and God, Yom Kippur atones;** however, for **transgressions between a person and another, Yom Kippur does not atone until he appeases** the **other** person.
+**MISHNA: A sin-offering,** which atones for unwitting performance of transgressions punishable by *karet*, and **a definite guilt-offering,** which is brought for robbery and misuse of consecrated items, **atone** for those sins. **Death and Yom Kippur atone** for sins when accompanied **by repentance. Repentance** itself **atones for minor transgressions, for** both **positive** mitzvot **and negative** mitzvot. **And** repentance places punishment **for severe** transgressions **in abeyance until Yom Kippur comes and** completely **atones** for the transgression. With regard to **one who says: I will sin and** then **I will repent, I will sin and I will repent,** Heaven **does not provide him the opportunity to repent,** and he will remain a sinner all his days. With regard to one who says: **I will sin and Yom Kippur** will **atone** for my sins, **Yom Kippur does not atone** for his sins. Furthermore, for **transgressions between a person and God, Yom Kippur atones;** however, for **transgressions between a person and another, Yom Kippur does not atone until he appeases** the **other** person.
 
 
 ###### Yoma 85b:8
@@ -25297,7 +25297,7 @@ The Gemara asks: **How could** Rav **act this way? Didn’t Rabbi Yosei bar Ḥa
 אֶלָּא: רַבִּי חֲנִינָא חֶלְמָא חָזֵי לֵיהּ לְרַב דְּזַקְפוּהוּ בְּדִיקְלָא, וּגְמִירִי דְּכֹל דְּזַקְפוּהוּ בְּדִיקְלָא — רֵישָׁא הָוֵי. אָמַר: שְׁמַע מִינַּהּ בָּעֵי לְמֶעְבַּד רְשׁוּתָא וְלָא אִיפַּיַּיס, כִּי הֵיכִי דְּלֵיזִיל וְלִגְמַר אוֹרָיְיתָא בְּבָבֶל.
 
 
-The Gemara explains: **Rather,** this is what happened: **Rabbi Ḥanina saw in a dream** that **Rav was being hung on a palm tree, and** he **learned** as a tradition that **anyone** about whom there is a dream in **which he was being hung on a palm tree will become the head** of a yeshiva. **He said: Learn from this that**providence has decreed that **he must eventually become the head** of the yeshiva. Therefore, **I will not be appeased, so that he will have to go and study Torah in Babylonia.** He was conscious of the principle that one kingdom cannot overlap with another, and he knew that once Rav was appointed leader, he, Rabbi Ḥanina, would have to abdicate his own position or die. Therefore, he delayed being appeased, so that Rav would go to Babylonia and be appointed there as head of the yeshiva. In this way, the dream would be fulfilled, as Rav would indeed be appointed as head of a yeshiva, but since he would be in Babylonia, Rabbi Ḥanina would not lose his own position.
+The Gemara explains: **Rather,** this is what happened: **Rabbi Ḥanina saw in a dream** that **Rav was being hung on a palm tree, and** he **learned** as a tradition that **anyone** about whom there is a dream in **which he was being hung on a palm tree will become the head** of a yeshiva. **He said: Learn from this that** providence has decreed that **he must eventually become the head** of the yeshiva. Therefore, **I will not be appeased, so that he will have to go and study Torah in Babylonia.** He was conscious of the principle that one kingdom cannot overlap with another, and he knew that once Rav was appointed leader, he, Rabbi Ḥanina, would have to abdicate his own position or die. Therefore, he delayed being appeased, so that Rav would go to Babylonia and be appointed there as head of the yeshiva. In this way, the dream would be fulfilled, as Rav would indeed be appointed as head of a yeshiva, but since he would be in Babylonia, Rabbi Ḥanina would not lose his own position.
 
 
 ###### Yoma 87b:4

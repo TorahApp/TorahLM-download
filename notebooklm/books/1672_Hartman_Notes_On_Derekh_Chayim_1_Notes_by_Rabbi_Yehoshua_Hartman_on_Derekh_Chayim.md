@@ -1321,7 +1321,7 @@ Version (He): Derech Chaim, with footnotes and annotations by Rabbi Yehoshua D. 
 [https://torahapp.org/share/book/Notes%20by%20Rabbi%20Yehoshua%20Hartman%20on%20Derekh%20Chayim/s/Introduction/r/163](https://torahapp.org/share/book/Notes%20by%20Rabbi%20Yehoshua%20Hartman%20on%20Derekh%20Chayim/s/Introduction/r/163)
 
 
-(163) מוסיף בזה טעם שני. ובעוד שטעמו הראשון שִייך את דברי המוסר לדין ["מייסר אותו בדין, שכך יעשה וכך לא יעשה"], הרי טעמו השני משייך את דברי מוסר אל **מדת** הדין, וכמו שמבאר. ובסמוך יוסיף טעם שלישי.
+(163) <>מוסיף בזה טעם שני. ובעוד שטעמו הראשון שִייך את דברי המוסר לדין ["מייסר אותו בדין, שכך יעשה וכך לא יעשה"], הרי טעמו השני משייך את דברי מוסר אל **מדת** הדין, וכמו שמבאר. ובסמוך יוסיף טעם שלישי.
 
 
 ###### Notes by Rabbi Yehoshua Hartman on Derekh Chayim, Introduction 164
@@ -21254,7 +21254,7 @@ Version (He): Derech Chaim, with footnotes and annotations by Rabbi Yehoshua D. 
 [https://torahapp.org/share/book/Notes%20by%20Rabbi%20Yehoshua%20Hartman%20on%20Derekh%20Chayim/r/2:2:127](https://torahapp.org/share/book/Notes%20by%20Rabbi%20Yehoshua%20Hartman%20on%20Derekh%20Chayim/r/2:2:127)
 
 
-(342) ובמקום "מעלה אני עליכם **כאילו עשיתם אתם", אמרו "מעלה אני עליכם שכר הרבה**". וראה בשנויי נוסחאות המודפס במשניות.
+(342) ובמקום "מעלה אני עליכם **כאילו עשיתם אתם", אמרו "מעלה אני עליכם &שכר הרבה**". וראה בשנויי נוסחאות המודפס במשניות.
 
 
 ###### Notes by Rabbi Yehoshua Hartman on Derekh Chayim 2:2:128

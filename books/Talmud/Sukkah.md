@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English (Segments: 1356, License: CC-BY
 **סוּכָּה** שֶׁהִיא גְּבוֹהָה לְמַעְלָה מֵעֶשְׂרִים אַמָּה — פְּסוּלָה. וְרַבִּי יְהוּדָה מַכְשִׁיר.
 
 
-**MISHNA:** **A *sukka*,** i.e., its roofing, which is the main and most crucial element of the mitzva, **that is more than twenty cubits high is unfit. Rabbi Yehuda deems it fit.**
+**MISHNA: A *sukka*,** i.e., its roofing, which is the main and most crucial element of the mitzva, **that is more than twenty cubits high is unfit. Rabbi Yehuda deems it fit.**
 
 
 ###### Sukkah 2a:2
@@ -51,7 +51,7 @@ Similarly, a *sukka* **that is not** even **ten handbreadths high, and** one **t
 **גְּמָ׳** תְּנַן הָתָם: מָבוֹי שֶׁהוּא גָּבוֹהַּ מֵעֶשְׂרִים אַמָּה — יְמַעֵט. רַבִּי יְהוּדָה אוֹמֵר: אֵינוֹ צָרִיךְ.
 
 
-**GEMARA:** **We learned** a similar *halakha* in a mishna **there,** in tractate *Eiruvin* (2a): In the case of **an alleyway that is higher than twenty cubits,** i.e., the beam that was placed across the end of an alleyway that opens into a public domain in order to permit carrying within the alleyway on Shabbat is higher than twenty cubits, **one** must **diminish** the height of the beam in order to permit carrying within the alleyway. **Rabbi Yehuda says he need not** do so, and although the beam lies higher than twenty cubits, the alleyway is qualified to permit carrying within.
+**GEMARA: We learned** a similar *halakha* in a mishna **there,** in tractate *Eiruvin* (2a): In the case of **an alleyway that is higher than twenty cubits,** i.e., the beam that was placed across the end of an alleyway that opens into a public domain in order to permit carrying within the alleyway on Shabbat is higher than twenty cubits, **one** must **diminish** the height of the beam in order to permit carrying within the alleyway. **Rabbi Yehuda says he need not** do so, and although the beam lies higher than twenty cubits, the alleyway is qualified to permit carrying within.
 
 
 ###### Sukkah 2a:4
@@ -2536,7 +2536,7 @@ The Gemara answers: **There,** with regard to ritual fringes, **another verse is
 **גְּמָ׳** אָמַר רָבָא: לֹא שָׁנוּ אֶלָּא בְּאִילָן שֶׁצִּלָּתוֹ מְרוּבָּה מֵחֲמָתוֹ, אֲבָל חֲמָתוֹ מְרוּבָּה מִצִּלָּתוֹ — כְּשֵׁרָה.
 
 
-**GEMARA:** **Rava said: They taught** this *halakha* that a *sukka* beneath a tree is unfit **only with regard to a tree whose shade is greater than its sunlight,** as the source of the shade in the *sukka* is the tree and not the roofing. **However, if its sunlight is greater than its shade,** the *sukka* **is fit,** as in that case the roofing provides the shade.
+**GEMARA: Rava said: They taught** this *halakha* that a *sukka* beneath a tree is unfit **only with regard to a tree whose shade is greater than its sunlight,** as the source of the shade in the *sukka* is the tree and not the roofing. **However, if its sunlight is greater than its shade,** the *sukka* **is fit,** as in that case the roofing provides the shade.
 
 
 ###### Sukkah 9b:3
@@ -2814,7 +2814,7 @@ The Gemara answers: The first *tanna* agrees that if the roofing of the lower *s
 **גְּמָ׳** אָמַר רַב חִסְדָּא: לֹא שָׁנוּ אֶלָּא מִפְּנֵי הַנֶּשֶׁר. אֲבָל לְנָאוֹתָהּ — כְּשֵׁרָה. פְּשִׁיטָא, מִפְּנֵי הַנֶּשֶׁר תְּנַן! מַהוּ דְּתֵימָא: הוּא הַדִּין דַּאֲפִילּוּ לְנָאוֹתָהּ, וְהַאי דְּקָתָנֵי מִפְּנֵי הַנֶּשֶׁר — אוֹרְחָא דְמִילְּתָא קָתָנֵי, קָא מַשְׁמַע לַן.
 
 
-**GEMARA:** **Rav Ḥisda said:** The Sages **taught** the ruling that the sheet renders the *sukka* unfit **only** when it is placed underneath the roofing **due to the falling leaves; however,** if his intent was to spread the sheet for decorative purposes **to beautify** the *sukka*, it is not in the category of roofing and the *sukka* is **fit.** The Gemara asks: This is **obvious,** as: **Due to the falling leaves,** is what **we learned** in the mishna. The Gemara answers: **Lest you say** that **the same is true,** i.e., the *sukka* is unfit, **even** when the sheet was spread **to beautify** the *sukka*, **and** the reason **that** the mishna **teaches** specifically the case where one spread the sheet **due to the falling leaves** is that the mishna **teaches the matter,** spreading a sheet in the *sukka*, **in the manner in which it** typically occurs. Rav Ḥisda **teaches us** that the formulation of the mishna is precise and the *halakha* applies specifically to the case cited. If one spread the sheet for decorative purposes, it does not render the *sukka* unfit.
+**GEMARA: Rav Ḥisda said:** The Sages **taught** the ruling that the sheet renders the *sukka* unfit **only** when it is placed underneath the roofing **due to the falling leaves; however,** if his intent was to spread the sheet for decorative purposes **to beautify** the *sukka*, it is not in the category of roofing and the *sukka* is **fit.** The Gemara asks: This is **obvious,** as: **Due to the falling leaves,** is what **we learned** in the mishna. The Gemara answers: **Lest you say** that **the same is true,** i.e., the *sukka* is unfit, **even** when the sheet was spread **to beautify** the *sukka*, **and** the reason **that** the mishna **teaches** specifically the case where one spread the sheet **due to the falling leaves** is that the mishna **teaches the matter,** spreading a sheet in the *sukka*, **in the manner in which it** typically occurs. Rav Ḥisda **teaches us** that the formulation of the mishna is precise and the *halakha* applies specifically to the case cited. If one spread the sheet for decorative purposes, it does not render the *sukka* unfit.
 
 
 ###### Sukkah 10a:15
@@ -3106,7 +3106,7 @@ The Gemara answers: **If he said the *halakha* is in accordance with** the opini
 **גְּמָ׳** יָתֵיב רַב יוֹסֵף קַמֵּיהּ דְּרַב הוּנָא, וְיָתֵיב וְקָאָמַר: אוֹ שֶׁקְּצָצָן כְּשֵׁרָה, וְאָמַר רַב: צָרִיךְ לְנַעְנֵעַ.
 
 
-**GEMARA:** **Rav Yosef sat before Rav Huna, and he sat and said,** citing the mishna: **Or if he cut them, it is fit.** He added: **And Rav said** that it is not enough merely to cut the climbing plants; one **is obligated** to **move** the branches, thereby performing an action with the branches in order to render the roofing fit. When he placed the climbing plants atop the *sukka*, they were attached and therefore unfit roofing. When he ultimately cut them, it was as if the *sukka* were roofed by itself. In that case, the *sukka* is unfit due to the principle: Prepare it, and not from that which has already been prepared, derived from the verse: “You shall prepare for you the festival of *Sukkot*” (Deuteronomy 16:13).
+**GEMARA: Rav Yosef sat before Rav Huna, and he sat and said,** citing the mishna: **Or if he cut them, it is fit.** He added: **And Rav said** that it is not enough merely to cut the climbing plants; one **is obligated** to **move** the branches, thereby performing an action with the branches in order to render the roofing fit. When he placed the climbing plants atop the *sukka*, they were attached and therefore unfit roofing. When he ultimately cut them, it was as if the *sukka* were roofed by itself. In that case, the *sukka* is unfit due to the principle: Prepare it, and not from that which has already been prepared, derived from the verse: “You shall prepare for you the festival of *Sukkot*” (Deuteronomy 16:13).
 
 
 ###### Sukkah 11a:12
@@ -3420,7 +3420,7 @@ Apropos this verse, the Gemara asks: **These myrtle** branches **are** the same 
 **מַתְנִי׳** חֲבִילֵי קַשׁ וַחֲבִילֵי עֵצִים וַחֲבִילֵי זְרָדִין — אֵין מְסַכְּכִין בָּהֶן. וְכוּלָּן שֶׁהִתִּירָן — כְּשֵׁרוֹת. וְכוּלָּן כְּשֵׁרוֹת לִדְפָנוֹת.
 
 
-**MISHNA:** **One** may **not roof** a *sukka* **with bundles of straw** tied with rope, **or bundles of wood, or bundles of twigs. And** with regard to **all of** the bundles, **if one untied them,** they are **fit** for use in roofing the *sukka*, as their lack of fitness is due to the fact that the bundles are tied. **And** even when tied, **all of** the bundles are **fit for** use in constructing the **walls** of the *sukka*.
+**MISHNA: One** may **not roof** a *sukka* **with bundles of straw** tied with rope, **or bundles of wood, or bundles of twigs. And** with regard to **all of** the bundles, **if one untied them,** they are **fit** for use in roofing the *sukka*, as their lack of fitness is due to the fact that the bundles are tied. **And** even when tied, **all of** the bundles are **fit for** use in constructing the **walls** of the *sukka*.
 
 
 ###### Sukkah 12a:9
@@ -3431,7 +3431,7 @@ Apropos this verse, the Gemara asks: **These myrtle** branches **are** the same 
 **גְּמָ׳** אָמַר רַבִּי יַעֲקֹב: שְׁמַעִית מִינֵּיהּ דְּרַבִּי יוֹחָנָן תַּרְתֵּי: חֲדָא — הָא, וְאִידַּךְ — הַחוֹטֵט בַּגָּדִישׁ לַעֲשׂוֹת לוֹ סוּכָּה — אֵינָהּ סוּכָּה.
 
 
-**GEMARA:** **Rabbi Ya’akov said: I heard** explanations **from Rabbi Yoḥanan** for **two** similar *halakhot* of *sukka*: **One** with regard to the *halakha* in **this** mishna that bundles may not be used in roofing the *sukka*, **and the other** with regard to the mishna below, pertaining to **one who hollows out** space in **a stack of grain** by removing sheaves from the bottom of the stack **to establish a *sukka* for him.** In that case, the space is surrounded by grain on the sides and above, and therefore it is **not a *sukka*.**
+**GEMARA: Rabbi Ya’akov said: I heard** explanations **from Rabbi Yoḥanan** for **two** similar *halakhot* of *sukka*: **One** with regard to the *halakha* in **this** mishna that bundles may not be used in roofing the *sukka*, **and the other** with regard to the mishna below, pertaining to **one who hollows out** space in **a stack of grain** by removing sheaves from the bottom of the stack **to establish a *sukka* for him.** In that case, the space is surrounded by grain on the sides and above, and therefore it is **not a *sukka*.**
 
 
 ###### Sukkah 12a:10
@@ -3971,7 +3971,7 @@ Apropos a pitchfork, the Gemara cites a related aggadic teaching: **Rabbi Elazar
 **מַתְנִי׳** מְסַכְּכִין בִּנְסָרִים, דִּבְרֵי רַבִּי יְהוּדָה, וְרַבִּי מֵאִיר אוֹסֵר. נָתַן עָלֶיהָ נֶסֶר שֶׁהוּא רָחָב אַרְבָּעָה טְפָחִים — כְּשֵׁרָה, וּבִלְבַד שֶׁלֹּא יִישַׁן תַּחְתָּיו.
 
 
-**MISHNA:** **One** may **roof** the *sukka* **with boards** like those used in the ceiling of a house; this is **the statement of Rabbi Yehuda. Rabbi Meir prohibits** their use. **If one placed a board that is four handbreadths wide atop** the *sukka*, the *sukka* **is fit.** He fulfills his obligation, **provided he does not sleep beneath** the board.
+**MISHNA: One** may **roof** the *sukka* **with boards** like those used in the ceiling of a house; this is **the statement of Rabbi Yehuda. Rabbi Meir prohibits** their use. **If one placed a board that is four handbreadths wide atop** the *sukka*, the *sukka* **is fit.** He fulfills his obligation, **provided he does not sleep beneath** the board.
 
 
 ###### Sukkah 14a:11
@@ -3982,7 +3982,7 @@ Apropos a pitchfork, the Gemara cites a related aggadic teaching: **Rabbi Elazar
 **גְּמָ׳** אָמַר רַב: מַחְלוֹקֶת בִּנְסָרִין שֶׁיֵּשׁ בָּהֶן אַרְבָּעָה, דְּרַבִּי מֵאִיר אִית לֵיהּ גְּזֵרַת תִּקְרָה, וְרַבִּי יְהוּדָה לֵית לֵיהּ גְּזֵרַת תִּקְרָה. אֲבָל בִּנְסָרִין שֶׁאֵין בָּהֶן אַרְבָּעָה — דִּבְרֵי הַכֹּל כְּשֵׁרָה. וּשְׁמוּאֵל אָמַר: בְּשֶׁאֵין בָּהֶן אַרְבָּעָה מַחֲלוֹקֶת, אֲבָל יֵשׁ בָּהֶן אַרְבָּעָה — דִּבְרֵי הַכֹּל פְּסוּלָה.
 
 
-**GEMARA:** **Rav said: The dispute is with regard to boards that have four** handbreadths **in their** width, the standard size for boards used in house ceilings, as **Rabbi Meir is of** the opinion that the Sages issued **the decree of the roof.** In that case, the roofing of the *sukka* with boards that wide could be confused with a ceiling. If it were permitted to roof the *sukka* with a board that size, one might come to sleep beneath the ceiling of his own home during the Festival. **And Rabbi Yehuda is not of** the opinion that the Sages issued **the decree of the roof. However, with regard to boards that do not have four** handbreadths **in their** width, **everyone agrees that** the *sukka* **is fit. And Shmuel said: The dispute is with regard to boards that do not have four** handbreadths **in their** width; **however,** if **they have four** handbreadths **in their** width, **everyone agrees that it is unfit.**
+**GEMARA: Rav said: The dispute is with regard to boards that have four** handbreadths **in their** width, the standard size for boards used in house ceilings, as **Rabbi Meir is of** the opinion that the Sages issued **the decree of the roof.** In that case, the roofing of the *sukka* with boards that wide could be confused with a ceiling. If it were permitted to roof the *sukka* with a board that size, one might come to sleep beneath the ceiling of his own home during the Festival. **And Rabbi Yehuda is not of** the opinion that the Sages issued **the decree of the roof. However, with regard to boards that do not have four** handbreadths **in their** width, **everyone agrees that** the *sukka* **is fit. And Shmuel said: The dispute is with regard to boards that do not have four** handbreadths **in their** width; **however,** if **they have four** handbreadths **in their** width, **everyone agrees that it is unfit.**
 
 
 ###### Sukkah 14a:12
@@ -4362,7 +4362,7 @@ The Gemara answers: One may not use boards of this sort for roofing his *sukka*.
 **גְּמָ׳** לֵימָא תֶּיהְוֵי תְּיוּבְתָּא דְּרַב הוּנָא בְּרֵיהּ דְּרַב יְהוֹשֻׁעַ. דְּאִתְּמַר: פָּרוּץ כְּעוֹמֵד, רַב פָּפָּא אָמַר: מוּתָּר. וְרַב הוּנָא בְּרֵיהּ דְּרַב יְהוֹשֻׁעַ אָמַר: אָסוּר!
 
 
-**GEMARA:** **Let us say,** based on the mishna, **that this will be a conclusive refutation of** the opinion of **Rav Huna, son of Rav Yehoshua, as it is stated** that the *amora’im* disagreed concerning the following matter: With regard to the domains of Shabbat, if **the breached** segment **is equal to the standing** segment, is it deemed a partition or not? **Rav Pappa said: It is permitted** to carry within the partition; as long as the breached segment is not greater, it is considered a solid partition. **Rav Huna, son of Rav Yehoshua, said: It is prohibited** to carry within the partition, unless the standing portion is greater. Apparently, from the mishna, even if the fit roofing is equal to the unfit skewers and boards, the *sukka* is fit, contrary to the opinion of Rav Huna, son of Rav Yehoshua.
+**GEMARA: Let us say,** based on the mishna, **that this will be a conclusive refutation of** the opinion of **Rav Huna, son of Rav Yehoshua, as it is stated** that the *amora’im* disagreed concerning the following matter: With regard to the domains of Shabbat, if **the breached** segment **is equal to the standing** segment, is it deemed a partition or not? **Rav Pappa said: It is permitted** to carry within the partition; as long as the breached segment is not greater, it is considered a solid partition. **Rav Huna, son of Rav Yehoshua, said: It is prohibited** to carry within the partition, unless the standing portion is greater. Apparently, from the mishna, even if the fit roofing is equal to the unfit skewers and boards, the *sukka* is fit, contrary to the opinion of Rav Huna, son of Rav Yehoshua.
 
 
 ###### Sukkah 15a:15
@@ -4533,7 +4533,7 @@ The mishna states: In the case of **one who hollows out** and creates a space in
 **מַתְנִי׳** הַמְשַׁלְשֵׁל דְּפָנוֹת מִלְמַעְלָה לְמַטָּה, אִם גָּבוֹהַּ מִן הָאָרֶץ שְׁלֹשָׁה טְפָחִים — פְּסוּלָה. מִלְּמַטָּה לְמַעְלָה, אִם גָּבוֹהַּ עֲשָׂרָה טְפָחִים — כְּשֵׁרָה. רַבִּי יוֹסֵי אוֹמֵר: כְּשֵׁם שֶׁמִּלְּמַטָּה לְמַעְלָה עֲשָׂרָה טְפָחִים, כָּךְ מִלְמַעְלָה לְמַטָּה עֲשָׂרָה טְפָחִים.
 
 
-**MISHNA:** **One who lowers the walls** of the *sukka* **from up downward, if** the lower edge of the wall is **three handbreadths above the ground,** the *sukka* is **unfit.** Since animals can enter through that space, it is not the wall of a fit *sukka*. However, if one constructs the wall from **down upward, if** the wall is **ten handbreadths high,** even if it does not reach the roofing, the *sukka* is **fit. Rabbi Yosei says: Just as** a wall built **from down upward** must be **ten handbreadths, so too,** in a case where one lowers the wall **from up downward,** it must be **ten handbreadths** in length. Regardless of its height off the ground, it is the wall of a fit *sukka*, as the legal status of a ten-handbreadth partition is that of a full-fledged partition in all areas of *halakha*.
+**MISHNA: One who lowers the walls** of the *sukka* **from up downward, if** the lower edge of the wall is **three handbreadths above the ground,** the *sukka* is **unfit.** Since animals can enter through that space, it is not the wall of a fit *sukka*. However, if one constructs the wall from **down upward, if** the wall is **ten handbreadths high,** even if it does not reach the roofing, the *sukka* is **fit. Rabbi Yosei says: Just as** a wall built **from down upward** must be **ten handbreadths, so too,** in a case where one lowers the wall **from up downward,** it must be **ten handbreadths** in length. Regardless of its height off the ground, it is the wall of a fit *sukka*, as the legal status of a ten-handbreadth partition is that of a full-fledged partition in all areas of *halakha*.
 
 
 ###### Sukkah 16a:10
@@ -4905,7 +4905,7 @@ Rabba maintains that since the two requisite measures of unfitness are not equal
 הָתָם כִּדְקָתָנֵי טַעְמָא, אָמַר רַבִּי שִׁמְעוֹן: מָה טַעַם — הוֹאִיל וְרָאוּי לְטַמֵּא מוֹשָׁב. כְּדִתְנַן: הַמְקַצֵּעַ מִכּוּלָּן טֶפַח עַל טֶפַח — טָמֵא.
 
 
-The Gemara rejects this. **There, it is as the reason is taught** that **Rabbi Shimon said: What is the reason** that these different fabrics combine? They combine **since** all the component materials **are fit to become ritually impure** through the ritual impurity imparted to **a seat** upon which a *zav* sits, as they can each be used to patch a saddle or saddlecloth. Since they are all suitable for the same use, they join together with regard to the *halakhot* of ritual impurity.**As we learned** in a mishna: In the case of **one who trims** and processes a piece **of any of** the above-mentioned materials measuring one **handbreadth by** one **handbreadth,** that piece **is** capable of becoming **ritually impure.** There is a certain *halakha* for which each of the different materials has the same measure; they therefore join together in other areas as well.
+The Gemara rejects this. **There, it is as the reason is taught** that **Rabbi Shimon said: What is the reason** that these different fabrics combine? They combine **since** all the component materials **are fit to become ritually impure** through the ritual impurity imparted to **a seat** upon which a *zav* sits, as they can each be used to patch a saddle or saddlecloth. Since they are all suitable for the same use, they join together with regard to the *halakhot* of ritual impurity. **As we learned** in a mishna: In the case of **one who trims** and processes a piece **of any of** the above-mentioned materials measuring one **handbreadth by** one **handbreadth,** that piece **is** capable of becoming **ritually impure.** There is a certain *halakha* for which each of the different materials has the same measure; they therefore join together in other areas as well.
 
 
 ###### Sukkah 17b:8
@@ -5412,7 +5412,7 @@ The case of **mortar that is** liquid and can be **poured proves** that there ar
 **מַתְנִי׳** הָעוֹשֶׂה סוּכָּתוֹ כְּמִין צְרִיף, אוֹ שֶׁסְּמָכָהּ לְכוֹתֶל — רַבִּי אֱלִיעֶזֶר פּוֹסֵל מִפְּנֵי שֶׁאֵין לָהּ גַּג, וַחֲכָמִים מַכְשִׁירִין.
 
 
-**MISHNA:** **One who establishes his *sukka* like a type of circular hut,** with no roof whose walls slope down from the center **or who rested** the *sukka* **against the wall,** by taking long branches and placing one end on the ground and leaning the other end against the wall to establish a structure with no roof, **Rabbi Eliezer deems it unfit because it does not have a roof, and the Rabbis deem it fit;** as, in their opinion, the roof and the walls may be a single entity, indistinguishable from each other.
+**MISHNA: One who establishes his *sukka* like a type of circular hut,** with no roof whose walls slope down from the center **or who rested** the *sukka* **against the wall,** by taking long branches and placing one end on the ground and leaning the other end against the wall to establish a structure with no roof, **Rabbi Eliezer deems it unfit because it does not have a roof, and the Rabbis deem it fit;** as, in their opinion, the roof and the walls may be a single entity, indistinguishable from each other.
 
 
 ###### Sukkah 19b:3
@@ -5423,7 +5423,7 @@ The case of **mortar that is** liquid and can be **poured proves** that there ar
 **גְּמָ׳** תָּנָא: מוֹדֶה רַבִּי אֱלִיעֶזֶר שֶׁאִם הִגְבִּיהָהּ מִן הַקַּרְקַע טֶפַח, אוֹ שֶׁהִפְלִיגָהּ מִן הַכּוֹתֶל טֶפַח — שֶׁהִיא כְּשֵׁרָה.
 
 
-**GEMARA:** **It was taught** in a *baraita*: **Rabbi Eliezer concedes that if one lifted** one of these types of *sukkot* **off the ground at least** one **handbreadth,** thereby creating a vertical wall, **or if one distanced** the *sukka* resting against the wall **one handbreadth from the wall,** the *sukka* is fit. In these cases, the difference between the wall and the roof is conspicuous.
+**GEMARA: It was taught** in a *baraita*: **Rabbi Eliezer concedes that if one lifted** one of these types of *sukkot* **off the ground at least** one **handbreadth,** thereby creating a vertical wall, **or if one distanced** the *sukka* resting against the wall **one handbreadth from the wall,** the *sukka* is fit. In these cases, the difference between the wall and the roof is conspicuous.
 
 
 ###### Sukkah 19b:4
@@ -5778,7 +5778,7 @@ It **is taught** in a *baraita* that **Rabbi Ḥananya said: When I descended to
 **הַיָּשֵׁן תַּחַת הַמִּטָּה** בַּסּוּכָּה — לֹא יָצָא יְדֵי חוֹבָתוֹ. אָמַר רַבִּי יְהוּדָה: נוֹהֲגִין הָיִינוּ שֶׁהָיִינוּ יְשֵׁנִים תַּחַת הַמִּטָּה בִּפְנֵי הַזְּקֵנִים, וְלֹא אָמְרוּ לָנוּ דָּבָר.
 
 
-**MISHNA:** **One who sleeps beneath the bed in the *sukka* did not fulfill his obligation,** because the bed constitutes a tent that serves as a barrier between him and the roofing of the *sukka*. **Rabbi Yehuda said: It was our custom that we would sleep beneath the bed before the Elders and they did not say anything to us** to the effect that we are not fulfilling our obligation. Apparently, the halakhic status of the bed is not like that of a tent and it does not prevent fulfillment of the mitzva.
+**MISHNA: One who sleeps beneath the bed in the *sukka* did not fulfill his obligation,** because the bed constitutes a tent that serves as a barrier between him and the roofing of the *sukka*. **Rabbi Yehuda said: It was our custom that we would sleep beneath the bed before the Elders and they did not say anything to us** to the effect that we are not fulfilling our obligation. Apparently, the halakhic status of the bed is not like that of a tent and it does not prevent fulfillment of the mitzva.
 
 
 ###### Sukkah 20b:11
@@ -6015,7 +6015,7 @@ The Gemara questions the formulation of the *baraita*. **And let** Rabbi Shimon 
 **מַתְנִי׳** הַסּוֹמֵךְ סוּכָּתוֹ בְּכַרְעֵי הַמִּטָּה — כְּשֵׁרָה. רַבִּי יְהוּדָה אוֹמֵר: אִם אֵינָהּ יְכוֹלָה לַעֲמוֹד בִּפְנֵי עַצְמָהּ — פְּסוּלָה.
 
 
-**MISHNA:** **One who supports his *sukka* on the legs of the bed,** i.e., he leans the *sukka* roofing on a bed, the *sukka* **is fit. Rabbi Yehuda says: If** the *sukka* **cannot stand in and of itself** without support of the bed, **it is unfit.**
+**MISHNA: One who supports his *sukka* on the legs of the bed,** i.e., he leans the *sukka* roofing on a bed, the *sukka* **is fit. Rabbi Yehuda says: If** the *sukka* **cannot stand in and of itself** without support of the bed, **it is unfit.**
 
 
 ###### Sukkah 21b:11
@@ -6062,7 +6062,7 @@ The Gemara asks: **What is** the practical difference **between them?** The Gema
 **מַתְנִי׳** סוּכָּה הַמְדוּבְלֶלֶת וְשֶׁצִּילָּתָהּ מְרוּבָּה מֵחַמָּתָהּ — כְּשֵׁרָה. הַמְעוּבָּה כְּמִין בַּיִת, אַף עַל פִּי שֶׁאֵין הַכּוֹכָבִים נִרְאִין מִתּוֹכָהּ — כְּשֵׁרָה.
 
 
-**MISHNA:** **A *sukka* that is *meduvlelet* and whose shade exceeds its sunlight is fit.** A *sukka* whose roofing **is thick like a house of sorts, even though** it is so thick **that the stars cannot be seen from within it, is fit.**
+**MISHNA: A *sukka* that is *meduvlelet* and whose shade exceeds its sunlight is fit.** A *sukka* whose roofing **is thick like a house of sorts, even though** it is so thick **that the stars cannot be seen from within it, is fit.**
 
 
 ###### Sukkah 22a:2
@@ -6693,7 +6693,7 @@ The Gemara continues: **And the other** *tanna*, Rabbi Yosei HaGelili, **derives
 **גְּמָ׳** אָמַר רַב אַחָא בַּר יַעֲקֹב: כׇּל מְחִיצָה שֶׁאֵינָהּ יְכוֹלָה לַעֲמוֹד בְּרוּחַ מְצוּיָה — אֵינָהּ מְחִיצָה.
 
 
-**GEMARA:** **Rav Aḥa bar Ya’akov said: Any partition that is not able to stand in a typical wind,** but rather is blown to and fro, **is not a partition.**
+**GEMARA: Rav Aḥa bar Ya’akov said: Any partition that is not able to stand in a typical wind,** but rather is blown to and fro, **is not a partition.**
 
 
 ###### Sukkah 24b:11
@@ -6795,7 +6795,7 @@ The Gemara answers: The reason that it is permitted to carry only if the enclose
 **מַתְנִי׳** שְׁלוּחֵי מִצְוָה — פְּטוּרִין מִן הַסּוּכָּה. חוֹלִין וּמְשַׁמְּשֵׁיהֶן — פְּטוּרִין מִן הַסּוּכָּה. אוֹכְלִין וְשׁוֹתִין עֲרַאי חוּץ לַסּוּכָּה.
 
 
-**MISHNA:** **Those on the path** to perform **a mitzva are exempt from the** mitzva of ***sukka*.** The **ill and their caretakers are exempt from the** mitzva of ***sukka*. One** may **eat and drink** in the framework of a **casual** meal **outside the *sukka*.**
+**MISHNA: Those on the path** to perform **a mitzva are exempt from the** mitzva of ***sukka*.** The **ill and their caretakers are exempt from the** mitzva of ***sukka*. One** may **eat and drink** in the framework of a **casual** meal **outside the *sukka*.**
 
 
 ###### Sukkah 25a:5
@@ -7302,7 +7302,7 @@ In contrast, the mishna relates: **And when they gave Rabbi Tzadok less than an 
 **מַתְנִי׳** רַבִּי אֱלִיעֶזֶר אוֹמֵר: אַרְבַּע עֶשְׂרֵה סְעוּדוֹת חַיָּיב אָדָם לֶאֱכוֹל בַּסּוּכָּה, אַחַת בְּיוֹם וְאַחַת בַּלַּיְלָה. וַחֲכָמִים אוֹמְרִים: אֵין לַדָּבָר קִצְבָה, חוּץ מִלֵּילֵי יוֹם טוֹב רִאשׁוֹן שֶׁל חַג בִּלְבַד.
 
 
-**MISHNA:** **Rabbi Eliezer says: A person is obligated to eat fourteen meals in the *sukka*** over the course of the seven days of the festival of *Sukkot*, **one during the day** each day **and one at night** each night. **And the Rabbis say: There is no quota** for the number of meals, and one may choose whether or not to eat any of the meals **except for the** meal on the **evening of the first Festival** day **of *Sukkot*,** which one is required to eat in the *sukka*.
+**MISHNA: Rabbi Eliezer says: A person is obligated to eat fourteen meals in the *sukka*** over the course of the seven days of the festival of *Sukkot*, **one during the day** each day **and one at night** each night. **And the Rabbis say: There is no quota** for the number of meals, and one may choose whether or not to eat any of the meals **except for the** meal on the **evening of the first Festival** day **of *Sukkot*,** which one is required to eat in the *sukka*.
 
 
 ###### Sukkah 27a:4
@@ -7817,7 +7817,7 @@ The mishna relates: There was **an incident where the daughter-in-law of** Shamm
 **מַתְנִי׳** כׇּל שִׁבְעַת הַיָּמִים אָדָם עוֹשֶׂה סוּכָּתוֹ קֶבַע, וּבֵיתוֹ עֲרַאי. יָרְדוּ גְּשָׁמִים, מֵאֵימָתַי מוּתָּר לְפַנּוֹת — מִשֶּׁתִּסְרַח הַמִּקְפָּה. מָשְׁלוּ מָשָׁל לְמָה הַדָּבָר דּוֹמֶה — לְעֶבֶד שֶׁבָּא לִמְזוֹג כּוֹס לְרַבּוֹ, וְשָׁפַךְ לוֹ קִיתוֹן עַל פָּנָיו.
 
 
-**MISHNA:** **All seven days** of *Sukkot*, **a person renders his *sukka*** his **permanent** residence **and his house** his **temporary** residence. If **rain fell, from when is it permitted to vacate** the *sukka*? It is permitted **from** the point that it is raining so hard **that the congealed dish will spoil.** The Sages **told a parable: To what is this matter comparable?** It is comparable **to a servant who comes to pour wine for his master, and he pours a jug [*kiton*] of water in his face** to show him that his presence is not desired. So too, in the *sukka*, rain is an indication that the Holy One, Blessed be He, does not want the person to fulfill the mitzva of *sukka*.
+**MISHNA: All seven days** of *Sukkot*, **a person renders his *sukka*** his **permanent** residence **and his house** his **temporary** residence. If **rain fell, from when is it permitted to vacate** the *sukka*? It is permitted **from** the point that it is raining so hard **that the congealed dish will spoil.** The Sages **told a parable: To what is this matter comparable?** It is comparable **to a servant who comes to pour wine for his master, and he pours a jug [*kiton*] of water in his face** to show him that his presence is not desired. So too, in the *sukka*, rain is an indication that the Holy One, Blessed be He, does not want the person to fulfill the mitzva of *sukka*.
 
 
 ###### Sukkah 28b:9
@@ -7828,7 +7828,7 @@ The mishna relates: There was **an incident where the daughter-in-law of** Shamm
 **גְּמָ׳** תָּנוּ רַבָּנַן: כׇּל שִׁבְעַת הַיָּמִים אָדָם עוֹשֶׂה סוּכָּתוֹ קֶבַע וּבֵיתוֹ עֲרַאי, כֵּיצַד? הָיוּ לוֹ כֵּלִים נָאִים מַעֲלָן לַסּוּכָּה, מַצָּעוֹת נָאוֹת — מַעֲלָן לַסּוּכָּה, אוֹכֵל וְשׁוֹתֶה וּמְטַיֵּיל בַּסּוּכָּה. מְנָא הָנֵי מִילֵּי? דְּתָנוּ רַבָּנַן: ״תֵּשְׁבוּ״ — כְּעֵין תָּדוּרוּ, מִכָּאן אָמְרוּ: כׇּל שִׁבְעַת הַיָּמִים עוֹשֶׂה אָדָם סוּכָּתוֹ קֶבַע וּבֵיתוֹ עֲרַאי. כֵּיצַד? הָיוּ לוֹ כֵּלִים נָאִים — מַעֲלָן לַסּוּכָּה, מַצָּעוֹת נָאוֹת — מַעֲלָן לַסּוּכָּה, אוֹכֵל וְשׁוֹתֶה וּמְטַיֵּיל בַּסּוּכָּה וּמְשַׁנֵּן בַּסּוּכָּה.
 
 
-**GEMARA:** **The Sages taught: All seven days** of *Sukkot*, **a person renders his *sukka*** his **permanent** residence **and his house** his **temporary** residence. **How so? If he has beautiful vessels, he takes them up to the *sukka*,** which was typically built on the roof. **If he has beautiful bedding, he takes it up to the *sukka*. He eats and drinks and relaxes in the *sukka*.** The Gemara asks: **From where are these matters** derived? The Gemara explains that it is **as the Sages taught:** “In *sukkot* **shall you reside” (**Leviticus 23:42), and they interpreted: Reside **as you dwell** in your permanent home. **From here they said: All seven days, a person renders his *sukka*** his **permanent** residence **and his house** his **temporary** residence. **How so? If he has beautiful vessels, he takes them up to the *sukka*;** if he has **beautiful bedding, he takes it up to the *sukka*; he eats and drinks and relaxes in the *sukka* and studies** Torah **in the *sukka*.**
+**GEMARA: The Sages taught: All seven days** of *Sukkot*, **a person renders his *sukka*** his **permanent** residence **and his house** his **temporary** residence. **How so? If he has beautiful vessels, he takes them up to the *sukka*,** which was typically built on the roof. **If he has beautiful bedding, he takes it up to the *sukka*. He eats and drinks and relaxes in the *sukka*.** The Gemara asks: **From where are these matters** derived? The Gemara explains that it is **as the Sages taught:** “In *sukkot* **shall you reside” (**Leviticus 23:42), and they interpreted: Reside **as you dwell** in your permanent home. **From here they said: All seven days, a person renders his *sukka*** his **permanent** residence **and his house** his **temporary** residence. **How so? If he has beautiful vessels, he takes them up to the *sukka*;** if he has **beautiful bedding, he takes it up to the *sukka*; he eats and drinks and relaxes in the *sukka* and studies** Torah **in the *sukka*.**
 
 
 ###### Sukkah 28b:10
@@ -8051,7 +8051,7 @@ The Sages said: **There is no nation that is afflicted whose god is not afflicte
 **לוּלָב הַגָּזוּל** וְהַיָּבֵשׁ — פָּסוּל. שֶׁל אֲשֵׁירָה וְשֶׁל עִיר הַנִּדַּחַת — פָּסוּל. נִקְטַם רֹאשׁוֹ, נִפְרְצוּ עָלָיו — פָּסוּל. נִפְרְדוּ עָלָיו — כָּשֵׁר. רַבִּי יְהוּדָה אוֹמֵר: יַאַגְדֶנּוּ מִלְמַעְלָה. צִינֵי הַר הַבַּרְזֶל — כְּשֵׁירוֹת. לוּלָב שֶׁיֵּשׁ בּוֹ שְׁלֹשָׁה טְפָחִים כְּדֵי לְנַעְנֵעַ בּוֹ — כָּשֵׁר.
 
 
-**MISHNA:** **A *lulav* that was stolen or that is** completely **dry** is **unfit** for use in fulfilling the mitzva of the four species. The *lulav* **of a tree worshipped as idolatry [*asheira*] and** a *lulav* **from a city** whose residents were **incited** to idolatry, which must be burned along with all the city’s property, are **unfit. If the top** of the *lulav* **was severed or if the** palm **leaves were severed** from the spine of the *lulav*, it is **unfit. If its leaves,** although still attached, **were spread** and are no longer completely joined to the spine, it is **fit. Rabbi Yehuda says:** In that case, **one should bind** the *lulav* **from the top,** to join the leaves that spread to the spine. A *lulav* from the **palms of the Iron Mountain** are **fit** for use, although it differs from one taken from a standard palm tree, in that its leaves are shorter and do not cover the entire spine. **A *lulav* that has three handbreadths** in length, **sufficient** to enable one **to wave with it, is fit** for use in fulfilling the mitzva.
+**MISHNA: A *lulav* that was stolen or that is** completely **dry** is **unfit** for use in fulfilling the mitzva of the four species. The *lulav* **of a tree worshipped as idolatry [*asheira*] and** a *lulav* **from a city** whose residents were **incited** to idolatry, which must be burned along with all the city’s property, are **unfit. If the top** of the *lulav* **was severed or if the** palm **leaves were severed** from the spine of the *lulav*, it is **unfit. If its leaves,** although still attached, **were spread** and are no longer completely joined to the spine, it is **fit. Rabbi Yehuda says:** In that case, **one should bind** the *lulav* **from the top,** to join the leaves that spread to the spine. A *lulav* from the **palms of the Iron Mountain** are **fit** for use, although it differs from one taken from a standard palm tree, in that its leaves are shorter and do not cover the entire spine. **A *lulav* that has three handbreadths** in length, **sufficient** to enable one **to wave with it, is fit** for use in fulfilling the mitzva.
 
 
 ###### Sukkah 29b:5
@@ -8905,7 +8905,7 @@ The Gemara asks: **Ultimately,** there remains **a difficulty,** as one statemen
 **מַתְנִי׳** הֲדַס הַגָּזוּל וְהַיָּבֵשׁ — פָּסוּל. שֶׁל אֲשֵׁרָה וְשֶׁל עִיר הַנִּדַּחַת — פָּסוּל. נִקְטַם רֹאשׁוֹ, נִפְרְצוּ עָלָיו, אוֹ שֶׁהָיוּ עֲנָבָיו מְרוּבּוֹת מֵעָלָיו — פָּסוּל. וְאִם מִיעֲטָן — כָּשֵׁר, וְאֵין מְמַעֲטִין בְּיוֹם טוֹב.
 
 
-**MISHNA:** **A myrtle branch that was stolen or that is** completely **dry is unfit. A myrtle branch of a tree worshipped as idolatry [*asheira*] or** a myrtle branch **from a city** whose residents were **incited** to idolatry **is unfit.** If **the top** of the myrtle branch **was severed,** if **the leaves were severed** completely, or if **its berries were more numerous than its leaves, it is unfit. If one diminished their** number by plucking berries so that they no longer outnumbered the leaves, the myrtle branch is **fit. But one may not diminish** the number **on the Festival** itself.
+**MISHNA: A myrtle branch that was stolen or that is** completely **dry is unfit. A myrtle branch of a tree worshipped as idolatry [*asheira*] or** a myrtle branch **from a city** whose residents were **incited** to idolatry **is unfit.** If **the top** of the myrtle branch **was severed,** if **the leaves were severed** completely, or if **its berries were more numerous than its leaves, it is unfit. If one diminished their** number by plucking berries so that they no longer outnumbered the leaves, the myrtle branch is **fit. But one may not diminish** the number **on the Festival** itself.
 
 
 ###### Sukkah 32b:14
@@ -8916,7 +8916,7 @@ The Gemara asks: **Ultimately,** there remains **a difficulty,** as one statemen
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״עֲנַף עֵץ עָבוֹת״ — שֶׁעֲנָפָיו חוֹפִין אֶת עֵצוֹ. וְאֵי זֶה הוּא? הֱוֵי אוֹמֵר זֶה הֲדַס. וְאֵימָא זֵיתָא! בָּעֵינַן ״עָבוֹת״, וְלֵיכָּא.
 
 
-**GEMARA:** **The Sages taught:** It is written: **“Boughs of a dense-leaved tree”** (Leviticus 23:40); this is referring to **a tree whose leaves obscure its tree. And which tree is that? You must say it is the myrtle tree.** The Gemara suggests: **And say** it is **the olive** tree, whose leaves obscure the tree. The Gemara answers: **We require a “dense-leaved”** tree, whose leaves are in a chain-like configuration, **and** that **is not** the case with an olive tree.
+**GEMARA: The Sages taught:** It is written: **“Boughs of a dense-leaved tree”** (Leviticus 23:40); this is referring to **a tree whose leaves obscure its tree. And which tree is that? You must say it is the myrtle tree.** The Gemara suggests: **And say** it is **the olive** tree, whose leaves obscure the tree. The Gemara answers: **We require a “dense-leaved”** tree, whose leaves are in a chain-like configuration, **and** that **is not** the case with an olive tree.
 
 
 ###### Sukkah 32b:15
@@ -9362,7 +9362,7 @@ The Gemara answers: **If** the *baraita* **is** in accordance with the opinion o
 **מַתְנִי׳** עֲרָבָה גְּזוּלָה וִיבֵשָׁה — פְּסוּלָה. שֶׁל אֲשֵׁרָה וְשֶׁל עִיר הַנִּדַּחַת — פְּסוּלָה. נִקְטַם רֹאשָׁהּ, נִפְרְצוּ עָלֶיהָ, וְהַצַּפְצָפָה — פְּסוּלָה. כְּמוּשָׁה, וְשֶׁנָּשְׁרוּ מִקְצָת עָלֶיהָ, וְשֶׁל בַּעַל — כְּשֵׁרָה.
 
 
-**MISHNA:** **A willow branch** that was **stolen or is** completely **dry is unfit.** One **from a tree worshipped as idolatry [*asheira*] or from a city** whose residents were **incited** to idolatry **is unfit. If the top was severed, or its leaves were severed, or** if it is **the *tzaftzafa*,** a species similar to, but not actually a willow, it **is unfit.** However, a willow branch that is **slightly dried, and one that a minority of its leaves fell, and** a branch from a willow **that** does not grow by the river, but instead **is from a non-irrigated** field, **is fit.**
+**MISHNA: A willow branch** that was **stolen or is** completely **dry is unfit.** One **from a tree worshipped as idolatry [*asheira*] or from a city** whose residents were **incited** to idolatry **is unfit. If the top was severed, or its leaves were severed, or** if it is **the *tzaftzafa*,** a species similar to, but not actually a willow, it **is unfit.** However, a willow branch that is **slightly dried, and one that a minority of its leaves fell, and** a branch from a willow **that** does not grow by the river, but instead **is from a non-irrigated** field, **is fit.**
 
 
 ###### Sukkah 33b:16
@@ -9373,7 +9373,7 @@ The Gemara answers: **If** the *baraita* **is** in accordance with the opinion o
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״עַרְבֵי נַחַל״ — הַגְּדֵילִין עַל הַנַּחַל. דָּבָר אַחֵר: ״עַרְבֵי נַחַל״, שֶׁעָלֶה שֶׁלָּהּ מָשׁוּךְ כְּנַחַל.
 
 
-**GEMARA:** **The Sages taught: “Willows of the brook”** (Leviticus 23:40) means willows **that grow by the brook. Alternatively, “willows of the brook”** is an allusion to the tree in question. It is a tree **whose leaf is elongated like a brook.**
+**GEMARA: The Sages taught: “Willows of the brook”** (Leviticus 23:40) means willows **that grow by the brook. Alternatively, “willows of the brook”** is an allusion to the tree in question. It is a tree **whose leaf is elongated like a brook.**
 
 
 ###### Sukkah 33b:17
@@ -9508,7 +9508,7 @@ In addition, that which was called **trumpet** was called ***shofar*** in later 
 פָּתוּרְתָּא — פָּתוּרָא, פָּתוּרָא — פָּתוּרְתָּא. לְמַאי נָפְקָא מִינַּהּ? לְמִקָּח וּמִמְכָּר.
 
 
-Also, that which was called ***petorata***, originally meaning a small table, was called in later generations ***petora*,** and that which was called ***petora*, originally meaning a large table, was called *petorata* in later generations.** The Gemara asks: **What is the** practical halakhic **difference** that emerges from the change of name? The Gemara answers: It is with regard **to** the laws of **buying and selling.** One who orders a *petora* should know that he ordered a small table and not a large one.
+Also, that which was called ***petorata***, originally meaning a small table, was called in later generations ***petora*,** and that which was called ***petora*, originally meaning a large table, was called *petorata*** in later generations. The Gemara asks: **What is the** practical halakhic **difference** that emerges from the change of name? The Gemara answers: It is with regard **to** the laws of **buying and selling.** One who orders a *petora* should know that he ordered a small table and not a large one.
 
 
 ###### Sukkah 34a:12
@@ -9566,7 +9566,7 @@ Also, that which was called ***petorata***, originally meaning a small table, wa
 **מַתְנִי׳** רַבִּי יִשְׁמָעֵאל אוֹמֵר: שְׁלֹשָׁה הֲדַסִּים וּשְׁתֵּי עֲרָבוֹת, לוּלָב אֶחָד, וְאֶתְרוֹג אֶחָד. אֲפִילּוּ שְׁנַיִם קְטוּמִים, וְאֶחָד אֵינוֹ קָטוּם. רַבִּי טַרְפוֹן אוֹמֵר: אֲפִילּוּ שְׁלָשְׁתָּן קְטוּמִים. רַבִּי עֲקִיבָא אוֹמֵר: כְּשֵׁם שֶׁלּוּלָב אֶחָד וְאֶתְרוֹג אֶחָד — כָּךְ הֲדַס אֶחָד וַעֲרָבָה אַחַת.
 
 
-**MISHNA:** **Rabbi Yishmael says:** The mitzva of the four species is to take **three myrtle branches, and two willow branches, one *lulav*, and one *etrog*.** With regard to the myrtle branches, **even if** the tops of **two are severed and** the top of **one is not severed,** it is fit. **Rabbi Tarfon says: Even if** the tops of **all three are severed,** it is fit. **Rabbi Akiva says** with regard to the number of each of the species: **Just as** there is **one *lulav* and one *etrog*, so too** there is **one myrtle branch and one willow branch.**
+**MISHNA: Rabbi Yishmael says:** The mitzva of the four species is to take **three myrtle branches, and two willow branches, one *lulav*, and one *etrog*.** With regard to the myrtle branches, **even if** the tops of **two are severed and** the top of **one is not severed,** it is fit. **Rabbi Tarfon says: Even if** the tops of **all three are severed,** it is fit. **Rabbi Akiva says** with regard to the number of each of the species: **Just as** there is **one *lulav* and one *etrog*, so too** there is **one myrtle branch and one willow branch.**
 
 
 ###### Sukkah 34b:3
@@ -9577,7 +9577,7 @@ Also, that which was called ***petorata***, originally meaning a small table, wa
 **גְּמָ׳** תַּנְיָא, רַבִּי יִשְׁמָעֵאל אוֹמֵר: ״פְּרִי עֵץ הָדָר״ — אֶחָד. ״כַּפֹּת תְּמָרִים״ — אֶחָד. ״עֲנַף עֵץ עָבוֹת״ — שְׁלֹשָׁה. ״עַרְבֵי נַחַל״ — שְׁתַּיִם. וַאֲפִילּוּ שְׁנַיִם קְטוּמִים, וְאֶחָד שֶׁאֵינוֹ קָטוּם. רַבִּי טַרְפוֹן אוֹמֵר: שְׁלֹשָׁה, וַאֲפִילּוּ שְׁלָשְׁתָּן קְטוּמִים. רַבִּי עֲקִיבָא אוֹמֵר: כְּשֵׁם שֶׁלּוּלָב אֶחָד וְאֶתְרוֹג אֶחָד, כָּךְ הֲדַס אֶחָד וַעֲרָבָה אַחַת.
 
 
-**GEMARA:** **It was taught** in a *baraita* that **Rabbi Yishmael says: “The fruit of a beautiful tree”** (Leviticus 23:40); that is **one** *etrog*. **“Branches of a date palm”;** that is **one** *lulav*. Based on tradition, *kappot* is written without the letter *vav*. Although the word is vocalized in the plural, the lack of the *vav* indicates that only one is required. **“Boughs of a dense-leaved tree”;** these are **three,** as the verse is referring to a branch with several stems. **“Willows of the brook”;** these are **two,** as it is plural. **Even if** the tops of **two are severed and** the top of **one is not severed,** it is fit. **Rabbi Tarfon says: Even if** the tops of **all three are severed,** it is fit. **Rabbi Akiva says: Just as** there is **one *lulav* and one *etrog*, so too,** there is **one myrtle branch and one willow branch.**
+**GEMARA: It was taught** in a *baraita* that **Rabbi Yishmael says: “The fruit of a beautiful tree”** (Leviticus 23:40); that is **one** *etrog*. **“Branches of a date palm”;** that is **one** *lulav*. Based on tradition, *kappot* is written without the letter *vav*. Although the word is vocalized in the plural, the lack of the *vav* indicates that only one is required. **“Boughs of a dense-leaved tree”;** these are **three,** as the verse is referring to a branch with several stems. **“Willows of the brook”;** these are **two,** as it is plural. **Even if** the tops of **two are severed and** the top of **one is not severed,** it is fit. **Rabbi Tarfon says: Even if** the tops of **all three are severed,** it is fit. **Rabbi Akiva says: Just as** there is **one *lulav* and one *etrog*, so too,** there is **one myrtle branch and one willow branch.**
 
 
 ###### Sukkah 34b:4
@@ -9632,7 +9632,7 @@ The Gemara asks: **What is the reason** that Shmuel said that to them? **If you 
 **מַתְנִי׳** אֶתְרוֹג הַגָּזוּל וְהַיָּבֵשׁ — פָּסוּל. שֶׁל אֲשֵׁרָה וְשֶׁל עִיר הַנִּדַּחַת — פָּסוּל. שֶׁל עׇרְלָה — פָּסוּל. שֶׁל תְּרוּמָה טְמֵאָה — פָּסוּל. שֶׁל תְּרוּמָה טְהוֹרָה לֹא יִטּוֹל, וְאִם נָטַל — כָּשֵׁר. שֶׁל דְּמַאי — בֵּית שַׁמַּאי פּוֹסְלִין, וּבֵית הִלֵּל מַכְשִׁירִין. שֶׁל מַעֲשֵׂר שֵׁנִי בִּירוּשָׁלַיִם — לֹא יִטּוֹל, וְאִם נָטַל — כָּשֵׁר.
 
 
-**MISHNA:** **An *etrog*** that was **stolen or is** completely **dry is unfit.** One **from a tree worshipped as idolatry [*asheira*] or from a city** whose residents were **incited** to idolatry **is unfit.** An *etrog* that is **fruit that grew on a tree during the three years after it was planted [*orla*] is unfit,** because it is prohibited to eat and derive benefit from it. An *etrog* **of impure *teruma* is unfit.** With regard to an *etrog* **of pure *teruma*, one may not take it** *ab initio*, **and if one took it, it is fit,** and he fulfilled his obligation after the fact. With regard to an *etrog* of ***demai*,** which is produce acquired from an *am ha’aretz*, who does not reliably tithe his produce, **Beit Shammai deem it unfit, and Beit Hillel deem it fit.** With regard to an *etrog* **of second tithe in Jerusalem, one may not take it** *ab initio*; **and if he took it, it is fit.**
+**MISHNA: An *etrog*** that was **stolen or is** completely **dry is unfit.** One **from a tree worshipped as idolatry [*asheira*] or from a city** whose residents were **incited** to idolatry **is unfit.** An *etrog* that is **fruit that grew on a tree during the three years after it was planted [*orla*] is unfit,** because it is prohibited to eat and derive benefit from it. An *etrog* **of impure *teruma* is unfit.** With regard to an *etrog* **of pure *teruma*, one may not take it** *ab initio*, **and if one took it, it is fit,** and he fulfilled his obligation after the fact. With regard to an *etrog* of ***demai*,** which is produce acquired from an *am ha’aretz*, who does not reliably tithe his produce, **Beit Shammai deem it unfit, and Beit Hillel deem it fit.** With regard to an *etrog* **of second tithe in Jerusalem, one may not take it** *ab initio*; **and if he took it, it is fit.**
 
 
 ###### Sukkah 34b:9
@@ -9657,7 +9657,7 @@ If **boil-like blemishes arose on** the **majority** of the *etrog*; if **its pe
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״פְּרִי עֵץ הָדָר״, עֵץ שֶׁטַּעַם עֵצוֹ וּפִרְיוֹ שָׁוֶה — הֱוֵי אוֹמֵר זֶה אֶתְרוֹג.
 
 
-**GEMARA:** **The Sages taught** that the verse states: **“Fruit of a beautiful tree,”** meaning, **a tree that the taste of its tree** trunk **and** the taste of its **fruit are alike.** What tree is that? **You must say it is** the ***etrog*** tree.
+**GEMARA: The Sages taught** that the verse states: **“Fruit of a beautiful tree,”** meaning, **a tree that the taste of its tree** trunk **and** the taste of its **fruit are alike.** What tree is that? **You must say it is** the ***etrog*** tree.
 
 
 ###### Sukkah 35a:2
@@ -10161,7 +10161,7 @@ The mishna continues: **And in a large** *etrog*, the maximum measure is **so th
 **מַתְנִי׳** אֵין אוֹגְדִין אֶת הַלּוּלָב אֶלָּא בְּמִינוֹ, דִּבְרֵי רַבִּי יְהוּדָה. רַבִּי מֵאִיר אוֹמֵר: אֲפִילּוּ (בְּחוּט) בִּמְשִׁיחָה. אָמַר רַבִּי מֵאִיר: מַעֲשֶׂה בְּאַנְשֵׁי יְרוּשָׁלַיִם שֶׁהָיוּ אוֹגְדִין אֶת לוּלְבֵיהֶן בְּגִימוֹנִיּוֹת שֶׁל זָהָב. אָמְרוּ לוֹ: בְּמִינוֹ הָיוּ אוֹגְדִין אוֹתוֹ מִלְּמַטָּה.
 
 
-**MISHNA:** **One may bind the *lulav* only with its own species;** i.e., one of the four species taken with the *lulav*. This is **the statement of Rabbi Yehuda. Rabbi Meir says:** One may do so **even with a string** or **with a cord. Rabbi Meir said:** There was **an incident involving the men of Jerusalem who would bind their *lulavim* with gold rings.** The Sages **said to him: They would bind it with its own species beneath** the rings, which serve a merely decorative purpose and not a halakhic one.
+**MISHNA: One may bind the *lulav* only with its own species;** i.e., one of the four species taken with the *lulav*. This is **the statement of Rabbi Yehuda. Rabbi Meir says:** One may do so **even with a string** or **with a cord. Rabbi Meir said:** There was **an incident involving the men of Jerusalem who would bind their *lulavim* with gold rings.** The Sages **said to him: They would bind it with its own species beneath** the rings, which serve a merely decorative purpose and not a halakhic one.
 
 
 ###### Sukkah 36b:9
@@ -10172,7 +10172,7 @@ The mishna continues: **And in a large** *etrog*, the maximum measure is **so th
 **גְּמָ׳** אָמַר רָבָא: אֲפִילּוּ בְּסִיב, אֲפִילּוּ בְּעִיקָּרָא דְּדִיקְלָא. וְאָמַר רָבָא: מַאי טַעְמֵיהּ דְּרַבִּי יְהוּדָה, קָסָבַר: לוּלָב צָרִיךְ אֶגֶד, וְאִי מַיְיתֵי מִינָא אַחֲרִינָא — הָוֵה חַמְשָׁה מִינֵי.
 
 
-**GEMARA:** **Rava said:** One may bind the *lulav* **even with fibers** that grow around the trunk of the date palm, **and even with** a piece of **the trunk of the date palm. And Rava said: What is the rationale** for the opinion **of Rabbi Yehuda? He holds that a *lulav* requires binding, and if one brings another species** to bind the *lulav*, **there will be five species** and he will violate the prohibition against adding to the mitzvot.
+**GEMARA: Rava said:** One may bind the *lulav* **even with fibers** that grow around the trunk of the date palm, **and even with** a piece of **the trunk of the date palm. And Rava said: What is the rationale** for the opinion **of Rabbi Yehuda? He holds that a *lulav* requires binding, and if one brings another species** to bind the *lulav*, **there will be five species** and he will violate the prohibition against adding to the mitzvot.
 
 
 ###### Sukkah 36b:10
@@ -10376,7 +10376,7 @@ By inference, if **he spilled** the ashes intentionally from the tube into the w
 **מַתְנִי׳** וְהֵיכָן הָיוּ מְנַעַנְעִין? בְּ״הוֹדוּ לַה׳״ תְּחִילָּה וָסוֹף, וּבְ״אָנָּא ה׳ הוֹשִׁיעָה נָּא״ — דִּבְרֵי בֵּית הִלֵּל. וּבֵית שַׁמַּאי אוֹמְרִין: אַף בְּ״אָנָּא ה׳ הַצְלִיחָה נָּא״. אָמַר רַבִּי עֲקִיבָא: צוֹפֶה הָיִיתִי בְּרַבָּן גַּמְלִיאֵל וְרַבִּי יְהוֹשֻׁעַ, שֶׁכׇּל הָעָם הָיוּ מְנַעְנְעִין אֶת לוּלְבֵיהֶן, וְהֵם לֹא נַעְנָעוֹ אֶלָּא בְּ״אָנָּא ה׳ הוֹשִׁיעָה נָּא״.
 
 
-**MISHNA:** **And where** in the recitation of *hallel* **would they wave** the *lulav*? They would do so **at** the verse: **“Thank the Lord,** for He is good” (Psalms 118:1, 29) that appears **at** both **the beginning and the end** of the psalm, **and at** the verse: **“Lord, please save us”** (Psalms 118:25); this is **the statement of Beit Hillel. And Beit Shammai say:** They would wave the *lulav* **even at** the verse: **“Lord, please grant us success”** (Psalms 118:25). **Rabbi Akiva said: I was observing Rabban Gamliel and Rabbi Yehoshua** and saw **that all the people were waving their *lulavim*, and** the two of **them waved** their *lulav* **only at: “Lord, please save us,”** indicating that this is the *halakha*.
+**MISHNA: And where** in the recitation of *hallel* **would they wave** the *lulav*? They would do so **at** the verse: **“Thank the Lord,** for He is good” (Psalms 118:1, 29) that appears **at** both **the beginning and the end** of the psalm, **and at** the verse: **“Lord, please save us”** (Psalms 118:25); this is **the statement of Beit Hillel. And Beit Shammai say:** They would wave the *lulav* **even at** the verse: **“Lord, please grant us success”** (Psalms 118:25). **Rabbi Akiva said: I was observing Rabban Gamliel and Rabbi Yehoshua** and saw **that all the people were waving their *lulavim*, and** the two of **them waved** their *lulav* **only at: “Lord, please save us,”** indicating that this is the *halakha*.
 
 
 ###### Sukkah 37b:8
@@ -10511,7 +10511,7 @@ The language of the mishna **is also precise** and indicates that it is dealing 
 **גְּמָ׳** תָּנוּ רַבָּנַן: בֶּאֱמֶת אָמְרוּ בֵּן מְבָרֵךְ לְאָבִיו. וְעֶבֶד מְבָרֵךְ לְרַבּוֹ, וְאִשָּׁה מְבָרֶכֶת לְבַעְלָהּ, אֲבָל אָמְרוּ חֲכָמִים: תָּבֹא מְאֵירָה לְאָדָם שֶׁאִשְׁתּוֹ וּבָנָיו מְבָרְכִין לוֹ.
 
 
-**GEMARA:** **The Sages taught: Actually, they said** that **a son may recite a blessing** on behalf of **his father, and a slave may recite a blessing** on behalf of **his master, and a woman may recite a blessing** on behalf of **her husband, but the Sages said: May a curse come to a man** who, due to his ignorance, requires **his wife and children to recite a blessing on his behalf.**
+**GEMARA: The Sages taught: Actually, they said** that **a son may recite a blessing** on behalf of **his father, and a slave may recite a blessing** on behalf of **his master, and a woman may recite a blessing** on behalf of **her husband, but the Sages said: May a curse come to a man** who, due to his ignorance, requires **his wife and children to recite a blessing on his behalf.**
 
 
 ###### Sukkah 38a:10
@@ -11068,7 +11068,7 @@ And the same must be said with regard to the second tithe mentioned in this *bar
 **מַתְנִי׳** בָּרִאשׁוֹנָה הָיָה לוּלָב נִיטָּל בַּמִּקְדָּשׁ שִׁבְעָה, וּבַמְּדִינָה יוֹם אֶחָד. מִשֶּׁחָרַב בֵּית הַמִּקְדָּשׁ, הִתְקִין רַבָּן יוֹחָנָן בֶּן זַכַּאי שֶׁיְּהֵא לוּלָב נִיטָּל בַּמְּדִינָה שִׁבְעָה, זֵכֶר לַמִּקְדָּשׁ.
 
 
-**MISHNA:** **Originally,** during the Temple era, the ***lulav* was taken in the Temple** for **seven** days, **and in the** rest of the **country** outside the Temple it was taken for **one day. Once the Temple was destroyed, Rabban Yoḥanan ben Zakkai instituted** an ordinance **that the *lulav*** should **be taken** even **in the** rest of the **country** for **seven** days, in **commemoration of the Temple.**
+**MISHNA: Originally,** during the Temple era, the ***lulav* was taken in the Temple** for **seven** days, **and in the** rest of the **country** outside the Temple it was taken for **one day. Once the Temple was destroyed, Rabban Yoḥanan ben Zakkai instituted** an ordinance **that the *lulav*** should **be taken** even **in the** rest of the **country** for **seven** days, in **commemoration of the Temple.**
 
 
 ###### Sukkah 41a:7
@@ -11181,7 +11181,7 @@ The Gemara answers: **It is Rabbi Yehuda who is mistaken. He thought** that Rabb
 **גְּמָ׳** מְנָא הָנֵי מִילֵּי? דְּתָנוּ רַבָּנַן: ״וּלְקַחְתֶּם״, שֶׁתְּהֵא לְקִיחָה בְּיַד כׇּל אֶחָד וְאֶחָד. ״לָכֶם״, מִשֶּׁלָּכֶם — לְהוֹצִיא אֶת הַשָּׁאוּל וְאֶת הַגָּזוּל. מִכָּאן אָמְרוּ חֲכָמִים: אֵין אָדָם יוֹצֵא יְדֵי חוֹבָתוֹ בְּיוֹם טוֹב הָרִאשׁוֹן שֶׁל חַג בְּלוּלָבוֹ שֶׁל חֲבֵירוֹ אֶלָּא אִם כֵּן נְתָנוֹ לוֹ בְּמַתָּנָה.
 
 
-**GEMARA:** **From where are these matters** derived, that one does not fulfill his obligation with the *lulav* of another on the first day of the Festival? It is **as the Sages taught** that it is written: **“And you shall take** for yourselves on the first day the fruit of a beautiful tree, branches of a date palm, and boughs of a dense-leaved tree, and willows of the brook” (Leviticus 23:40). The use of second person plural in the phrase: “And you shall take,” indicates **that there should be taking in the hand of each and every** person. The word **yourselves** in the phrase “take for yourselves” means: **From your own, to exclude a borrowed or stolen** *lulav*. **From here the Sages stated: A person does not fulfill his obligation on the first day of** the **Festival with the *lulav* of another unless** the other **gave it to him as** a full-fledged **gift,** as in that case it belongs to him.
+**GEMARA: From where are these matters** derived, that one does not fulfill his obligation with the *lulav* of another on the first day of the Festival? It is **as the Sages taught** that it is written: **“And you shall take** for yourselves on the first day the fruit of a beautiful tree, branches of a date palm, and boughs of a dense-leaved tree, and willows of the brook” (Leviticus 23:40). The use of second person plural in the phrase: “And you shall take,” indicates **that there should be taking in the hand of each and every** person. The word **yourselves** in the phrase “take for yourselves” means: **From your own, to exclude a borrowed or stolen** *lulav*. **From here the Sages stated: A person does not fulfill his obligation on the first day of** the **Festival with the *lulav* of another unless** the other **gave it to him as** a full-fledged **gift,** as in that case it belongs to him.
 
 
 ###### Sukkah 41b:6
@@ -11360,7 +11360,7 @@ Rav Huna **said** in response to the objection: Proof may be cited, **except** n
 **מַתְנִי׳** מְקַבֶּלֶת אִשָּׁה מִיָּד בְּנָהּ וּמִיַּד בַּעְלָהּ, וּמַחְזִירָתוֹ לְמַיִם בְּשַׁבָּת. רַבִּי יְהוּדָה אוֹמֵר: בַּשַּׁבָּת מַחְזִירִין, בְּיוֹם טוֹב מוֹסִיפִין, וּבַמּוֹעֵד מַחְלִיפִין.
 
 
-**MISHNA:** **A woman** may **receive** a *lulav* **from her son or from her husband and return it on Shabbat to the water** in which it had been placed. **Rabbi Yehuda says: On Shabbat one may return** the *lulav* to the water; **and on the Festival one may** even **add** fresh water to the vessel so the *lulav* will not wilt; and **during** the intermediate days of **the Festival, one may** even **change** the water.
+**MISHNA: A woman** may **receive** a *lulav* **from her son or from her husband and return it on Shabbat to the water** in which it had been placed. **Rabbi Yehuda says: On Shabbat one may return** the *lulav* to the water; **and on the Festival one may** even **add** fresh water to the vessel so the *lulav* will not wilt; and **during** the intermediate days of **the Festival, one may** even **change** the water.
 
 
 ###### Sukkah 42a:8
@@ -12104,7 +12104,7 @@ An additional *halakha* was transmitted in the same manner. **Aivu said in the n
 **מַתְנִי׳** מִצְוַת עֲרָבָה כֵּיצַד? מָקוֹם הָיָה לְמַטָּה מִירוּשָׁלַיִם וְנִקְרָא ״מוֹצָא״, יוֹרְדִין לְשָׁם וּמְלַקְּטִין מִשָּׁם מוּרְבִּיּוֹת שֶׁל עֲרָבָה, וּבָאִין וְזוֹקְפִין אוֹתָן בְּצִדֵּי הַמִּזְבֵּחַ, וְרָאשֵׁיהֶן כְּפוּפִין עַל גַּבֵּי הַמִּזְבֵּחַ. תָּקְעוּ וְהֵרִיעוּ וְתָקְעוּ. בְּכׇל יוֹם מַקִּיפִין אֶת הַמִּזְבֵּחַ פַּעַם אַחַת וְאוֹמְרִים: ״אָנָּא ה׳ הוֹשִׁיעָה נָּא, אָנָּא ה׳ הַצְלִיחָה נָּא״. רַבִּי יְהוּדָה אוֹמֵר: ״אֲנִי וָהוּ הוֹשִׁיעָה נָא״. וְאוֹתוֹ הַיּוֹם מַקִּיפִין אֶת הַמִּזְבֵּחַ שֶׁבַע פְּעָמִים. בִּשְׁעַת פְּטִירָתָן מָה הֵן אוֹמְרִים: ״יוֹפִי לְךָ מִזְבֵּחַ, יוֹפִי לְךָ מִזְבֵּחַ!״ רַבִּי אֶלְעָזָר אוֹמֵר: ״לְיָהּ וּלְךָ מִזְבֵּחַ, לְיָהּ וּלְךָ מִזְבֵּחַ״.
 
 
-**MISHNA:** **How is the mitzva of** the **willow branch** fulfilled? **There was a place below Jerusalem, and it was called Motza. They** would **descend there and gather willow branches [*murbiyyot*] from there. And they** would then **come and stand them upright at the sides of the altar, and** the **tops** of the branches would **be inclined over the top of the altar. They** then **sounded a *tekia*,** a simple uninterrupted blast, **sounded a *terua*,** a broken sound and/or a series of short staccato blasts, **and sounded** another ***tekia*. Each day they** would **circle the altar one time and say: “Lord, please save us. Lord, please grant us success”** (Psalms 118:25). **Rabbi Yehuda says** that they would say: ***Ani vaho*, please save us. And on that day,** the seventh day of *Sukkot*, **they** would **circle the altar seven times. At the time of their departure** at the end of the Festival, **what** would **they say?** It is **beautiful for you, altar;** it is **beautiful for you, altar. Rabbi Elazar said** that they would say: **To the Lord and to you, altar; to the Lord and to you, altar.**
+**MISHNA: How is the mitzva of** the **willow branch** fulfilled? **There was a place below Jerusalem, and it was called Motza. They** would **descend there and gather willow branches [*murbiyyot*] from there. And they** would then **come and stand them upright at the sides of the altar, and** the **tops** of the branches would **be inclined over the top of the altar. They** then **sounded a *tekia*,** a simple uninterrupted blast, **sounded a *terua*,** a broken sound and/or a series of short staccato blasts, **and sounded** another ***tekia*. Each day they** would **circle the altar one time and say: “Lord, please save us. Lord, please grant us success”** (Psalms 118:25). **Rabbi Yehuda says** that they would say: ***Ani vaho*, please save us. And on that day,** the seventh day of *Sukkot*, **they** would **circle the altar seven times. At the time of their departure** at the end of the Festival, **what** would **they say?** It is **beautiful for you, altar;** it is **beautiful for you, altar. Rabbi Elazar said** that they would say: **To the Lord and to you, altar; to the Lord and to you, altar.**
 
 
 ###### Sukkah 45a:3
@@ -12126,7 +12126,7 @@ The mishna notes: **As its performance during the week, so is its performance on
 **גְּמָ׳** תָּנָא: מְקוֹם קָלָנְיָא הֲוָה. וְתַנָּא דִּידַן מַאי טַעְמָא קָרֵי לֵיהּ ״מוֹצָא״? אַיְּידֵי דְּמִיפָּק מִכְּרָגָא דְמַלְכָּא — קָרֵי לֵיהּ ״מוֹצָא״.
 
 
-**GEMARA:** **It was taught:** Motza, which was mentioned in the mishna, **was** a Roman **military colony [*kelanya*].** The Gemara asks: **And the *tanna*** of **our** mishna, **what is the reason** that **he called it Motza?** The reason is that **since it is exempted from the king’s tax [*karga*], they call it Motza,** meaning removed.
+**GEMARA: It was taught:** Motza, which was mentioned in the mishna, **was** a Roman **military colony [*kelanya*].** The Gemara asks: **And the *tanna*** of **our** mishna, **what is the reason** that **he called it Motza?** The reason is that **since it is exempted from the king’s tax [*karga*], they call it Motza,** meaning removed.
 
 
 ###### Sukkah 45a:5
@@ -13374,7 +13374,7 @@ The Gemara answers: **Even** if **you say** it is in accordance with the opinion
 **הֶחָלִיל** — חֲמִשָּׁה וְשִׁשָּׁה. זֶהוּ הֶחָלִיל שֶׁל בֵּית הַשּׁוֹאֵבָה, שֶׁאֵינוֹ דּוֹחֶה לֹא אֶת הַשַּׁבָּת וְלֹא אֶת יוֹם טוֹב.
 
 
-**MISHNA:** **The flute** is played on the festival of *Sukkot* for **five** or **six** days. **This is the flute of the Place of the Drawing** of the Water, **whose** playing **overrides neither Shabbat nor** the **Festival.** Therefore, if the first Festival day occurred on Shabbat, they would play the flute for six days that year. However, if Shabbat coincided with one of the intermediate days of the Festival, they would play the flute for only five days.
+**MISHNA: The flute** is played on the festival of *Sukkot* for **five** or **six** days. **This is the flute of the Place of the Drawing** of the Water, **whose** playing **overrides neither Shabbat nor** the **Festival.** Therefore, if the first Festival day occurred on Shabbat, they would play the flute for six days that year. However, if Shabbat coincided with one of the intermediate days of the Festival, they would play the flute for only five days.
 
 
 
@@ -13388,7 +13388,7 @@ The Gemara answers: **Even** if **you say** it is in accordance with the opinion
 **גְּמָ׳** אִיתְּמַר: רַב יְהוּדָה וְרַב עֵינָא, חַד תָּנֵי: שׁוֹאֵבָה, וְחַד תָּנֵי: חֲשׁוּבָה. אָמַר מָר זוּטְרָא: מַאן דְּתָנֵי שׁוֹאֵבָה לָא מִשְׁתַּבַּשׁ, וּמַאן דְּתָנֵי חֲשׁוּבָה לָא מִשְׁתַּבַּשׁ. מַאן דְּתָנֵי שׁוֹאֵבָה לָא מִשְׁתַּבַּשׁ, דִּכְתִיב: ״וּשְׁאַבְתֶּם מַיִם בְּשָׂשׂוֹן״. וּמַאן דְּתָנֵי חֲשׁוּבָה לָא מִשְׁתַּבַּשׁ, דְּאָמַר רַב נַחְמָן: מִצְוָה חֲשׁוּבָה הִיא, וּבָאָה מִשֵּׁשֶׁת יְמֵי בְּרֵאשִׁית.
 
 
-**GEMARA:** **It was stated** that **Rav Yehuda and Rav Eina** disagreed: **One** of them **teaches** that the celebration was called the Celebration of **Drawing [*sho’eva*] and one** of them **teaches** that it was called the **significant [*ḥashuva*]** celebration. **Mar Zutra said: The one who taught *sho’eva* is not mistaken, and the one who taught *ḥashuva* is not mistaken. The one who taught *sho’eva* is not mistaken, as it is written: “And you shall draw [*ushavtem*] water with joy** from the wells of salvation” (Isaiah 12:3), and its name reflects the fact that it is a celebration of the water libation. **And the one who taught *ḥashuva* is not mistaken, as Rav Naḥman said: It is a significant mitzva and** it originated **from the six days of Creation.**
+**GEMARA: It was stated** that **Rav Yehuda and Rav Eina** disagreed: **One** of them **teaches** that the celebration was called the Celebration of **Drawing [*sho’eva*] and one** of them **teaches** that it was called the **significant [*ḥashuva*]** celebration. **Mar Zutra said: The one who taught *sho’eva* is not mistaken, and the one who taught *ḥashuva* is not mistaken. The one who taught *sho’eva* is not mistaken, as it is written: “And you shall draw [*ushavtem*] water with joy** from the wells of salvation” (Isaiah 12:3), and its name reflects the fact that it is a celebration of the water libation. **And the one who taught *ḥashuva* is not mistaken, as Rav Naḥman said: It is a significant mitzva and** it originated **from the six days of Creation.**
 
 
 ###### Sukkah 50b:2
@@ -13644,7 +13644,7 @@ The Gemara asks: **And** according to **the other** *tanna* **too,** who holds t
 **מַתְנִי׳** מִי שֶׁלֹּא רָאָה שִׂמְחַת בֵּית הַשּׁוֹאֵבָה, לֹא רָאָה שִׂמְחָה מִיָּמָיו. בְּמוֹצָאֵי יוֹם טוֹב הָרִאשׁוֹן שֶׁל חַג יָרְדוּ לְעֶזְרַת נָשִׁים, וּמְתַקְּנִין שָׁם תִּיקּוּן גָּדוֹל. מְנוֹרוֹת שֶׁל זָהָב הָיוּ שָׁם, וְאַרְבָּעָה סְפָלִים שֶׁל זָהָב בְּרָאשֵׁיהֶם, וְאַרְבָּעָה סוּלָּמוֹת לְכׇל אֶחָד וְאֶחָד, וְאַרְבָּעָה יְלָדִים מִפִּירְחֵי כְהוּנָּה וּבִידֵיהֶם כַּדִּים שֶׁל מֵאָה וְעֶשְׂרִים לוֹג שֶׁהֵן מְטִילִין לְכׇל סֵפֶל וָסֵפֶל. מִבְּלָאֵי מִכְנְסֵי כֹהֲנִים וּמֵהֶמְיָינֵיהֶן, מֵהֶן הָיוּ מַפְקִיעִין, וּבָהֶן הָיוּ מַדְלִיקִין. וְלֹא הָיָה חָצֵר בִּירוּשָׁלַיִם שֶׁאֵינָהּ מְאִירָה מְאוֹר בֵּית הַשּׁוֹאֵבָה.
 
 
-**MISHNA:** **One who did not see the Celebration of the Place of the Drawing** of the Water **never saw celebration in his days.** This was the sequence of events: **At the conclusion of the first Festival** day the priests and the Levites **descended** from the Israelites’ courtyard **to the Women’s Courtyard, where they would introduce a significant repair,** as the Gemara will explain. **There were golden candelabra** atop poles **there** in the courtyard. **And** there were **four basins** made **of gold at the top** of each candelabrum. **And** there were **four ladders for each and every** pole **and** there were **four children from the priesthood trainees, and in their hands** were **pitchers** with a capacity **of 120 *log*** of oil **that they would pour into each and every basin. From the worn trousers of the priests and their belts they would loosen** and tear strips to use as wicks, **and with them they would light** the candelabra. **And** the light from the candelabra was so bright that **there was not a courtyard in Jerusalem that was not illuminated from the light of the Place of the Drawing** of the Water.
+**MISHNA: One who did not see the Celebration of the Place of the Drawing** of the Water **never saw celebration in his days.** This was the sequence of events: **At the conclusion of the first Festival** day the priests and the Levites **descended** from the Israelites’ courtyard **to the Women’s Courtyard, where they would introduce a significant repair,** as the Gemara will explain. **There were golden candelabra** atop poles **there** in the courtyard. **And** there were **four basins** made **of gold at the top** of each candelabrum. **And** there were **four ladders for each and every** pole **and** there were **four children from the priesthood trainees, and in their hands** were **pitchers** with a capacity **of 120 *log*** of oil **that they would pour into each and every basin. From the worn trousers of the priests and their belts they would loosen** and tear strips to use as wicks, **and with them they would light** the candelabra. **And** the light from the candelabra was so bright that **there was not a courtyard in Jerusalem that was not illuminated from the light of the Place of the Drawing** of the Water.
 
 
 ###### Sukkah 51a:17
@@ -13702,7 +13702,7 @@ When **they reached the ground** of the Women’s Courtyard, the trumpeters **so
 **גְּמָ׳** תָּנוּ רַבָּנַן: מִי שֶׁלֹּא רָאָה שִׂמְחַת בֵּית הַשּׁוֹאֵבָה — לֹא רָאָה שִׂמְחָה מִיָּמָיו. מִי שֶׁלֹּא רָאָה יְרוּשָׁלַיִם בְּתִפְאַרְתָּהּ — לֹא רָאָה כְּרַךְ נֶחְמָד מֵעוֹלָם. מִי שֶׁלֹּא רָאָה בֵּית הַמִּקְדָּשׁ בְּבִנְיָנוֹ — לֹא רָאָה בִּנְיָן מְפוֹאָר מֵעוֹלָם. מַאי הִיא? אָמַר אַבָּיֵי וְאִיתֵּימָא רַב חִסְדָּא: זֶה בִּנְיַן הוֹרְדוֹס.
 
 
-**GEMARA:** **The Sages taught: One who did not see the Celebration of the Place of the Drawing** of the Water, **never saw celebration in his life. One who did not see Jerusalem in its glory, never saw a beautiful city. One who did not see the Temple in its constructed** state, **never saw a magnificent structure.** The Gemara asks: **What is** the Temple building to which the Sages refer? **Abaye said, and some say** that it was **Rav Ḥisda** who said: **This** is referring to the magnificent **building of Herod,** who renovated the Second Temple.
+**GEMARA: The Sages taught: One who did not see the Celebration of the Place of the Drawing** of the Water, **never saw celebration in his life. One who did not see Jerusalem in its glory, never saw a beautiful city. One who did not see the Temple in its constructed** state, **never saw a magnificent structure.** The Gemara asks: **What is** the Temple building to which the Sages refer? **Abaye said, and some say** that it was **Rav Ḥisda** who said: **This** is referring to the magnificent **building of Herod,** who renovated the Second Temple.
 
 
 ###### Sukkah 51b:5
@@ -14363,7 +14363,7 @@ The mishna continues: In the Second Temple period they would say: **We are to Go
 **מַתְנִי׳** אֵין פּוֹחֲתִין מֵעֶשְׂרִים וְאַחַת תְּקִיעוֹת בַּמִּקְדָּשׁ, וְאֵין מוֹסִיפִין עַל אַרְבָּעִים וּשְׁמֹנֶה. בְּכׇל יוֹם הָיוּ שָׁם עֶשְׂרִים וְאַחַת תְּקִיעוֹת בַּמִּקְדָּשׁ: שָׁלֹשׁ לִפְתִיחַת שְׁעָרִים, וְתֵשַׁע לְתָמִיד שֶׁל שַׁחַר, וְתֵשַׁע לְתָמִיד שֶׁל בֵּין הָעַרְבַּיִם. וּבַמּוּסָפִין הָיוּ מוֹסִיפִין עוֹד תֵּשַׁע.
 
 
-**MISHNA:** **One** sounds **no fewer than twenty-one** trumpet **blasts in the Temple, and one** sounds **no more than forty-eight.** The mishna elaborates: **Each day there were twenty-one** trumpet **blasts in the Temple: Three** blasts were sounded **for the opening of the gates** in the morning, **nine for the daily morning offering, and nine for the daily afternoon offering,** totaling twenty-one. **And** on a day when the additional offerings were sacrificed, e.g., the New Moon, **with the additional offerings they would add nine additional blasts.**
+**MISHNA: One** sounds **no fewer than twenty-one** trumpet **blasts in the Temple, and one** sounds **no more than forty-eight.** The mishna elaborates: **Each day there were twenty-one** trumpet **blasts in the Temple: Three** blasts were sounded **for the opening of the gates** in the morning, **nine for the daily morning offering, and nine for the daily afternoon offering,** totaling twenty-one. **And** on a day when the additional offerings were sacrificed, e.g., the New Moon, **with the additional offerings they would add nine additional blasts.**
 
 
 ###### Sukkah 53b:8
@@ -14958,7 +14958,7 @@ The Gemara cites **a parable** about **a king of flesh and blood who said to his
 **מַתְנִי׳** בִּשְׁלֹשָׁה פְּרָקִים בַּשָּׁנָה הָיוּ כׇּל מִשְׁמָרוֹת שָׁווֹת: בְּאֵימוּרֵי הָרְגָלִים, וּבְחִילּוּק לֶחֶם הַפָּנִים.
 
 
-**MISHNA:** **At three times during the year, all** twenty-four **priestly watches** have **equal** status, in that all receive a share in the Temple service independent of the standard order of the watches and all receive a share in the accompanying gifts of the priesthood: **In the portions of the offerings of the Festivals** sacrificed on the altar **and in the distribution of the shewbread** on Shabbat during the Festivals.
+**MISHNA: At three times during the year, all** twenty-four **priestly watches** have **equal** status, in that all receive a share in the Temple service independent of the standard order of the watches and all receive a share in the accompanying gifts of the priesthood: **In the portions of the offerings of the Festivals** sacrificed on the altar **and in the distribution of the shewbread** on Shabbat during the Festivals.
 
 
 ###### Sukkah 55b:13

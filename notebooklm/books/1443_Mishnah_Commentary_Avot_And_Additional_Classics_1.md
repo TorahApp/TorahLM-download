@@ -5357,7 +5357,7 @@ Version (En): Sefaria Community Translation (Segments: 437)
 **והוי זהיר במצוה קלה כמצוה חמורה שאין אתה יודע מתן שכרן של מצות.** אע"פ שנתפרש אלינו העונשין מן העבירות שיש מהן בכרת ויש במיתה בידי שמים. כרת הוא וזרעו נכרתין. מיתה בידי שמים הוא לבדו נכרת. ויש עבירה שהיא בארבע מיתות ב"ד ויש בלאו שהיא מלקות ארבעים והעובר על דבריהם מכין אותו מכת מרדות מדרבנן. אך לא נתפרשו אלינו שכר מצות ולא בקלות ולא בחמורות. משלו חכמים ז"ל (דברים רבה ו:) למשל למה הדבר דומה למלך שמסר לעבדיו פרדס לנטוע בו אילנות ואילו היה מודיע להם מתן שכרם היו כלן טורחים באותן אילנות ששכרן מרובה ונמצא הפרדס חסר מאותן האחרים. כך אלו היה הקב"ה מודיע מתן שכרם של מצות היו עושין החמורות ששכרן מרובה ומניחין הקלות ששכרן מועט ולא יהיה אדם שלם במצות ומזה הטעם לא יבא להקל במצות ותיקר בה נפשו לעשות אותן לפי שאינו יודע איזו קלה ואיזו חמורה. אבל רמז"ל הפליג בדבריו ונתן טעם לדבר חזק מזה ואמר שאין אתה יודע מתן שכרן של מצות כמה הוא שאפי' מצוה קלה שכרה גבוה עד למעלה. והוי זהיר שלא תפסיד ריוח גדול כמוהו כענין שאמרו (חולין קמב.) כי יקרא קן צפור לפניך וגו' ומה אם מצוה קלה כאיסר אמרה תורה למען ייטב לך לעולם שכלו טוב והארכת ימים לעולם שכלו ארוך קל וחומר למצות החמורות שבתורה:
 
 
-**And be as careful with a light commandment as with a weighty one, for you do not know the reward given [for the fulfillment] of [the respective] commandments:** Even though the punishments for sins are explained to us - as some of them are with excision (*karet*) and some with death at the hands of Heaven, excision being that he and his seed are cut off whereas death at the hands of Heaven is only that he is cut off, and there are some sins that get the four death penalties meted out by the court, and there are negative commandments that bring forty lashes, and the one who transgresses the rabbinic laws gets rabbinic lashes for rebellion - but the reward of the [positive] commandments is not explained to us, not for the light ones and not for the weighty ones. And the sages, may their memory be blessed, demonstrated [this with] a parable (Pesikta Rabbati 23), "To what is this similar? To a king who gave an orchard for his servants in which to plant trees. And if he made known to them the giving of reward [of the different trees], they would have all toiled on those trees that have a large reward, and it would come out that the orchard would be missing the other [trees]. So [too], were the Holy One, blessed be He, to make known the giving of reward for the [different] commandments, [people] would do the weighty ones that have a large reward and leave over the light ones that have a smaller reward, and a person would be incomplete in the commandments." And for this reason, one should not be lenient about the commandments, and his soul should hold them [all] dear to do, since he does not know which are the light ones and which are the weighty ones. But our rabbi (R. Yehuda HaNassi, the author of this mishnah) excelled in his words and gave a stronger reason than this and said that "you do not know the reward given [for the fulfillment] of [the respective] commandments" [as to] how much it is - as even the reward of a light commandment is highly elevated. And you should be careful not to lose such a great gain, like the matter that they said (Chullin 142a), "'If you chance upon the nest of a bird in front of you, etc.' (Deuteronomy 22:6) - and if for a commandment as light as a small coin the Torah says, 'in order that it will be good for you' in the world that is completely good 'and that you will have length of days' in the world that is completely long, all the more is it so for the weighty commandments of the Torah."
+**And be as careful with a light commandment as with a weighty one, for you do not know the reward given [for the fulfillment] of [the respective] commandments:** Even though the punishments for sins are explained to us - as some of them are with excision ( *karet*) and some with death at the hands of Heaven, excision being that he and his seed are cut off whereas death at the hands of Heaven is only that he is cut off, and there are some sins that get the four death penalties meted out by the court, and there are negative commandments that bring forty lashes, and the one who transgresses the rabbinic laws gets rabbinic lashes for rebellion - but the reward of the [positive] commandments is not explained to us, not for the light ones and not for the weighty ones. And the sages, may their memory be blessed, demonstrated [this with] a parable (Pesikta Rabbati 23), "To what is this similar? To a king who gave an orchard for his servants in which to plant trees. And if he made known to them the giving of reward [of the different trees], they would have all toiled on those trees that have a large reward, and it would come out that the orchard would be missing the other [trees]. So [too], were the Holy One, blessed be He, to make known the giving of reward for the [different] commandments, [people] would do the weighty ones that have a large reward and leave over the light ones that have a smaller reward, and a person would be incomplete in the commandments." And for this reason, one should not be lenient about the commandments, and his soul should hold them [all] dear to do, since he does not know which are the light ones and which are the weighty ones. But our rabbi (R. Yehuda HaNassi, the author of this mishnah) excelled in his words and gave a stronger reason than this and said that "you do not know the reward given [for the fulfillment] of [the respective] commandments" [as to] how much it is - as even the reward of a light commandment is highly elevated. And you should be careful not to lose such a great gain, like the matter that they said (Chullin 142a), "'If you chance upon the nest of a bird in front of you, etc.' (Deuteronomy 22:6) - and if for a commandment as light as a small coin the Torah says, 'in order that it will be good for you' in the world that is completely good 'and that you will have length of days' in the world that is completely long, all the more is it so for the weighty commandments of the Torah."
 
 
 ###### Rabbeinu Yonah on Pirkei Avot 2:1:4
@@ -7177,7 +7177,7 @@ Version (En): Sefaria Community Translation (Segments: 437)
 [https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/3:16:10](https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/3:16:10)
 
 
-**ויש להם על מה שיסמוכו.** במעשיהם על מדת הדין.**והדין דין אמת**:
+**ויש להם על מה שיסמוכו.** במעשיהם על מדת הדין. **והדין דין אמת**:
 
 
 **and they have that upon which to rely:** for their deeds: Upon [God's] trait of justice, **and the judgement is true judgement.**
@@ -7357,7 +7357,7 @@ Version (En): Sefaria Community Translation (Segments: 437)
 **בן זומא אומר איזהו חכם הלומד מכל אדם.** אמרו חכמי האומות כי היודע כל החכמות אם אינו אוהב החכמה אינו חכם אלא טפש הוא אחר שאינו אוהב החכמה כי היא הדעת. אך האוהב אותה ומתאוה אליה אע"פ שאינו יודע כלום הרי זה נקרא חכם שעל כל פנים תשיג אל החכמה האמיתית ודעת אלהים תמצא. ועל זה אמר בן זומא **איזהו חכם הלומד מכל אדם** שכל כך אוהב החכמה ומתאוה אליה ששואל לכל אדם ואף מי שאינו יודע כי אם דבר (אחר) [אחד] ילמד ממנו ואז יצליח דרכו ואז ישכיל. ועל זה נקרא חכם **שנאמר מכל מלמדי השכלתי** שכן אמר דוד ע"ה שלמד מכל אדם ולא היה אומר זה אינו יודע כמוני כי מכלם למד והשכיל. משל לאדם שהפסיד כלי קטן והלא מכל אדם מבקש אותו:
 
 
-**Ben Zoma said, "Who is the wise one? He who learns from all men:** The sages of the nations of the world have said one who knows all of the wisdoms [yet] does not love wisdom is not a wise man but a fool. As he does not love knowledge, which is intelligence. However, one who loves and desires it - even though he does not know anything - behold, this one is called a wise man. In any event, he will reach true wisdom and find knowledge of God. And about this Ben Zoma said, "Who is the wise one? He who learns from all men" - as so much does he love wisdom that he asks [it] from every person. And even from the one who only knows (another) [one] thing does he learn; and then his path becomes successful and he will become enlightened. And because of this he is called a wise one,**as it says, "I have acquired understanding from all my teachers" (Psalms 119:99).** As so did David, peace be upon him, say - that he learned from every person; and he did not say, "This one is not as knowledgeable as I." Rather he learned from them all and became enlightened. There is a metaphor [relevant to this] about a man that lost a small vessel - would he not seek it from every man?
+**Ben Zoma said, "Who is the wise one? He who learns from all men:** The sages of the nations of the world have said one who knows all of the wisdoms [yet] does not love wisdom is not a wise man but a fool. As he does not love knowledge, which is intelligence. However, one who loves and desires it - even though he does not know anything - behold, this one is called a wise man. In any event, he will reach true wisdom and find knowledge of God. And about this Ben Zoma said, "Who is the wise one? He who learns from all men" - as so much does he love wisdom that he asks [it] from every person. And even from the one who only knows (another) [one] thing does he learn; and then his path becomes successful and he will become enlightened. And because of this he is called a wise one, **as it says, "I have acquired understanding from all my teachers" (Psalms 119:99).** As so did David, peace be upon him, say - that he learned from every person; and he did not say, "This one is not as knowledgeable as I." Rather he learned from them all and became enlightened. There is a metaphor [relevant to this] about a man that lost a small vessel - would he not seek it from every man?
 
 
 ###### Rabbeinu Yonah on Pirkei Avot 4:1:2
@@ -8258,7 +8258,7 @@ The text in the books:
 [https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/4:20:3](https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/4:20:3)
 
 
-**רבי יוסי בן יהודה איש כפר הבבלי אומר הלמד מן הזקנים למה הוא דומה לאוכל ענבים בשולות ושותה יין ישן.**כי בהתישן על החכמה ובכל יום ויום מוסיף פנים לכל דבר ודבר ומתקן אותן ויורד לסוף הדעת עד כי הוא נקל להבין כי בישישים חכמה ואורך ימים תבונה (איוב יב יב):
+**רבי יוסי בן יהודה איש כפר הבבלי אומר הלמד מן הזקנים למה הוא דומה לאוכל ענבים בשולות ושותה יין ישן.** כי בהתישן על החכמה ובכל יום ויום מוסיף פנים לכל דבר ודבר ומתקן אותן ויורד לסוף הדעת עד כי הוא נקל להבין כי בישישים חכמה ואורך ימים תבונה (איוב יב יב):
 
 
 **Rabbi Yose ben Yehuda, man of Kfar HaBavli, says: One who learns from elders is compared to what? To one who eats ripe grapes and drinks aged wine:** As by aging with the wisdom, each and every day he adds new faces to each and every thing and improves them; and he reaches the bottom of knowledge, to the point where it is easy for him to understand. As 'wisdom is with the seniors, and understanding with the long-lived.'
@@ -8280,7 +8280,7 @@ The text in the books:
 [https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/4:20:5](https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/4:20:5)
 
 
-**רבי אומר אל תסתכל בקנקן אלא במה שיש בו שיש קנקן חדש מלא ישן וישן אפילו חדש אין בו.**כי בחשיבות היין הישן לא יפסד בכלי החדש כך אם הקטני' נחכמו מן הזקנים ילמוד כל אדם לפני הקטנים תחלה. וזהו מה שיש בין דברי ר' יוסי בן יהודה לדברי רבינו הקדוש ע"ה. כי רבי יוסי היה אומר כי אם הזקנים והקטנים כלם חכמים עם הזקנים ילמוד לפי (שברוב חכמת) [שחכמת] הזקני' מבושלת. ורבינו הקדוש ע"ה (היה אומר) אין הולכין בחכמה אלא אחר הרוב ואם ימצא הקטנים נבונים ודבריהם נכונים וחכמתם מרובה ילמד לפניהם. ושני הדברים האלה אליהוא אמר אותן שנא' (איוב ל"ב ז') אמרתי ימים ידברו ורב שנים יודיעו חכמה אכן רוח היא באנוש ונשמת שדי תבינם. כי מתחלה היה אומר כדברי ר' יוסי בן יהודה כי רוב שנים יודיעו חכמה. אחר שראה כי הוא ילד מחבריו הזקנים אמר כי רוח היא באנוש. ולפעמים כי הילד יחכם מן הזקן ותהיה חכמתו מבושלת ממנו ודבריו מתוקנים וברורים הדברים. לכן טוב ללכת אחר ילד וחכם מאיש זקן ונשוא פנים ואיננו כמוהו בחכמה:
+**רבי אומר אל תסתכל בקנקן אלא במה שיש בו שיש קנקן חדש מלא ישן וישן אפילו חדש אין בו.** כי בחשיבות היין הישן לא יפסד בכלי החדש כך אם הקטני' נחכמו מן הזקנים ילמוד כל אדם לפני הקטנים תחלה. וזהו מה שיש בין דברי ר' יוסי בן יהודה לדברי רבינו הקדוש ע"ה. כי רבי יוסי היה אומר כי אם הזקנים והקטנים כלם חכמים עם הזקנים ילמוד לפי (שברוב חכמת) [שחכמת] הזקני' מבושלת. ורבינו הקדוש ע"ה (היה אומר) אין הולכין בחכמה אלא אחר הרוב ואם ימצא הקטנים נבונים ודבריהם נכונים וחכמתם מרובה ילמד לפניהם. ושני הדברים האלה אליהוא אמר אותן שנא' (איוב ל"ב ז') אמרתי ימים ידברו ורב שנים יודיעו חכמה אכן רוח היא באנוש ונשמת שדי תבינם. כי מתחלה היה אומר כדברי ר' יוסי בן יהודה כי רוב שנים יודיעו חכמה. אחר שראה כי הוא ילד מחבריו הזקנים אמר כי רוח היא באנוש. ולפעמים כי הילד יחכם מן הזקן ותהיה חכמתו מבושלת ממנו ודבריו מתוקנים וברורים הדברים. לכן טוב ללכת אחר ילד וחכם מאיש זקן ונשוא פנים ואיננו כמוהו בחכמה:
 
 
 **Rebbi says: Do not look at the jug but rather at what is in it. For there are new jugs full of old, and old that do not have even new within them:** As because of the quality of the old wine, it will not go bad in the new vessel. So [too], if the young ones have become wiser than the elders. every man should learn from the younger ones first. And this is the difference between the words of Rabbi Yose ben Yehuda and the words of our holy Rabbi, peace be upon him: As Rabbi Yose would say that if the elders and the young ones are both wise, one should learn with the elders - since (generally, the wisdom of) [that the wisdom of] the elders is ripe. And our Rabbi, peace be upon (would say [that]) with wisdom, we only go with the greater. And [so,] if it is found that the young ones are [more] understanding and their words are correct and their wisdom is greater, one should learn in front of them. And Elihou said both of these things, as it is stated (Job 32:7-8), "I said, let age speak; let advanced years declare wisdom.' But truly it is the spirit in men, the breath of the Almighty that gives them understanding." As at first, he would say like the words of Rabbi Yose ben Yehuda - that "advanced years declare wisdom." [But] after he saw that he was younger than his colleagues, the elders, he said that "it is the spirit in men." And sometimes it is the young one who is wiser than the elder and his wisdom is more ripe than [the latter]. And his words are refined and the matters are clear. Hence, it is better to go after a young one who is wise than an elder who is honored but is not like [the first] in wisdom.
@@ -8581,7 +8581,7 @@ The text in the books:
 [https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/5:2:2](https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/5:2:2)
 
 
-**עשרה דורות מנח ועד אברהם.**ואמרו רבותינו (ב"ר ל ח) כשמת נח היה אברהם אבינו בן חמשים ושמנה שנים. אך כשתמנה התולדות תמצא עשרה דורות ביניהן כי אע"פ שנח האריך ימים עשרה דורות הם נחשבים:
+**עשרה דורות מנח ועד אברהם.** ואמרו רבותינו (ב"ר ל ח) כשמת נח היה אברהם אבינו בן חמשים ושמנה שנים. אך כשתמנה התולדות תמצא עשרה דורות ביניהן כי אע"פ שנח האריך ימים עשרה דורות הם נחשבים:
 
 
 **There were ten generations from Noah to Abraham:** And our rabbis said (Bereshit Rabbah 30:8), "When Noah died, our father, Avraham was fifty-eight years [old]." Still, when you count the children you will find ten generations among them. As even if Noah had length of days, it is [still] considered ten generations.
@@ -8617,7 +8617,7 @@ The text in the books:
 [https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/5:3:1](https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/5:3:1)
 
 
-**עשרה נסיונות נתנסה אברהם אבינו ועמד בכלם.** **הראשון** אור כשדים שהפילו נמרוד לכבשן האש וניצל. וזה אינו מפורש בתורה ומדברי קבלה הוא ויש לנו רמז לדבר הזה מן התורה. שקודם פר' לך לך מארצך וממולדתך נזכר למעלה שני פעמים אור כשדים להודיע שבשביל אותו הנסיון שעמד בו הבטיחו השם ית' והביאו אל הארץ כמו שמצינו בנח כי מתחלה כתוב ונח מצא חן בעיני ה' ואחר כך פרשת אלה תלדות נח שניצל ממי המבול על כי מצא חן בעיניו. **והשני** שצווהו לצאת מארצו שנאמר לך לך מארצך וממולדתך ועשה כן. **והשלישי** שנאמר ויהי רעב בארץ ואע"פ שהקב"ה הבטיח ואמר לו ונברכו בך כל משפחות האדמה כשהביא הרעב לא הרהר אחר מדותיו. **הרביעי** לקיחת שרה לפרעה. **החמישי** מלחמת ארבעה מלכים שבשלש מאות ושמנה עשר איש החזיק ובטח בהקב"ה ונעשה לו נס שניצל והציל אחיו וכל רכוש סדום ועמורה והיה סובל המקרים לטובתו ולזכותו. **הששי** בן תשעים ותשע שנה בהמולו את בשר ערלתו שם עצמו בסכנת הזקנה וניצל. **השביעי** לקיחת שרה לאבימלך. **השמיני** כשגרש הגר וישמעאל בנו במצות ה'. ואם הרע הדבר על אודות בנו קיים מצותו. **התשיעי** לעקידת יצחק בנו שכתוב בה כי עתה ידעתי כי ירא אלהים אתה וכי עד עכשו לא היה יודע והלא הכל גלוי וצפוי לפניו אלא כשנודע הדבר לבריות קורא הקב"ה בו כי עתה ידעתי כי ירא אלהים אתה. ובא להודיענו כי יראת שמים גדולה מכל המצות שבתורה שבכל הנסיונות לא אמר לו כי ירא אלהים אתה חוץ מזו מפני שהיה הנסיון הגדול שבכלם כי לקח בנו להעלותו עולה. **העשירי** קבורת שרה. שנאמר לו קום התהלך בארץ לארכה ולרחבה כי לך אתננה. וכשמתה אשתו לא מצא מקום לקברה עד שקנאו ולא הרהר:
+**עשרה נסיונות נתנסה אברהם אבינו ועמד בכלם. הראשון** אור כשדים שהפילו נמרוד לכבשן האש וניצל. וזה אינו מפורש בתורה ומדברי קבלה הוא ויש לנו רמז לדבר הזה מן התורה. שקודם פר' לך לך מארצך וממולדתך נזכר למעלה שני פעמים אור כשדים להודיע שבשביל אותו הנסיון שעמד בו הבטיחו השם ית' והביאו אל הארץ כמו שמצינו בנח כי מתחלה כתוב ונח מצא חן בעיני ה' ואחר כך פרשת אלה תלדות נח שניצל ממי המבול על כי מצא חן בעיניו. **והשני** שצווהו לצאת מארצו שנאמר לך לך מארצך וממולדתך ועשה כן. **והשלישי** שנאמר ויהי רעב בארץ ואע"פ שהקב"ה הבטיח ואמר לו ונברכו בך כל משפחות האדמה כשהביא הרעב לא הרהר אחר מדותיו. **הרביעי** לקיחת שרה לפרעה. **החמישי** מלחמת ארבעה מלכים שבשלש מאות ושמנה עשר איש החזיק ובטח בהקב"ה ונעשה לו נס שניצל והציל אחיו וכל רכוש סדום ועמורה והיה סובל המקרים לטובתו ולזכותו. **הששי** בן תשעים ותשע שנה בהמולו את בשר ערלתו שם עצמו בסכנת הזקנה וניצל. **השביעי** לקיחת שרה לאבימלך. **השמיני** כשגרש הגר וישמעאל בנו במצות ה'. ואם הרע הדבר על אודות בנו קיים מצותו. **התשיעי** לעקידת יצחק בנו שכתוב בה כי עתה ידעתי כי ירא אלהים אתה וכי עד עכשו לא היה יודע והלא הכל גלוי וצפוי לפניו אלא כשנודע הדבר לבריות קורא הקב"ה בו כי עתה ידעתי כי ירא אלהים אתה. ובא להודיענו כי יראת שמים גדולה מכל המצות שבתורה שבכל הנסיונות לא אמר לו כי ירא אלהים אתה חוץ מזו מפני שהיה הנסיון הגדול שבכלם כי לקח בנו להעלותו עולה. **העשירי** קבורת שרה. שנאמר לו קום התהלך בארץ לארכה ולרחבה כי לך אתננה. וכשמתה אשתו לא מצא מקום לקברה עד שקנאו ולא הרהר:
 
 
 **With ten tests Abraham, our father, was tested - and he withstood them all:** The first was 'Ur (which besides being a place name can also mean fire) Kasdim' - that Nimrod dropped him down into the fiery furnace and he was saved. And this is not explicit in the Torah and it is from the words of tradition. But we have a hint about this thing from the Torah; that before Parshat Lech Lecha Meartsekha ouMemoladetekha, Ur Kasdim is mentioned twice above [it], to make known that it was because of that test that he withstood that God, may He be blessed, promised him and brought him to the land [of Israel. This is] like we find with Noah. As at the beginning it is written (Genesis 6:8), "But Noah found favor in the eyes of the Lord," and afterwards in Parshat Eleh Toledot Noach that he was saved from the waters of the flood - [which indicates that it was] because he found favor in his eyes. And the second is that He commanded him to go out from his land and from his birthplace, and he did so. And the third is that is stated (Genesis 12:10), "And there was a famine in the land." And even though the Holy One, blessed be He, promised him and said to him (Genesis 12:3), "And all the families of the earth shall bless themselves by you”; when He brought the famine, he did not question His traits. The fourth is the taking of Sarah to Pharaoh. The fifth is the war of the four kings when he deployed [only] three hundred and eighteen men and trusted in the Holy One, blessed be He; and a miracle was done for him that he was saved and he saved his brothers and all of the property of Sedom and Ammorah. And he endured the events [accepting that it was] for his good and for his merit. The sixth is that he was ninety-nine when he circumcised the flesh of his foreskin [and] placed himself in danger due to his old age, and he was saved. The seventh is the taking of Sarah to Avimelekh. The eighth is when he sent Hagar and Yishmael away by the commandment of God. And [even] if 'the thing was bad in his eyes on account of his son,' he fulfilled the commandment. The ninth was the binding of Yitzchak his son, about which it is written (Genesis 22:12), "For now I know that you fear God.” And did He not know until now - and is not everything revealed and seen in front of Him? Rather when the thing is known to the creatures, the Holy One, blessed be He, calls it, "For now I know that you fear God." And it comes to inform us that [this showed] greater fear of Heaven than all of the other commandments in the Torah. Since with all the tests except for this, He did not say to him "that you fear God" - as this test was the greatest of all of them, since he took his son to bring him up as a sacrifice. The tenth was the burial of Sarah. As it was stated to him (Genesis 13:17), "Get up, walk about the land, through its length and its breadth, for I give it to you”; but when his wife died, he could not find a place to bury her until he bought it - and he did not question.
@@ -8653,7 +8653,7 @@ The text in the books:
 [https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/5:4:2](https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/5:4:2)
 
 
-**ועשרה על הים.** **הראשון** קריעת ים סוף כמו שנאמר ויבקעו המים. **השני** נעשו המים כקשת וכמין קובה ונמצאו המים למעלה מהן ועל זה נאמר (חבקוק ג' י"ד) נקבת במטיו ראש פרזיו. **השלישי** כי נבקעו מעינות תהום רבה ולא נשאר רפש וטיט בקרקעיתו כשאר המעינות כי יבשו אך כאבן שיש נשאר בתחתיתו וישראל עוברים בים כמהלך בביתו. ולא נתלכלו רגליהם. **הרביעי** שהיו המקומות שדרכו המצרים עליהם בים כעין חומר וזהו שאמר הכתוב (חבקוק ג' ט"ו) דרכת בים סוסיך חמר מים רבים שגם סוסי המצריים מסורים ביד הקב"ה ועל זה אמר סוסיך.**החמשי** שקפאו המים יותר מדאי ונעשו חזקי' כסלעים וכצורים ומזיק למצרים הרודפים אחרי ישראל ועל זה אמר דוד המלך ע"ה (תהלים ע"ד י"ג) שברת ראשי תנינים על המים. תנינים אלו המצרים. **הששי**כי נגזרים לשנים עשר גזרים דרך לכל שבט אשר יעבור שמה וזהו שנא' (תהלים קל"ו י"ג) לגזר ים סוף לגזרים הרבה.**השביעי** שהיו המחיצות שבין שבט לשבט זכים כזכוכית לבנה כדי שיראו השבטים אלו לאלו. **השמיני**שלא קפאו המים כלם כחתיכה אחת אלא נעשו חתיכות חתיכות כלבנה על גבי לבנה ואריח על גבי אריח וע"ז נאמר (תהלים ע"ד י"ג) אתה פוררת בעזך ים. **התשיעי**שהמים המתוקים שבים לא קפאו כשאר מי הים והיו נוזלים ושותים מכל הנחלים ההולכים אל הים. **העשירי** אחר שתייתם היו נקפאי' מיד. שהמים הנוזלים לא היו יורדין עד הקרקע אלא ישראל שותין מהם והשאר היה נקפא ונופל אל הקרקע כחתיכא של שלג. וכן בכל פעם ופעם שהיו צריכין לשתות:
+**ועשרה על הים. הראשון** קריעת ים סוף כמו שנאמר ויבקעו המים. **השני** נעשו המים כקשת וכמין קובה ונמצאו המים למעלה מהן ועל זה נאמר (חבקוק ג' י"ד) נקבת במטיו ראש פרזיו. **השלישי** כי נבקעו מעינות תהום רבה ולא נשאר רפש וטיט בקרקעיתו כשאר המעינות כי יבשו אך כאבן שיש נשאר בתחתיתו וישראל עוברים בים כמהלך בביתו. ולא נתלכלו רגליהם. **הרביעי** שהיו המקומות שדרכו המצרים עליהם בים כעין חומר וזהו שאמר הכתוב (חבקוק ג' ט"ו) דרכת בים סוסיך חמר מים רבים שגם סוסי המצריים מסורים ביד הקב"ה ועל זה אמר סוסיך. **החמשי** שקפאו המים יותר מדאי ונעשו חזקי' כסלעים וכצורים ומזיק למצרים הרודפים אחרי ישראל ועל זה אמר דוד המלך ע"ה (תהלים ע"ד י"ג) שברת ראשי תנינים על המים. תנינים אלו המצרים. **הששי** כי נגזרים לשנים עשר גזרים דרך לכל שבט אשר יעבור שמה וזהו שנא' (תהלים קל"ו י"ג) לגזר ים סוף לגזרים הרבה. **השביעי** שהיו המחיצות שבין שבט לשבט זכים כזכוכית לבנה כדי שיראו השבטים אלו לאלו. **השמיני** שלא קפאו המים כלם כחתיכה אחת אלא נעשו חתיכות חתיכות כלבנה על גבי לבנה ואריח על גבי אריח וע"ז נאמר (תהלים ע"ד י"ג) אתה פוררת בעזך ים. **התשיעי** שהמים המתוקים שבים לא קפאו כשאר מי הים והיו נוזלים ושותים מכל הנחלים ההולכים אל הים. **העשירי** אחר שתייתם היו נקפאי' מיד. שהמים הנוזלים לא היו יורדין עד הקרקע אלא ישראל שותין מהם והשאר היה נקפא ונופל אל הקרקע כחתיכא של שלג. וכן בכל פעם ופעם שהיו צריכין לשתות:
 
 
 **and ten [miracles were performed] at the [Reed] Sea:** The first is the splitting of the Reed Sea, as it is stated (Exodus 14:21), "and He opened the waters." The second is that the water formed a bow and like a type of dome and it came out that the water was on top of them. And about this is it stated (Habakuk 3:14), "You have pierced with his rods, the head of his rulers." The third is that the springs of the great foundations opened and [absorbed all the moisture so that] no mud or sludge remained on its ground, as [is not the case] when other springs dry up. Rather it was like marble stone on its bottom and [so] Israel crossed the sea as one who walks in his house. The fourth is that the places that the Egyptians tread upon in the sea were like a type of clay, and this is what the verse states (Habakuk 3:15), "Your horses tread the sea, the clay of the mighty waters." It states "Your horses," as also the horses of the Egyptians were given into the hand of the Holy One, blessed be He. And the fifth is that the waters hardened more than necessary and they became hard as boulders and slabs and hurt the Egyptians that were chasing Israel. And about this King David, peace be upon him, stated (Psalms 74:13), "You smashed the heads of the sea monsters upon the waters" - these sea monsters were the Egyptians. The sixth was that [the waters] were torn into twelve parts - one path for each tribe that would pass over there. And this is what is stated (Psalms 136:13), "to tear the Reed Sea into many parts." The seventh is that the partitions between one tribe and another were clear like white glass so that the tribes could see one another. The eighth is that the water did not congeal into one piece, but rather it was made into [many] small pieces - like one block on top of another and one brick on top the other, as it is written (Psalms 74:13), "You crumbled the sea with Your power." The ninth is that the sweet (fresh) water did not harden like the rest of the waters of the sea but [rather] would flow; and they would drink from all of the streams going towards the sea. The tenth is that after their drinking, [the fresh water] would immediately harden - as the flowing water would not descend to the floor. Rather, Israel would drink from it, and the rest would go out and fall to the ground like a piece of snow. And so too each and every time that they needed to drink.
@@ -8664,7 +8664,7 @@ The text in the books:
 [https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/5:4:3](https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/5:4:3)
 
 
-**עשר מכות הביא הקב"ה על המצרים במצרים.**דצ"ך עד"ש באח"ב:
+**עשר מכות הביא הקב"ה על המצרים במצרים.** דצ"ך עד"ש באח"ב:
 
 
 **Ten plagues did the Holy One, blessed be He, bring on the Egyptians in Egypt:** [These are the ten known by the acronym,] *Detsach, Adash, Beachav*.
@@ -8675,7 +8675,7 @@ The text in the books:
 [https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/5:4:4](https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/5:4:4)
 
 
-**ועשרה על הים.** **הראשון** (שמות י"ד) ויאר את הלילה וכמו שתרגם אונקלוס והוה (חשוכא) [עננא וקבלא] למצראי ולישראל נהר כל ליליא. ו**השני והשלישי** (שמות שם) וישקף ה' אל מחנה מצרים בעמוד אש וענן. ענן יורד ועושה אותו כטיט ועמוד אש מרתיחו וטלפי סוסיהם משתמטות. **הרביעי** ויסר את אופן מרכבותיו שהסיר האופנים מן העגלות ונפלו המצרים ונשתברו. **החמישי** וינהגו בכבדות אחר שנפלו ונשתברו לא היו יכולין לעמוד ובמקום שנפלו שם נשארו. **הששי** שרצו לנוס ולא יכולו כמו שנא' (שמות שם) ויאמר מצרים אנוסה מפני ישראל. ולא כמו שמצינו בסיסרא שנאמר (שופטים ד' ט"ו) וירד סיסרא מעל המרכבה וינס ברגליו. אבל אלו לא ירדו ולא הספיק בידם לנוס. **השביעי** (שמות שם) וינער ה' את מצרים בתוך הים כתרגומו ושניק מלשון שבור שנערם כאדם המנער את הקדרה מה שלמעלה למטה ומה שלמטה למעלה. **השמיני** שבלעה אותם הארץ אשר בתחתית הים כמו שנאמר (שמות ט"ו) נטית ימינך תבלעמו ארץ. **התשיעי** שירדו בכובד לעומקי הים כמו עופרת שנא' (שמות שם) צללו כעופרת במים אדירים. **העשירי** שפלטה אותם הים שנאמר (שמות י"ד ל) וירא ישראל את מצרים מת על שפת הים:
+**ועשרה על הים. הראשון** (שמות י"ד) ויאר את הלילה וכמו שתרגם אונקלוס והוה (חשוכא) [עננא וקבלא] למצראי ולישראל נהר כל ליליא. ו**השני והשלישי** (שמות שם) וישקף ה' אל מחנה מצרים בעמוד אש וענן. ענן יורד ועושה אותו כטיט ועמוד אש מרתיחו וטלפי סוסיהם משתמטות. **הרביעי** ויסר את אופן מרכבותיו שהסיר האופנים מן העגלות ונפלו המצרים ונשתברו. **החמישי** וינהגו בכבדות אחר שנפלו ונשתברו לא היו יכולין לעמוד ובמקום שנפלו שם נשארו. **הששי** שרצו לנוס ולא יכולו כמו שנא' (שמות שם) ויאמר מצרים אנוסה מפני ישראל. ולא כמו שמצינו בסיסרא שנאמר (שופטים ד' ט"ו) וירד סיסרא מעל המרכבה וינס ברגליו. אבל אלו לא ירדו ולא הספיק בידם לנוס. **השביעי** (שמות שם) וינער ה' את מצרים בתוך הים כתרגומו ושניק מלשון שבור שנערם כאדם המנער את הקדרה מה שלמעלה למטה ומה שלמטה למעלה. **השמיני** שבלעה אותם הארץ אשר בתחתית הים כמו שנאמר (שמות ט"ו) נטית ימינך תבלעמו ארץ. **התשיעי** שירדו בכובד לעומקי הים כמו עופרת שנא' (שמות שם) צללו כעופרת במים אדירים. **העשירי** שפלטה אותם הים שנאמר (שמות י"ד ל) וירא ישראל את מצרים מת על שפת הים:
 
 
 **and ten at the sea:** The first, "and it lit the night" (Exodus 14:20) - and like the translation of Onkelos, "and it was (darkness) [cloud and fog] for the Egyptians and light for Israel all night." And the second and the third are "And the Lord looked down upon the Egyptian camp in a pillar of fire and cloud" (Exodus 14:24) - the cloud would come down and make it like sludge and the pillar of fire would boil it, [such that the] hoofs of their horses would be severed. The fourth is "He removed the wheels of their chariots" (Exodus 14:25) - that He removed the wheels from the wagons and the Egyptians fell and were crushed. The fifth is "and they drove with heaviness" (Exodus 14:25) - after they fell and were crushed, they could not stand. And [so,] they stayed in the place that they fell. And the sixth is that they wanted to flee and they could not, as it is stated (Exodus 14:25), "And Egypt said, 'Let us flee from Israel.'" And [this is] not like we found with Sisera, as it stated (Judges 4:15), "and Sisera descended from his chariot and fled on foot." But these did not descend and they did not have the possibility of fleeing. And the seventh is "And the Lord shook the Egyptians into the sea" (Exodus 14:27) - likes its [classic Aramaic] translation, "and He confounded," which is an expression of breaking. As He shook them like a man shakes a pot, [such] that what is above [goes] below and what is below [goes] above. And the eighth is that the earth at the bottom of the sea swallowed them, as it is stated (Exodus 15:12), "You stretched out Your right hand, the earth swallowed them." The ninth is that they descended heavily into the depths of the sea like lead, as it stated (Exodus 15:10), "They sank like lead in the mighty waters." The tenth is that the sea spit them out, as it stated (Exodus 14:30), "And Israel saw Egypt dead on the shore of the sea."
@@ -8686,7 +8686,7 @@ The text in the books:
 [https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/5:4:5](https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Pirkei%20Avot/r/5:4:5)
 
 
-**עשרה נסיונות נסו אבותינו את המקום במדבר שנא' וינסו אותי זה עשר פעמים ולא שמעו בקולי.** **הראשון** שאמרו (שמות י"ד) המבלי אין קברים במצרים. **השני** (שמות ט"ו כ"ד) וילנו העם על משה לאמר מה נשתה ונעשה נס שצוה הקב"ה למשה להשליך עץ במים המרים כמו שנא' (שמות שם) ויצעק אל ה' ויורהו ה' עץ ואמרו במסכת פסחים שאותו העץ הרדופני היה שהוא מר השליך מר במר והפך למתוק (אמר המעתיק לא מצאתי זה בפסחים כי אם ברש"י בפסחים דף ל"ט בשם המכילתא פ' בשלח, והתוס' שם דף ל"ו מביא בשם המכילתא שזה העץ היה זית ובאמת שני דעות הם במכילתא יעו"ש) .**השלישי** במדבר סין אשר שאלו לחם שנא' (שמות ט"ז ג') בשבתנו על סיר הבשר.**הרביעי** (שמות י"ז ז') היש ה' בקרבנו אם אין. משל לאדם שמוליך בנו על כתפו והיה בן דעת ואומר ראיתם אבא. מה עשה אביו השליכו מעל כתפו. כך הקב"ה היה נושא אותם על כנפי נשרים שואלים היש ה' בקרבנו מה עשה הביא עליהם עמלק. **החמישי** שהותירו מן המן. **הששי** ברפידים לא היה מים לעדה (אמר המעתיק לא יכלתי להבין זה כי כבר מנה אותו בנסיון רביעי וגם צ"ע בכל מנינו בזה ועיין בערכין דף ט"ז). **השביעי** בחורב במעשה העגל שנא' (שמות ל"ב א') ויקהל העם על אהרן וגו'. **השמיני** (במדבר י"א א') ויהי העם כמתאננים רע באזני ה'. והביא עליהם אש ותבער בם אש ה' ותאכל בקצה המחנה (דברים ד' כ"ג) כי ה' אלהיך אש אכלה הוא אל קנא. **התשיעי** בקברות התאוה כשאמרו (במדבר י"א ד') מי יאכלנו בשר וכי לא היה להם בשר והלא בכל עת ועת היה להם שלו כמו שנאמר (שמות ט"ז ח') בתת ה' לכם בערב בשר לאכול ולחם בבקר לשבע. וכמו שלא פסק המן לא פסק השלו אלא שבקשו בשר בערב לשבוע כמו שהיה להם הלחם ועל זה אמר משה רבינו ע"ה (במדבר י"א כ"ב) הצאן ובקר ישחט להם ומצא להם וגו' אמר משה רבינו ע"ה לפני הקב"ה בשר הרבה יש להם בקשתם מרוע לבבם היא. וכי עם קשה עורף הוא גם כי תתן להם עוד רב יאמרו בלי די הצאן ובקר ישחט להם ולא ישבעו פיהם. אמר לו הקב"ה היד ה' תקצר אני אתן בשר עד שיתרצו ולא יהיה להם פתחון פה לומר לא שבענו והוסיף והביא להם מן השלו הרבה עד מאד וישטחו להם שטוח והממעיט אסף עשרה חמרים ולא יכלו לאכלו. כך הוא פשט הפסוק נמצאת אומר כי לא חטא משה בדבריו. ורבותינו שבתלמוד (יומא עה.) לא דרשו כן. **והעשירי** במדבר פארן ששלחו המרגלים ושם נאמר (במדבר י"ד כ"ב) וינסו אתי זה עשר פעמים:
+**עשרה נסיונות נסו אבותינו את המקום במדבר שנא' וינסו אותי זה עשר פעמים ולא שמעו בקולי. הראשון** שאמרו (שמות י"ד) המבלי אין קברים במצרים. **השני** (שמות ט"ו כ"ד) וילנו העם על משה לאמר מה נשתה ונעשה נס שצוה הקב"ה למשה להשליך עץ במים המרים כמו שנא' (שמות שם) ויצעק אל ה' ויורהו ה' עץ ואמרו במסכת פסחים שאותו העץ הרדופני היה שהוא מר השליך מר במר והפך למתוק (אמר המעתיק לא מצאתי זה בפסחים כי אם ברש"י בפסחים דף ל"ט בשם המכילתא פ' בשלח, והתוס' שם דף ל"ו מביא בשם המכילתא שזה העץ היה זית ובאמת שני דעות הם במכילתא יעו"ש) .**השלישי** במדבר סין אשר שאלו לחם שנא' (שמות ט"ז ג') בשבתנו על סיר הבשר. **הרביעי** (שמות י"ז ז') היש ה' בקרבנו אם אין. משל לאדם שמוליך בנו על כתפו והיה בן דעת ואומר ראיתם אבא. מה עשה אביו השליכו מעל כתפו. כך הקב"ה היה נושא אותם על כנפי נשרים שואלים היש ה' בקרבנו מה עשה הביא עליהם עמלק. **החמישי** שהותירו מן המן. **הששי** ברפידים לא היה מים לעדה (אמר המעתיק לא יכלתי להבין זה כי כבר מנה אותו בנסיון רביעי וגם צ"ע בכל מנינו בזה ועיין בערכין דף ט"ז). **השביעי** בחורב במעשה העגל שנא' (שמות ל"ב א') ויקהל העם על אהרן וגו'. **השמיני** (במדבר י"א א') ויהי העם כמתאננים רע באזני ה'. והביא עליהם אש ותבער בם אש ה' ותאכל בקצה המחנה (דברים ד' כ"ג) כי ה' אלהיך אש אכלה הוא אל קנא. **התשיעי** בקברות התאוה כשאמרו (במדבר י"א ד') מי יאכלנו בשר וכי לא היה להם בשר והלא בכל עת ועת היה להם שלו כמו שנאמר (שמות ט"ז ח') בתת ה' לכם בערב בשר לאכול ולחם בבקר לשבע. וכמו שלא פסק המן לא פסק השלו אלא שבקשו בשר בערב לשבוע כמו שהיה להם הלחם ועל זה אמר משה רבינו ע"ה (במדבר י"א כ"ב) הצאן ובקר ישחט להם ומצא להם וגו' אמר משה רבינו ע"ה לפני הקב"ה בשר הרבה יש להם בקשתם מרוע לבבם היא. וכי עם קשה עורף הוא גם כי תתן להם עוד רב יאמרו בלי די הצאן ובקר ישחט להם ולא ישבעו פיהם. אמר לו הקב"ה היד ה' תקצר אני אתן בשר עד שיתרצו ולא יהיה להם פתחון פה לומר לא שבענו והוסיף והביא להם מן השלו הרבה עד מאד וישטחו להם שטוח והממעיט אסף עשרה חמרים ולא יכלו לאכלו. כך הוא פשט הפסוק נמצאת אומר כי לא חטא משה בדבריו. ורבותינו שבתלמוד (יומא עה.) לא דרשו כן. **והעשירי** במדבר פארן ששלחו המרגלים ושם נאמר (במדבר י"ד כ"ב) וינסו אתי זה עשר פעמים:
 
 
 **[With] ten trials did our ancestors test the Omnipresent, blessed be He, in the Wilderness, as it is said (Numbers 14:22): "Yet have they tested Me these ten times, and have not hearkened to My voice:"** The first is that they said (Exodus 14:11), "Are there not enough graves in Egypt?" And the second is (Exodus 15:24), "And the people grumbled against Moses, saying, 'What shall we drink?'" And a miracle happened that the Holy One, blessed be He, commanded Moshe to throw wood into the bitter waters, as it is stated (Exodus 15:25), "And he cried out to the Lord, and the Lord showed him a piece of wood." And they said in Tractate Pesachim that this tree [that the wood come from] was a *hardofanei*, which is bitter. He threw bitter into bitter and it turned sweet. (The editor said, I did not find this in Pesachim, but rather in Rashi on Pesachim 39 in the name of the Mekhilta on Parshat Beshalach. And Tosafot on Pesachim 36 cites the Mekhilta that it was an olive tree; and in truth these are two [different] opinions in the Mekhila - see there.) The third was in the Wilderness of Sin when they asked for bread, as it stated (Exodus 16:3), "when we sat over the fleshpot." The fourth is (Exodus 17:7) "Is the Lord amongst us or not?" There is a parable [relevant to this] about a man who carried his son on his shoulder; and [the son] was competent, but he said, "Have you seen Father?" What did his father do? He flung him from his shoulder. So did the Holy One, blessed be He, carry them 'on the wings of eagles' - [and yet they] ask, "Is the Lord amongst us?" What did He do? He brought Amalek upon them. The fifth is that they left manna over. The sixth is that in Refidim 'they did not have water for the congregation' (the editor says, I could not understand this, as he already counted this in the fourth test; and further study is also required about his whole count regarding this, and see Arakhin 16). The seventh was at Chorev with the story of the [golden] calf, as it is stated (Exodus 32:1), "the people gathered against Aharon, etc." The eighth was (Numbers 11:1), "And the people were like grumblers of evil in the ears of the Lord." And 'He set a fire of the Lord against them and it consumed the edge of the camp,' 'as the Lord, your God, is a consuming Fire, He is a jealous God.' The ninth was at the Graves of Desire (Kivrot HaTaavah) when they said (Numbers 11:4), "Who will feed us meat?" And did they not have meat; and did they not have the quail at each and all times, as it is stated (Exodus 16:8), "in that the Lord will give you meat to eat in the evening and bread in the morning to satiation." And [just] like the manna did not cease, the quail [also] did not cease. Rather they wanted meat in the evening to satiation, [just] like they had the bread. And about this our teacher Moshe, peace be upon him, stated, (Numbers 11:22), "Could enough flocks and herds be slaughtered to suffice them, etc." Our teacher Moshe, peace be upon him said in front of the Holy One, blessed be He, "They have much meat; their request is [only] from the evil of their hearts. And 'since they are a stiff-necked people,' even if You give them much more, they will continue to say [there is] not enough. 'Could enough flocks and herds be slaughtered' - and their mouths will [still] not be satiated." The Holy One, blessed be He, said [back] to Him, "'Is the hand of the Lord short?' I will give them meat until they are satisfied and they will no [longer] be able to open their mouths to say, 'we are not satiated'." And He added and brought them much more of the quails 'and they spread them all around' 'and the least gathered ten chomer' and they could not eat it [all]. Such is the simple meaning of the verse. And you will [hence] come to say that Moshe did not sin with his words. But our rabbis in the Talmud (Yoma 75a) did not interpret it thus. And the tenth was in Midbar Paran when they sent the scouts. And there it states (Numbers 14:22), "and they have tried Me these ten times."
@@ -9643,11 +9643,11 @@ The text in the books:
 
 ---
 
-# Eliyahu Rabbah on Mishnah Niddah
+# Eliyahu Rabbah on Mishnah Oktzin
 
-אליהו רבא על משנה נדה
+אליהו רבא על משנה עוקצים
 
-Link: [https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah)
+Link: [https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin)
 
 חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
 
@@ -9659,7 +9659,7 @@ Location: Mishnah/Acharonim on Mishnah/Gra/Seder Tahorot
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Vilna, 1901 (Segments: 35, License: unknown)
+Version (He): Vilna, 1901 (Segments: 8, License: unknown)
 
 
 ## Chapter 1
@@ -9667,100 +9667,222 @@ Version (He): Vilna, 1901 (Segments: 35, License: unknown)
 
 ### Mishnah 1
 
-###### Eliyahu Rabbah on Mishnah Niddah 1:1:1
+###### Eliyahu Rabbah on Mishnah Oktzin 1:1:1
 
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:1:1)
-
-
-**והמשמשת בעדים.** היא הבדיקה שלאחר תשמיש דתנן משמשת בשני עדים אחד לו ואחד לה קתני העד שלה הרי זה כפקידה. והא דקתני עדים קמ"ל אותו העד שלה שבשעת מעשה יש עדים שהוא לאחר תשמיש שיש שני עדים אחד לו ואחד לה הוא דהוי כפקידה אבל העד שלה שאין בשעת מעשה אלא עד אחד כגון בדיקה שלפני תשמיש דתנן הצנועות מתקנות להן שלישי לא הוי כפקידה כדאמר רב יהודה אמר רב עד שלפני תשמיש אינו ממעט כפקידה מתוך שמהומה לביתה אינה בודקת בחורין ובסדקין:
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/1:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/1:1:1)
 
 
-
-### Mishnah 2
-
-###### Eliyahu Rabbah on Mishnah Niddah 1:2:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:2:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:2:1)
+**והעמוד שהוא מכוון כנגד האוכל.** השורש העב שהוא באמצע השרשים הדקין והוא מתעקם והולך. וכשהוא נגד האוכל אפילו יבש מצטרף וכשאינו כנגד האוכל לח אינו מצטרף כדקתני סיפא:
 
 
-**אינה מונה אלא משעה שראתה.** דסד"א תיהוי מקולקלת ממעת לעת כרואה כתם דתנן הרואה כתם הרי זו מקולקלת (פ"ו י"ג) ה"נ לא ידעה פתח נדתה ואימת קא מתחיל י"א יום שבין נדה לנדה אי מתחיל לאחר ז' ימים ממעת לעת דממעת לעת חזאתה אי מתחיל לאחר ז' ימים מהשתא. קמ"ל אינה מונה אלא משעה שראתה:
+###### Eliyahu Rabbah on Mishnah Oktzin 1:1:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/1:1:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/1:1:2)
 
 
-
-### Mishnah 3
-
-###### Eliyahu Rabbah on Mishnah Niddah 1:3:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:3:1)
-
-
-**אבל הלכה כר"א.** לאו ר' יהושע קאמר לה אלא סתם מתני' היא דקאמרה לה:
-
-
-
-### Mishnah 4
-
-###### Eliyahu Rabbah on Mishnah Niddah 1:4:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:4:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:4:1)
-
-
-**הכי גרסי' מניקה עד שתגמול את בנה נתנה (את) בנה למניקה גמלתו או מת מטמאה מעת לעת דברי רבי מאיר וחכ"א דיה שעתה.** ודברי רבי מאיר אכולהו וקאמר מניקה עד שתגמול את בנה ואפילו מניקה והולכת ארבע וחמש שנים ואם אינה מניקה אלא שנתנה (את) בנה למניקה או גמלתו או מת אפי' בתוך כ"ד חדש מטמאה מעת לעת. קסבר דם נעכר ונעשה חלב. וחכ"א דיה שעתה כל כ"ד חודש בין מניקה ובין שאינה מניקה כל כ"ד חדש דיה שעתה לאחר מכן מטמאה מעת לעת. קסברי יולדת אבריה מתפרקין ואין דמה חוזר עד כ"ד חדש. והכי תניא בתוספתא מניקה שמת לה בנה בתוך כ"ד חדש מטמאה מעת לעת לפיכך אם מניקתו והולכת אפי' ארבע וחמש שנים דיה שעתה דברי רבי מאיר. רבי יוסי ור"ש אומרים דיה שעתה כל כ"ד חודש לפיכך אם מניקתו והולכת אפילו ארבע וחמש שנים אין לה אלא כ"ד חודש. והכי מייתי לה בגמרא:
+**שורש צנון גדול.** שורש גדול של צנון:
 
 
 
 ### Mishnah 6
 
-###### Eliyahu Rabbah on Mishnah Niddah 1:6:1
+###### Eliyahu Rabbah on Mishnah Oktzin 1:6:1
 
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:6:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:6:1)
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/1:6:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/1:6:1)
 
 
-**ואם ראתה הראשונה מאונס.** תניא בתוספתא ואיזהו מאונס פיהקה וראתה קפצה וראתה הכתה בעלה וראתה נשאת משא כבד וראתה זהו אונס:
+**רבי יוסי אומר אף עוקץ דלעת.** מצטרף דחזי נמי לאוכל עם הדלעת כדתניא בתוספתא ר' יוסי אומר עוקץ דלעת טמא מפני שנשלק עמה. ופליג אדרבנן בתרתי דרבנן סברי עד טפח הוי יד ומטמא טפי אפילו יד לא הוי ועד טפח נמי מיטמא ומטמא משום יד אבל אצטרופי לא מצטרף ורבי יוסי סבר אפילו טפי מטפח אצטרופי נמי מצטרף הואיל וחזי למיכל עם הדלעת:
 
 
 
 ## Chapter 2
 
 
+### Mishnah 1
+
+###### Eliyahu Rabbah on Mishnah Oktzin 2:1:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/2:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/2:1:1)
+
+
+**כל זמן שהיא לפני התגר טמאה.** דניחא ליה לתגר שיהו אוחזין בכשות כי היכי דלא לטנפי לכשות והוי יד:
+
+
+
+### Mishnah 2
+
+###### Eliyahu Rabbah on Mishnah Oktzin 2:2:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/2:2:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/2:2:1)
+
+
+**כל הגלעינין מיטמאו' ומטמאות ומצטרפות גרסינן.** לפיכך לא גרסינן:
+
+
+###### Eliyahu Rabbah on Mishnah Oktzin 2:2:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/2:2:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/2:2:2)
+
+
+ה"ג וכן הסיאה והאזוב והקורנית ול"ג כגון:
+
+
+
 ### Mishnah 3
 
-###### Eliyahu Rabbah on Mishnah Niddah 2:3:1
+###### Eliyahu Rabbah on Mishnah Oktzin 2:3:1
 
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/2:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/2:3:1)
-
-
-**איזה אחר זמן כדי שתרד כו'.** כלומר איזה אחר. אחר זמן שאחר זמן אותו יום טמאים מספק ופטורין מקרבן וקאמר איזה אחר אחר זמן שלא תטמא עוד את בועלה כדי שתרד מן המטה ותדיח פניה וזהו אח"כ שנחלקו עליו ר"ע וחכמים. והכי מפרש לה למתני' בגמ' משום דקשיא ליה תוספתא דתניא בכדי שתושיט ידה תחת הכר טמאין מספק ופטורין מקרבן ואם שהתה בכדי שתרד מן המטה ותדיח פניה וכן כששהתה מעל"ע נחלקו ר"ע וחכמים:
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/2:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/2:3:1)
 
 
-
-### Mishnah 4
-
-###### Eliyahu Rabbah on Mishnah Niddah 2:4:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/2:4:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/2:4:1)
-
-
-**או תשמש לאור הנר.** מסקינן בגמרא אימא תבדוק לאור הנר:
+**ונמוק מן האמצע אינו מצטרף.** אפילו השלם שמכאן ומכאן אינו חבור הואיל והנימוק מפסיקן. כדתניא בתוספתא נימוק האמצעי והצדדין קיימין אין הצדדין חבור זה לזה:
 
 
 
-### Mishnah 6
-
-###### Eliyahu Rabbah on Mishnah Niddah 2:6:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/2:6:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/2:6:1)
+## Chapter 3
 
 
-**אם אינו מטמא כו' מטמא משום משקה.** כלומר משום מעינות הנדה כמו רוקה ומימי רגליה:
+### Mishnah 7
+
+###### Eliyahu Rabbah on Mishnah Oktzin 3:7:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/3:7:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/3:7:1)
 
 
-###### Eliyahu Rabbah on Mishnah Niddah 2:6:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/2:6:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/2:6:2)
+**קור הרי הוא כעץ לכל דבר כו'.** היינו דאמרינן בגמרא דעירובין [דף כח ב] ואע"ג דקלסיה שמואל לרב יהודה הלכתא כוותיה דשמואל משום דסתם מתני' כר' יהודה דאמר קור ה"ה כעץ לכל דבר ואמרינן א"ב ברכה:
 
 
-**לא כך ולא כך.** לא משום כתם ולא משום מעינותיה:
+
+---
+
+# Eliyahu Rabbah on Mishnah Yadayim
+
+אליהו רבא על משנה ידים
+
+Link: [https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+18th-century commentary on Seder Tahorot (Purity), entitled Eliyahu Rabbah.
+
+Sections: Chapter-Mishnah-Paragraph
+
+Location: Mishnah/Acharonim on Mishnah/Gra/Seder Tahorot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Vilna, 1901 (Segments: 20, License: unknown)
+
+
+## Chapter 1
+
+
+### Mishnah 1
+
+###### Eliyahu Rabbah on Mishnah Yadayim 1:1:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:1:1)
+
+
+**מרביעית נותנין לידים לאחד אף לשנים.** אם יש רביעית מים בכלי נותנין אף לשנים ואע"ג דלכל חד בציר ליה מרביעית מ"מ הראשון הואיל ובכלי איכא רביעית מצי שייר ליה מיניה לשני והשני הואיל ואתי משירי טהרה שפיר דמי וכן במחצית לוג כו' אע"ג דליכא רביעית לכל חד:
+
+
+###### Eliyahu Rabbah on Mishnah Yadayim 1:1:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:1:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:1:2)
+
+
+**רבי יוסי אומר כו'.** ר"י פליג אשירי טהרה וקסבר רביעית לכל חד בעינן ובתוספתא תנא דלא פליג ר' יוסי אלא לשתי ידיו אבל לידו אחת מודה דשירי טהרה מהני. דתניא רבי יוסי אומר לשתי ידיו צריך שיטול מרביעית לידו אחת אפילו נטל משירי רביעית כשר. והא דאמרי' בשבת (דף ס"ב ב') המזלזל בנט"י אמר רבא לא אמרן אלא דלא משא ידיה כלל אבל משא ולא משא לית לן בה ופירש"י משא ולא משא שאינו רוחץ ומשפשף יפה אלא מעט מים כגון רביעית מצומצם. ולא מיחוורא מאחר דקא משא כי שיעורא דרבנן ברביעית מאי משא ולא משא הוא אלא משא ולא משא הוא כגון דמשא מרביעית שלמה ושייר מיניה לשני כי הא דתנן הכא נותנין לאחד אף לשני והיינו נושא ולא משא הואיל ולא קיהיב כולה רביעית:
+
+
+###### Eliyahu Rabbah on Mishnah Yadayim 1:1:3
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:1:3](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:1:3)
+
+
+**מוסיפין על השנים.** דתנא רישא מרביעית נותנין לאחד אף לשנים ומחצי לוג שלשה וארבעה ומלוג לחמשה ולי' ולמאה. קתני הכא אם השנים האלו שנטלו משירי רביעית אם לא הגיעו משירי טהרה עד הפרק. יכולין להוסיף מים אחרים. אף שלא באו משירי טהרה ואין בהן רביעית:
+
+
+###### Eliyahu Rabbah on Mishnah Yadayim 1:1:4
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:1:4](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:1:4)
+
+
+**ואין מוסיפין על הראשונים.** אם הראשוני' שנטלו מרביעית ומחצי לוג ומלוג ולא נתן על הידים כל הרביעית ששיירו ממנו לשנים א"ל הגיעו עד הפרק אין מוסיפין עליהן מים אחרים אלא צריכין ליטול שוב מרביעית שלם או משירי טהרה:
+
+
+
+### Mishnah 2
+
+###### Eliyahu Rabbah on Mishnah Yadayim 1:2:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:2:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:2:1)
+
+
+**ואין מצילין מיד כלי חרס.** גרסינן. כלומר להציל מחמת תוך תוכו:
+
+
+
+### Mishnah 3
+
+###### Eliyahu Rabbah on Mishnah Yadayim 1:3:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:3:1)
+
+
+**המים שנפסלו משתית הבהמה.** מחמת מרירות דמחמת טיט אפילו בקרקע פסולין ומחמת סרחון אין נפסלין משתית בהמה ועוף וכן אמרינן בירושלמי. שמעון התימני אומר אם נתכוין גרסינן. דצריך כוונה למלאכה אבל בלא כוונה כשרין:
+
+
+
+### Mishnah 5
+
+###### Eliyahu Rabbah on Mishnah Yadayim 1:5:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:5:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:5:1)
+
+
+**רבי יוסי פוסל בשני אלו.** בקוף ובמטה חבית על צדה דלא חשיב להו כח גברא. אבל מודה במניח חבית בין ברכיו דהוי כח גברא. כדתניא בתוספתא ומודה ר"י שמניח חבית בין ברכיו או בין אציליו ונטל שידיו טהורות:
+
+
+
+## Chapter 2
+
+
+### Mishnah 1
+
+###### Eliyahu Rabbah on Mishnah Yadayim 2:1:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/2:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/2:1:1)
+
+
+**נטל לידו אחת משטיפה אחת ידו טהורה.** ור' מאיר מטמא לשני ידיו משטיפה אחת עד שיטול מרביעית הכי גרסינן. כלומר במקום שצריך ליטול רק ידו אחת ונטל מכלי שיש בו רביעית ולא נתן על ידו כל הרביעית אלא שייר הימנו ולא עשה רק שטיפה אחת ידו טהורה ור"מ מטמא אפילו לידו אחת עד שיתן עליו רביעית שלם או שתי שטיפות:
+
+
+###### Eliyahu Rabbah on Mishnah Yadayim 2:1:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/2:1:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/2:1:2)
+
+
+**לשני ידיו משטיפה אחת.** דברי הכל עד שיטול מרביעית כלומר עד שיטול כל הרביעית שלם או אם שייר הימנו יעשה ב' שטיפות. ומשנה ראשונה ששנה מרביעית נותנין אף לשנים בשתי שטיפות. שלשני ידיו צריך או ב' שטיפות או כל הרביעית:
+
+
+
+### Mishnah 3
+
+###### Eliyahu Rabbah on Mishnah Yadayim 2:3:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/2:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/2:3:1)
+
+
+**את הראשונים ואת השניים חוץ לפרק כו'.** שיצאו מן הפרק לחוץ וחזרו ליד טמאין שמים הראשונים נטמאו לפנים מהפרק וכשיצאו חוץ לפרק נשארו בטומאתן והמים השניים שיצאו אח"כ חוץ לפרק אינם מטהרים את הראשונים שהמים השניים אין מטהרין אלא עד הפרק ונטמאו השניים בהראשונים וכשחזרו אח"כ ליד לפנים מהפרק טמאה היד מהן:
+
+
+###### Eliyahu Rabbah on Mishnah Yadayim 2:3:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/2:3:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/2:3:2)
+
+
+**נטל את הראשונים בידו אחת.** כפירוש הרמב"ם:
 
 
 
@@ -9769,281 +9891,295 @@ Version (He): Vilna, 1901 (Segments: 35, License: unknown)
 
 ### Mishnah 2
 
-###### Eliyahu Rabbah on Mishnah Niddah 3:2:1
+###### Eliyahu Rabbah on Mishnah Yadayim 3:2:1
 
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/3:2:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/3:2:1)
-
-
-**אדומים.** אכולהו אשערה ואקליפה ואעפר ואיבחושים שהיו אדומים:
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/3:2:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/3:2:1)
 
 
-###### Eliyahu Rabbah on Mishnah Niddah 3:2:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/3:2:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/3:2:2)
+**אין שני עושה שני.** אבל מודים חכמים שעושה שלישי לפסול את הקדשים והשתא לרבנן אין הפוסל את התרומה מטמא אלא יד אחת ולקדשים. אבל לתרומה אפילו יד אחת אינו מטמא ולר' יהושע דס"ל שני עושה שני מטמא את הידים אפילו הן מאה וכולן שניות לתרומה:
 
 
-**כמין דגים וכו' שיש ארבעה מיני שרצים המפורשין בתורה.** שרץ העוף ושרץ המים ושרץ הארץ הן שנים את שפרים ורבים ואת שאינם פרים ורבים כגון תולעים ודומיהם שנבראים מן האדמה. וכולן שנויין במשנה. דגים הן שרץ המים שכל שבמים נקראים דגים. וחגבים הן שרצי העוף שקצים הן שרץ האדמה שפרים ורבים. ורמשים הן אותן שאין פרים ורבים. והכי תניא בת"כ לכל שרץ אין לי אלא אותן שפרים ורבים שאינן פרים ורבים מנין ת"ל הרומש על הארץ:
+###### Eliyahu Rabbah on Mishnah Yadayim 3:2:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/3:2:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/3:2:2)
+
+
+**אין דנין ד"ת מד"ס.** ור"י סבר דנין ד"ת מד"ס וגמר מכתבי הקודש שהשני עושה שני. וד"ס הוא כל שלא נכתב בפירוש בתורה אע"פ שהוא הלכה למשה מסיני. וחכמים דהכא היינו ר"א. ור"א ור"י אזדו לטעמייהו דטהרות (פ"ח) כדפרישנא התם. והיינו דתנן בנזיר (פ"ו ד') אר"ע דנתי לפני ר"א מה אם עצם כשעורה שאינו מטמא אדם באהל הנזיר מגלח על מגעו ועל משאו רביעית דם שמטמא אדם באהל א"ד שיהא הנזיר מגלח על מגעו ועל משאו א"ל מ"ז עקיבא אין דנין כאן מק"ו כשבאתי והרצתי לפני ר' יהושע א"ל יפה אמרת אלא כן אמרו הלכה. ומה בין ר"א לר"י ור"א נמי א"ל אין דנין כאן מק"ו לפי שהיא הלכה אלא ר"א א"ל אין למדין ק"ו מהלכה כלל ואפילו לא הוה הלכה ארביעית דם אלא אעצם כשעורה שהנזיר מגלח עליו אין דנין רביעית דם הימנו שאין דנין ק"ו מהלכה וכדאר"א הכא אין דנין מד"ס ור"י א"ל יפה אמרת דבעלמא דנין ק"ו מהלכה כדאר"י הכא אלא כן אמרו הלכה שבפירוש אמרו הלכה על רביעית דם שאע"פ שמטמא באהל אין הנזיר מגלח עליו:
+
+
+
+### Mishnah 3
+
+###### Eliyahu Rabbah on Mishnah Yadayim 3:3:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/3:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/3:3:1)
+
+
+**רש"א רצועות תפילין אינן מיטמאות כו'.** תניא בתוספתא ר"ש בן יהודה אומר משום ר"ש הנוגע ברצועה טהור עד שיגע בקציצה ר' יוסי אומר משום ר' שמעון הנוגע בקציצה טהור עד שיגע במזוזה. כלומר בפרשיות עצמן:
+
+
+
+### Mishnah 5
+
+###### Eliyahu Rabbah on Mishnah Yadayim 3:5:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/3:5:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/3:5:1)
+
+
+**מפי ע"ב זקנים.** גרסינן:
 
 
 
 ## Chapter 4
 
 
-### Mishnah 1
+### Mishnah 2
 
-###### Eliyahu Rabbah on Mishnah Niddah 4:1:1
+###### Eliyahu Rabbah on Mishnah Yadayim 4:2:1
 
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/4:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/4:1:1)
-
-
-**מטמאין משכב תחתון כעליון.** אפי' עשר מצעות זו על גבי זו מטמאין המשכב התחתון כעליון ששוכב עליו:
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:2:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:2:1)
 
 
-###### Eliyahu Rabbah on Mishnah Niddah 4:1:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/4:1:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/4:1:2)
-
-
-**מפני שהן בועלי נדות.** ובנשואים שנו:
-
-
-###### Eliyahu Rabbah on Mishnah Niddah 4:1:3
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/4:1:3](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/4:1:3)
-
-
-**והן יושבות על כל דם ודם.** ולא קתני שהן. דתרתי קתני מפני שהן בועלי נדות משום שיום שפוסקת בו זיבה מונה למנין שבעה דסברי מקצת היום ככולו ואנן שבעה נקיים שלמים בעינן ועוד שהן יושבות על כל דם ודם ומשלימות דם אדום לדם ירוק שאם רואה דם ירוק מתחלת למנות שבעה ימי נדה ואם רואה באותן הימים דם אדום משלימים לדם ירוק ומדם אדום ליכא ז':
+**מפי ע"ב זקנים.** גרסינן:
 
 
 
 ### Mishnah 3
 
-###### Eliyahu Rabbah on Mishnah Niddah 4:3:1
+###### Eliyahu Rabbah on Mishnah Yadayim 4:3:1
 
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/4:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/4:3:1)
-
-
-**ב"ש אומרים כרוקה וכמימיה רגלי'.** דגזור אטו יולדת בזוב והיינו דקתני סיפא ומודים ביולדת בזוב ומאי נפקא לן מיניה אם מודי ב"ש אלא סיפא לגלויי רישא וה"ט דב"ש דאמרו כרוקה וכמימי רגלי' משום גזרה דיולדת בזוב ומטמא לח ואינו מטמא יבש דעבוד רבנן הכירא:
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:3:1)
 
 
-
-## Chapter 5
-
-
-### Mishnah 3
-
-###### Eliyahu Rabbah on Mishnah Niddah 5:3:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:3:1)
+**אני לא שניתי מסדר השנים.** דכתיב בקרא שנה השלישית וכן הששית מעשר עני אבל בכל שאר השנים מעשר שני:
 
 
-**מטמא בזיבה וכו'.** כאן שנה ג' מיני טומאות טומאת זיבה היוצאת מן הגוף. וטומאת נגעים שעל הגוף וטומאת מת שהיא טומאת מגע:
+###### Eliyahu Rabbah on Mishnah Yadayim 4:3:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:3:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:3:2)
 
 
-###### Eliyahu Rabbah on Mishnah Niddah 5:3:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:3:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:3:2)
-
-
-**כחתן שלם.** שהחתן דרך להתאבל עליו מאד וקאמר שעל התינוק מתאבלין בכל דיני אבלות כמו שמתאבלין על חתן גמור:
+**נעשים מעשר עני.** נעשים משמע שאף אם ספק הוא בידינו נעשים מעשר עני והיינו דא"ל ראב"ע הרי אתה כמהנן כו' שאתה אומר משום ספק נעשים מעשר עני ודילמא קבעו בה חכמים מע"ש ונמצאת מפסיד נפשות שקובע אתה את השמים:
 
 
 
 ### Mishnah 4
 
-###### Eliyahu Rabbah on Mishnah Niddah 5:4:1
+###### Eliyahu Rabbah on Mishnah Yadayim 4:4:1
 
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:4:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:4:1)
-
-
-**וחייבין עליה משום אשת איש.** אם בא אחר על היבמה הזו שהיא בת ג' ויום א' והיבם בא עליה חייב משום א"א שקנינו קנין גמור. אבל בן ט' שנים ויום אחד שבא על יבמתו דקתני סיפא קנאה לא קתני חייבין עליה משום א"א שאין קנינו קנין גמור לחייב עליה משום א"א כדקתני סיפא ואינו נותן גט עד שיגדיל:
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:4:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:4:1)
 
 
-###### Eliyahu Rabbah on Mishnah Niddah 5:4:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:4:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:4:2)
+**א"ל ר"ג כו' לא יבא עמוני ומואבי גם דור עשירי.** הא דמייתי נמי סיפא דקרא גם דור עשירי היינו משום דבעמון ומואב כתיב עד עולם ובממזר לא כתיב עד עולם. משום דעמון ומואב הוא על דבר אשר לא קדמו והוא אותו הדור שהיה בימי משה בלבד להכי כתיב עד עולם שלעולם לא יבואו. אבל ממזר לא חלוק כלל והיינו דמייתי ר"ג כולא קרא למימר דלעולם הן אסורין:
 
 
-**לטמא משכב תחתון כעליון.** שאפי' עשר מצעות זו ע"ג זו מטמא משכב התחתון כהעליון ששוכב עליו:
+###### Eliyahu Rabbah on Mishnah Yadayim 4:4:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:4:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:4:2)
+
+
+סליק מסכת ידים
+
+
+
+---
+
+# Eliyahu Rabbah on Mishnah Tevul Yom
+
+אליהו רבא על משנה טבול יום
+
+Link: [https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+18th-century commentary on Seder Tahorot (Purity), entitled Eliyahu Rabbah.
+
+Sections: Chapter-Mishnah-Paragraph
+
+Location: Mishnah/Acharonim on Mishnah/Gra/Seder Tahorot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Vilna, 1901 (Segments: 18, License: unknown)
+
+
+## Chapter 1
+
+
+### Mishnah 1
+
+###### Eliyahu Rabbah on Mishnah Tevul Yom 1:1:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/1:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/1:1:1)
+
+
+**מקרצות כו'.** והא דלא חשיב נמי חלות בהדייהו בחד בבא. משום דחלות במכנס ע"מ להפריש הוא דפליגי ב"ה ואמרו אינו חבור אבל מכנס ע"מ שלא להפריש מודו כדקתני סיפא ובמקרצות וככרות אפילו מכנס ע"מ שלא להפריש קא סברי ב"ה דאינו חבור. תדע דקתני סיפא חלות ע"מ שלא להפריש וכל הנך בבי בגוונא דמודו ב"ה ולא קתני נמי מקרצות וככרות ע"מ שלא להפריש בהדייהו מכלל דמקרצו' וככרות אפי' ע"מ שלא להפריש נמי פליגי בית הלל:
 
 
 
 ### Mishnah 5
 
-###### Eliyahu Rabbah on Mishnah Niddah 5:5:1
+###### Eliyahu Rabbah on Mishnah Tevul Yom 1:5:1
 
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:5:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:5:1)
-
-
-**ונסקלת על ידו.** וקשיא רישא גבי תינוקת נמי ליתני ובהמה נסקל על ידה. שאם בא עליה בהמה נסקל על ידו. ונראה לי דתנן (סנהדרין דף נ"ד) אם אדם חטא בהמה מה חטאה אלא לפי שבאת לאדם תקלה ע"י לפיכך אמר הכתוב תסקל. ד"א שלא תהא בהמה עוברת בשוק ויאמרו זו היא שנסקל פלוני על ידה. בעי רב המנונא (שם נ"ה) ישראל הבא על הבהמה בשוגג מהו. תקלה וקלון בעינן והכא קלון איכא תקלה ליכא או דלמא קלון אע"פ שאין תקלה. ואמר רב יוסף ת"ש דתנן בקטנה בת ג' שנים ויום אחד ואם בא עליה אחד מכל העריות מומתין ע"י ואפילו בהמה והא הכא דקלון איכא תקלה ליכא וקתני מומתין ומשנינן כיון דמזידה היא תקלה נמי איכא ורחמנא הוא דחס עלה ואמר רבא תש' בן תשע שנים ויום אחד פוסל את הבהמה ונסקלת על ידו והא הכא תקלה ליכא וקתני נסקלת ומשנינן כיון דמזיד הוא תקלה נמי איכא ורחמנא הוא דחס עילויה עליה דידיה חס רחמנא אבהמה לא חס רחמנא. וקשיא לן וכי מאחר דמשנינן בקטנה כיון דמזידה היא תקלה נמי איכא מאי הדר רבא ופשיט לה מקטן בקטן נמי ל"ש. וניחא לן קסבר רבא האי שינויא דקטנה דיחויא בעלמא הוא דאיכא למימר ואם בא עליה אחד מכל עריות דקתני היינו חוץ מבהמה דקטנה לאו מזידה היא כדאמרינן בעלמא פתוי קטנה אונס וא"נ מדעתה עשתה היא כמפותה והוי אונס והיינו דפשיט ליה מקטן דקתני בהדיא ונסקלת על ידו ומשני כיון דמזיד הוא תקלה נמי איכא והשתא איכא למימר מתני' דלא קתני בקטנה ובהמה נסקל על ידה משום דלא פסיקא ליה דאימא הואיל ופתוי קטנה אונס הוא אינו נסקל אבל בקטן ודאי נסקלת דזכר לא אנוס דאין קישוי אלא לדעת:
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/1:5:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/1:5:1)
 
 
-
-### Mishnah 7
-
-###### Eliyahu Rabbah on Mishnah Niddah 5:7:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:7:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:7:1)
-
-
-**פגה בוחל וצמל.** שהאשה כל זמן שהיא בבית אביה נמשלת כתאנה והיינו דכתיב נוצר תאנה יאכל פריה אביה שנוצרה אוכל פירותיה מציאתה ומעשה ידיה ומוכרה. ופירותיה הן כתאנה שנלקטין מעט מעט ואין לקיטתן כאחת כך אביה אוכל פירותיה מעט מעט מה שמוצאת ומה שעושה ומרוחת מעט מעט ומוכר אותה לשנה ונוטל שכר שנה או שנתים וכשהיא בבית בעלה נמשלת כגפן שנאמר אשתך כגפן פוריה וכמו שהגפן אינו אלא לפירות כך אשה אינו אלא לבנים והיינו דתנן נשים בבתוליהן כגפנים. נמצא ד' זמנים באשה. קטנה. נערה. ובוגרת. וכשהיא נשואה נקראת על שם בעלה. אך בתוס' ה"א אשה על שם איש שאם הוא חכם נקראת היא חכמה בעלה עשיר היא נקראת עשירה. חסיד נקראת חסידה. נקב"ה סי'. נער"ה קטנ"ה בוגר"ת ה"א:
+**השעורה כו' בזמן שאינם קלופים.** כו' אם נגע בקליפה אינו חבור ולא נטמאת השעורה והכוסמת וכל הנך. והני דומיא דכולהו פירקא דקמיירי לענין חבור והכי תניא בתוספתא המכנס חלות בין להפרישן בין שלא להפרישן פרשו ואח"כ נשכן נפסלת במנין מוסיף עליהן האורז וגריס של טפוח בזמן שאין קלופין רש"א אף פולין הגמלונין כיוצא בהן טהורין באב הטומאה ואצ"ל בטבול יום דר"מ וחכ"א טהורין בט"י וטמאין בכל הטומאות מוסיף עליהן האורז וגריס של טפוח בזמן שהן קלופין והתבלין והשניניות חבור בט"י ואצ"ל בכל הטומאות משמע דכולא חד טעמא משום חבור:
 
 
 
-### Mishnah 8
-
-###### Eliyahu Rabbah on Mishnah Niddah 5:8:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:8:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:8:1)
-
-
-**איזהו סימניה.** סימני נערות. דתנן (ר"פ דלקמן) בא סימן התחתון עד שלא בא העליון. מכדי סימן התחתון ודאי סימני נערה דסימן התחתון בבוגרת ליכא אי אמרת בשלמא סימן העליון נמי בנערה היינו דקתני בא התחתון עד שלא בא העליון אלא אי אמרת העליון בבוגרת מאי בא תחתון עד שלא בא העליון פשיטא דסימני נערה מקמי סימני בוגרת קאתי:
-
-
-
-### Mishnah 9
-
-###### Eliyahu Rabbah on Mishnah Niddah 5:9:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:9:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:9:1)
-
-
-**בן כ' שנה כו' והוא סריס.** זה הכלל עד בן י"ג שנה ויום אחד אפילו אם הביא שתי שערות אינן אלא שומא והרי הוא קטן לכל דבר ואפי' אם נשארו אותן השערות שהביא לפני י"ג ויום אחד עד לאחר י"ג ויום אחד אינן אלא שומא. בן י"ג שנה ויום אחד אם הביא ב' שערות הרי הוא כגדול לכל דבר לא הביא ב' שערות אע"פ שנראו בו סימני סריס הרי הוא כקטן לכל דבר עד שיהא בן עשרים שנה. בן כ' שנה הביא שתי שערות אם נראו בו כל סימני סריס בידוע שהוא סריס והרי הוא גדול למפרע מי"ג שנה ויום א' ואילך. לא נראה בו כל סימני סריס אע"פ שיש בו מקצת סימני סריס הרי הוא כגדול מכאן ולהבא ועד כ' הוא כקטן. לא הביא ב' שערות אם נראו בו אפילו מקצת סימני סריס בידוע שהוא סריס והרי הוא כגדול למפרע מי"ג שנים ויום אחד לא נראו בו סימני סריס כלל ולא הביא ב' שערות הרי הוא כקטן עד שיעברו רוב שנותיו שהוא ל"ה שנים ויום אחד. ואם הוא בן ל"ה ויום אחד אע"פ שאין בו לא סימני סריס ולא ב' שערות בידוע שהוא סריס:
-
-
-
-## Chapter 7
+## Chapter 2
 
 
 ### Mishnah 3
 
-###### Eliyahu Rabbah on Mishnah Niddah 7:3:1
+###### Eliyahu Rabbah on Mishnah Tevul Yom 2:3:1
 
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:3:1)
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:1)
 
 
-**מבין ישראל ומבין הכותי'.** כלומר כתמים הנמצאים בעיר שישראלים וכותים דרים בה ואין שם נכרים. ר"מ מטמא חוששין שמא של כותים נדות הן שנחשדו הכותים על כתמיהם וחכמי' מטהרים שלא נחשדו הכותי' על כתמיהם ותולים בדם חיה ובהמה:
+**המקפה של תרומה כו' שנגע טבול יום במקצתן כו'.** אפילו לא נגע אלא במקצת השום והשמן פסל כל המקפה וכל השום והשמן אפילו מה שבצד השני של המקפה. דשום ושמן בטיל לגבי מקפה של תרומה והוי כאילו כולו תרומה וכולו אחד:
+
+
+###### Eliyahu Rabbah on Mishnah Tevul Yom 2:3:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:2)
+
+
+**המקפה של חולין כו'.** לא בטיל המקפה לגבי שום ושמן ולא הוי המקפה כאילו הוא תרומה ואין טבול יום יכול לפוסלה ואפילו נעשית על טהרת תרומה אין ט"י פוסל חולין שנעשו על טהרת תרומה כדתניא בתוספתא חומר בידים מבטבול יום שפוסלות את החולין שנעשו ע"ט תרומה. והלכך אפילו השום ושמן עצמן שהן של תרומה לא פסל אלא מקום מגעו אבל מה שבצד השני של המקפה לא פסל שהמקפה של חולין מפסקת ביניהן:
+
+
+###### Eliyahu Rabbah on Mishnah Tevul Yom 2:3:3
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:3](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:3)
+
+
+**מפני שהוא רוצה בפיזורו.** ואפילו הן גוש לא הוי חבור שכל שדוכן ניחא ליה הפזור:
+
+
+###### Eliyahu Rabbah on Mishnah Tevul Yom 2:3:4
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:4](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:4)
+
+
+**וכן שאר כל הנדוכין שדכן במשקין גרסינן.** כלומר בהנך שאני לן בין גוש למפוזר כמו בשום:
+
+
+###### Eliyahu Rabbah on Mishnah Tevul Yom 2:3:5
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:5](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:5)
+
+
+**אבל את שדרכו לדוך במשקין ודכן שלא במשקין והן גוש.** כלומר אע"פ שהן גוש הרי אלו כעגולי דבלה שאינו חבור כהרמב"ם וכדתניא בתוספת' עגולי דבלה שנפלו משקין על מקצתה הרי זה קוצה ממנו עובי שלש אצבעות על רוחב מלא קציעה דר"י וחכמים אומרים אין נוטל אלא מקום המשקה בלבד:
 
 
 
 ### Mishnah 4
 
-###### Eliyahu Rabbah on Mishnah Niddah 7:4:1
+###### Eliyahu Rabbah on Mishnah Tevul Yom 2:4:1
 
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:4:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:4:1)
-
-
-**טהורין.** שחזקת בנות ישראל מצניעין כתמיהם שלא יטמא אדם בהן:
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:4:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:4:1)
 
 
-###### Eliyahu Rabbah on Mishnah Niddah 7:4:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:4:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:4:2)
+**כל מקום שהולך השמן פסל.** ר"א בן יהודה איש ברתותא הוא דאמר מי פירות עושה חבור. דתנן (פ"ג ד') עיסה שהוכשרה במשקה ונילושה במי פירות ר"א בן ברתותא אומר משום ר' יהושע פסל את כולה רע"א משמו לא פסל אלא מקום מגעו:
 
 
-**חוץ מן הנמצאים בחדרים.** שמא הצניעו שם:
+###### Eliyahu Rabbah on Mishnah Tevul Yom 2:4:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:4:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:4:2)
 
 
-###### Eliyahu Rabbah on Mishnah Niddah 7:4:3
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:4:3](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:4:3)
+**חתיכה וכל העולים עמה חבור.** גרסינן ולא גרסינן בדברי ת"ק זה לזה:
 
 
-**ובסביבות בית הטומאות.** שמחזיקין אותו בטומאה ואין הולכין שם טהורין חוששין שמא זרקו לשם:
+###### Eliyahu Rabbah on Mishnah Tevul Yom 2:4:3
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:4:3](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:4:3)
 
 
-
-### Mishnah 5
-
-###### Eliyahu Rabbah on Mishnah Niddah 7:5:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:5:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:5:1)
-
-
-**פרעות.** קוצים וברקנים יוצאים מן הגדר כדפרישית באהלות:
-
-
-
-## Chapter 8
-
-
-### Mishnah 1
-
-###### Eliyahu Rabbah on Mishnah Niddah 8:1:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/8:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/8:1:1)
-
-
-**עקבה.** הוא כף הרגל הנוגע בקרקע כשעומדת. ופעמים שהוא כנגד המקור כשיושבת וכופשת את רגליה תחתיה ויושבת עליהם הוא כנגד המקור:
-
-
-
-## Chapter 9
-
-
-### Mishnah 5
-
-###### Eliyahu Rabbah on Mishnah Niddah 9:5:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/9:5:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/9:5:1)
-
-
-**תחת הפנימית.** כו'. פריך בגמרא מ"ש רישא דלא מפליג ומ"ש סיפא דקמפליג א"ר אמי במשולבות. ופי' רש"י רישא במשולבות שהן תכופות ודבוקות יחד וסיפא בשאינן דבוקות. ואנן לא מסתבר לן לאפלוגי בכה"ג מאחר דשכבי בהדדי מ"ש תכופות ומ"ש אינן תכופות. ותו מ"ש סיפא דקתני נמי בדקו שתים ומצאו טהורות ומ"ש רישא דלא קתני אלא בדקה אחת ומצאה טמאה ולא קתני נמי בדקו שתים ומצאו טמאות הן טמאות והשלישי' טהורה. אלא רבי אמי הכי קאמר סיפא במשולבות שהן שוכבות בבת אחת והיינו דמפליג בין נמצאת תחת הפנימית ובין נמצאת תחת החיצונה ובין תחת האמצעית ורישא בזו אחר זו דומיא דחלוק דבזו אחר זו ואח"כ כשעמדה השלישית נמצא דם במטה כולן טמאות והיינו נמי דלא קתני בדקו שתים ומצאו טמאות הן טמאות והשלישי' טהורה כדא"ר יהודה אמר רב ארישא והוא שבדקה עצמה בשיעור וסת ולא יותר משיעור וסת הילכך בדקה אחת מהן משכחת לה בשיעור וסת כגון שבדק' האחרונה סמוך לעמידתה מן המטה אלא בדקו שתים לא משכחת לה בשיעור וסת אפי' בשתים האחרונות דמתני' באחר שנמצא הדם על המטה עמדו ובדקו והדם הוא נמצא אחר שעמדה השלישית והא מפסקא שכיבה דשלישית ועמידתה בין עמידה דאמצעית לבדיקתה ואיכא טפי משיעור וסת:
-
-
-
-### Mishnah 7
-
-###### Eliyahu Rabbah on Mishnah Niddah 9:7:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/9:7:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/9:7:1)
-
-
-**חלוקת נפש.** שנחלקה מנפשה כלומר מעצמה ולא בידי אדם וכן פירשו הגאונים:
-
-
-
-### Mishnah 11
-
-###### Eliyahu Rabbah on Mishnah Niddah 9:11:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/9:11:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/9:11:1)
-
-
-**נשים בבתוליהן כגפנים.** כללא קא כייל ברישא לפרושי טעמא דב"ה דפרקא דלקמן. דתנן ב"ה אומרים עד שתחיה המכה ולא תלינן לדידהו בימים כי היכי דתלי ב"ש בד' לילות ולא תלינן נמי בשינוי מראה למימר כי אשתנו דמיה למראה אחרת פסקו דם בתולים מינה ואתחיל דם נדה. להכי קא כייל כללא ברישא נשים בבתוליהן כגפנים יש גפן שיינה אדום ויש שיינה שחור כך יש אשה שדם בתוליה שחור ויש שדם בתוליה אדום הלכך שינוי מראה בדמים לאו כלום הוא שדם בתולים עצמן משתנין. ויש שיינה מרובה ויש שיינה מועט כך יש אשה שדם בתוליה מרובה ויש שדם בתוליה מועט הלכך לב"ה ימים לא מעלין ולא מורידין אלא עד שתחי' המכה. ואתא רבי יהודה וקאמר כיון שהנשים משתנין דם בתולים לטהר מנלן שמא אותה האשה אין לה דם בתולים כלל ודם נדה הוא וקמפרק לה משום שכל גפן יש לה יין כך כל אשה יש לה דם בתולים ושאין בה יין הרי זה דורקטי דור קטוע שאין לה לא דם נדה ולא דם בתולים ואם אין לה דם בתולים דם נדה נמי אין לה:
-
-
-
-## Chapter 10
-
-
-### Mishnah 3
-
-###### Eliyahu Rabbah on Mishnah Niddah 10:3:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/10:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/10:3:1)
-
-
-**רבי יהושע אומר אין להם אלא יום ראשון ושביעי בלבד.** קסבר מדאורייתא היא בחזקת טהרה אלא רבנן הוא דגזור ולא גזרו אלא אימים שלא בדקו עצמן מידי דהוה אנזיר שהלך לבית הפרס אין עולה לו אותו היום למנין ואין סותר את הקודמין כדתנן בנזיר (פ"ו ג). משום דמדרבנן הוא לא סתר את הקודמין ועולין לו הקודמין למנין ה"נ הואיל ומדרבנן היא אע"ג דימים שבינתים דלא בדקו אין עולין להן מ"מ אינו סותר את הראשון ועולה הוא לו:
+**מעשה קדרה וקטניות.** גרסינן:
 
 
 
 ### Mishnah 6
 
-###### Eliyahu Rabbah on Mishnah Niddah 10:6:1
+###### Eliyahu Rabbah on Mishnah Tevul Yom 2:6:1
 
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/10:6:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/10:6:1)
-
-
-**בראשונה כו' מערה מים לפסח.** אבל במים שבכלי אסורה ליגע שהיא טבולת יום ארוך כדכתיב בכל קדש לא תגע ואע"ג דמים חולין הן ואין טבול יום פוסל את החולין חולין שנעשו על טהרת הקדש כקדש דמי לטמא קדש גמור וטבול יום מטמא משקה קדש ה"נ מטמאה את המשקין לטמא את הפסח שהוא קדש כשידיח בהמים את הפסח. ולערות המים היא מותרת ולא חיישינן אימא איכא משקה טופח על הכלי דאין משקה הנפסל בטבול יום מטמאה כלי כדתנן (פרה פרק ח ו) כל הפוסל את התרומה מטמא משקין להיות תחלה חוץ מטבול יום. ומשקה שהיא תחלה מטמא כלי כדאמרינן בכמה דוכתי אבל משקה שנפסל מטבול יום אינו מטמא כלי:
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:6:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:6:1)
 
 
-###### Eliyahu Rabbah on Mishnah Niddah 10:6:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/10:6:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/10:6:2)
+**חבית ששקעה כו'.** חבית ריקנית שנפלה לתוך בור של יין של תרומה:
 
 
-**חזרו לומר הרי הוא כמגע טמא מת לקדשים.** כלומר ואסורה לערות מים לפסח שהיא כמגע טמא מת לקדשים שהוא ראשון וחוששין שמא יש משקה טופח על הכלי והוא שיהא ראשונה עושה את המשקה טופח תחלה ומשקה טופח חוזר ומטמא את הכלי והכלי את המים שבתוכה ומים שבתוכה את הפסח כשידיח בהן. דכל שסופו לקדשים כגון זה שידיח בהמים שבתוך הכלי את הפסח עשאוה כמגע טמא מת. מיהא בכלי דאיכא למיחש למשקה טופח הוא דאינה מערה אבל בכלי נגוב דליכא למיחש למשקה טופח מערה. דאין כלי מקבל טומאה אלא מאב הטומאה או ממשקה שהוא תחלה. וב"ש אומרים אף כטמא מת שהוא אב הטומאה ואפי' בכלי נגוב אינה מערה. ובגמרא הכי גרסינן מערה אין נוגע לא אלמא חולין שנעשו על טהרת הקדש כקדש דמי סיפא חזרו לומר הרי הוא כמגע טמא מת לקדשים לקדשים אין לחולין לא אלמא חולין שנעשו על טהר' הקדש לאו כקדש דמי. ולא גרסינן אימא סיפא. דלאו קושיא היא וסיפא לא קסתיר לה לרישא אלא פרושי הוא דקאזיל וקמפרש רישא וסיפא ותרוייהו חדא היא. והכי קאמר מדקתני מערה מכלל דנוגע לא אלמא חולין שנעשו על טהרת הקדש כקדש דמיא לענין קדש גמור. דמטמאה במגעה המים והמים יטמאו הפסח כשידיח בהן. וסיפא קתני הרי הוא כמגע טמא מת לקדשים לקדשים אין לחולין לא אלמא לאו כקדש דמי אלא היכא דסופן לקדשים כגון הכא שידיח בהן את הפסח אבל היכא דאין סופן לקדשים הן עצמן לאו כקדש דמיין למימני בהו שלישי ורביעי כי היכי דמנינן בקדש וכדתנן בטהרות (פ"ב ח) וחולין שנעשו ע"ג קדש ה"א כחולין וכדפרשינן התם דהוא לענין עצמם בשאין סופן ליגע בקדש. והא דאמרי' בגמרא מתני' אבא שאול היא לאו אשקלא וטריא דלעיל קאי אלא מלתא באפי נפשה היא דמתני' אבא שאול היא ואבא שאול פליג אדר' מאיר וחכמים דפרה (פי"א):
+###### Eliyahu Rabbah on Mishnah Tevul Yom 2:6:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:6:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:6:2)
+
+
+**מן השפה ולפנים.** כל היין שנכנס לתוך החבית אם נגע טבול יום במקצתו כל מה שבחבית טמא שהוא חבור:
+
+
+###### Eliyahu Rabbah on Mishnah Tevul Yom 2:6:3
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:6:3](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:6:3)
+
+
+**מן השפה ולחוץ.** הוא היין שבבור אינו חבור אלא היין שבחבית ואם נגע טבול יום ביין שבחבית היין שבבור טהור:
+
+
+###### Eliyahu Rabbah on Mishnah Tevul Yom 2:6:4
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:6:4](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:6:4)
+
+
+**אפילו ע"ג רום קומה.** ששקעה החבית לקרקע הבור ויין הרבה צף ע"פ החבית ונגע כנגד פיה חבור להיין שבתוך החבית:
+
+
+
+### Mishnah 8
+
+###### Eliyahu Rabbah on Mishnah Tevul Yom 2:8:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:8:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:8:1)
+
+
+שנקב מבפנים ומבחוץ בין מלמעלן בין מלמטן זה כנגד זה גרסינן:
+
+
+
+## Chapter 3
+
+
+### Mishnah 3
+
+###### Eliyahu Rabbah on Mishnah Tevul Yom 3:3:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/3:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/3:3:1)
+
+
+**רבי יוסי אומר חוט וכל שנקלף עמו.** אפילו מן השפה ולפנים אינו חבור אלא כל שנקלף עמו. וכדתניא בתוספתא ר' יוסי אומר אף מן השפה ולפנים כל שנקלף עמו חבור וכל שאין נקלף עמו אין חבור:
+
+
+
+## Chapter 4
+
+
+### Mishnah 2
+
+###### Eliyahu Rabbah on Mishnah Tevul Yom 4:2:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/4:2:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/4:2:1)
+
+
+**לשה את העיסה.** קמ"ל אפילו לכתחלה מותרת ללוש ולא חיישינן שמא תגע בחלה אחר שתקרא לה שם וכן בעריבה:
+
+
+###### Eliyahu Rabbah on Mishnah Tevul Yom 4:2:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/4:2:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/4:2:2)
+
+
+סליק מסכת טבול יום
 
 
 
@@ -16442,7 +16578,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/1:5:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/1:5:1)
 
 
-**במשנה באשתו אמרו.**מה שהקשה התוי"ט דאם נאמר דזהו דברי רבינו הקדוש לא הל"ל אמרו בל"ר. נ"ל די"ל דהו' הוא לכינוי ונקראהו בחולם:
+**במשנה באשתו אמרו.** מה שהקשה התוי"ט דאם נאמר דזהו דברי רבינו הקדוש לא הל"ל אמרו בל"ר. נ"ל די"ל דהו' הוא לכינוי ונקראהו בחולם:
 
 
 
@@ -16453,7 +16589,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/1:8:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/1:8:1)
 
 
-**בהר"ב ד"ה אל תעש עצמך כעורכי הדיינין שעורכין ומסדרין טענות בעה"ד (איך שיטענו בעה"ד) לפני הדיינין**כ"נ כוונתו והתוי"ט נדחק:
+**בהר"ב ד"ה אל תעש עצמך כעורכי הדיינין שעורכין ומסדרין טענות בעה"ד (איך שיטענו בעה"ד) לפני הדיינין** כ"נ כוונתו והתוי"ט נדחק:
 
 
 ###### Rashash on Pirkei Avot 1:8:2
@@ -16461,7 +16597,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/1:8:2](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/1:8:2)
 
 
-**שם בתוי"ט ד"ה אל תעש.**שאלו אמר כו' עורך הדיינים היה במשמע בעריכה האסורה מצה"ד כ"נ דצ"ל:
+**שם בתוי"ט ד"ה אל תעש.** שאלו אמר כו' עורך הדיינים היה במשמע בעריכה האסורה מצה"ד כ"נ דצ"ל:
 
 
 ###### Rashash on Pirkei Avot 1:8:3
@@ -16469,7 +16605,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/1:8:3](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/1:8:3)
 
 
-**בא"ד והא דאריו"ח משום ומבשרך היינו כו'.**יותר הל"ל דאל"ה לא הי' עושה נגד משנתנו דהזהירה על אדם חשוב:
+**בא"ד והא דאריו"ח משום ומבשרך היינו כו'.** יותר הל"ל דאל"ה לא הי' עושה נגד משנתנו דהזהירה על אדם חשוב:
 
 
 
@@ -16480,7 +16616,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/1:10:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/1:10:1)
 
 
-**שמעיה ואבטליון.**עתוי"ט בשם ד"ח דאמן מישראל הוו אבל עדיין יקשה לדעת הרי"ף ור"א משבחא שהביא הנ"י בר"פ מ"ח דלד"נ בעינן ישראל מכל צדדיו וכ"נ דעת הרמב"ם כפי שבאר הכ"מ בפ"ב מהל' סנהדרין וצ"ל דאביהן הי' מישראל ואמן הי' אביהן מישראל ואמן מגרים ועי' בנו"ב חלק חו"מ סי' א':
+**שמעיה ואבטליון.** עתוי"ט בשם ד"ח דאמן מישראל הוו אבל עדיין יקשה לדעת הרי"ף ור"א משבחא שהביא הנ"י בר"פ מ"ח דלד"נ בעינן ישראל מכל צדדיו וכ"נ דעת הרמב"ם כפי שבאר הכ"מ בפ"ב מהל' סנהדרין וצ"ל דאביהן הי' מישראל ואמן הי' אביהן מישראל ואמן מגרים ועי' בנו"ב חלק חו"מ סי' א':
 
 
 
@@ -16494,7 +16630,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/2:1:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/2:1:1)
 
 
-**בתוי"ט ד"ה עין רואה כו' בשם ד"ח כי אמר עין ואוזן בל"י כו'.**מצינו רבות בל"ר עיני ה' צופות (משלי ט"ו) עיני ה' אל צדיקים ואזניו אל שועתם:
+**בתוי"ט ד"ה עין רואה כו' בשם ד"ח כי אמר עין ואוזן בל"י כו'.** מצינו רבות בל"ר עיני ה' צופות (משלי ט"ו) עיני ה' אל צדיקים ואזניו אל שועתם:
 
 
 
@@ -16505,7 +16641,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/2:4:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/2:4:1)
 
 
-**בהר"ב ד"ה כדי שיבטל כו' כאותה שאמרו בפ' במה אשה כו'.**לפנינו שם איתא אפי' הקב"ה גוזר גזירה הוא מבטלה וכן במו"ק (ט"ז ב') מושל בי צדיק שאני גוזר גזירה ומבטלה ולשון זה יותר נאות לעניננו:
+**בהר"ב ד"ה כדי שיבטל כו' כאותה שאמרו בפ' במה אשה כו'.** לפנינו שם איתא אפי' הקב"ה גוזר גזירה הוא מבטלה וכן במו"ק (ט"ז ב') מושל בי צדיק שאני גוזר גזירה ומבטלה ולשון זה יותר נאות לעניננו:
 
 
 ###### Rashash on Pirkei Avot 2:4:2
@@ -16513,7 +16649,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/2:4:2](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/2:4:2)
 
 
-**שם בתוי"ט סד"ה הלל.**וזו היא הסבה כו' שגורס כו' הלל אומר כו' ול"נ דלא מהשם הוא זה אלא משום דבסוכה (נ"ג) מביא הש"ס הא דגולגולת ע"ש הלל הזקן:
+**שם בתוי"ט סד"ה הלל.** וזו היא הסבה כו' שגורס כו' הלל אומר כו' ול"נ דלא מהשם הוא זה אלא משום דבסוכה (נ"ג) מביא הש"ס הא דגולגולת ע"ש הלל הזקן:
 
 
 ###### Rashash on Pirkei Avot 2:4:3
@@ -16521,7 +16657,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/2:4:3](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/2:4:3)
 
 
-**שם ד"ה שא"א לשמוע.**אבל הרמב"ם כו' שלא יהא פשוטו הדברים מרוחק מאד ובטל כו' חיסר הרבה בהעתק וע"ש בשלימותו אבל ק"ל שהרי רוב דברי חז"ל בהגדה המה ע"ד זה וכמו שהאריך בעצמו בזה בתחלת פרק חלק ודע שבציון הרע"ב ט"ס וצ"ל וסופו להשמע בו' לא בשי"ן:
+**שם ד"ה שא"א לשמוע.** אבל הרמב"ם כו' שלא יהא פשוטו הדברים מרוחק מאד ובטל כו' חיסר הרבה בהעתק וע"ש בשלימותו אבל ק"ל שהרי רוב דברי חז"ל בהגדה המה ע"ד זה וכמו שהאריך בעצמו בזה בתחלת פרק חלק ודע שבציון הרע"ב ט"ס וצ"ל וסופו להשמע בו' לא בשי"ן:
 
 
 
@@ -16532,7 +16668,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/2:8:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/2:8:1)
 
 
-**בהרע"ב ד"ה ירא חטא. דאל"כ מאי רבותי' אפי' ע"ה אפשר להיות יר"ח.**תימה הכי מפני שאפשר איני ראוי להשתבח בזה מי שהוא כך בפועל הרי כ' הרמב"ם ברפ"ה מהל' תשובה כל אדם ראוי להיות צדיק כמשה רבינו כו':
+**בהרע"ב ד"ה ירא חטא. דאל"כ מאי רבותי' אפי' ע"ה אפשר להיות יר"ח.** תימה הכי מפני שאפשר איני ראוי להשתבח בזה מי שהוא כך בפועל הרי כ' הרמב"ם ברפ"ה מהל' תשובה כל אדם ראוי להיות צדיק כמשה רבינו כו':
 
 
 
@@ -16543,7 +16679,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/2:10:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/2:10:1)
 
 
-**בר"ב סד"ה לחישת שרף כו'. כך ת"ח אם תקניטנו ותבא לפייסו אינו מקבל פיוס.**ק"ל הכי זה מדת ת"ח אדרבה אמרינן ביומא (כ"ג) דמפייסו ליה ומפייס ע"ש:
+**בר"ב סד"ה לחישת שרף כו'. כך ת"ח אם תקניטנו ותבא לפייסו אינו מקבל פיוס.** ק"ל הכי זה מדת ת"ח אדרבה אמרינן ביומא (כ"ג) דמפייסו ליה ומפייס ע"ש:
 
 
 
@@ -16557,7 +16693,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:1:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:1:1)
 
 
-**בהר"ב ד"ה מטפה סרוחה כו' והמסתכל שבא מטפה סרוחה ניצל מן הגאות והמסתכל כו'.**הן לקמן פ"ד מ"ד א"ר לויטס מאד מאד הוי שפל רוח שתקות אנוש רמה הרי שההסתכלות דלאן כו' מבטלת גאות האדם:
+**בהר"ב ד"ה מטפה סרוחה כו' והמסתכל שבא מטפה סרוחה ניצל מן הגאות והמסתכל כו'.** הן לקמן פ"ד מ"ד א"ר לויטס מאד מאד הוי שפל רוח שתקות אנוש רמה הרי שההסתכלות דלאן כו' מבטלת גאות האדם:
 
 
 ###### Rashash on Pirkei Avot 3:1:2
@@ -16565,7 +16701,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:1:2](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:1:2)
 
 
-**שם בתי"ט ד"ה עקביא כו'.**בזמן הבית הי' (והרמב"ם בהקדמתו לפי' המשניות בפ"ד חשבו בחבורת שמעיה ואבטליון והסה"ד בזמן הלל) כדתנן כו' שאין העזרה כו'. אינני רואה מזה ראיה כי יל"פ דה"ק כשהיתה העזרה ננעלת כו' לא נמצא אז אדם כו' כעקביא בדורו וע"ש במהרש"א בח"א:
+**שם בתי"ט ד"ה עקביא כו'.** בזמן הבית הי' (והרמב"ם בהקדמתו לפי' המשניות בפ"ד חשבו בחבורת שמעיה ואבטליון והסה"ד בזמן הלל) כדתנן כו' שאין העזרה כו'. אינני רואה מזה ראיה כי יל"פ דה"ק כשהיתה העזרה ננעלת כו' לא נמצא אז אדם כו' כעקביא בדורו וע"ש במהרש"א בח"א:
 
 
 ###### Rashash on Pirkei Avot 3:1:3
@@ -16573,7 +16709,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:1:3](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:1:3)
 
 
-**[שם בתוי"ט ד"ה מאין באת כו' שאלת המקום שבא משם כו' כמו מאין באו האנשים.**נ"ב לא נמצא כן במקרא אבל יש הרבה אחי מאין אתם מאין באתם והתוי"ט בוודאי כיון על הפסוק כן באו אלי האנשים ולא ידעתי מאין המה (יהושע ב' ד'). מהגרמ"ש ז"ל]:
+**[שם בתוי"ט ד"ה מאין באת כו' שאלת המקום שבא משם כו' כמו מאין באו האנשים.** נ"ב לא נמצא כן במקרא אבל יש הרבה אחי מאין אתם מאין באתם והתוי"ט בוודאי כיון על הפסוק כן באו אלי האנשים ולא ידעתי מאין המה (יהושע ב' ד'). מהגרמ"ש ז"ל]:
 
 
 
@@ -16584,7 +16720,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:3:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:3:1)
 
 
-**במשנה שנאמר וידבר אלי כו'.**עי' בהרע"ב שם פרש"י ונ"ל להוסיף ע"ד דת"ח נקרא מזבח כדדריש ר"א (ע"ז נ"ב) ובמקום ת"ח כו' שנאמר אצל מזבח כו' ע"ש פרש"י ומגין על דורו כעץ כדאיתא בב"ב (ט"ו):
+**במשנה שנאמר וידבר אלי כו'.** עי' בהרע"ב שם פרש"י ונ"ל להוסיף ע"ד דת"ח נקרא מזבח כדדריש ר"א (ע"ז נ"ב) ובמקום ת"ח כו' שנאמר אצל מזבח כו' ע"ש פרש"י ומגין על דורו כעץ כדאיתא בב"ב (ט"ו):
 
 
 
@@ -16595,7 +16731,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:9:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:9:1)
 
 
-**במשנה כל שיראת חטאו קודמת לחכמתו.**עתוי"ט שכתב ובהכי מיתרץ דל"פ אדהלל כו'. גם בלא"ה אין משם סתירה לפי' הרע"ב שם דע"ה יוכל להיות יר"ח:
+**במשנה כל שיראת חטאו קודמת לחכמתו.** עתוי"ט שכתב ובהכי מיתרץ דל"פ אדהלל כו'. גם בלא"ה אין משם סתירה לפי' הרע"ב שם דע"ה יוכל להיות יר"ח:
 
 
 
@@ -16606,7 +16742,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:12:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:12:1)
 
 
-**בתוי"ט סד"ה לתשחורת כו' או התשחורת ובכללו כל איש שאין לו מעלה.**מפירוש הרע"ב נראה דגם הוא ראש בישיבה רק שהוא עדיין בחור:
+**בתוי"ט סד"ה לתשחורת כו' או התשחורת ובכללו כל איש שאין לו מעלה.** מפירוש הרע"ב נראה דגם הוא ראש בישיבה רק שהוא עדיין בחור:
 
 
 
@@ -16617,7 +16753,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:13:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:13:1)
 
 
-**במשנה מסורת סייג לתורה**נ"ל לפרש שהיא סייג להמתפרצים מחכמים בעיניהם לעשות ט"ס בכה"ק במקום אשר הלשון דחוק לפניהם לפרשו כפשוטו או שהיא נגד כללי הדקדוק או אם נמצא איזו סתירה ממקום למקום ובפרט בס' ד"ה אשר הוא בעיניהם כעיר פרוצה ושם תורה כולל כל ספרי תנ"ך כמש"כ בס"ד במ"ר נשא פ"ט אות י' במ"ק:
+**במשנה מסורת סייג לתורה** נ"ל לפרש שהיא סייג להמתפרצים מחכמים בעיניהם לעשות ט"ס בכה"ק במקום אשר הלשון דחוק לפניהם לפרשו כפשוטו או שהיא נגד כללי הדקדוק או אם נמצא איזו סתירה ממקום למקום ובפרט בס' ד"ה אשר הוא בעיניהם כעיר פרוצה ושם תורה כולל כל ספרי תנ"ך כמש"כ בס"ד במ"ר נשא פ"ט אות י' במ"ק:
 
 
 ###### Rashash on Pirkei Avot 3:13:2
@@ -16625,7 +16761,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:13:2](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:13:2)
 
 
-**שם מעשרות סייג לעושר.**עי' פי' הרע"ב אולם לשון סייג מובנו על שמירת הדבר שכבר נמצא לכן נ"ל שכוון למעשה המסופר בש"ר ס"פ ל"א באדם שהיה לו שדה כו' ע"ש:
+**שם מעשרות סייג לעושר.** עי' פי' הרע"ב אולם לשון סייג מובנו על שמירת הדבר שכבר נמצא לכן נ"ל שכוון למעשה המסופר בש"ר ס"פ ל"א באדם שהיה לו שדה כו' ע"ש:
 
 
 ###### Rashash on Pirkei Avot 3:13:3
@@ -16633,7 +16769,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:13:3](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:13:3)
 
 
-**שם בתוי"ט ד"ה שחוק כו' אלו תנן הסייג כו' לא הוה משמע מיני' אלא כו' מביאין כו'.**ואני אומר דגם זה לא הוה משמע לפמש"כ הרע"ב בפ' דלעיל מ"ט על בבא דאיזו היא דרך רעה שיתרחק כו' ע"ש:
+**שם בתוי"ט ד"ה שחוק כו' אלו תנן הסייג כו' לא הוה משמע מיני' אלא כו' מביאין כו'.** ואני אומר דגם זה לא הוה משמע לפמש"כ הרע"ב בפ' דלעיל מ"ט על בבא דאיזו היא דרך רעה שיתרחק כו' ע"ש:
 
 
 
@@ -16644,7 +16780,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:17:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/3:17:1)
 
 
-**תי"ט ד"ה אם אין חכמה כו' וכדתנן כו' אין בור יר"ח.**עמש"כ לעיל במ"ט ע"ד ופירושו יתכן אם נפרש יראה דכאן יראת הרוממת אשר היא ודאי לא תתכן בלתי חכמה:
+**תי"ט ד"ה אם אין חכמה כו' וכדתנן כו' אין בור יר"ח.** עמש"כ לעיל במ"ט ע"ד ופירושו יתכן אם נפרש יראה דכאן יראת הרוממת אשר היא ודאי לא תתכן בלתי חכמה:
 
 
 
@@ -16658,7 +16794,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/4:2:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/4:2:1)
 
 
-**במשנה הוי רץ למצוה קלה כו' שמצוה גוררת מצוה.**לכאורה תיפוק ליה משום מצוה זו גופה וכדלעיל רפ"ב ונראה דכאן יכוין דאפי' מצוה שאין מחוייב לרוץ אחריה כמו שאמרו בחולין (קל"ט ב') גבי שילוח הקן יכול יחזור בהרים כו' (רמז לדבר דשם בסוף המסכת קוראה מצוה קלה) וכן מצות ציצית שאינו מחוייב ללבוש טלית בת ד' כנפות כדי להתחייב בה אשמעינן דמ"מ ישתדל וירוץ אחריה כדי לקיימה עי' בפי' הרמב"ם מה שהביא דוגמא לזה ממשה רבינו:
+**במשנה הוי רץ למצוה קלה כו' שמצוה גוררת מצוה.** לכאורה תיפוק ליה משום מצוה זו גופה וכדלעיל רפ"ב ונראה דכאן יכוין דאפי' מצוה שאין מחוייב לרוץ אחריה כמו שאמרו בחולין (קל"ט ב') גבי שילוח הקן יכול יחזור בהרים כו' (רמז לדבר דשם בסוף המסכת קוראה מצוה קלה) וכן מצות ציצית שאינו מחוייב ללבוש טלית בת ד' כנפות כדי להתחייב בה אשמעינן דמ"מ ישתדל וירוץ אחריה כדי לקיימה עי' בפי' הרמב"ם מה שהביא דוגמא לזה ממשה רבינו:
 
 
 
@@ -16669,7 +16805,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/4:5:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/4:5:1)
 
 
-**במשנה הא למדת כל הנהנה מד"ת נוטל חייו מה"ע**פ' הרע"ב שחייב מיתה בידי שמים כמו שנהנה מן ההקדש א"כ שנה ר"צ כרבי בסנהדרין (פ"ג) דהזיד במעילה במיתה דלית הלכתא כוותיה אלא כחכמים דאינו אלא באזהרה:
+**במשנה הא למדת כל הנהנה מד"ת נוטל חייו מה"ע** פ' הרע"ב שחייב מיתה בידי שמים כמו שנהנה מן ההקדש א"כ שנה ר"צ כרבי בסנהדרין (פ"ג) דהזיד במעילה במיתה דלית הלכתא כוותיה אלא כחכמים דאינו אלא באזהרה:
 
 
 
@@ -16691,7 +16827,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/4:12:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/4:12:1)
 
 
-**במשנה ומורא רבך כמורא שמים.**עי' בהרע"ב והוא מאדר"נ והרשב"ם בפסחים (ק"ח) פי' מקרא אחר ע"ש ובמ"ר פרשה שמות איתא על פסוק ואתה תהיה לו לאלהים מכאן אמרו מורא רבך כמו"ש:
+**במשנה ומורא רבך כמורא שמים.** עי' בהרע"ב והוא מאדר"נ והרשב"ם בפסחים (ק"ח) פי' מקרא אחר ע"ש ובמ"ר פרשה שמות איתא על פסוק ואתה תהיה לו לאלהים מכאן אמרו מורא רבך כמו"ש:
 
 
 
@@ -16702,7 +16838,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/4:13:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/4:13:1)
 
 
-**תוי"ט ד"ה הוי כו' ששגגת התלמיד כו'.**ראיה מפורשת לזה ממעשה דיואב עם רבו שרצה להרגו בב"ב (כ"א) וכפי' התוס' שם בשם ר"ח:
+**תוי"ט ד"ה הוי כו' ששגגת התלמיד כו'.** ראיה מפורשת לזה ממעשה דיואב עם רבו שרצה להרגו בב"ב (כ"א) וכפי' התוס' שם בשם ר"ח:
 
 
 
@@ -16716,7 +16852,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:1:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:1:1)
 
 
-**בהר"ב ד"ה שנברא כו' ואינו דומה כו' ביום א' כו' בהרבה ימים.**דבריו שלא בדיוק פתח במאמרות וסיים בימים הכי אמר בששת ימים נברא העולם והלא ביום אחד (או אפי' ברגע א') יכול להברא:
+**בהר"ב ד"ה שנברא כו' ואינו דומה כו' ביום א' כו' בהרבה ימים.** דבריו שלא בדיוק פתח במאמרות וסיים בימים הכי אמר בששת ימים נברא העולם והלא ביום אחד (או אפי' ברגע א') יכול להברא:
 
 
 
@@ -16727,7 +16863,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:2:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:2:1)
 
 
-**תוי"ט ד"ה להודיע הב'.**ונ"ל דהיינו דכתיב ארך אפים ולא ארך אף. בעירובין (כ"ב) דרשוהו בענין אחר ע"ש:
+**תוי"ט ד"ה להודיע הב'.** ונ"ל דהיינו דכתיב ארך אפים ולא ארך אף. בעירובין (כ"ב) דרשוהו בענין אחר ע"ש:
 
 
 
@@ -16738,7 +16874,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:3:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:3:1)
 
 
-**במשנה עשרה נסיונות נתנסה א"א כו'.**הן הרע"ב חשב בנסיון הג' ויהי רעב בארץ והוא מפי' הרמב"ם וכן חשבו בפדר"א פכ"ו בנסיון ד' והרמב"ן בפיה"ת חשבהו אדרבה לו לחטא לצאת מהארץ שנצטוה עליה מתחלה מפני הרעב כי האלהים ברעב יפדנו ממות וכ' עוד דעל המעשה הזה נגזר על זרעו הגלות במצרים מקום המשפט שמה הרשע. ול"נ דהמקום צוהו על ב"ד. א) שילך מארצו והוא אמרו לך לך מארצך. ב) אנה ילך והוא אמרו אל הארץ אשר אראך ואברהם קיים מיד מצותו הראשונה כאמרו וילך אברם כאשר דבר אליו ה' אך יען אשר לא הראהו עדיין הארץ אשר יבא שמה לכן הלך באשר יתהלך כדכתיב עד מקום שכם עד אלון מורה ויעתק משם כו' ובדרך כלל אמר ויסע אברם הלוך ונסוע ובהיות הרעב בא"י וירד אברם מצרימה עד שא"ל המקום ב"ה שא נא עיניך וראה כו' (וזהו אשר אראך שא"ל בתחלה) אז ויבא וישב באלוני ממרא ור"ל דנתיישב שמה ולא נסע עוד ומה שהלך תחלה לארץ כנען. לא מפני שנצטוה עליה כמו שחשב הרמב"ן רק כמו תרח אביו לקחו מתחלה ללכת כנענה:
+**במשנה עשרה נסיונות נתנסה א"א כו'.** הן הרע"ב חשב בנסיון הג' ויהי רעב בארץ והוא מפי' הרמב"ם וכן חשבו בפדר"א פכ"ו בנסיון ד' והרמב"ן בפיה"ת חשבהו אדרבה לו לחטא לצאת מהארץ שנצטוה עליה מתחלה מפני הרעב כי האלהים ברעב יפדנו ממות וכ' עוד דעל המעשה הזה נגזר על זרעו הגלות במצרים מקום המשפט שמה הרשע. ול"נ דהמקום צוהו על ב"ד. א) שילך מארצו והוא אמרו לך לך מארצך. ב) אנה ילך והוא אמרו אל הארץ אשר אראך ואברהם קיים מיד מצותו הראשונה כאמרו וילך אברם כאשר דבר אליו ה' אך יען אשר לא הראהו עדיין הארץ אשר יבא שמה לכן הלך באשר יתהלך כדכתיב עד מקום שכם עד אלון מורה ויעתק משם כו' ובדרך כלל אמר ויסע אברם הלוך ונסוע ובהיות הרעב בא"י וירד אברם מצרימה עד שא"ל המקום ב"ה שא נא עיניך וראה כו' (וזהו אשר אראך שא"ל בתחלה) אז ויבא וישב באלוני ממרא ור"ל דנתיישב שמה ולא נסע עוד ומה שהלך תחלה לארץ כנען. לא מפני שנצטוה עליה כמו שחשב הרמב"ן רק כמו תרח אביו לקחו מתחלה ללכת כנענה:
 
 
 
@@ -16749,7 +16885,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:4:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:4:1)
 
 
-**תוי"ט ד"ה ועשרה הא'.**ואם להאהיל עליהם מפני החמה. אגב שיטפי' ל"ד דלא עברו הים אלא בלילה:
+**תוי"ט ד"ה ועשרה הא'.** ואם להאהיל עליהם מפני החמה. אגב שיטפי' ל"ד דלא עברו הים אלא בלילה:
 
 
 
@@ -16760,7 +16896,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:5:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:5:1)
 
 
-**תי"ט סד"ה ולא הסריח כו'.**ויש להוסיף משכן שבמדבר ג"כ. ולי יש להוסיף ג"כ גלגל:
+**תי"ט סד"ה ולא הסריח כו'.** ויש להוסיף משכן שבמדבר ג"כ. ולי יש להוסיף ג"כ גלגל:
 
 
 
@@ -16771,7 +16907,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:6:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:6:1)
 
 
-**במשנה והמטה פי' הרע"ב שנעשה בו האותות.**ול"נ לפרש יותר על מטה אהרן אחר שמצינו בפסחים (נ"ד) וי"א אף מקלו של אהרן שקדיה ופרחיה וכמו שסתם פה השמיר והוא דעת יחיד שם לעיל ר' יאשיה בשם אביו:
+**במשנה והמטה פי' הרע"ב שנעשה בו האותות.** ול"נ לפרש יותר על מטה אהרן אחר שמצינו בפסחים (נ"ד) וי"א אף מקלו של אהרן שקדיה ופרחיה וכמו שסתם פה השמיר והוא דעת יחיד שם לעיל ר' יאשיה בשם אביו:
 
 
 ###### Rashash on Pirkei Avot 5:6:2
@@ -16779,7 +16915,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:6:2](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:6:2)
 
 
-**שם והכתב והמכתב.**עמש"כ שם בפסחים בס"ד:
+**שם והכתב והמכתב.** עמש"כ שם בפסחים בס"ד:
 
 
 ###### Rashash on Pirkei Avot 5:6:3
@@ -16787,7 +16923,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:6:3](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:6:3)
 
 
-**שם תוי"ט ד"ה עשרה כו' ויקשה ע"ז מאד מאמר כו'.**אינני רואה באלו קושיא כלל כי כבר היה גלוי לפניו יתעלה לאיזה זמן יאמר פרעה ושם אז בטבע הצפרדעים שימותו באותו זמן וכן תאמר בגדעון ובאחז היה גלוי לפניו שלא ישאל אות לכן לא שם אז שום שינוי בטבעי היצירים:
+**שם תוי"ט ד"ה עשרה כו' ויקשה ע"ז מאד מאמר כו'.** אינני רואה באלו קושיא כלל כי כבר היה גלוי לפניו יתעלה לאיזה זמן יאמר פרעה ושם אז בטבע הצפרדעים שימותו באותו זמן וכן תאמר בגדעון ובאחז היה גלוי לפניו שלא ישאל אות לכן לא שם אז שום שינוי בטבעי היצירים:
 
 
 ###### Rashash on Pirkei Avot 5:6:4
@@ -16795,7 +16931,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:6:4](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:6:4)
 
 
-**שם ד"ה נבראו כו' והלוחות כנגד מאמר פרו ורבו כו'.**אישתמיטתיה מ"ר בראשית רפי"ז ופדר"א ספ"ג שלא חשבו ויאמר זה בהעשרה מאמרות ע"ש:
+**שם ד"ה נבראו כו' והלוחות כנגד מאמר פרו ורבו כו'.** אישתמיטתיה מ"ר בראשית רפי"ז ופדר"א ספ"ג שלא חשבו ויאמר זה בהעשרה מאמרות ע"ש:
 
 
 ###### Rashash on Pirkei Avot 5:6:5
@@ -16803,7 +16939,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:6:5](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:6:5)
 
 
-**שם ד"ה פי הארץ. שממה שלא אמר שאול הוא כפי כו' לשאולה כו'**הכא הה' משמשת במקום ל' בתחלה משא"כ התם דכבר כתב ל' בתחלה וכן מבואר שם בפרש"י והוא ממ"ר בראשית פ"נ ושוח"ט שם:
+**שם ד"ה פי הארץ. שממה שלא אמר שאול הוא כפי כו' לשאולה כו'** הכא הה' משמשת במקום ל' בתחלה משא"כ התם דכבר כתב ל' בתחלה וכן מבואר שם בפרש"י והוא ממ"ר בראשית פ"נ ושוח"ט שם:
 
 
 ###### Rashash on Pirkei Avot 5:6:6
@@ -16811,7 +16947,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:6:6](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:6:6)
 
 
-**בא"ד וזהו אשר בקש כו' באמרו ופצתה שעל פתיחה כו' הל"ל ופתחה.**ומה יאמר בפצתה דגבי הבל:
+**בא"ד וזהו אשר בקש כו' באמרו ופצתה שעל פתיחה כו' הל"ל ופתחה.** ומה יאמר בפצתה דגבי הבל:
 
 
 ###### Rashash on Pirkei Avot 5:6:7
@@ -16830,7 +16966,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:8:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:8:1)
 
 
-**תי"ט ד"ה מקצתן כו' משא"כ בחלה דכתי' בה נתינה**גם בתרומה כתיב ראשית דגנך כו' תתן לו עי' שבת (כ"ה רע"ב) ובתוס' שם ועמל"מ פ"ו מהל' מת"ע ובנו"ב מ"ת חלק יו"ד סי' ר"א:
+**תי"ט ד"ה מקצתן כו' משא"כ בחלה דכתי' בה נתינה** גם בתרומה כתיב ראשית דגנך כו' תתן לו עי' שבת (כ"ה רע"ב) ובתוס' שם ועמל"מ פ"ו מהל' מת"ע ובנו"ב מ"ת חלק יו"ד סי' ר"א:
 
 
 
@@ -16841,7 +16977,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:15:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:15:1)
 
 
-**בהרע"ב ד"ה ביושבים כו' והשתא מיירי בענין הסברא הישרה כו'.**ולפ"ז צל"פ משפך כו' היינו ששכלו גס ואין מתקבל על לבו שום ד"ת שלומדין אותו לכן למודו הוא מקופיא ומשכח מהר ומשמרת כו' היינו שאין שכלו ישר ושלם והעקב לו למישור ומתקבל על לבו ולכן זוכרו והישר אצלו לעקום ואינו מתקבל עליו ושוכחו מיד:
+**בהרע"ב ד"ה ביושבים כו' והשתא מיירי בענין הסברא הישרה כו'.** ולפ"ז צל"פ משפך כו' היינו ששכלו גס ואין מתקבל על לבו שום ד"ת שלומדין אותו לכן למודו הוא מקופיא ומשכח מהר ומשמרת כו' היינו שאין שכלו ישר ושלם והעקב לו למישור ומתקבל על לבו ולכן זוכרו והישר אצלו לעקום ואינו מתקבל עליו ושוכחו מיד:
 
 
 
@@ -16852,7 +16988,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:20:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/5:20:1)
 
 
-**בהרע"ב ד"ה עז כנמר כו' נולד מן חזיר היער והלביאה כו'.**זה דבר חדש וזר ולפ"ד לא יולידו ולא ראיתי זאת בספרי הטבע:
+**בהרע"ב ד"ה עז כנמר כו' נולד מן חזיר היער והלביאה כו'.** זה דבר חדש וזר ולפ"ד לא יולידו ולא ראיתי זאת בספרי הטבע:
 
 
 
@@ -16866,7 +17002,7 @@ Version (He): Vilna Edition (Segments: 42, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/6:3:1](https://torahapp.org/share/book/Rashash%20on%20Pirkei%20Avot/r/6:3:1)
 
 
-**במשנה שכן מצינו בדוד מלך ישראל שלא למד מאחיתופל אלא ב' דברים.**עפרש"י והנה מצינו בסוכה (נ"ג) דלמד ממנו שמותר לכתוב שם אחספא כו' וזה י"ל ע"פ מש"כ במכות (י"א) בס"ד ע"ש אבל מצינו במ"ר במדבר פ"ד שלמד ממנו שהלוים צריכין לשאת הארון על הכתף:
+**במשנה שכן מצינו בדוד מלך ישראל שלא למד מאחיתופל אלא ב' דברים.** עפרש"י והנה מצינו בסוכה (נ"ג) דלמד ממנו שמותר לכתוב שם אחספא כו' וזה י"ל ע"פ מש"כ במכות (י"א) בס"ד ע"ש אבל מצינו במ"ר במדבר פ"ד שלמד ממנו שהלוים צריכין לשאת הארון על הכתף:
 
 
 
@@ -16942,7 +17078,7 @@ Version (He): Jerusalem, 1978 (Segments: 10, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%2C%20Introduction%20to%20Mishnah%20Commentary/r/5](https://torahapp.org/share/book/Lechem%20Shamayim%2C%20Introduction%20to%20Mishnah%20Commentary/r/5)
 
 
-**כה אמר**העבד הנכנע **יעב"ץ** קטן שבתלמידי החכמים צעיר אנכי לימים על כן זחלתי ואירא מחוות דע. פן יחסדני שומע. איך ערב לבי להוסיף או לגרוע. ולהעלות על ספר מה שנפל בחלקי בלמדי המשניות ובפירושיהן אשתעשע. בפרט שפעמים רבות נתווכחתי עם הפרשן הגדול באחרונים החכם המובהק בתי"ט ז"ל שהוא כמעין הנובע. ומקובל מאד למעיינים ושמעו גדול בדורינו כי השערת שכלו אל השערה קולע. ואף אם התנצלות מחברים המשיגים לקודמים בזמן ומעלה באין מונע. נודעת בפתחי ספריהם (עיין בהקדמת ס' מג"א לר"י ליאון וזולתו רבים מאד המרחיבים פה ומאריכים לשון התנצלותם) ומה מתוק מדבש אמרי נועם מראש המדברים הרז"ה ז"ל בפתיחתו לספר המאור הכוללת כל יופי. ועמה סרה תלונת המקנאים (בספרים חדשים) ומטילי דופי שדי עפרא לפומיה דאויב והוי גירי בעיניה דשטנא והאי לישנא בישא כל לשון תקום אתו ירשיע. ובחבל לשונו ישקיע. דעת מבין בו תנוח ותרגיע. מכל מקום ביותר מהמה אני צריך להזהר מדבת עם פן אהיה כמתעתע. כי יודע אני בעצמי שאין בי לא תורה ולא חכמה ועלומת"י קמה ומכתונת הדעת נפשי ערומה. מפגעי נגעי בני אדם כל היום דוה יושבת ושוממה. והלואי אזכה להבין בכל מקום עומק דעת הגאון בתי"ט כ"ש דברי הקדמונים. אשר לבם כפתחו של אולם נותני לחמנו ומימיהם נאמנים. ובביתי אין לחם ואין שמלה אנכי איש רש ונקלה אחוז בחבלי בו"ז הבלי הזמן בלתי נאמן. ומה שכתבתי לעצמי כתבתי דרך לימודי. אני לבדי. בלי דקדוק חברים ופלפול תלמידים בעונותי שרבו הרחיקו ממני אוהב ורע. ומתוך טרדות רבות הנצבות עלי היו כולנה ספו שנה על שנה. כמה יגיעות הייתי יגע. החורש והזורע. המלבן והמנפץ והצובע. שובט ומדקדק ופוצע. כמו פולח ובוקע. ואהי כל היום נגוע בתוכחות על עון יסרוני כליותי קלני מראשי ומזרוע. רבים קמים יחד באו גדודים לעשות בשרי חדודים ודם יעלע. את קובעת כוס מרורות ילדי יום שתיתי רויתי את שמריה אגמע. הייתי כשיכור נתבלבלה מחשבתי ונטרפה דעתי לקורות מתרגשות מתחדשות יום יום ויד הזמן עלי חזקה לא השיב ידו מבלע. את נאות יעקב צנוף יצנפני כדור מטולטל וגולה ומורק מכלי אל כלי ומארץ אל ארץ אחרת הולך ונוסע. כאילו העולם צר אצלי ולא מצאתי מקום יכילני להניח לי מעצבי ויגוני למצוא מרגוע. עד אמצא מקום לה' להסתפח בד"א של הלכה מקום חשוב ובמזל קבוע. בגלל זה כשל בעוני כחי ויבש מוחי ולכל בהן חיי רוחי והחליש מאד יסוד בנין גופי הרעוע. קראתי לרעיוני ואינם ובבתי כלאים החבאו ובני סרעפי סוגרו על מסגר ובמאסר באו. ואני בתוך נדחק ונלחץ בינתיים רובץ בין המשפתיים בעצלתים רובע. תחת משאי שאיני יכול לעמוד בו בהטותי שכמי לסבול עול תורה ועול ד"א והיו בידי לאחדים רוכבים צמדים. כי את עול סובלו הגיעני כפו"ל ומשולש כעבות העגלה ועובי המרדע. ולבי נוהג בחכמה ולאחוז בסכלות מעט זה וזה לא עלתה בידי להשלים רצוני למלא תאותי ולהשקיט המייתי להשיג שלמות ולמחוז חפצי להגיע. הייתי בגבר אין איל פוסח על שני הסעיפים ופוסע. להביא טרף לביתי על ירכי הייתי צולע. מחוק התורה פורע. ועונתה גורע. ואם אחרוש בבקרים לרגעים אפקדנה. ואותה יום יום אדרוש כבר בי רב דחד יומא יום ליום יביע. למה ממעשי תפריע. ולעתים מזומנות אקום ואתעודד לשלם חובותי והקפותי לפרוע. והנה אינני בגדר מחברי ספרים רק אדון ואובין כתלמיד הדן לפני רבותיו בקרקע וקוצר הבנתי מודיע. וכאמרם ז"ל עה"פ אם נבלת בהתנשא וח"ו לא מדעת גסה כל רוחי אביע. כי לא כן אנכי עמדי לאשר בחנני וידע דרך עמדי קולי ברחובות אשמיע. ולכל עובר ושב בחור ושב אפגיע. ואתנפל על ברך כורע. ואתפלל תפלה קצרה קודם שאכנס לבה"מ שלא תצא תקלה מתחת ידי ואל יכשלו בי בני אדם לשלוח יד לשונם זאת להם תחת גאונם ואל ישיחו בי יושבי שער יסיתוני חנם לבלוע. אבל ידינוני לזכות כי תורה היא וללמוד אני צריך ולא עצרתי כח למשול ברוחי לכבוש נבואת שכלי הצר והקצר מהשתרע. ובכל מקום אשר לא השיגה יד הבנתי לירד לסוף דעת קדושים חקרי לב רבותינו ז"ל שקדמוני אומר באימה בבעת ברתת ובזיע. נעניתי לכם עצמות קדושות ונפשות טהורות תרשוני לומר דבר ממה שלמדתוני אהגה כיונה מיראתם נגד עיני תמיד ואחשוד חסרון דעתי מהכוות בגחלתם ומחזיקנא טיבותא לרישי דמגרמיה כרע במודים דרבנן כרע כחיזרא זקיף כחיויא כנחש מרתיע. ואף גם זאת אינני מסופק בחסד עליון שלפעמים עלו במצודת עיוני הדל דברים נכונים עם שלא שמשתי חכמים הרבה (כי אבא מארי הגאון ז"ל נפרד ממני עודני באבי ולא זכיתי ללמוד לפניו כראוי כל צרכי ליהנות מאורו להגיה חשכי. רק מעט השמן שסך לי בילדותי בטרם היותי לאיש היא שעמדה לי לאחוז באומנות אבותי כפי מיעוט הכרתי וקוצר הבנתי ומתוך דוחק התלאות אשר בו נמצאתי) הלא בספריהם המלמדים לאדם דעת בדקתי עד מקום שיד השגתי מגעת. כי מששתי את כל כליהם כפי אשר הכילני הזמן ואין הקב"ה מקפח שכר כל בריה ששנינו אפי' א' שיושב ועוסק בתורה המקום קובע לו שכר ואגרא דשמעתא סברא. ואין אדם שליט ברוחו להכניס ולאגור דבריו מפני איש שר וגדול בתורה. ולהתעורר במקום שנראית לו סתירה. כי לבי אנסני ומוחי אשר לא ניתן בי לבטלה הכריחני. והגדתי היום שאינני כפוי טובה בהיות הגאון המפרש הנזכר אור עיני. ובאמת הוא יפה ללב מבין ונחמד להשכיל להטיב. והרוצה להחכים בתורה ולהשלים נפשו ידבק במשניות עם פי' הרע"ב וישמש לבן ענ"ק הוא האדם הגדול בתי"ט לטייל אחריו בדיבוריו ארוכות וקצרות שהוא רב ומורה ומעמיד על האמת והיושר. וכולל רוב עיקרי דיני תורה שבע"פ. אמנם לאשר כבדה המלאכה על הגאון כי רבה היא מלאכת העתקותיו התמצית מכל המפרשים שקדמוהו כי קבצם כעמיר גורנה. מלבד חדושיו ופשו פירושיו מי מנה. השאיר עוללות כנוקף זית לשמיר ושית. ואולי מן השמים הניחו מקום לבאים אחריו לחקור ממסך. עם שאין להתגדר במלאכה כזאת לו יתאמתו כל השגות האחרונים לראשונים להם כי יעברו בסך. אחר שמצאו הכל כשולחן ערוך בלי עמל ויגיעה. ואין נמלט משגיאה. אך ההבדל בין רב למעט (כדבר החכם הגדול הרב המובהק רמב"ם ז"ל בהקדמתו לפירוש המשניות) הנה יאתה תהלה לפעולת הקדמונים לרגל המלאכה גדולה היא אלי זכו וזיכו את הרבים והועילונו שלא נמשש כעור באפלה לגודל חסרון דעתנו וכובד עול גלות ומזונות המתגבר בכל יום והפורק עול תורה ומונע שקידת הלימוד והעיון כאשר ידוע הוא לכל רואה שמש. ומבחין בין בוקר לאמש. כי לולי ה' שהיה לנו בגלותנו שהעמיד לנו חכמי דור ודור אשר השאירו אחריהם ברכה ונתנו נפשם ומאודם לבאר לנו כל דבר קשה וסתום. ודאי היה לנו חזות הכל כדברי הספר החתום. ואנחנו בדור זה האחרון הגרוע ופחות שכמוהו לא היה מלפנינו מה נעשה במקרא ומשנה וגמרא ושאר ספרי הקודש אם היינו ח"ו נעדרים מפרושי הקדמונים. האם היינו יכולים ליהנות מזיו זוהר ספרינו הקדושים דרך נקב צר ממחט סדקית כהשג יד שכלנו ובינתנו. ואיך יתכן שנהיה כפויי טובה וטבועי' בטיט הסכלות הגמור שלא להחזיק להם טובה ולהגדיל איפת מעלתם חלף עבודתם ותאותם ללמדנו להועיל בכל יכלתם. וכ"ש שגנאי כפול היות האדם חכם בעיניו להשיב דבר בטרם ישמע באזני שכלו ולבבו יבין היטב לרדת לסוף דעת האומר וידע לפני מי הוא עומד ולפני מי הוא עתיד ליתן דין וחשבון פן יהיה לבוז כי יבוא רעהו וחקרו ולא יתייאש מן הפורענות. על כן יש לכל אדם לחשוד שכלו הקצר טרם יגש להקריב לחם שערים ולהשיב אמרים נגד רבותינו המפרשים הטובים הקודמים ההרים הרמים והמה חכמים מחוכמים. ואם נתאמתה השגיאה להם מזה ידון כל הולך בתומו. ק"ו בעצמו. ויבין לאחריתו. שלא ישען על בינתו. ויבטח כי רב כחו להשיג בדברים נכוחים. האף בלב עולות מחים. מקובלים ונוחים שמנים ממוחים. תחת חלב חטה יוציא חוחים. אם יביאוהו בחחים וילכד ברשת זו טמן ובפחים. ואם אבנים גולל מיד נימוחים. (וכדרך שאירע לרוב לגדולי הדורות בכמה מהמקומות אשר יחשבו להשיג לקודמיהם. ונהפוך הוא אשר ישלטו היחידי"ם ברבי"ם וגדולים הקמים עליהם לבטל דבריהם כמבואר ליוצא ונכנס בספריהם) אך מה יעשה זה שלא מצא עדים וראיה שדעתו מנצחים. ואיך ישחית הוד יפעת שפעת מדעתו באין מכריח אחרי עשותו המוטל עליו לחקור היטב בחלקי הסותר. למען תהיה תורת ה' בפיו מן המותר. בפיו תמתיק והדברים שמחים. שמחה לאיש במענה פיו ודבר בעתו מה טוב ומה נעים כי ישמרם בבטנו. ומה יועיל אם יכחידם תחת לשונו. דבש וחלב אשר מצא ליהנות בהם בני אדם אם מיץ חלב לא יוציא חמאה ומיץ אף יוציא דם נעכר לרפוש ברגליו מי מעיינו לבנים בעכורים. אם ינטשו מים קרים זרים ברים צחים. אשר חלק לו הי"ת בבינה להגדיל תורה להפליא תושיה להעמיק עצה. לחלקם ולהפיצם בישראל יפוצו חוצה. ולא יהיו לו לבדו כי אם להשפיע לאחרים מהודו. בכל אשר תמצא ידו. אפס כי לא תהיה תפארת אדם ללבוש שמלת אשה כי אם אשה עצור"ה ועינה צרה באורחים. לא כן דרך גבר קרא גברא בחיל לכו לחמו בלחמי כל דכפין ייתי וייכול הא לחמא עניא ודין גרמא חייא. אם שמן אם רזה הרי שלי שלו לפניו בשלו הוא רשאי לקרב או לרחק אשרי ייבחר ויקרב לומר כזה ראה וקדש הוא הקדוש ויבוסם ויערב כמנחת רקיקין חלות בלולות ומצות משוחים. ואת הבלתי נרצה יזרה לרוח משפט וברוח בא"ר ודי עולה כולה כליל לאישים נכבדים המכוונים לבם לשמים יעלה על מזבח דעתם ויצר"ף בהבל פיהם לריח ניחוחים. מעתה איזה פתחון פה נשאר עוד למקטרג ומערער אשר יוציא כל רוחו. יסגור על איש מלהגיד לאדם ישרו הולך נכוחו. הלא אם באמת ובתמים ידבר. לפי שכלו יהולל אם חיילים יגבר. ואם טעה בשיקול דעתו. אין להאשימו והנה שכרו אתו. שכוונתו לשמים ולפעמים תחת החרס ימצא מרגלית סוף דבר אחר כוונת הלב הדברים אמורים ובלבד שיכוין אדם דעתו לשמי' ותורה מונחת בקרן זוית. כל הרוצה לזכות יבוא ואפילו קטן שבקטנים יוכל למצוא טענות נכונות על אביר שבאבירים ואין משוא פנים בתורה ומלאכת שמים זוהי חובה על כל איש אשר נשאו לבו ונדבה רוחו. לפי כוחו. ידקדק בדברי הקודמים ועל שרשי רגליהם יתחקה. ונקה לא ינקה. לדעת מאין יצא להם לראשונים ז"ל מה שאמרו וביררו. אם בנו או סתרו. ואם מסכימים מכל צד לכוין יפה אל מרכז האמת שהוא כנקודה למקיפה. או הלכו סביב לה על השפה. והשאירו הרמון בקליפה. וכסף סיגים על חרס מצופה יביא הכל בכור הבחינה. ויחזיר למכתשת שכלו הדק היטב ויטחון קימחא טחינא. וירקד בנפה. עד תצא אמרתם צרופה. החזקה היא אם רפה. ובזה יהיה נהנה מיגיעו ויומתק לחכו ולא ידמה לבקר אוכל תבנו וימלא קדים בטנו לבלוע עסה בלוסה בלי לעיסה ישבע בחרפה. ואם ככה יתנהג בלי ספק מן השמים יאירו עיניו בהרבה דברים פעם לבנות פעם לסתור או לפרש פירוש אחר ולהוציא דבר מתוך דבר הן כל חדש לעשות פרי למאכל ועלהו לתרופה. וריחו נודף מזה בעודף ולהציל הנרדף מן הרודף ללחום את מושל במלחמות תנופה. את והב בסופה. (ולא יצטרך לאבד הזמן יקר המציאות בשגעונות והבלים הרבה ע"פ המצאות חדשות בדרשו' דברו קשות ופשתה מספחת הפשטים מסרמיסין וסרמיטים. מיום שגברו בעלי הלשון ואגרופה של חנופה. על החלוקי"ם אנו מצטערי' ועל החדושי"ם אנו בושים חללו תורה השחיתו התעיבו הפסידו הדרה ויכבו מאורה. שמו גפנה לשמה ותאנתה לקצפה. ותהי האמת נעדרת. כביצה מוזרת. ושאריתה כאוד מוצל משריפה. נפש היפה גומעה חיה או שורפה) ואל תסתכל בקנקן חדש או ישן מלא ריקן ואל תתמה על כלי אין חפץ בו אל תביט אל מראהו נבזה וחדל אישים תולעת יעקב האם יעלה אבר כנשרים. ונמלה קלה עשה תעשה לה כנפים כנפי יונה נחפה. בכוס"ף נמרץ לרוץ על ההרים כאחד הצבאים. שאול ישאלו וכן התמו הגם שוע"ל בנביאים. ואם יעלה שועל ופרץ בחומה נשגבה להשיב את האריות ולבאים. והחלש בדעת יאמר גבור אני לנצח את החזקים והבריאים. אכן הלא ראו מימיהם צב"י קיץ והוא ארי סבל נושא משאות בר ולהם אבירים לבו כלב האריה נחל נובע מקור חכמה מעין מי נפתוח פתוח כפתחו של אולם אשר ממנו ישקו האדירים. רבו שתו ואכלו מפתו ומפריו לקחו ונפקחו עיניהם כי טעמו מדבשו בקצה המטה ראו נא ליהודים היתה אורה. כי מאתו תצא תורה. אף כי כאן הב"ן שוע"ל חנוני מקיף נושא ונותן באמונה. מאשר הקיפה לו החכמה מעט הדבש מחלבה ומשמנה. ומגוית הארי רדה הדבש כי גדול שמו אצלה כאשר היתה באמנה. אתו לקנין עצמי קנה חכמה קנה בינה. ואם לפעמים בחמשה דברים האב זוכה לבנו לא יפלא כי ימצא א' מהנה. אשר תהיה לו למנה. ותורה חוזרת על אכסניא שלה. אשר לבם שמו שמו"ר משכן לה ובאו עמה בברית. כי לא תעזוב זרעו מלבקש לחמה של תורה להוציא יקר מזולל לתת לו שם ושארית. וגם כבר ארז"ל עתידין אילני סרק שיוציאו פירות. להצמיח לחם מן הארץ גלוסקאות נאות מעפרות. ובזאת יכופר עון יעקב וזה כל פרי הסר משם כל זה נקו"ד ותלו"י בכזבים ותלו"י בעזי"ם וגבורים בעלי תריסין שבה"ה לפרשו כיד ה' הטובה. ואין כילות למעלה להשפיע על קטני ארץ שפע רצון ונדבה. הנמלה עם לא עז חלק לה בבינה תכין בקיץ לחמה. מלפנו מבהמות הארץ ומעוף השמים יחכמנו כי מי נתן ל**שכוי** בינה או מי שת בטוחות חכמה. לתת לפתאים ערמה לנער דעת ומזימה. בסתום חכמה יודיענו לאור יוציא תעלומה. והנה הרב ז"ל מברטנורה. מקבלת רבותינו שקדמוהו כתב עיקר כתובה. (לכלת משה משנה התורה הזאת מאורסה לקהלת יעקב. היא הכלה הכלולה שצריך לתקנה בקשוטיה. ככלה תעדה כליה אשה עדיה וכלה קישוריה. בתולות אחריה. רעותיה הנה הברייתות והתוספתות ושמועות שבתלמוד מובאות לה לשמשה בנות מלכים ביקרותיה) והתוספת מרובה. על כן נתעורר הגאון בתי"ט ז"ל. אסף וקיבץ ולקט כל פירות נדוניא דהנעלת ליה נכסי צאן ברזל מאת אילי הארץ לקח. מאדירי הרואים בשושנים מבושמים שמן מרוקח. ואוסיף לה מדיליה וכתב לה תוספת. מתוק מצוף דבש ונופת. ואם המה הגבורים אשר מעולם אנשי השם ואנשי מופת. עדיין מעולם לא יצאה הכלה באפריון מבושמת כל צרכה מתחת ידיהם. לקשטה בכל תכשיטין שבפנים ושבחוץ. כי היה להם דבר המלך נחוץ. ולא עליהם המלאכה לגמור. שדבר זה אין גמרו בידי אדם כי ארוכה מארץ מדה ורחבה מני ים ע"י הנביאים כתוב לאמר. וכבר הסכימה החכמה האלהית למען לא יתפארו עליה כל חכמי קדם. כי באו עד קצה ולתכליתה השיגה ידם. שזה א"א ומחק הנמנע הרחק מאד מאדם הנרדם. ואף בחכמי אדום וישמעאל המתייגעים בטבעיות ולמודיות הרבה יותר נתגלה לאחרונים. אשר מלפנים לא ידעום ולא שערום הקדמונים. עם קדימתם בזמן ובמעלה כי לעולם יש מקום להתגדר המאוחר לאשר קדם. (בדברים המבוארים בשכל אנושי ומידי דתלי בסברא) וזה לא מחכמה נוספה ושכל יותר חזק למתאחרים שהפך זה נגלה. אבל לקלות ההצעות הראשונות והיסודות הנמצאים אצלינו בשכבר טרחו בהם הקודמים בכל לבבם ובכל מאודם. ולא הספיק להם הזמן שבו כל חפץ נשלם פרש רשת לרגלם ולכדם. לכן בדרך הטבע בכל תושיה מחקרית יתגלע יד הזמן וכל חכמה ומדע באורך הימים יתרחבו נקבי שכיות חמדתה. לפי רוב השנים תרבה מקנתה. לרוב ההבחנה בדברי ידועיהם ולא מתה החכמה עמהם. כי לא ניתנה הארץ להם לבדם. לדון ביחידי ע"פ גזירתם של מחברי ספרים להיות כל איש שורר בבית חבורו ודתיהם שונות בלי הסכמת רוב החכמים היודעים את דבר המשפט בין ריב לריב ובין דם לדם. (וה"ט דקיי"ל הלכה כבתראי מאביי ורבא ואילך שנסתמו צנורות החכמה. ודבר ה' יקר לא בשמים היא האר"ש ניתנה לבני אדם ללמדם מלחמה. להביא איש טרף לביתו בעמל ועבודה רבה ואי לא לאי לא אכיל ולא יטעם כל מאומה). מעתה אל יפטור אדם עצמו בטענה מוטעת. להקל מעליו הטורח להתפתות בעצת היצר המדיח למשוך עון בהבל"י השוא כאילו אתה חוטא נפשך להרהר אחר דברי הקודמים (הבאים אחר חתימת חזון התלמוד) כאוכל מעץ הדעת. ומי מפתאים אשר לא ישמע אליו לדבר הזה להשליך מעליו משא החקירה והדרישה אשר העמיסהו והכבידו עליו המסית והנפתים קוראי"ם ושונים הולכים לתומם לא ידעו במה יכשלו ואם הרעה אליהם נוגעת. ולנבון נקל להכיר בזיוף הטענה אל יאמן בשוא נתעה ויידע כי בנפשו הוא להבין האלהים נתנה בו. לדעת בין טוב לרע ובין אמת להפכו חכמת אלהים בקרבו. כי רוח היא באנוש מאל אחד בראנו. אב אחד לכולנו. ולב מבין עשה בקרבנו. לא נתכוין בו להיות לב אבן משולל השכל אשר היא צורתו צלם אלהים ודמות תבניתו. להשכיל באמתו ודברי תורתו. זאת ישיב אל לבו אם לא עלי המלאכה לגמור גם אינני רשאי ליבטל הימנה. בל ימנענה כסות ועונה. לבקרים יפקדנה לרגעים ישקנה. להצמיחה ולהולידה לעטרה ולהדרה. להספיק צרכיה לעבדה ולשמרה. לשמור את דרך עץ החיים הנצחיים. להוציא לחם מן הארץ ודגן שמים. הוא הלחם אשר נתן ה' ליושבים לפני ה' לאכול לשבעה. לחם הנבלע באיברים שאינו מוציא סובין אפילו קימעא. אשר אכל איש תם דבר שנצטער עליו אותו צדיק אבינו זקן כשביקש לאכול לא כיון כ"א על לחם רוחני מזון הנפש שהוא באמת הלחם לאכול. שלא היה רעב ללחם החמרי המתהפך בבטן המלאה קיא צואה והיה לעיכול"י וכך היה אומר ובגד ללבוש התעלה על דעתך שהבגד איננו ללבוש. הא אין לך לומר אלא שכיון למלבוש הידוע חלוקא דרבנן שאין בו אימרא. כתנות אור בתי הנפש המחלצות והמעטפות בגדי הארגמן ותכלת עמרא. טלית של בנאים. להוציא בגד עדים ובגד בוגדים בגדים הצואים. הנה לזאת קראתי שם חבורי זה **לחם שמים**. שיורד מן השמים להמטיר על אר"ש לא איש אכן כנמלים אשר יכינו בקיץ לחמם לחם יומים. שאדם אוכל מפירותיו בעוה"ז והקרן קיימת לעולם הבא. שמור למועד וצבא. כל ימי צבאי אייחל בגלות החל. לסולח ומוחל. ירצה פעלי. יראה עניי ועמלי. ואל יפן למעללי אם חטאתי אללי לי. במה אכף לה' לכפר עון עלומי. כי הבל ימי. הירצה ה' באלפי אילים בעגלים בני שנה. ותור ובן יונה. האקדמנו בקטורת ולבונה. אם לא על שכמי אשא ואקריב לחמי תודה שהביאני אל בית אמי. ובשבתי וקומי. ולילי ויומי אשלם תודות לנותן לחמי. הרועה אותי מעודי והוא ית' יהא עמי. ועם פי בנאומי. לברד טעמי. לזכות את הרבים עמי ולאומי. ולא למען ספר שמי. הוחל לקרוא בשם זה ספרי הלזה. במתכוין בעצם וראשונה. עם שנרמז בו במקרה בלי כוונה. בר"ת (לחם שמים) **ח**יבור **ל**משנה **ש**חיבר **מ**הר"ר **י**עקב **מ**אלטונה. גם נכלל בו שם המקום בית לחם אשר בהגר המדינה. חובר בו חלק מסוים ממנו וקצת מציאותו שם קנה. (ובהיותי עומד לשרת בק"ק עמדין יע"א השלמתי בס"ד חלק זה הראשון במהדורא תנינא). ומעיקרי הוראותיו עוד באשר הוא כמו הלחם שנעשה אחר כמה יגיעות זריעה קצירה וברירה והרקדה ואפייה אחר הטחינה. ככה נברר ונטחן עד אשר דק ונאפה מאפה תנור השכל ובמרחשת הבחינה. עד שיצא גלוסקא יפיפיה סעדתא דלבא וראוי לברך עליו ברכת מזונא. בריך רחמנא מריה דהאי פתא דיהיב כי הך ריפתא לעניא ומסכנא. (ואל יהי פתי קל בעיניך כי לחם עצלות לא אכלתי כ"א בזעת אפי ויגיע כפי. גם תדע נאמנה. שקלקלה לפעמים תקנה. וכמשל הקדמוני אין דבר רע שאין יוצא ממנו טוב ככה ראיתי אני כי חסרוני וקוצר הבנתי ומיעוט ידיעתי. הן הנה היו סבה אל שלא הייתי עד ממהר לקבל בשכלי כל אשר אמצא כתוב למחברים אחרונים להאמין בהם בלי בחינת והבנת הלב ולחזור עליו כמה פעמים טרם אחליטהו למאמר צודק מכל צד נקי מכל שגיאה. עם היותו דבר פשוט מאד אצל בני גילי ולגדולים ממני. לא יכולתי לפטור עצמי ורעיוני מהעביר עליו עיוני. להיות לחולשת השגתי כל דבר קטן גדול הוא אלי וגבשושית קטנה גדולה כהר אצלי. ולא ערב לנפשי מה שלא בחנתיו ונסיתיו בחדרי לבבי כי יראתי מאד ממקרי ההטעאה הנופלים בהקש ניצוחי כי רבים המה. וכמה פעמים בא לידי כזה כי מה שחשבתיו לפום ריהטא לדבר פשוט היותו מאמר גוזר ומופת חותך ומושכל ראשון. אחר שנסתכלתי בו יפה ראיתי והנה הוא מרמה ומשגה רחוק ממרכז האמת. וזה סבת מה שתראה לגדולי המחברים שנפלו ברשת השגיאה ואל תבהל על זה לבך יהגה אימה איה שוקל וסופר מוצל מטעות ומה יעשו קטני ארץ. כי גדולתם גרמה להם כמ"ש רז"ל לפום חורפה שבישתא. או מעקת הזמן כי אין כל העתים שוות לטובה ולא בכל שעה הלב פנוי לירד לעומק העיון ושמעתא בעיא צילותא. ותהי כשגגה שיוצא מלפני השליט בחפזו ולפום ריהטא). ומשיתופי לחם ענין מלחמה לחם שערים מדהרות (לחם) אבירים ללחום את מושל מלחמת מצוה להחזיק במחלוקת שהיא לשם שמים לישא וליתן באמונה. ומצירופיו מלח שאינו חסר מלח ותבלין בשמים ראש מור ולבונה. וחמל מחל כי הוא יחמול עלי ללמוד זכות לפני קוני ימחול לעוני יסלח נא ולא אקח בשנה. ואקח את ספר המקנה. מקנה קניני רב מניני ובניני. ואזמין בו הקרואים אל הלחם ואעש להם כרה. אשר כרי"תי וקריתי לי עליית קיר קטנה. כי על כן באתי בצל קורתי להרויח לי מצרתי. למען היות לי תחנה. להעביר זדוני להניח לי מעצבי ומיגוני. להשביע נפש נענה. ובכן אשא כפי אל אל בשמים אשר לו נאוה תהלה. הוא אלהי חסדי יקדמני יאיר עיני ויסיר מתחת ידי המכשלה. ומענה לשון ממנו אשאלה. לבוא אל הביאור להשיב אמרים אמת בדעת צלולה. ה' צבאות עמנו משגב לנו אלהי יעקב סלה.
+**כה אמר** העבד הנכנע **יעב"ץ** קטן שבתלמידי החכמים צעיר אנכי לימים על כן זחלתי ואירא מחוות דע. פן יחסדני שומע. איך ערב לבי להוסיף או לגרוע. ולהעלות על ספר מה שנפל בחלקי בלמדי המשניות ובפירושיהן אשתעשע. בפרט שפעמים רבות נתווכחתי עם הפרשן הגדול באחרונים החכם המובהק בתי"ט ז"ל שהוא כמעין הנובע. ומקובל מאד למעיינים ושמעו גדול בדורינו כי השערת שכלו אל השערה קולע. ואף אם התנצלות מחברים המשיגים לקודמים בזמן ומעלה באין מונע. נודעת בפתחי ספריהם (עיין בהקדמת ס' מג"א לר"י ליאון וזולתו רבים מאד המרחיבים פה ומאריכים לשון התנצלותם) ומה מתוק מדבש אמרי נועם מראש המדברים הרז"ה ז"ל בפתיחתו לספר המאור הכוללת כל יופי. ועמה סרה תלונת המקנאים (בספרים חדשים) ומטילי דופי שדי עפרא לפומיה דאויב והוי גירי בעיניה דשטנא והאי לישנא בישא כל לשון תקום אתו ירשיע. ובחבל לשונו ישקיע. דעת מבין בו תנוח ותרגיע. מכל מקום ביותר מהמה אני צריך להזהר מדבת עם פן אהיה כמתעתע. כי יודע אני בעצמי שאין בי לא תורה ולא חכמה ועלומת"י קמה ומכתונת הדעת נפשי ערומה. מפגעי נגעי בני אדם כל היום דוה יושבת ושוממה. והלואי אזכה להבין בכל מקום עומק דעת הגאון בתי"ט כ"ש דברי הקדמונים. אשר לבם כפתחו של אולם נותני לחמנו ומימיהם נאמנים. ובביתי אין לחם ואין שמלה אנכי איש רש ונקלה אחוז בחבלי בו"ז הבלי הזמן בלתי נאמן. ומה שכתבתי לעצמי כתבתי דרך לימודי. אני לבדי. בלי דקדוק חברים ופלפול תלמידים בעונותי שרבו הרחיקו ממני אוהב ורע. ומתוך טרדות רבות הנצבות עלי היו כולנה ספו שנה על שנה. כמה יגיעות הייתי יגע. החורש והזורע. המלבן והמנפץ והצובע. שובט ומדקדק ופוצע. כמו פולח ובוקע. ואהי כל היום נגוע בתוכחות על עון יסרוני כליותי קלני מראשי ומזרוע. רבים קמים יחד באו גדודים לעשות בשרי חדודים ודם יעלע. את קובעת כוס מרורות ילדי יום שתיתי רויתי את שמריה אגמע. הייתי כשיכור נתבלבלה מחשבתי ונטרפה דעתי לקורות מתרגשות מתחדשות יום יום ויד הזמן עלי חזקה לא השיב ידו מבלע. את נאות יעקב צנוף יצנפני כדור מטולטל וגולה ומורק מכלי אל כלי ומארץ אל ארץ אחרת הולך ונוסע. כאילו העולם צר אצלי ולא מצאתי מקום יכילני להניח לי מעצבי ויגוני למצוא מרגוע. עד אמצא מקום לה' להסתפח בד"א של הלכה מקום חשוב ובמזל קבוע. בגלל זה כשל בעוני כחי ויבש מוחי ולכל בהן חיי רוחי והחליש מאד יסוד בנין גופי הרעוע. קראתי לרעיוני ואינם ובבתי כלאים החבאו ובני סרעפי סוגרו על מסגר ובמאסר באו. ואני בתוך נדחק ונלחץ בינתיים רובץ בין המשפתיים בעצלתים רובע. תחת משאי שאיני יכול לעמוד בו בהטותי שכמי לסבול עול תורה ועול ד"א והיו בידי לאחדים רוכבים צמדים. כי את עול סובלו הגיעני כפו"ל ומשולש כעבות העגלה ועובי המרדע. ולבי נוהג בחכמה ולאחוז בסכלות מעט זה וזה לא עלתה בידי להשלים רצוני למלא תאותי ולהשקיט המייתי להשיג שלמות ולמחוז חפצי להגיע. הייתי בגבר אין איל פוסח על שני הסעיפים ופוסע. להביא טרף לביתי על ירכי הייתי צולע. מחוק התורה פורע. ועונתה גורע. ואם אחרוש בבקרים לרגעים אפקדנה. ואותה יום יום אדרוש כבר בי רב דחד יומא יום ליום יביע. למה ממעשי תפריע. ולעתים מזומנות אקום ואתעודד לשלם חובותי והקפותי לפרוע. והנה אינני בגדר מחברי ספרים רק אדון ואובין כתלמיד הדן לפני רבותיו בקרקע וקוצר הבנתי מודיע. וכאמרם ז"ל עה"פ אם נבלת בהתנשא וח"ו לא מדעת גסה כל רוחי אביע. כי לא כן אנכי עמדי לאשר בחנני וידע דרך עמדי קולי ברחובות אשמיע. ולכל עובר ושב בחור ושב אפגיע. ואתנפל על ברך כורע. ואתפלל תפלה קצרה קודם שאכנס לבה"מ שלא תצא תקלה מתחת ידי ואל יכשלו בי בני אדם לשלוח יד לשונם זאת להם תחת גאונם ואל ישיחו בי יושבי שער יסיתוני חנם לבלוע. אבל ידינוני לזכות כי תורה היא וללמוד אני צריך ולא עצרתי כח למשול ברוחי לכבוש נבואת שכלי הצר והקצר מהשתרע. ובכל מקום אשר לא השיגה יד הבנתי לירד לסוף דעת קדושים חקרי לב רבותינו ז"ל שקדמוני אומר באימה בבעת ברתת ובזיע. נעניתי לכם עצמות קדושות ונפשות טהורות תרשוני לומר דבר ממה שלמדתוני אהגה כיונה מיראתם נגד עיני תמיד ואחשוד חסרון דעתי מהכוות בגחלתם ומחזיקנא טיבותא לרישי דמגרמיה כרע במודים דרבנן כרע כחיזרא זקיף כחיויא כנחש מרתיע. ואף גם זאת אינני מסופק בחסד עליון שלפעמים עלו במצודת עיוני הדל דברים נכונים עם שלא שמשתי חכמים הרבה (כי אבא מארי הגאון ז"ל נפרד ממני עודני באבי ולא זכיתי ללמוד לפניו כראוי כל צרכי ליהנות מאורו להגיה חשכי. רק מעט השמן שסך לי בילדותי בטרם היותי לאיש היא שעמדה לי לאחוז באומנות אבותי כפי מיעוט הכרתי וקוצר הבנתי ומתוך דוחק התלאות אשר בו נמצאתי) הלא בספריהם המלמדים לאדם דעת בדקתי עד מקום שיד השגתי מגעת. כי מששתי את כל כליהם כפי אשר הכילני הזמן ואין הקב"ה מקפח שכר כל בריה ששנינו אפי' א' שיושב ועוסק בתורה המקום קובע לו שכר ואגרא דשמעתא סברא. ואין אדם שליט ברוחו להכניס ולאגור דבריו מפני איש שר וגדול בתורה. ולהתעורר במקום שנראית לו סתירה. כי לבי אנסני ומוחי אשר לא ניתן בי לבטלה הכריחני. והגדתי היום שאינני כפוי טובה בהיות הגאון המפרש הנזכר אור עיני. ובאמת הוא יפה ללב מבין ונחמד להשכיל להטיב. והרוצה להחכים בתורה ולהשלים נפשו ידבק במשניות עם פי' הרע"ב וישמש לבן ענ"ק הוא האדם הגדול בתי"ט לטייל אחריו בדיבוריו ארוכות וקצרות שהוא רב ומורה ומעמיד על האמת והיושר. וכולל רוב עיקרי דיני תורה שבע"פ. אמנם לאשר כבדה המלאכה על הגאון כי רבה היא מלאכת העתקותיו התמצית מכל המפרשים שקדמוהו כי קבצם כעמיר גורנה. מלבד חדושיו ופשו פירושיו מי מנה. השאיר עוללות כנוקף זית לשמיר ושית. ואולי מן השמים הניחו מקום לבאים אחריו לחקור ממסך. עם שאין להתגדר במלאכה כזאת לו יתאמתו כל השגות האחרונים לראשונים להם כי יעברו בסך. אחר שמצאו הכל כשולחן ערוך בלי עמל ויגיעה. ואין נמלט משגיאה. אך ההבדל בין רב למעט (כדבר החכם הגדול הרב המובהק רמב"ם ז"ל בהקדמתו לפירוש המשניות) הנה יאתה תהלה לפעולת הקדמונים לרגל המלאכה גדולה היא אלי זכו וזיכו את הרבים והועילונו שלא נמשש כעור באפלה לגודל חסרון דעתנו וכובד עול גלות ומזונות המתגבר בכל יום והפורק עול תורה ומונע שקידת הלימוד והעיון כאשר ידוע הוא לכל רואה שמש. ומבחין בין בוקר לאמש. כי לולי ה' שהיה לנו בגלותנו שהעמיד לנו חכמי דור ודור אשר השאירו אחריהם ברכה ונתנו נפשם ומאודם לבאר לנו כל דבר קשה וסתום. ודאי היה לנו חזות הכל כדברי הספר החתום. ואנחנו בדור זה האחרון הגרוע ופחות שכמוהו לא היה מלפנינו מה נעשה במקרא ומשנה וגמרא ושאר ספרי הקודש אם היינו ח"ו נעדרים מפרושי הקדמונים. האם היינו יכולים ליהנות מזיו זוהר ספרינו הקדושים דרך נקב צר ממחט סדקית כהשג יד שכלנו ובינתנו. ואיך יתכן שנהיה כפויי טובה וטבועי' בטיט הסכלות הגמור שלא להחזיק להם טובה ולהגדיל איפת מעלתם חלף עבודתם ותאותם ללמדנו להועיל בכל יכלתם. וכ"ש שגנאי כפול היות האדם חכם בעיניו להשיב דבר בטרם ישמע באזני שכלו ולבבו יבין היטב לרדת לסוף דעת האומר וידע לפני מי הוא עומד ולפני מי הוא עתיד ליתן דין וחשבון פן יהיה לבוז כי יבוא רעהו וחקרו ולא יתייאש מן הפורענות. על כן יש לכל אדם לחשוד שכלו הקצר טרם יגש להקריב לחם שערים ולהשיב אמרים נגד רבותינו המפרשים הטובים הקודמים ההרים הרמים והמה חכמים מחוכמים. ואם נתאמתה השגיאה להם מזה ידון כל הולך בתומו. ק"ו בעצמו. ויבין לאחריתו. שלא ישען על בינתו. ויבטח כי רב כחו להשיג בדברים נכוחים. האף בלב עולות מחים. מקובלים ונוחים שמנים ממוחים. תחת חלב חטה יוציא חוחים. אם יביאוהו בחחים וילכד ברשת זו טמן ובפחים. ואם אבנים גולל מיד נימוחים. (וכדרך שאירע לרוב לגדולי הדורות בכמה מהמקומות אשר יחשבו להשיג לקודמיהם. ונהפוך הוא אשר ישלטו היחידי"ם ברבי"ם וגדולים הקמים עליהם לבטל דבריהם כמבואר ליוצא ונכנס בספריהם) אך מה יעשה זה שלא מצא עדים וראיה שדעתו מנצחים. ואיך ישחית הוד יפעת שפעת מדעתו באין מכריח אחרי עשותו המוטל עליו לחקור היטב בחלקי הסותר. למען תהיה תורת ה' בפיו מן המותר. בפיו תמתיק והדברים שמחים. שמחה לאיש במענה פיו ודבר בעתו מה טוב ומה נעים כי ישמרם בבטנו. ומה יועיל אם יכחידם תחת לשונו. דבש וחלב אשר מצא ליהנות בהם בני אדם אם מיץ חלב לא יוציא חמאה ומיץ אף יוציא דם נעכר לרפוש ברגליו מי מעיינו לבנים בעכורים. אם ינטשו מים קרים זרים ברים צחים. אשר חלק לו הי"ת בבינה להגדיל תורה להפליא תושיה להעמיק עצה. לחלקם ולהפיצם בישראל יפוצו חוצה. ולא יהיו לו לבדו כי אם להשפיע לאחרים מהודו. בכל אשר תמצא ידו. אפס כי לא תהיה תפארת אדם ללבוש שמלת אשה כי אם אשה עצור"ה ועינה צרה באורחים. לא כן דרך גבר קרא גברא בחיל לכו לחמו בלחמי כל דכפין ייתי וייכול הא לחמא עניא ודין גרמא חייא. אם שמן אם רזה הרי שלי שלו לפניו בשלו הוא רשאי לקרב או לרחק אשרי ייבחר ויקרב לומר כזה ראה וקדש הוא הקדוש ויבוסם ויערב כמנחת רקיקין חלות בלולות ומצות משוחים. ואת הבלתי נרצה יזרה לרוח משפט וברוח בא"ר ודי עולה כולה כליל לאישים נכבדים המכוונים לבם לשמים יעלה על מזבח דעתם ויצר"ף בהבל פיהם לריח ניחוחים. מעתה איזה פתחון פה נשאר עוד למקטרג ומערער אשר יוציא כל רוחו. יסגור על איש מלהגיד לאדם ישרו הולך נכוחו. הלא אם באמת ובתמים ידבר. לפי שכלו יהולל אם חיילים יגבר. ואם טעה בשיקול דעתו. אין להאשימו והנה שכרו אתו. שכוונתו לשמים ולפעמים תחת החרס ימצא מרגלית סוף דבר אחר כוונת הלב הדברים אמורים ובלבד שיכוין אדם דעתו לשמי' ותורה מונחת בקרן זוית. כל הרוצה לזכות יבוא ואפילו קטן שבקטנים יוכל למצוא טענות נכונות על אביר שבאבירים ואין משוא פנים בתורה ומלאכת שמים זוהי חובה על כל איש אשר נשאו לבו ונדבה רוחו. לפי כוחו. ידקדק בדברי הקודמים ועל שרשי רגליהם יתחקה. ונקה לא ינקה. לדעת מאין יצא להם לראשונים ז"ל מה שאמרו וביררו. אם בנו או סתרו. ואם מסכימים מכל צד לכוין יפה אל מרכז האמת שהוא כנקודה למקיפה. או הלכו סביב לה על השפה. והשאירו הרמון בקליפה. וכסף סיגים על חרס מצופה יביא הכל בכור הבחינה. ויחזיר למכתשת שכלו הדק היטב ויטחון קימחא טחינא. וירקד בנפה. עד תצא אמרתם צרופה. החזקה היא אם רפה. ובזה יהיה נהנה מיגיעו ויומתק לחכו ולא ידמה לבקר אוכל תבנו וימלא קדים בטנו לבלוע עסה בלוסה בלי לעיסה ישבע בחרפה. ואם ככה יתנהג בלי ספק מן השמים יאירו עיניו בהרבה דברים פעם לבנות פעם לסתור או לפרש פירוש אחר ולהוציא דבר מתוך דבר הן כל חדש לעשות פרי למאכל ועלהו לתרופה. וריחו נודף מזה בעודף ולהציל הנרדף מן הרודף ללחום את מושל במלחמות תנופה. את והב בסופה. (ולא יצטרך לאבד הזמן יקר המציאות בשגעונות והבלים הרבה ע"פ המצאות חדשות בדרשו' דברו קשות ופשתה מספחת הפשטים מסרמיסין וסרמיטים. מיום שגברו בעלי הלשון ואגרופה של חנופה. על החלוקי"ם אנו מצטערי' ועל החדושי"ם אנו בושים חללו תורה השחיתו התעיבו הפסידו הדרה ויכבו מאורה. שמו גפנה לשמה ותאנתה לקצפה. ותהי האמת נעדרת. כביצה מוזרת. ושאריתה כאוד מוצל משריפה. נפש היפה גומעה חיה או שורפה) ואל תסתכל בקנקן חדש או ישן מלא ריקן ואל תתמה על כלי אין חפץ בו אל תביט אל מראהו נבזה וחדל אישים תולעת יעקב האם יעלה אבר כנשרים. ונמלה קלה עשה תעשה לה כנפים כנפי יונה נחפה. בכוס"ף נמרץ לרוץ על ההרים כאחד הצבאים. שאול ישאלו וכן התמו הגם שוע"ל בנביאים. ואם יעלה שועל ופרץ בחומה נשגבה להשיב את האריות ולבאים. והחלש בדעת יאמר גבור אני לנצח את החזקים והבריאים. אכן הלא ראו מימיהם צב"י קיץ והוא ארי סבל נושא משאות בר ולהם אבירים לבו כלב האריה נחל נובע מקור חכמה מעין מי נפתוח פתוח כפתחו של אולם אשר ממנו ישקו האדירים. רבו שתו ואכלו מפתו ומפריו לקחו ונפקחו עיניהם כי טעמו מדבשו בקצה המטה ראו נא ליהודים היתה אורה. כי מאתו תצא תורה. אף כי כאן הב"ן שוע"ל חנוני מקיף נושא ונותן באמונה. מאשר הקיפה לו החכמה מעט הדבש מחלבה ומשמנה. ומגוית הארי רדה הדבש כי גדול שמו אצלה כאשר היתה באמנה. אתו לקנין עצמי קנה חכמה קנה בינה. ואם לפעמים בחמשה דברים האב זוכה לבנו לא יפלא כי ימצא א' מהנה. אשר תהיה לו למנה. ותורה חוזרת על אכסניא שלה. אשר לבם שמו שמו"ר משכן לה ובאו עמה בברית. כי לא תעזוב זרעו מלבקש לחמה של תורה להוציא יקר מזולל לתת לו שם ושארית. וגם כבר ארז"ל עתידין אילני סרק שיוציאו פירות. להצמיח לחם מן הארץ גלוסקאות נאות מעפרות. ובזאת יכופר עון יעקב וזה כל פרי הסר משם כל זה נקו"ד ותלו"י בכזבים ותלו"י בעזי"ם וגבורים בעלי תריסין שבה"ה לפרשו כיד ה' הטובה. ואין כילות למעלה להשפיע על קטני ארץ שפע רצון ונדבה. הנמלה עם לא עז חלק לה בבינה תכין בקיץ לחמה. מלפנו מבהמות הארץ ומעוף השמים יחכמנו כי מי נתן ל**שכוי** בינה או מי שת בטוחות חכמה. לתת לפתאים ערמה לנער דעת ומזימה. בסתום חכמה יודיענו לאור יוציא תעלומה. והנה הרב ז"ל מברטנורה. מקבלת רבותינו שקדמוהו כתב עיקר כתובה. (לכלת משה משנה התורה הזאת מאורסה לקהלת יעקב. היא הכלה הכלולה שצריך לתקנה בקשוטיה. ככלה תעדה כליה אשה עדיה וכלה קישוריה. בתולות אחריה. רעותיה הנה הברייתות והתוספתות ושמועות שבתלמוד מובאות לה לשמשה בנות מלכים ביקרותיה) והתוספת מרובה. על כן נתעורר הגאון בתי"ט ז"ל. אסף וקיבץ ולקט כל פירות נדוניא דהנעלת ליה נכסי צאן ברזל מאת אילי הארץ לקח. מאדירי הרואים בשושנים מבושמים שמן מרוקח. ואוסיף לה מדיליה וכתב לה תוספת. מתוק מצוף דבש ונופת. ואם המה הגבורים אשר מעולם אנשי השם ואנשי מופת. עדיין מעולם לא יצאה הכלה באפריון מבושמת כל צרכה מתחת ידיהם. לקשטה בכל תכשיטין שבפנים ושבחוץ. כי היה להם דבר המלך נחוץ. ולא עליהם המלאכה לגמור. שדבר זה אין גמרו בידי אדם כי ארוכה מארץ מדה ורחבה מני ים ע"י הנביאים כתוב לאמר. וכבר הסכימה החכמה האלהית למען לא יתפארו עליה כל חכמי קדם. כי באו עד קצה ולתכליתה השיגה ידם. שזה א"א ומחק הנמנע הרחק מאד מאדם הנרדם. ואף בחכמי אדום וישמעאל המתייגעים בטבעיות ולמודיות הרבה יותר נתגלה לאחרונים. אשר מלפנים לא ידעום ולא שערום הקדמונים. עם קדימתם בזמן ובמעלה כי לעולם יש מקום להתגדר המאוחר לאשר קדם. (בדברים המבוארים בשכל אנושי ומידי דתלי בסברא) וזה לא מחכמה נוספה ושכל יותר חזק למתאחרים שהפך זה נגלה. אבל לקלות ההצעות הראשונות והיסודות הנמצאים אצלינו בשכבר טרחו בהם הקודמים בכל לבבם ובכל מאודם. ולא הספיק להם הזמן שבו כל חפץ נשלם פרש רשת לרגלם ולכדם. לכן בדרך הטבע בכל תושיה מחקרית יתגלע יד הזמן וכל חכמה ומדע באורך הימים יתרחבו נקבי שכיות חמדתה. לפי רוב השנים תרבה מקנתה. לרוב ההבחנה בדברי ידועיהם ולא מתה החכמה עמהם. כי לא ניתנה הארץ להם לבדם. לדון ביחידי ע"פ גזירתם של מחברי ספרים להיות כל איש שורר בבית חבורו ודתיהם שונות בלי הסכמת רוב החכמים היודעים את דבר המשפט בין ריב לריב ובין דם לדם. (וה"ט דקיי"ל הלכה כבתראי מאביי ורבא ואילך שנסתמו צנורות החכמה. ודבר ה' יקר לא בשמים היא האר"ש ניתנה לבני אדם ללמדם מלחמה. להביא איש טרף לביתו בעמל ועבודה רבה ואי לא לאי לא אכיל ולא יטעם כל מאומה). מעתה אל יפטור אדם עצמו בטענה מוטעת. להקל מעליו הטורח להתפתות בעצת היצר המדיח למשוך עון בהבל"י השוא כאילו אתה חוטא נפשך להרהר אחר דברי הקודמים (הבאים אחר חתימת חזון התלמוד) כאוכל מעץ הדעת. ומי מפתאים אשר לא ישמע אליו לדבר הזה להשליך מעליו משא החקירה והדרישה אשר העמיסהו והכבידו עליו המסית והנפתים קוראי"ם ושונים הולכים לתומם לא ידעו במה יכשלו ואם הרעה אליהם נוגעת. ולנבון נקל להכיר בזיוף הטענה אל יאמן בשוא נתעה ויידע כי בנפשו הוא להבין האלהים נתנה בו. לדעת בין טוב לרע ובין אמת להפכו חכמת אלהים בקרבו. כי רוח היא באנוש מאל אחד בראנו. אב אחד לכולנו. ולב מבין עשה בקרבנו. לא נתכוין בו להיות לב אבן משולל השכל אשר היא צורתו צלם אלהים ודמות תבניתו. להשכיל באמתו ודברי תורתו. זאת ישיב אל לבו אם לא עלי המלאכה לגמור גם אינני רשאי ליבטל הימנה. בל ימנענה כסות ועונה. לבקרים יפקדנה לרגעים ישקנה. להצמיחה ולהולידה לעטרה ולהדרה. להספיק צרכיה לעבדה ולשמרה. לשמור את דרך עץ החיים הנצחיים. להוציא לחם מן הארץ ודגן שמים. הוא הלחם אשר נתן ה' ליושבים לפני ה' לאכול לשבעה. לחם הנבלע באיברים שאינו מוציא סובין אפילו קימעא. אשר אכל איש תם דבר שנצטער עליו אותו צדיק אבינו זקן כשביקש לאכול לא כיון כ"א על לחם רוחני מזון הנפש שהוא באמת הלחם לאכול. שלא היה רעב ללחם החמרי המתהפך בבטן המלאה קיא צואה והיה לעיכול"י וכך היה אומר ובגד ללבוש התעלה על דעתך שהבגד איננו ללבוש. הא אין לך לומר אלא שכיון למלבוש הידוע חלוקא דרבנן שאין בו אימרא. כתנות אור בתי הנפש המחלצות והמעטפות בגדי הארגמן ותכלת עמרא. טלית של בנאים. להוציא בגד עדים ובגד בוגדים בגדים הצואים. הנה לזאת קראתי שם חבורי זה **לחם שמים**. שיורד מן השמים להמטיר על אר"ש לא איש אכן כנמלים אשר יכינו בקיץ לחמם לחם יומים. שאדם אוכל מפירותיו בעוה"ז והקרן קיימת לעולם הבא. שמור למועד וצבא. כל ימי צבאי אייחל בגלות החל. לסולח ומוחל. ירצה פעלי. יראה עניי ועמלי. ואל יפן למעללי אם חטאתי אללי לי. במה אכף לה' לכפר עון עלומי. כי הבל ימי. הירצה ה' באלפי אילים בעגלים בני שנה. ותור ובן יונה. האקדמנו בקטורת ולבונה. אם לא על שכמי אשא ואקריב לחמי תודה שהביאני אל בית אמי. ובשבתי וקומי. ולילי ויומי אשלם תודות לנותן לחמי. הרועה אותי מעודי והוא ית' יהא עמי. ועם פי בנאומי. לברד טעמי. לזכות את הרבים עמי ולאומי. ולא למען ספר שמי. הוחל לקרוא בשם זה ספרי הלזה. במתכוין בעצם וראשונה. עם שנרמז בו במקרה בלי כוונה. בר"ת (לחם שמים) **ח**יבור **ל**משנה **ש**חיבר **מ**הר"ר **י**עקב **מ**אלטונה. גם נכלל בו שם המקום בית לחם אשר בהגר המדינה. חובר בו חלק מסוים ממנו וקצת מציאותו שם קנה. (ובהיותי עומד לשרת בק"ק עמדין יע"א השלמתי בס"ד חלק זה הראשון במהדורא תנינא). ומעיקרי הוראותיו עוד באשר הוא כמו הלחם שנעשה אחר כמה יגיעות זריעה קצירה וברירה והרקדה ואפייה אחר הטחינה. ככה נברר ונטחן עד אשר דק ונאפה מאפה תנור השכל ובמרחשת הבחינה. עד שיצא גלוסקא יפיפיה סעדתא דלבא וראוי לברך עליו ברכת מזונא. בריך רחמנא מריה דהאי פתא דיהיב כי הך ריפתא לעניא ומסכנא. (ואל יהי פתי קל בעיניך כי לחם עצלות לא אכלתי כ"א בזעת אפי ויגיע כפי. גם תדע נאמנה. שקלקלה לפעמים תקנה. וכמשל הקדמוני אין דבר רע שאין יוצא ממנו טוב ככה ראיתי אני כי חסרוני וקוצר הבנתי ומיעוט ידיעתי. הן הנה היו סבה אל שלא הייתי עד ממהר לקבל בשכלי כל אשר אמצא כתוב למחברים אחרונים להאמין בהם בלי בחינת והבנת הלב ולחזור עליו כמה פעמים טרם אחליטהו למאמר צודק מכל צד נקי מכל שגיאה. עם היותו דבר פשוט מאד אצל בני גילי ולגדולים ממני. לא יכולתי לפטור עצמי ורעיוני מהעביר עליו עיוני. להיות לחולשת השגתי כל דבר קטן גדול הוא אלי וגבשושית קטנה גדולה כהר אצלי. ולא ערב לנפשי מה שלא בחנתיו ונסיתיו בחדרי לבבי כי יראתי מאד ממקרי ההטעאה הנופלים בהקש ניצוחי כי רבים המה. וכמה פעמים בא לידי כזה כי מה שחשבתיו לפום ריהטא לדבר פשוט היותו מאמר גוזר ומופת חותך ומושכל ראשון. אחר שנסתכלתי בו יפה ראיתי והנה הוא מרמה ומשגה רחוק ממרכז האמת. וזה סבת מה שתראה לגדולי המחברים שנפלו ברשת השגיאה ואל תבהל על זה לבך יהגה אימה איה שוקל וסופר מוצל מטעות ומה יעשו קטני ארץ. כי גדולתם גרמה להם כמ"ש רז"ל לפום חורפה שבישתא. או מעקת הזמן כי אין כל העתים שוות לטובה ולא בכל שעה הלב פנוי לירד לעומק העיון ושמעתא בעיא צילותא. ותהי כשגגה שיוצא מלפני השליט בחפזו ולפום ריהטא). ומשיתופי לחם ענין מלחמה לחם שערים מדהרות (לחם) אבירים ללחום את מושל מלחמת מצוה להחזיק במחלוקת שהיא לשם שמים לישא וליתן באמונה. ומצירופיו מלח שאינו חסר מלח ותבלין בשמים ראש מור ולבונה. וחמל מחל כי הוא יחמול עלי ללמוד זכות לפני קוני ימחול לעוני יסלח נא ולא אקח בשנה. ואקח את ספר המקנה. מקנה קניני רב מניני ובניני. ואזמין בו הקרואים אל הלחם ואעש להם כרה. אשר כרי"תי וקריתי לי עליית קיר קטנה. כי על כן באתי בצל קורתי להרויח לי מצרתי. למען היות לי תחנה. להעביר זדוני להניח לי מעצבי ומיגוני. להשביע נפש נענה. ובכן אשא כפי אל אל בשמים אשר לו נאוה תהלה. הוא אלהי חסדי יקדמני יאיר עיני ויסיר מתחת ידי המכשלה. ומענה לשון ממנו אשאלה. לבוא אל הביאור להשיב אמרים אמת בדעת צלולה. ה' צבאות עמנו משגב לנו אלהי יעקב סלה.
 
 
 
@@ -17030,8 +17166,8 @@ Version (He): Thessalonikē, 1563 (Segments: 811, License: unknown)
 [https://torahapp.org/share/book/Pirkei%20Moshe%20on%20Avot/s/Introduction/r/1](https://torahapp.org/share/book/Pirkei%20Moshe%20on%20Avot/s/Introduction/r/1)
 
 
-**הקדמה****
-לפרקי אבות ונקרא פרקי משה** 
+**הקדמה** 
+**לפרקי אבות ונקרא פרקי משה** 
 כאשר הייתי בימי חרפי אני הדל באלפי משה בכה"ר ברוך אלמושנינו זלה"ה. ברוב שרעפי בקרבי ראיתי ונתון אל לבי לחבר ביאור קצר יכשר בעיני פני אלקי' ואדם על המשניות אשר במסכת אבות מיוחדות מיוסדות על סודות תורתנו החמודות נכבדות מדובר בם לאלפים ולרבבות בחקירות יקרות וידיעות נשגבות סביבות אהלי מעגלי שבילי דעותם, דברי חכמים וחידותם, תזל כטל אמרתם ומשנתם שלמה, בעז ותעצומות תעלומות חכמה. אז אמרתי הנה באתי בקצה הערמה, אני הגבר תולעת ורמה, עפר מן האדמה, אדם להבל דמה. ואספתי בעומרי מאמרי השלמים, רשומים בכתב אמת ואמונה המשנה הראשונה שבכל פרק ופרק מהם. והיה ביאורי בהם למשמרת, בספר "תורת משה" בפרשת השבת, אשר בו היתה המשנה נזכרת בין פסח לעצרת.
 
 
@@ -23876,7 +24012,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/s/Introduction/r/1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/s/Introduction/r/1)
 
 
-**אמר**שמואל בן לאדוני אבי איש חיל רב פעלים נודע בשערים שמו כמוהר"ר יצחק די אוזידה זלה"ה. כל ימי גדלתי בין החכמים ואהיה אמון על זרועות תופשי התורה ויושב בשולי מעילי מעלתם בעיר הגדולה והמהוללה ארץ קדושה עיר צפת תוב"ב עיר גדולה של חכמים ושל סופרים וחסד ה' מעולם היתה עלי יד ה' הביאני המלך חדריו אבואה למשכנותיו משכנות לאביר יעקב במקהלות בתוך עמי אחי ורעי וחברים מקשיבים לקולי מדי שבת בשבתו ואתנה את לבי לדרוש ולתור תמיד תעודת חמדת עדת אבירים דברי חז"ל הקדושים אשר בארץ המה אשר דברו במסכת אבות להיות כל דבריהם מיוסדים על אדני פז היראה והתשובה להדריך את האדם בדרך חיים תוכחות מוסר ולהורות איזו היא דרך ישרה שיבור לו האדם מחשבה טובה הקב"ה מצרפה למעשה והאלהים אנה לידי אמרי דברי חקרי לב רבים ונכבדים אחרונים וקדמונים חדשים גם ישנים הנחמדים מזהב ומפז רב ומתוקים מדבש ונופת צופים כאשר יראה הרואה אשר עין לא ראתה עד היום הזה הפירושים ההמה כי סתומים וחתומים היו עד עתה הלא המה הרב רבינו יונה ז"ל. והרב רבינו מאיר הלוי ז"ל מטוליטולה בן הרב רבינו טודרוס הלוי ז"ל ורשב"ם ז"ל. והרב ר' מנחם לבית מאיר ז"ל. והריטב"א ז"ל וי"א שהוא מתלמידי הריטב"א ז"ל. והרב רבי אפרים ז"ל וי"א שהוא פירוש רשב"ם ז"ל. והרב מתתיה היצהרי ז"ל. והרב רבי שמואל ן' סיד ז"ל. והרב ר' יוסף ן' נחמיאש ז"ל. והרב ר' ברוך ן' מלך ז"ל. והרב ר' משה אלשקאר ז"ל. והחסיד הרב ר' יוסף ן' שושן ז"ל. והרב ר' שם טוב ז"ל. והרב ר' יצחק קארו ז"ל:
+**אמר** שמואל בן לאדוני אבי איש חיל רב פעלים נודע בשערים שמו כמוהר"ר יצחק די אוזידה זלה"ה. כל ימי גדלתי בין החכמים ואהיה אמון על זרועות תופשי התורה ויושב בשולי מעילי מעלתם בעיר הגדולה והמהוללה ארץ קדושה עיר צפת תוב"ב עיר גדולה של חכמים ושל סופרים וחסד ה' מעולם היתה עלי יד ה' הביאני המלך חדריו אבואה למשכנותיו משכנות לאביר יעקב במקהלות בתוך עמי אחי ורעי וחברים מקשיבים לקולי מדי שבת בשבתו ואתנה את לבי לדרוש ולתור תמיד תעודת חמדת עדת אבירים דברי חז"ל הקדושים אשר בארץ המה אשר דברו במסכת אבות להיות כל דבריהם מיוסדים על אדני פז היראה והתשובה להדריך את האדם בדרך חיים תוכחות מוסר ולהורות איזו היא דרך ישרה שיבור לו האדם מחשבה טובה הקב"ה מצרפה למעשה והאלהים אנה לידי אמרי דברי חקרי לב רבים ונכבדים אחרונים וקדמונים חדשים גם ישנים הנחמדים מזהב ומפז רב ומתוקים מדבש ונופת צופים כאשר יראה הרואה אשר עין לא ראתה עד היום הזה הפירושים ההמה כי סתומים וחתומים היו עד עתה הלא המה הרב רבינו יונה ז"ל. והרב רבינו מאיר הלוי ז"ל מטוליטולה בן הרב רבינו טודרוס הלוי ז"ל ורשב"ם ז"ל. והרב ר' מנחם לבית מאיר ז"ל. והריטב"א ז"ל וי"א שהוא מתלמידי הריטב"א ז"ל. והרב רבי אפרים ז"ל וי"א שהוא פירוש רשב"ם ז"ל. והרב מתתיה היצהרי ז"ל. והרב רבי שמואל ן' סיד ז"ל. והרב ר' יוסף ן' נחמיאש ז"ל. והרב ר' ברוך ן' מלך ז"ל. והרב ר' משה אלשקאר ז"ל. והחסיד הרב ר' יוסף ן' שושן ז"ל. והרב ר' שם טוב ז"ל. והרב ר' יצחק קארו ז"ל:
 
 
 ###### Midrash Shmuel on Avot, Introduction 2
@@ -23884,7 +24020,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/s/Introduction/r/2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/s/Introduction/r/2)
 
 
-**גרסה**נפשי לתאבה לקרבה אל המלאכה להבין ולהשכיל אשר תעלה מצודתי תפושתי לקיחתי אעשה גם אנכי לביתי ואמרתי אני בלבי אענה אף אני חלקי גרמא דנפל בחולקי יום ליום אביע אומר ולילה ללילה אחוה דעת דברתי ועשיתי ויהיו הדברים האלה תמיד על לוח לבי צפונים טמונים בתוך אהלי ומעולם לא הרימותי ידי מעטי שבטי ומשענתי מלכתוב על הספר בדיו כל דבור ודבור ככל היוצא מפי עד כי ברוב הימים מצאתי און לי וימצא כתוב אצלי פירוש כל דברי המסכתא הזאת מכל מיני מגדים מינים ממינים שונים מאירים ומזהירים כזוהר הרקיע ראיתי וישמח לבי ויורני ויאמר לי הטוב לך כי תמאס יגיע כפיך שימהו כחותם על לבך הלא בספרתך פן תשכח את הדברים אשר ראו עיניך אז אמרתי בלבי טוב לי להיות מעיר לעזור ולהועיל לאנשים אשר כגילי להיות המסכתא הזאת אילת אהבים ויעלת חן להחזיק ידי האדם בעבודת בוראו וליראה את השם הנכבד והנורא אשר לא ימד ולא יספר צבי עדיה מה טובה ומה יפיה כי כל פריה קדש הלולים באר מים חיים וזאת התורה לבב אנוש תסעד לעד לא ימעד אשוריו מן הדרך הישרה כי דרכיה דרכי נועם וכל נתיבותיה שלום ועל כן קמתי ואתעורר לחבר החיבור הזה. ואחשבה לדעת כי טוב ללקט גם בין עומרי ספרי הדפוס הנמצאים ביד בני האדם כי רבים המה המפרשים אשר הודפסו עד עתה לפרש המסכתא הזאת הלא המה רש"י ז"ל והרמב"ם ז"ל ורבינו עובדיה ז"ל והרב ר' יצחק אברבנאל ז"ל והחסיד הרב ר' יוסף יעבץ ז"ל והרב ר' משה אלמושנינו ז"ל והרב ר' שלמה הלוי יצ"ו והרב ר' יהודה לירמא ז"ל. ואמרתי אלקטה נא בעמרים את אשר יכשר בעיני מפירושי המפרשים ז"ל חדשים גם ישנים ואהיה בורר אוכל הטוב טוב שיראה מנופה בי"ג נפה כדי שיהיה החבור הזה מתוק לנפש מרפא לעצם וכל אדם ימצא בו מרגוע לנפשו, לבד פי' רש"י ז"ל ראיתי ונתון אל לבי לכתוב אותו בשלמות אות באות להיות אדון ושר המפרשים כולם ז"ל המאור הגדול אשר האיר עיני בני הגולה בפירושו ידו בכל במקרא במשנה בגמרא הוא המורה לנו את הדרך נלך בה ויהיו דברי המפרשים החדשים כתורי זהב עם נקודות הכסף עם דברי המפרשים הידועים והנמצאים ויהיה הכל דבר דבור על אפניו. וקראתי את שם הספר הזה מדרש שמואל ביען כי עיני ולבי תמיד היו להיות זוכה ומזכה ודורש טוב לעמי בדברי הקדושים האלה לדעת חכמה ומוסר ללמוד וללמד מעגלי צדק וארחות חיים וגם כי ממנו נקח תמיד לדרוש ולעבוד את ה' ולעשות הישר בעיניו. ובכן אשא עיני אל ה' אלהי יעזרני על דבר כבוד שמו ויזכני להיות ממצדיקי הרבים עולם ועד. עזרי מעם ה' עושה שמים וארץ. ברוך ה' לעולם אמן ואמן:
+**גרסה** נפשי לתאבה לקרבה אל המלאכה להבין ולהשכיל אשר תעלה מצודתי תפושתי לקיחתי אעשה גם אנכי לביתי ואמרתי אני בלבי אענה אף אני חלקי גרמא דנפל בחולקי יום ליום אביע אומר ולילה ללילה אחוה דעת דברתי ועשיתי ויהיו הדברים האלה תמיד על לוח לבי צפונים טמונים בתוך אהלי ומעולם לא הרימותי ידי מעטי שבטי ומשענתי מלכתוב על הספר בדיו כל דבור ודבור ככל היוצא מפי עד כי ברוב הימים מצאתי און לי וימצא כתוב אצלי פירוש כל דברי המסכתא הזאת מכל מיני מגדים מינים ממינים שונים מאירים ומזהירים כזוהר הרקיע ראיתי וישמח לבי ויורני ויאמר לי הטוב לך כי תמאס יגיע כפיך שימהו כחותם על לבך הלא בספרתך פן תשכח את הדברים אשר ראו עיניך אז אמרתי בלבי טוב לי להיות מעיר לעזור ולהועיל לאנשים אשר כגילי להיות המסכתא הזאת אילת אהבים ויעלת חן להחזיק ידי האדם בעבודת בוראו וליראה את השם הנכבד והנורא אשר לא ימד ולא יספר צבי עדיה מה טובה ומה יפיה כי כל פריה קדש הלולים באר מים חיים וזאת התורה לבב אנוש תסעד לעד לא ימעד אשוריו מן הדרך הישרה כי דרכיה דרכי נועם וכל נתיבותיה שלום ועל כן קמתי ואתעורר לחבר החיבור הזה. ואחשבה לדעת כי טוב ללקט גם בין עומרי ספרי הדפוס הנמצאים ביד בני האדם כי רבים המה המפרשים אשר הודפסו עד עתה לפרש המסכתא הזאת הלא המה רש"י ז"ל והרמב"ם ז"ל ורבינו עובדיה ז"ל והרב ר' יצחק אברבנאל ז"ל והחסיד הרב ר' יוסף יעבץ ז"ל והרב ר' משה אלמושנינו ז"ל והרב ר' שלמה הלוי יצ"ו והרב ר' יהודה לירמא ז"ל. ואמרתי אלקטה נא בעמרים את אשר יכשר בעיני מפירושי המפרשים ז"ל חדשים גם ישנים ואהיה בורר אוכל הטוב טוב שיראה מנופה בי"ג נפה כדי שיהיה החבור הזה מתוק לנפש מרפא לעצם וכל אדם ימצא בו מרגוע לנפשו, לבד פי' רש"י ז"ל ראיתי ונתון אל לבי לכתוב אותו בשלמות אות באות להיות אדון ושר המפרשים כולם ז"ל המאור הגדול אשר האיר עיני בני הגולה בפירושו ידו בכל במקרא במשנה בגמרא הוא המורה לנו את הדרך נלך בה ויהיו דברי המפרשים החדשים כתורי זהב עם נקודות הכסף עם דברי המפרשים הידועים והנמצאים ויהיה הכל דבר דבור על אפניו. וקראתי את שם הספר הזה מדרש שמואל ביען כי עיני ולבי תמיד היו להיות זוכה ומזכה ודורש טוב לעמי בדברי הקדושים האלה לדעת חכמה ומוסר ללמוד וללמד מעגלי צדק וארחות חיים וגם כי ממנו נקח תמיד לדרוש ולעבוד את ה' ולעשות הישר בעיניו. ובכן אשא עיני אל ה' אלהי יעזרני על דבר כבוד שמו ויזכני להיות ממצדיקי הרבים עולם ועד. עזרי מעם ה' עושה שמים וארץ. ברוך ה' לעולם אמן ואמן:
 
 
 ###### Midrash Shmuel on Avot, Introduction 3
@@ -23892,7 +24028,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/s/Introduction/r/3](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/s/Introduction/r/3)
 
 
-**אמר**המחבר ראשונה ראוי ליתן טעם למה שנהגו לקרות מסכתא זו בין פסח לעצרת ומצאתי כתוב בזה וז"ל למה נהגו בכל המקומות לקרותה בימים שמחג המצות ועד עצרת פרק בכל שבת מטעם לפי שמכאן מתחיל הזמן להתחמם ומתעוררים התאוות הגופניות ויצר הרע מתחיל להשתרר ולהתגבר ומסכתא זו מלאה תוכחות ומעוררת האדם לרדוף אחר כל מדה טובה ומגברת יצר הטוב על יצר הרע לכן תקנו ללמדה בימים האלו ומשלי גם כן לזאת הסבה עכ"ל. ועוד מצאתי כתוב לפי שבעצרת ניתנה התורה והלומד תורה צריך לדעת קודם דרך למודה ואיך יתנהג בה אחר למודה לכן תקנו ללמדה קודם עצרת כדי שיהיה לב כל אחד מישראל מוכן לקבל התורה בלב שלם ולהתנהג בה כדת וכשורה עכ"ל. כענין ראשית חכמה יראת ה' כי לעולם יש התחדשות קצת מן המציאות הראשון, ואנו מונים בימים הללו ספירת העומר שהיא דוגמת ספירת ימי נדה ובעצרת נפסקה הזוהמא ואנו מוכנים לקבל התורה ועיקר הטהרה הוא היראה כענין יראת ה' היא אוצרו וכענין כל שיראת חטאו קודמת לחכמתו. ואני אומר כי בהיות הימים הללו ימי דין כי באלו הימים מתו תלמידי ר"ע מורה היות זמן שמדת הדין מתוחה בעולם ולכן כל אדם ירא וחרד ויכנסו דברי המורים והתוכחות הללו בלבו ואף גם זאת כי האדם נכנע קצת באלו הימים שנוהג בהם מנהג אבלות שנהגו העולם שלא להסתפר באלו הימים וגם שלא לישא אשה ובהיות לב האדם נכנע קצת ישמע ויתנהג על   פי מדות הללו שנשנו בזו המסכתא בימים הללו יותר מכל ימות השנה והלואי בהכנת הזמן יכנע מעט מזער לבבו הערל שהרי דהע"ה אף אם הכניעו לא הגיע למדרגת ומצאת את לבבו וגו' ואמרו ז"ל לבו לא נאמר אלא לבבו להודיע כי אפילו יצרו הרע היה נאמן לפניו. אמנם דהע"ה אמר נחלתי עדותיך וגו' כלומר עדותי הם לי לנחלה לעולם מפני כי ששון לבי המה הלא הוא הלב האחד שהוא היצר הטוב. אמנם הלב האחר שהוא היצר הרע הטיתי אותו על כרחו שלא בטובתו לעשות חקיך וז"ש נטיתי לבי וגו' ועם כל עוצם השתדלותי להטותו לחקיך לא הועיל לי שיהיה רץ לפני לדבר מצוה רק לעולם נשאר לאחור ולא לפנים וז"ש לעולם עקב מלשון ואתה תשופנו עקב:
+**אמר** המחבר ראשונה ראוי ליתן טעם למה שנהגו לקרות מסכתא זו בין פסח לעצרת ומצאתי כתוב בזה וז"ל למה נהגו בכל המקומות לקרותה בימים שמחג המצות ועד עצרת פרק בכל שבת מטעם לפי שמכאן מתחיל הזמן להתחמם ומתעוררים התאוות הגופניות ויצר הרע מתחיל להשתרר ולהתגבר ומסכתא זו מלאה תוכחות ומעוררת האדם לרדוף אחר כל מדה טובה ומגברת יצר הטוב על יצר הרע לכן תקנו ללמדה בימים האלו ומשלי גם כן לזאת הסבה עכ"ל. ועוד מצאתי כתוב לפי שבעצרת ניתנה התורה והלומד תורה צריך לדעת קודם דרך למודה ואיך יתנהג בה אחר למודה לכן תקנו ללמדה קודם עצרת כדי שיהיה לב כל אחד מישראל מוכן לקבל התורה בלב שלם ולהתנהג בה כדת וכשורה עכ"ל. כענין ראשית חכמה יראת ה' כי לעולם יש התחדשות קצת מן המציאות הראשון, ואנו מונים בימים הללו ספירת העומר שהיא דוגמת ספירת ימי נדה ובעצרת נפסקה הזוהמא ואנו מוכנים לקבל התורה ועיקר הטהרה הוא היראה כענין יראת ה' היא אוצרו וכענין כל שיראת חטאו קודמת לחכמתו. ואני אומר כי בהיות הימים הללו ימי דין כי באלו הימים מתו תלמידי ר"ע מורה היות זמן שמדת הדין מתוחה בעולם ולכן כל אדם ירא וחרד ויכנסו דברי המורים והתוכחות הללו בלבו ואף גם זאת כי האדם נכנע קצת באלו הימים שנוהג בהם מנהג אבלות שנהגו העולם שלא להסתפר באלו הימים וגם שלא לישא אשה ובהיות לב האדם נכנע קצת ישמע ויתנהג על   פי מדות הללו שנשנו בזו המסכתא בימים הללו יותר מכל ימות השנה והלואי בהכנת הזמן יכנע מעט מזער לבבו הערל שהרי דהע"ה אף אם הכניעו לא הגיע למדרגת ומצאת את לבבו וגו' ואמרו ז"ל לבו לא נאמר אלא לבבו להודיע כי אפילו יצרו הרע היה נאמן לפניו. אמנם דהע"ה אמר נחלתי עדותיך וגו' כלומר עדותי הם לי לנחלה לעולם מפני כי ששון לבי המה הלא הוא הלב האחד שהוא היצר הטוב. אמנם הלב האחר שהוא היצר הרע הטיתי אותו על כרחו שלא בטובתו לעשות חקיך וז"ש נטיתי לבי וגו' ועם כל עוצם השתדלותי להטותו לחקיך לא הועיל לי שיהיה רץ לפני לדבר מצוה רק לעולם נשאר לאחור ולא לפנים וז"ש לעולם עקב מלשון ואתה תשופנו עקב:
 
 
 ###### Midrash Shmuel on Avot, Introduction 4
@@ -23900,7 +24036,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/s/Introduction/r/4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/s/Introduction/r/4)
 
 
-**ואפשר**עוד כי בהיות בזמן הזה תגבורת הדם וכל בני אדם נוהגים להקיז דם ומתרפאים בימים הללו משום דימי הקיץ הם יותר מעותדים לחלאים והנה מנהג זה ראוי למתנהגים על פי טבע העולם אבל עם בני ישראל שהם מתנהגים על פי התורה אינם מתרפאים רפואת הגוף אלא רפואת הנפש ובזה תעלה ארוכה ומרפא גם אל הגוף כענין כל המחלה אשר שמתי מצרים לא אשים עליך אם שמוע תשמע לקול ה' ולכן קורין מסכתא זו באלו הימים שכלה מוסרים ומדות טובות לשמור ולעשות וזה יהיה רפאות לגופם ושקוי לעצמותם. וכן מצינו שהתשובה היא רפואה גם אל הגוף וכמש"ה בטהרת המצורע ויצא הכהן אל מחוץ למחנה כי לפי דרך הטבע הצרעת באהלו משום שגברה עליו השחורה והיה צריך אליו לשמח עצמו ולטייל כדי להסיר מעליו אנחתו להתרפא מצרעתו ועכשיו בהיותו בדד מחוץ למחנה הוא עצב ונאנח ויגרום להגביר עליו השחורה. ולכן אמר שיצא הכהן אל מחוץ למחנה שלפי הטבע הוא רע להגביר עליו חליו משם יראה הכהן ויכיר כי הכל תלוי בתשובת הצרוע וז"ש וראה הכהן והנה נרפא נגע הצרעת מן הצרוע כלומר כי לא היה לו רפואה בדרך טבע ע"י רופא אלא מן הצרוע עצמו נרפא הנגע שהצרוע עצמו רפא את עצמו במה ששב ונכנע לפני אלהיו והיה ראוי שיאמר והנה נרפא הצרוע מנגע הצרעת והמפרשים כתבו שהפסוק הפוך ובמה שאמרתי נתיישב. ועוד אפשר שכוון בזה למ"ש חז"ל כי כשהאדם שב בתשובה זדונות נעשות לו כזכיות וז"ש והנה נרפא נגע הצרעת כלומר הנגע עצמו שהיא העבירה והזדון נהפך לרפואה ולזכות וכל זה בסבת הצרוע ששב בתשובה. ועוד אפשר לומר כי בהיות שבימים האלה נודע בעולם אם השנה היא מבורכת או לא כי הוא קרוב לזמן הקציר וכבר כל אדם יודע אם יהיה לו תבואה רבה או מועטת וכן כל שאר הפירות התאנה חנטה פגיה והגפנים סמדר הנצו הרמונים והזית הוציא פרח וכן כל השאר ולכן אם תהיה השנה מבורכת יש לו להודות לה' כי טוב ושלא לכפות בטובתו יתברך וגם אם אין השנה מבורכת יכנע לבבו וישוב אל אלהיו וירחמהו:
+**ואפשר** עוד כי בהיות בזמן הזה תגבורת הדם וכל בני אדם נוהגים להקיז דם ומתרפאים בימים הללו משום דימי הקיץ הם יותר מעותדים לחלאים והנה מנהג זה ראוי למתנהגים על פי טבע העולם אבל עם בני ישראל שהם מתנהגים על פי התורה אינם מתרפאים רפואת הגוף אלא רפואת הנפש ובזה תעלה ארוכה ומרפא גם אל הגוף כענין כל המחלה אשר שמתי מצרים לא אשים עליך אם שמוע תשמע לקול ה' ולכן קורין מסכתא זו באלו הימים שכלה מוסרים ומדות טובות לשמור ולעשות וזה יהיה רפאות לגופם ושקוי לעצמותם. וכן מצינו שהתשובה היא רפואה גם אל הגוף וכמש"ה בטהרת המצורע ויצא הכהן אל מחוץ למחנה כי לפי דרך הטבע הצרעת באהלו משום שגברה עליו השחורה והיה צריך אליו לשמח עצמו ולטייל כדי להסיר מעליו אנחתו להתרפא מצרעתו ועכשיו בהיותו בדד מחוץ למחנה הוא עצב ונאנח ויגרום להגביר עליו השחורה. ולכן אמר שיצא הכהן אל מחוץ למחנה שלפי הטבע הוא רע להגביר עליו חליו משם יראה הכהן ויכיר כי הכל תלוי בתשובת הצרוע וז"ש וראה הכהן והנה נרפא נגע הצרעת מן הצרוע כלומר כי לא היה לו רפואה בדרך טבע ע"י רופא אלא מן הצרוע עצמו נרפא הנגע שהצרוע עצמו רפא את עצמו במה ששב ונכנע לפני אלהיו והיה ראוי שיאמר והנה נרפא הצרוע מנגע הצרעת והמפרשים כתבו שהפסוק הפוך ובמה שאמרתי נתיישב. ועוד אפשר שכוון בזה למ"ש חז"ל כי כשהאדם שב בתשובה זדונות נעשות לו כזכיות וז"ש והנה נרפא נגע הצרעת כלומר הנגע עצמו שהיא העבירה והזדון נהפך לרפואה ולזכות וכל זה בסבת הצרוע ששב בתשובה. ועוד אפשר לומר כי בהיות שבימים האלה נודע בעולם אם השנה היא מבורכת או לא כי הוא קרוב לזמן הקציר וכבר כל אדם יודע אם יהיה לו תבואה רבה או מועטת וכן כל שאר הפירות התאנה חנטה פגיה והגפנים סמדר הנצו הרמונים והזית הוציא פרח וכן כל השאר ולכן אם תהיה השנה מבורכת יש לו להודות לה' כי טוב ושלא לכפות בטובתו יתברך וגם אם אין השנה מבורכת יכנע לבבו וישוב אל אלהיו וירחמהו:
 
 
 ###### Midrash Shmuel on Avot, Introduction 5
@@ -23908,7 +24044,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/s/Introduction/r/5](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/s/Introduction/r/5)
 
 
-**ועוד**ראוי ליתן טעם למה שנהגו להקדים משנת כל ישראל בתחלת המסכתא הזאת והנה הרב רבי משה אלמושנינו ז"ל כתב בזה וז"ל למה תקנו ונהגו להקדים משנת כל ישראל וכו' בתחלת המסכתא הזאת ולא עוד אלא שנהגו לאמרה בתחלת כל פרק ופרק מהם מדי שבת בשבתו. אמנם להתיר הספק הזה נקדים הקדמה והיא כי לכל פעולה שיפעל האדם ראוי להקדים אליה התכלית המתכוין בה אשר היא תחלת תכלית המחשבה וזולת זה הוא פועל בטל מלבד זה אם ירצה האדם להנהיג לחבירו בדרך אחר אם לא יודיעהו תחלה תכלית הדרך ההוא לא ילך בה בשמחה ובטוב לבב רק בדאגה ובעצבון בהיותו בלתי מצייר תכלית פעולתו וצריך עוד לידע בתחלת הפעולה השלמה קלות השגתו כי כפי קלות השגת התכלית תגדיל שמחת הפועל אותה וכפי שיעור וגודל השמחה יהיה הזריזות והתנועה אליו על כן ראו מתקני קריאת המסכתא הזאת בזמן הנזכר להקדים התכלית וקלות השגתו בעשיית הפעולות השלמות וקיום המוסרים בכל פרק ופרק מהפרקים הנזכרים והוא השגת החיים הנצחיים והם חיי העוה"ב ואמר שכל איש אשר בשם ישראל יכונה לא תמנע ממנו השגת העוה"ב וזה שאמר כל ישראל יש להם חלק לעולם הבא כי ישראל הוא שם מורה על שלמות ויושר שכל האיש הישראלי, עד כאן לשונו:
+**ועוד** ראוי ליתן טעם למה שנהגו להקדים משנת כל ישראל בתחלת המסכתא הזאת והנה הרב רבי משה אלמושנינו ז"ל כתב בזה וז"ל למה תקנו ונהגו להקדים משנת כל ישראל וכו' בתחלת המסכתא הזאת ולא עוד אלא שנהגו לאמרה בתחלת כל פרק ופרק מהם מדי שבת בשבתו. אמנם להתיר הספק הזה נקדים הקדמה והיא כי לכל פעולה שיפעל האדם ראוי להקדים אליה התכלית המתכוין בה אשר היא תחלת תכלית המחשבה וזולת זה הוא פועל בטל מלבד זה אם ירצה האדם להנהיג לחבירו בדרך אחר אם לא יודיעהו תחלה תכלית הדרך ההוא לא ילך בה בשמחה ובטוב לבב רק בדאגה ובעצבון בהיותו בלתי מצייר תכלית פעולתו וצריך עוד לידע בתחלת הפעולה השלמה קלות השגתו כי כפי קלות השגת התכלית תגדיל שמחת הפועל אותה וכפי שיעור וגודל השמחה יהיה הזריזות והתנועה אליו על כן ראו מתקני קריאת המסכתא הזאת בזמן הנזכר להקדים התכלית וקלות השגתו בעשיית הפעולות השלמות וקיום המוסרים בכל פרק ופרק מהפרקים הנזכרים והוא השגת החיים הנצחיים והם חיי העוה"ב ואמר שכל איש אשר בשם ישראל יכונה לא תמנע ממנו השגת העוה"ב וזה שאמר כל ישראל יש להם חלק לעולם הבא כי ישראל הוא שם מורה על שלמות ויושר שכל האיש הישראלי, עד כאן לשונו:
 
 
 ###### Midrash Shmuel on Avot, Introduction 6
@@ -23916,7 +24052,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/s/Introduction/r/6](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/s/Introduction/r/6)
 
 
-**ועוד**אני אומר טעם אחר לזה כי בהיות שכל המוסרים הללו ניתנו למשה מסיני והאדם צריך לקיימם ואפשר שכשישמע האדם יכבד עליו עול כובד המשא ואולי יתיאש מן הרחמים בחשבו שלא יזכה לחיי העולם הבא עד שיקיים כל מילי דאבות ויראה בעיניו כי אפי' מעט מזעיר ממילי דאבות קשה לקיימם לאדם וכ"ש כולם ויתיאש לומר שאי אפשר לו לזכות לחיי העוה"ב לכן הקדימו הבבא הזאת ללמד דעת את העם שכל ישראל יש להם חלק לעולם הבא ואף אם לא יקיימו כל מילי דאבות שאי אפשר לכל ישראל שיקיימו את כלם ואעפ"כ יש להם חלק לעולם הבא. ובודאי לא פליגי תנאי דכל ישראל יש להם חלק לעולם הבא עם התנאים שנשנו במסכתא זו ומה שדברו במסכתא זו הוא להיישיר את האדם כדי שיהיה חסיד שהוא לפנים מן השורה. וכן דייקו רז"ל בדבריהם שאמרו מאן דבעי למהוי חסידא וכו' ולעולם אף מי שלא יקיים כולם יש להם חלק לעולם הבא:
+**ועוד** אני אומר טעם אחר לזה כי בהיות שכל המוסרים הללו ניתנו למשה מסיני והאדם צריך לקיימם ואפשר שכשישמע האדם יכבד עליו עול כובד המשא ואולי יתיאש מן הרחמים בחשבו שלא יזכה לחיי העולם הבא עד שיקיים כל מילי דאבות ויראה בעיניו כי אפי' מעט מזעיר ממילי דאבות קשה לקיימם לאדם וכ"ש כולם ויתיאש לומר שאי אפשר לו לזכות לחיי העוה"ב לכן הקדימו הבבא הזאת ללמד דעת את העם שכל ישראל יש להם חלק לעולם הבא ואף אם לא יקיימו כל מילי דאבות שאי אפשר לכל ישראל שיקיימו את כלם ואעפ"כ יש להם חלק לעולם הבא. ובודאי לא פליגי תנאי דכל ישראל יש להם חלק לעולם הבא עם התנאים שנשנו במסכתא זו ומה שדברו במסכתא זו הוא להיישיר את האדם כדי שיהיה חסיד שהוא לפנים מן השורה. וכן דייקו רז"ל בדבריהם שאמרו מאן דבעי למהוי חסידא וכו' ולעולם אף מי שלא יקיים כולם יש להם חלק לעולם הבא:
 
 
 ###### Midrash Shmuel on Avot, Introduction 7
@@ -23924,9 +24060,9 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/s/Introduction/r/7](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/s/Introduction/r/7)
 
 
-**כל ישראל וכו'.**לבא אל תכונת כוונת התנא בזה צריך לדקדק ראשונה שאם כוונתו לומר שכל איש ישראל אחד חכם ואחד רשע כולם כאחד יש להם חלק לעולם הבא. הנה הוא באמת עול גמור וכי משוא פנים יש בדבר לזכות כולם לחיי העולם הבא והיה כצדיק כרשע חלילה לו, וכבר נתעורר על זה הרב בעל העקידה ז"ל. ועוד כי ימשך מזה התרשלות לאדם לעבודת בוראו כיון שבלא טורח יהיה לו איזה חלק לעולם הבא. ועוד שהכתוב שמביא אומר הפך דקאמר ועמך כולם צדיקים משמע דוקא אם יהיו צדיקים מדלא קאמר כולם סתם. ועוד דסיפיה דקרא למה לי. ועוד שהיל"ל נצרי מטעי הכל לשון רבים או נצר מטעי בחיר"ק תחת העי"ן הכל לשון יחיד. וגם ראוי להתבונן בלשון רש"י ז"ל שכתב בפי' הבבא הזאת וז"ל דמעיקרא איירי בארבע מיתות ומפרש להו ואזיל והדר מפרש הני דאין להם חלק לעוה"ב ע"כ. וכתב בספר לב אבות על זה וז"ל רוצה הייתי להתלמד לפני רבני הישיבות מה ענין אומרו והדר מפרש הני דאין להם חלק לעוה"ב על פי' בבת כל ישראל יש להם חלק וכו'. ואני אומר על זה שהוקשה לו לרש"י ז"ל למה סידר רבינו הקדוש זאת הבבא בכאן כי אין לה שייכות ולא קשר כלל עם המשניות הקודמות ואין כאן מקומה, ואין לומר כי מעיקרא בפרקים הקודמים דיבר במיתות ב"ד אלו הן הנשרפין והנחנקין שהם חייבי מיתות ב"ד ואחר כך מייתי אלו שאין להם חלק לעוה"ב שעונשם בידי שמים שהם עוה"ב ואיידי דבעי למתני סיפא ואלו שאין להם חלק לעוהיב נקיט רישא כל ישראל יש להם חלק לעוה"ב, דא"כ הוה ליה למתני ברישא אותם שאין להם חלק לעוה"ב שהיא השייכא כאן ואחר כך הוה ליה למתני כל ישראל יש להם חלק לעוה"ב איידי דרישא אבל למתני רישא אגב סיפא אין זה דרך, לכן כתב רש"י ז"ל מעיקרא מיירי בארבע מיתות ב"ד ומפרש להו ואזיל כלומר אף בבא זו דתנא כל ישראל יש להם חלק לעוה"ב אינו ענין בפני עצמו אלא גם זה נמשך אל הקודם והוא סיום דבריו הראשונים דאלו הן הנחנקין והנשרפין ועדיין מפרש להו ואזיל. והכוונה כי לפי שהייתי אומר כי אלו שמיתתם במיתת ב"ד על העון אשר עשו שאין להם חלק לעוה"ב כי גדול עונם מנשוא ואין מיתתם כפרתם לז"א כל ישראל וכו' לומר אף אותם שמתו בד' מיתות ב"ד יש להם חלק לעוה"ב כי מיתתם כפרתם וכבר התודו את עונם אשר עשו, וז"ש רש"י ז"ל מעיקרא איירי וכו' ועדיין מפרש להו ואזיל ואמר והדר מפרש הני דאין להם חלק לעוה"ב לדחות התירוץ דאמרן לעיל דהשתא א"ש ומאי דתני בסיפא ואלו שאין להם חלק לעוה"ב, וזה ידוייק במלת והדר דקאמר כי לפי התירוץ הראשון הוה ליה למתני שאין להם חלק ברישא והביא התנא ראיה לזה מקרא דכתיב ועמך כולם צדיקים לפי שאף אם יחטא האדם וקיבל עונשו אחר שנענש מתכפר ושפיר יקראו כולם צדיקים ולעולם יירשו ארץ: 
-**ולתרץ**שאר הקושיות אומר אני שכוונת התנא תובן כשנפרש דעוה"ב הנזכר כאן הוא עולם התחיה והכי משמע בגמ' דקאמר גבי אלו שאין להם חלק לעוה"ב הכופר בתחיית המתים שהוא יתברך מודד מדה כנגד מדה הוא כופר בתחיית המתים ולכן לא יזכה לתחיית המתים, ועם זה נאמר שכיון שהוא ית' חשב מחשבות לבלתי ידח ממנו נדח כידוע לחכמי האמת ולא ישא אלהים נפש הרשע עד כי ברוב הימים ימצאנה מטוהרה ואז נגנזת במחיצת הצדיקים ועולה ושוב אינה יורדת וכן על זה הדרך לכל הנשמות עד שיתוקנו כולם וידוע שאין בן דוד בא עד שיכלו כל הנשמות שבגוף דהיינו אוצר שהנשמות העתידות לבא לזה העולם בתוכו והוא נקרא גוף וברבות רשעים בעולם אי אפשר שיכלו הנשמות שבגוף עד שיתוקנו ואין נשמות שבאוצר באים כדי שיכלו אבל אם יעשו תשובה שאז הנשמה עולה ואינה יורדת יבאו לעולם מן הנשמות שבאוצר ויכלו במהרה. ועם זה מובן מה שאמרו רז"ל גדולה תשובה שמקרבת את הגאולה ולא אמר שמביאה את הגאולה: 
-**ועל**דרך זה שמעתי מהחסיד הקדוש כה"ר יצחק לוריא זצוק"ל על משה"כ הקטן יהיה לאלף והצעיר לגוי עצום אני ה' בעתה אחישנה דאיכא למידק דנראה שהם שתי תיבות זה הפך זה אם אחישנה אין זה עתה ואם הוא בעתה אין זה אחישנה עד שהוכרחו רז"ל לומר זכו אחישנה לא זכו בעתה ואף כי דבריהם נכונים אפשר לומר כי בהיות הקטן לאלף והצעיר לגוי עצום זה יעשה הוא ית' שתלד אשה אחת רבוי גדול בכרס אחד באופן שיכלו כל הנשמות שבאוצר והרי כשתבא אחר כך הגאולה הרי היא באה בעתה שכבר כלו כל הנשמות שבגוף וזהו אחישנה כי המהירות הוא יתברך עשאו במה שנתן לקטן אחד אלף בנים ולצעיר גוי עצים. נמצא כשיכלו כל הנשמות שבגוף בהכרח הוא שכל הנשמות הם מתוקנות וצדקניות וכולם אחר ביאת המשיח בעולם התחיה יש להם חלק לעוה"ב. וזה מה שאמר התנא הכא כל ישראל יש להם חלק לעוה"ב דאז כבר נתקנו כל הנשמות וז"ש הכתוב ועמך כולם צדיקים כלומר בהכרח יהיו כולם צדיקים לפי שהוא יתברך חושב מחשבות לבלתי ידח ממנו נדח וכבר נתקנו כולם ואז לעולם יירשו ארץ ואמר הקב"ה למה אני עושה כל זה לפי שהם נצר מטעי וא"כ מוכרח הוא שמעשה ידי יהיו להתפאר. ומה שאמר נצר בלשון יחיד הוא על דרך כל הנפש הבאה ליעקב לפי שכל הנשמות של ישראל הם באות מהעשר ספירות כנודע וכמו שהספירות הם כולם אחדות אחד כן כל הנשמות הם אחדות אחד לפי שהם נצר אחד של מטעי כלומר של אותם עשר נטיעות אשר האציל הוא יתברך וא"כ ראוי הוא שמעשה ידי יהיו להתפאר:
+**כל ישראל וכו'.** לבא אל תכונת כוונת התנא בזה צריך לדקדק ראשונה שאם כוונתו לומר שכל איש ישראל אחד חכם ואחד רשע כולם כאחד יש להם חלק לעולם הבא. הנה הוא באמת עול גמור וכי משוא פנים יש בדבר לזכות כולם לחיי העולם הבא והיה כצדיק כרשע חלילה לו, וכבר נתעורר על זה הרב בעל העקידה ז"ל. ועוד כי ימשך מזה התרשלות לאדם לעבודת בוראו כיון שבלא טורח יהיה לו איזה חלק לעולם הבא. ועוד שהכתוב שמביא אומר הפך דקאמר ועמך כולם צדיקים משמע דוקא אם יהיו צדיקים מדלא קאמר כולם סתם. ועוד דסיפיה דקרא למה לי. ועוד שהיל"ל נצרי מטעי הכל לשון רבים או נצר מטעי בחיר"ק תחת העי"ן הכל לשון יחיד. וגם ראוי להתבונן בלשון רש"י ז"ל שכתב בפי' הבבא הזאת וז"ל דמעיקרא איירי בארבע מיתות ומפרש להו ואזיל והדר מפרש הני דאין להם חלק לעוה"ב ע"כ. וכתב בספר לב אבות על זה וז"ל רוצה הייתי להתלמד לפני רבני הישיבות מה ענין אומרו והדר מפרש הני דאין להם חלק לעוה"ב על פי' בבת כל ישראל יש להם חלק וכו'. ואני אומר על זה שהוקשה לו לרש"י ז"ל למה סידר רבינו הקדוש זאת הבבא בכאן כי אין לה שייכות ולא קשר כלל עם המשניות הקודמות ואין כאן מקומה, ואין לומר כי מעיקרא בפרקים הקודמים דיבר במיתות ב"ד אלו הן הנשרפין והנחנקין שהם חייבי מיתות ב"ד ואחר כך מייתי אלו שאין להם חלק לעוה"ב שעונשם בידי שמים שהם עוה"ב ואיידי דבעי למתני סיפא ואלו שאין להם חלק לעוהיב נקיט רישא כל ישראל יש להם חלק לעוה"ב, דא"כ הוה ליה למתני ברישא אותם שאין להם חלק לעוה"ב שהיא השייכא כאן ואחר כך הוה ליה למתני כל ישראל יש להם חלק לעוה"ב איידי דרישא אבל למתני רישא אגב סיפא אין זה דרך, לכן כתב רש"י ז"ל מעיקרא מיירי בארבע מיתות ב"ד ומפרש להו ואזיל כלומר אף בבא זו דתנא כל ישראל יש להם חלק לעוה"ב אינו ענין בפני עצמו אלא גם זה נמשך אל הקודם והוא סיום דבריו הראשונים דאלו הן הנחנקין והנשרפין ועדיין מפרש להו ואזיל. והכוונה כי לפי שהייתי אומר כי אלו שמיתתם במיתת ב"ד על העון אשר עשו שאין להם חלק לעוה"ב כי גדול עונם מנשוא ואין מיתתם כפרתם לז"א כל ישראל וכו' לומר אף אותם שמתו בד' מיתות ב"ד יש להם חלק לעוה"ב כי מיתתם כפרתם וכבר התודו את עונם אשר עשו, וז"ש רש"י ז"ל מעיקרא איירי וכו' ועדיין מפרש להו ואזיל ואמר והדר מפרש הני דאין להם חלק לעוה"ב לדחות התירוץ דאמרן לעיל דהשתא א"ש ומאי דתני בסיפא ואלו שאין להם חלק לעוה"ב, וזה ידוייק במלת והדר דקאמר כי לפי התירוץ הראשון הוה ליה למתני שאין להם חלק ברישא והביא התנא ראיה לזה מקרא דכתיב ועמך כולם צדיקים לפי שאף אם יחטא האדם וקיבל עונשו אחר שנענש מתכפר ושפיר יקראו כולם צדיקים ולעולם יירשו ארץ: 
+**ולתרץ** שאר הקושיות אומר אני שכוונת התנא תובן כשנפרש דעוה"ב הנזכר כאן הוא עולם התחיה והכי משמע בגמ' דקאמר גבי אלו שאין להם חלק לעוה"ב הכופר בתחיית המתים שהוא יתברך מודד מדה כנגד מדה הוא כופר בתחיית המתים ולכן לא יזכה לתחיית המתים, ועם זה נאמר שכיון שהוא ית' חשב מחשבות לבלתי ידח ממנו נדח כידוע לחכמי האמת ולא ישא אלהים נפש הרשע עד כי ברוב הימים ימצאנה מטוהרה ואז נגנזת במחיצת הצדיקים ועולה ושוב אינה יורדת וכן על זה הדרך לכל הנשמות עד שיתוקנו כולם וידוע שאין בן דוד בא עד שיכלו כל הנשמות שבגוף דהיינו אוצר שהנשמות העתידות לבא לזה העולם בתוכו והוא נקרא גוף וברבות רשעים בעולם אי אפשר שיכלו הנשמות שבגוף עד שיתוקנו ואין נשמות שבאוצר באים כדי שיכלו אבל אם יעשו תשובה שאז הנשמה עולה ואינה יורדת יבאו לעולם מן הנשמות שבאוצר ויכלו במהרה. ועם זה מובן מה שאמרו רז"ל גדולה תשובה שמקרבת את הגאולה ולא אמר שמביאה את הגאולה: 
+**ועל** דרך זה שמעתי מהחסיד הקדוש כה"ר יצחק לוריא זצוק"ל על משה"כ הקטן יהיה לאלף והצעיר לגוי עצום אני ה' בעתה אחישנה דאיכא למידק דנראה שהם שתי תיבות זה הפך זה אם אחישנה אין זה עתה ואם הוא בעתה אין זה אחישנה עד שהוכרחו רז"ל לומר זכו אחישנה לא זכו בעתה ואף כי דבריהם נכונים אפשר לומר כי בהיות הקטן לאלף והצעיר לגוי עצום זה יעשה הוא ית' שתלד אשה אחת רבוי גדול בכרס אחד באופן שיכלו כל הנשמות שבאוצר והרי כשתבא אחר כך הגאולה הרי היא באה בעתה שכבר כלו כל הנשמות שבגוף וזהו אחישנה כי המהירות הוא יתברך עשאו במה שנתן לקטן אחד אלף בנים ולצעיר גוי עצים. נמצא כשיכלו כל הנשמות שבגוף בהכרח הוא שכל הנשמות הם מתוקנות וצדקניות וכולם אחר ביאת המשיח בעולם התחיה יש להם חלק לעוה"ב. וזה מה שאמר התנא הכא כל ישראל יש להם חלק לעוה"ב דאז כבר נתקנו כל הנשמות וז"ש הכתוב ועמך כולם צדיקים כלומר בהכרח יהיו כולם צדיקים לפי שהוא יתברך חושב מחשבות לבלתי ידח ממנו נדח וכבר נתקנו כולם ואז לעולם יירשו ארץ ואמר הקב"ה למה אני עושה כל זה לפי שהם נצר מטעי וא"כ מוכרח הוא שמעשה ידי יהיו להתפאר. ומה שאמר נצר בלשון יחיד הוא על דרך כל הנפש הבאה ליעקב לפי שכל הנשמות של ישראל הם באות מהעשר ספירות כנודע וכמו שהספירות הם כולם אחדות אחד כן כל הנשמות הם אחדות אחד לפי שהם נצר אחד של מטעי כלומר של אותם עשר נטיעות אשר האציל הוא יתברך וא"כ ראוי הוא שמעשה ידי יהיו להתפאר:
 
 
 
@@ -23940,7 +24076,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:1)
 
 
-**משה קבל תורה כו'.**ראוי ליתן טעם תחלה למה סדר רבינו הקדוש כל שלשלת סדר קבלת התורה בזאת המסכתא. והרב רבי עובדיה ז"ל כתב וז"ל אומר אני לפי שמסכתא זו אינה מיוסדת על פי מצוה ממצות התורה כשאר מסכתות שבמשנה אלא כולה מוסרים ומדות וחכמי אוה"ע ג"כ חברו ספרים כמו שבדו מלבם בדרכי המוסר כיצד יתנהג אדם עם חבירו לפיכך התחיל התנא במסכתא זו משה קבל תורה מסיני לומר לך שהמדות והמוסרים שבזו המסכתא לא בדו אותם חכמי המשנה מלבם אלא אף אלו נאמרו מסיני, ונכון הוא:
+**משה קבל תורה כו'.** ראוי ליתן טעם תחלה למה סדר רבינו הקדוש כל שלשלת סדר קבלת התורה בזאת המסכתא. והרב רבי עובדיה ז"ל כתב וז"ל אומר אני לפי שמסכתא זו אינה מיוסדת על פי מצוה ממצות התורה כשאר מסכתות שבמשנה אלא כולה מוסרים ומדות וחכמי אוה"ע ג"כ חברו ספרים כמו שבדו מלבם בדרכי המוסר כיצד יתנהג אדם עם חבירו לפיכך התחיל התנא במסכתא זו משה קבל תורה מסיני לומר לך שהמדות והמוסרים שבזו המסכתא לא בדו אותם חכמי המשנה מלבם אלא אף אלו נאמרו מסיני, ונכון הוא:
 
 
 ###### Midrash Shmuel on Avot 1:1:2
@@ -23996,7 +24132,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:8](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:8)
 
 
-**הם אמרו שלשה דברים**וכל השלשה להעמיד התורה על תלה לבל תשכח מפיהם עד עולם. ואמרו הוו מתונים בדין הכוונה שיהיו ממתינין בדין. כלומר שיעיינו בו במתון ולא ימהרו לפסוק הדין שמא יטעו בו כמ"ש הכתוב כי אקח מועד וגו' כלומר כשאני לוקח מועד וזמן לעיין בדין במתון אז אני מישרים אשפוט ואדין דין אמת וישר:
+**הם אמרו שלשה דברים** וכל השלשה להעמיד התורה על תלה לבל תשכח מפיהם עד עולם. ואמרו הוו מתונים בדין הכוונה שיהיו ממתינין בדין. כלומר שיעיינו בו במתון ולא ימהרו לפסוק הדין שמא יטעו בו כמ"ש הכתוב כי אקח מועד וגו' כלומר כשאני לוקח מועד וזמן לעיין בדין במתון אז אני מישרים אשפוט ואדין דין אמת וישר:
 
 
 ###### Midrash Shmuel on Avot 1:1:9
@@ -24020,7 +24156,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:11](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:11)
 
 
-**והעמידו תלמידים הרבה**אמר והעמידו ולא אמר ולמדו לכלול ג"כ העשירים שהם ישתדלו להעמידם ולספק להם כל צרכם והרי זה לשון משותף וכולל אזהרה למלמדו ולמפרנסו כי אין קץ לשכר המפרנס ללומדי התורה כמו שכתוב שמח זבולון בצאתך כלומר אפי' בצאתך לפרקמטיא כי אז היה ראוי לדאוג כי אינו יודע הימים והרוחות שיזדווגו לו וכמאמרם ז"ל עם כל זה לזבולון אמר שישמח אפי' בצאתו כי זכות תורת יששכר אחיו שהיה מפרנסו יגן עליו. וזהו שנתן טעם ואמר יששכר באהליך כלומר במדרשיך כי המדרשים של יששכר הם מדרשיך לפי שאתה הוא המקיים במה שתפרנס אותם מממונך. ואמר הרבה ולא אמר רבים הכוונה שזמן הרבה יספיקו להם מזונותיהם ואינו כינוי אל רבוי התלמידים רק אל רבוי הזמן:
+**והעמידו תלמידים הרבה** אמר והעמידו ולא אמר ולמדו לכלול ג"כ העשירים שהם ישתדלו להעמידם ולספק להם כל צרכם והרי זה לשון משותף וכולל אזהרה למלמדו ולמפרנסו כי אין קץ לשכר המפרנס ללומדי התורה כמו שכתוב שמח זבולון בצאתך כלומר אפי' בצאתך לפרקמטיא כי אז היה ראוי לדאוג כי אינו יודע הימים והרוחות שיזדווגו לו וכמאמרם ז"ל עם כל זה לזבולון אמר שישמח אפי' בצאתו כי זכות תורת יששכר אחיו שהיה מפרנסו יגן עליו. וזהו שנתן טעם ואמר יששכר באהליך כלומר במדרשיך כי המדרשים של יששכר הם מדרשיך לפי שאתה הוא המקיים במה שתפרנס אותם מממונך. ואמר הרבה ולא אמר רבים הכוונה שזמן הרבה יספיקו להם מזונותיהם ואינו כינוי אל רבוי התלמידים רק אל רבוי הזמן:
 
 
 ###### Midrash Shmuel on Avot 1:1:12
@@ -24052,7 +24188,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:15](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:15)
 
 
-**ונביאים מסרוה לאנשי כנסת הגדולה.**זכר כאן מסירה מה שלא זכר כן בשאר לפי שזאת המסירה היתה אחר החורבן ומצד הגלות בעונות כמעט שנאבדה ונשכחה לולא רחמי ה' ומצד זה ראוי שיפול בה ספק שמא נפל בה שום שינוי ועל כן זכר בכאן מסירה להורות על זאת המסירה שהיתה דומה למסירה הראשונה בלי שינוי כלל:
+**ונביאים מסרוה לאנשי כנסת הגדולה.** זכר כאן מסירה מה שלא זכר כן בשאר לפי שזאת המסירה היתה אחר החורבן ומצד הגלות בעונות כמעט שנאבדה ונשכחה לולא רחמי ה' ומצד זה ראוי שיפול בה ספק שמא נפל בה שום שינוי ועל כן זכר בכאן מסירה להורות על זאת המסירה שהיתה דומה למסירה הראשונה בלי שינוי כלל:
 
 
 ###### Midrash Shmuel on Avot 1:1:16
@@ -24060,7 +24196,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:16](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:16)
 
 
-**הם אמרו שלשה דברים.**כל כת וכת הזהיר מוסר אחד לכת המקבלת ממנו. הנה יהושע הזהיר לשופטים שהיו הזקנים שאע"פ שהם שופטים ודיינים מובהקים הוו מתונים ותעיינו ואח"כ תחתכו הדין. וטעם המתנת הדין כדי שיוכל לעשות פשרה לפי שאחר גמר דין אי אפשר לעשות פשרה וע"כ צוה זה לזקנים לפי שהם דייני ישראל. והעמידו תלמידים הרבה. הזהירו הזקנים לנביאים ונקט לשון העמדה כלומר להחזיק ידיהם בממון ובהספקה על דרך עץ חיים היא למחזיקים בה. והזהירו זאת האזהרה לנביאים לפי שאין הנבואה שורה אלא על חכם גבור ועשיר ובא להורות לעשירים שיחזיקו ידי לומדי התורה כי בצל החכמה בצל הכסף כמאמרם ז"ל. ועוד טעם שנצטוו הנביאים בזה יותר משאר הכתות לפי שדבריהם מקובלים להמון יותר משאר האנשים:
+**הם אמרו שלשה דברים.** כל כת וכת הזהיר מוסר אחד לכת המקבלת ממנו. הנה יהושע הזהיר לשופטים שהיו הזקנים שאע"פ שהם שופטים ודיינים מובהקים הוו מתונים ותעיינו ואח"כ תחתכו הדין. וטעם המתנת הדין כדי שיוכל לעשות פשרה לפי שאחר גמר דין אי אפשר לעשות פשרה וע"כ צוה זה לזקנים לפי שהם דייני ישראל. והעמידו תלמידים הרבה. הזהירו הזקנים לנביאים ונקט לשון העמדה כלומר להחזיק ידיהם בממון ובהספקה על דרך עץ חיים היא למחזיקים בה. והזהירו זאת האזהרה לנביאים לפי שאין הנבואה שורה אלא על חכם גבור ועשיר ובא להורות לעשירים שיחזיקו ידי לומדי התורה כי בצל החכמה בצל הכסף כמאמרם ז"ל. ועוד טעם שנצטוו הנביאים בזה יותר משאר הכתות לפי שדבריהם מקובלים להמון יותר משאר האנשים:
 
 
 ###### Midrash Shmuel on Avot 1:1:17
@@ -24068,7 +24204,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:17](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:17)
 
 
-**ועשו סייג לתורה.**יש מפרשים שזהו אזהרה לחכם ישמור פתחי פיו וידבר לשון צח וקצר שלא יקוץ בהם שומעם וזהו שכוון דוד באומרו רחש לבי וגו' כלל ארבעה דברים לדרוש. א' צריך שיחשוב בדבר קודם שיוציאנו מן הכח אל הפועל וזהו רחש לבי. ב' שיקצר לשונו וז"ש דבר ולא דברים. ג' שיהיו דברים ערבים לשומעיהם וזה שאמר טוב. ד' שיהיו שגורים בפיו וזהו לשוני עט סופר מהיר. עכ"ל:
+**ועשו סייג לתורה.** יש מפרשים שזהו אזהרה לחכם ישמור פתחי פיו וידבר לשון צח וקצר שלא יקוץ בהם שומעם וזהו שכוון דוד באומרו רחש לבי וגו' כלל ארבעה דברים לדרוש. א' צריך שיחשוב בדבר קודם שיוציאנו מן הכח אל הפועל וזהו רחש לבי. ב' שיקצר לשונו וז"ש דבר ולא דברים. ג' שיהיו דברים ערבים לשומעיהם וזה שאמר טוב. ד' שיהיו שגורים בפיו וזהו לשוני עט סופר מהיר. עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:1:18
@@ -24116,7 +24252,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:23](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:23)
 
 
-**ומסרה ליהושע.**להבין שהרי מצינו שלכל ישראל מסרה וכמו ששנינו בברייתא כיצד סדר המשנה משה נכנס לאוהל וכו'. י"ל כי אמת הוא שמסרה לכל ישראל אבל סתרי תורה וסודותיה לא היה משה דורשה ברבים כמו ששנינו ולא במרכבה בב' אבל ליהושע מסר כל סתרי התורה וסודותיה וזה היה בסוף ימיו ששאל משה איש על העדה להקב"ה לפי שמשה נסתפק היאך תהיה מסירת התורה אם לבניו או לבני אחיו הכהנים או לזקנים ובאה התשובה לו קח לך את יהושע בן נון איש אשר רוח בו, וכן אמר ויהושע לזקנים כלומר כל מה שמסר לו משה מסר לזקנים סמוך למיתתו דכתיב ויקרא יהושע לכל זקני ישראל וגו' ולא הוצרך לשאול להשם יתברך למי ימסור אותה לפי שראה שהתורה תנתן למי שרוח אלהים בו כאשר באה התשובה למשה קח לך איש אשר רוח אלהים בו. ולהבין למה יהושע לא מסר אותה ליחיד כלומר לפנחס או לעתניאל בן קנז כמו שנצטווה משה מפי הש"י למסור אותה ליחיד ויהושע עתה מסרה לרבים. אפשר לומר שלעולם אימא לך שכן עשה יהושע ולא מסרה אלא ליחיד כמו שעשה משה רבו. ומ"ש לזקנים כלומר שיהושע מסרה לזקן אחד ואותו הזקן לזקן אחר כמו שאנו מוכרחים לפרש וזקנים לנביאים שלא כל הנביאים ביחד קבלו מהזקנים אלא נביא לנביא כך לזקנים זקן לזקן אבל יהושע לזקן אחד מסר ביחד. ואפשר לומר תשובה אחרת שמוכרח היה יהושע למסור התורה לרבים הפך ממשה לפי שמשה היה במדבר וכל ישראל במקום אחד לא רצה הש"י לדרוש התורה אלא ליחיד והיותר מובחר ומרוצה אבל כשנכנסו ישראל לארץ ישבו בעריהם וכל אחד בחלקו ונחלתו ובעירו ואלו היה מוסר תורה ליחיד היה מטיל קנאה בין השבטים לכך מסר אותה לזקנים שהיו מכל השבטים ששה מכל שבט כמו שמפורש בשעה שבחר משה השבטים. ומה גם טעם אחר כדי שלא יצטרכו ישראל לעלות על כל דין עד אותו זקן אלא ימצא בעירו מי שילמד אותו ומי שמורה לו אותו דין ודין, ומצא יהושע סמך לדבריו ממש"ה שופטים ושוטרים תתן לך בכל שעריך ולכן מסרה לזקנים שהיו רבים כאמור עכ"ל:
+**ומסרה ליהושע.** להבין שהרי מצינו שלכל ישראל מסרה וכמו ששנינו בברייתא כיצד סדר המשנה משה נכנס לאוהל וכו'. י"ל כי אמת הוא שמסרה לכל ישראל אבל סתרי תורה וסודותיה לא היה משה דורשה ברבים כמו ששנינו ולא במרכבה בב' אבל ליהושע מסר כל סתרי התורה וסודותיה וזה היה בסוף ימיו ששאל משה איש על העדה להקב"ה לפי שמשה נסתפק היאך תהיה מסירת התורה אם לבניו או לבני אחיו הכהנים או לזקנים ובאה התשובה לו קח לך את יהושע בן נון איש אשר רוח בו, וכן אמר ויהושע לזקנים כלומר כל מה שמסר לו משה מסר לזקנים סמוך למיתתו דכתיב ויקרא יהושע לכל זקני ישראל וגו' ולא הוצרך לשאול להשם יתברך למי ימסור אותה לפי שראה שהתורה תנתן למי שרוח אלהים בו כאשר באה התשובה למשה קח לך איש אשר רוח אלהים בו. ולהבין למה יהושע לא מסר אותה ליחיד כלומר לפנחס או לעתניאל בן קנז כמו שנצטווה משה מפי הש"י למסור אותה ליחיד ויהושע עתה מסרה לרבים. אפשר לומר שלעולם אימא לך שכן עשה יהושע ולא מסרה אלא ליחיד כמו שעשה משה רבו. ומ"ש לזקנים כלומר שיהושע מסרה לזקן אחד ואותו הזקן לזקן אחר כמו שאנו מוכרחים לפרש וזקנים לנביאים שלא כל הנביאים ביחד קבלו מהזקנים אלא נביא לנביא כך לזקנים זקן לזקן אבל יהושע לזקן אחד מסר ביחד. ואפשר לומר תשובה אחרת שמוכרח היה יהושע למסור התורה לרבים הפך ממשה לפי שמשה היה במדבר וכל ישראל במקום אחד לא רצה הש"י לדרוש התורה אלא ליחיד והיותר מובחר ומרוצה אבל כשנכנסו ישראל לארץ ישבו בעריהם וכל אחד בחלקו ונחלתו ובעירו ואלו היה מוסר תורה ליחיד היה מטיל קנאה בין השבטים לכך מסר אותה לזקנים שהיו מכל השבטים ששה מכל שבט כמו שמפורש בשעה שבחר משה השבטים. ומה גם טעם אחר כדי שלא יצטרכו ישראל לעלות על כל דין עד אותו זקן אלא ימצא בעירו מי שילמד אותו ומי שמורה לו אותו דין ודין, ומצא יהושע סמך לדבריו ממש"ה שופטים ושוטרים תתן לך בכל שעריך ולכן מסרה לזקנים שהיו רבים כאמור עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:1:24
@@ -24124,7 +24260,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:24](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:24)
 
 
-**ורבינו יונה ז"ל כתב הוו מתונים בדין**כי צריך להיות מעיין בדין כדי שלא יטעה בשיקול הדעת כי גדול הדן דין אמת ועל זה אמר ירמיה ע"ה כי אם בזאת יתהלל המתהלל השכל וידוע אותי והכתוב עצמו מפרש ואזיל היאך אפשר לאדם לידע אותו יתברך כי הוא דבר נמנע ואמר כי אני ה' עושה חסד משפט וצדקה כי באלה חפצתי וע"כ הרוצה לידע אותי יעשה כמעשי אלה והוי הוא הדעת אותי וכמו שאמר הכתוב דן דין עני ואביון הלא הוא הדעת אותי נאם ה' עכ"ל.
+**ורבינו יונה ז"ל כתב הוו מתונים בדין** כי צריך להיות מעיין בדין כדי שלא יטעה בשיקול הדעת כי גדול הדן דין אמת ועל זה אמר ירמיה ע"ה כי אם בזאת יתהלל המתהלל השכל וידוע אותי והכתוב עצמו מפרש ואזיל היאך אפשר לאדם לידע אותו יתברך כי הוא דבר נמנע ואמר כי אני ה' עושה חסד משפט וצדקה כי באלה חפצתי וע"כ הרוצה לידע אותי יעשה כמעשי אלה והוי הוא הדעת אותי וכמו שאמר הכתוב דן דין עני ואביון הלא הוא הדעת אותי נאם ה' עכ"ל.
 
 
 ###### Midrash Shmuel on Avot 1:1:25
@@ -24140,7 +24276,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:26](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:26)
 
 
-**והעמידו תלמידים הרבה**שלא יאמר האב די לי שיהיה אחד מבני תלמיד ולא אעשה כל בני תלמידים. או מדבר עם בעלי דאושפיזא שיקחו בביתם תלמידים רבים ויהיו בבתיהם זמן הרבה:
+**והעמידו תלמידים הרבה** שלא יאמר האב די לי שיהיה אחד מבני תלמיד ולא אעשה כל בני תלמידים. או מדבר עם בעלי דאושפיזא שיקחו בביתם תלמידים רבים ויהיו בבתיהם זמן הרבה:
 
 
 ###### Midrash Shmuel on Avot 1:1:27
@@ -24148,7 +24284,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:27](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:27)
 
 
-**ועשו סיג לתורה,**מדבר לחכמים. או מזהיר לכל יחיד יעשה גדר לעצמו בענין שהוא פרוץ בו אם הוא פרוץ בשבועות יקבל על עצמו שהיום שישבע יתענה עכ"ל:
+**ועשו סיג לתורה,** מדבר לחכמים. או מזהיר לכל יחיד יעשה גדר לעצמו בענין שהוא פרוץ בו אם הוא פרוץ בשבועות יקבל על עצמו שהיום שישבע יתענה עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:1:28
@@ -24172,7 +24308,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:30](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:30)
 
 
-**והרב**ר' אפרים ז"ל כתב נהגו העם לשנות מסכתא זו בימי הקיץ בבית הכנסת בשבת אחר המנחה לפי שהימים ארוכים ועמי הארצות בטלים ממלאכתם ומשמיעים אותם מדות השנויות במסכתא זו דהוי מילי דחסידותא עכ"ל:
+**והרב** ר' אפרים ז"ל כתב נהגו העם לשנות מסכתא זו בימי הקיץ בבית הכנסת בשבת אחר המנחה לפי שהימים ארוכים ועמי הארצות בטלים ממלאכתם ומשמיעים אותם מדות השנויות במסכתא זו דהוי מילי דחסידותא עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:1:31
@@ -24188,7 +24324,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:32](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:32)
 
 
-**והעמידו תלמידים הרבה.**הוא סובב על ענין הדין שהזכיר שיעמידו תלמידים הרבה בכל הוראה והוראה לישא וליתן בענין על דרך מה שאמרו רב כי הוי אתי ספק טרפה לידיה הוה מכניף בי עשרה ואמר כי היכי דלימטינהו שיבא מכשורא. ועשו סייג לתורה באבות דר' נתן עשה סייג לדבריך כדרך שהכתוב עשה סייג לדבריו. והכוונה להיות שומר פיו כשמדבר בדברי תורה שלא ידבר אלא שיעור הראוי ויעשה גדר לדבריו וית גבול להם לבל יקוצו השומעים אותם כדרך שהכתוב עשה סייג שלא נתן תורה ומצות אלא כפי מה שראוי לסבול עליו אין להוסיף וממנו אין לגרוע כך יהיו דבריך במשקל ובמשורה. ועוד נאמר שם הקב"ה עשה סייג לדבריו דכתיב ואמרו על מה עשה ה' וגו' ואמרו על אשר עזבו וגו' גלוי וידוע לפני ה' שעתידין הדורות לומר כן לפיכך אמרה משה והניחה לדורות כלו' הוא לא רצה לכתוב כן ביעודין של תורה עד שבא משה ואמרה במשנה תורה למדת שלא יעד להם שיהיו לעג וקלס בין האומות אלא במשנה תורה אמרה משה שרצה הש"י לעשות סייג לדבריו ולא לומר כל מה שאפשר עכ"ל:
+**והעמידו תלמידים הרבה.** הוא סובב על ענין הדין שהזכיר שיעמידו תלמידים הרבה בכל הוראה והוראה לישא וליתן בענין על דרך מה שאמרו רב כי הוי אתי ספק טרפה לידיה הוה מכניף בי עשרה ואמר כי היכי דלימטינהו שיבא מכשורא. ועשו סייג לתורה באבות דר' נתן עשה סייג לדבריך כדרך שהכתוב עשה סייג לדבריו. והכוונה להיות שומר פיו כשמדבר בדברי תורה שלא ידבר אלא שיעור הראוי ויעשה גדר לדבריו וית גבול להם לבל יקוצו השומעים אותם כדרך שהכתוב עשה סייג שלא נתן תורה ומצות אלא כפי מה שראוי לסבול עליו אין להוסיף וממנו אין לגרוע כך יהיו דבריך במשקל ובמשורה. ועוד נאמר שם הקב"ה עשה סייג לדבריו דכתיב ואמרו על מה עשה ה' וגו' ואמרו על אשר עזבו וגו' גלוי וידוע לפני ה' שעתידין הדורות לומר כן לפיכך אמרה משה והניחה לדורות כלו' הוא לא רצה לכתוב כן ביעודין של תורה עד שבא משה ואמרה במשנה תורה למדת שלא יעד להם שיהיו לעג וקלס בין האומות אלא במשנה תורה אמרה משה שרצה הש"י לעשות סייג לדבריו ולא לומר כל מה שאפשר עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:1:33
@@ -24204,7 +24340,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:34](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:1:34)
 
 
-**והעמידו תלמידים הרבה**ולא ילמוד אדם יחידי כענין חרב אל הבדים ונואלו וכענין שאמרו פרק אלו הן הגולין מי אוהב בהמון ללמוד עם רבו לו יהיה תבואת התורה ובפרט עם התלמידים הוא יותר טוב כענין ומתלמידי יותר מכולם עכ"ל:
+**והעמידו תלמידים הרבה** ולא ילמוד אדם יחידי כענין חרב אל הבדים ונואלו וכענין שאמרו פרק אלו הן הגולין מי אוהב בהמון ללמוד עם רבו לו יהיה תבואת התורה ובפרט עם התלמידים הוא יותר טוב כענין ומתלמידי יותר מכולם עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:1:35
@@ -24247,7 +24383,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:2:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:2:1)
 
 
-**בהיות**שמעון הצדיק סוף לאנשי כנסת הגדולה לכך בא ליתן טעם לשבח למה אנשי כנסת הגדולה לא הזהירו רק על שלשה דברים שהוזכרו במשנה הראשונה ואמר כי בהיות כי על שלשה דברים העולם עומד על התורה וכו' לכך הזהירו בשלשה דברים אלו הוו מתונים וכו' כי הם נגד שלשה אלו. על התורה אמר כנגד והעמידו תלמידים הרבה ועל העבודה היא כנגד קיום התורה והמצות וכנגדם צוו אנשי כנסת הגדולה ועשו סייג לתורה כי ע"י הסייג יקיימו התורה ומעשה המצות וכנגד גמילות חסדים צוו ואמרו הוו מתונים בדין לפי שאין לך גמילות חסדים כמציל עשוק מיד עושקו בהיותו דן דין אמת לאמתו וכן אמרו ז"ל כל הדן דין אמת לאמתו נעשה שותף להקב"ה במעשה בראשית ובמעשה בראשית נאמר אמרתי עולם חסד יבנה וזה החסד שעושה הדן דין אמת לאמתו שוה לחסד של בריאת העולם ואין לך גמילות חסדים כזה ובפרט מי שעושה כמו שהיה עושה דהמע"ה שאמר עשיתי משפט וצדקה וגו'. ירצה כענין שאמר הכתוב ויהי דוד עושה משפט וצדקה אם היה אחד תובע מחבירו מנה ובאים לדין היה דהמע"ה מחייב אותו מנה הרי משפט ואם לא היה לו מה לפרוע היה דוד פורע חובו והרי צדקה ולפי שהיה אפשר שיעשו שנים קנוניא על דוד זה יתבע לחבירו מנה שאינו חייב לו וכשדוד יחייב אותו ויפרע בעדו יחלקו ביניהם ולכן אמר בל תניחני לעושקי שלא יעשו הרשעים קנוניא עלי ולכן הזהירו על הדין:
+**בהיות** שמעון הצדיק סוף לאנשי כנסת הגדולה לכך בא ליתן טעם לשבח למה אנשי כנסת הגדולה לא הזהירו רק על שלשה דברים שהוזכרו במשנה הראשונה ואמר כי בהיות כי על שלשה דברים העולם עומד על התורה וכו' לכך הזהירו בשלשה דברים אלו הוו מתונים וכו' כי הם נגד שלשה אלו. על התורה אמר כנגד והעמידו תלמידים הרבה ועל העבודה היא כנגד קיום התורה והמצות וכנגדם צוו אנשי כנסת הגדולה ועשו סייג לתורה כי ע"י הסייג יקיימו התורה ומעשה המצות וכנגד גמילות חסדים צוו ואמרו הוו מתונים בדין לפי שאין לך גמילות חסדים כמציל עשוק מיד עושקו בהיותו דן דין אמת לאמתו וכן אמרו ז"ל כל הדן דין אמת לאמתו נעשה שותף להקב"ה במעשה בראשית ובמעשה בראשית נאמר אמרתי עולם חסד יבנה וזה החסד שעושה הדן דין אמת לאמתו שוה לחסד של בריאת העולם ואין לך גמילות חסדים כזה ובפרט מי שעושה כמו שהיה עושה דהמע"ה שאמר עשיתי משפט וצדקה וגו'. ירצה כענין שאמר הכתוב ויהי דוד עושה משפט וצדקה אם היה אחד תובע מחבירו מנה ובאים לדין היה דהמע"ה מחייב אותו מנה הרי משפט ואם לא היה לו מה לפרוע היה דוד פורע חובו והרי צדקה ולפי שהיה אפשר שיעשו שנים קנוניא על דוד זה יתבע לחבירו מנה שאינו חייב לו וכשדוד יחייב אותו ויפרע בעדו יחלקו ביניהם ולכן אמר בל תניחני לעושקי שלא יעשו הרשעים קנוניא עלי ולכן הזהירו על הדין:
 
 
 ###### Midrash Shmuel on Avot 1:2:2
@@ -24306,7 +24442,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:3:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:3:1)
 
 
-**בדברי**השלם הזה נתחבטו כל המפרשים ובפרט הרב בעל העקידה והרב ר' יצחק אברבנאל בספר נחלת אבות וזה לשונו. האמנם בדברי אנטיגנוס איש סוכו יראה ספק גדול באומרו שלא יעבוד האדם את בוראו על מנת לקבל פרס אלא על מנת שלא לקבל. כי הנה יעודי התורה תמיד לא יחשו מלקרות בני אדם לעבודת המצוה מפני השכר שנאמר בעשרת הדברות למען יאריכון ימיך ולמען ייטב לך. ואמר ושמרת את חקיו ואת מצותיו אשר אנכי מצוך היום למען ייטב לך ולבניך אחריך ולמען תאריך ימים וכן במקומות רבים. ולא עוד אלא שהקב"ה בעצמו אמר מי יתן והיה לבבם זה להם ליראה אותי ולשמור את מצותי כל הימים למען ייטב להם וגו' ואם הוא יתב' רוצה וחפץ שתהיה עבודתנו מכוונת להנאתנו ולתועלתנו איך יאמר אנטיגנוס שהיא עבודה פסולה ושאין ראוי לעשותה. והנה חז"ל אמרו רצה הקב"ה לזכות את ישראל לפיכך הרבה להם תורה ומצות עכ"ל. ועוד האריך. ודרך הראשון שלו אפשר שכוון אליו רש"י ז"ל בקצור לשונו שכתב ז"ל ע"מ שלא לקבל פרס שלא תאמר אקיים מצות בוראי כדי שיספיק לי צרכי אלא עבוד מאהבה ויהי מורא שמים עליכם לפי שאין שכר מצות בעוה"ז שנא' אשר אנכי מצוך היום. היום לעשותם ולא היום ליטול שכרם עכ"ל. הרי שפירש דברי אנטיגנוס על הגמול הגשמי בעוה"ז ולא יעבדו על מנת לקבל פרס כי שכר מצוה בהאי עלמא ליכא אמנם על השכר וגמול הנפשיים לא דבר בו אנטיגנוס כלל ואפי' שיעבוד על מנת לקבלו אין בו גנאי על זה. וטעם דברי אנטיגנוס לפי פירוש זה אפשר לפי שאם יעבוד האדם את בוראו כדי שיספיק לו צרכיו בעוה"ז נפיק מניה חורבא כי פעמים שלא יספיק הוא יתב' צרכיו לענותו ולנסותו הילך בתורתו אם לא והאדם לא יחשוב כי מנסה ה' אותו אלא יבעט במלכו ובאלהיו בראותו שהוא מקיים מצותיו יתברך כדי שיספיק לו צרכיו ובראותו ילדיו מעשה ידיו מתים ברעב יהיה תוהה על הראשונות ויאמר ח"ו כי שוא עבוד אלהים ולכן הזהיר לאדם שמעיקרא לא יעבוד על מנת שכר גשמי כלל ועם זה לעולם יהיה שלם בעבודת בוראו אפי' שלא ייטיב אליו, זה תורף פירוש הר"י אברבנאל ז"ל:
+**בדברי** השלם הזה נתחבטו כל המפרשים ובפרט הרב בעל העקידה והרב ר' יצחק אברבנאל בספר נחלת אבות וזה לשונו. האמנם בדברי אנטיגנוס איש סוכו יראה ספק גדול באומרו שלא יעבוד האדם את בוראו על מנת לקבל פרס אלא על מנת שלא לקבל. כי הנה יעודי התורה תמיד לא יחשו מלקרות בני אדם לעבודת המצוה מפני השכר שנאמר בעשרת הדברות למען יאריכון ימיך ולמען ייטב לך. ואמר ושמרת את חקיו ואת מצותיו אשר אנכי מצוך היום למען ייטב לך ולבניך אחריך ולמען תאריך ימים וכן במקומות רבים. ולא עוד אלא שהקב"ה בעצמו אמר מי יתן והיה לבבם זה להם ליראה אותי ולשמור את מצותי כל הימים למען ייטב להם וגו' ואם הוא יתב' רוצה וחפץ שתהיה עבודתנו מכוונת להנאתנו ולתועלתנו איך יאמר אנטיגנוס שהיא עבודה פסולה ושאין ראוי לעשותה. והנה חז"ל אמרו רצה הקב"ה לזכות את ישראל לפיכך הרבה להם תורה ומצות עכ"ל. ועוד האריך. ודרך הראשון שלו אפשר שכוון אליו רש"י ז"ל בקצור לשונו שכתב ז"ל ע"מ שלא לקבל פרס שלא תאמר אקיים מצות בוראי כדי שיספיק לי צרכי אלא עבוד מאהבה ויהי מורא שמים עליכם לפי שאין שכר מצות בעוה"ז שנא' אשר אנכי מצוך היום. היום לעשותם ולא היום ליטול שכרם עכ"ל. הרי שפירש דברי אנטיגנוס על הגמול הגשמי בעוה"ז ולא יעבדו על מנת לקבל פרס כי שכר מצוה בהאי עלמא ליכא אמנם על השכר וגמול הנפשיים לא דבר בו אנטיגנוס כלל ואפי' שיעבוד על מנת לקבלו אין בו גנאי על זה. וטעם דברי אנטיגנוס לפי פירוש זה אפשר לפי שאם יעבוד האדם את בוראו כדי שיספיק לו צרכיו בעוה"ז נפיק מניה חורבא כי פעמים שלא יספיק הוא יתב' צרכיו לענותו ולנסותו הילך בתורתו אם לא והאדם לא יחשוב כי מנסה ה' אותו אלא יבעט במלכו ובאלהיו בראותו שהוא מקיים מצותיו יתברך כדי שיספיק לו צרכיו ובראותו ילדיו מעשה ידיו מתים ברעב יהיה תוהה על הראשונות ויאמר ח"ו כי שוא עבוד אלהים ולכן הזהיר לאדם שמעיקרא לא יעבוד על מנת שכר גשמי כלל ועם זה לעולם יהיה שלם בעבודת בוראו אפי' שלא ייטיב אליו, זה תורף פירוש הר"י אברבנאל ז"ל:
 
 
 ###### Midrash Shmuel on Avot 1:3:2
@@ -24322,7 +24458,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:3:3](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:3:3)
 
 
-**ומה שאמר ויהי מורא שמים עליכם**בספר לב אבות כתב ז"ל ואולי באמרו עליכם דקדק מ"ש רז"ל כי הרשעים הם על אלהיהם והצדיקים אלהיהם עליהם ולכן אמר עשו שמורא שמים תהיה עליכם ולא אתם עליה עכ"ל. ועם זה מפורש אצלי מש"ה ופרעה חולם והנה עומד על היאור וכשסיפר פרעה החלום אל יוסף אמר בחלומי הנני עומד על שפת היאור והכוונה שכיון שהיאור הוא אלוהו נתבייש ולא רצה לומר שהיה עומד על אלוהו ממש לכן שינה ואמר על שפת היאור. ולי נראה שכוונת אנטיגנוס הוא לפי שאפשר שיעבדו את ה' להבאת התועלת או להרחקת הנזק כי יראים מן היסורים ושניהם אינם טובים כי טוב שיעבדו מאהבה ולא מיראה וכ"ש בשביל הבאת התועלת כי זו רעה מכולם לפי שאם לא יבא להם תועלת ולא יתן להם הפרס לא יעבדו עוד ויש הפסק לעבודה הזאת ולכן אמר כי על הפחות לא יעבדו בעד הבאת התועלת על מנת לקבל פרס אלא על מנת שלא לקבל פרס ואף אם יעבדו מיראה ויהי מורא שמים עליכם כי עבודה זו אין לה הפסק כי תמיד תהיו יראים ועבדו את ה' מיראה אף כי יותר טוב היה לעבדו מאהבה:
+**ומה שאמר ויהי מורא שמים עליכם** בספר לב אבות כתב ז"ל ואולי באמרו עליכם דקדק מ"ש רז"ל כי הרשעים הם על אלהיהם והצדיקים אלהיהם עליהם ולכן אמר עשו שמורא שמים תהיה עליכם ולא אתם עליה עכ"ל. ועם זה מפורש אצלי מש"ה ופרעה חולם והנה עומד על היאור וכשסיפר פרעה החלום אל יוסף אמר בחלומי הנני עומד על שפת היאור והכוונה שכיון שהיאור הוא אלוהו נתבייש ולא רצה לומר שהיה עומד על אלוהו ממש לכן שינה ואמר על שפת היאור. ולי נראה שכוונת אנטיגנוס הוא לפי שאפשר שיעבדו את ה' להבאת התועלת או להרחקת הנזק כי יראים מן היסורים ושניהם אינם טובים כי טוב שיעבדו מאהבה ולא מיראה וכ"ש בשביל הבאת התועלת כי זו רעה מכולם לפי שאם לא יבא להם תועלת ולא יתן להם הפרס לא יעבדו עוד ויש הפסק לעבודה הזאת ולכן אמר כי על הפחות לא יעבדו בעד הבאת התועלת על מנת לקבל פרס אלא על מנת שלא לקבל פרס ואף אם יעבדו מיראה ויהי מורא שמים עליכם כי עבודה זו אין לה הפסק כי תמיד תהיו יראים ועבדו את ה' מיראה אף כי יותר טוב היה לעבדו מאהבה:
 
 
 ###### Midrash Shmuel on Avot 1:3:4
@@ -24378,7 +24514,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:3:10](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:3:10)
 
 
-**והרב רבי מתתיה היצהרי ז"ל כתב הוו כעבדים וכו'**זהו מ"ש ותורה יבקשו מפיהו אם דומה הרב למלאך ה' צבאות יבקשו תורה מפיהו ואם לאו אל יבקשו תורה מפיהו. והכוונה אם הרב לומד בתורה לשמה לעבודתו יתברך אף הוא שליח ה' צבאות כי איננו לומד אלא לעבודתו ובשליחותו אבל הלומד תורה לכוונה אחרת אותו הדבר הוא משלחו וכגון אם לומד תורה מפני הכבוד האיש הזה הוא שליח ומלאך הכבוד לא מלאך ושליח ה' כיון שאינו לומד התורה על האמת מפני שהוא אמת קרוב לומר שלא יהיה בפיו תורת אמת אלא כדי שיהיה בפיו תורת אמת צריך שיהיה עסק התורה שלא על מנת לקבל פרס אלא לעשות שליחותו ית' לבד. ואמר ויהי מורא שמים עליכם כלומר שבעשותו הדברים ע"מ שלא לקבל פרס אלא לאהוב האמת מצד מה שהוא אמת ימשך לו מזה שיקנה לו מדה זו שיהיה מורא שמים עליו. או ירצה שאם יחליש שכלו מהשיג זאת המעלה וירצה לעשות הדברים על מנת לקבל פרס נותן עצה שיהיה מורא שמים עליו ובהיות מורא שמים עליו ימשך לו שיעשה הדברים מצד אמתתם לא מצד התועלת הנמשך מהם עכ"ל:
+**והרב רבי מתתיה היצהרי ז"ל כתב הוו כעבדים וכו'** זהו מ"ש ותורה יבקשו מפיהו אם דומה הרב למלאך ה' צבאות יבקשו תורה מפיהו ואם לאו אל יבקשו תורה מפיהו. והכוונה אם הרב לומד בתורה לשמה לעבודתו יתברך אף הוא שליח ה' צבאות כי איננו לומד אלא לעבודתו ובשליחותו אבל הלומד תורה לכוונה אחרת אותו הדבר הוא משלחו וכגון אם לומד תורה מפני הכבוד האיש הזה הוא שליח ומלאך הכבוד לא מלאך ושליח ה' כיון שאינו לומד התורה על האמת מפני שהוא אמת קרוב לומר שלא יהיה בפיו תורת אמת אלא כדי שיהיה בפיו תורת אמת צריך שיהיה עסק התורה שלא על מנת לקבל פרס אלא לעשות שליחותו ית' לבד. ואמר ויהי מורא שמים עליכם כלומר שבעשותו הדברים ע"מ שלא לקבל פרס אלא לאהוב האמת מצד מה שהוא אמת ימשך לו מזה שיקנה לו מדה זו שיהיה מורא שמים עליו. או ירצה שאם יחליש שכלו מהשיג זאת המעלה וירצה לעשות הדברים על מנת לקבל פרס נותן עצה שיהיה מורא שמים עליו ובהיות מורא שמים עליו ימשך לו שיעשה הדברים מצד אמתתם לא מצד התועלת הנמשך מהם עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:3:11
@@ -24405,7 +24541,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:4:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:4:1)
 
 
-**והרב**ר' שמעון בר צמח ז"ל כתב וז"ל יש גורסים קבלו ממנו והיא גרסא המדוקדקת אם הוחזקה עכ"ל:
+**והרב** ר' שמעון בר צמח ז"ל כתב וז"ל יש גורסים קבלו ממנו והיא גרסא המדוקדקת אם הוחזקה עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:4:2
@@ -24533,7 +24669,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:4:17](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:4:17)
 
 
-**יהי ביתך בית ועד לחכמים**מקום מזומן לקבוציהם או להיות להם לאכסניא ותלמוד מהם דברי תורה והזהיר שעם רוב רגילותו בהם לא יקל בעצמו שלא לטרוח בתשמישם אלא כל עוד שיהיה רגיל עמהם יראה בעצמו שמשמשם בחפץ ובהשתוקקות וירבה בכבודם והוא המשל בהתאבקות, וישמשם אפי' תשמיש שאינו ראוי לאיש כערכו והוא המשל בעפר רגליהם וכענין אלישע אשר יצק מים ע"י אליהו. או רצו בזה שאף אם הוא אינו כדאי ללמוד מהם דברי תורה לא ימנע בעבור זה שמ"מ ילמוד מדבריהם מוסר ומדות טובות והוא הדמיון בעפר רגליהם שאף השיחה קלה שלהם נלמד ממנה מוסר או דרך ארץ עכ"ל:
+**יהי ביתך בית ועד לחכמים** מקום מזומן לקבוציהם או להיות להם לאכסניא ותלמוד מהם דברי תורה והזהיר שעם רוב רגילותו בהם לא יקל בעצמו שלא לטרוח בתשמישם אלא כל עוד שיהיה רגיל עמהם יראה בעצמו שמשמשם בחפץ ובהשתוקקות וירבה בכבודם והוא המשל בהתאבקות, וישמשם אפי' תשמיש שאינו ראוי לאיש כערכו והוא המשל בעפר רגליהם וכענין אלישע אשר יצק מים ע"י אליהו. או רצו בזה שאף אם הוא אינו כדאי ללמוד מהם דברי תורה לא ימנע בעבור זה שמ"מ ילמוד מדבריהם מוסר ומדות טובות והוא הדמיון בעפר רגליהם שאף השיחה קלה שלהם נלמד ממנה מוסר או דרך ארץ עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:4:18
@@ -24549,7 +24685,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:4:19](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:4:19)
 
 
-**והוי שותה בצמא את דבריהם**בשיתא סדרי משניות ירושלמית הגרסא כצמא בכ"ף והכל עולה אל טעם אחד שתשתה דבריהם כתאותו של צמא לשתות מים עכ"ל:
+**והוי שותה בצמא את דבריהם** בשיתא סדרי משניות ירושלמית הגרסא כצמא בכ"ף והכל עולה אל טעם אחד שתשתה דבריהם כתאותו של צמא לשתות מים עכ"ל:
 
 
 
@@ -24560,7 +24696,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:5:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:5:1)
 
 
-**הנה**השלם הזה רצה להרחיב ביאורו בחלוקה השלישית של שמעון הצדיק אשר היא גמילות חסדים וצוה ואמר יהי ביתך פתוח לרוחה שלא תפתח פתח במבואת האפלים מקום חשך וצלמות נתיב לא ידעו אדם ואין עובר ושב משם אלא יהי פתחך במקום רוחה בתוך הרחוב מקום עוברים ושבים וימשך מזה שתמיד כל היום יהיו עניים בביתך כי פתחך נוכח פניהם הוא ואינם צריכים לחזר בארחות עקלקלות עד שילאו למצוא הפתח. אח"כ מצאתי שכן פירש החסיד ה"ר יוסף יעבץ ז"ל:
+**הנה** השלם הזה רצה להרחיב ביאורו בחלוקה השלישית של שמעון הצדיק אשר היא גמילות חסדים וצוה ואמר יהי ביתך פתוח לרוחה שלא תפתח פתח במבואת האפלים מקום חשך וצלמות נתיב לא ידעו אדם ואין עובר ושב משם אלא יהי פתחך במקום רוחה בתוך הרחוב מקום עוברים ושבים וימשך מזה שתמיד כל היום יהיו עניים בביתך כי פתחך נוכח פניהם הוא ואינם צריכים לחזר בארחות עקלקלות עד שילאו למצוא הפתח. אח"כ מצאתי שכן פירש החסיד ה"ר יוסף יעבץ ז"ל:
 
 
 ###### Midrash Shmuel on Avot 1:5:2
@@ -24664,7 +24800,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:5:14](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:5:14)
 
 
-**אל תרבה שיחה עם האשה**מלת שיחה נאמר על הדבור לבטלה שאין בו צורך כלל וכן אמרו שיחה בטלה וכן אמרו שיחתן של ת"ח צריכה תלמוד והוא אצלי מה שהיה מייחס דוד המלך ע"ה על עצמו תמיד זאת המלה אפי' בד"ת כענין שאמר עבדך ישיח בחוקיך כל היום היא שיחתי ורבים כאלה, שלרוב ענותנותו היה משפיל עצמו עד שהיה קירא הגייתו בתורה שיחה לומר שהוא חסר הידיעה בעניניו ושאין עיקר בדבריו רק כשיחה שאינה עיקר. והזהירו שלא ירבה שיחה בטלה עם האשה אבל לדבר עמה בעניני צרכי הבית בזה לא הזהירו כי אז אינו גורם רעה לעצמו כי המחשבה טרודה בצורך העצה עכ"ל:
+**אל תרבה שיחה עם האשה** מלת שיחה נאמר על הדבור לבטלה שאין בו צורך כלל וכן אמרו שיחה בטלה וכן אמרו שיחתן של ת"ח צריכה תלמוד והוא אצלי מה שהיה מייחס דוד המלך ע"ה על עצמו תמיד זאת המלה אפי' בד"ת כענין שאמר עבדך ישיח בחוקיך כל היום היא שיחתי ורבים כאלה, שלרוב ענותנותו היה משפיל עצמו עד שהיה קירא הגייתו בתורה שיחה לומר שהוא חסר הידיעה בעניניו ושאין עיקר בדבריו רק כשיחה שאינה עיקר. והזהירו שלא ירבה שיחה בטלה עם האשה אבל לדבר עמה בעניני צרכי הבית בזה לא הזהירו כי אז אינו גורם רעה לעצמו כי המחשבה טרודה בצורך העצה עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:5:15
@@ -24688,7 +24824,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:5:17](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:5:17)
 
 
-**ואל תרבה שיחה עם האשה**כתב הרב רבי מתתיה היצהרי ז"ל כי הדבור מביא לידי הרהור והרהור לידי תאוה ותאוה לידי אהבה ואהבה לידי מעשה וז"ש כי בעד אשה זונה כדי להשיגה תתן לה עד ככר לחם שיש לך לאכול כ"כ ינצחך יצר האהבה שאם תשאל אליך מזון פיך שאין זולתו תמלא משאלה. ואשת כלומר ובעד אשת אפי' תשאלך איש נכבד להמיתו שיש לו נפש יקרה תצודנו ותמיתנו וזה להורות איך יגדל החשק שיעשה מעשים אשר לא יעשו בעדה ומלת אשת אינו סמיך כמו נפל אשת וגו' עכ"ל. ואצלי פי' הכתוב הוא להודיע כי כפי גודל העבירה ואיכותה כך גודל איכות התאוה להשיגה ולכן בעד אשה זונה שהיא אשה מופקרת פנויה שאין איסורה שוה לאיסור אשת איש כדי להשיגה יאבד הונו עד שלא ישאר לו רק ככר לחם להשיב את נפשו כי רועה זונות יאבד הון אמנם אין כאן סכנה של מיתה כי אינו חייב מיתה עליה אמנם האשת איש הנפש שהיא יקרה וחשובה וכל חפצים לא ישוו בה תצוד אותה האשת איש ותמיתנו כי האדם כדי להשיג לבעול אשת איש משים נפשו בכפו כי אפשר שיודע הדבר לבעל ויהרוג אותו או ב"ד הורגין אותו באופן שהאשת איש נפש יקרה תצוד ולכן הזהיר התנא על האשת איש מדין ק"ו כאומרו באשתו אמרו ק"ו באשת חבירו וכו':
+**ואל תרבה שיחה עם האשה** כתב הרב רבי מתתיה היצהרי ז"ל כי הדבור מביא לידי הרהור והרהור לידי תאוה ותאוה לידי אהבה ואהבה לידי מעשה וז"ש כי בעד אשה זונה כדי להשיגה תתן לה עד ככר לחם שיש לך לאכול כ"כ ינצחך יצר האהבה שאם תשאל אליך מזון פיך שאין זולתו תמלא משאלה. ואשת כלומר ובעד אשת אפי' תשאלך איש נכבד להמיתו שיש לו נפש יקרה תצודנו ותמיתנו וזה להורות איך יגדל החשק שיעשה מעשים אשר לא יעשו בעדה ומלת אשת אינו סמיך כמו נפל אשת וגו' עכ"ל. ואצלי פי' הכתוב הוא להודיע כי כפי גודל העבירה ואיכותה כך גודל איכות התאוה להשיגה ולכן בעד אשה זונה שהיא אשה מופקרת פנויה שאין איסורה שוה לאיסור אשת איש כדי להשיגה יאבד הונו עד שלא ישאר לו רק ככר לחם להשיב את נפשו כי רועה זונות יאבד הון אמנם אין כאן סכנה של מיתה כי אינו חייב מיתה עליה אמנם האשת איש הנפש שהיא יקרה וחשובה וכל חפצים לא ישוו בה תצוד אותה האשת איש ותמיתנו כי האדם כדי להשיג לבעול אשת איש משים נפשו בכפו כי אפשר שיודע הדבר לבעל ויהרוג אותו או ב"ד הורגין אותו באופן שהאשת איש נפש יקרה תצוד ולכן הזהיר התנא על האשת איש מדין ק"ו כאומרו באשתו אמרו ק"ו באשת חבירו וכו':
 
 
 ###### Midrash Shmuel on Avot 1:5:18
@@ -24720,7 +24856,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:5:21](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:5:21)
 
 
-**ויהיו עניים בני ביתך**שאם יבא לשאול מה שצריך ישאל ולא יתבייש וכאלו הוא מאנשי ביתך. עוד יש לומר שאם יהיה לך פת חטים ופת שעורים יאכלו בני ביתך השעורים והעניים יאכלו החטים. ואל תרבה שיחה עם האשה כלומר שאם יבאו אורחים אל תקח רשות מאשתך לפי שאינה רוצה באורחין וכמ"ש איוב בחוץ לא ילין גר ועוד אמר אם לא אמרו מתי אהלי מי יתן מבשרו לא נשבע שכל כך היו שונאים אותו עד שהיו אומרים מי יתן לנו מבשר איוב ואע"פ שנאכל הרבה ממנו לא נשבע כלומר לא היינו שבעים. או יתכן שאמר מי יתן מבשרו וגו' כלומר מהבשר שהוא מביא אין אנו שבעין ממנו מצד האורחים שהוא מביא לנו ואוכלים הכל. או אפשר אף שאתה מחוייב לפייס לעני בדברים כמ"ש הכתוב ותפק לרעב נפשך אם אשה ענייה היא לא תרבה עמה שיחה. או אפשר שאף אם מצווה האדם לפייס את אשתו בשעת תשמיש יהיה במיעוט. דברים ולא בריבוי כי מגיד לאדם מה שחו:
+**ויהיו עניים בני ביתך** שאם יבא לשאול מה שצריך ישאל ולא יתבייש וכאלו הוא מאנשי ביתך. עוד יש לומר שאם יהיה לך פת חטים ופת שעורים יאכלו בני ביתך השעורים והעניים יאכלו החטים. ואל תרבה שיחה עם האשה כלומר שאם יבאו אורחים אל תקח רשות מאשתך לפי שאינה רוצה באורחין וכמ"ש איוב בחוץ לא ילין גר ועוד אמר אם לא אמרו מתי אהלי מי יתן מבשרו לא נשבע שכל כך היו שונאים אותו עד שהיו אומרים מי יתן לנו מבשר איוב ואע"פ שנאכל הרבה ממנו לא נשבע כלומר לא היינו שבעים. או יתכן שאמר מי יתן מבשרו וגו' כלומר מהבשר שהוא מביא אין אנו שבעין ממנו מצד האורחים שהוא מביא לנו ואוכלים הכל. או אפשר אף שאתה מחוייב לפייס לעני בדברים כמ"ש הכתוב ותפק לרעב נפשך אם אשה ענייה היא לא תרבה עמה שיחה. או אפשר שאף אם מצווה האדם לפייס את אשתו בשעת תשמיש יהיה במיעוט. דברים ולא בריבוי כי מגיד לאדם מה שחו:
 
 
 
@@ -24731,7 +24867,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:6:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:6:1)
 
 
-**צדקו**מאד דברי המפרשים באמרם כי לפי שאמר יוסי בן יועזר בענין לימוד התורה שיהיה ביתו בית ועד לחכמים אמר על זה יהושע בן פרחיה שאין טוב לאדם שילמד מחכמים רבים בחכמם אחת כי אולי תהיינה סברותיהן שונות זו מזו והתלמיד יתבלבל בזה כי כמו שהמאכלים וריבוי היינות השותים אותם בסעודה אחת מורישים להם חלאים הרבה כן בעיון הרבנים השונים, וכבר אמרו חז"ל על רב יהודה שאין לסמוך על שמועתו משום דמכולי עלמא גמיר ולכן עשה לך רב ר"ל רב אחד וחכם אחד שתלמד מפיו עכ"ל:
+**צדקו** מאד דברי המפרשים באמרם כי לפי שאמר יוסי בן יועזר בענין לימוד התורה שיהיה ביתו בית ועד לחכמים אמר על זה יהושע בן פרחיה שאין טוב לאדם שילמד מחכמים רבים בחכמם אחת כי אולי תהיינה סברותיהן שונות זו מזו והתלמיד יתבלבל בזה כי כמו שהמאכלים וריבוי היינות השותים אותם בסעודה אחת מורישים להם חלאים הרבה כן בעיון הרבנים השונים, וכבר אמרו חז"ל על רב יהודה שאין לסמוך על שמועתו משום דמכולי עלמא גמיר ולכן עשה לך רב ר"ל רב אחד וחכם אחד שתלמד מפיו עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:6:2
@@ -24763,7 +24899,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:6:5](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:6:5)
 
 
-**והוי דן את כל האדם**להוציא אותם שאינם אדם רק כבהמות נדמו:
+**והוי דן את כל האדם** להוציא אותם שאינם אדם רק כבהמות נדמו:
 
 
 ###### Midrash Shmuel on Avot 1:6:6
@@ -24779,7 +24915,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:6:7](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:6:7)
 
 
-**והוי דן את כל האדם לכף זכות**לבינונים כי לצדיק אפי' מעשה רע הוא טוב ולרשע גמור אפי' מעשיו הטובים יש לדונם לכף חובה וכמ"ש שלמה ע"ה משכיל צדיק לבית רשע מסלף רשעים לרע. הכוונה לומר כי בני אדם חושבים כי הצדיקים מפני שאינם יודעים לעשות רע גם אינם מכירים דרכי הרשעים ואין דנים אותם לכף חובה ואין הדבר כן כי משכיל הצדיק ויודע ומכיר בית הרשע ורוע מעלליו יותר מכל שאר בני האדם שאינם מקפידים כל כך ברשעת הרשע ולא יתנו אל לבם אבל הצדיק מקפיד ונותן אל לבו ואפי' מעשיו הטובים שעשה הרשע דן אותו הצדיק לכף חובה וז"ש. מסלף רשעים לרע כי הצדיק מסלף ומטה מעשה טוב של הרשע לרע לומר שלא לשם שמים נתכוון במצוה שעשה אלא להראות טלפים כחזיר כדי שיחזיקו אותו לאיש טוב:
+**והוי דן את כל האדם לכף זכות** לבינונים כי לצדיק אפי' מעשה רע הוא טוב ולרשע גמור אפי' מעשיו הטובים יש לדונם לכף חובה וכמ"ש שלמה ע"ה משכיל צדיק לבית רשע מסלף רשעים לרע. הכוונה לומר כי בני אדם חושבים כי הצדיקים מפני שאינם יודעים לעשות רע גם אינם מכירים דרכי הרשעים ואין דנים אותם לכף חובה ואין הדבר כן כי משכיל הצדיק ויודע ומכיר בית הרשע ורוע מעלליו יותר מכל שאר בני האדם שאינם מקפידים כל כך ברשעת הרשע ולא יתנו אל לבם אבל הצדיק מקפיד ונותן אל לבו ואפי' מעשיו הטובים שעשה הרשע דן אותו הצדיק לכף חובה וז"ש. מסלף רשעים לרע כי הצדיק מסלף ומטה מעשה טוב של הרשע לרע לומר שלא לשם שמים נתכוון במצוה שעשה אלא להראות טלפים כחזיר כדי שיחזיקו אותו לאיש טוב:
 
 
 ###### Midrash Shmuel on Avot 1:6:8
@@ -24803,7 +24939,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:6:10](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:6:10)
 
 
-**והוי דן את כל האדם לכף זכות**אבל אם הוא רשע מפורסם לא יצדק מעשה מעושהו ולא יתפאר הגרזן על החוצב בו וחכמי המוסר אמרו הזהר מחלקת לשון הנבלים כהזהר מן הקשת אשר כל עוד שיוסיף להכנע יוסיף להכות:
+**והוי דן את כל האדם לכף זכות** אבל אם הוא רשע מפורסם לא יצדק מעשה מעושהו ולא יתפאר הגרזן על החוצב בו וחכמי המוסר אמרו הזהר מחלקת לשון הנבלים כהזהר מן הקשת אשר כל עוד שיוסיף להכנע יוסיף להכות:
 
 
 ###### Midrash Shmuel on Avot 1:6:11
@@ -24846,7 +24982,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:7:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:7:1)
 
 
-**המפרשים**זכרונם לברכה הוקשה להם כי בהיות כי רשע הוא יותר רע ומר מן השכן רע וכמו שהביא החסיד הרב רבי יוסף יעבץ ז"ל ראיה לזה מדברי חז"ל ממה שדרשו בפסוק אוי לרשע רע וכי יש רשע שאינו רע וכו' אם כן היה לו לומר בהפך לפי שחיוב ההרחקה היא יותר גדולה משלילת החבור. ונראה לי דאינה קושיא לפי שכל הגדול מחבירו ברשעות אין צריך כל כך אזהרה לאדם להיות מתרחק ממנו כי מעשיו הרעים של הרשע שהם מגונים מאד בעיני אלהים ואדם הם ירחיקוהו וכמ"ש הפייטן חטאי לו יריחון בם שכני אזי ברחו ורחקו מגבולי. ועל דרך זה אמר דוד המלך ע"ה ה' לי בעוזרי וגו' כלומר אם אני צריך עזר והצלה מה' הוא כנגד אותם שמראים את עצמם שהם עוזרי ואולי בקרבם ישימו ארבם ולא אוכל להנצל מהם. אמנם אותם שהם שונאי בגלוי אני אראה בהם ואוכל להשמר מהם וא"צ רק אזהרה מועטת לאדם משלילת חבורו אליו ובזה פשיטא שהאדם הוא בעצמו יתרחק ממנו ולכן אמר ואל תתחבר לרשע אמנם בשכן רע שאינו כ"כ רשע ומעשיו אינם כ"כ מגונים ע"ז צריך אזהרה רבה שיתרחק ממנו כי לא די בשלילת חבורו אליו רק צריך להתרחק ממנו הרחק כמטחוי קשת וע"כ אמר הרחק משכן רע:
+**המפרשים** זכרונם לברכה הוקשה להם כי בהיות כי רשע הוא יותר רע ומר מן השכן רע וכמו שהביא החסיד הרב רבי יוסף יעבץ ז"ל ראיה לזה מדברי חז"ל ממה שדרשו בפסוק אוי לרשע רע וכי יש רשע שאינו רע וכו' אם כן היה לו לומר בהפך לפי שחיוב ההרחקה היא יותר גדולה משלילת החבור. ונראה לי דאינה קושיא לפי שכל הגדול מחבירו ברשעות אין צריך כל כך אזהרה לאדם להיות מתרחק ממנו כי מעשיו הרעים של הרשע שהם מגונים מאד בעיני אלהים ואדם הם ירחיקוהו וכמ"ש הפייטן חטאי לו יריחון בם שכני אזי ברחו ורחקו מגבולי. ועל דרך זה אמר דוד המלך ע"ה ה' לי בעוזרי וגו' כלומר אם אני צריך עזר והצלה מה' הוא כנגד אותם שמראים את עצמם שהם עוזרי ואולי בקרבם ישימו ארבם ולא אוכל להנצל מהם. אמנם אותם שהם שונאי בגלוי אני אראה בהם ואוכל להשמר מהם וא"צ רק אזהרה מועטת לאדם משלילת חבורו אליו ובזה פשיטא שהאדם הוא בעצמו יתרחק ממנו ולכן אמר ואל תתחבר לרשע אמנם בשכן רע שאינו כ"כ רשע ומעשיו אינם כ"כ מגונים ע"ז צריך אזהרה רבה שיתרחק ממנו כי לא די בשלילת חבורו אליו רק צריך להתרחק ממנו הרחק כמטחוי קשת וע"כ אמר הרחק משכן רע:
 
 
 ###### Midrash Shmuel on Avot 1:7:2
@@ -24854,7 +24990,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:7:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:7:2)
 
 
-**ואמר ואל תתיאש מן הפורעניות**ויהיה פורענות כינוי על העבירות והפשעים כמו שפירשו המפרשים אמר אף אם כבר נתתי לך גבול להתרחק מהשכן רע והרשע וכבר עשית ככל אשר צויתיך ונתרחקת מהם עדיין אל תתייאש מן הפורענות שלא תאמר אחר שאני מתרחק מן הרשעים ולא אלמד מדרכיהם הרעים אין לי עוד לחוש שאעבור שום עבירה כי מובטח אני שלא תבא שום תקלה על ידי כיון שאני מתרחק מן הרשעים לז"א עדיין אל תתייאש רק תפחד תמיד כל היום מפני חמת המציק שהוא היצר הרע המציק ומפתה אותך בכל יום תמיד והוי זהיר לעולם שלא ידבק בידך מאומה מעצתו הרעה כי עצתו של אדם ויצרו מתגבר עליו בכל יום כענין צופה רשע לצדיק וגו' ואפילו אם הוא צדיק כל הגדול מחבירו יצרו גדול ממנו ולזה אמר דהע"ה ואהיה תמים עמו ואשתמרה מעוני כלומר כל מה שאני אהיה תמים עמו יתברך אז אצטרך להשתמר מעוני יותר ויותר:
+**ואמר ואל תתיאש מן הפורעניות** ויהיה פורענות כינוי על העבירות והפשעים כמו שפירשו המפרשים אמר אף אם כבר נתתי לך גבול להתרחק מהשכן רע והרשע וכבר עשית ככל אשר צויתיך ונתרחקת מהם עדיין אל תתייאש מן הפורענות שלא תאמר אחר שאני מתרחק מן הרשעים ולא אלמד מדרכיהם הרעים אין לי עוד לחוש שאעבור שום עבירה כי מובטח אני שלא תבא שום תקלה על ידי כיון שאני מתרחק מן הרשעים לז"א עדיין אל תתייאש רק תפחד תמיד כל היום מפני חמת המציק שהוא היצר הרע המציק ומפתה אותך בכל יום תמיד והוי זהיר לעולם שלא ידבק בידך מאומה מעצתו הרעה כי עצתו של אדם ויצרו מתגבר עליו בכל יום כענין צופה רשע לצדיק וגו' ואפילו אם הוא צדיק כל הגדול מחבירו יצרו גדול ממנו ולזה אמר דהע"ה ואהיה תמים עמו ואשתמרה מעוני כלומר כל מה שאני אהיה תמים עמו יתברך אז אצטרך להשתמר מעוני יותר ויותר:
 
 
 ###### Midrash Shmuel on Avot 1:7:3
@@ -24918,7 +25054,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:7:10](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:7:10)
 
 
-**ואל תתייאש מן הפורענות**כיצד בזמן שרואה אדם שהוא מצליח אל יאמר בשביל זכותיו כו' וקרן קיימת לעולם הבא אלא יאמר אוי לי שמא לא ישאר לי זכות לעוה"ב עכ"ל:
+**ואל תתייאש מן הפורענות** כיצד בזמן שרואה אדם שהוא מצליח אל יאמר בשביל זכותיו כו' וקרן קיימת לעולם הבא אלא יאמר אוי לי שמא לא ישאר לי זכות לעוה"ב עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:7:11
@@ -24934,7 +25070,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:7:12](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:7:12)
 
 
-**ואל תתייאש מן הפורענות**אחר שהזהירו על מניעת חברת הרשע הוא מזהירו בהשתדלות קנין החבר טוב כי א"א בלא חבר אוהב שיתקן לו עניניו בעצתו שאף המשכיל שבמשכילים צריך לעצת זולתו. ודרך צחות אני אומר כל הנגעים אדם רואה חוץ מנגעי עצמו ואמרו רז"ל או חברותא או מיתותא וחכמי המוסר אמרו אדם בלא חבר כשמאל בלא ימין ואמרו הטוב שבסוסים צריך לרסן והכשרה שבנשים לבעל והפקח שבאנשים לעצת חבר ואמר החכם לבנו אל ימעט בעיניך שונא אחד ואל ירבו בעיניך אלף אוהבים וידוע שהאהבה תמצא בענוה ובשפלות הרוח כי הגאוה בין אחים יפריד ועל כן אמר שבראות עצמו מוצלח במעשיו אל יתייאש מן הפורענות ויתרשל בגאותו מהיות לו חבר טוב שאמר החכם כי החברה הטובה מצלת מן הרעות:
+**ואל תתייאש מן הפורענות** אחר שהזהירו על מניעת חברת הרשע הוא מזהירו בהשתדלות קנין החבר טוב כי א"א בלא חבר אוהב שיתקן לו עניניו בעצתו שאף המשכיל שבמשכילים צריך לעצת זולתו. ודרך צחות אני אומר כל הנגעים אדם רואה חוץ מנגעי עצמו ואמרו רז"ל או חברותא או מיתותא וחכמי המוסר אמרו אדם בלא חבר כשמאל בלא ימין ואמרו הטוב שבסוסים צריך לרסן והכשרה שבנשים לבעל והפקח שבאנשים לעצת חבר ואמר החכם לבנו אל ימעט בעיניך שונא אחד ואל ירבו בעיניך אלף אוהבים וידוע שהאהבה תמצא בענוה ובשפלות הרוח כי הגאוה בין אחים יפריד ועל כן אמר שבראות עצמו מוצלח במעשיו אל יתייאש מן הפורענות ויתרשל בגאותו מהיות לו חבר טוב שאמר החכם כי החברה הטובה מצלת מן הרעות:
 
 
 ###### Midrash Shmuel on Avot 1:7:13
@@ -24950,7 +25086,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:7:14](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:7:14)
 
 
-**ואל תתייאש מן הפורענות**כלומר אע"פ שצויתיך שלא תתחבר עמהם מ"מ אם תבא להם פורענות הצילם וכענין שאמר הכתוב כי תפגע שור אויבך וארז"ל בפרק אלו מציאות שברשע מדבר כי זה משלמות הנפש וגם הוא קרוב להחזירו למוטב וזהו פירוש ותפלתי ברעותיהם וסמיך ליה ושמעו אמרי כי נעמו ואמר שלמה ע"ה חכם ירא אע"פ שהוא סר מרע לפי שהמקרים לא יודעו ולכן הוא ירא אבל הכסיל הוא מתעבר ואינו סר מרע ואפ"ה הוא בוטח עכ"ל:
+**ואל תתייאש מן הפורענות** כלומר אע"פ שצויתיך שלא תתחבר עמהם מ"מ אם תבא להם פורענות הצילם וכענין שאמר הכתוב כי תפגע שור אויבך וארז"ל בפרק אלו מציאות שברשע מדבר כי זה משלמות הנפש וגם הוא קרוב להחזירו למוטב וזהו פירוש ותפלתי ברעותיהם וסמיך ליה ושמעו אמרי כי נעמו ואמר שלמה ע"ה חכם ירא אע"פ שהוא סר מרע לפי שהמקרים לא יודעו ולכן הוא ירא אבל הכסיל הוא מתעבר ואינו סר מרע ואפ"ה הוא בוטח עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:7:15
@@ -24977,7 +25113,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:8:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:8:1)
 
 
-**בפירוש מלת כעורכי הדיינין**כתב בספר לב אבות וז"ל ואינו רחוק אצלי פירוש מי שפירש שלא יערב לבבו לדון יחידי ולומר אני לבדי בשכלי אערוך שתי כתות דיינים ואפלפל ואוכיח לשני הצדדים דיקא נמי דקאמר אל תעש עצמך ע"כ:
+**בפירוש מלת כעורכי הדיינין** כתב בספר לב אבות וז"ל ואינו רחוק אצלי פירוש מי שפירש שלא יערב לבבו לדון יחידי ולומר אני לבדי בשכלי אערוך שתי כתות דיינים ואפלפל ואוכיח לשני הצדדים דיקא נמי דקאמר אל תעש עצמך ע"כ:
 
 
 ###### Midrash Shmuel on Avot 1:8:2
@@ -25033,7 +25169,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:8:8](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:8:8)
 
 
-**ובספר**לב אבות כתב וז"ל אמר כשיהיו בעלי הדין עומדים לפניך רוצה לומר כשמתעכבים הרבה שניהם לפניך בבלתי רצותם לקבל הדין אז יהיו בעיניך שניהם כאחד כרשעים וכשקל מהרה נפטרין מלפניך ופירש ואמר זאת הפטירה שרוצה לומר כי בנקל קבלו עליהם את הדין ולכן נפטרים מהר אז תחזיקם לזכאים ולצדיקים עכ"ל:
+**ובספר** לב אבות כתב וז"ל אמר כשיהיו בעלי הדין עומדים לפניך רוצה לומר כשמתעכבים הרבה שניהם לפניך בבלתי רצותם לקבל הדין אז יהיו בעיניך שניהם כאחד כרשעים וכשקל מהרה נפטרין מלפניך ופירש ואמר זאת הפטירה שרוצה לומר כי בנקל קבלו עליהם את הדין ולכן נפטרים מהר אז תחזיקם לזכאים ולצדיקים עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:8:9
@@ -25124,7 +25260,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:9:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:9:1)
 
 
-**אפשר**שהזהיר שלא יתנהג הדיין בחקירותיו אל העדים בכבדות ולאט לאט שאם הוא שואל אותם בשובה ונחת שואל מעט ושוהה מעט וחוזר ושואל מעט ושוהה מעט בין כך ובין כך יהיה זמן ופנאי אל העדים לשית עצות בנפשם לחשוב מחשבות להשיב תשובה שקרית ולחזק את דברי עדותם ולכן הזהיר התנא לדיין שני דברים, אחד הוי מרבה לחקור את העדים דהיינו רבוי בכמות רבוי החקירות, ועוד שנית הוי זהיר בדבריך דהיינו שתשאל אותם בזהירות גדול ובמהירות זו אחר זו כדי שלא יהיה להם פנאי לחשוב תשובה שקרית על דבריך. ואמר טעם לשני דברים הללו שמא מתוכם ילמדו לשקר. הכוונה ירא אני שמא בתוך הזמן שאתה מדבר דבריך בנחת הם ילמדו לשקר כי יהיה להם פנאי לחשוב מה שישיבו ולכן הוי זהיר וזריז בקלות גדול שתדבר להם במרוצה שיהיו הדברים שנונים בפיך כחצים ביד גבור ועל המהירות בכל דבר שבקדושה אמר שלמה ע"ה חזית איש מהיר במלאכתו וגו' כלומר אם ראית איש שהוא מהיר במלאכתו מלאכת שמים ומעשה המצות אשר זאת נקראת מלאכתו העיקרית כי לכך נוצר זה האיש לפני מלכים יתיצב בעוה"ב מאן מלכי רבנן בל יתיצב לפני חשוכים הלא הם הרשעים שבגיהנם שהם יושבי חשך וצלמות. ואפשר עוד שהזהיר אל הדיין שיהיה מרבה רבוי חקירות והוי זהיר ובקי אומן בענין החקירות שאם לא תהיה בקי אומן ומחודד בשכלך להכיר בחקירותך בעדים אם דבריהם אמת אם שקר ילמדו כל אדם לשקר ויבואו להעיד עדות שקר שלא יחושו ממך שתתפשם בחקירותך. וז"פ שמא מתוכם כלומר מתוך דבריך שיראו בך שאין אתה יודע לחקור את העדים חקירות רבות ילמדו כל שאר העולם לשקר ולהעיד עדות שקר בפניך כי לא יפחדו מחקירותיך הנפסדות והמעופשות:
+**אפשר** שהזהיר שלא יתנהג הדיין בחקירותיו אל העדים בכבדות ולאט לאט שאם הוא שואל אותם בשובה ונחת שואל מעט ושוהה מעט וחוזר ושואל מעט ושוהה מעט בין כך ובין כך יהיה זמן ופנאי אל העדים לשית עצות בנפשם לחשוב מחשבות להשיב תשובה שקרית ולחזק את דברי עדותם ולכן הזהיר התנא לדיין שני דברים, אחד הוי מרבה לחקור את העדים דהיינו רבוי בכמות רבוי החקירות, ועוד שנית הוי זהיר בדבריך דהיינו שתשאל אותם בזהירות גדול ובמהירות זו אחר זו כדי שלא יהיה להם פנאי לחשוב תשובה שקרית על דבריך. ואמר טעם לשני דברים הללו שמא מתוכם ילמדו לשקר. הכוונה ירא אני שמא בתוך הזמן שאתה מדבר דבריך בנחת הם ילמדו לשקר כי יהיה להם פנאי לחשוב מה שישיבו ולכן הוי זהיר וזריז בקלות גדול שתדבר להם במרוצה שיהיו הדברים שנונים בפיך כחצים ביד גבור ועל המהירות בכל דבר שבקדושה אמר שלמה ע"ה חזית איש מהיר במלאכתו וגו' כלומר אם ראית איש שהוא מהיר במלאכתו מלאכת שמים ומעשה המצות אשר זאת נקראת מלאכתו העיקרית כי לכך נוצר זה האיש לפני מלכים יתיצב בעוה"ב מאן מלכי רבנן בל יתיצב לפני חשוכים הלא הם הרשעים שבגיהנם שהם יושבי חשך וצלמות. ואפשר עוד שהזהיר אל הדיין שיהיה מרבה רבוי חקירות והוי זהיר ובקי אומן בענין החקירות שאם לא תהיה בקי אומן ומחודד בשכלך להכיר בחקירותך בעדים אם דבריהם אמת אם שקר ילמדו כל אדם לשקר ויבואו להעיד עדות שקר שלא יחושו ממך שתתפשם בחקירותך. וז"פ שמא מתוכם כלומר מתוך דבריך שיראו בך שאין אתה יודע לחקור את העדים חקירות רבות ילמדו כל שאר העולם לשקר ולהעיד עדות שקר בפניך כי לא יפחדו מחקירותיך הנפסדות והמעופשות:
 
 
 ###### Midrash Shmuel on Avot 1:9:2
@@ -25159,7 +25295,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:10:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:10:1)
 
 
-**כוונת**השלם הזה לומר שלא יהיה אוהב שכר המלאכה שנוטל על עשיתה ושונא המלאכה עצמה וקץ בה בעת שהוא טורח ויגע בה אלא יהיה שמח עם המלאכה עצמה ויהנה וישמח בעת עשיתה כאילו אינה עליו לטורח ועל כזה אמרו רז"ל גדול הנהנה מיגיעו יותר מירא שמים ר"ל לא שיהנה משכר היגיעה וממה שנותנין לו בשכרו על מלאכתו אלא יהי' נהנה ושמח מן היגיעה עצמה ושמח במה שחלקו לו מן השמים להיות בעל מלאכה. ולפי שיש אומנות בזויה כמו סנדלר ופחמי וכיוצא ועל כזה אמר ושנא את הרבנות אף שתהיה אדם גדול ורבן שנא את הרבנות ואהוב מלאכתך שכן היו עושים גדולי החכמים שיש מהם שהיה סנדלר או פחמי או כורת עצים מן היער. ואמר כי בהיותך אוהב את המלאכה אל תתודע לרשות לא תהיה נתפס למלכות כי דרך שלטון העיר לתפוס האיש שאין לו שום מלאכה כי אומר עליו שהוא גנב או קוביוסטוס כיון שאין לו מלאכה לפרנס את עצמו ובהיותך אוהב את המלאכה אתה ניצול מן השלטון ואל תתודע אליו:
+**כוונת** השלם הזה לומר שלא יהיה אוהב שכר המלאכה שנוטל על עשיתה ושונא המלאכה עצמה וקץ בה בעת שהוא טורח ויגע בה אלא יהיה שמח עם המלאכה עצמה ויהנה וישמח בעת עשיתה כאילו אינה עליו לטורח ועל כזה אמרו רז"ל גדול הנהנה מיגיעו יותר מירא שמים ר"ל לא שיהנה משכר היגיעה וממה שנותנין לו בשכרו על מלאכתו אלא יהי' נהנה ושמח מן היגיעה עצמה ושמח במה שחלקו לו מן השמים להיות בעל מלאכה. ולפי שיש אומנות בזויה כמו סנדלר ופחמי וכיוצא ועל כזה אמר ושנא את הרבנות אף שתהיה אדם גדול ורבן שנא את הרבנות ואהוב מלאכתך שכן היו עושים גדולי החכמים שיש מהם שהיה סנדלר או פחמי או כורת עצים מן היער. ואמר כי בהיותך אוהב את המלאכה אל תתודע לרשות לא תהיה נתפס למלכות כי דרך שלטון העיר לתפוס האיש שאין לו שום מלאכה כי אומר עליו שהוא גנב או קוביוסטוס כיון שאין לו מלאכה לפרנס את עצמו ובהיותך אוהב את המלאכה אתה ניצול מן השלטון ואל תתודע אליו:
 
 
 ###### Midrash Shmuel on Avot 1:10:2
@@ -25231,7 +25367,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:10:10](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:10:10)
 
 
-**ושנא את הרבנות**אם המלך שהוא רב ושלטון על גופך והוא מפתה אותך להעדן היצה"ר.
+**ושנא את הרבנות** אם המלך שהוא רב ושלטון על גופך והוא מפתה אותך להעדן היצה"ר.
 
 
 ###### Midrash Shmuel on Avot 1:10:11
@@ -25239,7 +25375,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:10:11](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:10:11)
 
 
-**ואל תתודע לרשות**אם תאהוב את המלאכה ותשנא את הרבנות לא תירא ממדת הדין שהיא מזקת לך שהרשות נתון לה להזיק לראויים להזיק עכ"ל:
+**ואל תתודע לרשות** אם תאהוב את המלאכה ותשנא את הרבנות לא תירא ממדת הדין שהיא מזקת לך שהרשות נתון לה להזיק לראויים להזיק עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:10:12
@@ -25258,7 +25394,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:11:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:11:1)
 
 
-**המפרשים**פירשו כי פי' שם אבטליון הוא אב לקטנים כי טליא בלשון ארמי קטן ולכן אפשר שחס על התלמידים הקטנים אשר לא ישתו מן המים הרעים וימותו ולכן בא להזהיר לחכמים כדי להזהיר הגדולים על הקטנים:
+**המפרשים** פירשו כי פי' שם אבטליון הוא אב לקטנים כי טליא בלשון ארמי קטן ולכן אפשר שחס על התלמידים הקטנים אשר לא ישתו מן המים הרעים וימותו ולכן בא להזהיר לחכמים כדי להזהיר הגדולים על הקטנים:
 
 
 ###### Midrash Shmuel on Avot 1:11:2
@@ -25309,7 +25445,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:12:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:12:1)
 
 
-**אפשר**לפרש אוהב שלום שלא יהיה בעל מריבה ורודף שלום כי אף אם השלום היה בורח ממנו יהיה הוא רודף אחריו שאם חברך אינו רוצה להשלים עמך אתה תרדוף אחריו לפייסו ולשניהם כוון כמש"ה בקש שלום ורדפהו הרי במה שאמר בקש אוהב שלום אמור ובמה שאמר ורדפהו כוון שיהיה רודף שלום אפי' שהשלום יהיה בורח ממנו. ואפשר עוד שאמר הוי מתלמידיו של אהרן ולא אמר הוי אוהב שלום לפי שכל אדם בעיני עצמו הוא אוהב שלום ואף אם הוא איש ריב ומדון אינו רואה חובה לעצמו לכן נתן לו גבול לומר כ"ז שאין אתה כמו אהרן אין אתה אוהב שלום ולא אמר הוי כאהרן כי הלואי שיהיה   כאחד מתלמידיו כי כמוהו ממש א"א בעולם ולכן אמר על הפחות הוי מתלמידיו אף אם לא תהיה ממש כמוהו. ואמר מתלמידיו ולא אמר וכתלמידיו בכ"ף לפי שדי לו שאינו ממש כאהרן על הפחות יהיה מתלמידיו ממש ולא כתלמידיו בכ"ף הדמיון ואמר אוהב שלום לעצמו ובביתו ורודף שלום לאחרים ליתן שלום בין אדם לחבירו ובין איש לאשתו וזהו לשון רודף שהוא רודף והולך ברגליו לבית חבירו ליתן שלום בינו לבין אשתו וצריך תחלה שיהיה הוא אוהב שלום לעצמו וכיון שהוא דבר טוב השלום בעיניו ואוהב אותו לעצמו ימשך לו מזה גם כן שיתן שלום בין אחרים ואמר אהוב את הבריות כלו' במה שהם בריותיו יתברך ולא מפני ההנאה המגיע לך מהם, ותהיה מקרבו לתורה לא כאשר היה עושה שמאי לאותם שבאו אליו ללמדם תורה על רגל אחת והיה דוחה אותם כי בזה היה מרחיק את לבם מן התורה שהיה נראה בעיניהם דבר זר ורחוק להם לידע כל התורה ולכן אמר הלל כי צריך לראות בעיניהם שהוא קרוב ודבר נקל מאד להם לידע כל התורה כדי שלא יתייאשו מללמוד התורה וז"ש מקרבן לתורה ומראה בעיניהם שהיא קרובה להם ושלא דבר ריק הוא מהם אלא שיכולים ללמוד כולה על רגל אחת:
+**אפשר** לפרש אוהב שלום שלא יהיה בעל מריבה ורודף שלום כי אף אם השלום היה בורח ממנו יהיה הוא רודף אחריו שאם חברך אינו רוצה להשלים עמך אתה תרדוף אחריו לפייסו ולשניהם כוון כמש"ה בקש שלום ורדפהו הרי במה שאמר בקש אוהב שלום אמור ובמה שאמר ורדפהו כוון שיהיה רודף שלום אפי' שהשלום יהיה בורח ממנו. ואפשר עוד שאמר הוי מתלמידיו של אהרן ולא אמר הוי אוהב שלום לפי שכל אדם בעיני עצמו הוא אוהב שלום ואף אם הוא איש ריב ומדון אינו רואה חובה לעצמו לכן נתן לו גבול לומר כ"ז שאין אתה כמו אהרן אין אתה אוהב שלום ולא אמר הוי כאהרן כי הלואי שיהיה   כאחד מתלמידיו כי כמוהו ממש א"א בעולם ולכן אמר על הפחות הוי מתלמידיו אף אם לא תהיה ממש כמוהו. ואמר מתלמידיו ולא אמר וכתלמידיו בכ"ף לפי שדי לו שאינו ממש כאהרן על הפחות יהיה מתלמידיו ממש ולא כתלמידיו בכ"ף הדמיון ואמר אוהב שלום לעצמו ובביתו ורודף שלום לאחרים ליתן שלום בין אדם לחבירו ובין איש לאשתו וזהו לשון רודף שהוא רודף והולך ברגליו לבית חבירו ליתן שלום בינו לבין אשתו וצריך תחלה שיהיה הוא אוהב שלום לעצמו וכיון שהוא דבר טוב השלום בעיניו ואוהב אותו לעצמו ימשך לו מזה גם כן שיתן שלום בין אחרים ואמר אהוב את הבריות כלו' במה שהם בריותיו יתברך ולא מפני ההנאה המגיע לך מהם, ותהיה מקרבו לתורה לא כאשר היה עושה שמאי לאותם שבאו אליו ללמדם תורה על רגל אחת והיה דוחה אותם כי בזה היה מרחיק את לבם מן התורה שהיה נראה בעיניהם דבר זר ורחוק להם לידע כל התורה ולכן אמר הלל כי צריך לראות בעיניהם שהוא קרוב ודבר נקל מאד להם לידע כל התורה כדי שלא יתייאשו מללמוד התורה וז"ש מקרבן לתורה ומראה בעיניהם שהיא קרובה להם ושלא דבר ריק הוא מהם אלא שיכולים ללמוד כולה על רגל אחת:
 
 
 ###### Midrash Shmuel on Avot 1:12:2
@@ -25352,7 +25488,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:13:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:13:1)
 
 
-**מאמר**זה הוא מקושר עם הקודם שאמר הוי מתלמידיו של אהרן כו' ואמר כאן כי מי שיהיה אוהב שלום ורודף שלום גם אחרי מותו ימשך שמו הטוב וכמו שהיה באהרן הכהן וכמו שאמרו רז"ל גביה ויבכו אותו כל בית ישראל דמשום שהיה נותן שלום בין איש לאשתו אפי' הנשים בכו אותו וז"ש נגד שמא כלומר אותו שהוא מתלמידיו של אהרן נגד ונמשך שמו הטוב אף אחר שנפטר מן העולם ושאבד שמו מהעולם הזה כענין הצדיק אבד לדורו אבד וכן הוא אומר טוב שם משמן טוב ויותר קונה השם טוב ביום המות ממה שקנה מיום הולדו ועד עתה וז"ש ויום המות מיום הולדו ומי שאינו מוסיף לבכותו ולסופדו ולספר בשבחו אחר שנפטר יכרת מן העולם וז"ש ודלא מוסיף לספר במעשיו הטובים יסף וימות בלא עתו וכמאמרם ז"ל מי שאינו מוריד דמעות על אדם כשר ראוי לקברו בחייו ומי שאינו רוצה להיות מתלמידיו של אהרן ללמוד ממעשיו כדאמרן וז"ש ודלא יליף שאינו רוצה ללמוד מאהרן קטלא חייב, וגם קטלא חייב נמי מי שהוא משתמש בתענוגי העולם הזה ובכבוד המדומה שהכל הוא עובר כצל וז"ש ודאשתמש בתגא חלף כלומר מי שהוא משתמש בכתר העובר שהוא כבוד העולם הזה דמיד חלף והלך לו ג"כ זה חייב קטלא והכל קאי אקטלא חייב דקאמר. ואפשר עוד בשנדקדק השינוי שבא מדברי התנא דמעיקרא אמר שמא ואחר כך אמר שמיה בכינוי אליו והכי היה לו לכתוב נגד שמא אבד שמא או נגד שמיה אבד שמיה הכל בכינוי אליו אלא הכוונה להשמיענו כי אין שם טוב של האדם נמשך עד שישפיל עצמו בתכלית השפלות עד עפר יגיע עד שכל השם שהיה לו עד עתה איבד אותו בשפלותו ואז הקב"ה מקים מעפר דל ומאשפות ירים אותו וימשך לו בעולם שם טוב ושמעו יהיה הולך בכל הארץ. וז"ש נגד שמא כלומר תדע לך אימתי נגד ונמשך שם טוב לאדם וקורא לו שם חדש כשאבד שמיה הקדום בו מקודם ולכן באבד אמר שמיה שהוא בכינוי אליו שמדבר על שמו הקדום לו וגבי נגד אמר שמא סתם שהוא שם טוב חדש שימשך לו עתה מה שלא היה לו מקודם וכן מצינו באברהם שנאמר לו לך לך מארצך וגו' כדי שיאבד ממנו שמו הקדום לו ואחר כך ואעשך וגו' ואגדלה שמך וקורא לך שם חדש:
+**מאמר** זה הוא מקושר עם הקודם שאמר הוי מתלמידיו של אהרן כו' ואמר כאן כי מי שיהיה אוהב שלום ורודף שלום גם אחרי מותו ימשך שמו הטוב וכמו שהיה באהרן הכהן וכמו שאמרו רז"ל גביה ויבכו אותו כל בית ישראל דמשום שהיה נותן שלום בין איש לאשתו אפי' הנשים בכו אותו וז"ש נגד שמא כלומר אותו שהוא מתלמידיו של אהרן נגד ונמשך שמו הטוב אף אחר שנפטר מן העולם ושאבד שמו מהעולם הזה כענין הצדיק אבד לדורו אבד וכן הוא אומר טוב שם משמן טוב ויותר קונה השם טוב ביום המות ממה שקנה מיום הולדו ועד עתה וז"ש ויום המות מיום הולדו ומי שאינו מוסיף לבכותו ולסופדו ולספר בשבחו אחר שנפטר יכרת מן העולם וז"ש ודלא מוסיף לספר במעשיו הטובים יסף וימות בלא עתו וכמאמרם ז"ל מי שאינו מוריד דמעות על אדם כשר ראוי לקברו בחייו ומי שאינו רוצה להיות מתלמידיו של אהרן ללמוד ממעשיו כדאמרן וז"ש ודלא יליף שאינו רוצה ללמוד מאהרן קטלא חייב, וגם קטלא חייב נמי מי שהוא משתמש בתענוגי העולם הזה ובכבוד המדומה שהכל הוא עובר כצל וז"ש ודאשתמש בתגא חלף כלומר מי שהוא משתמש בכתר העובר שהוא כבוד העולם הזה דמיד חלף והלך לו ג"כ זה חייב קטלא והכל קאי אקטלא חייב דקאמר. ואפשר עוד בשנדקדק השינוי שבא מדברי התנא דמעיקרא אמר שמא ואחר כך אמר שמיה בכינוי אליו והכי היה לו לכתוב נגד שמא אבד שמא או נגד שמיה אבד שמיה הכל בכינוי אליו אלא הכוונה להשמיענו כי אין שם טוב של האדם נמשך עד שישפיל עצמו בתכלית השפלות עד עפר יגיע עד שכל השם שהיה לו עד עתה איבד אותו בשפלותו ואז הקב"ה מקים מעפר דל ומאשפות ירים אותו וימשך לו בעולם שם טוב ושמעו יהיה הולך בכל הארץ. וז"ש נגד שמא כלומר תדע לך אימתי נגד ונמשך שם טוב לאדם וקורא לו שם חדש כשאבד שמיה הקדום בו מקודם ולכן באבד אמר שמיה שהוא בכינוי אליו שמדבר על שמו הקדום לו וגבי נגד אמר שמא סתם שהוא שם טוב חדש שימשך לו עתה מה שלא היה לו מקודם וכן מצינו באברהם שנאמר לו לך לך מארצך וגו' כדי שיאבד ממנו שמו הקדום לו ואחר כך ואעשך וגו' ואגדלה שמך וקורא לך שם חדש:
 
 
 ###### Midrash Shmuel on Avot 1:13:2
@@ -25400,7 +25536,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:13:7](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:13:7)
 
 
-**ודאשתמש בתגא חלף**אזהרה למשתמש בת"ח. ויש מי שפירש זה המשתמש בשמות הקדש או בתגי התורה לפי שכל תג ותג יש לו סוד נעלם עכ"ל:
+**ודאשתמש בתגא חלף** אזהרה למשתמש בת"ח. ויש מי שפירש זה המשתמש בשמות הקדש או בתגי התורה לפי שכל תג ותג יש לו סוד נעלם עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:13:8
@@ -25432,7 +25568,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:13:11](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:13:11)
 
 
-**ודלא מוסיף יסף**שנו רבותינו שאם אינו מחזר על שמועתו סוף שמשכח את כולו וזהו יסף ששמועתו נספה וכלה הוא בידו כמו וזכרם לא יסוף מזרעם עכ"ל:
+**ודלא מוסיף יסף** שנו רבותינו שאם אינו מחזר על שמועתו סוף שמשכח את כולו וזהו יסף ששמועתו נספה וכלה הוא בידו כמו וזכרם לא יסוף מזרעם עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:13:12
@@ -25448,7 +25584,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:13:13](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:13:13)
 
 
-**ודאשתמש בתגא חלף**פי' מי שהוא מקבל תשמיש מצורבא מרבנן שהוא נקרא עטרה על שהוא מעטר את מקומו ומהדרו חלף שיהיה לו עונש אלא א"כ הוא תלמידו עכ"ל:
+**ודאשתמש בתגא חלף** פי' מי שהוא מקבל תשמיש מצורבא מרבנן שהוא נקרא עטרה על שהוא מעטר את מקומו ומהדרו חלף שיהיה לו עונש אלא א"כ הוא תלמידו עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 1:13:14
@@ -25488,7 +25624,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:13:18](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:13:18)
 
 
-**ודאשתמש בתגא וכו'**שלא ישתמש אדם בכתרה של תורה ומה שאמר תגא סתם ולא פירש של תורה לפי שסתם כתר כתרה של תורה כי כל הכתרים זולתה אינן כלום עכ"ל:
+**ודאשתמש בתגא וכו'** שלא ישתמש אדם בכתרה של תורה ומה שאמר תגא סתם ולא פירש של תורה לפי שסתם כתר כתרה של תורה כי כל הכתרים זולתה אינן כלום עכ"ל:
 
 
 
@@ -25499,7 +25635,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:14:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:14:1)
 
 
-**לפי**שעיקר העבודה והיראה אל האדם היא בהיותו בחור שיצרו מתגבר עליו ואעפ"כ כובש אותו תחתיו וכענין אשרי איש ירא את ה' בעודו איש כי אז הוא ברשות עצמו לעשות מה שירצה כי אחרי זקנתו כבר אין לו כח בגופו לעשות שום עבירה לכן אמר התנא אם בעת זקנתי שכבר אין אני גובר בגופי ובעצמי אני שב אל אלהי מי ילמד עלי סנגוריא כולם יאמרו שעל שאין בי כח לחטוא לכך אני שב בתשובה וזה שאמר אם אני כבר זקנתי מהיות איש ואין אני גובר בגופי שכבר אפס כחי אם כן כל הטובה שאעשה לא תהיה לי לסניגור וזה שאמר מי לי מי ילמד עלי זכות אבל כשאני עובד את אלהי בעוד שאני בחור שאני לעצמי וברשותי וזה שאמר וכשאני לעצמי ואז אני עובד את בוראי דבר גדול אני עושה וזה שאמר מה אני מלשון מה רב טובך כלומר כמה וכמה טובה אני עושה וכיון שכן ראוי לי לעבוד את בוראי בימי בחרותי שאם לא עכשיו שהם ימי הבחרות אימתי אעבוד כי בימי הזקנה אין עבודתי נחשבת כלום וכדאמרן:
+**לפי** שעיקר העבודה והיראה אל האדם היא בהיותו בחור שיצרו מתגבר עליו ואעפ"כ כובש אותו תחתיו וכענין אשרי איש ירא את ה' בעודו איש כי אז הוא ברשות עצמו לעשות מה שירצה כי אחרי זקנתו כבר אין לו כח בגופו לעשות שום עבירה לכן אמר התנא אם בעת זקנתי שכבר אין אני גובר בגופי ובעצמי אני שב אל אלהי מי ילמד עלי סנגוריא כולם יאמרו שעל שאין בי כח לחטוא לכך אני שב בתשובה וזה שאמר אם אני כבר זקנתי מהיות איש ואין אני גובר בגופי שכבר אפס כחי אם כן כל הטובה שאעשה לא תהיה לי לסניגור וזה שאמר מי לי מי ילמד עלי זכות אבל כשאני עובד את אלהי בעוד שאני בחור שאני לעצמי וברשותי וזה שאמר וכשאני לעצמי ואז אני עובד את בוראי דבר גדול אני עושה וזה שאמר מה אני מלשון מה רב טובך כלומר כמה וכמה טובה אני עושה וכיון שכן ראוי לי לעבוד את בוראי בימי בחרותי שאם לא עכשיו שהם ימי הבחרות אימתי אעבוד כי בימי הזקנה אין עבודתי נחשבת כלום וכדאמרן:
 
 
 ###### Midrash Shmuel on Avot 1:14:2
@@ -25598,7 +25734,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:15:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:15:1)
 
 
-**משום**דרבי שמעון אמר אל תעש תפלתך קבע שהכוונה לא תחשוב שתפלתך היא ראויה להתקבל וקבועה היא לבא עליך כל מה ששאלת וע"כ אמר שמאי כי אף שבתפלה ראוי שלא יחשוב כן בעסק התורה יוכל האדם לחשוב שבשכרה ימלא כל משאלותיו ושהיא קבע לבא עליו כל מה שישאל כי תלמוד תורה כנגד כולם. ואמר אמור מעט ועשה הרבה שיעשה צדקה פעמים הרבה בלי שום נדר קודם אל המעשה ולא ידור אלא פעם ביובל כי טוב שלא תדור וז"ש אמור מעט כלומר תדור פעמים מועטות על צד ההכרח ורוב הפעמים עשה הצדקה בלי נדר וז"ש ועשה הרבה וז"ש הכתוב מוצא שפתיך תשמור הנדר שרוצה לצאת משפתיך שמור אותו שלא יצא אלא עשה הצדקה בלי שום נדר כי טוב אשר לא תדור וא"ת כשאני עושה הצדקה אני נותן פרוטה אחת והנדר כשאני נודר אני נודר הרבה לכן אמר ועשית כאשר נדרת עשה מה שתעשה בלא שום נדר כמו אם היית נודר וז"ש כאשר רדרת וכשם שהיית נודר הרבה כן עשה הרבה מבלי שום נדר שהרי מה שאתה נודר בפיך הוא מה שנדר לבך וז"ש נדבה אשר דברת בפיך כלומר נדבת לבך הוא מה שדברת ונדרת בפיך ולהורות בפני רבים שאתה נדיב לב ובעל צדקה דלאו ברשיעי ושופטני עסקינן וכיון שהוא נדבת לבך לאהבת ה' כן תעשה בלא נדר הרבה כאלו היית נודר:
+**משום** דרבי שמעון אמר אל תעש תפלתך קבע שהכוונה לא תחשוב שתפלתך היא ראויה להתקבל וקבועה היא לבא עליך כל מה ששאלת וע"כ אמר שמאי כי אף שבתפלה ראוי שלא יחשוב כן בעסק התורה יוכל האדם לחשוב שבשכרה ימלא כל משאלותיו ושהיא קבע לבא עליו כל מה שישאל כי תלמוד תורה כנגד כולם. ואמר אמור מעט ועשה הרבה שיעשה צדקה פעמים הרבה בלי שום נדר קודם אל המעשה ולא ידור אלא פעם ביובל כי טוב שלא תדור וז"ש אמור מעט כלומר תדור פעמים מועטות על צד ההכרח ורוב הפעמים עשה הצדקה בלי נדר וז"ש ועשה הרבה וז"ש הכתוב מוצא שפתיך תשמור הנדר שרוצה לצאת משפתיך שמור אותו שלא יצא אלא עשה הצדקה בלי שום נדר כי טוב אשר לא תדור וא"ת כשאני עושה הצדקה אני נותן פרוטה אחת והנדר כשאני נודר אני נודר הרבה לכן אמר ועשית כאשר נדרת עשה מה שתעשה בלא שום נדר כמו אם היית נודר וז"ש כאשר רדרת וכשם שהיית נודר הרבה כן עשה הרבה מבלי שום נדר שהרי מה שאתה נודר בפיך הוא מה שנדר לבך וז"ש נדבה אשר דברת בפיך כלומר נדבת לבך הוא מה שדברת ונדרת בפיך ולהורות בפני רבים שאתה נדיב לב ובעל צדקה דלאו ברשיעי ושופטני עסקינן וכיון שהוא נדבת לבך לאהבת ה' כן תעשה בלא נדר הרבה כאלו היית נודר:
 
 
 ###### Midrash Shmuel on Avot 1:15:2
@@ -25614,7 +25750,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:15:3](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:15:3)
 
 
-**והוי מקבל את כל האדם בשמחה**כלומר אע"פ שתעשה תורתך עיקר ותלמוד תמיד התנהג עם הבריות ביושר ולא מפני הלימוד תפרוש מהם רק קבלם בשמחה ובגילה ומתוך כך ישלמו מעשיך ע"כ:
+**והוי מקבל את כל האדם בשמחה** כלומר אע"פ שתעשה תורתך עיקר ותלמוד תמיד התנהג עם הבריות ביושר ולא מפני הלימוד תפרוש מהם רק קבלם בשמחה ובגילה ומתוך כך ישלמו מעשיך ע"כ:
 
 
 ###### Midrash Shmuel on Avot 1:15:4
@@ -25697,7 +25833,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:16:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:16:1)
 
 
-**אפשר**שכוונת השלם הזה להזהיר לאדם שלא ילמוד תורה אלא מרב אחד בלבד ולא ליגמר מכולא עלמא שכן מצינו שאחז"ל על רב יהודה שאין לסמוך על שמועתו משום דמכולי עלמא גמר ועל זה הזהיר רבן גמליאל ואמר עשה לך רב אחד לבד ובזה תרויח שתסתלק מן הספק שאם אתה לומד משנים או שלשה רבנים יתערבב שכלך כי לפי מה שקבלת מרב זה תאסור ולפי מה שקבלת מן הרב השני תצטרך להתיר נמצאת שאתה בספק שאין אתה יודע לאיזה צד תהיה נוטה ואיזה הדרך ישכון אור ולכן עשה לך רב אחד ובזה תסתלק מן הספק:
+**אפשר** שכוונת השלם הזה להזהיר לאדם שלא ילמוד תורה אלא מרב אחד בלבד ולא ליגמר מכולא עלמא שכן מצינו שאחז"ל על רב יהודה שאין לסמוך על שמועתו משום דמכולי עלמא גמר ועל זה הזהיר רבן גמליאל ואמר עשה לך רב אחד לבד ובזה תרויח שתסתלק מן הספק שאם אתה לומד משנים או שלשה רבנים יתערבב שכלך כי לפי מה שקבלת מרב זה תאסור ולפי מה שקבלת מן הרב השני תצטרך להתיר נמצאת שאתה בספק שאין אתה יודע לאיזה צד תהיה נוטה ואיזה הדרך ישכון אור ולכן עשה לך רב אחד ובזה תסתלק מן הספק:
 
 
 ###### Midrash Shmuel on Avot 1:16:2
@@ -25737,7 +25873,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:16:6](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:16:6)
 
 
-**ואל תרבה לעשר אומדות**כלומר אל תבקש גדולה לעצמך ותראה לאנשים שאתה בקי בהוראה ושאינך צריך לעיין בדין כי אם לפי אומד דעתך אתה מדמה הענינים ותוציא הסברא וההוראה בלשון מעשה כי מלתא אגב אורחיה קמ"ל. והנה ר"ג ג"כ בא לחזק דברי הקבלה. האחד כנגד מה שאמר הוו מתונים בדין אמר עשה לך רב כמו שביארנו. וכנגד מ"ש והעמידו תלמידים הרבה אמר והסתלק מן הספק שבדברי התלמידים יצא הדין לאור. וכנגד ועשו סייג לתורה אמר ואל תרבה לעשר אומדות והוא שיהיה חכם בקי מוציא הדין על פי התורה לא על פי השכל וזה יהיה סיבה שלא תתבזה תורתו וזהו סייג לתורה:
+**ואל תרבה לעשר אומדות** כלומר אל תבקש גדולה לעצמך ותראה לאנשים שאתה בקי בהוראה ושאינך צריך לעיין בדין כי אם לפי אומד דעתך אתה מדמה הענינים ותוציא הסברא וההוראה בלשון מעשה כי מלתא אגב אורחיה קמ"ל. והנה ר"ג ג"כ בא לחזק דברי הקבלה. האחד כנגד מה שאמר הוו מתונים בדין אמר עשה לך רב כמו שביארנו. וכנגד מ"ש והעמידו תלמידים הרבה אמר והסתלק מן הספק שבדברי התלמידים יצא הדין לאור. וכנגד ועשו סייג לתורה אמר ואל תרבה לעשר אומדות והוא שיהיה חכם בקי מוציא הדין על פי התורה לא על פי השכל וזה יהיה סיבה שלא תתבזה תורתו וזהו סייג לתורה:
 
 
 ###### Midrash Shmuel on Avot 1:16:7
@@ -25772,7 +25908,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:17:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:17:1)
 
 
-**הרשב"ם**ז"ל פירש שזהו רבן שמעון מהרוגי מלכות ומה שלא אמר רבן שמעון אומר שמא קודם שנסמך נשיא אמר דברים אלו וקבעום על שמו בילדותו שאמרם באותו זמן וכתב ז"ל שקצת קשה לזה שאמר כל ימי ואין אומר כן אלא מי שהוא זקן ושמא לא נתמנה נשיא אלא בסוף ימיו כי אביו רבן גמליאל הזקן האריך ימים וכוונת כל ימי גדלתי בין החכמים לומר לך ראוי לסמוך עלי בזה כי הרבה בדקתיו ונסיתיו ומצאתיו אמת. ולא מצאתי לגוף טוב משתיקה ואפי' שיבזוהו ויחרפוהו ישתוק כמאמר שלמה אל תען כסיל כאולתו ואמר אחד מהחכמים בצותו לבנו מי שאינו סובל דבר אחד ישמע דברים רבים. ואמר אחר לא תוכל להלחם עם נבל כמו שתחריש לו ובזה תכניעו ותשיב צור חרבו ואמרו חז"ל כי השומע חרפתו ואינו משיב עליו הכתוב אומר ואוהביו כצאת השמש בגבורתו ודימו שומע חרפתו ואינו משיב לשמש כי כמו שהשמש שמע חרפתו מהלבנה שקטרגה ואמרה א"א לשני מלכים שישתמשו בכתר אחד ואמר לה לכי ומעטי את עצמך כן השומע חרפתו ואינו משיב האיש המחרפו יתמעט והוא יאור באור החיים כמו השמש בגבורתו וכוונת בגבורתו כשיהיה אור השמש שבעתים כאור שבעת הימים שיגדל אורו שלש מאות וארבעים ושלשה פעמים יותר מעכשיו וכמו שתרגם יונתן בן עוזיאל ובהיות השתיקה יפה עד מאד בא להזהיר לתלמידים שהם גדילים בין החכמים כמו שהיה הוא בעודו תלמיד לשתוק בפני רבותיו. אבל הרב מצוה עליו שלא לשתוק רק ללמד לתלמידיו. אמנם יש עליו אזהרה למעט הדברים במה שאין צורך וכמו שאמרו רז"ל לעולם ישנה אדם לתלמידיו בדרך קצרה אמנם בשתיקה לא הזהיר אלא לתלמידים אשר הם גדילים בין החכמים רבותם, ע"כ תורף דבריו ז"ל:
+**הרשב"ם** ז"ל פירש שזהו רבן שמעון מהרוגי מלכות ומה שלא אמר רבן שמעון אומר שמא קודם שנסמך נשיא אמר דברים אלו וקבעום על שמו בילדותו שאמרם באותו זמן וכתב ז"ל שקצת קשה לזה שאמר כל ימי ואין אומר כן אלא מי שהוא זקן ושמא לא נתמנה נשיא אלא בסוף ימיו כי אביו רבן גמליאל הזקן האריך ימים וכוונת כל ימי גדלתי בין החכמים לומר לך ראוי לסמוך עלי בזה כי הרבה בדקתיו ונסיתיו ומצאתיו אמת. ולא מצאתי לגוף טוב משתיקה ואפי' שיבזוהו ויחרפוהו ישתוק כמאמר שלמה אל תען כסיל כאולתו ואמר אחד מהחכמים בצותו לבנו מי שאינו סובל דבר אחד ישמע דברים רבים. ואמר אחר לא תוכל להלחם עם נבל כמו שתחריש לו ובזה תכניעו ותשיב צור חרבו ואמרו חז"ל כי השומע חרפתו ואינו משיב עליו הכתוב אומר ואוהביו כצאת השמש בגבורתו ודימו שומע חרפתו ואינו משיב לשמש כי כמו שהשמש שמע חרפתו מהלבנה שקטרגה ואמרה א"א לשני מלכים שישתמשו בכתר אחד ואמר לה לכי ומעטי את עצמך כן השומע חרפתו ואינו משיב האיש המחרפו יתמעט והוא יאור באור החיים כמו השמש בגבורתו וכוונת בגבורתו כשיהיה אור השמש שבעתים כאור שבעת הימים שיגדל אורו שלש מאות וארבעים ושלשה פעמים יותר מעכשיו וכמו שתרגם יונתן בן עוזיאל ובהיות השתיקה יפה עד מאד בא להזהיר לתלמידים שהם גדילים בין החכמים כמו שהיה הוא בעודו תלמיד לשתוק בפני רבותיו. אבל הרב מצוה עליו שלא לשתוק רק ללמד לתלמידיו. אמנם יש עליו אזהרה למעט הדברים במה שאין צורך וכמו שאמרו רז"ל לעולם ישנה אדם לתלמידיו בדרך קצרה אמנם בשתיקה לא הזהיר אלא לתלמידים אשר הם גדילים בין החכמים רבותם, ע"כ תורף דבריו ז"ל:
 
 
 ###### Midrash Shmuel on Avot 1:17:2
@@ -25863,7 +25999,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:18:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/1:18:1)
 
 
-**ראוי**לדעת אם השלשה אלה הם הג' שזכר שמעון הצדיק התורה והעבודה וגמילות חסדים או זולתם ואם הם עצמם למה הצריכו פעם שנית בכאן ואיך יסכימו אלה עם אלה. ורבינו יונה חלק ביניהם כי שם אמר עומד וכאן אמר קיים ופירש כי עומד ר"ל שבשבילה נברא העולם כלומר על שבריותיו עתידין להיות לרצון לפניו ע"י עשיית אלו הדברים וכו' ופירש קיים אחר שנברא העולם קיים בקיום אלו. אלו דבריו ז"ל. ויש סעד לזה ממה שמצא ה"ר יהודה לירמא גרסא בספר אשכנזים במשנת שמעון הצדיק דגרסי העולם נברא:
+**ראוי** לדעת אם השלשה אלה הם הג' שזכר שמעון הצדיק התורה והעבודה וגמילות חסדים או זולתם ואם הם עצמם למה הצריכו פעם שנית בכאן ואיך יסכימו אלה עם אלה. ורבינו יונה חלק ביניהם כי שם אמר עומד וכאן אמר קיים ופירש כי עומד ר"ל שבשבילה נברא העולם כלומר על שבריותיו עתידין להיות לרצון לפניו ע"י עשיית אלו הדברים וכו' ופירש קיים אחר שנברא העולם קיים בקיום אלו. אלו דבריו ז"ל. ויש סעד לזה ממה שמצא ה"ר יהודה לירמא גרסא בספר אשכנזים במשנת שמעון הצדיק דגרסי העולם נברא:
 
 
 ###### Midrash Shmuel on Avot 1:18:2
@@ -25949,7 +26085,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:1:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:1:1)
 
 
-**רבי אומר כו'.**יש לדייק מאי קאמר איזו היא דרך ישרה שיבור לו כאלו ביד האדם לבור לו דרך כרצונו וחפצו ואינו כן שהרי התורה הדריכתנו בדרך הישרה ואין לנו ישרה ממנה דכתיב כי ישרים דרכי ה' ואומר והודעת להם את הדרך ילכו בה ואת המעשה אשר יעשון ועוד שהיה די שיאמר איזו היא דרך ישרה ויודע אני שמה שהשמיענו שהיא ישרה הוא כדי שיברור אותה האדם או יאמר איזו היא דרך שיבור לו האדם ופשוט הוא שבישרה מדריך אותו לא בעקומה ואין צורך למלת ישרה ועוד למה בא חצי המאמר בלשון נסתר שיבור לו האדם כל שהיא תפארת לעושה ותפארת לו מן האדם. וחציו בא בלשון נוכח והוי זהיר שאין אתה יודע הוי מחשב הסתכל וכו' כלם דבורים לנוכח. ועוד כי דבריו סותרים זה את זה כי הוא אמר שאין אתה יודע מתן שכרן של מצות והוא קדם וקרא אותם קלה וחמורה כנראה שאדם מכיר המצוה הקלה וגם החמורה כי יש קלה ויש חמורה וזה אי אפשר אלא מפאת שכרה ואם כן איך חוזר ואומר שאין אתה יודע מתן שכרן של מצות נותן טעם לפגם וסותר דבריו הראשונים. ועוד במה שאמר והוי מחשב הפסד מצוה כנגד שכרה גם זה לא יתכן עם מ"ש שאין אתה יודע מתן שכרן של מצות ואם הוא אינו יודע מתן שכרן של מצות איך יעשה זה הערך ויחשוב שכר מצוה שהוא אינו יודע מה הוא כנגד הפסדה. ועוד להבין מלת מתן דקאמר שהיה די שיאמר שאין אתה יודע שכרן של מצות. ועוד כי מ"ש והוי מחשב הפסד מצוה כנגד שכרה הוא הפך סברת אנטיגנוס שאמר אלא הוו כעבדים המשמשים את הרב שלא ע"מ לקבל פרס. ועוד להבין מה שאמר דע מה למעלה ממך היא מיותרת והיה די שיאמר דע מה למעלה עין רואה וכו'. גם להבין אמאי נקט אלו השלשה עין רואה וכו' יותר משאר דברים אחרים:
+**רבי אומר כו'.** יש לדייק מאי קאמר איזו היא דרך ישרה שיבור לו כאלו ביד האדם לבור לו דרך כרצונו וחפצו ואינו כן שהרי התורה הדריכתנו בדרך הישרה ואין לנו ישרה ממנה דכתיב כי ישרים דרכי ה' ואומר והודעת להם את הדרך ילכו בה ואת המעשה אשר יעשון ועוד שהיה די שיאמר איזו היא דרך ישרה ויודע אני שמה שהשמיענו שהיא ישרה הוא כדי שיברור אותה האדם או יאמר איזו היא דרך שיבור לו האדם ופשוט הוא שבישרה מדריך אותו לא בעקומה ואין צורך למלת ישרה ועוד למה בא חצי המאמר בלשון נסתר שיבור לו האדם כל שהיא תפארת לעושה ותפארת לו מן האדם. וחציו בא בלשון נוכח והוי זהיר שאין אתה יודע הוי מחשב הסתכל וכו' כלם דבורים לנוכח. ועוד כי דבריו סותרים זה את זה כי הוא אמר שאין אתה יודע מתן שכרן של מצות והוא קדם וקרא אותם קלה וחמורה כנראה שאדם מכיר המצוה הקלה וגם החמורה כי יש קלה ויש חמורה וזה אי אפשר אלא מפאת שכרה ואם כן איך חוזר ואומר שאין אתה יודע מתן שכרן של מצות נותן טעם לפגם וסותר דבריו הראשונים. ועוד במה שאמר והוי מחשב הפסד מצוה כנגד שכרה גם זה לא יתכן עם מ"ש שאין אתה יודע מתן שכרן של מצות ואם הוא אינו יודע מתן שכרן של מצות איך יעשה זה הערך ויחשוב שכר מצוה שהוא אינו יודע מה הוא כנגד הפסדה. ועוד להבין מלת מתן דקאמר שהיה די שיאמר שאין אתה יודע שכרן של מצות. ועוד כי מ"ש והוי מחשב הפסד מצוה כנגד שכרה הוא הפך סברת אנטיגנוס שאמר אלא הוו כעבדים המשמשים את הרב שלא ע"מ לקבל פרס. ועוד להבין מה שאמר דע מה למעלה ממך היא מיותרת והיה די שיאמר דע מה למעלה עין רואה וכו'. גם להבין אמאי נקט אלו השלשה עין רואה וכו' יותר משאר דברים אחרים:
 
 
 ###### Midrash Shmuel on Avot 2:1:2
@@ -25981,7 +26117,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:1:5](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:1:5)
 
 
-**ואמר דע מה למעלה ממך**אמר מלת ממך אף שנראית מיותרת לומר לך כי אף שהאלהים בשמים ואתה על הארץ חדר לפנים מחדר מקום חשך וצלמות לא תאמר מי רואני מי יודעני כי בכל מקום עיני ה' צופות רעים וטובים ולמעלה ממך הוא עומד כלומר למעלה מראשך ואם תגיע שאול הננו בעינו רואה ובאזנו ישמע ויכתוב בספר. ולהגדיל גודל ידיעתו יתברך אמר שהמע"ה מה' מצעדי גבר כוננו רצה בזה על דרך מ"ש דהמע"ה ה' יודע מחשבות אדם וגו' ירצה שהקב"ה יודע מחשבות אדם כאשר עדיין המה הבל שעדיין לא עלו במחשבתו שהיו הבל ועם כל זה ה' יודע אותם וז"ש מה' מצעדי גבר כוננו כלומר הקב"ה מכין ומכונן מצעדי גבר וסופר צעדיו וגוזר כל מה שיארע לו באותו הדרך ועדיין דרכו יחפץ כלומר עדיין זה הגבר לא במחשבתו ללכת בדרך הזה אלא עדיין יחפץ ללכת ועם כל זה קודם שיחפץ ה' יודע מחשבותיו וסופר מספר צעדיו וגוזר עליהם:
+**ואמר דע מה למעלה ממך** אמר מלת ממך אף שנראית מיותרת לומר לך כי אף שהאלהים בשמים ואתה על הארץ חדר לפנים מחדר מקום חשך וצלמות לא תאמר מי רואני מי יודעני כי בכל מקום עיני ה' צופות רעים וטובים ולמעלה ממך הוא עומד כלומר למעלה מראשך ואם תגיע שאול הננו בעינו רואה ובאזנו ישמע ויכתוב בספר. ולהגדיל גודל ידיעתו יתברך אמר שהמע"ה מה' מצעדי גבר כוננו רצה בזה על דרך מ"ש דהמע"ה ה' יודע מחשבות אדם וגו' ירצה שהקב"ה יודע מחשבות אדם כאשר עדיין המה הבל שעדיין לא עלו במחשבתו שהיו הבל ועם כל זה ה' יודע אותם וז"ש מה' מצעדי גבר כוננו כלומר הקב"ה מכין ומכונן מצעדי גבר וסופר צעדיו וגוזר כל מה שיארע לו באותו הדרך ועדיין דרכו יחפץ כלומר עדיין זה הגבר לא במחשבתו ללכת בדרך הזה אלא עדיין יחפץ ללכת ועם כל זה קודם שיחפץ ה' יודע מחשבותיו וסופר מספר צעדיו וגוזר עליהם:
 
 
 ###### Midrash Shmuel on Avot 2:1:6
@@ -26061,7 +26197,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:1:15](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:1:15)
 
 
-**והוי מחשב וכו'**בהיות שרמ"ח מצות עשה כנגד רמ"ח אברים שבאדם ושס"ה מצות ל"ת כנגד שס"ה גידים ובקיום המצות מתקן כל גופו ולכן אמר והוי מחשב הפסד שאתה מפסיד כנגד שכרה שאתה מתקן גופך ושכר עבירה שתהנה ממנה כנגד הפסדה שאתה מפסיד שס"ה גידים שבך ואל זה רמז שלמה המלך ע"ה שתכונת האדם כנגד מצות עשה ול"ת ואמר סוף דבר הכל נשמע וגו' את האלהים ירא כנגד מצות עשה ואת מצותיו שמור כנגד מצות ל"ת כי זה כל האדם כי עיקר הרכבתו הוא מרמ"ח אברים ושס"ה גידים וע"כ הזהר בנפשך:
+**והוי מחשב וכו'** בהיות שרמ"ח מצות עשה כנגד רמ"ח אברים שבאדם ושס"ה מצות ל"ת כנגד שס"ה גידים ובקיום המצות מתקן כל גופו ולכן אמר והוי מחשב הפסד שאתה מפסיד כנגד שכרה שאתה מתקן גופך ושכר עבירה שתהנה ממנה כנגד הפסדה שאתה מפסיד שס"ה גידים שבך ואל זה רמז שלמה המלך ע"ה שתכונת האדם כנגד מצות עשה ול"ת ואמר סוף דבר הכל נשמע וגו' את האלהים ירא כנגד מצות עשה ואת מצותיו שמור כנגד מצות ל"ת כי זה כל האדם כי עיקר הרכבתו הוא מרמ"ח אברים ושס"ה גידים וע"כ הזהר בנפשך:
 
 
 ###### Midrash Shmuel on Avot 2:1:16
@@ -26093,7 +26229,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:1:19](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:1:19)
 
 
-**הסתכל בג' דברים**כתב הרב ר' יונה תימה למה מנה ג' ושלשתן ענין אחד אלא כמו שהעומד לפני המלך יתבייש ולא יעשה בפניו מעשה רע כן יחשוב בכל עת כאלו עומד לפני ה' כענין שויתי ה' לנגדי תמיד ולא יחטא. ואמר עין רואה על המחשבה כי ה' יראה ללבב. וכל מעשיך וכו' נגד המעשה. ואזן שומעת הדבור. והכל נכתב בספר לומר שאין לפניו שכחה:
+**הסתכל בג' דברים** כתב הרב ר' יונה תימה למה מנה ג' ושלשתן ענין אחד אלא כמו שהעומד לפני המלך יתבייש ולא יעשה בפניו מעשה רע כן יחשוב בכל עת כאלו עומד לפני ה' כענין שויתי ה' לנגדי תמיד ולא יחטא. ואמר עין רואה על המחשבה כי ה' יראה ללבב. וכל מעשיך וכו' נגד המעשה. ואזן שומעת הדבור. והכל נכתב בספר לומר שאין לפניו שכחה:
 
 
 ###### Midrash Shmuel on Avot 2:1:20
@@ -26101,7 +26237,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:1:20](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:1:20)
 
 
-**כל שהיא תפארת לעושה**ארז"ל לא להכל אורה ולא להכל שמחה לצדיקים אורה ולישרים שמחה שנאמר אור זרוע לצדיק ולישרי לב שמחה, פירוש מי שכובש יצרו עתה נקרא צדיק ומי שהיה יצרו הרע כבוש תחתיו מקודם נקרא ישר שכבר אינו מצטער במדה הטובה שכבר הוא רגיל בה והצדיק אינו שמח כי הוא מצטער לכבוש את יצרו שמנגד לו ומי שיצרו כבוש כבר שהוא הישר הוא שמח בלי צער והצדיק יש לו אורה שהוא בחשך יצר הרע ויוצא לאור וזהו איזו היא דרך ישרה ולא אמר דרך טובה אלא ישרה שכבר הורגל בה ואין לו צער כל שהיא תפארת לו ואם יש לו צער אין לו תפארת, טובה היא אבל אינה תפארת לעושה אותה כיון שאינו שמח והתפארת היא השמחה כענין כחתן יכהן פאר:
+**כל שהיא תפארת לעושה** ארז"ל לא להכל אורה ולא להכל שמחה לצדיקים אורה ולישרים שמחה שנאמר אור זרוע לצדיק ולישרי לב שמחה, פירוש מי שכובש יצרו עתה נקרא צדיק ומי שהיה יצרו הרע כבוש תחתיו מקודם נקרא ישר שכבר אינו מצטער במדה הטובה שכבר הוא רגיל בה והצדיק אינו שמח כי הוא מצטער לכבוש את יצרו שמנגד לו ומי שיצרו כבוש כבר שהוא הישר הוא שמח בלי צער והצדיק יש לו אורה שהוא בחשך יצר הרע ויוצא לאור וזהו איזו היא דרך ישרה ולא אמר דרך טובה אלא ישרה שכבר הורגל בה ואין לו צער כל שהיא תפארת לו ואם יש לו צער אין לו תפארת, טובה היא אבל אינה תפארת לעושה אותה כיון שאינו שמח והתפארת היא השמחה כענין כחתן יכהן פאר:
 
 
 ###### Midrash Shmuel on Avot 2:1:21
@@ -26109,7 +26245,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:1:21](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:1:21)
 
 
-**שאין אתה יודע**שמתנה היא שכרן של מצות שאם צדקת מה תתן לו וזהו מלת מתן דקאמר. שיבור לו אף שהוזכרו בתורה כל הדרכים והמדות הטובות לא הוזכר שיעורם כמו בענין הצדקה ולכן אמר שיבור לו לפי עשרו כל אחד ואחד כפי מה שראוי לו:
+**שאין אתה יודע** שמתנה היא שכרן של מצות שאם צדקת מה תתן לו וזהו מלת מתן דקאמר. שיבור לו אף שהוזכרו בתורה כל הדרכים והמדות הטובות לא הוזכר שיעורם כמו בענין הצדקה ולכן אמר שיבור לו לפי עשרו כל אחד ואחד כפי מה שראוי לו:
 
 
 ###### Midrash Shmuel on Avot 2:1:22
@@ -26117,7 +26253,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:1:22](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:1:22)
 
 
-**דע מה למעלה ממך**דרך הלצה שהוא יתברך כשברא אותך נתן עיניך למעלה ממך בראשך במקום הגבוה מכל גבוה לפי שהיא כמו צופה שכיון שהעין הוא לראות צריך שתהיה במקום גבוה לראות בעיניך בספר התורה וללמוד בה וגם אוזן שם אותה למעלה במקום גבוה מכל הגוף כדי שתשמע בדברי תורה:
+**דע מה למעלה ממך** דרך הלצה שהוא יתברך כשברא אותך נתן עיניך למעלה ממך בראשך במקום הגבוה מכל גבוה לפי שהיא כמו צופה שכיון שהעין הוא לראות צריך שתהיה במקום גבוה לראות בעיניך בספר התורה וללמוד בה וגם אוזן שם אותה למעלה במקום גבוה מכל הגוף כדי שתשמע בדברי תורה:
 
 
 ###### Midrash Shmuel on Avot 2:1:23
@@ -26125,7 +26261,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:1:23](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:1:23)
 
 
-**וכל מעשיך בספר נכתבים**לפי שהאדם נמנע מלשוב אל אלהיו מפני שחושב שלא ימצא בו עון אשר חטא כי השכחה מצויה באדם וחטא ושכח לזה אמר התנא בדרך עצה אתה קח לך ספר אחד וכתוב עליו בכל יום המעשים שעשית ביום ההוא ומה שחטאת ובכן תזכור חטאתיך ולא תשכח והיה לך למשיב נפש ולשוב אל אלהיך. וכל מעשיך בספר נכתבים המצות שאתה עושה והכוונה להרחיב לב העושה כמו שאמרו רז"ל אילו היה יודע ראובן וכו' היה מוליכו על כתפו לאביו עכ"ל:
+**וכל מעשיך בספר נכתבים** לפי שהאדם נמנע מלשוב אל אלהיו מפני שחושב שלא ימצא בו עון אשר חטא כי השכחה מצויה באדם וחטא ושכח לזה אמר התנא בדרך עצה אתה קח לך ספר אחד וכתוב עליו בכל יום המעשים שעשית ביום ההוא ומה שחטאת ובכן תזכור חטאתיך ולא תשכח והיה לך למשיב נפש ולשוב אל אלהיך. וכל מעשיך בספר נכתבים המצות שאתה עושה והכוונה להרחיב לב העושה כמו שאמרו רז"ל אילו היה יודע ראובן וכו' היה מוליכו על כתפו לאביו עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 2:1:24
@@ -26184,7 +26320,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:2:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:2:1)
 
 
-**אמר יפה תלמוד תורה עם דרך ארץ**לפי ששני דברים הללו עומדים כנגד דברים הרבה וכמו שמצינו שלא אבדה הארץ אף גם זאת בהיותם עובדי ע"א ועוברים על כל מצות התורה רק בעזבם לימוד התורה וכל עוד שהיו עוסקים בתורה היה הקב"ה עובר על פשעיהם וכמו שאמרו ז"ל ממשל המנגן וגם דרך ארץ והוא קירוב דעת ואהבת הבריות זו בזו והשלום שביניהם גם זה עומד למגן על האדם על עבירות רבות וכענין חבור עצבים אפרים הנח לו וז"ש יפה תלמוד תורה עם דרך ארץ וכו' כי שתים אלה משכחת העון לפניו ית' שעל התורה ועל השלום עובר על כל פשעים כי שתים אלו מכסים עליהם. אי נמי אמר כי יש באנשים עושים מלאכתם עיקר ותורתם טפלה ויש אוחז בזה ובזה שוה בשוה חצי לה' וחצי למלאכתו ויש עושה תורתו עיקר ומלאכתו טפלה ועל הראשון אמר יפה תלמוד תורה עם דרך ארץ אע"פ שעושה הדרך ארץ שהוא המלאכה עיקר ותלמוד תורה טפלה אל הדרך ארץ ואל זה מורה אומרו ת"ת עם דרך ארץ ולא אמר דרך ארץ עם תלמוד תורה כי קטן נתלה בגדול ואמר יפה הוא דרך זה וטוב הוא מהעושה מלאכתו עיקר ואינו עושה תורתו אפי' טפלה אלא כל היום עוסק במלאכתו מן הבוקר ועד הערב ואינו נותן חלק כלל בלימוד התורה ולזה קראו יפה שהוא דרך מיופה. אמנם אינו הדרך האמתי אבל מי שעושה את שניהם שוה בשוה זה טוב מן הראשון כי משכחת עון וז"ש שיגיעת שניהם משכחת עון כלומר שיגיעת שניהם שוה בשוה יותר מהיופי יש בו והוא שמשכחת עון, וטוב משניהם התורה שיש עמה מלאכה שהתורה עיקר והמלאכה טפלה וז"ש וכל תורה שאין עמה מלאכה כלומר שאיננה היא העקר ועמה מלאכה טפלה אל התורה אע"פ שישוה את שניהם ואמרנו כי מדה זו משכחת עון מ"מ סופה בטלה וגוררת עון אף גם שכל זמן שלא יתבטל ישכח עונות אחרים סופה בטלה וגוררת עון. אי נמי אמר וכל תורה שאין עמה מלאכה לדחות עוד חלוקה אחרת שאם ילמוד כל היום כלו מן הבוקר עד הערב ולא יעשה מלאכה כלל שנראה מדבריו הראשונים כי מדה זו תהיה טובה מכל השאר והשמיענו שאין הדבר כן שאם יעסוק בתורה כל היום וכל הלילה ואינו עוסק במלאכה כלל אין זו מדה טובה כי לא יהיה לו מה יאכל וסופו להתבטל מה"ת וללסטם את הבריות למצוא טרף לביתו וזהו וגוררת עון ועל כן טוב מכולם. התורה עיקר והמלאכה טפלה ועם זה לא יתבטל לעולם מלימודו. אי נמי ביען אשר אפשר שימנע האדם עצמו מעסוק בצרכי צבור מיראה ומפחד שאם יארע איזה דבר אל השררה שישאלו מן הצבור יתפשו אותו תחלה להיות ראש הציבור ועוסק כל עסקיהם ויירא ויאמר אולי בתפשם אותו לא ימלט מידם ואף אם ימלט יתמעטו זכיותיו כענין שאמר יעקב אבינו ע"ה קטנתי מכל החסדים וגו' וגם אפשר שיהיה נכנס בכל הצער הזה ולא יהיה שום תועלת אל הצבור מעסקיו כי לא יעלה בידו לעשות תועלת המבוקש מן השררה אל הצבור לז"א וכל העוסקים עם הצבור יהיו עוסקין עמהם לשם שמים ולא יפחדו ולא ייראו כלל שאם יתפשו אל השררה ימלטו ולא בזכותם כדי שיתמעטו זכיותיהם רק בזכות אבות הצבור וז"ש שזכות אבותם של צבור מסייע אותם וצדקתם שלהם עומדת לעד ולא ינכו להם דבר מזכיותיהם ואף אם לא תועילו דבר במעשיכם מעלה אני עליכם שכר כאלו עשיתם והועלתם אל הצבור במעשיכם כי רחמנא לבא בעי. אי נמי אמר יפה תלמוד תורה עם דרך ארץ כלומר דברים של מוסר והנהגה של דרך ארץ וכל כך הוא היופי של זה עם זה עד שאני חושב שאם האדם ישכח יגיעת אלה השני דברים כמת מלב ולא יעשם אין זה לא דרך מקרה ולא על עונש איזה חטא בשוגג שקדם בו רק אני גוזר ואומר שיגיעת אלו השני דברים משכחת אותם מן האדם ומאבדם מכנגד פניו לבל יהיה יגע בהם ואיזה עון במזיד אשר עוה ולעונש אותו העון אשר עשה אין מספיקים בידו להיותו יגע באלו השני דברים:
+**אמר יפה תלמוד תורה עם דרך ארץ** לפי ששני דברים הללו עומדים כנגד דברים הרבה וכמו שמצינו שלא אבדה הארץ אף גם זאת בהיותם עובדי ע"א ועוברים על כל מצות התורה רק בעזבם לימוד התורה וכל עוד שהיו עוסקים בתורה היה הקב"ה עובר על פשעיהם וכמו שאמרו ז"ל ממשל המנגן וגם דרך ארץ והוא קירוב דעת ואהבת הבריות זו בזו והשלום שביניהם גם זה עומד למגן על האדם על עבירות רבות וכענין חבור עצבים אפרים הנח לו וז"ש יפה תלמוד תורה עם דרך ארץ וכו' כי שתים אלה משכחת העון לפניו ית' שעל התורה ועל השלום עובר על כל פשעים כי שתים אלו מכסים עליהם. אי נמי אמר כי יש באנשים עושים מלאכתם עיקר ותורתם טפלה ויש אוחז בזה ובזה שוה בשוה חצי לה' וחצי למלאכתו ויש עושה תורתו עיקר ומלאכתו טפלה ועל הראשון אמר יפה תלמוד תורה עם דרך ארץ אע"פ שעושה הדרך ארץ שהוא המלאכה עיקר ותלמוד תורה טפלה אל הדרך ארץ ואל זה מורה אומרו ת"ת עם דרך ארץ ולא אמר דרך ארץ עם תלמוד תורה כי קטן נתלה בגדול ואמר יפה הוא דרך זה וטוב הוא מהעושה מלאכתו עיקר ואינו עושה תורתו אפי' טפלה אלא כל היום עוסק במלאכתו מן הבוקר ועד הערב ואינו נותן חלק כלל בלימוד התורה ולזה קראו יפה שהוא דרך מיופה. אמנם אינו הדרך האמתי אבל מי שעושה את שניהם שוה בשוה זה טוב מן הראשון כי משכחת עון וז"ש שיגיעת שניהם משכחת עון כלומר שיגיעת שניהם שוה בשוה יותר מהיופי יש בו והוא שמשכחת עון, וטוב משניהם התורה שיש עמה מלאכה שהתורה עיקר והמלאכה טפלה וז"ש וכל תורה שאין עמה מלאכה כלומר שאיננה היא העקר ועמה מלאכה טפלה אל התורה אע"פ שישוה את שניהם ואמרנו כי מדה זו משכחת עון מ"מ סופה בטלה וגוררת עון אף גם שכל זמן שלא יתבטל ישכח עונות אחרים סופה בטלה וגוררת עון. אי נמי אמר וכל תורה שאין עמה מלאכה לדחות עוד חלוקה אחרת שאם ילמוד כל היום כלו מן הבוקר עד הערב ולא יעשה מלאכה כלל שנראה מדבריו הראשונים כי מדה זו תהיה טובה מכל השאר והשמיענו שאין הדבר כן שאם יעסוק בתורה כל היום וכל הלילה ואינו עוסק במלאכה כלל אין זו מדה טובה כי לא יהיה לו מה יאכל וסופו להתבטל מה"ת וללסטם את הבריות למצוא טרף לביתו וזהו וגוררת עון ועל כן טוב מכולם. התורה עיקר והמלאכה טפלה ועם זה לא יתבטל לעולם מלימודו. אי נמי ביען אשר אפשר שימנע האדם עצמו מעסוק בצרכי צבור מיראה ומפחד שאם יארע איזה דבר אל השררה שישאלו מן הצבור יתפשו אותו תחלה להיות ראש הציבור ועוסק כל עסקיהם ויירא ויאמר אולי בתפשם אותו לא ימלט מידם ואף אם ימלט יתמעטו זכיותיו כענין שאמר יעקב אבינו ע"ה קטנתי מכל החסדים וגו' וגם אפשר שיהיה נכנס בכל הצער הזה ולא יהיה שום תועלת אל הצבור מעסקיו כי לא יעלה בידו לעשות תועלת המבוקש מן השררה אל הצבור לז"א וכל העוסקים עם הצבור יהיו עוסקין עמהם לשם שמים ולא יפחדו ולא ייראו כלל שאם יתפשו אל השררה ימלטו ולא בזכותם כדי שיתמעטו זכיותיהם רק בזכות אבות הצבור וז"ש שזכות אבותם של צבור מסייע אותם וצדקתם שלהם עומדת לעד ולא ינכו להם דבר מזכיותיהם ואף אם לא תועילו דבר במעשיכם מעלה אני עליכם שכר כאלו עשיתם והועלתם אל הצבור במעשיכם כי רחמנא לבא בעי. אי נמי אמר יפה תלמוד תורה עם דרך ארץ כלומר דברים של מוסר והנהגה של דרך ארץ וכל כך הוא היופי של זה עם זה עד שאני חושב שאם האדם ישכח יגיעת אלה השני דברים כמת מלב ולא יעשם אין זה לא דרך מקרה ולא על עונש איזה חטא בשוגג שקדם בו רק אני גוזר ואומר שיגיעת אלו השני דברים משכחת אותם מן האדם ומאבדם מכנגד פניו לבל יהיה יגע בהם ואיזה עון במזיד אשר עוה ולעונש אותו העון אשר עשה אין מספיקים בידו להיותו יגע באלו השני דברים:
 
 
 ###### Midrash Shmuel on Avot 2:2:2
@@ -26192,7 +26328,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:2:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:2:2)
 
 
-**וכל תורה שאין עמה מלאכה סופה בטלה וגוררת עון.**הכוונה שהזהיר לאדם שילמוד התורה על מנת לשמור ולעשות כי מעשה המצות תקרא מלאכה ובפרט אם היא בהתמדה וז"ש וכל תורה שאין עמה מלאכה כלומר שכשלומד אותה אין כוונתו לעשות מלאכה ולקיים את כל דברי התורה רק כוונתו ליקרא רבי או חכם ואין כונתו בלמוד התורה כדי לידע המצות כדי לקיימם לפי שלא עם הארץ חסיד ולא היתה זאת כוונתו רק רוח אחרת עמו פניה חיצונית איש כזה תורתו סופה בטלה לפי שהיתה שלא לשמה ולא עוד אלא שזאת התורה אשר למד הלא היא גוררת לו עון לפי שעד עתה קודם שלמדה אם היה חוטא איזה חטא היה נקרא חטא לא עון מפני שהיה עם הארץ נמשל כבהמות נדמו אשר לא ידע בין ימינו לשמאלו. אמנם עתה שלמד תורה וידע במה יכשל והוא לא למדה ע"מ לקיימה עתה זאת התורה היא גורמת לו עון והחטא שיחטא עתה יקרא עין ולא חטא לפי שיודע במה שהוא מצווה ואינו עושה והרי הוא מזיד ולא שוגג ולז"א וגוררת עון:
+**וכל תורה שאין עמה מלאכה סופה בטלה וגוררת עון.** הכוונה שהזהיר לאדם שילמוד התורה על מנת לשמור ולעשות כי מעשה המצות תקרא מלאכה ובפרט אם היא בהתמדה וז"ש וכל תורה שאין עמה מלאכה כלומר שכשלומד אותה אין כוונתו לעשות מלאכה ולקיים את כל דברי התורה רק כוונתו ליקרא רבי או חכם ואין כונתו בלמוד התורה כדי לידע המצות כדי לקיימם לפי שלא עם הארץ חסיד ולא היתה זאת כוונתו רק רוח אחרת עמו פניה חיצונית איש כזה תורתו סופה בטלה לפי שהיתה שלא לשמה ולא עוד אלא שזאת התורה אשר למד הלא היא גוררת לו עון לפי שעד עתה קודם שלמדה אם היה חוטא איזה חטא היה נקרא חטא לא עון מפני שהיה עם הארץ נמשל כבהמות נדמו אשר לא ידע בין ימינו לשמאלו. אמנם עתה שלמד תורה וידע במה יכשל והוא לא למדה ע"מ לקיימה עתה זאת התורה היא גורמת לו עון והחטא שיחטא עתה יקרא עין ולא חטא לפי שיודע במה שהוא מצווה ואינו עושה והרי הוא מזיד ולא שוגג ולז"א וגוררת עון:
 
 
 ###### Midrash Shmuel on Avot 2:2:3
@@ -26208,7 +26344,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:2:4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:2:4)
 
 
-**ואמר עוד וכל תורה שאין עמה מלאכה**הכונה במלת כל לכלול אפי' זה שלמד בדרך ארץ ויגע בשניהם ואין עמה מלאכה סופה בטלה וכו'. כי כאשר תכלה פרוטה מן הכיס אז יצטרך לטרוח יום ולילה ולא לעסוק במלאכה כלל וסופה להיות בטלה כאשר תכלה פרוטה מן הכיס וזאת התורה גוררת עון הביטול תורה העתיד לבא לבסוף. ואחר שהזהיר לאדם לעסוק במלאכה כדי לזון את עצמו עתה מדבר עם אותם אשר בחרו להם במלאכה להשתכר בהיותם עוסקים עם הצבור ונפרעין מן הצבור על כל עסק ועסק כפי מה שהוא העסק הגדול כפי גדלו והקטן כפי קטנו עתה הזהיר להם לבל יטריחו עם הצבור להרבות שכרם לפי שלא הם לבדם עשו וגמרו אותו העסק רק יש עמהם שותפין בו הלא הוא שזכות אבותם מסייעתם וצדקתם עומדת לעד לסייעם ואם יחשבו מחשבה זו נמצא שאינו מגיע להם רק חצי השכר הראוי לאותו העסק והשי"ת אף הוא ישיב אמריו להם שאפי' ימאותו חצי הריוח אשר הוא ראוי להם ימעיטו לפי שמלבד זה השכר הגשמי אשר אתם מבקשים אני מעלה עליכם שכר רוחני לנפש כאלו אתם עשיתם כל המעשה מבלי סיוע זכות האבות וז"ש ואתם מעלה אני עליכם שכר הרבה כאלו עשיתם ולכן צריך לכם שלא תחושו לשכר הגשמי רק תעשו המעשה לש"ש והשכר הגשמי יבא מה שיבא הן רב אי מעט ויעשו עיקר מהמצוה ולא מהשכר הגשמי אשר יקוה: וה"ר שלמה הלוי פי' כי להיות קצת לומדי התורה מתגאים ובועטים בכל העולם אמר יפה תלמוד תורה עם ד"א ומוסר להיות החכם עניו ודעתו מעורב עם הבריות לפי שמי שיגע בשניהם כאחד זוכה לשכח העון מן העולם כי דבריו הם נשמעים ועושים רושם בשומעיהם לעזוב העון.
+**ואמר עוד וכל תורה שאין עמה מלאכה** הכונה במלת כל לכלול אפי' זה שלמד בדרך ארץ ויגע בשניהם ואין עמה מלאכה סופה בטלה וכו'. כי כאשר תכלה פרוטה מן הכיס אז יצטרך לטרוח יום ולילה ולא לעסוק במלאכה כלל וסופה להיות בטלה כאשר תכלה פרוטה מן הכיס וזאת התורה גוררת עון הביטול תורה העתיד לבא לבסוף. ואחר שהזהיר לאדם לעסוק במלאכה כדי לזון את עצמו עתה מדבר עם אותם אשר בחרו להם במלאכה להשתכר בהיותם עוסקים עם הצבור ונפרעין מן הצבור על כל עסק ועסק כפי מה שהוא העסק הגדול כפי גדלו והקטן כפי קטנו עתה הזהיר להם לבל יטריחו עם הצבור להרבות שכרם לפי שלא הם לבדם עשו וגמרו אותו העסק רק יש עמהם שותפין בו הלא הוא שזכות אבותם מסייעתם וצדקתם עומדת לעד לסייעם ואם יחשבו מחשבה זו נמצא שאינו מגיע להם רק חצי השכר הראוי לאותו העסק והשי"ת אף הוא ישיב אמריו להם שאפי' ימאותו חצי הריוח אשר הוא ראוי להם ימעיטו לפי שמלבד זה השכר הגשמי אשר אתם מבקשים אני מעלה עליכם שכר רוחני לנפש כאלו אתם עשיתם כל המעשה מבלי סיוע זכות האבות וז"ש ואתם מעלה אני עליכם שכר הרבה כאלו עשיתם ולכן צריך לכם שלא תחושו לשכר הגשמי רק תעשו המעשה לש"ש והשכר הגשמי יבא מה שיבא הן רב אי מעט ויעשו עיקר מהמצוה ולא מהשכר הגשמי אשר יקוה: וה"ר שלמה הלוי פי' כי להיות קצת לומדי התורה מתגאים ובועטים בכל העולם אמר יפה תלמוד תורה עם ד"א ומוסר להיות החכם עניו ודעתו מעורב עם הבריות לפי שמי שיגע בשניהם כאחד זוכה לשכח העון מן העולם כי דבריו הם נשמעים ועושים רושם בשומעיהם לעזוב העון.
 
 
 ###### Midrash Shmuel on Avot 2:2:5
@@ -26216,7 +26352,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:2:5](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:2:5)
 
 
-**וכל תורה שאין עמה מלאכה**ר"ל שיעסוק החכם להשיב רבים מעון שזאת היא מלאכת החכם סופה בטלה וגוררת עון לאחרים כי אדרבה הוא מחטיא את הרבים בהתרשלותו ואמר שזה העסק לא יהיה כדי להתראות חסיד בעיניהם רק לש"ש וזהו וכל העוסקים וכו': עוד כתב שרצה להשמיענו מעלת לומד התורה ועובד ה' מאהבה לא מיראת עונש והוראת זה בעובדו אותו עם היותו רק מהטובות החיצוניות הפך איוב שנא' עליו החנם ירא איוב אלהים וגו' שלח נא ידך וגע בכל אשר לו וגו' וזהו אומרו כמה יפה ת"ת כשהוא עם ד"א ר"ל שהוא יגע ואוכל ועם כל זה מרוב האהבה ויראת ממשלה לומד בתורה ולא מרוב כל כי יגיעת שניהם משכחת עון כי לא יעלה על לב זה עון וחטא כלל ואולם כל התורה שאין עמה מלאכה אלא העושר והכבוד סופה ותכליתה שהוא להשמר מהנזקין תבטל ויאבדו הנסים כמו שקרה לאיוב וגוררת עון שהתחיל להטיח דברים כלפי מעלה ע"כ:
+**וכל תורה שאין עמה מלאכה** ר"ל שיעסוק החכם להשיב רבים מעון שזאת היא מלאכת החכם סופה בטלה וגוררת עון לאחרים כי אדרבה הוא מחטיא את הרבים בהתרשלותו ואמר שזה העסק לא יהיה כדי להתראות חסיד בעיניהם רק לש"ש וזהו וכל העוסקים וכו': עוד כתב שרצה להשמיענו מעלת לומד התורה ועובד ה' מאהבה לא מיראת עונש והוראת זה בעובדו אותו עם היותו רק מהטובות החיצוניות הפך איוב שנא' עליו החנם ירא איוב אלהים וגו' שלח נא ידך וגע בכל אשר לו וגו' וזהו אומרו כמה יפה ת"ת כשהוא עם ד"א ר"ל שהוא יגע ואוכל ועם כל זה מרוב האהבה ויראת ממשלה לומד בתורה ולא מרוב כל כי יגיעת שניהם משכחת עון כי לא יעלה על לב זה עון וחטא כלל ואולם כל התורה שאין עמה מלאכה אלא העושר והכבוד סופה ותכליתה שהוא להשמר מהנזקין תבטל ויאבדו הנסים כמו שקרה לאיוב וגוררת עון שהתחיל להטיח דברים כלפי מעלה ע"כ:
 
 
 ###### Midrash Shmuel on Avot 2:2:6
@@ -26232,7 +26368,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:2:7](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:2:7)
 
 
-**ואתם מעלה אני עליכם שכר**כמדבר לנוכח עם הפרנסים עפ"י השי"ת שלא תאמרו כיון שישראל אינם עומדים אלא על דרך נס שהקב"ה מצילנו מיד הרשעים א"כ בעסקנו ופעולתנו לריק יגענו ולא תרצו לעסוק בצרכי צבור לכן אמר ואתם מעלה אני עליכם כאלו עשיתם הדבר וזכות הרבים תלוי בכם. וג"כ גלה בכאן שאין ראוי להם ליטול שכר מהקהל שאני נותן שכרם:
+**ואתם מעלה אני עליכם שכר** כמדבר לנוכח עם הפרנסים עפ"י השי"ת שלא תאמרו כיון שישראל אינם עומדים אלא על דרך נס שהקב"ה מצילנו מיד הרשעים א"כ בעסקנו ופעולתנו לריק יגענו ולא תרצו לעסוק בצרכי צבור לכן אמר ואתם מעלה אני עליכם כאלו עשיתם הדבר וזכות הרבים תלוי בכם. וג"כ גלה בכאן שאין ראוי להם ליטול שכר מהקהל שאני נותן שכרם:
 
 
 ###### Midrash Shmuel on Avot 2:2:8
@@ -26299,7 +26435,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:3:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:3:1)
 
 
-**אפשר**שהשלם הזה חזר על הג' שאמר שמעיה למטה אהוב את המלאכה ושנא את הרבנות ואל תתודע לרשות ועל המלאכה אמר יפה ת"ת עם דרך ארץ כי המלאכה טובה מאד ועל הרבנות אמר וכל העוסקים עם הצבור לא יהיה לשם רבנות להשתרר עליהם גם השתרר כי צריך לשנוא הרבנות אלא יהיו עוסקין עמהם לש"ש, ובמה שאמר ואל תתודע לרשות פירש רבן גמליאל עתה ואמר שאין אזהרה זו לאותם שעוסקים עם הצבור רק לכל אדם בעלמא שלא יתודע הוא לרשות בשביל שנראה לו שיכבדוהו ויאהבוהו כי אין אהבתם אהבה ולכן טוב לו שימנע ולא יתודע לרשות. אמנם לאותם אשר הם עוסקים עם הצבור ומתעסקים בצרכיהם אלו בהכרח צריך שהעוסקים עם הצבור יעמדו תמיד בשער השררה ובפתח שערי שרי העיר ושופטיו להליץ בעדם וצריכים העוסקים עם הצבור להתודע לרשות על כל פנים להרבות מתנות למצוא חן מוכרחים הם להתודע לרשות וקיום הצבור תלוי בזה. אמנם הזהיר את העוסקים עם הצבור אזהרה גדולה שיהיו זהירין ברשות כי פעמים רבות חושבים שאין צבור מיעני ואינם מקפידים על ממון הצבור אם מפני למצוא חן וחסד בעיני השרים אם שחושבים שזאת המתנה המרובה תעמוד להם לצבור כשיהיו בדוחק אחר ויעמדו להם בשעת דחקם ותועיל זאת המתנה וריבויה לפעם אחרת ובהיות שרוב העוסקים עם הצבור נכשלים בענין הרשות והשרים אשר אינם מקפידים על ממון הצבור כראוי ומאכילים אותו לשרים לכן אמר כמדבר עם העוסקים עם הצבור אשר דבר עמהם עד עתה ואמר להם הוו זהירין ברשות לבל תכשלו בזה ליטול מן הצבור להרבות להם לפי שאלו השתי טענות אשר הם חושבים ולזה נודרים להם ממון רב הם כוזבות. לראשונה שחושבים למצוא חן וחסד בעיני השרים זה אינו שאין מקרבין לו לאדם אלא לצורך עצמן ונראין כאוהבין בשעת הנאתן מן המתנה ואין האהבה רק באותה שעה לבד ואהבתם אינה אהבה גמורה וז"ש נראין כאוהבין וכו'. ולטענה השנית אשר יחשבו כי המתנה אשר הרבו לו עתה תעמוד להם בשעה שיבא לצבור דוחק אחר ח"ו זה אינו כן כי תיכף אחר שאכלו המתנה עוד אכלם בפיהם אם ח"ו אף אלהים יעלה בהם בצבור ח"ו אז יצטרכו לתת להם מתנה אחרת להציל אותם מצרתם ואין עומדין לו לאדם בשעת דחקו מפני מה שכבר נתנו ולכן הוצרך להזהיר להם שגם בענין הרשות יהיו עוסקין עמהם לשם שמים ולא להתקרב אל הרשות למצוא חן בעיניו:
+**אפשר** שהשלם הזה חזר על הג' שאמר שמעיה למטה אהוב את המלאכה ושנא את הרבנות ואל תתודע לרשות ועל המלאכה אמר יפה ת"ת עם דרך ארץ כי המלאכה טובה מאד ועל הרבנות אמר וכל העוסקים עם הצבור לא יהיה לשם רבנות להשתרר עליהם גם השתרר כי צריך לשנוא הרבנות אלא יהיו עוסקין עמהם לש"ש, ובמה שאמר ואל תתודע לרשות פירש רבן גמליאל עתה ואמר שאין אזהרה זו לאותם שעוסקים עם הצבור רק לכל אדם בעלמא שלא יתודע הוא לרשות בשביל שנראה לו שיכבדוהו ויאהבוהו כי אין אהבתם אהבה ולכן טוב לו שימנע ולא יתודע לרשות. אמנם לאותם אשר הם עוסקים עם הצבור ומתעסקים בצרכיהם אלו בהכרח צריך שהעוסקים עם הצבור יעמדו תמיד בשער השררה ובפתח שערי שרי העיר ושופטיו להליץ בעדם וצריכים העוסקים עם הצבור להתודע לרשות על כל פנים להרבות מתנות למצוא חן מוכרחים הם להתודע לרשות וקיום הצבור תלוי בזה. אמנם הזהיר את העוסקים עם הצבור אזהרה גדולה שיהיו זהירין ברשות כי פעמים רבות חושבים שאין צבור מיעני ואינם מקפידים על ממון הצבור אם מפני למצוא חן וחסד בעיני השרים אם שחושבים שזאת המתנה המרובה תעמוד להם לצבור כשיהיו בדוחק אחר ויעמדו להם בשעת דחקם ותועיל זאת המתנה וריבויה לפעם אחרת ובהיות שרוב העוסקים עם הצבור נכשלים בענין הרשות והשרים אשר אינם מקפידים על ממון הצבור כראוי ומאכילים אותו לשרים לכן אמר כמדבר עם העוסקים עם הצבור אשר דבר עמהם עד עתה ואמר להם הוו זהירין ברשות לבל תכשלו בזה ליטול מן הצבור להרבות להם לפי שאלו השתי טענות אשר הם חושבים ולזה נודרים להם ממון רב הם כוזבות. לראשונה שחושבים למצוא חן וחסד בעיני השרים זה אינו שאין מקרבין לו לאדם אלא לצורך עצמן ונראין כאוהבין בשעת הנאתן מן המתנה ואין האהבה רק באותה שעה לבד ואהבתם אינה אהבה גמורה וז"ש נראין כאוהבין וכו'. ולטענה השנית אשר יחשבו כי המתנה אשר הרבו לו עתה תעמוד להם בשעה שיבא לצבור דוחק אחר ח"ו זה אינו כן כי תיכף אחר שאכלו המתנה עוד אכלם בפיהם אם ח"ו אף אלהים יעלה בהם בצבור ח"ו אז יצטרכו לתת להם מתנה אחרת להציל אותם מצרתם ואין עומדין לו לאדם בשעת דחקו מפני מה שכבר נתנו ולכן הוצרך להזהיר להם שגם בענין הרשות יהיו עוסקין עמהם לשם שמים ולא להתקרב אל הרשות למצוא חן בעיניו:
 
 
 ###### Midrash Shmuel on Avot 2:3:2
@@ -26366,7 +26502,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:1)
 
 
-**רבינו**עובדיה פי' שהכוונה פזר ממונך בחפצי שמים כרצונך כאלו פזרת אותם בחפצך שאם עשית כן יעשה רצונך כרצונו כלומר יתן לך טובה בעין יפה. בטל רצונך וכו' כדי שיבטל רצון אחרים יפר עצת כל הקמים עליך לרעה. עוד שמעתי שכוונתו להשמיענו שלעולם יעסוק אדם בתורה ובמצות אפי' שלא לשמה שמתוך שלא לשמה בא לשמה וז"ש עשה רצונו כרצונך כלומר כמו שתרצה לעשות עשהו ואפי' שיהיה שלא לשמה לפי שמתוך שלא לשמה אח"כ בא לשמה וז"ש כדי שאח"כ יעשה ויתקן הקב"ה רצונך שיהיה כרצונו ית' לעבדו בלבב שלם ולמוד לשמה. עוד שמעתי עשה רצונו יתברך בשמחה ובטוב לבב ובזהירות כאשר אתה עושה הדברים שהם רצונך כדי שבשכר זאת יעשה רצונך מה שרצונו עושה והוא ברוך אומר ועושה וכמו שרצונו ית' פועל ויוצא לפועל כן אתה תהיה פועל כרצונך וכל אשר תחפוץ יתקיים:
+**רבינו** עובדיה פי' שהכוונה פזר ממונך בחפצי שמים כרצונך כאלו פזרת אותם בחפצך שאם עשית כן יעשה רצונך כרצונו כלומר יתן לך טובה בעין יפה. בטל רצונך וכו' כדי שיבטל רצון אחרים יפר עצת כל הקמים עליך לרעה. עוד שמעתי שכוונתו להשמיענו שלעולם יעסוק אדם בתורה ובמצות אפי' שלא לשמה שמתוך שלא לשמה בא לשמה וז"ש עשה רצונו כרצונך כלומר כמו שתרצה לעשות עשהו ואפי' שיהיה שלא לשמה לפי שמתוך שלא לשמה אח"כ בא לשמה וז"ש כדי שאח"כ יעשה ויתקן הקב"ה רצונך שיהיה כרצונו ית' לעבדו בלבב שלם ולמוד לשמה. עוד שמעתי עשה רצונו יתברך בשמחה ובטוב לבב ובזהירות כאשר אתה עושה הדברים שהם רצונך כדי שבשכר זאת יעשה רצונך מה שרצונו עושה והוא ברוך אומר ועושה וכמו שרצונו ית' פועל ויוצא לפועל כן אתה תהיה פועל כרצונך וכל אשר תחפוץ יתקיים:
 
 
 ###### Midrash Shmuel on Avot 2:4:2
@@ -26430,7 +26566,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:9](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:9)
 
 
-**ואפשר שאמר בטל רצונך וכו'**כענין אל תאמר אי אפשי לאכול חזיר אלא אפשי ואבי שבשמים גזר עלי וזהו מפני רצונו וכו'. ועל דרך זה אמר דוד המלך ע"ה מכל אורח רע כלאתי רגלי וכו' ממשפטיך לא סרתי וכו' אמר בין חלק הסור מרע ובין חלק העשה טוב אין אני מקיים אותם לפי שהוא טוב בעיני ב"א לקיימם אלא לקיים מאמריך לבד וכענין שאמרו חז"ל אל יאמר אדם א"א בבשר חזיר אלא יאמר אפשי ואפשי וכו' וז"ש מכל אורח רע כלאתי רגלי כגון שלא להרוג או שלא לגנוב שהוא אורח רע בעיני כל העולם ואף בעיני האומות שלא זרח עליהם אור התורה ואני מונע עצמי מהם לא מפני שהוא אורח רע אלא לשמור דבריך, הרי חלק הסור מרע. וכנגד חלק העשה טוב אמר ממשפטיך לא סרתי וכענין הצדקה שהיא טובה אפי' בעיני האומות וזה מפני כי אתה הוריתני לא זולת:
+**ואפשר שאמר בטל רצונך וכו'** כענין אל תאמר אי אפשי לאכול חזיר אלא אפשי ואבי שבשמים גזר עלי וזהו מפני רצונו וכו'. ועל דרך זה אמר דוד המלך ע"ה מכל אורח רע כלאתי רגלי וכו' ממשפטיך לא סרתי וכו' אמר בין חלק הסור מרע ובין חלק העשה טוב אין אני מקיים אותם לפי שהוא טוב בעיני ב"א לקיימם אלא לקיים מאמריך לבד וכענין שאמרו חז"ל אל יאמר אדם א"א בבשר חזיר אלא יאמר אפשי ואפשי וכו' וז"ש מכל אורח רע כלאתי רגלי כגון שלא להרוג או שלא לגנוב שהוא אורח רע בעיני כל העולם ואף בעיני האומות שלא זרח עליהם אור התורה ואני מונע עצמי מהם לא מפני שהוא אורח רע אלא לשמור דבריך, הרי חלק הסור מרע. וכנגד חלק העשה טוב אמר ממשפטיך לא סרתי וכענין הצדקה שהיא טובה אפי' בעיני האומות וזה מפני כי אתה הוריתני לא זולת:
 
 
 ###### Midrash Shmuel on Avot 2:4:10
@@ -26438,7 +26574,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:10](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:10)
 
 
-**רבינו עובדיה פירש אל תפרוש מן הצבור**אלא השתתף בצרתם שכל הפורש מן הצבור אינו רואה בנחמת צבור.
+**רבינו עובדיה פירש אל תפרוש מן הצבור** אלא השתתף בצרתם שכל הפורש מן הצבור אינו רואה בנחמת צבור.
 
 
 ###### Midrash Shmuel on Avot 2:4:11
@@ -26446,7 +26582,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:11](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:11)
 
 
-**ואל תאמן בעצמך עד יום מותך שהרי יוחנן כ"ג שימש בכהונה גדולה ולבסוף נעשה צדוקי:**וכן פירש הרב ר"י שם טוב ן' שם טוב על פסוק לקדושים אשר בארץ המה שר"ל אימתי הם קדושים כשהם קבורים בארץ:
+**ואל תאמן בעצמך עד יום מותך שהרי יוחנן כ"ג שימש בכהונה גדולה ולבסוף נעשה צדוקי:** וכן פירש הרב ר"י שם טוב ן' שם טוב על פסוק לקדושים אשר בארץ המה שר"ל אימתי הם קדושים כשהם קבורים בארץ:
 
 
 ###### Midrash Shmuel on Avot 2:4:12
@@ -26454,7 +26590,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:12](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:12)
 
 
-**ואל תדון את חברך עד שתגיע למקומו**אם ראית חברך שבא לידי נסיון ונכשל אל תדינהו לחובה עד שתגיע לידי נסיון כמוהו ותנצל:
+**ואל תדון את חברך עד שתגיע למקומו** אם ראית חברך שבא לידי נסיון ונכשל אל תדינהו לחובה עד שתגיע לידי נסיון כמוהו ותנצל:
 
 
 ###### Midrash Shmuel on Avot 2:4:13
@@ -26462,7 +26598,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:13](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:13)
 
 
-**ואל תאמר דבר שאי אפשר לשמוע שסופו להשמע**כלומר לא יהיו דבריך מסופקים שאי אפשר להבינם בתחלה ובעיון ראשון ותסמוך שאם יעמיק השומע בהם לבסוף יבינו כי זה יביא בני אדם לטעות בדבריך ושמא יטעו ויצאו לאפיקורסות על ידך. וכן פירש הרמב"ם:
+**ואל תאמר דבר שאי אפשר לשמוע שסופו להשמע** כלומר לא יהיו דבריך מסופקים שאי אפשר להבינם בתחלה ובעיון ראשון ותסמוך שאם יעמיק השומע בהם לבסוף יבינו כי זה יביא בני אדם לטעות בדבריך ושמא יטעו ויצאו לאפיקורסות על ידך. וכן פירש הרמב"ם:
 
 
 ###### Midrash Shmuel on Avot 2:4:14
@@ -26478,7 +26614,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:15](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:15)
 
 
-**ואל תאמין בעצמך וכו'**פירש הוא ז"ל אל תפרוש מן הצבור בעבור שאתה חושב בעצמך שאין אתה צריך לאדם אחר דע לך כי מלאכי אלהים עולים ויורדים ויקרה לעשירים שיפלו במחשכים ויצטרכו לבני אדם ולכן אל תפרוש מהם:
+**ואל תאמין בעצמך וכו'** פירש הוא ז"ל אל תפרוש מן הצבור בעבור שאתה חושב בעצמך שאין אתה צריך לאדם אחר דע לך כי מלאכי אלהים עולים ויורדים ויקרה לעשירים שיפלו במחשכים ויצטרכו לבני אדם ולכן אל תפרוש מהם:
 
 
 ###### Midrash Shmuel on Avot 2:4:16
@@ -26510,7 +26646,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:19](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:19)
 
 
-**ואל תאמר דבר שאי אפשר לשמוע**כגון לחטוא בסתר ותאמר מי רואני ומי יודעני אלא הוי ירא שמים בסתר כבגלוי וכמעשה דר"א כשחלה ונכנסו תלמידיו לבקרו ואמרו לו ברכנו וכו'.
+**ואל תאמר דבר שאי אפשר לשמוע** כגון לחטוא בסתר ותאמר מי רואני ומי יודעני אלא הוי ירא שמים בסתר כבגלוי וכמעשה דר"א כשחלה ונכנסו תלמידיו לבקרו ואמרו לו ברכנו וכו'.
 
 
 ###### Midrash Shmuel on Avot 2:4:20
@@ -26574,7 +26710,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:27](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:27)
 
 
-**ואל תאמר דבר וכו'**רש"י ז"ל גורס הכי ואל תאמר דבר שאפשר לשמוע שסופו להשמע. אפשר לפי גירסא זו שעד עתה דבר על המעשה וההנהגה המדיניית על פי דרכי תורתנו הקדושה ועתה בא להזהיר על חלק למוד התורה ותהיה מלת שמיעה בכאן מושאלת על העיון וההבנה כמשפטה בהרבה מקומות, והזהיר לאדם ואמר שאפי' הדבר שנראה בעיניך קל להבין אל תחשוב שתגיע עד תכונת אותו דבר לפי שאפילו הדבר היותר פשוט ונקל שבתורתנו הקדושה יש בה עומק גדול. ז"ש ואל תאמר דבר שאפשר לשמוע כלומר שנראה דבר קל להבין ולשמוע ולהשכיל אותה אל תאמר שסופו של אותו דבר להשמע ולהבין אותה עד סופה כי סוף הדבר לא יושג ולכן סמך לזה ואמר ואל תאמר לכשאפנה אשנה שמא לא תפנה, הכוונה להודיע מה שארז"ל שלעולם ישליש אדם שנותיו שליש במקרא שליש במשנה שליש בגמרא ולפי שעד עתה דבר עם המעיין הזהיר לו גם כן שלא יאמר האדם עתה אעסוק בעיון ולכשאפנה מהעיון אז אשנה משנה שבעל פה וז"ש אשנה לשון משנה כי העיון הוא ים הגדול ושמא לעולם לא תפנה כי הם מים עמוקים ולעולם תמצא עצמך חסר ממנו כי לא הגעת עד סופו מסכים זה למ"ש שאין סופו להשמע ושמא לעולם לא תמצא עצמך פנוי ממנו ותצא מן העולם הזה בלא משנה לכן הזהירו ואמרו ואל תאמר לכשאפנה אשנה רק תשלש שנותיך שליש במקרא שליש במשנה שליש בגמרא וכמו שארז"ל ליומי דאי לא מי ידע כמה חיי. והנה דוד המע"ה נתן סדר הגון נאדם איך יתנהג בכל יום ואמר פי צדיק יהגה חכמה ולשונו תדבר משפט וגו' רצה להגיד לנו הנהגת הצדיק ומדותיו הטובות ולכן אמר פי צדיק יהגה חכמה כלומר הצדיק מה שעושה קודם כל דבר בתחלת היום הוא מעיין ההלכה ומפלפל בה כפי כחו, ואח"כ לשונו תדבר משפט שקורא פרק אחד או שנים מהרמב"ם או שאר הפוסקים על דבר המשפט וז"ש ולשונו תדבר משפט, ואחר כך הוא מתבודד לראות ולהבין בקבלה להכיר בחכמה האלהית וז"ש תורת אלהיו כלומר התורה של אלהיו שבאמצעותה מכיר את בוראו ואלהיו ודייק באמרו בלבו שהיא חכמה שעיקרה בלב להבין סודותיה לא תמעד אשוריו רצה בהיות שהצדיק זה דרכו עתה בני שמע בקולי שלא תמעד ולא תטה מאשוריו של הצדיק. ומלת תמעד אין התי"ו כינוי לנקבה נסתרת אלא כינוי למדבר לנוכח כמזהיר את האדם יעשה כן ולא יטה אשורו מני הדרך הישר של הצדיק:
+**ואל תאמר דבר וכו'** רש"י ז"ל גורס הכי ואל תאמר דבר שאפשר לשמוע שסופו להשמע. אפשר לפי גירסא זו שעד עתה דבר על המעשה וההנהגה המדיניית על פי דרכי תורתנו הקדושה ועתה בא להזהיר על חלק למוד התורה ותהיה מלת שמיעה בכאן מושאלת על העיון וההבנה כמשפטה בהרבה מקומות, והזהיר לאדם ואמר שאפי' הדבר שנראה בעיניך קל להבין אל תחשוב שתגיע עד תכונת אותו דבר לפי שאפילו הדבר היותר פשוט ונקל שבתורתנו הקדושה יש בה עומק גדול. ז"ש ואל תאמר דבר שאפשר לשמוע כלומר שנראה דבר קל להבין ולשמוע ולהשכיל אותה אל תאמר שסופו של אותו דבר להשמע ולהבין אותה עד סופה כי סוף הדבר לא יושג ולכן סמך לזה ואמר ואל תאמר לכשאפנה אשנה שמא לא תפנה, הכוונה להודיע מה שארז"ל שלעולם ישליש אדם שנותיו שליש במקרא שליש במשנה שליש בגמרא ולפי שעד עתה דבר עם המעיין הזהיר לו גם כן שלא יאמר האדם עתה אעסוק בעיון ולכשאפנה מהעיון אז אשנה משנה שבעל פה וז"ש אשנה לשון משנה כי העיון הוא ים הגדול ושמא לעולם לא תפנה כי הם מים עמוקים ולעולם תמצא עצמך חסר ממנו כי לא הגעת עד סופו מסכים זה למ"ש שאין סופו להשמע ושמא לעולם לא תמצא עצמך פנוי ממנו ותצא מן העולם הזה בלא משנה לכן הזהירו ואמרו ואל תאמר לכשאפנה אשנה רק תשלש שנותיך שליש במקרא שליש במשנה שליש בגמרא וכמו שארז"ל ליומי דאי לא מי ידע כמה חיי. והנה דוד המע"ה נתן סדר הגון נאדם איך יתנהג בכל יום ואמר פי צדיק יהגה חכמה ולשונו תדבר משפט וגו' רצה להגיד לנו הנהגת הצדיק ומדותיו הטובות ולכן אמר פי צדיק יהגה חכמה כלומר הצדיק מה שעושה קודם כל דבר בתחלת היום הוא מעיין ההלכה ומפלפל בה כפי כחו, ואח"כ לשונו תדבר משפט שקורא פרק אחד או שנים מהרמב"ם או שאר הפוסקים על דבר המשפט וז"ש ולשונו תדבר משפט, ואחר כך הוא מתבודד לראות ולהבין בקבלה להכיר בחכמה האלהית וז"ש תורת אלהיו כלומר התורה של אלהיו שבאמצעותה מכיר את בוראו ואלהיו ודייק באמרו בלבו שהיא חכמה שעיקרה בלב להבין סודותיה לא תמעד אשוריו רצה בהיות שהצדיק זה דרכו עתה בני שמע בקולי שלא תמעד ולא תטה מאשוריו של הצדיק. ומלת תמעד אין התי"ו כינוי לנקבה נסתרת אלא כינוי למדבר לנוכח כמזהיר את האדם יעשה כן ולא יטה אשורו מני הדרך הישר של הצדיק:
 
 
 ###### Midrash Shmuel on Avot 2:4:28
@@ -26582,7 +26718,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:28](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:28)
 
 
-**ואל תאמר דבר שאי אפשר לשמוע,**לפי גירסא זו אפשר שעל הרכילות ידבר אל תאמר ותגלה ותוציא מפיך מה שנאמר לפניך רעה על חבירך שלא היה אפשר לחברך לשמוע הדברים ההמה אם לא מפיך כי האומר לא אמרם רק בינו לבינך אין זר אתכם אל תאמר ותגלה אותם. וסופו להשמע כלומר שגם הדברים שסופם להשמע על ידי אחרים אל תגלה אותם אתה ואם ישמעם מפי אחרים לא יהיו נשמעים מפיך. ויתישב היטב פי' זה לפי גרסת הרמב"ם ז"ל שגורס וסופו להשמע בוא"ו ולא שסופו בשי"ן וקאי וסופו אאל תאמר דקאמר תחלה וכאלו יאמר אל תאמר דבר שאי אפשר לשמוע אותו חברך ע"י אחרים שזהו בלאו וגם אל תאמר דבר אשר סופו להשמע על ידי אחרים ושני החלוקות יהיו שוים בעיניך וזהו וסופו להשמע דקאמר. וגודל היצר הרע של הרכילות כבר השמיענו דוד עליו השלום במזמור שיר המעלות אל ה' בצרתה לי וגו' לעולם דוד לא היה אצלו צרה מה שהיו רודפים אותו אויביו כי צרת הגוף אינה צרה על האדם אלא צרת הנפש וזהו בצרתה לי דקאמר כי צרת הנפש מה שהיצר הרע מחטיא את האדם זהו צרה לו ודאי וכבר לשעבר קראתי אליו יתברך שיצילני מיד יצרי הרע ויענני והצילני מידו ועתה אני מתחנן לפניו על עון לשון הרע שאין אדם נצול מעון זה בכל יום וז"ש ה' הצילה נפשי משפת שקר שלא אדבר לשון הרע כי זו היא צרת הנפש ודאי וז"ש הצילה נפשי. והוא יתברך השיב וכי צריכה תחנה כל כך רבה להצילך מעון זה אתה מדעתך יש למנוע עצמך מעבירה זו דבשלמא גזל ועריות שהאדם מתהנה ונפשו של אדם מחמדתן צריך לאדם עזר וסיוע להנצל מהם אבל מלשון הרע מה הנאה יש לו לאדם ממנה וכמו שאמר הנחש ומה יתרון לבעל הלשון וז"ש מה מתנה יתן לך או מה יוסיף כלל אפילו תוספת מועט כשאדבר לשון רמיה האיש ההוא שאתה אומר לו הלשון הרע מה יתן לך ואם כן אתה מעצמך ומדעתך תמנע עצמך מלשון הרע אחר שאין לך הנאה ממנה הרי שאין לך הנאה כל שכן שימשך לך היזק גדול שתהרג על לשון הרע שאמרת וכמו שארז"ל כי לשון הרע הורגת שלשה האומרו והמקבלו ומי שנאמר עליו הרי שמלבד שאין לך הנאה ותועלת יש לך היזק שאתה שם נפשך בכפך ויהרגו אותך וז"ש חצי גבור כי הלשון הרע הוא כמו חצי הגבור שאין דומה החץ שזורק החלש לחץ שזורק הגבור ואם לא היה החץ שנון היה הורג עד עתה אדם אחד עתה שהחץ שנון יהרוג שנים ואם יהיה החץ משוח בגחלי רחמים ובסם המות יהרוג שלשה ולכן אמר שלש בחינות לרמוז שהורגת שלשה כדאמרן ולכן אמר חצי גבור שנונים ועוד עם גחלי רחמים ואם כן מה סיוע צריך לך להמלט מעון זה אחר שאין לך תועלת ויש לך היזק שאתה נכנס בסכנה גדולה, ואמר דוד אע"פ כן איני יכול להשתמר מעוני אם לא בעזרתך משום שכבר כיון שאני בגלות נתערבתי ולמדתי ממעשיהם הרעים. והנה כל מה שאמר דוד כנגדו וכנגד כל ישראל אמרו והנה אנחנו בגלות בתוך האומות ולמדנו ממעשיהם אשר לא כתורתנו וז"ש אויה לי כי גרתי משך זהו גלות בבל כי משך ותירס הם פרס ומדי ואמר גרתי משום שבגלות בבל לא היה אלא שבעים שנה   לבד והיינו גרתי בגירות לבד אבל בגלות הארוך המר הזה שכנתי בקבע עם אהלי קדר שהוא בגלות זה וכיון שישבנו כל הזמן הזה ביניהם למדנו לדבר לשון הרע הרי חלק הגוף וגם בחלק הנפש יש מי שגורם לנו לדבר לשון הרע שהוא השכן רע הוא היצר הרע היושב תמיד אצל נפש האדם לפתותו וז"ש רבת שכנה לה נפשי עם שונא שלום שהוא היצה"ר שלעולם הוא שונא שיהיה האדם בשלום ומייעץ אותו לדבר לשון הרע כדי להביא עליו מריבות ומלחמות כי אף שיש לי יצר הטוב המיעץ אותי להיות אוהב שלום אעפ"כ ידו של יצה"ר תקיפה עלי יותר משום שקדם לבא אלי כי יצר הטוב לא בא לאדם עד היותו בן י"ג שנים ויצר הרע נכנס בו מיום הולדו כמו שאמר לפתח חטאת רובץ וז"ש רבת שכנה לה נפשי זמן רב קודם שכנה נפשי עם יצר הרע וזה גורם שאהיה שומע לעצתו ולא לעצת יצר הטוב ואף שלא יהיה לי הנאה מכריח אותי לדבר לה"ר וכי תימא אף שיוכל לפתות אותך אף שלא יהיה לך הנאה אעפ"כ יש לך לראות שאתה גורם מיתתך שיהרגו אותך. ולזה השיב ואמר אני שלום הנה עצת יצר הרע בזה הוא שאמר מה היזק ימשך לך מזה הם האומרו מעיקרא והמקבלו הם ילחמו זה עם זה אבל אתה מה עשית כלום אתה אומר אלא האמת וז"ש אני שלום כשאני מדבר הלשון הרע אני אומר אף שאומר זה הלשון הרע לא ימשך לי היזק מזה אלא אני אהיה בשלום וכי אדבר הלשון הרע המה למלחמה אותו האיש שאמר הדבר הזה מעיקרא והמקבלו הם שילחמו זה עם זה אבל אני מה היזק ימשך לי וכל זה הוא עצת יצר הרע ולכן אני מתחנן שתעזרני ותצילני מעון זה כי צריך אלי עזר וסיוע להנצל ולניניע עצמי ממנו:
+**ואל תאמר דבר שאי אפשר לשמוע,** לפי גירסא זו אפשר שעל הרכילות ידבר אל תאמר ותגלה ותוציא מפיך מה שנאמר לפניך רעה על חבירך שלא היה אפשר לחברך לשמוע הדברים ההמה אם לא מפיך כי האומר לא אמרם רק בינו לבינך אין זר אתכם אל תאמר ותגלה אותם. וסופו להשמע כלומר שגם הדברים שסופם להשמע על ידי אחרים אל תגלה אותם אתה ואם ישמעם מפי אחרים לא יהיו נשמעים מפיך. ויתישב היטב פי' זה לפי גרסת הרמב"ם ז"ל שגורס וסופו להשמע בוא"ו ולא שסופו בשי"ן וקאי וסופו אאל תאמר דקאמר תחלה וכאלו יאמר אל תאמר דבר שאי אפשר לשמוע אותו חברך ע"י אחרים שזהו בלאו וגם אל תאמר דבר אשר סופו להשמע על ידי אחרים ושני החלוקות יהיו שוים בעיניך וזהו וסופו להשמע דקאמר. וגודל היצר הרע של הרכילות כבר השמיענו דוד עליו השלום במזמור שיר המעלות אל ה' בצרתה לי וגו' לעולם דוד לא היה אצלו צרה מה שהיו רודפים אותו אויביו כי צרת הגוף אינה צרה על האדם אלא צרת הנפש וזהו בצרתה לי דקאמר כי צרת הנפש מה שהיצר הרע מחטיא את האדם זהו צרה לו ודאי וכבר לשעבר קראתי אליו יתברך שיצילני מיד יצרי הרע ויענני והצילני מידו ועתה אני מתחנן לפניו על עון לשון הרע שאין אדם נצול מעון זה בכל יום וז"ש ה' הצילה נפשי משפת שקר שלא אדבר לשון הרע כי זו היא צרת הנפש ודאי וז"ש הצילה נפשי. והוא יתברך השיב וכי צריכה תחנה כל כך רבה להצילך מעון זה אתה מדעתך יש למנוע עצמך מעבירה זו דבשלמא גזל ועריות שהאדם מתהנה ונפשו של אדם מחמדתן צריך לאדם עזר וסיוע להנצל מהם אבל מלשון הרע מה הנאה יש לו לאדם ממנה וכמו שאמר הנחש ומה יתרון לבעל הלשון וז"ש מה מתנה יתן לך או מה יוסיף כלל אפילו תוספת מועט כשאדבר לשון רמיה האיש ההוא שאתה אומר לו הלשון הרע מה יתן לך ואם כן אתה מעצמך ומדעתך תמנע עצמך מלשון הרע אחר שאין לך הנאה ממנה הרי שאין לך הנאה כל שכן שימשך לך היזק גדול שתהרג על לשון הרע שאמרת וכמו שארז"ל כי לשון הרע הורגת שלשה האומרו והמקבלו ומי שנאמר עליו הרי שמלבד שאין לך הנאה ותועלת יש לך היזק שאתה שם נפשך בכפך ויהרגו אותך וז"ש חצי גבור כי הלשון הרע הוא כמו חצי הגבור שאין דומה החץ שזורק החלש לחץ שזורק הגבור ואם לא היה החץ שנון היה הורג עד עתה אדם אחד עתה שהחץ שנון יהרוג שנים ואם יהיה החץ משוח בגחלי רחמים ובסם המות יהרוג שלשה ולכן אמר שלש בחינות לרמוז שהורגת שלשה כדאמרן ולכן אמר חצי גבור שנונים ועוד עם גחלי רחמים ואם כן מה סיוע צריך לך להמלט מעון זה אחר שאין לך תועלת ויש לך היזק שאתה נכנס בסכנה גדולה, ואמר דוד אע"פ כן איני יכול להשתמר מעוני אם לא בעזרתך משום שכבר כיון שאני בגלות נתערבתי ולמדתי ממעשיהם הרעים. והנה כל מה שאמר דוד כנגדו וכנגד כל ישראל אמרו והנה אנחנו בגלות בתוך האומות ולמדנו ממעשיהם אשר לא כתורתנו וז"ש אויה לי כי גרתי משך זהו גלות בבל כי משך ותירס הם פרס ומדי ואמר גרתי משום שבגלות בבל לא היה אלא שבעים שנה   לבד והיינו גרתי בגירות לבד אבל בגלות הארוך המר הזה שכנתי בקבע עם אהלי קדר שהוא בגלות זה וכיון שישבנו כל הזמן הזה ביניהם למדנו לדבר לשון הרע הרי חלק הגוף וגם בחלק הנפש יש מי שגורם לנו לדבר לשון הרע שהוא השכן רע הוא היצר הרע היושב תמיד אצל נפש האדם לפתותו וז"ש רבת שכנה לה נפשי עם שונא שלום שהוא היצה"ר שלעולם הוא שונא שיהיה האדם בשלום ומייעץ אותו לדבר לשון הרע כדי להביא עליו מריבות ומלחמות כי אף שיש לי יצר הטוב המיעץ אותי להיות אוהב שלום אעפ"כ ידו של יצה"ר תקיפה עלי יותר משום שקדם לבא אלי כי יצר הטוב לא בא לאדם עד היותו בן י"ג שנים ויצר הרע נכנס בו מיום הולדו כמו שאמר לפתח חטאת רובץ וז"ש רבת שכנה לה נפשי זמן רב קודם שכנה נפשי עם יצר הרע וזה גורם שאהיה שומע לעצתו ולא לעצת יצר הטוב ואף שלא יהיה לי הנאה מכריח אותי לדבר לה"ר וכי תימא אף שיוכל לפתות אותך אף שלא יהיה לך הנאה אעפ"כ יש לך לראות שאתה גורם מיתתך שיהרגו אותך. ולזה השיב ואמר אני שלום הנה עצת יצר הרע בזה הוא שאמר מה היזק ימשך לך מזה הם האומרו מעיקרא והמקבלו הם ילחמו זה עם זה אבל אתה מה עשית כלום אתה אומר אלא האמת וז"ש אני שלום כשאני מדבר הלשון הרע אני אומר אף שאומר זה הלשון הרע לא ימשך לי היזק מזה אלא אני אהיה בשלום וכי אדבר הלשון הרע המה למלחמה אותו האיש שאמר הדבר הזה מעיקרא והמקבלו הם שילחמו זה עם זה אבל אני מה היזק ימשך לי וכל זה הוא עצת יצר הרע ולכן אני מתחנן שתעזרני ותצילני מעון זה כי צריך אלי עזר וסיוע להנצל ולניניע עצמי ממנו:
 
 
 ###### Midrash Shmuel on Avot 2:4:29
@@ -26598,7 +26734,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:30](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:30)
 
 
-**ואל תאמר לכשאפנה אשנה**לפי שארז"ל כי יפה ת"ת עם דרך ארץ והכוונה עם מלאכה שצריך ללמוד בתורה ושתהיה לו מלאכה להתפרנס ממנה ולא יצטרך לבריות ואמרו עוד שצריך לאדם שיעשה עיקר מתורתו ומלאכתו טפלה וז"ש התנא פה אל תאמר אעשה מלאכתי עיקר ותחלה אעשה מלאכתי כדי שיהיה לי במה שאתפרנס ואחר שאשלים מלאכתי ואפנה ממנה כל הזמן שישאר פנוי לי מן היום אשנה משנתי שהרי אתה מכניס משנתך בספק שמא ימשך מלאכתך ולא תפנה כלל ממנה ותתבטל מלמודך. ועל האומרים כן אמר הכתוב עת לעשות לה' הפרו תורתך כלומר הדוחה את עבודת ה' ומאחר אותם באמרו עת לעשות לה' ועדיין יש שהות ביום לעשות לה' ואעשה עתה מלאכתי האומרים זה הפרו תורתך כי שמא לא יפנו. ואמר דהמע"ה על עצמו ואתהלכה ברחבה כי פקודיך דרשתי אמר אני עושה תורתי קבע וצרכי ומלאכתי עראי שאין אני יוצא לרחוב העיר ולשוק לקנות מה שאני צריך עד כי פקודיך דרשתי תחלה כי מעיקרא פקודיך דרשתי ואחר שדרשתי פקודיך ועשיתי מהם עיקר אז אני יוצא לרחבה למעשה וכיון שעשיתי עיקר מן החכמה ומן התורה חכמתי אני יותר מחברי כי מרבה ישיבה מרבה חכמה ולכן אדרבה בעדותיך נגד מלכים שהם החכמים דמאן מלכי רבנן אוכל לדבר סברתי בפני כל חכמי ישראל ולא אבוש כי לעולם סברתי נכונה להיותי מורגל בתורה לעולם:
+**ואל תאמר לכשאפנה אשנה** לפי שארז"ל כי יפה ת"ת עם דרך ארץ והכוונה עם מלאכה שצריך ללמוד בתורה ושתהיה לו מלאכה להתפרנס ממנה ולא יצטרך לבריות ואמרו עוד שצריך לאדם שיעשה עיקר מתורתו ומלאכתו טפלה וז"ש התנא פה אל תאמר אעשה מלאכתי עיקר ותחלה אעשה מלאכתי כדי שיהיה לי במה שאתפרנס ואחר שאשלים מלאכתי ואפנה ממנה כל הזמן שישאר פנוי לי מן היום אשנה משנתי שהרי אתה מכניס משנתך בספק שמא ימשך מלאכתך ולא תפנה כלל ממנה ותתבטל מלמודך. ועל האומרים כן אמר הכתוב עת לעשות לה' הפרו תורתך כלומר הדוחה את עבודת ה' ומאחר אותם באמרו עת לעשות לה' ועדיין יש שהות ביום לעשות לה' ואעשה עתה מלאכתי האומרים זה הפרו תורתך כי שמא לא יפנו. ואמר דהמע"ה על עצמו ואתהלכה ברחבה כי פקודיך דרשתי אמר אני עושה תורתי קבע וצרכי ומלאכתי עראי שאין אני יוצא לרחוב העיר ולשוק לקנות מה שאני צריך עד כי פקודיך דרשתי תחלה כי מעיקרא פקודיך דרשתי ואחר שדרשתי פקודיך ועשיתי מהם עיקר אז אני יוצא לרחבה למעשה וכיון שעשיתי עיקר מן החכמה ומן התורה חכמתי אני יותר מחברי כי מרבה ישיבה מרבה חכמה ולכן אדרבה בעדותיך נגד מלכים שהם החכמים דמאן מלכי רבנן אוכל לדבר סברתי בפני כל חכמי ישראל ולא אבוש כי לעולם סברתי נכונה להיותי מורגל בתורה לעולם:
 
 
 ###### Midrash Shmuel on Avot 2:4:31
@@ -26678,7 +26814,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:40](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:4:40)
 
 
-**ואל תדין את חברך**כלומר אל תכנס עמו לדין עד שתגיע לחכמתו. וי"מ אל תדין את חברך ותאמר עליו שהוא חסיד עד שתלך ותגיע למקומו ועירו אשר שם מכירים אותו. וי"מ אל תדין את חברך והוא שאם תראה אותו שעשה שום עבירה אל תדין אתה אותו עד שתבא לב"ד שהקולר תלוי בצואר הדיינין וזהו עד שתגיע אותי למקום הדין הראוי אליו והוא מקומו. ואל תאמר דבר שא"א לשמוע כלומר על דבר שתרצה לאומרו לאדם אחר אל תאמר שא"א שישמע אותו אדם אחר חוץ מזה כי סוף דבר הכל נשמע וסופו להגלות ומוטב שישמע ע"פ אחרים ולא על פיך. ולפי גרסת רש"י אמר אל תאמר על דבר שאפשר לשמוע ולהבין אותו עתה אל תאמר שסופו להשמע ותלמוד ותבין אותו אח"כ לפי שלא תדע מה ילד יום ויבא מקושר עם ואל תאמר לכשאפנה אשנה וההפרש שזה מדבר במה שיודע וזה במה שלא ידע ומזהיר על שתיהן ובזה ינצל מן החטא וע"כ סמך אליו אין בור ירא חטא:
+**ואל תדין את חברך** כלומר אל תכנס עמו לדין עד שתגיע לחכמתו. וי"מ אל תדין את חברך ותאמר עליו שהוא חסיד עד שתלך ותגיע למקומו ועירו אשר שם מכירים אותו. וי"מ אל תדין את חברך והוא שאם תראה אותו שעשה שום עבירה אל תדין אתה אותו עד שתבא לב"ד שהקולר תלוי בצואר הדיינין וזהו עד שתגיע אותי למקום הדין הראוי אליו והוא מקומו. ואל תאמר דבר שא"א לשמוע כלומר על דבר שתרצה לאומרו לאדם אחר אל תאמר שא"א שישמע אותו אדם אחר חוץ מזה כי סוף דבר הכל נשמע וסופו להגלות ומוטב שישמע ע"פ אחרים ולא על פיך. ולפי גרסת רש"י אמר אל תאמר על דבר שאפשר לשמוע ולהבין אותו עתה אל תאמר שסופו להשמע ותלמוד ותבין אותו אח"כ לפי שלא תדע מה ילד יום ויבא מקושר עם ואל תאמר לכשאפנה אשנה וההפרש שזה מדבר במה שיודע וזה במה שלא ידע ומזהיר על שתיהן ובזה ינצל מן החטא וע"כ סמך אליו אין בור ירא חטא:
 
 
 
@@ -26689,7 +26825,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:5:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:5:1)
 
 
-**החסיר ז"ל פי' אין בור ירא חטא**לפי שהוא גרוע מכלם אמנם עם הארץ דעתו מעורב עם הבריות במדות חשובות ומקצת דעות ישרות ויודע לשמור עצמו מן הפשעים אבל אין בידו חכמה להטות מן הקו האמצעי אל הקצה האחרון לעשות לפנים מן השורה וע"ז נקרא ע"ה מפני שהוא עמהם בד"א ורוב העולם כמוהו ע"כ הביא מדברי הרב רבינו יונה ז"ל. וסיים הוא ז"ל פי' המשנה לפי דרך זה ואמר והביישן הוא החושק בתורה ובמצות וזה אפשר שיגיע לקצת החסידות שיתאבק בעפר רגלי החכמים וילמוד מהם כל מדה טובה אבל לא יגיע אל מעלת הלמוד והקפדן ילמוד אבל לא ילמד לאחרים והמרבה בסחורה ילמד לאחרים בעתות הפנאי אבל לא יחכימם. וכתב ז"ל שזה הפירוש הוא על דרך לא יקרא עוד לנבל נדיב ולכילי לא יאמר עוד שוע ארבע מדרגות נבל כילי נדיב שוע יאמר כי נבל לא יעלה לנדיב שהוא שתי מדרגות אבל יעלה לכילי והכילי יעלה לנדיב אבל לא יעלה לשוע:
+**החסיר ז"ל פי' אין בור ירא חטא** לפי שהוא גרוע מכלם אמנם עם הארץ דעתו מעורב עם הבריות במדות חשובות ומקצת דעות ישרות ויודע לשמור עצמו מן הפשעים אבל אין בידו חכמה להטות מן הקו האמצעי אל הקצה האחרון לעשות לפנים מן השורה וע"ז נקרא ע"ה מפני שהוא עמהם בד"א ורוב העולם כמוהו ע"כ הביא מדברי הרב רבינו יונה ז"ל. וסיים הוא ז"ל פי' המשנה לפי דרך זה ואמר והביישן הוא החושק בתורה ובמצות וזה אפשר שיגיע לקצת החסידות שיתאבק בעפר רגלי החכמים וילמוד מהם כל מדה טובה אבל לא יגיע אל מעלת הלמוד והקפדן ילמוד אבל לא ילמד לאחרים והמרבה בסחורה ילמד לאחרים בעתות הפנאי אבל לא יחכימם. וכתב ז"ל שזה הפירוש הוא על דרך לא יקרא עוד לנבל נדיב ולכילי לא יאמר עוד שוע ארבע מדרגות נבל כילי נדיב שוע יאמר כי נבל לא יעלה לנדיב שהוא שתי מדרגות אבל יעלה לכילי והכילי יעלה לנדיב אבל לא יעלה לשוע:
 
 
 ###### Midrash Shmuel on Avot 2:5:2
@@ -26697,7 +26833,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:5:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:5:2)
 
 
-**ובמקום שאין אנשים השתדל להיות איש**פירש הוא ז"ל כי מי שאינו נכנס במחלוקת על המתיצבים על דרך לא טוב אינו חושש לעלבון תורת קונו ואינו נכנס בגדר אנשים ולזה במקום ההוא השתדל להיות איש אמרו וחזקת והיית לאיש לייסר ולהוכיח:
+**ובמקום שאין אנשים השתדל להיות איש** פירש הוא ז"ל כי מי שאינו נכנס במחלוקת על המתיצבים על דרך לא טוב אינו חושש לעלבון תורת קונו ואינו נכנס בגדר אנשים ולזה במקום ההוא השתדל להיות איש אמרו וחזקת והיית לאיש לייסר ולהוכיח:
 
 
 ###### Midrash Shmuel on Avot 2:5:3
@@ -26713,7 +26849,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:5:4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:5:4)
 
 
-**ולא הקפדן מלמד**שאם הרב הוא קפדן אין לו להחזיק מדרש וללמד לפי שהתלמידים בושים לומר לו שיחזיר להם דבריו וישארו במבוכתם אבל אם אין הרב קפדן לעולם התלמיד ישאלנו:
+**ולא הקפדן מלמד** שאם הרב הוא קפדן אין לו להחזיק מדרש וללמד לפי שהתלמידים בושים לומר לו שיחזיר להם דבריו וישארו במבוכתם אבל אם אין הרב קפדן לעולם התלמיד ישאלנו:
 
 
 ###### Midrash Shmuel on Avot 2:5:5
@@ -26721,7 +26857,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:5:5](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:5:5)
 
 
-**ולא כל המרבה בסחורה מחכים**שההתבודדות בחכמה וטורח האדם לבקשה הפך מהטורח בסחורה שההשתדלות בחכמה לא יהיה לעולם כהשתדלות קיבוץ הממון והסחורה על כן אמרו החכמים החכם רופא הדת והעושר מחלתו וכשתראה הרופא ימשך החולי לנפשו אל תקוה שירפא לזולתו ואמרו גם כן שפרי התורה הענוה ופרי הממון והסחורה הגאוה והתורה לא תמצא בגאים ובהולכי ארצות וסמכו ואמרו לא בשמים היא לא תמצא תורה בגאים ולא מעבר לים היא לא תמצא תורה בבעלי סחורה וכן אמרו שהתורה לא תשלם עד שיהיה אדם נקי מחמדה והגאוה ועל זה אמרו מי שנקה מן הגאוה יגיע אל הכבוד ומי שנקה מהחמדה נקה מן הגאוה ונסתפק במה שיש לו ומי שנקה מן הכעס יביאהו השכל לטוב האמונה:
+**ולא כל המרבה בסחורה מחכים** שההתבודדות בחכמה וטורח האדם לבקשה הפך מהטורח בסחורה שההשתדלות בחכמה לא יהיה לעולם כהשתדלות קיבוץ הממון והסחורה על כן אמרו החכמים החכם רופא הדת והעושר מחלתו וכשתראה הרופא ימשך החולי לנפשו אל תקוה שירפא לזולתו ואמרו גם כן שפרי התורה הענוה ופרי הממון והסחורה הגאוה והתורה לא תמצא בגאים ובהולכי ארצות וסמכו ואמרו לא בשמים היא לא תמצא תורה בגאים ולא מעבר לים היא לא תמצא תורה בבעלי סחורה וכן אמרו שהתורה לא תשלם עד שיהיה אדם נקי מחמדה והגאוה ועל זה אמרו מי שנקה מן הגאוה יגיע אל הכבוד ומי שנקה מהחמדה נקה מן הגאוה ונסתפק במה שיש לו ומי שנקה מן הכעס יביאהו השכל לטוב האמונה:
 
 
 ###### Midrash Shmuel on Avot 2:5:6
@@ -26729,7 +26865,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:5:6](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:5:6)
 
 
-**ובמקום שאין אנשים השתדל להיות איש**כלומר במקום שלא תמצא אנשים וחכמים שילמדוך היה אתה מלמד את נפשך:
+**ובמקום שאין אנשים השתדל להיות איש** כלומר במקום שלא תמצא אנשים וחכמים שילמדוך היה אתה מלמד את נפשך:
 
 
 ###### Midrash Shmuel on Avot 2:5:7
@@ -26777,7 +26913,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:5:12](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:5:12)
 
 
-**ולא כל המרבה בסחורה וכו'**ושינה ואמר מלת כל בלימוד זה מה שלא אמר בביישן ולא בקפדן לפי שאי אפשר ששום ביישן ילמוד או ששום קפדן ילמד לאחרים אבל בענין הסחורה כבר נמצא מי שהרבה בסחורה ויחכם כענין רבי אליעזר בן חרסום או אילפא וכאלו רבים הביאום המפרשים לכן אמר ולא כל המרבה בסחורה מחכים כי לא כל אדם זוכה לשתי שלחנות ומכוון לזה אמר הכתוב וירא מנוחה כי טוב כלומר מה שהיה יששכר עוסק בתורה וזבולון מעלה לו מזונות לא היו בני יששכר עוסקים מפני שלא היה להם מזונות ובעבור שיתנו להם בני זבולון המזונות היו עוסקים בתורה כי לבני יששכר היה להם ארץ טובה שיכולים להרויח והיה להם ממון רב ומזונות וז"ש וירא מנוחה כי טוב ואת הארץ כי נעמה כי גם המה ראו עושר וכבוד ומנוחה טובה וארץ נעמה לסחורה ולהרויח בה ואעפ"כ לא רצה להטות עצמו אחרי הסחורה אלא ויט שכמו לסבול עליו עול התורה:
+**ולא כל המרבה בסחורה וכו'** ושינה ואמר מלת כל בלימוד זה מה שלא אמר בביישן ולא בקפדן לפי שאי אפשר ששום ביישן ילמוד או ששום קפדן ילמד לאחרים אבל בענין הסחורה כבר נמצא מי שהרבה בסחורה ויחכם כענין רבי אליעזר בן חרסום או אילפא וכאלו רבים הביאום המפרשים לכן אמר ולא כל המרבה בסחורה מחכים כי לא כל אדם זוכה לשתי שלחנות ומכוון לזה אמר הכתוב וירא מנוחה כי טוב כלומר מה שהיה יששכר עוסק בתורה וזבולון מעלה לו מזונות לא היו בני יששכר עוסקים מפני שלא היה להם מזונות ובעבור שיתנו להם בני זבולון המזונות היו עוסקים בתורה כי לבני יששכר היה להם ארץ טובה שיכולים להרויח והיה להם ממון רב ומזונות וז"ש וירא מנוחה כי טוב ואת הארץ כי נעמה כי גם המה ראו עושר וכבוד ומנוחה טובה וארץ נעמה לסחורה ולהרויח בה ואעפ"כ לא רצה להטות עצמו אחרי הסחורה אלא ויט שכמו לסבול עליו עול התורה:
 
 
 ###### Midrash Shmuel on Avot 2:5:13
@@ -26836,7 +26972,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:6:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:6:1)
 
 
-**הורה**לנו גודל ההשגחה פרט מן הפרט כי לא אמר על שהרגת הרגוך וסוף הורגיך יהרגו אלא ההשגחה היתה פרטית ביותר מדה כנגד מדה שאם אתה כשהרגת אחרים לא היית מטיל אותם על פני המים לא היו מטילים אותך אחר שהרגוך על פני המים כי לא היו מודדים לך יותר ממה שעשית אלא על ששתים רעות עשית שהרגת והטלת על פני המים עשו לך כן הרגוך והטילוך על פני המים וסוף אותם שהרגוך והטילוך על פני המים סוף גם להם יהיה כן שיהרגום ויטילום על פני המים מדה כנגד מדה בכל פרטי הפרטים ולא היה הדבר בדרך מקרה אלא בהשגחה הפך סברת הטפשים שחושבים שהוא דרך מקרה וכמו שאמר ישעיה הנביא עליו השלום דבר שלח ה' ביעקב ונפל בישראל רוצה לומר שהקב"ה שולח היסורין בכוונה ביעקב ליסר אותם ונפל בישראל רצה לומר שישראל חושבים כי היסורין באו דרך נפילה והוא דרך מקרה וכדקאמרי אינהו ואזלי לבנים נפלו גזית נבנה וגו' שאם נפלו הכתלים לפי שהיו מלבנים ולא בהשגחה פרטית אמנם גזית נבנה ולא יפלו. ועדיין יש להקשות בזו המימרא שתי קושיות והאחת היא עצומה אשר לא תוכל להרפא ובעיא צלותא כיומא דאיסתנא. הראשונה היא איך אמר וסוף מטיפיך יטופון כי מעשים בכל יום כמה הורגים ורצחנים אשר אינם נהרגים רק מתים על מטתם מיתה בידי שמים ואם כן קשה איך אמר וסוף מטיפיך יטופון. ואפשר לתרץ לזו שהתנא בעצמו הרגיש זו הקושיא ותרצה בדבריו שאמר מלת וסוף שהיא מיותרת כי היה די באמרו ומטיפיך יטופון מאי וסוף אלא כוונתו לתרץ זאת הקושיא ואמר אף אם תראה איש מבני ישראל מטיף שלא יוטף עם כל זה תדע לך שאם לא יוטף עתה רק מת על מטתו אחר כך מביא אותו השם יתברך בסוד הגלגול המקוים בדברי רז"ל והסכים לדעתם פיטאגור"ה וסופו שיוטף. אמנם הקושיא השנית היא זו שאין גוזר ואומר לגולגולת על דאטפת אטפוך שהרי כשנחשוב ממטיף לניטוף עד סוף כל העולם נמצא שהראשון שהוצף בנהר הוא לא הציף את אחר כלל דומיא דקין שהרג להבל והרי הבל נהרג והוא לא הרג את אחר וכיון שנמצא שהראשון שנהרג הוא לא הרג את אחרים ונהרג על שום עון אחר ואולי זאת הגולגולת גם כן לא הרג ונהרג על שום עון אחר, ולתרץ ולומר כי בדרך נבואה אמר זה ומעשה שהיה כך היה הוא דוחק שלא שפט זה המשפט רק בדרך שכל והדרא קושיין לדוכתין:
+**הורה** לנו גודל ההשגחה פרט מן הפרט כי לא אמר על שהרגת הרגוך וסוף הורגיך יהרגו אלא ההשגחה היתה פרטית ביותר מדה כנגד מדה שאם אתה כשהרגת אחרים לא היית מטיל אותם על פני המים לא היו מטילים אותך אחר שהרגוך על פני המים כי לא היו מודדים לך יותר ממה שעשית אלא על ששתים רעות עשית שהרגת והטלת על פני המים עשו לך כן הרגוך והטילוך על פני המים וסוף אותם שהרגוך והטילוך על פני המים סוף גם להם יהיה כן שיהרגום ויטילום על פני המים מדה כנגד מדה בכל פרטי הפרטים ולא היה הדבר בדרך מקרה אלא בהשגחה הפך סברת הטפשים שחושבים שהוא דרך מקרה וכמו שאמר ישעיה הנביא עליו השלום דבר שלח ה' ביעקב ונפל בישראל רוצה לומר שהקב"ה שולח היסורין בכוונה ביעקב ליסר אותם ונפל בישראל רצה לומר שישראל חושבים כי היסורין באו דרך נפילה והוא דרך מקרה וכדקאמרי אינהו ואזלי לבנים נפלו גזית נבנה וגו' שאם נפלו הכתלים לפי שהיו מלבנים ולא בהשגחה פרטית אמנם גזית נבנה ולא יפלו. ועדיין יש להקשות בזו המימרא שתי קושיות והאחת היא עצומה אשר לא תוכל להרפא ובעיא צלותא כיומא דאיסתנא. הראשונה היא איך אמר וסוף מטיפיך יטופון כי מעשים בכל יום כמה הורגים ורצחנים אשר אינם נהרגים רק מתים על מטתם מיתה בידי שמים ואם כן קשה איך אמר וסוף מטיפיך יטופון. ואפשר לתרץ לזו שהתנא בעצמו הרגיש זו הקושיא ותרצה בדבריו שאמר מלת וסוף שהיא מיותרת כי היה די באמרו ומטיפיך יטופון מאי וסוף אלא כוונתו לתרץ זאת הקושיא ואמר אף אם תראה איש מבני ישראל מטיף שלא יוטף עם כל זה תדע לך שאם לא יוטף עתה רק מת על מטתו אחר כך מביא אותו השם יתברך בסוד הגלגול המקוים בדברי רז"ל והסכים לדעתם פיטאגור"ה וסופו שיוטף. אמנם הקושיא השנית היא זו שאין גוזר ואומר לגולגולת על דאטפת אטפוך שהרי כשנחשוב ממטיף לניטוף עד סוף כל העולם נמצא שהראשון שהוצף בנהר הוא לא הציף את אחר כלל דומיא דקין שהרג להבל והרי הבל נהרג והוא לא הרג את אחר וכיון שנמצא שהראשון שנהרג הוא לא הרג את אחרים ונהרג על שום עון אחר ואולי זאת הגולגולת גם כן לא הרג ונהרג על שום עון אחר, ולתרץ ולומר כי בדרך נבואה אמר זה ומעשה שהיה כך היה הוא דוחק שלא שפט זה המשפט רק בדרך שכל והדרא קושיין לדוכתין:
 
 
 ###### Midrash Shmuel on Avot 2:6:2
@@ -26860,7 +26996,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:6:4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:6:4)
 
 
-**ואמר וסוף מטיפיך יטופון**כי נראה שהוא מיותר שכיון שאמר על דאטפת אטפוך בשביל שהרג נהרג מינה שמעינן שההורג יהרג והיינו מ"ש אחר כך וסוף מטיפיך יטופון. ועוד צריך להבין למה אמר מטיפים בלשון נוכח כנגד הגולגולת והיה ראוי לומר לשון כולל על הגולגולת ועל כל העולם ולימא הכי וסוף המטיפין יטופון והוא מאמר כולל ולא פרטי:
+**ואמר וסוף מטיפיך יטופון** כי נראה שהוא מיותר שכיון שאמר על דאטפת אטפוך בשביל שהרג נהרג מינה שמעינן שההורג יהרג והיינו מ"ש אחר כך וסוף מטיפיך יטופון. ועוד צריך להבין למה אמר מטיפים בלשון נוכח כנגד הגולגולת והיה ראוי לומר לשון כולל על הגולגולת ועל כל העולם ולימא הכי וסוף המטיפין יטופון והוא מאמר כולל ולא פרטי:
 
 
 ###### Midrash Shmuel on Avot 2:6:5
@@ -26903,7 +27039,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:7:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:7:1)
 
 
-**הר"י**ן' שושן ז"ל פירש כי אחר שסיפר שזה מת בנפש מרה וגם קבורה לא היתה לו אלא צף על פני המים חזר והעיר כי הכל למיתה עומדים ואפילו הבא אל אבותיו בשלום ונקבר בשיבה טובה ירום תולעים ויבאש ולזה סמך מרבה בשר מרבה רמה ואמר כי כל התענוגים הם בדרך דמיון ועליהם אמר שלמה המלך ע"ה ומה יתרון לבעליה כי אם ראות עיניו ותענוג הגוף הוא תענוג מורגש דבק בעצם האיש המתענג ובבשרו. וע"כ בא זה החכם ואמר כי אפי' התענוג המורגש שמעדן את הגוף ומיפה אותו הוא מרבה צער וכן אמרו ז"ל קשה רמה למת כמחט בבשר החי לא שדעתם שהמת מרגיש אלא שכל מי שדעתו נקיה יש לו להצטער בחייו על ניוולו במותו ושישתדל למעט אותו ניוול ויחשוב וירגיש הרמה שתנשכו במותו כמו שהרגיש המחט בבשר החי וימעט בנוולו ולא ירבה בשר כי מרבה בשר מרבה רמה:
+**הר"י** ן' שושן ז"ל פירש כי אחר שסיפר שזה מת בנפש מרה וגם קבורה לא היתה לו אלא צף על פני המים חזר והעיר כי הכל למיתה עומדים ואפילו הבא אל אבותיו בשלום ונקבר בשיבה טובה ירום תולעים ויבאש ולזה סמך מרבה בשר מרבה רמה ואמר כי כל התענוגים הם בדרך דמיון ועליהם אמר שלמה המלך ע"ה ומה יתרון לבעליה כי אם ראות עיניו ותענוג הגוף הוא תענוג מורגש דבק בעצם האיש המתענג ובבשרו. וע"כ בא זה החכם ואמר כי אפי' התענוג המורגש שמעדן את הגוף ומיפה אותו הוא מרבה צער וכן אמרו ז"ל קשה רמה למת כמחט בבשר החי לא שדעתם שהמת מרגיש אלא שכל מי שדעתו נקיה יש לו להצטער בחייו על ניוולו במותו ושישתדל למעט אותו ניוול ויחשוב וירגיש הרמה שתנשכו במותו כמו שהרגיש המחט בבשר החי וימעט בנוולו ולא ירבה בשר כי מרבה בשר מרבה רמה:
 
 
 ###### Midrash Shmuel on Avot 2:7:2
@@ -26911,7 +27047,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:7:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:7:2)
 
 
-**ואמר מרבה נכסים מרבה דאגה.**פי' כי התנא לא דבר עם שלמי הדעת כי אין ראוי למנוע רגלינו מלרדוף אחר ההבל מדאגה ופחד שמא יאבד ממנו כי השלמים אף אם יצברו כעפר כסף והיה עולה על הדעת כי הוא נמנע שיקרה בו שום חסרון אינם חושבים אותו לכלום ומהבל ימעט בעיניהם וככובד אבן ונטל החול עליהם רק אשר יוציאו ממנו בהתנאותם לפני קונם במצות והתנא לא דבר רק עם הנהבלים להון כפי חלישות דעתם ואמר להם כי השמחה וההוללות בעושר ונכסים אינם אחד מני אלף מן הדאגות הנמשכים מן הנכסים ולכן אמר להוללים אל תהולו כי מרבה נכסים מרבה דאגה:
+**ואמר מרבה נכסים מרבה דאגה.** פי' כי התנא לא דבר עם שלמי הדעת כי אין ראוי למנוע רגלינו מלרדוף אחר ההבל מדאגה ופחד שמא יאבד ממנו כי השלמים אף אם יצברו כעפר כסף והיה עולה על הדעת כי הוא נמנע שיקרה בו שום חסרון אינם חושבים אותו לכלום ומהבל ימעט בעיניהם וככובד אבן ונטל החול עליהם רק אשר יוציאו ממנו בהתנאותם לפני קונם במצות והתנא לא דבר רק עם הנהבלים להון כפי חלישות דעתם ואמר להם כי השמחה וההוללות בעושר ונכסים אינם אחד מני אלף מן הדאגות הנמשכים מן הנכסים ולכן אמר להוללים אל תהולו כי מרבה נכסים מרבה דאגה:
 
 
 ###### Midrash Shmuel on Avot 2:7:3
@@ -26919,7 +27055,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:7:3](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:7:3)
 
 
-**מרבה שפחות מרבה זמה.**בשפחות הכנעניות התנא מדבר שסתמן זונות וכ"ש שפחות שכבר יצאו מכבוד משפחתם ואין אימת בעל עליהן והאדון רוצה בכך כדי שיולידו לו עבדים. מרבה גזל כי העבדים בחזקת פסולים ואם הם בעלי אומניות יודעים הם כי שכרן לרבן ועל כן ישתדלו לגזול לבעל הבית ויקחו אותו לעצמן וכן בכל עסק שיעסקו בו יגזלו את רבן. עוד כתב כי על דרך צחות השיר הוא אומר כי רבם עצמו הוא גוזל לעניי ישראל שאינם משתכרים עמו ועובר על מה ששנינו ויהיו עניים בני ביתך וכן פירש הרשב"ץ:
+**מרבה שפחות מרבה זמה.** בשפחות הכנעניות התנא מדבר שסתמן זונות וכ"ש שפחות שכבר יצאו מכבוד משפחתם ואין אימת בעל עליהן והאדון רוצה בכך כדי שיולידו לו עבדים. מרבה גזל כי העבדים בחזקת פסולים ואם הם בעלי אומניות יודעים הם כי שכרן לרבן ועל כן ישתדלו לגזול לבעל הבית ויקחו אותו לעצמן וכן בכל עסק שיעסקו בו יגזלו את רבן. עוד כתב כי על דרך צחות השיר הוא אומר כי רבם עצמו הוא גוזל לעניי ישראל שאינם משתכרים עמו ועובר על מה ששנינו ויהיו עניים בני ביתך וכן פירש הרשב"ץ:
 
 
 ###### Midrash Shmuel on Avot 2:7:4
@@ -26927,7 +27063,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:7:4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:7:4)
 
 
-**מרבה ישיבה מרבה חכמה**כמ"ש הרבה למדתי מרבותי ומתלמידי יותר מכולם:
+**מרבה ישיבה מרבה חכמה** כמ"ש הרבה למדתי מרבותי ומתלמידי יותר מכולם:
 
 
 ###### Midrash Shmuel on Avot 2:7:5
@@ -26935,7 +27071,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:7:5](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:7:5)
 
 
-**מרבה עצה**שאינו סומך על עצמו במעשיו והוא תמיד נועץ ונמלך קודם מעשה מרבה תבונה שהוא מוציא דבר מתוך דבר העצה שייעצוהו תן לחכם ויחכם עוד. קנה לו דברי תורה כלומר אחר שהשתדל ועסק בתורה ובפרטיה הנזכרים אם חשקה נפשו בה אז היא שלו וקנויה לו. כטעם מה שאז"ל בפסוק כי אם בתורת ה' חפצו ובתורתו יהגה בתחלה היא תורת ה' ומששם האדם חפצו בה היא תורתו של עצמו. קנה לו חיי העוה"ב יען וביען דבקה נפשו בחיים האמתיים אין מות של גוף יכול להפריד בינה ובין החיים אשרי העם שככה לו:
+**מרבה עצה** שאינו סומך על עצמו במעשיו והוא תמיד נועץ ונמלך קודם מעשה מרבה תבונה שהוא מוציא דבר מתוך דבר העצה שייעצוהו תן לחכם ויחכם עוד. קנה לו דברי תורה כלומר אחר שהשתדל ועסק בתורה ובפרטיה הנזכרים אם חשקה נפשו בה אז היא שלו וקנויה לו. כטעם מה שאז"ל בפסוק כי אם בתורת ה' חפצו ובתורתו יהגה בתחלה היא תורת ה' ומששם האדם חפצו בה היא תורתו של עצמו. קנה לו חיי העוה"ב יען וביען דבקה נפשו בחיים האמתיים אין מות של גוף יכול להפריד בינה ובין החיים אשרי העם שככה לו:
 
 
 ###### Midrash Shmuel on Avot 2:7:6
@@ -26991,7 +27127,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:7:12](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:7:12)
 
 
-**קנה שם טוב קנה אותו לעצמו**ולא לאחרים כי הדברים השכליים הפך הגופניים וטוב שם משמן הטוב שהם הכבודות המדומות אצל העולם וקונה התורה הוא קונה חיי העוה"ב אשר הוא הכבוד נצחיי. והנה תמצא דוד המלך ע"ה שאמר קרוב לזה הענין ממתים ידך ה' והם הכת אשר אינם רוצים כי אם ההשפעה שלך והנה פירוש ידך כמו ויד ה' היתה אל אליהו שחלה עליו השפעת השם ית' וכנגד הכת שאינם רוצים כי אם תענוגי זה העולם אמר ממתים מחלד וכנגד הכת שהאושר שלהם הוא חיות זה העולם אמר כמלעיג עליהם חלקם בחיים וצפונך תמלא בטנם כלומר שהם אומרים הלואי שאותו החלק הצפון לצדיקים שיקחו אותו בזה העולם ותמלא בטנם בזה העולם ויש כת שהם אומרים שאין האושר כי אם שיהיה להם זרע רב וממון בהעדפה עד שהניחו יתרם לעולליהם אמר דוד אני איני בוחר בכל אלו הסברות רק בראשונה וז"ש אני בצדק אחזה פניך וגו':
+**קנה שם טוב קנה אותו לעצמו** ולא לאחרים כי הדברים השכליים הפך הגופניים וטוב שם משמן הטוב שהם הכבודות המדומות אצל העולם וקונה התורה הוא קונה חיי העוה"ב אשר הוא הכבוד נצחיי. והנה תמצא דוד המלך ע"ה שאמר קרוב לזה הענין ממתים ידך ה' והם הכת אשר אינם רוצים כי אם ההשפעה שלך והנה פירוש ידך כמו ויד ה' היתה אל אליהו שחלה עליו השפעת השם ית' וכנגד הכת שאינם רוצים כי אם תענוגי זה העולם אמר ממתים מחלד וכנגד הכת שהאושר שלהם הוא חיות זה העולם אמר כמלעיג עליהם חלקם בחיים וצפונך תמלא בטנם כלומר שהם אומרים הלואי שאותו החלק הצפון לצדיקים שיקחו אותו בזה העולם ותמלא בטנם בזה העולם ויש כת שהם אומרים שאין האושר כי אם שיהיה להם זרע רב וממון בהעדפה עד שהניחו יתרם לעולליהם אמר דוד אני איני בוחר בכל אלו הסברות רק בראשונה וז"ש אני בצדק אחזה פניך וגו':
 
 
 ###### Midrash Shmuel on Avot 2:7:13
@@ -27026,7 +27162,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:1)
 
 
-**אפשר שלפי ששמאי רבו אמר למעלה עשה תורתך קבע**ובאלו הדברים יש שני פרושים או שיהיה קובע עתים לתורה ד' או ה' פרקים בכל יום או פירוש שני שיקבע כל היום מן הבוקר עד הערב ושני הפירושים פירשם רש"י ז"ל ואפשר שרבי יוחנן בן זכאי שהיה תלמידו בא לפרש דברי שמאי רבו וע"כ הזכיר בכאן שקבל משמאי להשמיענו שעל דברי רבו קאי ואם הייתי אומר שכוונת שמאי היתה שיקבע עתים לתורה ובזה יוצא ידי חובתו נמצא שאם האדם ירצה ללמוד יומם ולילה וילמוד תורה הרבה ראוי הוא שיחזיק טובה לעצמו לפי שעשה לפנים מן השורה ולמד יותר ממה שהיה חייב ע"כ בא ר' יוחנן בן זכאי ואמר אם למדת תורה הרבה והגית בה יומם ולילה אל תחזיק טובה לעצמך לפי שלכך נוצרת ללמוד הרבה ולהגות בה יומם ולילה ולפי זה נמצא שהכוונה של שמאי היתה שיעשה תורתו קבע כל היום וכל הלילה תמיד לא יחשה דאי לא תימא הכי נמצא דפליג אשמאי רבו והוא קבל ממנו, ובא לפרש דבריו ואמר טענה למה לא תחזיק טובה לעצמך כי לכך נוצרת לפי שידוע הוא שחסדי השי"ת עם האדם רבו כמו רבו כחול על שפת הים בכל עת ובכל שעה ובכל רגע והראשון שבכולם יצירת האדם אשר יצר את האדם בחכמה יש מאין אשר בצאתו מרחם אמו הוציאו מחשך לאור ולכן אמר אם למדת תורה הרבה אל תחזיק טובה לעצמך לפי שלכך כלומר בשביל שתעשה כך נוצרת ובכל מה שלמדת הלואי שפרעת החוב הראשון שנוצרת באופן שכל שאר חסדי ה' אשר הם ככוכבי השמים לרוב עדיין הם כולם עליך לחוב. ואל זה כוון מש"ה מה אשיב לה' וגו' כלומר כל מה שאשיב ואשלם לה' על מה שהטיב עמי עדיין כל תגמולוהי עלי לחוב כי הלואי שאפרע החוב הראשון שיצרני ולכן אל תתגאה ותחזיק טובה לעצמך. והנה דהמע"ה היה מכיר חסדיו יתברך אתו ואמר ממשפטיך לא סרתי וגו' אמר אני מקיים מצותיך ומשפטיך ולא סרתי מהם מפני החסד שעשית עמדי יותר מכל אדם כי מאחר עלות הבאתני והוצאתני מהיות רועה צאן במדבר מקום שלא עבר אדם שם והקימותני למלך על ישראל והוריתני לכל העולם דהשתא כולם עיניהם בי וז"ש כי אתה הוריתני שייראו אותי כל ב"א ויחשבוני בעיניהם. או אפשר שאמר כי לכך נוצרת לפי שכל מה שנברא בעוה"ז התחתון הם כולם חומר בלי צורה שכלית זולת האדם אשר יצדק בו לשון יצירה לפי שיש בו נר"נ ולכן נוצר הוא בבחינת יצירה יתר שאת מכל ברואי עולם התחתון וע"כ אמר אם למדת תורה הרבה אל תחזיק טובה לעצמך כי לכך נוצרת ביצירת שכלית יתר שאת עם כל השאר:
+**אפשר שלפי ששמאי רבו אמר למעלה עשה תורתך קבע** ובאלו הדברים יש שני פרושים או שיהיה קובע עתים לתורה ד' או ה' פרקים בכל יום או פירוש שני שיקבע כל היום מן הבוקר עד הערב ושני הפירושים פירשם רש"י ז"ל ואפשר שרבי יוחנן בן זכאי שהיה תלמידו בא לפרש דברי שמאי רבו וע"כ הזכיר בכאן שקבל משמאי להשמיענו שעל דברי רבו קאי ואם הייתי אומר שכוונת שמאי היתה שיקבע עתים לתורה ובזה יוצא ידי חובתו נמצא שאם האדם ירצה ללמוד יומם ולילה וילמוד תורה הרבה ראוי הוא שיחזיק טובה לעצמו לפי שעשה לפנים מן השורה ולמד יותר ממה שהיה חייב ע"כ בא ר' יוחנן בן זכאי ואמר אם למדת תורה הרבה והגית בה יומם ולילה אל תחזיק טובה לעצמך לפי שלכך נוצרת ללמוד הרבה ולהגות בה יומם ולילה ולפי זה נמצא שהכוונה של שמאי היתה שיעשה תורתו קבע כל היום וכל הלילה תמיד לא יחשה דאי לא תימא הכי נמצא דפליג אשמאי רבו והוא קבל ממנו, ובא לפרש דבריו ואמר טענה למה לא תחזיק טובה לעצמך כי לכך נוצרת לפי שידוע הוא שחסדי השי"ת עם האדם רבו כמו רבו כחול על שפת הים בכל עת ובכל שעה ובכל רגע והראשון שבכולם יצירת האדם אשר יצר את האדם בחכמה יש מאין אשר בצאתו מרחם אמו הוציאו מחשך לאור ולכן אמר אם למדת תורה הרבה אל תחזיק טובה לעצמך לפי שלכך כלומר בשביל שתעשה כך נוצרת ובכל מה שלמדת הלואי שפרעת החוב הראשון שנוצרת באופן שכל שאר חסדי ה' אשר הם ככוכבי השמים לרוב עדיין הם כולם עליך לחוב. ואל זה כוון מש"ה מה אשיב לה' וגו' כלומר כל מה שאשיב ואשלם לה' על מה שהטיב עמי עדיין כל תגמולוהי עלי לחוב כי הלואי שאפרע החוב הראשון שיצרני ולכן אל תתגאה ותחזיק טובה לעצמך. והנה דהמע"ה היה מכיר חסדיו יתברך אתו ואמר ממשפטיך לא סרתי וגו' אמר אני מקיים מצותיך ומשפטיך ולא סרתי מהם מפני החסד שעשית עמדי יותר מכל אדם כי מאחר עלות הבאתני והוצאתני מהיות רועה צאן במדבר מקום שלא עבר אדם שם והקימותני למלך על ישראל והוריתני לכל העולם דהשתא כולם עיניהם בי וז"ש כי אתה הוריתני שייראו אותי כל ב"א ויחשבוני בעיניהם. או אפשר שאמר כי לכך נוצרת לפי שכל מה שנברא בעוה"ז התחתון הם כולם חומר בלי צורה שכלית זולת האדם אשר יצדק בו לשון יצירה לפי שיש בו נר"נ ולכן נוצר הוא בבחינת יצירה יתר שאת מכל ברואי עולם התחתון וע"כ אמר אם למדת תורה הרבה אל תחזיק טובה לעצמך כי לכך נוצרת ביצירת שכלית יתר שאת עם כל השאר:
 
 
 ###### Midrash Shmuel on Avot 2:8:2
@@ -27114,7 +27250,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:12](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:12)
 
 
-**עוד כתב אם למדת תורה הרבה**כלומר אם אתה טרחת הרבה בלימוד התלמידים כמו שכתבו המפרשים לא יהיה זה לתכלית הטוב לעצמך כלומר בעבור שבהיותך מלמד אותם אתה למד יותר מדאי ע"ד ומתלמידי יותר מכולם כי לא תהיה למידתם לתכלית עצמך אלא לתכליתם שלכך נוצרת להטיב לאחרים עכ"ל:
+**עוד כתב אם למדת תורה הרבה** כלומר אם אתה טרחת הרבה בלימוד התלמידים כמו שכתבו המפרשים לא יהיה זה לתכלית הטוב לעצמך כלומר בעבור שבהיותך מלמד אותם אתה למד יותר מדאי ע"ד ומתלמידי יותר מכולם כי לא תהיה למידתם לתכלית עצמך אלא לתכליתם שלכך נוצרת להטיב לאחרים עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 2:8:13
@@ -27138,7 +27274,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:15](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:15)
 
 
-**כתב**רשב"ץ כי במשניות המדוייקות אין וא"ו אלא באחרית ע"ד ראובן שמעון לוי ויהודה. עוד כתב כי לא מנה רק הגדולים שנמסרה להם הקבלה אמנם הרבה תלמידים אחרים היו לו. ואפשר לי לתרץ איך אמר חמשה שנראה שהיו חמשה ולא יותר אמנם יובן בשנדייק מאי מלת לו דאמר שהיא מיותרת והכי מיבעי' ליה למימר חמשה תלמידים היו לרבן יוחנן בן זכאי אלא כיון שידוע שתועלת גדולה מגיע לרב מתלמידיו וכמו שאז"ל ומתלמידי יותר מכולם וידוע שאין זה בכל התלמידים רק בתלמידים כאלו וידוע שכל מקום שאמר לו או לך הכוונה להנאתך ולטובתך ולך לך דאברהם יוכיח וע"כ אמר ואלו הם כלומר אלו הם שכבר נודע בשערים שמם מרוב גדולתם הלא הם ר"א בן הורקנוס אשר זה היה ר"א הגדול וכן כולם שהיו מגדולי ישראל ותראה מאן גברא רבא קא מסהיד עלייהו שהרב בעצמו היה מונה שבחם. ואפשר שכוון במה שאמר מונה להשמיענו כי לא היה אפשר לו לספר שבח כל אחד וא' דרך פרט כי יכלה הזמן והמה לא יכלו וע"כ לא אמר מספר או מגיד כי סיפור או הגדה הוא נאמר על הנאמר פרט ופרט ומה עשה רבי יוחנן ראה ועיין כללות מזגיהם שבהם יוכללו פרטי שבחיהם בשבחו זה של כל אחד ואחד, ועתה כיון שלא היה מונה רק שבח אחד לכל א' כמי שמונה דרך מנין ע"כ אמר מונה:
+**כתב** רשב"ץ כי במשניות המדוייקות אין וא"ו אלא באחרית ע"ד ראובן שמעון לוי ויהודה. עוד כתב כי לא מנה רק הגדולים שנמסרה להם הקבלה אמנם הרבה תלמידים אחרים היו לו. ואפשר לי לתרץ איך אמר חמשה שנראה שהיו חמשה ולא יותר אמנם יובן בשנדייק מאי מלת לו דאמר שהיא מיותרת והכי מיבעי' ליה למימר חמשה תלמידים היו לרבן יוחנן בן זכאי אלא כיון שידוע שתועלת גדולה מגיע לרב מתלמידיו וכמו שאז"ל ומתלמידי יותר מכולם וידוע שאין זה בכל התלמידים רק בתלמידים כאלו וידוע שכל מקום שאמר לו או לך הכוונה להנאתך ולטובתך ולך לך דאברהם יוכיח וע"כ אמר ואלו הם כלומר אלו הם שכבר נודע בשערים שמם מרוב גדולתם הלא הם ר"א בן הורקנוס אשר זה היה ר"א הגדול וכן כולם שהיו מגדולי ישראל ותראה מאן גברא רבא קא מסהיד עלייהו שהרב בעצמו היה מונה שבחם. ואפשר שכוון במה שאמר מונה להשמיענו כי לא היה אפשר לו לספר שבח כל אחד וא' דרך פרט כי יכלה הזמן והמה לא יכלו וע"כ לא אמר מספר או מגיד כי סיפור או הגדה הוא נאמר על הנאמר פרט ופרט ומה עשה רבי יוחנן ראה ועיין כללות מזגיהם שבהם יוכללו פרטי שבחיהם בשבחו זה של כל אחד ואחד, ועתה כיון שלא היה מונה רק שבח אחד לכל א' כמי שמונה דרך מנין ע"כ אמר מונה:
 
 
 ###### Midrash Shmuel on Avot 2:8:16
@@ -27154,7 +27290,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:17](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:17)
 
 
-**ואפשר שכוון במה שאמר הוא היה מונה וכו'**כי לפעמים האדם טבעו להתגאות ולשבח את עצמו בעיני הבריות לא כן אלו האנשים החסידים ואנשי מעשה אשר לא היו נודעים ונכרים מעלתם ושבחם לרבים מרוב צניעותם ולכן אמר הוא היה מונה וכו' למעט ולומר הוא ולא הם כענין יהללך זר ולא פיך כי אלו הכניעו השלשה אברים סרסורי הגאוה וכמו שאמר דהמע"ה ה' לא גבה לבי ולא רמו עיני וגו'. ולפי שיש באדם שלשה אברים שהם סרסורים לענין הגאוה. הא' הוא בראשו שהם העינים. והשני באמצע גופו שהוא הלב, והשלישי בסוף גופו שהם הרגלים, עינא ולבא ידוע וע"כ הזהירתנו התורה להניח תפילין לאות על ידך כנגד הלב להכניע הלב ולטוטפות בין עיניך לתיקון העינים, והרגלים אדם מתגאה בהם כענין אל תבואני רגל גאוה שהוא יוצא ונכנס לפני מי שהוא גדול ממנו בחכמה. ועל שלשתן אמר דהמע"ה לא גבה לבי ולא רמו עיני וגם כנגד הרגלים ולא הלכתי בגדולות ובנפלאות לעבור לפני מי שגדול ממני בחכמה ואמר מלת ממני שלא הוצרכתי לכל זה תוכחת שיוכיחו אותי חבירי תחלה עד שהורגלתי בכך כי אני מעצמי הורגלתי בזה וז"ש ממני ומעצמי עשיתי זה. ועם זה אפשר שיובן למה הזכירם כולם בשמם לבד אליעזר יהושע ולא אמר ר', מלבד מה שאמרו המפרשים כי כשמנה אותם למעלה ה' תלמידים היו לו שהם דברי מסדר המשנה וקראם בל' רבי כראוי וכמנהג בכל שאר המשניות אמנם עתה שהם דברי הרב שלהם שהיה מונה שבחם לא הזכירם רק בשמם לבד שכן דרך הרב לקרות לתלמידו בשמו. ועם היות שזה הענין הוא האמת והצדק לענין זה השינוי עם כל זה גם עם מה שאמרנו יתורץ כי בהיות שמרוב צניעותם כאשר אמרנו לא היו ניכרים ונודעים לחכמים גדולים כדי שהבריות יקראו איתם רבי לכן רבם היה מונה ומספר שבחם והיה אומר זה שאתם קוראים אותו אליעזר בן הורקנוס אין אתם יודעים חשיבותו כי דעו לכם שהוא בור סוד שאינו מאבד טפה וכן כולם:
+**ואפשר שכוון במה שאמר הוא היה מונה וכו'** כי לפעמים האדם טבעו להתגאות ולשבח את עצמו בעיני הבריות לא כן אלו האנשים החסידים ואנשי מעשה אשר לא היו נודעים ונכרים מעלתם ושבחם לרבים מרוב צניעותם ולכן אמר הוא היה מונה וכו' למעט ולומר הוא ולא הם כענין יהללך זר ולא פיך כי אלו הכניעו השלשה אברים סרסורי הגאוה וכמו שאמר דהמע"ה ה' לא גבה לבי ולא רמו עיני וגו'. ולפי שיש באדם שלשה אברים שהם סרסורים לענין הגאוה. הא' הוא בראשו שהם העינים. והשני באמצע גופו שהוא הלב, והשלישי בסוף גופו שהם הרגלים, עינא ולבא ידוע וע"כ הזהירתנו התורה להניח תפילין לאות על ידך כנגד הלב להכניע הלב ולטוטפות בין עיניך לתיקון העינים, והרגלים אדם מתגאה בהם כענין אל תבואני רגל גאוה שהוא יוצא ונכנס לפני מי שהוא גדול ממנו בחכמה. ועל שלשתן אמר דהמע"ה לא גבה לבי ולא רמו עיני וגם כנגד הרגלים ולא הלכתי בגדולות ובנפלאות לעבור לפני מי שגדול ממני בחכמה ואמר מלת ממני שלא הוצרכתי לכל זה תוכחת שיוכיחו אותי חבירי תחלה עד שהורגלתי בכך כי אני מעצמי הורגלתי בזה וז"ש ממני ומעצמי עשיתי זה. ועם זה אפשר שיובן למה הזכירם כולם בשמם לבד אליעזר יהושע ולא אמר ר', מלבד מה שאמרו המפרשים כי כשמנה אותם למעלה ה' תלמידים היו לו שהם דברי מסדר המשנה וקראם בל' רבי כראוי וכמנהג בכל שאר המשניות אמנם עתה שהם דברי הרב שלהם שהיה מונה שבחם לא הזכירם רק בשמם לבד שכן דרך הרב לקרות לתלמידו בשמו. ועם היות שזה הענין הוא האמת והצדק לענין זה השינוי עם כל זה גם עם מה שאמרנו יתורץ כי בהיות שמרוב צניעותם כאשר אמרנו לא היו ניכרים ונודעים לחכמים גדולים כדי שהבריות יקראו איתם רבי לכן רבם היה מונה ומספר שבחם והיה אומר זה שאתם קוראים אותו אליעזר בן הורקנוס אין אתם יודעים חשיבותו כי דעו לכם שהוא בור סוד שאינו מאבד טפה וכן כולם:
 
 
 ###### Midrash Shmuel on Avot 2:8:18
@@ -27170,7 +27306,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:19](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:19)
 
 
-**בור סוד**כתב הרב ר"ש בר צמח ז"ל כי הגרסא האמתית בור סוד לא בור סיד כי בור סיד ר"ל בור של סיד ומה שבח יש בזה אבל בור סוד שסדוהו יפה ומעמיד המים שלא יבלעו בקרקע, ובשלמות סיוד ובא חסר יו"ד כדרך נחי העי"ן עכ"ל: ולב אבות פי' כי במלת סוד הורה על התקיימותה בו ובאומרו שאינו מאבד טיפה רמז שהוא כלי יכיל בתוכו ומקבל כל המימות הרצות והולכות אליו מהמעין או מן המטר ומקבל הכל ואינו מאבד טיפה כלו' שלא יוכל לקבלה עכ"ל:
+**בור סוד** כתב הרב ר"ש בר צמח ז"ל כי הגרסא האמתית בור סוד לא בור סיד כי בור סיד ר"ל בור של סיד ומה שבח יש בזה אבל בור סוד שסדוהו יפה ומעמיד המים שלא יבלעו בקרקע, ובשלמות סיוד ובא חסר יו"ד כדרך נחי העי"ן עכ"ל: ולב אבות פי' כי במלת סוד הורה על התקיימותה בו ובאומרו שאינו מאבד טיפה רמז שהוא כלי יכיל בתוכו ומקבל כל המימות הרצות והולכות אליו מהמעין או מן המטר ומקבל הכל ואינו מאבד טיפה כלו' שלא יוכל לקבלה עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 2:8:20
@@ -27186,7 +27322,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:21](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:21)
 
 
-**יהושע בן חנניה אשרי יולדתו**ברך את אמו לזה יותר מהאחרים לפי שאפשר שהיה בעל מוסר ודרך ארץ וקנה זה דרך קנין גמור מהמוסר אשר יסרתו אמו בבחרותו וכמו שאמר הכתוב בשלמה המלך ע"ה אשר יסרתו אמו וע"כ בירך את אמו ובברכו אותה היה מונה שבחו לפי שהיא היתה סבת המוסר אשר היה בו:
+**יהושע בן חנניה אשרי יולדתו** ברך את אמו לזה יותר מהאחרים לפי שאפשר שהיה בעל מוסר ודרך ארץ וקנה זה דרך קנין גמור מהמוסר אשר יסרתו אמו בבחרותו וכמו שאמר הכתוב בשלמה המלך ע"ה אשר יסרתו אמו וע"כ בירך את אמו ובברכו אותה היה מונה שבחו לפי שהיא היתה סבת המוסר אשר היה בו:
 
 
 ###### Midrash Shmuel on Avot 2:8:22
@@ -27229,7 +27365,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:26](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:26)
 
 
-**רבי שמעון בן נתנאל ירא חטא**כתב רבינו עובדיה שמחמיר על עצמו ואוסר עליו דברים המותרים מיראתו שמא יבא לידי חטא דאל"כ מאי רבותיה אפי' עם הארץ אפשר להיות ירא חטא:
+**רבי שמעון בן נתנאל ירא חטא** כתב רבינו עובדיה שמחמיר על עצמו ואוסר עליו דברים המותרים מיראתו שמא יבא לידי חטא דאל"כ מאי רבותיה אפי' עם הארץ אפשר להיות ירא חטא:
 
 
 ###### Midrash Shmuel on Avot 2:8:27
@@ -27245,7 +27381,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:28](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:28)
 
 
-**ולי נראה רבי יוסי הכהן חסיד**עושה לפנים מן השורה ור"ש בן נתנאל ירא חטא הכונה שהיה ירא שלא יבא לידי חטא והיה לו המדה שאמר החכם לעולם אהוב את השמא ושנא את מה בכך אשר הכונה כי לעולם האדם יאהוב את השמא וכל מה שיעשהו אפי' דבר מצוה יפחד ויאמר שמא ימשך מזה המעשה שום עבירה, וישנא את מה בכך כלומר שלא יאמר על הדברים הבלתי הגונים לאנשים לא יאמר הוא מה בכך שזה אינה עבירה וע"ז כוון שהמע"ה במה שאמר בז לדבר יחבל לו וגו' כלומר מי שאוהב את מה בכך והוא בז לכל דבר אפי' שאינו כ"כ הגון ואומר ומה בכך והרי אין זה מן העבירות שבתורה זה יחבל לו לפי שכן דרך היצה"ר לפתותו בקל הקל תחלה ואח"כ עבירה גוררת עבירה אמנם ירא מצוה כלו' שאוהב את השמא ואפי' כשעושה מצוה הוא ירא שמא היא מצוה הבאה בעבירה וירא וחרד ע"ז איש כזה הוא ישולם בעוה"ז ובעוה"ב, ועל הדברים הקלים אמר שהמע"ה אחזו לנו שועלים וגו' אמרו ישראל לפני הקב"ה מה נעשה שאחזו לנו שועלים דהיינו יצה"ר וסיעתו שהם שועלים ופקחים לפתות את בני אדם ואינם מתחילים לפתות בעבירות החמורות שיודעים שלא ישמעו דבריו אלא בדברים הקלים וז"ש שועלים קטנים דהיינו עבירות הקלות ואפי' שהם קלות הם מחבלים אותנו כי ישראל נמשלו לכרם כענין כי כרם ה' צבאות בית ישראל והטעם שמספיקים הדברים הקלים לחבל אותנו מפני שכרמנו סמדר שאם היו בנו מעשים טובים גדולים כענבים המבושלים היו עומדים לנו למגן. אמנם כבגד עדים כל צדקותינו וכמו הסמדר שאין בו עדיין תועלת כן הן כל מעשינו הטובים ולכן אף העבירות הקלות יש בהן ספוק לחבל ולהחטיא אותנו: ועוד אפשר שהיה בר"ש מדתו של יעקב שאמר הכתוב ויירא יעקב מאד וגו' כי היה ירא שמא יגרום החטא וכן ר"ש לעולם היה ירא חטא כלומר ירא שמא יגרום החטא:
+**ולי נראה רבי יוסי הכהן חסיד** עושה לפנים מן השורה ור"ש בן נתנאל ירא חטא הכונה שהיה ירא שלא יבא לידי חטא והיה לו המדה שאמר החכם לעולם אהוב את השמא ושנא את מה בכך אשר הכונה כי לעולם האדם יאהוב את השמא וכל מה שיעשהו אפי' דבר מצוה יפחד ויאמר שמא ימשך מזה המעשה שום עבירה, וישנא את מה בכך כלומר שלא יאמר על הדברים הבלתי הגונים לאנשים לא יאמר הוא מה בכך שזה אינה עבירה וע"ז כוון שהמע"ה במה שאמר בז לדבר יחבל לו וגו' כלומר מי שאוהב את מה בכך והוא בז לכל דבר אפי' שאינו כ"כ הגון ואומר ומה בכך והרי אין זה מן העבירות שבתורה זה יחבל לו לפי שכן דרך היצה"ר לפתותו בקל הקל תחלה ואח"כ עבירה גוררת עבירה אמנם ירא מצוה כלו' שאוהב את השמא ואפי' כשעושה מצוה הוא ירא שמא היא מצוה הבאה בעבירה וירא וחרד ע"ז איש כזה הוא ישולם בעוה"ז ובעוה"ב, ועל הדברים הקלים אמר שהמע"ה אחזו לנו שועלים וגו' אמרו ישראל לפני הקב"ה מה נעשה שאחזו לנו שועלים דהיינו יצה"ר וסיעתו שהם שועלים ופקחים לפתות את בני אדם ואינם מתחילים לפתות בעבירות החמורות שיודעים שלא ישמעו דבריו אלא בדברים הקלים וז"ש שועלים קטנים דהיינו עבירות הקלות ואפי' שהם קלות הם מחבלים אותנו כי ישראל נמשלו לכרם כענין כי כרם ה' צבאות בית ישראל והטעם שמספיקים הדברים הקלים לחבל אותנו מפני שכרמנו סמדר שאם היו בנו מעשים טובים גדולים כענבים המבושלים היו עומדים לנו למגן. אמנם כבגד עדים כל צדקותינו וכמו הסמדר שאין בו עדיין תועלת כן הן כל מעשינו הטובים ולכן אף העבירות הקלות יש בהן ספוק לחבל ולהחטיא אותנו: ועוד אפשר שהיה בר"ש מדתו של יעקב שאמר הכתוב ויירא יעקב מאד וגו' כי היה ירא שמא יגרום החטא וכן ר"ש לעולם היה ירא חטא כלומר ירא שמא יגרום החטא:
 
 
 ###### Midrash Shmuel on Avot 2:8:29
@@ -27253,7 +27389,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:29](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:29)
 
 
-**אלעזר בן ערך**מעין המתגבר הכונה להשמיענו כי פלפולו וחדודו היה שלא כדרך טבע אנושי ולזה המשיל אותו למעין המתגבר כי כמו שהמעין המתגבר הוא שלא בדרך טבע כי לא יצדק מתגבר והולך רק בנהר לא במעין וכמו שאמר ר"מ בפרק שנו חכמים ונעשה כמעין שאינו פוסק וכנהר שמתגבר והולך, וזה כי מטבע המעין הוא שאינו מתגבר והולך אלא אדרבא במקום מקורו הם יוצאים ברבוי וכל מה שמתרחקים מן המקור הם מתמעטים כי בהכרח מתפזרים מעט מכאן ומעט מכאן עד שבהכרח הוא מתמעט והולך אמנם הנהר אפשר לפעמים שמתגבר והולך ובפרט בזמן הפשרת שלגים כי כל זמן שהולך למרחקים מתגבר והולך בין מהפשרת השלגים בין ממעינות אחרות אשר מתקבצים כולם וכולם הולכים אל הנהר באופן כי כל מה שהנהר מתרחק ממקום מקורו הוא מתגבר והולך ולכן נקט במעין שאינו פוסק לפי שאין מטבעו להתגבר ובנהר אמר וכנהר שמתגבר והולך, ומהיות השלם הזה מעין המתגבר נכיר שכל שלמות שבראשונים היו בו שכן שבט לוי לא זכו להיות בתורה כמעין המתגבר כמש"ה יורו משפטיך וגו' על פי התורה וגו' אלא על היותם שלמים בעבודת ה' אפי' שלא כדרך טבע כמש"ה הרגו איש את אחיו ואיש את רעהו וגו', והיה ראוי שאיש את אחיו שהוא היותר מחודש יכתוב אותו לבסוף כי כן הוא הדרך כדי שיהיה לא זו אף זו אלא שינה ואמר היותר מחודש בתחלה להורות כי בדבר הנוגע לעבודתו יתב' ולקדוש שמו היותר מחודש הוא היותר פשוט:
+**אלעזר בן ערך** מעין המתגבר הכונה להשמיענו כי פלפולו וחדודו היה שלא כדרך טבע אנושי ולזה המשיל אותו למעין המתגבר כי כמו שהמעין המתגבר הוא שלא בדרך טבע כי לא יצדק מתגבר והולך רק בנהר לא במעין וכמו שאמר ר"מ בפרק שנו חכמים ונעשה כמעין שאינו פוסק וכנהר שמתגבר והולך, וזה כי מטבע המעין הוא שאינו מתגבר והולך אלא אדרבא במקום מקורו הם יוצאים ברבוי וכל מה שמתרחקים מן המקור הם מתמעטים כי בהכרח מתפזרים מעט מכאן ומעט מכאן עד שבהכרח הוא מתמעט והולך אמנם הנהר אפשר לפעמים שמתגבר והולך ובפרט בזמן הפשרת שלגים כי כל זמן שהולך למרחקים מתגבר והולך בין מהפשרת השלגים בין ממעינות אחרות אשר מתקבצים כולם וכולם הולכים אל הנהר באופן כי כל מה שהנהר מתרחק ממקום מקורו הוא מתגבר והולך ולכן נקט במעין שאינו פוסק לפי שאין מטבעו להתגבר ובנהר אמר וכנהר שמתגבר והולך, ומהיות השלם הזה מעין המתגבר נכיר שכל שלמות שבראשונים היו בו שכן שבט לוי לא זכו להיות בתורה כמעין המתגבר כמש"ה יורו משפטיך וגו' על פי התורה וגו' אלא על היותם שלמים בעבודת ה' אפי' שלא כדרך טבע כמש"ה הרגו איש את אחיו ואיש את רעהו וגו', והיה ראוי שאיש את אחיו שהוא היותר מחודש יכתוב אותו לבסוף כי כן הוא הדרך כדי שיהיה לא זו אף זו אלא שינה ואמר היותר מחודש בתחלה להורות כי בדבר הנוגע לעבודתו יתב' ולקדוש שמו היותר מחודש הוא היותר פשוט:
 
 
 ###### Midrash Shmuel on Avot 2:8:30
@@ -27261,7 +27397,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:30](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:8:30)
 
 
-**הוא היה אומר וכו'.**המפרשים ז"ל נסתפקו והקשו שבודאי אלו הם התלמידים היו בכלל חכמי ישראל וכשאמר שאם יהיו כל חכמי ישראל בכף מאזנים בודאי שר"א בן ערך הוא בתוכם שהרי הוא ודאי בכלל חכמי ישראל ואמר שר"א בן הורקנוס בכף שניה מכריע את כולם וא"כ איך תיכף סתר דבריו בדברים הפכיים שאמר אבא שאול משמו שאם יהיו כל חכמי ישראל בכף מאזנים ור"א בן הורקנוס אף עמהם ור"א בן ערך בכף שניה מכריע את כלם והרי בזה סותר דבריו הראשונים, ורובם נתעצמו בזאת הקושיא עד שרבינו יונה ז"ל פירש דלא פליגי כי הראשון שבח את ר"א בן הורקנוס בענין הידיעה שלא שכח דבר מכל מה שלמד ובזה הוא היה מכריע את כלם ואפי' לר"א בן ערך ואבא שאול שבח לר"א בן ערך בענין הסברא והפלפול שהיה מחודד ומחדש דברים כמעין המתגבר ובזה מכריע את כולם ואף לר"א בן הורקנוס, ולי נראה כי מעיקרא קושיא ליתא כי פשיטא דפליגי ולא קשה איך אמר דברים סותרים זה לזה לפי שהם תרי תנאי ואליבא דרבי יוחנן בן זכאי אמנם רבן יוחנן בן זכאי לא אמר מעולם את שתיהן רק אמר אחד מהן לבד והם תרי תנאי אליביה אח"כ מצאתי לרשב"ם שפירש כן:
+**הוא היה אומר וכו'.** המפרשים ז"ל נסתפקו והקשו שבודאי אלו הם התלמידים היו בכלל חכמי ישראל וכשאמר שאם יהיו כל חכמי ישראל בכף מאזנים בודאי שר"א בן ערך הוא בתוכם שהרי הוא ודאי בכלל חכמי ישראל ואמר שר"א בן הורקנוס בכף שניה מכריע את כולם וא"כ איך תיכף סתר דבריו בדברים הפכיים שאמר אבא שאול משמו שאם יהיו כל חכמי ישראל בכף מאזנים ור"א בן הורקנוס אף עמהם ור"א בן ערך בכף שניה מכריע את כלם והרי בזה סותר דבריו הראשונים, ורובם נתעצמו בזאת הקושיא עד שרבינו יונה ז"ל פירש דלא פליגי כי הראשון שבח את ר"א בן הורקנוס בענין הידיעה שלא שכח דבר מכל מה שלמד ובזה הוא היה מכריע את כלם ואפי' לר"א בן ערך ואבא שאול שבח לר"א בן ערך בענין הסברא והפלפול שהיה מחודד ומחדש דברים כמעין המתגבר ובזה מכריע את כולם ואף לר"א בן הורקנוס, ולי נראה כי מעיקרא קושיא ליתא כי פשיטא דפליגי ולא קשה איך אמר דברים סותרים זה לזה לפי שהם תרי תנאי ואליבא דרבי יוחנן בן זכאי אמנם רבן יוחנן בן זכאי לא אמר מעולם את שתיהן רק אמר אחד מהן לבד והם תרי תנאי אליביה אח"כ מצאתי לרשב"ם שפירש כן:
 
 
 ###### Midrash Shmuel on Avot 2:8:31
@@ -27296,7 +27432,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:9:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:9:1)
 
 
-**ראוי להבין מאי קאמר צאו וראו**מהיכן יצאו ולהיכן יכנסו, ועוד למה שינה מלשון שאמר רבי אי זו היא דרך ישרה שיבור ולמה בכאן נקט טובה ודיבוק ורבי נקט ישרה ובירור. עוד לידע אי פליגי אלו עם אלו עם רבינו הקדוש, עוד שלמה שאל אי זו היא דרך רע כי ידיעת ההפכים אחת ולמה כל אחד אמר דבר והפכו זולת ר"ש שאמר הלוה ואינו משלם, ואפשר דאמר להם צאו וראו לפי שהוא היה רוצה שיאמרו דרך טוב שכל אדם שירצה לידבק בה יוכל וכל הרוצה ליטול יבוא ויטול ולא רצה שיאמרו יבחרו הדרך הטובה כפי מדרגתם וחסידותם לפי שמי ומי יוכל לידבק בדרך הראויה אליהם כפי חסידותם לכן אמר צאו וראו כלומר צאו מאיצטגנינות שלכם ולא תבחרו בדרך בחינתכם לפי שרוב העולם יצר לב האדם רע מנעוריו ונמשכים אחר עצתו וכמש"ה ויאמר ה' אל השטן מאין תבא ר"ל מי מבני האדם אשר נתארחת אצלו ונשמע לעצתך ותבא מעמו ויען השטן וגו' עד שאתה שואלני מי קבלני תשאלני מי דחני כי הריני משוטט בארץ ומתהלך בה ואין שום נברא דוחה אותי וההפרש שיש באנשים מקצתם לקצתם הוא שיש אנשים שאני משוטט עמהם כאוהב ורע ארוכות וקצרות מרוב אהבה וחבה שיש להם עמדי ויש אחרים שאני הולך עמהם כדרך ב' אנשים ההולכים ביחד ומקבלים עצה דין מדין אבל לא ברוב אהבה וחבה כמנהג המשוטטים אמנם הצד השוה שבהן שאין מי שידחה אותי שלא אכנס לביתו כי כלם נשמעים אלי, ולכן לא תבחרו הדרך כפי ערככם רק דרך שיוכל כל אדם לידבק בה:
+**ראוי להבין מאי קאמר צאו וראו** מהיכן יצאו ולהיכן יכנסו, ועוד למה שינה מלשון שאמר רבי אי זו היא דרך ישרה שיבור ולמה בכאן נקט טובה ודיבוק ורבי נקט ישרה ובירור. עוד לידע אי פליגי אלו עם אלו עם רבינו הקדוש, עוד שלמה שאל אי זו היא דרך רע כי ידיעת ההפכים אחת ולמה כל אחד אמר דבר והפכו זולת ר"ש שאמר הלוה ואינו משלם, ואפשר דאמר להם צאו וראו לפי שהוא היה רוצה שיאמרו דרך טוב שכל אדם שירצה לידבק בה יוכל וכל הרוצה ליטול יבוא ויטול ולא רצה שיאמרו יבחרו הדרך הטובה כפי מדרגתם וחסידותם לפי שמי ומי יוכל לידבק בדרך הראויה אליהם כפי חסידותם לכן אמר צאו וראו כלומר צאו מאיצטגנינות שלכם ולא תבחרו בדרך בחינתכם לפי שרוב העולם יצר לב האדם רע מנעוריו ונמשכים אחר עצתו וכמש"ה ויאמר ה' אל השטן מאין תבא ר"ל מי מבני האדם אשר נתארחת אצלו ונשמע לעצתך ותבא מעמו ויען השטן וגו' עד שאתה שואלני מי קבלני תשאלני מי דחני כי הריני משוטט בארץ ומתהלך בה ואין שום נברא דוחה אותי וההפרש שיש באנשים מקצתם לקצתם הוא שיש אנשים שאני משוטט עמהם כאוהב ורע ארוכות וקצרות מרוב אהבה וחבה שיש להם עמדי ויש אחרים שאני הולך עמהם כדרך ב' אנשים ההולכים ביחד ומקבלים עצה דין מדין אבל לא ברוב אהבה וחבה כמנהג המשוטטים אמנם הצד השוה שבהן שאין מי שידחה אותי שלא אכנס לביתו כי כלם נשמעים אלי, ולכן לא תבחרו הדרך כפי ערככם רק דרך שיוכל כל אדם לידבק בה:
 
 
 ###### Midrash Shmuel on Avot 2:9:2
@@ -27352,7 +27488,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:9:8](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:9:8)
 
 
-**ר"א אומר עין טוב**פי' רבינו יונה ז"ל ששמח בחלקו. א"נ מדבר על ענין הנדיבות ע"כ. ומצינו שמי שהוא צר עין נגעים באים עליו שכן דרשו ז"ל מפסוק ובא אשר לו הבית כלומר מי שייחד ביתו לו לבדו ולא היה מהנה אחרים ממה שבבית עכ"ל.
+**ר"א אומר עין טוב** פי' רבינו יונה ז"ל ששמח בחלקו. א"נ מדבר על ענין הנדיבות ע"כ. ומצינו שמי שהוא צר עין נגעים באים עליו שכן דרשו ז"ל מפסוק ובא אשר לו הבית כלומר מי שייחד ביתו לו לבדו ולא היה מהנה אחרים ממה שבבית עכ"ל.
 
 
 ###### Midrash Shmuel on Avot 2:9:9
@@ -27488,7 +27624,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:9:25](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:9:25)
 
 
-**איזוהי דרך רעה שיתרחק ממנה האדם: ר' אליעזר אומר עין רע**פי' רבינו יונה ז"ל כי השיב כי אפי' שיש כמה מדות שהפכן אינו רע כמו מדת החסידות שאם לא יהיה חסיד לא יקרא רע לכן אמר עין הרע כלו' מדת הכילות שאני שלא תחשוב כי מדת הנדיבות היא טובה אך הכילות אינה רע כיון שלא גזל ולא עשק כי רעתו רבה עד מאד ואף שיהיה שלם בכל שאר המדות מדה זו תביאהו לעשות כל דבר רע וכן אמר שלמה המלך ע"ה זבובי מות יבאיש יביע שמן רוקח יקר מחכמה מכבוד סכלות מעט כלו' כמו שהזבוב קטן מבאיש ומפסיד לגמרי הדבר החשוב עד מאד שהוא שמן רוקח כן סכלות מעט ליקר החכם והנכבד וכן מצינו בנבל שנקרא בליעל על שהיה בו מדה זו:
+**איזוהי דרך רעה שיתרחק ממנה האדם: ר' אליעזר אומר עין רע** פי' רבינו יונה ז"ל כי השיב כי אפי' שיש כמה מדות שהפכן אינו רע כמו מדת החסידות שאם לא יהיה חסיד לא יקרא רע לכן אמר עין הרע כלו' מדת הכילות שאני שלא תחשוב כי מדת הנדיבות היא טובה אך הכילות אינה רע כיון שלא גזל ולא עשק כי רעתו רבה עד מאד ואף שיהיה שלם בכל שאר המדות מדה זו תביאהו לעשות כל דבר רע וכן אמר שלמה המלך ע"ה זבובי מות יבאיש יביע שמן רוקח יקר מחכמה מכבוד סכלות מעט כלו' כמו שהזבוב קטן מבאיש ומפסיד לגמרי הדבר החשוב עד מאד שהוא שמן רוקח כן סכלות מעט ליקר החכם והנכבד וכן מצינו בנבל שנקרא בליעל על שהיה בו מדה זו:
 
 
 ###### Midrash Shmuel on Avot 2:9:26
@@ -27504,7 +27640,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:9:27](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:9:27)
 
 
-**ורבי שמעון בן נתנאל אומר הלוה ואינו משלם**אפשר לפי דרכנו שהוא הפכיי למ"ש הרואה את הנולד שהוא הירא חטא כמו שאמר זה הלוה ואינו משלם הוא הרשע אשר אינו רואה את הנולד רק הוא לוה ואינו משלם לפי שהרשע שנהנה בזה העולם מהנאות ותענוגי העבירות יקרא לוה לפי שכל אלו התענוגים הם אצלו בהלואה כי הוא עתיד לפרעם כמו שמפורש אצלי במשנת הכל נתון בערבון שאומר שם וכל הרוצה ללות יבא וילוה כלו' שהיצה"ר שהוא המצודה פרוסה על כל החיים מכריז לכל העולם כל מי שרוצה ללות הנאות ותענוגי העולם שיבא לו והוא ילונו. אמנם אמר התנא כי זאת ההלואה עתידה ליפרע וע"כ אמר והגבאין מחזירין תדיר בכל יום ונפרעין ממנו ביסורין וענויים שיקבל כנגדם וזה הפרעון יהיה באחד משני פנים, או מדעתו שהוא מדעתו פורע ומשלם כלו' שמסגף עצמו בעינויים ותעניות תמורת   אהבת התענוגים, או שלא מדעתו ועל כרחו מביאין עליו יסורין ונפרעין ממנו וע"כ אמר בכאן שהדרך רעה הוא הלוה ואינו משלם כלו' אותו שלוה ועשה עבירות והתענג בעבירות ולא רצה לשלם כלל ולסגף את עצמו תמורת מה שהתענג וסבת זה שלוה ואינו משלם הוא בחושבו כי אין דין וחשבון ומעולם לא יתבעוהו פרעון זה החוב באופן שאינו רואה את הנולד והעונש העתיד לבא עליו וע"כ הוא אינו רוצה לשלם כלל ואם כן זה הלוה ואינו משלם הוא הפך הרואה את הנולד שאמר שאלו היה רואה את העונש הנולד היה הוא מעצמו משלם מה שלוה ואמר אחד הלוה מן האדם כאלו לוה מן המקום כלו' כי לא יחשוב האדם כי עבירות שבין אדם למקום בדווקא הוא שהמקום יפרע ממנו לפי שהוא ממון שיש לו תובעים שהתובע הוא חי וקיים לנצח והמקום יתבע עלבונו, אמנם עבירות שבין אדם לחבירו יחשוב שלא יש תובע לכן אמר כי שני מיני העבירות הם שוים ואחד הלוה מן האדם והם עבירות שבין אדם לחבירו הם כאלו לוה מן המקום ועל כולם יתברך ויתרומם שמו הוא יביאנו במשפט ושניהם שוים והביא ראיה איך הלוה ואינו משלם היא הדרך רעה שצריך שיתרחק ממנה האדם שהרי בזה גינה אותו הפסוק ואמר כמגנה אותו לוה רשע ולא ישלם כלו' כי הרשע לוה בעוה"ז ממעות הנאת העבירות ולא ישלם כלו' שמעולם לא יסגף עצמו בשום סיגוף או תענית לא כן הצדיק כי בהכירו כי בהכרח נהנה מעבירה כי אדם אין צדיק בארץ ע"כ הוא נותן ופורע בתעניות שמתענה ומתיך חלבו ודמו ואפילו שנותן ופורע עם כל זה הוא מתחנן אל אלהיו באמרו כי יודע כי החוב עדיין מוטל עליו ומודה על פשעיו באמרו כי לא יוכל לפרוע אחת מאלף אלפי אלפים ממה שחייב וע"כ עושה הצדיק שתים אלה חונן ונותן. ואפשר שמ"ש וצדיק חונן ונותן הוא על הש"י שהקב"ה ית' שמו עם היות שרואה שהרשע הזה אינו משלם הוא חונן ונותן לו מתנת חנם כמאמרם וחנותי את אשר אחון אע"פ שאינו הגון שיש אוצר להקב"ה לתת למי שאין לו משלו וז"ש וצדיק שהוא הקב"ה צדיקו של עולם חונן ונותן במתנת חנם ואע"פ שאינו הגון ואינו כדאי לכך. ואם נאמר שמ"ש הלוה ואינו משלם הוא כפשוטי נפרש מ"ש אחד הלוה מן האדם כלוה מן המקום לפי שאדם מעולה לא היה מלוה מעותיו לחבירו רק מפני שהוא מצוה שצוה אותה המקום ואמר אם כסף תלוה את עמי וא"כ כיון שהאדם לא היה מלוה לעולם אם לא לקיים מאמר האל א"כ הלוה מן האדם כלוה מן המקום ממש לפי שמפני צוויו הלוהו ולהביא ראיה לזה כי הלוה מן האדם כאלו לוה מהמקום אין צורך כי דבר פשוט הוא לסבה שאמרנו ומה שמביא ראיה מפסוק לוה רשע וגו' הוא ראיה למ"ש שהדרך רעה היא הלוה ואינו משלם וכן מצינו שהכתוב קורא אותו רשע שנא' לוה רשע ולא ישלם וצדיק חונן ונותן. ועוד נ"ל שאמר ולא ישלם שהוא לשון עתיד ולא אמר ולא משלם להודיענו רשעו של רשע כי לא מבעיא בעת הגיע זמן הפרעון שאינו משלם אלא אפילו בעת ההלואה הוא לוה על דעת לאכלו ולא ישלם לעתיד ומעתה הוא לוה על דעת שלא ישלם:
+**ורבי שמעון בן נתנאל אומר הלוה ואינו משלם** אפשר לפי דרכנו שהוא הפכיי למ"ש הרואה את הנולד שהוא הירא חטא כמו שאמר זה הלוה ואינו משלם הוא הרשע אשר אינו רואה את הנולד רק הוא לוה ואינו משלם לפי שהרשע שנהנה בזה העולם מהנאות ותענוגי העבירות יקרא לוה לפי שכל אלו התענוגים הם אצלו בהלואה כי הוא עתיד לפרעם כמו שמפורש אצלי במשנת הכל נתון בערבון שאומר שם וכל הרוצה ללות יבא וילוה כלו' שהיצה"ר שהוא המצודה פרוסה על כל החיים מכריז לכל העולם כל מי שרוצה ללות הנאות ותענוגי העולם שיבא לו והוא ילונו. אמנם אמר התנא כי זאת ההלואה עתידה ליפרע וע"כ אמר והגבאין מחזירין תדיר בכל יום ונפרעין ממנו ביסורין וענויים שיקבל כנגדם וזה הפרעון יהיה באחד משני פנים, או מדעתו שהוא מדעתו פורע ומשלם כלו' שמסגף עצמו בעינויים ותעניות תמורת   אהבת התענוגים, או שלא מדעתו ועל כרחו מביאין עליו יסורין ונפרעין ממנו וע"כ אמר בכאן שהדרך רעה הוא הלוה ואינו משלם כלו' אותו שלוה ועשה עבירות והתענג בעבירות ולא רצה לשלם כלל ולסגף את עצמו תמורת מה שהתענג וסבת זה שלוה ואינו משלם הוא בחושבו כי אין דין וחשבון ומעולם לא יתבעוהו פרעון זה החוב באופן שאינו רואה את הנולד והעונש העתיד לבא עליו וע"כ הוא אינו רוצה לשלם כלל ואם כן זה הלוה ואינו משלם הוא הפך הרואה את הנולד שאמר שאלו היה רואה את העונש הנולד היה הוא מעצמו משלם מה שלוה ואמר אחד הלוה מן האדם כאלו לוה מן המקום כלו' כי לא יחשוב האדם כי עבירות שבין אדם למקום בדווקא הוא שהמקום יפרע ממנו לפי שהוא ממון שיש לו תובעים שהתובע הוא חי וקיים לנצח והמקום יתבע עלבונו, אמנם עבירות שבין אדם לחבירו יחשוב שלא יש תובע לכן אמר כי שני מיני העבירות הם שוים ואחד הלוה מן האדם והם עבירות שבין אדם לחבירו הם כאלו לוה מן המקום ועל כולם יתברך ויתרומם שמו הוא יביאנו במשפט ושניהם שוים והביא ראיה איך הלוה ואינו משלם היא הדרך רעה שצריך שיתרחק ממנה האדם שהרי בזה גינה אותו הפסוק ואמר כמגנה אותו לוה רשע ולא ישלם כלו' כי הרשע לוה בעוה"ז ממעות הנאת העבירות ולא ישלם כלו' שמעולם לא יסגף עצמו בשום סיגוף או תענית לא כן הצדיק כי בהכירו כי בהכרח נהנה מעבירה כי אדם אין צדיק בארץ ע"כ הוא נותן ופורע בתעניות שמתענה ומתיך חלבו ודמו ואפילו שנותן ופורע עם כל זה הוא מתחנן אל אלהיו באמרו כי יודע כי החוב עדיין מוטל עליו ומודה על פשעיו באמרו כי לא יוכל לפרוע אחת מאלף אלפי אלפים ממה שחייב וע"כ עושה הצדיק שתים אלה חונן ונותן. ואפשר שמ"ש וצדיק חונן ונותן הוא על הש"י שהקב"ה ית' שמו עם היות שרואה שהרשע הזה אינו משלם הוא חונן ונותן לו מתנת חנם כמאמרם וחנותי את אשר אחון אע"פ שאינו הגון שיש אוצר להקב"ה לתת למי שאין לו משלו וז"ש וצדיק שהוא הקב"ה צדיקו של עולם חונן ונותן במתנת חנם ואע"פ שאינו הגון ואינו כדאי לכך. ואם נאמר שמ"ש הלוה ואינו משלם הוא כפשוטי נפרש מ"ש אחד הלוה מן האדם כלוה מן המקום לפי שאדם מעולה לא היה מלוה מעותיו לחבירו רק מפני שהוא מצוה שצוה אותה המקום ואמר אם כסף תלוה את עמי וא"כ כיון שהאדם לא היה מלוה לעולם אם לא לקיים מאמר האל א"כ הלוה מן האדם כלוה מן המקום ממש לפי שמפני צוויו הלוהו ולהביא ראיה לזה כי הלוה מן האדם כאלו לוה מהמקום אין צורך כי דבר פשוט הוא לסבה שאמרנו ומה שמביא ראיה מפסוק לוה רשע וגו' הוא ראיה למ"ש שהדרך רעה היא הלוה ואינו משלם וכן מצינו שהכתוב קורא אותו רשע שנא' לוה רשע ולא ישלם וצדיק חונן ונותן. ועוד נ"ל שאמר ולא ישלם שהוא לשון עתיד ולא אמר ולא משלם להודיענו רשעו של רשע כי לא מבעיא בעת הגיע זמן הפרעון שאינו משלם אלא אפילו בעת ההלואה הוא לוה על דעת לאכלו ולא ישלם לעתיד ומעתה הוא לוה על דעת שלא ישלם:
 
 
 ###### Midrash Shmuel on Avot 2:9:28
@@ -27536,7 +27672,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:9:31](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:9:31)
 
 
-**אחד הלוה מן האדם כלוה מן המקום**פי' רבינו יונה ז"ל כלו' לא תחשוב אחר שאין לי מה לפרוע וכבר תבע אותי בפני ב"ד ופטרו אותי שלא מצאו בידי אפי' משכון מעתה הרי אני זכאי כי מה פשעי ומה חטאתי אחר שאין לי מה לשלם שהרי אתה כאלו לוית מן המקום ואם אתה פטור מדיני אדם חייב אתה בדיני שמים:
+**אחד הלוה מן האדם כלוה מן המקום** פי' רבינו יונה ז"ל כלו' לא תחשוב אחר שאין לי מה לפרוע וכבר תבע אותי בפני ב"ד ופטרו אותי שלא מצאו בידי אפי' משכון מעתה הרי אני זכאי כי מה פשעי ומה חטאתי אחר שאין לי מה לשלם שהרי אתה כאלו לוית מן המקום ואם אתה פטור מדיני אדם חייב אתה בדיני שמים:
 
 
 ###### Midrash Shmuel on Avot 2:9:32
@@ -27571,7 +27707,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:10:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:10:1)
 
 
-**רשב"ץ פירש הם אמרו ג' דברים**והלא דברים רבים אמרו אלא הכוונה שבדברי מוסר ודרך ארץ ותוכחות לא אמרו אלא ג' דברים אבל בד"ת אמרו דברים רבים. וכן אפשר לומר כי ג' דברים אלו היו אומרים תמיד ודורשים אותם ברבים ומרגלא בפומייהו לא כן בשאר הדברים אשר אמרו ע"כ:
+**רשב"ץ פירש הם אמרו ג' דברים** והלא דברים רבים אמרו אלא הכוונה שבדברי מוסר ודרך ארץ ותוכחות לא אמרו אלא ג' דברים אבל בד"ת אמרו דברים רבים. וכן אפשר לומר כי ג' דברים אלו היו אומרים תמיד ודורשים אותם ברבים ומרגלא בפומייהו לא כן בשאר הדברים אשר אמרו ע"כ:
 
 
 ###### Midrash Shmuel on Avot 2:10:2
@@ -27627,7 +27763,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:10:8](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:10:8)
 
 
-**ואל תהי נוח לכעוס**פי' רבינו יונה ז"ל טבע בני אדם להיות נמשכים אחר הכעס ואמר אף אם לפעמים על כרחך לכעוס על הפחות לא תהיה נוח לכעוס וכי יעלה עשן באפך תשקול במאזני שכלך אם ראוי לכעוס או אם יש איזו טענה להסיר הכעס מלבך ולזה לא אמר ואל תכעוס רק ואל תהי נוח לכעוס וז"ש שלמה המע"ה אל תבהל ברוחך לכעוס כי אם בהמתנה ולא יעשה כמו הכסיל שהכעס בחיקו ינוח וכיון שהוא בחיקו הוא קרוב וממהר לצאת כמו הנחש שהארס בין שיניו וכשנושך מיד הארס יוצא שם:
+**ואל תהי נוח לכעוס** פי' רבינו יונה ז"ל טבע בני אדם להיות נמשכים אחר הכעס ואמר אף אם לפעמים על כרחך לכעוס על הפחות לא תהיה נוח לכעוס וכי יעלה עשן באפך תשקול במאזני שכלך אם ראוי לכעוס או אם יש איזו טענה להסיר הכעס מלבך ולזה לא אמר ואל תכעוס רק ואל תהי נוח לכעוס וז"ש שלמה המע"ה אל תבהל ברוחך לכעוס כי אם בהמתנה ולא יעשה כמו הכסיל שהכעס בחיקו ינוח וכיון שהוא בחיקו הוא קרוב וממהר לצאת כמו הנחש שהארס בין שיניו וכשנושך מיד הארס יוצא שם:
 
 
 ###### Midrash Shmuel on Avot 2:10:9
@@ -27651,7 +27787,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:10:11](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:10:11)
 
 
-**ושוב יום אחד לפני מיתתך**אפשר שהכוונה שאף שהרשעת כל ימיך אל תתיאש מן הרחמים ולא תחשוב שלא יקבלו אותך אם תשוב בתשובה שלמה כי זה אינו כי אפילו הרבית לחטוא ולהרשיע סליחת אלהים רבה וגדולה וישב אנוש עד דכא עד דכדוכה של נפש ואפי' אם הוא גוסס אם ישוב בתשובה הקב"ה מקבל אותו אי נמי הכוונה היא כפשטן של דברים שאין אדם יודע אימתי ימות ויעשה תשובה היום שמא ימות למחר נמצא כל ימיו בתשובה ולז"א ושוב יום אחד וכו'. אח"כ מצאתי להרב ר' ישראל שכתב בדברי התנא השני פרושים שפירשתי. ונ"ל שזו היא כוונת דוד המלך ע"ה במה שאמר עני אני וגוע כלומר עני אני מן המצות שלא קיימתי את כולן וגוע מנוער כלומר שאפי' בימי נעורי חושב אני שאני גוע ועושה תשובה היום שמא אמות ואגוע למחר ועל כן נשאתי עלי אימך ופחדך על שכל ימי אפונה ויהיה מלשון פן כמו שפירשוהו המפרשים. והענין הוא לפי שכל מלת פן נאמר על השמא כמו שאמר הכתוב פן תשחיתון פן יפתה לבבכם כי היא מלה מורה על השמא וכל מה שאני עושה אני חושש פן ימשך ממנו נדנוד עבירה וז"ש בני קרח אך אלהים יפדה נפשי מיד שאול ואהיה צדיק כשאחשוב בלבי תמיד שעכשיו יקחני וז"ש כי יקחני סלה שאני חושב סלה שמא אמות למחר ויקחני ואינני בזה אני שב בתשובה ונפדה מיד שאול:
+**ושוב יום אחד לפני מיתתך** אפשר שהכוונה שאף שהרשעת כל ימיך אל תתיאש מן הרחמים ולא תחשוב שלא יקבלו אותך אם תשוב בתשובה שלמה כי זה אינו כי אפילו הרבית לחטוא ולהרשיע סליחת אלהים רבה וגדולה וישב אנוש עד דכא עד דכדוכה של נפש ואפי' אם הוא גוסס אם ישוב בתשובה הקב"ה מקבל אותו אי נמי הכוונה היא כפשטן של דברים שאין אדם יודע אימתי ימות ויעשה תשובה היום שמא ימות למחר נמצא כל ימיו בתשובה ולז"א ושוב יום אחד וכו'. אח"כ מצאתי להרב ר' ישראל שכתב בדברי התנא השני פרושים שפירשתי. ונ"ל שזו היא כוונת דוד המלך ע"ה במה שאמר עני אני וגוע כלומר עני אני מן המצות שלא קיימתי את כולן וגוע מנוער כלומר שאפי' בימי נעורי חושב אני שאני גוע ועושה תשובה היום שמא אמות ואגוע למחר ועל כן נשאתי עלי אימך ופחדך על שכל ימי אפונה ויהיה מלשון פן כמו שפירשוהו המפרשים. והענין הוא לפי שכל מלת פן נאמר על השמא כמו שאמר הכתוב פן תשחיתון פן יפתה לבבכם כי היא מלה מורה על השמא וכל מה שאני עושה אני חושש פן ימשך ממנו נדנוד עבירה וז"ש בני קרח אך אלהים יפדה נפשי מיד שאול ואהיה צדיק כשאחשוב בלבי תמיד שעכשיו יקחני וז"ש כי יקחני סלה שאני חושב סלה שמא אמות למחר ויקחני ואינני בזה אני שב בתשובה ונפדה מיד שאול:
 
 
 ###### Midrash Shmuel on Avot 2:10:12
@@ -27667,7 +27803,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:10:13](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:10:13)
 
 
-**ואמר והוי זהיר וכו'**שלשה כנגד נדוי חרם שמתא שאחד גדול מחבירו והשמתא גדולה מכולם ואף אם לא יעשו לך שום אחד מהם קללתם הקלה אפילו על חנם היא באה עליך וז"ש וכל דבריהם כגחלי אש. ושוב יום א' לפני מיתתך כ' הס' לב אבות כי אע"פ שעבר עבירות כל ימיו נאמר עליו שוב לפי שנשמתו ממקום קדוש יהלך ושכלו חלק אלוה ממעל אשר ממנו בא לו ואם כן הרי הוא חוזר ושב אל מקורו. ועוד כי האדם בקטנותו אינו מכעיס את ה' בטרם דעתו מאוס ברע ובחור בטוב ואם כן הרי הוא שב לימי עלומיו כי בטבע נולדנו דורכים אל התמימות אלא שאחרי כן פנינו עורף לרדוף אחר הרעה ואין זה כי אם רוע לב:
+**ואמר והוי זהיר וכו'** שלשה כנגד נדוי חרם שמתא שאחד גדול מחבירו והשמתא גדולה מכולם ואף אם לא יעשו לך שום אחד מהם קללתם הקלה אפילו על חנם היא באה עליך וז"ש וכל דבריהם כגחלי אש. ושוב יום א' לפני מיתתך כ' הס' לב אבות כי אע"פ שעבר עבירות כל ימיו נאמר עליו שוב לפי שנשמתו ממקום קדוש יהלך ושכלו חלק אלוה ממעל אשר ממנו בא לו ואם כן הרי הוא חוזר ושב אל מקורו. ועוד כי האדם בקטנותו אינו מכעיס את ה' בטרם דעתו מאוס ברע ובחור בטוב ואם כן הרי הוא שב לימי עלומיו כי בטבע נולדנו דורכים אל התמימות אלא שאחרי כן פנינו עורף לרדוף אחר הרעה ואין זה כי אם רוע לב:
 
 
 ###### Midrash Shmuel on Avot 2:10:14
@@ -27699,7 +27835,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:10:17](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:10:17)
 
 
-**והוי מתחמם כנגד אורן**וכו' כתב הרב רבי יונה ז"ל כנגד ולא קרוב שלא תכוה משל למתתמם כנגד האור אם הוא עומד רחוק נהנה ואינו נכוה אם הוא קרוב נכוה כך הנהנה מחכמת החכמים צריך לעמוד בפניהם באימה ופחד ולא בקלות ראש ולא יתקרב עצמו יותר ממה שהם יקרבוהו שנשיכתן נשיכת נחש ולא יעלה בלבך לפתותם בדברים כי לחישתן לחישת שרף אשר לא ישמע לקול מלחשים וכל דבריהם כגחלי אש ולכן לא תחלוק על דבריהם לומר גם לי לבב לומר סברא כמותם כי דבריהם בחידוד מרוב החכמה השורפת כאש בקרבה ע"כ:
+**והוי מתחמם כנגד אורן** וכו' כתב הרב רבי יונה ז"ל כנגד ולא קרוב שלא תכוה משל למתתמם כנגד האור אם הוא עומד רחוק נהנה ואינו נכוה אם הוא קרוב נכוה כך הנהנה מחכמת החכמים צריך לעמוד בפניהם באימה ופחד ולא בקלות ראש ולא יתקרב עצמו יותר ממה שהם יקרבוהו שנשיכתן נשיכת נחש ולא יעלה בלבך לפתותם בדברים כי לחישתן לחישת שרף אשר לא ישמע לקול מלחשים וכל דבריהם כגחלי אש ולכן לא תחלוק על דבריהם לומר גם לי לבב לומר סברא כמותם כי דבריהם בחידוד מרוב החכמה השורפת כאש בקרבה ע"כ:
 
 
 ###### Midrash Shmuel on Avot 2:10:18
@@ -27731,7 +27867,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:10:21](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:10:21)
 
 
-**ורשב"ץ פירש וכל דבריהם וכו'**וז"ש ז"ל בתענית האי צורבא מרבנן דרתח אורייתא קא מרתחא ליה שנאמר הלוא כה דברי כאש ולזה נקרא צורבא מרבנן לשון חמימות מן ונצרבו בה וכפירש"י ז"ל שם ע"כ:
+**ורשב"ץ פירש וכל דבריהם וכו'** וז"ש ז"ל בתענית האי צורבא מרבנן דרתח אורייתא קא מרתחא ליה שנאמר הלוא כה דברי כאש ולזה נקרא צורבא מרבנן לשון חמימות מן ונצרבו בה וכפירש"י ז"ל שם ע"כ:
 
 
 ###### Midrash Shmuel on Avot 2:10:22
@@ -27750,7 +27886,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:11:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:11:1)
 
 
-**אפשר**כי אלו השלשה דברים הם דברים כי אפילו לצדיק מוציאין אותו מן העולם וזהו את האדם דקאמר כי האדם הוא השם החשוב שבכולם כמבואר בספר הזוהר, ואמר כי עין הרע והוא העין הרע של הבריות אשר מקנאים בו ונותנים עין הרע בו ובכל מאודו זהו סיבה להמיתו וכן היצר הרע בכל יום צופה לצדיק ומבקש להמיתו ולהוציאו מן העולם ויותר צופה ומבקש לקטרג ולהמית את הצדיק יותר מן הרשע וכן שנאת הבריות כלומר מי ששונאים אותו הבריות לפי שאין דעתו מעורבת עם הבריות מסלקים אותו מזה העולם באמרם כיון שאין דעתו מעורבת עם המין האנושי אשר בעולם התחתון א"כ אינו מן הישוב ומה לו לישב שם ומסלקין ומוציאין אותו מן העולם:
+**אפשר** כי אלו השלשה דברים הם דברים כי אפילו לצדיק מוציאין אותו מן העולם וזהו את האדם דקאמר כי האדם הוא השם החשוב שבכולם כמבואר בספר הזוהר, ואמר כי עין הרע והוא העין הרע של הבריות אשר מקנאים בו ונותנים עין הרע בו ובכל מאודו זהו סיבה להמיתו וכן היצר הרע בכל יום צופה לצדיק ומבקש להמיתו ולהוציאו מן העולם ויותר צופה ומבקש לקטרג ולהמית את הצדיק יותר מן הרשע וכן שנאת הבריות כלומר מי ששונאים אותו הבריות לפי שאין דעתו מעורבת עם הבריות מסלקים אותו מזה העולם באמרם כיון שאין דעתו מעורבת עם המין האנושי אשר בעולם התחתון א"כ אינו מן הישוב ומה לו לישב שם ומסלקין ומוציאין אותו מן העולם:
 
 
 ###### Midrash Shmuel on Avot 2:11:2
@@ -27806,7 +27942,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:11:8](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:11:8)
 
 
-**ושנאת הבריות**יש מפרשים מי שהוא קשה ומביא עליו שנאת הבריות הכל מקללין אותו ותחול עליו קללתם ויצא מן העולם שהרי אמרו ז"ל אל תהי קללת הדיוט קלה בעיניך שהרי אבימלך קלל לשרה בכהות עינים שנאמר הנה הוא לך כסות עינים ונתקיים ביצחק שנאמר ויהי כי זקן יצחק ותכהין עיניו מראות:
+**ושנאת הבריות** יש מפרשים מי שהוא קשה ומביא עליו שנאת הבריות הכל מקללין אותו ותחול עליו קללתם ויצא מן העולם שהרי אמרו ז"ל אל תהי קללת הדיוט קלה בעיניך שהרי אבימלך קלל לשרה בכהות עינים שנאמר הנה הוא לך כסות עינים ונתקיים ביצחק שנאמר ויהי כי זקן יצחק ותכהין עיניו מראות:
 
 
 ###### Midrash Shmuel on Avot 2:11:9
@@ -27841,7 +27977,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:12:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:12:1)
 
 
-**הרב**רבי משה אלשקר ז"ל פירש כי באו אלו השלשה מוסרים של רבי יוסי כנגד השלש אזהרות שהזהיר חבירו. כנגד עין הרע אמר יהי ממון חברך אמר תרופה אם יאמר האדם שכבר הוטבעה בו תכונת עין הרע אמר תרופה לזה שיהיה ממון חברך חביב עליך כשלך ואז לא יוזק חברך מעין הרע שלך והוא פנה גדולה בתורה ואהבת לרעך כמוך. וכנגד יצר הרע אמר תרופה לזה והתקן עצמך ללמוד תורה כענין אם פגע בך מנוול זה משכהו לבית המדרש וכו' ואמר שאינה ירושה לך כי הבן בין שיהיה חכם או טפש יורש את אביו ולפעמים תבא לו ירושה שלא במתכוין לא כן התורה כי לא תבא לו רק אחר החקירה והדרישה כי האומר לא יגעתי ומצאתי אל תאמין. וכנגד ושנאת הבריות אמר וכל מעשיך יהיו לשם שמים כלומר שלא תהיה מכת הנוקמים והנוטרים שזה יהיה סיבה לשנאת הבריות ועל כן אמר לא תדינהו למי שעשה לך שום רעה כי אם לעבודת שמים ולא תשנא את אחיך בלבבך וכן פירש הרי"א ז"ל. עוד כתב ה"ר משה אלשקר ז"ל כי השלם הזה רצה להעמיד דברי המקובלים הראשונים כנגד הוו מתונים בדין אמר יהי ממון חברך וכו' אזהרה לדיין שיחוס על ממון בעלי דינים. וכנגד והעמידו תלמידים הרבה אמר והתקן עצמך ללמוד תורה. וכנגד ועשו סייג לתורה שיעשו משמרת לתורה אמר וכל מעשיך יהיו לשם שמים.
+**הרב** רבי משה אלשקר ז"ל פירש כי באו אלו השלשה מוסרים של רבי יוסי כנגד השלש אזהרות שהזהיר חבירו. כנגד עין הרע אמר יהי ממון חברך אמר תרופה אם יאמר האדם שכבר הוטבעה בו תכונת עין הרע אמר תרופה לזה שיהיה ממון חברך חביב עליך כשלך ואז לא יוזק חברך מעין הרע שלך והוא פנה גדולה בתורה ואהבת לרעך כמוך. וכנגד יצר הרע אמר תרופה לזה והתקן עצמך ללמוד תורה כענין אם פגע בך מנוול זה משכהו לבית המדרש וכו' ואמר שאינה ירושה לך כי הבן בין שיהיה חכם או טפש יורש את אביו ולפעמים תבא לו ירושה שלא במתכוין לא כן התורה כי לא תבא לו רק אחר החקירה והדרישה כי האומר לא יגעתי ומצאתי אל תאמין. וכנגד ושנאת הבריות אמר וכל מעשיך יהיו לשם שמים כלומר שלא תהיה מכת הנוקמים והנוטרים שזה יהיה סיבה לשנאת הבריות ועל כן אמר לא תדינהו למי שעשה לך שום רעה כי אם לעבודת שמים ולא תשנא את אחיך בלבבך וכן פירש הרי"א ז"ל. עוד כתב ה"ר משה אלשקר ז"ל כי השלם הזה רצה להעמיד דברי המקובלים הראשונים כנגד הוו מתונים בדין אמר יהי ממון חברך וכו' אזהרה לדיין שיחוס על ממון בעלי דינים. וכנגד והעמידו תלמידים הרבה אמר והתקן עצמך ללמוד תורה. וכנגד ועשו סייג לתורה שיעשו משמרת לתורה אמר וכל מעשיך יהיו לשם שמים.
 
 
 ###### Midrash Shmuel on Avot 2:12:2
@@ -27857,7 +27993,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:12:3](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:12:3)
 
 
-**אי**נמי אמר והתקן עצמך וכו' עם מה שאז"ל לא ימושו מפיך ומפי זרעך ומפי זרע זרעך אמר ה' מעתה ועד עולם כי משלשה דורות והלאה תורה מחזרת על אכסניא שלה ואם כן מי שהיו אבותיו שלשה דורות חכמים הרי התורה כאלו ירושה היא לו ואינו צריך לתקן עצמו כל כך כדי להשיגה כי התורה מחזרת אחריו ורבי יוסי דבר עם מי שהתורה אינה ירושה לו מאבותיו כי זה צריך תיקון רב ללמוד תורה וז"ש והתקן עצמך ללמוד תורה כשאינה ירושה לך מאבותיך שצריך לך שתהיה יגע להשיגה ואמר וכל מעשיך יהיו לשם שמים הכונה שכל מה שיעשה בין בקיום המצות בין כשאוכל ושותה וישן ומשמש ולובש והולך למרחץ אפילו שכל אלו נראים הנאות גופניות עם כל זה אם יעשה האדם לשם שמים לצדקה יחשב לו וכמו שכתב רשב"ץ כי במ"ש וכל מעשיך יהיו לשם שמים כלל שלשה מינים מצות עבירות דרך ארץ והוא כי רצון האל ית' שהאדם יעסוק בתורה ובמצות לקיים מאמר האל בלבד לא ליטול עטרה ולא להתגאות על הבריות אלא אדרבה יבזה עצמו כדי לקיים מאמר האל. ונראה לי הכותב שלזה כוון דהמע"ה במ"ש גל מעלי חרפה ובוז וגו' כלומר אף גם זאת הטובה יש לי שאיני מתבייש כלל במצותיך אף שאתבזה עליהם וז"ש גל מעלי כלומר הוסר ועבר מעלי חרפה ובוז ואיני חושש אל החרפה כשעדותיך נצרתי ואף שילעיגו עלי שרים רבים ונכבדים אעפ"כ איני חושש וז"ש גם אף שישבו שרים ומדברים בי ומלעיגים עלי ואני מרגיש שמלעיגים עלי איני חושש להם כלל אלא עבדך ישיח בחקיך ואיני נמנע בשביל הלעג. והעבירה בכל ענין היא מגונה אבל אם יצטרך האדם לעבור על דעת קונו לצורך שעה יכוין בזה לעשות רצון אביו שבשמים והעד אליהו בהר הכרמל שהקריב בבמה בשעת איסור הבמות כדי לאבד ע"א ועל זה נאמר עת לעשות לה' הפרו תורתך ועל זה אמרו גדולה עבירה לשמה ממצוה שלא לשמה שהרי יעל שמשה עם סיסרא בין רגליה כרע שכב וגו' ואמרו ז"ל ז' תשמישים שמש אותו רשע ועשתה כן כדי להתיש את כחו כדי להרגו ושקל אותה הכתוב לאמותינו הקדושות שנאמר מנשים באהל תבורך וכן בדרך ארץ יכוין בעת האכילה שהוא אוכל ושותה לא להנאת גופו אלא לקיים אותו כדי שיוכל לעסוק בתורה ובמצות וכשירבה בתענוגים בשבתות וימים טובים ובסעודה של מצוה יכוין בזה שיקיים מצות אביו שבשמים שצוה כן ואז תהיה אכילתו ושתייתו מצוה רצויה כענויו ביוה"כ וכשישן יכוין לנוח מעט כדי שיוכל אח"כ לעסוק בתורה ובמצות ועל זה אמרו והנה טוב מאד זו שינה וכשילבש כסות נקיה יכוין בזה שלא יתזלזל בפני הבריות ויזלזלו אותו ותורתו וכמו שאז"ל כל ת"ח שנמצא רבב על בגדו חייב מיתה שנאמר כל משנאי אהבו מות ורבי יוחנן היה קורא אותם מכבדותא וכשיעסוק האדם במלאכתו יכוון בזה כדי שלא יצטרך לבריות ולא לבא לידי לסטיות וכשיאסוף הון יכוין בזה כדי שתמצא ידו לקנות ספרים ולעשות מצות ולהנחיל לבניו כדי שיזכו לתורה ועל זה נאמר הון ועושר בביתו וצדקתו עומדת לעד וכשידבר עם הבריות יכוין בזה לקרבן לתורה ולהרחיקן מן העבירה וכשימצא גופו חלוש מהלמוד ויצטרך לטייל מעט בשווקים וברחובות יכוין בזה כדי להרחיב לבו ללמוד. ואני הכותב נ"ל שז"ש דהמע"ה ואתהלכה ברחבה כלומר לטייל ברחבה לפי שפקודיך דרשתי וחליש דעתאי מן הגרסא ולזה אני הולך לטייל ולזה לא אמר ואהלך ברחבה אלא ואתהלכה מן ההתפעל שהוא מורה על הטיול. וכמו שארז"ל כי הוו רבנן חלשי מגרסייהו אמרי מילי דבדיחותא וזהו ענין ההגדות הנמצאות בגמרא וכשרוצה שיכבדוהו הבריות יכוין בזה כדי שיתכבד ויתגדל שמו ית' ותורתו בקדושה וכמו שהיה אומר ר"נ אי לאו תורה כמה נחמן איכא בשוקא. וכשילך לבית הכסא יכוין משום אל תשקצו את נפשותיכם וכן הלל כשהיה נכנס לבית הכסא היה אומר לעשות מצוה אני הולך שלא יתקלקל הגוף היה הולך למרחץ והיה אומר לנקות הגוף לפי שנברא בצלם ודמות ק"ו מאיקונין של מלך והואלתי לכתוב ולהאריך רוב דבריו של רשב"ץ ז"ל ואף אם הוא האריך יותר ויותר לפי שזה הוא עיקר גדול בהנהגת האדם ובכל פרטיו עכ"ל. ועל דרך זה אמר הכתוב בכל דרכיך דעהו והוא יישר אורחותיך הכוונה שדבר עם האדם ואמר בכל מעשיך ודרכיך דעהו כלומר כוונתך תהיה לש"ש ואז הקב"ה יישר אורחותיך כלומר אפי' אם תהיה עבירה לשמה שכינוי הליכתו בעבירה תקרא אורח אשר סתם אורח הוא מעוקל כמו שאה"כ ארחות עקלקלות ואומר אשר ארחותיהם עקשים וגו' ואז כשתעשה העבירה לשמה לצדקה ולמצוה יחשב לך והעד אליהו ויעל וז"ש והוא יישר אורחותיך כלומר אפי' העבירות שהם ארחות יחשוב אותם ליושר ולמצות. ואל זה כוון שהע"ה במה שאמר את הכל עשה יפה בעתו כי הוראת שעה יפה בעתה כי הכל תלוי במחשבת הלב שתהיה טובה וז"ש גם את העולם נתן בלבם כי כל העולם תלוי בלב שיהיה לו לב טהור. ואל זה כוון דהמע"ה במה שאמר   גול אל ה' מעשיך ויכונו מחשבותיך נכנס במעשה ויצא במחשבה אלא רוצה לומר כל מעשיך גול אל ה' ועשה אותם לש"ש ולא מבעיא כאשר זאת הכוונה תהיה בקיום המצות כי אז המעשה בעצמו וגם המחשבה כלם טובים ופשיטא שיכונו יחדו אלא אפי' בענין העבירות אשר שם המעשה בעצמו הוא מכוער ולא יש טוב רק המחשבה בלבד ואפ"ה אותה המחשבה תכונן לפניו יתברך וז"ש ויכונו מחשבותיך וזאת היא כוונת הכתוב שמרתי פקודיך ועדותיך כי כל דרכי נגדך והכוונה לפי שהאדם אשר בכל דרכיו ואפי' בדברי הרשות יכוין בהם לעשות רצון אביו שבשמים מי שהורגל בזה מובטח לו שלעולם יקיים מצותיו יתברך עשה ול"ת וז"ש שמרתי פקודיך ועדותיך והשבה היתה כי הורגלתי בעצמי לעולם כי כל דרכי נגדך כלומר אפי' הדרכים שלי והם דברי הרשות הייתי מכוין בהם נגדך כלומר לשמך לש"ש וכיון שהורגלתי בזה ההרגל על כל דבר שלטון וזאת היתה לי ששמרתי פקודיך ועדותיך מפני כי לעולם כל דרכי היו נגדך ולשמך כמ"ש:
+**אי** נמי אמר והתקן עצמך וכו' עם מה שאז"ל לא ימושו מפיך ומפי זרעך ומפי זרע זרעך אמר ה' מעתה ועד עולם כי משלשה דורות והלאה תורה מחזרת על אכסניא שלה ואם כן מי שהיו אבותיו שלשה דורות חכמים הרי התורה כאלו ירושה היא לו ואינו צריך לתקן עצמו כל כך כדי להשיגה כי התורה מחזרת אחריו ורבי יוסי דבר עם מי שהתורה אינה ירושה לו מאבותיו כי זה צריך תיקון רב ללמוד תורה וז"ש והתקן עצמך ללמוד תורה כשאינה ירושה לך מאבותיך שצריך לך שתהיה יגע להשיגה ואמר וכל מעשיך יהיו לשם שמים הכונה שכל מה שיעשה בין בקיום המצות בין כשאוכל ושותה וישן ומשמש ולובש והולך למרחץ אפילו שכל אלו נראים הנאות גופניות עם כל זה אם יעשה האדם לשם שמים לצדקה יחשב לו וכמו שכתב רשב"ץ כי במ"ש וכל מעשיך יהיו לשם שמים כלל שלשה מינים מצות עבירות דרך ארץ והוא כי רצון האל ית' שהאדם יעסוק בתורה ובמצות לקיים מאמר האל בלבד לא ליטול עטרה ולא להתגאות על הבריות אלא אדרבה יבזה עצמו כדי לקיים מאמר האל. ונראה לי הכותב שלזה כוון דהמע"ה במ"ש גל מעלי חרפה ובוז וגו' כלומר אף גם זאת הטובה יש לי שאיני מתבייש כלל במצותיך אף שאתבזה עליהם וז"ש גל מעלי כלומר הוסר ועבר מעלי חרפה ובוז ואיני חושש אל החרפה כשעדותיך נצרתי ואף שילעיגו עלי שרים רבים ונכבדים אעפ"כ איני חושש וז"ש גם אף שישבו שרים ומדברים בי ומלעיגים עלי ואני מרגיש שמלעיגים עלי איני חושש להם כלל אלא עבדך ישיח בחקיך ואיני נמנע בשביל הלעג. והעבירה בכל ענין היא מגונה אבל אם יצטרך האדם לעבור על דעת קונו לצורך שעה יכוין בזה לעשות רצון אביו שבשמים והעד אליהו בהר הכרמל שהקריב בבמה בשעת איסור הבמות כדי לאבד ע"א ועל זה נאמר עת לעשות לה' הפרו תורתך ועל זה אמרו גדולה עבירה לשמה ממצוה שלא לשמה שהרי יעל שמשה עם סיסרא בין רגליה כרע שכב וגו' ואמרו ז"ל ז' תשמישים שמש אותו רשע ועשתה כן כדי להתיש את כחו כדי להרגו ושקל אותה הכתוב לאמותינו הקדושות שנאמר מנשים באהל תבורך וכן בדרך ארץ יכוין בעת האכילה שהוא אוכל ושותה לא להנאת גופו אלא לקיים אותו כדי שיוכל לעסוק בתורה ובמצות וכשירבה בתענוגים בשבתות וימים טובים ובסעודה של מצוה יכוין בזה שיקיים מצות אביו שבשמים שצוה כן ואז תהיה אכילתו ושתייתו מצוה רצויה כענויו ביוה"כ וכשישן יכוין לנוח מעט כדי שיוכל אח"כ לעסוק בתורה ובמצות ועל זה אמרו והנה טוב מאד זו שינה וכשילבש כסות נקיה יכוין בזה שלא יתזלזל בפני הבריות ויזלזלו אותו ותורתו וכמו שאז"ל כל ת"ח שנמצא רבב על בגדו חייב מיתה שנאמר כל משנאי אהבו מות ורבי יוחנן היה קורא אותם מכבדותא וכשיעסוק האדם במלאכתו יכוון בזה כדי שלא יצטרך לבריות ולא לבא לידי לסטיות וכשיאסוף הון יכוין בזה כדי שתמצא ידו לקנות ספרים ולעשות מצות ולהנחיל לבניו כדי שיזכו לתורה ועל זה נאמר הון ועושר בביתו וצדקתו עומדת לעד וכשידבר עם הבריות יכוין בזה לקרבן לתורה ולהרחיקן מן העבירה וכשימצא גופו חלוש מהלמוד ויצטרך לטייל מעט בשווקים וברחובות יכוין בזה כדי להרחיב לבו ללמוד. ואני הכותב נ"ל שז"ש דהמע"ה ואתהלכה ברחבה כלומר לטייל ברחבה לפי שפקודיך דרשתי וחליש דעתאי מן הגרסא ולזה אני הולך לטייל ולזה לא אמר ואהלך ברחבה אלא ואתהלכה מן ההתפעל שהוא מורה על הטיול. וכמו שארז"ל כי הוו רבנן חלשי מגרסייהו אמרי מילי דבדיחותא וזהו ענין ההגדות הנמצאות בגמרא וכשרוצה שיכבדוהו הבריות יכוין בזה כדי שיתכבד ויתגדל שמו ית' ותורתו בקדושה וכמו שהיה אומר ר"נ אי לאו תורה כמה נחמן איכא בשוקא. וכשילך לבית הכסא יכוין משום אל תשקצו את נפשותיכם וכן הלל כשהיה נכנס לבית הכסא היה אומר לעשות מצוה אני הולך שלא יתקלקל הגוף היה הולך למרחץ והיה אומר לנקות הגוף לפי שנברא בצלם ודמות ק"ו מאיקונין של מלך והואלתי לכתוב ולהאריך רוב דבריו של רשב"ץ ז"ל ואף אם הוא האריך יותר ויותר לפי שזה הוא עיקר גדול בהנהגת האדם ובכל פרטיו עכ"ל. ועל דרך זה אמר הכתוב בכל דרכיך דעהו והוא יישר אורחותיך הכוונה שדבר עם האדם ואמר בכל מעשיך ודרכיך דעהו כלומר כוונתך תהיה לש"ש ואז הקב"ה יישר אורחותיך כלומר אפי' אם תהיה עבירה לשמה שכינוי הליכתו בעבירה תקרא אורח אשר סתם אורח הוא מעוקל כמו שאה"כ ארחות עקלקלות ואומר אשר ארחותיהם עקשים וגו' ואז כשתעשה העבירה לשמה לצדקה ולמצוה יחשב לך והעד אליהו ויעל וז"ש והוא יישר אורחותיך כלומר אפי' העבירות שהם ארחות יחשוב אותם ליושר ולמצות. ואל זה כוון שהע"ה במה שאמר את הכל עשה יפה בעתו כי הוראת שעה יפה בעתה כי הכל תלוי במחשבת הלב שתהיה טובה וז"ש גם את העולם נתן בלבם כי כל העולם תלוי בלב שיהיה לו לב טהור. ואל זה כוון דהמע"ה במה שאמר   גול אל ה' מעשיך ויכונו מחשבותיך נכנס במעשה ויצא במחשבה אלא רוצה לומר כל מעשיך גול אל ה' ועשה אותם לש"ש ולא מבעיא כאשר זאת הכוונה תהיה בקיום המצות כי אז המעשה בעצמו וגם המחשבה כלם טובים ופשיטא שיכונו יחדו אלא אפי' בענין העבירות אשר שם המעשה בעצמו הוא מכוער ולא יש טוב רק המחשבה בלבד ואפ"ה אותה המחשבה תכונן לפניו יתברך וז"ש ויכונו מחשבותיך וזאת היא כוונת הכתוב שמרתי פקודיך ועדותיך כי כל דרכי נגדך והכוונה לפי שהאדם אשר בכל דרכיו ואפי' בדברי הרשות יכוין בהם לעשות רצון אביו שבשמים מי שהורגל בזה מובטח לו שלעולם יקיים מצותיו יתברך עשה ול"ת וז"ש שמרתי פקודיך ועדותיך והשבה היתה כי הורגלתי בעצמי לעולם כי כל דרכי נגדך כלומר אפי' הדרכים שלי והם דברי הרשות הייתי מכוין בהם נגדך כלומר לשמך לש"ש וכיון שהורגלתי בזה ההרגל על כל דבר שלטון וזאת היתה לי ששמרתי פקודיך ועדותיך מפני כי לעולם כל דרכי היו נגדך ולשמך כמ"ש:
 
 
 ###### Midrash Shmuel on Avot 2:12:4
@@ -27865,7 +28001,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:12:4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:12:4)
 
 
-**אי**נמי אמר והתקן עצמך ללמוד תורה שאינה ירושה לך הכוונה לפי שידוע שגוזרים על האדם חכם יהיה או טפש. ולמי שגוזרים עליו להיות חכם הלא הוא כאלו מורישים לו התורה מן השמים ומי שגוזרים עליו שיהיה טפש נמצא שזה התורה אינה ירושה לו כי לא הורישוה לו מן השמים וכיון שיראה את עצמו שהוא טפש אפשר לו יתקין עצמו ללמוד תורה כי ראמות לאויל חכמות על כן אמר והתקן עצמך וכו' כי יגעת ולא מצאת אל תאמין וכל מעשיך יהיו לש"ש כי אחד המרבה ואחד הממעיט ובלבד שיכוין לבו לשמים והמעט שלך יהיה חשוב לפניו ית' כמרובה של החכם:
+**אי** נמי אמר והתקן עצמך ללמוד תורה שאינה ירושה לך הכוונה לפי שידוע שגוזרים על האדם חכם יהיה או טפש. ולמי שגוזרים עליו להיות חכם הלא הוא כאלו מורישים לו התורה מן השמים ומי שגוזרים עליו שיהיה טפש נמצא שזה התורה אינה ירושה לו כי לא הורישוה לו מן השמים וכיון שיראה את עצמו שהוא טפש אפשר לו יתקין עצמו ללמוד תורה כי ראמות לאויל חכמות על כן אמר והתקן עצמך וכו' כי יגעת ולא מצאת אל תאמין וכל מעשיך יהיו לש"ש כי אחד המרבה ואחד הממעיט ובלבד שיכוין לבו לשמים והמעט שלך יהיה חשוב לפניו ית' כמרובה של החכם:
 
 
 ###### Midrash Shmuel on Avot 2:12:5
@@ -27873,7 +28009,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:12:5](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:12:5)
 
 
-**ואפשר**שהשמיענו מה שאז"ל גדול הלמוד שהלמוד מביא לידי מעשה וז"ש והתקן עצמך ללמוד תורה והוא הלמוד ובזה וכל מעשיך יהיו לש"ש כלומר תהיה שלם במעשה כי הלימוד הוא תבלין ליצה"ר וכמ"ש דוד המע"ה אודך ביושר לבב שאף היצה"ר יהיה ישר ונאמן וז"ש לבב בשני היצרים וזה בלמדי משפטי צדקך כאמרם ז"ל אם פגע בך מנוול זה משכהו לבית המדרש הרי כי מלמדי התורה יכנע יצרי הרע ואודך ביושר לבב ובפרט בלמדי המשפטים והתוכחות שבפרשת אם בחקותי פשיטא שאז יכנע לבבי הערל ואודך ביושר לבב כי אף הערל יהיה ישר. ולפי פי' זה מ"ש וכל מעשיך הוא הבטחה לא אזהרה ומהשלשה דברים שאמר השנים אזהרה והאחד הבטחה. ואפשר לומר שהזהיר למי שמתגאה בתורתו אשר למד שאין אדם שלם ממנו בשום דבר כדי שיוכל הוא ללמוד ממנו כי חושב שכבר השיג הוא הכל ואין למעלה הימנו ולכך אינו רוצה ללמוד משום אדם בעולם לזה אמר התקן עצמך וטבעך במדה זו הלא היא ללמוד תורה כלומר שלעולם תחשוב שאתה חסר כה ואתה צריך ללמוד מאחרים שאינה ירושה לך כלומר אם היתה התורה ירושה לך לבדך היה אפשר שכולה נמסרה לך ואין שום אדם יכול ללמדך. אמנם אינה ירושה לך לבדך וכיון שכן אפשר כי נגלה לאדם אחר מה שלא נגלה אליך וכמ"ש דהמע"ה מכל מלמדי השכלתי וגו' וזה היה מפני שהיה לומד את התורה לשמה לא להתגדל בה כמו שאמר כי עדותיך שיחה לי כלומר כי כאשר היה לומד תורה מן הקטן שבקטנים היה חושב כי התורה בעצמה היתה משיחה עמו ועל כן סמך ר' יוסי אזהרת וכל מעשיך יהיו לש"ש כי בקנייתו זאת המדה שכל מעשיו יהיו לש"ש גם לימוד התורה יהיה לשמה ובזה תתקיים האזהרה האחרת של התקן עצמך ללמוד תורה כי הא בהא תליא. ואינו רחוק לומר שהזהיר לאדם שגם יתקן עצמו ללמוד חכמות חיצוניות שהיא אינה ירושה לו כי תורה שצוה לנו משה היא מורשה קהלת יעקב. אמנם התורה של העכו"ם אינה ירושה לנו וכדי שידע בזה שישיב לאפיקורוס צריך שילמד וידע בדתיהם שבזה נמצא ש"ש מתקדש אמנם צריך שכל מעשיך יהיו לש"ש כלומר שלא תלמוד אותה כדי להתגדל אלא כדי לקדש ש"ש ברבים ולידע מה להשיב לאפיקורוס:
+**ואפשר** שהשמיענו מה שאז"ל גדול הלמוד שהלמוד מביא לידי מעשה וז"ש והתקן עצמך ללמוד תורה והוא הלמוד ובזה וכל מעשיך יהיו לש"ש כלומר תהיה שלם במעשה כי הלימוד הוא תבלין ליצה"ר וכמ"ש דוד המע"ה אודך ביושר לבב שאף היצה"ר יהיה ישר ונאמן וז"ש לבב בשני היצרים וזה בלמדי משפטי צדקך כאמרם ז"ל אם פגע בך מנוול זה משכהו לבית המדרש הרי כי מלמדי התורה יכנע יצרי הרע ואודך ביושר לבב ובפרט בלמדי המשפטים והתוכחות שבפרשת אם בחקותי פשיטא שאז יכנע לבבי הערל ואודך ביושר לבב כי אף הערל יהיה ישר. ולפי פי' זה מ"ש וכל מעשיך הוא הבטחה לא אזהרה ומהשלשה דברים שאמר השנים אזהרה והאחד הבטחה. ואפשר לומר שהזהיר למי שמתגאה בתורתו אשר למד שאין אדם שלם ממנו בשום דבר כדי שיוכל הוא ללמוד ממנו כי חושב שכבר השיג הוא הכל ואין למעלה הימנו ולכך אינו רוצה ללמוד משום אדם בעולם לזה אמר התקן עצמך וטבעך במדה זו הלא היא ללמוד תורה כלומר שלעולם תחשוב שאתה חסר כה ואתה צריך ללמוד מאחרים שאינה ירושה לך כלומר אם היתה התורה ירושה לך לבדך היה אפשר שכולה נמסרה לך ואין שום אדם יכול ללמדך. אמנם אינה ירושה לך לבדך וכיון שכן אפשר כי נגלה לאדם אחר מה שלא נגלה אליך וכמ"ש דהמע"ה מכל מלמדי השכלתי וגו' וזה היה מפני שהיה לומד את התורה לשמה לא להתגדל בה כמו שאמר כי עדותיך שיחה לי כלומר כי כאשר היה לומד תורה מן הקטן שבקטנים היה חושב כי התורה בעצמה היתה משיחה עמו ועל כן סמך ר' יוסי אזהרת וכל מעשיך יהיו לש"ש כי בקנייתו זאת המדה שכל מעשיו יהיו לש"ש גם לימוד התורה יהיה לשמה ובזה תתקיים האזהרה האחרת של התקן עצמך ללמוד תורה כי הא בהא תליא. ואינו רחוק לומר שהזהיר לאדם שגם יתקן עצמו ללמוד חכמות חיצוניות שהיא אינה ירושה לו כי תורה שצוה לנו משה היא מורשה קהלת יעקב. אמנם התורה של העכו"ם אינה ירושה לנו וכדי שידע בזה שישיב לאפיקורוס צריך שילמד וידע בדתיהם שבזה נמצא ש"ש מתקדש אמנם צריך שכל מעשיך יהיו לש"ש כלומר שלא תלמוד אותה כדי להתגדל אלא כדי לקדש ש"ש ברבים ולידע מה להשיב לאפיקורוס:
 
 
 
@@ -27884,7 +28020,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:13:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:13:1)
 
 
-**רבינו עובדיה ז"ל פירש הוי זהיר בק"ש לקרותו בעונתו וכן בתפלה להתפלל כל תפלה ותפלה בעונתה.**קבע כאדם שיש עליו חובה דבר קבוע ואומר אימתי אפרוק מעלי חוב זה. אי נמי קבע כאדם שקובע לו לקרוא פרק אחד פרשה אחת שאומר אותה בקריאה בעלמא ואינו אומרה בלשון תחנונים כאדם שמבקש רחמים כי אל חנון ורחום הוא רוצה בתחנונים ועל ידי תחנונים הוא מרחם מיד עכ"ל:
+**רבינו עובדיה ז"ל פירש הוי זהיר בק"ש לקרותו בעונתו וכן בתפלה להתפלל כל תפלה ותפלה בעונתה.** קבע כאדם שיש עליו חובה דבר קבוע ואומר אימתי אפרוק מעלי חוב זה. אי נמי קבע כאדם שקובע לו לקרוא פרק אחד פרשה אחת שאומר אותה בקריאה בעלמא ואינו אומרה בלשון תחנונים כאדם שמבקש רחמים כי אל חנון ורחום הוא רוצה בתחנונים ועל ידי תחנונים הוא מרחם מיד עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 2:13:2
@@ -27908,7 +28044,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:13:4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:13:4)
 
 
-**ולי**נראה שאמר לשון זהירות משום שבבקר בעת ק"ש ותפלה העצלה מתגברת על האדם שלא לקום משנתו בקיץ מפני שהלילות קצרות ובחורף מפני הצנה לז"א הוי זהיר ותדחה מעליך העצלות ותקום משנתך. ועל העצל אמר שהמע"ה כשם שהדלת תסוב על צירה כי יש זמן רב שפתחו הדלת וסובבת על צירה כן העצל יסוב על מטתו אחת הנה ואחת הנה ער ולא ישן. ועל ענין זה שמעתי בשם הרב רבי יצחק ן' לב ז"ל שאמר עד מתי עצל תשכב כלומר עד מתי תתעכב ותאחר מלשכב על מטתך בתחלת הלילה וא"ת מה איכפת לך כדי שתקום בבוקר ולא תאחר מלקום שאם תתאחר מלשכב תתאחר מלקום וז"ש מתי תקום משנתך עכ"ל. ועל ענין חשיבות התפלה אמר דהמע"ה כמו חלב ודשן תשבע נפשי כי הנה בזמן שבהמ"ק קיים ע"י הקרבנות היה נמשך אור ושפע עליון על הנשמות ואמר דוד כמו חלב ודשן של הקרבנות שהיו קרבים ע"ג המזבח כן נפשי תשבע עתה מהשפע העליון במה ששפתי רננות יהלל פי דהיינו התפלה שהיא במקום פרים. אי נמי הכוונה ושפתי רננות כל אדם ששפתיו הם שפתי רננות שמשבח תמיד לאלהיו פי יהללנו לאחרים ואני אוהבו ומכבדו אם זכרתיך על יצועי כשאני הולך לשכב על מטתי אם אני זוכר ושמתי מגמת פני לקום זה גורם לי לקום באשמורת שהוא קודם חצי הלילה כי שלשה משמרות הוי הלילה ובשתים אני קם להגות ולעסוק בתורה ואמר וכשאתה מתפלל משום דכמה פעמים האדם מתפלל והוא אינו שם כי לבו בל עמו אלא חושב מחשבות ונמצא שפיו ושפתיו הם המתפללים ולא הוא עצמו ולז"א וכשאתה מתפלל וכו' כלומר שהתפלה היא בכוונת לבך דהשתא אתה הוא המתפלל לא למען זאת תעיין בתפלתך ויעלה על דעתך לומר כי ראויה תפלתך להתקבל כיון שהתפללת בכוונה רק אל תעש תפלתך קבע כלומר שראויה היא להתקבל וחוק קבוע הוא שתקובל אלא חשוב שהוא רחמים ותחנונים ואם לא יקבלוה אינך ראוי שתקובל ואם יקבלוה הוא חסד מאתו ית' אף שלא היית ראוי ואמר רחמים ותחנונים לפני המקום משום דפעמים מראה האדם את עצמו בפני האדם כמו שאומר אותה בדרך רחמים ותחנונים ובקרבו פתלתול ועקש לבו ולפני המקום שהוא בוחן לב חוקר כליות גלוי לפניו ית' כי לבו לא נכון עמו לז"א צריך שתהיה תפלתך רחמים ותחנונים לפני המקום שהוא בוחן לבות וכליות:
+**ולי** נראה שאמר לשון זהירות משום שבבקר בעת ק"ש ותפלה העצלה מתגברת על האדם שלא לקום משנתו בקיץ מפני שהלילות קצרות ובחורף מפני הצנה לז"א הוי זהיר ותדחה מעליך העצלות ותקום משנתך. ועל העצל אמר שהמע"ה כשם שהדלת תסוב על צירה כי יש זמן רב שפתחו הדלת וסובבת על צירה כן העצל יסוב על מטתו אחת הנה ואחת הנה ער ולא ישן. ועל ענין זה שמעתי בשם הרב רבי יצחק ן' לב ז"ל שאמר עד מתי עצל תשכב כלומר עד מתי תתעכב ותאחר מלשכב על מטתך בתחלת הלילה וא"ת מה איכפת לך כדי שתקום בבוקר ולא תאחר מלקום שאם תתאחר מלשכב תתאחר מלקום וז"ש מתי תקום משנתך עכ"ל. ועל ענין חשיבות התפלה אמר דהמע"ה כמו חלב ודשן תשבע נפשי כי הנה בזמן שבהמ"ק קיים ע"י הקרבנות היה נמשך אור ושפע עליון על הנשמות ואמר דוד כמו חלב ודשן של הקרבנות שהיו קרבים ע"ג המזבח כן נפשי תשבע עתה מהשפע העליון במה ששפתי רננות יהלל פי דהיינו התפלה שהיא במקום פרים. אי נמי הכוונה ושפתי רננות כל אדם ששפתיו הם שפתי רננות שמשבח תמיד לאלהיו פי יהללנו לאחרים ואני אוהבו ומכבדו אם זכרתיך על יצועי כשאני הולך לשכב על מטתי אם אני זוכר ושמתי מגמת פני לקום זה גורם לי לקום באשמורת שהוא קודם חצי הלילה כי שלשה משמרות הוי הלילה ובשתים אני קם להגות ולעסוק בתורה ואמר וכשאתה מתפלל משום דכמה פעמים האדם מתפלל והוא אינו שם כי לבו בל עמו אלא חושב מחשבות ונמצא שפיו ושפתיו הם המתפללים ולא הוא עצמו ולז"א וכשאתה מתפלל וכו' כלומר שהתפלה היא בכוונת לבך דהשתא אתה הוא המתפלל לא למען זאת תעיין בתפלתך ויעלה על דעתך לומר כי ראויה תפלתך להתקבל כיון שהתפללת בכוונה רק אל תעש תפלתך קבע כלומר שראויה היא להתקבל וחוק קבוע הוא שתקובל אלא חשוב שהוא רחמים ותחנונים ואם לא יקבלוה אינך ראוי שתקובל ואם יקבלוה הוא חסד מאתו ית' אף שלא היית ראוי ואמר רחמים ותחנונים לפני המקום משום דפעמים מראה האדם את עצמו בפני האדם כמו שאומר אותה בדרך רחמים ותחנונים ובקרבו פתלתול ועקש לבו ולפני המקום שהוא בוחן לב חוקר כליות גלוי לפניו ית' כי לבו לא נכון עמו לז"א צריך שתהיה תפלתך רחמים ותחנונים לפני המקום שהוא בוחן לבות וכליות:
 
 
 ###### Midrash Shmuel on Avot 2:13:5
@@ -27924,7 +28060,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:13:6](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:13:6)
 
 
-**אל תעש תפלתך קבע**עצה טובה קמ"ל כי האדם לא יסמוך על עצמו ועל תפלתו ואפשר שלזה רמזו ז"ל שאמרו כשעלה משה למרום הראה לו כמה אוצרות של שכר אוצר לבעלי תורה אוצר לבעלי ג"ח והראה לו אוצר אחד גדול מכולם אמר לו וזה למי ואמר למי שאין לו אני נותן לו מתנת חנם ר"ל למי שאיני רוצה לסמוך על זכותו ועל תפלתו וע"ז כשעמד משה בתפלה לפניו אמר ואתחנן לא שאל אלא מאותו האוצר שיש בו מתנת חנם:
+**אל תעש תפלתך קבע** עצה טובה קמ"ל כי האדם לא יסמוך על עצמו ועל תפלתו ואפשר שלזה רמזו ז"ל שאמרו כשעלה משה למרום הראה לו כמה אוצרות של שכר אוצר לבעלי תורה אוצר לבעלי ג"ח והראה לו אוצר אחד גדול מכולם אמר לו וזה למי ואמר למי שאין לו אני נותן לו מתנת חנם ר"ל למי שאיני רוצה לסמוך על זכותו ועל תפלתו וע"ז כשעמד משה בתפלה לפניו אמר ואתחנן לא שאל אלא מאותו האוצר שיש בו מתנת חנם:
 
 
 ###### Midrash Shmuel on Avot 2:13:7
@@ -27940,7 +28076,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:13:8](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:13:8)
 
 
-**ואל תהי רשע בפני עצמך**הרמב"ם ז"ל והרב רבי ישראל ז"ל פירשו שלא יחזיק את עצמו בחזקת רשע שהמחזיק עצמו בחזקת רשע לא יגדל בעיניו עון שיעשה וגם אינו יכול לחזור בתשובה כי מתיאש מן התשובה ויוסיף על רשעו רשע וגם אין לו להיות צדיק בעיניו כמו שאז"ל משביעין את הולד במעי אמו וכו' ואפי' כל העולם אומרים עליך שאתה צדיק היה בעיניך כרשע ולא רשע אלא כבינוני שיראה את עצמו לא צדיק ולא רשע אלא כבינוני שמעשה קל יכריענו לכף זכות אם ירצה ולכף חובה אם יכשל בחטא וכתב רשב"ץ שעל זה נאמר זבובי מות יבאיש יביע שמן רוקח יקר מחכמה מכבוד סכלות מעט כלומר כמו שזבוב קטן יבאיש כלי גדול מלא שמן רוקח כן מי שהוא יקר בחכמה ובכבוד סכלות מעט יבאיש ריח שמו הטוב וזהו הבינוני שחטא קל יכריענו לכף חובה ועל כן סמך לזה וחוטא אחד יאבד טובה הרבה ופי' ז"ל חוטא חטא אחד יאבד טובה וגו'. וכתב הרב רבי ישראל שכן אמר שלמה שצריך האדם לתמוך הדרך הממוצע והוא נתיב היושר כאמרו אל תהי צדיק הרבה וגו' אל תרשע הרבה וגו' רק אחוז בזה וגם מזה אל תנח ידך. עוד פי' כשהאדם מחזיק עצמו כרשע שאין כמוהו רק הוא רשע בפני עצמו ואין דומה לו אז מתייאש לבלתי עשות עוד צדקה הואיל שכבר הרשיע יותר מדאי מה יועילו צדקותיו עכ"ד:
+**ואל תהי רשע בפני עצמך** הרמב"ם ז"ל והרב רבי ישראל ז"ל פירשו שלא יחזיק את עצמו בחזקת רשע שהמחזיק עצמו בחזקת רשע לא יגדל בעיניו עון שיעשה וגם אינו יכול לחזור בתשובה כי מתיאש מן התשובה ויוסיף על רשעו רשע וגם אין לו להיות צדיק בעיניו כמו שאז"ל משביעין את הולד במעי אמו וכו' ואפי' כל העולם אומרים עליך שאתה צדיק היה בעיניך כרשע ולא רשע אלא כבינוני שיראה את עצמו לא צדיק ולא רשע אלא כבינוני שמעשה קל יכריענו לכף זכות אם ירצה ולכף חובה אם יכשל בחטא וכתב רשב"ץ שעל זה נאמר זבובי מות יבאיש יביע שמן רוקח יקר מחכמה מכבוד סכלות מעט כלומר כמו שזבוב קטן יבאיש כלי גדול מלא שמן רוקח כן מי שהוא יקר בחכמה ובכבוד סכלות מעט יבאיש ריח שמו הטוב וזהו הבינוני שחטא קל יכריענו לכף חובה ועל כן סמך לזה וחוטא אחד יאבד טובה הרבה ופי' ז"ל חוטא חטא אחד יאבד טובה וגו'. וכתב הרב רבי ישראל שכן אמר שלמה שצריך האדם לתמוך הדרך הממוצע והוא נתיב היושר כאמרו אל תהי צדיק הרבה וגו' אל תרשע הרבה וגו' רק אחוז בזה וגם מזה אל תנח ידך. עוד פי' כשהאדם מחזיק עצמו כרשע שאין כמוהו רק הוא רשע בפני עצמו ואין דומה לו אז מתייאש לבלתי עשות עוד צדקה הואיל שכבר הרשיע יותר מדאי מה יועילו צדקותיו עכ"ד:
 
 
 ###### Midrash Shmuel on Avot 2:13:9
@@ -28039,7 +28175,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:14:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:14:1)
 
 
-**אמר הוי שקוד ללמוד תורה**התחיל בלמוד התורה כי הוא הראשון לכל וכמש"ה תחלה ועשו ארון ואח"כ ועשית שולחן מה שהקדים הארון אל השולחן משום שהשולחן הוא לצורך הגוף אל המזון והארון לצורך הנפש שהוא התורה מזון הנפש. וללמד דעת את העם שבכל יום יתעסק תחלה בלמוד ואח"כ יאכל על שלחנו לכך הקדים הארון אל השולחן ואם יותר לך זמן הרבה כי דעתך רחבה ויש לך לב לדעת ולהבין כל מה שלומדים חבריך בזמן מועט שאר הזמן לא תהיה יושב ובטל אלא דע מה שתשיב לאפיקורוס כלומר עסוק באגדות ובמדרשים באותו הזמן כדי שתתחכם ותדע להשיב לאפיקורוס וגם אם אתה טפש שחבריך לומדים הרבה ומצליחים הרבה ואתה יגע ולא מוצא הרבה אל תחוש על זה כי שכרך יהיה כפי היגיעה לא כפי ההשגה רק כפי טבעו ומזגו, וכיוצא בזה אמר דהמע"ה זכור ה' לדוד את כל ענותו אמר זכור ה' לדוד כי בהיות דוד אדמוני ובהכנעת יצרו הוא ראוי לשכר יותר מאחר שטבעו לא טוב היה לכן אמר זכור ה' לדוד ראה טבעו של דוד וזכור כל ענותו שעינה יצרו, וז"ש ודע לפני מי אתה עמל כי לפי העמל ינתן לך שכרך. ונאמן הוא בעל מלאכתך שישלם לך שכר פעולתך כלומר לא שכר הפעולה עצמה שא"כ יהיה השכר מועט אלא שכר פעולתך בכינוי אליו בערך היותה פעולתך שאותו המעט בא לך ביגיעה רבה ובעמל גדול ויהיה שכרך הרבה מאד כי אחד המרבה ואחד הממעיט וכו':
+**אמר הוי שקוד ללמוד תורה** התחיל בלמוד התורה כי הוא הראשון לכל וכמש"ה תחלה ועשו ארון ואח"כ ועשית שולחן מה שהקדים הארון אל השולחן משום שהשולחן הוא לצורך הגוף אל המזון והארון לצורך הנפש שהוא התורה מזון הנפש. וללמד דעת את העם שבכל יום יתעסק תחלה בלמוד ואח"כ יאכל על שלחנו לכך הקדים הארון אל השולחן ואם יותר לך זמן הרבה כי דעתך רחבה ויש לך לב לדעת ולהבין כל מה שלומדים חבריך בזמן מועט שאר הזמן לא תהיה יושב ובטל אלא דע מה שתשיב לאפיקורוס כלומר עסוק באגדות ובמדרשים באותו הזמן כדי שתתחכם ותדע להשיב לאפיקורוס וגם אם אתה טפש שחבריך לומדים הרבה ומצליחים הרבה ואתה יגע ולא מוצא הרבה אל תחוש על זה כי שכרך יהיה כפי היגיעה לא כפי ההשגה רק כפי טבעו ומזגו, וכיוצא בזה אמר דהמע"ה זכור ה' לדוד את כל ענותו אמר זכור ה' לדוד כי בהיות דוד אדמוני ובהכנעת יצרו הוא ראוי לשכר יותר מאחר שטבעו לא טוב היה לכן אמר זכור ה' לדוד ראה טבעו של דוד וזכור כל ענותו שעינה יצרו, וז"ש ודע לפני מי אתה עמל כי לפי העמל ינתן לך שכרך. ונאמן הוא בעל מלאכתך שישלם לך שכר פעולתך כלומר לא שכר הפעולה עצמה שא"כ יהיה השכר מועט אלא שכר פעולתך בכינוי אליו בערך היותה פעולתך שאותו המעט בא לך ביגיעה רבה ובעמל גדול ויהיה שכרך הרבה מאד כי אחד המרבה ואחד הממעיט וכו':
 
 
 ###### Midrash Shmuel on Avot 2:14:2
@@ -28130,7 +28266,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:1)
 
 
-**אמר היום קצר**ולא אמר הזמן קצר כדי שלא יחשוב שיש לו זמן לעמוד בעוה"ז ולעסוק בתורה אלא יום אחד בלבד וישוב היום שמא ימות למחר והיום אינו ארוך כתקופת תמוז רק יום קצר. ואמר והמלאכה מרובה בה"א הידיעה כלומר כי לא בערך הזמן קצר ע"כ המלאכה מרובה אבל אם היתה המלאכה נערכת בערך זמן ארוך לא היתה מרובה כי אף שנעריך אותה בערך זמן ארוך היא מעצמה היא מלאכה מרובה. ואמר והפועלים עצלים כלומר לא מיבעיא הבטלים מן התורה ויושבי קרנות שהם עצלים אלא אפי' הפועלים שהם פועלים ועוסקים בתורה יומם ולילה הם נקראים עצלים בערך מה שהיה ראוי להם שיעשו. אח"כ מצאתי לרבינו יונה שפי' כן במ"ש והפועלים עצלים. והנה על עצלות האדם והעורון שלו שאינו רואה שהיום כאן ומחר בקבר ע"ז אמר דהמע"ה כנגד כל ישראל הודיעני ה' קצי וגו' רצה לחלות פני אל שיעשה לו שתים אלו והוא שלפעמים האדם חוטא בעבור שאינו נותן אל לבו מה יהא בסופו רצוני מה עתיד להיות וכמאמר עקביא הסתכל בשלשה דברים ואין אתה בא לידי עבירה דע מאין באת ולאן אתה הולך וכו'. משמע שצריך אדם כדי לזרז עצמו בעבודת יוצרו לזכור מה עתיד להיות אחר מותו ולכך אמר דהמע"ה הודיעני ה' קצי כלומר תן בי ידיעה והסתכלות שאדע מה יהא קצי וגם תן בי התבוננות שאדע מדת ימי מה היא כלומר שאדע שמדת ימי מעט מזער שגם דבר זה יסוד גדול לעבוד את ה' שאולי אדם בחשבו כי עוד היום גדול לשוב בתשובה ולעשות מצות ומע"ט ירשע אמנם אם נותן אל לבו שהבל חייו בודאי ישוב יום אחד לפני מיתתו וז"ש ומדת ימי מה היא כלומר הודיעני מדת ימי שאדע ואתבונן שאין מדת ימי כי אם מעט מזער ובזה אדעה מה חדל אני שאדע ואבין כמה אני פושע במה שאיני עוסק במצות. כי הנה טפחות נתתה ימי רצה כי אני יודע בודאי שטפחות נתתה ימי כלומר מדת ימי הם כשיעור שתי טפחות שהוא דבר מועט וחלדי כאין נגדך רצה שידוע שהעוה"ז נקרא חלד לפי שהוא נמשל כחולדה שכמו שהחולדה כרגע בורחת ממקום למקום ועיניך בה ואיננה כך העולם גלגל הוא שחוזר. וז"ש חלדי כאין נגדך כלומר מה שלפני הוא כחלד שהיא החולדה נגדך הוא יותר פחות שהוא כאין אך כל הבל כל אדם נצב סלה רצה שאני יודע שטפחות נתת ימי אבל כל שאר בני אדם אינם כן אלא הם חושבים כי לעולם לא ימוטו. וז"ש אך כל הבל כל אדם כלומר כל הבל אפי' שיהא הבל ופחות הוא חושב שהוא נצב סלה ולעולם לא ימוט. אך בצלם יתהלך איש רצה להודיע כמה גרעון האדם וכמה קוצר השגת פחיתותו שהאדם בעוה"ז התעיף עיניך בו ואיננו. וז"ש אך בצלם יתהלך איש כלומר הוא הולך למות ועוז פניו לא ישונא שלא חלה ולא כהתה עינו ולא נס לחה ועם היות פחיתותו כל כך עם כל זה אך הבל יהמיון כלומר הם הומים ורודפים אחר ההבל ואחר התאוות גופניות יצבור ולא ידע מי אוספם רצה שהם צבורים ולא ידע אם אחר יאספהו. ודייק באמרו יצבור ולא ידע מי אוספם אל ענין גדול והוא שלפעמים כבר התבואה צבורה בגורן ולא נשאר רק לאסוף אותה הביתה ועם כל זה לא ידע אם יחיה עד שיאסוף אותה או ימות ואיש אחר יאספנה. עוד יתכן אומרו יצבור ולא ידע מי אוספם כלומר הנה בני אדם השוטים חושבים שכחם ועוצם ידם עושה להם החיל הזה ולא ידעו ולא יבינו כי ה' הוא הנותן להם כח וכביכול הוא ית' האוסף לו הממון וזולתי, וז"ש אך הבל יהמיון שהם הומים אחר ההבל וטורחים ולא ידע מי הוא אוספם שהוא האל ית'. ועתה מה קויתי ה' ר"ל אמר דהמע"ה אני מקוה מחיי העוה"ז תוחלתי לך היא כלומר התוחלת ממושכה שלי היא לך לחזות בנועם ה' ולזה אמר בתחלה לשון תקוה ולבסוף אמר לשון תוחלת שידוע שלשון תוחלת היא תקוה נמשכת לזמן רב ולזה אמר תוחלתי הנמשכה לך היא לאור באור פניך לעוה"ב אע"פ שהוא נמשך לעתיד ואין לי הנאה ממנו בעוה"ז ולא קויתי אלא לדברים הנמשכים ואע"פ שעוה"ז תקוה הבאה אלי ויכול להשיגה תיכף:
+**אמר היום קצר** ולא אמר הזמן קצר כדי שלא יחשוב שיש לו זמן לעמוד בעוה"ז ולעסוק בתורה אלא יום אחד בלבד וישוב היום שמא ימות למחר והיום אינו ארוך כתקופת תמוז רק יום קצר. ואמר והמלאכה מרובה בה"א הידיעה כלומר כי לא בערך הזמן קצר ע"כ המלאכה מרובה אבל אם היתה המלאכה נערכת בערך זמן ארוך לא היתה מרובה כי אף שנעריך אותה בערך זמן ארוך היא מעצמה היא מלאכה מרובה. ואמר והפועלים עצלים כלומר לא מיבעיא הבטלים מן התורה ויושבי קרנות שהם עצלים אלא אפי' הפועלים שהם פועלים ועוסקים בתורה יומם ולילה הם נקראים עצלים בערך מה שהיה ראוי להם שיעשו. אח"כ מצאתי לרבינו יונה שפי' כן במ"ש והפועלים עצלים. והנה על עצלות האדם והעורון שלו שאינו רואה שהיום כאן ומחר בקבר ע"ז אמר דהמע"ה כנגד כל ישראל הודיעני ה' קצי וגו' רצה לחלות פני אל שיעשה לו שתים אלו והוא שלפעמים האדם חוטא בעבור שאינו נותן אל לבו מה יהא בסופו רצוני מה עתיד להיות וכמאמר עקביא הסתכל בשלשה דברים ואין אתה בא לידי עבירה דע מאין באת ולאן אתה הולך וכו'. משמע שצריך אדם כדי לזרז עצמו בעבודת יוצרו לזכור מה עתיד להיות אחר מותו ולכך אמר דהמע"ה הודיעני ה' קצי כלומר תן בי ידיעה והסתכלות שאדע מה יהא קצי וגם תן בי התבוננות שאדע מדת ימי מה היא כלומר שאדע שמדת ימי מעט מזער שגם דבר זה יסוד גדול לעבוד את ה' שאולי אדם בחשבו כי עוד היום גדול לשוב בתשובה ולעשות מצות ומע"ט ירשע אמנם אם נותן אל לבו שהבל חייו בודאי ישוב יום אחד לפני מיתתו וז"ש ומדת ימי מה היא כלומר הודיעני מדת ימי שאדע ואתבונן שאין מדת ימי כי אם מעט מזער ובזה אדעה מה חדל אני שאדע ואבין כמה אני פושע במה שאיני עוסק במצות. כי הנה טפחות נתתה ימי רצה כי אני יודע בודאי שטפחות נתתה ימי כלומר מדת ימי הם כשיעור שתי טפחות שהוא דבר מועט וחלדי כאין נגדך רצה שידוע שהעוה"ז נקרא חלד לפי שהוא נמשל כחולדה שכמו שהחולדה כרגע בורחת ממקום למקום ועיניך בה ואיננה כך העולם גלגל הוא שחוזר. וז"ש חלדי כאין נגדך כלומר מה שלפני הוא כחלד שהיא החולדה נגדך הוא יותר פחות שהוא כאין אך כל הבל כל אדם נצב סלה רצה שאני יודע שטפחות נתת ימי אבל כל שאר בני אדם אינם כן אלא הם חושבים כי לעולם לא ימוטו. וז"ש אך כל הבל כל אדם כלומר כל הבל אפי' שיהא הבל ופחות הוא חושב שהוא נצב סלה ולעולם לא ימוט. אך בצלם יתהלך איש רצה להודיע כמה גרעון האדם וכמה קוצר השגת פחיתותו שהאדם בעוה"ז התעיף עיניך בו ואיננו. וז"ש אך בצלם יתהלך איש כלומר הוא הולך למות ועוז פניו לא ישונא שלא חלה ולא כהתה עינו ולא נס לחה ועם היות פחיתותו כל כך עם כל זה אך הבל יהמיון כלומר הם הומים ורודפים אחר ההבל ואחר התאוות גופניות יצבור ולא ידע מי אוספם רצה שהם צבורים ולא ידע אם אחר יאספהו. ודייק באמרו יצבור ולא ידע מי אוספם אל ענין גדול והוא שלפעמים כבר התבואה צבורה בגורן ולא נשאר רק לאסוף אותה הביתה ועם כל זה לא ידע אם יחיה עד שיאסוף אותה או ימות ואיש אחר יאספנה. עוד יתכן אומרו יצבור ולא ידע מי אוספם כלומר הנה בני אדם השוטים חושבים שכחם ועוצם ידם עושה להם החיל הזה ולא ידעו ולא יבינו כי ה' הוא הנותן להם כח וכביכול הוא ית' האוסף לו הממון וזולתי, וז"ש אך הבל יהמיון שהם הומים אחר ההבל וטורחים ולא ידע מי הוא אוספם שהוא האל ית'. ועתה מה קויתי ה' ר"ל אמר דהמע"ה אני מקוה מחיי העוה"ז תוחלתי לך היא כלומר התוחלת ממושכה שלי היא לך לחזות בנועם ה' ולזה אמר בתחלה לשון תקוה ולבסוף אמר לשון תוחלת שידוע שלשון תוחלת היא תקוה נמשכת לזמן רב ולזה אמר תוחלתי הנמשכה לך היא לאור באור פניך לעוה"ב אע"פ שהוא נמשך לעתיד ואין לי הנאה ממנו בעוה"ז ולא קויתי אלא לדברים הנמשכים ואע"פ שעוה"ז תקוה הבאה אלי ויכול להשיגה תיכף:
 
 
 ###### Midrash Shmuel on Avot 2:15:2
@@ -28138,7 +28274,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:2)
 
 
-**אמר והשכר הרבה**להודיענו עוד כי אפי' אותו שהוא פועל ועוסק בתורה נקרא עצל בערך השכר אשר הוא הרבה וע"כ כשהצדיקים שעסקו בתורה יומם ולילה נפטרים מזה העולם ורואים רבוי השכר הניתן להם שם על מה שעשו הם מתעצבים על שלא עשו יותר ויותר.
+**אמר והשכר הרבה** להודיענו עוד כי אפי' אותו שהוא פועל ועוסק בתורה נקרא עצל בערך השכר אשר הוא הרבה וע"כ כשהצדיקים שעסקו בתורה יומם ולילה נפטרים מזה העולם ורואים רבוי השכר הניתן להם שם על מה שעשו הם מתעצבים על שלא עשו יותר ויותר.
 
 
 ###### Midrash Shmuel on Avot 2:15:3
@@ -28146,7 +28282,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:3](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:3)
 
 
-**ואמר ובעל הבית דוחק**הקב"ה שהוא בעל הבית כלומר בעל העולמות כולם דוחק לאדם ומביא לו יסורים כדי שיתעורר וישוב אל אלהיו ויעסוק בתורתו יומם ולילה כי לעולם אין הקב"ה מניח את האדם שיהיה פורק עול שמים מעליו. וכמו ששמעתי על מה שאמר הפסוק אלה עשית שהוא אלה אלהיך ישראל שאמרו במעשה העגל והחרשתי ואתה חשבת כי כמי שאתה עזבתני ופרקת עולי ופנית אחרי אלהים אחרים כי אף אני אעשה כן עמך. ז"ש דמית היות אהיה כמוך ואין הדבר כן כי לא אעזבך לעולם רק בחמה שפוכה אמלוך עליך וע"י יסורין רבים שאביא עליך תשוב בתשובה ע"כ. וז"ש אוכיחך ואערכה לעיניך וכיון שכוונתו ית' ביסורין שמביא על האדם הוא כדי להורות לו דרך התשובה כדי שיתעורר ע"כ אין לבעוט בהם וכמ"ש דהמע"ה ממשפטיך לא סרתי וגו' אמר על היסורין שהיו באים עליו וזהו ממשפטיך שהם היסורין לא סרתי לא קצתי בתוכחותיך ואיני בועט בהם מפני שאתה הורתני כי ביסורין אתה מורה חטאים בדרך. וז"ש כי אתה הורתני הדרך הטוב ביסורין שהבאת עלי ומשום דמדבריו האמורים אפשר דליפוק מנייהו חורבא ע"כ סמך תיכף הוא היה אומר וכו' ואמר דברים אחרים כדי דלא ליפוק חורבא מדבריו הראשונים. דממאי דקאמר שהמלאכה מרובה כי עסק התורה אין לה קץ כי ארוכה מארץ מדה ורחבה מני ים א"כ קשה שיאמר האדם כיון שהמלאכה מרובה ולא אוכל לגמרה כלל איני רוצה להתחיל בה כי מלאכה שלא אוכל לבא עד תכליתה למה לי להתחילה לז"א ר' טרפון לא עליך המלאכה לגמור כלומר אין אתה מחוייב לגמרה אלא למוד ממנה עד המקום שידך מגעת ותו לא שאינו מוטל עליך לגמור את כולה וזה מצינו שדוד המע"ה הוסיף עוד לתרץ על קושיא זאת ואמר לכל תכלה ראיתי קץ וגו'. אמר לכל תאוה שהאדם מתאוה ראיתי קץ שיוכל להשיג עד קצו ולמלאות תאותו ולהיות שלם מאותו דבר ויהיה לפי זה תכלה מלשון כלתה נפשי לשון תאוה. הכל יוכל אדם להשיג חוץ מן התורה שהיא רחבה מאד ואין האדם יכול להשיג את כולה ולבא עד תכלית תכונתה אף אם יחיה אלף שנים פעמים וא"כ זו היא סבה שלא יהיה האדם משתדל ועוסק בתורה כיון שלא ישיגנה אח"כ וא"כ קשיא לי שתי קושיות מה זה היתה לי שאהבתי תורתך ולא עוד אלא שכל היום היא שיחתי ואיני מתבטל ממנה אפי' רגע א' והיה ראוי שלא לרדוף אחריה כיון שיודע אני שאיני יכול להשיגה, והשיב לשתיהן דאעפ"כ אני אוהב אותה מפני שאני רואה כי מאויבי תחכמני מצותיך התורה מחכמת אותי שאדע לבקש המצאה ואופן להתגבר עליהם כענין האבן שזרקתי והרגתי לגלית הפלשתי שהתורה החכימה אותי להתגבר עליו כי לעולם היא לי עמדי הולכת תמיד להיות בעזרתי כנגד שונאי ולכן אני אוהב אותה. והשיב לשניה דמה שכל היום היא שיחתי ואיני מתבטל ממנה אפי' רגע הוא מפני שאני רואה שאני חכם יותר מכל רבותי ומכל מלמדי השכלתי ואני יודע יותר מכולם בעבור מדה שיש בי שאיני מתבטל ממנה כלל ועדותיך לעולם שיחה לי וכיון שנמשך לי תועלת זה ממה שלעולם היא שיחתי שאני יודע יותר מכל מלמדי א"כ אף אם לא אשיג את כולה על התכלית די לי שאני חכמתי בה יותר מכל אדם:
+**ואמר ובעל הבית דוחק** הקב"ה שהוא בעל הבית כלומר בעל העולמות כולם דוחק לאדם ומביא לו יסורים כדי שיתעורר וישוב אל אלהיו ויעסוק בתורתו יומם ולילה כי לעולם אין הקב"ה מניח את האדם שיהיה פורק עול שמים מעליו. וכמו ששמעתי על מה שאמר הפסוק אלה עשית שהוא אלה אלהיך ישראל שאמרו במעשה העגל והחרשתי ואתה חשבת כי כמי שאתה עזבתני ופרקת עולי ופנית אחרי אלהים אחרים כי אף אני אעשה כן עמך. ז"ש דמית היות אהיה כמוך ואין הדבר כן כי לא אעזבך לעולם רק בחמה שפוכה אמלוך עליך וע"י יסורין רבים שאביא עליך תשוב בתשובה ע"כ. וז"ש אוכיחך ואערכה לעיניך וכיון שכוונתו ית' ביסורין שמביא על האדם הוא כדי להורות לו דרך התשובה כדי שיתעורר ע"כ אין לבעוט בהם וכמ"ש דהמע"ה ממשפטיך לא סרתי וגו' אמר על היסורין שהיו באים עליו וזהו ממשפטיך שהם היסורין לא סרתי לא קצתי בתוכחותיך ואיני בועט בהם מפני שאתה הורתני כי ביסורין אתה מורה חטאים בדרך. וז"ש כי אתה הורתני הדרך הטוב ביסורין שהבאת עלי ומשום דמדבריו האמורים אפשר דליפוק מנייהו חורבא ע"כ סמך תיכף הוא היה אומר וכו' ואמר דברים אחרים כדי דלא ליפוק חורבא מדבריו הראשונים. דממאי דקאמר שהמלאכה מרובה כי עסק התורה אין לה קץ כי ארוכה מארץ מדה ורחבה מני ים א"כ קשה שיאמר האדם כיון שהמלאכה מרובה ולא אוכל לגמרה כלל איני רוצה להתחיל בה כי מלאכה שלא אוכל לבא עד תכליתה למה לי להתחילה לז"א ר' טרפון לא עליך המלאכה לגמור כלומר אין אתה מחוייב לגמרה אלא למוד ממנה עד המקום שידך מגעת ותו לא שאינו מוטל עליך לגמור את כולה וזה מצינו שדוד המע"ה הוסיף עוד לתרץ על קושיא זאת ואמר לכל תכלה ראיתי קץ וגו'. אמר לכל תאוה שהאדם מתאוה ראיתי קץ שיוכל להשיג עד קצו ולמלאות תאותו ולהיות שלם מאותו דבר ויהיה לפי זה תכלה מלשון כלתה נפשי לשון תאוה. הכל יוכל אדם להשיג חוץ מן התורה שהיא רחבה מאד ואין האדם יכול להשיג את כולה ולבא עד תכלית תכונתה אף אם יחיה אלף שנים פעמים וא"כ זו היא סבה שלא יהיה האדם משתדל ועוסק בתורה כיון שלא ישיגנה אח"כ וא"כ קשיא לי שתי קושיות מה זה היתה לי שאהבתי תורתך ולא עוד אלא שכל היום היא שיחתי ואיני מתבטל ממנה אפי' רגע א' והיה ראוי שלא לרדוף אחריה כיון שיודע אני שאיני יכול להשיגה, והשיב לשתיהן דאעפ"כ אני אוהב אותה מפני שאני רואה כי מאויבי תחכמני מצותיך התורה מחכמת אותי שאדע לבקש המצאה ואופן להתגבר עליהם כענין האבן שזרקתי והרגתי לגלית הפלשתי שהתורה החכימה אותי להתגבר עליו כי לעולם היא לי עמדי הולכת תמיד להיות בעזרתי כנגד שונאי ולכן אני אוהב אותה. והשיב לשניה דמה שכל היום היא שיחתי ואיני מתבטל ממנה אפי' רגע הוא מפני שאני רואה שאני חכם יותר מכל רבותי ומכל מלמדי השכלתי ואני יודע יותר מכולם בעבור מדה שיש בי שאיני מתבטל ממנה כלל ועדותיך לעולם שיחה לי וכיון שנמשך לי תועלת זה ממה שלעולם היא שיחתי שאני יודע יותר מכל מלמדי א"כ אף אם לא אשיג את כולה על התכלית די לי שאני חכמתי בה יותר מכל אדם:
 
 
 ###### Midrash Shmuel on Avot 2:15:4
@@ -28154,7 +28290,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:4)
 
 
-**ואמר אם למדת תורה הרבה נותנים לך שכר הרבה.**משום דממאי דקאמר לעיל שהשכר הרבה ימשך לאדם להבטל מלימוד התורה כי אמור יאמר האדם אחר שבשביל שעה אחת שאלמוד ביום יתנו לי שכר הרבה די לי ואיני רוצה לעסוק בה יומם ולילה כמו שיקרה למי שמלאכתו להיות נוקב מרגליות כי אחרים שאין להם מלאכה. זו צריכין לטרוח כל היום לבקש מזונותם ומי שנוקב מרגליות בשעה אחת שיעסוק ביום ימצא כל מזונותיו ויותר מהמה ולכן יאמר מה לי להטריח עצמי כל היום די לי שאעסוק במלאכתי שעה אחת ביום ושאר כל היום אשב בטל ואטייל ואתענג כדרכן של מלכים לז"א אם למדת תורה הרבה דווקא אז נותנין לך שכר הרבה אבל אם בטלת מן התורה ולא עסקת בה כל הבא בידך לא לבד יהיה שיתמעט שכרך אלא גם תקבל על עון ביטול התורה עונש מר ממות כיון שהיה בידך יכולת לעסוק בתורה יותר ולא עסקת. ולזה אמר דוד המלך ע"ה ואדברה בעדותיך וגו'. לפי שדרך קצת המלכים הוא להתענג בזה העולם ולהשתעשע בכל תענוגי העוה"ז ולא ללמוד בתורה ואני עושה הפך כל המלכים כי אני לעולם מדבר והוגה בתורה וז"ש ואדברה בעדותיך תמיד אני הוגה בעדותיך וזה הפך כל המלכים וז"ש נגד מלכים ואעפ"כ איני מתבייש מהם לפי שאיני עושה כמותם ומשנה הסדר והדרך שלהם. וזה לפי שידע שאם יתבטל יענש. אמנם אם למדת תורה הרבה אז נותנים לך שכר הרבה ונאמן הוא בעל מלאכתך שישלם לך שכר פעולתך ואם אתה רואה עצמך מעונה ומדוכה בעוה"ז דע שמתן שכרן של צדיקים אינו בעוה"ז כי שכר מצות בהאי עלמא ליכא אלא מתן שכרן של צדיקים לעתיד לבא. וז"ש ודע שמתן שכרן של צדיקים לעתיד לבא:
+**ואמר אם למדת תורה הרבה נותנים לך שכר הרבה.** משום דממאי דקאמר לעיל שהשכר הרבה ימשך לאדם להבטל מלימוד התורה כי אמור יאמר האדם אחר שבשביל שעה אחת שאלמוד ביום יתנו לי שכר הרבה די לי ואיני רוצה לעסוק בה יומם ולילה כמו שיקרה למי שמלאכתו להיות נוקב מרגליות כי אחרים שאין להם מלאכה. זו צריכין לטרוח כל היום לבקש מזונותם ומי שנוקב מרגליות בשעה אחת שיעסוק ביום ימצא כל מזונותיו ויותר מהמה ולכן יאמר מה לי להטריח עצמי כל היום די לי שאעסוק במלאכתי שעה אחת ביום ושאר כל היום אשב בטל ואטייל ואתענג כדרכן של מלכים לז"א אם למדת תורה הרבה דווקא אז נותנין לך שכר הרבה אבל אם בטלת מן התורה ולא עסקת בה כל הבא בידך לא לבד יהיה שיתמעט שכרך אלא גם תקבל על עון ביטול התורה עונש מר ממות כיון שהיה בידך יכולת לעסוק בתורה יותר ולא עסקת. ולזה אמר דוד המלך ע"ה ואדברה בעדותיך וגו'. לפי שדרך קצת המלכים הוא להתענג בזה העולם ולהשתעשע בכל תענוגי העוה"ז ולא ללמוד בתורה ואני עושה הפך כל המלכים כי אני לעולם מדבר והוגה בתורה וז"ש ואדברה בעדותיך תמיד אני הוגה בעדותיך וזה הפך כל המלכים וז"ש נגד מלכים ואעפ"כ איני מתבייש מהם לפי שאיני עושה כמותם ומשנה הסדר והדרך שלהם. וזה לפי שידע שאם יתבטל יענש. אמנם אם למדת תורה הרבה אז נותנים לך שכר הרבה ונאמן הוא בעל מלאכתך שישלם לך שכר פעולתך ואם אתה רואה עצמך מעונה ומדוכה בעוה"ז דע שמתן שכרן של צדיקים אינו בעוה"ז כי שכר מצות בהאי עלמא ליכא אלא מתן שכרן של צדיקים לעתיד לבא. וז"ש ודע שמתן שכרן של צדיקים לעתיד לבא:
 
 
 ###### Midrash Shmuel on Avot 2:15:5
@@ -28178,7 +28314,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:7](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:7)
 
 
-**ואמר והשכר הרבה ובעל הבית דוחק**לפי שעצלות הפועל הבונה בית תמשך לאחד משתי סבות. או מפני שהשכר שנותנין לו הוא מועט ולכן הוא מתעסק בה בעצלות ולא בחשק ובמהירות. או לסבה שנית שאפי' שיהיה שכרה הרבה יתעסק בה בעצלות לפי שאין בעל הבית עומד על הפועלים לדחוק אותם וכמו שאז"ל ישכור פועלים ואל ישב עליהם ועל כן אמר כי בענין עסק מלאכת התורה והמצות הפועלים הם עצלים אע"ג דאיכא תרתי לטיבותא אם בענין השכר אמר והשכר הרבה ואין ערך לשכר הצדיק אפי' בעוה"ז וכ"ש לעוה"ב שכן מצינו ביוסף הצדיק שניתן לו מעלה שלא כדרך טבע כמו שאמר הכתוב ועתה לא אתם שלחתם אותי הנה רוצה לומר למלוך כי אם אלהים, הראיה לזה שלא היתה מעלתי ממדרגה אל מדרגה כדרך העולים לגדולה שאין עולים אלא מעט מעט כי מתחלה שמני אלהים לאב לפרעה גדול מן המלך עצמו ומזה נמשך לי להיות אדון לכל ביתו ואחר כך להיות מושל בכל ארץ מצרים שלא כדרך הטבע שמורה כי מה' היתה לי. ואם בענין היות בעל הבית עומד ודוחק אותם לאמר להם מהרו לבנות את הבית וכלו מעשיכם ג"כ אמר ובעל הבית והוא השם יתברך דוחק אותם ומזהירם בכל שעה ובכל רגע והוא כנוגש עליהם ומזהירם שיעסקו במלאכתו ונוגש אותם הן ביסורים הן בנביאים השכם ושלוח ולא שוה לנו ועם כל זה הפועלים עצלים. והנה בגלות הזה השם יתברך דוחק אותנו ביסורים וכמו שאמר הכתוב אחזו לנו שועלים שועלים קטנים וגו' והכוונה על אותם המענים ומשעבדים אותנו ואמר שועלים שועלים תרי זימני לומר כי הגדולים עם הקטנים כולם כאחד הם מענים אותנו וז"ש אחזו לנו שועלים דהיינו הגדולים וגם שועלים קטנים כולם מחבלים הכרמים שהם בני ישראל כי כולם משעבדים ומענים אותנו והרעה שעושים לנו אינו נמשך להם שום תועלת ממנה שאם היו עושים עמנו רעה לתועלתם ולהנאתם לא כבדה חטאתם מאד אבל כרמינו סמדר דהיינו משל שאין להם תועלת כלל כמו הסמדר שאינו ראוי לשום תועלת כן הם אין להם תועלת כלל ועושים עמנו רעה להרע עמנו לבד:
+**ואמר והשכר הרבה ובעל הבית דוחק** לפי שעצלות הפועל הבונה בית תמשך לאחד משתי סבות. או מפני שהשכר שנותנין לו הוא מועט ולכן הוא מתעסק בה בעצלות ולא בחשק ובמהירות. או לסבה שנית שאפי' שיהיה שכרה הרבה יתעסק בה בעצלות לפי שאין בעל הבית עומד על הפועלים לדחוק אותם וכמו שאז"ל ישכור פועלים ואל ישב עליהם ועל כן אמר כי בענין עסק מלאכת התורה והמצות הפועלים הם עצלים אע"ג דאיכא תרתי לטיבותא אם בענין השכר אמר והשכר הרבה ואין ערך לשכר הצדיק אפי' בעוה"ז וכ"ש לעוה"ב שכן מצינו ביוסף הצדיק שניתן לו מעלה שלא כדרך טבע כמו שאמר הכתוב ועתה לא אתם שלחתם אותי הנה רוצה לומר למלוך כי אם אלהים, הראיה לזה שלא היתה מעלתי ממדרגה אל מדרגה כדרך העולים לגדולה שאין עולים אלא מעט מעט כי מתחלה שמני אלהים לאב לפרעה גדול מן המלך עצמו ומזה נמשך לי להיות אדון לכל ביתו ואחר כך להיות מושל בכל ארץ מצרים שלא כדרך הטבע שמורה כי מה' היתה לי. ואם בענין היות בעל הבית עומד ודוחק אותם לאמר להם מהרו לבנות את הבית וכלו מעשיכם ג"כ אמר ובעל הבית והוא השם יתברך דוחק אותם ומזהירם בכל שעה ובכל רגע והוא כנוגש עליהם ומזהירם שיעסקו במלאכתו ונוגש אותם הן ביסורים הן בנביאים השכם ושלוח ולא שוה לנו ועם כל זה הפועלים עצלים. והנה בגלות הזה השם יתברך דוחק אותנו ביסורים וכמו שאמר הכתוב אחזו לנו שועלים שועלים קטנים וגו' והכוונה על אותם המענים ומשעבדים אותנו ואמר שועלים שועלים תרי זימני לומר כי הגדולים עם הקטנים כולם כאחד הם מענים אותנו וז"ש אחזו לנו שועלים דהיינו הגדולים וגם שועלים קטנים כולם מחבלים הכרמים שהם בני ישראל כי כולם משעבדים ומענים אותנו והרעה שעושים לנו אינו נמשך להם שום תועלת ממנה שאם היו עושים עמנו רעה לתועלתם ולהנאתם לא כבדה חטאתם מאד אבל כרמינו סמדר דהיינו משל שאין להם תועלת כלל כמו הסמדר שאינו ראוי לשום תועלת כן הם אין להם תועלת כלל ועושים עמנו רעה להרע עמנו לבד:
 
 
 ###### Midrash Shmuel on Avot 2:15:8
@@ -28186,7 +28322,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:8](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:8)
 
 
-**הוא היה אומר לא עליך המלאכה לגמור ולא אתה בן חורין ליבטל ממנה.**אמר אלו השתי חלוקות אחת כנגד הטפש ואחת כנגד החכם. כנגד הטפש שהוא יגע הרבה ומוציא קימעא אמר לא עליך המלאכה לגמור ואחד המרבה ואחד הממעיט ובלבד שיכוין לבו לשמים ולכן אל תפרוש מן הלימוד. וכנגד החכם אמר אשר אפשר שיחשוב כי כיון שאין כל המלאכה מוטלת עליו לגמרה כולה והוא כבר טרח ומצא מה שהאדם יוכל להשיג א"כ יחשוב שעתה הוא בן חורין להבטל ממנה כי כבר טרח והשיג יותר מן המוטל עליו על כן אמר לו ולא אתה בן חורין להבטל ממנה ולכן סמך לזה ואמר אם למדת תורה הרבה נותנים לך שכר הרבה כי לא תאמר הרי יגעתי ומצאתי בזמן מועט מה שאחר לא יוכל להשיג בזמן מרובה וכמו שאז"ל על רבי אבין בשעת פטירתו ואתה האיש לא תאמר כן כדי להבטל ממנה שאם למדת תורה הרבה הכל בא לידי חשבון ונותנים לך שכר הרבה, והנה הודיענו הכתוב מעט מזער ממעלת הצדיק ואמר לא יגרע מצדיק עיניו ואת מלכים לכסא וגו' כלומר כל מה שרואים עיניו של הצדיק ומתאוה הקב"ה לא יגרע ממנו. ואת מלכים לכסא הכוונה כי הקב"ה נותן לו מעלה ורוממות כי לא יש הפרש בינו למלך כי אם הכסא וכמו שאמר רק הכסא אגדל וגו' כי לא נשאר לו לעלות כי אם לכסא. או יאמר לכסא ממש כי יש לו כל כך מעלה כי הוא יושב בכסא מלוכה. או יהיה הכוונה שאפי' למקומו יחלקו כבוד וכמו שמצינו בענין הרב שאין התלמידים יכולים לישב במקומו וזה שאומר ואת מלכים כי ניתן לו כל כך מעלה עם המלכים ואפי' לכסא בעצמו יהיה לו מעלה לפי שהוא מקומו. ויושיבם לנצח ויגבהו הכוונה שהקב"ה יתן לצדיק הפך מה שהוא טבע העולם לפי שזה העולם הוא גלגל ובהכרח מי שעלה ירד שהגלגל בהכרח אחר העליה יורד ולצדיק לא יהיה כן אלא יהיה לו מעלה ורוממות ובתמידות וזהו שאמר ויושיבם לנצח ויגבהו. או תהיה הכוונה באופן אחר ויובן מה שנכנס בלשון יחיד לא יגרע מצדיק ויצא בלשון רבים כמו שאמר ויגבהו כי הקב"ה נותן למלכים אשר נתנו מעלה לצדיק נותן להם מעלה ורוממות וז"ש ויושיבם לנצח ויגבהו הכוונה למלכים ואם בעוה"ז כך בעוה"ב על אחת כמה וכמה:
+**הוא היה אומר לא עליך המלאכה לגמור ולא אתה בן חורין ליבטל ממנה.** אמר אלו השתי חלוקות אחת כנגד הטפש ואחת כנגד החכם. כנגד הטפש שהוא יגע הרבה ומוציא קימעא אמר לא עליך המלאכה לגמור ואחד המרבה ואחד הממעיט ובלבד שיכוין לבו לשמים ולכן אל תפרוש מן הלימוד. וכנגד החכם אמר אשר אפשר שיחשוב כי כיון שאין כל המלאכה מוטלת עליו לגמרה כולה והוא כבר טרח ומצא מה שהאדם יוכל להשיג א"כ יחשוב שעתה הוא בן חורין להבטל ממנה כי כבר טרח והשיג יותר מן המוטל עליו על כן אמר לו ולא אתה בן חורין להבטל ממנה ולכן סמך לזה ואמר אם למדת תורה הרבה נותנים לך שכר הרבה כי לא תאמר הרי יגעתי ומצאתי בזמן מועט מה שאחר לא יוכל להשיג בזמן מרובה וכמו שאז"ל על רבי אבין בשעת פטירתו ואתה האיש לא תאמר כן כדי להבטל ממנה שאם למדת תורה הרבה הכל בא לידי חשבון ונותנים לך שכר הרבה, והנה הודיענו הכתוב מעט מזער ממעלת הצדיק ואמר לא יגרע מצדיק עיניו ואת מלכים לכסא וגו' כלומר כל מה שרואים עיניו של הצדיק ומתאוה הקב"ה לא יגרע ממנו. ואת מלכים לכסא הכוונה כי הקב"ה נותן לו מעלה ורוממות כי לא יש הפרש בינו למלך כי אם הכסא וכמו שאמר רק הכסא אגדל וגו' כי לא נשאר לו לעלות כי אם לכסא. או יאמר לכסא ממש כי יש לו כל כך מעלה כי הוא יושב בכסא מלוכה. או יהיה הכוונה שאפי' למקומו יחלקו כבוד וכמו שמצינו בענין הרב שאין התלמידים יכולים לישב במקומו וזה שאומר ואת מלכים כי ניתן לו כל כך מעלה עם המלכים ואפי' לכסא בעצמו יהיה לו מעלה לפי שהוא מקומו. ויושיבם לנצח ויגבהו הכוונה שהקב"ה יתן לצדיק הפך מה שהוא טבע העולם לפי שזה העולם הוא גלגל ובהכרח מי שעלה ירד שהגלגל בהכרח אחר העליה יורד ולצדיק לא יהיה כן אלא יהיה לו מעלה ורוממות ובתמידות וזהו שאמר ויושיבם לנצח ויגבהו. או תהיה הכוונה באופן אחר ויובן מה שנכנס בלשון יחיד לא יגרע מצדיק ויצא בלשון רבים כמו שאמר ויגבהו כי הקב"ה נותן למלכים אשר נתנו מעלה לצדיק נותן להם מעלה ורוממות וז"ש ויושיבם לנצח ויגבהו הכוונה למלכים ואם בעוה"ז כך בעוה"ב על אחת כמה וכמה:
 
 
 ###### Midrash Shmuel on Avot 2:15:9
@@ -28194,7 +28330,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:9](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:9)
 
 
-**ואמר נותנין לך שכר הרבה**לשון נתינה ולא אמר משלמים לך שכר הרבה להשמיענו כי מלבד תשלום שכר פעולתו אשר נאמן הוא בעל מלאכתו לשלם לו שכר פעולתו עם כל זה שכר הרבה אחר ניתן לו במתנה מאת מלך מלכי המלכים וז"ש נותנים לך שכר הרבה כלומר בדרך מתנה נותנים לך ולא בדרך תשלום ולא מפני זה ינכו לך מתשלום שכרך אפי' כל שהוא כי נאמן הוא בעל מלאכתך שישלם לך שכר פעולתך. ועל כן סמך ואמר ונאמן וכו' ולא אמר שיתן לך כמו שאמר נותנים לך לכוין אל מה שאמרנו באופן שהשכר יהיה לו כפלים על דרך מה שאמר הכתוב כי לקחה מיד ה' כפלים בכל חטאתיה וראוי לשאול השופט כל הארץ לא יעשה משפט ולמה לקחה בכפלים, ושמעתי בשם המגיד של מהר"ר יוסף קארו זצ"ל, כי חטאתיה הוא מלשון אני ובני שלמה חטאים והוא לשון חסרון. והכוונה כי לעתיד לבא יתן הקב"ה לישראל כל כך מהטוב כפלים מהחסרונות שחסר להם ע"י הצרות וזהו בכל חטאתיה וכמו שמצינו באיוב וה' שב את שבות איוב וגו' ויוסף ה' את כל אשר לאיוב למשנה ואמר ודע מתן שכרן של צדיקים לעתיד לבא כי יש גרסאות שגורסין מתן בלא שי"ן ולא גרסו שמתן שכרן ולפי גירסא זו אפשר שבא לתרץ שאין דבריו סותרים למאמר אנטיגנוס שאמר אל תהיו כעבדים וכו' כי לא יעבוד על מנת לקבל פרס והוא אמר שיעבוד את השם יתברך כי הוא נאמן לשלם שכרו על כן אמר ודע מתן שכרן של צדיקים לעתיד לבא כלומר מה שאני אומר לך ונאמן הוא בעל מלאכתך וכו' אין הכוונה כדי שתעבוד על מנת לקבל פרס רק כוונתי היא זאת שתדעהו דרך ידיעה מתן שכרן של צדיקים לעתיד לבא ושיש שכר לעתיד לבא וזהו מלת ודע דקאמר כלומר שידעהו לבד, וכמו שפי' רבינו יונה ז"ל למעלה במשנת רבי אלעזר אומר הוי שקוד ללמוד תורה וכו' כתב כי מה שאמר רבי אלעזר ונאמן הוא בעל מלאכתך שישלם לך שכר פעולתך דלא פליג על מאמר אל תהיו כעבדים כי צריך לאדם להאמין שהוא יתברך נאמן לשלם שכר טוב ליראיו בחסדו ולא בחיוב אף שלא היה ראוי לשלם כי כבר אנו מחוייבים לו שאנחנו עבדיו עכ"ל:
+**ואמר נותנין לך שכר הרבה** לשון נתינה ולא אמר משלמים לך שכר הרבה להשמיענו כי מלבד תשלום שכר פעולתו אשר נאמן הוא בעל מלאכתו לשלם לו שכר פעולתו עם כל זה שכר הרבה אחר ניתן לו במתנה מאת מלך מלכי המלכים וז"ש נותנים לך שכר הרבה כלומר בדרך מתנה נותנים לך ולא בדרך תשלום ולא מפני זה ינכו לך מתשלום שכרך אפי' כל שהוא כי נאמן הוא בעל מלאכתך שישלם לך שכר פעולתך. ועל כן סמך ואמר ונאמן וכו' ולא אמר שיתן לך כמו שאמר נותנים לך לכוין אל מה שאמרנו באופן שהשכר יהיה לו כפלים על דרך מה שאמר הכתוב כי לקחה מיד ה' כפלים בכל חטאתיה וראוי לשאול השופט כל הארץ לא יעשה משפט ולמה לקחה בכפלים, ושמעתי בשם המגיד של מהר"ר יוסף קארו זצ"ל, כי חטאתיה הוא מלשון אני ובני שלמה חטאים והוא לשון חסרון. והכוונה כי לעתיד לבא יתן הקב"ה לישראל כל כך מהטוב כפלים מהחסרונות שחסר להם ע"י הצרות וזהו בכל חטאתיה וכמו שמצינו באיוב וה' שב את שבות איוב וגו' ויוסף ה' את כל אשר לאיוב למשנה ואמר ודע מתן שכרן של צדיקים לעתיד לבא כי יש גרסאות שגורסין מתן בלא שי"ן ולא גרסו שמתן שכרן ולפי גירסא זו אפשר שבא לתרץ שאין דבריו סותרים למאמר אנטיגנוס שאמר אל תהיו כעבדים וכו' כי לא יעבוד על מנת לקבל פרס והוא אמר שיעבוד את השם יתברך כי הוא נאמן לשלם שכרו על כן אמר ודע מתן שכרן של צדיקים לעתיד לבא כלומר מה שאני אומר לך ונאמן הוא בעל מלאכתך וכו' אין הכוונה כדי שתעבוד על מנת לקבל פרס רק כוונתי היא זאת שתדעהו דרך ידיעה מתן שכרן של צדיקים לעתיד לבא ושיש שכר לעתיד לבא וזהו מלת ודע דקאמר כלומר שידעהו לבד, וכמו שפי' רבינו יונה ז"ל למעלה במשנת רבי אלעזר אומר הוי שקוד ללמוד תורה וכו' כתב כי מה שאמר רבי אלעזר ונאמן הוא בעל מלאכתך שישלם לך שכר פעולתך דלא פליג על מאמר אל תהיו כעבדים כי צריך לאדם להאמין שהוא יתברך נאמן לשלם שכר טוב ליראיו בחסדו ולא בחיוב אף שלא היה ראוי לשלם כי כבר אנו מחוייבים לו שאנחנו עבדיו עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 2:15:10
@@ -28226,7 +28362,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:13](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:13)
 
 
-**הוא היה אומר לא עליך המלאכה לגמור.**כענין בא ליטהר מסייעין אותו אין אתה מחוייב אלא להתחיל במצות לבד וה' יגמור בעדך כמ"ש הכתוב ה' יגמור בעדי וכן אמר דהמע"ה גול על ה' דרכך כלומר אתה תתחיל לבד לגלגל ובטח עליו והוא יעשה את השאר ויגמור אותה. ולא אתה בן חורין ליבטל ממנה כלומר שאין אתה כפועל אשר הוא בן חורין שאם רוצה לומר איני עושה ואיני נוטל הרשות בידו אין הדבר כן אלא אתה כעבד ואינו רשאי לומר איני עושה ואיני נוטל שכר שהוא כעבד ואם לא יעשה מוליכין אותו לגיהנם על דרך שאז"ל ואיני יודע באיזה דרך מוליכין אותי וכן אמר דהמע"ה חשבתי דרכי ואשיבה רגלי וגו', הכוונה לפי שיש לפני האדם שני דרכים גיהנם או ג"ע ועל כן אמר חשבתי דרכי כלומר אני חושב באלו הב' דרכים שאיני יודע באיזה מוליכין אותי וזה גורם לי להשיב רגלי אל עדותיך:
+**הוא היה אומר לא עליך המלאכה לגמור.** כענין בא ליטהר מסייעין אותו אין אתה מחוייב אלא להתחיל במצות לבד וה' יגמור בעדך כמ"ש הכתוב ה' יגמור בעדי וכן אמר דהמע"ה גול על ה' דרכך כלומר אתה תתחיל לבד לגלגל ובטח עליו והוא יעשה את השאר ויגמור אותה. ולא אתה בן חורין ליבטל ממנה כלומר שאין אתה כפועל אשר הוא בן חורין שאם רוצה לומר איני עושה ואיני נוטל הרשות בידו אין הדבר כן אלא אתה כעבד ואינו רשאי לומר איני עושה ואיני נוטל שכר שהוא כעבד ואם לא יעשה מוליכין אותו לגיהנם על דרך שאז"ל ואיני יודע באיזה דרך מוליכין אותי וכן אמר דהמע"ה חשבתי דרכי ואשיבה רגלי וגו', הכוונה לפי שיש לפני האדם שני דרכים גיהנם או ג"ע ועל כן אמר חשבתי דרכי כלומר אני חושב באלו הב' דרכים שאיני יודע באיזה מוליכין אותי וזה גורם לי להשיב רגלי אל עדותיך:
 
 
 ###### Midrash Shmuel on Avot 2:15:14
@@ -28234,7 +28370,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:14](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:14)
 
 
-**ואמר אם למדת תורה הרבה נותנין לך שכר הרבה**לפי שממאי דקאמר ולא אתה בן חורין ליבטל ממנה משמע שהוא כעבד והעבד ידוע הוא שאין לו שכר על מלאכתו כי אינו מקוה שכר רק השכיר וכמו שאמה"כ כעבד ישאף צל וכשכיר יקוה פעלו לכן סמך מאמר אם למדת תורה הרבה נותנין לך שכר הרבה כלומר אף אם דמיתיך לעבד לא לענין נתינת השכר:
+**ואמר אם למדת תורה הרבה נותנין לך שכר הרבה** לפי שממאי דקאמר ולא אתה בן חורין ליבטל ממנה משמע שהוא כעבד והעבד ידוע הוא שאין לו שכר על מלאכתו כי אינו מקוה שכר רק השכיר וכמו שאמה"כ כעבד ישאף צל וכשכיר יקוה פעלו לכן סמך מאמר אם למדת תורה הרבה נותנין לך שכר הרבה כלומר אף אם דמיתיך לעבד לא לענין נתינת השכר:
 
 
 ###### Midrash Shmuel on Avot 2:15:15
@@ -28242,7 +28378,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:15](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/2:15:15)
 
 
-**ואמר ונאמן הוא בעל מלאכתך שישלם לך שכר פעולתך**לפי שבתחלה אמר לא עליך המלאכה לגמור כי אינך עושה רק ההתחלה והשי"ת יגמור בעדך א"כ נפקא מינה שגם בשכר המצוה ינכה השי"ת גמר המצוה כי הוא מעשיו יתב' כי הוא גמרה ולא ישלם לאדם רק ההתחלה לבדה על כן אמר שאין הדבר כן אלא ונאמן הוא בעל מלאכתך כלומר אע"פ שהוא יתברך בעל המלאכה כי הוא גמרה והעיקר הוא על שם גומרה עם כל זה הוא יתברך ישלם לך שכר פעולתך שפעלת אותה מבלי סיוע כלל. ועל דרך זה אמר דהמע"ה צופה רשע לצדיק וגו' ה' לא יעזבנו ביד היצה"ר רק מסייע אותו מסור מרע ובעשה טוב ועם כל זה לא ירשיענו לצדיק כששופט אותו לנכות משכרו שיעור מה שהוא יתב' מסייע בדבר רק נאמן הוא לשלם לו שכרו משלם. ואמר ודע מתן שכרן של צדיקים לעתיד לבא כלומר אע"פ שאמרתי שישלם לך שכר פעולתך בעולם הנשמות אעפ"כ דע לך עיקר השכר של כל הצדיקים כולם אפי' אותם שכבר מתו עיקר מתן שכרן הוא לעתיד לבא אחר התחיה:
+**ואמר ונאמן הוא בעל מלאכתך שישלם לך שכר פעולתך** לפי שבתחלה אמר לא עליך המלאכה לגמור כי אינך עושה רק ההתחלה והשי"ת יגמור בעדך א"כ נפקא מינה שגם בשכר המצוה ינכה השי"ת גמר המצוה כי הוא מעשיו יתב' כי הוא גמרה ולא ישלם לאדם רק ההתחלה לבדה על כן אמר שאין הדבר כן אלא ונאמן הוא בעל מלאכתך כלומר אע"פ שהוא יתברך בעל המלאכה כי הוא גמרה והעיקר הוא על שם גומרה עם כל זה הוא יתברך ישלם לך שכר פעולתך שפעלת אותה מבלי סיוע כלל. ועל דרך זה אמר דהמע"ה צופה רשע לצדיק וגו' ה' לא יעזבנו ביד היצה"ר רק מסייע אותו מסור מרע ובעשה טוב ועם כל זה לא ירשיענו לצדיק כששופט אותו לנכות משכרו שיעור מה שהוא יתב' מסייע בדבר רק נאמן הוא לשלם לו שכרו משלם. ואמר ודע מתן שכרן של צדיקים לעתיד לבא כלומר אע"פ שאמרתי שישלם לך שכר פעולתך בעולם הנשמות אעפ"כ דע לך עיקר השכר של כל הצדיקים כולם אפי' אותם שכבר מתו עיקר מתן שכרן הוא לעתיד לבא אחר התחיה:
 
 
 ###### Midrash Shmuel on Avot 2:15:16
@@ -28280,7 +28416,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:1:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:1:1)
 
 
-**עקביא בן מהללאל אומר וכו'.**העיד ר' יהודה אין עזרה ננעלת על כל אדם מישראל בחכמה וביראת חטא כעקביא בן מהללאל:
+**עקביא בן מהללאל אומר וכו'.** העיד ר' יהודה אין עזרה ננעלת על כל אדם מישראל בחכמה וביראת חטא כעקביא בן מהללאל:
 
 
 ###### Midrash Shmuel on Avot 3:1:2
@@ -28296,7 +28432,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:1:3](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:1:3)
 
 
-**ואמר ואין אתה בא לידי עבירה**ולא אמר ולא תבא עבירה לידך וכמו שדקדקו המפרשים. העניו הוא לאשמועינן רבותא כי יותר רבותא הוא לאדם שאף ע"פ שתבא עבירה לידו שיסיר הוא ממנה ממה שלא יחטא לסיבה שלא נזדמנה עבירה לידו וכן אמרו ז"ל כי הבעל תשובה אמיתי הוא שבאה דבר עבירה לידו וניצול הימנה באותו פרק באותה אשה וכו' ולזה אמר הסתכל בשלשה דברים וכו' ולא די שיועיל ההסתכלות שאם לא תבא עבירה לידך שבודאי שלא תלך ותבקשנה אלא אפילו כשתזדמן העבירה לנגד עיניך תעצום עיניך מראות ברע ותתרחק ממנה ואפי' שהיא באה לידך אתה לא תבא לידה וז"ש ואין אתה בא לידי עבירה. ועל דרך זה אמר דוד המלך ע"ה העבר עיני מראות שוא ולא אמר העבר שוא מעיני כי היה מתפלל על השלמות היותר אמיתי והוא זה כי אפילו שיזדמן השוא לנגד עיניו יכבוש את יצרו לעצום עיניו מראות בשוא אשר לפניו ולעבור עיניו ממנו:
+**ואמר ואין אתה בא לידי עבירה** ולא אמר ולא תבא עבירה לידך וכמו שדקדקו המפרשים. העניו הוא לאשמועינן רבותא כי יותר רבותא הוא לאדם שאף ע"פ שתבא עבירה לידו שיסיר הוא ממנה ממה שלא יחטא לסיבה שלא נזדמנה עבירה לידו וכן אמרו ז"ל כי הבעל תשובה אמיתי הוא שבאה דבר עבירה לידו וניצול הימנה באותו פרק באותה אשה וכו' ולזה אמר הסתכל בשלשה דברים וכו' ולא די שיועיל ההסתכלות שאם לא תבא עבירה לידך שבודאי שלא תלך ותבקשנה אלא אפילו כשתזדמן העבירה לנגד עיניך תעצום עיניך מראות ברע ותתרחק ממנה ואפי' שהיא באה לידך אתה לא תבא לידה וז"ש ואין אתה בא לידי עבירה. ועל דרך זה אמר דוד המלך ע"ה העבר עיני מראות שוא ולא אמר העבר שוא מעיני כי היה מתפלל על השלמות היותר אמיתי והוא זה כי אפילו שיזדמן השוא לנגד עיניו יכבוש את יצרו לעצום עיניו מראות בשוא אשר לפניו ולעבור עיניו ממנו:
 
 
 ###### Midrash Shmuel on Avot 3:1:4
@@ -28304,7 +28440,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:1:4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:1:4)
 
 
-**ואמר עוד דע מאין באת**מלת דע היא מיותרת לגמרי כי היה די במה שאמר הסתכל וכל הג' חלוקות הם שוים למלת הסתכל שאמר למעלה ולמה חזר לומר מלת דע ואפשר שלפי שביאתו מטפה סרוחה והיותו הולך למקום עפר רמה ותולעה הם דברים שרואה אותו האדם בעיניו אמנם היותו עתיד ליתן דין וחשבון אין זה דבר שרואה אותו האדם בעיניו רק יאמין בזה מדרך ידיעה ולכן אמר מלת הסתכל ומלת דע לפי שהג' דברים הם שני סוגים להאמין בהם אחד דרך ראיה ואחד דרך ידיעה. ואמר מאין באת ולאן אתה הולך כי היה לו לומר מאין באת ולאין אתה הולך שניהם ביו"ד או יאמר שניהם בלא יו"ד מאן באת ולאן אתה הולך אמנם הכונה בהיות הקב"ה שורה בין איש לאשתו ומונה כל טפה וטפה ורביעה ורביעה וכמ"ש ז"ל בפסוק ומספר את רובע ישראל ולכן כיון שהקב"ה משרה שכינתו שם על כן אמר מאין ביו"ד אשר היא אות ראשונה משם הוי"ה. ובענין זה מתיישב אצלי מש"ה אשתך כגפן פוריה וגו' ראוי לדקדק שינוי הנקוד ששינה כאן שבכל התורה כלה נקוד אשתך בחיר"ק תחת האל"ף והכא בסגו"ל ועוד במלת פוריה היו"ד היא יתירה והוה סגי דלכתוב כגפן פורה בלא יו"ד כמו שרש פורה ראש ולענה ואפשר לומר שרצה בניקוד הסגו"ל שהם שלש נקודות לרמוז על ג' שותפים שיש באדם אביו ואמו והקב"ה. והכונה כי הירא את ה' בכל הזווגין שלו יהוה שם שיתוף הקב"ה כי הרשעים אין שם שיתוף הקב"ה אלא הם לבדם בכוונתם הרעה להנאתם וגם לכך כתב יו"ד יתירה לרמוז על שם י"ה שהוא השם המעיד על כשרות הזרע כענין שנא' גבי החנוכי הפלואי שבטי יה עדות לישראל וזו היא היו"ד שיש באיש והה"א שיש באשה וכשאין ביניהם שם זה נשארו אש אש ובערו שניהם יחדו ואין מכבה ולכן אמר פוריה ביו"ד יתירה לרמוז על השם הזה שנתון בינו לבין אשתו וגם אין היא מלה חשובה על דרך והחכמה מאין תמצא וכמובא בספר הזוהר גבי היש ה' בקרבנו אם אין. אמנם למה שהולך למקום עפר רמה ותולעה מקים חושך וצלמות הסיר את היו"ד מבינתים מרוב פחיתות וגריעות המקום אשר הוא הולך שמה ועוד כי בהכנס הנשמה בטפת הזרע היא נכנסת טהורה זכה וברה לא כן במותו לרוב הפעמים כי אינו נותנה כמו שנתנוה לו בטהרה על כן אמר בהריון מאין ובמיתה לאן חסר יו"ד:
+**ואמר עוד דע מאין באת** מלת דע היא מיותרת לגמרי כי היה די במה שאמר הסתכל וכל הג' חלוקות הם שוים למלת הסתכל שאמר למעלה ולמה חזר לומר מלת דע ואפשר שלפי שביאתו מטפה סרוחה והיותו הולך למקום עפר רמה ותולעה הם דברים שרואה אותו האדם בעיניו אמנם היותו עתיד ליתן דין וחשבון אין זה דבר שרואה אותו האדם בעיניו רק יאמין בזה מדרך ידיעה ולכן אמר מלת הסתכל ומלת דע לפי שהג' דברים הם שני סוגים להאמין בהם אחד דרך ראיה ואחד דרך ידיעה. ואמר מאין באת ולאן אתה הולך כי היה לו לומר מאין באת ולאין אתה הולך שניהם ביו"ד או יאמר שניהם בלא יו"ד מאן באת ולאן אתה הולך אמנם הכונה בהיות הקב"ה שורה בין איש לאשתו ומונה כל טפה וטפה ורביעה ורביעה וכמ"ש ז"ל בפסוק ומספר את רובע ישראל ולכן כיון שהקב"ה משרה שכינתו שם על כן אמר מאין ביו"ד אשר היא אות ראשונה משם הוי"ה. ובענין זה מתיישב אצלי מש"ה אשתך כגפן פוריה וגו' ראוי לדקדק שינוי הנקוד ששינה כאן שבכל התורה כלה נקוד אשתך בחיר"ק תחת האל"ף והכא בסגו"ל ועוד במלת פוריה היו"ד היא יתירה והוה סגי דלכתוב כגפן פורה בלא יו"ד כמו שרש פורה ראש ולענה ואפשר לומר שרצה בניקוד הסגו"ל שהם שלש נקודות לרמוז על ג' שותפים שיש באדם אביו ואמו והקב"ה. והכונה כי הירא את ה' בכל הזווגין שלו יהוה שם שיתוף הקב"ה כי הרשעים אין שם שיתוף הקב"ה אלא הם לבדם בכוונתם הרעה להנאתם וגם לכך כתב יו"ד יתירה לרמוז על שם י"ה שהוא השם המעיד על כשרות הזרע כענין שנא' גבי החנוכי הפלואי שבטי יה עדות לישראל וזו היא היו"ד שיש באיש והה"א שיש באשה וכשאין ביניהם שם זה נשארו אש אש ובערו שניהם יחדו ואין מכבה ולכן אמר פוריה ביו"ד יתירה לרמוז על השם הזה שנתון בינו לבין אשתו וגם אין היא מלה חשובה על דרך והחכמה מאין תמצא וכמובא בספר הזוהר גבי היש ה' בקרבנו אם אין. אמנם למה שהולך למקום עפר רמה ותולעה מקים חושך וצלמות הסיר את היו"ד מבינתים מרוב פחיתות וגריעות המקום אשר הוא הולך שמה ועוד כי בהכנס הנשמה בטפת הזרע היא נכנסת טהורה זכה וברה לא כן במותו לרוב הפעמים כי אינו נותנה כמו שנתנוה לו בטהרה על כן אמר בהריון מאין ובמיתה לאן חסר יו"ד:
 
 
 ###### Midrash Shmuel on Avot 3:1:5
@@ -28328,7 +28464,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:1:7](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:1:7)
 
 
-**ומ"ש ואין אתה בא לידי עבירה**כי היה לו לומר ואין אתה בא לכלל עבירה למה תפס לשון לידי. הכונה שמעתי בו כי ידוע ששכר עבירה עבירה ומהעבירה עצמה נברא ומתהוה מלאך אחד כדי להתנקם מן האדם וכענין ומעט בעיני כי אשחית ואנכי בראתי משחית כי שכר עבירה עבירה ועל כן אמר הסתכל בשלשה דברים ואין אתה בא לידי עבירה כלומר אין אתה נופל בידה כדי שתתנקם ממך. ואפשר עוד שבא להשמיענו חידוש אחר כי הידים של העבירה הם הדברים הקלים שאדם דש בעקביו כמו הידים של הכלים כי הם יד לכלי לינטל הכלי על ידו כן הדברים הקלים שאדם דש בעקביו הם ידים לינטל העבירה ומהם נמשך העון שהוא החמור כי מן הקל בא אל החמור ועל כן אמר אם תסתכל באלו הג' דברים לא מיבעיא שלא תבא לכלל עבירה ממש אלא אפילו לידי עבירה שהם הדברים הקלים שהם ידים לעבירה אפילו לזה לא תבא. ועל דברים כאלו הזהיר ישעיה הנביא עליו השלום ואמר הוי מושכי העון בחבלי השוא כי עבירה גוררת עבירה ובחבלי השוא שהוא השוגג היותר נקל שבעולם שיעשה האדם בזה ממשיך עליו עון שהוא מזיד ואם חטא חטא ממש שהוא יותר חמור מחבלי השוא זה גורם לו עבירה גדולה כעבות העגלה וז"ש וכעבות העגלה שהיא עבירה גדולה גורם לו לעשותה אם עשה תחלה חטאה שהוא שוגג:
+**ומ"ש ואין אתה בא לידי עבירה** כי היה לו לומר ואין אתה בא לכלל עבירה למה תפס לשון לידי. הכונה שמעתי בו כי ידוע ששכר עבירה עבירה ומהעבירה עצמה נברא ומתהוה מלאך אחד כדי להתנקם מן האדם וכענין ומעט בעיני כי אשחית ואנכי בראתי משחית כי שכר עבירה עבירה ועל כן אמר הסתכל בשלשה דברים ואין אתה בא לידי עבירה כלומר אין אתה נופל בידה כדי שתתנקם ממך. ואפשר עוד שבא להשמיענו חידוש אחר כי הידים של העבירה הם הדברים הקלים שאדם דש בעקביו כמו הידים של הכלים כי הם יד לכלי לינטל הכלי על ידו כן הדברים הקלים שאדם דש בעקביו הם ידים לינטל העבירה ומהם נמשך העון שהוא החמור כי מן הקל בא אל החמור ועל כן אמר אם תסתכל באלו הג' דברים לא מיבעיא שלא תבא לכלל עבירה ממש אלא אפילו לידי עבירה שהם הדברים הקלים שהם ידים לעבירה אפילו לזה לא תבא. ועל דברים כאלו הזהיר ישעיה הנביא עליו השלום ואמר הוי מושכי העון בחבלי השוא כי עבירה גוררת עבירה ובחבלי השוא שהוא השוגג היותר נקל שבעולם שיעשה האדם בזה ממשיך עליו עון שהוא מזיד ואם חטא חטא ממש שהוא יותר חמור מחבלי השוא זה גורם לו עבירה גדולה כעבות העגלה וז"ש וכעבות העגלה שהיא עבירה גדולה גורם לו לעשותה אם עשה תחלה חטאה שהוא שוגג:
 
 
 ###### Midrash Shmuel on Avot 3:1:8
@@ -28387,7 +28523,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:2:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:2:1)
 
 
-**אומרו סגן הכהנים**כתבו המפרשים שהוא מלשון הפחות והסגנים ועל שהיה שני לכ"ג שבזמן שיארע פסול בכ"ג הוא נכנס תחתיו ע"כ נקרא סגן הכהנים. וכתב הריטב"א הוי מתפלל בשלומה של מדת המלכות של מעלה לפי שעל פיה אנו חיים ובכל צרותינו לה צר ועמנו היא בצרה ובסבת עונותינו שמוה נוטרה את הכרמים ואפילו שהיא חוץ מביתה אלמלא שהיא שומרת אותנו לא היה נשאר משונאיהם של ישראל שריד ופליט ובהתפלל האדם בעבור שלומה יהיה שלום לנו ולכן אמר בשלומה של מלכות, עכ"ל:
+**אומרו סגן הכהנים** כתבו המפרשים שהוא מלשון הפחות והסגנים ועל שהיה שני לכ"ג שבזמן שיארע פסול בכ"ג הוא נכנס תחתיו ע"כ נקרא סגן הכהנים. וכתב הריטב"א הוי מתפלל בשלומה של מדת המלכות של מעלה לפי שעל פיה אנו חיים ובכל צרותינו לה צר ועמנו היא בצרה ובסבת עונותינו שמוה נוטרה את הכרמים ואפילו שהיא חוץ מביתה אלמלא שהיא שומרת אותנו לא היה נשאר משונאיהם של ישראל שריד ופליט ובהתפלל האדם בעבור שלומה יהיה שלום לנו ולכן אמר בשלומה של מלכות, עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 3:2:2
@@ -28467,7 +28603,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:2:11](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:2:11)
 
 
-**צריך**להבין אמאי לא קאמר שנים שיושבין ואין עוסקים בתורה כמו שיצא ואמר מנין שאפי' אחד שיושב ועוסק בתורה ואז היה משוה השתי חלוקות בלשון אחד לא' ולב' בשוה. ועוד יש להבין איך קאמר דהוא מושב לצים והרי ליצנות לא שייך אלא בדיבור רע לא בשתיקה ואיך יתכן שעל השתיקה יקרא לץ, ועוד איך מביא ראיה מן הפסוק כי שם פירוש הפסוק שבמושב לצים ממש הליצנים בפיהם לא ישב עמהם להתלוצץ. עוד כי שם מדבר באיש אחד ומשבח אותו שלא ישב ובמושב לצים ואדרבה נראה שהיה לו לומר הדרשה באיש אחד שאינו עוסק בתורה שהוא לץ שנא' ובמושב לצים לא ישב וגם להבין זה השכר הניתן לב' שיושבין ועוסקים בתורה ששכינה שרויה ביניהם מ"ש שלא הזכיר שכר אחר אלא זה, ועוד יש להבין בפסוק שמביא לראיה אמאי נקט לשון נדברו שהוא מן הנפעל והוא היותו נדבר מאחר והאמת הכי הול"ל אז דברו יראי ה' איש את רעהו שכל אחד דבר עם חבירו. וגם למה כפל ויקשב וישמע כי היינו הקשבה היינו שמיעה. ועוד למה הביא סוף הפסוק ויכתב ספר זכרון לפניו וגו'. כי כבר ממה שאמר ויקשב ה' וישמע משמע ששכינה שרויה ביניהם. ועוד דנכנס ביראי ה' ויצא ביראי ה' ובחושבי שמו, ועוד צריך להבין במ"ש אין לי אלא שנים מנין שאפילו אחד שיושב ועוסק בתורה וכו' שהבנת מ"ש אין לי אלא שנים וכו' נראה שהדרשה בעצמה אשר דרש בשנים רוצה למצוא אותה באחד שג"כ שכינה שרויה עמו ובסוף דבריו אינו דורש זאת הדרשה רק אמר מנין שהקב"ה קובע לו שכר וכו' וכיון שהוא אינו מוצא הדרשה של השנים בא' לא היה לו ליכנס בלשון זה דאין לי אלא שנים רק היה לו להתחיל ולומר ומנין שאפי' אחד שיושב ועוסק בתורה שהקב"ה קובע לו שכר וכו'. ועוד יש להבין אמאי קאמר קובע לו שכר ולא אמר נותן לו שכר ואם הכוונה הוא להשמיענו על הקביעות והתמדת השכר זה אינו נזכר בפסוק כלל, וגם לכאורה לא נזכר בפסוק אלא היושב ועוסק בתורה ולא שכרו   ואדרבה נזכר הדומם ואינו עוסק בתורה שכן אמר ישב בדד וידום שהוא א' שיושב ואינו עוסק בתורה. אמנם כוונת רבי חנניא שאמר שנים שיושבים ואין ביניהם דברי תורה אין הכוונה שאין עוסקין בתורה אלא הכוונה שאפי' שעוסקים בתורה הם עוסקים כל אחד לבדו ואינם מתחברים ללמוד בחברה ולהיות ביניהם ד"ת כיון שהם יושבים במקום אחד ואל זה כוון מ"ש ואין ביניהם דברי תורה ולא אמר ואין עוסקים בתורה, וקראם לצים והדין עמו כי כוונתם ללמוד כל אחד ואחד לבדו ושלא להיות ביניהם דברי תורה הוא בהיות שכל אחד מהביל ידיעת חבירו ומתלוצץ בקרבו מידיעתו כי חושב מה ימשך לי בהתחברי ללמוד עמו ולזה אין ביניהם ד"ת וכל אחד לומד לבדו והרי כל אחד מאלו הוא לץ גמור מבלי היותו פוצה פה ומצפצף ועליהם נאמר ובמושב לצים לא ישב כיון שבגאותו וגאונו מתלוצץ כל אחד בקרבו מידיעת חבירו ולכן נתפרדו איש מעל אחיו. אבל שנים שיושבים ויש ביניהם דברי תורה ויודעים כי ברזל בברזל יחד ואיש יחד פני רעהו ומתחדדים זה עם זה אז שכינה שרויה ביניהם והוא הפך הליצנים כי הם הכת שאינם רואים פני שכינה, אמנם אלו הם להיפך כי הליצנים אפי' במותם השכינה מתרחקת מהם כ"ש בחייהם ואלו אפילו בחייהם שכינה שרויה ביניהם כ"ש במיתתם והביא ראיה נפלאה מן הפסוק שאמר אז נדברו ולא אמר אז דברו והכוונה שהלומד לשמה צריך שכשיתוכח עם חבירו לא תהיה כוונתו לדבר ולומר סברתו לחבירו רק עיקר כוונתו יהיה ללמוד ולשמוע מה שיאמר חבירו כי זה יקרא נדבר שהוא נדבר מחבירו וז"ש אז נדברו וגו'. אמנם הכסיל הוא להפך שאין כוונתו ללמוד ולהבין רק לגלות לבו וסברתו וז"ש שהמע"ה לא יחפוץ כסיל בתבונה כ"א בהתגלות לבו ומובן הוא. אח"כ מצאתי בדרז"ל שנדברו הוא מלשון ידבר עמים והוא לשון הכנעה כי מדת יראי ה' הוא להיות כל אחד נכנע לחבירו ולהיות מודה על האמת, ובזה ידוייק היטב אמאי נקט נדברו ולא דברו, ואומרו איש אל רעהו כלומר שאפילו כל אחד רעהו של חבירו וגדול כמותו בחכמה באופן שכל אחד אינו צריך לחבירו ללמוד ממנו עם כל זה נדברו איש אל רעהו כאילו כל אחד חושב ללמוד מרעהו אז ויקשב ה' וישמע ומלבד היות השכינה שרויה ביניהם לשמוע את דבריהם תיכף ויכתב בספר זכרון לפניו ליראי ה' ולחושבי שמו כלו' כי עד עתה היו נקראים יראי השם לבד ועתה הוסיף להם לשבח והוא שקראם יראי השם וחושבי שמו לפי שידע השי"ת מחשבתם הטהורה כי היו לומדים תורה לשמו וכמו שפירשו באז נדברו וגו' ועל כן הוסיף וקראם חושבי שמו ובזה ידוייק כי מתחלה אמר אז נדברו יראי ה' לבד ולא אמר וחושבי שמו ואח"כ אמר ליראי ה' ולחושבי שמו ולפי שמחשבתו של אדם אינה גלויה רק לפניו יתב' וכמש"ה ה' יודע מחשבות אדם וגו' כלומר לא מיבעיא המחשבות שכבר באו לידי מחשבה שהש"י יודע אותם אלא ה' יודע מחשבות אדם אפי' כאשר המה עדיין הבל כי עדיין לא באו לכלל מחשבה ה' יודע מה שעתיד לחשוב וע"כ אמר ויכתב ספר זכרון לפניו כי אלו היו כותבין אותו ב"ד של מעלה שלא לפניו יתברך לא היו קוראים לאלו חושבי שמו כי לא ידעו מחשבתם על כן לא נכתב בספר זכרון לפניו יתב', ולהשמיענו גודל שכרם סיים כל הפסוק, וכמו שאמר אין לי אלא שנים מנין שאפילו אחד שיושב ועוסק בתורה לשמה שהקב"ה קובע לו שכר כלומר שהוא בעצמו ובכבודו קובע לו שכר ולא ע"י אחר מנין שנאמר ישב בדד וידום כי נטל עליו והראיה היא כך שלמעלה הזכיר שמו יתברך שאמר טוב ה' לקויו לנפש תדרשנו וכן הזכיר שמו יתברך פעם שנית ואמר טוב ויחיל ודומם לתשועת ה' ואחר כך אמר טוב לגבר כי ישא עול בנעוריו ודרשוהו ז"ל במדרש על עול התורה עתה אמר כי לא מיבעיא אם יהיה לימוד התורה בחברת אחרים כי ראוי הוא שידום לה' ויתחולל לו אלא אפילו שיהיה אחד ישב בדד וידום מלשון דום לה' והתחולל לו יתברך לפי שהוא יתברך נטל עליו יתברך כל צרכו והוא יכלכלהו וכנוי עליו שב לשם יתב' הנזכר בפסוקים הקודמים הרי שהוא בעצמו המכלכל והנותן לו שכרו ולזה הענין משוה הא' לשנים לענין שיהיה על ידו יתברך וכמ"ש ויכתב בספר זכרון לפניו ואף אם אחד שיושב ועוסק בתורה יש לו שכר מאתו יתברך עם כל זה דהמע"ה לא היה לומד יחידי רק היה מביא שרים בחכמה בתבונה ובדעת והיה מדבר עמהם ומשיח בחוקיו יתברך וכמש"ה גם ישבו שרים בי נדברו כאשר עבדך ישיח בחקיך:
+**צריך** להבין אמאי לא קאמר שנים שיושבין ואין עוסקים בתורה כמו שיצא ואמר מנין שאפי' אחד שיושב ועוסק בתורה ואז היה משוה השתי חלוקות בלשון אחד לא' ולב' בשוה. ועוד יש להבין איך קאמר דהוא מושב לצים והרי ליצנות לא שייך אלא בדיבור רע לא בשתיקה ואיך יתכן שעל השתיקה יקרא לץ, ועוד איך מביא ראיה מן הפסוק כי שם פירוש הפסוק שבמושב לצים ממש הליצנים בפיהם לא ישב עמהם להתלוצץ. עוד כי שם מדבר באיש אחד ומשבח אותו שלא ישב ובמושב לצים ואדרבה נראה שהיה לו לומר הדרשה באיש אחד שאינו עוסק בתורה שהוא לץ שנא' ובמושב לצים לא ישב וגם להבין זה השכר הניתן לב' שיושבין ועוסקים בתורה ששכינה שרויה ביניהם מ"ש שלא הזכיר שכר אחר אלא זה, ועוד יש להבין בפסוק שמביא לראיה אמאי נקט לשון נדברו שהוא מן הנפעל והוא היותו נדבר מאחר והאמת הכי הול"ל אז דברו יראי ה' איש את רעהו שכל אחד דבר עם חבירו. וגם למה כפל ויקשב וישמע כי היינו הקשבה היינו שמיעה. ועוד למה הביא סוף הפסוק ויכתב ספר זכרון לפניו וגו'. כי כבר ממה שאמר ויקשב ה' וישמע משמע ששכינה שרויה ביניהם. ועוד דנכנס ביראי ה' ויצא ביראי ה' ובחושבי שמו, ועוד צריך להבין במ"ש אין לי אלא שנים מנין שאפילו אחד שיושב ועוסק בתורה וכו' שהבנת מ"ש אין לי אלא שנים וכו' נראה שהדרשה בעצמה אשר דרש בשנים רוצה למצוא אותה באחד שג"כ שכינה שרויה עמו ובסוף דבריו אינו דורש זאת הדרשה רק אמר מנין שהקב"ה קובע לו שכר וכו' וכיון שהוא אינו מוצא הדרשה של השנים בא' לא היה לו ליכנס בלשון זה דאין לי אלא שנים רק היה לו להתחיל ולומר ומנין שאפי' אחד שיושב ועוסק בתורה שהקב"ה קובע לו שכר וכו'. ועוד יש להבין אמאי קאמר קובע לו שכר ולא אמר נותן לו שכר ואם הכוונה הוא להשמיענו על הקביעות והתמדת השכר זה אינו נזכר בפסוק כלל, וגם לכאורה לא נזכר בפסוק אלא היושב ועוסק בתורה ולא שכרו   ואדרבה נזכר הדומם ואינו עוסק בתורה שכן אמר ישב בדד וידום שהוא א' שיושב ואינו עוסק בתורה. אמנם כוונת רבי חנניא שאמר שנים שיושבים ואין ביניהם דברי תורה אין הכוונה שאין עוסקין בתורה אלא הכוונה שאפי' שעוסקים בתורה הם עוסקים כל אחד לבדו ואינם מתחברים ללמוד בחברה ולהיות ביניהם ד"ת כיון שהם יושבים במקום אחד ואל זה כוון מ"ש ואין ביניהם דברי תורה ולא אמר ואין עוסקים בתורה, וקראם לצים והדין עמו כי כוונתם ללמוד כל אחד ואחד לבדו ושלא להיות ביניהם דברי תורה הוא בהיות שכל אחד מהביל ידיעת חבירו ומתלוצץ בקרבו מידיעתו כי חושב מה ימשך לי בהתחברי ללמוד עמו ולזה אין ביניהם ד"ת וכל אחד לומד לבדו והרי כל אחד מאלו הוא לץ גמור מבלי היותו פוצה פה ומצפצף ועליהם נאמר ובמושב לצים לא ישב כיון שבגאותו וגאונו מתלוצץ כל אחד בקרבו מידיעת חבירו ולכן נתפרדו איש מעל אחיו. אבל שנים שיושבים ויש ביניהם דברי תורה ויודעים כי ברזל בברזל יחד ואיש יחד פני רעהו ומתחדדים זה עם זה אז שכינה שרויה ביניהם והוא הפך הליצנים כי הם הכת שאינם רואים פני שכינה, אמנם אלו הם להיפך כי הליצנים אפי' במותם השכינה מתרחקת מהם כ"ש בחייהם ואלו אפילו בחייהם שכינה שרויה ביניהם כ"ש במיתתם והביא ראיה נפלאה מן הפסוק שאמר אז נדברו ולא אמר אז דברו והכוונה שהלומד לשמה צריך שכשיתוכח עם חבירו לא תהיה כוונתו לדבר ולומר סברתו לחבירו רק עיקר כוונתו יהיה ללמוד ולשמוע מה שיאמר חבירו כי זה יקרא נדבר שהוא נדבר מחבירו וז"ש אז נדברו וגו'. אמנם הכסיל הוא להפך שאין כוונתו ללמוד ולהבין רק לגלות לבו וסברתו וז"ש שהמע"ה לא יחפוץ כסיל בתבונה כ"א בהתגלות לבו ומובן הוא. אח"כ מצאתי בדרז"ל שנדברו הוא מלשון ידבר עמים והוא לשון הכנעה כי מדת יראי ה' הוא להיות כל אחד נכנע לחבירו ולהיות מודה על האמת, ובזה ידוייק היטב אמאי נקט נדברו ולא דברו, ואומרו איש אל רעהו כלומר שאפילו כל אחד רעהו של חבירו וגדול כמותו בחכמה באופן שכל אחד אינו צריך לחבירו ללמוד ממנו עם כל זה נדברו איש אל רעהו כאילו כל אחד חושב ללמוד מרעהו אז ויקשב ה' וישמע ומלבד היות השכינה שרויה ביניהם לשמוע את דבריהם תיכף ויכתב בספר זכרון לפניו ליראי ה' ולחושבי שמו כלו' כי עד עתה היו נקראים יראי השם לבד ועתה הוסיף להם לשבח והוא שקראם יראי השם וחושבי שמו לפי שידע השי"ת מחשבתם הטהורה כי היו לומדים תורה לשמו וכמו שפירשו באז נדברו וגו' ועל כן הוסיף וקראם חושבי שמו ובזה ידוייק כי מתחלה אמר אז נדברו יראי ה' לבד ולא אמר וחושבי שמו ואח"כ אמר ליראי ה' ולחושבי שמו ולפי שמחשבתו של אדם אינה גלויה רק לפניו יתב' וכמש"ה ה' יודע מחשבות אדם וגו' כלומר לא מיבעיא המחשבות שכבר באו לידי מחשבה שהש"י יודע אותם אלא ה' יודע מחשבות אדם אפי' כאשר המה עדיין הבל כי עדיין לא באו לכלל מחשבה ה' יודע מה שעתיד לחשוב וע"כ אמר ויכתב ספר זכרון לפניו כי אלו היו כותבין אותו ב"ד של מעלה שלא לפניו יתברך לא היו קוראים לאלו חושבי שמו כי לא ידעו מחשבתם על כן לא נכתב בספר זכרון לפניו יתב', ולהשמיענו גודל שכרם סיים כל הפסוק, וכמו שאמר אין לי אלא שנים מנין שאפילו אחד שיושב ועוסק בתורה לשמה שהקב"ה קובע לו שכר כלומר שהוא בעצמו ובכבודו קובע לו שכר ולא ע"י אחר מנין שנאמר ישב בדד וידום כי נטל עליו והראיה היא כך שלמעלה הזכיר שמו יתברך שאמר טוב ה' לקויו לנפש תדרשנו וכן הזכיר שמו יתברך פעם שנית ואמר טוב ויחיל ודומם לתשועת ה' ואחר כך אמר טוב לגבר כי ישא עול בנעוריו ודרשוהו ז"ל במדרש על עול התורה עתה אמר כי לא מיבעיא אם יהיה לימוד התורה בחברת אחרים כי ראוי הוא שידום לה' ויתחולל לו אלא אפילו שיהיה אחד ישב בדד וידום מלשון דום לה' והתחולל לו יתברך לפי שהוא יתברך נטל עליו יתברך כל צרכו והוא יכלכלהו וכנוי עליו שב לשם יתב' הנזכר בפסוקים הקודמים הרי שהוא בעצמו המכלכל והנותן לו שכרו ולזה הענין משוה הא' לשנים לענין שיהיה על ידו יתברך וכמ"ש ויכתב בספר זכרון לפניו ואף אם אחד שיושב ועוסק בתורה יש לו שכר מאתו יתברך עם כל זה דהמע"ה לא היה לומד יחידי רק היה מביא שרים בחכמה בתבונה ובדעת והיה מדבר עמהם ומשיח בחוקיו יתברך וכמש"ה גם ישבו שרים בי נדברו כאשר עבדך ישיח בחקיך:
 
 
 ###### Midrash Shmuel on Avot 3:2:12
@@ -28507,7 +28643,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:2:16](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:2:16)
 
 
-**ומנין שאפי' אחד וכו'.**כתב הרב הנזכר כי מפני שאמר למעלה ואין ביניהם דברי תורה ויושבים ועוסקים בתורה הוצרך לפרש שיושב ועוסק בתורה ואלו היה אומר סתם מנין שאפי' א' היינו חושבין שאינו עוסק אלא מדבר והביאנו אל זה אומרו קובע לו שכר ולא אמר שכינה שרויה כנגדו ואמר שהקב"ה קובע לו שכר בל ימוט לעולם שנא' ישב בדד וידום כי נטל וזה כי למעלה דבר נחמה על לב היחיד השלם ואמר טוב ה' לקויו לנפש תדרשנו כי אפי' יחיד בדורו ישגיח השי"ת עליו לטובה וע"ז אמר ישב בדד וידום כי נטל עליו ואעפ"י שלא ימצא חבר שיעסוק עמו ואמר כי נטל עליו נחמה גדולה ליחיד ההוא כי נטל עליו קיום העולם כי צדיק יסוד עולם וא"כ הוא נוטל שכר כאלו היו רבים העוסקים וכמ"ש עד שבא אברהם אבינו וקבל עליו שכר כולם והוא משל למלך שיחד אלף אלפי אלפים פרחים לתת שכר לשומרי המבצר אשר כל מלכותו תלויה בו והיו השומרים אלף אם מיעטו נותן שכרם משלם כמו אם היו אלף כי אין כילות אצלו ולזה היחיד הזה אשר שמר כל התורה אשר כל קיום העולם תולה בזה כמש"ה אם לא בריתי וגו' יטול שכר הכל כאברהם אבינו ע"ה שקבל שכר כולם עכ"ל:
+**ומנין שאפי' אחד וכו'.** כתב הרב הנזכר כי מפני שאמר למעלה ואין ביניהם דברי תורה ויושבים ועוסקים בתורה הוצרך לפרש שיושב ועוסק בתורה ואלו היה אומר סתם מנין שאפי' א' היינו חושבין שאינו עוסק אלא מדבר והביאנו אל זה אומרו קובע לו שכר ולא אמר שכינה שרויה כנגדו ואמר שהקב"ה קובע לו שכר בל ימוט לעולם שנא' ישב בדד וידום כי נטל וזה כי למעלה דבר נחמה על לב היחיד השלם ואמר טוב ה' לקויו לנפש תדרשנו כי אפי' יחיד בדורו ישגיח השי"ת עליו לטובה וע"ז אמר ישב בדד וידום כי נטל עליו ואעפ"י שלא ימצא חבר שיעסוק עמו ואמר כי נטל עליו נחמה גדולה ליחיד ההוא כי נטל עליו קיום העולם כי צדיק יסוד עולם וא"כ הוא נוטל שכר כאלו היו רבים העוסקים וכמ"ש עד שבא אברהם אבינו וקבל עליו שכר כולם והוא משל למלך שיחד אלף אלפי אלפים פרחים לתת שכר לשומרי המבצר אשר כל מלכותו תלויה בו והיו השומרים אלף אם מיעטו נותן שכרם משלם כמו אם היו אלף כי אין כילות אצלו ולזה היחיד הזה אשר שמר כל התורה אשר כל קיום העולם תולה בזה כמש"ה אם לא בריתי וגו' יטול שכר הכל כאברהם אבינו ע"ה שקבל שכר כולם עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 3:2:17
@@ -28523,7 +28659,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:2:18](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:2:18)
 
 
-**ומנין שאפי' אחד שיושב ועוסק וכו'**כלומר שיושב ומחשב בדברי תורה כי על המחשבה נותנים שכר כמו על העסק בדבור שנא' ישב בדד וידום כי השותק ומחשב בתורה כאלו נטל עליו עול התורה בהגיון ובדבור:
+**ומנין שאפי' אחד שיושב ועוסק וכו'** כלומר שיושב ומחשב בדברי תורה כי על המחשבה נותנים שכר כמו על העסק בדבור שנא' ישב בדד וידום כי השותק ומחשב בתורה כאלו נטל עליו עול התורה בהגיון ובדבור:
 
 
 ###### Midrash Shmuel on Avot 3:2:19
@@ -28574,7 +28710,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:3:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:3:1)
 
 
-**הודיענו בהאי דנקט שאכלו לשון עבר שאין משיחין בסעודה.**א"נ אמר אכלו לשון עבר לכוונה אחרת וידוייק גם מלת אחד דקאמר שהיא מיותרת עם מה ששמעתי אומרים על פסוק ועבדתם את ה' אלהיכם וברך את לחמך ואת מימיך שנכנס בלשון רבים ועבדתם ויצא בלשון יחיד דקאמר וברך את לחמך וגו', אמנם השמיענו שבענין התפלה טובים הרבים מן היחיד כי ברוב עם הדרת מלך ומעולם לא יתפלל ביחיד כענין פנה אל תפלת הערער ועל כן אמר ועבדתם כי עבודה זו תפלה, אמנם בענין המאכל מעולם לא יתקבצו לאכול אחד עם חבירו כי מעולם לא ימשך שום דבר טוב מהתחברם לאכול ביחד ויותר טוב הוא שיאכל כל א' לבדו. ולרמוז לזה אפקיה בלשון יחיד ואמר וברך את לחמך ואת מימיך. על כן אמר בכאן שלשה שאכלו וכו' כלומר האמת והטוב היה שלא יאכלו על שולחן אחד אמנם אם כבר אירע שאכלו על שולחן אחד צריך שיאמרו עליו דברי תורה ואף אם נאמר שהאכילה והשתיה אין בזה עון אשר חטא עם כל זה מן החטא הקל נמשך אל החמור עד שנאבד מן העולם וכמ"ש הכתוב חטא חטאה וגו' ויש לשאול חדא כי כבר אמר למעלה כי ה' הוגה על רוב פשעיה וא"כ למה חזר ואמר חטא חטאה וגו' ועוד כי למעלה אמר פשע ובכאן חטא ועוד דלמעלה אמר פשעיה בלשון רבים וכאן אמר חטא בלשון יחיד, ונראה לומר כי ידוע הוא שהיצה"ר מגרה לאדם עד שיתחיל לחטוא אפי' חטא קטן ומן הקל מסית אותו אל החמור כי עבירה גוררת עבירה, וז"ש חטא חטאה ירושלים והוא על חטא הראשון וע"כ לנדה היתה כי מאותו החטא נמשכו לה עונות ופשעים רבים וז"ש על רוב פשעיה וגו' וכן הוא האכילה והשתיה כי אם קלה היא בעיני האדם קשה היא כי היא סבה אל העבירות החמורות כי זנות יין ותירוש יקח לב ולא יתוקן זה רק כאשר יאמרו עליו ד"ת ואם לא אמרו עליו דברי תורה כאלו אכלו מזבחי מתים. והכוונה שרז"ל אמרו כי השולחן בזמן הזה שאין בהמ"ק קיים ולא מזבח לכפר על כל עונותינו השולחן שאמרו עליו דברי תורה הוא במקום מזבח ומכפר כמזבח ואם לא אמרו עליו. דברי תורה כאלו אכלו מזבחי מתים להשמיענו כי לא די שלא נתכפרו עונותיו כאלו הקריב זבחי שלמים על גבי המזבח רק אדרבא מעלים עליהם כאלו אכלו מזבחי מתים כלומר כאלו הקריבו תקרובת לע"א ואכלו מאותן הזבחים והביא ראיה לזה שנאמר כי כל שלחנות מלאו קיא וגו'. והענין כי למעלה דבר בשכורים השותים לצבות בטן ולנפיל ירך והוא הוא השולחן שלא אמרו עליו ד"ת שכן כתיב וגם אלה ביין שגו ובשכר תעו, ועל שולחנות כיוצא באלו קרא אותם קיא צואה ואמר כי כל שלחנות מלאו קיא צואה וגו'. וכוון להשמיענו לפי שמדרך המאכל שלא יעשה קיא וצואה רק אחר שאכל האדם ויתעכל המזון בתוך מעיו, אמנם אלו הנזכר למעלה שלא אמרו ד"ת על השולחן רק שגו ותעו הרי אלו המאכלים אשר עלו על השולחנות מעלה אני עליהם כאלו היו קיא וצואה שנא' כי כל שלחנות מלאו קיא צואה בלי מקום. ואומרו בלי מקום הכוונה מבלי היות מקומה כאן כי לא תקרא צואה רק אחר שתתעכל ובכאן בהיותה על השולחן מאז קרא אותה קיא וצואה על שלא אמרו עליו ד"ת אבל שלשה שאכלו על שולחן אחד ואמרו עליו ד"ת כאלו אכלו משולחנו של מקום כלומר שכיון שידוע ששנים שיושבין ויש ביניהם ד"ת שכינה שרויה ביניהם כמ"ש הכתוב אז נדברו וגו' ויקשב ה' וישמע וכ"ש שלשה וכיון שאמרו על השלחן ד"ת פשיטא א"כ שהקב"ה בא שם ויושב עמהם וא"כ הרי זה השלחן יקרא שולחנו של מקום והוא שולחן אשר לפני ה':
+**הודיענו בהאי דנקט שאכלו לשון עבר שאין משיחין בסעודה.** א"נ אמר אכלו לשון עבר לכוונה אחרת וידוייק גם מלת אחד דקאמר שהיא מיותרת עם מה ששמעתי אומרים על פסוק ועבדתם את ה' אלהיכם וברך את לחמך ואת מימיך שנכנס בלשון רבים ועבדתם ויצא בלשון יחיד דקאמר וברך את לחמך וגו', אמנם השמיענו שבענין התפלה טובים הרבים מן היחיד כי ברוב עם הדרת מלך ומעולם לא יתפלל ביחיד כענין פנה אל תפלת הערער ועל כן אמר ועבדתם כי עבודה זו תפלה, אמנם בענין המאכל מעולם לא יתקבצו לאכול אחד עם חבירו כי מעולם לא ימשך שום דבר טוב מהתחברם לאכול ביחד ויותר טוב הוא שיאכל כל א' לבדו. ולרמוז לזה אפקיה בלשון יחיד ואמר וברך את לחמך ואת מימיך. על כן אמר בכאן שלשה שאכלו וכו' כלומר האמת והטוב היה שלא יאכלו על שולחן אחד אמנם אם כבר אירע שאכלו על שולחן אחד צריך שיאמרו עליו דברי תורה ואף אם נאמר שהאכילה והשתיה אין בזה עון אשר חטא עם כל זה מן החטא הקל נמשך אל החמור עד שנאבד מן העולם וכמ"ש הכתוב חטא חטאה וגו' ויש לשאול חדא כי כבר אמר למעלה כי ה' הוגה על רוב פשעיה וא"כ למה חזר ואמר חטא חטאה וגו' ועוד כי למעלה אמר פשע ובכאן חטא ועוד דלמעלה אמר פשעיה בלשון רבים וכאן אמר חטא בלשון יחיד, ונראה לומר כי ידוע הוא שהיצה"ר מגרה לאדם עד שיתחיל לחטוא אפי' חטא קטן ומן הקל מסית אותו אל החמור כי עבירה גוררת עבירה, וז"ש חטא חטאה ירושלים והוא על חטא הראשון וע"כ לנדה היתה כי מאותו החטא נמשכו לה עונות ופשעים רבים וז"ש על רוב פשעיה וגו' וכן הוא האכילה והשתיה כי אם קלה היא בעיני האדם קשה היא כי היא סבה אל העבירות החמורות כי זנות יין ותירוש יקח לב ולא יתוקן זה רק כאשר יאמרו עליו ד"ת ואם לא אמרו עליו דברי תורה כאלו אכלו מזבחי מתים. והכוונה שרז"ל אמרו כי השולחן בזמן הזה שאין בהמ"ק קיים ולא מזבח לכפר על כל עונותינו השולחן שאמרו עליו דברי תורה הוא במקום מזבח ומכפר כמזבח ואם לא אמרו עליו. דברי תורה כאלו אכלו מזבחי מתים להשמיענו כי לא די שלא נתכפרו עונותיו כאלו הקריב זבחי שלמים על גבי המזבח רק אדרבא מעלים עליהם כאלו אכלו מזבחי מתים כלומר כאלו הקריבו תקרובת לע"א ואכלו מאותן הזבחים והביא ראיה לזה שנאמר כי כל שלחנות מלאו קיא וגו'. והענין כי למעלה דבר בשכורים השותים לצבות בטן ולנפיל ירך והוא הוא השולחן שלא אמרו עליו ד"ת שכן כתיב וגם אלה ביין שגו ובשכר תעו, ועל שולחנות כיוצא באלו קרא אותם קיא צואה ואמר כי כל שלחנות מלאו קיא צואה וגו'. וכוון להשמיענו לפי שמדרך המאכל שלא יעשה קיא וצואה רק אחר שאכל האדם ויתעכל המזון בתוך מעיו, אמנם אלו הנזכר למעלה שלא אמרו ד"ת על השולחן רק שגו ותעו הרי אלו המאכלים אשר עלו על השולחנות מעלה אני עליהם כאלו היו קיא וצואה שנא' כי כל שלחנות מלאו קיא צואה בלי מקום. ואומרו בלי מקום הכוונה מבלי היות מקומה כאן כי לא תקרא צואה רק אחר שתתעכל ובכאן בהיותה על השולחן מאז קרא אותה קיא וצואה על שלא אמרו עליו ד"ת אבל שלשה שאכלו על שולחן אחד ואמרו עליו ד"ת כאלו אכלו משולחנו של מקום כלומר שכיון שידוע ששנים שיושבין ויש ביניהם ד"ת שכינה שרויה ביניהם כמ"ש הכתוב אז נדברו וגו' ויקשב ה' וישמע וכ"ש שלשה וכיון שאמרו על השלחן ד"ת פשיטא א"כ שהקב"ה בא שם ויושב עמהם וא"כ הרי זה השלחן יקרא שולחנו של מקום והוא שולחן אשר לפני ה':
 
 
 ###### Midrash Shmuel on Avot 3:3:2
@@ -28646,7 +28782,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:3:10](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:3:10)
 
 
-**והרב ר' משה אלשקאר ז"ל פי' רבי שמעון אומר וכו',**טעם סמיכות זה הענין לדברי רבי חנניא להורות לנו שצריך האדם קודם שיאכל שיקבע עתים לתורה ובשעת האכילה שאינו יכול לפתוח ספר ידבר במה שלמד כבר וישתעשע במה ששנה קודם ואם בא לידו חידוש יספר לחבירו וכשיעשה זה אז יתקיים בכל דרכיך דעהו, ומזה הענין יפורש ג"כ מה שאמר כי תשב ללחום את מושל בין תבין את אשר לפניך כלומר כשתשב ללחום ליתן לחם לכחות החומריות אשר הם באים מצד היצה"ר המושל עליך בין תבין את אשר לפניך כלומר התבונן במה שלמדת קודם האכילה וזהו אשר לפניך אם תעשה זה אז ושמת סכין בלועך אם בעל נפש אתה והוא כאלו אתה נועץ חרב בגוף שלך ואז ישבר כח היצה"ר אם בעל נפש אתה. ואמר כאלו אכלו מזבחי מתים כלומר כאותם המתים שאין להם נפש אלא גוף ג"כ אלו אינם נותנים חלק כי אם לגוף הנגוף והביא ראיה מפסוק כי כל שלחנות מלאו קיא הנה קודם זה אמר הנביא גם אלה ביין שגו ובשכר תעו ומ"ש גם אלה מרבה יהודה ובנימין שהם ראו מה שעשו עשרת השבטים השותים במזרקי יין ויאכלו מפרי דרכם ויגלו מעל שולחן אביהם והם ראו לקחו מוסר רק גם הם ביין שגו ולפי שאינו מערבב כ"כ השכל אמר שגו ובשכר שהוא יותר חזק לערבב השכל אמר תעו ואמר כהן ונביא על דרך עמי מאשריך מתעים וח"ו אינו מדבר בנביאי האמת וצדק רק על נביאי השקר וקרא אותם נביא לפי סברתם שהיו חושבים שהם נביאים ואמר שגו ברואה כלומר מרוע טבעם עזבו נביאי האמת והלכו אחרי הרואה והנביא של השקר. או יאמר שנמשכו אחר החומר אשר לא יראה ולא ישמע ולא יבין ושגו ברואה והוא השכל ולא הלכו אחריו והניחוהו. או יאמר ששגו אחרי אהבת הגוף אשר הוא נראה להם בחוש העין וזהו ברואה דקאמר:
+**והרב ר' משה אלשקאר ז"ל פי' רבי שמעון אומר וכו',** טעם סמיכות זה הענין לדברי רבי חנניא להורות לנו שצריך האדם קודם שיאכל שיקבע עתים לתורה ובשעת האכילה שאינו יכול לפתוח ספר ידבר במה שלמד כבר וישתעשע במה ששנה קודם ואם בא לידו חידוש יספר לחבירו וכשיעשה זה אז יתקיים בכל דרכיך דעהו, ומזה הענין יפורש ג"כ מה שאמר כי תשב ללחום את מושל בין תבין את אשר לפניך כלומר כשתשב ללחום ליתן לחם לכחות החומריות אשר הם באים מצד היצה"ר המושל עליך בין תבין את אשר לפניך כלומר התבונן במה שלמדת קודם האכילה וזהו אשר לפניך אם תעשה זה אז ושמת סכין בלועך אם בעל נפש אתה והוא כאלו אתה נועץ חרב בגוף שלך ואז ישבר כח היצה"ר אם בעל נפש אתה. ואמר כאלו אכלו מזבחי מתים כלומר כאותם המתים שאין להם נפש אלא גוף ג"כ אלו אינם נותנים חלק כי אם לגוף הנגוף והביא ראיה מפסוק כי כל שלחנות מלאו קיא הנה קודם זה אמר הנביא גם אלה ביין שגו ובשכר תעו ומ"ש גם אלה מרבה יהודה ובנימין שהם ראו מה שעשו עשרת השבטים השותים במזרקי יין ויאכלו מפרי דרכם ויגלו מעל שולחן אביהם והם ראו לקחו מוסר רק גם הם ביין שגו ולפי שאינו מערבב כ"כ השכל אמר שגו ובשכר שהוא יותר חזק לערבב השכל אמר תעו ואמר כהן ונביא על דרך עמי מאשריך מתעים וח"ו אינו מדבר בנביאי האמת וצדק רק על נביאי השקר וקרא אותם נביא לפי סברתם שהיו חושבים שהם נביאים ואמר שגו ברואה כלומר מרוע טבעם עזבו נביאי האמת והלכו אחרי הרואה והנביא של השקר. או יאמר שנמשכו אחר החומר אשר לא יראה ולא ישמע ולא יבין ושגו ברואה והוא השכל ולא הלכו אחריו והניחוהו. או יאמר ששגו אחרי אהבת הגוף אשר הוא נראה להם בחוש העין וזהו ברואה דקאמר:
 
 
 ###### Midrash Shmuel on Avot 3:3:11
@@ -28662,7 +28798,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:3:12](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:3:12)
 
 
-**וה"ר מנחם לבית מאיר ז"ל פירש זה השולחן אשר לפני ה'**אע"פ שעל המזבח נאמר קראו שולחן על שם שמנתחים בו הנתחים ואפקיה בלשון שולחן לאשמועינן בעלמא שכל שולחן שנאמרו עליו ד"ת יקרא שולחן אשר לפני ה':
+**וה"ר מנחם לבית מאיר ז"ל פירש זה השולחן אשר לפני ה'** אע"פ שעל המזבח נאמר קראו שולחן על שם שמנתחים בו הנתחים ואפקיה בלשון שולחן לאשמועינן בעלמא שכל שולחן שנאמרו עליו ד"ת יקרא שולחן אשר לפני ה':
 
 
 ###### Midrash Shmuel on Avot 3:3:13
@@ -28689,7 +28825,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:4:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:4:1)
 
 
-**רבינו עובדיה ז"ל כתב הנעור בלילה והמהלך בדרך יחידי ומחשב בלבו דברי הבאי ה"ז מתחייב בנפשו**לפי שלילה הוא זמן למזיקים והמהלך בדרך יחידי הוא בסכנה מפני הלסטים וכמה פגעים רעים ואם היה מחשב בד"ת היתה תורתו משמרתו עכ"ל. נראה דגרס ומפנה לבו לבטלה ול"ג והמפנה, וכ"כ החסיד ז"ל ודע שנפל טעות בספרים שכתוב והמפנה כי לא ימנע או הניעור מפנה או לא אם מפנה היינו המפנה ואם לא למה יתחייב ולית נגר דיפרקינה עכ"ל:
+**רבינו עובדיה ז"ל כתב הנעור בלילה והמהלך בדרך יחידי ומחשב בלבו דברי הבאי ה"ז מתחייב בנפשו** לפי שלילה הוא זמן למזיקים והמהלך בדרך יחידי הוא בסכנה מפני הלסטים וכמה פגעים רעים ואם היה מחשב בד"ת היתה תורתו משמרתו עכ"ל. נראה דגרס ומפנה לבו לבטלה ול"ג והמפנה, וכ"כ החסיד ז"ל ודע שנפל טעות בספרים שכתוב והמפנה כי לא ימנע או הניעור מפנה או לא אם מפנה היינו המפנה ואם לא למה יתחייב ולית נגר דיפרקינה עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 3:4:2
@@ -28732,7 +28868,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:5:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:5:1)
 
 
-**יש להבין למה נקט במקבל עול תורה מעבירין**ובפורק נקט לישנא דנותנין או הו"ל למימר במקבל עול תורה אין נותנין או בפורק אין מעבירין וגם ראוי להבין דהוה ליה למימר וכל מי שאינו מקבל עליו עול תורה למה נקט לישנא דפורק או הו"ל למינקט ברישא כל מי שאינו פורק ממנו עול תורה. אמנם הכוונה היא להשמיענו ששלש חלוקות בדבר. הא' הוא כל המקבל עליו עול תורה ומקבל עליו ירצה שמקבל עליו בכל יום עול תורה מחדש מה שלא היה לו אמש כי תמיד הולך ומתחזק מאד לעסוק יותר הקב"ה פורע לו שכר שלא מיבעיא שאין נותנין עליו מחדש עול מלכות וכו' אלא אפי' העול שהיה עליו עד עתה מעבירין אותו ממנו דבשכר שזה מקבל עליו עול מחדש מה שלא היה בו מעבירין ממנו עול מלכות הישן שהיה בו וכמ"ש שאין נותנין עליו עול מלכות אם עד עתה לא היה עליו ולרבותא נקט מעבירין ולא נקט אין נותנין. ויש מין שני שלא די שאינו מקבל עליו מחדש עול ללמוד אלא אפי' העול שהיה עליו עד עתה הוא פורק אותו מעליו והולך ומתרפה ומתבעל תמיד וג"כ עונשו מדה כנגד מדה שלא די שאין מעבירין ממנו עול מלכות שהיה עליו עד עתה אלא נותנין עליו מחדש עול מלכות ועול ד"א ולכן נקט נותנין ולא נקט אין מעבירין. ובין שני אלו המינין יש חלוקה שלישית שאינו מקבל עליו מחדש עול תורה אבל העול תורה שהיה לו אינו פורק אותו מעליו והיה שכרו שאם לא היה עליו עול מלכות מניחין אותו כמות שהוא ואין נותנין עליו מחדש מה שלא היה בו אמנם אם יהיה עליו עול מלכות אין מעבירין אותו ממנו. ואף אם התנא לא נקט בדבריו החלוקה הזאת עם כל זה ממאי דנקט ברישא ובסיפא השתי קצוות משתמעה החלוקה האמצעית שבשניהם ואומרו מעבירין ממנו עול מלכות ועול ד"א נקט אותה בזו אף זו כי לא מיבעיא שמעבירין עול המלכות שהם המסים וארנוניות אלא אפי' עול הד"א כלומר עול שהוא מוטל על כל איש ואיש הלא הוא פרנסת אשתו ובניו כי זה העול הוא דרך ומנהג כל הארץ לסובלו על צוארו והמקבל עליו עול תורה אפי' עול שהוא דרך ארץ להייתו על האדם מעבירין אותו ממנו והשי"ת מזמין לו פרנסתו ממילא ומבלי עול וטורח רק מלאכתו נעשית מאליה ובפורק ממנו עול תורה נקט אותם כסדר הזה עול מלכות תחלה ואח"כ עול ד"א אף אם הם בזו ואין צריך לומר זו לפי שלא רצה לשנות הסדר שנקט במקבל וכענין שהיה בדור המדבר שהרי כשהיו ישראל במצרים כולם היו משועבדים לפרעה בחומר ובלבנים ובכל עבודה באופן שהיה עליהם עול מלכות כבד אמנם שבט לוי שהיו לעולם עוסקים בתורה לא נשתעבדו לפרעה וכן אמר פרעה למשה ואהרן למה תפריעו את העם ממעשיו לכו לסבלותיכם כמאמרם ז"ל וכן כשיצאו ישראל ממצרים וקבלו התורה בסיני העבירו מהם אפי' העול ד"א והוא המזון והפרנסה כי המטיר להם לחם מן השמים וכן ארז"ל לא נתנה תורה אלא לאוכלי המן כשפרקו על התורה מעל צואריהם הכשיל כחם וגלו מעל שולחן אביהם כמש"ה על מה אבדה הארץ על עזבם את תורתי וניתן עליהם עול מלכות וגם עול ד"א כי היו מתים ברעב ובצמא וצפד עורם על עצמם יבש היה כעץ. וסעד לזה אמר דהמע"ה ואתהלכה ברחבה אמר כשאני דורש פקודיך ועוסק בתורה יש לי הרחבה רבה ועושר שאם אין תורה אין קמח וז"ש כי פקודיך דרשתי:
+**יש להבין למה נקט במקבל עול תורה מעבירין** ובפורק נקט לישנא דנותנין או הו"ל למימר במקבל עול תורה אין נותנין או בפורק אין מעבירין וגם ראוי להבין דהוה ליה למימר וכל מי שאינו מקבל עליו עול תורה למה נקט לישנא דפורק או הו"ל למינקט ברישא כל מי שאינו פורק ממנו עול תורה. אמנם הכוונה היא להשמיענו ששלש חלוקות בדבר. הא' הוא כל המקבל עליו עול תורה ומקבל עליו ירצה שמקבל עליו בכל יום עול תורה מחדש מה שלא היה לו אמש כי תמיד הולך ומתחזק מאד לעסוק יותר הקב"ה פורע לו שכר שלא מיבעיא שאין נותנין עליו מחדש עול מלכות וכו' אלא אפי' העול שהיה עליו עד עתה מעבירין אותו ממנו דבשכר שזה מקבל עליו עול מחדש מה שלא היה בו מעבירין ממנו עול מלכות הישן שהיה בו וכמ"ש שאין נותנין עליו עול מלכות אם עד עתה לא היה עליו ולרבותא נקט מעבירין ולא נקט אין נותנין. ויש מין שני שלא די שאינו מקבל עליו מחדש עול ללמוד אלא אפי' העול שהיה עליו עד עתה הוא פורק אותו מעליו והולך ומתרפה ומתבעל תמיד וג"כ עונשו מדה כנגד מדה שלא די שאין מעבירין ממנו עול מלכות שהיה עליו עד עתה אלא נותנין עליו מחדש עול מלכות ועול ד"א ולכן נקט נותנין ולא נקט אין מעבירין. ובין שני אלו המינין יש חלוקה שלישית שאינו מקבל עליו מחדש עול תורה אבל העול תורה שהיה לו אינו פורק אותו מעליו והיה שכרו שאם לא היה עליו עול מלכות מניחין אותו כמות שהוא ואין נותנין עליו מחדש מה שלא היה בו אמנם אם יהיה עליו עול מלכות אין מעבירין אותו ממנו. ואף אם התנא לא נקט בדבריו החלוקה הזאת עם כל זה ממאי דנקט ברישא ובסיפא השתי קצוות משתמעה החלוקה האמצעית שבשניהם ואומרו מעבירין ממנו עול מלכות ועול ד"א נקט אותה בזו אף זו כי לא מיבעיא שמעבירין עול המלכות שהם המסים וארנוניות אלא אפי' עול הד"א כלומר עול שהוא מוטל על כל איש ואיש הלא הוא פרנסת אשתו ובניו כי זה העול הוא דרך ומנהג כל הארץ לסובלו על צוארו והמקבל עליו עול תורה אפי' עול שהוא דרך ארץ להייתו על האדם מעבירין אותו ממנו והשי"ת מזמין לו פרנסתו ממילא ומבלי עול וטורח רק מלאכתו נעשית מאליה ובפורק ממנו עול תורה נקט אותם כסדר הזה עול מלכות תחלה ואח"כ עול ד"א אף אם הם בזו ואין צריך לומר זו לפי שלא רצה לשנות הסדר שנקט במקבל וכענין שהיה בדור המדבר שהרי כשהיו ישראל במצרים כולם היו משועבדים לפרעה בחומר ובלבנים ובכל עבודה באופן שהיה עליהם עול מלכות כבד אמנם שבט לוי שהיו לעולם עוסקים בתורה לא נשתעבדו לפרעה וכן אמר פרעה למשה ואהרן למה תפריעו את העם ממעשיו לכו לסבלותיכם כמאמרם ז"ל וכן כשיצאו ישראל ממצרים וקבלו התורה בסיני העבירו מהם אפי' העול ד"א והוא המזון והפרנסה כי המטיר להם לחם מן השמים וכן ארז"ל לא נתנה תורה אלא לאוכלי המן כשפרקו על התורה מעל צואריהם הכשיל כחם וגלו מעל שולחן אביהם כמש"ה על מה אבדה הארץ על עזבם את תורתי וניתן עליהם עול מלכות וגם עול ד"א כי היו מתים ברעב ובצמא וצפד עורם על עצמם יבש היה כעץ. וסעד לזה אמר דהמע"ה ואתהלכה ברחבה אמר כשאני דורש פקודיך ועוסק בתורה יש לי הרחבה רבה ועושר שאם אין תורה אין קמח וז"ש כי פקודיך דרשתי:
 
 
 ###### Midrash Shmuel on Avot 3:5:2
@@ -28815,7 +28951,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:6:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:6:1)
 
 
-**יש להבין**דלאשמעינן באחד שנא' בכל המקום וגו' ואנא ידענא דכל שכן שנים וכ"ש חמשה וכ"ש עשרה אמנם הענין הוא שאף שכולם שוים לטובה בזה דשכינה שרויה ביניהם עם כל זה יש הפרש והדרגות ביניהם ולכן הוצרך לדרוש כל א' לבדו כי עשרה שיושבין ועוסקין בתורה היא היותר מעולה שבכולן ואלו יש להן יתר שאת שהקב"ה מקדים אליהם כשיודע שרוצים להועד לעסוק בתורה ולכן הקדים ואמר אלהים נצב בעדת אל ולא אמר בעדת אל אלהים נצב ואין עדה פחותה מעשרה ועוד מעלה שנית לאלו כי השי"ת אינו יושב רק עומד בעמידה וכביכול הוא נצב ועומד והם יושבים כי לשון נצב ר"ל עומד. אמנם כשהם חמשה אינו כך רק שכינה שרויה ביניהם שנאמר ואגודתו על ארץ יסדה כי אגודתו הם ה' שהאדם אוגד בידו אחת שיש בה ה' אצבעות כמו שפי' המפרשים ועוד פי' כי בראש המקרא הוא אומר הבונה בשמים מעלותיו וגו' כלומר השכינה שהיא בשמים יורדת למטה כשיש אגודות עוסקים בתורה והרי מובן מן הפסוק שהעוסקים קדמו להשי"ת שכן הקדים ואמר ואגודתו מקודם ואח"כ באה השכינה ושרתה וז"ש אח"כ על ארץ יסדה וכשהם שלשה שעוסקין בתורה ירדו שתי מדרגות מהי' שבעשרה השם ית' קדם וגם הוא עומד עליהם בעמידה וכמ"ש אלהים נצב בעדת אל אמנם כשהם שלשה אז נאמר בקרב אלהים ישפוט שהכוונה שהם קדמו ולכן אמר בקרב אלהים שהם דיינים שכבר הם יושבין ועוסקין ואז הוא ישפוט בקרבם ובאומרו ישפוט בקרבם נראה שיושב ואינו עומד שכן הדיינים יושבין לדון ועדיין השי"ת נעשה שוה אליהם ונעשה דיין עמהם אמנם כשהם שנים אז ירדו שלשה מעלות והוא שהם קדמו כאמרו אז נדברו ואח"כ ויקשב ה' וישמע:
+**יש להבין** דלאשמעינן באחד שנא' בכל המקום וגו' ואנא ידענא דכל שכן שנים וכ"ש חמשה וכ"ש עשרה אמנם הענין הוא שאף שכולם שוים לטובה בזה דשכינה שרויה ביניהם עם כל זה יש הפרש והדרגות ביניהם ולכן הוצרך לדרוש כל א' לבדו כי עשרה שיושבין ועוסקין בתורה היא היותר מעולה שבכולן ואלו יש להן יתר שאת שהקב"ה מקדים אליהם כשיודע שרוצים להועד לעסוק בתורה ולכן הקדים ואמר אלהים נצב בעדת אל ולא אמר בעדת אל אלהים נצב ואין עדה פחותה מעשרה ועוד מעלה שנית לאלו כי השי"ת אינו יושב רק עומד בעמידה וכביכול הוא נצב ועומד והם יושבים כי לשון נצב ר"ל עומד. אמנם כשהם חמשה אינו כך רק שכינה שרויה ביניהם שנאמר ואגודתו על ארץ יסדה כי אגודתו הם ה' שהאדם אוגד בידו אחת שיש בה ה' אצבעות כמו שפי' המפרשים ועוד פי' כי בראש המקרא הוא אומר הבונה בשמים מעלותיו וגו' כלומר השכינה שהיא בשמים יורדת למטה כשיש אגודות עוסקים בתורה והרי מובן מן הפסוק שהעוסקים קדמו להשי"ת שכן הקדים ואמר ואגודתו מקודם ואח"כ באה השכינה ושרתה וז"ש אח"כ על ארץ יסדה וכשהם שלשה שעוסקין בתורה ירדו שתי מדרגות מהי' שבעשרה השם ית' קדם וגם הוא עומד עליהם בעמידה וכמ"ש אלהים נצב בעדת אל אמנם כשהם שלשה אז נאמר בקרב אלהים ישפוט שהכוונה שהם קדמו ולכן אמר בקרב אלהים שהם דיינים שכבר הם יושבין ועוסקין ואז הוא ישפוט בקרבם ובאומרו ישפוט בקרבם נראה שיושב ואינו עומד שכן הדיינים יושבין לדון ועדיין השי"ת נעשה שוה אליהם ונעשה דיין עמהם אמנם כשהם שנים אז ירדו שלשה מעלות והוא שהם קדמו כאמרו אז נדברו ואח"כ ויקשב ה' וישמע:
 
 
 ###### Midrash Shmuel on Avot 3:6:2
@@ -28823,7 +28959,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:6:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:6:2)
 
 
-**ומ"ש אשר אזכיר את שמי**כי היל"ל בכל המקום אשר תזכיר את שמי אבא אליך וברכתיך אלא בהיות כי צופה רשע לצדיק ומבקש להמיתו והוא היצה"ר המפתה לאדם לחטוא ולהרשיע כדי להמיתו וה' לא יעזבנו בידו ואדרבה מסייע אותו כדי שיעשה מצות ויעסוק בתורה ולכן אמר הפסוק אזכיר שהוא מן ההפעיל שהוא יוצא לאחר ולא אמר תזכיר והודיענו שהאדם העוסק בתורה ומזכיר שמו ית' כי כל התורה כולה שמותיו של הקב"ה שהוא ית' המסייעו והעושה אותו שיזכור את שמו ויעסוק בתורתו ולכן אמר אזכיר את שמי אבא אליך וברכתיך:
+**ומ"ש אשר אזכיר את שמי** כי היל"ל בכל המקום אשר תזכיר את שמי אבא אליך וברכתיך אלא בהיות כי צופה רשע לצדיק ומבקש להמיתו והוא היצה"ר המפתה לאדם לחטוא ולהרשיע כדי להמיתו וה' לא יעזבנו בידו ואדרבה מסייע אותו כדי שיעשה מצות ויעסוק בתורה ולכן אמר הפסוק אזכיר שהוא מן ההפעיל שהוא יוצא לאחר ולא אמר תזכיר והודיענו שהאדם העוסק בתורה ומזכיר שמו ית' כי כל התורה כולה שמותיו של הקב"ה שהוא ית' המסייעו והעושה אותו שיזכור את שמו ויעסוק בתורתו ולכן אמר אזכיר את שמי אבא אליך וברכתיך:
 
 
 ###### Midrash Shmuel on Avot 3:6:3
@@ -28839,7 +28975,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:6:4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:6:4)
 
 
-**והרב ר' משה אלשקאר ז"ל כתב ומנין שאפילו אחד וגו'**להבין שאפי' עם אחד שרוי' השכינה כשקורא בתורה כ"ש שנים וכ"ש שלשה או ה' או עשרה. יש מי שתירץ בא' לא נאמר בו כי אם אבא אליך וברכתיך דרך מקרה אמנם ילך מיד דוגמת המלך שנכנס למדינה ולוקח חפץ ממנה והולך לו ואינו מדבר עם שום אדם שבמדינה. ובשנים אמר ויקשב ה' וישמע וגו' דוגמת המלך ששומע בני המדינה והולך לו. ובשלשה אמר בקרב אלהים ישפוט רמז שמתעכב שם יותר אבל לא יעמדו רגליו על הארץ דוגמת המלך הרוכב על סוסו ושומע והולך לו. אמנם בחמשה נאמר ואגודתו על ארץ יסדה שעשה יסוד לבנין. ובעשרה נאמר נצב שהוא עומד שם תמיד דוגמת המלך העומד בעיר המלכות ששם הוא עיקר מלכותו וישיבתו. והכלל שאינו דומה מרובים העושים את המצוה למועטים העושים את המצוה עכ"ל:
+**והרב ר' משה אלשקאר ז"ל כתב ומנין שאפילו אחד וגו'** להבין שאפי' עם אחד שרוי' השכינה כשקורא בתורה כ"ש שנים וכ"ש שלשה או ה' או עשרה. יש מי שתירץ בא' לא נאמר בו כי אם אבא אליך וברכתיך דרך מקרה אמנם ילך מיד דוגמת המלך שנכנס למדינה ולוקח חפץ ממנה והולך לו ואינו מדבר עם שום אדם שבמדינה. ובשנים אמר ויקשב ה' וישמע וגו' דוגמת המלך ששומע בני המדינה והולך לו. ובשלשה אמר בקרב אלהים ישפוט רמז שמתעכב שם יותר אבל לא יעמדו רגליו על הארץ דוגמת המלך הרוכב על סוסו ושומע והולך לו. אמנם בחמשה נאמר ואגודתו על ארץ יסדה שעשה יסוד לבנין. ובעשרה נאמר נצב שהוא עומד שם תמיד דוגמת המלך העומד בעיר המלכות ששם הוא עיקר מלכותו וישיבתו. והכלל שאינו דומה מרובים העושים את המצוה למועטים העושים את המצוה עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 3:6:5
@@ -28855,7 +28991,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:6:6](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:6:6)
 
 
-**וה"ר אפרים גריס ומנין שאפילו חמשה שנאמר בקרב אלהים ישפוט**וכתב וכן פתרון המקרא אלהים נצב בעדת אל וגם נצב ועומד שם עם הדיינים בשעה שישפוטו שנאמר בקרב אלהים ישפוט וסתם דיינים הם חמשה כדברי רבי דתניא דיני ממונות בשלשה רבי אומר בה' כדי שיגמור הדין בג' אחר הרוב מנין אפי' ג' שנאמר ואגודתו על ארץ יסדה בשביל אגודתו שהם הצדיקים שיש להקב"ה בארץ יסדה לארץ וסתם אגודה ג' כמו שמצינו בלולב תלתא הוו אגד וכן אצל אגודת אזוב ג' גבעולים וכן תניא דבי ר' נתן עכ"ל:
+**וה"ר אפרים גריס ומנין שאפילו חמשה שנאמר בקרב אלהים ישפוט** וכתב וכן פתרון המקרא אלהים נצב בעדת אל וגם נצב ועומד שם עם הדיינים בשעה שישפוטו שנאמר בקרב אלהים ישפוט וסתם דיינים הם חמשה כדברי רבי דתניא דיני ממונות בשלשה רבי אומר בה' כדי שיגמור הדין בג' אחר הרוב מנין אפי' ג' שנאמר ואגודתו על ארץ יסדה בשביל אגודתו שהם הצדיקים שיש להקב"ה בארץ יסדה לארץ וסתם אגודה ג' כמו שמצינו בלולב תלתא הוו אגד וכן אצל אגודת אזוב ג' גבעולים וכן תניא דבי ר' נתן עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 3:6:7
@@ -28914,7 +29050,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:7:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:7:1)
 
 
-**אפשר**שיאמר ע"ד מ"ש ישעיה עליו השלום כי תראה ערום וכסיתו ומבשרך לא תתעלם כלומר תראה ערום וכסיתו אם יש ספוק בידך לכסות את עצמך תחלה אז אנכי מצוך כי תראה ערום וכסיתו ואם לאו לא תכסה את אחרים ותשאר אתה ערום רק ומבשרך לא תתעלם כי בשרך קודם לבשר אחרים כי צריך לאדם שלא יפזר כל ממונו ויטיל עצמו על הצבור וכן אמר שלמה המע"ה יש מפזר ונוסף עוד ולא אמר המפזר נוסף עוד אלא יש כלומר שיש במציאות וימצא לפעמים מפזר ונוסף עוד אמנם על הרוב החושך מיושר אך למחסור כלומר שחושך מיושר הנדבות אשר שערו רז"ל אחד מעשרה או על הרוב אחד מחמשה והמבזבז אל יבזבז יותר מחומש ומפזר הרבה אך למחסור כלומר יחסר המעות מכיסו ולא יהיה נוסף עוד:
+**אפשר** שיאמר ע"ד מ"ש ישעיה עליו השלום כי תראה ערום וכסיתו ומבשרך לא תתעלם כלומר תראה ערום וכסיתו אם יש ספוק בידך לכסות את עצמך תחלה אז אנכי מצוך כי תראה ערום וכסיתו ואם לאו לא תכסה את אחרים ותשאר אתה ערום רק ומבשרך לא תתעלם כי בשרך קודם לבשר אחרים כי צריך לאדם שלא יפזר כל ממונו ויטיל עצמו על הצבור וכן אמר שלמה המע"ה יש מפזר ונוסף עוד ולא אמר המפזר נוסף עוד אלא יש כלומר שיש במציאות וימצא לפעמים מפזר ונוסף עוד אמנם על הרוב החושך מיושר אך למחסור כלומר שחושך מיושר הנדבות אשר שערו רז"ל אחד מעשרה או על הרוב אחד מחמשה והמבזבז אל יבזבז יותר מחומש ומפזר הרבה אך למחסור כלומר יחסר המעות מכיסו ולא יהיה נוסף עוד:
 
 
 ###### Midrash Shmuel on Avot 3:7:2
@@ -28946,7 +29082,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:7:5](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:7:5)
 
 
-**ורבינו יונה ז"ל כתב שאמר תן לו משלו**ולא אמר מממונו כי מדבר עם העשיר שיתן צדקה כי שלו הוא הממון. ועם העני שאף אם אין לך ממון ליתן לעני דבר על לבו ונחמהו כענין ותפק לרעב נפשך כי נפשך שלו יתברך היא. וז"ש שאתה ושלך שלו:
+**ורבינו יונה ז"ל כתב שאמר תן לו משלו** ולא אמר מממונו כי מדבר עם העשיר שיתן צדקה כי שלו הוא הממון. ועם העני שאף אם אין לך ממון ליתן לעני דבר על לבו ונחמהו כענין ותפק לרעב נפשך כי נפשך שלו יתברך היא. וז"ש שאתה ושלך שלו:
 
 
 ###### Midrash Shmuel on Avot 3:7:6
@@ -28970,7 +29106,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:7:8](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:7:8)
 
 
-**רבינו עובדיה ז"ל נתן טענה על זאת דמאי דנקט מה נאה אילן זה וכו'**הוא הדין לכל שיחה בטלה אלא שדבר בהווה שדרך הולכי דרכים לדבר במה שרואים בעיניהם. ניר תלם המחרשה כמו נירו לכם ניר עכ"ל:
+**רבינו עובדיה ז"ל נתן טענה על זאת דמאי דנקט מה נאה אילן זה וכו'** הוא הדין לכל שיחה בטלה אלא שדבר בהווה שדרך הולכי דרכים לדבר במה שרואים בעיניהם. ניר תלם המחרשה כמו נירו לכם ניר עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 3:7:9
@@ -29045,7 +29181,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:8:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:8:1)
 
 
-**רבינו עובדיה ז"ל פי' כל השוכח דבר אחד ממשנתו בשביל שלא חזר עליו מעלין עליו כאלו מתחייב בנפשו**שמתוך שכחתו הוא בא להתיר את האסור ונמצאת תקלה באה על ידו ושגגתו עולה זדון. א"נ כאלו מתחייב בנפשו לפי שאותה משנה היתה משמרתו ועכשיו ששכחה אינה משמרתו. תקפה עליו משנתו שהיתה קשה עליו ומתוך הקושי שבה שכחה, עכ"ל:
+**רבינו עובדיה ז"ל פי' כל השוכח דבר אחד ממשנתו בשביל שלא חזר עליו מעלין עליו כאלו מתחייב בנפשו** שמתוך שכחתו הוא בא להתיר את האסור ונמצאת תקלה באה על ידו ושגגתו עולה זדון. א"נ כאלו מתחייב בנפשו לפי שאותה משנה היתה משמרתו ועכשיו ששכחה אינה משמרתו. תקפה עליו משנתו שהיתה קשה עליו ומתוך הקושי שבה שכחה, עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 3:8:2
@@ -29053,7 +29189,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:8:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:8:2)
 
 
-**והר"ר משה אלשקאר ז"ל פי' יכול אפי' תקפה עליו משנתו**כלומר שנתקשה עליו הבנת המשנה או הלימוד ולכך שכחה תלמוד לומר ופן יסורו. וי"מ יכול אפי' תקפה עליו משנתו פי' נתגברה עליו ואנסתו כמו אם יתקפו האחד וגו' ששכח מחמת חליו או אונס כגון רב יוסף ששכח למודו מחמת אונסו עכ"ל:
+**והר"ר משה אלשקאר ז"ל פי' יכול אפי' תקפה עליו משנתו** כלומר שנתקשה עליו הבנת המשנה או הלימוד ולכך שכחה תלמוד לומר ופן יסורו. וי"מ יכול אפי' תקפה עליו משנתו פי' נתגברה עליו ואנסתו כמו אם יתקפו האחד וגו' ששכח מחמת חליו או אונס כגון רב יוסף ששכח למודו מחמת אונסו עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 3:8:3
@@ -29104,7 +29240,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:9:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:9:1)
 
 
-**יש להבין**דנראה דלכאורה דהך משנה קשיא דיוקא דרישא אדיוקא דסיפא שמדיוקא דרישא משמע שאם באו שניהם כאחד אין חכמתו מתקיימת לפי שלא קדמה היראת חטא ומדיוקא דסיפא משמע באו כאחד חכמתו מתקיימת. ואפשר שר' חנינא אמר שמי שלקח הקצה הא' ויראת חטאו קודמת לחכמתו זה בהכרח כל חכמתו מתקיימת כי בשכר היראת חטא שקדמה מסייעין אותו מן השמים ואפי' אם מטבעו הוא להיות שכחן כי אוקמי גירסא סייעתא מן שמיא, ומי שלקח הקצה האחר וחכמתו קודמת ליראת חטאו זה אפי' אם מטבעו היה להיות פקח וזכרן משכחין אותו ממנו וזה עונש על שלא למד ע"מ לעשות שזה כוונת יראת חטאו קודמת לחכמתו כי כל למודו מעיקרא הוא לשמור ולעשות, אמנם אם באו שניהם כא' החכמה והיראה אז מניחין אותו כפי טבעו ואם הוא פקח כפי טבעו זוכרה ואם הוא שכחן מטבעו שוכחה. וסמך דברי רבי חנינא בן דוסא למאמר ר' דוסתאי לפי שאפשר שיאמר האדם השכחה גוברת על האדם ולמה יחשבוני למתחייב בנפשי כיון דלאו בדידי תליא מילתא כי הזכירה סייעתא דמן שמיא על כן בא ר' חנינא ואמר שענין השכחה והזכירה בדידיה תליא שאם יש בו יראת חטא חכמתו מתקיימת בו ומסייעין אותו מן השמים שלא ישכחנה. וסמך לזה אמר שהמע"ה בני תורתי אל תשכח ומצותי יצור לבך כלומר תדע לך בני שתורתי אל תשכח אם תעשה הדבר הזה ומצותי יצור לבך ואם אין יראת חטאו קודמת הוא סבה שאין חכמתו מתקיימת וישכחנה וא"כ ראוי הוא שכששכחה יעלה עליו הכתוב כאלו מתחייב בנפשו כיון שהוא גרם השכחה, ואפשר לומר דפליג ארבי דוסתאי לפי שרבי דוסתאי אמר שאם תקפה עליו משנתו מחמת הקושי שבא או מחמת חולי שאינו מתחייב בנפשו ורבי חנינא סובר שאפי' אם תקפה עליו משנתו ושכחה הוא היה הסיבה ומתחייב בנפשו לפי שאם היתה יראת חטאו קודמת לחכמתו בהכרח היו מסייעין אותו מן השמים והי' חכמתו מתקיימת בו.
+**יש להבין** דנראה דלכאורה דהך משנה קשיא דיוקא דרישא אדיוקא דסיפא שמדיוקא דרישא משמע שאם באו שניהם כאחד אין חכמתו מתקיימת לפי שלא קדמה היראת חטא ומדיוקא דסיפא משמע באו כאחד חכמתו מתקיימת. ואפשר שר' חנינא אמר שמי שלקח הקצה הא' ויראת חטאו קודמת לחכמתו זה בהכרח כל חכמתו מתקיימת כי בשכר היראת חטא שקדמה מסייעין אותו מן השמים ואפי' אם מטבעו הוא להיות שכחן כי אוקמי גירסא סייעתא מן שמיא, ומי שלקח הקצה האחר וחכמתו קודמת ליראת חטאו זה אפי' אם מטבעו היה להיות פקח וזכרן משכחין אותו ממנו וזה עונש על שלא למד ע"מ לעשות שזה כוונת יראת חטאו קודמת לחכמתו כי כל למודו מעיקרא הוא לשמור ולעשות, אמנם אם באו שניהם כא' החכמה והיראה אז מניחין אותו כפי טבעו ואם הוא פקח כפי טבעו זוכרה ואם הוא שכחן מטבעו שוכחה. וסמך דברי רבי חנינא בן דוסא למאמר ר' דוסתאי לפי שאפשר שיאמר האדם השכחה גוברת על האדם ולמה יחשבוני למתחייב בנפשי כיון דלאו בדידי תליא מילתא כי הזכירה סייעתא דמן שמיא על כן בא ר' חנינא ואמר שענין השכחה והזכירה בדידיה תליא שאם יש בו יראת חטא חכמתו מתקיימת בו ומסייעין אותו מן השמים שלא ישכחנה. וסמך לזה אמר שהמע"ה בני תורתי אל תשכח ומצותי יצור לבך כלומר תדע לך בני שתורתי אל תשכח אם תעשה הדבר הזה ומצותי יצור לבך ואם אין יראת חטאו קודמת הוא סבה שאין חכמתו מתקיימת וישכחנה וא"כ ראוי הוא שכששכחה יעלה עליו הכתוב כאלו מתחייב בנפשו כיון שהוא גרם השכחה, ואפשר לומר דפליג ארבי דוסתאי לפי שרבי דוסתאי אמר שאם תקפה עליו משנתו מחמת הקושי שבא או מחמת חולי שאינו מתחייב בנפשו ורבי חנינא סובר שאפי' אם תקפה עליו משנתו ושכחה הוא היה הסיבה ומתחייב בנפשו לפי שאם היתה יראת חטאו קודמת לחכמתו בהכרח היו מסייעין אותו מן השמים והי' חכמתו מתקיימת בו.
 
 
 ###### Midrash Shmuel on Avot 3:9:2
@@ -29176,7 +29312,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:9:10](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:9:10)
 
 
-**וה"ר יוסף ן' נחמיאש ז"ל כ' כל שיראת חטאו וכו'**שנאמר ראשית חכמה יראת ה' ואע"פ שאמרו אם אין חכמה אין יראה יתפרש שהחכם קודם שיחכם יש בו כח לקבל החכמה שהקב"ה נתן בו אותו הכח מתחלת הבריאה כמ"ש טיפה זו מה תהא עליה וכו'. וטעם אם אין חכמה אין יראה אם אין באדם אותו כח החכמה אין בו יראה שאין בור ירא חטא אבל כשיש בו החכמה בכח יהיה ירא שמים מתחלתו ושוב תצא החכמה מן הכח אל הפועל ואז חכמתו מתקיימת:
+**וה"ר יוסף ן' נחמיאש ז"ל כ' כל שיראת חטאו וכו'** שנאמר ראשית חכמה יראת ה' ואע"פ שאמרו אם אין חכמה אין יראה יתפרש שהחכם קודם שיחכם יש בו כח לקבל החכמה שהקב"ה נתן בו אותו הכח מתחלת הבריאה כמ"ש טיפה זו מה תהא עליה וכו'. וטעם אם אין חכמה אין יראה אם אין באדם אותו כח החכמה אין בו יראה שאין בור ירא חטא אבל כשיש בו החכמה בכח יהיה ירא שמים מתחלתו ושוב תצא החכמה מן הכח אל הפועל ואז חכמתו מתקיימת:
 
 
 ###### Midrash Shmuel on Avot 3:9:11
@@ -29208,7 +29344,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:9:14](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:9:14)
 
 
-**בפשט המשנה הזאת היה אפשר לפרש מעשיו מרובים מחכמתו כלו'**שרוב היום מטפל עצמו במעשה המצות ומיעוטו בלמוד החכמה ומן הראוי היה שכיון שרוב היום מטפל עצמו במעשה המצות והולך אחר המעשה ומתבטל מלמודו שישכח למודו וחכמתו, והשמיענו שכיון שאינו מתבטל מהלמוד רק בעבור המעשה חכמתו מתקיימת, אמנם כפי זה הפירוש קשה החלוקה האחרת טובא וכי בשביל שהאדם כל ימיו או רובם מתעסק בלמוד התורה ומיעוטם במעשה אין חכמתו מתקיימת והלא ת"ת כנגד כולם, לכן נראה שכונת פי' המשנה כל שמעשיו מרובין מחכמתו כלו' שמשתדל כל כך בקיום מעשה המצות דלא מבעיא שמקיים כל מה שיודע אלא אפי' בדברים אשר הוא מסופק ואינו יודע בהם הדין איך הוא מחמיר על עצמו כדי שלא יכשל באיסור של תורה נמצא שאיש זה מעשיו מרובים מחכמתו שאפי' יותר ממה שיודע מקיים ועושה ואיש כזה חכמתו מתקיימת אמנם כל שחכמתו מרובה ממעשיו, שאפי' מה שיודע לפעמים אינו מקיים אין חכמתו מתקיימת לפי שכל עוקר החכמה אינה רק בשביל המעשה וזה הואיל ואינו מקיימה אין חכמתו מתקיימת פי לא המדרש הוא העיקר אלא המעשה וע"כ אמר דהמע"ה הורני ה' דרך חקיך ולא אסתפק לשמרם עיקר המצוה לבד אלא אפי' המצות שהאדם דש בעקביו אשמור וז"ש ואצרנה עקב אפי' העקב שהם המצות שהאדם דש בעקביו כאמור:
+**בפשט המשנה הזאת היה אפשר לפרש מעשיו מרובים מחכמתו כלו'** שרוב היום מטפל עצמו במעשה המצות ומיעוטו בלמוד החכמה ומן הראוי היה שכיון שרוב היום מטפל עצמו במעשה המצות והולך אחר המעשה ומתבטל מלמודו שישכח למודו וחכמתו, והשמיענו שכיון שאינו מתבטל מהלמוד רק בעבור המעשה חכמתו מתקיימת, אמנם כפי זה הפירוש קשה החלוקה האחרת טובא וכי בשביל שהאדם כל ימיו או רובם מתעסק בלמוד התורה ומיעוטם במעשה אין חכמתו מתקיימת והלא ת"ת כנגד כולם, לכן נראה שכונת פי' המשנה כל שמעשיו מרובין מחכמתו כלו' שמשתדל כל כך בקיום מעשה המצות דלא מבעיא שמקיים כל מה שיודע אלא אפי' בדברים אשר הוא מסופק ואינו יודע בהם הדין איך הוא מחמיר על עצמו כדי שלא יכשל באיסור של תורה נמצא שאיש זה מעשיו מרובים מחכמתו שאפי' יותר ממה שיודע מקיים ועושה ואיש כזה חכמתו מתקיימת אמנם כל שחכמתו מרובה ממעשיו, שאפי' מה שיודע לפעמים אינו מקיים אין חכמתו מתקיימת לפי שכל עוקר החכמה אינה רק בשביל המעשה וזה הואיל ואינו מקיימה אין חכמתו מתקיימת פי לא המדרש הוא העיקר אלא המעשה וע"כ אמר דהמע"ה הורני ה' דרך חקיך ולא אסתפק לשמרם עיקר המצוה לבד אלא אפי' המצות שהאדם דש בעקביו אשמור וז"ש ואצרנה עקב אפי' העקב שהם המצות שהאדם דש בעקביו כאמור:
 
 
 ###### Midrash Shmuel on Avot 3:9:15
@@ -29291,7 +29427,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:10:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:10:1)
 
 
-**לב אבות כתב כי באומרו רוח הבריות נוחה הימנו**הורה שלא תלקח ראיה על היות האדם מדיני ודעתו מעורבת עם הבריות מהיות הבריות משבחים ומפארים אותו כי הרבה פעמים עושים כן מפחד ואימה ורוח אחרת היתה עמם לכן אמר שההוראה האמתית היא כל שרוח וחפץ ולב הבריות בקרבם נוחה הימנו אז רוח המקום שהוא בוחן לבות וכליות נוחה הימנו מזו אבל כל שאין רוח הבריות נוחה הימנו אע"פ שבפיהם ישבחוהו הקב"ה שיודע האמת אין רוחו נוחה הימנו:
+**לב אבות כתב כי באומרו רוח הבריות נוחה הימנו** הורה שלא תלקח ראיה על היות האדם מדיני ודעתו מעורבת עם הבריות מהיות הבריות משבחים ומפארים אותו כי הרבה פעמים עושים כן מפחד ואימה ורוח אחרת היתה עמם לכן אמר שההוראה האמתית היא כל שרוח וחפץ ולב הבריות בקרבם נוחה הימנו אז רוח המקום שהוא בוחן לבות וכליות נוחה הימנו מזו אבל כל שאין רוח הבריות נוחה הימנו אע"פ שבפיהם ישבחוהו הקב"ה שיודע האמת אין רוחו נוחה הימנו:
 
 
 ###### Midrash Shmuel on Avot 3:10:2
@@ -29323,7 +29459,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:10:5](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:10:5)
 
 
-**וכל שאין רוח הבריות נוחה הימנו אין רוח המקום נוחה הימנו**כלומר אותו האיש שאומר שלום עליך נפשי ואני וביתי נעבוד את ה' ומה לי להדריך לאחרים באופן שלא הדריך לשום אדם ומעולם לא נתן רוח לשום בריה מחמת וכביכול לא נתן נחת רוח למקום. ואין להקשות לפי פי' פשיטא דמתני' דלימא רישא ולשתוק מסיפא או איפכא. לפי שאפשר שכל שרוח הבריות נוחה הימנו בודאי שרוח המקום נוחה, אמנם אפשר שימצא מי שאין רוח הבריות נוחה הימנו ואפשר שהוא מפני רוב חסידותו עד קצה האחרון והבריות אין רוחן נוחה אלא בבינונית ולזה אין רוח הבריות נוחה הימנו אבל בודאי דרוח המקום נוחה הימנו, ע"כ הוצרך לכלול זה הכלל השוללי שמי שאין רוח הבריות נוחה הימנו אין רוח המקום נוחה הימנו ואי אשמועינן סיפא הוה אמינא תינח דכל שאין רוח הבריות נוחה הימנו אין רוח המקום נוחה הימנו אמנם הכלל החיובי אפשר שלא יהיה כולל לפי שאפשר לפעמים שיהיה רוח הבריות נוחה הימנו לפי שמראה סימני טהרה כחזיר ובקרבו ישים ארבו כי האדם יראה לעינים וה' יראה ללבב ע"כ השמיענו כללא דרישא להודיענו שהכלל הוא כלל אמיתי לעולם כי מי שכללות הבריות נוחה הימנו בודאי שהוא מפני שהוא צדיק גמור ותוכו כברו ורוח המקום נוחה הימנו כי קול המון כקול שדי:
+**וכל שאין רוח הבריות נוחה הימנו אין רוח המקום נוחה הימנו** כלומר אותו האיש שאומר שלום עליך נפשי ואני וביתי נעבוד את ה' ומה לי להדריך לאחרים באופן שלא הדריך לשום אדם ומעולם לא נתן רוח לשום בריה מחמת וכביכול לא נתן נחת רוח למקום. ואין להקשות לפי פי' פשיטא דמתני' דלימא רישא ולשתוק מסיפא או איפכא. לפי שאפשר שכל שרוח הבריות נוחה הימנו בודאי שרוח המקום נוחה, אמנם אפשר שימצא מי שאין רוח הבריות נוחה הימנו ואפשר שהוא מפני רוב חסידותו עד קצה האחרון והבריות אין רוחן נוחה אלא בבינונית ולזה אין רוח הבריות נוחה הימנו אבל בודאי דרוח המקום נוחה הימנו, ע"כ הוצרך לכלול זה הכלל השוללי שמי שאין רוח הבריות נוחה הימנו אין רוח המקום נוחה הימנו ואי אשמועינן סיפא הוה אמינא תינח דכל שאין רוח הבריות נוחה הימנו אין רוח המקום נוחה הימנו אמנם הכלל החיובי אפשר שלא יהיה כולל לפי שאפשר לפעמים שיהיה רוח הבריות נוחה הימנו לפי שמראה סימני טהרה כחזיר ובקרבו ישים ארבו כי האדם יראה לעינים וה' יראה ללבב ע"כ השמיענו כללא דרישא להודיענו שהכלל הוא כלל אמיתי לעולם כי מי שכללות הבריות נוחה הימנו בודאי שהוא מפני שהוא צדיק גמור ותוכו כברו ורוח המקום נוחה הימנו כי קול המון כקול שדי:
 
 
 ###### Midrash Shmuel on Avot 3:10:6
@@ -29339,7 +29475,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:10:7](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:10:7)
 
 
-**הרב רבי משה אלשקאר ז"ל כתב רבי דוסא בן הרכינס וכו'**אפשר לפרשו כנגד זמני האדם, כנגד זמן הילדות אמר שינה של שחרית הזהיר לאדם שיעור בשחרית שהוא זמן ילדותו יעור משנת אולתו ויתגבר, ע"ז אמרו ז"ל לעולם יזהר אדם בתפלת שחרית. והרמז מלבד הפשט שיחזור בתשובה בזמן ילדותו, וכנגד זמן העמידה אמר ויין של צהרים שהוא אמצעית היום וכנגד זה אז"ל אף בתפלת מנחה. וכנגד זמן הירידה והוא זמן השיבה והזקנה אמר שיחת הילדים וישיבת בתי כנסיות וכו' והטעם שאין תשוקת הזקן כי אם לשיח, וזהו שלא ירבה שיחה לא עם הילדים ולא עם עמי הארצות וזהו אמרם אף בתפלת ערבית עכ"ל. ואוסיף אני נופך משלי כפי פי' זה דנקט שינה בשחרית ויין בצהרים לפי שבתחלה אין כח היצה"ר כל כך גדול ואז בשחרית שהוא זמן הילדות אינו רק כאדם הישן לבד וזה ג"כ ישן בשנת אולתו והוא ניעור במעט מזעיר שמוכיחים אותו, אמנם לאיש אשר נמשך אחר עצת היצה"ר עד זמן הצהרים והוא זמן העמידה זה נמשל לשכור, ועליו אמר שלמה המלך עליו השלום הכוני בל חליתי הלמוני בל ידעתי כלומר שאפי' שהכוהו והלמוהו במכות נמרצות לא ידע ולא הרגיש בדבר מצד השכרות שבו ואפי' שיוכיחוהו ויכוהו לא יחזור בתשובה כי אז כח היצה"ר גדול עד מאד, וכן אז"ל לפתח חטאת רובץ כלומר לפתח חטאת כי תשש כחו כנקבה ואח"כ רובץ כי כחו כזכר ומתגבר על האדם ורובץ עליו וע"כ נקט יין בצהרים:
+**הרב רבי משה אלשקאר ז"ל כתב רבי דוסא בן הרכינס וכו'** אפשר לפרשו כנגד זמני האדם, כנגד זמן הילדות אמר שינה של שחרית הזהיר לאדם שיעור בשחרית שהוא זמן ילדותו יעור משנת אולתו ויתגבר, ע"ז אמרו ז"ל לעולם יזהר אדם בתפלת שחרית. והרמז מלבד הפשט שיחזור בתשובה בזמן ילדותו, וכנגד זמן העמידה אמר ויין של צהרים שהוא אמצעית היום וכנגד זה אז"ל אף בתפלת מנחה. וכנגד זמן הירידה והוא זמן השיבה והזקנה אמר שיחת הילדים וישיבת בתי כנסיות וכו' והטעם שאין תשוקת הזקן כי אם לשיח, וזהו שלא ירבה שיחה לא עם הילדים ולא עם עמי הארצות וזהו אמרם אף בתפלת ערבית עכ"ל. ואוסיף אני נופך משלי כפי פי' זה דנקט שינה בשחרית ויין בצהרים לפי שבתחלה אין כח היצה"ר כל כך גדול ואז בשחרית שהוא זמן הילדות אינו רק כאדם הישן לבד וזה ג"כ ישן בשנת אולתו והוא ניעור במעט מזעיר שמוכיחים אותו, אמנם לאיש אשר נמשך אחר עצת היצה"ר עד זמן הצהרים והוא זמן העמידה זה נמשל לשכור, ועליו אמר שלמה המלך עליו השלום הכוני בל חליתי הלמוני בל ידעתי כלומר שאפי' שהכוהו והלמוהו במכות נמרצות לא ידע ולא הרגיש בדבר מצד השכרות שבו ואפי' שיוכיחוהו ויכוהו לא יחזור בתשובה כי אז כח היצה"ר גדול עד מאד, וכן אז"ל לפתח חטאת רובץ כלומר לפתח חטאת כי תשש כחו כנקבה ואח"כ רובץ כי כחו כזכר ומתגבר על האדם ורובץ עליו וע"כ נקט יין בצהרים:
 
 
 ###### Midrash Shmuel on Avot 3:10:8
@@ -29414,7 +29550,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:11:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:11:1)
 
 
-**יש ספרים שכתוב בהם אע"פ שיש בידו תשובה ומע"ט אין לו חלק לעוה"ב**ונ"ל שהוא טעות כי אין לך דבר עומד בפני התשובה כמאמרם ז"ל במקומות רבים. ועוד דלמה נקט כל אלו הדברים בלשון הוה המחלל המבזה המלבין וכו' הל"ל מי שחילל את הקדשים וכו' מי שביזה את המועדות שהרי אחר שחילל או ביזה שוב אינו מועיל לו התשובה אע"פ שחזר בו ומדקאמר בלשון הוה המחלל והמבזה וכו' נראה שמה שאין לו חלק לעוה"ב הוא מפני שעודנו מחזיק ברשעתו ועדיין הוא מחלל ומבזה אמנם אם היה עושה תשובה אין לך דבר שעומד בפני התשובה.
+**יש ספרים שכתוב בהם אע"פ שיש בידו תשובה ומע"ט אין לו חלק לעוה"ב** ונ"ל שהוא טעות כי אין לך דבר עומד בפני התשובה כמאמרם ז"ל במקומות רבים. ועוד דלמה נקט כל אלו הדברים בלשון הוה המחלל המבזה המלבין וכו' הל"ל מי שחילל את הקדשים וכו' מי שביזה את המועדות שהרי אחר שחילל או ביזה שוב אינו מועיל לו התשובה אע"פ שחזר בו ומדקאמר בלשון הוה המחלל והמבזה וכו' נראה שמה שאין לו חלק לעוה"ב הוא מפני שעודנו מחזיק ברשעתו ועדיין הוא מחלל ומבזה אמנם אם היה עושה תשובה אין לך דבר שעומד בפני התשובה.
 
 
 ###### Midrash Shmuel on Avot 3:11:2
@@ -29481,7 +29617,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:12:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:12:1)
 
 
-**אפשר**שבא להיישיר את האדם איך יתנהג בענין המדיניות עם בני האדם ואמר למי שהוא ראש וגדול ממך הוי קל אליו לשמוע למצותיו וכל אשר יאמר אליך עשה ואם הוא קטן ממך בשנים ועם כל זה רוצה להתגאות עליך עם כל זה תהיה נוח לילדותו ולנערותו. והיה תשחורת מלשון כי הילדות והשחרות שנאמר על הנערות. ואחר שהזהיר על הקטן ועל הגדול בא להזהיר על שאר כללות בני אדם דבר השוה לכל נפש וזהו שאמר והוי מקבל את כל האדם בשמחה כי לענין שיקבלם בשמחה כולם שוים הקטנים עם הגדולים והבינונים:
+**אפשר** שבא להיישיר את האדם איך יתנהג בענין המדיניות עם בני האדם ואמר למי שהוא ראש וגדול ממך הוי קל אליו לשמוע למצותיו וכל אשר יאמר אליך עשה ואם הוא קטן ממך בשנים ועם כל זה רוצה להתגאות עליך עם כל זה תהיה נוח לילדותו ולנערותו. והיה תשחורת מלשון כי הילדות והשחרות שנאמר על הנערות. ואחר שהזהיר על הקטן ועל הגדול בא להזהיר על שאר כללות בני אדם דבר השוה לכל נפש וזהו שאמר והוי מקבל את כל האדם בשמחה כי לענין שיקבלם בשמחה כולם שוים הקטנים עם הגדולים והבינונים:
 
 
 ###### Midrash Shmuel on Avot 3:12:2
@@ -29572,7 +29708,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:13:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:13:1)
 
 
-**רבינו יונה ז"ל כתב שחוק וקלות ראש וכו'**אבל כובד ראש והיראה הוא סייג לעריות שכל זאת המשנה מדברת בסייגים עכ"ל. כוונתו ז"ל פשוטה שרצה לתת קשר אמיץ במ"ש שחוק וקלות ראש מרגילין לערוה כדי שיהיה למוסר זה שייכות וקשר עם כל שאר דברי המשנה. ופי' הוא ז"ל שמכלל הן אתה שומע לאו ומכלל אומרו שהשחוק והקלות ראש מרגילין לערוה אתה שומע שהפכו והוא הכובד ראש והיראה שהוא סייג לעריות ונמצא שכל דברי המשנה מדברת בסייגים עכ"ל:
+**רבינו יונה ז"ל כתב שחוק וקלות ראש וכו'** אבל כובד ראש והיראה הוא סייג לעריות שכל זאת המשנה מדברת בסייגים עכ"ל. כוונתו ז"ל פשוטה שרצה לתת קשר אמיץ במ"ש שחוק וקלות ראש מרגילין לערוה כדי שיהיה למוסר זה שייכות וקשר עם כל שאר דברי המשנה. ופי' הוא ז"ל שמכלל הן אתה שומע לאו ומכלל אומרו שהשחוק והקלות ראש מרגילין לערוה אתה שומע שהפכו והוא הכובד ראש והיראה שהוא סייג לעריות ונמצא שכל דברי המשנה מדברת בסייגים עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 3:13:2
@@ -29588,7 +29724,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:13:3](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:13:3)
 
 
-**ואמר מעשרות סייג לעושר**כלומר אף אם כפי השכל האנושי המעשר ממונו הוא סיבה לעוני שאותו המעשר יתחסר ממנו שהוא פריצת גדר העושר עם כל זה האמת הוא להפך כי המעשרות הם סייג וגדר לעושר. וכן אמר הכתוב עשר תעשר והכוונה עשר בשביל שתתעשר ועל זה כוון שהמע"ה שאמר יש מתעשר ואין כל מתרושש והון רב כלומר יש איש שבעיני האנשים יראה שהוא מתעשר ושישיג עושר רב וזה במה שרואים אותו שאינו מפזר את ממונו רק שומרו כבבת עינו ואינו מהנה לשום אדם מממונו ואפי' לעניים וזה האיש נראה בעיני האנשים שהוא מתעשר והולך ואין כל כלומר אדרבה הוא להפך כי תחשוב כאלו אין כל מאומה בידו כי הכל יאבד מהרה לפי שאינו עושה צדקה ויש מתרושש והון רב כלומר שבעיני האנשים נראה להם ממעשיו כי הוא מתרושש בראותם כי הוא מפזר הון עתק לצדקה ואדרבה הוא להפך כי אותו שנראה שהוא מתרושש ישיג הון רב לפי שהאמת הוא מה שאמר הכתוב עשר בשביל שתתעשר ז"ש מעשרות סייג לעושר וכו'. ואל זה כוון דהמע"ה במה שאמר ה' צלך על יד ימינך ושמעתי בזה שהוא יתברך כצל לעולם על יד ימינו של אדם כי הצל עושה כל מה שהאדם עושה אם הוא פותח ידו נראה בצל כמו יד פתוחה ואם הוא קופץ ידו נראה בצל ג"כ יד סתומה וכן הוא יתברך הוא צלך על יד ימינך ועושה כל מה שימינך עושה אם אתה פותח יד ימינך לפזר צדקה לעניים אף הוא יתברך פותח ידו לתת לך ואם אתה קופץ ידך מליתן לעניים גם הוא קופץ ידו ואינו נותן לך וכן נדרים סייג לפרישות הכוונה כי אפי' אם השכל האנושי יגזור שכשאדם מושבע על שום דבר עבירה שלא יעשנה אז יצרו תוקפו לעבור עליה ולפעמים יצרו מתגבר עליו ועובר על אותה העבירה מה שלא היה עושה אותה אם לא היה נשבע על כן אמר ר"ע שאין הדבר כן רק נדרים הם סייג לפרישות כלומר להיות פרוש מכל עבירות שבעולם וכמו שנשבעו ליצרם אותם שמצינו בגמרא שיותר נקל הוא ליצר הרע לפתות לאדם כשאינו מושבע מכשהוא מושבע ועומד וז"ש נדרים סייג לפרישות והענין הוא כי פרישות תקרא מילא דחסידותא והחסידים העושים לפנים מן השורה יקראו פרושים ואמר שאם הנדרים הם סייג לפרישות כלומר אחר שהאדם הוא איש תם וישר אז אם ידור נדר לפרוש עצמו אפי' במותר לו ולהיות חסיד ופרוש אז טוב לו הנדר שמפני הנדר שנדר יקיים דברו ואל יעבור על נדרו בודאי אמנם מי שעתה הוא מתחיל להיות דורך בדרכי ה' זה טוב לו שלא ידור לפי שעדיין לא הורגל לכבוש את יצרו ואפשר שאולי יפותה ויוסיף על חטאתו פשע שיעבור הנדר ובזה לא קשיא מה שאמרו ז"ל הנודר כאלו בנה במה כי לא דברו באיש כזה כמו שאמרנו ומה גם שנראה ששם איירי בנודר לצדקה ולא קשה כלל:
+**ואמר מעשרות סייג לעושר** כלומר אף אם כפי השכל האנושי המעשר ממונו הוא סיבה לעוני שאותו המעשר יתחסר ממנו שהוא פריצת גדר העושר עם כל זה האמת הוא להפך כי המעשרות הם סייג וגדר לעושר. וכן אמר הכתוב עשר תעשר והכוונה עשר בשביל שתתעשר ועל זה כוון שהמע"ה שאמר יש מתעשר ואין כל מתרושש והון רב כלומר יש איש שבעיני האנשים יראה שהוא מתעשר ושישיג עושר רב וזה במה שרואים אותו שאינו מפזר את ממונו רק שומרו כבבת עינו ואינו מהנה לשום אדם מממונו ואפי' לעניים וזה האיש נראה בעיני האנשים שהוא מתעשר והולך ואין כל כלומר אדרבה הוא להפך כי תחשוב כאלו אין כל מאומה בידו כי הכל יאבד מהרה לפי שאינו עושה צדקה ויש מתרושש והון רב כלומר שבעיני האנשים נראה להם ממעשיו כי הוא מתרושש בראותם כי הוא מפזר הון עתק לצדקה ואדרבה הוא להפך כי אותו שנראה שהוא מתרושש ישיג הון רב לפי שהאמת הוא מה שאמר הכתוב עשר בשביל שתתעשר ז"ש מעשרות סייג לעושר וכו'. ואל זה כוון דהמע"ה במה שאמר ה' צלך על יד ימינך ושמעתי בזה שהוא יתברך כצל לעולם על יד ימינו של אדם כי הצל עושה כל מה שהאדם עושה אם הוא פותח ידו נראה בצל כמו יד פתוחה ואם הוא קופץ ידו נראה בצל ג"כ יד סתומה וכן הוא יתברך הוא צלך על יד ימינך ועושה כל מה שימינך עושה אם אתה פותח יד ימינך לפזר צדקה לעניים אף הוא יתברך פותח ידו לתת לך ואם אתה קופץ ידך מליתן לעניים גם הוא קופץ ידו ואינו נותן לך וכן נדרים סייג לפרישות הכוונה כי אפי' אם השכל האנושי יגזור שכשאדם מושבע על שום דבר עבירה שלא יעשנה אז יצרו תוקפו לעבור עליה ולפעמים יצרו מתגבר עליו ועובר על אותה העבירה מה שלא היה עושה אותה אם לא היה נשבע על כן אמר ר"ע שאין הדבר כן רק נדרים הם סייג לפרישות כלומר להיות פרוש מכל עבירות שבעולם וכמו שנשבעו ליצרם אותם שמצינו בגמרא שיותר נקל הוא ליצר הרע לפתות לאדם כשאינו מושבע מכשהוא מושבע ועומד וז"ש נדרים סייג לפרישות והענין הוא כי פרישות תקרא מילא דחסידותא והחסידים העושים לפנים מן השורה יקראו פרושים ואמר שאם הנדרים הם סייג לפרישות כלומר אחר שהאדם הוא איש תם וישר אז אם ידור נדר לפרוש עצמו אפי' במותר לו ולהיות חסיד ופרוש אז טוב לו הנדר שמפני הנדר שנדר יקיים דברו ואל יעבור על נדרו בודאי אמנם מי שעתה הוא מתחיל להיות דורך בדרכי ה' זה טוב לו שלא ידור לפי שעדיין לא הורגל לכבוש את יצרו ואפשר שאולי יפותה ויוסיף על חטאתו פשע שיעבור הנדר ובזה לא קשיא מה שאמרו ז"ל הנודר כאלו בנה במה כי לא דברו באיש כזה כמו שאמרנו ומה גם שנראה ששם איירי בנודר לצדקה ולא קשה כלל:
 
 
 ###### Midrash Shmuel on Avot 3:13:4
@@ -29596,7 +29732,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:13:4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:13:4)
 
 
-**סייג לחכמה שתיקה.**כלומר אף אם כפי השכל האנושי עיקר השגת החכמה תהיה בדבור כי שואל ומשיב ומתווכח עם כל זה אין האמת כך רק הסייג של החכמה להשיגה היא השתיקה ולכן היה אומר בנו של רבן גמליאל כל ימי גדלתי בין החכמים ואף אם בענין החכמה היה נראה כי לא מצאתי לה טוב אלא מהדבור ע"כ אמר שהוא להפך ולא מצא לגוף טוב משתיקה מכוון עם מ"ש ר"ע סייג לחכמה שתיקה. ומה שהקדים הסייג ואמר סייג לחכמה שתיקה וכפי סדר החלוקות האחרות היל"ל שתיקה סייג לחכמה הכוונה להודיענו ולהשמיענו חדוש גדול מה שלא השמיענו באחרות והוא שבחלוקות האחרות אף אם אמר שהמסורת הוא סייג לתורה אפשר ג"כ שיהיה לתורה סייגים אחרים ולא מפני שאמר שהמסורת הוא סייג לתורה לא מפני זה שלל שלא ימצאו סייגים אחרים לתורה וכן בעושר אף אם אמר שמעשרות סייג לעושר אפשר שדברים אחרים ג"כ יהיו סייג לעושר אמנם בענין החכמה נקט הסייג בתחלת דבריו ואמר הסייג של החכמה היא השתיקה לשלול שזו היא הסייג לחכמה ולא דבר אחר. אחר כך מצאתי לחסיד זלה"ה שכתב כן לדקדוק זה:
+**סייג לחכמה שתיקה.** כלומר אף אם כפי השכל האנושי עיקר השגת החכמה תהיה בדבור כי שואל ומשיב ומתווכח עם כל זה אין האמת כך רק הסייג של החכמה להשיגה היא השתיקה ולכן היה אומר בנו של רבן גמליאל כל ימי גדלתי בין החכמים ואף אם בענין החכמה היה נראה כי לא מצאתי לה טוב אלא מהדבור ע"כ אמר שהוא להפך ולא מצא לגוף טוב משתיקה מכוון עם מ"ש ר"ע סייג לחכמה שתיקה. ומה שהקדים הסייג ואמר סייג לחכמה שתיקה וכפי סדר החלוקות האחרות היל"ל שתיקה סייג לחכמה הכוונה להודיענו ולהשמיענו חדוש גדול מה שלא השמיענו באחרות והוא שבחלוקות האחרות אף אם אמר שהמסורת הוא סייג לתורה אפשר ג"כ שיהיה לתורה סייגים אחרים ולא מפני שאמר שהמסורת הוא סייג לתורה לא מפני זה שלל שלא ימצאו סייגים אחרים לתורה וכן בעושר אף אם אמר שמעשרות סייג לעושר אפשר שדברים אחרים ג"כ יהיו סייג לעושר אמנם בענין החכמה נקט הסייג בתחלת דבריו ואמר הסייג של החכמה היא השתיקה לשלול שזו היא הסייג לחכמה ולא דבר אחר. אחר כך מצאתי לחסיד זלה"ה שכתב כן לדקדוק זה:
 
 
 ###### Midrash Shmuel on Avot 3:13:5
@@ -29604,7 +29740,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:13:5](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:13:5)
 
 
-**ואפשר לפרש מסורת סייג לתורה**לפי שאין לו לאדם לחדש דינים מדעתו אלא מה שמסר לו רבו ועל מה שלא שמע יאמר לא שמעתי וכמו שאמר בספר הזוהר לא שמענא ולא אימא ולכן אר"ע מסורת סייג לתורה כלומר המסורת שהיא תורה שבעל פה שנמסרה לו מפה אל פה מרבותיו הוא סייג וגדר לתורה לומר שעד פה יבא ולא יוסיף. נדרים סייג לפרישות כלומר הסייג והגדר שיוכל האדם לומר שכבר הגיע לפרישות ולתכלית החסידות הם הנדרים שכיון שהגיע למדה זו שכבש את יצרו לנדור נדר כנגדו כבר הגיע לפרישות מפני שיצרו של אדם מתגבר עליו לומר שיקיים המצוה מבלי קבלת נדר שיותר טוב לו שיקיימם בדרך בחירה ורצון משיאסור אסר על נפשו ולכן כל עיקר הפרישות תלוי עד שיכבוש את יצרו ויעשה האדם ויתרצה לידור נדרים כנגד יצרו הרע. סייג לחכמה שתיקה כלומר הדבר אשר אם ישיג אותו האדם יוכל להאמר עליו שכבר השיג לתכלית מעלת סייג החכמה ויחכם מכל האדם היא השתיקה:
+**ואפשר לפרש מסורת סייג לתורה** לפי שאין לו לאדם לחדש דינים מדעתו אלא מה שמסר לו רבו ועל מה שלא שמע יאמר לא שמעתי וכמו שאמר בספר הזוהר לא שמענא ולא אימא ולכן אר"ע מסורת סייג לתורה כלומר המסורת שהיא תורה שבעל פה שנמסרה לו מפה אל פה מרבותיו הוא סייג וגדר לתורה לומר שעד פה יבא ולא יוסיף. נדרים סייג לפרישות כלומר הסייג והגדר שיוכל האדם לומר שכבר הגיע לפרישות ולתכלית החסידות הם הנדרים שכיון שהגיע למדה זו שכבש את יצרו לנדור נדר כנגדו כבר הגיע לפרישות מפני שיצרו של אדם מתגבר עליו לומר שיקיים המצוה מבלי קבלת נדר שיותר טוב לו שיקיימם בדרך בחירה ורצון משיאסור אסר על נפשו ולכן כל עיקר הפרישות תלוי עד שיכבוש את יצרו ויעשה האדם ויתרצה לידור נדרים כנגד יצרו הרע. סייג לחכמה שתיקה כלומר הדבר אשר אם ישיג אותו האדם יוכל להאמר עליו שכבר השיג לתכלית מעלת סייג החכמה ויחכם מכל האדם היא השתיקה:
 
 
 ###### Midrash Shmuel on Avot 3:13:6
@@ -29612,7 +29748,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:13:6](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:13:6)
 
 
-**והחסיד ז"ל כתב שחוק וקלות ראש מרגילין כו'**ענינו אצלי כי רוב האנשים בטבעם יראים מהחטאים ונשמרים מהם כהשמר מן הסכנות והיצר הרע מרגיל האדם בעבירות ומבטיחו מן הסכנה דמיון הנכנס במים שבהתחלתו תסמר שערת בשרו וכשיורגל לא יחוש ארז"ל כל העובר עבירה ושנה בה נעשית לו כהיתר וכן עשה מפתה הראשון לחוה דחפה ונגעה בעץ אמר לה הרי לך ראיה שלא תמותון וזהו מרגילין לערוה. מסורת היא הקבלה ונקרא כן כי אין מקבל אם אין נותן ולכן נקרא פעם על שם המקבל ופעם על שם הנותן כך שמעתי והנאני. ואני כבר פירשתי שנקרא מסורת כי המקבלה חייב ליתנה לאחר ואחר לאחר עד סוף כל הדורות. סייג גדר וחיזוק כך פירש רש"י ז"ל וכל הנזכר בזו המשנה כך משפטו כי המסורת חיזוק לתורה לסתום פי הסוברים בה סברות אשר לא כדת.
+**והחסיד ז"ל כתב שחוק וקלות ראש מרגילין כו'** ענינו אצלי כי רוב האנשים בטבעם יראים מהחטאים ונשמרים מהם כהשמר מן הסכנות והיצר הרע מרגיל האדם בעבירות ומבטיחו מן הסכנה דמיון הנכנס במים שבהתחלתו תסמר שערת בשרו וכשיורגל לא יחוש ארז"ל כל העובר עבירה ושנה בה נעשית לו כהיתר וכן עשה מפתה הראשון לחוה דחפה ונגעה בעץ אמר לה הרי לך ראיה שלא תמותון וזהו מרגילין לערוה. מסורת היא הקבלה ונקרא כן כי אין מקבל אם אין נותן ולכן נקרא פעם על שם המקבל ופעם על שם הנותן כך שמעתי והנאני. ואני כבר פירשתי שנקרא מסורת כי המקבלה חייב ליתנה לאחר ואחר לאחר עד סוף כל הדורות. סייג גדר וחיזוק כך פירש רש"י ז"ל וכל הנזכר בזו המשנה כך משפטו כי המסורת חיזוק לתורה לסתום פי הסוברים בה סברות אשר לא כדת.
 
 
 ###### Midrash Shmuel on Avot 3:13:7
@@ -29620,7 +29756,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:13:7](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:13:7)
 
 
-**מעשרות סייג לעושר**אין בכל המצות מצוה תפעל לשעתה כמצות הצדקה והיא מן הדברים שאדם אוכל פירותיהם בעולם הזה והקרן קיימת לו לעולם הבא וכן הבטיח ישעיה הנביא ע"ה והלך לפניך צדקך ירצה לפניך לעיניך שתצליח מיד בכל דרכיך והוא מלשון אשר ילכו לפנינו אמרו ערב רב אין אנו צריכים אלהים נסתר מנגד עינינו אלא אשר ילכו לפנינו ונראה תמיד לעינינו וז"א והלך לפניך צדקך וייעד אח"כ כבוד ה' יאספך והשביע בצחצחות נפשך והוא האור הגדול ולכן כפל הלשון לחוזק האור:
+**מעשרות סייג לעושר** אין בכל המצות מצוה תפעל לשעתה כמצות הצדקה והיא מן הדברים שאדם אוכל פירותיהם בעולם הזה והקרן קיימת לו לעולם הבא וכן הבטיח ישעיה הנביא ע"ה והלך לפניך צדקך ירצה לפניך לעיניך שתצליח מיד בכל דרכיך והוא מלשון אשר ילכו לפנינו אמרו ערב רב אין אנו צריכים אלהים נסתר מנגד עינינו אלא אשר ילכו לפנינו ונראה תמיד לעינינו וז"א והלך לפניך צדקך וייעד אח"כ כבוד ה' יאספך והשביע בצחצחות נפשך והוא האור הגדול ולכן כפל הלשון לחוזק האור:
 
 
 ###### Midrash Shmuel on Avot 3:13:8
@@ -29671,7 +29807,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:14:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:14:1)
 
 
-**ראוי**להבין למה כפל כי היה די שיאמר חביב אדם שנברא בצלם שנאמר כי בצלם אלהים וגומר או יאמר חבה יתירה נודעת לו לאדם שנברא בצלם שנאמר וכו'. ועוד אמאי לא קאמר חביב אדם שנברא בצלם אלהים חבה יתירה נודעת לו שנברא בצלם אלהים וראיית הכתוב מפורשת דקאמר כי בצלם אלהים עשה את האדם וא"כ כיון שעיקר החביבות הוא על היותו חקוק בצלם אלהים למה כשהזכיר החיבה לא זכר הכינוי של אלהים. ועוד ראוי לעורר למה לא הביא ראיה מהפסוקים הקודמים דקאמר נעשה אדם בצלמנו כדמותנו וכתיב ויברא אלהים את האדם בצלמו בצלם אלהים ברא אותו ונקט הפסוק האחרון שבתורה:
+**ראוי** להבין למה כפל כי היה די שיאמר חביב אדם שנברא בצלם שנאמר כי בצלם אלהים וגומר או יאמר חבה יתירה נודעת לו לאדם שנברא בצלם שנאמר וכו'. ועוד אמאי לא קאמר חביב אדם שנברא בצלם אלהים חבה יתירה נודעת לו שנברא בצלם אלהים וראיית הכתוב מפורשת דקאמר כי בצלם אלהים עשה את האדם וא"כ כיון שעיקר החביבות הוא על היותו חקוק בצלם אלהים למה כשהזכיר החיבה לא זכר הכינוי של אלהים. ועוד ראוי לעורר למה לא הביא ראיה מהפסוקים הקודמים דקאמר נעשה אדם בצלמנו כדמותנו וכתיב ויברא אלהים את האדם בצלמו בצלם אלהים ברא אותו ונקט הפסוק האחרון שבתורה:
 
 
 ###### Midrash Shmuel on Avot 3:14:2
@@ -29759,7 +29895,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:14:12](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:14:12)
 
 
-**ואפשר לפרש שנקראו בנים למקום**כלומר חושבים שקראם בנים בדרך השאלה לבד לפי שהם חביבין לפניו וזאת היא חבה אחת הן לו יהי כדבריהם אבל חבה יתירה נודעת להם לישראל שיודעים הדבר בשורשו ושהם בנים ממש ולא בדרך השאלה מסבת הנשמה היותה מאתו ית' וזהו פי' הפסוק שאמר בנים אתם לה' אלהיכם ולכן לא תתגודדו ולא תשימו קרחה בין עיניכם למת לפי שאף אם מת הגוף הנפש שהיא העיקר לא מתה לפי שבנים אתם לה' אלהיכם וכמו שהוא חי וקים לנצח נצחים כן נשמתכם קיימת לעד לחזות בנועם ה' ולבקר בהיכלו וזה שאמרו נודעת להם כי אין מי שידע שהם בנים ממש אלא הם לבדם:
+**ואפשר לפרש שנקראו בנים למקום** כלומר חושבים שקראם בנים בדרך השאלה לבד לפי שהם חביבין לפניו וזאת היא חבה אחת הן לו יהי כדבריהם אבל חבה יתירה נודעת להם לישראל שיודעים הדבר בשורשו ושהם בנים ממש ולא בדרך השאלה מסבת הנשמה היותה מאתו ית' וזהו פי' הפסוק שאמר בנים אתם לה' אלהיכם ולכן לא תתגודדו ולא תשימו קרחה בין עיניכם למת לפי שאף אם מת הגוף הנפש שהיא העיקר לא מתה לפי שבנים אתם לה' אלהיכם וכמו שהוא חי וקים לנצח נצחים כן נשמתכם קיימת לעד לחזות בנועם ה' ולבקר בהיכלו וזה שאמרו נודעת להם כי אין מי שידע שהם בנים ממש אלא הם לבדם:
 
 
 ###### Midrash Shmuel on Avot 3:14:13
@@ -29783,7 +29919,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:14:15](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:14:15)
 
 
-**אפשר שנקראת התורה כלי חמדה**לפי שכל מה שמשיג האדם בה הוא סיבה לחמוד אותה יותר ויותר ובאהבתו ישגה תמיד ויחמוד להשיגה. ועוד שאפי' חי האדם אלף שנים פעמים לא יוכל להשיג את כולה כי אין לה קץ ותכלית וכמאמר דהמע"ה לכל תכלה ראיתי קץ אמנם התורה רחבה מצותך מאד ואפשר דנקט מצותך ולא תורתך להשמיענו שאפי' מצוה א' לבד אין לה קץ ותכלית וכ"ש כל התורה כלה כי ארוכה מארץ מדה ורחבה מני ים ובהיות שא"א להשיג את כולה ולעולם האדם הוא עומד בחמדה להשיג זה ולידע מה שעדיין לא ידע על כן נקראת כלי חמדה:
+**אפשר שנקראת התורה כלי חמדה** לפי שכל מה שמשיג האדם בה הוא סיבה לחמוד אותה יותר ויותר ובאהבתו ישגה תמיד ויחמוד להשיגה. ועוד שאפי' חי האדם אלף שנים פעמים לא יוכל להשיג את כולה כי אין לה קץ ותכלית וכמאמר דהמע"ה לכל תכלה ראיתי קץ אמנם התורה רחבה מצותך מאד ואפשר דנקט מצותך ולא תורתך להשמיענו שאפי' מצוה א' לבד אין לה קץ ותכלית וכ"ש כל התורה כלה כי ארוכה מארץ מדה ורחבה מני ים ובהיות שא"א להשיג את כולה ולעולם האדם הוא עומד בחמדה להשיג זה ולידע מה שעדיין לא ידע על כן נקראת כלי חמדה:
 
 
 ###### Midrash Shmuel on Avot 3:14:16
@@ -29823,7 +29959,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:14:20](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:14:20)
 
 
-**ואפשר ג"כ שכוון במ"ש חביבין ישראל שניתן להם כלי חמדה**כלומר שכלי חמדה זה לא כל החומד אותו ורצונו ליטלו נוטלו רק לא ניתן אלא ישראל לבד ולא לאחרים אפי' שיקיימו התורה וז"ש שניתן להם ולא לאחרים. ועוד חבה יתירה נודעת להם יותר מזו שנתן להם כלי חמדה שבו נברא העולם. והכונה שנתן להם לחכמים ולישראל לדרשה ולפרשה והביא ראיה מן הפסוק כי לקח טוב נתתי לכם כלומר נתתיה לכם לפרשה, ואמר תורתי אל תעזובו כלו' אף מה שאתם מפרשים בההיא תורתי כענין שאז"ל ערבים עלי דברי דודים יותר מיינה של תורה וכענין מה שאמר הכתוב לא תסור מן הדבר אשר יגידו לך ימין ושמאל. ולזה אפשר שכוונו במה שאז"ל בהגדת פסח אלו קרבנו לפני הר סיני ולא נתן לנו את התורה דיינו דמאי דיינו דקאמר והרי מה הועילו בקריבתן לפני הר סיני בלא קבלת התורה. אמנם עם מה שאמרנו הוא מתיישב כי לב' דברים זכו ישראל. א' שקרבנו לפני הר סיני והיא קבלת התורה כי מבלתה אין תועלת בקריבה ועוד ב' שנתן לנו כלו' ניתנה מתנה לישראל לבד ולא כל הרוצה ליטול את השם נוטל כי תורה צוה לנו משה מורשה ואמרו ז"ל אל תקרי מורשה אלא מאורשה שהתורה היא כמו אשה מאורשה שלא יוכל שום אחר לעסוק בה אם לא שיהיה נקי וטהר לבב ועל כן אנו אומרים אלו קרבנו לפני הר סיני וכו' ולא נתן לנו את התורה כלומר אף אם לא נתנה לנו בפרטות דיינו. אי נמי לא נתן לנו לפרשה ולדרשה. וגם לזה אפשר שכוונו אנשי כנסת הגדולה בתיקון ברכת התורה שתקנו לומר אשר בחר בנו מכל העמים ונתן לנו את תורתו כלומר שנתנה לנו במתנה גמורה לפרש ולדרוש בה כרצוננו וגם לנו נתן ולא לעם אחר:
+**ואפשר ג"כ שכוון במ"ש חביבין ישראל שניתן להם כלי חמדה** כלומר שכלי חמדה זה לא כל החומד אותו ורצונו ליטלו נוטלו רק לא ניתן אלא ישראל לבד ולא לאחרים אפי' שיקיימו התורה וז"ש שניתן להם ולא לאחרים. ועוד חבה יתירה נודעת להם יותר מזו שנתן להם כלי חמדה שבו נברא העולם. והכונה שנתן להם לחכמים ולישראל לדרשה ולפרשה והביא ראיה מן הפסוק כי לקח טוב נתתי לכם כלומר נתתיה לכם לפרשה, ואמר תורתי אל תעזובו כלו' אף מה שאתם מפרשים בההיא תורתי כענין שאז"ל ערבים עלי דברי דודים יותר מיינה של תורה וכענין מה שאמר הכתוב לא תסור מן הדבר אשר יגידו לך ימין ושמאל. ולזה אפשר שכוונו במה שאז"ל בהגדת פסח אלו קרבנו לפני הר סיני ולא נתן לנו את התורה דיינו דמאי דיינו דקאמר והרי מה הועילו בקריבתן לפני הר סיני בלא קבלת התורה. אמנם עם מה שאמרנו הוא מתיישב כי לב' דברים זכו ישראל. א' שקרבנו לפני הר סיני והיא קבלת התורה כי מבלתה אין תועלת בקריבה ועוד ב' שנתן לנו כלו' ניתנה מתנה לישראל לבד ולא כל הרוצה ליטול את השם נוטל כי תורה צוה לנו משה מורשה ואמרו ז"ל אל תקרי מורשה אלא מאורשה שהתורה היא כמו אשה מאורשה שלא יוכל שום אחר לעסוק בה אם לא שיהיה נקי וטהר לבב ועל כן אנו אומרים אלו קרבנו לפני הר סיני וכו' ולא נתן לנו את התורה כלומר אף אם לא נתנה לנו בפרטות דיינו. אי נמי לא נתן לנו לפרשה ולדרשה. וגם לזה אפשר שכוונו אנשי כנסת הגדולה בתיקון ברכת התורה שתקנו לומר אשר בחר בנו מכל העמים ונתן לנו את תורתו כלומר שנתנה לנו במתנה גמורה לפרש ולדרוש בה כרצוננו וגם לנו נתן ולא לעם אחר:
 
 
 ###### Midrash Shmuel on Avot 3:14:21
@@ -29842,7 +29978,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:15:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:15:1)
 
 
-**הרמב"ם ז"ל פי' הכל צפוי**כל מעשה בני האדם מה שעשה ומה שעתיד לעשות הכל גלוי לפניו ולא תאמר כיון שהקב"ה יודע מה שיעשה האדם א"כ הוא מוכרח במעשיו שיהיה צדיק או רשע כי הרשות נתונה בידו לעשות טוב ורע ואין שום דבר שיכריחהו כלל וכיון שכן הוא בטוב העולם נדון להפרע מן הרשעים וליתן שכר טוב לצדיקים שהחוטא חוטא ברצונו וראוי שיענש והצדיק הוא צדיק ברצונו וראוי שיקבל שכר. והכל לפי רוב המעשה לפי מה שאדם כופל ומתמיד בעשיית הטוב כך שכרו מרובה שאינו דומה המחלק מאה זהובים לצדקה במאה פעמים לנותן אותם בפעם אחת. וגרסת הרמב"ם היא והכל לפי רוב המעשה אבל לא ע"פ המעשה:
+**הרמב"ם ז"ל פי' הכל צפוי** כל מעשה בני האדם מה שעשה ומה שעתיד לעשות הכל גלוי לפניו ולא תאמר כיון שהקב"ה יודע מה שיעשה האדם א"כ הוא מוכרח במעשיו שיהיה צדיק או רשע כי הרשות נתונה בידו לעשות טוב ורע ואין שום דבר שיכריחהו כלל וכיון שכן הוא בטוב העולם נדון להפרע מן הרשעים וליתן שכר טוב לצדיקים שהחוטא חוטא ברצונו וראוי שיענש והצדיק הוא צדיק ברצונו וראוי שיקבל שכר. והכל לפי רוב המעשה לפי מה שאדם כופל ומתמיד בעשיית הטוב כך שכרו מרובה שאינו דומה המחלק מאה זהובים לצדקה במאה פעמים לנותן אותם בפעם אחת. וגרסת הרמב"ם היא והכל לפי רוב המעשה אבל לא ע"פ המעשה:
 
 
 ###### Midrash Shmuel on Avot 3:15:2
@@ -29874,7 +30010,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:15:5](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:15:5)
 
 
-**וה"ר יוסף ן' נחמיאש ז"ל כתב הכל צפוי**כי הוא צופה ומביט ויודע כל מעשה בני האדם ואעפ"כ הרשות נתונה והבחירה ביד האדם ודוגמת זה אמר הכתוב מי זה אמר ותהי ה' לא צוה כי הכל צפוי לפניו ומשום שימשך מזה שאין הבחירה ביד האדם וכל מעשיו של אדם מטוב ועד רע הם במצותו יתברך לכך חזר ואמר מפי עליון לא תצא הרעות והטוב כי הרשות והבחירה נתונה ביד האדם לעשות טוב או רע לפיכך יש עונש ושכר. וכונת המשנה אע"פ שהכל צפוי לפניו יתברך הרשות והבחירה נתונה לאדם ואף שאין אנו משיגים הפלא הזה שהם כשני הפכים אפי' הכי אל תהרהר בזה שבטוב העולם נדון דין טוב הוא דינו של הקב"ה אם עונש אם שכר. והכל לפי רוב המעשה פירוש לפי גודל המעשה של הבורא יתברך שאין אנו יכולין להשיג הפלא הזה כי לא דרכי דרכיכם ולא מחשבותי מחשבותיכם עכ"ל:
+**וה"ר יוסף ן' נחמיאש ז"ל כתב הכל צפוי** כי הוא צופה ומביט ויודע כל מעשה בני האדם ואעפ"כ הרשות נתונה והבחירה ביד האדם ודוגמת זה אמר הכתוב מי זה אמר ותהי ה' לא צוה כי הכל צפוי לפניו ומשום שימשך מזה שאין הבחירה ביד האדם וכל מעשיו של אדם מטוב ועד רע הם במצותו יתברך לכך חזר ואמר מפי עליון לא תצא הרעות והטוב כי הרשות והבחירה נתונה ביד האדם לעשות טוב או רע לפיכך יש עונש ושכר. וכונת המשנה אע"פ שהכל צפוי לפניו יתברך הרשות והבחירה נתונה לאדם ואף שאין אנו משיגים הפלא הזה שהם כשני הפכים אפי' הכי אל תהרהר בזה שבטוב העולם נדון דין טוב הוא דינו של הקב"ה אם עונש אם שכר. והכל לפי רוב המעשה פירוש לפי גודל המעשה של הבורא יתברך שאין אנו יכולין להשיג הפלא הזה כי לא דרכי דרכיכם ולא מחשבותי מחשבותיכם עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 3:15:6
@@ -29930,7 +30066,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:15:12](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:15:12)
 
 
-**והכל לפי רוב המעשה.**כלומר מה שאמרתי לך שבטוב העולם נדון ואין רע יורד מן השמים, זהו על הרוב ואם ראית שום אדם שלא ראה מאורות מימיו או שנוצר בלא רגל ובלא יד או מי שנפלו עליו אבני אלגביש וכיוצא בו אל תבט לו אך הבט לרוב מעשה השי"ת ותמצאם שהם טובים בלי ספק, ולכן הבט ברוב ולא במיעוט כי הוא בטל ברוב וז"ש והכל לפי רוב המעשה ואותו המיעוט בוודאי שהלא דבר הוא ונעלם הוא מעינינו מקוצר שכלנו ולכן אל תבט אלא ברוב המעשה כי הכל לפי רוב המעשה עכ"ל:
+**והכל לפי רוב המעשה.** כלומר מה שאמרתי לך שבטוב העולם נדון ואין רע יורד מן השמים, זהו על הרוב ואם ראית שום אדם שלא ראה מאורות מימיו או שנוצר בלא רגל ובלא יד או מי שנפלו עליו אבני אלגביש וכיוצא בו אל תבט לו אך הבט לרוב מעשה השי"ת ותמצאם שהם טובים בלי ספק, ולכן הבט ברוב ולא במיעוט כי הוא בטל ברוב וז"ש והכל לפי רוב המעשה ואותו המיעוט בוודאי שהלא דבר הוא ונעלם הוא מעינינו מקוצר שכלנו ולכן אל תבט אלא ברוב המעשה כי הכל לפי רוב המעשה עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 3:15:13
@@ -29954,7 +30090,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:15:15](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:15:15)
 
 
-**עוד כתב ומ"ש ובטוב העולם נדון**הכוונה כי מאחר שהכל תלוי בבחירה כצדיק כרשע א"כ למה אני רואה צדיק ורע לו רשע וטוב לו והרי כאן רוע הדין וקלקולו ח"ו ע"כ תירץ ואמר ובטוב העולם נדון ואין כאן רוע הדין וקלקולו כי הכל לפי רוב המעשה כלומר ימי העוה"ב מרובה ואינו מוגבל אמנם בזה העולם ימי שנותינו שבעים שנה ואף כל ימי העוה"ז ששת אלפים שנה א"כ מעט יקרא בערך העוה"ב והצדיק רוב מעשיו זכיות ומיעוטן עבירות והרשעים בהפך ע"כ העבירות המועטות של הצדיק יענש עליהן בזה העולם המיעוט והזכיות המרובים יקבל שכרן בעולם הריבוי וכן הדין ברשע מיעוט זכיותיו יקבל בעולם המיעוט ורבוי עונותיו יענש עליהן בעולם הריבוי וז"ש והכל לפי רוב המעשה עכ"ל:
+**עוד כתב ומ"ש ובטוב העולם נדון** הכוונה כי מאחר שהכל תלוי בבחירה כצדיק כרשע א"כ למה אני רואה צדיק ורע לו רשע וטוב לו והרי כאן רוע הדין וקלקולו ח"ו ע"כ תירץ ואמר ובטוב העולם נדון ואין כאן רוע הדין וקלקולו כי הכל לפי רוב המעשה כלומר ימי העוה"ב מרובה ואינו מוגבל אמנם בזה העולם ימי שנותינו שבעים שנה ואף כל ימי העוה"ז ששת אלפים שנה א"כ מעט יקרא בערך העוה"ב והצדיק רוב מעשיו זכיות ומיעוטן עבירות והרשעים בהפך ע"כ העבירות המועטות של הצדיק יענש עליהן בזה העולם המיעוט והזכיות המרובים יקבל שכרן בעולם הריבוי וכן הדין ברשע מיעוט זכיותיו יקבל בעולם המיעוט ורבוי עונותיו יענש עליהן בעולם הריבוי וז"ש והכל לפי רוב המעשה עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 3:15:16
@@ -29989,7 +30125,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:16:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:16:1)
 
 
-**הכונה**לפי שהאדם כשיסתכל בפרשת אם בחקותי אפשר שישיב אחור ימינו מדרך הישר ופעמיו ירחץ בדם הרשע וזה מפני שהקב"ה שם תנאי קודם למעשה ואמר אם בחקותי תלכו הרי חוקים ואת מצותי תשמרו הרי מצות לא תעשה כי השמר פן ואל אינו אלא לא תעשה ועשיתם אותם הרי מצות עשה ואח"כ אמר ונתתי גשמיכם בעתם דנראה כי אחר שתקיימו כל מה שאמרתי אף גם אני אקיים את שלי ונתתי גשמיכם וגו' ולפי זה יתייאש האדם מלעבוד את השי"ת בחשבו כי לקיים את כל המצות בשלמות צריך שיחיה ימיו של מתושלח ולא ירצה אפי' להתחיל במצות בחשבו כי לא יזכה לשכר עד שיקיים את כל התורה, ולזה אמר הכל נתון בערבון כלומר כל הטובות והצלחות וההבטחות שהבטיח הקב"ה לצדיקים הכל נתון בערבון כלומר אף אם עדיין לא קיים אלא מצוה אחת לבד והוא כמו שנותן ערבון על המקח כי אין לו כל המעות עתה ונותן פרח אחד לערבון והוא הבטחה שאחר כך יתן השאר כי זה נקרא ערבון בדין מקח וממכר כמו כן לצדיק הכל נתון מאתו יתב' בערבון שיתן הצדיק מצוה אחת לשם יתב' לערבון ולתחלת פרעון והבטחה שיתחיל וישלים לפרוע שאר החוב כי מצוה גוררת מצוה ולכן תיכף השי"ת נותן הגשמים ומקיים ונתתי גשמיכם וגו' אף אם בדיני מקח וממכר בין אדם לחבירו המקח אינו נקנה בערבון עם כ"ז במקח וממכר זה שבין אדם למקום נקנה המקח בערבון וז"ש הכל נתון בערבון. ואמר ומצודה פרוסה וכו' ע"ד מה שמפורש אצלי פסוק כי השתות יהרסון צדיק מה פעל ויפורש שתות מל' רשתות כמו שפירשו המפרשים ואמר על היצר הרע וסיעתו אשר הם רשתות ומצודות לצוד את בני האדם לפתותם והענין הוא כי בא לתרץ למה ברא השי"ת יצר הרע בעולם ויותר טוב היה שלא נברא והיו בנ"א כמלאכים גבורי כח עושי דברו לזה תירץ ואמר כי השתות יהרסון צדיק מה פעל ויהיה פירוש מלת כי כמו אם שהוא אחד מן השמושים שלו ואמר אם השתות והם כחות היצה"ר וסייעתו אם היו נהרסין מן העולם צדיק מה פעל כלומר לא היה הצדיק ראוי לשכר על היותו צדיק כי מה פעל שאם יש לו שכר הוא לפי שבכל יום ויום לוחם עם יצרו. אמנם המלאכים שאין להם יצר הרע אין להם שכר בפעלם ולכו מדרגת הצדיקים הוא יותר למעלה ממדרגת המלאכים ולכן קרא אותו התנא מצודה ואמר ומצודה פרוסה על כל החיים כלומר אף אם כבר נתת ערבון לא תבטח בעצמך שכיון שכבר התחלת כמצוה א' בודאי שתגמור ותקיים את כולם לפי שיש מצודה אחת פרוסה על כל החיים לצוד ציד להביא הלא הוא היצה"ר כי הוא נקרא רשת ומצודה כי ציד בפיו ואפשר שאע"פ שכבר נתת ערבון יפתה אותך כי כל הגדול מחבירו יצרו גדול ממנו לפי שהיצה"ר אינו פורס המצודה על אותם שהם מתים והם הרשעים אשר בחיים קרואים מתים כי כבר הם מתים רק הוא פורס על כל החיים והם הצדיקים שהם קרואים חיים:
+**הכונה** לפי שהאדם כשיסתכל בפרשת אם בחקותי אפשר שישיב אחור ימינו מדרך הישר ופעמיו ירחץ בדם הרשע וזה מפני שהקב"ה שם תנאי קודם למעשה ואמר אם בחקותי תלכו הרי חוקים ואת מצותי תשמרו הרי מצות לא תעשה כי השמר פן ואל אינו אלא לא תעשה ועשיתם אותם הרי מצות עשה ואח"כ אמר ונתתי גשמיכם בעתם דנראה כי אחר שתקיימו כל מה שאמרתי אף גם אני אקיים את שלי ונתתי גשמיכם וגו' ולפי זה יתייאש האדם מלעבוד את השי"ת בחשבו כי לקיים את כל המצות בשלמות צריך שיחיה ימיו של מתושלח ולא ירצה אפי' להתחיל במצות בחשבו כי לא יזכה לשכר עד שיקיים את כל התורה, ולזה אמר הכל נתון בערבון כלומר כל הטובות והצלחות וההבטחות שהבטיח הקב"ה לצדיקים הכל נתון בערבון כלומר אף אם עדיין לא קיים אלא מצוה אחת לבד והוא כמו שנותן ערבון על המקח כי אין לו כל המעות עתה ונותן פרח אחד לערבון והוא הבטחה שאחר כך יתן השאר כי זה נקרא ערבון בדין מקח וממכר כמו כן לצדיק הכל נתון מאתו יתב' בערבון שיתן הצדיק מצוה אחת לשם יתב' לערבון ולתחלת פרעון והבטחה שיתחיל וישלים לפרוע שאר החוב כי מצוה גוררת מצוה ולכן תיכף השי"ת נותן הגשמים ומקיים ונתתי גשמיכם וגו' אף אם בדיני מקח וממכר בין אדם לחבירו המקח אינו נקנה בערבון עם כ"ז במקח וממכר זה שבין אדם למקום נקנה המקח בערבון וז"ש הכל נתון בערבון. ואמר ומצודה פרוסה וכו' ע"ד מה שמפורש אצלי פסוק כי השתות יהרסון צדיק מה פעל ויפורש שתות מל' רשתות כמו שפירשו המפרשים ואמר על היצר הרע וסיעתו אשר הם רשתות ומצודות לצוד את בני האדם לפתותם והענין הוא כי בא לתרץ למה ברא השי"ת יצר הרע בעולם ויותר טוב היה שלא נברא והיו בנ"א כמלאכים גבורי כח עושי דברו לזה תירץ ואמר כי השתות יהרסון צדיק מה פעל ויהיה פירוש מלת כי כמו אם שהוא אחד מן השמושים שלו ואמר אם השתות והם כחות היצה"ר וסייעתו אם היו נהרסין מן העולם צדיק מה פעל כלומר לא היה הצדיק ראוי לשכר על היותו צדיק כי מה פעל שאם יש לו שכר הוא לפי שבכל יום ויום לוחם עם יצרו. אמנם המלאכים שאין להם יצר הרע אין להם שכר בפעלם ולכו מדרגת הצדיקים הוא יותר למעלה ממדרגת המלאכים ולכן קרא אותו התנא מצודה ואמר ומצודה פרוסה על כל החיים כלומר אף אם כבר נתת ערבון לא תבטח בעצמך שכיון שכבר התחלת כמצוה א' בודאי שתגמור ותקיים את כולם לפי שיש מצודה אחת פרוסה על כל החיים לצוד ציד להביא הלא הוא היצה"ר כי הוא נקרא רשת ומצודה כי ציד בפיו ואפשר שאע"פ שכבר נתת ערבון יפתה אותך כי כל הגדול מחבירו יצרו גדול ממנו לפי שהיצה"ר אינו פורס המצודה על אותם שהם מתים והם הרשעים אשר בחיים קרואים מתים כי כבר הם מתים רק הוא פורס על כל החיים והם הצדיקים שהם קרואים חיים:
 
 
 ###### Midrash Shmuel on Avot 3:16:2
@@ -29997,7 +30133,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:16:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:16:2)
 
 
-**החנות פתוחה והחנוני מקיף**הכונה זה העולם הוא כמו חנות פתוחה ובה מכל מיני מגדים תענוגות העוה"ז ותמרוקי הנשים. והחנות פתוחה לכל מי שירצה לקנות יבא ויקנה כי הבא ליטמא פותחין לו והחנוני שהוא בעל החנות הוא היצה"ר שהוא בעל החנות שכל תאוות העולם הזה הם בידו ואינו מסתפק היצה"ר בזה לישב בחנותו וכל מי שירצה לבא לקנות ממגדיו כי המתאוה תאוה יבא ויקנה רק החנוני שהוא היצה"ר מקיף פעם בחוץ פעם ברחובות ואצל כל פנה יארוב סובב סובב לשוט בארץ ולהתהלך בה לפתות ולרמות את בני האדם ואף למי שמעולם לא התאוה תאוה הוא מקיף בשווקים וברחובות ומפתה ונותן לו תאוה ורוח חדשה להתענג בתענוגי העולם וז"ש והחנוני מקיף כמשמעו לשון הקפה, ואל תחשוב שבעוד שהחנוני מקיף בעיר ואם יבא אדם ויקח איזה דבר מחנות לא ירגישו בו כי שם יש פנקס פתוח והיד כותבת כלומר כי שם פסא די ידא כתבא כי שם מניח החנוני בחנותו הפנקס וסופר א' שכותב כל מה שלוקחין ממנה וכל זה משל על האדם אשר יתעדן מתענוגי העוה"ז כי הוא משל כי כל מעשיו בספר נכתבים. וכל הרוצה ללוות יבא וילוה הכונה על האדם אשר לפעמים הוא עני ולעשות העבירה אשר יועץ אותו לעשות צריך מעות כמו רועה זונות וכיוצא אז אומר לו היצה"ר לא מפני זה שאין לך מעות תמנע מהלוך אלי כי אני אלוך מעות כדי שתעשה העבירה וכבד אכבדך מאד. והגבאין מחזירין תמיד בכל יום שהם היסורין שמחזירין תמיד בכל יום ונפרעין ממנו ואמר שהפרעון הוא בכל יום על דרך ואל זועם בכל יום וזה הוא בצד מה חסד לו לאדם שאינם מניחים הדבר להפרע ממנו בפעם אחת. ונפרעין מן האדם בין מדעתו וכו' כלומר בין ממה שעבר מדעתו שהיה יודע שהיה אסור ועבר עליו ובין שלא מדעתו כלו' שלא היה יודע שהיה איסור בדבר עם כל זה נפרעין ממנו. ויש להם על מה שיסמוכו כלומר אע"פ שלכאורה נראה כי אין ראוי ליפרע ממנו על מה שעבר בשוגג עם כל זה יש להם על מה שיסמוכו ליפרע אפי' מן השוגג והדין דין אמת וזה לפי שידוע ששגגת תלמוד עולה זדון כלו' מי ששגג בשביל שלא למד ולא ידע נחשב עליו לזדון לפי שהיה לו ללמוד ולידע מה הוא אסור ומה הוא מותר ולזה עולה לזדון וראוי ליפרע ממנו ועל זה אמר ויש להם על מה שיסמוכו והדין דין אמת:
+**החנות פתוחה והחנוני מקיף** הכונה זה העולם הוא כמו חנות פתוחה ובה מכל מיני מגדים תענוגות העוה"ז ותמרוקי הנשים. והחנות פתוחה לכל מי שירצה לקנות יבא ויקנה כי הבא ליטמא פותחין לו והחנוני שהוא בעל החנות הוא היצה"ר שהוא בעל החנות שכל תאוות העולם הזה הם בידו ואינו מסתפק היצה"ר בזה לישב בחנותו וכל מי שירצה לבא לקנות ממגדיו כי המתאוה תאוה יבא ויקנה רק החנוני שהוא היצה"ר מקיף פעם בחוץ פעם ברחובות ואצל כל פנה יארוב סובב סובב לשוט בארץ ולהתהלך בה לפתות ולרמות את בני האדם ואף למי שמעולם לא התאוה תאוה הוא מקיף בשווקים וברחובות ומפתה ונותן לו תאוה ורוח חדשה להתענג בתענוגי העולם וז"ש והחנוני מקיף כמשמעו לשון הקפה, ואל תחשוב שבעוד שהחנוני מקיף בעיר ואם יבא אדם ויקח איזה דבר מחנות לא ירגישו בו כי שם יש פנקס פתוח והיד כותבת כלומר כי שם פסא די ידא כתבא כי שם מניח החנוני בחנותו הפנקס וסופר א' שכותב כל מה שלוקחין ממנה וכל זה משל על האדם אשר יתעדן מתענוגי העוה"ז כי הוא משל כי כל מעשיו בספר נכתבים. וכל הרוצה ללוות יבא וילוה הכונה על האדם אשר לפעמים הוא עני ולעשות העבירה אשר יועץ אותו לעשות צריך מעות כמו רועה זונות וכיוצא אז אומר לו היצה"ר לא מפני זה שאין לך מעות תמנע מהלוך אלי כי אני אלוך מעות כדי שתעשה העבירה וכבד אכבדך מאד. והגבאין מחזירין תמיד בכל יום שהם היסורין שמחזירין תמיד בכל יום ונפרעין ממנו ואמר שהפרעון הוא בכל יום על דרך ואל זועם בכל יום וזה הוא בצד מה חסד לו לאדם שאינם מניחים הדבר להפרע ממנו בפעם אחת. ונפרעין מן האדם בין מדעתו וכו' כלומר בין ממה שעבר מדעתו שהיה יודע שהיה אסור ועבר עליו ובין שלא מדעתו כלו' שלא היה יודע שהיה איסור בדבר עם כל זה נפרעין ממנו. ויש להם על מה שיסמוכו כלומר אע"פ שלכאורה נראה כי אין ראוי ליפרע ממנו על מה שעבר בשוגג עם כל זה יש להם על מה שיסמוכו ליפרע אפי' מן השוגג והדין דין אמת וזה לפי שידוע ששגגת תלמוד עולה זדון כלו' מי ששגג בשביל שלא למד ולא ידע נחשב עליו לזדון לפי שהיה לו ללמוד ולידע מה הוא אסור ומה הוא מותר ולזה עולה לזדון וראוי ליפרע ממנו ועל זה אמר ויש להם על מה שיסמוכו והדין דין אמת:
 
 
 ###### Midrash Shmuel on Avot 3:16:3
@@ -30005,7 +30141,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:16:3](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:16:3)
 
 
-**ואמר עוד והכל מתוקן לסעודה**כלומר בזה הענין שנפרעין מן האדם בזה העולם בכל יום הוא סבה שהכל מתוקן לסעודה וכולם הם מזומנים לחיי העולם הבא לאכול מאותה הסעודה המזומנת לחיי העולם הבא כי כבר פרעו את חובן על ידי הגבאין ומירקו עונותיהם:
+**ואמר עוד והכל מתוקן לסעודה** כלומר בזה הענין שנפרעין מן האדם בזה העולם בכל יום הוא סבה שהכל מתוקן לסעודה וכולם הם מזומנים לחיי העולם הבא לאכול מאותה הסעודה המזומנת לחיי העולם הבא כי כבר פרעו את חובן על ידי הגבאין ומירקו עונותיהם:
 
 
 ###### Midrash Shmuel on Avot 3:16:4
@@ -30128,7 +30264,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:17:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:17:1)
 
 
-**ראוי**לעורר שנראים דבריו סותרים זה לזה כי באמרו אם אין תורה אין דרך ארץ נראה שאי אפשרי לקנות הדרך ארץ אם לא שקדמה עליה קניית התורה מקודם. ואחר כך אומר אם אין דרך ארץ אין תורה שאי אפשר לקנות התורה אם לא שקדם אליה מתחלה דרך ארץ וזו הקושיא שייכא בכל החלוקות כלם. גם ראוי לעורר שהרי מצינו כמה חכמים מהאומות אנשי מדות בעלי דרך ארץ ואין להם תורה וגם עם הארץ שבישראל הוא היודע דרך ארץ ולא למד תורה ולכן נקרא עם הארץ כי הוא מדיני במדות ובדרך ארץ:
+**ראוי** לעורר שנראים דבריו סותרים זה לזה כי באמרו אם אין תורה אין דרך ארץ נראה שאי אפשרי לקנות הדרך ארץ אם לא שקדמה עליה קניית התורה מקודם. ואחר כך אומר אם אין דרך ארץ אין תורה שאי אפשר לקנות התורה אם לא שקדם אליה מתחלה דרך ארץ וזו הקושיא שייכא בכל החלוקות כלם. גם ראוי לעורר שהרי מצינו כמה חכמים מהאומות אנשי מדות בעלי דרך ארץ ואין להם תורה וגם עם הארץ שבישראל הוא היודע דרך ארץ ולא למד תורה ולכן נקרא עם הארץ כי הוא מדיני במדות ובדרך ארץ:
 
 
 ###### Midrash Shmuel on Avot 3:17:2
@@ -30232,7 +30368,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:17:14](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:17:14)
 
 
-**אם אין קמח אין תורה אם אין תורה אין קמח.**נקט אם אין קמח להשמיענו אגב אורחיה כי אין התורה מתקיימת בעדונים ובמאכלים רבים כי כך היא דרכה של תורה פת במלח תאכל ולכן לא נקט אם אין מזונות אין תורה להשמיענו כי די לו בקמח לבד ועוד השמיענו שנית כי אין התורה מתקיימת אלא במי שמזונותיו מזומנים לו על דרך שאז"ל לא ניתנה תורה אלא לאוכלי המן כי היה המזון מוכן ומזומן להם ולא היו מתבטלים אפי' שעה אחת ולכן לא אמר אם אין חטים אין תורה אלא קמח שקרוב היותר הנאתה. ואמר עוד אם אין תורה אין קמח ואף שאנו רואים כמה הארצות בתיהם מלאים כל טוב אותו הקמח אינו קמח רק חשוב כעפרא דארעא לפי שכל הארץ וכל אשר עליה לא נבראו אלא בשביל התורה שנא' בראשית ברא אלהים וגו' ואז"ל בשביל התורה שנקראת ראשית ולכן כשהאוכל הוא בן תורה אז מתקיימת כונת בריאת הקמח ואם אין תורה אין לו חשיבות קמח:
+**אם אין קמח אין תורה אם אין תורה אין קמח.** נקט אם אין קמח להשמיענו אגב אורחיה כי אין התורה מתקיימת בעדונים ובמאכלים רבים כי כך היא דרכה של תורה פת במלח תאכל ולכן לא נקט אם אין מזונות אין תורה להשמיענו כי די לו בקמח לבד ועוד השמיענו שנית כי אין התורה מתקיימת אלא במי שמזונותיו מזומנים לו על דרך שאז"ל לא ניתנה תורה אלא לאוכלי המן כי היה המזון מוכן ומזומן להם ולא היו מתבטלים אפי' שעה אחת ולכן לא אמר אם אין חטים אין תורה אלא קמח שקרוב היותר הנאתה. ואמר עוד אם אין תורה אין קמח ואף שאנו רואים כמה הארצות בתיהם מלאים כל טוב אותו הקמח אינו קמח רק חשוב כעפרא דארעא לפי שכל הארץ וכל אשר עליה לא נבראו אלא בשביל התורה שנא' בראשית ברא אלהים וגו' ואז"ל בשביל התורה שנקראת ראשית ולכן כשהאוכל הוא בן תורה אז מתקיימת כונת בריאת הקמח ואם אין תורה אין לו חשיבות קמח:
 
 
 ###### Midrash Shmuel on Avot 3:17:15
@@ -30288,7 +30424,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:17:21](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:17:21)
 
 
-**תחלה**צריך לידע למה המשיל האדם לאילן ולא לדבר אחר, ואפשר לפי שהאדם הוא כמו אילן וכמו שאמרו ז"ל שדומה לאילן נטוע במקום טהרה ונופו נוטה למקום טומאה. ויובן נטיעת האדם בשנדע שנטיעתו הפך נטיעת שאר האילנות כי האילן שרשו נטוע בארץ ונופו וראשו בשמים כלפי מעלה והאדם שרשיו נטועים בשמים וכאלו ראש האדם הוא שורשו ושערותיו שרשים נטועים בשמים ושואבים השפע העליון ובא מדרך ראשו ומתפשט ברמ"ח אבריו ושס"ה גידיו אשר הם הענפים וצוה השי"ת רמ"ח מצות עשה ושס"ה מצות לא תעשה כנגד רמ"ח אברים ושס"ה גידין כי אלו המצות הם המים המגדלים את הענפים וכשהאדם מעשיו מרובין מחכמתו כאשר נבאר בע"ה אז יש להם יניקה רבה לענפים והוא כעץ שתול על מים ועל יובל ישלח שרשיו וגו' ואם מעשיו מועטין אז יהיה כערער בערבה וגו'. עוד צריך להבין כי הנה הפסוקים שהביא כאן לראיות אין ענינם בזה כלל כי למעלה אמר כה אמר ה' ארור הגבר אשר יבטח באדם ושם בשר זרועו ומן ה' יסור לבו והיה כערער וגו' ברוך הגבר אשר יבטח בה' והיה ה' מבטחו והיה כעץ שתול על מים וגו'. הרי לך מבואר שלא בא משל העץ כי אם לבוטח בה' ולאשר איננו בוטח ואיך יוכיח בזה ר"א בן עזריה ענין חכמה עם המעשים, וכבר הקשה הרי"א ז"ל זאת הקושיא, ואפשר כי האדם אשר חכמתו מרובה ממעשיו מורה בזה שאין תורתו לשמה רק להתגדל בעיני בני אדם ושם בשר זרועו כי הוא מפואר בעיניהם וכל אחד מהנה אותו בגופו ובממונו לסבת תפארת חכמתו כי רבה היא, אמנם מי שמעשיו מרובים הכל שונאים אותו אם מפני שמוכיח את העם כשרואה אותם עושים דברים אשר לא כדת והוא מקנא קנאת ה' צבאות וישבר מתלעות עול ואם מפני שבמה שעושה לפנים מן השורה היא הוראה כאלו כל שאר העם שאינם עושים כך הם רשעים ולכן מקנאים בו. ולכן מי שחכמתו מרובה ממעשיו עליו נאמר ארור הגבר אשר יבטח באדם ושם בשר זרועו ומן ה' יסור לבו. אמנם מי שמעשיו מרובין מחכמתו שם בטחונו בה' ומסתפק במה שמצא חן בעיני ה' ואינו חושש אל הבריות המלעיגים עליו ועליו נאמר בודאי ברוך הגבר אשר יבטח בה' כי אין לך בוטח בה' גדול מזה. ואמר כל שחכמתו מרובה ממעשיו למה הוא דומה לאילן שענפיו מרובין ושרשיו מועטין שעשה המעשים שורש והחכמה ענפים ולכאורה הדבר הוא להפך כי החכמה הוא שורש אל המעשים והמעשים היוצאים מאותו שורש ענפים וכן אז"ל אין בור ירא חטא ולא ע"ה חסיד וכן אז"ל שהלמוד מביא לידי מעשה נראה שהלימוד שורש והמעשה הוא ענף יוצא מן השורש. ואפשר לתרץ עם מה שכתבתי למעלה כי יש יראה בכח והוא קבלת עול מלכות שמים שהוא מקבל עליו לשמור ולעשות כל דברי התורה לכשידעם ועל יראה זו נאמר ראשית חכמה יראת ה' וגם שיראת חטאו וכו'. אמנם יראה בפועל והיא מעשה המצות ע"ז נאמר אין בור ירא חטא וגם שהלמוד מביא לידי מעשה בפועל ולכן כיון שיראת ה' אשר היא בכח ובמחשבה היא סבה ושורש להוציא החכמה והחכמה היא כמו ענף היוצא ממנה א"כ כל מציאות יראת ה' בין היראה שהיא בכח ובמחשבה בין היראה המאוחרת ובאה אחר החכמה כולם יצדק בהם לקוראם שרשים לחכמה והחכמה ענפים. וזה כי ידוע שתחלת המחשבה הוא סוף המעשה וכיון שתחלת המחשבה אשר חשב ליראה את ה' ולשמור את מצותיו הוא בעצמו סוף המעשה אשר עשה וקיים אח"כ וכיון שהיראה אשר היתה בכח ובמחשבה היא היתה שורש לחכמה והחכמה ענף יוצא ממנה א"כ גם סוף המעשה יקרא שורש החכמה והחכמה ענף. אמר עוד והרוח באה ועוקרתו והופכתו על פניו ובנמשל הוא שהאדם אשר חכמתו מרובה ממעשיו הרוח באה הכונה על מלאך המות כי עושה מלאכיו רוחות ובאה ועוקרתו כלו' שעוקרת אותו מן העולם והופכתו על פניו לפי שיש שני מיני עקירה באילן, אחד הוא שהרוח בא ומפילו לארץ וכל ענפי האילן הם מונחים ע"ג קרקע אמנם השרשים אף אם התנענעו ונתדלדלו עם כל זה עדיין נשארו טמונים תחת הקרקע, ויש מין עקירה אחרת שנעקר לגמרי וענפיו ירדו לארץ והרי זה הפוך על פניו שהשרשים מגולים לעיני השמש והירח, וכן בנמשל שבשעת מיתתו אז מגלה השי"ת חרפתו בקהל והשרשים מועטים שלו מתגלים לעין כל כדי שידעו כל העולם כי בעונו מת על אשר היו שרשיו מועטין ומן ה' סר לבו ואף אם היה מראה סימני טהרה כחזיר בחכמתו אשר התחכם היה נאה דורש ואינו נאה מקיים כי שרשיו מועטין ולזה כדי שלא יתחלל שם שמים בעקירת חכם זה שנעקר מן העולם לזה השם יתברך הופכתו על פניו ומראה חרפות אשפות מורשי לבבו כדי שכולם כאחד יעידון יגידון כי צדיק הוא וצדק דינו. והביא ראיה ואמר שנאמר והיה כערער בערבה וגו' ואין להקשות כי אין בפסוק לא רוח ולא עקירה ולא הפיכה על פניו, כי הכל מפורש בפסוק וזה כי ערער הוא יחידי לשון ערירי, בערבה לשון מישור, והענין הוא זה כי באילן הזה איכא תרתי לריעותא והם סבה להיות בא הרוח ועוקרתו חדא להיותו ערירי ויחידי כי כשיש הרבה אילנות סמוכין זה לזה אין הרוח יכול ליכנס ביניהם ואי אפשר לרוח שיעקור אפי' אחד מהם כי כל אחד סובל מעט מן הרוח וכל אחד מגין על חבירו אמנם כשהוא ערירי ויחידי אז כל ארבע רוחות שבעולם באות ונושבות בו ועוקרין אותו. ועוד שנית שאלו היה נטוע בין הרים וגבעות הם היו מגינים על האילן כי הרוח מכה בהרים ובגבעות וכשאחר כך הוא מגיע לאילן אין בו כח לעקור האילן אמנם עתה שהוא נטוע במקום מישור אין מי שיגן על האילן וכשבא הרוח מארבע פנות העולם מכה בכל כחו באילן ועוקרתו הרי שהעקירה היא רמוזה בפסוק במ"ש והיה כערער בערבה ומרישיה דקרא משתמע סיפיה שמה שהמשיל הבוטח בה' לאילן ששרשיו מרובין כמו שאמר והיה כעץ שתול על מים ועל יובל ישלח שרשיו לא כוון להודיענו רבוי שרשיו אלא על ענין מקומו שלא יזיזו אותו ממקומו כי אין תועלת בהודעת ריבוי שרשיו אלא להודיע שהוא מושרש בעצם בארץ בל יסע יתדותיו נצח וכל שרשיו בל ינתקו כי להודיע שמפני ששרשיו מרובין יהיה עלהו רענן ולא ימיש מעשות פרי הרי הוא מפורש בפירוש בפסוק ובודאי שלא באו להודיענו היות שרשיו מרובין רק שהודיענו סיבת קיומו בארץ שאפי' כל רוחות שבעולם באות ונושבות בו אין מזיזין אותו ממקומו. ודמיון היותו כערער בערבה בנמשל שהוא לבדו ישאהו הרוח רעה ותהא מנשבת כדמיון הערער בערבה ואין מי שיגן עליו ולא יראה כי יבא טוב שלא יראה בטוב ירושלים ונשמתו תלך לגיהנם וז"ש ושכן חררים במדבר כי פירוש חררים מענין שרפה כמו ועצמי חרה מני חורב, ארץ מלחה לא תשב שנפשו תשאר אבודה לגמרי. אמנם כל שמעשיו מרובין מחכמתו שמקדש עצמו במותר לו דומה לאילן שענפיו מועטין ושרשיו מרובין שאפי' כל רוחות שבעולם באות ונושבות בו אין מזיזין אותו ממקומו כלומר אפי' שיקטרגו עליו כל המקטריגים שבעולם לא יזיזוהו ממקומו שנאמר והיה כעץ שתול על מים, ההפרש שבין שתול לנטוע הוא שנטיעה היא הנטיעה הראשונה ועוקרים אותו משם ושותלים אותו במקום אחר נמצא שפעם האחרונה היא היא השתילה כן יהיה איש זה הישראלי כעץ שתול שלא יעקר עוד לחזור בעולם הזה אלא ילך לקץ וינוח ויעמוד לקץ הימין. ואמר והיה כעץ שתול על מים ועל יובל ישלח שרשיו אף שהמשלנו החכמה לענפים מפני שהיא יוצאה משורש היראה בכח עם כל זה בבחינה אחרת היא נמשלת למים כי אין מים אלא תורה אשר הם מצמיחים ומולידים המעשים אשר הם נקראים שרשים כי הלמוד מביא לידי מעשה והאיש הזה יהיה דומה לעץ שהוא שתול על מים והכונה מקום פלגי מים אשר הם מים מועטים וכשהוא משלח שרשיו לא ישלחם כערך המים המועטים אשר הוא שתול בהם רק כאלו היה נטוע על יובל אשר הוא מקום מים רבים וכן משמע מתרגום יונתן בן עוזיאל כי תרגם שתול על מים שתול על מבוע דמין, ועל יובל תרגם ועל נגדין והם המים הנמשכים אשר מרוב רבויים הם נמשכין למרחוק. וגם כן אפשר כי לשון יובל הוא לשון הולכה כמו ביום ההוא יובל שי לה' צבאות שהם מים כבירים שוטפים ומובילים כל מה שנופל בתוכן וזה אשר מעשיו מרובים מחכמתו והוציא שרשים יותר מן המים אשר בו כי החכמה מעוטה ושרשיו מרובין כאלו היה בו חכמה רבה כדמיון מי הנהר והיובל כמו שפירשנו. ואמר ולא יראה כי יבא חום הכונה כי כשיבא איזה חום או צרה הוא לא יפחד אלא הרשעים שהם נמשלים לחציר גגות וכחציר מהרה ימלו. ואמר עוד והיה עלהו רענן על עושרו ונכסיו אשר הם כדמיון העלה לאילן כי כמו שהעלה לאילן הוא מכסהו אשר עליו מלמעלה ומתכסה בו למחסה ולמסתור מזרם וממטר כן האדם מתכסה בצל הכסף. וז"ש והיה עלהו רענן כלומר שעושרו ונכסיו דשנים ורעננים יהיו ובזה ובשנת בצורת לא ידאג כי לא יחסר לחמו נתן מימיו נאמנים. ואמר ולא ימיש מעשות פרי כל אילן יתן פריו בעתו לבד והאילן הזה לא ימיש מעשות פרי בכל עת ובכל רגע בקיץ ובחורף יהיה עושה פרי ומחדש טובו בכל יום תמיד וכן זה האיש לעולם יהיה פרה ורבה ולא ימיש מעשות פרי בבחרותו ובזקנותו ובן מאה שנה יוליד וגוי וקהל גוים ממנו יצאו:
+**תחלה** צריך לידע למה המשיל האדם לאילן ולא לדבר אחר, ואפשר לפי שהאדם הוא כמו אילן וכמו שאמרו ז"ל שדומה לאילן נטוע במקום טהרה ונופו נוטה למקום טומאה. ויובן נטיעת האדם בשנדע שנטיעתו הפך נטיעת שאר האילנות כי האילן שרשו נטוע בארץ ונופו וראשו בשמים כלפי מעלה והאדם שרשיו נטועים בשמים וכאלו ראש האדם הוא שורשו ושערותיו שרשים נטועים בשמים ושואבים השפע העליון ובא מדרך ראשו ומתפשט ברמ"ח אבריו ושס"ה גידיו אשר הם הענפים וצוה השי"ת רמ"ח מצות עשה ושס"ה מצות לא תעשה כנגד רמ"ח אברים ושס"ה גידין כי אלו המצות הם המים המגדלים את הענפים וכשהאדם מעשיו מרובין מחכמתו כאשר נבאר בע"ה אז יש להם יניקה רבה לענפים והוא כעץ שתול על מים ועל יובל ישלח שרשיו וגו' ואם מעשיו מועטין אז יהיה כערער בערבה וגו'. עוד צריך להבין כי הנה הפסוקים שהביא כאן לראיות אין ענינם בזה כלל כי למעלה אמר כה אמר ה' ארור הגבר אשר יבטח באדם ושם בשר זרועו ומן ה' יסור לבו והיה כערער וגו' ברוך הגבר אשר יבטח בה' והיה ה' מבטחו והיה כעץ שתול על מים וגו'. הרי לך מבואר שלא בא משל העץ כי אם לבוטח בה' ולאשר איננו בוטח ואיך יוכיח בזה ר"א בן עזריה ענין חכמה עם המעשים, וכבר הקשה הרי"א ז"ל זאת הקושיא, ואפשר כי האדם אשר חכמתו מרובה ממעשיו מורה בזה שאין תורתו לשמה רק להתגדל בעיני בני אדם ושם בשר זרועו כי הוא מפואר בעיניהם וכל אחד מהנה אותו בגופו ובממונו לסבת תפארת חכמתו כי רבה היא, אמנם מי שמעשיו מרובים הכל שונאים אותו אם מפני שמוכיח את העם כשרואה אותם עושים דברים אשר לא כדת והוא מקנא קנאת ה' צבאות וישבר מתלעות עול ואם מפני שבמה שעושה לפנים מן השורה היא הוראה כאלו כל שאר העם שאינם עושים כך הם רשעים ולכן מקנאים בו. ולכן מי שחכמתו מרובה ממעשיו עליו נאמר ארור הגבר אשר יבטח באדם ושם בשר זרועו ומן ה' יסור לבו. אמנם מי שמעשיו מרובין מחכמתו שם בטחונו בה' ומסתפק במה שמצא חן בעיני ה' ואינו חושש אל הבריות המלעיגים עליו ועליו נאמר בודאי ברוך הגבר אשר יבטח בה' כי אין לך בוטח בה' גדול מזה. ואמר כל שחכמתו מרובה ממעשיו למה הוא דומה לאילן שענפיו מרובין ושרשיו מועטין שעשה המעשים שורש והחכמה ענפים ולכאורה הדבר הוא להפך כי החכמה הוא שורש אל המעשים והמעשים היוצאים מאותו שורש ענפים וכן אז"ל אין בור ירא חטא ולא ע"ה חסיד וכן אז"ל שהלמוד מביא לידי מעשה נראה שהלימוד שורש והמעשה הוא ענף יוצא מן השורש. ואפשר לתרץ עם מה שכתבתי למעלה כי יש יראה בכח והוא קבלת עול מלכות שמים שהוא מקבל עליו לשמור ולעשות כל דברי התורה לכשידעם ועל יראה זו נאמר ראשית חכמה יראת ה' וגם שיראת חטאו וכו'. אמנם יראה בפועל והיא מעשה המצות ע"ז נאמר אין בור ירא חטא וגם שהלמוד מביא לידי מעשה בפועל ולכן כיון שיראת ה' אשר היא בכח ובמחשבה היא סבה ושורש להוציא החכמה והחכמה היא כמו ענף היוצא ממנה א"כ כל מציאות יראת ה' בין היראה שהיא בכח ובמחשבה בין היראה המאוחרת ובאה אחר החכמה כולם יצדק בהם לקוראם שרשים לחכמה והחכמה ענפים. וזה כי ידוע שתחלת המחשבה הוא סוף המעשה וכיון שתחלת המחשבה אשר חשב ליראה את ה' ולשמור את מצותיו הוא בעצמו סוף המעשה אשר עשה וקיים אח"כ וכיון שהיראה אשר היתה בכח ובמחשבה היא היתה שורש לחכמה והחכמה ענף יוצא ממנה א"כ גם סוף המעשה יקרא שורש החכמה והחכמה ענף. אמר עוד והרוח באה ועוקרתו והופכתו על פניו ובנמשל הוא שהאדם אשר חכמתו מרובה ממעשיו הרוח באה הכונה על מלאך המות כי עושה מלאכיו רוחות ובאה ועוקרתו כלו' שעוקרת אותו מן העולם והופכתו על פניו לפי שיש שני מיני עקירה באילן, אחד הוא שהרוח בא ומפילו לארץ וכל ענפי האילן הם מונחים ע"ג קרקע אמנם השרשים אף אם התנענעו ונתדלדלו עם כל זה עדיין נשארו טמונים תחת הקרקע, ויש מין עקירה אחרת שנעקר לגמרי וענפיו ירדו לארץ והרי זה הפוך על פניו שהשרשים מגולים לעיני השמש והירח, וכן בנמשל שבשעת מיתתו אז מגלה השי"ת חרפתו בקהל והשרשים מועטים שלו מתגלים לעין כל כדי שידעו כל העולם כי בעונו מת על אשר היו שרשיו מועטין ומן ה' סר לבו ואף אם היה מראה סימני טהרה כחזיר בחכמתו אשר התחכם היה נאה דורש ואינו נאה מקיים כי שרשיו מועטין ולזה כדי שלא יתחלל שם שמים בעקירת חכם זה שנעקר מן העולם לזה השם יתברך הופכתו על פניו ומראה חרפות אשפות מורשי לבבו כדי שכולם כאחד יעידון יגידון כי צדיק הוא וצדק דינו. והביא ראיה ואמר שנאמר והיה כערער בערבה וגו' ואין להקשות כי אין בפסוק לא רוח ולא עקירה ולא הפיכה על פניו, כי הכל מפורש בפסוק וזה כי ערער הוא יחידי לשון ערירי, בערבה לשון מישור, והענין הוא זה כי באילן הזה איכא תרתי לריעותא והם סבה להיות בא הרוח ועוקרתו חדא להיותו ערירי ויחידי כי כשיש הרבה אילנות סמוכין זה לזה אין הרוח יכול ליכנס ביניהם ואי אפשר לרוח שיעקור אפי' אחד מהם כי כל אחד סובל מעט מן הרוח וכל אחד מגין על חבירו אמנם כשהוא ערירי ויחידי אז כל ארבע רוחות שבעולם באות ונושבות בו ועוקרין אותו. ועוד שנית שאלו היה נטוע בין הרים וגבעות הם היו מגינים על האילן כי הרוח מכה בהרים ובגבעות וכשאחר כך הוא מגיע לאילן אין בו כח לעקור האילן אמנם עתה שהוא נטוע במקום מישור אין מי שיגן על האילן וכשבא הרוח מארבע פנות העולם מכה בכל כחו באילן ועוקרתו הרי שהעקירה היא רמוזה בפסוק במ"ש והיה כערער בערבה ומרישיה דקרא משתמע סיפיה שמה שהמשיל הבוטח בה' לאילן ששרשיו מרובין כמו שאמר והיה כעץ שתול על מים ועל יובל ישלח שרשיו לא כוון להודיענו רבוי שרשיו אלא על ענין מקומו שלא יזיזו אותו ממקומו כי אין תועלת בהודעת ריבוי שרשיו אלא להודיע שהוא מושרש בעצם בארץ בל יסע יתדותיו נצח וכל שרשיו בל ינתקו כי להודיע שמפני ששרשיו מרובין יהיה עלהו רענן ולא ימיש מעשות פרי הרי הוא מפורש בפירוש בפסוק ובודאי שלא באו להודיענו היות שרשיו מרובין רק שהודיענו סיבת קיומו בארץ שאפי' כל רוחות שבעולם באות ונושבות בו אין מזיזין אותו ממקומו. ודמיון היותו כערער בערבה בנמשל שהוא לבדו ישאהו הרוח רעה ותהא מנשבת כדמיון הערער בערבה ואין מי שיגן עליו ולא יראה כי יבא טוב שלא יראה בטוב ירושלים ונשמתו תלך לגיהנם וז"ש ושכן חררים במדבר כי פירוש חררים מענין שרפה כמו ועצמי חרה מני חורב, ארץ מלחה לא תשב שנפשו תשאר אבודה לגמרי. אמנם כל שמעשיו מרובין מחכמתו שמקדש עצמו במותר לו דומה לאילן שענפיו מועטין ושרשיו מרובין שאפי' כל רוחות שבעולם באות ונושבות בו אין מזיזין אותו ממקומו כלומר אפי' שיקטרגו עליו כל המקטריגים שבעולם לא יזיזוהו ממקומו שנאמר והיה כעץ שתול על מים, ההפרש שבין שתול לנטוע הוא שנטיעה היא הנטיעה הראשונה ועוקרים אותו משם ושותלים אותו במקום אחר נמצא שפעם האחרונה היא היא השתילה כן יהיה איש זה הישראלי כעץ שתול שלא יעקר עוד לחזור בעולם הזה אלא ילך לקץ וינוח ויעמוד לקץ הימין. ואמר והיה כעץ שתול על מים ועל יובל ישלח שרשיו אף שהמשלנו החכמה לענפים מפני שהיא יוצאה משורש היראה בכח עם כל זה בבחינה אחרת היא נמשלת למים כי אין מים אלא תורה אשר הם מצמיחים ומולידים המעשים אשר הם נקראים שרשים כי הלמוד מביא לידי מעשה והאיש הזה יהיה דומה לעץ שהוא שתול על מים והכונה מקום פלגי מים אשר הם מים מועטים וכשהוא משלח שרשיו לא ישלחם כערך המים המועטים אשר הוא שתול בהם רק כאלו היה נטוע על יובל אשר הוא מקום מים רבים וכן משמע מתרגום יונתן בן עוזיאל כי תרגם שתול על מים שתול על מבוע דמין, ועל יובל תרגם ועל נגדין והם המים הנמשכים אשר מרוב רבויים הם נמשכין למרחוק. וגם כן אפשר כי לשון יובל הוא לשון הולכה כמו ביום ההוא יובל שי לה' צבאות שהם מים כבירים שוטפים ומובילים כל מה שנופל בתוכן וזה אשר מעשיו מרובים מחכמתו והוציא שרשים יותר מן המים אשר בו כי החכמה מעוטה ושרשיו מרובין כאלו היה בו חכמה רבה כדמיון מי הנהר והיובל כמו שפירשנו. ואמר ולא יראה כי יבא חום הכונה כי כשיבא איזה חום או צרה הוא לא יפחד אלא הרשעים שהם נמשלים לחציר גגות וכחציר מהרה ימלו. ואמר עוד והיה עלהו רענן על עושרו ונכסיו אשר הם כדמיון העלה לאילן כי כמו שהעלה לאילן הוא מכסהו אשר עליו מלמעלה ומתכסה בו למחסה ולמסתור מזרם וממטר כן האדם מתכסה בצל הכסף. וז"ש והיה עלהו רענן כלומר שעושרו ונכסיו דשנים ורעננים יהיו ובזה ובשנת בצורת לא ידאג כי לא יחסר לחמו נתן מימיו נאמנים. ואמר ולא ימיש מעשות פרי כל אילן יתן פריו בעתו לבד והאילן הזה לא ימיש מעשות פרי בכל עת ובכל רגע בקיץ ובחורף יהיה עושה פרי ומחדש טובו בכל יום תמיד וכן זה האיש לעולם יהיה פרה ורבה ולא ימיש מעשות פרי בבחרותו ובזקנותו ובן מאה שנה יוליד וגוי וקהל גוים ממנו יצאו:
 
 
 ###### Midrash Shmuel on Avot 3:17:22
@@ -30331,7 +30467,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:18:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/3:18:1)
 
 
-**אפשר**שנקרא חסמא על שם שחסם ובלם את פיו כמאמר התנא לא מצאתי לגוף טוב משתיקה וכמאמר דוד המע"ה אמרתי אשמרה דרכי מחטוא בלשוני אשמרה לפי מחסום וגו'. ועוד אפשר שנקרא חסמא על שם שמרוב חכמתו כשהוא היה מדבר שרים עצרו במלים וכף ישימו לפיהם, וכמו שאמרו בפסוק שפתים ישק משיב דברים נכוחים כלומר שמי שהוא משיב דברים נכוחים הוא עושה שכל הנצבים עליו יסתמו את פיהם וישקו שפתותיהם זה על זה. ולכן נקרא חסמא כאלו הוא היה חוסם את כולם. ואמר קנין ופתחי נדה הן הן גופי הלכות, קנין פירשו המפרשים ומכללם רבינו עובדיה ז"ל וז"ל קרבנות העוף קרויין קנין לשון קן צפור יש בהם הלכות חמירות, כגון אם נתערבו חובה בנדבה או עולה שמעשיה למעלה בחטאת שמעשיה למטה. ופתחי נדה הלכות נדה שאבדה וסתה וצריכה לשמור עד שתחזור לפתחה ופעמים שהיא צריכה לטבול צ"ה טבילות לדברי האומר טבילה בזמנה מצוה עכ"ל:
+**אפשר** שנקרא חסמא על שם שחסם ובלם את פיו כמאמר התנא לא מצאתי לגוף טוב משתיקה וכמאמר דוד המע"ה אמרתי אשמרה דרכי מחטוא בלשוני אשמרה לפי מחסום וגו'. ועוד אפשר שנקרא חסמא על שם שמרוב חכמתו כשהוא היה מדבר שרים עצרו במלים וכף ישימו לפיהם, וכמו שאמרו בפסוק שפתים ישק משיב דברים נכוחים כלומר שמי שהוא משיב דברים נכוחים הוא עושה שכל הנצבים עליו יסתמו את פיהם וישקו שפתותיהם זה על זה. ולכן נקרא חסמא כאלו הוא היה חוסם את כולם. ואמר קנין ופתחי נדה הן הן גופי הלכות, קנין פירשו המפרשים ומכללם רבינו עובדיה ז"ל וז"ל קרבנות העוף קרויין קנין לשון קן צפור יש בהם הלכות חמירות, כגון אם נתערבו חובה בנדבה או עולה שמעשיה למעלה בחטאת שמעשיה למטה. ופתחי נדה הלכות נדה שאבדה וסתה וצריכה לשמור עד שתחזור לפתחה ופעמים שהיא צריכה לטבול צ"ה טבילות לדברי האומר טבילה בזמנה מצוה עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 3:18:2
@@ -30377,7 +30513,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:1:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:1:1)
 
 
-**בן זומא אומר וכו'.**הרב רבי אפרים ז"ל כתב בן זומא וכו' ארבעה חברים היו שמעון בן זומא ושמעון בן עזאי ושמעון בן ננס ושמעון התימני וכדי שלא יתחלפו זה בזה קורין אותם בלשון אביהם בלשון קצרה ותימני על שם מקומו תמנת: אשריך בעוה"ז שלא נצרכת לבריות וטוב לך לעוה"ב שלא רדפת אחר הגזל והחמס לאסוף חיל עכ"ל:
+**בן זומא אומר וכו'.** הרב רבי אפרים ז"ל כתב בן זומא וכו' ארבעה חברים היו שמעון בן זומא ושמעון בן עזאי ושמעון בן ננס ושמעון התימני וכדי שלא יתחלפו זה בזה קורין אותם בלשון אביהם בלשון קצרה ותימני על שם מקומו תמנת: אשריך בעוה"ז שלא נצרכת לבריות וטוב לך לעוה"ב שלא רדפת אחר הגזל והחמס לאסוף חיל עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 4:1:2
@@ -30393,7 +30529,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:1:3](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:1:3)
 
 
-**איזהו גבור וכו'**לפי שגוזרים ג"כ על הטפה גבור או חלש ואפשר שיאמר האדם כי הגבור הוא מי שנגזר עליו להיות גבור לז"א התנא איזהו גבור הכובש את יצרו כי אף אם נגזר עליו להיות חלש בהיותו כובש את יצרו יהיו אויביו נגפים לפניו כי רבים אשר אתו מאשר אתם ושלא כדרך הטבע יפלו תחת רגליו, והביא ראיה מן הכתוב שאמר טוב ארך אפים וגו' מי שהוא ארך אפים ויש לו גבירה לכבוש את יצרו הוא גבור יותר טוב מן הגבור שנגזר עליו שיהיה גבור וגם המושל ברוחו הוא גבור ליתן את אויביו נגפים לפניו יותר ממי שהוא בעל כח ובכחו הגדול הוא לוכד עיר כי זה נוצח בעזרתו ית' וזה בכח ידו שהוא כח בשר ודם וז"ש המשורר חגור חרבך על ירך גבור על ירך שלך השתדל להיות גבור, אבל צריך שהגבורה ההיא תהיה הודך והדרך וכדמפרש ואזיל והדרך צלח רכב וגו' כלומר תדע איזו היא הגבורה שהוא הדרך שתצלח ותרכב על דבר אמת ותמיד תהיה הודך והדרך בדרכי השלמות ובעבודת שמים, ואמר וענוה צדק לפי שיש מי שמראה טלפים כחזיר כאלו הוא עניו ואין תוכו כברו לז"א רכב על דבר אמת, וענוה צדק שענותנותך שאתה מראה תהיה אמתית והיא ענוה של צדק, וא"ת מה אעשה כי שאור שבעיסה מעכב ויצרי הרע מתגבר עלי לז"א ותורך נוראות ימינך לומר המורה שלך שהוא יצרך הטוב ימינך שהוא סטרא דימינא יורה לך נוראות ונפלאות כי כיון שאתה באת ליטהר מן השמים יסייעוך וכיון שיצרך הטוב יתגבר הוא יורה לך נוראות ממה שיקרב אותך לעבודתו ית' וממה שיכין רעיוניך לאהבה וליראה את ה' אלהיך ואז יהיו חציך שנונים וגו', כלומר אם תעשה כן שתרכב על דבר אמת יהיו חציך שנונים ועמים תחתיך יפלו ובפרט אותם שבלבם הם אויבי המלך מלכו של עולם כלם תחתיך יפלו כי מי שיש לו גבורה זו הכובש את יצרו יש לו ג"כ הגבורה האחרת שהיא גבורת נצחון האויבים:
+**איזהו גבור וכו'** לפי שגוזרים ג"כ על הטפה גבור או חלש ואפשר שיאמר האדם כי הגבור הוא מי שנגזר עליו להיות גבור לז"א התנא איזהו גבור הכובש את יצרו כי אף אם נגזר עליו להיות חלש בהיותו כובש את יצרו יהיו אויביו נגפים לפניו כי רבים אשר אתו מאשר אתם ושלא כדרך הטבע יפלו תחת רגליו, והביא ראיה מן הכתוב שאמר טוב ארך אפים וגו' מי שהוא ארך אפים ויש לו גבירה לכבוש את יצרו הוא גבור יותר טוב מן הגבור שנגזר עליו שיהיה גבור וגם המושל ברוחו הוא גבור ליתן את אויביו נגפים לפניו יותר ממי שהוא בעל כח ובכחו הגדול הוא לוכד עיר כי זה נוצח בעזרתו ית' וזה בכח ידו שהוא כח בשר ודם וז"ש המשורר חגור חרבך על ירך גבור על ירך שלך השתדל להיות גבור, אבל צריך שהגבורה ההיא תהיה הודך והדרך וכדמפרש ואזיל והדרך צלח רכב וגו' כלומר תדע איזו היא הגבורה שהוא הדרך שתצלח ותרכב על דבר אמת ותמיד תהיה הודך והדרך בדרכי השלמות ובעבודת שמים, ואמר וענוה צדק לפי שיש מי שמראה טלפים כחזיר כאלו הוא עניו ואין תוכו כברו לז"א רכב על דבר אמת, וענוה צדק שענותנותך שאתה מראה תהיה אמתית והיא ענוה של צדק, וא"ת מה אעשה כי שאור שבעיסה מעכב ויצרי הרע מתגבר עלי לז"א ותורך נוראות ימינך לומר המורה שלך שהוא יצרך הטוב ימינך שהוא סטרא דימינא יורה לך נוראות ונפלאות כי כיון שאתה באת ליטהר מן השמים יסייעוך וכיון שיצרך הטוב יתגבר הוא יורה לך נוראות ממה שיקרב אותך לעבודתו ית' וממה שיכין רעיוניך לאהבה וליראה את ה' אלהיך ואז יהיו חציך שנונים וגו', כלומר אם תעשה כן שתרכב על דבר אמת יהיו חציך שנונים ועמים תחתיך יפלו ובפרט אותם שבלבם הם אויבי המלך מלכו של עולם כלם תחתיך יפלו כי מי שיש לו גבורה זו הכובש את יצרו יש לו ג"כ הגבורה האחרת שהיא גבורת נצחון האויבים:
 
 
 ###### Midrash Shmuel on Avot 4:1:4
@@ -30409,7 +30545,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:1:5](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:1:5)
 
 
-**אמר עוד איזהו גבור הכובש את יצרו שנא' וגו'**להבין מה שנראה שמביא ראיה הפך מה שהקדים איזהו גבור הכובש את יצרו וגם הרי"א ז"ל נתעורר ע"ז. אמנם כוונת שהמע"ה במה שאמר טוב ארך אפים מגבור הכוונה כי בודאי ששניהם יקראו גבורים כי שניהם נלחמים זה ביצרו וזה באויבו וכיון ששניהם מסוג אחד יצדק אומרו עליהם זה טוב מזה, הכובש את כעסו ומאריך אפו אפי' שלעתיד גבי דיליה הוא טוב מהגבור הכובש את אויבו והמושל ברוחו ושומע חרפתו ואינו משיב ומוחל לו מחילה גמורה זה יש לו יותר מעלה כי הוא טוב מלוכד עיר וכיון שהם קרובים זל"ז בפחות ויתר יצדק בהם שם גבורה, ואף אם מדברי שהמע"ה נראה ששניהם נקראים גבורים הפך מאמר בן זומא שאמר איזהו גבור הכובש את יצרו שנראה כי זה נקרא גבור ותו לא, אפשר דמינה שמעינן בק"ו שאם זה שכבש את כעסו לבד הוא גבור טוב יותר מגבור דעלמא א"כ מי שכבש את יצרו בכל הדברים לקיים רמ"ח מצות עשה ושס"ה מצות ל"ת על אחת כמה וכמה שגבורתו כפולה ומכופלת מהגבור באופן כי בערך הכובש את יצרו יחשב הגבור דעלמא לחלש כי אין ההפרש ביניהם בפחות ויתר כדי שיצדק על שניהם שם גבורה ויכנסו שניהם בסוג שם אחד באופן שנוכל לומר איזהו גבור הכובש את יצרו כי כל השאר בערכו הם חלשים ואמר איזהו עשיר השמח בחלקו כלומר שהוא שמח בחלקו הצריך אליו בהכרח ולא יבקש מותרות רק יגע וטרח כדי אוכלו לבד כי זהו חלקו הצריך בהכרח אליו שמבלתו לא יוכל להתקיים, וז"ש שהמע"ה אל תיגע להעשיר רק אחר שטרח שיעור הצריך לצורך אכילתו לבד הולך ללמוד בתורת ה', ואמר שנאמר יגיע כפיך כי תאכל כלומר כשאתה לא תיגע להעשיר רק שיעור אכילתך לבד וזהו כי תאכל דקאמר עליך נאמר אשריך וטוב לך אשריך בעוה"ז שאינו נצרך לבריות רק נהנה מיגיעו וטוב לך לעוה"ב לפי שאחר שיגע שיעור אכילתו את כל העודף מן היום יניח לו למשמרת לעסוק בתורה. ואמר איזהו מכובד המכבד את הבריות וכו' לפי שהמכבד את הבריות מעלה עליו הכתוב כאלו מכבד לשם ית' וזהו שהביא ראיה מבני עלי שנאמר בהם כי מכבדי אכבד ובוזי יקלו והכוונה שהיו מבזים לבני ישראל שהיו מביאין שלמים וסומכין עליהן לאכול לשבעה לנשיהם ולבניהם ולעבדיהם ולא היו מחשיבים את ישראל לכלום והיו חוטפים מהם בחזקה כל אשר יעלה המזלג וגם היו משהים קניהם של בנות ישראל ולפי שהיו מבזים את ישראל קראם ה' בוזיו כי כן אמר עליהם ובוזי יקלו. והטעם כי עם ב"י הם חבל נחלתו ית' והנוגע בהם כנוגע בבבת עינו וכן בענין הכבוד המכבד אותם כאלו כבדו לשי"ת כמו שכתוב כי מכבדי אכבד כלומר אלו בני עלי היו מכבדים הבריות היו נקראים מכבדי וגם אני הייתי מכבד אותם וז"ש כי מכבדי אכבד, אמנם בוזי יקלו וכיון שבזו לישראל מעלה אני עליהם כאלו בזו אותי ולכן יקלו, הרי נראה ברור מן הפסוק כי המכבד את הבריות כאלו מכבד את המקום והשי"ת הבטיחו כי הוא יכבדהו א"כ נמצא שהמכבד את הבריות הוא מכובד מאתו ית' אשר הוא מקור הכבוד:
+**אמר עוד איזהו גבור הכובש את יצרו שנא' וגו'** להבין מה שנראה שמביא ראיה הפך מה שהקדים איזהו גבור הכובש את יצרו וגם הרי"א ז"ל נתעורר ע"ז. אמנם כוונת שהמע"ה במה שאמר טוב ארך אפים מגבור הכוונה כי בודאי ששניהם יקראו גבורים כי שניהם נלחמים זה ביצרו וזה באויבו וכיון ששניהם מסוג אחד יצדק אומרו עליהם זה טוב מזה, הכובש את כעסו ומאריך אפו אפי' שלעתיד גבי דיליה הוא טוב מהגבור הכובש את אויבו והמושל ברוחו ושומע חרפתו ואינו משיב ומוחל לו מחילה גמורה זה יש לו יותר מעלה כי הוא טוב מלוכד עיר וכיון שהם קרובים זל"ז בפחות ויתר יצדק בהם שם גבורה, ואף אם מדברי שהמע"ה נראה ששניהם נקראים גבורים הפך מאמר בן זומא שאמר איזהו גבור הכובש את יצרו שנראה כי זה נקרא גבור ותו לא, אפשר דמינה שמעינן בק"ו שאם זה שכבש את כעסו לבד הוא גבור טוב יותר מגבור דעלמא א"כ מי שכבש את יצרו בכל הדברים לקיים רמ"ח מצות עשה ושס"ה מצות ל"ת על אחת כמה וכמה שגבורתו כפולה ומכופלת מהגבור באופן כי בערך הכובש את יצרו יחשב הגבור דעלמא לחלש כי אין ההפרש ביניהם בפחות ויתר כדי שיצדק על שניהם שם גבורה ויכנסו שניהם בסוג שם אחד באופן שנוכל לומר איזהו גבור הכובש את יצרו כי כל השאר בערכו הם חלשים ואמר איזהו עשיר השמח בחלקו כלומר שהוא שמח בחלקו הצריך אליו בהכרח ולא יבקש מותרות רק יגע וטרח כדי אוכלו לבד כי זהו חלקו הצריך בהכרח אליו שמבלתו לא יוכל להתקיים, וז"ש שהמע"ה אל תיגע להעשיר רק אחר שטרח שיעור הצריך לצורך אכילתו לבד הולך ללמוד בתורת ה', ואמר שנאמר יגיע כפיך כי תאכל כלומר כשאתה לא תיגע להעשיר רק שיעור אכילתך לבד וזהו כי תאכל דקאמר עליך נאמר אשריך וטוב לך אשריך בעוה"ז שאינו נצרך לבריות רק נהנה מיגיעו וטוב לך לעוה"ב לפי שאחר שיגע שיעור אכילתו את כל העודף מן היום יניח לו למשמרת לעסוק בתורה. ואמר איזהו מכובד המכבד את הבריות וכו' לפי שהמכבד את הבריות מעלה עליו הכתוב כאלו מכבד לשם ית' וזהו שהביא ראיה מבני עלי שנאמר בהם כי מכבדי אכבד ובוזי יקלו והכוונה שהיו מבזים לבני ישראל שהיו מביאין שלמים וסומכין עליהן לאכול לשבעה לנשיהם ולבניהם ולעבדיהם ולא היו מחשיבים את ישראל לכלום והיו חוטפים מהם בחזקה כל אשר יעלה המזלג וגם היו משהים קניהם של בנות ישראל ולפי שהיו מבזים את ישראל קראם ה' בוזיו כי כן אמר עליהם ובוזי יקלו. והטעם כי עם ב"י הם חבל נחלתו ית' והנוגע בהם כנוגע בבבת עינו וכן בענין הכבוד המכבד אותם כאלו כבדו לשי"ת כמו שכתוב כי מכבדי אכבד כלומר אלו בני עלי היו מכבדים הבריות היו נקראים מכבדי וגם אני הייתי מכבד אותם וז"ש כי מכבדי אכבד, אמנם בוזי יקלו וכיון שבזו לישראל מעלה אני עליהם כאלו בזו אותי ולכן יקלו, הרי נראה ברור מן הפסוק כי המכבד את הבריות כאלו מכבד את המקום והשי"ת הבטיחו כי הוא יכבדהו א"כ נמצא שהמכבד את הבריות הוא מכובד מאתו ית' אשר הוא מקור הכבוד:
 
 
 ###### Midrash Shmuel on Avot 4:1:6
@@ -30465,7 +30601,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:1:12](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:1:12)
 
 
-**ורבינו יונה ז"ל כתב איזהו חכם הלומד מכל אדם**אמרו חכמי האומות כי האוהב החכמה ומתאוה אליה הרי זה נקרא חכם אף שעכשיו אינו יודע על כל פנים ישיג אותה כיון שחפצו בה. ולכן אמר בן זומא איזהו חכם וכו' שכל כך אוהב החכמה ומתאוה אליה ששואל ואף למי שאינו יודע אלא דבר אחד הוא למד אותו ממנו ואינו מקפיד לומר איך אשפיל כבודי לזה שאין לו ידיעה וז"ש דוד מכל מלמדי השכלתי. וסדרן בן זומא כסדר ירמיהו ואל יתהלל חכם בחכמתו. והקדים החכמה כי היא מעלה אמתית בנפש, והגבורה בגוף, והעושר חוץ מן הגוף. ואע"פ שאמר ירמיה שלא יתהלל באלו שהזכיר בן זומא יכול להתהלל וז"ש כי אם בזאת יתהלל המתהלל השכל וידוע אותי לומר כי יש באלו המעלות עצמם צד שתתהלל בהם דהיינו החכם שלומד מכל אדם או הגבור הכובש את יצרו או העשיר ששמח בחלקו כי המדות הם ידוע אותו ית' ועבודתו. איזהו מכובד המכבד כי לעצמו הוא עושה שיכבדוהו גם המה לו ומביא ראיה מן הפסוק מק"ו אם הקב"ה שכל הבריות לא נבראו אלא לכבודו שנאמר כל הנקרא בשמי ולכבודי בראתיו ולא היה בדין להחזיק להם טובה אעפ"כ אמר כי מכבדי אכבד כ"ש הבריות שאין האיש מחוייב לכבדם ואם ברצונו הטוב יכבד אותם שראוי להם להחזיק לו טובה ושיכבדוהו ועל כפים ישאוהו עכ"ל:
+**ורבינו יונה ז"ל כתב איזהו חכם הלומד מכל אדם** אמרו חכמי האומות כי האוהב החכמה ומתאוה אליה הרי זה נקרא חכם אף שעכשיו אינו יודע על כל פנים ישיג אותה כיון שחפצו בה. ולכן אמר בן זומא איזהו חכם וכו' שכל כך אוהב החכמה ומתאוה אליה ששואל ואף למי שאינו יודע אלא דבר אחד הוא למד אותו ממנו ואינו מקפיד לומר איך אשפיל כבודי לזה שאין לו ידיעה וז"ש דוד מכל מלמדי השכלתי. וסדרן בן זומא כסדר ירמיהו ואל יתהלל חכם בחכמתו. והקדים החכמה כי היא מעלה אמתית בנפש, והגבורה בגוף, והעושר חוץ מן הגוף. ואע"פ שאמר ירמיה שלא יתהלל באלו שהזכיר בן זומא יכול להתהלל וז"ש כי אם בזאת יתהלל המתהלל השכל וידוע אותי לומר כי יש באלו המעלות עצמם צד שתתהלל בהם דהיינו החכם שלומד מכל אדם או הגבור הכובש את יצרו או העשיר ששמח בחלקו כי המדות הם ידוע אותו ית' ועבודתו. איזהו מכובד המכבד כי לעצמו הוא עושה שיכבדוהו גם המה לו ומביא ראיה מן הפסוק מק"ו אם הקב"ה שכל הבריות לא נבראו אלא לכבודו שנאמר כל הנקרא בשמי ולכבודי בראתיו ולא היה בדין להחזיק להם טובה אעפ"כ אמר כי מכבדי אכבד כ"ש הבריות שאין האיש מחוייב לכבדם ואם ברצונו הטוב יכבד אותם שראוי להם להחזיק לו טובה ושיכבדוהו ועל כפים ישאוהו עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 4:1:13
@@ -30473,7 +30609,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:1:13](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:1:13)
 
 
-**והר"י קארו ז"ל כתב איזהו גבור הכובש את יצרו יצה"ר**נקרא יצר סתם לפי שקדם ושלט בגוף הוא לבדו עכ"ל:
+**והר"י קארו ז"ל כתב איזהו גבור הכובש את יצרו יצה"ר** נקרא יצר סתם לפי שקדם ושלט בגוף הוא לבדו עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 4:1:14
@@ -30532,7 +30668,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:2:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:2:1)
 
 
-**אפשר**שסמך מאמר בן עזאי למאמר בן זומא אפי' אם לכאורה הוא בלתי מקושר לפי שהיו חברים. אמנם אפשר לומר לפי שבן זומא הפליג לדבר בענין הכובש את יצרו כי הוא גבור והוא טוב מלוכד עיר ראה בן עזאי שאפשר שיאמר האדם מי אני שאוכל לכבוש וללכוד עיר ומגדל וראשו בשמים ויתייאש האדם מלהלחם עמו לכן אמר שהוא דבר קל עד מאד לכובשו וזה במה שתהיה זהיר בהתחלות כי ההתחלה יותר מחצי הכל ולכן בהתחלות תהיה רץ למצוה קלה וגם בורח מן העבירה ואח"כ הכל נעשה ונגמר מאליו לפי שמצוה גוררת מצוה וכו':
+**אפשר** שסמך מאמר בן עזאי למאמר בן זומא אפי' אם לכאורה הוא בלתי מקושר לפי שהיו חברים. אמנם אפשר לומר לפי שבן זומא הפליג לדבר בענין הכובש את יצרו כי הוא גבור והוא טוב מלוכד עיר ראה בן עזאי שאפשר שיאמר האדם מי אני שאוכל לכבוש וללכוד עיר ומגדל וראשו בשמים ויתייאש האדם מלהלחם עמו לכן אמר שהוא דבר קל עד מאד לכובשו וזה במה שתהיה זהיר בהתחלות כי ההתחלה יותר מחצי הכל ולכן בהתחלות תהיה רץ למצוה קלה וגם בורח מן העבירה ואח"כ הכל נעשה ונגמר מאליו לפי שמצוה גוררת מצוה וכו':
 
 
 ###### Midrash Shmuel on Avot 4:2:2
@@ -30548,7 +30684,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:2:3](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:2:3)
 
 
-**עוד פי' ז"ל כשיעשה מצוה אחת מסייעת אותו לעשות אחרת**כי בפני עצמו אין לו יכולת גם להטיב ולא ח"ו שזו היא שכרם שא"כ מה שכר יש לו וכי יעשה מצות הרבה מה יועיל ולא כן הדבר כי שכרה קיים הוא לעוה"ב אלא פרי המצוה אוכל בעוה"ז שמסייע אותו לעשות מצוה אחרת ונמצא הקרן מתרבה וקיים לעוה"ב וזהו שנאמר אמרו צדיק כי טוב כי פרי מעלליהם יאכלו וכן כשעבר עבירה אחת הש"י מתרחק ממנו ומניחו ומוסרו ביד טבעו הרע וזהו הפרי היוצא מן העבירה שמניחין אותו לעשות אחרת וכן כתיב אוי לרשע רע כי גמול ידיו יעשה לו וע"ז אז"ל הבא ליטהר מסייעין אותו בא ליטמא פותחין לו עכ"ל:
+**עוד פי' ז"ל כשיעשה מצוה אחת מסייעת אותו לעשות אחרת** כי בפני עצמו אין לו יכולת גם להטיב ולא ח"ו שזו היא שכרם שא"כ מה שכר יש לו וכי יעשה מצות הרבה מה יועיל ולא כן הדבר כי שכרה קיים הוא לעוה"ב אלא פרי המצוה אוכל בעוה"ז שמסייע אותו לעשות מצוה אחרת ונמצא הקרן מתרבה וקיים לעוה"ב וזהו שנאמר אמרו צדיק כי טוב כי פרי מעלליהם יאכלו וכן כשעבר עבירה אחת הש"י מתרחק ממנו ומניחו ומוסרו ביד טבעו הרע וזהו הפרי היוצא מן העבירה שמניחין אותו לעשות אחרת וכן כתיב אוי לרשע רע כי גמול ידיו יעשה לו וע"ז אז"ל הבא ליטהר מסייעין אותו בא ליטמא פותחין לו עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 4:2:4
@@ -30599,7 +30735,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:3:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:3:1)
 
 
-**הרי"א ז"ל**פי' שהיה מאמר הזה השני לבן עזאי תשלום והוכחה למאמרו הראשון כי לפי שאמר שיש שכר ועונש סגוליי במצות אע"פ שלא נשיגהו אנחנו כמ"ש רבי שאין אתה יודע מתן שכרן ולכן אמר הוי רץ למצוה קלה וכו' אמר עתה שיש בדברים הטבעיים סגולות נעלמות אם באנשים ואם בשאר הדברים ההוויים בטבעם עד שמפני זה אין ראוי לבזות שום דבר ושום אדם לפי שיש להם שעה ומקום ואם אלו הדברים נעלמים שיש כמה אמצעיים ביניהם לבין העליון כל שכן המצות והעבירות שנצטוינו מפי השם ית' שאין ספק שלא נוכל לדעת סגולתן והנמשך מהן ולכן אין ראוי שנבזה אפי' הקלה מהן ולא נפליג ולא נדחוק ענינם שאין לך דבר מהם שאין לו שעה ושאין לו מקום עכ"ל:
+**הרי"א ז"ל** פי' שהיה מאמר הזה השני לבן עזאי תשלום והוכחה למאמרו הראשון כי לפי שאמר שיש שכר ועונש סגוליי במצות אע"פ שלא נשיגהו אנחנו כמ"ש רבי שאין אתה יודע מתן שכרן ולכן אמר הוי רץ למצוה קלה וכו' אמר עתה שיש בדברים הטבעיים סגולות נעלמות אם באנשים ואם בשאר הדברים ההוויים בטבעם עד שמפני זה אין ראוי לבזות שום דבר ושום אדם לפי שיש להם שעה ומקום ואם אלו הדברים נעלמים שיש כמה אמצעיים ביניהם לבין העליון כל שכן המצות והעבירות שנצטוינו מפי השם ית' שאין ספק שלא נוכל לדעת סגולתן והנמשך מהן ולכן אין ראוי שנבזה אפי' הקלה מהן ולא נפליג ולא נדחוק ענינם שאין לך דבר מהם שאין לו שעה ושאין לו מקום עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 4:3:2
@@ -30682,7 +30818,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:4:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:4:1)
 
 
-**הזהיר**על ענין הענוה והשפלות שיהיה עד הקצה האחרון ואמר מאד מאד הוי שפל רוח עד שבהעריך שפלותך וענותנותך בפני כל ענוי ארץ יעידון ויגידון היות אתה שפל רוח יותר מכלם וזהו בפני כל אדם דקאמר וזהו שאמר הכתוב והאיש משה עניו מאד מכל האדם כלומר מכל האדם שהיה להם מדת הענוה והשפלות הוא היה עניו יותר מכלם. ואמר טענה לזה כי האדם הוא תכלית הפחיתות עד שעיקר תוחלתו ותאותו ותקותו לזכות לקבורה שיאכלנו עש ורמה וזה שאמר שתקות אנוש רמה לבל יקבר קבורת חמור ואיך יתגאה האדם הנבזה שירא מזה ותאב להיות אוכל לרמה.
+**הזהיר** על ענין הענוה והשפלות שיהיה עד הקצה האחרון ואמר מאד מאד הוי שפל רוח עד שבהעריך שפלותך וענותנותך בפני כל ענוי ארץ יעידון ויגידון היות אתה שפל רוח יותר מכלם וזהו בפני כל אדם דקאמר וזהו שאמר הכתוב והאיש משה עניו מאד מכל האדם כלומר מכל האדם שהיה להם מדת הענוה והשפלות הוא היה עניו יותר מכלם. ואמר טענה לזה כי האדם הוא תכלית הפחיתות עד שעיקר תוחלתו ותאותו ותקותו לזכות לקבורה שיאכלנו עש ורמה וזה שאמר שתקות אנוש רמה לבל יקבר קבורת חמור ואיך יתגאה האדם הנבזה שירא מזה ותאב להיות אוכל לרמה.
 
 
 ###### Midrash Shmuel on Avot 4:4:2
@@ -30762,7 +30898,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:4:11](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:4:11)
 
 
-**ושמעתי שכוונת אומרו מאד מאד הוי שפל רוח בפני כל אדם**הוא שיהיה השפלות ניכר בעיני כל אדם ושיודו כלם שאתה שפל ולא שתהיה שפל בעיניך לפי סברתך:
+**ושמעתי שכוונת אומרו מאד מאד הוי שפל רוח בפני כל אדם** הוא שיהיה השפלות ניכר בעיני כל אדם ושיודו כלם שאתה שפל ולא שתהיה שפל בעיניך לפי סברתך:
 
 
 ###### Midrash Shmuel on Avot 4:4:12
@@ -30778,7 +30914,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:4:13](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:4:13)
 
 
-**רבינו יונה ז"ל כתב המחלל שם שמים בסתר וכו'**חלול ה' הנזכר בגמ' לא שייך אלא בפרהסיא כגון אנא אי שקילנא בשרא מטבחא ולא יהיבנא דמי לאלתר מפני הרואים וחלול בסתר הנזכר בכאן הוא שעובד עכו"ם שהוא חלול שאינו מודה באלהותו או נשבע לשקר שנאמר ולא תשבעו בשמי לשקר וגו' וחללת וגו' עכ"ל:
+**רבינו יונה ז"ל כתב המחלל שם שמים בסתר וכו'** חלול ה' הנזכר בגמ' לא שייך אלא בפרהסיא כגון אנא אי שקילנא בשרא מטבחא ולא יהיבנא דמי לאלתר מפני הרואים וחלול בסתר הנזכר בכאן הוא שעובד עכו"ם שהוא חלול שאינו מודה באלהותו או נשבע לשקר שנאמר ולא תשבעו בשמי לשקר וגו' וחללת וגו' עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 4:4:14
@@ -30853,7 +30989,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:5:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:5:1)
 
 
-**אין**לומר שמה שאמר הלומד על מנת ללמד כוונתו שלא לעשות כי בודאי שאין מספיקין בידו אפי' ללמוד כי לרשע אמר אלהים מה לך לספר חוקי אלא כוונתו שאם תבא המצוה לידו יקיימנה אבל לא היה עיקר תחלת סיבת למודו רק על מנת ללמד תלמידים לעשותם עטרה להתגדל בהם והרי זה לומד שלא לשמה ועם כל זה מספיקין בידו ללמוד וללמד כי לעולם יעסוק אדם בתורה ובמצות ואפי' שלא לשמה שמתוך שלא לשמה בא לשמה. אמנם הלומד לשמה כי לומד על מנת לעשות מספיקין בידו ללמוד וללמד לשמור ולעשות שזה וזה יתקיימו בידו. ובזה ידוייק אמאי לא קאמר והלומד על מנת ללמד ולעשות שאם כונת התנא במ"ש בחלוקה האחת הלומד על מנת וכו' היה על מנת ללמד לשמה א"כ הכי הל"ל והלומד על מנת ללמד ולעשות וכו'. אמנם בהיות שמ"ש הלומד על מנת ללמד הכוונה לרדוף אחר הכבוד כמ"ש לכן בחלוקה שנית שמדברת בעובד את השם לשמה לא נקט רק ענין העשיה. אח"כ מצאתי למפרשים ז"ל קרוב לפירושי זה אלא שמחליפין הגירסא כמו שאכתוב בסמוך בעז"ה:
+**אין** לומר שמה שאמר הלומד על מנת ללמד כוונתו שלא לעשות כי בודאי שאין מספיקין בידו אפי' ללמוד כי לרשע אמר אלהים מה לך לספר חוקי אלא כוונתו שאם תבא המצוה לידו יקיימנה אבל לא היה עיקר תחלת סיבת למודו רק על מנת ללמד תלמידים לעשותם עטרה להתגדל בהם והרי זה לומד שלא לשמה ועם כל זה מספיקין בידו ללמוד וללמד כי לעולם יעסוק אדם בתורה ובמצות ואפי' שלא לשמה שמתוך שלא לשמה בא לשמה. אמנם הלומד לשמה כי לומד על מנת לעשות מספיקין בידו ללמוד וללמד לשמור ולעשות שזה וזה יתקיימו בידו. ובזה ידוייק אמאי לא קאמר והלומד על מנת ללמד ולעשות שאם כונת התנא במ"ש בחלוקה האחת הלומד על מנת וכו' היה על מנת ללמד לשמה א"כ הכי הל"ל והלומד על מנת ללמד ולעשות וכו'. אמנם בהיות שמ"ש הלומד על מנת ללמד הכוונה לרדוף אחר הכבוד כמ"ש לכן בחלוקה שנית שמדברת בעובד את השם לשמה לא נקט רק ענין העשיה. אח"כ מצאתי למפרשים ז"ל קרוב לפירושי זה אלא שמחליפין הגירסא כמו שאכתוב בסמוך בעז"ה:
 
 
 ###### Midrash Shmuel on Avot 4:5:2
@@ -30885,7 +31021,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:5:5](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:5:5)
 
 
-**מה שכתב לשמור ולעשות**הכוונה שיזכה לקים עשה ולא תעשה כי השמר פן ואל אינו אלא לא תעשה וכיון שתחלת כוונתו היה העשה טוב יזכה גם לסור מרע כי במעשה הטוב כלול הסור מרע דאי לא הרי זה כטובל ושרץ בידו. ואפשר שמ"ש שמספיקין בי דוללמוד וללמד לשמור ולעשות הכוונה כי אף התלמידים אשר למדו ממנו תורה ומצות כולם יבאו לידי קיום ועשיה, וז"ש מספיקין בידו ללמוד וללמד והכל לשמור ולעשות כלומר בין מה שהוא לומד בין מה שהוא מלמד הכל יהיה לשמור ולעשות:
+**מה שכתב לשמור ולעשות** הכוונה שיזכה לקים עשה ולא תעשה כי השמר פן ואל אינו אלא לא תעשה וכיון שתחלת כוונתו היה העשה טוב יזכה גם לסור מרע כי במעשה הטוב כלול הסור מרע דאי לא הרי זה כטובל ושרץ בידו. ואפשר שמ"ש שמספיקין בי דוללמוד וללמד לשמור ולעשות הכוונה כי אף התלמידים אשר למדו ממנו תורה ומצות כולם יבאו לידי קיום ועשיה, וז"ש מספיקין בידו ללמוד וללמד והכל לשמור ולעשות כלומר בין מה שהוא לומד בין מה שהוא מלמד הכל יהיה לשמור ולעשות:
 
 
 ###### Midrash Shmuel on Avot 4:5:6
@@ -30901,7 +31037,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:5:7](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:5:7)
 
 
-**הרב**ר' ישראל ז"ל כתב כי מ"ש ז"ל לעולם יעסוק אדם בתורה אפי' שלא לשמה שמתוך שלא לשמה בא לשמה שנראה הפך ממשנה זו, הענין הוא כי שם מדבר במתחיל ללמוד וסבר שכל מה שעתיד לטרוח בתורה כי יהיה כדי שישיג שם ועושר וכבוד ואנו אין לנו למונעו בעבור זה כי כשיתחיל ליכנס באהבת התורה יכיר האמת ותסור מחשבתו הראשונה וילמוד כדי להשיג החכמה לא למעלת ממון וכבוד וזהו שמתוך שלא לשמה בא לשמה. וכן מצינו בהלל שגייר את הנכרי על מנת שיהיה כהן גדול שפעם אחת שמע תינוקות של בית רבן לומדים ואלה הבגדים אשר יעשו וגו' שאל להם ואלו למי אמרו לו לכהן גדול בא לו להלל הזקן אמר לו גיירני על מנת שאהיה כהן גדול וגיירו ולמדו תורה כשהגיע לוהזר הקרב יומת אמר הגר מי הוא נקרא זר שיהיה חייב מיתה אם יתקרב לעבוד אמר לו כל מי שאינו מזרע אהרן ואפי' דוד מלך ישראל אז הבין הגר שאי אפשר לו להיות כהן גדול ונשאר יהודי, ומשנתנו מדברת במי שלמד כבר ורוצה להתכבד בכבוד התורה כי העושה כן הוא עושה רעה גדולה עד מאד עכ"ל:
+**הרב** ר' ישראל ז"ל כתב כי מ"ש ז"ל לעולם יעסוק אדם בתורה אפי' שלא לשמה שמתוך שלא לשמה בא לשמה שנראה הפך ממשנה זו, הענין הוא כי שם מדבר במתחיל ללמוד וסבר שכל מה שעתיד לטרוח בתורה כי יהיה כדי שישיג שם ועושר וכבוד ואנו אין לנו למונעו בעבור זה כי כשיתחיל ליכנס באהבת התורה יכיר האמת ותסור מחשבתו הראשונה וילמוד כדי להשיג החכמה לא למעלת ממון וכבוד וזהו שמתוך שלא לשמה בא לשמה. וכן מצינו בהלל שגייר את הנכרי על מנת שיהיה כהן גדול שפעם אחת שמע תינוקות של בית רבן לומדים ואלה הבגדים אשר יעשו וגו' שאל להם ואלו למי אמרו לו לכהן גדול בא לו להלל הזקן אמר לו גיירני על מנת שאהיה כהן גדול וגיירו ולמדו תורה כשהגיע לוהזר הקרב יומת אמר הגר מי הוא נקרא זר שיהיה חייב מיתה אם יתקרב לעבוד אמר לו כל מי שאינו מזרע אהרן ואפי' דוד מלך ישראל אז הבין הגר שאי אפשר לו להיות כהן גדול ונשאר יהודי, ומשנתנו מדברת במי שלמד כבר ורוצה להתכבד בכבוד התורה כי העושה כן הוא עושה רעה גדולה עד מאד עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 4:5:8
@@ -30925,7 +31061,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:5:10](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:5:10)
 
 
-**ואפשר שאמר אל תעשם עטרה וכו'**כלומר אל תעשה לדברי התורה עטרה לשבחה בעיני הבריות לומר שהיא עטרה וכתר כי ת"ת כגגד כולם ותהיה כוונתך בזה השבח כדי להתגדל עצמך בהם כי זכית לכתר גדול כזה, כי הכל צפוי לפניו ית' והוא יודע מחשבות לבך, וכן לא תעשם קורדום לחתוך בהם כלומר שאם חרף או גדף אותך שום אדם אל תקלל אותו לומר כי בזכות תורתך יכרת מן העולם בקללתך כי בודאי זה האיש יענש על ידך והרי אתה משתמש בתורתך ועשית אותה קורדום לחתוך בה. א"נ אי ידוע לך להזכיר שם קדוש ולעשותו גל של עצמות הרי אתה משתמש בה, ואמר וכן היה הלל אומר ודאשתמש בתגא חלף וכו' כלומר מדלא קאמר ודאתעטר בתגא חלף כי תגא פירושו עטרה מדקאמר ודאשתמש רצה לכלול כל שימוש שבעולם אפי' לענין הנזק כי הרי זה משתמש בדברי תורה יהיה מה שיהיה הא למדת שכל (האוכל דרך כלל כל האוכל) הנאות מדברי תורה נוטל חייו מן העולם כלומר אפי' חייו אשר גזרו עליו בעת לידתו הוא נוטל אותם מן העולם כי יכרת בחצי ימיו והוא פירוש לדברי הלל שאמר חלף:
+**ואפשר שאמר אל תעשם עטרה וכו'** כלומר אל תעשה לדברי התורה עטרה לשבחה בעיני הבריות לומר שהיא עטרה וכתר כי ת"ת כגגד כולם ותהיה כוונתך בזה השבח כדי להתגדל עצמך בהם כי זכית לכתר גדול כזה, כי הכל צפוי לפניו ית' והוא יודע מחשבות לבך, וכן לא תעשם קורדום לחתוך בהם כלומר שאם חרף או גדף אותך שום אדם אל תקלל אותו לומר כי בזכות תורתך יכרת מן העולם בקללתך כי בודאי זה האיש יענש על ידך והרי אתה משתמש בתורתך ועשית אותה קורדום לחתוך בה. א"נ אי ידוע לך להזכיר שם קדוש ולעשותו גל של עצמות הרי אתה משתמש בה, ואמר וכן היה הלל אומר ודאשתמש בתגא חלף וכו' כלומר מדלא קאמר ודאתעטר בתגא חלף כי תגא פירושו עטרה מדקאמר ודאשתמש רצה לכלול כל שימוש שבעולם אפי' לענין הנזק כי הרי זה משתמש בדברי תורה יהיה מה שיהיה הא למדת שכל (האוכל דרך כלל כל האוכל) הנאות מדברי תורה נוטל חייו מן העולם כלומר אפי' חייו אשר גזרו עליו בעת לידתו הוא נוטל אותם מן העולם כי יכרת בחצי ימיו והוא פירוש לדברי הלל שאמר חלף:
 
 
 ###### Midrash Shmuel on Avot 4:5:11
@@ -30968,7 +31104,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:6:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:6:1)
 
 
-**הנה בן זומא אמר איזהו מכובד המכבד את הבריות**כי לסבה שהוא מכבדם גם הם יכבדוהו ורבי יוסי אמר המכובד האמיתי הוא המכבד את התורה כי בסבתה גופו מכובד על הבריות כי הני בבלאי טפשאי דהוו קיימי מקמי ס"ת ולא קיימי מקמי רבנן. אמנם הבריות אשר יקראו בשם בריות כי השלימו את חקם למה שנבראו המכבד את התורה יהיה גופו מכובד בעיניהם:
+**הנה בן זומא אמר איזהו מכובד המכבד את הבריות** כי לסבה שהוא מכבדם גם הם יכבדוהו ורבי יוסי אמר המכובד האמיתי הוא המכבד את התורה כי בסבתה גופו מכובד על הבריות כי הני בבלאי טפשאי דהוו קיימי מקמי ס"ת ולא קיימי מקמי רבנן. אמנם הבריות אשר יקראו בשם בריות כי השלימו את חקם למה שנבראו המכבד את התורה יהיה גופו מכובד בעיניהם:
 
 
 ###### Midrash Shmuel on Avot 4:6:2
@@ -31008,7 +31144,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:6:6](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:6:6)
 
 
-**והריטב"א ז"ל כתב כל המכבד את התורה וכו'**סמך לדברי ר' צדוק שאמר אל תעשם עטרה להתגדל בהם כנגד השררה וגם לא קורדום לחתוך בהם כנגד המזונות ולפי שלפעמים יקח החכם מתנות מבני אדם שאינם הגונים ועינם צרה ורעה וגורמים בזה שישנאו אותם עמי הארץ וכמו שאז"ל ת"ח דומה תחלה לקיתון של זהב וכו' אכל ושתה עמו נדמה לו כחרס הנשבר והוא גורם לעצמו בהדבקו עמהם שהם יבזו גופו ותורתו ושומר נפשו ירחק מהם ולפיכך כל המסתפק במועט שיש לו ואינו רוצה ליהנות מהם הוא גורם כבוד לעצמו ולתורתו ובעבור זה יהיה מכובד על הבריות אבל המקל ראשו בפני עמי הארצות בעבור מתנתם ישנאוהו שנאה רבה. אי נמי בא ר' יוסי להזהיר לישראל שיהיו מכבדים לומדי התורה ולא יאמרו בלבם אחר שהם אינם רוצים ליהנות מתורתם אנחנו את נפשנו הצלנו לא כן הענין כי צריכים לתת להם בדרך הלואה אם אינם רוצים לקבל בדרך מתנה כדי שיוכלו לעמוד בלימוד תורתם ואחר שהם מכבדים לומדי התורה לתורה עצמה הם מכבדים ומלבד שכרם לעוה"ב יש להם שכר בעוה"ז ג"כ שיהיה גופם מכובד בין הבריות ועל אותם שנותנים לבם על לומדי התורה במה הם ניזונים ושולחים להם מתנות בסתר, עליהם נאמר אשרי משכיל אל דל לא אמר אשרי נותן לדל אלא אשרי משכיל שאינם ממתינים אל הדל שישאל מהם ואח"כ נותנים אלא הם מעצמם נותנים אל לבם ונותנים להם מתנות, עכ"ל:
+**והריטב"א ז"ל כתב כל המכבד את התורה וכו'** סמך לדברי ר' צדוק שאמר אל תעשם עטרה להתגדל בהם כנגד השררה וגם לא קורדום לחתוך בהם כנגד המזונות ולפי שלפעמים יקח החכם מתנות מבני אדם שאינם הגונים ועינם צרה ורעה וגורמים בזה שישנאו אותם עמי הארץ וכמו שאז"ל ת"ח דומה תחלה לקיתון של זהב וכו' אכל ושתה עמו נדמה לו כחרס הנשבר והוא גורם לעצמו בהדבקו עמהם שהם יבזו גופו ותורתו ושומר נפשו ירחק מהם ולפיכך כל המסתפק במועט שיש לו ואינו רוצה ליהנות מהם הוא גורם כבוד לעצמו ולתורתו ובעבור זה יהיה מכובד על הבריות אבל המקל ראשו בפני עמי הארצות בעבור מתנתם ישנאוהו שנאה רבה. אי נמי בא ר' יוסי להזהיר לישראל שיהיו מכבדים לומדי התורה ולא יאמרו בלבם אחר שהם אינם רוצים ליהנות מתורתם אנחנו את נפשנו הצלנו לא כן הענין כי צריכים לתת להם בדרך הלואה אם אינם רוצים לקבל בדרך מתנה כדי שיוכלו לעמוד בלימוד תורתם ואחר שהם מכבדים לומדי התורה לתורה עצמה הם מכבדים ומלבד שכרם לעוה"ב יש להם שכר בעוה"ז ג"כ שיהיה גופם מכובד בין הבריות ועל אותם שנותנים לבם על לומדי התורה במה הם ניזונים ושולחים להם מתנות בסתר, עליהם נאמר אשרי משכיל אל דל לא אמר אשרי נותן לדל אלא אשרי משכיל שאינם ממתינים אל הדל שישאל מהם ואח"כ נותנים אלא הם מעצמם נותנים אל לבם ונותנים להם מתנות, עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 4:6:7
@@ -31035,7 +31171,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:7:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:7:1)
 
 
-**לפי**שרבי יוסי דבר למעלה במכבד את התורה ובמחללה ודבר בדרך כולל כל המכבד וכל המחלל עתה בא ר' ישמעאל בנו ודבר באופן א' של מכבד ואופן א' של מחלל ואמר החושך עצמו מן הדין כלומר ידוע הוא כי כל דיינא דמפקינן מניה ממונא בדינא לאו דיינא הוא והאיש אשר הוא עושה דין לעצמו וראה חובה לעצמו וחשך עצמו מן הדין כלומר שהוא אינו הולך לדין עם שום אדם אלא הוא מעצמו פורע מה שהוא חייב זה בודאי מקדש את ה' ומכבד תורתו ופורק ממנו איבה וגזל ושבועת שוא, דכיון שהוא מעצמו דן דינו וראה חובה לעצמו ולא הלך לדין עם חבירו אצל הדיין לא יטור הוא איבה לשום אדם ולא אחרים יטרו לו ואומרו מלת פורק ולא אמר מלת מרחיק ממנו איבה וכו' השמיענו כי האיבה היא כמשא עליו כי יצר לב האדם רע מנעוריו. וגזל שלא יטעון שום טענה שקרית כדי לזכות בדינו ונמצא גוזל את חבירו. שבועת שוא אם מעולם לא בא לדין מהיכן יבא לידי שבועת שוא. והגם לבו בהוראה שאינו רואה דין לעצמו אלא מפקי מניה ממונא בדינא ובהיות לו דין ודברים עם חבירו גם לבו בהוראה לומר וכי אין אני יודע ההוראה והדין שהדין עמי ומה ידעו הדיינים ולא אדע יבינו ולא אתי הוא זה האיש חלל כבוד התורה והוא שוטה שלא ידע הדין, ורשע שרצה לגזול את חבירו, וגס רוח כי חשב להטעות לדיינים שיודו בהוראתו:
+**לפי** שרבי יוסי דבר למעלה במכבד את התורה ובמחללה ודבר בדרך כולל כל המכבד וכל המחלל עתה בא ר' ישמעאל בנו ודבר באופן א' של מכבד ואופן א' של מחלל ואמר החושך עצמו מן הדין כלומר ידוע הוא כי כל דיינא דמפקינן מניה ממונא בדינא לאו דיינא הוא והאיש אשר הוא עושה דין לעצמו וראה חובה לעצמו וחשך עצמו מן הדין כלומר שהוא אינו הולך לדין עם שום אדם אלא הוא מעצמו פורע מה שהוא חייב זה בודאי מקדש את ה' ומכבד תורתו ופורק ממנו איבה וגזל ושבועת שוא, דכיון שהוא מעצמו דן דינו וראה חובה לעצמו ולא הלך לדין עם חבירו אצל הדיין לא יטור הוא איבה לשום אדם ולא אחרים יטרו לו ואומרו מלת פורק ולא אמר מלת מרחיק ממנו איבה וכו' השמיענו כי האיבה היא כמשא עליו כי יצר לב האדם רע מנעוריו. וגזל שלא יטעון שום טענה שקרית כדי לזכות בדינו ונמצא גוזל את חבירו. שבועת שוא אם מעולם לא בא לדין מהיכן יבא לידי שבועת שוא. והגם לבו בהוראה שאינו רואה דין לעצמו אלא מפקי מניה ממונא בדינא ובהיות לו דין ודברים עם חבירו גם לבו בהוראה לומר וכי אין אני יודע ההוראה והדין שהדין עמי ומה ידעו הדיינים ולא אדע יבינו ולא אתי הוא זה האיש חלל כבוד התורה והוא שוטה שלא ידע הדין, ורשע שרצה לגזול את חבירו, וגס רוח כי חשב להטעות לדיינים שיודו בהוראתו:
 
 
 ###### Midrash Shmuel on Avot 4:7:2
@@ -31086,7 +31222,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:8:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:8:1)
 
 
-**אפשר**שהכוונה לומר מ"ש חז"ל בסנהדרין שאם הוא מומחה ומוחזק לרבים יכול הוא לדון יחידי ואי לא לא, וז"ש אל תהי דן יחידי שאין דן יחידי אלא אחד כלומר אחד ומיוחד ומומחה לרבים ואולי אין אתה מומחה ולכן אל תכניס עצמך בספק. ואפשר עוד לומר שהכוונה להזהיר לדיין שלעולם לא ישמע רק השני בעלי דינים יחד יען כי צדיק הראשון בריבו. וכן אמר בנוטריקון של אשר תשי"ם לפניהם "תשמע "שניהם "יחד "מדברים וכן כתוב בתורה שמוע בין אחיכם כלומר שניהם כאחד ולזה אמר אל תהי דן יחידי כלומר אם יבא אדם יחידי לפניך שתדינהו אל תשמע טענותיו שאין דן יחידי אלא אחד והוא הקב"ה שהוא דן אפילו לאדם א' וכמש"ה שמוע אשמע צעקתו והיה כי יצעק אלי ושמעתי כי חנון אני. ואח"כ מצאתי בלב אבות שפירש כן:
+**אפשר** שהכוונה לומר מ"ש חז"ל בסנהדרין שאם הוא מומחה ומוחזק לרבים יכול הוא לדון יחידי ואי לא לא, וז"ש אל תהי דן יחידי שאין דן יחידי אלא אחד כלומר אחד ומיוחד ומומחה לרבים ואולי אין אתה מומחה ולכן אל תכניס עצמך בספק. ואפשר עוד לומר שהכוונה להזהיר לדיין שלעולם לא ישמע רק השני בעלי דינים יחד יען כי צדיק הראשון בריבו. וכן אמר בנוטריקון של אשר תשי"ם לפניהם "תשמע "שניהם "יחד "מדברים וכן כתוב בתורה שמוע בין אחיכם כלומר שניהם כאחד ולזה אמר אל תהי דן יחידי כלומר אם יבא אדם יחידי לפניך שתדינהו אל תשמע טענותיו שאין דן יחידי אלא אחד והוא הקב"ה שהוא דן אפילו לאדם א' וכמש"ה שמוע אשמע צעקתו והיה כי יצעק אלי ושמעתי כי חנון אני. ואח"כ מצאתי בלב אבות שפירש כן:
 
 
 ###### Midrash Shmuel on Avot 4:8:2
@@ -31145,7 +31281,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:9:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:9:1)
 
 
-**יש**לדקדק שהרי אנו רואים כמה וכמה שקיימו את התורה מעוני ולא קיימוה בסופה מעושר, ואפשר לומר כי על שני העולמות דבר כל המקיים את התורה בעוני בעולם הזה סופו לקיימה מעושר בעולם הבא כלומר ללומדה שם כמאמרם ז"ל ילכו מחיל אל חיל וגו' והצדיקים שם כולם עשירים כענין תלת עשרה נהרי דאפרסמון לרבי אבהו וכמש"ה להנחיל לאוהבי יש ואוצרותיהם אמלא, וכל המבטל את התורה מעושר שהיה לו בעוה"ז סופו לבטלה שם מעוני ויסורין שיהיו לו בגיהנם:
+**יש** לדקדק שהרי אנו רואים כמה וכמה שקיימו את התורה מעוני ולא קיימוה בסופה מעושר, ואפשר לומר כי על שני העולמות דבר כל המקיים את התורה בעוני בעולם הזה סופו לקיימה מעושר בעולם הבא כלומר ללומדה שם כמאמרם ז"ל ילכו מחיל אל חיל וגו' והצדיקים שם כולם עשירים כענין תלת עשרה נהרי דאפרסמון לרבי אבהו וכמש"ה להנחיל לאוהבי יש ואוצרותיהם אמלא, וכל המבטל את התורה מעושר שהיה לו בעוה"ז סופו לבטלה שם מעוני ויסורין שיהיו לו בגיהנם:
 
 
 ###### Midrash Shmuel on Avot 4:9:2
@@ -31220,7 +31356,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:10:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:10:1)
 
 
-**לפי**שטורח השגת הממון הוא רב לפי שצריך להרבות בעסק וביגיעת הקנינים והסחורות ולהיות סובב מגוי אל גוי ומממלכה אל עם אחר לחורב ביום ולקרח בלילה אבל העוסק בתורה הוא יושב תמיד בנחת בצל קורתו בלא שום יגיעה לכן אמר הוי ממעט בעסק ועסוק בתורה כלומר תהיה ממעט היגיעה והטורח מעליך אם תעסוק בתורה. ואמר עוד והוי שפל רוח בפני כל אדם ולא שתחשוב אתה את עצמך לשפל רוח ואם בטלת מן התורה יש לך בטלים הרבה כלומר מלאכי חבלה שהם בטלים ומקוים בכל יום תמיד מתי תמות ויצאו לקראתך ולנגדך:
+**לפי** שטורח השגת הממון הוא רב לפי שצריך להרבות בעסק וביגיעת הקנינים והסחורות ולהיות סובב מגוי אל גוי ומממלכה אל עם אחר לחורב ביום ולקרח בלילה אבל העוסק בתורה הוא יושב תמיד בנחת בצל קורתו בלא שום יגיעה לכן אמר הוי ממעט בעסק ועסוק בתורה כלומר תהיה ממעט היגיעה והטורח מעליך אם תעסוק בתורה. ואמר עוד והוי שפל רוח בפני כל אדם ולא שתחשוב אתה את עצמך לשפל רוח ואם בטלת מן התורה יש לך בטלים הרבה כלומר מלאכי חבלה שהם בטלים ומקוים בכל יום תמיד מתי תמות ויצאו לקראתך ולנגדך:
 
 
 ###### Midrash Shmuel on Avot 4:10:2
@@ -31244,7 +31380,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:10:4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:10:4)
 
 
-**ואם עמלת בתורה**כלומר שהוספת על מה שאמרתי ועסוק בתורה ואתה הגדלת לעשות יותר מעסק והוא העמל, יש שכר הרבה ליתן לך כלומר שיהיה כל כך בריבוי השכר עד שיצדק על אותו השכר שהוא נותן אליך דרך מתנה כי א"א שיזכה אדם לשיהיה ראוי לאותו השכר בדרך תשלומים ולכן אמר ליתן לך ולא אמר לשלם לך. ואפשר שמה שאמר אם בטלת מן התורה יש לך בטלים הרבה כנגדך הכוונה שכשיתבטל מלימוד התורה תכף יזדמנו לו כנגדו דברים בטלים לדבר בהם ושיחה בטלה כי כנגדו ולעומתו הם עומדים לפי שטבע האדם לאחוז בהם. עוד שמעתי במ"ש בספר הזוהר שיש כתות של מלאכי השרת למעלה בעולם העליון שכשישראל מתפללים הם משתתפים עמהם וכן בלמוד התורה וא"כ אם בטלת מן התורה גם המלאכים בטלים בעבורך:
+**ואם עמלת בתורה** כלומר שהוספת על מה שאמרתי ועסוק בתורה ואתה הגדלת לעשות יותר מעסק והוא העמל, יש שכר הרבה ליתן לך כלומר שיהיה כל כך בריבוי השכר עד שיצדק על אותו השכר שהוא נותן אליך דרך מתנה כי א"א שיזכה אדם לשיהיה ראוי לאותו השכר בדרך תשלומים ולכן אמר ליתן לך ולא אמר לשלם לך. ואפשר שמה שאמר אם בטלת מן התורה יש לך בטלים הרבה כנגדך הכוונה שכשיתבטל מלימוד התורה תכף יזדמנו לו כנגדו דברים בטלים לדבר בהם ושיחה בטלה כי כנגדו ולעומתו הם עומדים לפי שטבע האדם לאחוז בהם. עוד שמעתי במ"ש בספר הזוהר שיש כתות של מלאכי השרת למעלה בעולם העליון שכשישראל מתפללים הם משתתפים עמהם וכן בלמוד התורה וא"כ אם בטלת מן התורה גם המלאכים בטלים בעבורך:
 
 
 ###### Midrash Shmuel on Avot 4:10:5
@@ -31260,7 +31396,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:10:6](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:10:6)
 
 
-**והרמב"ם ז"ל כתב והוי שפל רוח בפני כל אדם**ר"ל שלא תהא שפל בפני הגדולים לבד אמנם בפני כל אדם עד שכשתשב עם איזה אדם שיהיה יהיה ספורך עמו כאלו הוא גדול במעלה יותר ממך וזה כאלו לברוח מן הגאוה, וענין בטלים הרבה כנגדך הוא שיש דברים הרבה המבטלים ויצטרכו למי שיתעסק בהם וכשלא תתעסק בתורה יטרידך הזמן באחד מן הדברים ההם עכ"ל:
+**והרמב"ם ז"ל כתב והוי שפל רוח בפני כל אדם** ר"ל שלא תהא שפל בפני הגדולים לבד אמנם בפני כל אדם עד שכשתשב עם איזה אדם שיהיה יהיה ספורך עמו כאלו הוא גדול במעלה יותר ממך וזה כאלו לברוח מן הגאוה, וענין בטלים הרבה כנגדך הוא שיש דברים הרבה המבטלים ויצטרכו למי שיתעסק בהם וכשלא תתעסק בתורה יטרידך הזמן באחד מן הדברים ההם עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 4:10:7
@@ -31284,7 +31420,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:10:9](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:10:9)
 
 
-**ולב אבות כתב הוי ממעט בעסק**כלומר אם תהיה חכם ועוסק בתורה אל תעשה על זה הרבה עסקים והוראות בפני העם כדי שיראוך עוסק בתורה ולומד אלא בצניעות גדול הוי ממעט העסקים וההוראות ובינך לבין עצמך עסוק בתורה עכ"ל. וכתב עוד והוי שפל רוח בפני כל אדם שלא יחזיק עצמו לחכם גדול ויודע אלא והוה שפל רוח בפני כל אדם כדי שיהיה חכם לומד מכל אדם ויחשוב כי כל אדם יודע יותר ממנו וילך וילמוד ממנו ובזה יתקיים בו איזהו חכם הלומד מכל אדם עכ"ל:
+**ולב אבות כתב הוי ממעט בעסק** כלומר אם תהיה חכם ועוסק בתורה אל תעשה על זה הרבה עסקים והוראות בפני העם כדי שיראוך עוסק בתורה ולומד אלא בצניעות גדול הוי ממעט העסקים וההוראות ובינך לבין עצמך עסוק בתורה עכ"ל. וכתב עוד והוי שפל רוח בפני כל אדם שלא יחזיק עצמו לחכם גדול ויודע אלא והוה שפל רוח בפני כל אדם כדי שיהיה חכם לומד מכל אדם ויחשוב כי כל אדם יודע יותר ממנו וילך וילמוד ממנו ובזה יתקיים בו איזהו חכם הלומד מכל אדם עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 4:10:10
@@ -31383,7 +31519,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:11:10](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:11:10)
 
 
-**אמר**מלת סופה שהיא מלה מיותרת כי היה די שיאמר תתקיים ולא תתקיים אמנם השמיענו כי אף אם ראה תראה בתחלה בעוני הכנסיה שהיא לשם שמים סוף סוף סופה להתקיים ושאינה לשם שמים אף שלפי שעה אתה רואה אותם הולכין ומצליחין אין סופה להתקיים, ובזה לא קשה מ"ש הכתוב חבור עצבים אפרים הנח לו כי אף לפי שעה הניחו להם על כל זה לא היה סופה להתקיים:
+**אמר** מלת סופה שהיא מלה מיותרת כי היה די שיאמר תתקיים ולא תתקיים אמנם השמיענו כי אף אם ראה תראה בתחלה בעוני הכנסיה שהיא לשם שמים סוף סוף סופה להתקיים ושאינה לשם שמים אף שלפי שעה אתה רואה אותם הולכין ומצליחין אין סופה להתקיים, ובזה לא קשה מ"ש הכתוב חבור עצבים אפרים הנח לו כי אף לפי שעה הניחו להם על כל זה לא היה סופה להתקיים:
 
 
 ###### Midrash Shmuel on Avot 4:11:11
@@ -31442,7 +31578,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:12:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:12:1)
 
 
-**הרמ"ה ז"ל כתב יהי כבוד תלמידך ככבוד חבירך וכבוד חבירך כמורא רבך ומורא רבך כמורא שמים**א"כ נמצא כבוד התלמיד כמורא שמים ונמצא כבוד הרב ומוראו בטל בעיני התלמיד אלא לא אמרו שיהיה כבוד חבירך כמורא הראוי עליך לרבך אלא כמורא שדרכך לנהוג ברבך עכ"ל:
+**הרמ"ה ז"ל כתב יהי כבוד תלמידך ככבוד חבירך וכבוד חבירך כמורא רבך ומורא רבך כמורא שמים** א"כ נמצא כבוד התלמיד כמורא שמים ונמצא כבוד הרב ומוראו בטל בעיני התלמיד אלא לא אמרו שיהיה כבוד חבירך כמורא הראוי עליך לרבך אלא כמורא שדרכך לנהוג ברבך עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 4:12:2
@@ -31517,7 +31653,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:13:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:13:1)
 
 
-**אפשר שהזהיר לאדם שיהיה זהיר במה שלמד שלא ישכח מפיו כלל וז"ש הוי זהיר בלמוד ששגגת הלמוד עולה זדון**כלומר עבירה גוררת עבירה ואם בתחלה לא נזהרת ושכחת קצת הלכות בשגגה יבא זמן שבמרד ובמעל תשב ותסירם מלבך. ואפשר שזהו שאמר הכתוב השמר לך פן תשכח את הדברים אשר ראו עיניך ופן יסורו מלבבך כל ימי חייך וגו' השמר לך רוצה לומר הוי זהיר בלמוד פן תשכח את הדברים אשר ראו עיניך והזהרתיך לפי שמן השכחה שהיא בדרך שגגה תבא להסירם מלבך במזיד וז"ש ופן יסורו מלבבך שעבירת השכחה בשוגג גוררת עבירה שתשב ותסירם מלבך בזדון. או אפשר שהזהיר לאדם שלא יגבה לבו שלא להשפיל את עצמו להיות למד מכל אדם לכן אמר בני הוי זהיר ללמוד יהיה ממי שיהיה ששגגת הלמוד עולה זדון כלומר מה שאתה שוגג וטועה בלמוד לזדון יחשב לך לפי שהסבה היתה כי זדון לבך השיאך שלא להשפיל עצמך וגאותך גרמה לך:
+**אפשר שהזהיר לאדם שיהיה זהיר במה שלמד שלא ישכח מפיו כלל וז"ש הוי זהיר בלמוד ששגגת הלמוד עולה זדון** כלומר עבירה גוררת עבירה ואם בתחלה לא נזהרת ושכחת קצת הלכות בשגגה יבא זמן שבמרד ובמעל תשב ותסירם מלבך. ואפשר שזהו שאמר הכתוב השמר לך פן תשכח את הדברים אשר ראו עיניך ופן יסורו מלבבך כל ימי חייך וגו' השמר לך רוצה לומר הוי זהיר בלמוד פן תשכח את הדברים אשר ראו עיניך והזהרתיך לפי שמן השכחה שהיא בדרך שגגה תבא להסירם מלבך במזיד וז"ש ופן יסורו מלבבך שעבירת השכחה בשוגג גוררת עבירה שתשב ותסירם מלבך בזדון. או אפשר שהזהיר לאדם שלא יגבה לבו שלא להשפיל את עצמו להיות למד מכל אדם לכן אמר בני הוי זהיר ללמוד יהיה ממי שיהיה ששגגת הלמוד עולה זדון כלומר מה שאתה שוגג וטועה בלמוד לזדון יחשב לך לפי שהסבה היתה כי זדון לבך השיאך שלא להשפיל עצמך וגאותך גרמה לך:
 
 
 ###### Midrash Shmuel on Avot 4:13:2
@@ -31597,7 +31733,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:13:11](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:13:11)
 
 
-**האי**דקא חשיב מנינא הוא לפי שהייתי מונה ארבעה דכתר שם טוב הוא הרביעי לז"א כי שלשה הם ותו לא כי הרביעי אינו מזה המין כדי שיחשב עם אלו, וז"ש וכתר שם טוב עולה על גביה ואינו מזה הסוג כי הוא חשוב מכלם:
+**האי** דקא חשיב מנינא הוא לפי שהייתי מונה ארבעה דכתר שם טוב הוא הרביעי לז"א כי שלשה הם ותו לא כי הרביעי אינו מזה המין כדי שיחשב עם אלו, וז"ש וכתר שם טוב עולה על גביה ואינו מזה הסוג כי הוא חשוב מכלם:
 
 
 ###### Midrash Shmuel on Avot 4:13:12
@@ -31696,7 +31832,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:14:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:14:1)
 
 
-**אמר הוי גולה למקום תורה**ולא אמר הוי הולך למקום תורה הכוונה שיהיה בורח להמלט על נפשו כרוצח שגולה כן אתה האיש הוי גולה ובורח למקום תורה ואל תאמר שהיא תבא אחריך כלומר אם אביך וזקניך שלשתם היו חכמים אל תאמר מכאן ואילך תורה מחזרת אחר אכסניא שלה והיא תבא אחרי וכמו שאמר לא ימושו מפיך וגו' כי צריך לך חברים שיקיימוה בידך, ולדייק שהיה לו לומר ואל תאמר שהיא תתקיים בידך כיון שאומר אח"כ שחבריך יקיימוה בידך אלא הכוונה אל תאמר שהיא תבא אחריך ותוסיף להשיג יותר ממה שאתה יודע עתה כי אפי' מה שכבר למדת לא יתקיים אלא על יד חביריך שהם יקיימוה בידך. אמנם אתה לבדך אפי' אל בינתך שיש לך עתה אל תשען עליה שתתקיים בידך כי עשה תעשה לה כנפים אם לא שתהיה גולה למקום תורה:
+**אמר הוי גולה למקום תורה** ולא אמר הוי הולך למקום תורה הכוונה שיהיה בורח להמלט על נפשו כרוצח שגולה כן אתה האיש הוי גולה ובורח למקום תורה ואל תאמר שהיא תבא אחריך כלומר אם אביך וזקניך שלשתם היו חכמים אל תאמר מכאן ואילך תורה מחזרת אחר אכסניא שלה והיא תבא אחרי וכמו שאמר לא ימושו מפיך וגו' כי צריך לך חברים שיקיימוה בידך, ולדייק שהיה לו לומר ואל תאמר שהיא תתקיים בידך כיון שאומר אח"כ שחבריך יקיימוה בידך אלא הכוונה אל תאמר שהיא תבא אחריך ותוסיף להשיג יותר ממה שאתה יודע עתה כי אפי' מה שכבר למדת לא יתקיים אלא על יד חביריך שהם יקיימוה בידך. אמנם אתה לבדך אפי' אל בינתך שיש לך עתה אל תשען עליה שתתקיים בידך כי עשה תעשה לה כנפים אם לא שתהיה גולה למקום תורה:
 
 
 ###### Midrash Shmuel on Avot 4:14:2
@@ -31795,7 +31931,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:15:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:15:1)
 
 
-**הודיענו**שהשם יתברך ראה טבע תכונת עם בני ישראל ויודע שאילו השלוה שהיא ביד הרשעים זדים ארורים היתה ביד ישראל היו בועטין בו כענין וישמן ישורון ויבעט ולכן אין בידינו לא משלות הרשעים כדי שלא נבעט בו כפרה סוררה וגם אינו מביא עלינו יסורין קשין כיסורי הצדיקים יחידי סגולה כי כללות עם בני ישראל לא יסבלו אותם ובחמלת ה' על עמו ומדתו יתברך עם בני ישראל אינה לא משלות הרשעים ואף לא מיסורי הצדיקים רק שמאל דוחה וימין מקרבת נגוף ורפוא:
+**הודיענו** שהשם יתברך ראה טבע תכונת עם בני ישראל ויודע שאילו השלוה שהיא ביד הרשעים זדים ארורים היתה ביד ישראל היו בועטין בו כענין וישמן ישורון ויבעט ולכן אין בידינו לא משלות הרשעים כדי שלא נבעט בו כפרה סוררה וגם אינו מביא עלינו יסורין קשין כיסורי הצדיקים יחידי סגולה כי כללות עם בני ישראל לא יסבלו אותם ובחמלת ה' על עמו ומדתו יתברך עם בני ישראל אינה לא משלות הרשעים ואף לא מיסורי הצדיקים רק שמאל דוחה וימין מקרבת נגוף ורפוא:
 
 
 ###### Midrash Shmuel on Avot 4:15:2
@@ -31843,7 +31979,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:15:7](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:15:7)
 
 
-**אמר הוי מקדים שלום לכל אדם**שלא תאמר די לי להיות משיב שלום למי שישאל בשלומי אלא הוי מקדים שלום לכל אדם, ואמר לכל הכוונה אפי' למי שהוא בעיניך גרוע ממך תקדים לו שלום, ואמר והוי זנב לאריות כלומר אם פגעת באריות שבחבורה ראשי אלפי ישראל אל תקדים להם שלום דנראה חציפותא וכן הדין שהתלמיד אסור לו לשאול בשלום רבו רק אחר ששאל לו רבו בשלומו ישיב לו שלום עליך מורי ורבי כמו כן אתה האיש הוי זנב לאריות וכמו שהזנב הוא המאוחר שבגוף כן אתה התאחר ואחר שהם שאלו בשלומך אז טוב לך להטיב להם במורא ופחד. ואמר ואל תהי ראש לשועלים כלומר שאם תקדים שלום לרבך או לגדול ממך אתה מורה שרצונך לרמותו ולגנוב את דעתו והרי אתה ראש לשועלים:
+**אמר הוי מקדים שלום לכל אדם** שלא תאמר די לי להיות משיב שלום למי שישאל בשלומי אלא הוי מקדים שלום לכל אדם, ואמר לכל הכוונה אפי' למי שהוא בעיניך גרוע ממך תקדים לו שלום, ואמר והוי זנב לאריות כלומר אם פגעת באריות שבחבורה ראשי אלפי ישראל אל תקדים להם שלום דנראה חציפותא וכן הדין שהתלמיד אסור לו לשאול בשלום רבו רק אחר ששאל לו רבו בשלומו ישיב לו שלום עליך מורי ורבי כמו כן אתה האיש הוי זנב לאריות וכמו שהזנב הוא המאוחר שבגוף כן אתה התאחר ואחר שהם שאלו בשלומך אז טוב לך להטיב להם במורא ופחד. ואמר ואל תהי ראש לשועלים כלומר שאם תקדים שלום לרבך או לגדול ממך אתה מורה שרצונך לרמותו ולגנוב את דעתו והרי אתה ראש לשועלים:
 
 
 ###### Midrash Shmuel on Avot 4:15:8
@@ -31875,7 +32011,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:15:11](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:15:11)
 
 
-**והחסיד ז"ל כתב הוי מקדים וכו'**ג"ז מענין הגולה למקום תורה כי בזה אע"פ שיהיה האדם גולה מארץ מולדתו יהיה אהוב למטה יותר מתושבי הארץ. ויש מי שכתב הוי זנב לאריות ואני מעיד שלא תהיה ראש לשועלים כי אם לאריות כי מהם תראה וכן תעשה:
+**והחסיד ז"ל כתב הוי מקדים וכו'** ג"ז מענין הגולה למקום תורה כי בזה אע"פ שיהיה האדם גולה מארץ מולדתו יהיה אהוב למטה יותר מתושבי הארץ. ויש מי שכתב הוי זנב לאריות ואני מעיד שלא תהיה ראש לשועלים כי אם לאריות כי מהם תראה וכן תעשה:
 
 
 ###### Midrash Shmuel on Avot 4:15:12
@@ -31942,7 +32078,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:16:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:16:1)
 
 
-**בהיות כי בערך גודל העוה"ב אשר לכל צדיק יש לו כמנין י"ש עולמות אמר התקן עצמך בפרוזדור וכו'**כלומר כל התיקון לא יש בו אלא כדי שתכנס לטרקלין ואל זה כוון במ"ש כדי ולא אמר לכניסת הטרקלין כי הכניסה לבד הוא שכר אל כל מה שתיקן בזה העולם וכל שאר התענוג הכל הוא מתנת חנם, ועל זה אמר הכתוב זרעו לכם לצדקה וקצרו לפי חסד כי הקצירה והוא קבלת השכר רובו או כולו הוא לפי חסד כלומר מתנת חנם על צד החסד והרחמים:
+**בהיות כי בערך גודל העוה"ב אשר לכל צדיק יש לו כמנין י"ש עולמות אמר התקן עצמך בפרוזדור וכו'** כלומר כל התיקון לא יש בו אלא כדי שתכנס לטרקלין ואל זה כוון במ"ש כדי ולא אמר לכניסת הטרקלין כי הכניסה לבד הוא שכר אל כל מה שתיקן בזה העולם וכל שאר התענוג הכל הוא מתנת חנם, ועל זה אמר הכתוב זרעו לכם לצדקה וקצרו לפי חסד כי הקצירה והוא קבלת השכר רובו או כולו הוא לפי חסד כלומר מתנת חנם על צד החסד והרחמים:
 
 
 
@@ -32052,7 +32188,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:18:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:18:1)
 
 
-**אל תרצה את חבירך בשעת כעסו**כי לא יועיל ולא יתרצה ואולי יוסיף על חטאתו פשע ויכעוס יותר ואל תנחמהו בשעה שמתו מוטל לפניו כי בודאי ימאן להתנחם ולהצדיק דין שמים עליו ואולי יוסיף לחטוא להטיח דברים וכן אל תשאל לו בשעת נדרו למצוא לו פתח בשעת נדרו להתיר את נדרו כי בודאי שלא יתיר מרוב כעסו ואפשר שיוסיף לנדור גם על כל הפתחים אשר בקשת לו באופן כי קלקלת את תקנתו ואל תשתדל לראותו בשעת קלקלתו שנתקלקל בחטא כי אתה תחשוב שיבוש ויתחרט ואולי יתפקר יותר. ואפשר עוד כי בזה שרצה לרצותו בשעת כעסו עובר משום ולפני עור לא תתן מכשול כי הגדיל את עון חבירו לפי שהאדם מחוייב להיות נוח לרצות ולא יתרצה. ועוד השמיענו מה שאז"ל כל המקניט את חבירו ואינו מתרצה ירבה עליו רעים לרצותו שלש פעמים ותו לא היינו שלא בשעת כעסו שאם ריצוהו בשעת כעסו אין עולים מן המנין כי בשעת הכעס אין מטבע שום אדם להתרצות. ואל תנחמהו בשעה שמתו מוטל לפניו שתחשב לאויב לו כי בדעתו שגם אתה תצטער מצערו וכמו שעשו חבירי איוב כי ישבו אתו לארץ שבעת ימים ואין דובר אליו דבר כי מכאבו גם הם כאבים. ואל תשאל לו בשעת נדרו כלומר בשעה שהוא נדר לא תבא לשאול לו שיתיר לך נדר אחר כמו אותו הנדר שנדר הוא כי יחשוב שכוונתם להקניטו. ולסיבה זאת ג"כ אל תשתדל לראותו בשעת קלקלתו ובשעת נפילתו וכשלונו כי בבוא עליו אותה הקלקלה הוא מתחבא לבל יראו ברעתו ובהיותך משתדל לראותו משגיח מן החלונות יחשוב כי אתה שמח בנפילתו וזהו שסמך מאמר שמואל הקטן שאמר בנפול אויבך אל תשמח וכו'. ור"ש בן אלעזר דבר בהנהגת האדם עם אוהבו ולזה קראו חבירו ושמואל הקטן דבר בהנהגתו עם אויבו. ואפשר לומר שמ"ש ואל תשאל לו בשעת נדרו הכוונה על ענין הצדקה והזהיר לאדם שלא ישאל לו לחבירו שום צדקה בשעת נדרו שעתה נדר לצדקה ואין ראוי שישאלו לו שיתן עוד לצדקה שכיון שעתה נדר אין ראוי לשאול לו עוד פן יקפוץ את ידיו ויאמץ את לבבו. ואפשר ג"כ שהזהיר על הגזבר שאל ישאל לו בשעת נדרו שיפרע הנדר פן יחרה אפו ושוב לא ידור:
+**אל תרצה את חבירך בשעת כעסו** כי לא יועיל ולא יתרצה ואולי יוסיף על חטאתו פשע ויכעוס יותר ואל תנחמהו בשעה שמתו מוטל לפניו כי בודאי ימאן להתנחם ולהצדיק דין שמים עליו ואולי יוסיף לחטוא להטיח דברים וכן אל תשאל לו בשעת נדרו למצוא לו פתח בשעת נדרו להתיר את נדרו כי בודאי שלא יתיר מרוב כעסו ואפשר שיוסיף לנדור גם על כל הפתחים אשר בקשת לו באופן כי קלקלת את תקנתו ואל תשתדל לראותו בשעת קלקלתו שנתקלקל בחטא כי אתה תחשוב שיבוש ויתחרט ואולי יתפקר יותר. ואפשר עוד כי בזה שרצה לרצותו בשעת כעסו עובר משום ולפני עור לא תתן מכשול כי הגדיל את עון חבירו לפי שהאדם מחוייב להיות נוח לרצות ולא יתרצה. ועוד השמיענו מה שאז"ל כל המקניט את חבירו ואינו מתרצה ירבה עליו רעים לרצותו שלש פעמים ותו לא היינו שלא בשעת כעסו שאם ריצוהו בשעת כעסו אין עולים מן המנין כי בשעת הכעס אין מטבע שום אדם להתרצות. ואל תנחמהו בשעה שמתו מוטל לפניו שתחשב לאויב לו כי בדעתו שגם אתה תצטער מצערו וכמו שעשו חבירי איוב כי ישבו אתו לארץ שבעת ימים ואין דובר אליו דבר כי מכאבו גם הם כאבים. ואל תשאל לו בשעת נדרו כלומר בשעה שהוא נדר לא תבא לשאול לו שיתיר לך נדר אחר כמו אותו הנדר שנדר הוא כי יחשוב שכוונתם להקניטו. ולסיבה זאת ג"כ אל תשתדל לראותו בשעת קלקלתו ובשעת נפילתו וכשלונו כי בבוא עליו אותה הקלקלה הוא מתחבא לבל יראו ברעתו ובהיותך משתדל לראותו משגיח מן החלונות יחשוב כי אתה שמח בנפילתו וזהו שסמך מאמר שמואל הקטן שאמר בנפול אויבך אל תשמח וכו'. ור"ש בן אלעזר דבר בהנהגת האדם עם אוהבו ולזה קראו חבירו ושמואל הקטן דבר בהנהגתו עם אויבו. ואפשר לומר שמ"ש ואל תשאל לו בשעת נדרו הכוונה על ענין הצדקה והזהיר לאדם שלא ישאל לו לחבירו שום צדקה בשעת נדרו שעתה נדר לצדקה ואין ראוי שישאלו לו שיתן עוד לצדקה שכיון שעתה נדר אין ראוי לשאול לו עוד פן יקפוץ את ידיו ויאמץ את לבבו. ואפשר ג"כ שהזהיר על הגזבר שאל ישאל לו בשעת נדרו שיפרע הנדר פן יחרה אפו ושוב לא ידור:
 
 
 ###### Midrash Shmuel on Avot 4:18:2
@@ -32135,7 +32271,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:19:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:19:1)
 
 
-**בגמרא**ירושלמית מפרש שנקרא שמואל הקטן לפי שהיה מקטין את עצמו וכאותה שמצינו שמספידין עליו אי חסיד אי עניו. ועוד מפרש בגמרא ירושלמית שהיה מעט קטן משמואל הרמתי שאף הוא נתנבא בשעת מיתתו וראוי היה שתשרה עליו שכינה אלא שאין דורו ראוי לכך:
+**בגמרא** ירושלמית מפרש שנקרא שמואל הקטן לפי שהיה מקטין את עצמו וכאותה שמצינו שמספידין עליו אי חסיד אי עניו. ועוד מפרש בגמרא ירושלמית שהיה מעט קטן משמואל הרמתי שאף הוא נתנבא בשעת מיתתו וראוי היה שתשרה עליו שכינה אלא שאין דורו ראוי לכך:
 
 
 ###### Midrash Shmuel on Avot 4:19:2
@@ -32202,7 +32338,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:20:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:20:1)
 
 
-**בהיות**שהאדם שילמוד בילדותו בודאי שישיג הבינה בזקנותו על כן אמר הלומד מזמן ילדותו למה הוא דומה לדיו כתובה על נייר חדש שירוץ כל קורא בו כן זה האיש ישיג להבין ולהשכיל בזקנותו מה שלמד בבחרותו אבל המתחיל ללמוד כשהוא זקן דומה לדיו כתובה על נייר מחוק וכמו שהאותיות אין רשומן ניכר כן זה הלומד כשהוא זקן אין לו זמן לידע ולהבין טעמי התורה והמצות. אי נמי אפשר שבא להבטיח לזקן שלא יתייאש מללמוד באומרו אין לאל ידי כי עד עתה שכלי הוא כנייר כתוב עליו הבלי העולם ולא אוכל לכתוב עליו קדש קדשים כי איך יכתוב כתב על גבי כתב על כן אמר כי אף אם בהכרח הוא יותר משובח הלומד ילד כי היא כתובה על נייר חדש אשר מעולם לא עבר עליו הקולמוס גם הזקן אל יתייאש מללמוד באמרו כי היא ככתובה על נייר כתוב רק הוא ככותב על נייר מחוק והכתיבה הראשונה תמחק באופן שלא יהיה רישומן ניכר ונכתבת הכתיבה האחרונה:
+**בהיות** שהאדם שילמוד בילדותו בודאי שישיג הבינה בזקנותו על כן אמר הלומד מזמן ילדותו למה הוא דומה לדיו כתובה על נייר חדש שירוץ כל קורא בו כן זה האיש ישיג להבין ולהשכיל בזקנותו מה שלמד בבחרותו אבל המתחיל ללמוד כשהוא זקן דומה לדיו כתובה על נייר מחוק וכמו שהאותיות אין רשומן ניכר כן זה הלומד כשהוא זקן אין לו זמן לידע ולהבין טעמי התורה והמצות. אי נמי אפשר שבא להבטיח לזקן שלא יתייאש מללמוד באומרו אין לאל ידי כי עד עתה שכלי הוא כנייר כתוב עליו הבלי העולם ולא אוכל לכתוב עליו קדש קדשים כי איך יכתוב כתב על גבי כתב על כן אמר כי אף אם בהכרח הוא יותר משובח הלומד ילד כי היא כתובה על נייר חדש אשר מעולם לא עבר עליו הקולמוס גם הזקן אל יתייאש מללמוד באמרו כי היא ככתובה על נייר כתוב רק הוא ככותב על נייר מחוק והכתיבה הראשונה תמחק באופן שלא יהיה רישומן ניכר ונכתבת הכתיבה האחרונה:
 
 
 ###### Midrash Shmuel on Avot 4:20:2
@@ -32258,7 +32394,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:20:8](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:20:8)
 
 
-**בהא**דנקט רבי יוסי בר יהודה מאמרו בלשון רבים והמשנה המאוחרת היא בלשון יחיד הודיענו כי רבי יוסי ורבינו הקדוש מר אמר חדא ומר אמר חדא ולא פליגי ורבי יוסי לא דבר רק בבחינת רוב העולם ועל הסתם בסבי עצה ולא בדרדקי טעמא ולכן דבר בלשון רבים להודיע כי לא דבר בפרטי ורבינו הקדוש דבר בלשון יחיד לפרש כוונתו זאת כי רבי יוסי יודה ג"כ שלפעמים ימצא קנקן חדש מלא ישן וישן שאפי' חדש אין בו והוא לא דבר כי אם על הסתם. ומה שעשה שני משלים מענבים ויין לפי שבתורתנו הקדושה ימצאו בה שתי בחינות פשט נגלה וסודות נסתרים והענבים הם משל על ענין הפשט הנגלה והיין הוא משל על סודות התורה וסתריה כי כמו שהיין הוא מלובש ומכוסה בתוך הענבים והנגלה הם הענבים כן סודות התורה הם מכוסים בתוך הפשט והפשט לבוש אליהם והלומד מן הקטנים הרי הוא פגום בשתיהן אם בפשט ואם בסוד כי מעורב רע בטוב וטוב ברע והלומד מן הזקנים שלם בשניהם בפשט ובסוד כי זה וזה ביד הזקן מזוקק שבעתים וכשלומד מן הקטנים בענין הפשט הוא כאוכל ענבים קהות ששיניו קהות באכילתו כן בשומעו הפשט מפי הקטן תכף יקהה את שיניו כי ראה יראה קושיות וספקות נופלות באותו הפשט אמנם בענין הסוד המשילו ליין מגתו כי לפי שעה הוא מתוק לחכו בעת השתיה ואחריתו תוסס בקרבו ומעיו רותחות כן מי ששתה וקבל סודות התורה מן הקטנים אף אם לפי שעה מתקו לו כדבש ונופת צופים אח"כ מעלים רתיחה בקרבו מן הספקות אשר מרגיש בהם ונבדלים השמרים בתוכו ובקרבו ישים ארבו בהולד בו שום סברא רעה וכפירה מרה כלענה, והלומד מן הזקנים הוא להפך, והענין מבואר:
+**בהא** דנקט רבי יוסי בר יהודה מאמרו בלשון רבים והמשנה המאוחרת היא בלשון יחיד הודיענו כי רבי יוסי ורבינו הקדוש מר אמר חדא ומר אמר חדא ולא פליגי ורבי יוסי לא דבר רק בבחינת רוב העולם ועל הסתם בסבי עצה ולא בדרדקי טעמא ולכן דבר בלשון רבים להודיע כי לא דבר בפרטי ורבינו הקדוש דבר בלשון יחיד לפרש כוונתו זאת כי רבי יוסי יודה ג"כ שלפעמים ימצא קנקן חדש מלא ישן וישן שאפי' חדש אין בו והוא לא דבר כי אם על הסתם. ומה שעשה שני משלים מענבים ויין לפי שבתורתנו הקדושה ימצאו בה שתי בחינות פשט נגלה וסודות נסתרים והענבים הם משל על ענין הפשט הנגלה והיין הוא משל על סודות התורה וסתריה כי כמו שהיין הוא מלובש ומכוסה בתוך הענבים והנגלה הם הענבים כן סודות התורה הם מכוסים בתוך הפשט והפשט לבוש אליהם והלומד מן הקטנים הרי הוא פגום בשתיהן אם בפשט ואם בסוד כי מעורב רע בטוב וטוב ברע והלומד מן הזקנים שלם בשניהם בפשט ובסוד כי זה וזה ביד הזקן מזוקק שבעתים וכשלומד מן הקטנים בענין הפשט הוא כאוכל ענבים קהות ששיניו קהות באכילתו כן בשומעו הפשט מפי הקטן תכף יקהה את שיניו כי ראה יראה קושיות וספקות נופלות באותו הפשט אמנם בענין הסוד המשילו ליין מגתו כי לפי שעה הוא מתוק לחכו בעת השתיה ואחריתו תוסס בקרבו ומעיו רותחות כן מי ששתה וקבל סודות התורה מן הקטנים אף אם לפי שעה מתקו לו כדבש ונופת צופים אח"כ מעלים רתיחה בקרבו מן הספקות אשר מרגיש בהם ונבדלים השמרים בתוכו ובקרבו ישים ארבו בהולד בו שום סברא רעה וכפירה מרה כלענה, והלומד מן הזקנים הוא להפך, והענין מבואר:
 
 
 ###### Midrash Shmuel on Avot 4:20:9
@@ -32298,7 +32434,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:20:13](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:20:13)
 
 
-**לא**אמר הסתכל במה שיש בקנקן לפי שאילו לא היתה החששא רק התחלפות הדברים במדרגה אחת ממ"ש רבי יוסי והוא כי לפעמים יש קנקן חדש מלא ישן וישן מלא חדש על חששא זו לבד לא היה מזהיר רבי לומר אל תסתכל בקנקן, אמנם להיות כי לפעמים יש זקן שאפי' יין מגתו אין בו נמצא ששתי מדרגות בדבר ע"כ הזהיר ואמר אל תסתכל וכו'. ומאי דנקט רבי משל היין ולא משל הענבים לרבותא נקטיה כי כבר ביארנו כי הענבים הם משל לפשט והיין לסודות ורזי התורה והשמיענו שאפי' בענינים העמוקים וסודות התורה אפי' בזה אל תסתכל בקנקן שהוא חדש וכו' כי יש קנקן חדש מלא ישן ונגלו אליו רזי התורה וסודותיה:
+**לא** אמר הסתכל במה שיש בקנקן לפי שאילו לא היתה החששא רק התחלפות הדברים במדרגה אחת ממ"ש רבי יוסי והוא כי לפעמים יש קנקן חדש מלא ישן וישן מלא חדש על חששא זו לבד לא היה מזהיר רבי לומר אל תסתכל בקנקן, אמנם להיות כי לפעמים יש זקן שאפי' יין מגתו אין בו נמצא ששתי מדרגות בדבר ע"כ הזהיר ואמר אל תסתכל וכו'. ומאי דנקט רבי משל היין ולא משל הענבים לרבותא נקטיה כי כבר ביארנו כי הענבים הם משל לפשט והיין לסודות ורזי התורה והשמיענו שאפי' בענינים העמוקים וסודות התורה אפי' בזה אל תסתכל בקנקן שהוא חדש וכו' כי יש קנקן חדש מלא ישן ונגלו אליו רזי התורה וסודותיה:
 
 
 ###### Midrash Shmuel on Avot 4:20:14
@@ -32365,7 +32501,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:21:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:21:1)
 
 
-**ענין**קישור המשנה הזאת עם שלמעלה הימנה הוא שבמשנת אל תסתכל בקנקן יש שלשה פירושים דשייכי בה כמו שפירשתי לעיל, אם בענין הלימוד שאל יסתכל בקנקן אלא במה שיש בו וילך ללמוד אפי' מן קטנים. וגם שאל יסתכל בקנקן והם עניני התאוות הגופניות. וגם שיכבד אפי' למי שהוא בזוי ושסוי ואל יסתכל בקנקן, ועל שלשה המוסרים הרמוזים למעלה בא והודיענו כי שלשת החצים האלה כל אחד הוא מסית ומדיח לאדם לבל יתנהג באותם המוסרים, וכנגד המוסר הא' שהוא שילך וילמד מהקטנים המסית ומדיח לזה הוא קנאה ומסבת הקנאה הוא מהבל את חכמת הבחור ומסתכל בקנקן ולא במה שבתוכו, ולרמוז לזה אמר הקנאה, ולענין המוסר השני שאל יסתכל בקנקן והוא הגוף לענגו בברבורים אבוסים המסית ומדיח על זה היא התאוה כיכל היום יתאוה תאוה לומר מי יאכילני בשר. ועליה אמר זה השלם והתאוה, ולמוסר השלישי אשר אינו רוצה לכבד את האדם בראותו אותו נבזה בעיניו נמאס בזוי ושסוי ומסתכל בקנקן ולא במה שבתוכו ואינו רוצה לכבדו כי נראה בעיניו שאם יכבד אותו הוא מזלזל וגורע כבוד עצמו על זה אמר והכבוד כי שלשה הסמים הממיתים האלה הם מוציאין את האדם מן העולם:
+**ענין** קישור המשנה הזאת עם שלמעלה הימנה הוא שבמשנת אל תסתכל בקנקן יש שלשה פירושים דשייכי בה כמו שפירשתי לעיל, אם בענין הלימוד שאל יסתכל בקנקן אלא במה שיש בו וילך ללמוד אפי' מן קטנים. וגם שאל יסתכל בקנקן והם עניני התאוות הגופניות. וגם שיכבד אפי' למי שהוא בזוי ושסוי ואל יסתכל בקנקן, ועל שלשה המוסרים הרמוזים למעלה בא והודיענו כי שלשת החצים האלה כל אחד הוא מסית ומדיח לאדם לבל יתנהג באותם המוסרים, וכנגד המוסר הא' שהוא שילך וילמד מהקטנים המסית ומדיח לזה הוא קנאה ומסבת הקנאה הוא מהבל את חכמת הבחור ומסתכל בקנקן ולא במה שבתוכו, ולרמוז לזה אמר הקנאה, ולענין המוסר השני שאל יסתכל בקנקן והוא הגוף לענגו בברבורים אבוסים המסית ומדיח על זה היא התאוה כיכל היום יתאוה תאוה לומר מי יאכילני בשר. ועליה אמר זה השלם והתאוה, ולמוסר השלישי אשר אינו רוצה לכבד את האדם בראותו אותו נבזה בעיניו נמאס בזוי ושסוי ומסתכל בקנקן ולא במה שבתוכו ואינו רוצה לכבדו כי נראה בעיניו שאם יכבד אותו הוא מזלזל וגורע כבוד עצמו על זה אמר והכבוד כי שלשה הסמים הממיתים האלה הם מוציאין את האדם מן העולם:
 
 
 ###### Midrash Shmuel on Avot 4:21:2
@@ -32456,7 +32592,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:22:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:22:1)
 
 
-**ראוי**לדקדק מי לא ידע בכל אלה כי הכל למיתה הן עומדין, ועוד דהכי הוה ליה למימר החיים למות והיה מקביל לחלוקת והמתים להחיות, ועוד כי הול"ל והמתים לחיות מקביל אל מ"ש הילודים למות ולמה אמר להחיות שהוא פועל יוצא. ועוד יש להבין למה כפל ואמר לידע ולהודיע ולהודע ואם כדברי הרמב"ם ז"ל שפירש שיודע העתידים להולד ואשר הם נולדים עתה וימותו ואשר יחיו אחר המות וכוונתו שהשי"ת יודע העבר והעתיד וההווה יקשה על כי שלא נזכר במשנה שם הקב"ה. ועוד שכל שלשתן לשון עתיד. ועוד אומרו שהוא אל הוא היוצר וכו' הוא דבר פשוט כי אלהי עולם ה' בורא קצות הארץ. והנביא אמר ממזרח שמש עד מבואו גדול שמי בגוים ואז"ל שקוראים לו אלהא די אלהיא ר"ל שהכל מודים במציאות סבה ראשונה לכל הדברים. ועוד למה כפל יוצר ובורא בהיות שניהם אחד. ועוד כי מה שאמר הוא הדיין הוא עתיד לדון הוא כפל הענין. עוד מה שאמר ולא מקח שוחד איך יצטרך להרחיק מן השם יתב' מה שלא יצוייר ואף לא ידומה כי איך ינתן לו שוחד ומה יהיה השוחד. ועוד יש להבין מאי קאמר ואל יבטיחך יצרך שהשאול בית מנוס לך כי בודאי שאם יבטיחהו יצרו הרע שילך לשאול שהוא הגיהנם הלא אז יראה ורעד יבא בו ולא ישמע בקולו:
+**ראוי** לדקדק מי לא ידע בכל אלה כי הכל למיתה הן עומדין, ועוד דהכי הוה ליה למימר החיים למות והיה מקביל לחלוקת והמתים להחיות, ועוד כי הול"ל והמתים לחיות מקביל אל מ"ש הילודים למות ולמה אמר להחיות שהוא פועל יוצא. ועוד יש להבין למה כפל ואמר לידע ולהודיע ולהודע ואם כדברי הרמב"ם ז"ל שפירש שיודע העתידים להולד ואשר הם נולדים עתה וימותו ואשר יחיו אחר המות וכוונתו שהשי"ת יודע העבר והעתיד וההווה יקשה על כי שלא נזכר במשנה שם הקב"ה. ועוד שכל שלשתן לשון עתיד. ועוד אומרו שהוא אל הוא היוצר וכו' הוא דבר פשוט כי אלהי עולם ה' בורא קצות הארץ. והנביא אמר ממזרח שמש עד מבואו גדול שמי בגוים ואז"ל שקוראים לו אלהא די אלהיא ר"ל שהכל מודים במציאות סבה ראשונה לכל הדברים. ועוד למה כפל יוצר ובורא בהיות שניהם אחד. ועוד כי מה שאמר הוא הדיין הוא עתיד לדון הוא כפל הענין. עוד מה שאמר ולא מקח שוחד איך יצטרך להרחיק מן השם יתב' מה שלא יצוייר ואף לא ידומה כי איך ינתן לו שוחד ומה יהיה השוחד. ועוד יש להבין מאי קאמר ואל יבטיחך יצרך שהשאול בית מנוס לך כי בודאי שאם יבטיחהו יצרו הרע שילך לשאול שהוא הגיהנם הלא אז יראה ורעד יבא בו ולא ישמע בקולו:
 
 
 ###### Midrash Shmuel on Avot 4:22:2
@@ -32504,7 +32640,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:22:7](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:22:7)
 
 
-**ואמר לידע להודיע ולהודע שהוא אל וכו'**נקט שלש הודעות אלה לתת טעם לשלש חלוקות שזכר, אם לחלוקת הילודים למות טעם למה נגזרה המיתה על כל הברואים ובפרט עם מאמרם ז"ל והנה טוב מאד זו מות ומה הוא הטוביות שבו, וגם לתת טעם לחלוקת והמתים להחיות ולמה צריך שיחיו המתים ויותר טוב להם שיתעדנו שם בגן עדן צדיקים יושבים ועטרותיהם בראשיהם. ועוד טעם למ"ש וחיים לידון כפי זאת הגרסא וגם כפי הגרסא שאומר והחיים לידון אפשר שמדבר על המתים אחר שחיו כי הם מעותדים לידון ולמה לא די במה שדנו אותם בעולם הנשמות והוצרכו לדון אותם אחר התחיה. ופירש אח"כ השלש הודעות האלה מה הם כי מ"ש לידע הכוונה לידע שהוא אל כלומר כי המיתה הוצרכה לאדם כדי שידע שהוא יתברך אל שאילו לא היה האדם מת היה עושה עצמו אלוה וכמעשה דחירם מלך צור מפני שהאריך ימים עשה את עצמו אלוה. וז"ש והנה טוב מאד זו מיתה כי על ידה יודע האדם שהוא יתברך האל והוא טעם למ"ש הילודים למות. וגם כפי דרך זה אפשר שמ"ש לידע שהוא אל הכוונה שאין אדם יכול לידע עצמות אלהותו יתברך רק אחר המות בהפרד הנשמה מן הגוף על דרך כי לא יראני האדם וחי. ואמרו הוא היוצר הוא הבורא הוא המבין הוא פירוש לחלוקת להודיע שאמר שהוא טעם למ"ש והמתים להחיות שעיקר סבת התחיה הוא להודיע לאדם שהוא היוצר והוא הבורא שהרי אחר ששב האדם אל עפרו והגוף חלף הלך לו אח"כ הוא יוצר ובורא אותו יש מבין בזה שמוכיח סופו על תחלתו כי הוא היוצר הוא הבורא אשר יצר את האדם בחכמה, וסמך אל יצירת האדם הוא המבין לפי שביצירת אדם וחוה אמר הכתוב ויבן ה' אלהים את הצלע ואז"ל שהתבונן מהיכן יבראנה והוא לשון תבונה. ולפרש מ"ש ולהודע שהוא כנגד חלוקת והחיים לידון אמר הוא הדיין הוא העד הוא בעל דין ברוך הוא שאין לפניו לא עולה ולא שכחה ולא משוא פנים ולא מקח שוחד הכוונה כי מה שרצה יתברך לחזור ולדון את כל העולם כלו אחר התחיה הוא כדי לפרסם לכל העולם שאין לפניו משוא פנים וכו' ולזה נקט לשון להודע כלומר להודיע בפרסום גדול גלוי לכל העמים ובהיות נידון כל אחד ואחד בפני כל העולם כלו אז כלם יעידון ויגידון כי כל משפטיו צדק ואמת:
+**ואמר לידע להודיע ולהודע שהוא אל וכו'** נקט שלש הודעות אלה לתת טעם לשלש חלוקות שזכר, אם לחלוקת הילודים למות טעם למה נגזרה המיתה על כל הברואים ובפרט עם מאמרם ז"ל והנה טוב מאד זו מות ומה הוא הטוביות שבו, וגם לתת טעם לחלוקת והמתים להחיות ולמה צריך שיחיו המתים ויותר טוב להם שיתעדנו שם בגן עדן צדיקים יושבים ועטרותיהם בראשיהם. ועוד טעם למ"ש וחיים לידון כפי זאת הגרסא וגם כפי הגרסא שאומר והחיים לידון אפשר שמדבר על המתים אחר שחיו כי הם מעותדים לידון ולמה לא די במה שדנו אותם בעולם הנשמות והוצרכו לדון אותם אחר התחיה. ופירש אח"כ השלש הודעות האלה מה הם כי מ"ש לידע הכוונה לידע שהוא אל כלומר כי המיתה הוצרכה לאדם כדי שידע שהוא יתברך אל שאילו לא היה האדם מת היה עושה עצמו אלוה וכמעשה דחירם מלך צור מפני שהאריך ימים עשה את עצמו אלוה. וז"ש והנה טוב מאד זו מיתה כי על ידה יודע האדם שהוא יתברך האל והוא טעם למ"ש הילודים למות. וגם כפי דרך זה אפשר שמ"ש לידע שהוא אל הכוונה שאין אדם יכול לידע עצמות אלהותו יתברך רק אחר המות בהפרד הנשמה מן הגוף על דרך כי לא יראני האדם וחי. ואמרו הוא היוצר הוא הבורא הוא המבין הוא פירוש לחלוקת להודיע שאמר שהוא טעם למ"ש והמתים להחיות שעיקר סבת התחיה הוא להודיע לאדם שהוא היוצר והוא הבורא שהרי אחר ששב האדם אל עפרו והגוף חלף הלך לו אח"כ הוא יוצר ובורא אותו יש מבין בזה שמוכיח סופו על תחלתו כי הוא היוצר הוא הבורא אשר יצר את האדם בחכמה, וסמך אל יצירת האדם הוא המבין לפי שביצירת אדם וחוה אמר הכתוב ויבן ה' אלהים את הצלע ואז"ל שהתבונן מהיכן יבראנה והוא לשון תבונה. ולפרש מ"ש ולהודע שהוא כנגד חלוקת והחיים לידון אמר הוא הדיין הוא העד הוא בעל דין ברוך הוא שאין לפניו לא עולה ולא שכחה ולא משוא פנים ולא מקח שוחד הכוונה כי מה שרצה יתברך לחזור ולדון את כל העולם כלו אחר התחיה הוא כדי לפרסם לכל העולם שאין לפניו משוא פנים וכו' ולזה נקט לשון להודע כלומר להודיע בפרסום גדול גלוי לכל העמים ובהיות נידון כל אחד ואחד בפני כל העולם כלו אז כלם יעידון ויגידון כי כל משפטיו צדק ואמת:
 
 
 ###### Midrash Shmuel on Avot 4:22:8
@@ -32520,7 +32656,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:22:9](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:22:9)
 
 
-**אמר עוד הוא העד הוא הדיין וכו'**האמת שמצינו גרסאות מתחלפות בזה אית דגרסי הוא העד הוא הדיין ואית דגרסי הוא הדיין הוא העד, ויש ליישב שתי הגרסאות כי מאן דגריס הוא הדיין ואח"כ הוא העד תפס הסדר בתחלת דינא וזה כי בתחלה יושב הדיין לדון ואח"כ העדים ממשמשין ובאין. ומאן דגריס הוא העד הוא הדיין עשה עיקר מסוף דינא ומגזר דין שגוזר הדיין ובהיות שגזרת הדיין הוא אחר קבלת העדות ע"כ גריס בתחלה הוא העד ואח"כ הוא הדיין באופן כי כל אחד מהגרסאות אפשר לישבם. אמנם אומרו הוא בעל דין כי כל הגרסאות שוות בזה וגורסים זאת החלוקה אחר חלוקת העד והדיין וקשה להולמו כי תחלת כל דבר הוא הבעל דין התובע את חבירו לפני הדיין ואם אין תביעה אין כאן לא דיין ולא עד וא"כ קשה דחלוקת הוא בעל דין הוי ליה למנקט ברישא. ואפשר לומר שמה שאמר הוא בעל דין אין הכוונה על ענין התביעה כלומר שהוא התובע רק בא לתת טעם נכון למה שאמר הוא העד הוא הדיין כי הרי הדין פשוט שאין עד נעשה דיין וא"כ קשה איך הקב"ה הוא עד ודיין והשמיענו דלא ראי זה כראי זה דהיינו בדין בשר ודם שצריך שידון על פי התורה ודיניה אמנם בשי"ת לא שייך כלל כי הוא הבעל דין והוא המצוה כל הדינים כולם ויגזר אומר ויקם לו וכיון שהוא בעל הדין ורצונו הפשוט הוא הדין האמתי וא"כ ראוי הוא שהוא העד והוא הדיין:
+**אמר עוד הוא העד הוא הדיין וכו'** האמת שמצינו גרסאות מתחלפות בזה אית דגרסי הוא העד הוא הדיין ואית דגרסי הוא הדיין הוא העד, ויש ליישב שתי הגרסאות כי מאן דגריס הוא הדיין ואח"כ הוא העד תפס הסדר בתחלת דינא וזה כי בתחלה יושב הדיין לדון ואח"כ העדים ממשמשין ובאין. ומאן דגריס הוא העד הוא הדיין עשה עיקר מסוף דינא ומגזר דין שגוזר הדיין ובהיות שגזרת הדיין הוא אחר קבלת העדות ע"כ גריס בתחלה הוא העד ואח"כ הוא הדיין באופן כי כל אחד מהגרסאות אפשר לישבם. אמנם אומרו הוא בעל דין כי כל הגרסאות שוות בזה וגורסים זאת החלוקה אחר חלוקת העד והדיין וקשה להולמו כי תחלת כל דבר הוא הבעל דין התובע את חבירו לפני הדיין ואם אין תביעה אין כאן לא דיין ולא עד וא"כ קשה דחלוקת הוא בעל דין הוי ליה למנקט ברישא. ואפשר לומר שמה שאמר הוא בעל דין אין הכוונה על ענין התביעה כלומר שהוא התובע רק בא לתת טעם נכון למה שאמר הוא העד הוא הדיין כי הרי הדין פשוט שאין עד נעשה דיין וא"כ קשה איך הקב"ה הוא עד ודיין והשמיענו דלא ראי זה כראי זה דהיינו בדין בשר ודם שצריך שידון על פי התורה ודיניה אמנם בשי"ת לא שייך כלל כי הוא הבעל דין והוא המצוה כל הדינים כולם ויגזר אומר ויקם לו וכיון שהוא בעל הדין ורצונו הפשוט הוא הדין האמתי וא"כ ראוי הוא שהוא העד והוא הדיין:
 
 
 ###### Midrash Shmuel on Avot 4:22:10
@@ -32536,7 +32672,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:22:11](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:22:11)
 
 
-**אמר עוד שאין לפניו לא עולה ולא שכחה ולא משוא פנים ולא מקח שוחד**מנה אלו התארים ותו לא לפי שהם כנגד השלש חלוקות שזכר הוא עד ודיין ובעל דין. ונתן טעם לדבר. כנגד הוא בעל דין אמר שאין לפניו לא עולה כי לפעמים הבעל דין טוען טענת שקר כי בני אדם יעשו עולה וידברו כזב והקב"ה הוא בעל דין שאין לפניו עולה. וכנגד חלוקת העד כי עד שהוא בשר ודם אפשר לפעמים שישכח את העדות אשר ראה ושכח מקצתו או כלו אמנם השי"ת הוא העד שאין לפניו שכחה כלל ומעיד העדות כאשר הוא. וכנגד חלוקת הוא הדיין אמר שאין לפניו לא משוא פנים ולא מקח שוחד ושתי החלוקות הן אחד כי המקח שוחד הוא סיבת המשוא פנים והמשוא פנים הוא דבר דשייך בדיין, ולכן כנגד מ"ש הוא הדיין אמר שאין לפניו לא משוא פנים ולא מקח שוחד.
+**אמר עוד שאין לפניו לא עולה ולא שכחה ולא משוא פנים ולא מקח שוחד** מנה אלו התארים ותו לא לפי שהם כנגד השלש חלוקות שזכר הוא עד ודיין ובעל דין. ונתן טעם לדבר. כנגד הוא בעל דין אמר שאין לפניו לא עולה כי לפעמים הבעל דין טוען טענת שקר כי בני אדם יעשו עולה וידברו כזב והקב"ה הוא בעל דין שאין לפניו עולה. וכנגד חלוקת העד כי עד שהוא בשר ודם אפשר לפעמים שישכח את העדות אשר ראה ושכח מקצתו או כלו אמנם השי"ת הוא העד שאין לפניו שכחה כלל ומעיד העדות כאשר הוא. וכנגד חלוקת הוא הדיין אמר שאין לפניו לא משוא פנים ולא מקח שוחד ושתי החלוקות הן אחד כי המקח שוחד הוא סיבת המשוא פנים והמשוא פנים הוא דבר דשייך בדיין, ולכן כנגד מ"ש הוא הדיין אמר שאין לפניו לא משוא פנים ולא מקח שוחד.
 
 
 ###### Midrash Shmuel on Avot 4:22:12
@@ -32576,7 +32712,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:22:16](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:22:16)
 
 
-**ואמר עוד ודע שהכל בא לפי חשבון**השמיענו מה שאמרו ז"ל מגיד לאדם מה שחו שאפי' על שיחה קלה שבין איש לאשתו עבירות קלות שאדם דש בעקביו הכל בא לפי חשבון. ואל יבטיחך יצרך להבין מה בטחון הזה אשר יבטיחהו שילך לשאול ואם כה יאמר לו יצרו הרי זה מפחידו לא מבטיחו:
+**ואמר עוד ודע שהכל בא לפי חשבון** השמיענו מה שאמרו ז"ל מגיד לאדם מה שחו שאפי' על שיחה קלה שבין איש לאשתו עבירות קלות שאדם דש בעקביו הכל בא לפי חשבון. ואל יבטיחך יצרך להבין מה בטחון הזה אשר יבטיחהו שילך לשאול ואם כה יאמר לו יצרו הרי זה מפחידו לא מבטיחו:
 
 
 ###### Midrash Shmuel on Avot 4:22:17
@@ -32680,7 +32816,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:22:29](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:22:29)
 
 
-**ואל יבטיחך יצרך וכו'**כתב החסיד ז"ל לפי שהב' שהזכיר הילודים למות והמתים להחיות בעינינו ראינו באזנינו שמענו אמנם השלישית והיא החיים לידון לא יקבלה השכל במהרה וכמו שאמר איוב העלה נדף תערוץ וגו' אף על זה פקחת עיניך וכו' והתימה אינו אלא להעניש לרשעים כי די להם שיאבדו מתוך הקהל ולא יראו באור פני מלך חיים ולמה יביאם במשפט אבל לתת שכר לצדיקים לא ירחיק אדם זה כי הוא מחוייב כפי מדותיו יתב' וכמו שדקדק איוב ואותי תביא במשפט עמך להענישני ואפי' האמת שהרשעתי, ולזה דקדק התנא אל יבטיחך יצרך שיש לך אתה החוטא בשאול בית מנוס לך ודי לך שלא תזכה באור פני מלך חיים אבל לא שתקבל צער על חטאתיך ונתן טעם מספיק שע"כ אתה נוצר והמשיל משל לשור אל טבח יובא שאסרוהו בעבותים חזקים והביאוהו מרחוק בטורח גדול והכניסוהו לבית שחיטתו לשחוט לשם בשרו היתכן שיחשוב השור ההוא שלא ישחטוהו או אדם צוה המלך לאסרו בזיקים ובכבלי ברזל ולהביא אותו כמה פרסאות היתכן שיאמר אולי ישכחני המלך, וכן האדם אשר בריאתו מתחלה לא היתה אלא לתת דין לפניו יתב' כי מן הדין ההוא ימשך התכלית אשר בעבורו נברא כאומרו לידע שהוא אל וכו' היתכן שיכלה התכלית הנכבד ההוא אשר יצירתו ולידתו וחיותו ומיתתו הכל היה בסיבת זה, ודי בזה המשל לעורר עיני הרשעים הנמשכים אחרי יצרם הרע בחשבם ללעג יום הדין כשיזכירהו אלהים כאומרו ויהי כמצחק בעיני חתניו אמר הכתוב שאול ואבדון לא תשבענה ועיני האדם לא תשבענה מלראות בין עיניו מיתתו ולא ישיב אל לבו דעת ותבונה לאמר הילודים למות ומה יעשה האדם יתקן מעשיו כדי שלא יובא ליום הדין אלא לרצונו ובשמחתו באומרו ותשחק ליום אחרון ונאמר שמחו בה' וגילו צדיקים וגו' עכ"ל:
+**ואל יבטיחך יצרך וכו'** כתב החסיד ז"ל לפי שהב' שהזכיר הילודים למות והמתים להחיות בעינינו ראינו באזנינו שמענו אמנם השלישית והיא החיים לידון לא יקבלה השכל במהרה וכמו שאמר איוב העלה נדף תערוץ וגו' אף על זה פקחת עיניך וכו' והתימה אינו אלא להעניש לרשעים כי די להם שיאבדו מתוך הקהל ולא יראו באור פני מלך חיים ולמה יביאם במשפט אבל לתת שכר לצדיקים לא ירחיק אדם זה כי הוא מחוייב כפי מדותיו יתב' וכמו שדקדק איוב ואותי תביא במשפט עמך להענישני ואפי' האמת שהרשעתי, ולזה דקדק התנא אל יבטיחך יצרך שיש לך אתה החוטא בשאול בית מנוס לך ודי לך שלא תזכה באור פני מלך חיים אבל לא שתקבל צער על חטאתיך ונתן טעם מספיק שע"כ אתה נוצר והמשיל משל לשור אל טבח יובא שאסרוהו בעבותים חזקים והביאוהו מרחוק בטורח גדול והכניסוהו לבית שחיטתו לשחוט לשם בשרו היתכן שיחשוב השור ההוא שלא ישחטוהו או אדם צוה המלך לאסרו בזיקים ובכבלי ברזל ולהביא אותו כמה פרסאות היתכן שיאמר אולי ישכחני המלך, וכן האדם אשר בריאתו מתחלה לא היתה אלא לתת דין לפניו יתב' כי מן הדין ההוא ימשך התכלית אשר בעבורו נברא כאומרו לידע שהוא אל וכו' היתכן שיכלה התכלית הנכבד ההוא אשר יצירתו ולידתו וחיותו ומיתתו הכל היה בסיבת זה, ודי בזה המשל לעורר עיני הרשעים הנמשכים אחרי יצרם הרע בחשבם ללעג יום הדין כשיזכירהו אלהים כאומרו ויהי כמצחק בעיני חתניו אמר הכתוב שאול ואבדון לא תשבענה ועיני האדם לא תשבענה מלראות בין עיניו מיתתו ולא ישיב אל לבו דעת ותבונה לאמר הילודים למות ומה יעשה האדם יתקן מעשיו כדי שלא יובא ליום הדין אלא לרצונו ובשמחתו באומרו ותשחק ליום אחרון ונאמר שמחו בה' וגילו צדיקים וגו' עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 4:22:30
@@ -32696,7 +32832,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:22:31](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/4:22:31)
 
 
-**עוד כתב לידע הוא על הנמצאים שיודעו הם,**ולהודיע הוא שהנמצאים יודיעו אל כל הבאים אחריהם, ולהודע הוא מדור הג' ואילך שידע איש מפי איש עכ"ל:
+**עוד כתב לידע הוא על הנמצאים שיודעו הם,** ולהודיע הוא שהנמצאים יודיעו אל כל הבאים אחריהם, ולהודע הוא מדור הג' ואילך שידע איש מפי איש עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 4:22:32
@@ -32726,7 +32862,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:1:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:1:1)
 
 
-**בעשרה מאמרות וכו'.**יש להבין ומה ת"ל דקאמר למה לי כי היה די שיאמר והלא במאמר אחד יכול להבראות וכו'. ואפשר שהוקשה לו תרתי ומשני תרתי, תחלה הוקשה לו אף אם נאמר שהוכרח להיות בריאת העולם בעשרה מאמרות למה ליה להודיענו בתורה זה ויאמר אלהים ויאמר אלהים וזהו ומה ת"ל דקאמר, ואח"כ הוקשה לו דמעיקרא לא היה צריך עשרה וז"ש והלא במאמר אחד היה יכול להבראות. והשיב ראשונה על הקושיא הזאת השנית דסליק מינה ואמר שבראו בעשרה מאמרות כדי להפרע מן הרשעים שאם היה בורא אותו במאמר אחד תיכף ומיד בהכעיס הרשעים לפניו היה מחזיר את העולם לתהו ובהו ועל כן ברא בעשרה מאמרות כי המאמר היוצא מפיו של בשר ודם הוא נעשה מלאך מכ"ש מאמרו יתברך שהוא ענין קדוש משובח ועתה ה' לא יחריב את עולמו שבראו בעשרה מאמרות מפני השוטים אלא יפרע מהם בלבד וז"ש אלא כדי להפרע מן הרשעים לבד ולא להחריב את העולם. ועל הקושיא הא' דמה לנו לדעת אם בראו בעשרה או באחד, לזה השיב כדי ליתן שכר טוב לצדיקים כי אף שיודעים שאם היו עוברים על רצונו יתברך לא היה מחריב עולמו מפני שבראו בעשרה מאמרות והיה זה להם בית מנוס שלא להזהר מאד בעבודת בוראם שאם היו חושבים שיחרב העולם היו נזהרים יותר ועכשיו שיודעים שלא יחרב ואף על פי כן הם נזהרים בעבודתו יתברך על זה יהיה ראוי להם שכר ביותר וז"ש וליתן שכר טוב לצדיקים שמקיימין את העולם שנברא וכו' ואף שיודעים שנברא בעשרה מאמרות ואינו דבר נקל שיחרב ואעפ"כ הם משתדלים בקיומו יותר:
+**בעשרה מאמרות וכו'.** יש להבין ומה ת"ל דקאמר למה לי כי היה די שיאמר והלא במאמר אחד יכול להבראות וכו'. ואפשר שהוקשה לו תרתי ומשני תרתי, תחלה הוקשה לו אף אם נאמר שהוכרח להיות בריאת העולם בעשרה מאמרות למה ליה להודיענו בתורה זה ויאמר אלהים ויאמר אלהים וזהו ומה ת"ל דקאמר, ואח"כ הוקשה לו דמעיקרא לא היה צריך עשרה וז"ש והלא במאמר אחד היה יכול להבראות. והשיב ראשונה על הקושיא הזאת השנית דסליק מינה ואמר שבראו בעשרה מאמרות כדי להפרע מן הרשעים שאם היה בורא אותו במאמר אחד תיכף ומיד בהכעיס הרשעים לפניו היה מחזיר את העולם לתהו ובהו ועל כן ברא בעשרה מאמרות כי המאמר היוצא מפיו של בשר ודם הוא נעשה מלאך מכ"ש מאמרו יתברך שהוא ענין קדוש משובח ועתה ה' לא יחריב את עולמו שבראו בעשרה מאמרות מפני השוטים אלא יפרע מהם בלבד וז"ש אלא כדי להפרע מן הרשעים לבד ולא להחריב את העולם. ועל הקושיא הא' דמה לנו לדעת אם בראו בעשרה או באחד, לזה השיב כדי ליתן שכר טוב לצדיקים כי אף שיודעים שאם היו עוברים על רצונו יתברך לא היה מחריב עולמו מפני שבראו בעשרה מאמרות והיה זה להם בית מנוס שלא להזהר מאד בעבודת בוראם שאם היו חושבים שיחרב העולם היו נזהרים יותר ועכשיו שיודעים שלא יחרב ואף על פי כן הם נזהרים בעבודתו יתברך על זה יהיה ראוי להם שכר ביותר וז"ש וליתן שכר טוב לצדיקים שמקיימין את העולם שנברא וכו' ואף שיודעים שנברא בעשרה מאמרות ואינו דבר נקל שיחרב ואעפ"כ הם משתדלים בקיומו יותר:
 
 
 ###### Midrash Shmuel on Avot 5:1:2
@@ -32734,7 +32870,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:1:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:1:2)
 
 
-**ואמר אח"כ מיד עשרה דורות מאדם ועד נח ועשרה דורות מנח ועד אברהם**לומר שאף שהיו מכעיסין לפניו האריך להם עשרה דורות כנגד עשרה מאמרות דור אחר כנגד מאמר אחד ואם לא היה בורא אותו אלא במאמר אחד לא היה מאריך להם יותר מדור אחד:
+**ואמר אח"כ מיד עשרה דורות מאדם ועד נח ועשרה דורות מנח ועד אברהם** לומר שאף שהיו מכעיסין לפניו האריך להם עשרה דורות כנגד עשרה מאמרות דור אחר כנגד מאמר אחד ואם לא היה בורא אותו אלא במאמר אחד לא היה מאריך להם יותר מדור אחד:
 
 
 ###### Midrash Shmuel on Avot 5:1:3
@@ -32889,7 +33025,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:2:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:2:1)
 
 
-**יש**להבין למה הפסיק באלו המשניות ולא נסמכה כאן משנת עשרה דברים נבראו בערב שבת בין השמשות שהיו שתיהן מעין הבריאה. ואפשר כי בהיות שבמשנה הקודמת הודיענו היותו הוא נפרע מן הרשעים ונותן שכר טוב לצדיקים ובעינינו ראינו להפך צדיק ורע לו רשע וטוב לו ע"כ לתרץ זה סמך משנת עשרה דורות מאדם ועד נח להודיע שהוא יתברך גומל לאיש חסד כצדקתו ונותן לרשע רע כרשעתו וכשתמצא הדבר בהפכו כבר תירצה זו תורתנו הקדושה במה שסדר לנו בתורה פלוני הוליד את פלוני ומנה עד עשרה דורות ומה בא ללמדנו. וז"ש עשרה דורות מנה לנו הכתוב שהיו מאדם ועד נח וכוונתו יתברך להודיע כמה ארך אפים לפניו כי מאריך אפו עם הרשעים ואף אם ראית דרך רשעים צלחה אין הענין כי כל העושה רע טוב בעיני ה' אין זה כי אם אריכות אפים ועשרה דורות שמאדם ועד נח יוכיחו שכל הדורות היו מכעיסין לפניו עד שהביא עליהם את מי המבול ואבדם מן העולם וסופו יוכיח על תחלתו כי מה שלא אבד לראשונים היה אריכת אפים עד שנתמלאה סאתם ובאו עשרה דורות שהיו רשעים ומאבדין את העולם שנברא בעשרה מאמרות וכשבאו עשרה כנגד עשרה אז הביא עליהם את מי המבול הרי שתירץ קושית רשע וטוב לו ולתרץ קושית צדיק ורע לו הביא ענין אברהם כי מי לנו גדול ממנו ועם כל זה עברו עליו צרות תכופות אם מענין הרעב אם שנלקחה שרה פעם לבית פרעה פעם למלך גרר וכהנה עד עשר צרות מצאנו ראינו שבאו עליו והשם יתברך הודיענו טעמו של דבר במה שמנה לנו עשרה דורות שמנח עד אברהם ומה בא ללמדנו אלא להודיע כמה ארך אפים לפניו שכל הדורות היו מכעיסין לפניו עד שבא אברהם אבינו וקבל עליו שכר כלם כלומר כי אברהם קבל עליו העונש הראוי לבא עליהם וחלים הוא נשא והוא סבלם ועל כן זכו אלו להנצל כי הוא קבל עליו צרה אחת כנגד כל דור ודור והיא שעמדה להם ולפ"ז יהיה פירוש שכר כלם עונש כלם וכמו ששכר עבירה עבירה. ולזה סמך עשרה נסיונות נתנסה א"א ועמד בכלם להודיע כמה היה חבתו של אברהם שהיה לו עם השי"ת שהרי עמד בכלם ובאלו עשרה נסיונות קבל עליו עונש אשר היה ראוי לבא על כל העשרה דורות:
+**יש** להבין למה הפסיק באלו המשניות ולא נסמכה כאן משנת עשרה דברים נבראו בערב שבת בין השמשות שהיו שתיהן מעין הבריאה. ואפשר כי בהיות שבמשנה הקודמת הודיענו היותו הוא נפרע מן הרשעים ונותן שכר טוב לצדיקים ובעינינו ראינו להפך צדיק ורע לו רשע וטוב לו ע"כ לתרץ זה סמך משנת עשרה דורות מאדם ועד נח להודיע שהוא יתברך גומל לאיש חסד כצדקתו ונותן לרשע רע כרשעתו וכשתמצא הדבר בהפכו כבר תירצה זו תורתנו הקדושה במה שסדר לנו בתורה פלוני הוליד את פלוני ומנה עד עשרה דורות ומה בא ללמדנו. וז"ש עשרה דורות מנה לנו הכתוב שהיו מאדם ועד נח וכוונתו יתברך להודיע כמה ארך אפים לפניו כי מאריך אפו עם הרשעים ואף אם ראית דרך רשעים צלחה אין הענין כי כל העושה רע טוב בעיני ה' אין זה כי אם אריכות אפים ועשרה דורות שמאדם ועד נח יוכיחו שכל הדורות היו מכעיסין לפניו עד שהביא עליהם את מי המבול ואבדם מן העולם וסופו יוכיח על תחלתו כי מה שלא אבד לראשונים היה אריכת אפים עד שנתמלאה סאתם ובאו עשרה דורות שהיו רשעים ומאבדין את העולם שנברא בעשרה מאמרות וכשבאו עשרה כנגד עשרה אז הביא עליהם את מי המבול הרי שתירץ קושית רשע וטוב לו ולתרץ קושית צדיק ורע לו הביא ענין אברהם כי מי לנו גדול ממנו ועם כל זה עברו עליו צרות תכופות אם מענין הרעב אם שנלקחה שרה פעם לבית פרעה פעם למלך גרר וכהנה עד עשר צרות מצאנו ראינו שבאו עליו והשם יתברך הודיענו טעמו של דבר במה שמנה לנו עשרה דורות שמנח עד אברהם ומה בא ללמדנו אלא להודיע כמה ארך אפים לפניו שכל הדורות היו מכעיסין לפניו עד שבא אברהם אבינו וקבל עליו שכר כלם כלומר כי אברהם קבל עליו העונש הראוי לבא עליהם וחלים הוא נשא והוא סבלם ועל כן זכו אלו להנצל כי הוא קבל עליו צרה אחת כנגד כל דור ודור והיא שעמדה להם ולפ"ז יהיה פירוש שכר כלם עונש כלם וכמו ששכר עבירה עבירה. ולזה סמך עשרה נסיונות נתנסה א"א ועמד בכלם להודיע כמה היה חבתו של אברהם שהיה לו עם השי"ת שהרי עמד בכלם ובאלו עשרה נסיונות קבל עליו עונש אשר היה ראוי לבא על כל העשרה דורות:
 
 
 ###### Midrash Shmuel on Avot 5:2:2
@@ -32897,7 +33033,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:2:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:2:2)
 
 
-**ובאמרו היו מכעיסין לפניו**השמיענו גודל רשעתם שהיו מכעיסין ויודעים רבונם ומכוונים למרוד בו והיו יודעים שאם יסתר איש במסתרים הוא ית' יראנו ועם כל זה היו מכעיסין לפניו וזהו מלת לפניו דקאמר באופן כי לא היו ראוים לאריכות אפים ועם כל זה האריך להם. וגם אפשר שהשמיענו שהקב"ה חס על כבוד הבריות יותר מכבוד שמו שכל אותן הדורות הקודמים היו מכעיסין לפניו. ואומרו לפניו הכוונה שהיתה ההכעסה לפניו לבד בדבר שבינם למקום ועם כל זה האריך להם עד שבא דור המבול שבשביל שהיו רעים וחטאים בין אדם לחבירו כי מלאה הארץ חמס אז נחתם גזר דינם על הגזל והביא עליהם את מי המבול. ומ"ש באברהם עד שבא אברהם אבינו וקבל עליו שכר כלם לפי שאין מדרגת אברהם אבינו כמדרגת נח וכמו שאז"ל צדיק תמים היה בדורותיו בדורותיו היה צדיק ואלו היה בדורו של אברהם לא היה נחשב לכלום ולכן לא הספיק זכותו להגן על דורותיו. וכן דרשו כי באברהם נאמר התהלך לפני כי לא היה צריך סעד מאתו ית' אמנם נח היה צריך לסעד שכן כתיב את האלהים התהלך נח ואומרו וקבל עליו שכר כלם אפשר שהכוונה כי בהיות שכל אדם יש להם חלק בגן עדן וחלק בגיהנם זכה נוטל חלקו וחלק חבירו בגן עדן וכשבא א"א הוא נטל שכר כלם וכל חלקם אשר היה להם בג"ע אלו היו צדיקים הכל נטלו אברהם אבינו. אח"כ מצאתי להרב רבי יונה ז"ל שפירש כן:
+**ובאמרו היו מכעיסין לפניו** השמיענו גודל רשעתם שהיו מכעיסין ויודעים רבונם ומכוונים למרוד בו והיו יודעים שאם יסתר איש במסתרים הוא ית' יראנו ועם כל זה היו מכעיסין לפניו וזהו מלת לפניו דקאמר באופן כי לא היו ראוים לאריכות אפים ועם כל זה האריך להם. וגם אפשר שהשמיענו שהקב"ה חס על כבוד הבריות יותר מכבוד שמו שכל אותן הדורות הקודמים היו מכעיסין לפניו. ואומרו לפניו הכוונה שהיתה ההכעסה לפניו לבד בדבר שבינם למקום ועם כל זה האריך להם עד שבא דור המבול שבשביל שהיו רעים וחטאים בין אדם לחבירו כי מלאה הארץ חמס אז נחתם גזר דינם על הגזל והביא עליהם את מי המבול. ומ"ש באברהם עד שבא אברהם אבינו וקבל עליו שכר כלם לפי שאין מדרגת אברהם אבינו כמדרגת נח וכמו שאז"ל צדיק תמים היה בדורותיו בדורותיו היה צדיק ואלו היה בדורו של אברהם לא היה נחשב לכלום ולכן לא הספיק זכותו להגן על דורותיו. וכן דרשו כי באברהם נאמר התהלך לפני כי לא היה צריך סעד מאתו ית' אמנם נח היה צריך לסעד שכן כתיב את האלהים התהלך נח ואומרו וקבל עליו שכר כלם אפשר שהכוונה כי בהיות שכל אדם יש להם חלק בגן עדן וחלק בגיהנם זכה נוטל חלקו וחלק חבירו בגן עדן וכשבא א"א הוא נטל שכר כלם וכל חלקם אשר היה להם בג"ע אלו היו צדיקים הכל נטלו אברהם אבינו. אח"כ מצאתי להרב רבי יונה ז"ל שפירש כן:
 
 
 ###### Midrash Shmuel on Avot 5:2:3
@@ -32996,7 +33132,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:3:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:3:1)
 
 
-**אמר מלת אבינו**ולמעלה לא אמר רק מלת אברהם הכוונה לומר שתהיו אוחזים מעשה אבותיכם בידכם וכמעשה האבות שנתנסה ועמד בנסיונו יעשו בנים וכיוצא בזה היה אומר שהמע"ה מתהלך בתומו צדיק אשרי בניו אחריו רצה בזה האיש המתהלך בתם לבבו ובנקיון כפיו צדיק מתקרי ואשרי האיש שבניו אחריו כלומר שאוחזין מעשה אבותיהם בידיהם והולכים אחרי מעשיו הטובים להדמות אליו. ואפשר עוד כי אמר אבינו להודיענו כי צפה הקב"ה שהשטן וסיעתו עתידין לקטרג על ישראל במצרים ועל הים הללו עובדי ע"ז וכו' ע"כ השי"ת טרם מכה יציץ רפואה פרח ונסה את אברהם עשר פעמים וצורך הנסיון לא היה לצורך אברהם עצמו רק לפי שהיה אבינו ואנחנו בניו וזכות העשרה נסיונות יעמוד לנו להצילנו ולז"א אבינו. ואמר להודיע כמה חבתו של אברהם אבינו כלומר מה שנסהו היה כדי להודיע למקטרגים על בניו כמה היתה חבתו של אברהם אבינו עם השי"ת וכל זה הוא ראוי שזכותו יעמוד להם ולבניהם וזהו שסמך לזה ואמר עשרה נסים נעשו לאבותינו במצרים ועשרה על הים ואלולי שקדמו הי' נסיונות של אברהם לא היו ישראל ראוים שיעשו נסים הללו לישראל ואף גם זאת עשרה נסיונות שנסו אבותינו את המקום במדבר כדכתיב וינסו אותי זה עשר פעמים ולא שמעו בקולי והיו ראוים ליענש אלא העשרה נסיונות שנתנסה אברהם אבינו היא שעמדה להם. ומ"ש ועמד בכולן הכוונה כי מטבע האדם להיות מיצר ביסורין ואפי' הוא צדיק גמור ואיוב יוכיח ע"כ השמיענו כי אברהם אבינו אפי' שנתנסה עשרה נסיונות עמד בכולן כלומר לא היה מחשב הצרה לנפילה רק לקימה והעמדה שהיה שמח בהם. ואפשר עוד שמ"ש להודיע כמה חבתו של אברהם אבינו הכוונה שנסהו השי"ת אף שהוא ית' אין צריך אליו הנסיון כי בלא נסיון היה מכיר אותו אלא כדי שמתוך הנסיון יודע החבה שמחבבו השי"ת וכמו שארז"ל גבי והאלהים נסה את אברהם כי בנסיון שהפילוהו לכבשן האש והצילו השי"ת אז נודע בשערים חבתו ית' אותו כיון שהצילו וכן בנסיון לקיחת שרה לבית פרעה כתיב ויצו עליו פרעה אנשים וישלחו אותו הרי נמשך אליו כבוד גדול וכן באבימלך כתיב ויקח אבימלך צאן ובקר ויתן לאברהם וכן בענין מלחמות המלכים נתעלה בעיני הכל עד ששם המליכוהו כמאמרם ז"ל בפסוק אל עמק שוה הוא עמק המלך וזהו שאמר התנא להודיע כמה חבתו של אברהם אבינו כלומר כי עיקר הנסיונות לא היו רק כדי להודיע ולפרסם כמה גדולה חבתו ית' שהיה מחבב לאברהם אבינו וע"י הנסיונות היה נודע כמו שאמרנו. ובענין מנין העשר נסיונות שנתנסה אברהם אבינו רבו כמו רבו הפירושים והיותר נכון שבהם הוא כמו שמנה אותם רבינו עובדיה ז"ל. הא' אור כשדים שהשליכו נמרוד לכבשן האש. ב' לך לך מארצך. ג' ויהי רעב. ד' ותוקח האשה בית פרעה. ה' מלחמת המלכים. ו' מעמד בין הבתרים שהראהו שעבוד מלכיות. ז' המילה. ח' וישלח אבימלך ויקח את שרה. ט' גרש האמה הזאת ואת בנה. י' העקידה עכ"ל:
+**אמר מלת אבינו** ולמעלה לא אמר רק מלת אברהם הכוונה לומר שתהיו אוחזים מעשה אבותיכם בידכם וכמעשה האבות שנתנסה ועמד בנסיונו יעשו בנים וכיוצא בזה היה אומר שהמע"ה מתהלך בתומו צדיק אשרי בניו אחריו רצה בזה האיש המתהלך בתם לבבו ובנקיון כפיו צדיק מתקרי ואשרי האיש שבניו אחריו כלומר שאוחזין מעשה אבותיהם בידיהם והולכים אחרי מעשיו הטובים להדמות אליו. ואפשר עוד כי אמר אבינו להודיענו כי צפה הקב"ה שהשטן וסיעתו עתידין לקטרג על ישראל במצרים ועל הים הללו עובדי ע"ז וכו' ע"כ השי"ת טרם מכה יציץ רפואה פרח ונסה את אברהם עשר פעמים וצורך הנסיון לא היה לצורך אברהם עצמו רק לפי שהיה אבינו ואנחנו בניו וזכות העשרה נסיונות יעמוד לנו להצילנו ולז"א אבינו. ואמר להודיע כמה חבתו של אברהם אבינו כלומר מה שנסהו היה כדי להודיע למקטרגים על בניו כמה היתה חבתו של אברהם אבינו עם השי"ת וכל זה הוא ראוי שזכותו יעמוד להם ולבניהם וזהו שסמך לזה ואמר עשרה נסים נעשו לאבותינו במצרים ועשרה על הים ואלולי שקדמו הי' נסיונות של אברהם לא היו ישראל ראוים שיעשו נסים הללו לישראל ואף גם זאת עשרה נסיונות שנסו אבותינו את המקום במדבר כדכתיב וינסו אותי זה עשר פעמים ולא שמעו בקולי והיו ראוים ליענש אלא העשרה נסיונות שנתנסה אברהם אבינו היא שעמדה להם. ומ"ש ועמד בכולן הכוונה כי מטבע האדם להיות מיצר ביסורין ואפי' הוא צדיק גמור ואיוב יוכיח ע"כ השמיענו כי אברהם אבינו אפי' שנתנסה עשרה נסיונות עמד בכולן כלומר לא היה מחשב הצרה לנפילה רק לקימה והעמדה שהיה שמח בהם. ואפשר עוד שמ"ש להודיע כמה חבתו של אברהם אבינו הכוונה שנסהו השי"ת אף שהוא ית' אין צריך אליו הנסיון כי בלא נסיון היה מכיר אותו אלא כדי שמתוך הנסיון יודע החבה שמחבבו השי"ת וכמו שארז"ל גבי והאלהים נסה את אברהם כי בנסיון שהפילוהו לכבשן האש והצילו השי"ת אז נודע בשערים חבתו ית' אותו כיון שהצילו וכן בנסיון לקיחת שרה לבית פרעה כתיב ויצו עליו פרעה אנשים וישלחו אותו הרי נמשך אליו כבוד גדול וכן באבימלך כתיב ויקח אבימלך צאן ובקר ויתן לאברהם וכן בענין מלחמות המלכים נתעלה בעיני הכל עד ששם המליכוהו כמאמרם ז"ל בפסוק אל עמק שוה הוא עמק המלך וזהו שאמר התנא להודיע כמה חבתו של אברהם אבינו כלומר כי עיקר הנסיונות לא היו רק כדי להודיע ולפרסם כמה גדולה חבתו ית' שהיה מחבב לאברהם אבינו וע"י הנסיונות היה נודע כמו שאמרנו. ובענין מנין העשר נסיונות שנתנסה אברהם אבינו רבו כמו רבו הפירושים והיותר נכון שבהם הוא כמו שמנה אותם רבינו עובדיה ז"ל. הא' אור כשדים שהשליכו נמרוד לכבשן האש. ב' לך לך מארצך. ג' ויהי רעב. ד' ותוקח האשה בית פרעה. ה' מלחמת המלכים. ו' מעמד בין הבתרים שהראהו שעבוד מלכיות. ז' המילה. ח' וישלח אבימלך ויקח את שרה. ט' גרש האמה הזאת ואת בנה. י' העקידה עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 5:3:2
@@ -33039,7 +33175,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:4:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:4:1)
 
 
-**עשרה נסיונות נסו אבותינו וכו'**הנסיון הה' היה לפי שהם היה להם בקבלה ענין השבת שנצטוו על פי משה והם נסתפקו בזה ואמרו כי אולי ירידת המן היה טבע וכל הימים שוים וע"כ ביום השבת יצאו מן העם ללקוט ולא מצאו אז השיבם משה ראו כי ה' נתן לכם השבת כלומר מה שהיה לכם עד עתה בקבלה עתה ראיתם אותו בעיניכם כי ה' נתן לכם השבת ומעתה ראוי לכם להאמין בשי"ת. הנסיון הח' בתבערה ויהי העם כמתאוננים שהיו מסופקים בשכינה אשר חזרה לאחור וזה רמז בנוני"ן אשר הם הפוכים וחשבו שכל עוד שהחזירה השכינה פניה מהם אולי עכשיו אינו שומע מה שהם עושים וזהו רע באזני ה' כלומר הרע שלהם הוא במה שנסתפקו אם השי"ת שומע אותם אם לאו וזהו באזני ה' דקאמר והשי"ת הסיר אותם מזאת המבוכה ואמר וישמע ה' ויחר אפו והראה להם הענין בפועל וזהו ותבער בם וגו'. הנסיון הט' היה בקברות התאוה שהיו שואלים דבר נמנע אצלם והוא בשר שיהיה בו טעם דג וז"ש מי יאכילנו בשר זכרנו את הדגה וגם מרע"ה היה הענין הזה אצלו רחוק שישנה הטבע למי שאינו ראוי וע"כ אמר לשי"ת הצאן ובקר ישחט להם די שיהיו שואלים צאן ובקר אשר הוא מיטב הבשר וישתנה הטבע בשבילם אמנם אם כל דגי הים יאסף להם והוא שישתנה הבשר לטבע דג לאנשים שאינם ראויים השיבו השי"ת היד ה' תקצר עד שאינו יכול לתת להם ענין שיש בו טעם בשר וטעם דג עתה תראה וגו' מה עשה ה' להשלים חפצם ויגז שלוים מן הים שהיה בו טעם בשר וטעם דג עכ"ל:
+**עשרה נסיונות נסו אבותינו וכו'** הנסיון הה' היה לפי שהם היה להם בקבלה ענין השבת שנצטוו על פי משה והם נסתפקו בזה ואמרו כי אולי ירידת המן היה טבע וכל הימים שוים וע"כ ביום השבת יצאו מן העם ללקוט ולא מצאו אז השיבם משה ראו כי ה' נתן לכם השבת כלומר מה שהיה לכם עד עתה בקבלה עתה ראיתם אותו בעיניכם כי ה' נתן לכם השבת ומעתה ראוי לכם להאמין בשי"ת. הנסיון הח' בתבערה ויהי העם כמתאוננים שהיו מסופקים בשכינה אשר חזרה לאחור וזה רמז בנוני"ן אשר הם הפוכים וחשבו שכל עוד שהחזירה השכינה פניה מהם אולי עכשיו אינו שומע מה שהם עושים וזהו רע באזני ה' כלומר הרע שלהם הוא במה שנסתפקו אם השי"ת שומע אותם אם לאו וזהו באזני ה' דקאמר והשי"ת הסיר אותם מזאת המבוכה ואמר וישמע ה' ויחר אפו והראה להם הענין בפועל וזהו ותבער בם וגו'. הנסיון הט' היה בקברות התאוה שהיו שואלים דבר נמנע אצלם והוא בשר שיהיה בו טעם דג וז"ש מי יאכילנו בשר זכרנו את הדגה וגם מרע"ה היה הענין הזה אצלו רחוק שישנה הטבע למי שאינו ראוי וע"כ אמר לשי"ת הצאן ובקר ישחט להם די שיהיו שואלים צאן ובקר אשר הוא מיטב הבשר וישתנה הטבע בשבילם אמנם אם כל דגי הים יאסף להם והוא שישתנה הבשר לטבע דג לאנשים שאינם ראויים השיבו השי"ת היד ה' תקצר עד שאינו יכול לתת להם ענין שיש בו טעם בשר וטעם דג עתה תראה וגו' מה עשה ה' להשלים חפצם ויגז שלוים מן הים שהיה בו טעם בשר וטעם דג עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 5:4:2
@@ -33047,7 +33183,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:4:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:4:2)
 
 
-**ומ"ש עשרה נסים נעשו לאבותינו וכו'**אית דגרסי אחר זאת החלוקה עשר מכות הביא הקב"ה על המצריים במצרים ועשר על הים ואפשר כי שתי הגרסאות כוונתם אחת כי מאן דלא גרס רק החלוקה הראשונה עשרה נסים נעשו לאבותינו במצרים וכו' הנסים היו מה שהצילם מן העשר מכות והיות כל מכה מיוחדת במצרים ולא בישראל ובאומרו עשרה נסים וכו' כלול השני חלוקות הכאה בהמצרים והצלת ישראל והגרסא האחרת לא רצה לכלול את שתיהן כאחד רק חילק אותם לשתי חלוקות אבל לפי גרסא זו קשה שהיה לו להקדים חלוקת עשר מכות הביא וכו' ואח"כ יאמר עשרה נסים נעשו וכו' כי אחר ביאת המכה יוכר נס ההצלה ואפשר כי בהיות שעיקר המכות לא היו רק כדי לפרסם שמו בעולם כמו שאמר הכתוב ולמען ספר שמי בכל הארץ עיקר הודעה זו לא היה ניכר רק מאשר יפלה ה' בין מצרים ובין ישראל ואפי' שיהיה ענין הנסים מאוחרים בזמן היותם עיקרים באיכות הנס ובפרסום הודעת גבורתו ית' ע"כ הקדים זאת החלוקה שאם כוונת המכות היתה כדי לקיים וגם את הגוי אשר יעבודו דן אנכי היה יכול להמית אותם כאיש אחד רק הכוונה היתה כדי לעשות עשרה נסים. ואמר עשרה נסיונות נסו אבותינו את המקום להודיע שהיו כפויי טובה כי אחרי אשר ראו כל הנסים ונפלאות שנעשו להם במצרים ועל הים לא האמינו בו ית' ונסו אותו עשר פעמים. ולהבין למה במשניות הקודמות אמר עשר מכות הביא הקב"ה וכאן הזכירו בשם מקום. ועוד אמרו במדבר הוא מיותר כי מאי איכפת לן היכן היה. אמנם אפשר שכיון שידוע הוא שעיקר שליטת הקליפות הוא במדבר מקום נחש שרף ועקרב ולכן חשבו כי כח הקדושה הוא להיפך כי כחה ושליטתה בארץ נושבת ע"כ נסו אותו בהיותם במדבר לראות אם שליטתו ג"כ היא במדבר ולא ידעו כי ית' מלא כל הארץ כבודו ולא הביטו שהוא מקומו של עולם ואין מקום פנוי מבלי השגחתו:
+**ומ"ש עשרה נסים נעשו לאבותינו וכו'** אית דגרסי אחר זאת החלוקה עשר מכות הביא הקב"ה על המצריים במצרים ועשר על הים ואפשר כי שתי הגרסאות כוונתם אחת כי מאן דלא גרס רק החלוקה הראשונה עשרה נסים נעשו לאבותינו במצרים וכו' הנסים היו מה שהצילם מן העשר מכות והיות כל מכה מיוחדת במצרים ולא בישראל ובאומרו עשרה נסים וכו' כלול השני חלוקות הכאה בהמצרים והצלת ישראל והגרסא האחרת לא רצה לכלול את שתיהן כאחד רק חילק אותם לשתי חלוקות אבל לפי גרסא זו קשה שהיה לו להקדים חלוקת עשר מכות הביא וכו' ואח"כ יאמר עשרה נסים נעשו וכו' כי אחר ביאת המכה יוכר נס ההצלה ואפשר כי בהיות שעיקר המכות לא היו רק כדי לפרסם שמו בעולם כמו שאמר הכתוב ולמען ספר שמי בכל הארץ עיקר הודעה זו לא היה ניכר רק מאשר יפלה ה' בין מצרים ובין ישראל ואפי' שיהיה ענין הנסים מאוחרים בזמן היותם עיקרים באיכות הנס ובפרסום הודעת גבורתו ית' ע"כ הקדים זאת החלוקה שאם כוונת המכות היתה כדי לקיים וגם את הגוי אשר יעבודו דן אנכי היה יכול להמית אותם כאיש אחד רק הכוונה היתה כדי לעשות עשרה נסים. ואמר עשרה נסיונות נסו אבותינו את המקום להודיע שהיו כפויי טובה כי אחרי אשר ראו כל הנסים ונפלאות שנעשו להם במצרים ועל הים לא האמינו בו ית' ונסו אותו עשר פעמים. ולהבין למה במשניות הקודמות אמר עשר מכות הביא הקב"ה וכאן הזכירו בשם מקום. ועוד אמרו במדבר הוא מיותר כי מאי איכפת לן היכן היה. אמנם אפשר שכיון שידוע הוא שעיקר שליטת הקליפות הוא במדבר מקום נחש שרף ועקרב ולכן חשבו כי כח הקדושה הוא להיפך כי כחה ושליטתה בארץ נושבת ע"כ נסו אותו בהיותם במדבר לראות אם שליטתו ג"כ היא במדבר ולא ידעו כי ית' מלא כל הארץ כבודו ולא הביטו שהוא מקומו של עולם ואין מקום פנוי מבלי השגחתו:
 
 
 ###### Midrash Shmuel on Avot 5:4:3
@@ -33082,7 +33218,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:5:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:5:1)
 
 
-**יש**להבין ענין אלו י' נסים שנעשו לאבותינו כי לכאורה רובם הם צורך גבוה כענין שלא הסריח בשר הקודש או שלא נראה זבוב בבית המטבחיים הוא כבוד גבוה וכן ענין כיבוי הגשמים את אש של עצי המערכה וא"כ הכי הו"ל למתני עשרה נסים נעשו בבית המקדש ולמה ייחד אותם לאבותינו. אמנם אפשר כי עיקר הנסים האלה היו כדי שיראו אבותינו ויקחו מוסר כי מכל נס ונס ישמע חכם ויוסיף לקח כדי ליראה את ה' אלהיו ע"כ ייחד אותם לאבותינו:
+**יש** להבין ענין אלו י' נסים שנעשו לאבותינו כי לכאורה רובם הם צורך גבוה כענין שלא הסריח בשר הקודש או שלא נראה זבוב בבית המטבחיים הוא כבוד גבוה וכן ענין כיבוי הגשמים את אש של עצי המערכה וא"כ הכי הו"ל למתני עשרה נסים נעשו בבית המקדש ולמה ייחד אותם לאבותינו. אמנם אפשר כי עיקר הנסים האלה היו כדי שיראו אבותינו ויקחו מוסר כי מכל נס ונס ישמע חכם ויוסיף לקח כדי ליראה את ה' אלהיו ע"כ ייחד אותם לאבותינו:
 
 
 ###### Midrash Shmuel on Avot 5:5:2
@@ -33090,7 +33226,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:5:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:5:2)
 
 
-**ואמר לא הפילה אשה מריח בשר הקדש**השמיענו שלא רצה השי"ת לעשות הנס באופן אחר והוא שלא יצא הריח לחוץ וכיון שלא תריח לא תפיל לפי שעיקר הנס היה כדי שיבינו אבותינו כי מדבר של קדושה אין רע נמשך ממנו ובזה יובן האדם לעבוד את ה' מבלי פחד ואימה שיוזק משום דבר כי שלוחי מצוה אינם נזוקין ואדם דן ק"ו מעצמו ומה אם הריח של בשר הקדש דריחא לאו מלתא היא לא נמשך היזק ממנו כלל ק"ו למצות גופי כי שלוחי מצוה אינן נזוקין. הנס הב' הוא ולא הסריח בשר הקודש מעולם הודיע בזה כי ביד האדם הוא לגרום שלא יסריח ולא יבאיש ורמה לא תהיה בו אחר מותו וכמעשה דר"א בר רבי שמעון שהיה מוציא בכל שתא דיקלי דתרבא ולא הבאיש וקרא על עצמו אף בשרי ישכון לבטח ואבותינו בבית המקדש בכל יום ויום רואים זה הנס בעיניהם כי בשר הקדש לא הסריח מעולם ואפי' בתקופת תמוז ואפי' הקדשים שנאכלין לשני ימים ולילה אחד ומזה הנס יעשה כל אחד ק"ו לעצמו ויאמר אם בשר הבהמה שהקדושה לא חלה עליה רק בדרך מקרה ע"י דבור אחד שאמר זו עולה זו שלמים ובשביל אותה הקדושה קלה לא נתן לשרות סרחון בבשר אנו שנשמותינו חוצבו מתחת כנפי השכינה עאכ"ו שאף בשרנו ישכון לבטח ולא יסריח מעולם אם נתנהג בחסידות ובקדושה. הנס הג' הוא ולא נראה זבוב בבית המטבחים צורך הנס הזה כי אם יאמר האומר ממה שבשר הקדש לא הסריח שאינו ראיה כי האדם אחר אשר יבקע כרסו מתוך לחלוחית הפרש והדם הזבוב מתדבק בו ויבאיש ויסרח ע"כ היה נעשה הנס הג' הזה לאמת הענין כי הנה בית המטבחים הוא מקום קבוע לדם ובשר הבהמות ומדרך טבע היה ראוי שיהיו שם זבובי מות ויבאישו אותו המקום ועם כל זה לא נראה זבוב בבית המטבחים כ"ש בבשר האדם אם יקדש את עצמו. הנס הד' הוא ולא אירע קרי לכהן גדול ביוה"כ רצה להודיענו בנס הזה כי האדם יעשה ק"ו ממנו יתברך כי הנה אע"פ שישראל היו מתקנין כהן אחר תחתיו שמא יארע בו פיסול קרי וכיוצא הקב"ה חס על כבוד הכהן הגדול ולא אירע קרי לכהן גדול ביום הכפורים כדי שלא לזלזל בכבודו ק"ו שצריך לאדם שלא יזלזל בכבוד חבירו כי גדול כבוד הבריות. הנס הה' הוא לא כיבו הגשמים את אש של עצי המערכה הודיענו שהנה המים והאש הם ב' הפכים זה מזה ושונאים זה לזה וכדי לעשות רצונו ית' עשו שלום ביניהם ולא כיבו הגשמים את אש של עצי המערכה וכיוצא בזה אז"ל במכות הברד כי היה ברד ואש מתלקחת בתוך הברד ולא היה זה מכבה את זה א"כ ידון האדם ק"ו מעצמו אם המים והאש שאינם מקוים שכר עם כל זה הם מבטלים רצונם וטבעם מפני רצונו יתברך אנו שאנו מצפים לתגמול עאכ"ו שצריך שנבטל רצון יצרנו מפני רצון יוצרנו. הנס הו' הוא ולא נצחה הרוח את עמוד העשן הודיענו כי הנה הרוח הוא דבר חזק מפרק הרים ומשבר סלעים והעשן הוא החלש שבחלשים וכמעט אין בו ממשות ועם כל זה לא נצחה הרוח את עמוד העשן מפני שהיה קדש א"כ האדם שיקדש עצמו בתורה ובמצות ואף אם יהיה היותר חלש שבעולם יאמר גבור אני ואפילו כל הרוחות שבעולם באות ונושבות בו אין מזיזין אותו ממקומו ואין גבור בעולם שיכול לעמוד כנגדו. הנס הז' הוא ולא נמצא פיסול בעומר ובשתי הלחם ובלחם הפנים הודיע כי כמו שעשה השי"ת שלא נמצא פיסול באלו הדברים לפי שאם היה נמצא לא היה להם תמורה ולא אפשר להקריב אחרים תחתיהם שהעומר היה נקצר בלילה ולא היו מרבים לקצור ושתי הלחם נאפים בערב י"ט וכן לחם הפנים נאפה מערב שבת ועל כן עשה השי"ת נס זה. כן אתה האיש הזהר בדבר שאין לו תמורה כמו אם בא לידך שום מצוה עוברת עשה אותה ולא יעבור הזמן כענין עבר יומו בטל קרבנו וכן הזהר באבידת הזמן בדברי בטלה שאין לו תמורה שאם תעסוק בתורה למחר הוא חיוב היום עצמו ומה שהיית חייב ביום שנתבטלת אין לו תשלומין כי אין לך זמן שראוי לפרוע חוב זה כי אין אבידה כאבידת הזמן גם הודיע לאדם כי שלש אלה הנזכרים במשנה העומר ושתי הלחם ולחם הפנים כלם רומזים על המזונות ובסבתם מתברכים המזונות ולא נמצא בהם פיסול לעולם כן במזונות האדם ובמאכלו יזהר שלא ימצא בו פיסול ולא יאכל דבר שאסור ואליו רמז שלמה המע"ה שאמר שומר פיו ולשונו שומר מצרות נפשו שמי ששומר את פיו מלאכול דברים האסורים ומקדש עצמו אף במותר לו כמו סעודת הרשות וכיוצא וגם שומר לשונו מדבר כל רע שומר מצרות נפשו כלומר משתי צרות אחד עונש המאכל והאחד צרת עונש הדבור הרע. הנס הח' עומדים צפופים ומשתחוים רווחים הודיע בנס הזה כי כמו שהעומדים בעזרה היו עומדין צפופין כלומר זה בצד זה דוחקין ולוחצין זה את זה וכשהיו משתחוין היו רווחין כן ישראל כאשר יהיו הצרות לוחצין אותם ישובו בתשובה בעת צרתם ויקדו וישתחוו לאלהים ותכף יצאו מצרה לרוחה כי תשועת ה' כהרף עין ובמה שפירש"י ז"ל צפופין מלשון צף על פני המים שמרוב הקהל היו נדחקים איש באחיו עד שהיו רגליהם נטולות מן הארץ ועומדין באויר ירמוז לדבר אחר כי בהיות שהרשע אין לו ישיבה בעולם כמ"ש הכתוב כשבת המלך אחשורוש וכאלו רגליו נטולות מן הארץ ואם ישוב אל אלהיו וישתחוה אז יהיה לו ישיבה בעולם. הנס הט' הוא ולא הזיק נחש ועקרב בירושלים מעולם רצה להודיע שאם יאמר האדם שהוא מוכרח במעשיו להשחית ולהתעיב עלילה לפי שנחש כרוך בעקבו הלא הוא היצה"ר כי לפתח חטאת רובץ הנס הזה היה סיבה להוציא הטעות הזה מלבות בני אדם שהרי ירושלים מקום מעותד לנחשים ועקרבים כי ירושלים הרים סביב לה ודרך נחש עלי צור ועם כל זה לא הזיק נחש ועקרב בירושלים כי ה' סביב לעמו ומצילם כך הנחש העליון שהוא השטן לא יהיה לו כח להזיקך כי ה' לא יעזוב אותך בידו אם לא שאתה בבחירתך תבחר דרכו וכשיסתכל האדם בנס הזה יהיה הסיבה להכניע את יצרו את הנחש הנתון בלבו. הנס העשירי הוא ולא אמר אדם לחבירו צר לי המקום שאלין בירושלים הודיענו שלא יחשוב האדם שיד חרוצים תעשיר להמציא להם מזונותיהם ולכן יהיה מרבה בעסק ולא יעסוק בתורה כי מן הנס הזה יודע לו שאין הדבר בידו כי הנה לא אמר אדם לחברו בירושלים אין אני יכול לפרנס את עצמי במקום הזה כי צר לי המקום ואיני מרויח בו כלום ואי אפשר שאלין ואשכון בירושלים לא אמר אדם כן מעולם מפני ששם צוה ה' את הברכה וכולם היו מרויחין וזה בדרך נס ובהשגחה פרטית להודיע לאדם כי הוא יתברך הזן ומפרנס לכל פותח את ידו ומשביע לכל חי רצון ולכן גם אתה בטח בה' ועשה טוב והוא יכלכלך:
+**ואמר לא הפילה אשה מריח בשר הקדש** השמיענו שלא רצה השי"ת לעשות הנס באופן אחר והוא שלא יצא הריח לחוץ וכיון שלא תריח לא תפיל לפי שעיקר הנס היה כדי שיבינו אבותינו כי מדבר של קדושה אין רע נמשך ממנו ובזה יובן האדם לעבוד את ה' מבלי פחד ואימה שיוזק משום דבר כי שלוחי מצוה אינם נזוקין ואדם דן ק"ו מעצמו ומה אם הריח של בשר הקדש דריחא לאו מלתא היא לא נמשך היזק ממנו כלל ק"ו למצות גופי כי שלוחי מצוה אינן נזוקין. הנס הב' הוא ולא הסריח בשר הקודש מעולם הודיע בזה כי ביד האדם הוא לגרום שלא יסריח ולא יבאיש ורמה לא תהיה בו אחר מותו וכמעשה דר"א בר רבי שמעון שהיה מוציא בכל שתא דיקלי דתרבא ולא הבאיש וקרא על עצמו אף בשרי ישכון לבטח ואבותינו בבית המקדש בכל יום ויום רואים זה הנס בעיניהם כי בשר הקדש לא הסריח מעולם ואפי' בתקופת תמוז ואפי' הקדשים שנאכלין לשני ימים ולילה אחד ומזה הנס יעשה כל אחד ק"ו לעצמו ויאמר אם בשר הבהמה שהקדושה לא חלה עליה רק בדרך מקרה ע"י דבור אחד שאמר זו עולה זו שלמים ובשביל אותה הקדושה קלה לא נתן לשרות סרחון בבשר אנו שנשמותינו חוצבו מתחת כנפי השכינה עאכ"ו שאף בשרנו ישכון לבטח ולא יסריח מעולם אם נתנהג בחסידות ובקדושה. הנס הג' הוא ולא נראה זבוב בבית המטבחים צורך הנס הזה כי אם יאמר האומר ממה שבשר הקדש לא הסריח שאינו ראיה כי האדם אחר אשר יבקע כרסו מתוך לחלוחית הפרש והדם הזבוב מתדבק בו ויבאיש ויסרח ע"כ היה נעשה הנס הג' הזה לאמת הענין כי הנה בית המטבחים הוא מקום קבוע לדם ובשר הבהמות ומדרך טבע היה ראוי שיהיו שם זבובי מות ויבאישו אותו המקום ועם כל זה לא נראה זבוב בבית המטבחים כ"ש בבשר האדם אם יקדש את עצמו. הנס הד' הוא ולא אירע קרי לכהן גדול ביוה"כ רצה להודיענו בנס הזה כי האדם יעשה ק"ו ממנו יתברך כי הנה אע"פ שישראל היו מתקנין כהן אחר תחתיו שמא יארע בו פיסול קרי וכיוצא הקב"ה חס על כבוד הכהן הגדול ולא אירע קרי לכהן גדול ביום הכפורים כדי שלא לזלזל בכבודו ק"ו שצריך לאדם שלא יזלזל בכבוד חבירו כי גדול כבוד הבריות. הנס הה' הוא לא כיבו הגשמים את אש של עצי המערכה הודיענו שהנה המים והאש הם ב' הפכים זה מזה ושונאים זה לזה וכדי לעשות רצונו ית' עשו שלום ביניהם ולא כיבו הגשמים את אש של עצי המערכה וכיוצא בזה אז"ל במכות הברד כי היה ברד ואש מתלקחת בתוך הברד ולא היה זה מכבה את זה א"כ ידון האדם ק"ו מעצמו אם המים והאש שאינם מקוים שכר עם כל זה הם מבטלים רצונם וטבעם מפני רצונו יתברך אנו שאנו מצפים לתגמול עאכ"ו שצריך שנבטל רצון יצרנו מפני רצון יוצרנו. הנס הו' הוא ולא נצחה הרוח את עמוד העשן הודיענו כי הנה הרוח הוא דבר חזק מפרק הרים ומשבר סלעים והעשן הוא החלש שבחלשים וכמעט אין בו ממשות ועם כל זה לא נצחה הרוח את עמוד העשן מפני שהיה קדש א"כ האדם שיקדש עצמו בתורה ובמצות ואף אם יהיה היותר חלש שבעולם יאמר גבור אני ואפילו כל הרוחות שבעולם באות ונושבות בו אין מזיזין אותו ממקומו ואין גבור בעולם שיכול לעמוד כנגדו. הנס הז' הוא ולא נמצא פיסול בעומר ובשתי הלחם ובלחם הפנים הודיע כי כמו שעשה השי"ת שלא נמצא פיסול באלו הדברים לפי שאם היה נמצא לא היה להם תמורה ולא אפשר להקריב אחרים תחתיהם שהעומר היה נקצר בלילה ולא היו מרבים לקצור ושתי הלחם נאפים בערב י"ט וכן לחם הפנים נאפה מערב שבת ועל כן עשה השי"ת נס זה. כן אתה האיש הזהר בדבר שאין לו תמורה כמו אם בא לידך שום מצוה עוברת עשה אותה ולא יעבור הזמן כענין עבר יומו בטל קרבנו וכן הזהר באבידת הזמן בדברי בטלה שאין לו תמורה שאם תעסוק בתורה למחר הוא חיוב היום עצמו ומה שהיית חייב ביום שנתבטלת אין לו תשלומין כי אין לך זמן שראוי לפרוע חוב זה כי אין אבידה כאבידת הזמן גם הודיע לאדם כי שלש אלה הנזכרים במשנה העומר ושתי הלחם ולחם הפנים כלם רומזים על המזונות ובסבתם מתברכים המזונות ולא נמצא בהם פיסול לעולם כן במזונות האדם ובמאכלו יזהר שלא ימצא בו פיסול ולא יאכל דבר שאסור ואליו רמז שלמה המע"ה שאמר שומר פיו ולשונו שומר מצרות נפשו שמי ששומר את פיו מלאכול דברים האסורים ומקדש עצמו אף במותר לו כמו סעודת הרשות וכיוצא וגם שומר לשונו מדבר כל רע שומר מצרות נפשו כלומר משתי צרות אחד עונש המאכל והאחד צרת עונש הדבור הרע. הנס הח' עומדים צפופים ומשתחוים רווחים הודיע בנס הזה כי כמו שהעומדים בעזרה היו עומדין צפופין כלומר זה בצד זה דוחקין ולוחצין זה את זה וכשהיו משתחוין היו רווחין כן ישראל כאשר יהיו הצרות לוחצין אותם ישובו בתשובה בעת צרתם ויקדו וישתחוו לאלהים ותכף יצאו מצרה לרוחה כי תשועת ה' כהרף עין ובמה שפירש"י ז"ל צפופין מלשון צף על פני המים שמרוב הקהל היו נדחקים איש באחיו עד שהיו רגליהם נטולות מן הארץ ועומדין באויר ירמוז לדבר אחר כי בהיות שהרשע אין לו ישיבה בעולם כמ"ש הכתוב כשבת המלך אחשורוש וכאלו רגליו נטולות מן הארץ ואם ישוב אל אלהיו וישתחוה אז יהיה לו ישיבה בעולם. הנס הט' הוא ולא הזיק נחש ועקרב בירושלים מעולם רצה להודיע שאם יאמר האדם שהוא מוכרח במעשיו להשחית ולהתעיב עלילה לפי שנחש כרוך בעקבו הלא הוא היצה"ר כי לפתח חטאת רובץ הנס הזה היה סיבה להוציא הטעות הזה מלבות בני אדם שהרי ירושלים מקום מעותד לנחשים ועקרבים כי ירושלים הרים סביב לה ודרך נחש עלי צור ועם כל זה לא הזיק נחש ועקרב בירושלים כי ה' סביב לעמו ומצילם כך הנחש העליון שהוא השטן לא יהיה לו כח להזיקך כי ה' לא יעזוב אותך בידו אם לא שאתה בבחירתך תבחר דרכו וכשיסתכל האדם בנס הזה יהיה הסיבה להכניע את יצרו את הנחש הנתון בלבו. הנס העשירי הוא ולא אמר אדם לחבירו צר לי המקום שאלין בירושלים הודיענו שלא יחשוב האדם שיד חרוצים תעשיר להמציא להם מזונותיהם ולכן יהיה מרבה בעסק ולא יעסוק בתורה כי מן הנס הזה יודע לו שאין הדבר בידו כי הנה לא אמר אדם לחברו בירושלים אין אני יכול לפרנס את עצמי במקום הזה כי צר לי המקום ואיני מרויח בו כלום ואי אפשר שאלין ואשכון בירושלים לא אמר אדם כן מעולם מפני ששם צוה ה' את הברכה וכולם היו מרויחין וזה בדרך נס ובהשגחה פרטית להודיע לאדם כי הוא יתברך הזן ומפרנס לכל פותח את ידו ומשביע לכל חי רצון ולכן גם אתה בטח בה' ועשה טוב והוא יכלכלך:
 
 
 ###### Midrash Shmuel on Avot 5:5:3
@@ -33173,7 +33309,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:6:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:6:1)
 
 
-**יש**להבין למה נבראו בין השמשות ולא קודם ואפשר לפי שאלו הדברים לא היו אלא לצורך שעה או לצורך דור א' ולא לדורות ולכן הקדים המלאכות התמידיות ותדיריות ואיחר אלו הדברים עד סוף הזמן לפי שהם טפלים אל השאר. כי פי הארץ לא נברא אלא לקרח פי הבאר לדור המדבר פי האתון לבלעם והקשת אין בו צורך רק עד ימות המשיח להגן על הדור שאינו הגון כמו שאמר הכתוב והיתה הקשת בענן וראיתיה לזכור ולא יהיה עוד המים למבול לשחת כל בשר ובבא המשיח כלם יהיו צדיקים ואין צורך בקשת וכן המן לא הוצרך רק לדור המדבר והשמיר לבנין בית המקדש והמטה להוציא את בני ישראל מארץ מצרים והכתב והמכתב והלוחות לעתיד לבא אין אנו צריכין להם כי הוא ית' פה אל פה ידבר בנו כמו שאמר הכתוב וכל בניך למודי ה' וגו' וכן המזיקים לעתיד יבוטלו כמ"ש הכתוב בלע המות לנצח וגו' וכן קבורתו של משה. רבינו ואילו של אברהם אבינו הם דברים פרטים ולא לדורות. והצבת לפי שאינה צריכה אלא לנפחים בלבד הוא דבר פרטי:
+**יש** להבין למה נבראו בין השמשות ולא קודם ואפשר לפי שאלו הדברים לא היו אלא לצורך שעה או לצורך דור א' ולא לדורות ולכן הקדים המלאכות התמידיות ותדיריות ואיחר אלו הדברים עד סוף הזמן לפי שהם טפלים אל השאר. כי פי הארץ לא נברא אלא לקרח פי הבאר לדור המדבר פי האתון לבלעם והקשת אין בו צורך רק עד ימות המשיח להגן על הדור שאינו הגון כמו שאמר הכתוב והיתה הקשת בענן וראיתיה לזכור ולא יהיה עוד המים למבול לשחת כל בשר ובבא המשיח כלם יהיו צדיקים ואין צורך בקשת וכן המן לא הוצרך רק לדור המדבר והשמיר לבנין בית המקדש והמטה להוציא את בני ישראל מארץ מצרים והכתב והמכתב והלוחות לעתיד לבא אין אנו צריכין להם כי הוא ית' פה אל פה ידבר בנו כמו שאמר הכתוב וכל בניך למודי ה' וגו' וכן המזיקים לעתיד יבוטלו כמ"ש הכתוב בלע המות לנצח וגו' וכן קבורתו של משה. רבינו ואילו של אברהם אבינו הם דברים פרטים ולא לדורות. והצבת לפי שאינה צריכה אלא לנפחים בלבד הוא דבר פרטי:
 
 
 ###### Midrash Shmuel on Avot 5:6:2
@@ -33320,7 +33456,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:7:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:7:1)
 
 
-**קשר**המאמרים האלה מפורש כי התחיל תחלה בעשיריות עשרה נסים עשרה דברים וכו' ואח"כ הביא השביעיות שבעה דברים בגולם ושבעה בחכם ואחר כך הרביעיות והוא אומרו בארבעה פרקים וכו' ארבע מדות וכו' ואחר כך ירד למנין השלשה והוא אומרו כל מי שיש בו שלשה דברים הללו מתלמידיו של אברהם אבינו וכו':
+**קשר** המאמרים האלה מפורש כי התחיל תחלה בעשיריות עשרה נסים עשרה דברים וכו' ואח"כ הביא השביעיות שבעה דברים בגולם ושבעה בחכם ואחר כך הרביעיות והוא אומרו בארבעה פרקים וכו' ארבע מדות וכו' ואחר כך ירד למנין השלשה והוא אומרו כל מי שיש בו שלשה דברים הללו מתלמידיו של אברהם אבינו וכו':
 
 
 ###### Midrash Shmuel on Avot 5:7:2
@@ -33328,7 +33464,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:7:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:7:2)
 
 
-**חכם אינו מדבר בפני מי שהוא גדול ממנו בחכמה ובמנין.**אפשר הכוונה בהיות שסברת ר' יוסי בר יהודה איש כפר הבבלי הוא שרוב שנים יודיעו חכמה וסברת רבינו הקדוש היא שיש קנקן חדש מלא ישן וכו' כמבואר לעיל, עתה אמר כי ממדת החכם לעשות כשתי הסברות להחמיר עליו שאינו מדבר בפני שהוא גדול ממנו בחכמה אפי' שיהיה בחור או אם הוא גדול ממנו במנין השנים אפי' אם אפשר שחכמתו אינו כל כך אינו מדבר בפניו וזהו ובמנין דקאמר והכוונה או במנין כמו ומקלל אביו ואמו, ואפשר עוד לומר כשנדייק שהיה די שיאמר חכם אינו מדבר בפני מי שגדול ממנו בחכמה מאי מלת שהוא דקאמר מיותרת ולכן אפשר לומר כי כינוי מלת שהוא קאי אל השותק כי עם היות שהוא גדול מחבירו אינו מדבר בפניו אפי' שחבירו קטן ממנו, ועל זה אפשר שכוון רבן שמעון בן גמליאל שאמר כל ימי גדלתי בין החכמים ולא מצאתי לגוף טוב משתיקה כלומר הייתי מוחזק ביניהם לגדול וחשוב ועם כל זה לא הייתי רוצה לדבר בפניהם שלא מצאתי לגוף טוב משתיקה ופירוש גדלתי הוא מלשון גדולה ובזה יתיישב היטב כי יש הפרש רב בין החכם לגולם כי אם הכוונה שאינו מדבר בפני מי שהוא גדול ממנו כפשוטו אם כן רוב הפעמים יטעה כי יחשוב שהוא גדול מן האחר שאין אדם רואה חובה לעצמו וידבר בפניו ובמה שפירשתי הוא מיושב. ויש גרסא אחרת שכתוב בפני מי שהוא גדול בחכמה ולא גריס ממנו והיא גם היא גרסא נכונה כי אינו מעריך אם הוא גדול ממנו כי בזה לרוב הפעמים יטעה כי קרוב אדם אצל עצמו ולעולם יראה את עצמו גדול מחבירו לכן אמר בפני מי שהוא גדול בחכמה אפי' שלא יהיה גדול ממנו כיון שהוא אדם גדול בחכמה אינו מדבר בפניו:
+**חכם אינו מדבר בפני מי שהוא גדול ממנו בחכמה ובמנין.** אפשר הכוונה בהיות שסברת ר' יוסי בר יהודה איש כפר הבבלי הוא שרוב שנים יודיעו חכמה וסברת רבינו הקדוש היא שיש קנקן חדש מלא ישן וכו' כמבואר לעיל, עתה אמר כי ממדת החכם לעשות כשתי הסברות להחמיר עליו שאינו מדבר בפני שהוא גדול ממנו בחכמה אפי' שיהיה בחור או אם הוא גדול ממנו במנין השנים אפי' אם אפשר שחכמתו אינו כל כך אינו מדבר בפניו וזהו ובמנין דקאמר והכוונה או במנין כמו ומקלל אביו ואמו, ואפשר עוד לומר כשנדייק שהיה די שיאמר חכם אינו מדבר בפני מי שגדול ממנו בחכמה מאי מלת שהוא דקאמר מיותרת ולכן אפשר לומר כי כינוי מלת שהוא קאי אל השותק כי עם היות שהוא גדול מחבירו אינו מדבר בפניו אפי' שחבירו קטן ממנו, ועל זה אפשר שכוון רבן שמעון בן גמליאל שאמר כל ימי גדלתי בין החכמים ולא מצאתי לגוף טוב משתיקה כלומר הייתי מוחזק ביניהם לגדול וחשוב ועם כל זה לא הייתי רוצה לדבר בפניהם שלא מצאתי לגוף טוב משתיקה ופירוש גדלתי הוא מלשון גדולה ובזה יתיישב היטב כי יש הפרש רב בין החכם לגולם כי אם הכוונה שאינו מדבר בפני מי שהוא גדול ממנו כפשוטו אם כן רוב הפעמים יטעה כי יחשוב שהוא גדול מן האחר שאין אדם רואה חובה לעצמו וידבר בפניו ובמה שפירשתי הוא מיושב. ויש גרסא אחרת שכתוב בפני מי שהוא גדול בחכמה ולא גריס ממנו והיא גם היא גרסא נכונה כי אינו מעריך אם הוא גדול ממנו כי בזה לרוב הפעמים יטעה כי קרוב אדם אצל עצמו ולעולם יראה את עצמו גדול מחבירו לכן אמר בפני מי שהוא גדול בחכמה אפי' שלא יהיה גדול ממנו כיון שהוא אדם גדול בחכמה אינו מדבר בפניו:
 
 
 ###### Midrash Shmuel on Avot 5:7:3
@@ -33360,7 +33496,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:7:6](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:7:6)
 
 
-**ואומר על ראשון ראשון ועל אחרון אחרון**אפשר שמלת ואומר דקאמר הוא שאומר בלבו ובוחר לעצמו הסדר הראוי בלמודו וזה על דרך מ"ש ז"ל ליגמר איניש והדר ליסבר וכן בסדר החכמות לומד תחלה כל הדברים כפשוטן ואחר כך סודות התורה כי הראשון צריך שיהיה ראשון והאחרון אחרון וכן בענין יראת ה' כי יראת חטאו צריך שתהיה קודמת לחכמתו וכן אמר הכתוב שמעו מוסר תחלה והוא היראת חטא ואחר כך וחכמו והיא החכמה ואל תפרעו מלשון למפרע כלומר אל תעשו למפרע שתהיה החכמה קודמת ליראת חטא כי בזה אין חכמתו מתקיימת וכן בכל השלמיות אשר צריך שישתלם האדם בהם הוא משתלם בראשון ראשון ובאחרון אחרון. ואפשר עוד שהשמיענו כי החכם לעולם יתחיל לפרש דבריו או למאי דסליק מניה או למאי דפתח ביה וז"ש ואומר על ראשון ראשון כלו' או הוא משיב על ראשון ראשון שבכלם או על אחרון אחרון שבכלם ולזה כפל ראשון ראשון ואחרון אחרון לרמוז לזה, והוא מקושר עם מ"ש למעלה ומשיב כהלכה ואמר שכאשר הוא משיב על דברי חבירו הוא משיב על דבריו או ממאי דפתח ביה או ממאי דסליק מניה ויהיה וא"ו ועל אחרון אחרון כוא"ו ומקלל אביו ואמו. וחלופו בגולם כי אינו מדבר כסדר רק כאשר יעלה המזלג. ואפשר עוד הודיע כי החכם צריך שיכיר וידע מעלת הראשונים שהוא יותר מהאחרונים ולא יאמר גם לי לבב כמוהם לא נופל אנכי מהם רק יאמר כמו שאמר ר' יוחנן אם הראשונים כמלאכים אנו כאנשים ואם הראשונים כאנשים אנו כחמורים ולא כחמורו של רבי פנחס בן יאיר וז"ש ואומר על ראשון ראשון ועל אחרון אחרון כלומר כי מכיר שהראשון סוף סוף הוא ראשון ושכלם כפתחו של אולם והאחרון הוא אחרון ולא אכשור דרי, ומזאת המדה נמשכה אחרת והיא זאת ועל מה שלא שמע אומר לא שמעתי בהיותו מכיר כי הראשונים כמלאכים ואנחנו כחמורים על כן אינו רוצה לחדש שום הקדמה משכלו ומסברתו רק אומר כמו שאמרו בזוהר פעמים רבות לא שמענא ולא אימא וז"ש ועל מה שלא שמע אינו רוצה לסמוך על שכלו רק אומר לא שמעתי כלומר לא שמעתי ולא אומר כיון שאין בידי מקובל מהראשונים. ואפשר עוד שאמר על מה שלא שמע אומר לא שמעתי כלומר אם חידש לו חבירו שום חדוש שהוא מעולם לא שמעו אומר ומודה שלא שמעו מעולם אלא נתחדש עתה אליו מפיו כדי להחזיק לו טיבותא. אי נמי מה שאמר ועל מה שלא שמע וכו' לשון שמיעה בכאן כמו וישמע אברהם אל עפרון שאם לא הבין הדבר אומר לא הבנתי ואינו מתבייש. ומודה על האמת שאם יודה ויחזור מסברתו לפי שהכל הכירו בטעותו אין זה מודה על האמת אלא כדי שלא יחזיקוהו לקנתרן אלא צריך להיות מודה בשביל האמת במה שהוא אמת וזה נמשך מהיותו לומד התורה לשמה. ואפשר עוד שכוון לומר שהחכם כשבאים עליו יסורין יודע ומכיר כי עונותיו גרמו ומברך על הרעה כשם שהוא מברך על הטובה וז"ש ומודה נותן אליו ית' הודאה על האמת כי הדין דין אמת אמנם הגולם אינו כן כי אילת אדם תסלף דרכו ועל ה' יזעף לבו, ואפשר עוד שאמר ומודה על האמת כלומר אף אם הוא חולק עם מי שאינו יודע להכריח סברתו בטעמים מספיקים כיון שהוא יודע שהדין עמו והאמת אתו ולא מטעמיה הוא מודה על האמת במה שהוא אמת:
+**ואומר על ראשון ראשון ועל אחרון אחרון** אפשר שמלת ואומר דקאמר הוא שאומר בלבו ובוחר לעצמו הסדר הראוי בלמודו וזה על דרך מ"ש ז"ל ליגמר איניש והדר ליסבר וכן בסדר החכמות לומד תחלה כל הדברים כפשוטן ואחר כך סודות התורה כי הראשון צריך שיהיה ראשון והאחרון אחרון וכן בענין יראת ה' כי יראת חטאו צריך שתהיה קודמת לחכמתו וכן אמר הכתוב שמעו מוסר תחלה והוא היראת חטא ואחר כך וחכמו והיא החכמה ואל תפרעו מלשון למפרע כלומר אל תעשו למפרע שתהיה החכמה קודמת ליראת חטא כי בזה אין חכמתו מתקיימת וכן בכל השלמיות אשר צריך שישתלם האדם בהם הוא משתלם בראשון ראשון ובאחרון אחרון. ואפשר עוד שהשמיענו כי החכם לעולם יתחיל לפרש דבריו או למאי דסליק מניה או למאי דפתח ביה וז"ש ואומר על ראשון ראשון כלו' או הוא משיב על ראשון ראשון שבכלם או על אחרון אחרון שבכלם ולזה כפל ראשון ראשון ואחרון אחרון לרמוז לזה, והוא מקושר עם מ"ש למעלה ומשיב כהלכה ואמר שכאשר הוא משיב על דברי חבירו הוא משיב על דבריו או ממאי דפתח ביה או ממאי דסליק מניה ויהיה וא"ו ועל אחרון אחרון כוא"ו ומקלל אביו ואמו. וחלופו בגולם כי אינו מדבר כסדר רק כאשר יעלה המזלג. ואפשר עוד הודיע כי החכם צריך שיכיר וידע מעלת הראשונים שהוא יותר מהאחרונים ולא יאמר גם לי לבב כמוהם לא נופל אנכי מהם רק יאמר כמו שאמר ר' יוחנן אם הראשונים כמלאכים אנו כאנשים ואם הראשונים כאנשים אנו כחמורים ולא כחמורו של רבי פנחס בן יאיר וז"ש ואומר על ראשון ראשון ועל אחרון אחרון כלומר כי מכיר שהראשון סוף סוף הוא ראשון ושכלם כפתחו של אולם והאחרון הוא אחרון ולא אכשור דרי, ומזאת המדה נמשכה אחרת והיא זאת ועל מה שלא שמע אומר לא שמעתי בהיותו מכיר כי הראשונים כמלאכים ואנחנו כחמורים על כן אינו רוצה לחדש שום הקדמה משכלו ומסברתו רק אומר כמו שאמרו בזוהר פעמים רבות לא שמענא ולא אימא וז"ש ועל מה שלא שמע אינו רוצה לסמוך על שכלו רק אומר לא שמעתי כלומר לא שמעתי ולא אומר כיון שאין בידי מקובל מהראשונים. ואפשר עוד שאמר על מה שלא שמע אומר לא שמעתי כלומר אם חידש לו חבירו שום חדוש שהוא מעולם לא שמעו אומר ומודה שלא שמעו מעולם אלא נתחדש עתה אליו מפיו כדי להחזיק לו טיבותא. אי נמי מה שאמר ועל מה שלא שמע וכו' לשון שמיעה בכאן כמו וישמע אברהם אל עפרון שאם לא הבין הדבר אומר לא הבנתי ואינו מתבייש. ומודה על האמת שאם יודה ויחזור מסברתו לפי שהכל הכירו בטעותו אין זה מודה על האמת אלא כדי שלא יחזיקוהו לקנתרן אלא צריך להיות מודה בשביל האמת במה שהוא אמת וזה נמשך מהיותו לומד התורה לשמה. ואפשר עוד שכוון לומר שהחכם כשבאים עליו יסורין יודע ומכיר כי עונותיו גרמו ומברך על הרעה כשם שהוא מברך על הטובה וז"ש ומודה נותן אליו ית' הודאה על האמת כי הדין דין אמת אמנם הגולם אינו כן כי אילת אדם תסלף דרכו ועל ה' יזעף לבו, ואפשר עוד שאמר ומודה על האמת כלומר אף אם הוא חולק עם מי שאינו יודע להכריח סברתו בטעמים מספיקים כיון שהוא יודע שהדין עמו והאמת אתו ולא מטעמיה הוא מודה על האמת במה שהוא אמת:
 
 
 ###### Midrash Shmuel on Avot 5:7:7
@@ -33483,7 +33619,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:1)
 
 
-**רצה**להודיענו איך השם ית' מודד לבריות מדה כנגד מדה כדי שיקיצו מתרדמתם כי אז נודע שה' משפט עשה ולזה לא אמר שבעה מיני רעות באין לעולם להורות שאין כוונת הרע הבא לאדם להנקם ממנו רק כדי שיתעורר לשוב מדרכו הרעה וכמו מי שלוה מחבירו שהמטבע שלו חוזר ופורע כן אלו נקראים פורעניות לפי שהם מדה כנגד מדה פרעון מה שלוה:
+**רצה** להודיענו איך השם ית' מודד לבריות מדה כנגד מדה כדי שיקיצו מתרדמתם כי אז נודע שה' משפט עשה ולזה לא אמר שבעה מיני רעות באין לעולם להורות שאין כוונת הרע הבא לאדם להנקם ממנו רק כדי שיתעורר לשוב מדרכו הרעה וכמו מי שלוה מחבירו שהמטבע שלו חוזר ופורע כן אלו נקראים פורעניות לפי שהם מדה כנגד מדה פרעון מה שלוה:
 
 
 ###### Midrash Shmuel on Avot 5:8:2
@@ -33491,7 +33627,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:2)
 
 
-**ואמר באין לעולם**ולא אמר מביאין או משלחין להודיע כי הרע הוא בא מאליו בסבת העבירה ואין השם ית' מביא אותו ולא משלחו כי אין רע יורד מלמעלה ועם זה יובן מה שאמר הכתוב גם כי אלך בגיא צלמות לא אירא רע ולא אמר גם כי מוליכין אותי כי הוא ההולך מעצמו בסבת העבירות ומ"ש מלת לעולם דנראה מיותרת אפשר שכוון להשמיענו שדין זה אינו בפרטי שאם אדם אחד אינו מעשר וכל השאר מעשרין לא מפני זה יבא לאותו האיש רעב של בצורת בסבותיו כי אין דין זה תלוי רק בכל העולם כלו' באומה ישראלית בכללותה:
+**ואמר באין לעולם** ולא אמר מביאין או משלחין להודיע כי הרע הוא בא מאליו בסבת העבירה ואין השם ית' מביא אותו ולא משלחו כי אין רע יורד מלמעלה ועם זה יובן מה שאמר הכתוב גם כי אלך בגיא צלמות לא אירא רע ולא אמר גם כי מוליכין אותי כי הוא ההולך מעצמו בסבת העבירות ומ"ש מלת לעולם דנראה מיותרת אפשר שכוון להשמיענו שדין זה אינו בפרטי שאם אדם אחד אינו מעשר וכל השאר מעשרין לא מפני זה יבא לאותו האיש רעב של בצורת בסבותיו כי אין דין זה תלוי רק בכל העולם כלו' באומה ישראלית בכללותה:
 
 
 ###### Midrash Shmuel on Avot 5:8:3
@@ -33499,7 +33635,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:3](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:3)
 
 
-**ואמר על שבעה גופי עבירות**אמר מלת גופי להודיענו כי האדם אם מעט בעיניו כי ישחית הוא בורא גוף משחית כי מכל עבירה ועבירה נברא גוף של קטיגור אחד:
+**ואמר על שבעה גופי עבירות** אמר מלת גופי להודיענו כי האדם אם מעט בעיניו כי ישחית הוא בורא גוף משחית כי מכל עבירה ועבירה נברא גוף של קטיגור אחד:
 
 
 ###### Midrash Shmuel on Avot 5:8:4
@@ -33515,7 +33651,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:5](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:5)
 
 
-**מקצתן מעשרין ומקצתן אינן מעשרין רעב של בצורת בא**הכוונה כמה דאת אמר חלקה אחת תמטר וחלקה אשר לא אמטיר עליה תיבש ואמרו בפרק במה מדליקין בעון תרומות ומעשרות שמים נעצרים וכו' שנא' ציה גם חום וגו', ותנא דבי רבי ישמעאל בשביל דברים שצויתי אותם בימות החמה ולא עשאום יגזלו מהם מימי שלג של ימות הגשמים. ואפשר לסיים סוף הפסוק דקאמר שאול חטאו שהכוונה לומר שעדיין החטא קיים מוכן לפורענות השאול והגיהנם והעצירות גשמים לא היתה רק לעורר לבריות שישובו מדרכם הרעה אמנם אם לא ישובו ירדו חיים שאולה כי גדול עונם מנשוא אותו בעצירת גשמים לבד רק שאול חטאו כלו' יש בזה החטא שיעור שבעבורו ירדו חיים שאולה כי גזלת העני בביתם. ועל דרך זה אמר הכתוב כי תדור נדר לה' אלהיך לא תאחר לשלמו כי דרוש ידרשנו ה' אלהיך מעמך ותפסיד ותאבד שיעור מה שנדרת וכל זה כדי לעורר אותך, אמנם החטא לעולם קיים, וז"ש והיה בך חטא:
+**מקצתן מעשרין ומקצתן אינן מעשרין רעב של בצורת בא** הכוונה כמה דאת אמר חלקה אחת תמטר וחלקה אשר לא אמטיר עליה תיבש ואמרו בפרק במה מדליקין בעון תרומות ומעשרות שמים נעצרים וכו' שנא' ציה גם חום וגו', ותנא דבי רבי ישמעאל בשביל דברים שצויתי אותם בימות החמה ולא עשאום יגזלו מהם מימי שלג של ימות הגשמים. ואפשר לסיים סוף הפסוק דקאמר שאול חטאו שהכוונה לומר שעדיין החטא קיים מוכן לפורענות השאול והגיהנם והעצירות גשמים לא היתה רק לעורר לבריות שישובו מדרכם הרעה אמנם אם לא ישובו ירדו חיים שאולה כי גדול עונם מנשוא אותו בעצירת גשמים לבד רק שאול חטאו כלו' יש בזה החטא שיעור שבעבורו ירדו חיים שאולה כי גזלת העני בביתם. ועל דרך זה אמר הכתוב כי תדור נדר לה' אלהיך לא תאחר לשלמו כי דרוש ידרשנו ה' אלהיך מעמך ותפסיד ותאבד שיעור מה שנדרת וכל זה כדי לעורר אותך, אמנם החטא לעולם קיים, וז"ש והיה בך חטא:
 
 
 ###### Midrash Shmuel on Avot 5:8:6
@@ -33523,7 +33659,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:6](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:6)
 
 
-**ואמר מקצתן רעבים ומקצתן שבעים**להודיע איך במדה שמדדו בה נמדד להם כי מקצתן שלא עשרו על כל שדותיהם היה חורב והם רעבים והמקצת שעשרו הם שבעים: ומה שאמר שמקצתן רעבים ולא בא להם לבדם רעב של מהומה ושל בצורת כיון שלא עשרו כלל אפשר או בדרך השגחה שזהו המעשרין הגינו עליהם ולא לקו רק בבצורת באופן שלא היו רק רעבים שהוא שלילת השבעה. או הוא בדרך הטבע לפי שכיון שמקצתן שבעין אכול ושבע והותר בהכרח שהאחרים שלא יצא להם תבואה יקנו מאלו שהם שבעים ויחיו ולא ימותו:
+**ואמר מקצתן רעבים ומקצתן שבעים** להודיע איך במדה שמדדו בה נמדד להם כי מקצתן שלא עשרו על כל שדותיהם היה חורב והם רעבים והמקצת שעשרו הם שבעים: ומה שאמר שמקצתן רעבים ולא בא להם לבדם רעב של מהומה ושל בצורת כיון שלא עשרו כלל אפשר או בדרך השגחה שזהו המעשרין הגינו עליהם ולא לקו רק בבצורת באופן שלא היו רק רעבים שהוא שלילת השבעה. או הוא בדרך הטבע לפי שכיון שמקצתן שבעין אכול ושבע והותר בהכרח שהאחרים שלא יצא להם תבואה יקנו מאלו שהם שבעים ויחיו ולא ימותו:
 
 
 ###### Midrash Shmuel on Avot 5:8:7
@@ -33531,7 +33667,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:7](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:7)
 
 
-**גמרו שלא לעשר וכו'.**אמר מלת גמרו להשמיענו שעבירה גוררת עבירה והמתחיל בעבירה היצר הרע אומר לו גמור וכן אלו שבתחלה התחילו בעבירה שהמעשרין לא מיחו ביד שאינם מעשרין זה היתה סבה שגם הם נטו אחרי הבצע שלא לעשר, וז"ש מלת גמרו כי אחר שכבר התחילו מקצתן שלא לעשר ולא מיחו בידם אח"כ בנקל היצר הרע מפתה וגומר הענין וגמרו כלם שלא לעשר.
+**גמרו שלא לעשר וכו'.** אמר מלת גמרו להשמיענו שעבירה גוררת עבירה והמתחיל בעבירה היצר הרע אומר לו גמור וכן אלו שבתחלה התחילו בעבירה שהמעשרין לא מיחו ביד שאינם מעשרין זה היתה סבה שגם הם נטו אחרי הבצע שלא לעשר, וז"ש מלת גמרו כי אחר שכבר התחילו מקצתן שלא לעשר ולא מיחו בידם אח"כ בנקל היצר הרע מפתה וגומר הענין וגמרו כלם שלא לעשר.
 
 
 ###### Midrash Shmuel on Avot 5:8:8
@@ -33539,7 +33675,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:8](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:8)
 
 
-**ואמר רעב של מהומה ושל בצורת בא,**ענין המהומה הוא משה"כ ואכלתם ולא תשבעו כי מארה נכנסת בבני מעיים כי יאכלו ולא ישבעו ולא זו בלבד אלא גם עצירת גשמים והיא הבצורת, וז"ש רעב של מהומה ושל בצורת בא. ומה שקדם מהומה לבצורת כי לכאורה קשה שהרי כשהיו מקצתן מעשרין ומקצתן שאינם מעשרין אף אם לא היה עון כולל היה בצורת ועתה שגמרו שלא לעשר נוסף גם המהומה על הבצורת וא"כ הכי הל"ל רעב של בצורת ושל מהומה בא. אפשר שהקדים המהומה כי היא קודמת בזמן לפי שבזמן שגמרו שלא לעשר באותה השנה אין בה בצורת כי כבר נתברכו שדותיהם ולכן בזאת השנה אשר נתברכו השדות בקמתן רעב של מהומה בא כי יאכלו וישבעו ואח"כ בשנה הבאה תבא עליהם גם מכת בצורת ולכן הקדים ענין המהומה לבצורת. ואפשר לומר עוד כי מהומה הוא כי בהיות בתיהם מלאים כל טוב בר ולחם ומזון יבא עליהם חיל גדול ויאכלו את מזונותיהם והשבע נעשה רעב שכל המזונות שהיו להם כלו כעשן כלו והקדים המהומה לסבה שאמרנו:
+**ואמר רעב של מהומה ושל בצורת בא,** ענין המהומה הוא משה"כ ואכלתם ולא תשבעו כי מארה נכנסת בבני מעיים כי יאכלו ולא ישבעו ולא זו בלבד אלא גם עצירת גשמים והיא הבצורת, וז"ש רעב של מהומה ושל בצורת בא. ומה שקדם מהומה לבצורת כי לכאורה קשה שהרי כשהיו מקצתן מעשרין ומקצתן שאינם מעשרין אף אם לא היה עון כולל היה בצורת ועתה שגמרו שלא לעשר נוסף גם המהומה על הבצורת וא"כ הכי הל"ל רעב של בצורת ושל מהומה בא. אפשר שהקדים המהומה כי היא קודמת בזמן לפי שבזמן שגמרו שלא לעשר באותה השנה אין בה בצורת כי כבר נתברכו שדותיהם ולכן בזאת השנה אשר נתברכו השדות בקמתן רעב של מהומה בא כי יאכלו וישבעו ואח"כ בשנה הבאה תבא עליהם גם מכת בצורת ולכן הקדים ענין המהומה לבצורת. ואפשר לומר עוד כי מהומה הוא כי בהיות בתיהם מלאים כל טוב בר ולחם ומזון יבא עליהם חיל גדול ויאכלו את מזונותיהם והשבע נעשה רעב שכל המזונות שהיו להם כלו כעשן כלו והקדים המהומה לסבה שאמרנו:
 
 
 ###### Midrash Shmuel on Avot 5:8:9
@@ -33547,7 +33683,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:9](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:9)
 
 
-**ושלא ליטול את החלה רעב של כליה בא.**מ"ש ושלא ליטול וכו' בוא"ו הוא להודיע כי מלת גמרו שאמר למעלה מושך עצמו ואחר עמו וכאלו אמר ואם גמרו שלא ליטול את החלה כי כלם כאחד גמרו שלא ליטול חלה אז רעב של כליה בא. עוד הורה במה שאמר בוא"ו ושלא ליטול וכו' להודיע כי מ"ש שלא ליטול חלה הוא ענין נוסף על גמרו שלא לעשר כלומר שמלבד שגמרו שלא לעשר חזרו וגמרו שלא ליטול חלה, אמנם אם היו מעשרים המעשרות ועל ענין החלה לבד גמרו שלא ליטול חלה אז לא יהיה להם כך כי שאר המעשרות יגינו עליהם. ורעב של כליה בא הכוונה הרעב יהיה כבד בארץ עד שיעשה בהם כליה. ויש לדקדק במה שאז"ל והפקדתי עליכם בהלה אל תקרי בהלה אלא בחלה כי אותיות אהח"ע מתחלפות וכוונתם בעון החלה שלא נטלוה וקשה לפי זה שהתנא אמר שרעב בא והכתוב אומר שיביא את השחפת ואת הקדחת. ואפשר לתרץ שהתנא מיירי בגמרו כלם שלא ליטול את החלה והכתוב מיירי בשלא גמרו כלם. ואפשר עוד שהכוונה כי בהיות פי סמאל לעולם הוא רעב ותאב להשמיד ולאבד ולהרוג כשיש לו רשות להביא את השחפת ואת הקדחת אז אינו רעב ותאב להמית כי כבר הוא ממית בכל יום תמיד אבל הוא רעב על הכליה, וז"ש רעב של כליה שהוא תאב להביא עליהם כליה:
+**ושלא ליטול את החלה רעב של כליה בא.** מ"ש ושלא ליטול וכו' בוא"ו הוא להודיע כי מלת גמרו שאמר למעלה מושך עצמו ואחר עמו וכאלו אמר ואם גמרו שלא ליטול את החלה כי כלם כאחד גמרו שלא ליטול חלה אז רעב של כליה בא. עוד הורה במה שאמר בוא"ו ושלא ליטול וכו' להודיע כי מ"ש שלא ליטול חלה הוא ענין נוסף על גמרו שלא לעשר כלומר שמלבד שגמרו שלא לעשר חזרו וגמרו שלא ליטול חלה, אמנם אם היו מעשרים המעשרות ועל ענין החלה לבד גמרו שלא ליטול חלה אז לא יהיה להם כך כי שאר המעשרות יגינו עליהם. ורעב של כליה בא הכוונה הרעב יהיה כבד בארץ עד שיעשה בהם כליה. ויש לדקדק במה שאז"ל והפקדתי עליכם בהלה אל תקרי בהלה אלא בחלה כי אותיות אהח"ע מתחלפות וכוונתם בעון החלה שלא נטלוה וקשה לפי זה שהתנא אמר שרעב בא והכתוב אומר שיביא את השחפת ואת הקדחת. ואפשר לתרץ שהתנא מיירי בגמרו כלם שלא ליטול את החלה והכתוב מיירי בשלא גמרו כלם. ואפשר עוד שהכוונה כי בהיות פי סמאל לעולם הוא רעב ותאב להשמיד ולאבד ולהרוג כשיש לו רשות להביא את השחפת ואת הקדחת אז אינו רעב ותאב להמית כי כבר הוא ממית בכל יום תמיד אבל הוא רעב על הכליה, וז"ש רעב של כליה שהוא תאב להביא עליהם כליה:
 
 
 ###### Midrash Shmuel on Avot 5:8:10
@@ -33611,7 +33747,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:17](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:17)
 
 
-**היות**מיתת הדבר מיוחדת לזה הענין הוא כי המחוייב מיתת ב"ד מיתתו היא בהיותו בריא אולם וכן המכה אשר הוכה בדבר לא יאריך בחליו על ערש דוי שלפעמים היום כאן והיום בקבר. וגם על פירות שביעית כי בהיות לה' הארץ ומלואה ולהורות על זה צוה ואמר שש שנים תזרע שדך ושש שנים תזמור כרמך וגו' והשביעית תשמטנה ונטשתה ואכלו אביוני עמך וגו', שבעל השדה והעני שניהם יהיו שוים בפירות שביעית וכשחטאו בפירות שביעית ורצו לעשות כדרך שעושה בעל הבית בשלו וחשבו כי הם אדוני הארץ נמצא שכפרו והכחישו השגחתו ית' בתחתונים ע"כ הביא עליהם את הדבר שאינה מיתה טבעית רק מיתה השגחיית משולחת מאתו יתב' כמו שאמר הכתוב ושלחתי דבר בתוככם וכן אומרו ידבק ה' בך את הדבר כי הוא המדביקו והמשלחו שהרי לא מצאו תרופה למחלתו ע"פ הטבע והרי זה מדה כנגד מדה הם כפרו בהשגחה והביא עליהם מכה שתורה על ההשגחה. ואפשר שהשוה פירות שביעית למיתות האמורות בתורה להודיע מה שאמר שלמה המלך עליו השלום אל תגזל דל כי דל הוא וגו' כי ה' יריב ריבם וגו', וכמו שההורג את הנפש שהוא מחוייב מיתה האמורה בתורה נפש תחת נפש כן הגוזל פירות שביעית מן העני כי אליהם הוא נושא את נפשו מעלה עליו הכתוב כאלו נוטל את נפשו וע"כ עונשו שוה אל הרוצח. ואפשר שמיתות האמורות בתורה שלא נמסרו לבית דין הם חייבי כריתות או מיתה בידי שמים כמו שאמרו המפרשים והם מיתות שלא נמסרו לב"ד רק הם בידי שמים, אמנם רצה הקב"ה שתהיה מיתה דומה למיתות ב"ד בצד מה ולכן מביא הדבר עליהם כי הוא דומה בצד מה לשרפה אשר היא מיתת בית דין שגם הדבר הוא סם שורף מעט שנרתת דמו מן הסם המות השורף בתוכו:
+**היות** מיתת הדבר מיוחדת לזה הענין הוא כי המחוייב מיתת ב"ד מיתתו היא בהיותו בריא אולם וכן המכה אשר הוכה בדבר לא יאריך בחליו על ערש דוי שלפעמים היום כאן והיום בקבר. וגם על פירות שביעית כי בהיות לה' הארץ ומלואה ולהורות על זה צוה ואמר שש שנים תזרע שדך ושש שנים תזמור כרמך וגו' והשביעית תשמטנה ונטשתה ואכלו אביוני עמך וגו', שבעל השדה והעני שניהם יהיו שוים בפירות שביעית וכשחטאו בפירות שביעית ורצו לעשות כדרך שעושה בעל הבית בשלו וחשבו כי הם אדוני הארץ נמצא שכפרו והכחישו השגחתו ית' בתחתונים ע"כ הביא עליהם את הדבר שאינה מיתה טבעית רק מיתה השגחיית משולחת מאתו יתב' כמו שאמר הכתוב ושלחתי דבר בתוככם וכן אומרו ידבק ה' בך את הדבר כי הוא המדביקו והמשלחו שהרי לא מצאו תרופה למחלתו ע"פ הטבע והרי זה מדה כנגד מדה הם כפרו בהשגחה והביא עליהם מכה שתורה על ההשגחה. ואפשר שהשוה פירות שביעית למיתות האמורות בתורה להודיע מה שאמר שלמה המלך עליו השלום אל תגזל דל כי דל הוא וגו' כי ה' יריב ריבם וגו', וכמו שההורג את הנפש שהוא מחוייב מיתה האמורה בתורה נפש תחת נפש כן הגוזל פירות שביעית מן העני כי אליהם הוא נושא את נפשו מעלה עליו הכתוב כאלו נוטל את נפשו וע"כ עונשו שוה אל הרוצח. ואפשר שמיתות האמורות בתורה שלא נמסרו לבית דין הם חייבי כריתות או מיתה בידי שמים כמו שאמרו המפרשים והם מיתות שלא נמסרו לב"ד רק הם בידי שמים, אמנם רצה הקב"ה שתהיה מיתה דומה למיתות ב"ד בצד מה ולכן מביא הדבר עליהם כי הוא דומה בצד מה לשרפה אשר היא מיתת בית דין שגם הדבר הוא סם שורף מעט שנרתת דמו מן הסם המות השורף בתוכו:
 
 
 ###### Midrash Shmuel on Avot 5:8:18
@@ -33643,7 +33779,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:21](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:8:21)
 
 
-**בהיות**כי אחת ממצות ה' אשר תעשינה היא מינוי הדיינים כמו שאמר הכתוב שופטים ושוטרים וגו', ואחר צווי זה יש צווי שני לדיינים עצמם כי הם מצווים לדון דין אמת לאמיתו ועל שתים אלה אמר הכתוב שפטו דל ואביון וגו' כלומר שישבו לדון דין עני ואביון כי כשאין דיינים ממונים לדון בין אדם לחבירו אז הוא עינוי הדין כי למי יצעק התובע ולמי ילך לו לדין לתבוע את חבירו, ואחר שישבו לשפוט צוה להם שלא יעוותו את הדין, וזהו שאמר עני ורש הצדיקו פלטו דל ואביון שהוא הזכאי בדינו. ואמר לא ידעו ולא יבינו בחשכה יתהלכו כלומר אם הדיינים הם שלא הגיעו להוראה ומורים אז ימוטו כל מוסדי ארץ וכמו שאמר הפסוק כי רבים חללים הפילה, ושלשה החלוקות האלה זכר התנא כנגד הא' אמר על ענוי הדין אשר אין עינוי הדין גדול מזה כי הוא צועק ואינו נענה. וכנגד הב' אמר ועל עוות הדין. וכנגד הג' אמר ועל המורים בתורה שלא כהלכה ובהיות כי ע"י ענוי הדין ועוות הדין גזלת העני בביתם ע"כ באה החרב של האויב לשלול שלל ולבוז בז:
+**בהיות** כי אחת ממצות ה' אשר תעשינה היא מינוי הדיינים כמו שאמר הכתוב שופטים ושוטרים וגו', ואחר צווי זה יש צווי שני לדיינים עצמם כי הם מצווים לדון דין אמת לאמיתו ועל שתים אלה אמר הכתוב שפטו דל ואביון וגו' כלומר שישבו לדון דין עני ואביון כי כשאין דיינים ממונים לדון בין אדם לחבירו אז הוא עינוי הדין כי למי יצעק התובע ולמי ילך לו לדין לתבוע את חבירו, ואחר שישבו לשפוט צוה להם שלא יעוותו את הדין, וזהו שאמר עני ורש הצדיקו פלטו דל ואביון שהוא הזכאי בדינו. ואמר לא ידעו ולא יבינו בחשכה יתהלכו כלומר אם הדיינים הם שלא הגיעו להוראה ומורים אז ימוטו כל מוסדי ארץ וכמו שאמר הפסוק כי רבים חללים הפילה, ושלשה החלוקות האלה זכר התנא כנגד הא' אמר על ענוי הדין אשר אין עינוי הדין גדול מזה כי הוא צועק ואינו נענה. וכנגד הב' אמר ועל עוות הדין. וכנגד הג' אמר ועל המורים בתורה שלא כהלכה ובהיות כי ע"י ענוי הדין ועוות הדין גזלת העני בביתם ע"כ באה החרב של האויב לשלול שלל ולבוז בז:
 
 
 ###### Midrash Shmuel on Avot 5:8:22
@@ -33702,7 +33838,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:9:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:9:1)
 
 
-**בהיות**כי החיות רעות מטבעם מדרהון עם בשרא לא איתיה אלא במדברות עתה בעון השבועות שוא וחלול ה' חיה באה לעולם כלומר למקום ישוב בני אדם וענין ביאתו לעולם הוא בדרך הטבע, וז"ש באה מעצמה כי אלולי שהקב"ה משבית אותם מן הישוב היו באים לטרוף, וז"ש אם בחקותי תלכו והשבתי חיה רעה וגו' ומדקאמר והשבתי משמע שמטבעה היא היתה באה אל הארץ ולכן אמר ואם לא תשמעו וגו' והשלחתי בכם את חית השדה וגו' כלומר כי אין צריך רק להתירם והרי הם באים לישוב, ובהיות כי המוסרות אשר החיות רעות אסורים בהם הוא המורא שנתן להם הקב"ה מבני אדם כענין שאמר הכתוב ומוראכם וחתכם יהיה על כל חית הארץ וגו', וכאשר נשבעים לשוא ולשקר סר צלם מעליהם ואין החיות יראים מהם וכמו שאמר הכתוב ולא תשבעו בשמי לשקר וחללת את שם אלהיך אני ה' כלומר כאשר תשבעו לשקר אין אתם פוגמים בו יתב' כלל כי אם חטאת מה תפעל בו אלא שאותו הכינוי שעד עתה היה נקרא אלהיך ומיחד שמו עליך וראו כל עמי הארץ כי שם ה' נקרא עליך ויראו ממך במה שנשבעת לשוא חללת אותו ואינו נקרא אלהיך, וז"ש וחללת את שם אלהיך, ואמר אני ה' כלומר אני ה' ואם לצת לבדך תשא באופן כי כאשר הם מחללים שמו ית' בין ע"י שבועת שוא בין ע"י חילול ה' אז חיה רעה באה לעולם כי במה שחללו שם אלהיהם סר צלם מעליהם, ודומה לזה מצינו בדניאל כאשר נתקדש שם שמים על ידו הוא יתב' סגר פום אריותא ולא חבלוהו, וז"ש אלהי שלח מלאכיה כלומר בהיות שמעולם לא חללתי את שם אלהי רק לעולם היה נקרא אלהי לזה יראו ממני ולא חבלוני:
+**בהיות** כי החיות רעות מטבעם מדרהון עם בשרא לא איתיה אלא במדברות עתה בעון השבועות שוא וחלול ה' חיה באה לעולם כלומר למקום ישוב בני אדם וענין ביאתו לעולם הוא בדרך הטבע, וז"ש באה מעצמה כי אלולי שהקב"ה משבית אותם מן הישוב היו באים לטרוף, וז"ש אם בחקותי תלכו והשבתי חיה רעה וגו' ומדקאמר והשבתי משמע שמטבעה היא היתה באה אל הארץ ולכן אמר ואם לא תשמעו וגו' והשלחתי בכם את חית השדה וגו' כלומר כי אין צריך רק להתירם והרי הם באים לישוב, ובהיות כי המוסרות אשר החיות רעות אסורים בהם הוא המורא שנתן להם הקב"ה מבני אדם כענין שאמר הכתוב ומוראכם וחתכם יהיה על כל חית הארץ וגו', וכאשר נשבעים לשוא ולשקר סר צלם מעליהם ואין החיות יראים מהם וכמו שאמר הכתוב ולא תשבעו בשמי לשקר וחללת את שם אלהיך אני ה' כלומר כאשר תשבעו לשקר אין אתם פוגמים בו יתב' כלל כי אם חטאת מה תפעל בו אלא שאותו הכינוי שעד עתה היה נקרא אלהיך ומיחד שמו עליך וראו כל עמי הארץ כי שם ה' נקרא עליך ויראו ממך במה שנשבעת לשוא חללת אותו ואינו נקרא אלהיך, וז"ש וחללת את שם אלהיך, ואמר אני ה' כלומר אני ה' ואם לצת לבדך תשא באופן כי כאשר הם מחללים שמו ית' בין ע"י שבועת שוא בין ע"י חילול ה' אז חיה רעה באה לעולם כי במה שחללו שם אלהיהם סר צלם מעליהם, ודומה לזה מצינו בדניאל כאשר נתקדש שם שמים על ידו הוא יתב' סגר פום אריותא ולא חבלוהו, וז"ש אלהי שלח מלאכיה כלומר בהיות שמעולם לא חללתי את שם אלהי רק לעולם היה נקרא אלהי לזה יראו ממני ולא חבלוני:
 
 
 ###### Midrash Shmuel on Avot 5:9:2
@@ -33742,7 +33878,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:9:6](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:9:6)
 
 
-**ראיה**לכל אלו החלוקות שהגלות בא עליהן היא ברורה כי מצינו בפ' לך לך שאמר הכתוב ונתתי לך ולזרעך אחריך את ארץ מגוריך את כל ארץ כנען לאחוזת עולם והייתי להם לאלהים וארז"ל אם מקבלים בניך אלהותי הם נכנסים לארץ ואם לאו אינם נכנסים לארץ הרי בבירור שלא נתנה להם הארץ אלא בתנאי שיהיה להם לאלהים ולא יעבדו לאל אחר. וגם על גילוי עריות מצינו בסוף פ' אחרי מות דכתיב אל תטמאו בכל אלה וגו' ולא תקיא הארץ אתכם בטמאכם אותה הרי בבירור שהגלות באה על גילוי עריות, וכן מצינו שהגלות באה על שפיכות דמים שכן מצינו בקין כאשר הרג את הבל אחיו נגזר עליו גלות דכתיב נע ונד תהיה בארץ ועל שמיטת הארץ פסוק מלא הוא דכתיב אז תרצה הארץ את שבתותיה בהשמה מהם:
+**ראיה** לכל אלו החלוקות שהגלות בא עליהן היא ברורה כי מצינו בפ' לך לך שאמר הכתוב ונתתי לך ולזרעך אחריך את ארץ מגוריך את כל ארץ כנען לאחוזת עולם והייתי להם לאלהים וארז"ל אם מקבלים בניך אלהותי הם נכנסים לארץ ואם לאו אינם נכנסים לארץ הרי בבירור שלא נתנה להם הארץ אלא בתנאי שיהיה להם לאלהים ולא יעבדו לאל אחר. וגם על גילוי עריות מצינו בסוף פ' אחרי מות דכתיב אל תטמאו בכל אלה וגו' ולא תקיא הארץ אתכם בטמאכם אותה הרי בבירור שהגלות באה על גילוי עריות, וכן מצינו שהגלות באה על שפיכות דמים שכן מצינו בקין כאשר הרג את הבל אחיו נגזר עליו גלות דכתיב נע ונד תהיה בארץ ועל שמיטת הארץ פסוק מלא הוא דכתיב אז תרצה הארץ את שבתותיה בהשמה מהם:
 
 
 ###### Midrash Shmuel on Avot 5:9:7
@@ -33790,7 +33926,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:9:12](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:9:12)
 
 
-**רצה**להודיענו חסדיו יתברך עם בריותיו פנים מפנים שונים, ראשונה כי אפי' אם אלו הם עבירות חמורות וכדאי להביא הדבר לעולם עם כל זה השם יתב' אינו מביאו אלא אם כבר בא הדבר לעולם על העבירות המיוחדות אליה או מפני אלו העבירות מתרבה הדבר ברבוי, ואף גם זאת הודיענו כי אין הדבר מתרבה בשנה אשר בה חטאו ועוו כ"א בשנה שלאחריה. וכל זה להודיע כי הוא ארך אפים ורב חסד ואף אם מן הראוי היה שבשלישית ובששית אחר אשר אספו פירותיהם בתוך בית וגמרו שלא לעשר מעשר עני אז היה ראוי שיתרבה הדבר עם כל זה השם ית' ברוב חסדיו הגדולים מאריך אפים עד השנה הרביעית והשביעית אולי ישובו ואח"כ גבי דיליה. ואף גם זאת הודיענו כי לא אמר במוצאי שלישית ובמוצאי ששית להודיענו כי גבר חסדו עיד כי אין הדבר מתרבה מיד במוצאי שלישית וששית שהוא תחלת רביעית ושביעית רק ברביעית ובשביעית:
+**רצה** להודיענו חסדיו יתברך עם בריותיו פנים מפנים שונים, ראשונה כי אפי' אם אלו הם עבירות חמורות וכדאי להביא הדבר לעולם עם כל זה השם יתב' אינו מביאו אלא אם כבר בא הדבר לעולם על העבירות המיוחדות אליה או מפני אלו העבירות מתרבה הדבר ברבוי, ואף גם זאת הודיענו כי אין הדבר מתרבה בשנה אשר בה חטאו ועוו כ"א בשנה שלאחריה. וכל זה להודיע כי הוא ארך אפים ורב חסד ואף אם מן הראוי היה שבשלישית ובששית אחר אשר אספו פירותיהם בתוך בית וגמרו שלא לעשר מעשר עני אז היה ראוי שיתרבה הדבר עם כל זה השם ית' ברוב חסדיו הגדולים מאריך אפים עד השנה הרביעית והשביעית אולי ישובו ואח"כ גבי דיליה. ואף גם זאת הודיענו כי לא אמר במוצאי שלישית ובמוצאי ששית להודיענו כי גבר חסדו עיד כי אין הדבר מתרבה מיד במוצאי שלישית וששית שהוא תחלת רביעית ושביעית רק ברביעית ובשביעית:
 
 
 ###### Midrash Shmuel on Avot 5:9:13
@@ -33841,7 +33977,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:10:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:10:1)
 
 
-**אפשר**שבכאן לא דבר על ענין הצדקה כי אח"כ ידבר בענינה כמ"ש ארבע מדות בנותני צדקה וכו' שאם מדה זו היתה בענין הצדקה זה רשע גמור מתקרי שביטל מצות עשה מן התורה וגם מלישנא דמתניתין משתמע דקאמר ושלך שלך העני אין לו משלו כלום ומאי שלך דקאמר אלא בודאי ענין מדה זו הוא בענין הנהגת אדם עם חבירו השוה לו ואינם נצרכים זה לזה ואינם רוצים ליהנות זה מזה אלא לעולם ממונו מובדל לו לשמו כי אומר שלי שלי ושלך שלך תנא קמא סבר כי זו מדה בינונית כיון שהיא מדה ממוצעת בין החסיד והרשע כי הם שתי קצוות והיש אומרים סברי כי אין להעריך המדה בערך השתי קצוות אלא בערכה במה שהיא מגונה שאינו רוצה לההנות לאחרים משלו:
+**אפשר** שבכאן לא דבר על ענין הצדקה כי אח"כ ידבר בענינה כמ"ש ארבע מדות בנותני צדקה וכו' שאם מדה זו היתה בענין הצדקה זה רשע גמור מתקרי שביטל מצות עשה מן התורה וגם מלישנא דמתניתין משתמע דקאמר ושלך שלך העני אין לו משלו כלום ומאי שלך דקאמר אלא בודאי ענין מדה זו הוא בענין הנהגת אדם עם חבירו השוה לו ואינם נצרכים זה לזה ואינם רוצים ליהנות זה מזה אלא לעולם ממונו מובדל לו לשמו כי אומר שלי שלי ושלך שלך תנא קמא סבר כי זו מדה בינונית כיון שהיא מדה ממוצעת בין החסיד והרשע כי הם שתי קצוות והיש אומרים סברי כי אין להעריך המדה בערך השתי קצוות אלא בערכה במה שהיא מגונה שאינו רוצה לההנות לאחרים משלו:
 
 
 ###### Midrash Shmuel on Avot 5:10:2
@@ -33865,7 +34001,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:10:4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:10:4)
 
 
-**אמר עוד שלי שלך ושלך שלי עם הארץ**כלומר האומר שלי שלך ורוצה שיהנה חבירו מממונו כאלו הוא שלו וכשיצטרך ללוות מממונו יבא וילוה כלוקח משלו, וכן כאשר יצטרך הוא וגם חבירו יעזרוהו מממונו כאלו הם שותפים נותנים זה לזה ומקבלין דין מן דין מבלי הקפדה כלל הרי זה נקרא עם הארץ רוצה לומר שהוא טוב לישוב הארץ מפני שיש בו מעלות המדות שתיטב בהם חברתו עם זולתו כי עיקר קיום הישוב הוא להעזר זה מזה ושלא להקפיד זה על זה רק שלי שלך ושלך שלי, וקרוב לזה מצאתי במפרשים ז"ל:
+**אמר עוד שלי שלך ושלך שלי עם הארץ** כלומר האומר שלי שלך ורוצה שיהנה חבירו מממונו כאלו הוא שלו וכשיצטרך ללוות מממונו יבא וילוה כלוקח משלו, וכן כאשר יצטרך הוא וגם חבירו יעזרוהו מממונו כאלו הם שותפים נותנים זה לזה ומקבלין דין מן דין מבלי הקפדה כלל הרי זה נקרא עם הארץ רוצה לומר שהוא טוב לישוב הארץ מפני שיש בו מעלות המדות שתיטב בהם חברתו עם זולתו כי עיקר קיום הישוב הוא להעזר זה מזה ושלא להקפיד זה על זה רק שלי שלך ושלך שלי, וקרוב לזה מצאתי במפרשים ז"ל:
 
 
 ###### Midrash Shmuel on Avot 5:10:5
@@ -33889,7 +34025,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:10:7](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:10:7)
 
 
-**ואמר שלי שלך ושלך שלך חסיד**לפי שנטה עצמו מן המיצוע אל אחד מהקצוות ולא אמר תחלה שלך שלי משום שבשל חבירו פשיטא שאינו רוצה ליהנות אלא אפי' במה שהוא שלו אומר לחבירו אחר שנהנית מממוני ושלי נעשה שלך איני רוצה לקבל ממך אפי' כנגד מה שקבלת ממני כי כבר נעשה שלך ושלך שלך חסיד. ואפשר עוד שמה שאמר ושלך שלך אין הכוונה שאינו רוצה ליהנות ממנו כי פשיטא שהחסיד הוא שונא מתנות אלא הכוונה לפי שהאדם בוש ליהנית מממון חבירו וכדי להסיר מסוה הבושה מעל פניו אומר לו לא תעשה הפרש משלך לשלי וכמו ששלך שלך מבלי בושת וכלמה כי הוא חלקך ונחלתך כן ממוני תחשוב אותו כאלו הוא שלך לא תבוש ולא תכלם:
+**ואמר שלי שלך ושלך שלך חסיד** לפי שנטה עצמו מן המיצוע אל אחד מהקצוות ולא אמר תחלה שלך שלי משום שבשל חבירו פשיטא שאינו רוצה ליהנות אלא אפי' במה שהוא שלו אומר לחבירו אחר שנהנית מממוני ושלי נעשה שלך איני רוצה לקבל ממך אפי' כנגד מה שקבלת ממני כי כבר נעשה שלך ושלך שלך חסיד. ואפשר עוד שמה שאמר ושלך שלך אין הכוונה שאינו רוצה ליהנות ממנו כי פשיטא שהחסיד הוא שונא מתנות אלא הכוונה לפי שהאדם בוש ליהנית מממון חבירו וכדי להסיר מסוה הבושה מעל פניו אומר לו לא תעשה הפרש משלך לשלי וכמו ששלך שלך מבלי בושת וכלמה כי הוא חלקך ונחלתך כן ממוני תחשוב אותו כאלו הוא שלך לא תבוש ולא תכלם:
 
 
 ###### Midrash Shmuel on Avot 5:10:8
@@ -33940,7 +34076,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:11:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:11:1)
 
 
-**הקדים**בענין הארבע מדות שבאדם בענין ממונו ואחר כך דבר בענין הכעס שכן מצינו שאמרו ז"ל בשלשה דברים האדם ניכר בכיסו בכוסו בכעסו והקדימו כיסו ואחריו כעסו ואף גם זאת שרוב הכעס והקטטות הוא בענין הממון. ותלו אלו המדות בדעות ולא אמר באדם כמו בראשונות לפי שענין הכעס והריצוי הוא תלוי בדעת ולפי שכלו סבלנותו וכמ"ש הכתוב כעס בחיק כסילים ינוח, וביאר בתחלה שתי חלוקות בינוניות ואפשר כי שתיהם שוות בהשואה אחת, ומה שבחלוקה הראשונה אמר יצא שכרו בהפסדו ובחלוקה האחרת אמר יצא הפסדו בשכרו כוונתו אחת היא כלומר שיצא זה בזה ולא נשאר בידו לא הפסד ולא שכר אלא שפתח בשתי החלוקות למאי דסליק מניה והוא הריצוי, ולזה הוכרח לשנות לשונו ובחלוקה האחת אמר יצא שכרו וכו' ובשניה אמר יצא הפסדו וכו':
+**הקדים** בענין הארבע מדות שבאדם בענין ממונו ואחר כך דבר בענין הכעס שכן מצינו שאמרו ז"ל בשלשה דברים האדם ניכר בכיסו בכוסו בכעסו והקדימו כיסו ואחריו כעסו ואף גם זאת שרוב הכעס והקטטות הוא בענין הממון. ותלו אלו המדות בדעות ולא אמר באדם כמו בראשונות לפי שענין הכעס והריצוי הוא תלוי בדעת ולפי שכלו סבלנותו וכמ"ש הכתוב כעס בחיק כסילים ינוח, וביאר בתחלה שתי חלוקות בינוניות ואפשר כי שתיהם שוות בהשואה אחת, ומה שבחלוקה הראשונה אמר יצא שכרו בהפסדו ובחלוקה האחרת אמר יצא הפסדו בשכרו כוונתו אחת היא כלומר שיצא זה בזה ולא נשאר בידו לא הפסד ולא שכר אלא שפתח בשתי החלוקות למאי דסליק מניה והוא הריצוי, ולזה הוכרח לשנות לשונו ובחלוקה האחת אמר יצא שכרו וכו' ובשניה אמר יצא הפסדו וכו':
 
 
 ###### Midrash Shmuel on Avot 5:11:2
@@ -33948,7 +34084,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:11:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:11:2)
 
 
-**אמר עוד קשה לכעוס ונוח לרצות חסיד**השמיענו שלא נאמר דדווקא חסיד יקרא מי שמעולם לא כעס ולא הוצרך לתרופת הריצוי אבל הכועס אלא שמתרצה מיד צדיק יקרא לא חסיד, לכן אמר כי אף גם זה חסיד יקרא לפי שמי שלא יכעוס כלל נקרא מלאך שזה לא ימצא רק במלאכים וראיה לדבר כי מי לנו גדול ממשה ועם כל זה מצינו שכעס דכתיב ויקצוף משה על פקודי החיל וגו'. וכמו כן השמיענו שנוח לכעוס וקשה לרצות רשע שלא נאמר שמי שמעולם לא יתרצה זה יקרא רשע אמנם מי שכעס נתרצה אפי' שיהיה בקושי לא יקרא רשע ע"כ השמיענו כיון שמדת הפורענות מרובה על מדת הטוב רשע מתקרי:
+**אמר עוד קשה לכעוס ונוח לרצות חסיד** השמיענו שלא נאמר דדווקא חסיד יקרא מי שמעולם לא כעס ולא הוצרך לתרופת הריצוי אבל הכועס אלא שמתרצה מיד צדיק יקרא לא חסיד, לכן אמר כי אף גם זה חסיד יקרא לפי שמי שלא יכעוס כלל נקרא מלאך שזה לא ימצא רק במלאכים וראיה לדבר כי מי לנו גדול ממשה ועם כל זה מצינו שכעס דכתיב ויקצוף משה על פקודי החיל וגו'. וכמו כן השמיענו שנוח לכעוס וקשה לרצות רשע שלא נאמר שמי שמעולם לא יתרצה זה יקרא רשע אמנם מי שכעס נתרצה אפי' שיהיה בקושי לא יקרא רשע ע"כ השמיענו כיון שמדת הפורענות מרובה על מדת הטוב רשע מתקרי:
 
 
 ###### Midrash Shmuel on Avot 5:11:3
@@ -34031,7 +34167,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:12:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:12:1)
 
 
-**והר"י**לירמא ז"ל גריס הכי ממהר לשמוע וקשה לאבד חלק טוב, וגרסא זו מצאתי אותה בספר ישן. עוד כתב קשר המשניות שלפי שלמעלה אמר ארבע מדות בדעות פירוש בישוב השכל וטירופו לכן בא עתה לפרש לנו ארבע מדות ר"ל ארבע מדרגות בשכל החכמים עכ"ל:
+**והר"י** לירמא ז"ל גריס הכי ממהר לשמוע וקשה לאבד חלק טוב, וגרסא זו מצאתי אותה בספר ישן. עוד כתב קשר המשניות שלפי שלמעלה אמר ארבע מדות בדעות פירוש בישוב השכל וטירופו לכן בא עתה לפרש לנו ארבע מדות ר"ל ארבע מדרגות בשכל החכמים עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 5:12:2
@@ -34103,7 +34239,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:12:10](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:12:10)
 
 
-**ולהבין למה שינה הלשון מן המשנה שקדמה דכך היה לו לומר נוח לשמוע ונוח לאבד וכו'**כי בהכרח פירוש מלת נוח הוא לשון מהירות כמו נוח לכעוס ונוח לרצות וכו', ואפשר כי מלת נוח מורכבת משני פירושים לשון מהירות ולשון נחת רוח כמו כל שרוח הבריות נוחה הימנו וכו' ועל כן בענין הכעס והריצוי דשני הפירושים שייכי בהו כי כאשר האדם הוא ממהר לכעוס רוחו נוחה מאותו המהירות כי לבו חפץ בו וכן כאשר ממהר לרצות רוחו נוחה מאותו הריצוי על כן אפקיה למהירות בלשון נייחא דתרתי איתנהו ביה אמנם בענין הלימוד כי בחלוקה האחת דהיינו כשהוא ממהר לאבד לא שייך נחת רוח דאנן סהדי שאין דעתו נוחה מאותו האיבוד אלא שגברה עליו השכחה ולכן לא נקט לשון נוח רק לשון ממהר המורה על המהירות לבד:
+**ולהבין למה שינה הלשון מן המשנה שקדמה דכך היה לו לומר נוח לשמוע ונוח לאבד וכו'** כי בהכרח פירוש מלת נוח הוא לשון מהירות כמו נוח לכעוס ונוח לרצות וכו', ואפשר כי מלת נוח מורכבת משני פירושים לשון מהירות ולשון נחת רוח כמו כל שרוח הבריות נוחה הימנו וכו' ועל כן בענין הכעס והריצוי דשני הפירושים שייכי בהו כי כאשר האדם הוא ממהר לכעוס רוחו נוחה מאותו המהירות כי לבו חפץ בו וכן כאשר ממהר לרצות רוחו נוחה מאותו הריצוי על כן אפקיה למהירות בלשון נייחא דתרתי איתנהו ביה אמנם בענין הלימוד כי בחלוקה האחת דהיינו כשהוא ממהר לאבד לא שייך נחת רוח דאנן סהדי שאין דעתו נוחה מאותו האיבוד אלא שגברה עליו השכחה ולכן לא נקט לשון נוח רק לשון ממהר המורה על המהירות לבד:
 
 
 
@@ -34114,7 +34250,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:13:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:13:1)
 
 
-**ראוי**להבין למה לא סמך בכאן משנת ארבע מדות בהולכי בית המדרש וכן משנת ארבע מדות ביושבים לפני חכמים כי שתיהם מדברות בתלמידים ובענין הלימוד ולמה הפסיק בנתינת הצדקה ולא עוד אלא שהמשנה הזאת היה לו לסדרה אחר משנת האומר שלי שלי ושלך שלך שהן דומות בענין הכילות והנדיבות. ואפשר לומר עם מה שכתבתי בשם רבינו יונה שלמוד המשנה הקודמת הוא בענין פרנסת התלמידים שלעולם יקדמו הזכרן לשוכח אם אין להם כדי לפרנס שניהם יפרנסו את הזכרן ועם זה סמיכת המשנה מבואר הוא כי אחר שלמדנו סדר פרנסת התלמידים ואין לך צדקה גדולה מזו לכך סמך אליה המדות שבנתינת הצדקה:
+**ראוי** להבין למה לא סמך בכאן משנת ארבע מדות בהולכי בית המדרש וכן משנת ארבע מדות ביושבים לפני חכמים כי שתיהם מדברות בתלמידים ובענין הלימוד ולמה הפסיק בנתינת הצדקה ולא עוד אלא שהמשנה הזאת היה לו לסדרה אחר משנת האומר שלי שלי ושלך שלך שהן דומות בענין הכילות והנדיבות. ואפשר לומר עם מה שכתבתי בשם רבינו יונה שלמוד המשנה הקודמת הוא בענין פרנסת התלמידים שלעולם יקדמו הזכרן לשוכח אם אין להם כדי לפרנס שניהם יפרנסו את הזכרן ועם זה סמיכת המשנה מבואר הוא כי אחר שלמדנו סדר פרנסת התלמידים ואין לך צדקה גדולה מזו לכך סמך אליה המדות שבנתינת הצדקה:
 
 
 ###### Midrash Shmuel on Avot 5:13:2
@@ -34245,7 +34381,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:14:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:14:1)
 
 
-**רבים יחשבו כי מ"ש הולך ואינו עושה**הכוונה שאינו מקיים מה שלומד ועל זה הוקשה להם למה אמר שכר הליכה בידו כי רשע גמור הוא, ואיני יודע מי הכניסם בתגר זה שאם כן היתה הכוונה מלבד מה שהוקשה להם קשה אמאי תלה הדבר בהליכה לבית המדרש הכי הו"ל למימר ארבע מדות בלומדים לומד ואינו עושה שכר לימוד בידו עושה ואינו לומד שכר מעשה בידו, ע"כ נראה לפרש כמו שפי' רבינו עובדיה ז"ל כי כוונת ואינו עושה כלומר שאינו לומד ואינו מבין, ובזה תתיישב כל המשנה וכוונת הולך הוא בינוני כלומר בהתמדה גדולה הולך לבית המדרש ואינו עושה כלומר שאינו עושה פירות ואינו מצליח כלל לפי שאינו נותן לב לשמוע מה שאומרים שם רק בתוך התלמידים בבואם יבא ובצאתם יצא ולעומת שבא כן יצא בידים ריקניות לא ידבק מאומה ממה שלמדו בבית המדרש ואף שאינו עושה פרי כלל אינו נמנע מלכת אל בית המדרש בהתמדה זה שכר הליכה בידו. ומי שהוא עושה ואינו הולך כלומר שהוא חריף ומפולפל ובביתו יושב ולומד והוא עושה פרי ולכן אינו הולך זה שכר מעשה בידו לבד כלומר כי אף שטרח בביתו ועשה והצליח כאילו היה הולד לביהמ"ד לא מפני זה נרבה לו שכרו כאלו הלך רק שכר מעשה בידו בלבד, ומי שהולך ועושה חסיד כלומר שעם היות שהוא יושב בביתו ואילו ישב בביתו הוא עושה ומצליח ועם כל זה הוא הולך לביהמ"ד זה הוא חסיד כי עשה לפנים מן השורה שמשפיל עצמו ומראה כאלו הוא צריך אליהם זה הוא ממדת חסידות וע"כ קראו חסיד. לא הולך ולא עושה ומה שלא עשה הוא מפני שלא הלך שאילו הלך היה עושה זה הוא רשע:
+**רבים יחשבו כי מ"ש הולך ואינו עושה** הכוונה שאינו מקיים מה שלומד ועל זה הוקשה להם למה אמר שכר הליכה בידו כי רשע גמור הוא, ואיני יודע מי הכניסם בתגר זה שאם כן היתה הכוונה מלבד מה שהוקשה להם קשה אמאי תלה הדבר בהליכה לבית המדרש הכי הו"ל למימר ארבע מדות בלומדים לומד ואינו עושה שכר לימוד בידו עושה ואינו לומד שכר מעשה בידו, ע"כ נראה לפרש כמו שפי' רבינו עובדיה ז"ל כי כוונת ואינו עושה כלומר שאינו לומד ואינו מבין, ובזה תתיישב כל המשנה וכוונת הולך הוא בינוני כלומר בהתמדה גדולה הולך לבית המדרש ואינו עושה כלומר שאינו עושה פירות ואינו מצליח כלל לפי שאינו נותן לב לשמוע מה שאומרים שם רק בתוך התלמידים בבואם יבא ובצאתם יצא ולעומת שבא כן יצא בידים ריקניות לא ידבק מאומה ממה שלמדו בבית המדרש ואף שאינו עושה פרי כלל אינו נמנע מלכת אל בית המדרש בהתמדה זה שכר הליכה בידו. ומי שהוא עושה ואינו הולך כלומר שהוא חריף ומפולפל ובביתו יושב ולומד והוא עושה פרי ולכן אינו הולך זה שכר מעשה בידו לבד כלומר כי אף שטרח בביתו ועשה והצליח כאילו היה הולד לביהמ"ד לא מפני זה נרבה לו שכרו כאלו הלך רק שכר מעשה בידו בלבד, ומי שהולך ועושה חסיד כלומר שעם היות שהוא יושב בביתו ואילו ישב בביתו הוא עושה ומצליח ועם כל זה הוא הולך לביהמ"ד זה הוא חסיד כי עשה לפנים מן השורה שמשפיל עצמו ומראה כאלו הוא צריך אליהם זה הוא ממדת חסידות וע"כ קראו חסיד. לא הולך ולא עושה ומה שלא עשה הוא מפני שלא הלך שאילו הלך היה עושה זה הוא רשע:
 
 
 ###### Midrash Shmuel on Avot 5:14:2
@@ -34312,7 +34448,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:15:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:15:1)
 
 
-**מה**שאמר ביושבים לפני חכמים ולא אמר בתלמידים מילתא אגב אורחיה קמ"ל כי עיקר הלימוד לא יעלה ביד התלמידים רק כאשר יהיו קבועים יושבים לפני חכמים יומם ולילה לא ישבותו:
+**מה** שאמר ביושבים לפני חכמים ולא אמר בתלמידים מילתא אגב אורחיה קמ"ל כי עיקר הלימוד לא יעלה ביד התלמידים רק כאשר יהיו קבועים יושבים לפני חכמים יומם ולילה לא ישבותו:
 
 
 ###### Midrash Shmuel on Avot 5:15:2
@@ -34371,7 +34507,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:16:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:16:1)
 
 
-**הנה**האהבה והמחלוקת הם הפכיים זה לזה כי האהבה תסתבב מן השלום והמחלוקת תסתבב מהשנאה. והודיענו כי כל הדברים הולכים אחר יסודם אם היסוד הוא לשם שמים אפי' המחלוקת שטבעו גורם ביטול סופה להתקיים והאהבה שטבעה גורמת קיום אם יסודה אינה לשם שמים כי היא האהבה תלויה בדבר סופה בטלה. והשמיענו כי צריך האדם שיאהב לשם יתברך אהבה שאינה תלויה בדבר כמו שאמר הכתוב ואהבת את ה' אלהיך בכל לבבך ובכל נפשך ובכל מאודך אפי' נוטל את נפשך אפי' נוטל את ממונך ואהבה זו אינה בטלה לעולם, אבל אם האדם אוהב לשם יתברך על אשר הצליח את דרכיו זאת האהבה היא תלייה בדבר וממנה נסתבבה האהבה ואז השי"ת מבטל את הדבר בראותו שאין האהבה רק בסבת הדבר ומביטול הדבר נסתבב אחר כך ביטול האהבה. ושאינה תלויה בדבר זו אינה בטלה לעולם ואפי' נוטל את נפשו יהיה אוהב נאמן. ולפי שראינו כי כלל זה לפעמים לא יצדק על כן ביאר דבריו ואמר איזו היא אהבה שהיא תלויה בדבר זו אהבת אמנון ותמר שלא היתה שום פנייה טובה מעורבת רק אהבת המשגל לבד ועל כן כאשר נתבטל הדבר תיכף ומיד וישנאה ויגרש אותה מעל פניו ותצא, וכן ג"כ באהבת האדם עם השי"ת אם אין באותה האהבה שום מחשבה טובה מעורבת בה רק תלויה בדבר לבד כאהבת אמנון ותמר בוודאי שבהכרח הגמור יתבטל הדבר והאהבה ואם נראה שיש שאהבתו תלויה בדבר ועשה והצליח אפשר כי נטה קצת אל איזו פניה טובה. וביאר ג"כ החלוקה השנית ואמר ושאינה תלויה בדבר זו אהבת דוד ויהונתן כלומר אם הוא כלל צודק בעצם כי אהבה שאינה תלויה בדבר אינה בטלה לעולם היינו כאשר תהיה כאהבת דוד ויהונתן כי כפי הטבע היה ראוי שישנאהו כמאמר שאול אביו כי כל הימים אשר בן ישי חי על האדמה לא תכון אתה ומלכותך ואעפ"כ היתה נפשו קשורה בנפשו ואהבת עולם אהבו:
+**הנה** האהבה והמחלוקת הם הפכיים זה לזה כי האהבה תסתבב מן השלום והמחלוקת תסתבב מהשנאה. והודיענו כי כל הדברים הולכים אחר יסודם אם היסוד הוא לשם שמים אפי' המחלוקת שטבעו גורם ביטול סופה להתקיים והאהבה שטבעה גורמת קיום אם יסודה אינה לשם שמים כי היא האהבה תלויה בדבר סופה בטלה. והשמיענו כי צריך האדם שיאהב לשם יתברך אהבה שאינה תלויה בדבר כמו שאמר הכתוב ואהבת את ה' אלהיך בכל לבבך ובכל נפשך ובכל מאודך אפי' נוטל את נפשך אפי' נוטל את ממונך ואהבה זו אינה בטלה לעולם, אבל אם האדם אוהב לשם יתברך על אשר הצליח את דרכיו זאת האהבה היא תלייה בדבר וממנה נסתבבה האהבה ואז השי"ת מבטל את הדבר בראותו שאין האהבה רק בסבת הדבר ומביטול הדבר נסתבב אחר כך ביטול האהבה. ושאינה תלויה בדבר זו אינה בטלה לעולם ואפי' נוטל את נפשו יהיה אוהב נאמן. ולפי שראינו כי כלל זה לפעמים לא יצדק על כן ביאר דבריו ואמר איזו היא אהבה שהיא תלויה בדבר זו אהבת אמנון ותמר שלא היתה שום פנייה טובה מעורבת רק אהבת המשגל לבד ועל כן כאשר נתבטל הדבר תיכף ומיד וישנאה ויגרש אותה מעל פניו ותצא, וכן ג"כ באהבת האדם עם השי"ת אם אין באותה האהבה שום מחשבה טובה מעורבת בה רק תלויה בדבר לבד כאהבת אמנון ותמר בוודאי שבהכרח הגמור יתבטל הדבר והאהבה ואם נראה שיש שאהבתו תלויה בדבר ועשה והצליח אפשר כי נטה קצת אל איזו פניה טובה. וביאר ג"כ החלוקה השנית ואמר ושאינה תלויה בדבר זו אהבת דוד ויהונתן כלומר אם הוא כלל צודק בעצם כי אהבה שאינה תלויה בדבר אינה בטלה לעולם היינו כאשר תהיה כאהבת דוד ויהונתן כי כפי הטבע היה ראוי שישנאהו כמאמר שאול אביו כי כל הימים אשר בן ישי חי על האדמה לא תכון אתה ומלכותך ואעפ"כ היתה נפשו קשורה בנפשו ואהבת עולם אהבו:
 
 
 ###### Midrash Shmuel on Avot 5:16:2
@@ -34398,7 +34534,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:17:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:17:1)
 
 
-ואחר כך ביאר ענין המחלוקת ואמר **כל מחלוקת שהיא לשם שמים סופה להתקיים,**והנה המפרשים הוקשה להם שראוי לעיין כי מאחר שכל בעלי מחלוקת אפי' שיהיה לשם שמים מאמריהם סותרים זה לזה ויחלוקו בין האמת והקשר הנה יתחייב שאם אחד מהם דעתו אמת הדעת האחר יהיה כוזב ואיך יאמר ששום מחלוקת יתקיים שהרי לא יתקיים כי אם אחד משתי הדעות. ועוד מה הפרש א"כ יש בין מחלוקת הלל ושמאי למחלוקת קרח ועדתו אחרי שהכת האחת בשתי המחלוקת כוזבת תמיד. ואצלי ביאור הדברים הוא כי ידוע כי מחלוקת הלל ושמאי היתה לשם שמים להוציא הדין לאמתו ולכן לענין קיבול שכרן בעוה"ב שתי הכתות שוות ואף אם לא צדקו בית שמאי בדבריהם ואין הלכה כמותם עם כל זה על היות מחלקותם לשם שמים דבריהם חיים וקיימים לקבל שכר עליהם. וזהו אומרו סופה להתקיים. ושאינה לשם שמים כמחלוקת קרח ועדתו אין סופה להתקיים רק ירדו חיים שאולה:
+ואחר כך ביאר ענין המחלוקת ואמר **כל מחלוקת שהיא לשם שמים סופה להתקיים,** והנה המפרשים הוקשה להם שראוי לעיין כי מאחר שכל בעלי מחלוקת אפי' שיהיה לשם שמים מאמריהם סותרים זה לזה ויחלוקו בין האמת והקשר הנה יתחייב שאם אחד מהם דעתו אמת הדעת האחר יהיה כוזב ואיך יאמר ששום מחלוקת יתקיים שהרי לא יתקיים כי אם אחד משתי הדעות. ועוד מה הפרש א"כ יש בין מחלוקת הלל ושמאי למחלוקת קרח ועדתו אחרי שהכת האחת בשתי המחלוקת כוזבת תמיד. ואצלי ביאור הדברים הוא כי ידוע כי מחלוקת הלל ושמאי היתה לשם שמים להוציא הדין לאמתו ולכן לענין קיבול שכרן בעוה"ב שתי הכתות שוות ואף אם לא צדקו בית שמאי בדבריהם ואין הלכה כמותם עם כל זה על היות מחלקותם לשם שמים דבריהם חיים וקיימים לקבל שכר עליהם. וזהו אומרו סופה להתקיים. ושאינה לשם שמים כמחלוקת קרח ועדתו אין סופה להתקיים רק ירדו חיים שאולה:
 
 
 ###### Midrash Shmuel on Avot 5:17:2
@@ -34446,7 +34582,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:17:7](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:17:7)
 
 
-**כל מחלוקת שהיא לשם שמים וכו' ומחלוקת שאינה לש"ש זו מחלוקת קרח ועדתו עם משה**שלא היתה כוונתם רק לנצחון ולעקור השורש וז"ש רב לכם כי כל העדה כלם קדושים ויחול עליהם השפע ומדוע אתם פרטיים תתנשאו ותאמרו שהשפע יבא עליכם יותר מזאת האומה ולזאת בסוף לא נתקיימה מחשבתם ומדד להם הש"י מדה כנגד מדה וחל עליהם עונש פרטי ויאבדו מתוך הקהל ולא עוד אלא שמתו מיתה משונה כמו שאמר הכתוב אם כמות כל האדם וכו' עכ"ל:
+**כל מחלוקת שהיא לשם שמים וכו' ומחלוקת שאינה לש"ש זו מחלוקת קרח ועדתו עם משה** שלא היתה כוונתם רק לנצחון ולעקור השורש וז"ש רב לכם כי כל העדה כלם קדושים ויחול עליהם השפע ומדוע אתם פרטיים תתנשאו ותאמרו שהשפע יבא עליכם יותר מזאת האומה ולזאת בסוף לא נתקיימה מחשבתם ומדד להם הש"י מדה כנגד מדה וחל עליהם עונש פרטי ויאבדו מתוך הקהל ולא עוד אלא שמתו מיתה משונה כמו שאמר הכתוב אם כמות כל האדם וכו' עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 5:17:8
@@ -34505,7 +34641,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:18:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:18:1)
 
 
-**ראוי לשאול שלא ימנע מחלוקה אם מ"ש משה זכה וכו' ירבעם חטא וכו' הוא ראיה למ"ש כל המזכה וכו' כל המחטיא וכו'**קשה א"כ למה שינה בלשונו כי במה שאמר בראיה זכות הרבים תלוי בו כן היה ראוי שיאמר למעלה כל המזכה את הרבים זכות הרבים תלוי בו, וכן במה שאמר כל המחטיא את הרבים היה ראוי שיאמר חטא הרבים תלוי בו ולמה שינה, ואם אינו ראיה אלא הוא ענין בפני עצמו ראוי לשאול מה שאמר כל המזכה וכו' כל המחטיא וכו' מנא ליה לתנא האי:
+**ראוי לשאול שלא ימנע מחלוקה אם מ"ש משה זכה וכו' ירבעם חטא וכו' הוא ראיה למ"ש כל המזכה וכו' כל המחטיא וכו'** קשה א"כ למה שינה בלשונו כי במה שאמר בראיה זכות הרבים תלוי בו כן היה ראוי שיאמר למעלה כל המזכה את הרבים זכות הרבים תלוי בו, וכן במה שאמר כל המחטיא את הרבים היה ראוי שיאמר חטא הרבים תלוי בו ולמה שינה, ואם אינו ראיה אלא הוא ענין בפני עצמו ראוי לשאול מה שאמר כל המזכה וכו' כל המחטיא וכו' מנא ליה לתנא האי:
 
 
 ###### Midrash Shmuel on Avot 5:18:2
@@ -34569,7 +34705,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:18:9](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:18:9)
 
 
-**משה זכה וזיכה את הרבים זכות הרבים תלוי בו שנאמר צדקת ה' עשה ומשפטיו עם ישראל**אפשר דכינוי משפטיו דקאמר שב למשה כאלו אמר ומשפטיו של משה עם ישראל וכיון שתלה בו ובכינוייו המשפטים אשר ישראל מקיימים נראה שזכות הרבים תלוי בו על דרך זכרו תורת משה עבדי:
+**משה זכה וזיכה את הרבים זכות הרבים תלוי בו שנאמר צדקת ה' עשה ומשפטיו עם ישראל** אפשר דכינוי משפטיו דקאמר שב למשה כאלו אמר ומשפטיו של משה עם ישראל וכיון שתלה בו ובכינוייו המשפטים אשר ישראל מקיימים נראה שזכות הרבים תלוי בו על דרך זכרו תורת משה עבדי:
 
 
 ###### Midrash Shmuel on Avot 5:18:10
@@ -34577,7 +34713,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:18:10](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:18:10)
 
 
-**ירבעם חטא והחטיא את הרבים חטא הרבים תלוי בו שנאמר על חטאות ירבעם אשר חטא ואשר החטיא את ישראל**מדנקט שנענש אותו העונש על שתים אלה על החטאת אשר חטא ועל אשר החטיא נראה שחטא הרבים תלוי בו וע"כ נענש על שתיהן כאחת:
+**ירבעם חטא והחטיא את הרבים חטא הרבים תלוי בו שנאמר על חטאות ירבעם אשר חטא ואשר החטיא את ישראל** מדנקט שנענש אותו העונש על שתים אלה על החטאת אשר חטא ועל אשר החטיא נראה שחטא הרבים תלוי בו וע"כ נענש על שתיהן כאחת:
 
 
 ###### Midrash Shmuel on Avot 5:18:11
@@ -34612,7 +34748,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:19:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:19:1)
 
 
-**ראוי להבין אמאי תני והדר מפרש הכי הול"ל כל מי שיש בו שלשה דברים הללו עין טובה וכו'**עוד מניינא למה לי, עוד להבין אמאי נקט התנא דבריו בלשון שאלה. ותו דקאמר מה בין תלמידיו של אברהם אבינו לתלמידיו של בלעם הרשע ואין מקום לשאלה זו כי הדברים פשוטים אלה לחיי עולם ואלה לחרפות ולדראון עולם ומהו ענין שאלתו. עוד התירוץ שאמר תלמידיו של אברהם אבינו אוכלין בעולם הזה נראה בלתי צודק כי רוב הפעמים תלמידי אברהם אבינו חייהם אינם חיים מרוב צערן כי הם מעונים ומדוכים ביסורין קשים מר ממות. עוד לידע איך הביא ראיה מפסוק להנחיל אוהבי וגו' לעולם הזה ולעולם הבא ואם נאמר כי להנחיל אוהבי יש הוא על העוה"ב כאמרם ז"ל כמנין י"ש עולמות ומה שאמר ואוצרותיהם אמלא הוא על העוה"ז קשה אמאי הפך הסדר והקדים העוה"ב לעוה"ז. עוד אומרו יורשין גיהנם ויורדין לבאר שחת נראה כפול ענין במלות שונות ולמה נכפל. ואפשר לומר דמאי דנקט מנינא הוא כי לכאורה נראה כי הג' הם שני דברים לבד כי רוח נמוכה ונפש שפלה כל אחד משמעותם ענין הענוה לכן הוצרך להשמיענו מנינא שהם שלשה ולא שנים. ומה שהקדים ואמר ושלשה דברים אחרים מתלמידיו של בלעם הרשע השמיענו כי אף אם האדם יהיה משולל מהדברים שהם בתלמידיו של אברהם אבינו לא מפני זה יקרא מתלמידיו של בלעם הרשע ולכן לא אמר וכל מי שאין בו שלשה דברים הללו מתלמידיו של בלעם הרשע להודיע כי דווקא מי שנטה עצמו אל צד אחר מן הקצה אל הקצה לקנות ג' דברים אחרים בתכלית הרע והפחיתות אז הוא נקרא מתלמידיו של בלעם הרשע. נמצא לפי זה ששלש חלוקות בדבר מי שיש בו ג' דברים הללו עין טובה וכו' הוא מתלמידיו של אברהם אבינו ואם הוא משולל מהם לא יקרא תלמיד לאברהם וגם לא מתלמידי בלעם כי הוא איש בינוני אמנם כאשר קנה בנפשו קנין של ג' דברים אחרים אז הוא מתלמידיו של בלעם. וביאר הדברים עין טובה הכוונה כי תשבע עינו במה שחננו ה' אם מעט ואם הרבה ישמח בחלקו כאברהם אבינו שהיתה עינו טובה עד שכאשר נלחם עם המלכים ויחלק עליהם לילה ויכם וירדפם עד חובה מן הדין כל השלל והרכוש היה שלו ומלך סדום בעצמו אמר תן לי הנפש והרכוש קח לך והוא השיב אם מחוט ועד שרוך נעל ואם אקח מכל אשר לך ולא תאמר אני העשרתי את אברם והנה אין לך עין טובה גדול מזה עושה לפנים משורת הדין. וכן היה לו רוח נמוכה ומשפיל את עצמו שכן כתיב ואנכי עפר ואפר. ואמרו ונפש שפלה הכוונה על הנפש המתאוה כי מטבעה כל היום להתאוות תאות המשגל ונפשו המתאוה של אברהם אבינו הוא השפילה עד שאפי' ביפיה של שרה אשתו לא הסתכל מעולם עד שירד למצרים כמו שאז"ל בפסוק הנה נא ידעתי כי אשה יפת מראה את ומי שיהיו לו אלו הג' מדות כמו שהיו באברהם הלא הוא מתלמידיו ודאי. ומי שיש בידו ג' דברים אחרים בקצה הפחיתות הפכיים לאלו עין רעה כבלעם שלא תשבע עינו כמ"ש הכתוב אם יתן לי בלק מלא ביתו כסף וזהב וכן כאשר הפיל כ"ד אלף מישראל בעצתו הלך למדין ליטול שכרו ושם נהרג וכל זה יורה על גודל עינו הרעה. ורוח גבוהה כד"א כי מאן ה' לתתי להלוך עמכם וכן נאם שומע אמרי אל וגו'. ונפשו המתאוה תאות המשגל היתה נפש רחבה והנה היו בו אלו הג' מדות בתכלית הרשעות ומי שקנס מדות כאלו לעצמו הוא מתלמידיו של בלעם הרשע. אמנם מי שיהיה בינוני בענינים אלו ואם באולי יארע לו כמו שאירע לאברהם עם מלך סדום ויקח חלקו מהממון לא מפני זה יקרא רע עין גם לא יקרא מתלמידיו של בלעם הרשע ולכוונה זאת דקדק התנא בלשונו שאמר וכל מי שיש בו ג' דברים אחרים לרמוז אל מה שאמרנו. עתה שאל כדרך מקשה ומתרץ מה בין תלמידיו וכו' לא מפני שנעלם ממנו שיש הפרש ביניהם כי מי לא ידע בכל אלה אמנם על דבר אשר נתחדש לו עתה כי שלש חלוקות בדבר שתי קצוות ואמצעי אחד על כן שאל דבשלמא אם היינו אומרים ששתי חלוקות בדבר ההפרש שביניהם היה פשוט שכר זה ועונש האחר אמנם עתה שהם שלש חלוקות שאל מה הוא ההפרש שבין תלמידיו של אברהם לתלמידיו של בלעם כי צריך שיהיה הפרש גדול ביניהם כדי שתשאר חלוקה ממוצעת לפי שלא יהיה לא מתלמידיו של זה ולא מתלמידיו של זה. והשיב שהפרש גדול ביניהם כי מי שהוא מתלמידיו של אברהם אבינו שכרו כל כך גדול שזוכה לשתי שולחנות בעוה"ז ובעוה"ב ותלמידי בלעם הרשע עונשן גדול ויורשין תרתי גיהנם ועתה בזה   נתברר תשובה גם לחלוקה האמצעית כי שכרה ג"כ יהיה ממוצע כפי מעשיו או יזכה בעוה"ז ולא בעוה"ב או בעוה"ב ולא בעוה"ז הכל בשיקול הדעת של אל דעות. ומה שאמר שמי שהוא מתלמידיו של אברהם אבינו אוכלים בעולם הזה ואנו רואים בהפך כי אשכלות מרורות למו אפשר לומר שהשלשה דברים אשר הם בתלמידיו של אברהם אבינו הם תכלית החסידות לפנים משורת הדין כמו שאמר ולכן אותם הצדיקים שאינם אוכלים בעולם הזה אפשר שעדיין לא קנו לעצמם השלשה דברים כאשר היו באברהם ולכן לא זכו לאכול גם העולם הזה ומזומן להם שכרם לעולם הבא:
+**ראוי להבין אמאי תני והדר מפרש הכי הול"ל כל מי שיש בו שלשה דברים הללו עין טובה וכו'** עוד מניינא למה לי, עוד להבין אמאי נקט התנא דבריו בלשון שאלה. ותו דקאמר מה בין תלמידיו של אברהם אבינו לתלמידיו של בלעם הרשע ואין מקום לשאלה זו כי הדברים פשוטים אלה לחיי עולם ואלה לחרפות ולדראון עולם ומהו ענין שאלתו. עוד התירוץ שאמר תלמידיו של אברהם אבינו אוכלין בעולם הזה נראה בלתי צודק כי רוב הפעמים תלמידי אברהם אבינו חייהם אינם חיים מרוב צערן כי הם מעונים ומדוכים ביסורין קשים מר ממות. עוד לידע איך הביא ראיה מפסוק להנחיל אוהבי וגו' לעולם הזה ולעולם הבא ואם נאמר כי להנחיל אוהבי יש הוא על העוה"ב כאמרם ז"ל כמנין י"ש עולמות ומה שאמר ואוצרותיהם אמלא הוא על העוה"ז קשה אמאי הפך הסדר והקדים העוה"ב לעוה"ז. עוד אומרו יורשין גיהנם ויורדין לבאר שחת נראה כפול ענין במלות שונות ולמה נכפל. ואפשר לומר דמאי דנקט מנינא הוא כי לכאורה נראה כי הג' הם שני דברים לבד כי רוח נמוכה ונפש שפלה כל אחד משמעותם ענין הענוה לכן הוצרך להשמיענו מנינא שהם שלשה ולא שנים. ומה שהקדים ואמר ושלשה דברים אחרים מתלמידיו של בלעם הרשע השמיענו כי אף אם האדם יהיה משולל מהדברים שהם בתלמידיו של אברהם אבינו לא מפני זה יקרא מתלמידיו של בלעם הרשע ולכן לא אמר וכל מי שאין בו שלשה דברים הללו מתלמידיו של בלעם הרשע להודיע כי דווקא מי שנטה עצמו אל צד אחר מן הקצה אל הקצה לקנות ג' דברים אחרים בתכלית הרע והפחיתות אז הוא נקרא מתלמידיו של בלעם הרשע. נמצא לפי זה ששלש חלוקות בדבר מי שיש בו ג' דברים הללו עין טובה וכו' הוא מתלמידיו של אברהם אבינו ואם הוא משולל מהם לא יקרא תלמיד לאברהם וגם לא מתלמידי בלעם כי הוא איש בינוני אמנם כאשר קנה בנפשו קנין של ג' דברים אחרים אז הוא מתלמידיו של בלעם. וביאר הדברים עין טובה הכוונה כי תשבע עינו במה שחננו ה' אם מעט ואם הרבה ישמח בחלקו כאברהם אבינו שהיתה עינו טובה עד שכאשר נלחם עם המלכים ויחלק עליהם לילה ויכם וירדפם עד חובה מן הדין כל השלל והרכוש היה שלו ומלך סדום בעצמו אמר תן לי הנפש והרכוש קח לך והוא השיב אם מחוט ועד שרוך נעל ואם אקח מכל אשר לך ולא תאמר אני העשרתי את אברם והנה אין לך עין טובה גדול מזה עושה לפנים משורת הדין. וכן היה לו רוח נמוכה ומשפיל את עצמו שכן כתיב ואנכי עפר ואפר. ואמרו ונפש שפלה הכוונה על הנפש המתאוה כי מטבעה כל היום להתאוות תאות המשגל ונפשו המתאוה של אברהם אבינו הוא השפילה עד שאפי' ביפיה של שרה אשתו לא הסתכל מעולם עד שירד למצרים כמו שאז"ל בפסוק הנה נא ידעתי כי אשה יפת מראה את ומי שיהיו לו אלו הג' מדות כמו שהיו באברהם הלא הוא מתלמידיו ודאי. ומי שיש בידו ג' דברים אחרים בקצה הפחיתות הפכיים לאלו עין רעה כבלעם שלא תשבע עינו כמ"ש הכתוב אם יתן לי בלק מלא ביתו כסף וזהב וכן כאשר הפיל כ"ד אלף מישראל בעצתו הלך למדין ליטול שכרו ושם נהרג וכל זה יורה על גודל עינו הרעה. ורוח גבוהה כד"א כי מאן ה' לתתי להלוך עמכם וכן נאם שומע אמרי אל וגו'. ונפשו המתאוה תאות המשגל היתה נפש רחבה והנה היו בו אלו הג' מדות בתכלית הרשעות ומי שקנס מדות כאלו לעצמו הוא מתלמידיו של בלעם הרשע. אמנם מי שיהיה בינוני בענינים אלו ואם באולי יארע לו כמו שאירע לאברהם עם מלך סדום ויקח חלקו מהממון לא מפני זה יקרא רע עין גם לא יקרא מתלמידיו של בלעם הרשע ולכוונה זאת דקדק התנא בלשונו שאמר וכל מי שיש בו ג' דברים אחרים לרמוז אל מה שאמרנו. עתה שאל כדרך מקשה ומתרץ מה בין תלמידיו וכו' לא מפני שנעלם ממנו שיש הפרש ביניהם כי מי לא ידע בכל אלה אמנם על דבר אשר נתחדש לו עתה כי שלש חלוקות בדבר שתי קצוות ואמצעי אחד על כן שאל דבשלמא אם היינו אומרים ששתי חלוקות בדבר ההפרש שביניהם היה פשוט שכר זה ועונש האחר אמנם עתה שהם שלש חלוקות שאל מה הוא ההפרש שבין תלמידיו של אברהם לתלמידיו של בלעם כי צריך שיהיה הפרש גדול ביניהם כדי שתשאר חלוקה ממוצעת לפי שלא יהיה לא מתלמידיו של זה ולא מתלמידיו של זה. והשיב שהפרש גדול ביניהם כי מי שהוא מתלמידיו של אברהם אבינו שכרו כל כך גדול שזוכה לשתי שולחנות בעוה"ז ובעוה"ב ותלמידי בלעם הרשע עונשן גדול ויורשין תרתי גיהנם ועתה בזה   נתברר תשובה גם לחלוקה האמצעית כי שכרה ג"כ יהיה ממוצע כפי מעשיו או יזכה בעוה"ז ולא בעוה"ב או בעוה"ב ולא בעוה"ז הכל בשיקול הדעת של אל דעות. ומה שאמר שמי שהוא מתלמידיו של אברהם אבינו אוכלים בעולם הזה ואנו רואים בהפך כי אשכלות מרורות למו אפשר לומר שהשלשה דברים אשר הם בתלמידיו של אברהם אבינו הם תכלית החסידות לפנים משורת הדין כמו שאמר ולכן אותם הצדיקים שאינם אוכלים בעולם הזה אפשר שעדיין לא קנו לעצמם השלשה דברים כאשר היו באברהם ולכן לא זכו לאכול גם העולם הזה ומזומן להם שכרם לעולם הבא:
 
 
 ###### Midrash Shmuel on Avot 5:19:2
@@ -34711,7 +34847,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:20:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:20:1)
 
 
-**ובהיות**כי היצר הרע מיום צאת האדם מרחם אמו הוא הרועה אותו עד שהוא בן י"ג שנה ויום אחד ועל כן טבעו של אדם נטוי אחריו וכל אבריו משועבדים אליו על כן אמר הוי עז כנמר כלומר תעיז פניך כנמר כנגד יצרך הרע וכפור בטובתו לא תאבה לו ולא תשמע אליו כי שבע תועבות בלבו ואמר וקל כנשר כלומר קום ברח לך מן היצר הרע בקלות גדול כנשר יעוף השמים ואמר ורץ כצבי כלו' ברח דודי ודמה לך לצבי וכמו שהצבי כאשר הוא רץ ובורח מן הציידים לעולם מחזיר פניו לאחוריו לראות אם עדיין הציידים רצים אחריו כן אתה בני אף אם הקלת עצמך כנשר לברוח אפי' הכי אשרי אדם מפחד תמיד ולעולם תחזור פניך לאחריך כצבי לראות אם הוא רודף אחריך לצוד ציד להביא והנצל כצבי מיד ואם לפעמים ישיגך ויפגע בך מנוול זה התגבר עליו כאריה טורף ושואג וז"ש וגבור כארי. ואמר לעשות רצון אביך שבשמים ולא אמר ועשה רצון אביך שבשמים להודיענו כי כל אלו ההכנות אשר יכין האדם הלואי יועילו לו לשיהיה מוכן לעשות רצון אביו שבשמים כי העשיה עצמה בודאי שאי אפשר לו לעשותה אם לא שהקב"ה יעשה אותה ויגמור בעדו וכמו שאמר הכתוב גול על ה' דרכך כלומר גלגל גלגול כל דרכך על ה' והמעשה הוא ית' יעשה אותו וז"ש ובטח עליו והוא יעשה ויגמור בעדך:
+**ובהיות** כי היצר הרע מיום צאת האדם מרחם אמו הוא הרועה אותו עד שהוא בן י"ג שנה ויום אחד ועל כן טבעו של אדם נטוי אחריו וכל אבריו משועבדים אליו על כן אמר הוי עז כנמר כלומר תעיז פניך כנמר כנגד יצרך הרע וכפור בטובתו לא תאבה לו ולא תשמע אליו כי שבע תועבות בלבו ואמר וקל כנשר כלומר קום ברח לך מן היצר הרע בקלות גדול כנשר יעוף השמים ואמר ורץ כצבי כלו' ברח דודי ודמה לך לצבי וכמו שהצבי כאשר הוא רץ ובורח מן הציידים לעולם מחזיר פניו לאחוריו לראות אם עדיין הציידים רצים אחריו כן אתה בני אף אם הקלת עצמך כנשר לברוח אפי' הכי אשרי אדם מפחד תמיד ולעולם תחזור פניך לאחריך כצבי לראות אם הוא רודף אחריך לצוד ציד להביא והנצל כצבי מיד ואם לפעמים ישיגך ויפגע בך מנוול זה התגבר עליו כאריה טורף ושואג וז"ש וגבור כארי. ואמר לעשות רצון אביך שבשמים ולא אמר ועשה רצון אביך שבשמים להודיענו כי כל אלו ההכנות אשר יכין האדם הלואי יועילו לו לשיהיה מוכן לעשות רצון אביו שבשמים כי העשיה עצמה בודאי שאי אפשר לו לעשותה אם לא שהקב"ה יעשה אותה ויגמור בעדו וכמו שאמר הכתוב גול על ה' דרכך כלומר גלגל גלגול כל דרכך על ה' והמעשה הוא ית' יעשה אותו וז"ש ובטח עליו והוא יעשה ויגמור בעדך:
 
 
 ###### Midrash Shmuel on Avot 5:20:2
@@ -34719,7 +34855,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:20:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:20:2)
 
 
-**אמר עוד עז פנים לגיהנם וכו'**לפי שראה שכל אלו הד' דברים הם מדות מגונות ופחותות כי העזות אין לך מדה מגונה הימנה והראיה שהיא מצויה במי שהוא ממזר וכן בנמר שהוא ממזר שאמו לביאה ואביו חזיר היער ולכן הוא עז וכן הקלות והמרוצה לא תמצא כי אם בקלי המוח וגבורת הארי היות טורף ושואג יורה אכזריות גדול והפחותה שבכולם היא העזות וכנגדה הבושה בענין השלמות על כן אמר אף שאמרתי לך שתהיה עז כנמר הזהר שלא תרגיל עצמך במדת העזות אף לדברים אחרים שהרי עז פנים לגיהנם ובושת פנים לג"ע ולפי שאפשר דנפיק מנייהו חורבה שיהיו מוטבעים בך אפי' לדבר הרשות שאינו רצון אביך על כן התפלל לאל יתברך שלא נצטרך לאלו המדות כדי להכניע את היצר הרע וזה שאמר יהי רצון שתבנה עירך במהרה בימינו ואז לא נצטרך אל מדת העזות להכניע את היצר הרע כי אז מאליו יתבטל היצר כמו שאמר הכתוב והסירותי את לב האבן מבשרכם ונתתי לכם לב בשר ואמר ותן חלקנו בתורתך כלומר כי התורה תבלין להכנעת היצר הרע כמו שארז"ל משכהו לבית המדרש אם אבן הוא נמוח וכו' ובזה לא נצטרך לקנות המדות הנזכרות להכניע היצר הרע כי מאליו יכנע לבבו הערל:
+**אמר עוד עז פנים לגיהנם וכו'** לפי שראה שכל אלו הד' דברים הם מדות מגונות ופחותות כי העזות אין לך מדה מגונה הימנה והראיה שהיא מצויה במי שהוא ממזר וכן בנמר שהוא ממזר שאמו לביאה ואביו חזיר היער ולכן הוא עז וכן הקלות והמרוצה לא תמצא כי אם בקלי המוח וגבורת הארי היות טורף ושואג יורה אכזריות גדול והפחותה שבכולם היא העזות וכנגדה הבושה בענין השלמות על כן אמר אף שאמרתי לך שתהיה עז כנמר הזהר שלא תרגיל עצמך במדת העזות אף לדברים אחרים שהרי עז פנים לגיהנם ובושת פנים לג"ע ולפי שאפשר דנפיק מנייהו חורבה שיהיו מוטבעים בך אפי' לדבר הרשות שאינו רצון אביך על כן התפלל לאל יתברך שלא נצטרך לאלו המדות כדי להכניע את היצר הרע וזה שאמר יהי רצון שתבנה עירך במהרה בימינו ואז לא נצטרך אל מדת העזות להכניע את היצר הרע כי אז מאליו יתבטל היצר כמו שאמר הכתוב והסירותי את לב האבן מבשרכם ונתתי לכם לב בשר ואמר ותן חלקנו בתורתך כלומר כי התורה תבלין להכנעת היצר הרע כמו שארז"ל משכהו לבית המדרש אם אבן הוא נמוח וכו' ובזה לא נצטרך לקנות המדות הנזכרות להכניע היצר הרע כי מאליו יכנע לבבו הערל:
 
 
 ###### Midrash Shmuel on Avot 5:20:3
@@ -34834,7 +34970,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:21:3](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:21:3)
 
 
-**אמר עוד בן שבעים לשיבה**להודיע לאדם זמן השיבה כדי שישתדל לקיים בו מקרא שכתוב מפני שיבה תקום כמו שפירשו בספר הזוהר קודם זמן השיבה תקום ותתגבר על יצרך כי אינו דומה מי ששב בתשובה קודם זמן השיבה לאשר הגיע זמן השיבה ועדיין משארות האשמות צרורות בשמלתו על שכמו ועל כן הודיע זמן השיבה:
+**אמר עוד בן שבעים לשיבה** להודיע לאדם זמן השיבה כדי שישתדל לקיים בו מקרא שכתוב מפני שיבה תקום כמו שפירשו בספר הזוהר קודם זמן השיבה תקום ותתגבר על יצרך כי אינו דומה מי ששב בתשובה קודם זמן השיבה לאשר הגיע זמן השיבה ועדיין משארות האשמות צרורות בשמלתו על שכמו ועל כן הודיע זמן השיבה:
 
 
 ###### Midrash Shmuel on Avot 5:21:4
@@ -34842,7 +34978,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:21:4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:21:4)
 
 
-**ואמר עוד בן שמונים לגבורה**כלומר אף אם האדם הגיע לשמונים שנה אל יתייאש מלהתגבר על יצרו באמרו כי אחר שהגיע לשמונים לא יסיתהו היצר הרע עוד כי אין בו כח שהרי מצינו יוחנן כהן גדול ששימש בכהונה גדולה שמונים שנה ולבסוף נעשה צדוקי ועל כן אמר בן שמונים לגבורה כלומר עדיין הוא צריך להתגבר על יצרו:
+**ואמר עוד בן שמונים לגבורה** כלומר אף אם האדם הגיע לשמונים שנה אל יתייאש מלהתגבר על יצרו באמרו כי אחר שהגיע לשמונים לא יסיתהו היצר הרע עוד כי אין בו כח שהרי מצינו יוחנן כהן גדול ששימש בכהונה גדולה שמונים שנה ולבסוף נעשה צדוקי ועל כן אמר בן שמונים לגבורה כלומר עדיין הוא צריך להתגבר על יצרו:
 
 
 ###### Midrash Shmuel on Avot 5:21:5
@@ -34858,7 +34994,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:21:6](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:21:6)
 
 
-**ורבינו עובדיה ז"ל כתב בן שמונה עשרה לחופה**י"ט אדם כתיב מן ויאמר אלהים נעשה אדם עד ויבן אלהים את הצלע חד לגופיה פשו להו י"ח לדרשא. בן עשרים לרדוף אחר מזונותיו לאחר שלמד מקרא משנה וגמרא ונשא אשה והוליד בנים צריך הוא לחזר אחר מזונות. פירוש אחר בן עשרים לרדוף אותו מן השמים ולהענישו על מעשיו שאין ב"ד של מעלה מענישין פחות מבן עשרים. בן שבעים לשיבה דכתיב בדוד וימת בשיבה טובה וימי חייו היו שבעים שנה. בן שמונים לגבורה דכתיב ואם בגבורות שמונים שנה. בן תשעים לשוח הולך שחוח וכפוף. ויש אומרים לשון שוחה עמוקה עכ"ל:
+**ורבינו עובדיה ז"ל כתב בן שמונה עשרה לחופה** י"ט אדם כתיב מן ויאמר אלהים נעשה אדם עד ויבן אלהים את הצלע חד לגופיה פשו להו י"ח לדרשא. בן עשרים לרדוף אחר מזונותיו לאחר שלמד מקרא משנה וגמרא ונשא אשה והוליד בנים צריך הוא לחזר אחר מזונות. פירוש אחר בן עשרים לרדוף אותו מן השמים ולהענישו על מעשיו שאין ב"ד של מעלה מענישין פחות מבן עשרים. בן שבעים לשיבה דכתיב בדוד וימת בשיבה טובה וימי חייו היו שבעים שנה. בן שמונים לגבורה דכתיב ואם בגבורות שמונים שנה. בן תשעים לשוח הולך שחוח וכפוף. ויש אומרים לשון שוחה עמוקה עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 5:21:7
@@ -34874,7 +35010,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:21:8](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:21:8)
 
 
-**בן חמש שנים למקרא**יש מפרשים לאותיות וי"מ שבן שלש שנים לאותיות ומצאו סעד במדרש בפסוק כי תבאו אל הארץ ונטעתם כל עץ מאכל וגו' בפריה של תורה הכתוב מדבר כמ"ש נוצר תאנה יאכל פריה והעץ הוא הולד וביאת הארץ יציאתו לאויר העולם ואמר שכל שלש שנים ערלה ובשנה הרביעית קדש הלולים כלומר הקדישהו לה' ללמדו אותיות ובשנה החמישית להוסיף לכם תבואתו שיהיו מוסיפים בלמודו ויכניסוהו למקרא ממש והוא שאמר כאן בן חמש שנים למקרא. בן י"ג למצות סמכוהו במדרש מדכתיב עם זו יצרתי לי ז"ו בגימטריא י"ג. בן י"ח לחופה רמוז במקרא מדכתיב והוא אשה בבתוליה יקח והוא בגימטריא י"ח. בן עשרים לרדוף כלומר שאם לא נשא עד כאן יהא רודף לישא ולא ימתין עוד בשום פנים שלא ישתקע בהרהורים רעים. בן תשעים לשוח שהולך בכפיפת קומה ונמאס לבני העולם ואין ראוי לו לשוט הנה והנה אלא שיתכבד בביתו ויתפלל לה'. ויש שקורין אותו בסיבולת מלשון לשוח בשדה עכ"ל:
+**בן חמש שנים למקרא** יש מפרשים לאותיות וי"מ שבן שלש שנים לאותיות ומצאו סעד במדרש בפסוק כי תבאו אל הארץ ונטעתם כל עץ מאכל וגו' בפריה של תורה הכתוב מדבר כמ"ש נוצר תאנה יאכל פריה והעץ הוא הולד וביאת הארץ יציאתו לאויר העולם ואמר שכל שלש שנים ערלה ובשנה הרביעית קדש הלולים כלומר הקדישהו לה' ללמדו אותיות ובשנה החמישית להוסיף לכם תבואתו שיהיו מוסיפים בלמודו ויכניסוהו למקרא ממש והוא שאמר כאן בן חמש שנים למקרא. בן י"ג למצות סמכוהו במדרש מדכתיב עם זו יצרתי לי ז"ו בגימטריא י"ג. בן י"ח לחופה רמוז במקרא מדכתיב והוא אשה בבתוליה יקח והוא בגימטריא י"ח. בן עשרים לרדוף כלומר שאם לא נשא עד כאן יהא רודף לישא ולא ימתין עוד בשום פנים שלא ישתקע בהרהורים רעים. בן תשעים לשוח שהולך בכפיפת קומה ונמאס לבני העולם ואין ראוי לו לשוט הנה והנה אלא שיתכבד בביתו ויתפלל לה'. ויש שקורין אותו בסיבולת מלשון לשוח בשדה עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 5:21:9
@@ -34890,7 +35026,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:21:10](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:21:10)
 
 
-**בן עשרים לרדוף**הנה עד עשרים הוא עיקר החיוב על האב שילמד את בנו תורה ויחנך אותו במצות ולהשיאו אשה, אמנם כשיהיה בן עשרים כבר יצא האב מחיובו והנה צריך הוא להשתדל מעצמו ולרדוף אחר עשיית הפעולות הטובות. ויש אומדים לרדוף אחר מזונותיו כי כל תורה שאין עמה מלאכה וכו'. בן שמונים לגבורה הודיענו כי הזקן כזה שיחטא ראוי הוא למדת הגבורה אשר היא מדת הדין הקשה לפגוע בו ומזה אמרו שאחד מג' ששונא השי"ת הוא זקן מנאף עכ"ל:
+**בן עשרים לרדוף** הנה עד עשרים הוא עיקר החיוב על האב שילמד את בנו תורה ויחנך אותו במצות ולהשיאו אשה, אמנם כשיהיה בן עשרים כבר יצא האב מחיובו והנה צריך הוא להשתדל מעצמו ולרדוף אחר עשיית הפעולות הטובות. ויש אומדים לרדוף אחר מזונותיו כי כל תורה שאין עמה מלאכה וכו'. בן שמונים לגבורה הודיענו כי הזקן כזה שיחטא ראוי הוא למדת הגבורה אשר היא מדת הדין הקשה לפגוע בו ומזה אמרו שאחד מג' ששונא השי"ת הוא זקן מנאף עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 5:21:11
@@ -35069,7 +35205,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:22:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:22:1)
 
 
-**יש**גורסין משנת הוא היה אומר בן חמש שנים למקרא וכו' אחר מאמר בן הא הא וכו', והגירסא האחרת נ"ל יותר נכונה כי אין לומר שסיום המסכת יהיה כמת ובטל מן העולם כי מצינו בהרבה מקומות שמקפיד התנא בענין זה וכמו שאמרו אשריך כלים שנכנסת בטומאה ויצאת בטהרה:
+**יש** גורסין משנת הוא היה אומר בן חמש שנים למקרא וכו' אחר מאמר בן הא הא וכו', והגירסא האחרת נ"ל יותר נכונה כי אין לומר שסיום המסכת יהיה כמת ובטל מן העולם כי מצינו בהרבה מקומות שמקפיד התנא בענין זה וכמו שאמרו אשריך כלים שנכנסת בטומאה ויצאת בטהרה:
 
 
 ###### Midrash Shmuel on Avot 5:22:2
@@ -35085,7 +35221,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:22:3](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:22:3)
 
 
-**ואמר עוד ובה תחזי**הוסיף להזהיר לאדם בהתמדת לימוד התורה על האופן שאמר שהמע"ה בני אל ילוזו מעיניך כלומר לא תחוש ולא תשתמש מחוש ראות העין אלא להסתכל בתורה לבד ולא בדבר אחר, וז"ש ובה תחזי כלומר לא תחזה אלא בה כי לכך נוצר העין ואמר ומינה לא תזוע כלומר לא תזוז. ואית דגרסי לא תזוז והכוונה שאם לפעמים ראות העין יעף ויגע וירצה לנוח מעט עם כל זה עין השכל אשר אינו דבר גשמי לא יסור ממנה, וז"ש בדרך שלילה ומינה לא תזוז כלומר לפחות בעין שכלך חשוב והתבודד בעניני התורה. ואמר שאין לך מדה טובה הימנה כלומר בכל המדות הטובות אשר יעצו לך החכמים שתקנה ותשתלם בהם אין לך מדה טובה מזאת אשר יעצתי לך שמינה לא תזוז כי זאת היא עולה על גביהן, ואומרו מלת לך כלומר להנאתך ולטובתך אין לך מדה טובה הימנה:
+**ואמר עוד ובה תחזי** הוסיף להזהיר לאדם בהתמדת לימוד התורה על האופן שאמר שהמע"ה בני אל ילוזו מעיניך כלומר לא תחוש ולא תשתמש מחוש ראות העין אלא להסתכל בתורה לבד ולא בדבר אחר, וז"ש ובה תחזי כלומר לא תחזה אלא בה כי לכך נוצר העין ואמר ומינה לא תזוע כלומר לא תזוז. ואית דגרסי לא תזוז והכוונה שאם לפעמים ראות העין יעף ויגע וירצה לנוח מעט עם כל זה עין השכל אשר אינו דבר גשמי לא יסור ממנה, וז"ש בדרך שלילה ומינה לא תזוז כלומר לפחות בעין שכלך חשוב והתבודד בעניני התורה. ואמר שאין לך מדה טובה הימנה כלומר בכל המדות הטובות אשר יעצו לך החכמים שתקנה ותשתלם בהם אין לך מדה טובה מזאת אשר יעצתי לך שמינה לא תזוז כי זאת היא עולה על גביהן, ואומרו מלת לך כלומר להנאתך ולטובתך אין לך מדה טובה הימנה:
 
 
 ###### Midrash Shmuel on Avot 5:22:4
@@ -35125,7 +35261,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:22:8](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:22:8)
 
 
-**ואמר וסיב ובלה בה**הודיענו כי תורת ה' תוסיף ימים ואורך ימים בימינה, וז"ש וסיב ובלה בה כלומר בה תזכה להיות סיב ובלה זקן ושבע ימים:
+**ואמר וסיב ובלה בה** הודיענו כי תורת ה' תוסיף ימים ואורך ימים בימינה, וז"ש וסיב ובלה בה כלומר בה תזכה להיות סיב ובלה זקן ושבע ימים:
 
 
 ###### Midrash Shmuel on Avot 5:22:9
@@ -35165,7 +35301,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:22:13](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:22:13)
 
 
-**בן הא הא אומר וכו'**לפי שלמעלה הרבה להזהיר על לימוד התורה וגם עד זקנה ושיבה ואפי' שיצטער הרבה והיא מתשת כחו של אדם מנה לא יזוז בא בן הא הא לנחם את האדם ולדבר על לבו כי לא יחוש על רוב צערו שיצטער כי לפום צערא אגרא:
+**בן הא הא אומר וכו'** לפי שלמעלה הרבה להזהיר על לימוד התורה וגם עד זקנה ושיבה ואפי' שיצטער הרבה והיא מתשת כחו של אדם מנה לא יזוז בא בן הא הא לנחם את האדם ולדבר על לבו כי לא יחוש על רוב צערו שיצטער כי לפום צערא אגרא:
 
 
 ###### Midrash Shmuel on Avot 5:22:14
@@ -35261,7 +35397,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:22:25](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/5:22:25)
 
 
-**לפום צערא אגרא**הוא הפרי כי לפי מה שיתעמל האדם בתורה ימשך ממנה פרי נבחר שהוא השגת האמת כי הקריאה במנוחה והתענוג בלא יגיעה לא תרד חדרי בטן ואמרו ז"ל אף חכמתי עמדה לי חכמה שלמדתי באף עמדה לי עד כאן לשונו:
+**לפום צערא אגרא** הוא הפרי כי לפי מה שיתעמל האדם בתורה ימשך ממנה פרי נבחר שהוא השגת האמת כי הקריאה במנוחה והתענוג בלא יגיעה לא תרד חדרי בטן ואמרו ז"ל אף חכמתי עמדה לי חכמה שלמדתי באף עמדה לי עד כאן לשונו:
 
 
 ###### Midrash Shmuel on Avot 5:22:26
@@ -35291,7 +35427,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:1)
 
 
-**שנו חכמים וכו'.**כוונת זאת ההקדמה לשבח של הברייתות השנויות בפרק הזה כי אף שכל החמשה פרקים הקודמים הם משניות גם אלה לחכמים וראוי להעריכם בערך משניות, וז"ש שנו חכמים כי פירוש שנו חכמים כמו תנו רבנן דקאמר בגמרא אלא שהגמרא שהיא מסודרת בלשון תרגום אומרת תנו רבנן ובכאו שמדבר בלשון הקדש אמר שנו חכמים והודיענו כי מעלת הברייתות כמעט שהוא שוה אל המשניות לא יחסר כל בהן רק שהמשניות נשנו במדרשו של רבינו הקדוש והברייתות נשנו חוץ למדרשו ועל כן נקראו ברייתות לשון חוץ כי תרגום מחוץ מברא. וזה שאמר שנו חכמים בלשון המשנה כלומר אלו הברייתות בלשון המשנה הם שנויות והם אמרו והם אמרו ועל כן ברוך האיש אשר בחר בהם ובמשנתם כי גם אלו ראוים הם ליקרא משניות כי שוים הם אל המשניות:
+**שנו חכמים וכו'.** כוונת זאת ההקדמה לשבח של הברייתות השנויות בפרק הזה כי אף שכל החמשה פרקים הקודמים הם משניות גם אלה לחכמים וראוי להעריכם בערך משניות, וז"ש שנו חכמים כי פירוש שנו חכמים כמו תנו רבנן דקאמר בגמרא אלא שהגמרא שהיא מסודרת בלשון תרגום אומרת תנו רבנן ובכאו שמדבר בלשון הקדש אמר שנו חכמים והודיענו כי מעלת הברייתות כמעט שהוא שוה אל המשניות לא יחסר כל בהן רק שהמשניות נשנו במדרשו של רבינו הקדוש והברייתות נשנו חוץ למדרשו ועל כן נקראו ברייתות לשון חוץ כי תרגום מחוץ מברא. וזה שאמר שנו חכמים בלשון המשנה כלומר אלו הברייתות בלשון המשנה הם שנויות והם אמרו והם אמרו ועל כן ברוך האיש אשר בחר בהם ובמשנתם כי גם אלו ראוים הם ליקרא משניות כי שוים הם אל המשניות:
 
 
 ###### Midrash Shmuel on Avot 6:1:2
@@ -35315,7 +35451,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:4)
 
 
-**יש**להבין מאי רבי מלת כל. ואפשר לפי שיש שני מיני עוסקים בתורה לשמה, אחד הוא שמתחלתו עסק בתורה לשמה. שני שעסק בתורה מעיקרא שלא לשמה ומתוך שלא לשמה בא לשמה ולרבות גם את זה אמר מלת כל. ואומרו זוכה לדברים הרבה אין הכוונה על אותם דמפרש ואזיל נקרא ריע אהוב וכו' דא"כ היה לו לפרש הדברים שזוכה בהם דהיינו נקרא ריע וכו' ואח"כ יאמר ולא עוד וכו' ועוד למה עשה כלל ופרס, לכן נראה שמה שאמר זוכה לדברים הרבה הם דברים אשר לא זכרם פה דלאו כי רוכלא ליזיל וליתני והם טובות העוה"ז כמו בני חיי ומזוני וכיוצא באלו דברים רבים. ולא עוד אלא שגם כן זוכה לדברים אשר הם כולם שלמות הנפש ואלו הדברים להיותם התכלית האמיתי זכר אותם. ואמר ולא עוד אלא שכל העולם כלו כדאי הוא לו אמר מלת כלו מיותרת להשמיענו שלא לבד כל העולם אשר הם עתה בחיים שכלם כדאי הם לו להתקיים בשבילו אלא אפי' כל העולם כלו ר"ל מתחלת בריאת העולם ועד עתה לא נבראו כלם אלא בשביל זה העוסק בתורה לשמה. ואמר נקרא ריע לפי שכיון שכל העולם מתקיים בשבילו א"כ ריע הוא למקום ושותף עמו שכמו שהשי"ת מקיים העולם ברחמיו אפי' שלא יהיה צדיק בעולם שכבר נשבע מעבור מי נח עוד על הארץ, וזהו פי' תולה ארץ על בלימה ר"ל שכשיש צדיק בעולם הצדיק הוא יסוד כל העולם והעולם מיוסד עליו. אמנם כאשר אין צדיק בארץ אז השי"ת תולה ארץ על בלימה אע"פ שאין צדיק שהוא היסוד הוא תולה אותה על בלי יסוד כמו זה כן הצדיק שכל העולם כולו כדאי הוא לו ומתקיים בשבילו נמצא שנעשה שותף להקב"ה במעשה בראשית והרי הוא ריע שלו וג"כ נקרא אהוב מאתו ית' שכן כתיב אני אוהבי אהב ובהיותו עוסק בתורה לשמה הוא אוהב את המקום אוהב את הבריות משמח את המקום משמח את הבריות לפי שהשי"ת כוונתו להטיב לכל ברואיו כי עולם חסד יבנה והוא יתברך שמח שמחה גדולה כשהוא מטיב עם הבריות וכיון שבזכות זה העוסק בתורה לשמה כל העולם כדאי הוא לו שבשבילו מטיבין לעולם נמצא שבזה משמח את המקום כי זאת היתה כוונתו להטיב וגם משמח את הבריות שאלולי זה לא היו מטיבין להם ובזכותו כל העולם שמחים וטובי לב. ומלבשתו ענוה ויראה להבין שכיון שמה שעשתה חכמה עטרה לראשה עשתה ענוה סנדל לעקבה עטרה לראשה שהיא היראה כמ"ש הכתיב ראשית חכמה יראת ה' וגו' עשתה ענוה סנדל לעקבה דכתיב עקב ענוה יראת ה' וא"כ מי שקנה מדת הענוה פשיטא שכבר קדם וקנה מדת היראה וא"כ הכי הול"ל ומלבשתו יראה וענוה והם בזו אף זו. ואפשר לומר שמה שאמר בכאן יראה הכוונה הוא לפי שמי שיש בו ענוה לרוב הפעמים הענוה והשפלות שלו הן סבה שיזלזלו בו העולם והוא נבזה בעיניהם נמאס, ולז"א שמי שעוסק בתורה לשמה התורה מלבשתו ענוה וגם יראה רוצה לומר שיראו כל עמי הארץ כי שם ה' נקרא עליו ויראו ממנו ולא ימשך לו מן הענוה שום זלזול ואף אם נפרש יראה על יראת ה' יתישב במאי דקאמר מלת ומלבשתו והכוונה שאף אם בקניית הלבוש תחלה קונה לבוש היראה ואח"כ לבוש הענוה כמו שאמר עם כל זה כשלובש אותם הלבוש הראשון שהוא הפנימי הסמוך לבשרו היא הענוה ובחינת הלבוש החיצון היא היראה ולכן אמר ומלבשתו ענוה תחלה ואחר כך היראה:
+**יש** להבין מאי רבי מלת כל. ואפשר לפי שיש שני מיני עוסקים בתורה לשמה, אחד הוא שמתחלתו עסק בתורה לשמה. שני שעסק בתורה מעיקרא שלא לשמה ומתוך שלא לשמה בא לשמה ולרבות גם את זה אמר מלת כל. ואומרו זוכה לדברים הרבה אין הכוונה על אותם דמפרש ואזיל נקרא ריע אהוב וכו' דא"כ היה לו לפרש הדברים שזוכה בהם דהיינו נקרא ריע וכו' ואח"כ יאמר ולא עוד וכו' ועוד למה עשה כלל ופרס, לכן נראה שמה שאמר זוכה לדברים הרבה הם דברים אשר לא זכרם פה דלאו כי רוכלא ליזיל וליתני והם טובות העוה"ז כמו בני חיי ומזוני וכיוצא באלו דברים רבים. ולא עוד אלא שגם כן זוכה לדברים אשר הם כולם שלמות הנפש ואלו הדברים להיותם התכלית האמיתי זכר אותם. ואמר ולא עוד אלא שכל העולם כלו כדאי הוא לו אמר מלת כלו מיותרת להשמיענו שלא לבד כל העולם אשר הם עתה בחיים שכלם כדאי הם לו להתקיים בשבילו אלא אפי' כל העולם כלו ר"ל מתחלת בריאת העולם ועד עתה לא נבראו כלם אלא בשביל זה העוסק בתורה לשמה. ואמר נקרא ריע לפי שכיון שכל העולם מתקיים בשבילו א"כ ריע הוא למקום ושותף עמו שכמו שהשי"ת מקיים העולם ברחמיו אפי' שלא יהיה צדיק בעולם שכבר נשבע מעבור מי נח עוד על הארץ, וזהו פי' תולה ארץ על בלימה ר"ל שכשיש צדיק בעולם הצדיק הוא יסוד כל העולם והעולם מיוסד עליו. אמנם כאשר אין צדיק בארץ אז השי"ת תולה ארץ על בלימה אע"פ שאין צדיק שהוא היסוד הוא תולה אותה על בלי יסוד כמו זה כן הצדיק שכל העולם כולו כדאי הוא לו ומתקיים בשבילו נמצא שנעשה שותף להקב"ה במעשה בראשית והרי הוא ריע שלו וג"כ נקרא אהוב מאתו ית' שכן כתיב אני אוהבי אהב ובהיותו עוסק בתורה לשמה הוא אוהב את המקום אוהב את הבריות משמח את המקום משמח את הבריות לפי שהשי"ת כוונתו להטיב לכל ברואיו כי עולם חסד יבנה והוא יתברך שמח שמחה גדולה כשהוא מטיב עם הבריות וכיון שבזכות זה העוסק בתורה לשמה כל העולם כדאי הוא לו שבשבילו מטיבין לעולם נמצא שבזה משמח את המקום כי זאת היתה כוונתו להטיב וגם משמח את הבריות שאלולי זה לא היו מטיבין להם ובזכותו כל העולם שמחים וטובי לב. ומלבשתו ענוה ויראה להבין שכיון שמה שעשתה חכמה עטרה לראשה עשתה ענוה סנדל לעקבה עטרה לראשה שהיא היראה כמ"ש הכתיב ראשית חכמה יראת ה' וגו' עשתה ענוה סנדל לעקבה דכתיב עקב ענוה יראת ה' וא"כ מי שקנה מדת הענוה פשיטא שכבר קדם וקנה מדת היראה וא"כ הכי הול"ל ומלבשתו יראה וענוה והם בזו אף זו. ואפשר לומר שמה שאמר בכאן יראה הכוונה הוא לפי שמי שיש בו ענוה לרוב הפעמים הענוה והשפלות שלו הן סבה שיזלזלו בו העולם והוא נבזה בעיניהם נמאס, ולז"א שמי שעוסק בתורה לשמה התורה מלבשתו ענוה וגם יראה רוצה לומר שיראו כל עמי הארץ כי שם ה' נקרא עליו ויראו ממנו ולא ימשך לו מן הענוה שום זלזול ואף אם נפרש יראה על יראת ה' יתישב במאי דקאמר מלת ומלבשתו והכוונה שאף אם בקניית הלבוש תחלה קונה לבוש היראה ואח"כ לבוש הענוה כמו שאמר עם כל זה כשלובש אותם הלבוש הראשון שהוא הפנימי הסמוך לבשרו היא הענוה ובחינת הלבוש החיצון היא היראה ולכן אמר ומלבשתו ענוה תחלה ואחר כך היראה:
 
 
 ###### Midrash Shmuel on Avot 6:1:5
@@ -35323,7 +35459,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:5](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:5)
 
 
-**ומכשרתו להיות צדיק וגו'**בהיות שהרשע בחייו קרוי מת לפי שהוא מלא עבירות שהם בועות אבעבועות פורחות וסרחות בריאה ובהיותו טרפה הרי הוא כמת שכל שאין כמותה חיה טרפה ואת זה שעוסק בתורה לשמה התורה מכשרתו ועושה אותו כשר כלו' מסירה ממנו כל הסרחות המטריפות אותו והם הסור מרע כי הוא הקודם כדי שתהיה לו הכנה לעשות טוב והוא להיות צדיק חסיד ישר ונאמן, ואומרו בתחלה צדיק ואח"כ חסיד הרי זה הסדר הנאות כי בתחלה הוא צדיק הולך בתומו אין בדרכיו עול ואח"כ נעשה חסיד עושה לפנים מן השורה. אמנם ישר אף אם נאמר דעדיף מצדיק לא עדיף מחסיד והכי הוה ליה לומר להיות צדיק ישר וחסיד, ואפשר לומר שכוונת ישר בכאן הוא לפי שלפעמים יש מי שהוא חסיד שוטה כמשל אם יראה אשת איש נטבעת בים אינו מעלה אותה מן הים כדי שלא ליגע בבשרה וכיוצא בזה שהוא חסידות שאינו ביושר לז"א שמכשרתו להיות חסיד ושאותן חסידות יהיו ביושר ויקרא ישר. ואומרו ונאמן הוא להשמיענו שלא יארע לו כיוחנן כהן גדול ששמש בכהונה גדולה שמונים שנה ולבסוף נעשה צדוקי רק יהיה נאמן ביתו יתברך כעבד נאמן. ומרחקתו מן החטא וכו' קשה להולמו שאחר שקרא אותו חסיד ישר ונאמן פשיטא שהוא מרוחק מן החטא, ואפשר לומר שמ"ש ומרחקתו מן החטא הכוונה על החטא אשר כבר עשה כי אין צדיק בארץ אשר יעשה טוב ולא יחטא ואותו הקטיגור אשר נברא ממנו הרי הוא דבוק אל האדם כדי לקטרג עליו ומחסדיו יתברך להרחיק את האדם ממנו וכמו שאמר הכתוב כרחוק מזרח ממערב הרחיק ממנו את פשעינו ועל זה אמר ומרחקתו מן החטא ולא עוד אלא שמקרבתו לידי זכות שזדונות נעשו לו זכיות:
+**ומכשרתו להיות צדיק וגו'** בהיות שהרשע בחייו קרוי מת לפי שהוא מלא עבירות שהם בועות אבעבועות פורחות וסרחות בריאה ובהיותו טרפה הרי הוא כמת שכל שאין כמותה חיה טרפה ואת זה שעוסק בתורה לשמה התורה מכשרתו ועושה אותו כשר כלו' מסירה ממנו כל הסרחות המטריפות אותו והם הסור מרע כי הוא הקודם כדי שתהיה לו הכנה לעשות טוב והוא להיות צדיק חסיד ישר ונאמן, ואומרו בתחלה צדיק ואח"כ חסיד הרי זה הסדר הנאות כי בתחלה הוא צדיק הולך בתומו אין בדרכיו עול ואח"כ נעשה חסיד עושה לפנים מן השורה. אמנם ישר אף אם נאמר דעדיף מצדיק לא עדיף מחסיד והכי הוה ליה לומר להיות צדיק ישר וחסיד, ואפשר לומר שכוונת ישר בכאן הוא לפי שלפעמים יש מי שהוא חסיד שוטה כמשל אם יראה אשת איש נטבעת בים אינו מעלה אותה מן הים כדי שלא ליגע בבשרה וכיוצא בזה שהוא חסידות שאינו ביושר לז"א שמכשרתו להיות חסיד ושאותן חסידות יהיו ביושר ויקרא ישר. ואומרו ונאמן הוא להשמיענו שלא יארע לו כיוחנן כהן גדול ששמש בכהונה גדולה שמונים שנה ולבסוף נעשה צדוקי רק יהיה נאמן ביתו יתברך כעבד נאמן. ומרחקתו מן החטא וכו' קשה להולמו שאחר שקרא אותו חסיד ישר ונאמן פשיטא שהוא מרוחק מן החטא, ואפשר לומר שמ"ש ומרחקתו מן החטא הכוונה על החטא אשר כבר עשה כי אין צדיק בארץ אשר יעשה טוב ולא יחטא ואותו הקטיגור אשר נברא ממנו הרי הוא דבוק אל האדם כדי לקטרג עליו ומחסדיו יתברך להרחיק את האדם ממנו וכמו שאמר הכתוב כרחוק מזרח ממערב הרחיק ממנו את פשעינו ועל זה אמר ומרחקתו מן החטא ולא עוד אלא שמקרבתו לידי זכות שזדונות נעשו לו זכיות:
 
 
 ###### Midrash Shmuel on Avot 6:1:6
@@ -35339,7 +35475,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:7](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:7)
 
 
-**ונהנים ממנו וכו'.**כלומר כל העולם נהנים ממנו בעצה כעצת אחיתופל וגם נהנים ממנו בתושיה שהיא התורה שלומדים ממנו וכן נהנים ממנו בבינה שהוא העיון וגם בגבורה שהוא המעשה שאיזהו גבור הכובש את יצרו. שנאמר לי עצה ותושיה וגו' הכוונה שהתורה מדברת שהעצה היא שלה וכן התושיה והבינה והגבורה והעוסק בה ישיג את כלם:
+**ונהנים ממנו וכו'.** כלומר כל העולם נהנים ממנו בעצה כעצת אחיתופל וגם נהנים ממנו בתושיה שהיא התורה שלומדים ממנו וכן נהנים ממנו בבינה שהוא העיון וגם בגבורה שהוא המעשה שאיזהו גבור הכובש את יצרו. שנאמר לי עצה ותושיה וגו' הכוונה שהתורה מדברת שהעצה היא שלה וכן התושיה והבינה והגבורה והעוסק בה ישיג את כלם:
 
 
 ###### Midrash Shmuel on Avot 6:1:8
@@ -35347,7 +35483,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:8](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:8)
 
 
-**ונותנת לו מלכות וממשלה וחיקור דין**כמו שאירע לשהמע"ה שזכה בתחלה למלכות על ישראל ואחר כך לממשלה ר"ל שהיה כל העולם תחת ממשלתו ופורעים לו מס וכן זכה לחיקור דין וכמעשה דאז תבאנה שתים נשים זונות אל המלך זאת אומרת בני החי וגו'. ומגלין לו רזי תורה שכן נאמר עליו ויחכם מכל האדם ולפי שמי שמגלין לו רזי תורה ועוסק בסודותיה על דרך האמת לרוב הפעמים הוא מעותד למות בקיצור שנים שכל הקרב הקרב אל משכן ה' מסכן את עצמו לזה אמר שזה אף שיתגלו לו רזי תורה לא יהיה נפסק רק נעשה כמעין שאינו פוסק, ולפי שהמעין אף אם אינו נפסק מאליו לפי שהוא מקור מים חיים עם כל זה אפשר שיפול על המעין איזה כותל או עפר ויסתם המעין ע"י העפר וכן אפשר שיהיה רשע בדור שיסתום את המעין של זה הצדיק ועונותיו של הרשע ילכדונו כמו שאמר שלמה המלך ע"ה מעין נרפש ומקור משחת צדיק מט לפני   רשע ר"ל שכמו שהמעין לפעמים נרפש ונעשה רפש וטיט ונסתם על ידי עפר או טיט וכן המקור לפעמים יהיה משחת לסבה זו כן הצדיק לפעמים מט ויתמוטט וימות לפני הרשע ר"ל בשביל הרשע. והמשילו עוד לנהר שמתגבר והולך שא"א שיפסק מפני עפר ורפש וטיט כי הוא מתגבר והולך ועבר ושטף את הכל כן יהיה זה הצדיק כנהר שמתגבר והולך שהוא ישטוף את כלם והם לא ישטפוהו:
+**ונותנת לו מלכות וממשלה וחיקור דין** כמו שאירע לשהמע"ה שזכה בתחלה למלכות על ישראל ואחר כך לממשלה ר"ל שהיה כל העולם תחת ממשלתו ופורעים לו מס וכן זכה לחיקור דין וכמעשה דאז תבאנה שתים נשים זונות אל המלך זאת אומרת בני החי וגו'. ומגלין לו רזי תורה שכן נאמר עליו ויחכם מכל האדם ולפי שמי שמגלין לו רזי תורה ועוסק בסודותיה על דרך האמת לרוב הפעמים הוא מעותד למות בקיצור שנים שכל הקרב הקרב אל משכן ה' מסכן את עצמו לזה אמר שזה אף שיתגלו לו רזי תורה לא יהיה נפסק רק נעשה כמעין שאינו פוסק, ולפי שהמעין אף אם אינו נפסק מאליו לפי שהוא מקור מים חיים עם כל זה אפשר שיפול על המעין איזה כותל או עפר ויסתם המעין ע"י העפר וכן אפשר שיהיה רשע בדור שיסתום את המעין של זה הצדיק ועונותיו של הרשע ילכדונו כמו שאמר שלמה המלך ע"ה מעין נרפש ומקור משחת צדיק מט לפני   רשע ר"ל שכמו שהמעין לפעמים נרפש ונעשה רפש וטיט ונסתם על ידי עפר או טיט וכן המקור לפעמים יהיה משחת לסבה זו כן הצדיק לפעמים מט ויתמוטט וימות לפני הרשע ר"ל בשביל הרשע. והמשילו עוד לנהר שמתגבר והולך שא"א שיפסק מפני עפר ורפש וטיט כי הוא מתגבר והולך ועבר ושטף את הכל כן יהיה זה הצדיק כנהר שמתגבר והולך שהוא ישטוף את כלם והם לא ישטפוהו:
 
 
 ###### Midrash Shmuel on Avot 6:1:9
@@ -35355,7 +35491,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:9](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:9)
 
 
-**והוי צנוע וכו'**צוה עתה אל האיש הלזה שיקנה לו שלשה דברים אחרים הלא הם. שיהיה צנוע על דרך והצנע לכת. וארך רוח שלא יכעוס. ומוחל על עלבונו. ובהיות לו אלו השלשה דברים אז התורה מגדלתו ומרוממתו על כל המעשים. הכוונה על כל מעשה ששת ימי בראשית השמים והארץ וכל צבאם ואפי' על המלאכים וזהו על כל המעשים דקאמר.
+**והוי צנוע וכו'** צוה עתה אל האיש הלזה שיקנה לו שלשה דברים אחרים הלא הם. שיהיה צנוע על דרך והצנע לכת. וארך רוח שלא יכעוס. ומוחל על עלבונו. ובהיות לו אלו השלשה דברים אז התורה מגדלתו ומרוממתו על כל המעשים. הכוונה על כל מעשה ששת ימי בראשית השמים והארץ וכל צבאם ואפי' על המלאכים וזהו על כל המעשים דקאמר.
 
 
 ###### Midrash Shmuel on Avot 6:1:10
@@ -35379,7 +35515,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:12](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:12)
 
 
-**ומגלין לו רזי תורה ונעשה כמעין שאינו פוסק וכנהר שמתגבר והולך**ביאר כי עוד יעלה מעלה עליונה כשיתגלו לו מתוך עסק התורה סתרי התורה וסודותיה ואח"כ יהיה כמעין שאינו פוסק וכנהר שמתגבר שהם שתי מעלות עליונית לחכמים האחד שילמד לאחרים ויעשה תלמידים הרבה כי על זה יאמר עליו מעין שאינו פוסק לפי שהכל ישתו ממנו ולא יפסקו מימיו ועליו אמר שלמה המלך ע"ה יפוצו מעינותיך חוצה והשנית שיוסיף בחכמתו יותר ממה שקבל כי יוציא דבר מתוך דבר תתוסף חכמתו מפלפולו וכנגד זה אמר וכנהר שמתגבר והולך שהוא מעצמו מתגבר ומתרבה תמיד, והוי צנוע וארך רוח ומוחל על עלבונו זה מיוחד לענין החכמה אשר זכר כי כנגד סתרי תורה שאמר ומגלים לו רזי תורה אמר שהעסק בה לשמה ישימהו להיות בהם צנוע כי אין ראוי לדורשם במקהלות ברבבות עם ישראל כי אם בצנעא ועוד אמר שיהא ארך רוח ואין זה ענין ארך אפים אבל ארך רוח הוא שיסבול עמל הלימוד כי היא יגיעה רבה וצריך למלמד שיאריך רוחו לכל התלמידים להשיב לדבריהם אע"פ שלא יהיה בהם ממש כדי להנחותם במעגלי צדק ולישב דעתם ואע"פ שפעמים יקלו בכבודו ולא יביטו מעלת שלמותו יהיה הרב כנהר המתגבר והולך שיגבר שכלו על כעסו וימחול על עלבונו כי הנה העסק בתורה לשמה הוא יביאהו שלא ימיש על דבר אחר זולתה ולא יתפעל לאחד מהדמיונות האלו, והנה א"כ אומרו והוי צנוע וארך רוח ונוחל על עלבונו לא בא במקום הזה כדי לבאר שלמות המדות האלה כי אם לצורך הלימוד ולכן נזכרו אחריו. ועליך לייחס צנוע אל מגלין לו רזי תורה וארך רוח אל מעין שאינו פוסק ומוחל על עלבונו אל נהר שמתגבר והולך כמו שפירשתי. ומגדלתו ומרוממתו על כל המעשים אמר זה כנגד הטובות הגשמיות כמו שיאמר להלן הנוי והכח והעושר והכבוד והזקנה והשיבה והבנים נאה לצדיקים ונאה לעולם וכו' ואמר רבי שמעון בן מנסיא שכולן נתקיימו ברבי ובניו כנגד זה אמר ר"מ שכל שאר הדברים המדומים לא יחוש אליהם כי הם מעצמם יבאו אליו בשכר עוסקו בתורה וכמו שאז"ל וסוף הכבוד לבא רוצה לומר שלא ירדוף אחריו כי הוא יבא מאליו ועל זה אמר ומגדלתו ומרוממתו על כל המעשים עכ"ל:
+**ומגלין לו רזי תורה ונעשה כמעין שאינו פוסק וכנהר שמתגבר והולך** ביאר כי עוד יעלה מעלה עליונה כשיתגלו לו מתוך עסק התורה סתרי התורה וסודותיה ואח"כ יהיה כמעין שאינו פוסק וכנהר שמתגבר שהם שתי מעלות עליונית לחכמים האחד שילמד לאחרים ויעשה תלמידים הרבה כי על זה יאמר עליו מעין שאינו פוסק לפי שהכל ישתו ממנו ולא יפסקו מימיו ועליו אמר שלמה המלך ע"ה יפוצו מעינותיך חוצה והשנית שיוסיף בחכמתו יותר ממה שקבל כי יוציא דבר מתוך דבר תתוסף חכמתו מפלפולו וכנגד זה אמר וכנהר שמתגבר והולך שהוא מעצמו מתגבר ומתרבה תמיד, והוי צנוע וארך רוח ומוחל על עלבונו זה מיוחד לענין החכמה אשר זכר כי כנגד סתרי תורה שאמר ומגלים לו רזי תורה אמר שהעסק בה לשמה ישימהו להיות בהם צנוע כי אין ראוי לדורשם במקהלות ברבבות עם ישראל כי אם בצנעא ועוד אמר שיהא ארך רוח ואין זה ענין ארך אפים אבל ארך רוח הוא שיסבול עמל הלימוד כי היא יגיעה רבה וצריך למלמד שיאריך רוחו לכל התלמידים להשיב לדבריהם אע"פ שלא יהיה בהם ממש כדי להנחותם במעגלי צדק ולישב דעתם ואע"פ שפעמים יקלו בכבודו ולא יביטו מעלת שלמותו יהיה הרב כנהר המתגבר והולך שיגבר שכלו על כעסו וימחול על עלבונו כי הנה העסק בתורה לשמה הוא יביאהו שלא ימיש על דבר אחר זולתה ולא יתפעל לאחד מהדמיונות האלו, והנה א"כ אומרו והוי צנוע וארך רוח ונוחל על עלבונו לא בא במקום הזה כדי לבאר שלמות המדות האלה כי אם לצורך הלימוד ולכן נזכרו אחריו. ועליך לייחס צנוע אל מגלין לו רזי תורה וארך רוח אל מעין שאינו פוסק ומוחל על עלבונו אל נהר שמתגבר והולך כמו שפירשתי. ומגדלתו ומרוממתו על כל המעשים אמר זה כנגד הטובות הגשמיות כמו שיאמר להלן הנוי והכח והעושר והכבוד והזקנה והשיבה והבנים נאה לצדיקים ונאה לעולם וכו' ואמר רבי שמעון בן מנסיא שכולן נתקיימו ברבי ובניו כנגד זה אמר ר"מ שכל שאר הדברים המדומים לא יחוש אליהם כי הם מעצמם יבאו אליו בשכר עוסקו בתורה וכמו שאז"ל וסוף הכבוד לבא רוצה לומר שלא ירדוף אחריו כי הוא יבא מאליו ועל זה אמר ומגדלתו ומרוממתו על כל המעשים עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 6:1:13
@@ -35395,7 +35531,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:14](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:14)
 
 
-**אוהב את המקום**לא את עצמו לזה יקשה בעיניו כמה אנשים עברו דברו וישתדל להוכיחם ולקרבם לאל יתברך אבל העוסק בתורה שלא לשמה אינו אוהב אלא את עצמו:
+**אוהב את המקום** לא את עצמו לזה יקשה בעיניו כמה אנשים עברו דברו וישתדל להוכיחם ולקרבם לאל יתברך אבל העוסק בתורה שלא לשמה אינו אוהב אלא את עצמו:
 
 
 ###### Midrash Shmuel on Avot 6:1:15
@@ -35403,7 +35539,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:15](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:15)
 
 
-**אוהב את הבריות**כי אינו מקנא בטובות זה העולם כי הוא דבק בבוראו ומה יעשו לו אלו הקנינים העולמיים ולכן יאהב הבריות כי אין לו סיבה שישנאם ובטבע האדם אוהב את בני מינו אם לא יטרידוהו הקנאה והתאוה והכבוד מצורף לזה כי האנשים מוסיפים בשלמותו כי זכותו מרבה לאין סוף בגללם שיקרבם לעבודתו יתברך ולכן יאהבם:
+**אוהב את הבריות** כי אינו מקנא בטובות זה העולם כי הוא דבק בבוראו ומה יעשו לו אלו הקנינים העולמיים ולכן יאהב הבריות כי אין לו סיבה שישנאם ובטבע האדם אוהב את בני מינו אם לא יטרידוהו הקנאה והתאוה והכבוד מצורף לזה כי האנשים מוסיפים בשלמותו כי זכותו מרבה לאין סוף בגללם שיקרבם לעבודתו יתברך ולכן יאהבם:
 
 
 ###### Midrash Shmuel on Avot 6:1:16
@@ -35411,7 +35547,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:16](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:16)
 
 
-**משמח את הבריות**דברי יצר הרע ערבים בתחלתם ומרים בסופם, ד"ת מרים בתתלתם ומתוקים מדבש ונופת צופים בסופם וכמו שאמרו ישראל נעשה ונשמע בפעם שנית שהוסיפו חשק על חשקם כי האנשים אינם מכירים מתיקות התורה ומעלתה עד שיכנסו בתוך דבריה הנעימים ואז ישמעו בה ולכן נקרא העוסק בתורה לשמה משמח את הבריות מצורף כי דבריו יעשו רושם גדול באנשים יען כי הם מלב ומנפש כמ"ש נאים הדברים שיוצאים מפי עושיהם ולזה יהיה לעוסק בתורה לשמה לשמח הבריות מיד בדבריו הנעימים וזהו תרגום יבסם כמטרא אולפני על יערוף כמטר לקחי ותרגום וימתקו המים ובסימו מיא ועשה יערוף בפ"א כאלו היא יערב בבי"ת מן יערב עליו שיחי ואמר כי כמו שהמטר יצטערו ממנו האנשים לשעתו ועם כל זה לבם שמח כי הוא חייהם כן לקח התורה כי ימר בתחלתו וימתק בסופו:
+**משמח את הבריות** דברי יצר הרע ערבים בתחלתם ומרים בסופם, ד"ת מרים בתתלתם ומתוקים מדבש ונופת צופים בסופם וכמו שאמרו ישראל נעשה ונשמע בפעם שנית שהוסיפו חשק על חשקם כי האנשים אינם מכירים מתיקות התורה ומעלתה עד שיכנסו בתוך דבריה הנעימים ואז ישמעו בה ולכן נקרא העוסק בתורה לשמה משמח את הבריות מצורף כי דבריו יעשו רושם גדול באנשים יען כי הם מלב ומנפש כמ"ש נאים הדברים שיוצאים מפי עושיהם ולזה יהיה לעוסק בתורה לשמה לשמח הבריות מיד בדבריו הנעימים וזהו תרגום יבסם כמטרא אולפני על יערוף כמטר לקחי ותרגום וימתקו המים ובסימו מיא ועשה יערוף בפ"א כאלו היא יערב בבי"ת מן יערב עליו שיחי ואמר כי כמו שהמטר יצטערו ממנו האנשים לשעתו ועם כל זה לבם שמח כי הוא חייהם כן לקח התורה כי ימר בתחלתו וימתק בסופו:
 
 
 ###### Midrash Shmuel on Avot 6:1:17
@@ -35419,7 +35555,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:17](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:17)
 
 
-**ומכשרתו להיות צדיק חסיד ישר ונאמן**ישר הוא מי שאינו מתעורר אל פעולת הרע כלל אלא בטבעו עושה מה שראוי לעשות וצדיק הכובש את יצרו וחסיד העושה לפנים מהשורה אם כן בכלל חסיד ישר וכמה מעלות טובות עליו ואיך זכר ישר אחר חסיד אין זה אלא כאומר איש פלוני יש לו אלף דינרי זהב ואחר כך אומר שיש לו מאה והמשל לא יספיק לתרץ זה. והנ"ל לפי שהחסיד לא יוכל תמיד לעמוד בחסידותו אבל הצדיק לא יסור מצדקתו דרך משל מי שהשתדל לעולם להיות מעשרה הראשונים לבית הכנסת אי אפשר שלא יחסר פעם אחת שלא ימנה מהם אבל הצדיק הוא המתפלל בכל יום ואפשר לו לעמוד בצדקתו זו לעולם יאמר כי היא מושכתו להיות חסיד ישר ר"ל שתהיה החסידות בו קבועה כיושר הישר וסבה לו כטבע שני והוא אומרו נאמן שיהיה חסיד תקוע במקום נאמן:
+**ומכשרתו להיות צדיק חסיד ישר ונאמן** ישר הוא מי שאינו מתעורר אל פעולת הרע כלל אלא בטבעו עושה מה שראוי לעשות וצדיק הכובש את יצרו וחסיד העושה לפנים מהשורה אם כן בכלל חסיד ישר וכמה מעלות טובות עליו ואיך זכר ישר אחר חסיד אין זה אלא כאומר איש פלוני יש לו אלף דינרי זהב ואחר כך אומר שיש לו מאה והמשל לא יספיק לתרץ זה. והנ"ל לפי שהחסיד לא יוכל תמיד לעמוד בחסידותו אבל הצדיק לא יסור מצדקתו דרך משל מי שהשתדל לעולם להיות מעשרה הראשונים לבית הכנסת אי אפשר שלא יחסר פעם אחת שלא ימנה מהם אבל הצדיק הוא המתפלל בכל יום ואפשר לו לעמוד בצדקתו זו לעולם יאמר כי היא מושכתו להיות חסיד ישר ר"ל שתהיה החסידות בו קבועה כיושר הישר וסבה לו כטבע שני והוא אומרו נאמן שיהיה חסיד תקוע במקום נאמן:
 
 
 ###### Midrash Shmuel on Avot 6:1:18
@@ -35427,7 +35563,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:18](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:18)
 
 
-**ומרחקתו מן החטא**דע שיש פעולות שונות בבחינה אחת טובות מאד ובבחינה אחת רעות מאד וכמו שאמר הרמב"ן ז"ל בשער הקדושה על חיבור האדם עם אשתו כי כשהם מפשיטים עצמם מן התאוה ומכוונים לשם שמים בלבד נקראים קדושים ופעולותם טובות מאד לאין קץ וכשהוא להפך צדק החכם באומרו כי חרפה היא להם ואין ביניהם על הבהמות כלל יתרון וכן אז"ל נתקדשו שכינה עמהם יו"ד של איש וה"א של אשה נתחממו נסתלקה השכינה ונשארו אש אש וזה הענין רמזה התורה באמרה וידע האדם את חוה אשתו קרא החבור ידיעה כאומרו בטרם אצרך בבטן ידעתיך וכבר היה מן החסידים שפירשו לגמרי מן האשה על דרך לא מדובשיך ולא מעוקציך, ואמר הכתוב ויתן לה הריון והיה ראוי לומר ותהר אבל לפי שהפועל ההוא יתחלק לשלשה או כלו בהחי כסוס כפרד קצתו בהמי וקצתו שכלי כלו שכלי העיד הכתוב כי היה כלו לשם שמים אין בו תערובת פסול כלל וכן בעסק התורה כשהוא בכוונה ראויה יעלה לשמים שיאו אבל אם ח"ו יתכוין בהנאת עצמו ירד מטה מטה שאול ונוח לו שלא יצא לאויר העולם ולא למד תורה, ולזה אמר כי העוסק בתורה לשמה מרחקתו מן החטא בכל דבר ודבר ומקרבתו לידי זכות הנמצא באותו דבר:
+**ומרחקתו מן החטא** דע שיש פעולות שונות בבחינה אחת טובות מאד ובבחינה אחת רעות מאד וכמו שאמר הרמב"ן ז"ל בשער הקדושה על חיבור האדם עם אשתו כי כשהם מפשיטים עצמם מן התאוה ומכוונים לשם שמים בלבד נקראים קדושים ופעולותם טובות מאד לאין קץ וכשהוא להפך צדק החכם באומרו כי חרפה היא להם ואין ביניהם על הבהמות כלל יתרון וכן אז"ל נתקדשו שכינה עמהם יו"ד של איש וה"א של אשה נתחממו נסתלקה השכינה ונשארו אש אש וזה הענין רמזה התורה באמרה וידע האדם את חוה אשתו קרא החבור ידיעה כאומרו בטרם אצרך בבטן ידעתיך וכבר היה מן החסידים שפירשו לגמרי מן האשה על דרך לא מדובשיך ולא מעוקציך, ואמר הכתוב ויתן לה הריון והיה ראוי לומר ותהר אבל לפי שהפועל ההוא יתחלק לשלשה או כלו בהחי כסוס כפרד קצתו בהמי וקצתו שכלי כלו שכלי העיד הכתוב כי היה כלו לשם שמים אין בו תערובת פסול כלל וכן בעסק התורה כשהוא בכוונה ראויה יעלה לשמים שיאו אבל אם ח"ו יתכוין בהנאת עצמו ירד מטה מטה שאול ונוח לו שלא יצא לאויר העולם ולא למד תורה, ולזה אמר כי העוסק בתורה לשמה מרחקתו מן החטא בכל דבר ודבר ומקרבתו לידי זכות הנמצא באותו דבר:
 
 
 ###### Midrash Shmuel on Avot 6:1:19
@@ -35435,7 +35571,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:19](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:19)
 
 
-**ונהנין ממנו עצה ותושיה,**יש לעיין חדא שהרי אמר למעלה אוהב משמח את הבריות והוא בהנאתם ממנו בלי ספק, ועוד חסר בי"ת בעצה היה ראוי, ועוד לא היה ראוי לקרא התורה כאן בשם תושיה כי אינה נקראת תושיה אלא בבחינת העוסק ומפלפל בה לא בבחינת השומע כי אין מסבב תשות הכח בשמיעה, ועוד לא הבנתי למה אמר זה הלשון ונהנין היה לו לומר ולומדין. אבל נראה לי כי זו מליצה נפלאה ונמשך למאמר ומרחקתו מן החטא וזה כי השם ית' נתן השכל לבני אדם מתנה קיימת וכמו שאמר במשנה חבה יתירה נודעת לו שנברא בצלם כן התורה לישראל וכשאדם למד תורה ונמצא בו סיגים כביכול שהוא עצמה עצבה וכעסוה צרותיה וכל שכן כשהצרות באות מצדו ממש כמו השררה לחכם וכיוצא ולכן אמר התנא כשהיא מרחקתו מהחטא הנמצא בדבר מה ומקרבתו לידי זכות הנמצא באותו דבר אז יהנו ממנו עצה ותושיה העצה עצמה והתושיה שכביכול הם בשמחה גדולה ישישו להשפיע בו כאלו הם והוא שבו לדבר א' ואז"ל בכמה מקומות והדברים שמחים כנתינתם בסיני צא וראה מה שאמר אחר כך ונותנת לו מלכות וממשלה כי עד עתה לא בטחה בו להגדילו ולהמליכו כי תהיה הגדולה והמלוכה מוקש לנפשו כי ישתרר גם השתרר ותהיה סיבה שתאבד ממנו חכמה ועצה וכמו שקרה לרבים אחר שעלו במעלות הדמיונות ששכחו את התורה:
+**ונהנין ממנו עצה ותושיה,** יש לעיין חדא שהרי אמר למעלה אוהב משמח את הבריות והוא בהנאתם ממנו בלי ספק, ועוד חסר בי"ת בעצה היה ראוי, ועוד לא היה ראוי לקרא התורה כאן בשם תושיה כי אינה נקראת תושיה אלא בבחינת העוסק ומפלפל בה לא בבחינת השומע כי אין מסבב תשות הכח בשמיעה, ועוד לא הבנתי למה אמר זה הלשון ונהנין היה לו לומר ולומדין. אבל נראה לי כי זו מליצה נפלאה ונמשך למאמר ומרחקתו מן החטא וזה כי השם ית' נתן השכל לבני אדם מתנה קיימת וכמו שאמר במשנה חבה יתירה נודעת לו שנברא בצלם כן התורה לישראל וכשאדם למד תורה ונמצא בו סיגים כביכול שהוא עצמה עצבה וכעסוה צרותיה וכל שכן כשהצרות באות מצדו ממש כמו השררה לחכם וכיוצא ולכן אמר התנא כשהיא מרחקתו מהחטא הנמצא בדבר מה ומקרבתו לידי זכות הנמצא באותו דבר אז יהנו ממנו עצה ותושיה העצה עצמה והתושיה שכביכול הם בשמחה גדולה ישישו להשפיע בו כאלו הם והוא שבו לדבר א' ואז"ל בכמה מקומות והדברים שמחים כנתינתם בסיני צא וראה מה שאמר אחר כך ונותנת לו מלכות וממשלה כי עד עתה לא בטחה בו להגדילו ולהמליכו כי תהיה הגדולה והמלוכה מוקש לנפשו כי ישתרר גם השתרר ותהיה סיבה שתאבד ממנו חכמה ועצה וכמו שקרה לרבים אחר שעלו במעלות הדמיונות ששכחו את התורה:
 
 
 ###### Midrash Shmuel on Avot 6:1:20
@@ -35451,7 +35587,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:21](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:21)
 
 
-**ואמר עוד ונעשה כמעין שאינו פוסק את מימיו**כי המעין שמקורו   משחת מן הטנופת יפסקו מימיו אבל מי שהוא זך ונקי יהיה לעולם נובע וכן העוסק בתורה לשמה שהוא רחוק רחוק מן החטא וקרוב קרוב אל הזכות ועולה לעולם במדרגות הסולם עד בואו לפני ולפנים וכל זה נמשך לו מהיות תחלת למודו לשם שמים כמו שנביעת המעין נובעת ממקורו ועוד כי העצה והתושיה קנו אכסניא אצלו מהנאתם ושמחתם בו ולא ירצו להפרד ממנו ובאמת שבמעלה הזאת היו זוכים הנביאים לנבואתם כאמרם אלא מתוך שמחה ועיין איך נמשכו דבריו אחר אומרו ונהנין ממנו כמו שפירשתי:
+**ואמר עוד ונעשה כמעין שאינו פוסק את מימיו** כי המעין שמקורו   משחת מן הטנופת יפסקו מימיו אבל מי שהוא זך ונקי יהיה לעולם נובע וכן העוסק בתורה לשמה שהוא רחוק רחוק מן החטא וקרוב קרוב אל הזכות ועולה לעולם במדרגות הסולם עד בואו לפני ולפנים וכל זה נמשך לו מהיות תחלת למודו לשם שמים כמו שנביעת המעין נובעת ממקורו ועוד כי העצה והתושיה קנו אכסניא אצלו מהנאתם ושמחתם בו ולא ירצו להפרד ממנו ובאמת שבמעלה הזאת היו זוכים הנביאים לנבואתם כאמרם אלא מתוך שמחה ועיין איך נמשכו דבריו אחר אומרו ונהנין ממנו כמו שפירשתי:
 
 
 ###### Midrash Shmuel on Avot 6:1:22
@@ -35459,7 +35595,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:22](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:22)
 
 
-**והוי צנוע וארך רוח**לא ידעתי למה הכניס הצוואה הזאת בין סיפורי תאריו ושבחיו. והנ"ל לפי שהמשילו לנהר שמתגבר והולך שדרכו להיות הומה עד שנשמע קולו למרחוק כאומרו מקולות מים רבים וגו' חזר פניו אליו והזהיר שלא יתפרסם בעניניו כי אם שיהיה צנוע כאומרו ומרחקתו מן החטא ומקרבתו לידי זכות, ודע כי זאת המעלה תביאהו התורה בטבע כשאר המעלות וכאומרו אורייתא מרתחא ליה כי טבע כל דבר שיתגלה ויתפרסם במקום שהוא ולזה תפול בזה הצואה. וארך רוח לשון הלצה הוא כמו שהנהר כשמתגבר אם יהיה לו מקום שיתרחבו מימיו לא ירומו גליו כן ראוי לחכם שיתן מקום בלבו לחזק מעלותיו בל יצאו חוצה. ד"א והוי צנוע הזכיר שלש מדרגות הענוה. הא' האיש אשר הוא צנוע במעשיו ובלתי מתגאה כלל. הב' ארך רוח וההפרש שבין ארך אפים לארך רוח כי ארך אפים שלא יראה כעסו אך כועס ומאריך להנקם. וארך רוח קשה לכעוס אף אם עשו לו דבר שלא כהוגן יאריך רוחו ולא יכעוס כי אם על דבר גדול. הג' מוחל על עלבונו כי אפי' יבזוהו הבזיון דבק בנפש ומוחל על עלבונו. ואם תדקדק תמצא שאלו הג' מדרגות כנגד ג' נפשות. כנגד הנפש הבהמית צנוע במאכל ובמשתה ובמשגל ובבית הכסא הדברים אשר בהם נשתתפנו עם הבהמות כאלו מתבייש על שהוא שותף לבהמות בזה. וארך רוח נגד החיונית. ומוחל על עלבונו כנגד הנפש המשכלת:
+**והוי צנוע וארך רוח** לא ידעתי למה הכניס הצוואה הזאת בין סיפורי תאריו ושבחיו. והנ"ל לפי שהמשילו לנהר שמתגבר והולך שדרכו להיות הומה עד שנשמע קולו למרחוק כאומרו מקולות מים רבים וגו' חזר פניו אליו והזהיר שלא יתפרסם בעניניו כי אם שיהיה צנוע כאומרו ומרחקתו מן החטא ומקרבתו לידי זכות, ודע כי זאת המעלה תביאהו התורה בטבע כשאר המעלות וכאומרו אורייתא מרתחא ליה כי טבע כל דבר שיתגלה ויתפרסם במקום שהוא ולזה תפול בזה הצואה. וארך רוח לשון הלצה הוא כמו שהנהר כשמתגבר אם יהיה לו מקום שיתרחבו מימיו לא ירומו גליו כן ראוי לחכם שיתן מקום בלבו לחזק מעלותיו בל יצאו חוצה. ד"א והוי צנוע הזכיר שלש מדרגות הענוה. הא' האיש אשר הוא צנוע במעשיו ובלתי מתגאה כלל. הב' ארך רוח וההפרש שבין ארך אפים לארך רוח כי ארך אפים שלא יראה כעסו אך כועס ומאריך להנקם. וארך רוח קשה לכעוס אף אם עשו לו דבר שלא כהוגן יאריך רוחו ולא יכעוס כי אם על דבר גדול. הג' מוחל על עלבונו כי אפי' יבזוהו הבזיון דבק בנפש ומוחל על עלבונו. ואם תדקדק תמצא שאלו הג' מדרגות כנגד ג' נפשות. כנגד הנפש הבהמית צנוע במאכל ובמשתה ובמשגל ובבית הכסא הדברים אשר בהם נשתתפנו עם הבהמות כאלו מתבייש על שהוא שותף לבהמות בזה. וארך רוח נגד החיונית. ומוחל על עלבונו כנגד הנפש המשכלת:
 
 
 ###### Midrash Shmuel on Avot 6:1:23
@@ -35467,7 +35603,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:23](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:23)
 
 
-**ומוחל על עלבונו**וא"ת הרי אמר ומלבשתו ענוה והתשובה כי לענוה תחלה ואמצע וסוף, תחלה להיות שפל רוח בפני כל אדם ולכבד את הכל כפי כבודו. אמצע עלובים ואינם עולבים שומעים חרפתם ואינם משיבים אבל אינם מוחלין על עלבונם. סוף מוחלים על עלבונם כאלו אינם בני העולם. משמח את הבריות הא', ומלבשתו הב', ומוחל הג', ולז"א ומגדלתו ומרוממתו כי מעתה הרי הוא דבק במי שאמר והיה העולם, והגורם לזאת שני דברים. האחד האמונה בשי"ת ובנעימותו. והב' מי שהשקה רמ"ח אבריו מתורת אלהיו והוא העוסק בתורה לשמה נחשב לו כאלו קיים כל הדברים לא יחסר דבר. והוא אומרו ומגדלתו ומרוממתו על כל המעשים כי אף מה שלא עשה נחשב לו כאלו קיים ועשה:
+**ומוחל על עלבונו** וא"ת הרי אמר ומלבשתו ענוה והתשובה כי לענוה תחלה ואמצע וסוף, תחלה להיות שפל רוח בפני כל אדם ולכבד את הכל כפי כבודו. אמצע עלובים ואינם עולבים שומעים חרפתם ואינם משיבים אבל אינם מוחלין על עלבונם. סוף מוחלים על עלבונם כאלו אינם בני העולם. משמח את הבריות הא', ומלבשתו הב', ומוחל הג', ולז"א ומגדלתו ומרוממתו כי מעתה הרי הוא דבק במי שאמר והיה העולם, והגורם לזאת שני דברים. האחד האמונה בשי"ת ובנעימותו. והב' מי שהשקה רמ"ח אבריו מתורת אלהיו והוא העוסק בתורה לשמה נחשב לו כאלו קיים כל הדברים לא יחסר דבר. והוא אומרו ומגדלתו ומרוממתו על כל המעשים כי אף מה שלא עשה נחשב לו כאלו קיים ועשה:
 
 
 ###### Midrash Shmuel on Avot 6:1:24
@@ -35507,7 +35643,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:28](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:28)
 
 
-**ומלבשתו ענוה ויראה**אפשר שהענוה ויראה הן הכנות לתקון הכח הכעסני והתאווני אל הכעסני תהיה הענוה הנזכר ואל התאוני תהיה היראה שהיא יראת החטא:
+**ומלבשתו ענוה ויראה** אפשר שהענוה ויראה הן הכנות לתקון הכח הכעסני והתאווני אל הכעסני תהיה הענוה הנזכר ואל התאוני תהיה היראה שהיא יראת החטא:
 
 
 ###### Midrash Shmuel on Avot 6:1:29
@@ -35515,7 +35651,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:29](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:29)
 
 
-**ומגלין לו רזי תורה**כלומר אחר שיהיה שלם במעלות הנזכרות באמצעות התורה אז מוסרין לו רבותיו סתרי תורה כי אם אינו שלם בחלק המעשי או שאינו עוסק בתירה לשמה דהא בהא תליא שהעסק בה לשמה יביאהו לשלמות המעשה ושלמות המעשה יביאהו לעסוק בה לשמה אז אין ראוי לגלות לו סתרי תורה:
+**ומגלין לו רזי תורה** כלומר אחר שיהיה שלם במעלות הנזכרות באמצעות התורה אז מוסרין לו רבותיו סתרי תורה כי אם אינו שלם בחלק המעשי או שאינו עוסק בתירה לשמה דהא בהא תליא שהעסק בה לשמה יביאהו לשלמות המעשה ושלמות המעשה יביאהו לעסוק בה לשמה אז אין ראוי לגלות לו סתרי תורה:
 
 
 ###### Midrash Shmuel on Avot 6:1:30
@@ -35531,7 +35667,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:31](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:31)
 
 
-**והוי צנוע וכו'**אפשר שתהיה צוואה שמצוה ר"מ אל העוסק בתורה על שלשה דברים שיזהר בהם אחר שיתגלו לו סתרי תורה והם הצניעות וארך רוח ומחילת העלבון:
+**והוי צנוע וכו'** אפשר שתהיה צוואה שמצוה ר"מ אל העוסק בתורה על שלשה דברים שיזהר בהם אחר שיתגלו לו סתרי תורה והם הצניעות וארך רוח ומחילת העלבון:
 
 
 ###### Midrash Shmuel on Avot 6:1:32
@@ -35595,7 +35731,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:39](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:39)
 
 
-**ונותנת לו מלכות וממשלה**פירוש ממשלה שמושל ביצרו ולבו חלל בקרבו כמו שאחז"ל אם פגע בך מנוול זה משכהו לבית המדרש אם אבן הוא נמוח אם ברזל הוא מתפוצץ וכו'.
+**ונותנת לו מלכות וממשלה** פירוש ממשלה שמושל ביצרו ולבו חלל בקרבו כמו שאחז"ל אם פגע בך מנוול זה משכהו לבית המדרש אם אבן הוא נמוח אם ברזל הוא מתפוצץ וכו'.
 
 
 ###### Midrash Shmuel on Avot 6:1:40
@@ -35611,7 +35747,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:41](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:1:41)
 
 
-**ונהנין ממנו עצה ותושיה**י"מ שחוזר לאנשים שזכר שנהנים ממנו בעצה אשר יתן להם והנך רואה שחסר בי"ת השימוש. אמנם הענין הוא כינוי לתורה שנקראת עצה ותושיה יש לה שמחה גדולה וכאלו היא מקבלת הנאה מזה האיש המתעסק בה כמו שאמר הכתוב משחקת בתבל ארצו וגומר כלומר שמא תאמר שלא היתה שמחה רק כשהיתה לפניו יתברך והיתה משחקת לפניו בכל עת אמנם בזה העולם השפל היא בדאגה לז"א משחקת בתבל ארצו וגם שעשועיו את בני אדם:
+**ונהנין ממנו עצה ותושיה** י"מ שחוזר לאנשים שזכר שנהנים ממנו בעצה אשר יתן להם והנך רואה שחסר בי"ת השימוש. אמנם הענין הוא כינוי לתורה שנקראת עצה ותושיה יש לה שמחה גדולה וכאלו היא מקבלת הנאה מזה האיש המתעסק בה כמו שאמר הכתוב משחקת בתבל ארצו וגומר כלומר שמא תאמר שלא היתה שמחה רק כשהיתה לפניו יתברך והיתה משחקת לפניו בכל עת אמנם בזה העולם השפל היא בדאגה לז"א משחקת בתבל ארצו וגם שעשועיו את בני אדם:
 
 
 ###### Midrash Shmuel on Avot 6:1:42
@@ -35662,7 +35798,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:2:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:2:1)
 
 
-**ראוי**להבין דכיון שהבת קול זאת באה להתרות לבני אדם שיעסקו בתורה תדיר היה ראוי שישמעו אותה כל העולם. לכן אפשר לומר שהענין הוא דרך משל לפי שהתורה ניתנה בהר חורב שהוא הר סיני ושם נשבעו כל ישראל לעסוק בה יומם ולילה א"כ כשישראל אינם עוסקים בתורה צריך שיחשוב האדם כאלו הר חורב בעצמו מכריז ואומר אוי להם לבריות מעלבונה של תורה והעלבון הוא זה שכיון שהתורה מאז היתה משתעשעת לפניו יתברך וכמ"ש הכתוב ואהיה אצלו אמון וגם המלאכים התאוו אותה ואמרו תנה הודך על השמים והשי"ת נתנה לבני האדם והשליך משמים ארץ את תפארתה והסירה מגבירה בהיותה חלק לבן אדם ילוד אשה וכל זה העלבון התורה סובלת אותו כאשר בני אדם עוסקים בה כי כן היה רצון קונם אמנם כאשר יתבטלו ממנה ויניחו אותה בקרן זוית בודאי כי אז תחיל תזעק בחבליה ואז השי"ת יתבע עלבונה מבני אדם:
+**ראוי** להבין דכיון שהבת קול זאת באה להתרות לבני אדם שיעסקו בתורה תדיר היה ראוי שישמעו אותה כל העולם. לכן אפשר לומר שהענין הוא דרך משל לפי שהתורה ניתנה בהר חורב שהוא הר סיני ושם נשבעו כל ישראל לעסוק בה יומם ולילה א"כ כשישראל אינם עוסקים בתורה צריך שיחשוב האדם כאלו הר חורב בעצמו מכריז ואומר אוי להם לבריות מעלבונה של תורה והעלבון הוא זה שכיון שהתורה מאז היתה משתעשעת לפניו יתברך וכמ"ש הכתוב ואהיה אצלו אמון וגם המלאכים התאוו אותה ואמרו תנה הודך על השמים והשי"ת נתנה לבני האדם והשליך משמים ארץ את תפארתה והסירה מגבירה בהיותה חלק לבן אדם ילוד אשה וכל זה העלבון התורה סובלת אותו כאשר בני אדם עוסקים בה כי כן היה רצון קונם אמנם כאשר יתבטלו ממנה ויניחו אותה בקרן זוית בודאי כי אז תחיל תזעק בחבליה ואז השי"ת יתבע עלבונה מבני אדם:
 
 
 ###### Midrash Shmuel on Avot 6:2:2
@@ -35702,7 +35838,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:2:6](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:2:6)
 
 
-**ואמר עוד והלוחות מעשה אלהים המה וכו'**כלומר ולא עוד אלא שמלבד העלבון הנזכר הוא מאבד ממנו הטובה הזאת שנאמר והלוחות מעשה אלהים המה וגו' אל תקרי חרות אלא חירות ללמדך שאין לך בן חורין אלא העוסק בתורה כלומר כי העוסק בתורה הוא נקרא בן חורין לפי שאין הנשמה משועבדת אל הגוף כלל כי אינו עוסק בדברים חומריים הצריכים אל החומר הגופני רק עוסק בדברי תורה אשר הם דברים רוחניים ונפשו של אדם מתאוה אליהם ואף אם כשיעסוק בד"ת הוא משעבד החומר אל הנשמה שעבודו הוא חירותו כי מזדכך חומרו ומקרב אותו אל הנשמה באופן כי אין לך בן חורין אלא מי שעוסק בתורה כי מי שהוא נבהל להון ועוסק בצרכי הגוף אין לך משועבד עבד כזה כי משעבד הנשמה אל הגוף וישכב אותה ויענה:
+**ואמר עוד והלוחות מעשה אלהים המה וכו'** כלומר ולא עוד אלא שמלבד העלבון הנזכר הוא מאבד ממנו הטובה הזאת שנאמר והלוחות מעשה אלהים המה וגו' אל תקרי חרות אלא חירות ללמדך שאין לך בן חורין אלא העוסק בתורה כלומר כי העוסק בתורה הוא נקרא בן חורין לפי שאין הנשמה משועבדת אל הגוף כלל כי אינו עוסק בדברים חומריים הצריכים אל החומר הגופני רק עוסק בדברי תורה אשר הם דברים רוחניים ונפשו של אדם מתאוה אליהם ואף אם כשיעסוק בד"ת הוא משעבד החומר אל הנשמה שעבודו הוא חירותו כי מזדכך חומרו ומקרב אותו אל הנשמה באופן כי אין לך בן חורין אלא מי שעוסק בתורה כי מי שהוא נבהל להון ועוסק בצרכי הגוף אין לך משועבד עבד כזה כי משעבד הנשמה אל הגוף וישכב אותה ויענה:
 
 
 ###### Midrash Shmuel on Avot 6:2:7
@@ -35817,7 +35953,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:3:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:3:1)
 
 
-**ראוי**להבין ראשונה אמאי לא תלה הדבר במלמד ולימא הכי מי שלימדו חבירו פרק א' וכו'. ועוד אמאי קאמר מחבירו ולא אמר מן האדם כענין איזהו חכם הלומד מכל אדם ועוד אמאי כרוכלא אזיל ותני חמשה דברים לימא הלומד מחבירו אפי' אות אחת וכו' וכששנה המשנה חלוקות שהם בזו אף זו מצינו שהגמרא נותנת צריכות כפול אי אשמעינן הא ה"א וכו' וכ"ש בנדון דידן שאינם חלוקות מחולפות בנושאים חלוקים כדי שנאמר שהן בזו אף זו ועוד שאם היה רוצה להשמיענו חלוקות רבות אמאי לא התחיל ממסכת' ולימא הכי הלומד מחבירו מסכתא אחת או פרק אחד וכו', ועוד קשה אמאי לא קאמר חייב לכבדו ומאי מלת צריך ומלת לנהוג ומלת בו, ועוד אמאי האריך באמרו בתחלה שכן מצינו בדוד וכו' ובתר עביד הק"ו והכי הל"ל צריך לנהג בו כבוד ק"ו מדוד מה דוד מלך ישראל שלא למד מאחיתופל וכו' הלומד מחבירו אינו דין וכו' ועוד להבין איך דריש ק"ו מדוד למי שלא למד אלא אות אחת דאיכא למפרך מה לדוד שלמד שני דברים תאמר במי שלא למד אלא אות אחת שיהא צריך לנהג בו כבוד והמפרשים פירשו שכאשר נעריך ערכו של דוד היות צדיק וישר ומלך ישראל ואחיתופל רשע ועם כל זה היה נוהג בו כבוד כפי ערך זה יוצא לנו שהלומד מחבירו שהוא שוה אליו ק"ו שצריך לנהג בו כבוד אפי' על אות אחת ואין דעתי נוחה מאלו הערכין משום דנימא דיו לבא מן הדין להיות כנדון מה שם בדוד היה על שלמד שני דברים אף בכל אדם צריך שני דברים ולא על אות אחת לבדו וענין הדיו נפקא לן ממרים שנא' ואביה ירוק ירק בפניה הלא תכלם ז' ימים ק"ו לשכינה י"ד יום ואעפ"כ אמר הכתוב תסגר שבעת ימים וא"כ אין מקום כלל לפי' המפרשים רק אם נאמר שברייתא זו אתיא כרבי טרפון דלית ליה דיו או שנאמר שאין זה ק"ו גמור רק מלתא בעלמא וכל זה דוחק:
+**ראוי** להבין ראשונה אמאי לא תלה הדבר במלמד ולימא הכי מי שלימדו חבירו פרק א' וכו'. ועוד אמאי קאמר מחבירו ולא אמר מן האדם כענין איזהו חכם הלומד מכל אדם ועוד אמאי כרוכלא אזיל ותני חמשה דברים לימא הלומד מחבירו אפי' אות אחת וכו' וכששנה המשנה חלוקות שהם בזו אף זו מצינו שהגמרא נותנת צריכות כפול אי אשמעינן הא ה"א וכו' וכ"ש בנדון דידן שאינם חלוקות מחולפות בנושאים חלוקים כדי שנאמר שהן בזו אף זו ועוד שאם היה רוצה להשמיענו חלוקות רבות אמאי לא התחיל ממסכת' ולימא הכי הלומד מחבירו מסכתא אחת או פרק אחד וכו', ועוד קשה אמאי לא קאמר חייב לכבדו ומאי מלת צריך ומלת לנהוג ומלת בו, ועוד אמאי האריך באמרו בתחלה שכן מצינו בדוד וכו' ובתר עביד הק"ו והכי הל"ל צריך לנהג בו כבוד ק"ו מדוד מה דוד מלך ישראל שלא למד מאחיתופל וכו' הלומד מחבירו אינו דין וכו' ועוד להבין איך דריש ק"ו מדוד למי שלא למד אלא אות אחת דאיכא למפרך מה לדוד שלמד שני דברים תאמר במי שלא למד אלא אות אחת שיהא צריך לנהג בו כבוד והמפרשים פירשו שכאשר נעריך ערכו של דוד היות צדיק וישר ומלך ישראל ואחיתופל רשע ועם כל זה היה נוהג בו כבוד כפי ערך זה יוצא לנו שהלומד מחבירו שהוא שוה אליו ק"ו שצריך לנהג בו כבוד אפי' על אות אחת ואין דעתי נוחה מאלו הערכין משום דנימא דיו לבא מן הדין להיות כנדון מה שם בדוד היה על שלמד שני דברים אף בכל אדם צריך שני דברים ולא על אות אחת לבדו וענין הדיו נפקא לן ממרים שנא' ואביה ירוק ירק בפניה הלא תכלם ז' ימים ק"ו לשכינה י"ד יום ואעפ"כ אמר הכתוב תסגר שבעת ימים וא"כ אין מקום כלל לפי' המפרשים רק אם נאמר שברייתא זו אתיא כרבי טרפון דלית ליה דיו או שנאמר שאין זה ק"ו גמור רק מלתא בעלמא וכל זה דוחק:
 
 
 ###### Midrash Shmuel on Avot 6:3:2
@@ -35841,7 +35977,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:3:4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:3:4)
 
 
-**ואמר שכן מצינו בדוד מלך ישראל וכו'**אפשר שמביא ראיה מק"ו מדוד בזה האופן שהתנא אינו רוצה לדרוש מק"ו רק שצריך לנהוג בו כבוד כלומר כבוד בעלמא לא שיעשנו כרבו ואלופו ומיודעו ולכן עתה הוא דורש הכי שאם דוד שלא למד אלא שני דברים בלבד ובשבילם עשה לו את כל הכבוד לקרוא רבו ואלופו ומיודעו בשביל אות אחת ק"ו הוא שצריך לנהוג בו כבוד בעלמא שהוא דבר מועט כי יותר מעלה היא אלו הג' על שני דברים שלמד מהיות נוהג בו כבוד בעלמא על אות אחת ואין כאן דיו כלל:
+**ואמר שכן מצינו בדוד מלך ישראל וכו'** אפשר שמביא ראיה מק"ו מדוד בזה האופן שהתנא אינו רוצה לדרוש מק"ו רק שצריך לנהוג בו כבוד כלומר כבוד בעלמא לא שיעשנו כרבו ואלופו ומיודעו ולכן עתה הוא דורש הכי שאם דוד שלא למד אלא שני דברים בלבד ובשבילם עשה לו את כל הכבוד לקרוא רבו ואלופו ומיודעו בשביל אות אחת ק"ו הוא שצריך לנהוג בו כבוד בעלמא שהוא דבר מועט כי יותר מעלה היא אלו הג' על שני דברים שלמד מהיות נוהג בו כבוד בעלמא על אות אחת ואין כאן דיו כלל:
 
 
 ###### Midrash Shmuel on Avot 6:3:5
@@ -35905,7 +36041,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:3:12](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:3:12)
 
 
-**ואין כבוד אלא לחכמים**נ"ל שרצה להביא ראיה אפי' לחכם שלא למד ממנו שצריך לנהוג בו כבוד כו' אלא לחכמים שנא' כבוד חכמים ינחלו. אח"כ מצאתי לחסיד ז"ל שפירש כן:
+**ואין כבוד אלא לחכמים** נ"ל שרצה להביא ראיה אפי' לחכם שלא למד ממנו שצריך לנהוג בו כבוד כו' אלא לחכמים שנא' כבוד חכמים ינחלו. אח"כ מצאתי לחסיד ז"ל שפירש כן:
 
 
 ###### Midrash Shmuel on Avot 6:3:13
@@ -35932,7 +36068,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:4:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:4:1)
 
 
-**אפשר**שעיקר אזהרה זו היא גם לעשיר אשר יש ספוק בידו להתענג בתענוגי העולם שלא ירגיל עצמו בהם כי לא יוכל ללמוד כפי הראוי מהתענג ומרוך. ועוד שנית שאם ירגיל עצמו בהם יוכרח לבטל עצמו מהלימוד כדי להרויח ממון לצורך הוצאתו כי רבה היא ע"כ הזהיר בדרך כלל לעשירים ולדלים ואמר פת במלח תאכל. ואמר ומים במשורה תשתה להודיע כי אפי' אם טבע האוכל מלח הוא צמא למים ומים רבים לא יוכלו לכבות את צמאו עם כל זה צוה ואמר ומים במשורה תשתה שהיא מדה קטנה בה תשתה ובזה רמז לשני דברים שיהיה מים ולא יין ובמשורה ולא לשבוע ואף אם המים הם קרים בטבעם ובפרט בימי הקור והשותה אותם היה צריך לפחות שלא ישכב על הארץ אלא על המטה כדי שיתחמם מעט ע"כ הזהיר ואמר ועל הארץ תישן ולא תחוש כלל. ומה שהוסיף עוד ואמר וחיי צער תחיה דקשה וכי מה שאמר עד עתה פת במלח וכו' אינם חיי צער אלא הכוונה לפי שעד עתה לא פרט אלא הדברים היותר הכרחיים שהם מאכל ומשתה ושינה אמנם יש דברים אחרים דלאו כי רוכלא ליזיל וליתני ולכן כלל כלל אחד ואמר וחיי צער תחיה על הסתם בכל הדברים כי זהו כלל גדול לתורה. או אפשר שחזר ואמר וחיי צער תחיה להבטיח לאדם שלא יעלה על לבו לאמר שאם כה יתנהג תכף יחלה וימות בחצי ימיו ולז"א וחיי צער תחיה כלומר אף אם הם חיי צער דע לך שתחיה ולא תמות כי אין זה גורם המיתה. ואמר ובתורה אתה עמל כלומר אף אם אמרתי לך שזו היא דרכה של תורה לא תחשוב שעם זה הסדר שסדרתי לך תכף ומיד הלימוד מהרה קל יבא מבלי עמל ויגיעה ואולי כאשר תראה שלא תלמוד מהרה תשים לאל מלתי לז"א ובתורה אתה עמל כלומר עם כל זה צריך שבתורה תהיה עמל ביגיעה רבה וכולי האי ואולי. עוד אמר ואם אתה עושה כן וכו' קשה להולמו שהם דברי מותר שאם כל דברי הברייתא היו נאמרים בלשון נסתר כך היא דרכה של תורה פת במלח לאכול ומים במשורה לשתות ועל הארץ לישן הוה שייך לומר בדרך נוכח אם אתה עושה כן יהיה צודק הלשון לפי שעתה היה מתחיל לדבר עם האדם לנוכח אמנם אחר שכל דבריו עד עתה היו בלשון צווי לנוכח תאכל תשתה תישן למה חזר ואמר עוד ואם אתה עושה כן והלא עד עתה עמו היה מדבר. ושמעתי אומרים כי אם העני יאכל פת במלח ומים במשורה ישתה ועל הארץ יישן משום שאין ידו משגת איש כזה לא יאמר עליו שהוא מאושר בעוה"ז ובעוה"ב שה"ז העני אינו בוחר זה הדרך בבחירתו רק בעל כרחו כי אין לאל ידו לכן אמר אם אתה עושה כן כלומר שתהיה אתה העושה הדבר הזה בבחירתך שאע"פ שיש לך עושר ונכסים להתענג עם האוכלים למעדנים ועם כל זה אתה הוא העושה כן אז אשריך בעוה"ז וטוב לך לעוה"ב עד כאן:
+**אפשר** שעיקר אזהרה זו היא גם לעשיר אשר יש ספוק בידו להתענג בתענוגי העולם שלא ירגיל עצמו בהם כי לא יוכל ללמוד כפי הראוי מהתענג ומרוך. ועוד שנית שאם ירגיל עצמו בהם יוכרח לבטל עצמו מהלימוד כדי להרויח ממון לצורך הוצאתו כי רבה היא ע"כ הזהיר בדרך כלל לעשירים ולדלים ואמר פת במלח תאכל. ואמר ומים במשורה תשתה להודיע כי אפי' אם טבע האוכל מלח הוא צמא למים ומים רבים לא יוכלו לכבות את צמאו עם כל זה צוה ואמר ומים במשורה תשתה שהיא מדה קטנה בה תשתה ובזה רמז לשני דברים שיהיה מים ולא יין ובמשורה ולא לשבוע ואף אם המים הם קרים בטבעם ובפרט בימי הקור והשותה אותם היה צריך לפחות שלא ישכב על הארץ אלא על המטה כדי שיתחמם מעט ע"כ הזהיר ואמר ועל הארץ תישן ולא תחוש כלל. ומה שהוסיף עוד ואמר וחיי צער תחיה דקשה וכי מה שאמר עד עתה פת במלח וכו' אינם חיי צער אלא הכוונה לפי שעד עתה לא פרט אלא הדברים היותר הכרחיים שהם מאכל ומשתה ושינה אמנם יש דברים אחרים דלאו כי רוכלא ליזיל וליתני ולכן כלל כלל אחד ואמר וחיי צער תחיה על הסתם בכל הדברים כי זהו כלל גדול לתורה. או אפשר שחזר ואמר וחיי צער תחיה להבטיח לאדם שלא יעלה על לבו לאמר שאם כה יתנהג תכף יחלה וימות בחצי ימיו ולז"א וחיי צער תחיה כלומר אף אם הם חיי צער דע לך שתחיה ולא תמות כי אין זה גורם המיתה. ואמר ובתורה אתה עמל כלומר אף אם אמרתי לך שזו היא דרכה של תורה לא תחשוב שעם זה הסדר שסדרתי לך תכף ומיד הלימוד מהרה קל יבא מבלי עמל ויגיעה ואולי כאשר תראה שלא תלמוד מהרה תשים לאל מלתי לז"א ובתורה אתה עמל כלומר עם כל זה צריך שבתורה תהיה עמל ביגיעה רבה וכולי האי ואולי. עוד אמר ואם אתה עושה כן וכו' קשה להולמו שהם דברי מותר שאם כל דברי הברייתא היו נאמרים בלשון נסתר כך היא דרכה של תורה פת במלח לאכול ומים במשורה לשתות ועל הארץ לישן הוה שייך לומר בדרך נוכח אם אתה עושה כן יהיה צודק הלשון לפי שעתה היה מתחיל לדבר עם האדם לנוכח אמנם אחר שכל דבריו עד עתה היו בלשון צווי לנוכח תאכל תשתה תישן למה חזר ואמר עוד ואם אתה עושה כן והלא עד עתה עמו היה מדבר. ושמעתי אומרים כי אם העני יאכל פת במלח ומים במשורה ישתה ועל הארץ יישן משום שאין ידו משגת איש כזה לא יאמר עליו שהוא מאושר בעוה"ז ובעוה"ב שה"ז העני אינו בוחר זה הדרך בבחירתו רק בעל כרחו כי אין לאל ידו לכן אמר אם אתה עושה כן כלומר שתהיה אתה העושה הדבר הזה בבחירתך שאע"פ שיש לך עושר ונכסים להתענג עם האוכלים למעדנים ועם כל זה אתה הוא העושה כן אז אשריך בעוה"ז וטוב לך לעוה"ב עד כאן:
 
 
 ###### Midrash Shmuel on Avot 6:4:2
@@ -35988,7 +36124,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:4:8](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:4:8)
 
 
-**ובתורה אתה עמל**כבר כתבתי פעמים רבות כי לא ידרוש הש"י ממנו ידיעת התורה כי אם כפי הכנת כל אחד ואחד, לזה כוון באומרו עמל כי לפום צערא אגרא לא לפי הלימוד וכן אמרו אשרי מי שעמלו בתורה, אשריך בעוה"ז אושר העוה"ז הוא דרך טבע ועל דרך שכר מהאל ית' דרך טבע כי זה הצדיק אשר הרגיל טבעו להיות שבע במעט לא יתאוה היתרונות וישמח בחלקו אם מעט ואם הרבה אבל מי שהוא משולח אל התאוות בבוא שנת בצורת ראוי הוא ללבוש שק ואפר וכמו שאמר הקיצו שכורים ובכו אבל הנזירים לא ידאגו בלקות הכרמים, ועז"א שהמע"ה צדיק אוכל לשובע נפשו מצורף כי יהיה מציאותו תלוי בדבר מועט מזה המציאות ומבואר בעצמו כי שלימות המלאכים על בני אדם יען אשר לא יצטרכו למה שיצטרך האדם למציאותו ואף הם חסרים בבחינת בוראם יתברך שמו כי הם תלוים בו והוא יתברך אינו תלוי בזולתו ואיזו מעלה יוכל להשיגה האדם בעולמו כי אם להפשיט עצמו מאלו התענוגים ומשה רבינו ע"ה ואליהו יוכיחו, דרך שכר מהאל ית' כמ"ש ולא ראיתי צדיק נעזב וגו' ובסוף לימודו כשיהיה השלימות מוטבע בגופו ישמח גם בתענוגים כי אז לא יזיקו לו, עכ"ל:
+**ובתורה אתה עמל** כבר כתבתי פעמים רבות כי לא ידרוש הש"י ממנו ידיעת התורה כי אם כפי הכנת כל אחד ואחד, לזה כוון באומרו עמל כי לפום צערא אגרא לא לפי הלימוד וכן אמרו אשרי מי שעמלו בתורה, אשריך בעוה"ז אושר העוה"ז הוא דרך טבע ועל דרך שכר מהאל ית' דרך טבע כי זה הצדיק אשר הרגיל טבעו להיות שבע במעט לא יתאוה היתרונות וישמח בחלקו אם מעט ואם הרבה אבל מי שהוא משולח אל התאוות בבוא שנת בצורת ראוי הוא ללבוש שק ואפר וכמו שאמר הקיצו שכורים ובכו אבל הנזירים לא ידאגו בלקות הכרמים, ועז"א שהמע"ה צדיק אוכל לשובע נפשו מצורף כי יהיה מציאותו תלוי בדבר מועט מזה המציאות ומבואר בעצמו כי שלימות המלאכים על בני אדם יען אשר לא יצטרכו למה שיצטרך האדם למציאותו ואף הם חסרים בבחינת בוראם יתברך שמו כי הם תלוים בו והוא יתברך אינו תלוי בזולתו ואיזו מעלה יוכל להשיגה האדם בעולמו כי אם להפשיט עצמו מאלו התענוגים ומשה רבינו ע"ה ואליהו יוכיחו, דרך שכר מהאל ית' כמ"ש ולא ראיתי צדיק נעזב וגו' ובסוף לימודו כשיהיה השלימות מוטבע בגופו ישמח גם בתענוגים כי אז לא יזיקו לו, עכ"ל:
 
 
 
@@ -35999,7 +36135,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:5:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:5:1)
 
 
-**אפשר**לפרש ולדייק מלת לעצמך שהיא מיותרת והכוונה שהשמיענו שגם אם מצינו שלפעמים טוב הוא לאדם שיבקש גדולה וכמו שמצינו במרדכי שהיה מבקש הגדולה בידים וכמאמרם ז"ל בפסוק ורצוי   לרוב אחיו היינו לפי שהיה להנאת כל ישראל לא להנאת עצמו כמ"ש הכתוב מנשאים את היהודים כי נפל פחד מרדכי עליהם, אמנם כאשר הגדולה היא לעצמך להנאתך ולטובתך אל תבקש אותה, ואמר אל תחמוד כבוד יותר מלמודך הכוונה לומר כי אין כבוד לאדם ככבוד הלימוד עצמו ואין לך ראוי שתחמוד כבוד אחר כלל יותר מהשגת הלמוד, ולפי הגרסאות שגורסים יותר מלמודך עשה הכוונה שהזהיר שיהיו מעשיו מרובים מחכמתו כלו' דלא מיבעי' שיקיים כל מה שיודע אלא אפי' בדברים אשר הוא מסופק ואינו יודע בהם הדין איך הוא יחמיר על עצמו כדי שלא יכשל באיסור של תורה. ועוד אמר ואל תתאוה לשולחנם וכו' הכוונה לפי שהיצה"ר מפתה את האדם בדברים שנראים דברי חסידות ודבריו שוא ודבר כזב וכמ"ש דוד המע"ה דברי פיו און ומרמה חדל להשכיל להיטיב, הכוונה מדבר על היצה"ר שכל דברי פיו הם און והם מדוברים במרמה כי נראים שהם דברי חסידות ואינו כן ודבריו לאדם הם אלה חדל להשכיל להיטיב כי מיעץ אותו אם תשתדל ללמוד ולהשכיל מעולם לא תוכל לקיים מצות צדקה ופדיון שבויים וכיוצא כי הלואי יהיה לך די מחסורך לכן שמע בקולי איעצך וחדל אתה מלהשכיל ותלך ותרויח נכסים כדי שתוכל להיטיב לאחרים בממונך ויהיו עניים בני ביתך והיו באוכלי שולחנך כי כן דרכם של בני מלכים שזנים ומפרנסים עניים רבים על שולחנם ולכן הזהיר התנא לאדם ואמר אל תתאוה לשולחנם של מלכים להיטיב לעניים שכל רעב ממנו יאכל כי תדע לך ששולחנך גדול משולחנם ואם שולחן המלכים כל רעב ממנו יאכל שולחנך גדול כי אתה זן את כל העולם כולו וכמאמרם ז"ל כל העולם כולו אינו ניזון אלא בשביל חנינא בני וכו', וכן כתרך גדול מכתרם כמו שמפרש אחר כך בברייתא שהמלכות בשלשים מעלות והתורה נקנית במ"ח דברים. ועוד תהי זאת נחמתך שכל הטוב אשר ייטיב ה' לך בזה העולם הם פירות המצות ופרי פירות אמנם השכר קיים לעתיד לבא, וז"ש ונאמן הוא בעל מלאכתך שישלם לך שכר פעולתך:
+**אפשר** לפרש ולדייק מלת לעצמך שהיא מיותרת והכוונה שהשמיענו שגם אם מצינו שלפעמים טוב הוא לאדם שיבקש גדולה וכמו שמצינו במרדכי שהיה מבקש הגדולה בידים וכמאמרם ז"ל בפסוק ורצוי   לרוב אחיו היינו לפי שהיה להנאת כל ישראל לא להנאת עצמו כמ"ש הכתוב מנשאים את היהודים כי נפל פחד מרדכי עליהם, אמנם כאשר הגדולה היא לעצמך להנאתך ולטובתך אל תבקש אותה, ואמר אל תחמוד כבוד יותר מלמודך הכוונה לומר כי אין כבוד לאדם ככבוד הלימוד עצמו ואין לך ראוי שתחמוד כבוד אחר כלל יותר מהשגת הלמוד, ולפי הגרסאות שגורסים יותר מלמודך עשה הכוונה שהזהיר שיהיו מעשיו מרובים מחכמתו כלו' דלא מיבעי' שיקיים כל מה שיודע אלא אפי' בדברים אשר הוא מסופק ואינו יודע בהם הדין איך הוא יחמיר על עצמו כדי שלא יכשל באיסור של תורה. ועוד אמר ואל תתאוה לשולחנם וכו' הכוונה לפי שהיצה"ר מפתה את האדם בדברים שנראים דברי חסידות ודבריו שוא ודבר כזב וכמ"ש דוד המע"ה דברי פיו און ומרמה חדל להשכיל להיטיב, הכוונה מדבר על היצה"ר שכל דברי פיו הם און והם מדוברים במרמה כי נראים שהם דברי חסידות ואינו כן ודבריו לאדם הם אלה חדל להשכיל להיטיב כי מיעץ אותו אם תשתדל ללמוד ולהשכיל מעולם לא תוכל לקיים מצות צדקה ופדיון שבויים וכיוצא כי הלואי יהיה לך די מחסורך לכן שמע בקולי איעצך וחדל אתה מלהשכיל ותלך ותרויח נכסים כדי שתוכל להיטיב לאחרים בממונך ויהיו עניים בני ביתך והיו באוכלי שולחנך כי כן דרכם של בני מלכים שזנים ומפרנסים עניים רבים על שולחנם ולכן הזהיר התנא לאדם ואמר אל תתאוה לשולחנם של מלכים להיטיב לעניים שכל רעב ממנו יאכל כי תדע לך ששולחנך גדול משולחנם ואם שולחן המלכים כל רעב ממנו יאכל שולחנך גדול כי אתה זן את כל העולם כולו וכמאמרם ז"ל כל העולם כולו אינו ניזון אלא בשביל חנינא בני וכו', וכן כתרך גדול מכתרם כמו שמפרש אחר כך בברייתא שהמלכות בשלשים מעלות והתורה נקנית במ"ח דברים. ועוד תהי זאת נחמתך שכל הטוב אשר ייטיב ה' לך בזה העולם הם פירות המצות ופרי פירות אמנם השכר קיים לעתיד לבא, וז"ש ונאמן הוא בעל מלאכתך שישלם לך שכר פעולתך:
 
 
 ###### Midrash Shmuel on Avot 6:5:2
@@ -36015,7 +36151,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:5:3](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:5:3)
 
 
-**ועוד אמר ואל תחמוד כבוד יותר מלימודך לומר**כי האדם צריך שיחמוד כבוד כשיעור לימודו וידיעתו ר"ל שיכבדוהו כפי ערך ידיעת לימודו כי שיעור הכבוד הזה הוא כבוד התורה ואם יפחתו ממנו הרי נוגעים בכבוד התורה אמנם היות האדם חומד כבוד יותר מהכבוד הראוי אל ערך ידיעתו הרי זה נקרא חומד כבוד וגדולה לעצמו ולגופו. אי נמי הכוונה אל תחמוד כבוד יותר מן הכבוד אשר אתה מלומד בו דכיון שעלה לא ירד, אמנם להיותך חומד כבוד יותר מן הכבוד אשר אתה מלומד בו אינו מן הראוי וזהו יותר מלימודך דקאמר:
+**ועוד אמר ואל תחמוד כבוד יותר מלימודך לומר** כי האדם צריך שיחמוד כבוד כשיעור לימודו וידיעתו ר"ל שיכבדוהו כפי ערך ידיעת לימודו כי שיעור הכבוד הזה הוא כבוד התורה ואם יפחתו ממנו הרי נוגעים בכבוד התורה אמנם היות האדם חומד כבוד יותר מהכבוד הראוי אל ערך ידיעתו הרי זה נקרא חומד כבוד וגדולה לעצמו ולגופו. אי נמי הכוונה אל תחמוד כבוד יותר מן הכבוד אשר אתה מלומד בו דכיון שעלה לא ירד, אמנם להיותך חומד כבוד יותר מן הכבוד אשר אתה מלומד בו אינו מן הראוי וזהו יותר מלימודך דקאמר:
 
 
 ###### Midrash Shmuel on Avot 6:5:4
@@ -36023,7 +36159,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:5:4](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:5:4)
 
 
-**ואל תתאוה לשולחנם של מלכים**כלומר לעלות במעלה להיות מאוכלי שולתנן של מלכי הורדוס כי דע לך ששולחנך גדול משולחנם כי על השולחן שלך נאמר זה השולחן אשר לפני ה', ועוד שכתרך גדול מכתרם ולא זו בלבד אלא היית בהיכל המלך מאוכלי שלחנו היית אוכל עולמך בחייך לא כן עתה כי הכל שמור לך לעולם הבא וזה שאמר ונאמן הוא בעל מלאכתך שישלם לך שכר פעולתך:
+**ואל תתאוה לשולחנם של מלכים** כלומר לעלות במעלה להיות מאוכלי שולתנן של מלכי הורדוס כי דע לך ששולחנך גדול משולחנם כי על השולחן שלך נאמר זה השולחן אשר לפני ה', ועוד שכתרך גדול מכתרם ולא זו בלבד אלא היית בהיכל המלך מאוכלי שלחנו היית אוכל עולמך בחייך לא כן עתה כי הכל שמור לך לעולם הבא וזה שאמר ונאמן הוא בעל מלאכתך שישלם לך שכר פעולתך:
 
 
 ###### Midrash Shmuel on Avot 6:5:5
@@ -36063,7 +36199,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:5:9](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:5:9)
 
 
-**אשריך בעולם הזה**קשה לי ואיך יהיה מאושר בעוה"ז והוא אוכל פת וכו' וחי חיי צער וכן יש להקשות אצל ששולחנך גדול משולחנם ואם תאמר זה בעוה"ב אינו שלא אמר שנאמן אלא ונאמן. וי"ל כי בא להורות כי כל מה שכתוב בתורה מהיעודים הגופיים אינם עיקר השכר של התורה והמצות רק הכל הכנה לבד כמ"ש כל המחלה וגו' וימות המשיח הם הכנה אל לומדי תורה ועליהם אמר אשריך בעוה"ז ואמר ששולחנך כנגד המתאוה וכתרך כנגד החיונית ונאמן כנגד השכלית הה"ד למען תחיון ורביתם ובאתם וטעם גדול בשלחן וכתר כי הם בהכרח ואתה ברצון עכ"ל:
+**אשריך בעולם הזה** קשה לי ואיך יהיה מאושר בעוה"ז והוא אוכל פת וכו' וחי חיי צער וכן יש להקשות אצל ששולחנך גדול משולחנם ואם תאמר זה בעוה"ב אינו שלא אמר שנאמן אלא ונאמן. וי"ל כי בא להורות כי כל מה שכתוב בתורה מהיעודים הגופיים אינם עיקר השכר של התורה והמצות רק הכל הכנה לבד כמ"ש כל המחלה וגו' וימות המשיח הם הכנה אל לומדי תורה ועליהם אמר אשריך בעוה"ז ואמר ששולחנך כנגד המתאוה וכתרך כנגד החיונית ונאמן כנגד השכלית הה"ד למען תחיון ורביתם ובאתם וטעם גדול בשלחן וכתר כי הם בהכרח ואתה ברצון עכ"ל:
 
 
 ###### Midrash Shmuel on Avot 6:5:10
@@ -36098,7 +36234,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:6:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:6:1)
 
 
-**צריך**להבין אמאי בתורה נקט דברים ובמלכות ובכהונה מעלות כי בודאי הכינוי של מעלות שהזכיר במלכות הוא נמשך אל הכהונה ג"כ. והענין הוא כי רצה להודיענו גודל מעלת התורה על המלכות ועל הכהונה בשני פנים, הא' במנין ובכמות הדברים שהתורה היא במ"ח דברים והמלכות בשלשים והכהונה בכ"ד, ואף גם זאת שנית באיכותו כי המלכות והכהונה היא במעלות והתורה בדברים, והכוונה שהמעלות של המלכות הם מפורשים בבריי' מאי נינהו ואמר כסף וזהב נשים ועבדים שפחות בתים כרמים גנות ופרדסים וכיוצא באלו מונה והולך עד ל' ואלו הם נקראים מעלות כי הם דברים של מעלה שררה וחשיבות והם כולם דברים חיצוניים מגוף ומנפש האדם ולא קנאם בהשתדלותו וחריצותו כי הכסף והזהב והעבדים והשפחות וכן כולם אפי' ירשם מאביו הרי יש בו השלשים מעלות של המלכות עם היות כי לא כחו ועוצם ידו עשה לו את החיל הזה, לא כן בתורה כי אינם מעלות חיצוניות רק הם דברים שהוא קנאם קנין גמור בנפשו ולא קראם מעלות כי אדרבה כולם הם הכנעה ושפלות כמו שאמר באימה במורא בענוה וכו' הרי בזה רמז גדולה שיש לתורה על המלכות ועל הכהונה כי כן תמצא כי איכות כל הדברים של הכהונה הם גם כן מעלות חיצוניות שניתנו לכהנים לא שקנאם הכהן בהשתדלותו וחריצותו וכבר מנו אותם בברייתא שהם עשרה במקדש ועשרה בגבולין וארבעה בירושלים, עשרה במקדש חטאת אשם זבחי שלמי צבור חטאת העוף וכו', ועשרה בגבולין תרומה תרומת מעשר חלה וכו' הרי שכלם הם מעלות ומתנות נתונים נתונים לאהרן ולבניו לא דברים נקנים לכל כהן וכהן בהשתדלותו, והתחיל לפרש אותם אחת לאחת, האחד בלמוד כלומר בהיותו לומד לעולם כי איזהו חכם הלמד מכל האדם ולעולם מחשיב את עצמו שהוא חסר וחושק לעולם ללמוד יותר זה ישיג מעלת התורה לפי שלעולם הוא צמא למים. גם אפשר שרמז על ענין הלמוד שהוא להקשות קושיות והויות כדי להבין המשניות. גם אפשר שרמז באומרו בלמוד כי לא יהיה לו עסק אחר רק לימוד התורה אמנם אם ירצה לאחוז בזה ובזה ולעסוק בסחורה וללמוד לא יקנה קנין התורה. הב' בשמיעת האזן כלומר שיטה אזנו לדברי רבותיו ואם יאטם אזנו מלשמוע לקול מוריו אפי' שעה אחת אפשר כי באותה השעה נאבדה ממנו מרגלית טובה. גם אפשר שרמז לאדם שאין התורה נקנית רק בשמיעת האוזן כלומר במה ששמע מרבו אמנם אם לא שמע באותו הענין שום דבר אינו רשאי לומר מדעתו כלום כמו שמצינו בספר הזוהר פעמים רבות דקאמר לא שמענא ולא אימא ועל כן הזהירו על שמיעת האזן כי מבלתה אי אפשר לו לומר שום דבר רק על מה שלא שמע יאמר לא שמעתי. הג' היא בעריכת שפתים כי כל מה שלומד צריך שיחזור עליו תמיד ויוציא הדברים בשפתיו וכמ"ש ז"ל כי חיים הם למוצאיהם למוציאיהם בפה, ואמר בעריכת שפתים ולא אמר בהוצאת שפתים כלישנא דקרא לרמוז כי לא די במה שיוציאם בפיו פעם או שתים רק צריך שיחזור אותו פעמים רבות עד שתהיה ערוכה בפיו ובשפתיו וכן מצינו במס' כתובות בפרק נערה דקאמר תנא מניה ארבעין זמנין ודמי ליה כמאן דמנחא ליה בכיסתיה. גם אפשר שרמז שכאשר יחזור הדברים בעל פה לא יחזור אותם בהירות ובלבול רק יערוך ויסדר כל חלקיו כל חלוקה וחלוקה במקומה וסדרה וכל דבר דבור על אפניו וזה לשון עריכה כשלחן ערוך לפניו. גם אפשר שרצה לרמוז גודל ההתמדה בחזרת למודו ולזה לא אמר בהוצאה בפה כלישנא דקרא למוציאיהם בפה לפי שבפה יש חמשה מוצאות הגרון החיך הלשון השינים השפתים וכאשר יחזור האדם בקול רם יורגשו לעין כל החמשה מוצאות שבפה על ידי חיתוך האותיות ולפי שפעמים ימצא האדם בין אנשים או במקום אשר לא יוכל לחזור בקול רם ומכל מקום אין ראוי שיהיה יושב ובטל לכן אמר שיחזור בעריכת שפתים כלומר בלחש כי רחושי מרחשן שפוותיה בלחש ואף אם לא יוכר רק נענוע השפתים לבד כמו שנאמר בחנה רק שפתיה נעות וקולה לא ישמע עם כל זה יהיו שפתיו נעות ובהתמדה גדולה כזו בחזרת למודו יתקיים בידו. הד' בכוונת הלב בשכלות הלב כי הכל א'. הודיענו כי כאשר יחזור למודו על פה שלא יהיה בלא הבנת הדברים כמצות אנשים מלומדה כי אז ישתכח ממנו במהרה אלא יערוך אותו על שפתיו בכוונת הלב ובשכלות הלב ויבין בהבנת הדברים אשר הוא מוציא מתוך פיו. ואל זה כוון מה שאמר הכתוב כי קרוב אליך הדבר מאד בפיך ובלבבך וגו' כלומר תדע אימתי קרוב אליך הדבר כמאן דמנחא בכיסתיה כאשר תחזור בפיך ובלבבך כלומר שיש שם עריכת שפתים וכוונת הלב כי עריכת שפתים בלא כוונת הלב איננה שוה לו, ואל זה כוון שלמה הע"ה במ"ש לב חכם ישכיל פיהו ועל שפתיו יוסיף לקח כלומר כי כאשר יכוין בכוונת הלב ישכיל את פיהו במה שהוא קורא על פה כי הפה שליח הלב וגם הלב הנזכר על שפתיו של החכם יוסיף לקח כי כאשר תהיה עריכת שפתיו בכוונת הלב אז על שפתיו יוסיף לקח שיהיה לוקח על פה על שפתיו יותר ויותר ועל זה סמך התנא אל עריכת שפתים כוונת הלב ושכלות הלב כי הכל דבר אחד. הה' באימה כלומר שתהיה אימת רבו עליו, וגם שתהיה אימת השכינה עליו כי השכינה היא שם כמו ששנינו שנים שיושבים ועוסקים בתורה שכינה שרויה ביניהם וכו' מנין אפי' אחד שנאמר וכו' באופן שכיון שהוא עומד לפני השכינה צריך שיהיה עומד באימה ובשכר זה מתגלין לו רזי תורה. הו' בענוה שצריך שיהיה שפל רוח בפני כל אדם כי לכך זכה משה שניתנה תורה על ידו לפי שהיה ענו מכל האדם אשר על פני האדמה. ועוד שבהיותו שפל רוח ילמוד מכל אדם אפי' ממי שהוא קטן הערך כמש"ה מכל מלמדי השכלתי. הז' ביראה הלא היא יראת שמים כי כן שנינו כל שיראת חטאו קודמת לחכמתו חכמתו מתקיימת וכן כתוב ראשית חכמה יראת ה'. ואפשר שרצה לומר שגם עם הענוה תשתתף היראה כלומר כי הוא ענו ושפל בפני כל אדם בהיות יראת כל אדם על פניו בחושבו כי כל אדם הוא חשוב ממנו, אמנם מי שהוא ענו בחושבו כי הוא ממדת חסידות אמנם לפי האמת הוא מעלה בדעתו שהוא חשוב מהם זו אינה ענוה גמורה. הח' בשמחה שאם אינו לומד בשמחה והתורה היא עליו לטורח סוף סוף יפרוש מן הלימוד וילאה לשוא אמנם כאשר ילמד בשמחה ובשירים אז באהבתה ישגה תמיד והתורה והשמחה אחים הם ולא יתפרדו כי פקודי ה' ישרים משמחי לב, ועוד שהיא בעצמה היתה שעשועיו של הקב"ה כמ"ש ואהיה שעשועים יום יום משחקת לפניו בכל עת וכיון ששחוק עשה לה אלהים אינה שורה במקום עצבות אלא במקום שמחה. הט' והי' וי"א אלה הם, בשמוש חכמים, בדקדוק חברים, בפלפול תלמידים, הכוונה כי האדם יושלם בלימוד התורה על ידי שלשה אלה הלא הם רבותיו וחביריו ותלמידיו וכמאמרם ז"ל הרבה למדתי מרבותי ויותר מחבירי ומתלמידי יותר מכלם, וכנגד חלוקת רבותיו אמר בשימוש חכמים כי צריך שילמד מן הרב וזה לא בדרך עראי אלא בדרך קבע ולזה נקט בשימוש חכמים להורות שיהיה בקבע בבית הרב לשמשו לא ימוש מתוך האהל כי אפי' בעת שמשמשו הוא לומד ממנו שאפי' שיחתן של תלמידי חכמים צריכה לימוד ועל זה אמרו גדולה שימושה יותר מלימודה לפי שבשימוש ימצאו שתיהן לימוד ושימוש. ובהיות כי יותר לומד האדם מחביריו ממה שלומד מרבותיו וכמאמרם ז"ל באומרו ויותר מחבירי אפשר שזה רמז לנו בכאן באומרו בחברים לישנא דדקדוק כי על ידי הדקדוק מהחברים הוא לומד לדקדק בתורה דקדוקים דקים וגם אמרו ז"ל ומתלמידי יותר מכלם נקט בתלמידים לישנא דפלפול כי הפלפול אין למעלה הימנו בלימוד התורה כי משיג להיות מחודד ומפולפל שכמו שהפלפול הוא חד עד מאד כן הפלפול הוא על ידי חידוד ועל ידי הפלפול מתברר האמת והוא יותר מדוקדק על כן נקט בתלמידים פלפול כי מתלמידי יותר מכלם. וגם אפשר לפי שכאשר יתעסקו החברים בדברי תורה בדקדוק מעט שמדקדק החבר הם מובנים דבריו לחבריו באין אומר ואין דברים אמנם התלמידים אשר עדיין צריך להם כדי להבינם ההלכה לפלפל בהם ולהקשות בהויות והטעות כדי שיבינו, על כן נקט בתלמידים לשון פלפול ובחברים דקדוק. הי"ב בישוב הכוונה שאם שאלו ממנו שום שאלה לא ישיב במהרה עד שיתיישב בדבר במיתון רב כי הוא עמוק עמוק מי ימצאנו אם לא בישוב רב על דרך הוו מתונים בדין, ואית דגרסי בישיבה והענין הוא כי מי שאינו לומד בישיבה לא ירד לעומקה של הלכה כי ההלכה לא תתברר ותתלבן כי אם בלומדו בישיבה וכמאמר התנא מרבה ישיבה מרבה חכמה. הי"ג במקרא במשנה כלומר שצריך שיהיה בקי בהן בפירוש המקרא והמשנה שהם היסוד אשר בית הלמוד נכון עליהם ואיך יוכל לבנות הבית מבלי יסוד, על כן אמר שאין התורה נקנית אלא שיהיה בקי במקרא ובמשנה. הי"ד בטהרה כי צריך שיטהר את עצמו ממחשבות והרהורים רעים ומצינו כי כאשר אמרו בן ט"ו לגמרא תכף סמכו אליו בן שמונה עשרה לחופה כי צריך שתכף ישא אשה כדי שלא יהרהר הרהורים רעים ויבא לידי טומאה בלילה כי התורה טהורה וקדושה ואינה חלה במקום טומאה וכמאמר החכם אנא נסיבנא בשיתסר ואי הוה נסיבנא בארביסר הוה אמינא גירא בעינא דשטנא הרי שהיה רוצה לינשא בארביסר שנה אחת קודם הכנסו בגמרא כי הוא תועלת רב ללמוד בטהרה. הט"ו במיעוט שינה שיקום בחצי הלילה לעסוק בתורה כמו שאמר הכתוב חצות לילה אקום להודות לך וגו' ורבו מספור הפעמים אשר הזהירו בספר הזוהר על זה דליקום אינש בפלגות ליליא למלעי באורייתא וכו' כי השכינה עם כל הצדיקים אשר בגן עדן מקשיבים לקולו כמו שאמר הכתוב חברים מקשיבים לקולך השמיעני ואותה השעה היא מוצלחת לענין הלימוד, ועוד כי כאשר האדם הוא ישן הוא נאחז באילנא דמותא כי השינה אחת מששים במיתה והתורה היא אילנא דחיי כד"א עץ חיים היא למחזיקים בה ועל כן הם הפכיים זה מזה ואם האדם אוהב השינה ונאחז בה גם אחר שיקוץ משנתו לא יוכל ליאחז באילנא דחיי ועל זה אמר הכתוב אל תאהב שנה פן תורש פקח עיניך ושבע לחם הכוונה כי ידוע שאין עושר כעושר התורה ואם יאהב השינה יתבטל מדברי תורה ויורש ממנה וז"ש אל תאהב שנה פן תורש ולא מבעיא שלא תאהב השינה כדי ליתן לכתחלה שינה לעיניך אף אם לא אנסתך שינה אלא אף אם אנסתך שינה ועיניך כבדו בשינה ובתרדמה אעפ"כ פקח עיניך כלומר פקח אותם על כרחם ושבע לחם זו לחמה של תורה. הי"ו במיעוט שיחה והכוונה כל מציאות שיחה אם שיחת חולין כמו שאמר הכתוב ודברת בם ודרשו ז"ל בם ולא בדברים בטלים, ואפי' בענין הלימוד מצינו שאמרו כל ימי גדלתי בין החכמים ולא מצאתי לגוף טוב משתיקה ואם הדבור כסף השתיקה זהב ואף אם אי אפשר בלא שיחה ימעט בה כל מה שיוכל וכך היא דרכה של תורה עצמה למעט ולקצר בדבריה כי כמה דינין וכמה הלכות מגלה אותם בוא"ו יתירה או באות יתירה שלא רצה להאריך ולהרבות בשיחה כן האדם העוסק בה יעשה כמוה ואפי' כשהוא לומד ימעט בשיחה ובדיבור וילמד בלשון קצרה נקיה וקלה. הי"ז במיעוט סחורה כי אין התורה מצויה בתגרים ובסוחרים יורדי הים באניות כמו שאמר הכתוב ולא מעבר לים היא. ואמר במיעוט סחורה ולא אמר בלא סחורה כי אי אפשר בלא סחורה כלל כי כל תורה שאין עמה מלאכה סופה בטלה רק יעשה באופן זה שיהא ממעט בעסק ויעסוק בתורה וזהו במיעוט סחורה דקאמר ומה שאמר במיעוט סחורה ולא קאמר במיעוט מלאכה לפי שהמלאכה הוא טורח שטורח בגופו ומתיש את כחו ופשיטא שהוא מאליו ימעט בה ואם הוצרך להזהיר הוא במלאכת הסחורה שאין בה טורח ואדרבה האדם מתעדן בה עליה הוצרך להזהיר ולומר במיעוט סחורה. הי"ח במיעוט שחוק, וקשה כי הוה ליה למימר בלא שחוק כי לפי הנראה טוב העדרו ממציאותו, אלא הענין הוא כי מצינו בגמרא שמביאים מילי דבדיחותא כי בזה מתרחבת דעתו כדי לחזור ללימודו באופן כי מיעוטו הוא טוב ועל רבויו נאמר שחוק וקלות ראש מרגילין לערוה. הי"ט במיעוט תענוג לכאורה נראה כי קשה עם מה ששנינו כך היא דרכה של תורה פת במלח ומים במשורה וחיי צער תחיה ועל הארץ תישן וכל אלו הם עינויים לא מיעוט תענוג ומכאן יש סעד וסיוע למה שפירשו במאמר כך היא דרכה של תורה כי אינו מדבר עם העשירים רק עם העני הכוונה שלא ישיג רק פת במלח וכו' עם כל זה לא ימנע עצמו מלמוד התורה אמנם מי שהוא עשיר ואוכל בשר ויין כדי להוסיף בו כח לעסוק בתורה אז טוב לו בתנאי שלא יכנס במחיצת ריבוי התענוגים, על כן אמר במיעוט תענוג כי מיעוטו טוב וריבויו רע. הכ' במיעוט דרך ארץ כאן הוא תשמיש המטה כי הוא נקרא דרך ארץ כמ"ש בבנות לוט ואיש אין בארץ לבא עלינו כדרך כל הארץ וכן נהגו לכתוב בכתובה ומיעל לותיכי כאורח כל ארעא שהוא תרגום של דרך ארץ כי כל ברואים התחתונים במאכליהם ובמשתיהם ובכל דבריהם הם משונים זה מזה לא ראי זה כראי זה כ"א לדרכו פונה כפי ערכו ולפי חומרו ולפי שכלו אמנם בענין התשמיש הוא דרך ותל שהכל פונים בו וכל אחד ואחד מהנבראים אשר בארץ המה יתאוו תאוה לבוא על בת זוגו באופן שזה הוא דרך כל הארץ באדם. ועוד אפשר שנקרא דרך ארץ לפי שעיקר הדרך ארץ תלוי בענין התשמיש שהוא דבר אשר נפש כל בשר מחמדתו וצריך האדם שיתנהג בזה הענין בדרך ארץ כדי שלא יהיה פרוץ בעריות כי ידוע מה שאמרו ז"ל אבר קטן יש באדם משביעו רעב מרעיבו שבע ועל כן שמו רז"ל חק וזמן שלא ישנו את תפקידם כל אחד ואחד כפי כחו הגמלים והספנים וכו' ות"ת מליל שבת לליל שבת וזה הוא דרך ארץ שיגדור עצמו במתג ורסן בל קרוב אל האשה כי אם בזמן הקבוע, ועתה השמיענו התנא כי הרוצה לקנות קנין שלם בתורה צריך שיכנס בזה לפנים מן השורה ויגדר עצמו ויקדש עצמו במותר לו וימעט אפי' במה שהוא דרץ ארץ וזהו במיעוט דרך ארץ דקאמר:
+**צריך** להבין אמאי בתורה נקט דברים ובמלכות ובכהונה מעלות כי בודאי הכינוי של מעלות שהזכיר במלכות הוא נמשך אל הכהונה ג"כ. והענין הוא כי רצה להודיענו גודל מעלת התורה על המלכות ועל הכהונה בשני פנים, הא' במנין ובכמות הדברים שהתורה היא במ"ח דברים והמלכות בשלשים והכהונה בכ"ד, ואף גם זאת שנית באיכותו כי המלכות והכהונה היא במעלות והתורה בדברים, והכוונה שהמעלות של המלכות הם מפורשים בבריי' מאי נינהו ואמר כסף וזהב נשים ועבדים שפחות בתים כרמים גנות ופרדסים וכיוצא באלו מונה והולך עד ל' ואלו הם נקראים מעלות כי הם דברים של מעלה שררה וחשיבות והם כולם דברים חיצוניים מגוף ומנפש האדם ולא קנאם בהשתדלותו וחריצותו כי הכסף והזהב והעבדים והשפחות וכן כולם אפי' ירשם מאביו הרי יש בו השלשים מעלות של המלכות עם היות כי לא כחו ועוצם ידו עשה לו את החיל הזה, לא כן בתורה כי אינם מעלות חיצוניות רק הם דברים שהוא קנאם קנין גמור בנפשו ולא קראם מעלות כי אדרבה כולם הם הכנעה ושפלות כמו שאמר באימה במורא בענוה וכו' הרי בזה רמז גדולה שיש לתורה על המלכות ועל הכהונה כי כן תמצא כי איכות כל הדברים של הכהונה הם גם כן מעלות חיצוניות שניתנו לכהנים לא שקנאם הכהן בהשתדלותו וחריצותו וכבר מנו אותם בברייתא שהם עשרה במקדש ועשרה בגבולין וארבעה בירושלים, עשרה במקדש חטאת אשם זבחי שלמי צבור חטאת העוף וכו', ועשרה בגבולין תרומה תרומת מעשר חלה וכו' הרי שכלם הם מעלות ומתנות נתונים נתונים לאהרן ולבניו לא דברים נקנים לכל כהן וכהן בהשתדלותו, והתחיל לפרש אותם אחת לאחת, האחד בלמוד כלומר בהיותו לומד לעולם כי איזהו חכם הלמד מכל האדם ולעולם מחשיב את עצמו שהוא חסר וחושק לעולם ללמוד יותר זה ישיג מעלת התורה לפי שלעולם הוא צמא למים. גם אפשר שרמז על ענין הלמוד שהוא להקשות קושיות והויות כדי להבין המשניות. גם אפשר שרמז באומרו בלמוד כי לא יהיה לו עסק אחר רק לימוד התורה אמנם אם ירצה לאחוז בזה ובזה ולעסוק בסחורה וללמוד לא יקנה קנין התורה. הב' בשמיעת האזן כלומר שיטה אזנו לדברי רבותיו ואם יאטם אזנו מלשמוע לקול מוריו אפי' שעה אחת אפשר כי באותה השעה נאבדה ממנו מרגלית טובה. גם אפשר שרמז לאדם שאין התורה נקנית רק בשמיעת האוזן כלומר במה ששמע מרבו אמנם אם לא שמע באותו הענין שום דבר אינו רשאי לומר מדעתו כלום כמו שמצינו בספר הזוהר פעמים רבות דקאמר לא שמענא ולא אימא ועל כן הזהירו על שמיעת האזן כי מבלתה אי אפשר לו לומר שום דבר רק על מה שלא שמע יאמר לא שמעתי. הג' היא בעריכת שפתים כי כל מה שלומד צריך שיחזור עליו תמיד ויוציא הדברים בשפתיו וכמ"ש ז"ל כי חיים הם למוצאיהם למוציאיהם בפה, ואמר בעריכת שפתים ולא אמר בהוצאת שפתים כלישנא דקרא לרמוז כי לא די במה שיוציאם בפיו פעם או שתים רק צריך שיחזור אותו פעמים רבות עד שתהיה ערוכה בפיו ובשפתיו וכן מצינו במס' כתובות בפרק נערה דקאמר תנא מניה ארבעין זמנין ודמי ליה כמאן דמנחא ליה בכיסתיה. גם אפשר שרמז שכאשר יחזור הדברים בעל פה לא יחזור אותם בהירות ובלבול רק יערוך ויסדר כל חלקיו כל חלוקה וחלוקה במקומה וסדרה וכל דבר דבור על אפניו וזה לשון עריכה כשלחן ערוך לפניו. גם אפשר שרצה לרמוז גודל ההתמדה בחזרת למודו ולזה לא אמר בהוצאה בפה כלישנא דקרא למוציאיהם בפה לפי שבפה יש חמשה מוצאות הגרון החיך הלשון השינים השפתים וכאשר יחזור האדם בקול רם יורגשו לעין כל החמשה מוצאות שבפה על ידי חיתוך האותיות ולפי שפעמים ימצא האדם בין אנשים או במקום אשר לא יוכל לחזור בקול רם ומכל מקום אין ראוי שיהיה יושב ובטל לכן אמר שיחזור בעריכת שפתים כלומר בלחש כי רחושי מרחשן שפוותיה בלחש ואף אם לא יוכר רק נענוע השפתים לבד כמו שנאמר בחנה רק שפתיה נעות וקולה לא ישמע עם כל זה יהיו שפתיו נעות ובהתמדה גדולה כזו בחזרת למודו יתקיים בידו. הד' בכוונת הלב בשכלות הלב כי הכל א'. הודיענו כי כאשר יחזור למודו על פה שלא יהיה בלא הבנת הדברים כמצות אנשים מלומדה כי אז ישתכח ממנו במהרה אלא יערוך אותו על שפתיו בכוונת הלב ובשכלות הלב ויבין בהבנת הדברים אשר הוא מוציא מתוך פיו. ואל זה כוון מה שאמר הכתוב כי קרוב אליך הדבר מאד בפיך ובלבבך וגו' כלומר תדע אימתי קרוב אליך הדבר כמאן דמנחא בכיסתיה כאשר תחזור בפיך ובלבבך כלומר שיש שם עריכת שפתים וכוונת הלב כי עריכת שפתים בלא כוונת הלב איננה שוה לו, ואל זה כוון שלמה הע"ה במ"ש לב חכם ישכיל פיהו ועל שפתיו יוסיף לקח כלומר כי כאשר יכוין בכוונת הלב ישכיל את פיהו במה שהוא קורא על פה כי הפה שליח הלב וגם הלב הנזכר על שפתיו של החכם יוסיף לקח כי כאשר תהיה עריכת שפתיו בכוונת הלב אז על שפתיו יוסיף לקח שיהיה לוקח על פה על שפתיו יותר ויותר ועל זה סמך התנא אל עריכת שפתים כוונת הלב ושכלות הלב כי הכל דבר אחד. הה' באימה כלומר שתהיה אימת רבו עליו, וגם שתהיה אימת השכינה עליו כי השכינה היא שם כמו ששנינו שנים שיושבים ועוסקים בתורה שכינה שרויה ביניהם וכו' מנין אפי' אחד שנאמר וכו' באופן שכיון שהוא עומד לפני השכינה צריך שיהיה עומד באימה ובשכר זה מתגלין לו רזי תורה. הו' בענוה שצריך שיהיה שפל רוח בפני כל אדם כי לכך זכה משה שניתנה תורה על ידו לפי שהיה ענו מכל האדם אשר על פני האדמה. ועוד שבהיותו שפל רוח ילמוד מכל אדם אפי' ממי שהוא קטן הערך כמש"ה מכל מלמדי השכלתי. הז' ביראה הלא היא יראת שמים כי כן שנינו כל שיראת חטאו קודמת לחכמתו חכמתו מתקיימת וכן כתוב ראשית חכמה יראת ה'. ואפשר שרצה לומר שגם עם הענוה תשתתף היראה כלומר כי הוא ענו ושפל בפני כל אדם בהיות יראת כל אדם על פניו בחושבו כי כל אדם הוא חשוב ממנו, אמנם מי שהוא ענו בחושבו כי הוא ממדת חסידות אמנם לפי האמת הוא מעלה בדעתו שהוא חשוב מהם זו אינה ענוה גמורה. הח' בשמחה שאם אינו לומד בשמחה והתורה היא עליו לטורח סוף סוף יפרוש מן הלימוד וילאה לשוא אמנם כאשר ילמד בשמחה ובשירים אז באהבתה ישגה תמיד והתורה והשמחה אחים הם ולא יתפרדו כי פקודי ה' ישרים משמחי לב, ועוד שהיא בעצמה היתה שעשועיו של הקב"ה כמ"ש ואהיה שעשועים יום יום משחקת לפניו בכל עת וכיון ששחוק עשה לה אלהים אינה שורה במקום עצבות אלא במקום שמחה. הט' והי' וי"א אלה הם, בשמוש חכמים, בדקדוק חברים, בפלפול תלמידים, הכוונה כי האדם יושלם בלימוד התורה על ידי שלשה אלה הלא הם רבותיו וחביריו ותלמידיו וכמאמרם ז"ל הרבה למדתי מרבותי ויותר מחבירי ומתלמידי יותר מכלם, וכנגד חלוקת רבותיו אמר בשימוש חכמים כי צריך שילמד מן הרב וזה לא בדרך עראי אלא בדרך קבע ולזה נקט בשימוש חכמים להורות שיהיה בקבע בבית הרב לשמשו לא ימוש מתוך האהל כי אפי' בעת שמשמשו הוא לומד ממנו שאפי' שיחתן של תלמידי חכמים צריכה לימוד ועל זה אמרו גדולה שימושה יותר מלימודה לפי שבשימוש ימצאו שתיהן לימוד ושימוש. ובהיות כי יותר לומד האדם מחביריו ממה שלומד מרבותיו וכמאמרם ז"ל באומרו ויותר מחבירי אפשר שזה רמז לנו בכאן באומרו בחברים לישנא דדקדוק כי על ידי הדקדוק מהחברים הוא לומד לדקדק בתורה דקדוקים דקים וגם אמרו ז"ל ומתלמידי יותר מכלם נקט בתלמידים לישנא דפלפול כי הפלפול אין למעלה הימנו בלימוד התורה כי משיג להיות מחודד ומפולפל שכמו שהפלפול הוא חד עד מאד כן הפלפול הוא על ידי חידוד ועל ידי הפלפול מתברר האמת והוא יותר מדוקדק על כן נקט בתלמידים פלפול כי מתלמידי יותר מכלם. וגם אפשר לפי שכאשר יתעסקו החברים בדברי תורה בדקדוק מעט שמדקדק החבר הם מובנים דבריו לחבריו באין אומר ואין דברים אמנם התלמידים אשר עדיין צריך להם כדי להבינם ההלכה לפלפל בהם ולהקשות בהויות והטעות כדי שיבינו, על כן נקט בתלמידים לשון פלפול ובחברים דקדוק. הי"ב בישוב הכוונה שאם שאלו ממנו שום שאלה לא ישיב במהרה עד שיתיישב בדבר במיתון רב כי הוא עמוק עמוק מי ימצאנו אם לא בישוב רב על דרך הוו מתונים בדין, ואית דגרסי בישיבה והענין הוא כי מי שאינו לומד בישיבה לא ירד לעומקה של הלכה כי ההלכה לא תתברר ותתלבן כי אם בלומדו בישיבה וכמאמר התנא מרבה ישיבה מרבה חכמה. הי"ג במקרא במשנה כלומר שצריך שיהיה בקי בהן בפירוש המקרא והמשנה שהם היסוד אשר בית הלמוד נכון עליהם ואיך יוכל לבנות הבית מבלי יסוד, על כן אמר שאין התורה נקנית אלא שיהיה בקי במקרא ובמשנה. הי"ד בטהרה כי צריך שיטהר את עצמו ממחשבות והרהורים רעים ומצינו כי כאשר אמרו בן ט"ו לגמרא תכף סמכו אליו בן שמונה עשרה לחופה כי צריך שתכף ישא אשה כדי שלא יהרהר הרהורים רעים ויבא לידי טומאה בלילה כי התורה טהורה וקדושה ואינה חלה במקום טומאה וכמאמר החכם אנא נסיבנא בשיתסר ואי הוה נסיבנא בארביסר הוה אמינא גירא בעינא דשטנא הרי שהיה רוצה לינשא בארביסר שנה אחת קודם הכנסו בגמרא כי הוא תועלת רב ללמוד בטהרה. הט"ו במיעוט שינה שיקום בחצי הלילה לעסוק בתורה כמו שאמר הכתוב חצות לילה אקום להודות לך וגו' ורבו מספור הפעמים אשר הזהירו בספר הזוהר על זה דליקום אינש בפלגות ליליא למלעי באורייתא וכו' כי השכינה עם כל הצדיקים אשר בגן עדן מקשיבים לקולו כמו שאמר הכתוב חברים מקשיבים לקולך השמיעני ואותה השעה היא מוצלחת לענין הלימוד, ועוד כי כאשר האדם הוא ישן הוא נאחז באילנא דמותא כי השינה אחת מששים במיתה והתורה היא אילנא דחיי כד"א עץ חיים היא למחזיקים בה ועל כן הם הפכיים זה מזה ואם האדם אוהב השינה ונאחז בה גם אחר שיקוץ משנתו לא יוכל ליאחז באילנא דחיי ועל זה אמר הכתוב אל תאהב שנה פן תורש פקח עיניך ושבע לחם הכוונה כי ידוע שאין עושר כעושר התורה ואם יאהב השינה יתבטל מדברי תורה ויורש ממנה וז"ש אל תאהב שנה פן תורש ולא מבעיא שלא תאהב השינה כדי ליתן לכתחלה שינה לעיניך אף אם לא אנסתך שינה אלא אף אם אנסתך שינה ועיניך כבדו בשינה ובתרדמה אעפ"כ פקח עיניך כלומר פקח אותם על כרחם ושבע לחם זו לחמה של תורה. הי"ו במיעוט שיחה והכוונה כל מציאות שיחה אם שיחת חולין כמו שאמר הכתוב ודברת בם ודרשו ז"ל בם ולא בדברים בטלים, ואפי' בענין הלימוד מצינו שאמרו כל ימי גדלתי בין החכמים ולא מצאתי לגוף טוב משתיקה ואם הדבור כסף השתיקה זהב ואף אם אי אפשר בלא שיחה ימעט בה כל מה שיוכל וכך היא דרכה של תורה עצמה למעט ולקצר בדבריה כי כמה דינין וכמה הלכות מגלה אותם בוא"ו יתירה או באות יתירה שלא רצה להאריך ולהרבות בשיחה כן האדם העוסק בה יעשה כמוה ואפי' כשהוא לומד ימעט בשיחה ובדיבור וילמד בלשון קצרה נקיה וקלה. הי"ז במיעוט סחורה כי אין התורה מצויה בתגרים ובסוחרים יורדי הים באניות כמו שאמר הכתוב ולא מעבר לים היא. ואמר במיעוט סחורה ולא אמר בלא סחורה כי אי אפשר בלא סחורה כלל כי כל תורה שאין עמה מלאכה סופה בטלה רק יעשה באופן זה שיהא ממעט בעסק ויעסוק בתורה וזהו במיעוט סחורה דקאמר ומה שאמר במיעוט סחורה ולא קאמר במיעוט מלאכה לפי שהמלאכה הוא טורח שטורח בגופו ומתיש את כחו ופשיטא שהוא מאליו ימעט בה ואם הוצרך להזהיר הוא במלאכת הסחורה שאין בה טורח ואדרבה האדם מתעדן בה עליה הוצרך להזהיר ולומר במיעוט סחורה. הי"ח במיעוט שחוק, וקשה כי הוה ליה למימר בלא שחוק כי לפי הנראה טוב העדרו ממציאותו, אלא הענין הוא כי מצינו בגמרא שמביאים מילי דבדיחותא כי בזה מתרחבת דעתו כדי לחזור ללימודו באופן כי מיעוטו הוא טוב ועל רבויו נאמר שחוק וקלות ראש מרגילין לערוה. הי"ט במיעוט תענוג לכאורה נראה כי קשה עם מה ששנינו כך היא דרכה של תורה פת במלח ומים במשורה וחיי צער תחיה ועל הארץ תישן וכל אלו הם עינויים לא מיעוט תענוג ומכאן יש סעד וסיוע למה שפירשו במאמר כך היא דרכה של תורה כי אינו מדבר עם העשירים רק עם העני הכוונה שלא ישיג רק פת במלח וכו' עם כל זה לא ימנע עצמו מלמוד התורה אמנם מי שהוא עשיר ואוכל בשר ויין כדי להוסיף בו כח לעסוק בתורה אז טוב לו בתנאי שלא יכנס במחיצת ריבוי התענוגים, על כן אמר במיעוט תענוג כי מיעוטו טוב וריבויו רע. הכ' במיעוט דרך ארץ כאן הוא תשמיש המטה כי הוא נקרא דרך ארץ כמ"ש בבנות לוט ואיש אין בארץ לבא עלינו כדרך כל הארץ וכן נהגו לכתוב בכתובה ומיעל לותיכי כאורח כל ארעא שהוא תרגום של דרך ארץ כי כל ברואים התחתונים במאכליהם ובמשתיהם ובכל דבריהם הם משונים זה מזה לא ראי זה כראי זה כ"א לדרכו פונה כפי ערכו ולפי חומרו ולפי שכלו אמנם בענין התשמיש הוא דרך ותל שהכל פונים בו וכל אחד ואחד מהנבראים אשר בארץ המה יתאוו תאוה לבוא על בת זוגו באופן שזה הוא דרך כל הארץ באדם. ועוד אפשר שנקרא דרך ארץ לפי שעיקר הדרך ארץ תלוי בענין התשמיש שהוא דבר אשר נפש כל בשר מחמדתו וצריך האדם שיתנהג בזה הענין בדרך ארץ כדי שלא יהיה פרוץ בעריות כי ידוע מה שאמרו ז"ל אבר קטן יש באדם משביעו רעב מרעיבו שבע ועל כן שמו רז"ל חק וזמן שלא ישנו את תפקידם כל אחד ואחד כפי כחו הגמלים והספנים וכו' ות"ת מליל שבת לליל שבת וזה הוא דרך ארץ שיגדור עצמו במתג ורסן בל קרוב אל האשה כי אם בזמן הקבוע, ועתה השמיענו התנא כי הרוצה לקנות קנין שלם בתורה צריך שיכנס בזה לפנים מן השורה ויגדר עצמו ויקדש עצמו במותר לו וימעט אפי' במה שהוא דרץ ארץ וזהו במיעוט דרך ארץ דקאמר:
 
 
 ###### Midrash Shmuel on Avot 6:6:2
@@ -36213,7 +36349,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:7:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:7:1)
 
 
-**רמז**לנו במה שאמר לעושיה ולא אמר ללומדיה להודיע כי עיקר הלימוד הוא ללמוד ע"מ לעשות כי הלומד ואינו עושה טוב לו שלא נברא. גם אפשר לפרש שרמז לנו כי גדול שכר הלימוד משכר המעשה וזה שאמר גדולה תורה כי אפי' עושיה אשר קיימו ועשו כל מה שלמדו אחרים התורה היא הנותנת חיים להם כי בשכר המעשה לא היה כדאי לינתן להם השכר הזה ולהודיענו זה אמר לעושיה ולא אמר ללומדיה:
+**רמז** לנו במה שאמר לעושיה ולא אמר ללומדיה להודיע כי עיקר הלימוד הוא ללמוד ע"מ לעשות כי הלומד ואינו עושה טוב לו שלא נברא. גם אפשר לפרש שרמז לנו כי גדול שכר הלימוד משכר המעשה וזה שאמר גדולה תורה כי אפי' עושיה אשר קיימו ועשו כל מה שלמדו אחרים התורה היא הנותנת חיים להם כי בשכר המעשה לא היה כדאי לינתן להם השכר הזה ולהודיענו זה אמר לעושיה ולא אמר ללומדיה:
 
 
 ###### Midrash Shmuel on Avot 6:7:2
@@ -36232,7 +36368,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:8:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:8:1)
 
 
-**מנו**רז"ל אלו השבעה דברים יחד לפי שהם דברים שיכול האדם להשתמש בהם להרע או להטיב וז"ש נאה לצדיקים כלומר שבהם יכול האדם להטות את עצמו אחר הבלי העולם, הנוי הוא דבר שיוכל האדם לעלות בו למדרגה שיקרא צדיק שכן מצינו ביוסף הצדיק שעל היותו יפה תואר ויפה מראה נשאה אשת אדוניו את עיניה אל יוסף ונתגבר על יצרו וכבש אותו, אמנם האדם המכוער בצורתו זה לא יחשב לו לצדקה כאשר יתרחק מן הזנות, ובבחינה זאת הנוי הוא נאה לצדיקים כמ"ש וגם נאה לעולם כלומר להטות משפט גבר נגד עבודתו יתב' כי כאשר יראה עצמו יפה תואר ויפה מראה יתגבר יצרו עליו ע"כ אמר שהנוי נאה לצדיקים ונאה לעולם. וכן הכח נאה לצדיקים כי התורה מתשת כחו של אדם וצריך שיהיה באדם כח גדול לעסוק בתורה וכמעשה דר' יוחנן כאשר ראה לריש לקיש כשהיה לסטים אמר כמה נאה כח הזה לעסוק בתורה והכשיל כחו בתורת ה' תמימה עד שזכה להיות שר וגדול בישראל, וכן בענין מעשה המצות צריך כח לקיימם אם לקבור מתים ולבקר חולים וכל המצות כלי המעשה גומרין וצריך שיהיה כח בהם כדי לעשות את כל המצות, ועז"א שהכח נאה לצדיקים כלומר להיותם צדיקים וכן נאה לעולם כלומר שגם הכח הוא הכנה לאדם אם ירצה להטות עצמו אחר הבלי העולם להיות מעול וחומץ בזרועו הנטויה כי איש זרוע לו הארץ. וכן העושר הוא נאה לצדיקים כי דבר ברור הוא שבעושר יוכל האדם להיות צדיק גמור בהיותו עושה צדקה וחסד וכמעשה דמונבז המלך שאמר אבותי אצרו במקום שהיד שולטת ואני אוצר אוצרות במקום שאין היד שולטת בהן ואין לך דבר שעומד בפני הצדקה כי היא שקולה כנגד כל המצות וכן עם העושר יכול לעסוק בתורה בלי שום טרדא למזונותיו וכן ג"כ נאה לעולם כי בו יוכל האדם להתענג בתפנוקי מלכים וכל ימיו כחגים וגם יתענג בתענוג המשגל כי רועה זונות יאבד הון וז"ש ונאה לעולם. וכן הכבוד נאה לצדיקים ונאה לעולם כי מי שהוא איש נכבד דבריו נשמעים ויועיל לו כבודו להדריך את הרבים בדרך ישרה וגם בהיותו איש כבוד שהכל מכבדים אותו ואפ"ה לא גבה לבו ולא רמו עיניו שכרו גדול ולפעמים היותו איש כבוד הוא לרעתו כי משתרר על הצבור גם השתרר שלא לשם שמים ומתגאה עליהם ועובר עבירה בפרהסיא ואין מי שיעמוד כנגדו כי גדול כבודו בעיניהם. וכן החכמה יש בה שתי פניות להרע או להטיב ולכן היא נאה לצדיקים כי כל מגמתם בענין לימוד החכמה היא לידע איזה דרך ישכון אור לעבוד את בוראו וכן הוא נאה לעולם כי יש רבים יחכמו לסבת פניות אחרות להתגדל בהם וקורדום לחטוב בהם חכמים המה להרע ולהטיב לא ידעו. וכן הזקנה והשיבה כי שניהם אחד הוא נאה לצדיקים כי רוב שנים יודיעו חכמה ומה טוב ומה נעים הזקנה והשיבה לצדיקים כי יפה שעה אחת בתשובה ומעשים טובים בעוה"ז מכל חיי העוה"ב וכן נאה לעולם להאריך ימים בתענוגי העולם הזה וגם לסבת זקנתם מהדרים פניהם ויקומו מפני שיבתם והוא נאה לעולם להתגדל להתרומם בה למי שרודף אחר הדברים האלה. וכן הבנים נאה לצדיקים כמ"ש בספר הזוהר הנה נחלת ה' בנים כי על ידי הבנים שמניח האדם בזה העולם זוכה לנחלת ה' לעולם הבא וכן נאה לעולם כי האדם הנטוי אחר הבלי העולם מתגדל ברוב בניו כחצים ביד גבור לנתוץ ולנתוש, וכוונת רז"ל באמרם נאה לצדיקים ונאה לעולם להזהיר לאדם כי אלו השבעה דברים הם דברים היוליים ובמאזנים ישאו יחד אם להטות עצמו בהם ללכת בדרכי יושר להטות משפט גבר להרע או להטיב ואשריו מי שבחר להיות צדיק ולהשלים את עצמו בהם ואוי למי שנטה עצמו לצד האחר. והביא ראיה לכל אלה הדברים ואמר שנאמר עטרת תפארת שיבה בדרך צדקה תמצא רצה שלמה המלך עליו השלום לשבח לפאר מעלת תהלת השיבה כי אין אדם אשר לסבת זכותו ומעשיו יהיה ראוי שיזכה לשיבה רק השם יתברך נותנה על צד הרחמים בדרך צדקה כמי שנותן צדקה לעני וז"ש בדרך צדקה תמצא על צד הצדקה שעושה השם יתברך עם האדם תמצא השיבה. גם אפשר שרמז שלמה המלך ע"ה כמה גדול כח הצדקה כי בסבתה מאריכין לו ימיו של אדם וזוכה לשיבה, וז"ש עטרת תפארת שיבה וכאשר ילך האדם בדרך צדקה שם תמצא השיבה, ורמז שאמר בדרך צדקה להודיע כי אפילו קודם שנתן הצדקה ועדיין הוא בדרך ושם לדרך פעמיו ליתן צדקה מאז זכה לשיבה הרי בכאן השמיענו עטרת תפארת השיבה עם שבח מעלת תהלת העושר כי בה יזכה לעשות צדקה כי רבה היא, ואומר עטרת זקנים בני בנים הרי בכאן הוזכרה עטרת הבנים כי הם עטרה לאבות וגם הנוי במה שאמר ותפארת בנים אבותם כלומר כי התפארת והנוי של הבנים היא מאבותם מסכים למה ששנו רז"ל האב זוכה לבן בנוי וכו', וענין הכח הזכיר בפסוק תפארת בחורים כחם כי זאת היא תפארתם כדי לעבוד את ה' בכל כחם ובפרט בבחרותם שיאמר עליהם אשרי ילדותם שלא ביישה את זקנותם. והדר זקנים שיבה אפשר שגם בזה רמז ענין השיבה והודיע במה יזכה האדם לשיבה והוא המהדר פני הזקנים יזכה לא לבד לזקנה אלא אף לשיבה כי מדה טובה מרובה, וז"ש והדר זקנים שיבה כי בהדר שעושה האדם לזקנים זוכה גם לשיבה. עוד אמר וחפרה הלבנה ובושה החמה כי מלך ה' צבאות בהר ציון ובירושלים הכונה כי אז בזמן ביאת משיחנו כבוד ה' עלינו יזרח ואז וחפרה הלבנה ובושה החמה ואורם לחשך יחשב, וכמ"ש הכתוב לא יהיה לך עוד השמש לאור יומם ולנוגה הירח לא יאיר לך כי ה' יהיה לך לאור עולם וגו', ואומרו ונגד זקניו כבוד אם נפרש מ"ש למעלה כי הכבוד נאה לצדיקים כלומר כי להם נאה הכבוד שיכבדום והוא ראוי אליהם על כן הביא ראיה לדבריו ממה שאמר ונגד זקניו כבוד כי אז בזמן ההוא יכובדו הראוים להתכבד והם הזקנים והחסידים אשר הם נקראים זקניו יתברך להם ינתן הכבוד כי להם יאתה:
+**מנו** רז"ל אלו השבעה דברים יחד לפי שהם דברים שיכול האדם להשתמש בהם להרע או להטיב וז"ש נאה לצדיקים כלומר שבהם יכול האדם להטות את עצמו אחר הבלי העולם, הנוי הוא דבר שיוכל האדם לעלות בו למדרגה שיקרא צדיק שכן מצינו ביוסף הצדיק שעל היותו יפה תואר ויפה מראה נשאה אשת אדוניו את עיניה אל יוסף ונתגבר על יצרו וכבש אותו, אמנם האדם המכוער בצורתו זה לא יחשב לו לצדקה כאשר יתרחק מן הזנות, ובבחינה זאת הנוי הוא נאה לצדיקים כמ"ש וגם נאה לעולם כלומר להטות משפט גבר נגד עבודתו יתב' כי כאשר יראה עצמו יפה תואר ויפה מראה יתגבר יצרו עליו ע"כ אמר שהנוי נאה לצדיקים ונאה לעולם. וכן הכח נאה לצדיקים כי התורה מתשת כחו של אדם וצריך שיהיה באדם כח גדול לעסוק בתורה וכמעשה דר' יוחנן כאשר ראה לריש לקיש כשהיה לסטים אמר כמה נאה כח הזה לעסוק בתורה והכשיל כחו בתורת ה' תמימה עד שזכה להיות שר וגדול בישראל, וכן בענין מעשה המצות צריך כח לקיימם אם לקבור מתים ולבקר חולים וכל המצות כלי המעשה גומרין וצריך שיהיה כח בהם כדי לעשות את כל המצות, ועז"א שהכח נאה לצדיקים כלומר להיותם צדיקים וכן נאה לעולם כלומר שגם הכח הוא הכנה לאדם אם ירצה להטות עצמו אחר הבלי העולם להיות מעול וחומץ בזרועו הנטויה כי איש זרוע לו הארץ. וכן העושר הוא נאה לצדיקים כי דבר ברור הוא שבעושר יוכל האדם להיות צדיק גמור בהיותו עושה צדקה וחסד וכמעשה דמונבז המלך שאמר אבותי אצרו במקום שהיד שולטת ואני אוצר אוצרות במקום שאין היד שולטת בהן ואין לך דבר שעומד בפני הצדקה כי היא שקולה כנגד כל המצות וכן עם העושר יכול לעסוק בתורה בלי שום טרדא למזונותיו וכן ג"כ נאה לעולם כי בו יוכל האדם להתענג בתפנוקי מלכים וכל ימיו כחגים וגם יתענג בתענוג המשגל כי רועה זונות יאבד הון וז"ש ונאה לעולם. וכן הכבוד נאה לצדיקים ונאה לעולם כי מי שהוא איש נכבד דבריו נשמעים ויועיל לו כבודו להדריך את הרבים בדרך ישרה וגם בהיותו איש כבוד שהכל מכבדים אותו ואפ"ה לא גבה לבו ולא רמו עיניו שכרו גדול ולפעמים היותו איש כבוד הוא לרעתו כי משתרר על הצבור גם השתרר שלא לשם שמים ומתגאה עליהם ועובר עבירה בפרהסיא ואין מי שיעמוד כנגדו כי גדול כבודו בעיניהם. וכן החכמה יש בה שתי פניות להרע או להטיב ולכן היא נאה לצדיקים כי כל מגמתם בענין לימוד החכמה היא לידע איזה דרך ישכון אור לעבוד את בוראו וכן הוא נאה לעולם כי יש רבים יחכמו לסבת פניות אחרות להתגדל בהם וקורדום לחטוב בהם חכמים המה להרע ולהטיב לא ידעו. וכן הזקנה והשיבה כי שניהם אחד הוא נאה לצדיקים כי רוב שנים יודיעו חכמה ומה טוב ומה נעים הזקנה והשיבה לצדיקים כי יפה שעה אחת בתשובה ומעשים טובים בעוה"ז מכל חיי העוה"ב וכן נאה לעולם להאריך ימים בתענוגי העולם הזה וגם לסבת זקנתם מהדרים פניהם ויקומו מפני שיבתם והוא נאה לעולם להתגדל להתרומם בה למי שרודף אחר הדברים האלה. וכן הבנים נאה לצדיקים כמ"ש בספר הזוהר הנה נחלת ה' בנים כי על ידי הבנים שמניח האדם בזה העולם זוכה לנחלת ה' לעולם הבא וכן נאה לעולם כי האדם הנטוי אחר הבלי העולם מתגדל ברוב בניו כחצים ביד גבור לנתוץ ולנתוש, וכוונת רז"ל באמרם נאה לצדיקים ונאה לעולם להזהיר לאדם כי אלו השבעה דברים הם דברים היוליים ובמאזנים ישאו יחד אם להטות עצמו בהם ללכת בדרכי יושר להטות משפט גבר להרע או להטיב ואשריו מי שבחר להיות צדיק ולהשלים את עצמו בהם ואוי למי שנטה עצמו לצד האחר. והביא ראיה לכל אלה הדברים ואמר שנאמר עטרת תפארת שיבה בדרך צדקה תמצא רצה שלמה המלך עליו השלום לשבח לפאר מעלת תהלת השיבה כי אין אדם אשר לסבת זכותו ומעשיו יהיה ראוי שיזכה לשיבה רק השם יתברך נותנה על צד הרחמים בדרך צדקה כמי שנותן צדקה לעני וז"ש בדרך צדקה תמצא על צד הצדקה שעושה השם יתברך עם האדם תמצא השיבה. גם אפשר שרמז שלמה המלך ע"ה כמה גדול כח הצדקה כי בסבתה מאריכין לו ימיו של אדם וזוכה לשיבה, וז"ש עטרת תפארת שיבה וכאשר ילך האדם בדרך צדקה שם תמצא השיבה, ורמז שאמר בדרך צדקה להודיע כי אפילו קודם שנתן הצדקה ועדיין הוא בדרך ושם לדרך פעמיו ליתן צדקה מאז זכה לשיבה הרי בכאן השמיענו עטרת תפארת השיבה עם שבח מעלת תהלת העושר כי בה יזכה לעשות צדקה כי רבה היא, ואומר עטרת זקנים בני בנים הרי בכאן הוזכרה עטרת הבנים כי הם עטרה לאבות וגם הנוי במה שאמר ותפארת בנים אבותם כלומר כי התפארת והנוי של הבנים היא מאבותם מסכים למה ששנו רז"ל האב זוכה לבן בנוי וכו', וענין הכח הזכיר בפסוק תפארת בחורים כחם כי זאת היא תפארתם כדי לעבוד את ה' בכל כחם ובפרט בבחרותם שיאמר עליהם אשרי ילדותם שלא ביישה את זקנותם. והדר זקנים שיבה אפשר שגם בזה רמז ענין השיבה והודיע במה יזכה האדם לשיבה והוא המהדר פני הזקנים יזכה לא לבד לזקנה אלא אף לשיבה כי מדה טובה מרובה, וז"ש והדר זקנים שיבה כי בהדר שעושה האדם לזקנים זוכה גם לשיבה. עוד אמר וחפרה הלבנה ובושה החמה כי מלך ה' צבאות בהר ציון ובירושלים הכונה כי אז בזמן ביאת משיחנו כבוד ה' עלינו יזרח ואז וחפרה הלבנה ובושה החמה ואורם לחשך יחשב, וכמ"ש הכתוב לא יהיה לך עוד השמש לאור יומם ולנוגה הירח לא יאיר לך כי ה' יהיה לך לאור עולם וגו', ואומרו ונגד זקניו כבוד אם נפרש מ"ש למעלה כי הכבוד נאה לצדיקים כלומר כי להם נאה הכבוד שיכבדום והוא ראוי אליהם על כן הביא ראיה לדבריו ממה שאמר ונגד זקניו כבוד כי אז בזמן ההוא יכובדו הראוים להתכבד והם הזקנים והחסידים אשר הם נקראים זקניו יתברך להם ינתן הכבוד כי להם יאתה:
 
 
 ###### Midrash Shmuel on Avot 6:8:2
@@ -36240,7 +36376,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:8:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:8:2)
 
 
-**עוד אמר רבי שמעון בן מנסיא אומר אלו שבע מדות שמנו חכמים לצדיקים כלם נתקיימו ברבי ובבניו.**אפשר לתרץ מה ראו רז"ל לאסוף ולמנות אותם אחר שלא הוסיפו שום פירוש על דברי שלמה המלך לכן אמר שמה שמנו אותם רז"ל והוסיפו על מה שאמר שלמה המלך ע"ה הוא להודיע שהצדיקים הגמורים אפשר שיזכו לכל אלו השבעה בבת אחת כלם כאחד והרוצה ליטול יבא ויטול שהרי ראינו שכלם נתקיימו ברבי ובבניו: גם אפשר שרמז לפי שרבי שמעון בן יוחאי אמר שאלו המדות נאה לצדיקים כמו שביארנו וגם נאה לעולם כלו' לעידון גופניי כמו שביארנו אמר עתה רבי שמעון בן מנסיא כי מאלו השתי חלוקות שמנו אחת לצדיקים ואחת לעולם מה שמנו לצדיקים את זה ראינו הלכה למעשה שכלם נתקיימו באדם אחד הלא הוא ברבי ובבניו וזה לסיבה שהיה ה' עמהם אמנם מה שמנו שאלו השבעה נאה לעולם לא ראינו שיתקיימו כלם באדם אחד להרע ולא להטיב ואם יזכה הרשע באחד מהם בשתים לא ישורנה:
+**עוד אמר רבי שמעון בן מנסיא אומר אלו שבע מדות שמנו חכמים לצדיקים כלם נתקיימו ברבי ובבניו.** אפשר לתרץ מה ראו רז"ל לאסוף ולמנות אותם אחר שלא הוסיפו שום פירוש על דברי שלמה המלך לכן אמר שמה שמנו אותם רז"ל והוסיפו על מה שאמר שלמה המלך ע"ה הוא להודיע שהצדיקים הגמורים אפשר שיזכו לכל אלו השבעה בבת אחת כלם כאחד והרוצה ליטול יבא ויטול שהרי ראינו שכלם נתקיימו ברבי ובבניו: גם אפשר שרמז לפי שרבי שמעון בן יוחאי אמר שאלו המדות נאה לצדיקים כמו שביארנו וגם נאה לעולם כלו' לעידון גופניי כמו שביארנו אמר עתה רבי שמעון בן מנסיא כי מאלו השתי חלוקות שמנו אחת לצדיקים ואחת לעולם מה שמנו לצדיקים את זה ראינו הלכה למעשה שכלם נתקיימו באדם אחד הלא הוא ברבי ובבניו וזה לסיבה שהיה ה' עמהם אמנם מה שמנו שאלו השבעה נאה לעולם לא ראינו שיתקיימו כלם באדם אחד להרע ולא להטיב ואם יזכה הרשע באחד מהם בשתים לא ישורנה:
 
 
 
@@ -36251,7 +36387,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:9:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:9:1)
 
 
-**המפרשים**הקשו כל מה שראוי להקשות בברייתא הזאת והותר, ובפרט הר"י אברבנאל ז"ל תראנו משם. ולתרץ הקושיות אפשר שאמר פעם אחת הייתי מהלך בדרך כלו' כי כל ימיו היה יושב אוהלים בבתי כנסיות ובתי מדרשות ולא יצא כי אם פעם אחת בלבד ואולי שאף אותה הפעם היתה לדבר מצוה ואפילו היתה לצורך פרקמטיא לא אירע לו זה רק פעם אחת בלבד ואמר ופגע בי אדם אחד הודיענו שאם בא האדם לקדש עצמו מלמטה מקדשין אותו מלמעלה ומסייעין אותו להתקדש ואם בא לטמא עצמו תיכף סמאל פוגע בו לפתותו וכן אפי' ר' יוסי בן קסמא כאשר נתעורר לצאת פעם אחת וישם לדרך פעמיו תיכף הזמין לו סמאל אדם אחד לפתותו בממון רב כדי לגרשו מעיר גדולה של חכמים ושל סופרים ולהוליכו אל ארץ עיפתה כמו אופל, וזה שאמר ופגע בי אדם אחד כלומר כאלו הוא בא לבקש אותי ופגע בי ומצאני, ולזה לא אמר ופגעתי באדם אחד:
+**המפרשים** הקשו כל מה שראוי להקשות בברייתא הזאת והותר, ובפרט הר"י אברבנאל ז"ל תראנו משם. ולתרץ הקושיות אפשר שאמר פעם אחת הייתי מהלך בדרך כלו' כי כל ימיו היה יושב אוהלים בבתי כנסיות ובתי מדרשות ולא יצא כי אם פעם אחת בלבד ואולי שאף אותה הפעם היתה לדבר מצוה ואפילו היתה לצורך פרקמטיא לא אירע לו זה רק פעם אחת בלבד ואמר ופגע בי אדם אחד הודיענו שאם בא האדם לקדש עצמו מלמטה מקדשין אותו מלמעלה ומסייעין אותו להתקדש ואם בא לטמא עצמו תיכף סמאל פוגע בו לפתותו וכן אפי' ר' יוסי בן קסמא כאשר נתעורר לצאת פעם אחת וישם לדרך פעמיו תיכף הזמין לו סמאל אדם אחד לפתותו בממון רב כדי לגרשו מעיר גדולה של חכמים ושל סופרים ולהוליכו אל ארץ עיפתה כמו אופל, וזה שאמר ופגע בי אדם אחד כלומר כאלו הוא בא לבקש אותי ופגע בי ומצאני, ולזה לא אמר ופגעתי באדם אחד:
 
 
 ###### Midrash Shmuel on Avot 6:9:2
@@ -36283,7 +36419,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:9:5](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:9:5)
 
 
-**אמר עוד ואמר לי רבי מאיזה מקום אתה**לא רצה לשאול לו על עצמו ולאמר לו מי אתה כי אולי אפי' אם יאמר לו שמו לא יכירנו ע"כ שאל לו על מקומו כי ממקומו יוכר אם איש חכם הוא אם לאו כי אם אנשי המקום כלם חכמים וסופרים גם הוא יהיה כאחד מהם ולהפך בהפך. ורבי יוסי בן קיסמא הבין את כוונתו על כן השיב לו מעיר גדולה של חכמים ושל סופרים אני ואומרו מלת אני אינה מיותרת כי כוונתו לומר כי גם אני מאנשי החכמים שבה וראשיה וגם בסיבתי היא נקראת עיר של חכמים ושל סופרים:
+**אמר עוד ואמר לי רבי מאיזה מקום אתה** לא רצה לשאול לו על עצמו ולאמר לו מי אתה כי אולי אפי' אם יאמר לו שמו לא יכירנו ע"כ שאל לו על מקומו כי ממקומו יוכר אם איש חכם הוא אם לאו כי אם אנשי המקום כלם חכמים וסופרים גם הוא יהיה כאחד מהם ולהפך בהפך. ורבי יוסי בן קיסמא הבין את כוונתו על כן השיב לו מעיר גדולה של חכמים ושל סופרים אני ואומרו מלת אני אינה מיותרת כי כוונתו לומר כי גם אני מאנשי החכמים שבה וראשיה וגם בסיבתי היא נקראת עיר של חכמים ושל סופרים:
 
 
 ###### Midrash Shmuel on Avot 6:9:6
@@ -36291,7 +36427,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:9:6](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:9:6)
 
 
-**אמר לו רצונך שתדור עמנו במקומנו**אמר הדברים כפולים באומרו עמנו ומקומנו הכוונה שראוי לילך לדור שם לשתי סיבות, האחת כי בזה הוא מזכה לחייבים ומלמד להם ללמוד לשמור ולעשות וזהו עמנו דקאמר כלומר לזכותנו, ועוד שנית כי אף אם היה זה אחר החרבן כי אף מקרוב גלו ישראל כלו מעל אדמתם אפשר כי במקום אותו האדם לא הכבידו הכותיים עולם עליהם לשום סיבה או שלא היו שם אהלי כותים וישמעאלים כי כלם יהודים ועל כן אמר במקומנו כלומר כאלו כל המקום שלנו הוא ואין שר ושופט עלינו לשעבדנו ועל שתים אלה ראוי שיהיה רצונך לדור עמנו. ואמר ואני אתן לך כמה כסף וכמה זהב רצה להודיעו בזה כי לא יחשוב שהפירוש שיתנו לו כל אנשי העיר ורבי יוסי בעצמו יגבה אותו מכל אחד מה שמגיע לו ולזה אולי יהיה למשא עליו על כן אמר אין לגבות משום אדם כלל כי אני הוא המתחייב ליתן לך כל מה שתרצה כמה כסף וכמה זהב והכל עלי דידי הדר וז"ש ואני אתן לך וכו' ולא אמר ונתן לך, וכוונתו במה שאמר כמה כסף וכמה זהב שגם זאת היא סבה לקיים מצות רבות כי האדם שיש לו כסף וזהב לרוב יוכל לקנות עולמו בהם כמונבז המלך לזון לפרנס לעניים ולפדיון שבוים וכיוצא על כן נדר לו כסף וזהב לבלי חוק כלומר ובזה תוכל לזכות לעצמך להיות עושה משפט וצדקה בארץ כי באלה חפצת. אמרתי לו אם אתה נותן לי כל כסף וכל זהב שבעולם כלומר המשיל לו משל הזה כי אפי' אם יתן לו כל כסף וכל זהב שבעולם כי אז יהיו כל העולם עניים אם יהיה כל הכסף שבעולם שלו ואז יהיה הוא זן ומפרנס לכל העולם מממונו שהכל שלו ואין לך צדקה גדולה מזו ואפי' הכי אין אני דר אלא במקום תורה ונתן טעם לזה לפי שבשעת פטירתו של אדם אין מלוין לו וכו' כלומר כי אפי' בשעת יציאת נשמתו מגופו כי אז הגוף שלם בכל אבריו ואפי' לעשות לו לויה הקלה ללוותו עד הקבר אין מלוין לו לא כסף ולא זהב אלא תורה ומעשים טובים. והקדים התורה ועשה עיקר ממנה כי הלמוד עיקר כי הוא המביא לידי מעשה והביא ראיה מן הפסוק שנא' בהתהלכך תנחה אותך וגו', ולהבין שבתחלת דבריו לא דבר הוא רק על שעת פטירתו של אדם ובהביאו הראיה מביא ראיה גם לעוה"ז דקאמר בהתהלכך תנחה אותך בעוה"ז והיה לו ליכנס בשתיהן כיון שבראיה פירש דבריו גם בענין העוה"ז. ואפשר דמאי דקאמר בהתהלכך תנחה אותך בעוה"ז אין הכוונה הודעת השכר והתועלת שעושה התורה בעוה"ז רק הוא מזהיר לאדם שלא יסור מלימוד התורה לעולם ולעולם יהיה דר במקום תורה, וז"ש בהתהלכך כלומר בעוה"ז שאתה מתהלך על רגליך כי על העוה"ב יאמר שכיבה ועל העוה"ז יאמר הילוך ע"כ הזהיר לאדם ואמר בהתהלכך כלומר בעולם הזה לעולם תנחה אותך לא תזוז ממנה כלל רק לעולם יהיה שהיא תנחה אותך ואם כה תעשה אז בשכבך תשמור עליך בקבר וכן הקיצות היא תשיחך לעוה"ב כי בתחית המתים תזכה שהיא תשיחך כלומר שהיא תלמדך ותתגלה אליך בכל סודותיה כאלו משיחה אותך:
+**אמר לו רצונך שתדור עמנו במקומנו** אמר הדברים כפולים באומרו עמנו ומקומנו הכוונה שראוי לילך לדור שם לשתי סיבות, האחת כי בזה הוא מזכה לחייבים ומלמד להם ללמוד לשמור ולעשות וזהו עמנו דקאמר כלומר לזכותנו, ועוד שנית כי אף אם היה זה אחר החרבן כי אף מקרוב גלו ישראל כלו מעל אדמתם אפשר כי במקום אותו האדם לא הכבידו הכותיים עולם עליהם לשום סיבה או שלא היו שם אהלי כותים וישמעאלים כי כלם יהודים ועל כן אמר במקומנו כלומר כאלו כל המקום שלנו הוא ואין שר ושופט עלינו לשעבדנו ועל שתים אלה ראוי שיהיה רצונך לדור עמנו. ואמר ואני אתן לך כמה כסף וכמה זהב רצה להודיעו בזה כי לא יחשוב שהפירוש שיתנו לו כל אנשי העיר ורבי יוסי בעצמו יגבה אותו מכל אחד מה שמגיע לו ולזה אולי יהיה למשא עליו על כן אמר אין לגבות משום אדם כלל כי אני הוא המתחייב ליתן לך כל מה שתרצה כמה כסף וכמה זהב והכל עלי דידי הדר וז"ש ואני אתן לך וכו' ולא אמר ונתן לך, וכוונתו במה שאמר כמה כסף וכמה זהב שגם זאת היא סבה לקיים מצות רבות כי האדם שיש לו כסף וזהב לרוב יוכל לקנות עולמו בהם כמונבז המלך לזון לפרנס לעניים ולפדיון שבוים וכיוצא על כן נדר לו כסף וזהב לבלי חוק כלומר ובזה תוכל לזכות לעצמך להיות עושה משפט וצדקה בארץ כי באלה חפצת. אמרתי לו אם אתה נותן לי כל כסף וכל זהב שבעולם כלומר המשיל לו משל הזה כי אפי' אם יתן לו כל כסף וכל זהב שבעולם כי אז יהיו כל העולם עניים אם יהיה כל הכסף שבעולם שלו ואז יהיה הוא זן ומפרנס לכל העולם מממונו שהכל שלו ואין לך צדקה גדולה מזו ואפי' הכי אין אני דר אלא במקום תורה ונתן טעם לזה לפי שבשעת פטירתו של אדם אין מלוין לו וכו' כלומר כי אפי' בשעת יציאת נשמתו מגופו כי אז הגוף שלם בכל אבריו ואפי' לעשות לו לויה הקלה ללוותו עד הקבר אין מלוין לו לא כסף ולא זהב אלא תורה ומעשים טובים. והקדים התורה ועשה עיקר ממנה כי הלמוד עיקר כי הוא המביא לידי מעשה והביא ראיה מן הפסוק שנא' בהתהלכך תנחה אותך וגו', ולהבין שבתחלת דבריו לא דבר הוא רק על שעת פטירתו של אדם ובהביאו הראיה מביא ראיה גם לעוה"ז דקאמר בהתהלכך תנחה אותך בעוה"ז והיה לו ליכנס בשתיהן כיון שבראיה פירש דבריו גם בענין העוה"ז. ואפשר דמאי דקאמר בהתהלכך תנחה אותך בעוה"ז אין הכוונה הודעת השכר והתועלת שעושה התורה בעוה"ז רק הוא מזהיר לאדם שלא יסור מלימוד התורה לעולם ולעולם יהיה דר במקום תורה, וז"ש בהתהלכך כלומר בעוה"ז שאתה מתהלך על רגליך כי על העוה"ב יאמר שכיבה ועל העוה"ז יאמר הילוך ע"כ הזהיר לאדם ואמר בהתהלכך כלומר בעולם הזה לעולם תנחה אותך לא תזוז ממנה כלל רק לעולם יהיה שהיא תנחה אותך ואם כה תעשה אז בשכבך תשמור עליך בקבר וכן הקיצות היא תשיחך לעוה"ב כי בתחית המתים תזכה שהיא תשיחך כלומר שהיא תלמדך ותתגלה אליך בכל סודותיה כאלו משיחה אותך:
 
 
 ###### Midrash Shmuel on Avot 6:9:7
@@ -36299,7 +36435,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:9:7](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:9:7)
 
 
-**אמר עוד וכן כתוב בספר תהלים ע"י דוד מלך ישראל וכו'**כלומר אף אם תאמר שברבות לי כסף וזהב בו אזכה לחיי העולם הבא בעשותי בו חסד משפט וצדקה בארץ עם כ"ז לא ראי זה כראי זה והשכר הנמשך לאדם מן התורה אין לו ערך ודמיון עם שום דבר בעולם שהרי מי לנו בענין הצדקה גדול מדוד מלך ישראל כי כל ממונו היה נותן לצדקה וכמו שאמר הכתוב ויהי דוד עושה משפט וצדקה ועם היות שרוב ממונו רובו ככלו היה מפזר אותו לצדקה ועם כל זה אמר הוא עליו טוב לי תורת פיך מאלפי זהב וכסף עם היות שאותם אלפי כסף וזהב היו כלם לעשות צדקה ובנין בית המקדש כמש"ה ואני בעניי הכינותי שאם לא היו אלפי זהב וכסף דצדקה פשיטא מאי אתא לאשמועינן ומי לא ידע כי יקרה היא מפנינים וכל חפצים לא ישוו בה:
+**אמר עוד וכן כתוב בספר תהלים ע"י דוד מלך ישראל וכו'** כלומר אף אם תאמר שברבות לי כסף וזהב בו אזכה לחיי העולם הבא בעשותי בו חסד משפט וצדקה בארץ עם כ"ז לא ראי זה כראי זה והשכר הנמשך לאדם מן התורה אין לו ערך ודמיון עם שום דבר בעולם שהרי מי לנו בענין הצדקה גדול מדוד מלך ישראל כי כל ממונו היה נותן לצדקה וכמו שאמר הכתוב ויהי דוד עושה משפט וצדקה ועם היות שרוב ממונו רובו ככלו היה מפזר אותו לצדקה ועם כל זה אמר הוא עליו טוב לי תורת פיך מאלפי זהב וכסף עם היות שאותם אלפי כסף וזהב היו כלם לעשות צדקה ובנין בית המקדש כמש"ה ואני בעניי הכינותי שאם לא היו אלפי זהב וכסף דצדקה פשיטא מאי אתא לאשמועינן ומי לא ידע כי יקרה היא מפנינים וכל חפצים לא ישוו בה:
 
 
 ###### Midrash Shmuel on Avot 6:9:8
@@ -36307,7 +36443,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:9:8](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:9:8)
 
 
-**ואמר עוד ואומר לי הכסף ולי הזהב**הכוונה להודיע כי פירוש פסוק לי הכסף ולי הזהב הוא שיתן אותם לצדקה כי כל זהב שבעולם לא נברא רק ליתנו לעניים ולהלוותו לה' כי מלוה ה' חונן דל ואינו רשאי האדם לפזר הזהב בהבלי העולם כי אינו רק לפזרו לעבודתו ית', וז"ש לי הכסף ולי הזהב כלומר לשמי ולצרכי:
+**ואמר עוד ואומר לי הכסף ולי הזהב** הכוונה להודיע כי פירוש פסוק לי הכסף ולי הזהב הוא שיתן אותם לצדקה כי כל זהב שבעולם לא נברא רק ליתנו לעניים ולהלוותו לה' כי מלוה ה' חונן דל ואינו רשאי האדם לפזר הזהב בהבלי העולם כי אינו רק לפזרו לעבודתו ית', וז"ש לי הכסף ולי הזהב כלומר לשמי ולצרכי:
 
 
 ###### Midrash Shmuel on Avot 6:9:9
@@ -36334,7 +36470,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:10:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:10:1)
 
 
-**להבין**המאמר על מתכונתו בתירוץ הקושיות הנופלות בו הלא הם מבוארות בהרי"א אין צריך להאריך בהם תהיה כוונת הקנינים האלה לומר גודל חשיבותם ומעלתם בעיני ה' ולזה קראם קנינים לפי שכל דבר אשר קונה האדם ונותן מעותיו בו כדי לקנותו אם לא היה חשוב בעיניו לא היה נותן מעותיו בו, ולכן המשיל אלו הדברים לקנינים כאלו ה' קנאם לו בדמים יקרים להודיע חיבתם לפני המקום. ואומרו קנין אחד בפל אחד ואחד ולא אמר קנין שני קנין שלישי וכו' להודיע כי הקנין השני אינו קרוי קנין בערך היותו מצורף עם הראשון רק הוא לבדו אפי' יצוייר שלא היה אחר הוא נקרא קנין אחד וכן כלם לז"א אחד בכל אחד ואחד. תורה מנין דכתיב ה' קנני ראשית דרכו הרי שקראה קנין וידוע גודל חשיבותה היותה ראשית דרכו וקדם כל מפעליו מאז כי אלפים שנה נבראת התורה קודם הבריאה והיה הש"י משתעשע עמה כמו שאמר הכתוב ואהיה אצלו אמון ואהיה שעשועים יום יום וגו' וזה יורה על רוב חבתה. שמים וארץ קנין אחד דכתיב כה אמר ה' השמים כסאי וגו' ואף אם אין שם קנין מפורש בפסוק ממילא משמע שהוא חשוב בעיניו לקנין גמור כיון שבחר בהם להיות כסא למלך מלכי המלכים כי עיקר המלכות בכסא כמו שאמר פרעה רק הכסא אגדל ממך וכסא שלמה יוכיח כל שכן השמים כיון שבחר בהם השי"ת להיותם כסא כבודו וכן הארץ להדום רגליו יורה באמת שהם קנין חשוב לפניו יתב', ולפי שהארץ היותה הדום רגליו אינו כל כך ראיה גמורה על כן הביא פסוק אחר לארץ וז"ש ואומר מה רבו מעשיך ה' כלם בחכמה עשית מלאה הארץ קנינך, ואף אם נראה שראיה זו אינה לארץ ואדרבה נראה שדברים אחרים נקראים קנינים שכן כתיב מלאה הארץ קנינך אין כן כוונת פירוש הפסוק מתרי טעמי חדא דהכי הוה ליה למימר מה רבו קנינך ה' כיון שאחר כך סיים בקנינך ומאי פתח בכד וסיים בחבית. ועוד שהוה ליה למכתב יו"ד במלת קנינך בין הנו"ן לכ"ף להורות על ריבוי הקנינים, אמנם מפני זה צריך לומר בהכרח שפירוש הפסוק כך הוא דמלת קנינך שב אל הארץ הנזכר שהיא קנינו יתב' ושבח ריבוי מעשיו ית' ואמר מה רבו מעשיך ה' וגו' כלם בחכמה עשית וכן מלאה מהם הארץ שהיא קנינך ולזה נקט בל"י חסר יו"ד ומדהארץ שהיא הדום רגליו נקראת קנין כל שכן השמים שהם הכסא. אברהם קנין אחד דכתיב ברוך אברם לאל עליון קונה שמים וארץ, וכוונת הפסוק לספר בשבחו של אברהם שהוא קנה שמים וארץ שבשבילו נבראו כמו שאמר הכתוב אלה תולדות השמים והארץ בהבראם ואמרו ז"ל אל תקרי בהבראם אלא באברהם ועם זה הפירוש מאי דקאמר קונה שמים וארץ שב לאברהם שהזכיר שכביכול הוא הקונה אותם כיון שבשבילו נבראו, ועתה כיון שהשמים והארץ כבר הוכיח שהם קנינים להקב"ה א"כ מעתה מכל שכן אברהם שיקרא קנין לה' כיון שהוא היה סיבת מציאותם ואם השמים והארץ חשובים לפני המקום כקנין כל שכן אברהם הממציאם. ישראל קנין אחד דכתיב עד יעבור עמך ה' עד יעבור עם זו קנית הרי שקראם קנין, והביא עוד פסוק לקדושים אשר בארץ המה אף אם נראה כיהודה ועוד לקרא ובאותו הפסוק לא נזכר שום קנין עם כל זה הביא אותו לאשמועינן כי אפילו בזמן שבישראל לא יהיו צדיקים גמורים הם נקראים קנינו יתברך וזה לא בצדקתם וביושר לבבם רק בעבור האבות הקדושים אשר קבורים בארץ המה ואדירי וכל חזוקי חפצו יתברך הוא בהם ובעבורם חשק גם בישראל וכמו שאמר הכתוב רק באבותיך חשק וגו' וזשה"כ טובתי בל עליך ואינה בשבילך מה שאני מטיב עמך רק לקדושים אשר בארץ המה והם האבות הקדושים כאמור. בית המקדש קנין אחד מנין שנאמר מקדש ה' כוננו ידיך וכיון שבב' ידיו כונן אותו הוא ודאי לרוב חשיבותו יותר משמים וארץ שהרי שם כל אחד לא נברא אלא ביד אחד שנא' אף ידי יסדה ארץ וימיני טפחה שמים וכאן נאמר כוננו ידיך הרי שבית המקדש חשוב יותר או משמים או מארץ וכיון שהם נקראו קנינים כל שכן בית המקדש, והביא עוד פסוק אחר אשר מפורש בו לשון קנין והשמיענו עוד דלא תימא דוקא כשהוא בנוי נקרא קנין, אמנם כשהוא הר שמם וחרב אינו נקרא קנין על כן השמיענו כי אפילו כשהוא חרב ונקרא הר הוא נקרא קנין, וז"ש ויביאם אל גבול קדשו הר זה קנתה ימינו הרי שאפי' בעודו הר קראו קנין. ואחר אשר זכר מעלת תהלת חשיבות החמשה קנינים הנזכרים רצה לכלול כל שאר הבריות למה נבראו וז"ש כל מה שברא הקב"ה בעולמו לא בראו אלא לכבודו שנא' כל הנקרא בשמי ולכבודי בראתיו יצרתיו אף עשיתיו רצה לכלול כל הארבעה עולמות אצילות בריאה יצירה עשיה, וכנגד עולם האצילות אשר כלו הוא שמותיו של הקב"ה ואין משיג שם לא מלאך ולא שרף עליו נאמר כל הנקרא בשמי ולכבודי כי כלו מקום כבודו אשר המשרתים אשר בבריאה וביצירה שואלים על עולם האצילות איה מקום כבודו להעריצו ואחר כך בראתי עולם הבריאה כדמיון עולם האצילות וזהו בראתיו דקאמר ואחר כך יצרתיו עולם היצירה אף עשיתיו עולם העשיה, ובעולם העשיה אמר אף וביצירה לא אמר אף יצרתיו לפי שהחידוש הוא עשותו הוא יתברך עולם העשיה כי לפי הנראה נוח לו שלא נעשה לכן אמר אף עשיתיו:
+**להבין** המאמר על מתכונתו בתירוץ הקושיות הנופלות בו הלא הם מבוארות בהרי"א אין צריך להאריך בהם תהיה כוונת הקנינים האלה לומר גודל חשיבותם ומעלתם בעיני ה' ולזה קראם קנינים לפי שכל דבר אשר קונה האדם ונותן מעותיו בו כדי לקנותו אם לא היה חשוב בעיניו לא היה נותן מעותיו בו, ולכן המשיל אלו הדברים לקנינים כאלו ה' קנאם לו בדמים יקרים להודיע חיבתם לפני המקום. ואומרו קנין אחד בפל אחד ואחד ולא אמר קנין שני קנין שלישי וכו' להודיע כי הקנין השני אינו קרוי קנין בערך היותו מצורף עם הראשון רק הוא לבדו אפי' יצוייר שלא היה אחר הוא נקרא קנין אחד וכן כלם לז"א אחד בכל אחד ואחד. תורה מנין דכתיב ה' קנני ראשית דרכו הרי שקראה קנין וידוע גודל חשיבותה היותה ראשית דרכו וקדם כל מפעליו מאז כי אלפים שנה נבראת התורה קודם הבריאה והיה הש"י משתעשע עמה כמו שאמר הכתוב ואהיה אצלו אמון ואהיה שעשועים יום יום וגו' וזה יורה על רוב חבתה. שמים וארץ קנין אחד דכתיב כה אמר ה' השמים כסאי וגו' ואף אם אין שם קנין מפורש בפסוק ממילא משמע שהוא חשוב בעיניו לקנין גמור כיון שבחר בהם להיות כסא למלך מלכי המלכים כי עיקר המלכות בכסא כמו שאמר פרעה רק הכסא אגדל ממך וכסא שלמה יוכיח כל שכן השמים כיון שבחר בהם השי"ת להיותם כסא כבודו וכן הארץ להדום רגליו יורה באמת שהם קנין חשוב לפניו יתב', ולפי שהארץ היותה הדום רגליו אינו כל כך ראיה גמורה על כן הביא פסוק אחר לארץ וז"ש ואומר מה רבו מעשיך ה' כלם בחכמה עשית מלאה הארץ קנינך, ואף אם נראה שראיה זו אינה לארץ ואדרבה נראה שדברים אחרים נקראים קנינים שכן כתיב מלאה הארץ קנינך אין כן כוונת פירוש הפסוק מתרי טעמי חדא דהכי הוה ליה למימר מה רבו קנינך ה' כיון שאחר כך סיים בקנינך ומאי פתח בכד וסיים בחבית. ועוד שהוה ליה למכתב יו"ד במלת קנינך בין הנו"ן לכ"ף להורות על ריבוי הקנינים, אמנם מפני זה צריך לומר בהכרח שפירוש הפסוק כך הוא דמלת קנינך שב אל הארץ הנזכר שהיא קנינו יתב' ושבח ריבוי מעשיו ית' ואמר מה רבו מעשיך ה' וגו' כלם בחכמה עשית וכן מלאה מהם הארץ שהיא קנינך ולזה נקט בל"י חסר יו"ד ומדהארץ שהיא הדום רגליו נקראת קנין כל שכן השמים שהם הכסא. אברהם קנין אחד דכתיב ברוך אברם לאל עליון קונה שמים וארץ, וכוונת הפסוק לספר בשבחו של אברהם שהוא קנה שמים וארץ שבשבילו נבראו כמו שאמר הכתוב אלה תולדות השמים והארץ בהבראם ואמרו ז"ל אל תקרי בהבראם אלא באברהם ועם זה הפירוש מאי דקאמר קונה שמים וארץ שב לאברהם שהזכיר שכביכול הוא הקונה אותם כיון שבשבילו נבראו, ועתה כיון שהשמים והארץ כבר הוכיח שהם קנינים להקב"ה א"כ מעתה מכל שכן אברהם שיקרא קנין לה' כיון שהוא היה סיבת מציאותם ואם השמים והארץ חשובים לפני המקום כקנין כל שכן אברהם הממציאם. ישראל קנין אחד דכתיב עד יעבור עמך ה' עד יעבור עם זו קנית הרי שקראם קנין, והביא עוד פסוק לקדושים אשר בארץ המה אף אם נראה כיהודה ועוד לקרא ובאותו הפסוק לא נזכר שום קנין עם כל זה הביא אותו לאשמועינן כי אפילו בזמן שבישראל לא יהיו צדיקים גמורים הם נקראים קנינו יתברך וזה לא בצדקתם וביושר לבבם רק בעבור האבות הקדושים אשר קבורים בארץ המה ואדירי וכל חזוקי חפצו יתברך הוא בהם ובעבורם חשק גם בישראל וכמו שאמר הכתוב רק באבותיך חשק וגו' וזשה"כ טובתי בל עליך ואינה בשבילך מה שאני מטיב עמך רק לקדושים אשר בארץ המה והם האבות הקדושים כאמור. בית המקדש קנין אחד מנין שנאמר מקדש ה' כוננו ידיך וכיון שבב' ידיו כונן אותו הוא ודאי לרוב חשיבותו יותר משמים וארץ שהרי שם כל אחד לא נברא אלא ביד אחד שנא' אף ידי יסדה ארץ וימיני טפחה שמים וכאן נאמר כוננו ידיך הרי שבית המקדש חשוב יותר או משמים או מארץ וכיון שהם נקראו קנינים כל שכן בית המקדש, והביא עוד פסוק אחר אשר מפורש בו לשון קנין והשמיענו עוד דלא תימא דוקא כשהוא בנוי נקרא קנין, אמנם כשהוא הר שמם וחרב אינו נקרא קנין על כן השמיענו כי אפילו כשהוא חרב ונקרא הר הוא נקרא קנין, וז"ש ויביאם אל גבול קדשו הר זה קנתה ימינו הרי שאפי' בעודו הר קראו קנין. ואחר אשר זכר מעלת תהלת חשיבות החמשה קנינים הנזכרים רצה לכלול כל שאר הבריות למה נבראו וז"ש כל מה שברא הקב"ה בעולמו לא בראו אלא לכבודו שנא' כל הנקרא בשמי ולכבודי בראתיו יצרתיו אף עשיתיו רצה לכלול כל הארבעה עולמות אצילות בריאה יצירה עשיה, וכנגד עולם האצילות אשר כלו הוא שמותיו של הקב"ה ואין משיג שם לא מלאך ולא שרף עליו נאמר כל הנקרא בשמי ולכבודי כי כלו מקום כבודו אשר המשרתים אשר בבריאה וביצירה שואלים על עולם האצילות איה מקום כבודו להעריצו ואחר כך בראתי עולם הבריאה כדמיון עולם האצילות וזהו בראתיו דקאמר ואחר כך יצרתיו עולם היצירה אף עשיתיו עולם העשיה, ובעולם העשיה אמר אף וביצירה לא אמר אף יצרתיו לפי שהחידוש הוא עשותו הוא יתברך עולם העשיה כי לפי הנראה נוח לו שלא נעשה לכן אמר אף עשיתיו:
 
 
 ###### Midrash Shmuel on Avot 6:10:2
@@ -36342,7 +36478,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:10:2](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:10:2)
 
 
-**אמר עוד ואומר ה' ימלוך לעולם ועד**הנראה שאין לו קשר כלל עם האמור אפשר שהכוונה הוא לפי שהוא הרגיש בדבריו דתינח בשאר העולמות שלא בראם אלא לכבודו לפי שכלם מעריצין ומקדישין את שם האל המלך הגדול הגבור והנורא, אמנם עולם העשיה אשר ראה ראינו כי גברה יד סטרא אחרא ויצר לב האדם רע מנעוריו להכעיס את בוראו אם כן אין בריאת העולם הזה לכבודו ית' וטוב לו שלא נברא לזה תירץ כי אף אם עתה רבו כמו רבו עבדים המתפרצים למרות עיני כבודו עם כל זה לעתיד לבא ה' אחד ושמו אחד ולז"א ה' ימלוך לעולם ועד ואז יהיו כל העולם לאחד לקרא כולם בשם ה' ולעבדו שכם אחד ועל זה בראו כי אז כבודו על כל העולם יראה נמצא שאף עולם העשיה לא בראו אלא לכבודו:
+**אמר עוד ואומר ה' ימלוך לעולם ועד** הנראה שאין לו קשר כלל עם האמור אפשר שהכוונה הוא לפי שהוא הרגיש בדבריו דתינח בשאר העולמות שלא בראם אלא לכבודו לפי שכלם מעריצין ומקדישין את שם האל המלך הגדול הגבור והנורא, אמנם עולם העשיה אשר ראה ראינו כי גברה יד סטרא אחרא ויצר לב האדם רע מנעוריו להכעיס את בוראו אם כן אין בריאת העולם הזה לכבודו ית' וטוב לו שלא נברא לזה תירץ כי אף אם עתה רבו כמו רבו עבדים המתפרצים למרות עיני כבודו עם כל זה לעתיד לבא ה' אחד ושמו אחד ולז"א ה' ימלוך לעולם ועד ואז יהיו כל העולם לאחד לקרא כולם בשם ה' ולעבדו שכם אחד ועל זה בראו כי אז כבודו על כל העולם יראה נמצא שאף עולם העשיה לא בראו אלא לכבודו:
 
 
 
@@ -36353,7 +36489,7 @@ And Rabbi Ephraim commented that he saw in the Yerushalmi that it said about Rab
 [https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:11:1](https://torahapp.org/share/book/Midrash%20Shmuel%20on%20Avot/r/6:11:1)
 
 
-**רצה**לקומם לבבות בני אדם בעבודתו ית' בתורה ובמצות ולא יהיה כאויל אשר היו בעיניו החכמות רמות ונשגבות באומרו כי התורה ארוכה מארץ מדה וכן המצות פרטיהם ודקדוקיהם רבו כמו רבו ומי יוכל לקיים את כלם ולכן השמיענו התנא כי הש"י אשר קדשנו במצותיו וצונו אין צוויו כצווי מלך ב"ו שנותן קצבה לעבדו לעשות מלאכה כך וכך שאז אם העבד לא יגמור את כלה יענש על אשר לא קיים כל מצות המלך והקב"ה אינו כן כי מה שהרבה לישראל תורה ומצות אין כוונתו לומר שיגמרו וילמדו כל התורה ויקיימו כל המצות ואם לאו יענשו אע"פ שיקיימו קצתם או רובם נמצא לפי זה כי ריבוי התורה והמצות היא סבה עקרית ליענש עליו. אין הדבר כן כי לא עליך המלאכה לגמור ואחד המרבה ואחד הממעיט ובלבד שיכוין לבו לשמים וכמעשה דההוא שלא קרא כל ימיו כי אם מסכת חגיגה, באופן כי אין הריבוי סיבת עונש רק אדרבה להפך כי רצה לזכות את ישראל למי שלא יוכל לקיים את כלם כי לפי השגת למודו בתורה וקיום מצותיו יגדל שכרו עד אין קץ עין לא ראתה, על כן הרבה להם תורה ומצות:
+**רצה** לקומם לבבות בני אדם בעבודתו ית' בתורה ובמצות ולא יהיה כאויל אשר היו בעיניו החכמות רמות ונשגבות באומרו כי התורה ארוכה מארץ מדה וכן המצות פרטיהם ודקדוקיהם רבו כמו רבו ומי יוכל לקיים את כלם ולכן השמיענו התנא כי הש"י אשר קדשנו במצותיו וצונו אין צוויו כצווי מלך ב"ו שנותן קצבה לעבדו לעשות מלאכה כך וכך שאז אם העבד לא יגמור את כלה יענש על אשר לא קיים כל מצות המלך והקב"ה אינו כן כי מה שהרבה לישראל תורה ומצות אין כוונתו לומר שיגמרו וילמדו כל התורה ויקיימו כל המצות ואם לאו יענשו אע"פ שיקיימו קצתם או רובם נמצא לפי זה כי ריבוי התורה והמצות היא סבה עקרית ליענש עליו. אין הדבר כן כי לא עליך המלאכה לגמור ואחד המרבה ואחד הממעיט ובלבד שיכוין לבו לשמים וכמעשה דההוא שלא קרא כל ימיו כי אם מסכת חגיגה, באופן כי אין הריבוי סיבת עונש רק אדרבה להפך כי רצה לזכות את ישראל למי שלא יוכל לקיים את כלם כי לפי השגת למודו בתורה וקיום מצותיו יגדל שכרו עד אין קץ עין לא ראתה, על כן הרבה להם תורה ומצות:
 
 
 He wanted to lift up the hearts of the people in their service of God, in Torah and in *mitzvot*, that they not be like the fool, in whose eyes the wisdom is too lofty and grandiose, who would say that the Torah is *longer than the measure of the earth* (Job 11:9) and so too, the *mitzvot*, their details and particulars *grew as they grew* (Zechariah 10:8), and who can possibly keep them all?! Therefore, the *tanna* expressed to us that God, who sanctified us with Their commandments and commanded us, Their commandments are not like the commandments of a flesh-and-blood king, who gives an order to his servant to do such and such a labor, and if the servant does not finish all of it, they will be punished for not fulfilling the commandment of the king—God is not like that, because when God inreased Torah and commandments for Israel, God's intention was not to tell them to complete it and learn all of the Torah and fulfill all the commandments, and if not, they would be punished even though they fulfilled some or most of them. In that case, the increasing of Torah and *mitzvot* would be fundamentally a reason to be punished for them. That is not how it is, because "It is not on you to finish the work"(Pirkei Avot 2:16), and one who does more is like one who does less, as long as one directs one's heart to heaven, like the case of the one who their whole life read nothing but tractate Chagigah [see Menorat HaMaor, v; On Fixed Hours of Study, Death of the Righteous 14]. Thus, the increasing is not a reason for punishment, on the contrary, the opposite, because God wanted to give merit to Israel to those who are not able to fulfill all of them, because of the attainments of their learning and the mitzvot they do fulfill, their reward will grow without bound, *no eye has seen* (Isaiah 64:3), that is why God multiplied Torah and *mitzvot* for them.
@@ -38240,7 +38376,7 @@ Version (He): Pirkei Avot with commentary of the Vilna Gaon, Vilna 1836 (Segment
 [https://torahapp.org/share/book/Gra%20on%20Pirkei%20Avot/r/5:3:1](https://torahapp.org/share/book/Gra%20on%20Pirkei%20Avot/r/5:3:1)
 
 
-**עשרה נסיונות.** בפרקי ר״א פ' כ״ו. **א'** כשנולד אברהם אבינו בקשו כל גדולי המלכות להרגו ונחבא מתחת לארץ י״ג שנה שלא ראה שמש וירח, ואחר כך יצא מתחת לארץ מדבר בלה״ק, מאס אשרים ושקץ פסילים ובטח ביצרו.**ב'** כבשן האש. **ג'** לך לך. **ד'** רעב **ה'** ותלקח שרה. **ו'** בהלחמו במלכים. **ז'** דבר ה' אל אברם במחזה. **ח'** מילה. **ט'** גרוש הגר וישמעאל. **י'** העקידה. ע״ש ואדר״נ: (הוא לפי גי' הרמב״ם באדר״נ שם)
+**עשרה נסיונות.** בפרקי ר״א פ' כ״ו. **א'** כשנולד אברהם אבינו בקשו כל גדולי המלכות להרגו ונחבא מתחת לארץ י״ג שנה שלא ראה שמש וירח, ואחר כך יצא מתחת לארץ מדבר בלה״ק, מאס אשרים ושקץ פסילים ובטח ביצרו. **ב'** כבשן האש. **ג'** לך לך. **ד'** רעב **ה'** ותלקח שרה. **ו'** בהלחמו במלכים. **ז'** דבר ה' אל אברם במחזה. **ח'** מילה. **ט'** גרוש הגר וישמעאל. **י'** העקידה. ע״ש ואדר״נ: (הוא לפי גי' הרמב״ם באדר״נ שם)
 
 
 ###### Gra on Pirkei Avot 5:3:2
@@ -38248,7 +38384,7 @@ Version (He): Pirkei Avot with commentary of the Vilna Gaon, Vilna 1836 (Segment
 [https://torahapp.org/share/book/Gra%20on%20Pirkei%20Avot/r/5:3:2](https://torahapp.org/share/book/Gra%20on%20Pirkei%20Avot/r/5:3:2)
 
 
-**וברמב״ם המה מנויים כך:** **א'** לך לך מארצך. **ב'** ויה' רעב בארץ. **ג'** ותלקח שרה. **ד'** בהלחמו במלכים.**ה'** לקיחת הגר לאשה.**ו'** מילה.**ז'** לקיחת שרה לאבימלר.**ח'** גרוש הגר. **ט'** גרוש ישמעאל. **י'** העקידה:
+**וברמב״ם המה מנויים כך: א'** לך לך מארצך. **ב'** ויה' רעב בארץ. **ג'** ותלקח שרה. **ד'** בהלחמו במלכים. **ה'** לקיחת הגר לאשה. **ו'** מילה. **ז'** לקיחת שרה לאבימלר. **ח'** גרוש הגר. **ט'** גרוש ישמעאל. **י'** העקידה:
 
 
 
@@ -38845,9 +38981,9 @@ Version (He): Pirkei Avot with commentary of the Vilna Gaon, Vilna 1836 (Segment
 [https://torahapp.org/share/book/Gra%20on%20Pirkei%20Avot/r/6:6:2](https://torahapp.org/share/book/Gra%20on%20Pirkei%20Avot/r/6:6:2)
 
 
-**והכהונה בכ״ד** כלם מפורשים בקרא בפ' קרח והם י״ב במקדש וי״ב בגבולין וסימניך ז״ה יהיה לך כו' ושם מפורשים קדשי מקדש ואח״כ וזה לך תרומת מתנם כו' שם מפורשים י״ב שבגבולין. ואלו הן י״ב שבקדשי מקדש. **א'** מקדש הקדשים זה זבחי שלמי צבור שאין כל השלמים ק״ק אלא אלו ב' מן האש זה עור העולה שהיא כולה כליל לאישים. **ג' ד'.** כל קרבנם זה שתי הלחם ולחם הפנים שאין מקריבין מהם כלים אלא הם בעצמם קרבנם. **ה' ו'.** לכל מנחתם זו שירי מנחות ושירי מנחת העומר. **ז' ח'.** ולכל חטאתם אלו בשר של חטאת בהמה וחטאת העוף שאין למזבח אלא דמה.**ט' י'.** ולכל אשמם זו אשם ודאי ואשם תלוי. **י״א.** אשר ישיבו לי זה גזל הגר שהוא המושב לה'. **י״ב.** קדש קדשים זה לוג שמן של מצורע ונקרא קדש קדשים לפי שדם מצורע בא לפנים.
- וזה לך תרומת מתנם כו' אלו י״ב שבגבולין. **א'.** חזה ושוק אף שהן במקדש מ״מ נחשבים לקדשי הגבול לפי שנאכלין בכל העיר. **ב'** תרומה. **ג'** תרומת מעשר. **ד'** ראשית הגז **ה'** חלה.**ו'** הוא מתנות הזרוע והלחיים והקיבה. **ז'** בכורים. **ח'** שדה אחוזה.**ט'** שדה חרם. **י'** בכור אדם. **י״א** בכור בהמה טהורה. **י״ב** בכור בהמה טמאה. וכל אלה מרומזים בפסוקים. לכל תרומת מתנם לכל תנופת כו' אלו חזה ושוק שצריכין תנופה. כל חלב יצהר זו תרומה. וכל חלב תירוש זה תרומת מעשר. אשר יתנו זו מתנות זרוע והלחיים וקיבה וראשית הגז. לה' זו חלה שאסור באכילה עד שיפרישנה אבל תרומה אפילו פירש עדיין אינו ראוי לאכילה. בכור כל. זה בכורים. אשר בארצם זה שדה אחוזה. כל חרם. זה שדה חרם. כל פטר כו' ופדויו כו' אך בכור שור כו'. 
-וכנגדן יש כ״ד מעלות בכ״ג ואלו הן. **א.** אינו חייב על הוראה אא״כ הורה לבטל מקצת. **ב'** אינו חייב על טומאת מקדש. **ג'** אינו חייב על טומאת קדשיו. **ד'** שמביא פר על חטאת. **ה'** שמביא פר ביו״הכ. **ו'** שמביא עשירית האיפה. **ז'** שאין עבודת יה״כ כשר אלא בו. **ח'** מצוה על הבתולה. **ט'** ומוזהר על האלמנה שלא ישאנה.**י'** שאינו מטמא בקרוביו. **י״א** לא פורע. **י״ב** ולא פורם. **י״ג** מחזיר את הרוצח. י״ד מקריב אונן. **ט״ו** פרו קודם לפר העדה. **ט״ז** אינו חייב אלא על העלם דבר. **י״ז** אין דנין אותו אלא בב״ד של ע״א. **י״ח** אינו יוצא אחר המטה. **י״ט** כשמנחם אחרים כו' עיין פ״ב דסנהדרין. **כ'.** כשהוא מתנחם כו'. שם. **כ״א** וכשמברין אותו כו'. שם. **כ״ב** נוטל חלק בראש. **כ״ג** ומקריב חלק בראש. **כ״ד** ומשמש בשמונה בגדים. ומפורשים בפ' בתרא דהוריות ברייתא ומבוארים במתניתין גם כן י״א שם ב' בפ״א דיומא ג' בפ״ב דהוריות הרי ט״ז א' במתניתין פ״א דסנהדרין ד' בספ״ב שם והשאר בברייתא דהוריות שם ועיין בהוריות ט' א':
+**והכהונה בכ״ד** כלם מפורשים בקרא בפ' קרח והם י״ב במקדש וי״ב בגבולין וסימניך ז״ה יהיה לך כו' ושם מפורשים קדשי מקדש ואח״כ וזה לך תרומת מתנם כו' שם מפורשים י״ב שבגבולין. ואלו הן י״ב שבקדשי מקדש. **א'** מקדש הקדשים זה זבחי שלמי צבור שאין כל השלמים ק״ק אלא אלו ב' מן האש זה עור העולה שהיא כולה כליל לאישים. **ג' ד'.** כל קרבנם זה שתי הלחם ולחם הפנים שאין מקריבין מהם כלים אלא הם בעצמם קרבנם. **ה' ו'.** לכל מנחתם זו שירי מנחות ושירי מנחת העומר. **ז' ח'.** ולכל חטאתם אלו בשר של חטאת בהמה וחטאת העוף שאין למזבח אלא דמה. **ט' י'.** ולכל אשמם זו אשם ודאי ואשם תלוי. **י״א.** אשר ישיבו לי זה גזל הגר שהוא המושב לה'. **י״ב.** קדש קדשים זה לוג שמן של מצורע ונקרא קדש קדשים לפי שדם מצורע בא לפנים.
+ וזה לך תרומת מתנם כו' אלו י״ב שבגבולין. **א'.** חזה ושוק אף שהן במקדש מ״מ נחשבים לקדשי הגבול לפי שנאכלין בכל העיר. **ב'** תרומה. **ג'** תרומת מעשר. **ד'** ראשית הגז **ה'** חלה.**ו'** הוא מתנות הזרוע והלחיים והקיבה. **ז'** בכורים. **ח'** שדה אחוזה. **ט'** שדה חרם. **י'** בכור אדם. **י״א** בכור בהמה טהורה. **י״ב** בכור בהמה טמאה. וכל אלה מרומזים בפסוקים. לכל תרומת מתנם לכל תנופת כו' אלו חזה ושוק שצריכין תנופה. כל חלב יצהר זו תרומה. וכל חלב תירוש זה תרומת מעשר. אשר יתנו זו מתנות זרוע והלחיים וקיבה וראשית הגז. לה' זו חלה שאסור באכילה עד שיפרישנה אבל תרומה אפילו פירש עדיין אינו ראוי לאכילה. בכור כל. זה בכורים. אשר בארצם זה שדה אחוזה. כל חרם. זה שדה חרם. כל פטר כו' ופדויו כו' אך בכור שור כו'. 
+וכנגדן יש כ״ד מעלות בכ״ג ואלו הן. **א.** אינו חייב על הוראה אא״כ הורה לבטל מקצת. **ב'** אינו חייב על טומאת מקדש. **ג'** אינו חייב על טומאת קדשיו. **ד'** שמביא פר על חטאת. **ה'** שמביא פר ביו״הכ. **ו'** שמביא עשירית האיפה. **ז'** שאין עבודת יה״כ כשר אלא בו. **ח'** מצוה על הבתולה. **ט'** ומוזהר על האלמנה שלא ישאנה. **י'** שאינו מטמא בקרוביו. **י״א** לא פורע. **י״ב** ולא פורם. **י״ג** מחזיר את הרוצח. י״ד מקריב אונן. **ט״ו** פרו קודם לפר העדה. **ט״ז** אינו חייב אלא על העלם דבר. **י״ז** אין דנין אותו אלא בב״ד של ע״א. **י״ח** אינו יוצא אחר המטה. **י״ט** כשמנחם אחרים כו' עיין פ״ב דסנהדרין. **כ'.** כשהוא מתנחם כו'. שם. **כ״א** וכשמברין אותו כו'. שם. **כ״ב** נוטל חלק בראש. **כ״ג** ומקריב חלק בראש. **כ״ד** ומשמש בשמונה בגדים. ומפורשים בפ' בתרא דהוריות ברייתא ומבוארים במתניתין גם כן י״א שם ב' בפ״א דיומא ג' בפ״ב דהוריות הרי ט״ז א' במתניתין פ״א דסנהדרין ד' בספ״ב שם והשאר בברייתא דהוריות שם ועיין בהוריות ט' א':
 
 
 
@@ -38869,7 +39005,7 @@ Version (He): Pirkei Avot with commentary of the Vilna Gaon, Vilna 1836 (Segment
 [https://torahapp.org/share/book/Gra%20on%20Pirkei%20Avot/r/6:8:1](https://torahapp.org/share/book/Gra%20on%20Pirkei%20Avot/r/6:8:1)
 
 
-**הנוי כו'.** **והחכמה** לא גרסינן כי בזה לא שייך נאה כי אין בור ירא חטא וכמו שלא חשיב מעשים טובים, וכן לא מביא פסוק ע״ז:
+**הנוי כו'. והחכמה** לא גרסינן כי בזה לא שייך נאה כי אין בור ירא חטא וכמו שלא חשיב מעשים טובים, וכן לא מביא פסוק ע״ז:
 
 
 ###### Gra on Pirkei Avot 6:8:2

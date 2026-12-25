@@ -1164,7 +1164,7 @@ footnotes:
 גַּם כָּל הַתַּעֲנִיתִים הָרַבִּים מְאֹד שֶׁהִתְעַנָּה, לֹא הָיָה יוֹדֵעַ מֵהֶם שׁוּם אָדָם בָּעוֹלָם, אֲפִלּוּ אָבִיו וְאִמּוֹ וּקְרוֹבָיו. רַק אִשְׁתּוֹ לְבַד הָיְתָה יוֹדַעַת מִזֶּה. וְהָיָה מַשְׁבִּיעָהּ שֶׁלֹּא תְּגַלֶּה לְשׁוּם אָדָם. וְהָיָה עוֹשֶׂה כַּמָּה וְכַמָּה תַּחְבּוּלוֹת לְהַעֲלִים וּלְהַסְתִּיר כָּל הַתַּעֲנִיתִים שֶׁהִתְעַנָּה בְּאֹפֶן שֶׁלֹּא יָדַע מֵהֶם אִישׁ.
 
 
-The same was true of his many great fasts. Not a single person knew about them, not even his parents and relatives. Only his wife knew that he was not taking his meals, and he made her swear not to reveal it. The Rebbe used every device possible to conceal his fasts so that no one knew about them at all (see “*His* *Wisdom*” #160-162).
+The same was true of his many great fasts. Not a single person knew about them, not even his parents and relatives. Only his wife knew that he was not taking his meals, and he made her swear not to reveal it. The Rebbe used every device possible to conceal his fasts so that no one knew about them at all (see “*His Wisdom*” #160-162).
 
 
 
@@ -1334,7 +1334,7 @@ The Rebbe also took pride in his extreme modesty. This may seem like a contradic
 וְאָמַר שֶׁאֵין מִי שֶׁזּוֹכֶה לַעֲנָוָה בֶּאֱמֶת, כִּי־אִם מִי שֶׁהוּא בְּמַדְרֵגָה זוֹ, שֶׁיָּכוֹל לוֹמַר עַל־עַצְמוֹ שֶׁהוּא עָנָו. כְּמוֹ מֹשֶׁה רַבֵּנוּ, ע"ה שֶׁכָּתַב עַל־עַצְמוֹ: "וְהָאִישׁ מֹשֶׁה עָנָו מְאֹד מִכֹּל הָאָדָם" וְכוּ'. וּכְמוֹ שֶׁמָּצִינוּ בְּדִבְרֵי רַבּוֹתֵינוּ ז"ל שֶׁאָמַר רַב יוֹסֵף "אַל תִּתְנֵי עֲנָוָה דְּאִיכָּא אֲנָא".
 
 
-He said, “One has not attained true humility unless he is on such a high level that he himself can say that he is modest.” This was the level of Moses, who could write about himself, “And the man Moses was very humble, more than any other man” (Numbers 12:2). It was also the level of the saintly Rabbi Joseph, who said, “Do not mention that humility no longer exists, for I am still alive” (*Sotah* 49b; see *Likutey* *Moharan* I, 4:7).
+He said, “One has not attained true humility unless he is on such a high level that he himself can say that he is modest.” This was the level of Moses, who could write about himself, “And the man Moses was very humble, more than any other man” (Numbers 12:2). It was also the level of the saintly Rabbi Joseph, who said, “Do not mention that humility no longer exists, for I am still alive” (*Sotah* 49b; see *Likutey Moharan* I, 4:7).
 
 
 ###### Shivchei HaRan 22:7
@@ -1431,7 +1431,7 @@ Besides this, there were the involuntary sufferings that most tzaddikim endured.
 וְסִפֵּר: שֶׁהַיִּסּוּרִים שֶׁלּוֹ הֵם בְּיָדוֹ בְּכָל־עֵת שֶׁרוֹצֶה הוּא מְקַבְּלָם עַל־עַצְמוֹ וּבָאִים עָלָיו הַיִּסּוּרִים הַלָּלוּ, וּבְעֵת שֶׁרוֹצֶה לְסַלְּקָם נִסְתַּלְּקִים מֵעָלָיו.
 
 
-Throughout all this, the Rebbe said, “My suffering is always in my power.” Whenever he wanted to, he could accept the agony and feel it in full measure. But when he wished to, he could negate it and be totally oblivious to all pain (cf. *Bava* *Metzia* 84b).
+Throughout all this, the Rebbe said, “My suffering is always in my power.” Whenever he wanted to, he could accept the agony and feel it in full measure. But when he wished to, he could negate it and be totally oblivious to all pain (cf. *Bava Metzia* 84b).
 
 
 ###### Shivchei HaRan 24:6
@@ -4719,7 +4719,7 @@ footnotes:
 בְּכֵן תִּקַּח עִמְּךָ מַצּוֹת, הֵן מַצָּה שֶׁמוּרָה הֵן שְׁאָר מַצּוֹת אִם תִּרְצוּ לֶאֱכֹל, וְיַיִן טוֹב מֵהַמֻּבְחָר, וִירָקוֹת וּשְׁאָר דְּבָרִים הַשַּׁיָּכִים לְהַסֵּדֶר".
 
 
-“Now, hurry! Take all the matzah that you need for the Seder. I have *shemurah* *matzah*⁶² as well as regular matzah if you want it. Take some of my best wine and greens, and everything else you will need tonight. Take whatever you need.”
+“Now, hurry! Take all the matzah that you need for the Seder. I have *shemurah matzah*⁶² as well as regular matzah if you want it. Take some of my best wine and greens, and everything else you will need tonight. Take whatever you need.”
 
 footnotes:
 ⁶² “Watched matzah,” which is prepared from wheat that is safeguarded from dampness from the time of its harvest; see Pesachim 40a; Orach Chaim 453:4.

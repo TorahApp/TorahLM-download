@@ -18,7 +18,16 @@ Version (He): Arukh HaShulchan, Yoreh De'ah -- Wikisource (Segments: 25265, Lice
 
 Version (En): Sefaria Community Translation; Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975; Wikisource; YU Torah miTzion Beit Midrash (Segments: 273)
 
-> **Note**: Partial section of Arukh HaShulchan (chapters 20431–23413 of 25062).
+> **Note**: Partial section of Arukh HaShulchan (chapters 20430–23413 of 25062).
+
+###### Arukh HaShulchan, Choshen Mishpat 70:1
+
+[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/70:1](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/70:1)
+
+
+**[דין מלוה בע"פ ואם אמר לו אל תפרעני אלא בעדים ובו י' סעיפים]:**
+אין להלוות בלא עדים ואפילו לת"ח אא"כ הלוה על משכון והמלוה בשטר משובח יותר דאין ביכולת להיות הכחשות בסכום המעות וכל המלוה בלא עדים עובר משום לפני עור לא תתן מכשול דהלוה יכול לשכוח ולכפור וגורם קללה לעצמו שהבריות מקללים אותו ואומרים שתובע מחבירו חנם ומה שאין נזהרים עתה בזה ולוים זה מזה גמ"ח בלא עדים ובלא שטר משום דמכירין זא"ז ונאמנין זל"ז ויודע המלוה שלא ישכח ולא יכפור לו [נ"ל]:
+
 
 ###### Arukh HaShulchan, Choshen Mishpat 70:2
 
@@ -18574,7 +18583,7 @@ We have established that sight damage (*hezek re'iyah*) is a real form of damage
 [https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/244:1](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/244:1)
 
 
-**[האומר לשנים לכתוב שטר מתנה לפלוני אם מוסרין לאחרים ובו ג' סעיפים]:**
+**[האומר לשנים לכתוב שטר מתנה לפלוני אם מוסרין לאחרים ובו ג' סעיפים]:** 
 קיי"ל דמילי לא מימסרי לשליח כמ"ש באה"ע סי' קמ"א וביאור הדברים דהאומר לשלשה כתבו גט וחתמו ותנו לאשתי אין ביכולתם למסור הדבר לאחרים ואף על גב דשליח עושה שליח זהו כשעושה שליח במעשה כגון שמוסר גט לשליח יכול לעשות שליח במקומו אבל כשעושה שליח בדברים שאומר להם שיכתבו ויחתמו אין כח בדברים שימסור השליח הראשון להשני וכן הדין במתנה כשאומר לשנים או לשלשה כתבו וחתמו שטר מתנה על שדה שלי ותנוהו לפלוני אינם יכולים לומר לאחרים שיכתבו ויחתמו ויתנו אלא הם עצמם צריכין לעשות דמילי לא מימסרן לשליח ועמ"ש באה"ע סי' קמ"א סעיף קי"ז:
 
 

@@ -159,7 +159,7 @@ footnotes:
 
 Whenever a person intends to perform a forbidden labor, but instead [through his actions] causes the performance of another forbidden labor for which he had no intent, he is not liable, because his intent was not carried out.¹⁹
 What is implied? A person threw a stone or shot an arrow at a colleague or at an animal with the intent of slaying them. Should [the object that he propelled] uproot a tree in its progress and not kill [the intended victim], he is free of liability.
-How much more so does this principle apply if one had the intent of performing a lesser transgression and one performed a more serious one. For example, a person intended to throw [a stone] into a*carmelit,*²⁰ and instead, the stone passed into the public domain.²¹ He is not held liable. The same applies in other similar circumstances.
+How much more so does this principle apply if one had the intent of performing a lesser transgression and one performed a more serious one. For example, a person intended to throw [a stone] into a *carmelit,*²⁰ and instead, the stone passed into the public domain.²¹ He is not held liable. The same applies in other similar circumstances.
 Should a person have the intent of performing a permitted act and instead perform another act [which is forbidden], he is not held liable.²² For example, should he intend to cut produce that was not attached to the ground, and instead cut produce attached to the ground,²³ he is not held liable. The same applies in other similar situations.
 
 footnotes:
@@ -628,7 +628,7 @@ footnotes:
 
 
 When a woman dies while in labor on the Sabbath, a knife should be brought - even if it must be carried through the public domain - and the woman's womb cut open and the fetus removed, for it is possible that it will still be alive.⁶⁴
-[The rationale for this ruling is] that the Sabbath laws are violated even when there is only a possibility of saving a life,⁶⁵ and even in such instances, where there is no*chazakah* on which to base our presumption that the fetus is alive.⁶⁶
+[The rationale for this ruling is] that the Sabbath laws are violated even when there is only a possibility of saving a life,⁶⁵ and even in such instances, where there is no *chazakah* on which to base our presumption that the fetus is alive.⁶⁶
 
 footnotes:
 ⁶⁴ The Ramah (Orach Chayim 330:5) states that it is no longer customary to follow this practice even during the week. We wait a considerable time after the woman loses consciousness, because we are afraid that she did not die, but merely fainted. Hence, by the time we are certain that she has died, we can assume that the fetus is also no longer alive. Needless to say, at present, when our improved technology makes it possible to monitor the physical functioning of both the mother and the fetus, the physicians should decide on the basis of the information before them. Regardless of the practical application of this ruling today, the principles on which it is based are significant and should be applied in other circumstances.
@@ -979,8 +979,8 @@ footnotes:
 כָּל שֶׁמֻּתָּר לִשְׁהוֹתוֹ עַל גַּבֵּי הָאֵשׁ כְּשֶׁנּוֹטְלִים אוֹתוֹ בְּשַׁבָּת אָסוּר לְהַחֲזִירוֹ לִמְקוֹמוֹ. וְאֵין מַחְזִירִין לְעוֹלָם אֶלָּא עַל גַּבֵּי כִּירָה גְּרוּפָה אוֹ מְכֻסָּה אוֹ בְּכִירָה וְכֻפָּח שֶׁהֻסְּקוּ בְּקַשׁ וּגְבָבָא. וְהוּא שֶׁלֹּא הִנִּיחַ הַקְּדֵרָה עַל גַּבֵּי הַקַּרְקַע אֲבָל מִשֶּׁהִנִּיחָה עַל גַּבֵּי קַרְקַע אֵין מַחְזִירִין אוֹתָהּ. וַאֲפִלּוּ עַל גַּבֵּי כִּירָה גְּרוּפָה אוֹ מְכֻסָּה. וְאֵין מַחְזִירִין לַתַּנּוּר וְלֹא לְכֻפָּח שֶׁהֻסְּקוּ בְּגֶפֶת אוֹ בְּעֵצִים אַף עַל פִּי שֶׁגָּרַף אוֹ כִּסָּה מִפְּנֵי שֶׁהֶבְלָן חַם בְּיוֹתֵר. וְכָל שֶׁאֵין מַחְזִירִין עָלָיו אֵין סוֹמְכִין לוֹ בְּשַׁבָּת:
 
 
-Whenever [food] is permitted to be left on a fire,³² if it was taken from [the fire] on the Sabbath, it is forbidden to return it to its place.³³ [Food[³⁴ may be returned only to a range from which the coals have been removed or covered³⁵ or to a range or a*kopach* that was heated with straw or with stubble.³⁶
-[This leniency is granted] provided the food was not placed on the ground.³⁷ If it was placed on the ground,³⁸ it may not be returned even to a range whose coals were removed or covered. Similarly, [food] may not be returned to an oven³⁹ or to a *kopach* that was heated with*gefet* or wood, despite the fact that one has removed or covered the coals, for they are very hot.
+Whenever [food] is permitted to be left on a fire,³² if it was taken from [the fire] on the Sabbath, it is forbidden to return it to its place.³³ [Food[³⁴ may be returned only to a range from which the coals have been removed or covered³⁵ or to a range or a *kopach* that was heated with straw or with stubble.³⁶
+[This leniency is granted] provided the food was not placed on the ground.³⁷ If it was placed on the ground,³⁸ it may not be returned even to a range whose coals were removed or covered. Similarly, [food] may not be returned to an oven³⁹ or to a *kopach* that was heated with *gefet* or wood, despite the fact that one has removed or covered the coals, for they are very hot.
 Whenever food should not be returned [to a cooking surface], it should also not be placed next to it⁴⁰ [to warm].⁴¹
 
 footnotes:
@@ -1377,7 +1377,7 @@ footnotes:
 מִשֶּׁתִּשְׁקַע הַחַמָּה עַד שֶׁיֵּרָאוּ שְׁלֹשָׁה כּוֹכָבִים בֵּינוֹנִים הוּא הַזְּמַן הַנִּקְרָא בֵּין הַשְּׁמָשׁוֹת בְּכָל מָקוֹם. וְהוּא סָפֵק מִן הַיּוֹם סָפֵק מִן הַלַּיְלָה וְדָנִין בּוֹ לְהַחֲמִיר בְּכָל מָקוֹם. וּלְפִיכָךְ אֵין מַדְלִיקִין בּוֹ. וְהָעוֹשֶׂה מְלָאכָה בֵּין הַשְּׁמָשׁוֹת בְּעֶרֶב שַׁבָּת וּבְמוֹצָאֵי שַׁבָּת בְּשׁוֹגֵג חַיָּב חַטָּאת מִכָּל מָקוֹם. וְכוֹכָבִים אֵלּוּ לֹא גְּדוֹלִים הַנִּרְאִים בַּיּוֹם וְלֹא קְטַנִּים שֶׁאֵין נִרְאִין אֶלָּא בַּלַּיְלָה אֶלָּא בֵּינוֹנִים. וּמִשֶׁיֵּרָאוּ שְׁלֹשָׁה כּוֹכָבִים אֵלּוּ הַבֵּינוֹנִים הֲרֵי זֶה לַיְלָה וַדַּאי:
 
 
-The time from sunset until the appearance of three middle-sized stars is universally referred to as *beyn hash'mashot*.¹⁶ There is a doubt whether this time is considered as part of the day or as part of the night. [Accordingly,] it is accepted to rule stringently concerning [this time] in all places.¹⁷ Therefore, one should not kindle [a lamp at this time]. A person who performs a [forbidden] labor*beyn hash'mashot* [both] on the Sabbath eve and on Saturday night is required to bring a sin offering.¹⁸
+The time from sunset until the appearance of three middle-sized stars is universally referred to as *beyn hash'mashot*.¹⁶ There is a doubt whether this time is considered as part of the day or as part of the night. [Accordingly,] it is accepted to rule stringently concerning [this time] in all places.¹⁷ Therefore, one should not kindle [a lamp at this time]. A person who performs a [forbidden] labor *beyn hash'mashot* [both] on the Sabbath eve and on Saturday night is required to bring a sin offering.¹⁸
 The stars mentioned are not large stars that can be seen during the day or small stars that are seen only at night, but of moderate size. When such three medium-sized stars are seen, it is surely night.
 
 footnotes:

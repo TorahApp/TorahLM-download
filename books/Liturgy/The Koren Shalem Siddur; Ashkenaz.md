@@ -854,7 +854,7 @@ who has not made me a slave.
 
 
 בָּרוּךְ אַתָּה יהוה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם
-** שֶׁלֹּא עָשַֽׂנִי אִשָּׁה. / ** שֶׁעָשַֽׂנִי כִּרְצוֹנוֹ.
+ שֶׁלֹּא עָשַֽׂנִי אִשָּׁה. / שֶׁעָשַֽׂנִי כִּרְצוֹנוֹ.
 
 
 Blessed are You, LORD our God, King of the Universe,
@@ -3625,7 +3625,7 @@ as is written by Your prophet,
 לְעֻמָּתָם בָּרוּךְ יֹאמֵֽרוּ
 
 
-*Cong. then Leader:* *Leader:**Leader:*▴Holy, ▴holy, ▴holy is the LORD of hosts
+*Cong. then Leader: Leader:Leader:*▴Holy, ▴holy, ▴holy is the LORD of hosts
 the whole world is filled with His glory.”
 Those facing them say “Blessed – ”
 
@@ -4135,7 +4135,7 @@ Blessed are You, LORD, who listens to prayer.
 
 **In times of drought in Israel, add:*
 וַעֲנֵֽנוּ And answer us through the attribute of compassion, Creator of the universe who chooses His people Israel to make known His greatness and majestic glory. You who listen to prayer, grant dew and rain on the face of the earth, satisfying the whole universe from Your goodness. Fill our hands from Your blessings and Your hand’s rich gift. Guard and deliver this year from all evil, all kinds of destruction and punishment, and give it hope and a peaceful end. Spare us and have compassion on us and on all our produce and fruit, blessing us with bounteous rain. May we merit life, plenty and peace as in the good years. Remove from us plague, sword and famine, wild animals, captivity and plunder, the evil instinct and serious and dangerous illnesses and events. Decree for us goodly decrees, and may Your compassion prevail over Your other attributes, that You may act toward Your children through the attribute of compassion, and in compassion and favor accept our prayer.
-*Continue with “for You listen” above.*
+ *Continue with “for You listen” above.*
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Weekdays, The Amida 57
@@ -4459,8 +4459,8 @@ Blessed are You, LORD, who blesses His people Israel with peace.
 בָּרוּךְ אַתָּה יהוה, עוֹשֶׂה הַשָּׁלוֹם.
 
 
-**Between Rosh HaShana and Yom Kippur
-outside Israel,* *many end the blessing:*
+**Between Rosh HaShana and Yom Kippur*
+*outside Israel, many end the blessing:*
 Blessed are You, LORD, who makes peace.
 
 
@@ -5720,7 +5720,7 @@ You who cling to the LORD your God are all alive today.
 בָּרְכוּ אֶת יהוה הַמְבֹרָךְ.
 
 
-*Oleh: *Bless the LORD, the blessed One.
+*Oleh:* Bless the LORD, the blessed One.
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Weekdays, Reading of the Torah 23
@@ -5731,7 +5731,7 @@ You who cling to the LORD your God are all alive today.
 בָּרוּךְ יהוה הַמְבֹרָךְ לְעוֹלָם וָעֶד.
 
 
-*Cong: *Bless the LORD, the blessed One, for ever and all time.
+*Cong:* Bless the LORD, the blessed One, for ever and all time.
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Weekdays, Reading of the Torah 24
@@ -5742,7 +5742,7 @@ You who cling to the LORD your God are all alive today.
 בָּרוּךְ יהוה הַמְבֹרָךְ לְעוֹלָם וָעֶד.
 
 
-*Oleh: **Oleh: *Bless the LORD, the blessed One, for ever and all time.
+*Oleh: Oleh:* Bless the LORD, the blessed One, for ever and all time.
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Weekdays, Reading of the Torah 25
@@ -6548,7 +6548,7 @@ and say: Amen.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/3](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/3)
 
 
-** הַיּוֹם יוֹם רִאשׁוֹן בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
+הַיּוֹם יוֹם רִאשׁוֹן בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
 
 
 *Sunday:* Today is the first day of the week, on which the Levites used to say this psalm in the Temple:
@@ -6562,7 +6562,7 @@ and say: Amen.
 לְדָוִד מִזְמוֹר, לַיהוה הָאָֽרֶץ וּמְלוֹאָהּ, תֵּבֵל וְיֹֽשְׁבֵי בָהּ׃ כִּי־הוּא עַל־יַמִּים יְסָדָהּ, וְעַל־נְהָרוֹת יְכוֹנְנֶֽהָ׃ מִי־יַעֲלֶה בְהַר־יהוה, וּמִי־יָקוּם בִּמְקוֹם קָדְשׁוֹ׃ נְקִי כַפַּֽיִם וּבַר־לֵבָב, אֲשֶׁר לֹא־נָשָׂא לַשָּׁוְא נַפְשִׁי, וְלֹא נִשְׁבַּע לְמִרְמָה׃ יִשָּׂא בְרָכָה מֵאֵת יהוה, וּצְדָקָה מֵאֱלֹהֵי יִשְׁעוֹ׃ זֶה דּוֹר דֹּרְשָׁו, מְבַקְשֵׁי פָנֶֽיךָ יַעֲקֹב סֶֽלָה׃ שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם, וְהִנָּשְׂאוּ פִּתְחֵי עוֹלָם, וְיָבוֹא מֶֽלֶךְ הַכָּבוֹד׃ מִי זֶה מֶֽלֶךְ הַכָּבוֹד, יהוה עִזּוּז וְגִבּוֹר, יהוה גִּבּוֹר מִלְחָמָה׃ שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם, וּשְׂאוּ פִּתְחֵי עוֹלָם, וְיָבֹא מֶֽלֶךְ הַכָּבוֹד׃ ◂מִי הוּא זֶה מֶֽלֶךְ הַכָּבוֹד, יהוה צְבָאוֹת הוּא מֶֽלֶךְ הַכָּבוֹד סֶֽלָה׃
 
 
-לְדָוִד מִזְמוֹר A psalm of David. The earth is the LORD’s and all it contains, the world and all who live in it. For He founded it on the seas and established it on the streams. Who may climb the mountain of the LORD? Who may stand in His holy place? He who has clean hands and a pure heart, who has not taken My name in vain or sworn deceitfully. He shall receive a blessing from the LORD, and just reward from the God of his salvation. This is a generation of those who seek Him, the descendants of Jacob who seek Your presence, Selah! Lift up your heads, O gates; be uplifted, eternal doors, so that the King of glory may enter. Who is the King of glory? It is the LORD, strong and mighty, the LORD mighty in battle. Lift up your heads, O gates; lift them up, eternal doors, that the King of glory may enter.**▸**Who is He, the King of glory? The LORD of hosts, He is the King of glory, Selah!
+לְדָוִד מִזְמוֹר A psalm of David. The earth is the LORD’s and all it contains, the world and all who live in it. For He founded it on the seas and established it on the streams. Who may climb the mountain of the LORD? Who may stand in His holy place? He who has clean hands and a pure heart, who has not taken My name in vain or sworn deceitfully. He shall receive a blessing from the LORD, and just reward from the God of his salvation. This is a generation of those who seek Him, the descendants of Jacob who seek Your presence, Selah! Lift up your heads, O gates; be uplifted, eternal doors, so that the King of glory may enter. Who is the King of glory? It is the LORD, strong and mighty, the LORD mighty in battle. Lift up your heads, O gates; lift them up, eternal doors, that the King of glory may enter. **▸** Who is He, the King of glory? The LORD of hosts, He is the King of glory, Selah!
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Weekdays, The Daily Psalm 6
@@ -6570,7 +6570,7 @@ and say: Amen.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/6](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/6)
 
 
-** הַיּוֹם יוֹם שֵׁנִי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
+הַיּוֹם יוֹם שֵׁנִי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
 
 
 *Monday:* Today is the second day of the week, on which the Levites used to say this psalm in the Temple:
@@ -6592,7 +6592,7 @@ and say: Amen.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/9](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/9)
 
 
-** הַיּוֹם יוֹם שְׁלִישִׁי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
+הַיּוֹם יוֹם שְׁלִישִׁי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
 
 
 *Tuesday:* Today is the third day of the week, on which the Levites used to say this psalm in the Temple:
@@ -6614,7 +6614,7 @@ and say: Amen.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/12](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/12)
 
 
-** הַיּוֹם יוֹם רְבִיעִי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
+הַיּוֹם יוֹם רְבִיעִי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
 
 
 *Wednesday:* Today is the fourth day of the week, on which the Levites used to say this psalm in the Temple:
@@ -6636,7 +6636,7 @@ and say: Amen.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/15](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/15)
 
 
-** הַיּוֹם יוֹם חֲמִישִׁי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
+הַיּוֹם יוֹם חֲמִישִׁי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
 
 
 *Thursday:* Today is the fifth day of the week, on which the Levites used to say this psalm in the Temple:
@@ -6658,7 +6658,7 @@ and say: Amen.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/18](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/18)
 
 
-** הַיּוֹם יוֹם שִׁשִּׁי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ
+הַיּוֹם יוֹם שִׁשִּׁי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ
 
 
 *Friday:* Today is the sixth day of the week, on which the Levites used to say this psalm in the Temple:
@@ -6694,7 +6694,7 @@ and say: Amen.
 לְדָוִד, יהוה אוֹרִי וְיִשְׁעִי, מִמִּי אִירָא, יהוה מָעוֹז־חַיַּי, מִמִּי אֶפְחָד׃ בִּקְרֹב עָלַי מְרֵעִים לֶאֱכֹל אֶת־בְּשָׂרִי, צָרַי וְאֹיְבַי לִי, הֵֽמָּה כָשְׁלוּ וְנָפָֽלוּ׃ אִם־תַּחֲנֶה עָלַי מַחֲנֶה, לֹא־יִירָא לִבִּי, אִם־תָּקוּם עָלַי מִלְחָמָה, בְּזֹאת אֲנִי בוֹטֵֽחַ׃ אַחַת שָׁאַֽלְתִּי מֵאֵת־יהוה, אוֹתָהּ אֲבַקֵּשׁ, שִׁבְתִּי בְּבֵית־יהוה כָּל־יְמֵי חַיַּי, לַחֲזוֹת בְּנֹֽעַם־יהוה, וּלְבַקֵּר בְּהֵיכָלוֹ׃ כִּי יִצְפְּנֵֽנִי בְּסֻכֹּה בְּיוֹם רָעָה, יַסְתִּרֵֽנִי בְּסֵֽתֶר אָהֳלוֹ, בְּצוּר יְרוֹמְמֵֽנִי׃ וְעַתָּה יָרוּם רֹאשִׁי עַל אֹיְבַי סְבִיבוֹתַי, וְאֶזְבְּחָה בְאָהֳלוֹ זִבְחֵי תְרוּעָה, אָשִֽׁירָה וַאֲזַמְּרָה לַיהוה׃ שְׁמַע־יהוה קוֹלִי אֶקְרָא, וְחָנֵּֽנִי וַעֲנֵֽנִי׃ לְךָ אָמַר לִבִּי בַּקְּשׁוּ פָנָי, אֶת־פָּנֶֽיךָ יהוה אֲבַקֵּשׁ׃ אַל־תַּסְתֵּר פָּנֶֽיךָ מִמֶּֽנִּי, אַל תַּט־בְּאַף עַבְדֶּֽךָ, עֶזְרָתִי הָיִֽיתָ, אַל־תִּטְּשֵֽׁנִי וְאַל־תַּעַזְבֵֽנִי, אֱלֹהֵי יִשְׁעִי׃ כִּי־אָבִי וְאִמִּי עֲזָבֽוּנִי, וַיהוה יַאַסְפֵֽנִי׃ הוֹרֵֽנִי יהוה דַּרְכֶּֽךָ, וּנְחֵֽנִי בְּאֹֽרַח מִישׁוֹר, לְמַֽעַן שׁוֹרְרָי׃ אַל־תִּתְּנֵֽנִי בְּנֶֽפֶשׁ צָרָי, כִּי קָֽמוּ־בִי עֵדֵי־שֶֽׁקֶר, וִיפֵֽחַ חָמָס׃ ◂לוּלֵא הֶאֱמַֽנְתִּי לִרְאוֹת בְּטוּב־יהוה בְּאֶֽרֶץ חַיִּים׃ קַוֵּה אֶל־יהוה, חֲזַק וְיַאֲמֵץ לִבֶּֽךָ, וְקַוֵּה אֶל־יהוה׃
 
 
-לְדָוִד By David. The LORD is my light and my salvation – whom then shall I fear? The LORD is the stronghold of my life – of whom shall I be afraid? When evil men close in on me to devour my flesh, it is they, my enemies and foes, who stumble and fall. Should an army besiege me, my heart would not fear. Should war break out against me, still I would be confident. One thing I ask of the LORD, only this do I seek: to live in the House of the LORD all the days of my life, to gaze on the beauty of the LORD and worship in His Temple. For He will keep me safe in His pavilion on the day of trouble. He will hide me under the cover of His tent. He will set me high upon a rock. Now my head is high above my enemies who surround me. I will sacrifice in His tent with shouts of joy. I will sing and chant praises to the LORD. LORD, hear my voice when I call. Be gracious to me and answer me. On Your behalf my heart says, “Seek My face.” Your face, LORD, will I seek. Do not hide Your face from me. Do not turn Your servant away in anger. You have been my help. Do not reject or forsake me, God, my Savior. Were my father and my mother to forsake me, the LORD would take me in. Teach me Your way, LORD, and lead me on a level path, because of my oppressors. Do not abandon me to the will of my foes, for false witnesses have risen against me, breathing violence.**▸** Were it not for my faith that I shall see the LORD’s goodness in the land of the living. Hope in the LORD. Be strong and of good courage, and hope in the LORD!
+לְדָוִד By David. The LORD is my light and my salvation – whom then shall I fear? The LORD is the stronghold of my life – of whom shall I be afraid? When evil men close in on me to devour my flesh, it is they, my enemies and foes, who stumble and fall. Should an army besiege me, my heart would not fear. Should war break out against me, still I would be confident. One thing I ask of the LORD, only this do I seek: to live in the House of the LORD all the days of my life, to gaze on the beauty of the LORD and worship in His Temple. For He will keep me safe in His pavilion on the day of trouble. He will hide me under the cover of His tent. He will set me high upon a rock. Now my head is high above my enemies who surround me. I will sacrifice in His tent with shouts of joy. I will sing and chant praises to the LORD. LORD, hear my voice when I call. Be gracious to me and answer me. On Your behalf my heart says, “Seek My face.” Your face, LORD, will I seek. Do not hide Your face from me. Do not turn Your servant away in anger. You have been my help. Do not reject or forsake me, God, my Savior. Were my father and my mother to forsake me, the LORD would take me in. Teach me Your way, LORD, and lead me on a level path, because of my oppressors. Do not abandon me to the will of my foes, for false witnesses have risen against me, breathing violence. **▸** Were it not for my faith that I shall see the LORD’s goodness in the land of the living. Hope in the LORD. Be strong and of good courage, and hope in the LORD!
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Weekdays, The Daily Psalm 28
@@ -8610,8 +8610,8 @@ Blessed are You, LORD, who listens to prayer.
 עֲנֵֽנוּ יהוה עֲנֵֽנוּ בְּיוֹם צוֹם תַּעֲנִיתֵֽנוּ, כִּי בְצָרָה גְדוֹלָה אֲנָֽחְנוּ. אַל תֵּֽפֶן אֶל רִשְׁעֵֽנוּ, וְאַל תַּסְתֵּר פָּנֶֽיךָ מִמֶּֽנּוּ, וְאַל תִּתְעַלַּם מִתְּחִנָּתֵֽנוּ. הֱיֵה נָא קָרוֹב לְשַׁוְעָתֵֽנוּ, יְהִי נָא חַסְדְּךָ לְנַחֲמֵֽנוּ, טֶֽרֶם נִקְרָא אֵלֶֽיךָ עֲנֵֽנוּ, כַּדָּבָר שֶׁנֶּאֱמַר: וְהָיָה טֶֽרֶם יִקְרָֽאוּ וַאֲנִי אֶעֱנֶה, עוֹד הֵם מְדַבְּרִים וַאֲנִי אֶשְׁמָע: כִּי אַתָּה יהוה הָעוֹנֶה בְּעֵת צָרָה, פּוֹדֶה וּמַצִּיל בְּכָל עֵת צָרָה וְצוּקָה.
 
 
-**At this point on fast days, the congregation adds “Answer us” below.
-In times of drought in Israel, say “And answer us” on page 124.*
+**At this point on fast days, the congregation adds “Answer us” below.*
+*In times of drought in Israel, say “And answer us” on page 124.*
 עֲנֵֽנוּ Answer us, Lord, answer us on our Fast Day, for we are in great distress. Look not at our wickedness. Do not hide Your face from us and do not ignore our plea. Be near to our cry; please let Your loving-kindness comfort us. Even before we call to You, answer us, as is said, “Before they call, I will answer. While they are still speaking, I will hear.” For You, Lord, are the One who answers in time of distress, redeems and rescues in all times of trouble and anguish.
 *Continue with “for You listen” above.*
 
@@ -8929,8 +8929,8 @@ Blessed are You, LORD, who blesses His people Israel with peace.
 בָּרוּךְ אַתָּה יהוה, עוֹשֶׂה הַשָּׁלוֹם.
 
 
-**Between Rosh HaShana and Yom Kippur
-outside Israel,* *many end the blessing:*
+**Between Rosh HaShana and Yom Kippur*
+*outside Israel, many end the blessing:*
 Blessed are You, LORD, who makes peace.
 
 
@@ -10213,8 +10213,8 @@ Blessed are You, LORD, who revives the dead.
 
 אַתָּה קָדוֹשׁ You are holy and Your name is holy,
 and holy ones praise You daily, Selah!
-Blessed are You, LORD, the holy God. /*Between Rosh HaShana and Yom Kippur:* the holy King./*
-(If forgotten, repeat the Amida.)*
+Blessed are You, LORD, the holy God. /*Between Rosh HaShana and Yom Kippur:* the holy King./
+*(If forgotten, repeat the Amida.)*
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Weekdays, Ma'ariv for Weekdays 52
@@ -10911,8 +10911,8 @@ Blessed are You, LORD, who blesses His people Israel with peace.
 בָּרוּךְ אַתָּה יהוה, עוֹשֶׂה הַשָּׁלוֹם.
 
 
-**Between Rosh HaShana and Yom Kippur
-outside Israel,* *many end the blessing:*
+**Between Rosh HaShana and Yom Kippur*
+*outside Israel, many end the blessing:*
 Blessed are You, LORD, who makes peace.
 
 
@@ -11294,7 +11294,7 @@ and say: Amen.
 לְדָוִד, יהוה אוֹרִי וְיִשְׁעִי, מִמִּי אִירָא, יהוה מָעוֹז־חַיַּי, מִמִּי אֶפְחָד׃ בִּקְרֹב עָלַי מְרֵעִים לֶאֱכֹל אֶת־בְּשָׂרִי, צָרַי וְאֹיְבַי לִי, הֵֽמָּה כָשְׁלוּ וְנָפָֽלוּ׃ אִם־תַּחֲנֶה עָלַי מַחֲנֶה, לֹא־יִירָא לִבִּי, אִם־תָּקוּם עָלַי מִלְחָמָה, בְּזֹאת אֲנִי בוֹטֵֽחַ׃ אַחַת שָׁאַֽלְתִּי מֵאֵת־יהוה, אוֹתָהּ אֲבַקֵּשׁ, שִׁבְתִּי בְּבֵית־יהוה כָּל־יְמֵי חַיַּי, לַחֲזוֹת בְּנֹֽעַם־יהוה, וּלְבַקֵּר בְּהֵיכָלוֹ׃ כִּי יִצְפְּנֵֽנִי בְּסֻכֹּה בְּיוֹם רָעָה, יַסְתִּרֵֽנִי בְּסֵֽתֶר אָהֳלוֹ, בְּצוּר יְרוֹמְמֵֽנִי׃ וְעַתָּה יָרוּם רֹאשִׁי עַל אֹיְבַי סְבִיבוֹתַי, וְאֶזְבְּחָה בְאָהֳלוֹ זִבְחֵי תְרוּעָה, אָשִֽׁירָה וַאֲזַמְּרָה לַיהוה׃ שְׁמַע־יהוה קוֹלִי אֶקְרָא, וְחָנֵּֽנִי וַעֲנֵֽנִי׃ לְךָ אָמַר לִבִּי בַּקְּשׁוּ פָנָי, אֶת־פָּנֶֽיךָ יהוה אֲבַקֵּשׁ׃ אַל־תַּסְתֵּר פָּנֶֽיךָ מִמֶּֽנִּי, אַל תַּט־בְּאַף עַבְדֶּֽךָ, עֶזְרָתִי הָיִֽיתָ, אַל־תִּטְּשֵֽׁנִי וְאַל־תַּעַזְבֵֽנִי, אֱלֹהֵי יִשְׁעִי׃ כִּי־אָבִי וְאִמִּי עֲזָבֽוּנִי, וַיהוה יַאַסְפֵֽנִי׃ הוֹרֵֽנִי יהוה דַּרְכֶּֽךָ, וּנְחֵֽנִי בְּאֹֽרַח מִישׁוֹר, לְמַֽעַן שׁוֹרְרָי׃ אַל־תִּתְּנֵֽנִי בְּנֶֽפֶשׁ צָרָי, כִּי קָֽמוּ־בִי עֵדֵי־שֶֽׁקֶר, וִיפֵֽחַ חָמָס׃ ◂לוּלֵא הֶאֱמַֽנְתִּי לִרְאוֹת בְּטוּב־יהוה בְּאֶֽרֶץ חַיִּים׃ קַוֵּה אֶל־יהוה, חֲזַק וְיַאֲמֵץ לִבֶּֽךָ, וְקַוֵּה אֶל־יהוה׃
 
 
-לְדָוִד By David. The LORD is my light and my salvation – whom then shall I fear? The LORD is the stronghold of my life – of whom shall I be afraid? When evil men close in on me to devour my flesh, it is they, my enemies and foes, who stumble and fall. Should an army besiege me, my heart would not fear. Should war break out against me, still I would be confident. One thing I ask of the LORD, only this do I seek: to live in the House of the LORD all the days of my life, to gaze on the beauty of the LORD and worship in His Temple. For He will keep me safe in His pavilion on the day of trouble. He will hide me under the cover of His tent. He will set me high upon a rock. Now my head is high above my enemies who surround me. I will sacrifice in His tent with shouts of joy. I will sing and chant praises to the LORD. LORD, hear my voice when I call. Be gracious to me and answer me. On Your behalf my heart says, “Seek My face.” Your face, LORD, will I seek. Do not hide Your face from me. Do not turn Your servant away in anger. You have been my help. Do not reject or forsake me, God, my Savior. Were my father and my mother to forsake me, the LORD would take me in. Teach me Your way, LORD, and lead me on a level path, because of my oppressors. Do not abandon me to the will of my foes, for false witnesses have risen against me, breathing violence.**▸**Were it not for my faith that I shall see the LORD’s goodness in the land of the living. Hope in the LORD. Be strong and of good courage, and hope in the LORD!
+לְדָוִד By David. The LORD is my light and my salvation – whom then shall I fear? The LORD is the stronghold of my life – of whom shall I be afraid? When evil men close in on me to devour my flesh, it is they, my enemies and foes, who stumble and fall. Should an army besiege me, my heart would not fear. Should war break out against me, still I would be confident. One thing I ask of the LORD, only this do I seek: to live in the House of the LORD all the days of my life, to gaze on the beauty of the LORD and worship in His Temple. For He will keep me safe in His pavilion on the day of trouble. He will hide me under the cover of His tent. He will set me high upon a rock. Now my head is high above my enemies who surround me. I will sacrifice in His tent with shouts of joy. I will sing and chant praises to the LORD. LORD, hear my voice when I call. Be gracious to me and answer me. On Your behalf my heart says, “Seek My face.” Your face, LORD, will I seek. Do not hide Your face from me. Do not turn Your servant away in anger. You have been my help. Do not reject or forsake me, God, my Savior. Were my father and my mother to forsake me, the LORD would take me in. Teach me Your way, LORD, and lead me on a level path, because of my oppressors. Do not abandon me to the will of my foes, for false witnesses have risen against me, breathing violence. **▸** Were it not for my faith that I shall see the LORD’s goodness in the land of the living. Hope in the LORD. Be strong and of good courage, and hope in the LORD!
 
 
 
@@ -20297,8 +20297,8 @@ so that all Israel may be united in friendship, and let us say: Amen.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Shabbat,_Blessing%20the%20New%20Month/r/6](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Shabbat,_Blessing%20the%20New%20Month/r/6)
 
 
-רֹאשׁ חֹֽדֶשׁ ** יִהְיֶה בְּיוֹם ** (*וּבְיוֹם **) הַבָּא עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל לְטוֹבָה.
-**וּלְמָחֳרָתוֹ בְּיוֹם
+רֹאשׁ חֹֽדֶשׁ יִהְיֶה בְּיוֹם (*וּבְיוֹם ) הַבָּא עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל לְטוֹבָה.
+וּלְמָחֳרָתוֹ בְּיוֹם
 
 
 The new month of (*Hebrew month*) will occur on (*day of week*).
@@ -21128,7 +21128,7 @@ Those who keep the Sabbath and call it a delight shall rejoice in Your kingship.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Shabbat,_Musaf%20for%20Shabbat/r/67](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Shabbat,_Musaf%20for%20Shabbat/r/67)
 
 
-אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, רְצֵה בִמְנוּחָתֵֽנוּ, וְחַדֵּשׁ עָלֵֽינוּ בְּיוֹם הַשַּׁבָּת הַזֶּה אֶת הַחֹֽדֶשׁ הַזֶּה לְטוֹבָה וְלִבְרָכָה, לְשָׂשׂוֹן וּלְשִׂמְחָה, לִישׁוּעָה וּלְנֶחָמָה, לְפַרְנָסָה וּלְכַלְכָּלָה, לְחַיִּים וּלְשָׁלוֹם, לִמְחִילַת חֵטְא וְלִסְלִיחַת עָוֹן (** וּלְכַפָּרַת פָּֽשַׁע), כִּי בְעַמְּךָ יִשְׂרָאֵל בָּחַֽרְתָּ מִכָּל הָאֻמּוֹת, וְשַׁבַּת קׇדְשְׁךָ לָהֶם הוֹדָֽעְתָּ וְחֻקֵּי רָאשֵׁי חֳדָשִׁים לָהֶם קָבָֽעְתָּ. בָּרוּךְ אַתָּה יהוה, מְקַדֵּשׁ הַשַּׁבָּת יִשְׂרָאֵל וְרָאשֵׁי חֳדָשִׁים.
+אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, רְצֵה בִמְנוּחָתֵֽנוּ, וְחַדֵּשׁ עָלֵֽינוּ בְּיוֹם הַשַּׁבָּת הַזֶּה אֶת הַחֹֽדֶשׁ הַזֶּה לְטוֹבָה וְלִבְרָכָה, לְשָׂשׂוֹן וּלְשִׂמְחָה, לִישׁוּעָה וּלְנֶחָמָה, לְפַרְנָסָה וּלְכַלְכָּלָה, לְחַיִּים וּלְשָׁלוֹם, לִמְחִילַת חֵטְא וְלִסְלִיחַת עָוֹן ( וּלְכַפָּרַת פָּֽשַׁע), כִּי בְעַמְּךָ יִשְׂרָאֵל בָּחַֽרְתָּ מִכָּל הָאֻמּוֹת, וְשַׁבַּת קׇדְשְׁךָ לָהֶם הוֹדָֽעְתָּ וְחֻקֵּי רָאשֵׁי חֳדָשִׁים לָהֶם קָבָֽעְתָּ. בָּרוּךְ אַתָּה יהוה, מְקַדֵּשׁ הַשַּׁבָּת יִשְׂרָאֵל וְרָאשֵׁי חֳדָשִׁים.
 
 
 Our God and God of our ancestors, find favor in our rest, and on this Sabbath day renew for us the coming month for good and blessing, joy and gladness, deliverance and consolation, sustenance and support, life and peace, pardon of sin and forgiveness of iniquity (*From Mar ḥeshvan to Adar II in a Jewish leap year* (*see page 1332*): and atonement of transgression). For You have chosen Your people Israel from all nations; You have made known to them Your holy Sabbath, and instituted for them rules for the New Moon. Blessed are You, LORD, who sanctifies the Sabbath, Israel and the New Moons.
@@ -25664,7 +25664,7 @@ A song of ascents. Come, bless the LORD, all you servants of the LORD, who night
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Shabbat,_Ethics%20of%20the%20Fathers/r/1:1](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Shabbat,_Ethics%20of%20the%20Fathers/r/1:1)
 
 
-****כָּל יִשְׂרָאֵל יֵשׁ לָהֶם חֵֽלֶק לָעוֹלָם הַבָּא. שֶׁנֶּאֱמַר:
+כָּל יִשְׂרָאֵל יֵשׁ לָהֶם חֵֽלֶק לָעוֹלָם הַבָּא. שֶׁנֶּאֱמַר:
 וְעַמֵּךְ כֻּלָּם צַדִּיקִים, לְעוֹלָם יִֽירְשׁוּ אָֽרֶץ
 נֵֽצֶר מַטָּעַי, מַעֲשֵׂה יָדַי לְהִתְפָּאֵר׃
 א מֹשֶׁה קִבֵּל תּוֹרָה מִסִּינַי וּמְסָרָהּ לִיהוֹשֻֽׁעַ, וִיהוֹשֻֽׁעַ לִזְקֵנִים, וּזְקֵנִים לִנְבִיאִים, וּנְבִיאִים מְסָרֽוּהָ לְאַנְשֵׁי כְנֶֽסֶת הַגְּדוֹלָה. הֵם אָמְרוּ שְׁלֹשָׁה דְבָרִים: הֱווּ מְתוּנִים בַּדִּין, וְהַעֲמִֽידוּ תַּלְמִידִים הַרְבֵּה, וַעֲשׂוּ סְיָג לַתּוֹרָה.
@@ -28147,7 +28147,7 @@ and say: Amen.
 לְדָוִד, יהוה אוֹרִי וְיִשְׁעִי, מִמִּי אִירָא, יהוה מָעוֹז־חַיַּי, מִמִּי אֶפְחָד׃ בִּקְרֹב עָלַי מְרֵעִים לֶאֱכֹל אֶת־בְּשָׂרִי, צָרַי וְאֹיְבַי לִי, הֵֽמָּה כָשְׁלוּ וְנָפָֽלוּ׃ אִם־תַּחֲנֶה עָלַי מַחֲנֶה, לֹא־יִירָא לִבִּי, אִם־תָּקוּם עָלַי מִלְחָמָה, בְּזֹאת אֲנִי בוֹטֵֽחַ׃ אַחַת שָׁאַֽלְתִּי מֵאֵת־יהוה, אוֹתָהּ אֲבַקֵּשׁ, שִׁבְתִּי בְּבֵית־יהוה כָּל־יְמֵי חַיַּי, לַחֲזוֹת בְּנֹֽעַם־יהוה, וּלְבַקֵּר בְּהֵיכָלוֹ׃ כִּי יִצְפְּנֵֽנִי בְּסֻכֹּה בְּיוֹם רָעָה, יַסְתִּרֵֽנִי בְּסֵֽתֶר אָהֳלוֹ, בְּצוּר יְרוֹמְמֵֽנִי׃ וְעַתָּה יָרוּם רֹאשִׁי עַל אֹיְבַי סְבִיבוֹתַי, וְאֶזְבְּחָה בְאָהֳלוֹ זִבְחֵי תְרוּעָה, אָשִֽׁירָה וַאֲזַמְּרָה לַיהוה׃ שְׁמַע־יהוה קוֹלִי אֶקְרָא, וְחָנֵּֽנִי וַעֲנֵֽנִי׃ לְךָ אָמַר לִבִּי בַּקְּשׁוּ פָנָי, אֶת־פָּנֶֽיךָ יהוה אֲבַקֵּשׁ׃ אַל־תַּסְתֵּר פָּנֶֽיךָ מִמֶּֽנִּי, אַל תַּט־בְּאַף עַבְדֶּֽךָ, עֶזְרָתִי הָיִֽיתָ, אַל־תִּטְּשֵֽׁנִי וְאַל־תַּעַזְבֵֽנִי, אֱלֹהֵי יִשְׁעִי׃ כִּי־אָבִי וְאִמִּי עֲזָבֽוּנִי, וַיהוה יַאַסְפֵֽנִי׃ הוֹרֵֽנִי יהוה דַּרְכֶּֽךָ, וּנְחֵֽנִי בְּאֹֽרַח מִישׁוֹר, לְמַֽעַן שׁוֹרְרָי׃ אַל־תִּתְּנֵֽנִי בְּנֶֽפֶשׁ צָרָי, כִּי קָֽמוּ־בִי עֵדֵי־שֶֽׁקֶר, וִיפֵֽחַ חָמָס׃ ◂לוּלֵא הֶאֱמַֽנְתִּי לִרְאוֹת בְּטוּב־יהוה בְּאֶֽרֶץ חַיִּים׃ קַוֵּה אֶל־יהוה, חֲזַק וְיַאֲמֵץ לִבֶּֽךָ, וְקַוֵּה אֶל־יהוה׃
 
 
-לְדָוִד By David. The LORD is my light and my salvation – whom then shall I fear? The LORD is the stronghold of my life – of whom shall I be afraid? When evil men close in on me to devour my flesh, it is they, my enemies and foes, who stumble and fall. Should an army besiege me, my heart would not fear. Should war break out against me, still I would be confident. One thing I ask of the LORD, only this do I seek: to live in the House of the LORD all the days of my life, to gaze on the beauty of the LORD and worship in His Temple. For He will keep me safe in His pavilion on the day of trouble. He will hide me under the cover of His tent. He will set me high upon a rock. Now my head is high above my enemies who surround me. I will sacrifice in His tent with shouts of joy. I will sing and chant praises to the LORD. LORD, hear my voice when I call. Be gracious to me and answer me. On Your behalf my heart says, “Seek My face.” Your face, LORD, will I seek. Do not hide Your face from me. Do not turn Your servant away in anger. You have been my help. Do not reject or forsake me, God, my Savior. Were my father and my mother to forsake me, the LORD would take me in. Teach me Your way, LORD, and lead me on a level path, because of my oppressors. Do not abandon me to the will of my foes, for false witnesses have risen against me, breathing violence.**▸** Were it not for my faith that I shall see the LORD’s goodness in the land of the living. Hope in the LORD. Be strong and of good courage, and hope in the LORD!
+לְדָוִד By David. The LORD is my light and my salvation – whom then shall I fear? The LORD is the stronghold of my life – of whom shall I be afraid? When evil men close in on me to devour my flesh, it is they, my enemies and foes, who stumble and fall. Should an army besiege me, my heart would not fear. Should war break out against me, still I would be confident. One thing I ask of the LORD, only this do I seek: to live in the House of the LORD all the days of my life, to gaze on the beauty of the LORD and worship in His Temple. For He will keep me safe in His pavilion on the day of trouble. He will hide me under the cover of His tent. He will set me high upon a rock. Now my head is high above my enemies who surround me. I will sacrifice in His tent with shouts of joy. I will sing and chant praises to the LORD. LORD, hear my voice when I call. Be gracious to me and answer me. On Your behalf my heart says, “Seek My face.” Your face, LORD, will I seek. Do not hide Your face from me. Do not turn Your servant away in anger. You have been my help. Do not reject or forsake me, God, my Savior. Were my father and my mother to forsake me, the LORD would take me in. Teach me Your way, LORD, and lead me on a level path, because of my oppressors. Do not abandon me to the will of my foes, for false witnesses have risen against me, breathing violence. **▸** Were it not for my faith that I shall see the LORD’s goodness in the land of the living. Hope in the LORD. Be strong and of good courage, and hope in the LORD!
 
 
 
@@ -30933,9 +30933,9 @@ God, our Savior and Help, Selah!▾▾Blessed are You, LORD, whose name is “th
 *קהל:* כֵּן יְהִי רָצוֹן
 
 
-*For the blessing of the Kohanim in Israel, see page 838.
-The Leader says the following during the Repetition of the Shaḥarit Amida.
-It is also said in Israel when no Kohanim bless the congregation. See laws 370–377.*
+*For the blessing of the Kohanim in Israel, see page 838.*
+*The Leader says the following during the Repetition of the Shaḥarit Amida.*
+*It is also said in Israel when no Kohanim bless the congregation. See laws 370–377.*
 Our God and God of our fathers, bless us with the threefold blessing in the Torah, written by the hand of Moses Your servant and pronounced by Aaron and his sons the priests, Your holy people, as it is said:
 May the Lord bless you and protect you.
 *Cong:* May it be Your will.
@@ -32260,7 +32260,7 @@ With long life I will satisfy him and show him My salvation.
 אֵל מָלֵא רַחֲמִים, שׁוֹכֵן בַּמְּרוֹמִים, הַמְצֵא מְנוּחָה נְכוֹנָה עַל כַּנְפֵי הַשְּׁכִינָה, בְּמַעֲלוֹת קְדוֹשִׁים וּטְהוֹרִים, כְּזֹֽהַר הָרָקִֽיעַ מַזְהִירִים, לְנִשְׁמַת (*פלונית* בַּת *פלוני*) שֶׁהָלְכָה לְעוֹלָמָהּ, בַּעֲבוּר שֶׁבְּלִי נֶֽדֶר אֶתֵּן צְדָקָה בְּעַד הַזְכָּרַת נִשְׁמָתָהּ, בְּגַן עֵֽדֶן תְּהֵא מְנוּחָתָהּ. לָכֵן, בַּֽעַל הָרַחֲמִים יַסְתִּירָהּ בְּסֵֽתֶר כְּנָפָיו לְעוֹלָמִים, וְיִצְרֹר בִּצְרוֹר הַחַיִּים אֶת נִשְׁמָתָהּ, יהוה הוּא נַחֲלָתָהּ, וְתָנֽוּחַ בְּשָׁלוֹם עַל מִשְׁכָּבָהּ, וְנֹאמַר אָמֵן.
 
 
-אֵל מָלֵא רַחֲמִים God, full of mercy, who dwells on high, grant fitting rest on the wings of the Divine Presence, in the heights of the holy and the pure who shine like the radiance of heaven, to the soul of (*name* daughter of  *father’s* *name*) who has gone to her eternal home, and to this I pledge (without formal vow) to give charity in her memory, may her resting place be in the Garden of Eden. Therefore, Master of compassion, shelter her in the shadow of Your wings forever and bind her soul in the bond of everlasting life. The LORD is her heritage; may she rest in peace, and let us say: Amen.
+אֵל מָלֵא רַחֲמִים God, full of mercy, who dwells on high, grant fitting rest on the wings of the Divine Presence, in the heights of the holy and the pure who shine like the radiance of heaven, to the soul of (*name* daughter of  *father’s name*) who has gone to her eternal home, and to this I pledge (without formal vow) to give charity in her memory, may her resting place be in the Garden of Eden. Therefore, Master of compassion, shelter her in the shadow of Your wings forever and bind her soul in the bond of everlasting life. The LORD is her heritage; may she rest in peace, and let us say: Amen.
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Festivals, Yizkor 24
@@ -33634,7 +33634,7 @@ May it be Your will, LORD my God and God of my fathers, that You act for the sak
 שִׂים שָׁלוֹם טוֹבָה וּבְרָכָה, חֵן וָחֶֽסֶד וְרַחֲמִים, עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּֽךָ. בָּרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ, כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יהוה אֱלֹהֵֽינוּ, תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד, וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם. וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל, בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶֽךָ. בָּרוּךְ אַתָּה יהוה, הַמְבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם.
 
 
-**שִׂים שָׁלוֹם**Grant peace, goodness and blessing, grace, loving-kindness and compassion to us and all Israel Your people. Bless us, our Father, all as one, with the light of Your face, for by the light of Your face You have given us, LORD our God, the Torah of life and love of kindness, righteousness, blessing, compassion, life and peace. May it be good in Your eyes to bless Your people Israel at every time, in every hour, with Your peace. Blessed are You, LORD, who blesses His people Israel with peace.
+**שִׂים שָׁלוֹם** Grant peace, goodness and blessing, grace, loving-kindness and compassion to us and all Israel Your people. Bless us, our Father, all as one, with the light of Your face, for by the light of Your face You have given us, LORD our God, the Torah of life and love of kindness, righteousness, blessing, compassion, life and peace. May it be good in Your eyes to bless Your people Israel at every time, in every hour, with Your peace. Blessed are You, LORD, who blesses His people Israel with peace.
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Festivals, Birkat Kohanim 44
@@ -33679,7 +33679,7 @@ Kohanim!
 בָּרוּךְ אַתָּה יהוה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָֽׁנוּ בִּקְדֻשָּׁתוֹ שֶׁל אַהֲרֹן, וְצִוָּֽנוּ לְבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בְּאַהֲבָה.
 
 
-**בָּרוּךְ**Blessed are You, LORD our God, King of the Universe,
+**בָּרוּךְ** Blessed are You, LORD our God, King of the Universe,
 who has made us holy with the holiness of Aaron,
 and has commanded us to bless His people Israel with love.
 
@@ -33747,7 +33747,7 @@ May it be Your will. May the Lord turn His face toward you, and grant you peace.
 שִׂים שָׁלוֹם טוֹבָה וּבְרָכָה, חֵן וָחֶֽסֶד וְרַחֲמִים, עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּֽךָ. בָּרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ, כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יהוה אֱלֹהֵֽינוּ, תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד, וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם. וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל, בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶֽךָ.
 
 
-**שִׂים שָׁלוֹם**Grant peace, goodness and blessing, grace, loving-kindness and compassion to us and all Israel Your people. Bless us, our Father, all as one, with the light of Your face, for by the light of Your face You have given us, LORD our God, the Torah of life and love of kindness, righteousness, blessing, compassion, life and peace. May it be good in Your eyes to bless Your people Israel at every time, in every hour, with Your peace.
+**שִׂים שָׁלוֹם** Grant peace, goodness and blessing, grace, loving-kindness and compassion to us and all Israel Your people. Bless us, our Father, all as one, with the light of Your face, for by the light of Your face You have given us, LORD our God, the Torah of life and love of kindness, righteousness, blessing, compassion, life and peace. May it be good in Your eyes to bless Your people Israel at every time, in every hour, with Your peace.
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Festivals, Birkat Kohanim 61
@@ -34878,7 +34878,7 @@ words, / all of them repeating “We are the LORD’s and to Him our eyes are tu
 
 
 As You saved those circling [the Altar,] the wine-vat You carved out, with
-luscious willows, / as they sang out, “I**and HE: save us, please” – so, save us, please.
+luscious willows, / as they sang out, “I and HE: save us, please” – so, save us, please.
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Festivals, Hoshanot for Shabbat Hol HaMo'ed 24
@@ -36664,7 +36664,7 @@ May it be Your will, LORD our God, God of our ancestors, who chooses good prophe
 וְהַיּוֹם הַזֶּה תִּתֵּן בִּשְׁכִינַת עֻזְּךָ חָמֵשׁ גְּבוּרוֹת מְמֻתָּקוֹת, עַל יְדֵי חֲבִיטַת עֲרָבָה מִנְהַג נְבִיאֶֽיךָ הַקְּדוֹשִׁים, וְתִתְעוֹרֵר הָאַהֲבָה בֵּינֵיהֶם. וּתְנַשְּׁקֵֽנוּ מִנְּשִׁיקוֹת פִּֽיךָ, מַמְתֶּֽקֶת כָּל הַגְּבוּרוֹת וְכָל הַדִּינִין. וְתָאִיר לִשְׁכִינַת עֻזְּךָ בְּשֵׁם יוּ״ד הֵ״א וָא״ו שֶׁהוּא טַל אוֹרוֹת טַלֶּֽךָ, וּמִשָּׁם תַּשְׁפִּֽיעַ שֶֽׁפַע לְעַבְדְּךָ הַמִּתְפַּלֵּל לְפָנֶֽיךָ, שֶׁתַּאֲרִיךְ יָמָיו וְתִמְחַל לוֹ חֲטָאָיו וַעֲוֹנוֹתָיו וּפְשָׁעָיו. וְתִפְשֹׁט יְמִינְךָ וְיָדְךָ לְקַבְּלוֹ בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ. וְאוֹצָרְךָ הַטּוֹב תִּפְתַּח לְהַשְׂבִּֽיעַ מַֽיִם נֶֽפֶשׁ שׁוֹקֵקָה, כְּמוֹ שֶׁכָּתוּב: יִפְתַּח יהוה לְךָ אֶת־אוֹצָרוֹ הַטּוֹב אֶת־הַשָּׁמַֽיִם לָתֵת מְטַר־אַרְצְךָ בְּעִתּוֹ, וּלְבָרֵךְ אֵת כָּל־מַעֲשֵׂה יָדֶֽךָ׃ אָמֵן.
 
 
-On this day, invest Your mighty Presence with the five sweetened powers – by means of the beating of the willows, the custom of Your holy prophets – and let love be awakened among them. Kiss us with the kisses of Your mouth, which sweetens all might and all judgments. Shine light upon Your mighty Presence, by the name *Yod-**Heh-Vav*, which is the dew that is a dew of light. And from that place, emanate plenty to Your servant, who prays here before You; lengthen his life and forgive him his sins and iniquities and rebellions. And extend Your hand, Your right hand, to receive him in full repentance before You. Open Your treasury of good, to satisfy the yearning soul with water, as it is written, “The LORD will open His good treasury for You, open the heavens, to grant your land its rain in its right time, and to bless all the work of your hands:” Amen.
+On this day, invest Your mighty Presence with the five sweetened powers – by means of the beating of the willows, the custom of Your holy prophets – and let love be awakened among them. Kiss us with the kisses of Your mouth, which sweetens all might and all judgments. Shine light upon Your mighty Presence, by the name *Yod-Heh-Vav*, which is the dew that is a dew of light. And from that place, emanate plenty to Your servant, who prays here before You; lengthen his life and forgive him his sins and iniquities and rebellions. And extend Your hand, Your right hand, to receive him in full repentance before You. Open Your treasury of good, to satisfy the yearning soul with water, as it is written, “The LORD will open His good treasury for You, open the heavens, to grant your land its rain in its right time, and to bless all the work of your hands:” Amen.
 
 
 
@@ -40318,7 +40318,7 @@ let us bless (*in a minyan* our God,) the One from whose food we have eaten.
 בָּרוּךְ (אֱלֹהֵֽינוּ) שֶׁאָכַֽלְנוּ מִשֶּׁלּוֹ וּבְטוּבוֹ חָיִֽינוּ.
 
 
-*Leader* Blessed be (*in a minyan:*our God,) the One from whose food we have eaten, and by whose goodness we live.
+*Leader* Blessed be (*in a minyan:* our God,) the One from whose food we have eaten, and by whose goodness we live.
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Giving Thanks, Birkat HaMazon; Grace after Meals 23
@@ -42150,7 +42150,7 @@ Blessed are you to the LORD.
 בָּרוּךְ הוּא וּבָרוּךְ שְׁמוֹ.
 
 
-*Leader* With your permission, my masters and teachers, let us bless (*in a minyan:*our God,) the One from whose food we have eaten.
+*Leader* With your permission, my masters and teachers, let us bless (*in a minyan:* our God,) the One from whose food we have eaten.
 *Others* Blessed be (*in a minyan:* our God,) the One from whose food we have eaten, and by whose goodness we live.
 *Leader* Blessed be (*in a minyan:* our God,) the One from whose food we have eaten, and by whose goodness we live.
 Blessed be He, and blessed be His name.
@@ -43407,7 +43407,7 @@ swiftly and soon – and say: Amen.
 *אבל:* יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר
 וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל
 שְׁמֵהּ דְּקֻדְשָׁא בְּרִיךְ הוּא (בְּרִיךְ הוּא)
-לְעֵֽלָּא מִן כָּל בִּרְכָתָא*בעשרת ימי תשובה:* לְעֵֽלָּא לְעֵֽלָּא מִכָּל בִּרְכָתָא/
+לְעֵֽלָּא מִן כָּל בִּרְכָתָא *בעשרת ימי תשובה:* לְעֵֽלָּא לְעֵֽלָּא מִכָּל בִּרְכָתָא/
 וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא
 דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. (אָמֵן)
 
@@ -43736,7 +43736,7 @@ for ever and all time.
 *אבל:* יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר
 וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל
 שְׁמֵהּ דְּקֻדְשָׁא בְּרִיךְ הוּא (בְּרִיךְ הוּא)
-לְעֵֽלָּא מִן כָּל בִּרְכָתָא*בעשרת ימי תשובה:* לְעֵֽלָּא לְעֵֽלָּא מִכָּל בִּרְכָתָא/
+לְעֵֽלָּא מִן כָּל בִּרְכָתָא *בעשרת ימי תשובה:* לְעֵֽלָּא לְעֵֽלָּא מִכָּל בִּרְכָתָא/
 וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא
 דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. (אָמֵן)
 

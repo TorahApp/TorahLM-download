@@ -724,7 +724,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 884, License: Public Doma
 [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Kelim/r/2:3:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Kelim/r/2:3:6)
 
 
-**שייטין**. (ישעיה כה יא) כאשר יפרש השוחה לשחות מתרגמינן כמה דמפרש שיאטין למישט. הר"ש:
+**שייטין** . (ישעיה כה יא) כאשר יפרש השוחה לשחות מתרגמינן כמה דמפרש שיאטין למישט. הר"ש:
 
 
 ###### Tosafot Yom Tov on Mishnah Kelim 2:3:7

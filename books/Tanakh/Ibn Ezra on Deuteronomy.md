@@ -1236,7 +1236,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/2:37:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/2:37:2)
 
 
-**לא קרבת כל.** **יד.** מקום כמו יד הירדן:
+**לא קרבת כל. יד.** מקום כמו יד הירדן:
 
 
 ALL THE SIDE. The word *yad* (side) means place.³⁹ Compare, *yad* (side) in *by the side of the Jordan* (Num. 13:29).
@@ -2068,7 +2068,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/4:32:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/4:32:1)
 
 
-**כי שאל נא.** **לימים.** שאל עתה:
+**כי שאל נא. לימים.** שאל עתה:
 
 
 FOR ASK NOW OF THE DAYS PAST. *She’al na* means ask now.⁶⁵
@@ -4252,7 +4252,7 @@ AND I TOOK YOUR SIN. The calf is referred to by the term sin. Hence Moses goes o
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/9:21:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/9:21:2)
 
 
-**ואכת.** **לעפר.** דק כעפר הארץ:
+**ואכת. לעפר.** דק כעפר הארץ:
 
 
 AND BEAT IT. Into fine dust like the dust of the ground.¹⁴
@@ -4314,7 +4314,7 @@ YE BELIEVED HIM NOT. In your hearts.
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/9:23:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/9:23:2)
 
 
-**ולא שמעתם**במעשה ושב לבאר התפלה שהתפלל:
+**ולא שמעתם** במעשה ושב לבאר התפלה שהתפלל:
 
 
 NOR HEARKENED. In deed. Moses then goes back to describe the prayer which he offered.³³
@@ -8990,7 +8990,7 @@ AND IF IT WILL MAKE NO PEACE. The meaning of *tashlim* is, it will make peace.
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/20:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/20:15:1)
 
 
-**הרחו****קות ממך.** שאינם משבעה גוים:
+**הרחוקות ממך.** שאינם משבעה גוים:
 
 
 WHICH ARE VERY FAR OFF FROM THEE. Who are not of the seven nations.
@@ -9695,7 +9695,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/21:16:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/21:16:3)
 
 
-וטעם **לא יוכל.** **כחבריו**:
+וטעם **לא יוכל. כחבריו**:
 
 
 [THAT HE MAY NOT.] *Lo yukhal* (that he may not) is to be understood like its counterparts.⁷¹
@@ -10831,7 +10831,7 @@ WHEN THOU SHALT VOW A VOW. This law follows because Scripture mentioned *for any
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/23:22:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/23:22:2)
 
 
-**כי ד****רוש ידרשנו.** משל כבני אדם שיבקש מה שנדרת:
+**כי דרוש ידרשנו.** משל כבני אדם שיבקש מה שנדרת:
 
 
 FOR THE LORD THY GOD WILL SURELY REQUIRE IT. This is a metaphoric statement. God will act like a person.⁷⁶ He will demand what you vowed.
@@ -14246,7 +14246,7 @@ YE ARE STANDING THIS DAY. Around the ark.
 **ראשיכם.** כמו האלה' שרה אמו והנבוא' עודד הנביא וכן הוא ראשיכ' שהם ראשי שבטיכ' כמו ונירם. והטעם כי הנשיאי' סמוכים ואחריה' הזקני' ואחריה' השוטרים ואחריה' כל איש ישראל הזכרי' ואחריה' הטף בזכרי' ואחריה' הנשים ואחריה' הגרים:
 
 
-YOUR HEADS. *Roshekhem* (your heads) is similar *to ha**ohelah* (the tent) in *into the tent Sarah his mother* (Gen. 24:67)¹⁷ and *even the prophecy, Odad the prophet*¹⁸ (II Chron. 15:8).¹⁹ *Roshekhem shivtekhem* (your heads, your tribes) is to be interpreted as your heads, who are the heads of your tribes.²⁰ *Roshekhem* (your heads) is like the word *va-niram* (we have shot at them) (Num. 21:30).²¹ The word is to be so interpreted for the princes²² were closest to the ark.²³ After them came the elders, followed by the officers, after whom came all the men of Israel, that is, the males, followed by the male little ones, after whom came the women, followed by the strangers.
+YOUR HEADS. *Roshekhem* (your heads) is similar *to haohelah* (the tent) in *into the tent Sarah his mother* (Gen. 24:67)¹⁷ and *even the prophecy, Odad the prophet*¹⁸ (II Chron. 15:8).¹⁹ *Roshekhem shivtekhem* (your heads, your tribes) is to be interpreted as your heads, who are the heads of your tribes.²⁰ *Roshekhem* (your heads) is like the word *va-niram* (we have shot at them) (Num. 21:30).²¹ The word is to be so interpreted for the princes²² were closest to the ark.²³ After them came the elders, followed by the officers, after whom came all the men of Israel, that is, the males, followed by the male little ones, after whom came the women, followed by the strangers.
 
 footnotes:
 ¹⁷ Translated literally. According to I. E. into the tent Sarah his mother is short for into the tent, the tent of Sarah his mother. Similarly, your heads is short for your heads the heads of. See I.E. on Gen. 24:67 (Vol. 1, p. 243).
@@ -16712,7 +16712,7 @@ footnotes:
 **צור ילדך תשי.** דבר הנביא ותמה איך שכחת אשר ילדך ועבדת חדשים גם זה צור ילדך כמו הביטו אל צור חוצבתם כאילו ממנו היה כי הכל בגבורת השם כמו רוקע הארץ מאתי והתימ' מתועי לב בעבור אני היום ילדתיך ושכחו זה הכתוב:
 
 
-OF THE ROCK THAT BEGOT THEE THOU WAST UNMINDFUL. These are the words of the prophet.²⁰¹ He wonders: How did you forget the One who begot you? You served new gods. Also, this clause,²⁰² *the* *rock that begot thee*, is similar *to Look unto the rock whence ye were hewn* (Is. 51:1). Israel, as it were, came from God, for everything comes from God’s might.²⁰³ Compare, *That spread the earth by Myself* (Is. 44:24). One must be amazed by those who err in their hearts²⁰⁴ because Scripture states, *This day have I begotten thee* (Ps. 2:7).²⁰⁵ They have forgotten this verse.²⁰⁶
+OF THE ROCK THAT BEGOT THEE THOU WAST UNMINDFUL. These are the words of the prophet.²⁰¹ He wonders: How did you forget the One who begot you? You served new gods. Also, this clause,²⁰² *the rock that begot thee*, is similar *to Look unto the rock whence ye were hewn* (Is. 51:1). Israel, as it were, came from God, for everything comes from God’s might.²⁰³ Compare, *That spread the earth by Myself* (Is. 44:24). One must be amazed by those who err in their hearts²⁰⁴ because Scripture states, *This day have I begotten thee* (Ps. 2:7).²⁰⁵ They have forgotten this verse.²⁰⁶
 
 footnotes:
 ²⁰¹ Moses.
@@ -17173,7 +17173,7 @@ footnotes:
 **אפאיהם.** יש אומרים שהם שלש מלות והנכון שאין לו ריע וטעמו כמו אשחיתם בעבור שיש אחריו אשביתה מאנוש זכרם והנה כולם ימותו ואילו הי' כדעת המדקדקים שהטעם אפיצם בכל פאה לא ידבק הטעם. ויש אומרים אחריבם באפי והנה טעמו אכריתם כמו אשביתם ויבא הטעם כפול וזה נכון לולי אל״‎ף אפיהם שהיה ראוי להיות אנפיהם והטעם אאנף בם והראשון נכון:
 
 
-I WOULD MAKE AN END OF THEM. Some say that the word *afehem* (I would make an end of them) is a combination of three words.²⁶⁶ Actually, it has no neighbor.²⁶⁷ Its meaning is, I will destroy them, for Scripture states afterwards, *I would make their memory cease from among* *m*en. Look, all of them will die.²⁶⁸ If the grammarians²⁶⁹ who say that *afehem* means I will scatter them to all the corners are right,²⁷⁰ then the idea expressed by the first part of the verse is not to be connected to that of the second.²⁷¹ Some say that the meaning of *afehem* is, I will destroy them in my anger.²⁷² Behold, the meaning of *afehem* is,²⁷³ I will destroy them.²⁷⁴ *Afehem* is similar in meaning to *ashbitah* (I would make…cease). Scripture repeats itself.²⁷⁵ This interpretation²⁷⁶ would be correct were it not for the *alef* of *afehem*,²⁷⁷ for the word should have read *anfehem*,²⁷⁸ meaning I will be angry at them. The first interpretation²⁷⁹ is correct.
+I WOULD MAKE AN END OF THEM. Some say that the word *afehem* (I would make an end of them) is a combination of three words.²⁶⁶ Actually, it has no neighbor.²⁶⁷ Its meaning is, I will destroy them, for Scripture states afterwards, *I would make their memory cease from among m*en. Look, all of them will die.²⁶⁸ If the grammarians²⁶⁹ who say that *afehem* means I will scatter them to all the corners are right,²⁷⁰ then the idea expressed by the first part of the verse is not to be connected to that of the second.²⁷¹ Some say that the meaning of *afehem* is, I will destroy them in my anger.²⁷² Behold, the meaning of *afehem* is,²⁷³ I will destroy them.²⁷⁴ *Afehem* is similar in meaning to *ashbitah* (I would make…cease). Scripture repeats itself.²⁷⁵ This interpretation²⁷⁶ would be correct were it not for the *alef* of *afehem*,²⁷⁷ for the word should have read *anfehem*,²⁷⁸ meaning I will be angry at them. The first interpretation²⁷⁹ is correct.
 
 footnotes:
 ²⁶⁶ Af ey hem, i.e. (anger, where, they), I said in my anger I will make them, as it were, not existent. So Rashi, based on the Sifre.
@@ -17695,7 +17695,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/32:38:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/32:38:3)
 
 
-**ויעז****רוכם.** כמו ברכנוכ' ואם תאמרו שהוא אחד יסתירכם מהצרות הבאות:
+**ויעזרוכם.** כמו ברכנוכ' ואם תאמרו שהוא אחד יסתירכם מהצרות הבאות:
 
 
 AND HELP YOU. *Ve-yazrukhem* (and help you) is similar to *berakhnukhem* (we bless you) (Ps. 119:26).³⁵⁶ If you³⁵⁷ say that the Lord alone is God³⁵⁸ then let Him³⁵⁹ protect you from the coming troubles.³⁶⁰
@@ -19563,7 +19563,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/34:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/34:9:1)
 
 
-**מלא** **רוח חכמה.** היא דוח ה' והעד כי סמך משה את ידיו עליו כי לא ימצא כמותו בישראל שישען עליו:
+**מלא רוח חכמה.** היא דוח ה' והעד כי סמך משה את ידיו עליו כי לא ימצא כמותו בישראל שישען עליו:
 
 
 WAS FULL OF THE SPIRIT OF WISDOM. The reference is to the spirit of the Lord.³³ *For Moses had laid his hands upon him* is proof of this,³⁴ for there was not found in Israel one such as Joshua for Moses to lean on.³⁵

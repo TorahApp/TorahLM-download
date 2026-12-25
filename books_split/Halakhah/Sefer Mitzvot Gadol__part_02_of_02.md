@@ -2570,8 +2570,8 @@ Version (En): Sefaria Community Translation (Segments: 9)
 [https://torahapp.org/share/book/Sefer%20Mitzvot%20Gadol/s/Positive%20Commandments/r/33:1](https://torahapp.org/share/book/Sefer%20Mitzvot%20Gadol/s/Positive%20Commandments/r/33:1)
 
 
-**בשביתת שאר ימים טובים יש שש מצות עשה ואילו הן
-**לשבות (א) בראשון של פסח שנא׳ ביום הראשון מקרא קודש:
+**בשביתת שאר ימים טובים יש שש מצות עשה ואילו הן**
+ לשבות (א) בראשון של פסח שנא׳ ביום הראשון מקרא קודש:
 
 
 ###### Sefer Mitzvot Gadol, Positive Commandments 34:1
@@ -3152,8 +3152,8 @@ Laws of Shofar - It is a positive commandment to sound the shofar on Rosh Hashan
 [https://torahapp.org/share/book/Sefer%20Mitzvot%20Gadol/s/Positive%20Commandments/r/66:1](https://torahapp.org/share/book/Sefer%20Mitzvot%20Gadol/s/Positive%20Commandments/r/66:1)
 
 
-**אלו הן מצות עשה של נזיקין
-**ת״ר (א) [ב״ק דף ב׳] שלשה אבות נאמרו בשור נזקי קרן ונזקי שן ונזקי רגל. ושתי מ״ע יש בהם אחת לדון בנזקי קרן שנאמר כי יגח שור וגו׳ ואין נגיחה אלא בקרן שנאמר וקרני ראם קרניו בהם עמים ינגח. וכתיב וכי יגוף שור וגו׳ והוא בנגיחה כדתניא בסדר נזיקין [שם] פתח הכתוב בנגיפה וסיים בנגיחה או נודע כי שור נגח הוא לומר לך זו היא נגיפה זו היא נגיחה:
+**אלו הן מצות עשה של נזיקין**
+ת״ר (א) [ב״ק דף ב׳] שלשה אבות נאמרו בשור נזקי קרן ונזקי שן ונזקי רגל. ושתי מ״ע יש בהם אחת לדון בנזקי קרן שנאמר כי יגח שור וגו׳ ואין נגיחה אלא בקרן שנאמר וקרני ראם קרניו בהם עמים ינגח. וכתיב וכי יגוף שור וגו׳ והוא בנגיחה כדתניא בסדר נזיקין [שם] פתח הכתוב בנגיפה וסיים בנגיחה או נודע כי שור נגח הוא לומר לך זו היא נגיפה זו היא נגיחה:
 
 
 ###### Sefer Mitzvot Gadol, Positive Commandments 67:1
@@ -5207,8 +5207,7 @@ Laws of Shofar - It is a positive commandment to sound the shofar on Rosh Hashan
 [https://torahapp.org/share/book/Sefer%20Mitzvot%20Gadol/s/Rabbinic%20Commandments,_Laws%20of%20Eruvin/r/1](https://torahapp.org/share/book/Sefer%20Mitzvot%20Gadol/s/Rabbinic%20Commandments,_Laws%20of%20Eruvin/r/1)
 
 
-**אחרי שסיימנו מ״ע של תורה נחל לבאר מצות עשה שהם מד״ס ומהם מדברי נביאים והם חמש מצות. מצות עירובין. מצות אבל. מצות תשעה באב. מצות מגילה. מצות חנוכה. וכבר בארנו מצות נטילת ידים שהיא מד״ס בהל׳ ברכות [לעיל].
-**
+**אחרי שסיימנו מ״ע של תורה נחל לבאר מצות עשה שהם מד״ס ומהם מדברי נביאים והם חמש מצות. מצות עירובין. מצות אבל. מצות תשעה באב. מצות מגילה. מצות חנוכה. וכבר בארנו מצות נטילת ידים שהיא מד״ס בהל׳ ברכות [לעיל].**
 
 
 ###### Sefer Mitzvot Gadol, Rabbinic Commandments, Laws of Eruvin 2

@@ -2603,7 +2603,7 @@ And the more that you imagine this and fix it permanently within your mind and h
 
 
 **Music: Revelation of the Soul**
-“Gaze from the peak of Amanah” (*Song of Songs*). The word for gaze, *Ashuri*,” is cognate to *shir*, “song”; and Amanah is related to *emunah*, “faith.” And so the *Beit Aharon*renders this phrase, “Song is the peak of faith.”
+“Gaze from the peak of Amanah” (*Song of Songs*). The word for gaze, *Ashuri*,” is cognate to *shir*, “song”; and Amanah is related to *emunah*, “faith.” And so the *Beit Aharon* renders this phrase, “Song is the peak of faith.”
 
 
 ###### Bnei Machshava Tova, Principles and Advice 18:2
@@ -3631,7 +3631,7 @@ From time to time, it is good to have a drink together—not to grow drunk and r
 
 
 **Song and Dance**
-After having a drink, sing an inspiring tune such as *Yedid Nefesh*, *Adon Olam*, *Mizmor L’Dovid*(“Hashem is my Shepherd, I will not lack”), and so forth. If your spirits are aflame and you want to dance together, then do so—as long as you do not spend the entire time drinking, singing and dancing.
+After having a drink, sing an inspiring tune such as *Yedid Nefesh*, *Adon Olam*, *Mizmor L’Dovid* (“Hashem is my Shepherd, I will not lack”), and so forth. If your spirits are aflame and you want to dance together, then do so—as long as you do not spend the entire time drinking, singing and dancing.
 
 
 ###### Bnei Machshava Tova, Proposed Amendments 8:1

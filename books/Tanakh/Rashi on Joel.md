@@ -764,7 +764,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **וְאֶת הַצְּפוֹנִי.** יֵשׁ לְפוֹתְרוֹ עַל חֵיל הָאַרְבֶּה וְעָלָיו נוֹפֵל לְשׁוֹן הִדַּחְתִּיו אֶל אֶרֶץ צִיָּה וּשְׁמָמָה. דָּבָר אַחֵר הָעָם הַבָּא מִצָּפוֹן מַלְכֵי אַשּׁוּר וְרַבּוֹתֵינוּ אוֹמְרִים זֶה יֵצֶר הָרָע שֶׁצָּפוּן בִּלְבָבוֹ שֶׁל אָדָם:
 
 
-**And the northerner** Heb. הַצְּפוֹנִי. This can be interpreted as referring to the host of locusts, upon which the expression, “and I will drive him to a land barren and desolate,” fits aptly. Another explanation: The people that come from the north, viz., the kings of Assyria. And our Sages (*Sukkah*52a) state: This is the temptation, which is hidden (צָפוּן) in a person’s heart.
+**And the northerner** Heb. הַצְּפוֹנִי. This can be interpreted as referring to the host of locusts, upon which the expression, “and I will drive him to a land barren and desolate,” fits aptly. Another explanation: The people that come from the north, viz., the kings of Assyria. And our Sages (*Sukkah* 52a) state: This is the temptation, which is hidden (צָפוּן) in a person’s heart.
 
 
 ###### Rashi on Joel 2:20:2
@@ -1098,7 +1098,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **שָׁמָּה הִנְחַת ה׳ גִּבּוֹרֶיךָ.** שָׁם בִּקְבוּצַת עֵמֶק יְהוֹשָׁפָט יִשְׁבּוֹר גְּבוּרַתְכֶם כֵּן תִּרְגֵּם יוֹנָתָן. וְאֵינִי יוֹדֵעַ אִם לְשׁוֹן אֲרָמִי הוֹרָדָה אוֹ לְשׁוֹן חֲתַת וְהַנּוּ״ן בּוֹ נוֹפֵל כְּמוֹ (דניאל ב:כה) ״הַנְעֵל לְדָנִיֵּאל קֳדָם מַלְכָּא״, שֶׁאֵין בּוֹ אוֹת שֹׁרֶשׁ אֶלָּא עַל:
 
 
-**there the Lord shall break your mighty men** Heb. הַנְחַת. There in the gathering of the Valley of Jehoshaphat, He will break your might. So did *Jonathan*render it, but I do not know whether it is an Aramaic expression of lowering (נחת) or an expression of breaking (חתת), and the “nun” is defective. Cf. (Dan. 2:25) “brought Daniel in (הנְעַל) before the king,” which has no radical but על.
+**there the Lord shall break your mighty men** Heb. הַנְחַת. There in the gathering of the Valley of Jehoshaphat, He will break your might. So did *Jonathan* render it, but I do not know whether it is an Aramaic expression of lowering (נחת) or an expression of breaking (חתת), and the “nun” is defective. Cf. (Dan. 2:25) “brought Daniel in (הנְעַל) before the king,” which has no radical but על.
 
 
 
@@ -1159,7 +1159,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **בְּעֵמֶק הֶחָרוּץ.** שֶׁשָּׁם חָרוּץ שֶׁהַמִּשְׁפָּט אֱמֶת וְכֵן תִּרְגֵּם יוֹנָתָן ״מֵישַׁר פִּלּוּג דִּינָא״:
 
 
-**in the valley of decision**—For there it is decided that the judgment is true. And so did *Jonathan*render: the valley of judgment.
+**in the valley of decision**—For there it is decided that the judgment is true. And so did *Jonathan* render: the valley of judgment.
 
 
 

@@ -22523,340 +22523,173 @@ Version (He): Venice, 1760 (Segments: 2807, License: Public Domain)
 
 ---
 
-# Siftei Chakhamim on Song of Songs
+# Saadia Gaon on Nehemiah
 
-שפתי חכמים על שיר השירים
+ר' סעדיה גאון על נחמיה
 
-Link: [https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs)
+Link: [https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah)
 
-ביאור לפירוש רש"י המזהה את הקשיים בטקסט המקראי שבבסיס פירושי רש"י; נכתב במאה ה-17.
+פירוש המשלב מאמרים הלכתיים ופילוסופיים עם קשר רופף לפסוקי המקרא; נכתב במאה ה-10.
 
-17th-century supercommentary on Rashi, often beginning sections by identifying the textual difficulties that made Rashi’s comments necessary.
+10th-century commentary incorporating essays on legal and philosophical topics loosely connected to biblical verses.
 
-Sections: Chapter-Verse-Paragraph
+Sections: Chapter-Verse-Comment
 
-Location: Tanakh/Acharonim on Tanakh/Siftei Chakhamim
+Location: Tanakh/Rishonim on Tanakh/Saadia Gaon/Writings
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Chamesh Megillot, Warsaw 1875 (Segments: 65, License: Public Domain)
+Version (He): Commentary on Ezra and Nehemiah, Oxford : Clarendon Press, 1882 (Segments: 131)
 
 
 ## Chapter 1
 
 
-### Verse 1
-
-###### Siftei Chakhamim on Song of Songs 1:1:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:1:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:1:1)
-
-
-**שיר שהוא על כל השירים.** דקשה לרש"י מהו שור השירים הל"ל שור אשר לשלמה לכ"פ שור וכו'. ואח"כ ק"ל במה הוא מעולה על כל השירים לזה מייתי אר"ע וכו' שכל השורים קדש ושיר השירים קדש קדשים כך הוא הגירסא במדרש ובספרים מדויקים של רש"י ולא גרסינן שכל הכתובים אע"פ שבפ"ג דמסכת ידים כתיב שכל הכתובים קודש שם אונו אלא דברי ר"ע בלבד אבל במדרש זה שהביא רש"י דברי ר"ע ור"א בן עזריה שם הוא שכל השירים קודש ופורושו הכי הוא שכל השורים קדש ושיר השירים קדש קדשים משמע מדתלי ביום שלא היה העולם כדאי כיום שניתן בו שיר השירים שהוא מעולה משירות הכתובים בתורה כשירת הים ושירת האזינו ודומיהם דאם הוו שירות התורה מעולים משיר השירים היה היום שנתנו בו שירות התורה מעולה ויתר כדאי מיום שניתן בו שיר השירים וזה לא יתכן בעיני ר"א בן עזריה ואמר דלא אמרינן שיר זה קודש קדשים אלא על שירי שלמה דוקא שנאמר עליו ויהי שירו חמשה ואלף והוי כאלו אמר שכל שירי שלמה קודש ושיר השירים קודש קדשים וזה הורה במשל למלך המלך הוא משל למלך מה"מ הקב"ה שנתן רוח לשלמה עבדו לברר ולסלות האוכל הוא השיר הזה מכל השירים ולכן סיים בדבריו בנמשל כך כל הכתובים קודש דהיינו כל השירים שעשה שלמה נקראים כתובים כשאר ספרי שלמה:
-
-
-
-### Verse 2
-
-###### Siftei Chakhamim on Song of Songs 1:2:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:2:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:2:1)
-
-
-**לפי שיש מקומות וכו'.** דק"ל מנשיקות פיהו הוא מיותר לגמרי. לכ"פ מנשיקות פיהו כמו מאז כלומר כאלו אמר שתהיינה הנשיקות המורגלות אצלו מאז ואח"כ קשה מה הפרש יש בין אותן נשיקות לשאר נשיקות לזה כתב לפי שיש מקומות וכו' אך אני מתאוה להיות נוהג עמי כמנהג הראשון פה אל פה:
-
-
-###### Siftei Chakhamim on Song of Songs 1:2:2
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:2:2](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:2:2)
-
-
-**פה אל פה.** והמפרשים פירשו שהכריח רש"י מצד שלא אמר ישק לי רק ישקני כמו שפי' ראב"ע ז"ל כי כל נשיקה שאינה פה אל פה באה עם למ"ד כמו וישק יעקב לרחל גשה ושקה לי וכו' ורבים ע"כ אמר ישקני לרמוז שתהיה הנשיקה בפיו:
-
-
-###### Siftei Chakhamim on Song of Songs 1:2:3
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:2:3](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:2:3)
-
-
-**מכל משתה יין ומכל וכו'.** דק"ל מאחר שרצה להפליג הל"ל מכל תענוגי העולם. לכ"פ מכל משתה יין ומכל וכו' ואח"כ ק"ל ואיך נכלל שמחה ועונג ביין. לכ"פ ולשון עברי הוא להיות וכו':
-
-
-
 ### Verse 3
 
-###### Siftei Chakhamim on Song of Songs 1:3:1
+###### Saadia Gaon on Nehemiah 1:3:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:3:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:3:1)
-
-
-**שם טוב נקרא ע"ש שמן טוב.** דק"ל עתה בא לשבחו במעלות עצמותיו ומהו המעלה ששמניו טובים. לכ"פ שם טוב וכו':
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/1:3:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/1:3:1)
 
 
-###### Siftei Chakhamim on Song of Songs 1:3:2
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:3:2](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:3:2)
-
-
-**שהריחו בהם אפסי ארץ וכו'.** דק"ל מהו לריח שמניך הל"ל שמניך טובים לכ"פ שהריחו בהם אפסי ארץ וכו':
-
-
-###### Siftei Chakhamim on Song of Songs 1:3:3
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:3:3](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:3:3)
-
-
-**שמן אשר תורק תמיד להיות ריח ערב וכו'.** דק"ל תורק ל"ל הל"ל שמן שמך. לכ"פ נקרא שמך להיות וכו':
-
-
-###### Siftei Chakhamim on Song of Songs 1:3:4
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:3:4](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:3:4)
-
-
-**אף רחב הזונה אמרה כי שמענו את אשר הוביש וכו'.** דק"ל לשון רבים. לכ"פ יתרו ורחב:
-
-
-###### Siftei Chakhamim on Song of Songs 1:3:5
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:3:5](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:3:5)
-
-
-**בתולות.** דק"ל מהו הפי' של עלמות לפי פשוטו ולפי הדוגמא. לכ"פ בתולות לפי שהדיבור וכו':
-
-
-
-### Verse 4
-
-###### Siftei Chakhamim on Song of Songs 1:4:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:4:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:4:1)
-
-
-**ואני אמרתי אחריך נרוצה וכו'.** דק"ל ממ"נ אם ירוצו א"צ לימשך ואם הוכרח לימשך א"כ לא ירוצו. לה"כ אני שמעתי וכו' ואני אמרתי אחריך נרוצה וא"צ למשכני:
-
-
-###### Siftei Chakhamim on Song of Songs 1:4:2
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:4:2](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:4:2)
-
-
-**עודנה לי גילה ושמחה וכו'.** שכל הפרשה מספרת מה שאמרה כאלמנות א"כ הביאני המלך חדריו הוא מה שהיה כבר וא"כ מהו נגילה ונשמחה משמע עתה. לז"פ וגם היום הזה וכו':
+**נצתו באש.** כמו ויצת אש בציון (איכה ד יא) לשון דליקה:
 
 
 
 ### Verse 5
 
-###### Siftei Chakhamim on Song of Songs 1:5:1
+###### Saadia Gaon on Nehemiah 1:5:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:5:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:5:1)
-
-
-**אתם רעיותי אל אקל בעיניכם אף אם עזבני אישי וכו'.** כוונת רש"י לפרש דכל הכתוב הזה הוא דבר והפוכו אם שחורה אינה נאוה אם כאהלי קדר אינם כיריעות שלמה. לכ"פ שאינם בנושא אחד:
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/1:5:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/1:5:1)
 
 
-###### Siftei Chakhamim on Song of Songs 1:5:2
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:5:2](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:5:2)
-
-
-**עתידה להעשות מטרפולין לכולם כמו שנבא יחזקאל .** פי' אם של עיירות אם בלעז מטרפולין בל' יון עיר כ"פ בערוך א"כ שפיר הוא שהיא האם והם הבנות ומה שמביא כמו עקרון ובנותיה לפי שגם היא היתה מטרפוליו של מלכים כדאיתא בפ"ק דמגלה עקרון תעקר זו קיסרי שהיא היתה מטרפולין של מלכים:
+**האל הגדול והנורא.** ולא אמר הגבור לפי שרואה בניו מסורין בקולרין ובית מקדשו חרב ואיה גבורותיו:
 
 
 
 ### Verse 6
 
-###### Siftei Chakhamim on Song of Songs 1:6:1
+###### Saadia Gaon on Nehemiah 1:6:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:6:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:6:1)
-
-
-**הם בני מצרים שגדלתי בהם וכו'.** דק"ל לרש"י בשלמא לפי פשוטו כמשמעו אבל לפי הדוגמא שאמרה כנסת ישראל אל תראוני שאני שחרחורת בעון העגל או שאר עבירות מהו בני אמי נחרו בי. לכ"פ הם בני מצרים וכו' כלומר לפי הדוגמא הם בני מצרים וכו':
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/1:6:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/1:6:1)
 
 
-###### Siftei Chakhamim on Song of Songs 1:6:2
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:6:2](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:6:2)
-
-
-**וכרמי שהיה שלי מאבותי לא נטרתי.** כוונת רש"י דהל"ל כרמי לא נטרתי מהו שלי. לכן פי' שהיה שלי מאבותי:
-
-
-###### Siftei Chakhamim on Song of Songs 1:6:3
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:6:3](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:6:3)
-
-
-**מצינו פרנסים נקראים במקרא בל' כרמים.** כוונתו בזה למה קורא האלהות בל' כרמים לזה כתב מצינו פרנסים כו' וכ"כ האבן שואב וז"ל שמוני נוטרה עבודת שרים ומזלות כמו ונתתי לה את כרמיה ומתרגמינן פרנסהא עכ"ל:
-
-
-
-### Verse 7
-
-###### Siftei Chakhamim on Song of Songs 1:7:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:7:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:7:1)
-
-
-**וא"ת מה איכפת לך אין זה כבודך שאהיה כאבלה וכו'.** הוסיף וא"ת וכו' כי בזולת זה לא יתקשר סוף פסוק לראש פסוק כי סוף פסוק היא על עדרי חבריך וזה אינו סבה ונתינת טעם לאהבה שהתחיל בה הגידה לי שאהבה וגו' רק שאינו לפי כבודו שיהיה להם מלכים ושרים מה שאין כן בצאנו. על כן הוסיף וא"ת וכו':
-
-
-
-### Verse 9
-
-###### Siftei Chakhamim on Song of Songs 1:9:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:9:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:9:1)
-
-
-**אותי דמו להרוג כי קשטתיך בקשוטים נאים.** כוונת רש"י במה שאמר שם הראיתי לכל כי רעיתי את ובמה הראיתי כי שם קשטתיך וזולת זה איך תלה הכתוב נאוו לחייך בהא דלעיל מניה:
-
-
-
-### Verse 11
-
-###### Siftei Chakhamim on Song of Songs 1:11:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:11:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:11:1)
-
-
-**נמלכנו אני ובית דיני לפני בוא פרעה שאשיאנו וכו'.** דק"ל מה נעשה. לכ"פ נמלכנו אני ובית דיני וכו':
-
-
-###### Siftei Chakhamim on Song of Songs 1:11:2
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:11:2](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:11:2)
-
-
-**שגדולה היתה ביזת הים מביזת מצרים.** פי' כשם שיש הפרש בין כסף לזהב כך יש שבח ממון הים מביזת מצרים לא שביזת מצרים היה כסף וביזת הים היה זהב אלא שביזת הים גדולה מביזת מצרים כהפרש זהב מכסף וכ"כ הב"ר.
-
-
-
-### Verse 12
-
-###### Siftei Chakhamim on Song of Songs 1:12:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:12:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:12:1)
-
-
-**לפי שדיבר הכתוב בלשון נקיה.** במקצת ספרים אינה לפי שדבר הכתוב בלשון נקיה רק ולא כתב הבאיש או הסריח ותו לא:
-
-
-
-### Verse 16
-
-###### Siftei Chakhamim on Song of Songs 1:16:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:16:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:16:1)
-
-
-**על ידי נעימותיך הנה רעננה ערשנו בבנינו ובבנותינו וכו'.** פורש מדאמר איף נעים אף ערשנו רעננה משמע שהנעימות גורם דאף ערשנו רעננה דאל"כ מתחיל בשבחו וסיים שערשנו רעננה:
-
-
-###### Siftei Chakhamim on Song of Songs 1:16:2
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:16:2](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/1:16:2)
-
-
-**על שהם פריין ורביין של ישראל.** בשיר השירים רבה אף ערשנו רעננה מה מטה זו אינה אלא לפריה ורביה כך עד שלא נבנה בית המקדש כל הקהל כא' ארבע רבוא משנבנה בית הקדרש פרו ורבו דאר"י מגבת ועד אנטיפרס ששים רבוא עיירות היו והיו מוציאות כפלים כיוצאי מצרים:
+**קשבת.** כמו ויקשב יי' (מלאכי ג טז):
 
 
 
 ## Chapter 2
 
 
-### Verse 9
+### Verse 1
 
-###### Siftei Chakhamim on Song of Songs 2:9:1
+###### Saadia Gaon on Nehemiah 2:1:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:9:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:9:1)
-
-
-**לישב עגונה עוד ימים רבים והנה הוא הודיע וכו'.** דק"ל דבתחלה אמר קול דודי וגו' על מהירות הקץ ואח"כ אמר הנה זה עומד כו'. לכ"פ סבורה הייתי כלומר הפסוק הזה מפרש אופן הקול הנזכר וסבת המהירות כאלו אמר מה שאמרתי קול דודי הנה זה כך היה. סבורה הייתי לישב עגונה כו' הנה הודיע שהיה עומד ומציץ כו' ואז קול דודי הנה זה בא וענה דודי בקול רם ואמר לי קומי וגו':
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:1:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:1:1)
 
 
-
-### Verse 10
-
-###### Siftei Chakhamim on Song of Songs 2:10:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:10:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:10:1)
+כת' דברי נחמיה בן חכליה ויהי בחדש כסלו שנת עשרים וכת' ויהי בחדש ניסן שנת עשרים זה בא ללמד שמלכי אומות העולם מונים להם מתשרי ומלכי ישר' מניסן וכן היה בא חנני ואמ' הדברים לנחמיה בכסלו ולא הספיק לאמרם למלך עד ניסן:
 
 
-**ע"י משה.** דק"ל הלא לא מצינו שאמר לישראל רק למשה לכ"פ לי על ידי משם:
+###### Saadia Gaon on Nehemiah 2:1:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:1:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:1:2)
 
 
-###### Siftei Chakhamim on Song of Songs 2:10:2
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:10:2](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:10:2)
-
-
-**אעלה אתכם מעני מצרים.** דק"ל היכן אמר זה. לכ"פ אעלה אתכם וגו':
+**ואשא את היין ואתנה למלך ולא הייתי רע לפניו.** שדרך משקים למלך לטעום הכוס קודם מפני חשד סם המות וזה היה יהודי ולא שתה והכיר המלך ונשתנו פניו כי נעשה כשונא למלך ואז מיהר ושתה ולכך נקרא נחמיה התרשתא שהתיר סתם יינן של גויים לשתיה לפני המלכים [בשעת סכנה] מפני החשד ומפני סכנת נפשות ועל שנשתנו פניו לפיכך אמ' המלך מדוע פניך רעים:
 
 
 
-### Verse 13
+### Verse 6
 
-###### Siftei Chakhamim on Song of Songs 2:13:1
+###### Saadia Gaon on Nehemiah 2:6:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:13:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:13:1)
-
-
-**כל הענין הזה לפי פשוטו חבת פתוי וכו'.** לפי מה שפי' ענה ל' עניית קול רם ומהו הענייה אמר לי על ידי משה שבא עת לגאולתי כדאמר אעלה אתכם ואח"כ פירש לפי מדרש רבותינו ז"ל בשיר השירים רבה דקשה היינו ענייה היינו אמירה ותרתי למה לי לכך דרשו ענה דודי על ידי משה ואמר לי על ידי אהרן:
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:6:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:6:1)
 
 
-###### Siftei Chakhamim on Song of Songs 2:13:2
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:13:2](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:13:2)
+**והשגל יושבת אצלו.** נשאו ונתנו חכמים בדבר זה אומר כלבתא וזה [אומר] מלכתא והעמידו דבר על בירורו כי שגל מלכתא כאמור בנות מלכים ביקרותיך נצבה שגל לימינך בכתם אופיר (תהלים מה י):
 
 
-**זרזי עצמך וכו'.** דק"ל הל"ל רק לכי לך מהו קומי לך ולכי לך. לכ"פ זרזי עצמך וכו' וכן היא בשה"ש רבה. אך קשה למה לא פי' זה לעיל אחר שפי' ענה דודי לי הל"ל מיד ד"א ענה על ידי משה וכו'. ונ"ל דאין כוונת רש"י לפרש ענה דודי וגו' אך מה שפירש כן עשה לי דודי הוצרך להביא שיר השירים רבה מה שפירש על הענין הזה התחיל הענין מראש דהיינו מענה דודי וגו' עד יונתי בחגוי וגו' וכתב הענין הזה מראש ועד סוף כפי מה שהוא בשיר השירים רבה ולולי שהוצרך להביא הא דשיר השירים רבה על פסוקי דהנה הסתיו עבר וכו' לא היה מביא אותו על פסוק ענה דודי רק מאחר שהוצרך להביאו על סוף הענין לכן כתב אגב זה כל הענין מתתלה ועד סוף:
+
+### Verse 8
+
+###### Saadia Gaon on Nehemiah 2:8:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:8:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:8:1)
 
 
-###### Siftei Chakhamim on Song of Songs 2:13:3
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:13:3](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:13:3)
+**שומר הפרדס.** לא פרדס של פירות אלא יער צומח עצים לצורך בנין החשוב עליו כפרדס רמונים:
 
 
-**קול התייר הגדול.** התייר הגדול מפרש ברבות זה משה בשעה שאמר כה אמר ה' כחצות הלילה:
+
+### Verse 14
+
+###### Saadia Gaon on Nehemiah 2:14:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:14:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:14:1)
+
+
+**ברכת המלך.** מקום שמכבסין בגדי בית המלך:
 
 
 
 ### Verse 15
 
-###### Siftei Chakhamim on Song of Songs 2:15:1
+###### Saadia Gaon on Nehemiah 2:15:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:15:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:15:1)
-
-
-**שמע הקב"ה את קולם וכו'.** דק"ל קודם זה דבר מה שאירע להם על הים ויצעקו בני ישראל אל ה' ואיך חזר ואמר מה שעשו לו המצרים. לכ"פ דקאי אלעיל ויצעקו בני ישראל אל ה' שמע הקב"ה את קולם וכו' זהו אחזו לנו השועלים וכו' הם המצרים ואח"כ ק"ל מהו שועלים קטנים וכי קטנים היה שוטף ולא הגדולים לזה פירש הקטנים עם הגדולים שאף הקטנים וכו' פי' ומ"ש שועלים קטנים הוא רק לנתינת טעם למה נענשו הקטנים ולפי זה יהיה פירוש הכתוב אחזו לנו שועלים וכולל הגדולים והקטנים ואח"כ אמר הכתוב עצמו למה ענש הקטנים וכתב שועלים קטנים מחבלים את הכרמים וכו' פירש שאף הקטנים וכו':
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:15:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:15:1)
 
 
-
-### Verse 17
-
-###### Siftei Chakhamim on Song of Songs 2:17:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:17:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:17:1)
+**ואהי שובר.** חושב כמו עיני כל אליך ישברו (תהלים קמה טו):
 
 
-**עד זמן שגרם העון וכו'.** דק"ל לשון עד מורה על מרחק זמניי או מקומיי לזה פירש מוסב למקרא שלמעלה הימנו דודי לי ואני לו עד זמן וכו' דהיינו מרחק הזמניי:
+
+### Verse 16
+
+###### Saadia Gaon on Nehemiah 2:16:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:16:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:16:1)
 
 
-###### Siftei Chakhamim on Song of Songs 2:17:2
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:17:2](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:17:2)
+**ולחורים ולסגנים.** הם חשובים שבמלכות כמו החורי יושבי הארץ (בראשית לו כ):
 
 
-**ושזפתני השמש כחם היום וכו'.** פירושו של מלת היום הוא מפרש דאילו מלת שיפוח היה די במה שפירש שזפתני השמש ולמה האריך לומר כחום היום. אלא עכ"ל מלת היום הוא דקמפרש:
+
+### Verse 19
+
+###### Saadia Gaon on Nehemiah 2:19:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:19:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:19:1)
 
 
-###### Siftei Chakhamim on Song of Songs 2:17:3
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:17:3](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/2:17:3)
+**וישמע סנבלט החורוני.** היה אחד משומד מבית חורון:
 
 
-**חטאנו בעגל חטאנו במרגלים.** אינו מפרש רש"י ונסו הצללים דהא אחר כך מפרש ונסו הצללים ומה שכתוב ונסו הצללים דברי רש"י הוא וסיומיה דדבריו הוא ושזפתני השמש כחום היום וגבר השרב ונסו הצללים. דקשה לרש"י איך יתפעל ניסת הצללים משזיפת השמש. לכן פירש וגבר השרב ומתוך כך נסו הצללים. ואח"כ פירש איזה עון גרם שזיפת השמש וכתב חטאנו בעגל וכו' ואחר כך שפירש פירושו על שיפוח היום אז חזר ופירש דבריו על ונסו הצללים. דקשה לרש"י למה לי ונסו הצללים הרי החטא הוא גורם שזיפת השמש וזהו רמז בשיפוח היום וא"כ מהו ונסו הצללים לכן פירש זכיות וכו' וא"כ תרי מילי נינהו שיפוח היום מורה על החטא ואף אם יש חטא דילמא היו להם זכיות כנגדם לזה מורה ונסו הצללים דלא היו להם זכיות ובמיעוט זכיות לבד ג"כ אינו די דדילמא אף שלא היו להם זכיות אפשר דגם חטא ועון לא היו להם לזה אמר הכתוב דהיה להם חטא ועון ופרקו עול מצות המגינות:
+###### Saadia Gaon on Nehemiah 2:19:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:19:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:19:2)
+
+
+**טוביה העבד העמוני.** מעבדי בית דוד:
+
+
+###### Saadia Gaon on Nehemiah 2:19:3
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:19:3](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:19:3)
+
+
+**גשם הערבי.** גר מארץ ערב וגם הם צרי יהודה ובנימן היו:
+
+
+
+### Verse 20
+
+###### Saadia Gaon on Nehemiah 2:20:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:20:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/2:20:1)
+
+
+**ולכם אין חלק וצדקה וזכרון בירושלם.** לפי שסנבלט נשתמד ונפרד מישר' טוביה עבד עמוני וכת' ולא יבא עמוני ומואבי בקהל יי' (דברים כג ג) גשם גר ערבי וחזר לשיעורו:
 
 
 
@@ -22865,56 +22698,312 @@ Version (He): Chamesh Megillot, Warsaw 1875 (Segments: 65, License: Public Domai
 
 ### Verse 1
 
-###### Siftei Chakhamim on Song of Songs 3:1:1
+###### Saadia Gaon on Nehemiah 3:1:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/3:1:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/3:1:1)
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:1:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:1:1)
 
 
-**על משכבי בלילות. בצר לי שישבתי אפלה וכו'.** דקשה לרש"י מהו על משכבי בלילות בקשתיו אם ישכב על משכבו איך יבקש. לכן פירש בצר לי וכו' כלומר על משכבי משל הוא לישיבם האפלה:
+**שער הצאן.** הוא שער הבכורות ושמה נכנסין כל צאן קדשים לכך נאמ' המה קדשוהו:
+
+
+###### Saadia Gaon on Nehemiah 3:1:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:1:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:1:2)
+
+
+**ועד מגדל המאה.** זה בית הכנסת הגדולה שבירושלם מקום שעונין שם מאה אמן בכל יום ולפיכך נאמ' קדוש בשער הצאן שכל צאן שנמצא נכנס באותו השר קדש הוא ובשאר השערים נאמר קירוהו שסככום בקורות:
 
 
 
 ### Verse 3
 
-###### Siftei Chakhamim on Song of Songs 3:3:1
+###### Saadia Gaon on Nehemiah 3:3:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/3:3:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/3:3:1)
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:3:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:3:1)
 
 
-**את שאהבה נפשי ראיתם. מה מצאתם בפיו.** דק"ל דמשמע דזהו הדברים ששאלו השומרים אם עלה בקשתם שאמרו את שאהבה נפשי בקשתי ומה איכפת להו ומה נפקא מניה אם ראו. לכ"פ מה מצאתם בפיו כלו' אם מחל לי או לא:
+**מנעוליו.** מסגרותיו כמ' על כפות המנעול (שיר ה ה):
 
 
 
 ### Verse 5
 
-###### Siftei Chakhamim on Song of Songs 3:5:1
+###### Saadia Gaon on Nehemiah 3:5:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/3:5:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/3:5:1)
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:5:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:5:1)
 
 
-**אהבת דודי ממני על ידי פתוי והסתה וכו'.** מה שמשנה רש"י פירושו פה ולא פירש כמו שפירש לעיל. י"ל דכוונת רש"י דבכל מקום היתה השבועה לפי הענין דלעיל מיירי בדבקות האהבה כמו שאמר ודגלו עלי אהבה אמר השבעתי אתכם אם תעירו ואם תעוררו את האהבה שביני לדודי לשנותה ולהחליפה כלומר שלא תשנו ותחליפו האהבה הנזכרת אשר השם נשא דגלו עלי יפה מדבר באהבה שיש לישראל על הקב"ה כאמור אחזתיו ולא ארפנו על כן פי' השבעתי אתכם אם תעירו ואם תעוררו אהבת דודי ממנו וכו' נעזבו לשוב מאחריו כי אם אחזתיו ולא אעזבנו. ולכן פירש לעיל והוא חפץ בי ופה פירש בעוד שאהבתו חפץ עלי:
+**ואדיריהם.** גדוליהם ועשיריהם לא קבלו על צוארם עול עבודת אדניהם זה הב"ה:
 
 
 
 ### Verse 7
 
-###### Siftei Chakhamim on Song of Songs 3:7:1
+###### Saadia Gaon on Nehemiah 3:7:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/3:7:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/3:7:1)
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:7:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:7:1)
 
 
-**אהל מועד והארון שהיו נושאין במדבר.** דק"ל קודם זה אמר מה שאירע במדבר איך יסמוך לזה הנה מטתו. לכ"פ דגם זה מספר מה שהיה במדבר ופירש הנה מטתו אוהל מועד וכו' ואוהל מועד נקרא מטה כדפירש לעיל וכאלו אמר הנה מטתו שהוא המשכן של מלך שהשלום שלו:
+**לכסא פחת עבר הנהר.** עשו שם מקום לכסא לישב שם פחת עבר הנהר בבואו מדי שנה בשנה לירושלם:
+
+
+
+### Verse 8
+
+###### Saadia Gaon on Nehemiah 3:8:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:8:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:8:1)
+
+
+**ויעזבו את ירושלם עד החומה הרחבה.** לשו' כסוי תקרה ומעזיבה:
+
+
+###### Saadia Gaon on Nehemiah 3:8:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:8:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:8:2)
+
+
+**הרקחים.** בעלי רוקח מרקחת:
+
+
+
+### Verse 9
+
+###### Saadia Gaon on Nehemiah 3:9:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:9:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:9:1)
+
+
+**שר חצי פלך.** חצי קרן זוית:
 
 
 
 ### Verse 11
 
-###### Siftei Chakhamim on Song of Songs 3:11:1
+###### Saadia Gaon on Nehemiah 3:11:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/3:11:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/3:11:1)
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:11:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:11:1)
 
 
-**לא זז מחבבה עד שקראה אחותי וכו'.** מקשים בזה והלא אין דרך המדרגה שיחבב אחותו יותר מבתו ואיך אמר לא זז מחבבה עד שקראה אחותי משמע דחיבב אחוה יותר מבניו וזה אינו כידוע. ויש לומר דאינו מביא ראיה ממעלת החיבוב רק ממעלת השררה והשתררות ע"כ אמר משל למלך שהיה לו בת והיה אוהבה ביותר ואף שאוהבה ביותר מ"מ האב יש לו מעלה יתרה והשתררות על הבת לא זז מחבבה עד שקראה אחותי ר"ל החיבוב במקומה עומדת כחיבוב הבת והוה כ"כ החיבוב עד שקראה אחותי ר"ל שלא רצה להיות שום מעלה רק יהיו שוה במעלה כדמיון אח ואחות לא זז מחבבה עד שקראה אמי רצה לומר שחיבה יתירה חיבבה עד שהגדילה להיות היא במעלה יתירה ממנו כמעלת האם על הבן:
+**מגדל התנורים.** מקום תנורים לאפות שם לחם ליושבי ירושלם כי לא היה תנור ניסק בירושלם [מפני עשן] המערכה:
+
+
+
+### Verse 12
+
+###### Saadia Gaon on Nehemiah 3:12:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:12:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:12:1)
+
+
+**שלום בן הלוחש.** רופא בעל לחישות:
+
+
+
+### Verse 15
+
+###### Saadia Gaon on Nehemiah 3:15:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:15:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:15:1)
+
+
+**שלון בן כל חוזה.** שהיה חריף בכל ענין. ויטללנו ויסוכננו כדכת' וסכות על הארון (שמות מ ג) מתרג' ותטליל על ארונא:
+
+
+###### Saadia Gaon on Nehemiah 3:15:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:15:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:15:2)
+
+
+**ברכת השלח.** מקום שרוחצין שם חליפות שמלות כדכת' ויפשט (במדבר כ כח) מתרג' ואשלח כמ' איש שלחו המים (ד יז):
+
+
+
+### Verse 16
+
+###### Saadia Gaon on Nehemiah 3:16:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:16:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:16:1)
+
+
+**הברכה העשויה.** שנעשית אחרי כן:
+
+
+###### Saadia Gaon on Nehemiah 3:16:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:16:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:16:2)
+
+
+**בית הגבורים.** סנהדרין שהיו גבורים בתורה כדכת' ואלה שמות הגבורים אשר לדוד (ש"ב כג ח) וכת' גבורי כח עושי דברו (תהלים קג כ):
+
+
+
+### Verse 17
+
+###### Saadia Gaon on Nehemiah 3:17:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:17:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:17:1)
+
+
+**לפלכו.** לזוית שלו שלשת הנפת (יהושע יז יא) מתרג' תלתא פלכין:
+
+
+
+### Verse 19
+
+###### Saadia Gaon on Nehemiah 3:19:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:19:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:19:1)
+
+
+**מנגד עלות הנשק.** מקום שמצניעין שם כלי המלחמה כי לא היו נכנסין בירושלם לבושי כלי זיין לקיים מה שנ' וחרב לא תעבור בארצכם (ויקרא כו ו):
+
+
+###### Saadia Gaon on Nehemiah 3:19:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:19:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:19:2)
+
+
+**המקצוע.** כמו המקצעות (שמות כו כד) מתרג' זוין והם זויות:
+
+
+
+### Verse 20
+
+###### Saadia Gaon on Nehemiah 3:20:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:20:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:20:1)
+
+
+**אחריו החרה החזיק.** מקום חורבן כמ' ושכן חררים במדבר (ירמיה יז ו):
+
+
+
+### Verse 21
+
+###### Saadia Gaon on Nehemiah 3:21:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:21:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:21:1)
+
+
+**תכלית.** סוף:
+
+
+
+### Verse 26
+
+###### Saadia Gaon on Nehemiah 3:26:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:26:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:26:1)
+
+
+**בעופל.** בארמון הוא מקום מכוסה ומקורה כמו עופל ובחן (ישעיה לב יד) וכמ' שר העופל ושם מושב הנתינים עושי העבודה חוטבי עצים ושואבי מים:
+
+
+
+### Verse 30
+
+###### Saadia Gaon on Nehemiah 3:30:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:30:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:30:1)
+
+
+**חנון בן צלף הששי.** הממונה על מלאכת השש:
+
+
+###### Saadia Gaon on Nehemiah 3:30:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:30:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:30:2)
+
+
+**נגד נשכתו.** נגד לשכתו נ' מתחלף עם למ"ד:
+
+
+
+### Verse 31
+
+###### Saadia Gaon on Nehemiah 3:31:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:31:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:31:1)
+
+
+**והרוכלים.** הסוחרים כמ' אבקת רוכל (שיר ג ו):
+
+
+###### Saadia Gaon on Nehemiah 3:31:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:31:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:31:2)
+
+
+**שער המפקד.** מקום ששורפין פרים הנשרפים ושעירים הנשרפים נקרא מפקד:
+
+
+
+### Verse 34
+
+###### Saadia Gaon on Nehemiah 3:34:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:34:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:34:1)
+
+
+**היהודים האמללים.** הזדונים כמ' מה אמולה לבתך (יחזקאל טז ל) מה תקוף הוה רשע לביך לשון זדון:
+
+
+###### Saadia Gaon on Nehemiah 3:34:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:34:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:34:2)
+
+
+**היעזבו להם.** לשון תקרה ומעזיבה:
+
+
+###### Saadia Gaon on Nehemiah 3:34:3
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:34:3](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:34:3)
+
+
+**היחיו את האבנים.** כלומ' הם טמונות בעפר ודומות למתים טמונים בעפר וכיון שיוציאום דומות לחיים:
+
+
+###### Saadia Gaon on Nehemiah 3:34:4
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:34:4](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:34:4)
+
+
+**מערמות.** כמ' בטנך ערמת חטים (שיר ז ג):
+
+
+
+### Verse 35
+
+###### Saadia Gaon on Nehemiah 3:35:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:35:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:35:1)
+
+
+**אם יעלה שועל.** לשון בזוי כלומ' השועל חלש שבחיות יפרוץ חומת אבניהם כל שכן ארי ורוב ממלכת כשדים ופרסיים שהם גבורים על כל האומות. ד"א אם יעלה שועל. למה הזכיר שועל על שום קינת ירמיהו על הר ציון ששמם שועלים הלכו בו (איכה ה יח):
+
+
+
+### Verse 36
+
+###### Saadia Gaon on Nehemiah 3:36:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:36:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:36:1)
+
+
+**בארץ שביה.** כי נשבו מארצם על ידי מלכי אשור ויושבים בערי שמרון:
+
+
+
+### Verse 38
+
+###### Saadia Gaon on Nehemiah 3:38:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:38:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/3:38:1)
+
+
+**ותקשר כל החומה.** לשון דבוק כמ' אולת קשורה (משלי כב טו) דבוקה פירושו כלומ' נגדרו כל הפרצות ודבקה החומה:
 
 
 
@@ -22923,283 +23012,884 @@ Version (He): Chamesh Megillot, Warsaw 1875 (Segments: 65, License: Public Domai
 
 ### Verse 1
 
-###### Siftei Chakhamim on Song of Songs 4:1:1
+###### Saadia Gaon on Nehemiah 4:1:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/4:1:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/4:1:1)
-
-
-**קילסן ורצן וערבו עליו קרבנותיהם.** כל זה דברי רש"י הוא אבל אינו מרשם הפסוק ועשה פירושיו עליו דאין כאן מקומו ולקמן בפסוק עצמו מפרשו כי שם ביתו:
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/4:1:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/4:1:1)
 
 
-###### Siftei Chakhamim on Song of Songs 4:1:2
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/4:1:2](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/4:1:2)
-
-
-**גווניך ומראיתך ודוגמתך כיונה הזאת הדבק בבן זוגה וכו'.** כלומר אין עיניך פה לשון עינים ממש אלא ל' מראית כמו עין יעקב כעין הבדולת ולכן פירש גם בכאן וכששוחטין וכו' כי אתה נתת שכם לסבול וכו' ולא פירש כן לעיל דלעיל מיירי שכבר קבלו לסבול עול תורה ולא מיירי רק בהצדיקים הדבקים בו אבל כאן מיירי בשעת מתן תורה שנתנו שכם לסבול יותר מכל האומות כיונה זו כששוחטים אותה וכו':
-
-
-###### Siftei Chakhamim on Song of Songs 4:1:3
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/4:1:3](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/4:1:3)
-
-
-**הקילוס הזה דוגמת קילוס אשה הנאהבת לחתן מבפנים וכו'.** רש"י מפרש תחלה ענין הכתוב בכלל ואח"כ פירש המלות:
+**ארוכה.** רפואה כמ' וארוכתך מהרה תצמח (ישעיה נח ח):
 
 
 
 ### Verse 2
 
-###### Siftei Chakhamim on Song of Songs 4:2:1
+###### Saadia Gaon on Nehemiah 4:2:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/4:2:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/4:2:1)
-
-
-**שניך. דקות ולבנות וסדורות על סדורן כצמר וכו'.** כלומר קאי על מה שפי' דקות ולבנות:
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/4:2:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/4:2:1)
 
 
-###### Siftei Chakhamim on Song of Songs 4:2:2
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/4:2:2](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/4:2:2)
+**ויקשרו.** לשון מרד כי הקשורים במורדם מתחברים יחדו:
 
 
-**וסדר עדר הרחלים הברורות משאר הצאן בקצב ומנין וכו'.** פירושו של וסדורות כלו' סדורות על סדרן כסדר עדר וכו' ודיוקו של רש"י הוא הלבנות דייק מן שעלו מן הרחצה והסדר דייק מן כעדר הקצובות. לכ"פ וסדר העדר הרחלים הברורות משאר הצאן בקצב להורות דלישנא הקצובות קדייק:
+###### Saadia Gaon on Nehemiah 4:2:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/4:2:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/4:2:2)
 
 
-
-### Verse 3
-
-###### Siftei Chakhamim on Song of Songs 4:3:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/4:3:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/4:3:1)
-
-
-**ומדברך. דבורך והרי הוא מגזרת הנדברים בך וכו'.** מדנקוד בחיר"ק תחת המ"ם ובקמ"ץ תחת הבי"ת ע"כ כתב מגזרת הדברים כו' שהם ג"כ בזה הניקוד:
+**ולעשות לו תועה.** כמ' והייתי בעיניו כמתעתע (בראשית כז יב) וכמ' ושני כפירים נתעו (איוב ד י) לשון תעתוע:
 
 
 
-### Verse 6
+### Verse 4
 
-###### Siftei Chakhamim on Song of Songs 4:6:1
+###### Saadia Gaon on Nehemiah 4:4:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/4:6:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/4:6:1)
-
-
-**היום. הוא השמש וכו'.** מה שלא פי' זה לעיל גבי עד שיפוח היום משום דלעיל מיירי בגודל חטא ישראל אשר ע"כ פירש שם שגרם העון וכזפתני השמש כחום היום וגבר השרב כו' א"כ היום כפשוטי להורות על תגבורת השמש כמו כחום היום גבי אברהם לכן דייק רש"י וכתב ושזפתני השמש כחום היום. אבל הכא לא היה כל כך גדול החטא בישראל רק בחפני ופנחס והראיה שלא סילק שכינתו מהם לגמרי כמו התם רק הלך לו למקום אחר א"כ קשה מהו היום שמורה על תגבורת השמש ותגבורת החטא. ל"פ לא שמלת היום בה"א הידיעה פה הוא כחום היום דגבי אברהם אלא היום הוא השמש ומביא ראיה מהפסוקים שכל מקום נקראת השמש היום אבל לעיל א"צ להוציא מלת היום מפשוטו כך נראה לפי נוסח הספרים. אבל מצאתי בספרים מדוייקים שלא כתיב בהן נוסח זה אלא כך הוא הנוסח שם עד שיפוח היום עד שתתפשט החמה ונסו הצללים הוא עת שרב וחום היום אני אצלך ואת עריבה עלי ומשיפוח היום אלך לי כלו' משתחטאו אז לפני כו' וגירסא נכונה היא מכמה טעמים דוק ותמצא:
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/4:4:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/4:4:1)
 
 
-
-### Verse 13
-
-###### Siftei Chakhamim on Song of Songs 4:13:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/4:13:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/4:13:1)
+**הסבל.** המשא כמ' נושא סבל (מ"א ה כט):
 
 
-**ושדה בית הבעל יפה הימנה וכו'.** ל' משנה הוא בריש חזקת הבתים ופירושו שדה שהוא בעומק ומלוחלחת א"צ להשקותה ופי' בגמרא ענין בעולה:
+
+### Verse 11
+
+###### Saadia Gaon on Nehemiah 4:11:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/4:11:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/4:11:1)
+
+
+**עומסים.** כמ' ויעמוס איש על חמורו (בראשית מד יג):
+
+
+
+### Verse 17
+
+###### Saadia Gaon on Nehemiah 4:17:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/4:17:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/4:17:1)
+
+
+**איש שלחו המים.** חליפות שמלותיו לא היה אדם נותנו לכובס אלא מכבסו בעצמו כדי שלא יבטל העם ממלאכתם ויפשט (במדבר כ כח) מתרג' ואשלח:
 
 
 
 ## Chapter 5
 
 
-### Verse 1
+### Verse 5
 
-###### Siftei Chakhamim on Song of Songs 5:1:1
+###### Saadia Gaon on Nehemiah 5:5:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/5:1:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/5:1:1)
-
-
-**והוא ל' משנה כמלא אורה וסלו וכו'.** ופירש שם הלוקט תאנים מן התאנה כגון קוצר בתבואה:
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:5:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:5:1)
 
 
-
-### Verse 2
-
-###### Siftei Chakhamim on Song of Songs 5:2:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/5:2:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/5:2:1)
+**והנה אנחנו כובשים את בנינו ואת בנותינו לעבדים.** שהיו ממשכנים אותם ביד הנושים וכן שדותיהם וכרמיהם:
 
 
-**זה הקב"ה כך נדרש בפסיקתא.** ואח"כ מפרש דברי הפסיקתא למה דורש לבי על הקב"ה ואמר כי הקב"ה נקרא צור לבבי ולענין מה הוא ער מפרש ער לשמרני כו':
+
+### Verse 7
+
+###### Saadia Gaon on Nehemiah 5:7:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:7:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:7:1)
 
 
-###### Siftei Chakhamim on Song of Songs 5:2:2
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/5:2:2](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/5:2:2)
+**משא.** הלואה כמו כי תשה ברעך משאת מאומה (דברים כד י):
 
 
-**על שאני מלא רצון ונחת רוח אברהם אביך שערבו וכו'.** פירוש שראשי רמוז לאברהם ראש המאמינים:
+
+### Verse 10
+
+###### Saadia Gaon on Nehemiah 5:10:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:10:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:10:1)
 
 
-###### Siftei Chakhamim on Song of Songs 5:2:3
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/5:2:3](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/5:2:3)
-
-
-**שערבו על מעשיו כטל והנני בא אליך טעון ברכות וכו'.** אע"פ שכבר פי' שאני מלא רצון ונחת רוח שהוא פירושו של טל לפי שעכ"פ נמלא טל קאי על ראשי שהוא רמוז לאברהם א"כ ע"כ פירושו שערבו עלי מעשיו כטל ולמנ"מ אמר להם שמעשי אברהם ערבו עליו כטל. אלא עכ"ל שמתוך כך ומכח מעשיו הוא מלא נחת ורצון:
-
-
-###### Siftei Chakhamim on Song of Songs 5:2:4
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/5:2:4](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/5:2:4)
-
-
-**ושילום שכר מעשים טובים אם תשובו אלי.** שהרי כל זה דברי תוכחה והזהרה ע"י נביאים הוא וא"כ ע"כ ע"י עבדיו הנביאים נאמר להם זה אם תשובו אלי לא שיהי' כן על כ"פ כמובן מן הכתוב:
+**נעזבה נא את המשא.** כדכת' שמוט בל בעל משה ידו וכת' לא יגוש את רעהו (דברים טו ב) ומתרג' לא יתבע מן חבריה:
 
 
 
 ### Verse 13
 
-###### Siftei Chakhamim on Song of Songs 5:13:1
+###### Saadia Gaon on Nehemiah 5:13:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/5:13:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/5:13:1)
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:13:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:13:1)
 
 
-**אשר שם באותם ערוגות גידולי מרקחים.** פי' אשר שם כו' שלא תבין לחייו כערוגת הבושם וכמגדלות מרקחים. לכ"פ לחייו כערוגת הבושם אשר שם כו' שלא דמו הלחיים רק לערוגת הבושם לא למגדלות מרקחים ומגדלות מרקחים קאי על ערוגת הבשם:
+**גם חצני הנערתי.** החוצן שלי פשטתי כמו שנ' פשוטה ועורה וחגורה על חלצים (ישעיה לט יא):
+
+
+###### Saadia Gaon on Nehemiah 5:13:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:13:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:13:2)
+
+
+**חצני.** כמ' והביאו בני בחוצן (ישעיה מט כב):
+
+
+###### Saadia Gaon on Nehemiah 5:13:3
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:13:3](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:13:3)
+
+
+**ונער נעור ורק.** כולם לשון אחד הוא:
+
+
+
+### Verse 14
+
+###### Saadia Gaon on Nehemiah 5:14:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:14:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:14:1)
+
+
+**פחם.** פחה שלהם כמו פחת ושלטון:
+
+
+###### Saadia Gaon on Nehemiah 5:14:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:14:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:14:2)
+
+
+**לחם הפחה.** לחם שמביאים דורון לשלטון:
+
+
+###### Saadia Gaon on Nehemiah 5:14:3
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:14:3](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:14:3)
+
+
+**לא אכלתי.** למען הקל העל מעליהם:
 
 
 
 ### Verse 16
 
-###### Siftei Chakhamim on Song of Songs 5:16:1
+###### Saadia Gaon on Nehemiah 5:16:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/5:16:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/5:16:1)
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:16:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:16:1)
 
 
-**בחור. נבחר כארזים וכו'.** לאפוקי מל' גם בחור גם בתולה דא"כ הוא איך יתדמה בבחרות לארזים. לכ"פ נבחר:
+**ושדה לא קנינו.** כי לא הספקנו לקנות שדות מפני הטירוד של מלאכה:
+
+
+
+### Verse 18
+
+###### Saadia Gaon on Nehemiah 5:18:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:18:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:18:1)
+
+
+**ברורות.** בריאות [ומובחרות] ומובררות:
+
+
+###### Saadia Gaon on Nehemiah 5:18:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:18:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:18:2)
+
+
+**וצפרים נעשו לי.** השור והצאן למאכל הבנאים והעופות בשבילי:
+
+
+###### Saadia Gaon on Nehemiah 5:18:3
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:18:3](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/5:18:3)
+
+
+נעשו כמו וימהר לעשות אותו (בראשית יח ז) וכמו וחמש צאן עשויות (ש"א כה יח) לשון תבשיל:
 
 
 
 ## Chapter 6
 
 
-### Verse 2
-
-###### Siftei Chakhamim on Song of Songs 6:2:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/6:2:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/6:2:1)
-
-
-**ועוד ירד לרעות צאנו בגנים וכו'.** ק"ל הרי כבר אמר לערוגת הבושם דהיינו בית המקדש וא"כ מה לרעות בגנים ולכן פירש ועוד ירד לרעות כו':
-
-
-
 ### Verse 6
 
-###### Siftei Chakhamim on Song of Songs 6:6:1
+###### Saadia Gaon on Nehemiah 6:6:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/6:6:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/6:6:1)
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/6:6:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/6:6:1)
 
 
-**הרחל הזו כולה קדושה צמרה לתכלת בשרה לקרבן וכו'.** בקילוס הראשון אמר כעדר הקצובות וכאן בקילוס זה שינה וכתב כעדר הרחלים ומה שבח הוא ברחלים סתם בשלמא כעדר הקצובות שבח הוא כדפי' לעיל. לכ"פ כרחל הזאת:
+**וגשמו אומר.** וגופו של מכתב אומ' כמו גשמיה יצטבע (דניאל ד ל) גופו יוטבל ויש אומ' וגשמו הוא גשם הערבי ושנה במלה כמלים רבים שבמקרא כי חבירו יורה עליו וישלח סנבלט וגם אלי:
+
+
+###### Saadia Gaon on Nehemiah 6:6:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/6:6:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/6:6:2)
+
+
+**ואתה הוה להם למלך.** ואתה רוצה להיות להם למלך ויש אומ' הוה לשון הסתה כמו הוות ותוך ומרמה ושקרים:
+
+
+
+### Verse 8
+
+###### Saadia Gaon on Nehemiah 6:8:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/6:8:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/6:8:1)
+
+
+**אתה בודאם.** כמ' בדא מלבו (מ"א יב לג):
+
+
+
+### Verse 14
+
+###### Saadia Gaon on Nehemiah 6:14:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/6:14:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/6:14:1)
+
+
+**ולנועדיה הנביאה.** אשה בעלת אוב היתה:
+
+
+
+### Verse 16
+
+###### Saadia Gaon on Nehemiah 6:16:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/6:16:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/6:16:1)
+
+
+**ויפלו מאד בעיניהם.** לשון פליאה:
 
 
 
 ## Chapter 7
 
 
-### Verse 2
-
-###### Siftei Chakhamim on Song of Songs 7:2:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/7:2:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/7:2:1)
-
-
-**שתדבקי בנו בשביל נוי וחשיבות שראינו בך בעודך ביפיך.** הקילוס הזה אינו כענין נוי אשה בקילוס העליון דודה מקלסה וזה רעיותי' מקלסות אותה על שם מעשיה לומר הגונה את להתחבר עמך כך הוא בספרים מדוייקים וכך ראוי להיות דקאי אמה שכתוב לעיל מניה הם אומרים לה חפצים אנו כו' ולפי זה מיושב קצת מה שפי' אח"כ והוא מונה קילוסה מלמטה למעלה מה יפו פעמיך כו' דהוא קילוסו של הקב"ה על יש אל וכאן פי' דהוא קילוס האומות לישראל. ואפשר לומר מה שפי' אחר כך הוא כמו פי' אחר דס"ל דהכל הוא קילוס של הקב"ה. אבל ביש ספרים דכתב זה אחר שררך אגן הסהר משמע דאין סובל שום פי' אחר רק הוא קילוס האומות שקשה דהרי קודם לזה פירש שהוא קילוס של הקב"ה ואפשר לתרץ בדוחק מה שרוח הקודש מספר קילוס שהאומות מקלסים קילוס שלהקב"ה קרי ליה:
-
-
-
 ### Verse 3
 
-###### Siftei Chakhamim on Song of Songs 7:3:1
+###### Saadia Gaon on Nehemiah 7:3:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/7:3:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/7:3:1)
-
-
-**שהכל צריכין לה.** מלשון הכל צריכין למרי דחטי:
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/7:3:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/7:3:1)
 
 
-
-### Verse 5
-
-###### Siftei Chakhamim on Song of Songs 7:5:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/7:5:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/7:5:1)
-
-
-**הכרת פניהם ענתה בם וכו'.** וק' מה הוכחה כפשוטו הכרת פנים בכלל. וי"ל מדכתיב הכרת פניהם ענתה בם משמע שצריך הכרה לבד מן הפנים ואיתא בסוף יבמות דזו הפחדת וכ"כ התוס' שם:
+**יגיפו הדלתות.** יסגרו הדלתות וגם יצמידו כמ' שנ' צמיד פתיל (במדבר יט טו) מתרג' מגופת שיע והוא הכסוי שסוכרין בו החביות כדתנן במגופת החבית והכנפים שמם אגפים לפי שסוככין ומכסין על גוף העוף ונעל בעדו (שופטים ג כג) מתרג' ואגף:
 
 
 
-### Verse 10
+### Verse 70
 
-###### Siftei Chakhamim on Song of Songs 7:10:1
+###### Saadia Gaon on Nehemiah 7:70:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/7:10:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/7:10:1)
-
-
-**זהירה אני להשיב להם שאעמוד באמונתי וכו'.** דק"ל מהו הולך לדודי כו' לכ"פ זהירה אני כו' שיהא חכי הולך לפני דודי:
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/7:70:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/7:70:1)
 
 
-###### Siftei Chakhamim on Song of Songs 7:10:2
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/7:10:2](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/7:10:2)
-
-
-**שהוא דובב שפתי ישנים אף אבותי בקבר ישמחו וכו'.** בירושלמי דשקלים ובמדרש חזית דובב שפתי ישנים כהדין דשתי חמר עתיק אף על גב דהוא שתי ליה טעמא וריחא בפומיה כלומר שהמתים דובבים בקבר מה שבניהם אומרים דבר טוב בעולם הזה.
-
-
-###### Siftei Chakhamim on Song of Songs 7:10:3
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/7:10:3](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/7:10:3)
-
-
-**וכך היא התשובה רבונו של עולם אל תדינני כיושבי כרכים וכו'.** כך היא הנוסחא בפרק עושין פסין אל תדינני כיושבי כרכים שיש בהן גזל ועריות אלא נצא השדה ואראך תלמידי חכמים שעוסקים בתורה מתוך הדוחק וזה שפירש רש"י כיושבי פרזות וממלת השדה דריש ליה שערי הפרזות על שדה הארץ תחשב ופירש"י בגמ' יושבי כרכים שויקי' וישוב גדול ורגל רוכלים וסוחרים מצויה בהם לפיכך גזל ועריות מצויה בהם. השדה בני באגי עובדי אדמה:
+**דרכמונים.** זהובים:
 
 
 
 ## Chapter 8
 
 
-### Verse 1
+### Verse 2
 
-###### Siftei Chakhamim on Song of Songs 8:1:1
+###### Saadia Gaon on Nehemiah 8:2:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/8:1:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/8:1:1)
-
-
-**שתבוא לנחמני כדרך שעשה יוסף לאחיו וכו'.** ק"ל למאי נ"מ אם לענין זה שאמר אמצאך אשקך ולא ימשוך לה מזה בזיון כמו שישק לאיש נכרי א"כ הוא הל"ל מי יתנך אחות לי שתנשק לאחיה ואין לה בזיון ומדאמרה כאח לי משמע שמבקשת ממנו ענין אחוה. לכ"פ שתבא לנחמני כו' ואח"כ ק"ל אם עיקר הבקשה היא שתבא לנחמני א"כ מהו אומרו אמצאך בחוץ אשקך. לכ"פ אמצא נביאיך כו' מדברים בשמך האלו מנשק אותך:
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:2:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:2:1)
 
 
-
-### Verse 7
-
-###### Siftei Chakhamim on Song of Songs 8:7:1
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/8:7:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/8:7:1)
+**וכן מבין.** תלמיד חכם:
 
 
-**כדי להמיר אהבתך.** דק"ל דכתיב אם יתן איש את כל הון ביתו ולא כתב תמורת מה יתן. לכ"פ כדי להמיר אהבתך כלומר אהבתך הנזכרת ולא צריך הכתוב לפרש:
+
+### Verse 3
+
+###### Saadia Gaon on Nehemiah 8:3:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:3:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:3:1)
 
 
-###### Siftei Chakhamim on Song of Songs 8:7:2
-
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/8:7:2](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/8:7:2)
+**מן האור.** מן אור הבקר:
 
 
-**כל אלה הקב"ה ובית דינו מעידים שכך וכו'.** כתב ובית דינו מדאמר אחות לנו לשון רבים:
+
+### Verse 4
+
+###### Saadia Gaon on Nehemiah 8:4:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:4:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:4:1)
+
+
+**מגדל עץ.** הוא בנין לפרש עליו התורה ברוב עם כדי שישמעו כולם כמ' שנ' ויעמוד המלך על העמוד (מ"ב כג ג) ומתרג' וקם מלכא על איצטוונא והוא איצטווא שאנו גורסין בתלמוד:
+
+
+
+### Verse 5
+
+###### Saadia Gaon on Nehemiah 8:5:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:5:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:5:1)
+
+
+**וכפתחו עמדו כל העם.** כפתחו לקרוא בתורה שתקו כל העם ואין עמידה אלא שתיקה שנ' עמדו ולא ענו עוד (איוב לב טז):
+
+
+
+### Verse 6
+
+###### Saadia Gaon on Nehemiah 8:6:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:6:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:6:1)
+
+
+**במועל ידיהם.** בנשיאות ידיהם למעלה כמ' שנ' בנשאי ידי אל דביר קדשך (תהלים כח ב):
 
 
 
 ### Verse 8
 
-###### Siftei Chakhamim on Song of Songs 8:8:1
+###### Saadia Gaon on Nehemiah 8:8:1
 
-[https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/8:8:1](https://torahapp.org/share/book/Siftei%20Chakhamim%20on%20Song%20of%20Songs/r/8:8:1)
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:8:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:8:1)
 
 
-**אלו קרעים שאין מתאחין.** בפרק אלו מגלחין: כמוצאת שלום ככלה הנמצאת שלימה. בפ' המדיר. ובפסחים פרק האשה:
+**ויקראו בספר בתורת האלהים.** זה מקרא לשון עברית:
+
+
+###### Saadia Gaon on Nehemiah 8:8:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:8:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:8:2)
+
+
+**מפורש.** זה תרגום שהיה מתרגם ומפרש להם:
+
+
+###### Saadia Gaon on Nehemiah 8:8:3
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:8:3](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:8:3)
+
+
+**ושום שכל.** אלו הפסוקים הם פסוקי נקוד וטעמים:
+
+
+###### Saadia Gaon on Nehemiah 8:8:4
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:8:4](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:8:4)
+
+
+**ויבינו במקרא.** אלו המסורת ללמדך שכולם נתנו לו למשה בסיני ושכחום מרוב עלבון הגלות וחזרו עזרא וסיעתו ויסדום:
+
+
+
+### Verse 9
+
+###### Saadia Gaon on Nehemiah 8:9:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:9:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:9:1)
+
+
+**ויאמר נחמיה הוא התרשתא.** שהתיר יין לשתיה לפני מלכים בשעת הסכנה:
+
+
+###### Saadia Gaon on Nehemiah 8:9:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:9:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:9:2)
+
+
+**המבינים את העם.** הפותרים ומבינים בינת הכתוב לעם:
+
+
+
+### Verse 10
+
+###### Saadia Gaon on Nehemiah 8:10:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:10:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:10:1)
+
+
+וזה היה באחד בתשרי בראש השנה ורצו העם לצום ועל כן אמ' להם לכו אכלו משמנים כדי שתהא השנה הזאת שמנה עליכם ואין משמנים אלא בשר שמן ושתו ממתקים יין עסיס ותירוש מתוק כדי שתהא השנה הזאת מתוקה עליכם:
+
+
+###### Saadia Gaon on Nehemiah 8:10:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:10:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:10:2)
+
+
+**ושלחו מנות לאין נכון לו.** לעניים שלא הכינו להם תבשיל וחכמ' אומ' בתלמוד לאין נכון לו למי שלא הניח עירובי תבשילין מבעוד יום יבוא ויסמוך על שלכם לפי שאסור להם לאפות ולבשל בלא עירוב כת' הכא לאין נכון לו וכת התם והיה ביום השישי והכינו (שמות טז ה):
+
+
+###### Saadia Gaon on Nehemiah 8:10:3
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:10:3](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:10:3)
+
+
+**כי קדוש היום לאדננו.** ככת' זכרון תרועה מקרא קדש (ויקרא כג כד) מן התורה ומדברי קבלה ומן התלמוד מצינו מפורש שאסור להתענות בראש השנה מן התורה מנין דכת' זכרון תרועה מקרא קדש ובשאר מועדות נאמר מקרא קדש הרי הוקשו כל המועדות זה לזה מדברי קבלה הוא דאמרן בספר עזרא כי קדוש היום לאדוננו מן התלמוד מנין דגרסי' בתלמוד ירושלמי בתעניות וכל סביבותיה מתענות ולא מתריעות שכן מצינו ביום הכפורים מתענין ולא מתריעין ר' עקיבה אומ' מתריעות ולא מתענות שכן מצינו בראש השנה מתריעין ולא מתענין:
+
+
+
+### Verse 11
+
+###### Saadia Gaon on Nehemiah 8:11:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:11:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:11:1)
+
+
+**הסו.** שתוקו ולא תבכו ביום טוב שאסור בהספד ובבכיה:
+
+
+
+### Verse 15
+
+###### Saadia Gaon on Nehemiah 8:15:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:15:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:15:1)
+
+
+**עלי זית.** כמשמעו:
+
+
+###### Saadia Gaon on Nehemiah 8:15:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:15:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:15:2)
+
+
+**ועלי עץ שמן.** בלסמון ויש אומ' קינסא המוציא מזיעתו קינסו הנקרא דידין:
+
+
+###### Saadia Gaon on Nehemiah 8:15:3
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:15:3](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:15:3)
+
+
+**ועלי הדס.** זה הדס שוטה לסוכה ומאי הדס שוטה דפריין טרפייהו ואריכן שוטייהו:
+
+
+###### Saadia Gaon on Nehemiah 8:15:4
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:15:4](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:15:4)
+
+
+**ועלי תמרים.** לולבים:
+
+
+###### Saadia Gaon on Nehemiah 8:15:5
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:15:5](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:15:5)
+
+
+**ועלי עץ עבות.** להושענא דהיינו אגודה שבלולב:
+
+
+
+### Verse 17
+
+###### Saadia Gaon on Nehemiah 8:17:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:17:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/8:17:1)
+
+
+**ויעשו כל הקהל השבים [מן השבי סכות] וישבו בסכות כי לא עשו מימי ישוע בן נון כן בני ישראל עד היום הזה.** ולמה נקרא שמו ישוע הלל בר שמואל בר נחמני אמ' פגם הכתו' כבוד צדיק בקבר משום כבוד צדיק בשעתו הקיש הכת' ביאתן בימי עזרא לביאתן בימי יהושע מה ביאתן בימי יהושע פטורין היו ונתחייבו אף ביאתן בימי עזרא פטורין היו ונתחייבו. ד"א וישבו בסכות כי לא עשו מימי ישוע בן נון. איפשר בא דוד ולא עשה סוכה בא שלמה ולא עשה סוכה אלא מקיש ביאתן בימי עזרא לביאתן בימי יהושע מה התם בחדוש כל המצות אף הכא בחדוש כל המצות:
+
+
+
+## Chapter 9
+
+
+### Verse 3
+
+###### Saadia Gaon on Nehemiah 9:3:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/9:3:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/9:3:1)
+
+
+**ויקראו בספר תורת יי' אלהיהם רביעית היום ורביעית היום מתודים.** הרי חצי היום במקרא ובתפלה חצי היום הנשאר רביעית להגדה ולהפטרה ורביעית לצרכי עניי העיר:
+
+
+
+### Verse 5
+
+###### Saadia Gaon on Nehemiah 9:5:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/9:5:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/9:5:1)
+
+
+**ומרומם על כל ברכה ותהלה.** שהיו עונין אמן על כל ברכה וברכה כמו שאמ' חכמים על כל ברכה וברכה תן לו תהלה:
+
+
+
+### Verse 18
+
+###### Saadia Gaon on Nehemiah 9:18:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/9:18:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/9:18:1)
+
+
+**נאצות.** הכעסות כמ' עד אנה ינאצוני (במדבר יד יא):
+
+
+
+### Verse 21
+
+###### Saadia Gaon on Nehemiah 9:21:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/9:21:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/9:21:1)
+
+
+**לא בצקו.** כמ' לא בצקה (דברים ח ד) מתרג' לא יחיפו לשון יחפות אמנם כל ההולך תמיד יחף:
+
+
+
+### Verse 29
+
+###### Saadia Gaon on Nehemiah 9:29:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/9:29:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/9:29:1)
+
+
+**כתף סוררת.** כפרה סוררה סרר ישראל שלא קבלו עול מצות לעבדך שכם אחד (צפניה ג ט) דמתרג' כתף חד:
+
+
+
+## Chapter 10
+
+
+### Verse 1
+
+###### Saadia Gaon on Nehemiah 10:1:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/10:1:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/10:1:1)
+
+
+**ובכל זאת אנחנו כורתים אמנה.** מכיון שקבלו עליהם דברים שהיו חייבים בהם העלה עליהם המקום כאלו קבלום מאליהם. [ד"א] ובכל זאת מכיון שקיבלום עליהם בסבר פנים יפות העלה עליהם המקום כאילו קיבלום מאליהם:
+
+
+###### Saadia Gaon on Nehemiah 10:1:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/10:1:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/10:1:2)
+
+
+**כורתים אמנה.** כורתים ברית אמת בלי לשקר בבריתך:
+
+
+
+### Verse 32
+
+###### Saadia Gaon on Nehemiah 10:32:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/10:32:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/10:32:1)
+
+
+**המקחות וכל שבר.** הסחורה וכל מיני תבואה:
+
+
+###### Saadia Gaon on Nehemiah 10:32:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/10:32:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/10:32:2)
+
+
+**ונטוש את השנה השביעית.** כדכת' והשביעית תשמטנה (שמות כג יא):
+
+
+###### Saadia Gaon on Nehemiah 10:32:3
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/10:32:3](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/10:32:3)
+
+
+**ומשא כל יד.** ככת' כל בעל משה ידו (דברים טו ב):
+
+
+
+### Verse 33
+
+###### Saadia Gaon on Nehemiah 10:33:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/10:33:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/10:33:1)
+
+
+**והעמדנו עלינו מצות לתת עלינו שלישית השקל בשנה.** מיכן אמרו חכמי' שקולה גמילות חסדים כנגד כל המצות:
+
+
+
+### Verse 35
+
+###### Saadia Gaon on Nehemiah 10:35:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/10:35:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/10:35:1)
+
+
+**והגורלות הפלנו על קרבן העצים לעתים מזומנים.** כמו ששנינו במשנה זמן עצי הכהנים והעם תשעה באחד בניסן בני ארח [בן] יהודה בעשרים בתמוז בני דוד בן יהודה בחמשה באב בני פרעוש בן יהודה בשבעה בו בני יונדב ולוים וכל מי שטעה ובני גונבו עלי בני קוצעי קציעות בעשרים בו בני פחת מואב בן יהודה בן רכב בעשרה בו בני סנאה בן בנימן בחמשה עשר בו בני זתוא בן יהודה ועמהם כהנים בעשרים באלול בני עדין בן יהודה באחד בטבת שבו בני פרעוש שניה:
+
+
+
+## Chapter 11
+
+
+### Verse 17
+
+###### Saadia Gaon on Nehemiah 11:17:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/11:17:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/11:17:1)
+
+
+**ראש התחלה.** שהוא התחיל תחלה במשמרות והודה לתפלה שהיה זקן מתענה ומתפלל על עיר הקדש שתגמר הבנין בימיו:
+
+
+
+### Verse 21
+
+###### Saadia Gaon on Nehemiah 11:21:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/11:21:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/11:21:1)
+
+
+**הנתינים.** הם הגבעונים ולמה נקראו נתינים על שם ויתנם יהושע ביום ההוא חוטבי עצים ושואבי מים (יהושע ט כז):
+
+
+###### Saadia Gaon on Nehemiah 11:21:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/11:21:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/11:21:2)
+
+
+**בני ציחה.** בני אדם שבועלין נדות בצמאה כמ' שנ' צחה צמא (ישעיה ה יג) שהיו שטופים בזמה:
+
+
+###### Saadia Gaon on Nehemiah 11:21:3
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/11:21:3](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/11:21:3)
+
+
+**בני חשופא.** בני זונה כדכת' וחשופי שת (ישעיה כ ד) שנולדו מגלוי עריות ויש אומ' בני חצופא לשו' חציפות זונת מצח:
+
+
+###### Saadia Gaon on Nehemiah 11:21:4
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/11:21:4](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/11:21:4)
+
+
+**בני טבעות.** שקלקלו אבותם גם ארוסותיהם קודם שיכניסו אותם לחופה והיו סומכין על קדושי טבעות ומקלקלין עם ארוסותיהן בלא כתובה:
+
+
+
+## Chapter 12
+
+
+### Verse 25
+
+###### Saadia Gaon on Nehemiah 12:25:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:25:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:25:1)
+
+
+**באסופי השערים.** באסקופי השערים כמ' בתתם ספם את ספי (יחזקאל מג ח) המה המשקופות והמפתנים:
+
+
+
+### Verse 31
+
+###### Saadia Gaon on Nehemiah 12:31:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:31:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:31:1)
+
+
+**שתי תודות.** שני כתי לוים בעלי תודות:
+
+
+###### Saadia Gaon on Nehemiah 12:31:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:31:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:31:2)
+
+
+**ותהלוכות לימין.** המה הגבורים המתהלכים אזורי חרבות לימין המשוררים מעל החומה מפחד האויב בארבעה באלול חנוכת חומת ירושלם שאין מוסיפין על העזרות ועל העיר אלא במלך ונשיא וכהן גדול וסנהדרין של שבעים ואחד ובשתי תודות ושיר והתודה השנית ההולכת למואל ובית דין מהלכין אחריהן:
+
+
+
+### Verse 42
+
+###### Saadia Gaon on Nehemiah 12:42:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:42:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:42:1)
+
+
+**ויזרחיה הפקיד.** כמו' ויפקד פקידים (בראשית מא לד) הם הממונים:
+
+
+
+### Verse 44
+
+###### Saadia Gaon on Nehemiah 12:44:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:44:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:44:1)
+
+
+**ויפקדו.** נתמנו:
+
+
+###### Saadia Gaon on Nehemiah 12:44:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:44:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:44:2)
+
+
+**הנשכות.** הלשכות נ' מתחלפת עם ל':
+
+
+###### Saadia Gaon on Nehemiah 12:44:3
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:44:3](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:44:3)
+
+
+**מנאות.** מנות ומתנות כמו למשה היה למנה (ויקרא ח כט):
+
+
+
+### Verse 47
+
+###### Saadia Gaon on Nehemiah 12:47:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:47:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:47:1)
+
+
+**מניות.** גם הוא לשון מתנות ומנות:
+
+
+###### Saadia Gaon on Nehemiah 12:47:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:47:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:47:2)
+
+
+**ומקדישים ללוים.** שנותנים מעשרות ללוים:
+
+
+###### Saadia Gaon on Nehemiah 12:47:3
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:47:3](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/12:47:3)
+
+
+**והלוים מקדישים לבני אהרון.** שנ' ונתתם ממנו לאהרן הכהן מעשר מן המעשר (במדבר יח כו):
+
+
+
+## Chapter 13
+
+
+### Verse 3
+
+###### Saadia Gaon on Nehemiah 13:3:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:3:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:3:1)
+
+
+**ויבדילו כל ערב מישראל.** כמ' וגם ערב רב עלה אתם (שמות יב לח) ומתרג' ואף נכראין סגיאין:
+
+
+
+### Verse 7
+
+###### Saadia Gaon on Nehemiah 13:7:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:7:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:7:1)
+
+
+**נשכה.** לשכה:
+
+
+
+### Verse 14
+
+###### Saadia Gaon on Nehemiah 13:14:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:14:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:14:1)
+
+
+**זכרה לי אלהי.** לטובה על זאת בעולם הזה:
+
+
+###### Saadia Gaon on Nehemiah 13:14:2
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:14:2](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:14:2)
+
+
+**ואל תמח חסדי.** לעולם הבא:
+
+
+
+### Verse 15
+
+###### Saadia Gaon on Nehemiah 13:15:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:15:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:15:1)
+
+
+**ביום מכרם ציד.** צדה ומזון:
+
+
+
+### Verse 16
+
+###### Saadia Gaon on Nehemiah 13:16:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:16:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:16:1)
+
+
+**מביאים דאג.** דג מלא א' על חלול השבת שהיו מביאים דאגה לעולם:
+
+
+
+### Verse 19
+
+###### Saadia Gaon on Nehemiah 13:19:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:19:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:19:1)
+
+
+**ויהי כאשר צללו שערי ירושלם לפני השבת.** קרוב אל עת ערב כשנטה הצל על השערים בערב שבת קודם שיכנס השבת כמו שנ' כי ינטו צללי ערב (ירמיה ו ד) אז הלכו כולם לדרכם לעת ערב וצוה עזרא לסגור הדלתות שלא יפתחו אחר השבת במוצאי שבת:
+
+
+
+### Verse 20
+
+###### Saadia Gaon on Nehemiah 13:20:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:20:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:20:1)
+
+
+**הרוכלים.** הסוחרים:
+
+
+
+### Verse 21
+
+###### Saadia Gaon on Nehemiah 13:21:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:21:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:21:1)
+
+
+**אם תשנו.** אם תעשו כן פעם שניה אשלח יד בכם ואכה אתכם:
+
+
+
+### Verse 22
+
+###### Saadia Gaon on Nehemiah 13:22:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:22:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:22:1)
+
+
+**ואומרה ללוים אשר יהיו מטהרים.** כמו שנ' וכה תעשה להם לטהרם הזה עליהם מי חטאת (במדבר ח ז):
+
+
+
+### Verse 29
+
+###### Saadia Gaon on Nehemiah 13:29:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:29:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:29:1)
+
+
+**גאלי הכהנה.** על אשר פסל הכהנים שנטמעו בנשים הנכריות כמו שאמ' חכמי' ארבע מאות עבדים היו לו לפשחור בן אמר הכהן ואמרי לה ארבעת אלפים עבדים היו לו לפשחור בן אמר הכהן וכולם נטמעו בכהנה גדולה ואז בא נחמיה ופסלם מן הכהנה שנ' ויגואלו מן הכהנה וכת' ויאמר התרשתא להם אשר [לא] יאכלו מקדש הקדשים עד עמוד כהן לאורים ותומים עד שיבא אליהו וטהרתים מכל נכר מבנות העמים והנשים הנכריות:
+
+
+
+### Verse 31
+
+###### Saadia Gaon on Nehemiah 13:31:1
+
+[https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:31:1](https://torahapp.org/share/book/Saadia%20Gaon%20on%20Nehemiah/r/13:31:1)
+
+
+**ולבכורים.** שבטל פרוזדאות שהושיבו על הדרכים שלא לעלות עצים למערכה ושלא לעלות בכורים לירושלם:
 
 
 
@@ -24385,7 +25075,7 @@ Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sef
 [https://torahapp.org/share/book/Gur%20Aryeh%20on%20Bereishit/r/3:4:1](https://torahapp.org/share/book/Gur%20Aryeh%20on%20Bereishit/r/3:4:1)
 
 
-**דחפה עד שנגעה.**דאם לא כן מנא ליה לומר "לא מות תמותון", דמאי ראיה יש שלא תמות:
+**דחפה עד שנגעה.** דאם לא כן מנא ליה לומר "לא מות תמותון", דמאי ראיה יש שלא תמות:
 
 
 ###### Gur Aryeh on Bereishit 3:4:2
@@ -24539,7 +25229,7 @@ Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sef
 אך בפרק ג' דסנהדרין (כט.) משמע כפשוטו דהוי מצי הנחש לטעון 'דברי הרב ודברי התלמיד דברי מי שומעין', ואפילו הכי לא טען לו הקב"ה, וצריך לומר כיון דהסית את האדם על כל פנים חל עליו עונש מסית, ולא מהני ליה לפטור אותו אלא אם כן טען בעצמו, וכיון דלא טען לא טענינן ליה, והנה יש לו דין מסית עד שיטען בעצמו:
 
 
-**The serpent deceived (*****hishi*****) me.** See Rashi. *Hishi* cannot be understood here in its usual meaning of “incited” because that would not have been an excuse for sinning.
+**The serpent deceived (*hishi*) me.** See Rashi. *Hishi* cannot be understood here in its usual meaning of “incited” because that would not have been an excuse for sinning.
 
 
 ###### Gur Aryeh on Bereishit 3:14:2
@@ -33403,7 +34093,7 @@ And the words of Rashi are surprising, because our sages in Bereshit Rabbah (Ber
 [https://torahapp.org/share/book/Gur%20Aryeh%20on%20Bereishit/r/33:20:1](https://torahapp.org/share/book/Gur%20Aryeh%20on%20Bereishit/r/33:20:1)
 
 
-**קרא שם המזבח על שם הנס.**פירוש כי על ידי עבודתו עשה הקב"ה יתברך עמו ניסים, וקרא שם המזבח שעליו יעבוד להקב"ה "אל אלקי ישראל", שהקב"ה הוא אלוה שלו שהצילו מפני שהוא עובד לו. וכמו שלאה קראה שם בניה ראובן "כי ראה ה' בעניי" (לעיל כט, לב), [שמעון] "שמע ה' בעניי" (ר' שם שם לג) מפני ששמע ה' וראה ה' ונתן לה בן – קרא גם כן יעקב שם המזבח "אל אלקי ישראל" על שם הנס:
+**קרא שם המזבח על שם הנס.** פירוש כי על ידי עבודתו עשה הקב"ה יתברך עמו ניסים, וקרא שם המזבח שעליו יעבוד להקב"ה "אל אלקי ישראל", שהקב"ה הוא אלוה שלו שהצילו מפני שהוא עובד לו. וכמו שלאה קראה שם בניה ראובן "כי ראה ה' בעניי" (לעיל כט, לב), [שמעון] "שמע ה' בעניי" (ר' שם שם לג) מפני ששמע ה' וראה ה' ונתן לה בן – קרא גם כן יעקב שם המזבח "אל אלקי ישראל" על שם הנס:
 
 
 ###### Gur Aryeh on Bereishit 33:20:2
@@ -36788,7 +37478,7 @@ And the words of Rashi are surprising, because our sages in Bereshit Rabbah (Ber
 [https://torahapp.org/share/book/Gur%20Aryeh%20on%20Bereishit/r/47:31:1](https://torahapp.org/share/book/Gur%20Aryeh%20on%20Bereishit/r/47:31:1)
 
 
-**תעלא בעדניה סגיד ליה.** פירוש בעת שהשעה עומדת לו – סגיד ליה, כמו 'אין לך אדם שאין לו שעה' (אבות פ"ד, מ"ג), לפיכך קאמר '**תעלא בעדניה סגיד ליה'**,דהא אביו היה, ונחשב הבן אצלו 'תעלא', אפילו הכי היה משתחוה לו. ומה שלא השתחוה לו מיד בבא יוסף אליו, דשם ודאי אין סברא שישתחוה האב לבנו, ואדרבא היה זה גנאי ליוסף שיהיה אביו משתחוה לו. גם היה נראה שהיה יעקב מחניף ליוסף שיעשה בקשתו, אבל עכשיו דהבטיח אותו על הקבורה היה משתחוה לו. ואם תאמר מנא ליה דמשום 'תעלא בעידנא', שמא משום דהבטיח אותו על הקבורה ולפיכך השתחווה לו, דאין זה קשיא, דאפילו הכי לא היה להשתחוות לבנו:
+**תעלא בעדניה סגיד ליה.** פירוש בעת שהשעה עומדת לו – סגיד ליה, כמו 'אין לך אדם שאין לו שעה' (אבות פ"ד, מ"ג), לפיכך קאמר '**תעלא בעדניה סגיד ליה'** ,דהא אביו היה, ונחשב הבן אצלו 'תעלא', אפילו הכי היה משתחוה לו. ומה שלא השתחוה לו מיד בבא יוסף אליו, דשם ודאי אין סברא שישתחוה האב לבנו, ואדרבא היה זה גנאי ליוסף שיהיה אביו משתחוה לו. גם היה נראה שהיה יעקב מחניף ליוסף שיעשה בקשתו, אבל עכשיו דהבטיח אותו על הקבורה היה משתחוה לו. ואם תאמר מנא ליה דמשום 'תעלא בעידנא', שמא משום דהבטיח אותו על הקבורה ולפיכך השתחווה לו, דאין זה קשיא, דאפילו הכי לא היה להשתחוות לבנו:
 
 
 ###### Gur Aryeh on Bereishit 47:31:2

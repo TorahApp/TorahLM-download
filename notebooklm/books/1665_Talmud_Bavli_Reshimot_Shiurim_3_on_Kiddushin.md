@@ -5817,7 +5817,7 @@ footnotes:
 [https://torahapp.org/share/book/Reshimot%20Shiurim%20on%20Kiddushin/r/6b:49](https://torahapp.org/share/book/Reshimot%20Shiurim%20on%20Kiddushin/r/6b:49)
 
 
-**בענין חלות קנין במחילת מלוה והנאת מחילת מלוהql**
+**בענין חלות קנין במחילת מלוה והנאת מחילת מלוה(ql)**
 
 
 ###### Reshimot Shiurim on Kiddushin 6b:50

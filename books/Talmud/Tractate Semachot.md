@@ -605,7 +605,7 @@ footnotes:
 מת פחות מחמשים מת בהכרת לחמשים ושתים שנה זו היא מיתת של שמואל הרמתי מת לששים שנה זו היא מיתה האמורה בתורה שנאמר (איוב ה׳:כ״ו) תבא בכלח אלי קבר מת לשבעים שנה זו היא מיתה של שיבה שנא׳ (תהילים צ׳:י׳) ימי שנותינו בהם שבעים שנה מת לשמונים שנה זו היא מיתה של גבורה שנא׳ (שם) ואם בגבורות שמונים שנה וכן ברזילי הגלעדי אמר לדוד (שמואל ב י״ט:ל״ו) בן שמנים שנה אנכי היום האדע בין טב לרע (יתר מכאן חיים של צער):
 
 
-**²⁴ If one dies under fifty, that is death by *kareth;*²⁵ at fifty-two, that is the death of Samuel of Ramah; at sixty, that is the death referred to in the Torah, as it is stated, *Thou shalt come to thy grave in ripe age;*²⁶ at seventy, that is the death of the hoary head, as it is stated, *The days of our years are threescore years and ten;*²⁷ at eighty, that is the death of a vigorous old man,²⁸ as it is stated, *Or even by strength fourscore years*.²⁹ More than this is a life of trouble, for so³⁰ *Barzilai the Gileadite said to David, I am this day fourscore years old; can I discern between good and bad?*³¹
+²⁴ If one dies under fifty, that is death by *kareth;*²⁵ at fifty-two, that is the death of Samuel of Ramah; at sixty, that is the death referred to in the Torah, as it is stated, *Thou shalt come to thy grave in ripe age;*²⁶ at seventy, that is the death of the hoary head, as it is stated, *The days of our years are threescore years and ten;*²⁷ at eighty, that is the death of a vigorous old man,²⁸ as it is stated, *Or even by strength fourscore years*.²⁹ More than this is a life of trouble, for so³⁰ *Barzilai the Gileadite said to David, I am this day fourscore years old; can I discern between good and bad?*³¹
 
 footnotes:
 ²⁴ Cf. M.Ḳ. 28a (Sonc. ed., p. 182). In j.Bik. II, 1, 64C there are variants in the enumeration.

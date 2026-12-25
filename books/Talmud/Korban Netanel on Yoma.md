@@ -51,7 +51,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/1:4](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/1:4)
 
 
-**ה"ג**ביום הכפורים מחצות ׃
+**ה"ג** ביום הכפורים מחצות ׃
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 1:5
@@ -75,7 +75,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:2)
 
 
-**ה"ג**ואח"כ שחט את התמיד ומירק אחר שחיטה על ידו וקבל:
+**ה"ג** ואח"כ שחט את התמיד ומירק אחר שחיטה על ידו וקבל:
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 2:3
@@ -83,7 +83,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:3](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:3)
 
 
-**ה"ג**כפר נא לחטאים ולעונות:
+**ה"ג** כפר נא לחטאים ולעונות:
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 2:4
@@ -91,7 +91,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:4](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:4)
 
 
-**ה"ג**למי שהוא ממרס בו ׃
+**ה"ג** למי שהוא ממרס בו ׃
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 2:5
@@ -115,7 +115,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:7](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:7)
 
 
-**ה"ג**ועוד דחנניא סבר כר"י ׃
+**ה"ג** ועוד דחנניא סבר כר"י ׃
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 2:8
@@ -163,7 +163,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:13](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:13)
 
 
-**ה"ג**עמד בין הבדים ובבית שני כבין שני בדין:
+**ה"ג** עמד בין הבדים ובבית שני כבין שני בדין:
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 2:14
@@ -211,7 +211,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/3:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/3:1)
 
 
-**ה"ג**אם מצאו חי סומך שתי ידיו עליו ומתודה:
+**ה"ג** אם מצאו חי סומך שתי ידיו עליו ומתודה:
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 3:2
@@ -235,7 +235,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:2)
 
 
-**ה"ג**מחיה חיים עשינו שליחותך:
+**ה"ג** מחיה חיים עשינו שליחותך:
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 4:3
@@ -259,7 +259,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:5](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:5)
 
 
-**ה"ג**מודים אנחנו לך וחותם הטוב שמך ולך נאה להודות:
+**ה"ג** מודים אנחנו לך וחותם הטוב שמך ולך נאה להודות:
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 4:6
@@ -267,7 +267,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:6](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:6)
 
 
-**ה"ג**מוחל עונות עמו ישראל ברחמים ועל המקדש ׃
+**ה"ג** מוחל עונות עמו ישראל ברחמים ועל המקדש ׃
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 4:7
@@ -275,7 +275,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:7](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:7)
 
 
-**ה"ג**ועל שאר התפלה רנה ובקשה:
+**ה"ג** ועל שאר התפלה רנה ובקשה:
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 4:8
@@ -283,7 +283,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:8](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:8)
 
 
-**ה"ג**ופושט וטובל ולובש בגדי זהב ומקדש ידיו ורגליו לאילו:
+**ה"ג** ופושט וטובל ולובש בגדי זהב ומקדש ידיו ורגליו לאילו:
 
 
 
@@ -297,7 +297,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:1:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:1:1)
 
 
-**ה"ג**תלמוד לומר וכל מלאכה לא תעשו [וכ"ה בפסקי הרא"ש]:
+**ה"ג** תלמוד לומר וכל מלאכה לא תעשו [וכ"ה בפסקי הרא"ש]:
 
 
 ###### Korban Netanel on Yoma 8:1:2
@@ -305,7 +305,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:1:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:1:2)
 
 
-**ה"ג**אף עינוי נפש:
+**ה"ג** אף עינוי נפש:
 
 
 ###### Korban Netanel on Yoma 8:1:3
@@ -380,7 +380,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:3:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:3:1)
 
 
-**ה"ג**משום שיבתא פירש רש"י רוח רעה ששורה ׃
+**ה"ג** משום שיבתא פירש רש"י רוח רעה ששורה ׃
 
 
 ###### Korban Netanel on Yoma 8:3:2
@@ -415,7 +415,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:4:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:4:1)
 
 
-**ה"ג**גדול ממנו בחכמה:
+**ה"ג** גדול ממנו בחכמה:
 
 
 ###### Korban Netanel on Yoma 8:4:2
@@ -466,7 +466,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:5:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:5:2)
 
 
-**ה"ג**או פני תלמיד חכם שגדול ממנו קאמר:
+**ה"ג** או פני תלמיד חכם שגדול ממנו קאמר:
 
 
 ###### Korban Netanel on Yoma 8:5:3
@@ -528,7 +528,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:7:5](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:7:5)
 
 
-**ה"ג**רבה בר רב הונא הוה כרך:
+**ה"ג** רבה בר רב הונא הוה כרך:
 
 
 ###### Korban Netanel on Yoma 8:7:6
@@ -582,7 +582,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:9:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:9:1)
 
 
-**ה"ג**אמר רב כדי שלא:
+**ה"ג** אמר רב כדי שלא:
 
 
 ###### Korban Netanel on Yoma 8:9:2
@@ -735,7 +735,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:13:5](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:13:5)
 
 
-**ה"ג**מאכילין אותו בתחילתו דבר הצריך לו וכדי הצריך לו:
+**ה"ג** מאכילין אותו בתחילתו דבר הצריך לו וכדי הצריך לו:
 
 
 ###### Korban Netanel on Yoma 8:13:6
@@ -882,7 +882,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:14:7](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:14:7)
 
 
-**ה"ג**אתי דמא מבי דרי:
+**ה"ג** אתי דמא מבי דרי:
 
 
 ###### Korban Netanel on Yoma 8:14:8
@@ -890,7 +890,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:14:8](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:14:8)
 
 
-**ה"ג**אפילו ספק שבת אחרת:
+**ה"ג** אפילו ספק שבת אחרת:
 
 
 ###### Korban Netanel on Yoma 8:14:9
@@ -898,7 +898,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:14:9](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:14:9)
 
 
-**ה"ג**כך כתבו בספרי הלכות גדולות ובתוספתא ׃
+**ה"ג** כך כתבו בספרי הלכות גדולות ובתוספתא ׃
 
 
 ###### Korban Netanel on Yoma 8:14:10
@@ -917,7 +917,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:15:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:15:1)
 
 
-**ה"ג**כיצד ראה תינוק נפל לים פורש מצודה ומעלהו והזריז הרי זה משובח וא"צ ליטול רשות מב"ד ואע"ג ׃
+**ה"ג** כיצד ראה תינוק נפל לים פורש מצודה ומעלהו והזריז הרי זה משובח וא"צ ליטול רשות מב"ד ואע"ג ׃
 
 
 ###### Korban Netanel on Yoma 8:15:2
@@ -925,7 +925,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:15:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:15:2)
 
 
-**ה"ג**ראה שננעלה דלת בפני תינוק שוברה ומוציאו:
+**ה"ג** ראה שננעלה דלת בפני תינוק שוברה ומוציאו:
 
 
 ###### Korban Netanel on Yoma 8:15:3
@@ -933,7 +933,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:15:3](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:15:3)
 
 
-**ה"ג**ואף על גב דקא מתבר לה שיפי:
+**ה"ג** ואף על גב דקא מתבר לה שיפי:
 
 
 ###### Korban Netanel on Yoma 8:15:4
@@ -987,7 +987,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:17:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:17:2)
 
 
-**ה"ג**אשרי פלוני שלומד תורה אשרי אביו ואשרי רבו שלמדוהו ׃
+**ה"ג** אשרי פלוני שלומד תורה אשרי אביו ואשרי רבו שלמדוהו ׃
 
 
 ###### Korban Netanel on Yoma 8:17:3
@@ -1011,7 +1011,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:17:5](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:17:5)
 
 
-**ה"ג**עבירות שבין אדם למקום יו"כ מכפר עבירות שבין אדם לחבירו אין יום הכפורים מכפר עד ׃
+**ה"ג** עבירות שבין אדם למקום יו"כ מכפר עבירות שבין אדם לחבירו אין יום הכפורים מכפר עד ׃
 
 
 
@@ -1038,7 +1038,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:18:3](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:18:3)
 
 
-**ה"ג**ואינה מחזירה לבעלים:
+**ה"ג** ואינה מחזירה לבעלים:
 
 
 
@@ -1057,7 +1057,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:19:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:19:2)
 
 
-**ה"ג**בספר אורייתא דמשה:
+**ה"ג** בספר אורייתא דמשה:
 
 
 ###### Korban Netanel on Yoma 8:19:3
@@ -1116,7 +1116,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:20:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:20:2)
 
 
-**ה"ג**לא קשיא יאות:
+**ה"ג** לא קשיא יאות:
 
 
 ###### Korban Netanel on Yoma 8:20:3
@@ -1124,7 +1124,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:20:3](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:20:3)
 
 
-**ה"ג**אמר לחברייא מריי מן כולהון שמעית:
+**ה"ג** אמר לחברייא מריי מן כולהון שמעית:
 
 
 ###### Korban Netanel on Yoma 8:20:4
@@ -1140,7 +1140,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:20:5](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:20:5)
 
 
-**ה"ג**הוה צייר גולתי' דרב:
+**ה"ג** הוה צייר גולתי' דרב:
 
 
 
@@ -1189,7 +1189,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:23:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:23:2)
 
 
-**ה"ג**מאי מלאכי השרת מתווך שלום:
+**ה"ג** מאי מלאכי השרת מתווך שלום:
 
 
 
@@ -1260,7 +1260,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:28:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:28:1)
 
 
-**ה"ג**די נדרנא ודי אשתבענא:
+**ה"ג** די נדרנא ודי אשתבענא:
 
 
 ###### Korban Netanel on Yoma 8:28:2

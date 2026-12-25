@@ -6218,7 +6218,7 @@ The *kohein* shall atone for him with the guilt-offering-ram before Adonoy for t
 [https://torahapp.org/share/book/Onkelos%20Leviticus/r/19:23](https://torahapp.org/share/book/Onkelos%20Leviticus/r/19:23)
 
 
-וַאֲרֵי תֵעֲלוּן לְאַרְעָא וְתִצְּבוּן כָּל אִלַּן דְּמֵיכַל **וּתְרַחֲקוּן** רָחָקָא יָת אִבֵּיהּ תְּלַת שְׁנִין יְהֵי לְכוֹן **מְרָחָק** **לַאֲבָדָא** לָא יִתְאֲכֵל:
+וַאֲרֵי תֵעֲלוּן לְאַרְעָא וְתִצְּבוּן כָּל אִלַּן דְּמֵיכַל **וּתְרַחֲקוּן** רָחָקָא יָת אִבֵּיהּ תְּלַת שְׁנִין יְהֵי לְכוֹן **מְרָחָק לַאֲבָדָא** לָא יִתְאֲכֵל:
 
 
 When you will enter the land and you will plant any food-bearing tree, you shall regard its fruit as closed off [**separated**]. [For] three years it shall be closed off [**separated**] to you [**to be destroyed**], it shall not be eaten.

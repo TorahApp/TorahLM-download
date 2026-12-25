@@ -6844,7 +6844,7 @@ If, however, I had a son, my son would be in charge of my affairs. דמשק OF D
 **ויאמר לה מלאך וגו'.** עַל כָּל אֲמִירָה הָיָה שָׁלוּחַ לָהּ מַלְאָךְ אַחֵר, לְכָךְ נֶאֱמַר מַלְאָךְ בְּכָל אֲמִירָה וַאֲמִירָה:
 
 
-'ויאמר לה מלאך ה' וגו AND THE ANGEL OF THE LORD SAID UNTO HER etc. (see also Genesis 16:10 Genesis 16:11). For each statement (in these three verses) a different angel was sent to her, and this explains why in reference to each statement the phrase is used, “and an angel said to her” (Genesis Rabbah 45:7).
+'ויאמר לה מלאך ה' וגו AND THE ANGEL OF THE LORD SAID UNTO HER etc. (see also Genesis 16:10 & Genesis 16:11). For each statement (in these three verses) a different angel was sent to her, and this explains why in reference to each statement the phrase is used, “and an angel said to her” (Genesis Rabbah 45:7).
 
 
 

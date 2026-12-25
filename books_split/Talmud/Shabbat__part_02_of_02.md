@@ -564,7 +564,7 @@ Rav Ashi **said to them: Are you speaking of artifice? This is artifice** employ
 **מַתְנִי׳** נוֹתְנִין מַיִם עַל גַּבֵּי הַשְּׁמָרִים בִּשְׁבִיל שֶׁיִּצּוֹלּוּ. וּמְסַנְּנִין אֶת הַיַּיִן בְּסוּדָרִין וּבִכְפִיפָה מִצְרִית.
 
 
-**MISHNA:** **One may pour water over sediment** that is in a strainer on Shabbat **so that it will become clear** and clean. **And** similarly, **one may filter wine through cloths and through an Egyptian basket** made from palm leaves. Since these liquids are drinkable even without filtering, doing so does not violate the prohibition of selecting.
+**MISHNA: One may pour water over sediment** that is in a strainer on Shabbat **so that it will become clear** and clean. **And** similarly, **one may filter wine through cloths and through an Egyptian basket** made from palm leaves. Since these liquids are drinkable even without filtering, doing so does not violate the prohibition of selecting.
 
 
 ###### Shabbat 139b:11
@@ -586,7 +586,7 @@ Rav Ashi **said to them: Are you speaking of artifice? This is artifice** employ
 **גְּמָ׳** אָמַר זְעֵירִי: נוֹתֵן אָדָם יַיִן צָלוּל וּמַיִם צְלוּלִין לְתוֹךְ הַמְשַׁמֶּרֶת בְּשַׁבָּת וְאֵינוֹ חוֹשֵׁשׁ, אֲבָל עֲכוּרִין — לָא.
 
 
-**GEMARA:** **Ze’iri said: A person may place clear wine and clear water into a strainer on Shabbat, and he need not be concerned** over the prohibition of selecting, as the wine is drinkable even without this filtering. **However,** doing so with **murky** liquids, **no,** one may not strain them.
+**GEMARA: Ze’iri said: A person may place clear wine and clear water into a strainer on Shabbat, and he need not be concerned** over the prohibition of selecting, as the wine is drinkable even without this filtering. **However,** doing so with **murky** liquids, **no,** one may not strain them.
 
 
 ###### Shabbat 139b:13
@@ -787,7 +787,7 @@ We also learned in the mishna: **One may prepare *anumlin* on Shabbat. The Sages
 **מַתְנִי׳** אֵין שׁוֹרִין אֶת הַחִילְתִּית בְּפוֹשְׁרִין, אֲבָל נוֹתֵן לְתוֹךְ הַחוֹמֶץ. וְאֵין שׁוֹלִין אֶת הַכַּרְשִׁינִין וְלֹא שָׁפִין אוֹתָן, אֲבָל נוֹתֵן לְתוֹךְ הַכְּבָרָה אוֹ לְתוֹךְ הַכַּלְכָּלָה.
 
 
-**MISHNA:** **One may not soak asafoetida in lukewarm water** to prepare a medicinal drink from it; **however, one may place** it **into vinegar** like a standard spice. **And one may not soak vetches** in water in order to separate them from their chaff, **nor rub them** by hand so as to remove their chaff. **However, one may place** them **into a sieve or into a basket,** and if the chaff gets removed, so be it.
+**MISHNA: One may not soak asafoetida in lukewarm water** to prepare a medicinal drink from it; **however, one may place** it **into vinegar** like a standard spice. **And one may not soak vetches** in water in order to separate them from their chaff, **nor rub them** by hand so as to remove their chaff. **However, one may place** them **into a sieve or into a basket,** and if the chaff gets removed, so be it.
 
 
 ###### Shabbat 140a:12
@@ -809,7 +809,7 @@ We also learned in the mishna: **One may prepare *anumlin* on Shabbat. The Sages
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: שָׁרָה, מַאי? תַּרְגְּמָא רַב אַדָּא נַרְשָׁאָה קַמֵּיהּ דְּרַב יוֹסֵף: שָׁרָה — חַיָּיב חַטָּאת.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: **If one** unwittingly **soaked** asafoetida on Shabbat, **what** is the *halakha*? **Rav Adda from** the city of **Naresh interpreted it before Rav Yosef: If one soaked** it, **he is liable** to bring **a sin-offering.**
+**GEMARA: A dilemma was raised before** the Sages: **If one** unwittingly **soaked** asafoetida on Shabbat, **what** is the *halakha*? **Rav Adda from** the city of **Naresh interpreted it before Rav Yosef: If one soaked** it, **he is liable** to bring **a sin-offering.**
 
 
 ###### Shabbat 140a:14
@@ -1153,7 +1153,7 @@ We learned in the mishna: **One may not soak vetches** in water in order to sepa
 **מַתְנִי׳** גּוֹרְפִין מִלִּפְנֵי הַפַּטָּם וּמְסַלְּקִין לִצְדָדִין מִפְּנֵי הָרְעִי, דִּבְרֵי רַבִּי דּוֹסָא, וַחֲכָמִים אוֹסְרִין. נוֹטְלִין מִלִּפְנֵי בְּהֵמָה זוֹ וְנוֹתְנִין לִפְנֵי בְּהֵמָה זוֹ בְּשַׁבָּת.
 
 
-**MISHNA:** **One may sweep** hay **from before an animal that is being fattened, and one may move** hay **to the sides for an animal that grazes** on its own in the field (Rabbeinu Ḥananel); this is **the statement of Rabbi Dosa. And the Rabbis prohibit** doing so. **One may take** hay **from before this animal and place it before that animal on Shabbat.**
+**MISHNA: One may sweep** hay **from before an animal that is being fattened, and one may move** hay **to the sides for an animal that grazes** on its own in the field (Rabbeinu Ḥananel); this is **the statement of Rabbi Dosa. And the Rabbis prohibit** doing so. **One may take** hay **from before this animal and place it before that animal on Shabbat.**
 
 
 ###### Shabbat 140b:21
@@ -1164,7 +1164,7 @@ We learned in the mishna: **One may not soak vetches** in water in order to sepa
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: רַבָּנַן אַרֵישָׁא פְּלִיגִי, אוֹ אַסֵּיפָא פְּלִיגִי, אוֹ אַתַּרְוַיְיהוּ פְּלִיגִי?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: Do **the Rabbis,** who are stringent, **disagree with the first clause** of Rabbi Dosa’s statement, **or** do **they disagree with the latter** clause of the mishna, **or** do **they disagree with both** clauses?
+**GEMARA: A dilemma was raised before** the Sages: Do **the Rabbis,** who are stringent, **disagree with the first clause** of Rabbi Dosa’s statement, **or** do **they disagree with the latter** clause of the mishna, **or** do **they disagree with both** clauses?
 
 
 ###### Shabbat 140b:22
@@ -1640,7 +1640,7 @@ The Gemara answers: **That** *baraita* **is** the opinion of **Rabbi Yehuda in t
 מַתְנִי׳ **נוֹטֵל אָדָם אֶת בְּנוֹ** וְהָאֶבֶן בְּיָדוֹ. וְכַלְכַּלָּה וְהָאֶבֶן בְּתוֹכָהּ. וּמְטַלְטְלִין תְּרוּמָה טְמֵאָה עִם הַטְּהוֹרָה, וְעִם הַחוּלִּין.
 
 
-**MISHNA:** **A person may take his son** in his hands on Shabbat, **and** even though there **is a stone,** which is a set-aside item, **in** the child’s **hand,** it is not prohibited to pick up the child. **And** it is permissible to take **a basket with a stone inside it** on Shabbat. **And one may move ritually impure *teruma*,** which may not be eaten and is set-aside, **with ritually pure** *teruma,* **as well as with non-sacred** produce.
+**MISHNA: A person may take his son** in his hands on Shabbat, **and** even though there **is a stone,** which is a set-aside item, **in** the child’s **hand,** it is not prohibited to pick up the child. **And** it is permissible to take **a basket with a stone inside it** on Shabbat. **And one may move ritually impure *teruma*,** which may not be eaten and is set-aside, **with ritually pure** *teruma,* **as well as with non-sacred** produce.
 
 
 ###### Shabbat 141b:20
@@ -1662,7 +1662,7 @@ The Gemara answers: **That** *baraita* **is** the opinion of **Rabbi Yehuda in t
 **גְּמָ׳** אָמַר רָבָא: הוֹצִיא תִּינוֹק חַי וְכִיס תָּלוּי בְּצַוָּארוֹ — חַיָּיב מִשּׁוּם כִּיס. תִּינוֹק מֵת וְכִיס תָּלוּי לוֹ בְּצַוָּארוֹ — פָּטוּר.
 
 
-**GEMARA:** **Rava said:** If one **carried out a living baby** to the public domain on Shabbat, **and** the baby had **a purse** that **was hanging** around **his neck, he is liable for** carrying out **the purse.** However, one who carried out **a dead baby, with a purse hanging** around **his neck, is exempt.**
+**GEMARA: Rava said:** If one **carried out a living baby** to the public domain on Shabbat, **and** the baby had **a purse** that **was hanging** around **his neck, he is liable for** carrying out **the purse.** However, one who carried out **a dead baby, with a purse hanging** around **his neck, is exempt.**
 
 
 ###### Shabbat 141b:22
@@ -2020,7 +2020,7 @@ With regard to **coins that are on a cushion, he shakes the cushion and** the co
 **גְּמָ׳** אָמַר רַב הוּנָא אָמַר רַב: לֹא שָׁנוּ אֶלָּא בְּשׁוֹכֵחַ, אֲבָל בְּמַנִּיחַ — נַעֲשָׂה בָּסִיס לְדָבָר הָאָסוּר.
 
 
-**GEMARA:** **Rav Huna said** that **Rav said: They only taught** this *halakha* with regard to a stone in a case **where one forgets** the stone on the barrel. **However, if he places** the stone on the barrel, the barrel **becomes a base for a prohibited object,** which itself may not be moved throughout Shabbat.
+**GEMARA: Rav Huna said** that **Rav said: They only taught** this *halakha* with regard to a stone in a case **where one forgets** the stone on the barrel. **However, if he places** the stone on the barrel, the barrel **becomes a base for a prohibited object,** which itself may not be moved throughout Shabbat.
 
 
 ###### Shabbat 142b:6
@@ -2224,7 +2224,7 @@ The Gemara adds: **So too, it is reasonable** to say **that Rava holds in accord
 **מַתְנִי׳** בֵּית שַׁמַּאי אוֹמְרִים: מַעֲבִירִין מֵעַל הַשֻּׁלְחָן עֲצָמוֹת וּקְלִיפִּין. וּבֵית הִלֵּל אוֹמְרִים: מְסַלֵּק אֶת הַטַּבְלָא כּוּלָּהּ וּמְנַעֲרָהּ.
 
 
-**MISHNA:** **Beit Shammai say: One** may **clear bones and shells** left from the Shabbat meal **from the table** with his hand. **And Beit Hillel say: One** may **remove the entire board [*tavla*]** that is the table surface **and shake** the bones and shells off of **it,** but he may not lift them with his hand because they are set-aside and may not be moved.
+**MISHNA: Beit Shammai say: One** may **clear bones and shells** left from the Shabbat meal **from the table** with his hand. **And Beit Hillel say: One** may **remove the entire board [*tavla*]** that is the table surface **and shake** the bones and shells off of **it,** but he may not lift them with his hand because they are set-aside and may not be moved.
 
 
 ###### Shabbat 143a:4
@@ -2257,7 +2257,7 @@ With regard to **a sponge, if it has leather** as **a handle, one may wipe** the
 **גְּמָ׳** אָמַר רַב נַחְמָן: אָנוּ אֵין לָנוּ אֶלָּא: בֵּית שַׁמַּאי כְּרַבִּי יְהוּדָה, וּבֵית הִלֵּל כְּרַבִּי שִׁמְעוֹן.
 
 
-**GEMARA:** **Rav Naḥman said:** Reverse the two opinions, as **we have only Beit Shammai in accordance with** the opinion of **Rabbi Yehuda,** who prohibits moving set-aside items, **and Beit Hillel in accordance with** the opinion of **Rabbi Shimon,** who permits doing so.
+**GEMARA: Rav Naḥman said:** Reverse the two opinions, as **we have only Beit Shammai in accordance with** the opinion of **Rabbi Yehuda,** who prohibits moving set-aside items, **and Beit Hillel in accordance with** the opinion of **Rabbi Shimon,** who permits doing so.
 
 
 ###### Shabbat 143a:7
@@ -2378,7 +2378,7 @@ The Gemara relates that **Shmuel** would **carry them along with bread.** The le
 **גְּמָ׳** תָּנָא: לֹא יִסְפּוֹג בְּיַיִן וְלֹא יְטַפֵּחַ בְּשֶׁמֶן, שֶׁלֹּא יַעֲשֶׂה כְּדֶרֶךְ שֶׁהוּא עוֹשֶׂה בַּחוֹל. תָּנוּ רַבָּנַן: נִתְפַּזְּרוּ לוֹ פֵּירוֹת בֶּחָצֵר — מְלַקֵּט עַל יָד עַל יָד, וְאוֹכֵל, אֲבָל לֹא לְתוֹךְ הַסַּל וְלֹא לְתוֹךְ הַקּוּפָּה, שֶׁלֹּא יַעֲשֶׂה כְּדֶרֶךְ שֶׁהוּא עוֹשֶׂה בַּחוֹל.
 
 
-**GEMARA:** **It was taught** in the *Tosefta*: **One may not soak up wine and** one **may not collect oil** in his hand, so **that one will not conduct** himself on Shabbat **in the manner that he conducts** himself **during the week. The Sages taught** in a *baraita*: If **one’s fruit was scattered in a courtyard** on Shabbat, **one may collect them from hand to hand,** a little at a time, **and eat** them immediately. **However,** one may **not** collect them **into a basket or into a box,** so **that one will not conduct** himself on Shabbat **in the manner that he conducts** himself **during the week.**
+**GEMARA: It was taught** in the *Tosefta*: **One may not soak up wine and** one **may not collect oil** in his hand, so **that one will not conduct** himself on Shabbat **in the manner that he conducts** himself **during the week. The Sages taught** in a *baraita*: If **one’s fruit was scattered in a courtyard** on Shabbat, **one may collect them from hand to hand,** a little at a time, **and eat** them immediately. **However,** one may **not** collect them **into a basket or into a box,** so **that one will not conduct** himself on Shabbat **in the manner that he conducts** himself **during the week.**
 
 
 ###### Shabbat 143b:3
@@ -2896,7 +2896,7 @@ We learned in the mishna that according to Rabbi Eliezer, honey that flows on it
 **מַתְנִי׳** כׇּל שֶׁבָּא בְּחַמִּין מֵעֶרֶב שַׁבָּת — שׁוֹרִין אוֹתוֹ בְּחַמִּין בְּשַׁבָּת. וְכׇל שֶׁלֹּא בָּא בְּחַמִּין מֵעֶרֶב שַׁבָּת — מְדִיחִין אוֹתוֹ בְּחַמִּין בַּשַּׁבָּת, חוּץ מִן הַמָּלִיחַ הַיָּשָׁן וְדָגִים מְלוּחִין קְטַנִּים וְקוֹלְיָיס הָאִיסְפְּנִין, שֶׁהַדָּחָתָן זוֹ הִיא גְּמַר מְלַאכְתָּן.
 
 
-**MISHNA:** **Any** salted food item **that was** already **placed in hot water,** i.e., cooked, **before Shabbat, one may soak it in hot water** even **on Shabbat. And anything that was not placed in hot water before Shabbat, one may rinse it in hot water on Shabbat** but may not soak it, **with the exception of old salted** fish **and small salted fish and** the ***kolyas ha’ispanin*** fish, **for which rinsing** with hot water **itself is completion of the prohibited labor** of cooking.
+**MISHNA: Any** salted food item **that was** already **placed in hot water,** i.e., cooked, **before Shabbat, one may soak it in hot water** even **on Shabbat. And anything that was not placed in hot water before Shabbat, one may rinse it in hot water on Shabbat** but may not soak it, **with the exception of old salted** fish **and small salted fish and** the ***kolyas ha’ispanin*** fish, **for which rinsing** with hot water **itself is completion of the prohibited labor** of cooking.
 
 
 ###### Shabbat 145b:7
@@ -3042,7 +3042,7 @@ The Gemara points out that this opinion **disagrees with Rabbi Abba bar Kahana, 
 **מַתְנִי׳** שׁוֹבֵר אָדָם אֶת הֶחָבִית לֶאֱכוֹל הֵימֶנָּה גְּרוֹגְרוֹת וּבִלְבַד שֶׁלֹּא יִתְכַּוֵּין לַעֲשׂוֹת כְּלִי. וְאֵין נוֹקְבִין מְגוּפָה שֶׁל חָבִית, דִּבְרֵי רַבִּי יְהוּדָה. וַחֲכָמִים מַתִּירִין, וְלֹא יִקְּבֶנָּה מִצִּדָּהּ. וְאִם הָיְתָה נְקוּבָה, לֹא יִתֵּן עָלֶיהָ שַׁעֲוָה, מִפְּנֵי שֶׁהוּא מְמָרֵחַ. אָמַר רַבִּי יְהוּדָה: מַעֲשֶׂה בָּא לִפְנֵי רַבָּן יוֹחָנָן בֶּן זַכַּאי בַּעֲרָב, וְאָמַר: חוֹשְׁשַׁנִי לוֹ מֵחַטָּאת.
 
 
-**MISHNA:** **A person may break a barrel** on Shabbat in order **to eat dried figs from it, provided he does not intend to make a vessel. And one may not perforate the plug of a barrel** to extract wine from it; rather, one must remove the plug entirely to avoid creating a new opening for the barrel. This is **the statement of Rabbi Yehuda. And the Rabbis permit** puncturing the plug, but they too restrict this leniency and say that **one may not perforate** the plug of the barrel **on its side. And if it was** already **perforated, one may not apply wax to it** to seal the hole, **because** in doing so **he spreads** the wax evenly on the barrel and thereby violates the prohibited labor of smoothing. **Rabbi Yehuda said: An incident** of that kind **came before Rabban Yoḥanan ben Zakkai in** the city of **Arav, and he said: I am concerned for him,** because he may be liable **to** bring **a sin-offering** as a result of this.
+**MISHNA: A person may break a barrel** on Shabbat in order **to eat dried figs from it, provided he does not intend to make a vessel. And one may not perforate the plug of a barrel** to extract wine from it; rather, one must remove the plug entirely to avoid creating a new opening for the barrel. This is **the statement of Rabbi Yehuda. And the Rabbis permit** puncturing the plug, but they too restrict this leniency and say that **one may not perforate** the plug of the barrel **on its side. And if it was** already **perforated, one may not apply wax to it** to seal the hole, **because** in doing so **he spreads** the wax evenly on the barrel and thereby violates the prohibited labor of smoothing. **Rabbi Yehuda said: An incident** of that kind **came before Rabban Yoḥanan ben Zakkai in** the city of **Arav, and he said: I am concerned for him,** because he may be liable **to** bring **a sin-offering** as a result of this.
 
 
 ###### Shabbat 146a:4
@@ -3053,7 +3053,7 @@ The Gemara points out that this opinion **disagrees with Rabbi Abba bar Kahana, 
 **גְּמָ׳** אָמַר רַבִּי אוֹשַׁעְיָא: לֹא שָׁנוּ אֶלָּא דְּרוּסוֹת, אֲבָל מְפוֹרָדוֹת — לֹא. וּמְפוֹרָדוֹת לֹא?
 
 
-**GEMARA:** **Rabbi Oshaya said: They only taught** that it is permitted to break open a barrel when the figs were **pressed** together. This is because in that case it is permissible to use a utensil to separate the figs, that utensil may also be utilized to break open the barrel. **However,** if the figs were already **separated,** it is **not** permitted to handle a utensil for the sole purpose of breaking the barrel. The Gemara asks: **And** is it **not** permitted to break the barrel for **separated** figs?
+**GEMARA: Rabbi Oshaya said: They only taught** that it is permitted to break open a barrel when the figs were **pressed** together. This is because in that case it is permissible to use a utensil to separate the figs, that utensil may also be utilized to break open the barrel. **However,** if the figs were already **separated,** it is **not** permitted to handle a utensil for the sole purpose of breaking the barrel. The Gemara asks: **And** is it **not** permitted to break the barrel for **separated** figs?
 
 
 ###### Shabbat 146a:5
@@ -3265,7 +3265,7 @@ The Gemara points out that **this** opinion attributed **to Rav was not stated e
 **מַתְנִי׳** נוֹתְנִין תַּבְשִׁיל לְתוֹךְ הַבּוֹר בִּשְׁבִיל שֶׁיְּהֵא שָׁמוּר, וְאֶת הַמַּיִם הַיָּפִים בָּרָעִים, בִּשְׁבִיל שֶׁיִּצָּנוּ. וְאֶת הַצּוֹנֵן בַּחַמָּה בִּשְׁבִיל שֶׁיֵּחַמּוּ. מִי שֶׁנָּשְׁרוּ כֵּלָיו בַּדֶּרֶךְ בַּמַּיִם — מְהַלֵּךְ בָּהֶן וְאֵינוֹ חוֹשֵׁשׁ. הִגִּיעַ לֶחָצֵר הַחִיצוֹנָה — שׁוֹטְחָן בַּחַמָּה, אֲבָל לֹא כְּנֶגֶד הָעָם.
 
 
-**MISHNA:** **One may place a** cooked **dish into an** empty **pit** on Shabbat **so that it will be protected** from the heat, **and** similarly, one may place **good** potable **water** into a vessel and place the vessel **into bad,** non-potable water **so that** the potable water **will cool off. And** one may also place **cold water** out **in the sun so that** it **will be heated.** They also taught: **Someone whose garments fell into water** while walking **on the road may** replace them and continue to **walk** wearing **them and need not be concerned** about violating the prohibitions against wringing or laundering. When he **reaches the outer courtyard** of a place where he can leave his clothes, **he spreads them in the sun** to dry, **but not opposite the masses,** as they will suspect him of laundering on Shabbat.
+**MISHNA: One may place a** cooked **dish into an** empty **pit** on Shabbat **so that it will be protected** from the heat, **and** similarly, one may place **good** potable **water** into a vessel and place the vessel **into bad,** non-potable water **so that** the potable water **will cool off. And** one may also place **cold water** out **in the sun so that** it **will be heated.** They also taught: **Someone whose garments fell into water** while walking **on the road may** replace them and continue to **walk** wearing **them and need not be concerned** about violating the prohibitions against wringing or laundering. When he **reaches the outer courtyard** of a place where he can leave his clothes, **he spreads them in the sun** to dry, **but not opposite the masses,** as they will suspect him of laundering on Shabbat.
 
 
 ###### Shabbat 146b:12
@@ -3433,7 +3433,7 @@ The Gemara relates that **Rabbi Yirmeya was sitting before Rabbi Zeira** and sho
 **מַתְנִי׳** הָרוֹחֵץ בְּמֵי מְעָרָה וּבְמֵי טְבֶרְיָא וְנִסְתַּפֵּג אֲפִילּוּ בְּעֶשֶׂר אֲלוֹנְטִיאוֹת — לֹא יְבִיאֵם בְּיָדוֹ. אֲבָל עֲשָׂרָה בְּנֵי אָדָם מִסְתַּפְּגִין בַּאֲלוּנְטִית אַחַת, פְּנֵיהֶם יְדֵיהֶם וְרַגְלֵיהֶם, וּמְבִיאִין אוֹתָן בְּיָדָן.
 
 
-**MISHNA:** **One who bathes** on Shabbat **in** a ritual bath formed by **cave water or in the water of Tiberias and dried himself even with ten towels may not carry them in his hand,** lest he forget that it is Shabbat and wring the water from them. **However, ten people may** use **one towel** to **dry their faces, hands, and feet, and may carry them in their hands.** Even though in this case the towel would be quite wet, it is permitted to handle the towel because there are several people present, and they will remind each other that it is prohibited to wring a towel on Shabbat.
+**MISHNA: One who bathes** on Shabbat **in** a ritual bath formed by **cave water or in the water of Tiberias and dried himself even with ten towels may not carry them in his hand,** lest he forget that it is Shabbat and wring the water from them. **However, ten people may** use **one towel** to **dry their faces, hands, and feet, and may carry them in their hands.** Even though in this case the towel would be quite wet, it is permitted to handle the towel because there are several people present, and they will remind each other that it is prohibited to wring a towel on Shabbat.
 
 
 ###### Shabbat 147a:12
@@ -3700,7 +3700,7 @@ Rav Yosef **said to him: What is your dilemma? We learned** in our mishna that *
 מַתְנִי׳ **שׁוֹאֵל** אָדָם מֵחֲבֵירוֹ כַּדֵּי יַיִן וְכַדֵּי שֶׁמֶן, וּבִלְבַד שֶׁלֹּא יֹאמַר לוֹ ״הַלְוֵינִי״. וְכֵן הָאִשָּׁה מֵחֲבֶירְתָּהּ כִּכָּרוֹת. וְאִם אֵינוֹ מַאֲמִינוֹ — מַנִּיחַ טַלִּיתוֹ אֶצְלוֹ, וְעוֹשֶׂה עִמּוֹ חֶשְׁבּוֹן לְאַחַר שַׁבָּת. וְכֵן עֶרֶב פֶּסַח בִּירוּשָׁלַיִם שֶׁחָל לִהְיוֹת בְּשַׁבָּת, מַנִּיחַ טַלִּיתוֹ אֶצְלוֹ, וְנוֹטֵל אֶת פִּסְחוֹ, וְעוֹשֶׂה עִמּוֹ חֶשְׁבּוֹן לְאַחַר יוֹם טוֹב.
 
 
-**MISHNA:** **One may borrow jugs of wine and jugs of oil from another** on Shabbat, **as long as one does not say** the following **to him: Loan me. And similarly, a woman** may borrow **from another loaves** of bread on Shabbat. **And if** the lender **does not trust him** that he will return them, the borrower **may leave his cloak with him** as collateral **and make** the proper **calculation with him after Shabbat. And similarly,** on **the eve of Passover in Jerusalem, when** it **occurs on Shabbat, one** who is procuring a Paschal lamb **may leave his cloak with him,** i.e., the person from whom he is purchasing it, **and take** the lamb to bring as **his Paschal lamb, and** then **make** the proper **calculation with him after the Festival.**
+**MISHNA: One may borrow jugs of wine and jugs of oil from another** on Shabbat, **as long as one does not say** the following **to him: Loan me. And similarly, a woman** may borrow **from another loaves** of bread on Shabbat. **And if** the lender **does not trust him** that he will return them, the borrower **may leave his cloak with him** as collateral **and make** the proper **calculation with him after Shabbat. And similarly,** on **the eve of Passover in Jerusalem, when** it **occurs on Shabbat, one** who is procuring a Paschal lamb **may leave his cloak with him,** i.e., the person from whom he is purchasing it, **and take** the lamb to bring as **his Paschal lamb, and** then **make** the proper **calculation with him after the Festival.**
 
 
 ###### Shabbat 148a:6
@@ -3945,7 +3945,7 @@ The Gemara questions the very basis of this discussion: **Did Rabbi Yoḥanan** 
 **מַתְנִי׳** מוֹנֶה אָדָם אֶת אוֹרְחָיו וְאֶת פַּרְפְּרוֹתָיו מִפִּיו, אֲבָל לֹא מִן הַכְּתָב. מֵפִיס אָדָם עִם בָּנָיו וְעִם בְּנֵי בֵיתוֹ עַל הַשּׁוּלְחָן, וּבִלְבַד שֶׁלֹּא יִתְכַּוֵּין לַעֲשׂוֹת מָנָה גְּדוֹלָה כְּנֶגֶד מָנָה קְטַנָּה. וּמְטִילִין חֲלָשִׁין עַל הַקֳּדָשִׁים בְּיוֹם טוֹב, אֲבָל לֹא עַל הַמָּנוֹת.
 
 
-**MISHNA:** **One may count his guests** who are coming to his meal **and his appetizers,** as long as he does so **from memory; but** one may **not** read them **from a written** list, the reason for which will be explained in the Gemara. **A person may draw lots with his children and family members at the table** on Shabbat, in order to determine who will receive which portion, **as long as he does not intend to set a large portion against a small portion** in such a lottery. Rather, the portions must be of equal size. **And one may cast lots** among the priests **for sanctified foods on a Festival, but not for the** specific **portions.**
+**MISHNA: One may count his guests** who are coming to his meal **and his appetizers,** as long as he does so **from memory; but** one may **not** read them **from a written** list, the reason for which will be explained in the Gemara. **A person may draw lots with his children and family members at the table** on Shabbat, in order to determine who will receive which portion, **as long as he does not intend to set a large portion against a small portion** in such a lottery. Rather, the portions must be of equal size. **And one may cast lots** among the priests **for sanctified foods on a Festival, but not for the** specific **portions.**
 
 
 
@@ -4306,7 +4306,7 @@ The Gemara cites another verse pertaining to Nebuchadnezzar: **“And surpassing
 **מַתְנִי׳** לֹא יִשְׂכּוֹר אָדָם פּוֹעֲלִים בְּשַׁבָּת. וְלֹא יֹאמַר אָדָם לַחֲבֵירוֹ לִשְׂכּוֹר לוֹ פּוֹעֲלִים. אֵין מַחְשִׁיכִין עַל הַתְּחוּם לִשְׂכּוֹר לוֹ פּוֹעֲלִים וּלְהָבִיא פֵּירוֹת, אֲבָל מַחְשִׁיךְ הוּא לִשְׁמוֹר, וּמֵבִיא פֵּירוֹת בְּיָדוֹ. כְּלָל אָמַר אַבָּא שָׁאוּל: כׇּל שֶׁאֲנִי זַכַּאי בַּאֲמִירָתוֹ — רַשַּׁאי אֲנִי לְהַחְשִׁיךְ עָלָיו.
 
 
-**MISHNA:** **A person may not hire workers on Shabbat** to work for him after Shabbat because even speaking about weekday matters is prohibited on Shabbat. Similarly, **a person may not tell another** on Shabbat **to hire workers for him. One may not** even **wait for nightfall at** the edge of **the Shabbat boundary** in order to leave the boundary immediately after Shabbat **to hire workers for himself or to bring produce** from his field. **But he may wait for nightfall** at the edge of the Shabbat boundary in order **to guard** his produce that is outside the Shabbat boundary, **and** he may then **bring produce** back **in his hand,** since he did not initially intend to wait at the edge of the boundary for this purpose. **Abba Shaul stated a** general **principle:** With regard to **anything that I am permitted to discuss** on Shabbat, **I am permitted to wait for nightfall** at the edge of the Shabbat boundary **for its sake.**
+**MISHNA: A person may not hire workers on Shabbat** to work for him after Shabbat because even speaking about weekday matters is prohibited on Shabbat. Similarly, **a person may not tell another** on Shabbat **to hire workers for him. One may not** even **wait for nightfall at** the edge of **the Shabbat boundary** in order to leave the boundary immediately after Shabbat **to hire workers for himself or to bring produce** from his field. **But he may wait for nightfall** at the edge of the Shabbat boundary in order **to guard** his produce that is outside the Shabbat boundary, **and** he may then **bring produce** back **in his hand,** since he did not initially intend to wait at the edge of the boundary for this purpose. **Abba Shaul stated a** general **principle:** With regard to **anything that I am permitted to discuss** on Shabbat, **I am permitted to wait for nightfall** at the edge of the Shabbat boundary **for its sake.**
 
 
 ###### Shabbat 150a:4
@@ -4620,7 +4620,7 @@ The Sages also said: **And** all agree that **one may wait for nightfall to atte
 **מַתְנִי׳** מַחְשִׁיכִין עַל הַתְּחוּם לְפַקֵּחַ עַל עִסְקֵי כַּלָּה, וְעַל עִסְקֵי הַמֵּת לְהָבִיא לוֹ אָרוֹן וְתַכְרִיכִים. גּוֹי שֶׁהֵבִיא חֲלִילִין בְּשַׁבָּת — לֹא יִסְפּוֹד בָּהֶן יִשְׂרָאֵל, אֶלָּא אִם כֵּן בָּאוּ מִמָּקוֹם קָרוֹב. עָשׂוּ לוֹ אָרוֹן וְחָפְרוּ לוֹ קֶבֶר — יִקָּבֵר בּוֹ יִשְׂרָאֵל. וְאִם בִּשְׁבִיל יִשְׂרָאֵל — לֹא יִקָּבֵר בּוֹ עוֹלָמִית.
 
 
-**MISHNA:** **One may wait for nightfall at the Shabbat boundary to attend to the needs of a bride and the needs of a corpse,** such as **to bring him a coffin and shrouds.** If **a gentile brought flutes on Shabbat** in order to play music during the eulogy and funeral procession, **a Jew may not eulogize with them** as accompaniment, **unless they were brought from a nearby location** within the Shabbat boundary and transporting them did not include any violation of *halakha*. If gentiles **made someone a coffin and dug him a grave** on Shabbat, and they then changed their minds and decided to give it to someone else, **a Jew may be buried in it. However, if it was** initially intended **for a Jew,** a Jew **may never be buried in it.**
+**MISHNA: One may wait for nightfall at the Shabbat boundary to attend to the needs of a bride and the needs of a corpse,** such as **to bring him a coffin and shrouds.** If **a gentile brought flutes on Shabbat** in order to play music during the eulogy and funeral procession, **a Jew may not eulogize with them** as accompaniment, **unless they were brought from a nearby location** within the Shabbat boundary and transporting them did not include any violation of *halakha*. If gentiles **made someone a coffin and dug him a grave** on Shabbat, and they then changed their minds and decided to give it to someone else, **a Jew may be buried in it. However, if it was** initially intended **for a Jew,** a Jew **may never be buried in it.**
 
 
 ###### Shabbat 151a:6
@@ -4686,7 +4686,7 @@ The mishna taught that if gentiles **made someone a coffin and dug him a grave**
 **מַתְנִי׳** עוֹשִׂין כׇּל צׇרְכֵי הַמֵּת: סָכִין וּמְדִיחִין אוֹתוֹ, וּבִלְבַד שֶׁלֹּא יָזִיז בּוֹ אֵבֶר. שׁוֹמְטִין אֶת הַכַּר מִתַּחְתָּיו, וּמְטִילִין אוֹתוֹ עַל הַחוֹל בִּשְׁבִיל
 
 
-**MISHNA:** **One may perform all of the needs of the dead** on Shabbat. **One may smear oil** on the body **and rinse it** with water, **and** all of this is permitted **provided that one does not move any of its limbs,** which would constitute a violation of the laws of set-aside objects. When necessary, **one may** also **remove a pillow from beneath it and** thereby **place it on** cold **sand in order**
+**MISHNA: One may perform all of the needs of the dead** on Shabbat. **One may smear oil** on the body **and rinse it** with water, **and** all of this is permitted **provided that one does not move any of its limbs,** which would constitute a violation of the laws of set-aside objects. When necessary, **one may** also **remove a pillow from beneath it and** thereby **place it on** cold **sand in order**
 
 
 
@@ -4755,7 +4755,7 @@ We learned in the mishna that one may attend to all the needs of the dead on Sha
 **מַתְנִי׳** אֵין מְעַצְּמִין אֶת הַמֵּת בַּשַּׁבָּת, וְלֹא בַּחוֹל עִם יְצִיאַת נֶפֶשׁ. וְהַמְעַצֵּים עִם יְצִיאַת הַנֶּפֶשׁ — הֲרֵי זֶה שׁוֹפֵךְ דָּמִים.
 
 
-**MISHNA:** **One may not shut** the eyes **of the dead on Shabbat** because the body is set-aside. **And one may not** shut the eyes even **on a weekday while the soul departs.** One must wait until the person has died. **And one who shuts** the eyes **while the soul departs is a murderer** because he has hastened the person’s death.
+**MISHNA: One may not shut** the eyes **of the dead on Shabbat** because the body is set-aside. **And one may not** shut the eyes even **on a weekday while the soul departs.** One must wait until the person has died. **And one who shuts** the eyes **while the soul departs is a murderer** because he has hastened the person’s death.
 
 
 ###### Shabbat 151b:7
@@ -4766,7 +4766,7 @@ We learned in the mishna that one may attend to all the needs of the dead on Sha
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַמְעַצְּמוֹ עִם יְצִיאַת הַנֶּפֶשׁ — הֲרֵי זֶה שׁוֹפֵךְ דָּמִים. מָשָׁל לְנֵר שֶׁכָּבָה וְהוֹלֶכֶת, אָדָם מַנִּיחַ אֶצְבָּעוֹ עָלֶיהָ — מִיָּד כָּבְתָה. תַּנְיָא, רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: הָרוֹצֶה שֶׁיִּתְעַצְּמוּ עֵינָיו שֶׁל מֵת — נוֹפֵחַ לוֹ יַיִן בְּחוֹטְמוֹ, וְנוֹתֵן שֶׁמֶן בֵּין רִיסֵי עֵינָיו, וְאוֹחֵז בִּשְׁנֵי גּוּדְלֵי רַגְלָיו, וְהֵן מִתְעַצְּמִין מֵאֲלֵיהֶן.
 
 
-**GEMARA:** **The Sages taught: One who shuts** a person’s eyes **while the soul departs is a murderer.** This is **analogous to a lamp that is gradually becoming extinguished** but could continue to burn a little longer. If **a person places his finger on it, it is immediately extinguished. It was taught** in a *baraita* that **Rabban Shimon ben Gamliel says: One who wants the eyes of a corpse to close should blow wine up its nose, and place oil between its eyelids, and grab hold of its two big toes, and** its eyes **will shut by themselves.**
+**GEMARA: The Sages taught: One who shuts** a person’s eyes **while the soul departs is a murderer.** This is **analogous to a lamp that is gradually becoming extinguished** but could continue to burn a little longer. If **a person places his finger on it, it is immediately extinguished. It was taught** in a *baraita* that **Rabban Shimon ben Gamliel says: One who wants the eyes of a corpse to close should blow wine up its nose, and place oil between its eyelids, and grab hold of its two big toes, and** its eyes **will shut by themselves.**
 
 
 ###### Shabbat 151b:8
@@ -5322,7 +5322,7 @@ Similarly, **Rabban Yoḥanan ben Zakkai said** the following story as **a parab
 מַתְנִי׳ **מִי שֶׁהֶחֱשִׁיךְ** בַּדֶּרֶךְ — נוֹתֵן כִּיסוֹ לְגוֹי, וְאִם אֵין עִמּוֹ גּוֹי — מַנִּיחוֹ עַל הַחֲמוֹר. הִגִּיעַ לֶחָצֵר הַחִיצוֹנָה — נוֹטֵל אֶת הַכֵּלִים הַנִּיטָּלִין בַּשַּׁבָּת. וְשֶׁאֵינָן נִיטָּלִין בַּשַּׁבָּת — מַתִּיר הַחֲבָלִים, וְהַשַּׂקִּין נוֹפְלִין (מֵאֲילֵיהֶם).
 
 
-**MISHNA:** **One** who was traveling on Shabbat eve and **night fell,** and Shabbat began while he was still **en route, gives his** money **pouch to a gentile** traveling with him. **And if there is no gentile with him he places it on the donkey.** Once **he reached the outer courtyard** of the city, where belongings can be securely placed, **he takes the vessels that may be moved on Shabbat** off the donkey. With regard to the vessels **that may not be moved on Shabbat, he unties the ropes** that attach his bags to the donkey, **and the bags** of vessels **fall on their own.**
+**MISHNA: One** who was traveling on Shabbat eve and **night fell,** and Shabbat began while he was still **en route, gives his** money **pouch to a gentile** traveling with him. **And if there is no gentile with him he places it on the donkey.** Once **he reached the outer courtyard** of the city, where belongings can be securely placed, **he takes the vessels that may be moved on Shabbat** off the donkey. With regard to the vessels **that may not be moved on Shabbat, he unties the ropes** that attach his bags to the donkey, **and the bags** of vessels **fall on their own.**
 
 
 ###### Shabbat 153a:12
@@ -5884,7 +5884,7 @@ The Gemara examines this statement: **The reason** for this distinction between 
 **מַתְנִי׳** מַתִּירִין פְּקִיעֵי עָמִיר לִפְנֵי בְּהֵמָה, וּמְפַסְפְּסִין אֶת הַכִּיפִין, אֲבָל לֹא אֶת הַזִּירִין. אֵין מְרַסְּקִין לֹא אֶת הַשַּׁחַת וְלֹא אֶת הֶחָרוּבִין לִפְנֵי בְּהֵמָה, בֵּין דַּקָּה וּבֵין גַּסָּה. רַבִּי יְהוּדָה מַתִּיר בֶּחָרוּבִין לַדַּקָּה.
 
 
-**MISHNA:** **One may untie *peki’in* of grain before an animal** on Shabbat, **and one may spread the *kifin* but not the *zirin*.** These terms will be explained in the Gemara. **One may not crush hay or carobs before an animal** on Shabbat in order to facilitate its eating. He may do so **neither** for a **small** animal **[*daka*] nor** for a **large** one. **Rabbi Yehuda permits** to do so **with carobs for a small** animal, because it can swallow the hard carobs only with difficulty.
+**MISHNA: One may untie *peki’in* of grain before an animal** on Shabbat, **and one may spread the *kifin* but not the *zirin*.** These terms will be explained in the Gemara. **One may not crush hay or carobs before an animal** on Shabbat in order to facilitate its eating. He may do so **neither** for a **small** animal **[*daka*] nor** for a **large** one. **Rabbi Yehuda permits** to do so **with carobs for a small** animal, because it can swallow the hard carobs only with difficulty.
 
 
 ###### Shabbat 155a:6
@@ -5895,7 +5895,7 @@ The Gemara examines this statement: **The reason** for this distinction between 
 **גְּמָ׳** אָמַר רַב הוּנָא: הֵן הֵן פְּקִיעִין, הֵן הֵן כִּיפִין. פְּקִיעִין תְּרֵי, כִּיפִין תְּלָתָא, זִירִין — דְּאַרְזֵי. וְהָכִי קָאָמַר: מַתִּירִין פְּקִיעֵי עָמִיר לִפְנֵי בְּהֵמָה, וּמְפַסְפְסִין. וְהוּא הַדִּין לְכִיפִין, אֲבָל לֹא אֶת הַזִּירִין — לֹא לְפַסְפֵס וְלֹא לְהַתִּיר. אָמַר רַב חִסְדָּא: מַאי טַעְמָא דְּרַב הוּנָא קָא סָבַר לְמִטְרַח בְּאוּכְלָא — טָרְחִינַן, לְשַׁוּוֹיֵי אוּכְלָא לָא מְשַׁוֵּינַן.
 
 
-**GEMARA:** **Rav Huna said: They are** called ***peki’in*** and **they are** also called ***kifin*.** The difference between them is that ***peki’in*** are tied with **two** knots, whereas ***kifin*** are tied with **three. *Zirin*,** which may not be moved on Shabbat, are bundles **of cedar** branches eaten by animals when the branches are small and moist. **And this is what** the mishna **is saying: One may untie *peki’in* of grain before an animal and spread** them, **and the same is true for *kifin*, but not** for ***zirin*,** which **one** may **neither spread nor untie. Rav Ḥisda said: What is the reason** for the opinion of **Rav Huna? He holds** that with regard **to exerting** oneself **with food** on Shabbat, **one may exert** himself; however, with regard **to rendering food** edible, **one** may **not render** it so. Bundles of crops which are fit for animal consumption in their present state may be further prepared on Shabbat. Cedar branches cannot be eaten when bound together; therefore, one may not exert himself to untie them and render them edible on Shabbat.
+**GEMARA: Rav Huna said: They are** called ***peki’in*** and **they are** also called ***kifin*.** The difference between them is that ***peki’in*** are tied with **two** knots, whereas ***kifin*** are tied with **three. *Zirin*,** which may not be moved on Shabbat, are bundles **of cedar** branches eaten by animals when the branches are small and moist. **And this is what** the mishna **is saying: One may untie *peki’in* of grain before an animal and spread** them, **and the same is true for *kifin*, but not** for ***zirin*,** which **one** may **neither spread nor untie. Rav Ḥisda said: What is the reason** for the opinion of **Rav Huna? He holds** that with regard **to exerting** oneself **with food** on Shabbat, **one may exert** himself; however, with regard **to rendering food** edible, **one** may **not render** it so. Bundles of crops which are fit for animal consumption in their present state may be further prepared on Shabbat. Cedar branches cannot be eaten when bound together; therefore, one may not exert himself to untie them and render them edible on Shabbat.
 
 
 ###### Shabbat 155a:7
@@ -6008,7 +6008,7 @@ Therefore, **come** and **hear** a proof from that which we learned in another m
 **מַתְנִי׳** אֵין אוֹבְסִין אֶת הַגָּמָל וְלֹא דּוֹרְסִין, אֲבָל מַלְעִיטִין. וְאֵין מַאֲמִירִין אֶת הָעֲגָלִים, אֲבָל מַלְעִיטִין. וּמְהַלְקְטִין לַתַּרְנְגוֹלִין, וְנוֹתְנִין מַיִם לַמּוּרְסָן, אֲבָל לֹא גּוֹבְלִין. וְאֵין נוֹתְנִין מַיִם לִפְנֵי דְּבוֹרִים וְלִפְנֵי יוֹנִים שֶׁבַּשּׁוֹבָךְ, אֲבָל נוֹתְנִין לִפְנֵי אֲווֹזִין וְתַרְנְגוֹלִין, וְלִפְנֵי יוֹנֵי הַרְדִּיסָיוֹת.
 
 
-**MISHNA:** **One may not forcibly overfeed a camel** on Shabbat **and one may not force-feed** it, even if in doing so he does not overfeed the camel. **However, one may place food into its mouth. And** the mishna makes a distinction, which will be explained in the Gemara, between two manners of placing food in the mouths of cattle. **One may not** place food in **the** mouths of **calves** on Shabbat in the manner of ***hamra’a*, but one may** do so in the manner of ***halata*. And one may force-feed chickens. And one may add water to bran** used as animal feed, **but one may not knead** the mixture. **And one may not place water before bees or before doves in a dove-cote,** because they are capable of finding their own food; **however, one may place** water **before geese and chickens and before hardisian [*hardeisiyyot*] doves.**
+**MISHNA: One may not forcibly overfeed a camel** on Shabbat **and one may not force-feed** it, even if in doing so he does not overfeed the camel. **However, one may place food into its mouth. And** the mishna makes a distinction, which will be explained in the Gemara, between two manners of placing food in the mouths of cattle. **One may not** place food in **the** mouths of **calves** on Shabbat in the manner of ***hamra’a*, but one may** do so in the manner of ***halata*. And one may force-feed chickens. And one may add water to bran** used as animal feed, **but one may not knead** the mixture. **And one may not place water before bees or before doves in a dove-cote,** because they are capable of finding their own food; **however, one may place** water **before geese and chickens and before hardisian [*hardeisiyyot*] doves.**
 
 
 ###### Shabbat 155b:4
@@ -6399,7 +6399,7 @@ Is it **because Jupiter is** situated **in the west** that you cannot have child
 **מַתְנִי׳** מְחַתְּכִין אֶת הַדִּלּוּעִין לִפְנֵי הַבְּהֵמָה, וְאֶת הַנְּבֵלָה לִפְנֵי הַכְּלָבִים. רַבִּי יְהוּדָה אוֹמֵר: אִם לֹא הָיְתָה נְבֵלָה מֵעֶרֶב שַׁבָּת, אֲסוּרָה — לְפִי שֶׁאֵינָהּ מִן הַמּוּכָן.
 
 
-**MISHNA:** **One may cut the pumpkins before an animal** on Shabbat, as long as they were picked prior to Shabbat. **And** likewise one may cut **an** animal **carcass before the dogs** on Shabbat. **Rabbi Yehuda says: If it was not** already **a carcass,** i.e., it was not dead, **prior to Shabbat, it is prohibited** to cut it or even move it on Shabbat **because it is not prepared** for use on Shabbat.
+**MISHNA: One may cut the pumpkins before an animal** on Shabbat, as long as they were picked prior to Shabbat. **And** likewise one may cut **an** animal **carcass before the dogs** on Shabbat. **Rabbi Yehuda says: If it was not** already **a carcass,** i.e., it was not dead, **prior to Shabbat, it is prohibited** to cut it or even move it on Shabbat **because it is not prepared** for use on Shabbat.
 
 
 ###### Shabbat 156b:8

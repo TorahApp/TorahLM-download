@@ -2115,7 +2115,7 @@ footnotes:
 ⁶⁸ If the offering from the start is in two separate vessels, where is the one vessel which combines the contents such that if part becomes disqualified everything is disqualified? As before the answer is that since no offering may be presented without being in a vessel, that vessel is a necessity of the service and the multitude of original vessels is irrelevant.
 ⁶⁹ The previous argument is extended from flour offering to incense, which at least for the shewbreads always is in multiple containers, and the other offerings.
 ⁷⁰ The scribe’s text is the correct one, confirmed by the Babli (Menaḥot 7a,24a/b). The corrector’s change is erroneous.
-⁷¹ While an argument may be made that if part of a flour-offering becomes disqualified the whole becomes disqualified, does the argument extend to actual impurity (or order 4), so that the contents of a vessel can cause impurity or disqualification to anything it comes in contact with, without ever having been touched by anything impure?
+⁷¹ While an argument may be made that if part of a flour-offering becomes disqualified the whole becomes disqualified, does the argument extend to actual impurity (or order <4), so that the contents of a vessel can cause impurity or disqualification to anything it comes in contact with, without ever having been touched by anything impure?
 ⁷² From one vessel to another with which it is not in contact.
 ⁷³ Rebbi Abun bar Ḥiyya’s question.
 ⁷⁴ Mishnah Menaḥot 3:3.

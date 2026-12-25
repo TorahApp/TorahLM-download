@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English; Sefaria Community Translation 
 **מֵאֵימָתַי** מַזְכִּירִין גְּבוּרוֹת גְּשָׁמִים? רַבִּי אֱלִיעֶזֶר אוֹמֵר: מִיּוֹם טוֹב הָרִאשׁוֹן שֶׁל חַג. רַבִּי יְהוֹשֻׁעַ אוֹמֵר: מִיּוֹם טוֹב הָאַחֲרוֹן שֶׁל חַג.
 
 
-**MISHNA:** **From when,** i.e., from which date, **does one** begin to **mention the might of the rains** by inserting the phrase: He makes the wind blow and rain fall, in the second blessing of the *Amida* prayer? **Rabbi Eliezer says:** The phrase is inserted **from the first Festival day of the festival** of *Sukkot*. **Rabbi Yehoshua says: From the last Festival day of the festival** of *Sukkot*.
+**MISHNA: From when,** i.e., from which date, **does one** begin to **mention the might of the rains** by inserting the phrase: He makes the wind blow and rain fall, in the second blessing of the *Amida* prayer? **Rabbi Eliezer says:** The phrase is inserted **from the first Festival day of the festival** of *Sukkot*. **Rabbi Yehoshua says: From the last Festival day of the festival** of *Sukkot*.
 
 
 ###### Taanit 2a:2
@@ -1070,7 +1070,7 @@ The Gemara adds: **And even Rav retracted** his previously stated opinion, **as 
 **מַתְנִי׳** עַד מָתַי שׁוֹאֲלִין אֶת הַגְּשָׁמִים? רַבִּי יְהוּדָה אוֹמֵר: עַד שֶׁיַּעֲבוֹר הַפֶּסַח, רַבִּי מֵאִיר אוֹמֵר: עַד שֶׁיֵּצֵא נִיסָן, שֶׁנֶּאֱמַר: ״וַיּוֹרֶד לָכֶם גֶּשֶׁם מוֹרֶה וּמַלְקוֹשׁ בָּרִאשׁוֹן״.
 
 
-**MISHNA:** **Until when does one request rain? Rabbi Yehuda says:** We request rain **until Passover has passed. Rabbi Meir says: Until** the month of **Nisan has ended, as it is stated: “And He causes to come down for you the rain,** the **first rain and** the **last rain, in the first** month” (Joel 2:23). Since the verse states that it rains in Nisan, the first month, this indicates that the entire month is considered part of the rainy season.
+**MISHNA: Until when does one request rain? Rabbi Yehuda says:** We request rain **until Passover has passed. Rabbi Meir says: Until** the month of **Nisan has ended, as it is stated: “And He causes to come down for you the rain,** the **first rain and** the **last rain, in the first** month” (Joel 2:23). Since the verse states that it rains in Nisan, the first month, this indicates that the entire month is considered part of the rainy season.
 
 
 ###### Taanit 5a:4
@@ -1081,7 +1081,7 @@ The Gemara adds: **And even Rav retracted** his previously stated opinion, **as 
 **גְּמָ׳** אֲמַר לֵיהּ רַב נַחְמָן לְרַבִּי יִצְחָק: יוֹרֶה בְּנִיסָן? יוֹרֶה בִּמְרַחְשְׁוָן הוּא! דִּתְנַן: יוֹרֶה בִּמְרַחְשְׁוָן וּמַלְקוֹשׁ בְּנִיסָן! אֲמַר לֵיהּ, הָכִי אָמַר רַבִּי יוֹחָנָן: בִּימֵי יוֹאֵל בֶּן פְּתוּאֵל נִתְקַיֵּים מִקְרָא זֶה דִּכְתִיב בֵּיהּ ״יֶתֶר הַגָּזָם אָכַל הָאַרְבֶּה וְגוֹ׳״. אוֹתָהּ שָׁנָה יָצָא אֲדָר וְלֹא יָרְדוּ גְּשָׁמִים, יָרְדָה לָהֶם רְבִיעָה רִאשׁוֹנָה בְּאֶחָד בְּנִיסָן.
 
 
-**GEMARA:** **Rav Naḥman said to Rabbi Yitzḥak:** Is the **first rain in Nisan?** The **first rain is in Marḥeshvan, as we learned** in a *baraita*: **The first rain** is **in Marḥeshvan and the last rain** is **in Nisan.** Rabbi Yitzḥak **said to** Rav Naḥman that **Rabbi Yoḥanan said as follows: This verse was fulfilled in the days of** the prophet **Joel, son of Pethuel,** in a year **concerning** which **it is written: “That which the palmer-worm has left, the locust has eaten** and that which the locust has left, the canker-worm has eaten; and that which the canker-worm has left, the caterpillar has eaten” (Joel 1:4), when no crops remained. In **that year,** the month of **Adar ended and** still **no rain had fallen.** The rain of the **first rainy season fell for them on the first of Nisan.**
+**GEMARA: Rav Naḥman said to Rabbi Yitzḥak:** Is the **first rain in Nisan?** The **first rain is in Marḥeshvan, as we learned** in a *baraita*: **The first rain** is **in Marḥeshvan and the last rain** is **in Nisan.** Rabbi Yitzḥak **said to** Rav Naḥman that **Rabbi Yoḥanan said as follows: This verse was fulfilled in the days of** the prophet **Joel, son of Pethuel,** in a year **concerning** which **it is written: “That which the palmer-worm has left, the locust has eaten** and that which the locust has left, the canker-worm has eaten; and that which the canker-worm has left, the caterpillar has eaten” (Joel 1:4), when no crops remained. In **that year,** the month of **Adar ended and** still **no rain had fallen.** The rain of the **first rainy season fell for them on the first of Nisan.**
 
 
 ###### Taanit 5a:5
@@ -2893,7 +2893,7 @@ The Gemara asks: **In accordance with whose** opinion **is that which is taught*
 **מַתְנִי׳** בִּשְׁלֹשָׁה בִּמְרַחְשְׁוָן שׁוֹאֲלִין אֶת הַגְּשָׁמִים. רַבָּן גַּמְלִיאֵל אוֹמֵר: בְּשִׁבְעָה בּוֹ, חֲמִשָּׁה עָשָׂר יוֹם אַחַר הֶחָג. כְּדֵי שֶׁיַּגִּיעַ אַחֲרוֹן שֶׁבְּיִשְׂרָאֵל לִנְהַר פְּרָת.
 
 
-**MISHNA:** **On the third of** the month of **Marḥeshvan** one starts to **request rain** by inserting the phrase: And give dew and rain, in the blessing of the years, the ninth blessing of the *Amida*. **Rabban Gamliel says:** One starts to request rain **on the seventh of** Marḥeshvan, which is **fifteen days after the festival** of *Sukkot*. Rabban Gamliel explains that one waits these extra four days **so that** the **last** pilgrim **of the Jewish people,** who traveled to Jerusalem on foot for the Festival, **can reach the Euphrates River** without being inconvenienced by rain on his journey home.
+**MISHNA: On the third of** the month of **Marḥeshvan** one starts to **request rain** by inserting the phrase: And give dew and rain, in the blessing of the years, the ninth blessing of the *Amida*. **Rabban Gamliel says:** One starts to request rain **on the seventh of** Marḥeshvan, which is **fifteen days after the festival** of *Sukkot*. Rabban Gamliel explains that one waits these extra four days **so that** the **last** pilgrim **of the Jewish people,** who traveled to Jerusalem on foot for the Festival, **can reach the Euphrates River** without being inconvenienced by rain on his journey home.
 
 
 ###### Taanit 10a:12
@@ -2904,7 +2904,7 @@ The Gemara asks: **In accordance with whose** opinion **is that which is taught*
 **גְּמָ׳** אָמַר רַבִּי אֶלְעָזָר: הֲלָכָה כְּרַבָּן גַּמְלִיאֵל. תַּנְיָא, חֲנַנְיָה אוֹמֵר: וּבַגּוֹלָה, עַד שִׁשִּׁים בַּתְּקוּפָה. אָמַר רַב הוּנָא בַּר חִיָּיא אָמַר שְׁמוּאֵל: הֲלָכָה כַּחֲנַנְיָה.
 
 
-**GEMARA:** **Rabbi Elazar said: The *halakha* is in accordance with** the opinion of **Rabban Gamliel,** that one does not begin to request rain until the seventh of Marḥeshvan. It **is taught** in a *baraita* that **Ḥananya says: And in the Diaspora** one does not begin to request rain **until sixty** days **into the season,** i.e., sixty days after the autumnal equinox. **Rav Huna bar Ḥiyya said** that **Shmuel said: The *halakha* is in accordance with** the opinion of **Ḥananya.**
+**GEMARA: Rabbi Elazar said: The *halakha* is in accordance with** the opinion of **Rabban Gamliel,** that one does not begin to request rain until the seventh of Marḥeshvan. It **is taught** in a *baraita* that **Ḥananya says: And in the Diaspora** one does not begin to request rain **until sixty** days **into the season,** i.e., sixty days after the autumnal equinox. **Rav Huna bar Ḥiyya said** that **Shmuel said: The *halakha* is in accordance with** the opinion of **Ḥananya.**
 
 
 ###### Taanit 10a:13
@@ -3656,7 +3656,7 @@ The Gemara explains the relevance of this last comment. **And Rabba bar Meḥass
 **מַתְנִי׳** עָבְרוּ אֵלּוּ וְלֹא נַעֲנוּ — בֵּית דִּין גּוֹזְרִין שָׁלֹשׁ תַּעֲנִיּוֹת אֲחֵרוֹת עַל הַצִּבּוּר. אוֹכְלִין וְשׁוֹתִין מִבְּעוֹד יוֹם, וַאֲסוּרִין בִּמְלָאכָה וּבִרְחִיצָה וּבְסִיכָה וּבִנְעִילַת הַסַּנְדָּל וּבְתַשְׁמִישׁ הַמִּטָּה, וְנוֹעֲלִין אֶת הַמֶּרְחֲצָאוֹת.
 
 
-**MISHNA:** **If these** three regular fasts have **passed and they have not been answered** with rain, the **court decrees three other fasts upon the community.** These are severe fasts, in which one **may eat and drink** only **while it is still day,** before the beginning of the night of the fast, **and** on the day of the fast itself **they are prohibited** to engage **in** the performance of **work, in bathing, in smearing with oil, in wearing shoes, and in marital relations; and they lock the bathhouses** so that no one should come to bathe on that day.
+**MISHNA: If these** three regular fasts have **passed and they have not been answered** with rain, the **court decrees three other fasts upon the community.** These are severe fasts, in which one **may eat and drink** only **while it is still day,** before the beginning of the night of the fast, **and** on the day of the fast itself **they are prohibited** to engage **in** the performance of **work, in bathing, in smearing with oil, in wearing shoes, and in marital relations; and they lock the bathhouses** so that no one should come to bathe on that day.
 
 
 ###### Taanit 12b:10
@@ -4405,7 +4405,7 @@ The Gemara answers: **Come** and **hear** a resolution of this dilemma, **as it 
 **סֵדֶר תַּעֲנִיּוֹת כֵּיצַד**? מוֹצִיאִין אֶת הַתֵּיבָה, לִרְחוֹבָהּ שֶׁל עִיר, וְנוֹתְנִין אֵפֶר מִקְלֶה עַל גַּבֵּי הַתֵּיבָה, וּבְרֹאשׁ הַנָּשִׂיא, וּבְרֹאשׁ אַב בֵּית דִּין, וְכׇל אֶחָד וְאֶחָד נוֹתֵן בְּרֹאשׁוֹ.
 
 
-**MISHNA:** **What is** the customary **order of fast days?** Normally the sacred ark in the synagogue, which was mobile, was kept in a locked room. However, on fast days **they remove the ark to the** main **city square and place burnt ashes upon the ark,** as a sign of mourning. **And** they also place ashes **on the head of the *Nasi*, and on the head of the deputy *Nasi*, and each and every** member of the community likewise **places** ashes **upon his head.**
+**MISHNA: What is** the customary **order of fast days?** Normally the sacred ark in the synagogue, which was mobile, was kept in a locked room. However, on fast days **they remove the ark to the** main **city square and place burnt ashes upon the ark,** as a sign of mourning. **And** they also place ashes **on the head of the *Nasi*, and on the head of the deputy *Nasi*, and each and every** member of the community likewise **places** ashes **upon his head.**
 
 
 ###### Taanit 15a:5
@@ -5633,7 +5633,7 @@ In relation to the above, the Gemara inquires: **What is** the origin of **Nican
 **סֵדֶר תַּעֲנִיּוֹת אֵלּוּ**, הָאָמוּר בִּרְבִיעָה רִאשׁוֹנָה. אֲבָל צְמָחִים שֶׁשָּׁנוּ — מַתְרִיעִין עֲלֵיהֶן מִיָּד. וְכֵן שֶׁפָּסְקוּ גְּשָׁמִים בֵּין גֶּשֶׁם לְגֶשֶׁם אַרְבָּעִים יוֹם — מַתְרִיעִין עֲלֵיהֶן, מִפְּנֵי שֶׁהִיא מַכַּת בַּצּוֹרֶת.
 
 
-**MISHNA:** **The order of these fasts** of increasing severity, as explained in Chapter One, **is stated** only **in** a case when **the first rainfall** has not materialized. **However,** if there is **vegetation that** grew and its appearance **changed** due to disease, the court does not wait at all; **they cry out about it immediately. And likewise, if rain ceased** for a period of **forty days** between **one rainfall and another, they cry out about it because it is a plague of drought.**
+**MISHNA: The order of these fasts** of increasing severity, as explained in Chapter One, **is stated** only **in** a case when **the first rainfall** has not materialized. **However,** if there is **vegetation that** grew and its appearance **changed** due to disease, the court does not wait at all; **they cry out about it immediately. And likewise, if rain ceased** for a period of **forty days** between **one rainfall and another, they cry out about it because it is a plague of drought.**
 
 
 ###### Taanit 18b:15
@@ -8260,7 +8260,7 @@ The mishna teaches: **An incident** occurred in **which** the court **decreed a 
 **בִּשְׁלֹשָׁה פְּרָקִים** בְּשָׁנָה כֹּהֲנִים נוֹשְׂאִין אֶת כַּפֵּיהֶן אַרְבַּע פְּעָמִים בַּיּוֹם; בַּשַּׁחֲרִית, בַּמּוּסָף, בַּמִּנְחָה, וּבִנְעִילַת שְׁעָרִים: בְּתַעֲנִיּוֹת, וּבְמַעֲמָדוֹת, וּבְיוֹם הַכִּפּוּרִים.
 
 
-**MISHNA:** **At three times in the year priests raise their hands** to recite the Priestly Benediction **four times in** a single **day, in the morning prayer, in the additional prayer, in the afternoon prayer, and** in the evening **in the closing of the gates,** i.e., the *ne’ila* prayer. And these are the three times: **During** communal **fasts** held due to lack of rain, on which the closing prayer is recited; **and during non-priestly watches [*ma’amadot*],** when the Israelite members of the guard parallel to the priestly watch come and read the act of Creation from the Torah, as explained below; **and on Yom Kippur.**
+**MISHNA: At three times in the year priests raise their hands** to recite the Priestly Benediction **four times in** a single **day, in the morning prayer, in the additional prayer, in the afternoon prayer, and** in the evening **in the closing of the gates,** i.e., the *ne’ila* prayer. And these are the three times: **During** communal **fasts** held due to lack of rain, on which the closing prayer is recited; **and during non-priestly watches [*ma’amadot*],** when the Israelite members of the guard parallel to the priestly watch come and read the act of Creation from the Torah, as explained below; **and on Yom Kippur.**
 
 
 ###### Taanit 26a:4

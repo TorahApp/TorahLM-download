@@ -670,7 +670,7 @@ footnotes:
 רִבִּי אַבָּהוּ בְשֵׁם רִבִּי יוֹחָנָן אֶתְרוֹג שֶׁחָנַט בִּשְׁנַת עָרְלָה וְיָצָא בִשְׁנַת הֵיתֵר וְסִיפְּקוֹ לַחֲבֵירוֹ אֲפִילוּ מוֹסִיף כַּמָּה אָסוּר שֶׁאֵין גִּידוּלֵי אִיסּוּר מַעֲלִין אֶת הָאִיסּוּר. הָא יַלְדָּה שֶׁסִּיפְּקָהּ טְהוֹרָה הַיַּלְדָּה. אִין תֵּימַר לֹא טֻהֲרָה אֲפִילוּ מוֹסִיף כַּמָּה אָסוּר. רִבִּי זְעִירָה בְשֵׁם רַבָּנִין אֶתְרוֹג שֶׁחָנַט בִּשְׁנַת עָרְלָה וְיָצָא בִשְׁנַת הֵיתֵר וְסִיפְּקוֹ לַחֲבֵירוֹ אֲפִילוּ מוֹסִיף כַּמָּה אָסוּר. לוֹקִין עָלָיו בִּכְזַיִת.
 
 
-Rebbi Abbahu in the name of Rebbi Joḥanan: A *citrus medica* tree which formed flower buds subject to *‘orlah* and the fruits grew when it was permitted¹¹⁸; if [the tree] was attached to another tree even if [the fruit] grows much it is forbidden because growth of something forbidden cannot lift what is forbidden¹¹⁹. Therefore, an attached young twig must be permitted because, if you say it is not permitted, even if it grows much it will be forbidden¹²⁰! Rebbi Zeïra in the name of the rabbis: A *citrus**medica* tree which formed flower buds subject to *‘orlah* and the fruits grew when it was permitted; what was attached to another tree even if it grows much is forbidden; one whips for the size of an olive¹²¹.
+Rebbi Abbahu in the name of Rebbi Joḥanan: A *citrus medica* tree which formed flower buds subject to *‘orlah* and the fruits grew when it was permitted¹¹⁸; if [the tree] was attached to another tree even if [the fruit] grows much it is forbidden because growth of something forbidden cannot lift what is forbidden¹¹⁹. Therefore, an attached young twig must be permitted because, if you say it is not permitted, even if it grows much it will be forbidden¹²⁰! Rebbi Zeïra in the name of the rabbis: A *citrusmedica* tree which formed flower buds subject to *‘orlah* and the fruits grew when it was permitted; what was attached to another tree even if it grows much is forbidden; one whips for the size of an olive¹²¹.
 
 footnotes:
 ¹¹⁸ Its fruits stay on the tree longer than one season; therefore, for ‘orlah the determining factor is the formation of the flower, for tithes the time of collection (Mishnah Bikkurim 2:6). A flower fertilized in the third year cannot produce permitted fruit.
@@ -691,7 +691,7 @@ Rebbi Maisha said to Rebbi Zeïra: You say two things which contradict each othe
 
 footnotes:
 ¹²² One does not say “all growth is forbidden” but “[permitted] growth of something forbidden cannot lift the prohibition inherent in the fruit.” Therefore, the essentially forbidden thing is only the fruit as it exists at the end of the ‘orlah period. Then the argument outlined in Note 121 is faulty.
-¹²³ If the volume of the fruit at the end of the ‘orlah period is a and the final volume is b (measured in volumes of olives) then using a piece of the fruit is criminal only if the size of the piece is at least b/a  1.
+¹²³ If the volume of the fruit at the end of the ‘orlah period is a and the final volume is b (measured in volumes of olives) then using a piece of the fruit is criminal only if the size of the piece is at least b/a > 1.
 ¹²⁴ No attaching or grafting; in this case the entire fruit is forbidden.
 ¹²⁵ The rabbinic argument that “[permitted] growth of anything forbidden cannot lift the prohibition inherent in the fruit” applies only if the ‘orlah tree is attached to an older tree. While the act of attaching lifts the condition of ‘orlah from future fruits of the young tree, it is ineffective for the fruits already growing on the sapling at the moment of attachment.
 ¹²⁶ The two trees keep their own roots but two branches, one of each tree, are grafted together.
@@ -796,7 +796,7 @@ footnotes:
 Rebbi Ḥiyya stated: All I forbade to you at other places I permitted to you here. Since everywhere 100 is a prohibition, more than 100 is permitted, but here even 100 is permitted¹⁵⁴.
 
 footnotes:
-¹⁵⁴ In Nazir and the Rome ms., the statement is in the name of Ḥizqiah, R. Ḥiyya’s (the elder’s) son. The previous argument is not quite conclusive since as a matter of practice we require that the amount of forbidden material should be strictly less than 1% (in the opinion adopted by the Babli,  1⅔%). But nobody asserts that the edible part of the foreleg is less than 1% of the entire ram; so one has proved only the requirement ≤ 1%. Therefore, the rule remains one of traditional practice.
+¹⁵⁴ In Nazir and the Rome ms., the statement is in the name of Ḥizqiah, R. Ḥiyya’s (the elder’s) son. The previous argument is not quite conclusive since as a matter of practice we require that the amount of forbidden material should be strictly less than 1% (in the opinion adopted by the Babli, < 1⅔%). But nobody asserts that the edible part of the foreleg is less than 1% of the entire ram; so one has proved only the requirement ≤ 1%. Therefore, the rule remains one of traditional practice.
 
 
 ###### Jerusalem Talmud Orlah 1:3:17
@@ -2382,7 +2382,7 @@ footnotes:
 ⁶⁴ This and the following paragraph have parallels in Avodah Zarah 2:3, fol. 41b. Neither of the two text is without problems.
 ⁶⁵ Mishnah Avodah Zarah 2:3.
 ⁶⁶ Since wine might have been used for a Gentile libation, it is forbidden as ancillary to idolatreous practices. Once it is forbidden, it cannot become permitted even if the wine spoils and becomes vinegar.
-⁶⁷ The Babli (Avodah Zarah 32a) explains that this is very porous pottery which Roman soldiers used to soak in wine and carry with them, so it could be soaked in water and provide a taste of wine. There is no explanation of the term in the Yerushalmi. Perhaps the word has nothing to do with Adria, Adrianoi in Mysia, or the emperor Hadrian, and should be read הֻדְרִייָני “wine pots”, from Greek ὑδρία, ἡ, “water pot; vessel, wine pot” (Liddel  Scott) (E. G.).
+⁶⁷ The Babli (Avodah Zarah 32a) explains that this is very porous pottery which Roman soldiers used to soak in wine and carry with them, so it could be soaked in water and provide a taste of wine. There is no explanation of the term in the Yerushalmi. Perhaps the word has nothing to do with Adria, Adrianoi in Mysia, or the emperor Hadrian, and should be read הֻדְרִייָני “wine pots”, from Greek ὑδρία, ἡ, “water pot; vessel, wine pot” (Liddel & Scott) (E. G.).
 ⁶⁸ This name tradition, also preserved in Avodah Zarah, is impossible since R. Jeremiah was R. Zeïra’s student. Either the two names should be switched, or the second author is Rav Jeremiah (an unlikely scenario given the difference in time), or it should be “R. Joḥanan” instead of “R. Jeremiah”. The original formulation cannot be recovered.
 ⁶⁸ This name tradition, also preserved in Avodah Zarah, is impossible since R. Jeremiah was R. Zeïra’s student. Either the two names should be switched, or the second author is Rav Jeremiah (an unlikely scenario given the difference in time), or it should be “R. Joḥanan” instead of “R. Jeremiah”. The original formulation cannot be recovered.
 ⁶⁹ Since the forbidden wine will leach out into the dish.

@@ -28,7 +28,7 @@ Versions (En):
 [https://torahapp.org/share/book/Psalms/r/1:1](https://torahapp.org/share/book/Psalms/r/1:1)
 
 
-אַ֥שְֽׁרֵי־הָאִ֗ישׁ אֲשֶׁ֤ר**׀** לֹ֥א הָלַךְ֮ בַּעֲצַ֢ת רְשָׁ֫עִ֥ים וּבְדֶ֣רֶךְ חַ֭טָּאִים לֹ֥א עָמָ֑ד וּבְמוֹשַׁ֥ב לֵ֝צִ֗ים לֹ֣א יָשָֽׁב׃
+אַ֥שְֽׁרֵי־הָאִ֗ישׁ אֲשֶׁ֤ר **׀** לֹ֥א הָלַךְ֮ בַּעֲצַ֢ת רְשָׁ֫עִ֥ים וּבְדֶ֣רֶךְ חַ֭טָּאִים לֹ֥א עָמָ֑ד וּבְמוֹשַׁ֥ב לֵ֝צִ֗ים לֹ֣א יָשָֽׁב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -60,7 +60,7 @@ But in the Torah of the L rd is his desire [(whence it is seen that sitting with
 [https://torahapp.org/share/book/Psalms/r/1:3](https://torahapp.org/share/book/Psalms/r/1:3)
 
 
-וְֽהָיָ֗ה כְּעֵץ֮ שָׁת֢וּל עַֽל־פַּלְגֵ֫י־מָ֥יִם אֲשֶׁ֤ר פִּרְי֨וֹ**׀** יִתֵּ֬ן בְּעִתּ֗וֹ וְעָלֵ֥הוּ לֹֽא־יִבּ֑וֹל וְכֹ֖ל אֲשֶׁר־יַעֲשֶׂ֣ה יַצְלִֽיחַ׃
+וְֽהָיָ֗ה כְּעֵץ֮ שָׁת֢וּל עַֽל־פַּלְגֵ֫י־מָ֥יִם אֲשֶׁ֤ר פִּרְי֨וֹ **׀** יִתֵּ֬ן בְּעִתּ֗וֹ וְעָלֵ֥הוּ לֹֽא־יִבּ֑וֹל וְכֹ֖ל אֲשֶׁר־יַעֲשֶׂ֣ה יַצְלִֽיחַ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -92,7 +92,7 @@ Not so, the wicked. But [they are] like the chaff scattered by the wind.
 [https://torahapp.org/share/book/Psalms/r/1:5](https://torahapp.org/share/book/Psalms/r/1:5)
 
 
-עַל־כֵּ֤ן**׀** לֹא־יָקֻ֣מוּ רְ֭שָׁעִים בַּמִּשְׁפָּ֑ט וְ֝חַטָּאִ֗ים בַּעֲדַ֥ת צַדִּיקִֽים׃
+עַל־כֵּ֤ן **׀** לֹא־יָקֻ֣מוּ רְ֭שָׁעִים בַּמִּשְׁפָּ֑ט וְ֝חַטָּאִ֗ים בַּעֲדַ֥ת צַדִּיקִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -108,7 +108,7 @@ Therefore, [("For the L rd knows, etc.", verse 6)] the wicked will not stand up 
 [https://torahapp.org/share/book/Psalms/r/1:6](https://torahapp.org/share/book/Psalms/r/1:6)
 
 
-כִּֽי־יוֹדֵ֣עַ יְ֭הֹוָה דֶּ֣רֶךְ צַדִּיקִ֑ים וְדֶ֖רֶךְ רְשָׁעִ֣ים תֹּאבֵֽד׃{פ}
+כִּֽי־יוֹדֵ֣עַ יְ֭הֹוָה דֶּ֣רֶךְ צַדִּיקִ֑ים וְדֶ֖רֶךְ רְשָׁעִ֣ים תֹּאבֵֽד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -143,7 +143,7 @@ Why did nations rumble [and gather against David (viz. II Samuel 5:17)] and peop
 [https://torahapp.org/share/book/Psalms/r/2:2](https://torahapp.org/share/book/Psalms/r/2:2)
 
 
-יִ֥תְיַצְּב֨וּ**׀** מַלְכֵי־אֶ֗רֶץ וְרוֹזְנִ֥ים נֽוֹסְדוּ־יָ֑חַד עַל־יְ֝הֹוָ֗ה וְעַל־מְשִׁיחֽוֹ׃
+יִ֥תְיַצְּב֨וּ **׀** מַלְכֵי־אֶ֗רֶץ וְרוֹזְנִ֥ים נֽוֹסְדוּ־יָ֑חַד עַל־יְ֝הֹוָ֗ה וְעַל־מְשִׁיחֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -303,7 +303,7 @@ Serve the L rd in fear, and you will rejoice, [in thus having served Him,] in qu
 [https://torahapp.org/share/book/Psalms/r/2:12](https://torahapp.org/share/book/Psalms/r/2:12)
 
 
-נַשְּׁקוּ־בַ֡ר פֶּן־יֶאֱנַ֤ף**׀** וְתֹ֬אבְדוּ דֶ֗רֶךְ כִּֽי־יִבְעַ֣ר כִּמְעַ֣ט אַפּ֑וֹ אַ֝שְׁרֵ֗י כׇּל־ח֥וֹסֵי בֽוֹ׃{פ}
+נַשְּׁקוּ־בַ֡ר פֶּן־יֶאֱנַ֤ף **׀** וְתֹ֬אבְדוּ דֶ֗רֶךְ כִּֽי־יִבְעַ֣ר כִּמְעַ֣ט אַפּ֑וֹ אַ֝שְׁרֵ֗י כׇּל־ח֥וֹסֵי בֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -322,7 +322,7 @@ Gird yourselves in purity [of heart] lest He grow wroth and you lose the way [vi
 [https://torahapp.org/share/book/Psalms/r/3:1](https://torahapp.org/share/book/Psalms/r/3:1)
 
 
-מִזְמ֥וֹר לְדָוִ֑ד בְּ֝בׇרְח֗וֹ מִפְּנֵ֤י**׀** אַבְשָׁל֬וֹם בְּנֽוֹ׃
+מִזְמ֥וֹר לְדָוִ֑ד בְּ֝בׇרְח֗וֹ מִפְּנֵ֤י **׀** אַבְשָׁל֬וֹם בְּנֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -434,7 +434,7 @@ I will not be afraid of ten thousands of people, that have set themselves agains
 [https://torahapp.org/share/book/Psalms/r/3:8](https://torahapp.org/share/book/Psalms/r/3:8)
 
 
-ק֘וּמָ֤ה יְהֹוָ֨ה**׀** הוֹשִׁ֘יעֵ֤נִי אֱלֹהַ֗י כִּֽי־הִכִּ֣יתָ אֶת־כׇּל־אֹיְבַ֣י לֶ֑חִי שִׁנֵּ֖י רְשָׁעִ֣ים שִׁבַּֽרְתָּ׃
+ק֘וּמָ֤ה יְהֹוָ֨ה **׀** הוֹשִׁ֘יעֵ֤נִי אֱלֹהַ֗י כִּֽי־הִכִּ֣יתָ אֶת־כׇּל־אֹיְבַ֣י לֶ֑חִי שִׁנֵּ֖י רְשָׁעִ֣ים שִׁבַּֽרְתָּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -450,7 +450,7 @@ Arise, O L rd! Save me, my G d! For You have [ever] smitten the cheek of all my 
 [https://torahapp.org/share/book/Psalms/r/3:9](https://torahapp.org/share/book/Psalms/r/3:9)
 
 
-לַֽיהֹוָ֥ה הַיְשׁוּעָ֑ה עַֽל־עַמְּךָ֖ בִרְכָתֶ֣ךָ סֶּֽלָה׃{פ}
+לַֽיהֹוָ֥ה הַיְשׁוּעָ֑ה עַֽל־עַמְּךָ֖ בִרְכָתֶ֣ךָ סֶּֽלָה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -485,7 +485,7 @@ For the conductor of the singing [(on the platform by the Levites)], a psalm of 
 [https://torahapp.org/share/book/Psalms/r/4:2](https://torahapp.org/share/book/Psalms/r/4:2)
 
 
-בְּקׇרְאִ֡י עֲנֵ֤נִי**׀** אֱלֹ֘הֵ֤י צִדְקִ֗י בַּ֭צָּר הִרְחַ֣בְתָּ לִּ֑י חׇ֝נֵּ֗נִי וּשְׁמַ֥ע תְּפִלָּתִֽי׃
+בְּקׇרְאִ֡י עֲנֵ֤נִי **׀** אֱלֹ֘הֵ֤י צִדְקִ֗י בַּ֭צָּר הִרְחַ֣בְתָּ לִּ֑י חׇ֝נֵּ֗נִי וּשְׁמַ֥ע תְּפִלָּתִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -597,7 +597,7 @@ Thou hast put more gladness in my heart than they have whose corn and wine are i
 [https://torahapp.org/share/book/Psalms/r/4:9](https://torahapp.org/share/book/Psalms/r/4:9)
 
 
-בְּשָׁל֣וֹם יַחְדָּו֮ אֶשְׁכְּבָ֢ה וְאִ֫ישָׁ֥ן כִּֽי־אַתָּ֣ה יְהֹוָ֣ה לְבָדָ֑ד לָ֝בֶ֗טַח תּוֹשִׁיבֵֽנִי׃{פ}
+בְּשָׁל֣וֹם יַחְדָּו֮ אֶשְׁכְּבָ֢ה וְאִ֫ישָׁ֥ן כִּֽי־אַתָּ֣ה יְהֹוָ֣ה לְבָדָ֑ד לָ֝בֶ֗טַח תּוֹשִׁיבֵֽנִי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -632,7 +632,7 @@ For the conductor, on the nechiloth [a type of instrument], a psalm of David.
 [https://torahapp.org/share/book/Psalms/r/5:2](https://torahapp.org/share/book/Psalms/r/5:2)
 
 
-אֲמָרַ֖י הַאֲזִ֥ינָה׀יְהֹוָ֗ה בִּ֣ינָה הֲגִיגִֽי׃
+אֲמָרַ֖י הַאֲזִ֥ינָה ׀ יְהֹוָ֗ה בִּ֣ינָה הֲגִיגִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -648,7 +648,7 @@ Give ear to my words, O L rd, [(when I have the strength to pray before You — 
 [https://torahapp.org/share/book/Psalms/r/5:3](https://torahapp.org/share/book/Psalms/r/5:3)
 
 
-הַקְשִׁ֤יבָה**׀** לְק֬וֹל שַׁוְעִ֗י מַלְכִּ֥י וֵאלֹהָ֑י כִּֽי־אֵ֝לֶ֗יךָ אֶתְפַּלָּֽל׃
+הַקְשִׁ֤יבָה **׀** לְק֬וֹל שַׁוְעִ֗י מַלְכִּ֥י וֵאלֹהָ֑י כִּֽי־אֵ֝לֶ֗יךָ אֶתְפַּלָּֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -680,7 +680,7 @@ O L rd, in the morning You hear my voice [(entreating You to exact retribution o
 [https://torahapp.org/share/book/Psalms/r/5:5](https://torahapp.org/share/book/Psalms/r/5:5)
 
 
-כִּ֤י**׀** לֹ֤א אֵֽל־חָפֵ֘ץ־רֶ֥שַׁע׀אָ֑תָּה לֹ֖א יְגֻרְךָ֣ רָֽע׃
+כִּ֤י **׀** לֹ֤א אֵֽל־חָפֵ֘ץ־רֶ֥שַׁע ׀ אָ֑תָּה לֹ֖א יְגֻרְךָ֣ רָֽע׃
 
 
 **The Koren Jerusalem Bible:**
@@ -712,7 +712,7 @@ The wanton cannot stand before Your eyes; You have hated all doers of wrong.
 [https://torahapp.org/share/book/Psalms/r/5:7](https://torahapp.org/share/book/Psalms/r/5:7)
 
 
-תְּאַבֵּד֮ דֹּבְרֵ֢י כָ֫זָ֥ב אִישׁ־דָּמִ֥ים וּמִרְמָ֗ה יְתָ֘עֵ֥ב׀יְהֹוָֽה׃
+תְּאַבֵּד֮ דֹּבְרֵ֢י כָ֫זָ֥ב אִישׁ־דָּמִ֥ים וּמִרְמָ֗ה יְתָ֘עֵ֥ב ׀ יְהֹוָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -744,7 +744,7 @@ And I, in the abundance of Your lovingkindness [(in revealing to us Your wondrou
 [https://torahapp.org/share/book/Psalms/r/5:9](https://torahapp.org/share/book/Psalms/r/5:9)
 
 
-יְהֹוָ֤ה**׀** נְחֵ֬נִי בְצִדְקָתֶ֗ךָ לְמַ֥עַן שׁוֹרְרָ֑י (הושר) [הַיְשַׁ֖ר] לְפָנַ֣י דַּרְכֶּֽךָ׃
+יְהֹוָ֤ה **׀** נְחֵ֬נִי בְצִדְקָתֶ֗ךָ לְמַ֥עַן שׁוֹרְרָ֑י (הושר) [הַיְשַׁ֖ר] לְפָנַ֣י דַּרְכֶּֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -776,7 +776,7 @@ For there is no rightness in his mouth [(They appear to be friends, but they are
 [https://torahapp.org/share/book/Psalms/r/5:11](https://torahapp.org/share/book/Psalms/r/5:11)
 
 
-הַ֥אֲשִׁימֵ֨ם**׀** אֱֽלֹהִ֗ים יִפְּלוּ֮ מִֽמֹּעֲצ֢וֹתֵ֫יהֶ֥ם בְּרֹ֣ב פִּ֭שְׁעֵיהֶם הַדִּיחֵ֑מוֹ כִּי־מָ֥רוּ בָֽךְ׃
+הַ֥אֲשִׁימֵ֨ם **׀** אֱֽלֹהִ֗ים יִפְּלוּ֮ מִֽמֹּעֲצ֢וֹתֵ֫יהֶ֥ם בְּרֹ֣ב פִּ֭שְׁעֵיהֶם הַדִּיחֵ֑מוֹ כִּי־מָ֥רוּ בָֽךְ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -808,7 +808,7 @@ And [then] all who take shelter in You will rejoice forever. They will sing and 
 [https://torahapp.org/share/book/Psalms/r/5:13](https://torahapp.org/share/book/Psalms/r/5:13)
 
 
-כִּֽי־אַתָּה֮ תְּבָרֵ֢ךְ צַ֫דִּ֥יק יְהֹוָ֑ה כַּ֝צִּנָּ֗ה רָצ֥וֹן תַּעְטְרֶֽנּוּ׃{פ}
+כִּֽי־אַתָּה֮ תְּבָרֵ֢ךְ צַ֫דִּ֥יק יְהֹוָ֑ה כַּ֝צִּנָּ֗ה רָצ֥וֹן תַּעְטְרֶֽנּוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -923,7 +923,7 @@ For in death there is no remembering You. Who will praise You in the pit?
 [https://torahapp.org/share/book/Psalms/r/6:7](https://torahapp.org/share/book/Psalms/r/6:7)
 
 
-יָגַ֤עְתִּי**׀** בְּֽאַנְחָתִ֗י אַשְׂחֶ֣ה בְכׇל־לַ֭יְלָה מִטָּתִ֑י בְּ֝דִמְעָתִ֗י עַרְשִׂ֥י אַמְסֶֽה׃
+יָגַ֤עְתִּי **׀** בְּֽאַנְחָתִ֗י אַשְׂחֶ֣ה בְכׇל־לַ֭יְלָה מִטָּתִ֑י בְּ֝דִמְעָתִ֗י עַרְשִׂ֥י אַמְסֶֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -987,7 +987,7 @@ The L rd has heard my plaint; the L rd shall accept my prayer.
 [https://torahapp.org/share/book/Psalms/r/6:11](https://torahapp.org/share/book/Psalms/r/6:11)
 
 
-יֵבֹ֤שׁוּ**׀** וְיִבָּהֲל֣וּ מְ֭אֹד כׇּל־אֹיְבָ֑י יָ֝שֻׁ֗בוּ יֵבֹ֥שׁוּ רָֽגַע׃{פ}
+יֵבֹ֤שׁוּ **׀** וְיִבָּהֲל֣וּ מְ֭אֹד כׇּל־אֹיְבָ֑י יָ֝שֻׁ֗בוּ יֵבֹ֥שׁוּ רָֽגַע׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1086,7 +1086,7 @@ If I repaid the man of my peace [(Saul, being at peace with me)], with evil, and
 [https://torahapp.org/share/book/Psalms/r/7:6](https://torahapp.org/share/book/Psalms/r/7:6)
 
 
-יִ֥רַדֹּֽף־אוֹיֵ֨ב**׀** נַפְשִׁ֡י וְיַשֵּׂ֗ג וְיִרְמֹ֣ס לָאָ֣רֶץ חַיָּ֑י וּכְבוֹדִ֓י**׀** לֶעָפָ֖ר יַשְׁכֵּ֣ן סֶֽלָה׃
+יִ֥רַדֹּֽף־אוֹיֵ֨ב **׀** נַפְשִׁ֡י וְיַשֵּׂ֗ג וְיִרְמֹ֣ס לָאָ֣רֶץ חַיָּ֑י וּכְבוֹדִ֓י **׀** לֶעָפָ֖ר יַשְׁכֵּ֣ן סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1102,7 +1102,7 @@ then let the foe [Yishbi in Nov (II Samuel 21:16)] pursue my soul and overtake m
 [https://torahapp.org/share/book/Psalms/r/7:7](https://torahapp.org/share/book/Psalms/r/7:7)
 
 
-ק֘וּמָ֤ה יְהֹוָ֨ה**׀** בְּאַפֶּ֗ךָ הִ֭נָּשֵׂא בְּעַבְר֣וֹת צוֹרְרָ֑י וְע֥וּרָה אֵ֝לַ֗י מִשְׁפָּ֥ט צִוִּֽיתָ׃
+ק֘וּמָ֤ה יְהֹוָ֨ה **׀** בְּאַפֶּ֗ךָ הִ֭נָּשֵׂא בְּעַבְר֣וֹת צוֹרְרָ֑י וְע֥וּרָה אֵ֝לַ֗י מִשְׁפָּ֥ט צִוִּֽיתָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1150,7 +1150,7 @@ O L rd, judge the peoples [with the afflictions intended for me.] Judge me [i.e.
 [https://torahapp.org/share/book/Psalms/r/7:10](https://torahapp.org/share/book/Psalms/r/7:10)
 
 
-יִגְמׇר־נָ֬א רַ֨ע**׀** רְשָׁעִים֮ וּתְכוֹנֵ֢ן צַ֫דִּ֥יק וּבֹחֵ֣ן לִ֭בּוֹת וּכְלָי֗וֹת אֱלֹהִ֥ים צַדִּֽיק׃
+יִגְמׇר־נָ֬א רַ֨ע **׀** רְשָׁעִים֮ וּתְכוֹנֵ֢ן צַ֫דִּ֥יק וּבֹחֵ֣ן לִ֭בּוֹת וּכְלָי֗וֹת אֱלֹהִ֥ים צַדִּֽיק׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1278,7 +1278,7 @@ His wrong will return to his head; his violence will descend upon his pate.
 [https://torahapp.org/share/book/Psalms/r/7:18](https://torahapp.org/share/book/Psalms/r/7:18)
 
 
-אוֹדֶ֣ה יְהֹוָ֣ה כְּצִדְק֑וֹ וַ֝אֲזַמְּרָ֗ה שֵֽׁם־יְהֹוָ֥ה עֶלְיֽוֹן׃{פ}
+אוֹדֶ֣ה יְהֹוָ֣ה כְּצִדְק֑וֹ וַ֝אֲזַמְּרָ֗ה שֵֽׁם־יְהֹוָ֥ה עֶלְיֽוֹן׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1329,7 +1329,7 @@ O L rd, our Master, how mighty is Your name in all the earth [(beyond the poor c
 [https://torahapp.org/share/book/Psalms/r/8:3](https://torahapp.org/share/book/Psalms/r/8:3)
 
 
-מִפִּ֤י עוֹלְלִ֨ים**׀** וְֽיֹנְקִים֮ יִסַּ֢דְתָּ֫ עֹ֥ז לְמַ֥עַן צוֹרְרֶ֑יךָ לְהַשְׁבִּ֥ית א֝וֹיֵ֗ב וּמִתְנַקֵּֽם׃
+מִפִּ֤י עוֹלְלִ֨ים **׀** וְֽיֹנְקִים֮ יִסַּ֢דְתָּ֫ עֹ֥ז לְמַ֥עַן צוֹרְרֶ֑יךָ לְהַשְׁבִּ֥ית א֝וֹיֵ֗ב וּמִתְנַקֵּֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1441,7 +1441,7 @@ The birds of heaven and the fish of the sea — he [man] crosses the paths of th
 [https://torahapp.org/share/book/Psalms/r/8:10](https://torahapp.org/share/book/Psalms/r/8:10)
 
 
-יְהֹוָ֥ה אֲדֹנֵ֑ינוּ מָה־אַדִּ֥יר שִׁ֝מְךָ֗ בְּכׇל־הָאָֽרֶץ׃{פ}
+יְהֹוָ֥ה אֲדֹנֵ֑ינוּ מָה־אַדִּ֥יר שִׁ֝מְךָ֗ בְּכׇל־הָאָֽרֶץ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1556,7 +1556,7 @@ Thou hast rebuked the nations, Thou hast destroyed the wicked, Thou hast blotted
 [https://torahapp.org/share/book/Psalms/r/9:7](https://torahapp.org/share/book/Psalms/r/9:7)
 
 
-הָֽאוֹיֵ֨ב**׀** תַּ֥מּוּ חֳרָב֗וֹת לָ֫נֶ֥צַח וְעָרִ֥ים נָתַ֑שְׁתָּ אָבַ֖ד זִכְרָ֣ם הֵֽמָּה׃
+הָֽאוֹיֵ֨ב **׀** תַּ֥מּוּ חֳרָב֗וֹת לָ֫נֶ֥צַח וְעָרִ֥ים נָתַ֑שְׁתָּ אָבַ֖ד זִכְרָ֣ם הֵֽמָּה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1716,7 +1716,7 @@ The nations are sunk down in the pit that they have made: in the net which they 
 [https://torahapp.org/share/book/Psalms/r/9:17](https://torahapp.org/share/book/Psalms/r/9:17)
 
 
-נ֤וֹדַ֨ע**׀** יְהֹוָה֮ מִשְׁפָּ֢ט עָ֫שָׂ֥ה בְּפֹ֣עַל כַּ֭פָּיו נוֹקֵ֣שׁ רָשָׁ֑ע הִגָּי֥וֹן סֶֽלָה׃
+נ֤וֹדַ֨ע **׀** יְהֹוָה֮ מִשְׁפָּ֢ט עָ֫שָׂ֥ה בְּפֹ֣עַל כַּ֭פָּיו נוֹקֵ֣שׁ רָשָׁ֑ע הִגָּי֥וֹן סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1780,7 +1780,7 @@ Arise, O L rd, [quickly, to do this]; let man [i.e., the wicked one] not [long] 
 [https://torahapp.org/share/book/Psalms/r/9:21](https://torahapp.org/share/book/Psalms/r/9:21)
 
 
-שִׁ֘יתָ֤ה יְהֹוָ֨ה**׀** מוֹרָ֗ה לָ֫הֶ֥ם יֵדְע֥וּ גוֹיִ֑ם אֱנ֖וֹשׁ הֵ֣מָּה סֶּֽלָה׃{פ}
+שִׁ֘יתָ֤ה יְהֹוָ֨ה **׀** מוֹרָ֗ה לָ֫הֶ֥ם יֵדְע֥וּ גוֹיִ֑ם אֱנ֖וֹשׁ הֵ֣מָּה סֶּֽלָה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1815,7 +1815,7 @@ Why, O L rd, do You stand at a distance? Why do You hide [Your eyes] to times of
 [https://torahapp.org/share/book/Psalms/r/10:2](https://torahapp.org/share/book/Psalms/r/10:2)
 
 
-בְּגַאֲוַ֣ת רָ֭שָׁע יִדְלַ֣ק עָנִ֑י יִתָּפְשׂ֓וּ**׀** בִּמְזִמּ֖וֹת ז֣וּ חָשָֽׁבוּ׃
+בְּגַאֲוַ֣ת רָ֭שָׁע יִדְלַ֣ק עָנִ֑י יִתָּפְשׂ֓וּ **׀** בִּמְזִמּ֖וֹת ז֣וּ חָשָֽׁבוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1831,7 +1831,7 @@ The evil-doer, in his pride, pursued the poor. They [the poor] are seized in the
 [https://torahapp.org/share/book/Psalms/r/10:3](https://torahapp.org/share/book/Psalms/r/10:3)
 
 
-כִּֽי־הִלֵּ֣ל רָ֭שָׁע עַל־תַּאֲוַ֣ת נַפְשׁ֑וֹ וּבֹצֵ֥עַ בֵּ֝רֵ֗ךְ נִ֘אֵ֥ץ׀יְהֹוָֽה׃
+כִּֽי־הִלֵּ֣ל רָ֭שָׁע עַל־תַּאֲוַ֣ת נַפְשׁ֑וֹ וּבֹצֵ֥עַ בֵּ֝רֵ֗ךְ נִ֘אֵ֥ץ ׀ יְהֹוָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1863,7 +1863,7 @@ The evil-doer, in the height of his vanity, [says to himself:] He [the L rd] wil
 [https://torahapp.org/share/book/Psalms/r/10:5](https://torahapp.org/share/book/Psalms/r/10:5)
 
 
-יָ֘חִ֤ילוּ דְרָכָ֨ו**׀** בְּכׇל־עֵ֗ת מָר֣וֹם מִ֭שְׁפָּטֶיךָ מִנֶּגְדּ֑וֹ כׇּל־צ֝וֹרְרָ֗יו יָפִ֥יחַ בָּהֶֽם׃
+יָ֘חִ֤ילוּ דְרָכָ֨ו **׀** בְּכׇל־עֵ֗ת מָר֣וֹם מִ֭שְׁפָּטֶיךָ מִנֶּגְדּ֑וֹ כׇּל־צ֝וֹרְרָ֗יו יָפִ֥יחַ בָּהֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1895,7 +1895,7 @@ He says in his heart: I will never fall. In all [of my] generations, evil will n
 [https://torahapp.org/share/book/Psalms/r/10:7](https://torahapp.org/share/book/Psalms/r/10:7)
 
 
-אָלָ֤ה**׀** פִּ֣יהוּ מָ֭לֵא וּמִרְמ֣וֹת וָתֹ֑ךְ תַּ֥חַת לְ֝שׁוֹנ֗וֹ עָמָ֥ל וָאָֽוֶן׃
+אָלָ֤ה **׀** פִּ֣יהוּ מָ֭לֵא וּמִרְמ֣וֹת וָתֹ֑ךְ תַּ֥חַת לְ֝שׁוֹנ֗וֹ עָמָ֥ל וָאָֽוֶן׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1911,7 +1911,7 @@ His mouth is full of [false] oaths, deceit, and guile. Vanity and wickedness is 
 [https://torahapp.org/share/book/Psalms/r/10:8](https://torahapp.org/share/book/Psalms/r/10:8)
 
 
-יֵשֵׁ֤ב**׀** בְּמַאְרַ֬ב חֲצֵרִ֗ים בַּֽ֭מִּסְתָּרִים יַהֲרֹ֣ג נָקִ֑י עֵ֝ינָ֗יו לְֽחֵלְכָ֥ה יִצְפֹּֽנוּ׃
+יֵשֵׁ֤ב **׀** בְּמַאְרַ֬ב חֲצֵרִ֗ים בַּֽ֭מִּסְתָּרִים יַהֲרֹ֣ג נָקִ֑י עֵ֝ינָ֗יו לְֽחֵלְכָ֥ה יִצְפֹּֽנוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1927,7 +1927,7 @@ He sits in the ambush of the courtyard and kills the clean one in concealment. H
 [https://torahapp.org/share/book/Psalms/r/10:9](https://torahapp.org/share/book/Psalms/r/10:9)
 
 
-יֶאֱרֹ֬ב בַּמִּסְתָּ֨ר**׀** כְּאַרְיֵ֬ה בְסֻכֹּ֗ה יֶ֭אֱרֹב לַחֲט֣וֹף עָנִ֑י יַחְטֹ֥ף עָ֝נִ֗י בְּמׇשְׁכ֥וֹ בְרִשְׁתּֽוֹ׃
+יֶאֱרֹ֬ב בַּמִּסְתָּ֨ר **׀** כְּאַרְיֵ֬ה בְסֻכֹּ֗ה יֶ֭אֱרֹב לַחֲט֣וֹף עָנִ֑י יַחְטֹ֥ף עָ֝נִ֗י בְּמׇשְׁכ֥וֹ בְרִשְׁתּֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1991,7 +1991,7 @@ Arise, O L rd, G d, lift up Your hand. Do not forget the humble.
 [https://torahapp.org/share/book/Psalms/r/10:13](https://torahapp.org/share/book/Psalms/r/10:13)
 
 
-עַל־מֶ֤ה**׀** נִאֵ֖ץ רָשָׁ֥ע׀אֱלֹהִ֑ים אָמַ֥ר בְּ֝לִבּ֗וֹ לֹ֣א תִדְרֹֽשׁ׃
+עַל־מֶ֤ה **׀** נִאֵ֖ץ רָשָׁ֥ע ׀ אֱלֹהִ֑ים אָמַ֥ר בְּ֝לִבּ֗וֹ לֹ֣א תִדְרֹֽשׁ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2007,7 +2007,7 @@ Why does the evil-doer despise G d in his heart? [Because] he says in his heart 
 [https://torahapp.org/share/book/Psalms/r/10:14](https://torahapp.org/share/book/Psalms/r/10:14)
 
 
-רָאִ֡תָה כִּי־אַתָּ֤ה**׀** עָ֘מָ֤ל וָכַ֨עַס**׀** תַּבִּיט֮ לָתֵ֢ת בְּיָ֫דֶ֥ךָ עָ֭לֶיךָ יַעֲזֹ֣ב חֵלֵ֑כָה יָ֝ת֗וֹם אַתָּ֤ה**׀** הָיִ֬יתָ עוֹזֵֽר׃
+רָאִ֡תָה כִּי־אַתָּ֤ה **׀** עָ֘מָ֤ל וָכַ֨עַס **׀** תַּבִּיט֮ לָתֵ֢ת בְּיָ֫דֶ֥ךָ עָ֭לֶיךָ יַעֲזֹ֣ב חֵלֵ֑כָה יָ֝ת֗וֹם אַתָּ֤ה **׀** הָיִ֬יתָ עוֹזֵֽר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2071,7 +2071,7 @@ The desire of the humble You have heard, O L rd; ready their hearts, let Your ea
 [https://torahapp.org/share/book/Psalms/r/10:18](https://torahapp.org/share/book/Psalms/r/10:18)
 
 
-לִשְׁפֹּ֥ט יָת֗וֹם וָ֫דָ֥ךְ בַּל־יוֹסִ֥יף ע֑וֹד לַעֲרֹ֥ץ אֱ֝נ֗וֹשׁ מִן־הָאָֽרֶץ׃{פ}
+לִשְׁפֹּ֥ט יָת֗וֹם וָ֫דָ֥ךְ בַּל־יוֹסִ֥יף ע֑וֹד לַעֲרֹ֥ץ אֱ֝נ֗וֹשׁ מִן־הָאָֽרֶץ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2090,7 +2090,7 @@ To execute judgment on behalf of the orphan and the broken [i.e., Israel], so th
 [https://torahapp.org/share/book/Psalms/r/11:1](https://torahapp.org/share/book/Psalms/r/11:1)
 
 
-לַמְנַצֵּ֗חַ לְדָ֫וִ֥ד בַּֽיהֹוָ֨ה**׀** חָסִ֗יתִי אֵ֭יךְ תֹּאמְר֣וּ לְנַפְשִׁ֑י (נודו) [נ֝֗וּדִי] הַרְכֶ֥ם צִפּֽוֹר׃
+לַמְנַצֵּ֗חַ לְדָ֫וִ֥ד בַּֽיהֹוָ֨ה **׀** חָסִ֗יתִי אֵ֭יךְ תֹּאמְר֣וּ לְנַפְשִׁ֑י (נודו) [נ֝֗וּדִי] הַרְכֶ֥ם צִפּֽוֹר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2138,7 +2138,7 @@ For the foundations [of the earth, i.e., the priests of the L rd] have been dest
 [https://torahapp.org/share/book/Psalms/r/11:4](https://torahapp.org/share/book/Psalms/r/11:4)
 
 
-יְהֹוָ֤ה**׀** בְּֽהֵ֘יכַ֤ל קׇדְשׁ֗וֹ יְהֹוָה֮ בַּשָּׁמַ֢יִם כִּ֫סְא֥וֹ עֵינָ֥יו יֶחֱז֑וּ עַפְעַפָּ֥יו יִ֝בְחֲנ֗וּ בְּנֵ֣י אָדָֽם׃
+יְהֹוָ֤ה **׀** בְּֽהֵ֘יכַ֤ל קׇדְשׁ֗וֹ יְהֹוָה֮ בַּשָּׁמַ֢יִם כִּ֫סְא֥וֹ עֵינָ֥יו יֶחֱז֑וּ עַפְעַפָּ֥יו יִ֝בְחֲנ֗וּ בְּנֵ֣י אָדָֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2186,7 +2186,7 @@ Upon the wicked he shall rain coals, fire and brimstone, and a scorching wind sh
 [https://torahapp.org/share/book/Psalms/r/11:7](https://torahapp.org/share/book/Psalms/r/11:7)
 
 
-כִּֽי־צַדִּ֣יק יְ֭הֹוָה צְדָק֣וֹת אָהֵ֑ב יָ֝שָׁ֗ר יֶחֱז֥וּ פָנֵֽימוֹ׃{פ}
+כִּֽי־צַדִּ֣יק יְ֭הֹוָה צְדָק֣וֹת אָהֵ֑ב יָ֝שָׁ֗ר יֶחֱז֥וּ פָנֵֽימוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2237,7 +2237,7 @@ Help me, O L rd, for the saintly one has ceased [from the world], for the faithf
 [https://torahapp.org/share/book/Psalms/r/12:3](https://torahapp.org/share/book/Psalms/r/12:3)
 
 
-שָׁ֤וְא**׀** יְֽדַבְּרוּ֮ אִ֤ישׁ אֶת־רֵ֫עֵ֥הוּ שְׂפַ֥ת חֲלָק֑וֹת בְּלֵ֖ב וָלֵ֣ב יְדַבֵּֽרוּ׃
+שָׁ֤וְא **׀** יְֽדַבְּרוּ֮ אִ֤ישׁ אֶת־רֵ֫עֵ֥הוּ שְׂפַ֥ת חֲלָק֑וֹת בְּלֵ֖ב וָלֵ֣ב יְדַבֵּֽרוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2269,7 +2269,7 @@ Let the L rd cut off all smoothed-over lips; the tongue that speaks great things
 [https://torahapp.org/share/book/Psalms/r/12:5](https://torahapp.org/share/book/Psalms/r/12:5)
 
 
-אֲשֶׁ֤ר אָמְר֨וּ**׀** לִלְשֹׁנֵ֣נוּ נַ֭גְבִּיר שְׂפָתֵ֣ינוּ אִתָּ֑נוּ מִ֖י אָד֣וֹן לָֽנוּ׃
+אֲשֶׁ֤ר אָמְר֨וּ **׀** לִלְשֹׁנֵ֣נוּ נַ֭גְבִּיר שְׂפָתֵ֣ינוּ אִתָּ֑נוּ מִ֖י אָד֣וֹן לָֽנוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2317,7 +2317,7 @@ The words of the L rd [(unlike those of men)] are pure words [(clear and endurin
 [https://torahapp.org/share/book/Psalms/r/12:8](https://torahapp.org/share/book/Psalms/r/12:8)
 
 
-אַתָּֽה־יְהֹוָ֥ה תִּשְׁמְרֵ֑ם תִּצְּרֶ֓נּוּ**׀** מִן־הַדּ֖וֹר ז֣וּ לְעוֹלָֽם׃
+אַתָּֽה־יְהֹוָ֥ה תִּשְׁמְרֵ֑ם תִּצְּרֶ֓נּוּ **׀** מִן־הַדּ֖וֹר ז֣וּ לְעוֹלָֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2333,7 +2333,7 @@ You, O L rd, shall keep them [the poor]; You shall guard them from [the pursuit 
 [https://torahapp.org/share/book/Psalms/r/12:9](https://torahapp.org/share/book/Psalms/r/12:9)
 
 
-סָבִ֗יב רְשָׁעִ֥ים יִתְהַלָּכ֑וּן כְּרֻ֥ם זֻ֝לּ֗וּת לִבְנֵ֥י אָדָֽם׃{פ}
+סָבִ֗יב רְשָׁעִ֥ים יִתְהַלָּכ֑וּן כְּרֻ֥ם זֻ֝לּ֗וּת לִבְנֵ֥י אָדָֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2368,7 +2368,7 @@ For the conductor, a psalm of David.
 [https://torahapp.org/share/book/Psalms/r/13:2](https://torahapp.org/share/book/Psalms/r/13:2)
 
 
-עַד־אָ֣נָה יְ֭הֹוָה תִּשְׁכָּחֵ֣נִי נֶ֑צַח עַד־אָ֓נָה**׀** תַּסְתִּ֖יר אֶת־פָּנֶ֣יךָ מִמֶּֽנִּי׃
+עַד־אָ֣נָה יְ֭הֹוָה תִּשְׁכָּחֵ֣נִי נֶ֑צַח עַד־אָ֓נָה **׀** תַּסְתִּ֖יר אֶת־פָּנֶ֣יךָ מִמֶּֽנִּי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2384,7 +2384,7 @@ How long [("How long" is stated four times, on behalf of all of Israel, alluding
 [https://torahapp.org/share/book/Psalms/r/13:3](https://torahapp.org/share/book/Psalms/r/13:3)
 
 
-עַד־אָ֨נָה אָשִׁ֪ית עֵצ֡וֹת בְּנַפְשִׁ֗י יָג֣וֹן בִּלְבָבִ֣י יוֹמָ֑ם עַד־אָ֓נָה**׀** יָר֖וּם אֹיְבִ֣י עָלָֽי׃
+עַד־אָ֨נָה אָשִׁ֪ית עֵצ֡וֹת בְּנַפְשִׁ֗י יָג֣וֹן בִּלְבָבִ֣י יוֹמָ֑ם עַד־אָ֓נָה **׀** יָר֖וּם אֹיְבִ֣י עָלָֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2432,7 +2432,7 @@ Lest my foe say: I have prevailed against him; [lest] my oppressors rejoice when
 [https://torahapp.org/share/book/Psalms/r/13:6](https://torahapp.org/share/book/Psalms/r/13:6)
 
 
-וַאֲנִ֤י**׀** בְּחַסְדְּךָ֣ בָטַחְתִּי֮ יָ֤גֵ֥ל לִבִּ֗י בִּישׁוּעָ֫תֶ֥ךָ אָשִׁ֥ירָה לַֽיהֹוָ֑ה כִּ֖י גָמַ֣ל עָלָֽי׃{פ}
+וַאֲנִ֤י **׀** בְּחַסְדְּךָ֣ בָטַחְתִּי֮ יָ֤גֵ֥ל לִבִּ֗י בִּישׁוּעָ֫תֶ֥ךָ אָשִׁ֥ירָה לַֽיהֹוָ֑ה כִּ֖י גָמַ֣ל עָלָֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2515,7 +2515,7 @@ Did they not know, all the workers of iniquity, [what would befall them]? The de
 [https://torahapp.org/share/book/Psalms/r/14:5](https://torahapp.org/share/book/Psalms/r/14:5)
 
 
-שָׁ֤ם**׀** פָּ֣חֲדוּ פָ֑חַד כִּֽי־אֱ֝לֹהִ֗ים בְּד֣וֹר צַדִּֽיק׃
+שָׁ֤ם **׀** פָּ֣חֲדוּ פָ֑חַד כִּֽי־אֱ֝לֹהִ֗ים בְּד֣וֹר צַדִּֽיק׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2547,7 +2547,7 @@ You [(the wicked)] despise the counsel of the poor one [Israel], for the L rd is
 [https://torahapp.org/share/book/Psalms/r/14:7](https://torahapp.org/share/book/Psalms/r/14:7)
 
 
-מִ֥י־יִתֵּ֣ן מִצִּיּוֹן֮ יְשׁוּעַ֢ת יִשְׂרָ֫אֵ֥ל בְּשׁ֣וּב יְ֭הֹוָה שְׁב֣וּת עַמּ֑וֹ יָגֵ֥ל יַ֝עֲקֹ֗ב יִשְׂמַ֥ח יִשְׂרָאֵֽל׃{פ}
+מִ֥י־יִתֵּ֣ן מִצִּיּוֹן֮ יְשׁוּעַ֢ת יִשְׂרָ֫אֵ֥ל בְּשׁ֣וּב יְ֭הֹוָה שְׁב֣וּת עַמּ֑וֹ יָגֵ֥ל יַ֝עֲקֹ֗ב יִשְׂמַ֥ח יִשְׂרָאֵֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2598,7 +2598,7 @@ He who walks in innocence and does righteousness and speaks truth in his heart [
 [https://torahapp.org/share/book/Psalms/r/15:3](https://torahapp.org/share/book/Psalms/r/15:3)
 
 
-לֹֽא־רָגַ֨ל**׀** עַל־לְשֹׁנ֗וֹ לֹא־עָשָׂ֣ה לְרֵעֵ֣הוּ רָעָ֑ה וְ֝חֶרְפָּ֗ה לֹא־נָשָׂ֥א עַל־קְרֹבֽוֹ׃
+לֹֽא־רָגַ֨ל **׀** עַל־לְשֹׁנ֗וֹ לֹא־עָשָׂ֣ה לְרֵעֵ֣הוּ רָעָ֑ה וְ֝חֶרְפָּ֗ה לֹא־נָשָׂ֥א עַל־קְרֹבֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2614,7 +2614,7 @@ On whose tongue there is no slander, who does his neighbor no evil, and who does
 [https://torahapp.org/share/book/Psalms/r/15:4](https://torahapp.org/share/book/Psalms/r/15:4)
 
 
-נִבְזֶ֤ה**׀** בְּֽעֵ֘ינָ֤יו נִמְאָ֗ס וְאֶת־יִרְאֵ֣י יְהֹוָ֣ה יְכַבֵּ֑ד נִשְׁבַּ֥ע לְ֝הָרַ֗ע וְלֹ֣א יָמִֽר׃
+נִבְזֶ֤ה **׀** בְּֽעֵ֘ינָ֤יו נִמְאָ֗ס וְאֶת־יִרְאֵ֣י יְהֹוָ֣ה יְכַבֵּ֑ד נִשְׁבַּ֥ע לְ֝הָרַ֗ע וְלֹ֣א יָמִֽר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2630,7 +2630,7 @@ In whose eyes is despised one who is despicable [in his deeds], who honors those
 [https://torahapp.org/share/book/Psalms/r/15:5](https://torahapp.org/share/book/Psalms/r/15:5)
 
 
-כַּסְפּ֤וֹ**׀** לֹא־נָתַ֣ן בְּנֶשֶׁךְ֮ וְשֹׁ֥חַד עַל־נָקִ֗י לֹ֥א־לָ֫קָ֥ח עֹֽשֵׂה־אֵ֑לֶּה לֹ֖א יִמּ֣וֹט לְעוֹלָֽם׃{פ}
+כַּסְפּ֤וֹ **׀** לֹא־נָתַ֣ן בְּנֶשֶׁךְ֮ וְשֹׁ֥חַד עַל־נָקִ֗י לֹ֥א־לָ֫קָ֥ח עֹֽשֵׂה־אֵ֑לֶּה לֹ֖א יִמּ֣וֹט לְעוֹלָֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2777,7 +2777,7 @@ I have set the L rd constantly before me [(i.e., In all of my acts I have placed
 [https://torahapp.org/share/book/Psalms/r/16:9](https://torahapp.org/share/book/Psalms/r/16:9)
 
 
-לָכֵ֤ן**׀** שָׂמַ֣ח לִ֭בִּי וַיָּ֣גֶל כְּבוֹדִ֑י אַף־בְּ֝שָׂרִ֗י יִשְׁכֹּ֥ן לָבֶֽטַח׃
+לָכֵ֤ן **׀** שָׂמַ֣ח לִ֭בִּי וַיָּ֣גֶל כְּבוֹדִ֑י אַף־בְּ֝שָׂרִ֗י יִשְׁכֹּ֥ן לָבֶֽטַח׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2793,7 +2793,7 @@ Therefore, [(because I am confident that You will not forsake me [viz. II Samuel
 [https://torahapp.org/share/book/Psalms/r/16:10](https://torahapp.org/share/book/Psalms/r/16:10)
 
 
-כִּ֤י**׀** לֹא־תַעֲזֹ֣ב נַפְשִׁ֣י לִשְׁא֑וֹל לֹֽא־תִתֵּ֥ן חֲ֝סִידְךָ֗ לִרְא֥וֹת שָֽׁחַת׃
+כִּ֤י **׀** לֹא־תַעֲזֹ֣ב נַפְשִׁ֣י לִשְׁא֑וֹל לֹֽא־תִתֵּ֥ן חֲ֝סִידְךָ֗ לִרְא֥וֹת שָֽׁחַת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2809,7 +2809,7 @@ For You will not abandon my soul to the grave; You will not allow Your saint to 
 [https://torahapp.org/share/book/Psalms/r/16:11](https://torahapp.org/share/book/Psalms/r/16:11)
 
 
-תּֽוֹדִיעֵנִי֮ אֹ֤רַח חַ֫יִּ֥ים שֹׂ֣בַע שְׂ֭מָחוֹת אֶת־פָּנֶ֑יךָ נְעִמ֖וֹת בִּימִינְךָ֣ נֶֽצַח׃{פ}
+תּֽוֹדִיעֵנִי֮ אֹ֤רַח חַ֫יִּ֥ים שֹׂ֣בַע שְׂ֭מָחוֹת אֶת־פָּנֶ֑יךָ נְעִמ֖וֹת בִּימִינְךָ֣ נֶֽצַח׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2828,7 +2828,7 @@ You will instruct me in the path of [eternal] life, to be sated with the joys be
 [https://torahapp.org/share/book/Psalms/r/17:1](https://torahapp.org/share/book/Psalms/r/17:1)
 
 
-תְּפִלָּ֗ה לְדָ֫וִ֥ד שִׁמְעָ֤ה יְהֹוָ֨ה**׀** צֶ֗דֶק הַקְשִׁ֥יבָה רִנָּתִ֗י הַאֲזִ֥ינָה תְפִלָּתִ֑י בְּ֝לֹ֗א שִׂפְתֵ֥י מִרְמָֽה׃
+תְּפִלָּ֗ה לְדָ֫וִ֥ד שִׁמְעָ֤ה יְהֹוָ֨ה **׀** צֶ֗דֶק הַקְשִׁ֥יבָה רִנָּתִ֗י הַאֲזִ֥ינָה תְפִלָּתִ֑י בְּ֝לֹ֗א שִׂפְתֵ֥י מִרְמָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2860,7 +2860,7 @@ Let my judgment depart from You [i.e., Let those transgressions for which I dese
 [https://torahapp.org/share/book/Psalms/r/17:3](https://torahapp.org/share/book/Psalms/r/17:3)
 
 
-בָּ֘חַ֤נְתָּ לִבִּ֨י**׀** פָּ֘קַ֤דְתָּ לַּ֗יְלָה צְרַפְתַּ֥נִי בַל־תִּמְצָ֑א זַ֝מֹּתִ֗י בַּל־יַעֲבׇר־פִּֽי׃
+בָּ֘חַ֤נְתָּ לִבִּ֨י **׀** פָּ֘קַ֤דְתָּ לַּ֗יְלָה צְרַפְתַּ֥נִי בַל־תִּמְצָ֑א זַ֝מֹּתִ֗י בַּל־יַעֲבׇר־פִּֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3036,7 +3036,7 @@ Arise, O L rd, confront him; humble him; save my soul from the evil-doer, Your s
 [https://torahapp.org/share/book/Psalms/r/17:14](https://torahapp.org/share/book/Psalms/r/17:14)
 
 
-מִ֥מְתִֽים־יָדְךָ֨**׀** יְהֹוָ֡ה מִֽמְתִ֬ים מֵחֶ֗לֶד חֶלְקָ֥ם בַּֽחַיִּים֮ (וצפינך) [וּֽצְפוּנְךָ֮] תְּמַלֵּ֢א בִ֫טְנָ֥ם יִשְׂבְּע֥וּ בָנִ֑ים וְהִנִּ֥יחוּ יִ֝תְרָ֗ם לְעוֹלְלֵיהֶֽם׃
+מִ֥מְתִֽים־יָדְךָ֨ **׀** יְהֹוָ֡ה מִֽמְתִ֬ים מֵחֶ֗לֶד חֶלְקָ֥ם בַּֽחַיִּים֮ (וצפינך) [וּֽצְפוּנְךָ֮] תְּמַלֵּ֢א בִ֫טְנָ֥ם יִשְׂבְּע֥וּ בָנִ֑ים וְהִנִּ֥יחוּ יִ֝תְרָ֗ם לְעוֹלְלֵיהֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3052,7 +3052,7 @@ from men, by Thy hand, O Lord, from men whose portion in life is of the world, a
 [https://torahapp.org/share/book/Psalms/r/17:15](https://torahapp.org/share/book/Psalms/r/17:15)
 
 
-אֲנִ֗י בְּ֭צֶדֶק אֶחֱזֶ֣ה פָנֶ֑יךָ אֶשְׂבְּעָ֥ה בְ֝הָקִ֗יץ תְּמוּנָתֶֽךָ׃{פ}
+אֲנִ֗י בְּ֭צֶדֶק אֶחֱזֶ֣ה פָנֶ֑יךָ אֶשְׂבְּעָ֥ה בְ֝הָקִ֗יץ תְּמוּנָתֶֽךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3071,7 +3071,7 @@ I, in righteousness, will see Your face; I will be sated with Your image at the 
 [https://torahapp.org/share/book/Psalms/r/18:1](https://torahapp.org/share/book/Psalms/r/18:1)
 
 
-לַמְנַצֵּ֤חַ**׀** לְעֶ֥בֶד יְהֹוָ֗ה לְדָ֫וִ֥ד אֲשֶׁ֤ר דִּבֶּ֨ר**׀** לַיהֹוָ֗ה אֶת־דִּ֭בְרֵי הַשִּׁירָ֣ה הַזֹּ֑את בְּי֤וֹם הִֽצִּיל־יְהֹוָ֘ה־אוֹת֥וֹ מִכַּ֥ף כׇּל־אֹ֝יְבָ֗יו וּמִיַּ֥ד שָׁאֽוּל׃
+לַמְנַצֵּ֤חַ **׀** לְעֶ֥בֶד יְהֹוָ֗ה לְדָ֫וִ֥ד אֲשֶׁ֤ר דִּבֶּ֨ר **׀** לַיהֹוָ֗ה אֶת־דִּ֭בְרֵי הַשִּׁירָ֣ה הַזֹּ֑את בְּי֤וֹם הִֽצִּיל־יְהֹוָ֘ה־אוֹת֥וֹ מִכַּ֥ף כׇּל־אֹ֝יְבָ֗יו וּמִיַּ֥ד שָׁאֽוּל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3103,7 +3103,7 @@ He said: I love You, O L rd of my strength.
 [https://torahapp.org/share/book/Psalms/r/18:3](https://torahapp.org/share/book/Psalms/r/18:3)
 
 
-יְהֹוָ֤ה**׀** סַ֥לְעִ֥י וּמְצוּדָתִ֗י וּמְפַ֫לְטִ֥י אֵלִ֣י צ֭וּרִי אֶֽחֱסֶה־בּ֑וֹ מָֽגִנִּ֥י וְקֶֽרֶן־יִ֝שְׁעִ֗י מִשְׂגַּבִּֽי׃
+יְהֹוָ֤ה **׀** סַ֥לְעִ֥י וּמְצוּדָתִ֗י וּמְפַ֫לְטִ֥י אֵלִ֣י צ֭וּרִי אֶֽחֱסֶה־בּ֑וֹ מָֽגִנִּ֥י וְקֶֽרֶן־יִ֝שְׁעִ֗י מִשְׂגַּבִּֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3167,7 +3167,7 @@ Bands of sheol have surrounded me; the snares of death have confronted me.
 [https://torahapp.org/share/book/Psalms/r/18:7](https://torahapp.org/share/book/Psalms/r/18:7)
 
 
-בַּצַּר־לִ֤י**׀** אֶ֥קְרָ֣א יְהֹוָה֮ וְאֶל־אֱלֹהַ֢י אֲשַׁ֫וֵּ֥עַ יִשְׁמַ֣ע מֵהֵיכָל֣וֹ קוֹלִ֑י וְ֝שַׁוְעָתִ֗י לְפָנָ֤יו**׀** תָּב֬וֹא בְאׇזְנָֽיו׃
+בַּצַּר־לִ֤י **׀** אֶ֥קְרָ֣א יְהֹוָה֮ וְאֶל־אֱלֹהַ֢י אֲשַׁ֫וֵּ֥עַ יִשְׁמַ֣ע מֵהֵיכָל֣וֹ קוֹלִ֑י וְ֝שַׁוְעָתִ֗י לְפָנָ֤יו **׀** תָּב֬וֹא בְאׇזְנָֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3183,7 +3183,7 @@ When I was [thus] afflicted, I called to the L rd and I cried out to G d. He hea
 [https://torahapp.org/share/book/Psalms/r/18:8](https://torahapp.org/share/book/Psalms/r/18:8)
 
 
-וַתִּגְעַ֬שׁ וַתִּרְעַ֨שׁ**׀** הָאָ֗רֶץ וּמוֹסְדֵ֣י הָרִ֣ים יִרְגָּ֑זוּ וַ֝יִּתְגָּֽעֲשׁ֗וּ כִּי־חָ֥רָה לֽוֹ׃
+וַתִּגְעַ֬שׁ וַתִּרְעַ֨שׁ **׀** הָאָ֗רֶץ וּמוֹסְדֵ֣י הָרִ֣ים יִרְגָּ֑זוּ וַ֝יִּתְגָּֽעֲשׁ֗וּ כִּי־חָ֥רָה לֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3199,7 +3199,7 @@ The earth trembled and rumbled and the foundations of the mountains shook and sh
 [https://torahapp.org/share/book/Psalms/r/18:9](https://torahapp.org/share/book/Psalms/r/18:9)
 
 
-עָ֘לָ֤ה עָשָׁ֨ן**׀** בְּאַפּ֗וֹ וְאֵשׁ־מִפִּ֥יו תֹּאכֵ֑ל גֶּ֝חָלִ֗ים בָּעֲר֥וּ מִמֶּֽנּוּ׃
+עָ֘לָ֤ה עָשָׁ֨ן **׀** בְּאַפּ֗וֹ וְאֵשׁ־מִפִּ֥יו תֹּאכֵ֑ל גֶּ֝חָלִ֗ים בָּעֲר֥וּ מִמֶּֽנּוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3247,7 +3247,7 @@ And He rode on a cherub and flew; He soared on the wings of the wind.
 [https://torahapp.org/share/book/Psalms/r/18:12](https://torahapp.org/share/book/Psalms/r/18:12)
 
 
-יָ֤שֶׁת־חֹ֨שֶׁךְ**׀** סִתְר֗וֹ סְבִֽיבוֹתָ֥יו סֻכָּת֑וֹ חֶשְׁכַת־מַ֝֗יִם עָבֵ֥י שְׁחָקִֽים׃
+יָ֤שֶׁת־חֹ֨שֶׁךְ **׀** סִתְר֗וֹ סְבִֽיבוֹתָ֥יו סֻכָּת֑וֹ חֶשְׁכַת־מַ֝֗יִם עָבֵ֥י שְׁחָקִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3279,7 +3279,7 @@ From the brightness before Him [i.e., which emanates from Him], His thick clouds
 [https://torahapp.org/share/book/Psalms/r/18:14](https://torahapp.org/share/book/Psalms/r/18:14)
 
 
-וַיַּרְעֵ֬ם בַּשָּׁמַ֨יִם**׀** יְֽהֹוָ֗ה וְ֭עֶלְיוֹן יִתֵּ֣ן קֹל֑וֹ בָּ֝רָ֗ד וְגַֽחֲלֵי־אֵֽשׁ׃
+וַיַּרְעֵ֬ם בַּשָּׁמַ֨יִם **׀** יְֽהֹוָ֗ה וְ֭עֶלְיוֹן יִתֵּ֣ן קֹל֑וֹ בָּ֝רָ֗ד וְגַֽחֲלֵי־אֵֽשׁ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3311,7 +3311,7 @@ And He sent forth His arrows and scattered them [(the Egyptians)]; and He darted
 [https://torahapp.org/share/book/Psalms/r/18:16](https://torahapp.org/share/book/Psalms/r/18:16)
 
 
-וַיֵּ֤רָא֨וּ**׀** אֲפִ֥יקֵי מַ֗יִם וַֽיִּגָּלוּ֮ מוֹסְד֢וֹת תֵּ֫בֵ֥ל מִגַּעֲרָ֣תְךָ֣ יְהֹוָ֑ה מִ֝נִּשְׁמַ֗ת ר֣וּחַ אַפֶּֽךָ׃
+וַיֵּ֤רָא֨וּ **׀** אֲפִ֥יקֵי מַ֗יִם וַֽיִּגָּלוּ֮ מוֹסְד֢וֹת תֵּ֫בֵ֥ל מִגַּעֲרָ֣תְךָ֣ יְהֹוָ֑ה מִ֝נִּשְׁמַ֗ת ר֣וּחַ אַפֶּֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3551,7 +3551,7 @@ For by You [i.e., trusting in You] do I run upon a troop; by my G d do I scale t
 [https://torahapp.org/share/book/Psalms/r/18:31](https://torahapp.org/share/book/Psalms/r/18:31)
 
 
-הָאֵל֮ תָּמִ֢ים דַּ֫רְכּ֥וֹ אִמְרַֽת־יְהֹוָ֥ה צְרוּפָ֑ה מָגֵ֥ן ה֝֗וּא לְכֹ֤ל**׀** הַחֹסִ֬ים בּֽוֹ׃
+הָאֵל֮ תָּמִ֢ים דַּ֫רְכּ֥וֹ אִמְרַֽת־יְהֹוָ֥ה צְרוּפָ֑ה מָגֵ֥ן ה֝֗וּא לְכֹ֤ל **׀** הַחֹסִ֬ים בּֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3855,7 +3855,7 @@ You deliver me from my foes. You raise me above those who rise against me. You r
 [https://torahapp.org/share/book/Psalms/r/18:50](https://torahapp.org/share/book/Psalms/r/18:50)
 
 
-עַל־כֵּ֤ן**׀** אוֹדְךָ֖ בַגּוֹיִ֥ם׀יְהֹוָ֑ה וּלְשִׁמְךָ֥ אֲזַמֵּֽרָה׃
+עַל־כֵּ֤ן **׀** אוֹדְךָ֖ בַגּוֹיִ֥ם ׀ יְהֹוָ֑ה וּלְשִׁמְךָ֥ אֲזַמֵּֽרָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3871,7 +3871,7 @@ I shall, therefore, praise You among the nations, O L rd, and to Your name shall
 [https://torahapp.org/share/book/Psalms/r/18:51](https://torahapp.org/share/book/Psalms/r/18:51)
 
 
-מַגְדִּל֮ יְשׁוּע֢וֹת מַ֫לְכּ֥וֹ וְעֹ֤שֶׂה חֶ֨סֶד**׀** לִמְשִׁיח֗וֹ לְדָוִ֥ד וּלְזַרְע֗וֹ עַד־עוֹלָֽם׃{פ}
+מַגְדִּל֮ יְשׁוּע֢וֹת מַ֫לְכּ֥וֹ וְעֹ֤שֶׂה חֶ֨סֶד **׀** לִמְשִׁיח֗וֹ לְדָוִ֥ד וּלְזַרְע֗וֹ עַד־עוֹלָֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3954,7 +3954,7 @@ There is no speech nor are there words; their voice is not heard.
 [https://torahapp.org/share/book/Psalms/r/19:5](https://torahapp.org/share/book/Psalms/r/19:5)
 
 
-בְּכׇל־הָאָ֨רֶץ**׀** יָ֘צָ֤א קַוָּ֗ם וּבִקְצֵ֣ה תֵ֭בֵל מִלֵּיהֶ֑ם לַ֝שֶּׁ֗מֶשׁ שָֽׂם־אֹ֥הֶל בָּהֶֽם׃
+בְּכׇל־הָאָ֨רֶץ **׀** יָ֘צָ֤א קַוָּ֗ם וּבִקְצֵ֣ה תֵ֭בֵל מִלֵּיהֶ֑ם לַ֝שֶּׁ֗מֶשׁ שָֽׂם־אֹ֥הֶל בָּהֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3986,7 +3986,7 @@ And it [the sun] is like a groom going forth from his canopy [(to shine upon the
 [https://torahapp.org/share/book/Psalms/r/19:7](https://torahapp.org/share/book/Psalms/r/19:7)
 
 
-מִקְצֵ֤ה הַשָּׁמַ֨יִם**׀** מֽוֹצָא֗וֹ וּתְקוּפָת֥וֹ עַל־קְצוֹתָ֑ם וְאֵ֥ין נִ֝סְתָּ֗ר מֵחַמָּתֽוֹ׃
+מִקְצֵ֤ה הַשָּׁמַ֨יִם **׀** מֽוֹצָא֗וֹ וּתְקוּפָת֥וֹ עַל־קְצוֹתָ֑ם וְאֵ֥ין נִ֝סְתָּ֗ר מֵחַמָּתֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4034,7 +4034,7 @@ The commandments of the L rd are just; they rejoice the heart. The mitzvoth of t
 [https://torahapp.org/share/book/Psalms/r/19:10](https://torahapp.org/share/book/Psalms/r/19:10)
 
 
-יִרְאַ֤ת יְהֹוָ֨ה**׀** טְהוֹרָה֮ עוֹמֶ֢דֶת לָ֫עַ֥ד מִֽשְׁפְּטֵי־יְהֹוָ֥ה אֱמֶ֑ת צָֽדְק֥וּ יַחְדָּֽו׃
+יִרְאַ֤ת יְהֹוָ֨ה **׀** טְהוֹרָה֮ עוֹמֶ֢דֶת לָ֫עַ֥ד מִֽשְׁפְּטֵי־יְהֹוָ֥ה אֱמֶ֑ת צָֽדְק֥וּ יַחְדָּֽו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4098,7 +4098,7 @@ Who can discern errors? cleanse Thou me from secret faults.
 [https://torahapp.org/share/book/Psalms/r/19:14](https://torahapp.org/share/book/Psalms/r/19:14)
 
 
-גַּ֤ם מִזֵּדִ֨ים**׀** חֲשֹׂ֬ךְ עַבְדֶּ֗ךָ אַֽל־יִמְשְׁלוּ־בִ֣י אָ֣ז אֵיתָ֑ם וְ֝נִקֵּ֗יתִי מִפֶּ֥שַֽׁע רָֽב׃
+גַּ֤ם מִזֵּדִ֨ים **׀** חֲשֹׂ֬ךְ עַבְדֶּ֗ךָ אַֽל־יִמְשְׁלוּ־בִ֣י אָ֣ז אֵיתָ֑ם וְ֝נִקֵּ֗יתִי מִפֶּ֥שַֽׁע רָֽב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4114,7 +4114,7 @@ From willful sins, too, spare You servant, so that they not rule over me [(by th
 [https://torahapp.org/share/book/Psalms/r/19:15](https://torahapp.org/share/book/Psalms/r/19:15)
 
 
-יִ֥הְיֽוּ־לְרָצ֨וֹן**׀** אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃{פ}
+יִ֥הְיֽוּ־לְרָצ֨וֹן **׀** אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -4149,7 +4149,7 @@ For the conductor, a psalm of David.
 [https://torahapp.org/share/book/Psalms/r/20:2](https://torahapp.org/share/book/Psalms/r/20:2)
 
 
-יַֽעַנְךָ֣ יְ֭הֹוָה בְּי֣וֹם צָרָ֑ה יְ֝שַׂגֶּבְךָ֗ שֵׁ֤ם**׀** אֱלֹהֵ֬י יַעֲקֹֽב׃
+יַֽעַנְךָ֣ יְ֭הֹוָה בְּי֣וֹם צָרָ֑ה יְ֝שַׂגֶּבְךָ֗ שֵׁ֤ם **׀** אֱלֹהֵ֬י יַעֲקֹֽב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4213,7 +4213,7 @@ May He grant you the desires of your heart, and may He fulfill all of your couns
 [https://torahapp.org/share/book/Psalms/r/20:6](https://torahapp.org/share/book/Psalms/r/20:6)
 
 
-נְרַנְּנָ֤ה**׀** בִּ֘ישׁ֤וּעָתֶ֗ךָ וּבְשֵֽׁם־אֱלֹהֵ֥ינוּ נִדְגֹּ֑ל יְמַלֵּ֥א יְ֝הֹוָ֗ה כׇּל־מִשְׁאֲלוֹתֶֽיךָ׃
+נְרַנְּנָ֤ה **׀** בִּ֘ישׁ֤וּעָתֶ֗ךָ וּבְשֵֽׁם־אֱלֹהֵ֥ינוּ נִדְגֹּ֑ל יְמַלֵּ֥א יְ֝הֹוָ֗ה כׇּל־מִשְׁאֲלוֹתֶֽיךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4229,7 +4229,7 @@ We shall [all] sing [praise to the L rd] at your salvation [(that of Yoav and Is
 [https://torahapp.org/share/book/Psalms/r/20:7](https://torahapp.org/share/book/Psalms/r/20:7)
 
 
-עַתָּ֤ה יָדַ֗עְתִּי כִּ֤י הוֹשִׁ֥יעַ׀יְהֹוָ֗ה מְשִׁ֫יח֥וֹ יַ֭עֲנֵהוּ מִשְּׁמֵ֣י קׇדְשׁ֑וֹ בִּ֝גְבֻר֗וֹת יֵ֣שַׁע יְמִינֽוֹ׃
+עַתָּ֤ה יָדַ֗עְתִּי כִּ֤י הוֹשִׁ֥יעַ ׀ יְהֹוָ֗ה מְשִׁ֫יח֥וֹ יַ֭עֲנֵהוּ מִשְּׁמֵ֣י קׇדְשׁ֑וֹ בִּ֝גְבֻר֗וֹת יֵ֣שַׁע יְמִינֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4245,7 +4245,7 @@ Now I know that the Lord saves his anointed; that he answers him from his holy h
 [https://torahapp.org/share/book/Psalms/r/20:8](https://torahapp.org/share/book/Psalms/r/20:8)
 
 
-אֵ֣לֶּה בָ֭רֶכֶב וְאֵ֣לֶּה בַסּוּסִ֑ים וַאֲנַ֓חְנוּ**׀** בְּשֵׁם־יְהֹוָ֖ה אֱלֹהֵ֣ינוּ נַזְכִּֽיר׃
+אֵ֣לֶּה בָ֭רֶכֶב וְאֵ֣לֶּה בַסּוּסִ֑ים וַאֲנַ֓חְנוּ **׀** בְּשֵׁם־יְהֹוָ֖ה אֱלֹהֵ֣ינוּ נַזְכִּֽיר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4277,7 +4277,7 @@ They bow down and fall, and we rise up and triumph.
 [https://torahapp.org/share/book/Psalms/r/20:10](https://torahapp.org/share/book/Psalms/r/20:10)
 
 
-יְהֹוָ֥ה הוֹשִׁ֑יעָה הַ֝מֶּ֗לֶךְ יַעֲנֵ֥נוּ בְיוֹם־קׇרְאֵֽנוּ׃{פ}
+יְהֹוָ֥ה הוֹשִׁ֑יעָה הַ֝מֶּ֗לֶךְ יַעֲנֵ֥נוּ בְיוֹם־קׇרְאֵֽנוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -4360,7 +4360,7 @@ For [(before he even asked)] You preceded him [(i.e., his asking)] with blessing
 [https://torahapp.org/share/book/Psalms/r/21:5](https://torahapp.org/share/book/Psalms/r/21:5)
 
 
-חַיִּ֤ים**׀** שָׁאַ֣ל מִ֭מְּךָ נָתַ֣תָּה לּ֑וֹ אֹ֥רֶךְ יָ֝מִ֗ים עוֹלָ֥ם וָעֶֽד׃
+חַיִּ֤ים **׀** שָׁאַ֣ל מִ֭מְּךָ נָתַ֣תָּה לּ֑וֹ אֹ֥רֶךְ יָ֝מִ֗ים עוֹלָ֥ם וָעֶֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4440,7 +4440,7 @@ Bring Your hand [i.e., Your blows] upon all of Your foes; bring Your right hand 
 [https://torahapp.org/share/book/Psalms/r/21:10](https://torahapp.org/share/book/Psalms/r/21:10)
 
 
-תְּשִׁיתֵ֤מוֹ**׀** כְּתַנּ֥וּר אֵשׁ֮ לְעֵ֢ת פָּ֫נֶ֥יךָ יְ֭הֹוָה בְּאַפּ֣וֹ יְבַלְּעֵ֑ם וְֽתֹאכְלֵ֥ם אֵֽשׁ׃
+תְּשִׁיתֵ֤מוֹ **׀** כְּתַנּ֥וּר אֵשׁ֮ לְעֵ֢ת פָּ֫נֶ֥יךָ יְ֭הֹוָה בְּאַפּ֣וֹ יְבַלְּעֵ֑ם וְֽתֹאכְלֵ֥ם אֵֽשׁ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4504,7 +4504,7 @@ For You will make them a portion [(to be divided among Israel [viz. Isaiah 23:18
 [https://torahapp.org/share/book/Psalms/r/21:14](https://torahapp.org/share/book/Psalms/r/21:14)
 
 
-ר֣וּמָה יְהֹוָ֣ה בְּעֻזֶּ֑ךָ נָשִׁ֥ירָה וּֽ֝נְזַמְּרָ֗ה גְּבוּרָתֶֽךָ׃{פ}
+ר֣וּמָה יְהֹוָ֣ה בְּעֻזֶּ֑ךָ נָשִׁ֥ירָה וּֽ֝נְזַמְּרָ֗ה גְּבוּרָתֶֽךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -4763,7 +4763,7 @@ I have been poured out as water and all my bones have been scattered. My heart h
 [https://torahapp.org/share/book/Psalms/r/22:16](https://torahapp.org/share/book/Psalms/r/22:16)
 
 
-יָ֘בֵ֤שׁ כַּחֶ֨רֶשׂ**׀** כֹּחִ֗י וּ֭לְשׁוֹנִי מֻדְבָּ֣ק מַלְקוֹחָ֑י וְֽלַעֲפַר־מָ֥וֶת תִּשְׁפְּתֵֽנִי׃
+יָ֘בֵ֤שׁ כַּחֶ֨רֶשׂ **׀** כֹּחִ֗י וּ֭לְשׁוֹנִי מֻדְבָּ֣ק מַלְקוֹחָ֑י וְֽלַעֲפַר־מָ֥וֶת תִּשְׁפְּתֵֽנִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4891,7 +4891,7 @@ I will declare Thy name to my brethren: in the midst of the congregation I will 
 [https://torahapp.org/share/book/Psalms/r/22:24](https://torahapp.org/share/book/Psalms/r/22:24)
 
 
-יִרְאֵ֤י יְהֹוָ֨ה**׀** הַֽלְל֗וּהוּ כׇּל־זֶ֣רַע יַעֲקֹ֣ב כַּבְּד֑וּהוּ וְג֥וּרוּ מִ֝מֶּ֗נּוּ כׇּל־זֶ֥רַע יִשְׂרָאֵֽל׃
+יִרְאֵ֤י יְהֹוָ֨ה **׀** הַֽלְל֗וּהוּ כׇּל־זֶ֣רַע יַעֲקֹ֣ב כַּבְּד֑וּהוּ וְג֥וּרוּ מִ֝מֶּ֗נּוּ כׇּל־זֶ֥רַע יִשְׂרָאֵֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4939,7 +4939,7 @@ From You [(i.e., it is owing to the salvation that proceeds from You that)] I pr
 [https://torahapp.org/share/book/Psalms/r/22:27](https://torahapp.org/share/book/Psalms/r/22:27)
 
 
-יֹאכְל֬וּ עֲנָוִ֨ים**׀** וְיִשְׂבָּ֗עוּ יְהַֽלְל֣וּ יְ֭הֹוָה דֹּ֣רְשָׁ֑יו יְחִ֖י לְבַבְכֶ֣ם לָעַֽד׃
+יֹאכְל֬וּ עֲנָוִ֨ים **׀** וְיִשְׂבָּ֗עוּ יְהַֽלְל֣וּ יְ֭הֹוָה דֹּ֣רְשָׁ֑יו יְחִ֖י לְבַבְכֶ֣ם לָעַֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4955,7 +4955,7 @@ The humble will eat and be sated [(at the time of the redemption, in the days of
 [https://torahapp.org/share/book/Psalms/r/22:28](https://torahapp.org/share/book/Psalms/r/22:28)
 
 
-יִזְכְּר֤וּ**׀** וְיָשֻׁ֣בוּ אֶל־יְ֭הֹוָה כׇּל־אַפְסֵי־אָ֑רֶץ וְיִֽשְׁתַּחֲו֥וּ לְ֝פָנֶ֗יךָ כׇּֽל־מִשְׁפְּח֥וֹת גּוֹיִֽם׃
+יִזְכְּר֤וּ **׀** וְיָשֻׁ֣בוּ אֶל־יְ֭הֹוָה כׇּל־אַפְסֵי־אָ֑רֶץ וְיִֽשְׁתַּחֲו֥וּ לְ֝פָנֶ֗יךָ כׇּֽל־מִשְׁפְּח֥וֹת גּוֹיִֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4987,7 +4987,7 @@ For [they will see that] the kingdom is the L rd's, and the rule over nations.
 [https://torahapp.org/share/book/Psalms/r/22:30](https://torahapp.org/share/book/Psalms/r/22:30)
 
 
-אָכְל֬וּ וַיִּֽשְׁתַּחֲו֨וּ**׀** כׇּֽל־דִּשְׁנֵי־אֶ֗רֶץ לְפָנָ֣יו יִ֭כְרְעוּ כׇּל־יוֹרְדֵ֣י עָפָ֑ר וְ֝נַפְשׁ֗וֹ לֹ֣א חִיָּֽה׃
+אָכְל֬וּ וַיִּֽשְׁתַּחֲו֨וּ **׀** כׇּֽל־דִּשְׁנֵי־אֶ֗רֶץ לְפָנָ֣יו יִ֭כְרְעוּ כׇּל־יוֹרְדֵ֣י עָפָ֑ר וְ֝נַפְשׁ֗וֹ לֹ֣א חִיָּֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5019,7 +5019,7 @@ Their seed shall serve him; it shall be told of the Lord to the coming generatio
 [https://torahapp.org/share/book/Psalms/r/22:32](https://torahapp.org/share/book/Psalms/r/22:32)
 
 
-יָ֭בֹאוּ וְיַגִּ֣ידוּ צִדְקָת֑וֹ לְעַ֥ם נ֝וֹלָ֗ד כִּ֣י עָשָֽׂה׃{פ}
+יָ֭בֹאוּ וְיַגִּ֣ידוּ צִדְקָת֑וֹ לְעַ֥ם נ֝וֹלָ֗ד כִּ֣י עָשָֽׂה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -5102,7 +5102,7 @@ Though I walk in the vale of darkness [(the desert of Ziph [viz. I Samuel 23:15]
 [https://torahapp.org/share/book/Psalms/r/23:5](https://torahapp.org/share/book/Psalms/r/23:5)
 
 
-תַּעֲרֹ֬ךְ לְפָנַ֨י**׀** שֻׁלְחָ֗ן נֶ֥גֶד צֹרְרָ֑י דִּשַּׁ֥נְתָּ בַשֶּׁ֥מֶן רֹ֝אשִׁ֗י כּוֹסִ֥י רְוָיָֽה׃
+תַּעֲרֹ֬ךְ לְפָנַ֨י **׀** שֻׁלְחָ֗ן נֶ֥גֶד צֹרְרָ֑י דִּשַּׁ֥נְתָּ בַשֶּׁ֥מֶן רֹ֝אשִׁ֗י כּוֹסִ֥י רְוָיָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5118,7 +5118,7 @@ Thou preparest a table before me in the presence of my enemies: Thou anointest m
 [https://torahapp.org/share/book/Psalms/r/23:6](https://torahapp.org/share/book/Psalms/r/23:6)
 
 
-אַ֤ךְ**׀** ט֤וֹב וָחֶ֣סֶד יִ֭רְדְּפוּנִי כׇּל־יְמֵ֣י חַיָּ֑י וְשַׁבְתִּ֥י בְּבֵית־יְ֝הֹוָ֗ה לְאֹ֣רֶךְ יָמִֽים׃{פ}
+אַ֤ךְ **׀** ט֤וֹב וָחֶ֣סֶד יִ֭רְדְּפוּנִי כׇּל־יְמֵ֣י חַיָּ֑י וְשַׁבְתִּ֥י בְּבֵית־יְ֝הֹוָ֗ה לְאֹ֣רֶךְ יָמִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -5185,7 +5185,7 @@ Who shall ascend into the mountain of the Lord? or who shall stand in his holy p
 [https://torahapp.org/share/book/Psalms/r/24:4](https://torahapp.org/share/book/Psalms/r/24:4)
 
 
-נְקִ֥י כַפַּ֗יִם וּֽבַר־לֵ֫בָ֥ב אֲשֶׁ֤ר**׀** לֹא־נָשָׂ֣א לַשָּׁ֣וְא נַפְשִׁ֑י וְלֹ֖א נִשְׁבַּ֣ע לְמִרְמָֽה׃
+נְקִ֥י כַפַּ֗יִם וּֽבַר־לֵ֫בָ֥ב אֲשֶׁ֤ר **׀** לֹא־נָשָׂ֣א לַשָּׁ֣וְא נַפְשִׁ֑י וְלֹ֖א נִשְׁבַּ֣ע לְמִרְמָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5233,7 +5233,7 @@ This [i.e., one such as he] is [i.e., exemplifies] the generation of His seekers
 [https://torahapp.org/share/book/Psalms/r/24:7](https://torahapp.org/share/book/Psalms/r/24:7)
 
 
-שְׂא֤וּ שְׁעָרִ֨ים**׀** רָֽאשֵׁיכֶ֗ם וְֽ֭הִנָּשְׂאוּ פִּתְחֵ֣י עוֹלָ֑ם וְ֝יָב֗וֹא מֶ֣לֶךְ הַכָּבֽוֹד׃
+שְׂא֤וּ שְׁעָרִ֨ים **׀** רָֽאשֵׁיכֶ֗ם וְֽ֭הִנָּשְׂאוּ פִּתְחֵ֣י עוֹלָ֑ם וְ֝יָב֗וֹא מֶ֣לֶךְ הַכָּבֽוֹד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5265,7 +5265,7 @@ Who is this King of Glory? The L rd, mighty and strong, the L rd, strong in war.
 [https://torahapp.org/share/book/Psalms/r/24:9](https://torahapp.org/share/book/Psalms/r/24:9)
 
 
-שְׂא֤וּ שְׁעָרִ֨ים**׀** רָֽאשֵׁיכֶ֗ם וּ֭שְׂאוּ פִּתְחֵ֣י עוֹלָ֑ם וְ֝יָבֹ֗א מֶ֣לֶךְ הַכָּבֽוֹד׃
+שְׂא֤וּ שְׁעָרִ֨ים **׀** רָֽאשֵׁיכֶ֗ם וּ֭שְׂאוּ פִּתְחֵ֣י עוֹלָ֑ם וְ֝יָבֹ֗א מֶ֣לֶךְ הַכָּבֽוֹד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5281,7 +5281,7 @@ Lift up your heads, O you gates; and lift them up, you everlasting doors; that t
 [https://torahapp.org/share/book/Psalms/r/24:10](https://torahapp.org/share/book/Psalms/r/24:10)
 
 
-מִ֤י־ה֣וּא זֶה֮ מֶ֤לֶךְ הַכָּ֫ב֥וֹד יְהֹוָ֥ה צְבָא֑וֹת ה֤וּא מֶ֖לֶךְ הַכָּב֣וֹד סֶֽלָה׃{פ}
+מִ֤י־ה֣וּא זֶה֮ מֶ֤לֶךְ הַכָּ֫ב֥וֹד יְהֹוָ֥ה צְבָא֑וֹת ה֤וּא מֶ֖לֶךְ הַכָּב֣וֹד סֶֽלָה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -5364,7 +5364,7 @@ Your ways, O L rd, make known to me; teach me Your paths.
 [https://torahapp.org/share/book/Psalms/r/25:5](https://torahapp.org/share/book/Psalms/r/25:5)
 
 
-הַדְרִ֘יכֵ֤נִי בַאֲמִתֶּ֨ךָ**׀** וְֽלַמְּדֵ֗נִי כִּֽי־אַ֭תָּה אֱלֹהֵ֣י יִשְׁעִ֑י אוֹתְךָ֥ קִ֝וִּ֗יתִי כׇּל־הַיּֽוֹם׃
+הַדְרִ֘יכֵ֤נִי בַאֲמִתֶּ֨ךָ **׀** וְֽלַמְּדֵ֗נִי כִּֽי־אַ֭תָּה אֱלֹהֵ֣י יִשְׁעִ֑י אוֹתְךָ֥ קִ֝וִּ֗יתִי כׇּל־הַיּֽוֹם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5396,7 +5396,7 @@ Remember Your mercies, O L rd, and Your lovingkindnesses, for they are eternal [
 [https://torahapp.org/share/book/Psalms/r/25:7](https://torahapp.org/share/book/Psalms/r/25:7)
 
 
-חַטֹּ֤אות נְעוּרַ֨י**׀** וּפְשָׁעַ֗י אַל־תִּ֫זְכֹּ֥ר כְּחַסְדְּךָ֥ זְכׇר־לִי־אַ֑תָּה לְמַ֖עַן טוּבְךָ֣ יְהֹוָֽה׃
+חַטֹּ֤אות נְעוּרַ֨י **׀** וּפְשָׁעַ֗י אַל־תִּ֫זְכֹּ֥ר כְּחַסְדְּךָ֥ זְכׇר־לִי־אַ֑תָּה לְמַ֖עַן טוּבְךָ֣ יְהֹוָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5636,7 +5636,7 @@ Let integrity and uprightness preserve me; because I wait for Thee.
 [https://torahapp.org/share/book/Psalms/r/25:22](https://torahapp.org/share/book/Psalms/r/25:22)
 
 
-פְּדֵ֣ה אֱ֭לֹהִים אֶת־יִשְׂרָאֵ֑ל מִ֝כֹּ֗ל צָרוֹתָֽיו׃{פ}
+פְּדֵ֣ה אֱ֭לֹהִים אֶת־יִשְׂרָאֵ֑ל מִ֝כֹּ֗ל צָרוֹתָֽיו׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -5655,7 +5655,7 @@ Redeem, O G d, [all of] Israel, from all of its afflictions.
 [https://torahapp.org/share/book/Psalms/r/26:1](https://torahapp.org/share/book/Psalms/r/26:1)
 
 
-לְדָוִ֨ד**׀** שׇׁפְטֵ֤נִי יְהֹוָ֗ה כִּֽי־אֲ֭נִי בְּתֻמִּ֣י הָלַ֑כְתִּי וּבַיהֹוָ֥ה בָּ֝טַ֗חְתִּי לֹ֣א אֶמְעָֽד׃
+לְדָוִ֨ד **׀** שׇׁפְטֵ֤נִי יְהֹוָ֗ה כִּֽי־אֲ֭נִי בְּתֻמִּ֣י הָלַ֑כְתִּי וּבַיהֹוָ֥ה בָּ֝טַ֗חְתִּי לֹ֣א אֶמְעָֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5831,7 +5831,7 @@ But as for me, I walked in my innocence — redeem me and be gracious unto me.
 [https://torahapp.org/share/book/Psalms/r/26:12](https://torahapp.org/share/book/Psalms/r/26:12)
 
 
-רַ֭גְלִי עָמְדָ֣ה בְמִישׁ֑וֹר בְּ֝מַקְהֵלִ֗ים אֲבָרֵ֥ךְ יְהֹוָֽה׃{פ}
+רַ֭גְלִי עָמְדָ֣ה בְמִישׁ֑וֹר בְּ֝מַקְהֵלִ֗ים אֲבָרֵ֥ךְ יְהֹוָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -5850,7 +5850,7 @@ My foot stood on the straight path; I shall bless the L rd in multitudes.
 [https://torahapp.org/share/book/Psalms/r/27:1](https://torahapp.org/share/book/Psalms/r/27:1)
 
 
-לְדָוִ֨ד**׀** יְהֹוָ֤ה**׀** אוֹרִ֣י וְ֭יִשְׁעִי מִמִּ֣י אִירָ֑א יְהֹוָ֥ה מָעוֹז־חַ֝יַּ֗י מִמִּ֥י אֶפְחָֽד׃
+לְדָוִ֨ד **׀** יְהֹוָ֤ה **׀** אוֹרִ֣י וְ֭יִשְׁעִי מִמִּ֣י אִירָ֑א יְהֹוָ֥ה מָעוֹז־חַ֝יַּ֗י מִמִּ֥י אֶפְחָֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5866,7 +5866,7 @@ Of David. The Lord is my light and my salvation; whom shall I fear? the Lord is 
 [https://torahapp.org/share/book/Psalms/r/27:2](https://torahapp.org/share/book/Psalms/r/27:2)
 
 
-בִּקְרֹ֤ב עָלַ֨י**׀** מְרֵעִים֮ לֶאֱכֹ֢ל אֶת־בְּשָׂ֫רִ֥י צָרַ֣י וְאֹיְבַ֣י לִ֑י הֵ֖מָּה כָשְׁל֣וּ וְנָפָֽלוּ׃
+בִּקְרֹ֤ב עָלַ֨י **׀** מְרֵעִים֮ לֶאֱכֹ֢ל אֶת־בְּשָׂ֫רִ֥י צָרַ֣י וְאֹיְבַ֣י לִ֑י הֵ֖מָּה כָשְׁל֣וּ וְנָפָֽלוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5882,7 +5882,7 @@ When evildoers draw near to devour my flesh — my oppressors and my foes — th
 [https://torahapp.org/share/book/Psalms/r/27:3](https://torahapp.org/share/book/Psalms/r/27:3)
 
 
-אִם־תַּחֲנֶ֬ה עָלַ֨י**׀** מַחֲנֶה֮ לֹא־יִירָ֢א לִ֫בִּ֥י אִם־תָּק֣וּם עָ֭לַי מִלְחָמָ֑ה בְּ֝זֹ֗את אֲנִ֣י בוֹטֵֽחַ׃
+אִם־תַּחֲנֶ֬ה עָלַ֨י **׀** מַחֲנֶה֮ לֹא־יִירָ֢א לִ֫בִּ֥י אִם־תָּק֣וּם עָ֭לַי מִלְחָמָ֑ה בְּ֝זֹ֗את אֲנִ֣י בוֹטֵֽחַ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5898,7 +5898,7 @@ If a camp encamp against me, my heart shall not fear. If a war arise against me,
 [https://torahapp.org/share/book/Psalms/r/27:4](https://torahapp.org/share/book/Psalms/r/27:4)
 
 
-אַחַ֤ת**׀** שָׁאַ֣לְתִּי מֵאֵת־יְהֹוָה֮ אוֹתָ֢הּ אֲבַ֫קֵּ֥שׁ שִׁבְתִּ֣י בְּבֵית־יְ֭הֹוָה כׇּל־יְמֵ֣י חַיַּ֑י לַחֲז֥וֹת בְּנֹעַם־יְ֝הֹוָ֗ה וּלְבַקֵּ֥ר בְּהֵֽיכָלֽוֹ׃
+אַחַ֤ת **׀** שָׁאַ֣לְתִּי מֵאֵת־יְהֹוָה֮ אוֹתָ֢הּ אֲבַ֫קֵּ֥שׁ שִׁבְתִּ֣י בְּבֵית־יְ֭הֹוָה כׇּל־יְמֵ֣י חַיַּ֑י לַחֲז֥וֹת בְּנֹעַם־יְ֝הֹוָ֗ה וּלְבַקֵּ֥ר בְּהֵֽיכָלֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5914,7 +5914,7 @@ One thing have I asked of the L rd. That shall I seek. To sit in the house of th
 [https://torahapp.org/share/book/Psalms/r/27:5](https://torahapp.org/share/book/Psalms/r/27:5)
 
 
-כִּ֤י יִצְפְּנֵ֨נִי**׀** בְּסֻכֹּה֮ בְּי֢וֹם רָ֫עָ֥ה יַ֭סְתִּרֵנִי בְּסֵ֣תֶר אׇהֳל֑וֹ בְּ֝צ֗וּר יְרוֹמְמֵֽנִי׃
+כִּ֤י יִצְפְּנֵ֨נִי **׀** בְּסֻכֹּה֮ בְּי֢וֹם רָ֫עָ֥ה יַ֭סְתִּרֵנִי בְּסֵ֣תֶר אׇהֳל֑וֹ בְּ֝צ֗וּר יְרוֹמְמֵֽנִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5962,7 +5962,7 @@ Hear, O L rd, my voice as I call; and be gracious unto me, and answer me.
 [https://torahapp.org/share/book/Psalms/r/27:8](https://torahapp.org/share/book/Psalms/r/27:8)
 
 
-לְךָ֤**׀** אָמַ֣ר לִ֭בִּי בַּקְּשׁ֣וּ פָנָ֑י אֶת־פָּנֶ֖יךָ יְהֹוָ֣ה אֲבַקֵּֽשׁ׃
+לְךָ֤ **׀** אָמַ֣ר לִ֭בִּי בַּקְּשׁ֣וּ פָנָ֑י אֶת־פָּנֶ֖יךָ יְהֹוָ֣ה אֲבַקֵּֽשׁ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5978,7 +5978,7 @@ On Your behalf [i.e., as Your emissary], my heart says: "Seek My presence [Israe
 [https://torahapp.org/share/book/Psalms/r/27:9](https://torahapp.org/share/book/Psalms/r/27:9)
 
 
-אַל־תַּסְתֵּ֬ר פָּנֶ֨יךָ**׀** מִמֶּנִּי֮ אַ֥ל תַּט־בְּאַ֗ף עַ֫בְדֶּ֥ךָ עֶזְרָתִ֥י הָיִ֑יתָ אַֽל־תִּטְּשֵׁ֥נִי וְאַל־תַּ֝עַזְבֵ֗נִי אֱלֹהֵ֥י יִשְׁעִֽי׃
+אַל־תַּסְתֵּ֬ר פָּנֶ֨יךָ **׀** מִמֶּנִּי֮ אַ֥ל תַּט־בְּאַ֗ף עַ֫בְדֶּ֥ךָ עֶזְרָתִ֥י הָיִ֑יתָ אַֽל־תִּטְּשֵׁ֥נִי וְאַל־תַּ֝עַזְבֵ֗נִי אֱלֹהֵ֥י יִשְׁעִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6058,7 +6058,7 @@ Were it not that I believed I should see the goodness of the Lord in the land of
 [https://torahapp.org/share/book/Psalms/r/27:14](https://torahapp.org/share/book/Psalms/r/27:14)
 
 
-קַוֵּ֗ה אֶל־יְ֫הֹוָ֥ה חֲ֭זַק וְיַאֲמֵ֣ץ לִבֶּ֑ךָ וְ֝קַוֵּ֗ה אֶל־יְהֹוָֽה׃{פ}
+קַוֵּ֗ה אֶל־יְ֫הֹוָ֥ה חֲ֭זַק וְיַאֲמֵ֣ץ לִבֶּ֑ךָ וְ֝קַוֵּ֗ה אֶל־יְהֹוָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -6077,7 +6077,7 @@ Hope to the L rd; be strong, and let your heart take courage, and [(if your pray
 [https://torahapp.org/share/book/Psalms/r/28:1](https://torahapp.org/share/book/Psalms/r/28:1)
 
 
-לְדָוִ֡ד אֵ֘לֶ֤יךָ יְהֹוָ֨ה**׀** אֶקְרָ֗א צוּרִי֮ אַֽל־תֶּחֱרַ֢שׁ מִ֫מֶּ֥נִּי פֶּן־תֶּחֱשֶׁ֥ה מִמֶּ֑נִּי וְ֝נִמְשַׁ֗לְתִּי עִם־י֥וֹרְדֵי בֽוֹר׃
+לְדָוִ֡ד אֵ֘לֶ֤יךָ יְהֹוָ֨ה **׀** אֶקְרָ֗א צוּרִי֮ אַֽל־תֶּחֱרַ֢שׁ מִ֫מֶּ֥נִּי פֶּן־תֶּחֱשֶׁ֥ה מִמֶּ֑נִּי וְ֝נִמְשַׁ֗לְתִּי עִם־י֥וֹרְדֵי בֽוֹר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6173,7 +6173,7 @@ Blessed is the L rd, for He has heard the voice of my supplications.
 [https://torahapp.org/share/book/Psalms/r/28:7](https://torahapp.org/share/book/Psalms/r/28:7)
 
 
-יְהֹוָ֤ה**׀** עֻזִּ֥י וּמָגִנִּי֮ בּ֤וֹ בָטַ֥ח לִבִּ֗י וְֽנֶ֫עֱזָ֥רְתִּי וַיַּעֲלֹ֥ז לִבִּ֑י וּֽמִשִּׁירִ֥י אֲהוֹדֶֽנּוּ׃
+יְהֹוָ֤ה **׀** עֻזִּ֥י וּמָגִנִּי֮ בּ֤וֹ בָטַ֥ח לִבִּ֗י וְֽנֶ֫עֱזָ֥רְתִּי וַיַּעֲלֹ֥ז לִבִּ֑י וּֽמִשִּׁירִ֥י אֲהוֹדֶֽנּוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6205,7 +6205,7 @@ The L rd is strength to them [Israel] and the strength of the salvation of His a
 [https://torahapp.org/share/book/Psalms/r/28:9](https://torahapp.org/share/book/Psalms/r/28:9)
 
 
-הוֹשִׁ֤יעָה**׀** אֶת־עַמֶּ֗ךָ וּבָרֵ֥ךְ אֶת־נַחֲלָתֶ֑ךָ וּֽרְעֵ֥ם וְ֝נַשְּׂאֵ֗ם עַד־הָעוֹלָֽם׃{פ}
+הוֹשִׁ֤יעָה **׀** אֶת־עַמֶּ֗ךָ וּבָרֵ֥ךְ אֶת־נַחֲלָתֶ֑ךָ וּֽרְעֵ֥ם וְ֝נַשְּׂאֵ֗ם עַד־הָעוֹלָֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -6352,7 +6352,7 @@ The voice of the L rd quakes the desert; the L rd quakes the desert of Kadesh [S
 [https://torahapp.org/share/book/Psalms/r/29:9](https://torahapp.org/share/book/Psalms/r/29:9)
 
 
-ק֤וֹל יְהֹוָ֨ה**׀** יְחוֹלֵ֣ל אַיָּלוֹת֮ וַֽיֶּחֱשֹׂ֢ף יְעָ֫ר֥וֹת וּבְהֵיכָל֑וֹ כֻּ֝לּ֗וֹ אֹמֵ֥ר כָּבֽוֹד׃
+ק֤וֹל יְהֹוָ֨ה **׀** יְחוֹלֵ֣ל אַיָּלוֹת֮ וַֽיֶּחֱשֹׂ֢ף יְעָ֫ר֥וֹת וּבְהֵיכָל֑וֹ כֻּ֝לּ֗וֹ אֹמֵ֥ר כָּבֽוֹד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6384,7 +6384,7 @@ The L rd sat [(solitary in His greatness)] at the flood; and the L rd shall sit 
 [https://torahapp.org/share/book/Psalms/r/29:11](https://torahapp.org/share/book/Psalms/r/29:11)
 
 
-יְֽהֹוָ֗ה עֹ֭ז לְעַמּ֣וֹ יִתֵּ֑ן יְהֹוָ֓ה**׀** יְבָרֵ֖ךְ אֶת־עַמּ֣וֹ בַשָּׁלֽוֹם׃{פ}
+יְֽהֹוָ֗ה עֹ֭ז לְעַמּ֣וֹ יִתֵּ֑ן יְהֹוָ֓ה **׀** יְבָרֵ֖ךְ אֶת־עַמּ֣וֹ בַשָּׁלֽוֹם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -6483,7 +6483,7 @@ Sing to the L rd, [you,] His saintly ones, [(for though you be steeped in afflic
 [https://torahapp.org/share/book/Psalms/r/30:6](https://torahapp.org/share/book/Psalms/r/30:6)
 
 
-כִּ֤י רֶ֨גַע**׀** בְּאַפּוֹ֮ חַיִּ֢ים בִּרְצ֫וֹנ֥וֹ בָּ֭עֶרֶב יָלִ֥ין בֶּ֗כִי וְלַבֹּ֥קֶר רִנָּֽה׃
+כִּ֤י רֶ֨גַע **׀** בְּאַפּוֹ֮ חַיִּ֢ים בִּרְצ֫וֹנ֥וֹ בָּ֭עֶרֶב יָלִ֥ין בֶּ֗כִי וְלַבֹּ֥קֶר רִנָּֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6591,7 +6591,7 @@ You have turned my mourning to a dance for me. You have loosened my [mourning] s
 [https://torahapp.org/share/book/Psalms/r/30:13](https://torahapp.org/share/book/Psalms/r/30:13)
 
 
-לְמַ֤עַן**׀** יְזַמֶּרְךָ֣ כָ֭בוֹד וְלֹ֣א יִדֹּ֑ם יְהֹוָ֥ה אֱ֝לֹהַ֗י לְעוֹלָ֥ם אוֹדֶֽךָּ׃{פ}
+לְמַ֤עַן **׀** יְזַמֶּרְךָ֣ כָ֭בוֹד וְלֹ֣א יִדֹּ֑ם יְהֹוָ֥ה אֱ֝לֹהַ֗י לְעוֹלָ֥ם אוֹדֶֽךָּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -6642,7 +6642,7 @@ In You, O L rd, have I trusted — let me never be shamed; save me in Your right
 [https://torahapp.org/share/book/Psalms/r/31:3](https://torahapp.org/share/book/Psalms/r/31:3)
 
 
-הַטֵּ֤ה אֵלַ֨י**׀** אׇזְנְךָ֮ מְהֵרָ֢ה הַצִּ֫ילֵ֥נִי הֱיֵ֤ה לִ֨י**׀** לְֽצוּר־מָ֭עוֹז לְבֵ֥ית מְצוּד֗וֹת לְהוֹשִׁיעֵֽנִי׃
+הַטֵּ֤ה אֵלַ֨י **׀** אׇזְנְךָ֮ מְהֵרָ֢ה הַצִּ֫ילֵ֥נִי הֱיֵ֤ה לִ֨י **׀** לְֽצוּר־מָ֭עוֹז לְבֵ֥ית מְצוּד֗וֹת לְהוֹשִׁיעֵֽנִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6786,7 +6786,7 @@ For my life is consumed in sorrow, and my years in sighing. My strength is sappe
 [https://torahapp.org/share/book/Psalms/r/31:12](https://torahapp.org/share/book/Psalms/r/31:12)
 
 
-מִכׇּל־צֹרְרַ֨י הָיִ֪יתִי חֶרְפָּ֡ה וְלִ֥שְׁכֵנַ֨י**׀** מְאֹד֮ וּפַ֢חַד לִֽמְיֻדָּ֫עָ֥י רֹאַ֥י בַּח֑וּץ נָדְד֥וּ מִמֶּֽנִּי׃
+מִכׇּל־צֹרְרַ֨י הָיִ֪יתִי חֶרְפָּ֡ה וְלִ֥שְׁכֵנַ֨י **׀** מְאֹד֮ וּפַ֢חַד לִֽמְיֻדָּ֫עָ֥י רֹאַ֥י בַּח֑וּץ נָדְד֥וּ מִמֶּֽנִּי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6818,7 +6818,7 @@ I have been forgotten, as a dead one, from the heart; I have become as a lost ve
 [https://torahapp.org/share/book/Psalms/r/31:14](https://torahapp.org/share/book/Psalms/r/31:14)
 
 
-כִּ֤י שָׁמַ֨עְתִּי**׀** דִּבַּ֥ת רַבִּים֮ מָג֢וֹר מִסָּ֫בִ֥יב בְּהִוָּסְדָ֣ם יַ֣חַד עָלַ֑י לָקַ֖חַת נַפְשִׁ֣י זָמָֽמוּ׃
+כִּ֤י שָׁמַ֨עְתִּי **׀** דִּבַּ֥ת רַבִּים֮ מָג֢וֹר מִסָּ֫בִ֥יב בְּהִוָּסְדָ֣ם יַ֣חַד עָלַ֑י לָקַ֖חַת נַפְשִׁ֣י זָמָֽמוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6834,7 +6834,7 @@ For I have heard the plotting of the many, [who strike me with] terror roundabou
 [https://torahapp.org/share/book/Psalms/r/31:15](https://torahapp.org/share/book/Psalms/r/31:15)
 
 
-וַאֲנִ֤י**׀** עָלֶ֣יךָ בָטַ֣חְתִּי יְהֹוָ֑ה אָ֝מַ֗רְתִּי אֱלֹהַ֥י אָֽתָּה׃
+וַאֲנִ֤י **׀** עָלֶ֣יךָ בָטַ֣חְתִּי יְהֹוָ֑ה אָ֝מַ֗רְתִּי אֱלֹהַ֥י אָֽתָּה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6930,7 +6930,7 @@ How great is Your good that You have stored up [(in the world to come)] for thos
 [https://torahapp.org/share/book/Psalms/r/31:21](https://torahapp.org/share/book/Psalms/r/31:21)
 
 
-תַּסְתִּירֵ֤ם**׀** בְּסֵ֥תֶר פָּנֶיךָ֮ מֵרֻכְסֵ֫י־אִ֥ישׁ תִּצְפְּנֵ֥ם בְּסֻכָּ֗ה מֵרִ֥יב לְשֹׁנֽוֹת׃
+תַּסְתִּירֵ֤ם **׀** בְּסֵ֥תֶר פָּנֶיךָ֮ מֵרֻכְסֵ֫י־אִ֥ישׁ תִּצְפְּנֵ֥ם בְּסֻכָּ֗ה מֵרִ֥יב לְשֹׁנֽוֹת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6962,7 +6962,7 @@ Blessed is the L rd, for He has made His lovingkindness wondrous to me in a city
 [https://torahapp.org/share/book/Psalms/r/31:23](https://torahapp.org/share/book/Psalms/r/31:23)
 
 
-וַאֲנִ֤י**׀** אָ֘מַ֤רְתִּי בְחׇפְזִ֗י נִגְרַזְתִּי֮ מִנֶּ֢גֶד עֵ֫ינֶ֥יךָ אָכֵ֗ן שָׁ֭מַעְתָּ ק֥וֹל תַּחֲנוּנַ֗י בְּשַׁוְּעִ֥י אֵלֶֽיךָ׃
+וַאֲנִ֤י **׀** אָ֘מַ֤רְתִּי בְחׇפְזִ֗י נִגְרַזְתִּי֮ מִנֶּ֢גֶד עֵ֫ינֶ֥יךָ אָכֵ֗ן שָׁ֭מַעְתָּ ק֥וֹל תַּחֲנוּנַ֗י בְּשַׁוְּעִ֥י אֵלֶֽיךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6994,7 +6994,7 @@ Love the L rd, all His saintly ones! The L rd guards the faithful and requites t
 [https://torahapp.org/share/book/Psalms/r/31:25](https://torahapp.org/share/book/Psalms/r/31:25)
 
 
-חִ֭זְקוּ וְיַאֲמֵ֣ץ לְבַבְכֶ֑ם כׇּל־הַ֝מְיַחֲלִ֗ים לַֽיהֹוָֽה׃{פ}
+חִ֭זְקוּ וְיַאֲמֵ֣ץ לְבַבְכֶ֑ם כׇּל־הַ֝מְיַחֲלִ֗ים לַֽיהֹוָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -7061,7 +7061,7 @@ When I was silent [(and did not confess before You)], my bones wore away in my g
 [https://torahapp.org/share/book/Psalms/r/32:4](https://torahapp.org/share/book/Psalms/r/32:4)
 
 
-כִּ֤י**׀** יוֹמָ֣ם וָלַיְלָה֮ תִּכְבַּ֥ד עָלַ֗י יָ֫דֶ֥ךָ נֶהְפַּ֥ךְ לְשַׁדִּ֑י בְּחַרְבֹ֖נֵי קַ֣יִץ סֶֽלָה׃
+כִּ֤י **׀** יוֹמָ֣ם וָלַיְלָה֮ תִּכְבַּ֥ד עָלַ֗י יָ֫דֶ֥ךָ נֶהְפַּ֥ךְ לְשַׁדִּ֑י בְּחַרְבֹ֖נֵי קַ֣יִץ סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -7093,7 +7093,7 @@ I acknowledged my sin to Thee, and my iniquity I have not hid. I said, I will co
 [https://torahapp.org/share/book/Psalms/r/32:6](https://torahapp.org/share/book/Psalms/r/32:6)
 
 
-עַל־זֹ֡את יִתְפַּלֵּ֬ל כׇּל־חָסִ֨יד**׀** אֵלֶיךָ֮ לְעֵ֢ת מְ֫צֹ֥א רַ֗ק לְ֭שֵׁטֶף מַ֣יִם רַבִּ֑ים אֵ֝לָ֗יו לֹ֣א יַגִּֽיעוּ׃
+עַל־זֹ֡את יִתְפַּלֵּ֬ל כׇּל־חָסִ֨יד **׀** אֵלֶיךָ֮ לְעֵ֢ת מְ֫צֹ֥א רַ֗ק לְ֭שֵׁטֶף מַ֣יִם רַבִּ֑ים אֵ֝לָ֗יו לֹ֣א יַגִּֽיעוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -7109,7 +7109,7 @@ For this [(what follows)] let every saint pray to You when You are found [(to ac
 [https://torahapp.org/share/book/Psalms/r/32:7](https://torahapp.org/share/book/Psalms/r/32:7)
 
 
-אַתָּ֤ה**׀** סֵ֥תֶר לִי֮ מִצַּ֢ר תִּ֫צְּרֵ֥נִי רׇנֵּ֥י פַלֵּ֑ט תְּס֖וֹבְבֵ֣נִי סֶֽלָה׃
+אַתָּ֤ה **׀** סֵ֥תֶר לִי֮ מִצַּ֢ר תִּ֫צְּרֵ֥נִי רׇנֵּ֥י פַלֵּ֑ט תְּס֖וֹבְבֵ֣נִי סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -7125,7 +7125,7 @@ You are a [(protective)] covert to me. From the foe You guard me. [With] songs o
 [https://torahapp.org/share/book/Psalms/r/32:8](https://torahapp.org/share/book/Psalms/r/32:8)
 
 
-אַשְׂכִּֽילְךָ֨**׀** וְֽאוֹרְךָ֗ בְּדֶֽרֶךְ־ז֥וּ תֵלֵ֑ךְ אִיעֲצָ֖ה עָלֶ֣יךָ עֵינִֽי׃
+אַשְׂכִּֽילְךָ֨ **׀** וְֽאוֹרְךָ֗ בְּדֶֽרֶךְ־ז֥וּ תֵלֵ֑ךְ אִיעֲצָ֖ה עָלֶ֣יךָ עֵינִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -7141,7 +7141,7 @@ I will enlighten you and teach you to walk in this way. I will wink my eye to yo
 [https://torahapp.org/share/book/Psalms/r/32:9](https://torahapp.org/share/book/Psalms/r/32:9)
 
 
-אַל־תִּהְי֤וּ**׀** כְּס֥וּס כְּפֶרֶד֮ אֵ֤ין הָ֫בִ֥ין בְּמֶתֶג־וָרֶ֣סֶן עֶדְי֣וֹ לִבְל֑וֹם בַּ֝֗ל קְרֹ֣ב אֵלֶֽיךָ׃
+אַל־תִּהְי֤וּ **׀** כְּס֥וּס כְּפֶרֶד֮ אֵ֤ין הָ֫בִ֥ין בְּמֶתֶג־וָרֶ֣סֶן עֶדְי֣וֹ לִבְל֑וֹם בַּ֝֗ל קְרֹ֣ב אֵלֶֽיךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -7173,7 +7173,7 @@ Many pains befall the wicked [— who balk at them], but he who trusts in the L 
 [https://torahapp.org/share/book/Psalms/r/32:11](https://torahapp.org/share/book/Psalms/r/32:11)
 
 
-שִׂמְח֬וּ בַיהֹוָ֣ה וְ֭גִילוּ צַדִּיקִ֑ים וְ֝הַרְנִ֗ינוּ כׇּל־יִשְׁרֵי־לֵֽב׃{פ}
+שִׂמְח֬וּ בַיהֹוָ֣ה וְ֭גִילוּ צַדִּיקִ֑ים וְ֝הַרְנִ֗ינוּ כׇּל־יִשְׁרֵי־לֵֽב׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -7368,7 +7368,7 @@ The counsel of the L rd shall ever endure; the thoughts of His heart for all gen
 [https://torahapp.org/share/book/Psalms/r/33:12](https://torahapp.org/share/book/Psalms/r/33:12)
 
 
-אַשְׁרֵ֣י הַ֭גּוֹי אֲשֶׁר־יְהֹוָ֣ה אֱלֹהָ֑יו הָעָ֓ם**׀** בָּחַ֖ר לְנַחֲלָ֣ה לֽוֹ׃
+אַשְׁרֵ֣י הַ֭גּוֹי אֲשֶׁר־יְהֹוָ֣ה אֱלֹהָ֑יו הָעָ֓ם **׀** בָּחַ֖ר לְנַחֲלָ֣ה לֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -7528,7 +7528,7 @@ For in Him shall our hearts rejoice; for in His holy name did we trust.
 [https://torahapp.org/share/book/Psalms/r/33:22](https://torahapp.org/share/book/Psalms/r/33:22)
 
 
-יְהִי־חַסְדְּךָ֣ יְהֹוָ֣ה עָלֵ֑ינוּ כַּ֝אֲשֶׁ֗ר יִחַ֥לְנוּ לָֽךְ׃{פ}
+יְהִי־חַסְדְּךָ֣ יְהֹוָ֣ה עָלֵ֑ינוּ כַּ֝אֲשֶׁ֗ר יִחַ֥לְנוּ לָֽךְ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -7899,7 +7899,7 @@ Evil shall slay the wicked: and they that hate the righteous shall be condemned.
 [https://torahapp.org/share/book/Psalms/r/34:23](https://torahapp.org/share/book/Psalms/r/34:23)
 
 
-פֹּדֶ֣ה יְ֭הֹוָה נֶ֣פֶשׁ עֲבָדָ֑יו וְלֹ֥א יֶ֝אְשְׁמ֗וּ כׇּֽל־הַחֹסִ֥ים בּֽוֹ׃{פ}
+פֹּדֶ֣ה יְ֭הֹוָה נֶ֣פֶשׁ עֲבָדָ֑יו וְלֹ֥א יֶ֝אְשְׁמ֗וּ כׇּֽל־הַחֹסִ֥ים בּֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -7918,7 +7918,7 @@ The L rd redeems the souls of His servants, and all who trust in Him will not be
 [https://torahapp.org/share/book/Psalms/r/35:1](https://torahapp.org/share/book/Psalms/r/35:1)
 
 
-לְדָוִ֨ד**׀** רִיבָ֣ה יְ֭הֹוָה אֶת־יְרִיבַ֑י לְ֝חַ֗ם אֶת־לֹחֲמָֽי׃
+לְדָוִ֨ד **׀** רִיבָ֣ה יְ֭הֹוָה אֶת־יְרִיבַ֑י לְ֝חַ֗ם אֶת־לֹחֲמָֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8062,7 +8062,7 @@ And [(when this happens)], my soul will regale in the L rd; it will rejoice in H
 [https://torahapp.org/share/book/Psalms/r/35:10](https://torahapp.org/share/book/Psalms/r/35:10)
 
 
-כׇּ֥ל־עַצְמוֹתַ֨י**׀** תֹּאמַרְנָה֮ יְהֹוָ֗ה מִ֥י־כָ֫מ֥וֹךָ מַצִּ֣יל עָ֭נִי מֵחָזָ֣ק מִמֶּ֑נּוּ וְעָנִ֥י וְ֝אֶבְי֗וֹן מִגֹּֽזְלֽוֹ׃
+כׇּ֥ל־עַצְמוֹתַ֨י **׀** תֹּאמַרְנָה֮ יְהֹוָ֗ה מִ֥י־כָ֫מ֥וֹךָ מַצִּ֣יל עָ֭נִי מֵחָזָ֣ק מִמֶּ֑נּוּ וְעָנִ֥י וְ֝אֶבְי֗וֹן מִגֹּֽזְלֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8110,7 +8110,7 @@ They repay me evil for good [and seek] death for my soul.
 [https://torahapp.org/share/book/Psalms/r/35:13](https://torahapp.org/share/book/Psalms/r/35:13)
 
 
-וַאֲנִ֤י**׀** בַּחֲלוֹתָ֡ם לְב֬וּשִׁי שָׂ֗ק עִנֵּ֣יתִי בַצּ֣וֹם נַפְשִׁ֑י וּ֝תְפִלָּתִ֗י עַל־חֵיקִ֥י תָשֽׁוּב׃
+וַאֲנִ֤י **׀** בַּחֲלוֹתָ֡ם לְב֬וּשִׁי שָׂ֗ק עִנֵּ֣יתִי בַצּ֣וֹם נַפְשִׁ֑י וּ֝תְפִלָּתִ֗י עַל־חֵיקִ֥י תָשֽׁוּב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8238,7 +8238,7 @@ For they cannot speak peace, and they plot subtleties against the crushed of the
 [https://torahapp.org/share/book/Psalms/r/35:21](https://torahapp.org/share/book/Psalms/r/35:21)
 
 
-וַיַּרְחִ֥יבוּ עָלַ֗י פִּ֫יהֶ֥ם אָ֭מְרוּ הֶאָ֣ח׀הֶאָ֑ח רָאֲתָ֥ה עֵינֵֽנוּ׃
+וַיַּרְחִ֥יבוּ עָלַ֗י פִּ֫יהֶ֥ם אָ֭מְרוּ הֶאָ֣ח ׀ הֶאָ֑ח רָאֲתָ֥ה עֵינֵֽנוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8318,7 +8318,7 @@ Let them not say in their hearts: "He'ach, our souls!" Let them not say: "We hav
 [https://torahapp.org/share/book/Psalms/r/35:26](https://torahapp.org/share/book/Psalms/r/35:26)
 
 
-יֵ֘בֹ֤שׁוּ וְיַחְפְּר֨וּ**׀** יַחְדָּו֮ שְׂמֵחֵ֢י רָעָ֫תִ֥י יִֽלְבְּשׁוּ־בֹ֥שֶׁת וּכְלִמָּ֑ה הַֽמַּגְדִּילִ֥ים עָלָֽי׃
+יֵ֘בֹ֤שׁוּ וְיַחְפְּר֨וּ **׀** יַחְדָּו֮ שְׂמֵחֵ֢י רָעָ֫תִ֥י יִֽלְבְּשׁוּ־בֹ֥שֶׁת וּכְלִמָּ֑ה הַֽמַּגְדִּילִ֥ים עָלָֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8350,7 +8350,7 @@ Let those who desire that G d grant me His righteousness sing and rejoice; and l
 [https://torahapp.org/share/book/Psalms/r/35:28](https://torahapp.org/share/book/Psalms/r/35:28)
 
 
-וּ֭לְשׁוֹנִי תֶּהְגֶּ֣ה צִדְקֶ֑ךָ כׇּל־הַ֝יּ֗וֹם תְּהִלָּתֶֽךָ׃{פ}
+וּ֭לְשׁוֹנִי תֶּהְגֶּ֣ה צִדְקֶ֑ךָ כׇּל־הַ֝יּ֗וֹם תְּהִלָּתֶֽךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -8369,7 +8369,7 @@ And my tongue will speak Your righteousness; all the day [will I speak] Your pra
 [https://torahapp.org/share/book/Psalms/r/36:1](https://torahapp.org/share/book/Psalms/r/36:1)
 
 
-לַמְנַצֵּ֬חַ׀לְעֶבֶד־יְהֹוָ֬ה לְדָוִֽד׃
+לַמְנַצֵּ֬חַ ׀ לְעֶבֶד־יְהֹוָ֬ה לְדָוִֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8433,7 +8433,7 @@ The words of his [the wicked one's] mouth [become] falsehood and deceit; he forb
 [https://torahapp.org/share/book/Psalms/r/36:5](https://torahapp.org/share/book/Psalms/r/36:5)
 
 
-אָ֤וֶן**׀** יַחְשֹׁ֗ב עַֽל־מִשְׁכָּ֫ב֥וֹ יִ֭תְיַצֵּב עַל־דֶּ֣רֶךְ לֹא־ט֑וֹב רָ֝֗ע לֹ֣א יִמְאָֽס׃
+אָ֤וֶן **׀** יַחְשֹׁ֗ב עַֽל־מִשְׁכָּ֫ב֥וֹ יִ֭תְיַצֵּב עַל־דֶּ֣רֶךְ לֹא־ט֑וֹב רָ֝֗ע לֹ֣א יִמְאָֽס׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8465,7 +8465,7 @@ O L rd, [because of these wicked ones, You have removed Your lovingkindness from
 [https://torahapp.org/share/book/Psalms/r/36:7](https://torahapp.org/share/book/Psalms/r/36:7)
 
 
-צִדְקָתְךָ֨**׀** כְּֽהַרְרֵי־אֵ֗ל מִ֭שְׁפָּטֶיךָ תְּה֣וֹם רַבָּ֑ה אָ֤דָֽם־וּבְהֵמָ֖ה תוֹשִׁ֣יעַ יְהֹוָֽה׃
+צִדְקָתְךָ֨ **׀** כְּֽהַרְרֵי־אֵ֗ל מִ֭שְׁפָּטֶיךָ תְּה֣וֹם רַבָּ֑ה אָ֤דָֽם־וּבְהֵמָ֖ה תוֹשִׁ֣יעַ יְהֹוָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8561,7 +8561,7 @@ Do not bring with me the foot of pride [(the foot of those wicked ones, at the t
 [https://torahapp.org/share/book/Psalms/r/36:13](https://torahapp.org/share/book/Psalms/r/36:13)
 
 
-שָׁ֣ם נָ֭פְלוּ פֹּ֣עֲלֵי אָ֑וֶן דֹּ֝ח֗וּ וְלֹא־יָ֥כְלוּ קֽוּם׃{פ}
+שָׁ֣ם נָ֭פְלוּ פֹּ֣עֲלֵי אָ֑וֶן דֹּ֝ח֗וּ וְלֹא־יָ֥כְלוּ קֽוּם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -8580,7 +8580,7 @@ There shall fall the workers of iniquity [i.e., there shall the immensity of the
 [https://torahapp.org/share/book/Psalms/r/37:1](https://torahapp.org/share/book/Psalms/r/37:1)
 
 
-לְדָוִ֨ד**׀** אַל־תִּתְחַ֥ר בַּמְּרֵעִ֑ים אַל־תְּ֝קַנֵּ֗א בְּעֹשֵׂ֥י עַוְלָֽה׃
+לְדָוִ֨ד **׀** אַל־תִּתְחַ֥ר בַּמְּרֵעִ֑ים אַל־תְּ֝קַנֵּ֗א בְּעֹשֵׂ֥י עַוְלָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8676,7 +8676,7 @@ He will reveal your righteousness as the light [(by rewarding it)], and your jus
 [https://torahapp.org/share/book/Psalms/r/37:7](https://torahapp.org/share/book/Psalms/r/37:7)
 
 
-דּ֤וֹם**׀** לַיהֹוָה֮ וְהִתְח֢וֹלֵֽ֫ל ל֥וֹ אַל־תִּ֭תְחַר בְּמַצְלִ֣יחַ דַּרְכּ֑וֹ בְּ֝אִ֗ישׁ עֹשֶׂ֥ה מְזִמּֽוֹת׃
+דּ֤וֹם **׀** לַיהֹוָה֮ וְהִתְח֢וֹלֵֽ֫ל ל֥וֹ אַל־תִּ֭תְחַר בְּמַצְלִ֣יחַ דַּרְכּ֑וֹ בְּ֝אִ֗ישׁ עֹשֶׂ֥ה מְזִמּֽוֹת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8788,7 +8788,7 @@ The L rd shall laugh at him, seeing that his day [of death] shall come.
 [https://torahapp.org/share/book/Psalms/r/37:14](https://torahapp.org/share/book/Psalms/r/37:14)
 
 
-חֶ֤רֶב**׀** פָּ֥תְח֣וּ רְשָׁעִים֮ וְדָרְכ֢וּ קַ֫שְׁתָּ֥ם לְ֭הַפִּיל עָנִ֣י וְאֶבְי֑וֹן לִ֝טְב֗וֹחַ יִשְׁרֵי־דָֽרֶךְ׃
+חֶ֤רֶב **׀** פָּ֥תְח֣וּ רְשָׁעִים֮ וְדָרְכ֢וּ קַ֫שְׁתָּ֥ם לְ֭הַפִּיל עָנִ֣י וְאֶבְי֑וֹן לִ֝טְב֗וֹחַ יִשְׁרֵי־דָֽרֶךְ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8884,7 +8884,7 @@ They shall not be shamed on a day of evil and in days of famine they shall be sa
 [https://torahapp.org/share/book/Psalms/r/37:20](https://torahapp.org/share/book/Psalms/r/37:20)
 
 
-כִּ֤י רְשָׁעִ֨ים**׀** יֹאבֵ֗דוּ וְאֹיְבֵ֣י יְ֭הֹוָה כִּיקַ֣ר כָּרִ֑ים כָּל֖וּ בֶעָשָׁ֣ן כָּֽלוּ׃
+כִּ֤י רְשָׁעִ֨ים **׀** יֹאבֵ֗דוּ וְאֹיְבֵ֣י יְ֭הֹוָה כִּיקַ֣ר כָּרִ֑ים כָּל֖וּ בֶעָשָׁ֣ן כָּֽלוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8964,7 +8964,7 @@ Though he fall, he will not be forsaken, for the L rd upholds his hand.
 [https://torahapp.org/share/book/Psalms/r/37:25](https://torahapp.org/share/book/Psalms/r/37:25)
 
 
-נַ֤עַר**׀** הָיִ֗יתִי גַּם־זָ֫קַ֥נְתִּי וְֽלֹא־רָ֭אִיתִי צַדִּ֣יק נֶעֱזָ֑ב וְ֝זַרְע֗וֹ מְבַקֶּשׁ־לָֽחֶם׃
+נַ֤עַר **׀** הָיִ֗יתִי גַּם־זָ֫קַ֥נְתִּי וְֽלֹא־רָ֭אִיתִי צַדִּ֣יק נֶעֱזָ֑ב וְ֝זַרְע֗וֹ מְבַקֶּשׁ־לָֽחֶם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9012,7 +9012,7 @@ Depart from evil and do good and dwell [in tranquility] forever.
 [https://torahapp.org/share/book/Psalms/r/37:28](https://torahapp.org/share/book/Psalms/r/37:28)
 
 
-כִּ֤י יְהֹוָ֨ה**׀** אֹ֘הֵ֤ב מִשְׁפָּ֗ט וְלֹא־יַעֲזֹ֣ב אֶת־חֲ֭סִידָיו לְעוֹלָ֣ם נִשְׁמָ֑רוּ וְזֶ֖רַע רְשָׁעִ֣ים נִכְרָֽת׃
+כִּ֤י יְהֹוָ֨ה **׀** אֹ֘הֵ֤ב מִשְׁפָּ֗ט וְלֹא־יַעֲזֹ֣ב אֶת־חֲ֭סִידָיו לְעוֹלָ֣ם נִשְׁמָ֑רוּ וְזֶ֖רַע רְשָׁעִ֣ים נִכְרָֽת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9108,7 +9108,7 @@ The L rd shall not let him [fall] into his hand, and He will not incriminate him
 [https://torahapp.org/share/book/Psalms/r/37:34](https://torahapp.org/share/book/Psalms/r/37:34)
 
 
-קַוֵּ֤ה אֶל־יְהֹוָ֨ה**׀** וּשְׁמֹ֬ר דַּרְכּ֗וֹ וִֽ֭ירוֹמִמְךָ לָרֶ֣שֶׁת אָ֑רֶץ בְּהִכָּרֵ֖ת רְשָׁעִ֣ים תִּרְאֶֽה׃
+קַוֵּ֤ה אֶל־יְהֹוָ֨ה **׀** וּשְׁמֹ֬ר דַּרְכּ֗וֹ וִֽ֭ירוֹמִמְךָ לָרֶ֣שֶׁת אָ֑רֶץ בְּהִכָּרֵ֖ת רְשָׁעִ֣ים תִּרְאֶֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9204,7 +9204,7 @@ The help of the righteous is from the L rd, their strength in a time of trouble.
 [https://torahapp.org/share/book/Psalms/r/37:40](https://torahapp.org/share/book/Psalms/r/37:40)
 
 
-וַ֥יַּעְזְרֵ֥ם יְהֹוָ֗ה וַֽיְפַ֫לְּטֵ֥ם יְפַלְּטֵ֣ם מֵ֭רְשָׁעִים וְיוֹשִׁיעֵ֑ם כִּי־חָ֥סוּ בֽוֹ׃{פ}
+וַ֥יַּעְזְרֵ֥ם יְהֹוָ֗ה וַֽיְפַ֫לְּטֵ֥ם יְפַלְּטֵ֣ם מֵ֭רְשָׁעִים וְיוֹשִׁיעֵ֑ם כִּי־חָ֥סוּ בֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -9399,7 +9399,7 @@ My heart is beset [with sorrows]; my strength has left me; and the light of my e
 [https://torahapp.org/share/book/Psalms/r/38:12](https://torahapp.org/share/book/Psalms/r/38:12)
 
 
-אֹֽהֲבַ֨י**׀** וְרֵעַ֗י מִנֶּ֣גֶד נִגְעִ֣י יַעֲמֹ֑דוּ וּ֝קְרוֹבַ֗י מֵרָחֹ֥ק עָמָֽדוּ׃
+אֹֽהֲבַ֨י **׀** וְרֵעַ֗י מִנֶּ֣גֶד נִגְעִ֣י יַעֲמֹ֑דוּ וּ֝קְרוֹבַ֗י מֵרָחֹ֥ק עָמָֽדוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9415,7 +9415,7 @@ My ["fair-weather"] lovers and friends stand apace from my afflictions, and my c
 [https://torahapp.org/share/book/Psalms/r/38:13](https://torahapp.org/share/book/Psalms/r/38:13)
 
 
-וַיְנַקְשׁ֤וּ**׀** מְבַקְשֵׁ֬י נַפְשִׁ֗י וְדֹרְשֵׁ֣י רָ֭עָתִי דִּבְּר֣וּ הַוּ֑וֹת וּ֝מִרְמ֗וֹת כׇּל־הַיּ֥וֹם יֶהְגּֽוּ׃
+וַיְנַקְשׁ֤וּ **׀** מְבַקְשֵׁ֬י נַפְשִׁ֗י וְדֹרְשֵׁ֣י רָ֭עָתִי דִּבְּר֣וּ הַוּ֑וֹת וּ֝מִרְמ֗וֹת כׇּל־הַיּ֥וֹם יֶהְגּֽוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9575,7 +9575,7 @@ Do not forsake me, O L rd, my G d; do not go far from me.
 [https://torahapp.org/share/book/Psalms/r/38:23](https://torahapp.org/share/book/Psalms/r/38:23)
 
 
-ח֥וּשָׁה לְעֶזְרָתִ֑י אֲ֝דֹנָ֗י תְּשׁוּעָתִֽי׃{פ}
+ח֥וּשָׁה לְעֶזְרָתִ֑י אֲ֝דֹנָ֗י תְּשׁוּעָתִֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -9642,7 +9642,7 @@ I was mute with silence [for many days]; I stilled myself from good [(Torah stud
 [https://torahapp.org/share/book/Psalms/r/39:4](https://torahapp.org/share/book/Psalms/r/39:4)
 
 
-חַם־לִבִּ֨י**׀** בְּקִרְבִּ֗י בַּהֲגִיגִ֥י תִבְעַר־אֵ֑שׁ דִּ֝בַּ֗רְתִּי בִּלְשׁוֹנִֽי׃
+חַם־לִבִּ֨י **׀** בְּקִרְבִּ֗י בַּהֲגִיגִ֥י תִבְעַר־אֵ֑שׁ דִּ֝בַּ֗רְתִּי בִּלְשׁוֹנִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9658,7 +9658,7 @@ And [(in my silence)], my heart was hot within me. A fire flamed in my thoughts,
 [https://torahapp.org/share/book/Psalms/r/39:5](https://torahapp.org/share/book/Psalms/r/39:5)
 
 
-הוֹדִ֘יעֵ֤נִי יְהֹוָ֨ה**׀** קִצִּ֗י וּמִדַּ֣ת יָמַ֣י מַה־הִ֑יא אֵ֝דְעָ֗ה מֶה־חָדֵ֥ל אָֽנִי׃
+הוֹדִ֘יעֵ֤נִי יְהֹוָ֨ה **׀** קִצִּ֗י וּמִדַּ֣ת יָמַ֣י מַה־הִ֑יא אֵ֝דְעָ֗ה מֶה־חָדֵ֥ל אָֽנִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9674,7 +9674,7 @@ Make known to me, O L rd, my end [i.e., How long will I suffer so?], and what is
 [https://torahapp.org/share/book/Psalms/r/39:6](https://torahapp.org/share/book/Psalms/r/39:6)
 
 
-הִנֵּ֤ה טְפָח֨וֹת**׀** נָ֘תַ֤תָּה יָמַ֗י וְחֶלְדִּ֣י כְאַ֣יִן נֶגְדֶּ֑ךָ אַ֥ךְ כׇּֽל־הֶ֥בֶל כׇּל־אָ֝דָ֗ם נִצָּ֥ב סֶֽלָה׃
+הִנֵּ֤ה טְפָח֨וֹת **׀** נָ֘תַ֤תָּה יָמַ֗י וְחֶלְדִּ֣י כְאַ֣יִן נֶגְדֶּ֑ךָ אַ֥ךְ כׇּֽל־הֶ֥בֶל כׇּל־אָ֝דָ֗ם נִצָּ֥ב סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9690,7 +9690,7 @@ You have set limits to my days, and my hoariness is as naught before You. Verily
 [https://torahapp.org/share/book/Psalms/r/39:7](https://torahapp.org/share/book/Psalms/r/39:7)
 
 
-אַךְ־בְּצֶ֤לֶם**׀** יִֽתְהַלֶּךְ־אִ֗ישׁ אַךְ־הֶ֥בֶל יֶהֱמָי֑וּן יִ֝צְבֹּ֗ר וְֽלֹא־יֵדַ֥ע מִֽי־אֹסְפָֽם׃
+אַךְ־בְּצֶ֤לֶם **׀** יִֽתְהַלֶּךְ־אִ֗ישׁ אַךְ־הֶ֥בֶל יֶהֱמָי֑וּן יִ֝צְבֹּ֗ר וְֽלֹא־יֵדַ֥ע מִֽי־אֹסְפָֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9770,7 +9770,7 @@ Remove Your afflictions from me. From the assault [i.e., the blows] of Your hand
 [https://torahapp.org/share/book/Psalms/r/39:12](https://torahapp.org/share/book/Psalms/r/39:12)
 
 
-בְּֽתוֹכָ֘ח֤וֹת עַל־עָוֺ֨ן**׀** יִסַּ֬רְתָּ אִ֗ישׁ וַתֶּ֣מֶס כָּעָ֣שׁ חֲמוּד֑וֹ אַ֤ךְ הֶ֖בֶל כׇּל־אָדָ֣ם סֶֽלָה׃
+בְּֽתוֹכָ֘ח֤וֹת עַל־עָוֺ֨ן **׀** יִסַּ֬רְתָּ אִ֗ישׁ וַתֶּ֣מֶס כָּעָ֣שׁ חֲמוּד֑וֹ אַ֤ךְ הֶ֖בֶל כׇּל־אָדָ֣ם סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9786,7 +9786,7 @@ With chastisements for sin [(those written in the Torah)] You have afflicted man
 [https://torahapp.org/share/book/Psalms/r/39:13](https://torahapp.org/share/book/Psalms/r/39:13)
 
 
-שִׁ֥מְעָֽה־תְפִלָּתִ֨י**׀** יְהֹוָ֡ה וְשַׁוְעָתִ֨י**׀** הַאֲזִינָה֮ אֶֽל־דִּמְעָתִ֗י אַֽל־תֶּ֫חֱרַ֥שׁ כִּ֤י גֵ֣ר אָנֹכִ֣י עִמָּ֑ךְ תּ֝וֹשָׁ֗ב כְּכׇל־אֲבוֹתָֽי׃
+שִׁ֥מְעָֽה־תְפִלָּתִ֨י **׀** יְהֹוָ֡ה וְשַׁוְעָתִ֨י **׀** הַאֲזִינָה֮ אֶֽל־דִּמְעָתִ֗י אַֽל־תֶּ֫חֱרַ֥שׁ כִּ֤י גֵ֣ר אָנֹכִ֣י עִמָּ֑ךְ תּ֝וֹשָׁ֗ב כְּכׇל־אֲבוֹתָֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9802,7 +9802,7 @@ Hear my prayer, O L rd, and listen to my cry. Do not be silent to my tears. For 
 [https://torahapp.org/share/book/Psalms/r/39:14](https://torahapp.org/share/book/Psalms/r/39:14)
 
 
-הָשַׁ֣ע מִמֶּ֣נִּי וְאַבְלִ֑יגָה בְּטֶ֖רֶם אֵלֵ֣ךְ וְאֵינֶֽנִּי׃{פ}
+הָשַׁ֣ע מִמֶּ֣נִּי וְאַבְלִ֑יגָה בְּטֶ֖רֶם אֵלֵ֣ךְ וְאֵינֶֽנִּי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -9853,7 +9853,7 @@ I [(Israel)] hoped in the L rd [(in Egypt)], and He inclined [his ear] to me and
 [https://torahapp.org/share/book/Psalms/r/40:3](https://torahapp.org/share/book/Psalms/r/40:3)
 
 
-וַיַּעֲלֵ֤נִי**׀** מִבּ֥וֹר שָׁאוֹן֮ מִטִּ֢יט הַיָּ֫וֵ֥ן וַיָּ֖קֶם עַל־סֶ֥לַע רַגְלַ֗י כּוֹנֵ֥ן אֲשֻׁרָֽי׃
+וַיַּעֲלֵ֤נִי **׀** מִבּ֥וֹר שָׁאוֹן֮ מִטִּ֢יט הַיָּ֫וֵ֥ן וַיָּ֖קֶם עַל־סֶ֥לַע רַגְלַ֗י כּוֹנֵ֥ן אֲשֻׁרָֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9869,7 +9869,7 @@ And He lifted me from the pit [(of servitude, and from)] the roaring [of the Red
 [https://torahapp.org/share/book/Psalms/r/40:4](https://torahapp.org/share/book/Psalms/r/40:4)
 
 
-וַיִּתֵּ֬ן בְּפִ֨י**׀** שִׁ֥יר חָדָשׁ֮ תְּהִלָּ֢ה לֵאלֹ֫הֵ֥ינוּ יִרְא֣וּ רַבִּ֣ים וְיִירָ֑אוּ וְ֝יִבְטְח֗וּ בַּיהֹוָֽה׃
+וַיִּתֵּ֬ן בְּפִ֨י **׀** שִׁ֥יר חָדָשׁ֮ תְּהִלָּ֢ה לֵאלֹ֫הֵ֥ינוּ יִרְא֣וּ רַבִּ֣ים וְיִירָ֑אוּ וְ֝יִבְטְח֗וּ בַּיהֹוָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9901,7 +9901,7 @@ Happy is the man who made the L rd his trust and did not turn to the haughty or 
 [https://torahapp.org/share/book/Psalms/r/40:6](https://torahapp.org/share/book/Psalms/r/40:6)
 
 
-רַבּ֤וֹת עָשִׂ֨יתָ**׀** אַתָּ֤ה**׀** יְהֹוָ֣ה אֱלֹהַי֮ נִ֥פְלְאֹתֶ֥יךָ וּמַחְשְׁבֹתֶ֗יךָ אֵ֫לֵ֥ינוּ אֵ֤ין**׀** עֲרֹ֬ךְ אֵלֶ֗יךָ אַגִּ֥ידָה וַאֲדַבֵּ֑רָה עָ֝צְמ֗וּ מִסַּפֵּֽר׃
+רַבּ֤וֹת עָשִׂ֨יתָ **׀** אַתָּ֤ה **׀** יְהֹוָ֣ה אֱלֹהַי֮ נִ֥פְלְאֹתֶ֥יךָ וּמַחְשְׁבֹתֶ֗יךָ אֵ֫לֵ֥ינוּ אֵ֤ין **׀** עֲרֹ֬ךְ אֵלֶ֗יךָ אַגִּ֥ידָה וַאֲדַבֵּ֑רָה עָ֝צְמ֗וּ מִסַּפֵּֽר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9917,7 +9917,7 @@ Much have You done, You, O L rd our G d. Your wonders and Your thoughts have bee
 [https://torahapp.org/share/book/Psalms/r/40:7](https://torahapp.org/share/book/Psalms/r/40:7)
 
 
-זֶ֤בַח וּמִנְחָ֨ה**׀** לֹֽא־חָפַ֗צְתָּ אׇ֭זְנַיִם כָּרִ֣יתָ לִּ֑י עוֹלָ֥ה וַ֝חֲטָאָ֗ה לֹ֣א שָׁאָֽלְתָּ׃
+זֶ֤בַח וּמִנְחָ֨ה **׀** לֹֽא־חָפַ֗צְתָּ אׇ֭זְנַיִם כָּרִ֣יתָ לִּ֑י עוֹלָ֥ה וַ֝חֲטָאָ֗ה לֹ֣א שָׁאָֽלְתָּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9965,7 +9965,7 @@ To do Your will, my G d, did I desire. And Your Torah is [even] in the midst of 
 [https://torahapp.org/share/book/Psalms/r/40:10](https://torahapp.org/share/book/Psalms/r/40:10)
 
 
-בִּשַּׂ֤רְתִּי צֶ֨דֶק**׀** בְּקָ֘הָ֤ל רָ֗ב הִנֵּ֣ה שְׂ֭פָתַי לֹ֣א אֶכְלָ֑א יְ֝הֹוָ֗ה אַתָּ֥ה יָדָֽעְתָּ׃
+בִּשַּׂ֤רְתִּי צֶ֨דֶק **׀** בְּקָ֘הָ֤ל רָ֗ב הִנֵּ֣ה שְׂ֭פָתַי לֹ֣א אֶכְלָ֑א יְ֝הֹוָ֗ה אַתָּ֥ה יָדָֽעְתָּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9981,7 +9981,7 @@ I brought tidings of righteousness [(The Song at the Sea, The Song of the Well, 
 [https://torahapp.org/share/book/Psalms/r/40:11](https://torahapp.org/share/book/Psalms/r/40:11)
 
 
-צִדְקָתְךָ֬ לֹֽא־כִסִּ֨יתִי**׀** בְּת֬וֹךְ לִבִּ֗י אֱמוּנָתְךָ֣ וּתְשׁוּעָתְךָ֣ אָמָ֑רְתִּי לֹא־כִחַ֥דְתִּי חַסְדְּךָ֥ וַ֝אֲמִתְּךָ֗ לְקָהָ֥ל רָֽב׃
+צִדְקָתְךָ֬ לֹֽא־כִסִּ֨יתִי **׀** בְּת֬וֹךְ לִבִּ֗י אֱמוּנָתְךָ֣ וּתְשׁוּעָתְךָ֣ אָמָ֑רְתִּי לֹא־כִחַ֥דְתִּי חַסְדְּךָ֥ וַ֝אֲמִתְּךָ֗ לְקָהָ֥ל רָֽב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10013,7 +10013,7 @@ You, [likewise,] O L rd, do not hold back Your mercies from me. Let Your lovingk
 [https://torahapp.org/share/book/Psalms/r/40:13](https://torahapp.org/share/book/Psalms/r/40:13)
 
 
-כִּ֤י אָפְפֽוּ־עָלַ֨י**׀** רָע֡וֹת עַד־אֵ֬ין מִסְפָּ֗ר הִשִּׂיג֣וּנִי עֲ֭וֺנֹתַי וְלֹא־יָכֹ֣לְתִּי לִרְא֑וֹת עָצְמ֥וּ מִשַּׂעֲר֥וֹת רֹ֝אשִׁ֗י וְלִבִּ֥י עֲזָבָֽנִי׃
+כִּ֤י אָפְפֽוּ־עָלַ֨י **׀** רָע֡וֹת עַד־אֵ֬ין מִסְפָּ֗ר הִשִּׂיג֣וּנִי עֲ֭וֺנֹתַי וְלֹא־יָכֹ֣לְתִּי לִרְא֑וֹת עָצְמ֥וּ מִשַּׂעֲר֥וֹת רֹ֝אשִׁ֗י וְלִבִּ֥י עֲזָבָֽנִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10045,7 +10045,7 @@ Desire, O L rd, to save me; O L rd, hasten to my aid.
 [https://torahapp.org/share/book/Psalms/r/40:15](https://torahapp.org/share/book/Psalms/r/40:15)
 
 
-יֵ֘בֹ֤שׁוּ וְיַחְפְּר֨וּ**׀** יַחַד֮ מְבַקְשֵׁ֥י נַפְשִׁ֗י לִסְפּ֫וֹתָ֥הּ יִסֹּ֣גוּ אָ֭חוֹר וְיִכָּלְמ֑וּ חֲ֝פֵצֵ֗י רָעָתִֽי׃
+יֵ֘בֹ֤שׁוּ וְיַחְפְּר֨וּ **׀** יַחַד֮ מְבַקְשֵׁ֥י נַפְשִׁ֗י לִסְפּ֫וֹתָ֥הּ יִסֹּ֣גוּ אָ֭חוֹר וְיִכָּלְמ֑וּ חֲ֝פֵצֵ֗י רָעָתִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10061,7 +10061,7 @@ Let them be shamed and confounded together, those who seek to consume my soul. L
 [https://torahapp.org/share/book/Psalms/r/40:16](https://torahapp.org/share/book/Psalms/r/40:16)
 
 
-יָ֭שֹׁמּוּ עַל־עֵ֣קֶב בׇּשְׁתָּ֑ם הָאֹמְרִ֥ים לִ֝֗י הֶ֘אָ֥ח׀הֶאָֽח׃
+יָ֭שֹׁמּוּ עַל־עֵ֣קֶב בׇּשְׁתָּ֑ם הָאֹמְרִ֥ים לִ֝֗י הֶ֘אָ֥ח ׀ הֶאָֽח׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10077,7 +10077,7 @@ Let them be confounded when their shame follows, [measure for measure], those wh
 [https://torahapp.org/share/book/Psalms/r/40:17](https://torahapp.org/share/book/Psalms/r/40:17)
 
 
-יָ֘שִׂ֤ישׂוּ וְיִשְׂמְח֨וּ**׀** בְּךָ֗ כׇּֽל־מְבַ֫קְשֶׁ֥יךָ יֹאמְר֣וּ תָ֭מִיד יִגְדַּ֣ל יְהֹוָ֑ה אֹ֝הֲבֵ֗י תְּשׁוּעָתֶֽךָ׃
+יָ֘שִׂ֤ישׂוּ וְיִשְׂמְח֨וּ **׀** בְּךָ֗ כׇּֽל־מְבַ֫קְשֶׁ֥יךָ יֹאמְר֣וּ תָ֭מִיד יִגְדַּ֣ל יְהֹוָ֑ה אֹ֝הֲבֵ֗י תְּשׁוּעָתֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10093,7 +10093,7 @@ Let them rejoice and regale in You, all who seek You. Let them always say: "The 
 [https://torahapp.org/share/book/Psalms/r/40:18](https://torahapp.org/share/book/Psalms/r/40:18)
 
 
-וַאֲנִ֤י**׀** עָנִ֣י וְאֶבְיוֹן֮ אֲדֹנָ֢י יַחֲשׇׁ֫ב־לִ֥י עֶזְרָתִ֣י וּמְפַלְטִ֣י אַ֑תָּה אֱ֝לֹהַ֗י אַל־תְּאַחַֽר׃{פ}
+וַאֲנִ֤י **׀** עָנִ֣י וְאֶבְיוֹן֮ אֲדֹנָ֢י יַחֲשׇׁ֫ב־לִ֥י עֶזְרָתִ֣י וּמְפַלְטִ֣י אַ֑תָּה אֱ֝לֹהַ֗י אַל־תְּאַחַֽר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -10144,7 +10144,7 @@ Fortunate is he who attends upon the poor one [i.e., who visits the sick, viz. I
 [https://torahapp.org/share/book/Psalms/r/41:3](https://torahapp.org/share/book/Psalms/r/41:3)
 
 
-יְהֹוָ֤ה**׀** יִשְׁמְרֵ֣הוּ וִ֭יחַיֵּהוּ (יאשר) [וְאֻשַּׁ֣ר] בָּאָ֑רֶץ וְאַֽל־תִּ֝תְּנֵ֗הוּ בְּנֶ֣פֶשׁ אֹיְבָֽיו׃
+יְהֹוָ֤ה **׀** יִשְׁמְרֵ֣הוּ וִ֭יחַיֵּהוּ (יאשר) [וְאֻשַּׁ֣ר] בָּאָ֑רֶץ וְאַֽל־תִּ֝תְּנֵ֗הוּ בְּנֶ֣פֶשׁ אֹיְבָֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10208,7 +10208,7 @@ My foes speak evil for me: "When will he die and his name go lost!"
 [https://torahapp.org/share/book/Psalms/r/41:7](https://torahapp.org/share/book/Psalms/r/41:7)
 
 
-וְאִם־בָּ֤א לִרְא֨וֹת**׀** שָׁ֤וְא יְדַבֵּ֗ר לִבּ֗וֹ יִקְבׇּץ־אָ֥וֶן ל֑וֹ יֵצֵ֖א לַח֣וּץ יְדַבֵּֽר׃
+וְאִם־בָּ֤א לִרְא֨וֹת **׀** שָׁ֤וְא יְדַבֵּ֗ר לִבּ֗וֹ יִקְבׇּץ־אָ֥וֶן ל֑וֹ יֵצֵ֖א לַח֣וּץ יְדַבֵּֽר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10224,7 +10224,7 @@ And if [one] comes to see [me], he speaks falsely [(feigning sorrow)], his heart
 [https://torahapp.org/share/book/Psalms/r/41:8](https://torahapp.org/share/book/Psalms/r/41:8)
 
 
-יַ֗חַד עָלַ֣י יִ֭תְלַחֲשׁוּ כׇּל־שֹׂנְאָ֑י עָלַ֓י**׀** יַחְשְׁב֖וּ רָעָ֣ה לִֽי׃
+יַ֗חַד עָלַ֣י יִ֭תְלַחֲשׁוּ כׇּל־שֹׂנְאָ֑י עָלַ֓י **׀** יַחְשְׁב֖וּ רָעָ֣ה לִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10252,7 +10252,7 @@ An evil disease, say they, cleaves fast to him: and from where he lies he shall 
 [https://torahapp.org/share/book/Psalms/r/41:10](https://torahapp.org/share/book/Psalms/r/41:10)
 
 
-גַּם־אִ֤ישׁ שְׁלוֹמִ֨י**׀** אֲשֶׁר־בָּטַ֣חְתִּי ב֭וֹ אוֹכֵ֣ל לַחְמִ֑י הִגְדִּ֖יל עָלַ֣י עָקֵֽב׃
+גַּם־אִ֤ישׁ שְׁלוֹמִ֨י **׀** אֲשֶׁר־בָּטַ֣חְתִּי ב֭וֹ אוֹכֵ֣ל לַחְמִ֑י הִגְדִּ֖יל עָלַ֣י עָקֵֽב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10316,7 +10316,7 @@ And [then I will see] that You sustained me in my innocence and set me before Yo
 [https://torahapp.org/share/book/Psalms/r/41:14](https://torahapp.org/share/book/Psalms/r/41:14)
 
 
-בָּ֘ר֤וּךְ יְהֹוָ֨ה**׀** אֱלֹ֘הֵ֤י יִשְׂרָאֵ֗ל מֵֽ֭הָעוֹלָם וְעַ֥ד הָעוֹלָ֗ם אָ֘מֵ֥ן׀וְאָמֵֽן׃
+בָּ֘ר֤וּךְ יְהֹוָ֨ה **׀** אֱלֹ֘הֵ֤י יִשְׂרָאֵ֗ל מֵֽ֭הָעוֹלָם וְעַ֥ד הָעוֹלָ֗ם אָ֘מֵ֥ן ׀ וְאָמֵֽן׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10367,7 +10367,7 @@ As a hart whines over the water-courses, so does my soul whine to You, O G d.
 [https://torahapp.org/share/book/Psalms/r/42:3](https://torahapp.org/share/book/Psalms/r/42:3)
 
 
-צָמְאָ֬ה נַפְשִׁ֨י**׀** לֵאלֹהִים֮ לְאֵ֢ל חָ֥֫י מָתַ֥י אָב֑וֹא וְ֝אֵרָאֶ֗ה פְּנֵ֣י אֱלֹהִֽים׃
+צָמְאָ֬ה נַפְשִׁ֨י **׀** לֵאלֹהִים֮ לְאֵ֢ל חָ֥֫י מָתַ֥י אָב֑וֹא וְ֝אֵרָאֶ֗ה פְּנֵ֣י אֱלֹהִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10399,7 +10399,7 @@ My tears were my bread day and night [(whence it is derived that "affliction sat
 [https://torahapp.org/share/book/Psalms/r/42:5](https://torahapp.org/share/book/Psalms/r/42:5)
 
 
-אֵ֤לֶּה אֶזְכְּרָ֨ה**׀** וְאֶשְׁפְּכָ֬ה עָלַ֨י**׀** נַפְשִׁ֗י כִּ֤י אֶעֱבֹ֨ר**׀** בַּסָּךְ֮ אֶדַּדֵּ֗ם עַד־בֵּ֥ית־אֱלֹ֫הִ֥ים בְּקוֹל־רִנָּ֥ה וְתוֹדָ֗ה הָמ֥וֹן חוֹגֵֽג׃
+אֵ֤לֶּה אֶזְכְּרָ֨ה **׀** וְאֶשְׁפְּכָ֬ה עָלַ֨י **׀** נַפְשִׁ֗י כִּ֤י אֶעֱבֹ֨ר **׀** בַּסָּךְ֮ אֶדַּדֵּ֗ם עַד־בֵּ֥ית־אֱלֹ֫הִ֥ים בְּקוֹל־רִנָּ֥ה וְתוֹדָ֗ה הָמ֥וֹן חוֹגֵֽג׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10415,7 +10415,7 @@ These things I remember, and my soul spills out upon me: passing on with the thr
 [https://torahapp.org/share/book/Psalms/r/42:6](https://torahapp.org/share/book/Psalms/r/42:6)
 
 
-מַה־תִּשְׁתּ֬וֹחֲחִ֨י**׀** נַפְשִׁי֮ וַתֶּהֱמִ֢י עָ֫לָ֥י הוֹחִ֣לִי לֵ֭אלֹהִים כִּי־ע֥וֹד אוֹדֶ֗נּוּ יְשׁוּע֥וֹת פָּנָֽיו׃
+מַה־תִּשְׁתּ֬וֹחֲחִ֨י **׀** נַפְשִׁי֮ וַתֶּהֱמִ֢י עָ֫לָ֥י הוֹחִ֣לִי לֵ֭אלֹהִים כִּי־ע֥וֹד אוֹדֶ֗נּוּ יְשׁוּע֥וֹת פָּנָֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10463,7 +10463,7 @@ Depth [of affliction] to depth calls [to swallow me]. [I am prostrate before] th
 [https://torahapp.org/share/book/Psalms/r/42:9](https://torahapp.org/share/book/Psalms/r/42:9)
 
 
-יוֹמָ֤ם**׀** יְצַוֶּ֬ה יְהֹוָ֨ה**׀** חַסְדּ֗וֹ וּ֭בַלַּיְלָה שִׁירֹ֣ה עִמִּ֑י תְּ֝פִלָּ֗ה לְאֵ֣ל חַיָּֽי׃
+יוֹמָ֤ם **׀** יְצַוֶּ֬ה יְהֹוָ֨ה **׀** חַסְדּ֗וֹ וּ֭בַלַּיְלָה שִׁירֹ֣ה עִמִּ֑י תְּ֝פִלָּ֗ה לְאֵ֣ל חַיָּֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10479,7 +10479,7 @@ By day [(the light of redemption)], may the L rd command His lovingkindness [upo
 [https://torahapp.org/share/book/Psalms/r/42:10](https://torahapp.org/share/book/Psalms/r/42:10)
 
 
-אוֹמְרָ֤ה**׀** לְאֵ֥ל סַלְעִי֮ לָמָ֢ה שְׁכַ֫חְתָּ֥נִי לָֽמָּה־קֹדֵ֥ר אֵלֵ֗ךְ בְּלַ֣חַץ אוֹיֵֽב׃
+אוֹמְרָ֤ה **׀** לְאֵ֥ל סַלְעִי֮ לָמָ֢ה שְׁכַ֫חְתָּ֥נִי לָֽמָּה־קֹדֵ֥ר אֵלֵ֗ךְ בְּלַ֣חַץ אוֹיֵֽב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10495,7 +10495,7 @@ I say to G d: My Rock, why have You forgotten me? Why do I walk in darkness unde
 [https://torahapp.org/share/book/Psalms/r/42:11](https://torahapp.org/share/book/Psalms/r/42:11)
 
 
-בְּרֶ֤צַח**׀** בְּֽעַצְמוֹתַ֗י חֵרְפ֥וּנִי צוֹרְרָ֑י בְּאׇמְרָ֥ם אֵלַ֥י כׇּל־הַ֝יּ֗וֹם אַיֵּ֥ה אֱלֹהֶֽיךָ׃
+בְּרֶ֤צַח **׀** בְּֽעַצְמוֹתַ֗י חֵרְפ֥וּנִי צוֹרְרָ֑י בְּאׇמְרָ֥ם אֵלַ֥י כׇּל־הַ֝יּ֗וֹם אַיֵּ֥ה אֱלֹהֶֽיךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10511,7 +10511,7 @@ With murder [piercing] my bones have my foes shamed me, saying to me all the day
 [https://torahapp.org/share/book/Psalms/r/42:12](https://torahapp.org/share/book/Psalms/r/42:12)
 
 
-מַה־תִּשְׁתּ֬וֹחֲחִ֨י**׀** נַפְשִׁי֮ וּֽמַה־תֶּהֱמִ֢י עָ֫לָ֥י הוֹחִ֣ילִי לֵ֭אלֹהִים כִּי־ע֣וֹד אוֹדֶ֑נּוּ יְשׁוּעֹ֥ת פָּ֝נַ֗י וֵאלֹהָֽי׃{פ}
+מַה־תִּשְׁתּ֬וֹחֲחִ֨י **׀** נַפְשִׁי֮ וּֽמַה־תֶּהֱמִ֢י עָ֫לָ֥י הוֹחִ֣ילִי לֵ֭אלֹהִים כִּי־ע֣וֹד אוֹדֶ֑נּוּ יְשׁוּעֹ֥ת פָּ֝נַ֗י וֵאלֹהָֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -10530,7 +10530,7 @@ Why are you bowed down, my soul, and [why do you] make moan over me? Hope in G d
 [https://torahapp.org/share/book/Psalms/r/43:1](https://torahapp.org/share/book/Psalms/r/43:1)
 
 
-שׇׁפְטֵ֤נִי אֱלֹהִ֨ים**׀** וְרִ֘יבָ֤ה רִיבִ֗י מִגּ֥וֹי לֹֽא־חָסִ֑יד מֵ֤אִישׁ־מִרְמָ֖ה וְעַוְלָ֣ה תְפַלְּטֵֽנִי׃
+שׇׁפְטֵ֤נִי אֱלֹהִ֨ים **׀** וְרִ֘יבָ֤ה רִיבִ֗י מִגּ֥וֹי לֹֽא־חָסִ֑יד מֵ֤אִישׁ־מִרְמָ֖ה וְעַוְלָ֣ה תְפַלְּטֵֽנִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10546,7 +10546,7 @@ Judge me [i.e., Avenge me], O L rd, and fight my battle against a saintless nati
 [https://torahapp.org/share/book/Psalms/r/43:2](https://torahapp.org/share/book/Psalms/r/43:2)
 
 
-כִּי־אַתָּ֤ה**׀** אֱלֹהֵ֣י מָעוּזִּי֮ לָמָ֢ה זְנַ֫חְתָּ֥נִי לָֽמָּה־קֹדֵ֥ר אֶתְהַלֵּ֗ךְ בְּלַ֣חַץ אוֹיֵֽב׃
+כִּי־אַתָּ֤ה **׀** אֱלֹהֵ֣י מָעוּזִּי֮ לָמָ֢ה זְנַ֫חְתָּ֥נִי לָֽמָּה־קֹדֵ֥ר אֶתְהַלֵּ֗ךְ בְּלַ֣חַץ אוֹיֵֽב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10578,7 +10578,7 @@ Send Your light [(the king, Messiah)] and Your truth [(Elijah the prophet)] — 
 [https://torahapp.org/share/book/Psalms/r/43:4](https://torahapp.org/share/book/Psalms/r/43:4)
 
 
-וְאָב֤וֹאָה**׀** אֶל־מִזְבַּ֬ח אֱלֹהִ֗ים אֶל־אֵל֮ שִׂמְחַ֢ת גִּ֫ילִ֥י וְאוֹדְךָ֥ בְכִנּ֗וֹר אֱלֹהִ֥ים אֱלֹהָֽי׃
+וְאָב֤וֹאָה **׀** אֶל־מִזְבַּ֬ח אֱלֹהִ֗ים אֶל־אֵל֮ שִׂמְחַ֢ת גִּ֫ילִ֥י וְאוֹדְךָ֥ בְכִנּ֗וֹר אֱלֹהִ֥ים אֱלֹהָֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10594,7 +10594,7 @@ And I will come to the altar of G d, to the Almighty, the joy of my regaling; an
 [https://torahapp.org/share/book/Psalms/r/43:5](https://torahapp.org/share/book/Psalms/r/43:5)
 
 
-מַה־תִּשְׁתּ֬וֹחֲחִ֨י**׀** נַפְשִׁי֮ וּֽמַה־תֶּהֱמִ֢י עָ֫לָ֥י הוֹחִ֣ילִי לֵ֭אלֹהִים כִּי־ע֣וֹד אוֹדֶ֑נּוּ יְשׁוּעֹ֥ת פָּ֝נַ֗י וֵאלֹהָֽי׃{פ}
+מַה־תִּשְׁתּ֬וֹחֲחִ֨י **׀** נַפְשִׁי֮ וּֽמַה־תֶּהֱמִ֢י עָ֫לָ֥י הוֹחִ֣ילִי לֵ֭אלֹהִים כִּי־ע֣וֹד אוֹדֶ֑נּוּ יְשׁוּעֹ֥ת פָּ֝נַ֗י וֵאלֹהָֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -10613,7 +10613,7 @@ Why are you bowed down, my soul, and [why do you] make moan over me? Hope in G d
 [https://torahapp.org/share/book/Psalms/r/44:1](https://torahapp.org/share/book/Psalms/r/44:1)
 
 
-לַמְנַצֵּ֬חַ׀לִבְנֵי־קֹ֬רַח מַשְׂכִּֽיל׃
+לַמְנַצֵּ֬חַ ׀ לִבְנֵי־קֹ֬רַח מַשְׂכִּֽיל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10629,7 +10629,7 @@ For the conductor, of the sons of Korach, a maskil.
 [https://torahapp.org/share/book/Psalms/r/44:2](https://torahapp.org/share/book/Psalms/r/44:2)
 
 
-אֱלֹהִ֤ים**׀** בְּאׇזְנֵ֬ינוּ שָׁמַ֗עְנוּ אֲבוֹתֵ֥ינוּ סִפְּרוּ־לָ֑נוּ פֹּ֥עַל פָּעַ֥לְתָּ בִ֝ימֵיהֶ֗ם בִּ֣ימֵי קֶֽדֶם׃
+אֱלֹהִ֤ים **׀** בְּאׇזְנֵ֬ינוּ שָׁמַ֗עְנוּ אֲבוֹתֵ֥ינוּ סִפְּרוּ־לָ֑נוּ פֹּ֥עַל פָּעַ֥לְתָּ בִ֝ימֵיהֶ֗ם בִּ֣ימֵי קֶֽדֶם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10645,7 +10645,7 @@ O G d, we heard it [(the following prophecy)] with our ears, our fathers told us
 [https://torahapp.org/share/book/Psalms/r/44:3](https://torahapp.org/share/book/Psalms/r/44:3)
 
 
-אַתָּ֤ה**׀** יָדְךָ֡ גּוֹיִ֣ם ה֭וֹרַשְׁתָּ וַתִּטָּעֵ֑ם תָּרַ֥ע לְ֝אֻמִּ֗ים וַֽתְּשַׁלְּחֵֽם׃
+אַתָּ֤ה **׀** יָדְךָ֡ גּוֹיִ֣ם ה֭וֹרַשְׁתָּ וַתִּטָּעֵ֑ם תָּרַ֥ע לְ֝אֻמִּ֗ים וַֽתְּשַׁלְּחֵֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10741,7 +10741,7 @@ For You saved us from our foes, and You shamed our enemies.
 [https://torahapp.org/share/book/Psalms/r/44:9](https://torahapp.org/share/book/Psalms/r/44:9)
 
 
-בֵּ֭אלֹהִים הִלַּ֣לְנוּ כׇל־הַיּ֑וֹם וְשִׁמְךָ֓**׀** לְעוֹלָ֖ם נוֹדֶ֣ה סֶֽלָה׃
+בֵּ֭אלֹהִים הִלַּ֣לְנוּ כׇל־הַיּ֑וֹם וְשִׁמְךָ֓ **׀** לְעוֹלָ֖ם נוֹדֶ֣ה סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10981,7 +10981,7 @@ But [You know that] for You we were killed all the day; we were accounted as she
 [https://torahapp.org/share/book/Psalms/r/44:24](https://torahapp.org/share/book/Psalms/r/44:24)
 
 
-ע֤וּרָה**׀** לָ֖מָּה תִישַׁ֥ן׀אֲדֹנָ֑י הָ֝קִ֗יצָה אַל־תִּזְנַ֥ח לָנֶֽצַח׃
+ע֤וּרָה **׀** לָ֖מָּה תִישַׁ֥ן ׀ אֲדֹנָ֑י הָ֝קִ֗יצָה אַל־תִּזְנַ֥ח לָנֶֽצַח׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11029,7 +11029,7 @@ For our souls have been bent to the dust, our stomachs forced to the ground.
 [https://torahapp.org/share/book/Psalms/r/44:27](https://torahapp.org/share/book/Psalms/r/44:27)
 
 
-ק֭וּמָֽה עֶזְרָ֣תָה לָּ֑נוּ וּ֝פְדֵ֗נוּ לְמַ֣עַן חַסְדֶּֽךָ׃{פ}
+ק֭וּמָֽה עֶזְרָ֣תָה לָּ֑נוּ וּ֝פְדֵ֗נוּ לְמַ֣עַן חַסְדֶּֽךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11064,7 +11064,7 @@ For the conductor, for shoshanim [(in honor of the Torah scholars, who are liken
 [https://torahapp.org/share/book/Psalms/r/45:2](https://torahapp.org/share/book/Psalms/r/45:2)
 
 
-רָ֘חַ֤שׁ לִבִּ֨י**׀** דָּ֘בָ֤ר ט֗וֹב אֹמֵ֣ר אָ֭נִי מַעֲשַׂ֣י לְמֶ֑לֶךְ לְ֝שׁוֹנִ֗י עֵ֤ט**׀** סוֹפֵ֬ר מָהִֽיר׃
+רָ֘חַ֤שׁ לִבִּ֨י **׀** דָּ֘בָ֤ר ט֗וֹב אֹמֵ֣ר אָ֭נִי מַעֲשַׂ֣י לְמֶ֑לֶךְ לְ֝שׁוֹנִ֗י עֵ֤ט **׀** סוֹפֵ֬ר מָהִֽיר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11112,7 +11112,7 @@ Buckle your sword upon your thigh, O strong one, [to fight the war of Torah]; [i
 [https://torahapp.org/share/book/Psalms/r/45:5](https://torahapp.org/share/book/Psalms/r/45:5)
 
 
-וַהֲדָ֬רְךָ֨**׀** צְלַ֬ח רְכַ֗ב עַֽל־דְּבַר־אֱ֭מֶת וְעַנְוָה־צֶ֑דֶק וְתוֹרְךָ֖ נוֹרָא֣וֹת יְמִינֶֽךָ׃
+וַהֲדָ֬רְךָ֨ **׀** צְלַ֬ח רְכַ֗ב עַֽל־דְּבַר־אֱ֭מֶת וְעַנְוָה־צֶ֑דֶק וְתוֹרְךָ֖ נוֹרָא֣וֹת יְמִינֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11160,7 +11160,7 @@ Your throne [of justice] reigns forever, [for] the rod of rightness is your rod 
 [https://torahapp.org/share/book/Psalms/r/45:8](https://torahapp.org/share/book/Psalms/r/45:8)
 
 
-אָהַ֣בְתָּ צֶּדֶק֮ וַתִּשְׂנָ֫א־רֶ֥שַׁע עַל־כֵּ֤ן**׀** מְשָׁחֲךָ֡ אֱלֹהִ֣ים אֱ֭לֹהֶיךָ שֶׁ֥מֶן שָׂשׂ֗וֹן מֵחֲבֵרֶֽךָ׃
+אָהַ֣בְתָּ צֶּדֶק֮ וַתִּשְׂנָ֫א־רֶ֥שַׁע עַל־כֵּ֤ן **׀** מְשָׁחֲךָ֡ אֱלֹהִ֣ים אֱ֭לֹהֶיךָ שֶׁ֥מֶן שָׂשׂ֗וֹן מֵחֲבֵרֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11240,7 +11240,7 @@ And [(if you do this)], the King will desire your beauty. For He is your lord, a
 [https://torahapp.org/share/book/Psalms/r/45:13](https://torahapp.org/share/book/Psalms/r/45:13)
 
 
-וּבַֽת־צֹ֨ר**׀** בְּ֭מִנְחָה פָּנַ֥יִךְ יְחַלּ֗וּ עֲשִׁ֣ירֵי עָֽם׃
+וּבַֽת־צֹ֨ר **׀** בְּ֭מִנְחָה פָּנַ֥יִךְ יְחַלּ֗וּ עֲשִׁ֣ירֵי עָֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11320,7 +11320,7 @@ In place of your fathers will be your sons. You will make them princes throughou
 [https://torahapp.org/share/book/Psalms/r/45:18](https://torahapp.org/share/book/Psalms/r/45:18)
 
 
-אַזְכִּ֣ירָה שִׁ֭מְךָ בְּכׇל־דֹּ֣ר וָדֹ֑ר עַל־כֵּ֥ן עַמִּ֥ים יְ֝הוֹד֗וּךָ לְעֹלָ֥ם וָעֶֽד׃{פ}
+אַזְכִּ֣ירָה שִׁ֭מְךָ בְּכׇל־דֹּ֣ר וָדֹ֑ר עַל־כֵּ֥ן עַמִּ֥ים יְ֝הוֹד֗וּךָ לְעֹלָ֥ם וָעֶֽד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11515,7 +11515,7 @@ Leave off [all you idolators, from attacking Jerusalem], and know that I am G d,
 [https://torahapp.org/share/book/Psalms/r/46:12](https://torahapp.org/share/book/Psalms/r/46:12)
 
 
-יְהֹוָ֣ה צְבָא֣וֹת עִמָּ֑נוּ מִשְׂגָּֽב־לָ֨נוּ אֱלֹהֵ֖י יַעֲקֹ֣ב סֶֽלָה׃{פ}
+יְהֹוָ֣ה צְבָא֣וֹת עִמָּ֑נוּ מִשְׂגָּֽב־לָ֨נוּ אֱלֹהֵ֖י יַעֲקֹ֣ב סֶֽלָה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11534,7 +11534,7 @@ The L rd of hosts is with us, our fortress, the G d of Jacob, forever.
 [https://torahapp.org/share/book/Psalms/r/47:1](https://torahapp.org/share/book/Psalms/r/47:1)
 
 
-לַמְנַצֵּ֬חַ׀לִבְנֵי־קֹ֬רַח מִזְמֽוֹר׃
+לַמְנַצֵּ֬חַ ׀ לִבְנֵי־קֹ֬רַח מִזְמֽוֹר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11662,7 +11662,7 @@ For the King of all the earth is G d — sing a maskil.
 [https://torahapp.org/share/book/Psalms/r/47:9](https://torahapp.org/share/book/Psalms/r/47:9)
 
 
-מָלַ֣ךְ אֱ֭לֹהִים עַל־גּוֹיִ֑ם אֱ֝לֹהִ֗ים יָשַׁ֤ב**׀** עַל־כִּסֵּ֬א קׇדְשֽׁוֹ׃
+מָלַ֣ךְ אֱ֭לֹהִים עַל־גּוֹיִ֑ם אֱ֝לֹהִ֗ים יָשַׁ֤ב **׀** עַל־כִּסֵּ֬א קׇדְשֽׁוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11678,7 +11678,7 @@ God reigns over the nations: God sits upon the throne of his holiness.
 [https://torahapp.org/share/book/Psalms/r/47:10](https://torahapp.org/share/book/Psalms/r/47:10)
 
 
-נְדִ֘יבֵ֤י עַמִּ֨ים**׀** נֶאֱסָ֗פוּ עַם֮ אֱלֹהֵ֢י אַבְרָ֫הָ֥ם כִּ֣י לֵ֭אלֹהִים מָֽגִנֵּי־אֶ֗רֶץ מְאֹ֣ד נַעֲלָֽה׃{פ}
+נְדִ֘יבֵ֤י עַמִּ֨ים **׀** נֶאֱסָ֗פוּ עַם֮ אֱלֹהֵ֢י אַבְרָ֫הָ֥ם כִּ֣י לֵ֭אלֹהִים מָֽגִנֵּי־אֶ֗רֶץ מְאֹ֣ד נַעֲלָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11825,7 +11825,7 @@ With the east wind [(the wind of "retribution")], you break the ships of Tarshis
 [https://torahapp.org/share/book/Psalms/r/48:9](https://torahapp.org/share/book/Psalms/r/48:9)
 
 
-כַּאֲשֶׁ֤ר שָׁמַ֨עְנוּ**׀** כֵּ֤ן רָאִ֗ינוּ בְּעִיר־יְהֹוָ֣ה צְ֭בָאוֹת בְּעִ֣יר אֱלֹהֵ֑ינוּ אֱלֹ֘הִ֤ים יְכוֹנְנֶ֖הָ עַד־עוֹלָ֣ם סֶֽלָה׃
+כַּאֲשֶׁ֤ר שָׁמַ֨עְנוּ **׀** כֵּ֤ן רָאִ֗ינוּ בְּעִיר־יְהֹוָ֣ה צְ֭בָאוֹת בְּעִ֣יר אֱלֹהֵ֑ינוּ אֱלֹ֘הִ֤ים יְכוֹנְנֶ֖הָ עַד־עוֹלָ֣ם סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11873,7 +11873,7 @@ As Your name [is great] O G d, so is Your praise [great] over the ends of the ea
 [https://torahapp.org/share/book/Psalms/r/48:12](https://torahapp.org/share/book/Psalms/r/48:12)
 
 
-יִשְׂמַ֤ח**׀** הַר־צִיּ֗וֹן תָּ֭גֵלְנָה בְּנ֣וֹת יְהוּדָ֑ה לְ֝מַ֗עַן מִשְׁפָּטֶֽיךָ׃
+יִשְׂמַ֤ח **׀** הַר־צִיּ֗וֹן תָּ֭גֵלְנָה בְּנ֣וֹת יְהוּדָ֑ה לְ֝מַ֗עַן מִשְׁפָּטֶֽיךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11905,7 +11905,7 @@ Go around Zion, [You who build her], and encompass it. Count its towers [i.e., d
 [https://torahapp.org/share/book/Psalms/r/48:14](https://torahapp.org/share/book/Psalms/r/48:14)
 
 
-שִׁ֤יתוּ לִבְּכֶ֨ם**׀** לְֽחֵילָ֗הֿ פַּסְּג֥וּ אַרְמְנוֹתֶ֑יהָ לְמַ֥עַן תְּ֝סַפְּר֗וּ לְד֣וֹר אַחֲרֽוֹן׃
+שִׁ֤יתוּ לִבְּכֶ֨ם **׀** לְֽחֵילָ֗הֿ פַּסְּג֥וּ אַרְמְנוֹתֶ֑יהָ לְמַ֥עַן תְּ֝סַפְּר֗וּ לְד֣וֹר אַחֲרֽוֹן׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11921,7 +11921,7 @@ Set your hearts to [the restoration of] her ramparts; raise up her citadels, so 
 [https://torahapp.org/share/book/Psalms/r/48:15](https://torahapp.org/share/book/Psalms/r/48:15)
 
 
-כִּ֤י זֶ֨ה**׀** אֱלֹהִ֣ים אֱ֭לֹהֵינוּ עוֹלָ֣ם וָעֶ֑ד ה֖וּא יְנַהֲגֵ֣נוּ עַל־מֽוּת׃{פ}
+כִּ֤י זֶ֨ה **׀** אֱלֹהִ֣ים אֱ֭לֹהֵינוּ עוֹלָ֣ם וָעֶ֑ד ה֖וּא יְנַהֲגֵ֣נוּ עַל־מֽוּת׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11940,7 +11940,7 @@ For this G d [(who has wrought all this for us)] is our G d. He will lead us as 
 [https://torahapp.org/share/book/Psalms/r/49:1](https://torahapp.org/share/book/Psalms/r/49:1)
 
 
-לַמְנַצֵּ֬חַ׀לִבְנֵי־קֹ֬רַח מִזְמֽוֹר׃
+לַמְנַצֵּ֬חַ ׀ לִבְנֵי־קֹ֬רַח מִזְמֽוֹר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12100,7 +12100,7 @@ Would he [his brother] then live on forever and not see the pit?
 [https://torahapp.org/share/book/Psalms/r/49:11](https://torahapp.org/share/book/Psalms/r/49:11)
 
 
-כִּ֤י יִרְאֶ֨ה**׀** חֲכָ֘מִ֤ים יָמ֗וּתוּ יַ֤חַד כְּסִ֣יל וָבַ֣עַר יֹאבֵ֑דוּ וְעָזְב֖וּ לַאֲחֵרִ֣ים חֵילָֽם׃
+כִּ֤י יִרְאֶ֨ה **׀** חֲכָ֘מִ֤ים יָמ֗וּתוּ יַ֤חַד כְּסִ֣יל וָבַ֣עַר יֹאבֵ֑דוּ וְעָזְב֖וּ לַאֲחֵרִ֣ים חֵילָֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12116,7 +12116,7 @@ For he sees sages die [(in this world)], the fools and the ignorant alike going 
 [https://torahapp.org/share/book/Psalms/r/49:12](https://torahapp.org/share/book/Psalms/r/49:12)
 
 
-קִרְבָּ֤ם בָּתֵּ֨ימוֹ**׀** לְֽעוֹלָ֗ם מִ֭שְׁכְּנֹתָם לְד֣וֹר וָדֹ֑ר קָרְא֥וּ בִ֝שְׁמוֹתָ֗ם עֲלֵ֣י אֲדָמֽוֹת׃
+קִרְבָּ֤ם בָּתֵּ֨ימוֹ **׀** לְֽעוֹלָ֗ם מִ֭שְׁכְּנֹתָם לְד֣וֹר וָדֹ֑ר קָרְא֥וּ בִ֝שְׁמוֹתָ֗ם עֲלֵ֣י אֲדָמֽוֹת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12148,7 +12148,7 @@ But man does not abide in his glory; he is silenced like the beasts.
 [https://torahapp.org/share/book/Psalms/r/49:14](https://torahapp.org/share/book/Psalms/r/49:14)
 
 
-זֶ֣ה דַ֭רְכָּם כֵּ֣סֶל לָ֑מוֹ וְאַחֲרֵיהֶ֓ם**׀** בְּפִיהֶ֖ם יִרְצ֣וּ סֶֽלָה׃
+זֶ֣ה דַ֭רְכָּם כֵּ֣סֶל לָ֑מוֹ וְאַחֲרֵיהֶ֓ם **׀** בְּפִיהֶ֖ם יִרְצ֣וּ סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12164,7 +12164,7 @@ This, their way, is folly to them, and [those who come] after them, with their m
 [https://torahapp.org/share/book/Psalms/r/49:15](https://torahapp.org/share/book/Psalms/r/49:15)
 
 
-כַּצֹּ֤אן**׀** לִ֥שְׁא֣וֹל שַׁתּוּ֮ מָ֤וֶת יִ֫רְעֵ֥ם וַיִּרְדּ֘וּ־בָ֤ם יְשָׁרִ֨ים**׀** לַבֹּ֗קֶר (וצירם) [וְ֭צוּרָם] לְבַלּ֥וֹת שְׁא֗וֹל מִזְּבֻ֥ל לֽוֹ׃
+כַּצֹּ֤אן **׀** לִ֥שְׁא֣וֹל שַׁתּוּ֮ מָ֤וֶת יִ֫רְעֵ֥ם וַיִּרְדּ֘וּ־בָ֤ם יְשָׁרִ֨ים **׀** לַבֹּ֗קֶר (וצירם) [וְ֭צוּרָם] לְבַלּ֥וֹת שְׁא֗וֹל מִזְּבֻ֥ל לֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12260,7 +12260,7 @@ it shall go to the generation of his fathers; they shall never see light.
 [https://torahapp.org/share/book/Psalms/r/49:21](https://torahapp.org/share/book/Psalms/r/49:21)
 
 
-אָדָ֣ם בִּ֭יקָר וְלֹ֣א יָבִ֑ין נִמְשַׁ֖ל כַּבְּהֵמ֣וֹת נִדְמֽוּ׃{פ}
+אָדָ֣ם בִּ֭יקָר וְלֹ֣א יָבִ֑ין נִמְשַׁ֖ל כַּבְּהֵמ֣וֹת נִדְמֽוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -12279,7 +12279,7 @@ A man who glories [in his wealth] and does not understand [that the true path of
 [https://torahapp.org/share/book/Psalms/r/50:1](https://torahapp.org/share/book/Psalms/r/50:1)
 
 
-מִזְמ֗וֹר לְאָ֫סָ֥ף אֵ֤ל**׀** אֱֽלֹהִ֡ים יְֽהֹוָ֗ה דִּבֶּ֥ר וַיִּקְרָא־אָ֑רֶץ מִמִּזְרַח־שֶׁ֝֗מֶשׁ עַד־מְבֹאֽוֹ׃
+מִזְמ֗וֹר לְאָ֫סָ֥ף אֵ֤ל **׀** אֱֽלֹהִ֡ים יְֽהֹוָ֗ה דִּבֶּ֥ר וַיִּקְרָא־אָ֑רֶץ מִמִּזְרַח־שֶׁ֝֗מֶשׁ עַד־מְבֹאֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12359,7 +12359,7 @@ Gather my pious ones together to me; those that have made a covenant with me by 
 [https://torahapp.org/share/book/Psalms/r/50:6](https://torahapp.org/share/book/Psalms/r/50:6)
 
 
-וַיַּגִּ֣ידוּ שָׁמַ֣יִם צִדְק֑וֹ כִּֽי־אֱלֹהִ֓ים**׀** שֹׁפֵ֖ט ה֣וּא סֶֽלָה׃
+וַיַּגִּ֣ידוּ שָׁמַ֣יִם צִדְק֑וֹ כִּֽי־אֱלֹהִ֓ים **׀** שֹׁפֵ֖ט ה֣וּא סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12375,7 +12375,7 @@ And [the angels of] heaven will speak [i.e., vindicate] His righteousness, [sayi
 [https://torahapp.org/share/book/Psalms/r/50:7](https://torahapp.org/share/book/Psalms/r/50:7)
 
 
-שִׁמְעָ֤ה עַמִּ֨י**׀** וַאֲדַבֵּ֗רָה יִ֭שְׂרָאֵל וְאָעִ֣ידָה בָּ֑ךְ אֱלֹהִ֖ים אֱלֹהֶ֣יךָ אָנֹֽכִי׃
+שִׁמְעָ֤ה עַמִּ֨י **׀** וַאֲדַבֵּ֗רָה יִ֭שְׂרָאֵל וְאָעִ֣ידָה בָּ֑ךְ אֱלֹהִ֖ים אֱלֹהֶ֣יךָ אָנֹֽכִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12519,7 +12519,7 @@ Then you will call upon Me in the day of affliction, and I will extricate you, a
 [https://torahapp.org/share/book/Psalms/r/50:16](https://torahapp.org/share/book/Psalms/r/50:16)
 
 
-וְלָ֤רָשָׁ֨ע**׀** אָ֘מַ֤ר אֱלֹהִ֗ים מַה־לְּ֭ךָ לְסַפֵּ֣ר חֻקָּ֑י וַתִּשָּׂ֖א בְרִיתִ֣י עֲלֵי־פִֽיךָ׃
+וְלָ֤רָשָׁ֨ע **׀** אָ֘מַ֤ר אֱלֹהִ֗ים מַה־לְּ֭ךָ לְסַפֵּ֣ר חֻקָּ֑י וַתִּשָּׂ֖א בְרִיתִ֣י עֲלֵי־פִֽיךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12599,7 +12599,7 @@ You sat down [(in a company of mockers)] to speak against your brother, and to b
 [https://torahapp.org/share/book/Psalms/r/50:21](https://torahapp.org/share/book/Psalms/r/50:21)
 
 
-אֵ֤לֶּה עָשִׂ֨יתָ**׀** וְֽהֶחֱרַ֗שְׁתִּי דִּמִּ֗יתָ הֱיֽוֹת־אֶהְיֶ֥ה כָמ֑וֹךָ אוֹכִיחֲךָ֖ וְאֶעֶרְכָ֣ה לְעֵינֶֽיךָ׃
+אֵ֤לֶּה עָשִׂ֨יתָ **׀** וְֽהֶחֱרַ֗שְׁתִּי דִּמִּ֗יתָ הֱיֽוֹת־אֶהְיֶ֥ה כָמ֑וֹךָ אוֹכִיחֲךָ֖ וְאֶעֶרְכָ֣ה לְעֵינֶֽיךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12631,7 +12631,7 @@ Know this, now, O forgetters of G d, lest I snatch [you for judgment in the worl
 [https://torahapp.org/share/book/Psalms/r/50:23](https://torahapp.org/share/book/Psalms/r/50:23)
 
 
-זֹבֵ֥חַ תּוֹדָ֗ה יְֽכַ֫בְּדָ֥נְנִי וְשָׂ֥ם דֶּ֑רֶךְ אַ֝רְאֶ֗נּוּ בְּיֵ֣שַׁע אֱלֹהִֽים׃{פ}
+זֹבֵ֥חַ תּוֹדָ֗ה יְֽכַ֫בְּדָ֥נְנִי וְשָׂ֥ם דֶּ֑רֶךְ אַ֝רְאֶ֗נּוּ בְּיֵ֣שַׁע אֱלֹהִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -12730,7 +12730,7 @@ For I am [constantly] cognizant of [and grieved by] my offenses, and [therefore,
 [https://torahapp.org/share/book/Psalms/r/51:6](https://torahapp.org/share/book/Psalms/r/51:6)
 
 
-לְךָ֤ לְבַדְּךָ֨**׀** חָטָאתִי֮ וְהָרַ֥ע בְּעֵינֶ֗יךָ עָ֫שִׂ֥יתִי לְ֭מַעַן תִּצְדַּ֥ק בְּדׇבְרֶ֗ךָ תִּזְכֶּ֥ה בְשׇׁפְטֶֽךָ׃
+לְךָ֤ לְבַדְּךָ֨ **׀** חָטָאתִי֮ וְהָרַ֥ע בְּעֵינֶ֗יךָ עָ֫שִׂ֥יתִי לְ֭מַעַן תִּצְדַּ֥ק בְּדׇבְרֶ֗ךָ תִּזְכֶּ֥ה בְשׇׁפְטֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12890,7 +12890,7 @@ Then I will teach transgressors Thy ways; and sinners shall return to Thee.
 [https://torahapp.org/share/book/Psalms/r/51:16](https://torahapp.org/share/book/Psalms/r/51:16)
 
 
-הַצִּ֘ילֵ֤נִי מִדָּמִ֨ים**׀** אֱֽלֹהִ֗ים אֱלֹהֵ֥י תְשׁוּעָתִ֑י תְּרַנֵּ֥ן לְ֝שׁוֹנִ֗י צִדְקָתֶֽךָ׃
+הַצִּ֘ילֵ֤נִי מִדָּמִ֨ים **׀** אֱֽלֹהִ֗ים אֱלֹהֵ֥י תְשׁוּעָתִ֑י תְּרַנֵּ֥ן לְ֝שׁוֹנִ֗י צִדְקָתֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12922,7 +12922,7 @@ O L rd, open my lips [(by forgiving me)] so that my mouth can speak Your praises
 [https://torahapp.org/share/book/Psalms/r/51:18](https://torahapp.org/share/book/Psalms/r/51:18)
 
 
-כִּ֤י**׀** לֹא־תַחְפֹּ֣ץ זֶ֣בַח וְאֶתֵּ֑נָה ע֝וֹלָ֗ה לֹ֣א תִרְצֶֽה׃
+כִּ֤י **׀** לֹא־תַחְפֹּ֣ץ זֶ֣בַח וְאֶתֵּ֑נָה ע֝וֹלָ֗ה לֹ֣א תִרְצֶֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12970,7 +12970,7 @@ Favor Zion with Your will [(to build the Temple within it in the lifetime of my 
 [https://torahapp.org/share/book/Psalms/r/51:21](https://torahapp.org/share/book/Psalms/r/51:21)
 
 
-אָ֤ז תַּחְפֹּ֣ץ זִבְחֵי־צֶ֭דֶק עוֹלָ֣ה וְכָלִ֑יל אָ֤ז יַעֲל֖וּ עַל־מִזְבַּחֲךָ֣ פָרִֽים׃{פ}
+אָ֤ז תַּחְפֹּ֣ץ זִבְחֵי־צֶ֭דֶק עוֹלָ֣ה וְכָלִ֑יל אָ֤ז יַעֲל֖וּ עַל־מִזְבַּחֲךָ֣ פָרִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13005,7 +13005,7 @@ For the conductor, a maskil of David.
 [https://torahapp.org/share/book/Psalms/r/52:2](https://torahapp.org/share/book/Psalms/r/52:2)
 
 
-בְּב֤וֹא**׀** דּוֹאֵ֣ג הָאֲדֹמִי֮ וַיַּגֵּ֢ד לְשָׁ֫א֥וּל וַיֹּ֥אמֶר ל֑וֹ בָּ֥א דָ֝וִ֗ד אֶל־בֵּ֥ית אֲחִימֶֽלֶךְ׃
+בְּב֤וֹא **׀** דּוֹאֵ֣ג הָאֲדֹמִי֮ וַיַּגֵּ֢ד לְשָׁ֫א֥וּל וַיֹּ֥אמֶר ל֑וֹ בָּ֥א דָ֝וִ֗ד אֶל־בֵּ֥ית אֲחִימֶֽלֶךְ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13053,7 +13053,7 @@ Your tongue plotted destruction, as a sharpened razor, working deceit.
 [https://torahapp.org/share/book/Psalms/r/52:5](https://torahapp.org/share/book/Psalms/r/52:5)
 
 
-אָהַ֣בְתָּ רָּ֣ע מִטּ֑וֹב שֶׁ֓קֶר**׀** מִדַּבֵּ֖ר צֶ֣דֶק סֶֽלָה׃
+אָהַ֣בְתָּ רָּ֣ע מִטּ֑וֹב שֶׁ֓קֶר **׀** מִדַּבֵּ֖ר צֶ֣דֶק סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13133,7 +13133,7 @@ Behold [what has become of] the man who did not make G d his strength, who trust
 [https://torahapp.org/share/book/Psalms/r/52:10](https://torahapp.org/share/book/Psalms/r/52:10)
 
 
-וַאֲנִ֤י**׀** כְּזַ֣יִת רַ֭עֲנָן בְּבֵ֣ית אֱלֹהִ֑ים בָּטַ֥חְתִּי בְחֶסֶד־אֱ֝לֹהִ֗ים עוֹלָ֥ם וָעֶֽד׃
+וַאֲנִ֤י **׀** כְּזַ֣יִת רַ֭עֲנָן בְּבֵ֣ית אֱלֹהִ֑ים בָּטַ֥חְתִּי בְחֶסֶד־אֱ֝לֹהִ֗ים עוֹלָ֥ם וָעֶֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13149,7 +13149,7 @@ And I [(who am now being pursued by you)] shall be like a fresh olive tree [with
 [https://torahapp.org/share/book/Psalms/r/52:11](https://torahapp.org/share/book/Psalms/r/52:11)
 
 
-אוֹדְךָ֣ לְ֭עוֹלָם כִּ֣י עָשִׂ֑יתָ וַאֲקַוֶּ֥ה שִׁמְךָ֥ כִי־ט֝֗וֹב נֶ֣גֶד חֲסִידֶֽיךָ׃{פ}
+אוֹדְךָ֣ לְ֭עוֹלָם כִּ֣י עָשִׂ֑יתָ וַאֲקַוֶּ֥ה שִׁמְךָ֥ כִי־ט֝֗וֹב נֶ֣גֶד חֲסִידֶֽיךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13248,7 +13248,7 @@ Did they not know, the workers of iniquity, the eaters of My people as the eater
 [https://torahapp.org/share/book/Psalms/r/53:6](https://torahapp.org/share/book/Psalms/r/53:6)
 
 
-שָׁ֤ם**׀** פָּ֥חֲדוּ פַחַד֮ לֹא־הָ֢יָ֫ה פָ֥חַד כִּֽי־אֱלֹהִ֗ים פִּ֭זַּר עַצְמ֣וֹת חֹנָ֑ךְ הֱ֝בִשֹׁ֗תָה כִּֽי־אֱלֹהִ֥ים מְאָסָֽם׃
+שָׁ֤ם **׀** פָּ֥חֲדוּ פַחַד֮ לֹא־הָ֢יָ֫ה פָ֥חַד כִּֽי־אֱלֹהִ֗ים פִּ֭זַּר עַצְמ֣וֹת חֹנָ֑ךְ הֱ֝בִשֹׁ֗תָה כִּֽי־אֱלֹהִ֥ים מְאָסָֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13264,7 +13264,7 @@ they would be seized with fear [(in that place in the end of days)]? [This] fear
 [https://torahapp.org/share/book/Psalms/r/53:7](https://torahapp.org/share/book/Psalms/r/53:7)
 
 
-מִ֥י־יִתֵּ֣ן מִצִּיּוֹן֮ יְשֻׁע֢וֹת יִשְׂרָ֫אֵ֥ל בְּשׁ֣וּב אֱ֭לֹהִים שְׁב֣וּת עַמּ֑וֹ יָגֵ֥ל יַ֝עֲקֹ֗ב יִשְׂמַ֥ח יִשְׂרָאֵֽל׃{פ}
+מִ֥י־יִתֵּ֣ן מִצִּיּוֹן֮ יְשֻׁע֢וֹת יִשְׂרָ֫אֵ֥ל בְּשׁ֣וּב אֱ֭לֹהִים שְׁב֣וּת עַמּ֑וֹ יָגֵ֥ל יַ֝עֲקֹ֗ב יִשְׂמַ֥ח יִשְׂרָאֵֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13347,7 +13347,7 @@ O G d, hear my prayer; listen to the words of my mouth.
 [https://torahapp.org/share/book/Psalms/r/54:5](https://torahapp.org/share/book/Psalms/r/54:5)
 
 
-כִּ֤י זָרִ֨ים**׀** קָ֤מוּ עָלַ֗י וְֽ֭עָרִיצִים בִּקְשׁ֣וּ נַפְשִׁ֑י לֹ֤א שָׂ֨מוּ אֱלֹהִ֖ים לְנֶגְדָּ֣ם סֶֽלָה׃
+כִּ֤י זָרִ֨ים **׀** קָ֤מוּ עָלַ֗י וְֽ֭עָרִיצִים בִּקְשׁ֣וּ נַפְשִׁ֑י לֹ֤א שָׂ֨מוּ אֱלֹהִ֖ים לְנֶגְדָּ֣ם סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13411,7 +13411,7 @@ In willingness shall I sacrifice to You. I shall praise Your name, O L rd, for i
 [https://torahapp.org/share/book/Psalms/r/54:9](https://torahapp.org/share/book/Psalms/r/54:9)
 
 
-כִּ֣י מִכׇּל־צָ֭רָה הִצִּילָ֑נִי וּ֝בְאֹיְבַ֗י רָאֲתָ֥ה עֵינִֽי׃{פ}
+כִּ֣י מִכׇּל־צָ֭רָה הִצִּילָ֑נִי וּ֝בְאֹיְבַ֗י רָאֲתָ֥ה עֵינִֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13670,7 +13670,7 @@ Together we would "sweeten counsel" [in Torah]. In the house of G d [(the study 
 [https://torahapp.org/share/book/Psalms/r/55:16](https://torahapp.org/share/book/Psalms/r/55:16)
 
 
-(ישימות) [יַשִּׁ֤י מָ֨וֶת**׀**] עָלֵ֗ימוֹ יֵרְד֣וּ שְׁא֣וֹל חַיִּ֑ים כִּֽי־רָע֖וֹת בִּמְגוּרָ֣ם בְּקִרְבָּֽם׃
+(ישימות) [יַשִּׁ֤י מָ֨וֶת **׀**] עָלֵ֗ימוֹ יֵרְד֣וּ שְׁא֣וֹל חַיִּ֑ים כִּֽי־רָע֖וֹת בִּמְגוּרָ֣ם בְּקִרְבָּֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13734,7 +13734,7 @@ He has always redeemed my soul for peace in my battles, because of the many who 
 [https://torahapp.org/share/book/Psalms/r/55:20](https://torahapp.org/share/book/Psalms/r/55:20)
 
 
-יִשְׁמַ֤ע**׀** אֵ֨ל**׀** וְֽיַעֲנֵם֮ וְיֹ֤שֵׁ֥ב קֶ֗דֶם סֶ֥֫לָה אֲשֶׁ֤ר אֵ֣ין חֲלִיפ֣וֹת לָ֑מוֹ וְלֹ֖א יָרְא֣וּ אֱלֹהִֽים׃
+יִשְׁמַ֤ע **׀** אֵ֨ל **׀** וְֽיַעֲנֵם֮ וְיֹ֤שֵׁ֥ב קֶ֗דֶם סֶ֥֫לָה אֲשֶׁ֤ר אֵ֣ין חֲלִיפ֣וֹת לָ֑מוֹ וְלֹ֖א יָרְא֣וּ אֱלֹהִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13766,7 +13766,7 @@ He [Achitofel] stretched out his hands against his ally; he violated his covenan
 [https://torahapp.org/share/book/Psalms/r/55:22](https://torahapp.org/share/book/Psalms/r/55:22)
 
 
-חָלְק֤וּ**׀** מַחְמָאֹ֣ת פִּיו֮ וּֽקְרָב־לִ֫בּ֥וֹ רַכּ֖וּ דְבָרָ֥יו מִשֶּׁ֗מֶן וְהֵ֣מָּה פְתִחֽוֹת׃
+חָלְק֤וּ **׀** מַחְמָאֹ֣ת פִּיו֮ וּֽקְרָב־לִ֫בּ֥וֹ רַכּ֖וּ דְבָרָ֥יו מִשֶּׁ֗מֶן וְהֵ֣מָּה פְתִחֽוֹת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13782,7 +13782,7 @@ Smooth were the "butterings" of his mouth, but his heart was for war. His words 
 [https://torahapp.org/share/book/Psalms/r/55:23](https://torahapp.org/share/book/Psalms/r/55:23)
 
 
-הַשְׁלֵ֤ךְ עַל־יְהֹוָ֨ה**׀** יְהָבְךָ֮ וְה֢וּא יְכַ֫לְכְּלֶ֥ךָ לֹא־יִתֵּ֖ן לְעוֹלָ֥ם מ֗וֹט לַצַּדִּֽיק׃
+הַשְׁלֵ֤ךְ עַל־יְהֹוָ֨ה **׀** יְהָבְךָ֮ וְה֢וּא יְכַ֫לְכְּלֶ֥ךָ לֹא־יִתֵּ֖ן לְעוֹלָ֥ם מ֗וֹט לַצַּדִּֽיק׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13798,7 +13798,7 @@ Cast thy burden upon the Lord, and he shall sustain thee: he shall never suffer 
 [https://torahapp.org/share/book/Psalms/r/55:24](https://torahapp.org/share/book/Psalms/r/55:24)
 
 
-וְאַתָּ֤ה אֱלֹהִ֨ים**׀** תּוֹרִדֵ֬ם׀לִבְאֵ֬ר שַׁ֗חַת אַנְשֵׁ֤י דָמִ֣ים וּ֭מִרְמָה לֹא־יֶחֱצ֣וּ יְמֵיהֶ֑ם וַ֝אֲנִ֗י אֶבְטַח־בָּֽךְ׃{פ}
+וְאַתָּ֤ה אֱלֹהִ֨ים **׀** תּוֹרִדֵ֬ם ׀ לִבְאֵ֬ר שַׁ֗חַת אַנְשֵׁ֤י דָמִ֣ים וּ֭מִרְמָה לֹא־יֶחֱצ֣וּ יְמֵיהֶ֑ם וַ֝אֲנִ֗י אֶבְטַח־בָּֽךְ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13817,7 +13817,7 @@ But Thou, O God, shalt bring them down into the pit of destruction: bloody and d
 [https://torahapp.org/share/book/Psalms/r/56:1](https://torahapp.org/share/book/Psalms/r/56:1)
 
 
-לַמְנַצֵּ֤חַ**׀** עַל־י֬וֹנַת אֵ֣לֶם רְ֭חֹקִים לְדָוִ֣ד מִכְתָּ֑ם בֶּאֱחֹ֨ז אוֹת֖וֹ פְלִשְׁתִּ֣ים בְּגַֽת׃
+לַמְנַצֵּ֤חַ **׀** עַל־י֬וֹנַת אֵ֣לֶם רְ֭חֹקִים לְדָוִ֣ד מִכְתָּ֑ם בֶּאֱחֹ֨ז אוֹת֖וֹ פְלִשְׁתִּ֣ים בְּגַֽת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13913,7 +13913,7 @@ All of the day they [(my pursuers)] sadden my words upon me. All of their words 
 [https://torahapp.org/share/book/Psalms/r/56:7](https://torahapp.org/share/book/Psalms/r/56:7)
 
 
-יָג֤וּרוּ**׀** (יצפינו) [יִצְפּ֗וֹנוּ] הֵ֭מָּה עֲקֵבַ֣י יִשְׁמֹ֑רוּ כַּ֝אֲשֶׁ֗ר קִוּ֥וּ נַפְשִֽׁי׃
+יָג֤וּרוּ **׀** (יצפינו) [יִצְפּ֗וֹנוּ] הֵ֭מָּה עֲקֵבַ֣י יִשְׁמֹ֑רוּ כַּ֝אֲשֶׁ֗ר קִוּ֥וּ נַפְשִֽׁי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13929,7 +13929,7 @@ They lie in wait, in ambush, watching my steps, hoping for me [to pass that way]
 [https://torahapp.org/share/book/Psalms/r/56:8](https://torahapp.org/share/book/Psalms/r/56:8)
 
 
-עַל־אָ֥וֶן פַּלֶּט־לָ֑מוֹ בְּ֝אַ֗ף עַמִּ֤ים**׀** הוֹרֵ֬ד אֱלֹהִֽים׃
+עַל־אָ֥וֶן פַּלֶּט־לָ֑מוֹ בְּ֝אַ֗ף עַמִּ֤ים **׀** הוֹרֵ֬ד אֱלֹהִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14025,7 +14025,7 @@ What I have vowed to You is binding upon me, O G d, and I shall pay [my vows] wi
 [https://torahapp.org/share/book/Psalms/r/56:14](https://torahapp.org/share/book/Psalms/r/56:14)
 
 
-כִּ֤י הִצַּ֪לְתָּ נַפְשִׁ֡י מִמָּוֶת֮ הֲלֹ֥א רַגְלַ֗י מִ֫דֶּ֥חִי לְ֭הִֽתְהַלֵּךְ לִפְנֵ֣י אֱלֹהִ֑ים בְּ֝א֗וֹר הַחַיִּֽים׃{פ}
+כִּ֤י הִצַּ֪לְתָּ נַפְשִׁ֡י מִמָּוֶת֮ הֲלֹ֥א רַגְלַ֗י מִ֫דֶּ֥חִי לְ֭הִֽתְהַלֵּךְ לִפְנֵ֣י אֱלֹהִ֑ים בְּ֝א֗וֹר הַחַיִּֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14060,7 +14060,7 @@ For the conductor — "Do not destroy [me]" — a michtam of David, when he fled
 [https://torahapp.org/share/book/Psalms/r/57:2](https://torahapp.org/share/book/Psalms/r/57:2)
 
 
-חׇנֵּ֤נִי אֱלֹהִ֨ים**׀** חׇנֵּ֗נִי כִּ֥י בְךָ֮ חָסָ֢יָה נַ֫פְשִׁ֥י וּבְצֵֽל־כְּנָפֶ֥יךָ אֶחְסֶ֑ה עַ֝֗ד יַעֲבֹ֥ר הַוּֽוֹת׃
+חׇנֵּ֤נִי אֱלֹהִ֨ים **׀** חׇנֵּ֗נִי כִּ֥י בְךָ֮ חָסָ֢יָה נַ֫פְשִׁ֥י וּבְצֵֽל־כְּנָפֶ֥יךָ אֶחְסֶ֑ה עַ֝֗ד יַעֲבֹ֥ר הַוּֽוֹת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14092,7 +14092,7 @@ I will call to G d on high, to the Almighty, who will consummate [His assurance]
 [https://torahapp.org/share/book/Psalms/r/57:4](https://torahapp.org/share/book/Psalms/r/57:4)
 
 
-יִשְׁלַ֤ח מִשָּׁמַ֨יִם**׀** וְֽיוֹשִׁיעֵ֗נִי חֵרֵ֣ף שֹׁאֲפִ֣י סֶ֑לָה יִשְׁלַ֥ח אֱ֝לֹהִ֗ים חַסְדּ֥וֹ וַאֲמִתּֽוֹ׃
+יִשְׁלַ֤ח מִשָּׁמַ֨יִם **׀** וְֽיוֹשִׁיעֵ֗נִי חֵרֵ֣ף שֹׁאֲפִ֣י סֶ֑לָה יִשְׁלַ֥ח אֱ֝לֹהִ֗ים חַסְדּ֥וֹ וַאֲמִתּֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14108,7 +14108,7 @@ He will send from heaven and deliver me for all time from the shaming of those w
 [https://torahapp.org/share/book/Psalms/r/57:5](https://torahapp.org/share/book/Psalms/r/57:5)
 
 
-נַפְשִׁ֤י**׀** בְּת֥וֹךְ לְבָאִם֮ אֶשְׁכְּבָ֢ה לֹ֫הֲטִ֥ים בְּֽנֵי־אָדָ֗ם שִׁ֭נֵּיהֶם חֲנִ֣ית וְחִצִּ֑ים וּ֝לְשׁוֹנָ֗ם חֶ֣רֶב חַדָּֽה׃
+נַפְשִׁ֤י **׀** בְּת֥וֹךְ לְבָאִם֮ אֶשְׁכְּבָ֢ה לֹ֫הֲטִ֥ים בְּֽנֵי־אָדָ֗ם שִׁ֭נֵּיהֶם חֲנִ֣ית וְחִצִּ֑ים וּ֝לְשׁוֹנָ֗ם חֶ֣רֶב חַדָּֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14140,7 +14140,7 @@ Be Thou exalted, O God, above the heavens; let Thy glory be above all the earth.
 [https://torahapp.org/share/book/Psalms/r/57:7](https://torahapp.org/share/book/Psalms/r/57:7)
 
 
-רֶ֤שֶׁת**׀** הֵכִ֣ינוּ לִפְעָמַי֮ כָּפַ֢ף נַ֫פְשִׁ֥י כָּר֣וּ לְפָנַ֣י שִׁיחָ֑ה נָפְל֖וּ בְתוֹכָ֣הּ סֶֽלָה׃
+רֶ֤שֶׁת **׀** הֵכִ֣ינוּ לִפְעָמַי֮ כָּפַ֢ף נַ֫פְשִׁ֥י כָּר֣וּ לְפָנַ֣י שִׁיחָ֑ה נָפְל֖וּ בְתוֹכָ֣הּ סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14188,7 +14188,7 @@ Awake, my soul! Awake [it] harp and lyre [(to sing the L rd's praises)]; I will 
 [https://torahapp.org/share/book/Psalms/r/57:10](https://torahapp.org/share/book/Psalms/r/57:10)
 
 
-אוֹדְךָ֖ בָעַמִּ֥ים׀אֲדֹנָ֑י אֲ֝זַמֶּרְךָ֗ בַּלְאֻמִּֽים׃
+אוֹדְךָ֖ בָעַמִּ֥ים ׀ אֲדֹנָ֑י אֲ֝זַמֶּרְךָ֗ בַּלְאֻמִּֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14220,7 +14220,7 @@ For Your lovingkindness [to me] has attained to the heavens, and Your truth [has
 [https://torahapp.org/share/book/Psalms/r/57:12](https://torahapp.org/share/book/Psalms/r/57:12)
 
 
-ר֣וּמָה עַל־שָׁמַ֣יִם אֱלֹהִ֑ים עַ֖ל כׇּל־הָאָ֣רֶץ כְּבוֹדֶֽךָ׃{פ}
+ר֣וּמָה עַל־שָׁמַ֣יִם אֱלֹהִ֑ים עַ֖ל כׇּל־הָאָ֣רֶץ כְּבוֹדֶֽךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14335,7 +14335,7 @@ so that it not hear the voice of the charmers [(which would keep it from biting)
 [https://torahapp.org/share/book/Psalms/r/58:7](https://torahapp.org/share/book/Psalms/r/58:7)
 
 
-אֱֽלֹהִ֗ים הֲרׇס־שִׁנֵּ֥ימֽוֹ בְּפִ֑ימוֹ מַלְתְּע֥וֹת כְּ֝פִירִ֗ים נְתֹ֣ץ׀יְהֹוָֽה׃
+אֱֽלֹהִ֗ים הֲרׇס־שִׁנֵּ֥ימֽוֹ בְּפִ֑ימוֹ מַלְתְּע֥וֹת כְּ֝פִירִ֗ים נְתֹ֣ץ ׀ יְהֹוָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14383,7 +14383,7 @@ like the slimy track of a snail which disappears: like the untimely births of a 
 [https://torahapp.org/share/book/Psalms/r/58:10](https://torahapp.org/share/book/Psalms/r/58:10)
 
 
-בְּטֶ֤רֶם**׀** יָבִ֣ינוּ סִּירֹתֵכֶ֣ם אָטָ֑ד כְּמוֹ־חַ֥י כְּמוֹ־חָ֝ר֗וֹן יִשְׂעָרֶֽנּוּ׃
+בְּטֶ֤רֶם **׀** יָבִ֣ינוּ סִּירֹתֵכֶ֣ם אָטָ֑ד כְּמוֹ־חַ֥י כְּמוֹ־חָ֝ר֗וֹן יִשְׂעָרֶֽנּוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14415,7 +14415,7 @@ The righteous one will rejoice when he sees revenge. He will wash his feet in th
 [https://torahapp.org/share/book/Psalms/r/58:12](https://torahapp.org/share/book/Psalms/r/58:12)
 
 
-וְיֹאמַ֣ר אָ֭דָם אַךְ־פְּרִ֣י לַצַּדִּ֑יק אַ֥ךְ יֵשׁ־אֱ֝לֹהִ֗ים שֹׁפְטִ֥ים בָּאָֽרֶץ׃{פ}
+וְיֹאמַ֣ר אָ֭דָם אַךְ־פְּרִ֣י לַצַּדִּ֑יק אַ֥ךְ יֵשׁ־אֱ֝לֹהִ֗ים שֹׁפְטִ֥ים בָּאָֽרֶץ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14450,7 +14450,7 @@ For the conductor — "Do not destroy [me]" — michtam of David, when Saul sent
 [https://torahapp.org/share/book/Psalms/r/59:2](https://torahapp.org/share/book/Psalms/r/59:2)
 
 
-הַצִּילֵ֖נִי מֵאֹיְבַ֥י׀אֱלֹהָ֑י מִֽמִּתְקוֹמְמַ֥י תְּשַׂגְּבֵֽנִי׃
+הַצִּילֵ֖נִי מֵאֹיְבַ֥י ׀ אֱלֹהָ֑י מִֽמִּתְקוֹמְמַ֥י תְּשַׂגְּבֵֽנִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14514,7 +14514,7 @@ Without transgression [(on my part against them)] they run and prepare themselve
 [https://torahapp.org/share/book/Psalms/r/59:6](https://torahapp.org/share/book/Psalms/r/59:6)
 
 
-וְאַתָּ֤ה יְהֹוָֽה־אֱלֹהִ֥ים׀צְבָא֡וֹת אֱלֹ֘הֵ֤י יִשְׂרָאֵ֗ל הָקִ֗יצָה לִפְקֹ֥ד כׇּֽל־הַגּוֹיִ֑ם אַל־תָּחֹ֨ן כׇּל־בֹּ֖גְדֵי אָ֣וֶן סֶֽלָה׃
+וְאַתָּ֤ה יְהֹוָֽה־אֱלֹהִ֥ים ׀ צְבָא֡וֹת אֱלֹ֘הֵ֤י יִשְׂרָאֵ֗ל הָקִ֗יצָה לִפְקֹ֥ד כׇּֽל־הַגּוֹיִ֑ם אַל־תָּחֹ֨ן כׇּל־בֹּ֖גְדֵי אָ֣וֶן סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14546,7 +14546,7 @@ In the evening they return [from slandering me], and they howl like dogs, going 
 [https://torahapp.org/share/book/Psalms/r/59:8](https://torahapp.org/share/book/Psalms/r/59:8)
 
 
-הִנֵּ֤ה**׀** יַבִּ֘יע֤וּן בְּפִיהֶ֗ם חֲ֭רָבוֹת בְּשִׂפְתֽוֹתֵיהֶ֑ם כִּי־מִ֥י שֹׁמֵֽעַ׃
+הִנֵּ֤ה **׀** יַבִּ֘יע֤וּן בְּפִיהֶ֗ם חֲ֭רָבוֹת בְּשִׂפְתֽוֹתֵיהֶ֑ם כִּי־מִ֥י שֹׁמֵֽעַ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14610,7 +14610,7 @@ G d will "advance" His lovingkindness to me [(before the foe prevails against me
 [https://torahapp.org/share/book/Psalms/r/59:12](https://torahapp.org/share/book/Psalms/r/59:12)
 
 
-אַל־תַּהַרְגֵ֤ם**׀** פֶּֽן־יִשְׁכְּח֬וּ עַמִּ֗י הֲנִיעֵ֣מוֹ בְ֭חֵילְךָ וְהוֹרִידֵ֑מוֹ מָ֖גִנֵּ֣נוּ אֲדֹנָֽי׃
+אַל־תַּהַרְגֵ֤ם **׀** פֶּֽן־יִשְׁכְּח֬וּ עַמִּ֗י הֲנִיעֵ֣מוֹ בְ֭חֵילְךָ וְהוֹרִידֵ֑מוֹ מָ֖גִנֵּ֣נוּ אֲדֹנָֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14690,7 +14690,7 @@ They [(like dogs)] roam about to "eat" if they are not "sated" enough to sleep.
 [https://torahapp.org/share/book/Psalms/r/59:17](https://torahapp.org/share/book/Psalms/r/59:17)
 
 
-וַאֲנִ֤י**׀** אָשִׁ֣יר עֻזֶּךָ֮ וַאֲרַנֵּ֥ן לַבֹּ֗קֶר חַ֫סְדֶּ֥ךָ כִּֽי־הָיִ֣יתָ מִשְׂגָּ֣ב לִ֑י וּ֝מָנ֗וֹס בְּי֣וֹם צַר־לִֽי׃
+וַאֲנִ֤י **׀** אָשִׁ֣יר עֻזֶּךָ֮ וַאֲרַנֵּ֥ן לַבֹּ֗קֶר חַ֫סְדֶּ֥ךָ כִּֽי־הָיִ֣יתָ מִשְׂגָּ֣ב לִ֑י וּ֝מָנ֗וֹס בְּי֣וֹם צַר־לִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14706,7 +14706,7 @@ But I [(after escaping them, in the morning)] will sing Your strength, and I wil
 [https://torahapp.org/share/book/Psalms/r/59:18](https://torahapp.org/share/book/Psalms/r/59:18)
 
 
-עֻ֭זִּי אֵלֶ֣יךָ אֲזַמֵּ֑רָה כִּֽי־אֱלֹהִ֥ים מִ֝שְׂגַּבִּ֗י אֱלֹהֵ֥י חַסְדִּֽי׃{פ}
+עֻ֭זִּי אֵלֶ֣יךָ אֲזַמֵּ֑רָה כִּֽי־אֱלֹהִ֥ים מִ֝שְׂגַּבִּ֗י אֱלֹהֵ֥י חַסְדִּֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14741,7 +14741,7 @@ For the conductor, [to be played] upon shushan-eduth, a michtam, of David, to te
 [https://torahapp.org/share/book/Psalms/r/60:2](https://torahapp.org/share/book/Psalms/r/60:2)
 
 
-בְּהַצּוֹת֨וֹ**׀** אֶ֥ת־אֲרַ֣ם נַהֲרַיִם֮ וְאֶת־אֲרַ֢ם צ֫וֹבָ֥ה וַיָּ֤שׇׁב יוֹאָ֗ב וַיַּ֣ךְ אֶת־אֱד֣וֹם בְּגֵיא־מֶ֑לַח שְׁנֵ֖ים עָשָׂ֣ר אָֽלֶף׃
+בְּהַצּוֹת֨וֹ **׀** אֶ֥ת־אֲרַ֣ם נַהֲרַיִם֮ וְאֶת־אֲרַ֢ם צ֫וֹבָ֥ה וַיָּ֤שׇׁב יוֹאָ֗ב וַיַּ֣ךְ אֶת־אֱד֣וֹם בְּגֵיא־מֶ֑לַח שְׁנֵ֖ים עָשָׂ֣ר אָֽלֶף׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14837,7 +14837,7 @@ So that Your loved ones be rescued, save [i.e., assert] Your right hand [(that Y
 [https://torahapp.org/share/book/Psalms/r/60:8](https://torahapp.org/share/book/Psalms/r/60:8)
 
 
-אֱלֹהִ֤ים**׀** דִּבֶּ֥ר בְּקׇדְשׁ֗וֹ אֶ֫עְלֹ֥זָה אֲחַלְּקָ֥ה שְׁכֶ֑ם וְעֵ֖מֶק סֻכּ֣וֹת אֲמַדֵּֽד׃
+אֱלֹהִ֤ים **׀** דִּבֶּ֥ר בְּקׇדְשׁ֗וֹ אֶ֫עְלֹ֥זָה אֲחַלְּקָ֥ה שְׁכֶ֑ם וְעֵ֖מֶק סֻכּ֣וֹת אֲמַדֵּֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14853,7 +14853,7 @@ G d spoke in His sanctuary [(that I would be king over them)]; I shall exult [(i
 [https://torahapp.org/share/book/Psalms/r/60:9](https://torahapp.org/share/book/Psalms/r/60:9)
 
 
-לִ֤י גִלְעָ֨ד**׀** וְלִ֬י מְנַשֶּׁ֗ה וְ֭אֶפְרַיִם מָע֣וֹז רֹאשִׁ֑י יְ֝הוּדָ֗ה מְחֹֽקְקִֽי׃
+לִ֤י גִלְעָ֨ד **׀** וְלִ֬י מְנַשֶּׁ֗ה וְ֭אֶפְרַיִם מָע֣וֹז רֹאשִׁ֑י יְ֝הוּדָ֗ה מְחֹֽקְקִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14869,7 +14869,7 @@ Mine [David's, to reign over)] is Gilad, and mine is Menasheh. Ephraim is the st
 [https://torahapp.org/share/book/Psalms/r/60:10](https://torahapp.org/share/book/Psalms/r/60:10)
 
 
-מוֹאָ֤ב**׀** סִ֬יר רַחְצִ֗י עַל־אֱ֭דוֹם אַשְׁלִ֣יךְ נַעֲלִ֑י עָ֝לַ֗י פְּלֶ֣שֶׁת הִתְרוֹעָֽעִי׃
+מוֹאָ֤ב **׀** סִ֬יר רַחְצִ֗י עַל־אֱ֭דוֹם אַשְׁלִ֣יךְ נַעֲלִ֑י עָ֝לַ֗י פְּלֶ֣שֶׁת הִתְרוֹעָֽעִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14933,7 +14933,7 @@ Give us help against the foe: for vain is the help of man.
 [https://torahapp.org/share/book/Psalms/r/60:14](https://torahapp.org/share/book/Psalms/r/60:14)
 
 
-בֵּאלֹהִ֥ים נַֽעֲשֶׂה־חָ֑יִל וְ֝ה֗וּא יָב֥וּס צָרֵֽינוּ׃{פ}
+בֵּאלֹהִ֥ים נַֽעֲשֶׂה־חָ֑יִל וְ֝ה֗וּא יָב֥וּס צָרֵֽינוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14952,7 +14952,7 @@ In G d shall we be triumphant, and He shall tread down our foes.
 [https://torahapp.org/share/book/Psalms/r/61:1](https://torahapp.org/share/book/Psalms/r/61:1)
 
 
-לַמְנַצֵּ֬חַ׀עַֽל־נְגִינַ֬ת לְדָוִֽד׃
+לַמְנַצֵּ֬חַ ׀ עַֽל־נְגִינַ֬ת לְדָוִֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14984,7 +14984,7 @@ Hear, O G d, my song. Give heed to my prayer.
 [https://torahapp.org/share/book/Psalms/r/61:3](https://torahapp.org/share/book/Psalms/r/61:3)
 
 
-מִקְצֵ֤ה הָאָ֨רֶץ**׀** אֵלֶ֣יךָ אֶ֭קְרָא בַּעֲטֹ֣ף לִבִּ֑י בְּצוּר־יָר֖וּם מִמֶּ֣נִּי תַנְחֵֽנִי׃
+מִקְצֵ֤ה הָאָ֨רֶץ **׀** אֵלֶ֣יךָ אֶ֭קְרָא בַּעֲטֹ֣ף לִבִּ֑י בְּצוּר־יָר֖וּם מִמֶּ֣נִּי תַנְחֵֽנִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15080,7 +15080,7 @@ Let him always sit before G d. Let [the] lovingkindness and [the] truth [(that h
 [https://torahapp.org/share/book/Psalms/r/61:9](https://torahapp.org/share/book/Psalms/r/61:9)
 
 
-כֵּ֤ן אֲזַמְּרָ֣ה שִׁמְךָ֣ לָעַ֑ד לְֽשַׁלְּמִ֥י נְ֝דָרַ֗י י֣וֹם׀יֽוֹם׃{פ}
+כֵּ֤ן אֲזַמְּרָ֣ה שִׁמְךָ֣ לָעַ֑ד לְֽשַׁלְּמִ֥י נְ֝דָרַ֗י י֣וֹם ׀ יֽוֹם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -15147,7 +15147,7 @@ Only He is my Rock and my salvation. He is my Stronghold — I shall not slip gr
 [https://torahapp.org/share/book/Psalms/r/62:4](https://torahapp.org/share/book/Psalms/r/62:4)
 
 
-עַד־אָ֤נָה**׀** תְּה֥וֹתְת֣וּ עַל־אִישׁ֮ תְּרָצְּח֢וּ כֻ֫לְּכֶ֥ם כְּקִ֥יר נָט֑וּי גָּ֝דֵ֗ר הַדְּחוּיָֽה׃
+עַד־אָ֤נָה **׀** תְּה֥וֹתְת֣וּ עַל־אִישׁ֮ תְּרָצְּח֢וּ כֻ֫לְּכֶ֥ם כְּקִ֥יר נָט֑וּי גָּ֝דֵ֗ר הַדְּחוּיָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15163,7 +15163,7 @@ How long will you devise destruction for a man? You would all murder, like an in
 [https://torahapp.org/share/book/Psalms/r/62:5](https://torahapp.org/share/book/Psalms/r/62:5)
 
 
-אַ֤ךְ מִשְּׂאֵת֨וֹ**׀** יָ֥עֲצ֣וּ לְהַדִּיחַ֮ יִרְצ֢וּ כָ֫זָ֥ב בְּפִ֥יו יְבָרֵ֑כוּ וּ֝בְקִרְבָּ֗ם יְקַֽלְלוּ־סֶֽלָה׃
+אַ֤ךְ מִשְּׂאֵת֨וֹ **׀** יָ֥עֲצ֣וּ לְהַדִּיחַ֮ יִרְצ֢וּ כָ֫זָ֥ב בְּפִ֥יו יְבָרֵ֑כוּ וּ֝בְקִרְבָּ֗ם יְקַֽלְלוּ־סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15227,7 +15227,7 @@ My salvation and my honor lie with G d. He is the Rock of my strength. My shelte
 [https://torahapp.org/share/book/Psalms/r/62:9](https://torahapp.org/share/book/Psalms/r/62:9)
 
 
-בִּטְח֘וּ־ב֤וֹ בְכׇל־עֵ֨ת**׀** עָ֗ם שִׁפְכֽוּ־לְפָנָ֥יו לְבַבְכֶ֑ם אֱלֹהִ֖ים מַחֲסֶה־לָּ֣נוּ סֶֽלָה׃
+בִּטְח֘וּ־ב֤וֹ בְכׇל־עֵ֨ת **׀** עָ֗ם שִׁפְכֽוּ־לְפָנָ֥יו לְבַבְכֶ֑ם אֱלֹהִ֖ים מַחֲסֶה־לָּ֣נוּ סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15243,7 +15243,7 @@ Trust in Him at all times. [My] people, spill your hearts out before Him [in pra
 [https://torahapp.org/share/book/Psalms/r/62:10](https://torahapp.org/share/book/Psalms/r/62:10)
 
 
-אַ֤ךְ**׀** הֶ֥בֶל בְּנֵֽי־אָדָם֮ כָּזָ֢ב בְּנֵ֫י־אִ֥ישׁ בְּמֹאזְנַ֥יִם לַעֲל֑וֹת הֵ֝֗מָּה מֵהֶ֥בֶל יָֽחַד׃
+אַ֤ךְ **׀** הֶ֥בֶל בְּנֵֽי־אָדָם֮ כָּזָ֢ב בְּנֵ֫י־אִ֥ישׁ בְּמֹאזְנַ֥יִם לַעֲל֑וֹת הֵ֝֗מָּה מֵהֶ֥בֶל יָֽחַד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15259,7 +15259,7 @@ But [trust in] man is vain. [Trust] in man is deceitful. If they were put in the
 [https://torahapp.org/share/book/Psalms/r/62:11](https://torahapp.org/share/book/Psalms/r/62:11)
 
 
-אַל־תִּבְטְח֣וּ בְעֹשֶׁק֮ וּבְגָזֵ֢ל אַל־תֶּ֫הְבָּ֥לוּ חַ֤יִל**׀** כִּֽי־יָנ֑וּב אַל־תָּשִׁ֥יתוּ לֵֽב׃
+אַל־תִּבְטְח֣וּ בְעֹשֶׁק֮ וּבְגָזֵ֢ל אַל־תֶּ֫הְבָּ֥לוּ חַ֤יִל **׀** כִּֽי־יָנ֑וּב אַל־תָּשִׁ֥יתוּ לֵֽב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15275,7 +15275,7 @@ Do not trust to violence, and do not [trust] vainly to theft. If [their] wealth 
 [https://torahapp.org/share/book/Psalms/r/62:12](https://torahapp.org/share/book/Psalms/r/62:12)
 
 
-אַחַ֤ת**׀** דִּבֶּ֬ר אֱלֹהִ֗ים שְׁתַּֽיִם־ז֥וּ שָׁמָ֑עְתִּי כִּ֥י עֹ֝֗ז לֵֽאלֹהִֽים׃
+אַחַ֤ת **׀** דִּבֶּ֬ר אֱלֹהִ֗ים שְׁתַּֽיִם־ז֥וּ שָׁמָ֑עְתִּי כִּ֥י עֹ֝֗ז לֵֽאלֹהִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15291,7 +15291,7 @@ G d has made one pronouncement [(the second commandment of the Decalogue)], from
 [https://torahapp.org/share/book/Psalms/r/62:13](https://torahapp.org/share/book/Psalms/r/62:13)
 
 
-וּלְךָֽ־אֲדֹנָ֥י חָ֑סֶד כִּֽי־אַתָּ֨ה תְשַׁלֵּ֖ם לְאִ֣ישׁ כְּֽמַעֲשֵֽׂהוּ׃{פ}
+וּלְךָֽ־אֲדֹנָ֥י חָ֑סֶד כִּֽי־אַתָּ֨ה תְשַׁלֵּ֖ם לְאִ֣ישׁ כְּֽמַעֲשֵֽׂהוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -15326,7 +15326,7 @@ A psalm of David — when he was in the Desert of Judah [(in flight from Saul)].
 [https://torahapp.org/share/book/Psalms/r/63:2](https://torahapp.org/share/book/Psalms/r/63:2)
 
 
-אֱלֹהִ֤ים**׀** אֵלִ֥י אַתָּ֗ה אֲֽשַׁ֫חֲרֶ֥ךָּ צָמְאָ֬ה לְךָ֨**׀** נַפְשִׁ֗י כָּמַ֣הּ לְךָ֣ בְשָׂרִ֑י בְּאֶרֶץ־צִיָּ֖ה וְעָיֵ֣ף בְּלִי־מָֽיִם׃
+אֱלֹהִ֤ים **׀** אֵלִ֥י אַתָּ֗ה אֲֽשַׁ֫חֲרֶ֥ךָּ צָמְאָ֬ה לְךָ֨ **׀** נַפְשִׁ֗י כָּמַ֣הּ לְךָ֣ בְשָׂרִ֑י בְּאֶרֶץ־צִיָּ֖ה וְעָיֵ֣ף בְּלִי־מָֽיִם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15486,7 +15486,7 @@ Let them drag [i.e., "dispatch"] him [(each one of my foes)] by the sword. Let t
 [https://torahapp.org/share/book/Psalms/r/63:12](https://torahapp.org/share/book/Psalms/r/63:12)
 
 
-וְהַמֶּלֶךְ֮ יִשְׂמַ֢ח בֵּאלֹ֫הִ֥ים יִ֭תְהַלֵּל כׇּל־הַנִּשְׁבָּ֣ע בּ֑וֹ כִּ֥י יִ֝סָּכֵ֗ר פִּ֣י דוֹבְרֵי־שָֽׁקֶר׃{פ}
+וְהַמֶּלֶךְ֮ יִשְׂמַ֢ח בֵּאלֹ֫הִ֥ים יִ֭תְהַלֵּל כׇּל־הַנִּשְׁבָּ֣ע בּ֑וֹ כִּ֥י יִ֝סָּכֵ֗ר פִּ֣י דוֹבְרֵי־שָֽׁקֶר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -15585,7 +15585,7 @@ To shoot the innocent one in hiddenness. They shoot suddenly and do not fear.
 [https://torahapp.org/share/book/Psalms/r/64:6](https://torahapp.org/share/book/Psalms/r/64:6)
 
 
-יְחַזְּקוּ־לָ֨מוֹ**׀** דָּ֘בָ֤ר רָ֗ע יְֽ֭סַפְּרוּ לִטְמ֣וֹן מוֹקְשִׁ֑ים אָ֝מְר֗וּ מִ֣י יִרְאֶה־לָּֽמוֹ׃
+יְחַזְּקוּ־לָ֨מוֹ **׀** דָּ֘בָ֤ר רָ֗ע יְֽ֭סַפְּרוּ לִטְמ֣וֹן מוֹקְשִׁ֑ים אָ֝מְר֗וּ מִ֣י יִרְאֶה־לָּֽמוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15665,7 +15665,7 @@ And all men feared, and related the act of G d, and gave mind to their deeds.
 [https://torahapp.org/share/book/Psalms/r/64:11](https://torahapp.org/share/book/Psalms/r/64:11)
 
 
-יִשְׂמַ֬ח צַדִּ֣יק בַּ֭יהֹוָה וְחָ֣סָה ב֑וֹ וְ֝יִתְהַלְל֗וּ כׇּל־יִשְׁרֵי־לֵֽב׃{פ}
+יִשְׂמַ֬ח צַדִּ֣יק בַּ֭יהֹוָה וְחָ֣סָה ב֑וֹ וְ֝יִתְהַלְל֗וּ כׇּל־יִשְׁרֵי־לֵֽב׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -15748,7 +15748,7 @@ To set [all of my] transgressions [before You in prayer] is beyond me. [The only
 [https://torahapp.org/share/book/Psalms/r/65:5](https://torahapp.org/share/book/Psalms/r/65:5)
 
 
-אַשְׁרֵ֤י**׀** תִּ֥בְחַ֣ר וּתְקָרֵב֮ יִשְׁכֹּ֢ן חֲצֵ֫רֶ֥יךָ נִ֭שְׂבְּעָה בְּט֣וּב בֵּיתֶ֑ךָ קְ֝דֹ֗שׁ הֵיכָלֶֽךָ׃
+אַשְׁרֵ֤י **׀** תִּ֥בְחַ֣ר וּתְקָרֵב֮ יִשְׁכֹּ֢ן חֲצֵ֫רֶ֥יךָ נִ֭שְׂבְּעָה בְּט֣וּב בֵּיתֶ֑ךָ קְ֝דֹ֗שׁ הֵיכָלֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15764,7 +15764,7 @@ Happy is he whom You choose to draw near to dwell in Your courts. He will be sat
 [https://torahapp.org/share/book/Psalms/r/65:6](https://torahapp.org/share/book/Psalms/r/65:6)
 
 
-נ֤וֹרָא֨וֹת**׀** בְּצֶ֣דֶק תַּ֭עֲנֵנוּ אֱלֹהֵ֣י יִשְׁעֵ֑נוּ מִבְטָ֥ח כׇּל־קַצְוֵי־אֶ֝֗רֶץ וְיָ֣ם רְחֹקִֽים׃
+נ֤וֹרָא֨וֹת **׀** בְּצֶ֣דֶק תַּ֭עֲנֵנוּ אֱלֹהֵ֣י יִשְׁעֵ֑נוּ מִבְטָ֥ח כׇּל־קַצְוֵי־אֶ֝֗רֶץ וְיָ֣ם רְחֹקִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15796,7 +15796,7 @@ He prepares [rain for] the mountains in His great strength [viz. 147:8]. He is g
 [https://torahapp.org/share/book/Psalms/r/65:8](https://torahapp.org/share/book/Psalms/r/65:8)
 
 
-מַשְׁבִּ֤יחַ**׀** שְׁא֣וֹן יַ֭מִּים שְׁא֥וֹן גַּלֵּיהֶ֗ם וַהֲמ֥וֹן לְאֻמִּֽים׃
+מַשְׁבִּ֤יחַ **׀** שְׁא֣וֹן יַ֭מִּים שְׁא֥וֹן גַּלֵּיהֶ֗ם וַהֲמ֥וֹן לְאֻמִּֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15812,7 +15812,7 @@ He subdues the roar of the seas, the roar of their waves, and the roar of the na
 [https://torahapp.org/share/book/Psalms/r/65:9](https://torahapp.org/share/book/Psalms/r/65:9)
 
 
-וַיִּ֤ירְא֨וּ**׀** יֹשְׁבֵ֣י קְ֭צָוֺת מֵאוֹתֹתֶ֑יךָ מ֤וֹצָֽאֵי־בֹ֖קֶר וָעֶ֣רֶב תַּרְנִֽין׃
+וַיִּ֤ירְא֨וּ **׀** יֹשְׁבֵ֣י קְ֭צָוֺת מֵאוֹתֹתֶ֑יךָ מ֤וֹצָֽאֵי־בֹ֖קֶר וָעֶ֣רֶב תַּרְנִֽין׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15892,7 +15892,7 @@ They [(the heavens)] drip upon the habitations of the desert, and the hills are 
 [https://torahapp.org/share/book/Psalms/r/65:14](https://torahapp.org/share/book/Psalms/r/65:14)
 
 
-לָבְשׁ֬וּ כָרִ֨ים**׀** הַצֹּ֗אן וַעֲמָקִ֥ים יַֽעַטְפוּ־בָ֑ר יִ֝תְרוֹעֲע֗וּ אַף־יָשִֽׁירוּ׃{פ}
+לָבְשׁ֬וּ כָרִ֨ים **׀** הַצֹּ֗אן וַעֲמָקִ֥ים יַֽעַטְפוּ־בָ֑ר יִ֝תְרוֹעֲע֗וּ אַף־יָשִֽׁירוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -15959,7 +15959,7 @@ Say about G d: How awesome [is each one of] Your deeds. In [(the manifestation o
 [https://torahapp.org/share/book/Psalms/r/66:4](https://torahapp.org/share/book/Psalms/r/66:4)
 
 
-כׇּל־הָאָ֤רֶץ**׀** יִשְׁתַּחֲו֣וּ לְ֭ךָ וִיזַמְּרוּ־לָ֑ךְ יְזַמְּר֖וּ שִׁמְךָ֣ סֶֽלָה׃
+כׇּל־הָאָ֤רֶץ **׀** יִשְׁתַּחֲו֣וּ לְ֭ךָ וִיזַמְּרוּ־לָ֑ךְ יְזַמְּר֖וּ שִׁמְךָ֣ סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15991,7 +15991,7 @@ Go and see the acts of G d, fearsome of deed over men [(all of their acts being 
 [https://torahapp.org/share/book/Psalms/r/66:6](https://torahapp.org/share/book/Psalms/r/66:6)
 
 
-הָ֤פַךְ יָ֨ם**׀** לְֽיַבָּשָׁ֗ה בַּ֭נָּהָר יַעַבְר֣וּ בְרָ֑גֶל שָׁ֝֗ם נִשְׂמְחָה־בּֽוֹ׃
+הָ֤פַךְ יָ֨ם **׀** לְֽיַבָּשָׁ֗ה בַּ֭נָּהָר יַעַבְר֣וּ בְרָ֑גֶל שָׁ֝֗ם נִשְׂמְחָה־בּֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16007,7 +16007,7 @@ He turned the [Red] sea into dry land. They crossed the [Jordan] river on foot. 
 [https://torahapp.org/share/book/Psalms/r/66:7](https://torahapp.org/share/book/Psalms/r/66:7)
 
 
-מֹ֘שֵׁ֤ל בִּגְבוּרָת֨וֹ**׀** עוֹלָ֗ם עֵ֭ינָיו בַּגּוֹיִ֣ם תִּצְפֶּ֑ינָה הַסּוֹרְרִ֓ים**׀** אַל־[יָר֖וּמוּ] (ירימו) לָ֣מוֹ סֶֽלָה׃
+מֹ֘שֵׁ֤ל בִּגְבוּרָת֨וֹ **׀** עוֹלָ֗ם עֵ֭ינָיו בַּגּוֹיִ֣ם תִּצְפֶּ֑ינָה הַסּוֹרְרִ֓ים **׀** אַל־[יָר֖וּמוּ] (ירימו) לָ֣מוֹ סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16023,7 +16023,7 @@ He reigns in His strength [over the entire] world. His eyes survey the nations. 
 [https://torahapp.org/share/book/Psalms/r/66:8](https://torahapp.org/share/book/Psalms/r/66:8)
 
 
-בָּרְכ֖וּ עַמִּ֥ים׀אֱלֹהֵ֑ינוּ וְ֝הַשְׁמִ֗יעוּ ק֣וֹל תְּהִלָּתֽוֹ׃
+בָּרְכ֖וּ עַמִּ֥ים ׀ אֱלֹהֵ֑ינוּ וְ֝הַשְׁמִ֗יעוּ ק֣וֹל תְּהִלָּתֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16183,7 +16183,7 @@ My mouth called out to Him [(in exile)], and His praise was under my tongue.
 [https://torahapp.org/share/book/Psalms/r/66:18](https://torahapp.org/share/book/Psalms/r/66:18)
 
 
-אָ֭וֶן אִם־רָאִ֣יתִי בְלִבִּ֑י לֹ֖א יִשְׁמַ֣ע׀אֲדֹנָֽי׃
+אָ֭וֶן אִם־רָאִ֣יתִי בְלִבִּ֑י לֹ֖א יִשְׁמַ֣ע ׀ אֲדֹנָֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16215,7 +16215,7 @@ In truth, G d [saw and G d] heard, [in spite of which] He listened to the voice 
 [https://torahapp.org/share/book/Psalms/r/66:20](https://torahapp.org/share/book/Psalms/r/66:20)
 
 
-בָּר֥וּךְ אֱלֹהִ֑ים אֲשֶׁ֥ר לֹֽא־הֵסִ֘יר־תְּפִלָּתִ֥י וְ֝חַסְדּ֗וֹ מֵאִתִּֽי׃{פ}
+בָּר֥וּךְ אֱלֹהִ֑ים אֲשֶׁ֥ר לֹֽא־הֵסִ֘יר־תְּפִלָּתִ֥י וְ֝חַסְדּ֗וֹ מֵאִתִּֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -16282,7 +16282,7 @@ So that Your ways [(to bestow good upon Your people)] be known in the land, and 
 [https://torahapp.org/share/book/Psalms/r/67:4](https://torahapp.org/share/book/Psalms/r/67:4)
 
 
-יוֹד֖וּךָ עַמִּ֥ים׀אֱלֹהִ֑ים י֝וֹד֗וּךָ עַמִּ֥ים כֻּלָּֽם׃
+יוֹד֖וּךָ עַמִּ֥ים ׀ אֱלֹהִ֑ים י֝וֹד֗וּךָ עַמִּ֥ים כֻּלָּֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16298,7 +16298,7 @@ Let the peoples praise Thee, O God; let all the peoples give thanks to Thee.
 [https://torahapp.org/share/book/Psalms/r/67:5](https://torahapp.org/share/book/Psalms/r/67:5)
 
 
-יִ֥שְׂמְח֥וּ וִירַנְּנ֗וּ לְאֻ֫מִּ֥ים כִּֽי־תִשְׁפֹּ֣ט עַמִּ֣ים מִישֹׁ֑ר וּלְאֻמִּ֓ים**׀** בָּאָ֖רֶץ תַּנְחֵ֣ם סֶֽלָה׃
+יִ֥שְׂמְח֥וּ וִירַנְּנ֗וּ לְאֻ֫מִּ֥ים כִּֽי־תִשְׁפֹּ֣ט עַמִּ֣ים מִישֹׁ֑ר וּלְאֻמִּ֓ים **׀** בָּאָ֖רֶץ תַּנְחֵ֣ם סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16314,7 +16314,7 @@ The nations will be happy and rejoice when You judge the peoples justly [i.e., f
 [https://torahapp.org/share/book/Psalms/r/67:6](https://torahapp.org/share/book/Psalms/r/67:6)
 
 
-יוֹד֖וּךָ עַמִּ֥ים׀אֱלֹהִ֑ים י֝וֹד֗וּךָ עַמִּ֥ים כֻּלָּֽם׃
+יוֹד֖וּךָ עַמִּ֥ים ׀ אֱלֹהִ֑ים י֝וֹד֗וּךָ עַמִּ֥ים כֻּלָּֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16346,7 +16346,7 @@ The earth has yielded her increase; and God, our own God, shall bless us.
 [https://torahapp.org/share/book/Psalms/r/67:8](https://torahapp.org/share/book/Psalms/r/67:8)
 
 
-יְבָרְכֵ֥נוּ אֱלֹהִ֑ים וְיִֽירְא֥וּ א֝וֹת֗וֹ כׇּל־אַפְסֵי־אָֽרֶץ׃{פ}
+יְבָרְכֵ֥נוּ אֱלֹהִ֑ים וְיִֽירְא֥וּ א֝וֹת֗וֹ כׇּל־אַפְסֵי־אָֽרֶץ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -16429,7 +16429,7 @@ And the righteous will be happy. They will revel before G d and rejoice in happi
 [https://torahapp.org/share/book/Psalms/r/68:5](https://torahapp.org/share/book/Psalms/r/68:5)
 
 
-שִׁ֤ירוּ**׀** לֵאלֹהִים֮ זַמְּר֢וּ שְׁ֫מ֥וֹ סֹ֡לּוּ לָרֹכֵ֣ב בָּ֭עֲרָבוֹת בְּיָ֥הּ שְׁמ֗וֹ וְעִלְז֥וּ לְפָנָֽיו׃
+שִׁ֤ירוּ **׀** לֵאלֹהִים֮ זַמְּר֢וּ שְׁ֫מ֥וֹ סֹ֡לּוּ לָרֹכֵ֣ב בָּ֭עֲרָבוֹת בְּיָ֥הּ שְׁמ֗וֹ וְעִלְז֥וּ לְפָנָֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16461,7 +16461,7 @@ A father of the fatherless, and a judge of widows, is God in his holy habitation
 [https://torahapp.org/share/book/Psalms/r/68:7](https://torahapp.org/share/book/Psalms/r/68:7)
 
 
-אֱלֹהִ֤ים**׀** מ֘וֹשִׁ֤יב יְחִידִ֨ים**׀** בַּ֗יְתָה מוֹצִ֣יא אֲ֭סִירִים בַּכּוֹשָׁר֑וֹת אַ֥ךְ ס֝וֹרְרִ֗ים שָׁכְנ֥וּ צְחִיחָֽה׃
+אֱלֹהִ֤ים **׀** מ֘וֹשִׁ֤יב יְחִידִ֨ים **׀** בַּ֗יְתָה מוֹצִ֣יא אֲ֭סִירִים בַּכּוֹשָׁר֑וֹת אַ֥ךְ ס֝וֹרְרִ֗ים שָׁכְנ֥וּ צְחִיחָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16493,7 +16493,7 @@ O G d, when You went out before Your people [(in the pillar of cloud)], when You
 [https://torahapp.org/share/book/Psalms/r/68:9](https://torahapp.org/share/book/Psalms/r/68:9)
 
 
-אֶ֤רֶץ רָעָ֨שָׁה**׀** אַף־שָׁמַ֣יִם נָטְפוּ֮ מִפְּנֵ֢י אֱלֹ֫הִ֥ים זֶ֥ה סִינַ֑י מִפְּנֵ֥י אֱ֝לֹהִ֗ים אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
+אֶ֤רֶץ רָעָ֨שָׁה **׀** אַף־שָׁמַ֣יִם נָטְפוּ֮ מִפְּנֵ֢י אֱלֹ֫הִ֥ים זֶ֥ה סִינַ֑י מִפְּנֵ֥י אֱ֝לֹהִ֗ים אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16621,7 +16621,7 @@ O mighty hill, O hill of Bashan; O high peaked hill, hill of Bashan:
 [https://torahapp.org/share/book/Psalms/r/68:17](https://torahapp.org/share/book/Psalms/r/68:17)
 
 
-לָ֤מָּה**׀** תְּֽרַצְּדוּן֮ הָרִ֢ים גַּבְנֻ֫נִּ֥ים הָהָ֗ר חָמַ֣ד אֱלֹהִ֣ים לְשִׁבְתּ֑וֹ אַף־יְ֝הֹוָ֗ה יִשְׁכֹּ֥ן לָנֶֽצַח׃
+לָ֤מָּה **׀** תְּֽרַצְּדוּן֮ הָרִ֢ים גַּבְנֻ֫נִּ֥ים הָהָ֗ר חָמַ֣ד אֱלֹהִ֣ים לְשִׁבְתּ֑וֹ אַף־יְ֝הֹוָ֗ה יִשְׁכֹּ֥ן לָנֶֽצַח׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16653,7 +16653,7 @@ The chariots of God are twice ten thousand, thousands upon thousands: the Lord i
 [https://torahapp.org/share/book/Psalms/r/68:19](https://torahapp.org/share/book/Psalms/r/68:19)
 
 
-עָ֘לִ֤יתָ לַמָּר֨וֹם**׀** שָׁ֘בִ֤יתָ שֶּׁ֗בִי לָקַ֣חְתָּ מַ֭תָּנוֹת בָּאָדָ֑ם וְאַ֥ף ס֝וֹרְרִ֗ים לִשְׁכֹּ֤ן**׀** יָ֬הּ אֱלֹהִֽים׃
+עָ֘לִ֤יתָ לַמָּר֨וֹם **׀** שָׁ֘בִ֤יתָ שֶּׁ֗בִי לָקַ֣חְתָּ מַ֭תָּנוֹת בָּאָדָ֑ם וְאַ֥ף ס֝וֹרְרִ֗ים לִשְׁכֹּ֤ן **׀** יָ֬הּ אֱלֹהִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16669,7 +16669,7 @@ You [(Moses, the prince of His people,)] ascended to the heights, you captured t
 [https://torahapp.org/share/book/Psalms/r/68:20](https://torahapp.org/share/book/Psalms/r/68:20)
 
 
-בָּ֤ר֣וּךְ אֲדֹנָי֮ י֤וֹם**׀** י֥֫וֹם יַעֲמׇס־לָ֗נוּ הָ֘אֵ֤ל יְֽשׁוּעָתֵ֬נוּ סֶֽלָה׃
+בָּ֤ר֣וּךְ אֲדֹנָי֮ י֤וֹם **׀** י֥֫וֹם יַעֲמׇס־לָ֗נוּ הָ֘אֵ֤ל יְֽשׁוּעָתֵ֬נוּ סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16685,7 +16685,7 @@ Blessed be the Lord who day by day bears our burden. God is our salvation. (Sela
 [https://torahapp.org/share/book/Psalms/r/68:21](https://torahapp.org/share/book/Psalms/r/68:21)
 
 
-הָ֤אֵ֣ל׀לָנוּ֮ אֵ֤ל לְֽמ֫וֹשָׁע֥וֹת וְלֵיהֹוִ֥ה אֲדֹנָ֑י לַ֝מָּ֗וֶת תֹּצָאֽוֹת׃
+הָ֤אֵ֣ל ׀ לָנוּ֮ אֵ֤ל לְֽמ֫וֹשָׁע֥וֹת וְלֵיהֹוִ֥ה אֲדֹנָ֑י לַ֝מָּ֗וֶת תֹּצָאֽוֹת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16733,7 +16733,7 @@ The L rd has said: I will return you [Israel] from Bashan [the nations]; I will 
 [https://torahapp.org/share/book/Psalms/r/68:24](https://torahapp.org/share/book/Psalms/r/68:24)
 
 
-לְמַ֤עַן**׀** תִּ֥מְחַ֥ץ רַגְלְךָ֗ בְּ֫דָ֥ם לְשׁ֥וֹן כְּלָבֶ֑יךָ מֵאֹיְבִ֥ים מִנֵּֽהוּ׃
+לְמַ֤עַן **׀** תִּ֥מְחַ֥ץ רַגְלְךָ֗ בְּ֫דָ֥ם לְשׁ֥וֹן כְּלָבֶ֑יךָ מֵאֹיְבִ֥ים מִנֵּֽהוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16797,7 +16797,7 @@ In congregations, bless G d; the L rd, from the womb of Israel [(The fetuses, to
 [https://torahapp.org/share/book/Psalms/r/68:28](https://torahapp.org/share/book/Psalms/r/68:28)
 
 
-שָׁ֤ם בִּנְיָמִ֨ן**׀** צָעִ֡יר רֹדֵ֗ם שָׂרֵ֣י יְ֭הוּדָה רִגְמָתָ֑ם שָׂרֵ֥י זְ֝בֻל֗וּן שָׂרֵ֥י נַפְתָּלִֽי׃
+שָׁ֤ם בִּנְיָמִ֨ן **׀** צָעִ֡יר רֹדֵ֗ם שָׂרֵ֣י יְ֭הוּדָה רִגְמָתָ֑ם שָׂרֵ֥י זְ֝בֻל֗וּן שָׂרֵ֥י נַפְתָּלִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16845,7 +16845,7 @@ By [witnessing the glory of] Your sanctuary on Jerusalem, the kings will bring g
 [https://torahapp.org/share/book/Psalms/r/68:31](https://torahapp.org/share/book/Psalms/r/68:31)
 
 
-גְּעַ֨ר חַיַּ֪ת קָנֶ֡ה עֲדַ֤ת אַבִּירִ֨ים**׀** בְּעֶגְלֵ֬י עַמִּ֗ים מִתְרַפֵּ֥ס בְּרַצֵּי־כָ֑סֶף בִּזַּ֥ר עַ֝מִּ֗ים קְרָב֥וֹת יֶחְפָּֽצוּ׃
+גְּעַ֨ר חַיַּ֪ת קָנֶ֡ה עֲדַ֤ת אַבִּירִ֨ים **׀** בְּעֶגְלֵ֬י עַמִּ֗ים מִתְרַפֵּ֥ס בְּרַצֵּי־כָ֑סֶף בִּזַּ֥ר עַ֝מִּ֗ים קְרָב֥וֹת יֶחְפָּֽצוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16925,7 +16925,7 @@ Ascribe strength to G d. Because of Israel [He has manifested] His majesty, and 
 [https://torahapp.org/share/book/Psalms/r/68:36](https://torahapp.org/share/book/Psalms/r/68:36)
 
 
-נ֤וֹרָ֥א אֱלֹהִ֗ים מִֽמִּקְדָּ֫שֶׁ֥יךָ אֵ֤ל יִשְׂרָאֵ֗ל ה֤וּא נֹתֵ֨ן**׀** עֹ֖ז וְתַעֲצֻמ֥וֹת לָעָ֗ם בָּר֥וּךְ אֱלֹהִֽים׃{פ}
+נ֤וֹרָ֥א אֱלֹהִ֗ים מִֽמִּקְדָּ֫שֶׁ֥יךָ אֵ֤ל יִשְׂרָאֵ֗ל ה֤וּא נֹתֵ֨ן **׀** עֹ֖ז וְתַעֲצֻמ֥וֹת לָעָ֗ם בָּר֥וּךְ אֱלֹהִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -16944,7 +16944,7 @@ O God, Thou art terrible out of Thy holy places: the God of Yisra᾽el: he gives
 [https://torahapp.org/share/book/Psalms/r/69:1](https://torahapp.org/share/book/Psalms/r/69:1)
 
 
-לַמְנַצֵּ֬חַ׀עַֽל־שׁוֹשַׁנִּ֬ים לְדָוִֽד׃
+לַמְנַצֵּ֬חַ ׀ עַֽל־שׁוֹשַׁנִּ֬ים לְדָוִֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16976,7 +16976,7 @@ Save me, O G d, for the waters [the nations] have come until my soul.
 [https://torahapp.org/share/book/Psalms/r/69:3](https://torahapp.org/share/book/Psalms/r/69:3)
 
 
-טָבַ֤עְתִּי**׀** בִּיוֵ֣ן מְ֭צוּלָה וְאֵ֣ין מׇעֳמָ֑ד בָּ֥אתִי בְמַעֲמַקֵּי־מַ֝֗יִם וְשִׁבֹּ֥לֶת שְׁטָפָֽתְנִי׃
+טָבַ֤עְתִּי **׀** בִּיוֵ֣ן מְ֭צוּלָה וְאֵ֣ין מׇעֳמָ֑ד בָּ֥אתִי בְמַעֲמַקֵּי־מַ֝֗יִם וְשִׁבֹּ֥לֶת שְׁטָפָֽתְנִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -17008,7 +17008,7 @@ I have become wearied with calling out. My throat has become parched. My eyes ha
 [https://torahapp.org/share/book/Psalms/r/69:5](https://torahapp.org/share/book/Psalms/r/69:5)
 
 
-רַבּ֤וּ**׀** מִשַּׂעֲר֣וֹת רֹאשִׁי֮ שֹׂנְאַ֢י חִ֫נָּ֥ם עָצְמ֣וּ מַ֭צְמִיתַי אֹיְבַ֣י שֶׁ֑קֶר אֲשֶׁ֥ר לֹֽא־גָ֝זַ֗לְתִּי אָ֣ז אָשִֽׁיב׃
+רַבּ֤וּ **׀** מִשַּׂעֲר֣וֹת רֹאשִׁי֮ שֹׂנְאַ֢י חִ֫נָּ֥ם עָצְמ֣וּ מַ֭צְמִיתַי אֹיְבַ֣י שֶׁ֑קֶר אֲשֶׁ֥ר לֹֽא־גָ֝זַ֗לְתִּי אָ֣ז אָשִֽׁיב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -17040,7 +17040,7 @@ O G d, You knew [the full extent of] my wrong, and my faults were not hidden fro
 [https://torahapp.org/share/book/Psalms/r/69:7](https://torahapp.org/share/book/Psalms/r/69:7)
 
 
-אַל־יֵ֘בֹ֤שׁוּ בִ֨י**׀** קֹוֶיךָ֮ אֲדֹנָ֥י יֱהֹוִ֗ה צְבָ֫א֥וֹת אַל־יִכָּ֣לְמֽוּ בִ֣י מְבַקְשֶׁ֑יךָ אֱ֝לֹהֵ֗י יִשְׂרָאֵֽל׃
+אַל־יֵ֘בֹ֤שׁוּ בִ֨י **׀** קֹוֶיךָ֮ אֲדֹנָ֥י יֱהֹוִ֗ה צְבָ֫א֥וֹת אַל־יִכָּ֣לְמֽוּ בִ֣י מְבַקְשֶׁ֑יךָ אֱ֝לֹהֵ֗י יִשְׂרָאֵֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -17152,7 +17152,7 @@ The sitters in the gates [(the judges)] talk about me, and I have become the son
 [https://torahapp.org/share/book/Psalms/r/69:14](https://torahapp.org/share/book/Psalms/r/69:14)
 
 
-וַאֲנִ֤י תְפִלָּֽתִי־לְךָ֨**׀** יְהֹוָ֡ה עֵ֤ת רָצ֗וֹן אֱלֹהִ֥ים בְּרׇב־חַסְדֶּ֑ךָ עֲ֝נֵ֗נִי בֶּאֱמֶ֥ת יִשְׁעֶֽךָ׃
+וַאֲנִ֤י תְפִלָּֽתִי־לְךָ֨ **׀** יְהֹוָ֡ה עֵ֤ת רָצ֗וֹן אֱלֹהִ֥ים בְּרׇב־חַסְדֶּ֑ךָ עֲ֝נֵ֗נִי בֶּאֱמֶ֥ת יִשְׁעֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -17184,7 +17184,7 @@ Rescue me from the mire [(the exile)] and let me not sink. Let me be saved from 
 [https://torahapp.org/share/book/Psalms/r/69:16](https://torahapp.org/share/book/Psalms/r/69:16)
 
 
-אַל־תִּשְׁטְפֵ֤נִי**׀** שִׁבֹּ֣לֶת מַ֭יִם וְאַל־תִּבְלָעֵ֣נִי מְצוּלָ֑ה וְאַל־תֶּאְטַר־עָלַ֖י בְּאֵ֣ר פִּֽיהָ׃
+אַל־תִּשְׁטְפֵ֤נִי **׀** שִׁבֹּ֣לֶת מַ֭יִם וְאַל־תִּבְלָעֵ֣נִי מְצוּלָ֑ה וְאַל־תֶּאְטַר־עָלַ֖י בְּאֵ֣ר פִּֽיהָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -17264,7 +17264,7 @@ You know my shame, and my embarrassment, and my humiliation. All of my oppressor
 [https://torahapp.org/share/book/Psalms/r/69:21](https://torahapp.org/share/book/Psalms/r/69:21)
 
 
-חֶרְפָּ֤ה**׀** שָׁ֥בְרָ֥ה לִבִּ֗י וָאָ֫נ֥וּשָׁה וָאֲקַוֶּ֣ה לָנ֣וּד וָאַ֑יִן וְ֝לַמְנַחֲמִ֗ים וְלֹ֣א מָצָֽאתִי׃
+חֶרְפָּ֤ה **׀** שָׁ֥בְרָ֥ה לִבִּ֗י וָאָ֫נ֥וּשָׁה וָאֲקַוֶּ֣ה לָנ֣וּד וָאַ֑יִן וְ֝לַמְנַחֲמִ֗ים וְלֹ֣א מָצָֽאתִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -17504,7 +17504,7 @@ Heaven and earth will praise Him, the seas and all that creep therein,
 [https://torahapp.org/share/book/Psalms/r/69:36](https://torahapp.org/share/book/Psalms/r/69:36)
 
 
-כִּ֤י אֱלֹהִ֨ים**׀** י֘וֹשִׁ֤יעַ צִיּ֗וֹן וְ֭יִבְנֶה עָרֵ֣י יְהוּדָ֑ה וְיָ֥שְׁבוּ שָׁ֝֗ם וִירֵשֽׁוּהָ׃
+כִּ֤י אֱלֹהִ֨ים **׀** י֘וֹשִׁ֤יעַ צִיּ֗וֹן וְ֭יִבְנֶה עָרֵ֣י יְהוּדָ֑ה וְיָ֥שְׁבוּ שָׁ֝֗ם וִירֵשֽׁוּהָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -17520,7 +17520,7 @@ when G d helps Zion and builds the cities of Judah and they sit therein and poss
 [https://torahapp.org/share/book/Psalms/r/69:37](https://torahapp.org/share/book/Psalms/r/69:37)
 
 
-וְזֶ֣רַע עֲ֭בָדָיו יִנְחָל֑וּהָ וְאֹהֲבֵ֥י שְׁ֝מ֗וֹ יִשְׁכְּנוּ־בָֽהּ׃{פ}
+וְזֶ֣רַע עֲ֭בָדָיו יִנְחָל֑וּהָ וְאֹהֲבֵ֥י שְׁ֝מ֗וֹ יִשְׁכְּנוּ־בָֽהּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -17587,7 +17587,7 @@ Let those who seek my soul be shamed and abashed. Let those who desire my ill re
 [https://torahapp.org/share/book/Psalms/r/70:4](https://torahapp.org/share/book/Psalms/r/70:4)
 
 
-יָ֭שׁוּבוּ עַל־עֵ֣קֶב בׇּשְׁתָּ֑ם הָ֝אֹמְרִ֗ים הֶ֘אָ֥ח׀הֶאָֽח׃
+יָ֭שׁוּבוּ עַל־עֵ֣קֶב בׇּשְׁתָּ֑ם הָ֝אֹמְרִ֗ים הֶ֘אָ֥ח ׀ הֶאָֽח׃
 
 
 **The Koren Jerusalem Bible:**
@@ -17603,7 +17603,7 @@ Let them be turned back in the [very] circuit of their shaming [of me, measure f
 [https://torahapp.org/share/book/Psalms/r/70:5](https://torahapp.org/share/book/Psalms/r/70:5)
 
 
-יָ֘שִׂ֤ישׂוּ וְיִשְׂמְח֨וּ**׀** בְּךָ֗ כׇּֽל־מְבַ֫קְשֶׁ֥יךָ וְיֹאמְר֣וּ תָ֭מִיד יִגְדַּ֣ל אֱלֹהִ֑ים אֹ֝הֲבֵ֗י יְשׁוּעָתֶֽךָ׃
+יָ֘שִׂ֤ישׂוּ וְיִשְׂמְח֨וּ **׀** בְּךָ֗ כׇּֽל־מְבַ֫קְשֶׁ֥יךָ וְיֹאמְר֣וּ תָ֭מִיד יִגְדַּ֣ל אֱלֹהִ֑ים אֹ֝הֲבֵ֗י יְשׁוּעָתֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -17619,7 +17619,7 @@ Let all those who seek You rejoice and regale over You; and let those who love Y
 [https://torahapp.org/share/book/Psalms/r/70:6](https://torahapp.org/share/book/Psalms/r/70:6)
 
 
-וַאֲנִ֤י**׀** עָנִ֣י וְאֶבְיוֹן֮ אֱלֹהִ֢ים ח֫וּשָׁה־לִּ֥י עֶזְרִ֣י וּמְפַלְטִ֣י אַ֑תָּה יְ֝הֹוָ֗ה אַל־תְּאַחַֽר׃{פ}
+וַאֲנִ֤י **׀** עָנִ֣י וְאֶבְיוֹן֮ אֱלֹהִ֢ים ח֫וּשָׁה־לִּ֥י עֶזְרִ֣י וּמְפַלְטִ֣י אַ֑תָּה יְ֝הֹוָ֗ה אַל־תְּאַחַֽר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -17670,7 +17670,7 @@ In Your righteousness rescue me and release me. Incline Your ear to me and save 
 [https://torahapp.org/share/book/Psalms/r/71:3](https://torahapp.org/share/book/Psalms/r/71:3)
 
 
-הֱיֵ֤ה לִ֨י**׀** לְצ֥וּר מָע֡וֹן לָב֗וֹא תָּמִ֗יד צִוִּ֥יתָ לְהוֹשִׁיעֵ֑נִי כִּֽי־סַלְעִ֖י וּמְצוּדָתִ֣י אָֽתָּה׃
+הֱיֵ֤ה לִ֨י **׀** לְצ֥וּר מָע֡וֹן לָב֗וֹא תָּמִ֗יד צִוִּ֥יתָ לְהוֹשִׁיעֵ֑נִי כִּֽי־סַלְעִ֖י וּמְצוּדָתִ֣י אָֽתָּה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -17718,7 +17718,7 @@ For You are my hope, O L rd, G d; my shelter from my youth.
 [https://torahapp.org/share/book/Psalms/r/71:6](https://torahapp.org/share/book/Psalms/r/71:6)
 
 
-עָלֶ֤יךָ**׀** נִסְמַ֬כְתִּי מִבֶּ֗טֶן מִמְּעֵ֣י אִ֭מִּי אַתָּ֣ה גוֹזִ֑י בְּךָ֖ תְהִלָּתִ֣י תָמִֽיד׃
+עָלֶ֤יךָ **׀** נִסְמַ֬כְתִּי מִבֶּ֗טֶן מִמְּעֵ֣י אִ֭מִּי אַתָּ֣ה גוֹזִ֑י בְּךָ֖ תְהִלָּתִ֣י תָמִֽיד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -17862,7 +17862,7 @@ And I shall always hope [in You], and [(when You help me)] I shall add to all of
 [https://torahapp.org/share/book/Psalms/r/71:15](https://torahapp.org/share/book/Psalms/r/71:15)
 
 
-פִּ֤י**׀** יְסַפֵּ֬ר צִדְקָתֶ֗ךָ כׇּל־הַיּ֥וֹם תְּשׁוּעָתֶ֑ךָ כִּ֤י לֹ֖א יָדַ֣עְתִּי סְפֹרֽוֹת׃
+פִּ֤י **׀** יְסַפֵּ֬ר צִדְקָתֶ֗ךָ כׇּל־הַיּ֥וֹם תְּשׁוּעָתֶ֑ךָ כִּ֤י לֹ֖א יָדַ֣עְתִּי סְפֹרֽוֹת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -17910,7 +17910,7 @@ O G d, You have taught me [(by what has passed over me)] from my youth, and unti
 [https://torahapp.org/share/book/Psalms/r/71:18](https://torahapp.org/share/book/Psalms/r/71:18)
 
 
-וְגַ֤ם עַד־זִקְנָ֨ה**׀** וְשֵׂיבָה֮ אֱלֹהִ֢ים אַֽל־תַּ֫עַזְבֵ֥נִי עַד־אַגִּ֣יד זְרוֹעֲךָ֣ לְד֑וֹר לְכׇל־יָ֝ב֗וֹא גְּבוּרָתֶֽךָ׃
+וְגַ֤ם עַד־זִקְנָ֨ה **׀** וְשֵׂיבָה֮ אֱלֹהִ֢ים אַֽל־תַּ֫עַזְבֵ֥נִי עַד־אַגִּ֣יד זְרוֹעֲךָ֣ לְד֑וֹר לְכׇל־יָ֝ב֗וֹא גְּבוּרָתֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -17942,7 +17942,7 @@ of Your righteousness, O G d, which reaches to the heights, of the great things 
 [https://torahapp.org/share/book/Psalms/r/71:20](https://torahapp.org/share/book/Psalms/r/71:20)
 
 
-אֲשֶׁ֤ר (הראיתנו) [הִרְאִיתַ֨נִי**׀**] צָר֥וֹת רַבּ֗וֹת וְרָ֫ע֥וֹת תָּשׁ֥וּב (תחינו) [תְּחַיֵּ֑נִי] וּֽמִתְּהֹמ֥וֹת הָ֝אָ֗רֶץ תָּשׁ֥וּב תַּעֲלֵֽנִי׃
+אֲשֶׁ֤ר (הראיתנו) [הִרְאִיתַ֨נִי **׀**] צָר֥וֹת רַבּ֗וֹת וְרָ֫ע֥וֹת תָּשׁ֥וּב (תחינו) [תְּחַיֵּ֑נִי] וּֽמִתְּהֹמ֥וֹת הָ֝אָ֗רֶץ תָּשׁ֥וּב תַּעֲלֵֽנִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -17958,7 +17958,7 @@ O God, who is like Thee! Thou who hast shown me many and grievous troubles, rest
 [https://torahapp.org/share/book/Psalms/r/71:21](https://torahapp.org/share/book/Psalms/r/71:21)
 
 
-תֶּ֤רֶב**׀** גְּֽדֻלָּתִ֗י וְתִסֹּ֥ב תְּֽנַחֲמֵֽנִי׃
+תֶּ֤רֶב **׀** גְּֽדֻלָּתִ֗י וְתִסֹּ֥ב תְּֽנַחֲמֵֽנִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -17974,7 +17974,7 @@ Increase my greatness and surround me with consolation.
 [https://torahapp.org/share/book/Psalms/r/71:22](https://torahapp.org/share/book/Psalms/r/71:22)
 
 
-גַּם־אֲנִ֤י**׀** אוֹדְךָ֣ בִכְלִי־נֶבֶל֮ אֲמִתְּךָ֢ אֱלֹ֫הָ֥י אֲזַמְּרָ֣ה לְךָ֣ בְכִנּ֑וֹר קְ֝ד֗וֹשׁ יִשְׂרָאֵֽל׃
+גַּם־אֲנִ֤י **׀** אוֹדְךָ֣ בִכְלִי־נֶבֶל֮ אֲמִתְּךָ֢ אֱלֹ֫הָ֥י אֲזַמְּרָ֣ה לְךָ֣ בְכִנּ֑וֹר קְ֝ד֗וֹשׁ יִשְׂרָאֵֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -18006,7 +18006,7 @@ My lips will sing [praise] when I play to You [with the lyre], and the soul whic
 [https://torahapp.org/share/book/Psalms/r/71:24](https://torahapp.org/share/book/Psalms/r/71:24)
 
 
-גַּם־לְשׁוֹנִ֗י כׇּל־הַ֭יּוֹם תֶּהְגֶּ֣ה צִדְקָתֶ֑ךָ כִּי־בֹ֥שׁוּ כִי־חָ֝פְר֗וּ מְבַקְשֵׁ֥י רָעָתִֽי׃{פ}
+גַּם־לְשׁוֹנִ֗י כׇּל־הַ֭יּוֹם תֶּהְגֶּ֣ה צִדְקָתֶ֑ךָ כִּי־בֹ֥שׁוּ כִי־חָ֝פְר֗וּ מְבַקְשֵׁ֥י רָעָתִֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -18025,7 +18025,7 @@ My tongue, too, all the day, shall speak Your righteousness, for the seekers of 
 [https://torahapp.org/share/book/Psalms/r/72:1](https://torahapp.org/share/book/Psalms/r/72:1)
 
 
-לִשְׁלֹמֹ֨ה**׀** אֱֽלֹהִ֗ים מִ֭שְׁפָּטֶיךָ לְמֶ֣לֶךְ תֵּ֑ן וְצִדְקָתְךָ֥ לְבֶן־מֶֽלֶךְ׃
+לִשְׁלֹמֹ֨ה **׀** אֱֽלֹהִ֗ים מִ֭שְׁפָּטֶיךָ לְמֶ֣לֶךְ תֵּ֑ן וְצִדְקָתְךָ֥ לְבֶן־מֶֽלֶךְ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -18073,7 +18073,7 @@ Let the mountains [(in his days)] bear peace to the people [i.e., let them be fr
 [https://torahapp.org/share/book/Psalms/r/72:4](https://torahapp.org/share/book/Psalms/r/72:4)
 
 
-יִשְׁפֹּ֤ט**׀** עֲֽנִיֵּי־עָ֗ם י֭וֹשִׁיעַ לִבְנֵ֣י אֶבְי֑וֹן וִ֖ידַכֵּ֣א עוֹשֵֽׁק׃
+יִשְׁפֹּ֤ט **׀** עֲֽנִיֵּי־עָ֗ם י֭וֹשִׁיעַ לִבְנֵ֣י אֶבְי֑וֹן וִ֖ידַכֵּ֣א עוֹשֵֽׁק׃
 
 
 **The Koren Jerusalem Bible:**
@@ -18265,7 +18265,7 @@ And may he [Solomon] live [long], and may He give him of the gold of Sheva, and 
 [https://torahapp.org/share/book/Psalms/r/72:16](https://torahapp.org/share/book/Psalms/r/72:16)
 
 
-יְהִ֤י פִסַּת־בַּ֨ר**׀** בָּאָרֶץ֮ בְּרֹ֢אשׁ הָ֫רִ֥ים יִרְעַ֣שׁ כַּלְּבָנ֣וֹן פִּרְי֑וֹ וְיָצִ֥יצוּ מֵ֝עִ֗יר כְּעֵ֣שֶׂב הָאָֽרֶץ׃
+יְהִ֤י פִסַּת־בַּ֨ר **׀** בָּאָרֶץ֮ בְּרֹ֢אשׁ הָ֫רִ֥ים יִרְעַ֣שׁ כַּלְּבָנ֣וֹן פִּרְי֑וֹ וְיָצִ֥יצוּ מֵ֝עִ֗יר כְּעֵ֣שֶׂב הָאָֽרֶץ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -18281,7 +18281,7 @@ May there be an abundance of grain in the land, on the tops of the mountains. Le
 [https://torahapp.org/share/book/Psalms/r/72:17](https://torahapp.org/share/book/Psalms/r/72:17)
 
 
-יְהִ֤י שְׁמ֨וֹ**׀** לְֽעוֹלָ֗ם לִפְנֵי־שֶׁמֶשׁ֮ (ינין) [יִנּ֢וֹן] שְׁ֫מ֥וֹ וְיִתְבָּ֥רְכוּ ב֑וֹ כׇּל־גּוֹיִ֥ם יְאַשְּׁרֽוּהוּ׃
+יְהִ֤י שְׁמ֨וֹ **׀** לְֽעוֹלָ֗ם לִפְנֵי־שֶׁמֶשׁ֮ (ינין) [יִנּ֢וֹן] שְׁ֫מ֥וֹ וְיִתְבָּ֥רְכוּ ב֑וֹ כׇּל־גּוֹיִ֥ם יְאַשְּׁרֽוּהוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -18297,7 +18297,7 @@ May his [Solomon's] name be [remembered] forever [(for his wealth and wisdom)]. 
 [https://torahapp.org/share/book/Psalms/r/72:18](https://torahapp.org/share/book/Psalms/r/72:18)
 
 
-בָּר֤וּךְ**׀** יְהֹוָ֣ה אֱ֭לֹהִים אֱלֹהֵ֣י יִשְׂרָאֵ֑ל עֹשֵׂ֖ה נִפְלָא֣וֹת לְבַדּֽוֹ׃
+בָּר֤וּךְ **׀** יְהֹוָ֣ה אֱ֭לֹהִים אֱלֹהֵ֣י יִשְׂרָאֵ֑ל עֹשֵׂ֖ה נִפְלָא֣וֹת לְבַדּֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -18313,7 +18313,7 @@ Blessed be the L rd G d, the G d of Israel, who performs wonders alone [viz. II 
 [https://torahapp.org/share/book/Psalms/r/72:19](https://torahapp.org/share/book/Psalms/r/72:19)
 
 
-וּבָר֤וּךְ**׀** שֵׁ֥ם כְּבוֹד֗וֹ לְע֫וֹלָ֥ם וְיִמָּלֵ֣א כְ֭בוֹדוֹ אֶת־כֹּ֥ל הָאָ֗רֶץ אָ֘מֵ֥ן׀וְאָמֵֽן׃
+וּבָר֤וּךְ **׀** שֵׁ֥ם כְּבוֹד֗וֹ לְע֫וֹלָ֥ם וְיִמָּלֵ֣א כְ֭בוֹדוֹ אֶת־כֹּ֥ל הָאָ֗רֶץ אָ֘מֵ֥ן ׀ וְאָמֵֽן׃
 
 
 **The Koren Jerusalem Bible:**
@@ -18456,7 +18456,7 @@ Their eyes protrude from [an excess of] fat. The hopes of their hearts are excee
 [https://torahapp.org/share/book/Psalms/r/73:8](https://torahapp.org/share/book/Psalms/r/73:8)
 
 
-יָמִ֤יקוּ**׀** וִידַבְּר֣וּ בְרָ֣ע עֹ֑שֶׁק מִמָּר֥וֹם יְדַבֵּֽרוּ׃
+יָמִ֤יקוּ **׀** וִידַבְּר֣וּ בְרָ֣ע עֹ֑שֶׁק מִמָּר֥וֹם יְדַבֵּֽרוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -18488,7 +18488,7 @@ They set their mouths against Heaven and their tongues range the earth.
 [https://torahapp.org/share/book/Psalms/r/73:10](https://torahapp.org/share/book/Psalms/r/73:10)
 
 
-לָכֵ֤ן**׀** (ישיב) [יָשׁ֣וּב] עַמּ֣וֹ הֲלֹ֑ם וּמֵ֥י מָ֝לֵ֗א יִמָּ֥צוּ לָֽמוֹ׃
+לָכֵ֤ן **׀** (ישיב) [יָשׁ֣וּב] עַמּ֣וֹ הֲלֹ֑ם וּמֵ֥י מָ֝לֵ֗א יִמָּ֥צוּ לָֽמוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -18648,7 +18648,7 @@ How are they brought into desolation in a moment! they are utterly consumed with
 [https://torahapp.org/share/book/Psalms/r/73:20](https://torahapp.org/share/book/Psalms/r/73:20)
 
 
-כַּחֲל֥וֹם מֵהָקִ֑יץ אֲ֝דֹנָ֗י בָּעִ֤יר**׀** צַלְמָ֬ם תִּבְזֶֽה׃
+כַּחֲל֥וֹם מֵהָקִ֑יץ אֲ֝דֹנָ֗י בָּעִ֤יר **׀** צַלְמָ֬ם תִּבְזֶֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -18776,7 +18776,7 @@ For those who go far from You will go lost, as You have [always] cut off those w
 [https://torahapp.org/share/book/Psalms/r/73:28](https://torahapp.org/share/book/Psalms/r/73:28)
 
 
-וַאֲנִ֤י**׀** קִ֥רְבַ֥ת אֱלֹהִ֗ים לִ֫י־ט֥וֹב שַׁתִּ֤י**׀** בַּאדֹנָ֣י יֱהֹוִ֣ה מַחְסִ֑י לְ֝סַפֵּ֗ר כׇּל־מַלְאֲכוֹתֶֽיךָ׃{פ}
+וַאֲנִ֤י **׀** קִ֥רְבַ֥ת אֱלֹהִ֗ים לִ֫י־ט֥וֹב שַׁתִּ֤י **׀** בַּאדֹנָ֣י יֱהֹוִ֣ה מַחְסִ֑י לְ֝סַפֵּ֗ר כׇּל־מַלְאֲכוֹתֶֽיךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -18811,7 +18811,7 @@ A maskil of Asaf. Why, O G d, should You leave us forever, should Your wrath fum
 [https://torahapp.org/share/book/Psalms/r/74:2](https://torahapp.org/share/book/Psalms/r/74:2)
 
 
-זְכֹ֤ר עֲדָתְךָ֨**׀** קָ֘נִ֤יתָ קֶּ֗דֶם גָּ֭אַלְתָּ שֵׁ֣בֶט נַחֲלָתֶ֑ךָ הַר־צִ֝יּ֗וֹן זֶ֤ה**׀** שָׁכַ֬נְתָּ בּֽוֹ׃
+זְכֹ֤ר עֲדָתְךָ֨ **׀** קָ֘נִ֤יתָ קֶּ֗דֶם גָּ֭אַלְתָּ שֵׁ֣בֶט נַחֲלָתֶ֑ךָ הַר־צִ֝יּ֗וֹן זֶ֤ה **׀** שָׁכַ֬נְתָּ בּֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -19067,7 +19067,7 @@ You set up [for them] all the borders of the land of Israel with all manner of g
 [https://torahapp.org/share/book/Psalms/r/74:18](https://torahapp.org/share/book/Psalms/r/74:18)
 
 
-זְכׇר־זֹ֗את א֭וֹיֵב חֵרֵ֣ף׀יְהֹוָ֑ה וְעַ֥ם נָ֝בָ֗ל נִאֲצ֥וּ שְׁמֶֽךָ׃
+זְכׇר־זֹ֗את א֭וֹיֵב חֵרֵ֣ף ׀ יְהֹוָ֑ה וְעַ֥ם נָ֝בָ֗ל נִאֲצ֥וּ שְׁמֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -19147,7 +19147,7 @@ Arise, O G d, fight Your battle. Remember the profligate's reviling You all the 
 [https://torahapp.org/share/book/Psalms/r/74:23](https://torahapp.org/share/book/Psalms/r/74:23)
 
 
-אַל־תִּ֭שְׁכַּח ק֣וֹל צֹרְרֶ֑יךָ שְׁא֥וֹן קָ֝מֶ֗יךָ עֹלֶ֥ה תָמִֽיד׃{פ}
+אַל־תִּ֭שְׁכַּח ק֣וֹל צֹרְרֶ֑יךָ שְׁא֥וֹן קָ֝מֶ֗יךָ עֹלֶ֥ה תָמִֽיד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -19182,7 +19182,7 @@ For the conductor — Do not destroy [Israel in the exile] — a psalm of Asaf, 
 [https://torahapp.org/share/book/Psalms/r/75:2](https://torahapp.org/share/book/Psalms/r/75:2)
 
 
-ה֘וֹדִ֤ינוּ לְּךָ֨**׀** אֱֽלֹהִ֗ים ה֭וֹדִינוּ וְקָר֣וֹב שְׁמֶ֑ךָ סִ֝פְּר֗וּ נִפְלְאוֹתֶֽיךָ׃
+ה֘וֹדִ֤ינוּ לְּךָ֨ **׀** אֱֽלֹהִ֗ים ה֭וֹדִינוּ וְקָר֣וֹב שְׁמֶ֑ךָ סִ֝פְּר֗וּ נִפְלְאוֹתֶֽיךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -19294,7 +19294,7 @@ But G d judges [(you for every evil you have done)]. This one [(the proud)] He l
 [https://torahapp.org/share/book/Psalms/r/75:9](https://torahapp.org/share/book/Psalms/r/75:9)
 
 
-כִּ֤י כ֪וֹס בְּֽיַד־יְהֹוָ֡ה וְיַ֤יִן חָמַ֨ר**׀** מָ֥לֵא מֶסֶךְ֮ וַיַּגֵּ֢ר מִ֫זֶּ֥ה אַךְ־שְׁ֭מָרֶיהָ יִמְצ֣וּ יִשְׁתּ֑וּ כֹּ֝֗ל רִשְׁעֵי־אָֽרֶץ׃
+כִּ֤י כ֪וֹס בְּֽיַד־יְהֹוָ֡ה וְיַ֤יִן חָמַ֨ר **׀** מָ֥לֵא מֶסֶךְ֮ וַיַּגֵּ֢ר מִ֫זֶּ֥ה אַךְ־שְׁ֭מָרֶיהָ יִמְצ֣וּ יִשְׁתּ֑וּ כֹּ֝֗ל רִשְׁעֵי־אָֽרֶץ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -19326,7 +19326,7 @@ And I shall [then] speak forever [(of His vengeance and His might)]. I shall sin
 [https://torahapp.org/share/book/Psalms/r/75:11](https://torahapp.org/share/book/Psalms/r/75:11)
 
 
-וְכׇל־קַרְנֵ֣י רְשָׁעִ֣ים אֲגַדֵּ֑עַ תְּ֝רוֹמַ֗מְנָה קַֽרְנ֥וֹת צַדִּֽיק׃{פ}
+וְכׇל־קַרְנֵ֣י רְשָׁעִ֣ים אֲגַדֵּ֑עַ תְּ֝רוֹמַ֗מְנָה קַֽרְנ֥וֹת צַדִּֽיק׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -19425,7 +19425,7 @@ Blighting [(of the foe)] are You; mightier than the mountains [i.e., the giants]
 [https://torahapp.org/share/book/Psalms/r/76:6](https://torahapp.org/share/book/Psalms/r/76:6)
 
 
-אֶשְׁתּֽוֹלְל֨וּ**׀** אַבִּ֣ירֵי לֵ֭ב נָמ֣וּ שְׁנָתָ֑ם וְלֹֽא־מָצְא֖וּ כׇל־אַנְשֵׁי־חַ֣יִל יְדֵיהֶֽם׃
+אֶשְׁתּֽוֹלְל֨וּ **׀** אַבִּ֣ירֵי לֵ֭ב נָמ֣וּ שְׁנָתָ֑ם וְלֹֽא־מָצְא֖וּ כׇל־אַנְשֵׁי־חַ֣יִל יְדֵיהֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -19457,7 +19457,7 @@ At Your rebuke, O G d of Jacob, chariot and horse were [stunned into] sleep.
 [https://torahapp.org/share/book/Psalms/r/76:8](https://torahapp.org/share/book/Psalms/r/76:8)
 
 
-אַתָּ֤ה**׀** נ֥וֹרָא אַ֗תָּה וּמִֽי־יַעֲמֹ֥ד לְפָנֶ֗יךָ מֵאָ֥ז אַפֶּֽךָ׃
+אַתָּ֤ה **׀** נ֥וֹרָא אַ֗תָּה וּמִֽי־יַעֲמֹ֥ד לְפָנֶ֗יךָ מֵאָ֥ז אַפֶּֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -19537,7 +19537,7 @@ Vow and pay [your vows] to the L rd Your G d, all around it [Jerusalem (upon hea
 [https://torahapp.org/share/book/Psalms/r/76:13](https://torahapp.org/share/book/Psalms/r/76:13)
 
 
-יִ֭בְצֹר ר֣וּחַ נְגִידִ֑ים נ֝וֹרָ֗א לְמַלְכֵי־אָֽרֶץ׃{פ}
+יִ֭בְצֹר ר֣וּחַ נְגִידִ֑ים נ֝וֹרָ֗א לְמַלְכֵי־אָֽרֶץ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -19588,7 +19588,7 @@ To God I will cry aloud: aloud to God. O, hear me!
 [https://torahapp.org/share/book/Psalms/r/77:3](https://torahapp.org/share/book/Psalms/r/77:3)
 
 
-בְּי֥וֹם צָרָתִי֮ אֲדֹנָ֢י דָּ֫רָ֥שְׁתִּי יָדִ֤י**׀** לַ֣יְלָה נִ֭גְּרָה וְלֹ֣א תָפ֑וּג מֵאֲנָ֖ה הִנָּחֵ֣ם נַפְשִֽׁי׃
+בְּי֥וֹם צָרָתִי֮ אֲדֹנָ֢י דָּ֫רָ֥שְׁתִּי יָדִ֤י **׀** לַ֣יְלָה נִ֭גְּרָה וְלֹ֣א תָפ֑וּג מֵאֲנָ֖ה הִנָּחֵ֣ם נַפְשִֽׁי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -19604,7 +19604,7 @@ On the day of my travail, I sought the L rd. My hand [i.e., my wound] oozes [put
 [https://torahapp.org/share/book/Psalms/r/77:4](https://torahapp.org/share/book/Psalms/r/77:4)
 
 
-אֶזְכְּרָ֣ה אֱלֹהִ֣ים וְאֶהֱמָ֑יָה אָשִׂ֓יחָה**׀** וְתִתְעַטֵּ֖ף רוּחִ֣י סֶֽלָה׃
+אֶזְכְּרָ֣ה אֱלֹהִ֣ים וְאֶהֱמָ֑יָה אָשִׂ֓יחָה **׀** וְתִתְעַטֵּ֖ף רוּחִ֣י סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -19668,7 +19668,7 @@ I remember my [Temple] songs at night [i.e., in this night of exile]. I commune 
 [https://torahapp.org/share/book/Psalms/r/77:8](https://torahapp.org/share/book/Psalms/r/77:8)
 
 
-הַֽ֭לְעוֹלָמִים יִזְנַ֥ח׀אֲדֹנָ֑י וְלֹא־יֹסִ֖יף לִרְצ֣וֹת עֽוֹד׃
+הַֽ֭לְעוֹלָמִים יִזְנַ֥ח ׀ אֲדֹנָ֑י וְלֹא־יֹסִ֖יף לִרְצ֣וֹת עֽוֹד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -19812,7 +19812,7 @@ You have redeemed Your people with Your [mighty] arm, the children of Jacob and 
 [https://torahapp.org/share/book/Psalms/r/77:17](https://torahapp.org/share/book/Psalms/r/77:17)
 
 
-רָ֘א֤וּךָ מַּ֨יִם**׀** אֱֽלֹהִ֗ים רָא֣וּךָ מַּ֣יִם יָחִ֑ילוּ אַ֝֗ף יִרְגְּז֥וּ תְהֹמֽוֹת׃
+רָ֘א֤וּךָ מַּ֨יִם **׀** אֱֽלֹהִ֗ים רָא֣וּךָ מַּ֣יִם יָחִ֑ילוּ אַ֝֗ף יִרְגְּז֥וּ תְהֹמֽוֹת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -19828,7 +19828,7 @@ The waters [(of the Red Sea)] saw You, O G d. The waters saw You [and] they trem
 [https://torahapp.org/share/book/Psalms/r/77:18](https://torahapp.org/share/book/Psalms/r/77:18)
 
 
-זֹ֤רְמוּ מַ֨יִם**׀** עָב֗וֹת ק֭וֹל נָתְנ֣וּ שְׁחָקִ֑ים אַף־חֲ֝צָצֶ֗יךָ יִתְהַלָּֽכוּ׃
+זֹ֤רְמוּ מַ֨יִם **׀** עָב֗וֹת ק֭וֹל נָתְנ֣וּ שְׁחָקִ֑ים אַף־חֲ֝צָצֶ֗יךָ יִתְהַלָּֽכוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -19844,7 +19844,7 @@ They [the heavens] poured forth thick waters. The heavens reverberated in sound 
 [https://torahapp.org/share/book/Psalms/r/77:19](https://torahapp.org/share/book/Psalms/r/77:19)
 
 
-ק֤וֹל רַעַמְךָ֨**׀** בַּגַּלְגַּ֗ל הֵאִ֣ירוּ בְרָקִ֣ים תֵּבֵ֑ל רָגְזָ֖ה וַתִּרְעַ֣שׁ הָאָֽרֶץ׃
+ק֤וֹל רַעַמְךָ֨ **׀** בַּגַּלְגַּ֗ל הֵאִ֣ירוּ בְרָקִ֣ים תֵּבֵ֑ל רָגְזָ֖ה וַתִּרְעַ֣שׁ הָאָֽרֶץ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -19876,7 +19876,7 @@ Thy way was in the sea, and Thy path in the great waters, and Thy footsteps were
 [https://torahapp.org/share/book/Psalms/r/77:21](https://torahapp.org/share/book/Psalms/r/77:21)
 
 
-נָחִ֣יתָ כַצֹּ֣אן עַמֶּ֑ךָ בְּֽיַד־מֹשֶׁ֥ה וְאַהֲרֹֽן׃{פ}
+נָחִ֣יתָ כַצֹּ֣אן עַמֶּ֑ךָ בְּֽיַד־מֹשֶׁ֥ה וְאַהֲרֹֽן׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -19943,7 +19943,7 @@ which we heard and we knew, and which our fathers related to us.
 [https://torahapp.org/share/book/Psalms/r/78:4](https://torahapp.org/share/book/Psalms/r/78:4)
 
 
-לֹ֤א נְכַחֵ֨ד**׀** מִבְּנֵיהֶ֗ם לְד֥וֹר אַחֲר֗וֹן מְֽ֭סַפְּרִים תְּהִלּ֣וֹת יְהֹוָ֑ה וֶעֱזוּז֥וֹ וְ֝נִפְלְאֹתָ֗יו אֲשֶׁ֣ר עָשָֽׂה׃
+לֹ֤א נְכַחֵ֨ד **׀** מִבְּנֵיהֶ֗ם לְד֥וֹר אַחֲר֗וֹן מְֽ֭סַפְּרִים תְּהִלּ֣וֹת יְהֹוָ֑ה וֶעֱזוּז֥וֹ וְ֝נִפְלְאֹתָ֗יו אֲשֶׁ֣ר עָשָֽׂה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -19959,7 +19959,7 @@ We shall not hide it [(what they related to us)] from their sons, to the last ge
 [https://torahapp.org/share/book/Psalms/r/78:5](https://torahapp.org/share/book/Psalms/r/78:5)
 
 
-וַיָּ֤קֶם עֵד֨וּת**׀** בְּֽיַעֲקֹ֗ב וְתוֹרָה֮ שָׂ֤ם בְּיִשְׂרָ֫אֵ֥ל אֲשֶׁ֣ר צִ֭וָּה אֶת־אֲבוֹתֵ֑ינוּ לְ֝הוֹדִיעָ֗ם לִבְנֵיהֶֽם׃
+וַיָּ֤קֶם עֵד֨וּת **׀** בְּֽיַעֲקֹ֗ב וְתוֹרָה֮ שָׂ֤ם בְּיִשְׂרָ֫אֵ֥ל אֲשֶׁ֣ר צִ֭וָּה אֶת־אֲבוֹתֵ֑ינוּ לְ֝הוֹדִיעָ֗ם לִבְנֵיהֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -19975,7 +19975,7 @@ He set up testimony in Jacob and placed Torah in Israel, which He commanded our 
 [https://torahapp.org/share/book/Psalms/r/78:6](https://torahapp.org/share/book/Psalms/r/78:6)
 
 
-לְמַ֤עַן יֵדְע֨וּ**׀** דּ֣וֹר אַ֭חֲרוֹן בָּנִ֣ים יִוָּלֵ֑דוּ יָ֝קֻ֗מוּ וִיסַפְּר֥וּ לִבְנֵיהֶֽם׃
+לְמַ֤עַן יֵדְע֨וּ **׀** דּ֣וֹר אַ֭חֲרוֹן בָּנִ֣ים יִוָּלֵ֑דוּ יָ֝קֻ֗מוּ וִיסַפְּר֥וּ לִבְנֵיהֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -20007,7 +20007,7 @@ So that they place their hope in G d, and not forget the deeds of the Almighty, 
 [https://torahapp.org/share/book/Psalms/r/78:8](https://torahapp.org/share/book/Psalms/r/78:8)
 
 
-וְלֹ֤א יִהְי֨וּ**׀** כַּאֲבוֹתָ֗ם דּוֹר֮ סוֹרֵ֢ר וּמֹ֫רֶ֥ה דּ֭וֹר לֹא־הֵכִ֣ין לִבּ֑וֹ וְלֹֽא־נֶאֶמְנָ֖ה אֶת־אֵ֣ל רוּחֽוֹ׃
+וְלֹ֤א יִהְי֨וּ **׀** כַּאֲבוֹתָ֗ם דּוֹר֮ סוֹרֵ֢ר וּמֹ֫רֶ֥ה דּ֭וֹר לֹא־הֵכִ֣ין לִבּ֑וֹ וְלֹֽא־נֶאֶמְנָ֖ה אֶת־אֵ֣ל רוּחֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -20199,7 +20199,7 @@ And they spoke against G d, saying: Can the Almighty set a table in the desert?
 [https://torahapp.org/share/book/Psalms/r/78:20](https://torahapp.org/share/book/Psalms/r/78:20)
 
 
-הֵ֤ן הִכָּה־צ֨וּר**׀** וַיָּז֣וּבוּ מַיִם֮ וּנְחָלִ֢ים יִ֫שְׁטֹ֥פוּ הֲגַם־לֶ֭חֶם י֣וּכַל תֵּ֑ת אִם־יָכִ֖ין שְׁאֵ֣ר לְעַמּֽוֹ׃
+הֵ֤ן הִכָּה־צ֨וּר **׀** וַיָּז֣וּבוּ מַיִם֮ וּנְחָלִ֢ים יִ֫שְׁטֹ֥פוּ הֲגַם־לֶ֭חֶם י֣וּכַל תֵּ֑ת אִם־יָכִ֖ין שְׁאֵ֣ר לְעַמּֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -20215,7 +20215,7 @@ True, He smote a rock and water flowed, and streams flooded forth. But will He b
 [https://torahapp.org/share/book/Psalms/r/78:21](https://torahapp.org/share/book/Psalms/r/78:21)
 
 
-לָכֵ֤ן**׀** שָׁמַ֥ע יְהֹוָ֗ה וַֽיִּתְעַ֫בָּ֥ר וְ֭אֵשׁ נִשְּׂקָ֣ה בְיַעֲקֹ֑ב וְגַם־אַ֝֗ף עָלָ֥ה בְיִשְׂרָאֵֽל׃
+לָכֵ֤ן **׀** שָׁמַ֥ע יְהֹוָ֗ה וַֽיִּתְעַ֫בָּ֥ר וְ֭אֵשׁ נִשְּׂקָ֣ה בְיַעֲקֹ֑ב וְגַם־אַ֝֗ף עָלָ֥ה בְיִשְׂרָאֵֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -20375,7 +20375,7 @@ They were not estranged from their lust [(all of it being satisfied)]. Their foo
 [https://torahapp.org/share/book/Psalms/r/78:31](https://torahapp.org/share/book/Psalms/r/78:31)
 
 
-וְאַ֤ף אֱלֹהִ֨ים**׀** עָ֘לָ֤ה בָהֶ֗ם וַֽ֭יַּהֲרֹג בְּמִשְׁמַנֵּיהֶ֑ם וּבַחוּרֵ֖י יִשְׂרָאֵ֣ל הִכְרִֽיעַ׃
+וְאַ֤ף אֱלֹהִ֨ים **׀** עָ֘לָ֤ה בָהֶ֗ם וַֽ֭יַּהֲרֹג בְּמִשְׁמַנֵּיהֶ֑ם וּבַחוּרֵ֖י יִשְׂרָאֵ֣ל הִכְרִֽיעַ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -20487,7 +20487,7 @@ Their hearts were not [(as their mouths)] attuned to Him, and they did not trust
 [https://torahapp.org/share/book/Psalms/r/78:38](https://torahapp.org/share/book/Psalms/r/78:38)
 
 
-וְה֤וּא רַח֨וּם**׀** יְכַפֵּ֥ר עָוֺן֮ וְֽלֹא־יַֽ֫שְׁחִ֥ית וְ֭הִרְבָּה לְהָשִׁ֣יב אַפּ֑וֹ וְלֹא־יָ֝עִ֗יר כׇּל־חֲמָתֽוֹ׃
+וְה֤וּא רַח֨וּם **׀** יְכַפֵּ֥ר עָוֺן֮ וְֽלֹא־יַֽ֫שְׁחִ֥ית וְ֭הִרְבָּה לְהָשִׁ֣יב אַפּ֑וֹ וְלֹא־יָ֝עִ֗יר כׇּל־חֲמָתֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -20663,7 +20663,7 @@ He delivered their beasts to the hail and their livestock to the brands.
 [https://torahapp.org/share/book/Psalms/r/78:49](https://torahapp.org/share/book/Psalms/r/78:49)
 
 
-יְשַׁלַּח־בָּ֨ם**׀** חֲר֬וֹן אַפּ֗וֹ עֶבְרָ֣ה וָזַ֣עַם וְצָרָ֑ה מִ֝שְׁלַ֗חַת מַלְאֲכֵ֥י רָעִֽים׃
+יְשַׁלַּח־בָּ֨ם **׀** חֲר֬וֹן אַפּ֗וֹ עֶבְרָ֣ה וָזַ֣עַם וְצָרָ֑ה מִ֝שְׁלַ֗חַת מַלְאֲכֵ֥י רָעִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -20759,7 +20759,7 @@ And He brought them to the bound of His holy [habitation], to this mount [(Zion)
 [https://torahapp.org/share/book/Psalms/r/78:55](https://torahapp.org/share/book/Psalms/r/78:55)
 
 
-וַיְגָ֤רֶשׁ מִפְּנֵיהֶ֨ם**׀** גּוֹיִ֗ם וַֽ֭יַּפִּילֵם בְּחֶ֣בֶל נַחֲלָ֑ה וַיַּשְׁכֵּ֥ן בְּ֝אׇהֳלֵיהֶ֗ם שִׁבְטֵ֥י יִשְׂרָאֵֽל׃
+וַיְגָ֤רֶשׁ מִפְּנֵיהֶ֨ם **׀** גּוֹיִ֗ם וַֽ֭יַּפִּילֵם בְּחֶ֣בֶל נַחֲלָ֑ה וַיַּשְׁכֵּ֥ן בְּ֝אׇהֳלֵיהֶ֗ם שִׁבְטֵ֥י יִשְׂרָאֵֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -20919,7 +20919,7 @@ His priests [Chofni and Pinchas] fell by the sword, and his [Pinchas’s] widow 
 [https://torahapp.org/share/book/Psalms/r/78:65](https://torahapp.org/share/book/Psalms/r/78:65)
 
 
-וַיִּקַ֖ץ כְּיָשֵׁ֥ן׀אֲדֹנָ֑י כְּ֝גִבּ֗וֹר מִתְרוֹנֵ֥ן מִיָּֽיִן׃
+וַיִּקַ֖ץ כְּיָשֵׁ֥ן ׀ אֲדֹנָ֑י כְּ֝גִבּ֗וֹר מִתְרוֹנֵ֥ן מִיָּֽיִן׃
 
 
 **The Koren Jerusalem Bible:**
@@ -21031,7 +21031,7 @@ From behind the suckling sheep He brought him to graze His people, Jacob; His in
 [https://torahapp.org/share/book/Psalms/r/78:72](https://torahapp.org/share/book/Psalms/r/78:72)
 
 
-וַ֭יִּרְעֵם כְּתֹ֣ם לְבָב֑וֹ וּבִתְבוּנ֖וֹת כַּפָּ֣יו יַנְחֵֽם׃{פ}
+וַ֭יִּרְעֵם כְּתֹ֣ם לְבָב֑וֹ וּבִתְבוּנ֖וֹת כַּפָּ֣יו יַנְחֵֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -21050,7 +21050,7 @@ And he grazed them in the innocence of his heart and led them with understanding
 [https://torahapp.org/share/book/Psalms/r/79:1](https://torahapp.org/share/book/Psalms/r/79:1)
 
 
-מִזְמ֗וֹר לְאָ֫סָ֥ף אֱֽלֹהִ֡ים בָּ֤אוּ גוֹיִ֨ם**׀** בְּֽנַחֲלָתֶ֗ךָ טִ֭מְּאוּ אֶת־הֵיכַ֣ל קׇדְשֶׁ֑ךָ שָׂ֖מוּ אֶת־יְרוּשָׁלַ֣͏ִם לְעִיִּֽים׃
+מִזְמ֗וֹר לְאָ֫סָ֥ף אֱֽלֹהִ֡ים בָּ֤אוּ גוֹיִ֨ם **׀** בְּֽנַחֲלָתֶ֗ךָ טִ֭מְּאוּ אֶת־הֵיכַ֣ל קׇדְשֶׁ֑ךָ שָׂ֖מוּ אֶת־יְרוּשָׁלַ֣͏ִם לְעִיִּֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -21082,7 +21082,7 @@ They have made the dead bodies of Your servants food for the birds of the sky; t
 [https://torahapp.org/share/book/Psalms/r/79:3](https://torahapp.org/share/book/Psalms/r/79:3)
 
 
-שָׁפְכ֬וּ דָמָ֨ם**׀** כַּמַּ֗יִם סְֽבִ֘יב֤וֹת יְֽרוּשָׁלָ֗͏ִם וְאֵ֣ין קוֹבֵֽר׃
+שָׁפְכ֬וּ דָמָ֨ם **׀** כַּמַּ֗יִם סְֽבִ֘יב֤וֹת יְֽרוּשָׁלָ֗͏ִם וְאֵ֣ין קוֹבֵֽר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -21178,7 +21178,7 @@ Remember not unto us our former sins. Let Your mercies quickly come before us, f
 [https://torahapp.org/share/book/Psalms/r/79:9](https://torahapp.org/share/book/Psalms/r/79:9)
 
 
-עׇזְרֵ֤נוּ**׀** אֱלֹ֘הֵ֤י יִשְׁעֵ֗נוּ עַֽל־דְּבַ֥ר כְּבֽוֹד־שְׁמֶ֑ךָ וְהַצִּילֵ֥נוּ וְכַפֵּ֥ר עַל־חַ֝טֹּאתֵ֗ינוּ לְמַ֣עַן שְׁמֶֽךָ׃
+עׇזְרֵ֤נוּ **׀** אֱלֹ֘הֵ֤י יִשְׁעֵ֗נוּ עַֽל־דְּבַ֥ר כְּבֽוֹד־שְׁמֶ֑ךָ וְהַצִּילֵ֥נוּ וְכַפֵּ֥ר עַל־חַ֝טֹּאתֵ֗ינוּ לְמַ֣עַן שְׁמֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -21194,7 +21194,7 @@ Help us, O G d of our salvation for the honor of Your name, and save us and aton
 [https://torahapp.org/share/book/Psalms/r/79:10](https://torahapp.org/share/book/Psalms/r/79:10)
 
 
-לָ֤מָּה**׀** יֹאמְר֣וּ הַגּוֹיִם֮ אַיֵּ֢ה אֱֽלֹהֵ֫יהֶ֥ם יִוָּדַ֣ע (בגיים) [בַּגּוֹיִ֣ם] לְעֵינֵ֑ינוּ נִ֝קְמַ֗ת דַּֽם־עֲבָדֶ֥יךָ הַשָּׁפֽוּךְ׃
+לָ֤מָּה **׀** יֹאמְר֣וּ הַגּוֹיִם֮ אַיֵּ֢ה אֱֽלֹהֵ֫יהֶ֥ם יִוָּדַ֣ע (בגיים) [בַּגּוֹיִ֣ם] לְעֵינֵ֑ינוּ נִ֝קְמַ֗ת דַּֽם־עֲבָדֶ֥יךָ הַשָּׁפֽוּךְ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -21242,7 +21242,7 @@ And return to our neighbors, seven-fold into their bosoms, the shame wherewith t
 [https://torahapp.org/share/book/Psalms/r/79:13](https://torahapp.org/share/book/Psalms/r/79:13)
 
 
-וַאֲנַ֤חְנוּ עַמְּךָ֨**׀** וְצֹ֥אן מַרְעִיתֶךָ֮ נ֤וֹדֶ֥ה לְּךָ֗ לְע֫וֹלָ֥ם לְד֥וֹר וָדֹ֑ר נְ֝סַפֵּ֗ר תְּהִלָּתֶֽךָ׃{פ}
+וַאֲנַ֤חְנוּ עַמְּךָ֨ **׀** וְצֹ֥אן מַרְעִיתֶךָ֮ נ֤וֹדֶ֥ה לְּךָ֗ לְע֫וֹלָ֥ם לְד֥וֹר וָדֹ֑ר נְ֝סַפֵּ֗ר תְּהִלָּתֶֽךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -21277,7 +21277,7 @@ For the conductor, to the roses [(Israel)], a psalm of testimony [and prayer] of
 [https://torahapp.org/share/book/Psalms/r/80:2](https://torahapp.org/share/book/Psalms/r/80:2)
 
 
-רֹ֘עֵ֤ה יִשְׂרָאֵ֨ל**׀** הַאֲזִ֗ינָה נֹהֵ֣ג כַּצֹּ֣אן יוֹסֵ֑ף יֹשֵׁ֖ב הַכְּרוּבִ֣ים הוֹפִֽיעָה׃
+רֹ֘עֵ֤ה יִשְׂרָאֵ֨ל **׀** הַאֲזִ֗ינָה נֹהֵ֣ג כַּצֹּ֣אן יוֹסֵ֑ף יֹשֵׁ֖ב הַכְּרוּבִ֣ים הוֹפִֽיעָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -21293,7 +21293,7 @@ O, Shepherd of Israel, hear, [He] who leads Joseph [(Israel)] as [a shepherd lea
 [https://torahapp.org/share/book/Psalms/r/80:3](https://torahapp.org/share/book/Psalms/r/80:3)
 
 
-לִפְנֵ֤י אֶפְרַ֨יִם**׀** וּבִנְיָ֘מִ֤ן וּמְנַשֶּׁ֗ה עוֹרְרָ֥ה אֶת־גְּבוּרָתֶ֑ךָ וּלְכָ֖ה לִישֻׁעָ֣תָה לָּֽנוּ׃
+לִפְנֵ֤י אֶפְרַ֨יִם **׀** וּבִנְיָ֘מִ֤ן וּמְנַשֶּׁ֗ה עוֹרְרָ֥ה אֶת־גְּבוּרָתֶ֑ךָ וּלְכָ֖ה לִישֻׁעָ֣תָה לָּֽנוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -21565,7 +21565,7 @@ And do not [cause us] to turn back from You. Give us life [(from the exile)], an
 [https://torahapp.org/share/book/Psalms/r/80:20](https://torahapp.org/share/book/Psalms/r/80:20)
 
 
-יְ֘הֹוָ֤ה אֱלֹהִ֣ים צְבָא֣וֹת הֲשִׁיבֵ֑נוּ הָאֵ֥ר פָּ֝נֶ֗יךָ וְנִוָּשֵֽׁעָה׃{פ}
+יְ֘הֹוָ֤ה אֱלֹהִ֣ים צְבָא֣וֹת הֲשִׁיבֵ֑נוּ הָאֵ֥ר פָּ֝נֶ֗יךָ וְנִוָּשֵֽׁעָה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -21584,7 +21584,7 @@ O L rd, G d of hosts, return us; illumine Your face and we will be saved. [Here:
 [https://torahapp.org/share/book/Psalms/r/81:1](https://torahapp.org/share/book/Psalms/r/81:1)
 
 
-לַמְנַצֵּ֬חַ׀עַֽל־הַגִּתִּ֬ית לְאָסָֽף׃
+לַמְנַצֵּ֬חַ ׀ עַֽל־הַגִּתִּ֬ית לְאָסָֽף׃
 
 
 **The Koren Jerusalem Bible:**
@@ -21664,7 +21664,7 @@ For it [the blowing of the shofar on Rosh Hashanah] is a statute unto Israel, [a
 [https://torahapp.org/share/book/Psalms/r/81:6](https://torahapp.org/share/book/Psalms/r/81:6)
 
 
-עֵד֤וּת**׀** בִּיה֘וֹסֵ֤ף שָׂמ֗וֹ בְּ֭צֵאתוֹ עַל־אֶ֣רֶץ מִצְרָ֑יִם שְׂפַ֖ת לֹא־יָדַ֣עְתִּי אֶשְׁמָֽע׃
+עֵד֤וּת **׀** בִּיה֘וֹסֵ֤ף שָׂמ֗וֹ בְּ֭צֵאתוֹ עַל־אֶ֣רֶץ מִצְרָ֑יִם שְׂפַ֖ת לֹא־יָדַ֣עְתִּי אֶשְׁמָֽע׃
 
 
 **The Koren Jerusalem Bible:**
@@ -21744,7 +21744,7 @@ Let there by no strange god unto you, and do not bow down to a foreign god.
 [https://torahapp.org/share/book/Psalms/r/81:11](https://torahapp.org/share/book/Psalms/r/81:11)
 
 
-אָֽנֹכִ֨י**׀** יְ֘הֹוָ֤ה אֱלֹהֶ֗יךָ הַֽ֭מַּעַלְךָ מֵאֶ֣רֶץ מִצְרָ֑יִם הַרְחֶב־פִּ֝֗יךָ וַאֲמַלְאֵֽהוּ׃
+אָֽנֹכִ֨י **׀** יְ֘הֹוָ֤ה אֱלֹהֶ֗יךָ הַֽ֭מַּעַלְךָ מֵאֶ֣רֶץ מִצְרָ֑יִם הַרְחֶב־פִּ֝֗יךָ וַאֲמַלְאֵֽהוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -21840,7 +21840,7 @@ Let the haters of the Lord cringe before him: and their punishment should last f
 [https://torahapp.org/share/book/Psalms/r/81:17](https://torahapp.org/share/book/Psalms/r/81:17)
 
 
-וַֽ֭יַּאֲכִילֵהוּ מֵחֵ֣לֶב חִטָּ֑ה וּ֝מִצּ֗וּר דְּבַ֣שׁ אַשְׂבִּיעֶֽךָ׃{פ}
+וַֽ֭יַּאֲכִילֵהוּ מֵחֵ֣לֶב חִטָּ֑ה וּ֝מִצּ֗וּר דְּבַ֣שׁ אַשְׂבִּיעֶֽךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -21923,7 +21923,7 @@ Rescue the poor and the destitute; save them from the hand of the wicked.
 [https://torahapp.org/share/book/Psalms/r/82:5](https://torahapp.org/share/book/Psalms/r/82:5)
 
 
-לֹ֤א יָדְע֨וּ**׀** וְלֹ֥א יָבִ֗ינוּ בַּחֲשֵׁכָ֥ה יִתְהַלָּ֑כוּ יִ֝מּ֗וֹטוּ כׇּל־מ֥וֹסְדֵי אָֽרֶץ׃
+לֹ֤א יָדְע֨וּ **׀** וְלֹ֥א יָבִ֗ינוּ בַּחֲשֵׁכָ֥ה יִתְהַלָּ֑כוּ יִ֝מּ֗וֹטוּ כׇּל־מ֥וֹסְדֵי אָֽרֶץ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -21971,7 +21971,7 @@ But, as Adam you will die [(having perverted your ways as he did)], and as one o
 [https://torahapp.org/share/book/Psalms/r/82:8](https://torahapp.org/share/book/Psalms/r/82:8)
 
 
-קוּמָ֣ה אֱ֭לֹהִים שׇׁפְטָ֣ה הָאָ֑רֶץ כִּֽי־אַתָּ֥ה תִ֝נְחַ֗ל בְּכׇל־הַגּוֹיִֽם׃{פ}
+קוּמָ֣ה אֱ֭לֹהִים שׇׁפְטָ֣ה הָאָ֑רֶץ כִּֽי־אַתָּ֥ה תִ֝נְחַ֗ל בְּכׇל־הַגּוֹיִֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -22274,7 +22274,7 @@ They will be shamed and confounded forever; they will be abashed and go lost.
 [https://torahapp.org/share/book/Psalms/r/83:19](https://torahapp.org/share/book/Psalms/r/83:19)
 
 
-וְֽיֵדְע֗וּ כִּי־אַתָּ֬ה שִׁמְךָ֣ יְהֹוָ֣ה לְבַדֶּ֑ךָ עֶ֝לְי֗וֹן עַל־כׇּל־הָאָֽרֶץ׃{פ}
+וְֽיֵדְע֗וּ כִּי־אַתָּ֬ה שִׁמְךָ֣ יְהֹוָ֣ה לְבַדֶּ֑ךָ עֶ֝לְי֗וֹן עַל־כׇּל־הָאָֽרֶץ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -22325,7 +22325,7 @@ How beloved are Your dwellings, O L rd of hosts!
 [https://torahapp.org/share/book/Psalms/r/84:3](https://torahapp.org/share/book/Psalms/r/84:3)
 
 
-נִכְסְפָ֬ה וְגַם־כָּלְתָ֨ה**׀** נַפְשִׁי֮ לְחַצְר֢וֹת יְ֫הֹוָ֥ה לִבִּ֥י וּבְשָׂרִ֑י יְ֝רַנְּנ֗וּ אֶ֣ל אֵֽל־חָֽי׃
+נִכְסְפָ֬ה וְגַם־כָּלְתָ֨ה **׀** נַפְשִׁי֮ לְחַצְר֢וֹת יְ֫הֹוָ֥ה לִבִּ֥י וּבְשָׂרִ֑י יְ֝רַנְּנ֗וּ אֶ֣ל אֵֽל־חָֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -22341,7 +22341,7 @@ My soul desires and longs for the [(destroyed)] courts of the L rd. My heart and
 [https://torahapp.org/share/book/Psalms/r/84:4](https://torahapp.org/share/book/Psalms/r/84:4)
 
 
-גַּם־צִפּ֨וֹר מָ֪צְאָה בַ֡יִת וּדְר֤וֹר**׀** קֵ֥ן לָהּ֮ אֲשֶׁר־שָׁ֢תָה אֶפְרֹ֫חֶ֥יהָ אֶֽת־מִ֭זְבְּחוֹתֶיךָ יְהֹוָ֣ה צְבָא֑וֹת מַ֝לְכִּ֗י וֵאלֹהָֽי׃
+גַּם־צִפּ֨וֹר מָ֪צְאָה בַ֡יִת וּדְר֤וֹר **׀** קֵ֥ן לָהּ֮ אֲשֶׁר־שָׁ֢תָה אֶפְרֹ֫חֶ֥יהָ אֶֽת־מִ֭זְבְּחוֹתֶיךָ יְהֹוָ֣ה צְבָא֑וֹת מַ֝לְכִּ֗י וֵאלֹהָֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -22389,7 +22389,7 @@ Happy the man whose strength is in You, who [contemplates the straightening of h
 [https://torahapp.org/share/book/Psalms/r/84:7](https://torahapp.org/share/book/Psalms/r/84:7)
 
 
-עֹבְרֵ֤י**׀** בְּעֵ֣מֶק הַ֭בָּכָא מַעְיָ֣ן יְשִׁית֑וּהוּ גַּם־בְּ֝רָכ֗וֹת יַעְטֶ֥ה מוֹרֶֽה׃
+עֹבְרֵ֤י **׀** בְּעֵ֣מֶק הַ֭בָּכָא מַעְיָ֣ן יְשִׁית֑וּהוּ גַּם־בְּ֝רָכ֗וֹת יַעְטֶ֥ה מוֹרֶֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -22469,7 +22469,7 @@ For better a day in Your courts [(and death the next day)] than [living] a thous
 [https://torahapp.org/share/book/Psalms/r/84:12](https://torahapp.org/share/book/Psalms/r/84:12)
 
 
-כִּ֤י שֶׁ֨מֶשׁ**׀** וּמָגֵן֮ יְהֹוָ֢ה אֱלֹ֫הִ֥ים חֵ֣ן וְ֭כָבוֹד יִתֵּ֣ן יְהֹוָ֑ה לֹ֥א יִמְנַע־ט֝֗וֹב לַֽהֹלְכִ֥ים בְּתָמִֽים׃
+כִּ֤י שֶׁ֨מֶשׁ **׀** וּמָגֵן֮ יְהֹוָ֢ה אֱלֹ֫הִ֥ים חֵ֣ן וְ֭כָבוֹד יִתֵּ֣ן יְהֹוָ֑ה לֹ֥א יִמְנַע־ט֝֗וֹב לַֽהֹלְכִ֥ים בְּתָמִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -22485,7 +22485,7 @@ For sun and shield is the L rd G d. The L rd will grant grace and glory. He will
 [https://torahapp.org/share/book/Psalms/r/84:13](https://torahapp.org/share/book/Psalms/r/84:13)
 
 
-יְהֹוָ֥ה צְבָא֑וֹת אַֽשְׁרֵ֥י אָ֝דָ֗ם בֹּטֵ֥חַ בָּֽךְ׃{פ}
+יְהֹוָ֥ה צְבָא֑וֹת אַֽשְׁרֵ֥י אָ֝דָ֗ם בֹּטֵ֥חַ בָּֽךְ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -22504,7 +22504,7 @@ O L rd of hosts, happy is the man who trusts in You!
 [https://torahapp.org/share/book/Psalms/r/85:1](https://torahapp.org/share/book/Psalms/r/85:1)
 
 
-לַמְנַצֵּ֬חַ׀לִבְנֵי־קֹ֬רַח מִזְמֽוֹר׃
+לַמְנַצֵּ֬חַ ׀ לִבְנֵי־קֹ֬רַח מִזְמֽוֹר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -22632,7 +22632,7 @@ Show us thy mercy, O Lord, and grant us Thy salvation.
 [https://torahapp.org/share/book/Psalms/r/85:9](https://torahapp.org/share/book/Psalms/r/85:9)
 
 
-אֶשְׁמְעָ֗ה מַה־יְדַבֵּר֮ הָאֵ֢ל׀יְ֫הֹוָ֥ה כִּ֤י**׀** יְדַבֵּ֬ר שָׁל֗וֹם אֶל־עַמּ֥וֹ וְאֶל־חֲסִידָ֑יו וְאַל־יָשׁ֥וּבוּ לְכִסְלָֽה׃
+אֶשְׁמְעָ֗ה מַה־יְדַבֵּר֮ הָאֵ֢ל ׀ יְ֫הֹוָ֥ה כִּ֤י **׀** יְדַבֵּ֬ר שָׁל֗וֹם אֶל־עַמּ֥וֹ וְאֶל־חֲסִידָ֑יו וְאַל־יָשׁ֥וּבוּ לְכִסְלָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -22712,7 +22712,7 @@ The L rd, too, will give good [(He will open His heavenly treasure trove to give
 [https://torahapp.org/share/book/Psalms/r/85:14](https://torahapp.org/share/book/Psalms/r/85:14)
 
 
-צֶ֭דֶק לְפָנָ֣יו יְהַלֵּ֑ךְ וְיָשֵׂ֖ם לְדֶ֣רֶךְ פְּעָמָֽיו׃{פ}
+צֶ֭דֶק לְפָנָ֣יו יְהַלֵּ֑ךְ וְיָשֵׂ֖ם לְדֶ֣רֶךְ פְּעָמָֽיו׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -22843,7 +22843,7 @@ I call You in the day of my distress, [confident] that You will answer me.
 [https://torahapp.org/share/book/Psalms/r/86:8](https://torahapp.org/share/book/Psalms/r/86:8)
 
 
-אֵין־כָּמ֖וֹךָ בָאֱלֹהִ֥ים׀אֲדֹנָ֗י וְאֵ֣ין כְּֽמַעֲשֶֽׂיךָ׃
+אֵין־כָּמ֖וֹךָ בָאֱלֹהִ֥ים ׀ אֲדֹנָ֗י וְאֵ֣ין כְּֽמַעֲשֶֽׂיךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -22859,7 +22859,7 @@ There is none like You among the heavenly ones, O L rd, and there are none like 
 [https://torahapp.org/share/book/Psalms/r/86:9](https://torahapp.org/share/book/Psalms/r/86:9)
 
 
-כׇּל־גּוֹיִ֤ם**׀** אֲשֶׁ֥ר עָשִׂ֗יתָ יָב֤וֹאוּ**׀** וְיִשְׁתַּחֲו֣וּ לְפָנֶ֣יךָ אֲדֹנָ֑י וִ֖יכַבְּד֣וּ לִשְׁמֶֽךָ׃
+כׇּל־גּוֹיִ֤ם **׀** אֲשֶׁ֥ר עָשִׂ֗יתָ יָב֤וֹאוּ **׀** וְיִשְׁתַּחֲו֣וּ לְפָנֶ֣יךָ אֲדֹנָ֑י וִ֖יכַבְּד֣וּ לִשְׁמֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -22891,7 +22891,7 @@ For You are great and perform wonders, You, G d, alone. [(Heaven and earth were 
 [https://torahapp.org/share/book/Psalms/r/86:11](https://torahapp.org/share/book/Psalms/r/86:11)
 
 
-ה֘וֹרֵ֤נִי יְהֹוָ֨ה**׀** דַּרְכֶּ֗ךָ אֲהַלֵּ֥ךְ בַּאֲמִתֶּ֑ךָ יַחֵ֥ד לְ֝בָבִ֗י לְיִרְאָ֥ה שְׁמֶֽךָ׃
+ה֘וֹרֵ֤נִי יְהֹוָ֨ה **׀** דַּרְכֶּ֗ךָ אֲהַלֵּ֥ךְ בַּאֲמִתֶּ֑ךָ יַחֵ֥ד לְ֝בָבִ֗י לְיִרְאָ֥ה שְׁמֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -22907,7 +22907,7 @@ Teach me, O L rd, Your ways, so that I may walk in Your truth. Make my heart one
 [https://torahapp.org/share/book/Psalms/r/86:12](https://torahapp.org/share/book/Psalms/r/86:12)
 
 
-אוֹדְךָ֤**׀** אֲדֹנָ֣י אֱ֭לֹהַי בְּכׇל־לְבָבִ֑י וַאֲכַבְּדָ֖ה שִׁמְךָ֣ לְעוֹלָֽם׃
+אוֹדְךָ֤ **׀** אֲדֹנָ֣י אֱ֭לֹהַי בְּכׇל־לְבָבִ֑י וַאֲכַבְּדָ֖ה שִׁמְךָ֣ לְעוֹלָֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -22939,7 +22939,7 @@ For Your lovingkindness is great upon me, and You have rescued my soul from the 
 [https://torahapp.org/share/book/Psalms/r/86:14](https://torahapp.org/share/book/Psalms/r/86:14)
 
 
-אֱלֹהִ֤ים**׀** זֵ֘דִ֤ים קָמוּ־עָלַ֗י וַעֲדַ֣ת עָ֭רִיצִים בִּקְשׁ֣וּ נַפְשִׁ֑י וְלֹ֖א שָׂמ֣וּךָ לְנֶגְדָּֽם׃
+אֱלֹהִ֤ים **׀** זֵ֘דִ֤ים קָמוּ־עָלַ֗י וַעֲדַ֣ת עָ֭רִיצִים בִּקְשׁ֣וּ נַפְשִׁ֑י וְלֹ֖א שָׂמ֣וּךָ לְנֶגְדָּֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -22987,7 +22987,7 @@ Turn to me and be gracious unto me; give Your strength to Your servant and save 
 [https://torahapp.org/share/book/Psalms/r/86:17](https://torahapp.org/share/book/Psalms/r/86:17)
 
 
-עֲשֵֽׂה־עִמִּ֥י א֗וֹת לְט֫וֹבָ֥ה וְיִרְא֣וּ שֹׂנְאַ֣י וְיֵבֹ֑שׁוּ כִּֽי־אַתָּ֥ה יְ֝הֹוָ֗ה עֲזַרְתַּ֥נִי וְנִחַמְתָּֽנִי׃{פ}
+עֲשֵֽׂה־עִמִּ֥י א֗וֹת לְט֫וֹבָ֥ה וְיִרְא֣וּ שֹׂנְאַ֣י וְיֵבֹ֑שׁוּ כִּֽי־אַתָּ֥ה יְ֝הֹוָ֗ה עֲזַרְתַּ֥נִי וְנִחַמְתָּֽנִי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -23054,7 +23054,7 @@ Glories were spoken of you [by G d, Jerusalem] — [that] you are the city of G 
 [https://torahapp.org/share/book/Psalms/r/87:4](https://torahapp.org/share/book/Psalms/r/87:4)
 
 
-אַזְכִּ֤יר**׀** רַ֥הַב וּבָבֶ֗ל לְֽיֹ֫דְעָ֥י הִנֵּ֤ה פְלֶ֣שֶׁת וְצֹ֣ר עִם־כּ֑וּשׁ זֶ֝֗ה יֻלַּד־שָֽׁם׃
+אַזְכִּ֤יר **׀** רַ֥הַב וּבָבֶ֗ל לְֽיֹ֫דְעָ֥י הִנֵּ֤ה פְלֶ֣שֶׁת וְצֹ֣ר עִם־כּ֑וּשׁ זֶ֝֗ה יֻלַּד־שָֽׁם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -23070,7 +23070,7 @@ I will make mention of Rahav and Bavel to those who know me: behold Peleshet, an
 [https://torahapp.org/share/book/Psalms/r/87:5](https://torahapp.org/share/book/Psalms/r/87:5)
 
 
-וּ֥לְצִיּ֨וֹן**׀** יֵאָמַ֗ר אִ֣ישׁ וְ֭אִישׁ יֻלַּד־בָּ֑הּ וְה֖וּא יְכוֹנְנֶ֣הָ עֶלְיֽוֹן׃
+וּ֥לְצִיּ֨וֹן **׀** יֵאָמַ֗ר אִ֣ישׁ וְ֭אִישׁ יֻלַּד־בָּ֑הּ וְה֖וּא יְכוֹנְנֶ֣הָ עֶלְיֽוֹן׃
 
 
 **The Koren Jerusalem Bible:**
@@ -23102,7 +23102,7 @@ In time to come, [when] the L rd inscribes the [idolatrous] peoples [for destruc
 [https://torahapp.org/share/book/Psalms/r/87:7](https://torahapp.org/share/book/Psalms/r/87:7)
 
 
-וְשָׁרִ֥ים כְּחֹלְלִ֑ים כׇּֽל־מַעְיָנַ֥י בָּֽךְ׃{פ}
+וְשָׁרִ֥ים כְּחֹלְלִ֑ים כׇּֽל־מַעְיָנַ֥י בָּֽךְ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -23201,7 +23201,7 @@ I have been reckoned as those who descend to the pit. I have been as a man witho
 [https://torahapp.org/share/book/Psalms/r/88:6](https://torahapp.org/share/book/Psalms/r/88:6)
 
 
-בַּמֵּתִ֗ים חׇ֫פְשִׁ֥י כְּמ֤וֹ חֲלָלִ֨ים**׀** שֹׁ֥כְבֵי קֶ֗בֶר אֲשֶׁ֤ר לֹ֣א זְכַרְתָּ֣ם ע֑וֹד וְ֝הֵ֗מָּה מִיָּדְךָ֥ נִגְזָֽרוּ׃
+בַּמֵּתִ֗ים חׇ֫פְשִׁ֥י כְּמ֤וֹ חֲלָלִ֨ים **׀** שֹׁ֥כְבֵי קֶ֗בֶר אֲשֶׁ֤ר לֹ֣א זְכַרְתָּ֣ם ע֑וֹד וְ֝הֵ֗מָּה מִיָּדְךָ֥ נִגְזָֽרוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -23281,7 +23281,7 @@ My eye is sad with affliction. I have called You, O L rd, every day; I have spre
 [https://torahapp.org/share/book/Psalms/r/88:11](https://torahapp.org/share/book/Psalms/r/88:11)
 
 
-הֲלַמֵּתִ֥ים תַּעֲשֶׂה־פֶּ֑לֶא אִם־רְ֝פָאִ֗ים יָק֤וּמוּ**׀** יוֹד֬וּךָ סֶּֽלָה׃
+הֲלַמֵּתִ֥ים תַּעֲשֶׂה־פֶּ֑לֶא אִם־רְ֝פָאִ֗ים יָק֤וּמוּ **׀** יוֹד֬וּךָ סֶּֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -23329,7 +23329,7 @@ Will Your wonders be known in the darkness [i.e., the grave]? Your righteousness
 [https://torahapp.org/share/book/Psalms/r/88:14](https://torahapp.org/share/book/Psalms/r/88:14)
 
 
-וַאֲנִ֤י**׀** אֵלֶ֣יךָ יְהֹוָ֣ה שִׁוַּ֑עְתִּי וּ֝בַבֹּ֗קֶר תְּֽפִלָּתִ֥י תְקַדְּמֶֽךָּ׃
+וַאֲנִ֤י **׀** אֵלֶ֣יךָ יְהֹוָ֣ה שִׁוַּ֑עְתִּי וּ֝בַבֹּ֗קֶר תְּֽפִלָּתִ֥י תְקַדְּמֶֽךָּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -23409,7 +23409,7 @@ They encircle me like water all of the day; they encompass me together.
 [https://torahapp.org/share/book/Psalms/r/88:19](https://torahapp.org/share/book/Psalms/r/88:19)
 
 
-הִרְחַ֣קְתָּ מִ֭מֶּנִּי אֹהֵ֣ב וָרֵ֑עַ מְֽיֻדָּעַ֥י מַחְשָֽׁךְ׃{פ}
+הִרְחַ֣קְתָּ מִ֭מֶּנִּי אֹהֵ֣ב וָרֵ֑עַ מְֽיֻדָּעַ֥י מַחְשָֽׁךְ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -23444,7 +23444,7 @@ A maskil of Eitan the Ezrachite.
 [https://torahapp.org/share/book/Psalms/r/89:2](https://torahapp.org/share/book/Psalms/r/89:2)
 
 
-חַֽסְדֵ֣י יְ֭הֹוָה עוֹלָ֣ם אָשִׁ֑ירָה לְדֹ֥ר וָדֹ֓ר**׀** אוֹדִ֖יעַ אֱמוּנָתְךָ֣ בְּפִֽי׃
+חַֽסְדֵ֣י יְ֭הֹוָה עוֹלָ֣ם אָשִׁ֑ירָה לְדֹ֥ר וָדֹ֓ר **׀** אוֹדִ֖יעַ אֱמוּנָתְךָ֣ בְּפִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -23460,7 +23460,7 @@ I shall eternally sing the lovingkindnesses of the L rd. Through all the generat
 [https://torahapp.org/share/book/Psalms/r/89:3](https://torahapp.org/share/book/Psalms/r/89:3)
 
 
-כִּֽי־אָמַ֗רְתִּי ע֭וֹלָם חֶ֣סֶד יִבָּנֶ֑ה שָׁמַ֓יִם**׀** תָּכִ֖ן אֱמוּנָתְךָ֣ בָהֶֽם׃
+כִּֽי־אָמַ֗רְתִּי ע֭וֹלָם חֶ֣סֶד יִבָּנֶ֑ה שָׁמַ֓יִם **׀** תָּכִ֖ן אֱמוּנָתְךָ֣ בָהֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -23556,7 +23556,7 @@ He is a mighty G d in the great council of the holy ones [(the angels)] and fear
 [https://torahapp.org/share/book/Psalms/r/89:9](https://torahapp.org/share/book/Psalms/r/89:9)
 
 
-יְהֹוָ֤ה**׀** אֱלֹ֘הֵ֤י צְבָא֗וֹת מִי־כָמ֖וֹךָֽ חֲסִ֥ין׀יָ֑הּ וֶ֝אֱמ֥וּנָתְךָ֗ סְבִיבוֹתֶֽיךָ׃
+יְהֹוָ֤ה **׀** אֱלֹ֘הֵ֤י צְבָא֗וֹת מִי־כָמ֖וֹךָֽ חֲסִ֥ין ׀ יָ֑הּ וֶ֝אֱמ֥וּנָתְךָ֗ סְבִיבוֹתֶֽיךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -24212,7 +24212,7 @@ Who is the man that will live [eternally] and not see death, who will rescue his
 [https://torahapp.org/share/book/Psalms/r/89:50](https://torahapp.org/share/book/Psalms/r/89:50)
 
 
-אַיֵּ֤ה**׀** חֲסָדֶ֖יךָ הָרִאשֹׁנִ֥ים׀אֲדֹנָ֑י נִשְׁבַּ֥עְתָּ לְ֝דָוִ֗ד בֶּאֱמוּנָתֶֽךָ׃
+אַיֵּ֤ה **׀** חֲסָדֶ֖יךָ הָרִאשֹׁנִ֥ים ׀ אֲדֹנָ֑י נִשְׁבַּ֥עְתָּ לְ֝דָוִ֗ד בֶּאֱמוּנָתֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -24244,7 +24244,7 @@ Remember, O L rd, the shame of Your servants, my bearing in my bosom [(in exile 
 [https://torahapp.org/share/book/Psalms/r/89:52](https://torahapp.org/share/book/Psalms/r/89:52)
 
 
-אֲשֶׁ֤ר חֵרְפ֖וּ אוֹיְבֶ֥יךָ׀יְהֹוָ֑ה אֲשֶׁ֥ר חֵ֝רְפ֗וּ עִקְּב֥וֹת מְשִׁיחֶֽךָ׃
+אֲשֶׁ֤ר חֵרְפ֖וּ אוֹיְבֶ֥יךָ ׀ יְהֹוָ֑ה אֲשֶׁ֥ר חֵ֝רְפ֗וּ עִקְּב֥וֹת מְשִׁיחֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -24260,7 +24260,7 @@ wherewith Thy enemies have insulted, O Lord; wherewith they have insulted the fo
 [https://torahapp.org/share/book/Psalms/r/89:53](https://torahapp.org/share/book/Psalms/r/89:53)
 
 
-בָּר֖וּךְ יְהֹוָ֥ה לְעוֹלָ֗ם אָ֘מֵ֥ן׀וְאָמֵֽן׃
+בָּר֖וּךְ יְהֹוָ֥ה לְעוֹלָ֗ם אָ֘מֵ֥ן ׀ וְאָמֵֽן׃
 
 
 **The Koren Jerusalem Bible:**
@@ -24295,7 +24295,7 @@ A prayer of Moses, the man [i.e., the prophet] of G d. O L rd, You were an abode
 [https://torahapp.org/share/book/Psalms/r/90:2](https://torahapp.org/share/book/Psalms/r/90:2)
 
 
-בְּטֶ֤רֶם**׀** הָ֘רִ֤ים יֻלָּ֗דוּ וַתְּח֣וֹלֵֽל אֶ֣רֶץ וְתֵבֵ֑ל וּֽמֵעוֹלָ֥ם עַד־ע֝וֹלָ֗ם אַתָּ֥ה אֵֽל׃
+בְּטֶ֤רֶם **׀** הָ֘רִ֤ים יֻלָּ֗דוּ וַתְּח֣וֹלֵֽל אֶ֣רֶץ וְתֵבֵ֑ל וּֽמֵעוֹלָ֥ם עַד־ע֝וֹלָ֗ם אַתָּ֥ה אֵֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -24423,7 +24423,7 @@ For all of our days have passed in Your wrath. We have consumed our years as a [
 [https://torahapp.org/share/book/Psalms/r/90:10](https://torahapp.org/share/book/Psalms/r/90:10)
 
 
-יְמֵֽי־שְׁנוֹתֵ֨ינוּ בָהֶ֥ם שִׁבְעִ֪ים שָׁנָ֡ה וְאִ֤ם בִּגְבוּרֹ֨ת**׀** שְׁמ֘וֹנִ֤ים שָׁנָ֗ה וְ֭רׇהְבָּם עָמָ֣ל וָאָ֑וֶן כִּי־גָ֥ז חִ֝֗ישׁ וַנָּעֻֽפָה׃
+יְמֵֽי־שְׁנוֹתֵ֨ינוּ בָהֶ֥ם שִׁבְעִ֪ים שָׁנָ֡ה וְאִ֤ם בִּגְבוּרֹ֨ת **׀** שְׁמ֘וֹנִ֤ים שָׁנָ֗ה וְ֭רׇהְבָּם עָמָ֣ל וָאָ֑וֶן כִּי־גָ֥ז חִ֝֗ישׁ וַנָּעֻֽפָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -24535,7 +24535,7 @@ May Your acts [of redemption] be witnessed by Your servants, and [let] Your glor
 [https://torahapp.org/share/book/Psalms/r/90:17](https://torahapp.org/share/book/Psalms/r/90:17)
 
 
-וִיהִ֤י**׀** נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ׃{פ}
+וִיהִ֤י **׀** נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -24602,7 +24602,7 @@ For He will rescue you [(who take shelter in Him)] from the snaring net, from th
 [https://torahapp.org/share/book/Psalms/r/91:4](https://torahapp.org/share/book/Psalms/r/91:4)
 
 
-בְּאֶבְרָת֨וֹ**׀** יָ֣סֶךְ לָ֭ךְ וְתַחַת־כְּנָפָ֣יו תֶּחְסֶ֑ה צִנָּ֖ה וְסֹחֵרָ֣ה אֲמִתּֽוֹ׃
+בְּאֶבְרָת֨וֹ **׀** יָ֣סֶךְ לָ֭ךְ וְתַחַת־כְּנָפָ֣יו תֶּחְסֶ֑ה צִנָּ֖ה וְסֹחֵרָ֣ה אֲמִתּֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -24650,7 +24650,7 @@ the pestilence [(a demon)] ravaging the night, the havoc [(a demon)] raging at n
 [https://torahapp.org/share/book/Psalms/r/91:7](https://torahapp.org/share/book/Psalms/r/91:7)
 
 
-יִפֹּ֤ל מִצִּדְּךָ֨**׀** אֶ֗לֶף וּרְבָבָ֥ה מִימִינֶ֑ךָ אֵ֝לֶ֗יךָ לֹ֣א יִגָּֽשׁ׃
+יִפֹּ֤ל מִצִּדְּךָ֨ **׀** אֶ֗לֶף וּרְבָבָ֥ה מִימִינֶ֑ךָ אֵ֝לֶ֗יךָ לֹ֣א יִגָּֽשׁ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -24778,7 +24778,7 @@ For [(the L rd will say:)] His desire was in Me and I shall rescue him; I shall 
 [https://torahapp.org/share/book/Psalms/r/91:15](https://torahapp.org/share/book/Psalms/r/91:15)
 
 
-יִקְרָאֵ֨נִי**׀** וְֽאֶעֱנֵ֗הוּ עִמּֽוֹ־אָנֹכִ֥י בְצָרָ֑ה אֲ֝חַלְּצֵ֗הוּ וַאֲכַבְּדֵֽהוּ׃
+יִקְרָאֵ֨נִי **׀** וְֽאֶעֱנֵ֗הוּ עִמּֽוֹ־אָנֹכִ֥י בְצָרָ֑ה אֲ֝חַלְּצֵ֗הוּ וַאֲכַבְּדֵֽהוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -24794,7 +24794,7 @@ He will call Me and I will answer him. I shall be with him in affliction. I will
 [https://torahapp.org/share/book/Psalms/r/91:16](https://torahapp.org/share/book/Psalms/r/91:16)
 
 
-אֹ֣רֶךְ יָ֭מִים אַשְׂבִּיעֵ֑הוּ וְ֝אַרְאֵ֗הוּ בִּישׁוּעָתִֽי׃{פ}
+אֹ֣רֶךְ יָ֭מִים אַשְׂבִּיעֵ֑הוּ וְ֝אַרְאֵ֗הוּ בִּישׁוּעָתִֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -24925,7 +24925,7 @@ An empty man will not know, and a fool will not comprehend this —
 [https://torahapp.org/share/book/Psalms/r/92:8](https://torahapp.org/share/book/Psalms/r/92:8)
 
 
-בִּפְרֹ֤חַ רְשָׁעִ֨ים**׀** כְּמ֥וֹ־עֵ֗שֶׂב וַ֭יָּצִיצוּ כׇּל־פֹּ֣עֲלֵי אָ֑וֶן לְהִשָּׁמְדָ֥ם עֲדֵי־עַֽד׃
+בִּפְרֹ֤חַ רְשָׁעִ֨ים **׀** כְּמ֥וֹ־עֵ֗שֶׂב וַ֭יָּצִיצוּ כׇּל־פֹּ֣עֲלֵי אָ֑וֶן לְהִשָּׁמְדָ֥ם עֲדֵי־עַֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -25053,7 +25053,7 @@ They will bloom even more in [their] old age. Fertile and fresh will they be.
 [https://torahapp.org/share/book/Psalms/r/92:16](https://torahapp.org/share/book/Psalms/r/92:16)
 
 
-לְ֭הַגִּיד כִּֽי־יָשָׁ֣ר יְהֹוָ֑ה צ֝וּרִ֗י וְֽלֹא־[עַוְלָ֥תָה] (עלתה) בּֽוֹ׃{פ}
+לְ֭הַגִּיד כִּֽי־יָשָׁ֣ר יְהֹוָ֑ה צ֝וּרִ֗י וְֽלֹא־[עַוְלָ֥תָה] (עלתה) בּֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -25104,7 +25104,7 @@ Your throne is established of old; You are [i.e., You exist] from all eternity.
 [https://torahapp.org/share/book/Psalms/r/93:3](https://torahapp.org/share/book/Psalms/r/93:3)
 
 
-נָשְׂא֤וּ נְהָר֨וֹת**׀** יְֽהֹוָ֗ה נָשְׂא֣וּ נְהָר֣וֹת קוֹלָ֑ם יִשְׂא֖וּ נְהָר֣וֹת דׇּכְיָֽם׃
+נָשְׂא֤וּ נְהָר֨וֹת **׀** יְֽהֹוָ֗ה נָשְׂא֣וּ נְהָר֣וֹת קוֹלָ֑ם יִשְׂא֖וּ נְהָר֣וֹת דׇּכְיָֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -25120,7 +25120,7 @@ The rivers [i.e., the nations] have lifted, O L rd; the rivers have lifted their
 [https://torahapp.org/share/book/Psalms/r/93:4](https://torahapp.org/share/book/Psalms/r/93:4)
 
 
-מִקֹּל֨וֹת**׀** מַ֤יִם רַבִּ֗ים אַדִּירִ֣ים מִשְׁבְּרֵי־יָ֑ם אַדִּ֖יר בַּמָּר֣וֹם יְהֹוָֽה׃
+מִקֹּל֨וֹת **׀** מַ֤יִם רַבִּ֗ים אַדִּירִ֣ים מִשְׁבְּרֵי־יָ֑ם אַדִּ֖יר בַּמָּר֣וֹם יְהֹוָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -25136,7 +25136,7 @@ The Lord on high is mightier than the noise of many waters, than the mighty wave
 [https://torahapp.org/share/book/Psalms/r/93:5](https://torahapp.org/share/book/Psalms/r/93:5)
 
 
-עֵֽדֹתֶ֨יךָ**׀** נֶאֶמְנ֬וּ מְאֹ֗ד לְבֵיתְךָ֥ נַאֲוָה־קֹ֑דֶשׁ יְ֝הֹוָ֗ה לְאֹ֣רֶךְ יָמִֽים׃{פ}
+עֵֽדֹתֶ֨יךָ **׀** נֶאֶמְנ֬וּ מְאֹ֗ד לְבֵיתְךָ֥ נַאֲוָה־קֹ֑דֶשׁ יְ֝הֹוָ֗ה לְאֹ֣רֶךְ יָמִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -25187,7 +25187,7 @@ Be exalted, Judge of the earth; return recompense to the haughty!
 [https://torahapp.org/share/book/Psalms/r/94:3](https://torahapp.org/share/book/Psalms/r/94:3)
 
 
-עַד־מָתַ֖י רְשָׁעִ֥ים׀יְהֹוָ֑ה עַד־מָ֝תַ֗י רְשָׁעִ֥ים יַעֲלֹֽזוּ׃
+עַד־מָתַ֖י רְשָׁעִ֥ים ׀ יְהֹוָ֑ה עַד־מָ֝תַ֗י רְשָׁעִ֥ים יַעֲלֹֽזוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -25331,7 +25331,7 @@ The L rd knows the thoughts of man [i.e., your presumptions to the crown] — [k
 [https://torahapp.org/share/book/Psalms/r/94:12](https://torahapp.org/share/book/Psalms/r/94:12)
 
 
-אַשְׁרֵ֤י**׀** הַגֶּ֣בֶר אֲשֶׁר־תְּיַסְּרֶ֣נּוּ יָּ֑הּ וּֽמִתּוֹרָתְךָ֥ תְלַמְּדֶֽנּוּ׃
+אַשְׁרֵ֤י **׀** הַגֶּ֣בֶר אֲשֶׁר־תְּיַסְּרֶ֣נּוּ יָּ֑הּ וּֽמִתּוֹרָתְךָ֥ תְלַמְּדֶֽנּוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -25363,7 +25363,7 @@ To grant him peace from days of evil [(afflictions sparing them Gehinnom)], whil
 [https://torahapp.org/share/book/Psalms/r/94:14](https://torahapp.org/share/book/Psalms/r/94:14)
 
 
-כִּ֤י**׀** לֹא־יִטֹּ֣שׁ יְהֹוָ֣ה עַמּ֑וֹ וְ֝נַחֲלָת֗וֹ לֹ֣א יַעֲזֹֽב׃
+כִּ֤י **׀** לֹא־יִטֹּ֣שׁ יְהֹוָ֣ה עַמּ֑וֹ וְ֝נַחֲלָת֗וֹ לֹ֣א יַעֲזֹֽב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -25411,7 +25411,7 @@ Who [i.e., Whose merit] will arise for me against the evildoers? Who will stand 
 [https://torahapp.org/share/book/Psalms/r/94:17](https://torahapp.org/share/book/Psalms/r/94:17)
 
 
-לוּלֵ֣י יְ֭הֹוָה עֶזְרָ֣תָה לִּ֑י כִּמְעַ֓ט**׀** שָׁכְנָ֖ה דוּמָ֣ה נַפְשִֽׁי׃
+לוּלֵ֣י יְ֭הֹוָה עֶזְרָ֣תָה לִּ֑י כִּמְעַ֓ט **׀** שָׁכְנָ֖ה דוּמָ֣ה נַפְשִֽׁי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -25507,7 +25507,7 @@ But the L rd was a stronghold to me; my G d, the rock of my shelter.
 [https://torahapp.org/share/book/Psalms/r/94:23](https://torahapp.org/share/book/Psalms/r/94:23)
 
 
-וַיָּ֤שֶׁב עֲלֵיהֶ֨ם**׀** אֶת־אוֹנָ֗ם וּבְרָעָתָ֥ם יַצְמִיתֵ֑ם יַ֝צְמִיתֵ֗ם יְהֹוָ֥ה אֱלֹהֵֽינוּ׃{פ}
+וַיָּ֤שֶׁב עֲלֵיהֶ֨ם **׀** אֶת־אוֹנָ֗ם וּבְרָעָתָ֥ם יַצְמִיתֵ֑ם יַ֝צְמִיתֵ֗ם יְהֹוָ֥ה אֱלֹהֵֽינוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -25670,7 +25670,7 @@ Where your fathers tried Me [in vain], even [after] they had seen My [wondrous] 
 [https://torahapp.org/share/book/Psalms/r/95:10](https://torahapp.org/share/book/Psalms/r/95:10)
 
 
-אַרְבָּ֘עִ֤ים שָׁנָ֨ה**׀** אָ֘ק֤וּט בְּד֗וֹר וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם וְ֝הֵ֗ם לֹא־יָדְע֥וּ דְרָכָֽי׃
+אַרְבָּ֘עִ֤ים שָׁנָ֨ה **׀** אָ֘ק֤וּט בְּד֗וֹר וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם וְ֝הֵ֗ם לֹא־יָדְע֥וּ דְרָכָֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -25686,7 +25686,7 @@ Forty years did I wrangle with [this] generation [of the desert (to cause them t
 [https://torahapp.org/share/book/Psalms/r/95:11](https://torahapp.org/share/book/Psalms/r/95:11)
 
 
-אֲשֶׁר־נִשְׁבַּ֥עְתִּי בְאַפִּ֑י אִם־יְ֝בֹא֗וּן אֶל־מְנוּחָתִֽי׃{פ}
+אֲשֶׁר־נִשְׁבַּ֥עְתִּי בְאַפִּ֑י אִם־יְ֝בֹא֗וּן אֶל־מְנוּחָתִֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -25769,7 +25769,7 @@ For great is the L rd and greatly praised; He is awesome above all in heaven.
 [https://torahapp.org/share/book/Psalms/r/96:5](https://torahapp.org/share/book/Psalms/r/96:5)
 
 
-כִּ֤י**׀** כׇּל־אֱלֹהֵ֣י הָעַמִּ֣ים אֱלִילִ֑ים וַ֝יהֹוָ֗ה שָׁמַ֥יִם עָשָֽׂה׃
+כִּ֤י **׀** כׇּל־אֱלֹהֵ֣י הָעַמִּ֣ים אֱלִילִ֑ים וַ֝יהֹוָ֗ה שָׁמַ֥יִם עָשָֽׂה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -25849,7 +25849,7 @@ Bow down to the L rd in the splendor of holiness [i.e., the Temple]; tremble bef
 [https://torahapp.org/share/book/Psalms/r/96:10](https://torahapp.org/share/book/Psalms/r/96:10)
 
 
-אִמְר֤וּ בַגּוֹיִ֨ם**׀** יְ֘הֹוָ֤ה מָלָ֗ךְ אַף־תִּכּ֣וֹן תֵּ֭בֵל בַּל־תִּמּ֑וֹט יָדִ֥ין עַ֝מִּ֗ים בְּמֵישָׁרִֽים׃
+אִמְר֤וּ בַגּוֹיִ֨ם **׀** יְ֘הֹוָ֤ה מָלָ֗ךְ אַף־תִּכּ֣וֹן תֵּ֭בֵל בַּל־תִּמּ֑וֹט יָדִ֥ין עַ֝מִּ֗ים בְּמֵישָׁרִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -25897,7 +25897,7 @@ The fields will rejoice and all that is in them; then, all the trees of the fore
 [https://torahapp.org/share/book/Psalms/r/96:13](https://torahapp.org/share/book/Psalms/r/96:13)
 
 
-לִפְנֵ֤י יְהֹוָ֨ה**׀** כִּ֬י בָ֗א כִּ֥י בָא֮ לִשְׁפֹּ֢ט הָ֫אָ֥רֶץ יִשְׁפֹּֽט־תֵּבֵ֥ל בְּצֶ֑דֶק וְ֝עַמִּ֗ים בֶּאֱמוּנָתֽוֹ׃{פ}
+לִפְנֵ֤י יְהֹוָ֨ה **׀** כִּ֬י בָ֗א כִּ֥י בָא֮ לִשְׁפֹּ֢ט הָ֫אָ֥רֶץ יִשְׁפֹּֽט־תֵּבֵ֥ל בְּצֶ֑דֶק וְ֝עַמִּ֗ים בֶּאֱמוּנָתֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -26012,7 +26012,7 @@ The heavens shall declare His righteousness and all the peoples shall behold His
 [https://torahapp.org/share/book/Psalms/r/97:7](https://torahapp.org/share/book/Psalms/r/97:7)
 
 
-יֵבֹ֤שׁוּ**׀** כׇּל־עֹ֬בְדֵי פֶ֗סֶל הַמִּֽתְהַלְלִ֥ים בָּאֱלִילִ֑ים הִשְׁתַּחֲווּ־ל֝֗וֹ כׇּל־אֱלֹהִֽים׃
+יֵבֹ֤שׁוּ **׀** כׇּל־עֹ֬בְדֵי פֶ֗סֶל הַמִּֽתְהַלְלִ֥ים בָּאֱלִילִ֑ים הִשְׁתַּחֲווּ־ל֝֗וֹ כׇּל־אֱלֹהִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -26028,7 +26028,7 @@ All the servers of images will be ashamed [viz. Isaiah 2:18], who vaunt themselv
 [https://torahapp.org/share/book/Psalms/r/97:8](https://torahapp.org/share/book/Psalms/r/97:8)
 
 
-שָׁמְעָ֬ה וַתִּשְׂמַ֨ח**׀** צִיּ֗וֹן וַ֭תָּגֵלְנָה בְּנ֣וֹת יְהוּדָ֑ה לְמַ֖עַן מִשְׁפָּטֶ֣יךָ יְהֹוָֽה׃
+שָׁמְעָ֬ה וַתִּשְׂמַ֨ח **׀** צִיּ֗וֹן וַ֭תָּגֵלְנָה בְּנ֣וֹת יְהוּדָ֑ה לְמַ֖עַן מִשְׁפָּטֶ֣יךָ יְהֹוָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -26092,7 +26092,7 @@ Light is sown [(and will sprout)] for the righteous, and for the just of heart, 
 [https://torahapp.org/share/book/Psalms/r/97:12](https://torahapp.org/share/book/Psalms/r/97:12)
 
 
-שִׂמְח֣וּ צַ֭דִּיקִים בַּיהֹוָ֑ה וְ֝הוֹד֗וּ לְזֵ֣כֶר קׇדְשֽׁוֹ׃{פ}
+שִׂמְח֣וּ צַ֭דִּיקִים בַּיהֹוָ֑ה וְ֝הוֹד֗וּ לְזֵ֣כֶר קׇדְשֽׁוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -26111,7 +26111,7 @@ Rejoice, you righteous, in the L rd, and praise the remembrance of His holiness.
 [https://torahapp.org/share/book/Psalms/r/98:1](https://torahapp.org/share/book/Psalms/r/98:1)
 
 
-מִזְמ֡וֹר שִׁ֤ירוּ לַיהֹוָ֨ה**׀** שִׁ֣יר חָ֭דָשׁ כִּֽי־נִפְלָא֣וֹת עָשָׂ֑ה הוֹשִׁיעָה־לּ֥וֹ יְ֝מִינ֗וֹ וּזְר֥וֹעַ קׇדְשֽׁוֹ׃
+מִזְמ֡וֹר שִׁ֤ירוּ לַיהֹוָ֨ה **׀** שִׁ֣יר חָ֭דָשׁ כִּֽי־נִפְלָא֣וֹת עָשָׂ֑ה הוֹשִׁיעָה־לּ֥וֹ יְ֝מִינ֗וֹ וּזְר֥וֹעַ קׇדְשֽׁוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -26143,7 +26143,7 @@ The L rd made [known] His salvation [through the prophets; and now,] before the 
 [https://torahapp.org/share/book/Psalms/r/98:3](https://torahapp.org/share/book/Psalms/r/98:3)
 
 
-זָ֘כַ֤ר חַסְדּ֨וֹ**׀** וֶ֥אֱֽמוּנָתוֹ֮ לְבֵ֢ית יִשְׂרָ֫אֵ֥ל רָא֥וּ כׇל־אַפְסֵי־אָ֑רֶץ אֵ֝֗ת יְשׁוּעַ֥ת אֱלֹהֵֽינוּ׃
+זָ֘כַ֤ר חַסְדּ֨וֹ **׀** וֶ֥אֱֽמוּנָתוֹ֮ לְבֵ֢ית יִשְׂרָ֫אֵ֥ל רָא֥וּ כׇל־אַפְסֵי־אָ֑רֶץ אֵ֝֗ת יְשׁוּעַ֥ת אֱלֹהֵֽינוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -26191,7 +26191,7 @@ Make song to the L rd with the lyre; with the lyre and the voice of song.
 [https://torahapp.org/share/book/Psalms/r/98:6](https://torahapp.org/share/book/Psalms/r/98:6)
 
 
-בַּ֭חֲצֹ֣צְרוֹת וְק֣וֹל שׁוֹפָ֑ר הָ֝רִ֗יעוּ לִפְנֵ֤י**׀** הַמֶּ֬לֶךְ יְהֹוָֽה׃
+בַּ֭חֲצֹ֣צְרוֹת וְק֣וֹל שׁוֹפָ֑ר הָ֝רִ֗יעוּ לִפְנֵ֤י **׀** הַמֶּ֬לֶךְ יְהֹוָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -26239,7 +26239,7 @@ Let the rivers clap hands; let the mountains rejoice together.
 [https://torahapp.org/share/book/Psalms/r/98:9](https://torahapp.org/share/book/Psalms/r/98:9)
 
 
-לִ֥פְֽנֵי־יְהֹוָ֗ה כִּ֥י בָא֮ לִשְׁפֹּ֢ט הָ֫אָ֥רֶץ יִשְׁפֹּֽט־תֵּבֵ֥ל בְּצֶ֑דֶק וְ֝עַמִּ֗ים בְּמֵישָׁרִֽים׃{פ}
+לִ֥פְֽנֵי־יְהֹוָ֗ה כִּ֥י בָא֮ לִשְׁפֹּ֢ט הָ֫אָ֥רֶץ יִשְׁפֹּֽט־תֵּבֵ֥ל בְּצֶ֑דֶק וְ֝עַמִּ֗ים בְּמֵישָׁרִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -26306,7 +26306,7 @@ Let them praise Thy great and terrible name; for it is holy.
 [https://torahapp.org/share/book/Psalms/r/99:4](https://torahapp.org/share/book/Psalms/r/99:4)
 
 
-וְעֹ֥ז מֶלֶךְ֮ מִשְׁפָּ֢ט אָ֫הֵ֥ב אַ֭תָּה כּוֹנַ֣נְתָּ מֵישָׁרִ֑ים מִשְׁפָּ֥ט וּ֝צְדָקָ֗ה בְּיַעֲקֹ֤ב**׀** אַתָּ֬ה עָשִֽׂיתָ׃
+וְעֹ֥ז מֶלֶךְ֮ מִשְׁפָּ֢ט אָ֫הֵ֥ב אַ֭תָּה כּוֹנַ֣נְתָּ מֵישָׁרִ֑ים מִשְׁפָּ֥ט וּ֝צְדָקָ֗ה בְּיַעֲקֹ֤ב **׀** אַתָּ֬ה עָשִֽׂיתָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -26338,7 +26338,7 @@ Exalt the L rd our G d and bow down to His footstool [the Temple], for He is hol
 [https://torahapp.org/share/book/Psalms/r/99:6](https://torahapp.org/share/book/Psalms/r/99:6)
 
 
-מֹ֘שֶׁ֤ה וְאַהֲרֹ֨ן**׀** בְּֽכֹהֲנָ֗יו וּ֭שְׁמוּאֵל בְּקֹרְאֵ֣י שְׁמ֑וֹ קֹרִ֥אים אֶל־יְ֝הֹוָ֗ה וְה֣וּא יַעֲנֵֽם׃
+מֹ֘שֶׁ֤ה וְאַהֲרֹ֨ן **׀** בְּֽכֹהֲנָ֗יו וּ֭שְׁמוּאֵל בְּקֹרְאֵ֣י שְׁמ֑וֹ קֹרִ֥אים אֶל־יְ֝הֹוָ֗ה וְה֣וּא יַעֲנֵֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -26386,7 +26386,7 @@ O L rd our G d, You answered them. You were a forgiving G d to them [(for the si
 [https://torahapp.org/share/book/Psalms/r/99:9](https://torahapp.org/share/book/Psalms/r/99:9)
 
 
-רוֹמְמ֡וּ יְ֘הֹוָ֤ה אֱלֹהֵ֗ינוּ וְֽ֭הִשְׁתַּחֲווּ לְהַ֣ר קׇדְשׁ֑וֹ כִּי־קָ֝ד֗וֹשׁ יְהֹוָ֥ה אֱלֹהֵֽינוּ׃{פ}
+רוֹמְמ֡וּ יְ֘הֹוָ֤ה אֱלֹהֵ֗ינוּ וְֽ֭הִשְׁתַּחֲווּ לְהַ֣ר קׇדְשׁ֑וֹ כִּי־קָ֝ד֗וֹשׁ יְהֹוָ֥ה אֱלֹהֵֽינוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -26453,7 +26453,7 @@ Know [i.e., knowing] that the L rd, He is G d, [(rewarding those who serve Him, 
 [https://torahapp.org/share/book/Psalms/r/100:4](https://torahapp.org/share/book/Psalms/r/100:4)
 
 
-בֹּ֤אוּ שְׁעָרָ֨יו**׀** בְּתוֹדָ֗ה חֲצֵרֹתָ֥יו בִּתְהִלָּ֑ה הוֹדוּ־ל֝֗וֹ בָּרְכ֥וּ שְׁמֽוֹ׃
+בֹּ֤אוּ שְׁעָרָ֨יו **׀** בְּתוֹדָ֗ה חֲצֵרֹתָ֥יו בִּתְהִלָּ֑ה הוֹדוּ־ל֝֗וֹ בָּרְכ֥וּ שְׁמֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -26469,7 +26469,7 @@ Enter His gates with [an offering of] thanksgiving; His courts with praise. Prai
 [https://torahapp.org/share/book/Psalms/r/100:5](https://torahapp.org/share/book/Psalms/r/100:5)
 
 
-כִּי־ט֣וֹב יְ֭הֹוָה לְעוֹלָ֣ם חַסְדּ֑וֹ וְעַד־דֹּ֥ר וָ֝דֹ֗ר אֱמוּנָתֽוֹ׃{פ}
+כִּי־ט֣וֹב יְ֭הֹוָה לְעוֹלָ֣ם חַסְדּ֑וֹ וְעַד־דֹּ֥ר וָ֝דֹ֗ר אֱמוּנָתֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -26504,7 +26504,7 @@ Of David, a psalm. I shall sing Your justice [("Blessed is the righteous Judge")
 [https://torahapp.org/share/book/Psalms/r/101:2](https://torahapp.org/share/book/Psalms/r/101:2)
 
 
-אַשְׂכִּ֤ילָה**׀** בְּדֶ֬רֶךְ תָּמִ֗ים מָ֭תַי תָּב֣וֹא אֵלָ֑י אֶתְהַלֵּ֥ךְ בְּתׇם־לְ֝בָבִ֗י בְּקֶ֣רֶב בֵּיתִֽי׃
+אַשְׂכִּ֤ילָה **׀** בְּדֶ֬רֶךְ תָּמִ֗ים מָ֭תַי תָּב֣וֹא אֵלָ֑י אֶתְהַלֵּ֥ךְ בְּתׇם־לְ֝בָבִ֗י בְּקֶ֣רֶב בֵּיתִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -26520,7 +26520,7 @@ I shall set my heart upon the way of purity — When shall it come to me [to wal
 [https://torahapp.org/share/book/Psalms/r/101:3](https://torahapp.org/share/book/Psalms/r/101:3)
 
 
-לֹֽא־אָשִׁ֨ית**׀** לְנֶ֥גֶד עֵינַ֗י דְּֽבַר־בְּלִ֫יָּ֥עַל עֲשֹֽׂה־סֵטִ֥ים שָׂנֵ֑אתִי לֹ֖א יִדְבַּ֣ק בִּֽי׃
+לֹֽא־אָשִׁ֨ית **׀** לְנֶ֥גֶד עֵינַ֗י דְּֽבַר־בְּלִ֫יָּ֥עַל עֲשֹֽׂה־סֵטִ֥ים שָׂנֵ֑אתִי לֹ֖א יִדְבַּ֣ק בִּֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -26552,7 +26552,7 @@ The perverse heart shall depart from me; I shall not know evil.
 [https://torahapp.org/share/book/Psalms/r/101:5](https://torahapp.org/share/book/Psalms/r/101:5)
 
 
-(מלושני) [מְלׇשְׁנִ֬י] בַסֵּ֨תֶר**׀** רֵעֵהוּ֮ אוֹת֢וֹ אַ֫צְמִ֥ית גְּֽבַהּ־עֵ֭ינַיִם וּרְחַ֣ב לֵבָ֑ב אֹ֝ת֗וֹ לֹ֣א אוּכָֽל׃
+(מלושני) [מְלׇשְׁנִ֬י] בַסֵּ֨תֶר **׀** רֵעֵהוּ֮ אוֹת֢וֹ אַ֫צְמִ֥ית גְּֽבַהּ־עֵ֭ינַיִם וּרְחַ֣ב לֵבָ֑ב אֹ֝ת֗וֹ לֹ֣א אוּכָֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -26568,7 +26568,7 @@ He who slanders his friend in secret, him shall I cut off. The haughty of eye an
 [https://torahapp.org/share/book/Psalms/r/101:6](https://torahapp.org/share/book/Psalms/r/101:6)
 
 
-עֵינַ֤י**׀** בְּנֶֽאֶמְנֵי־אֶרֶץ֮ לָשֶׁ֢בֶת עִמָּ֫דִ֥י הֹ֭לֵךְ בְּדֶ֣רֶךְ תָּמִ֑ים ה֝֗וּא יְשָׁרְתֵֽנִי׃
+עֵינַ֤י **׀** בְּנֶֽאֶמְנֵי־אֶרֶץ֮ לָשֶׁ֢בֶת עִמָּ֫דִ֥י הֹ֭לֵךְ בְּדֶ֣רֶךְ תָּמִ֑ים ה֝֗וּא יְשָׁרְתֵֽנִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -26584,7 +26584,7 @@ My eyes are upon the faithful of the land, to sit with me. He who walks in the w
 [https://torahapp.org/share/book/Psalms/r/101:7](https://torahapp.org/share/book/Psalms/r/101:7)
 
 
-לֹֽא־יֵשֵׁ֨ב**׀** בְּקֶ֥רֶב בֵּיתִי֮ עֹשֵׂ֢ה רְמִ֫יָּ֥ה דֹּבֵ֥ר שְׁקָרִ֑ים לֹא־יִ֝כּ֗וֹן לְנֶ֣גֶד עֵינָֽי׃
+לֹֽא־יֵשֵׁ֨ב **׀** בְּקֶ֥רֶב בֵּיתִי֮ עֹשֵׂ֢ה רְמִ֫יָּ֥ה דֹּבֵ֥ר שְׁקָרִ֑ים לֹא־יִ֝כּ֗וֹן לְנֶ֣גֶד עֵינָֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -26600,7 +26600,7 @@ The worker of deceit shall not sit in the midst of my house. The speaker of lies
 [https://torahapp.org/share/book/Psalms/r/101:8](https://torahapp.org/share/book/Psalms/r/101:8)
 
 
-לַבְּקָרִ֗ים אַצְמִ֥ית כׇּל־רִשְׁעֵי־אָ֑רֶץ לְהַכְרִ֥ית מֵעִיר־יְ֝הֹוָ֗ה כׇּל־פֹּ֥עֲלֵי אָֽוֶן׃{פ}
+לַבְּקָרִ֗ים אַצְמִ֥ית כׇּל־רִשְׁעֵי־אָ֑רֶץ לְהַכְרִ֥ית מֵעִיר־יְ֝הֹוָ֗ה כׇּל־פֹּ֥עֲלֵי אָֽוֶן׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -26651,7 +26651,7 @@ O L rd, hear my prayer, and let my outcry come to You.
 [https://torahapp.org/share/book/Psalms/r/102:3](https://torahapp.org/share/book/Psalms/r/102:3)
 
 
-אַל־תַּסְתֵּ֬ר פָּנֶ֨יךָ**׀** מִמֶּנִּי֮ בְּי֢וֹם צַ֫ר־לִ֥י הַטֵּֽה־אֵלַ֥י אׇזְנֶ֑ךָ בְּי֥וֹם אֶ֝קְרָ֗א מַהֵ֥ר עֲנֵֽנִי׃
+אַל־תַּסְתֵּ֬ר פָּנֶ֨יךָ **׀** מִמֶּנִּי֮ בְּי֢וֹם צַ֫ר־לִ֥י הַטֵּֽה־אֵלַ֥י אׇזְנֶ֑ךָ בְּי֥וֹם אֶ֝קְרָ֗א מַהֵ֥ר עֲנֵֽנִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -26923,7 +26923,7 @@ This shall be written for the generation to come: so that a people yet unborn sh
 [https://torahapp.org/share/book/Psalms/r/102:20](https://torahapp.org/share/book/Psalms/r/102:20)
 
 
-כִּֽי־הִ֭שְׁקִיף מִמְּר֣וֹם קׇדְשׁ֑וֹ יְ֝הֹוָ֗ה מִשָּׁמַ֤יִם**׀** אֶל־אֶ֬רֶץ הִבִּֽיט׃
+כִּֽי־הִ֭שְׁקִיף מִמְּר֣וֹם קׇדְשׁ֑וֹ יְ֝הֹוָ֗ה מִשָּׁמַ֤יִם **׀** אֶל־אֶ֬רֶץ הִבִּֽיט׃
 
 
 **The Koren Jerusalem Bible:**
@@ -27035,7 +27035,7 @@ You founded the earth of yore; the heavens are the work of Your hands.
 [https://torahapp.org/share/book/Psalms/r/102:27](https://torahapp.org/share/book/Psalms/r/102:27)
 
 
-הֵ֤מָּה**׀** יֹאבֵדוּ֮ וְאַתָּ֢ה תַ֫עֲמֹ֥ד וְ֭כֻלָּם כַּבֶּ֣גֶד יִבְל֑וּ כַּלְּב֖וּשׁ תַּחֲלִיפֵ֣ם וְֽיַחֲלֹֽפוּ׃
+הֵ֤מָּה **׀** יֹאבֵדוּ֮ וְאַתָּ֢ה תַ֫עֲמֹ֥ד וְ֭כֻלָּם כַּבֶּ֣גֶד יִבְל֑וּ כַּלְּב֖וּשׁ תַּחֲלִיפֵ֣ם וְֽיַחֲלֹֽפוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -27067,7 +27067,7 @@ But You are He [(who endures always)], and Your years will never end.
 [https://torahapp.org/share/book/Psalms/r/102:29](https://torahapp.org/share/book/Psalms/r/102:29)
 
 
-בְּנֵֽי־עֲבָדֶ֥יךָ יִשְׁכּ֑וֹנוּ וְ֝זַרְעָ֗ם לְפָנֶ֥יךָ יִכּֽוֹן׃{פ}
+בְּנֵֽי־עֲבָדֶ֥יךָ יִשְׁכּ֑וֹנוּ וְ֝זַרְעָ֗ם לְפָנֶ֥יךָ יִכּֽוֹן׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -27086,7 +27086,7 @@ The sons of Your servants [(the patriarchs)] will dwell [in the land]; and their
 [https://torahapp.org/share/book/Psalms/r/103:1](https://torahapp.org/share/book/Psalms/r/103:1)
 
 
-לְדָוִ֨ד**׀** בָּרְכִ֣י נַ֭פְשִׁי אֶת־יְהֹוָ֑ה וְכׇל־קְ֝רָבַ֗י אֶת־שֵׁ֥ם קׇדְשֽׁוֹ׃
+לְדָוִ֨ד **׀** בָּרְכִ֣י נַ֭פְשִׁי אֶת־יְהֹוָ֑ה וְכׇל־קְ֝רָבַ֗י אֶת־שֵׁ֥ם קׇדְשֽׁוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -27342,7 +27342,7 @@ For a "wind" [of illness] passes over him and he is no more, and his place no lo
 [https://torahapp.org/share/book/Psalms/r/103:17](https://torahapp.org/share/book/Psalms/r/103:17)
 
 
-וְחֶ֤סֶד יְהֹוָ֨ה**׀** מֵעוֹלָ֣ם וְעַד־ע֭וֹלָם עַל־יְרֵאָ֑יו וְ֝צִדְקָת֗וֹ לִבְנֵ֥י בָנִֽים׃
+וְחֶ֤סֶד יְהֹוָ֨ה **׀** מֵעוֹלָ֣ם וְעַד־ע֭וֹלָם עַל־יְרֵאָ֑יו וְ֝צִדְקָת֗וֹ לִבְנֵ֥י בָנִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -27422,7 +27422,7 @@ Bless the L rd all of His hosts, His ministers, the doers of His will.
 [https://torahapp.org/share/book/Psalms/r/103:22](https://torahapp.org/share/book/Psalms/r/103:22)
 
 
-בָּרְכ֤וּ יְהֹוָ֨ה**׀** כׇּֽל־מַעֲשָׂ֗יו בְּכׇל־מְקֹמ֥וֹת מֶמְשַׁלְתּ֑וֹ בָּרְכִ֥י נַ֝פְשִׁ֗י אֶת־יְהֹוָֽה׃{פ}
+בָּרְכ֤וּ יְהֹוָ֨ה **׀** כׇּֽל־מַעֲשָׂ֗יו בְּכׇל־מְקֹמ֥וֹת מֶמְשַׁלְתּ֑וֹ בָּרְכִ֥י נַ֝פְשִׁ֗י אֶת־יְהֹוָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -27553,7 +27553,7 @@ At Your rebuke [viz. Genesis 1:9], they [the waters] fled; at the sound of Your 
 [https://torahapp.org/share/book/Psalms/r/104:8](https://torahapp.org/share/book/Psalms/r/104:8)
 
 
-יַעֲל֣וּ הָ֭רִים יֵרְד֣וּ בְקָע֑וֹת אֶל־מְ֝ק֗וֹם זֶ֤ה**׀** יָסַ֬דְתָּ לָהֶֽם׃
+יַעֲל֣וּ הָ֭רִים יֵרְד֣וּ בְקָע֑וֹת אֶל־מְ֝ק֗וֹם זֶ֤ה **׀** יָסַ֬דְתָּ לָהֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -27649,7 +27649,7 @@ He waters mountains from His heights [(the clouds)]. From the fruit of Your work
 [https://torahapp.org/share/book/Psalms/r/104:14](https://torahapp.org/share/book/Psalms/r/104:14)
 
 
-מַצְמִ֤יחַ חָצִ֨יר**׀** לַבְּהֵמָ֗ה וְ֭עֵשֶׂב לַעֲבֹדַ֣ת הָאָדָ֑ם לְה֥וֹצִיא לֶ֝֗חֶם מִן־הָאָֽרֶץ׃
+מַצְמִ֤יחַ חָצִ֨יר **׀** לַבְּהֵמָ֗ה וְ֭עֵשֶׂב לַעֲבֹדַ֣ת הָאָדָ֑ם לְה֥וֹצִיא לֶ֝֗חֶם מִן־הָאָֽרֶץ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -27665,7 +27665,7 @@ He makes sprout grass for the beast and herb for the work of man, to bring forth
 [https://torahapp.org/share/book/Psalms/r/104:15](https://torahapp.org/share/book/Psalms/r/104:15)
 
 
-וְיַ֤יִן**׀** יְשַׂמַּ֬ח לְֽבַב־אֱנ֗וֹשׁ לְהַצְהִ֣יל פָּנִ֣ים מִשָּׁ֑מֶן וְ֝לֶ֗חֶם לְֽבַב־אֱנ֥וֹשׁ יִסְעָֽד׃
+וְיַ֤יִן **׀** יְשַׂמַּ֬ח לְֽבַב־אֱנ֗וֹשׁ לְהַצְהִ֣יל פָּנִ֣ים מִשָּׁ֑מֶן וְ֝לֶ֗חֶם לְֽבַב־אֱנ֥וֹשׁ יִסְעָֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -27809,7 +27809,7 @@ A man [then] goes out to his work and to his labor until evening.
 [https://torahapp.org/share/book/Psalms/r/104:24](https://torahapp.org/share/book/Psalms/r/104:24)
 
 
-מָה־רַבּ֬וּ מַעֲשֶׂ֨יךָ**׀** יְֽהֹוָ֗ה כֻּ֭לָּם בְּחׇכְמָ֣ה עָשִׂ֑יתָ מָלְאָ֥ה הָ֝אָ֗רֶץ קִנְיָנֶֽךָ׃
+מָה־רַבּ֬וּ מַעֲשֶׂ֨יךָ **׀** יְֽהֹוָ֗ה כֻּ֭לָּם בְּחׇכְמָ֣ה עָשִׂ֑יתָ מָלְאָ֥ה הָ֝אָ֗רֶץ קִנְיָנֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -27825,7 +27825,7 @@ How vast are Your works, O L rd. You have wrought all in wisdom; the earth is fu
 [https://torahapp.org/share/book/Psalms/r/104:25](https://torahapp.org/share/book/Psalms/r/104:25)
 
 
-זֶ֤ה**׀** הַיָּ֥ם גָּדוֹל֮ וּרְחַ֢ב יָ֫דָ֥יִם שָֽׁם־רֶ֭מֶשׂ וְאֵ֣ין מִסְפָּ֑ר חַיּ֥וֹת קְ֝טַנּ֗וֹת עִם־גְּדֹלֽוֹת׃
+זֶ֤ה **׀** הַיָּ֥ם גָּדוֹל֮ וּרְחַ֢ב יָ֫דָ֥יִם שָֽׁם־רֶ֭מֶשׂ וְאֵ֣ין מִסְפָּ֑ר חַיּ֥וֹת קְ֝טַנּ֗וֹת עִם־גְּדֹלֽוֹת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -27985,7 +27985,7 @@ My plaint shall be sweet to Him; I shall rejoice in the L rd.
 [https://torahapp.org/share/book/Psalms/r/104:35](https://torahapp.org/share/book/Psalms/r/104:35)
 
 
-יִתַּ֤מּוּ חַטָּאִ֨ים**׀** מִן־הָאָ֡רֶץ וּרְשָׁעִ֤ים**׀** ע֤וֹד אֵינָ֗ם בָּרְכִ֣י נַ֭פְשִׁי אֶת־יְהֹוָ֗ה הַֽלְלוּ־יָֽהּ׃{פ}
+יִתַּ֤מּוּ חַטָּאִ֨ים **׀** מִן־הָאָ֡רֶץ וּרְשָׁעִ֤ים **׀** ע֤וֹד אֵינָ֗ם בָּרְכִ֣י נַ֭פְשִׁי אֶת־יְהֹוָ֗ה הַֽלְלוּ־יָֽהּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -28036,7 +28036,7 @@ Sing to Him; play to Him. Recount all of His wonders.
 [https://torahapp.org/share/book/Psalms/r/105:3](https://torahapp.org/share/book/Psalms/r/105:3)
 
 
-הִֽ֭תְהַלְלוּ בְּשֵׁ֣ם קׇדְשׁ֑וֹ יִ֝שְׂמַ֗ח לֵ֤ב**׀** מְבַקְשֵׁ֬י יְהֹוָֽה׃
+הִֽ֭תְהַלְלוּ בְּשֵׁ֣ם קׇדְשׁ֑וֹ יִ֝שְׂמַ֗ח לֵ֤ב **׀** מְבַקְשֵׁ֬י יְהֹוָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -28708,7 +28708,7 @@ And He gave them the lands of the nations and caused them to inherit the toil of
 [https://torahapp.org/share/book/Psalms/r/105:45](https://torahapp.org/share/book/Psalms/r/105:45)
 
 
-בַּעֲב֤וּר**׀** יִשְׁמְר֣וּ חֻ֭קָּיו וְתוֹרֹתָ֥יו יִנְצֹ֗רוּ הַֽלְלוּ־יָֽהּ׃{פ}
+בַּעֲב֤וּר **׀** יִשְׁמְר֣וּ חֻ֭קָּיו וְתוֹרֹתָ֥יו יִנְצֹ֗רוּ הַֽלְלוּ־יָֽהּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -28727,7 +28727,7 @@ So that they keep His statutes and heed His laws, Hallelukah!
 [https://torahapp.org/share/book/Psalms/r/106:1](https://torahapp.org/share/book/Psalms/r/106:1)
 
 
-הַ֥לְלוּ־יָ֨הּ**׀** הוֹד֣וּ לַיהֹוָ֣ה כִּי־ט֑וֹב כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ׃
+הַ֥לְלוּ־יָ֨הּ **׀** הוֹד֣וּ לַיהֹוָ֣ה כִּי־ט֑וֹב כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -28791,7 +28791,7 @@ Remember me, O L rd, when You favor Your people; visit me [with good] upon Your 
 [https://torahapp.org/share/book/Psalms/r/106:5](https://torahapp.org/share/book/Psalms/r/106:5)
 
 
-לִרְא֤וֹת**׀** בְּט֘וֹבַ֤ת בְּחִירֶ֗יךָ לִ֭שְׂמֹחַ בְּשִׂמְחַ֣ת גּוֹיֶ֑ךָ לְ֝הִתְהַלֵּ֗ל עִם־נַחֲלָתֶֽךָ׃
+לִרְא֤וֹת **׀** בְּט֘וֹבַ֤ת בְּחִירֶ֗יךָ לִ֭שְׂמֹחַ בְּשִׂמְחַ֣ת גּוֹיֶ֑ךָ לְ֝הִתְהַלֵּ֗ל עִם־נַחֲלָתֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -28823,7 +28823,7 @@ We sinned with [i.e., as did] our fathers; we transgressed and were wicked.
 [https://torahapp.org/share/book/Psalms/r/106:7](https://torahapp.org/share/book/Psalms/r/106:7)
 
 
-אֲב֘וֹתֵ֤ינוּ בְמִצְרַ֨יִם**׀** לֹא־הִשְׂכִּ֬ילוּ נִפְלְאוֹתֶ֗יךָ לֹ֣א זָ֭כְרוּ אֶת־רֹ֣ב חֲסָדֶ֑יךָ וַיַּמְר֖וּ עַל־יָ֣ם בְּיַם־סֽוּף׃
+אֲב֘וֹתֵ֤ינוּ בְמִצְרַ֨יִם **׀** לֹא־הִשְׂכִּ֬ילוּ נִפְלְאוֹתֶ֗יךָ לֹ֣א זָ֭כְרוּ אֶת־רֹ֣ב חֲסָדֶ֑יךָ וַיַּמְר֖וּ עַל־יָ֣ם בְּיַם־סֽוּף׃
 
 
 **The Koren Jerusalem Bible:**
@@ -29463,7 +29463,7 @@ And He rendered them [objects of] compassion before all of their captors.
 [https://torahapp.org/share/book/Psalms/r/106:47](https://torahapp.org/share/book/Psalms/r/106:47)
 
 
-הֽוֹשִׁיעֵ֨נוּ**׀** יְ֘הֹוָ֤ה אֱלֹהֵ֗ינוּ וְקַבְּצֵנוּ֮ מִֽן־הַגּ֫וֹיִ֥ם לְ֭הֹדוֹת לְשֵׁ֣ם קׇדְשֶׁ֑ךָ לְ֝הִשְׁתַּבֵּ֗חַ בִּתְהִלָּתֶֽךָ׃
+הֽוֹשִׁיעֵ֨נוּ **׀** יְ֘הֹוָ֤ה אֱלֹהֵ֗ינוּ וְקַבְּצֵנוּ֮ מִֽן־הַגּ֫וֹיִ֥ם לְ֭הֹדוֹת לְשֵׁ֣ם קׇדְשֶׁ֑ךָ לְ֝הִשְׁתַּבֵּ֗חַ בִּתְהִלָּתֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -29479,7 +29479,7 @@ Save us, O Lord our God, and gather us from among the nations, to give thanks to
 [https://torahapp.org/share/book/Psalms/r/106:48](https://torahapp.org/share/book/Psalms/r/106:48)
 
 
-בָּ֤רֽוּךְ־יְהֹוָ֨ה אֱלֹהֵ֪י יִשְׂרָאֵ֡ל מִן־הָ֤עוֹלָ֨ם**׀** וְעַ֬ד הָעוֹלָ֗ם וְאָמַ֖ר כׇּל־הָעָ֥ם אָמֵ֗ן הַֽלְלוּ־יָֽהּ׃
+בָּ֤רֽוּךְ־יְהֹוָ֨ה אֱלֹהֵ֪י יִשְׂרָאֵ֡ל מִן־הָ֤עוֹלָ֨ם **׀** וְעַ֬ד הָעוֹלָ֗ם וְאָמַ֖ר כׇּל־הָעָ֥ם אָמֵ֗ן הַֽלְלוּ־יָֽהּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -29850,7 +29850,7 @@ And they shall slaughter offerings of thanksgiving and tell of His deeds in song
 [https://torahapp.org/share/book/Psalms/r/107:23](https://torahapp.org/share/book/Psalms/r/107:23)
 
 
-׆יוֹרְדֵ֣י הַ֭יָּם בׇּאֳנִיּ֑וֹת עֹשֵׂ֥י מְ֝לָאכָ֗ה בְּמַ֣יִם רַבִּֽים׃
+׆ יוֹרְדֵ֣י הַ֭יָּם בׇּאֳנִיּ֑וֹת עֹשֵׂ֥י מְ֝לָאכָ֗ה בְּמַ֣יִם רַבִּֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -29866,7 +29866,7 @@ They that go down to the sea in ships, that do business in great waters;
 [https://torahapp.org/share/book/Psalms/r/107:24](https://torahapp.org/share/book/Psalms/r/107:24)
 
 
-׆הֵ֣מָּה רָ֭אוּ מַעֲשֵׂ֣י יְהֹוָ֑ה וְ֝נִפְלְאוֹתָ֗יו בִּמְצוּלָֽה׃
+׆ הֵ֣מָּה רָ֭אוּ מַעֲשֵׂ֣י יְהֹוָ֑ה וְ֝נִפְלְאוֹתָ֗יו בִּמְצוּלָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -29882,7 +29882,7 @@ They have seen the work of the L rd and His wonders in the deep.
 [https://torahapp.org/share/book/Psalms/r/107:25](https://torahapp.org/share/book/Psalms/r/107:25)
 
 
-׆וַיֹּ֗אמֶר וַֽ֭יַּעֲמֵד ר֣וּחַ סְעָרָ֑ה וַתְּרוֹמֵ֥ם גַּלָּֽיו׃
+׆ וַיֹּ֗אמֶר וַֽ֭יַּעֲמֵד ר֣וּחַ סְעָרָ֑ה וַתְּרוֹמֵ֥ם גַּלָּֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -29898,7 +29898,7 @@ He speaks and raises up a tempest, and it lifts its waves.
 [https://torahapp.org/share/book/Psalms/r/107:26](https://torahapp.org/share/book/Psalms/r/107:26)
 
 
-׆יַעֲל֣וּ שָׁ֭מַיִם יֵרְד֣וּ תְהוֹמ֑וֹת נַ֝פְשָׁ֗ם בְּרָעָ֥ה תִתְמוֹגָֽג׃
+׆ יַעֲל֣וּ שָׁ֭מַיִם יֵרְד֣וּ תְהוֹמ֑וֹת נַ֝פְשָׁ֗ם בְּרָעָ֥ה תִתְמוֹגָֽג׃
 
 
 **The Koren Jerusalem Bible:**
@@ -29914,7 +29914,7 @@ They [the mariners] ascend to the skies; they descend to the depths. Their souls
 [https://torahapp.org/share/book/Psalms/r/107:27](https://torahapp.org/share/book/Psalms/r/107:27)
 
 
-׆יָח֣וֹגּוּ וְ֭יָנוּעוּ כַּשִּׁכּ֑וֹר וְכׇל־חׇ֝כְמָתָ֗ם תִּתְבַּלָּֽע׃
+׆ יָח֣וֹגּוּ וְ֭יָנוּעוּ כַּשִּׁכּ֑וֹר וְכׇל־חׇ֝כְמָתָ֗ם תִּתְבַּלָּֽע׃
 
 
 **The Koren Jerusalem Bible:**
@@ -29930,7 +29930,7 @@ They break and sway as a drunkard, all of their wisdom swallowed up.
 [https://torahapp.org/share/book/Psalms/r/107:28](https://torahapp.org/share/book/Psalms/r/107:28)
 
 
-׆וַיִּצְעֲק֣וּ אֶל־יְ֭הֹוָה בַּצַּ֣ר לָהֶ֑ם וּֽ֝מִמְּצ֥וּקֹתֵיהֶ֗ם יוֹצִיאֵֽם׃
+׆ וַיִּצְעֲק֣וּ אֶל־יְ֭הֹוָה בַּצַּ֣ר לָהֶ֑ם וּֽ֝מִמְּצ֥וּקֹתֵיהֶ֗ם יוֹצִיאֵֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -30122,7 +30122,7 @@ When they are diminished and brought low through oppression, affliction, and sor
 [https://torahapp.org/share/book/Psalms/r/107:40](https://torahapp.org/share/book/Psalms/r/107:40)
 
 
-׆שֹׁפֵ֣ךְ בּ֭וּז עַל־נְדִיבִ֑ים וַ֝יַּתְעֵ֗ם בְּתֹ֣הוּ לֹא־דָֽרֶךְ׃
+׆ שֹׁפֵ֣ךְ בּ֭וּז עַל־נְדִיבִ֑ים וַ֝יַּתְעֵ֗ם בְּתֹ֣הוּ לֹא־דָֽרֶךְ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -30170,7 +30170,7 @@ The just will see [this] and rejoice, and all [men of] wrong will close their mo
 [https://torahapp.org/share/book/Psalms/r/107:43](https://torahapp.org/share/book/Psalms/r/107:43)
 
 
-מִי־חָכָ֥ם וְיִשְׁמׇר־אֵ֑לֶּה וְ֝יִתְבּוֹנְנ֗וּ חַֽסְדֵ֥י יְהֹוָֽה׃{פ}
+מִי־חָכָ֥ם וְיִשְׁמׇר־אֵ֑לֶּה וְ֝יִתְבּוֹנְנ֗וּ חַֽסְדֵ֥י יְהֹוָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -30237,7 +30237,7 @@ Awake [me] O psaltery and harp — I shall awake the dawn [(unlike other kings, 
 [https://torahapp.org/share/book/Psalms/r/108:4](https://torahapp.org/share/book/Psalms/r/108:4)
 
 
-אוֹדְךָ֖ בָעַמִּ֥ים׀יְהֹוָ֑ה וַ֝אֲזַמֶּרְךָ֗ בַּלְאֻמִּֽים׃
+אוֹדְךָ֖ בָעַמִּ֥ים ׀ יְהֹוָ֑ה וַ֝אֲזַמֶּרְךָ֗ בַּלְאֻמִּֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -30301,7 +30301,7 @@ So that Your loved ones be rescued. Save [them] with Your right hand, and answer
 [https://torahapp.org/share/book/Psalms/r/108:8](https://torahapp.org/share/book/Psalms/r/108:8)
 
 
-אֱלֹהִ֤ים**׀** דִּבֶּ֥ר בְּקׇדְשׁ֗וֹ אֶ֫עְלֹ֥זָה אֲחַלְּקָ֥ה שְׁכֶ֑ם וְעֵ֖מֶק סֻכּ֣וֹת אֲמַדֵּֽד׃
+אֱלֹהִ֤ים **׀** דִּבֶּ֥ר בְּקׇדְשׁ֗וֹ אֶ֫עְלֹ֥זָה אֲחַלְּקָ֥ה שְׁכֶ֑ם וְעֵ֖מֶק סֻכּ֣וֹת אֲמַדֵּֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -30317,7 +30317,7 @@ G d spoke [through the prophets] in His holy spirit [that] I would [reign and] r
 [https://torahapp.org/share/book/Psalms/r/108:9](https://torahapp.org/share/book/Psalms/r/108:9)
 
 
-לִ֤י גִלְעָ֨ד**׀** לִ֤י מְנַשֶּׁ֗ה וְ֭אֶפְרַיִם מָע֣וֹז רֹאשִׁ֑י יְ֝הוּדָ֗ה מְחֹקְקִֽי׃
+לִ֤י גִלְעָ֨ד **׀** לִ֤י מְנַשֶּׁ֗ה וְ֭אֶפְרַיִם מָע֣וֹז רֹאשִׁ֑י יְ֝הוּדָ֗ה מְחֹקְקִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -30333,7 +30333,7 @@ Mine is Gilad, and mine is Menasheh; Ephraim is the strength of my head; Yehudah
 [https://torahapp.org/share/book/Psalms/r/108:10](https://torahapp.org/share/book/Psalms/r/108:10)
 
 
-מוֹאָ֤ב**׀** סִ֬יר רַחְצִ֗י עַל־אֱ֭דוֹם אַשְׁלִ֣יךְ נַעֲלִ֑י עֲלֵי־פְ֝לֶ֗שֶׁת אֶתְרוֹעָֽע׃
+מוֹאָ֤ב **׀** סִ֬יר רַחְצִ֗י עַל־אֱ֭דוֹם אַשְׁלִ֣יךְ נַעֲלִ֑י עֲלֵי־פְ֝לֶ֗שֶׁת אֶתְרוֹעָֽע׃
 
 
 **The Koren Jerusalem Bible:**
@@ -30397,7 +30397,7 @@ Give to us succor from the oppressor; for vain is the salvation of man.
 [https://torahapp.org/share/book/Psalms/r/108:14](https://torahapp.org/share/book/Psalms/r/108:14)
 
 
-בֵּאלֹהִ֥ים נַֽעֲשֶׂה־חָ֑יִל וְ֝ה֗וּא יָב֥וּס צָרֵֽינוּ׃{פ}
+בֵּאלֹהִ֥ים נַֽעֲשֶׂה־חָ֑יִל וְ֝ה֗וּא יָב֥וּס צָרֵֽינוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -30624,7 +30624,7 @@ Let his [his son's] end be cut off; in the next generation, let their names be e
 [https://torahapp.org/share/book/Psalms/r/109:14](https://torahapp.org/share/book/Psalms/r/109:14)
 
 
-יִזָּכֵ֤ר**׀** עֲוֺ֣ן אֲ֭בֹתָיו אֶל־יְהֹוָ֑ה וְחַטַּ֥את אִ֝מּ֗וֹ אַל־תִּמָּֽח׃
+יִזָּכֵ֤ר **׀** עֲוֺ֣ן אֲ֭בֹתָיו אֶל־יְהֹוָ֑ה וְחַטַּ֥את אִ֝מּ֗וֹ אַל־תִּמָּֽח׃
 
 
 **The Koren Jerusalem Bible:**
@@ -30656,7 +30656,7 @@ Let them [these sins] ever be before the L rd, and let their remembrance [(that 
 [https://torahapp.org/share/book/Psalms/r/109:16](https://torahapp.org/share/book/Psalms/r/109:16)
 
 
-יַ֗עַן אֲשֶׁ֤ר**׀** לֹ֥א זָכַר֮ עֲשׂ֢וֹת חָ֥֫סֶד וַיִּרְדֹּ֡ף אִישׁ־עָנִ֣י וְ֭אֶבְיוֹן וְנִכְאֵ֨ה לֵבָ֬ב לְמוֹתֵֽת׃
+יַ֗עַן אֲשֶׁ֤ר **׀** לֹ֥א זָכַר֮ עֲשׂ֢וֹת חָ֥֫סֶד וַיִּרְדֹּ֡ף אִישׁ־עָנִ֣י וְ֭אֶבְיוֹן וְנִכְאֵ֨ה לֵבָ֬ב לְמוֹתֵֽת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -30736,7 +30736,7 @@ This is [the recompense for] the acts of my haters from the L rd, and [that of] 
 [https://torahapp.org/share/book/Psalms/r/109:21](https://torahapp.org/share/book/Psalms/r/109:21)
 
 
-וְאַתָּ֤ה**׀** יֱ֘הֹוִ֤ה אֲדֹנָ֗י עֲֽשֵׂה־אִ֭תִּי לְמַ֣עַן שְׁמֶ֑ךָ כִּי־ט֥וֹב חַ֝סְדְּךָ֗ הַצִּילֵֽנִי׃
+וְאַתָּ֤ה **׀** יֱ֘הֹוִ֤ה אֲדֹנָ֗י עֲֽשֵׂה־אִ֭תִּי לְמַ֣עַן שְׁמֶ֑ךָ כִּי־ט֥וֹב חַ֝סְדְּךָ֗ הַצִּילֵֽנִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -30800,7 +30800,7 @@ My knees failed with fasting; my flesh withered of fat.
 [https://torahapp.org/share/book/Psalms/r/109:25](https://torahapp.org/share/book/Psalms/r/109:25)
 
 
-וַאֲנִ֤י**׀** הָיִ֣יתִי חֶרְפָּ֣ה לָהֶ֑ם יִ֝רְא֗וּנִי יְנִיע֥וּן רֹאשָֽׁם׃
+וַאֲנִ֤י **׀** הָיִ֣יתִי חֶרְפָּ֣ה לָהֶ֑ם יִ֝רְא֗וּנִי יְנִיע֥וּן רֹאשָֽׁם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -30848,7 +30848,7 @@ Let them know that this is Your hand that You, O L rd, have done it.
 [https://torahapp.org/share/book/Psalms/r/109:28](https://torahapp.org/share/book/Psalms/r/109:28)
 
 
-יְקַֽלְלוּ־הֵמָּה֮ וְאַתָּ֢ה תְבָ֫רֵ֥ךְ קָ֤מוּ**׀** וַיֵּבֹ֗שׁוּ וְֽעַבְדְּךָ֥ יִשְׂמָֽח׃
+יְקַֽלְלוּ־הֵמָּה֮ וְאַתָּ֢ה תְבָ֫רֵ֥ךְ קָ֤מוּ **׀** וַיֵּבֹ֗שׁוּ וְֽעַבְדְּךָ֥ יִשְׂמָֽח׃
 
 
 **The Koren Jerusalem Bible:**
@@ -30896,7 +30896,7 @@ I will thank the L rd greatly with my mouth; in the midst of a multitude I will 
 [https://torahapp.org/share/book/Psalms/r/109:31](https://torahapp.org/share/book/Psalms/r/109:31)
 
 
-כִּֽי־יַ֭עֲמֹד לִימִ֣ין אֶבְי֑וֹן לְ֝הוֹשִׁ֗יעַ מִשֹּׁפְטֵ֥י נַפְשֽׁוֹ׃{פ}
+כִּֽי־יַ֭עֲמֹד לִימִ֣ין אֶבְי֑וֹן לְ֝הוֹשִׁ֗יעַ מִשֹּׁפְטֵ֥י נַפְשֽׁוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -30915,7 +30915,7 @@ For He stands at the right of the poor one, to save him from the condemners of h
 [https://torahapp.org/share/book/Psalms/r/110:1](https://torahapp.org/share/book/Psalms/r/110:1)
 
 
-לְדָוִ֗ד מִ֫זְמ֥וֹר נְאֻ֤ם יְהֹוָ֨ה**׀** לַֽאדֹנִ֗י שֵׁ֥ב לִֽימִינִ֑י עַד־אָשִׁ֥ית אֹ֝יְבֶ֗יךָ הֲדֹ֣ם לְרַגְלֶֽיךָ׃
+לְדָוִ֗ד מִ֫זְמ֥וֹר נְאֻ֤ם יְהֹוָ֨ה **׀** לַֽאדֹנִ֗י שֵׁ֥ב לִֽימִינִ֑י עַד־אָשִׁ֥ית אֹ֝יְבֶ֗יךָ הֲדֹ֣ם לְרַגְלֶֽיךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -30963,7 +30963,7 @@ Your people [will come] willingly [to join you] on the day of [(gathering)] your
 [https://torahapp.org/share/book/Psalms/r/110:4](https://torahapp.org/share/book/Psalms/r/110:4)
 
 
-נִשְׁבַּ֤ע יְהֹוָ֨ה**׀** וְלֹ֥א יִנָּחֵ֗ם אַתָּֽה־כֹהֵ֥ן לְעוֹלָ֑ם עַל־דִּ֝בְרָתִ֗י מַלְכִּי־צֶֽדֶק׃
+נִשְׁבַּ֤ע יְהֹוָ֨ה **׀** וְלֹ֥א יִנָּחֵ֗ם אַתָּֽה־כֹהֵ֥ן לְעוֹלָ֑ם עַל־דִּ֝בְרָתִ֗י מַלְכִּי־צֶֽדֶק׃
 
 
 **The Koren Jerusalem Bible:**
@@ -31011,7 +31011,7 @@ He will mete out justice to the nations [(Egypt, viz. Genesis 15:14)]. [He will 
 [https://torahapp.org/share/book/Psalms/r/110:7](https://torahapp.org/share/book/Psalms/r/110:7)
 
 
-מִ֭נַּחַל בַּדֶּ֣רֶךְ יִשְׁתֶּ֑ה עַל־כֵּ֝֗ן יָרִ֥ים רֹֽאשׁ׃{פ}
+מִ֭נַּחַל בַּדֶּ֣רֶךְ יִשְׁתֶּ֑ה עַל־כֵּ֝֗ן יָרִ֥ים רֹֽאשׁ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -31030,7 +31030,7 @@ From the river [Nile] on the way [(where Pharaoh walked)] did he drink [(having 
 [https://torahapp.org/share/book/Psalms/r/111:1](https://torahapp.org/share/book/Psalms/r/111:1)
 
 
-הַ֥לְלוּ־יָ֨הּ**׀** אוֹדֶ֣ה יְ֭הֹוָה בְּכׇל־לֵבָ֑ב בְּס֖וֹד יְשָׁרִ֣ים וְעֵדָֽה׃
+הַ֥לְלוּ־יָ֨הּ **׀** אוֹדֶ֣ה יְ֭הֹוָה בְּכׇל־לֵבָ֑ב בְּס֖וֹד יְשָׁרִ֣ים וְעֵדָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -31158,7 +31158,7 @@ They are founded [in strength (i.e., they are strengthened by punishments, exhor
 [https://torahapp.org/share/book/Psalms/r/111:9](https://torahapp.org/share/book/Psalms/r/111:9)
 
 
-פְּד֤וּת**׀** שָׁ֘לַ֤ח לְעַמּ֗וֹ צִוָּֽה־לְעוֹלָ֥ם בְּרִית֑וֹ קָד֖וֹשׁ וְנוֹרָ֣א שְׁמֽוֹ׃
+פְּד֤וּת **׀** שָׁ֘לַ֤ח לְעַמּ֗וֹ צִוָּֽה־לְעוֹלָ֥ם בְּרִית֑וֹ קָד֖וֹשׁ וְנוֹרָ֣א שְׁמֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -31174,7 +31174,7 @@ Redemption has He sent for His people, [for] He has commanded His covenant forev
 [https://torahapp.org/share/book/Psalms/r/111:10](https://torahapp.org/share/book/Psalms/r/111:10)
 
 
-רֵ֘אשִׁ֤ית חׇכְמָ֨ה**׀** יִרְאַ֬ת יְהֹוָ֗ה שֵׂ֣כֶל ט֭וֹב לְכׇל־עֹֽשֵׂיהֶ֑ם תְּ֝הִלָּת֗וֹ עֹמֶ֥דֶת לָעַֽד׃{פ}
+רֵ֘אשִׁ֤ית חׇכְמָ֨ה **׀** יִרְאַ֬ת יְהֹוָ֗ה שֵׂ֣כֶל ט֭וֹב לְכׇל־עֹֽשֵׂיהֶ֑ם תְּ֝הִלָּת֗וֹ עֹמֶ֥דֶת לָעַֽד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -31193,7 +31193,7 @@ The beginning of wisdom is fear of the L rd. [It shall be accounted] goodly wisd
 [https://torahapp.org/share/book/Psalms/r/112:1](https://torahapp.org/share/book/Psalms/r/112:1)
 
 
-הַ֥לְלוּ־יָ֨הּ**׀** אַשְׁרֵי־אִ֭ישׁ יָרֵ֣א אֶת־יְהֹוָ֑ה בְּ֝מִצְוֺתָ֗יו חָפֵ֥ץ מְאֹֽד׃
+הַ֥לְלוּ־יָ֨הּ **׀** אַשְׁרֵי־אִ֭ישׁ יָרֵ֣א אֶת־יְהֹוָ֑ה בְּ֝מִצְוֺתָ֗יו חָפֵ֥ץ מְאֹֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -31321,7 +31321,7 @@ His heart shall be secure [in the L rd], without fear, until he beholds [the dis
 [https://torahapp.org/share/book/Psalms/r/112:9](https://torahapp.org/share/book/Psalms/r/112:9)
 
 
-פִּזַּ֤ר**׀** נָ֘תַ֤ן לָאֶבְיוֹנִ֗ים צִ֭דְקָתוֹ עֹמֶ֣דֶת לָעַ֑ד קַ֝רְנ֗וֹ תָּר֥וּם בְּכָבֽוֹד׃
+פִּזַּ֤ר **׀** נָ֘תַ֤ן לָאֶבְיוֹנִ֗ים צִ֭דְקָתוֹ עֹמֶ֣דֶת לָעַ֑ד קַ֝רְנ֗וֹ תָּר֥וּם בְּכָבֽוֹד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -31337,7 +31337,7 @@ He has distributed freely, he has given to the poor; his righteousness endures f
 [https://torahapp.org/share/book/Psalms/r/112:10](https://torahapp.org/share/book/Psalms/r/112:10)
 
 
-רָ֘שָׁ֤ע יִרְאֶ֨ה**׀** וְכָעָ֗ס שִׁנָּ֣יו יַחֲרֹ֣ק וְנָמָ֑ס תַּאֲוַ֖ת רְשָׁעִ֣ים תֹּאבֵֽד׃{פ}
+רָ֘שָׁ֤ע יִרְאֶ֨ה **׀** וְכָעָ֗ס שִׁנָּ֣יו יַחֲרֹ֣ק וְנָמָ֑ס תַּאֲוַ֖ת רְשָׁעִ֣ים תֹּאבֵֽד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -31356,7 +31356,7 @@ The evil one shall look on and fume; he shall gnash his teeth and [his heart sha
 [https://torahapp.org/share/book/Psalms/r/113:1](https://torahapp.org/share/book/Psalms/r/113:1)
 
 
-הַ֥לְלוּ־יָ֨הּ**׀** הַ֭לְלוּ עַבְדֵ֣י יְהֹוָ֑ה הַֽ֝לְל֗וּ אֶת־שֵׁ֥ם יְהֹוָֽה׃
+הַ֥לְלוּ־יָ֨הּ **׀** הַ֭לְלוּ עַבְדֵ֣י יְהֹוָ֑ה הַֽ֝לְל֗וּ אֶת־שֵׁ֥ם יְהֹוָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -31404,7 +31404,7 @@ From the rising of the sun until its setting, the name of the L rd is praised.
 [https://torahapp.org/share/book/Psalms/r/113:4](https://torahapp.org/share/book/Psalms/r/113:4)
 
 
-רָ֖ם עַל־כׇּל־גּוֹיִ֥ם׀יְהֹוָ֑ה עַ֖ל הַשָּׁמַ֣יִם כְּבוֹדֽוֹ׃
+רָ֖ם עַל־כׇּל־גּוֹיִ֥ם ׀ יְהֹוָ֑ה עַ֖ל הַשָּׁמַ֣יִם כְּבוֹדֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -31484,7 +31484,7 @@ To seat them with the dignitaries; with the dignitaries of His people.
 [https://torahapp.org/share/book/Psalms/r/113:9](https://torahapp.org/share/book/Psalms/r/113:9)
 
 
-מֽוֹשִׁיבִ֨י**׀** עֲקֶ֬רֶת הַבַּ֗יִת אֵֽם־הַבָּנִ֥ים שְׂמֵחָ֗ה הַֽלְלוּ־יָֽהּ׃{פ}
+מֽוֹשִׁיבִ֨י **׀** עֲקֶ֬רֶת הַבַּ֗יִת אֵֽם־הַבָּנִ֥ים שְׂמֵחָ֗ה הַֽלְלוּ־יָֽהּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -31730,7 +31730,7 @@ They have ears, but do not hear. They have a nose, but do not smell.
 [https://torahapp.org/share/book/Psalms/r/115:7](https://torahapp.org/share/book/Psalms/r/115:7)
 
 
-יְדֵיהֶ֤ם**׀** וְלֹ֬א יְמִישׁ֗וּן רַ֭גְלֵיהֶם וְלֹ֣א יְהַלֵּ֑כוּ לֹא־יֶ֝הְגּ֗וּ בִּגְרוֹנָֽם׃
+יְדֵיהֶ֤ם **׀** וְלֹ֬א יְמִישׁ֗וּן רַ֭גְלֵיהֶם וְלֹ֣א יְהַלֵּ֑כוּ לֹא־יֶ֝הְגּ֗וּ בִּגְרוֹנָֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -31906,7 +31906,7 @@ Those consigned to [eternal death shall not praise You; nor those descending to 
 [https://torahapp.org/share/book/Psalms/r/115:18](https://torahapp.org/share/book/Psalms/r/115:18)
 
 
-וַאֲנַ֤חְנוּ**׀** נְבָ֘רֵ֤ךְ יָ֗הּ מֵעַתָּ֥ה וְעַד־עוֹלָ֗ם הַֽלְלוּ־יָֽהּ׃{פ}
+וַאֲנַ֤חְנוּ **׀** נְבָ֘רֵ֤ךְ יָ֗הּ מֵעַתָּ֥ה וְעַד־עוֹלָ֗ם הַֽלְלוּ־יָֽהּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -31925,7 +31925,7 @@ But we shall bless the L rd, from now and evermore, Hallelukah!
 [https://torahapp.org/share/book/Psalms/r/116:1](https://torahapp.org/share/book/Psalms/r/116:1)
 
 
-אָ֭הַבְתִּי כִּי־יִשְׁמַ֥ע׀יְהֹוָ֑ה אֶת־ק֝וֹלִ֗י תַּחֲנוּנָֽי׃
+אָ֭הַבְתִּי כִּי־יִשְׁמַ֥ע ׀ יְהֹוָ֑ה אֶת־ק֝וֹלִ֗י תַּחֲנוּנָֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -31957,7 +31957,7 @@ For He has inclined His ear to me and in [all of] my days I will call [to Him (�
 [https://torahapp.org/share/book/Psalms/r/116:3](https://torahapp.org/share/book/Psalms/r/116:3)
 
 
-אֲפָפ֤וּנִי**׀** חֶבְלֵי־מָ֗וֶת וּמְצָרֵ֣י שְׁא֣וֹל מְצָא֑וּנִי צָרָ֖ה וְיָג֣וֹן אֶמְצָֽא׃
+אֲפָפ֤וּנִי **׀** חֶבְלֵי־מָ֗וֶת וּמְצָרֵ֣י שְׁא֣וֹל מְצָא֑וּנִי צָרָ֖ה וְיָג֣וֹן אֶמְצָֽא׃
 
 
 **The Koren Jerusalem Bible:**
@@ -32213,7 +32213,7 @@ My vows [i.e., the offerings that I vowed] to the L rd shall I now pay in the pr
 [https://torahapp.org/share/book/Psalms/r/116:19](https://torahapp.org/share/book/Psalms/r/116:19)
 
 
-בְּחַצְר֤וֹת**׀** בֵּ֤ית יְהֹוָ֗ה בְּֽת֘וֹכֵ֤כִי יְֽרוּשָׁלָ֗͏ִם הַֽלְלוּ־יָֽהּ׃{פ}
+בְּחַצְר֤וֹת **׀** בֵּ֤ית יְהֹוָ֗ה בְּֽת֘וֹכֵ֤כִי יְֽרוּשָׁלָ֗͏ִם הַֽלְלוּ־יָֽהּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -32248,7 +32248,7 @@ Praise the L rd, all you nations! Extol Him, all you peoples!
 [https://torahapp.org/share/book/Psalms/r/117:2](https://torahapp.org/share/book/Psalms/r/117:2)
 
 
-כִּ֥י־גָ֘בַ֤ר עָלֵ֨ינוּ**׀** חַסְדּ֗וֹ וֶאֱמֶת־יְהֹוָ֥ה לְעוֹלָ֗ם הַֽלְלוּ־יָֽהּ׃{פ}
+כִּ֥י־גָ֘בַ֤ר עָלֵ֨ינוּ **׀** חַסְדּ֗וֹ וֶאֱמֶת־יְהֹוָ֥ה לְעוֹלָ֗ם הַֽלְלוּ־יָֽהּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -32491,7 +32491,7 @@ The [blazoning forth of the] strength and the glory of the L rd was [the cause o
 [https://torahapp.org/share/book/Psalms/r/118:15](https://torahapp.org/share/book/Psalms/r/118:15)
 
 
-ק֤וֹל**׀** רִנָּ֬ה וִישׁוּעָ֗ה בְּאׇהֳלֵ֥י צַדִּיקִ֑ים יְמִ֥ין יְ֝הֹוָ֗ה עֹ֣שָׂה חָֽיִל׃
+ק֤וֹל **׀** רִנָּ֬ה וִישׁוּעָ֗ה בְּאׇהֳלֵ֥י צַדִּיקִ֑ים יְמִ֥ין יְ֝הֹוָ֗ה עֹ֣שָׂה חָֽיִל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -32683,7 +32683,7 @@ Blessed is he who comes in the name of the Lord: we have blessed you out of the 
 [https://torahapp.org/share/book/Psalms/r/118:27](https://torahapp.org/share/book/Psalms/r/118:27)
 
 
-אֵ֤ל**׀** יְהֹוָה֮ וַיָּ֢אֶ֫ר לָ֥נוּ אִסְרוּ־חַ֥ג בַּעֲבֹתִ֑ים עַד־קַ֝רְנ֗וֹת הַמִּזְבֵּֽחַ׃
+אֵ֤ל **׀** יְהֹוָה֮ וַיָּ֢אֶ֫ר לָ֥נוּ אִסְרוּ־חַ֥ג בַּעֲבֹתִ֑ים עַד־קַ֝רְנ֗וֹת הַמִּזְבֵּֽחַ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -32715,7 +32715,7 @@ You are my G d, and I shall thank You. My G d, I shall exalt You!
 [https://torahapp.org/share/book/Psalms/r/118:29](https://torahapp.org/share/book/Psalms/r/118:29)
 
 
-הוֹד֣וּ לַיהֹוָ֣ה כִּי־ט֑וֹב כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ׃{פ}
+הוֹד֣וּ לַיהֹוָ֣ה כִּי־ט֑וֹב כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -32846,7 +32846,7 @@ I shall [be able to] thank You with uprightness of heart when I learn the ways o
 [https://torahapp.org/share/book/Psalms/r/119:8](https://torahapp.org/share/book/Psalms/r/119:8)
 
 
-אֶת־חֻקֶּ֥יךָ אֶשְׁמֹ֑ר אַֽל־תַּעַזְבֵ֥נִי עַד־מְאֹֽד׃{פ}
+אֶת־חֻקֶּ֥יךָ אֶשְׁמֹ֑ר אַֽל־תַּעַזְבֵ֥נִי עַד־מְאֹֽד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -32974,7 +32974,7 @@ I shall converse in Your commandments and I will probe [(them to the end of walk
 [https://torahapp.org/share/book/Psalms/r/119:16](https://torahapp.org/share/book/Psalms/r/119:16)
 
 
-בְּחֻקֹּתֶ֥יךָ אֶֽשְׁתַּעֲשָׁ֑ע לֹ֖א אֶשְׁכַּ֣ח דְּבָרֶֽךָ׃{פ}
+בְּחֻקֹּתֶ֥יךָ אֶֽשְׁתַּעֲשָׁ֑ע לֹ֖א אֶשְׁכַּ֣ח דְּבָרֶֽךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -33102,7 +33102,7 @@ Though princes [i.e., the kings of the nations] have sat down to mock me [(for s
 [https://torahapp.org/share/book/Psalms/r/119:24](https://torahapp.org/share/book/Psalms/r/119:24)
 
 
-גַּֽם־עֵ֭דֹתֶיךָ שַׁעֲשֻׁעָ֗י אַנְשֵׁ֥י עֲצָתִֽי׃{פ}
+גַּֽם־עֵ֭דֹתֶיךָ שַׁעֲשֻׁעָ֗י אַנְשֵׁ֥י עֲצָתִֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -33230,7 +33230,7 @@ I have clung to Your testimonies, O L rd, do not shame me.
 [https://torahapp.org/share/book/Psalms/r/119:32](https://torahapp.org/share/book/Psalms/r/119:32)
 
 
-דֶּֽרֶךְ־מִצְוֺתֶ֥יךָ אָר֑וּץ כִּ֖י תַרְחִ֣יב לִבִּֽי׃{פ}
+דֶּֽרֶךְ־מִצְוֺתֶ֥יךָ אָר֑וּץ כִּ֖י תַרְחִ֣יב לִבִּֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -33358,7 +33358,7 @@ Remove my shame [(the shame of my sin with Bathsheva)] that I fear; for Your jud
 [https://torahapp.org/share/book/Psalms/r/119:40](https://torahapp.org/share/book/Psalms/r/119:40)
 
 
-הִ֭נֵּה תָּאַ֣בְתִּי לְפִקֻּדֶ֑יךָ בְּצִדְקָתְךָ֥ חַיֵּֽנִי׃{פ}
+הִ֭נֵּה תָּאַ֣בְתִּי לְפִקֻּדֶ֑יךָ בְּצִדְקָתְךָ֥ חַיֵּֽנִי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -33486,7 +33486,7 @@ And I will occupy myself with Your mitzvoth, which I love.
 [https://torahapp.org/share/book/Psalms/r/119:48](https://torahapp.org/share/book/Psalms/r/119:48)
 
 
-וְאֶשָּֽׂא־כַפַּ֗י אֶֽל־מִ֭צְוֺתֶיךָ אֲשֶׁ֥ר אָהָ֗בְתִּי וְאָשִׂ֥יחָה בְחֻקֶּֽיךָ׃{פ}
+וְאֶשָּֽׂא־כַפַּ֗י אֶֽל־מִ֭צְוֺתֶיךָ אֲשֶׁ֥ר אָהָ֗בְתִּי וְאָשִׂ֥יחָה בְחֻקֶּֽיךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -33550,7 +33550,7 @@ Though churls have mocked me exceedingly, I have not strayed from Your Torah.
 [https://torahapp.org/share/book/Psalms/r/119:52](https://torahapp.org/share/book/Psalms/r/119:52)
 
 
-זָ֘כַ֤רְתִּי מִשְׁפָּטֶ֖יךָ מֵעוֹלָ֥ם׀יְהֹוָ֗ה וָאֶתְנֶחָֽם׃
+זָ֘כַ֤רְתִּי מִשְׁפָּטֶ֖יךָ מֵעוֹלָ֥ם ׀ יְהֹוָ֗ה וָאֶתְנֶחָֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -33614,7 +33614,7 @@ I remembered Your name in the night [i.e., in affliction], O L rd, and I observe
 [https://torahapp.org/share/book/Psalms/r/119:56](https://torahapp.org/share/book/Psalms/r/119:56)
 
 
-זֹ֥את הָיְתָה־לִּ֑י כִּ֖י פִקֻּדֶ֣יךָ נָצָֽרְתִּי׃{פ}
+זֹ֥את הָיְתָה־לִּ֑י כִּ֖י פִקֻּדֶ֣יךָ נָצָֽרְתִּי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -33742,7 +33742,7 @@ I am a friend to all who fear You and who keep Your commandments.
 [https://torahapp.org/share/book/Psalms/r/119:64](https://torahapp.org/share/book/Psalms/r/119:64)
 
 
-חַסְדְּךָ֣ יְ֭הֹוָה מָלְאָ֥ה הָאָ֗רֶץ חֻקֶּ֥יךָ לַמְּדֵֽנִי׃{פ}
+חַסְדְּךָ֣ יְ֭הֹוָה מָלְאָ֥ה הָאָ֗רֶץ חֻקֶּ֥יךָ לַמְּדֵֽנִי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -33822,7 +33822,7 @@ You are good, and You confer good — teach me Your statutes.
 [https://torahapp.org/share/book/Psalms/r/119:69](https://torahapp.org/share/book/Psalms/r/119:69)
 
 
-טָפְל֬וּ עָלַ֣י שֶׁ֣קֶר זֵדִ֑ים אֲ֝נִ֗י בְּכׇל־לֵ֤ב**׀** אֶצֹּ֬ר פִּקּוּדֶֽיךָ׃
+טָפְל֬וּ עָלַ֣י שֶׁ֣קֶר זֵדִ֑ים אֲ֝נִ֗י בְּכׇל־לֵ֤ב **׀** אֶצֹּ֬ר פִּקּוּדֶֽיךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -33870,7 +33870,7 @@ I account it as a good for me that I was afflicted, in order to [turn from evil 
 [https://torahapp.org/share/book/Psalms/r/119:72](https://torahapp.org/share/book/Psalms/r/119:72)
 
 
-טֽוֹב־לִ֥י תוֹרַת־פִּ֑יךָ מֵ֝אַלְפֵ֗י זָהָ֥ב וָכָֽסֶף׃{פ}
+טֽוֹב־לִ֥י תוֹרַת־פִּ֑יךָ מֵ֝אַלְפֵ֗י זָהָ֥ב וָכָֽסֶף׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -33998,7 +33998,7 @@ Let those who fear You return to me [(Sanhedrin had separated from him because o
 [https://torahapp.org/share/book/Psalms/r/119:80](https://torahapp.org/share/book/Psalms/r/119:80)
 
 
-יְהִי־לִבִּ֣י תָמִ֣ים בְּחֻקֶּ֑יךָ לְ֝מַ֗עַן לֹ֣א אֵבֽוֹשׁ׃{פ}
+יְהִי־לִבִּ֣י תָמִ֣ים בְּחֻקֶּ֑יךָ לְ֝מַ֗עַן לֹ֣א אֵבֽוֹשׁ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -34126,7 +34126,7 @@ They had almost consumed me in the earth [(as if I had not been)], but I did not
 [https://torahapp.org/share/book/Psalms/r/119:88](https://torahapp.org/share/book/Psalms/r/119:88)
 
 
-כְּחַסְדְּךָ֥ חַיֵּ֑נִי וְ֝אֶשְׁמְרָ֗ה עֵד֥וּת פִּֽיךָ׃{פ}
+כְּחַסְדְּךָ֥ חַיֵּ֑נִי וְ֝אֶשְׁמְרָ֗ה עֵד֥וּת פִּֽיךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -34254,7 +34254,7 @@ The evil-doers hoped to destroy me, but I persevered in reflecting upon Your tes
 [https://torahapp.org/share/book/Psalms/r/119:96](https://torahapp.org/share/book/Psalms/r/119:96)
 
 
-לְֽכׇל־תִּ֭כְלָה רָאִ֣יתִי קֵ֑ץ רְחָבָ֖ה מִצְוָתְךָ֣ מְאֹֽד׃{פ}
+לְֽכׇל־תִּ֭כְלָה רָאִ֣יתִי קֵ֑ץ רְחָבָ֖ה מִצְוָתְךָ֣ מְאֹֽד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -34382,7 +34382,7 @@ How sweet were Your words to my palate, [sweeter] than honey to my mouth.
 [https://torahapp.org/share/book/Psalms/r/119:104](https://torahapp.org/share/book/Psalms/r/119:104)
 
 
-מִפִּקּוּדֶ֥יךָ אֶתְבּוֹנָ֑ן עַל־כֵּ֝֗ן שָׂנֵ֤אתִי**׀** כׇּל־אֹ֬רַח שָֽׁקֶר׃{פ}
+מִפִּקּוּדֶ֥יךָ אֶתְבּוֹנָ֑ן עַל־כֵּ֝֗ן שָׂנֵ֤אתִי **׀** כׇּל־אֹ֬רַח שָֽׁקֶר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -34510,7 +34510,7 @@ I have inherited Your testimonies forever, for they are the joy of my heart.
 [https://torahapp.org/share/book/Psalms/r/119:112](https://torahapp.org/share/book/Psalms/r/119:112)
 
 
-נָטִ֣יתִי לִ֭בִּי לַעֲשׂ֥וֹת חֻקֶּ֗יךָ לְעוֹלָ֥ם עֵֽקֶב׃{פ}
+נָטִ֣יתִי לִ֭בִּי לַעֲשׂ֥וֹת חֻקֶּ֗יךָ לְעוֹלָ֥ם עֵֽקֶב׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -34638,7 +34638,7 @@ Thou puttest away all the wicked of the earth like dross: therefore I love Thy t
 [https://torahapp.org/share/book/Psalms/r/119:120](https://torahapp.org/share/book/Psalms/r/119:120)
 
 
-סָמַ֣ר מִפַּחְדְּךָ֣ בְשָׂרִ֑י וּֽמִמִּשְׁפָּטֶ֥יךָ יָרֵֽאתִי׃{פ}
+סָמַ֣ר מִפַּחְדְּךָ֣ בְשָׂרִ֑י וּֽמִמִּשְׁפָּטֶ֥יךָ יָרֵֽאתִי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -34766,7 +34766,7 @@ Therefore I love Thy commandments above gold; yea, above fine gold.
 [https://torahapp.org/share/book/Psalms/r/119:128](https://torahapp.org/share/book/Psalms/r/119:128)
 
 
-עַל־כֵּ֤ן**׀** כׇּל־פִּקּ֣וּדֵי כֹ֣ל יִשָּׁ֑רְתִּי כׇּל־אֹ֖רַח שֶׁ֣קֶר שָׂנֵֽאתִי׃{פ}
+עַל־כֵּ֤ן **׀** כׇּל־פִּקּ֣וּדֵי כֹ֣ל יִשָּׁ֑רְתִּי כׇּל־אֹ֖רַח שֶׁ֣קֶר שָׂנֵֽאתִי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -34894,7 +34894,7 @@ Cause Your countenance to shine upon Your servant, and teach me Your statutes.
 [https://torahapp.org/share/book/Psalms/r/119:136](https://torahapp.org/share/book/Psalms/r/119:136)
 
 
-פַּלְגֵי־מַ֭יִם יָרְד֣וּ עֵינָ֑י עַ֝֗ל לֹא־שָׁמְר֥וּ תוֹרָתֶֽךָ׃{פ}
+פַּלְגֵי־מַ֭יִם יָרְד֣וּ עֵינָ֑י עַ֝֗ל לֹא־שָׁמְר֥וּ תוֹרָתֶֽךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -35022,7 +35022,7 @@ Trouble and anguish have taken hold of me: yet Thy commandments are my delights.
 [https://torahapp.org/share/book/Psalms/r/119:144](https://torahapp.org/share/book/Psalms/r/119:144)
 
 
-צֶ֖דֶק עֵדְוֺתֶ֥יךָ לְעוֹלָ֗ם הֲבִינֵ֥נִי וְאֶחְיֶֽה׃{פ}
+צֶ֖דֶק עֵדְוֺתֶ֥יךָ לְעוֹלָ֗ם הֲבִינֵ֥נִי וְאֶחְיֶֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -35150,7 +35150,7 @@ You are near, O L rd [(to those, who go far from Your Torah, if they repent of t
 [https://torahapp.org/share/book/Psalms/r/119:152](https://torahapp.org/share/book/Psalms/r/119:152)
 
 
-קֶ֣דֶם יָ֭דַעְתִּי מֵעֵדֹתֶ֑יךָ כִּ֖י לְעוֹלָ֣ם יְסַדְתָּֽם׃{פ}
+קֶ֣דֶם יָ֭דַעְתִּי מֵעֵדֹתֶ֑יךָ כִּ֖י לְעוֹלָ֣ם יְסַדְתָּֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -35214,7 +35214,7 @@ Salvation is far from the evil-doers, for they have not sought out Your statutes
 [https://torahapp.org/share/book/Psalms/r/119:156](https://torahapp.org/share/book/Psalms/r/119:156)
 
 
-רַחֲמֶ֖יךָ רַבִּ֥ים׀יְהֹוָ֑ה כְּֽמִשְׁפָּטֶ֥יךָ חַיֵּֽנִי׃
+רַחֲמֶ֖יךָ רַבִּ֥ים ׀ יְהֹוָ֑ה כְּֽמִשְׁפָּטֶ֥יךָ חַיֵּֽנִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -35278,7 +35278,7 @@ See that I have loved Your commandments, O L rd; sustain me in Your lovingkindne
 [https://torahapp.org/share/book/Psalms/r/119:160](https://torahapp.org/share/book/Psalms/r/119:160)
 
 
-רֹאשׁ־דְּבָרְךָ֥ אֱמֶ֑ת וּ֝לְעוֹלָ֗ם כׇּל־מִשְׁפַּ֥ט צִדְקֶֽךָ׃{פ}
+רֹאשׁ־דְּבָרְךָ֥ אֱמֶ֑ת וּ֝לְעוֹלָ֗ם כׇּל־מִשְׁפַּ֥ט צִדְקֶֽךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -35406,7 +35406,7 @@ My soul heeded Your testimonies and I loved them exceedingly.
 [https://torahapp.org/share/book/Psalms/r/119:168](https://torahapp.org/share/book/Psalms/r/119:168)
 
 
-שָׁמַ֣רְתִּי פִ֭קּוּדֶיךָ וְעֵדֹתֶ֑יךָ כִּ֖י כׇל־דְּרָכַ֣י נֶגְדֶּֽךָ׃{פ}
+שָׁמַ֣רְתִּי פִ֭קּוּדֶיךָ וְעֵדֹתֶ֑יךָ כִּ֖י כׇל־דְּרָכַ֣י נֶגְדֶּֽךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -35534,7 +35534,7 @@ Let my soul live to praise You, and let Your judgments [against my foes] help me
 [https://torahapp.org/share/book/Psalms/r/119:176](https://torahapp.org/share/book/Psalms/r/119:176)
 
 
-תָּעִ֗יתִי כְּשֶׂ֣ה אֹ֭בֵד בַּקֵּ֣שׁ עַבְדֶּ֑ךָ כִּ֥י מִ֝צְוֺתֶ֗יךָ לֹ֣א שָׁכָֽחְתִּי׃{פ}
+תָּעִ֗יתִי כְּשֶׂ֣ה אֹ֭בֵד בַּקֵּ֣שׁ עַבְדֶּ֑ךָ כִּ֥י מִ֝צְוֺתֶ֗יךָ לֹ֣א שָׁכָֽחְתִּי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -35649,7 +35649,7 @@ Long has my soul lived with the haters of peace.
 [https://torahapp.org/share/book/Psalms/r/120:7](https://torahapp.org/share/book/Psalms/r/120:7)
 
 
-אֲֽנִי־שָׁ֭לוֹם וְכִ֣י אֲדַבֵּ֑ר הֵ֝֗מָּה לַמִּלְחָמָֽה׃{פ}
+אֲֽנִי־שָׁ֭לוֹם וְכִ֣י אֲדַבֵּ֑ר הֵ֝֗מָּה לַמִּלְחָמָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -35780,7 +35780,7 @@ The L rd will keep you from all evil. He will keep your soul.
 [https://torahapp.org/share/book/Psalms/r/121:8](https://torahapp.org/share/book/Psalms/r/121:8)
 
 
-יְֽהֹוָ֗ה יִשְׁמׇר־צֵאתְךָ֥ וּבוֹאֶ֑ךָ מֵ֝עַתָּ֗ה וְעַד־עוֹלָֽם׃{פ}
+יְֽהֹוָ֗ה יִשְׁמׇר־צֵאתְךָ֥ וּבוֹאֶ֑ךָ מֵ֝עַתָּ֗ה וְעַד־עוֹלָֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -35863,7 +35863,7 @@ For there [in Shiloh] the tribes [(which came from Egypt)] went up [to establish
 [https://torahapp.org/share/book/Psalms/r/122:5](https://torahapp.org/share/book/Psalms/r/122:5)
 
 
-כִּ֤י שָׁ֨מָּה**׀** יָשְׁב֣וּ כִסְא֣וֹת לְמִשְׁפָּ֑ט כִּ֝סְא֗וֹת לְבֵ֣ית דָּוִֽד׃
+כִּ֤י שָׁ֨מָּה **׀** יָשְׁב֣וּ כִסְא֣וֹת לְמִשְׁפָּ֑ט כִּ֝סְא֗וֹת לְבֵ֣ית דָּוִֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -35927,7 +35927,7 @@ For the sake of [Israel,] my brothers and my friends, I [King David] shall pray 
 [https://torahapp.org/share/book/Psalms/r/122:9](https://torahapp.org/share/book/Psalms/r/122:9)
 
 
-לְ֭מַעַן בֵּית־יְהֹוָ֣ה אֱלֹהֵ֑ינוּ אֲבַקְשָׁ֖ה ט֣וֹב לָֽךְ׃{פ}
+לְ֭מַעַן בֵּית־יְהֹוָ֣ה אֱלֹהֵ֑ינוּ אֲבַקְשָׁ֖ה ט֣וֹב לָֽךְ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -35994,7 +35994,7 @@ Be gracious unto us, O L rd, be gracious unto us, for we have been much sated wi
 [https://torahapp.org/share/book/Psalms/r/123:4](https://torahapp.org/share/book/Psalms/r/123:4)
 
 
-רַבַּת֮ שָֽׂבְעָה־לָּ֢הּ נַ֫פְשֵׁ֥נוּ הַלַּ֥עַג הַשַּֽׁאֲנַנִּ֑ים הַ֝בּ֗וּז (לגאיונים) [לִגְאֵ֥י יוֹנִֽים]׃{פ}
+רַבַּת֮ שָֽׂבְעָה־לָּ֢הּ נַ֫פְשֵׁ֥נוּ הַלַּ֥עַג הַשַּֽׁאֲנַנִּ֑ים הַ֝בּ֗וּז (לגאיונים) [לִגְאֵ֥י יוֹנִֽים]׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -36125,7 +36125,7 @@ Our souls escaped as a bird from the fowler's trap. The trap broke, and we escap
 [https://torahapp.org/share/book/Psalms/r/124:8](https://torahapp.org/share/book/Psalms/r/124:8)
 
 
-עֶ֭זְרֵנוּ בְּשֵׁ֣ם יְהֹוָ֑ה עֹ֝שֵׂ֗ה שָׁמַ֥יִם וָאָֽרֶץ׃{פ}
+עֶ֭זְרֵנוּ בְּשֵׁ֣ם יְהֹוָ֑ה עֹ֝שֵׂ֗ה שָׁמַ֥יִם וָאָֽרֶץ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -36208,7 +36208,7 @@ The L rd does good to the good and to those who are just in their hearts.
 [https://torahapp.org/share/book/Psalms/r/125:5](https://torahapp.org/share/book/Psalms/r/125:5)
 
 
-וְהַמַּטִּ֤ים עֲֽקַלְקַלּוֹתָ֗ם יוֹלִיכֵ֣ם יְ֭הֹוָה אֶת־פֹּעֲלֵ֣י הָאָ֑וֶן שָׁ֝ל֗וֹם עַל־יִשְׂרָאֵֽל׃{פ}
+וְהַמַּטִּ֤ים עֲֽקַלְקַלּוֹתָ֗ם יוֹלִיכֵ֣ם יְ֭הֹוָה אֶת־פֹּעֲלֵ֣י הָאָ֑וֶן שָׁ֝ל֗וֹם עַל־יִשְׂרָאֵֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -36307,7 +36307,7 @@ Those who sow in tears [(in a dry land)] reap in song [(when the waters come)].
 [https://torahapp.org/share/book/Psalms/r/126:6](https://torahapp.org/share/book/Psalms/r/126:6)
 
 
-הָ֘ל֤וֹךְ יֵלֵ֨ךְ**׀** וּבָכֹה֮ נֹשֵׂ֢א מֶשֶׁךְ־הַ֫זָּ֥רַע בֹּא־יָבֹ֥א בְרִנָּ֑ה נֹ֝שֵׂ֗א אֲלֻמֹּתָֽיו׃{פ}
+הָ֘ל֤וֹךְ יֵלֵ֨ךְ **׀** וּבָכֹה֮ נֹשֵׂ֢א מֶשֶׁךְ־הַ֫זָּ֥רַע בֹּא־יָבֹ֥א בְרִנָּ֑ה נֹ֝שֵׂ֗א אֲלֻמֹּתָֽיו׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -36326,7 +36326,7 @@ He walks along, weeping, the bearer of the seed-sack — he will come forth in s
 [https://torahapp.org/share/book/Psalms/r/127:1](https://torahapp.org/share/book/Psalms/r/127:1)
 
 
-שִׁ֥יר הַֽמַּעֲל֗וֹת לִשְׁלֹ֫מֹ֥ה אִם־יְהֹוָ֤ה**׀** לֹא־יִבְנֶ֬ה בַ֗יִת שָׁ֤וְא עָמְל֣וּ בוֹנָ֣יו בּ֑וֹ אִם־יְהֹוָ֥ה לֹא־יִשְׁמׇר־עִ֝֗יר שָׁ֤וְא**׀** שָׁקַ֬ד שׁוֹמֵֽר׃
+שִׁ֥יר הַֽמַּעֲל֗וֹת לִשְׁלֹ֫מֹ֥ה אִם־יְהֹוָ֤ה **׀** לֹא־יִבְנֶ֬ה בַ֗יִת שָׁ֤וְא עָמְל֣וּ בוֹנָ֣יו בּ֑וֹ אִם־יְהֹוָ֥ה לֹא־יִשְׁמׇר־עִ֝֗יר שָׁ֤וְא **׀** שָׁקַ֬ד שׁוֹמֵֽר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -36390,7 +36390,7 @@ Like arrows in the hand of a hero, so are the sons of his youth [i.e., the Torah
 [https://torahapp.org/share/book/Psalms/r/127:5](https://torahapp.org/share/book/Psalms/r/127:5)
 
 
-אַשְׁרֵ֤י הַגֶּ֗בֶר אֲשֶׁ֤ר מִלֵּ֥א אֶת־אַשְׁפָּת֗וֹ מֵ֫הֶ֥ם לֹֽא־יֵבֹ֑שׁוּ כִּֽי־יְדַבְּר֖וּ אֶת־אוֹיְבִ֣ים בַּשָּֽׁעַר׃{פ}
+אַשְׁרֵ֤י הַגֶּ֗בֶר אֲשֶׁ֤ר מִלֵּ֥א אֶת־אַשְׁפָּת֗וֹ מֵ֫הֶ֥ם לֹֽא־יֵבֹ֑שׁוּ כִּֽי־יְדַבְּר֖וּ אֶת־אוֹיְבִ֣ים בַּשָּֽׁעַר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -36441,7 +36441,7 @@ When you eat the toil of your hands, fortunate are you [(in this world)], and it
 [https://torahapp.org/share/book/Psalms/r/128:3](https://torahapp.org/share/book/Psalms/r/128:3)
 
 
-אֶשְׁתְּךָ֤**׀** כְּגֶ֥פֶן פֹּרִיָּה֮ בְּיַרְכְּתֵ֢י בֵ֫יתֶ֥ךָ בָּ֭נֶיךָ כִּשְׁתִלֵ֣י זֵיתִ֑ים סָ֝בִ֗יב לְשֻׁלְחָנֶֽךָ׃
+אֶשְׁתְּךָ֤ **׀** כְּגֶ֥פֶן פֹּרִיָּה֮ בְּיַרְכְּתֵ֢י בֵ֫יתֶ֥ךָ בָּ֭נֶיךָ כִּשְׁתִלֵ֣י זֵיתִ֑ים סָ֝בִ֗יב לְשֻׁלְחָנֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -36489,7 +36489,7 @@ The L rd will bless you from Zion [(the gate of heaven and a source of fruitfuln
 [https://torahapp.org/share/book/Psalms/r/128:6](https://torahapp.org/share/book/Psalms/r/128:6)
 
 
-וּרְאֵֽה־בָנִ֥ים לְבָנֶ֑יךָ שָׁ֝ל֗וֹם עַל־יִשְׂרָאֵֽל׃{פ}
+וּרְאֵֽה־בָנִ֥ים לְבָנֶ֑יךָ שָׁ֝ל֗וֹם עַל־יִשְׂרָאֵֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -36620,7 +36620,7 @@ Which does not fill the hand of the reaper, nor the arm of the gatherer.
 [https://torahapp.org/share/book/Psalms/r/129:8](https://torahapp.org/share/book/Psalms/r/129:8)
 
 
-וְלֹ֤א אָמְר֨וּ**׀** הָעֹבְרִ֗ים בִּרְכַּֽת־יְהֹוָ֥ה אֲלֵיכֶ֑ם בֵּרַ֥כְנוּ אֶ֝תְכֶ֗ם בְּשֵׁ֣ם יְהֹוָֽה׃{פ}
+וְלֹ֤א אָמְר֨וּ **׀** הָעֹבְרִ֗ים בִּרְכַּֽת־יְהֹוָ֥ה אֲלֵיכֶ֑ם בֵּרַ֥כְנוּ אֶ֝תְכֶ֗ם בְּשֵׁ֣ם יְהֹוָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -36751,7 +36751,7 @@ Hope, O Israel, in the L rd. For with the L rd is lovingkindness and there is mu
 [https://torahapp.org/share/book/Psalms/r/130:8](https://torahapp.org/share/book/Psalms/r/130:8)
 
 
-וְ֭הוּא יִפְדֶּ֣ה אֶת־יִשְׂרָאֵ֑ל מִ֝כֹּ֗ל עֲוֺנֹתָֽיו׃{פ}
+וְ֭הוּא יִפְדֶּ֣ה אֶת־יִשְׂרָאֵ֑ל מִ֝כֹּ֗ל עֲוֺנֹתָֽיו׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -36770,7 +36770,7 @@ And He will redeem Israel from all of its transgressions.
 [https://torahapp.org/share/book/Psalms/r/131:1](https://torahapp.org/share/book/Psalms/r/131:1)
 
 
-שִׁ֥יר הַֽמַּעֲל֗וֹת לְדָ֫וִ֥ד יְהֹוָ֤ה**׀** לֹא־גָבַ֣הּ לִ֭בִּי וְלֹא־רָמ֣וּ עֵינַ֑י וְלֹֽא־הִלַּ֓כְתִּי**׀** בִּגְדֹל֖וֹת וּבְנִפְלָא֣וֹת מִמֶּֽנִּי׃
+שִׁ֥יר הַֽמַּעֲל֗וֹת לְדָ֫וִ֥ד יְהֹוָ֤ה **׀** לֹא־גָבַ֣הּ לִ֭בִּי וְלֹא־רָמ֣וּ עֵינַ֑י וְלֹֽא־הִלַּ֓כְתִּי **׀** בִּגְדֹל֖וֹת וּבְנִפְלָא֣וֹת מִמֶּֽנִּי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -36786,7 +36786,7 @@ A song of ascents, of David. O L rd, my heart has not been haughty, and my eyes 
 [https://torahapp.org/share/book/Psalms/r/131:2](https://torahapp.org/share/book/Psalms/r/131:2)
 
 
-אִם־לֹ֤א שִׁוִּ֨יתִי**׀** וְדוֹמַ֗מְתִּי נַ֫פְשִׁ֥י כְּ֭גָמֻל עֲלֵ֣י אִמּ֑וֹ כַּגָּמֻ֖ל עָלַ֣י נַפְשִֽׁי׃
+אִם־לֹ֤א שִׁוִּ֨יתִי **׀** וְדוֹמַ֗מְתִּי נַ֫פְשִׁ֥י כְּ֭גָמֻל עֲלֵ֣י אִמּ֑וֹ כַּגָּמֻ֖ל עָלַ֣י נַפְשִֽׁי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -36802,7 +36802,7 @@ Surely I have stilled and quieted myself, like a weaned child beside his mother:
 [https://torahapp.org/share/book/Psalms/r/131:3](https://torahapp.org/share/book/Psalms/r/131:3)
 
 
-יַחֵ֣ל יִ֭שְׂרָאֵל אֶל־יְהֹוָ֑ה מֵ֝עַתָּ֗ה וְעַד־עוֹלָֽם׃{פ}
+יַחֵ֣ל יִ֭שְׂרָאֵל אֶל־יְהֹוָ֑ה מֵ֝עַתָּ֗ה וְעַד־עוֹלָֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -36981,7 +36981,7 @@ For the sake of David your servant, do not turn away the face [i.e., the prayers
 [https://torahapp.org/share/book/Psalms/r/132:11](https://torahapp.org/share/book/Psalms/r/132:11)
 
 
-נִשְׁבַּֽע־יְהֹוָ֨ה**׀** לְדָוִ֡ד אֱמֶת֮ לֹא־יָשׁ֢וּב מִ֫מֶּ֥נָּה מִפְּרִ֥י בִטְנְךָ֑ אָ֝שִׁ֗ית לְכִסֵּא־לָֽךְ׃
+נִשְׁבַּֽע־יְהֹוָ֨ה **׀** לְדָוִ֡ד אֱמֶת֮ לֹא־יָשׁ֢וּב מִ֫מֶּ֥נָּה מִפְּרִ֥י בִטְנְךָ֑ אָ֝שִׁ֗ית לְכִסֵּא־לָֽךְ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -36997,7 +36997,7 @@ The L rd has sworn truth unto David; He will not depart from it — From the fru
 [https://torahapp.org/share/book/Psalms/r/132:12](https://torahapp.org/share/book/Psalms/r/132:12)
 
 
-אִֽם־יִשְׁמְר֬וּ בָנֶ֨יךָ**׀** בְּרִיתִי֮ וְעֵדֹתִ֥י ז֗וֹ אֲלַ֫מְּדֵ֥ם גַּם־בְּנֵיהֶ֥ם עֲדֵי־עַ֑ד יֵ֝שְׁב֗וּ לְכִסֵּא־לָֽךְ׃
+אִֽם־יִשְׁמְר֬וּ בָנֶ֨יךָ **׀** בְּרִיתִי֮ וְעֵדֹתִ֥י ז֗וֹ אֲלַ֫מְּדֵ֥ם גַּם־בְּנֵיהֶ֥ם עֲדֵי־עַ֑ד יֵ֝שְׁב֗וּ לְכִסֵּא־לָֽךְ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -37093,7 +37093,7 @@ There [in Zion] I shall make flourish the horn of David; there I have readied th
 [https://torahapp.org/share/book/Psalms/r/132:18](https://torahapp.org/share/book/Psalms/r/132:18)
 
 
-א֭וֹיְבָיו אַלְבִּ֣ישׁ בֹּ֑שֶׁת וְ֝עָלָ֗יו יָצִ֥יץ נִזְרֽוֹ׃{פ}
+א֭וֹיְבָיו אַלְבִּ֣ישׁ בֹּ֑שֶׁת וְ֝עָלָ֗יו יָצִ֥יץ נִזְרֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -37128,7 +37128,7 @@ A song of ascents of David. Behold, how goodly and how pleasant the sitting [of 
 [https://torahapp.org/share/book/Psalms/r/133:2](https://torahapp.org/share/book/Psalms/r/133:2)
 
 
-כַּשֶּׁ֤מֶן הַטּ֨וֹב**׀** עַל־הָרֹ֗אשׁ יֹרֵ֗ד עַֽל־הַזָּקָ֥ן זְקַֽן־אַהֲרֹ֑ן שֶׁ֝יֹּרֵ֗ד עַל־פִּ֥י מִדּוֹתָֽיו׃
+כַּשֶּׁ֤מֶן הַטּ֨וֹב **׀** עַל־הָרֹ֗אשׁ יֹרֵ֗ד עַֽל־הַזָּקָ֥ן זְקַֽן־אַהֲרֹ֑ן שֶׁ֝יֹּרֵ֗ד עַל־פִּ֥י מִדּוֹתָֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -37144,7 +37144,7 @@ As the goodly [anointing] oil upon the head [of Aaron (conferring grandeur)], de
 [https://torahapp.org/share/book/Psalms/r/133:3](https://torahapp.org/share/book/Psalms/r/133:3)
 
 
-כְּטַל־חֶרְמ֗וֹן שֶׁיֹּרֵד֮ עַל־הַרְרֵ֢י צִ֫יּ֥וֹן כִּ֤י שָׁ֨ם**׀** צִוָּ֣ה יְ֭הֹוָה אֶת־הַבְּרָכָ֑ה חַ֝יִּ֗ים עַד־הָעוֹלָֽם׃{פ}
+כְּטַל־חֶרְמ֗וֹן שֶׁיֹּרֵד֮ עַל־הַרְרֵ֢י צִ֫יּ֥וֹן כִּ֤י שָׁ֨ם **׀** צִוָּ֣ה יְ֭הֹוָה אֶת־הַבְּרָכָ֑ה חַ֝יִּ֗ים עַד־הָעוֹלָֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -37163,7 +37163,7 @@ is the dew of Chermon descending upon the hills of Zion; for there [(in Zion)] d
 [https://torahapp.org/share/book/Psalms/r/134:1](https://torahapp.org/share/book/Psalms/r/134:1)
 
 
-שִׁ֗יר הַֽמַּ֫עֲל֥וֹת הִנֵּ֤ה**׀** בָּרְכ֣וּ אֶת־יְ֭הֹוָה כׇּל־עַבְדֵ֣י יְהֹוָ֑ה הָעֹמְדִ֥ים בְּבֵית־יְ֝הֹוָ֗ה בַּלֵּילֽוֹת׃
+שִׁ֗יר הַֽמַּ֫עֲל֥וֹת הִנֵּ֤ה **׀** בָּרְכ֣וּ אֶת־יְ֭הֹוָה כׇּל־עַבְדֵ֣י יְהֹוָ֑ה הָעֹמְדִ֥ים בְּבֵית־יְ֝הֹוָ֗ה בַּלֵּילֽוֹת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -37195,7 +37195,7 @@ Raise your hands in holiness and bless the L rd.
 [https://torahapp.org/share/book/Psalms/r/134:3](https://torahapp.org/share/book/Psalms/r/134:3)
 
 
-יְבָרֶכְךָ֣ יְ֭הֹוָה מִצִּיּ֑וֹן עֹ֝שֵׂ֗ה שָׁמַ֥יִם וָאָֽרֶץ׃{פ}
+יְבָרֶכְךָ֣ יְ֭הֹוָה מִצִּיּ֑וֹן עֹ֝שֵׂ֗ה שָׁמַ֥יִם וָאָֽרֶץ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -37214,7 +37214,7 @@ The L rd will bless you from Zion, the Maker of heaven and earth.
 [https://torahapp.org/share/book/Psalms/r/135:1](https://torahapp.org/share/book/Psalms/r/135:1)
 
 
-הַ֥לְלוּ־יָ֨הּ**׀** הַֽ֭לְלוּ אֶת־שֵׁ֣ם יְהֹוָ֑ה הַֽ֝לְל֗וּ עַבְדֵ֥י יְהֹוָֽה׃
+הַ֥לְלוּ־יָ֨הּ **׀** הַֽ֭לְלוּ אֶת־שֵׁ֣ם יְהֹוָ֑ה הַֽ֝לְל֗וּ עַבְדֵ֥י יְהֹוָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -37342,7 +37342,7 @@ He smote the first-born of Egypt, from man until beast.
 [https://torahapp.org/share/book/Psalms/r/135:9](https://torahapp.org/share/book/Psalms/r/135:9)
 
 
-שָׁלַ֤ח**׀** אוֹתֹ֣ת וּ֭מֹפְתִים בְּתוֹכֵ֣כִי מִצְרָ֑יִם בְּ֝פַרְעֹ֗ה וּבְכׇל־עֲבָדָֽיו׃
+שָׁלַ֤ח **׀** אוֹתֹ֣ת וּ֭מֹפְתִים בְּתוֹכֵ֣כִי מִצְרָ֑יִם בְּ֝פַרְעֹ֗ה וּבְכׇל־עֲבָדָֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -37374,7 +37374,7 @@ He smote many nations and slew mighty kings.
 [https://torahapp.org/share/book/Psalms/r/135:11](https://torahapp.org/share/book/Psalms/r/135:11)
 
 
-לְסִיח֤וֹן**׀** מֶ֤לֶךְ הָאֱמֹרִ֗י וּ֭לְעוֹג מֶ֣לֶךְ הַבָּשָׁ֑ן וּ֝לְכֹ֗ל מַמְלְכ֥וֹת כְּנָֽעַן׃
+לְסִיח֤וֹן **׀** מֶ֤לֶךְ הָאֱמֹרִ֗י וּ֭לְעוֹג מֶ֣לֶךְ הַבָּשָׁ֑ן וּ֝לְכֹ֗ל מַמְלְכ֥וֹת כְּנָֽעַן׃
 
 
 **The Koren Jerusalem Bible:**
@@ -37534,7 +37534,7 @@ O house of Levi, bless the L rd! O fearers of the L rd [(the proselytes)] bless 
 [https://torahapp.org/share/book/Psalms/r/135:21](https://torahapp.org/share/book/Psalms/r/135:21)
 
 
-בָּ֘ר֤וּךְ יְהֹוָ֨ה**׀** מִצִּיּ֗וֹן שֹׁ֘כֵ֤ן יְֽרוּשָׁלָ֗͏ִם הַֽלְלוּ־יָֽהּ׃{פ}
+בָּ֘ר֤וּךְ יְהֹוָ֨ה **׀** מִצִּיּ֗וֹן שֹׁ֘כֵ֤ן יְֽרוּשָׁלָ֗͏ִם הַֽלְלוּ־יָֽהּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -37953,7 +37953,7 @@ He gives bread to all flesh; for His lovingkindness endures forever.
 [https://torahapp.org/share/book/Psalms/r/136:26](https://torahapp.org/share/book/Psalms/r/136:26)
 
 
-ה֭וֹדוּ לְאֵ֣ל הַשָּׁמָ֑יִם כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ׃{פ}
+ה֭וֹדוּ לְאֵ֣ל הַשָּׁמָ֑יִם כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -37972,7 +37972,7 @@ Give thanks to the G d of the heavens [(who prepares in them food for all creatu
 [https://torahapp.org/share/book/Psalms/r/137:1](https://torahapp.org/share/book/Psalms/r/137:1)
 
 
-עַ֥ל־נַהֲר֨וֹת**׀** בָּבֶ֗ל שָׁ֣ם יָ֭שַׁבְנוּ גַּם־בָּכִ֑ינוּ בְּ֝זׇכְרֵ֗נוּ אֶת־צִיּֽוֹן׃
+עַ֥ל־נַהֲר֨וֹת **׀** בָּבֶ֗ל שָׁ֣ם יָ֭שַׁבְנוּ גַּם־בָּכִ֑ינוּ בְּ֝זׇכְרֵ֗נוּ אֶת־צִיּֽוֹן׃
 
 
 **The Koren Jerusalem Bible:**
@@ -38052,7 +38052,7 @@ If I [(Israel)] forget you, O Jerusalem, let my right hand be forgotten.
 [https://torahapp.org/share/book/Psalms/r/137:6](https://torahapp.org/share/book/Psalms/r/137:6)
 
 
-תִּדְבַּֽק־לְשׁוֹנִ֨י**׀** לְחִכִּי֮ אִם־לֹ֢א אֶ֫זְכְּרֵ֥כִי אִם־לֹ֣א אַ֭עֲלֶה אֶת־יְרוּשָׁלַ֑͏ִם עַ֝֗ל רֹ֣אשׁ שִׂמְחָתִֽי׃
+תִּדְבַּֽק־לְשׁוֹנִ֨י **׀** לְחִכִּי֮ אִם־לֹ֢א אֶ֫זְכְּרֵ֥כִי אִם־לֹ֣א אַ֭עֲלֶה אֶת־יְרוּשָׁלַ֑͏ִם עַ֝֗ל רֹ֣אשׁ שִׂמְחָתִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -38068,7 +38068,7 @@ Let my tongue stick to my palate if I do not remember you, if I do not raise up 
 [https://torahapp.org/share/book/Psalms/r/137:7](https://torahapp.org/share/book/Psalms/r/137:7)
 
 
-זְכֹ֤ר יְהֹוָ֨ה**׀** לִבְנֵ֬י אֱד֗וֹם אֵת֮ י֤וֹם יְֽר֫וּשָׁלָ֥͏ִם הָ֭אֹ֣מְרִים עָ֤רוּ**׀** עָ֑רוּ עַ֝֗ד הַיְס֥וֹד בָּֽהּ׃
+זְכֹ֤ר יְהֹוָ֨ה **׀** לִבְנֵ֬י אֱד֗וֹם אֵת֮ י֤וֹם יְֽר֫וּשָׁלָ֥͏ִם הָ֭אֹ֣מְרִים עָ֤רוּ **׀** עָ֑רוּ עַ֝֗ד הַיְס֥וֹד בָּֽהּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -38100,7 +38100,7 @@ O daughter of Bavel, you [who are destined to be] despoiled, happy the one who w
 [https://torahapp.org/share/book/Psalms/r/137:9](https://torahapp.org/share/book/Psalms/r/137:9)
 
 
-אַשְׁרֵ֤י**׀** שֶׁיֹּאחֵ֓ז וְנִפֵּ֬ץ אֶֽת־עֹלָלַ֗יִךְ אֶל־הַסָּֽלַע׃{פ}
+אַשְׁרֵ֤י **׀** שֶׁיֹּאחֵ֓ז וְנִפֵּ֬ץ אֶֽת־עֹלָלַ֗יִךְ אֶל־הַסָּֽלַע׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -38119,7 +38119,7 @@ Happy the one who will seize and shatter your young ones on the rock!
 [https://torahapp.org/share/book/Psalms/r/138:1](https://torahapp.org/share/book/Psalms/r/138:1)
 
 
-לְדָוִ֨ד**׀** אוֹדְךָ֥ בְכׇל־לִבִּ֑י נֶ֖גֶד אֱלֹהִ֣ים אֲזַמְּרֶֽךָּ׃
+לְדָוִ֨ד **׀** אוֹדְךָ֥ בְכׇל־לִבִּ֑י נֶ֖גֶד אֱלֹהִ֣ים אֲזַמְּרֶֽךָּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -38215,7 +38215,7 @@ Though the L rd is exalted, He sees the lowly one, and [though] upraised He chas
 [https://torahapp.org/share/book/Psalms/r/138:7](https://torahapp.org/share/book/Psalms/r/138:7)
 
 
-אִם־אֵלֵ֤ךְ**׀** בְּקֶ֥רֶב צָרָ֗ה תְּחַ֫יֵּ֥נִי עַ֤ל אַ֣ף אֹ֭יְבַי תִּשְׁלַ֣ח יָדֶ֑ךָ וְת֖וֹשִׁיעֵ֣נִי יְמִינֶֽךָ׃
+אִם־אֵלֵ֤ךְ **׀** בְּקֶ֥רֶב צָרָ֗ה תְּחַ֫יֵּ֥נִי עַ֤ל אַ֣ף אֹ֭יְבַי תִּשְׁלַ֣ח יָדֶ֑ךָ וְת֖וֹשִׁיעֵ֣נִי יְמִינֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -38231,7 +38231,7 @@ If I walk in the midst of affliction, You will rescue me. Because of the wrath o
 [https://torahapp.org/share/book/Psalms/r/138:8](https://torahapp.org/share/book/Psalms/r/138:8)
 
 
-יְהֹוָה֮ יִגְמֹ֢ר בַּ֫עֲדִ֥י יְ֭הֹוָה חַסְדְּךָ֣ לְעוֹלָ֑ם מַעֲשֵׂ֖י יָדֶ֣יךָ אַל־תֶּֽרֶף׃{פ}
+יְהֹוָה֮ יִגְמֹ֢ר בַּ֫עֲדִ֥י יְ֭הֹוָה חַסְדְּךָ֣ לְעוֹלָ֑ם מַעֲשֵׂ֖י יָדֶ֣יךָ אַל־תֶּֽרֶף׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -38490,7 +38490,7 @@ My essence was not hidden from You, though I was fashioned in hiddenness [(the h
 [https://torahapp.org/share/book/Psalms/r/139:16](https://torahapp.org/share/book/Psalms/r/139:16)
 
 
-גׇּלְמִ֤י**׀** רָ֘א֤וּ עֵינֶ֗יךָ וְעַֽל־סִפְרְךָ֮ כֻּלָּ֢ם יִכָּ֫תֵ֥בוּ יָמִ֥ים יֻצָּ֑רוּ (ולא) [וְל֖וֹ] אֶחָ֣ד בָּהֶֽם׃
+גׇּלְמִ֤י **׀** רָ֘א֤וּ עֵינֶ֗יךָ וְעַֽל־סִפְרְךָ֮ כֻּלָּ֢ם יִכָּ֫תֵ֥בוּ יָמִ֥ים יֻצָּ֑רוּ (ולא) [וְל֖וֹ] אֶחָ֣ד בָּהֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -38538,7 +38538,7 @@ If I came to count them, [I would find them] more numerous than the sands of the
 [https://torahapp.org/share/book/Psalms/r/139:19](https://torahapp.org/share/book/Psalms/r/139:19)
 
 
-אִם־תִּקְטֹ֖ל אֱל֥וֹהַּ׀רָשָׁ֑ע וְאַנְשֵׁ֥י דָ֝מִ֗ים ס֣וּרוּ מֶֽנִּי׃
+אִם־תִּקְטֹ֖ל אֱל֥וֹהַּ ׀ רָשָׁ֑ע וְאַנְשֵׁ֥י דָ֝מִ֗ים ס֣וּרוּ מֶֽנִּי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -38570,7 +38570,7 @@ They mention You [i.e., Your name] with wicked intent (attributing Your G dlines
 [https://torahapp.org/share/book/Psalms/r/139:21](https://torahapp.org/share/book/Psalms/r/139:21)
 
 
-הֲלֽוֹא־מְשַׂנְאֶ֖יךָ יְהֹוָ֥ה׀אֶשְׂנָ֑א וּ֝בִתְקוֹמְמֶ֗יךָ אֶתְקוֹטָֽט׃
+הֲלֽוֹא־מְשַׂנְאֶ֖יךָ יְהֹוָ֥ה ׀ אֶשְׂנָ֑א וּ֝בִתְקוֹמְמֶ֗יךָ אֶתְקוֹטָֽט׃
 
 
 **The Koren Jerusalem Bible:**
@@ -38618,7 +38618,7 @@ Probe me, O L rd, and know my heart. Examine me and know my thoughts.
 [https://torahapp.org/share/book/Psalms/r/139:24](https://torahapp.org/share/book/Psalms/r/139:24)
 
 
-וּרְאֵ֗ה אִם־דֶּֽרֶךְ־עֹ֥צֶב בִּ֑י וּ֝נְחֵ֗נִי בְּדֶ֣רֶךְ עוֹלָֽם׃{פ}
+וּרְאֵ֗ה אִם־דֶּֽרֶךְ־עֹ֥צֶב בִּ֑י וּ֝נְחֵ֗נִי בְּדֶ֣רֶךְ עוֹלָֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -38701,7 +38701,7 @@ They sharpen their tongues as a snake. A spider's venom is under their lips alwa
 [https://torahapp.org/share/book/Psalms/r/140:5](https://torahapp.org/share/book/Psalms/r/140:5)
 
 
-שׇׁמְרֵ֤נִי יְהֹוָ֨ה**׀** מִ֘ידֵ֤י רָשָׁ֗ע מֵאִ֣ישׁ חֲמָסִ֣ים תִּנְצְרֵ֑נִי אֲשֶׁ֥ר חָ֝שְׁב֗וּ לִדְח֥וֹת פְּעָמָֽי׃
+שׇׁמְרֵ֤נִי יְהֹוָ֨ה **׀** מִ֘ידֵ֤י רָשָׁ֗ע מֵאִ֣ישׁ חֲמָסִ֣ים תִּנְצְרֵ֑נִי אֲשֶׁ֥ר חָ֝שְׁב֗וּ לִדְח֥וֹת פְּעָמָֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -38717,7 +38717,7 @@ Protect me, O L rd, from the hands of the evil-doer. Guard me from a man of viol
 [https://torahapp.org/share/book/Psalms/r/140:6](https://torahapp.org/share/book/Psalms/r/140:6)
 
 
-טָ֥מְנֽוּ־גֵאִ֨ים**׀** פַּ֡ח לִ֗י וַחֲבָלִ֗ים פָּ֣רְשׂוּ רֶ֭שֶׁת לְיַד־מַעְגָּ֑ל מֹקְשִׁ֖ים שָׁתוּ־לִ֣י סֶֽלָה׃
+טָ֥מְנֽוּ־גֵאִ֨ים **׀** פַּ֡ח לִ֗י וַחֲבָלִ֗ים פָּ֣רְשׂוּ רֶ֭שֶׁת לְיַד־מַעְגָּ֑ל מֹקְשִׁ֖ים שָׁתוּ־לִ֣י סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -38845,7 +38845,7 @@ I know that [ultimately] the L rd will take up the cause of the afflicted one, t
 [https://torahapp.org/share/book/Psalms/r/140:14](https://torahapp.org/share/book/Psalms/r/140:14)
 
 
-אַ֣ךְ צַ֭דִּיקִים יוֹד֣וּ לִשְׁמֶ֑ךָ יֵשְׁב֥וּ יְ֝שָׁרִ֗ים אֶת־פָּנֶֽיךָ׃{פ}
+אַ֣ךְ צַ֭דִּיקִים יוֹד֣וּ לִשְׁמֶ֑ךָ יֵשְׁב֥וּ יְ֝שָׁרִ֗ים אֶת־פָּנֶֽיךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -38912,7 +38912,7 @@ Set, O L rd, a guard on my mouth [(that my prayers be acceptable to You)]. Guard
 [https://torahapp.org/share/book/Psalms/r/141:4](https://torahapp.org/share/book/Psalms/r/141:4)
 
 
-אַל־תַּט־לִבִּ֨י לְדָבָ֪ר׀רָ֡ע לְהִתְע֘וֹלֵ֤ל עֲלִל֨וֹת**׀** בְּרֶ֗שַׁע אֶת־אִישִׁ֥ים פֹּעֲלֵי־אָ֑וֶן וּבַל־אֶ֝לְחַ֗ם בְּמַנְעַמֵּיהֶֽם׃
+אַל־תַּט־לִבִּ֨י לְדָבָ֪ר ׀ רָ֡ע לְהִתְע֘וֹלֵ֤ל עֲלִל֨וֹת **׀** בְּרֶ֗שַׁע אֶת־אִישִׁ֥ים פֹּעֲלֵי־אָ֑וֶן וּבַל־אֶ֝לְחַ֗ם בְּמַנְעַמֵּיהֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -38928,7 +38928,7 @@ Let my heart not incline to an evil thing, to do acts in wickedness with men who
 [https://torahapp.org/share/book/Psalms/r/141:5](https://torahapp.org/share/book/Psalms/r/141:5)
 
 
-יֶ֥הֶלְמֵֽנִי־צַדִּ֨יק**׀** חֶ֡סֶד וְֽיוֹכִיחֵ֗נִי שֶׁ֣מֶן רֹ֭אשׁ אַל־יָנִ֣י רֹאשִׁ֑י כִּי־ע֥וֹד וּ֝תְפִלָּתִ֗י בְּרָעוֹתֵיהֶֽם׃
+יֶ֥הֶלְמֵֽנִי־צַדִּ֨יק **׀** חֶ֡סֶד וְֽיוֹכִיחֵ֗נִי שֶׁ֣מֶן רֹ֭אשׁ אַל־יָנִ֣י רֹאשִׁ֑י כִּי־ע֥וֹד וּ֝תְפִלָּתִ֗י בְּרָעוֹתֵיהֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -38976,7 +38976,7 @@ As split [wood] scattered over the earth, so our bones [(those of David and his 
 [https://torahapp.org/share/book/Psalms/r/141:8](https://torahapp.org/share/book/Psalms/r/141:8)
 
 
-כִּ֤י אֵלֶ֨יךָ**׀** יֱהֹוִ֣ה אֲדֹנָ֣י עֵינָ֑י בְּכָ֥ה חָ֝סִ֗יתִי אַל־תְּעַ֥ר נַפְשִֽׁי׃
+כִּ֤י אֵלֶ֨יךָ **׀** יֱהֹוִ֣ה אֲדֹנָ֣י עֵינָ֑י בְּכָ֥ה חָ֝סִ֗יתִי אַל־תְּעַ֥ר נַפְשִֽׁי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -39008,7 +39008,7 @@ Save me from the trap that they have laid for me and from the [other] traps of t
 [https://torahapp.org/share/book/Psalms/r/141:10](https://torahapp.org/share/book/Psalms/r/141:10)
 
 
-יִפְּל֣וּ בְמַכְמֹרָ֣יו רְשָׁעִ֑ים יַ֥חַד אָ֝נֹכִ֗י עַֽד־אֶעֱבֽוֹר׃{פ}
+יִפְּל֣וּ בְמַכְמֹרָ֣יו רְשָׁעִ֑ים יַ֥חַד אָ֝נֹכִ֗י עַֽד־אֶעֱבֽוֹר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -39075,7 +39075,7 @@ I shall pour out my plaint before Him. I shall indite my affliction before Him.
 [https://torahapp.org/share/book/Psalms/r/142:4](https://torahapp.org/share/book/Psalms/r/142:4)
 
 
-בְּהִתְעַטֵּ֬ף עָלַ֨י**׀** רוּחִ֗י וְאַתָּה֮ יָדַ֢עְתָּ נְֽתִיבָ֫תִ֥י בְּאֹֽרַח־ז֥וּ אֲהַלֵּ֑ךְ טָמְנ֖וּ פַ֣ח לִֽי׃
+בְּהִתְעַטֵּ֬ף עָלַ֨י **׀** רוּחִ֗י וְאַתָּה֮ יָדַ֢עְתָּ נְֽתִיבָ֫תִ֥י בְּאֹֽרַח־ז֥וּ אֲהַלֵּ֑ךְ טָמְנ֖וּ פַ֣ח לִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -39091,7 +39091,7 @@ When my spirit was enwrapped [in woe] upon me, and You knew my path [to be full 
 [https://torahapp.org/share/book/Psalms/r/142:5](https://torahapp.org/share/book/Psalms/r/142:5)
 
 
-הַבֵּ֤יט יָמִ֨ין**׀** וּרְאֵה֮ וְאֵֽין־לִ֢י מַ֫כִּ֥יר אָבַ֣ד מָנ֣וֹס מִמֶּ֑נִּי אֵ֖ין דּוֹרֵ֣שׁ לְנַפְשִֽׁי׃
+הַבֵּ֤יט יָמִ֨ין **׀** וּרְאֵה֮ וְאֵֽין־לִ֢י מַ֫כִּ֥יר אָבַ֣ד מָנ֣וֹס מִמֶּ֑נִּי אֵ֖ין דּוֹרֵ֣שׁ לְנַפְשִֽׁי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -39123,7 +39123,7 @@ I cried out to You, O L rd. I said that You are my refuge, my portion in the lan
 [https://torahapp.org/share/book/Psalms/r/142:7](https://torahapp.org/share/book/Psalms/r/142:7)
 
 
-הַקְשִׁ֤יבָה**׀** אֶֽל־רִנָּתִי֮ כִּֽי־דַלּ֢וֹתִ֫י מְאֹ֥ד הַצִּילֵ֥נִי מֵרֹדְפַ֑י כִּ֖י אָמְצ֣וּ מִמֶּֽנִּי׃
+הַקְשִׁ֤יבָה **׀** אֶֽל־רִנָּתִי֮ כִּֽי־דַלּ֢וֹתִ֫י מְאֹ֥ד הַצִּילֵ֥נִי מֵרֹדְפַ֑י כִּ֖י אָמְצ֣וּ מִמֶּֽנִּי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -39139,7 +39139,7 @@ Give ear to my plaint, for I am greatly humbled. Save me from my pursuers, for t
 [https://torahapp.org/share/book/Psalms/r/142:8](https://torahapp.org/share/book/Psalms/r/142:8)
 
 
-ה֘וֹצִ֤יאָה מִמַּסְגֵּ֨ר**׀** נַפְשִׁי֮ לְהוֹד֢וֹת אֶת־שְׁ֫מֶ֥ךָ בִּ֭י יַכְתִּ֣רוּ צַדִּיקִ֑ים כִּ֖י תִגְמֹ֣ל עָלָֽי׃{פ}
+ה֘וֹצִ֤יאָה מִמַּסְגֵּ֨ר **׀** נַפְשִׁי֮ לְהוֹד֢וֹת אֶת־שְׁ֫מֶ֥ךָ בִּ֭י יַכְתִּ֣רוּ צַדִּיקִ֑ים כִּ֖י תִגְמֹ֣ל עָלָֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -39158,7 +39158,7 @@ Release my soul from its constraint to praise Your name. Because of me let the r
 [https://torahapp.org/share/book/Psalms/r/143:1](https://torahapp.org/share/book/Psalms/r/143:1)
 
 
-מִזְמ֗וֹר לְדָ֫וִ֥ד יְהֹוָ֤ה**׀** שְׁמַ֬ע תְּפִלָּתִ֗י הַאֲזִ֥ינָה אֶל־תַּחֲנוּנַ֑י בֶּאֱמֻנָתְךָ֥ עֲ֝נֵ֗נִי בְּצִדְקָתֶֽךָ׃
+מִזְמ֗וֹר לְדָ֫וִ֥ד יְהֹוָ֤ה **׀** שְׁמַ֬ע תְּפִלָּתִ֗י הַאֲזִ֥ינָה אֶל־תַּחֲנוּנַ֑י בֶּאֱמֻנָתְךָ֥ עֲ֝נֵ֗נִי בְּצִדְקָתֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -39190,7 +39190,7 @@ And do not enter into judgment with Your servant, for no living being will be fo
 [https://torahapp.org/share/book/Psalms/r/143:3](https://torahapp.org/share/book/Psalms/r/143:3)
 
 
-כִּ֥י רָ֘דַ֤ף אוֹיֵ֨ב**׀** נַפְשִׁ֗י דִּכָּ֣א לָ֭אָרֶץ חַיָּתִ֑י הוֹשִׁבַ֥נִי בְ֝מַחֲשַׁכִּ֗ים כְּמֵתֵ֥י עוֹלָֽם׃
+כִּ֥י רָ֘דַ֤ף אוֹיֵ֨ב **׀** נַפְשִׁ֗י דִּכָּ֣א לָ֭אָרֶץ חַיָּתִ֑י הוֹשִׁבַ֥נִי בְ֝מַחֲשַׁכִּ֗ים כְּמֵתֵ֥י עוֹלָֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -39222,7 +39222,7 @@ The spirit that is upon me grows faint and my heart is confounded within me.
 [https://torahapp.org/share/book/Psalms/r/143:5](https://torahapp.org/share/book/Psalms/r/143:5)
 
 
-זָ֘כַ֤רְתִּי יָמִ֨ים**׀** מִקֶּ֗דֶם הָגִ֥יתִי בְכׇל־פׇּעֳלֶ֑ךָ בְּֽמַעֲשֵׂ֖ה יָדֶ֣יךָ אֲשׂוֹחֵֽחַ׃
+זָ֘כַ֤רְתִּי יָמִ֨ים **׀** מִקֶּ֗דֶם הָגִ֥יתִי בְכׇל־פׇּעֳלֶ֑ךָ בְּֽמַעֲשֵׂ֖ה יָדֶ֣יךָ אֲשׂוֹחֵֽחַ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -39238,7 +39238,7 @@ I remember my former days [(all of the miracles You wrought for us)] and contemp
 [https://torahapp.org/share/book/Psalms/r/143:6](https://torahapp.org/share/book/Psalms/r/143:6)
 
 
-פֵּרַ֣שְׂתִּי יָדַ֣י אֵלֶ֑יךָ נַפְשִׁ֓י**׀** כְּאֶרֶץ־עֲיֵפָ֖ה לְךָ֣ סֶֽלָה׃
+פֵּרַ֣שְׂתִּי יָדַ֣י אֵלֶ֑יךָ נַפְשִׁ֓י **׀** כְּאֶרֶץ־עֲיֵפָ֖ה לְךָ֣ סֶֽלָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -39254,7 +39254,7 @@ I spread my hands out to You [in prayer]. My soul [in exile] is as the parched l
 [https://torahapp.org/share/book/Psalms/r/143:7](https://torahapp.org/share/book/Psalms/r/143:7)
 
 
-מַ֘הֵ֤ר עֲנֵ֨נִי**׀** יְהֹוָה֮ כָּלְתָ֢ה ר֫וּחִ֥י אַל־תַּסְתֵּ֣ר פָּנֶ֣יךָ מִמֶּ֑נִּי וְ֝נִמְשַׁ֗לְתִּי עִם־יֹ֥רְדֵי בֽוֹר׃
+מַ֘הֵ֤ר עֲנֵ֨נִי **׀** יְהֹוָה֮ כָּלְתָ֢ה ר֫וּחִ֥י אַל־תַּסְתֵּ֣ר פָּנֶ֣יךָ מִמֶּ֑נִּי וְ֝נִמְשַׁ֗לְתִּי עִם־יֹ֥רְדֵי בֽוֹר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -39270,7 +39270,7 @@ Make haste, answer me, O L rd; my spirit goes out. Do not conceal Your face from
 [https://torahapp.org/share/book/Psalms/r/143:8](https://torahapp.org/share/book/Psalms/r/143:8)
 
 
-הַשְׁמִ֘יעֵ֤נִי בַבֹּ֨קֶר**׀** חַסְדֶּךָ֮ כִּֽי־בְךָ֢ בָ֫טָ֥חְתִּי הוֹדִיעֵ֗נִי דֶּרֶךְ־ז֥וּ אֵלֵ֑ךְ כִּי־אֵ֝לֶ֗יךָ נָשָׂ֥אתִי נַפְשִֽׁי׃
+הַשְׁמִ֘יעֵ֤נִי בַבֹּ֨קֶר **׀** חַסְדֶּךָ֮ כִּֽי־בְךָ֢ בָ֫טָ֥חְתִּי הוֹדִיעֵ֗נִי דֶּרֶךְ־ז֥וּ אֵלֵ֑ךְ כִּי־אֵ֝לֶ֗יךָ נָשָׂ֥אתִי נַפְשִֽׁי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -39286,7 +39286,7 @@ Let me hear Your lovingkindness in the morning [of redemption], for I have trust
 [https://torahapp.org/share/book/Psalms/r/143:9](https://torahapp.org/share/book/Psalms/r/143:9)
 
 
-הַצִּילֵ֖נִי מֵאֹיְבַ֥י׀יְהֹוָ֗ה אֵלֶ֥יךָ כִסִּֽתִי׃
+הַצִּילֵ֖נִי מֵאֹיְבַ֥י ׀ יְהֹוָ֗ה אֵלֶ֥יךָ כִסִּֽתִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -39302,7 +39302,7 @@ Rescue me from my foes, O L rd. With You [alone] have I concealed [my tribulatio
 [https://torahapp.org/share/book/Psalms/r/143:10](https://torahapp.org/share/book/Psalms/r/143:10)
 
 
-לַמְּדֵ֤נִי**׀** לַ֥עֲשׂ֣וֹת רְצוֹנֶךָ֮ כִּֽי־אַתָּ֢ה אֱל֫וֹהָ֥י רוּחֲךָ֥ טוֹבָ֑ה תַּ֝נְחֵ֗נִי בְּאֶ֣רֶץ מִישֽׁוֹר׃
+לַמְּדֵ֤נִי **׀** לַ֥עֲשׂ֣וֹת רְצוֹנֶךָ֮ כִּֽי־אַתָּ֢ה אֱל֫וֹהָ֥י רוּחֲךָ֥ טוֹבָ֑ה תַּ֝נְחֵ֗נִי בְּאֶ֣רֶץ מִישֽׁוֹר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -39318,7 +39318,7 @@ Instruct me to do Your will, for You are my G d. Your goodly will shall lead me 
 [https://torahapp.org/share/book/Psalms/r/143:11](https://torahapp.org/share/book/Psalms/r/143:11)
 
 
-לְמַעַן־שִׁמְךָ֣ יְהֹוָ֣ה תְּחַיֵּ֑נִי בְּצִדְקָתְךָ֓**׀** תּוֹצִ֖יא מִצָּרָ֣ה נַפְשִֽׁי׃
+לְמַעַן־שִׁמְךָ֣ יְהֹוָ֣ה תְּחַיֵּ֑נִי בְּצִדְקָתְךָ֓ **׀** תּוֹצִ֖יא מִצָּרָ֣ה נַפְשִֽׁי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -39334,7 +39334,7 @@ For Your name's sake, O L rd, sustain me. In Your righteousness, free my soul fr
 [https://torahapp.org/share/book/Psalms/r/143:12](https://torahapp.org/share/book/Psalms/r/143:12)
 
 
-וּֽבְחַסְדְּךָ֮ תַּצְמִ֢ית אֹ֫יְבָ֥י וְֽ֭הַאֲבַדְתָּ כׇּל־צֹרְרֵ֣י נַפְשִׁ֑י כִּ֝֗י אֲנִ֣י עַבְדֶּֽךָ׃{פ}
+וּֽבְחַסְדְּךָ֮ תַּצְמִ֢ית אֹ֫יְבָ֥י וְֽ֭הַאֲבַדְתָּ כׇּל־צֹרְרֵ֣י נַפְשִׁ֑י כִּ֝֗י אֲנִ֣י עַבְדֶּֽךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -39353,7 +39353,7 @@ And in Your lovingkindness, cut off my foes and destroy all the oppressors of my
 [https://torahapp.org/share/book/Psalms/r/144:1](https://torahapp.org/share/book/Psalms/r/144:1)
 
 
-לְדָוִ֨ד**׀** בָּ֘ר֤וּךְ יְהֹוָ֨ה**׀** צוּרִ֗י הַֽמְלַמֵּ֣ד יָדַ֣י לַקְרָ֑ב אֶ֝צְבְּעוֹתַ֗י לַמִּלְחָמָֽה׃
+לְדָוִ֨ד **׀** בָּ֘ר֤וּךְ יְהֹוָ֨ה **׀** צוּרִ֗י הַֽמְלַמֵּ֣ד יָדַ֣י לַקְרָ֑ב אֶ֝צְבְּעוֹתַ֗י לַמִּלְחָמָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -39529,7 +39529,7 @@ Rescue me, and deliver me from the hand of strangers, whose mouth speaks vanity,
 [https://torahapp.org/share/book/Psalms/r/144:12](https://torahapp.org/share/book/Psalms/r/144:12)
 
 
-אֲשֶׁ֤ר בָּנֵ֨ינוּ**׀** כִּנְטִעִים֮ מְגֻדָּלִ֢ים בִּֽנְעוּרֵ֫יהֶ֥ם בְּנוֹתֵ֥ינוּ כְזָוִיֹּ֑ת מְ֝חֻטָּב֗וֹת תַּבְנִ֥ית הֵיכָֽל׃
+אֲשֶׁ֤ר בָּנֵ֨ינוּ **׀** כִּנְטִעִים֮ מְגֻדָּלִ֢ים בִּֽנְעוּרֵ֫יהֶ֥ם בְּנוֹתֵ֥ינוּ כְזָוִיֹּ֑ת מְ֝חֻטָּב֗וֹת תַּבְנִ֥ית הֵיכָֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -39577,7 +39577,7 @@ Our leaders are borne [i.e., respected (by their charges), so that] there is no 
 [https://torahapp.org/share/book/Psalms/r/144:15](https://torahapp.org/share/book/Psalms/r/144:15)
 
 
-אַשְׁרֵ֣י הָ֭עָם שֶׁכָּ֣כָה לּ֑וֹ אַֽשְׁרֵ֥י הָ֝עָ֗ם שֱׁיְהֹוָ֥ה אֱלֹהָֽיו׃{פ}
+אַשְׁרֵ֣י הָ֭עָם שֶׁכָּ֣כָה לּ֑וֹ אַֽשְׁרֵ֥י הָ֝עָ֗ם שֱׁיְהֹוָ֥ה אֱלֹהָֽיו׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -39772,7 +39772,7 @@ And the glory of Your kingdom shall they [(one generation to another)] proclaim,
 [https://torahapp.org/share/book/Psalms/r/145:12](https://torahapp.org/share/book/Psalms/r/145:12)
 
 
-לְהוֹדִ֤יעַ**׀** לִבְנֵ֣י הָ֭אָדָם גְּבוּרֹתָ֑יו וּ֝כְב֗וֹד הֲדַ֣ר מַלְכוּתֽוֹ׃
+לְהוֹדִ֤יעַ **׀** לִבְנֵ֣י הָ֭אָדָם גְּבוּרֹתָ֑יו וּ֝כְב֗וֹד הֲדַ֣ר מַלְכוּתֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -39916,7 +39916,7 @@ The L rd guards all of His lovers, and all of the wicked He will destroy.
 [https://torahapp.org/share/book/Psalms/r/145:21](https://torahapp.org/share/book/Psalms/r/145:21)
 
 
-תְּהִלַּ֥ת יְהֹוָ֗ה יְֽדַבֶּ֫ר־פִּ֥י וִיבָרֵ֣ךְ כׇּל־בָּ֭שָׂר שֵׁ֥ם קׇדְשׁ֗וֹ לְעוֹלָ֥ם וָעֶֽד׃{פ}
+תְּהִלַּ֥ת יְהֹוָ֗ה יְֽדַבֶּ֫ר־פִּ֥י וִיבָרֵ֣ךְ כׇּל־בָּ֭שָׂר שֵׁ֥ם קׇדְשׁ֗וֹ לְעוֹלָ֥ם וָעֶֽד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -39967,7 +39967,7 @@ I shall praise the L rd in my life. I shall sing to the L rd while I yet [live].
 [https://torahapp.org/share/book/Psalms/r/146:3](https://torahapp.org/share/book/Psalms/r/146:3)
 
 
-אַל־תִּבְטְח֥וּ בִנְדִיבִ֑ים בְּבֶן־אָדָ֓ם**׀** שֶׁ֤אֵ֖ין ל֥וֹ תְשׁוּעָֽה׃
+אַל־תִּבְטְח֥וּ בִנְדִיבִ֑ים בְּבֶן־אָדָ֓ם **׀** שֶׁ֤אֵ֖ין ל֥וֹ תְשׁוּעָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -40015,7 +40015,7 @@ Happy the man whose help is the G d of Jacob [viz. Genesis 28:15], whose hope is
 [https://torahapp.org/share/book/Psalms/r/146:6](https://torahapp.org/share/book/Psalms/r/146:6)
 
 
-עֹשֶׂ֤ה**׀** שָׁ֘מַ֤יִם וָאָ֗רֶץ אֶת־הַיָּ֥ם וְאֶת־כׇּל־אֲשֶׁר־בָּ֑ם הַשֹּׁמֵ֖ר אֱמֶ֣ת לְעוֹלָֽם׃
+עֹשֶׂ֤ה **׀** שָׁ֘מַ֤יִם וָאָ֗רֶץ אֶת־הַיָּ֥ם וְאֶת־כׇּל־אֲשֶׁר־בָּ֑ם הַשֹּׁמֵ֖ר אֱמֶ֣ת לְעוֹלָֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -40031,7 +40031,7 @@ who made heaven, and earth, the sea, and all that is in them: who keeps truth fo
 [https://torahapp.org/share/book/Psalms/r/146:7](https://torahapp.org/share/book/Psalms/r/146:7)
 
 
-עֹשֶׂ֤ה מִשְׁפָּ֨ט**׀** לָעֲשׁוּקִ֗ים נֹתֵ֣ן לֶ֭חֶם לָרְעֵבִ֑ים יְ֝הֹוָ֗ה מַתִּ֥יר אֲסוּרִֽים׃
+עֹשֶׂ֤ה מִשְׁפָּ֨ט **׀** לָעֲשׁוּקִ֗ים נֹתֵ֣ן לֶ֭חֶם לָרְעֵבִ֑ים יְ֝הֹוָ֗ה מַתִּ֥יר אֲסוּרִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -40047,7 +40047,7 @@ The executor of justice for the despoiled. He gives bread to the hungry. The L r
 [https://torahapp.org/share/book/Psalms/r/146:8](https://torahapp.org/share/book/Psalms/r/146:8)
 
 
-יְהֹוָ֤ה**׀** פֹּ֘קֵ֤חַ עִוְרִ֗ים יְ֭הֹוָה זֹקֵ֣ף כְּפוּפִ֑ים יְ֝הֹוָ֗ה אֹהֵ֥ב צַדִּיקִֽים׃
+יְהֹוָ֤ה **׀** פֹּ֘קֵ֤חַ עִוְרִ֗ים יְ֭הֹוָה זֹקֵ֣ף כְּפוּפִ֑ים יְ֝הֹוָ֗ה אֹהֵ֥ב צַדִּיקִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -40063,7 +40063,7 @@ The L rd gives sight to the blind. The L rd straightens the bowed. The L rd love
 [https://torahapp.org/share/book/Psalms/r/146:9](https://torahapp.org/share/book/Psalms/r/146:9)
 
 
-יְהֹוָ֤ה**׀** שֹׁ֘מֵ֤ר אֶת־גֵּרִ֗ים יָת֣וֹם וְאַלְמָנָ֣ה יְעוֹדֵ֑ד וְדֶ֖רֶךְ רְשָׁעִ֣ים יְעַוֵּֽת׃
+יְהֹוָ֤ה **׀** שֹׁ֘מֵ֤ר אֶת־גֵּרִ֗ים יָת֣וֹם וְאַלְמָנָ֣ה יְעוֹדֵ֑ד וְדֶ֖רֶךְ רְשָׁעִ֣ים יְעַוֵּֽת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -40079,7 +40079,7 @@ The L rd keeps the converts. He heartens the orphan and the widow, and He makes 
 [https://torahapp.org/share/book/Psalms/r/146:10](https://torahapp.org/share/book/Psalms/r/146:10)
 
 
-יִמְלֹ֤ךְ יְהֹוָ֨ה**׀** לְעוֹלָ֗ם אֱלֹהַ֣יִךְ צִ֭יּוֹן לְדֹ֥ר וָדֹ֗ר הַֽלְלוּ־יָֽהּ׃{פ}
+יִמְלֹ֤ךְ יְהֹוָ֨ה **׀** לְעוֹלָ֗ם אֱלֹהַ֣יִךְ צִ֭יּוֹן לְדֹ֥ר וָדֹ֗ר הַֽלְלוּ־יָֽהּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -40098,7 +40098,7 @@ The L rd will reign forever [(He will establish His kingdom with the redemption 
 [https://torahapp.org/share/book/Psalms/r/147:1](https://torahapp.org/share/book/Psalms/r/147:1)
 
 
-הַ֥לְלוּ־יָ֨הּ**׀** כִּי־ט֭וֹב זַמְּרָ֣ה אֱלֹהֵ֑ינוּ כִּי־נָ֝עִ֗ים נָאוָ֥ה תְהִלָּֽה׃
+הַ֥לְלוּ־יָ֨הּ **׀** כִּי־ט֭וֹב זַמְּרָ֣ה אֱלֹהֵ֑ינוּ כִּי־נָ֝עִ֗ים נָאוָ֥ה תְהִלָּֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -40210,7 +40210,7 @@ Answer the L rd in thanksgiving; sing to the L rd on the lyre.
 [https://torahapp.org/share/book/Psalms/r/147:8](https://torahapp.org/share/book/Psalms/r/147:8)
 
 
-הַֽמְכַסֶּ֬ה שָׁמַ֨יִם**׀** בְּעָבִ֗ים הַמֵּכִ֣ין לָאָ֣רֶץ מָטָ֑ר הַמַּצְמִ֖יחַ הָרִ֣ים חָצִֽיר׃
+הַֽמְכַסֶּ֬ה שָׁמַ֨יִם **׀** בְּעָבִ֗ים הַמֵּכִ֣ין לָאָ֣רֶץ מָטָ֑ר הַמַּצְמִ֖יחַ הָרִ֣ים חָצִֽיר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -40402,7 +40402,7 @@ He tells His word to Jacob, His statutes and His judgments to Israel.
 [https://torahapp.org/share/book/Psalms/r/147:20](https://torahapp.org/share/book/Psalms/r/147:20)
 
 
-לֹ֘א־עָ֤שָׂה כֵ֨ן**׀** לְכׇל־גּ֗וֹי וּמִשְׁפָּטִ֥ים בַּל־יְדָע֗וּם הַֽלְלוּ־יָֽהּ׃{פ}
+לֹ֘א־עָ֤שָׂה כֵ֨ן **׀** לְכׇל־גּ֗וֹי וּמִשְׁפָּטִ֥ים בַּל־יְדָע֗וּם הַֽלְלוּ־יָֽהּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -40421,7 +40421,7 @@ He has not done so with any nation, and they do not know His judgments, Halleluk
 [https://torahapp.org/share/book/Psalms/r/148:1](https://torahapp.org/share/book/Psalms/r/148:1)
 
 
-הַ֥לְלוּ־יָ֨הּ**׀** הַֽלְל֣וּ אֶת־יְ֭הֹוָה מִן־הַשָּׁמַ֑יִם הַֽ֝לְל֗וּהוּ בַּמְּרוֹמִֽים׃
+הַ֥לְלוּ־יָ֨הּ **׀** הַֽלְל֣וּ אֶת־יְ֭הֹוָה מִן־הַשָּׁמַ֑יִם הַֽ֝לְל֗וּהוּ בַּמְּרוֹמִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -40469,7 +40469,7 @@ Praise Him sun and moon. Praise Him all the stars of the night.
 [https://torahapp.org/share/book/Psalms/r/148:4](https://torahapp.org/share/book/Psalms/r/148:4)
 
 
-הַֽ֭לְלוּהוּ שְׁמֵ֣י הַשָּׁמָ֑יִם וְ֝הַמַּ֗יִם אֲשֶׁ֤ר**׀** מֵעַ֬ל הַשָּׁמָֽיִם׃
+הַֽ֭לְלוּהוּ שְׁמֵ֣י הַשָּׁמָ֑יִם וְ֝הַמַּ֗יִם אֲשֶׁ֤ר **׀** מֵעַ֬ל הַשָּׁמָֽיִם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -40613,7 +40613,7 @@ Young men and also maidens, elders along with youths.
 [https://torahapp.org/share/book/Psalms/r/148:13](https://torahapp.org/share/book/Psalms/r/148:13)
 
 
-יְהַלְל֤וּ**׀** אֶת־שֵׁ֬ם יְהֹוָ֗ה כִּֽי־נִשְׂגָּ֣ב שְׁמ֣וֹ לְבַדּ֑וֹ ה֝וֹד֗וֹ עַל־אֶ֥רֶץ וְשָׁמָֽיִם׃
+יְהַלְל֤וּ **׀** אֶת־שֵׁ֬ם יְהֹוָ֗ה כִּֽי־נִשְׂגָּ֣ב שְׁמ֣וֹ לְבַדּ֑וֹ ה֝וֹד֗וֹ עַל־אֶ֥רֶץ וְשָׁמָֽיִם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -40629,7 +40629,7 @@ Let them praise the name of the L rd, for His name alone is exalted. His glory i
 [https://torahapp.org/share/book/Psalms/r/148:14](https://torahapp.org/share/book/Psalms/r/148:14)
 
 
-וַיָּ֤רֶם קֶ֨רֶן**׀** לְעַמּ֡וֹ תְּהִלָּ֤ה לְֽכׇל־חֲסִידָ֗יו לִבְנֵ֣י יִ֭שְׂרָאֵל עַ֥ם קְרֹב֗וֹ הַֽלְלוּ־יָֽהּ׃{פ}
+וַיָּ֤רֶם קֶ֨רֶן **׀** לְעַמּ֡וֹ תְּהִלָּ֤ה לְֽכׇל־חֲסִידָ֗יו לִבְנֵ֣י יִ֭שְׂרָאֵל עַ֥ם קְרֹב֗וֹ הַֽלְלוּ־יָֽהּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -40648,7 +40648,7 @@ And He has lifted the horn of His people, praise for all of His saintly ones, fo
 [https://torahapp.org/share/book/Psalms/r/149:1](https://torahapp.org/share/book/Psalms/r/149:1)
 
 
-הַ֥לְלוּ־יָ֨הּ**׀** שִׁ֣ירוּ לַֽ֭יהֹוָה שִׁ֣יר חָדָ֑שׁ תְּ֝הִלָּת֗וֹ בִּקְהַ֥ל חֲסִידִֽים׃
+הַ֥לְלוּ־יָ֨הּ **׀** שִׁ֣ירוּ לַֽ֭יהֹוָה שִׁ֣יר חָדָ֑שׁ תְּ֝הִלָּת֗וֹ בִּקְהַ֥ל חֲסִידִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -40776,7 +40776,7 @@ To bind their kings in chains, their nobles in shackles of iron.
 [https://torahapp.org/share/book/Psalms/r/149:9](https://torahapp.org/share/book/Psalms/r/149:9)
 
 
-לַעֲשׂ֤וֹת בָּהֶ֨ם**׀** מִשְׁפָּ֬ט כָּת֗וּב הָדָ֣ר ה֭וּא לְכׇל־חֲסִידָ֗יו הַֽלְלוּ־יָֽהּ׃{פ}
+לַעֲשׂ֤וֹת בָּהֶ֨ם **׀** מִשְׁפָּ֬ט כָּת֗וּב הָדָ֣ר ה֭וּא לְכׇל־חֲסִידָ֗יו הַֽלְלוּ־יָֽהּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -40795,7 +40795,7 @@ To execute upon them the written judgment [viz. Ezekiel 2:14], [shedding] splend
 [https://torahapp.org/share/book/Psalms/r/150:1](https://torahapp.org/share/book/Psalms/r/150:1)
 
 
-הַ֥לְלוּ־יָ֨הּ**׀** הַֽלְלוּ־אֵ֥ל בְּקׇדְשׁ֑וֹ הַֽ֝לְל֗וּהוּ בִּרְקִ֥יעַ עֻזּֽוֹ׃
+הַ֥לְלוּ־יָ֨הּ **׀** הַֽלְלוּ־אֵ֥ל בְּקׇדְשׁ֑וֹ הַֽ֝לְל֗וּהוּ בִּרְקִ֥יעַ עֻזּֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**

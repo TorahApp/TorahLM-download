@@ -24,7 +24,7 @@ Version (He): Vilna Edition (Segments: 258, License: Public Domain)
 [https://torahapp.org/share/book/Rif%20Beitzah/r/1a:1](https://torahapp.org/share/book/Rif%20Beitzah/r/1a:1)
 
 
-**ביצה** **שנולדה** ביום טוב ב"ש אומרים תאכל ובית הלל אומרים לא תאכל בית שמאי אומרים שאור בכזית וחמץ בככותבת וב"ה אומרים זה וזה בכזית:
+**ביצה שנולדה** ביום טוב ב"ש אומרים תאכל ובית הלל אומרים לא תאכל בית שמאי אומרים שאור בכזית וחמץ בככותבת וב"ה אומרים זה וזה בכזית:
 
 
 ###### Rif Beitzah 1a:2

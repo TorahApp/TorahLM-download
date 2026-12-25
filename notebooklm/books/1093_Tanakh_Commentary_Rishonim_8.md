@@ -240,7 +240,7 @@ Version (En): Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, M
 [https://torahapp.org/share/book/Gur%20Aryeh%20on%20Shemot/r/1:17:2](https://torahapp.org/share/book/Gur%20Aryeh%20on%20Shemot/r/1:17:2)
 
 
-**לפי שלשון עבר****יש חילוק.** שהרי 'פעלו' הוא לנסתרות, ו'פעלתם' לנוכחות, 'ובלשון עתיד אין הפרש, "ותחיינה את הילדים" הוא לשון עתיד, רק שהוי"ו מהפך לעבר, אבל המלה בעצמה לשון עתיד בלא וי"ו ההפוך. וכך יש להיות, לפי שתיבה זו וכיוצא בה משמשת לשון פעלו ופעלתם:
+**לפי שלשון עבר יש חילוק.** שהרי 'פעלו' הוא לנסתרות, ו'פעלתם' לנוכחות, 'ובלשון עתיד אין הפרש, "ותחיינה את הילדים" הוא לשון עתיד, רק שהוי"ו מהפך לעבר, אבל המלה בעצמה לשון עתיד בלא וי"ו ההפוך. וכך יש להיות, לפי שתיבה זו וכיוצא בה משמשת לשון פעלו ופעלתם:
 
 
 
@@ -3204,7 +3204,7 @@ Version (En): Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, M
 [https://torahapp.org/share/book/Gur%20Aryeh%20on%20Shemot/r/13:17:4](https://torahapp.org/share/book/Gur%20Aryeh%20on%20Shemot/r/13:17:4)
 
 
-**יחשבו מחשבה על שיצאו ויתנו לב לשוב.** הפך הפירוש שלא כסדר הכתוב, ותירץ הרא"ם כי לא יתנו לשוב רק אחר ראיית המלחמה, לא כמו מצב הפסוק. ואין זה נכון, דהא שפיר כתב "פן ינחם העם" כאשר יראו מלחמה. אבל הפך הפירוש כדי שיהיה דבוק "פן ינחם" אצל "ושבו מצרימה", כאילו כתוב 'בראותם מלחמה פן ינחם ושבו מצרימה', כי פירוש "ינחם" '**יחשבו מחשבה על שיצאו ויתנו לב לשוב**', וכאשר הוא דבוק אל "ושבו מצרימה" הוי שפיר "פן ינחם העם", וממילא נלמוד כי המחשבה – על שיצאו, שהרי הוא דבק אל "ושבו", אבל כאשר הוא מחובר אל "בראותם מלחמה" לא נוכל למילף כי 'המחשבה על שיצאו ויתנו לב לשוב', דהא לא כתיב רק "פן ינחם", ולא ידענו מה הוא הנחמה הזאת, והוא חסר בכתוב, ולכך אמר שהוא דבק אל "ושבו", ומזה ידעינן כי "פן ינחם" רוצה לומר 'יחשבו מחשבה על שיצאו', ולפיכך "ושבו מצרימה":
+**יחשבו מחשבה על שיצאו ויתנו לב לשוב.** הפך הפירוש שלא כסדר הכתוב, ותירץ הרא"ם כי לא יתנו לשוב רק אחר ראיית המלחמה, לא כמו מצב הפסוק. ואין זה נכון, דהא שפיר כתב "פן ינחם העם" כאשר יראו מלחמה. אבל הפך הפירוש כדי שיהיה דבוק "פן ינחם" אצל "ושבו מצרימה", כאילו כתוב 'בראותם מלחמה פן ינחם ושבו מצרימה', כי פירוש "ינחם" '**יחשבו מחשבה על שיצאו ויתנו לב לשוב** ', וכאשר הוא דבוק אל "ושבו מצרימה" הוי שפיר "פן ינחם העם", וממילא נלמוד כי המחשבה – על שיצאו, שהרי הוא דבק אל "ושבו", אבל כאשר הוא מחובר אל "בראותם מלחמה" לא נוכל למילף כי 'המחשבה על שיצאו ויתנו לב לשוב', דהא לא כתיב רק "פן ינחם", ולא ידענו מה הוא הנחמה הזאת, והוא חסר בכתוב, ולכך אמר שהוא דבק אל "ושבו", ומזה ידעינן כי "פן ינחם" רוצה לומר 'יחשבו מחשבה על שיצאו', ולפיכך "ושבו מצרימה":
 ואם תאמר ומי איכא ספיקא קמיה שמיא (ברכות ג ע"ב) שאמר "פן ינחם העם", יש לומר דאף על גב דודאי הכל גלוי לפני הקב"ה, דבר זה – שהוא ההליכה בדרך פשוטה – אינו אלא ספק מצד עצמו, דהא אם ישראל צדיקים לא יתחרטו על יציאתם, ואף על גב דהקב"ה יודע קושי ערפם של ישראל (להלן לב, ט) וידע שיחזרו, מכל מקום מצד ההליכה דרך הפשוטה אינו רק ספק, ולפיכך קאמר "פן ינחם", אבל אם יתחרטו אז בודאי ישובו, שהרי הדרך קרוב הוא. וכן פירוש הכתוב – דבר זה להוליך אותם בפשוטה יכול להביא ישראל שיחזרו למצרים. ואין הכתוב מדבר היאך הוא גלוי לפניו, דודאי גלוי שודאי יתחרטו על שיצאו, אבל הכתוב מדבר כי דבר זה להוליך אותם בפשוטו אין זה רק אפשרות שיחזרו למצרים, ואין הכתוב מדבר בידיעתו, שודאי השם יתברך יודע מה שיעשו:
 
 
@@ -6974,7 +6974,7 @@ This comes to warn about the cherubim, etc. For if not so, why do I need [the ph
 [https://torahapp.org/share/book/Gur%20Aryeh%20on%20Shemot/r/24:16:1](https://torahapp.org/share/book/Gur%20Aryeh%20on%20Shemot/r/24:16:1)
 
 
-**כל תרי"ג מצות וכו'.**דאין לומר התורה כמשמעו, שהרי הקב"ה לא כתב התורה, אלא הלוחות "מכתב אלקים" (להלן לב, טז):
+**כל תרי"ג מצות וכו'.** דאין לומר התורה כמשמעו, שהרי הקב"ה לא כתב התורה, אלא הלוחות "מכתב אלקים" (להלן לב, טז):
 
 
 ###### Gur Aryeh on Shemot 24:16:2
@@ -9928,7 +9928,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **ומה טעם פתח בבראשית.** בלשון ניחותא ותירוץ הוא ר"ל הפסוק בתהלים הוא מפרש הטעם למה התחיל בבראשית. והכי משמע מן הפסוק כח מעשיו פי' דהוא מעשה בראשית ולכך הגיד לעמו משום שרצה לתת להם נחלת גוים דבשביל אברהם שהבטיחו הקב"ה שיתן לזרעו את ארץ כנען (והירושה היא משכר מצות וחשובה כמצות) וא"כ צריך להודיע שהבריאה הוא כח מעשיו. א"נ י"ל היה לו לכתוב ספר בראשית אחר האזינו ולא להתחיל בו כאן ומתרץ משום כח מעשיו וכו' ר"ל אם היה כותב ספר בראשית בסוף הספר לא היתה הוכחה שהכתוב בא להעיד שאין בני ישראל כליסטים אלא היינו אומרים מה שנכתב ספר בראשית הוא להגיד שאין העולם קדמון שהוא עיקר האמונה וכמו שכתב הרמב"ן אבל עכשיו מה שהתחיל בראשית ע"כ צריכין אנו לומר ולפרש משום כח מעשיו וכו' והכתוב עצמו מעיד על זה ודו"ק:
 
 
-**What is the reason... begins with “In the beginning?”**This is not a question but [the start of] the answer. Rashi is saying: The verse in Tehillim explains the reason why the Torah begins with “In the beginning.” For the verse means, “He declared the power of His works” (i.e., the Creation of the world) “to His people.” Why? Because He wanted “to give them the inheritance of nations.” It is on account of Avraham, whom Hashem promised to give Eretz Canaan to his offspring, (and the inheritance was in reward for the mitzvos, and it is considered like the mitzvos). [Thus, the Torah indeed begins with the mitzvos]. For this reason [of giving them “the inheritance of nations,”] Hashem needed to declare that the Creation of the world is the power of His works. Alternatively, we could say [that Rashi is asking]: The Book of Bereishis should have been written [at the end,] after Parshas Haazinu. Why then does the Torah begin with it? Rashi answers: Because of “He declared the power of his works, etc.” Rashi is saying that if Bereishis would be at the end of the Torah, it would not be clear that the Torah’s intention was to testify that Bnei Yisrael are not robbers. Rather, we would think that Bereishis was written to teach that the world [is Hashem’s Creation and] did not always exist; this is central to our faith, as Ramban explains. But now that the Torah *begins* with Creation, we must say that the Torahs’s intention is to testify that “He declared the power of His works....”
+**What is the reason... begins with “In the beginning?”** This is not a question but [the start of] the answer. Rashi is saying: The verse in Tehillim explains the reason why the Torah begins with “In the beginning.” For the verse means, “He declared the power of His works” (i.e., the Creation of the world) “to His people.” Why? Because He wanted “to give them the inheritance of nations.” It is on account of Avraham, whom Hashem promised to give Eretz Canaan to his offspring, (and the inheritance was in reward for the mitzvos, and it is considered like the mitzvos). [Thus, the Torah indeed begins with the mitzvos]. For this reason [of giving them “the inheritance of nations,”] Hashem needed to declare that the Creation of the world is the power of His works. Alternatively, we could say [that Rashi is asking]: The Book of Bereishis should have been written [at the end,] after Parshas Haazinu. Why then does the Torah begin with it? Rashi answers: Because of “He declared the power of his works, etc.” Rashi is saying that if Bereishis would be at the end of the Torah, it would not be clear that the Torah’s intention was to testify that Bnei Yisrael are not robbers. Rather, we would think that Bereishis was written to teach that the world [is Hashem’s Creation and] did not always exist; this is central to our faith, as Ramban explains. But now that the Torah *begins* with Creation, we must say that the Torahs’s intention is to testify that “He declared the power of His works....”
 
 
 ###### Siftei Chakhamim, Genesis 1:1:5
@@ -9961,7 +9961,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **בשביל התורה.** ולא הוה מלשון התחלה שצריך להיות סמוכה וה"פ של בראשית בשביל התורה וישראל [ושימושה של ב' כמו בעבור]:
 
 
-**For the sake of the Torah.**This is because the word ראשית cannot mean the start [of the sequence of Creation], as then it would be annexed to the following word. Thus, בראשית means “For the sake of the [ראשית, which is the] Torah and Israel.” (The ב means “for the sake of”).
+**For the sake of the Torah.** This is because the word ראשית cannot mean the start [of the sequence of Creation], as then it would be annexed to the following word. Thus, בראשית means “For the sake of the [ראשית, which is the] Torah and Israel.” (The ב means “for the sake of”).
 
 
 ###### Siftei Chakhamim, Genesis 1:1:8
@@ -9972,7 +9972,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **ואם באת לפרשו כפשוטו.** ר"ל שיהא בראשית מלה סמוכה אזי ממלת ברא שהוא פעל עבר צריך אתה לעשות שם כאלו נכתב במקום ברא בריית דהיא דבוק דיש אם למסורת וכיון דנמסר בלא נקודה יוכל לקראת ברוא כמו ברא:
 
 
-**But if you insist on the simple interpretation.**I.e., if you say that בראשית is a word annexed to the following word, then you must change the past tense verb בָּרָא into the “noun” ברוא, as if it was written בְּרִיאַת (the creating of) instead of בָּרָא. Thus, בְּרוֹא itself will be annexed [to the coming words. This interpretation is possible] because we may follow the way the Torah is written and handed down without vowelization, and therefore בָּרָא can be read as בְּרֹא.
+**But if you insist on the simple interpretation.** I.e., if you say that בראשית is a word annexed to the following word, then you must change the past tense verb בָּרָא into the “noun” ברוא, as if it was written בְּרִיאַת (the creating of) instead of בָּרָא. Thus, בְּרוֹא itself will be annexed [to the coming words. This interpretation is possible] because we may follow the way the Torah is written and handed down without vowelization, and therefore בָּרָא can be read as בְּרֹא.
 
 
 ###### Siftei Chakhamim, Genesis 1:1:9
@@ -9983,7 +9983,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **כמו בראשית ברוא.** דבראשית כמו בתחלת בריאת וכו' ובאותו תחלת הבריאה וכאשר היתה הארץ תוהו ובוהו וחושך ומתוך שהיה חושך לכך ויאמר אלהים יהי אור וכל הענין מוסב על ויאמר אלהים:
 
 
-**As if, “At the beginning of the creating.”**Thus, בראשית [and what follows] will mean: At the start of the creating of heaven and earth, the situation was that the earth was unformed and desolate, and darkness. And because it was dark, Hashem said, “Let there be light.” It all leads up to: Hashem said, “Let there be light.”
+**As if, “At the beginning of the creating.”** Thus, בראשית [and what follows] will mean: At the start of the creating of heaven and earth, the situation was that the earth was unformed and desolate, and darkness. And because it was dark, Hashem said, “Let there be light.” It all leads up to: Hashem said, “Let there be light.”
 
 
 ###### Siftei Chakhamim, Genesis 1:1:10
@@ -10038,7 +10038,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **ועדיין לא גלה כו'.** אע"פ שבריאת אש והמלאכים ג"כ לא נזכרו בתורה ואפ"ה נבראו ביום ב' שאני מים דהכתוב מזכירם בענין סידור הבריאה ורוח אלהים מרחפת על פני המים היה לו להזכיר זמן בריאתם:
 
 
-**The Torah not yet having revealed...**The creation of fire and of the angels was also not mentioned in the Torah, although [the angels] were created on the second day, [and the heavens were created from fire and water. If so, why does this not raise the same question? The answer is:] Water is different because the Torah mentions it in the sequence of creation: “The breath of Elohim hovered above the surface of the water” (v. 2). Thus, the time of its creation should be mentioned.
+**The Torah not yet having revealed...** The creation of fire and of the angels was also not mentioned in the Torah, although [the angels] were created on the second day, [and the heavens were created from fire and water. If so, why does this not raise the same question? The answer is:] Water is different because the Torah mentions it in the sequence of creation: “The breath of Elohim hovered above the surface of the water” (v. 2). Thus, the time of its creation should be mentioned.
 
 
 ###### Siftei Chakhamim, Genesis 1:1:15
@@ -10049,7 +10049,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **הא למדת שקדמו המים לארץ.** והא שמתרץ הכא ולא הביא זה התירוץ לעיל גבי ולא בא המקרא וכו' היה לו לומר א"כ תמה עצמך וכו' י"ל דלעיל יכול לדחות דלא חשיב במוקדמים אלא מבריאת שמים וארץ ואילך ומה שהיה קודם זה לא קחשיב אבל כאן דפירש בראשית הכל דמשמע שלא ברא כלום קודם שמים וארץ א"כ קשה תמה וכו':
 
 
-**Thus teaching that the waters preceded the earth**. [You might ask:] Why does Rashi give this answer here, and not above, where he said: “This verse does not intend to teach the sequence of creation”? The answer is: above, you could have deflected this answer, and argued that the Torah deals only with what came *after* the creation of heaven and earth. But now that Rashi is speaking of “the beginning of*everything*,” this implies that nothing was created before heaven and earth. So here Rashi says: “You must question yourself...”
+**Thus teaching that the waters preceded the earth**. [You might ask:] Why does Rashi give this answer here, and not above, where he said: “This verse does not intend to teach the sequence of creation”? The answer is: above, you could have deflected this answer, and argued that the Torah deals only with what came *after* the creation of heaven and earth. But now that Rashi is speaking of “the beginning of *everything*,” this implies that nothing was created before heaven and earth. So here Rashi says: “You must question yourself...”
 
 
 ###### Siftei Chakhamim, Genesis 1:1:16
@@ -10082,7 +10082,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **לשון ריקות וצדו.** נראה דרש"י סובר שהם מן שמות הנרדפין ר"ל ששניהם ל' שממה אי נמי ר"ל ריקות הוא ל' מקרא וצדיא הוא ל' ארמי ושניהם הם לשון ריקות לאפוקי מן התרגום שתירגם על תוהו ובהו לשון צדייא ורקניא לכן פי' בהו לשון צדו ורקנית ופירושו תהו לשון תימא שיתמה על בהו כלומר על השממון שבו והוי וי"ו ובהו מתחלף בב' כמו ה' אלהים שלחני ורוחו (ישעיה מח טז) דהוה כמו ברוחו:
 
 
-**Desolation and empty space.**It seems that Rashi treats ריקות וצדו as synonyms; both mean desolation. Alternatively, Rashi is saying that ריקות is biblical Hebrew and צדיא is Aramaic, both meaning desolation. And Rashi disagrees with Targum Onkelos, who translates תוהו ובהו [respectively,] as desolation and empty space. Rashi explains בהו as desolation and empty space, and תהו as astonishment, i.e., that one would be astonished by its emptiness. Thus the ו of ובהו is like a ב, for ו is interchangeable with ב, as in (Yeshayah 48:16): “אֲדֹנָי יֱהֹוִה שְׁלָחַנִי וְרוּחוֹ,” which means, “Hashem Elohim has sent me *with* His Spirit (ברוחו).”
+**Desolation and empty space.** It seems that Rashi treats ריקות וצדו as synonyms; both mean desolation. Alternatively, Rashi is saying that ריקות is biblical Hebrew and צדיא is Aramaic, both meaning desolation. And Rashi disagrees with Targum Onkelos, who translates תוהו ובהו [respectively,] as desolation and empty space. Rashi explains בהו as desolation and empty space, and תהו as astonishment, i.e., that one would be astonished by its emptiness. Thus the ו of ובהו is like a ב, for ו is interchangeable with ב, as in (Yeshayah 48:16): “אֲדֹנָי יֱהֹוִה שְׁלָחַנִי וְרוּחוֹ,” which means, “Hashem Elohim has sent me *with* His Spirit (ברוחו).”
 
 
 ###### Siftei Chakhamim, Genesis 1:2:2
@@ -10093,7 +10093,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **ע"פ המים.** ק"ל היה לו לכתוב על תהום מאי על פני אלא שקאי על המים שהם על הארץ והם פני הארץ והיינו דכתיב נמי ורוח אלהים וכו' דהיינו החושך דכתיב לעיל וחושך על פני תהום. ועי"ל דהוכחתו הואיל וכל הני עשרה מאמרות האמורות כאן משום דקודם לכן לא היה כן לכך הוצרך לומר יהיה דבר זה כגון בתחלה כתיב בראשית וכו' משמע שלא היה אלא הארץ לבד ולא היה על הארץ כלום לכך אמר אח"כ ויאמר אלהים תדשא הארץ וא"כ מה דכתיב ויאמר אלהים יהי אור צריך לומר דקודם מאמר זה היה חושך והיכא כתיב וחושך כו' ע"כ צ"ל מה שכתיב וחושך על פני תהום שהם המים שפירוש תהום בכל מקום מורה על המים ש"מ דהמים היו על הארץ וכן משמע מתוך פרש"י דויהי אור קאי על וחושך על פני תהום דלעיל (בד"ה בראשית ברא) פי' בראשית בריאת שמים וארץ והארץ היתה תהו ובהו וחשך על פני תהום וגו' ויאמר אלהים יהי אור מדלא הביא הפסוק כולו או לא היה לו להביאו כלל משמע דקאי עליו כי אילו לא היה חושך על פניה לא גזר על האור:
 
 
-**Upon the waters.**Rashi is answering the question: It should say simply על תהום. Why does it say על פני תהום? It must refer to the water that is upon the earth, and is the surface (פני) of the earth. The verse continues similarly, “The breath of Elohim hovered above the *surface* of the water.” This [surface] is like [the surface] mentioned earlier regarding the darkness: “And darkness covered the *surface* of the abyss.” Another explanation is: The proof for Rashi’s comment [that the waters were upon the earth] is that prior to each of these ten Divine utterances of Creation, the subject of the utterance did not exist. Thus Hashem needed to say, “Let there be...” For example, first it is written: “In the beginning Elohim created the heavens and the earth. The earth was unformed and desolate,” implying there was only the earth, with nothing upon it. Thus it says later: “Elohim said, ‘Let the earth sprout grass.’” Accordingly, when it says: “Elohim said, ‘Let there be light,’” beforehand there was only darkness [upon the earth]. But where it is written that there was darkness? It must be that when it is written, “And darkness covered the surface of the תהום,” and תהום always means water. Perforce, the waters were upon the *earth* — [and for the sake of the earth, light was created]. Rashi earlier implied that “Let there be light” connects back to the “darkness covered the surface of the abyss,” as he explained (בד"ה בראשית ברא): “At the beginning of the creation... and darkness covered the surface of the abyss... Hashem said, ‘Let there be light.’” Rashi could have quoted the entire verse, or not have quoted it at all. By quoting only, “Let there be light...” Rashi implies that the creation of light connects back to the darkness on the abyss. I.e., if not for the darkness upon it, Hashem would not have commanded that there be light.
+**Upon the waters.** Rashi is answering the question: It should say simply על תהום. Why does it say על פני תהום? It must refer to the water that is upon the earth, and is the surface (פני) of the earth. The verse continues similarly, “The breath of Elohim hovered above the *surface* of the water.” This [surface] is like [the surface] mentioned earlier regarding the darkness: “And darkness covered the *surface* of the abyss.” Another explanation is: The proof for Rashi’s comment [that the waters were upon the earth] is that prior to each of these ten Divine utterances of Creation, the subject of the utterance did not exist. Thus Hashem needed to say, “Let there be...” For example, first it is written: “In the beginning Elohim created the heavens and the earth. The earth was unformed and desolate,” implying there was only the earth, with nothing upon it. Thus it says later: “Elohim said, ‘Let the earth sprout grass.’” Accordingly, when it says: “Elohim said, ‘Let there be light,’” beforehand there was only darkness [upon the earth]. But where it is written that there was darkness? It must be that when it is written, “And darkness covered the surface of the תהום,” and תהום always means water. Perforce, the waters were upon the *earth* — [and for the sake of the earth, light was created]. Rashi earlier implied that “Let there be light” connects back to the “darkness covered the surface of the abyss,” as he explained (בד"ה בראשית ברא): “At the beginning of the creation... and darkness covered the surface of the abyss... Hashem said, ‘Let there be light.’” Rashi could have quoted the entire verse, or not have quoted it at all. By quoting only, “Let there be light...” Rashi implies that the creation of light connects back to the darkness on the abyss. I.e., if not for the darkness upon it, Hashem would not have commanded that there be light.
 
 
 ###### Siftei Chakhamim, Genesis 1:2:3
@@ -10104,7 +10104,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **כסא כבוד כו'.** דק"ל היה לו לכתוב סתם ורוח מרחפת:
 
 
-**The Throne of Glory.**Rashi is answering the question: Why did it not say simply, “The breath hovered above...”?
+**The Throne of Glory.** Rashi is answering the question: Why did it not say simply, “The breath hovered above...”?
 
 
 ###### Siftei Chakhamim, Genesis 1:2:4
@@ -10148,7 +10148,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **ראה שאינו כדאי כו'.** הרמב"ן טען שאין זה נכון שא"כ יראה כענין המלכה ועצה חדשה אחרי כי אמר אלהים יהי אור וראה אותו כי טוב פי' כאילו מתחלה לא ידע ח"ו שהאור יהיה טוב שהוצרך להבדילו. והרא"ם השיב כי כיוצא בו מצינו (להלן ו ה) גבי וירא ה' כי רבה רעת האדם וגו'. ולא נהירא דבריו כי אע"פ שהיה שם המלכה ועצה חדשה אין בכך כלום כי הכל בידי שמים חוץ מיראת שמים. [נח"י]:
 
 
-**He saw that it was not fitting**... *Ramban* objected: This makes it seem that Hashem reconsidered and changed His plan. For Hashem said, “Let there be light” and then “He saw that the light was good” and had to set it apart — implying that at first, He did not know that the light would be good. And this is far from the truth! *Re’m* deflected this objection, saying that such an idea is mentioned later as well, [regarding Generation of the Flood]: “Adonoy saw that man’s wickedness had increased... and Adonoy’s *thought turned*...” [as Rashi explains it there (6:5)]. *Nachalas Yaakov*challenged *Re’m*: Although Hashem reconsidered in v. 6:5, it is no proof for our issue, since everything is in the hands of Heaven except for the fear of Heaven. [And there they sinned greatly, bringing about Hashem’s change of thought].
+**He saw that it was not fitting**... *Ramban* objected: This makes it seem that Hashem reconsidered and changed His plan. For Hashem said, “Let there be light” and then “He saw that the light was good” and had to set it apart — implying that at first, He did not know that the light would be good. And this is far from the truth! *Re’m* deflected this objection, saying that such an idea is mentioned later as well, [regarding Generation of the Flood]: “Adonoy saw that man’s wickedness had increased... and Adonoy’s *thought turned*...” [as Rashi explains it there (6:5)]. *Nachalas Yaakov* challenged *Re’m*: Although Hashem reconsidered in v. 6:5, it is no proof for our issue, since everything is in the hands of Heaven except for the fear of Heaven. [And there they sinned greatly, bringing about Hashem’s change of thought].
 
 
 ###### Siftei Chakhamim, Genesis 1:4:3
@@ -10258,7 +10258,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **כמו ועשתה כו'.** משמע שר"ל שהוא ג"כ לשון תיקון וא"ת והא בפרשת כי תצא (דברים כא יב) פרש"י תגדלם כדי שתתנול ש"מ שהוא לשון ניוול לאשה ולא ל' תיקון וי"ל דהתם ר"ל שהוא ניוול לאשה אבל מ"מ הגדילה תיקון לציפורן א"כ שפיר מביא ראייה על שהוא ג"כ לשון תיקון. [רא"ם]: ועוד שהיא תיקון האשה דהא בלאו הכי אסורה לינשא אלא ע"י ניוול זה מותרת להנשא. [מהרש"ל]: ולי נראה דל"ק ולא מידי דכ"ע מודו לשון עשייה הוא לשון תיקון כדמייתי בגמרא (יבמות מח.) ראיי' ממפיבושת לא עשה רגליו ולא עשה את שפמו והא דפליגי ר"א ור"ע אי תקוץ אי תגדל היינו כדמפרש טעמייהו בגמ' (שם). [נח"י] וע"ש יותר:
 
 
-**Similar to, “And she made [fixed]...”** I.e., ועשתה also means fixing [i.e., improving]. You might object: There (Devarim 21:12), Rashi explained that ועשתה means that she lets her nails grow in order to make herself repulsive. Thus it means [the opposite], not fixing up! The answer is: letting the nails grow indeed improves them, although it makes the woman appear repulsive. Hence, Rashi’s proof from ועשתה is valid. (*Re’m*) Another answer: By letting her nails grow, although it makes her repulsive, it will eventually improve her status — for otherwise she is prohibited to marry. (*Maharshal*) The term עשייה clearly means fixing, according to all views, as the Gemara (Yevamos 48a) proves from מפיבושת, about whom it says, ולא עשה רגליו ולא עשה שפמו (Shmuel II, 19:25). Although in that Gemara, Rabbi Akiva and Rabbi Eliezer disagree whether ועשתה means letting her nails grow or trimming them, the reasons for their views are explained there. (*Nachalas Yaakov,*see further elaboration there)
+**Similar to, “And she made [fixed]...”** I.e., ועשתה also means fixing [i.e., improving]. You might object: There (Devarim 21:12), Rashi explained that ועשתה means that she lets her nails grow in order to make herself repulsive. Thus it means [the opposite], not fixing up! The answer is: letting the nails grow indeed improves them, although it makes the woman appear repulsive. Hence, Rashi’s proof from ועשתה is valid. (*Re’m*) Another answer: By letting her nails grow, although it makes her repulsive, it will eventually improve her status — for otherwise she is prohibited to marry. (*Maharshal*) The term עשייה clearly means fixing, according to all views, as the Gemara (Yevamos 48a) proves from מפיבושת, about whom it says, ולא עשה רגליו ולא עשה שפמו (Shmuel II, 19:25). Although in that Gemara, Rabbi Akiva and Rabbi Eliezer disagree whether ועשתה means letting her nails grow or trimming them, the reasons for their views are explained there. (*Nachalas Yaakov,* see further elaboration there)
 
 
 ###### Siftei Chakhamim, Genesis 1:7:3
@@ -10302,7 +10302,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **שא מים.** ר"ל דאין חילוק בין ימין לשמאל כיון שיש אם למסורת א"כ כאילו נכתב שמים בשמאל בהדיא וכל קמ"ץ מביא אל"ף היינו שא מים:
 
 
-**Carrying of water.**[This interpretation arises] because there is no difference between *shin*and *sin*when we explain the Torah as it is written [rather than how it is pronounced]. Thus, it is as if the Torah expressly wrote שָׂמָיִם. Furthermore, a *kamatz* is naturally followed by an *alef,*so it comes out שָׂא מָיִם.
+**Carrying of water.** [This interpretation arises] because there is no difference between *shin* and *sin* when we explain the Torah as it is written [rather than how it is pronounced]. Thus, it is as if the Torah expressly wrote שָׂמָיִם. Furthermore, a *kamatz* is naturally followed by an *alef,* so it comes out שָׂא מָיִם.
 
 
 ###### Siftei Chakhamim, Genesis 1:8:2
@@ -10324,7 +10324,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **קרא ימים. והלא ים א' הוא.** ר"ל דהא כל שאר ימים יניקה שלהם מים הגדול כמ"ש (קהלת א ז) כל הנחלים וגו':
 
 
-**"He called seas"d. Is there not but one sea?**I.e., all other seas flow from the Ocean, as it says (Koheles 1:7): “All the rivers flow into the sea...”
+**"He called seas"d. Is there not but one sea?** I.e., all other seas flow from the Ocean, as it says (Koheles 1:7): “All the rivers flow into the sea...”
 
 
 ###### Siftei Chakhamim, Genesis 1:10:2
@@ -10423,7 +10423,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **מיום ראשון נבראו.** ק"ל דהוה לו לומר קודם לכן יהי מאורות ואח"כ והיו למאורות ברקיע ר"ל דהוה ליה לומר בריאתן קודם ואח"כ תלייתן ברקיע:
 
 
-**Were created from the first day.**Rashi is answering the question: It should have said first, “Let there be luminaries,” marking their creation. And then, “And the luminaries shall be in the canopy,” marking their suspension in the canopy. [Thus Rashi explains, “They were created from the first day.”]
+**Were created from the first day.** Rashi is answering the question: It should have said first, “Let there be luminaries,” marking their creation. And then, “And the luminaries shall be in the canopy,” marking their suspension in the canopy. [Thus Rashi explains, “They were created from the first day.”]
 
 
 ###### Siftei Chakhamim, Genesis 1:14:2
@@ -10434,7 +10434,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **משנגנז כו'.** ק"ל והא כבר כתיב (לעיל פסוק ד) ויבדל אלהים וגו':
 
 
-**Was stored away...**Rashi is answering the question: It is already written (v. 4): “Elohim divided the light from the darkness.”
+**Was stored away...** Rashi is answering the question: It is already written (v. 4): “Elohim divided the light from the darkness.”
 
 
 ###### Siftei Chakhamim, Genesis 1:14:3
@@ -10445,7 +10445,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **אין אתם צריכין לדאג.** ש"מ שיש חתת באם שילכו בדרכי הגוים:
 
 
-**You need not worry.**But if they follow the ways of the gentiles, they indeed should fear.
+**You need not worry.** But if they follow the ways of the gentiles, they indeed should fear.
 
 
 ###### Siftei Chakhamim, Genesis 1:14:4
@@ -10456,7 +10456,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **למולד הלבנה.** שהוא מחיבור שני המאורות כידוע לחכמי העיבור ולכן תלה המועדים בשניהם:
 
 
-**By the new moon.**This results from the interaction of both luminaries [sun and moon], as known to astronomers. Thus the Torah connects the holidays to both.
+**By the new moon.** This results from the interaction of both luminaries [sun and moon], as known to astronomers. Thus the Torah connects the holidays to both.
 
 
 ###### Siftei Chakhamim, Genesis 1:14:5
@@ -10467,7 +10467,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **יום שלם.** ר"ל יום שלם דהיינו י"ב שעות:
 
 
-**A complete day.**In other words, [each luminary has its own] complete day of twelve hours.
+**A complete day.** In other words, [each luminary has its own] complete day of twelve hours.
 
 
 ###### Siftei Chakhamim, Genesis 1:14:6
@@ -10478,7 +10478,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **לסוף שס"ה ימים.** שס"ה ימים קאי על החמה ושנת הלבנה שהם שנ"ד ימים מובלעים בשנת החמה ולפי ששנת החמה היא מצד מהלכתה לסבב כל הי"ב מזלות ושנת הלבנה היא מחברתה עם השמש בכל אחד מהי"ב מזלות לכן תלה השנה בשניהם יחד ואף על פי שהלבנה גומרת מהלכתה בכ"ט ימים ושעות ידועות. [רא"ם]:
 
 
-**After 365 days.**365 days is for the solar year, while the lunar year of 354 days is included in the solar year. Since the solar year is determined by the sun’s cycle through the twelve constellations [of the zodiac], and the lunar year is determined by the moon’s interaction with the sun in each of these constellations, Rashi connects the [solar] year to both sun and moon — although in truth, the moon completes its cycle [through each constellation] in twenty-nine days and a specific number of hours. (*Re’m*)
+**After 365 days.** 365 days is for the solar year, while the lunar year of 354 days is included in the solar year. Since the solar year is determined by the sun’s cycle through the twelve constellations [of the zodiac], and the lunar year is determined by the moon’s interaction with the sun in each of these constellations, Rashi connects the [solar] year to both sun and moon — although in truth, the moon completes its cycle [through each constellation] in twenty-nine days and a specific number of hours. (*Re’m*)
 
 
 ###### Siftei Chakhamim, Genesis 1:15:1
@@ -10489,7 +10489,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **עוד זאת ישמשו שיאירו.** כלומר ועוד נוסף על שמוש להבדיל וגו' שיאירו וכו':
 
 
-**They serve another purpose, that they provide light.**This is in addition to the purpose of, “Divide between the day and the night.”
+**They serve another purpose, that they provide light.** This is in addition to the purpose of, “Divide between the day and the night.”
 
 
 ###### Siftei Chakhamim, Genesis 1:15:2
@@ -10500,7 +10500,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **לעולם.** והכי פרושו והיו רצונו לומר החמה והלבנה למאורות להאיר לבריות ולכך נקט רש"י מלת לעולם ולא נקט לארץ כמו שכתוב בקרא להורות שפירוש על הארץ על אנשי הארץ כי הארץ אינה צריכה לאור:
 
 
-**For the world.**Rashi explains that the sun and moon are to provide light for living beings. Thus Rashi says לעולם, rather than על הארץ as the verse does — to indicate that the light is for the people of the earth, since the earth itself does not need light.
+**For the world.** Rashi explains that the sun and moon are to provide light for living beings. Thus Rashi says לעולם, rather than על הארץ as the verse does — to indicate that the light is for the people of the earth, since the earth itself does not need light.
 
 
 ###### Siftei Chakhamim, Genesis 1:16:1
@@ -10511,7 +10511,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **שוים נבראו.** דקשה ליה דבתחלה כתיב שני המאורות הגדולים ואחר כך אמר את המאור הגדול וגו':
 
 
-**They were created equal.**Rashi is answering the question: At first it is written, “The *two great* lights.” Why does it then say, “The *large* light... and the *small* light”?
+**They were created equal.** Rashi is answering the question: At first it is written, “The *two great* lights.” Why does it then say, “The *large* light... and the *small* light”?
 
 
 ###### Siftei Chakhamim, Genesis 1:16:2
@@ -10599,7 +10599,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **לפי שמחסרין אותן.** ולא כדי שירבו כי מאחר שהם יציר כפיו מתברכים הם מאליהם. [רא"ם]:
 
 
-**Because they are decimated.**[Rashi knows this because] the blessing is not needed so that they can [naturally] multiply. For they are Hashem’s own creation and thus are inherently blessed [with the ability to multiply]. (*Re’m*)
+**Because they are decimated.** [Rashi knows this because] the blessing is not needed so that they can [naturally] multiply. For they are Hashem’s own creation and thus are inherently blessed [with the ability to multiply]. (*Re’m*)
 
 
 ###### Siftei Chakhamim, Genesis 1:22:2
@@ -10610,7 +10610,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **ואף החיות כו' אלא מפני הנחש.** ואין לומר אם כן אמאי החיות עומדים בריבויים כיון שמחסרין מהם ולא בירך אותם הקב"ה דיש לומר מברכות של האדם נתברכו גם החיות כיון שהם מולידים כמו האדם. ודלא כתירוץ מהרא"ם שהם בעלי נפש חיה שמברכת הדגים נתברכו בעלי נפש חיה בדרך כלל. והא דנתברך האדם אף על פי שאין מחסרין מהם ולא הספיק להם רצון יוצרם אפשר משום דגלוי לפני הקדוש ברוך הוא שיאכל מעץ הדעת ויטיל הנחש בהם זוהמא וילביש אותם ביצר הרע ויתרבה מלחמות בעולם:
 
 
-**The animals also... but since the serpent**... We need not ask why the animals remain numerous although Hashem did not bless them and they are constantly decimated. For the answer is: The blessings given to man also included the animals, since they reproduce in a fashion similar to man. This is preferable to *Re’m’s* answer**that the fish’s blessing was in general, for all נפש חיה, and also included the animals, who are נפש חיה. [You might ask:] Mankind was blessed although they are not constantly decimated. Why was being created by the will of their Creator insufficient [to make them inherently blessed]? A possible answer is: Hashem knew that Adam would eat from the Tree of Knowledge, and become affected by the Snake’s impurity, thus receiving an evil inclination — causing many wars in the world.
+**The animals also... but since the serpent**... We need not ask why the animals remain numerous although Hashem did not bless them and they are constantly decimated. For the answer is: The blessings given to man also included the animals, since they reproduce in a fashion similar to man. This is preferable to *Re’m’s* answer that the fish’s blessing was in general, for all נפש חיה, and also included the animals, who are נפש חיה. [You might ask:] Mankind was blessed although they are not constantly decimated. Why was being created by the will of their Creator insufficient [to make them inherently blessed]? A possible answer is: Hashem knew that Adam would eat from the Tree of Knowledge, and become affected by the Snake’s impurity, thus receiving an evil inclination — causing many wars in the world.
 
 
 ###### Siftei Chakhamim, Genesis 1:22:3
@@ -10698,7 +10698,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **מדת ענוה שיהא כו'.** אע"ג דלעיל פי' שלא יתקנאו וכו' י"ל דה"ק שאע"פ שיש כח ביד הקב"ה שלא להשגיח בקנאת המלאכים אפ"ה הראה ענוותנותו לימלך בהן כדי שלא יהיה להם פתחון פה להתקנאות. [נח"י]:
 
 
-**The attribute of humility, that...**But before, Rashi explained that [Hashem consulted the angels] so they would not be jealous. [Why does Rashi explain here that it was to teach humility?] The answer is: Hashem could have ignored the angels’ jealousy. Nonetheless, He showed humility and consulted them, to remove grounds for jealousy. (*Nachalas Yaakov*)
+**The attribute of humility, that...** But before, Rashi explained that [Hashem consulted the angels] so they would not be jealous. [Why does Rashi explain here that it was to teach humility?] The answer is: Hashem could have ignored the angels’ jealousy. Nonetheless, He showed humility and consulted them, to remove grounds for jealousy. (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Genesis 1:26:4
@@ -10819,7 +10819,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **הוסיף ה' בששי בגמר כו' שהתנה עמהם על מנת כו'.** פירוש לכן ברא שמים וארץ:
 
 
-**The letter ה[=5] was added... He stipulated with them...**I.e., Hashem created heaven and earth for this end [that Bnei Yisrael should accept the the Five Books of the Torah].
+**The letter ה**[=5] was added... He stipulated with them... I.e., Hashem created heaven and earth for this end [that Bnei Yisrael should accept the the Five Books of the Torah].
 
 
 ###### Siftei Chakhamim, Genesis 1:31:2
@@ -10830,7 +10830,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **ד"א שכלם תלוים ועומדים כו'.** במסכת עבודה זרה (ג.) ובמסכת שבת (פח.) עיי"ש:
 
 
-**Another explanation ... They all are pending ...**See explanation in Avodah Zarah (3a) and Shabbos (88a).
+**Another explanation ... They all are pending ...** See explanation in Avodah Zarah (3a) and Shabbos (88a).
 
 
 ###### Siftei Chakhamim, Genesis 2:2:1
@@ -10926,7 +10926,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **האמורים למעלה.** דק"ל הלא לא מפרש אח"כ שום דבר אלא קאי אדברים האמורים למעלה:
 
 
-**Those mentioned previously.**Rashi is answering the question: Why is nothing mentioned afterwards? Thus it must refer to the previously mentioned.
+**Those mentioned previously.** Rashi is answering the question: Why is nothing mentioned afterwards? Thus it must refer to the previously mentioned.
 
 
 ###### Siftei Chakhamim, Genesis 2:4:2
@@ -11003,7 +11003,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **וזה מוכיח.** פי' אם יהיה פירושו קודם ויהיה דבק עם מלת יהיה ויצמח הכתובים אחריו איך יתן טעם בו לומר כי לא המטיר שהוא נתינת הסיבה שלא המטיר. ואם אינו דבק רק עם מלת זה שחסר כאילו אמר וכל עשב השדה קודם זה היה בארץ וכל שיח השדה קודם זה צמח שוב לא יפול עליו כי לא המטיר. [רא"ם]:
 
 
-**This verse proves this**. Because if it means “before,” it would be connected to the words יהיה and יצמח written after it [thus forming an incomplete statement], and would not explain why Hashem had not brought rain. And if it is connected to the [implied but] omitted word “this,” as if it said: “*Before this*, all the plants were upon the earth, and *before this*,**all the vegetation sprouted,” then it does not fit with: “For Adonoy Elohim had not brought rain.” (*Re’m*)
+**This verse proves this**. Because if it means “before,” it would be connected to the words יהיה and יצמח written after it [thus forming an incomplete statement], and would not explain why Hashem had not brought rain. And if it is connected to the [implied but] omitted word “this,” as if it said: “*Before this*, all the plants were upon the earth, and *before this*, all the vegetation sprouted,” then it does not fit with: “For Adonoy Elohim had not brought rain.” (*Re’m*)
 
 
 ###### Siftei Chakhamim, Genesis 2:5:4
@@ -11091,7 +11091,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **שתי יצירות יצירה לעולם הזה ויצירה לתחיית המתים.** ונ"ל דה"פ שהקב"ה נותן מעכשיו כח חיוני באדם שגם לאחר שימות יוכל לחיות ולחזור ברצון הש"י. [נח"י]:
 
 
-**Two creations. One creation for this world, and one creation for when the dead will be resurrected.**This apparently means that Hashem now gives man the vitality to come back to life after death, as Hashem wills it. (*Nachalas Yaakov*)
+**Two creations. One creation for this world, and one creation for when the dead will be resurrected.** This apparently means that Hashem now gives man the vitality to come back to life after death, as Hashem wills it. (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Genesis 2:7:2
@@ -11190,7 +11190,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **וכתב כו'.** והא דלא פירש כן גבי פישון דכתיב נמי הוא הסובב את כל ארץ החוילה (פסוק יא) ומצאנו שם איש חוילה בפרשת נח (להלן י ז) וי"ל דחוילה דהכא יש לומר שם המחוז ולא על שם איש דהא הוא הולך בארץ מצרים א"כ איך קראו אותו בשם האיש חוילה ועוד כיון שכתב הארץ בה"א הידיעה החוילה ע"כ שם המחוז הוא ובזה יתורץ נמי דמקשי' מנ"ל לרש"י דכוש ואשור ע"ש העתיד דילמא שם המחוז הוא כמו ארץ החוילה שהוא שם המחוז י"ל דא"כ היה לו ג"כ להזכיר בה"א הידיעה כמו החוילה:
 
 
-**But the Torah writes [these names]...**Why did Rashi not say about Pishon, regarding which it is written (v. 11), “It surrounds all the land of Chavilah,” [that the name Chavilah is based on the future]? For a man named Chavilah is mentioned [twice] in Parshas Noach (10:7, 29). The answer is: Here, Chavilah is simply the name of a territory, not named after a person. [Rashi knows this] because Pishon flows in the land of Egypt, so how could it be named after the man Chavilah [who was from a different place]? Furthermore, since it is written ארץ החוילה, with a modifying ה it must merely be the name of a territory. And this answers the question that people ask: How does Rashi know that Kush and Ashur are based on the future? Perhaps they are simply names of territories, just like Chavilah. The answer is: If so, when they are mentioned, their names should begin with a ה, like החוילה is written.
+**But the Torah writes [these names]...** Why did Rashi not say about Pishon, regarding which it is written (v. 11), “It surrounds all the land of Chavilah,” [that the name Chavilah is based on the future]? For a man named Chavilah is mentioned [twice] in Parshas Noach (10:7, 29). The answer is: Here, Chavilah is simply the name of a territory, not named after a person. [Rashi knows this] because Pishon flows in the land of Egypt, so how could it be named after the man Chavilah [who was from a different place]? Furthermore, since it is written ארץ החוילה, with a modifying ה it must merely be the name of a territory. And this answers the question that people ask: How does Rashi know that Kush and Ashur are based on the future? Perhaps they are simply names of territories, just like Chavilah. The answer is: If so, when they are mentioned, their names should begin with a ה, like החוילה is written.
 
 
 ###### Siftei Chakhamim, Genesis 2:14:2
@@ -11267,7 +11267,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **סרסהו כו'.** הפך הקרא והוסיף מלת שם אחר האדם ומלת לעולם אחר שמו כי בזולת תוספת שם יהיה פי' יקרא לו כמו קראן לו ויאכל לחם (שמות ב כ) לא קריאת שמות ואז אין טעם למאמר הוא שמו דליכא למימר הוא שמו קודם קריאתו של אדם שהרי על ידו נקרא להם שמות ובזולת ההפוך יהיה פי' כל מה שיקרא לו האדם בשם נפש חיה הוא שמו וזה אינו אמת שבזולת קריאת האדם נפש חיה הוא כי נפש חיה כולל בהמות וחיות ועופות ועוד איך נאמר ויקרא האדם שמות לכל הבהמה וגו' והלא אין כאן כ"א נפש חיה לבדו. [רא"ם]:
 
 
-**You must transpose [the words]...**Rashi not only inverted the verse but also added “a name” after “Adam” and “forever” after “its name.” For without the addition of “a name,” the verse would not mean that Adam called them names. Rather it would mean “he called to it,” as in (Shemos 2:20): “Call him, and let him eat bread.” Then, the phrase of “that is its name” would not be understandable, for it cannot say “that is its name” before Adam gives it a name — since he was the one who named them. And without inverting the verse, it would seem as if Adam gave the name “living creature” to everything. That is untrue, for even without him giving it this name it was already called a “living creature.” This is because the term “living creature” includes animals, beasts and fowl. Furthermore, how could it say (v. 20): “And man gave *names* to every animal,” when there is only the name of “living creature”? (*R’em*)
+**You must transpose [the words]...** Rashi not only inverted the verse but also added “a name” after “Adam” and “forever” after “its name.” For without the addition of “a name,” the verse would not mean that Adam called them names. Rather it would mean “he called to it,” as in (Shemos 2:20): “Call him, and let him eat bread.” Then, the phrase of “that is its name” would not be understandable, for it cannot say “that is its name” before Adam gives it a name — since he was the one who named them. And without inverting the verse, it would seem as if Adam gave the name “living creature” to everything. That is untrue, for even without him giving it this name it was already called a “living creature.” This is because the term “living creature” includes animals, beasts and fowl. Furthermore, how could it say (v. 20): “And man gave *names* to every animal,” when there is only the name of “living creature”? (*R’em*)
 
 
 ###### Siftei Chakhamim, Genesis 2:21:1
@@ -11311,7 +11311,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **שלא יראה.** בבראשית רבה (יז ו) וסנהדרין (לט). ופרש"י שלא יראה בחתיכה קודם גמר תיקונה ושם מוכח שזה התירוץ אליבא דמ"ד זנב. לפיכך הקדים הרב לפרש ויסגור מקום החתך שהוא ג"כ אליבא דמ"ד זנב כדי ללמוד שזה התירוץ ג"כ אליביה וכ"כ הרא"ם. [נח"י]:
 
 
-**So that he not see**. This is from Bereishis Rabba 17:6 and Sanhedrin 39a, where Rashi explains [that “And he slept . . . and He took” was in order] that Adam should not see the piece of flesh before it was perfected. And there it is clear that this explanation follows the opinion that Chavah was made from Adam’s tail. Thus, [contrary to the order of the verse,] Rashi on this verse first explains “the place of the cut” — which also follows the opinion that Chavah was created from Adam’s tail. This was to convey that also his comment of, “So that he not see the piece of flesh” is according to the opinion that Chavah was created from Adam’s tail. *Re’m,*too,**offered this explanation. (*Nachalas Yaakov*)
+**So that he not see**. This is from Bereishis Rabba 17:6 and Sanhedrin 39a, where Rashi explains [that “And he slept . . . and He took” was in order] that Adam should not see the piece of flesh before it was perfected. And there it is clear that this explanation follows the opinion that Chavah was made from Adam’s tail. Thus, [contrary to the order of the verse,] Rashi on this verse first explains “the place of the cut” — which also follows the opinion that Chavah was created from Adam’s tail. This was to convey that also his comment of, “So that he not see the piece of flesh” is according to the opinion that Chavah was created from Adam’s tail. *Re’m,* too, offered this explanation. (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Genesis 2:22:1
@@ -11366,7 +11366,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **לאסור על בני נח.** שנא' ודבק באשתו ולא באשת חבירו דהא מהאי קרא נפקי עריות כאילו אמר על כן יעזוב איש את אשת אביו ואת אמו שלא ישמש עמהם. [רא"ם]: וא"ת מנ"מ בזה שרוח הקודש מצוה וכו' לאפוקי שלא תאמר בטבע הוא כן דא"כ הל"ל עוזב ולא יעזוב. [מהרש"ל]: ונראה לפרש תיבת על כן דה"ק הואיל ועשיתי לו טובה כזאת ובניתי לו אשה על מנת כן עשיתי שיקיים אלו העריות כמו שנא' לישראל (שמות כ ב) אשר הוצאתיך מארץ מצרים ופירושו על מנת כן הוצאתיך שתקיים המצות. [נח"י]:
 
 
-**Prohibiting to the “sons of Noach.”**As it says, “He shall cling to his wife,” and not to his fellow’s wife. The prohibition on illicit relations is derived from this verse, as if it said: “Therefore, a man shall leave his father’s wife and his mother and he may not have relations with them.” (*Re’m*) You might ask: What difference does it make that the Divine Spirit said it? [The answer is:] So you will not think that the verse is stating that this is the nature of things [and it is not a commandment]. For if so, it should say עוזב (“leaves”) rather than יעזוב (“shall leave”). (*Maharshal*) The implication of “therefore” could be explained as follows: Since I did a great kindness for Adam by forming the woman for him, [it is only right that I may make] a condition: that Adam refrain from engaging in forbidden relations. Similarly, Hashem says to Israel (Shemos 20:2): “I, Who brought you out of the land of Egypt,” implying that I brought you out on condition: that you fulfill the mitzvos. (*Nachalas* *Yaakov*)
+**Prohibiting to the “sons of Noach.”** As it says, “He shall cling to his wife,” and not to his fellow’s wife. The prohibition on illicit relations is derived from this verse, as if it said: “Therefore, a man shall leave his father’s wife and his mother and he may not have relations with them.” (*Re’m*) You might ask: What difference does it make that the Divine Spirit said it? [The answer is:] So you will not think that the verse is stating that this is the nature of things [and it is not a commandment]. For if so, it should say עוזב (“leaves”) rather than יעזוב (“shall leave”). (*Maharshal*) The implication of “therefore” could be explained as follows: Since I did a great kindness for Adam by forming the woman for him, [it is only right that I may make] a condition: that Adam refrain from engaging in forbidden relations. Similarly, Hashem says to Israel (Shemos 20:2): “I, Who brought you out of the land of Egypt,” implying that I brought you out on condition: that you fulfill the mitzvos. (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Genesis 2:24:3
@@ -11388,7 +11388,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **שלא היו כו'.** י"ל שלא היו יודעים דרך צניעות כלל ולא מחמת חסרון חכמה אלא מחמת שלא היו צריכין לידע דרך צניעות כיון שלא היה להם יצר הרע. [צדה לדרך]:
 
 
-**They did not...**It means that they did not know of modest conduct at all. Not from lack of wisdom, but because they did not need to know, for they had no evil inclination. (*Tzeidah* *L’Derech*)
+**They did not...** It means that they did not know of modest conduct at all. Not from lack of wisdom, but because they did not need to know, for they had no evil inclination. (*Tzeidah L’Derech*)
 
 
 ###### Siftei Chakhamim, Genesis 3:1:1
@@ -11476,7 +11476,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **כל אומן כו'.** דקשה לרש"י אדרבה היה לו להקב"ה להאכילם כדי שיהיו חכמים ויודעים טוב ורע ומתרץ כל אומן שונא בני אומנתו:
 
 
-**Every craftsman...**Rashi is answering the question: On the contrary, why did Hashem not feed them the fruit so they will become wise and know of good and evil? Rashi answers: “Every craftsman resents his fellowcraftsman.”
+**Every craftsman...** Rashi is answering the question: On the contrary, why did Hashem not feed them the fruit so they will become wise and know of good and evil? Rashi answers: “Every craftsman resents his fellowcraftsman.”
 
 
 ###### Siftei Chakhamim, Genesis 3:6:1
@@ -11487,7 +11487,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **ראתה.** כו' דקשה לרש"י מה ראתה עכשיו שלא ראתה מקודם לכן דהא לא אכלה עדיין מן העץ ותרא פי' והתבוננה:
 
 
-**She “saw”...**Rashi is answering the question: What did she see now that she did not see before, as she did not yet eat from the tree? [The answer is: Here,] “seeing” means “contemplating.”
+**She “saw”...** Rashi is answering the question: What did she see now that she did not see before, as she did not yet eat from the tree? [The answer is: Here,] “seeing” means “contemplating.”
 
 
 ###### Siftei Chakhamim, Genesis 3:6:2
@@ -11498,7 +11498,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **להיות כו'.** וא"ת למה לא מפרש רש"י כסדר שאמר לה הנחש ונפקחו עיניכם בתחלה ואח"כ להיות כאלהים וי"ל לפי שכתוב אח"כ בהדיא וכי תאוה הוא לעינים היינו ונפקחו עיניכם ונחמד להשכיל דהיינו מה שאמר לה יודעי טוב ורע לכך צ"ל דמה שכתוב כי טוב העץ למאכל היינו מה שאמר לה הנחש להיות כאלהים:
 
 
-**To be...**You might ask: Why does Rashi not interpret [the phrases of our verse] in the same order that the serpent spoke to her? First he said, “Your eyes will open,” and then, “To be like a god.” The answer is: Since in the second phrase it is clearly written: “Tempting to the *eyes,*” this must refer to: “Your *eyes* will open.” And “Appealing as a means of *wisdom*” clearly refers to: “*Knowers* of good and evil.” Perforce, “The tree was good for food” refers to, “To be like a god.”
+**To be...** You might ask: Why does Rashi not interpret [the phrases of our verse] in the same order that the serpent spoke to her? First he said, “Your eyes will open,” and then, “To be like a god.” The answer is: Since in the second phrase it is clearly written: “Tempting to the *eyes,*” this must refer to: “Your *eyes* will open.” And “Appealing as a means of *wisdom*” clearly refers to: “*Knowers* of good and evil.” Perforce, “The tree was good for food” refers to, “To be like a god.”
 
 
 ###### Siftei Chakhamim, Genesis 3:6:3
@@ -11509,7 +11509,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **שלא תמות היא כו'.** הוכחתו מדכתיב עמה:
 
 
-**So that she will not die...**Rashi knows this because it is written, “with her”.
+**So that she will not die...** Rashi knows this because it is written, “with her”.
 
 
 ###### Siftei Chakhamim, Genesis 3:6:4
@@ -11531,7 +11531,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **לענין החכמה וגו'.** כלומר לעניין החכמה של ידיעה נאמר שנודע להם עכשיו מה שאבדו ר"ל היא מצות ומעץ הדעת וגו'. [רא"ם]: ונ"ל דלענין החכמה של דעת טוב ורע הכתוב מדבר וכמ"ש הרב לעיל (ב כה) ואע"פ שנתנה בו דעה לקרוא שמות לא ניתן בו יצה"ר עד אכלו מן העץ ומ"ש וסוף המקרא מוכיח היינו שלא אמר הכתוב ויראו כי ערומים הם אלא וידעו ש"מ שנתחדש בהם ידיעה וכו'. [נח"י]:
 
 
-**Refers to wisdom...**I.e., the wisdom is that of knowing. Now they *knew* what they had lost — the mitzvah of not eating from the Tree of Knowledge. (*Re’m*) It seems that this is referring to the wisdom of distinguishing between good and evil, as Rashi wrote earlier (2:25) that although Adam had the wisdom to give names, he did not have an evil inclination [and could not distinguish between good and evil] until he ate from the tree. When Rashi says, “As evidenced by the end of the verse,” he means that it does not say, “And they *saw* they were naked,” rather, “they *knew*.” I.e., they acquired knowledge. (*Nachalas Yaakov*)
+**Refers to wisdom...** I.e., the wisdom is that of knowing. Now they *knew* what they had lost — the mitzvah of not eating from the Tree of Knowledge. (*Re’m*) It seems that this is referring to the wisdom of distinguishing between good and evil, as Rashi wrote earlier (2:25) that although Adam had the wisdom to give names, he did not have an evil inclination [and could not distinguish between good and evil] until he ate from the tree. When Rashi says, “As evidenced by the end of the verse,” he means that it does not say, “And they *saw* they were naked,” rather, “they *knew*.” I.e., they acquired knowledge. (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Genesis 3:7:2
@@ -11608,7 +11608,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **מכאן.** וא"ת כל מסית שבעולם יפטיר עצמו בטענה זו וי"ל דדוקא נחש שלא נצטווה שלא להסית ולא נענש אלא לפי שבאה תקלה על ידו לפיכך שייך לומר דברי הרב וכו' אבל מסית שנצטווה בתורה שלא להסית נמצא כשהסית עובר על מצות השם שצוה שלא להסית ובזה יש קצת ישוב לתמיהת הרא"ם. [מכתיבת יד אבא מורי ז"ל וכן מצאתי בשם מהרש"ל]: וא"ת הא קי"ל (סנהדרין סז.) דאין מסית אלא לע"ז אלא מדאמר לה והייתם כאלהים ש"מ היינו דע"ז. [חזקוני]:
 
 
-**From here.**You might ask: Why cannot every מסית exonerate himself with this claim? The answer is: The serpent was not forbidden to entice others to sin. He was punished only because of the sin that the *others* committed, due to him. Thus he could answer, “The words of the master...” But a מסית who is forbidden by the Torah to entice others to sin is transgressing Hashem’s command. This helps to answer *Re’m’s* question. (*From my father’s manuscript. And Maharshal is quoted as saying the same.*) You might ask: [Why was the serpent called a מסית?] It is stated in Sanhedrin 67a that a מסית is only someone who incites to idolatry! The answer is: The serpent said to Chavah, “You will become as gods,” — this is idolatry. (*Chizkuni*)
+**From here.** You might ask: Why cannot every מסית exonerate himself with this claim? The answer is: The serpent was not forbidden to entice others to sin. He was punished only because of the sin that the *others* committed, due to him. Thus he could answer, “The words of the master...” But a מסית who is forbidden by the Torah to entice others to sin is transgressing Hashem’s command. This helps to answer *Re’m’s* question. (*From my father’s manuscript. And Maharshal is quoted as saying the same.*) You might ask: [Why was the serpent called a מסית?] It is stated in Sanhedrin 67a that a מסית is only someone who incites to idolatry! The answer is: The serpent said to Chavah, “You will become as gods,” — this is idolatry. (*Chizkuni*)
 
 
 ###### Siftei Chakhamim, Genesis 3:14:2
@@ -11762,7 +11762,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **והן נאכלין ע"י תקון.** ר"ל לפי שנאמר אח"כ ואכלת את עשב השדה כלומר על כרחך מהם תיזון מאחר שלא תצמיח מכל מיני זרעונים שזורעים אלא אלו לכך צריך לפרש דנאכלין ע"י תיקון קוצים ודרדרים ושאר עשבי השדה פירוש קוץ ודרדר לאו דוקא דאל"כ מאי זה דכתיב ואכלת עשב השדה והלא אין שם אלא קוץ ודרדר:
 
 
-**Which require special preparation to be eaten**. Rashi says this because afterwards it says, “And you will eat the herbs of the field.” I.e., you will have to subsist on these, since whatever seeds you sow, only these will sprout. Thus we must say that these are edible after preparation. The verse cannot not mean thorns and thistles exclusively, for it is written afterwards, “And you will eat the *herbs* of the field.” [How are there herbs,] if only thorns and thistles**sprout?
+**Which require special preparation to be eaten**. Rashi says this because afterwards it says, “And you will eat the herbs of the field.” I.e., you will have to subsist on these, since whatever seeds you sow, only these will sprout. Thus we must say that these are edible after preparation. The verse cannot not mean thorns and thistles exclusively, for it is written afterwards, “And you will eat the *herbs* of the field.” [How are there herbs,] if only thorns and thistles sprout?
 
 
 ###### Siftei Chakhamim, Genesis 3:18:3
@@ -11773,7 +11773,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **והלא בברכה כו'.** הנה בברכה כתיב הנה נתתי לכם את כל עשב זורע זרע (א כט) והם מאכל אדם וכאן נאמר ואכלת עשב השדה ר"ל אף כשתזרע בגנה קיטנית או ירקות שהיא מאכל אדם ואפ"ה תצמיח לך עשב השדה שהיא מאכל בהמה ובע"כ תאכלם. [נח"י]:
 
 
-**Does it not state in his blessing**... In the blessing it is written (1:29): “I have given you all seed-yielding herbs,” which are food for man. But here it says, “You will eat the herbs*of the field*.” I.e., even if you sow your garden with legumes and vegetables — food for man — it will sprout for you herbs of the field which are animal fodder. And you will be forced to eat them. (*Nachalas Yaakov*)
+**Does it not state in his blessing**... In the blessing it is written (1:29): “I have given you all seed-yielding herbs,” which are food for man. But here it says, “You will eat the herbs *of the field*.” I.e., even if you sow your garden with legumes and vegetables — food for man — it will sprout for you herbs of the field which are animal fodder. And you will be forced to eat them. (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Genesis 3:19:1
@@ -11795,7 +11795,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **נופל על לשון חיה.** רוצה לומר דקשה לרש"י היה לו לקרותה חיה ועל זה פי' נופל וכו':
 
 
-**A play on the word חיה [alive].**Rashi is answering the question: Why did he not name her חיה? Thus he explained, “A play on the word...”
+**A play on the word חיה [alive].** Rashi is answering the question: Why did he not name her חיה? Thus he explained, “A play on the word...”
 
 
 ###### Siftei Chakhamim, Genesis 3:21:1
@@ -11817,7 +11817,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **הרי הוא יחיד כו' כמו שאני יחיד בעליונים.** עיין ברא"ם מה שהקשה ולי נראה דה"ק כשם שאני יחיד בעליונים בידיעה שידיעת הקב"ה ית' ויתעלה מקיף הכל הן מה שהוא שכל ומדע שהוא הידיעה של אמת ושקר וגם ידיעה טוב ורע שהוא ידיעת נאה ומגונה כי ידיעת הקב"ה מקיף בכל כמו כן האדם אשר בארץ מכח השכל שיש לו מן העליונים יודע להבין בין האמת והשקר שהוא השכל והמדע ומכח אכילתו מעץ הדעת יודע להבחין בין הנאה והמגונה משא"כ בבהמה וחיה אף שאכלה מעץ הדעת אין לה הבחנה בין הנאה והמגונה אך בין המועיל והמזיק יש לה הבחנה לברוח מן המזיק לה ולקרב אל המועיל אם כן הוא יחיד בתחתונים כמו שאני בעליונים שהמלאכים אינם יודעין להבחין בין הנאה והמגונה רק בין האמת ושקר שהוא שכל ומדע ועתה פן ישלח וכו' הוא קרוב להטעות לבריות וכו'. ודו"ק נ"ל:
 
 
-**He is unique in the terrestrial as I am unique in the celestial.***Re’m* raised a difficulty with this, but it seems that Rashi is saying: Hashem is unique in heaven, for His knowledge includes all: intellect, knowledge (to distinguish between true and false), and knowledge of good and evil (to distinguish between proper and improper). So too with man on earth: his intellect, coming from heaven, enables him to distinguish between true and false, and by eating from the Tree of Knowledge enables him to distinguish between proper and improper. But animals and beasts, although they ate from the Tree of Knowledge, cannot distinguish between right and wrong — only between beneficial and harmful, as they flee from harm and pursue what is beneficial. Thus, man is unique on earth as Hashem is in heaven, for the angels cannot distinguish between right and wrong, only between true and false. Therefore, Adam “must be prevented from reaching out his hand,” as he is “likely to lead people astray after him.”
+**He is unique in the terrestrial as I am unique in the celestial.** *Re’m* raised a difficulty with this, but it seems that Rashi is saying: Hashem is unique in heaven, for His knowledge includes all: intellect, knowledge (to distinguish between true and false), and knowledge of good and evil (to distinguish between proper and improper). So too with man on earth: his intellect, coming from heaven, enables him to distinguish between true and false, and by eating from the Tree of Knowledge enables him to distinguish between proper and improper. But animals and beasts, although they ate from the Tree of Knowledge, cannot distinguish between right and wrong — only between beneficial and harmful, as they flee from harm and pursue what is beneficial. Thus, man is unique on earth as Hashem is in heaven, for the angels cannot distinguish between right and wrong, only between true and false. Therefore, Adam “must be prevented from reaching out his hand,” as he is “likely to lead people astray after him.”
 
 
 ###### Siftei Chakhamim, Genesis 3:22:2
@@ -11828,7 +11828,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **ומשיחיה כו'.** אע"ג דפרש"י לא טוב היות וגו' שאם יהיה לו זוג לא יאמרו שתי רשויות י"ל שאם לא יהיה לו זוג יבאו הבריות מעצמם לטעות אחריו אבל אם יהיה לו זוג יבא הוא להטעות את הבריות אע"פ שיש לו זוג מאחר שיש בו דעת טוב ורע ויחיה לעולם. [נח"י]:
 
 
-**If he would live forever**... [You might ask:] Once Adam was given a mate why would people claim that he is a god, according to what Rashi explained on (2:18), “It is not good for the man to be alone”? The answer is: If he had no mate, people would err on their own. But with a mate, he could still mislead people, since he has the knowledge of good and evil and lives forever. (*Nachalas* *Yaakov*)
+**If he would live forever**... [You might ask:] Once Adam was given a mate why would people claim that he is a god, according to what Rashi explained on (2:18), “It is not good for the man to be alone”? The answer is: If he had no mate, people would err on their own. But with a mate, he could still mislead people, since he has the knowledge of good and evil and lives forever. (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Genesis 3:24:1
@@ -11839,7 +11839,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **במזרחו של גן.** ויהיה מ"ם מקדם פירושה מפאת קדם והיינו במזרחה של גן. חוץ לגן ר"ל הכרובים היו חוץ לגן דאילו היו במזרחו של גן ולפנים ממנו היה האדם נכנס לגן עד שיבא סמוך להם אבל כשהוא חוץ לגן לא יכול ליכנס כלל וק"ל:
 
 
-**To the east of Gan Eden.**The מ of מקדם causes it to mean “to the eastern side.” Thus it means, “To the east of Gan Eden.” And “Outside the Garden” means that the Cherubim themselves were outside the Garden. If they were inside the Garden, on its eastern side, man could enter the Garden until he came close to them. Since they were outside of the Garden, he could not enter at all.
+**To the east of Gan Eden.** The מ of מקדם causes it to mean “to the eastern side.” Thus it means, “To the east of Gan Eden.” And “Outside the Garden” means that the Cherubim themselves were outside the Garden. If they were inside the Garden, on its eastern side, man could enter the Garden until he came close to them. Since they were outside of the Garden, he could not enter at all.
 
 
 ###### Siftei Chakhamim, Genesis 3:24:2
@@ -11861,7 +11861,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **כבר קודם שחטא.** דקשה לרש"י דהיה לו לכתוב וידע בציר"י תחת היו"ד:
 
 
-**This... before he sinned.**Rashi is answering the question: It should have been written וַיֵדַע [rather than יָדַע].
+**This... before he sinned.** Rashi is answering the question: It should have been written וַיֵדַע [rather than יָדַע].
 
 
 ###### Siftei Chakhamim, Genesis 4:1:2
@@ -11905,7 +11905,7 @@ He blessed it through the manna... but on the sixth dayou might ask: Why is this
 **לכך נאמר ותוסף.** ר"ל הוסיף עוד את כלומר דשני אתין משמע שתים לכך מיושב נמי הטיב מה שכתוב ותוסף:
 
 
-**Consequently, it says: “And she increased.”**In other words, it means, that “she increased an את.” This is because two instances of את imply two additional children. This fully explains why the word ותוסף is written.
+**Consequently, it says: “And she increased.”** In other words, it means, that “she increased an את.” This is because two instances of את imply two additional children. This fully explains why the word ותוסף is written.
 
 
 ###### Siftei Chakhamim, Genesis 4:2:1
@@ -11982,7 +11982,7 @@ That it was linseedHow does Rashi know this?] Because it is the answer to the qu
 **נכנס עמו בדברי ריב.** ק"ל שלא מפרש בקרא מה היא האמירה אלא ש"מ נכנס וכו'. [דבק טוב]: בב"ר (כב ז) מפרש לפי שקין עובד אדמה היה והבל היה רועה צאן והיה קין אומר שהאדמה שלו וא"כ לא יהיה להבל מקום בכל עולם ולא הניחו לרעות צאנו ועי"כ באו לידי ריב:
 
 
-**He engaged him in argument and dispute.**Rashi is answering the question: Why does the verse not explain what Kayin said? It must be that “he engaged him in argument...” (*Devek* *Tov*) In Bereishis Rabbah (22:7) it explains that Kayin the soilworker would argue that the soil belongs to him, thus Hevel the shepherd had no place in the world. Kayin would not allow him to graze his flocks. This caused a dispute.
+**He engaged him in argument and dispute.** Rashi is answering the question: Why does the verse not explain what Kayin said? It must be that “he engaged him in argument...” (*Devek Tov*) In Bereishis Rabbah (22:7) it explains that Kayin the soilworker would argue that the soil belongs to him, thus Hevel the shepherd had no place in the world. Kayin would not allow him to graze his flocks. This caused a dispute.
 
 
 ###### Siftei Chakhamim, Genesis 4:9:1
@@ -12059,7 +12059,7 @@ That it was linseedHow does Rashi know this?] Because it is the answer to the qu
 **ועוני אי אפשר.** ע"ד כי עמך הסליחה למען תורא רצה לומר מאחר שעמך הסליחה ואין אצלך שום העדר ומונע למען זה תורא אבל מלך בשר ודם אין בידו למחול רק כפי דת נימוסו מוכרח לעשות אז מיד כשחטא יחשוב כאשר אבדתי אבדתי ויוסף לחטוא וכך אמר קין אתה טוען וכו' והכל ברשותך ואין מי מוחה בידך ועוני אי אתה יכול לטעון ותגרום לומר חס ושלום שהעדר הסליחה מחמת שהוא נגד הנימוס ואין הסליחה בידך. [צדה לדרך בשם מהרש"ל]:
 
 
-**“And you cannot manage to bear my sin?”**This may be understood according to (Tehillim 130:4): “Forgiveness is with You, in order that You be feared.” “Forgiveness is with You” — nothing stops You [from forgiving sin]. “In order that You be feared” — [this forgiveness increases fear of Hashem]. But a human king cannot grant pardon beyond the rules of protocol. Thus a transgressor [against him] thinks, “I am surely lost!” and therefore he will continue to sin more. [However, Hashem’s forgiveness holds man back from further sin.] Accordingly, Kayin said: “You bear the worlds. Everything is Yours and no one holds You back [from forgiving]. Why can You not bear my sin? People will say that You are unable to forgive beyond the rules of protocol, Heaven forbid!” (*Tzeidah L’Derech*, citing *Maharshal*)
+**“And you cannot manage to bear my sin?”** This may be understood according to (Tehillim 130:4): “Forgiveness is with You, in order that You be feared.” “Forgiveness is with You” — nothing stops You [from forgiving sin]. “In order that You be feared” — [this forgiveness increases fear of Hashem]. But a human king cannot grant pardon beyond the rules of protocol. Thus a transgressor [against him] thinks, “I am surely lost!” and therefore he will continue to sin more. [However, Hashem’s forgiveness holds man back from further sin.] Accordingly, Kayin said: “You bear the worlds. Everything is Yours and no one holds You back [from forgiving]. Why can You not bear my sin? People will say that You are unable to forgive beyond the rules of protocol, Heaven forbid!” (*Tzeidah L’Derech*, citing *Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 4:15:1
@@ -12144,7 +12144,7 @@ That it was linseedHow does Rashi know this?] Because it is the answer to the qu
 **ד"א בארץ נוד.** ופירוש הד"א לבד לא יכול להיות דאם כן למה אמר קדמת לכן צריכים אנו גם כן לפשט הראשון כי שם גלה אביו ופשט הראשון לבד אינו יכול להיות דאם כן למה נאמר בארץ נוד היה לו לומר במדינה. [מהרש"ל]:
 
 
-**An alternative explanation of בארץ נוד.**But the verse cannot mean only this explanation, for otherwise, why does it say: “East of Eden”? Thus we need the first explanation, “That is where his father was exiled.” And the verse cannot mean only that explanation, for otherwise, why does it say: “In the land of Nod,” instead of, “In the territory”? [Thus Rashi offered both explanations.] (*Maharshal*)
+**An alternative explanation of בארץ נוד.** But the verse cannot mean only this explanation, for otherwise, why does it say: “East of Eden”? Thus we need the first explanation, “That is where his father was exiled.” And the verse cannot mean only that explanation, for otherwise, why does it say: “In the land of Nod,” instead of, “In the territory”? [Thus Rashi offered both explanations.] (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 4:17:1
@@ -12155,7 +12155,7 @@ That it was linseedHow does Rashi know this?] Because it is the answer to the qu
 **קין בונה.** כלומר דבא לפרש דויהי בונה עיר קאי על קין ולא על חנוך הסמוך לו דאם לא כן מאי כשם בנו חנוך:
 
 
-**Kayin was building.**Rashi is explaining that Kayin is the one who “was building a city,” not Chanoch although his name is mentioned immediately before. Otherwise, why would it say: “He named the city after his son Chanoch”?
+**Kayin was building.** Rashi is explaining that Kayin is the one who “was building a city,” not Chanoch although his name is mentioned immediately before. Otherwise, why would it say: “He named the city after his son Chanoch”?
 
 
 ###### Siftei Chakhamim, Genesis 4:19:1
@@ -12166,7 +12166,7 @@ That it was linseedHow does Rashi know this?] Because it is the answer to the qu
 **לא היה לו לפרש כו'.** אלא כך היה לו לכתוב ומתושאל ילד את למך ולמך ילד את יובל למה לי למכתב ויקח לו למך שתי נשים:
 
 
-**It would not be necessary to detail...**It could have just said: “Mesushael had a son Lemech, and Lemech had a son Yuval.” Why is it written, “Lemech married two women”?
+**It would not be necessary to detail...** It could have just said: “Mesushael had a son Lemech, and Lemech had a son Yuval.” Why is it written, “Lemech married two women”?
 
 
 ###### Siftei Chakhamim, Genesis 4:19:2
@@ -12221,7 +12221,7 @@ That it was linseedHow does Rashi know this?] Because it is the answer to the qu
 **ונשיו פורשות כו' לפי שנגזרה גזירה.** אין זה בב"ר שלפנינו. ול"נ שהרב הוסיף זה מדעתו לתרץ ולמה עסקו בפריה ורביה והולידו עד הנה וע"ז תירץ כדי לקיים המצוה ועיין בהרא"ם. [נח"י]:
 
 
-**His wives separated from him once they fulfilled... because it had been decreed.**This phrase [“once they fulfilled...”] is not found in our text of Bereishis Rabbah. It seems that Rashi added this phrase on his own, to explain why they gave birth until now: they wished to fulfill the mitzvah of “Be fruitful and multiply.” See *Re’m.* (*Nachalas Yaakov*)
+**His wives separated from him once they fulfilled... because it had been decreed.** This phrase [“once they fulfilled...”] is not found in our text of Bereishis Rabbah. It seems that Rashi added this phrase on his own, to explain why they gave birth until now: they wished to fulfill the mitzvah of “Be fruitful and multiply.” See *Re’m.* (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Genesis 4:24:2
@@ -12243,7 +12243,7 @@ That it was linseedHow does Rashi know this?] Because it is the answer to the qu
 **וזה ק"ו של שטות.** אבל לפי מדרש רבי תנחומא אינו של שטות משום שאותו קל וחומר אינו מבטל שבעתים יוקם קין שהק"ו אינו אלא בעבור החטא שלו. [רא"ם]: וא"ת מה דעתו של למך ויש לומר שאמר בלבו מה קין שהרג במזיד והיה ראוי למות מיד שנאמר שופך דם האדם וגו' אפילו הכי עכב הגזירה בתפלתו לז' דורות אני שהרגתי שוגג על אחת כמה וכמה שאעכב הגזירה בתפלה. [מהרש"ל]:
 
 
-**This is an absurd *kal vachomer.***But according to [Rashi’s first explanation,] Midrash R. Tanchuma, the *kal vachomer* is not absurd since it does not contradict Kayin’s punishment; it applies only to Lemech’s [unintentional] sin. (*Re’m*) You might ask: What was Lemech’s reasoning [when he put forth his absurd argument]? The answer is that he thought as follows: Kayin killed intentionally and should have been killed immediately, as it says (9:6), “Whoever sheds the blood of man, through man shall his blood be shed.” Yet with his prayer, he held back the decree for seven generations. I, who killed unintentionally, can surely hold back the decree with prayer. (*Maharshal*)
+**This is an absurd *kal vachomer.*** But according to [Rashi’s first explanation,] Midrash R. Tanchuma, the *kal vachomer* is not absurd since it does not contradict Kayin’s punishment; it applies only to Lemech’s [unintentional] sin. (*Re’m*) You might ask: What was Lemech’s reasoning [when he put forth his absurd argument]? The answer is that he thought as follows: Kayin killed intentionally and should have been killed immediately, as it says (9:6), “Whoever sheds the blood of man, through man shall his blood be shed.” Yet with his prayer, he held back the decree for seven generations. I, who killed unintentionally, can surely hold back the decree with prayer. (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 4:25:1
@@ -12364,7 +12364,7 @@ That it was linseedHow does Rashi know this?] Because it is the answer to the qu
 **וכן לפני מ"ת.** וק' דלקמן פרשת חיי שרה (כג א) פירש בת ק' שנה כבת כ' לחטא משמע דלאחר כ' שנה הויא בת עונשין. ועוד דוחק לומר דיעקב אבינו ע"ה ובניו כל אחד מהם לא הגיע לימי ק"נ שנה ואיך יעלה על הדעת לומר ששני חלקי חייהם לא יהיו בני עונשין. [נח"י] וע"ש:
 
 
-**And so it was before the Torah was given.**This raises a difficulty: Later, in Parshas Chayei Sarah (23:1), Rashi explains: “When Sarah was one hundred years old, she was like a twenty year old regarding sin.” This implies that from the age of twenty, she was already at a punishable age. Furthermore, Yaakov and his sons did not live to be one hundred and fifty. How could it be that for two thirds of their lives, they were not of punishable age? (*Nachalas Yaakov,*see further explanation there)
+**And so it was before the Torah was given.** This raises a difficulty: Later, in Parshas Chayei Sarah (23:1), Rashi explains: “When Sarah was one hundred years old, she was like a twenty year old regarding sin.” This implies that from the age of twenty, she was already at a punishable age. Furthermore, Yaakov and his sons did not live to be one hundred and fifty. How could it be that for two thirds of their lives, they were not of punishable age? (*Nachalas Yaakov,* see further explanation there)
 
 
 ###### Siftei Chakhamim, Genesis 5:32:4
@@ -12397,7 +12397,7 @@ That it was linseedHow does Rashi know this?] Because it is the answer to the qu
 **אף הזכר והבהמה.** דאל"כ נשים מכל אשר בחרו למה לי. אלא נשים לבעולה. אשר בחרו לזכר ולבהמה. [רא"ם]: הקשה הרא"ם דבפ"ק דקדושין (יג.) משמע שלא נכשלו באשת איש. ונ"ל דבני אלהים שהם השרים חטאו בא"א ולא שאר העם דהא קאי אויראו בני אלהים לפיכך נקט הרב היה גדול נכנס. [נח"י]. והרא"ם אמר שמא אגדות חלוקות הם:
 
 
-**Even a man or an animal**. [Rashi knows this] because it says נשים מכל אשר בחרו. The word נשים implies “even a married woman,” while אשר בחרו implies “even a man or an animal.” (*Re’m*) *Re’m* asks: It says in Kiddushin 13a that they did not commit adultery. [Why then does Rashi say, “even a married woman”?] *Nachalas Yaakov*answers: It seems that only the sons of rulers committed adultery, not the common people, because נשים מכל אשר בחרו refers back to: “The sons of the rulers saw.” That is why Rashi says, “The head ruler would then enter and have relations....” However, *Re’m* suggests that these might be two conflicting opinions.
+**Even a man or an animal**. [Rashi knows this] because it says נשים מכל אשר בחרו. The word נשים implies “even a married woman,” while אשר בחרו implies “even a man or an animal.” (*Re’m*) *Re’m* asks: It says in Kiddushin 13a that they did not commit adultery. [Why then does Rashi say, “even a married woman”?] *Nachalas Yaakov* answers: It seems that only the sons of rulers committed adultery, not the common people, because נשים מכל אשר בחרו refers back to: “The sons of the rulers saw.” That is why Rashi says, “The head ruler would then enter and have relations....” However, *Re’m* suggests that these might be two conflicting opinions.
 
 
 ###### Siftei Chakhamim, Genesis 6:3:1
@@ -12441,7 +12441,7 @@ Whether to destroy or to show mercyhis implies that Hashem did not yet decide *d
 **בסגול.** ר"ל השי"ן בסגו"ל שהוא ל' גם וכן שקמתי בפת"ח כמו שקמתי (שופטים ה ז) בסגו"ל תחת השי"ן שאתה כמו שאתה והוסיף מלת זאת בו משום דבזולת זה הי' משמע שפי' בשביל שגם הוא בשר כמו אחר ואין שם אחר לכך הוסיף זאת בו וק"ל:
 
 
-**With a segol**. I.e., if the *shin*has a *segol* it becomes an expression of גם. Similarly, שַקמתי (Shoftim 5:7) is like שֶקמתי, and שַאתה (ibid 6:17) is like שֶאתה. Rashi added the words זאת בו because otherwise the verse implies another [creature] of flesh, and “also” man is of flesh. But there is no other [creature spoken of here].
+**With a segol**. I.e., if the *shin* has a *segol* it becomes an expression of גם. Similarly, שַקמתי (Shoftim 5:7) is like שֶקמתי, and שַאתה (ibid 6:17) is like שֶאתה. Rashi added the words זאת בו because otherwise the verse implies another [creature] of flesh, and “also” man is of flesh. But there is no other [creature spoken of here].
 
 
 ###### Siftei Chakhamim, Genesis 6:4:1
@@ -12452,7 +12452,7 @@ Whether to destroy or to show mercyhis implies that Hashem did not yet decide *d
 **ע"ש שנפלו.** ר"ל נהרגו:
 
 
-**So called because they “fell.”**I.e., they were killed.
+**So called because they “fell.”** I.e., they were killed.
 
 
 ###### Siftei Chakhamim, Genesis 6:4:2
@@ -12496,7 +12496,7 @@ Whether to destroy or to show mercyhis implies that Hashem did not yet decide *d
 **אעפ"י שראו כו'.** ר"ל גם אחרי כן היו רעים וחטאים. יש מקשין דבפ' עקב (דברים יא יז) על פסוק ואבדתם מהרה פירש הרב דור המבול לא היו להם ממי ללמוד. [נח"י] וע"ש:
 
 
-**Though they saw**... Meaning, even afterward they were wicked and sinful. Some ask: [How can Rashi say, “Though they saw...?] In Parshas Eikev, on “And you will perish quickly” (Devarim 11:17), Rashi explains that the generation of the Flood had no one to learn from! (*Nachalas Yaakov,*see further explanation there)
+**Though they saw**... Meaning, even afterward they were wicked and sinful. Some ask: [How can Rashi say, “Though they saw...?] In Parshas Eikev, on “And you will perish quickly” (Devarim 11:17), Rashi explains that the generation of the Flood had no one to learn from! (*Nachalas Yaakov,* see further explanation there)
 
 
 ###### Siftei Chakhamim, Genesis 6:4:6
@@ -12540,7 +12540,7 @@ Whether to destroy or to show mercyhis implies that Hashem did not yet decide *d
 **האדם אל לבו של מקום.** דאל"כ קשה הרי כתיב וינחם מלשון נחמה כלומר ויתעצב הוא מל' נתעב ונאלח כלומר נתעב האדם אל לבו של מקום להכריתו. ומהרש"ל פי' אל לבו של מקום פי' מאחר שפירש שהיה נחמה לפניו מוכרח אתה לומר שקאי ויתעצב על האדם אבל לד"א שנהפך מדה"ר למדה"ד קאי ויתעצב על הקב"ה:
 
 
-**The man. In His heart. Of Hashem.**[Rashi explains as he does] because otherwise ויתעצב contradicts what is written before: וינחם, which means, “Hashem was comforted.” Rashi is saying that ויתעצב means [not “grieved” but] “loathsome”, i.e., man became loathsome in the heart of Hashem, [and He decided] to destroy him. *Maharshal*explains: Since it says that Hashem was comforted, ויתעצב must refer to man. Thus Rashi explains that man was ויתעצב to Hashem. But according to Rashi’s alternate explanation, that Hashem’s thought turned from Divine Mercy to Divine Justice, ויתעצב refers to Hashem [i.e., He mourned].
+**The man. In His heart. Of Hashem.** [Rashi explains as he does] because otherwise ויתעצב contradicts what is written before: וינחם, which means, “Hashem was comforted.” Rashi is saying that ויתעצב means [not “grieved” but] “loathsome”, i.e., man became loathsome in the heart of Hashem, [and He decided] to destroy him. *Maharshal* explains: Since it says that Hashem was comforted, ויתעצב must refer to man. Thus Rashi explains that man was ויתעצב to Hashem. But according to Rashi’s alternate explanation, that Hashem’s thought turned from Divine Mercy to Divine Justice, ויתעצב refers to Hashem [i.e., He mourned].
 
 
 ###### Siftei Chakhamim, Genesis 6:6:3
@@ -12606,7 +12606,7 @@ Whether to destroy or to show mercyhis implies that Hashem did not yet decide *d
 **הואיל והזכירו ספר בשבחו.** כתב הרא"ם ואף על פי שכבר הזכיר תולדותיו בפרשה העוברת חזר והזכירם כאן להודיע שלא הוליד רק אלה ולא שהוליד אחריהם בנים ובנות ולא היו ראוים לבא אל התיבה עכ"ד ולא נהירא דהא לעיל פירש הרב דלכך כבש את מעיינו שאע"פ שיהיו רשעים לא יאבדו במים לפי שאינן ראוין לעונשין לפני המבול אלא לכך חזר והזכירם להורות שהיו צדיקים שנאמר כאן אלה פוסל את הראשונים דור המבול ולכך קראן תולדות אבל דור המבול לא נקראו תולדות. [נח"י]:
 
 
-**Since it mentions him, it tells of his praiseworthiness**. The *Re’m*writes that Scripture repeats Noach’s progeny here, though it already mentioned it in the last Parshah, to tell us that he fathered only these — he did not have more children later, who were unworthy of entering the ark. But the *Nachalas Yaakov* disagrees, since Rashi explained above (5:32) that Noach did not begin to have children until age 500 so they would still be young at the time of the Flood and thus be saved *even* if they were wicked. Rather, the Torah mentions his progeny again here to tell us that they were righteous. For it says here אלה תולדות, [rather than ואלה], thereby disqualifying what preceeded: the generation of the Flood. [See Rashi on ואלה המשפטים, Shemos 21:1.] In other words, Noach’s progeny are called תולדות but those of the generation of the Flood do not deserve to be called תולדות.
+**Since it mentions him, it tells of his praiseworthiness**. The *Re’m* writes that Scripture repeats Noach’s progeny here, though it already mentioned it in the last Parshah, to tell us that he fathered only these — he did not have more children later, who were unworthy of entering the ark. But the *Nachalas Yaakov* disagrees, since Rashi explained above (5:32) that Noach did not begin to have children until age 500 so they would still be young at the time of the Flood and thus be saved *even* if they were wicked. Rather, the Torah mentions his progeny again here to tell us that they were righteous. For it says here אלה תולדות, [rather than ואלה], thereby disqualifying what preceeded: the generation of the Flood. [See Rashi on ואלה המשפטים, Shemos 21:1.] In other words, Noach’s progeny are called תולדות but those of the generation of the Flood do not deserve to be called תולדות.
 
 
 ###### Siftei Chakhamim, Genesis 6:9:2
@@ -12639,7 +12639,7 @@ Whether to destroy or to show mercyhis implies that Hashem did not yet decide *d
 **ובאברהם הוא אומר אשר התהלכתי.** דעת רש"י דאת אלהים התהלך נח משמע דלא הי' הליכתו של נח אלא במקום שאין אדם שם כי אם אלהים לבד והיה פורש מבני אדם לפי שהיו כולם רשעים וירא שמא ילמד ממעשיהם הרעים דנח לא היה צדיק כל כך אלא צריך סעד לכך את אלהים התהלך נח כלומר במקום שאין שם אלא אלהים לבד אבל אברהם מתחזק בצדקו מאליו לפי שהי' צדיק גמור והולך בין הרשעים והוכיחן ומגיירן ולא היה ירא שמא ילמד ממעשיהם לפיכך לא צריך סעד:
 
 
-**Concerning Avraham it says: [“Elokim,] before whom I walked.”**According to Rashi, “Noach walked with Elokim” implies that Noach walked with Hashem alone. Noach separated himself from people since they were all wicked and he feared he would learn from their wicked deeds. For Noach was not so righteous and he needed support, so he “walked with Elokim,” i.e., where there was only Hashem. But Avraham’s righteousness was strong on his own, as he was completely righteous. He went among the wicked to reprove them and convert them, and he did not fear that he might learn from their [wicked] deeds. Thus [Rashi says] he did not need support.
+**Concerning Avraham it says: [“Elokim,] before whom I walked.”** According to Rashi, “Noach walked with Elokim” implies that Noach walked with Hashem alone. Noach separated himself from people since they were all wicked and he feared he would learn from their wicked deeds. For Noach was not so righteous and he needed support, so he “walked with Elokim,” i.e., where there was only Hashem. But Avraham’s righteousness was strong on his own, as he was completely righteous. He went among the wicked to reprove them and convert them, and he did not fear that he might learn from their [wicked] deeds. Thus [Rashi says] he did not need support.
 
 
 ###### Siftei Chakhamim, Genesis 6:9:5
@@ -12661,7 +12661,7 @@ Whether to destroy or to show mercyhis implies that Hashem did not yet decide *d
 **בלשון כבד.** רצה לומר שהלמ"ד ממלת התהלך דגושה זה לשון כבד:
 
 
-In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a כבד form.
+In the כבד **form**. I.e., since the ל of התהלך has a *dagesh*, it is a כבד form.
 
 
 ###### Siftei Chakhamim, Genesis 6:9:7
@@ -12672,7 +12672,7 @@ In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a 
 **שהוי"ו שבראשו הופכו להבא.** ר"ל אם לא היה הוי"ו של והתפלל היה פירושו גם כן לשעבר: ואני קבלתי שפירוש הוי"ו שבראשו הוא וי"ו של ובא שאם כתב בא והתפלל ע"כ נפרש אותו עבר כמו פעל ועשה יצר וברא אבל עכשיו דכתיב ובא מהפכו לעתיד. [קיצור מזרחי]:
 
 
-**The vav at the beginning changes it to the future**. I.e., without the *vav* in והתפלל, it also would be past tense. But I was taught that Rashi is referring to the *vav* of ובא. For if it would say בא והתפלל then perforce it would be past tense [in spite of the *vav,*and would mean, “He came *and* prayed”], similar to פעל ועשה and יצר וברא. But since it says ובא, this changes it to the future. (*Kitzur Mizrachi*)
+**The vav at the beginning changes it to the future**. I.e., without the *vav* in והתפלל, it also would be past tense. But I was taught that Rashi is referring to the *vav* of ובא. For if it would say בא והתפלל then perforce it would be past tense [in spite of the *vav,* and would mean, “He came *and* prayed”], similar to פעל ועשה and יצר וברא. But since it says ובא, this changes it to the future. (*Kitzur Mizrachi*)
 
 
 ###### Siftei Chakhamim, Genesis 6:11:1
@@ -12793,7 +12793,7 @@ In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a 
 **על שם גפרית.** ר"ל מים רותחין אינו אלא מגפרית שבארץ ועיין בפרק חלק (סנהדרין קח:) ובפ"ק דר"ה (יב.) וא"ת מנ"ל דמים חמין היו י"ל מדכתיב הכא וישוכו המים ובאחשורוש כתיב (אסתר ז י) וחמת המלך שככה מה להלן שנח מחום דהא כתיב לפניו (שם א יב) וחמתו בערה בו אף וישוכו דכתיב כאן שנחו מחמימתן ונעשו קרים:
 
 
-**Its name relating to sulphur.**I.e., boiling water comes from the earth’s sulfur; see Sanhedrin 108b and Rosh Hashanah 12a. You might ask: How did Rashi know that the water [of the Flood] was hot? The answer is: Here (8:1) it is written וישוכו המים, and about Achashveirosh (Esther 7:10) it is written וחמת המלך שככה. There it means subsiding from a previous heat, as it said before, “His anger *burnt* within him” (ibid. 1:12). And here also it is written וישוכו, meaning that the water subsided from its boiling and cooled off.
+**Its name relating to sulphur.** I.e., boiling water comes from the earth’s sulfur; see Sanhedrin 108b and Rosh Hashanah 12a. You might ask: How did Rashi know that the water [of the Flood] was hot? The answer is: Here (8:1) it is written וישוכו המים, and about Achashveirosh (Esther 7:10) it is written וחמת המלך שככה. There it means subsiding from a previous heat, as it said before, “His anger *burnt* within him” (ibid. 1:12). And here also it is written וישוכו, meaning that the water subsided from its boiling and cooled off.
 
 
 ###### Siftei Chakhamim, Genesis 6:14:4
@@ -12815,7 +12815,7 @@ In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a 
 **ועוד כדי כו'.** ונראה לי דמה שפירש לעיל תיבתו של משה על ידי שהמים רפין דיה בחומר מבפנים וזפת מבחוץ ה"פ דודאי המים היו רפין הילכך דיה בחומר מבפנים וזפת מבחוץ ועוד כיון שהמים היו רפין די בזפת מבחוץ כדי שלא יריח וכו' אבל בזאת התיבה וכו' צריך לזפותה מבית ומבחוץ ועוד כדי שלא יריח דקשה לו וכי יגרע בזה שיעשה גם במשה כך ומפרש ועוד וכו' ותיקשה והלא נח גם כן צדיק הי' לכך פירש אבל כאן וכו'. [מהרש"ל]:
 
 
-**Another reason...**It seems that when Rashi explained that the waters were calm for Moshe’s *teivah,*therefore clay inside and tar outside was sufficient, it means as follows: Surely the waters were calm, so clay inside and tar outside was sufficient. But with Noach’s *teivah* it needed tar inside and out. This raises a question: What is wrong with making it that way also for Moshe? Rashi answers with the second reason: so that Moshe would be spared the odor of tar. This raises the question: Noach was also righteous; [why should he not be spared the odor?] Rashi answers: “But, here at the Flood, because of the force of the water, he tarred it on the inside and the outside.” (*Maharshal*)
+**Another reason...** It seems that when Rashi explained that the waters were calm for Moshe’s *teivah,* therefore clay inside and tar outside was sufficient, it means as follows: Surely the waters were calm, so clay inside and tar outside was sufficient. But with Noach’s *teivah* it needed tar inside and out. This raises a question: What is wrong with making it that way also for Moshe? Rashi answers with the second reason: so that Moshe would be spared the odor of tar. This raises the question: Noach was also righteous; [why should he not be spared the odor?] Rashi answers: “But, here at the Flood, because of the force of the water, he tarred it on the inside and the outside.” (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 6:16:1
@@ -12826,7 +12826,7 @@ In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a 
 **וי"א אבן טובה.** צהר לשון צהרים דהיינו דבר המאיר ויש אומרים חלון מדכתיב ויפתח נח את חלון התיבה: אע"ג דכתיב (להלן ח ו) ויפתח נח את חלון התיבה לא נעשה אלא לאויר. [נח"י]:
 
 
-**Others say it was a precious stone.**The word צהר is similar to צהרים, denoting illumination. And some say it was a window, for it is written (8:6), “Noach opened the *window* of the ark.” If so, [why do the others say it was a precious stone? Because] the window was only for air. (*Nachalas Yaakov*)
+**Others say it was a precious stone.** The word צהר is similar to צהרים, denoting illumination. And some say it was a window, for it is written (8:6), “Noach opened the *window* of the ark.” If so, [why do the others say it was a precious stone? Because] the window was only for air. (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Genesis 6:16:2
@@ -12848,7 +12848,7 @@ In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a 
 **שלא יפלו הגשמים בה.** רצונו לתרץ והא כל פתחי הספינה למעלה הם:
 
 
-**So that the rain may not seep through.**Rashi is answering the question: Are not ship openings normally on the top?
+**So that the rain may not seep through.** Rashi is answering the question: Are not ship openings normally on the top?
 
 
 ###### Siftei Chakhamim, Genesis 6:17:1
@@ -12859,7 +12859,7 @@ In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a 
 **הנני מוכן להסכים.** דקשה לרש"י דכך משמע לשון ואני כלומר הוא רוצה וגם אני וכלפי מעלה לא שייך זה ח"ו שאחר יסייעו ומתרץ דואני קאי על הסכמות המלאכים שהסכימו כבר כן אני מסכים עמהם אי נמי דקשה לרש"י למה כתיב ואני הנני כפל לשון וק"ל:
 
 
-**“I am now prepared to agree.”**Rashi is answering the question: ואני implies that another being wants it, and I, too, concur. How can it be said about Hashem that another being assists Him, Heaven forbid? Thus Rashi answers that ואני refers to the angels, who agreed long ago — “And I am now prepared to agree.” Alternatively, Rashi is answering the question: Why is it written ואני הנני, a double expression?
+**“I am now prepared to agree.”** Rashi is answering the question: ואני implies that another being wants it, and I, too, concur. How can it be said about Hashem that another being assists Him, Heaven forbid? Thus Rashi answers that ואני refers to the angels, who agreed long ago — “And I am now prepared to agree.” Alternatively, Rashi is answering the question: Why is it written ואני הנני, a double expression?
 
 
 ###### Siftei Chakhamim, Genesis 6:17:2
@@ -12870,7 +12870,7 @@ In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a 
 **עם אותם כו'.** ר"ל שנמלך הייתי במלאכים אם אעשה את האדם והיו אומרים מה אנוש כי תזכרנו וגו' ועכשיו מסכים אני עמהם:
 
 
-**With those...**Meaning: I consulted the angels whether to create man, and they answered, “What is man that You should consider him.” Now, I agree with them.
+**With those...** Meaning: I consulted the angels whether to create man, and they answered, “What is man that You should consider him.” Now, I agree with them.
 
 
 ###### Siftei Chakhamim, Genesis 6:17:3
@@ -12936,7 +12936,7 @@ In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a 
 **מן הפחות שבהם.** דקשה לרש"י דהא כתיב בסמוך תקח שבעה שבעה:
 
 
-**From the least of them**. Rashi is answering the question: Does it not say a little later (7:2), “Take to yourself *seven*pairs”?
+**From the least of them**. Rashi is answering the question: Does it not say a little later (7:2), “Take to yourself *seven* pairs”?
 
 
 ###### Siftei Chakhamim, Genesis 6:20:1
@@ -12947,7 +12947,7 @@ In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a 
 **ומאליהם באו כו'.** ר"ל כלם באו אף אותם שהשחיתו דרכם אלא שכל התיבה וכו': ומה שהוצרך רש"י לפרש כאן מאליהן באו צ"ל דאי לאו שבאו מאליהן רק נח היה צריך לצודן באשר שהיה לו זמן ק"ך שנה ע"כ היינו צריכין לומר שהש"י מסר לו סימן איזהו שדבקו במינן כמו שיש דעה במדרש דאי לאו הכי רק כל שהתיבה קולטתם הלא יש חיות ועופות כמה וכמה מינין שאינן שכיח אלא במדברות ומקום הרים ויערות ואינן ניצודין אלא ביגיעה רבה ובעיתים מיוחדים ואחר שיטריח זמן רב אחר איזה חיה או עוף והוצרך להביאם אל התיבה לקלוט אותן ואולי הן מאותן שלא דבקו במינן שהשחית כל בשר והיה טרחתו בחנם וכל שנותיו לא יספיקו לצוד כל חיה ועוף כמה פעמים לכך פי' כאן ומאליהן באו וכל שהתיבה קולטתו. [נלי"ט]:
 
 
-**Came of their own accord.**Rashi is saying that they *all* came, even the ones that corrupted their way. But Noach permitted only “those that the ark took in.” What forced Rashi to explain that they came of their own accord? The answer is: Noach would otherwise have to trap them during the 120 years he had. Perforce, Hashem would give him a sign to know which ones consorted with their own species, as one opinion in the Midrash indeed says. [But Scripture mentions no such sign, so this cannot be the simple meaning.] For if Noach had no sign other than the ark taking them in, [a problem would arise:] there are numerous rare species, found only in the deserts, mountains and forests, which are very difficult to trap. And each comes out in its own special season. After extended effort to trap a specimen, Noach would have to bring it to the ark to see if it is taken in — perhaps it did not consort with its own species, as “all flesh corrupted its way”! Thus all of Noach’s trouble would be for naught, and his whole life would not be long enough to trap each species many times. Therefore, Rashi explains that they “came of their own accord and all those that the ark took in.” (*R. Yaakov Taryosh*)
+**Came of their own accord.** Rashi is saying that they *all* came, even the ones that corrupted their way. But Noach permitted only “those that the ark took in.” What forced Rashi to explain that they came of their own accord? The answer is: Noach would otherwise have to trap them during the 120 years he had. Perforce, Hashem would give him a sign to know which ones consorted with their own species, as one opinion in the Midrash indeed says. [But Scripture mentions no such sign, so this cannot be the simple meaning.] For if Noach had no sign other than the ark taking them in, [a problem would arise:] there are numerous rare species, found only in the deserts, mountains and forests, which are very difficult to trap. And each comes out in its own special season. After extended effort to trap a specimen, Noach would have to bring it to the ark to see if it is taken in — perhaps it did not consort with its own species, as “all flesh corrupted its way”! Thus all of Noach’s trouble would be for naught, and his whole life would not be long enough to trap each species many times. Therefore, Rashi explains that they “came of their own accord and all those that the ark took in.” (*R. Yaakov Taryosh*)
 
 
 ###### Siftei Chakhamim, Genesis 6:22:1
@@ -13002,7 +13002,7 @@ In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a 
 **ולמד סתום מן המפורש.** אין להקשות ולמה לא כתיב גבי עופות טהור וגבי בהמות סתם וילמוד בהמות מעופות שהרי גם לעיל הקדים עופות לבהמות דכתיב מן העוף למינהו ומן הבהמה למינה יש לומר דלכך הקדים בהמות טהורין וכתב בהן שבעה שבעה לרמז לו דמשום הכי ציוה שיקח טהורין ז' כדי שיקריב קרבן אבל אי הוה כתיב עופות ברישא לא הוה ילפינן דמשום קרבן ציוה ליקח שבעה דהוה אמינא בהמות דומיא דעופות ובעופות כתיב לחיות זרע על פני כל הארץ א"כ ה"א דבהמות נמי משום להחיות זרע ציוה ליקח שבעה משום הכי נקט בהמות ברישא וק"ל. ומהרא"י תירץ בענין אחר ע"ש:
 
 
-**What is not explicit... from that which is explicit**. We need not ask: Earlier, the birds were mentioned before the animals, as it says, “From the *birds* of their kind, from the *animals* of their kind” (6:20). If so, why does it not mention here [the birds first, and say] “clean” for the birds rather than for the animals, and then learn the animals from the birds? The answer is: Clean animals were mentioned first, to say about them שבעה שבעה — thus hinting to Noach that seven were needed to offer sacrifices, [which come only from clean species]. Had it mentioned birds first, Noach would not know that seven was because of offerings. He would think that the animals are like the birds, about which it says, “To keep seed alive upon the face of the earth,” and the seven animals were to keep seed alive. That is why it mentioned the animals first. However, *Mahara’i*answered differently; see there.
+**What is not explicit... from that which is explicit**. We need not ask: Earlier, the birds were mentioned before the animals, as it says, “From the *birds* of their kind, from the *animals* of their kind” (6:20). If so, why does it not mention here [the birds first, and say] “clean” for the birds rather than for the animals, and then learn the animals from the birds? The answer is: Clean animals were mentioned first, to say about them שבעה שבעה — thus hinting to Noach that seven were needed to offer sacrifices, [which come only from clean species]. Had it mentioned birds first, Noach would not know that seven was because of offerings. He would think that the animals are like the birds, about which it says, “To keep seed alive upon the face of the earth,” and the seven animals were to keep seed alive. That is why it mentioned the animals first. However, *Mahara’i* answered differently; see there.
 
 
 ###### Siftei Chakhamim, Genesis 7:4:1
@@ -13013,7 +13013,7 @@ In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a 
 **אלו ז' ימי אבלו כו'.** דאל"כ מה ענין של השבעה ימים שזכר הכתוב בפירוש. [קיצור מזרחי]: קשה והלא היו מתושלח וחנוך שג"כ היו צדיקים נראה דוקא אצל שהיו בניו ונשותיהם שהיו ראוים להנצל עמו וזה לא נמצא רק אצל נח. [דברי דוד]:
 
 
-**This refers to the seven days of mourning...**For if not, why were these “seven days” expressly mentioned? (*Kitzur Mizrachi*) Question: Mesushelach and Chanoch were righteous as well, [so why was Noach singled out as “righteous in his generations”]? It seems the answer is: [Scripture mentioned] only someone whose married sons and their spouses were worthy of being saved with him. And this was true only of Noach. (*Divrei Dovid*)
+**This refers to the seven days of mourning...** For if not, why were these “seven days” expressly mentioned? (*Kitzur Mizrachi*) Question: Mesushelach and Chanoch were righteous as well, [so why was Noach singled out as “righteous in his generations”]? It seems the answer is: [Scripture mentioned] only someone whose married sons and their spouses were worthy of being saved with him. And this was true only of Noach. (*Divrei Dovid*)
 
 
 ###### Siftei Chakhamim, Genesis 7:7:1
@@ -13035,7 +13035,7 @@ In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a 
 **מאליהן.** דאם לא כן הובאו מבעי ליה: מה שלא פירש רש"י לעיל אצל שנים מכל יבואו אליך שיבואו מאליהן דשם מספר התועלת התיבה שעל ידי התיבה נצולו. משא"כ הכא הוא מיותר איכא למידק מדקאמר והבאים משמע דוקא מאליהן. [נח"י]: מה שמהפך רש"י לפרש קודם באו מאליהן ואחר כך פירש שנים שנים מן הפחות נ"ל כמו שפי' בסמוך דאי לא באו מאליהן רק נח היה מוכרח לצודן וע"כ היה לו סימן כדפרשתי לעיל והיינו אומרים הפסוק רמז בכאן הסימן שנים שנים רצונו לומר אותן שילכו רק זכר ונקבה ולא בערבוביא או כמה זכרים אחר נקיבה אחת רק שנים שנים. לכן פי' רש"י באו משמע מאליהן הכל באו כמו שפירש לעיל ואי אפשר להכיר כיון שכל חיות ועופות באו. ועוד כיון שבאו מאליהן ואם היה לנח סימן הלא מכל מין היו הרבה שלא דבקו אלא במינן ולא יתכן שנח יברר מהן דממאי דהאי דלמא וכו' דבלקיחתו האחד יגרם מיתה לאחרים ואיזה מהן מפקא אלא כל מה שהתיבה קולטתו נצול וא"כ שנים שנים שכולם השוו וכו'. [נלי"ט]:
 
 
-**Of their own accord**. Otherwise it should say [not בָּאוּ, but] הובְאו (they were brought). [You might ask:] Why did Rashi not offer this comment earlier, on: “Two of each will*come to you* to be kept alive” (6:20)? [The answer is:] There Scripture tells us the ark’s benefit: it will save them. But here it is an extra phrase, thus we infer that they came of their own accord. (*Nachalas Yaakov*) [Note: Rashi’s second comment on this verse used to appear first. Accordingly, you might ask:] Why does Rashi reverse the order of the verse and first explain, “Of their own accord,” and then, “The minimum number was two”? It seems the answer is as we explained earlier (6:20): If the animals had not come on their own, and Noach would have had to trap them, Hashem would have given him a sign [to know which ones cleaved to their own species], as we explained. And we would say that this sign is hinted to in our verse: “Two by two,” i.e., animals that go as a couple of male and female, unaccompanied by other animals. So [that we will not say this,] Rashi first explains that בָּאוּ implies that they *all* came on their own, as we explained on 6:20. Thus Noach could not know [through the sign of “two by two”], since *all* the animals and birds came. Furthermore, since [Rashi first explains that] they came on their own, then if Noach had such a sign he would need to choose from among the many animals in each species that cleaved to their own kind. Yet Noach would have no way to choose. If he took these, he would cause those to die! Which should he reject? Surely [Noach had no sign], and whatever the ark took in was saved. Thus, “two by two” [is not a sign but is as Rashi says:] “They were all equal in this number...” (*R. Yaakov Taryosh*)
+**Of their own accord**. Otherwise it should say [not בָּאוּ, but] הובְאו (they were brought). [You might ask:] Why did Rashi not offer this comment earlier, on: “Two of each will *come to you* to be kept alive” (6:20)? [The answer is:] There Scripture tells us the ark’s benefit: it will save them. But here it is an extra phrase, thus we infer that they came of their own accord. (*Nachalas Yaakov*) [Note: Rashi’s second comment on this verse used to appear first. Accordingly, you might ask:] Why does Rashi reverse the order of the verse and first explain, “Of their own accord,” and then, “The minimum number was two”? It seems the answer is as we explained earlier (6:20): If the animals had not come on their own, and Noach would have had to trap them, Hashem would have given him a sign [to know which ones cleaved to their own species], as we explained. And we would say that this sign is hinted to in our verse: “Two by two,” i.e., animals that go as a couple of male and female, unaccompanied by other animals. So [that we will not say this,] Rashi first explains that בָּאוּ implies that they *all* came on their own, as we explained on 6:20. Thus Noach could not know [through the sign of “two by two”], since *all* the animals and birds came. Furthermore, since [Rashi first explains that] they came on their own, then if Noach had such a sign he would need to choose from among the many animals in each species that cleaved to their own kind. Yet Noach would have no way to choose. If he took these, he would cause those to die! Which should he reject? Surely [Noach had no sign], and whatever the ark took in was saved. Thus, “two by two” [is not a sign but is as Rashi says:] “They were all equal in this number...” (*R. Yaakov Taryosh*)
 
 
 ###### Siftei Chakhamim, Genesis 7:9:2
@@ -13068,7 +13068,7 @@ In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a 
 **למדך הכתוב כו'.** דאם לא כן ביום הזה מבעי ליה דומיא דביום הזה דלעיל (פסוק יא):
 
 
-**Scripture teaches...**For if not, it should say just ביום הזה, as it says earlier (v. 11).
+**Scripture teaches...** For if not, it should say just ביום הזה, as it says earlier (v. 11).
 
 
 ###### Siftei Chakhamim, Genesis 7:14:1
@@ -13145,7 +13145,7 @@ In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a 
 **נשימה של רוח חיים.** הראב"ע כתב כל אשר נשמת רוח חיים שב אל האדם לבדו. והגירסא היא נשימה של רוח חיים כלומר כל שיש בו נשימה של רוח חיים אבל א"ל נשמה דהא אין לבהמות נשמה דוקא גבי אדם כתיב (לעיל ב ז) ויפח באפיו נשמת חיים אבל לא גבי בהמות וחיות ועופות:
 
 
-**A breath of the spirit of life.**The Ibn Ezra writes that נשמת רוח חיים refers only to man. But [the *Re’m*disagrees, and says that] the text of Rashi should read נשימה, not נשמה, and it means “breath,” not “soul.” For animals have no נשמה, only man. Pertaining to man only is it written (2:7), “And He blew into his nostrils the נשמת חיים,” but not about other creatures.
+**A breath of the spirit of life.** The Ibn Ezra writes that נשמת רוח חיים refers only to man. But [the *Re’m* disagrees, and says that] the text of Rashi should read נשימה, not נשמה, and it means “breath,” not “soul.” For animals have no נשמה, only man. Pertaining to man only is it written (2:7), “And He blew into his nostrils the נשמת חיים,” but not about other creatures.
 
 
 ###### Siftei Chakhamim, Genesis 7:22:2
@@ -13156,7 +13156,7 @@ In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a 
 **ולא דגים שבים.** ושמא לזה כיוון רש"י באמרו (לעיל ו יב) כי השחית כל בשר אפי' בהמה וחיה ואלו דגים לא קתני קרא הכי נמי דייק דכתיב על הארץ אבל לא דגים שבים. [קיצור מזרחי]:
 
 
-**But not the fish in the sea.**Perhaps this was Rashi’s intention when on “For all flesh had corrupted...” (6:12), he commented: “Even cattle and beasts...” but omitted fish. The verse itself implies this, for it is written על הארץ — but not fish in the sea. (*Kitzur Mizrachi*)
+**But not the fish in the sea.** Perhaps this was Rashi’s intention when on “For all flesh had corrupted...” (6:12), he commented: “Even cattle and beasts...” but omitted fish. The verse itself implies this, for it is written על הארץ — but not fish in the sea. (*Kitzur Mizrachi*)
 
 
 ###### Siftei Chakhamim, Genesis 7:23:1
@@ -13178,7 +13178,7 @@ In the כבד**form**. I.e., since the ל of התהלך has a *dagesh*, it is a 
 **והוא מגזרת ויפן ויבן.** דקשה לרש"י כיון שהוא לשון ויפעל למה נקד וימח בחיר"ק שהוא מבנין הכבד ולא נקוד וימח בקמ"ץ שהוא מבנין הקל. ומתרץ שהוא מגזרת וַיִּפֶן וַיִּבֶן דנקוד גם כן יו"ד בחיר"ק ודלא כפירוש הרא"ם שהוא ממשקל וַיִּפֶן והא דמ' בפת"ח מפני החי"ת שהיא גרונית:
 
 
-This is from the forms [of the verbs:] ויפן ויבן. Rashi is answering the question: If it is in the simple וַיִפְrַל form, why is it vowelized ויִמח, which is a strong verb form, rather than ויָמח, which denotes a simple verb? Rashi answers: “This is from the forms ויפן ויבן,” which are also vowelized with a *chirik*under the *yud*. This differs from the *Re’m’s* explanation, that [Rashi is addressing the point: Why is it vowelized וימַח rather than וימֶח? And Rashi answers that] it is like ויפן but here the *mem*has a *patach* because of the following *ches,* which is a guttural letter.
+This is from the forms [of the verbs:] ויפן ויבן. Rashi is answering the question: If it is in the simple וַיִפְrַל form, why is it vowelized ויִמח, which is a strong verb form, rather than ויָמח, which denotes a simple verb? Rashi answers: “This is from the forms ויפן ויבן,” which are also vowelized with a *chirik* under the *yud*. This differs from the *Re’m’s* explanation, that [Rashi is addressing the point: Why is it vowelized וימַח rather than וימֶח? And Rashi answers that] it is like ויפן but here the *mem* has a *patach* because of the following *ches,* which is a guttural letter.
 
 
 ###### Siftei Chakhamim, Genesis 7:23:3
@@ -13321,7 +13321,7 @@ This is from the forms [of the verbs:] ויפן ויבן. Rashi is answering the
 **הרי ס' יום משנראו ראשי ההרים וכו'.** שהרי פירושו מקץ ארבעים יום תחלת ארבעים יום שהם שלשים ותשעה שלמים ובצרופם עם אחד ועשרים שהוחיל בשליחות יונה יעלו ששים ומפני שאב ואלול אינם כ"א חמשים ותשעה יום הוכרח שר"ח תשרי ממנין הא' ועשרים יום:
 
 
-**A total of sixty days from when the mountain peaks appeared...**[You might ask: Why does it not total sixty-one? The answer is] that the forty days after [the mountains appeared] is counted from the very beginning of the forty days, producing thirty-nine full days [since one night is missing. See entries on v. 3]. With the twenty-one days of sending the dove, it makes sixty. Since Av and Elul together are only fifty-nine days, Rosh Chodesh Tishrei must be counted in the twenty-one days [of sending the dove.]
+**A total of sixty days from when the mountain peaks appeared...** [You might ask: Why does it not total sixty-one? The answer is] that the forty days after [the mountains appeared] is counted from the very beginning of the forty days, producing thirty-nine full days [since one night is missing. See entries on v. 3]. With the twenty-one days of sending the dove, it makes sixty. Since Av and Elul together are only fifty-nine days, Rosh Chodesh Tishrei must be counted in the twenty-one days [of sending the dove.]
 
 
 ###### Siftei Chakhamim, Genesis 8:6:1
@@ -13376,7 +13376,7 @@ This is from the forms [of the verbs:] ויפן ויבן. Rashi is answering the
 **בימי אליהו.** רמז לזה שהרי מלת יבשת כתיב חסר לפי שיש בו אותיות תשבי דהוא אליהו. ועוד מדכתיב יבשת המים ולא כתיב יבשת הארץ אלא יבשת המים רצונו לומר שבימי אליהו. [מהרש"ל]:
 
 
-**During the time of Eliyahu.**A hint to this [Midrashic explanation] is that the word יבֹשת is written without the ו, yielding the letters תשבי — a hint to אליהו התשבי. Furthermore, it is written “the *water* dried up” rather than “the *earth* dried up,” alluding to [the drought in] Eliyahu’s days. (*Maharshal*)
+**During the time of Eliyahu.** A hint to this [Midrashic explanation] is that the word יבֹשת is written without the ו, yielding the letters תשבי — a hint to אליהו התשבי. Furthermore, it is written “the *water* dried up” rather than “the *earth* dried up,” alluding to [the drought in] Eliyahu’s days. (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 8:8:1
@@ -13387,7 +13387,7 @@ This is from the forms [of the verbs:] ויפן ויבן. Rashi is answering the
 **אין זה לשון שליחות אלא כו'.** דלא שייך לשון שליחות אלא בבר דעת ולעיל (פסוק ז) לא רצה רש"י לפרש זה שהרי כתיב בהדיא דלאו שליחות היה שהרי כתיב יצא ושוב ופירש רש"י הולך ומקיף וכו': לכך לא פירש כלום בשליחת העורב דק"ל למה לא אמר בשליחת העורב לראות הקלו המים כמ"ש בשליחת היונה לכך אמר לומר דלא שלחו לראות הקלו המים אלא שלחו לילך באשר ימצא בשביל ששימש בתיבה ומה שלא שלחו מיד אחר המעשה לפי שהיו מים על פני כל הארץ ואם היה שלחו אז היה מינו נעדר ובזה מתורץ נמי למה הוחיל ז' ימים עד ששלח היונה הי' לו לשלוח מיד כיון שלא הלך העורב בשליחותו כלל. אלא שלא היה בדעתו לשלחו לראות ולפי זה יהי' פירושו וישלח כמו וישלח משה את חותנו (שמות יח כז) ודומיהם שאין הכוונה להשיב שולחו דבר לכך לא פירש בו כלום אבל בשליחות היונה ששלחו לראות שהוא כעין שליחות וכו'. [קיצור מזרחי]: מדכתיב מאתו משמע שלא תהיה עוד אתו. [דברי דוד]:
 
 
-**This does not refer to sending it on an errand...**For שליחות is only [sending] someone with intelligence. Earlier (v. 7), [regarding the raven,] Rashi saw no need to explain this. For there it is written, “Going to and fro,” on which Rashi comments, “It flew around, circling the ark.” Clearly, this is not שליחות, therefore Rashi did not comment when Noach sent the raven. [The *Kitzur Mizrachi* explains differently:] Rashi did not [make this] comment regarding the raven because Rashi had the following question: Why did it not say about sending the raven, “To see if the water had subsided,” as it says about sending the dove? Apparently, because Noach did not send the raven to see if the water subsided! Rather, he drove it out to seek its own place because it [sinned and] cohabited in the ark. But Noach did not do this right after its misdeed, since the water still covered the earth, and driving it out then would make its species extinct. This also explains why Noach waited seven days before sending the dove. He should have sent it immediately, if the raven did not fulfill its errand! Perforce, Noach did not send the raven “to see” [if there still was water]. Accordingly, “He sent out the raven” is similar in meaning to, “Moshe sent his father-in-law off” (Shemos 18:27), and other verses, which do not mean sending to bring back a response. That is why Rashi did not make this comment [regarding the raven]. But with sending the dove, which Noach indeed sent “to see” [if there still was water], it appeared like a שליחות. [Thus, Rashi needed to comment.] (*Kitzur Mizrachi*) [Rashi knows that Noach sent the dove on its way] because it says מאתו, implying that it will no longer be “with him.” (*Divrei Dovid*)
+**This does not refer to sending it on an errand...** For שליחות is only [sending] someone with intelligence. Earlier (v. 7), [regarding the raven,] Rashi saw no need to explain this. For there it is written, “Going to and fro,” on which Rashi comments, “It flew around, circling the ark.” Clearly, this is not שליחות, therefore Rashi did not comment when Noach sent the raven. [The *Kitzur Mizrachi* explains differently:] Rashi did not [make this] comment regarding the raven because Rashi had the following question: Why did it not say about sending the raven, “To see if the water had subsided,” as it says about sending the dove? Apparently, because Noach did not send the raven to see if the water subsided! Rather, he drove it out to seek its own place because it [sinned and] cohabited in the ark. But Noach did not do this right after its misdeed, since the water still covered the earth, and driving it out then would make its species extinct. This also explains why Noach waited seven days before sending the dove. He should have sent it immediately, if the raven did not fulfill its errand! Perforce, Noach did not send the raven “to see” [if there still was water]. Accordingly, “He sent out the raven” is similar in meaning to, “Moshe sent his father-in-law off” (Shemos 18:27), and other verses, which do not mean sending to bring back a response. That is why Rashi did not make this comment [regarding the raven]. But with sending the dove, which Noach indeed sent “to see” [if there still was water], it appeared like a שליחות. [Thus, Rashi needed to comment.] (*Kitzur Mizrachi*) [Rashi knows that Noach sent the dove on its way] because it says מאתו, implying that it will no longer be “with him.” (*Divrei Dovid*)
 
 
 ###### Siftei Chakhamim, Genesis 8:11:1
@@ -13398,7 +13398,7 @@ This is from the forms [of the verbs:] ויפן ויבן. Rashi is answering the
 **לפי שכל יונה כו'.** כלומר וגם אי הוה כתיב טריפה בפיה מכל מקום היה הלשון משמע גם על זכר והואיל וזה זכר היה ניחא לו לכתוב טרף לשון זכר:
 
 
-This is because wherever יונה**...**Meaning: Even had the verse said טריפה בפיה [the more standard form], it still would apply to a male dove. But since the dove was indeed male, Scripture preferred the masculine form, טרף.
+This is because wherever יונה**...** Meaning: Even had the verse said טריפה בפיה [the more standard form], it still would apply to a male dove. But since the dove was indeed male, Scripture preferred the masculine form, טרף.
 
 
 ###### Siftei Chakhamim, Genesis 8:11:2
@@ -13409,7 +13409,7 @@ This is because wherever יונה**...**Meaning: Even had the verse said טרי�
 **חטף.** לא מלשון הריגה כזאב יטרוף אך מפני שכל טורף חוטף נקרא החוטף טורף. והא דשלח את הזכר והלא יש לחוש שלא יחשדוהו כמו שחשדו העורב וי"ל כל הפוסל במומו פוסל והעורב שימש בתיבה משום הכי חשדו שישמש גם כן אבל נח כוונתו היה לגלות זה לכל שהרי היונה גם כן זכר היה והלך בשלוחתו מפני שהיונה גם כן לא שימשה בתיבה מ"ה לא יחשוד גם את נח שישמש עם בת זוגו. [מהרש"ל]:
 
 
-**Means: “he seized.”**As opposed to meaning “he killed,” as in, “Like a wolf that preys (יטרוף)” (49:27). Since every preying animal seizes [its victim], one who seizes is called טורף. [You might ask:] Why did Noach send the male [dove]? Was he not concerned that it would suspect him, as the raven did? The answer is: A person accuses another of his own flaw (Kiddushin 70b). Therefore, because the raven cohabited in the ark, it suspected Noach, too, of marital relations. And Noach intended to bring this out into the open: for the dove was also male, yet it went on its errand. Why? Because the dove [unlike the raven] did not cohabit in the ark. Thus he did not suspect that Noach will have relations with his mate. (*Maharshal*)
+**Means: “he seized.”** As opposed to meaning “he killed,” as in, “Like a wolf that preys (יטרוף)” (49:27). Since every preying animal seizes [its victim], one who seizes is called טורף. [You might ask:] Why did Noach send the male [dove]? Was he not concerned that it would suspect him, as the raven did? The answer is: A person accuses another of his own flaw (Kiddushin 70b). Therefore, because the raven cohabited in the ark, it suspected Noach, too, of marital relations. And Noach intended to bring this out into the open: for the dove was also male, yet it went on its errand. Why? Because the dove [unlike the raven] did not cohabit in the ark. Thus he did not suspect that Noach will have relations with his mate. (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 8:11:3
@@ -13420,7 +13420,7 @@ This is because wherever יונה**...**Meaning: Even had the verse said טרי�
 **אמרה יהיו מזונותי כו'.** וכך משמע הלשון של קרא וה"פ עלה זית רוצה לומר מרורים כזית טרף מזונותי בפיה כך אמרה בפיה:
 
 
-**She said, “Better that my food be...”**And the verse reads as follows: עלה זית — “bitter as an olive.” טרף — “my food.” בפיה — “she said.”
+**She said, “Better that my food be...”** And the verse reads as follows: עלה זית — “bitter as an olive.” טרף — “my food.” בפיה — “she said.”
 
 
 ###### Siftei Chakhamim, Genesis 8:12:1
@@ -13431,7 +13431,7 @@ This is because wherever יונה**...**Meaning: Even had the verse said טרי�
 **וייחל ויתמתן.** רוצה לומר כי היה דבר שמצייר השכל ואין צריך עיון על זה מאחר שיבשו בשבעת ימים שימתין עוד שבעת ימים וייבשו יותר. [מהרש"ל]:
 
 
-וייחל**[means] he had forbearance**. Rashi is saying that [the reflexive form וייחל was used because] the point was easy to understand without analysis: if the waters dried up in seven days, they will dry up more if Noach will wait another seven days. (*Maharshal*)
+וייחל **[means] he had forbearance**. Rashi is saying that [the reflexive form וייחל was used because] the point was easy to understand without analysis: if the waters dried up in seven days, they will dry up more if Noach will wait another seven days. (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 8:17:1
@@ -13464,7 +13464,7 @@ But it is read היצא**.** Meaning, even without the ו it may be read הוצ�
 **כדי להקריב כו'.** כתב הרא"ם שלא כיון רש"י בזה אלא מנא ידע שצריך להקריב קרבן והלא לא מצינו שצוה הקב"ה לנח ועל זה פירש רש"י שהסברא מוכחת על זה שלא צוה הקב"ה להכניס וכו' אלא דקשה לפי זה שראוי היה לפרש על ויבן מזבח או על ויעל עולות ונראה לי לפרש דודאי יודע היה נח להקריב קרבן לה' כמו הבל שהקריב קרבן על הטובה שהיה לו מאת ה' יתברך וכל שכן נח שניצול ממבול שיביא קרבן במקום תודה דארבעה צריכין להודות אך קשה לרש"י מה שכתב שהביא עולה מכל הבהמה הטהורה ומכל העוף הטהור די לו שיביא קרבן בשבילו ובשביל אשתו ובניו וכלותיו ולמה הביא מכל המינים ועל זה תירץ אמר צוה וכו' ובזה יתורצו קושיות הרא"ם וק"ל:
 
 
-**To sacrifice...** The *Re’m* writes that Rashi is explaining how Noach knew he should bring sacrifices, although there was no such command from Hashem. Rashi explains that Noach reasoned: “Hashem would not have commanded me to take in seven of each...” But if it is as the *Re’m*explained, Rashi should have explained this on, “Noach built an altar,” or on, “And brought up burnt-offerings on the altar.” Thus it seems to me [to explain differently.] Noach knew on his own to bring offerings to Hashem, just as Hevel brought offerings for the goodness he received from Hashem. Surely Noach should bring offerings as thanksgiving, since he was saved from the Flood, and “four people need to offer thanks: Seafarers...” (Berachos 54b) Rather, Rashi is answering the question: Why did Noach bring a burntoffering from each and every clean animal and bird? Was it not enough to bring for himself, his wife, his sons and their wives? Why did he bring from all the species? Rashi answers: “He thought: Hashem would not have commanded me to take in seven of each...” This answers the difficulties raised by the *Re’m*.
+**To sacrifice...** The *Re’m* writes that Rashi is explaining how Noach knew he should bring sacrifices, although there was no such command from Hashem. Rashi explains that Noach reasoned: “Hashem would not have commanded me to take in seven of each...” But if it is as the *Re’m* explained, Rashi should have explained this on, “Noach built an altar,” or on, “And brought up burnt-offerings on the altar.” Thus it seems to me [to explain differently.] Noach knew on his own to bring offerings to Hashem, just as Hevel brought offerings for the goodness he received from Hashem. Surely Noach should bring offerings as thanksgiving, since he was saved from the Flood, and “four people need to offer thanks: Seafarers...” (Berachos 54b) Rather, Rashi is answering the question: Why did Noach bring a burntoffering from each and every clean animal and bird? Was it not enough to bring for himself, his wife, his sons and their wives? Why did he bring from all the species? Rashi answers: “He thought: Hashem would not have commanded me to take in seven of each...” This answers the difficulties raised by the *Re’m*.
 
 
 ###### Siftei Chakhamim, Genesis 8:21:1
@@ -13486,7 +13486,7 @@ But it is read היצא**.** Meaning, even without the ו it may be read הוצ�
 **הוא שכתוב אשר נשבעתי כו'.** כתב הרא"ם ואם תאמר ולמה לא הביאו ראייה על שכפל השבועה מקרא דוהקמותי את בריתי דהכא דמשמע דכבר כרת ברית ורוצה לקיימו ולמה הוכרחו להביא ראיה מדברי קבלה דאשר נשבעתי וכו' וצריך עיון. ושמא יש לומר דמלשון ברית לא משמע שהוא לשון שבועה אלא הבטחה בעלמא ומשום הכי הוכרחו להביא ראייה מקרא דאשר נשבעתי דשפיר משמע דלאו לאו תרי זימנא הוא שבועה וק"ל נ"ל:
 
 
-**That is... the verse: “That I have sworn ...** The *Re’m* asks: Why does Rashi not bring the verse written in this passage as his proof that it was repeated as an oath? For it says (9:11): “I will keep My ברית with you”, implying that Hashem already made a ברית, and now wishes to establish it. Why did Rashi need a verse from the Prophets, “That I have sworn...,” to prove this? The *Re’m*left this unanswered, but perhaps the answer is: The term ברית implies only a promise, not an oath. Thus, Rashi had to prove it from, “That I have sworn...,” which clearly implies that the repetition constitutes an oath.
+**That is... the verse: “That I have sworn ...** The *Re’m* asks: Why does Rashi not bring the verse written in this passage as his proof that it was repeated as an oath? For it says (9:11): “I will keep My ברית with you”, implying that Hashem already made a ברית, and now wishes to establish it. Why did Rashi need a verse from the Prophets, “That I have sworn...,” to prove this? The *Re’m* left this unanswered, but perhaps the answer is: The term ברית implies only a promise, not an oath. Thus, Rashi had to prove it from, “That I have sworn...,” which clearly implies that the repetition constitutes an oath.
 
 
 ###### Siftei Chakhamim, Genesis 8:22:1
@@ -13497,7 +13497,7 @@ But it is read היצא**.** Meaning, even without the ו it may be read הוצ�
 **חצי כסליו וטבת וחצי שבט קור.** הכי גרסינן חצי כסליו וטבת וחצי שבט חורף. [רא"ם]: ולי נראה דאין לשבש הספרים אלא כמו שפירש הרב. [נח"י] וע"ש:
 
 
-**Half of Kislev, Teves, and half of Shevat is the cold season.**Rashi’s text should read: Half of Kislev, Teves, and half of Shevat is חורף, winter. (*Re’m*) But the *Nachalas Yaakov* writes that he sees no need to alter the text; it is indeed as Rashi explained [in the extant text].
+**Half of Kislev, Teves, and half of Shevat is the cold season.** Rashi’s text should read: Half of Kislev, Teves, and half of Shevat is חורף, winter. (*Re’m*) But the *Nachalas Yaakov* writes that he sees no need to alter the text; it is indeed as Rashi explained [in the extant text].
 
 
 ###### Siftei Chakhamim, Genesis 8:22:2
@@ -13508,7 +13508,7 @@ But it is read היצא**.** Meaning, even without the ו it may be read הוצ�
 **קור הוא חצי שבט כו'.** הכי גרסינן קור והיא חצי כסליו טבת וחצי שבט:
 
 
-קור**is half of Shevat, Adar, and half of Nissan.**[This version follows the alteration of the *Re’m.*But] the correct version is: קור is half of Kislev, Teves, and half of Shevat.
+קור **is half of Shevat, Adar, and half of Nissan.** [This version follows the alteration of the *Re’m.* But] the correct version is: קור is half of Kislev, Teves, and half of Shevat.
 
 
 ###### Siftei Chakhamim, Genesis 8:22:3
@@ -13519,7 +13519,7 @@ But it is read היצא**.** Meaning, even without the ו it may be read הוצ�
 **שלהי קיטא קשי מקיטא.** לפי שכל הקיץ הבריות עדין קרין הן מחמת קור של חורף אלא שבסוף הקיץ נתחממו ונמצא שסוף הקיץ קשה מעיקרו של קיץ וכן הקור קשה מחורף גם כן על זה הדרך דהא בפ' המקבל (ב"מ קו:) משמע שהחורף הוא חזקו וחרפו של סתיו וימי צינה ואיך כתב הכא שקור קשה מחורף אלא שתפרש גם כן על זה הדרך וכן משמע מדברי הרא"ם:
 
 
-**The end of the summer is more severe than the summer.**This is because people are still cool all summer, due to the winter’s cold. But at the end of summer they heat up. That is why summer’s end is more severe than its middle. [And according to the *Re’m,*we can say that] the cold season is more severe than winter for a similar reason. Rashi writes in Bava Metzia 106b that winter is “the most chilly part of the fall season; the days of cold.” If so, how could Rashi say here that the cold season is more severe than winter? Perforce, it is the way we explained. And so it is implied by the *Re’m* as well.
+**The end of the summer is more severe than the summer.** This is because people are still cool all summer, due to the winter’s cold. But at the end of summer they heat up. That is why summer’s end is more severe than its middle. [And according to the *Re’m,* we can say that] the cold season is more severe than winter for a similar reason. Rashi writes in Bava Metzia 106b that winter is “the most chilly part of the fall season; the days of cold.” If so, how could Rashi say here that the cold season is more severe than winter? Perforce, it is the way we explained. And so it is implied by the *Re’m* as well.
 
 
 ###### Siftei Chakhamim, Genesis 8:22:4
@@ -13640,7 +13640,7 @@ But it is read היצא**.** Meaning, even without the ו it may be read הוצ�
 **אשר אתכם.** הא דמהפך הפירוש שלא כסדר הכתוב והלא אשר אתכם הוא מוקדם בפסוק ומפרש באחרונה אלא נראה לי שהכל דבור אחד הוא עם מה שפירש חית הארץ להביא המזיקין שאינן בכלל חיה אשר אתכם שאין הלוכן כו'. [שמעתי]:
 
 
-**That is with you.**[You might ask:] Why does Rashi reverse the order and explain “that is with you,” which comes first in the verse, at the end? [The answer is:] It is all part of the same comment [as it appears in our version of Rashi], as follows: Beasts of the earth — [These] include the dangerous animals that are not included in “Every living creature that is with you,” [i.e.,] that they do not walk among people.
+**That is with you.** [You might ask:] Why does Rashi reverse the order and explain “that is with you,” which comes first in the verse, at the end? [The answer is:] It is all part of the same comment [as it appears in our version of Rashi], as follows: Beasts of the earth — [These] include the dangerous animals that are not included in “Every living creature that is with you,” [i.e.,] that they do not walk among people.
 
 
 ###### Siftei Chakhamim, Genesis 9:11:1
@@ -13736,7 +13736,7 @@ Referred to as Shomron. In Yechezkel (23:4) it says, “And they bore sons and d
 **יש אומרים סרסו ויש אומרים רבעו.** בסמוך (בפסוק כה ד"ה אתה גרמת לי) אפרשנו בעזרת ה':
 
 
-**Some of our Sages say, he castrated him. Others say, he sodomized him.**I will explain this a little later (v. 25, ד"ה אתה גרמת לי), with Hashem’s help.
+**Some of our Sages say, he castrated him. Others say, he sodomized him.** I will explain this a little later (v. 25, ד"ה אתה גרמת לי), with Hashem’s help.
 
 
 ###### Siftei Chakhamim, Genesis 9:23:1
@@ -13747,7 +13747,7 @@ Referred to as Shomron. In Yechezkel (23:4) it says, “And they bore sons and d
 **וחשופי שת.** וחשופי לשון גילוי שת לשון ערוה כלומר בגילוי ערוה שיהיו ערומים ולא יהיה להם בגד לכסות ערותן אבל יפת שכסה זכה גם כן לכיסוי דהיינו קבורה ושם שנתאמץ במצוה יותר וכסה בשמלה זכה לטלית של ציצית והא דאמר בגמרא במסכת סוטה (יז.) בשכר שאמר אברהם אבינו אם מחוט ועד שרוך נעל זכו בניו לשני מצות לחוטין של תכלת ולרצועות של תפילין דמשמע דמצות ציצית לא זכו בה אלא מדבור מחוט ולא משום כיסוי של שם ויש לומר דטלית של ציצית לחוד ותכלת לחוד דמשום כיסוי של שם זכו לטלית עם ציצית של לבן ומשום דבורו של אברהם זכו לתכלת. [רא"ם]:
 
 
-**And their backsides bare**. חשופי means exposed and שת means loins, so it is saying their loins were exposed since they were naked and had no clothing to cover themselves. But Yefes, who covered [his father’s nakedness], merited a covering for himself: burial. And Sheim who exerted himself more for the mitzvah — and covered Noach with a cloak — merited a tallis with tzitzis. [You might ask:] It says in Maseches Sotah 17a that Avraham’s descendants were rewarded with *techeiles*strings and tefillin straps for his saying [to the King of Sedom], “Neither a thread nor a shoelace” (14:23). Does this not imply that the mitzvah of tzitzis was given to Avraham for saying, “Neither a thread,” rather than for Sheim’s covering his father? The answer is: A tallis with tzitzis is one thing, and *techeiles*is another. Due to Sheim, they merited a tallis with white tzitzis strings. And due to what Avraham said, they merited *techeiles*. (*Re’m*)
+**And their backsides bare**. חשופי means exposed and שת means loins, so it is saying their loins were exposed since they were naked and had no clothing to cover themselves. But Yefes, who covered [his father’s nakedness], merited a covering for himself: burial. And Sheim who exerted himself more for the mitzvah — and covered Noach with a cloak — merited a tallis with tzitzis. [You might ask:] It says in Maseches Sotah 17a that Avraham’s descendants were rewarded with *techeiles* strings and tefillin straps for his saying [to the King of Sedom], “Neither a thread nor a shoelace” (14:23). Does this not imply that the mitzvah of tzitzis was given to Avraham for saying, “Neither a thread,” rather than for Sheim’s covering his father? The answer is: A tallis with tzitzis is one thing, and *techeiles* is another. Due to Sheim, they merited a tallis with white tzitzis strings. And due to what Avraham said, they merited *techeiles*. (*Re’m*)
 
 
 ###### Siftei Chakhamim, Genesis 9:24:1
@@ -13758,7 +13758,7 @@ Referred to as Shomron. In Yechezkel (23:4) it says, “And they bore sons and d
 **הפסול והבזוי.** דאם לא כן למה קרא אותו קטן והלא גדול מיפת הוא שהרי הקרא מונה אותו קודם יפת ואין לומר משום חשיבתו מנה אותו קודם יפת כמו שמונה את שם ראשון משום חשיבתו כמו שכתב רש"י גבי ויולד את שם ואת חם ואת יפת (לעיל ה לב) דהא חם הוא הפחות שבכלם. [רא"ם]: ומהרש"ל פי' דקשה ליה והלא שם היה הקטן דכתיב (שם) ויהי נח בן חמש מאות שנה וגו' וכתיב (לעיל ז ו) ונח בן שש מאות שנה והמבול היה וגו' וכתיב (להלן יא י) שם בן ק' שנה שנתים אחר המבול שמע מנה שנולד בן תק"ב שנה לאביו שמע מנה שהוא הקטן עכ"ל:
 
 
-**The worthless and contemptible one**. [Rashi knows this] because otherwise why does it call Cham קטן? He was older than Yefes, for Scripture (5:32) counts him before Yefes. And we cannot say Cham was counted before Yefes because of his importance, although Rashi writes (ibid.) that Sheim was counted first of all due to his importance. For Cham was the lowliest of them all. (*Re’m*) But the *Maharshal* [writes that the *Re’m*was mistaken, and Cham surely was not older than Yefes. He] explains that Rashi is rather answering the question: [Why is Cham called קטן?] Sheim was the youngest! For it is written (ibid.), “Noach was 500 years old, and Noach produced Sheim, Cham, and Yafes.” And it is written (7:6), “Noach was 600 years old when the flood waters were on the earth,” [thus his oldest child was then 100]. Additionally, it is written (11:10): “Sheim was 100 years old... two years after the Flood.” Since Sheim was born when his father was 502, he [was not the oldest. Rather he] was the youngest son, [for if Cham was youngest, then in 5:32 the order should be: “Shem, Yefes, and Cham.” See entry there, citing *Maharshal*.]
+**The worthless and contemptible one**. [Rashi knows this] because otherwise why does it call Cham קטן? He was older than Yefes, for Scripture (5:32) counts him before Yefes. And we cannot say Cham was counted before Yefes because of his importance, although Rashi writes (ibid.) that Sheim was counted first of all due to his importance. For Cham was the lowliest of them all. (*Re’m*) But the *Maharshal* [writes that the *Re’m* was mistaken, and Cham surely was not older than Yefes. He] explains that Rashi is rather answering the question: [Why is Cham called קטן?] Sheim was the youngest! For it is written (ibid.), “Noach was 500 years old, and Noach produced Sheim, Cham, and Yafes.” And it is written (7:6), “Noach was 600 years old when the flood waters were on the earth,” [thus his oldest child was then 100]. Additionally, it is written (11:10): “Sheim was 100 years old... two years after the Flood.” Since Sheim was born when his father was 502, he [was not the oldest. Rather he] was the youngest son, [for if Cham was youngest, then in 5:32 the order should be: “Shem, Yefes, and Cham.” See entry there, citing *Maharshal*.]
 
 
 ###### Siftei Chakhamim, Genesis 9:25:1
@@ -13769,7 +13769,7 @@ Referred to as Shomron. In Yechezkel (23:4) it says, “And they bore sons and d
 **אתה גרמת לי.** מ"ד סרסו הוכחתו מכאן מדכתיב ארור כנען למה קלל כנען אלא משום שחם סירס את אביו לכך אמר אתה גרמת לי וכו' ומ"ד רבעו הוכחתו מדכתיב וירא חם וכתיב התם (להלן לד ב) וירא אותה שכם מה להלן שרבעה אף כאן שרבעו והא דקלל את כנען הא והא הואי רבעו וגם סרסו ופירשו התוספות (סנהדרין ע.) מה שלא קלל חם בעצמו לפי שכתיב (לעיל פסוק א) ויברך אלהים את נח ואת בניו ואין קללה במקום ברכה. [מהרש"ל]:
 
 
-**You caused me**. This is proof for those who say Cham castrated Noach. For it is written, “Cursed is Canaan.” Why did Noach curse Canaan? Because Cham castrated Noach, who then said, “You caused me... may *your*fourth son...” And the proof for those who say he sodomized him is from (9:22): “Cham the father of Canaan *saw*.” And it is written (34:2): “She was *seen* by Shechem.” Just as there, Shechem had relations, so too here, Cham had relations. If so, why did Noach curse Canaan? Because Cham did both: he sodomized him and castrated him. Tosafos explain in Sanhedrin 70a that the reason Noach did not curse Cham himself is because it is written (9:1), “Elohim blessed Noach and his sons.” And a curse cannot be effectuated where there is a blessing. (*Maharshal*)
+**You caused me**. This is proof for those who say Cham castrated Noach. For it is written, “Cursed is Canaan.” Why did Noach curse Canaan? Because Cham castrated Noach, who then said, “You caused me... may *your* fourth son...” And the proof for those who say he sodomized him is from (9:22): “Cham the father of Canaan *saw*.” And it is written (34:2): “She was *seen* by Shechem.” Just as there, Shechem had relations, so too here, Cham had relations. If so, why did Noach curse Canaan? Because Cham did both: he sodomized him and castrated him. Tosafos explain in Sanhedrin 70a that the reason Noach did not curse Cham himself is because it is written (9:1), “Elohim blessed Noach and his sons.” And a curse cannot be effectuated where there is a blessing. (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 9:25:2
@@ -13780,7 +13780,7 @@ Referred to as Shomron. In Yechezkel (23:4) it says, “And they bore sons and d
 **ומה ראה חם כו'.** וא"ת מהיכן ראה חם שמבקש נח בן רביעי וי"ל משום דכתיב ויתגל בתוך אהלה אהלו קרי ואהלה כתיב ופירש רש"י ויתגל לשון ויתפעל כלומר שנח התפעל את עצמו כאילו שמש עם אשתו כלומר בקישוי אבר כאלו שמש ובזה הכיר בו שמבקש בן רביעי וק"ל. עיין לעיל (בפסוק כ ד"ה זמורות וייחורי תאנים) שכתבתי ישוב אחר על זה ושניהם כאחד טובים:
 
 
-**Why did Cham...**You might ask: How did Cham know that Noach desired a fourth son? The answer is: It is written, “He uncovered himself (ויתגל) in his tent (אהלה).” It is read אהלו (his tent) but is written אהלה (her tent). And Rashi explained there that ... ויתגל is the reflexive form. Thus, the verse is saying that Noach acted with himself [“reflexive”] as if he was engaged in relations with his wife [“her tent”]. I.e., his organ had the requisite hardness as if he was engaged in relations. Cham thereby recognized that Noach desired a fourth son. See the other answer I wrote on v. 20 (ד"ה זמורות וייחורי תאנים); both are good.
+**Why did Cham...** You might ask: How did Cham know that Noach desired a fourth son? The answer is: It is written, “He uncovered himself (ויתגל) in his tent (אהלה).” It is read אהלו (his tent) but is written אהלה (her tent). And Rashi explained there that ... ויתגל is the reflexive form. Thus, the verse is saying that Noach acted with himself [“reflexive”] as if he was engaged in relations with his wife [“her tent”]. I.e., his organ had the requisite hardness as if he was engaged in relations. Cham thereby recognized that Noach desired a fourth son. See the other answer I wrote on v. 20 (ד"ה זמורות וייחורי תאנים); both are good.
 
 
 ###### Siftei Chakhamim, Genesis 9:26:1
@@ -13813,7 +13813,7 @@ Referred to as Shomron. In Yechezkel (23:4) it says, “And they bore sons and d
 **זו פרס.** וא"ת למה מפרש יותר תירס מי הוה יותר ממה שמפרש האחרים וי"ל לפי שפירש לעיל (ט כז ד"ה וישכון) אף על פי שיפת אלהים ליפת שבנה כורש שהיה מבני יפת וכו' שאל תקשה לי' מנ"ל דכורש מבני יפת היה לכך מפרש תירס זה פרס ש"מ דפרס היה מבני יפת וכורש היה מלך פרסיים מסתמא גם הוא היה תירס וק"ל. ועי"ל משום דכתיב כאן מדי ולא כתיב פרס א"כ תקשי הרי בכל המקרא מצינו מדי ופרס יחד ל"פ תירס זה פרס. [רא"ם]: ואני אומר וכו' שהיא גמרא בפרק קמא דיומא (י.) ופרסאי מנ"ל דמיפת קאתי דכתיב בני יפת גומר וגו' תני רב יוסף תירס זו פרס. [צדה לדרך]:
 
 
-**This refers to Persia**. You might ask: Why does Rashi explain Tiras any more than the others? The answer is: Rashi said on 9:27 (ד"ה וישכון) that “Cyrus, Yefes’ descendant, built the Second Temple.” And one might ask: How does Rashi know that Cyrus came from Yefes? Thus Rashi explains here that Tiras is Persia, so Persia is from Yefes. And Cyrus, king of Persia, assumedly descended from Tiras. Furthermore, the *Re’m* says that Rashi [explains Tiras because he] is answering the question: Why here is it written מדי, not פרס? These two nations are always mentioned together! Thus Rashi explains that Tiras is פרס. But *Tzeidah L’Derech* says that [it is not as the *Re’m*said. Rather, Rashi explains Tiras because] it is from Yoma 10a: “How do we know that the Persians come from Yefes? Because it is written, ‘The sons of Yefes were: Gomer... and Tiras.’ And Rav Yosef taught: Tiras is Persia.” [Thus, Rashi brings it to prove that Cyrus came from Yefes.]
+**This refers to Persia**. You might ask: Why does Rashi explain Tiras any more than the others? The answer is: Rashi said on 9:27 (ד"ה וישכון) that “Cyrus, Yefes’ descendant, built the Second Temple.” And one might ask: How does Rashi know that Cyrus came from Yefes? Thus Rashi explains here that Tiras is Persia, so Persia is from Yefes. And Cyrus, king of Persia, assumedly descended from Tiras. Furthermore, the *Re’m* says that Rashi [explains Tiras because he] is answering the question: Why here is it written מדי, not פרס? These two nations are always mentioned together! Thus Rashi explains that Tiras is פרס. But *Tzeidah L’Derech* says that [it is not as the *Re’m* said. Rather, Rashi explains Tiras because] it is from Yoma 10a: “How do we know that the Persians come from Yefes? Because it is written, ‘The sons of Yefes were: Gomer... and Tiras.’ And Rav Yosef taught: Tiras is Persia.” [Thus, Rashi brings it to prove that Cyrus came from Yefes.]
 
 
 ###### Siftei Chakhamim, Genesis 10:8:1
@@ -13890,7 +13890,7 @@ Referred to as Shomron. In Yechezkel (23:4) it says, “And they bore sons and d
 **הנהר.** דלפי פשוטו של קרא משמע דעבר שם אדם הוא וא"כ למה אמר אבי כל בני עבר וכי לא היה שם אלא אבי בני עבר לבד והלא גם שאר בנים היה לו לשם ל"פ דעבר לאו שם אדם הוא אלא עבר הנהר ודלא כפי' הרא"ם שפי' לאו בני עבר בן בנו דמאי רבותא דעבר הא כל אחד ואחד אבי כל משפחה ומשפחה היוצאות ממנו א"כ עבר ר"ל עבר הנהר:
 
 
-**Of the river**. The simple reading of the verse is that Eiver is the name of a man [who was a greatgrandson of Sheim]. But if so, why does it say that Sheim was “father of the children of Eiver”? Was Sheim the forefather only of Eiver’s descendants? Sheim had other sons as well! Thus Rashi explains that Eiver is not a name of a person, but it means עבר הנהר, the other side of the river. This is preferable to the *Re’m’s*explanation, that it cannot refer to Eiver the great-grandson of Sheim because then what would it come to teach us? Everyone is the forefather of the families he produced! Perforce, עבר means the other side of the river.
+**Of the river**. The simple reading of the verse is that Eiver is the name of a man [who was a greatgrandson of Sheim]. But if so, why does it say that Sheim was “father of the children of Eiver”? Was Sheim the forefather only of Eiver’s descendants? Sheim had other sons as well! Thus Rashi explains that Eiver is not a name of a person, but it means עבר הנהר, the other side of the river. This is preferable to the *Re’m’s* explanation, that it cannot refer to Eiver the great-grandson of Sheim because then what would it come to teach us? Everyone is the forefather of the families he produced! Perforce, עבר means the other side of the river.
 
 
 ###### Siftei Chakhamim, Genesis 10:21:2
@@ -13901,7 +13901,7 @@ Referred to as Shomron. In Yechezkel (23:4) it says, “And they bore sons and d
 **נמצא שהגדול בבניו הי' בן ק' שנה.** וא"ת ומה הוכחה זו דלמא חם היה בן ק' שנה כשבא המבול ושם היה בן ק' ב' שנה אחר המבול ויפת היה בן ק' ג' או ארבע שנה אחר המבול וי"ל משום דבדורות הראשונים כל בנים שהולידו היו מולידין שנה אחר שנה כדאמרינן בפרק בן סורר ומורה (סנהדרין סט:) ואחר שהודיענו שנולד שם בשנת תק"ב שהוא שנתים אחר המבול למדנו ששם היה האחרון כי יפת נולד בשנת תק"א וחם נולד בשנת ת"ק לחיי נח וק"ל:
 
 
-**Consequently, his oldest child was 100 years old**. [The *Re’m,*who holds that Cham was the oldest son of Noach (see entry on 9:24, citing *Re’m*) writes as follows:] You might ask: How does this prove [that Yefes was older than Sheim]? Perhaps Cham was 100 years old when the Flood came, Sheim was 100 at two years after the Flood, and Yefes was 100 at three or four years after the Flood. The answer is: In the early generations, sons were born at intervals of one year, as it says in Sanhedrin 69b. Once Scripture tells us that Sheim was born when Noach was 502, which is [deduced from the fact that Sheim turned 100] “two years after the Flood,” we may infer that Sheim was the last [to be born. This is because “Noach was 500 years old when he had his first child.” [We may therefore deduce that] Yefes was born when Noach was 501, and Cham was born when Noach was 500.
+**Consequently, his oldest child was 100 years old**. [The *Re’m,* who holds that Cham was the oldest son of Noach (see entry on 9:24, citing *Re’m*) writes as follows:] You might ask: How does this prove [that Yefes was older than Sheim]? Perhaps Cham was 100 years old when the Flood came, Sheim was 100 at two years after the Flood, and Yefes was 100 at three or four years after the Flood. The answer is: In the early generations, sons were born at intervals of one year, as it says in Sanhedrin 69b. Once Scripture tells us that Sheim was born when Noach was 502, which is [deduced from the fact that Sheim turned 100] “two years after the Flood,” we may infer that Sheim was the last [to be born. This is because “Noach was 500 years old when he had his first child.” [We may therefore deduce that] Yefes was born when Noach was 501, and Cham was born when Noach was 500.
 
 
 ###### Siftei Chakhamim, Genesis 10:25:1
@@ -13934,7 +13934,7 @@ Referred to as Shomron. In Yechezkel (23:4) it says, “And they bore sons and d
 **וא"ת באמצע ימיו.** רוצה לומר וקודם לכן היה לו שם אחר אלא כשאירע המעשה קרא שמו כן לא בא הכתוב וכו' אלא בסוף ימיו נתפלגו והשתא אין לומר דלמא קודם לכן היה לו שם אחר אלא כשאירע המעשה נקרא פלג דכיון שהיה בסוף ימיו אין דרך לקרא למת שם אחר בעבור המקרה שקרה בשעת מותו או סמוך למיתה אלא ודאי בתחלת ימיו וקרא אותו ע"ש העתיד:
 
 
-**And if you will claim that [the dispersion took place] in his mid-life.**Meaning: Peleg had a different name before the dispersion, and when it occurred, Eiver renamed him. [To this Rashi counters:] “Scripture does not come to obfuscate, but to clarify. Hence, you may conclude that in the year of Peleg’s death they were dispersed.” This eliminates the possibility that Peleg had another name beforehand, and Eiver renamed him after the dispersion occurred. For it occurred at the end of Peleg’s life, and a deceased person is not renamed on account of an event that took place at the time of or shortly before his death. Surely, Eiver named him Peleg early in Eiver’s life, on account of a future event.
+**And if you will claim that [the dispersion took place] in his mid-life.** Meaning: Peleg had a different name before the dispersion, and when it occurred, Eiver renamed him. [To this Rashi counters:] “Scripture does not come to obfuscate, but to clarify. Hence, you may conclude that in the year of Peleg’s death they were dispersed.” This eliminates the possibility that Peleg had another name beforehand, and Eiver renamed him after the dispersion occurred. For it occurred at the end of Peleg’s life, and a deceased person is not renamed on account of an event that took place at the time of or shortly before his death. Surely, Eiver named him Peleg early in Eiver’s life, on account of a future event.
 
 
 ###### Siftei Chakhamim, Genesis 10:25:4
@@ -13945,7 +13945,7 @@ Referred to as Shomron. In Yechezkel (23:4) it says, “And they bore sons and d
 **ומקטין עצמו.** דקשה לרש"י כיון דמשני הקרא בלידת בניו של עבר דכתיב ולעבר יולד שני בנים ולא נקט הקרא כמו בשאר הנולדים כמו וארפכשד ילד את שלח ויקטן ילד את אלמודד ואת שלף וגו' אלא להכי שניה וכתב ולעבר ילד שני בנים וקרא את שמותם ע"ש המאורע וא"כ קשה בשלמא פלג נתן הכתוב טעם למה נקרא פלג אלא יקטן מאי טעמא אלא על שם שהי' מקטין את עצמו וכל זה ראה עבר ברוח הקודש אשר עליו והרא"ם כתב טעם מפני שזה השם נגזר מהקטנות פירש שם זה יותר משאר שמות:
 
 
-**And thought little of himself**. Rashi is answering the question: Why does Scripture change the style of its text when telling about the birth of Eiver’s sons? For it is written: “Two sons were born to Eiver.” This is unlike other births, where it says, for instance, “Arpachshad produced Shelach,” and, “Yaktan produced Almodad, Shelef...” Perforce Scripture changed the style of its text and writes, “Two sons were born to Eiver,” [because] he named them on account of an event. But the question is: Indeed, Scripture gave a reason for naming Peleg so. But why was Yaktan named so? It must be because he thought little of himself. Eiver saw all this prophetically. But the *Re’m*writes that Rashi specially explains Yaktan because it is derived from קטן [which is a Hebrew word].
+**And thought little of himself**. Rashi is answering the question: Why does Scripture change the style of its text when telling about the birth of Eiver’s sons? For it is written: “Two sons were born to Eiver.” This is unlike other births, where it says, for instance, “Arpachshad produced Shelach,” and, “Yaktan produced Almodad, Shelef...” Perforce Scripture changed the style of its text and writes, “Two sons were born to Eiver,” [because] he named them on account of an event. But the question is: Indeed, Scripture gave a reason for naming Peleg so. But why was Yaktan named so? It must be because he thought little of himself. Eiver saw all this prophetically. But the *Re’m* writes that Rashi specially explains Yaktan because it is derived from קטן [which is a Hebrew word].
 
 
 ###### Siftei Chakhamim, Genesis 10:26:1
@@ -13967,7 +13967,7 @@ Referred to as Shomron. In Yechezkel (23:4) it says, “And they bore sons and d
 **לשון הקודש.** דאי לשון אחר לא היה שפה אחד דהא הכל מודים דבלשון הקודש נברא העולם כדפירש רש"י לעיל (ב כג) בפרשת בראשית בפסוק ויאמר האדם זאת הפעם וגו' וא"כ ע"כ היה לשון הקודש אותו לשון וק"ל:
 
 
-**The holy language.**For if it was another language, there would not be only one language [on earth, as the holy language remained until this point.]. For all agree that the world was created with the holy language, as Rashi explained on (2:23): “The man said, ‘This at last... shall be called אשה.’”
+**The holy language.** For if it was another language, there would not be only one language [on earth, as the holy language remained until this point.]. For all agree that the world was created with the holy language, as Rashi explained on (2:23): “The man said, ‘This at last... shall be called אשה.’”
 
 
 ###### Siftei Chakhamim, Genesis 11:1:2
@@ -13978,7 +13978,7 @@ Referred to as Shomron. In Yechezkel (23:4) it says, “And they bore sons and d
 **ד"א על יחידו של עולם.** דלפירוש ראשון קשה א"כ הי' לו לומר בדברים אחדים משום הכי קאמר ד"א וכו' ותו קשה ה"ל למימר ודברים אחרים מהו אחדים משום הכי פירש ד"א וכו' רצונו לומר דברים חדים וכו'. [מהרש"ל]:
 
 
-**Another explanation: Against the Sole Being of the universe.**There is a question on the first explanation: Why does it not say בדברים אחדים (*with* conforming words)? Thus Rashi says, “Another explanation...” But this answer also raises a difficulty: Why does it not say ודברים אחרים (and *other* words)? Thus Rashi offers the third explanation, which interprets דברים אחדים to mean דברים חדים (sharp words). (*Maharshal*)
+**Another explanation: Against the Sole Being of the universe.** There is a question on the first explanation: Why does it not say בדברים אחדים (*with* conforming words)? Thus Rashi says, “Another explanation...” But this answer also raises a difficulty: Why does it not say ודברים אחרים (and *other* words)? Thus Rashi offers the third explanation, which interprets דברים אחדים to mean דברים חדים (sharp words). (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 11:2:1
@@ -14000,7 +14000,7 @@ Referred to as Shomron. In Yechezkel (23:4) it says, “And they bore sons and d
 **ונסעו משם כו'.** והוכחתו דבשביל זה נסעו שהרי כתוב אח"כ וימצאו בקעה משמע דמתחלה בקשו זה:
 
 
-**They journeyed from there...**Rashi knew they journeyed for this purpose because it is written afterwards, “They *found* a valley,” implying that from the start they were looking for it.
+**They journeyed from there...** Rashi knew they journeyed for this purpose because it is written afterwards, “They *found* a valley,” implying that from the start they were looking for it.
 
 
 ###### Siftei Chakhamim, Genesis 11:3:1
@@ -14011,7 +14011,7 @@ Referred to as Shomron. In Yechezkel (23:4) it says, “And they bore sons and d
 **אומה לאומה.** י"ל דהוכחתו מדכתיב אחריו (בפסוק ז) ונבלה שם שפתם אשר לא ישמע איש את שפת רעהו והתם ע"כ צ"ל שפירש אומה באומה דאי שפת רעהו ממש נמצא שיותר מע' לשונות הם אלא ע"כ צ"ל אומה באומה וזה קאי אויאמרו איש אל רעהו דלעיל שמע מנה דלעיל גם כן פירושו כן ודלא כפירוש הרא"ם שפירש כי העצה היתה בין האומות לא בין איש אל רעהו:
 
 
-**One nation to another**. Rashi knows this because it is written later (v. 7), “And jumble their language that they will not understand איש שפת רעהו".” There, it must mean one nation understanding another, for if it meant individuals, there would be more than seventy languages! And that verse refers back to our verse, ויאמרו איש אל רעהו. Thus we learn that in our verse, too, it means “one nation to another.” This is preferable to *Re’m’s*explanation that the plan was made between nations rather than between individuals.
+**One nation to another**. Rashi knows this because it is written later (v. 7), “And jumble their language that they will not understand איש שפת רעהו".” There, it must mean one nation understanding another, for if it meant individuals, there would be more than seventy languages! And that verse refers back to our verse, ויאמרו איש אל רעהו. Thus we learn that in our verse, too, it means “one nation to another.” This is preferable to *Re’m’s* explanation that the plan was made between nations rather than between individuals.
 
 
 ###### Siftei Chakhamim, Genesis 11:4:1
@@ -14022,7 +14022,7 @@ Referred to as Shomron. In Yechezkel (23:4) it says, “And they bore sons and d
 **להפיצנו מכאן.** זה קאי דוקא אמלת עיר שכתוב לפניו אבל לא קאי אמלת מגדל דא"כ סותר זה מה שפירש לעיל שהרי לעיל פירש דברים אחדים באו בעצה אחת וכו' משמע כדי למרוד בהקב"ה בנו המגדל וכאן פירש שלא יבא עלינו וכו' אלא ודאי זה קאי אמלת עיר. [רא"ם]: פירש שהוא טעם על המגדל שאם יביא עליהם שום מכה להפיצם יעלו במגדל לרקיע ללחום נגד השי"ת וכן ללשון השני שרצו לעשות סמוכים לרקיע וכו'. [גור אריה]:
 
 
-**To scatter us from here**. This refers back to “city,” not to “tower.” [I.e., they built the *city* in order not to be scattered.] Otherwise it would contradict what Rashi explained on 11:1, that they built the tower to rebel against Hashem, whereas Rashi explains here, “So that He will not bring some plague...” Perforce, the *city* was built in order not to be scattered [by some plague]. (*Re’m*) But *Gur Aryeh*writes that “not be scattered” was indeed the reason for the tower. [They reasoned that] if He will bring some plague to scatter them, they will ascend the tower to wage war against Hashem. Similarly with Rashi’s second explanation there, “To make supports for the heavens.” [It was so that Hashem would not bring a Flood upon them to scatter them].
+**To scatter us from here**. This refers back to “city,” not to “tower.” [I.e., they built the *city* in order not to be scattered.] Otherwise it would contradict what Rashi explained on 11:1, that they built the tower to rebel against Hashem, whereas Rashi explains here, “So that He will not bring some plague...” Perforce, the *city* was built in order not to be scattered [by some plague]. (*Re’m*) But *Gur Aryeh* writes that “not be scattered” was indeed the reason for the tower. [They reasoned that] if He will bring some plague to scatter them, they will ascend the tower to wage war against Hashem. Similarly with Rashi’s second explanation there, “To make supports for the heavens.” [It was so that Hashem would not bring a Flood upon them to scatter them].
 
 
 ###### Siftei Chakhamim, Genesis 11:6:1
@@ -14033,7 +14033,7 @@ Referred to as Shomron. In Yechezkel (23:4) it says, “And they bore sons and d
 **כמו אמרם עשותם.** פירוש שהוא מקור והכנוי בא על הפועל כמו כי אמרם הוא כמו אמר הם עשותם כמו עשות הם אף כאן החל הם:
 
 
-As in אמרם עשותם**.**Meaning: החל is the root, and the suffix [of ם] denotes the subject [of the verb], like אמרם meansאמר הם and עשותם means עשות הם. Here as well, החלם means החל הם.
+As in אמרם עשותם**.** Meaning: החל is the root, and the suffix [of ם] denotes the subject [of the verb], like אמרם meansאמר הם and עשותם means עשות הם. Here as well, החלם means החל הם.
 
 
 ###### Siftei Chakhamim, Genesis 11:6:2
@@ -14066,7 +14066,7 @@ As in אמרם עשותם**.**Meaning: החל is the root, and the suffix [of ם
 **וה"א אחרונה יתירה.** כלומר אל תאמר מדכתיב ונבלה בה"א ולא כתיב ונבל ודאי לאו לשון רבים הוא אלא הרי הוא כמו נפלה שאע"פ שכתוב בנו"ן מ"מ אינו ל' רבים אלא נו"ן היא פ"א הפועל והה"א היא ה"א הנקבה ולא שהנו"ן היא נפעל לרבים א"כ ה"נ נימא הכי לכך פירש וה"א אחרונה וכו' כלומר דלא דמי מלת ונבלה למלת ונפלה אלא הרי הוא כאלו כתיב ונבל בלא ה"א שהוא לשון רבים דה"א אחרונה וכו' והראי' שהנו"ן של ונבלה היא נו"ן הרבים מדכתיב בתר הכי כי שם בלל ה' שפת כל הארץ ש"מ דנבלה לאו נו"ן הנפעל היא אלא היא נו"ן הרבים ודו"ק נ"ל ודלא כפירוש הרא"ם שפי' כי אין טעם לומר נרד ותתבלבל לשונם שלא נבלה לשונם בעבור הירידה:
 
 
-The letter ה**at the end is superfluous.**Rashi means that since it is written ונבלה rather than ונבל, we might think it is not plural — rather it is like נָפְלָה, which starts with a נ and is not plural. There, the נ is the first letter of the root, and the ה makes it feminine. The נ is not a plural prefix. And we might say the same for ונבלה. Thus Rashi explains, “The letter ה at the end is superfluous.” In other words, ונבלה is unlike נָפְלָה [where the ה is to make it feminine]. Rather, ונבלה is the same as ונבל, which is [first person] plural. And v. 9 proves that the נ of ונבלה is a plural prefix, for it is written afterward, “Adonoy jumbled (בלל)...” Thus we see that the נ of ונבלה is not the first letter of the root, [because the root is בלל]. Rather, it is a plural prefix. This is preferable to the explanation of *Re’m,*[who writes that we might think the נ of ונבלה is from the passive verb form נפעל. The *Re’m*argues that if so,] the verse would be difficult to understand, because it would be saying: “Let us descend and their language will be jumbled.” Their language would not be jumbled due to Hashem’s descending!
+The letter ה **at the end is superfluous.** Rashi means that since it is written ונבלה rather than ונבל, we might think it is not plural — rather it is like נָפְלָה, which starts with a נ and is not plural. There, the נ is the first letter of the root, and the ה makes it feminine. The נ is not a plural prefix. And we might say the same for ונבלה. Thus Rashi explains, “The letter ה at the end is superfluous.” In other words, ונבלה is unlike נָפְלָה [where the ה is to make it feminine]. Rather, ונבלה is the same as ונבל, which is [first person] plural. And v. 9 proves that the נ of ונבלה is a plural prefix, for it is written afterward, “Adonoy jumbled (בלל)...” Thus we see that the נ of ונבלה is not the first letter of the root, [because the root is בלל]. Rather, it is a plural prefix. This is preferable to the explanation of *Re’m,* [who writes that we might think the נ of ונבלה is from the passive verb form נפעל. The *Re’m* argues that if so,] the verse would be difficult to understand, because it would be saying: “Let us descend and their language will be jumbled.” Their language would not be jumbled due to Hashem’s descending!
 
 
 ###### Siftei Chakhamim, Genesis 11:7:3
@@ -14132,7 +14132,7 @@ The letter ה**at the end is superfluous.**Rashi means that since it is written 
 **ויאמרו לא קיים כו'.** כ' הרא"ם לא הבינותי בעד איזה זמן הוא חושש אם חושש בזמן אברהם מהו לפיכך קראו הכתוב מת והא בימיו לא נכתבה התורה ואם בזמן שאחר כתיבת התורה מאי ויאמרו לא קיים אברהם כבוד אב ואם דקאמר והלא בצדו כתיב ויאמר ה' אל אברם לך לך ולא היה יכול לעמוד עם אביו ולבטל גזירת הש"י עכ"ל ולי נראה דקאי אחר זמן כתיבת התורה והעיקר שיאמרו על אברהם שלא קיים כבוד וכו' הוא מפני שלא לקח את אביו עמו כמו שלקח אותו מאור כשדים משום הכי יאמרו עליו שלא קיים אברהם כבוד אביו וכו' והטעם שלא לקחו עמו משום שהי' רשע ועובד עבודת אלילים ואף על פי ששב בתשובה היינו בסוף ימיו קודם מותו אבל בהליכת אברהם ממנו מחרן אז היה רשע וק"ל: ולי נראה שלא הבין דברי הרא"ם וכו' כי כל עצמו לא אמר הש"י לאברהם לך לך וגו' ומבית אביך אלא בעבור זה שאין אני רוצה שתקח את אביך עמך שלא תעשה עצמך טפל לאביך כמו בהליכה ראשונה דכתיב ויקח תרח את אברם בנו וגו' ומה שכתב המחבר כמו שלקח אותו מאור כשדים זה אינו שהרי אדרבה תרח לקח את אברהם כנ"ל ולכן יפה הקשה הרא"ם. [צדה לדרך]: ועיין לעיל (פסוק ל"א) מ"ש בשם נח"י ושם תמצא תירוץ הגון לקושיא הנ"ל:
 
 
-**[People] would say, “[Avraham] did not show...”**The *Re’m* writes: I do not understand about which time period Rashi is concerned [that “people would say”]. If it is referring to Avraham’s time period, what does it help that “Scripture refers to him as dead”? The Torah was not written in Avraham’s days! And if it is referring to the time period after the Torah had been written, why would people say Avraham “did not show respect for his father”? The next verse says, “Adonoy said to Avram, ‘Go from your land...’” Obviously, Avraham could not stay with his father and disobey Hashem’s command! It seems the answer is: It is after the Torah was written. And they would say Avraham did not respect his father because he did not take his father with him to Canaan as he did when he left Ur Kasdim. But in fact Avraham did not take his father along because his father was wicked and worshipped idols. Although Terach repented before he died, Avraham left him in Charan when he was still wicked. But it seems to me that [he who answered this] did not understand the *Re’m*. The whole reason Hashem said to Avraham, “Go from your land... and from *your father’s house*” was because He did not want Avraham to take his father with him! Hashem did not want Avraham to make himself secondary to his father as he did in the first journey, where it is written, “Terach took his son Avram...” Moreover, it is not true that Avraham took his father along when he left Ur Kasdim. On the contrary, Terach took Avraham, as we explained above. Thus, the *Re’m’s*question stands. (*Tzeidah L’Derech*) See what I cited above (v. 31) from the *Nachalas Yaakov*, and you will find a good reply to this rebuttal. [For the *Nachalas Yaakov*proves that Avraham did not truly make himself secondary to his father; he merely accorded honor to his father.]
+**[People] would say, “[Avraham] did not show...”** The *Re’m* writes: I do not understand about which time period Rashi is concerned [that “people would say”]. If it is referring to Avraham’s time period, what does it help that “Scripture refers to him as dead”? The Torah was not written in Avraham’s days! And if it is referring to the time period after the Torah had been written, why would people say Avraham “did not show respect for his father”? The next verse says, “Adonoy said to Avram, ‘Go from your land...’” Obviously, Avraham could not stay with his father and disobey Hashem’s command! It seems the answer is: It is after the Torah was written. And they would say Avraham did not respect his father because he did not take his father with him to Canaan as he did when he left Ur Kasdim. But in fact Avraham did not take his father along because his father was wicked and worshipped idols. Although Terach repented before he died, Avraham left him in Charan when he was still wicked. But it seems to me that [he who answered this] did not understand the *Re’m*. The whole reason Hashem said to Avraham, “Go from your land... and from *your father’s house*” was because He did not want Avraham to take his father with him! Hashem did not want Avraham to make himself secondary to his father as he did in the first journey, where it is written, “Terach took his son Avram...” Moreover, it is not true that Avraham took his father along when he left Ur Kasdim. On the contrary, Terach took Avraham, as we explained above. Thus, the *Re’m’s* question stands. (*Tzeidah L’Derech*) See what I cited above (v. 31) from the *Nachalas Yaakov*, and you will find a good reply to this rebuttal. [For the *Nachalas Yaakov* proves that Avraham did not truly make himself secondary to his father; he merely accorded honor to his father.]
 
 
 ###### Siftei Chakhamim, Genesis 12:1:1
@@ -14176,7 +14176,7 @@ The letter ה**at the end is superfluous.**Rashi means that since it is written 
 **שהבטיחו על הבנים ועל הממון ועל השם כו'.** משמע שר"ל לפי שהדרך ממעט פריה ורביה לכך הבטיחו על הבנים ואמר לו הדרך אינו מזיק לך אלא כמו שאם לא היית בדרך היו לך בנים כן הדרך אינו מזיק לך וקשה הא לעיל פי' רש"י וכאן אי אתה זוכה לבנים וכן מה שפירש כאן שהבטיחו על השם משמע לפי שהדרך ממעט את השם לכך הבטיחו שהדרך אינו מזיק לו כלום אלא כמי שאם לא היה בדרך היה בעל שם כך תהא עכשיו וזה סותר מה שפירש לעיל ועוד שאודיע טבעך בעולם משמע דבחוץ לארץ אין לו שם כלל. וע"ק למה מפרש מתחלה מלת והיה ברכה ואח"כ מפרש ד"א ואעשך לגוי גדול וכו' שלא על סדר הקרא. ועוד קשה למה מפרש בתחלה מלת ואעשך לגוי גדול ואח"כ מפרש מלת מארצך וממולדתך שלא על סדר קרא. והרא"ם פי' דרש"י כתב באחרונה בראשית רבה כלומר שהוא מורה שחולק על מה שפירש להנאתך ולטובתך. וי"ל בדרך הפלפול דה"פ דמה שאמר ואעשך לגוי גדול וגו' לפי שהדרך וכו' לא בא לפרש על ואעשך לגוי גדול אלא רש"י מקשה קושיא על פירושו שפירש לעיל וכאן אי אתה זוכה לבנים והא בבראשית רבה אמר ואעשך לגוי גדול לפי שהדרך וכו' א"כ משמע שכאן נמי היה זוכה לבנים. וא"ל דהמדרש רבה משובש הוא לפי שבנים ושם מפורשים בקרא אבל ממון אינו מפורש ל"פ ממון נמי מפורש ואברכך בממון וא"ת והא עדיין י"ל דהמדרש משובש דהא המדרש רוצה לדרוש כל היתורים שבקרא ומה הוא דורש במלת והיה ברכה ועל זה פירש והיה ברכה נמי למדרש אתא הברכות נתונים בידך וכו' א"כ ש"מ שאינו משובש וא"כ קשה על פירושו דלעיל ומתרץ ד"א ואעשך לגוי גדול זהו שאומרים וכו' רוצה לומר בבראשית רבה יש עוד פירוש אחר על ואעשך לגוי גדול וא"כ מאי דפירש לעיל וכאן אי אתה זוכה לבנים אליבא דד"א. [פירשתי] וק"ל:
 
 
-**He promised him children, wealth and fame ...** Rashi seems to be saying: since traveling inhibits having children, Hashem therefore promised him that traveling will not harm him. If he were not to travel he would have had children, so too he will have children, in spite of his traveling. But this contradicts what Rashi said before: “Here**you will *not* merit having children.” Similarly, since traveling lessens fame, Hashem promised him that traveling will not harm him. If he were not to travel he would have fame, so too he will have fame in spite of traveling. But this contradicts what Rashi said before: “I will make your character known to the world,” implying that outside of Eretz Yisrael he had no fame at all. A further question: Why does Rashi first explain והיה ברכה and only then say, “An alternate explanation: ואעשך לגוי גדול...” which is contrary to the verse’s order? Moreover, why does Rashi first explain ואעשך לגוי גדול and only then explain מארצך וממולדתך, which is contrary to the verse’s order? The *Re’m* answers that Rashi cited the Bereishis Rabbah’s teaching [of “Traveling causes three things...”] at the end, to show that it disagrees with the previous explanation of “For your own benefit, for your own good.” But there is another, more intricate answer: When Rashi says, “Traveling causes three things...” he is not explaining ואעשך לגוי גדול [differently than before]. Rather he is challenging what he said before, “Here you will not merit having children” — for in Bereishis Rabbah it says that “traveling causes three things...” and this implies Avraham would indeed have children without traveling to Eretz Yisrael. And lest we claim that the text of the Midrash Rabbah is inaccurate, as children and fame are mentioned in the verse while wealth is not, Rashi then explains that wealth is also mentioned: ואברכך refers to wealth. And lest we still claim that the Midrash is inaccurate, as it attempts to interpret all the extra words in the verse, but how will it interpret והיה ברכה? To answer this, Rashi explains that והיה ברכה comes to teach that, “The blessings are entrusted to you....” Perforce the Midrash is accurate, and therefore it presents a difficulty on Rashi’s first explanation. Rashi answers: “An alternate explanation is ... the basis of the opening Shemoneh Esrei prayer...” Rashi is saying that the Midrash Rabbah itself has an additional explanation for ואעשך לגוי גדול. Consequently, when Rashi said, “Here you will not merit having children,” is in line with the Midrash Rabbah’s alternate explanation. (*author’s commentary*)
+**He promised him children, wealth and fame ...** Rashi seems to be saying: since traveling inhibits having children, Hashem therefore promised him that traveling will not harm him. If he were not to travel he would have had children, so too he will have children, in spite of his traveling. But this contradicts what Rashi said before: “Here you will *not* merit having children.” Similarly, since traveling lessens fame, Hashem promised him that traveling will not harm him. If he were not to travel he would have fame, so too he will have fame in spite of traveling. But this contradicts what Rashi said before: “I will make your character known to the world,” implying that outside of Eretz Yisrael he had no fame at all. A further question: Why does Rashi first explain והיה ברכה and only then say, “An alternate explanation: ואעשך לגוי גדול...” which is contrary to the verse’s order? Moreover, why does Rashi first explain ואעשך לגוי גדול and only then explain מארצך וממולדתך, which is contrary to the verse’s order? The *Re’m* answers that Rashi cited the Bereishis Rabbah’s teaching [of “Traveling causes three things...”] at the end, to show that it disagrees with the previous explanation of “For your own benefit, for your own good.” But there is another, more intricate answer: When Rashi says, “Traveling causes three things...” he is not explaining ואעשך לגוי גדול [differently than before]. Rather he is challenging what he said before, “Here you will not merit having children” — for in Bereishis Rabbah it says that “traveling causes three things...” and this implies Avraham would indeed have children without traveling to Eretz Yisrael. And lest we claim that the text of the Midrash Rabbah is inaccurate, as children and fame are mentioned in the verse while wealth is not, Rashi then explains that wealth is also mentioned: ואברכך refers to wealth. And lest we still claim that the Midrash is inaccurate, as it attempts to interpret all the extra words in the verse, but how will it interpret והיה ברכה? To answer this, Rashi explains that והיה ברכה comes to teach that, “The blessings are entrusted to you....” Perforce the Midrash is accurate, and therefore it presents a difficulty on Rashi’s first explanation. Rashi answers: “An alternate explanation is ... the basis of the opening Shemoneh Esrei prayer...” Rashi is saying that the Midrash Rabbah itself has an additional explanation for ואעשך לגוי גדול. Consequently, when Rashi said, “Here you will not merit having children,” is in line with the Midrash Rabbah’s alternate explanation. (*author’s commentary*)
 
 
 ###### Siftei Chakhamim, Genesis 12:2:4
@@ -14187,7 +14187,7 @@ The letter ה**at the end is superfluous.**Rashi means that since it is written 
 **זהו שאומרים אלהי אברהם.** פירוש דהכי משמע מקרא לפי שאין אומרים אלהי אלא על רבים כמו אלהי ישראל (להלן לג כ) אלהי העברים (שמות ג יח) אלהי העמים (דברים ו יד) אבל על יחיד אין אומרים אלהי שלא מצינו בשום מקום שנכתב על יחיד אלהי לכך אמר לו הקב"ה ואעשך לגוי גדול ר"ל שאתה תהיה כמו גוי גדול ואומרים עליך אלהי אברהם כמו על גוי גדול ומפני שמלת ואברכך מורה על תוספות ברכה אמרו שאף בנו יזכה לאותה ברכה שאמר עליו אלהי יצחק ולפי שמלת ואגדלה שמך מורה עוד על תוספות גדולה אמרו שאף בן בנו יזכה לאותו מעלה שיאמרו אלהי יעקב והא דתלי זה בהליכתו לא"י ולא בחוץ לארץ י"ל משום דאמרי' (כתובות קי:) כל הדר בחו"ל כאילו אין לו אלוה ולכך אין לו ליחיד לומר אלהי אברהם אלא כשילך לא"י וק"ל. דבר אחר ואעשך לגוי גדול וכו' דלפי פירושו היה לו לומר והיה מבורך שקאי על אדם המברך לכן פי' ד"א וכו' ואגב זה פי' חיבור הפסוק ומה שכתב והיה ברכה והיה בגי' שם של ד' כלומר בך יהא החתימה שאומרים בא"י מגן אברהם. [מהרש"ל]:
 
 
-**This is when we say: “God of Avraham.”**The verse implies this explanation, since only about a multitude is it said, “God of.” For instance, it says, “God of Israel” (33:20), “God of the Hebrews” (Shemos 3:18) and “the gods of the peoples” (Devarim 6:14). The Torah never says “God of” about an individual. Accordingly, Hashem told Avraham: “I will make you into a great nation” — you will be as a great nation, since they will say about you “God of Avraham.” And since “I will bless you” connotes additional blessing, it means that also Avraham’s son will be so blessed, that they will say “God of Yitzchok.” And since “I will make your name great” connotes further greatness, it means that also Avraham’s grandson will be so blessed, that they will say “God of Yaakov.” The reason this blessing was dependent on his traveling to Eretz Yisrael, and he could not receive this blessing outside of the Land [of Yisrael], is because it says in Kesubos 110b: “Anyone who lives outside the Land [of Yisrael] is considered as if he has no God.” Therefore, “God of Avraham” could not be said unless he traveled to Eretz Yisrael. Rashi offers this alternate explanation, [about the Shemoneh Esrei,] because according to the [first] explanation, the verse should say והיה מבורך [rather than והיה ברכה] — as the verse is speaking about the one who offers blessings. Thus Rashi gives the alternative explanation [in which the verse speaks about the blessing itself]. Then Rashi goes on to explain the whole verse accordingly. And Rashi’s explanation of והיה ברכה [is based on] the gematria ofוהיה , which is the same as that of י-ה-ו-ה. It hints that only with mention of Avraham do we conclude the [first] blessing [of the Shemoneh Esrei] and say: ברוך אתה ה' מגן אברהם. (*Maharshal*)
+**This is when we say: “God of Avraham.”** The verse implies this explanation, since only about a multitude is it said, “God of.” For instance, it says, “God of Israel” (33:20), “God of the Hebrews” (Shemos 3:18) and “the gods of the peoples” (Devarim 6:14). The Torah never says “God of” about an individual. Accordingly, Hashem told Avraham: “I will make you into a great nation” — you will be as a great nation, since they will say about you “God of Avraham.” And since “I will bless you” connotes additional blessing, it means that also Avraham’s son will be so blessed, that they will say “God of Yitzchok.” And since “I will make your name great” connotes further greatness, it means that also Avraham’s grandson will be so blessed, that they will say “God of Yaakov.” The reason this blessing was dependent on his traveling to Eretz Yisrael, and he could not receive this blessing outside of the Land [of Yisrael], is because it says in Kesubos 110b: “Anyone who lives outside the Land [of Yisrael] is considered as if he has no God.” Therefore, “God of Avraham” could not be said unless he traveled to Eretz Yisrael. Rashi offers this alternate explanation, [about the Shemoneh Esrei,] because according to the [first] explanation, the verse should say והיה מבורך [rather than והיה ברכה] — as the verse is speaking about the one who offers blessings. Thus Rashi gives the alternative explanation [in which the verse speaks about the blessing itself]. Then Rashi goes on to explain the whole verse accordingly. And Rashi’s explanation of והיה ברכה [is based on] the gematria ofוהיה , which is the same as that of י-ה-ו-ה. It hints that only with mention of Avraham do we conclude the [first] blessing [of the Shemoneh Esrei] and say: ברוך אתה ה' מגן אברהם. (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 12:2:5
@@ -14264,7 +14264,7 @@ The letter ה**at the end is superfluous.**Rashi means that since it is written 
 **הי' הולך וכובש.** דקשה לרש"י דאז מיעוט הוא משמע דבימי אברהם היה אבל אח"כ לא היה בארץ והא בימי משה עדיין היה בארץ משום הכי הוכרח לפרש דאז ולא קודם אלא היה הולך וכובש:
 
 
-**He gradually conquered.**Rashi is answering the question: “Then” is qualifying word, implying that in Avraham’s days it was so, but afterwards, the Canaanites were not in the Land. But how can this be? They were still there in Moshe’s days! Thus Rashi needed to explain that it means “then but not before.” For [in Avraham’s days,] the Canaanites began conquering the Land.
+**He gradually conquered.** Rashi is answering the question: “Then” is qualifying word, implying that in Avraham’s days it was so, but afterwards, the Canaanites were not in the Land. But how can this be? They were still there in Moshe’s days! Thus Rashi needed to explain that it means “then but not before.” For [in Avraham’s days,] the Canaanites began conquering the Land.
 
 
 ###### Siftei Chakhamim, Genesis 12:6:5
@@ -14286,7 +14286,7 @@ The letter ה**at the end is superfluous.**Rashi means that since it is written 
 **שנאמר ומלכי צדק מלך שלם.** מלכי צדק היינו שם בן נח כדפירש רש"י לקמן (יד יח) ומלך שלם זה מלך ירושלים:
 
 
-**As it is said: “Malki Zedek King of Shaleim.”**Malki Zedek is Sheim the son of Noach, as Rashi explains on 14:18. And King of Shaleim means King of Yerushalayim. [Thus, the Land originally was Sheim’s].
+**As it is said: “Malki Zedek King of Shaleim.”** Malki Zedek is Sheim the son of Noach, as Rashi explains on 14:18. And King of Shaleim means King of Yerushalayim. [Thus, the Land originally was Sheim’s].
 
 
 ###### Siftei Chakhamim, Genesis 12:7:1
@@ -14396,7 +14396,7 @@ The letter ה**at the end is superfluous.**Rashi means that since it is written 
 **יתנו לי מתנות.** דקשה לו הא אין שייך כאן הטבה רק שלא יהרגוהו וזהו הצלה ולא הטבה ולכך פי' יתנו לי מתנות. וא"ת דמשמע שאברהם רוצה במתנות והא לקמן (יד כג) גבי מלך סדום אמר מחוט ועד שרוך נעל לא אקח אע"פ שמן הדין היה שלו שהרי נטלו מן המלכים אפי' הכי לא רצה במתנות וכ"ש במתנות חנם שאינו רוצה דכתיב (משלי טו כז) שונא מתנות יחיה וי"ל מתנה מועטת רצה ע"ד כל הרוצה ליהנות יהנה כאלישע (ברכות י:) דהיינו אכילה ושתי' ופונדק והא ראיה דלקמן (יד כא) כתיב והרכוש קח לך והשיב לו אברהם הרימותי ידי וגו' ולא תאמר אני העשרתי את אברם. ועי"ל דהנשים חומדות ממון ולכך אמר לה אמרי נא וגו' כדי לפייסה אבל לא היה בדעתו ליקח ממנו. ועי"ל דעכשיו לא היה לו עושר לכך היה נוטל מתנות כמו שפירש"י לקמן (יג ג) בפסוק וילך למסעיו לפרוע הקפותיו אבל גבי מלך סדום היה לו עושר משום הכי אפי' מה שהיה מן הדין ליטול לא נטל משום שונא מתנות יחיה וק"ל: יש מקשים האיך היה אברהם רוצה להכשילם באיסור א"א במה שיאמר להם שהיא אחותו ויש לפרש שיאמר להם שהיא אחותו אבל מ"מ היא אשת איש ובעלה במדינת הים ובזה יתורץ נמי מה שאמר וחיתה נפשי בגללך לא היל"ל אלא וחיתה נפשי אלא הכי היה אומר אברהם לשרה אני אדבר שאת אחותי וא"א את ובעלך הלך ממך ואני חוזר ומבקש אותו אולי אמצא אותו ויתן לך גט או שמא מת הוא ותנשא לאיש אחר ומש"ה יחיו אותי שלא יכשלו באיסור א"א ומש"ה נתרצה נמי לזה כיון שאמר להם שהיא ספק א"א בודאי לא ישכבו אצלה נ"ל. [עיין בחזקוני]:
 
 
-**So that they give me gifts.**Rashi is answering the question: Why does it say ייטב? Avoidance of death is called הצלה, not הטבה. Thus Rashi explains, “So that they give me gifts.” You might ask: This implies that Avraham wanted gifts. Why did he later reject gifts from the king of Sedom? There he said (14:23), “Neither a thread nor a shoelace! I will not take anything of yours,” although the wealth was rightfully due to him, since he took it from the four kings. If so, he surely would not want outright gifts, for it is written (Mishlei 15:27): “He who hates gifts will live.” An answer is: Avraham wanted only a small gift, for it says in Berachos 10b, “One who wishes to benefit from others may do so, as did the Prophet Elisha.” This means one may take food, drink and lodging. And the proof [that Avraham objected only to substantial gifts] is that it is written (14:21): “The king of Sedom said, ‘Take take the *possessions* for yourself,’” to which Avraham answered, “I have lifted my hand to Adonoy ... Neither a thread nor a shoelace! ...so you will not be able to say, ‘I have made Avram *wealthy*.’” A further answer is: Women desire money. So in order to appease her, he told her: “Please say ... my sister, so that it will go well with me.” But Avraham never intended to take gifts from Pharaoh. A further answer is: Avraham had not yet acquired wealth, so he took gifts. [We see he was poor when he went down to Egypt] because the verse later says (13:3), “He continued on his travels,” on which Rashi says: “On his return trip he paid the debts he incurred.” But when speaking to the king of Sedom he had acquired wealth, thus he refused even what was rightfully due to him, because of “He who hates gifts will live.” Some ask: Why would Avraham want to cause the Egyptians to sin and take a married woman, by telling them Sarah was his sister? The answer is: He told them she was his sister, who was married and whose husband was overseas. This also explains why he said, “And my life will be spared *because of you.*” Avraham said to Sarah, “I will tell them that you are my sister, and that you are married, but your husband left you. I am searching for him — perhaps I will find him and he will give you a *get*, or perhaps he has died, and then you can remarry. Thus they will spare my life, [since I am helping] to avoid the sin of taking you as a married woman.” This also explains why Sarah agreed: since he told them that she might be married, they surely will not take her. (see *Chizkuni*)
+**So that they give me gifts.** Rashi is answering the question: Why does it say ייטב? Avoidance of death is called הצלה, not הטבה. Thus Rashi explains, “So that they give me gifts.” You might ask: This implies that Avraham wanted gifts. Why did he later reject gifts from the king of Sedom? There he said (14:23), “Neither a thread nor a shoelace! I will not take anything of yours,” although the wealth was rightfully due to him, since he took it from the four kings. If so, he surely would not want outright gifts, for it is written (Mishlei 15:27): “He who hates gifts will live.” An answer is: Avraham wanted only a small gift, for it says in Berachos 10b, “One who wishes to benefit from others may do so, as did the Prophet Elisha.” This means one may take food, drink and lodging. And the proof [that Avraham objected only to substantial gifts] is that it is written (14:21): “The king of Sedom said, ‘Take take the *possessions* for yourself,’” to which Avraham answered, “I have lifted my hand to Adonoy ... Neither a thread nor a shoelace! ...so you will not be able to say, ‘I have made Avram *wealthy*.’” A further answer is: Women desire money. So in order to appease her, he told her: “Please say ... my sister, so that it will go well with me.” But Avraham never intended to take gifts from Pharaoh. A further answer is: Avraham had not yet acquired wealth, so he took gifts. [We see he was poor when he went down to Egypt] because the verse later says (13:3), “He continued on his travels,” on which Rashi says: “On his return trip he paid the debts he incurred.” But when speaking to the king of Sedom he had acquired wealth, thus he refused even what was rightfully due to him, because of “He who hates gifts will live.” Some ask: Why would Avraham want to cause the Egyptians to sin and take a married woman, by telling them Sarah was his sister? The answer is: He told them she was his sister, who was married and whose husband was overseas. This also explains why he said, “And my life will be spared *because of you.*” Avraham said to Sarah, “I will tell them that you are my sister, and that you are married, but your husband left you. I am searching for him — perhaps I will find him and he will give you a *get*, or perhaps he has died, and then you can remarry. Thus they will spare my life, [since I am helping] to avoid the sin of taking you as a married woman.” This also explains why Sarah agreed: since he told them that she might be married, they surely will not take her. (see *Chizkuni*)
 
 
 ###### Siftei Chakhamim, Genesis 12:14:1
@@ -14407,7 +14407,7 @@ The letter ה**at the end is superfluous.**Rashi means that since it is written 
 **היה לו לומר כבואם וכו'.** וקשה למה לא פי' רש"י זה לעיל על וירד אברם מצרימה (פסוק י) ועל ויהי כאשר הקריב לבא (פסוק יא) היה לו להקשות למה לא כתיב וירדו ויקרבו אלא משמע דפשיטא ליה כיון שמזכיר אברהם גם שרה וכל אנשי ביתו בכלל כיון שהוא עיקר הבית א"כ הכא נמי נימא הכי וי"ל דלעיל לא קשה מידי משום שאברהם היה עיקר ולכן תלה הכל באברהם אבל הכא היתה שרה עקרית שהרי היה אברהם מבקש ממנה אמרי נא אחותי את א"כ היא היתה עכשיו עקרת הבית והיה לו לומר כבואם כלומר לכל הפחות להשוות שרה לאברהם וק"ל. ומהרא"י תירץ דווקא הכא שייך למידק אמאי לא קאמר כבואם משום דהאי קרא מיירי בשרה דכתיב ויראו המצריים את האשה דלא מיירי באברהם מידי אבל קרא קמא מיירי באברהם ועוד דאיהו חשיב טפי:
 
 
-**It should have said, “When they came...”**Question: Why did Rashi not make this comment before, on (v. 10) “Avram went down to Egypt,” or on (v. 11) “As he came near and was about to enter”? There as well it should have been written, “*They* went down,” and, “*They* came near.” [Rashi’s lack of comment there] indicates that Sarah and the others were clearly included when Avraham was mentioned, as he was the central figure of the home. If so, the same should be true here. The answer is: The earlier verses raised no question because Avraham indeed was the central figure, and everything was dependent upon him. But here, Sarah was the central figure: Avraham had requested *her* to say she was his sister. Thus it should say, “When *they* came,” at least equating Sarah to Avraham. The *Mahara’i* answers: Only here can we object that “it should have said, ‘When *they* came.’” For here the subject of the verse is Sarah, not Avraham — as it is written, “The Egyptians beheld the woman.” But the earlier verse spoke of Avraham. Furthermore, Avraham was more important.
+**It should have said, “When they came...”** Question: Why did Rashi not make this comment before, on (v. 10) “Avram went down to Egypt,” or on (v. 11) “As he came near and was about to enter”? There as well it should have been written, “*They* went down,” and, “*They* came near.” [Rashi’s lack of comment there] indicates that Sarah and the others were clearly included when Avraham was mentioned, as he was the central figure of the home. If so, the same should be true here. The answer is: The earlier verses raised no question because Avraham indeed was the central figure, and everything was dependent upon him. But here, Sarah was the central figure: Avraham had requested *her* to say she was his sister. Thus it should say, “When *they* came,” at least equating Sarah to Avraham. The *Mahara’i* answers: Only here can we object that “it should have said, ‘When *they* came.’” For here the subject of the verse is Sarah, not Avraham — as it is written, “The Egyptians beheld the woman.” But the earlier verse spoke of Avraham. Furthermore, Avraham was more important.
 
 
 ###### Siftei Chakhamim, Genesis 12:15:1
@@ -14484,7 +14484,7 @@ The letter ה**at the end is superfluous.**Rashi means that since it is written 
 **ארץ מצרים בדרומה וכו'.** דקשה לרש"י והא לעיל כתיב הנגבה וא"כ הכא נמי היה לו לכתוב וילך למסעיו הנגבה על זה פירש ארץ מצרים וכו' כלומר הנגב קאי על מצרים וק"ל:
 
 
-**Egypt is south of ...**Rashi is answering the question: Above it says [that he was traveling *to*] הנגבה. If so, why is it not written here וילך למסעיו הנגבה? Thus Rashi explains that Egypt is in the south. Accordingly, הנגבה [in our verse] refers to Egypt.
+**Egypt is south of ...** Rashi is answering the question: Above it says [that he was traveling *to*] הנגבה. If so, why is it not written here וילך למסעיו הנגבה? Thus Rashi explains that Egypt is in the south. Accordingly, הנגבה [in our verse] refers to Egypt.
 
 
 ###### Siftei Chakhamim, Genesis 13:4:1
@@ -14495,7 +14495,7 @@ The letter ה**at the end is superfluous.**Rashi means that since it is written 
 **ואשר קרא שם אברם וכו'.** רש"י רצה לתרץ שלא תקשה כאן כיון דכבר עשה מזבח וקרא שם א"כ למה נאמר ג"כ ויקרא שם אברם וגו' ל"פ ואשר קרא שם וכו' רוצה לומר דקרא רוצה להודיעך לאיזה מקום הולך למקום דקרא שם כבר בשם:
 
 
-**And where “Avram called...”**Rashi is answering the question: Since Avraham already made an altar there and called in the Name of Hashem, why does it tell us here [again], “And there Avram called...”? Thus Rashi explains that the verse is informing us where he went: to the place from where he had already called in the Name of Hashem.
+**And where “Avram called...”** Rashi is answering the question: Since Avraham already made an altar there and called in the Name of Hashem, why does it tell us here [again], “And there Avram called...”? Thus Rashi explains that the verse is informing us where he went: to the place from where he had already called in the Name of Hashem.
 
 
 ###### Siftei Chakhamim, Genesis 13:5:1
@@ -14506,7 +14506,7 @@ The letter ה**at the end is superfluous.**Rashi means that since it is written 
 **מי גרם שהי' לו זאת וכו'.** דקשה לרש"י דלעיל (פסוק א) כתיב ויעל אברם וגו' ולוט עמו הנגבה:
 
 
-**What brought this about?**Rashi is answering the question: It is already written (v. 1), “Avram went ... *together with Lot* into the south,” [so why is it repeated?]
+**What brought this about?** Rashi is answering the question: It is already written (v. 1), “Avram went ... *together with Lot* into the south,” [so why is it repeated?]
 
 
 ###### Siftei Chakhamim, Genesis 13:6:1
@@ -14517,7 +14517,7 @@ The letter ה**at the end is superfluous.**Rashi means that since it is written 
 **לפיכך כתב ולא נשא בלשון זכר.** דקשה לרש"י דהרי הארץ לשון נקבה וא"כ לא הל"ל נשא לשון זכר וע"ק וכי אפשר זה שהארץ אינה יכולה לסבול ולישא בני אדם ל"פ להספיק מרעה רוצה לומר דנשא קאי אמרעה ומרעה לשון זכר:
 
 
-The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is answering the question: Since הארץ [which is the subject] is feminine, why does it say נשא in the masculine? And there is a further question: Why was the land unable to bear [the weight of] people? Thus Rashi explains, “It could not provide enough מרעה (pasture).” In other words, נשא refers to the [implied word] מרעה, which is masculine.
+The text, therefore, reads ולא נשא**, in the masculine form.** Rashi is answering the question: Since הארץ [which is the subject] is feminine, why does it say נשא in the masculine? And there is a further question: Why was the land unable to bear [the weight of] people? Thus Rashi explains, “It could not provide enough מרעה (pasture).” In other words, נשא refers to the [implied word] מרעה, which is masculine.
 
 
 ###### Siftei Chakhamim, Genesis 13:7:1
@@ -14539,7 +14539,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **ולא זכה בה אברם עדיין.** דאל"כ יתן להם אברם רשות לרעות בכל מקום שירצו. [גור אריה]:
 
 
-**So that Avram did not yet possess it.**Otherwise, Avram would give them permission to graze wherever they wish. (*Gur Aryeh*)
+**So that Avram did not yet possess it.** Otherwise, Avram would give them permission to graze wherever they wish. (*Gur Aryeh*)
 
 
 ###### Siftei Chakhamim, Genesis 13:8:1
@@ -14561,7 +14561,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **לא אתרחק ממך וכו'.** דקשה לרש"י דאברהם אמר אנשים אחים ועכשיו אמר אם השמאל ואימינה דמשמע שרצה להתרחק כי יש איזה שנאה ביניהם וקשה מי הוליד השנאה והלא לא הי' ריב ביניהם לכן פירש לא אתרחק וכו': אמר זה לפי שנראה שאלו המלות מיותרות שדי שיאמר הפרד נא מעלי לכ"פ לא אתרחק כו' ואם תאמר מה היה צורך להבטיחו על זה לז"א לעמוד למגן וכו'. [רי"ק]: דק"ל פשיטא אם הוא ילך אל השמאל ישאר הוא בימין לז"א שיהי' לימינו ממש שלא יתרחק וכו'. [רש"א]:
 
 
-**I will not go far from you ...**Rashi is answering the question: Avraham just said, “We are kinsmen.” Why does he now say, “If you go to the left, I will go to the right” — implying he wants to distance himself due to the hatred between them? Where did the hatred come from? There was no quarrel between them, [only between the shepherds]. Thus Rashi explains, “I will not go far from you...” [Alternatively,] Rashi explained this because the words seem superfluous, as it could have just said, “Please separate from me.” Therefore Rashi explains: “I will not go far...” And if you ask why Avraham needed to promise this to Lot, Rashi answers: [To tell him that] “I will stand by you as a shield.” (*R. Yaakov Kenizal*) Rashi is answering the question: If Lot goes to the left, Avraham will obviously be on his right! [Why did the verse need to state this?] Thus Rashi explains: Avraham will actually stay near him by his right. He will not distance himself. (*R. Shmuel El Mashonino*)
+**I will not go far from you ...** Rashi is answering the question: Avraham just said, “We are kinsmen.” Why does he now say, “If you go to the left, I will go to the right” — implying he wants to distance himself due to the hatred between them? Where did the hatred come from? There was no quarrel between them, [only between the shepherds]. Thus Rashi explains, “I will not go far from you...” [Alternatively,] Rashi explained this because the words seem superfluous, as it could have just said, “Please separate from me.” Therefore Rashi explains: “I will not go far...” And if you ask why Avraham needed to promise this to Lot, Rashi answers: [To tell him that] “I will stand by you as a shield.” (*R. Yaakov Kenizal*) Rashi is answering the question: If Lot goes to the left, Avraham will obviously be on his right! [Why did the verse need to state this?] Thus Rashi explains: Avraham will actually stay near him by his right. He will not distance himself. (*R. Shmuel El Mashonino*)
 
 
 ###### Siftei Chakhamim, Genesis 13:10:1
@@ -14605,7 +14605,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **נסע מאצל אברם.** דקשה לרש"י כי בית אל בצפון היה כדכתיב לעיל (יב ט) ויסע אברם הלוך ונסוע הנגבה שמע מינה דבית אל בצפון היה וא"כ היה לו לכתוב ויסע לוט מצפון לכן פירש וכו': כתב הרא"ם ותימא שמגבולי הארץ נראה שככר הירדן במזרחה של ארץ ישראל ובית אל תוך ארץ ישראל ונמצא שההולך מבית אל שהי' אברהם דר שם אל ככר הירדן הולך מאצלו למזרחו הוא. וצריך עיון. י"ל כי ככר הירדן היה מישור גדול והולך ומתפשט לתוך א"י עד שהי' סמוך לירושלים שהוא רחוק מבית אל והוא תוך א"י כי ככר הירדן היה סמוך לסדום שאינו רחוק כל כך מירושלים ודו"ק נ"ל:
 
 
-**He departed from Avram**. Rashi is answering the question: We see that Beis-Eil, [where they were located,] is in the north. For it is written (12:9): “Avram journeyed [from Beis-Eil], traveling steadily southward.” If so, why does it not say here, “Lot journeyed from the north”? Thus Rashi explains that he “departed from Avram ... traveling from east to west.” The *Re’m* writes: This is puzzling, as the boundaries of the Land indicate that the Jordan Plain is to the east of Eretz Yisrael, while Beis-Eil is within. Thus, traveling from Beis-Eil, where Avraham lived, to the Jordan Plain entails going to the east! *Re’m*left this unresolved. It seems to me that the answer is: The Jordan Plain was very large and extended within Eretz Yisrael. It reached close to Jerusalem, which is distant from Beis-Eil and within Eretz Yisrael. [This is possible] because the Jordan Plain was close to Sedom, which is not so far from Jerusalem.
+**He departed from Avram**. Rashi is answering the question: We see that Beis-Eil, [where they were located,] is in the north. For it is written (12:9): “Avram journeyed [from Beis-Eil], traveling steadily southward.” If so, why does it not say here, “Lot journeyed from the north”? Thus Rashi explains that he “departed from Avram ... traveling from east to west.” The *Re’m* writes: This is puzzling, as the boundaries of the Land indicate that the Jordan Plain is to the east of Eretz Yisrael, while Beis-Eil is within. Thus, traveling from Beis-Eil, where Avraham lived, to the Jordan Plain entails going to the east! *Re’m* left this unresolved. It seems to me that the answer is: The Jordan Plain was very large and extended within Eretz Yisrael. It reached close to Jerusalem, which is distant from Beis-Eil and within Eretz Yisrael. [This is possible] because the Jordan Plain was close to Sedom, which is not so far from Jerusalem.
 
 
 ###### Siftei Chakhamim, Genesis 13:11:2
@@ -14616,7 +14616,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **מקדמונו של עולם.** דאל"כ ויסע לוט מאברם מבעיא ליה שהרי היו יושבין יחד ונסע לוט ממנו. [קיצור מזרחי]:
 
 
-**From the One Who precedes the world**. Otherwise it should say, “Lot journeyed from Avram,” as they were dwelling together, and Lot departed from him. (*Kitzur* *Mizrachi*)
+**From the One Who precedes the world**. Otherwise it should say, “Lot journeyed from Avram,” as they were dwelling together, and Lot departed from him. (*Kitzur Mizrachi*)
 
 
 ###### Siftei Chakhamim, Genesis 13:12:1
@@ -14660,7 +14660,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **באותה שעה כשר היה.** כמו שמוכח מתוך פירש"י שפירש לעיל (פסוק י) על שהיו שטופי זמה בחר לו לוט וכו' וזה בא לו שהי' שטוף בזמה מפני שהי' במצרים שהיו שטופי זמה למד מהם ועוד פירש"י (בפסוק יא) הסיע עצמו מקדמונו של עולם משמע דקודם לכן צדיק היה:
 
 
-**At that time he was righteous.**This can be seen also from Rashi’s comment on v. 10: “It was because they were permeated with immorality that Lot chose their locality.” [We may assume that] Lot became this way due to having been in Egypt, where they also were permeated with immorality, and he learned from them. Furthermore, Rashi explained on v. 11, “Lot removed himself from the One Who precedes the world” — implying that previously he was righteous.
+**At that time he was righteous.** This can be seen also from Rashi’s comment on v. 10: “It was because they were permeated with immorality that Lot chose their locality.” [We may assume that] Lot became this way due to having been in Egypt, where they also were permeated with immorality, and he learned from them. Furthermore, Rashi explained on v. 11, “Lot removed himself from the One Who precedes the world” — implying that previously he was righteous.
 
 
 ###### Siftei Chakhamim, Genesis 13:18:1
@@ -14671,7 +14671,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **שם אדם.** כלומר ולא שם מקום כדכתיב (להלן פסוק כד) ענר אשכול וממרא:
 
 
-**The name of a person.**I.e., not the name of a place. For it is written (v. 24): “The men who went with me Aneir, Eshkol and Mamrei.”
+**The name of a person.** I.e., not the name of a place. For it is written (v. 24): “The men who went with me Aneir, Eshkol and Mamrei.”
 
 
 ###### Siftei Chakhamim, Genesis 14:1:1
@@ -14715,7 +14715,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **שהי' בו שדות הרבה.** ר"ל לפי שנכתב השדים בה"א הידיעה ולא פי' הכתוב באיזה מקום היה זה עמק השדים לכ"פ וכו'. [רש"א]: ונ"ל דהרב פי' שם העצם שלו על שם התואר שבו וה"פ עמק השדים כך שמו ואין לו שם עצם אחר. [נח"י]:
 
 
-**Many fields were in it.**Since it is written השדים, with a “specifying ה,” but it does not specify where the “Siddim Valley” is located, Rashi explained that “it was so called because of the many fields (שדות) ... .” (*R. Shmuel El Mashonino*) But it seems to me that Rashi is saying that the proper name of the valley derives from its descriptive name. I.e., the Siddim Valley is its name, and it has no other proper name. (*Nachalas Yaakov*)
+**Many fields were in it.** Since it is written השדים, with a “specifying ה,” but it does not specify where the “Siddim Valley” is located, Rashi explained that “it was so called because of the many fields (שדות) ... .” (*R. Shmuel El Mashonino*) But it seems to me that Rashi is saying that the proper name of the valley derives from its descriptive name. I.e., the Siddim Valley is its name, and it has no other proper name. (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Genesis 14:3:2
@@ -14737,7 +14737,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **שנתבקעו הצורים סביבותיו כו'.** פי' כי מלת הוא מורה שהוא עצמו היה ים לא שנמשך ים לתוכו דא"כ בו ים מבעי ליה:
 
 
-**That the surrounding stones cracked...**[Rashi offers this Midrashic explanation] because הוא ים connotes that it became a sea on its own — not that the sea flowed into it. Otherwise, it should say בו ים.
+**That the surrounding stones cracked...** [Rashi offers this Midrashic explanation] because הוא ים connotes that it became a sea on its own — not that the sea flowed into it. Otherwise, it should say בו ים.
 
 
 ###### Siftei Chakhamim, Genesis 14:5:1
@@ -14748,7 +14748,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **למרדן וכו'.** ר"ל במלת למרדן שלא תפרש המקרא כן שנים עשר שנה עבדו ובשלש עשרה לעבדן מרדו ובארבעה עשרה שנה לעבדן בא כדרלעומר וגו' דא"כ היה לו לומר ובי"ג כמו שנקט אחר כך ובארבע עשרה שנה לכך מפרש למרדן ר"ל דמה שכתיב וי"ג שנה מרדו לא קאי אאותן י"ב שנה דלעיל אלא י"ג שנה בפני עצמן מרדו ועל אותן י"ג שנה אמר אחר כך ובי"ד שנה:
 
 
-**Of their rebellion ...** By saying, “Of their rebellion,” Rashi is telling us that it does *not*mean they served Kedorlaomer for twelve years, and the next year they rebelled, and the next year Kedorlaomer came. For then it should have said ובשלש עשרה שנה, as it says afterwards, ובארבע עשרה שנה. Rather, Rashi is saying that after serving for twelve years, they rebelled for a thirteen year period. And the very next year, i.e., in the fourteenth year, “Kedorlaomer came.”
+**Of their rebellion ...** By saying, “Of their rebellion,” Rashi is telling us that it does *not* mean they served Kedorlaomer for twelve years, and the next year they rebelled, and the next year Kedorlaomer came. For then it should have said ובשלש עשרה שנה, as it says afterwards, ובארבע עשרה שנה. Rather, Rashi is saying that after serving for twelve years, they rebelled for a thirteen year period. And the very next year, i.e., in the fourteenth year, “Kedorlaomer came.”
 
 
 ###### Siftei Chakhamim, Genesis 14:5:2
@@ -14759,7 +14759,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **הם זמזומים.** רוצה לומר דרש"י דייק מדכתיב הכא רפאים ואימים וכתיב גבייהו הזוזים ובפ' אלה הדברים (ב יא) כתיב רפאים ואימים וזמזומים ודאי הזוזים היינו זמזומים:
 
 
-**These are the Zamzumim.**Rashi knows this because it is written here Rephaim and Aimim, and mentions the Zuzim with them — while in Devarim 2:11, it mentions Rephaim, Aimim and Zamzumim. Thus, Zuzim must be Zamzumim.
+**These are the Zamzumim.** Rashi knows this because it is written here Rephaim and Aimim, and mentions the Zuzim with them — while in Devarim 2:11, it mentions Rephaim, Aimim and Zamzumim. Thus, Zuzim must be Zamzumim.
 
 
 ###### Siftei Chakhamim, Genesis 14:6:1
@@ -14770,7 +14770,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **אלא מישור של פארן איל שמו.** דקשה לרש"י והלא על מלת אלוני ממרא (לעיל פסוק יג) נמי מתרגם מישור וא"כ אם חד מינייהו פירושו מישור ודאי השני לא פירושו מישור ל"פ ואומר אני וגו':
 
 
-**But that the plain of Paran was called**איל. Rashi is answering the question: Onkelos translated אלוני (v. 13) as “the plain” of Mamrei. If אלוני means “plain,” how can איל also mean “plain”? Thus Rashi explains, “I maintain that this does not mean...”
+**But that the plain of Paran was called** איל. Rashi is answering the question: Onkelos translated אלוני (v. 13) as “the plain” of Mamrei. If אלוני means “plain,” how can איל also mean “plain”? Thus Rashi explains, “I maintain that this does not mean...”
 
 
 ###### Siftei Chakhamim, Genesis 14:9:1
@@ -14792,7 +14792,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **בארות הרבה היו שם כו'.** דקשה לרש"י למה כפל לשון בארות בארות עו"ק כיון דבארות של חמר היה א"כ למה כתיב ויפלו שמה הל"ל ויטבעו שמה כמ"ש (ירמיה לח ו) ויטבע ירמיהו בטיט. ועו"ק כיון דחמר היה למה לא מתו שם כשטבעו בחמר דהיינו טיט. לכן פי' בארות הרבה שנוטלים משם אדמה לעשות חמר:
 
 
-**There were many pits ...**Rashi is answering the question: Why does it say בארות twice? Another question: If the pits had mortar, why is it written, “They *fell* there”? It should say, “They *sank* there,” as is in Yirmeyahu 38:6: “And Yirmeyahu sank into the cement.” Another question: Since the pits had mortar, why did they not die when they sank into the mortar, which is cement? Thus Rashi explains that there were many pits, and they did not actually contain mortar but provided earth for making mortar.
+**There were many pits ...** Rashi is answering the question: Why does it say בארות twice? Another question: If the pits had mortar, why is it written, “They *fell* there”? It should say, “They *sank* there,” as is in Yirmeyahu 38:6: “And Yirmeyahu sank into the cement.” Another question: Since the pits had mortar, why did they not die when they sank into the mortar, which is cement? Thus Rashi explains that there were many pits, and they did not actually contain mortar but provided earth for making mortar.
 
 
 ###### Siftei Chakhamim, Genesis 14:10:2
@@ -14803,7 +14803,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **ומ"א שהי' כו' למלך סדום שיצא משם כו'.** דק' לו א"כ למה קרא אותן בארות חמר והלא נוטלין כל החמר מהן ובארות חמר משמע שתמיד היו מלאים טיט לכן אמר ומ"א וכו'. [מהרש"ל]:
 
 
-**The Midrashic explanation is ... the King of Sedom escaped ...**Rashi is answering the question: Why are the pits called בארות (lit. “wells”), if they would remove all the [earth for the] mortar from the pits? בארות implies they were always full of cement! Thus Rashi brings the Midrashic explanation. (*Maharshal*)
+**The Midrashic explanation is ... the King of Sedom escaped ...** Rashi is answering the question: Why are the pits called בארות (lit. “wells”), if they would remove all the [earth for the] mortar from the pits? בארות implies they were always full of cement! Thus Rashi brings the Midrashic explanation. (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 14:13:1
@@ -14825,7 +14825,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **שנאמר הנפילים היו בארץ.** רוצה לומר דרפאים היינו ענקים ונפילים הם ג"כ ענקים שהיו בדור המבול והוא נשאר מאותן ענקים שבדור המבול ופי' וישאר אך נח שהיה גונח כדפירש רש"י ואשר אתו מטורח הבהמות ואשר אתו בתיבה:
 
 
-**As is written, “The נפילים were upon the land.” Rashi is saying that רפאים means giants, and the נפילים also were giants who lived in the generation of the Flood. Og was a remnant of the giants who lived in the generation of the Flood. [According to this explanation,] אך נח [previously translated as “only Noach”] means as Rashi explained on 7:23: “He was coughing and spitting blood...” And ואשר אתו (those with him) means: “ ... from the toil and burden of the animals that were *with him* in the ark.”**
+**As is written, “The נפילים were upon the land.”** Rashi is saying that רפאים means giants, and the נפילים also were giants who lived in the generation of the Flood. Og was a remnant of the giants who lived in the generation of the Flood. [According to this explanation,] אך נח [previously translated as “only Noach”] means as Rashi explained on 7:23: “He was coughing and spitting blood...” And ואשר אתו (those with him) means: “ ... from the toil and burden of the animals that were *with him* in the ark.”
 
 
 ###### Siftei Chakhamim, Genesis 14:13:3
@@ -14847,7 +14847,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **כתרגומו וזריז.** והא דפירש רש"י בפרשת בשלח (שמות טו ט) ואין לדחוק ולפרש אריק חרבי מלשון וירק את חניכיו אזדיין בחרבי נראה כוונת רש"י דהכא אי אפשר לפרש אלא לשון זיון מדכתיב את חניכיו רצונו נמי לדחוק ולפרש כל אריק בלשון זיין כדי שלא תקשה שתחלת המחשבה על פירושו מאותן המקראות אבל באמת פשוטו בכל מקום הוא לשון הרקה לבד מהכא וזהו דנקט רש"י בפרשת בשלח ואין לדחוק ולפרש וכו' ודו"ק. ועיין בהרא"ם פירוש אחר:
 
 
-**As the Targum translates: “And he armed.”**[You might ask:] Rashi explained on Shemos 15:9 that [אריק חרבי means, “I will draw My sword,” and he writes:] “Do not make a forced interpretation that אריק חרבי means the same as in וירק את חניכיו, and conveys, “I will arm myself with a sword.” [So why does Rashi here say that it means “to arm”? The answer is:] Rashi is saying here that the term *could* be interpreted everywhere as “to arm” — whereas in our verse this is its only possible interpretation, since it refers to “his trained servants,” [not to a weapon]. Thus Rashi explains אריק in the other verses in a forced way, so we will not immediately object to his interpretation here, citing the other verses. But in truth, it means “to draw” everywhere except for here. Thus Rashi said there: “And do not make a forced interpretation.” (See *Re’m* for a different explanation)
+**As the Targum translates: “And he armed.”** [You might ask:] Rashi explained on Shemos 15:9 that [אריק חרבי means, “I will draw My sword,” and he writes:] “Do not make a forced interpretation that אריק חרבי means the same as in וירק את חניכיו, and conveys, “I will arm myself with a sword.” [So why does Rashi here say that it means “to arm”? The answer is:] Rashi is saying here that the term *could* be interpreted everywhere as “to arm” — whereas in our verse this is its only possible interpretation, since it refers to “his trained servants,” [not to a weapon]. Thus Rashi explains אריק in the other verses in a forced way, so we will not immediately object to his interpretation here, citing the other verses. But in truth, it means “to draw” everywhere except for here. Thus Rashi said there: “And do not make a forced interpretation.” (See *Re’m* for a different explanation)
 
 
 ###### Siftei Chakhamim, Genesis 14:14:2
@@ -14858,7 +14858,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **והוא מנין גימטריא של שמו.** הקשה מהר"ן והא אין מקרא יוצא מידי פשוטו שנאמר שמנה עשר וגו' ותירץ בשם רבינו בחיי כי כל מספר הזה היו בני ביתו ולאחר שנזדרז למלחמה מיעטן וריקנן וצוה שיחזרו כל החוטאים כדין תורה (דברים כ ח) דכתיב מי האיש הירא וגו' ונשאר הוא ואליעזר לבדו: ודאי כל השי"ח הלכו עמו כדי להבהיל המלכים שלא יתחזקו כנגדו ואע"ג דהוא לבדו היה ג"כ מנצח אותם כי אין מעצור לה' מ"מ לקחום כדי להסתיר הנס שיהא לו התחזקות מן הטבע כענין שים לך אורב וגו' (יהושע ח ב) ולכך לקח כמנין אליעזר לרמז שהכל היה בשביל אליעזר. [גור אריה]:
 
 
-**And it is the gematria equivalent of his name**. *R. Noson* asks: Since a verse never leaves its plain meaning [altogether], and it says that there were 318 [men involved, how could Rashi say it was only Eliezer]? He answers, citing Rabbeinu Bechayeh, that the men of Avraham’s household indeed numbered 318. But after Avraham prepared them for war he decreased their number by ordering all the sinners to go back home, in accordance with Torah law (Devarim 20:8): [“And the officers shall continue to speak to the people and say,] ‘What man is there who is fearful ... ’” Thus [in the end], only he and Eliezer remained. But the *Gur Aryeh*writes that all 318 men surely went with him, to frighten the kings so they would not stand strong against him. Avraham alone could have defeated them, as nothing can stop Hashem. But he took them so as to use natural strength and thereby conceal the miracle, as it says (Yehoshua 8:2): “Set yourself an ambush...” And he took the [number of people] that is to the *gematria* of Eliezer, to hint that all [the men came] on account of Eliezer, [so that Avraham would not be only with his faithful servant Eliezer].
+**And it is the gematria equivalent of his name**. *R. Noson* asks: Since a verse never leaves its plain meaning [altogether], and it says that there were 318 [men involved, how could Rashi say it was only Eliezer]? He answers, citing Rabbeinu Bechayeh, that the men of Avraham’s household indeed numbered 318. But after Avraham prepared them for war he decreased their number by ordering all the sinners to go back home, in accordance with Torah law (Devarim 20:8): [“And the officers shall continue to speak to the people and say,] ‘What man is there who is fearful ... ’” Thus [in the end], only he and Eliezer remained. But the *Gur Aryeh* writes that all 318 men surely went with him, to frighten the kings so they would not stand strong against him. Avraham alone could have defeated them, as nothing can stop Hashem. But he took them so as to use natural strength and thereby conceal the miracle, as it says (Yehoshua 8:2): “Set yourself an ambush...” And he took the [number of people] that is to the *gematria* of Eliezer, to hint that all [the men came] on account of Eliezer, [so that Avraham would not be only with his faithful servant Eliezer].
 
 
 ###### Siftei Chakhamim, Genesis 14:14:3
@@ -14869,7 +14869,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **שם תשש כחו שראה וכו'.** דאל"כ וירדוף עד דן ל"ל הרי כתיב וירדפם עד חובה שהוא דן. [קיצור מזרחי]:
 
 
-**There his strength ebbed. For he saw...**[Rashi offers this Midrashic explanation] because it is written later, “He pursued them until Chovah,” which is Dan. If so, why does it need to say here, “And he pursued until Dan”? (*Kitzur Mizrachi*)
+**There his strength ebbed. For he saw...** [Rashi offers this Midrashic explanation] because it is written later, “He pursued them until Chovah,” which is Dan. If so, why does it need to say here, “And he pursued until Dan”? (*Kitzur Mizrachi*)
 
 
 ###### Siftei Chakhamim, Genesis 14:15:1
@@ -14891,7 +14891,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **ומ"א שנחלק הלילה וכו'.** והוא ועבדיו קאי אשל מטה הוא ועבדיו ויכם וירדפם וגו':
 
 
-**The Midrashic explanation is...**[Accordingly,] “He and his servants...” is read with what follows below “ ... attacked them and pursued them.”
+**The Midrashic explanation is...** [Accordingly,] “He and his servants...” is read with what follows below “ ... attacked them and pursued them.”
 
 
 ###### Siftei Chakhamim, Genesis 14:18:1
@@ -14924,7 +14924,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **ויתן לו. אברהם.** דק"ל מי נתן למי ומפרש אברהם נתן לו וכו' ומה טעם נתן לו ולכן פירש לפי שהיה כהן וכו':
 
 
-**He gave him. Avram.**Rashi is answering the question: Who gave to whom? Thus Rashi explains that Avram gave to Sheim. And why did Avram do so? Because Sheim was a Kohein.
+**He gave him. Avram.** Rashi is answering the question: Who gave to whom? Thus Rashi explains that Avram gave to Sheim. And why did Avram do so? Because Sheim was a Kohein.
 
 
 ###### Siftei Chakhamim, Genesis 14:22:1
@@ -14968,7 +14968,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **וענר וחביריו ישבו על הכלים לשמור וכו'.** הוכחתו מדכתיב לעיל (פסוק יג) והוא שוכן באלוני ממרא וגו' וכתיב בתריה (פסוק יד) וישמע אברם וגו' וירדוף וגו' ואלו ענר וחבריו לא קאמר ש"מ שנשארו שם לשמור את הכלים:
 
 
-**Aneir and his friends stayed with the supplies to guard it ...**Rashi knows this because it is written in v. 13, “He [Avram] was living in the Plains of Mamrei the brother of Eshkol and Aneir.” And then it is written (v. 14), “When Avram heard ... he pursued them...” but it does not say Aneir and his friends [joined the pursuit]. Perforce, they remained behind to guard the supplies.
+**Aneir and his friends stayed with the supplies to guard it ...** Rashi knows this because it is written in v. 13, “He [Avram] was living in the Plains of Mamrei the brother of Eshkol and Aneir.” And then it is written (v. 14), “When Avram heard ... he pursued them...” but it does not say Aneir and his friends [joined the pursuit]. Perforce, they remained behind to guard the supplies.
 
 
 ###### Siftei Chakhamim, Genesis 15:5:1
@@ -14979,7 +14979,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **אבל אברהם יש לו בן.** אע"ג שהיה לו ישמעאל בעוד שנקרא אברם דבנך הבא מן העובדי אלילים אינו קרוי בנך (קידושין סח:) ואינו ראוי לירש אותו:
 
 
-**But *Avraham* *will* have a son**. Although he had Yishmael while he was still called Avram, it says in Kiddushin 68b: “Your son from a nonJewess is not called your son.” Therefore, Yishmael could not be his heir.
+**But *Avraham will* have a son**. Although he had Yishmael while he was still called Avram, it says in Kiddushin 68b: “Your son from a nonJewess is not called your son.” Therefore, Yishmael could not be his heir.
 
 
 ###### Siftei Chakhamim, Genesis 15:5:2
@@ -14990,7 +14990,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **וזהו לשון הבטה מלמעלה למטה.** ואם תאמר והא כתיב (במדבר כא ט) והביט אל נחש הנחשת וחי יש לומר דה"פ והביט אליו הנחש והא דכתיב (תהילים לד ו) הביטו אליו ונהרו דגם זה מלמטה למעלה וי"ל מלא כל הארץ כבודו. [מצאתי]: והרא"ם פי' דה"פ אין הבטה האמור פה אלא מלמעלה למטה:
 
 
-**This explains the use of the term**הבטה**: from above to below**. You might ask: If so, why does it say (Bamidbar 21:9), “He would look (והביט) upon the copper snake and live,” [although he was lower than the snake]? The answer is: It means the *copper snake* would “look” upon him. And why is it written (Tehillim 34:6), “They looked (הביטו) to Him and became radiant,” which is from below to above? The answer is: Hashem is found everywhere. (*source unknown*) But *Re’m* explains: Rashi is saying that the הבטה mentioned *here* is from above to below, [but not everywhere else].
+**This explains the use of the term** הבטה**: from above to below**. You might ask: If so, why does it say (Bamidbar 21:9), “He would look (והביט) upon the copper snake and live,” [although he was lower than the snake]? The answer is: It means the *copper snake* would “look” upon him. And why is it written (Tehillim 34:6), “They looked (הביטו) to Him and became radiant,” which is from below to above? The answer is: Hashem is found everywhere. (*source unknown*) But *Re’m* explains: Rashi is saying that the הבטה mentioned *here* is from above to below, [but not everywhere else].
 
 
 ###### Siftei Chakhamim, Genesis 15:6:1
@@ -15012,7 +15012,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **הקב"ה חשבה לאברהם וכו'.** פי' דמלת ויחשבה וגו' שבה אל הש"י ומלת לו שבה אל אברהם לא שמלת ויחשבה שבה אל אברהם ומלת לו שבה אל הש"י והוכחתו כי מלת צדקה אינה נופל אלא מהגדול להקטן שהגדול מתחסד עם הקטן ולא מהקטן אל הגדול. [רא"ם]: אמר זה לפי שאם היה חוזר לאברהם פשיטא שאפי' שלא היה רואה במזלו שאינו מוליד היה מחשבה לצדקה ולא שהיה ראוי לכך כ"ש שמזלו מנגד לו לזה אמר הקב"ה וכו'. [רי"ק]:
 
 
-**God considered it for Avram...**Rashi is explaining that Hashem accounted צדקה to Avram, not Avram to Hashem. Rashi knows this because the greater one grants צדקה and חסד to the lesser one, not the reverse. (*Re’m*) [Alternatively,] Rashi knows this because if it meant that Avram accounted צדקה to Hashem, it would be obvious. For even if he did not see in the stars that he will be childless, he would still consider [having children] a צדקה, and would not say that he deserved it — all the more so that the stars were against it. This is why Rashi explains that “God considered it for Avram.” (*R. Yaakov Kenizal*)
+**God considered it for Avram...** Rashi is explaining that Hashem accounted צדקה to Avram, not Avram to Hashem. Rashi knows this because the greater one grants צדקה and חסד to the lesser one, not the reverse. (*Re’m*) [Alternatively,] Rashi knows this because if it meant that Avram accounted צדקה to Hashem, it would be obvious. For even if he did not see in the stars that he will be childless, he would still consider [having children] a צדקה, and would not say that he deserved it — all the more so that the stars were against it. This is why Rashi explains that “God considered it for Avram.” (*R. Yaakov Kenizal*)
 
 
 ###### Siftei Chakhamim, Genesis 15:6:3
@@ -15023,7 +15023,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **באיזה זכות יתקיימו בה.** וכך פירוש של קרא אדע במה אירשנו כלומר בשביל איזה זכות: כתב הרא"ם אבל איני יודע איך יתיישב לפי זה והאמין בה' וגו' כי תפול הקושיא דלעיל איך לא יאמין בנבואתו הוא בעצמו ותירץ שהאמין שיזכה בזרע ולא נשארה בו מבוכה משא"כ בירושת הארץ שנשאר נבוך באיזה זכות יתקיימו בה. ול"נ דגבי זרעו האמין שיתקיים זרעו אף שלא יהיה בהם שום זכות וכמו שדרשו ואת הצפור לא בתר (להלן פסוק י) רמז לישראל שיתקיימו לעולם (רש"י שם) וכמו דכתיב (דברים לב כג) חצי אכלה בם ודרשו רז"ל (סוטה ט.) חצי כלין וכו' אבל בירושת הארץ אע"פ שהאמין שירשוה אבל אם יתקיים בידם היה ספק אצלו באיזו זכות יתקיים בידם כי לא היה יודע אם יהיה להם זכות בידם אף על פי שהיה יודע שעל כל פנים ירשוה אף שלא יהיה להם זכות כי כדאי זכות אבות שירשו את הארץ וכמו שפירש"י בתחלת פרשת וארא לכן אמר במה אדע וגו' ודו"ק. [נ"ל]:
 
 
-**By what merit will they remain in it?**Accordingly, that verse is understood as if it said אדע במה אירשנה —“Let me know by what merit I shall inherit it.” The *Re’m* writes: According to this explanation, I do not know how Rashi will explain והאמין בה', for the [original] question stands: would we think that Avram might not believe in his own prophecy? The *Re’m* answers: Avram believed he would have children, without puzzling over it. But he puzzled over inheriting the land — by what merit will his descendants remain in it? But it seems to me [the answer is]: He believed his children would continue to exist even without merit, for v. 10 says, “The bird, however, he did not split.” And Rashi comments there, citing *Chazal*: “This signifies that Israel will exist forever.” Similarly it is written (Devarim 32:23), “I will use up My arrows on them,” and *Chazal* comment (Sotah 9a): “My arrows may come to an end, but Israel will not come to an end.” Whereas for the Land, he believed they would [initially] inherit it, because the merit of their forefathers would be sufficient for this, as Rashi says at the beginning of Parshas Va’eira. But he had doubt whether they would have the merit to keep it. Thus he said, “How will I know?” I.e., by what merit will my descendants keep the Land?
+**By what merit will they remain in it?** Accordingly, that verse is understood as if it said אדע במה אירשנה —“Let me know by what merit I shall inherit it.” The *Re’m* writes: According to this explanation, I do not know how Rashi will explain והאמין בה', for the [original] question stands: would we think that Avram might not believe in his own prophecy? The *Re’m* answers: Avram believed he would have children, without puzzling over it. But he puzzled over inheriting the land — by what merit will his descendants remain in it? But it seems to me [the answer is]: He believed his children would continue to exist even without merit, for v. 10 says, “The bird, however, he did not split.” And Rashi comments there, citing *Chazal*: “This signifies that Israel will exist forever.” Similarly it is written (Devarim 32:23), “I will use up My arrows on them,” and *Chazal* comment (Sotah 9a): “My arrows may come to an end, but Israel will not come to an end.” Whereas for the Land, he believed they would [initially] inherit it, because the merit of their forefathers would be sufficient for this, as Rashi says at the beginning of Parshas Va’eira. But he had doubt whether they would have the merit to keep it. Thus he said, “How will I know?” I.e., by what merit will my descendants keep the Land?
 
 
 ###### Siftei Chakhamim, Genesis 15:9:1
@@ -15034,7 +15034,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **רמז לשעיר הנעשה בפנים כו'.** כתב הרא"ם אע"פ שאינה באה לכפרת כל ישראל דומיא דפרים ושעירים דלעיל מ"מ מאחר שהיה באה על כל חוטא מישראל כפרת כל ישראל מקרי: ולי נראה משום דאין צדיק בארץ אשר יעשה טוב ולא יחטא מש"ה כפרת כל ישראל מקרי:
 
 
-**Symbolic of the goat that is offered inside...**[The individual’s sin offering] does not come to atone for all of Israel as do the other bulls and goats mentioned. Yet, since it can be brought by anyone who sins, it is considered as atonement for all of Israel. (*Re’m*) But it seems to me that it serves as atonement for all of Israel because there is no one who is completely righteous, who does only good and never sins, [therefore it is considered as atonement for all of Israel.]
+**Symbolic of the goat that is offered inside...** [The individual’s sin offering] does not come to atone for all of Israel as do the other bulls and goats mentioned. Yet, since it can be brought by anyone who sins, it is considered as atonement for all of Israel. (*Re’m*) But it seems to me that it serves as atonement for all of Israel because there is no one who is completely righteous, who does only good and never sins, [therefore it is considered as atonement for all of Israel.]
 
 
 ###### Siftei Chakhamim, Genesis 15:11:1
@@ -15045,7 +15045,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **על על הבתרים.** אמר זה לפי שפגר לא נקרא אלא בעל חי שהוא שלם וכאן לא היו שלמים לפי שבתר אותם בתוך לז"א הפגרים הבתרים. וכונת הרב שלא נאמר שירד העיט גם על הצפור ונראה שיבא לכלות גם לישראל לפי שהצפור הוא רמז לישראל. לז"א הבתרים רמז לאומות. [רי"ק]:
 
 
-**On the pieces.**Rashi explains this because the term פגרים usually refers to complete bodies, while here the bodies were split into two. Therefore Rashi says that here הפגרים means “the pieces.” Rashi is thereby telling us that the vultures did not descend also on the birds, [which were not split]. For that would make it seem as if Israel too would be annihilated as the birds symbolize Yisrael [see Rashi on v. 10]. Thus Rashi explains that הבתרים means the [split] pieces, which symbolize the nations [*ibid*]. (*R. Yaakov Kenizal*)
+**On the pieces.** Rashi explains this because the term פגרים usually refers to complete bodies, while here the bodies were split into two. Therefore Rashi says that here הפגרים means “the pieces.” Rashi is thereby telling us that the vultures did not descend also on the birds, [which were not split]. For that would make it seem as if Israel too would be annihilated as the birds symbolize Yisrael [see Rashi on v. 10]. Thus Rashi explains that הבתרים means the [split] pieces, which symbolize the nations [*ibid*]. (*R. Yaakov Kenizal*)
 
 
 ###### Siftei Chakhamim, Genesis 15:13:1
@@ -15056,7 +15056,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **שחי קהת אחר לידת עמרם וכו'.** וגם השנים שהיו לקהת קודם שירד למצרים וא"כ הואיל ולא היה השעבוד ארבע מאות שנה למה כתיב ועבדום וענו אותם ארבע מאות שנה וע"כ דארבע מאות שנה קאי אגר יהיה זרעך בארץ לא להם דהרי משנולד יצחק היו כגרים בשאר ארצות כדכתיב (ע"פ בראשית כו ו) ויגר יצחק שהוא לשון גירות ולא קאי על ועבדום וענו אותם דעבדות לא היה אלא רד"ו שנה אבל הגירות היה משנולד יצחק:
 
 
-**That Kehos lived after Amram’s birth ...**Also, [you must subtract] Kehos’s years before he descended to Egypt. Since the enslavement itself was not 400 years, we are forced to say that “for four hundred years” refers to “your descendants will be foreigners in a land that is not theirs,” rather than to “they will enslave them and oppress them.” Indeed, from the time Yitzchok was born, they were as foreigners in various lands, as it is written (Bereishis**26:6): “Yitzchok settled in Gerar.” [And there are many verses that] use the term ויגר, which connotes being a foreigner. Although the enslavement was only for 210 years, they were foreigners from the time Yitzchok was born.
+**That Kehos lived after Amram’s birth ...** Also, [you must subtract] Kehos’s years before he descended to Egypt. Since the enslavement itself was not 400 years, we are forced to say that “for four hundred years” refers to “your descendants will be foreigners in a land that is not theirs,” rather than to “they will enslave them and oppress them.” Indeed, from the time Yitzchok was born, they were as foreigners in various lands, as it is written (Bereishis 26:6): “Yitzchok settled in Gerar.” [And there are many verses that] use the term ויגר, which connotes being a foreigner. Although the enslavement was only for 210 years, they were foreigners from the time Yitzchok was born.
 
 
 ###### Siftei Chakhamim, Genesis 15:13:2
@@ -15067,7 +15067,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **ולא נאמר בארץ מצרים כו'.** ולכך כתיב בארץ לא להם שהרי לא באו מיד למצרים אלא בסוף ימי יעקב:
 
 
-**It does not state, “In the Land of Egypt” ...**Rather it is written, “In a land that is not theirs” — as they [resided in various lands that were not theirs and] did not descend to Egypt until the end of Yaakov’s life.
+**It does not state, “In the Land of Egypt” ...** Rather it is written, “In a land that is not theirs” — as they [resided in various lands that were not theirs and] did not descend to Egypt until the end of Yaakov’s life.
 
 
 ###### Siftei Chakhamim, Genesis 15:14:1
@@ -15078,7 +15078,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **וגם לרבות ד' מלכיות כו'.** והם מרומזים בפסוק דלמעלה (פסוק יב) והנה אימה חשיכה גדולה נופלת עליו אימה זו בבל. חשיכה זו מדי שחשכה עיניהם של ישראל בצום ובתענית. גדולה זו יון. נופלת זו אדום:
 
 
-וגם**includes the Four Kingdoms...** They were hinted to above in v. 12: והנה אימה חשיכה גדולה נופלת עליו. אימה is Bavel. חשיכה is Medai, who darkened Israel’s eyes by [causing them] to fast. גדולה is Greece, and נופלת is Edom [i.e., Rome].
+וגם **includes the Four Kingdoms...** They were hinted to above in v. 12: והנה אימה חשיכה גדולה נופלת עליו. אימה is Bavel. חשיכה is Medai, who darkened Israel’s eyes by [causing them] to fast. גדולה is Greece, and נופלת is Edom [i.e., Rome].
 
 
 ###### Siftei Chakhamim, Genesis 15:14:2
@@ -15089,7 +15089,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **בעשר מכות.** לאפוקי דין כמשמעו כי לא מצינו שעמד עמהם בדין:
 
 
-**With ten plagues.**As opposed to with actual judgment, for it does not say anywhere that Hashem judged them.
+**With ten plagues.** As opposed to with actual judgment, for it does not say anywhere that Hashem judged them.
 
 
 ###### Siftei Chakhamim, Genesis 15:14:3
@@ -15122,7 +15122,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **אביו עובד עבודה זרה והוא מבשרו שיבא אליו כו'.** בניחותא ולא בתמי' מדלא אמר בתר הכי אלא למדך וכו'. [מהרש"ל]:
 
 
-**His father was an idol-worshipper and He foretells that he will join him ...**This is a statement, not a rhetorical question. For Rashi does not say afterwards, “*Rather,*this teaches you ... (*Maharshal*)
+**His father was an idol-worshipper and He foretells that he will join him ...** This is a statement, not a rhetorical question. For Rashi does not say afterwards, “*Rather,* this teaches you ... (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 15:15:3
@@ -15155,7 +15155,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **כמו ויהי הם מריקים שקיהם כו'.** רצונו לפרש למה כתיב ויהי לשון זכר והשמש לשון נקבה. מדכתיב באה היה ליה למכתב ותהי השמש. ומתרץ וה"פ ויהי דבר זה השמש באה וגו' מלת ויהי קאי אדבר זה וכמו כן ויהי הם מריקים וגו' כאילו אמר ויהי דבר זה שהם מריקים:
 
 
-**This is similar to**ויהי הם מריקים שקיהם**...** Rashi is answering the question: Why is it written ויהי, masculine? שמש is feminine, as it is written באה, thus it should say ותהי השמש. Rashi answers that it means, “This thing happened (ויהי דבר זה), that the sun set.” So ויהי refers to [the implied phrase] דבר זה, similar to (Bereishis 42:35) ויהי הם מריקים שקיהם , which means: “This thing happened (ויהי דבר זה), that they were emptying their sacks.”
+**This is similar to** ויהי הם מריקים שקיהם **...** Rashi is answering the question: Why is it written ויהי, masculine? שמש is feminine, as it is written באה, thus it should say ותהי השמש. Rashi answers that it means, “This thing happened (ויהי דבר זה), that the sun set.” So ויהי refers to [the implied phrase] דבר זה, similar to (Bereishis 42:35) ויהי הם מריקים שקיהם , which means: “This thing happened (ויהי דבר זה), that they were emptying their sacks.”
 
 
 ###### Siftei Chakhamim, Genesis 15:20:1
@@ -15199,7 +15199,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **לרוח הקודש שבה.** הוכחתו מדכתיב לקול שרי היה לו לכתוב לשרי אלא ה"פ לקול הבא לשרי דהיינו רוח הקודש:
 
 
-**To the prophecy that was within her.**Rashi knows this because it is written, “To the *voice* of Sarai,” rather than just, “To Sarai.” Thus it means [that Avraham listened] to the voice that came *to* Sarai, i.e., her prophecy.
+**To the prophecy that was within her.** Rashi knows this because it is written, “To the *voice* of Sarai,” rather than just, “To Sarai.” Thus it means [that Avraham listened] to the voice that came *to* Sarai, i.e., her prophecy.
 
 
 ###### Siftei Chakhamim, Genesis 16:3:1
@@ -15232,7 +15232,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **מביאה ראשונה.** וא"ת מנ"ל לרש"י וי"ל מדכתיב ויבא אל הגר ותהר הי' לו לכתוב ויבא אליה ותהר הגר ל"ל אלא למדרש שהיתה עוד שמה הגר ותהר הא כיצד אלא נתעברה מביאה ראשונה משא"כ שאר נשים שאין מתעברין כלומר שנעשה לה נס דהא אין אשה מתעברת מביאה ראשונה אלא ע"י נס וק"ל ודלא כהרא"ם שפי' שלטה בעצמה ומיעכה באצבעה ונשרו בתוליה:
 
 
-**From the first marital union**. You might ask: How does Rashi know this? The answer is: Because it is written, “He came to *Hagar* and she conceived,” rather than simply, “He came to *her* and she conceived.” It says “Hagar” to indicate that she was still being called Hagar when she conceived. That is, she conceived from the very first union. But other women do not so conceive [from he first union], and Hagar’s conception from the first union was a miracle. This is preferable to *Re’m’s*explanation that she [previously had] taken action and deflowered herself [thus allowing her to conceive].
+**From the first marital union**. You might ask: How does Rashi know this? The answer is: Because it is written, “He came to *Hagar* and she conceived,” rather than simply, “He came to *her* and she conceived.” It says “Hagar” to indicate that she was still being called Hagar when she conceived. That is, she conceived from the very first union. But other women do not so conceive [from he first union], and Hagar’s conception from the first union was a miracle. This is preferable to *Re’m’s* explanation that she [previously had] taken action and deflowered herself [thus allowing her to conceive].
 
 
 ###### Siftei Chakhamim, Genesis 16:4:2
@@ -15276,7 +15276,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **כל בינך שבמקרא חסר וזה מלא.** ר"ל יו"ד שנייה והכ"ף נקוד בקמ"ץ והנו"ן בשו"א שהיא נוכח הזכר וכאן ששם יו"ד בין הנו"ן ובין הכ"ף קרי ביה ביניך הנו"ן בצר"י כי יו"ד הנח מורה על הצר"י והכ"ף נקוד בשו"א שהוא נוכח לנקבה ויהי' לנוכח הגר שאף להגר אמרה כן וכו':
 
 
-**Every ביניך that appears in Scripture is lacking but, here, it is “full.”**Meaning, [usually] it is written בֵּינְךָ, second-person masculine. But here it is written ביניך, which may be read בֵינֵיךְ, second-person feminine, addressing Hagar. I.e., Sarah was speaking to Hagar as well.
+**Every ביניך that appears in Scripture is lacking but, here, it is “full.”** Meaning, [usually] it is written בֵּינְךָ, second-person masculine. But here it is written ביניך, which may be read בֵינֵיךְ, second-person feminine, addressing Hagar. I.e., Sarah was speaking to Hagar as well.
 
 
 ###### Siftei Chakhamim, Genesis 16:8:1
@@ -15287,7 +15287,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **איה המקום שתאמר עליו כו'.** דאל"כ האי אי מזה מאיזה מבעיא ליה כי המ"ם בתחילת התיבה מורה על השאלה כמו מאין תבא (שופטים יז ט):
 
 
-**Where is the place about which you can say ...**Otherwise it should say מאיזה, and the מ at the beginning of the word would indicate a question, as in (Shoftim 17:9): מאין תבוא, “From where do you come?”
+**Where is the place about which you can say ...** Otherwise it should say מאיזה, and the מ at the beginning of the word would indicate a question, as in (Shoftim 17:9): מאין תבוא, “From where do you come?”
 
 
 ###### Siftei Chakhamim, Genesis 16:11:1
@@ -15309,7 +15309,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **כמו ויולדת כו'.** הלמ"ד והדל"ת בסגו"ל כו' שהוא בינוני ואל תתמה על השו"א שתחת התי"ו כי כמוהו יושבת בלבנון מקוננת בארזים (ירמיהו כב כג) שהם ג"כ בינוני ונקוד שו"א תחת התי"ו:
 
 
-**As if it were written**ויולדת**...**I.e., יוֹלֶדֶת, which is present tense. [Rashi is saying:] Do not be surprised by the שוא under the ת, for it is similar to (Yirmeyahu 22:23):יושבת בלבנון מקוננת בארזים, which also are present tense, and have a שוא under the ת.
+**As if it were written** ויולדת**...** I.e., יוֹלֶדֶת, which is present tense. [Rashi is saying:] Do not be surprised by the שוא under the ת, for it is similar to (Yirmeyahu 22:23):יושבת בלבנון מקוננת בארזים, which also are present tense, and have a שוא under the ת.
 
 
 ###### Siftei Chakhamim, Genesis 16:11:3
@@ -15320,7 +15320,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **צווי הוא וכו'.** ר"ל אע"פ שנקוד וקראת ולא נקוד בשו"א תחת התי"ו מ"מ לשון ציווי הוא כמו שאמר לזכר וקראת:
 
 
-**This is a command ...**I.e., although it is written וְקָרָאת without a שוא under the ת, it still is a command, just as one would say וְקָרָאתָ when addressing a male.
+**This is a command ...** I.e., although it is written וְקָרָאת without a שוא under the ת, it still is a command, just as one would say וְקָרָאתָ when addressing a male.
 
 
 ###### Siftei Chakhamim, Genesis 16:12:1
@@ -15364,7 +15364,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **להודיע שהי' בן י"ג שנה כו'.** שהרי אברהם היה בן צ"ט כשמל אותו וכשנולד היה בן פ"ו שנה. ואם תאמר והא לקמן (יז כה) בהדיא כתב וישמעאל בנו בן שלש עשרה שנה וי"ל דמשום הכי נכפל ללמד שהכתוב עצמו מעיד על זה שעשה זה משום מצות השם ולא משום יראת אביו שהכריחו לזה. וק"ל נ"ל: ומהרא"י תירץ דמההוא לא הוה שמעינן דהי' בן י"ג שנה מעת לעת דזהו שיעור ימי גדולתו ומשום הכי לא עיכב ומהאי קרא שמעינן שפיר:
 
 
-**To let us know that he was thirteen years old ...**For Avraham was 99 when he circumcised Yishmael, and he was 86 when Yishmael was born. You might ask: [If the reason is as Rashi says,] why is it expressly written, “And his son Yishmael was 13 years old when he circumcised...” (17:25)? The answer is: Scripture repeats it to emphasize that Yishmael circumcised himself because of Hashem’s mitzvah, not from fear of his father who obliged him to do it. But the *Mahara’i* answers: We would not know from v. 17:25 that Yishmael was a full 13 years old, which is the age of attaining maturity, [for it could mean he was just over 12, and thus still a minor,] and that is why he did not resist. But the verse here makes the point clear.
+**To let us know that he was thirteen years old ...** For Avraham was 99 when he circumcised Yishmael, and he was 86 when Yishmael was born. You might ask: [If the reason is as Rashi says,] why is it expressly written, “And his son Yishmael was 13 years old when he circumcised...” (17:25)? The answer is: Scripture repeats it to emphasize that Yishmael circumcised himself because of Hashem’s mitzvah, not from fear of his father who obliged him to do it. But the *Mahara’i* answers: We would not know from v. 17:25 that Yishmael was a full 13 years old, which is the age of attaining maturity, [for it could mean he was just over 12, and thus still a minor,] and that is why he did not resist. But the verse here makes the point clear.
 
 
 ###### Siftei Chakhamim, Genesis 17:1:1
@@ -15386,7 +15386,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **אף זה צווי אחר ציווי היה שלם וכו'.** רוצה לומר דהא כתיב התהלך לפני ואם כן והיה תמים ל"ל ומפרש דאף זה פירושו תעשה דציווי אחר ציווי הוא כלומר היה שלם בכל נסיונותי:
 
 
-**This, too, is an imperative following an imperative, “Be perfect...”**[Rashi is answering the question:] Since it is already written, “Walk before Me,” what was added by, “And be perfect”? Rashi explains that this, too, is a command. It is one imperative following another, saying: “Be perfect in all My tests.”
+**This, too, is an imperative following an imperative, “Be perfect...”** [Rashi is answering the question:] Since it is already written, “Walk before Me,” what was added by, “And be perfect”? Rashi explains that this, too, is a command. It is one imperative following another, saying: “Be perfect in all My tests.”
 
 
 ###### Siftei Chakhamim, Genesis 17:1:3
@@ -15397,7 +15397,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **עכשיו אתה חסר ה' אברים וכו'.** כתב הרא"ם הם האיברים המסרסרים העבירות ואין מסורים ביד אדם ומרוב צדקתו מסרם בידו דכתיב (ש"א ב ט) רגלי חסידיו ישמור כשאדם מתגבר על יצרו סוף שהקב"ה מסרו בידו עכ"ל:
 
 
-**Now you are lacking five organs ...** The *Re’m* writes: These organs, over which a person lacks full control, lead him to sin. But because of Avraham’s great righteousness, Hashem gave him control over them. For it is written (Shmuel I, 2:9), “The feet of His pious ones He will guard”: when one overcomes one’s *yetzer hara,* in the end Hashem gives one full control over it [see *Yoma*38b].
+**Now you are lacking five organs ...** The *Re’m* writes: These organs, over which a person lacks full control, lead him to sin. But because of Avraham’s great righteousness, Hashem gave him control over them. For it is written (Shmuel I, 2:9), “The feet of His pious ones He will guard”: when one overcomes one’s *yetzer hara,* in the end Hashem gives one full control over it [see *Yoma* 38b].
 
 
 ###### Siftei Chakhamim, Genesis 17:1:4
@@ -15441,7 +15441,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **הדר בחוצה לארץ כמי שאין לו אלוה.** כתב מהר"ן לפי שא"י נחלת ה' ולקחה לחלקו כמבואר בכמה פסוקים וחוץ לארץ חלק לשרים ולכך כל הדר בחו"ל דומה כאילו הוציא את עצמו מתחת רשותו של הקב"ה כביכול. וכך הם דברי הגור אריה:
 
 
-**But, one who resides outside Eretz Yisrael is like someone who has no God.**R. Noson writes: This is because Eretz Yisrael is Hashem’s inheritance. He took it as His portion, as it says in a number of verses; the other lands were apportioned to the archangels. Thus, whoever resides in other lands is considered as though he has removed himself from Hashem’s domain, so to speak. And these are the words of *Gur Aryeh*.
+**But, one who resides outside Eretz Yisrael is like someone who has no God.** R. Noson writes: This is because Eretz Yisrael is Hashem’s inheritance. He took it as His portion, as it says in a number of verses; the other lands were apportioned to the archangels. Thus, whoever resides in other lands is considered as though he has removed himself from Hashem’s domain, so to speak. And these are the words of *Gur Aryeh*.
 
 
 ###### Siftei Chakhamim, Genesis 17:10:1
@@ -15452,7 +15452,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **כמו להמול וכו'.** אע"פ שהוא לשון ציווי א"א שהוא ציווי שהרי כתיב אחריו ונמלתם:
 
 
-As if it were written להמול**...**[I.e.,] although it is in the imperative form, it cannot be a command. For the next verse states [the command]: “You shall circumcise...”
+As if it were written להמול **...** [I.e.,] although it is in the imperative form, it cannot be a command. For the next verse states [the command]: “You shall circumcise...”
 
 
 ###### Siftei Chakhamim, Genesis 17:11:1
@@ -15463,7 +15463,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **כמו ומלתם וכו'.** כלומר שאע"פ שמשמעותו אינו לשון ציווי מ"מ ציווי היא:
 
 
-**As ומלתם ...**I.e., although it is not in the imperative form, it is a command.
+**As ומלתם ...** I.e., although it is not in the imperative form, it is a command.
 
 
 ###### Siftei Chakhamim, Genesis 17:11:2
@@ -15474,7 +15474,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **אבל ימול לשון יפעל.** כלומר שהוא הנימול עצמו לא המל את אחרים כמו ונמלתם שאם כן יחסר בקרא הפועל:
 
 
-**But ימול is the form יִפָrֵל. I.e., [it is the passive form,] referring to the one who is being circumcised, not the circumciser, as in ונמלתם. Otherwise the verse would be lacking the active party.**
+**But ימול is the form יִפָrֵל.** I.e., [it is the passive form,] referring to the one who is being circumcised, not the circumciser, as in ונמלתם. Otherwise the verse would be lacking the active party.
 
 
 ###### Siftei Chakhamim, Genesis 17:11:3
@@ -15485,7 +15485,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **כמו יעשה יאכל.** יאכל יעשה בצר"י תחת היו"ד:
 
 
-**As in יעשה יאכל.**The words יעשה יאכל are vocalized with a צירי under the י.
+**As in יעשה יאכל.** The words יעשה יאכל are vocalized with a צירי under the י.
 
 
 ###### Siftei Chakhamim, Genesis 17:13:1
@@ -15507,7 +15507,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **שיש יליד בית נמול לאחד.** רוצה לומר ליום א' כמו שמפורש שם כשלקחו שנים שפחה מעוברת זה שפחה וזה עוברה:
 
 
-**There is a יליד בית that is circumcised on the first. I.e., on the first day. This case is explained in Shabbos 135b: Two people jointly bought a pregnant maidservant. One bought the maidservant herself, and the other, the embryo. [Note: This entry relates to a phrase that was once printed in Rashi’s commentary.]**
+**There is a יליד בית that is circumcised on the first**. I.e., on the first day. This case is explained in Shabbos 135b: Two people jointly bought a pregnant maidservant. One bought the maidservant herself, and the other, the embryo. [Note: This entry relates to a phrase that was once printed in Rashi’s commentary.]
 
 
 ###### Siftei Chakhamim, Genesis 17:13:3
@@ -15529,7 +15529,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **למד שהמילה באותו מקום שהוא ניכר וכו'.** דאל"כ זכר ל"ל. [רא"ם]: ול"נ דה"פ דהל"ל וזכר ערל אלא ודאי להכי לא כתיב וזכר ערל משום דהוא משמע שהציווי הוא לזכר ולא לנקבה ואע"פ שהמצוה שייך גם גבי נקבה ולא להורות מקום הערלה אבל השתא דכתיב וערל זכר משמע דבעי להורות מקום הערלה וה"פ שהערלה היא במקום שמבדיל בין זכר לנקבה. [נח"י] וע"ש:
 
 
-**Teaches that circumcision is where there is a distinction** ... The *Re’m*writes: Otherwise, why does it say זכר? But it seems to me that Rashi’s proof is as follows: It should have said וזכר ערל, but did not, because that would imply the command is directed to males, not to females — even though the command could be relevant to females as well. In that case, the verse would not come to teach the place of circumcision. But since it is written וערל זכר, it implies that the verse is indeed teaching the place of circumcision, and telling us that the ערלה is in the place that distinguishes between male and female. (*Nachalas Yaakov*)
+**Teaches that circumcision is where there is a distinction** ... The *Re’m* writes: Otherwise, why does it say זכר? But it seems to me that Rashi’s proof is as follows: It should have said וזכר ערל, but did not, because that would imply the command is directed to males, not to females — even though the command could be relevant to females as well. In that case, the verse would not come to teach the place of circumcision. But since it is written וערל זכר, it implies that the verse is indeed teaching the place of circumcision, and telling us that the ערלה is in the place that distinguishes between male and female. (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Genesis 17:14:2
@@ -15551,7 +15551,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **ומה היא הברכה שחזרה לנערותיה וכו'.** דאל"כ מאי וברכתי אותה ואח"כ וגם נתתי לך ממנה בן אלא ודאי קאי על הברכה שקודם לכן הוא הנערות:
 
 
-**What is this blessing? She reverted to her youthfulness ...**Otherwise, why does it say, “I will bless her,” and only then, “And I will also give you a son through her”? Perforce, “I will bless her” refers to the blessing that comes before [having children]: which is youthfulness.
+**What is this blessing? She reverted to her youthfulness ...** Otherwise, why does it say, “I will bless her,” and only then, “And I will also give you a son through her”? Perforce, “I will bless her” refers to the blessing that comes before [having children]: which is youthfulness.
 
 
 ###### Siftei Chakhamim, Genesis 17:16:2
@@ -15584,7 +15584,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **בימי אברהם נתמעטו השנים כבר וכו'.** כתב הרא"ם לא הבנותי דבריו בזה כי אע"פ שנתמעטו השנים בימי אברהם עדיין הקושיא במקומה עומדת שלא היה לו לתמוה על זה כי יחס הק' אל קע"ה שהם שנותיו של אברהם כיחס הת"ק אל תתק"נ שהם שנותיו של נח בקרוב וכו' והאריך בקושיא. ונראה כי עיקר תמיהת אברהם היה על שהיו שניהם זקנים דאפשר שיוליד זקן עם אשתו ילדה אבל ששניהם זקנים וילדו הוא דבר תמוה ובזה יתיישב קושית הרא"ם ודו"ק. ועוד הקשה מה פריך רש"י מנח והרי גבי נח על פי הגזירה היתה שנסתמו מעיינו כדי שלא יוליד בן שיגיע לעונשין קודם למבול יש לומר כי לא היה בגזירה אלא שנסתם מעיינו אבל מה שהוליד אחר ה' מאות שנה לא בגזירה היה אלא בטבע ודו"ק:
 
 
-**In the days of Avraham, life was already shorter ...**[Rashi is answering the question:] Why was Avraham surprised that Sarah should give birth at 90?] The *Re’m* writes: I do not understand Rashi’s answer. Although life was shorter in Avraham’s days, the question stands: Avraham’s age of 100 when compared to his lifespan of 175 is about the same as an age of 500 when compared to Noach’s lifespan of 950. Thus, Avraham should not have been surprised. The *Re’m*elaborated on this difficulty. But it seems to me that Avraham’s surprise was because they both were old. An elderly man can beget children if his wife is young, whereas if they both are elderly it is surprising. This resolves the *Re’m’s* difficulty. The *Re’m*also asks: Why did Rashi base his question on Noach? Noach [was different, because] Hashem decreed that he should not be able to beget children, so that his [oldest] son would not reach punishable age before the Flood. The answer is: Hashem decreed only that he should not beget [until then]. But the fact that he was able to beget at 500 was natural.
+**In the days of Avraham, life was already shorter ...** [Rashi is answering the question:] Why was Avraham surprised that Sarah should give birth at 90?] The *Re’m* writes: I do not understand Rashi’s answer. Although life was shorter in Avraham’s days, the question stands: Avraham’s age of 100 when compared to his lifespan of 175 is about the same as an age of 500 when compared to Noach’s lifespan of 950. Thus, Avraham should not have been surprised. The *Re’m* elaborated on this difficulty. But it seems to me that Avraham’s surprise was because they both were old. An elderly man can beget children if his wife is young, whereas if they both are elderly it is surprising. This resolves the *Re’m’s* difficulty. The *Re’m* also asks: Why did Rashi base his question on Noach? Noach [was different, because] Hashem decreed that he should not be able to beget children, so that his [oldest] son would not reach punishable age before the Flood. The answer is: Hashem decreed only that he should not beget [until then]. But the fact that he was able to beget at 500 was natural.
 
 
 ###### Siftei Chakhamim, Genesis 17:17:3
@@ -15595,7 +15595,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **שמהרו תולדותיהן בני ס' ובני ע'.** פירוש כי בתחלה לא היו ראוין להוליד מיד אלא לאחר ק' שנים כי באותן שנים היה בן מאה נער כבן י"ג עכשיו ואחר כך נתמעטו השנים והתחילו להוליד לשלשים שנה ומה שהוליד אברהם שהי' בן ק' שנה ל"ק מידי כי עיקר התימא הוא שזקן שנחלש הטבע שלא יוליד עם זקנה ובזה יתורצו כל תמיהות הרא"ם ודו"ק. וכעין זה מצאתי בשם מהרש"ל:
 
 
-**Who gave birth at the early age of 60-70.**Meaning: Previously, people could not have children until age 100, for in those days a 100-year-old was still a youth, like today’s 13-year-old. Then their lifespan shortened and they began to have children at 30. The fact that Avraham begat at 100 does not raise any question. The astonishment is mainly over the fact that an elderly man who had become weak and an elderly woman would beget children. This answers all the *Re’m’s*questions. I found the *Maharshal*cited in a similar vein.
+**Who gave birth at the early age of 60-70.** Meaning: Previously, people could not have children until age 100, for in those days a 100-year-old was still a youth, like today’s 13-year-old. Then their lifespan shortened and they began to have children at 30. The fact that Avraham begat at 100 does not raise any question. The astonishment is mainly over the fact that an elderly man who had become weak and an elderly woman would beget children. This answers all the *Re’m’s* questions. I found the *Maharshal* cited in a similar vein.
 
 
 ###### Siftei Chakhamim, Genesis 17:18:1
@@ -15606,7 +15606,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **איני כדי לקבל מתן שכר כזה.** לא שלא היה חפץ בבשורת יצחק:
 
 
-**I am unworthy to receive such a reward.**I.e., the verse does not mean that Avraham was displeased by the promise of Yitzchok’s birth.
+**I am unworthy to receive such a reward.** I.e., the verse does not mean that Avraham was displeased by the promise of Yitzchok’s birth.
 
 
 ###### Siftei Chakhamim, Genesis 17:18:2
@@ -15617,7 +15617,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **יחיה ביראתך כו'.** ואם תאמר והאיך יתפלל על יראת שמים הא אמרינן (מגילה כה.) הכל בידי שמים חוץ מיראת שמים ויש לומר דהכי פירוש לו ישמעאל יחיה רוצה לומר שהתפלל עליו שיחי' ומה שאמר לפניך דהיינו ביראתך לא שהי' מתפלל על זה אלא כך אמר שטוב שיחי' ביראתך ויהי' שני בקשות האחת שיחי' והשנית ביראתו דאם לא כן לפניך למה לי: ונ"ל דה"ק ביראתך באם יהי' צדיק אבל אם יהי' רשע אינני מליץ על הרשעים ואין זו בקשה. [נח"י]:
 
 
-**That he live in fear of You** ... You might ask: How could Avraham pray for fear of Heaven? It is stated in Megillah 25a, “Everything is in the hands of Heaven except for fear of Heaven”! The answer is: Avraham prayed only that Yishmael should live. Whereas “Before You” conveys that it is good for Yishmael to live in fear of You. [But *Re’m*explains that it is indeed] two requests: First, that Yishmael should live, and second, to have fear of Him. For otherwise, why does it say לפניך? But the *Nachalas Yaakov* says: It seems to me that “In fear of You” means: if Yishmael will be righteous [then I pray he should live]. But if he will be wicked, I do not intervene on behalf of the wicked, and have no request.
+**That he live in fear of You** ... You might ask: How could Avraham pray for fear of Heaven? It is stated in Megillah 25a, “Everything is in the hands of Heaven except for fear of Heaven”! The answer is: Avraham prayed only that Yishmael should live. Whereas “Before You” conveys that it is good for Yishmael to live in fear of You. [But *Re’m* explains that it is indeed] two requests: First, that Yishmael should live, and second, to have fear of Him. For otherwise, why does it say לפניך? But the *Nachalas Yaakov* says: It seems to me that “In fear of You” means: if Yishmael will be righteous [then I pray he should live]. But if he will be wicked, I do not intervene on behalf of the wicked, and have no request.
 
 
 ###### Siftei Chakhamim, Genesis 17:19:1
@@ -15650,7 +15650,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **לשון ויפעל.** כלומר אף על פי שהוא בדגש אינו מבנין הכבד אלא מבנין הקל כלומר שמל את אחרים:
 
 
-**This is the**ויפעל**form**. [Rashi is explaining that] even though the *yud* has a *dagesh*, it is not the intensified form [called *pi’el*], but the simple form [called *pa’al*]. It means he circumcised others.
+**This is the** ויפעל **form**. [Rashi is explaining that] even though the *yud* has a *dagesh*, it is not the intensified form [called *pi’el*], but the simple form [called *pa’al*]. It means he circumcised others.
 
 
 ###### Siftei Chakhamim, Genesis 17:24:1
@@ -15661,7 +15661,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **בהפעלו. כמו בהבראם.** מבנין נפעל שקבל המילה כמו בהבראם שקיבל הבריאה והוא ג"כ לשון נפעל:
 
 
-**In the**בהפעלו**form, the same as בהבראם.** This is the passive form, meaning he was circumcised, just as בהבראם (2:4) means they were created, which is also in the passive form.
+**In the** בהפעלו **form, the same as בהבראם.** This is the passive form, meaning he was circumcised, just as בהבראם (2:4) means they were created, which is also in the passive form.
 
 
 ###### Siftei Chakhamim, Genesis 17:25:1
@@ -15672,7 +15672,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **לכך נאמר בו את** דכל אתין וגמין רבויין הן: ואף על גב דאמרינן פרק הערל (יבמות עא:) לא ניתנה פריעה לאברהם קיימה הוא מעצמו כמו שקיים כל התורה אבל מילה משום דיודע היה שעתיד להצטוות עלי' לא קיים עד שנצטווה ואז יהי' מצווה ועושה. [קיצור מזרחי]:
 
 
-**Therefore, concerning him**את**is said.**The words את and גם always come to add something. Although it is stated in Yevamos 71b that Avraham was not commanded to do פריעה, he did it on his own just as he kept the whole Torah on his own. But regarding מילה he waited since he knew he was destined to be commanded, and then he could do it in fulfillment of a command, [which is more praiseworthy]. (*Kitzur Mizrachi*)
+**Therefore, concerning him** את **is said.** The words את and גם always come to add something. Although it is stated in Yevamos 71b that Avraham was not commanded to do פריעה, he did it on his own just as he kept the whole Torah on his own. But regarding מילה he waited since he knew he was destined to be commanded, and then he could do it in fulfillment of a command, [which is more praiseworthy]. (*Kitzur Mizrachi*)
 
 
 ###### Siftei Chakhamim, Genesis 17:26:1
@@ -15683,7 +15683,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **שמלאו לאברהם צ"ט שנה.** ואם תאמר והרי לעיל גם כן כתיב בעצם היום הזה ופירש"י בו ביום שנצטוה וכתיב אחריו ואברהם בן תשעים ותשע שנה וגו' וי"ל דאי לא כתיב עוד בעצם היום הזה ה"א דעדיין לא כלתה לו שנת צ"ט שנה והא דכתיב ואברהם בן תשעים ותשע שנה היינו משום דמקצת שנה ככולה לכך צריך למיכתב עוד בעצם היום הזה ללמדך שבו ביום מלאו לאברהם צ"ט שנה ולישמעאל שלש עשרה שנה:
 
 
-**That Avraham turned ninety-nine.**You might ask: In v. 23 it is already written, “On that very day,” on which Rashi commented, “On the same day that he was commanded.” And in the next verse it is written, “Avraham was 99 years old.” [Why then is his age repeated here?] The answer is: Otherwise we might have thought that Avraham was over 98 but not yet 99, although it is written “Avraham was 99 years old,” because part of a year is considered as a whole year. Thus it is repeated “On that very day” to teach that [they were circumcised] on the day Avraham turned 99, and Yishmael turned 13.
+**That Avraham turned ninety-nine.** You might ask: In v. 23 it is already written, “On that very day,” on which Rashi commented, “On the same day that he was commanded.” And in the next verse it is written, “Avraham was 99 years old.” [Why then is his age repeated here?] The answer is: Otherwise we might have thought that Avraham was over 98 but not yet 99, although it is written “Avraham was 99 years old,” because part of a year is considered as a whole year. Thus it is repeated “On that very day” to teach that [they were circumcised] on the day Avraham turned 99, and Yishmael turned 13.
 
 
 ###### Siftei Chakhamim, Genesis 18:1:1
@@ -16079,7 +16079,7 @@ Under the tree (אילן**)**. As opposed to a piece of lumber (עץ), as in (De
 **מדלא קרינן כעת אלא כעת כו'.** מדלא קרינן כעת בשו"א אלא כעת בקמ"ץ דכעת בשו"א דבוק לחיה ואין זמן מפורש אחריו לכך צ"ל שהוא כמו בעת כלומר בעת הזאת וחיה דבור בפני עצמו כדמפרש והולך שתהי' חיה וכו': נ"ל כעת בקמ"ץ משמע עת הרמוז כמו הכא שרט לו שריטה לפי שהוא כאילו נכתב כהעת אבל כעת בשו"א לא נראה בו איזו עת וק"ל. [מהרמ"ש]:
 
 
-Since it is not read כְעת**but, rather, כָעת...** It has a קמץ, not a שוא. For כְעת would connect it to חיה. [But since it says כָעת,] no time is specified later. Perforce, כָעת is like בָעת, meaning: “at this time.” [I.e., the word “this” is added.] And חיה stands separately, as Rashi goes on to explain: “When there will be life to you.” But*R. Meir Stern* writes: It seems to me that כָעת denotes a time that is hinted to, as it is here, since the angel scratched a mark on the wall [to mark the time for the next year, see Rashi on 21:2]. This is because כָעת is like writing כְהָעת. But כְעת does not indicate which time. (*R. Meir Stern*)
+Since it is not read כְעת **but, rather, כָעת...** It has a קמץ, not a שוא. For כְעת would connect it to חיה. [But since it says כָעת,] no time is specified later. Perforce, כָעת is like בָעת, meaning: “at this time.” [I.e., the word “this” is added.] And חיה stands separately, as Rashi goes on to explain: “When there will be life to you.” But *R. Meir Stern* writes: It seems to me that כָעת denotes a time that is hinted to, as it is here, since the angel scratched a mark on the wall [to mark the time for the next year, see Rashi on 21:2]. This is because כָעת is like writing כְהָעת. But כְעת does not indicate which time. (*R. Meir Stern*)
 
 
 ###### Siftei Chakhamim, Genesis 18:10:3
@@ -16178,7 +16178,7 @@ Since it is not read כְעת**but, rather, כָעת...** It has a קמץ, not a
 **של מדינה.** רצונו לתרץ דהיה לו לכתוב הכצעקתם כמו שכתוב לעיל וחטאתם ולמה כתב לשון נקבה וכו':
 
 
-Of the country (מדינה**).**Rashi is answering the question: Scripture should have written הכצעקתם, as it is written before, וחטאתם? Why then is it written in the feminine form?
+Of the country (מדינה**).** Rashi is answering the question: Scripture should have written הכצעקתם, as it is written before, וחטאתם? Why then is it written in the feminine form?
 
 
 ###### Siftei Chakhamim, Genesis 18:21:3
@@ -17202,7 +17202,7 @@ Yishmael and EliezerRashi knows this] because otherwise, what does “his two as
 **תרגומו וצלח כמו וצלחו כו'.** ונראה לי דאינו מביא ראיה מן התרגום אלא בא לפרש דצלח נמי ל' ביקוע כדאשכחן וצלחו את הירדן (ש"ב יט יח):
 
 
-Onkelos translates it וצלח**[he split] as in וצלחו [they split]...**It seems that Rashi is not proving from Onkelos [that ויבקע means “splitting”]. Rather, he is explaining that [also Onkelos’s translation of] צלח is “splitting,” as in (Shmuel II 19:18): “They split (וצלחו) the Jordan.”
+Onkelos translates it וצלח **[he split] as in וצלחו [they split]...** It seems that Rashi is not proving from Onkelos [that ויבקע means “splitting”]. Rather, he is explaining that [also Onkelos’s translation of] צלח is “splitting,” as in (Shmuel II 19:18): “They split (וצלחו) the Jordan.”
 
 
 ###### Siftei Chakhamim, Genesis 22:6:1
@@ -17290,7 +17290,7 @@ Onkelos translates it וצלח**[he split] as in וצלחו [they split]...**It 
 **לכך נכתב שנה בכל כלל וכלל כו'.** פירוש ולא כלל האחדים עם העשירות לחוד והמאות לחוד כדלעיל בפרשת בראשית ופרשת נח. וא"ל דקשה לרש"י למה נאמר גבי מאה שנה וגבי שבע שנים דהא בפרשת בראשית ובפרשת תולדות נח כתיב בכולן גבי מאה שנה וכן גבי השנים הפחותים ממאה נמי כתיב בהו שנים אלא שנה אמצעי קשה לרש"י שכתוב גבי עשרים דלא מצינו לכולן שנכתב ג' פעמים שנה וע"כ צריך לומר דאתי למדרש וכיון דחד אתי למדרש כולן נמי אתי לדרשה:
 
 
-**The reason שנה is written with every set...**I.e., and Scripture does not gather the ones and the tens in a set, and the hundreds in a separate set, as it did in Parshiyos Bereishis and Noach. Rashi’s is not asking why it says שנה for 100 years whereas it says שנים for seven years, for also in Parshiyos Bereishis and Noach it is always written שנה for hundreds, and שנים for smaller numbers. Rather, Rashi’s question is about the middle שנה, written after twenty, for שנה is never written three times. Perforce, it is meant to be expounded upon. Since one of them is to be expounded, so too are the rest to be expounded.
+**The reason שנה is written with every set...** I.e., and Scripture does not gather the ones and the tens in a set, and the hundreds in a separate set, as it did in Parshiyos Bereishis and Noach. Rashi’s is not asking why it says שנה for 100 years whereas it says שנים for seven years, for also in Parshiyos Bereishis and Noach it is always written שנה for hundreds, and שנים for smaller numbers. Rather, Rashi’s question is about the middle שנה, written after twenty, for שנה is never written three times. Perforce, it is meant to be expounded upon. Since one of them is to be expounded, so too are the rest to be expounded.
 
 
 ###### Siftei Chakhamim, Genesis 23:1:2
@@ -17400,7 +17400,7 @@ Onkelos translates it וצלח**[he split] as in וצלחו [they split]...**It 
 **שאמר לי הקב"ה לזרעך אתן את הארץ הזאת.** וא"ת והלא בפרשת לך לך (לעיל יג ז) כתיב והכנעני והפריזי אז בארץ ושם פירש"י ולא זכה בה אברהם עדיין ש"מ דעדיין לא היה לאברהם חלק בה וי"ל דלעיל לא היה עדיין זרע לאברהם אבל עתה היה לו זרע ולכך נקט הכא שאמר לו הקב"ה לזרעך אתן וגו' ועתה יש לו זרע ולכך לכל הפחות תנו לי אחזת קבר אף שעדיין אינו ראוי זרעי לרשת את הארץ כיון שעדיין מועטים הם:
 
 
-**For God has told me, “To your descendants I will give this land.”** You might ask: Rashi explained in Parshas Lech Lecha, on “The Canaanites and the Perizzites were then living in the land” (13:7), that Avraham did not yet have possession of the land. Does this not imply that Avraham did not have a portion in it as yet? The answer is: In the above verse, Avraham did not yet have children, but now he did. This is why Rashi states here that Hashem said to him: “To your*descendants* I will give this land” — and now he had descendants. Accordingly, [Avraham said to them]: “At least grant me the possession of a grave site, although my descendants are not yet ready to inherit the land, as they are still few.”
+**For God has told me, “To your descendants I will give this land.”** You might ask: Rashi explained in Parshas Lech Lecha, on “The Canaanites and the Perizzites were then living in the land” (13:7), that Avraham did not yet have possession of the land. Does this not imply that Avraham did not have a portion in it as yet? The answer is: In the above verse, Avraham did not yet have children, but now he did. This is why Rashi states here that Hashem said to him: “To your *descendants* I will give this land” — and now he had descendants. Accordingly, [Avraham said to them]: “At least grant me the possession of a grave site, although my descendants are not yet ready to inherit the land, as they are still few.”
 
 
 ###### Siftei Chakhamim, Genesis 23:4:2
@@ -17738,7 +17738,7 @@ Because the verb “drink” does not take an א. Rashi is saying: [If it means 
 **הרי אם משמש בלשון אשר ובלשון כי כו'.** דקשה ליה דאם משמע דספק לו אם דבר והא דיבר ומתרץ אם משמע בלשון אשר ובל' כי כמו עד כי יבא שילה (להלן מט י) דהיינו אם משמע בל' אשר:
 
 
-Here אם**is used as a term for אשר as well as כי...**Rashi is answering the question: אם [in its usual sense of “if”] implies uncertainty whether Eliezer spoke. Yet, he surely spoke! Rashi answers: אם [also] means “that,” [as seen from the] כי in עד כי יבא שילה (49:10), where כי means “that.” [And since כי means אם, as Rashi explains here, it follows that] אם means “that.”
+Here אם **is used as a term for אשר as well as** כי... Rashi is answering the question: אם [in its usual sense of “if”] implies uncertainty whether Eliezer spoke. Yet, he surely spoke! Rashi answers: אם [also] means “that,” [as seen from the] כי in עד כי יבא שילה (49:10), where כי means “that.” [And since כי means אם, as Rashi explains here, it follows that] אם means “that.”
 
 
 ###### Siftei Chakhamim, Genesis 24:33:2
@@ -17892,7 +17892,7 @@ Here אם**is used as a term for אשר as well as כי...**Rashi is answering t
 **כי יפול לא יוטל וכו'.** אע"פ שיפול לא יושלך לארץ כמו שמפרש והולך לא יגיע וכו':
 
 
-Similarly, כי יפול לא יוטל**...**Even though he falls he will not be cast to the ground, as Rashi goes on to explain: “He will not reach the ground.”
+Similarly, כי יפול לא יוטל**...** Even though he falls he will not be cast to the ground, as Rashi goes on to explain: “He will not reach the ground.”
 
 
 ###### Siftei Chakhamim, Genesis 24:65:1
@@ -17903,7 +17903,7 @@ Similarly, כי יפול לא יוטל**...**Even though he falls he will not be
 **כמו ותקבר ותשבר.** שהן מקבלין הפעולה מאחר שהן מבנין נפעל כך מלת ותתכס היא מתפעלת ומקבלת פעולה מאחר:
 
 
-As in ותקבר**and ותשבר.**These verbs refer to the object of the action, and are in the נפעל (passive) form. So too with ותתכס: it is reflexive, and she was the object of the action.
+As in ותקבר **and ותשבר.** These verbs refer to the object of the action, and are in the נפעל (passive) form. So too with ותתכס: it is reflexive, and she was the object of the action.
 
 
 ###### Siftei Chakhamim, Genesis 24:67:1
@@ -18112,7 +18112,7 @@ As in ותקבר**and ותשבר.**These verbs refer to the object of the action
 **לפי שהיו ליצני הדור אומרים כו'.** כתב הרא"ם ומה שהוזקק לאמת שיצחק הוא בן אברהם הוא לפי שליצני הדור וכו' ולא נהירא דא"כ לא לכתוב לא וי"ו ולא ה"א רק לכתוב אלה תולדות יצחק כמו (לעיל ו ט) אלה תולדות נח או (להלן לז ב) אלה תולדות יעקב. לכן נ"ל דה"פ ע"כ לפרש על עשו ויעקב האמורים בפרשה שהיה אחד צדיק ואחד רשע והשתא א"ש שע"י שכתב הכתוב יצחק בן אברהם הוזקק לחזק ולומר וכו' ואל תקשה לא לכתוב לא זה וזה לפי שהיו ליצני הדור אומרים מזמן לידת יצחק מאבימלך וכו' שהרי שהתה וכו' ועכשיו מצאו מקום לחזק דבריהם שהרי אחד היה צדיק כמו שרה ואחד רשע כמו אבימלך ואילו היו מאברהם היו שניהם צדיקים לכך הוצרך לומר בן אברהם ולחזק כתב אברהם וכו' וזה שסיים הרב וזהו שכתב כאן וכו' שאילולי אחד צדיק ואחד רשע לא היה כותב זה בכאן אלא במקום אחר ודו"ק. [נח"י]:
 
 
-**Because the scoffers of the generations were saying...** *Re’m* writes: The reason that Scripture needed to verify that Yitzchok was Avraham’s son was because [the Torah’s writing of, “*And* these are the descendants of Yitzchok son of*Avraham*,”] brought about the scoffers of the generation to claim that Sarah conceived from Avimelech. But *Re’m’s* reason is not correct. Because if so, let it not write the “and” [which connects it to the preceding narrative.] And let it not write the ה [of אברהם, but rather omit mention of Avraham altogether]. It should say simply, אלה תולדות יצחק, as it says אלה תולדות נח (6:9) and אלה תולדות יעקב (37:2). [This way, Scripture would not elicit the scoffing in the first place.] Rather, Rashi means as follows: Our *Parshah* discusses Yaakov and Eisov, one of whom was righteous, and the other, wicked. Due to them, our verse needs to offer explanation. So we need not ask why it writes “*And* these,” and אברהם, because [the answer is:] The scoffers of the generations were already claiming at the time of Yitzchok’s birth [that Sarah conceived] from Avimelech. And now, they found support for their claim! One son [of Yitzchak’s] was righteous like Sarah, and the other, wicked like Avimelech. [They claimed] that both sons would be righteous if they came from Avraham. [Our P*arshah* is thus connected to an earlier narrative, explaining why it says, “*And* these.”] This is the reason it was necessary to say, “Yitzchok son of *Avraham*,” and support it by saying, “Avraham was the father of Yitzchok,” [implying that Yitzchok’s face resembled Avraham’s]. And this is why Rashi concludes by saying: “This is the meaning of what is written *here*....” It is written *here* because one son was righteous and the other wicked, [as discussed in our *Parshah*]. Otherwise, it would be written in another place. (*Nachalas Yaakov*)
+**Because the scoffers of the generations were saying...** *Re’m* writes: The reason that Scripture needed to verify that Yitzchok was Avraham’s son was because [the Torah’s writing of, “*And* these are the descendants of Yitzchok son of *Avraham*,”] brought about the scoffers of the generation to claim that Sarah conceived from Avimelech. But *Re’m’s* reason is not correct. Because if so, let it not write the “and” [which connects it to the preceding narrative.] And let it not write the ה [of אברהם, but rather omit mention of Avraham altogether]. It should say simply, אלה תולדות יצחק, as it says אלה תולדות נח (6:9) and אלה תולדות יעקב (37:2). [This way, Scripture would not elicit the scoffing in the first place.] Rather, Rashi means as follows: Our *Parshah* discusses Yaakov and Eisov, one of whom was righteous, and the other, wicked. Due to them, our verse needs to offer explanation. So we need not ask why it writes “*And* these,” and אברהם, because [the answer is:] The scoffers of the generations were already claiming at the time of Yitzchok’s birth [that Sarah conceived] from Avimelech. And now, they found support for their claim! One son [of Yitzchak’s] was righteous like Sarah, and the other, wicked like Avimelech. [They claimed] that both sons would be righteous if they came from Avraham. [Our P*arshah* is thus connected to an earlier narrative, explaining why it says, “*And* these.”] This is the reason it was necessary to say, “Yitzchok son of *Avraham*,” and support it by saying, “Avraham was the father of Yitzchok,” [implying that Yitzchok’s face resembled Avraham’s]. And this is why Rashi concludes by saying: “This is the meaning of what is written *here*....” It is written *here* because one son was righteous and the other wicked, [as discussed in our *Parshah*]. Otherwise, it would be written in another place. (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Genesis 25:19:3
@@ -18197,7 +18197,7 @@ As in ותקבר**and ותשבר.**These verbs refer to the object of the action
 **וכן נעתרות נשיקות שונא דומות למרובות כו'.** ר"ל דפי' לעיל דונעתרות נמי לשון ריבוי הוא אם כן קשה היאך שייך לומר שינשק הרבה ועל זה פי' דומות למרובות והנם למשא ר"ל אע"פ שאינו נושק אלא פעם אחד מ"מ דומה בעיניו כאילו נשק הרבה פעמים והנשיקה האחת היא כמשא עליו. והא דלא הביא האי וכן נעתרות וגו' לעיל גבי ויעתר שהוא נמי לשון ריבוי י"ל דלעיל הוה מצי למימר מלת ויעתר משמש שני לשונות לשון הפצרה ולשון ריבוי כמו שפירש"י (להלן מא נו) גבי וישבר למצרים שמשמש ב' לשונות לשון מכר ולשון קנין וגבי ויעתר לו פי' של ויעתר לשון הפצרה הוא דלא שייך גבי הקב"ה לשון ריבוי לומר שנתרבה ח"ו וא"כ פי' של נעתרות נשיקות שונא נמי לשון הפצרה הוא כלומר שצריכים להפציר בשונא שינשק לשונאו אבל עכשיו שפי' שגם ויעתר לו פירושו לשון ריבוי וא"כ כל לשון ויעתר הוא לשון ריבוי וא"כ צריכין אנו לפרש קרא דנעתרות נשיקות שונא לשון דומות למרובות. וק"ל:
 
 
-**And similarly: “Exorbitant are the kisses of the enemy,” meaning, they** ***seem*****exorbitant...**Rashi is answering the question: It was explained above that ונעתרות also means “increasing.” But why would an enemy increase his kisses? Thus Rashi explains that they *seem* exorbitant and are burdensome. I.e., an enemy kisses only once, but it seems as if he kissed exorbitantly, and even the one kiss is burdensome. [You might ask:] Why did Rashi not mention נעתרות נשיקות שונא above, when he was explaining וַיֶrְתַר which also means increasing? The answer is: Above, we could have said that עתר has two [separate] meanings: imploring and increasing. This would be similar to וישבר למצרים (41:56), where Rashi explains that שבר can mean either selling or buying. Thus וַיֵrָתֶר could be explained as imploring, since increasing does not apply to Hashem — Heaven forbid we should say He “increased”! If so, נעתרות נשיקות שונא could also mean imploring: one must implore the enemy to kiss his adversary. But now that Rashi explained that even וַיֵrָתֶר means [something similar to] increasing, and that עתר *always* means increasing, we are forced to explain נעתרות נשיקות שונא as, “They seem exorbitant.”
+**And similarly: “Exorbitant are the kisses of the enemy,” meaning, they *seem* exorbitant...** Rashi is answering the question: It was explained above that ונעתרות also means “increasing.” But why would an enemy increase his kisses? Thus Rashi explains that they *seem* exorbitant and are burdensome. I.e., an enemy kisses only once, but it seems as if he kissed exorbitantly, and even the one kiss is burdensome. [You might ask:] Why did Rashi not mention נעתרות נשיקות שונא above, when he was explaining וַיֶrְתַר which also means increasing? The answer is: Above, we could have said that עתר has two [separate] meanings: imploring and increasing. This would be similar to וישבר למצרים (41:56), where Rashi explains that שבר can mean either selling or buying. Thus וַיֵrָתֶר could be explained as imploring, since increasing does not apply to Hashem — Heaven forbid we should say He “increased”! If so, נעתרות נשיקות שונא could also mean imploring: one must implore the enemy to kiss his adversary. But now that Rashi explained that even וַיֵrָתֶר means [something similar to] increasing, and that עתר *always* means increasing, we are forced to explain נעתרות נשיקות שונא as, “They seem exorbitant.”
 
 
 ###### Siftei Chakhamim, Genesis 25:21:4
@@ -18285,7 +18285,7 @@ As in ותקבר**and ותשבר.**These verbs refer to the object of the action
 **אין לאום אלא מלכות.** דאל"כ ושני לאומים ל"ל דיוקו ממלת יאמץ דלא שייך אלא במלכים וכן פירש"י בהדיא עבודה זרה (ב:). [מהר"ן]:
 
 
-The word לאום**always means kingdom**. Otherwise, why does it say ושני לאומים [after it already said שני גוים]? But *R. Noson* explained that Rashi knew this from the word יאמץ, which is used only for kings, as Rashi clearly states on Avodah Zarah 12b.
+The word לאום **always means kingdom**. Otherwise, why does it say ושני לאומים [after it already said שני גוים]? But *R. Noson* explained that Rashi knew this from the word יאמץ, which is used only for kings, as Rashi clearly states on Avodah Zarah 12b.
 
 
 ###### Siftei Chakhamim, Genesis 25:23:5
@@ -19220,7 +19220,7 @@ From the ownerless and not from the robbedtherwise, why does it say, “For me,�
 **ושנה הכתוב ולא כתב ויתפלל ללמדך כו'.** בשלמא אל תפגע בי פירוש אל תגש בי להפציר אבל אצל הקב"ה לא שייך למימר הכי א"כ קשה למה שינה וכו'. אלא שלכך כתיב ויפגע שהוא נמי לשון פגישה כדי שתלמד ממנו ג"כ קפיצת הדרך ואי הוה כתיב ויפגוש לא הייתי לומד ממנו תפלה לכך כתב הפסוק ויפגע דמשמע ביה תרווייהו. [מהרש"ל]:
 
 
-Scripture used an alternate word and did not write ויתפלל**to teach you... [**Rashi is answering the question:] In the verse אל תפגע בי, it is understandable [that it says תפגע], as it conveys: do not come to Me to entreat. But for [Yaakov praying to] Hashem, this meaning does not fit, so why does Scripture use the alternate word? [Rashi answers:] Perforce, because פגיעה also means to meet, thus teaching that the earth shrank [and Yaakov “met” Mount Moriah which came toward him]. But if our verse would have said ויפגוש [the usual word for “meet”], we would not have learned anything about prayer. Therefore the verse writes ויפגע, which conveys both meanings. (*Maharshal*)
+Scripture used an alternate word and did not write ויתפלל **to teach you... [**Rashi is answering the question:] In the verse אל תפגע בי, it is understandable [that it says תפגע], as it conveys: do not come to Me to entreat. But for [Yaakov praying to] Hashem, this meaning does not fit, so why does Scripture use the alternate word? [Rashi answers:] Perforce, because פגיעה also means to meet, thus teaching that the earth shrank [and Yaakov “met” Mount Moriah which came toward him]. But if our verse would have said ויפגוש [the usual word for “meet”], we would not have learned anything about prayer. Therefore the verse writes ויפגע, which conveys both meanings. (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 28:11:5
@@ -19264,7 +19264,7 @@ Scripture used an alternate word and did not write ויתפלל**to teach you...
 **עולים תחלה ואח"כ יורדים כו'.** ק"ל דהל"ל יורדים תחלה דהא דירת המלאכים בשמים הוא:
 
 
-It states עולים**first and יורדים afterwards...**Rashi is answering the question: Why does it not say “descending” first, since the angels dwell in heaven?
+It states עולים **first and יורדים afterwards...** Rashi is answering the question: Why does it not say “descending” first, since the angels dwell in heaven?
 
 
 ###### Siftei Chakhamim, Genesis 28:13:1
@@ -19319,7 +19319,7 @@ It states עולים**first and יורדים afterwards...**Rashi is answering t
 **אם משמש בלשון כי.** דקשה לרש"י כי לא אעזבך עד אשר משמע שודאי לא אעזבך עד אשר עשיתי ומלת אם משמע הוא ספק אם יעשה אם לא לכך מפרש אם משמש בלשון כי דהוא נמי לשון ודאי כלומר כיון שכי משמש לשון אם גם אם משמש לשון כי:
 
 
-, here, is used in the sense of כי**.**Rashi is answering the question: “I will not forsake you until” implies He *surely* will not forsake him until then. So why does it say אם, which implies uncertainty? Thus Rashi explains that אם means כי, which conveys certainty. Rashi is saying that since כי can mean אם, it follows that אם can mean כי.
+, here, is used in the sense of כי**.** Rashi is answering the question: “I will not forsake you until” implies He *surely* will not forsake him until then. So why does it say אם, which implies uncertainty? Thus Rashi explains that אם means כי, which conveys certainty. Rashi is saying that since כי can mean אם, it follows that אם can mean כי.
 
 
 ###### Siftei Chakhamim, Genesis 28:15:3
@@ -19374,7 +19374,7 @@ It states עולים**first and יורדים afterwards...**Rashi is answering t
 **תרגום מה דחילו אתרא הדין כו'.** ר"ל דרש"י רוצה להביא ראיי' כאן שהתרגום שמתרגם על נורא דחילו בוי"ו לאו לשון רבים הוא אלא דרך של תרגום הוא כמו תבונה דהא נמי שם דבר ואפילו הכי תרגומו סוכלתנו בוי"ו וכן בגד ללבוש שם דבר הוא ותרגומו וכסו בוי"ו א"כ ש"מ שדרך התרגום כן:
 
 
-The Targum translates it: How דחילו**is this place...**Rashi is proving that the word דחילו, which is Onkelos’ translation of נורא, [is a noun. It means “awesome.” Despite the ו, it] is not a plural [verb]. Rather, it is Onkelos’ way [to add a ו], such as with the noun תבונה (understanding), which Onkelos translates as סוכלתנו. And so he translates the noun בגד (garment) as וכסו. This shows that it is usual for Onkelos to do so.
+The Targum translates it: How דחילו **is this place...** Rashi is proving that the word דחילו, which is Onkelos’ translation of נורא, [is a noun. It means “awesome.” Despite the ו, it] is not a plural [verb]. Rather, it is Onkelos’ way [to add a ו], such as with the noun תבונה (understanding), which Onkelos translates as סוכלתנו. And so he translates the noun בגד (garment) as וכסו. This shows that it is usual for Onkelos to do so.
 
 
 ###### Siftei Chakhamim, Genesis 28:17:4
@@ -19426,7 +19426,7 @@ The Targum translates it: How דחילו**is this place...**Rashi is proving tha
 **כתרגומו וכו' וכן עשה בשובו מפדן ארם וכו'.** רצה לומר לכך מייתי רש"י וכן עשה וכו' שלא תיקשי על התרגום מנא ליה שתרגומו כן דדוקא על מצבה זו יפלח לפני הקב"ה ותירץ דהא לסוף כן עשה א"כ ש"מ שגם מתחלה היה דעתו כן ויהיה והיה ה' לי לאלהים על תנאי ולא נדר ולכן תרגם אהא פלח עלה קדם ה' ר"ל ודאי הוא שיקריב קרבנות אפילו אם לא ישמור הבטחתו אבל לא על המזבח זה לכך תרגם אהא וכו' כמו על אבן זה. וא"ת הא ג"כ כתיב וכל אשר תתן לי וגו' משמע אבל אם לא תשמור לי הבטחתי לא אעשר וי"ל דה"ק אבל כל אשר תתן לי עשר אעשרנו לך אף אם לא תשמור הבטחתי. ומהרש"ל כתב ול"נ שכך אמר יעקב אם תשמור הבטחתי אז עשר אעשרנו שתי מעשרות אם לאו אעשר פעם אחת וכן עשה עכ"ל:
 
 
-**As it is translated ... And he, indeed, did so upon his return...** Rashi says, “And he indeed did so...” so that we will not ask: How does Onkelos know that “become a House of God” means specifically that Yaakov will serve** Hashem on this monument, [i.e., will bring offerings on it?] Rashi answers: We see that Yaakov brought offerings in the end. Evidently, this was his intention from the beginning. The phrase, “And Hashem will be my God” (v. 21), is part of the condition [that Yaakov set for his vow,] not part of [his promise in] the vow. Therefore Onkelos says here, “I shall serve Hashem *upon it*,” implying: Even if Hashem does not keep His promise, I surely will bring offerings to Him—but not on *this* altar. You might object: It says וכל אשר תתן לי עשר אעשרנו לך, implying: “And if You do not keep the promise, I will not give You a tenth.” The answer is: [The ו of וכל denotes “but”. Accordingly,] this phrase means: “But of all that You give, I will surely give a tenth to You, even if You do not keep the promise.” However, the *Maharshal* writes: It seems that Yaakov was saying as follows: “If You keep the promise—עשר אעשרנו, I will give two tenths. And if not, I will give one tenth.” And so he did.
+**As it is translated ... And he, indeed, did so upon his return...** Rashi says, “And he indeed did so...” so that we will not ask: How does Onkelos know that “become a House of God” means specifically that Yaakov will serve Hashem on this monument, [i.e., will bring offerings on it?] Rashi answers: We see that Yaakov brought offerings in the end. Evidently, this was his intention from the beginning. The phrase, “And Hashem will be my God” (v. 21), is part of the condition [that Yaakov set for his vow,] not part of [his promise in] the vow. Therefore Onkelos says here, “I shall serve Hashem *upon it*,” implying: Even if Hashem does not keep His promise, I surely will bring offerings to Him—but not on *this* altar. You might object: It says וכל אשר תתן לי עשר אעשרנו לך, implying: “And if You do not keep the promise, I will not give You a tenth.” The answer is: [The ו of וכל denotes “but”. Accordingly,] this phrase means: “But of all that You give, I will surely give a tenth to You, even if You do not keep the promise.” However, the *Maharshal* writes: It seems that Yaakov was saying as follows: “If You keep the promise—עשר אעשרנו, I will give two tenths. And if not, I will give one tenth.” And so he did.
 
 
 ###### Siftei Chakhamim, Genesis 29:2:1
@@ -20053,7 +20053,7 @@ Because the stone was large Rashi is explaining [how the phrases fit together, a
 **ועוד לקח מקל לוז כו'.** דק"ל הא לבנה לאו לוז הוא לכן פי' ועוד וכו'. והרא"ם פי' דמלת לח מפסיק בין לבנה ולוז א"כ ולוז הוא כמו ענין אחר:
 
 
-He also took a stick from לוז**...**Rashi is answering the question: לבנה is not לוז; [so why does the verse describe it as such?] Thus Rashi explains, “He *also* took a stick from לוז. *Re’m* explains that “were fresh” interrupts between “poplar” and “hazel”, thus [Rashi explains that the phrase] “hazel and chestnut” is a separate point.
+He also took a stick from לוז**...** Rashi is answering the question: לבנה is not לוז; [so why does the verse describe it as such?] Thus Rashi explains, “He *also* took a stick from לוז. *Re’m* explains that “were fresh” interrupts between “poplar” and “hazel”, thus [Rashi explains that the phrase] “hazel and chestnut” is a separate point.
 
 
 ###### Siftei Chakhamim, Genesis 30:38:1
@@ -20649,7 +20649,7 @@ It is not possible to rest My Divine Presence upon youI will be with you” cann
 **היטיב בזכותך איטיב בזכות אבותיך.** ואע"ג דאמרינן דברה תורה כלשון בני אדם הכא מוכח דלדרשה בא דהל"ל היטב תיטב לנוכח כמו הענק תענק וגו' (דברים טו יד). ודלא כהרא"ם שפירש היכא דאיכא למדרש דרשינן. וא"ת והא לעיל (בפסוק יא) פירש רש"י שיעקב היה אומר נתמעטו זכיותיו וי"ל דכאן ודאי לא היה מתפלל בשביל זכיותיו אלא בשביל זכות אבותיו לכך מפרש נמי איטיב בזכות אבותיך וק"ל:
 
 
-היטיב**on account of your merits, and איטיב on account of your fathers’ merits.**Although the Torah speaks in the language of man, [thus a double verb need not be expounded,] here it is clear that it is to be expounded. For it should have said היטב תיטב, in second person, like העניק תעניק (Devarim 15:14). This is preferable to *Re’m’s* explanation, that whenever an exposition can be made it should be made. You might ask: Rashi explained on v. 11 that Yaakov said, “My merits have diminished.” [Why did he pray here on account of his own merits?] The answer is: He surely was not praying here on account of his merits, but on account of his fathers’ merits. That is why Rashi adds, “I will do good on account of your fathers’ merits.”
+היטיב **on account of your merits, and איטיב on account of your fathers’ merits.** Although the Torah speaks in the language of man, [thus a double verb need not be expounded,] here it is clear that it is to be expounded. For it should have said היטב תיטב, in second person, like העניק תעניק (Devarim 15:14). This is preferable to *Re’m’s* explanation, that whenever an exposition can be made it should be made. You might ask: Rashi explained on v. 11 that Yaakov said, “My merits have diminished.” [Why did he pray here on account of his own merits?] The answer is: He surely was not praying here on account of his merits, but on account of his fathers’ merits. That is why Rashi adds, “I will do good on account of your fathers’ merits.”
 
 
 ###### Siftei Chakhamim, Genesis 32:13:2
@@ -21034,7 +21034,7 @@ It is not possible to rest My Divine Presence upon youI will be with you” cann
 **ותרגום של אונקלוס טול ונהך כו'.** ר"ל דהתרגום נמי מוכיח כן שמתרגם על נסעה טול משמע שהוא שם דבר כיון שלא מתרגם נטל אבל נלכה קאי גם על עשו לכך תרגומו ונהך וק"ל:
 
 
-The translation of Onkelos טול ונהך**.**I.e., Onkelos is also a proof to this point. For he does not translate נסעה as נטל (“Let us go”), but as טול, implying it is a noun [meaning “going”]. Whereas נלכה, which refers to both Eisov [and Yaakov], Onkelos translates as ונהך.
+The translation of Onkelos טול ונהך**.** I.e., Onkelos is also a proof to this point. For he does not translate נסעה as נטל (“Let us go”), but as טול, implying it is a noun [meaning “going”]. Whereas נלכה, which refers to both Eisov [and Yaakov], Onkelos translates as ונהך.
 
 
 ###### Siftei Chakhamim, Genesis 33:14:1
@@ -21484,7 +21484,7 @@ The translation of Onkelos טול ונהך**.**I.e., Onkelos is also a proof to 
 **שם המישור.** והא דכתיב לעיל בפרשת לך לך (יג יח) וישב באלוני ממרא אשר בחברון ופירש"י שם אדם י"ל דהתם כתיב באלוני ממרא ואלון שם המישור. וא"ל דשמא שני שמות יש לו אלון ממרא וקראן בשני שמותיו דהיינו אלון וממרא א"כ הל"ל באלוני בממרא להורות ששני שמות יש למישור אלא ע"כ מדלא כתיב הכי ש"מ שם האיש הוא. והרא"ם פירש לא שם האדם מדכתיב אחריו קרית הארבע המורה על המקום:
 
 
-**The name of the plain.** But is it not written in Parshas** Lech Lecha (13:18), “And he settled in אלוני ממרא which is in Chevron,” on which Rashi explains that ממרא is the name of a person? The answer is: There it is written באלוני ממרא, and אלון is itself the name of the plain. [Perforce, there it means, “The אלון of the person named ממרא.”] We should not object that perhaps the plain has two names, אלון and ממרא, and there it was called by both its names. Because then it should have said באלוני בממרא, to show that the plain has two names. Since it is not written in this manner, ממרא must be the name of a person. *Re’m* explains that here, ממרא cannot be the name of a person, because it is written afterwards קרית הארבע, which refers to the place.
+**The name of the plain.** But is it not written in Parshas Lech Lecha (13:18), “And he settled in אלוני ממרא which is in Chevron,” on which Rashi explains that ממרא is the name of a person? The answer is: There it is written באלוני ממרא, and אלון is itself the name of the plain. [Perforce, there it means, “The אלון of the person named ממרא.”] We should not object that perhaps the plain has two names, אלון and ממרא, and there it was called by both its names. Because then it should have said באלוני בממרא, to show that the plain has two names. Since it is not written in this manner, ממרא must be the name of a person. *Re’m* explains that here, ממרא cannot be the name of a person, because it is written afterwards קרית הארבע, which refers to the place.
 
 
 ###### Siftei Chakhamim, Genesis 35:27:2
@@ -21726,7 +21726,7 @@ The translation of Onkelos טול ונהך**.**I.e., Onkelos is also a proof to 
 **ועוד נדרש בו וישב ביקש יעקב לישב בשלוה כו'.** דקשה לו למה לא כתיב ויחי יעקב בארץ וגו':
 
 
-**Another Midrashic exposition: “[Yaakov] settled.” Yaakov was seeking to be settled in tranquility...**Rashi is answering the question: Why is it not written ויחי יעקב בארץ..., [rather than וישב יעקב בארץ...]?
+**Another Midrashic exposition: “[Yaakov] settled.” Yaakov was seeking to be settled in tranquility...** Rashi is answering the question: Why is it not written ויחי יעקב בארץ..., [rather than וישב יעקב בארץ...]?
 
 
 ###### Siftei Chakhamim, Genesis 37:2:8
@@ -21836,7 +21836,7 @@ The translation of Onkelos טול ונהך**.**I.e., Onkelos is also a proof to 
 **ומ"א על שם צרותיו כו'.** דלפי' ראשון קשה למנ"מ אמר קרא שעשה לו כתונת פסים אי משום להורות שאל ישנה אדם לבן בין הבנים שהרי בשביל שני סלעים שהיה כתונת של יוסף יותר שוה היו מתקנאים בו אחיו דאין זה משמעות הקרא דהא לא כתיב ויראו אחיו כי עשה לו כתונת פסים אלא ודאי בשביל חלומותיו ודבריו היו מתקנאים בו לכן מביא מדרש אגדה וכו'. [מהרש"ל]:
 
 
-**A Midrashic explanation is for his misfortunes ...** [Rashi cites this] because there is a question on the first explanation: For what purpose does Scripture say that Yaakov made him a כתונת פסים? Perhaps to teach, [as it says in Shabbos 10b,] that a person should not treat one son differently than the others, since Yoseif’s brothers were jealous of him because his coat was worth two *sela’im* more. But this is not the simple meaning of the verse, as it is not written, “His brothers *saw*that he made him a כתונת פסים.” Rather, they were jealous of him due to his dreams and words (v. 8). Therefore Rashi cites the Midrashic explanation. (*Maharshal*)
+**A Midrashic explanation is for his misfortunes ...** [Rashi cites this] because there is a question on the first explanation: For what purpose does Scripture say that Yaakov made him a כתונת פסים? Perhaps to teach, [as it says in Shabbos 10b,] that a person should not treat one son differently than the others, since Yoseif’s brothers were jealous of him because his coat was worth two *sela’im* more. But this is not the simple meaning of the verse, as it is not written, “His brothers *saw* that he made him a כתונת פסים.” Rather, they were jealous of him due to his dreams and words (v. 8). Therefore Rashi cites the Midrashic explanation. (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 37:3:4
@@ -21946,7 +21946,7 @@ The translation of Onkelos טול ונהך**.**I.e., Onkelos is also a proof to 
 **והלא חברון בהר כו'.** כתב רא"ם נ"ל שאין זו ראייה שחברון היתה בהר שאם מפני שכתב בה ל' עלייה דלמא הא דכתב בה לשון עלייה מפני שא"י גבוה מכל הארצות כדפירש רש"י בפסוק מהרו ועלו אל אבי (להלן מה ט) שארץ ישראל גבוה מכל הארצות וכו'. ויש לומר דראייתם הוא כיון שהקצוהו לבית הקברות ואין מקצין לבית הקברות אלא מקום טרשין כמו שאמרו בשלהי כתובות (קיב.) ומקום טרשין אינו אלא בהר. עכ"ל: א"נ מדכתיב (במדבר יג כא) ויעלו ויתורו את הארץ וגו' וכתיב בתריה ויעלו בנגב ויבא עד חברון למה כפל הקרא וכתב ויעלו תרי זמני היה לו לכתוב ויעלו בנגב ויתרו את הארץ ממדבר צין עד לבא חמת ויבא עד חברון וגו' אלא להכי כתיב עוד ויעלו בנגב ויבא עד חברון דהאי ויעלו קאי על חברון שהיתה יושבת בהר ודו"ק. נ"ל:
 
 
-**But, is not Chevron on a mountain...** *Re’m* writes: It seems that this verse was not [*Chazal’s*] proof that Chevron was on a mountain. Although it is written, “Went *up*,” this could be because Eretz Yisrael is higher than all the lands, as Rashi explains on, “Hurry, go *up* to my father” (45:9). Rather, *Re’m*explains, the proof is that Chevron was designated as a burial place. People designate only rocky areas for burial, as it says in Kesubos 112a, and rocky areas are on mountains. An alternate explanation: It is written, “They went *up* and scouted the land...” (Bamidbar 13:21), and then is written (v. 22), “They went *up* into the southern part, and came to Chevron.” Why is it written “they went up” twice? Scripture should simply have written, “They went up into the southern part, and scouted the land... and came to Chevron.” Perforce, “they went up” is repeated because it refers to Chevron, which is on a mountain. So it seems to me.
+**But, is not Chevron on a mountain...** *Re’m* writes: It seems that this verse was not [*Chazal’s*] proof that Chevron was on a mountain. Although it is written, “Went *up*,” this could be because Eretz Yisrael is higher than all the lands, as Rashi explains on, “Hurry, go *up* to my father” (45:9). Rather, *Re’m* explains, the proof is that Chevron was designated as a burial place. People designate only rocky areas for burial, as it says in Kesubos 112a, and rocky areas are on mountains. An alternate explanation: It is written, “They went *up* and scouted the land...” (Bamidbar 13:21), and then is written (v. 22), “They went *up* into the southern part, and came to Chevron.” Why is it written “they went up” twice? Scripture should simply have written, “They went up into the southern part, and scouted the land... and came to Chevron.” Perforce, “they went up” is repeated because it refers to Chevron, which is on a mountain. So it seems to me.
 
 
 ###### Siftei Chakhamim, Genesis 37:14:2
@@ -22001,7 +22001,7 @@ The translation of Onkelos טול ונהך**.**I.e., Onkelos is also a proof to 
 **כמו אתו עמו כלומר אליו.** דק"ל דאין הלשון של אותו בחולם נופל על ויתנכלו שהוא ל' מתפעל שעניינו נתמלאו נכלים ואינו דבק למלת אתו בשלמא אי הוה כתוב וינכלו הוה שפיר ל' אתו אבל על הל' של ויתנכלו אין נופל הלשון של אתו אלא אליו. ועל זה פירש אותו כמו אתו בחיר"ק ר"ל אם הולכין אחר מסורת אם כן אז הוה קרינן אתו בחיר"ק דהא כתיב חסר וי"ו. אי נמי כיון שמצינו אותנו שהיא כמו אתנו א"כ אותו נמי כמו אתו ואתו היינו עמו ועמו כלומר אליו פי' התרגום של אליו עמו כדפירש"י בפרשת חיי שרה (לעיל כד ז) א"כ הוי כאילו נאמר אליו. [רא"ם]: ומהרש"ל פירש לפי שקשה ליה למה אמר ויתנכלו אתו להמיתו ולא הוה ליה לומר אלא ויתנכלו להמיתו אלא רצה לומר כמו אתו פירוש עמו שגם יוסף היה בדעתו שיהרגוהו ועדיין בא לך להורות דל"ת שהוא והם היו דעתם להרוג את אדם אחר לכך אמר אליו כלומר ליוסף שהוא והם היו דעתם להרוג את יוסף. עכ"ל: ויש עוד גירסא אחרת:
 
 
-Similar to אתו**, with him, meaning toward him.**Rashi is answering the question: How does אוֹתוֹ fit with ויתנכלו? The verb ויתנכלו is reflexive, and means: “They became filled with conspiracies,” thus it does not connect with אוֹתוֹ. If Scripture had written וַיְנַכְלו, [a transitive verb,] אוֹתוֹ would fit. But with ויתנכלו, the fitting word is אליו. Thus Rashi explains that אוֹתוֹ is similar to אִתּוֹ. Rashi is saying that if we follow how it is written [rather than how it is pronounced,] we would read it אִתּוֹ, since it is written missing a ו. Alternatively, [Rashi knows this] because אוֹתָנו sometimes means אִתָנו. Thus, אוֹתוֹ can mean אִתּוֹ. And אִתּוֹ means עמו. And Rashi says, “עמו, meaning אליו,” because Onkelos translates אליו as עמו; see Rashi on 24:7. Consequently, it is as if the verse said אליו. (*Re’m*) The *Maharshal* explains that Rashi is answering the question: Why does it say ויתנכלו אתו להמיתו, rather than simply ויתנכלו להמיתו? Perforce, אוֹתוֹ is like אִתּוֹ, “with him.” Thus it means, “They were plotting *with* him,” i.e., also Yoseif had in mind that they should kill him. And lest we think it means that he and they had in mind to kill someone else, Rashi says that אותו also implies אליו, “toward him” — toward Yoseif. He and they had in mind to kill Yoseif. There is also a varying text of Rashi.
+Similar to אתו**, with him, meaning toward him.** Rashi is answering the question: How does אוֹתוֹ fit with ויתנכלו? The verb ויתנכלו is reflexive, and means: “They became filled with conspiracies,” thus it does not connect with אוֹתוֹ. If Scripture had written וַיְנַכְלו, [a transitive verb,] אוֹתוֹ would fit. But with ויתנכלו, the fitting word is אליו. Thus Rashi explains that אוֹתוֹ is similar to אִתּוֹ. Rashi is saying that if we follow how it is written [rather than how it is pronounced,] we would read it אִתּוֹ, since it is written missing a ו. Alternatively, [Rashi knows this] because אוֹתָנו sometimes means אִתָנו. Thus, אוֹתוֹ can mean אִתּוֹ. And אִתּוֹ means עמו. And Rashi says, “עמו, meaning אליו,” because Onkelos translates אליו as עמו; see Rashi on 24:7. Consequently, it is as if the verse said אליו. (*Re’m*) The *Maharshal* explains that Rashi is answering the question: Why does it say ויתנכלו אתו להמיתו, rather than simply ויתנכלו להמיתו? Perforce, אוֹתוֹ is like אִתּוֹ, “with him.” Thus it means, “They were plotting *with* him,” i.e., also Yoseif had in mind that they should kill him. And lest we think it means that he and they had in mind to kill someone else, Rashi says that אותו also implies אליו, “toward him” — toward Yoseif. He and they had in mind to kill Yoseif. There is also a varying text of Rashi.
 
 
 ###### Siftei Chakhamim, Genesis 37:21:1
@@ -22023,7 +22023,7 @@ Similar to אתו**, with him, meaning toward him.**Rashi is answering the quest
 **רוח הקודש מעידה על ראובן.** דקשה לרש"י היאך יתכן לומר שראובן עצמו אמר שישליכו אותו לבור כדי שהוא ישיב אותו אל אביו דאם היו יודעין לא היו מניחין את ראובן להצילו ועוד דאי קאי על ראובן היה לו לכתוב למען אציל למה כתב למען הציל. כתב הרא"ם לא שמעתי למה הוצרך לכתוב זה כי ידוע הוא מעצמו שאין זה מדברי ראובן וכו':
 
 
-**The Divine Spirit testifies concerning Reuvein.** Rashi is answering the question: How could Reuvein himself have said they should throw Yoseif in the pit so he may bring him back to his father? If they knew this, they would not let Reuvein rescue him! Furthermore, if these were Reuvein’s words, it should say, “*My*purpose is to rescue.” Why does it say, “*His*purpose was to rescue”? *Re’m* comments: I do not understand why Rashi needed to write this. It is selfevident that these are not Reuvein’s words.
+**The Divine Spirit testifies concerning Reuvein.** Rashi is answering the question: How could Reuvein himself have said they should throw Yoseif in the pit so he may bring him back to his father? If they knew this, they would not let Reuvein rescue him! Furthermore, if these were Reuvein’s words, it should say, “*My* purpose is to rescue.” Why does it say, “*His* purpose was to rescue”? *Re’m* comments: I do not understand why Rashi needed to write this. It is selfevident that these are not Reuvein’s words.
 
 
 ###### Siftei Chakhamim, Genesis 37:22:2
@@ -22034,7 +22034,7 @@ Similar to אתו**, with him, meaning toward him.**Rashi is answering the quest
 **אמר אני בכור וגדול שבכולן כו'.** וקשה מנא ליה לרש"י שבשביל כך היה רוצה להציל אותו דילמא חסיד גדול היה ולא היה רוצה להכות נפש. ויש לומר דכתיב לקמן בפרשת ויחי בברכות שבירך יעקב את בניו בירך את יהודה שאמר מה בצע ולמה לא בירך את ראובן שהיה רוצה להצילו מכל וכל והיה בדעתו להשיבו אצל אביו ואדרבה יהודה היה נותן עצה למכור אותו. אלא ודאי ראובן לא היה כוונתו לשם שמים כי אם שלא יתלו הסרחון בו כלומר אתה בכור וכו'. [מהרש"ל]:
 
 
-**He thought: “I am the firstborn and the oldest of them all...** You might ask: How does Rashi know this is why Reuvein wanted to save him? Perhaps he was very pious and did not want to kill? The answer is: In Parshas**Vayechi, among the blessings with which Yaakov blessed his sons, it is written that he blessed Yehudah, who said: “What will we gain if we kill our brother... come let us sell him...” Yet, why did Yaakov not bless Reuvein, who wanted to totally rescue Yoseif and bring him back to his father? Whereas Yehudah suggested to sell him! Perforce, Reuven’s intent was not for the sake of Heaven, but so people should not put the blame on him, saying: “You are the firstborn...” (*Maharshal*)
+**He thought: “I am the firstborn and the oldest of them all...** You might ask: How does Rashi know this is why Reuvein wanted to save him? Perhaps he was very pious and did not want to kill? The answer is: In Parshas Vayechi, among the blessings with which Yaakov blessed his sons, it is written that he blessed Yehudah, who said: “What will we gain if we kill our brother... come let us sell him...” Yet, why did Yaakov not bless Reuvein, who wanted to totally rescue Yoseif and bring him back to his father? Whereas Yehudah suggested to sell him! Perforce, Reuven’s intent was not for the sake of Heaven, but so people should not put the blame on him, saying: “You are the firstborn...” (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 37:23:1
@@ -22056,7 +22056,7 @@ Similar to אתו**, with him, meaning toward him.**Rashi is answering the quest
 **מים אין בו אבל נחשים ועקרבים יש בו.** רש"י דייק מדכתיב הבור רק ואי הוה בו דבר כגון עצים ואבנים אין זה נקרא רק בשלמא אי היו בו נחשים ועקרבים אתי שפיר דכתיב רק דנחשים ועקרבים דרכן ליכנס בחורין ובסדקין והוה כאילו רק אבל מ"מ היו בו. וילפינן ג"ש כתיב הכא אין בו מים ולהלן בפרשת עקב (דברים ח טו) נמי כתיב נחש שרף ועקרב וצמאון אשר אין בו מים מה אין בו מים דנאמר להלן מיירי שיש בו נחשים ועקרבים אף דאין בו מים אף הכא מיירי שיש בו נחשים ועקרבים. ולי נראה דליכא למימר דאין בו מים לדיוקא דעצים ואבנים היו בו דמנ"מ לזה אלא בא להורות הא שאר דברי מזיקים היו בו ואפ"ה השליכוהו בו וק"ל. [ממ"ש]: ואין להקשות כיון דנחשים ועקרבים יש בו א"כ הצלת ראובן אינה הצלה שימיתוהו הנחשים והעקרבים. יש לומר שהם לא ידעו מזה אלא שהיו סבורים שאין בה אפילו נחשים ועקרבים דאם לא כן איך רצו למכור אותו כיון שראו הנס שעשה לו הקב"ה שלא הזיקו ולא המיתו אותו. [רא"ם]:
 
 
-No water in it but there were **snakes and scorpions in it.**Rashi deduces [that it had snakes and scorpions] because it is written, “The pit was empty.” If sticks and stones or the like were in it, this would not be called empty. But with snakes and scorpions, the pit could well be called empty, as they crawl into the holes and cracks, so the pit looks like it is empty although they are there. [Alternatively], it is derived from a *gezeirah shavah.*In Devarim 8:15 it is written: “Snake, serpent, and scorpion... there was no water.” Just as there, “there was no water” describes a pit with snakes and scorpions, so too here, “there was no water” describes a pit with snakes and scorpions. But it seems to me that “there was no water” cannot teach us that sticks and stones were there, because what difference would that make? Perforce, it comes to tell us that other dangers were there, and they threw him in nevertheless. (*R. Meir Stern*) We need not ask: If there were snakes and scorpions in the pit, how was Reuven going to rescue him? The snakes and scorpions would kill him! For the answer is: The brothers did not know about this. They thought the pit did not contain even snakes and scorpions. Otherwise, how could they want to sell him after seeing the miracle Hashem performed for him, that he was not harmed or killed? (*Re’m*)
+No water in it but there were **snakes and scorpions in it.** Rashi deduces [that it had snakes and scorpions] because it is written, “The pit was empty.” If sticks and stones or the like were in it, this would not be called empty. But with snakes and scorpions, the pit could well be called empty, as they crawl into the holes and cracks, so the pit looks like it is empty although they are there. [Alternatively], it is derived from a *gezeirah shavah.* In Devarim 8:15 it is written: “Snake, serpent, and scorpion... there was no water.” Just as there, “there was no water” describes a pit with snakes and scorpions, so too here, “there was no water” describes a pit with snakes and scorpions. But it seems to me that “there was no water” cannot teach us that sticks and stones were there, because what difference would that make? Perforce, it comes to tell us that other dangers were there, and they threw him in nevertheless. (*R. Meir Stern*) We need not ask: If there were snakes and scorpions in the pit, how was Reuven going to rescue him? The snakes and scorpions would kill him! For the answer is: The brothers did not know about this. They thought the pit did not contain even snakes and scorpions. Otherwise, how could they want to sell him after seeing the miracle Hashem performed for him, that he was not harmed or killed? (*Re’m*)
 
 
 ###### Siftei Chakhamim, Genesis 37:26:1
@@ -22259,7 +22259,7 @@ No water in it but there were **snakes and scorpions in it.**Rashi deduces [that
 **אבל לא היה מתאבל שהיה יודע שהוא חי.** דק"ל דלא היה לכתוב אלא ויבך אותו כמו שכתוב לעיל כל בניו וכל בנותיו לנחמו. וע"ק למה נאמר ויבך ולא נאמר ויתאבל כמו שנאמר לעיל ויתאבל על בנו. ועל זה פי' זה יצחק וגבי יצחק לא יתכן לכתוב ויתאבל דהוא לא היה מתאבל דיודע היה שיוסף חי. וא"ל מנא ידע זה ושמא יש לומר שהקב"ה גילה לו שלא יצער את עצמו לפי שלא החרימו רק שלא לגלות ליעקב:
 
 
-**But he did not mourn, for he knew that he was alive.** Rashi is answering the question: Scripture should have written simply, “*He* wept for him,” as it had written before: “All *his*sons and daughters rose to console him.” [Why does it say, “His*father*wept for him”?] A further question: Why does it say, “He wept,” rather than, “He mourned,” as it said before: “He mourned for his son”? Thus Rashi explains that it refers to Yitzchok, about whom it cannot be said, “He mourned,” for he knew Yoseif was alive. And we need not ask how Yitzchok knew, as Hashem might have revealed it to him to save him anguish; for the ban was only against revealing it to Yaakov.
+**But he did not mourn, for he knew that he was alive.** Rashi is answering the question: Scripture should have written simply, “*He* wept for him,” as it had written before: “All *his* sons and daughters rose to console him.” [Why does it say, “His *father* wept for him”?] A further question: Why does it say, “He wept,” rather than, “He mourned,” as it said before: “He mourned for his son”? Thus Rashi explains that it refers to Yitzchok, about whom it cannot be said, “He mourned,” for he knew Yoseif was alive. And we need not ask how Yitzchok knew, as Hashem might have revealed it to him to save him anguish; for the ban was only against revealing it to Yaakov.
 
 
 ###### Siftei Chakhamim, Genesis 37:36:1
@@ -22388,7 +22388,7 @@ No water in it but there were **snakes and scorpions in it.**Rashi deduces [that
 **לפי שיושבת בפרשת דרכים.** דק"ל מה נתינת טעם לזה וכי בשביל שכסתה פניה תהיה זונה אדרבה צנועה היא כיון שכסתה את פניה ל"פ לפי שיושבת וכו' ואח"כ אמר כי כסתה פניה ומפני זה לא הכירה שאילו הכירה לא היה חשבה לזונה. וא"ת יהודה איך בא על הזונה הא האבות ובניהם קיימו וקבלו עליהם התורה וא"כ איך עבר על לאו דלא תהיה קדשה. והרא"ם תירץ אפשר שקדשה בכסף או בשטר והגדי הוא לפיוס בעלמא. אי נמי דקידש אותה בביאה ולשם קידושין בא עליה. והא דאמר בגמרא (קידושין יב:) חציף עלי מאן דמקדש בביאה היינו בעדים אבל בינו לבינה מותר והכא לאו עדים היו אלא רעהו שהוא כנפשו או שלא בפניו היה וזה שאמר הכתוב הבה נא ופירש"י הכיני עצמך ודעתך כלומר להתקדש לי בביאה. אי נמי סבירא ליה דלאו לא תהיה קדשה בישראל וישראלית נאמר דגויה אינה אסורה אלא מדרבנן:
 
 
-**Because she was sitting at the crossroads.** Rashi is answering the question: How is, “Because she had covered her face,” a reason for [Yehudah to think] that she was a harlot? On the contrary, it shows she is modest! Thus Rashi explains, “Because she was sitting at the crossroads.” Then Rashi says that he did not recognize her “because she had covered her face.” Had he recognized her he would not have “thought she was a harlot.” You might ask: How could Yehudah go to a harlot? The Patriarchs and their children kept the Torah, so how could he transgress, “There shall not be a harlot” (Devarim 23:18)? *Re’m* answers: Perhaps he performed *kiddushin* with her through money or a written contract, and the goat-kid [which he promised to send] was only to appease her [i.e., not a harlot’s fee]. An alternate answer: He had relations with her as an act of *kiddushin.*Although it says in Kiddushin 12b that it is impudent to perform *kiddushin*by having relations, this is only when there are witnesses. Privately it is permitted, and here there were no witnesses — only his [close] friend who was considered as himself. Or, it was not in his friend’s presence. Accordingly, the verse says הבה נא (v.16), which Rashi explains as, “Prepare yourself and your mind for this,” it means to prepare for *kiddushin*by having relations. An alternate answer: Yehudah held that, “There shall not be a harlot,” applies only between a Jew and a Jewess, but a non-Jewess is merely forbidden Rabbinically.
+**Because she was sitting at the crossroads.** Rashi is answering the question: How is, “Because she had covered her face,” a reason for [Yehudah to think] that she was a harlot? On the contrary, it shows she is modest! Thus Rashi explains, “Because she was sitting at the crossroads.” Then Rashi says that he did not recognize her “because she had covered her face.” Had he recognized her he would not have “thought she was a harlot.” You might ask: How could Yehudah go to a harlot? The Patriarchs and their children kept the Torah, so how could he transgress, “There shall not be a harlot” (Devarim 23:18)? *Re’m* answers: Perhaps he performed *kiddushin* with her through money or a written contract, and the goat-kid [which he promised to send] was only to appease her [i.e., not a harlot’s fee]. An alternate answer: He had relations with her as an act of *kiddushin.* Although it says in Kiddushin 12b that it is impudent to perform *kiddushin* by having relations, this is only when there are witnesses. Privately it is permitted, and here there were no witnesses — only his [close] friend who was considered as himself. Or, it was not in his friend’s presence. Accordingly, the verse says הבה נא (v.16), which Rashi explains as, “Prepare yourself and your mind for this,” it means to prepare for *kiddushin* by having relations. An alternate answer: Yehudah held that, “There shall not be a harlot,” applies only between a Jew and a Jewess, but a non-Jewess is merely forbidden Rabbinically.
 
 
 ###### Siftei Chakhamim, Genesis 38:15:2
@@ -22509,7 +22509,7 @@ No water in it but there were **snakes and scorpions in it.**Rashi deduces [that
 **לפיכך דנוה בשריפה.** ואם תאמר ולמה מחייבה בשריפה הא לאו נשואה היא וגם לא מאורסה היתה ובת כהן אינה בשריפה אלא כשהיא נשואה או ארוסה ומה שהיתה זקוקה ליבם לאו בת מיתה היתה אלא לאו שלא תהיה אשת המת החוצה (דברים כה ה). י"ל דלכך דנוה במיתה כדי לאיים על הבריות שלא יפרצו הדור ויקלקלו וכיון דדנוה במיתה דנוה בשריפה דהא מצינו בשאר מקום דבת כהן דינה בשריפה. וזה גם כן דעת רש"י שפי' לפיכך דנוה בשריפה וכמו שפי' הרא"ם. ומהרש"ל כתב וקשה והלא פנויה היתה ויש לומר דשומרת יבם היתה:
 
 
-**They, therefore, sentenced her to be burned.** You might ask: Why was she liable for burning? She was neither married nor betrothed, and only then is a Kohein’s daughter burned. Although she needed *yibum,*this does not make her liable for death because [promiscuity in such a case] is merely a Biblical prohibition: “The wife of the deceased shall not marry out” (Devarim 25:5). The answer is: They sentenced her to death so as to cast fear on the people and save the generation from becoming immoral. And once she had been sentenced to death, it was by burning because we find elsewhere that the execution of a Kohein’s daughter was by burning. Also Rashi holds this view, as he explains, “They, therefore, sentenced her to be burned.” This is as *Re’m* explained. But *Maharshal* asks: Was she not unmarried [and not liable for death]? He answers: She [was liable because she] needed *yibum.*
+**They, therefore, sentenced her to be burned.** You might ask: Why was she liable for burning? She was neither married nor betrothed, and only then is a Kohein’s daughter burned. Although she needed *yibum,* this does not make her liable for death because [promiscuity in such a case] is merely a Biblical prohibition: “The wife of the deceased shall not marry out” (Devarim 25:5). The answer is: They sentenced her to death so as to cast fear on the people and save the generation from becoming immoral. And once she had been sentenced to death, it was by burning because we find elsewhere that the execution of a Kohein’s daughter was by burning. Also Rashi holds this view, as he explains, “They, therefore, sentenced her to be burned.” This is as *Re’m* explained. But *Maharshal* asks: Was she not unmarried [and not liable for death]? He answers: She [was liable because she] needed *yibum.*
 
 
 ###### Siftei Chakhamim, Genesis 38:25:1
@@ -22531,7 +22531,7 @@ No water in it but there were **snakes and scorpions in it.**Rashi deduces [that
 **הכר נא בוראך ואל תאבד שלש נפשות.** היא לא היתה יודעת שג' נפשות היו אלא רש"י נקט זה לפי האמת שהיו ג' אבל היא לא אמרה רק שתי נפשות. ומהרש"ל פי' דהוכחת רש"י הוא מדכתיב הכר נא וגו' ולמה כתב נא באמצע ה"ל למכתב או בתחילה או בסוף ולכן מדקדק רש"י מתחילה אמרה הכר שאני הרה ממך ועוד אמרה נא כלומר ועוד בקשה אחרת שלא תאבד הנפש היתרה כלומר שלא תאבד שלש נפשות עכ"ל:
 
 
-**Please recognize your Creator and do not destroy...** She did not know there were three lives. Rashi says this because in truth it was so, but she mentioned only two lives. *Maharshal,*however, explains that Rashi knew this because it is written הכר נא. Why is נא written in the middle [of her plea]? It should be at the beginning or the end. From this Rashi deduces that she first said: “הכר (recognize) that I conceived from you,” [i.e., there are two lives]. Then she added נא, as if to say, “I have another request: Do not destroy the additional life.” I.e., do not destroy three lives.
+**Please recognize your Creator and do not destroy...** She did not know there were three lives. Rashi says this because in truth it was so, but she mentioned only two lives. *Maharshal,* however, explains that Rashi knew this because it is written הכר נא. Why is נא written in the middle [of her plea]? It should be at the beginning or the end. From this Rashi deduces that she first said: “הכר (recognize) that I conceived from you,” [i.e., there are two lives]. Then she added נא, as if to say, “I have another request: Do not destroy the additional life.” I.e., do not destroy three lives.
 
 
 ###### Siftei Chakhamim, Genesis 38:26:1
@@ -22814,7 +22814,7 @@ No water in it but there were **snakes and scorpions in it.**Rashi deduces [that
 **ומדרשו כל א' חלם חלום שניהם שחלם את חלמו ופתרון חברו כו'.** רז"ל דרשוהו כמשמעו חלום של שניהם אך במקום שהיה להם לומר שחלם חלום חבירו אמרו פתרון חלום חבירו. ואין להקשות מנא להו דקאי אפתרון חלומו דילמא כמשמעו לכל אחד חלם חלום שלו ושל חבירו. יש לומר מדכתיב בתריה איש חלומו בלילה אחד ולעיל כתיב חלום שניהם ששני חלומות חלמו להם אם כן סתרי קראי אהדדי אלא ע"כ צריך לומר חלום שלו ופתרון חבירו וזה שכתב איש חלומו כפתרון חלום חבירו פירוש חלום הדומה לדבר העתיד לבוא עליהם ולא כפי המובן שגם הפתרון ראה בחלום אם כן מה פתר יוסף:
 
 
-The Midrashic explanation, however, is: Each of them dreamed his own dream and **the interpretation of the other’s...***Chazal* interpreted the verse literally. But instead of saying that each dreamed the other’s dream, they said, “The *interpretation* of the other’s dream.” We need not ask: How do *Chazal* know this? Perhaps it means literally, that each one dreamed his own dream and the other’s dream. For the answer is: Right afterwards it is written איש חלומו בלילה אחד, [implying each had only his own dream,] whereas at first it said חלום שניהם, implying that each had two dreams. Since this is self-contradictory, it must mean his dream and the interpretation of the other’s. And when it is writtenאיש כפתרון חלומו, i.e., like the interpretation of his friend’s [dream, perforce] it means a dream consistent with the matter destined to befall them. It cannot mean as it sounds, that he saw also the interpretation [of his own dream]. For if so, what was there for Yoseif to interpret?
+The Midrashic explanation, however, is: Each of them dreamed his own dream and **the interpretation of the other’s...** *Chazal* interpreted the verse literally. But instead of saying that each dreamed the other’s dream, they said, “The *interpretation* of the other’s dream.” We need not ask: How do *Chazal* know this? Perhaps it means literally, that each one dreamed his own dream and the other’s dream. For the answer is: Right afterwards it is written איש חלומו בלילה אחד, [implying each had only his own dream,] whereas at first it said חלום שניהם, implying that each had two dreams. Since this is self-contradictory, it must mean his dream and the interpretation of the other’s. And when it is writtenאיש כפתרון חלומו, i.e., like the interpretation of his friend’s [dream, perforce] it means a dream consistent with the matter destined to befall them. It cannot mean as it sounds, that he saw also the interpretation [of his own dream]. For if so, what was there for Yoseif to interpret?
 
 
 ###### Siftei Chakhamim, Genesis 40:10:1
@@ -22847,7 +22847,7 @@ The Midrashic explanation, however, is: Each of them dreamed his own dream and *
 **ואחר הפרח עלתה נצה כו'.** כלומר ולא שראה הכל ביחד כמובן מן הכתוב דאין מראין לו לאדם פיל דקאי אקופא דמחטא:
 
 
-And after**it budded, the blossoms bloomed...**I.e., he did not see it all happen simultaneously, as the verse seems to imply. [Rashi knows this] because Heaven does not show a person an elephant standing in a needle’s eye. [I.e., prophetic dreams are not absurd.]
+And after **it budded, the blossoms bloomed...** I.e., he did not see it all happen simultaneously, as the verse seems to imply. [Rashi knows this] because Heaven does not show a person an elephant standing in a needle’s eye. [I.e., prophetic dreams are not absurd.]
 
 
 ###### Siftei Chakhamim, Genesis 40:12:1
@@ -22858,7 +22858,7 @@ And after**it budded, the blossoms bloomed...**I.e., he did not see it all happe
 **סימן הם לך לשלשת ימים.** לא שהם עצמם שלשת ימים כמובן הקרא:
 
 
-They are a symbol**to you of three days.**I.e., they are not three days themselves, as the verse seems to imply.
+They are a symbol **to you of three days.** I.e., they are not three days themselves, as the verse seems to imply.
 
 
 ###### Siftei Chakhamim, Genesis 40:14:1
@@ -22869,7 +22869,7 @@ They are a symbol**to you of three days.**I.e., they are not three days themselv
 **אשר אם זכרתני אתך מאחר כו'.** רוצה לומר שפרעה ישא את ראשך והיית כ"כ חשוב עד אשר אם זכרתני תוכל אתה להוציאני. ויהי מלת כי במקום אשר, משום דכי משמש בד' לשונות והאחד מהם אם והיא אשר. והוסיף הרב מאחר שייטב לך מפני שאין מדרך המוסר שיזכרהו מיד בעת שיטיב לו רק אחר כך בעת שעומד ומשרת לכן פירש הרב וכאשר ייטב לך:
 
 
-**[כי means:] that if you will remember me after...**In other words, Pharaoh will lift your head and you will be so important “that” if you mention me, you will be able to get me out. כי denotes “that” (אשר). This is because כי has four meanings, and one is אם, which is the same as אשר. Rashi adds, “*After* things become well for you,” because it is not befitting to mention Yoseif right when Pharaoh treats the butler well, but later, while the butler is standing and serving [before Pharaoh].
+**[כי means:] that if you will remember me after...** In other words, Pharaoh will lift your head and you will be so important “that” if you mention me, you will be able to get me out. כי denotes “that” (אשר). This is because כי has four meanings, and one is אם, which is the same as אשר. Rashi adds, “*After* things become well for you,” because it is not befitting to mention Yoseif right when Pharaoh treats the butler well, but later, while the butler is standing and serving [before Pharaoh].
 
 
 ###### Siftei Chakhamim, Genesis 40:20:1
@@ -22902,7 +22902,7 @@ They are a symbol**to you of three days.**I.e., they are not three days themselv
 **וכל לשון קץ סוף הוא.** דבר פשוט דלשון קץ כתרגומו מסוף הוא אבל קשה ימים דכתיב בקרא למה לי בשלמא אי לשון מקץ לאו לשון סוף הוא אלא לשון מקצת כמו מקצה אחיו (להלן מז ב) משום הכי צריך בקרא למנקט ימים לומר שתי שנים שלימים היו מיום ליום ולא מקצת שתי שנים אלא כיון דמקץ לשון סוף הוא א"כ ימי דכתיב בקרא למה לי. ומתרץ דה"א מקץ לשון מקצת הוא וה"א דכל לשון קץ נמי לשון מקצת הוא אלא היכא שהוא מוכח מן הקרא שהוא לשון סוף להכי כתב הקרא הכא ימים ללמוד שהוא לשון סוף ולא מקצת ומעתה כל לשון קץ סוף הוא. וזה שנקט רש"י וכן כל לשון קץ סוף הוא כלומר כיון דמוכח הכא דמקץ לשון סוף אנו למידין מהכא דכל לשון קץ סוף הוא דקץ קץ לג"ש ודו"ק. נ"ל. ודלא כהרא"ם שכתב דמ"ה נקט כל לשון קץ סוף משא"כ מלת קצה שפעמים מתפרש סוף כמו מקצה ג' שנים (דברים יד כח) ופעם קצה כמו כרוב אחד מקצה (שמות כה יט) ופעם קצת כמו ומקצת אחיו (להלן מז ב). ואף שכתב כמה פעמים קודם זה בכמה מקומות אין זה קושיא כי כמוהו רבים עכ"ל. וכתב הרא"ם וליכא לאקשויי מקרא דמקץ שבע שנים תעשה שמיטה (דברין טו א) שפירושו מתחילת השנה השביעית כדכתיב (שמות כג יא) והשביעית תשמטנה דקרא דמקץ שבע שנים תעשה שמיטה בהשמטת כספים מיירי והשמטת כספים אינה משמטת אלא בסופה. [רא"ם]. וק"ל:
 
 
-**Every form of the word קץ means “the end.”** It is obvious that קץ means “end,” as Onkelos translates it. However, [Rashi is answering the] question: Why does Scripture write the word ימים? It would be understandable if קץ did not [always] mean “end,” but [also can mean] “some of,” as in מקצה אחיו, “From some of his brothers” (47:2). Accordingly, here it mentions ימים to indicate that it was two full years, not part of two years. But if מקץ always means “end,” why does Scripture write ימים? Rashi answers: We might think מקץ means “some of,” and it *always*means this, unless it is evident otherwise from the verse. That is why it is written here ימים — to show that it means “end,” and not “some of.” Consequently, קץ *always* means “end.” For it is evident here that קץ means “end,” and we make a *gezeirah shavah* between קץ [written here, and any other instance of] קץ. Thus Rashi says, “And [henceforth,] every form of the word קץ means ‘the end’.” So it seems to me, as opposed to *Re’m’s*explanation, that Rashi says every form of the word קץ means “the end” because Rashi wishes to distinguish קץ from קצה. This is because קצה sometimes means “end,” as in: “At the end (מקצה) of three years” (Devarim 14:28). And it sometimes means “side,” as in: “One cherub on this side (מקצה)” (Shemos 25:19). And it sometimes means “some of,” as in: “From some of (מקצה) his brothers” (47:2). Although [the word קץ] appeared several times previously in Scripture, [and Rashi did not comment there,] this is not problematic, as many similar cases exist [where Rashi does not explain a word the first time it appears]. *Re’m* writes: We need not object that it says, “At the קץ of seven years, you are to make *shemitah*” (Devarim 15:1), which apparently means at the beginning of *shemitah*, as it is written, “But in the seventh year you must let it rest” (Shemos 23:11). For [the answer is:] The verse in Devarim is speaking of releasing debts (השמטת כספים), and this is at the end of *shemitah*.
+**Every form of the word קץ means “the end.”** It is obvious that קץ means “end,” as Onkelos translates it. However, [Rashi is answering the] question: Why does Scripture write the word ימים? It would be understandable if קץ did not [always] mean “end,” but [also can mean] “some of,” as in מקצה אחיו, “From some of his brothers” (47:2). Accordingly, here it mentions ימים to indicate that it was two full years, not part of two years. But if מקץ always means “end,” why does Scripture write ימים? Rashi answers: We might think מקץ means “some of,” and it *always* means this, unless it is evident otherwise from the verse. That is why it is written here ימים — to show that it means “end,” and not “some of.” Consequently, קץ *always* means “end.” For it is evident here that קץ means “end,” and we make a *gezeirah shavah* between קץ [written here, and any other instance of] קץ. Thus Rashi says, “And [henceforth,] every form of the word קץ means ‘the end’.” So it seems to me, as opposed to *Re’m’s* explanation, that Rashi says every form of the word קץ means “the end” because Rashi wishes to distinguish קץ from קצה. This is because קצה sometimes means “end,” as in: “At the end (מקצה) of three years” (Devarim 14:28). And it sometimes means “side,” as in: “One cherub on this side (מקצה)” (Shemos 25:19). And it sometimes means “some of,” as in: “From some of (מקצה) his brothers” (47:2). Although [the word קץ] appeared several times previously in Scripture, [and Rashi did not comment there,] this is not problematic, as many similar cases exist [where Rashi does not explain a word the first time it appears]. *Re’m* writes: We need not object that it says, “At the קץ of seven years, you are to make *shemitah*” (Devarim 15:1), which apparently means at the beginning of *shemitah*, as it is written, “But in the seventh year you must let it rest” (Shemos 23:11). For [the answer is:] The verse in Devarim is speaking of releasing debts (השמטת כספים), and this is at the end of *shemitah*.
 
 
 ###### Siftei Chakhamim, Genesis 41:1:2
@@ -22913,7 +22913,7 @@ They are a symbol**to you of three days.**I.e., they are not three days themselv
 **כל שאר נהרות אינם קרויין יאורים חוץ מנילוס כו'.** ה"פ דק"ל למה כתיב על היאור בה"א הידיעה אלא ודאי ה"פ היאור הידוע הנזכר לעיל וקאי על הד' נהרות שכתובים בפ' בראשית (לעיל ב יא) וא"כ למה לא כתיב בכאן נהר כמו שכתוב שם אלא ודאי אי הוה כתיב נהר לא הייתי יודע על איזה נהר קאי שד' נהרות כתובים לעיל לכך כתיב יאור כלומר הנהר שעשוים יאורים דכל שאר נהרות אינן קרויין יאורין חוץ מנילוס כמו שמפרש ואזיל ונילוס היינו פישון הנזכר לעיל בפרשת בראשית כדפירש רש"י שם וכל שאר נהרות דנקט רש"י קאי אשאר ג' נהרות הכתובים בבראשית:
 
 
-All other rivers are not referred to as יאורים**except for the Nile...**Rashi is answering the question: Why is it written היאור, with a definite article? [The answer is:] Perforce it refers to the known יאור, mentioned earlier — the four נהרות written in Bereishis (2:11). Accordingly, why is it not written נהר here, like it does there? Surely [the answer is:] If it was written נהר here, we would not know which נהר, as four נהרות were mentioned earlier. Thus it says יאור, meaning the נהר that has יאורים. And all other נהרות are not called יאורים, only the Nile, as Rashi goes on to explain. The Nile is the Pishon River mentioned in Bereishis, as Rashi explains there. When Rashi says, “All other rivers,” he is referring to the other three נהרות written in Bereishis.
+All other rivers are not referred to as יאורים **except for the Nile...** Rashi is answering the question: Why is it written היאור, with a definite article? [The answer is:] Perforce it refers to the known יאור, mentioned earlier — the four נהרות written in Bereishis (2:11). Accordingly, why is it not written נהר here, like it does there? Surely [the answer is:] If it was written נהר here, we would not know which נהר, as four נהרות were mentioned earlier. Thus it says יאור, meaning the נהר that has יאורים. And all other נהרות are not called יאורים, only the Nile, as Rashi goes on to explain. The Nile is the Pishon River mentioned in Bereishis, as Rashi explains there. When Rashi says, “All other rivers,” he is referring to the other three נהרות written in Bereishis.
 
 
 ###### Siftei Chakhamim, Genesis 41:1:3
@@ -22946,7 +22946,7 @@ All other rivers are not referred to as יאורים**except for the Nile...**Ra
 **לשון דק.** דקשה לרש"י דהיאך שייך לומר דק אבהמה ואבשר דהכי הוה למיכתב כיחוש בשר ועל זה פי' טינב"ש בלע"ז כלומר דהא בלשון לע"ז קורין לבהמה כחושה טינב"ש ואע"פ שטינב"ש הוא ל' דק אפ"ה קורין לבהמה כחושה טינב"ש א"כ בל' עברי נמי קורין לבהמה כחושה דקות בשר ולשון דק דנקט רש"י קאי אטינב"ש בלע"ז:
 
 
-**Meaning thin.** Rashi is answering the question: How could an animal and its flesh be described as דק [literally: “fine”]? It should have said כיחוש בשר (“lean”). Thus Rashi explains: “*Tenves*in Old French.” Rashi is saying that in O.F., a lean animal is called *tenves,*even though *tenves*means דק. Thus in Hebrew, too, a lean animal is called דקות בשר. Rashi is explaining the word *tenves* when he says, “Meaning thin.”
+**Meaning thin.** Rashi is answering the question: How could an animal and its flesh be described as דק [literally: “fine”]? It should have said כיחוש בשר (“lean”). Thus Rashi explains: “*Tenves* in Old French.” Rashi is saying that in O.F., a lean animal is called *tenves,* even though *tenves* means דק. Thus in Hebrew, too, a lean animal is called דקות בשר. Rashi is explaining the word *tenves* when he says, “Meaning thin.”
 
 
 ###### Siftei Chakhamim, Genesis 41:4:1
@@ -22968,7 +22968,7 @@ All other rivers are not referred to as יאורים**except for the Nile...**Ra
 **טוד"ל בלע"ז.** ר"ל כמו בלשון לע"ז קורין לקש של שיבלים טודי"ל שהיא נמי שם קנה של עץ וא"כ בלשון עברי נמי כן הוא:
 
 
-**Tudel in O.F.** Rashi is saying that in O.F., a grain stalk is called *tudel,*although this also means a wooden reed. And so too it is in Hebrew.
+**Tudel in O.F.** Rashi is saying that in O.F., a grain stalk is called *tudel,* although this also means a wooden reed. And so too it is in Hebrew.
 
 
 ###### Siftei Chakhamim, Genesis 41:5:2
@@ -22979,7 +22979,7 @@ All other rivers are not referred to as יאורים**except for the Nile...**Ra
 **שיינו"ש בלע"ז.** דק"ל דאין שייך לומר בריאות אשבלים אלא דוקא אבעלי חיים כגון לעיל גבי פרות ומתרץ דהא בלע"ז שקורין לשבלים טובות שייני"ש שהוא בל"א פרי"ש אם כן ה"ה בל' עברי שייך לומר בריאות גבי שניהם:
 
 
-**Seines in O.F.** Rashi is answering the question: How could ears of grain be described as בריאות (literally: “healthy”)? This applies only to animals, as with the cows before. Rashi answers: In O.F., good ears of grain are called *seines,*which in Yiddish is *frisch*. Thus in Hebrew, too, בריאות can apply to both.
+**Seines in O.F.** Rashi is answering the question: How could ears of grain be described as בריאות (literally: “healthy”)? This applies only to animals, as with the cows before. Rashi answers: In O.F., good ears of grain are called *seines,* which in Yiddish is *frisch*. Thus in Hebrew, too, בריאות can apply to both.
 
 
 ###### Siftei Chakhamim, Genesis 41:6:1
@@ -22990,7 +22990,7 @@ All other rivers are not referred to as יאורים**except for the Nile...**Ra
 **השלידי"ש בלע"ז.** ר"ל דשידפון היינו חולי של שידפון ולא שייך אלא גבי אדם אבל לא גבי תבואה ומתרץ דבלשון לע"ז קורין לו היילי"ש אע"פ שהוא חולי אדם אם כן ה"ה בלשון עברי. אבל אונקלוס לא תרגם דשדופות הוא ל' שידפון אלא שקיפן שהוא לשון חבטה. כך פי' הרא"ם. וכתב עליו מהרש"ל ואין נ"ל דהא לקמן בפרשת כי תבא (דברים כח כב) פירש"י בהדיא על שדפון שהוא מכת תבואה וי"ל שיש חילוק בין שדפון ובין שדופות שהרי רש"י מביא שתי לשונות של לע"ז שהכא פירש בעניין אחר ממה שפי' התם וא"ל שהכא פירש על הרוח דהא התם פירש פירוש אחר על רוח:
 
 
-Hasledes **in O.F.**Rashi [is answering the question:] שידפון is a type of disease, affecting only people, not grain. [So why does it say שדופות]? He answers: In O.F., [afflicted grain] is called *hasledes,*even though this is a human disease. And so it is in Hebrew. Whereas Onkelos does not translate שדופות as שידפון, but as שקיפן, which means “beaten.” So explains *Re’m*. But *Maharshal* writes about this: To me it does not seem so, because in Devarim 28:22 Rashi clearly explains that שידפון is an epidemic affecting grain. It must be that שידפון and שדופות are different, for Rashi cites a different O.F. word here than he does there. And we cannot say that here Rashi is explaining [it in connection with] the wind, because Rashi there explains differently in connection with the wind.
+Hasledes **in O.F.** Rashi [is answering the question:] שידפון is a type of disease, affecting only people, not grain. [So why does it say שדופות]? He answers: In O.F., [afflicted grain] is called *hasledes,* even though this is a human disease. And so it is in Hebrew. Whereas Onkelos does not translate שדופות as שידפון, but as שקיפן, which means “beaten.” So explains *Re’m*. But *Maharshal* writes about this: To me it does not seem so, because in Devarim 28:22 Rashi clearly explains that שידפון is an epidemic affecting grain. It must be that שידפון and שדופות are different, for Rashi cites a different O.F. word here than he does there. And we cannot say that here Rashi is explaining [it in connection with] the wind, because Rashi there explains differently in connection with the wind.
 
 
 ###### Siftei Chakhamim, Genesis 41:6:2
@@ -23001,7 +23001,7 @@ Hasledes **in O.F.**Rashi [is answering the question:] שידפון is a type of
 **רוח מזרחית שקורין ביש"א.** דק"ל דכאן משמע שרוח מזרחית רע הוא ובמקום אחר (יומא כא:) אמרינן דרוח מזרחית הוא טוב יותר מכל הרוחות וסימן ברכה הוא לעולם ל"פ רוח מזרחית וכו'. ר"ל דלרוח מזרחית יש ג' רוחות דאותו רוח שקורין ביש"א הוא רע:
 
 
-The wind from the east which is called bise**[in O.F.].**Rashi is answering the question: It is implied here that the east wind is bad, while in Yoma 21b it says that the east wind is the best of all winds and it is a sign of blessing for the world. Thus Rashi explains: “The wind from the east which is called *bise*.” Rashi is saying that the east has three kinds of winds, and the one called *bise*is bad.
+The wind from the east which is called bise **[in O.F.].** Rashi is answering the question: It is implied here that the east wind is bad, while in Yoma 21b it says that the east wind is the best of all winds and it is a sign of blessing for the world. Thus Rashi explains: “The wind from the east which is called *bise*.” Rashi is saying that the east has three kinds of winds, and the one called *bise* is bad.
 
 
 ###### Siftei Chakhamim, Genesis 41:7:1
@@ -23056,7 +23056,7 @@ The wind from the east which is called bise**[in O.F.].**Rashi is answering the 
 **שוטה ואין ראוי לגדולה.** ר"ל נער בגימ' שוטה:
 
 
-**A fool, and is not fit for greatness.** I.e., נער in gematria**equals שוטה.
+**A fool, and is not fit for greatness.** I.e., נער in gematria equals שוטה.
 
 
 ###### Siftei Chakhamim, Genesis 41:12:2
@@ -23155,7 +23155,7 @@ The wind from the east which is called bise**[in O.F.].**Rashi is answering the 
 **כל לשון רקות שבמקרא חסרי בשר.** פירוש משום דאמרי' כל אכין ורקין מעוטין הן ורקות דהכא נמי מיעוט הוא ומאי ממעט. ממעט בשר אבל אין פי' כמו ריק בציר"י ומעלומי העי"ן:
 
 
-All terms of רקות**that appear in Scripture [refer to] lacking of flesh.**Meaning: the words אך and רק always come to exclude something. Here, too, רקות comes to exclude. What does it exclude? Flesh. It does not mean רֵק (empty), because that word is missing the middle letter of the root [and thus would not take a *dagesh*in the ק].
+All terms of רקות **that appear in Scripture [refer to] lacking of flesh.** Meaning: the words אך and רק always come to exclude something. Here, too, רקות comes to exclude. What does it exclude? Flesh. It does not mean רֵק (empty), because that word is missing the middle letter of the root [and thus would not take a *dagesh* in the ק].
 
 
 ###### Siftei Chakhamim, Genesis 41:23:1
@@ -23221,7 +23221,7 @@ Onkelos translates it נצן לקין**...** Question: Why does Rashi cite Onkel
 **ונקוד בפתח קטן כו'.** פתח קטן הוא סגול קמץ קטן הוא צירי:
 
 
-And is vocalized with a patach koton**...** A *patach koton*is [what we call] a *segol*, and a *kametz koton*is [what we call] a *tzeirei.*
+And is vocalized with a patach koton**...** A *patach koton* is [what we call] a *segol*, and a *kametz koton* is [what we call] a *tzeirei.*
 
 
 ###### Siftei Chakhamim, Genesis 41:36:1
@@ -23243,7 +23243,7 @@ And is vocalized with a patach koton**...** A *patach koton*is [what we call] a 
 **לקיום הארץ.** ר"ל לא לאדמה אלא לבריות:
 
 
-For maintaining**the country.**I.e., it is not for [maintaining] the soil but for [the survival of] the people.
+For maintaining **the country.** I.e., it is not for [maintaining] the soil but for [the survival of] the people.
 
 
 ###### Siftei Chakhamim, Genesis 41:38:1
@@ -23265,7 +23265,7 @@ For maintaining**the country.**I.e., it is not for [maintaining] the soil but fo
 **אם נלך ונבקשנו הנמצא כמוהו כו'.** ולהכי מביא התרגום לפרש הנמצא כזה ר"ל עתה אם נמצא כזה ולא שיהיה פי' מעולם שזה אינו אמת שהרי היה אברהם יצחק ויעקב לכך צריך לפרש עתה וזה מבואר בתרגום יותר מבקרא דבתרגום אם בא לומר אם נמצא כבר הל"ל אם אשתכח כדין אבל במקרא אין חילוק בין ל' עבר בין ל' עתיד שהוא מלת הנמצא וכו'. והתרגום מדקדק ג"כ מן הקרא שזה אינו ל' עבר מדכתיב הנמצא כזה וגו' היה לו לומר הנמצא איש אשר רוח אלקים בו כזה אלא מ"ה אמר כזה בתחילה כדי שיהא מוסב איש אשר רוח אלהים על כזה כלומר שאין איש כזה ברוח אלהים וגו' וכל זה כדי להורות לנו שקאי על נלך ונבקשנו עתה ודו"ק. [מהרש"ל]:
 
 
-**If we would go and search for him, would we find another like him...** Rashi cites Onkelos in order to say that הנמצא כזה means, “Would we *now* find one like him,” rather than, “Would one like him *ever have*been found.” The latter is not true since there was Avraham, Yitzchok and Yaakov. Thus it must mean “now,” and this is seen more clearly from Onkelos: if Onkelos meant, “*Ever have*been found,” he would have said אם אשתכח כדין (past tense). But in Scripture, הנמצא is conjugated in the same manner for both the past tense and the future tense. Onkelos deduced that it is not past tense because it is writtenהנמצא כזה איש אשר רוח אלקים בו, rather than הנמצא איש אשר רוח אלקים בו כזה. The verse placed כזה at the beginning in order to connect it with איש אשר רוח אלקים, conveying that no one has Hashem’s spirit like he does. All this shows that it means, “Would we *now* find one like him?” (*Maharshal*)
+**If we would go and search for him, would we find another like him...** Rashi cites Onkelos in order to say that הנמצא כזה means, “Would we *now* find one like him,” rather than, “Would one like him *ever have* been found.” The latter is not true since there was Avraham, Yitzchok and Yaakov. Thus it must mean “now,” and this is seen more clearly from Onkelos: if Onkelos meant, “*Ever have* been found,” he would have said אם אשתכח כדין (past tense). But in Scripture, הנמצא is conjugated in the same manner for both the past tense and the future tense. Onkelos deduced that it is not past tense because it is writtenהנמצא כזה איש אשר רוח אלקים בו, rather than הנמצא איש אשר רוח אלקים בו כזה. The verse placed כזה at the beginning in order to connect it with איש אשר רוח אלקים, conveying that no one has Hashem’s spirit like he does. All this shows that it means, “Would we *now* find one like him?” (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 41:39:1
@@ -23449,7 +23449,7 @@ For maintaining**the country.**I.e., it is not for [maintaining] the soil but fo
 **והרי כי משמש בלשון דהא.** דחדל משמע שמעצמו חדל ולמה לא ספר יותר כי אין מספר כלומר שהוא יודע שבודאי לא יהיה לו מספר שכל כך הרבה היה וחדל מתחילה הסופר לספור. [מהרש"ל]:
 
 
-Here כי**means because.**[Meaning:] חדל implies that the counter decided on his own to give up, [but could have continued]. Why did he not count more? “Because there were no numbers.” I.e., he knew he will surely run out of numbers because there was so much — thus he gave up from the beginning. (*Maharshal*)
+Here כי **means because.** [Meaning:] חדל implies that the counter decided on his own to give up, [but could have continued]. Why did he not count more? “Because there were no numbers.” I.e., he knew he will surely run out of numbers because there was so much — thus he gave up from the beginning. (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 41:50:1
@@ -23548,7 +23548,7 @@ Similar to: ומרוה גם הוא יורא. The א of תתראו replaces the �
 **ות"א בדקא דארעא כמו בדק הבית כו'.** פי' סדק של עיר:
 
 
-Onkelos translates it: בדקא דארעא**as in בדק הבית...**Meaning: breach in the [wall of the] town.
+Onkelos translates it: בדקא דארעא **as in בדק הבית...** Meaning: breach in the [wall of the] town.
 
 
 ###### Siftei Chakhamim, Genesis 42:10:1
@@ -23625,7 +23625,7 @@ Onkelos translates it: בדקא דארעא**as in בדק הבית...**Meaning: b
 **ואם לא תביאוהו חי פרעה כי מרגלים אתם.** שא"א לומר ואם לא תבחנו חי פרעה וכו' שאף אם לא יבחנו לא יחייב שהם מרגלים:
 
 
-If you do not bring him**, then by Pharaoh’s life, you are spies.**[Rashi knows this] because it cannot mean that “If you are not *tested*, then by Pharaoh’s life, you are spies.” For even if they are not tested, they are not necessarily spies.
+If you do not bring him**, then by Pharaoh’s life, you are spies.** [Rashi knows this] because it cannot mean that “If you are not *tested*, then by Pharaoh’s life, you are spies.” For even if they are not tested, they are not necessarily spies.
 
 
 ###### Siftei Chakhamim, Genesis 42:17:1
@@ -23647,7 +23647,7 @@ If you do not bring him**, then by Pharaoh’s life, you are spies.**[Rashi know
 **שאתם אסורים בו עכשיו.** שלא נחשוב שהכינוי מורה שמתחלה נעשה בשבילם:
 
 
-**In which you are now imprisoned.** [Rashi explains this] so we will not think that משמרכם (*your*place of guarding) means that it was made especially for them.
+**In which you are now imprisoned.** [Rashi explains this] so we will not think that משמרכם (*your* place of guarding) means that it was made especially for them.
 
 
 ###### Siftei Chakhamim, Genesis 42:19:2
@@ -23658,7 +23658,7 @@ If you do not bring him**, then by Pharaoh’s life, you are spies.**[Rashi know
 **מה שקניתם לרעבון אנשי בתיכם.** ומלת שבר מורה על הקנייה לא על המכר ומפני שהרעבון אינו לבתיהם הוצרך להוסיף אנשי בתיכם:
 
 
-**That you bought for the hunger of the people of your household.** [Here,] שבר denotes buying, not selling. And since hunger is not applicable to their houses, Rashi added “*the people*of your houses.”
+**That you bought for the hunger of the people of your household.** [Here,] שבר denotes buying, not selling. And since hunger is not applicable to their houses, Rashi added “*the people* of your houses.”
 
 
 ###### Siftei Chakhamim, Genesis 42:20:1
@@ -23669,7 +23669,7 @@ If you do not bring him**, then by Pharaoh’s life, you are spies.**[Rashi know
 **יתאמתו ויתקיימו כמו אמן אמן כו'.** ר"ל אין ויאמנו מל' אמונה אלא כמו ואמרה האשה אמן וגו' (במדבר ה כב) שפי' אמת שאמר הכהן יתן וגו' ועליו כתיב ואמרה האשה אמן ולא יפול בו לשון אמונה רק אמת יהיה זה שתהיה ירכה נופלת וכו':
 
 
-Will be shown to be true... as in: אמן אמן**...**Rashi is saying that ויאמנו does not mean “faithful” (אמונה). It means “true,” as in: “And the woman shall say אמן... (Bamidbar 5:22). For the *kohein*says [to the *sotah*], “Adonoy shall make you a curse and an oath...” and then it is written, “And the woman shall say אמן.” There, אמן cannot mean “faithful.” It can mean only it will be “true” that her thigh will collapse, etc.
+Will be shown to be true... as in: אמן אמן**...** Rashi is saying that ויאמנו does not mean “faithful” (אמונה). It means “true,” as in: “And the woman shall say אמן... (Bamidbar 5:22). For the *kohein* says [to the *sotah*], “Adonoy shall make you a curse and an oath...” and then it is written, “And the woman shall say אמן.” There, אמן cannot mean “faithful.” It can mean only it will be “true” that her thigh will collapse, etc.
 
 
 ###### Siftei Chakhamim, Genesis 42:23:1
@@ -23944,7 +23944,7 @@ Will be shown to be true... as in: אמן אמן**...**Rashi is saying that וי
 **ואונקלוס שתרגם ולאסתקפא עלנא הוא כו'.** ר"ל על ולהתנפל תירגם כן:
 
 
-According to Onkelos who translates as ולאסתקפא עלנא**...**I.e., this translation is for ולהתנפל.
+According to Onkelos who translates as ולאסתקפא עלנא**...** I.e., this translation is for ולהתנפל.
 
 
 ###### Siftei Chakhamim, Genesis 43:18:2
@@ -24262,7 +24262,7 @@ According to Onkelos who translates as ולאסתקפא עלנא**...**I.e., thi
 **ואין זה ל' בית ממש כו'.** דא"כ לא היה לו לינקד וישמע בשו"א תחת השי"ן אלא בקמץ היה לינקוד תחת השי"ן. [מהרש"ל]:
 
 
-**Here, the reference is not to a literal house...** Otherwise, it would not be vocalized וַיִשְמַע, but rather וַיִשָמַע, [so it would mean, “It was heard in the house of Pharaoh”].**(*Maharshal*)
+**Here, the reference is not to a literal house...** Otherwise, it would not be vocalized וַיִשְמַע, but rather וַיִשָמַע, [so it would mean, “It was heard in the house of Pharaoh”]. (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 45:4:1
@@ -24306,7 +24306,7 @@ According to Onkelos who translates as ולאסתקפא עלנא**...**I.e., thi
 **על שני מקדשות שעתידין להיות וכו'.** מדכתיב כאן צוארי ולא כתיב צואריו ונאמר בשיר השירים (ז ה) צוארך כמגדל השן מה להלן מקדש אף כאן מקדש:
 
 
-**For the two Temples which were destined to be...** [According to *Re’m,*Rashi knows that it alludes to *two*] because it is written צוארֵי (plural) rather than צואריו. And [Rashi knows that it alludes to the *Temple* because] it says in Shir Hashirim (7:5), “Your neck (צוארך) is like an ivory tower.” Just as there, צוארך refers to the Temple, so too here, צוארי refers to the Temple.
+**For the two Temples which were destined to be...** [According to *Re’m,* Rashi knows that it alludes to *two*] because it is written צוארֵי (plural) rather than צואריו. And [Rashi knows that it alludes to the *Temple* because] it says in Shir Hashirim (7:5), “Your neck (צוארך) is like an ivory tower.” Just as there, צוארך refers to the Temple, so too here, צוארי refers to the Temple.
 
 
 ###### Siftei Chakhamim, Genesis 45:14:2
@@ -24416,7 +24416,7 @@ According to Onkelos who translates as ולאסתקפא עלנא**...**I.e., thi
 **לא היה לבו פונה אל הדברים כו'.** דהוקשה לו למה לא האמין שהוא חי והלא הוא עצמו היה חושדן שמא מכרוהו. ועל זה תירץ מכיון שאמרו שהוא מושל ואין זה הדעת סובלת להאמין שאיש נכרי ימשול וכ"ש במצרים שאין עבד מולך ומדהא ליתא הא נמי ליתא לכן לא היה פונה אל הדברים ודו"ק. [נח"י]:
 
 
-**His heart was not swayed by their words...** [Rashi is answering the question:] Why did Yaakov not believe that Yoseif was alive? He himself had suspected them of selling him! Rashi answers: They said Yoseif was the ruler, and it is implausible that a foreigner would become the ruler, especially in Egypt where a slave may not rule. [Yaakov reasoned:] since this [i.e., that Yoseif is a ruler] is not so, that [i.e., Yoseif is alive] is also not so. Therefore [Rashi says], “His heart was not swayed by their words, [i.e., *all*of their words].” (*Nachalas Yaakov*)
+**His heart was not swayed by their words...** [Rashi is answering the question:] Why did Yaakov not believe that Yoseif was alive? He himself had suspected them of selling him! Rashi answers: They said Yoseif was the ruler, and it is implausible that a foreigner would become the ruler, especially in Egypt where a slave may not rule. [Yaakov reasoned:] since this [i.e., that Yoseif is a ruler] is not so, that [i.e., Yoseif is alive] is also not so. Therefore [Rashi says], “His heart was not swayed by their words, [i.e., *all* of their words].” (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Genesis 45:27:1
@@ -24471,7 +24471,7 @@ According to Onkelos who translates as ולאסתקפא עלנא**...**I.e., thi
 **סרח בת אשר ויוכבד בת לוי.** וא"ת והרי גם כתיב ובנותיו לשון רבים והרי לא היתה לו רק דינה. ואין לומר כרבי יהודה דאמר אחיות תאומות נולדו עם כל שבט ונשאום דהא לפני ירידתן מתו כדפירש רש"י בסמוך (פסוק כו) וגם אין לומר כרבי נחמיה דאמר כנעניות היו אלא מהו בנותיו כלותיו שאין אדם נמנע מלקרות לחתנו בנו ולכלתו בתו. ולעיל בפרשת וישב (לז לה) הביא רש"י הפלוגתא בפסוק ויקומו כל בניו וכל בנותיו לנחמו וא"כ בנותיו היינו כלותיו זה אינו דהא יוצאי ירכו קחשיב כאן. ולי נראה ליישב שדרך הכתוב כשידבר בייחוסי הרבים יאמר ביחיד לשון רבים ובני דן חושים (פסוק כג) ובני פלוא אליאב (במדבר כו ח) ומכל מקום אע"ג דבנותיו קאי אדינה לחוד אפ"ה היכא דאיכא לרבויי מרבינן ולא סמכינן אשנויי דחיקא ולכן פירש סרח ויוכבד. וכן משמע בב"ב (קמג:). ואין להקשות איפכא בפסוק ויקומו לנחמו מנ"ל לר"י לומר תאומות ולרבי נחמיה כלותיו דילמא דינה לבדה היתה כמו הכא דשאני התם דכתיב וכל בנותיו. א"נ שאני הכא דאיכא יחוסי דרבים כנ"ל. [נח"י]:
 
 
-**Asher’s daughter, Serach and Leivi’s daughter, Yocheved.** You might ask: Why does Scripture write “his daughters” in the plural form? He had only Dinah! We cannot answer that this is in accordance with R. Yehudah who said that a twin sister was born with each of Yaakov’s sons, and the sons married them [i.e., each married another’s twin]. This cannot be, for the twin sisters died before coming to Egypt, as Rashi explains on v. 26. Neither can we answer that it is in accordance with R. Nechemiah who said that the wives of Yaakov’s sons were [born of fathers from other nations and mothers who were] Canaanites, and Scripture calls them Yaakov’s “daughters” because people call their sons-in-law “son” and their daughters-in-law “daughter.” Rashi cited these two conflicting opinions on the verse, “All his sons and *all his daughters* rose to console him” (37:35). Accordingly, [also here] “his daughters” will mean his daughters-in-law. But this cannot be, for Scripture is counting Yaakov’s own offspring here [as it says in v. 26]. It seems the answer is: When Scripture treats the genealogy of many people, it speaks in plural even for one person. [Examples are:] “The *sons* of Don were Chushim” (v. 23), and, “The *sons* of Palu were Eliav” (Bamidbar 26:8). Although [it might infer that] “his daughters” means Dinah alone, we still would prefer to include [other descendants] where possible, rather than relying on stretched explanations. Thus Rashi explains [“his granddaughters” as] Serach and Yocheved, [even though Yocheved is not expressly mentioned in this section]. And so it seems from Bava Basra 143b. We need not ask then on the contrary: [If this is true, then] on the verse, “They rose to console him” (37:35), why did R. Yehudah say they were twins, and R. Nechemiah say they were daughters-in-law? Perhaps it was only Dinah! For [the answer is:] It is different there, because it is written, “*All*his daughters.” Alternatively, it is different in this case, because here it is treating the genealogy of many people, as mentioned above. (*Nachalas Yaakov*)
+**Asher’s daughter, Serach and Leivi’s daughter, Yocheved.** You might ask: Why does Scripture write “his daughters” in the plural form? He had only Dinah! We cannot answer that this is in accordance with R. Yehudah who said that a twin sister was born with each of Yaakov’s sons, and the sons married them [i.e., each married another’s twin]. This cannot be, for the twin sisters died before coming to Egypt, as Rashi explains on v. 26. Neither can we answer that it is in accordance with R. Nechemiah who said that the wives of Yaakov’s sons were [born of fathers from other nations and mothers who were] Canaanites, and Scripture calls them Yaakov’s “daughters” because people call their sons-in-law “son” and their daughters-in-law “daughter.” Rashi cited these two conflicting opinions on the verse, “All his sons and *all his daughters* rose to console him” (37:35). Accordingly, [also here] “his daughters” will mean his daughters-in-law. But this cannot be, for Scripture is counting Yaakov’s own offspring here [as it says in v. 26]. It seems the answer is: When Scripture treats the genealogy of many people, it speaks in plural even for one person. [Examples are:] “The *sons* of Don were Chushim” (v. 23), and, “The *sons* of Palu were Eliav” (Bamidbar 26:8). Although [it might infer that] “his daughters” means Dinah alone, we still would prefer to include [other descendants] where possible, rather than relying on stretched explanations. Thus Rashi explains [“his granddaughters” as] Serach and Yocheved, [even though Yocheved is not expressly mentioned in this section]. And so it seems from Bava Basra 143b. We need not ask then on the contrary: [If this is true, then] on the verse, “They rose to console him” (37:35), why did R. Yehudah say they were twins, and R. Nechemiah say they were daughters-in-law? Perhaps it was only Dinah! For [the answer is:] It is different there, because it is written, “*All* his daughters.” Alternatively, it is different in this case, because here it is treating the genealogy of many people, as mentioned above. (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Genesis 46:8:1
@@ -24526,7 +24526,7 @@ According to Onkelos who translates as ולאסתקפא עלנא**...**I.e., thi
 **לתקן לו בית תלמוד כו'.** רצונו לומר, מדכתיב להורות חסר וי"ו שני, יש בו אותיות תורה:
 
 
-**To prepare a house of study...** I.e., since it is written להורת without a second *vav,*it contains the letters [of the word] תורה.
+**To prepare a house of study...** I.e., since it is written להורת without a second *vav,* it contains the letters [of the word] תורה.
 
 
 ###### Siftei Chakhamim, Genesis 46:29:1
@@ -24680,7 +24680,7 @@ According to Onkelos who translates as ולאסתקפא עלנא**...**I.e., thi
 **ודומה לו כמתלהלה היורה זקים.** שהה"א הוא תמורת האל"ף כי אותיות אהו"י מתחלפים:
 
 
-Similar to this is: כמתלהלה**who shoots firebrands.**I.e., the ה of כמתלהלה is in place of א, as the letters א–ה–ו–י are interchangeable.
+Similar to this is: כמתלהלה **who shoots firebrands.** I.e., the ה of כמתלהלה is in place of א, as the letters א–ה–ו–י are interchangeable.
 
 
 ###### Siftei Chakhamim, Genesis 47:14:1
@@ -24867,7 +24867,7 @@ Similar to this is: כמתלהלה**who shoots firebrands.**I.e., the ה of כמ
 **דבר אחר שבקש לגלות את הקץ כו'.** וא"ת לפי פירוש ראשון היה לו לסתום לקמן (מט לג) בפסוק שנכתב בו שמת יעקב ולפי דבר אחר היה לו לסתום בפסוק האספו והגידה לכם (להלן מט א). ויש לומר דאמצע הסדרה אינו ניכר אם נסתמה שדרכו להיות נסתם ולא הייתי יודע הדרשות הללו וכאן הוא מונה כל שנותיו והוי מקום מיתתו וכן לענין גלות הקץ דמסתמא לא היה מגלה להם הקץ אלא סמוך למיתתו וכאן הוא מקום מיתתו כדפרש"י לכך מוכח שפיר מיניה. ומהרש"ל כתב דלפי טעם ראשון קשה היה לו לסתום פרשת שמות שהרי בפרשה זו לא הזכיר השעבוד לכן פי' ד"א וכו' ולפי ד"א קשה היה לו לסתום הפרשה של ויקרא יעקב לבניו וגו' (שם) לכן צריך גם לטעם א':
 
 
-**An alternate explanation: Because he wished to reveal the End...** You might ask: According to the first explanation, it should be “closed” [not here but] in the verse where it is written that Yaakov died (49:33). And according to the alternate explanation, it should be “closed” in the verse, “Gather around and I will tell you... the end of days” (49:1). The answer is: In the middle of the *parshah*it would not be noticeable that it is “closed,” since it is usually “closed” there, so we would not know [that we should make] these expositions. And here Scripture enumerates Yaakov’s years, so it is considered the place where he died. And [this as well answers the explanation of] “reveal the End”: Yaakov assumedly would not reveal the End until close to his death, and here is the place of his death, as Rashi explains. Therefore, [the basis for Rashi’s interpretations] is evident. *Maharshal* writes that there is a question on the first explanation: This *parshah* does not mention the bondage. Why then was Parshas**Shemos not “closed”? Therefore Rashi brings the alternate explanation. And there is a question on the alternate explanation: Why is it not “closed” at the section of (49:1), “Yaakov called for his sons... gather around and I will tell you...”? Therefore Rashi brings also the first explanation.
+**An alternate explanation: Because he wished to reveal the End...** You might ask: According to the first explanation, it should be “closed” [not here but] in the verse where it is written that Yaakov died (49:33). And according to the alternate explanation, it should be “closed” in the verse, “Gather around and I will tell you... the end of days” (49:1). The answer is: In the middle of the *parshah* it would not be noticeable that it is “closed,” since it is usually “closed” there, so we would not know [that we should make] these expositions. And here Scripture enumerates Yaakov’s years, so it is considered the place where he died. And [this as well answers the explanation of] “reveal the End”: Yaakov assumedly would not reveal the End until close to his death, and here is the place of his death, as Rashi explains. Therefore, [the basis for Rashi’s interpretations] is evident. *Maharshal* writes that there is a question on the first explanation: This *parshah* does not mention the bondage. Why then was Parshas Shemos not “closed”? Therefore Rashi brings the alternate explanation. And there is a question on the alternate explanation: Why is it not “closed” at the section of (49:1), “Yaakov called for his sons... gather around and I will tell you...”? Therefore Rashi brings also the first explanation.
 
 
 ###### Siftei Chakhamim, Genesis 47:29:1
@@ -24988,7 +24988,7 @@ Similar to this is: כמתלהלה**who shoots firebrands.**I.e., the ה of כמ
 **מכאן אמרו שהשכינה למעלה מראשותיו של חולה כו'.** אף על פי שלא היה חולה מ"מ תשש כחו והיה כחולה דאל"כ למה בקש מקום קבורתו:
 
 
-It is from here that they derived that the Shechinah**is above the headrest of a sick person...**Although Yaakov was not sick [then], he had weakened and was as if sick. Otherwise, why did he request [regarding] his burial place?
+It is from here that they derived that the Shechinah **is above the headrest of a sick person...** Although Yaakov was not sick [then], he had weakened and was as if sick. Otherwise, why did he request [regarding] his burial place?
 
 
 ###### Siftei Chakhamim, Genesis 47:31:4
@@ -25109,7 +25109,7 @@ It is from here that they derived that the Shechinah**is above the headrest of a
 **אם תוליד עוד לא יהיו במנין כו'.** דמל' אשר משמע דודאי הוא שיוליד לכן פי' אם תוליד דאשר הוא אם הואיל ומצינו דאם הוא אשר כדפירש"י בפ' חיי שרה (לעיל כד יט) גם אשר הוא אם:
 
 
-**If you will have any more children they will not be counted...** Since אשר seems to imply that he surely will have children, Rashi explains: “*If*you will have any more children.” This is because אשר can mean אם (if). Since we find that אם can mean אשר, as Rashi explained on 24:19, therefore אשר can mean אם.
+**If you will have any more children they will not be counted...** Since אשר seems to imply that he surely will have children, Rashi explains: “*If* you will have any more children.” This is because אשר can mean אם (if). Since we find that אם can mean אשר, as Rashi explained on 24:19, therefore אשר can mean אם.
 
 
 ###### Siftei Chakhamim, Genesis 48:6:2
@@ -25186,7 +25186,7 @@ It is from here that they derived that the Shechinah**is above the headrest of a
 **הראה לו שטר אירוסין ושטר כתובה כו'.** וקשה למה הראה לו שטר אירוסין ואח"כ בקש רחמים ולמה לא עשה להיפך. ויש לומר שמתחילה היה סבור דמ"ה אינו רוצה לברך אותן משום שאינן בני קידושין והם ממזרים ולכך הראה לו שטר וכו' שאינן ממזרים וכיון שראה שעדיין לא בירך אותם אמר בודאי נסתלקה ממנו רוח הקודש ובקש רחמים. [מהרש"ל]:
 
 
-**He showed him his betrothal and marriage contracts...** Question: Why did Yoseif show him the betrothal contract, and then pray? Why not the other way around? The answer is: At first he thought Yaakov did not want to bless them because they were born out of wedlock and were illegitimate children. So he showed him the contract, [proving] they were legitimate children. When he saw that Yaakov still did not bless them, he figured that surely *ruach hakodesh*must have left him, and he prayed for compassion. (*Maharshal*)
+**He showed him his betrothal and marriage contracts...** Question: Why did Yoseif show him the betrothal contract, and then pray? Why not the other way around? The answer is: At first he thought Yaakov did not want to bless them because they were born out of wedlock and were illegitimate children. So he showed him the contract, [proving] they were legitimate children. When he saw that Yaakov still did not bless them, he figured that surely *ruach hakodesh* must have left him, and he prayed for compassion. (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Genesis 48:11:1
@@ -25241,7 +25241,7 @@ It is from here that they derived that the Shechinah**is above the headrest of a
 **מנשה ואפרים.** דאי לא היה מפרש רש"י בהדיא הייתי אומר דעל כרחך צ"ל דלאו מנשה ואפרים הוא דהא כתיב בסמוך בהדיא (פסוק כ) דבירך אותם ומה צריך לו לברך פעם אחרת וה"א דנערים הם בנים קטנים של יוסף לכך צריך רש"י לפרש דמנשה ואפרים הוא דהא לא היו לו בנים אחרים: והא דבירך אותם שני פעמים י"ל דהכא כתיב ויברך את יוסף וכלל אותם בברכתו של יוסף אבל לא בירך אותם בפני עצמן ולקמן ברכן בברכה בפני עצמן: ולענ"ד נראה לי מפני שכתוב הנערים בה"א הידיעה הנזכרים לעיל ולא נזכרו כ"א מנשה ואפרים גם לא נודע ליוסף שאר נערים דהא פי' לעיל אשר הולדת אם תלד. [קיצור מזרחי]:
 
 
-**Menasheh and Ephraim.** If Rashi did not specifically explain this, we would think that it cannot mean Ephraim and Menasheh. Since it is specifically written in v. 20 that Yaakov blessed them, why then would he bless them again? Thus we would have thought that “the lads” were Yoseif’s young sons. Therefore Rashi explains that it refers to Menasheh and Ephraim. [Rashi knows this] because Yoseif did not have other sons. And why did he bless them twice? The answer is: Here it is written, “He blessed Yoseif,” and he included them in Yoseif’s blessing but did not bless them on their own. In v. 20 he gave them their own blessing. But to me it seems [that Rashi knew it means Menasheh and Ephraim] because it is written *“the*lads,” meaning those mentioned above, and only Menasheh and Ephraim were mentioned. Furthermore, Yoseif is not known to have had any other sons. The proof is that on v. 6, Rashi explained אשר הולדת to mean, “*If* you will have any more sons.” (*Kitzur Mizrachi*)
+**Menasheh and Ephraim.** If Rashi did not specifically explain this, we would think that it cannot mean Ephraim and Menasheh. Since it is specifically written in v. 20 that Yaakov blessed them, why then would he bless them again? Thus we would have thought that “the lads” were Yoseif’s young sons. Therefore Rashi explains that it refers to Menasheh and Ephraim. [Rashi knows this] because Yoseif did not have other sons. And why did he bless them twice? The answer is: Here it is written, “He blessed Yoseif,” and he included them in Yoseif’s blessing but did not bless them on their own. In v. 20 he gave them their own blessing. But to me it seems [that Rashi knew it means Menasheh and Ephraim] because it is written *“the* lads,” meaning those mentioned above, and only Menasheh and Ephraim were mentioned. Furthermore, Yoseif is not known to have had any other sons. The proof is that on v. 6, Rashi explained אשר הולדת to mean, “*If* you will have any more sons.” (*Kitzur Mizrachi*)
 
 
 ###### Siftei Chakhamim, Genesis 48:17:1
@@ -25436,7 +25436,7 @@ It is from here that they derived that the Shechinah**is above the headrest of a
 **ד"א מכרותיהם. בארץ מגורתם כו'.** לפי שהכ"ף במלת מכרותיהם נחלפת בגימ"ל שהם מאותיות גיכ"ק:
 
 
-Another explanation of מכרותיהם**: in the land of their sojournings (מגורתם)...**[Rashi knows this] because the כ of מכרותיהם is interchangeable with a ג, since they are among the group of letters of ג–י–כ–ק [that are interchangeable].
+Another explanation of מכרותיהם**: in the land of their sojournings (מגורתם)...** [Rashi knows this] because the כ of מכרותיהם is interchangeable with a ג, since they are among the group of letters of ג–י–כ–ק [that are interchangeable].
 
 
 ###### Siftei Chakhamim, Genesis 49:6:1
@@ -25458,7 +25458,7 @@ Another explanation of מכרותיהם**: in the land of their sojournings (מ�
 **כשנתייחסו בני קרח על הדוכן נאמר כו'.** וי"ל דלכך הביאו רש"י דאל תקשה מנא ליה לפרש כן דילמא מה שלא מנה יעקב במעשה זמרי ובקרח דאין דרך של קרא לייחס אלא עד השבטים לכך הביא זה דהא מצינו שייחס עד אחר יעקב ואם כן למה לא יחסו גבי קרח אלא עד לוי וקשיא קראי אהדדי אלא ע"כ צריך לומר דיעקב בקש על זה שלא לייחסו שם. ובזה נראה שיתורץ קושיות הרא"ם שהקשה אדרבה קשה בדברי הימים למה הוזכר שם שמו של יעקב שלא כמנהג. ועוד כתב הרא"ם אך קשה א"כ גבי זמרי בן סלוא שלא מצינו שנזכר שמו של יעקב על זמרי נימא שמה שלא נאמר לשמעוני בן יעקב הוא מפני שראשי המשפחות אינן עולין רק עד השבטים. ונראה כיון שמצינו גבי קרח שלא יחסו אותו עד יעקב מפני תפלתו כמו שכתבתי דאל"כ היה קשיא קראי אהדדי א"כ גבי זמרי נמי נימא מפני תפלתו של יעקב הוא דהא גבי הדדי נקטי להו דכתיב בסודם וגו' וק"ל:
 
 
-**When the lineage of Korach is recorded concerning the “platform,” it is said...** It seems Rashi cites this so we will not ask: How does Rashi know that the verse means this? Perhaps the Torah omitted Yaakov from the episodes of Zimri and Korach because it is Scripture’s way to trace lineage back to the Twelve Tribes, but not further. Therefore Rashi cites this verse where the lineage is traced back to Yaakov. If so, why in [Parshas] Korach did the lineage go back only to Leivi? The verses seem to conflict. Perforce, it is because Yaakov had requested that he not be mentioned in the lineage there. This seems to be an answer to *Re’m,*who asked the question: why is Yaakov’s name mentioned in Divrei Hayamim contrary to the manner in which it is mentioned in Scripture? *Re’m* also asks: Nowhere is Yaakov’s name mentioned in Scripture in connection with Zimri. If so, why did we not say that Scripture fails to say זמרי בן סלוא נשיא בית אב לשמעוני בן יעקב simply because heads of families are traced back to the Twelve Tribes, not further? It seems the answer is: We see that the reason *Korach’s* lineage is not traced back to Yaakov is due to Yaakov’s prayer, as I wrote, for otherwise the verses would conflict. If so, with Zimri too it was due to Yaakov’s prayer. For the verse mentions the two together: “My soul will not enter their secret council (Zimri), [let my honor not be identified with their assembly (Korach)].”
+**When the lineage of Korach is recorded concerning the “platform,” it is said...** It seems Rashi cites this so we will not ask: How does Rashi know that the verse means this? Perhaps the Torah omitted Yaakov from the episodes of Zimri and Korach because it is Scripture’s way to trace lineage back to the Twelve Tribes, but not further. Therefore Rashi cites this verse where the lineage is traced back to Yaakov. If so, why in [Parshas] Korach did the lineage go back only to Leivi? The verses seem to conflict. Perforce, it is because Yaakov had requested that he not be mentioned in the lineage there. This seems to be an answer to *Re’m,* who asked the question: why is Yaakov’s name mentioned in Divrei Hayamim contrary to the manner in which it is mentioned in Scripture? *Re’m* also asks: Nowhere is Yaakov’s name mentioned in Scripture in connection with Zimri. If so, why did we not say that Scripture fails to say זמרי בן סלוא נשיא בית אב לשמעוני בן יעקב simply because heads of families are traced back to the Twelve Tribes, not further? It seems the answer is: We see that the reason *Korach’s* lineage is not traced back to Yaakov is due to Yaakov’s prayer, as I wrote, for otherwise the verses would conflict. If so, with Zimri too it was due to Yaakov’s prayer. For the verse mentions the two together: “My soul will not enter their secret council (Zimri), [let my honor not be identified with their assembly (Korach)].”
 
 
 ###### Siftei Chakhamim, Genesis 49:6:3
@@ -25579,7 +25579,7 @@ Another explanation of מכרותיהם**: in the land of their sojournings (מ�
 **עין תלעג לאב ותבז ליקהת אם.** מביא ראיה דיקהת בחד יו"ד ל' אסיפה:
 
 
-The eye that mocks the father and despises ליקהת אם**the gathering of wrinkles upon her face.**Rashi is citing a proof that יקהת with one י means gathering.
+The eye that mocks the father and despises ליקהת אם **the gathering of wrinkles upon her face.** Rashi is citing a proof that יקהת with one י means gathering.
 
 
 ###### Siftei Chakhamim, Genesis 49:10:5
@@ -26352,7 +26352,7 @@ The same is true of the words שוֹבֵר (break) and מְשַׁבֵּר , דו
 **אף עליהם גזר כו'.** מקשים העולם, אם כן, מאי דכתיב הבה נתחכמה לו למושיען של ישראל שכבר נשבע וכו', מאי נתחכמה שייך, הא משום איצטגניניו היה זה שציוה להשליך ליאור, משום שעתיד ללקות במים. וי"ל דלעיל לא צוה אלא על העברים, ועל אותו ציווי נאמר מאמר הבה נתחכמה לו למושיען של ישראל, אבל אותו יום שנולד משה היה ציווי אחר אף על המצרים, שישליכו אותן למים כל הנולדים באותו יום לבד, וזה היה בעבור שאצטגניניו אמרו שילקה במים, ולא היו יודעים אם ממצרים הוא, כדפירש"י ז"ל:
 
 
-**Also upon them (the Egyptians) did he issue the decree. . .** People ask: if they threw the infants into water because of what the astrologers said, what was their wisdom in “Come let us deal *wisely*with him” (Shemos 1:10), on this Rashi explains: “Let us . . . bring about their fate through water, for He has already sworn. . .”? The answer is: Originally, Pharaoh issued the decree only upon the Hebrews. “Come let us deal wisely,” refers to that decree. But Pharaoh issued an additional decree upon the Egyptians, on the day that Moshe was born. Only on that day *all* male infants were thrown into the river, since the astrologers said their savior will be smitten through water, “but we do not know whether he is from the Egyptians or the Hebrews.”
+**Also upon them (the Egyptians) did he issue the decree. . .** People ask: if they threw the infants into water because of what the astrologers said, what was their wisdom in “Come let us deal *wisely* with him” (Shemos 1:10), on this Rashi explains: “Let us . . . bring about their fate through water, for He has already sworn. . .”? The answer is: Originally, Pharaoh issued the decree only upon the Hebrews. “Come let us deal wisely,” refers to that decree. But Pharaoh issued an additional decree upon the Egyptians, on the day that Moshe was born. Only on that day *all* male infants were thrown into the river, since the astrologers said their savior will be smitten through water, “but we do not know whether he is from the Egyptians or the Hebrews.”
 
 
 ###### Siftei Chakhamim, Exodus 2:1:1
@@ -26374,7 +26374,7 @@ The same is true of the words שוֹבֵר (break) and מְשַׁבֵּר , דו
 **ואף היא נהפכה להיות נערה.** ר"ל מדכתיב בת לוי משמע שהיתה בת, דהיינו נערה:
 
 
-**She, too, became youthful again.**Since Yocheved is described as בת לוי (lit. “girl of Levi”), this implies she was youthful.
+**She, too, became youthful again.** Since Yocheved is described as בת לוי (lit. “girl of Levi”), this implies she was youthful.
 
 
 ###### Siftei Chakhamim, Exodus 2:2:1
@@ -26385,7 +26385,7 @@ The same is true of the words שוֹבֵר (break) and מְשַׁבֵּר , דו
 **כשנולד נתמלא הבית כלו אורה.** דכתיב הכא כי טוב, ולהלן הוא אומר (בראשית א, ד) וירא אלהים את האור כי טוב, מה להלן אור אף כאן אור:
 
 
-**When he was born the entire house was filled with light.** Here it says כי טוב (he was good), and earlier (Bereishis 1:4) it says וירא אלהים את האור כי טוב (And Elokim saw the light, *that* *it was good*). Just as כי טוב earlier refers to light, so too here it refers to light.
+**When he was born the entire house was filled with light.** Here it says כי טוב (he was good), and earlier (Bereishis 1:4) it says וירא אלהים את האור כי טוב (And Elokim saw the light, *that it was good*). Just as כי טוב earlier refers to light, so too here it refers to light.
 
 
 ###### Siftei Chakhamim, Exodus 2:3:1
@@ -26539,7 +26539,7 @@ As one who extracts a hair from milk. כמשחל בניתא מחלבא is Aramai
 **ונתן עיניו בה כו'.** דאם לא כן לא היה משה הורגו, דאטו משום שהיה מכהו הי' חייב מיתה. אלא משום שבא על אשתו. ובודאי חייב מיתה, דהא משבע מצות בני נח הוא, דכתיב (בראשית ב, כד) ודבק באשתו. ובזה נמי מתורץ קושיא דלעיל (בד"ה מלקהו ורודהו):
 
 
-**He (the Egyptian) was attracted to her . . . and came upon his wife. . .** [Rashi knows this] because otherwise Moshe would not have killed him. The Egyptian would not deserve death for only beating the Hebrew. Therefore, he must have come upon his wife and definitely deserved death since adultery is forbidden by the seven Noachite laws, as it is written (Bereishis 2:24): “And he shall cleave to his wife” [and not to another’s wife; see *Yerushalmi, Kiddushin*1:1]. This also answers the question posed above (How was Moshe allowed to kill him?).
+**He (the Egyptian) was attracted to her . . . and came upon his wife. . .** [Rashi knows this] because otherwise Moshe would not have killed him. The Egyptian would not deserve death for only beating the Hebrew. Therefore, he must have come upon his wife and definitely deserved death since adultery is forbidden by the seven Noachite laws, as it is written (Bereishis 2:24): “And he shall cleave to his wife” [and not to another’s wife; see *Yerushalmi, Kiddushin* 1:1]. This also answers the question posed above (How was Moshe allowed to kill him?).
 
 
 ###### Siftei Chakhamim, Exodus 2:12:1
@@ -26943,7 +26943,7 @@ And not because his power is strong. ולא מן קדם דחיליה תקיף me
 **ששמי ה' עשיתי כל זאת.** לא שעצמותי ה', כי כן כתיב (להלן ו, יג) ושמי ה' לא נודעתי להם. והא דאמר ששמי ה' ולא נקט שמי ה'. מפני שאילו אמר שמי ה', היה המובן שבא להודיענו את שמו שהוא ה', וא"כ איך נופל על זה מי שם פה לאדם וגו', אבל בתוספות השי"ן יהי' פירוש מי שם פה לאדם וגו' אנכי ששמי ה'. וזה שהוסיף עוד עשיתי כל זאת וכו', מוסב על מי שם פה לאדם וגו':
 
 
-**Is it not I, that My Name is Adonoy, who did all this?** [Rashi adds*“*that My*Name*” to explain that] it does not mean “My essence is Adonoy.” For it is written (Shemos 6:3), “My Name Adonoy I did *not* make known to them.” The reason Rashi says, “ ששמי ה (that My Name is Adonoy)” instead of simply “ שמי ה' (My name is Adonoy),” is that it would otherwise mean Hashem is informing us of His Name, which is Adonoy. And if so, how does it relate back to [the beginning of the verse]: “Who gave man a mouth . . .”? But with the added ש it means: “Who gave man a mouth? . . . It is I, that My Name is Adonoy.” Rashi’s further addition, “Who did all this?” refers back to “Who gave man a mouth . . .”
+**Is it not I, that My Name is Adonoy, who did all this?** [Rashi adds*“*that My *Name*” to explain that] it does not mean “My essence is Adonoy.” For it is written (Shemos 6:3), “My Name Adonoy I did *not* make known to them.” The reason Rashi says, “ ששמי ה (that My Name is Adonoy)” instead of simply “ שמי ה' (My name is Adonoy),” is that it would otherwise mean Hashem is informing us of His Name, which is Adonoy. And if so, how does it relate back to [the beginning of the verse]: “Who gave man a mouth . . .”? But with the added ש it means: “Who gave man a mouth? . . . It is I, that My Name is Adonoy.” Rashi’s further addition, “Who did all this?” refers back to “Who gave man a mouth . . .”
 
 
 ###### Siftei Chakhamim, Exodus 4:13:1
@@ -27017,7 +27017,7 @@ And not because his power is strong. ולא מן קדם דחיליה תקיף me
 **משה.** וא"ת דלמא מלת ויהי הוא כמו (בראשית יד, א) ויהי בימי אמרפל, (שם טו, יז) ויהי השמש יצא, המורה על הענין ולא על השם. י"ל מדכתיב בתר הכי ויפגשהו ה', וא"כ למה לא פי' הכתוב למי פגש, אלא על כרחך ויהי קאי אמשה:
 
 
-**Moshe.** You might ask: perhaps ויהי (he was, or: it was) refers to an event rather than to a person, as in (Bereishis 14:1), “ ויהי (*It*was) in the days of Amrafel,” and (ibid., 15:17), “ ויהי (*It* was) at sunset.” The answer is: since it says afterwards “ ויפגשהו ה' (Adonoy confronted *him*),” without stating who was confronted, we must say that ויהי refers to Moshe [and thus means: *he* was].
+**Moshe.** You might ask: perhaps ויהי (he was, or: it was) refers to an event rather than to a person, as in (Bereishis 14:1), “ ויהי (*It* was) in the days of Amrafel,” and (ibid., 15:17), “ ויהי (*It* was) at sunset.” The answer is: since it says afterwards “ ויפגשהו ה' (Adonoy confronted *him*),” without stating who was confronted, we must say that ויהי refers to Moshe [and thus means: *he* was].
 
 
 ###### Siftei Chakhamim, Exodus 4:24:2
@@ -27072,7 +27072,7 @@ And not because his power is strong. ולא מן קדם דחיליה תקיף me
 **ובסיני נפרע להם ונגש משה לבדו כו'.** כתב הרא"ם, תימא, דהכא משמע דהאי קרא דוהם לא יגשו אזקנים לחודיהו קאי, ואין זה אמת, שהרי לעיל מיני' כתב עלה אל ה' אתה ואהרן נדב ואביהוא ושבעים מזקני ישראל, ואחר זה כתיב ונגש משה לבדו אל ה' וגו', ואם היה זה בעבור הפרעון, אהרן מה חטא, וכן נדב ואביהוא שאינן מכלל הזקנים וכו'. והניח הדבר בצ"ע: ולע"ד אין צריך עיון גדול, שהרי כתב הרב בפ' וישמע יתרו (להלן יט, כד) אתה מחיצה לעצמך ואהרן מחיצה לעצמו, והעם אל יהרסו כל עיקר. ולא היה לזקנים מחיצה בפני עצמם אלא עמדו בתוך העם, וזה מפני הפרעון. ונדב ואביהוא, אפשר שעמדו עם אהרן במחיצה אחת. [קיצור מזרחי]:
 
 
-**They received their retribution at Sinai: “Moshe, alone, drew near . . .”** *Re”m*wrote: “It is puzzling that Rashi here explains the verse from Shemos 24:2 as implying that ‘But they did not draw near’ refers only to the elders. This is not true, because the previous verse (24:1) states: ‘Ascend to Adonoy, you *and Aharon, Nadav, and Avihu*, and seventy of the elders of Israel.’ Then is written, ‘Moshe, alone, drew near . . .’ Yet if Hashem turned everyone back as a punishment, what was Aharon’s sin? Similarly with Nadav and Avihu, who were not among the seventy elders. [What was their sin?]” *Re”m* left the matter unresolved. But to me it seems not so problematic. For Rashi explains in Parashas Yisro (Shemos 19:24): “You [Moshe] will have your own designated area [when Hashem descends on Mt. Sinai], and also Aharon will have his own designated area, whereas the people may not break through their position at all.” Thus we see that the elders did not have their own designated area but stood among the people, and this was the punishment. And as for Nadav and Avihu, perhaps they stood in the same designated area as Aharon. (*Kitzur Mizrachi*)
+**They received their retribution at Sinai: “Moshe, alone, drew near . . .”** *Re”m* wrote: “It is puzzling that Rashi here explains the verse from Shemos 24:2 as implying that ‘But they did not draw near’ refers only to the elders. This is not true, because the previous verse (24:1) states: ‘Ascend to Adonoy, you *and Aharon, Nadav, and Avihu*, and seventy of the elders of Israel.’ Then is written, ‘Moshe, alone, drew near . . .’ Yet if Hashem turned everyone back as a punishment, what was Aharon’s sin? Similarly with Nadav and Avihu, who were not among the seventy elders. [What was their sin?]” *Re”m* left the matter unresolved. But to me it seems not so problematic. For Rashi explains in Parashas Yisro (Shemos 19:24): “You [Moshe] will have your own designated area [when Hashem descends on Mt. Sinai], and also Aharon will have his own designated area, whereas the people may not break through their position at all.” Thus we see that the elders did not have their own designated area but stood among the people, and this was the punishment. And as for Nadav and Avihu, perhaps they stood in the same designated area as Aharon. (*Kitzur Mizrachi*)
 
 
 ###### Siftei Chakhamim, Exodus 5:4:1
@@ -27116,7 +27116,7 @@ And not because his power is strong. ולא מן קדם דחיליה תקיף me
 **ואל ישעו לשון וישע ה' כו'.** וקשה והא לעיל בפ' בראשית (ד, ד) פי' על וישע אל הבל, ויפן, כמו אל ישעו בדברי שקר. וי"ל שכך אמר התם, וישע לשון ויפן שהרי אל ישעו בדברי שקר אין פירוש של ויפנו אלא אל יהגו, כמו שמוכיח כאן. אפ"ה מצינו מ"ד שסבר שגם זה לשון אל יפנו וכו'. [מהרש"ל]:
 
 
-**It is impossible to say that “ ואל ישעו (Let them not talk)” has the same meaning as: “Hashem ( וישע ) turned to Hevel.”**This raises a difficulty: Rashi explained the verse “Hashem ( וישע ) turned to Hevel” (Bereishis 4:4), that וישע has the same meaning as in “ ואל ישעו ” in our verse. Nevertheless, there is a view that even “ ואל ישעו ” means “turn.” (*Maharshal*)
+**It is impossible to say that “ ואל ישעו (Let them not talk)” has the same meaning as: “Hashem ( וישע ) turned to Hevel.”** This raises a difficulty: Rashi explained the verse “Hashem ( וישע ) turned to Hevel” (Bereishis 4:4), that וישע has the same meaning as in “ ואל ישעו ” in our verse. Nevertheless, there is a view that even “ ואל ישעו ” means “turn.” (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Exodus 5:11:1
@@ -27226,7 +27226,7 @@ And not because his power is strong. ולא מן קדם דחיליה תקיף me
 **למלכי שבעה אומות כשאביאם לארץ.** וא"ת דהכא משמע שהי' מרמז לו עכשיו שלא יכנס משה לארץ, ולקמן בפ' בהעלותך (במדבר י, כט) על פסוק נוסעים אנחנו אל המקום, פי' רש"י בעצמו, דסבר משה שיכנס לארץ. וי"ל שהי' סבר שיהיה נכנס שם וימות קודם שיכבשו שבעה אומות, דזמן ארוך היו ישראל לוחמים קודם שכבשו מלכי אומות. אבל מ"מ קשה, דהא רש"י פי' לעיל (ד, יג) על פסוק שלח נא ביד תשלח, אין סופי להכניסם לארץ, א"כ משמע בהדיא שהי' יודע משה שלא יכנס שם. וי"ל שהיה סבר, נהי דלא יכנסו על ידו ולא יהיה שר ומושל עליהם, אבל מ"מ יכנס שם כשאר ישראל. אבל מ"מ קשה, דהא לקמן בפרשת בשלח עה"פ (טו, יז) תביאמו ותטעמו פי' רש"י, נתנבא משה שלא יכנוס לארץ. וי"ל דודאי הוא שנתנבא, אבל לא בדרך נבואה ממש נתנבא, אלא ניבא ולא ידע מה ניבא:
 
 
-**To the kings of the seven nations when I will bring them (Yisrael) to the Land.**You might ask: It seems that Hashem is hinting *now* to Moshe that he will not enter the Land. Yet later, in Parshas Beha’alosecha (Bamidbar 10:29), and it says, “*We* are traveling to the place,” Rashi himself explained that Moshe thought he would enter the Land. The answer is: He thought he would enter but would die before conquering the seven nations, as B’nei Yisrael fought a long time before conquering them. But a difficulty remains, for earlier, it says, “Please send the one You usually send” (Shemos 4:13), and Rashi explained: “I [Moshe] am not destined to bring them into the Land.” Thus, it clearly implies that Moshe knew he would not enter the Land. The answer is: Moshe thought he would not bring them into the land as their leader, but would still enter as one of the people. But a difficulty still remains: Later on in Parshas Beshalach, it says, “*You*will bring them and plant them on the mountain of Your inheritance” (Shemos 15:17), and Rashi explains: “Moshe prophesied that he would not enter the Land [at all].” The answer is: Moshe surely prophesied this, but not as a full prophecy, i.e., he prophesied without realizing the content of his prophecy.
+**To the kings of the seven nations when I will bring them (Yisrael) to the Land.** You might ask: It seems that Hashem is hinting *now* to Moshe that he will not enter the Land. Yet later, in Parshas Beha’alosecha (Bamidbar 10:29), and it says, “*We* are traveling to the place,” Rashi himself explained that Moshe thought he would enter the Land. The answer is: He thought he would enter but would die before conquering the seven nations, as B’nei Yisrael fought a long time before conquering them. But a difficulty remains, for earlier, it says, “Please send the one You usually send” (Shemos 4:13), and Rashi explained: “I [Moshe] am not destined to bring them into the Land.” Thus, it clearly implies that Moshe knew he would not enter the Land. The answer is: Moshe thought he would not bring them into the land as their leader, but would still enter as one of the people. But a difficulty still remains: Later on in Parshas Beshalach, it says, “*You* will bring them and plant them on the mountain of Your inheritance” (Shemos 15:17), and Rashi explains: “Moshe prophesied that he would not enter the Land [at all].” The answer is: Moshe surely prophesied this, but not as a full prophecy, i.e., he prophesied without realizing the content of his prophecy.
 
 
 ###### Siftei Chakhamim, Exodus 6:1:2
@@ -27479,7 +27479,7 @@ And not because his power is strong. ולא מן קדם דחיליה תקיף me
 **ועוד היאך הסמיכה נמשכת כו'.** ויש לתמוה, דילמא הכי קאמר, מאחר שהאבות חביבים הם שלא הרהרו אחרי, גם אני שמעתי את נאקת בני ישראל בעבורם, אע"פ שאינם נוהגים כשורה. לכן אמור לבני ישראל וכו'. [רא"ם]: ונראה, דלפי' זה שפי' דעיקר הגאולה היא משום חביבות האבות, אע"פ שישראל אינם הגונים, א"כ לעיל (ג, יא) כשאמר משה מי אנכי וגו' וכי אוציא את בני ישראל וגו', ופי' ואע"פ שאם חשוב אני מה זכו בני ישראל שיעשו להם נס וכו', היה לו להשיב חשיבות האבות הוא גורם שיעשו להם נס זה, אף שאינם הגונים:
 
 
-**And, furthermore, how is there continuity of context. . .** [Rashi’s comment] is puzzling. Perhaps the Torah is saying as follows: Since the Patriarchs are beloved to Me for not questioning My ways, that is why “I have heard the groaning of the B’nei Yisrael” — for the Patriarchs’ sake, even though the B’nei Yisrael do not act properly. “Therefore say to the B’nei Yisrael, ‘I am Adonoy. . .’” (*Re’m*) But it seems that [Rashi’s comment is indeed understandable, because a difficulty arises] with the *Re’m’s*approach that the main reason for the redemption is Hashem’s love of the Patriarchs, although the Bnei Yisrael are not deserving. For earlier (3:11), Moshe asked [two questions]: “Who am I. . .? Am I able to bring the B’nei Yisrael out of Egypt?” And Rashi (*ad loc*) explained [the second question as follows]: “Even if I *am* worthy, what did the B’nei Yisrael do to merit that a miracle be performed for them. . .?” But according to the *Re’m,* Hashem should have replied: The miracle will come due to His love of the Patriarchs, although B’nei Yisrael are not deserving.
+**And, furthermore, how is there continuity of context. . .** [Rashi’s comment] is puzzling. Perhaps the Torah is saying as follows: Since the Patriarchs are beloved to Me for not questioning My ways, that is why “I have heard the groaning of the B’nei Yisrael” — for the Patriarchs’ sake, even though the B’nei Yisrael do not act properly. “Therefore say to the B’nei Yisrael, ‘I am Adonoy. . .’” (*Re’m*) But it seems that [Rashi’s comment is indeed understandable, because a difficulty arises] with the *Re’m’s* approach that the main reason for the redemption is Hashem’s love of the Patriarchs, although the Bnei Yisrael are not deserving. For earlier (3:11), Moshe asked [two questions]: “Who am I. . .? Am I able to bring the B’nei Yisrael out of Egypt?” And Rashi (*ad loc*) explained [the second question as follows]: “Even if I *am* worthy, what did the B’nei Yisrael do to merit that a miracle be performed for them. . .?” But according to the *Re’m,* Hashem should have replied: The miracle will come due to His love of the Patriarchs, although B’nei Yisrael are not deserving.
 
 
 ###### Siftei Chakhamim, Exodus 6:9:11
@@ -27754,7 +27754,7 @@ And not because his power is strong. ולא מן קדם דחיליה תקיף me
 **שאפתח בה בכה כו'.** בשאר מכות כתיב כה גבי התראה, אבל גבי מכה לא כתיב כה, לאפוקי גבי מכת בכורות כתיב גבי מכה גופא כה אמר ה':
 
 
-**Which I will begin with the word** כה**. . .**Regarding the other plagues, כה is written at the warning, but not at the actual plague. Whereas for the killing of the first-born, כה אמר ה' is written at the actual plague.
+**Which I will begin with the word** כה **. . .** Regarding the other plagues, כה is written at the warning, but not at the actual plague. Whereas for the killing of the first-born, כה אמר ה' is written at the actual plague.
 
 
 ###### Siftei Chakhamim, Exodus 7:19:1
@@ -28084,7 +28084,7 @@ And not because his power is strong. ולא מן קדם דחיליה תקיף me
 **נס בתוך נס כו'.** רוצה לומר, שדרך הלהב של אש לילך למעלה, והכא היתה יורדת למטה, זהו נס אחד. ונס השני, שלא כבו זה את זה: ולא נהירא, חדא דכמה פעמים מצינו שירדה האש למטה מן השמים לארץ, הן לטובה והן לרעה, ולא נחשב לנס. ועוד, הא עדיין לא נכתב פסוק ותהלך אש ארצה. ולי נראה דבמחלוקת שנויה בשמות רבה וכו' ולר' נחמיה היו האש והברד פתוכים ומעורבים זה בזה, והאש מתלקחת בגוף הברד, ושניהם היו דולקים. ולדידיה, הנס השני היה, שהברד היה דולק. ולזה נתכוון הרב, שהרי כתב האש והברד היו מעורבין. ולפ"ז צריך לפרש, הא דמסיים עשו שלום, רוצה לומר ששניהם דלקו. [נחלת יעקב]:
 
 
-**A miracle within a miracle. . .** One miracle was that a flame usually ascends, but here it descended. The second miracle was that the fire and ice did not extinguish, [or melt,] one another. [*Re’m,*citing Shemos Rabba]. However, this does not seem correct [as an explanation of Rashi]. Firstly, fire descended many times from heaven to earth, both for good and for bad, and it was not considered miraculous. Secondly, the previous verse stated, “and fire came streaming down upon the earth,” but there it does not say, [“there had never been anything like it”]. There is a dispute over this point in Shemos Rabba, and it seems to me [that Rashi is following the view of Rabbi Nechemiah]. According to Rabbi Nechemiah, the fire and hail combined with each other. The fire was flashing from inside the pieces of hail, and both were burning. According to his view, the second miracle was that the hail burnt. This explanation is what Rashi intended, for he said: “The fire and the hail intermingled.” According to this, when Rashi finishes by saying: “they made peace between themselves,” he is referring to [the second miracle,] that they both were burning. (*Nachalas Yaakov*)
+**A miracle within a miracle. . .** One miracle was that a flame usually ascends, but here it descended. The second miracle was that the fire and ice did not extinguish, [or melt,] one another. [*Re’m,* citing Shemos Rabba]. However, this does not seem correct [as an explanation of Rashi]. Firstly, fire descended many times from heaven to earth, both for good and for bad, and it was not considered miraculous. Secondly, the previous verse stated, “and fire came streaming down upon the earth,” but there it does not say, [“there had never been anything like it”]. There is a dispute over this point in Shemos Rabba, and it seems to me [that Rashi is following the view of Rabbi Nechemiah]. According to Rabbi Nechemiah, the fire and hail combined with each other. The fire was flashing from inside the pieces of hail, and both were burning. According to his view, the second miracle was that the hail burnt. This explanation is what Rashi intended, for he said: “The fire and the hail intermingled.” According to this, when Rashi finishes by saying: “they made peace between themselves,” he is referring to [the second miracle,] that they both were burning. (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Exodus 9:29:1
@@ -28139,7 +28139,7 @@ And not because his power is strong. ולא מן קדם דחיליה תקיף me
 **שאשית אני.** אין להקשות דהא בפ' ויצא (בראשית ל, מ) כתיב וישת לו עדרים, ובפ' וארא (לעיל ז, כג) כתיב נמי ולא שת, ולא פי' שם כלום. די"ל מדכתיב שתי בחיר"ק חסר יו"ד, הוה אמינא שאין פירושו שימי, אלא מלה אחריתי היא, כמו (תהלים יא, ג) כי השתות יהרסון צדיק מה פעל, שפירושו ל' יסוד או ל' מלחמה, כמו (ישעיה כב, ז) שות שתו השערה, לכך צריך לפרש שימי. אבל לעולם פשיטא לי' שהוא ל' שימה. ומה שמפרש אח"כ שאשית אני, ר"ל אע"פ שפי' שימי, מ"מ יש לפרשו בשתי פנים, כמו תתי, דמצינו שמשמש בשתי פנים, כמו תתי דכתיב גבי לבן בפר' ויצא יעקב (בראשית כט, יט) טוב תתי אותה לך, שפירושו תת אני, או כמו בפ' בלק (במדבר כב, יג) דכתיב כי מאן ה' לתתי להלוך עמכם, שפירושו תת אותי. לכך פי' דשתי דהכא פירושו שאשית אני. [רא"ם]: או י"ל, לכך מפרש רש"י שאשית אני, דיכול לפרש שתי ל' עבר, שכבר שם אותם. לכך פי' שאשית אני, שהוא להבא:
 
 
-**That I will set.** We need not ask: The same word, שת , is written in Parshas Vayeitzei: “ וישת his own flocks. . .” (Bereishis 30:40), and in Parshas Va’eira: “Pharaoh . . . did not שת even to this” (*Shemos*7:23). Why did Rashi not comment there? The answer is: Here [the *shin* of] שתי is vocalized with a *chirik* and no *yud*, so I might think it does not mean שימי but is a different word, such as, “For they destroyed the שתות (foundation)” (Tehillim 11:3). Or, “ שות שתו (they did battle) at the gates” (Yeshayah 22:7). That is why Rashi needs to explain it here as שימי , although generally, the meaning is obvious. Even after explaining that שתי means שימי , Rashi explains further and says, “that I will set,” because שתי still has two possible meanings. This is similar to תִּתִּי , which has two possible meanings. One is written regarding Lavan, in Parshas Vayetzei (Bereishis 29:19): “Better תִּתִּי (*I* shall give) her to you.” The other [possible] meaning is written in Parshas Balak (Bamidbar 22:13): “For Hashem has refused לְתִתִּי (to give *to me*) permission to go with you.” Thus Rashi explains that here, שתי means “*I* will set” [and not “set *for me*”]. (*Re”m*) Alternatively: Rashi explains further and says, “that I will set,” because שתי could mean the past tense, “I already set.” Thus Rashi explains “I *will* set,” is in the future tense.
+**That I will set.** We need not ask: The same word, שת , is written in Parshas Vayeitzei: “ וישת his own flocks. . .” (Bereishis 30:40), and in Parshas Va’eira: “Pharaoh . . . did not שת even to this” (*Shemos* 7:23). Why did Rashi not comment there? The answer is: Here [the *shin* of] שתי is vocalized with a *chirik* and no *yud*, so I might think it does not mean שימי but is a different word, such as, “For they destroyed the שתות (foundation)” (Tehillim 11:3). Or, “ שות שתו (they did battle) at the gates” (Yeshayah 22:7). That is why Rashi needs to explain it here as שימי , although generally, the meaning is obvious. Even after explaining that שתי means שימי , Rashi explains further and says, “that I will set,” because שתי still has two possible meanings. This is similar to תִּתִּי , which has two possible meanings. One is written regarding Lavan, in Parshas Vayetzei (Bereishis 29:19): “Better תִּתִּי (*I* shall give) her to you.” The other [possible] meaning is written in Parshas Balak (Bamidbar 22:13): “For Hashem has refused לְתִתִּי (to give *to me*) permission to go with you.” Thus Rashi explains that here, שתי means “*I* will set” [and not “set *for me*”]. (*Re”m*) Alternatively: Rashi explains further and says, “that I will set,” because שתי could mean the past tense, “I already set.” Thus Rashi explains “I *will* set,” is in the future tense.
 
 
 ###### Siftei Chakhamim, Exodus 10:3:1
@@ -28425,7 +28425,7 @@ And not because his power is strong. ולא מן קדם דחיליה תקיף me
 **שאין חצות שם דבר.** ר"ל דחצות היינו שם דבר, כמו (תהלים קיט, סב) חצות לילה אקום להודות לך, כמו שאומרים חצי לילה. אבל זה אינו כן, דא"כ הוה לי' למימר חצות בלא כ', שאין הכ' נופל על לשון זה. ועוד, דכחצות משמע שספק הוא מתי חצות, וחלילה שספק הוא קמי קוב"ה. אלא ודאי כחצות, כהחלק הלילה:
 
 
-**For חצות is not the noun.** I.e., [Rashi is telling us that the term] חצות here is not a noun like it is in (Tehillim 119:62), “ חצות לילה (In*the middle* of the night) I will rise to praise You.” Here this is not so, because it is preceded by a כ , which is not appropriate for a noun. Furthermore, כחצות implies uncertainty as to when midnight is, and surely, Hashem has no such doubt! Thus כחצות must mean, “When the night is divided.”
+**For חצות is not the noun.** I.e., [Rashi is telling us that the term] חצות here is not a noun like it is in (Tehillim 119:62), “ חצות לילה (In *the middle* of the night) I will rise to praise You.” Here this is not so, because it is preceded by a כ , which is not appropriate for a noun. Furthermore, כחצות implies uncertainty as to when midnight is, and surely, Hashem has no such doubt! Thus כחצות must mean, “When the night is divided.”
 
 
 ###### Siftei Chakhamim, Exodus 11:4:3
@@ -28557,7 +28557,7 @@ And not because his power is strong. ולא מן קדם דחיליה תקיף me
 **פסח מצרים כו'.** מדכתיב הזה דמיעוט הוא. ומהרש"ל פי' דהל"ל ויקחו להם בעשור לחודש וגו', שהיה משמע שהציווי של לקיחה קאי על יום העשור, אלא לכן כתב הכי, לומר שהשתא יהי' הלקיחה בעשור ולא לדורות:
 
 
-**The korbon Pesach in Egypt. . .** [Rashi knows this] because הזה (“*this* month”) excludes [any *korbon Pesach* brought in later years]. The *Maharshal* explains that [Rashi knows this] because otherwise the verse should have [reversed the order] and said, ויקחו להם בעשור לחודש , thus telling us that the taking is to be on the tenth. But the verse is written as it is, to tell us that only this time is the taking [of the *korbon* *Pesach*] on the tenth, but not for all generations.
+**The korbon Pesach in Egypt. . .** [Rashi knows this] because הזה (“*this* month”) excludes [any *korbon Pesach* brought in later years]. The *Maharshal* explains that [Rashi knows this] because otherwise the verse should have [reversed the order] and said, ויקחו להם בעשור לחודש , thus telling us that the taking is to be on the tenth. But the verse is written as it is, to tell us that only this time is the taking [of the *korbon Pesach*] on the tenth, but not for all generations.
 
 
 ###### Siftei Chakhamim, Exodus 12:3:4
@@ -28689,7 +28689,7 @@ And not because his power is strong. ולא מן קדם דחיליה תקיף me
 **שאין דרין בתוכו.** מדכתיב אשר יאכלו אותו בהם. ואין לומר דדוקא כתיב על הבתים אשר יאכלו אותו בהם, אבל בית שאין אוכלין בתוכו, אע"פ שראויין לדור בתוכו אין נותנין שם דם, שהרי כתיב בסמוך (פסוק יג) והי' הדם לכם לאות על הבתים אשר אתם שם, משמע אם ראוי לדור בהם אע"פ שאין אוכלין בתוכו נותנין שם דם:
 
 
-**In which people do not reside.** [Rashi knows this] because it is written, “In which they will eat.” And we cannot say that the verse means to place blood only on the houses in which they actually**eat, but not on other houses, even if they are fit to live in. For it is written later (v. 13), “on the houses where you are [staying],” implying that blood should be put on all houses that are fit to live in, even if they do not eat there.
+**In which people do not reside.** [Rashi knows this] because it is written, “In which they will eat.” And we cannot say that the verse means to place blood only on the houses in which they actually eat, but not on other houses, even if they are fit to live in. For it is written later (v. 13), “on the houses where you are [staying],” implying that blood should be put on all houses that are fit to live in, even if they do not eat there.
 
 
 ###### Siftei Chakhamim, Exodus 12:8:1
@@ -28876,7 +28876,7 @@ And not because his power is strong. ולא מן קדם דחיליה תקיף me
 **למד על שביעי של פסח שאינו חובה לאכול מצה כו'.** מדכתיב (דברים טז, ח) וביום השביעי עצרת לה' אלהיך, משמע דלא הי' רק עצרת, אבל אינו חובה לאכול בו מצה, דאם היה חובה הוה ליה למימר בפירוש וביום השביעי תאכל מצות ועצרת תהי'. כדי שלא נחשוב דיצא מן הכלל, דלעיל כתב ששת ימים דמשמע ולא ז'. ואין להקשות לא נכתב אלא בערב תאכלו מצות שבעת ימים לא יאכל חמץ, וממילא ידעינן דבערב ראשון חובה וכל הז' רשות. וי"ל דהוה אמינא בערב תאכלו מצות ר"ל בערב תתחיל לאכול מצה ותאכל אותה כל שבעה ולא תאכל חמץ. וק"ל. [עי' במזרחי כי האריך הרבה, אבל אינו צריך כ"כ לפירש"י, משום הכי לא הארכתי]:
 
 
-**This teaches that on the seventh day of Pesach it is not obligatory to eat matzoh. . .** [Rashi knows this] because of what is written in Devarim 16:8 [at the end of the verse of “Six days shall you eat *matzos*]: “And on the seventh day shall be a festival to Hashem your God.” If there was an obligation to eat *matzoh* on the seventh day, it should say expressly, “And on the seventh day *you shall eat matzos* and it shall be a festival.” This would be needed since that verse begins, “*Six days* shall you eat *matzos*,” hinting not on the seventh — thus we would think that the seventh day is an exception to the rule of eating *matzoh*. Therefore, [since at the end of the verse the seventh day is mentioned as being a festival while*matzoh* is omitted,] the verse is teaching [in the format of דבר שהיה בכלל ויצא מן הכלל ללמד ] that the seventh day is a festival alone, without an obligation to eat *matzoh*. We need not ask: Why is it not written, “In the evening you shall eat *matzoh;* for seven days do not eat *chometz*”? And then we would know that *matzoh* is obligatory on the first night, and optional for the remaining seven days. The answer is: We would then think that the verse means to start eating *matzoh* in the evening, and continue eating it all seven days in place of eating *chometz*. (See *Re”m* for further elaboration; what appears here is sufficient to understand Rashi.)
+**This teaches that on the seventh day of Pesach it is not obligatory to eat matzoh. . .** [Rashi knows this] because of what is written in Devarim 16:8 [at the end of the verse of “Six days shall you eat *matzos*]: “And on the seventh day shall be a festival to Hashem your God.” If there was an obligation to eat *matzoh* on the seventh day, it should say expressly, “And on the seventh day *you shall eat matzos* and it shall be a festival.” This would be needed since that verse begins, “*Six days* shall you eat *matzos*,” hinting not on the seventh — thus we would think that the seventh day is an exception to the rule of eating *matzoh*. Therefore, [since at the end of the verse the seventh day is mentioned as being a festival while *matzoh* is omitted,] the verse is teaching [in the format of דבר שהיה בכלל ויצא מן הכלל ללמד ] that the seventh day is a festival alone, without an obligation to eat *matzoh*. We need not ask: Why is it not written, “In the evening you shall eat *matzoh;* for seven days do not eat *chometz*”? And then we would know that *matzoh* is obligatory on the first night, and optional for the remaining seven days. The answer is: We would then think that the verse means to start eating *matzoh* in the evening, and continue eating it all seven days in place of eating *chometz*. (See *Re”m* for further elaboration; what appears here is sufficient to understand Rashi.)
 
 
 ###### Siftei Chakhamim, Exodus 12:15:2
@@ -28975,7 +28975,7 @@ And not because his power is strong. ולא מן קדם דחיליה תקיף me
 **למה נאמר.** וא"ת דהכא משמע דכל שבעת ימים חובה הוא, ולעיל פירש"י בהדיא דכל שבעה רשות הוא. וי"ל הא דפירש"י לעיל דרשות הוא היינו אכילת מצה, דפסוק משתעי באכילת מצה, והכא מיירי לענין השבתת שאור. והא דנקט למה נאמר והלא כבר נאמר שבעת ימים, לא ר"ל קרא דלעיל שבעת ימים תאכל מצות, אלא קרא דכתיב הכא שבעת ימים שאור לא ימצא בבתיכם. וקרא דלעיל מיניה עד האחד ועשרים יום לחדש בערב, מיירי נמי לענין השבתת שאור. ואי לא היה נאמר אלא שבעת ימים, הוה אמינא דקרא ביום אתה מצווה על השבתת שאור אבל לא על הלילה. [עיין ברא"ם שהאריך כאן]:
 
 
-**Why is this said. . .** You might ask: Does this verse not imply that eating *matzoh* is obligatory for all seven days, yet before, Rashi clearly explained that for all seven days it is optional? The answer is: Rashi indeed said before that eating *matzoh* is optional, as that was the verse’s subject. But here, the subject is the removal of leaven from the home, as is seen in the following verse, “For seven days no leaven may be found in your homes.” And when Rashi mentioned “seven days,” he was not referring to: “You must eat*matzos* for seven days” (v. 15), rather he was referring to: “For seven days no leaven may be found” (v. 19). And if it said only, “Seven days no leaven may be found,” I might think that this applies only during the daytime, but not at night. (See *Re”m* for further elaboration.)
+**Why is this said. . .** You might ask: Does this verse not imply that eating *matzoh* is obligatory for all seven days, yet before, Rashi clearly explained that for all seven days it is optional? The answer is: Rashi indeed said before that eating *matzoh* is optional, as that was the verse’s subject. But here, the subject is the removal of leaven from the home, as is seen in the following verse, “For seven days no leaven may be found in your homes.” And when Rashi mentioned “seven days,” he was not referring to: “You must eat *matzos* for seven days” (v. 15), rather he was referring to: “For seven days no leaven may be found” (v. 19). And if it said only, “Seven days no leaven may be found,” I might think that this applies only during the daytime, but not at night. (See *Re”m* for further elaboration.)
 
 
 ###### Siftei Chakhamim, Exodus 12:19:1
@@ -28997,7 +28997,7 @@ And not because his power is strong. ולא מן קדם דחיליה תקיף me
 **חמצו של נכרי שהוא אצל ישראל כו'.** פירוש שאינו עובר בבל יראה ובל ימצא. ומיניה ילפינן, דגבולך נמי מיירי שאינן אלא ברשותך, ונלמד מיתורא דביתך לאפוקי חמצו של נכרי וכו':
 
 
-A non-Jew’s chametz**which is by a Jew. . .** I.e., the Jew does not transgress the prohibition of having *chametz*. Also the prohibition of “your boundaries” (v. 13:7) applies only when you have rights to the *chametz,* as is learned from “in your homes.” This is because “in your homes” would otherwise be superfluous, [since homes are included in “your boundaries”]. Thus, “in your homes” comes to exclude [cases where the Jew has no rights to the *chametz,* such as] a non-Jew’s *chametz* stored by a Jew.
+A non-Jew’s chametz **which is by a Jew. . .** I.e., the Jew does not transgress the prohibition of having *chametz*. Also the prohibition of “your boundaries” (v. 13:7) applies only when you have rights to the *chametz,* as is learned from “in your homes.” This is because “in your homes” would otherwise be superfluous, [since homes are included in “your boundaries”]. Thus, “in your homes” comes to exclude [cases where the Jew has no rights to the *chametz,* such as] a non-Jew’s *chametz* stored by a Jew.
 
 
 ###### Siftei Chakhamim, Exodus 12:19:3
@@ -29217,7 +29217,7 @@ A non-Jew’s chametz**which is by a Jew. . .** I.e., the Jew does not transgres
 **שירי מצה ומרור.** אבל לא שירי פסח, דא"כ הוה נותר וחייב שריפה:
 
 
-**What was left of their matzoh and maror.** But not what was left of the *korbon* *Pesach*, because any leftovers from the *korbon Pesach* must be burned. [see 12:10]
+**What was left of their matzoh and maror.** But not what was left of the *korbon Pesach*, because any leftovers from the *korbon Pesach* must be burned. [see 12:10]
 
 
 ###### Siftei Chakhamim, Exodus 12:35:1
@@ -29338,7 +29338,7 @@ A non-Jew’s chametz**which is by a Jew. . .** I.e., the Jew does not transgres
 **מכאן שהאוכל אוכל בשני מקומות.** וא"ת מנא ליה לרש"י, דלמא איפוך, אלא בבית אחד יאכל כמשמעו, כדפירש"י לעיל, וקרא דעל הבתים אשר יאכלו אותו בהם מלמד שיעשה הנימנים עליו לשתי חבורות ויחלקוהו, ויאכל אותו בשתי בתים. ותירץ הרא"ם כיון דקרינן יאכל בציר"י, משמע דקאי על הפסח, אבל אי קאי על בית, הוה ליה לינקד יאכל בחול"ם ופתח, דהנימנים עליו יאכלו בבית אחד:
 
 
-**From this [we infer] that whoever eats it may eat it in two places.** You might ask: How does Rashi know [that in this verse, “house” means “group,” whereas in the earlier verse (v. 7), it means “place”]? Perhaps it is the opposite: בבית אחד יאכל means as it sounds, [and “house” means “place.” Thus, they shall not continue eating it in a different *place* from where they started]. And על הבתים אשר יאכלו אותו בהם (v.7) teaches that the *group* is allowed to break up [before they start eating,] and eat it separately in two different houses. *Re”m* answers: Since our verse is vocalized יֵאָכֵל (*it* must be eaten), perforce it refers to the *korbon Pesach*. [This way the emphasis is on the *korbon Pesach* itself, teaching that it must remain in one group, although the eaters themselves may move from place to place, as long as they stay as one group]. For if it was referring to [the *eater* of the *korbon* *Pesach*, that he shall not move from house to] house, then it would be vocalized יֹאכַל (*he* must eat it). Then it would mean that its members shall eat it in one house [and shall not continue eating in a different place, even if they stay as one group].
+**From this [we infer] that whoever eats it may eat it in two places.** You might ask: How does Rashi know [that in this verse, “house” means “group,” whereas in the earlier verse (v. 7), it means “place”]? Perhaps it is the opposite: בבית אחד יאכל means as it sounds, [and “house” means “place.” Thus, they shall not continue eating it in a different *place* from where they started]. And על הבתים אשר יאכלו אותו בהם (v.7) teaches that the *group* is allowed to break up [before they start eating,] and eat it separately in two different houses. *Re”m* answers: Since our verse is vocalized יֵאָכֵל (*it* must be eaten), perforce it refers to the *korbon Pesach*. [This way the emphasis is on the *korbon Pesach* itself, teaching that it must remain in one group, although the eaters themselves may move from place to place, as long as they stay as one group]. For if it was referring to [the *eater* of the *korbon Pesach*, that he shall not move from house to] house, then it would be vocalized יֹאכַל (*he* must eat it). Then it would mean that its members shall eat it in one house [and shall not continue eating in a different place, even if they stay as one group].
 
 
 ###### Siftei Chakhamim, Exodus 12:46:2
@@ -29371,7 +29371,7 @@ A non-Jew’s chametz**which is by a Jew. . .** I.e., the Jew does not transgres
 **אף לשאר מצות שבתורה.** ואם תאמר מהיכי תיתי לחלק, והא גר ישראל גמור הוא. בשלמא לעיל (בפסוק הקדום) דכתיב כאזרח הארץ, להשוות את הגר לאזרח הארץ בהקרבת פסח בי"ד, דהוה אמינא מיד שנתגייר היה חייב בקרבן פסח, משום הכי כתיב כאזרח הארץ, כדפירש"י לעיל, אבל שאר מצות שבתורה מנ"ל לחלק. וי"ל מדאיצטריך קרא להשוות הגר לישראל לענין הקרבת פסח בי"ד, הוה אמינא שאין הגר שוה לישראל בשאר מצות. [רא"ם]:
 
 
-**Regarding the other mitzvos of the Torah.** You might ask: Why should we think converts are different? They are full Jews! Granted that the previous verse needed to equate the convert to the native born regarding bringing the *korbon Pesach* on the 14th of Nisan, since we might have thought that he brings the *korbon Pesach* right when he converts. Thus it is written, “Like the native born,” as Rashi explained. But why should converts be different regarding the other *mitzvos* of the Torah? The answer is: The fact that the Torah needed to equate them regarding the *korbon* *Pesach* on the fourteenth [of Nisan] might have led us to say that they are different regarding other *mitzvos.* (*Re”m*)
+**Regarding the other mitzvos of the Torah.** You might ask: Why should we think converts are different? They are full Jews! Granted that the previous verse needed to equate the convert to the native born regarding bringing the *korbon Pesach* on the 14th of Nisan, since we might have thought that he brings the *korbon Pesach* right when he converts. Thus it is written, “Like the native born,” as Rashi explained. But why should converts be different regarding the other *mitzvos* of the Torah? The answer is: The fact that the Torah needed to equate them regarding the *korbon Pesach* on the fourteenth [of Nisan] might have led us to say that they are different regarding other *mitzvos.* (*Re”m*)
 
 
 ###### Siftei Chakhamim, Exodus 13:2:1
@@ -29536,7 +29536,7 @@ A non-Jew’s chametz**which is by a Jew. . .** I.e., the Jew does not transgres
 **טט בכתפי שתים כו'.** בכתפי שם מקום שקורין לשנים טט. וכן באפריקי שם מקום שקורין לשנים פת. ועיין בתוספות דסנהדרין (ד:). ולפי שהוקשה השינוי לשון, דכאן כתב ולטטפות, ובפרשת קדש (לעיל פסוק ט) כתב ולזכרון, לכך הביא זה הדרוש. [נחלת יעקב]: וא"ת לפי זה היה לו לעשות י"ב פרשיות, דג' פעמים כתיב לטטפת. וי"ל דחד איצטריך ליה לגופו, וא' משמע בכתפי ב' ובאפריקי ב', ואחד מלמד בכתפי צריך ד' ובאפריקי צריך ד'. ואי לא כתיב אלא ב', לא היו אלא ב'. ועוד י"ל דמה דכתיב ג' פעמים טטפת לא ציווי הוא, אלא כפרשה שנאמרה וחזרה ונשנית, וכן הרבה פרשיות, וק"ל:
 
 
-**טט in the Kathphi language is two. . .** Katheph is the name of a place where “two” is called טט . Similarly, Afrik is the name of a place where “two” is called פת . See Tosafos in Maseches Sanhedrin (4b). Rashi was answering the question: Here it is written ולטטפות , while in the section of *kadeish* (v. 9) it is written ולזכרון . Why are different words used [to describe *tephillin*]? To answer this, Rashi cited this explanation [about Kathphi and Afriki]. (*Nachalas Yaakov*) You might ask: According to this, *tephillin* should contain twelve compartments, since “*totafos”*is written three times. The answer is: One instance of “*totafos*” is needed for itself, [to tell us the mitzvah]. Another teaches “two” (compartments) in the Kathphi language, or “two” in the Afriki language. The third “*totafos*” teaches that in Kathphi four (compartments) are needed, or in Afriki four (compartments) are needed; if “*totafos”* were only written twice, then only two compartments would be needed. Another answer is: *“Totafos*” is not written three times for the sake of [new] commands. Rather, [the section of *tephillin* is] like a section that has been stated once and then repeated, just as many other sections of the Torah [are repeated in whole, for the sake of a certain new teaching that the repetition contains].
+**טט in the Kathphi language is two. . .** Katheph is the name of a place where “two” is called טט . Similarly, Afrik is the name of a place where “two” is called פת . See Tosafos in Maseches Sanhedrin (4b). Rashi was answering the question: Here it is written ולטטפות , while in the section of *kadeish* (v. 9) it is written ולזכרון . Why are different words used [to describe *tephillin*]? To answer this, Rashi cited this explanation [about Kathphi and Afriki]. (*Nachalas Yaakov*) You might ask: According to this, *tephillin* should contain twelve compartments, since “*totafos”* is written three times. The answer is: One instance of “*totafos*” is needed for itself, [to tell us the mitzvah]. Another teaches “two” (compartments) in the Kathphi language, or “two” in the Afriki language. The third “*totafos*” teaches that in Kathphi four (compartments) are needed, or in Afriki four (compartments) are needed; if “*totafos”* were only written twice, then only two compartments would be needed. Another answer is: *“Totafos*” is not written three times for the sake of [new] commands. Rather, [the section of *tephillin* is] like a section that has been stated once and then repeated, just as many other sections of the Torah [are repeated in whole, for the sake of a certain new teaching that the repetition contains].
 
 
 ###### Siftei Chakhamim, Exodus 13:17:1
@@ -29789,7 +29789,7 @@ A non-Jew’s chametz**which is by a Jew. . .** I.e., the Jew does not transgres
 **בשחרית אמרו שירה והוא יום שביעי של פסח כו'.** וא"ת והא רש"י פירש בפ' שלח לך (במדבר טו, מא) שאמרו שירה ביום ח'. ויש לומר אם תמנה ערב פסח, שהוא יום שחיטת הפסח בין הערבים, ומתן דמו על המשקוף וב' המזוזות, דלאו יום שלם הוא, כיון שאין לילו עמו דכבר עברו קודם ששחטו, אלא לעניין קדשים חשוב יום שלם דלילה שהוא אחר היום נחשב מן היום, אם כן כשתמנה יום השחיטה נמצא יום ז' של פסח הוא יום ח' לשחיטת הפסח. והתם מיירי כשתמנה יום השחיטה, והכא כשלא תמנה. והרא"ם פירוש, ושמא יש לומר שרבי משה הדרשן שאמר זה, חולק עם האגדה האומרת בז' אמרו שירה:
 
 
-**In the morning they chanted the shirah and that was the seventh day of Pesach. . .** You might ask: Did not Rashi say in Bamidbar 15:41 that they chanted the *shirah* on the eighth day? The answer is: [It is the eighth day] if you count from *Erev Pesach*, which is when the *korbon* *Pesach* was slaughtered and its blood sprinkled on the lintel and doorposts. [True,] *Erev Pesach* is not a complete day, for the night had already passed before the slaughtering, and is not counted with the day. Nevertheless, it is considered a full day regarding sacrifices. This is because for sacrifices, the night *following* is considered part of the day. So when counting from the day of slaughtering, the seventh day of Pesach is actually the eighth day. In Bamidbar, Rashi is counting from the day of slaughtering, and here he is not. But *Re”m* explains: Perhaps R. Moshe Hadarshan, who said it was the eighth day, disagrees with the Aggadah [cited here] which says they chanted the *shirah* on the seventh day.
+**In the morning they chanted the shirah and that was the seventh day of Pesach. . .** You might ask: Did not Rashi say in Bamidbar 15:41 that they chanted the *shirah* on the eighth day? The answer is: [It is the eighth day] if you count from *Erev Pesach*, which is when the *korbon Pesach* was slaughtered and its blood sprinkled on the lintel and doorposts. [True,] *Erev Pesach* is not a complete day, for the night had already passed before the slaughtering, and is not counted with the day. Nevertheless, it is considered a full day regarding sacrifices. This is because for sacrifices, the night *following* is considered part of the day. So when counting from the day of slaughtering, the seventh day of Pesach is actually the eighth day. In Bamidbar, Rashi is counting from the day of slaughtering, and here he is not. But *Re”m* explains: Perhaps R. Moshe Hadarshan, who said it was the eighth day, disagrees with the Aggadah [cited here] which says they chanted the *shirah* on the seventh day.
 
 
 ###### Siftei Chakhamim, Exodus 14:5:4
@@ -29811,7 +29811,7 @@ A non-Jew’s chametz**which is by a Jew. . .** I.e., the Jew does not transgres
 **לרדוף אחריהם כו'.** וקשה, מנא ליה לרש"י, דילמא הטעם כמו דכתיב כי שלחנו את ישראל מעבדנו. ויש לומר דבשלמא אצל פרעה הטעם כך הוא, כי מעולם לא רצה לשלוח את ישראל מארצו, כי אם בשביל העבודה, אבל עבדי פרעה מעולם אמרו עד מתי וגו', ועכשיו אמרו מה זאת עשינו וכו', אלא ודאי בשביל ממונם. ועוד יש לומר, מדכתיב אל העם, משמע בשביל העם שהשאילום ממונם. [עכ"ל מהרש"ל]:
 
 
-**To pursue them. . .** Question: How does Rashi know [that it was because of the property they lent them]? Perhaps it was as it is written in the verse: “How did we release B’nei Yisrael from*serving us*?” The answer is: Indeed, this was Pharaoh’s reason, that because of the slave labor, he never wanted to send Israel away. But his servants were always telling him, “How long will this man be a menace to us” (10:7), etc, and now they said, “What have we done? How did we release Israel from*serving us*?” Perforce, it was because of their property. Another answer: [Rashi knows this] because it is written “regarding the people,” implying: because of the people to whom they lent their property. (*Maharshal*)
+**To pursue them. . .** Question: How does Rashi know [that it was because of the property they lent them]? Perhaps it was as it is written in the verse: “How did we release B’nei Yisrael from *serving us*?” The answer is: Indeed, this was Pharaoh’s reason, that because of the slave labor, he never wanted to send Israel away. But his servants were always telling him, “How long will this man be a menace to us” (10:7), etc, and now they said, “What have we done? How did we release Israel from *serving us*?” Perforce, it was because of their property. Another answer: [Rashi knows this] because it is written “regarding the people,” implying: because of the people to whom they lent their property. (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Exodus 14:7:1
@@ -29888,7 +29888,7 @@ A non-Jew’s chametz**which is by a Jew. . .** I.e., the Jew does not transgres
 **ד"א מה תצעק אלי עלי הדבר תלוי כו'.** פי' כי הנגינה שתחת תצעק הוא טפחא, להורות שאינו סמוך למלת אלי, לומר דאלי פירוש עלי הדבר וכו'. [מהרש"ל]:
 
 
-An alternate explanation: Why do you cry out? אלי**— This thing depends on Me. . .”** Explanation: The *tropp* under תצעק is a *tipchah*, showing that תצעק is not connected to אלי . This conveys that אלי means, “This thing depends on Me.” (*Maharshal*)
+An alternate explanation: Why do you cry out? אלי **— This thing depends on Me. . .”** Explanation: The *tropp* under תצעק is a *tipchah*, showing that תצעק is not connected to אלי . This conveys that אלי means, “This thing depends on Me.” (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Exodus 14:15:2
@@ -29910,7 +29910,7 @@ An alternate explanation: Why do you cry out? אלי**— This thing depends on 
 **ולקבל חצים ובליסטראות של מצרים כו'.** הרא"ם פי' שנסיעת המלאך היה מיד כשבאו מצרים עליהם, כדי להבדיל בין מחנה מצרים למחנה ישראל, ולקבל החצים ובליסטראות, והעמוד ענן היה להחשיך למצרים, ונסיעת המלאך לחוד ונסיעת הענן לאחוריהם לחוד, עכ"ל. אך קשה, דלקמן בפ' יתרו (יט, ד) בפסוק ואשא אתכם על כנפי נשרים, פי' רש"י שהענן היה מקבל החצים וכו'. ויש לומר מיד כשבאו המצרים נסתלק המלאך לפניהם ונסע לאחוריהם, להבדיל ביניהם כדי לקבל החצים וכו', והענן עדיין הולך לפניהם והשלים את המחנה לעמוד האש, ואחר כך הלך הענן לאחריהם להחשיך על המצריים ואז נסתלק המלאך. ובמכילתא אמר, שהענן והמלאך היו מקבלין החצים וכו'. והמפרשים מישבים זה ועיין בקיצור מזרחי:
 
 
-**To receive the arrows and the projectiles of the Egyptians. . .** *Re”m* explains that the angel of Elokim moved [behind them] as soon as the Egyptians came upon them. This was to separate the Egyptian camp from the camp of B’nei Yisrael and to absorb the arrows and projectiles. But the pillar of cloud moving behind them and the moving of the angel were separate matters. The pillar of cloud was to make it dark for the Egyptians. Question: Why does Rashi later say in 19:4 that the*cloud* absorbed the arrows, etc? The answer is: As soon as the Egyptians came, the angel went behind them to separate and to absorb the arrows etc. But the cloud was still in front of them until it completed its tour over the camp and gave way to the pillar of fire. Then the pillar of cloud moved behind them to make it dark for the Egyptians, and the angel departed. But the Mechilta states that the cloud *and* the angel absorbed the arrows, etc. The commentators resolve this matter; see *Kitzur Mizrachi*.
+**To receive the arrows and the projectiles of the Egyptians. . .** *Re”m* explains that the angel of Elokim moved [behind them] as soon as the Egyptians came upon them. This was to separate the Egyptian camp from the camp of B’nei Yisrael and to absorb the arrows and projectiles. But the pillar of cloud moving behind them and the moving of the angel were separate matters. The pillar of cloud was to make it dark for the Egyptians. Question: Why does Rashi later say in 19:4 that the *cloud* absorbed the arrows, etc? The answer is: As soon as the Egyptians came, the angel went behind them to separate and to absorb the arrows etc. But the cloud was still in front of them until it completed its tour over the camp and gave way to the pillar of fire. Then the pillar of cloud moved behind them to make it dark for the Egyptians, and the angel departed. But the Mechilta states that the cloud *and* the angel absorbed the arrows, etc. The commentators resolve this matter; see *Kitzur Mizrachi*.
 
 
 ###### Siftei Chakhamim, Exodus 14:20:1
@@ -30402,7 +30402,7 @@ An alternate explanation: Why do you cry out? אלי**— This thing depends on 
 **שיתעסקו בהם שבת ופרה אדומה כו'.** ואם תאמר מנ"ל לרש"י אותן שלשה דוקא. ויש לומר שבת מפרש הקרא מיד אחריו (להלן טז, כג). אי נמי, מדכתיב בדברות אחרות (דברים ה, יא) כאשר צויתיך, ופירש"י כאשר צוך במרה. ופרה אדומה, מדכתיב חק, וגבי פרה אדומה כתיב נמי חקת (במדבר יט, ב). והמפרשים האריכו בזה דבמכילתא ובגמ' נזכרו מצות אחרים, יעויין שם:
 
 
-**That they occupy themselves with them: Shabbos, Parah Adumah. . .** You might ask: How does Rashi know it was these three sections? The answer is: the Torah speaks of Shabbos right afterward (16:23). [I.e., Shabbos is the first mitzvah to be mentioned afterward.] An alternative answer: In the second set of the Ten Commandments it is written [about Shabbos], “As He commanded you” (Devarim 5:12), and Rashi explains: “As He commanded you. . . in*Marah*.” Regarding the *Parah Adumah,* [the answer is]: Here it is written חק , and regarding *Parah Adumah*it is also written חקת (Bamidbar 19:2). The commentators discuss this at length, as the Mechilta and the Gemara [additionally] mention other mitzvos; see there.
+**That they occupy themselves with them: Shabbos, Parah Adumah. . .** You might ask: How does Rashi know it was these three sections? The answer is: the Torah speaks of Shabbos right afterward (16:23). [I.e., Shabbos is the first mitzvah to be mentioned afterward.] An alternative answer: In the second set of the Ten Commandments it is written [about Shabbos], “As He commanded you” (Devarim 5:12), and Rashi explains: “As He commanded you. . . in *Marah*.” Regarding the *Parah Adumah,* [the answer is]: Here it is written חק , and regarding *Parah Adumah* it is also written חקת (Bamidbar 19:2). The commentators discuss this at length, as the Mechilta and the Gemara [additionally] mention other mitzvos; see there.
 
 
 ###### Siftei Chakhamim, Exodus 15:25:2
@@ -30413,7 +30413,7 @@ An alternate explanation: Why do you cry out? אלי**— This thing depends on 
 **שלא נמלכו במשה בלשון יפה כו'.** כתב הרא"ם לא ידעתי מי הכריח לרש"י לפרש ושם נסהו על התלונות, שאין ענין לו עם חוק ומשפט שנתן להם, ולא פירש על המצות שנתן להם לנסותם אם יקבלו בשמחה אם לאו, שאז יתיישב יותר מה שכתוב אחריו מיד והיה אם שמוע תשמע וגו'. יש לומר, דאי קאי ושם נסהו על המצות שציוה להם, הוה ליה למימר שם שם לו חק ומשפט ונסהו, ושם למה לי, דושם משמע ענין אחר ממה שנאמר לפני זה, לכן פירש ושם נסהו לעם על התלונה וכו':
 
 
-**They did not consult with Moshe with respectful language. . .** *Re”m* writes: I do not know what forced Rashi to explain that “There He tested them” refers to their complaint. And consequently, it is unrelated to the statutes and ordinances that He set before them. Why did Rashi not explain that it refers to the mitzvos He gave them, to test them if they will accept the mitzvos with joy? And that would fit better with what follows: “If you vigilantly obey. . .” The answer [to *Re”m’s* objection] is: If “There he tested them” referred to the mitzvos He gave them, it should have simply said: “There He set before them statutes and ordinances, and He tested them.” Why does it say, “And*there* He tested them”? The word “there” implies it is a new point. Thus Rashi explains that it refers to the people’s complaint.
+**They did not consult with Moshe with respectful language. . .** *Re”m* writes: I do not know what forced Rashi to explain that “There He tested them” refers to their complaint. And consequently, it is unrelated to the statutes and ordinances that He set before them. Why did Rashi not explain that it refers to the mitzvos He gave them, to test them if they will accept the mitzvos with joy? And that would fit better with what follows: “If you vigilantly obey. . .” The answer [to *Re”m’s* objection] is: If “There he tested them” referred to the mitzvos He gave them, it should have simply said: “There He set before them statutes and ordinances, and He tested them.” Why does it say, “And *there* He tested them”? The word “there” implies it is a new point. Thus Rashi explains that it refers to the people’s complaint.
 
 
 ###### Siftei Chakhamim, Exodus 15:26:1
@@ -30479,7 +30479,7 @@ An alternate explanation: Why do you cry out? אלי**— This thing depends on 
 **ויום א' בשבת היה כו'.** מדכתיב ששת ימים תלקטו אותו, וביום השביעי לירידתו שבת הוא, ולא יהי' בו. הקשה הרא"ם, שמוכח מהאי קרא שט"ו באייר שנסעו מאילם ובאו למדבר סין יום שבת היה, וקשה והא כבר נצטוו במרה על שבת וכו'. ושמא יש לומר דבחמשה עשר יום לחדש השני דכתיב בקרא, לא קאי אלא אויבואו, אבל נסיעתן לא היה אלא בששי בשבת, דהיינו בי"ד יום. [ועיין מזה בנחלת יעקב]:
 
 
-**Which was on the first day of the week. . .** [Rashi knows this] because it is written, “Six days you shall gather it, but on the seventh day” from when it began to descend “is Shabbos, there will be none on that day” (16:26). *Re”m* asks: Our verse shows that the fifteenth of Iyar, when they traveled from Eilim to the desert of Sin, was Shabbos. [For the manna started to fall the next morning, on Sunday]. But were they not commanded already at Marah to keep Shabbos [and certain other mitzvos? If so, how could they carry their possessions, and go beyond the Shabbos boundary? *Re”m*] answers: Perhaps the fifteenth of the month mentioned in our verse is when they *arrived*, but they actually journeyed on Friday the fourteenth. (See the *Nachalas Yaakov*regarding this.)
+**Which was on the first day of the week. . .** [Rashi knows this] because it is written, “Six days you shall gather it, but on the seventh day” from when it began to descend “is Shabbos, there will be none on that day” (16:26). *Re”m* asks: Our verse shows that the fifteenth of Iyar, when they traveled from Eilim to the desert of Sin, was Shabbos. [For the manna started to fall the next morning, on Sunday]. But were they not commanded already at Marah to keep Shabbos [and certain other mitzvos? If so, how could they carry their possessions, and go beyond the Shabbos boundary? *Re”m*] answers: Perhaps the fifteenth of the month mentioned in our verse is when they *arrived*, but they actually journeyed on Friday the fourteenth. (See the *Nachalas Yaakov* regarding this.)
 
 
 ###### Siftei Chakhamim, Exodus 16:3:1
@@ -30649,7 +30649,7 @@ An alternate explanation: Why do you cry out? אלי**— This thing depends on 
 [https://torahapp.org/share/book/Siftei%20Chakhamim/s/Exodus/r/16:20:1](https://torahapp.org/share/book/Siftei%20Chakhamim/s/Exodus/r/16:20:1)
 
 
-**דתן ואבירם.**מדכתיב אנשים, דבכל מקום שנא' אנשים או נצים, הוא דתן ואבירם:
+**דתן ואבירם.** מדכתיב אנשים, דבכל מקום שנא' אנשים או נצים, הוא דתן ואבירם:
 
 
 **Dosson and Aviram.** [Rashi knows this] because it is written אנשים . Anywhere that it says “ אנשים ” [in a negative context], or נצים , it refers to Dosson and Aviram.
@@ -31111,7 +31111,7 @@ An alternate explanation: Why do you cry out? אלי**— This thing depends on 
 **מי הקרוי איש זה משה כו'.** קשה, הרי מצינו שגם יתרו נקרא איש, שנאמר (לעיל ב, כא) ויואל משה לשבת את האיש. ונראה, דהאיש דגבי משה מיותר, דהוה ליה למימר ומשה עניו מאוד, אלא להראות שמשה נקרא איש. אבל ויואל משה לשבת את האיש, הוה כאילו כתיב את רעואל. [נחלת יעקב]:
 
 
-Who is referred to as איש**? That is Moshe. . .** Question: Is not Yisro also referred to as איש , as it says (2:21): “Moshe agreed to reside with the man ( איש )”? It seems [the answer is:] The איש written about Moshe is superfluous. It could have said, “Moshe was very humble,” [instead of saying, *“The man* Moshe was very humble” (Bamidbar 12:3).] Perforce, it is to show that Moshe is called איש . However, “Moshe agreed to reside with the man” is the same as writing, “Moshe agreed to reside with Re’uel,” [i.e., Yisro]. (*Nachalas Yaakov*)
+Who is referred to as איש **? That is Moshe. . .** Question: Is not Yisro also referred to as איש , as it says (2:21): “Moshe agreed to reside with the man ( איש )”? It seems [the answer is:] The איש written about Moshe is superfluous. It could have said, “Moshe was very humble,” [instead of saying, *“The man* Moshe was very humble” (Bamidbar 12:3).] Perforce, it is to show that Moshe is called איש . However, “Moshe agreed to reside with the man” is the same as writing, “Moshe agreed to reside with Re’uel,” [i.e., Yisro]. (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Exodus 18:8:1
@@ -31270,7 +31270,7 @@ Who is referred to as איש**? That is Moshe. . .** Question: Is not Yisro also
 [https://torahapp.org/share/book/Siftei%20Chakhamim/s/Exodus/r/18:13:7](https://torahapp.org/share/book/Siftei%20Chakhamim/s/Exodus/r/18:13:7)
 
 
-**וכאילו נעשה שותף להקב"ה כו'.**לפי שהעולם קיים על הדין, שהרי המבול בא לעולם שלא היה דין ביניהם, וגוזלין וחומסין זה את זה, כדכתיב (בראשית ו, יג) ותמלא הארץ חמס, וא"כ מי שדן דין אמת גרם שהעולם מתקיים על ידו, והוי כאילו נעשה שותף:
+**וכאילו נעשה שותף להקב"ה כו'.** לפי שהעולם קיים על הדין, שהרי המבול בא לעולם שלא היה דין ביניהם, וגוזלין וחומסין זה את זה, כדכתיב (בראשית ו, יג) ותמלא הארץ חמס, וא"כ מי שדן דין אמת גרם שהעולם מתקיים על ידו, והוי כאילו נעשה שותף:
 
 
 **As if he has become a participant with Hashem. . .** Since the world’s existence depends on judgment. The proof is that the Flood [destroyed the world, and it] came because there was no judgment among them and people were robbing each other. As it is written, “The land was filled with robbery” (Bereishis 6:13). Therefore, he who judges truthfully supports the world’s existence, and it is as if he is partnership with Hashem.
@@ -31372,7 +31372,7 @@ Who is referred to as איש**? That is Moshe. . .** Question: Is not Yisro also
 **אם יצוה אותך לעשות כך כו'.** פירוש כאילו אמר ואם יצוך אלהים ויכלת עמוד. דאם לא כן מאי וצוך אלהים, מהיכן ידע שיצוהו השם כמו שהוא טוען לו:
 
 
-**If He will command you to do so. . .** [The verse literally means: “Hashem *will* command you, and you will be able to survive.” Thus] Rashi explains that it [should be understood] as if it said: “*If* Hashem commands you, then you will be able to survive.” For how could it mean, “Hashem *will*command you”? How did Yisro know that Hashem will command Moshe to do as he proposed?
+**If He will command you to do so. . .** [The verse literally means: “Hashem *will* command you, and you will be able to survive.” Thus] Rashi explains that it [should be understood] as if it said: “*If* Hashem commands you, then you will be able to survive.” For how could it mean, “Hashem *will* command you”? How did Yisro know that Hashem will command Moshe to do as he proposed?
 
 
 ###### Siftei Chakhamim, Exodus 18:23:2
@@ -31603,7 +31603,7 @@ Who is referred to as איש**? That is Moshe. . .** Question: Is not Yisro also
 **אפילו בקצהו.** דאם לא כן עלות בהר למה לי, דהא א"א לעלות אם לא יגע בקצהו. [רא"ם]: שמעתי מחכם אחד שרצונו לומר, שלא תפרש עלות בהר ונגוע בקצהו, שלא תעלה ותגיע למעלה בקצהו, לכן פי' אפילו בקצהו. אי נמי נראה לי דכונתו לומר, דכתיב השמרו לכם עלות, משמע לא תעלו, אבל לעמוד ברחוק וליגע בו על זה לא הזהיר, לכן פי' ונגע בקצהו, אפי' לעמוד מרחוק וליגע בקצהו. [עכ"ל מהרש"ל]:
 
 
-Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant literally, “*And* touch its edge,”] it would not need to say, “Not to go up the mountain.” For it is impossible to go up without [first] touching its edge. (*Re”m*) [A second approach:] I heard from a certain sage that Rashi is telling us not to think that, “Not to go up the mountain and touch its edge,” refers to its *uppermost* edge. Therefore Rashi explains, “*Even* its edge.” Alternatively, [now returning to the first approach:] It seems to me that Rashi means as follows: “Be careful not to go up” implies not to ascend, but standing at a distance and touching is permitted. Therefore Rashi explains that “And touch its edge” means: “Even to stand at a distance and touch its edge.” (*Maharshal*)
+Even **its edge.** [Rashi knows this] because otherwise, [if ונגוע meant literally, “*And* touch its edge,”] it would not need to say, “Not to go up the mountain.” For it is impossible to go up without [first] touching its edge. (*Re”m*) [A second approach:] I heard from a certain sage that Rashi is telling us not to think that, “Not to go up the mountain and touch its edge,” refers to its *uppermost* edge. Therefore Rashi explains, “*Even* its edge.” Alternatively, [now returning to the first approach:] It seems to me that Rashi means as follows: “Be careful not to go up” implies not to ascend, but standing at a distance and touching is permitted. Therefore Rashi explains that “And touch its edge” means: “Even to stand at a distance and touch its edge.” (*Maharshal*)
 
 
 ###### Siftei Chakhamim, Exodus 19:13:1
@@ -31801,7 +31801,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **לפי שנגלה בים כגבור מלחמה כו'.** פירוש לא מפני שתלוי אלהותו ביציאת מצרים תלה אלהותו בו מכל פעולותיו, אלא מפני כשנגלה על הים וכו'. שנאמר ותחת רגליו וגו', רצונו להביא בזה שמשתנה לפי הענין. ומה שכתיב בקרא יציאת מצרים, ורש"י פירש לפי שנגלה בים וכו', משום שהוא תכלית יציאת מצרים:
 
 
-**Since He revealed Himself at the Sea as One Who is powerful at war. . .** I.e., His Godliness is associated with the Exodus, but not regarding *all* His actions [in the Exodus]. Rather, “Since He revealed Himself at the Sea. . .” Rashi cites, “And under His feet. . .” to show that Hashem’s attributes change according to the situation. And though in the verse it is written, “Who brought you out of *Egypt*,” Rashi nevertheless explains it as, “He revealed Himself at the*Reed Sea*,” because that was the culmination of the Exodus from Egypt.
+**Since He revealed Himself at the Sea as One Who is powerful at war. . .** I.e., His Godliness is associated with the Exodus, but not regarding *all* His actions [in the Exodus]. Rather, “Since He revealed Himself at the Sea. . .” Rashi cites, “And under His feet. . .” to show that Hashem’s attributes change according to the situation. And though in the verse it is written, “Who brought you out of *Egypt*,” Rashi nevertheless explains it as, “He revealed Himself at the *Reed Sea*,” because that was the culmination of the Exodus from Egypt.
 
 
 ###### Siftei Chakhamim, Exodus 20:2:3
@@ -33407,7 +33407,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **וכן משמעו כו'.** כלומר כיון דאיכא ג"ש דשמיני א"כ משמע דביום השמיני תתנו לי הוא רשות ולא חובה וק"ל:
 
 
-**This is the intended meaning of it. . .** Rashi means that since there is a *gezeirah shavah*of “the eighth day,” thus we understand that “On the eighth day you must give it to Me” means that you are permitted, but not obligated.
+**This is the intended meaning of it. . .** Rashi means that since there is a *gezeirah shavah* of “the eighth day,” thus we understand that “On the eighth day you must give it to Me” means that you are permitted, but not obligated.
 
 
 ###### Siftei Chakhamim, Exodus 22:30:1
@@ -33429,7 +33429,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **אף בבית כן כו'.** שהרי במקום אחר כתיב נבילה וטריפה בהדדי להקישן להדדי מה נבילה ל"ש בבית ול"ש בשדה אף טרפה כן:
 
 
-**The same applies within the house.** [Rashi knows this] because elsewhere *neveilah* and *tereifah* are written together, to compare them and teach us: just as eating *neveilah*is forbidden whether it is in the house or in the field, so too concerning *tereifah.*
+**The same applies within the house.** [Rashi knows this] because elsewhere *neveilah* and *tereifah* are written together, to compare them and teach us: just as eating *neveilah* is forbidden whether it is in the house or in the field, so too concerning *tereifah.*
 
 
 ###### Siftei Chakhamim, Exodus 23:1:1
@@ -34067,7 +34067,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **ג' תרומות אמורות כאן כו'.** ולא פי' מהן כי אם תרומות המשכן שהוא נדבת כל א' וא' דאל"כ תרומתי וזאת התרומה ל"ל הוי ליה למכתב ויקחו לי וגו' ידבנו לבו זהב וכסף וגו':
 
 
-**The expression תרומה is mentioned here three times. . .** However, Scripture explains here only the *“terumah*offering for the*mishkon* — the donation of each individual.” Otherwise, [if it does not allude to three different *terumah*-offerings,] why does it say תרומתי and וזאת התרומה ? Scripture should have written: ויקחו לי תרומה מאת כל איש אשר ידבנו לבו זהב וכסף ונחשת .
+**The expression תרומה is mentioned here three times. . .** However, Scripture explains here only the *“terumah*offering for the *mishkon* — the donation of each individual.” Otherwise, [if it does not allude to three different *terumah*-offerings,] why does it say תרומתי and וזאת התרומה ? Scripture should have written: ויקחו לי תרומה מאת כל איש אשר ידבנו לבו זהב וכסף ונחשת .
 
 
 ###### Siftei Chakhamim, Exodus 25:2:6
@@ -34419,7 +34419,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **תבנית שאני מראה אותך כו'.** פירוש מקרא קצר הוא שהיה לו לכתוב וראה התבנית אשר אני מראה אותך ועשה בתבניתם אשר אתה מראה בהר דאם לא כן מאי ועשה בתבניתם וגו' והלא לא הגיד לנו הכתוב בשום מקום שהראהו את תבניתם והוסיף ואמר הרב ראה כאן בהר כלומר בהר שאמר הכתוב צריך לפרש בהר שאמר מורה על ההר שהיה עומד בו לא על מקום מיוחד מן ההר דאם לא כן לא היה לו לומר אשר אתה מראה בהר שהוא דרך כללות אלא במקום המיוחד ממנו הרמוז במלת כאן. הרא"ם:
 
 
-**The pattern which I show you. . .** Rashi is explaining that this is an elliptical verse. Scripture should have written: “Observe *the pattern* *which I show you,* and make them like the pattern. . ..” [Rashi knows this] because otherwise, what is the meaning of, “Make them like the pattern”? Scripture never mentioned that Hashem showed Moshe their pattern! Rashi adds, “See here on the mountain,” in order to explain that the verse’s phrase of “On the mountain” refers to the mountain [in general] which Moshe was standing on, not to a specific place on that mountain. Otherwise, [if it referred to a specific place,] the verse would not say, “That will be shown to you *on the mountain*,” which is general, but rather the verse would specify the exact place on the mountain. [If Rashi had said only,] “Here,” it would have implied a specific place. [Therefore Rashi says, “Here *on the mountain.*”] (*Re”m*)
+**The pattern which I show you. . .** Rashi is explaining that this is an elliptical verse. Scripture should have written: “Observe *the pattern which I show you,* and make them like the pattern. . ..” [Rashi knows this] because otherwise, what is the meaning of, “Make them like the pattern”? Scripture never mentioned that Hashem showed Moshe their pattern! Rashi adds, “See here on the mountain,” in order to explain that the verse’s phrase of “On the mountain” refers to the mountain [in general] which Moshe was standing on, not to a specific place on that mountain. Otherwise, [if it referred to a specific place,] the verse would not say, “That will be shown to you *on the mountain*,” which is general, but rather the verse would specify the exact place on the mountain. [If Rashi had said only,] “Here,” it would have implied a specific place. [Therefore Rashi says, “Here *on the mountain.*”] (*Re”m*)
 
 
 ###### Siftei Chakhamim, Exodus 25:40:2
@@ -34430,7 +34430,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **עד שהראה לו הקב"ה מנורה של אש.** כאן משמע שמשה עשה את המנורה ואם תאמר והא לעיל פירש"י תיעשה מאליה. וי"ל דגם זה לא היה מועיל עד שנעשית מאליה וכדפירש לעיל:
 
 
-**Until God showed him a menorah made of fire.**Here it is implied that Moshe made the menorah. You might ask: Did not Rashi earlier explain that תיעשה means it was made by itself? The answer is: Even [when God showed him the menorah, as stated here,] it did not help, and it was made by itself, as Rashi explained above.
+**Until God showed him a menorah made of fire.** Here it is implied that Moshe made the menorah. You might ask: Did not Rashi earlier explain that תיעשה means it was made by itself? The answer is: Even [when God showed him the menorah, as stated here,] it did not help, and it was made by itself, as Rashi explained above.
 
 
 ###### Siftei Chakhamim, Exodus 26:1:1
@@ -35013,7 +35013,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **ומתרגמינן כובעין.** פירוש שהמגבעות של כהנים הדיוטים ג"כ מצנפת הם כדאיתא בפרק אמר להם הממונה נטל מצנפת של א' מהן הרי שהמצנפת קורין להם מגבעות גבי כהנים הדיוטים ובא מצנפת במקום מגבעות ומאחר שהמצנפת הן המגבעות והמגבעות מתרגמינן כובעים למדנו שהמצנפת כמין כובעין הן ופעם נקראת מצנפת על שם שצונף ראשו כצניף ופעם מגבעות על שם שמכסה ראשו ככובע. רא"ם:
 
 
-**Which Onkelos translates for us as “hats.”** Rashi is saying that the מגבעת of ordinary *kohanim* is also a מצנפת , as it says in Yoma 25a: “The appointee took the מצנפת off one of the *kohanim.* . .” Thus we see that מצנפת is called מגבעת for ordinary *kohanim,* and [here] it says מצנפת in place of מגבעת . Since מצנפת means מגבעת , and Onkelos translates מגבעות as “hats,” it follows that מצנפת is a kind of hat. Sometimes it is called מצנפת because it wraps the head like a צניף (turban), and sometimes [i.e., for the ordinary *kohanim*] it is called מגבעת because it covers their [whole] head like a hat, [however, the מצנפת of the *Kohein* *Gadol* was smaller, in order to leave room for the ציץ ]. (*Re”m*)
+**Which Onkelos translates for us as “hats.”** Rashi is saying that the מגבעת of ordinary *kohanim* is also a מצנפת , as it says in Yoma 25a: “The appointee took the מצנפת off one of the *kohanim.* . .” Thus we see that מצנפת is called מגבעת for ordinary *kohanim,* and [here] it says מצנפת in place of מגבעת . Since מצנפת means מגבעת , and Onkelos translates מגבעות as “hats,” it follows that מצנפת is a kind of hat. Sometimes it is called מצנפת because it wraps the head like a צניף (turban), and sometimes [i.e., for the ordinary *kohanim*] it is called מגבעת because it covers their [whole] head like a hat, [however, the מצנפת of the *Kohein Gadol* was smaller, in order to leave room for the ציץ ]. (*Re”m*)
 
 
 ###### Siftei Chakhamim, Exodus 28:4:9
@@ -35178,7 +35178,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **והבטחתו אמת כו'.** פי' כל דבר שהיה מסופק בידו אם לעשות אם לא הולך אצל חשן המשפט ובו היו כל האותיות מאלף בית ואם רוצים לומר לו לעשות היו בולטין האותיות ונעשו תיבה ובאותו תיבה היה נכתב אם לעשותם אם לאו:
 
 
-**Its promise is true. . .** Meaning: anything that one was not sure whether or not to do, would go to [and inquire from] the breastplate, which had all the letters of the *alef beis.*If Heaven wished to tell him to do it, letters would stand out and form a word. In that word was written whether or not to do it.
+**Its promise is true. . .** Meaning: anything that one was not sure whether or not to do, would go to [and inquire from] the breastplate, which had all the letters of the *alef beis.* If Heaven wished to tell him to do it, letters would stand out and form a word. In that word was written whether or not to do it.
 
 
 ###### Siftei Chakhamim, Exodus 28:15:2
@@ -35255,7 +35255,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **של אפוד כו'.** לאפוקי שלא יהיה כלפי המעיל:
 
 
-**Of the eiphod. . .**As opposed to “toward the robe.” [Rashi knows this because if “Toward its face” meant toward the face of the *kohein,* what would it be as opposed to? The shoulder-straps of the *eiphod* are necessarily toward the face of the *kohein who wears them.]*
+**Of the eiphod. . .** As opposed to “toward the robe.” [Rashi knows this because if “Toward its face” meant toward the face of the *kohein,* what would it be as opposed to? The shoulder-straps of the *eiphod* are necessarily toward the face of the *kohein who wears them.]*
 
 
 ###### Siftei Chakhamim, Exodus 28:27:1
@@ -35475,7 +35475,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **אל חצר המשכן וכו'.** ולא אל המזבח כי אינם קריבים לגבוה אלא אחד מכל מין ומין כדכתיב למטה בענין ומה שהוסיף לומר ביום הקמתו פי' בעת הקמתו ולא קודם והקמת המשכן לא הי' רק בר"ח ניסן כי כל שבעת ימי המילואים היה בונה וסותר בכל יום:
 
 
-**To the courtyard of the mishkon. . .**But not to the altar. [Rashi knows this] because only one of every kind was actually offered up, as it is written below in vs. 23-25. Rashi adds, “On the day when it will be erected,” to say that it should be done then, and not beforehand. The *mishkon* was actually erected only on *rosh chodesh Nissan, because during the [preceding] seven days of installation, Moshe built and dismantled it every day.*
+**To the courtyard of the mishkon. . .** But not to the altar. [Rashi knows this] because only one of every kind was actually offered up, as it is written below in vs. 23-25. Rashi adds, “On the day when it will be erected,” to say that it should be done then, and not beforehand. The *mishkon* was actually erected only on *rosh chodesh Nissan, because during the [preceding] seven days of installation, Moshe built and dismantled it every day.*
 
 
 ###### Siftei Chakhamim, Exodus 29:4:1
@@ -35541,7 +35541,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **בחצר המשכן כו'.** כדמפרש בפרשת צו פי' ולא בפתח אהל מועד ממש דהא שחיטת חטאת בצפונה של מזבח הוא אלא כנגד הפתח קאמר:
 
 
-**In the courtyard of the mishkon. . .**As stated in *parshas Tzav. It does not mean literally in the entrance of the Tent of Meeting, since sin offerings were slaughtered north of the altar, [while the Tent’s entrance was to the west]. The verse rather means “opposite the entrance.”*
+**In the courtyard of the mishkon. . .** As stated in *parshas Tzav. It does not mean literally in the entrance of the Tent of Meeting, since sin offerings were slaughtered north of the altar, [while the Tent’s entrance was to the west]. The verse rather means “opposite the entrance.”*
 
 
 ###### Siftei Chakhamim, Exodus 29:12:1
@@ -35802,7 +35802,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **אשר יקום מבניו תחתיו כו'.** הודיענו בזה שתחתיו מבניו הפוך וראוי להיות מבניו תחתיו ויהי' פירושו הכהן מבניו אשר יקום תחתיו לכהונה גדולה:
 
 
-**One of his sons who will rise up in his place. . .** Rashi is telling us that [ תחתיו מבניו ] should be understood in reverse order, as מבניו תחתיו , thus meaning: “He who serves*—*one of his sons — who will rise up in his place to the high priesthood.”
+**One of his sons who will rise up in his place. . .** Rashi is telling us that [ תחתיו מבניו ] should be understood in reverse order, as מבניו תחתיו , thus meaning: “He who serves *—* one of his sons — who will rise up in his place to the high priesthood.”
 
 
 ###### Siftei Chakhamim, Exodus 29:30:3
@@ -35813,7 +35813,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **המוכן ליכנס לפני ולפנים כו'.** (נח"י) יומא ע"ג וע"כ לפרש כן דאין לפרש על המשכן ככל אהל מועד שבתורה דהא כל הכהנים ראויים לבא אל המשכן וא"כ מה סי' נותן הפסוק אותו כהן שראוי לבא אל אהל מועד אלא דמיירי בלפני ולפנים והרא"ם לא ידע הסוגיא הנ"ל:
 
 
-**Prepared to enter the innermost part. . .** See Yoma 73a. Perforce, it means “the innermost part.” This is because the “Tent of Meeting” mentioned here cannot refer to the *mishkon,* like it does everywhere else in the Torah, since every*kohein* is fit to enter the *mishkon.* So Scripture would not identify [a specific *kohein*] by saying one who is fit to enter the Tent of Meeting. Perforce, “Tent of Meeting” refers to “the innermost part.” *Re”m* [who did not understand why Rashi said this,] overlooked the above Gemora. (*Nachalas Yaakov*)
+**Prepared to enter the innermost part. . .** See Yoma 73a. Perforce, it means “the innermost part.” This is because the “Tent of Meeting” mentioned here cannot refer to the *mishkon,* like it does everywhere else in the Torah, since every *kohein* is fit to enter the *mishkon.* So Scripture would not identify [a specific *kohein*] by saying one who is fit to enter the Tent of Meeting. Perforce, “Tent of Meeting” refers to “the innermost part.” *Re”m* [who did not understand why Rashi said this,] overlooked the above Gemora. (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Exodus 29:30:4
@@ -35934,7 +35934,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **ובקרבנות הללו בכל יום.** כלומר שלא נחשוב שדי בפעולה אחת ונחלק אותו לז' חלקים ובכל יום מהז' ימים חלק א' מהפעולות הנעשות להם לקדש אותם אלא שבכל יום ויום מהשבעה ימים נעש' כל הפעולות וכל הקרבנות האמורות בענין:
 
 
-**With these korbanos every single day.** Rashi says this so we will not think it is sufficient to do it once, and we should divide it into seven parts, every day doing one part of these actions which sanctify them. Rather, on each of the seven days we must do all the actions and *korbonos*which are stated regarding this.
+**With these korbanos every single day.** Rashi says this so we will not think it is sufficient to do it once, and we should divide it into seven parts, every day doing one part of these actions which sanctify them. Rather, on each of the seven days we must do all the actions and *korbonos* which are stated regarding this.
 
 
 ###### Siftei Chakhamim, Exodus 29:36:1
@@ -36132,7 +36132,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **שמא תאמר משוך מכנגד הארון כו'.** פירוש הא דחזר וכתב לפני הכפורת אחר לפני הפרוכת הוא כדי שלא תאמר שהמזבח אע"פ שהי' לפני הפרוכת לא היה באמצע ממש אלא היה נוטה לצד כותל דרומי או כותל צפוני שהרי הפרוכת היה בכל רוחב המשכן משום הכי חזר וכתב לפני הכפורת וגו':
 
 
-**Lest you say that it should be somewhat drawn away from being exactly opposite the Ark. . .** Rashi is explaining why it is written, “In front of the covering,” after it already said, “In front of the *paroches.*” It is because the *paroches* traversed the whole width of the *mishkon.*Therefore we might think that the altar was in front of the *paroches* not right in the middle; the altar was rather drawn towards the northern or southern wall. Therefore Scripture adds, “In front of the covering. . .”
+**Lest you say that it should be somewhat drawn away from being exactly opposite the Ark. . .** Rashi is explaining why it is written, “In front of the covering,” after it already said, “In front of the *paroches.*” It is because the *paroches* traversed the whole width of the *mishkon.* Therefore we might think that the altar was in front of the *paroches* not right in the middle; the altar was rather drawn towards the northern or southern wall. Therefore Scripture adds, “In front of the covering. . .”
 
 
 ###### Siftei Chakhamim, Exodus 30:8:1
@@ -36943,7 +36943,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **שהיה מוכיחן והרגוהו כו'.** פי' חור הוכיחן על מעשי העגל והרגוהו ויירא אהרן מלהוכיחן שמא יהרגוהו. ואם תאמר והא לעיל פירש רש"י ויבן מזבח לדחותם ופירש אח"כ זהו פשוטו וכו' ואם כן המדרש והפשוטו חדא הוא. וי"ל דקשה ליה למה בנה אהרן מזבח חדש והא היה שם מזבח בנוי כדכתיב לעיל בסוף פרשת משפטים ועל זה פירש לדחותם זהו פשוטו וכו' והמדרש דורש על מה דקשה לו למה בנה אהרן ולא אחר:
 
 
-**Chur reprimanded them, they killed him. . .** Explanation: Chur reprimanded them for making the Calf, and they killed him. Thus Aharon was afraid to reprimand them, lest they kill him. You might ask: Rashi explained above, “‘He built an altar’ — so as to stall them.” Rashi comments on this, “That is its plain meaning.” [Yet the midrash says, “Through my **building it and procrastinating in my work, in the meantime Moshe will come.”] If so, is the midrash not saying the same as the plain meaning? The answer is: [At first] Rashi is answering the question: Why did Aharon build a new altar? There was one already built, as it is written at the end of *parshas* Mishpatim. Thus Rashi explains, “So as to stall them. . . that is its plain meaning.” Whereas the midrash’s interpretation answers the question: Why did Aharon build the altar, and not someone else?
+**Chur reprimanded them, they killed him. . .** Explanation: Chur reprimanded them for making the Calf, and they killed him. Thus Aharon was afraid to reprimand them, lest they kill him. You might ask: Rashi explained above, “‘He built an altar’ — so as to stall them.” Rashi comments on this, “That is its plain meaning.” [Yet the midrash says, “Through my building it and procrastinating in my work, in the meantime Moshe will come.”] If so, is the midrash not saying the same as the plain meaning? The answer is: [At first] Rashi is answering the question: Why did Aharon build a new altar? There was one already built, as it is written at the end of *parshas* Mishpatim. Thus Rashi explains, “So as to stall them. . . that is its plain meaning.” Whereas the midrash’s interpretation answers the question: Why did Aharon build the altar, and not someone else?
 
 
 ###### Siftei Chakhamim, Exodus 32:7:1
@@ -37713,7 +37713,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **ותננו לך לנחלה מיוחדת כו'.** (ס"א) שתתן לנו נחלה מיוחדת וכו' פי' שהיא השראת שכינתך בנו בלבד ולא בשאר אומות ולפי שכבר השיב לו ה' על זה אמר זו היא בקשת ונפלינו אני ועמך וכו' כלומר שהזכיר פה מה שביקש בראשונה:
 
 
-**Take us to Yourself as a special possession. . .** (An alternative text:) “That You should give us a special possession. . .” Explanation: This [special possession] is the resting of Your *Shechinah*upon us alone, not upon other nations. Since Hashem already answered Moshe about this, Rashi therefore says: “This is the same request as: ‘so that I and Your people will be distinguished.’” I.e., Moshe is mentioning here what he had requested before.
+**Take us to Yourself as a special possession. . .** (An alternative text:) “That You should give us a special possession. . .” Explanation: This [special possession] is the resting of Your *Shechinah* upon us alone, not upon other nations. Since Hashem already answered Moshe about this, Rashi therefore says: “This is the same request as: ‘so that I and Your people will be distinguished.’” I.e., Moshe is mentioning here what he had requested before.
 
 
 ###### Siftei Chakhamim, Exodus 34:10:1
@@ -38131,7 +38131,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **אלים והתחשים.** כי כן כתיב ועשית מכסה לאהל עורות אלים מאדמים ועורות תחשים:
 
 
-**Rams’ skins and the tachash****-skins . . .** [Rashi knows this] because it is written, “Make a *covering* for the tent out of red-dyed rams’ skins and. . . *tachash-skins. . .” (26:14).*
+**Rams’ skins and the tachash-skins . . .** [Rashi knows this] because it is written, “Make a *covering* for the tent out of red-dyed rams’ skins and. . . *tachash-skins. . .” (26:14).*
 
 
 ###### Siftei Chakhamim, Exodus 35:12:1
@@ -38230,7 +38230,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **ומלאכת ההבאה היתה דים כו'.** כלומר והמלאכה ראשונה קאי אהבאת נדבות והמלאכה שלאחריה מלאכת המשכן מפני שאין טעם אל המלאכה אם הוא ממין אחד גם כינוי דים שב על עושי המלאכה:
 
 
-**The work of bringing was sufficient . . .** Rashi is explaining that the first המלאכה in the verse refers to bringing the donations, and the second, to the actual work of the *mishkon*.**[Rashi knows this] because if it means the same thing [both times] there is no reason for המלאכה to be mentioned again! Also, [Rashi is explaining that] the suffix of דים refers to the workers.
+**The work of bringing was sufficient . . .** Rashi is explaining that the first המלאכה in the verse refers to bringing the donations, and the second, to the actual work of the *mishkon*. [Rashi knows this] because if it means the same thing [both times] there is no reason for המלאכה to be mentioned again! Also, [Rashi is explaining that] the suffix of דים refers to the workers.
 
 
 ###### Siftei Chakhamim, Exodus 36:7:2
@@ -38241,7 +38241,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **כמו והכבד את לבו כו'.** דק"ל דוהותר משמע שמצוה הוא להותר וזה אינו דהא אינו מצוה להותיר לכך מפרש כמו ולהותיר וכן מצינו נמי תיבות שנחסרין למ"ד כמו והכבד ולהכבד והכות ולהכות:
 
 
-**As in “( והכבד ) to harden****his heart” . . .** Rashi is answering the question: Does והותר , [which is in the imperative,] not imply that it is a mitzvah to leave over? But this is not so; there is no such mitzvah. Therefore Rashi explains that it conveys ולְהוֹתִיר , [in the infinitive], and that there are other such words [in the infinitive which are] missing a ל , such as והכבד , [meaning] ולְהַכְבִד , and והכות , [meaning] ולְהַכוֹת .
+**As in “( והכבד )** to harden **his heart” . . .** Rashi is answering the question: Does והותר , [which is in the imperative,] not imply that it is a mitzvah to leave over? But this is not so; there is no such mitzvah. Therefore Rashi explains that it conveys ולְהוֹתִיר , [in the infinitive], and that there are other such words [in the infinitive which are] missing a ל , such as והכבד , [meaning] ולְהַכְבִד , and והכות , [meaning] ולְהַכוֹת .
 
 
 ###### Siftei Chakhamim, Exodus 37:1:1
@@ -38351,7 +38351,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **כל משקלי נדבת המשכן כו'.** דק"ל היל"ל ואלה הוי"ו מוסיף על הראשונים. ומתרץ כו' דלא תטעה לומר דקאי דוקא אכלי המשכן דסמיך ליה ותקשה לך למה מנה מניין המשקלות כמה היו לכן כתב אלה בלא וי"ו המוסיף לומר דקאי נמי על משקלי נדבת המשכן כמה משקלות היו ולאו דוקא על כלי המשכן:
 
 
-**All the weights of the contributions of the mishkon . . .** Rashi is answering the question: Why did the verse not say, “*And*these are the accounts. . .” thereby connecting it to the preceding? Rashi answers, in order that we should not mistakenly think this section refers specifically to the vessels of the *mishkon* which is the subject of the section that immediately precedes it. For then we would ask: Why does the Torah count and mention the weights [of the vessels, if they were just mentioned]? For this reason it is written, “These are the accounts,” without the connecting “and,” to convey that our section refers also to the weights of the *contributions* to the *mishkon*, not just to the vessels of the *mishkon.*
+**All the weights of the contributions of the mishkon . . .** Rashi is answering the question: Why did the verse not say, “*And* these are the accounts. . .” thereby connecting it to the preceding? Rashi answers, in order that we should not mistakenly think this section refers specifically to the vessels of the *mishkon* which is the subject of the section that immediately precedes it. For then we would ask: Why does the Torah count and mention the weights [of the vessels, if they were just mentioned]? For this reason it is written, “These are the accounts,” without the connecting “and,” to convey that our section refers also to the weights of the *contributions* to the *mishkon*, not just to the vessels of the *mishkon.*
 
 
 ###### Siftei Chakhamim, Exodus 38:21:2
@@ -38373,7 +38373,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **עדות לישראל כו'.** אבל הא דנתן להם הלוחות אינו עדות די"ל דנתן להם שלא לדחותן בידים כיון שנתגיירו וקבלו עליהם עול תורה והמצות ואעפ"י שחטאו הוו להו כישראל שנשתמד דלא פקע מיניה שם ישראל כדכתיב חטא ישראל וגו' אף על פי שחטא ישראל הוא. הרא"ם. ול"נ כיון שמי שחטא בעדים ובהתראה כבר נהרגו על ידי בני לוי. בעדים ולא בהתראה מתו במגפה. בלא עדים ובלא התראה בדק אותם כסוטות א"כ הנשארו לא חטאו:
 
 
-**It bears witness for Yisrael . . .** But the fact that God gave them the [second] tablets does not bear witness. [Rashi knows this] because God could have given them [the tablets] in order not to actively reject them [from Torah observance]. Although they sinned, they were like apostate Jews, who are still called Jews. For it is written (Yehoshua 7:11), “Yisrael has sinned” — [interpreted in Sanhedrin 44a to mean] although one has sinned, he is still called Yisrael. (*Re”m*) But it seems to me that [*Re”m’s*explanation is incorrect.] Those who sinned in the presence of witnesses, after being warned, were killed by the Levites. If there were witnesses but no warning, they died in the plague. And if there were neither witnesses nor a warning, they were examined in the manner that a *sotah* is examined. Thus, whoever remained had not sinned. [Nevertheless, the tablets merely stated laws and obligations, whereas the *mishkon*was an open testimony of God’s love.]
+**It bears witness for Yisrael . . .** But the fact that God gave them the [second] tablets does not bear witness. [Rashi knows this] because God could have given them [the tablets] in order not to actively reject them [from Torah observance]. Although they sinned, they were like apostate Jews, who are still called Jews. For it is written (Yehoshua 7:11), “Yisrael has sinned” — [interpreted in Sanhedrin 44a to mean] although one has sinned, he is still called Yisrael. (*Re”m*) But it seems to me that [*Re”m’s* explanation is incorrect.] Those who sinned in the presence of witnesses, after being warned, were killed by the Levites. If there were witnesses but no warning, they died in the plague. And if there were neither witnesses nor a warning, they were examined in the manner that a *sotah* is examined. Thus, whoever remained had not sinned. [Nevertheless, the tablets merely stated laws and obligations, whereas the *mishkon* was an open testimony of God’s love.]
 
 
 ###### Siftei Chakhamim, Exodus 38:21:4
@@ -38406,7 +38406,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **מנה בפרוטרוט כל השקלים כו'.** פירוש אם המנה של הקדש כפול אתי שפיר דמנה בפרוטרוט אלף ושבע מאות וחמשה ושבעים שקלים יתירים שלא הגיעו לככר אבל אם אמרת דמנה לאו כפול היה כיון שחמשה עשר מאות שקלים עולין לככר למה חשיב אלף ושבע מאות וחמשה ושבעים שלא הגיעו לככר הי' לו לחשוב שני מאות ככרים וככר אחד ושני מאות וחמשה ושבעים שקלים שלא הגיעו לככר אלא שמע מינה דכפול היה המנה זה גם כן ראייה שמנה של קדש כפול ונמצא שככר נמי כפול:
 
 
-**It counts as units all the**shekalim **. . .** Explanation: if the *maneh* of the Sanctuary was double, it is understandable that 1,775 extra *shekalim* are counted as units, as they did not add up to a *kikar*. However, if we say the *maneh* was not double, then 1,500 *shekalim* equal a *kikar*. So why are 1,750 *shekalim* counted [as units that did not add up to a *kikar*]? The count should be 201 *kikar*, plus 275 *shekalim* that did not add up to a *kikar*. Thus we must conclude that the *maneh* was double. [It comes out that] this, too, is a proof that the *maneh* of the sanctuary was double, making the *kikar [also] double.*
+**It counts as units all the** shekalim **. . .** Explanation: if the *maneh* of the Sanctuary was double, it is understandable that 1,775 extra *shekalim* are counted as units, as they did not add up to a *kikar*. However, if we say the *maneh* was not double, then 1,500 *shekalim* equal a *kikar*. So why are 1,750 *shekalim* counted [as units that did not add up to a *kikar*]? The count should be 201 *kikar*, plus 275 *shekalim* that did not add up to a *kikar*. Thus we must conclude that the *maneh* was double. [It comes out that] this, too, is a proof that the *maneh* of the sanctuary was double, making the *kikar [also] double.*
 
 
 ###### Siftei Chakhamim, Exodus 38:26:1
@@ -38428,7 +38428,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **כך היו ישראל כו'.** דק"ל דע"כ היו יותר דהא בחומש הפקודים כשמנה ישראל היו שש מאות אלף ושלשים אלפים ת"ק וחמשים לבד מן הלוים שלא התפקדו בתוך בני ישראל וכאן בנדבות המשכן שנתנו ישראל והלוים אם כן היו יותר ועל זה פירש כך היו ישראל כי בקע לגלגולת לא נתנו אלא ישראל שטעו בעגל והוצרכו ליתן הנדבה לצורך המשכן לכפר על מעשה העגל אבל הלוים אשר לא טעו לא היו צריכין ליתן וכענין זה פירש גם הרא"ם:
 
 
-**This was the count of the Israelites . . .** Rashi is answering the question: Surely, the count was higher. When they were counted in *seifer* Bamidbar, there were 603,550 men. This was besides the Levites, who were not counted among the B’nei Yisrael. So regarding the donations to the *mishkon,*where Israelites *and* Levites gave, should there not be more? Therefore Rashi explains: “This was the count of the *Israelites*.” The *beka* per person was given only by the Israelites, [i.e., the non-Levites]. They had sinned by making the Calf, and they needed to give the donation for the *mishkon* in order to atone for it. But the Levites, who did not sin, did not need to give. *Re”m* offers a similar explanation.
+**This was the count of the Israelites . . .** Rashi is answering the question: Surely, the count was higher. When they were counted in *seifer* Bamidbar, there were 603,550 men. This was besides the Levites, who were not counted among the B’nei Yisrael. So regarding the donations to the *mishkon,* where Israelites *and* Levites gave, should there not be more? Therefore Rashi explains: “This was the count of the *Israelites*.” The *beka* per person was given only by the Israelites, [i.e., the non-Levites]. They had sinned by making the Calf, and they needed to give the donation for the *mishkon* in order to atone for it. But the Levites, who did not sin, did not need to give. *Re”m* offers a similar explanation.
 
 
 ###### Siftei Chakhamim, Exodus 38:28:1
@@ -38450,7 +38450,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **המגבעות המפוארות.** הוכרח לפירוש זה כדי שלא נטעה לומר כי פארי מל' מסעף פארה במערצה. ל"פ שהיא תפארת המגבעות ופארי שם רבים מן פאר שפירושו פארים ואמר המפוארים שאם לא היו המגבעות ההם מפוארים לא היו להם פארים ולא היה אומר פארי המגבעות. רא"ם:
 
 
-**The splendid turbans.** Rashi needed to explain this so we will not mistakenly think that פארי means as it does in, “He will cut the branches ( פארה ) with terror” (*Yeshaya*10:33). Thus Rashi explains that it means, “The splendor of the turbans.” פארי is the plural of פאר , and means the same as פארים (splendors). Rashi says, “The splendid turbans,” because if the turbans were not splendid, there would not be any פארים [at all, since פארים is not an object that stands on its own] — and in that case it would not say פארי המגבעות .
+**The splendid turbans.** Rashi needed to explain this so we will not mistakenly think that פארי means as it does in, “He will cut the branches ( פארה ) with terror” (*Yeshaya* 10:33). Thus Rashi explains that it means, “The splendor of the turbans.” פארי is the plural of פאר , and means the same as פארים (splendors). Rashi says, “The splendid turbans,” because if the turbans were not splendid, there would not be any פארים [at all, since פארים is not an object that stands on its own] — and in that case it would not say פארי המגבעות .
 
 
 ###### Siftei Chakhamim, Exodus 39:32:1
@@ -38472,7 +38472,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **שלא היו יכולין להקימו כו'.** דאל"כ לא היה להם להביא איברים איברים כי דרך אומנים שמקימין את הבית ואח"כ מראין את בניינם וע"ז פי' מפני שלא היו יכולין להקימו. ותו ק"ל והא בשעת המסעות בכל מסע ומסע היו מקימין א"כ היה להם ג"כ עכשיו להקימו. ועז"פ ולפי כו' והוקם ע"י משה בפעם ראשונה מאליו ומן היום ההוא והלאה ניזקף מאיליו וע"י המקימין אותו בכל מסע ומסע (נח"י) כאן משמע דגם משה הקים ע"פ נס אבל בשבת דף צ"ב ובברכות נ"ד ובבכורות מ"ד משמע דמשה היה גבוה י' אמות לכך היה לו כח להקימו ע"ש:
 
 
-**For they were unable to erect it . . .** [Rashi knows this] because otherwise, they would not have brought it [to Moshe] in pieces, since it is the way of craftsmen to erect a house and then to show what they built. Therefore Rashi explains, “For they were unable to erect it.” Rashi then answers a further question: Every time they traveled from place to place, they erected the *mishkon*[themselves]. If so, why did they not do so now as well? Therefore Rashi explains, “Because Moshe did no work. . ..” Thus the first time, it was erected through Moshe, of its own. And from then on, each time they traveled, it stood upright on its own, and through those who erected it. (*Nachalas Yaakov*) Here it is implied that even Moshe erected it [only] by a miracle. But in Shabbos 92a, Berachos 54b and Bechoros 44a, it is implied that since Moshe was ten *amohs* tall, he therefore had the strength to erect it. See there.
+**For they were unable to erect it . . .** [Rashi knows this] because otherwise, they would not have brought it [to Moshe] in pieces, since it is the way of craftsmen to erect a house and then to show what they built. Therefore Rashi explains, “For they were unable to erect it.” Rashi then answers a further question: Every time they traveled from place to place, they erected the *mishkon* [themselves]. If so, why did they not do so now as well? Therefore Rashi explains, “Because Moshe did no work. . ..” Thus the first time, it was erected through Moshe, of its own. And from then on, each time they traveled, it stood upright on its own, and through those who erected it. (*Nachalas Yaakov*) Here it is implied that even Moshe erected it [only] by a miracle. But in Shabbos 92a, Berachos 54b and Bechoros 44a, it is implied that since Moshe was ten *amohs* tall, he therefore had the strength to erect it. See there.
 
 
 ###### Siftei Chakhamim, Exodus 39:43:1

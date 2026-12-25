@@ -14041,7 +14041,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 **יָשׁוּבוּ לָעֶרֶב וְגוֹ׳, הִנֵּה יַבִּיעוּן בְּפִיהֶם.** פִּתְרוֹן שְׁנֵי מִקְרָאוֹת הַלָּלוּ נוֹפֵל זֶה עַל זֶה, **יָשׁוּבוּ לָעֶרֶב** לֹא דַיָּם מַה שֶּׁעָשׂוּ בַּיּוֹם אֶלָּא אַף לָעֶרֶב יָשׁוּבוּ עַל רָעָתָם לִשְׁמֹר שֶׁלֹּא אֶבְרַח וְאֵצֵא מִן הָעִיר, וּמַה עָשׂוּ בַּיּוֹם? הִנֵּה כָּל הַיּוֹם יַבִּיעוּ בְּפִיהֶם לְרַגֵּל עָלַי אֶל שָׁאוּל:
 
 
-**They return in the evening, etc...** **Behold, they spew forth with their mouth** The interpretation of these two verses connects one to the other. **They return in the evening** What they did by day does not suffice them; in the evening they repeat their evil: guarding me that I do not escape and leave the city Now what did they do by day? Behold, all day they spew forth with their mouth, to spy on me to Saul.
+**They return in the evening, etc... Behold, they spew forth with their mouth** The interpretation of these two verses connects one to the other. **They return in the evening** What they did by day does not suffice them; in the evening they repeat their evil: guarding me that I do not escape and leave the city Now what did they do by day? Behold, all day they spew forth with their mouth, to spy on me to Saul.
 
 
 
@@ -27984,7 +27984,7 @@ And “search” (וְדָרְשוּ) means from others, because it is vowelized
 **הוֹדוּ לַה׳ וְגוֹ׳ יֹאמַר נָא יִשְׂרָאֵל.** לְפִי **שֶׁלְּעוֹלָם חַסְדּוֹ** :
 
 
-**Give thanks to the Lord, etc.** **Israel shall now say** because His kindness is eternal.
+**Give thanks to the Lord, etc. Israel shall now say** because His kindness is eternal.
 
 
 

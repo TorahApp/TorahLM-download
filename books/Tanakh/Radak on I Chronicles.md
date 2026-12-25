@@ -79,7 +79,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **אדם שת אנוש.** זהו מספר התולדה זה אחר זה, וכן **קינן מהללאל ירד חנוך מתושלח למך נח שם**. אבל "שם **חם ויפת**" כמו "ראובן שמעון לוי ויהודה" (שמ' א,ב):
 
 
-**Adam, Seth, Enosh.** This is an account of one generation after another, as is “**Kenan, Mahalalel, Jared; Enoch, Methuselah, Lamech; Noah, Shem**.” But “Shem,**Ham and Japheth”** is akin to: “Reuben, Simeon, Levi and Judah” (Exod 1:2).
+**Adam, Seth, Enosh.** This is an account of one generation after another, as is “**Kenan, Mahalalel, Jared; Enoch, Methuselah, Lamech; Noah, Shem**.” But “Shem, **Ham and Japheth”** is akin to: “Reuben, Simeon, Levi and Judah” (Exod 1:2).
 
 
 
@@ -1765,7 +1765,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **ואחיו למשפחתיו.** כלומ': זה היה נשיא, וגם אחיו **בהתיחש לתולדותם** היו ראשי משפחות וידועים; ו**הראש** בהם **יעיאל וזכריהו** וגו':
 
 
-**And his brothers, by their families.** This means: He was himself a chieftain, and his brothers, **in relation to their lines**, were also heads of families and well known; and among them were **Jeiel**, their**head, and Zechariah**, etc.
+**And his brothers, by their families.** This means: He was himself a chieftain, and his brothers, **in relation to their lines**, were also heads of families and well known; and among them were **Jeiel**, their **head, and Zechariah**, etc.
 
 
 
@@ -2153,7 +2153,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **ובני שמואל הבכור וַשְני ואביה.** יש מפרשים "וַשְני" כמו "וְהַשֵני", כאלו אמר "והשני אביה"; ואמר "הבכור" ולא זכר שמו כי ידוע הוא כי הוא יואל (פס' יח), והשני אביה כמו שאמ' בשמואל "ושם משנהו אביה" (ש"א ח,ב). ואומרים כי "שְני" כמו "שֵני", כמו "שְלֵו" (יר' מט,לא) ו"שָלֵו" (יח' כג,מב); והו"ו פתוחה, כמו "וַחֲמור והאריה" (מ"א יג,כח) שהוא כמו "וְהַחֲמור". ואין זה הפי' נכון, כי לא מצאנו "שְני" כמו "שֵני"; ואין ראיה מ"שְלֵו" ו"שָלֵו", כי הם שני משקלים.ועוד, כי ו"ו פתוחה לא יתכן בזה הדרך, כי ו"ו "וַחֲמור" פתוחה מפני אות הגרון, כי היתה ראויה בשור"ק כמו ו"ו "וּזְבולון" (בר' לה,כג), וכן כל ו"ו שמוש שהיא על תיבה שתחלתה שו"א הוא בשור"ק, אלא על אותיות א"ח ה"ע, שהוא בפת"ח כשתחלת התבה שו"א ופת"ח, ובסגו"ל כשהתחלת התיבה שו"א וסגו"ל; ואם ו"ו "וַשְני" היתה לשמוש היה לו לומ' "וּשְני" – הו"ו בשור"ק. ועוד, היאך אמ' "הבכור" ולא הזכיר שמו? זה החסרון לא מצאנו! ועוד, שיצטרכו לומ' כי ו"ו "ואביה" נוספת; ומי הביאם בצרה הזאת? אבל הנכון כי ושני הוא יואל, ושני שמות היו לו כמו שתראה בספר הזה בכמה מקומות; כן זה היה שמו "יואל" והיה שמו גם כן "ושני":
 
 
-**The sons of Samuel: the first-born *Vashni*** ((וַשְׁנִי**and Abijah (*va-Aviyyah*).** Some explain (cf. Pseudo-Rashi) *vashni* as *ve-ha-sheni* (=and the second one)—as if the text had said *ve-ha-sheni Aviyyah* (=and the second one Abijah)—and that it says “the first-born” without mentioning his name because it is known that it is Joel (v. 18), whereas the second is Abijah as it says in Samuel, “and his second son’s name was Abijah” (1 Sam 8:2). They say that שְׁנִי is akin to שֵׁנִי, similar to שְׁלֵו (*shelev*; =tranquil; Jer 49:31) and שָׁלֵו (*shalev*; =tranquil; Ezek 23:42), and that the *pataḥ* under the *vav* is as in “*va-ḥamor* and the lion” (1 Kgs 13:28), which is akin to *ve-ha-ḥamor* (=and the donkey). But this interpretation is not correct, because we never find any case of שְׁנִי that is akin to שֵׁנִי. And there is no proof from שְׁלֵו and שָׁלֵו, because those are two different patterns. Also, there cannot appear a *vav* with a *pataḥ* in a case such as this. The *vav* in *va-ḥamor* has a *pataḥ* because of the guttural; for it would otherwise have had a *shureq*, as does the *vav* of *u-Zevulun* (“and Zebulun”; Gen 35:23). Indeed, any conjunctive *vav* appears as a *shureq* when juxtaposed to a word that has a *sheva* at the beginning, unless it is juxtaposed to the letters *alef*, *ḥet*, *hei*, or *‘ayin*, in which case it is has a *pataḥ* when the word has a *ḥatef pataḥ* at the beginning, and a *segol* when the word has a *ḥatef segol* at the beginning. So had the *vav* of *vashni* been a conjunctive *vav*, the text should have said *u-sheni*—the *vav* with a *shuruq*. Also, how could the text say “the first-born” without mentioning his name? We never find such an elision! Finally, they would have to say that the *vav* of *va-Aviyyah* is extraneous. Who forced them into *that* predicament? Rather, what is correct is that Vashni is Joel, and that he had two names, as one finds in many places in this book. Thus, this person’s name was Joel, even as his name was also Vashni.
+**The sons of Samuel: the first-born *Vashni*** ((וַשְׁנִי **and Abijah (*va-Aviyyah*).** Some explain (cf. Pseudo-Rashi) *vashni* as *ve-ha-sheni* (=and the second one)—as if the text had said *ve-ha-sheni Aviyyah* (=and the second one Abijah)—and that it says “the first-born” without mentioning his name because it is known that it is Joel (v. 18), whereas the second is Abijah as it says in Samuel, “and his second son’s name was Abijah” (1 Sam 8:2). They say that שְׁנִי is akin to שֵׁנִי, similar to שְׁלֵו (*shelev*; =tranquil; Jer 49:31) and שָׁלֵו (*shalev*; =tranquil; Ezek 23:42), and that the *pataḥ* under the *vav* is as in “*va-ḥamor* and the lion” (1 Kgs 13:28), which is akin to *ve-ha-ḥamor* (=and the donkey). But this interpretation is not correct, because we never find any case of שְׁנִי that is akin to שֵׁנִי. And there is no proof from שְׁלֵו and שָׁלֵו, because those are two different patterns. Also, there cannot appear a *vav* with a *pataḥ* in a case such as this. The *vav* in *va-ḥamor* has a *pataḥ* because of the guttural; for it would otherwise have had a *shureq*, as does the *vav* of *u-Zevulun* (“and Zebulun”; Gen 35:23). Indeed, any conjunctive *vav* appears as a *shureq* when juxtaposed to a word that has a *sheva* at the beginning, unless it is juxtaposed to the letters *alef*, *ḥet*, *hei*, or *‘ayin*, in which case it is has a *pataḥ* when the word has a *ḥatef pataḥ* at the beginning, and a *segol* when the word has a *ḥatef segol* at the beginning. So had the *vav* of *vashni* been a conjunctive *vav*, the text should have said *u-sheni*—the *vav* with a *shuruq*. Also, how could the text say “the first-born” without mentioning his name? We never find such an elision! Finally, they would have to say that the *vav* of *va-Aviyyah* is extraneous. Who forced them into *that* predicament? Rather, what is correct is that Vashni is Joel, and that he had two names, as one finds in many places in this book. Thus, this person’s name was Joel, even as his name was also Vashni.
 
 
 
@@ -2178,7 +2178,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **בית יי'.** כמו "בבית יי'"; וכן "הנמצא בית יי'" (מ"ב יב,יא), ורבים כמוהם:
 
 
-***Bet Adonay* (=the house of the Lord).**This is the equivalent of *be-bet Adonay* (=*in* the house of the Lord). The same is true for *ha-nimṣa bet Adonay* (=found *in* the House of the Lord; 2 Kgs 12:11) and many others like these.
+***Bet Adonay* (=the house of the Lord).** This is the equivalent of *be-bet Adonay* (=*in* the house of the Lord). The same is true for *ha-nimṣa bet Adonay* (=found *in* the House of the Lord; 2 Kgs 12:11) and many others like these.
 
 
 ###### Radak on I Chronicles 6:16:3
@@ -2259,7 +2259,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **ואהרן ובניו מקטירים.** זכר אהרן שהיה ראש הכהונה. ולפי שזכר הלוים; כלומ': ללוים נתנה עבודה זו, ולאהרן ולבניו להקטיר **ולכפר על** בני **ישראל**:
 
 
-**But Aaron and his sons made offerings.** The text mentions Aaron in his capacity as head of the priesthood. This [statement] is connected to the discussion of the Levites. That is, certain duties were assigned to the Levites, and Aaron and his descendants were to make offerings and**make atonement for** the Israelites.
+**But Aaron and his sons made offerings.** The text mentions Aaron in his capacity as head of the priesthood. This [statement] is connected to the discussion of the Levites. That is, certain duties were assigned to the Levites, and Aaron and his descendants were to make offerings and **make atonement for** the Israelites.
 
 
 
@@ -2460,7 +2460,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **חשים,** מ**בני אחר.** אחר זה לא נזכר, ואפשר שהוא אחד מן הנזכרים ויש לו שני שמות. ומה שספר היחש על דרך קצרה, כי עזרא מה שמצא ביחשים או מה שנאמ' לו בקבלה הוא שכתב:
 
 
-**Hushim,** one of**the sons of Aher.** This Aher is not mentioned—perhaps he is the same as one of those listed, and he had two names. The reason the text relates the genealogy in abridged form is that Ezra recorded only what he found in the genealogical records or was told to him by tradition.
+**Hushim,** one of **the sons of Aher.** This Aher is not mentioned—perhaps he is the same as one of those listed, and he had two names. The reason the text relates the genealogy in abridged form is that Ezra recorded only what he found in the genealogical records or was told to him by tradition.
 
 
 
@@ -2678,7 +2678,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **ועל ידי בני מנשה.** ועל מקומות בני מנשה, כמו "איש על ידו" (במ' ב,יז); רוצ' לומ' כי סמוך לערי בני מנשה, שהם **בית שאן ובנותיה תענך ובנותיה** וכו', סמוך להם היו ערי אפרים, כמו שאמר בספר יהושע (יז,ח-יא):
 
 
-***Ve-‘al yedei* the Manassites.**[This means]: *ve-‘al meqomot* (=and near the places of) the Manassites, as in *ish ‘al yado* (=each man in his place; Num 2:17). It means to say that near the cities of the Manassites, which were **Beth-shean and its dependencies, Taanach and its dependencies**, etc., were the cities of Ephraim, as it says in the book of Joshua (17:8–11).
+***Ve-‘al yedei* the Manassites.** [This means]: *ve-‘al meqomot* (=and near the places of) the Manassites, as in *ish ‘al yado* (=each man in his place; Num 2:17). It means to say that near the cities of the Manassites, which were **Beth-shean and its dependencies, Taanach and its dependencies**, etc., were the cities of Ephraim, as it says in the book of Joshua (17:8–11).
 
 
 
@@ -3179,7 +3179,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **ישבעם בן חכמוני.** ובספר שמואל: "יושב בַשֶבֶת תחכמוֹני" (ש"ב כג,ח)! אפשר שאביו היה שמו "תחכמוני" כמו שאומ' כאן "בן חכמוני", ובנו זה שמו "עדינו" (שם), והיה יושב בשבת עם המלך, שהיה מיועציו; וזהו שנקרא שמו "ישבעם" – שהיה יושב בעצה עם המלך נגד העם או על ענייני העם. ומה שאומר שם "על שמנה מאות" וכאן הוא אומר **על שלש מאות**, האחד הוא אומר על האב והאחד הוא אומר על הבן. ואפשר שיאמר שניהם על אחד מהם, אלא שבשתים מלחמות היה, באחת עורר חניתו על שלש מאות, ובאחרת על שמנה מאות:
 
 
-**Jashobeam (*Yashov‘am*) son of Hachmoni.**But in the book of Samuel [it says], “*yoshev ba-shevet* Tahchemoni” (2 Sam 23:8)! Perhaps his father’s name was Tahchemoni, akin to the phrase here “son of Hachmoni,” whereas his name was Adino (ibid.); and he used to sit in session (*yoshev ba-shevet*) with the king, for he was among his advisors. This, then, is why he was called*Yashov‘am*; for he would sit (*yoshev*) on the king’s advisory panel opposite the people (‘*am*) or on matters concerning the people. And when the text there says “against eight hundred” and here **against three hundred**, one refers to the father and the other to the son. Alternatively, they might both refer to one of them, but to two different wars: in one he wielded his spear against three hundred, and in the other against eight hundred.
+**Jashobeam (*Yashov‘am*) son of Hachmoni.** But in the book of Samuel [it says], “*yoshev ba-shevet* Tahchemoni” (2 Sam 23:8)! Perhaps his father’s name was Tahchemoni, akin to the phrase here “son of Hachmoni,” whereas his name was Adino (ibid.); and he used to sit in session (*yoshev ba-shevet*) with the king, for he was among his advisors. This, then, is why he was called *Yashov‘am*; for he would sit (*yoshev*) on the king’s advisory panel opposite the people (‘*am*) or on matters concerning the people. And when the text there says “against eight hundred” and here **against three hundred**, one refers to the father and the other to the son. Alternatively, they might both refer to one of them, but to two different wars: in one he wielded his spear against three hundred, and in the other against eight hundred.
 
 
 
@@ -3349,7 +3349,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **נשקי קשת.** מזויינים בקשת ובחצים:
 
 
-***Nosheqei qeshet*.**[This means]: armed with bows (*qeshet*) and arrows.
+***Nosheqei qeshet*.** [This means]: armed with bows (*qeshet*) and arrows.
 
 
 ###### Radak on I Chronicles 12:2:2
@@ -3360,7 +3360,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **מימינים ומשמאילים.** שהיו שולטים בשתי ידיהם בין לירות **אבנים** בין לירות **חיצים**. "ומשמאילים" בנוח האל"ף:
 
 
-**They could use both the right hand and the left hand (*mayminim u-masmilim* [ומשמאילים]).** They had enough control over both hands for slinging **stones** and shooting **arrows**. The *alef* in ומשמאילים** is quiescent.
+**They could use both the right hand and the left hand (*mayminim u-masmilim* [ומשמאילים]).** They had enough control over both hands for slinging **stones** and shooting **arrows**. The *alef* in ומשמאילים is quiescent.
 
 
 ###### Radak on I Chronicles 12:2:3
@@ -3385,7 +3385,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **ממלא.** תואר, כמו "מָלֵא":
 
 
-***Memallei*.**This is an adjective: it is the equivalent of *malei* (=full).
+***Memallei*.** This is an adjective: it is the equivalent of *malei* (=full).
 
 
 ###### Radak on I Chronicles 12:16:2
@@ -3410,7 +3410,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **ואם לרמותני לצרי.** בעבור צרי; ולפי שהיו שם מבני בנימן, היה ירא דוד. ותי"ו "לרמותני" בפת"ח במקום צר"י:
 
 
-**But if to fool me (*le-rammotani*)** ***le-ṣaray*.**[This means]: for the sake of *ṣaray* (=my enemies): because there were Benjaminites there, David was afraid. The *tav* of *le-rammotani* has a *pataḥ* instead of a *ṣerei*.
+**But if to fool me (*le-rammotani*) *le-ṣaray*.** [This means]: for the sake of *ṣaray* (=my enemies): because there were Benjaminites there, David was afraid. The *tav* of *le-rammotani* has a *pataḥ* instead of a *ṣerei*.
 
 
 
@@ -3788,7 +3788,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **יסר במשא כי מבין הוא.** פי': לבד חכמת השיר שהיתה לו, היה שר וגדול בנבואה כי מבין הוא. ויש מפרש': בהגבהת הקול, מן "וישא את קולו" (בר' כט,יא), כלומ' שהיה שר וגדול על כלם בנשיאות הקול בשיר. ו"יסר" כת' בסמ"ך, והוא כמו בשי"ן; וכן "כולם סרי סררים" (יר' ו,כח) כמו "שרי" בשי"ן:
 
 
-***Yasor* (יסר) *ba-massa*** **(=[Chenaniah] distinguished himself in prophetic inspiration), for he was a master.** This means: Besides the musical talent that he had, he was a leader of distinction (*sar* [שר] *ve-gadol*) in prophetic inspiration, for he was a master. But some (cf. Pseudo-Rashi) explain this to mean “with the power of his voice,” in the same sense as “*vayyissa* (=he raised) his voice” (Gen 29:11); that is, he distinguished himself above all the rest with the power of his singing voice. *Yasor* is spelled with a *samekh*; but it is as though it had a *sin*. Similarly, “They are all *sarei* (סרי; =officers of) deviance” (Jer 6:28) is equivalent to שרי, with a *sin*.
+***Yasor* (יסר) *ba-massa* (=[Chenaniah] distinguished himself in prophetic inspiration), for he was a master.** This means: Besides the musical talent that he had, he was a leader of distinction (*sar* [שר] *ve-gadol*) in prophetic inspiration, for he was a master. But some (cf. Pseudo-Rashi) explain this to mean “with the power of his voice,” in the same sense as “*vayyissa* (=he raised) his voice” (Gen 29:11); that is, he distinguished himself above all the rest with the power of his singing voice. *Yasor* is spelled with a *samekh*; but it is as though it had a *sin*. Similarly, “They are all *sarei* (סרי; =officers of) deviance” (Jer 6:28) is equivalent to שרי, with a *sin*.
 
 
 
@@ -3852,7 +3852,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **מכרבל במעיל בוץ.** מעוטף; וכן בארמית: "פטשיהון וכרבלתהון" (דנ' ג,כא). ו"מעיל בוץ" שאומר הנה הוא אפוד בד שאומר בספר שמואל (שם פס' יד). ויונתן תרגם "אפוד בד" – "כרדוט דבוץ", ותרגם "כי כן תלבשנה בנות המלך הבתולות מעילים" (שם יג,יח) – "כרדוטין":
 
 
-***Mekhurbal* in a *me‘il buṣ* (=linen cloak).**[*Mekhurbal* means that David was] wrapped; compare the Aramaic *patteshehon ve-karbelatehon* (=their trousers and hats; Dan 3:21). The *me‘il buṣ* that the text mentions here is the same as the *efod bad* (=linen ephod) that it mentions in the book of Samuel (2 Sam 6:14). Targum Jonathan in fact renders *efod bad* as *kardot de-buṣ*. And [in the case of] “for maiden princesses were customarily dressed in *me‘ilim*” (2 Sam 13:18), he renders *kardotin*.
+***Mekhurbal* in a *me‘il buṣ* (=linen cloak).** [*Mekhurbal* means that David was] wrapped; compare the Aramaic *patteshehon ve-karbelatehon* (=their trousers and hats; Dan 3:21). The *me‘il buṣ* that the text mentions here is the same as the *efod bad* (=linen ephod) that it mentions in the book of Samuel (2 Sam 6:14). Targum Jonathan in fact renders *efod bad* as *kardot de-buṣ*. And [in the case of] “for maiden princesses were customarily dressed in *me‘ilim*” (2 Sam 13:18), he renders *kardotin*.
 
 
 ###### Radak on I Chronicles 15:27:2
@@ -4011,7 +4011,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **זכרו לעולם בריתו.** ובתהלים: "זָכַר לעולם בריתו" (קה,ח); פי': הברית אשר כרת עם אברהם זכר אותה לעולם לבניו. וה**דבר** שהיה לו עמו וההבטחה שהבטיחו **צוה** שיעמוד **לאלף דור**. או פי' "צוה": גזר, כמו "יי' לא צוה" (איכה ג,לז); ופי': הדבר שגזר בין הבתרים (בר' טו,ט ואי') יהיה לאלף דור. ומה שאמ' הנה "זכרו" פי': בריתו שהיא עמכם לעולם זכרו אותה תמיד:
 
 
-**Be ever mindful of His covenant.** But in Psalms [it says], “He is ever mindful of His covenant” (Ps 105:8), meaning that He is ever mindful of the covenant that he made with Abraham, for the sake of his descendants. And He **commanded (*ṣivvah*)**that the **matter** that was between them—the promise that He made to him—endure **for a thousand generations**. Alternatively, *ṣivvah* means “He decreed,” as in “unless the Lord *ṣivvah* (=decreed so)” (Lam 3:37), and [the phrase] means: the matter that He decreed between the halves (Gen 15:9–21) shall be for a thousand generations. When the text says here “Be mindful,” it means: Always be mindful of His covenant, which is with you forever.
+**Be ever mindful of His covenant.** But in Psalms [it says], “He is ever mindful of His covenant” (Ps 105:8), meaning that He is ever mindful of the covenant that he made with Abraham, for the sake of his descendants. And He **commanded (*ṣivvah*)** that the **matter** that was between them—the promise that He made to him—endure **for a thousand generations**. Alternatively, *ṣivvah* means “He decreed,” as in “unless the Lord *ṣivvah* (=decreed so)” (Lam 3:37), and [the phrase] means: the matter that He decreed between the halves (Gen 15:9–21) shall be for a thousand generations. When the text says here “Be mindful,” it means: Always be mindful of His covenant, which is with you forever.
 
 
 
@@ -4142,7 +4142,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **בשרו מיום אל יום ישועתו.** כמו "יום ביומו" (הש' להלן פס' לז), כלומ': כל יום בשרו ישועתו, כי תמיד הוא מושיע אתכם מיד אויביכם. ואמ' זה על ישועת הארון, כי על כרחם השיבו אותו פלשתים (ש"א ה-ו). וזהו "ספרו בגוים את כבודו" (להלן פס' כד); כי כבוד גדול היה דבר הארון, ובאותו הדבר היה להם לגוים להכיר כי **כל אלהי העמים אלילים, ויי' שמים עשה**. כי אף עובדי צבא השמים עבודתם הבל, כי הוא עשה השמים וצבאם והארץ והים וכל אשר בהם, ואין ראוי לעבוד העבדים אלא האדון; והנה דגון אלהיהם נפל לפני הארן ונכרת, והוא נשאר בכבודו (ש"א ה,ג) – וכבדוהו ונשאוהו בראותם נפלאותיו (שם ו,ז ואי'):
 
 
-**Proclaim His salvation *mi-yom el yom* (=day after day).** This is equivalent to *yom be-yomo* (=each day as required; v. 37), meaning: Proclaim His salvation every day, for He constantly saves you from your enemies. The [specific] reference here is to the saving of the Ark—for the Philistines returned it against their will (1 Sam 5–6). It is in reference to this that the text says, “Tell of His glory among the nations” (v. 24); for the episode of the Ark brought great glory, and it was through it that the nations were expected to recognize that**all the gods of the nations are mere idols, while the Lord made the heavens.** For even the service of those who worship the heavenly hosts is vanity: because He made the heavens, their hosts, the earth, the sea, and all that is contained in them (cf. Exod 19:10), it is only sensible to worship the Master, not the servants. Indeed, the Philistines’ god Dagon fell and broke apart before the Ark, whereas the Ark remained in its glory (1 Sam 5:3). Hence they glorified and aggrandized Him when they saw His wonders (1 Sam 6:1–18).
+**Proclaim His salvation *mi-yom el yom* (=day after day).** This is equivalent to *yom be-yomo* (=each day as required; v. 37), meaning: Proclaim His salvation every day, for He constantly saves you from your enemies. The [specific] reference here is to the saving of the Ark—for the Philistines returned it against their will (1 Sam 5–6). It is in reference to this that the text says, “Tell of His glory among the nations” (v. 24); for the episode of the Ark brought great glory, and it was through it that the nations were expected to recognize that **all the gods of the nations are mere idols, while the Lord made the heavens.** For even the service of those who worship the heavenly hosts is vanity: because He made the heavens, their hosts, the earth, the sea, and all that is contained in them (cf. Exod 19:10), it is only sensible to worship the Master, not the servants. Indeed, the Philistines’ god Dagon fell and broke apart before the Ark, whereas the Ark remained in its glory (1 Sam 5:3). Hence they glorified and aggrandized Him when they saw His wonders (1 Sam 6:1–18).
 
 
 
@@ -4170,7 +4170,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **הבו ליי' משפחות עמים.** כי כל העמים הרואים והשומעים זה יתנו לו ה**כבוד** וה**עז**, וכן טעם כל הפסוקים. והמזמור הזה, אע"פ שנאמר על דבר הארון, ענינו גם כן על העתיד על הגלות הזה: כשיַראה השם נפלאותיו כשיוציאנו מהגלות ויקבצנו, יַראה נפלאותיו עד אשר כל משפחות העמים יתנו לו הכבוד והעוז כמו שאמ' "והיה יי' למלך על כל הארץ" (זכ' יד,ט), כמו שאמ' הנה "ויאמרו בגוים יי' מלך" (פס' לא). וכן אמ' "ירעם הים ומלואו יעלץ השדה וכל אשר בו" (להלן פס' לב) – וכן אמ' בקבוץ גליות "ההרים והגבעות יפצחו לפניכם רנה וכל עצי השדה ימחאו כף" (יש' נה,יב) – ואז יאמרו אלה לאלה "הודו ליי' כי טוב כי לעולם חסדו" (להלן פס' לד):
 
 
-**Ascribe to the Lord, O families of the nations.** For all the nations who see and hear this shall ascribe to Him**glory** and **strength**: this is the sense of all the verses. Although this psalm refers to the episode of the Ark, it also refers forward to the present exile: when God, on taking us out of this exile and gathering us in, will show His wonders, He will do so to the point that all the families of the nations ascribe to Him glory and strength in accordance with the verse, “And the Lord shall be king over all the earth” (Zech 14:9), as it says here, “Let them declare among the nations that the Lord is King” (v. 31). Similarly it says, “Let the sea and all within it thunder, the fields and everything in them exult” (v. 32). And so too in the context of the ingathering of the exiles: “Before you, mount and hill shall clap aloud, and all the trees of the field shall clap their hands” (Isa 55:12), so that people will say to one another, “Praise the Lord for He is good; his steadfast love is eternal” (1 Chr 16:34).
+**Ascribe to the Lord, O families of the nations.** For all the nations who see and hear this shall ascribe to Him **glory** and **strength**: this is the sense of all the verses. Although this psalm refers to the episode of the Ark, it also refers forward to the present exile: when God, on taking us out of this exile and gathering us in, will show His wonders, He will do so to the point that all the families of the nations ascribe to Him glory and strength in accordance with the verse, “And the Lord shall be king over all the earth” (Zech 14:9), as it says here, “Let them declare among the nations that the Lord is King” (v. 31). Similarly it says, “Let the sea and all within it thunder, the fields and everything in them exult” (v. 32). And so too in the context of the ingathering of the exiles: “Before you, mount and hill shall clap aloud, and all the trees of the field shall clap their hands” (Isa 55:12), so that people will say to one another, “Praise the Lord for He is good; his steadfast love is eternal” (1 Chr 16:34).
 
 
 
@@ -4559,7 +4559,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **וישר במגרה.** כרת אותם במגרה. "וישר" מענין "אם יתגדל הַמַּשּוֹר" (יש' י,טו), והיה ראוי להדגש:
 
 
-***Vayyasar* with a saw.**[David] crushed [the people of Rabbah] with a saw. *Vayyasar* (*וישר*) is similar to: “Or a *massor* (=saw) magnify itself” (Isa 10:15), and [the *sin*] should in principle have been geminated.
+***Vayyasar* with a saw.** [David] crushed [the people of Rabbah] with a saw. *Vayyasar* (*וישר*) is similar to: “Or a *massor* (=saw) magnify itself” (Isa 10:15), and [the *sin*] should in principle have been geminated.
 
 
 
@@ -4892,7 +4892,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **ומעשה עבדת בית האלהים.** "ומעשה" אינו סמוך, כי הוא נקוד סגו"ל. ופי': ולמעשה ולעבודת בית האלהים, לכל יהיו מזומנים:
 
 
-***U-ma‘aseh ‘avodat* the House of God. ***U-ma‘aseh* is not in the construct state, for it is vocalized with a *segol*. What this means is: *u-lema‘aseh ve-la-‘avodat* (=for activites and for the service of) the House of God—they had to be prepared for it all.
+***U-ma‘aseh ‘avodat* the House of God.** *U-ma‘aseh* is not in the construct state, for it is vocalized with a *segol*. What this means is: *u-lema‘aseh ve-la-‘avodat* (=for activites and for the service of) the House of God—they had to be prepared for it all.
 
 
 
@@ -5147,7 +5147,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **רחביהו בנו וישעיהו בנו.** פי': ישעיהו בן רחביהו, כי לאליעזר לא היו לו בנים כי אם רחביה כמו שאמ' למעלה (שם פס' יז); וישעיה **ויורם וזכרי ושלומית** בני רחביה. ורבים בנים היו לו, כמו שאמ' "ובני רחביה רבו למעלה" (שם), אבל שלומית היה ראש לכלם, כמו שאומ' "שלומות ואחיו על כל אוצרות הקדשים" (להלן פס' כו) – ושלומות הוא שלומית, כמו שאמ' אחר "ושלומית **בנו**": "הוא שלומות ואחיו" (שם) – וכן אמ' "כל המקדיש על ידי שלומית ואחיו" (להלן פס' כח). והנה אמ' כי אחיה על אוצרות בית האלהים ולאוצרות הקדשים (לעיל פס' כ); ואחר כן אמ' כי זתם ויואל אחיו על אוצרות בית יי' (פס' כב); ואחר כן אמ' כי שבאל בן גרשם בן משה נגיד על האוצרות (פס' כד); ואחר כן אמ' כי שלומות ואחיו על כל אוצרות הקדשים! יראה כי מתחלה היה אחיה ממונה על האוצרות; וכן זתם ויואל גם כן היו ממונים על האוצרות. אבל האוצרות היו חלוקים לכל ההקדשות שהקדישו בכל דור ודור מדור המדבר עד דוד; כי מהם היו מקדישין לקרבנות, ומהם מקדישים לבנין הבית, ומהם היו מקדישין לכלי בית יי'. וכל אוצר מהם היה לבדו, והיה ממונה על כל אחד ואחד. ושבאל היה נגיד על כלם – וזהו שאמ' "ושבאל בן גרשום בן משה נגיד על האוצרות"; ושלומית היה ממונה על כל ההקדשות שהקדישו משמואל ואילך, אשר הקדיש שמואל ושאול ודוד ואבנר ויואב וראשי האבות לשרי האלפים והמאות – כלם הקדישו על ידי שלומית (פס' כו-כח):
 
 
-**His son Rehabiah, his son Jeshaiah.** This means that Jeshaiah was a son of Rehabiah; for Eliezer’s only son was Rehabiah, as the text says above (23:17). In fact, Jeshaiah,**Joram**,**Zichri**, and**Shelomith** were [all] sons of Rehabiah. And whereas he had many sons, as it says, “the sons of Rehabiah were very numerous” (ibid.), Shelomith was chief over all of them, as it says, “Shelomoth and his brothers were over all the treasuries of dedicated things” (v. 26). (Shelomoth is the same as Shelomith, for after “his son Shelomith” it says, “That Shelomoth and his brothers” [ibid.].) Furthermore, it says, “anyone who dedicated something did so through Shelomith and his brothers” (v. 28). Whereas here the text says that Ahijah was over the treasuries of the House of God and the treasuries of the dedicated things (v. 20), afterward it says that Zetham and his brother Joel were over the treasuries of the House of the Lord (v. 22); still later it says that Shebuel son of Gershom son of Moses was the chief officer over the treasuries (v. 24); and finally it says that Shelomith and his brothers were over all the treasuries of the dedicated things! It seems that initially Ahijah was appointed over the treasuries, and that Zetham and Joel were also appointed over them. But the treasuries—which consisted of everything dedicated over the course of all the generations from the wilderness until David—were divided up; for some people would dedicate for offerings, some for the construction of the Temple, and some for the furnishings of the House of the Lord. Each treasury, then, was independent, and there was an appointee over each. Shebuel, however, was a chief officer in charge of all of them, as the text says, “Shebuel son of Gershom son of Moses was the chief officer over the treasuries.” And Shelomith was appointed over everything dedicated from [the time of] Samuel onward: whatever was dedicated by Samuel, Saul, David, Abner, Joab, and the clan chiefs who were over the officers of thousands and hundreds was dedicated through Shelomith (vv. 26–28).
+**His son Rehabiah, his son Jeshaiah.** This means that Jeshaiah was a son of Rehabiah; for Eliezer’s only son was Rehabiah, as the text says above (23:17). In fact, Jeshaiah, **Joram**, **Zichri**, and **Shelomith** were [all] sons of Rehabiah. And whereas he had many sons, as it says, “the sons of Rehabiah were very numerous” (ibid.), Shelomith was chief over all of them, as it says, “Shelomoth and his brothers were over all the treasuries of dedicated things” (v. 26). (Shelomoth is the same as Shelomith, for after “his son Shelomith” it says, “That Shelomoth and his brothers” [ibid.].) Furthermore, it says, “anyone who dedicated something did so through Shelomith and his brothers” (v. 28). Whereas here the text says that Ahijah was over the treasuries of the House of God and the treasuries of the dedicated things (v. 20), afterward it says that Zetham and his brother Joel were over the treasuries of the House of the Lord (v. 22); still later it says that Shebuel son of Gershom son of Moses was the chief officer over the treasuries (v. 24); and finally it says that Shelomith and his brothers were over all the treasuries of the dedicated things! It seems that initially Ahijah was appointed over the treasuries, and that Zetham and Joel were also appointed over them. But the treasuries—which consisted of everything dedicated over the course of all the generations from the wilderness until David—were divided up; for some people would dedicate for offerings, some for the construction of the Temple, and some for the furnishings of the House of the Lord. Each treasury, then, was independent, and there was an appointee over each. Shebuel, however, was a chief officer in charge of all of them, as the text says, “Shebuel son of Gershom son of Moses was the chief officer over the treasuries.” And Shelomith was appointed over everything dedicated from [the time of] Samuel onward: whatever was dedicated by Samuel, Saul, David, Abner, Joab, and the clan chiefs who were over the officers of thousands and hundreds was dedicated through Shelomith (vv. 26–28).
 
 
 
@@ -5326,7 +5326,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **כי אמר יי' להרבות וגו'.** ואף כשאמ' הב"ה למנות את ישראל לא אמ' למנותם אלא מבן עשרים שנה ומעלה (במ' א,ב-ג), כי אמר להרבותם **ככוכבי השמים** ואין להם מספר כמו שאמ' "גם זרעך ימנה" (בר' יג,טז). וכל אלה שספר דוד לא היו בכלל אותם שמנה **יואב**, שהתחיל **למנות** כל ישראל. **ולא כלה**; כי שני שבטים לא ספר, "כי נתעב דבר המלך אל יואב" (דה"א כא,ו) – כמו שכת' **ויהי בזאת קצף על ישראל**:
 
 
-**For the Lord had promised to make Israel as numerous etc.** Even when the Holy One, blessed is He, said to count Israel, He only said to count those twenty years of age and older (Num 1:2–3); for He had promised to make their numbers as incalculable as that of **the stars in the sky**, as it says, “then your offspring too can be counted” (Gen 13:16). None of those whom David counted were among those counted by **Joab**, who **set out to count** all of Israel. [Joab]**did not finish, though**; for there were two tribes that he did not count “because the king’s command had become repugnant to Joab” (1 Chr 21:6). It says, after all, “**wrath struck Israel on account of this**.”
+**For the Lord had promised to make Israel as numerous etc.** Even when the Holy One, blessed is He, said to count Israel, He only said to count those twenty years of age and older (Num 1:2–3); for He had promised to make their numbers as incalculable as that of **the stars in the sky**, as it says, “then your offspring too can be counted” (Gen 13:16). None of those whom David counted were among those counted by **Joab**, who **set out to count** all of Israel. [Joab] **did not finish, though**; for there were two tribes that he did not count “because the king’s command had become repugnant to Joab” (1 Chr 21:6). It says, after all, “**wrath struck Israel on account of this**.”
 
 
 
@@ -5745,7 +5745,7 @@ This book contains very obscure matters, and matters contradicting those in Samu
 **כי אתה בחן לבב.** כלומ': אתה הוא בוחן הלבבות ורוצה ביושר לבב, וידעת **יושר לבבי** – כי בישר לבב **התנדבתי**. וכן **עמך** אשר **נמצאו פה** אתה ידעת לבבם; אבל אני ראיתי כי **בשמחה** התנדבו **לך**, וכמדומה לי כי בלב ישר התנדבו הם גם כן. וכמו שהיום לבבם ישר, כן **שמרה זאת לעולם** שיהיה **יצר מחשבות**ם ו**לבב**ם נכון **אליך**. וה"א "הנמצאו" במקום "אשר"; וכן "ההלכוא אתו" (יה' י,כד) וזולתם, כמו שכתבנו בספר מכלל (מג,ב-מד,א):
 
 
-**That You search the heart.** This means: You search hearts and desire uprightness of the heart. You thus know **the uprightness of my heart**—for what **I donated** was with an upright heart. And it is also You who knows what is in the heart of **Your people** who (*asher*) **are present (*nimṣe’u*) here**. I did however see the **joy** with which they donated **to You**, and it seems to me that they too donated with an upright heart. So just as their heart is upright today, **keep it like this forever**—that **the thoughts in** their**mind** and their **heart**s be steadfast**toward You**. The *hei* of *ha-nimṣe’u* (=who are present) is in place of *asher*: the same is true for “*he-halekhu* (=who had gone) with him” (Jos 10:24) and others besides these, as we have written in the *Mikhlol* (43b-44a).
+**That You search the heart.** This means: You search hearts and desire uprightness of the heart. You thus know **the uprightness of my heart**—for what **I donated** was with an upright heart. And it is also You who knows what is in the heart of **Your people** who (*asher*) **are present (*nimṣe’u*) here**. I did however see the **joy** with which they donated **to You**, and it seems to me that they too donated with an upright heart. So just as their heart is upright today, **keep it like this forever**—that **the thoughts in** their **mind** and their **heart**s be steadfast **toward You**. The *hei* of *ha-nimṣe’u* (=who are present) is in place of *asher*: the same is true for “*he-halekhu* (=who had gone) with him” (Jos 10:24) and others besides these, as we have written in the *Mikhlol* (43b-44a).
 
 
 

@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English (Segments: 200)
 מַתְנִי׳ **בִּשְׁלֹשָׁה** מְקוֹמוֹת הַכֹּהֲנִים שׁוֹמְרִים בְּבֵית הַמִּקְדָּשׁ: בֵּית אַבְטִינָס, בֵּית הַנִּיצוֹץ, בֵּית הַמּוֹקֵד. בְּבֵית אַבְטִינָס וּבְבֵית הַנִּיצוֹץ הָיוּ עֲלִיּוֹת, הָרוֹבִים שׁוֹמְרִים שָׁם.
 
 
-**MISHNA:** **The priests** would **keep watch in three places in the Temple** courtyard, in honor of the Temple, like guards in royal courtyards: **In the Chamber of Avtinas,** which is the Chamber where the incense was prepared, **and** on the two sides of the northern section of the courtyard: **In the Chamber of the Spark,** where there was a small, perpetual fire, from which the fire of the altar would be lit if it went out; **and in the Chamber of the Hearth,** where there was also a fire, by which the priests would warm themselves when it was cold. **In the Chamber of Avtinas and in the Chamber of the Spark there were upper stories,** and **the young** priests, who were not yet eligible to serve in the Temple, would **keep watch there.**
+**MISHNA: The priests** would **keep watch in three places in the Temple** courtyard, in honor of the Temple, like guards in royal courtyards: **In the Chamber of Avtinas,** which is the Chamber where the incense was prepared, **and** on the two sides of the northern section of the courtyard: **In the Chamber of the Spark,** where there was a small, perpetual fire, from which the fire of the altar would be lit if it went out; **and in the Chamber of the Hearth,** where there was also a fire, by which the priests would warm themselves when it was cold. **In the Chamber of Avtinas and in the Chamber of the Spark there were upper stories,** and **the young** priests, who were not yet eligible to serve in the Temple, would **keep watch there.**
 
 
 ###### Tamid 25b:2
@@ -913,7 +913,7 @@ The Gemara explains that **this** is what the verse **is saying: You shall not p
 [https://torahapp.org/share/book/Tamid/r/28b:7](https://torahapp.org/share/book/Tamid/r/28b:7)
 
 
-**הֲדַרַן עֲלָךְ בִּשְׁלֹשָׁה מְקוֹמוֹת **
+**הֲדַרַן עֲלָךְ בִּשְׁלֹשָׁה מְקוֹמוֹת**
 
 
 ###### Tamid 28b:8
@@ -1249,7 +1249,7 @@ The Gemara **raises an objection** from the mishna: **There was space between th
 [https://torahapp.org/share/book/Tamid/r/30a:4](https://torahapp.org/share/book/Tamid/r/30a:4)
 
 
-**הֲדַרַן עֲלָךְ רָאוּהוּ אֶחָיו **
+**הֲדַרַן עֲלָךְ רָאוּהוּ אֶחָיו**
 
 
 ###### Tamid 30a:5
@@ -1447,7 +1447,7 @@ The priest **who won** the right **of the removal of ash from the Candelabrum en
 [https://torahapp.org/share/book/Tamid/r/30b:12](https://torahapp.org/share/book/Tamid/r/30b:12)
 
 
-**הֲדַרַן עֲלָךְ אָמַר לָהֶם הַמְמוּנֶּה **
+**הֲדַרַן עֲלָךְ אָמַר לָהֶם הַמְמוּנֶּה**
 
 
 ###### Tamid 30b:13
@@ -1984,7 +1984,7 @@ The chapter, as well as the talmudic portion of the tractate, concludes with wor
 [https://torahapp.org/share/book/Tamid/r/32b:7](https://torahapp.org/share/book/Tamid/r/32b:7)
 
 
-**הֲדַרַן עֲלָךְ לֹא הָיוּ כּוֹפְתִין **
+**הֲדַרַן עֲלָךְ לֹא הָיוּ כּוֹפְתִין**
 
 
 ###### Tamid 32b:8
@@ -2116,7 +2116,7 @@ MISHNA 5:6 The priest with the spoonful of incense and the priest with the gold 
 [https://torahapp.org/share/book/Tamid/r/33a:7](https://torahapp.org/share/book/Tamid/r/33a:7)
 
 
-**הֲדַרַן עֲלָךְ אָמַר לָהֶם הַמְמוּנֶּה **
+**הֲדַרַן עֲלָךְ אָמַר לָהֶם הַמְמוּנֶּה**
 
 
 ###### Tamid 33a:8
@@ -2190,7 +2190,7 @@ It is derived from the verse: “And there shall be no man in the Tent of Meetin
 [https://torahapp.org/share/book/Tamid/r/33a:14](https://torahapp.org/share/book/Tamid/r/33a:14)
 
 
-**הֲדַרַן עֲלָךְ הֵחֵלּוּ עוֹלִים **
+**הֲדַרַן עֲלָךְ הֵחֵלּוּ עוֹלִים**
 
 
 
@@ -2322,5 +2322,5 @@ MISHNA 7:4 The following is a list of each daily **psalm that the Levites would 
 [https://torahapp.org/share/book/Tamid/r/33b:12](https://torahapp.org/share/book/Tamid/r/33b:12)
 
 
-**הֲדַרַן עֲלָךְ בִּזְמַן שֶׁכֹּהֵן גָּדוֹל וּסְלִיקָא לַהּ מַסֶּכֶת תָּמִיד **
+**הֲדַרַן עֲלָךְ בִּזְמַן שֶׁכֹּהֵן גָּדוֹל וּסְלִיקָא לַהּ מַסֶּכֶת תָּמִיד**
 

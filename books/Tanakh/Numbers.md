@@ -392,7 +392,7 @@ And they assembled the entire congregation on the first (day) of the second mont
 [https://torahapp.org/share/book/Numbers/r/1:19](https://torahapp.org/share/book/Numbers/r/1:19)
 
 
-כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶׁ֑ה וַֽיִּפְקְדֵ֖ם בְּמִדְבַּ֥ר סִינָֽי׃{ס}
+כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶׁ֑ה וַֽיִּפְקְדֵ֖ם בְּמִדְבַּ֥ר סִינָֽי׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -432,7 +432,7 @@ And the children of Reuven, the first-born of Israel, were — their births, by 
 [https://torahapp.org/share/book/Numbers/r/1:21](https://torahapp.org/share/book/Numbers/r/1:21)
 
 
-פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה רְאוּבֵ֑ן שִׁשָּׁ֧ה וְאַרְבָּעִ֛ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃{פ}
+פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה רְאוּבֵ֑ן שִׁשָּׁ֧ה וְאַרְבָּעִ֛ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -472,7 +472,7 @@ Of the children of Shimon, their births by their families by their fathers' hous
 [https://torahapp.org/share/book/Numbers/r/1:23](https://torahapp.org/share/book/Numbers/r/1:23)
 
 
-פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה שִׁמְע֑וֹן תִּשְׁעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וּשְׁלֹ֥שׁ מֵאֽוֹת׃{פ}
+פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה שִׁמְע֑וֹן תִּשְׁעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וּשְׁלֹ֥שׁ מֵאֽוֹת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -512,7 +512,7 @@ Of the children of Gad, their births by their families by their fathers' house, 
 [https://torahapp.org/share/book/Numbers/r/1:25](https://torahapp.org/share/book/Numbers/r/1:25)
 
 
-פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה גָ֑ד חֲמִשָּׁ֤ה וְאַרְבָּעִים֙ אֶ֔לֶף וְשֵׁ֥שׁ מֵא֖וֹת וַחֲמִשִּֽׁים׃{פ}
+פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה גָ֑ד חֲמִשָּׁ֤ה וְאַרְבָּעִים֙ אֶ֔לֶף וְשֵׁ֥שׁ מֵא֖וֹת וַחֲמִשִּֽׁים׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -552,7 +552,7 @@ Of the children of Yehudah, their births by their families by their fathers' hou
 [https://torahapp.org/share/book/Numbers/r/1:27](https://torahapp.org/share/book/Numbers/r/1:27)
 
 
-פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה יְהוּדָ֑ה אַרְבָּעָ֧ה וְשִׁבְעִ֛ים אֶ֖לֶף וְשֵׁ֥שׁ מֵאֽוֹת׃{פ}
+פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה יְהוּדָ֑ה אַרְבָּעָ֧ה וְשִׁבְעִ֛ים אֶ֖לֶף וְשֵׁ֥שׁ מֵאֽוֹת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -592,7 +592,7 @@ Of the children of Yissachar, their births by their families by their fathers' h
 [https://torahapp.org/share/book/Numbers/r/1:29](https://torahapp.org/share/book/Numbers/r/1:29)
 
 
-פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה יִשָּׂשכָ֑ר אַרְבָּעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃{פ}
+פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה יִשָּׂשכָ֑ר אַרְבָּעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -632,7 +632,7 @@ Of the children of Zevulun, their births by their families by their fathers' hou
 [https://torahapp.org/share/book/Numbers/r/1:31](https://torahapp.org/share/book/Numbers/r/1:31)
 
 
-פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה זְבוּלֻ֑ן שִׁבְעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃{פ}
+פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה זְבוּלֻ֑ן שִׁבְעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -672,7 +672,7 @@ Of the children of Joseph: Of the children of Ephraim, their births by their fam
 [https://torahapp.org/share/book/Numbers/r/1:33](https://torahapp.org/share/book/Numbers/r/1:33)
 
 
-פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה אֶפְרָ֑יִם אַרְבָּעִ֥ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃{פ}
+פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה אֶפְרָ֑יִם אַרְבָּעִ֥ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -712,7 +712,7 @@ Of the children of Menasheh, their births by their families by their fathers' ho
 [https://torahapp.org/share/book/Numbers/r/1:35](https://torahapp.org/share/book/Numbers/r/1:35)
 
 
-פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה מְנַשֶּׁ֑ה שְׁנַ֧יִם וּשְׁלֹשִׁ֛ים אֶ֖לֶף וּמָאתָֽיִם׃{פ}
+פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה מְנַשֶּׁ֑ה שְׁנַ֧יִם וּשְׁלֹשִׁ֛ים אֶ֖לֶף וּמָאתָֽיִם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -752,7 +752,7 @@ Of the children of Binyamin, their births by their families by their fathers' ho
 [https://torahapp.org/share/book/Numbers/r/1:37](https://torahapp.org/share/book/Numbers/r/1:37)
 
 
-פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה בִנְיָמִ֑ן חֲמִשָּׁ֧ה וּשְׁלֹשִׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃{פ}
+פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה בִנְיָמִ֑ן חֲמִשָּׁ֧ה וּשְׁלֹשִׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -792,7 +792,7 @@ Of the children of Dan, their births by their families by their fathers' house, 
 [https://torahapp.org/share/book/Numbers/r/1:39](https://torahapp.org/share/book/Numbers/r/1:39)
 
 
-פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה דָ֑ן שְׁנַ֧יִם וְשִׁשִּׁ֛ים אֶ֖לֶף וּשְׁבַ֥ע מֵאֽוֹת׃{פ}
+פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה דָ֑ן שְׁנַ֧יִם וְשִׁשִּׁ֛ים אֶ֖לֶף וּשְׁבַ֥ע מֵאֽוֹת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -832,7 +832,7 @@ Of the children of Asher, their births by their families by their fathers' house
 [https://torahapp.org/share/book/Numbers/r/1:41](https://torahapp.org/share/book/Numbers/r/1:41)
 
 
-פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה אָשֵׁ֑ר אֶחָ֧ד וְאַרְבָּעִ֛ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃{פ}
+פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה אָשֵׁ֑ר אֶחָ֧ד וְאַרְבָּעִ֛ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -872,7 +872,7 @@ The children of Naftali, their births by their families by their fathers' house,
 [https://torahapp.org/share/book/Numbers/r/1:43](https://torahapp.org/share/book/Numbers/r/1:43)
 
 
-פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה נַפְתָּלִ֑י שְׁלֹשָׁ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃{פ}
+פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה נַפְתָּלִ֑י שְׁלֹשָׁ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -952,7 +952,7 @@ All those numbered were six hundred and three thousand and five hundred and fift
 [https://torahapp.org/share/book/Numbers/r/1:47](https://torahapp.org/share/book/Numbers/r/1:47)
 
 
-וְהַלְוִיִּ֖ם לְמַטֵּ֣ה אֲבֹתָ֑ם לֹ֥א הׇתְפָּקְד֖וּ בְּתוֹכָֽם׃{פ}
+וְהַלְוִיִּ֖ם לְמַטֵּ֣ה אֲבֹתָ֑ם לֹ֥א הׇתְפָּקְד֖וּ בְּתוֹכָֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1092,7 +1092,7 @@ And the Levites shall encamp around the mishkan of the Testimony and there shall
 [https://torahapp.org/share/book/Numbers/r/1:54](https://torahapp.org/share/book/Numbers/r/1:54)
 
 
-וַֽיַּעֲשׂ֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל כְּ֠כֹ֠ל אֲשֶׁ֨ר צִוָּ֧ה יְהֹוָ֛ה אֶת־מֹשֶׁ֖ה כֵּ֥ן עָשֽׂוּ׃{פ}
+וַֽיַּעֲשׂ֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל כְּ֠כֹ֠ל אֲשֶׁ֨ר צִוָּ֧ה יְהֹוָ֛ה אֶת־מֹשֶׁ֖ה כֵּ֥ן עָשֽׂוּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1275,7 +1275,7 @@ And his host and their numbered ones, fifty-seven thousand and four hundred.
 [https://torahapp.org/share/book/Numbers/r/2:9](https://torahapp.org/share/book/Numbers/r/2:9)
 
 
-כׇּֽל־הַפְּקֻדִ֞ים לְמַחֲנֵ֣ה יְהוּדָ֗ה מְאַ֨ת אֶ֜לֶף וּשְׁמֹנִ֥ים אֶ֛לֶף וְשֵֽׁשֶׁת־אֲלָפִ֥ים וְאַרְבַּע־מֵא֖וֹת לְצִבְאֹתָ֑ם רִאשֹׁנָ֖ה יִסָּֽעוּ׃{ס}
+כׇּֽל־הַפְּקֻדִ֞ים לְמַחֲנֵ֣ה יְהוּדָ֗ה מְאַ֨ת אֶ֜לֶף וּשְׁמֹנִ֥ים אֶ֛לֶף וְשֵֽׁשֶׁת־אֲלָפִ֥ים וְאַרְבַּע־מֵא֖וֹת לְצִבְאֹתָ֑ם רִאשֹׁנָ֖ה יִסָּֽעוּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1415,7 +1415,7 @@ And his host and their numbered ones, forty-five thousand and six hundred and fi
 [https://torahapp.org/share/book/Numbers/r/2:16](https://torahapp.org/share/book/Numbers/r/2:16)
 
 
-כׇּֽל־הַפְּקֻדִ֞ים לְמַחֲנֵ֣ה רְאוּבֵ֗ן מְאַ֨ת אֶ֜לֶף וְאֶחָ֨ד וַחֲמִשִּׁ֥ים אֶ֛לֶף וְאַרְבַּע־מֵא֥וֹת וַחֲמִשִּׁ֖ים לְצִבְאֹתָ֑ם וּשְׁנִיִּ֖ם יִסָּֽעוּ׃{ס}
+כׇּֽל־הַפְּקֻדִ֞ים לְמַחֲנֵ֣ה רְאוּבֵ֗ן מְאַ֨ת אֶ֜לֶף וְאֶחָ֨ד וַחֲמִשִּׁ֥ים אֶ֛לֶף וְאַרְבַּע־מֵא֥וֹת וַחֲמִשִּׁ֖ים לְצִבְאֹתָ֑ם וּשְׁנִיִּ֖ם יִסָּֽעוּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1435,7 +1435,7 @@ All of the numbered of the camp of Reuven, one hundred and fifty-one thousand an
 [https://torahapp.org/share/book/Numbers/r/2:17](https://torahapp.org/share/book/Numbers/r/2:17)
 
 
-וְנָסַ֧ע אֹֽהֶל־מוֹעֵ֛ד מַחֲנֵ֥ה הַלְוִיִּ֖ם בְּת֣וֹךְ הַֽמַּחֲנֹ֑ת כַּאֲשֶׁ֤ר יַחֲנוּ֙ כֵּ֣ן יִסָּ֔עוּ אִ֥ישׁ עַל־יָד֖וֹ לְדִגְלֵיהֶֽם׃{ס}
+וְנָסַ֧ע אֹֽהֶל־מוֹעֵ֛ד מַחֲנֵ֥ה הַלְוִיִּ֖ם בְּת֣וֹךְ הַֽמַּחֲנֹ֑ת כַּאֲשֶׁ֤ר יַחֲנוּ֙ כֵּ֣ן יִסָּ֔עוּ אִ֥ישׁ עַל־יָד֖וֹ לְדִגְלֵיהֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1575,7 +1575,7 @@ And his host and their numbered ones, thirty-five thousand and four hundred.
 [https://torahapp.org/share/book/Numbers/r/2:24](https://torahapp.org/share/book/Numbers/r/2:24)
 
 
-כׇּֽל־הַפְּקֻדִ֞ים לְמַחֲנֵ֣ה אֶפְרַ֗יִם מְאַ֥ת אֶ֛לֶף וּשְׁמֹֽנַת־אֲלָפִ֥ים וּמֵאָ֖ה לְצִבְאֹתָ֑ם וּשְׁלִשִׁ֖ים יִסָּֽעוּ׃{ס}
+כׇּֽל־הַפְּקֻדִ֞ים לְמַחֲנֵ֣ה אֶפְרַ֗יִם מְאַ֥ת אֶ֛לֶף וּשְׁמֹֽנַת־אֲלָפִ֥ים וּמֵאָ֖ה לְצִבְאֹתָ֑ם וּשְׁלִשִׁ֖ים יִסָּֽעוּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1715,7 +1715,7 @@ And his host and their numbered ones, fifty-three thousand and four hundred.
 [https://torahapp.org/share/book/Numbers/r/2:31](https://torahapp.org/share/book/Numbers/r/2:31)
 
 
-כׇּל־הַפְּקֻדִים֙ לְמַ֣חֲנֵה דָ֔ן מְאַ֣ת אֶ֗לֶף וְשִׁבְעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְשֵׁ֣שׁ מֵא֑וֹת לָאַחֲרֹנָ֥ה יִסְע֖וּ לְדִגְלֵיהֶֽם׃{פ}
+כׇּל־הַפְּקֻדִים֙ לְמַ֣חֲנֵה דָ֔ן מְאַ֣ת אֶ֗לֶף וְשִׁבְעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְשֵׁ֣שׁ מֵא֑וֹת לָאַחֲרֹנָ֥ה יִסְע֖וּ לְדִגְלֵיהֶֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1775,7 +1775,7 @@ And the Levites were not counted in the midst of the children of Israel, as the 
 [https://torahapp.org/share/book/Numbers/r/2:34](https://torahapp.org/share/book/Numbers/r/2:34)
 
 
-וַֽיַּעֲשׂ֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל כְּ֠כֹ֠ל אֲשֶׁר־צִוָּ֨ה יְהֹוָ֜ה אֶת־מֹשֶׁ֗ה כֵּֽן־חָנ֤וּ לְדִגְלֵיהֶם֙ וְכֵ֣ן נָסָ֔עוּ אִ֥ישׁ לְמִשְׁפְּחֹתָ֖יו עַל־בֵּ֥ית אֲבֹתָֽיו׃{פ}
+וַֽיַּעֲשׂ֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל כְּ֠כֹ֠ל אֲשֶׁר־צִוָּ֨ה יְהֹוָ֜ה אֶת־מֹשֶׁ֗ה כֵּֽן־חָנ֤וּ לְדִגְלֵיהֶם֙ וְכֵ֣ן נָסָ֔עוּ אִ֥ישׁ לְמִשְׁפְּחֹתָ֖יו עַל־בֵּ֥ית אֲבֹתָֽיו׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1818,7 +1818,7 @@ And these are the generations of Aaron and Moses [(Even though only the sons of 
 [https://torahapp.org/share/book/Numbers/r/3:2](https://torahapp.org/share/book/Numbers/r/3:2)
 
 
-וְאֵ֛לֶּה שְׁמ֥וֹת בְּֽנֵי־אַהֲרֹ֖ן הַבְּכֹ֣ר׀נָדָ֑ב וַאֲבִיה֕וּא אֶלְעָזָ֖ר וְאִיתָמָֽר׃
+וְאֵ֛לֶּה שְׁמ֥וֹת בְּֽנֵי־אַהֲרֹ֖ן הַבְּכֹ֣ר ׀ נָדָ֑ב וַאֲבִיה֕וּא אֶלְעָזָ֖ר וְאִיתָמָֽר׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1858,7 +1858,7 @@ These are the names of the sons of Aaron, the anointed Cohanim, whom he invested
 [https://torahapp.org/share/book/Numbers/r/3:4](https://torahapp.org/share/book/Numbers/r/3:4)
 
 
-וַיָּ֣מׇת נָדָ֣ב וַאֲבִיה֣וּא לִפְנֵ֣י יְהֹוָ֡ה בְּֽהַקְרִבָם֩ אֵ֨שׁ זָרָ֜ה לִפְנֵ֤י יְהֹוָה֙ בְּמִדְבַּ֣ר סִינַ֔י וּבָנִ֖ים לֹא־הָי֣וּ לָהֶ֑ם וַיְכַהֵ֤ן אֶלְעָזָר֙ וְאִ֣יתָמָ֔ר עַל־פְּנֵ֖י אַהֲרֹ֥ן אֲבִיהֶֽם׃{פ}
+וַיָּ֣מׇת נָדָ֣ב וַאֲבִיה֣וּא לִפְנֵ֣י יְהֹוָ֡ה בְּֽהַקְרִבָם֩ אֵ֨שׁ זָרָ֜ה לִפְנֵ֤י יְהֹוָה֙ בְּמִדְבַּ֣ר סִינַ֔י וּבָנִ֖ים לֹא־הָי֣וּ לָהֶ֑ם וַיְכַהֵ֤ן אֶלְעָזָר֙ וְאִ֣יתָמָ֔ר עַל־פְּנֵ֖י אַהֲרֹ֥ן אֲבִיהֶֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1978,7 +1978,7 @@ And you shall give the Levites to Aaron and to his sons. They are given to him [
 [https://torahapp.org/share/book/Numbers/r/3:10](https://torahapp.org/share/book/Numbers/r/3:10)
 
 
-וְאֶת־אַהֲרֹ֤ן וְאֶת־בָּנָיו֙ תִּפְקֹ֔ד וְשָׁמְר֖וּ אֶת־כְּהֻנָּתָ֑ם וְהַזָּ֥ר הַקָּרֵ֖ב יוּמָֽת׃{פ}
+וְאֶת־אַהֲרֹ֤ן וְאֶת־בָּנָיו֙ תִּפְקֹ֔ד וְשָׁמְר֖וּ אֶת־כְּהֻנָּתָ֑ם וְהַזָּ֥ר הַקָּרֵ֖ב יוּמָֽת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2038,7 +2038,7 @@ And I, behold, I have taken the Levites from the midst of the children of Israel
 [https://torahapp.org/share/book/Numbers/r/3:13](https://torahapp.org/share/book/Numbers/r/3:13)
 
 
-כִּ֣י לִי֮ כׇּל־בְּכוֹר֒ בְּיוֹם֩ הַכֹּתִ֨י כׇל־בְּכ֜וֹר בְּאֶ֣רֶץ מִצְרַ֗יִם הִקְדַּ֨שְׁתִּי לִ֤י כׇל־בְּכוֹר֙ בְּיִשְׂרָאֵ֔ל מֵאָדָ֖ם עַד־בְּהֵמָ֑ה לִ֥י יִהְי֖וּ אֲנִ֥י יְהֹוָֽה׃{פ}
+כִּ֣י לִי֮ כׇּל־בְּכוֹר֒ בְּיוֹם֩ הַכֹּתִ֨י כׇל־בְּכ֜וֹר בְּאֶ֣רֶץ מִצְרַ֗יִם הִקְדַּ֨שְׁתִּי לִ֤י כׇל־בְּכוֹר֙ בְּיִשְׂרָאֵ֔ל מֵאָדָ֖ם עַד־בְּהֵמָ֑ה לִ֥י יִהְי֖וּ אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2298,7 +2298,7 @@ And the charge of the sons of Gershon in the tent of meeting: the mishkan [the l
 [https://torahapp.org/share/book/Numbers/r/3:26](https://torahapp.org/share/book/Numbers/r/3:26)
 
 
-וְקַלְעֵ֣י הֶֽחָצֵ֗ר וְאֶת־מָסַךְ֙ פֶּ֣תַח הֶֽחָצֵ֔ר אֲשֶׁ֧ר עַל־הַמִּשְׁכָּ֛ן וְעַל־הַמִּזְבֵּ֖חַ סָבִ֑יב וְאֵת֙ מֵֽיתָרָ֔יו לְכֹ֖ל עֲבֹדָתֽוֹ׃{ס}
+וְקַלְעֵ֣י הֶֽחָצֵ֗ר וְאֶת־מָסַךְ֙ פֶּ֣תַח הֶֽחָצֵ֔ר אֲשֶׁ֧ר עַל־הַמִּשְׁכָּ֛ן וְעַל־הַמִּזְבֵּ֖חַ סָבִ֑יב וְאֵת֙ מֵֽיתָרָ֔יו לְכֹ֖ל עֲבֹדָתֽוֹ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2538,7 +2538,7 @@ And the pillars of the court roundabout, and their sockets, and their pegs, and 
 [https://torahapp.org/share/book/Numbers/r/3:38](https://torahapp.org/share/book/Numbers/r/3:38)
 
 
-וְהַחֹנִ֣ים לִפְנֵ֣י הַמִּשְׁכָּ֡ן קֵ֣דְמָה לִפְנֵי֩ אֹֽהֶל־מוֹעֵ֨ד׀מִזְרָ֜חָה מֹשֶׁ֣ה**׀** וְאַהֲרֹ֣ן וּבָנָ֗יו שֹֽׁמְרִים֙ מִשְׁמֶ֣רֶת הַמִּקְדָּ֔שׁ לְמִשְׁמֶ֖רֶת בְּנֵ֣י יִשְׂרָאֵ֑ל וְהַזָּ֥ר הַקָּרֵ֖ב יוּמָֽת׃
+וְהַחֹנִ֣ים לִפְנֵ֣י הַמִּשְׁכָּ֡ן קֵ֣דְמָה לִפְנֵי֩ אֹֽהֶל־מוֹעֵ֨ד ׀ מִזְרָ֜חָה מֹשֶׁ֣ה **׀** וְאַהֲרֹ֣ן וּבָנָ֗יו שֹֽׁמְרִים֙ מִשְׁמֶ֣רֶת הַמִּקְדָּ֔שׁ לְמִשְׁמֶ֖רֶת בְּנֵ֣י יִשְׂרָאֵ֑ל וְהַזָּ֥ר הַקָּרֵ֖ב יוּמָֽת׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2558,7 +2558,7 @@ And those who encamped before the mishkan, in front, before the tent of meeting,
 [https://torahapp.org/share/book/Numbers/r/3:39](https://torahapp.org/share/book/Numbers/r/3:39)
 
 
-כׇּל־פְּקוּדֵ֨י הַלְוִיִּ֜ם אֲשֶׁר֩ פָּקַ֨ד מֹשֶׁ֧ה וְׄאַׄהֲׄרֹ֛ׄןׄ עַל־פִּ֥י יְהֹוָ֖ה לְמִשְׁפְּחֹתָ֑ם כׇּל־זָכָר֙ מִבֶּן־חֹ֣דֶשׁ וָמַ֔עְלָה שְׁנַ֥יִם וְעֶשְׂרִ֖ים אָֽלֶף׃{ס}
+כׇּל־פְּקוּדֵ֨י הַלְוִיִּ֜ם אֲשֶׁר֩ פָּקַ֨ד מֹשֶׁ֧ה וְׄאַׄהֲׄרֹ֛ׄןׄ עַל־פִּ֥י יְהֹוָ֖ה לְמִשְׁפְּחֹתָ֑ם כׇּל־זָכָר֙ מִבֶּן־חֹ֣דֶשׁ וָמַ֔עְלָה שְׁנַ֥יִם וְעֶשְׂרִ֖ים אָֽלֶף׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2638,7 +2638,7 @@ And Moses numbered, as the L-rd commanded him, all the first-born of the childre
 [https://torahapp.org/share/book/Numbers/r/3:43](https://torahapp.org/share/book/Numbers/r/3:43)
 
 
-וַיְהִי֩ כׇל־בְּכ֨וֹר זָכָ֜ר בְּמִסְפַּ֥ר שֵׁמֹ֛ת מִבֶּן־חֹ֥דֶשׁ וָמַ֖עְלָה לִפְקֻדֵיהֶ֑ם שְׁנַ֤יִם וְעֶשְׂרִים֙ אֶ֔לֶף שְׁלֹשָׁ֥ה וְשִׁבְעִ֖ים וּמָאתָֽיִם׃{פ}
+וַיְהִי֩ כׇל־בְּכ֨וֹר זָכָ֜ר בְּמִסְפַּ֥ר שֵׁמֹ֛ת מִבֶּן־חֹ֥דֶשׁ וָמַ֖עְלָה לִפְקֻדֵיהֶ֑ם שְׁנַ֤יִם וְעֶשְׂרִים֙ אֶ֔לֶף שְׁלֹשָׁ֥ה וְשִׁבְעִ֖ים וּמָאתָֽיִם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2798,7 +2798,7 @@ of the firstborn of the children of Yisra᾽el he took the money; a thousand thr
 [https://torahapp.org/share/book/Numbers/r/3:51](https://torahapp.org/share/book/Numbers/r/3:51)
 
 
-וַיִּתֵּ֨ן מֹשֶׁ֜ה אֶת־כֶּ֧סֶף הַפְּדֻיִ֛ם לְאַהֲרֹ֥ן וּלְבָנָ֖יו עַל־פִּ֣י יְהֹוָ֑ה כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃{פ}
+וַיִּתֵּ֨ן מֹשֶׁ֜ה אֶת־כֶּ֧סֶף הַפְּדֻיִ֛ם לְאַהֲרֹ֥ן וּלְבָנָ֖יו עַל־פִּ֣י יְהֹוָ֑ה כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2941,7 +2941,7 @@ And they shall put thereon a covering of tachash skin, and they shall spread a c
 [https://torahapp.org/share/book/Numbers/r/4:7](https://torahapp.org/share/book/Numbers/r/4:7)
 
 
-וְעַ֣ל**׀** שֻׁלְחַ֣ן הַפָּנִ֗ים יִפְרְשׂוּ֮ בֶּ֣גֶד תְּכֵ֒לֶת֒ וְנָתְנ֣וּ עָ֠לָ֠יו אֶת־הַקְּעָרֹ֤ת וְאֶת־הַכַּפֹּת֙ וְאֶת־הַמְּנַקִּיֹּ֔ת וְאֵ֖ת קְשׂ֣וֹת הַנָּ֑סֶךְ וְלֶ֥חֶם הַתָּמִ֖יד עָלָ֥יו יִהְיֶֽה׃
+וְעַ֣ל **׀** שֻׁלְחַ֣ן הַפָּנִ֗ים יִפְרְשׂוּ֮ בֶּ֣גֶד תְּכֵ֒לֶת֒ וְנָתְנ֣וּ עָ֠לָ֠יו אֶת־הַקְּעָרֹ֤ת וְאֶת־הַכַּפֹּת֙ וְאֶת־הַמְּנַקִּיֹּ֔ת וְאֵ֖ת קְשׂ֣וֹת הַנָּ֑סֶךְ וְלֶ֥חֶם הַתָּמִ֖יד עָלָ֥יו יִהְיֶֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2981,7 +2981,7 @@ And they shall spread thereon a cloth of scarlet and cover it with a tachash ski
 [https://torahapp.org/share/book/Numbers/r/4:9](https://torahapp.org/share/book/Numbers/r/4:9)
 
 
-וְלָקְח֣וּ**׀** בֶּ֣גֶד תְּכֵ֗לֶת וְכִסּ֞וּ אֶת־מְנֹרַ֤ת הַמָּאוֹר֙ וְאֶת־נֵ֣רֹתֶ֔יהָ וְאֶת־מַלְקָחֶ֖יהָ וְאֶת־מַחְתֹּתֶ֑יהָ וְאֵת֙ כׇּל־כְּלֵ֣י שַׁמְנָ֔הּ אֲשֶׁ֥ר יְשָׁרְתוּ־לָ֖הּ בָּהֶֽם׃
+וְלָקְח֣וּ **׀** בֶּ֣גֶד תְּכֵ֗לֶת וְכִסּ֞וּ אֶת־מְנֹרַ֤ת הַמָּאוֹר֙ וְאֶת־נֵ֣רֹתֶ֔יהָ וְאֶת־מַלְקָחֶ֖יהָ וְאֶת־מַחְתֹּתֶ֑יהָ וְאֵת֙ כׇּל־כְּלֵ֣י שַׁמְנָ֔הּ אֲשֶׁ֥ר יְשָׁרְתוּ־לָ֖הּ בָּהֶֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3005,7 +3005,7 @@ And they shall take a blue cloth and cover the menorah of lighting and its lamps
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
-They shall put it and all of its utensils into the covering of the *tachash*-hide and put it on the carrying frame.
+They shall put it and all of its utensils into the covering of the *tachash* -hide and put it on the carrying frame.
 
 
 **The Koren Jerusalem Bible:**
@@ -3021,11 +3021,11 @@ And they shall place it and all of its vessels into a covering of tachash skin [
 [https://torahapp.org/share/book/Numbers/r/4:11](https://torahapp.org/share/book/Numbers/r/4:11)
 
 
-וְעַ֣ל**׀** מִזְבַּ֣ח הַזָּהָ֗ב יִפְרְשׂוּ֙ בֶּ֣גֶד תְּכֵ֔לֶת וְכִסּ֣וּ אֹת֔וֹ בְּמִכְסֵ֖ה ע֣וֹר תָּ֑חַשׁ וְשָׂמ֖וּ אֶת־בַּדָּֽיו׃
+וְעַ֣ל **׀** מִזְבַּ֣ח הַזָּהָ֗ב יִפְרְשׂוּ֙ בֶּ֣גֶד תְּכֵ֔לֶת וְכִסּ֣וּ אֹת֔וֹ בְּמִכְסֵ֖ה ע֣וֹר תָּ֑חַשׁ וְשָׂמ֖וּ אֶת־בַּדָּֽיו׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
-On top of the golden Altar they shall spread a blue woolen cloth and they shall cover it with a covering of *tachash*-hide, and put its [carrying] poles in place.
+On top of the golden Altar they shall spread a blue woolen cloth and they shall cover it with a covering of *tachash* -hide, and put its [carrying] poles in place.
 
 
 **The Koren Jerusalem Bible:**
@@ -3045,7 +3045,7 @@ And on the golden altar they shall spread a blue cloth and cover it with a tacha
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
-They shall take all the service utensils with which they serve in the Sanctuary and they shall put them inside a blue woolen cloth, and they shall cover them with a covering of *tachash*-hide, and put it on the carrying frame.
+They shall take all the service utensils with which they serve in the Sanctuary and they shall put them inside a blue woolen cloth, and they shall cover them with a covering of *tachash* -hide, and put it on the carrying frame.
 
 
 **The Koren Jerusalem Bible:**
@@ -3085,7 +3085,7 @@ And they shall remove the ashes from the [copper] altar, and spread upon it a pu
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
-They shall put upon it all of its utensils which they use in service, those that are used on the Altar-top; the firepans, forks, scoops and sprinklers, all the utensils of the Altar. They shall spread upon it a covering of *tachash*-hide, and put its [carrying] poles in place.
+They shall put upon it all of its utensils which they use in service, those that are used on the Altar-top; the firepans, forks, scoops and sprinklers, all the utensils of the Altar. They shall spread upon it a covering of *tachash* -hide, and put its [carrying] poles in place.
 
 
 **The Koren Jerusalem Bible:**
@@ -3121,7 +3121,7 @@ And Aaron and his sons shall finish covering the holy (things) [the ark and the 
 [https://torahapp.org/share/book/Numbers/r/4:16](https://torahapp.org/share/book/Numbers/r/4:16)
 
 
-וּפְקֻדַּ֞ת אֶלְעָזָ֣ר**׀** בֶּן־אַהֲרֹ֣ן הַכֹּהֵ֗ן שֶׁ֤מֶן הַמָּאוֹר֙ וּקְטֹ֣רֶת הַסַּמִּ֔ים וּמִנְחַ֥ת הַתָּמִ֖יד וְשֶׁ֣מֶן הַמִּשְׁחָ֑ה פְּקֻדַּ֗ת כׇּל־הַמִּשְׁכָּן֙ וְכׇל־אֲשֶׁר־בּ֔וֹ בְּקֹ֖דֶשׁ וּבְכֵלָֽיו׃{פ}
+וּפְקֻדַּ֞ת אֶלְעָזָ֣ר **׀** בֶּן־אַהֲרֹ֣ן הַכֹּהֵ֗ן שֶׁ֤מֶן הַמָּאוֹר֙ וּקְטֹ֣רֶת הַסַּמִּ֔ים וּמִנְחַ֥ת הַתָּמִ֖יד וְשֶׁ֣מֶן הַמִּשְׁחָ֑ה פְּקֻדַּ֗ת כׇּל־הַמִּשְׁכָּן֙ וְכׇל־אֲשֶׁר־בּ֔וֹ בְּקֹ֖דֶשׁ וּבְכֵלָֽיו׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3181,7 +3181,7 @@ Do not cut off the tribe of the families of the Kehathi from the midst of the Le
 [https://torahapp.org/share/book/Numbers/r/4:19](https://torahapp.org/share/book/Numbers/r/4:19)
 
 
-וְזֹ֣את**׀** עֲשׂ֣וּ לָהֶ֗ם וְחָיוּ֙ וְלֹ֣א יָמֻ֔תוּ בְּגִשְׁתָּ֖ם אֶת־קֹ֣דֶשׁ הַקֳּדָשִׁ֑ים אַהֲרֹ֤ן וּבָנָיו֙ יָבֹ֔אוּ וְשָׂמ֣וּ אוֹתָ֗ם אִ֥ישׁ אִ֛ישׁ עַל־עֲבֹדָת֖וֹ וְאֶל־מַשָּׂאֽוֹ׃
+וְזֹ֣את **׀** עֲשׂ֣וּ לָהֶ֗ם וְחָיוּ֙ וְלֹ֣א יָמֻ֔תוּ בְּגִשְׁתָּ֖ם אֶת־קֹ֣דֶשׁ הַקֳּדָשִׁ֑ים אַהֲרֹ֤ן וּבָנָיו֙ יָבֹ֔אוּ וְשָׂמ֣וּ אוֹתָ֗ם אִ֥ישׁ אִ֛ישׁ עַל־עֲבֹדָת֖וֹ וְאֶל־מַשָּׂאֽוֹ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3201,7 +3201,7 @@ But do this for them and they will live and not die when they approach the holy 
 [https://torahapp.org/share/book/Numbers/r/4:20](https://torahapp.org/share/book/Numbers/r/4:20)
 
 
-וְלֹא־יָבֹ֧אוּ לִרְא֛וֹת כְּבַלַּ֥ע אֶת־הַקֹּ֖דֶשׁ וָמֵֽתוּ׃{פ}
+וְלֹא־יָבֹ֧אוּ לִרְא֛וֹת כְּבַלַּ֥ע אֶת־הַקֹּ֖דֶשׁ וָמֵֽתוּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3321,7 +3321,7 @@ They shall bear the curtains of the mishkan [the ten lower ones] and of the tent
 [https://torahapp.org/share/book/Numbers/r/4:26](https://torahapp.org/share/book/Numbers/r/4:26)
 
 
-וְאֵת֩ קַלְעֵ֨י הֶֽחָצֵ֜ר וְאֶת־מָסַ֣ךְ**׀** פֶּ֣תַח**׀** שַׁ֣עַר הֶחָצֵ֗ר אֲשֶׁ֨ר עַל־הַמִּשְׁכָּ֤ן וְעַל־הַמִּזְבֵּ֙חַ֙ סָבִ֔יב וְאֵת֙ מֵֽיתְרֵיהֶ֔ם וְאֶֽת־כׇּל־כְּלֵ֖י עֲבֹדָתָ֑ם וְאֵ֨ת כׇּל־אֲשֶׁ֧ר יֵעָשֶׂ֛ה לָהֶ֖ם וְעָבָֽדוּ׃
+וְאֵת֩ קַלְעֵ֨י הֶֽחָצֵ֜ר וְאֶת־מָסַ֣ךְ **׀** פֶּ֣תַח **׀** שַׁ֣עַר הֶחָצֵ֗ר אֲשֶׁ֨ר עַל־הַמִּשְׁכָּ֤ן וְעַל־הַמִּזְבֵּ֙חַ֙ סָבִ֔יב וְאֵת֙ מֵֽיתְרֵיהֶ֔ם וְאֶֽת־כׇּל־כְּלֵ֖י עֲבֹדָתָ֑ם וְאֵ֨ת כׇּל־אֲשֶׁ֧ר יֵעָשֶׂ֛ה לָהֶ֖ם וְעָבָֽדוּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3361,7 +3361,7 @@ By word of Aaron and his sons shall be all the service of the sons of the Gershu
 [https://torahapp.org/share/book/Numbers/r/4:28](https://torahapp.org/share/book/Numbers/r/4:28)
 
 
-זֹ֣את עֲבֹדַ֗ת מִשְׁפְּחֹ֛ת בְּנֵ֥י הַגֵּרְשֻׁנִּ֖י בְּאֹ֣הֶל מוֹעֵ֑ד וּמִ֨שְׁמַרְתָּ֔ם בְּיַד֙ אִֽיתָמָ֔ר בֶּֽן־אַהֲרֹ֖ן הַכֹּהֵֽן׃{ס}
+זֹ֣את עֲבֹדַ֗ת מִשְׁפְּחֹ֛ת בְּנֵ֥י הַגֵּרְשֻׁנִּ֖י בְּאֹ֣הֶל מוֹעֵ֑ד וּמִ֨שְׁמַרְתָּ֔ם בְּיַד֙ אִֽיתָמָ֔ר בֶּֽן־אַהֲרֹ֖ן הַכֹּהֵֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3541,7 +3541,7 @@ And their numbered ones by their families were two thousand and seven hundred an
 [https://torahapp.org/share/book/Numbers/r/4:37](https://torahapp.org/share/book/Numbers/r/4:37)
 
 
-אֵ֤לֶּה פְקוּדֵי֙ מִשְׁפְּחֹ֣ת הַקְּהָתִ֔י כׇּל־הָעֹבֵ֖ד בְּאֹ֣הֶל מוֹעֵ֑ד אֲשֶׁ֨ר פָּקַ֤ד מֹשֶׁה֙ וְאַהֲרֹ֔ן עַל־פִּ֥י יְהֹוָ֖ה בְּיַד־מֹשֶֽׁה׃{ס}
+אֵ֤לֶּה פְקוּדֵי֙ מִשְׁפְּחֹ֣ת הַקְּהָתִ֔י כׇּל־הָעֹבֵ֖ד בְּאֹ֣הֶל מוֹעֵ֑ד אֲשֶׁ֨ר פָּקַ֤ד מֹשֶׁה֙ וְאַהֲרֹ֔ן עַל־פִּ֥י יְהֹוָ֖ה בְּיַד־מֹשֶֽׁה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3781,7 +3781,7 @@ Their numbered ones were eight thousand and five hundred and eighty.
 [https://torahapp.org/share/book/Numbers/r/4:49](https://torahapp.org/share/book/Numbers/r/4:49)
 
 
-עַל־פִּ֨י יְהֹוָ֜ה פָּקַ֤ד אוֹתָם֙ בְּיַד־מֹשֶׁ֔ה אִ֥ישׁ אִ֛ישׁ עַל־עֲבֹדָת֖וֹ וְעַל־מַשָּׂא֑וֹ וּפְקֻדָ֕יו אֲשֶׁר־צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃{פ}
+עַל־פִּ֨י יְהֹוָ֜ה פָּקַ֤ד אוֹתָם֙ בְּיַד־מֹשֶׁ֔ה אִ֥ישׁ אִ֛ישׁ עַל־עֲבֹדָת֖וֹ וְעַל־מַשָּׂא֑וֹ וּפְקֻדָ֕יו אֲשֶׁר־צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3864,7 +3864,7 @@ From male until female shall you send them out. Outside of the camp shall you se
 [https://torahapp.org/share/book/Numbers/r/5:4](https://torahapp.org/share/book/Numbers/r/5:4)
 
 
-וַיַּֽעֲשׂוּ־כֵן֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וַיְשַׁלְּח֣וּ אוֹתָ֔ם אֶל־מִח֖וּץ לַֽמַּחֲנֶ֑ה כַּאֲשֶׁ֨ר דִּבֶּ֤ר יְהֹוָה֙ אֶל־מֹשֶׁ֔ה כֵּ֥ן עָשׂ֖וּ בְּנֵ֥י יִשְׂרָאֵֽל׃{פ}
+וַיַּֽעֲשׂוּ־כֵן֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וַיְשַׁלְּח֣וּ אוֹתָ֔ם אֶל־מִח֖וּץ לַֽמַּחֲנֶ֑ה כַּאֲשֶׁ֨ר דִּבֶּ֤ר יְהֹוָה֙ אֶל־מֹשֶׁ֔ה כֵּ֥ן עָשׂ֖וּ בְּנֵ֥י יִשְׂרָאֵֽל׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3984,7 +3984,7 @@ And every terumah of all the holy things of the children of Israel which they pr
 [https://torahapp.org/share/book/Numbers/r/5:10](https://torahapp.org/share/book/Numbers/r/5:10)
 
 
-וְאִ֥ישׁ אֶת־קֳדָשָׁ֖יו ל֣וֹ יִהְי֑וּ אִ֛ישׁ אֲשֶׁר־יִתֵּ֥ן לַכֹּהֵ֖ן ל֥וֹ יִהְיֶֽה׃{פ}
+וְאִ֥ישׁ אֶת־קֳדָשָׁ֖יו ל֣וֹ יִהְי֑וּ אִ֛ישׁ אֲשֶׁר־יִתֵּ֥ן לַכֹּהֵ֖ן ל֥וֹ יִהְיֶֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4224,7 +4224,7 @@ Then the Cohein shall beswear the woman with the oath of the curse, and the Cohe
 [https://torahapp.org/share/book/Numbers/r/5:22](https://torahapp.org/share/book/Numbers/r/5:22)
 
 
-וּ֠בָ֠אוּ הַמַּ֨יִם הַמְאָרְרִ֤ים הָאֵ֙לֶּה֙ בְּֽמֵעַ֔יִךְ לַצְבּ֥וֹת בֶּ֖טֶן וְלַנְפִּ֣ל יָרֵ֑ךְ וְאָמְרָ֥ה הָאִשָּׁ֖ה אָמֵ֥ן׀אָמֵֽן׃
+וּ֠בָ֠אוּ הַמַּ֨יִם הַמְאָרְרִ֤ים הָאֵ֙לֶּה֙ בְּֽמֵעַ֔יִךְ לַצְבּ֥וֹת בֶּ֖טֶן וְלַנְפִּ֣ל יָרֵ֑ךְ וְאָמְרָ֥ה הָאִשָּׁ֖ה אָמֵ֥ן ׀ אָמֵֽן׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4404,7 +4404,7 @@ If there pass over a man a spirit of rancor, then he shall warn his wife, and he
 [https://torahapp.org/share/book/Numbers/r/5:31](https://torahapp.org/share/book/Numbers/r/5:31)
 
 
-וְנִקָּ֥ה הָאִ֖ישׁ מֵעָוֺ֑ן וְהָאִשָּׁ֣ה הַהִ֔וא תִּשָּׂ֖א אֶת־עֲוֺנָֽהּ׃{פ}
+וְנִקָּ֥ה הָאִ֖ישׁ מֵעָוֺ֑ן וְהָאִשָּׁ֣ה הַהִ֔וא תִּשָּׂ֖א אֶת־עֲוֺנָֽהּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4807,7 +4807,7 @@ And the Cohein shall take the cooked shoulder of the ram, and one unleavened cak
 [https://torahapp.org/share/book/Numbers/r/6:20](https://torahapp.org/share/book/Numbers/r/6:20)
 
 
-וְהֵנִיף֩ אוֹתָ֨ם הַכֹּהֵ֥ן׀תְּנוּפָה֮ לִפְנֵ֣י יְהֹוָה֒ קֹ֤דֶשׁ הוּא֙ לַכֹּהֵ֔ן עַ֚ל חֲזֵ֣ה הַתְּנוּפָ֔ה וְעַ֖ל שׁ֣וֹק הַתְּרוּמָ֑ה וְאַחַ֛ר יִשְׁתֶּ֥ה הַנָּזִ֖יר יָֽיִן׃
+וְהֵנִיף֩ אוֹתָ֨ם הַכֹּהֵ֥ן ׀ תְּנוּפָה֮ לִפְנֵ֣י יְהֹוָה֒ קֹ֤דֶשׁ הוּא֙ לַכֹּהֵ֔ן עַ֚ל חֲזֵ֣ה הַתְּנוּפָ֔ה וְעַ֖ל שׁ֣וֹק הַתְּרוּמָ֑ה וְאַחַ֛ר יִשְׁתֶּ֥ה הַנָּזִ֖יר יָֽיִן׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4827,7 +4827,7 @@ And the Cohein shall wave them, a waving before the L-rd. It [(the cake, the waf
 [https://torahapp.org/share/book/Numbers/r/6:21](https://torahapp.org/share/book/Numbers/r/6:21)
 
 
-זֹ֣את תּוֹרַ֣ת הַנָּזִיר֮ אֲשֶׁ֣ר יִדֹּר֒ קׇרְבָּנ֤וֹ לַֽיהֹוָה֙ עַל־נִזְר֔וֹ מִלְּבַ֖ד אֲשֶׁר־תַּשִּׂ֣יג יָד֑וֹ כְּפִ֤י נִדְרוֹ֙ אֲשֶׁ֣ר יִדֹּ֔ר כֵּ֣ן יַעֲשֶׂ֔ה עַ֖ל תּוֹרַ֥ת נִזְרֽוֹ׃{פ}
+זֹ֣את תּוֹרַ֣ת הַנָּזִיר֮ אֲשֶׁ֣ר יִדֹּר֒ קׇרְבָּנ֤וֹ לַֽיהֹוָה֙ עַל־נִזְר֔וֹ מִלְּבַ֖ד אֲשֶׁר־תַּשִּׂ֣יג יָד֑וֹ כְּפִ֤י נִדְרוֹ֙ אֲשֶׁ֣ר יִדֹּ֔ר כֵּ֣ן יַעֲשֶׂ֔ה עַ֖ל תּוֹרַ֥ת נִזְרֽוֹ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4867,7 +4867,7 @@ And the L-rd spoke to Moses, saying:
 [https://torahapp.org/share/book/Numbers/r/6:23](https://torahapp.org/share/book/Numbers/r/6:23)
 
 
-דַּבֵּ֤ר אֶֽל־אַהֲרֹן֙ וְאֶל־בָּנָ֣יו לֵאמֹ֔ר כֹּ֥ה תְבָרְכ֖וּ אֶת־בְּנֵ֣י יִשְׂרָאֵ֑ל אָמ֖וֹר לָהֶֽם׃{ס}
+דַּבֵּ֤ר אֶֽל־אַהֲרֹן֙ וְאֶל־בָּנָ֣יו לֵאמֹ֔ר כֹּ֥ה תְבָרְכ֖וּ אֶת־בְּנֵ֣י יִשְׂרָאֵ֑ל אָמ֖וֹר לָהֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4887,7 +4887,7 @@ Speak to Aaron and to his sons, saying: Thus shall you bless the children of Isr
 [https://torahapp.org/share/book/Numbers/r/6:24](https://torahapp.org/share/book/Numbers/r/6:24)
 
 
-יְבָרֶכְךָ֥ יְהֹוָ֖ה וְיִשְׁמְרֶֽךָ׃{ס}
+יְבָרֶכְךָ֥ יְהֹוָ֖ה וְיִשְׁמְרֶֽךָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4907,7 +4907,7 @@ The L-rd bless you [that your possessions increase] and keep you [that you not b
 [https://torahapp.org/share/book/Numbers/r/6:25](https://torahapp.org/share/book/Numbers/r/6:25)
 
 
-יָאֵ֨ר יְהֹוָ֧ה׀פָּנָ֛יו אֵלֶ֖יךָ וִֽיחֻנֶּֽךָּ׃{ס}
+יָאֵ֨ר יְהֹוָ֧ה ׀ פָּנָ֛יו אֵלֶ֖יךָ וִֽיחֻנֶּֽךָּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4927,7 +4927,7 @@ The L-rd cause His countenance to shine upon you and grant you favor.
 [https://torahapp.org/share/book/Numbers/r/6:26](https://torahapp.org/share/book/Numbers/r/6:26)
 
 
-יִשָּׂ֨א יְהֹוָ֤ה׀פָּנָיו֙ אֵלֶ֔יךָ וְיָשֵׂ֥ם לְךָ֖ שָׁלֽוֹם׃{ס}
+יִשָּׂ֨א יְהֹוָ֤ה ׀ פָּנָיו֙ אֵלֶ֔יךָ וְיָשֵׂ֥ם לְךָ֖ שָׁלֽוֹם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4947,7 +4947,7 @@ The L-rd lift His countenance [i.e., quell His anger] unto you and grant you pea
 [https://torahapp.org/share/book/Numbers/r/6:27](https://torahapp.org/share/book/Numbers/r/6:27)
 
 
-וְשָׂמ֥וּ אֶת־שְׁמִ֖י עַל־בְּנֵ֣י יִשְׂרָאֵ֑ל וַאֲנִ֖י אֲבָרְכֵֽם׃{ס}
+וְשָׂמ֥וּ אֶת־שְׁמִ֖י עַל־בְּנֵ֣י יִשְׂרָאֵ֑ל וַאֲנִ֖י אֲבָרְכֵֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5090,7 +5090,7 @@ And Moses took the wagons and the oxen and he gave them to the Levites.
 [https://torahapp.org/share/book/Numbers/r/7:7](https://torahapp.org/share/book/Numbers/r/7:7)
 
 
-אֵ֣ת**׀** שְׁתֵּ֣י הָעֲגָל֗וֹת וְאֵת֙ אַרְבַּ֣עַת הַבָּקָ֔ר נָתַ֖ן לִבְנֵ֣י גֵרְשׁ֑וֹן כְּפִ֖י עֲבֹדָתָֽם׃
+אֵ֣ת **׀** שְׁתֵּ֣י הָעֲגָל֗וֹת וְאֵת֙ אַרְבַּ֣עַת הַבָּקָ֔ר נָתַ֖ן לִבְנֵ֣י גֵרְשׁ֑וֹן כְּפִ֖י עֲבֹדָתָֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5110,7 +5110,7 @@ Two wagons and four oxen he gave to the sons of Gershon, according to their serv
 [https://torahapp.org/share/book/Numbers/r/7:8](https://torahapp.org/share/book/Numbers/r/7:8)
 
 
-וְאֵ֣ת**׀** אַרְבַּ֣ע הָעֲגָלֹ֗ת וְאֵת֙ שְׁמֹנַ֣ת הַבָּקָ֔ר נָתַ֖ן לִבְנֵ֣י מְרָרִ֑י כְּפִי֙ עֲבֹ֣דָתָ֔ם בְּיַד֙ אִֽיתָמָ֔ר בֶּֽן־אַהֲרֹ֖ן הַכֹּהֵֽן׃
+וְאֵ֣ת **׀** אַרְבַּ֣ע הָעֲגָלֹ֗ת וְאֵת֙ שְׁמֹנַ֣ת הַבָּקָ֔ר נָתַ֖ן לִבְנֵ֣י מְרָרִ֑י כְּפִי֙ עֲבֹ֣דָתָ֔ם בְּיַד֙ אִֽיתָמָ֔ר בֶּֽן־אַהֲרֹ֖ן הַכֹּהֵֽן׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5170,7 +5170,7 @@ And the chiefs presented the inauguration (offerings) of the altar on the day it
 [https://torahapp.org/share/book/Numbers/r/7:11](https://torahapp.org/share/book/Numbers/r/7:11)
 
 
-וַיֹּ֥אמֶר יְהֹוָ֖ה אֶל־מֹשֶׁ֑ה נָשִׂ֨יא אֶחָ֜ד לַיּ֗וֹם נָשִׂ֤יא אֶחָד֙ לַיּ֔וֹם יַקְרִ֙יבוּ֙ אֶת־קׇרְבָּנָ֔ם לַחֲנֻכַּ֖ת הַמִּזְבֵּֽחַ׃{ס}
+וַיֹּ֥אמֶר יְהֹוָ֖ה אֶל־מֹשֶׁ֑ה נָשִׂ֨יא אֶחָ֜ד לַיּ֗וֹם נָשִׂ֤יא אֶחָד֙ לַיּ֔וֹם יַקְרִ֙יבוּ֙ אֶת־קׇרְבָּנָ֔ם לַחֲנֻכַּ֖ת הַמִּזְבֵּֽחַ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5210,7 +5210,7 @@ And the one who presented his offering on the first day was Nachshon ben Aminada
 [https://torahapp.org/share/book/Numbers/r/7:13](https://torahapp.org/share/book/Numbers/r/7:13)
 
 
-וְקׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם**׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+וְקׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם **׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5290,7 +5290,7 @@ One he-goat for a sin-offering [to atone for (possible) defilement by a "grave i
 [https://torahapp.org/share/book/Numbers/r/7:17](https://torahapp.org/share/book/Numbers/r/7:17)
 
 
-וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתּוּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן נַחְשׁ֖וֹן בֶּן־עַמִּינָדָֽב׃{פ}
+וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתּוּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן נַחְשׁ֖וֹן בֶּן־עַמִּינָדָֽב׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5330,7 +5330,7 @@ On the second day, Nethanel ben Tzuar, the chief of Yissachar, presented.
 [https://torahapp.org/share/book/Numbers/r/7:19](https://torahapp.org/share/book/Numbers/r/7:19)
 
 
-הִקְרִ֨ב אֶת־קׇרְבָּנ֜וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם**׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+הִקְרִ֨ב אֶת־קׇרְבָּנ֜וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם **׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5410,7 +5410,7 @@ One he-goat for a sin-offering.
 [https://torahapp.org/share/book/Numbers/r/7:23](https://torahapp.org/share/book/Numbers/r/7:23)
 
 
-וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן נְתַנְאֵ֖ל בֶּן־צוּעָֽר׃{פ}
+וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן נְתַנְאֵ֖ל בֶּן־צוּעָֽר׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5450,7 +5450,7 @@ On the third day, the chief of the children of Zevulun, Eliyav ben Cheilon.
 [https://torahapp.org/share/book/Numbers/r/7:25](https://torahapp.org/share/book/Numbers/r/7:25)
 
 
-קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם**׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם **׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5530,7 +5530,7 @@ One he-goat for a sin-offering.
 [https://torahapp.org/share/book/Numbers/r/7:29](https://torahapp.org/share/book/Numbers/r/7:29)
 
 
-וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן אֱלִיאָ֖ב בֶּן־חֵלֹֽן׃{פ}
+וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן אֱלִיאָ֖ב בֶּן־חֵלֹֽן׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5570,7 +5570,7 @@ On the fourth day, the chief of the children of Reuven, Elitzur ben Shedeur.
 [https://torahapp.org/share/book/Numbers/r/7:31](https://torahapp.org/share/book/Numbers/r/7:31)
 
 
-קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם**׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם **׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5650,7 +5650,7 @@ One he-goat for a sin-offering.
 [https://torahapp.org/share/book/Numbers/r/7:35](https://torahapp.org/share/book/Numbers/r/7:35)
 
 
-וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן אֱלִיצ֖וּר בֶּן־שְׁדֵיאֽוּר׃{פ}
+וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן אֱלִיצ֖וּר בֶּן־שְׁדֵיאֽוּר׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5690,7 +5690,7 @@ On the fifth day, the chief of the children of Shimon, Shelumiel ben Tzurishadai
 [https://torahapp.org/share/book/Numbers/r/7:37](https://torahapp.org/share/book/Numbers/r/7:37)
 
 
-קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם**׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם **׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5770,7 +5770,7 @@ One he-goat for a sin-offering.
 [https://torahapp.org/share/book/Numbers/r/7:41](https://torahapp.org/share/book/Numbers/r/7:41)
 
 
-וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן שְׁלֻמִיאֵ֖ל בֶּן־צוּרִֽישַׁדָּֽי׃{פ}
+וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן שְׁלֻמִיאֵ֖ל בֶּן־צוּרִֽישַׁדָּֽי׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5810,7 +5810,7 @@ On the sixth day, the chief of the children of Gad, Elyasaf ben De'uel.
 [https://torahapp.org/share/book/Numbers/r/7:43](https://torahapp.org/share/book/Numbers/r/7:43)
 
 
-קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם**׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם **׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5890,7 +5890,7 @@ One he-goat for a sin-offering.
 [https://torahapp.org/share/book/Numbers/r/7:47](https://torahapp.org/share/book/Numbers/r/7:47)
 
 
-וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן אֶלְיָסָ֖ף בֶּן־דְּעוּאֵֽל׃{פ}
+וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן אֶלְיָסָ֖ף בֶּן־דְּעוּאֵֽל׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5930,7 +5930,7 @@ On the seventh day, the chief of the children of Ephraim, Elishama ben Amihud.
 [https://torahapp.org/share/book/Numbers/r/7:49](https://torahapp.org/share/book/Numbers/r/7:49)
 
 
-קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם**׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם **׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6010,7 +6010,7 @@ One he-goat for a sin-offering.
 [https://torahapp.org/share/book/Numbers/r/7:53](https://torahapp.org/share/book/Numbers/r/7:53)
 
 
-וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן אֱלִישָׁמָ֖ע בֶּן־עַמִּיהֽוּד׃{פ}
+וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן אֱלִישָׁמָ֖ע בֶּן־עַמִּיהֽוּד׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6050,7 +6050,7 @@ On the eighth day, the chief of the children of Menasheh, Gamliel ben Pedatzur.
 [https://torahapp.org/share/book/Numbers/r/7:55](https://torahapp.org/share/book/Numbers/r/7:55)
 
 
-קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם**׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם **׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6130,7 +6130,7 @@ One he-goat for a sin-offering.
 [https://torahapp.org/share/book/Numbers/r/7:59](https://torahapp.org/share/book/Numbers/r/7:59)
 
 
-וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן גַּמְלִיאֵ֖ל בֶּן־פְּדָהצֽוּר׃{פ}
+וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן גַּמְלִיאֵ֖ל בֶּן־פְּדָהצֽוּר׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6170,7 +6170,7 @@ On the ninth day, the chief of the children of Binyamin, Avidan ben Gidoni.
 [https://torahapp.org/share/book/Numbers/r/7:61](https://torahapp.org/share/book/Numbers/r/7:61)
 
 
-קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם**׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם **׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6250,7 +6250,7 @@ One he-goat for a sin-offering.
 [https://torahapp.org/share/book/Numbers/r/7:65](https://torahapp.org/share/book/Numbers/r/7:65)
 
 
-וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן אֲבִידָ֖ן בֶּן־גִּדְעֹנִֽי׃{פ}
+וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן אֲבִידָ֖ן בֶּן־גִּדְעֹנִֽי׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6290,7 +6290,7 @@ On the tenth day, the chief of the children of Dan, Achiezer ben Amishadai.
 [https://torahapp.org/share/book/Numbers/r/7:67](https://torahapp.org/share/book/Numbers/r/7:67)
 
 
-קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם**׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם **׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6370,7 +6370,7 @@ One he-goat for a sin-offering.
 [https://torahapp.org/share/book/Numbers/r/7:71](https://torahapp.org/share/book/Numbers/r/7:71)
 
 
-וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן אֲחִיעֶ֖זֶר בֶּן־עַמִּישַׁדָּֽי׃{פ}
+וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן אֲחִיעֶ֖זֶר בֶּן־עַמִּישַׁדָּֽי׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6410,7 +6410,7 @@ On the eleventh day, the chief of the children of Asher, Pagiel ben Achran.
 [https://torahapp.org/share/book/Numbers/r/7:73](https://torahapp.org/share/book/Numbers/r/7:73)
 
 
-קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם**׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם **׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6490,7 +6490,7 @@ One he-goat for a sin-offering.
 [https://torahapp.org/share/book/Numbers/r/7:77](https://torahapp.org/share/book/Numbers/r/7:77)
 
 
-וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן פַּגְעִיאֵ֖ל בֶּן־עׇכְרָֽן׃{פ}
+וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן פַּגְעִיאֵ֖ל בֶּן־עׇכְרָֽן׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6530,7 +6530,7 @@ On the twelfth day, the chief of the children of Naftali, Achira ben Einan.
 [https://torahapp.org/share/book/Numbers/r/7:79](https://torahapp.org/share/book/Numbers/r/7:79)
 
 
-קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם**׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+קׇרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם **׀** מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6610,7 +6610,7 @@ One he-goat for a sin-offering.
 [https://torahapp.org/share/book/Numbers/r/7:83](https://torahapp.org/share/book/Numbers/r/7:83)
 
 
-וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן אֲחִירַ֖ע בֶּן־עֵינָֽן׃{פ}
+וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַ֒יִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קׇרְבַּ֥ן אֲחִירַ֖ע בֶּן־עֵינָֽן׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6630,7 +6630,7 @@ And for the sacrifice of the peace-offerings: two oxen, five rams, five he-goats
 [https://torahapp.org/share/book/Numbers/r/7:84](https://torahapp.org/share/book/Numbers/r/7:84)
 
 
-זֹ֣את**׀** חֲנֻכַּ֣ת הַמִּזְבֵּ֗חַ בְּיוֹם֙ הִמָּשַׁ֣ח אֹת֔וֹ מֵאֵ֖ת נְשִׂיאֵ֣י יִשְׂרָאֵ֑ל קַעֲרֹ֨ת כֶּ֜סֶף שְׁתֵּ֣ים עֶשְׂרֵ֗ה מִֽזְרְקֵי־כֶ֙סֶף֙ שְׁנֵ֣ים עָשָׂ֔ר כַּפּ֥וֹת זָהָ֖ב שְׁתֵּ֥ים עֶשְׂרֵֽה׃
+זֹ֣את **׀** חֲנֻכַּ֣ת הַמִּזְבֵּ֗חַ בְּיוֹם֙ הִמָּשַׁ֣ח אֹת֔וֹ מֵאֵ֖ת נְשִׂיאֵ֣י יִשְׂרָאֵ֑ל קַעֲרֹ֨ת כֶּ֜סֶף שְׁתֵּ֣ים עֶשְׂרֵ֗ה מִֽזְרְקֵי־כֶ֙סֶף֙ שְׁנֵ֣ים עָשָׂ֔ר כַּפּ֥וֹת זָהָ֖ב שְׁתֵּ֥ים עֶשְׂרֵֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6710,7 +6710,7 @@ All the cattle for the burnt-offering: twelve bullocks, twelve rams, twelve lamb
 [https://torahapp.org/share/book/Numbers/r/7:88](https://torahapp.org/share/book/Numbers/r/7:88)
 
 
-וְכֹ֞ל בְּקַ֣ר**׀** זֶ֣בַח הַשְּׁלָמִ֗ים עֶשְׂרִ֣ים וְאַרְבָּעָה֮ פָּרִים֒ אֵילִ֤ם שִׁשִּׁים֙ עַתֻּדִ֣ים שִׁשִּׁ֔ים כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה שִׁשִּׁ֑ים זֹ֚את חֲנֻכַּ֣ת הַמִּזְבֵּ֔חַ אַחֲרֵ֖י הִמָּשַׁ֥ח אֹתֽוֹ׃
+וְכֹ֞ל בְּקַ֣ר **׀** זֶ֣בַח הַשְּׁלָמִ֗ים עֶשְׂרִ֣ים וְאַרְבָּעָה֮ פָּרִים֒ אֵילִ֤ם שִׁשִּׁים֙ עַתֻּדִ֣ים שִׁשִּׁ֔ים כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה שִׁשִּׁ֑ים זֹ֚את חֲנֻכַּ֣ת הַמִּזְבֵּ֔חַ אַחֲרֵ֖י הִמָּשַׁ֥ח אֹתֽוֹ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6730,7 +6730,7 @@ And all the cattle for the sacrifice of the peace-offerings: twenty-four oxen, s
 [https://torahapp.org/share/book/Numbers/r/7:89](https://torahapp.org/share/book/Numbers/r/7:89)
 
 
-וּבְבֹ֨א מֹשֶׁ֜ה אֶל־אֹ֣הֶל מוֹעֵד֮ לְדַבֵּ֣ר אִתּוֹ֒ וַיִּשְׁמַ֨ע אֶת־הַקּ֜וֹל מִדַּבֵּ֣ר אֵלָ֗יו מֵעַ֤ל הַכַּפֹּ֙רֶת֙ אֲשֶׁר֙ עַל־אֲרֹ֣ן הָעֵדֻ֔ת מִבֵּ֖ין שְׁנֵ֣י הַכְּרֻבִ֑ים וַיְדַבֵּ֖ר אֵלָֽיו׃{פ}
+וּבְבֹ֨א מֹשֶׁ֜ה אֶל־אֹ֣הֶל מוֹעֵד֮ לְדַבֵּ֣ר אִתּוֹ֒ וַיִּשְׁמַ֨ע אֶת־הַקּ֜וֹל מִדַּבֵּ֣ר אֵלָ֗יו מֵעַ֤ל הַכַּפֹּ֙רֶת֙ אֲשֶׁר֙ עַל־אֲרֹ֣ן הָעֵדֻ֔ת מִבֵּ֖ין שְׁנֵ֣י הַכְּרֻבִ֑ים וַיְדַבֵּ֖ר אֵלָֽיו׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6813,7 +6813,7 @@ And Aaron did so. He kindled its lamps towards the face of the menorah, as the L
 [https://torahapp.org/share/book/Numbers/r/8:4](https://torahapp.org/share/book/Numbers/r/8:4)
 
 
-וְזֶ֨ה מַעֲשֵׂ֤ה הַמְּנֹרָה֙ מִקְשָׁ֣ה זָהָ֔ב עַד־יְרֵכָ֥הּ עַד־פִּרְחָ֖הּ מִקְשָׁ֣ה הִ֑וא כַּמַּרְאֶ֗ה אֲשֶׁ֨ר הֶרְאָ֤ה יְהֹוָה֙ אֶת־מֹשֶׁ֔ה כֵּ֥ן עָשָׂ֖ה אֶת־הַמְּנֹרָֽה׃{פ}
+וְזֶ֨ה מַעֲשֵׂ֤ה הַמְּנֹרָה֙ מִקְשָׁ֣ה זָהָ֔ב עַד־יְרֵכָ֥הּ עַד־פִּרְחָ֖הּ מִקְשָׁ֣ה הִ֑וא כַּמַּרְאֶ֗ה אֲשֶׁ֨ר הֶרְאָ֤ה יְהֹוָה֙ אֶת־מֹשֶׁ֔ה כֵּ֥ן עָשָׂ֖ה אֶת־הַמְּנֹרָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7113,7 +7113,7 @@ And [now] I have taken the Levites (who did not go astray with the golden calf) 
 [https://torahapp.org/share/book/Numbers/r/8:19](https://torahapp.org/share/book/Numbers/r/8:19)
 
 
-וָאֶתְּנָ֨ה אֶת־הַלְוִיִּ֜ם נְתֻנִ֣ים**׀** לְאַהֲרֹ֣ן וּלְבָנָ֗יו מִתּוֹךְ֮ בְּנֵ֣י יִשְׂרָאֵל֒ לַעֲבֹ֞ד אֶת־עֲבֹדַ֤ת בְּנֵֽי־יִשְׂרָאֵל֙ בְּאֹ֣הֶל מוֹעֵ֔ד וּלְכַפֵּ֖ר עַל־בְּנֵ֣י יִשְׂרָאֵ֑ל וְלֹ֨א יִהְיֶ֜ה בִּבְנֵ֤י יִשְׂרָאֵל֙ נֶ֔גֶף בְּגֶ֥שֶׁת בְּנֵֽי־יִשְׂרָאֵ֖ל אֶל־הַקֹּֽדֶשׁ׃
+וָאֶתְּנָ֨ה אֶת־הַלְוִיִּ֜ם נְתֻנִ֣ים **׀** לְאַהֲרֹ֣ן וּלְבָנָ֗יו מִתּוֹךְ֮ בְּנֵ֣י יִשְׂרָאֵל֒ לַעֲבֹ֞ד אֶת־עֲבֹדַ֤ת בְּנֵֽי־יִשְׂרָאֵל֙ בְּאֹ֣הֶל מוֹעֵ֔ד וּלְכַפֵּ֖ר עַל־בְּנֵ֣י יִשְׂרָאֵ֑ל וְלֹ֨א יִהְיֶ֜ה בִּבְנֵ֤י יִשְׂרָאֵל֙ נֶ֔גֶף בְּגֶ֥שֶׁת בְּנֵֽי־יִשְׂרָאֵ֖ל אֶל־הַקֹּֽדֶשׁ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7173,7 +7173,7 @@ And the Levites were cleansed, and they washed their clothes, and Aaron waved th
 [https://torahapp.org/share/book/Numbers/r/8:22](https://torahapp.org/share/book/Numbers/r/8:22)
 
 
-וְאַחֲרֵי־כֵ֞ן בָּ֣אוּ הַלְוִיִּ֗ם לַעֲבֹ֤ד אֶת־עֲבֹֽדָתָם֙ בְּאֹ֣הֶל מוֹעֵ֔ד לִפְנֵ֥י אַהֲרֹ֖ן וְלִפְנֵ֣י בָנָ֑יו כַּאֲשֶׁר֩ צִוָּ֨ה יְהֹוָ֤ה אֶת־מֹשֶׁה֙ עַל־הַלְוִיִּ֔ם כֵּ֖ן עָשׂ֥וּ לָהֶֽם׃{ס}
+וְאַחֲרֵי־כֵ֞ן בָּ֣אוּ הַלְוִיִּ֗ם לַעֲבֹ֤ד אֶת־עֲבֹֽדָתָם֙ בְּאֹ֣הֶל מוֹעֵ֔ד לִפְנֵ֥י אַהֲרֹ֖ן וְלִפְנֵ֣י בָנָ֑יו כַּאֲשֶׁר֩ צִוָּ֨ה יְהֹוָ֤ה אֶת־מֹשֶׁה֙ עַל־הַלְוִיִּ֔ם כֵּ֖ן עָשׂ֥וּ לָהֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7253,7 +7253,7 @@ And from the age of fifty he shall return from the service of the work, and he s
 [https://torahapp.org/share/book/Numbers/r/8:26](https://torahapp.org/share/book/Numbers/r/8:26)
 
 
-וְשֵׁרֵ֨ת אֶת־אֶחָ֜יו בְּאֹ֤הֶל מוֹעֵד֙ לִשְׁמֹ֣ר מִשְׁמֶ֔רֶת וַעֲבֹדָ֖ה לֹ֣א יַעֲבֹ֑ד כָּ֛כָה תַּעֲשֶׂ֥ה לַלְוִיִּ֖ם בְּמִשְׁמְרֹתָֽם׃{פ}
+וְשֵׁרֵ֨ת אֶת־אֶחָ֜יו בְּאֹ֤הֶל מוֹעֵד֙ לִשְׁמֹ֣ר מִשְׁמֶ֔רֶת וַעֲבֹדָ֖ה לֹ֣א יַעֲבֹ֑ד כָּ֛כָה תַּעֲשֶׂ֥ה לַלְוִיִּ֖ם בְּמִשְׁמְרֹתָֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7416,7 +7416,7 @@ And those men said to him: We are unclean by the body of a dead man. Why should 
 [https://torahapp.org/share/book/Numbers/r/9:8](https://torahapp.org/share/book/Numbers/r/9:8)
 
 
-וַיֹּ֥אמֶר אֲלֵהֶ֖ם מֹשֶׁ֑ה עִמְד֣וּ וְאֶשְׁמְעָ֔ה מַה־יְצַוֶּ֥ה יְהֹוָ֖ה לָכֶֽם׃{פ}
+וַיֹּ֥אמֶר אֲלֵהֶ֖ם מֹשֶׁ֑ה עִמְד֣וּ וְאֶשְׁמְעָ֔ה מַה־יְצַוֶּ֥ה יְהֹוָ֖ה לָכֶֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7456,7 +7456,7 @@ And the L-rd spoke to Moses, saying:
 [https://torahapp.org/share/book/Numbers/r/9:10](https://torahapp.org/share/book/Numbers/r/9:10)
 
 
-דַּבֵּ֛ר אֶל־בְּנֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר אִ֣ישׁ אִ֣ישׁ כִּי־יִהְיֶֽה־טָמֵ֣א׀לָנֶ֡פֶשׁ אוֹ֩ בְדֶ֨רֶךְ רְחֹקָ֜הׄ לָכֶ֗ם א֚וֹ לְדֹרֹ֣תֵיכֶ֔ם וְעָ֥שָׂה פֶ֖סַח לַיהֹוָֽה׃
+דַּבֵּ֛ר אֶל־בְּנֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר אִ֣ישׁ אִ֣ישׁ כִּי־יִהְיֶֽה־טָמֵ֣א ׀ לָנֶ֡פֶשׁ אוֹ֩ בְדֶ֨רֶךְ רְחֹקָ֜הׄ לָכֶ֗ם א֚וֹ לְדֹרֹ֣תֵיכֶ֔ם וְעָ֥שָׂה פֶ֖סַח לַיהֹוָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7516,7 +7516,7 @@ They shall not leave over of it until the morning, and a bone shall they not bre
 [https://torahapp.org/share/book/Numbers/r/9:13](https://torahapp.org/share/book/Numbers/r/9:13)
 
 
-וְהָאִישׁ֩ אֲשֶׁר־ה֨וּא טָה֜וֹר וּבְדֶ֣רֶךְ לֹא־הָיָ֗ה וְחָדַל֙ לַעֲשׂ֣וֹת הַפֶּ֔סַח וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מֵֽעַמֶּ֑יהָ כִּ֣י**׀** קׇרְבַּ֣ן יְהֹוָ֗ה לֹ֤א הִקְרִיב֙ בְּמֹ֣עֲד֔וֹ חֶטְא֥וֹ יִשָּׂ֖א הָאִ֥ישׁ הַהֽוּא׃
+וְהָאִישׁ֩ אֲשֶׁר־ה֨וּא טָה֜וֹר וּבְדֶ֣רֶךְ לֹא־הָיָ֗ה וְחָדַל֙ לַעֲשׂ֣וֹת הַפֶּ֔סַח וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מֵֽעַמֶּ֑יהָ כִּ֣י **׀** קׇרְבַּ֣ן יְהֹוָ֗ה לֹ֤א הִקְרִיב֙ בְּמֹ֣עֲד֔וֹ חֶטְא֥וֹ יִשָּׂ֖א הָאִ֥ישׁ הַהֽוּא׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7536,7 +7536,7 @@ And the man who is clean and was not on the way and who failed to offer the Pesa
 [https://torahapp.org/share/book/Numbers/r/9:14](https://torahapp.org/share/book/Numbers/r/9:14)
 
 
-וְכִֽי־יָג֨וּר אִתְּכֶ֜ם גֵּ֗ר וְעָ֤שָֽׂה פֶ֙סַח֙ לַֽיהֹוָ֔ה כְּחֻקַּ֥ת הַפֶּ֛סַח וּכְמִשְׁפָּט֖וֹ כֵּ֣ן יַעֲשֶׂ֑ה חֻקָּ֤ה אַחַת֙ יִהְיֶ֣ה לָכֶ֔ם וְלַגֵּ֖ר וּלְאֶזְרַ֥ח הָאָֽרֶץ׃{ס}
+וְכִֽי־יָג֨וּר אִתְּכֶ֜ם גֵּ֗ר וְעָ֤שָֽׂה פֶ֙סַח֙ לַֽיהֹוָ֔ה כְּחֻקַּ֥ת הַפֶּ֛סַח וּכְמִשְׁפָּט֖וֹ כֵּ֣ן יַעֲשֶׂ֑ה חֻקָּ֤ה אַחַת֙ יִהְיֶ֣ה לָכֶ֔ם וְלַגֵּ֖ר וּלְאֶזְרַ֥ח הָאָֽרֶץ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7716,7 +7716,7 @@ Or two days, or a month, or a year — when the cloud lingered over the mishkan,
 [https://torahapp.org/share/book/Numbers/r/9:23](https://torahapp.org/share/book/Numbers/r/9:23)
 
 
-עַל־פִּ֤י יְהֹוָה֙ יַחֲנ֔וּ וְעַל־פִּ֥י יְהֹוָ֖ה יִסָּ֑עוּ אֶת־מִשְׁמֶ֤רֶת יְהֹוָה֙ שָׁמָ֔רוּ עַל־פִּ֥י יְהֹוָ֖ה בְּיַד־מֹשֶֽׁה׃{פ}
+עַל־פִּ֤י יְהֹוָה֙ יַחֲנ֔וּ וְעַל־פִּ֥י יְהֹוָ֖ה יִסָּ֑עוּ אֶת־מִשְׁמֶ֤רֶת יְהֹוָה֙ שָׁמָ֔רוּ עַל־פִּ֥י יְהֹוָ֖ה בְּיַד־מֹשֶֽׁה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7919,7 +7919,7 @@ And when you go to war in your land against the oppressor who oppresses you, the
 [https://torahapp.org/share/book/Numbers/r/10:10](https://torahapp.org/share/book/Numbers/r/10:10)
 
 
-וּבְי֨וֹם שִׂמְחַתְכֶ֥ם וּֽבְמוֹעֲדֵיכֶם֮ וּבְרָאשֵׁ֣י חׇדְשֵׁיכֶם֒¹ וּתְקַעְתֶּ֣ם בַּחֲצֹֽצְרֹ֗ת עַ֚ל עֹלֹ֣תֵיכֶ֔ם וְעַ֖ל זִבְחֵ֣י שַׁלְמֵיכֶ֑ם וְהָי֨וּ לָכֶ֤ם לְזִכָּרוֹן֙ לִפְנֵ֣י אֱלֹֽהֵיכֶ֔ם אֲנִ֖י יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃{פ}
+וּבְי֨וֹם שִׂמְחַתְכֶ֥ם וּֽבְמוֹעֲדֵיכֶם֮ וּבְרָאשֵׁ֣י חׇדְשֵׁיכֶם֒¹ וּתְקַעְתֶּ֣ם בַּחֲצֹֽצְרֹ֗ת עַ֚ל עֹלֹ֣תֵיכֶ֔ם וְעַ֖ל זִבְחֵ֣י שַׁלְמֵיכֶ֑ם וְהָי֨וּ לָכֶ֤ם לְזִכָּרוֹן֙ לִפְנֵ֣י אֱלֹֽהֵיכֶ֔ם אֲנִ֖י יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃ {פ}
 
 footnotes:
 ¹ (בספרי ספרד ואשכנז חׇדְשֵׁכֶם֒)
@@ -8282,7 +8282,7 @@ And over the host of the tribe of the children of Naftali, Achira ben Einan.
 [https://torahapp.org/share/book/Numbers/r/10:28](https://torahapp.org/share/book/Numbers/r/10:28)
 
 
-אֵ֛לֶּה מַסְעֵ֥י בְנֵֽי־יִשְׂרָאֵ֖ל לְצִבְאֹתָ֑ם וַיִּסָּֽעוּ׃{ס}
+אֵ֛לֶּה מַסְעֵ֥י בְנֵֽי־יִשְׂרָאֵ֖ל לְצִבְאֹתָ֑ם וַיִּסָּֽעוּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8302,7 +8302,7 @@ This is the traveling order of the children of Israel according to their hosts. 
 [https://torahapp.org/share/book/Numbers/r/10:29](https://torahapp.org/share/book/Numbers/r/10:29)
 
 
-וַיֹּ֣אמֶר מֹשֶׁ֗ה לְ֠חֹבָ֠ב בֶּן־רְעוּאֵ֣ל הַמִּדְיָנִי֮ חֹתֵ֣ן מֹשֶׁה֒ נֹסְעִ֣ים**׀** אֲנַ֗חְנוּ אֶל־הַמָּקוֹם֙ אֲשֶׁ֣ר אָמַ֣ר יְהֹוָ֔ה אֹת֖וֹ אֶתֵּ֣ן לָכֶ֑ם לְכָ֤ה אִתָּ֙נוּ֙ וְהֵטַ֣בְנוּ לָ֔ךְ כִּֽי־יְהֹוָ֥ה דִּבֶּר־ט֖וֹב עַל־יִשְׂרָאֵֽל׃
+וַיֹּ֣אמֶר מֹשֶׁ֗ה לְ֠חֹבָ֠ב בֶּן־רְעוּאֵ֣ל הַמִּדְיָנִי֮ חֹתֵ֣ן מֹשֶׁה֒ נֹסְעִ֣ים **׀** אֲנַ֗חְנוּ אֶל־הַמָּקוֹם֙ אֲשֶׁ֣ר אָמַ֣ר יְהֹוָ֔ה אֹת֖וֹ אֶתֵּ֣ן לָכֶ֑ם לְכָ֤ה אִתָּ֙נוּ֙ וְהֵטַ֣בְנוּ לָ֔ךְ כִּֽי־יְהֹוָ֥ה דִּבֶּר־ט֖וֹב עַל־יִשְׂרָאֵֽל׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8342,7 +8342,7 @@ And he said to him: I will not go; but to my land, [for the sake of my possessio
 [https://torahapp.org/share/book/Numbers/r/10:31](https://torahapp.org/share/book/Numbers/r/10:31)
 
 
-וַיֹּ֕אמֶר אַל־נָ֖א תַּעֲזֹ֣ב אֹתָ֑נוּ כִּ֣י**׀** עַל־כֵּ֣ן יָדַ֗עְתָּ חֲנֹתֵ֙נוּ֙ בַּמִּדְבָּ֔ר וְהָיִ֥יתָ לָּ֖נוּ לְעֵינָֽיִם׃
+וַיֹּ֕אמֶר אַל־נָ֖א תַּעֲזֹ֣ב אֹתָ֑נוּ כִּ֣י **׀** עַל־כֵּ֣ן יָדַ֗עְתָּ חֲנֹתֵ֙נוּ֙ בַּמִּדְבָּ֔ר וְהָיִ֥יתָ לָּ֖נוּ לְעֵינָֽיִם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8362,7 +8362,7 @@ And he said: I pray you, do not leave us, [so that it not be said that you becam
 [https://torahapp.org/share/book/Numbers/r/10:32](https://torahapp.org/share/book/Numbers/r/10:32)
 
 
-וְהָיָ֖ה כִּי־תֵלֵ֣ךְ עִמָּ֑נוּ וְהָיָ֣ה**׀** הַטּ֣וֹב הַה֗וּא אֲשֶׁ֨ר יֵיטִ֧יב יְהֹוָ֛ה עִמָּ֖נוּ וְהֵטַ֥בְנוּ לָֽךְ׃
+וְהָיָ֖ה כִּי־תֵלֵ֣ךְ עִמָּ֑נוּ וְהָיָ֣ה **׀** הַטּ֣וֹב הַה֗וּא אֲשֶׁ֨ר יֵיטִ֧יב יְהֹוָ֛ה עִמָּ֖נוּ וְהֵטַ֥בְנוּ לָֽךְ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8402,7 +8402,7 @@ And they traveled from the mountain of the L-rd, a journey of three days. [They 
 [https://torahapp.org/share/book/Numbers/r/10:34](https://torahapp.org/share/book/Numbers/r/10:34)
 
 
-וַעֲנַ֧ן יְהֹוָ֛ה עֲלֵיהֶ֖ם יוֹמָ֑ם בְּנׇסְעָ֖ם מִן־הַֽמַּחֲנֶֽה׃{ס}
+וַעֲנַ֧ן יְהֹוָ֛ה עֲלֵיהֶ֖ם יוֹמָ֑ם בְּנׇסְעָ֖ם מִן־הַֽמַּחֲנֶֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8422,7 +8422,7 @@ And the cloud of the L-rd was above them by day when they set forth from the enc
 [https://torahapp.org/share/book/Numbers/r/10:35](https://torahapp.org/share/book/Numbers/r/10:35)
 
 
-׆וַיְהִ֛י בִּנְסֹ֥עַ הָאָרֹ֖ן וַיֹּ֣אמֶר מֹשֶׁ֑ה קוּמָ֣ה**׀** יְהֹוָ֗ה וְיָפֻ֙צוּ֙ אֹֽיְבֶ֔יךָ וְיָנֻ֥סוּ מְשַׂנְאֶ֖יךָ מִפָּנֶֽיךָ׃
+׆ וַיְהִ֛י בִּנְסֹ֥עַ הָאָרֹ֖ן וַיֹּ֣אמֶר מֹשֶׁ֑ה קוּמָ֣ה **׀** יְהֹוָ֗ה וְיָפֻ֙צוּ֙ אֹֽיְבֶ֔יךָ וְיָנֻ֥סוּ מְשַׂנְאֶ֖יךָ מִפָּנֶֽיךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8442,7 +8442,7 @@ And it came to pass, when the ark set forward, that Moshe said, Rise up, Lord, a
 [https://torahapp.org/share/book/Numbers/r/10:36](https://torahapp.org/share/book/Numbers/r/10:36)
 
 
-וּבְנֻחֹ֖ה יֹאמַ֑ר שׁוּבָ֣ה יְהֹוָ֔ה רִֽבְב֖וֹת אַלְפֵ֥י יִשְׂרָאֵֽל׃׆{פ}
+וּבְנֻחֹ֖ה יֹאמַ֑ר שׁוּבָ֣ה יְהֹוָ֔ה רִֽבְב֖וֹת אַלְפֵ֥י יִשְׂרָאֵֽל׃ ׆ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8745,7 +8745,7 @@ I shall not be able to bear alone all this people, for it is beyond my strength.
 [https://torahapp.org/share/book/Numbers/r/11:15](https://torahapp.org/share/book/Numbers/r/11:15)
 
 
-וְאִם־כָּ֣כָה**׀** אַתְּ־עֹ֣שֶׂה לִּ֗י הׇרְגֵ֤נִי נָא֙ הָרֹ֔ג אִם־מָצָ֥אתִי חֵ֖ן בְּעֵינֶ֑יךָ וְאַל־אֶרְאֶ֖ה בְּרָעָתִֽי׃{פ}
+וְאִם־כָּ֣כָה **׀** אַתְּ־עֹ֣שֶׂה לִּ֗י הׇרְגֵ֤נִי נָא֙ הָרֹ֔ג אִם־מָצָ֥אתִי חֵ֖ן בְּעֵינֶ֑יךָ וְאַל־אֶרְאֶ֖ה בְּרָעָתִֽי׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8825,7 +8825,7 @@ And to the people shall you say: Prepare yourselves for [retribution] tomorrow, 
 [https://torahapp.org/share/book/Numbers/r/11:19](https://torahapp.org/share/book/Numbers/r/11:19)
 
 
-לֹ֣א י֥וֹם אֶחָ֛ד תֹּאכְל֖וּן וְלֹ֣א יוֹמָ֑יִם וְלֹ֣א**׀** חֲמִשָּׁ֣ה יָמִ֗ים וְלֹא֙ עֲשָׂרָ֣ה יָמִ֔ים וְלֹ֖א עֶשְׂרִ֥ים יֽוֹם׃
+לֹ֣א י֥וֹם אֶחָ֛ד תֹּאכְל֖וּן וְלֹ֣א יוֹמָ֑יִם וְלֹ֣א **׀** חֲמִשָּׁ֣ה יָמִ֗ים וְלֹא֙ עֲשָׂרָ֣ה יָמִ֔ים וְלֹ֖א עֶשְׂרִ֥ים יֽוֹם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8845,7 +8845,7 @@ Not one day shall you eat, and not two days, and not five days, and not ten days
 [https://torahapp.org/share/book/Numbers/r/11:20](https://torahapp.org/share/book/Numbers/r/11:20)
 
 
-עַ֣ד**׀** חֹ֣דֶשׁ יָמִ֗ים עַ֤ד אֲשֶׁר־יֵצֵא֙ מֵֽאַפְּכֶ֔ם וְהָיָ֥ה לָכֶ֖ם לְזָרָ֑א יַ֗עַן כִּֽי־מְאַסְתֶּ֤ם אֶת־יְהֹוָה֙ אֲשֶׁ֣ר בְּקִרְבְּכֶ֔ם וַתִּבְכּ֤וּ לְפָנָיו֙ לֵאמֹ֔ר לָ֥מָּה זֶּ֖ה יָצָ֥אנוּ מִמִּצְרָֽיִם׃
+עַ֣ד **׀** חֹ֣דֶשׁ יָמִ֗ים עַ֤ד אֲשֶׁר־יֵצֵא֙ מֵֽאַפְּכֶ֔ם וְהָיָ֥ה לָכֶ֖ם לְזָרָ֑א יַ֗עַן כִּֽי־מְאַסְתֶּ֤ם אֶת־יְהֹוָה֙ אֲשֶׁ֣ר בְּקִרְבְּכֶ֔ם וַתִּבְכּ֤וּ לְפָנָיו֙ לֵאמֹ֔ר לָ֥מָּה זֶּ֖ה יָצָ֥אנוּ מִמִּצְרָֽיִם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8885,7 +8885,7 @@ And Moses said: Six hundred thousand foot are the people in whose midst I am, an
 [https://torahapp.org/share/book/Numbers/r/11:22](https://torahapp.org/share/book/Numbers/r/11:22)
 
 
-הֲצֹ֧אן וּבָקָ֛ר יִשָּׁחֵ֥ט לָהֶ֖ם וּמָצָ֣א לָהֶ֑ם אִ֣ם אֶֽת־כׇּל־דְּגֵ֥י הַיָּ֛ם יֵאָסֵ֥ף לָהֶ֖ם וּמָצָ֥א לָהֶֽם׃{פ}
+הֲצֹ֧אן וּבָקָ֛ר יִשָּׁחֵ֥ט לָהֶ֖ם וּמָצָ֣א לָהֶ֑ם אִ֣ם אֶֽת־כׇּל־דְּגֵ֥י הַיָּ֛ם יֵאָסֵ֥ף לָהֶ֖ם וּמָצָ֥א לָהֶֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8945,7 +8945,7 @@ And Moses went out and told the people the words of the L-rd, [viz.: "Shall the 
 [https://torahapp.org/share/book/Numbers/r/11:25](https://torahapp.org/share/book/Numbers/r/11:25)
 
 
-וַיֵּ֨רֶד יְהֹוָ֥ה׀בֶּעָנָן֮ וַיְדַבֵּ֣ר אֵלָיו֒ וַיָּ֗אצֶל מִן־הָר֙וּחַ֙ אֲשֶׁ֣ר עָלָ֔יו וַיִּתֵּ֕ן עַל־שִׁבְעִ֥ים אִ֖ישׁ הַזְּקֵנִ֑ים וַיְהִ֗י כְּנ֤וֹחַ עֲלֵיהֶם֙ הָר֔וּחַ וַיִּֽתְנַבְּא֖וּ וְלֹ֥א יָסָֽפוּ׃
+וַיֵּ֨רֶד יְהֹוָ֥ה ׀ בֶּעָנָן֮ וַיְדַבֵּ֣ר אֵלָיו֒ וַיָּ֗אצֶל מִן־הָר֙וּחַ֙ אֲשֶׁ֣ר עָלָ֔יו וַיִּתֵּ֕ן עַל־שִׁבְעִ֥ים אִ֖ישׁ הַזְּקֵנִ֑ים וַיְהִ֗י כְּנ֤וֹחַ עֲלֵיהֶם֙ הָר֔וּחַ וַיִּֽתְנַבְּא֖וּ וְלֹ֥א יָסָֽפוּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8965,7 +8965,7 @@ And the L-rd descended in a cloud and He spoke to him, and He increased from the
 [https://torahapp.org/share/book/Numbers/r/11:26](https://torahapp.org/share/book/Numbers/r/11:26)
 
 
-וַיִּשָּׁאֲר֣וּ שְׁנֵֽי־אֲנָשִׁ֣ים׀בַּֽמַּחֲנֶ֡ה שֵׁ֣ם הָאֶחָ֣ד׀אֶלְדָּ֡ד וְשֵׁם֩ הַשֵּׁנִ֨י מֵידָ֜ד וַתָּ֧נַח עֲלֵהֶ֣ם הָר֗וּחַ וְהֵ֙מָּה֙ בַּכְּתֻבִ֔ים וְלֹ֥א יָצְא֖וּ הָאֹ֑הֱלָה וַיִּֽתְנַבְּא֖וּ בַּֽמַּחֲנֶֽה׃
+וַיִּשָּׁאֲר֣וּ שְׁנֵֽי־אֲנָשִׁ֣ים ׀ בַּֽמַּחֲנֶ֡ה שֵׁ֣ם הָאֶחָ֣ד ׀ אֶלְדָּ֡ד וְשֵׁם֩ הַשֵּׁנִ֨י מֵידָ֜ד וַתָּ֧נַח עֲלֵהֶ֣ם הָר֗וּחַ וְהֵ֙מָּה֙ בַּכְּתֻבִ֔ים וְלֹ֥א יָצְא֖וּ הָאֹ֑הֱלָה וַיִּֽתְנַבְּא֖וּ בַּֽמַּחֲנֶֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9065,7 +9065,7 @@ And Moses retired [from the tent of meeting] into [his tent in] the camp, he and
 [https://torahapp.org/share/book/Numbers/r/11:31](https://torahapp.org/share/book/Numbers/r/11:31)
 
 
-וְר֜וּחַ נָסַ֣ע**׀** מֵאֵ֣ת יְהֹוָ֗ה וַיָּ֣גׇז שַׂלְוִים֮ מִן־הַיָּם֒ וַיִּטֹּ֨שׁ עַל־הַֽמַּחֲנֶ֜ה כְּדֶ֧רֶךְ י֣וֹם כֹּ֗ה וּכְדֶ֤רֶךְ יוֹם֙ כֹּ֔ה סְבִיב֖וֹת הַֽמַּחֲנֶ֑ה וּכְאַמָּתַ֖יִם עַל־פְּנֵ֥י הָאָֽרֶץ׃
+וְר֜וּחַ נָסַ֣ע **׀** מֵאֵ֣ת יְהֹוָ֗ה וַיָּ֣גׇז שַׂלְוִים֮ מִן־הַיָּם֒ וַיִּטֹּ֨שׁ עַל־הַֽמַּחֲנֶ֜ה כְּדֶ֧רֶךְ י֣וֹם כֹּ֗ה וּכְדֶ֤רֶךְ יוֹם֙ כֹּ֔ה סְבִיב֖וֹת הַֽמַּחֲנֶ֑ה וּכְאַמָּתַ֖יִם עַל־פְּנֵ֥י הָאָֽרֶץ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9085,7 +9085,7 @@ And a wind went forth from the L-rd and "flew in" quail from the sea, and it spr
 [https://torahapp.org/share/book/Numbers/r/11:32](https://torahapp.org/share/book/Numbers/r/11:32)
 
 
-וַיָּ֣קׇם הָעָ֡ם כׇּל־הַיּוֹם֩ הַה֨וּא וְכׇל־הַלַּ֜יְלָה וְכֹ֣ל**׀** י֣וֹם הַֽמׇּחֳרָ֗ת וַיַּֽאַסְפוּ֙ אֶת־הַשְּׂלָ֔ו הַמַּמְעִ֕יט אָסַ֖ף עֲשָׂרָ֣ה חֳמָרִ֑ים וַיִּשְׁטְח֤וּ לָהֶם֙ שָׁט֔וֹחַ סְבִיב֖וֹת הַֽמַּחֲנֶֽה׃
+וַיָּ֣קׇם הָעָ֡ם כׇּל־הַיּוֹם֩ הַה֨וּא וְכׇל־הַלַּ֜יְלָה וְכֹ֣ל **׀** י֣וֹם הַֽמׇּחֳרָ֗ת וַיַּֽאַסְפוּ֙ אֶת־הַשְּׂלָ֔ו הַמַּמְעִ֕יט אָסַ֖ף עֲשָׂרָ֣ה חֳמָרִ֑ים וַיִּשְׁטְח֤וּ לָהֶם֙ שָׁט֔וֹחַ סְבִיב֖וֹת הַֽמַּחֲנֶֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9145,7 +9145,7 @@ And he called the name of that place Kivroth Hata'avah ("the graves of the lust"
 [https://torahapp.org/share/book/Numbers/r/11:35](https://torahapp.org/share/book/Numbers/r/11:35)
 
 
-מִקִּבְר֧וֹת הַֽתַּאֲוָ֛ה נָסְע֥וּ הָעָ֖ם חֲצֵר֑וֹת וַיִּהְי֖וּ בַּחֲצֵרֽוֹת׃{פ}
+מִקִּבְר֧וֹת הַֽתַּאֲוָ֛ה נָסְע֥וּ הָעָ֖ם חֲצֵר֑וֹת וַיִּהְי֖וּ בַּחֲצֵרֽוֹת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9208,7 +9208,7 @@ And they said: Is it only with Moses that the L-rd has spoken? Has He not spoken
 [https://torahapp.org/share/book/Numbers/r/12:3](https://torahapp.org/share/book/Numbers/r/12:3)
 
 
-וְהָאִ֥ישׁ מֹשֶׁ֖ה עָנָ֣ו מְאֹ֑ד מִכֹּל֙ הָֽאָדָ֔ם אֲשֶׁ֖ר עַל־פְּנֵ֥י הָאֲדָמָֽה׃{ס}
+וְהָאִ֥ישׁ מֹשֶׁ֖ה עָנָ֣ו מְאֹ֑ד מִכֹּל֙ הָֽאָדָ֔ם אֲשֶׁ֖ר עַל־פְּנֵ֥י הָאֲדָמָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9408,7 +9408,7 @@ Let her [this, our sister,] not be as a dead one [(a leper is reckoned as a dead
 [https://torahapp.org/share/book/Numbers/r/12:13](https://torahapp.org/share/book/Numbers/r/12:13)
 
 
-וַיִּצְעַ֣ק מֹשֶׁ֔ה אֶל־יְהֹוָ֖ה לֵאמֹ֑ר אֵ֕ל נָ֛א רְפָ֥א נָ֖א לָֽהּ׃{פ}
+וַיִּצְעַ֣ק מֹשֶׁ֔ה אֶל־יְהֹוָ֖ה לֵאמֹ֑ר אֵ֕ל נָ֛א רְפָ֥א נָ֖א לָֽהּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9468,7 +9468,7 @@ And Miriam was sequestered outside the camp seven days, and the people did not j
 [https://torahapp.org/share/book/Numbers/r/12:16](https://torahapp.org/share/book/Numbers/r/12:16)
 
 
-וְאַחַ֛ר נָסְע֥וּ הָעָ֖ם מֵחֲצֵר֑וֹת וַֽיַּחֲנ֖וּ בְּמִדְבַּ֥ר פָּארָֽן׃{פ}
+וְאַחַ֛ר נָסְע֥וּ הָעָ֖ם מֵחֲצֵר֑וֹת וַֽיַּחֲנ֖וּ בְּמִדְבַּ֥ר פָּארָֽן׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10334,7 +10334,7 @@ Only against the L-rd do not rebel, and you will no longer fear the people of th
 [https://torahapp.org/share/book/Numbers/r/14:10](https://torahapp.org/share/book/Numbers/r/14:10)
 
 
-וַיֹּֽאמְרוּ֙ כׇּל־הָ֣עֵדָ֔ה לִרְגּ֥וֹם אֹתָ֖ם בָּאֲבָנִ֑ים וּכְב֣וֹד יְהֹוָ֗ה נִרְאָה֙ בְּאֹ֣הֶל מוֹעֵ֔ד אֶֽל־כׇּל־בְּנֵ֖י יִשְׂרָאֵֽל׃{פ}
+וַיֹּֽאמְרוּ֙ כׇּל־הָ֣עֵדָ֔ה לִרְגּ֥וֹם אֹתָ֖ם בָּאֲבָנִ֑ים וּכְב֣וֹד יְהֹוָ֗ה נִרְאָה֙ בְּאֹ֣הֶל מוֹעֵ֔ד אֶֽל־כׇּל־בְּנֵ֖י יִשְׂרָאֵֽל׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10414,7 +10414,7 @@ And Moses said to the L-rd: When Egypt, from whose midst You with Your might, br
 [https://torahapp.org/share/book/Numbers/r/14:14](https://torahapp.org/share/book/Numbers/r/14:14)
 
 
-וְאָמְר֗וּ אֶל־יוֹשֵׁב֮ הָאָ֣רֶץ הַזֹּאת֒ שָֽׁמְעוּ֙ כִּֽי־אַתָּ֣ה יְהֹוָ֔ה בְּקֶ֖רֶב הָעָ֣ם הַזֶּ֑ה אֲשֶׁר־עַ֨יִן בְּעַ֜יִן נִרְאָ֣ה**׀** אַתָּ֣ה יְהֹוָ֗ה וַעֲנָֽנְךָ֙ עֹמֵ֣ד עֲלֵהֶ֔ם וּבְעַמֻּ֣ד עָנָ֗ן אַתָּ֨ה הֹלֵ֤ךְ לִפְנֵיהֶם֙ יוֹמָ֔ם וּבְעַמּ֥וּד אֵ֖שׁ לָֽיְלָה׃
+וְאָמְר֗וּ אֶל־יוֹשֵׁב֮ הָאָ֣רֶץ הַזֹּאת֒ שָֽׁמְעוּ֙ כִּֽי־אַתָּ֣ה יְהֹוָ֔ה בְּקֶ֖רֶב הָעָ֣ם הַזֶּ֑ה אֲשֶׁר־עַ֨יִן בְּעַ֜יִן נִרְאָ֣ה **׀** אַתָּ֣ה יְהֹוָ֗ה וַעֲנָֽנְךָ֙ עֹמֵ֣ד עֲלֵהֶ֔ם וּבְעַמֻּ֣ד עָנָ֗ן אַתָּ֨ה הֹלֵ֤ךְ לִפְנֵיהֶם֙ יוֹמָ֔ם וּבְעַמּ֥וּד אֵ֖שׁ לָֽיְלָה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10634,7 +10634,7 @@ And My servant Calev, because he had a different spirit in him, [telling the spi
 [https://torahapp.org/share/book/Numbers/r/14:25](https://torahapp.org/share/book/Numbers/r/14:25)
 
 
-וְהָעֲמָלֵקִ֥י וְהַֽכְּנַעֲנִ֖י יוֹשֵׁ֣ב בָּעֵ֑מֶק מָחָ֗ר פְּנ֨וּ וּסְע֥וּ לָכֶ֛ם הַמִּדְבָּ֖ר דֶּ֥רֶךְ יַם־סֽוּף׃{פ}
+וְהָעֲמָלֵקִ֥י וְהַֽכְּנַעֲנִ֖י יוֹשֵׁ֣ב בָּעֵ֑מֶק מָחָ֗ר פְּנ֨וּ וּסְע֥וּ לָכֶ֛ם הַמִּדְבָּ֖ר דֶּ֥רֶךְ יַם־סֽוּף׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10834,7 +10834,7 @@ According to the number of days that you spied out the land, forty days — a da
 [https://torahapp.org/share/book/Numbers/r/14:35](https://torahapp.org/share/book/Numbers/r/14:35)
 
 
-אֲנִ֣י יְהֹוָה֮ דִּבַּ֒רְתִּי֒ אִם־לֹ֣א**׀** זֹ֣את אֶֽעֱשֶׂ֗ה לְכׇל־הָעֵדָ֤ה הָֽרָעָה֙ הַזֹּ֔את הַנּוֹעָדִ֖ים עָלָ֑י בַּמִּדְבָּ֥ר הַזֶּ֛ה יִתַּ֖מּוּ וְשָׁ֥ם יָמֻֽתוּ׃
+אֲנִ֣י יְהֹוָה֮ דִּבַּ֒רְתִּי֒ אִם־לֹ֣א **׀** זֹ֣את אֶֽעֱשֶׂ֗ה לְכׇל־הָעֵדָ֤ה הָֽרָעָה֙ הַזֹּ֔את הַנּוֹעָדִ֖ים עָלָ֑י בַּמִּדְבָּ֥ר הַזֶּ֛ה יִתַּ֖מּוּ וְשָׁ֥ם יָמֻֽתוּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11034,7 +11034,7 @@ And they made bold to go up to the top of the mountain, and the ark of the coven
 [https://torahapp.org/share/book/Numbers/r/14:45](https://torahapp.org/share/book/Numbers/r/14:45)
 
 
-וַיֵּ֤רֶד הָעֲמָלֵקִי֙ וְהַֽכְּנַעֲנִ֔י הַיֹּשֵׁ֖ב בָּהָ֣ר הַה֑וּא וַיַּכּ֥וּם וַֽיַּכְּת֖וּם עַד־הַֽחׇרְמָֽה׃{פ}
+וַיֵּ֤רֶד הָעֲמָלֵקִי֙ וְהַֽכְּנַעֲנִ֔י הַיֹּשֵׁ֖ב בָּהָ֣ר הַה֑וּא וַיַּכּ֥וּם וַֽיַּכְּת֖וּם עַד־הַֽחׇרְמָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11357,7 +11357,7 @@ The congregation — one statute shall there be for you and for the stranger tha
 [https://torahapp.org/share/book/Numbers/r/15:16](https://torahapp.org/share/book/Numbers/r/15:16)
 
 
-תּוֹרָ֥ה אַחַ֛ת וּמִשְׁפָּ֥ט אֶחָ֖ד יִהְיֶ֣ה לָכֶ֑ם וְלַגֵּ֖ר הַגָּ֥ר אִתְּכֶֽם׃{פ}
+תּוֹרָ֥ה אַחַ֛ת וּמִשְׁפָּ֥ט אֶחָ֖ד יִהְיֶ֣ה לָכֶ֑ם וְלַגֵּ֖ר הַגָּ֥ר אִתְּכֶֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11457,7 +11457,7 @@ You shall offer up a cake of the first of your dough for a gift: as you do the g
 [https://torahapp.org/share/book/Numbers/r/15:21](https://torahapp.org/share/book/Numbers/r/15:21)
 
 
-מֵרֵאשִׁית֙ עֲרִסֹ֣תֵיכֶ֔ם תִּתְּנ֥וּ לַיהֹוָ֖ה תְּרוּמָ֑ה לְדֹרֹ֖תֵיכֶֽם׃{ס}
+מֵרֵאשִׁית֙ עֲרִסֹ֣תֵיכֶ֔ם תִּתְּנ֥וּ לַיהֹוָ֖ה תְּרוּמָ֑ה לְדֹרֹ֖תֵיכֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11557,7 +11557,7 @@ And the Cohein shall make atonement for the entire congregation of the children 
 [https://torahapp.org/share/book/Numbers/r/15:26](https://torahapp.org/share/book/Numbers/r/15:26)
 
 
-וְנִסְלַ֗ח לְכׇל־עֲדַת֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וְלַגֵּ֖ר הַגָּ֣ר בְּתוֹכָ֑ם כִּ֥י לְכׇל־הָעָ֖ם בִּשְׁגָגָֽה׃{ס}
+וְנִסְלַ֗ח לְכׇל־עֲדַת֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וְלַגֵּ֖ר הַגָּ֣ר בְּתוֹכָ֑ם כִּ֥י לְכׇל־הָעָ֖ם בִּשְׁגָגָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11637,7 +11637,7 @@ You shall have one Tora for him who sins through ignorance, both for him that is
 [https://torahapp.org/share/book/Numbers/r/15:30](https://torahapp.org/share/book/Numbers/r/15:30)
 
 
-וְהַנֶּ֜פֶשׁ אֲשֶֽׁר־תַּעֲשֶׂ֣ה**׀** בְּיָ֣ד רָמָ֗ה מִן־הָֽאֶזְרָח֙ וּמִן־הַגֵּ֔ר אֶת־יְהֹוָ֖ה ה֣וּא מְגַדֵּ֑ף וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מִקֶּ֥רֶב עַמָּֽהּ׃
+וְהַנֶּ֜פֶשׁ אֲשֶֽׁר־תַּעֲשֶׂ֣ה **׀** בְּיָ֣ד רָמָ֗ה מִן־הָֽאֶזְרָח֙ וּמִן־הַגֵּ֔ר אֶת־יְהֹוָ֖ה ה֣וּא מְגַדֵּ֑ף וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מִקֶּ֥רֶב עַמָּֽהּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11657,7 +11657,7 @@ And the soul who acts with a high hand [i.e., wilfully], of the native-born and 
 [https://torahapp.org/share/book/Numbers/r/15:31](https://torahapp.org/share/book/Numbers/r/15:31)
 
 
-כִּ֤י דְבַר־יְהֹוָה֙ בָּזָ֔ה וְאֶת־מִצְוָת֖וֹ הֵפַ֑ר הִכָּרֵ֧ת׀תִּכָּרֵ֛ת הַנֶּ֥פֶשׁ הַהִ֖וא עֲוֺנָ֥הֿ בָֽהּ׃{פ}
+כִּ֤י דְבַר־יְהֹוָה֙ בָּזָ֔ה וְאֶת־מִצְוָת֖וֹ הֵפַ֑ר הִכָּרֵ֧ת ׀ תִּכָּרֵ֛ת הַנֶּ֥פֶשׁ הַהִ֖וא עֲוֺנָ֥הֿ בָֽהּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11717,7 +11717,7 @@ And the ones who found him gathering wood [(and not ceasing even after they had 
 [https://torahapp.org/share/book/Numbers/r/15:34](https://torahapp.org/share/book/Numbers/r/15:34)
 
 
-וַיַּנִּ֥יחוּ אֹת֖וֹ בַּמִּשְׁמָ֑ר כִּ֚י לֹ֣א פֹרַ֔שׁ מַה־יֵּעָשֶׂ֖ה לֽוֹ׃{ס}
+וַיַּנִּ֥יחוּ אֹת֖וֹ בַּמִּשְׁמָ֑ר כִּ֚י לֹ֣א פֹרַ֔שׁ מַה־יֵּעָשֶׂ֖ה לֽוֹ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11757,7 +11757,7 @@ And the L-rd said to Moses: The man is to be put to death [by] the entire congre
 [https://torahapp.org/share/book/Numbers/r/15:36](https://torahapp.org/share/book/Numbers/r/15:36)
 
 
-וַיֹּצִ֨יאוּ אֹת֜וֹ כׇּל־הָעֵדָ֗ה אֶל־מִחוּץ֙ לַֽמַּחֲנֶ֔ה וַיִּרְגְּמ֥וּ אֹת֛וֹ בָּאֲבָנִ֖ים וַיָּמֹ֑ת כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃{פ}
+וַיֹּצִ֨יאוּ אֹת֜וֹ כׇּל־הָעֵדָ֗ה אֶל־מִחוּץ֙ לַֽמַּחֲנֶ֔ה וַיִּרְגְּמ֥וּ אֹת֛וֹ בָּאֲבָנִ֖ים וַיָּמֹ֑ת כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11857,7 +11857,7 @@ So that you remember and do all of My mitzvoth; and you shall be holy to your G-
 [https://torahapp.org/share/book/Numbers/r/15:41](https://torahapp.org/share/book/Numbers/r/15:41)
 
 
-אֲנִ֞י יְהֹוָ֣ה אֱלֹֽהֵיכֶ֗ם אֲשֶׁ֨ר הוֹצֵ֤אתִי אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם לִהְי֥וֹת לָכֶ֖ם לֵאלֹהִ֑ים אֲנִ֖י יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃{פ}
+אֲנִ֞י יְהֹוָ֣ה אֱלֹֽהֵיכֶ֗ם אֲשֶׁ֨ר הוֹצֵ֤אתִי אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם לִהְי֥וֹת לָכֶ֖ם לֵאלֹהִ֑ים אֲנִ֖י יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12000,7 +12000,7 @@ Do this: Take for yourselves fire-pans [coal-rakers with handles], Korach and hi
 [https://torahapp.org/share/book/Numbers/r/16:7](https://torahapp.org/share/book/Numbers/r/16:7)
 
 
-וּתְנ֣וּ בָהֵ֣ן׀אֵ֡שׁ וְשִׂ֩ימוּ֩ עֲלֵיהֶ֨ן׀קְטֹ֜רֶת לִפְנֵ֤י יְהֹוָה֙ מָחָ֔ר וְהָיָ֗ה הָאִ֛ישׁ אֲשֶׁר־יִבְחַ֥ר יְהֹוָ֖ה ה֣וּא הַקָּד֑וֹשׁ רַב־לָכֶ֖ם בְּנֵ֥י לֵוִֽי׃
+וּתְנ֣וּ בָהֵ֣ן ׀ אֵ֡שׁ וְשִׂ֩ימוּ֩ עֲלֵיהֶ֨ן ׀ קְטֹ֜רֶת לִפְנֵ֤י יְהֹוָה֙ מָחָ֔ר וְהָיָ֗ה הָאִ֛ישׁ אֲשֶׁר־יִבְחַ֥ר יְהֹוָ֖ה ה֣וּא הַקָּד֑וֹשׁ רַב־לָכֶ֖ם בְּנֵ֥י לֵוִֽי׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12200,7 +12200,7 @@ And Moses said to Korach: You and all your congregation be before the L-rd — y
 [https://torahapp.org/share/book/Numbers/r/16:17](https://torahapp.org/share/book/Numbers/r/16:17)
 
 
-וּקְח֣וּ**׀** אִ֣ישׁ מַחְתָּת֗וֹ וּנְתַתֶּ֤ם עֲלֵיהֶם֙ קְטֹ֔רֶת וְהִקְרַבְתֶּ֞ם לִפְנֵ֤י יְהֹוָה֙ אִ֣ישׁ מַחְתָּת֔וֹ חֲמִשִּׁ֥ים וּמָאתַ֖יִם מַחְתֹּ֑ת וְאַתָּ֥ה וְאַהֲרֹ֖ן אִ֥ישׁ מַחְתָּתֽוֹ׃
+וּקְח֣וּ **׀** אִ֣ישׁ מַחְתָּת֗וֹ וּנְתַתֶּ֤ם עֲלֵיהֶם֙ קְטֹ֔רֶת וְהִקְרַבְתֶּ֞ם לִפְנֵ֤י יְהֹוָה֙ אִ֣ישׁ מַחְתָּת֔וֹ חֲמִשִּׁ֥ים וּמָאתַ֖יִם מַחְתֹּ֑ת וְאַתָּ֥ה וְאַהֲרֹ֖ן אִ֥ישׁ מַחְתָּתֽוֹ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12240,7 +12240,7 @@ And each man took his fire-pan and they placed fire upon them and put incense up
 [https://torahapp.org/share/book/Numbers/r/16:19](https://torahapp.org/share/book/Numbers/r/16:19)
 
 
-וַיַּקְהֵ֨ל עֲלֵיהֶ֥ם קֹ֙רַח֙ אֶת־כׇּל־הָ֣עֵדָ֔ה אֶל־פֶּ֖תַח אֹ֣הֶל מוֹעֵ֑ד וַיֵּרָ֥א כְבוֹד־יְהֹוָ֖ה אֶל־כׇּל־הָעֵדָֽה׃{ס}
+וַיַּקְהֵ֨ל עֲלֵיהֶ֥ם קֹ֙רַח֙ אֶת־כׇּל־הָ֣עֵדָ֔ה אֶל־פֶּ֖תַח אֹ֣הֶל מוֹעֵ֑ד וַיֵּרָ֥א כְבוֹד־יְהֹוָ֖ה אֶל־כׇּל־הָעֵדָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12300,7 +12300,7 @@ Separate yourselves from the midst of this congregation, and I shall consume the
 [https://torahapp.org/share/book/Numbers/r/16:22](https://torahapp.org/share/book/Numbers/r/16:22)
 
 
-וַיִּפְּל֤וּ עַל־פְּנֵיהֶם֙ וַיֹּ֣אמְר֔וּ אֵ֕ל אֱלֹהֵ֥י הָרוּחֹ֖ת לְכׇל־בָּשָׂ֑ר הָאִ֤ישׁ אֶחָד֙ יֶחֱטָ֔א וְעַ֥ל כׇּל־הָעֵדָ֖ה תִּקְצֹֽף׃{ס}
+וַיִּפְּל֤וּ עַל־פְּנֵיהֶם֙ וַיֹּ֣אמְר֔וּ אֵ֕ל אֱלֹהֵ֥י הָרוּחֹ֖ת לְכׇל־בָּשָׂ֑ר הָאִ֤ישׁ אֶחָד֙ יֶחֱטָ֔א וְעַ֥ל כׇּל־הָעֵדָ֖ה תִּקְצֹֽף׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12560,7 +12560,7 @@ And all of Israel that were around them fled at their sound [the sound of their 
 [https://torahapp.org/share/book/Numbers/r/16:35](https://torahapp.org/share/book/Numbers/r/16:35)
 
 
-וְאֵ֥שׁ יָצְאָ֖ה מֵאֵ֣ת יְהֹוָ֑ה וַתֹּ֗אכַל אֵ֣ת הַחֲמִשִּׁ֤ים וּמָאתַ֙יִם֙ אִ֔ישׁ מַקְרִיבֵ֖י הַקְּטֹֽרֶת׃{ס}
+וְאֵ֥שׁ יָצְאָ֖ה מֵאֵ֣ת יְהֹוָ֑ה וַתֹּ֗אכַל אֵ֣ת הַחֲמִשִּׁ֤ים וּמָאתַ֙יִם֙ אִ֔ישׁ מַקְרִיבֵ֖י הַקְּטֹֽרֶת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12663,7 +12663,7 @@ And Elazar the Cohein took the copper fire-pans which the burned ones had presen
 [https://torahapp.org/share/book/Numbers/r/17:5](https://torahapp.org/share/book/Numbers/r/17:5)
 
 
-זִכָּר֞וֹן לִבְנֵ֣י יִשְׂרָאֵ֗ל לְ֠מַ֠עַן אֲשֶׁ֨ר לֹֽא־יִקְרַ֜ב אִ֣ישׁ זָ֗ר אֲ֠שֶׁ֠ר לֹ֣א מִזֶּ֤רַע אַהֲרֹן֙ ה֔וּא לְהַקְטִ֥יר קְטֹ֖רֶת לִפְנֵ֣י יְהֹוָ֑ה וְלֹֽא־יִהְיֶ֤ה כְקֹ֙רַח֙ וְכַ֣עֲדָת֔וֹ כַּאֲשֶׁ֨ר דִּבֶּ֧ר יְהֹוָ֛ה בְּיַד־מֹשֶׁ֖ה לֽוֹ׃{פ}
+זִכָּר֞וֹן לִבְנֵ֣י יִשְׂרָאֵ֗ל לְ֠מַ֠עַן אֲשֶׁ֨ר לֹֽא־יִקְרַ֜ב אִ֣ישׁ זָ֗ר אֲ֠שֶׁ֠ר לֹ֣א מִזֶּ֤רַע אַהֲרֹן֙ ה֔וּא לְהַקְטִ֥יר קְטֹ֖רֶת לִפְנֵ֣י יְהֹוָ֑ה וְלֹֽא־יִהְיֶ֤ה כְקֹ֙רַח֙ וְכַ֣עֲדָת֔וֹ כַּאֲשֶׁ֨ר דִּבֶּ֧ר יְהֹוָ֛ה בְּיַד־מֹשֶׁ֖ה לֽוֹ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12723,7 +12723,7 @@ And it was, when the congregation gathered against Moses and against Aaron, that
 [https://torahapp.org/share/book/Numbers/r/17:8](https://torahapp.org/share/book/Numbers/r/17:8)
 
 
-וַיָּבֹ֤א מֹשֶׁה֙ וְאַהֲרֹ֔ן אֶל־פְּנֵ֖י אֹ֥הֶל מוֹעֵֽד׃{ס}
+וַיָּבֹ֤א מֹשֶׁה֙ וְאַהֲרֹ֔ן אֶל־פְּנֵ֖י אֹ֥הֶל מוֹעֵֽד׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12803,7 +12803,7 @@ And Moses said to Aaron: Take the fire-pan and place upon it fire from the altar
 [https://torahapp.org/share/book/Numbers/r/17:12](https://torahapp.org/share/book/Numbers/r/17:12)
 
 
-וַיִּקַּ֨ח אַהֲרֹ֜ן כַּאֲשֶׁ֣ר**׀** דִּבֶּ֣ר מֹשֶׁ֗ה וַיָּ֙רׇץ֙ אֶל־תּ֣וֹךְ הַקָּהָ֔ל וְהִנֵּ֛ה הֵחֵ֥ל הַנֶּ֖גֶף בָּעָ֑ם וַיִּתֵּן֙ אֶֽת־הַקְּטֹ֔רֶת וַיְכַפֵּ֖ר עַל־הָעָֽם׃
+וַיִּקַּ֨ח אַהֲרֹ֜ן כַּאֲשֶׁ֣ר **׀** דִּבֶּ֣ר מֹשֶׁ֗ה וַיָּ֙רׇץ֙ אֶל־תּ֣וֹךְ הַקָּהָ֔ל וְהִנֵּ֛ה הֵחֵ֥ל הַנֶּ֖גֶף בָּעָ֑ם וַיִּתֵּן֙ אֶֽת־הַקְּטֹ֔רֶת וַיְכַפֵּ֖ר עַל־הָעָֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12863,7 +12863,7 @@ And those who died in the plague were fourteen thousand and seven hundred, aside
 [https://torahapp.org/share/book/Numbers/r/17:15](https://torahapp.org/share/book/Numbers/r/17:15)
 
 
-וַיָּ֤שׇׁב אַהֲרֹן֙ אֶל־מֹשֶׁ֔ה אֶל־פֶּ֖תַח אֹ֣הֶל מוֹעֵ֑ד וְהַמַּגֵּפָ֖ה נֶעֱצָֽרָה׃{פ}
+וַיָּ֤שׇׁב אַהֲרֹן֙ אֶל־מֹשֶׁ֔ה אֶל־פֶּ֖תַח אֹ֣הֶל מוֹעֵ֑ד וְהַמַּגֵּפָ֖ה נֶעֱצָֽרָה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12903,7 +12903,7 @@ And the L-rd spoke to Moses, saying:
 [https://torahapp.org/share/book/Numbers/r/17:17](https://torahapp.org/share/book/Numbers/r/17:17)
 
 
-דַּבֵּ֣ר**׀** אֶל־בְּנֵ֣י יִשְׂרָאֵ֗ל וְקַ֣ח מֵֽאִתָּ֡ם מַטֶּ֣ה מַטֶּה֩ לְבֵ֨ית אָ֜ב מֵאֵ֤ת כׇּל־נְשִֽׂיאֵהֶם֙ לְבֵ֣ית אֲבֹתָ֔ם שְׁנֵ֥ים עָשָׂ֖ר מַטּ֑וֹת אִ֣ישׁ אֶת־שְׁמ֔וֹ תִּכְתֹּ֖ב עַל־מַטֵּֽהוּ׃
+דַּבֵּ֣ר **׀** אֶל־בְּנֵ֣י יִשְׂרָאֵ֗ל וְקַ֣ח מֵֽאִתָּ֡ם מַטֶּ֣ה מַטֶּה֩ לְבֵ֨ית אָ֜ב מֵאֵ֤ת כׇּל־נְשִֽׂיאֵהֶם֙ לְבֵ֣ית אֲבֹתָ֔ם שְׁנֵ֥ים עָשָׂ֖ר מַטּ֑וֹת אִ֣ישׁ אֶת־שְׁמ֔וֹ תִּכְתֹּ֖ב עַל־מַטֵּֽהוּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12983,7 +12983,7 @@ And it shall be, the man that I choose, his staff will blossom, and I shall caus
 [https://torahapp.org/share/book/Numbers/r/17:21](https://torahapp.org/share/book/Numbers/r/17:21)
 
 
-וַיְדַבֵּ֨ר מֹשֶׁ֜ה אֶל־בְּנֵ֣י יִשְׂרָאֵ֗ל וַיִּתְּנ֣וּ אֵלָ֣יו׀כׇּֽל־נְשִׂיאֵיהֶ֡ם מַטֶּה֩ לְנָשִׂ֨יא אֶחָ֜ד מַטֶּ֨ה לְנָשִׂ֤יא אֶחָד֙ לְבֵ֣ית אֲבֹתָ֔ם שְׁנֵ֥ים עָשָׂ֖ר מַטּ֑וֹת וּמַטֵּ֥ה אַהֲרֹ֖ן בְּת֥וֹךְ מַטּוֹתָֽם׃
+וַיְדַבֵּ֨ר מֹשֶׁ֜ה אֶל־בְּנֵ֣י יִשְׂרָאֵ֗ל וַיִּתְּנ֣וּ אֵלָ֣יו ׀ כׇּֽל־נְשִׂיאֵיהֶ֡ם מַטֶּה֩ לְנָשִׂ֨יא אֶחָ֜ד מַטֶּ֨ה לְנָשִׂ֤יא אֶחָד֙ לְבֵ֣ית אֲבֹתָ֔ם שְׁנֵ֥ים עָשָׂ֖ר מַטּ֑וֹת וּמַטֵּ֥ה אַהֲרֹ֖ן בְּת֥וֹךְ מַטּוֹתָֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13043,7 +13043,7 @@ And it was on the morrow that Moses came into the tent of the Testimony, and, be
 [https://torahapp.org/share/book/Numbers/r/17:24](https://torahapp.org/share/book/Numbers/r/17:24)
 
 
-וַיֹּצֵ֨א מֹשֶׁ֤ה אֶת־כׇּל־הַמַּטֹּת֙ מִלִּפְנֵ֣י יְהֹוָ֔ה אֶֽל־כׇּל־בְּנֵ֖י יִשְׂרָאֵ֑ל וַיִּרְא֥וּ וַיִּקְח֖וּ אִ֥ישׁ מַטֵּֽהוּ׃{פ}
+וַיֹּצֵ֨א מֹשֶׁ֤ה אֶת־כׇּל־הַמַּטֹּת֙ מִלִּפְנֵ֣י יְהֹוָ֔ה אֶֽל־כׇּל־בְּנֵ֖י יִשְׂרָאֵ֑ל וַיִּרְא֥וּ וַיִּקְח֖וּ אִ֥ישׁ מַטֵּֽהוּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13083,7 +13083,7 @@ And the L-rd said to Moses: Return Aaron's staff before the Testimony for keepin
 [https://torahapp.org/share/book/Numbers/r/17:26](https://torahapp.org/share/book/Numbers/r/17:26)
 
 
-וַיַּ֖עַשׂ מֹשֶׁ֑ה כַּאֲשֶׁ֨ר צִוָּ֧ה יְהֹוָ֛ה אֹת֖וֹ כֵּ֥ן עָשָֽׂה׃{פ}
+וַיַּ֖עַשׂ מֹשֶׁ֑ה כַּאֲשֶׁ֨ר צִוָּ֧ה יְהֹוָ֛ה אֹת֖וֹ כֵּ֥ן עָשָֽׂה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13123,7 +13123,7 @@ And the children of Israel spoke to Moses, saying: Behold, we shall perish; we s
 [https://torahapp.org/share/book/Numbers/r/17:28](https://torahapp.org/share/book/Numbers/r/17:28)
 
 
-כֹּ֣ל הַקָּרֵ֧ב׀הַקָּרֵ֛ב אֶל־מִשְׁכַּ֥ן יְהֹוָ֖ה יָמ֑וּת הַאִ֥ם תַּ֖מְנוּ לִגְוֺֽעַ׃{ס}
+כֹּ֣ל הַקָּרֵ֧ב ׀ הַקָּרֵ֛ב אֶל־מִשְׁכַּ֥ן יְהֹוָ֖ה יָמ֑וּת הַאִ֥ם תַּ֖מְנוּ לִגְוֺֽעַ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13266,7 +13266,7 @@ And I, behold, I have taken your brothers, the Levites, from the midst of the ch
 [https://torahapp.org/share/book/Numbers/r/18:7](https://torahapp.org/share/book/Numbers/r/18:7)
 
 
-וְאַתָּ֣ה וּבָנֶ֣יךָ אִ֠תְּךָ֠ תִּשְׁמְר֨וּ אֶת־כְּהֻנַּתְכֶ֜ם לְכׇל־דְּבַ֧ר הַמִּזְבֵּ֛חַ וּלְמִבֵּ֥ית לַפָּרֹ֖כֶת וַעֲבַדְתֶּ֑ם עֲבֹדַ֣ת מַתָּנָ֗ה אֶתֵּן֙ אֶת־כְּהֻנַּתְכֶ֔ם וְהַזָּ֥ר הַקָּרֵ֖ב יוּמָֽת׃{פ}
+וְאַתָּ֣ה וּבָנֶ֣יךָ אִ֠תְּךָ֠ תִּשְׁמְר֨וּ אֶת־כְּהֻנַּתְכֶ֜ם לְכׇל־דְּבַ֧ר הַמִּזְבֵּ֛חַ וּלְמִבֵּ֥ית לַפָּרֹ֖כֶת וַעֲבַדְתֶּ֑ם עֲבֹדַ֣ת מַתָּנָ֗ה אֶתֵּן֙ אֶת־כְּהֻנַּתְכֶ֔ם וְהַזָּ֥ר הַקָּרֵ֖ב יוּמָֽת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13426,7 +13426,7 @@ Every devoted thing in Israel shall be yours.
 [https://torahapp.org/share/book/Numbers/r/18:15](https://torahapp.org/share/book/Numbers/r/18:15)
 
 
-כׇּל־פֶּ֣טֶר רֶ֠חֶם לְֽכׇל־בָּשָׂ֞ר אֲשֶׁר־יַקְרִ֧יבוּ לַֽיהֹוָ֛ה בָּאָדָ֥ם וּבַבְּהֵמָ֖ה יִֽהְיֶה־לָּ֑ךְ אַ֣ךְ**׀** פָּדֹ֣ה תִפְדֶּ֗ה אֵ֚ת בְּכ֣וֹר הָֽאָדָ֔ם וְאֵ֛ת בְּכֽוֹר־הַבְּהֵמָ֥ה הַטְּמֵאָ֖ה תִּפְדֶּֽה׃
+כׇּל־פֶּ֣טֶר רֶ֠חֶם לְֽכׇל־בָּשָׂ֞ר אֲשֶׁר־יַקְרִ֧יבוּ לַֽיהֹוָ֛ה בָּאָדָ֥ם וּבַבְּהֵמָ֖ה יִֽהְיֶה־לָּ֑ךְ אַ֣ךְ **׀** פָּדֹ֣ה תִפְדֶּ֗ה אֵ֚ת בְּכ֣וֹר הָֽאָדָ֔ם וְאֵ֛ת בְּכֽוֹר־הַבְּהֵמָ֥ה הַטְּמֵאָ֖ה תִּפְדֶּֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13506,7 +13506,7 @@ And their flesh shall be for you; as the wave-breast and the right shoulder [of 
 [https://torahapp.org/share/book/Numbers/r/18:19](https://torahapp.org/share/book/Numbers/r/18:19)
 
 
-כֹּ֣ל**׀** תְּרוּמֹ֣ת הַקֳּדָשִׁ֗ים אֲשֶׁ֨ר יָרִ֥ימוּ בְנֵֽי־יִשְׂרָאֵל֮ לַֽיהֹוָה֒ נָתַ֣תִּֽי לְךָ֗ וּלְבָנֶ֧יךָ וְלִבְנֹתֶ֛יךָ אִתְּךָ֖ לְחׇק־עוֹלָ֑ם בְּרִית֩ מֶ֨לַח עוֹלָ֥ם הִוא֙ לִפְנֵ֣י יְהֹוָ֔ה לְךָ֖ וּֽלְזַרְעֲךָ֥ אִתָּֽךְ׃
+כֹּ֣ל **׀** תְּרוּמֹ֣ת הַקֳּדָשִׁ֗ים אֲשֶׁ֨ר יָרִ֥ימוּ בְנֵֽי־יִשְׂרָאֵל֮ לַֽיהֹוָה֒ נָתַ֣תִּֽי לְךָ֗ וּלְבָנֶ֧יךָ וְלִבְנֹתֶ֛יךָ אִתְּךָ֖ לְחׇק־עוֹלָ֑ם בְּרִית֩ מֶ֨לַח עוֹלָ֥ם הִוא֙ לִפְנֵ֣י יְהֹוָ֔ה לְךָ֖ וּֽלְזַרְעֲךָ֥ אִתָּֽךְ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13526,7 +13526,7 @@ All the terumoth of the holy things, which the children of Israel will separate 
 [https://torahapp.org/share/book/Numbers/r/18:20](https://torahapp.org/share/book/Numbers/r/18:20)
 
 
-וַיֹּ֨אמֶר יְהֹוָ֜ה אֶֽל־אַהֲרֹ֗ן בְּאַרְצָם֙ לֹ֣א תִנְחָ֔ל וְחֵ֕לֶק לֹא־יִהְיֶ֥ה לְךָ֖ בְּתוֹכָ֑ם אֲנִ֤י חֶלְקְךָ֙ וְנַחֲלָ֣תְךָ֔ בְּת֖וֹךְ בְּנֵ֥י יִשְׂרָאֵֽל׃{ס}
+וַיֹּ֨אמֶר יְהֹוָ֜ה אֶֽל־אַהֲרֹ֗ן בְּאַרְצָם֙ לֹ֣א תִנְחָ֔ל וְחֵ֕לֶק לֹא־יִהְיֶ֥ה לְךָ֖ בְּתוֹכָ֑ם אֲנִ֤י חֶלְקְךָ֙ וְנַחֲלָ֣תְךָ֔ בְּת֖וֹךְ בְּנֵ֥י יִשְׂרָאֵֽל׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13606,7 +13606,7 @@ And the Levite shall perform — he — the service of the tent of meeting, and 
 [https://torahapp.org/share/book/Numbers/r/18:24](https://torahapp.org/share/book/Numbers/r/18:24)
 
 
-כִּ֞י אֶת־מַעְשַׂ֣ר בְּנֵֽי־יִשְׂרָאֵ֗ל אֲשֶׁ֨ר יָרִ֤ימוּ לַֽיהֹוָה֙ תְּרוּמָ֔ה נָתַ֥תִּי לַלְוִיִּ֖ם לְנַחֲלָ֑ה עַל־כֵּן֙ אָמַ֣רְתִּי לָהֶ֔ם בְּתוֹךְ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל לֹ֥א יִנְחֲל֖וּ נַחֲלָֽה׃{פ}
+כִּ֞י אֶת־מַעְשַׂ֣ר בְּנֵֽי־יִשְׂרָאֵ֗ל אֲשֶׁ֨ר יָרִ֤ימוּ לַֽיהֹוָה֙ תְּרוּמָ֔ה נָתַ֥תִּי לַלְוִיִּ֖ם לְנַחֲלָ֑ה עַל־כֵּן֙ אָמַ֣רְתִּי לָהֶ֔ם בְּתוֹךְ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל לֹ֥א יִנְחֲל֖וּ נַחֲלָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13766,7 +13766,7 @@ And you may eat it in every place [even in the cemetery], you and your household
 [https://torahapp.org/share/book/Numbers/r/18:32](https://torahapp.org/share/book/Numbers/r/18:32)
 
 
-וְלֹֽא־תִשְׂא֤וּ עָלָיו֙ חֵ֔טְא בַּהֲרִֽימְכֶ֥ם אֶת־חֶלְבּ֖וֹ מִמֶּ֑נּוּ וְאֶת־קׇדְשֵׁ֧י בְנֵי־יִשְׂרָאֵ֛ל לֹ֥א תְחַלְּל֖וּ וְלֹ֥א תָמֽוּתוּ׃{פ}
+וְלֹֽא־תִשְׂא֤וּ עָלָיו֙ חֵ֔טְא בַּהֲרִֽימְכֶ֥ם אֶת־חֶלְבּ֖וֹ מִמֶּ֑נּוּ וְאֶת־קׇדְשֵׁ֧י בְנֵי־יִשְׂרָאֵ֛ל לֹ֥א תְחַלְּל֖וּ וְלֹ֥א תָמֽוּתוּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13809,7 +13809,7 @@ And the L-rd spoke to Moses and to Aaron, saying:
 [https://torahapp.org/share/book/Numbers/r/19:2](https://torahapp.org/share/book/Numbers/r/19:2)
 
 
-זֹ֚את חֻקַּ֣ת הַתּוֹרָ֔ה אֲשֶׁר־צִוָּ֥ה יְהֹוָ֖ה לֵאמֹ֑ר דַּבֵּ֣ר**׀** אֶל־בְּנֵ֣י יִשְׂרָאֵ֗ל וְיִקְח֣וּ אֵלֶ֩יךָ֩ פָרָ֨ה אֲדֻמָּ֜ה תְּמִימָ֗ה אֲשֶׁ֤ר אֵֽין־בָּהּ֙ מ֔וּם אֲשֶׁ֛ר לֹא־עָלָ֥ה עָלֶ֖יהָ עֹֽל׃
+זֹ֚את חֻקַּ֣ת הַתּוֹרָ֔ה אֲשֶׁר־צִוָּ֥ה יְהֹוָ֖ה לֵאמֹ֑ר דַּבֵּ֣ר **׀** אֶל־בְּנֵ֣י יִשְׂרָאֵ֗ל וְיִקְח֣וּ אֵלֶ֩יךָ֩ פָרָ֨ה אֲדֻמָּ֜ה תְּמִימָ֗ה אֲשֶׁ֤ר אֵֽין־בָּהּ֙ מ֔וּם אֲשֶׁ֛ר לֹא־עָלָ֥ה עָלֶ֖יהָ עֹֽל׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13949,7 +13949,7 @@ And he who burns it shall wash his garments with water and bathe his flesh in wa
 [https://torahapp.org/share/book/Numbers/r/19:9](https://torahapp.org/share/book/Numbers/r/19:9)
 
 
-וְאָסַ֣ף**׀** אִ֣ישׁ טָה֗וֹר אֵ֚ת אֵ֣פֶר הַפָּרָ֔ה וְהִנִּ֛יחַ מִח֥וּץ לַֽמַּחֲנֶ֖ה בְּמָק֣וֹם טָה֑וֹר וְ֠הָיְתָ֠ה לַעֲדַ֨ת בְּנֵֽי־יִשְׂרָאֵ֧ל לְמִשְׁמֶ֛רֶת לְמֵ֥י נִדָּ֖ה חַטָּ֥את הִֽוא׃
+וְאָסַ֣ף **׀** אִ֣ישׁ טָה֗וֹר אֵ֚ת אֵ֣פֶר הַפָּרָ֔ה וְהִנִּ֛יחַ מִח֥וּץ לַֽמַּחֲנֶ֖ה בְּמָק֣וֹם טָה֑וֹר וְ֠הָיְתָ֠ה לַעֲדַ֨ת בְּנֵֽי־יִשְׂרָאֵ֧ל לְמִשְׁמֶ֛רֶת לְמֵ֥י נִדָּ֖ה חַטָּ֥את הִֽוא׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14209,7 +14209,7 @@ And it shall be for them for an everlasting statute. And the sprinkler of the wa
 [https://torahapp.org/share/book/Numbers/r/19:22](https://torahapp.org/share/book/Numbers/r/19:22)
 
 
-וְכֹ֛ל אֲשֶׁר־יִגַּע־בּ֥וֹ הַטָּמֵ֖א יִטְמָ֑א וְהַנֶּ֥פֶשׁ הַנֹּגַ֖עַת תִּטְמָ֥א עַד־הָעָֽרֶב׃{פ}
+וְכֹ֛ל אֲשֶׁר־יִגַּע־בּ֥וֹ הַטָּמֵ֖א יִטְמָ֑א וְהַנֶּ֥פֶשׁ הַנֹּגַ֖עַת תִּטְמָ֥א עַד־הָעָֽרֶב׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14312,7 +14312,7 @@ And why did you bring the congregation of the L-rd to this desert, to die there,
 [https://torahapp.org/share/book/Numbers/r/20:5](https://torahapp.org/share/book/Numbers/r/20:5)
 
 
-וְלָמָ֤ה הֶֽעֱלִיתֻ֙נוּ֙ מִמִּצְרַ֔יִם לְהָבִ֣יא אֹתָ֔נוּ אֶל־הַמָּק֥וֹם הָרָ֖ע הַזֶּ֑ה לֹ֣א**׀** מְק֣וֹם זֶ֗רַע וּתְאֵנָ֤ה וְגֶ֙פֶן֙ וְרִמּ֔וֹן וּמַ֥יִם אַ֖יִן לִשְׁתּֽוֹת׃
+וְלָמָ֤ה הֶֽעֱלִיתֻ֙נוּ֙ מִמִּצְרַ֔יִם לְהָבִ֣יא אֹתָ֔נוּ אֶל־הַמָּק֥וֹם הָרָ֖ע הַזֶּ֑ה לֹ֣א **׀** מְק֣וֹם זֶ֗רַע וּתְאֵנָ֤ה וְגֶ֙פֶן֙ וְרִמּ֔וֹן וּמַ֥יִם אַ֖יִן לִשְׁתּֽוֹת׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14332,7 +14332,7 @@ And why did you take us up out of Egypt to bring us to this evil place? It is no
 [https://torahapp.org/share/book/Numbers/r/20:6](https://torahapp.org/share/book/Numbers/r/20:6)
 
 
-וַיָּבֹא֩ מֹשֶׁ֨ה וְאַהֲרֹ֜ן מִפְּנֵ֣י הַקָּהָ֗ל אֶל־פֶּ֙תַח֙ אֹ֣הֶל מוֹעֵ֔ד וַֽיִּפְּל֖וּ עַל־פְּנֵיהֶ֑ם וַיֵּרָ֥א כְבוֹד־יְהֹוָ֖ה אֲלֵיהֶֽם׃{פ}
+וַיָּבֹא֩ מֹשֶׁ֨ה וְאַהֲרֹ֜ן מִפְּנֵ֣י הַקָּהָ֗ל אֶל־פֶּ֙תַח֙ אֹ֣הֶל מוֹעֵ֔ד וַֽיִּפְּל֖וּ עַל־פְּנֵיהֶ֑ם וַיֵּרָ֥א כְבוֹד־יְהֹוָ֖ה אֲלֵיהֶֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14432,7 +14432,7 @@ And Moses and Aaron assembled the congregation before the rock, and he said to t
 [https://torahapp.org/share/book/Numbers/r/20:11](https://torahapp.org/share/book/Numbers/r/20:11)
 
 
-וַיָּ֨רֶם מֹשֶׁ֜ה אֶת־יָד֗וֹ וַיַּ֧ךְ אֶת־הַסֶּ֛לַע בְּמַטֵּ֖הוּ פַּעֲמָ֑יִם וַיֵּצְאוּ֙ מַ֣יִם רַבִּ֔ים וַתֵּ֥שְׁתְּ הָעֵדָ֖ה וּבְעִירָֽם׃{ס}
+וַיָּ֨רֶם מֹשֶׁ֜ה אֶת־יָד֗וֹ וַיַּ֧ךְ אֶת־הַסֶּ֛לַע בְּמַטֵּ֖הוּ פַּעֲמָ֑יִם וַיֵּצְאוּ֙ מַ֣יִם רַבִּ֔ים וַתֵּ֥שְׁתְּ הָעֵדָ֖ה וּבְעִירָֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14472,7 +14472,7 @@ And the L-rd said to Moses and to Aaron: Because you did not believe in Me to sa
 [https://torahapp.org/share/book/Numbers/r/20:13](https://torahapp.org/share/book/Numbers/r/20:13)
 
 
-הֵ֚מָּה מֵ֣י מְרִיבָ֔ה אֲשֶׁר־רָב֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל אֶת־יְהֹוָ֑ה וַיִּקָּדֵ֖שׁ בָּֽם׃{ס}
+הֵ֚מָּה מֵ֣י מְרִיבָ֔ה אֲשֶׁר־רָב֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל אֶת־יְהֹוָ֑ה וַיִּקָּדֵ֖שׁ בָּֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14632,7 +14632,7 @@ And he said: You shall not pass through. And Edom went out against him with a la
 [https://torahapp.org/share/book/Numbers/r/20:21](https://torahapp.org/share/book/Numbers/r/20:21)
 
 
-וַיְמָאֵ֣ן**׀** אֱד֗וֹם נְתֹן֙ אֶת־יִשְׂרָאֵ֔ל עֲבֹ֖ר בִּגְבֻל֑וֹ וַיֵּ֥ט יִשְׂרָאֵ֖ל מֵעָלָֽיו׃{פ}
+וַיְמָאֵ֣ן **׀** אֱד֗וֹם נְתֹן֙ אֶת־יִשְׂרָאֵ֔ל עֲבֹ֖ר בִּגְבֻל֑וֹ וַיֵּ֥ט יִשְׂרָאֵ֖ל מֵעָלָֽיו׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14792,7 +14792,7 @@ And Moses stripped Aaron of his garments and he clothed Elazar his son in them, 
 [https://torahapp.org/share/book/Numbers/r/20:29](https://torahapp.org/share/book/Numbers/r/20:29)
 
 
-וַיִּרְאוּ֙ כׇּל־הָ֣עֵדָ֔ה כִּ֥י גָוַ֖ע אַהֲרֹ֑ן וַיִּבְכּ֤וּ אֶֽת־אַהֲרֹן֙ שְׁלֹשִׁ֣ים י֔וֹם כֹּ֖ל בֵּ֥ית יִשְׂרָאֵֽל׃{ס}
+וַיִּרְאוּ֙ כׇּל־הָ֣עֵדָ֔ה כִּ֥י גָוַ֖ע אַהֲרֹ֑ן וַיִּבְכּ֤וּ אֶֽת־אַהֲרֹן֙ שְׁלֹשִׁ֣ים י֔וֹם כֹּ֖ל בֵּ֥ית יִשְׂרָאֵֽל׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14815,7 +14815,7 @@ And all the congregation saw that Aaron had died [(They could not believe that A
 [https://torahapp.org/share/book/Numbers/r/21:1](https://torahapp.org/share/book/Numbers/r/21:1)
 
 
-וַיִּשְׁמַ֞ע הַכְּנַעֲנִ֤י מֶֽלֶךְ־עֲרָד֙ יֹשֵׁ֣ב הַנֶּ֔גֶב כִּ֚י בָּ֣א יִשְׂרָאֵ֔ל דֶּ֖רֶךְ הָאֲתָרִ֑ים וַיִּלָּ֙חֶם֙ בְּיִשְׂרָאֵ֔ל וַיִּ֥שְׁבְּ׀מִמֶּ֖נּוּ שֶֽׁבִי׃
+וַיִּשְׁמַ֞ע הַכְּנַעֲנִ֤י מֶֽלֶךְ־עֲרָד֙ יֹשֵׁ֣ב הַנֶּ֔גֶב כִּ֚י בָּ֣א יִשְׂרָאֵ֔ל דֶּ֖רֶךְ הָאֲתָרִ֑ים וַיִּלָּ֙חֶם֙ בְּיִשְׂרָאֵ֔ל וַיִּ֥שְׁבְּ ׀ מִמֶּ֖נּוּ שֶֽׁבִי׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14855,7 +14855,7 @@ And Israel vowed a vow unto the L-rd and said: If You give this people into my h
 [https://torahapp.org/share/book/Numbers/r/21:3](https://torahapp.org/share/book/Numbers/r/21:3)
 
 
-וַיִּשְׁמַ֨ע יְהֹוָ֜ה בְּק֣וֹל יִשְׂרָאֵ֗ל וַיִּתֵּן֙ אֶת־הַֽכְּנַעֲנִ֔י וַיַּחֲרֵ֥ם אֶתְהֶ֖ם וְאֶת־עָרֵיהֶ֑ם וַיִּקְרָ֥א שֵׁם־הַמָּק֖וֹם חׇרְמָֽה׃{פ}
+וַיִּשְׁמַ֨ע יְהֹוָ֜ה בְּק֣וֹל יִשְׂרָאֵ֗ל וַיִּתֵּן֙ אֶת־הַֽכְּנַעֲנִ֔י וַיַּחֲרֵ֥ם אֶתְהֶ֖ם וְאֶת־עָרֵיהֶ֑ם וַיִּקְרָ֥א שֵׁם־הַמָּק֖וֹם חׇרְמָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15115,7 +15115,7 @@ And the stream of the wadis that goes down to the dwelling of ῾Ar, and lies up
 [https://torahapp.org/share/book/Numbers/r/21:16](https://torahapp.org/share/book/Numbers/r/21:16)
 
 
-וּמִשָּׁ֖ם בְּאֵ֑רָה הִ֣וא הַבְּאֵ֗ר אֲשֶׁ֨ר אָמַ֤ר יְהֹוָה֙ לְמֹשֶׁ֔ה אֱסֹף֙ אֶת־הָעָ֔ם וְאֶתְּנָ֥ה לָהֶ֖ם מָֽיִם׃{ס}
+וּמִשָּׁ֖ם בְּאֵ֑רָה הִ֣וא הַבְּאֵ֗ר אֲשֶׁ֨ר אָמַ֤ר יְהֹוָה֙ לְמֹשֶׁ֔ה אֱסֹף֙ אֶת־הָעָ֔ם וְאֶתְּנָ֥ה לָהֶ֖ם מָֽיִם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15195,7 +15195,7 @@ And after it had been given to them, [it descended with them] to the valley, and
 [https://torahapp.org/share/book/Numbers/r/21:20](https://torahapp.org/share/book/Numbers/r/21:20)
 
 
-וּמִבָּמ֗וֹת הַגַּיְא֙ אֲשֶׁר֙ בִּשְׂדֵ֣ה מוֹאָ֔ב רֹ֖אשׁ הַפִּסְגָּ֑ה וְנִשְׁקָ֖פָה עַל־פְּנֵ֥י הַיְשִׁימֹֽן׃{פ}
+וּמִבָּמ֗וֹת הַגַּיְא֙ אֲשֶׁר֙ בִּשְׂדֵ֣ה מוֹאָ֔ב רֹ֖אשׁ הַפִּסְגָּ֑ה וְנִשְׁקָ֖פָה עַל־פְּנֵ֥י הַיְשִׁימֹֽן׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15518,7 +15518,7 @@ And they smote him [(Moses himself smiting Og)] and his sons and all his people,
 [https://torahapp.org/share/book/Numbers/r/22:1](https://torahapp.org/share/book/Numbers/r/22:1)
 
 
-וַיִּסְע֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל וַֽיַּחֲנוּ֙ בְּעַֽרְב֣וֹת מוֹאָ֔ב מֵעֵ֖בֶר לְיַרְדֵּ֥ן יְרֵחֽוֹ׃{ס}
+וַיִּסְע֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל וַֽיַּחֲנוּ֙ בְּעַֽרְב֣וֹת מוֹאָ֔ב מֵעֵ֖בֶר לְיַרְדֵּ֥ן יְרֵחֽוֹ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15901,7 +15901,7 @@ And now, abide here, I pray you — you, too [(His mouth "foiled" him — "you, 
 [https://torahapp.org/share/book/Numbers/r/22:20](https://torahapp.org/share/book/Numbers/r/22:20)
 
 
-וַיָּבֹ֨א אֱלֹהִ֥ים׀אֶל־בִּלְעָם֮ לַ֒יְלָה֒ וַיֹּ֣אמֶר ל֗וֹ אִם־לִקְרֹ֤א לְךָ֙ בָּ֣אוּ הָאֲנָשִׁ֔ים ק֖וּם לֵ֣ךְ אִתָּ֑ם וְאַ֗ךְ אֶת־הַדָּבָ֛ר אֲשֶׁר־אֲדַבֵּ֥ר אֵלֶ֖יךָ אֹת֥וֹ תַעֲשֶֽׂה׃
+וַיָּבֹ֨א אֱלֹהִ֥ים ׀ אֶל־בִּלְעָם֮ לַ֒יְלָה֒ וַיֹּ֣אמֶר ל֗וֹ אִם־לִקְרֹ֤א לְךָ֙ בָּ֣אוּ הָאֲנָשִׁ֔ים ק֖וּם לֵ֣ךְ אִתָּ֑ם וְאַ֗ךְ אֶת־הַדָּבָ֛ר אֲשֶׁר־אֲדַבֵּ֥ר אֵלֶ֖יךָ אֹת֥וֹ תַעֲשֶֽׂה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17427,7 +17427,7 @@ And ships shall come from the coast of Kittim, and shall afflict Ashshur, and sh
 [https://torahapp.org/share/book/Numbers/r/24:25](https://torahapp.org/share/book/Numbers/r/24:25)
 
 
-וַיָּ֣קׇם בִּלְעָ֔ם וַיֵּ֖לֶךְ וַיָּ֣שׇׁב לִמְקֹמ֑וֹ וְגַם־בָּלָ֖ק הָלַ֥ךְ לְדַרְכּֽוֹ׃{פ}
+וַיָּ֣קׇם בִּלְעָ֔ם וַיֵּ֖לֶךְ וַיָּ֣שׇׁב לִמְקֹמ֑וֹ וְגַם־בָּלָ֖ק הָלַ֥ךְ לְדַרְכּֽוֹ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17610,7 +17610,7 @@ And he came after the man of Israel to the tent and he thrust both of them throu
 [https://torahapp.org/share/book/Numbers/r/25:9](https://torahapp.org/share/book/Numbers/r/25:9)
 
 
-וַיִּהְי֕וּ הַמֵּתִ֖ים בַּמַּגֵּפָ֑ה אַרְבָּעָ֥ה וְעֶשְׂרִ֖ים אָֽלֶף׃{פ}
+וַיִּהְי֕וּ הַמֵּתִ֖ים בַּמַּגֵּפָ֑ה אַרְבָּעָ֥ה וְעֶשְׂרִ֖ים אָֽלֶף׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17736,7 +17736,7 @@ And the name of the man of Israel who was smitten, who was smitten together with
 [https://torahapp.org/share/book/Numbers/r/25:15](https://torahapp.org/share/book/Numbers/r/25:15)
 
 
-וְשֵׁ֨ם הָֽאִשָּׁ֧ה הַמֻּכָּ֛ה הַמִּדְיָנִ֖ית כׇּזְבִּ֣י בַת־צ֑וּר רֹ֣אשׁ אֻמּ֥וֹת בֵּֽית־אָ֛ב בְּמִדְיָ֖ן הֽוּא׃{פ}
+וְשֵׁ֨ם הָֽאִשָּׁ֧ה הַמֻּכָּ֛ה הַמִּדְיָנִ֖ית כׇּזְבִּ֣י בַת־צ֑וּר רֹ֣אשׁ אֻמּ֥וֹת בֵּֽית־אָ֛ב בְּמִדְיָ֖ן הֽוּא׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17819,7 +17819,7 @@ For they afflict you with their schemes which they have schemed against you in t
 [https://torahapp.org/share/book/Numbers/r/26:1](https://torahapp.org/share/book/Numbers/r/26:1)
 
 
-וַיְהִ֖י אַחֲרֵ֣י הַמַּגֵּפָ֑ה{פ}
+וַיְהִ֖י אַחֲרֵ֣י הַמַּגֵּפָ֑ה {פ}
 וַיֹּ֤אמֶר יְהֹוָה֙ אֶל־מֹשֶׁ֔ה וְאֶ֧ל אֶלְעָזָ֛ר בֶּן־אַהֲרֹ֥ן הַכֹּהֵ֖ן לֵאמֹֽר׃
 
 
@@ -17840,7 +17840,7 @@ And it was, after the plague, ["the Shepherd counting his surviving sheep after 
 [https://torahapp.org/share/book/Numbers/r/26:2](https://torahapp.org/share/book/Numbers/r/26:2)
 
 
-שְׂא֞וּ אֶת־רֹ֣אשׁ**׀** כׇּל־עֲדַ֣ת בְּנֵי־יִשְׂרָאֵ֗ל מִבֶּ֨ן עֶשְׂרִ֥ים שָׁנָ֛ה וָמַ֖עְלָה לְבֵ֣ית אֲבֹתָ֑ם כׇּל־יֹצֵ֥א צָבָ֖א בְּיִשְׂרָאֵֽל׃
+שְׂא֞וּ אֶת־רֹ֣אשׁ **׀** כׇּל־עֲדַ֣ת בְּנֵי־יִשְׂרָאֵ֗ל מִבֶּ֨ן עֶשְׂרִ֥ים שָׁנָ֛ה וָמַ֖עְלָה לְבֵ֣ית אֲבֹתָ֑ם כׇּל־יֹצֵ֥א צָבָ֖א בְּיִשְׂרָאֵֽל׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18020,7 +18020,7 @@ And the earth opened its mouth and it swallowed them and Korach in the death of 
 [https://torahapp.org/share/book/Numbers/r/26:11](https://torahapp.org/share/book/Numbers/r/26:11)
 
 
-וּבְנֵי־קֹ֖רַח לֹא־מֵֽתוּ׃{ס}
+וּבְנֵי־קֹ֖רַח לֹא־מֵֽתוּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18080,7 +18080,7 @@ Zerach [the same as Tzochar (Exodus 6:14)], the family of the Zarchi; Shaul, the
 [https://torahapp.org/share/book/Numbers/r/26:14](https://torahapp.org/share/book/Numbers/r/26:14)
 
 
-אֵ֖לֶּה מִשְׁפְּחֹ֣ת הַשִּׁמְעֹנִ֑י שְׁנַ֧יִם וְעֶשְׂרִ֛ים אֶ֖לֶף וּמָאתָֽיִם׃{ס}
+אֵ֖לֶּה מִשְׁפְּחֹ֣ת הַשִּׁמְעֹנִ֑י שְׁנַ֧יִם וְעֶשְׂרִ֛ים אֶ֖לֶף וּמָאתָֽיִם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18160,7 +18160,7 @@ Arod, the family of the Arodi; Arieli, the family of the Arieli.
 [https://torahapp.org/share/book/Numbers/r/26:18](https://torahapp.org/share/book/Numbers/r/26:18)
 
 
-אֵ֛לֶּה מִשְׁפְּחֹ֥ת בְּנֵֽי־גָ֖ד לִפְקֻדֵיהֶ֑ם אַרְבָּעִ֥ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃{ס}
+אֵ֛לֶּה מִשְׁפְּחֹ֥ת בְּנֵֽי־גָ֖ד לִפְקֻדֵיהֶ֑ם אַרְבָּעִ֥ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18240,7 +18240,7 @@ And the sons of Peretz were: Chetzron, the family of the Chetzroni; Chamul, the 
 [https://torahapp.org/share/book/Numbers/r/26:22](https://torahapp.org/share/book/Numbers/r/26:22)
 
 
-אֵ֛לֶּה מִשְׁפְּחֹ֥ת יְהוּדָ֖ה לִפְקֻדֵיהֶ֑ם שִׁשָּׁ֧ה וְשִׁבְעִ֛ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃{ס}
+אֵ֛לֶּה מִשְׁפְּחֹ֥ת יְהוּדָ֖ה לִפְקֻדֵיהֶ֑ם שִׁשָּׁ֧ה וְשִׁבְעִ֛ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18300,7 +18300,7 @@ Yashuv, the family of the Yashuvi [This is Yov, mentioned among those who went d
 [https://torahapp.org/share/book/Numbers/r/26:25](https://torahapp.org/share/book/Numbers/r/26:25)
 
 
-אֵ֛לֶּה מִשְׁפְּחֹ֥ת יִשָּׂשכָ֖ר לִפְקֻדֵיהֶ֑ם אַרְבָּעָ֧ה וְשִׁשִּׁ֛ים אֶ֖לֶף וּשְׁלֹ֥שׁ מֵאֽוֹת׃{ס}
+אֵ֛לֶּה מִשְׁפְּחֹ֥ת יִשָּׂשכָ֖ר לִפְקֻדֵיהֶ֑ם אַרְבָּעָ֧ה וְשִׁשִּׁ֛ים אֶ֖לֶף וּשְׁלֹ֥שׁ מֵאֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18340,7 +18340,7 @@ The sons of Zevulun, according to their families: Sered, the family of the Sardi
 [https://torahapp.org/share/book/Numbers/r/26:27](https://torahapp.org/share/book/Numbers/r/26:27)
 
 
-אֵ֛לֶּה מִשְׁפְּחֹ֥ת הַזְּבוּלֹנִ֖י לִפְקֻדֵיהֶ֑ם שִׁשִּׁ֥ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃{ס}
+אֵ֛לֶּה מִשְׁפְּחֹ֥ת הַזְּבוּלֹנִ֖י לִפְקֻדֵיהֶ֑ם שִׁשִּׁ֥ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18480,7 +18480,7 @@ And Tzelafchad the son of Chefer did not have sons but daughters. And the names 
 [https://torahapp.org/share/book/Numbers/r/26:34](https://torahapp.org/share/book/Numbers/r/26:34)
 
 
-אֵ֖לֶּה מִשְׁפְּחֹ֣ת מְנַשֶּׁ֑ה וּפְקֻ֣דֵיהֶ֔ם שְׁנַ֧יִם וַחֲמִשִּׁ֛ים אֶ֖לֶף וּשְׁבַ֥ע מֵאֽוֹת׃{ס}
+אֵ֖לֶּה מִשְׁפְּחֹ֣ת מְנַשֶּׁ֑ה וּפְקֻ֣דֵיהֶ֔ם שְׁנַ֧יִם וַחֲמִשִּׁ֛ים אֶ֖לֶף וּשְׁבַ֥ע מֵאֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18540,7 +18540,7 @@ And these are the sons of Shuthalach: Eran, the family of the Erani [The offspri
 [https://torahapp.org/share/book/Numbers/r/26:37](https://torahapp.org/share/book/Numbers/r/26:37)
 
 
-אֵ֣לֶּה מִשְׁפְּחֹ֤ת בְּנֵי־אֶפְרַ֙יִם֙ לִפְקֻ֣דֵיהֶ֔ם שְׁנַ֧יִם וּשְׁלֹשִׁ֛ים אֶ֖לֶף וַחֲמֵ֣שׁ מֵא֑וֹת אֵ֥לֶּה בְנֵי־יוֹסֵ֖ף לְמִשְׁפְּחֹתָֽם׃{ס}
+אֵ֣לֶּה מִשְׁפְּחֹ֤ת בְּנֵי־אֶפְרַ֙יִם֙ לִפְקֻ֣דֵיהֶ֔ם שְׁנַ֧יִם וּשְׁלֹשִׁ֛ים אֶ֖לֶף וַחֲמֵ֣שׁ מֵא֑וֹת אֵ֥לֶּה בְנֵי־יוֹסֵ֖ף לְמִשְׁפְּחֹתָֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18620,7 +18620,7 @@ And the sons of Bela were Ard and Na'aman, the family of the Ardi; Na'aman, the 
 [https://torahapp.org/share/book/Numbers/r/26:41](https://torahapp.org/share/book/Numbers/r/26:41)
 
 
-אֵ֥לֶּה בְנֵי־בִנְיָמִ֖ן לְמִשְׁפְּחֹתָ֑ם וּפְקֻ֣דֵיהֶ֔ם חֲמִשָּׁ֧ה וְאַרְבָּעִ֛ים אֶ֖לֶף וְשֵׁ֥שׁ מֵאֽוֹת׃{ס}
+אֵ֥לֶּה בְנֵי־בִנְיָמִ֖ן לְמִשְׁפְּחֹתָ֑ם וּפְקֻ֣דֵיהֶ֔ם חֲמִשָּׁ֧ה וְאַרְבָּעִ֛ים אֶ֖לֶף וְשֵׁ֥שׁ מֵאֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18660,7 +18660,7 @@ These are the sons of Dan according to their families: Shucham, [the same as Chu
 [https://torahapp.org/share/book/Numbers/r/26:43](https://torahapp.org/share/book/Numbers/r/26:43)
 
 
-כׇּל־מִשְׁפְּחֹ֥ת הַשּׁוּחָמִ֖י לִפְקֻדֵיהֶ֑ם אַרְבָּעָ֧ה וְשִׁשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃{ס}
+כׇּל־מִשְׁפְּחֹ֥ת הַשּׁוּחָמִ֖י לִפְקֻדֵיהֶ֑ם אַרְבָּעָ֧ה וְשִׁשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18740,7 +18740,7 @@ And the name of the daughter of Asher was Sarach [(Because she was still alive, 
 [https://torahapp.org/share/book/Numbers/r/26:47](https://torahapp.org/share/book/Numbers/r/26:47)
 
 
-אֵ֛לֶּה מִשְׁפְּחֹ֥ת בְּנֵי־אָשֵׁ֖ר לִפְקֻדֵיהֶ֑ם שְׁלֹשָׁ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃{ס}
+אֵ֛לֶּה מִשְׁפְּחֹ֥ת בְּנֵי־אָשֵׁ֖ר לִפְקֻדֵיהֶ֑ם שְׁלֹשָׁ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18820,7 +18820,7 @@ These are the families of Naftali according to their families; and their numbere
 [https://torahapp.org/share/book/Numbers/r/26:51](https://torahapp.org/share/book/Numbers/r/26:51)
 
 
-אֵ֗לֶּה פְּקוּדֵי֙ בְּנֵ֣י יִשְׂרָאֵ֔ל שֵׁשׁ־מֵא֥וֹת אֶ֖לֶף וָאָ֑לֶף שְׁבַ֥ע מֵא֖וֹת וּשְׁלֹשִֽׁים׃{פ}
+אֵ֗לֶּה פְּקוּדֵי֙ בְּנֵ֣י יִשְׂרָאֵ֔ל שֵׁשׁ־מֵא֥וֹת אֶ֖לֶף וָאָ֑לֶף שְׁבַ֥ע מֵא֖וֹת וּשְׁלֹשִֽׁים׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18920,7 +18920,7 @@ Only [(excluding Joshua and Calev, who received special portions)] by lot shall 
 [https://torahapp.org/share/book/Numbers/r/26:56](https://torahapp.org/share/book/Numbers/r/26:56)
 
 
-עַל־פִּי֙ הַגּוֹרָ֔ל תֵּחָלֵ֖ק נַחֲלָת֑וֹ בֵּ֥ין רַ֖ב לִמְעָֽט׃{ס}
+עַל־פִּי֙ הַגּוֹרָ֔ל תֵּחָלֵ֖ק נַחֲלָת֑וֹ בֵּ֥ין רַ֖ב לִמְעָֽט׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18960,7 +18960,7 @@ And these are the numbered of the Levites, according to their families: Gershon,
 [https://torahapp.org/share/book/Numbers/r/26:58](https://torahapp.org/share/book/Numbers/r/26:58)
 
 
-אֵ֣לֶּה**׀** מִשְׁפְּחֹ֣ת לֵוִ֗י מִשְׁפַּ֨חַת הַלִּבְנִ֜י מִשְׁפַּ֤חַת הַֽחֶבְרֹנִי֙ מִשְׁפַּ֤חַת הַמַּחְלִי֙ מִשְׁפַּ֣חַת הַמּוּשִׁ֔י מִשְׁפַּ֖חַת הַקׇּרְחִ֑י וּקְהָ֖ת הוֹלִ֥ד אֶת־עַמְרָֽם׃
+אֵ֣לֶּה **׀** מִשְׁפְּחֹ֣ת לֵוִ֗י מִשְׁפַּ֨חַת הַלִּבְנִ֜י מִשְׁפַּ֤חַת הַֽחֶבְרֹנִי֙ מִשְׁפַּ֤חַת הַמַּחְלִי֙ מִשְׁפַּ֣חַת הַמּוּשִׁ֔י מִשְׁפַּ֖חַת הַקׇּרְחִ֑י וּקְהָ֖ת הוֹלִ֥ד אֶת־עַמְרָֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18980,7 +18980,7 @@ These are the families of Levi [see Exodus 16-19]: the family of the Livni, the 
 [https://torahapp.org/share/book/Numbers/r/26:59](https://torahapp.org/share/book/Numbers/r/26:59)
 
 
-וְשֵׁ֣ם**׀** אֵ֣שֶׁת עַמְרָ֗ם יוֹכֶ֙בֶד֙ בַּת־לֵוִ֔י אֲשֶׁ֨ר יָלְדָ֥ה אֹתָ֛הּ לְלֵוִ֖י בְּמִצְרָ֑יִם וַתֵּ֣לֶד לְעַמְרָ֗ם אֶֽת־אַהֲרֹן֙ וְאֶת־מֹשֶׁ֔ה וְאֵ֖ת מִרְיָ֥ם אֲחֹתָֽם׃
+וְשֵׁ֣ם **׀** אֵ֣שֶׁת עַמְרָ֗ם יוֹכֶ֙בֶד֙ בַּת־לֵוִ֔י אֲשֶׁ֨ר יָלְדָ֥ה אֹתָ֛הּ לְלֵוִ֖י בְּמִצְרָ֑יִם וַתֵּ֣לֶד לְעַמְרָ֗ם אֶֽת־אַהֲרֹן֙ וְאֶת־מֹשֶׁ֔ה וְאֵ֖ת מִרְיָ֥ם אֲחֹתָֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -19040,7 +19040,7 @@ And Nadav and Avihu died when they offered strange fire before the L-rd.
 [https://torahapp.org/share/book/Numbers/r/26:62](https://torahapp.org/share/book/Numbers/r/26:62)
 
 
-וַיִּהְי֣וּ פְקֻדֵיהֶ֗ם שְׁלֹשָׁ֤ה וְעֶשְׂרִים֙ אֶ֔לֶף כׇּל־זָכָ֖ר מִבֶּן־חֹ֣דֶשׁ וָמָ֑עְלָה כִּ֣י**׀** לֹ֣א הׇתְפָּקְד֗וּ בְּתוֹךְ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל כִּ֠י לֹא־נִתַּ֤ן לָהֶם֙ נַחֲלָ֔ה בְּת֖וֹךְ בְּנֵ֥י יִשְׂרָאֵֽל׃
+וַיִּהְי֣וּ פְקֻדֵיהֶ֗ם שְׁלֹשָׁ֤ה וְעֶשְׂרִים֙ אֶ֔לֶף כׇּל־זָכָ֖ר מִבֶּן־חֹ֣דֶשׁ וָמָ֑עְלָה כִּ֣י **׀** לֹ֣א הׇתְפָּקְד֗וּ בְּתוֹךְ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל כִּ֠י לֹא־נִתַּ֤ן לָהֶם֙ נַחֲלָ֔ה בְּת֖וֹךְ בְּנֵ֥י יִשְׂרָאֵֽל׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -19100,7 +19100,7 @@ And among these there was not a man of those that had been counted by Moses and 
 [https://torahapp.org/share/book/Numbers/r/26:65](https://torahapp.org/share/book/Numbers/r/26:65)
 
 
-כִּֽי־אָמַ֤ר יְהֹוָה֙ לָהֶ֔ם מ֥וֹת יָמֻ֖תוּ בַּמִּדְבָּ֑ר וְלֹא־נוֹתַ֤ר מֵהֶם֙ אִ֔ישׁ כִּ֚י אִם־כָּלֵ֣ב בֶּן־יְפֻנֶּ֔ה וִיהוֹשֻׁ֖עַ בִּן־נֽוּן׃{ס}
+כִּֽי־אָמַ֤ר יְהֹוָה֙ לָהֶ֔ם מ֥וֹת יָמֻ֖תוּ בַּמִּדְבָּ֑ר וְלֹא־נוֹתַ֤ר מֵהֶם֙ אִ֔ישׁ כִּ֚י אִם־כָּלֵ֣ב בֶּן־יְפֻנֶּ֔ה וִיהוֹשֻׁ֖עַ בִּן־נֽוּן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -19203,7 +19203,7 @@ Why should the name of our father be withheld from his family because he has no 
 [https://torahapp.org/share/book/Numbers/r/27:5](https://torahapp.org/share/book/Numbers/r/27:5)
 
 
-וַיַּקְרֵ֥ב מֹשֶׁ֛ה אֶת־מִשְׁפָּטָ֖ן לִפְנֵ֥י יְהֹוָֽה׃{פ}
+וַיַּקְרֵ֥ב מֹשֶׁ֛ה אֶת־מִשְׁפָּטָ֖ן לִפְנֵ֥י יְהֹוָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -19323,7 +19323,7 @@ And if he has no brothers, then you shall give his inheritance to the brothers o
 [https://torahapp.org/share/book/Numbers/r/27:11](https://torahapp.org/share/book/Numbers/r/27:11)
 
 
-וְאִם־אֵ֣ין אַחִים֮ לְאָבִיו֒ וּנְתַתֶּ֣ם אֶת־נַחֲלָת֗וֹ לִשְׁאֵר֞וֹ הַקָּרֹ֥ב אֵלָ֛יו מִמִּשְׁפַּחְתּ֖וֹ וְיָרַ֣שׁ אֹתָ֑הּ וְֽהָ֨יְתָ֜ה לִבְנֵ֤י יִשְׂרָאֵל֙ לְחֻקַּ֣ת מִשְׁפָּ֔ט כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃{פ}
+וְאִם־אֵ֣ין אַחִים֮ לְאָבִיו֒ וּנְתַתֶּ֣ם אֶת־נַחֲלָת֗וֹ לִשְׁאֵר֞וֹ הַקָּרֹ֥ב אֵלָ֛יו מִמִּשְׁפַּחְתּ֖וֹ וְיָרַ֣שׁ אֹתָ֑הּ וְֽהָ֨יְתָ֜ה לִבְנֵ֤י יִשְׂרָאֵל֙ לְחֻקַּ֣ת מִשְׁפָּ֔ט כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -19383,7 +19383,7 @@ And you shall see it and you, too, shall be gathered to your people, as Aaron yo
 [https://torahapp.org/share/book/Numbers/r/27:14](https://torahapp.org/share/book/Numbers/r/27:14)
 
 
-כַּאֲשֶׁר֩ מְרִיתֶ֨ם פִּ֜י בְּמִדְבַּר־צִ֗ן בִּמְרִיבַת֙ הָֽעֵדָ֔ה לְהַקְדִּישֵׁ֥נִי בַמַּ֖יִם לְעֵינֵיהֶ֑ם הֵ֛ם מֵֽי־מְרִיבַ֥ת קָדֵ֖שׁ מִדְבַּר־צִֽן׃{ס}
+כַּאֲשֶׁר֩ מְרִיתֶ֨ם פִּ֜י בְּמִדְבַּר־צִ֗ן בִּמְרִיבַת֙ הָֽעֵדָ֔ה לְהַקְדִּישֵׁ֥נִי בַמַּ֖יִם לְעֵינֵיהֶ֑ם הֵ֛ם מֵֽי־מְרִיבַ֥ת קָדֵ֖שׁ מִדְבַּר־צִֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -19563,7 +19563,7 @@ And Moses did as the L-rd commanded him, and he "took" Joshua [with words, appri
 [https://torahapp.org/share/book/Numbers/r/27:23](https://torahapp.org/share/book/Numbers/r/27:23)
 
 
-וַיִּסְמֹ֧ךְ אֶת־יָדָ֛יו עָלָ֖יו וַיְצַוֵּ֑הוּ כַּאֲשֶׁ֛ר דִּבֶּ֥ר יְהֹוָ֖ה בְּיַד־מֹשֶֽׁה׃{פ}
+וַיִּסְמֹ֧ךְ אֶת־יָדָ֛יו עָלָ֖יו וַיְצַוֵּ֑הוּ כַּאֲשֶׁ֛ר דִּבֶּ֥ר יְהֹוָ֖ה בְּיַד־מֹשֶֽׁה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -19726,7 +19726,7 @@ And its [wine] libation, a fourth of a hin for the one lamb. On the holy place [
 [https://torahapp.org/share/book/Numbers/r/28:8](https://torahapp.org/share/book/Numbers/r/28:8)
 
 
-וְאֵת֙ הַכֶּ֣בֶשׂ הַשֵּׁנִ֔י תַּעֲשֶׂ֖ה בֵּ֣ין הָֽעַרְבָּ֑יִם כְּמִנְחַ֨ת הַבֹּ֤קֶר וּכְנִסְכּוֹ֙ תַּעֲשֶׂ֔ה אִשֵּׁ֛ה רֵ֥יחַ נִיחֹ֖חַ לַיהֹוָֽה׃{פ}
+וְאֵת֙ הַכֶּ֣בֶשׂ הַשֵּׁנִ֔י תַּעֲשֶׂ֖ה בֵּ֣ין הָֽעַרְבָּ֑יִם כְּמִנְחַ֨ת הַבֹּ֤קֶר וּכְנִסְכּוֹ֙ תַּעֲשֶׂ֔ה אִשֵּׁ֛ה רֵ֥יחַ נִיחֹ֖חַ לַיהֹוָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -19766,7 +19766,7 @@ And on the Sabbath day, two lambs of the first year without blemish and two tent
 [https://torahapp.org/share/book/Numbers/r/28:10](https://torahapp.org/share/book/Numbers/r/28:10)
 
 
-עֹלַ֥ת שַׁבַּ֖ת בְּשַׁבַּתּ֑וֹ עַל־עֹלַ֥ת הַתָּמִ֖יד וְנִסְכָּֽהּ׃{פ}
+עֹלַ֥ת שַׁבַּ֖ת בְּשַׁבַּתּ֑וֹ עַל־עֹלַ֥ת הַתָּמִ֖יד וְנִסְכָּֽהּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -19866,7 +19866,7 @@ And their libations: half a hin for the bullock, a third of a hin for the ram, a
 [https://torahapp.org/share/book/Numbers/r/28:15](https://torahapp.org/share/book/Numbers/r/28:15)
 
 
-וּשְׂעִ֨יר עִזִּ֥ים אֶחָ֛ד לְחַטָּ֖את לַיהֹוָ֑ה עַל־עֹלַ֧ת הַתָּמִ֛יד יֵעָשֶׂ֖ה וְנִסְכּֽוֹ׃{ס}
+וּשְׂעִ֨יר עִזִּ֥ים אֶחָ֛ד לְחַטָּ֖את לַיהֹוָ֑ה עַל־עֹלַ֧ת הַתָּמִ֛יד יֵעָשֶׂ֖ה וְנִסְכּֽוֹ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -20066,7 +20066,7 @@ As these shall you offer each day [(They are not to decrease progressively as th
 [https://torahapp.org/share/book/Numbers/r/28:25](https://torahapp.org/share/book/Numbers/r/28:25)
 
 
-וּבַיּוֹם֙ הַשְּׁבִיעִ֔י מִקְרָא־קֹ֖דֶשׁ יִהְיֶ֣ה לָכֶ֑ם כׇּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֥א תַעֲשֽׂוּ׃{ס}
+וּבַיּוֹם֙ הַשְּׁבִיעִ֔י מִקְרָא־קֹ֖דֶשׁ יִהְיֶ֣ה לָכֶ֑ם כׇּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֥א תַעֲשֽׂוּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -20186,7 +20186,7 @@ One kid of goats to atone for you.
 [https://torahapp.org/share/book/Numbers/r/28:31](https://torahapp.org/share/book/Numbers/r/28:31)
 
 
-מִלְּבַ֞ד עֹלַ֧ת הַתָּמִ֛יד וּמִנְחָת֖וֹ תַּעֲשׂ֑וּ תְּמִימִ֥ם יִהְיוּ־לָכֶ֖ם וְנִסְכֵּיהֶֽם׃{פ}
+מִלְּבַ֞ד עֹלַ֧ת הַתָּמִ֛יד וּמִנְחָת֖וֹ תַּעֲשׂ֑וּ תְּמִימִ֥ם יִהְיוּ־לָכֶ֖ם וְנִסְכֵּיהֶֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -20309,7 +20309,7 @@ And one kid of goats to atone for you.
 [https://torahapp.org/share/book/Numbers/r/29:6](https://torahapp.org/share/book/Numbers/r/29:6)
 
 
-מִלְּבַד֩ עֹלַ֨ת הַחֹ֜דֶשׁ וּמִנְחָתָ֗הּ וְעֹלַ֤ת הַתָּמִיד֙ וּמִנְחָתָ֔הּ וְנִסְכֵּיהֶ֖ם כְּמִשְׁפָּטָ֑ם לְרֵ֣יחַ נִיחֹ֔חַ אִשֶּׁ֖ה לַיהֹוָֽה׃{ס}
+מִלְּבַד֩ עֹלַ֨ת הַחֹ֜דֶשׁ וּמִנְחָתָ֗הּ וְעֹלַ֤ת הַתָּמִיד֙ וּמִנְחָתָ֔הּ וְנִסְכֵּיהֶ֖ם כְּמִשְׁפָּטָ֑ם לְרֵ֣יחַ נִיחֹ֔חַ אִשֶּׁ֖ה לַיהֹוָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -20409,7 +20409,7 @@ Issaron, issaron for the one lamb, for the seven lambs.
 [https://torahapp.org/share/book/Numbers/r/29:11](https://torahapp.org/share/book/Numbers/r/29:11)
 
 
-שְׂעִיר־עִזִּ֥ים אֶחָ֖ד חַטָּ֑את מִלְּבַ֞ד חַטַּ֤את הַכִּפֻּרִים֙ וְעֹלַ֣ת הַתָּמִ֔יד וּמִנְחָתָ֖הּ וְנִסְכֵּיהֶֽם׃{ס}
+שְׂעִיר־עִזִּ֥ים אֶחָ֖ד חַטָּ֑את מִלְּבַ֞ד חַטַּ֤את הַכִּפֻּרִים֙ וְעֹלַ֣ת הַתָּמִ֔יד וּמִנְחָתָ֖הּ וְנִסְכֵּיהֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -20509,7 +20509,7 @@ And issaron, issaron for the one lamb, for the fourteen lambs.
 [https://torahapp.org/share/book/Numbers/r/29:16](https://torahapp.org/share/book/Numbers/r/29:16)
 
 
-וּשְׂעִיר־עִזִּ֥ים אֶחָ֖ד חַטָּ֑את מִלְּבַד֙ עֹלַ֣ת הַתָּמִ֔יד מִנְחָתָ֖הּ וְנִסְכָּֽהּ׃{ס}
+וּשְׂעִיר־עִזִּ֥ים אֶחָ֖ד חַטָּ֑את מִלְּבַד֙ עֹלַ֣ת הַתָּמִ֔יד מִנְחָתָ֖הּ וְנִסְכָּֽהּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -20569,7 +20569,7 @@ And their meal-offering and their libations: for the bullocks, for the rams, and
 [https://torahapp.org/share/book/Numbers/r/29:19](https://torahapp.org/share/book/Numbers/r/29:19)
 
 
-וּשְׂעִיר־עִזִּ֥ים אֶחָ֖ד חַטָּ֑את מִלְּבַד֙ עֹלַ֣ת הַתָּמִ֔יד וּמִנְחָתָ֖הּ וְנִסְכֵּיהֶֽם׃{ס}
+וּשְׂעִיר־עִזִּ֥ים אֶחָ֖ד חַטָּ֑את מִלְּבַד֙ עֹלַ֣ת הַתָּמִ֔יד וּמִנְחָתָ֖הּ וְנִסְכֵּיהֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -20629,7 +20629,7 @@ And their meal-offering and their libations: for the bullocks, for the rams, and
 [https://torahapp.org/share/book/Numbers/r/29:22](https://torahapp.org/share/book/Numbers/r/29:22)
 
 
-וּשְׂעִ֥יר חַטָּ֖את אֶחָ֑ד מִלְּבַד֙ עֹלַ֣ת הַתָּמִ֔יד וּמִנְחָתָ֖הּ וְנִסְכָּֽהּ׃{ס}
+וּשְׂעִ֥יר חַטָּ֖את אֶחָ֑ד מִלְּבַד֙ עֹלַ֣ת הַתָּמִ֔יד וּמִנְחָתָ֖הּ וְנִסְכָּֽהּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -20689,7 +20689,7 @@ Their meal-offering and their libations: for the bullocks, for the rams, and for
 [https://torahapp.org/share/book/Numbers/r/29:25](https://torahapp.org/share/book/Numbers/r/29:25)
 
 
-וּשְׂעִיר־עִזִּ֥ים אֶחָ֖ד חַטָּ֑את מִלְּבַד֙ עֹלַ֣ת הַתָּמִ֔יד מִנְחָתָ֖הּ וְנִסְכָּֽהּ׃{ס}
+וּשְׂעִיר־עִזִּ֥ים אֶחָ֖ד חַטָּ֑את מִלְּבַד֙ עֹלַ֣ת הַתָּמִ֔יד מִנְחָתָ֖הּ וְנִסְכָּֽהּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -20749,7 +20749,7 @@ And their meal-offering and their libations: for the bullocks, for the rams, and
 [https://torahapp.org/share/book/Numbers/r/29:28](https://torahapp.org/share/book/Numbers/r/29:28)
 
 
-וּשְׂעִ֥יר חַטָּ֖את אֶחָ֑ד מִלְּבַד֙ עֹלַ֣ת הַתָּמִ֔יד וּמִנְחָתָ֖הּ וְנִסְכָּֽהּ׃{ס}
+וּשְׂעִ֥יר חַטָּ֖את אֶחָ֑ד מִלְּבַד֙ עֹלַ֣ת הַתָּמִ֔יד וּמִנְחָתָ֖הּ וְנִסְכָּֽהּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -20809,7 +20809,7 @@ And their meal-offerings and their libations: for the bullocks, for the rams, an
 [https://torahapp.org/share/book/Numbers/r/29:31](https://torahapp.org/share/book/Numbers/r/29:31)
 
 
-וּשְׂעִ֥יר חַטָּ֖את אֶחָ֑ד מִלְּבַד֙ עֹלַ֣ת הַתָּמִ֔יד מִנְחָתָ֖הּ וּנְסָכֶֽיהָ׃{ס}
+וּשְׂעִ֥יר חַטָּ֖את אֶחָ֑ד מִלְּבַד֙ עֹלַ֣ת הַתָּמִ֔יד מִנְחָתָ֖הּ וּנְסָכֶֽיהָ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -20869,7 +20869,7 @@ And their meal-offering and their libations: for the bullocks, for the rams, and
 [https://torahapp.org/share/book/Numbers/r/29:34](https://torahapp.org/share/book/Numbers/r/29:34)
 
 
-וּשְׂעִ֥יר חַטָּ֖את אֶחָ֑ד מִלְּבַד֙ עֹלַ֣ת הַתָּמִ֔יד מִנְחָתָ֖הּ וְנִסְכָּֽהּ׃{ס}
+וּשְׂעִ֥יר חַטָּ֖את אֶחָ֑ד מִלְּבַד֙ עֹלַ֣ת הַתָּמִ֔יד מִנְחָתָ֖הּ וְנִסְכָּֽהּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -20992,7 +20992,7 @@ These [fixed offerings] shall you offer to the L-rd on your festivals, aside fro
 [https://torahapp.org/share/book/Numbers/r/30:1](https://torahapp.org/share/book/Numbers/r/30:1)
 
 
-וַיֹּ֥אמֶר מֹשֶׁ֖ה אֶל־בְּנֵ֣י יִשְׂרָאֵ֑ל כְּכֹ֛ל אֲשֶׁר־צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃{פ}
+וַיֹּ֥אמֶר מֹשֶׁ֖ה אֶל־בְּנֵ֣י יִשְׂרָאֵ֑ל כְּכֹ֛ל אֲשֶׁר־צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -21232,7 +21232,7 @@ And her husband heard and was silent to her and did not constrain her, then all 
 [https://torahapp.org/share/book/Numbers/r/30:13](https://torahapp.org/share/book/Numbers/r/30:13)
 
 
-וְאִם־הָפֵר֩ יָפֵ֨ר אֹתָ֥ם׀אִישָׁהּ֮ בְּי֣וֹם שׇׁמְעוֹ֒ כׇּל־מוֹצָ֨א שְׂפָתֶ֧יהָ לִנְדָרֶ֛יהָ וּלְאִסַּ֥ר נַפְשָׁ֖הּ לֹ֣א יָק֑וּם אִישָׁ֣הּ הֲפֵרָ֔ם וַיהֹוָ֖ה יִֽסְלַֽח־לָֽהּ׃
+וְאִם־הָפֵר֩ יָפֵ֨ר אֹתָ֥ם ׀ אִישָׁהּ֮ בְּי֣וֹם שׇׁמְעוֹ֒ כׇּל־מוֹצָ֨א שְׂפָתֶ֧יהָ לִנְדָרֶ֛יהָ וּלְאִסַּ֥ר נַפְשָׁ֖הּ לֹ֣א יָק֑וּם אִישָׁ֣הּ הֲפֵרָ֔ם וַיהֹוָ֖ה יִֽסְלַֽח־לָֽהּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -21312,7 +21312,7 @@ And if he annul them after having heard [and confirmed them (even on the same da
 [https://torahapp.org/share/book/Numbers/r/30:17](https://torahapp.org/share/book/Numbers/r/30:17)
 
 
-אֵ֣לֶּה הַֽחֻקִּ֗ים אֲשֶׁ֨ר צִוָּ֤ה יְהֹוָה֙ אֶת־מֹשֶׁ֔ה בֵּ֥ין אִ֖ישׁ לְאִשְׁתּ֑וֹ בֵּֽין־אָ֣ב לְבִתּ֔וֹ בִּנְעֻרֶ֖יהָ בֵּ֥ית אָבִֽיהָ׃{פ}
+אֵ֣לֶּה הַֽחֻקִּ֗ים אֲשֶׁ֨ר צִוָּ֤ה יְהֹוָה֙ אֶת־מֹשֶׁ֔ה בֵּ֥ין אִ֖ישׁ לְאִשְׁתּ֑וֹ בֵּֽין־אָ֣ב לְבִתּ֔וֹ בִּנְעֻרֶ֖יהָ בֵּ֥ית אָבִֽיהָ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -21555,7 +21555,7 @@ And they took all of the spoil, and all of the booty, of man and of beast.
 [https://torahapp.org/share/book/Numbers/r/31:12](https://torahapp.org/share/book/Numbers/r/31:12)
 
 
-וַיָּבִ֡אוּ אֶל־מֹשֶׁה֩ וְאֶל־אֶלְעָזָ֨ר הַכֹּהֵ֜ן וְאֶל־עֲדַ֣ת בְּנֵֽי־יִשְׂרָאֵ֗ל אֶת־הַשְּׁבִ֧י וְאֶת־הַמַּלְק֛וֹחַ וְאֶת־הַשָּׁלָ֖ל אֶל־הַֽמַּחֲנֶ֑ה אֶל־עַֽרְבֹ֣ת מוֹאָ֔ב אֲשֶׁ֖ר עַל־יַרְדֵּ֥ן יְרֵחֽוֹ׃{ס}
+וַיָּבִ֡אוּ אֶל־מֹשֶׁה֩ וְאֶל־אֶלְעָזָ֨ר הַכֹּהֵ֜ן וְאֶל־עֲדַ֣ת בְּנֵֽי־יִשְׂרָאֵ֗ל אֶת־הַשְּׁבִ֧י וְאֶת־הַמַּלְק֛וֹחַ וְאֶת־הַשָּׁלָ֖ל אֶל־הַֽמַּחֲנֶ֑ה אֶל־עַֽרְבֹ֣ת מוֹאָ֔ב אֲשֶׁ֖ר עַל־יַרְדֵּ֥ן יְרֵחֽוֹ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -21695,7 +21695,7 @@ And all the little ones among the women who did not know carnal relations, keep 
 [https://torahapp.org/share/book/Numbers/r/31:19](https://torahapp.org/share/book/Numbers/r/31:19)
 
 
-וְאַתֶּ֗ם חֲנ֛וּ מִח֥וּץ לַֽמַּחֲנֶ֖ה שִׁבְעַ֣ת יָמִ֑ים כֹּל֩ הֹרֵ֨ג נֶ֜פֶשׁ וְכֹ֣ל**׀** נֹגֵ֣עַ בֶּֽחָלָ֗ל תִּֽתְחַטְּא֞וּ בַּיּ֤וֹם הַשְּׁלִישִׁי֙ וּבַיּ֣וֹם הַשְּׁבִיעִ֔י אַתֶּ֖ם וּשְׁבִיכֶֽם׃
+וְאַתֶּ֗ם חֲנ֛וּ מִח֥וּץ לַֽמַּחֲנֶ֖ה שִׁבְעַ֣ת יָמִ֑ים כֹּל֩ הֹרֵ֨ג נֶ֜פֶשׁ וְכֹ֣ל **׀** נֹגֵ֣עַ בֶּֽחָלָ֗ל תִּֽתְחַטְּא֞וּ בַּיּ֤וֹם הַשְּׁלִישִׁי֙ וּבַיּ֣וֹם הַשְּׁבִיעִ֔י אַתֶּ֖ם וּשְׁבִיכֶֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -21715,7 +21715,7 @@ And you, abide outside the camp [the azarah] seven days. Whoever has killed a ma
 [https://torahapp.org/share/book/Numbers/r/31:20](https://torahapp.org/share/book/Numbers/r/31:20)
 
 
-וְכׇל־בֶּ֧גֶד וְכׇל־כְּלִי־ע֛וֹר וְכׇל־מַעֲשֵׂ֥ה עִזִּ֖ים וְכׇל־כְּלִי־עֵ֑ץ תִּתְחַטָּֽאוּ׃{ס}
+וְכׇל־בֶּ֧גֶד וְכׇל־כְּלִי־ע֛וֹר וְכׇל־מַעֲשֵׂ֥ה עִזִּ֖ים וְכׇל־כְּלִי־עֵ֑ץ תִּתְחַטָּֽאוּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -21795,7 +21795,7 @@ Every thing that comes into the fire [to cook something in it] shall you pass th
 [https://torahapp.org/share/book/Numbers/r/31:24](https://torahapp.org/share/book/Numbers/r/31:24)
 
 
-וְכִבַּסְתֶּ֧ם בִּגְדֵיכֶ֛ם בַּיּ֥וֹם הַשְּׁבִיעִ֖י וּטְהַרְתֶּ֑ם וְאַחַ֖ר תָּבֹ֥אוּ אֶל־הַֽמַּחֲנֶֽה׃{ס}
+וְכִבַּסְתֶּ֧ם בִּגְדֵיכֶ֛ם בַּיּ֥וֹם הַשְּׁבִיעִ֖י וּטְהַרְתֶּ֑ם וְאַחַ֖ר תָּבֹ֥אוּ אֶל־הַֽמַּחֲנֶֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -21915,7 +21915,7 @@ From their half shall you take it, and you shall give it to Elazar the Cohein, t
 [https://torahapp.org/share/book/Numbers/r/31:30](https://torahapp.org/share/book/Numbers/r/31:30)
 
 
-וּמִמַּחֲצִ֨ת בְּנֵֽי־יִשְׂרָאֵ֜ל תִּקַּ֣ח**׀** אֶחָ֣ד**׀** אָחֻ֣ז מִן־הַחֲמִשִּׁ֗ים מִן־הָאָדָ֧ם מִן־הַבָּקָ֛ר מִן־הַחֲמֹרִ֥ים וּמִן־הַצֹּ֖אן מִכׇּל־הַבְּהֵמָ֑ה וְנָתַתָּ֤ה אֹתָם֙ לַלְוִיִּ֔ם שֹׁמְרֵ֕י מִשְׁמֶ֖רֶת מִשְׁכַּ֥ן יְהֹוָֽה׃
+וּמִמַּחֲצִ֨ת בְּנֵֽי־יִשְׂרָאֵ֜ל תִּקַּ֣ח **׀** אֶחָ֣ד **׀** אָחֻ֣ז מִן־הַחֲמִשִּׁ֗ים מִן־הָאָדָ֧ם מִן־הַבָּקָ֛ר מִן־הַחֲמֹרִ֥ים וּמִן־הַצֹּ֖אן מִכׇּל־הַבְּהֵמָ֑ה וְנָתַתָּ֤ה אֹתָם֙ לַלְוִיִּ֔ם שֹׁמְרֵ֕י מִשְׁמֶ֖רֶת מִשְׁכַּ֥ן יְהֹוָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -22355,7 +22355,7 @@ And Moses and Elazar the Cohein took the gold from them, all wrought articles.
 [https://torahapp.org/share/book/Numbers/r/31:52](https://torahapp.org/share/book/Numbers/r/31:52)
 
 
-וַיְהִ֣י**׀** כׇּל־זְהַ֣ב הַתְּרוּמָ֗ה אֲשֶׁ֤ר הֵרִ֙ימוּ֙ לַֽיהֹוָ֔ה שִׁשָּׁ֨ה עָשָׂ֥ר אֶ֛לֶף שְׁבַע־מֵא֥וֹת וַחֲמִשִּׁ֖ים שָׁ֑קֶל מֵאֵת֙ שָׂרֵ֣י הָֽאֲלָפִ֔ים וּמֵאֵ֖ת שָׂרֵ֥י הַמֵּאֽוֹת׃
+וַיְהִ֣י **׀** כׇּל־זְהַ֣ב הַתְּרוּמָ֗ה אֲשֶׁ֤ר הֵרִ֙ימוּ֙ לַֽיהֹוָ֔ה שִׁשָּׁ֨ה עָשָׂ֥ר אֶ֛לֶף שְׁבַע־מֵא֥וֹת וַחֲמִשִּׁ֖ים שָׁ֑קֶל מֵאֵת֙ שָׂרֵ֣י הָֽאֲלָפִ֔ים וּמֵאֵ֖ת שָׂרֵ֥י הַמֵּאֽוֹת׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -22395,7 +22395,7 @@ Each of the men of the host had taken spoils for himself.
 [https://torahapp.org/share/book/Numbers/r/31:54](https://torahapp.org/share/book/Numbers/r/31:54)
 
 
-וַיִּקַּ֨ח מֹשֶׁ֜ה וְאֶלְעָזָ֤ר הַכֹּהֵן֙ אֶת־הַזָּהָ֔ב מֵאֵ֛ת שָׂרֵ֥י הָאֲלָפִ֖ים וְהַמֵּא֑וֹת וַיָּבִ֤אוּ אֹתוֹ֙ אֶל־אֹ֣הֶל מוֹעֵ֔ד זִכָּר֥וֹן לִבְנֵֽי־יִשְׂרָאֵ֖ל לִפְנֵ֥י יְהֹוָֽה׃{פ}
+וַיִּקַּ֨ח מֹשֶׁ֜ה וְאֶלְעָזָ֤ר הַכֹּהֵן֙ אֶת־הַזָּהָ֔ב מֵאֵ֛ת שָׂרֵ֥י הָאֲלָפִ֖ים וְהַמֵּא֑וֹת וַיָּבִ֤אוּ אֹתוֹ֙ אֶל־אֹ֣הֶל מוֹעֵ֔ד זִכָּר֥וֹן לִבְנֵֽי־יִשְׂרָאֵ֖ל לִפְנֵ֥י יְהֹוָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -22418,7 +22418,7 @@ And Moses and Elazar the Cohein took the gold from the officers of the thousands
 [https://torahapp.org/share/book/Numbers/r/32:1](https://torahapp.org/share/book/Numbers/r/32:1)
 
 
-וּמִקְנֶ֣ה**׀** רַ֗ב הָיָ֞ה לִבְנֵ֧י רְאוּבֵ֛ן וְלִבְנֵי־גָ֖ד עָצ֣וּם מְאֹ֑ד וַיִּרְא֞וּ אֶת־אֶ֤רֶץ יַעְזֵר֙ וְאֶת־אֶ֣רֶץ גִּלְעָ֔ד וְהִנֵּ֥ה הַמָּק֖וֹם מְק֥וֹם מִקְנֶֽה׃
+וּמִקְנֶ֣ה **׀** רַ֗ב הָיָ֞ה לִבְנֵ֧י רְאוּבֵ֛ן וְלִבְנֵי־גָ֖ד עָצ֣וּם מְאֹ֑ד וַיִּרְא֞וּ אֶת־אֶ֤רֶץ יַעְזֵר֙ וְאֶת־אֶ֣רֶץ גִּלְעָ֔ד וְהִנֵּ֥ה הַמָּק֖וֹם מְק֥וֹם מִקְנֶֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -22478,7 +22478,7 @@ Ataroth and Divon and Yazer and Nimrah and Cheshbon and Elaleh and Sevam and Nev
 [https://torahapp.org/share/book/Numbers/r/32:4](https://torahapp.org/share/book/Numbers/r/32:4)
 
 
-הָאָ֗רֶץ אֲשֶׁ֨ר הִכָּ֤ה יְהֹוָה֙ לִפְנֵי֙ עֲדַ֣ת יִשְׂרָאֵ֔ל אֶ֥רֶץ מִקְנֶ֖ה הִ֑וא וְלַֽעֲבָדֶ֖יךָ מִקְנֶֽה׃{ס}
+הָאָ֗רֶץ אֲשֶׁ֨ר הִכָּ֤ה יְהֹוָה֙ לִפְנֵי֙ עֲדַ֣ת יִשְׂרָאֵ֔ל אֶ֥רֶץ מִקְנֶ֖ה הִ֑וא וְלַֽעֲבָדֶ֖יךָ מִקְנֶֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -22698,7 +22698,7 @@ And, behold, you have arisen in your fathers' place, a growth of sinful men, to 
 [https://torahapp.org/share/book/Numbers/r/32:15](https://torahapp.org/share/book/Numbers/r/32:15)
 
 
-כִּ֤י תְשׁוּבֻן֙ מֵֽאַחֲרָ֔יו וְיָסַ֣ף ע֔וֹד לְהַנִּיח֖וֹ בַּמִּדְבָּ֑ר וְשִֽׁחַתֶּ֖ם לְכׇל־הָעָ֥ם הַזֶּֽה׃{ס}
+כִּ֤י תְשׁוּבֻן֙ מֵֽאַחֲרָ֔יו וְיָסַ֣ף ע֔וֹד לְהַנִּיח֖וֹ בַּמִּדְבָּ֑ר וְשִֽׁחַתֶּ֖ם לְכׇל־הָעָ֥ם הַזֶּֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -22778,7 +22778,7 @@ We shall not return to our houses until the children of Israel have inherited, e
 [https://torahapp.org/share/book/Numbers/r/32:19](https://torahapp.org/share/book/Numbers/r/32:19)
 
 
-כִּ֣י לֹ֤א נִנְחַל֙ אִתָּ֔ם מֵעֵ֥בֶר לַיַּרְדֵּ֖ן וָהָ֑לְאָה כִּ֣י בָ֤אָה נַחֲלָתֵ֙נוּ֙ אֵלֵ֔ינוּ מֵעֵ֥בֶר הַיַּרְדֵּ֖ן מִזְרָֽחָה׃{פ}
+כִּ֣י לֹ֤א נִנְחַל֙ אִתָּ֔ם מֵעֵ֥בֶר לַיַּרְדֵּ֖ן וָהָ֑לְאָה כִּ֣י בָ֤אָה נַחֲלָתֵ֙נוּ֙ אֵלֵ֔ינוּ מֵעֵ֥בֶר הַיַּרְדֵּ֖ן מִזְרָֽחָה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -22978,7 +22978,7 @@ And Moses appointed over them [(to insure the fulfillment of their conditions)] 
 [https://torahapp.org/share/book/Numbers/r/32:29](https://torahapp.org/share/book/Numbers/r/32:29)
 
 
-וַיֹּ֨אמֶר מֹשֶׁ֜ה אֲלֵהֶ֗ם אִם־יַעַבְר֣וּ בְנֵי־גָ֣ד וּבְנֵי־רְאוּבֵ֣ן׀אִ֠תְּכֶ֠ם אֶֽת־הַיַּרְדֵּ֞ן כׇּל־חָל֤וּץ לַמִּלְחָמָה֙ לִפְנֵ֣י יְהֹוָ֔ה וְנִכְבְּשָׁ֥ה הָאָ֖רֶץ לִפְנֵיכֶ֑ם וּנְתַתֶּ֥ם לָהֶ֛ם אֶת־אֶ֥רֶץ הַגִּלְעָ֖ד לַאֲחֻזָּֽה׃
+וַיֹּ֨אמֶר מֹשֶׁ֜ה אֲלֵהֶ֗ם אִם־יַעַבְר֣וּ בְנֵי־גָ֣ד וּבְנֵי־רְאוּבֵ֣ן ׀ אִ֠תְּכֶ֠ם אֶֽת־הַיַּרְדֵּ֞ן כׇּל־חָל֤וּץ לַמִּלְחָמָה֙ לִפְנֵ֣י יְהֹוָ֔ה וְנִכְבְּשָׁ֥ה הָאָ֖רֶץ לִפְנֵיכֶ֑ם וּנְתַתֶּ֥ם לָהֶ֛ם אֶת־אֶ֥רֶץ הַגִּלְעָ֖ד לַאֲחֻזָּֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -23058,7 +23058,7 @@ We shall pass over armed before the L rd into the land of Canaan, and with us [i
 [https://torahapp.org/share/book/Numbers/r/32:33](https://torahapp.org/share/book/Numbers/r/32:33)
 
 
-וַיִּתֵּ֣ן לָהֶ֣ם׀מֹשֶׁ֡ה לִבְנֵי־גָד֩ וְלִבְנֵ֨י רְאוּבֵ֜ן וְלַחֲצִ֣י**׀** שֵׁ֣בֶט**׀** מְנַשֶּׁ֣ה בֶן־יוֹסֵ֗ף אֶת־מַמְלֶ֙כֶת֙ סִיחֹן֙ מֶ֣לֶךְ הָֽאֱמֹרִ֔י וְאֶ֨ת־מַמְלֶ֔כֶת ע֖וֹג מֶ֣לֶךְ הַבָּשָׁ֑ן הָאָ֗רֶץ לְעָרֶ֙יהָ֙ בִּגְבֻלֹ֔ת עָרֵ֥י הָאָ֖רֶץ סָבִֽיב׃
+וַיִּתֵּ֣ן לָהֶ֣ם ׀ מֹשֶׁ֡ה לִבְנֵי־גָד֩ וְלִבְנֵ֨י רְאוּבֵ֜ן וְלַחֲצִ֣י **׀** שֵׁ֣בֶט **׀** מְנַשֶּׁ֣ה בֶן־יוֹסֵ֗ף אֶת־מַמְלֶ֙כֶת֙ סִיחֹן֙ מֶ֣לֶךְ הָֽאֱמֹרִ֔י וְאֶ֨ת־מַמְלֶ֔כֶת ע֖וֹג מֶ֣לֶךְ הַבָּשָׁ֑ן הָאָ֗רֶץ לְעָרֶ֙יהָ֙ בִּגְבֻלֹ֔ת עָרֵ֥י הָאָ֖רֶץ סָבִֽיב׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -23238,7 +23238,7 @@ And Yair the son of Menasheh went and he took their villages (chavotheihem) and 
 [https://torahapp.org/share/book/Numbers/r/32:42](https://torahapp.org/share/book/Numbers/r/32:42)
 
 
-וְנֹ֣בַח הָלַ֔ךְ וַיִּלְכֹּ֥ד אֶת־קְנָ֖ת וְאֶת־בְּנֹתֶ֑יהָ וַיִּקְרָ֧א לָ֦הֿ נֹ֖בַח בִּשְׁמֽוֹ׃{פ}
+וְנֹ֣בַח הָלַ֔ךְ וַיִּלְכֹּ֥ד אֶת־קְנָ֖ת וְאֶת־בְּנֹתֶ֑יהָ וַיִּקְרָ֧א לָ֦הֿ נֹ֖בַח בִּשְׁמֽוֹ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -24021,7 +24021,7 @@ And Aaron the Cohein went up to Hor Hahar by the "mouth" of the L-rd, and he die
 [https://torahapp.org/share/book/Numbers/r/33:39](https://torahapp.org/share/book/Numbers/r/33:39)
 
 
-וְאַהֲרֹ֔ן בֶּן־שָׁלֹ֧שׁ וְעֶשְׂרִ֛ים וּמְאַ֖ת שָׁנָ֑ה בְּמֹת֖וֹ בְּהֹ֥ר הָהָֽר׃{ס}
+וְאַהֲרֹ֔ן בֶּן־שָׁלֹ֧שׁ וְעֶשְׂרִ֛ים וּמְאַ֖ת שָׁנָ֑ה בְּמֹת֖וֹ בְּהֹ֥ר הָהָֽר׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -24221,7 +24221,7 @@ And they journeyed from Harei Ha'avarim and they encamped in the plains of Moav 
 [https://torahapp.org/share/book/Numbers/r/33:49](https://torahapp.org/share/book/Numbers/r/33:49)
 
 
-וַיַּחֲנ֤וּ עַל־הַיַּרְדֵּן֙ מִבֵּ֣ית הַיְשִׁמֹ֔ת עַ֖ד אָבֵ֣ל הַשִּׁטִּ֑ים בְּעַֽרְבֹ֖ת מוֹאָֽב׃{ס}
+וַיַּחֲנ֤וּ עַל־הַיַּרְדֵּן֙ מִבֵּ֣ית הַיְשִׁמֹ֔ת עַ֖ד אָבֵ֣ל הַשִּׁטִּ֑ים בְּעַֽרְבֹ֖ת מוֹאָֽב׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -24361,7 +24361,7 @@ And if you do not drive out the inhabitants of the land before you, then those y
 [https://torahapp.org/share/book/Numbers/r/33:56](https://torahapp.org/share/book/Numbers/r/33:56)
 
 
-וְהָיָ֗ה כַּאֲשֶׁ֥ר דִּמִּ֛יתִי לַעֲשׂ֥וֹת לָהֶ֖ם אֶֽעֱשֶׂ֥ה לָכֶֽם׃{פ}
+וְהָיָ֗ה כַּאֲשֶׁ֥ר דִּמִּ֛יתִי לַעֲשׂ֥וֹת לָהֶ֖ם אֶֽעֱשֶׂ֥ה לָכֶֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -24664,7 +24664,7 @@ For the tribe of the sons of the Reuveni by their fathers' house, and the tribe 
 [https://torahapp.org/share/book/Numbers/r/34:15](https://torahapp.org/share/book/Numbers/r/34:15)
 
 
-שְׁנֵ֥י הַמַּטּ֖וֹת וַחֲצִ֣י הַמַּטֶּ֑ה לָקְח֣וּ נַחֲלָתָ֗ם מֵעֵ֛בֶר לְיַרְדֵּ֥ן יְרֵח֖וֹ קֵ֥דְמָה מִזְרָֽחָה׃{פ}
+שְׁנֵ֥י הַמַּטּ֖וֹת וַחֲצִ֣י הַמַּטֶּ֑ה לָקְח֣וּ נַחֲלָתָ֗ם מֵעֵ֛בֶר לְיַרְדֵּ֥ן יְרֵח֖וֹ קֵ֥דְמָה מִזְרָֽחָה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -24944,7 +24944,7 @@ And of the tribe of the sons of Naftali, the chief, Pedahel ben Amihud.
 [https://torahapp.org/share/book/Numbers/r/34:29](https://torahapp.org/share/book/Numbers/r/34:29)
 
 
-אֵ֕לֶּה אֲשֶׁ֖ר צִוָּ֣ה יְהֹוָ֑ה לְנַחֵ֥ל אֶת־בְּנֵֽי־יִשְׂרָאֵ֖ל בְּאֶ֥רֶץ כְּנָֽעַן׃{פ}
+אֵ֕לֶּה אֲשֶׁ֖ר צִוָּ֣ה יְהֹוָ֑ה לְנַחֵ֥ל אֶת־בְּנֵֽי־יִשְׂרָאֵ֖ל בְּאֶ֥רֶץ כְּנָֽעַן׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -25047,7 +25047,7 @@ And the open spaces of the cities that you give to the Levites, from the wall of
 [https://torahapp.org/share/book/Numbers/r/35:5](https://torahapp.org/share/book/Numbers/r/35:5)
 
 
-וּמַדֹּתֶ֞ם מִח֣וּץ לָעִ֗יר אֶת־פְּאַת־קֵ֣דְמָה אַלְפַּ֪יִם בָּֽאַמָּ֟ה וְאֶת־פְּאַת־נֶ֩גֶב֩ אַלְפַּ֨יִם בָּאַמָּ֜ה וְאֶת־פְּאַת־יָ֣ם**׀** אַלְפַּ֣יִם בָּֽאַמָּ֗ה וְאֵ֨ת פְּאַ֥ת צָפ֛וֹן אַלְפַּ֥יִם בָּאַמָּ֖ה וְהָעִ֣יר בַּתָּ֑וֶךְ זֶ֚ה יִהְיֶ֣ה לָהֶ֔ם מִגְרְשֵׁ֖י הֶעָרִֽים׃
+וּמַדֹּתֶ֞ם מִח֣וּץ לָעִ֗יר אֶת־פְּאַת־קֵ֣דְמָה אַלְפַּ֪יִם בָּֽאַמָּ֟ה וְאֶת־פְּאַת־נֶ֩גֶב֩ אַלְפַּ֨יִם בָּאַמָּ֜ה וְאֶת־פְּאַת־יָ֣ם **׀** אַלְפַּ֣יִם בָּֽאַמָּ֗ה וְאֵ֨ת פְּאַ֥ת צָפ֛וֹן אַלְפַּ֥יִם בָּאַמָּ֖ה וְהָעִ֣יר בַּתָּ֑וֶךְ זֶ֚ה יִהְיֶ֣ה לָהֶ֔ם מִגְרְשֵׁ֖י הֶעָרִֽים׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -25107,7 +25107,7 @@ All the cities which you shall give to the Levites: forty-eight cities, they and
 [https://torahapp.org/share/book/Numbers/r/35:8](https://torahapp.org/share/book/Numbers/r/35:8)
 
 
-וְהֶֽעָרִ֗ים אֲשֶׁ֤ר תִּתְּנוּ֙ מֵאֲחֻזַּ֣ת בְּנֵי־יִשְׂרָאֵ֔ל מֵאֵ֤ת הָרַב֙ תַּרְבּ֔וּ וּמֵאֵ֥ת הַמְעַ֖ט תַּמְעִ֑יטוּ אִ֗ישׁ כְּפִ֤י נַחֲלָתוֹ֙ אֲשֶׁ֣ר יִנְחָ֔לוּ יִתֵּ֥ן מֵעָרָ֖יו לַלְוִיִּֽם׃{פ}
+וְהֶֽעָרִ֗ים אֲשֶׁ֤ר תִּתְּנוּ֙ מֵאֲחֻזַּ֣ת בְּנֵי־יִשְׂרָאֵ֔ל מֵאֵ֤ת הָרַב֙ תַּרְבּ֔וּ וּמֵאֵ֥ת הַמְעַ֖ט תַּמְעִ֑יטוּ אִ֗ישׁ כְּפִ֤י נַחֲלָתוֹ֙ אֲשֶׁ֣ר יִנְחָ֔לוּ יִתֵּ֥ן מֵעָרָ֖יו לַלְוִיִּֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -25227,7 +25227,7 @@ And the cities which you shall provide — six cities of refuge shall there be f
 [https://torahapp.org/share/book/Numbers/r/35:14](https://torahapp.org/share/book/Numbers/r/35:14)
 
 
-אֵ֣ת**׀** שְׁלֹ֣שׁ הֶעָרִ֗ים תִּתְּנוּ֙ מֵעֵ֣בֶר לַיַּרְדֵּ֔ן וְאֵת֙ שְׁלֹ֣שׁ הֶֽעָרִ֔ים תִּתְּנ֖וּ בְּאֶ֣רֶץ כְּנָ֑עַן עָרֵ֥י מִקְלָ֖ט תִּהְיֶֽינָה׃
+אֵ֣ת **׀** שְׁלֹ֣שׁ הֶעָרִ֗ים תִּתְּנוּ֙ מֵעֵ֣בֶר לַיַּרְדֵּ֔ן וְאֵת֙ שְׁלֹ֣שׁ הֶֽעָרִ֔ים תִּתְּנ֖וּ בְּאֶ֣רֶץ כְּנָ֑עַן עָרֵ֥י מִקְלָ֖ט תִּהְיֶֽינָה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -25267,7 +25267,7 @@ For the children of Israel and for the sojourner and for the dweller in their mi
 [https://torahapp.org/share/book/Numbers/r/35:16](https://torahapp.org/share/book/Numbers/r/35:16)
 
 
-וְאִם־בִּכְלִ֨י בַרְזֶ֧ל׀הִכָּ֛הוּ וַיָּמֹ֖ת רֹצֵ֣חַֽ ה֑וּא מ֥וֹת יוּמַ֖ת הָרֹצֵֽחַ׃
+וְאִם־בִּכְלִ֨י בַרְזֶ֧ל ׀ הִכָּ֛הוּ וַיָּמֹ֖ת רֹצֵ֣חַֽ ה֑וּא מ֥וֹת יוּמַ֖ת הָרֹצֵֽחַ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -25627,7 +25627,7 @@ And you shall not convict the land in which you are. For the blood convicts the 
 [https://torahapp.org/share/book/Numbers/r/35:34](https://torahapp.org/share/book/Numbers/r/35:34)
 
 
-וְלֹ֧א תְטַמֵּ֣א אֶת־הָאָ֗רֶץ אֲשֶׁ֤ר אַתֶּם֙ יֹשְׁבִ֣ים בָּ֔הּ אֲשֶׁ֥ר אֲנִ֖י שֹׁכֵ֣ן בְּתוֹכָ֑הּ כִּ֚י אֲנִ֣י יְהֹוָ֔ה שֹׁכֵ֕ן בְּת֖וֹךְ בְּנֵ֥י יִשְׂרָאֵֽל׃{פ}
+וְלֹ֧א תְטַמֵּ֣א אֶת־הָאָ֗רֶץ אֲשֶׁ֤ר אַתֶּם֙ יֹשְׁבִ֣ים בָּ֔הּ אֲשֶׁ֥ר אֲנִ֖י שֹׁכֵ֣ן בְּתוֹכָ֑הּ כִּ֚י אֲנִ֣י יְהֹוָ֔ה שֹׁכֵ֕ן בְּת֖וֹךְ בְּנֵ֥י יִשְׂרָאֵֽל׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**

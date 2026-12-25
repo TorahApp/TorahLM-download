@@ -2541,7 +2541,7 @@ The Gemara challenges: **But retraction itself is** also applicable **with regar
 **מַתְנִי׳** כׇּל גֵּט שֶׁיֵּשׁ עָלָיו עֵד כּוּתִי – פָּסוּל, חוּץ מִגִּיטֵּי נָשִׁים וְשִׁחְרוּרֵי עֲבָדִים. מַעֲשֶׂה שֶׁהֵבִיאוּ לִפְנֵי רַבָּן גַּמְלִיאֵל לִכְפַר עוֹתְנַאי גֵּט אִשָּׁה, וְהָיוּ עֵדָיו עֵדֵי כוּתִים, וְהִכְשִׁיר.
 
 
-**MISHNA:** **Any document that has a Samaritan witness** signed **on it is invalid, except for bills of divorce and** bills **of manumission. An incident** occurred in **which they brought a bill of divorce before Rabban Gamliel in the village of Otnai, and its witnesses were Samaritan witnesses, and he deemed it valid.**
+**MISHNA: Any document that has a Samaritan witness** signed **on it is invalid, except for bills of divorce and** bills **of manumission. An incident** occurred in **which they brought a bill of divorce before Rabban Gamliel in the village of Otnai, and its witnesses were Samaritan witnesses, and he deemed it valid.**
 
 
 ###### Gittin 10a:6
@@ -3615,7 +3615,7 @@ The Gemara raises a difficulty: **On the contrary,** by emancipating him the mas
 **גְּמָ׳** אָמַר רַב יִצְחָק בַּר שְׁמוּאֵל בַּר מָרְתָּא מִשְּׁמֵיהּ דְרַב: וְהוּא שֶׁצְּבוּרִין וּמוּנָּחִין בְּקֶרֶן זָוִית.
 
 
-**GEMARA:** **Rav Yitzḥak bar Shmuel bar Marta says in the name of Rav: And this** ruling, that one gives the one hundred dinars after the death of the owner, is the *halakha* only **when** those dinars **are piled up and placed in a corner** at the time of the command.
+**GEMARA: Rav Yitzḥak bar Shmuel bar Marta says in the name of Rav: And this** ruling, that one gives the one hundred dinars after the death of the owner, is the *halakha* only **when** those dinars **are piled up and placed in a corner** at the time of the command.
 
 
 ###### Gittin 13a:7
@@ -4912,7 +4912,7 @@ The mishna explains the ruling of Rabbi Shimon: **As Rabbi Shimon would say: All
 **גְּמָ׳** אִיתְּמַר: מִפְּנֵי מָה תִּיקְּנוּ זְמַן בְּגִיטִּין? רַבִּי יוֹחָנָן אָמַר: מִשּׁוּם בַּת אֲחוֹתוֹ.
 
 
-**GEMARA:** **It was stated** that the *amora’im* disagreed with regard to the following question: **For what** reason **did** the Sages **institute** the writing of **a date on bills of divorce?** Why must the date be written if this document is not intended to be used to collect money? **Rabbi Yoḥanan says: Due to the daughter of his sister.** The Sages were concerned that a man may claim that his divorce occurred earlier than it actually did. For example, if one was married to his niece, and she committed adultery, he may nevertheless desire to protect her judicial sanction and claim that they were already divorced at the time of her infidelity. In order to prevent this from happening, the Sages instituted an ordinance that bills of divorce must be dated.
+**GEMARA: It was stated** that the *amora’im* disagreed with regard to the following question: **For what** reason **did** the Sages **institute** the writing of **a date on bills of divorce?** Why must the date be written if this document is not intended to be used to collect money? **Rabbi Yoḥanan says: Due to the daughter of his sister.** The Sages were concerned that a man may claim that his divorce occurred earlier than it actually did. For example, if one was married to his niece, and she committed adultery, he may nevertheless desire to protect her judicial sanction and claim that they were already divorced at the time of her infidelity. In order to prevent this from happening, the Sages instituted an ordinance that bills of divorce must be dated.
 
 
 ###### Gittin 17a:12
@@ -5386,7 +5386,7 @@ The Gemara challenges: **But didn’t Rabbi Yoḥanan say: Two** of them functio
 **מַתְנִי׳** בַּכֹּל כּוֹתְבִים – בִּדְיוֹ, בְּסַם, בְּסִיקְרָא, וּבְקוֹמוֹס, וּבְקַנְקַנְתּוֹם, וּבְכׇל דָּבָר שֶׁהוּא שֶׁל קַיָּימָא. אֵין כּוֹתְבִין לֹא בְּמַשְׁקִין, וְלֹא בְּמֵי פֵירוֹת, וְלֹא בְּכׇל דָּבָר שֶׁאֵינוֹ מִתְקַיֵּים.
 
 
-**MISHNA:** **One may write** a bill of divorce **with any** material that can be used for writing: **With *deyo*, with paint [*sam*], with *sikra*, with *komos*, with *kankantom* or with anything that** produces **permanent** writing. However, **one may not write with** other **liquids, nor with fruit juice, nor with anything** that does **not** produce **permanent** writing.
+**MISHNA: One may write** a bill of divorce **with any** material that can be used for writing: **With *deyo*, with paint [*sam*], with *sikra*, with *komos*, with *kankantom* or with anything that** produces **permanent** writing. However, **one may not write with** other **liquids, nor with fruit juice, nor with anything** that does **not** produce **permanent** writing.
 
 
 ###### Gittin 19a:5
@@ -6424,7 +6424,7 @@ The Gemara asks: **And the other** *tanna*, Rabbi Yosei HaGelili, from where doe
 **מַתְנִי׳** אֵין כּוֹתְבִין בִּמְחוּבָּר לַקַּרְקַע. כְּתָבוֹ בִּמְחוּבָּר, תְּלָשׁוֹ וַחֲתָמוֹ וּנְתָנוֹ לָהּ – כָּשֵׁר. רַבִּי יְהוּדָה פּוֹסֵל, עַד שֶׁתְּהֵא כְּתִיבָתוֹ וַחֲתִימָתוֹ בְּתָלוּשׁ.
 
 
-**MISHNA:** **One may not write** a bill of divorce **on** anything that is **attached to the ground.** If **one wrote it on** something that was **attached** to the ground, and afterward he **detached it, signed it, and gave it to her,** then it is **valid. Rabbi Yehuda deems** a bill of divorce **invalid unless its writing and its signing** were performed when it was already **detached.**
+**MISHNA: One may not write** a bill of divorce **on** anything that is **attached to the ground.** If **one wrote it on** something that was **attached** to the ground, and afterward he **detached it, signed it, and gave it to her,** then it is **valid. Rabbi Yehuda deems** a bill of divorce **invalid unless its writing and its signing** were performed when it was already **detached.**
 
 
 ###### Gittin 21b:11
@@ -6782,7 +6782,7 @@ The mishna taught that **the Rabbis deem valid** bills of divorce that were writ
 **מַתְנִי׳** הַכֹּל כְּשֵׁרִין לִכְתּוֹב אֶת הַגֵּט, אֲפִילּוּ חֵרֵשׁ, שׁוֹטֶה וְקָטָן. הָאִשָּׁה כּוֹתֶבֶת אֶת גִּיטָּהּ, וְהָאִישׁ כּוֹתֵב אֶת שׁוֹבָרוֹ. שֶׁאֵין קִיּוּם הַגֵּט אֶלָּא בְּחוֹתְמָיו.
 
 
-**MISHNA:** **Anyone is qualified to write a bill of divorce, even a deaf-mute, an imbecile, or a minor.** Additionally, **a woman may write her** own **bill of divorce** and give it to her husband so that he can present it to her. **And a man may write his** own **receipt,** which must be given to him by the woman to confirm that he has paid her the value of her marriage contract. This is because **the ratification of a bill of divorce is only through its signatories,** and it is irrelevant who wrote it.
+**MISHNA: Anyone is qualified to write a bill of divorce, even a deaf-mute, an imbecile, or a minor.** Additionally, **a woman may write her** own **bill of divorce** and give it to her husband so that he can present it to her. **And a man may write his** own **receipt,** which must be given to him by the woman to confirm that he has paid her the value of her marriage contract. This is because **the ratification of a bill of divorce is only through its signatories,** and it is irrelevant who wrote it.
 
 
 ###### Gittin 22b:7
@@ -6939,7 +6939,7 @@ The Gemara asks: **But didn’t Rabba bar bar Ḥana say** earlier that **Rabbi 
 **מַתְנִי׳** הַכֹּל כְּשֵׁרִין לְהָבִיא אֶת הַגֵּט, חוּץ מֵחֵרֵשׁ, שׁוֹטֶה, וְקָטָן, וְסוֹמֵא, וְגוֹי.
 
 
-**MISHNA:** **Anyone is fit** to serve as an agent **to bring a bill of divorce** to a woman **except for a deaf-mute, an imbecile, or a minor, or a blind person, or a gentile.**
+**MISHNA: Anyone is fit** to serve as an agent **to bring a bill of divorce** to a woman **except for a deaf-mute, an imbecile, or a minor, or a blind person, or a gentile.**
 
 
 ###### Gittin 23a:14
@@ -7382,7 +7382,7 @@ The Gemara answers: According to this opinion, the mishna should be explained as
 **כׇּל גֵּט** שֶׁנִּכְתַּב שֶׁלֹּא לְשׁוּם אִשָּׁה, פָּסוּל. כֵּיצַד, הָיָה עוֹבֵר בַּשּׁוּק וְשָׁמַע קוֹל סוֹפְרִים מַקְרִין: ״אִישׁ פְּלוֹנִי מְגָרֵשׁ אֶת פְּלוֹנִית מִמָּקוֹם פְּלוֹנִי״, וְאָמַר: זֶה שְׁמִי וְזֶה שֵׁם אִשְׁתִּי; פָּסוּל לְגָרֵשׁ בּוֹ.
 
 
-**MISHNA:** **Any bill of divorce that was not written for the sake of** a specific **woman** is **invalid. How so?** In a case of a man who **was passing through the marketplace and heard the sound of scribes** who write bills of divorce **dictating** the text to their students: The **man so-and-so divorces so-and-so from the place** of **such and such; and** the man **said: This is my name and that is the name of my wife,** and he wishes to use this bill for his divorce, this bill is **unfit** for him **to divorce** his wife **with it,** as it was not written for the sake of any woman.
+**MISHNA: Any bill of divorce that was not written for the sake of** a specific **woman** is **invalid. How so?** In a case of a man who **was passing through the marketplace and heard the sound of scribes** who write bills of divorce **dictating** the text to their students: The **man so-and-so divorces so-and-so from the place** of **such and such; and** the man **said: This is my name and that is the name of my wife,** and he wishes to use this bill for his divorce, this bill is **unfit** for him **to divorce** his wife **with it,** as it was not written for the sake of any woman.
 
 
 ###### Gittin 24a:17
@@ -7900,7 +7900,7 @@ If the scribe writes the standard part of **documents of sale** of land, **he mu
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: צָרִיךְ שֶׁיַּנִּיחַ אַף מְקוֹם ״הֲרֵי אַתְּ מוּתֶּרֶת לְכׇל אָדָם״; וְרַבִּי אֶלְעָזָר הִיא, דְּאָמַר: עֵדֵי מְסִירָה כָּרְתִי, וּבָעֵינַן כְּתִיבָה לִשְׁמָהּ.
 
 
-**GEMARA:** **Rav Yehuda says** that **Shmuel says:** One writing a bill of divorce in advance **must also leave** the **place** on the standard portion of the bill of divorce to write the essential phrase **of: You are hereby permitted to** marry **any man. And** the unattributed opinion of the mishna **is** the opinion of **Rabbi Elazar, who says: Witnesses of the transmission** of the bill of divorce **effect** the divorce, **and we require** the **writing** of the essential part of the bill of divorce to be **for her sake.** If one holds the other opinion, that signatory witnesses on the bill of divorce effect the divorce, then the words “And he writes for her” are referring to the signing of the bill of divorce, and the writing itself need not be done for her sake.
+**GEMARA: Rav Yehuda says** that **Shmuel says:** One writing a bill of divorce in advance **must also leave** the **place** on the standard portion of the bill of divorce to write the essential phrase **of: You are hereby permitted to** marry **any man. And** the unattributed opinion of the mishna **is** the opinion of **Rabbi Elazar, who says: Witnesses of the transmission** of the bill of divorce **effect** the divorce, **and we require** the **writing** of the essential part of the bill of divorce to be **for her sake.** If one holds the other opinion, that signatory witnesses on the bill of divorce effect the divorce, then the words “And he writes for her” are referring to the signing of the bill of divorce, and the writing itself need not be done for her sake.
 
 
 ###### Gittin 26a:9
@@ -8473,7 +8473,7 @@ Similarly, with regard to **an Israelite woman who is married to a priest** and 
 **גְּמָ׳** אָמַר רָבָא: לֹא שָׁנוּ אֶלָּא זָקֵן שֶׁלֹּא הִגִּיעַ לִגְבוּרוֹת; וְחוֹלֶה – שֶׁרוֹב חוֹלִים לְחַיִּים; אֲבָל זָקֵן שֶׁהִגִּיעַ לִגְבוּרוֹת, וְגוֹסֵס – שֶׁרוֹב גּוֹסְסִין לְמִיתָה; לָא.
 
 
-**GEMARA:** **Rava says: They taught** that this presumptive status exists **only** concerning **an elderly man who has not reached** his years of **strength,** i.e., the age of eighty, **and** an ordinary **sick person, as** the **majority of sick** people continue **to live** and recover from their illnesses. **But** if the husband was **an elderly man who had reached** his years of **strength, or** if he was **moribund,** then, **as the majority of moribund** people proceed **to die,** he does **not** have this presumptive status.
+**GEMARA: Rava says: They taught** that this presumptive status exists **only** concerning **an elderly man who has not reached** his years of **strength,** i.e., the age of eighty, **and** an ordinary **sick person, as** the **majority of sick** people continue **to live** and recover from their illnesses. **But** if the husband was **an elderly man who had reached** his years of **strength, or** if he was **moribund,** then, **as the majority of moribund** people proceed **to die,** he does **not** have this presumptive status.
 
 
 ###### Gittin 28a:8
@@ -8674,7 +8674,7 @@ Noting that the mishna states the same *halakha*, that the presumption is that o
 **מַתְנִי׳** שְׁלֹשָׁה דְּבָרִים אָמַר רַבִּי אֶלְעָזָר בֶּן פַּרְטָא לִפְנֵי חֲכָמִים, וְקִיְּימוּ אֶת דְּבָרָיו: עַל עִיר שֶׁהִקִּיפָהּ כַּרְקוֹם, וְעַל הַסְּפִינָה הַמּוּטְרֶפֶת בַּיָּם, וְעַל הַיּוֹצֵא לִידּוֹן – שֶׁהֵן בְּחֶזְקַת קַיָּימִין.
 
 
-**MISHNA:** **Rabbi Elazar ben Perata said three statements before the Sages** as testimony from previous generations, **and they upheld his statements:** He spoke **concerning** the residents of **a town that was surrounded** by **a camp of besiegers [*karkom*]; and concerning the** travelers in **a ship that is cast about in the sea; and concerning one who is going out to be judged** in a capital case; **that they are** all **presumed to be alive.**
+**MISHNA: Rabbi Elazar ben Perata said three statements before the Sages** as testimony from previous generations, **and they upheld his statements:** He spoke **concerning** the residents of **a town that was surrounded** by **a camp of besiegers [*karkom*]; and concerning the** travelers in **a ship that is cast about in the sea; and concerning one who is going out to be judged** in a capital case; **that they are** all **presumed to be alive.**
 
 
 ###### Gittin 28b:8
@@ -8696,7 +8696,7 @@ Noting that the mishna states the same *halakha*, that the presumption is that o
 **גְּמָ׳** אָמַר רַב יוֹסֵף: לֹא שָׁנוּ אֶלָּא בְּבֵית דִּין שֶׁל יִשְׂרָאֵל; אֲבָל בְּבֵית דִּין שֶׁל אוּמּוֹת הָעוֹלָם, כֵּיוָן דִּגְמִיר לֵיהּ דִּינָא לִקְטָלָא – מִיקְטָל קָטְלִי לֵיהּ.
 
 
-**GEMARA:** **Rav Yosef says: They taught** that one applies the stringencies of the living **only** to one who is being taken to be executed **in a Jewish court,** where even once he is being taken to be executed, he will be released if the court finds evidence for his innocence; **but in a court of the nations of the world, once he is sentenced to death, he is killed** in any case. Therefore, he should be considered as a dead man in every regard.
+**GEMARA: Rav Yosef says: They taught** that one applies the stringencies of the living **only** to one who is being taken to be executed **in a Jewish court,** where even once he is being taken to be executed, he will be released if the court finds evidence for his innocence; **but in a court of the nations of the world, once he is sentenced to death, he is killed** in any case. Therefore, he should be considered as a dead man in every regard.
 
 
 ###### Gittin 28b:10
@@ -8875,7 +8875,7 @@ The Gemara answers: **Actually,** it can be explained that he **actually died, a
 **גְּמָ׳** אָמַר רַב כָּהֲנָא: ״חָלָה״ תְּנַן. פְּשִׁיטָא, ״חָלָה״ קָתָנֵי! מַהוּ דְּתֵימָא הוּא הַדִּין אַף עַל גַּב דְּלָא חָלָה, וְהַאי דְּקָתָנֵי ״חָלָה״ אוֹרְחָא דְּמִילְּתָא קָתָנֵי; קָא מַשְׁמַע לַן.
 
 
-**GEMARA:** **Rav Kahana said: We learned** in the mishna that the agent **became sick;** otherwise, he may not appoint a second agent. The Gemara asks: This **is obvious, as** the mishna **teaches** explicitly that the agent **became sick.** The Gemara answers: **Lest you say** that **the same is true,** i.e., that he may transfer the bill of divorce to another agent, **even though** the agent **did not become sick, and** the reason **that** the mishna **teaches** specifically that **he became sick** is that the mishna **teaches the matter in the manner in which it** typically occurs, as an agent typically fulfills his agency, barring unavoidable circumstances, therefore, Rav Kahana **teaches us** that an agent may appoint another agent only when he becomes sick.
+**GEMARA: Rav Kahana said: We learned** in the mishna that the agent **became sick;** otherwise, he may not appoint a second agent. The Gemara asks: This **is obvious, as** the mishna **teaches** explicitly that the agent **became sick.** The Gemara answers: **Lest you say** that **the same is true,** i.e., that he may transfer the bill of divorce to another agent, **even though** the agent **did not become sick, and** the reason **that** the mishna **teaches** specifically that **he became sick** is that the mishna **teaches the matter in the manner in which it** typically occurs, as an agent typically fulfills his agency, barring unavoidable circumstances, therefore, Rav Kahana **teaches us** that an agent may appoint another agent only when he becomes sick.
 
 
 ###### Gittin 29a:10
@@ -9021,7 +9021,7 @@ The Gemara elaborates: **Everyone** agrees that **when** it happens **that** the
 **גְּמָ׳** אֲמַרוּ לֵיהּ רַבָּנַן לַאֲבִימִי בְּרֵיהּ דְּרַבִּי אֲבָהוּ: בָּעֵי מִינֵּיהּ מֵרַבִּי אֲבָהו,ּ שָׁלִיחַ דְּשָׁלִיחַ מְשַׁוֵּי שָׁלִיחַ, אוֹ לָא? אֲמַר לְהוּ: הָא לָא תִּיבְּעֵי לְכוּ, מִדְּקָתָנֵי ״אֵין הַשָּׁלִיחַ הָאַחֲרוֹן״, מִכְלָל דִּמְשַׁוֵּי שָׁלִיחַ;
 
 
-**GEMARA:** **The Sages said to Avimei, son of Rabbi Abbahu: Raise** the following **dilemma before** your father, **Rabbi Abbahu: Can an agent of** the first **agent** also **appoint** another **agent, or not? He said to them: You should not raise this dilemma. From** the fact **that** the mishna **teaches: The final agent does not** need to say, as opposed to: The second agent does not need to say, it can be seen **by inference that** the second agent **can appoint an agent,** resulting in the existence of a final agent, not just a second agent.
+**GEMARA: The Sages said to Avimei, son of Rabbi Abbahu: Raise** the following **dilemma before** your father, **Rabbi Abbahu: Can an agent of** the first **agent** also **appoint** another **agent, or not? He said to them: You should not raise this dilemma. From** the fact **that** the mishna **teaches: The final agent does not** need to say, as opposed to: The second agent does not need to say, it can be seen **by inference that** the second agent **can appoint an agent,** resulting in the existence of a final agent, not just a second agent.
 
 
 ###### Gittin 29b:4
@@ -10522,7 +10522,7 @@ The Gemara states several conclusions: **And the *halakha* is in accordance with
 **מַתְנִי׳** בָּרִאשׁוֹנָה הָיָה מְשַׁנֶּה שְׁמוֹ וּשְׁמָהּ, שֵׁם עִירוֹ וְשֵׁם עִירָהּ. הִתְקִין רַבָּן גַּמְלִיאֵל הַזָּקֵן שֶׁיְּהֵא כּוֹתֵב: ״אִישׁ פְּלוֹנִי וְכׇל שׁוּם שֶׁיֵּשׁ לוֹ״, ״אִשָּׁה פְּלוֹנִית וְכׇל שׁוּם שֶׁיֵּשׁ לָהּ״ – מִפְּנֵי תִּיקּוּן הָעוֹלָם.
 
 
-**MISHNA:** **Initially,** the husband **would change his name and her name,** from the names by which they were known where they formerly lived to the names by which they were known where the bill of divorce was written, and write **the name of his city and the name of her city.** One was not required to list all of the names by which the husband and the wife were known, but only the names in the place where the bill of divorce was being written. **Rabban Gamliel the Elder instituted that** the scribe **should write** in the bill of divorce: The **man so-and-so, and any** other **name that he has,** and: The **woman so-and-so, and any** other **name that she has.** The reason for this ordinance was **for the betterment of the world,** as perhaps the people of a different city would not recognize the name written in the bill of divorce, and would claim that this bill of divorce does not belong to her.
+**MISHNA: Initially,** the husband **would change his name and her name,** from the names by which they were known where they formerly lived to the names by which they were known where the bill of divorce was written, and write **the name of his city and the name of her city.** One was not required to list all of the names by which the husband and the wife were known, but only the names in the place where the bill of divorce was being written. **Rabban Gamliel the Elder instituted that** the scribe **should write** in the bill of divorce: The **man so-and-so, and any** other **name that he has,** and: The **woman so-and-so, and any** other **name that she has.** The reason for this ordinance was **for the betterment of the world,** as perhaps the people of a different city would not recognize the name written in the bill of divorce, and would claim that this bill of divorce does not belong to her.
 
 
 ###### Gittin 34b:3
@@ -10533,7 +10533,7 @@ The Gemara states several conclusions: **And the *halakha* is in accordance with
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל, שְׁלַחוּ לֵיהּ בְּנֵי מְדִינַת הַיָּם לְרַבָּן גַּמְלִיאֵל: בְּנֵי אָדָם הַבָּאִים מִשָּׁם לְכָאן, שְׁמוֹ יוֹסֵף – וְקוֹרְאִין לוֹ יוֹחָנָן; יוֹחָנָן – וְקוֹרְאִין לוֹ יוֹסֵף, הֵיאַךְ מְגָרְשִׁין נְשׁוֹתֵיהֶן? עָמַד רַבָּן גַּמְלִיאֵל, וְהִתְקִין שֶׁיְּהוּ כּוֹתְבִין: ״אִישׁ פְּלוֹנִי וְכׇל שׁוּם שֶׁיֵּשׁ לוֹ״, ״אִשָּׁה פְּלוֹנִית וְכׇל שׁוּם שֶׁיֵּשׁ לָהּ״ – מִפְּנֵי תִּיקּוּן הָעוֹלָם. אָמַר רַב אָשֵׁי: וְהוּא דְּאִתַּחְזַק בִּתְרֵי שְׁמֵי. אֲמַר לֵיהּ רַבִּי אַבָּא לְרַב אָשֵׁי: רַבִּי מָרִי וְרַבִּי אֶלְעָזָר קָיְימִי כְּווֹתָךְ.
 
 
-**GEMARA:** **Rav Yehuda says** that **Shmuel says: The residents of a country overseas sent** an inquiry **to Rabban Gamliel:** With regard to **people who come from there,** Eretz Yisrael, **to here,** for example, someone **whose name is Yosef but** here **they call him Yoḥanan,** or someone whose name is **Yoḥanan, but** here **they call him Yosef, how do they** write bills of divorce to effectively **divorce their wives? Rabban Gamliel arose and instituted that they should write:** The **man so-and-so, and any** other **name that he has,** the **woman so-and-so, and any** other **name that she has, for the betterment of the world. Rav Ashi said: And this** applies only **when he is known by two names. Rabbi Abba said to Rav Ashi: Rabbi Mari and Rabbi Elazar hold in accordance with your** opinion.
+**GEMARA: Rav Yehuda says** that **Shmuel says: The residents of a country overseas sent** an inquiry **to Rabban Gamliel:** With regard to **people who come from there,** Eretz Yisrael, **to here,** for example, someone **whose name is Yosef but** here **they call him Yoḥanan,** or someone whose name is **Yoḥanan, but** here **they call him Yosef, how do they** write bills of divorce to effectively **divorce their wives? Rabban Gamliel arose and instituted that they should write:** The **man so-and-so, and any** other **name that he has,** the **woman so-and-so, and any** other **name that she has, for the betterment of the world. Rav Ashi said: And this** applies only **when he is known by two names. Rabbi Abba said to Rav Ashi: Rabbi Mari and Rabbi Elazar hold in accordance with your** opinion.
 
 
 ###### Gittin 34b:4
@@ -10577,7 +10577,7 @@ The Gemara relates: There was **a certain** woman **who** many people **called M
 **מַתְנִי׳** אֵין אַלְמָנָה נִפְרַעַת מִנִּכְסֵי יְתוֹמִים, אֶלָּא בִּשְׁבוּעָה. נִמְנְעוּ מִלְּהַשְׁבִּיעָהּ; הִתְקִין רַבָּן גַּמְלִיאֵל הַזָּקֵן, שֶׁתְּהֵא נוֹדֶרֶת לַיְּתוֹמִים כֹּל מַה שֶּׁיִּרְצוּ, וְגוֹבָה כְּתוּבָּתָהּ.
 
 
-**MISHNA:** **A widow can collect** payment of her marriage contract **from the property of orphans only by** means of **an oath** that she did not receive any part of the payment of the marriage contract during her husband’s lifetime. The mishna relates: The courts **refrained from administering an oath to her,** leaving the widow unable to collect payment of her marriage contract. **Rabban Gamliel the Elder instituted that she should take, for** the benefit of **the orphans, any vow that** the orphans **wished** to administer to her, e.g., that all produce will become prohibited to her if she received any payment of her marriage contract, **and** after stating this vow, she **collects** payment of **her marriage contract.**
+**MISHNA: A widow can collect** payment of her marriage contract **from the property of orphans only by** means of **an oath** that she did not receive any part of the payment of the marriage contract during her husband’s lifetime. The mishna relates: The courts **refrained from administering an oath to her,** leaving the widow unable to collect payment of her marriage contract. **Rabban Gamliel the Elder instituted that she should take, for** the benefit of **the orphans, any vow that** the orphans **wished** to administer to her, e.g., that all produce will become prohibited to her if she received any payment of her marriage contract, **and** after stating this vow, she **collects** payment of **her marriage contract.**
 
 
 ###### Gittin 34b:8
@@ -11530,7 +11530,7 @@ The Gemara answers: It **is** a dispute between ***tanna’im*, as it is taught*
 **גְּמָ׳** בְּמַאי עָסְקִינַן? אִילֵימָא לִפְנֵי יֵאוּשׁ, לְשׁוּם בֶּן חוֹרִין – אַמַּאי לָא יִשְׁתַּעְבֵּד? אֶלָּא לְאַחַר יֵאוּשׁ, לְשׁוּם עֶבֶד – אַמַּאי יִשְׁתַּעְבֵּד?
 
 
-**GEMARA:** **With what are we dealing? If we say** that the slave was redeemed **before** the first owner reached a state of **despairing** with regard to recovering the slave, then even if he was redeemed **to be a freeman,** he should still belong to his first owner; **why** would the mishna state that **he will not be a slave? Rather,** we might say that the slave was redeemed **after** the **despairing** of the first owner. Then, even if he was redeemed **to be a slave, why will he be a slave?** After his owner despairs of recovering him, he becomes ownerless property and consequently acquires his own freedom.
+**GEMARA: With what are we dealing? If we say** that the slave was redeemed **before** the first owner reached a state of **despairing** with regard to recovering the slave, then even if he was redeemed **to be a freeman,** he should still belong to his first owner; **why** would the mishna state that **he will not be a slave? Rather,** we might say that the slave was redeemed **after** the **despairing** of the first owner. Then, even if he was redeemed **to be a slave, why will he be a slave?** After his owner despairs of recovering him, he becomes ownerless property and consequently acquires his own freedom.
 
 
 ###### Gittin 37b:11
@@ -12896,7 +12896,7 @@ It **is taught** in **another** *baraita* (*Tosefta*, *Ketubot* 12:3): In the ca
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַמְשַׁחְרֵר חֲצִי עַבְדּוֹ, רַבִּי אוֹמֵר: קָנָה, וַחֲכָמִים אוֹמְרִים: לֹא קָנָה.
 
 
-**GEMARA:** **The Sages taught:** With regard to a master **who emancipates** only **half of his slave, Rabbi** Yehuda HaNasi **says: He** has **acquired** himself, i.e., the transaction is complete and half of the slave is emancipated, **and the Rabbis say: He** has **not acquired** himself.
+**GEMARA: The Sages taught:** With regard to a master **who emancipates** only **half of his slave, Rabbi** Yehuda HaNasi **says: He** has **acquired** himself, i.e., the transaction is complete and half of the slave is emancipated, **and the Rabbis say: He** has **not acquired** himself.
 
 
 ###### Gittin 41b:3
@@ -13755,7 +13755,7 @@ Rav Sheshet questions his own statement: **But can a Canaanite maidservant be be
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַמּוֹכֵר עַבְדּוֹ לַגּוֹיִם – יָצָא לְחֵירוּת, וְצָרִיךְ גֵּט שִׁחְרוּר מֵרַבּוֹ רִאשׁוֹן. אָמַר רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל: בַּמֶּה דְּבָרִים אֲמוּרִים – שֶׁלֹּא כָּתַב עָלָיו אוֹנוֹ, אֲבָל כָּתַב עָלָיו אוֹנוֹ – זֶהוּ שִׁחְרוּרוֹ.
 
 
-**GEMARA:** **The Sages taught** (*Tosefta*, *Avoda Zara* 3:16): In a case of **one who sells his slave to gentiles,** the slave **is emancipated, but** nevertheless **requires a bill of manumission from his first master. Rabban Shimon ben Gamliel said: In what** case **is this statement said? When** the master **did not write a document for him, but** if **he wrote a document for him,** then **this is his emancipation** and he does not require a bill of manumission.
+**GEMARA: The Sages taught** (*Tosefta*, *Avoda Zara* 3:16): In a case of **one who sells his slave to gentiles,** the slave **is emancipated, but** nevertheless **requires a bill of manumission from his first master. Rabban Shimon ben Gamliel said: In what** case **is this statement said? When** the master **did not write a document for him, but** if **he wrote a document for him,** then **this is his emancipation** and he does not require a bill of manumission.
 
 
 ###### Gittin 43b:9
@@ -14380,7 +14380,7 @@ The Gemara relates that **Abaye lost a donkey** among the Samaritans in **Bei Ku
 **מַתְנִי׳** אֵין פּוֹדִין אֶת הַשְּׁבוּיִין יָתֵר עַל כְּדֵי דְּמֵיהֶן, מִפְּנֵי תִּיקּוּן הָעוֹלָם. וְאֵין מַבְרִיחִין אֶת הַשְּׁבוּיִין, מִפְּנֵי תִּיקּוּן הָעוֹלָם. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: מִפְּנֵי תַּקָּנַת הַשְּׁבוּיִין.
 
 
-**MISHNA:** **The captives are not redeemed** for **more than their** actual monetary **value, for the betterment of the world; and one may not aid the captives** in their attempt to **escape** from their captors **for the betterment of the world,** so that kidnappers will not be more restrictive with their captives to prevent them from escaping. **Rabban Shimon ben Gamliel says: For the betterment of the captives,** so that kidnappers will not avenge the escape of the captives by treating other captives with cruelty.
+**MISHNA: The captives are not redeemed** for **more than their** actual monetary **value, for the betterment of the world; and one may not aid the captives** in their attempt to **escape** from their captors **for the betterment of the world,** so that kidnappers will not be more restrictive with their captives to prevent them from escaping. **Rabban Shimon ben Gamliel says: For the betterment of the captives,** so that kidnappers will not avenge the escape of the captives by treating other captives with cruelty.
 
 
 ###### Gittin 45a:14
@@ -14391,7 +14391,7 @@ The Gemara relates that **Abaye lost a donkey** among the Samaritans in **Bei Ku
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: הַאי ״מִפְּנֵי תִּיקּוּן הָעוֹלָם״ – מִשּׁוּם דּוּחְקָא דְצִבּוּרָא הוּא, אוֹ דִילְמָא מִשּׁוּם דְּלָא לִגְרְבוּ וְלַיְיתוֹ טְפֵי?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: With regard to **this** expression: **For the betterment of the world,** is **it due to the** financial **pressure of the community?** Is the concern that the increase in price will lead to the community assuming financial pressures it will not be able to manage? **Or perhaps** it is **because** the result of this will be **that they will not seize and bring additional** captives, as they will see that it is not worthwhile for them to take Jews captive?
+**GEMARA: A dilemma was raised before** the Sages: With regard to **this** expression: **For the betterment of the world,** is **it due to the** financial **pressure of the community?** Is the concern that the increase in price will lead to the community assuming financial pressures it will not be able to manage? **Or perhaps** it is **because** the result of this will be **that they will not seize and bring additional** captives, as they will see that it is not worthwhile for them to take Jews captive?
 
 
 ###### Gittin 45a:15
@@ -14490,7 +14490,7 @@ Upon hearing this Rav Ilish **arose** and **escaped. He and that man** who knew 
 **מַתְנִי׳** וְאֵין לוֹקְחִין סְפָרִים, תְּפִילִּין וּמְזוּזוֹת מִן הַגּוֹיִם יוֹתֵר עַל כְּדֵי דְמֵיהֶן,
 
 
-**MISHNA:** **And** Torah **scrolls, phylacteries, or *mezuzot* are not purchased from the gentiles** when they acquire these objects, if they request **more than their** actual monetary **value,**
+**MISHNA: And** Torah **scrolls, phylacteries, or *mezuzot* are not purchased from the gentiles** when they acquire these objects, if they request **more than their** actual monetary **value,**
 
 
 
@@ -14515,7 +14515,7 @@ Upon hearing this Rav Ilish **arose** and **escaped. He and that man** who knew 
 **גְּמָ׳** אֲמַר לֵיהּ רַב בּוּדְיָא לְרַב אָשֵׁי: יָתֵר עַל כְּדֵי דְמֵיהֶן הוּא דְּאֵין לוֹקְחִין, הָא בִּכְדֵי דְמֵיהֶן – לוֹקְחִין; שְׁמַע מִינַּהּ סֵפֶר תּוֹרָה שֶׁנִּמְצָא בְּיַד גּוֹי – קוֹרִין בּוֹ? דִּילְמָא לִגְנוֹז.
 
 
-**GEMARA:** **Rav Budya said to Rav Ashi** that one could infer the following from the mishna: **It is** for **more than their** actual monetary **value** that **one may not purchase them; however, for their** precise **value, one may purchase them.** Can one **learn from** the mishna that with regard to **a Torah scroll that is found in the possession of a gentile, one can read** from **it** after obtaining it from the gentile, and there is no concern that perhaps the gentile wrote it and it is unfit? Rav Ashi answered: **Perhaps** this does not mean that the Torah scroll is purchased in order to read from it, but rather in order **to inter** it and not to use it; however, it is nevertheless purchased so that it will not be desecrated by the gentiles.
+**GEMARA: Rav Budya said to Rav Ashi** that one could infer the following from the mishna: **It is** for **more than their** actual monetary **value** that **one may not purchase them; however, for their** precise **value, one may purchase them.** Can one **learn from** the mishna that with regard to **a Torah scroll that is found in the possession of a gentile, one can read** from **it** after obtaining it from the gentile, and there is no concern that perhaps the gentile wrote it and it is unfit? Rav Ashi answered: **Perhaps** this does not mean that the Torah scroll is purchased in order to read from it, but rather in order **to inter** it and not to use it; however, it is nevertheless purchased so that it will not be desecrated by the gentiles.
 
 
 ###### Gittin 45b:3
@@ -14669,7 +14669,7 @@ The mishna continues: **Rabbi Meir says:** If he divorces her due to **any vow t
 **גְּמָ׳** אָמַר רַב יוֹסֵף בַּר מִנְיוֹמֵי אָמַר רַב נַחְמָן: וְהוּא שֶׁאָמַר לָהּ: ״מִשּׁוּם שֵׁם רַע אֲנִי מוֹצִיאֵךְ״;
 
 
-**GEMARA:** **Rav Yosef bar Minyumi says** that **Rav Naḥman says: And** the *halakha* stated in the mishna, which says that in certain cases a man who divorces his wife may not remarry her, **is** only applicable **when he said to her** explicitly: **I am removing you** from the house **due to your bad reputation,**
+**GEMARA: Rav Yosef bar Minyumi says** that **Rav Naḥman says: And** the *halakha* stated in the mishna, which says that in certain cases a man who divorces his wife may not remarry her, **is** only applicable **when he said to her** explicitly: **I am removing you** from the house **due to your bad reputation,**
 
 
 
@@ -14994,7 +14994,7 @@ The Gemara challenges: **But from** the fact **that it teaches in the last claus
 **גְּמָ׳** אָמַר רַב אַסִּי: וְהוּא שֶׁמָּכַר וְשָׁנָה וְשִׁילֵּשׁ.
 
 
-**GEMARA:** **Rav Asi says: And this** *halakha*, that he is not redeemed, applies only **when he sold** himself for a first time and was redeemed, **and repeated** his action by selling himself **a second time** and was redeemed, **and repeated** his action by selling himself **a third time.** Since he sold himself repeatedly, the Sages penalized him by instituting that he may not be redeemed.
+**GEMARA: Rav Asi says: And this** *halakha*, that he is not redeemed, applies only **when he sold** himself for a first time and was redeemed, **and repeated** his action by selling himself **a second time** and was redeemed, **and repeated** his action by selling himself **a third time.** Since he sold himself repeatedly, the Sages penalized him by instituting that he may not be redeemed.
 
 
 ###### Gittin 46b:16
@@ -15107,7 +15107,7 @@ The Gemara recounts a related incident: **Reish Lakish sold himself to gladiator
 **מַתְנִי׳** הַמּוֹכֵר אֶת שָׂדֵהוּ לְגוֹי – לוֹקֵחַ וּמֵבִיא מִמֶּנּוּ בִּכּוּרִים, מִפְּנֵי תִּיקּוּן הָעוֹלָם.
 
 
-**MISHNA:** **One who sells his field to a gentile must purchase and bring** the **first fruits from** the field that he sold, **for the betterment of the world.**
+**MISHNA: One who sells his field to a gentile must purchase and bring** the **first fruits from** the field that he sold, **for the betterment of the world.**
 
 
 ###### Gittin 47a:8
@@ -15118,7 +15118,7 @@ The Gemara recounts a related incident: **Reish Lakish sold himself to gladiator
 **גְּמָ׳** אָמַר רַבָּה: אַף עַל פִּי שֶׁאֵין קִנְיָן לְגוֹי בְּאֶרֶץ יִשְׂרָאֵל לְהַפְקִיעַ מִידֵּי מַעֲשֵׂר, שֶׁנֶּאֱמַר: ״כִּי לִי הָאָרֶץ״ – לִי קְדוּשַּׁת הָאָרֶץ; אֲבָל יֵשׁ קִנְיָן לְגוֹי בְּאֶרֶץ יִשְׂרָאֵל לַחְפּוֹר בָּהּ בּוֹרוֹת שִׁיחִין וּמְעָרוֹת, שֶׁנֶּאֱמַר: ״הַשָּׁמַיִם שָׁמַיִם לַה׳ וְהָאָרֶץ נָתַן לִבְנֵי אָדָם״.
 
 
-**GEMARA:** **Rabba says: Even though a gentile has no** capability of **acquisition** of land **in Eretz Yisrael to** cause the **abrogation** of the sanctity of the land, thereby removing it **from** the obligation to **tithe** its produce, **as it is stated: “For the land is Mine”** (Leviticus 25:23), which teaches: **The sanctity of the land is Mine,** and it is not abrogated when the land is sold to a gentile; **a gentile does have, however,** the capability of **acquisition** of land **in Eretz Yisrael** to allow him **to dig pits, ditches, and caves** in the land he has purchased, **as it is stated: “The heavens are the heavens of the Lord; but the earth has He given to the children of men”** (Psalms 115:16).
+**GEMARA: Rabba says: Even though a gentile has no** capability of **acquisition** of land **in Eretz Yisrael to** cause the **abrogation** of the sanctity of the land, thereby removing it **from** the obligation to **tithe** its produce, **as it is stated: “For the land is Mine”** (Leviticus 25:23), which teaches: **The sanctity of the land is Mine,** and it is not abrogated when the land is sold to a gentile; **a gentile does have, however,** the capability of **acquisition** of land **in Eretz Yisrael** to allow him **to dig pits, ditches, and caves** in the land he has purchased, **as it is stated: “The heavens are the heavens of the Lord; but the earth has He given to the children of men”** (Psalms 115:16).
 
 
 ###### Gittin 47a:9
@@ -17260,7 +17260,7 @@ By contrast, if **the orphans’ father appointed him** as a steward, he is **no
 **גְּמָ׳** אִיתְּמַר: ״מְנַסֵּךְ״ – רַב אָמַר: מְנַסֵּךְ מַמָּשׁ, וּשְׁמוּאֵל אָמַר: מְעָרֵב.
 
 
-**GEMARA:** **It was stated** that the *amora’im* disagreed with regard to the meaning of the word **pours** mentioned in the mishna. **Rav says:** It means that **he actually** takes the wine and **pours** it as a libation before an idol. **And Shmuel says:** It means that **he mixes** together kosher wine with wine that had been used in rites of idolatry, so that now it is prohibited to drink or derive any other benefit from the mixture.
+**GEMARA: It was stated** that the *amora’im* disagreed with regard to the meaning of the word **pours** mentioned in the mishna. **Rav says:** It means that **he actually** takes the wine and **pours** it as a libation before an idol. **And Shmuel says:** It means that **he mixes** together kosher wine with wine that had been used in rites of idolatry, so that now it is prohibited to drink or derive any other benefit from the mixture.
 
 
 ###### Gittin 52b:15
@@ -17965,7 +17965,7 @@ The Gemara answers: **Wasn’t it** already **stated with regard to** that mishn
 **גְּמָ׳** תָּנוּ רַבָּנַן: הָיָה עוֹשֶׂה עִמּוֹ בִּטְהָרוֹת, וְאָמַר לוֹ: טְהָרוֹת שֶׁעָשִׂיתִי עִמְּךָ, נִטְמְאוּ; הָיָה עוֹשֶׂה עִמּוֹ בִּזְבָחִים, וְאָמַר לוֹ: זְבָחִים שֶׁעָשִׂיתִי עִמְּךָ, נִתְפַּגְּלוּ – נֶאֱמָן. אֲבָל אָמַר לוֹ: טְהָרוֹת שֶׁעָשִׂיתִי עִמְּךָ בְּיוֹם פְּלוֹנִי נִטְמְאוּ, וּזְבָחִים שֶׁעָשִׂיתִי עִמְּךָ בְּיוֹם פְּלוֹנִי נִתְפַּגְּלוּ – אֵינוֹ נֶאֱמָן.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* (*Tosefta*, *Terumot* 2:2): If one **was preparing ritually pure** food **with** another, **and he said to him: The ritually pure** food **that I prepared with you became ritually impure,** or if **he was preparing sacrifices with** another person, **and he said to him: The sacrifices that I prepared with you became disqualified due to improper intention,** he is **deemed credible** with regard to these claims. **But** if **he said to** the other: **The ritually pure** food **that I prepared with you on such and such a day became ritually impure,** or **the sacrifices that I prepared with you on such and such a day became disqualified due to improper intention, he is not deemed credible.**
+**GEMARA: The Sages taught** in a *baraita* (*Tosefta*, *Terumot* 2:2): If one **was preparing ritually pure** food **with** another, **and he said to him: The ritually pure** food **that I prepared with you became ritually impure,** or if **he was preparing sacrifices with** another person, **and he said to him: The sacrifices that I prepared with you became disqualified due to improper intention,** he is **deemed credible** with regard to these claims. **But** if **he said to** the other: **The ritually pure** food **that I prepared with you on such and such a day became ritually impure,** or **the sacrifices that I prepared with you on such and such a day became disqualified due to improper intention, he is not deemed credible.**
 
 
 ###### Gittin 54b:8
@@ -18122,7 +18122,7 @@ The Gemara asks: **And** in **what** way **is** this case **different from** the
 **מַתְנִי׳** הֵעִיד רַבִּי יוֹחָנָן בֶּן גּוּדְגְּדָא עַל הַחֵרֶשֶׁת שֶׁהִשִּׂיאָהּ אָבִיהָ, שֶׁהִיא יוֹצְאָה בְּגֵט;
 
 
-**MISHNA:** **Rabbi Yoḥanan ben Gudgeda testified** before the Sages **about** the case of **a deaf-mute woman who was married** off **by her father** when she was a minor, so that her marriage took effect by Torah law. He said **that she can be released** from her marriage **through a bill of divorce,** whether as a minor or after she reaches adulthood. Although as a deaf-mute woman she is not legally competent to give her consent, the divorce is effective because divorce does not require the woman’s consent.
+**MISHNA: Rabbi Yoḥanan ben Gudgeda testified** before the Sages **about** the case of **a deaf-mute woman who was married** off **by her father** when she was a minor, so that her marriage took effect by Torah law. He said **that she can be released** from her marriage **through a bill of divorce,** whether as a minor or after she reaches adulthood. Although as a deaf-mute woman she is not legally competent to give her consent, the divorce is effective because divorce does not require the woman’s consent.
 
 
 ###### Gittin 55a:3
@@ -18166,7 +18166,7 @@ The Gemara asks: **And** in **what** way **is** this case **different from** the
 **גְּמָ׳** אָמַר רָבָא: מֵעֵדוּתוֹ שֶׁל רַבִּי יוֹחָנָן בֶּן גּוּדְגְּדָא – אָמַר לְעֵדִים: רָאוּ גֵּט זֶה שֶׁאֲנִי נוֹתֵן לָהּ, וְחָזַר וְאָמַר לָהּ: כִּנְסִי שְׁטַר חוֹב זֶה – הֲרֵי זוֹ מְגוֹרֶשֶׁת. מִי לָא אָמַר רַבִּי יוֹחָנָן בֶּן גּוּדְגְּדָא לָא בָּעֵינַן דַּעְתַּהּ? הָכָא נָמֵי לָא בָּעֵינַן דַּעְתַּהּ.
 
 
-**GEMARA:** **Rava says:** Learn **from the testimony of Rabbi Yoḥanan ben Gudgeda** in the mishna that if the husband secretly **says to witnesses: See this bill of divorce that I** am about to **give to** my wife, **and then he says** to his wife: **Take this promissory note,** then **she is divorced** even when she herself does not know that the document in her hand is a bill of divorce. **Didn’t Rabbi Yoḥanan ben Gudgeda say** that **we do not require** the woman’s **consent** for a bill of divorce, as the divorce takes effect even when she is a deaf-mute, who is not legally competent to give her consent? **Here too,** one should say that **we do not require** the woman’s **consent.**
+**GEMARA: Rava says:** Learn **from the testimony of Rabbi Yoḥanan ben Gudgeda** in the mishna that if the husband secretly **says to witnesses: See this bill of divorce that I** am about to **give to** my wife, **and then he says** to his wife: **Take this promissory note,** then **she is divorced** even when she herself does not know that the document in her hand is a bill of divorce. **Didn’t Rabbi Yoḥanan ben Gudgeda say** that **we do not require** the woman’s **consent** for a bill of divorce, as the divorce takes effect even when she is a deaf-mute, who is not legally competent to give her consent? **Here too,** one should say that **we do not require** the woman’s **consent.**
 
 
 ###### Gittin 55a:7
@@ -19928,7 +19928,7 @@ The Gemara further objects: **Wasn’t there Hezekiah,** who was both the leadin
 **גְּמָ׳** אָמַר רַב נַחְמָן: מַחֲלוֹקֶת בְּמִטַּלְטְלִין, אֲבָל בְּגִיטִּין – דִּבְרֵי הַכֹּל בִּרְמִיזָה.
 
 
-**GEMARA:** **Rav Naḥman says** in clarification of the scope of the dispute between the first *tanna* and ben Beteira: The **dispute** is only **with regard to** the purchase or sale of **movable property. But with regard to bills of divorce, all agree,** even ben Beteira, that a deaf-mute can communicate only **through gestures** and not through lip movements.
+**GEMARA: Rav Naḥman says** in clarification of the scope of the dispute between the first *tanna* and ben Beteira: The **dispute** is only **with regard to** the purchase or sale of **movable property. But with regard to bills of divorce, all agree,** even ben Beteira, that a deaf-mute can communicate only **through gestures** and not through lip movements.
 
 
 ###### Gittin 59a:12
@@ -20732,7 +20732,7 @@ The Gemara relates that **Rav Kahana was** once **walking to** the city of **Huz
 **מַתְנִי׳** מַשְׁאֶלֶת אִשָּׁה לַחֲבֶירְתָּהּ הַחֲשׁוּדָה עַל הַשְּׁבִיעִית – נָפָה, וּכְבָרָה, וְרֵיחַיִם, וְתַנּוּר. אֲבָל לֹא תָּבוֹר וְלֹא תִּטְחַן עִמָּהּ.
 
 
-**MISHNA:** **A woman may lend** utensils **to her friend who is suspect with regard to** eating produce that grew in **the Sabbatical** Year after the time that such produce must be removed from the house and may no longer be eaten. The utensils that she may lend her include: **A winnow, a sieve, a mill, and an oven.** Lending her such utensils is not considered aiding in the commission of a transgression. **But she may not select** the grain from the chaff **or grind** wheat **with her,** i.e., she may not actively assist her in the performance of a sin.
+**MISHNA: A woman may lend** utensils **to her friend who is suspect with regard to** eating produce that grew in **the Sabbatical** Year after the time that such produce must be removed from the house and may no longer be eaten. The utensils that she may lend her include: **A winnow, a sieve, a mill, and an oven.** Lending her such utensils is not considered aiding in the commission of a transgression. **But she may not select** the grain from the chaff **or grind** wheat **with her,** i.e., she may not actively assist her in the performance of a sin.
 
 
 ###### Gittin 61a:7
@@ -21800,7 +21800,7 @@ The Gemara relates: There was **a certain** woman **who was named Nefata** whose
 **מַתְנִי׳** הָאִשָּׁה שֶׁאָמְרָה: ״הִתְקַבֵּל לִי גִּיטִּי״, צְרִיכָה שְׁתֵּי כִּיתֵּי עֵדִים – שְׁנַיִם שֶׁאוֹמְרִים: ״בְּפָנֵינוּ אָמְרָה״, וּשְׁנַיִם שֶׁאוֹמְרִים: ״בְּפָנֵינוּ קִבֵּל, וְקָרַע״; אֲפִילּוּ הֵן הָרִאשׁוֹנִים וְהֵן הָאַחֲרוֹנִים,
 
 
-**MISHNA:** **A woman who said** to an agent: **Receive my bill of divorce for me, requires two sets of witnesses** to confirm that she was divorced when the agent received the bill of divorce. She requires **two** witnesses **who say: In our presence she said** to the agent: Receive my bill of divorce on my behalf, **and two who say: In our presence** the agent **received** the bill of divorce **and tore** it. This testimony is effective **even** if two people **are the first** pair of witnesses **and** the same two **are the latter** pair of witnesses,
+**MISHNA: A woman who said** to an agent: **Receive my bill of divorce for me, requires two sets of witnesses** to confirm that she was divorced when the agent received the bill of divorce. She requires **two** witnesses **who say: In our presence she said** to the agent: Receive my bill of divorce on my behalf, **and two who say: In our presence** the agent **received** the bill of divorce **and tore** it. This testimony is effective **even** if two people **are the first** pair of witnesses **and** the same two **are the latter** pair of witnesses,
 
 
 
@@ -21825,7 +21825,7 @@ The Gemara relates: There was **a certain** woman **who was named Nefata** whose
 **גְּמָ׳** אִיתְּמַר: בַּעַל אוֹמֵר לְפִקָּדוֹן, וְשָׁלִישׁ אוֹמֵר לְגֵירוּשִׁין – מִי נֶאֱמָן? רַב הוּנָא אָמַר: בַּעַל נֶאֱמָן, וְרַב חִסְדָּא אָמַר: שָׁלִישׁ נֶאֱמָן.
 
 
-**GEMARA:** **It was stated** that there is an amoraic dispute in a case where **a husband says** that he handed the bill of divorce to another **as a deposit** for safekeeping and not to deliver it to his wife, and that consequently she is not divorced, **and the third party [*shalish*],** to whom the husband gave the document, **says** that he was serving as an agent for receipt and the husband gave him the document **for** the purpose of **divorce.** In such a case, **who is deemed credible? Rav Huna says: The husband is deemed credible, and Rav Ḥisda says: The third party is deemed credible.**
+**GEMARA: It was stated** that there is an amoraic dispute in a case where **a husband says** that he handed the bill of divorce to another **as a deposit** for safekeeping and not to deliver it to his wife, and that consequently she is not divorced, **and the third party [*shalish*],** to whom the husband gave the document, **says** that he was serving as an agent for receipt and the husband gave him the document **for** the purpose of **divorce.** In such a case, **who is deemed credible? Rav Huna says: The husband is deemed credible, and Rav Ḥisda says: The third party is deemed credible.**
 
 
 ###### Gittin 64a:3
@@ -22461,7 +22461,7 @@ However, one who said: **Release her,** or: **Sustain her, or: Treat her accordi
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״שַׁלְּחוּהָ״; ״שִׁבְקוּהָ״; ״תָּרְכוּהָ״ – הֲרֵי אֵלּוּ יִכְתְּבוּ וְיִתְּנוּ. ״פַּטְּרוּהָ״; ״פַּרְנְסוּהָ״; ״עֲשׂוּ לָהּ כְּנִימוֹס״; ״עֲשׂוּ לָהּ כָּרָאוּי״ – לֹא אָמַר כְּלוּם.
 
 
-**GEMARA:** **The Sages taught** that if the husband said: **Send her,** or: **Separate her,** or: **Banish her,** then all of these expressions convey his will to divorce her, and consequently, **they should write** the bill of divorce **and give** it to her. However, one who said: **Release her [*patruha*],** or: **Sustain her,** or: **Treat her according to the law,** or: **Treat her appropriately, said nothing.**
+**GEMARA: The Sages taught** that if the husband said: **Send her,** or: **Separate her,** or: **Banish her,** then all of these expressions convey his will to divorce her, and consequently, **they should write** the bill of divorce **and give** it to her. However, one who said: **Release her [*patruha*],** or: **Sustain her,** or: **Treat her according to the law,** or: **Treat her appropriately, said nothing.**
 
 
 ###### Gittin 65b:12
@@ -22505,7 +22505,7 @@ The Gemara answers: **Resolve at least one** of these expressions, **as it is ta
 **מַתְנִי׳** בָּרִאשׁוֹנָה הָיוּ אוֹמְרִים: הַיּוֹצֵא בְּקוֹלָר, וְאָמַר: ״כִּתְבוּ גֵּט לְאִשְׁתִּי״ – הֲרֵי אֵלּוּ יִכְתְּבוּ וְיִתְּנוּ. חָזְרוּ לוֹמַר: אַף הַמְפָרֵשׁ, וְהַיּוֹצֵא בִּשְׁיָירָא. רַבִּי שִׁמְעוֹן שֵׁזוּרִי אוֹמֵר: אַף הַמְסוּכָּן.
 
 
-**MISHNA:** **At first** the Sages **would say:** In the case of **one who is taken out in a neck chain [*kolar*]** to be executed **and** who **said: Write a bill of divorce for my wife, these** people **should write** the document **and give** it to his wife even though there was no explicit instruction to give it to her. **They then said: Even** with regard **to one who sets sail and one who departs in a caravan** to a far-off place and says: Write a bill of divorce to my wife, his intention is to write the bill of divorce and give it to his wife. **Rabbi Shimon Shezuri says: Even** if **one who is dangerously ill** gives that instruction, they write the bill of divorce and give it to his wife.
+**MISHNA: At first** the Sages **would say:** In the case of **one who is taken out in a neck chain [*kolar*]** to be executed **and** who **said: Write a bill of divorce for my wife, these** people **should write** the document **and give** it to his wife even though there was no explicit instruction to give it to her. **They then said: Even** with regard **to one who sets sail and one who departs in a caravan** to a far-off place and says: Write a bill of divorce to my wife, his intention is to write the bill of divorce and give it to his wife. **Rabbi Shimon Shezuri says: Even** if **one who is dangerously ill** gives that instruction, they write the bill of divorce and give it to his wife.
 
 
 ###### Gittin 65b:16
@@ -22640,7 +22640,7 @@ The Gemara asks: **But perhaps** the source of the voice in the pit **is a rival
 **מַתְנִי׳** הַבָּרִיא שֶׁאָמַר: ״כִּתְבוּ גֵּט לְאִשְׁתִּי״ – רָצָה לְשַׂחֶק בָּהּ.
 
 
-**MISHNA:** **A healthy man who said: Write a bill of divorce for my wife,** but did not say to give it to her, presumably **sought to mock her.** Since he told them to write the bill of divorce and not to give it, it is not a valid bill of divorce.
+**MISHNA: A healthy man who said: Write a bill of divorce for my wife,** but did not say to give it to her, presumably **sought to mock her.** Since he told them to write the bill of divorce and not to give it, it is not a valid bill of divorce.
 
 
 ###### Gittin 66a:12
@@ -22764,7 +22764,7 @@ If a man **said to ten** people: **Write and give a bill of divorce to my wife, 
 **גְּמָ׳** אָמַר רַבִּי יִרְמְיָה בַּר אַבָּא: שְׁלַחוּ לֵיהּ מִבֵּי רַב לִשְׁמוּאֵל: יְלַמְּדֵנוּ רַבֵּינוּ; אָמַר לִשְׁנַיִם: ״כִּתְבוּ וּתְנוּ גֵּט לְאִשְׁתִּי״, וְאָמְרוּ לְסוֹפֵר וְכָתַב, וְחָתְמוּ הֵן, מַהוּ? שְׁלַח לְהוּ: תֵּצֵא, וְהַדָּבָר צָרִיךְ תַּלְמוּד.
 
 
-**GEMARA:** **Rabbi Yirmeya bar Abba says:** After Rav’s death, **they sent** a question **from the study hall of Rav to Shmuel: Let our teacher teach us:** In a case where a man **said to two** people: **Write and give a bill of divorce to my wife, and they told the scribe and he wrote** the bill of divorce **and they signed** it, **what is** the *halakha*? **He sent** this response **to them:** If the woman remarried on the basis of this bill of divorce, she **should leave** her second husband, **and the matter requires study.** It is necessary to clarify the *halakha*, as there is fundamental uncertainty with regard to this matter.
+**GEMARA: Rabbi Yirmeya bar Abba says:** After Rav’s death, **they sent** a question **from the study hall of Rav to Shmuel: Let our teacher teach us:** In a case where a man **said to two** people: **Write and give a bill of divorce to my wife, and they told the scribe and he wrote** the bill of divorce **and they signed** it, **what is** the *halakha*? **He sent** this response **to them:** If the woman remarried on the basis of this bill of divorce, she **should leave** her second husband, **and the matter requires study.** It is necessary to clarify the *halakha*, as there is fundamental uncertainty with regard to this matter.
 
 
 ###### Gittin 66b:6
@@ -24234,7 +24234,7 @@ The Gemara asks: **What** is the affliction ***aḥilu*** mentioned here? **Rabb
 תָּנוּ רַבָּנַן: הַמְשַׁמֵּשׁ מִטָּתוֹ מְעוּמָּד – אוֹחַזְתּוֹ עֲוִית; מְיוּשָּׁב – אוֹחַזְתּוֹ דָּלָרְיָא; הִיא מִלְּמַעְלָה וְהוּא מִלְּמַטָּה – אוֹחַזְתּוֹ דָּלָרְיָא.
 
 
-**The Sages taught: One who engages in sexual intercourse** while **standing** will be **afflicted by spasms.** One who engages in sexual intercourse while **sitting** will be **afflicted with *dalarya*.**If **she,** the woman, is **above and he,** the husband, is **below** during sexual intercourse, then he will be **afflicted with *dalarya*.**
+**The Sages taught: One who engages in sexual intercourse** while **standing** will be **afflicted by spasms.** One who engages in sexual intercourse while **sitting** will be **afflicted with *dalarya*.** If **she,** the woman, is **above and he,** the husband, is **below** during sexual intercourse, then he will be **afflicted with *dalarya*.**
 
 
 ###### Gittin 70a:17
@@ -25652,7 +25652,7 @@ This applies to being secluded in the presence of not only valid witnesses; it i
 **גְּמָ׳** תָּנוּ רַבָּנַן: רָאוּהָ שֶׁנִּתְיַיחֲדָה עִמּוֹ בַּאֲפֵילָה, אוֹ שֶׁיָּשְׁנָה עִמּוֹ תַּחַת מַרְגְּלוֹת הַמִּטָּה – אֵין חוֹשְׁשִׁין שֶׁמָּא נִתְעַסְּקוּ בְּדָבָר אַחֵר; וְחוֹשְׁשִׁין מִשּׁוּם זְנוּת וְאֵין חוֹשְׁשִׁין מִשּׁוּם קִדּוּשִׁין. רַבִּי יוֹסֵי בְּרַבִּי יְהוּדָה אוֹמֵר: אַף חוֹשְׁשִׁין מִשּׁוּם קִידּוּשִׁין.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* (*Tosefta* 7:4): If, after the giving of this bill of divorce witnesses **saw that she secluded herself with** her husband **in the dark, or that she slept with him under the foot of the bed, one is not concerned** that **perhaps they were engaged in another matter,** i.e., sexual intercourse. **And one is concerned due to** their action of **licentiousness but one is not concerned** that **due to** their actions they performed **a betrothal. Rabbi Yosei, son of Rabbi Yehuda, says: One is also concerned** that **due to** their actions they performed **a betrothal.**
+**GEMARA: The Sages taught** in a *baraita* (*Tosefta* 7:4): If, after the giving of this bill of divorce witnesses **saw that she secluded herself with** her husband **in the dark, or that she slept with him under the foot of the bed, one is not concerned** that **perhaps they were engaged in another matter,** i.e., sexual intercourse. **And one is concerned due to** their action of **licentiousness but one is not concerned** that **due to** their actions they performed **a betrothal. Rabbi Yosei, son of Rabbi Yehuda, says: One is also concerned** that **due to** their actions they performed **a betrothal.**
 
 
 ###### Gittin 73b:3
@@ -26544,7 +26544,7 @@ But if the husband said to his wife: **This is your bill of divorce on the condi
 **גְּמָ׳** וּמִי בָּעֵינַן כּוּלֵּי הַאי?! וּרְמִינְהִי: שִׁמְּשַׁתּוּ יוֹם אֶחָד; הֱנִיקַתּוּ יוֹם אֶחָד – הֲרֵי זֶה גֵּט!
 
 
-**GEMARA:** **But do we require** that she serve the father or nurse the son for **all of this** time that was stipulated? **And** the Gemara **raises a contradiction** based on what was taught in a *baraita* (*Tosefta*, *Nidda* 2:2): If **she served** the father for **one day** or **she nursed** the son for **one day it is** a valid **bill of divorce.**
+**GEMARA: But do we require** that she serve the father or nurse the son for **all of this** time that was stipulated? **And** the Gemara **raises a contradiction** based on what was taught in a *baraita* (*Tosefta*, *Nidda* 2:2): If **she served** the father for **one day** or **she nursed** the son for **one day it is** a valid **bill of divorce.**
 
 
 ###### Gittin 75b:13
@@ -27221,7 +27221,7 @@ It **is taught** in a *baraita* that **Rabbi** Yehuda HaNasi **says:** If a man 
 **גְּמָ׳** מְנָא הָנֵי מִילֵּי? דְּתָנוּ רַבָּנַן: ״וְנָתַן בְּיָדָהּ״ – אֵין לִי אֶלָּא יָדָהּ; גַּגָּהּ, חֲצֵרָהּ וְקַרְפֵּיפָהּ – מִנַּיִן? תַּלְמוּד לוֹמַר: ״וְנָתַן״ – מִכׇּל מָקוֹם.
 
 
-**GEMARA:** **From where are these matters** derived? What is the basis for the *halakha* that when the husband throws the bill of divorce into his wife’s house or courtyard, the divorce takes effect? The Gemara answers: It is **as the Sages taught:** The verse states with regard to a bill of divorce: **“And gives it in her hand”** (Deuteronomy 24:1), from which **I have** derived that she is divorced **only** if he actually places it in **her hand.** But **from where** do I derive that she is divorced even if he places it on **her roof,** in **her courtyard, or** in **her enclosure? The verse states: “And gives it,”** indicating that she is divorced **in any case,** regardless of the manner in which he gives her the bill of divorce.
+**GEMARA: From where are these matters** derived? What is the basis for the *halakha* that when the husband throws the bill of divorce into his wife’s house or courtyard, the divorce takes effect? The Gemara answers: It is **as the Sages taught:** The verse states with regard to a bill of divorce: **“And gives it in her hand”** (Deuteronomy 24:1), from which **I have** derived that she is divorced **only** if he actually places it in **her hand.** But **from where** do I derive that she is divorced even if he places it on **her roof,** in **her courtyard, or** in **her enclosure? The verse states: “And gives it,”** indicating that she is divorced **in any case,** regardless of the manner in which he gives her the bill of divorce.
 
 
 ###### Gittin 77a:12
@@ -28413,7 +28413,7 @@ The Gemara answers: **With what are we dealing here? With a basket that has no b
 **מַתְנִי׳** בֵּית שַׁמַּאי אוֹמְרִים: פּוֹטֵר אָדָם אִשְׁתּוֹ בְּגֵט יָשָׁן. וּבֵית הִלֵּל אוֹסְרִין. וְאֵיזֶהוּ גֵּט יָשָׁן – כֹּל שֶׁנִּתְיַיחֵד עִמָּהּ מֵאַחַר שֶׁכְּתָבוֹ לָהּ.
 
 
-**MISHNA:** **Beit Shammai say: A man may send,** i.e., divorce, **his wife with an outdated bill of divorce, and Beit Hillel prohibit** him from doing so. **And what is an outdated bill of divorce? Any** case **where he was secluded with her after he wrote it for her** and before he gave it to her.
+**MISHNA: Beit Shammai say: A man may send,** i.e., divorce, **his wife with an outdated bill of divorce, and Beit Hillel prohibit** him from doing so. **And what is an outdated bill of divorce? Any** case **where he was secluded with her after he wrote it for her** and before he gave it to her.
 
 
 ###### Gittin 79b:10
@@ -28983,7 +28983,7 @@ The Gemara answers: It is not referring to the right of a second man that she al
 **גְּמָ׳** שְׁלַח לֵיהּ רַב יוֹסֵף בְּרֵיהּ דְּרַב מְנַשֶּׁה מִדְּוִיל, לִשְׁמוּאֵל: יְלַמְּדֵנוּ רַבֵּינוּ, יָצָא עָלָיו קוֹל – ״אִישׁ פְּלוֹנִי כֹּהֵן כָּתַב גֵּט לְאִשְׁתּוֹ, וְיוֹשֶׁבֶת תַּחְתָּיו וּמְשַׁמַּשְׁתּוֹ״, מַהוּ?
 
 
-**GEMARA:** **Rav Yosef, son of Rav Menashe from Devil, sent** a query **to Shmuel: Our teacher, instruct us.** In the case of a priest **about whom** the following **rumor circulated: So-and-so** the **priest wrote a bill of divorce to his wife, but she is** still **residing under his** roof **and attending to him; what is** the *halakha*? Need one lend credence to this rumor?
+**GEMARA: Rav Yosef, son of Rav Menashe from Devil, sent** a query **to Shmuel: Our teacher, instruct us.** In the case of a priest **about whom** the following **rumor circulated: So-and-so** the **priest wrote a bill of divorce to his wife, but she is** still **residing under his** roof **and attending to him; what is** the *halakha*? Need one lend credence to this rumor?
 
 
 ###### Gittin 81a:4
@@ -29148,7 +29148,7 @@ The Gemara explains: **As Rabbi Yannai says: Untithed produce does not become ob
 **גְּמָ׳** אָמַר רַבָּה בַּר בַּר חָנָה אָמַר רַבִּי יוֹחָנָן: מַחְלוֹקֶת בְּשֶׁרָאוּהָ שֶׁנִּבְעֲלָה,
 
 
-**GEMARA:** **Rabba bar bar Ḥana says** that **Rabbi Yoḥanan says:** The **dispute** between Beit Shammai and Beit Hillel is specifically **in** a case **where they saw that she engaged in sexual intercourse,**
+**GEMARA: Rabba bar bar Ḥana says** that **Rabbi Yoḥanan says:** The **dispute** between Beit Shammai and Beit Hillel is specifically **in** a case **where they saw that she engaged in sexual intercourse,**
 
 
 
@@ -29525,7 +29525,7 @@ With regard to the *halakha* concerning the dispute in the mishna, it is related
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: הַאי ״אֶלָּא״ – ״חוּץ״ הוּא, אוֹ ״עַל מְנָת״ הוּא?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: What is the meaning of **this** word ***ella*** in the husband’s statement? Does **it** mean **except,** i.e., the husband intended to divorce his wife in a manner that would render her permitted to marry only a limited group of men? **Or** does **it** mean: **On the condition,** i.e., the husband intended to grant her full divorce on the condition that she would not marry so-and-so?
+**GEMARA: A dilemma was raised before** the Sages: What is the meaning of **this** word ***ella*** in the husband’s statement? Does **it** mean **except,** i.e., the husband intended to divorce his wife in a manner that would render her permitted to marry only a limited group of men? **Or** does **it** mean: **On the condition,** i.e., the husband intended to grant her full divorce on the condition that she would not marry so-and-so?
 
 
 ###### Gittin 82a:9
@@ -31050,7 +31050,7 @@ The Gemara comments: These dilemmas **shall** all **stand** unresolved.
 **מַתְנִי׳** גּוּפוֹ שֶׁל גֵּט: ״הֲרֵי אַתְּ מוּתֶּרֶת לְכׇל אָדָם״.
 
 
-**MISHNA:** **The basic,** essential, element **of a bill of divorce is: You are hereby permitted to** marry **any man.**
+**MISHNA: The basic,** essential, element **of a bill of divorce is: You are hereby permitted to** marry **any man.**
 
 
 
@@ -31075,7 +31075,7 @@ The Gemara comments: These dilemmas **shall** all **stand** unresolved.
 **גְּמָ׳** פְּשִׁיטָא, אָמַר לָהּ לְאִשְׁתּוֹ: ״הֲרֵי אַתְּ בַּת חוֹרִין״ – לֹא אָמַר וְלֹא כְּלוּם; אָמַר לָהּ לְשִׁפְחָתוֹ: ״הֲרֵי אַתְּ מוּתֶּרֶת לְכׇל אָדָם״ – לֹא אָמַר וְלֹא כְּלוּם.
 
 
-**GEMARA:** **It is obvious** that if one **stated** in a bill of divorce **for his wife: You are hereby a free woman, he has stated nothing,** as that is not a statement of divorce. Similarly, if one **stated** in a bill of manumission **for his maidservant: You are hereby permitted to** marry **any man, he has stated nothing,** as that is not a statement of manumission.
+**GEMARA: It is obvious** that if one **stated** in a bill of divorce **for his wife: You are hereby a free woman, he has stated nothing,** as that is not a statement of divorce. Similarly, if one **stated** in a bill of manumission **for his maidservant: You are hereby permitted to** marry **any man, he has stated nothing,** as that is not a statement of manumission.
 
 
 ###### Gittin 85b:3
@@ -31298,7 +31298,7 @@ The Gemara asks tangentially: **What is the cure for** boils? **Abaye said:** On
 **מַתְנִי׳** שְׁלֹשָׁה גִּיטִּין פְּסוּלִין, וְאִם נִשֵּׂאת הַוּוֹלָד כָּשֵׁר –
 
 
-**MISHNA:** **Three bills of divorce are invalid** *ab initio*, **but if** the woman **marries** another man on the basis of one of these bills of divorce the lineage of **the offspring** from this marriage **is unflawed.** In other words, she is not considered to be a married woman who engaged in sexual intercourse with another man, which would impair the lineage of their child.
+**MISHNA: Three bills of divorce are invalid** *ab initio*, **but if** the woman **marries** another man on the basis of one of these bills of divorce the lineage of **the offspring** from this marriage **is unflawed.** In other words, she is not considered to be a married woman who engaged in sexual intercourse with another man, which would impair the lineage of their child.
 
 
 ###### Gittin 86a:5
@@ -31862,7 +31862,7 @@ If the scribe **was writing** a separate **formula** in the bill of divorce **fo
 **גְּמָ׳** מַאן תַּנָּא? אָמַר רַבִּי יִרְמְיָה: דְּלָא כְּרַבִּי אֶלְעָזָר. דְּאִי רַבִּי אֶלְעָזָר, כֵּיוָן דְּאָמַר עֵדֵי מְסִירָה כָּרְתִי – הָא לָא יָדְעִי בְּהֵי מִינַּיְיהוּ קָא מִגָּרְשָׁה.
 
 
-**GEMARA:** **Who** is the *tanna* who **taught** that the two bills of divorce that were mixed up should be handed to both wives? **Rabbi Yirmeya said:** It **is not in accordance with** the opinion of **Rabbi Elazar, as had** it **been** in accordance with the opinion of **Rabbi Elazar, since he says** that **witnesses of the transmission** of the bill of divorce **effect** the divorce, handing both bills of divorce to both wives would not enable the divorce of each woman to take effect. This is because the witnesses **do not know** at the time of the transmission **with which one of** the bills of divorce **she is being divorced.**
+**GEMARA: Who** is the *tanna* who **taught** that the two bills of divorce that were mixed up should be handed to both wives? **Rabbi Yirmeya said:** It **is not in accordance with** the opinion of **Rabbi Elazar, as had** it **been** in accordance with the opinion of **Rabbi Elazar, since he says** that **witnesses of the transmission** of the bill of divorce **effect** the divorce, handing both bills of divorce to both wives would not enable the divorce of each woman to take effect. This is because the witnesses **do not know** at the time of the transmission **with which one of** the bills of divorce **she is being divorced.**
 
 
 ###### Gittin 86b:33
@@ -32600,7 +32600,7 @@ Why are the great scholars referred to as craftsmen [*ḥarash*] and smiths [*ma
 **גְּמָ׳** אָמַר רַב נַחְמָן אָמַר שְׁמוּאֵל: גֵּט הַמְעוּשֶּׂה בְּיִשְׂרָאֵל, כַּדִּין – כָּשֵׁר; שֶׁלֹּא כַּדִּין – פָּסוּל, וּפוֹסֵל.
 
 
-**GEMARA:** **Rav Naḥman says** that **Shmuel says:** With regard to **a bill of divorce** that the husband **was compelled by a Jewish** court to give his wife, if they did so **lawfully,** as the *halakha* obligated the husband to divorce his wife, it is **valid.** This is referring to cases where sexual intercourse is forbidden or specific cases where the Sages instituted that the husband is obligated to divorce his wife. If they did so **unlawfully,** the bill of divorce is **invalid, but** it is not considered entirely invalid, as it **disqualifies** the wife from marrying a priest after her husband’s death.
+**GEMARA: Rav Naḥman says** that **Shmuel says:** With regard to **a bill of divorce** that the husband **was compelled by a Jewish** court to give his wife, if they did so **lawfully,** as the *halakha* obligated the husband to divorce his wife, it is **valid.** This is referring to cases where sexual intercourse is forbidden or specific cases where the Sages instituted that the husband is obligated to divorce his wife. If they did so **unlawfully,** the bill of divorce is **invalid, but** it is not considered entirely invalid, as it **disqualifies** the wife from marrying a priest after her husband’s death.
 
 
 ###### Gittin 88b:4
@@ -33181,7 +33181,7 @@ The Gemara asks: **What is** the *halakha* if **a rumor circulated about her** h
 **מַתְנִי׳** בֵּית שַׁמַּאי אוֹמְרִים: לֹא יְגָרֵשׁ אָדָם אֶת אִשְׁתּוֹ, אֶלָּא אִם כֵּן מָצָא בָּהּ דְּבַר עֶרְוָה – שֶׁנֶּאֱמַר: ״כִּי מָצָא בָהּ עֶרְוַת דָּבָר״.
 
 
-**MISHNA:** **Beit Shammai say: A man may not divorce his wife unless he finds** out **about her** having engaged in **a matter of forbidden sexual intercourse [*devar erva*],** i.e., she committed adultery or is suspected of doing so, **as it is stated: “Because he has found some unseemly matter [*ervat davar*] in her,** and he writes her a scroll of severance” (Deuteronomy 24:1).
+**MISHNA: Beit Shammai say: A man may not divorce his wife unless he finds** out **about her** having engaged in **a matter of forbidden sexual intercourse [*devar erva*],** i.e., she committed adultery or is suspected of doing so, **as it is stated: “Because he has found some unseemly matter [*ervat davar*] in her,** and he writes her a scroll of severance” (Deuteronomy 24:1).
 
 
 ###### Gittin 90a:3

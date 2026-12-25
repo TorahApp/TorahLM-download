@@ -379,8 +379,7 @@ Version (He): Vilna Edition (Segments: 632, License: Public Domain)
 [https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Eruvin/r/6b:6](https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Eruvin/r/6b:6)
 
 
-**
-ח** א דף ו ע"ב מחומרי ב"ש כו'. עליו הכתוב אומר הכסיל בחושך הולך כו'. מפורש פ"ק דר"ה:
+**ח** א דף ו ע"ב מחומרי ב"ש כו'. עליו הכתוב אומר הכסיל בחושך הולך כו'. מפורש פ"ק דר"ה:
 
 
 

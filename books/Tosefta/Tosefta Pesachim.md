@@ -197,7 +197,7 @@ footnotes:
 [https://torahapp.org/share/book/Tosefta%20Pesachim/r/2:4](https://torahapp.org/share/book/Tosefta%20Pesachim/r/2:4)
 
 
-חנות של נכרים ופועלי ישראל עושין בתוכו ומצאו בו חמץ אחר הפסח מותר באכילה ואצ"ל בהנאה חנות של ישראל ופועלי נכרים [עושין בתוכה ומצאו בו חמץ] אחר הפסח אסור בהנאה ואצ"ל באכילה חנות של נכרים ופועלי ישראל [עושין בתוכה ומצאו בה חמץ] אחר הפסח מותר באכילה ואצ"ל בהנאה.
+חנות של נכרים ופועלי ישראל עושין בתוכו ומצאו בו חמץ אחר הפסח מותר באכילה ואצ"ל בהנאה (חנות של ישראל ופועלי נכרים [עושין בתוכה ומצאו בו חמץ] אחר הפסח אסור בהנאה ואצ"ל באכילה חנות של נכרים ופועלי ישראל [עושין בתוכה ומצאו בה חמץ] אחר הפסח מותר באכילה ואצ"ל בהנאה).
 
 
 [With respect] to a store owned by a Gentile, and Jewish workers are working inside it, and they found chametz in it after Passover -- it is permitted to eat it and, needless to say, to benefit from it. {A store owned by a Jew and Gentile workers are working inside of it, and they found chametz inside of it after Passover, it is forbidden to benefit from and, needless to say, to eat it. A store owned by Gentiles and Jewish workers are working inside of it, and they found chametz inside of it after Passover, it is permitted to eat and, needless to say, to benefit from it.}¹
@@ -413,7 +413,7 @@ footnotes:
 [https://torahapp.org/share/book/Tosefta%20Pesachim/r/3:6](https://torahapp.org/share/book/Tosefta%20Pesachim/r/3:6)
 
 
-מי תשמישו של נחתום שופכין אותן במקום האשבורן ואין שופכין אותן במקום קטפרוס מפני שמתכנסות ובאות לידי חמוץ.
+מי תשמישו של נחתום שופכין אותן במקום האשבורן ואין שופכין אותן במקום (קטפרוס) מפני שמתכנסות ובאות לידי חמוץ.
 
 
 Water that was used by bakers may be poured out in a level place, but it may not be poured out in a place with a downward slope (קטפרוס) because it gathers together and becomes leavened.
@@ -623,7 +623,7 @@ One who slaughters the Passover offering along with chametz on the fourteenth [o
 [https://torahapp.org/share/book/Tosefta%20Pesachim/r/4:5](https://torahapp.org/share/book/Tosefta%20Pesachim/r/4:5)
 
 
-ר"ש אומר כשר הפסח בי"ד לשמו חייב מפני שהוא כשר שלא לשמו פטור מפני שהוא פסול [ובמועד לשמו פטור מפני שהוא פסול שלא לשמו חייב מפני שהוא כשר] אימתי בזמן שהן ראויין לבא [פסח] אבל אין ראויין [לבא] פסח בין לשמו בין שלא לשמו [חייב מפני שהוא] כשר [אמר רבי שמעון פסח בארבעה עשר לשמו כשר שלא לשמו פסול בחולו של מועד לשמו פסול שלא לשמו כשר ואימתי בזמן שראוי להביא פסח אבל אין ראוי להביא פסח בין לשמו בין שלא לשמו כשר].
+ר"ש אומר (כשר) הפסח בי"ד לשמו חייב מפני שהוא כשר שלא לשמו פטור מפני שהוא פסול [ובמועד לשמו פטור מפני שהוא פסול שלא לשמו חייב מפני שהוא כשר] אימתי בזמן שהן ראויין לבא [פסח] אבל אין ראויין [לבא] פסח בין לשמו בין שלא לשמו [חייב מפני שהוא] כשר [אמר רבי שמעון פסח בארבעה עשר לשמו כשר שלא לשמו פסול בחולו של מועד לשמו פסול שלא לשמו כשר ואימתי בזמן שראוי להביא פסח אבל אין ראוי להביא פסח בין לשמו בין שלא לשמו כשר].
 
 
 Rabbi Shimon says, [if] the Passover offering [is offered] on the fourteenth [along with chametz (see Minchat Yitzchak)] for its purpose, he is liable because [the offering] is valid [to be sacrificed on Passover], and [if] not for its purpose, he is exempt because it is disqualified. And [a Passover offering] on the intermediate days of the Festival -- for its purpose, he is exempt, because it is disqualified, but for a different purpose, he is liable, because it is valid. *When do these words apply?* When they are fit to be brought as a Passover offering, but if they are not fit to be brought as a Passover offering, whether [it is sacrificed] for its purpose or not for its purpose, he is liable, because it is valid. Said Rabbi Shimon, a Passover offering on the fourteenth in its purpose is valid, and not for its purpose is disqualified. On the intermediate days of the Festival -- for its purpose, it is disqualified, and not for its purpose, it is valid. *When do these words apply?* When it is fit to bring as a Passover offering, but if it is not fit to bring as a Passover offering, whether for its purpose or not for its purpose, it is valid.

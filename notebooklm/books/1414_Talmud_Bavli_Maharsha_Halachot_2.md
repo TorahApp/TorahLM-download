@@ -28400,7 +28400,7 @@ Version (He): Vilna Edition (Segments: 483, License: Public Domain)
 [https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Sanhedrin/r/42b:3](https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Sanhedrin/r/42b:3)
 
 
-**מכאן עד סוף הפרק לא רציתי להעלות על הספר מחידושי הלכות רק מחידושי אגדות מפני שלא למדתי אז בישיבה בהיותי ביריד לובלין**:
+**מכאן** עד סוף הפרק לא רציתי להעלות על הספר מחידושי הלכות רק מחידושי אגדות מפני שלא למדתי אז בישיבה בהיותי ביריד לובלין:
 
 
 
@@ -31548,8 +31548,7 @@ Version (He): Vilna Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Makkot/r/7a:4](https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Makkot/r/7a:4)
 
 
-**
-במשנה** היה משלשל בחבית ונפלה עליו כו' כצ"ל:
+**במשנה** היה משלשל בחבית ונפלה עליו כו' כצ"ל:
 
 
 ###### Chidushei Halachot on Makkot 7a:5
@@ -34782,8 +34781,7 @@ Version (He): Vilna Edition (Segments: 273, License: Public Domain)
 [https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Shevuot/r/36b:2](https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Shevuot/r/36b:2)
 
 
-**
-בפרש"י** בד"ה בפני ב"ד ושלא כו' ואח"כ הודה חייב קרבן כו' עכ"ל הוצרך לפרש ואח"כ הודה לרבה דבעדים לא מיחייב דהוי כפירת דברים אלא למאי דמסיק תלמודא דביש לו נמי עדים לא הוי כפירת דברים וחייב מצינן לאוקמא מתניתין נמי בהכי וק"ל:
+**בפרש"י** בד"ה בפני ב"ד ושלא כו' ואח"כ הודה חייב קרבן כו' עכ"ל הוצרך לפרש ואח"כ הודה לרבה דבעדים לא מיחייב דהוי כפירת דברים אלא למאי דמסיק תלמודא דביש לו נמי עדים לא הוי כפירת דברים וחייב מצינן לאוקמא מתניתין נמי בהכי וק"ל:
 
 
 ###### Chidushei Halachot on Shevuot 36b:3
@@ -34899,8 +34897,7 @@ Version (He): Vilna Edition (Segments: 273, License: Public Domain)
 [https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Shevuot/r/38b:3](https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Shevuot/r/38b:3)
 
 
-**
-תוס'** בד"ה לאתפושי כו' דבשבועות עדות וביטוי ופקדון כו' ליבעי בהו אנקוטי חפצא עכ"ל ומדברי הפוסקים נראה דבשבועת הפקדון קושטא הוא דבעי אנקוטי חפצא ודקאמר הכא היכי אשמעינן ליה כו' קאי נמי אפירקא דלעיל וק"ל:
+**תוס'** בד"ה לאתפושי כו' דבשבועות עדות וביטוי ופקדון כו' ליבעי בהו אנקוטי חפצא עכ"ל ומדברי הפוסקים נראה דבשבועת הפקדון קושטא הוא דבעי אנקוטי חפצא ודקאמר הכא היכי אשמעינן ליה כו' קאי נמי אפירקא דלעיל וק"ל:
 
 
 
@@ -36226,8 +36223,7 @@ On Tosafot, in the commentary beginning "Come and hear: If they stipulated..." T
 [https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Avodah%20Zarah/r/22a:3](https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Avodah%20Zarah/r/22a:3)
 
 
-**
-תוס'** בד"ה אין מעמידין כו' דהא לא קם האי כו' ובתרי מסכתי לכ"ע אין סדר עכ"ל ק"ק לל"ל דכ"ע אין סדר א"נ דיש סדר הא הוי סתם ואח"כ מחלוקת סתמא הכא בסדר נזיקין במסכת ע"ז ומחלוקת אח"כ בסדר טהרות במסכת פרה ודו"ק:
+**תוס'** בד"ה אין מעמידין כו' דהא לא קם האי כו' ובתרי מסכתי לכ"ע אין סדר עכ"ל ק"ק לל"ל דכ"ע אין סדר א"נ דיש סדר הא הוי סתם ואח"כ מחלוקת סתמא הכא בסדר נזיקין במסכת ע"ז ומחלוקת אח"כ בסדר טהרות במסכת פרה ודו"ק:
 
 
 On Tosafot, in the commentary beginning "We do not place an animal, etc." Tosafot write, "This reasoning does not stand, etc. And in two tractates, everyone agrees there is no order." This is difficult to understand: Why is it necessary to mention that "everyone agrees there is no order"? Even if there were an order, the case here involves an anonymous Mishnah (stam) followed by a dispute. The anonymous ruling is here in Seder Nezikin in Tractate Avodah Zarah, and the dispute appears later in Seder Taharot in Tractate Parah. Investigate this carefully.
@@ -42252,8 +42248,7 @@ Version (He): Vilna Edition (Segments: 665, License: Public Domain)
 [https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Chullin/r/41b:2](https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Chullin/r/41b:2)
 
 
-**
-פרק** אלו טריפות 
+**פרק** אלו טריפות 
 :
 
 

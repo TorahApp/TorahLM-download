@@ -18535,7 +18535,7 @@ If he owed him money, he should return it to his heirs. If he is unaware of the 
 כָּל אֶחָד וְאֶחָד מִבְּנֵי הָאָדָם יֵשׁ לוֹ זְכֻיּוֹת וַעֲוֹנוֹת. מִי שֶׁזְּכֻיּוֹתָיו יְתֵרוֹת עַל עֲוֹנוֹתָיו צַדִּיק. וּמִי שֶׁעֲוֹנוֹתָיו יְתֵרוֹת עַל זְכֻיּוֹתָיו רָשָׁע. מֶחֱצָה לְמֶחֱצָה בֵּינוֹנִי. וְכֵן הַמְּדִינָה אִם הָיוּ זְכֻיּוֹת כָּל יוֹשְׁבֶיהָ מְרֻבּוֹת עַל עֲוֹנוֹתֵיהֶן הֲרֵי זוֹ צַדֶּקֶת. וְאִם הָיוּ עֲוֹנוֹתֵיהֶם מְרֻבִּין הֲרֵי זוֹ רְשָׁעָה. וְכֵן כָּל הָעוֹלָם כֻּלּוֹ:
 
 
-Each and every person has merits and sins. A person whose merits exceed his sins is [termed] righteous. A person whose sins exceed his merits is [termed] wicked. If [his sins and merits] are equal, he is termed *a* *Beinoni.*
+Each and every person has merits and sins. A person whose merits exceed his sins is [termed] righteous. A person whose sins exceed his merits is [termed] wicked. If [his sins and merits] are equal, he is termed *a Beinoni.*
 The same applies to an entire country. If the merits of all its inhabitants exceed their sins, it is [termed] righteous. If their sins are greater, it is [termed] wicked. The same applies to the entire world.
 
 
@@ -19773,8 +19773,7 @@ footnotes:
 
 
 A person who immerses in a ritual bath and is able to come up and dress before sunrise, should do so, and [then] recite [the *Shema*].¹ If he is afraid that perhaps the sun will rise² before he can recite the *Shema*,³ he should cover himself with the water in which he stands and recite the *Shema*.⁴
-He should not cover himself with putrid water that has an unpleasant odor⁵ or with water that has been used for soaking flax⁶ or with water so clean that his nakedness is visible.⁷ However, he may cover himself with murky water that has no unpleasant odor and recite [the *Shema] where he is.⁸
-*
+He should not cover himself with putrid water that has an unpleasant odor⁵ or with water that has been used for soaking flax⁶ or with water so clean that his nakedness is visible.⁷ However, he may cover himself with murky water that has no unpleasant odor and recite [the *Shema] where he is.⁸*
 
 footnotes:
 ¹ This is based on the Mishnah in Berachot 22b.
@@ -22958,7 +22957,7 @@ Therefore, when a festival, Rosh Chodesh or Yom Kippur coincides with the Sabbat
 בְּשַׁבָּתוֹת וְיָמִים טוֹבִים כְּשֶׁגּוֹמֵר שְׁלִיחַ צִבּוּר תְּפִלַּת שַׁחֲרִית בְּקוֹל רָם אוֹמֵר קַדִּישׁ וְאַחַר כָּךְ (תהילים קמה א) ״תְּהִלָּה לְדָוִד״ וְכוּ׳‎ וְאוֹמֵר קַדִּישׁ. וּמִתְפַּלְּלִין מוּסָף בְּלַחַשׁ וְאַחַר כָּךְ מִתְפַּלֵּל מוּסָף בְּקוֹל רָם כְּדֶרֶךְ שֶׁעָשָׂה בְּשַׁחֲרִית. וְאוֹמֵר קַדִּישׁ אַחַר תְּפִלַּת מוּסָף וְהָעָם נִפְטָרִין. וְאֵין אוֹמְרִין קְדֻשָּׁה וְתַחֲנוּנִים אַחַר תְּפִלַּת שַׁחֲרִית כִּשְׁאָר הַיָּמִים אֶלָּא אוֹמֵר אוֹתָהּ קֹדֶם תְּפִלַּת הַמִּנְחָה. כֵּיצַד. קוֹרֵא תְּהִלָּה לְדָוִד וְאוֹמֵר סֵדֶר הַיּוֹם וְדִבְרֵי תַּחֲנוּנִים וְאוֹמֵר קַדִּישׁ וּמִתְפַּלְּלִין מִנְחָה וְחוֹזֵר וּמַשְׁמִיעַ תְּפִלַּת מִנְחָה בְּקוֹל רָם וְאוֹמֵר קַדִּישׁ:
 
 
-On the Sabbaths and the festivals, after the leader of the congregation completes the recitation of the *Shemoneh Esreh* of the morning service out loud, he recites *Kaddish* and afterwards, *Tehillah l'David*. He recites *Kaddish* [again] and [the congregation] recites *Musaf* in a hushed tone. Afterwards, he recites the *Musaf* *Shemoneh Esreh* out loud, in the same manner as the morning service. He recites *Kaddish* after *Musaf* and the people depart.
+On the Sabbaths and the festivals, after the leader of the congregation completes the recitation of the *Shemoneh Esreh* of the morning service out loud, he recites *Kaddish* and afterwards, *Tehillah l'David*. He recites *Kaddish* [again] and [the congregation] recites *Musaf* in a hushed tone. Afterwards, he recites the *Musaf Shemoneh Esreh* out loud, in the same manner as the morning service. He recites *Kaddish* after *Musaf* and the people depart.
 We do not recite *Kedushah* and supplicatory prayers after the morning service. Instead, we recite them before the *Minchah* service. What is implied? We recite *Tehillah l'David*, the order of the day, and supplicatory prayers. [The leader of the congregation] recites *Kaddish* and the *Minchah* service is recited [in a hushed tone.] Afterwards, [the leader of the congregation] repeats the service out loud, and then recites *Kaddish*.
 
 
@@ -24391,8 +24390,8 @@ Thus, there will be times when there is an interruption between the first [of th
 
 
 Each one of these four passages should be read from another Torah scroll, after reading the *sidrah* of that Sabbath from the scroll that was taken out first.
-If Rosh Chodesh Adar fell on the Sabbath and the *sidrah* to be read that week was *V'attah tetzaveh*, six people read from *V'attah tetzaveh* until *V'asita kiyor nechoshet*.The seventh person reads from the second scroll and repeats the reading of *Ki tissa* until *V'asita kiyor nechoshet.
-*
+If Rosh Chodesh Adar fell on the Sabbath and the *sidrah* to be read that week was *V'attah tetzaveh*, six people read from *V'attah tetzaveh* until *V'asita kiyor nechoshet*.The seventh person reads from the second scroll and repeats the reading of *Ki tissa* until *V'asita kiyor nechoshet.*
+
 If the *sidrah* to be read that week was *Ki tissa* itself, six people read from *Ki tissa* until *Vayakhel*. The seventh person reads from the second scroll and repeats the reading of *Ki tissa* until *V'asita kiyor nechoshet*.
 
 
@@ -31321,7 +31320,7 @@ footnotes:
 יֵשׁ מִצְוֹת עֲשֵׂה שֶׁאָדָם חַיָּב לְהִשְׁתַּדֵּל וְלִרְדֹּף עַד שֶׁיַּעֲשֶׂה אוֹתָהּ כְּגוֹן תְּפִלִּין וְסֻכָּה וְלוּלָב וְשׁוֹפָר וְאֵלּוּ הֵן הַנִּקְרָאִין חוֹבָה. לְפִי שֶׁאָדָם חַיָּב עַל כָּל פָּנִים לַעֲשׂוֹת. וְיֵשׁ מִצְוָה שֶׁאֵינָהּ חוֹבָה אֶלָּא דּוֹמִין לִרְשׁוּת כְּגוֹן מְזוּזָה וּמַעֲקֶה שֶׁאֵין אָדָם חַיָּב לִשְׁכֹּן בְּבַיִת הַחַיָּב מְזוּזָה כְּדֵי שֶׁיַּעֲשֶׂה מְזוּזָה אֶלָּא אִם רָצָה לִשְׁכֹּן כָּל יָמָיו בְּאֹהֶל אוֹ בִּסְפִינָה יֵשֵׁב. וְכֵן אֵינוֹ חַיָּב לִבְנוֹת בַּיִת כְּדֵי לַעֲשׂוֹת מַעֲקֶה. וְכָל מִצְוֹת עֲשֵׂה שֶׁבֵּין אָדָם לַמָּקוֹם בֵּין מִצְוָה שֶׁאֵינָהּ חוֹבָה בֵּין מִצְוָה שֶׁהִיא חוֹבָה מְבָרֵךְ עָלֶיהָ קֹדֶם לַעֲשִׂיָּתָהּ:
 
 
-There are positive commandments that a person is obligated to make an effort to pursue [their fulfillment] until he performs them - for example, *tefillin,* sukkah, *lulav*, *and* *shofar.*¹ These are referred to as obligations, since a person is obligated to fulfill them.
+There are positive commandments that a person is obligated to make an effort to pursue [their fulfillment] until he performs them - for example, *tefillin,* sukkah, *lulav*, *and shofar.*¹ These are referred to as obligations, since a person is obligated to fulfill them.
 There are other mitzvot that are not obligations, but resemble voluntary activities - for example, [the mitzvot of] *mezuzah* and constructing a guardrail. A person is not obligated to dwell in a house that requires a *mezuzah*² [just in order] to fulfill this mitzvah. Instead, if he desires, he can dwell in a tent or a ship for his entire life. Similarly, he does not have to build a house [just] in order to build a guardrail.
 A blessing should be recited³ before⁴ fulfilling all positive commandments that are between man and God,⁵ whether they are mitzvot that are obligatory or are not obligatory.
 

@@ -132,7 +132,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **יִתְעַשֵּׁת.** לְשׁוֹן מַחֲשָׁבָה, וְכֵן ״עֶשְׁתֹּנֹתָיו״ (תהלים קמ״ו:ד), ״וּמַלְכָּא עֲשִׁית״ (דניאל ו:ד):
 
 
-**will think** Heb. יִתְעַשֵּׁת, an expression of thought. Cf. (Ps. 146:4) “his thoughts (עֶשְׁתֹּנֹתָיו).” (Dan. 6:4) “And the king thought (עֲשִׁית).” [from *Machberet Menachem*p.139]
+**will think** Heb. יִתְעַשֵּׁת, an expression of thought. Cf. (Ps. 146:4) “his thoughts (עֶשְׁתֹּנֹתָיו).” (Dan. 6:4) “And the king thought (עֲשִׁית).” [from *Machberet Menachem* p.139]
 
 
 

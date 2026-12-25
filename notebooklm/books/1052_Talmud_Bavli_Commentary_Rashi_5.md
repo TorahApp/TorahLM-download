@@ -42486,7 +42486,7 @@ The completion of the work is the decisive factor - as is derived from "threshin
 אמר רבינא כרוך ותני - הנך תרתי מתניתין דלעיל לא תיתננהו לחודא למיתני בקמייתא מה דיש מיוחד דבר שלא נגמר מלאכתו למעשר דא"כ שמע מינה הא נגמרה למעשר לא אכיל וקשיא בתרייתא אלא כרוך ותני חדא מה דיש מיוחד שלא נגמר מלאכתו למעשר ולחלה שהן דברים הנהוגין בו אף כל שלא נגמרה מלאכתו לדבר הנהוג בו אם למעשר לחודיה למעשר אם לחלה לחלה יצא הבודל בתמרים דנגמר למעשר ואין בהם דבר מאוחר ממנו ויצא הלש שנגמרה מלאכתו למאוחר שבו:
 
 
-Ravina said: Combine and teach - the two *baraitot* quoted earlier are not meant to be taught individually. [That is, it is not meant] to be taught in the first quotation that "threshing" specifically implies something whose work is not complete with regard to tithes, because this would imply that if it were complete with regard to tithes [the worker] would not be able to eat; that would contradict the latter [*baraita*]. Rather, combine and teach them as one: Just as "threshing" [grain] is specifically something whose work is not complete with respect to tithes and *ḥalla* -- which are laws pertinent to [grain] -- likewise for anything whose work is not complete with respect to laws pertinent to it: if with respect to tithes alone, then for tithes; if with respect to *ḥalla*, then for *ḥalla* [as well]. This excludes one who is separating dates [from being allowed to eat], which are already complete with regard to tithes, and for which there is no later [task]. This [also] excludes one who kneads, since its work -- the latter [of work with respect to tithes and work with respect to *ḥalla*] -- has been completed.
+Ravina said: Combine and teach - the two *baraitot* quoted earlier are not meant to be taught individually. [That is, it is not meant] to be taught in the first quotation that "threshing" specifically implies something whose work is not complete with regard to tithes, because this would imply that if it were complete with regard to tithes [the worker] would not be able to eat; that would contradict the latter [ *baraita*]. Rather, combine and teach them as one: Just as "threshing" [grain] is specifically something whose work is not complete with respect to tithes and *ḥalla* -- which are laws pertinent to [grain] -- likewise for anything whose work is not complete with respect to laws pertinent to it: if with respect to tithes alone, then for tithes; if with respect to *ḥalla*, then for *ḥalla* [as well]. This excludes one who is separating dates [from being allowed to eat], which are already complete with regard to tithes, and for which there is no later [task]. This [also] excludes one who kneads, since its work -- the latter [of work with respect to tithes and work with respect to *ḥalla*] -- has been completed.
 
 
 
@@ -122677,7 +122677,7 @@ Women and servants - And they pay after the time [of their vow] when the woman g
 [https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/15b:14:1](https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/15b:14:1)
 
 
-**נדוננו**גרסי':
+**נדוננו** גרסי':
 
 
 
@@ -125140,7 +125140,7 @@ Women and servants - And they pay after the time [of their vow] when the woman g
 [https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/21a:2:1](https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/21a:2:1)
 
 
-**[נפיק ליה שכר לחולין]**ונ"ל דל"ג **שכר** וה"ג **כיון דמעל נפיק ליה לחולין** - כלומר משנהנה בתשמיש הבית ומעל יצא הבית לחולין כדתנן (מעילה דף יט:) אין מועל אחר מועל במוקדשין אלא בבהמה וכלי שרת בלבד וקרן וחומש אית ליה לשלומי ולא שכר להקדש דכל מידי דהקדש מכי מעל ביה נפיק לחולין דאמרינן במסכת מעילה (דף יח.) אין מעילה בכל מקום אלא שינוי וכן הוא אומר וימעלו בני ישראל מעל ביי' ויעבדו את הבעלים והיינו שינוי שמוציאו מהקדש לחול:
+**[נפיק ליה שכר לחולין]** ונ"ל דל"ג **שכר** וה"ג **כיון דמעל נפיק ליה לחולין** - כלומר משנהנה בתשמיש הבית ומעל יצא הבית לחולין כדתנן (מעילה דף יט:) אין מועל אחר מועל במוקדשין אלא בבהמה וכלי שרת בלבד וקרן וחומש אית ליה לשלומי ולא שכר להקדש דכל מידי דהקדש מכי מעל ביה נפיק לחולין דאמרינן במסכת מעילה (דף יח.) אין מעילה בכל מקום אלא שינוי וכן הוא אומר וימעלו בני ישראל מעל ביי' ויעבדו את הבעלים והיינו שינוי שמוציאו מהקדש לחול:
 
 
 

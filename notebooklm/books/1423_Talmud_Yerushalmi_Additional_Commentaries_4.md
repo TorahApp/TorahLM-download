@@ -101898,7 +101898,7 @@ Version (He): Piotrków, 1898-1900 (Segments: 1032, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20HaEdah%20on%20Jerusalem%20Talmud%20Shevuot/r/4:1:17:1](https://torahapp.org/share/book/Korban%20HaEdah%20on%20Jerusalem%20Talmud%20Shevuot/r/4:1:17:1)
 
 
-**בכשרין ולא בפסולין מניין.** אמתני' קאי דתנן שבועת העדות נוהגת [עי' בקרבן העדה בסנהדרין פ"ג ה"ח מה שחסר כאן. בירושלמי שלנו הוא בהלכה ט']:
+**בכשרין ולא בפסולין מניין.** אמתני' קאי דתנן שבועת העדות נוהגת <>[עי' בקרבן העדה בסנהדרין פ"ג ה"ח מה שחסר כאן. בירושלמי שלנו הוא בהלכה ט']:
 
 
 ###### Korban HaEdah on Jerusalem Talmud Shevuot 4:1:17:2
@@ -103009,7 +103009,7 @@ Version (He): Piotrków, 1898-1900 (Segments: 1032, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20HaEdah%20on%20Jerusalem%20Talmud%20Shevuot/r/4:7:1:1](https://torahapp.org/share/book/Korban%20HaEdah%20on%20Jerusalem%20Talmud%20Shevuot/r/4:7:1:1)
 
 
-מתני' **אלא על תביעת [כן הוא הגירסא במשנה שבמשניות אבל בירוש' הגירסא על שבועת ממון.**] ממון כפקדון. שאלו העידוהו היו מחייבין אותו ממון אבל זה אם העידוהו לא היה מחוייב לשלם שהיה יכול לומר חוזרני בי:
+מתני' **אלא על תביעת <>[כן הוא הגירסא במשנה שבמשניות אבל בירוש' הגירסא על שבועת ממון.**] ממון כפקדון. שאלו העידוהו היו מחייבין אותו ממון אבל זה אם העידוהו לא היה מחוייב לשלם שהיה יכול לומר חוזרני בי:
 
 
 ###### Korban HaEdah on Jerusalem Talmud Shevuot 4:7:1:2

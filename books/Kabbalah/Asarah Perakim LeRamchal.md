@@ -92,10 +92,10 @@ Malchut came out first, and Ze'ir Anpin after her. And so with all, and the stre
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/2:1](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/2:1)
 
 
-**שבירת הכלים -**עמדו נקודותיו לצאת, אסף ס"ג מ"ה ב"ן שלו, ועלה עמהם למעלה מן הטבור, ופירש שם מסך, מתחיל מלפניו בחזה, ומשפיע ויורד מלאחריו עד כנגד הטבור. ומן הב"ן יצאו מן העינים ע"ס מהימין וע"ס מהשמאל, יצאו וירדו מן הטבור ולמטה, ולקחו אור ממה שלמעלה, כח"ב מאח"פ בשבולת של זקן, והשאר משם ולמטה. ומבפנים ירד ובקע ב''ן כנגדם, והאיר דרך עורו לחוץ, מן הטבור ומן היסוד, נחלק האור לכח"ב, והשאר מאצבעות הרגלים, נמצאו ג"ר מתוקנות זה כנגד זה, והשאר זה תחת זה.
+**שבירת הכלים -** עמדו נקודותיו לצאת, אסף ס"ג מ"ה ב"ן שלו, ועלה עמהם למעלה מן הטבור, ופירש שם מסך, מתחיל מלפניו בחזה, ומשפיע ויורד מלאחריו עד כנגד הטבור. ומן הב"ן יצאו מן העינים ע"ס מהימין וע"ס מהשמאל, יצאו וירדו מן הטבור ולמטה, ולקחו אור ממה שלמעלה, כח"ב מאח"פ בשבולת של זקן, והשאר משם ולמטה. ומבפנים ירד ובקע ב''ן כנגדם, והאיר דרך עורו לחוץ, מן הטבור ומן היסוד, נחלק האור לכח"ב, והשאר מאצבעות הרגלים, נמצאו ג"ר מתוקנות זה כנגד זה, והשאר זה תחת זה.
 
 
-**The Breaking of Vessels**- His vowels were ready to come out, He collected His [names] 63, 45, 52, and went with them to above the bellybutton - meaning, the Name-Screen [Tetragrammaton] - initiated before Him in vision, and flows and goes down behind Him until the point corresponding to the bellybutton. And from [the name] 52 ten sefirot came out from the eyes, from the right; and ten sefirot from the left, they came out and went down from the bellybutton to below, and took light from what was above,
+**The Breaking of Vessels** - His vowels were ready to come out, He collected His [names] 63, 45, 52, and went with them to above the bellybutton - meaning, the Name-Screen [Tetragrammaton] - initiated before Him in vision, and flows and goes down behind Him until the point corresponding to the bellybutton. And from [the name] 52 ten sefirot came out from the eyes, from the right; and ten sefirot from the left, they came out and went down from the bellybutton to below, and took light from what was above,
 
 
 ###### Asarah Perakim LeRamchal 2:2
@@ -471,7 +471,7 @@ The Female is inclusive of her branches, and she is adorned with her adornments.
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/7:1](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/7:1)
 
 
-**פרצופים -**כללם של הפרצופין ב', עשר ספירות, ה' פרצופין. והשאר מתפשטים מהם: א"א ונוק'. או"א. ישסו"ת ראשונים. ישסו"ת שניים. ישראל ורחל, יעקב ולאה. מתלבשים אלו בתוך אלו.
+**פרצופים -** כללם של הפרצופין ב', עשר ספירות, ה' פרצופין. והשאר מתפשטים מהם: א"א ונוק'. או"א. ישסו"ת ראשונים. ישסו"ת שניים. ישראל ורחל, יעקב ולאה. מתלבשים אלו בתוך אלו.
 
 
 ###### Asarah Perakim LeRamchal 7:2
@@ -685,7 +685,7 @@ The Female is inclusive of her branches, and she is adorned with her adornments.
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/9:1](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/9:1)
 
 
-**תולדות הספירות -**תולדותיהם של ספירות ג': מלאכים, ס"א. גשמים. לכל שליחות מלאך, הספירות גוזרות, והמלאך עושה. שנאמר עושה מלאכיי רוחות וגו'.
+**תולדות הספירות -** תולדותיהם של ספירות ג': מלאכים, ס"א. גשמים. לכל שליחות מלאך, הספירות גוזרות, והמלאך עושה. שנאמר עושה מלאכיי רוחות וגו'.
 
 
 ###### Asarah Perakim LeRamchal 9:2
@@ -728,7 +728,7 @@ The Female is inclusive of her branches, and she is adorned with her adornments.
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/10:1](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/10:1)
 
 
-**נשמות -**עבודתו של מקום לנשמות, ה' שמות הם: נ. ר. נ. ח. י. מה' פרצופין. ח"י מאצילות. נשמה, מבריאה. רוח, מיצירה. נפש, מעשיה. נמצא כוחו של אדם, ממלכותו של עשיה, עד כתרו של אצילות. זה שנאמר, נעשה אדם בצלמנו כדמותנו וירדו בדגת הים.
+**נשמות -** עבודתו של מקום לנשמות, ה' שמות הם: נ. ר. נ. ח. י. מה' פרצופין. ח"י מאצילות. נשמה, מבריאה. רוח, מיצירה. נפש, מעשיה. נמצא כוחו של אדם, ממלכותו של עשיה, עד כתרו של אצילות. זה שנאמר, נעשה אדם בצלמנו כדמותנו וירדו בדגת הים.
 
 
 ###### Asarah Perakim LeRamchal 10:2

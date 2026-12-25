@@ -4466,7 +4466,7 @@ footnotes:
 footnotes:
 ⁴⁵ If a document contains two different amounts, the smaller one is operative. Since 100 zuz (denars) equal 25 tetradrachmas, the contract only calls for payment of 20 tetradrachmas.
 ⁴⁶ 100 drachmas (denars).
-⁴⁷ Any indefinite plural has to be interpreted as 2, the smallest integer 1.
+⁴⁷ Any indefinite plural has to be interpreted as 2, the smallest integer >1.
 ⁴⁸ A Persian gold coin. The Yerushalmi in Šeqalim 2:3 identifies the Δαρεικός with the Roman gold denar.
 
 

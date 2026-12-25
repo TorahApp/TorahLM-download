@@ -66,9 +66,9 @@ Version (He): Friedberg Edition (Segments: 5, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20of%20Padua%20on%20Mishneh%20Torah%2C%20Foundations%20of%20the%20Torah/r/6:4:1](https://torahapp.org/share/book/Maharam%20of%20Padua%20on%20Mishneh%20Torah%2C%20Foundations%20of%20the%20Torah/r/6:4:1)
 
 
-**בסוף,**
-**ש"ד משדי**
-**. א"ה בפר"ח גרסינן א"ד מאדני אינו נמחק, ותימא דמ"ש מצד"י בי"ת מצבאות ושי"ן דל"ת משדי דנמחקין לפי שאין שם בפני עצמו, ושמא משום דשם המיוחד הוא יש להחמיר בו יותר. תוספות פרק שבועת העדות:**
+**בסוף,** 
+ **ש"ד משדי**
+ **. א"ה בפר"ח גרסינן א"ד מאדני אינו נמחק, ותימא דמ"ש מצד"י בי"ת מצבאות ושי"ן דל"ת משדי דנמחקין לפי שאין שם בפני עצמו, ושמא משום דשם המיוחד הוא יש להחמיר בו יותר. תוספות פרק שבועת העדות:**
 
 
 

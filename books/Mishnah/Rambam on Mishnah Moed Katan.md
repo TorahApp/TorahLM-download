@@ -173,7 +173,7 @@ And it (i.e., the Mishnah) said: "כדרכו" that he should dig/hollow out a ho
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Moed%20Katan/r/1:5:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Moed%20Katan/r/1:5:1)
 
 
-**רבי מאיר אומר רואין את הנגעים בתחלה כו':** **ועוד אמר ר"מ מלקט אדם עצמות אביו ואמו כו':** כבר ידעת כי מן הנגעים שאמר השם בהם (ויקרא י״ג:ה׳) והסגירו הכהן שבעת ימים ומהם שאמר השם בהם (שם) והסגירו שבעת ימים שנית ומחלוקותם הוא בראייתו בהסגר שני רמ"א כ"א ראה אותו שטהר אומר לו טהור אתה ואם ראה אותו שנטמא שותק וזהו ענין אמרו להקל אבל לא להחמיר. וחכמים למידים ממאמרו לטהרו או לטמאו דכיון שראהו על כל פנים יש לו לדון ולומר טהור או טמא ואין לו לשתוק. ולפיכך אינו רואה במועד כדי שלא יטמאנו וידאג במועד והשם אמר (דברים ט״ז:י״ד) ושמחת בחגך. וכך אין סופדין את המת ל' יום קודם המועד כדי שלא יבא המועד והוא מתאנח ודואג מפני התעוררות אבילותו ואין הלכה כר"מ בשתי ההלכות:
+**רבי מאיר אומר רואין את הנגעים בתחלה כו': ועוד אמר ר"מ מלקט אדם עצמות אביו ואמו כו':** כבר ידעת כי מן הנגעים שאמר השם בהם (ויקרא י״ג:ה׳) והסגירו הכהן שבעת ימים ומהם שאמר השם בהם (שם) והסגירו שבעת ימים שנית ומחלוקותם הוא בראייתו בהסגר שני רמ"א כ"א ראה אותו שטהר אומר לו טהור אתה ואם ראה אותו שנטמא שותק וזהו ענין אמרו להקל אבל לא להחמיר. וחכמים למידים ממאמרו לטהרו או לטמאו דכיון שראהו על כל פנים יש לו לדון ולומר טהור או טמא ואין לו לשתוק. ולפיכך אינו רואה במועד כדי שלא יטמאנו וידאג במועד והשם אמר (דברים ט״ז:י״ד) ושמחת בחגך. וכך אין סופדין את המת ל' יום קודם המועד כדי שלא יבא המועד והוא מתאנח ודואג מפני התעוררות אבילותו ואין הלכה כר"מ בשתי ההלכות:
 
 
 You already knew that there are from the plagues that regarding them God said (Leviticus 13:5): “the priest shall isolate him for another seven days.” And regarding that God said concerning them, “the priest shall isolate him for another seven days,” but they didn’t disagree other than seeing in him a second locking up of the leper for trial, Rabbi Meir states that if he (i.e., the Kohen) saw that he purified, he says to him, “you are [ritually] pure,” but if he saw that he had become defiled, he is silent. And this is the matter when it (i.e., the Mishnah) states: "להקל אבל לא להחמיר", but the Sages learn from what it states (Leviticus 13:39): “for pronouncing it clean or unclean,” for every time that he sees him he needs to decide and to state, “ritually pure” or “ritually impure” but not to be silent (see Tractate Moed Katan 7a; see also The Laws of the Festivals, Chapter 7, Halakha 16, and he doesn’t distinguish between the first locking up of the leper for trial and the second locking up of the leper for trial), and therefore, he (i.e., the Kohen) should not see [the suspected leper] on the [Intermediate Days of the] Festival lest he defile him, and he will be sad, for surely God said (Deuteronomy 16;14): “you shall rejoice in your Festival.” And similarly, he should not eulogize the dead for thirty days prior to the Festival, in order that the Festival would not come when he is sad on account of the fact that his grief is stirred up (see Tractate Moed Katan 8b). But the Halakha is not according to Rabbi Meir in these two matters.
@@ -500,7 +500,7 @@ It says [in the Mishnah]: "יאבדו" – meaning that the Bet Din/Jewish court
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Moed%20Katan/r/2:4:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Moed%20Katan/r/2:4:1)
 
 
-**אין לוקחין בתים עבדים ובהמה אלא לצורך המועד כו':** **אין מפנין מבית לבית אבל מפנה כו':** מבית לבית פי' מבית זה לבית אחר
+**אין לוקחין בתים עבדים ובהמה אלא לצורך המועד כו': אין מפנין מבית לבית אבל מפנה כו':** מבית לבית פי' מבית זה לבית אחר
 
 
 מבית לבית – from this courtyard to another courtyard.
@@ -791,7 +791,7 @@ The Halakha is according to the Sages when they say: "עצרת כרגלים" and
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Moed%20Katan/r/3:7:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Moed%20Katan/r/3:7:1)
 
 
-**אין קורעין ולא חולצין ואין מברין אלא קרוביו של מת כו':** **אין מוליכין לבית האבל לא בטבלא בו':** אמרו אין קורעין אלא קרוביו של מת רוצה לומר בחולו של מועד. כי המשנה הזו מדברת בדברים שמותר לעשותן בחולו של מועד. אבל שלא בחולו של מועד. כל הרוצה לקרוע בגדיו ולחלוץ מנעליו אין מונעין אותו. ועוד זה שאמרנו שאין קורעין בחולו של מועד אלא הקרובים כשאין המת חכם או אדם כשר או אינו עומד בשעת נטילת נשמה כי העיקר אצלנו חכם שמת הכל קרוביו והכל קורעים עליו וכמו כן אדם כשר. ועוד יש לנו עיקר אחר כל העומד בשעת יציאת נשמה חייב לקרוע.
+**אין קורעין ולא חולצין ואין מברין אלא קרוביו של מת כו': אין מוליכין לבית האבל לא בטבלא בו':** אמרו אין קורעין אלא קרוביו של מת רוצה לומר בחולו של מועד. כי המשנה הזו מדברת בדברים שמותר לעשותן בחולו של מועד. אבל שלא בחולו של מועד. כל הרוצה לקרוע בגדיו ולחלוץ מנעליו אין מונעין אותו. ועוד זה שאמרנו שאין קורעין בחולו של מועד אלא הקרובים כשאין המת חכם או אדם כשר או אינו עומד בשעת נטילת נשמה כי העיקר אצלנו חכם שמת הכל קרוביו והכל קורעים עליו וכמו כן אדם כשר. ועוד יש לנו עיקר אחר כל העומד בשעת יציאת נשמה חייב לקרוע.
 
 
 And it (i.e., the Mishnah) states: "אין קורעין אלא קרוביו של מת" – meaning to say, on the Intermediate Days of the Festival, bcause this Mishnah speaks about what is permitted to do on the Intermediate Days of the Festival, but when it is not on the Intermediate Days of the Festival, anyone who wishes to tear his clothing or to remove his shoes, we don’t prevent him. And also, that which we stated that we don’t tear [clothing] on the Intermediate Days of the Festivals other than relatives, if he was not a Scholar or a worthy person or had not been present at the time of death, because of the general principle among us that a Scholar who dies, everyone are his relatives, and everyone tears [clothing] for him, and similarly, for a worthy person, and another general principle among us is that he who stands [with him] at the time that [his] soul departs is obligated to tear [his clothing] (see Tractate Moed Katan 25a and Tractate Shabbat 105b).
@@ -849,7 +849,7 @@ And it (i.e., the Mishnah) states: "אין קורעין אלא קרוביו של
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Moed%20Katan/r/3:8:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Moed%20Katan/r/3:8:1)
 
 
-**אין מניחין את המטה ברחוב שלא להרגיל את ההספד כו':** **נשים במועד מענות אבל לא מטפחות בו':** ולא של נשים לעולם. ר"ל לא במועד ולא בחול. ושל איש אסרו אותו במועד בלבד שלא להרגיל את ההספד במועד על דרך שאמרנו בפרק ראשון ואין הלכה כר' שמעון:
+**אין מניחין את המטה ברחוב שלא להרגיל את ההספד כו': נשים במועד מענות אבל לא מטפחות בו':** ולא של נשים לעולם. ר"ל לא במועד ולא בחול. ושל איש אסרו אותו במועד בלבד שלא להרגיל את ההספד במועד על דרך שאמרנו בפרק ראשון ואין הלכה כר' שמעון:
 
 
 ולא של נשים לעולם – meaning to say neither during the Festival nor other than on Festivals. But for a man it is not forbidden other than on the Festival alone so as to not accustom/bring about eulogies during the Festival, as has been explained above. But the Halakha is not according to Rabbi Yishmael.

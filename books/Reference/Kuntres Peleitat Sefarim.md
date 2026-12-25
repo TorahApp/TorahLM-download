@@ -1544,7 +1544,7 @@ Version (He): Podgorze, 1905 (Wikisource edition) (Segments: 1046)
 [https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Dalet/r/37:1](https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Dalet/r/37:1)
 
 
-**לז) - דרכי ה'**, תרי"ג מצות לר"ש די אוליווירה (א"ד תמ"ו).
+**לז) - דרכי ה'** , תרי"ג מצות לר"ש די אוליווירה (א"ד תמ"ו).
 
 
 ###### Kuntres Peleitat Sefarim, Letter Dalet 38:1
@@ -2552,7 +2552,7 @@ Version (He): Podgorze, 1905 (Wikisource edition) (Segments: 1046)
 [https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Chet/r/46:1](https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Chet/r/46:1)
 
 
-**מו)*) - חיי ארי'**, שו"ת להרהג"מ חיים אריה ליבוש איש הורוויץ הלוי אבד"ק קראקא. וראיתי בספר היקר והנורא שדה חמד שהרבה פעמים משתעשע בתורתו ומביאם להלכה.
+**מו)*) - חיי ארי'** , שו"ת להרהג"מ חיים אריה ליבוש איש הורוויץ הלוי אבד"ק קראקא. וראיתי בספר היקר והנורא שדה חמד שהרבה פעמים משתעשע בתורתו ומביאם להלכה.
 
 
 ###### Kuntres Peleitat Sefarim, Letter Chet 47:1
@@ -2632,7 +2632,7 @@ Version (He): Podgorze, 1905 (Wikisource edition) (Segments: 1046)
 [https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Chet/r/56:1](https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Chet/r/56:1)
 
 
-**נו)*) - חסדי ה'**, ע"פ ולך ה' החסד וגו' למו"ה משה מרדכי מרגליות אבד"ק קראקא (שם שמ"ט).
+**נו)*) - חסדי ה'** , ע"פ ולך ה' החסד וגו' למו"ה משה מרדכי מרגליות אבד"ק קראקא (שם שמ"ט).
 
 
 ###### Kuntres Peleitat Sefarim, Letter Chet 57:1
@@ -3454,7 +3454,7 @@ Version (He): Podgorze, 1905 (Wikisource edition) (Segments: 1046)
 [https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Mem/r/7:1](https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Mem/r/7:1)
 
 
-**ז) - מאמר שבתות ה'**, להרמ"ע מפאנו לבוב תרכ"ג **ומאמר העתים** דירנפורט תנ"ג **ומאמר הנפש** (פיעטרקוב).
+**ז) - מאמר שבתות ה'** , להרמ"ע מפאנו לבוב תרכ"ג **ומאמר העתים** דירנפורט תנ"ג **ומאמר הנפש** (פיעטרקוב).
 
 
 ###### Kuntres Peleitat Sefarim, Letter Mem 8:1
@@ -4110,7 +4110,7 @@ Version (He): Podgorze, 1905 (Wikisource edition) (Segments: 1046)
 [https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Mem/r/91:1](https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Mem/r/91:1)
 
 
-**צא)*) - מעון ארי'**, דרשות וענינים שונים אבד"ק זאלאשציק ובסוף ימיו קבע דירתו בקראקא (ושמ"ך).
+**צא)*) - מעון ארי'** , דרשות וענינים שונים אבד"ק זאלאשציק ובסוף ימיו קבע דירתו בקראקא (ושמ"ך).
 
 
 ###### Kuntres Peleitat Sefarim, Letter Mem 92:1
@@ -5767,7 +5767,7 @@ Version (He): Podgorze, 1905 (Wikisource edition) (Segments: 1046)
 [https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Peh/r/40:1](https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Peh/r/40:1)
 
 
-**מ) - פירוש המשניות**, נקוב בשם **משנת חיים**, לר' זכריה מהרובשוב (א"ד תצ"א).
+**מ) - פירוש המשניות** , נקוב בשם **משנת חיים**, לר' זכריה מהרובשוב (א"ד תצ"א).
 
 
 ###### Kuntres Peleitat Sefarim, Letter Peh 41:1
@@ -5919,7 +5919,7 @@ Version (He): Podgorze, 1905 (Wikisource edition) (Segments: 1046)
 [https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Peh/r/59:1](https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Peh/r/59:1)
 
 
-**נט) -**פסק ר"י ליאון בן צור ור"י ישראל בר' רפאל פינצי מריקאנטי**בדברי ריב וגאוני רומי השיגו עליו ובטלוהו (רומא קרא"ו) ועיין ח"א יו"ד של"ג.**
+**נט) -** פסק ר"י ליאון בן צור ור"י ישראל בר' רפאל פינצי מריקאנטי **בדברי ריב וגאוני רומי השיגו עליו ובטלוהו (רומא קרא"ו) ועיין ח"א יו"ד של"ג.**
 
 
 ###### Kuntres Peleitat Sefarim, Letter Peh 60:1
@@ -6507,7 +6507,7 @@ Version (He): Podgorze, 1905 (Wikisource edition) (Segments: 1046)
 [https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Kof/r/12:1](https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Kof/r/12:1)
 
 
-**יב) - קונטרס מלחמה לה'**, להרב המני"ח (א"ד תע"ד).
+**יב) - קונטרס מלחמה לה'** , להרב המני"ח (א"ד תע"ד).
 
 
 ###### Kuntres Peleitat Sefarim, Letter Kof 13:1
@@ -7895,7 +7895,7 @@ Version (He): Podgorze, 1905 (Wikisource edition) (Segments: 1046)
 [https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Shin/r/111:1](https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Shin/r/111:1)
 
 
-**קיא) - שפת אמת ולשון זהורית וכו'**, ליעב"ץ, והוא ספר הראשון שיצא ללחום נגד הג' בעל או"ת.
+**קיא) - שפת אמת ולשון זהורית וכו'** , ליעב"ץ, והוא ספר הראשון שיצא ללחום נגד הג' בעל או"ת.
 
 
 ###### Kuntres Peleitat Sefarim, Letter Shin 112:1
@@ -8125,7 +8125,7 @@ Version (He): Podgorze, 1905 (Wikisource edition) (Segments: 1046)
 [https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Tav/r/2:1](https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Tav/r/2:1)
 
 
-**ב) - תהלות ה'**, על תהלים לבעל שבט מוסר (שאלוניקו תקצ"ו).
+**ב) - תהלות ה'** , על תהלים לבעל שבט מוסר (שאלוניקו תקצ"ו).
 
 
 ###### Kuntres Peleitat Sefarim, Letter Tav 3:1

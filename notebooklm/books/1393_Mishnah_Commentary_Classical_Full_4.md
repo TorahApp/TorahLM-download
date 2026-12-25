@@ -23696,5085 +23696,6 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 561, License: Public Doma
 
 ---
 
-# Yachin on Mishnah Niddah
-
-יכין נדה
-
-Link: [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-First part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, containing brief explanations of the Mishnah’s simple meaning.
-
-Sections: Chapter-Seif-Comment
-
-Location: Mishnah/Acharonim on Mishnah/Yachin/Seder Tahorot
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 419, License: Public Domain)
-
-
-## Chapter 1
-
-
-### Seif 1
-
-###### Yachin on Mishnah Niddah 1:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:1:1)
-
-
-**שמאי אומר כל הנשים**
- אפי' אינה מד' נשים דלקמן במ"ג:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Niddah 1:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:2:1)
-
-
-**דיין שעתן**
- דבראתה דם. א"א דנתעכב ברחם. והרי מטמא בבית החיצון. ותטמא לתרומה שנגעה למפרע. דא"כ יחוש גם הבעל לפרוש מאשתו שמא תראה אח"כ:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Niddah 1:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:3:1)
-
-
-**הלל אומר מפקידה לפקידה**
- כל תרומות שנגעה למפרע משעת בדיקה האחרונה שמצאה א"ע טהורה עד שעת ראיי' דם כולן טמאים. אבל לבעלה אמ"ט למפרע:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Niddah 1:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:4:1)
-
-
-**ואפילו לימים הרבה**
- בין בדיקה לראיי':
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Niddah 1:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:5:1)
-
-
-**אלא מעת לעת ממעט על יד**
- ר"ל אחר:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Niddah 1:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:6:1)
-
-
-**מפקידה לפקידה**
- אם בין בדיקה לראיי' טפי ממעל"ע. טמאה מעל"ע למפרע מדאינו אלא קנסא. על שעברה אתקנת חכמים לבדוק בבוקר ובערב:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Niddah 1:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:7:1)
-
-
-**ומפקידה לפקידה ממעטת על יד מעת לעת**
- דאם מעל"ע טפי. טמאה רק עד הבדיקה למפרע:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Niddah 1:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:8:1)
-
-
-**כל אשה שיש לה וסת**
- זמן קבוע לראיית דם ג"פ:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Niddah 1:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:9:1)
-
-
-**דיה שעתה**
- דחזקה לאורח בזמנו בא ולא חיישי' כלל למפרע:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Niddah 1:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:10:1)
-
-
-**והמשמשת בעדים**
- ה"ק ומשמשת בעדים. ור"ל אע"ג דביש לה וסת דיה שעתה. מצוה לה לבדוק במטלית קודם תשמיש ואחר תשמיש בעסוק' בטהרות:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Niddah 1:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:11:1)
-
-
-**הרי זו כפקידה**
- ר"ל בדיקה שאחר תשמיש הר"ז כפקידה. ולא תחוש ממנו ולמפרע. ולא אמרי' ראתה טפת דם כחרדל וחפהו ש"ז שלאחר תשמיש. אבל בדיקה שקודם תשמיש לא. מדמהירה לתשמיש לא תבדק יפה:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Niddah 1:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:12:1)
-
-
-**וממעטת על יד מעת לעת ועל יד מפקידה לפקידה**
- אותה בדיקה שאחר תשמיש ממעטת זמן טומאה למפרע:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Niddah 1:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:13:1)
-
-
-**כיצד דיה שעתה**
- אותה שיש לה וסת:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Niddah 1:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:14:1)
-
-
-**היתה יושבת במטה**
- קמ"ל מטה לדיוקא דבאין לה וסת. אף מטה הו"ל למפרע אה"ט כמשכב נדה ומטמא או"כ.
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Niddah 1:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:15:1)
-
-
-**אע"פ שאמרו מטמאה מעת לעת**
- באין לה וסת:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Niddah 1:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:16:1)
-
-
-**אינה מונה**
- ז"י נדה וכו' דסד"א תהוי מקולקלת למפרע כרואה כתם פ"ו מי"ג קמ"ל:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Niddah 1:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:17:1)
-
-
-**רבי אליעזר אומר ארבע נשים דיין שעתן**
- מדאין רגילות לראות דם:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Niddah 1:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:18:1)
-
-
-**אבל הלכה כרבי אליעזר**
- סתם מתני' קא' הכי. רב"א:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Niddah 1:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:19:1)
-
-
-**משיודע עוברה**
- בסוף ג' חדשים שא' מהן חסר:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Niddah 1:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:20:1)
-
-
-**מניקה עד שתגמול את בנה**
- לסוף עשרים וארבעה חדש מלידה. ובלא גמלה אח"כ. אפילו הכי מטמאה:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Niddah 1:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:21:1)
-
-
-**נתנה בנה למניקה**
- תוך זמן זה:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Niddah 1:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:22:1)
-
-
-**רבי מאיר אומר מטמאה מעת לעת**
- סבירא ליה דמשום הכי מסולקת דם דדם נעכר ונעשה חלב. משא"כ באינה מניקה:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Niddah 1:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:23:1)
-
-
-**וחכמים אומרים דיה שעתה**
- סבירא ליה דמשום הכי מסולקת דם דאיבריה מתפרקין בלידה. וא"כ אפי' אינה מניקה:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Niddah 1:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:24:1)
-
-
-**כל שעברו עליה שלש עונות**
- ר"ל צ' יום בלי ראיית דם:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Niddah 1:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:25:1)
-
-
-**סמוך לזקנתה**
- כל שראויי' לקרותה אימא ע"י זקנתה ושותקת:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Niddah 1:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:26:1)
-
-
-**רבי אליעזר אומר כל אשה**
- אפי' דלאו זקינה:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Niddah 1:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:27:1)
-
-
-**שעברו עליהן שלש עונות**
- ולא כת"ק דס"ל מעוברת אחר פ"ט יום ומיניקה מיד אחר לידה:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Niddah 1:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:28:1)
-
-
-**ובמה אמרו דיה שעתה**
- בד' נשים:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Niddah 1:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:29:1)
-
-
-**ואם ראתה הראשונה מאונס**
- ע"י פעולה או אכילה המגיר דם:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Niddah 1:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:30:1)
-
-
-**אף השניה דיה שעתה**
- ונ"ל דאיפכא לא. מדהורעה בראיי' ראשונה לא תלינן ראייה בדבר אחר:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Niddah 1:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:31:1)
-
-
-**צריכה להיות בודקת**
- ערב ובוקר בעוסקת בטהרות:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Niddah 1:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:32:1)
-
-
-**חוץ מן הנדה**
- דגם בלא תראה טמאה ז"י מדראתה יום א'. וגם אינה קובעת לוסת ע"י ראיי' שבהן:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Niddah 1:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:33:1)
-
-
-**והיושבת על דם טוהר**
- דג"כ אינה קובעת וסת בהן:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Niddah 1:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:34:1)
-
-
-**ומשמשת בעדים**
- אפי' יש לה וסת. ודוקא בעוסקת בטהרות. דאל"כ אפי' אין לה וסת א"צ לבדק לבעלה:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Niddah 1:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:35:1)
-
-
-**ובתולה**
- בבעילות ראשונות:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Niddah 1:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:36:1)
-
-
-**שדמיה טהורים**
- דתולים בבתולים לב"ש עד ד' לילות. ולב"ה עד שתחי' המכה. ואפי' משונה מראיתו מדם בעילה. תלינן השנוי בתשמיש. ובלא שמשה בזמן הנ"ל. צריכה בדיקה בקר וערב פן ישתנה הראיי':
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Niddah 1:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:37:1)
-
-
-**ופעמים צריכה להיות בודקת**
- כל המחוייבת לבדוק:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Niddah 1:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:38:1)
-
-
-**ובשעה שהיא עוברת לשמש את ביתה**
- ל"מ נ"ל דר"ל דבשעת תשמיש נמי צריכה לבדוק פעמים. קודם ולאחר תשמיש. ולהכי לא קא' ד' פעמים. דתשמיש לא פסיקא לי'. ולרמב"ם הכא רק אבדיקה דלפני תשמיש. דאינו חיוב רק בעסוקה בטהרות. משא"כ בדיקה שאחר תשמיש שהוא מדינא לכל הנשים. לא נקט לה מתני' דהכא. ולדידיה נראה לי דבדיקה שחרית וערבית. בחדא חשיב להו:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Niddah 1:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:39:1)
-
-
-**רבי יהודה אומר אף בשעת עברתן מלאכול בתרומה**
- לטהר מה ששיירה כשתראה דם אח"כ:
-
-
-
-## Chapter 2
-
-
-### Seif 1
-
-###### Yachin on Mishnah Niddah 2:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:1:1)
-
-
-**ובאנשים תקצץ**
- לטותא שלא יגע כלל. מחשש חימום והוצאות ש"ז לבטלה. מיהו זב שבודק למנות ראיותיו ב' לטומאה וג' לקרבן ולמנות ז"נ ג"כ משובח:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Niddah 2:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:2:1)
-
-
-**החרשת**
- שאינה שומעת ואינה מדברת:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Niddah 2:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:3:1)
-
-
-**והסומא**
- אינה משנה דקיי"ל בודקת בעצמה ומראת לחברותיה:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Niddah 2:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:4:1)
-
-
-**מתקנות אותן**
- לבדקן ולהטבילן:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Niddah 2:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:5:1)
-
-
-**דרך בנות ישראל משמשות בשני עדים אחד לו**
- אחר תשמיש. ולרמב"ם הכא נקט חיובא אפי' אינה עסוק' בטהרות. ולרש"י ור"ב דוקא בעסוקה בטהרות:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Niddah 2:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:6:1)
-
-
-**הצנועות מתקנות להן שלישי**
- לרמב"ם דמתני' בלא עסוקה בטהרות. א"כ בכה"ג שפיר רק צנועות בודקות לפני תשמיש. ולרש"י דבעסוקה בטהרות מיירי. א"כ בכה"ג כל הנשים אפי' לפני תשמיש חייבין. רק קמ"ל דצנועות בודקות בעד נקי שלא בדקה בו עוד. אפי' קודם התשמיש ומכ"ש אחר תשמיש שיש רבוי שכבת זרע. כולן חייבות לבדוק בעד נקי:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Niddah 2:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:7:1)
-
-
-**לתקן את הבית**
- ר"ל קודם תשמיש:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Niddah 2:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:8:1)
-
-
-**נמצא**
- דם:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Niddah 2:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:9:1)
-
-
-**על שלו**
- אפי' שהה מלקנח:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Niddah 2:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:10:1)
-
-
-**טמאין**
- טומאת ז':
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Niddah 2:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:11:1)
-
-
-**וחייבין קרבן**
- חטאת כבועל נדה:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Niddah 2:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:12:1)
-
-
-**נמצא על שלה אותיום**
- מיד אחר תשמיש:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Niddah 2:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:13:1)
-
-
-**טמאים מספק**
- לתלות תרומה שנגעו ולא לשרפה:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Niddah 2:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:14:1)
-
-
-**ופטורים מן הקרבן**
- מחטאת אבל חייבים באשם תלוי:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Niddah 2:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:15:1)
-
-
-**איזהו אחר זמן כדי שתרד מן המטה ותדיח פניה**
- ר"ל בכדי שתושיט ידה תחת הכר ליטל העד ותבדק בו:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Niddah 2:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:16:1)
-
-
-**ואחר כך**
- בראתה אחר שיעור זה:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Niddah 2:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:17:1)
-
-
-**מטמאה**
- רק לטהרות:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Niddah 2:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:18:1)
-
-
-**מעת לעת**
- למפרע:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Niddah 2:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:19:1)
-
-
-**ואינה מטמאה את בועלה**
- טומ' ז' כבועל נדה. רק טומאת ערב מד"ס. כנוגע בה:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Niddah 2:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:20:1)
-
-
-**ומודים חכמים לר' עקיבא ברואה כתם שמטמאה את בועלה**
- להבא אף דכתם נמי מד"ס. עכ"פ מסתבר טפי דדם נדה הוא. מדלא נתעסקה בדם אחר:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Niddah 2:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:21:1)
-
-
-**כל הנשים בחזקת טהרה לבעליהן**
- בנודע לו שטהורה היתה א"צ לשאלה אח"כ. אפי' הגיע וסתה. אם שהה כשיעור שתטבול כיון דוסתות מד"ס. ס' טבילה מוציא מידי ס' ראיי':
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Niddah 2:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:22:1)
-
-
-**הבאין מן הדרך**
- קמ"ל אף דאין בעלה אצלה. רמיא אנפשה לטבול:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Niddah 2:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:23:1)
-
-
-**בית שמאי אומרים צריכה שני עדים על כל תשמיש ותשמיש**
- לפניו ולאחריו. ומחר תעיין בכולם. ולא תבדק בעד א'. דשמא תחפם ש"ז שמבעילות אחרונות טפת הדם שראתה בבדיקות ראשונות:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Niddah 2:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:24:1)
-
-
-**או תשמש**
- ר"ל תבדק העד בכל תשמיש:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Niddah 2:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:25:1)
-
-
-**בית הלל אומרים דיה בשני עדים כל הלילה**
- א' תחילת הלילה וא' בסוף הכל:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Niddah 2:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:26:1)
-
-
-**משל משלו חכמים באשה**
- בית רחם שלה נחלק לג' מקומות:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Niddah 2:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:27:1)
-
-
-**החדר**
- הוא בפנים לצד אחוריה והוא המקור:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Niddah 2:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:28:1)
-
-
-**והפרוזרור**
- סמוך לחדר לצד פניה:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Niddah 2:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:29:1)
-
-
-**והעלייה**
- ע"ג שתיהן ומנוקב לפרוזדור:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Niddah 2:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:30:1)
-
-
-**טמא**
- ודם עליי' טהור:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Niddah 2:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:31:1)
-
-
-**נמצא בפרוזדור ספקו טמא**
- מספק טמאה טומאה וודאי'. ורק בנמצא מלול העלי' ולפני'. דאל"כ הוה ליה ס' טומאה דשמא מעליה:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Niddah 2:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:32:1)
-
-
-**וכקרן**
- כמו כי קרן עור:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Niddah 2:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:33:1)
-
-
-**וכמזוג**
- כיין אדום מזוג במים:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Niddah 2:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:34:1)
-
-
-**בית שמאי אומרים אף כמימי תלתן**
- שנשרו במים:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Niddah 2:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:35:1)
-
-
-**וכמימי בשר צלי**
- מוחל היוצא ממנו:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Niddah 2:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:36:1)
-
-
-**ובית הלל מטהרין**
- ולת"ק תולין:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Niddah 2:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:37:1)
-
-
-**הירוק**
- כאתרוג ככל סתם ירוק אם לא סיים ככרתי [כתוס' נדה די"ט]:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Niddah 2:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:38:1)
-
-
-**אמר רבי מאיר אם אינו מטמא משום כתם**
- לטמא האשה:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Niddah 2:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:39:1)
-
-
-**מטמא משום משקה**
- עכ"פ הו"ל דם להכשיר זרעים לק"ט:
-
-
-
-### Seif 40
-
-###### Yachin on Mishnah Niddah 2:40:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:40:1)
-
-
-**רבי יוסי אומר לא כך ולא כך**
- דהרי להכשיר בעינן דם שהנפש יוצא בו:
-
-
-
-### Seif 41
-
-###### Yachin on Mishnah Niddah 2:41:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:41:1)
-
-
-**כדם המכה**
- של תחילת שחיטה. וי"א דהקזה:
-
-
-
-### Seif 42
-
-###### Yachin on Mishnah Niddah 2:42:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:42:1)
-
-
-**שחור כחרת**
- מין צבע שחור:
-
-
-
-### Seif 43
-
-###### Yachin on Mishnah Niddah 2:43:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:43:1)
-
-
-**עמוק מכן**
- שחור ביותר מזה:
-
-
-
-### Seif 44
-
-###### Yachin on Mishnah Niddah 2:44:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:44:1)
-
-
-**טמא**
- וה"ה בכל הדמים. רק כמזוג אפי' עמוק טהור. בלא האדי' יותר ממזוג:
-
-
-
-### Seif 45
-
-###### Yachin on Mishnah Niddah 2:45:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:45:1)
-
-
-**דיהה מכן**
- חלש בשחרות:
-
-
-
-### Seif 46
-
-###### Yachin on Mishnah Niddah 2:46:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:46:1)
-
-
-**וכקרן כרכום כברור שבו**
- כעלה הברור והמזהיר באדמימות שבו:
-
-
-
-### Seif 47
-
-###### Yachin on Mishnah Niddah 2:47:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:47:1)
-
-
-**מבקעת בית כרם**
- שם מקום:
-
-
-
-### Seif 48
-
-###### Yachin on Mishnah Niddah 2:48:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:48:1)
-
-
-**ומציף מים**
- נותן כ"כ מים עד שיהיו צפין ע"ג העפר וחוזר ומעכירן:
-
-
-
-### Seif 49
-
-###### Yachin on Mishnah Niddah 2:49:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:49:1)
-
-
-**וכמזוג**
- מזוג שאמרנו כיצד:
-
-
-
-## Chapter 3
-
-
-### Seif 1
-
-###### Yachin on Mishnah Niddah 3:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:1:1)
-
-
-**אם יש עמה דם טמאה**
- נדה:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Niddah 3:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:2:1)
-
-
-**טהורה**
- ואפי' דם בחתיכה. דם חתיכה הוא ולא ממקור:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Niddah 3:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:3:1)
-
-
-**טמאה**
- ס"ל א"א לפתיחת קבר בלא דם מעט ונאבד:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Niddah 3:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:4:1)
-
-
-**כמין שערה**
- שער:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Niddah 3:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:5:1)
-
-
-**כמין יבחושים**
- יתושים:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Niddah 3:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:6:1)
-
-
-**תטיל למים**
- וישהו כ"ד שעות בפושרין:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Niddah 3:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:7:1)
-
-
-**טהורה**
- דמדמעוטין נינהו אפי' ר"י מודה דאפשר לפתיחת הקבר בלא דם:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Niddah 3:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:8:1)
-
-
-**שקצים ורמשים**
- שקצים היינו מה שפרה ורבה. ורמש אינו פרה ורבה. רב"א:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Niddah 3:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:9:1)
-
-
-**ואם אין ידוע תשב לזכר ולנקבה**
- ר"ל שניהן לחומרא. דיולדת זכר יש לה ז' ימי טומ' ול"ג ימי טוהר. ולנקיבה י"ד ימי טומאה וס"ו ימי טוהר וזו מספק יש לה י"ד ימי טומאה ורק ל"ג ימי טוהר:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Niddah 3:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:10:1)
-
-
-**אינו ולד**
- צורת פנים כשל אדם כ"ע לא פליגי דבעינן. כי פליגי בשעורא. לר"מ כולה פנים בעינן לכל הפחות. ולרבנן בעין א' כאדם סגי:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Niddah 3:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:11:1)
-
-
-**המפלת שפיר**
- חתיכה וי"א שפופרת של ביצה:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Niddah 3:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:12:1)
-
-
-**מלא גנונים**
- כתולעים:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Niddah 3:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:13:1)
-
-
-**אינה חוששת לולד**
- דבאין דם טהורה לגמרי:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Niddah 3:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:14:1)
-
-
-**ואם היה מרוקם**
- כצורת ולד גופו כעדש' ב' עיניו כב' טיפי זבוב מרוחקות זמ"ז. ב' נחיריו כב' טיפי זבוב מקורבי'. ופיו כשערה. וידים ורגלים אין לו:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Niddah 3:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:15:1)
-
-
-**המפלת סנדל**
- חתיכה כסנדל. והוא ולד שנתקלקל:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Niddah 3:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:16:1)
-
-
-**או שליא**
- קרום שהולד מונח בו:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Niddah 3:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:17:1)
-
-
-**רבי שמעון אומר נימוק הולד עד שלא יצא**
- ובטל ברוב בדם לידה:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Niddah 3:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:18:1)
-
-
-**תשב לנקבה בלבד**
- כיון דנקיבה וודאי הכא. הרי ימי טהרה וטומאה דזכר מובלעים בהנך דנקיבה:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Niddah 3:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:19:1)
-
-
-**יצא**
- ולד דעלמא:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Niddah 3:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:20:1)
-
-
-**מחותך או מסורס**
- שיצא שלם אבל דרך רגליו:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Niddah 3:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:21:1)
-
-
-**עד שיצא רוב ראשו**
- דאז ראשו כרובו ואפי' מחותך:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Niddah 3:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:22:1)
-
-
-**משיצא פדחתו**
- מצח:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Niddah 3:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:23:1)
-
-
-**המפלת ואין ידוע מה הוא**
- אם זכר או נקיבה:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Niddah 3:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:24:1)
-
-
-**ולנדה**
- דאין לה ימי טוהר כנדה וטמאה י"ד יום אפי' נקיים ואסורה למקדש ולקודש עד סוף פ' כיולדת נקיבה. וצריכה טבילה לסוף מ' כזכר ולסוף פ' כנקיבה. למ"ד טבילה בזמנה מצוה. ודוקא בלא הוחזקה מעוברת דאל"כ רוב נשים ולד מעליא ילדן:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Niddah 3:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:25:1)
-
-
-**המפלת ליום ארבעים**
- לטבילתה:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Niddah 3:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:26:1)
-
-
-**תשב לזכר**
- שבעה ימי טומאה אפי' היא לידה יבשתא:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Niddah 3:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:27:1)
-
-
-**ולנדה**
- דאין לה ימי טוהר:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Niddah 3:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:28:1)
-
-
-**זה וזה לארבעים ואחד**
- חכמים כת"ק. רק תנא קמשמע לן אף על גב דמסתברא כר"י מדימי טהרה וטומאה כפול בנקיבה. הכי נמי יצירתו כפול. אפילו הכי קיימא לן כת"ק. להכי חזר ושנאה בלשון רבים:
-
-
-
-## Chapter 4
-
-
-### Seif 1
-
-###### Yachin on Mishnah Niddah 4:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:1:1)
-
-
-**נדות מעריסתן**
- ר"ל מקטנותן. דכותיס לא דרשי וי"ו דואשה לרבות קטנה שראתה דם שתטמא ומתני' ר"מ היא דחייש למיעוט קטנות הרואות:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Niddah 4:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:2:1)
-
-
-**והכותים מטמאים משכב תחתון כעליון**
- ר"ל משכבן טמא כעליונו של זב דאמ"ט אדם וכלים דדינו ככל בועל נדה:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Niddah 4:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:3:1)
-
-
-**מפני שהן בועלי נדות**
- דאף דגדולות שלהן נזהרות בדיני נדה. עכ"פ מדמונין יום שפוסקות בו זיבה לז"נ נמצא יבעלה נדה. רב"א:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Niddah 4:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:4:1)
-
-
-**והן**
- ר"ל ועוד שהן וכו':
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Niddah 4:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:5:1)
-
-
-**יושבות על כל דם ודם**
- אפי' על דם ירוק דטהור לדידן מטמאין אותו וזה קלקולם. שעי"ז לא תחוש למנות ז' ימי נדה. מראיית דם אדום שתראה תוך ז"י מראיית הירוק. וכשתטבול תוך ז"י מראיית האדום יבעל נדה:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Niddah 4:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:6:1)
-
-
-**ואין חייבין עליה על ביאת מקדש**
- בגמרא מוכח דאמשכבות דלעיל קאי. דבהכניסן למקדש פטור:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Niddah 4:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:7:1)
-
-
-**ואין שורפין עליהם את התרומה**
- דבנגע המשכב בתרומה תולין. ואילה"ק הרי כותי כע"ה דבגדיו אה"ט שמא ישבה עליהן אשתו נדה. ואת"ל דמיירי דהמשכב הי' של חבר. עכ"פ הרי הכותי שדרס עליו. הי' לבוש בגדיו. והו"ל כנושא מדרס דמטמא למשכב במגע בעודו בחבורין למדרס. והו"ל לשרוף לתרומה שנגעה במשכב כפ"ד דטהרות מ"ה. י"ל דמיירי כשטבל הכותי הוא ובגדיו. ודרס אח"כ אמשככ של חבר. או שדרס עליו ערום אחר שטבל דאזלי מני' טומאת נושא בגדי ע"ה דהרי טבל. וליכא רק חשש שמא תוך ז"י קודם טבילה. בעל נדה. ולא הועילה לו טבילה. ועכ"פ הו"ל ס"ס ס' לא בעל תוך ז"י. וס' לא צירף דם ירוק. ולהכי אין שורפין לתרומה שנגעה במשכב:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Niddah 4:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:8:1)
-
-
-**בזמן שנהגו ללכת בדרכי אבותיהן**
- ה"ה בסתמא:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Niddah 4:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:9:1)
-
-
-**עד שיפרשו ללכת בדרכי אבותיהן**
- ובסתמא כישראלית:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Niddah 4:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:10:1)
-
-
-**דם עובדת כוכבים**
- דמה כדם בהמה. רק מעיינותיה טמאים מד"ס. דכזבים הם. רק דם שאינו מעין. דאינו מתעגל ומתאסף תחלה קודם שיצא כרוק ומי רגלים. רק נוטף ויוצא ראשון ראשון. להכי לב"ש טהור לגמרי דעבדו בה רבנן היכר' דמד"ס הוא. ולא נשרוף על שאר מעיינותיה תרומה וקדשים:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Niddah 4:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:11:1)
-
-
-**ודם טהרה**
- דם טוהר דמצ"ע טהור הוא:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Niddah 4:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:12:1)
-
-
-**של מצורעת**
- אע"ג דמעינותיה טמאין. דם לאו מעין הוא:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Niddah 4:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:13:1)
-
-
-**וכמימי רגליה**
- דטמאים ואפ"ה יש היכר בדם עובדת כוכבים דמד"ס הוא. מדמטמא לח ולא יבש. דלא כשאר דם נדה דמטמא לח ויבש. ודם טוהר דמצורע' ס"ל טמא מדאירייתא דרבי' קרא דלהוי כשאר מעין לטמא לח ולא יבש:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Niddah 4:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:14:1)
-
-
-**דם יולדת שלא טבלה**
- אחר שעברו ימי טומאת לידה ז' לזכר וי"ד לנקיבה:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Niddah 4:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:15:1)
-
-
-**וכמימי רגליה**
- אף דמשום דם טומאת לידה א"א לטמאו דהדי דם טוהר הוא. דביומי תלא רחמנא. וגם משום דלא טבלה עדיין אי אפשר לטמאו כשאר מעיינותיה. דדם לאו מעין הוא. אפילו הכי טמא מדברי סופרים. גזירה אטו קודם ז'. ולהיכר דמדברי סופרים הוא טמאוהו כרוק לח ולא יבש:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Niddah 4:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:16:1)
-
-
-**ובית הלל אומרים מטמא לח ויבש**
- ס"ל דביומי וטבילה תלי רחמנא. וכל זמן שלא טבל' טמא מצ"ע כדם טומאת לידה:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Niddah 4:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:17:1)
-
-
-**ומודים ביולדת בזוב**
- שהיתה זבה כשילדה דאז צריכה אחר טומאת לידה ז"נ:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Niddah 4:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:18:1)
-
-
-**שהיא מטמאה לח ויבש**
- אף אחר עבור ימי טומאת לידה. בלא ספרה ז"נ. הו"ל כדם זבה דטמא מצ"ע מדאו'. ובספרה ולא טבלה פליגי כלעיל:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Niddah 4:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:19:1)
-
-
-**המקשה נדה**
- ה"ק המקשה לילד בימי נדה נדה. ור"ל אף דדם קושי דלידה תוך י"א ימי זיבה טהו'. על כל פנים בראתה ע"י קושי תוך ז"י נדה טמאה:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Niddah 4:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:20:1)
-
-
-**קשתה שלשה ימים**
- ר"ל שראתה ג"י רצופים מחמת קשוי לידה:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Niddah 4:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:21:1)
-
-
-**בתוך אחד עשר יום**
- של זיבה:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Niddah 4:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:22:1)
-
-
-**ושפתה מעת לעת**
- ר"ל ונחה מעת לעת מחבלי לידה:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Niddah 4:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:23:1)
-
-
-**הרי זו יולדת בזוב**
- דמדשפתה בין ראיי' ללידה אתגלאי דלאו דם קושי הוה:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Niddah 4:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:24:1)
-
-
-**ר' יהושע אומר לילה ויום כלילי שבת ויומו**
- ר"ל אף דשפתה מעת לעת טהורה עד שתשפות לילה שלימה ואח"כ יום שלם כשבת:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Niddah 4:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:25:1)
-
-
-**ולא מן הדם**
- ר"ל ושפתה שאמרנו אף ששפתה רק מצער. ג"כ טמאה:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Niddah 4:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:26:1)
-
-
-**כמה הוא קשויה**
- שלא תטמא ע"י כל דם שתראה בימי זיבה:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Niddah 4:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:27:1)
-
-
-**ר' מאיר אומר אפילו ארבעים**
- לבריאה:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Niddah 4:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:28:1)
-
-
-**וחמשים**
- לחולה:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Niddah 4:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:29:1)
-
-
-**ר' יהודה אומר דיה חדשה**
- רק בחודש ט'. טהור דם קושי בימי זיבה:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Niddah 4:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:30:1)
-
-
-**ר' יוסי ור' שמעון אומרים אין קישוי יותר משתי שבתות**
- שסמוך ללידה. ובראתה ג"י קודם לכן בי"א ימי זיבה. אפי' מקשה והולכת עד לידה. הו"ל יולדת בזוב:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Niddah 4:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:31:1)
-
-
-**המקשה בתוך שמונים של נקבה**
- שנתעברה אחר י"ד ימי טומאה והפילה:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Niddah 4:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:32:1)
-
-
-**כל דמים שהיא רואה טהורים**
- דכל דם שתוך ימי טוהר דם טוהר הוא:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Niddah 4:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:33:1)
-
-
-**עד שיצא הולד**
- דאז טמאה לידה אפי' בלא ראיית דם:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Niddah 4:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:34:1)
-
-
-**ור' אליעזר מטמא**
- בראתה תוך מלאת בימי נדה טמאה דמדבא בקושי. לאו דם טוהר הוא:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Niddah 4:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:35:1)
-
-
-**אמרו לו לר' אליעזר ומה במקום שהחמיר בדם השופי**
- ר"ל בשאר יולדת דבראתה ג"י בימי זוב בלי קשוי דטמאה זיבה:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Niddah 4:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:36:1)
-
-
-**הקל בדם הקושי**
- בראתה ג"י בקשוי טהורה:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Niddah 4:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:37:1)
-
-
-**מקום שהקל בדם השופי**
- כימי טוהר דבראתה בהן. אפי' בימי נדה בלי קשוי טהורה:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Niddah 4:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:38:1)
-
-
-**אינו דין שנקל בדם הקושי**
- אף בילדה בנדה:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Niddah 4:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:39:1)
-
-
-**אמר להן דיו לבא מן הדין**
- דהיינו קושי דתוך מלאת:
-
-
-
-### Seif 40
-
-###### Yachin on Mishnah Niddah 4:40:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:40:1)
-
-
-**להיות כנדון**
- ר"ל כקושי דעלמא:
-
-
-
-### Seif 41
-
-###### Yachin on Mishnah Niddah 4:41:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:41:1)
-
-
-**כל אחד עשר יום**
- שאחר ז"י נדה:
-
-
-
-### Seif 42
-
-###### Yachin on Mishnah Niddah 4:42:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:42:1)
-
-
-**בחזקת טהרה**
- וא"צ לבדוק:
-
-
-
-### Seif 43
-
-###### Yachin on Mishnah Niddah 4:43:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:43:1)
-
-
-**ישבה לה ולא בדקה**
- אף בימי נדה שצריכה לבדוק בהן:
-
-
-
-### Seif 44
-
-###### Yachin on Mishnah Niddah 4:44:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:44:1)
-
-
-**הגיע שעת וסתה ולא בדקה**
- אף שבדקה אח"כ:
-
-
-
-### Seif 45
-
-###### Yachin on Mishnah Niddah 4:45:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:45:1)
-
-
-**הרי זו טמאה**
- דחזקה אורח בזמנו בא ובבדקה תוך שיעור וסת אח"כ טהורה [ש"ך קפ"ד סקכ"ג]:
-
-
-
-### Seif 46
-
-###### Yachin on Mishnah Niddah 4:46:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:46:1)
-
-
-**אבל ימי הזב**
- שצריך ז"נ:
-
-
-
-### Seif 47
-
-###### Yachin on Mishnah Niddah 4:47:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:47:1)
-
-
-**ושומרת יום כנגד יום**
- בראתה יום א' או ב' בי"א ימי זיבה שומרת יום מחרתו בטהרה. ואף שמותרת לטבול משתנץ החמה טמאה לבעלה כל היום. שמא תראה ותסתר:
-
-
-
-### Seif 48
-
-###### Yachin on Mishnah Niddah 4:48:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:48:1)
-
-
-**הרי אלו בחזקת טומאה**
- בלא בדקה שחרית וערבית מדהוחזקה לראות:
-
-
-
-## Chapter 5
-
-
-### Seif 1
-
-###### Yachin on Mishnah Niddah 5:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:1:1)
-
-
-**יוצא דופן**
- ולד שיצא על ידי חתך שבדופן האשה ונתרפאה:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Niddah 5:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:2:1)
-
-
-**אין יושבין עליו ימי טומאה**
- שבעה לזכר וארבעה עשר לנקיבה:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Niddah 5:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:3:1)
-
-
-**וימי טהרה**
- דם טוהר שלשה ושלשים לזכר ששה ושמונים לנקיבה:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Niddah 5:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:4:1)
-
-
-**ואין חייבין עליו קרבן**
- קרבן לידה:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Niddah 5:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:5:1)
-
-
-**כל הנשים מטמאות בבית החיצון**
- משיצא הדם מהמקור. אף שנתעכב מכותלי פרוזדר:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Niddah 5:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:6:1)
-
-
-**שנאמר דם יהיה זובה בבשרה**
- אף שעדיין הדם בבשרה:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Niddah 5:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:7:1)
-
-
-**היה אוכל בתרומה והרגיש שנזדעזעו אבריו**
- ונעקר ש"ז מגופו:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Niddah 5:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:8:1)
-
-
-**אוחז באמה**
- כדי שלא יצא הש"ז לחוץ עד שיבלע התרומה. ואף דבאנשים תקצץ כרפ"ב הכא כבר נעקר. ואינו חוזר ומתחמם מיד:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Niddah 5:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:9:1)
-
-
-**ומטמאים**
- זוב וש"ז:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Niddah 5:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:10:1)
-
-
-**ובפחות מכן**
- היינו לאדם שיצאו ממנו ולנוגע צריך כעדשה:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Niddah 5:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:11:1)
-
-
-**תנוקת בת יום אחד**
- שראתה דם:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Niddah 5:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:12:1)
-
-
-**מיטמאה בנדה**
- ז"י ראשונים שלה:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Niddah 5:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:13:1)
-
-
-**בת עשרה ימים מיטמאה בזיבה**
- ר"ל בראתה ג"י רצופים אחר ז"י משנולדה. ודוקא בראתה כבר ראיי' ראשונה ביום הראשון שמימי נדה. דאל"כ זיבה בלא נדה תחילה לא משכח"ל. ולרמב"ם מיירי אפי' לא ראתה תחלה. ועיי' פתיחה סי' ע':
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Niddah 5:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:14:1)
-
-
-**ומיטמא בטמא מת**
- בנגע במת. נ"ל דנקט במת מדמצוי טפי שיטמא בטומאת אהל עם המת. משא"כ שיטמא במגע או במשא של שאר טומאות אינו מצוי:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Niddah 5:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:15:1)
-
-
-**וזוקק ליבום**
- בנולד קודם מיתת אחיו:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Niddah 5:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:16:1)
-
-
-**ופוטר מן היבום**
- בנולד אחר מיתת אביו ומת ומותרת להנשא. לאפוקי בעודה מעוברת:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Niddah 5:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:17:1)
-
-
-**ומאכיל בתרומה**
- לישראלי' אלמנת כהן. ואף דבל"ז אסורה בתרומה מצד טומאת לידה. תי' א"מ הגזצוק"ל דנ"מ שיאכלו עבדי נ"מ שלה. ולבנו ותלמידו נ' לעניין לפטר' מקרן וחומש. דמצד איסור תרומה מותרת אפי' לכתחילה:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Niddah 5:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:18:1)
-
-
-**ופוסל מן התרומה**
- לא מיירי בכהנת אלמנת ישראל. דא"כ גם משנתעברה נפסלה כבר. רק מיירי בכהן שמת והניח בנים כשרים וחלל אחד. נפסלו העבדים שירשו מחמת חלקו של חלל זה שהוא בן יום א'. משא"כ עובר אין לו זכיי'. גם בל"ז לאחיו יש וודאי זכיי' ועובר ס' נקיבה אין ספק מוציא מידי וודאי. כ"כ ע"ר הגזצוק"ל:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Niddah 5:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:19:1)
-
-
-**ונוחל ומנחיל**
- חדא קתני נוחל מאמו להנחיל לאחין מאב כשמת הולד משא"כ מעוברת שמתה עם עוברה מחמת חולי [ודו"ק] ולד מיית ברישא:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Niddah 5:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:20:1)
-
-
-**וההורגו חייב**
- משא"כ עובר עד שיצא ראשו דאז הו"ל כנולד. [וע"כ רק בכלו לו חדשיו וכדמסיק וזה אינו מצוי. דאע"ג דיש עדים על הביאה מאן יימר שנתעברה מאותה ביאה ולא מאח"כ אין אפוטרופס לעריות]:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Niddah 5:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:21:1)
-
-
-**כחתן שלם**
- שדרך להתאבל עליו ביותר כשמת. כן חייב גם עליו רב"א. ודוקא בוודאי כלו חדשיו. שבעל ופירש ובמסופק. דוקא במת אחר ל' יום חייב [שע"ד ס"ח]:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Niddah 5:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:22:1)
-
-
-**בת שלש שנים ויום אחד מתקדשת בביאה**
- במסרה אביה לכך:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Niddah 5:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:23:1)
-
-
-**ואם בא עליה יבם קנאה**
- להיות כאשתו לכל דבר ולקנות נכסי אחיו:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Niddah 5:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:24:1)
-
-
-**וחייבין עליה משום אשת איש**
- בקבל אביה קדושיה ובא עליה אחר נהרג:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Niddah 5:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:25:1)
-
-
-**ומטמאה את בועלה**
- מי שבועלה נדה טמא ז' לטמא משכב וכו':
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Niddah 5:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:26:1)
-
-
-**לטמא משכב תחתון כעליון**
- כעליון של זב דאינו מטמא אדם וכלי' משא"כ בפחותה מבת ג"ש. אינו רק כנוגע כנדה וטמא רק טומאה ערב. ואמ"ט אדם וכלים כלל:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Niddah 5:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:27:1)
-
-
-**נשאת לכהן תאכל בתרומה**
- בהשיאה אביה מותרת אפי' בתרומה דאו'. ובאמה ואחיה מותרת על כל פנים בתרומה דרבנן:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Niddah 5:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:28:1)
-
-
-**בא עליה אחד מן הפסולים**
- לכהונה כעבד נתין ממזר עובד כוכבים חלל וכדומה:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Niddah 5:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:29:1)
-
-
-**פסלה מן הכהונה**
- מלהנשא לכהן ומתרומת אביה אם היא כהנת:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Niddah 5:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:30:1)
-
-
-**פחות מכן כנותן אצבע בעין**
- שבתוליה חוזרים:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Niddah 5:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:31:1)
-
-
-**בן תשע שנים ויום אחד שבא על יבמתו קנאה**
- כלעיל סי' כ"ג ואף דאין קניין לקטן הכא משמיא אקנוהו:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Niddah 5:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:32:1)
-
-
-**ואינו נותן גט עד שיגדיל**
- דאין כח בגט של קטן להפקיע קדושי אחיו דאורייתא. אם לא בא עליה אחר שהגדיל צריכה גט וחליצה:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Niddah 5:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:33:1)
-
-
-**ומטמא בנדה**
- נטמא טומאה ז' כשבעל נדה משא"כ בפחות מט' שנים אינו רק כנוגע בה:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Niddah 5:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:34:1)
-
-
-**ופוסל**
- אם מפסולי כהונה הוא ובעל אשה נפסלה מתרומת אביה ומלהנשא לכהן:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Niddah 5:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:35:1)
-
-
-**ואינו מאכיל בתרומה**
- אם הוא כהן ובעל יבמתו. וכ"ש בנשא אשה דעלמא דנשואין לית ליה:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Niddah 5:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:36:1)
-
-
-**ופוסל את הבהמה מעל גבי המזבח**
- ברבעה ע"פ ע"א או בעלים:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Niddah 5:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:37:1)
-
-
-**ונסקלת על ידו**
- ביש עדים והא דלא נקט הכי גם בתנוקת. ה"ט מדלא שכיחא. וכוונתי ת"ל לרכ"מ פ"ד מאיסורי מזבח. ורב"א תי' דוקא בתנוק נסקלת:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Niddah 5:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:38:1)
-
-
-**בת אחת עשרה שנה ויום אחד נדריה נבדקין**
- בידעה לשם מי נדרה והקדישה:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Niddah 5:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:39:1)
-
-
-**בת שתים עשרה שנה ויום אחד נדריה קיימין**
- בהביאה ב' שערות:
-
-
-
-### Seif 40
-
-###### Yachin on Mishnah Niddah 5:40:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:40:1)
-
-
-**כל שתים עשרה**
- בבדקוה מקודם ולא ידעה הדר בדקינן. ולא אמרינן בכה"ג יום א' בשנה חשיב שנה. דזה רק בתלוי רק בזמן כפרקן סי' נ"ב. משא"כ הכא דתלוי בחיזוק שכלי. וה"ה בתלוי בחיזוק הגוף כגון יום ל' לולד אדם וח' לבהמה ודו"ק:
-
-
-
-### Seif 41
-
-###### Yachin on Mishnah Niddah 5:41:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:41:1)
-
-
-**נדרן נדר והקדשן הקדש**
- ולא אמרינן שוטה היא מדאין בה סי' שוטה [כחגיגה ד"ג]. גם בל"ז הרי אתא לכלל דעת:
-
-
-
-### Seif 42
-
-###### Yachin on Mishnah Niddah 5:42:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:42:1)
-
-
-**פגה**
- תאנה שלא נתבשלה ור"ל שאין לה עדיין סי' בדדי' ושערות. דעדיין היא קטנה וכ' רב"א דאשה בבית אביה נמשלת לתאנה. כמ"ש נוצר תאנה יאכל פרי' דפירותיה אין נלקטין כאחת [כריש פאה] ה"נ אביה אוכל שבח נעורים אחת אחת דזוכה במציאתה ובמעשה ידיה. וכשנשאת נמשלה לגפן כמ"ש אשתך כגפן פורי'. דאשה שדמיה מרובים בניה מרובים. וכיון שהיא בירכתי ביתך גלמודה. בניך כשתילי זיתים מרובים. כך נראה לי. וענ"ל דלהכי השרוי בלא אשה שרוי בלא שמחה כיבמות פ' הבא על יבמתו כיין ישמח לבב אדם:
-
-
-
-### Seif 43
-
-###### Yachin on Mishnah Niddah 5:43:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:43:1)
-
-
-**בוחל**
- תאנה הקרוב להתבשל. הכי נמי מדיש לה סי' קצת בדדי'. ידוע דכבר סי' התחתון מיהר לבוא. ואז היא נערה:
-
-
-
-### Seif 44
-
-###### Yachin on Mishnah Niddah 5:44:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:44:1)
-
-
-**וצמל**
- נוטריקון יצאת מלאה שסי' מובהק שבדדי' מעיד שכבר בגרה:
-
-
-
-### Seif 45
-
-###### Yachin on Mishnah Niddah 5:45:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:45:1)
-
-
-**פגה עודה תנוקת**
- דינה כקטנה:
-
-
-
-### Seif 46
-
-###### Yachin on Mishnah Niddah 5:46:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:46:1)
-
-
-**איזהו סימניה**
- של צמל:
-
-
-
-### Seif 47
-
-###### Yachin on Mishnah Niddah 5:47:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:47:1)
-
-
-**ר' יוסי הגלילי אומר משיעלה הקמט תחת הדד**
- כשיגדיל כ"כ עד שיכפיל על החזה:
-
-
-
-### Seif 48
-
-###### Yachin on Mishnah Niddah 5:48:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:48:1)
-
-
-**ר' עקיבא אומר משיטו הדדים**
- גדול יותר מקמט:
-
-
-
-### Seif 49
-
-###### Yachin on Mishnah Niddah 5:49:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:49:1)
-
-
-**בן עזאי אומר משישחיר הפיטומת**
- ראש הדד:
-
-
-
-### Seif 50
-
-###### Yachin on Mishnah Niddah 5:50:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:50:1)
-
-
-**ר' יוסי אומר כדי שיהא נותן ידו על העוקץ**
- הכפתר שהתינוק יונק בו. ופיטום סביב לו:
-
-
-
-### Seif 51
-
-###### Yachin on Mishnah Niddah 5:51:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:51:1)
-
-
-**ושוהא לחזור**
- ובא' מסי' הללו הו"ל גדולה לחומרא ולא לקולא. עד שיהיו בה כל הסימנים הללו:
-
-
-
-### Seif 52
-
-###### Yachin on Mishnah Niddah 5:52:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:52:1)
-
-
-**בת עשרים שנה**
- ר"ל בר י"ט שנה ול' יום. דמקמי הכא אפילו הביאו סימני אייילוני' וסריס לאו כלום הוא:
-
-
-
-### Seif 53
-
-###### Yachin on Mishnah Niddah 5:53:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:53:1)
-
-
-**תביא ראיה שהיא בת עשרים שנה**
- לפטרה מחליצה וייבום:
-
-
-
-### Seif 54
-
-###### Yachin on Mishnah Niddah 5:54:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:54:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:54:1)
-
-
-**והיא אילונית**
- ר"ל וצריכה נמי סימני איילונית. והן [דק שק סי'] אין לה דדים. מתקשה בשעת תשמיש. אין לה שפולי מעים כנשים. קולה עב כאשה וסימני סריס שלא נתמלא זקנו. ושערו לקוי [ר"ל קצר ודק] ובשרו מחליק. ואינו עושה כפה במר"ג. ושכבת זרעו דיהה. ומי רגלים שלו אין מחמיצין. ואין בשרו מעלה הבל כשרוחץ ביה"ג וקולו דק כאשה. ובאיילונית צריך כל הסימנים. [וי"א דבחד סגי. מיהו בסריס לא בקיאין בזה"ז דשמא נשרו לו ב' שערות כאה"ע קע"ב] ובאין סימני איילוני' וסריס. הו"ל כקטנה עד שיעברו רוב שנותיה. דהיינו ל"ה שנים ויום א' בלי ב' שערות [כאה"ע קנ"ה נזי"ב]:
-
-
-
-## Chapter 6
-
-
-### Seif 1
-
-###### Yachin on Mishnah Niddah 6:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:1:1)
-
-
-**בא סימן התחתון**
- ב' שערות:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Niddah 6:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:2:1)
-
-
-**עד שלא בא העליון**
- סי' בוחל שבדדים פ"ה מ"ז:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Niddah 6:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:3:1)
-
-
-**בא העליון עד שלא בא התחתון אף על פי שאי אפשר**
- לרבנן דפליגי אר"מ:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Niddah 6:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:4:1)
-
-
-**ר' מאיר אומר לא חולצת ולא מתיבמת**
- ס"ל אף דמסתמא סמכינן דכבר בא התחתון עכ"פ היכא דהובדקה ולא נמצא התחתון. עדיין קטנה היא. ור"מ חייש למיעוט קטנים שהן סריסים:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Niddah 6:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:5:1)
-
-
-**וחכמים אומרים או חולצת**
- דתלינן שנשרו השערות:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Niddah 6:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:6:1)
-
-
-**או מתיבמת**
- דיבום יש אפי' בוודאי קטנה. דלא חיישי' למיעוט איילונית:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Niddah 6:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:7:1)
-
-
-**אפשר לתחתון לבא עד שלא בא העליון**
- אילה"ק מה אפשר הרי ודאי כך הוא י"ל דאפשר נמי שיבואו כאחת:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Niddah 6:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:8:1)
-
-
-**ואינו מכניס**
- דקיי"ל כ"ח שלם שניקב נקב גדול. שכשמניחו על המים. המים נכנסים בו. פסול למי חטאת. ובהי' מיוחד למשקין אמק"ט כרפ"ג דכלים. משא"כ בניקב רק בכמוציא משקה עדיין שם כלי עליו. דמשתמש בו ע"י גיסטרא שמעמיד תחת הנקב לקבל מה שיזוב מהנקב. משא"כ גיסטרא ור"ל שבר כ"ח שיש לו תוך אף דמק"ט. עכ"פ בניקב אפי' רק במוציא משקה. נתבטל מתורת כלי. דאין אומרים הבא גיסטרא להעמידה תחת גיסטרא. וה"פ דמתני' כל כ"ח שניקב בכונס משקה כ"ש שמוציא משקה. ופסול נמי כשנעשה גיסטרא. אבל בניקב רק במוציא משקה. אינו מכניס משקה. ולא נתבטל מתור' כלי רק כשנעשה גיסטרא ולא בעודו שלם:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Niddah 6:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:9:1)
-
-
-**יש בו עצם**
- ומחשב אבר לטמא באהל אפילו אין בו כזי' בשר:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Niddah 6:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:10:1)
-
-
-**ואין בו צפורן**
- ואין מטמ' באהל באין בו כזי' בשר ודוקא כשהוא יתרת אצבע. דאל"כ אפי' באין בו צפורן ולא כזית בשר מטמ' באהל כשיש בו בשר גיד ועצם:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Niddah 6:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:11:1)
-
-
-**כל המיטמא מדרס**
- כל שראוי לק"ט ממדרס הזב שאין א"ל לזב עמוד ונעשה מלאכתנו כפתיחה סי' כ"ג:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Niddah 6:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:12:1)
-
-
-**מיטמא טמא מת**
- נעשה ג"כ אה"ט בנגע בטמא מת:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Niddah 6:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:13:1)
-
-
-**ואינו מיטמא מדרס**
- באינו מיוחד למשכב ומושב שא"ל לזב עמוד ונמ"ל. לפיכך בנעשה מדרס הזב אינו רק ראשון לטומאה:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Niddah 6:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:14:1)
-
-
-**ואינו ראוי לדון דיני נפשות**
- כגון ממזר:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Niddah 6:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:15:1)
-
-
-**ואינו כשר לדון**
- כגון סומא בא' מעיניו ור"מ היא דס"ל דמקשינן ריבים לנגעים. דפסול משום לכל מראה עיני הכהן. ולרבנן לא מקשינן מדכשר גמר דין בלילה. משא"כ בנגעים:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Niddah 6:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:16:1)
-
-
-**ואינו חייב במעשרות**
- כגון כל אוכל שאינו גדולי קרקע ואף דחייב במעשר בהמה אין בו טבל כהר"ב פ"ג דשקלים מ"א. ובכורות פ"ט מ"ה ומ"ו:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Niddah 6:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:17:1)
-
-
-**כל שחייב בפאה**
- כל שהוא אוכל. ונשמר שאינו הפקר וגדולו מהארץ למעוטי כמהין ופטריות. ולקיטתו כאחת למעוטי תאנים. ומכניסו לקיום למעוטי ירק:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Niddah 6:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:18:1)
-
-
-**ואינו חייב בפאה**
- דבמעשר לא בעי תרתי בתרייתא:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Niddah 6:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:19:1)
-
-
-**כל שחייב בראשית הגז**
- כבשים ואילים:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Niddah 6:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:20:1)
-
-
-**חייב במתנות**
- זרוע לחיים וקיבה:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Niddah 6:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:21:1)
-
-
-**ואינו חייב בראשית הגז**
- כבקר ועזים:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Niddah 6:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:22:1)
-
-
-**כל שיש לו ביעור**
- שחייב לבערו מהבית מפירות שביעית. כשכלה לחיה מהשדה:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Niddah 6:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:23:1)
-
-
-**יש לו שביעית**
- נוהג בו גם קודם זמן ביעור קדושת שביעית. שחייב להפקירו בעודו במחובר ואסור לסחורה ולמלוגמה ולאפיקטויזין:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Niddah 6:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:24:1)
-
-
-**ואין לו ביעור**
- כגון מין שאינו כלה לחיה בשדה:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Niddah 6:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:25:1)
-
-
-**כל שיש לו קשקשת**
- שופפען:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Niddah 6:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:26:1)
-
-
-**יש לו סנפיר**
- פלאסספעדערן. ואין צריך לבדוק אחריהן:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Niddah 6:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:27:1)
-
-
-**ויש שיש לו סנפיר ואין לו קשקשת**
- ככל דג טמא:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Niddah 6:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:28:1)
-
-
-**יש לו טלפים**
- פרסותיו סדוקות. וטהור בלי בדיקה:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Niddah 6:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:29:1)
-
-
-**ואין לו קרנים**
- חזיר:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Niddah 6:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:30:1)
-
-
-**ואין טעון ברכה לאחריו**
- ככל ברכת מצות. דמברך עובר לעשייתן:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Niddah 6:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:31:1)
-
-
-**תנוקת שהביאה שתי שערות**
- אחר שנים עשר שנה ויום אחד. דמקמי הכי שומא הוא:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Niddah 6:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:32:1)
-
-
-**וכן תנוק שהביא שתי שערות**
- לאחר י"ג שנה ויום א':
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Niddah 6:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:33:1)
-
-
-**וראוי להיות בן סורר ומורה משיביא שתי שערות**
- דמקמי הכי קטן הוא:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Niddah 6:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:34:1)
-
-
-**עד שיקיף זקן התחתון**
- דבתר הכי הו"ל איש ולא בן. וכתיב בן סורר:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Niddah 6:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:35:1)
-
-
-**ולא העליון אלא שדברו חכמים בלשון נקייה**
- ומש"ה אמרו זקן סתם:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Niddah 6:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:36:1)
-
-
-**אינה יכולה למאן**
- אפי' לא בא עליה אחר שהגדילה:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Niddah 6:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:37:1)
-
-
-**רבי יהודה אומר עד שירבה השחור**
- ברבוי שערות ובבא עליה אחר שהביאה ב' שערות אפי' ר"י מודה דאינה ממאנת:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Niddah 6:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:38:1)
-
-
-**שתי שערות**
- שחורות
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Niddah 6:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:39:1)
-
-
-**האמורות בפרה ובנגעים**
- ב' שערות לבנות, הוא סי' טומאה בנגע:
-
-
-
-### Seif 40
-
-###### Yachin on Mishnah Niddah 6:40:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:40:1)
-
-
-**והאמורות בכל מקום**
- לסי' גדנות בבן ובת:
-
-
-
-### Seif 41
-
-###### Yachin on Mishnah Niddah 6:41:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:41:1)
-
-
-**ר"א אומר כדי לקרוץ**
- לאחוז:
-
-
-
-### Seif 42
-
-###### Yachin on Mishnah Niddah 6:42:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:42:1)
-
-
-**בציפורן**
- הוא שיעור הפחות:
-
-
-
-### Seif 43
-
-###### Yachin on Mishnah Niddah 6:43:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:43:1)
-
-
-**ר"ע אומר כדי שיהו ניטלות בזוג**
- הוא שיעור רבה. וי"א איפכא:
-
-
-
-### Seif 44
-
-###### Yachin on Mishnah Niddah 6:44:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:44:1)
-
-
-**הרואה כתם**
- שמצאה כתם אדום בחלוקה:
-
-
-
-### Seif 45
-
-###### Yachin on Mishnah Niddah 6:45:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:45:1)
-
-
-**הרי זו מקולקלת**
- דלא ידעה מתי ראתה ומאימתי יתחילו י"א ימי זיבה:
-
-
-
-### Seif 46
-
-###### Yachin on Mishnah Niddah 6:46:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:46:1)
-
-
-**וחוששת משום זוב**
- דבעברו עליה ג"י זיבה משלבשתו, והכתם הוא כשיעור ג' גריסין ועוד. אמרינן ג' ראיות היו בג' ימים, כ"א כגריס ועוד, והו"ל זבה גדולה וצריכה ז"נ:
-
-
-
-### Seif 47
-
-###### Yachin on Mishnah Niddah 6:47:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:47:1)
-
-
-**וחכ"א אין בכתמים משום זוב**
- אפילו במצאה ג' כתמים. ודוקא בחלוק א', אבל בלבשה ג' חלוקים בג' ימים ומצאה כתם בכ"א. ומכ"ש בראתה דם ב' ימים, ובג' מצאה כתם. מודו דחוששת:
-
-
-
-### Seif 48
-
-###### Yachin on Mishnah Niddah 6:48:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:48:1)
-
-
-**הרואה יום אחד עשר**
- שהוא סוף ימי זיבה ולמחר התחלת ימי נדה:
-
-
-
-### Seif 49
-
-###### Yachin on Mishnah Niddah 6:49:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:49:1)
-
-
-**בין השמשות**
- דהו"ל ספק יום ספק לילה:
-
-
-
-### Seif 50
-
-###### Yachin on Mishnah Niddah 6:50:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:50:1)
-
-
-**תחלת נדה וסוף נדה**
- ה"ק בין השמשות זה הוא בין סוף זיבה לתחלת נדה. או שראתה בבין השמשות שבין סוף ז' ימי נדה לתחלת י"א זיבה. ומדראתה בבי"הש הו"ל ס' נדה ס' זיבה, ובכ"א חומר וקולא, דנדה שראתה יום א', טמאה עוד ששה ימים. ואפי' הם נקיים. וטבילתה אינה קודם ליל ששייך לח'. משא"כ בראתה א' מי"א ימי זיבה. א"צ רק שמירת יום א' טהור. וטבילתה ביום שתספר. משתנץ החמה. וקולא דבראתה ג"י רצופים בימי נדה סגי בספירת עוד ד' ימים ואפי' כולן אינן נקיים. בפסקה לראות קודם ליל ח' טובלת בלילה, משא"כ בזיבה בכה"ג צריכה ז"נ ועיין פתיחה סי' ע'. והכא נמי אם ראתה ב' ימים רצופים קודם אותה ראייה שביה"ש. או ב' ימים אחר אותה ראייה. לא ידעינן לאיזה מהן נצרף אותה ראייה אם לזיבה והו"ל זבה גדולה. או לנדה:
-
-
-
-### Seif 51
-
-###### Yachin on Mishnah Niddah 6:51:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:51:1)
-
-
-**יום ארבעים לזכר**
- ר"ל דראתה אז בבי"הש. דהו"ל ס' דם טוהר ספק דם טמא:
-
-
-
-### Seif 52
-
-###### Yachin on Mishnah Niddah 6:52:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:52:1)
-
-
-**הרי אלו טועות**
- וכל מקום שהיא ס' זבה גדולה. מביאה קרבן ואינו נאכל. ומפורש יותר בפ"ב דערכין:
-
-
-
-### Seif 53
-
-###### Yachin on Mishnah Niddah 6:53:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:53:1)
-
-
-**אמר רבי יהושע עד שאתם מתקנים את השוטות**
- ר"ל הטועות:
-
-
-
-### Seif 54
-
-###### Yachin on Mishnah Niddah 6:54:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:54:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:54:1)
-
-
-**תקנו את הפקחות**
- ר"ל דברואה כל ימיה. יום א' טהור וא' טמא, ותמיד ראייתה ביום. הו"ל בראייה ראשונה נדה וטמא' ז"י. ובליל ח' טובלת ומותרת עד יום ט' שהוא יום ב' מי"א ימי זיבה. וכשתראה בו, תמנה יום י' כנגדו. ומשמשת לערב. ושוב תראה בי"א ותמנה י"ב כנגדו וכו'. נמצא שבכלות י"ח יום. שהוא יום י"א שמימי זיבה. שמשה ד' לילות בסירוגין. אחר שהתחילה לראות זיבה, ואח"כ חוזרת לימי נדות. וחוזרת חלילה:
-
-
-
-## Chapter 7
-
-
-### Seif 1
-
-###### Yachin on Mishnah Niddah 7:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:1:1)
-
-
-**אבל הזוב והניע**
- ריר היוצא ע"י שיעול. וי"א ליחת החוטם:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Niddah 7:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:2:1)
-
-
-**והשרץ**
- כל זמן ששדרתו קיימת והעצמות מחוברות בה נקרא לח:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Niddah 7:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:3:1)
-
-
-**כפושרין מעת לעת**
- אם חוזרים תז"ז להיות לחים, טמאים:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Niddah 7:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:4:1)
-
-
-**ואינו יכול להשרות ולחזור לכמות שהיה טהור**
- מלטמא בכזית. אבל מטמא כרקב. במלא תרווד:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Niddah 7:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:5:1)
-
-
-**השרץ שנמצא במבוי**
- וספק נגע בו. דהו"ל ס"ט ברה"י:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Niddah 7:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:6:1)
-
-
-**או עד שעת כבוד**
- שאז בסתמא בדקוהו. ולא היה עדיין וכ"ה גם בשעת כבוס:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Niddah 7:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:7:1)
-
-
-**מטמא למפרע**
- כל טהרות שנגעה האשה:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Niddah 7:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:8:1)
-
-
-**ר' שמעון אומר היבש מטמא למפרע**
- דמדהואיבשאפשר דמיד אחר כיבוד נפל:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Niddah 7:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:9:1)
-
-
-**והלח אינו מטמא אלא עד שעה שהוא יכול לחזור ולהיות לח**
- ולא משעה שא"א שיהיה לח עדיין. ודוקא שרץ, דאי"ל דנפל מזמן מרובה. והשתא נפלו עליו מים ונתלחלח. דא"כ אמרטוטי אמרוט. אבל כתם אפי' נמצא לח. מטמא למפרע. דדלמא מזמן מרובה הוא והשתא נתלחלח:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Niddah 7:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:10:1)
-
-
-**טהורין**
- דאי"ל שהן מישראל. שהרי מצניעים כתמיהן. ועכו"ם אף שהן כזבים מד"ס. אכתמיהן לא גזר:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Niddah 7:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:11:1)
-
-
-**וטועין**
- ר"ל מדיש שם גרי אמת שחזרו לטעותן. ואלו לא צניעי בכתמיהן:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Niddah 7:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:12:1)
-
-
-**הבאין מבין העכו"ם**
- נ"ל דר"ל כתמים לחים שנמצאו במדורות הגוים. דביבשים אפי' ודאי מאשה נדה. טהור אפי' לב"ה. כפ"ד מ"ג:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Niddah 7:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:13:1)
-
-
-**טהורין**
- דלא גזרו אכתמיהן:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Niddah 7:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:14:1)
-
-
-**מבין ישראל ומבין הכותים**
- ר"ל כתמיהן הנמצאים בגלוי בעיר שישראל וכותים דרין בתוכה. אבל לא נכרים:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Niddah 7:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:15:1)
-
-
-**ר"מ מטמא**
- דס"ל כותים לא מצנעי כתמים. ומדגרי אמת הן להכי טמא:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Niddah 7:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:16:1)
-
-
-**מפני שלא נחשדו על כתמיהן**
- לזרק בגלוי, ותלינן בדם בהמה:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Niddah 7:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:17:1)
-
-
-**כל הכתמים הנמצאים בכ"מ**
- בערי ישראל דמצנעי כתמיהן:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Niddah 7:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:18:1)
-
-
-**ובסביבות בית הטומאות**
- שמשתמשין שם בנדותן:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Niddah 7:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:19:1)
-
-
-**מפני שהם קוברין שם את הנפלים**
- לפי שעה. ושמא לא פנוהו אח"כ:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Niddah 7:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:20:1)
-
-
-**לא היו קוברין**
- לנפלים כלל. דבדיניהם א"צ קבורה:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Niddah 7:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:21:1)
-
-
-**נאמנים**
- כותים:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Niddah 7:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:22:1)
-
-
-**לומר קברנו שם את הנפלים**
- נ"ל דקמ"ל דשורפין תרומה על פיהן:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Niddah 7:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:23:1)
-
-
-**או לא קברנו**
- אף דלא חיישו אלפני עור לא תתן מכשול. י"ל דמיירי בראינו כהן כותי עומד שם ואוכל תרומה. דגם כהנים נתערבו ביניהן:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Niddah 7:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:24:1)
-
-
-**אם בכרה**
- שבכרה כבר ואין זה ולד בכור. והוא שגזזו לולד או עבד בו בפנינו:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Niddah 7:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:25:1)
-
-
-**אם לא בכרה**
- נ"ל דקמ"ל דנאמן לחייב לישראל ליתן לכהן לכשתלד מדאיכא נמי חזקה דמעיקרא:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Niddah 7:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:26:1)
-
-
-**נאמנים על ציון קברות**
- לציין הקברות. דאף דמד"ס הוא. כיון דרמיזא בקרא זהירי בי':
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Niddah 7:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:27:1)
-
-
-**ואין נאמנין לא על הסככות**
- אילן המיסך על הארץ. וידוע קבר תחת אחד מענפיו אינו נאמן הכותי. תחת איזה מהן נקבר:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Niddah 7:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:28:1)
-
-
-**ולא על הפרעות**
- ר"ל וכ"כ באבנים היוצאות מהגדר. וידוע קבר תחת א' מהן:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Niddah 7:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:29:1)
-
-
-**ולא על הבית הפרס**
- שדה שיש בו קבר והתחיל לחרוש מהקבר ק' אמה למזרח או למערב או לשאר צד, כל עפר ההוא מטמא במגע ומשא, שמא נתגלגל עצם כשעורה לשם. ואינו נאמן כותי שלא נחרש:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Niddah 7:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:30:1)
-
-
-**זה הכלל**
- לאתויי תחומין ויי"נ דג"כ א"נ:
-
-
-
-## Chapter 8
-
-
-### Seif 1
-
-###### Yachin on Mishnah Niddah 8:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:1:1)
-
-
-**כנגד בית התורפה**
- ערוה. ולשון בזיון הוא:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Niddah 8:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:2:1)
-
-
-**על עקבה**
- אפילו מה שנוגע מכף בקרקע. דכשישיבתה כישמעאלים. אפשר לדם לנטף שם [כפרישה י"ד ק"צ]:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Niddah 8:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:3:1)
-
-
-**ועל ראש גודלה**
- דבהלוכה מתרמי נגד ערוה. ודם נוטף לשם. וכ"ש שאר פיסת הרגל:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Niddah 8:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:4:1)
-
-
-**על שוקה ועל פרסותיה מבפנים**
- כל שאפשר להדביקם יחד נקרא מבפנים:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Niddah 8:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:5:1)
-
-
-**ועל הצדדין מכאן ומכאן**
- ר"ל אחורי שוק ולפניו:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Niddah 8:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:6:1)
-
-
-**מן החגור ולמטה**
- אפי' דצדדים. דכתונת שאני דמתהפך:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Niddah 8:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:7:1)
-
-
-**ואם לאו**
- דנמצא סמוך לכתף:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Niddah 8:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:8:1)
-
-
-**וכן כפליום**
- מטפחת שכסתה בו ראשה, ודוקא בלא קשרתו. דאפשר שיתגלגל נגד הערוה:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Niddah 8:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:9:1)
-
-
-**ותולה**
- הכתם:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Niddah 8:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:10:1)
-
-
-**הרגה מאכולת**
- כינה:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Niddah 8:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:11:1)
-
-
-**עד כמה היא תולה**
- בכינה:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Niddah 8:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:12:1)
-
-
-**ר' חנינא בן אנטיגנוס אומר עד כגריס של פול**
- שיעורו רפ"ו דנגעים:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Niddah 8:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:13:1)
-
-
-**ואף ע"פ שלא הרגה**
- פליג בהא את"ק והלכה כמותו:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Niddah 8:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:14:1)
-
-
-**ותולה בבנה או בבעלה**
- בשכבו אצלה ויש בהן מכה:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Niddah 8:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:15:1)
-
-
-**אם יש בה מכה והיא יכולה להגלע**
- ר"ל שאפשר שסר הקרום מהמכה:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Niddah 8:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:16:1)
-
-
-**אמרה לו הן וחייתה**
- נתרפא קצת:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Niddah 8:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:17:1)
-
-
-**דם ולא כתם**
- ורק מד"ס הוא ותלינן להקל:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Niddah 8:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:18:1)
-
-
-**עד**
- מטלית בדוק שבדקה בו בלילה אחר תשמיש:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Niddah 8:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:19:1)
-
-
-**עגול טהור**
- עד כגריס תלינן במאכולת:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Niddah 8:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:20:1)
-
-
-**משוך טמא**
- אפילו פחות מכגריס ועוד. מדבדקה בו ודאי. ושאר כתם שמצאה. אפי' משוך צריך כגריס ועוד. והלכה כראב"צ [י"ד ק"צ סל"ד]:
-
-
-
-## Chapter 9
-
-
-### Seif 1
-
-###### Yachin on Mishnah Niddah 9:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:1:1)
-
-
-**האשה שהיא עושה צרכיה**
- השתינה בספל וכן באו"א כו':
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Niddah 9:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:2:1)
-
-
-**וראתה דם**
- בספל:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Niddah 9:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:3:1)
-
-
-**רבי מאיר אומר אם עומדת טמאה ואם יושבת טהורה**
- דבעומדת א"א לה להטיל מים בכח. ועי"ז המי רגלים נדחקים למקור, ואפשר דהדר אייתי דם בהדייהו, משא"כ ביושבת טהורה, דמיירי דמטלת מים בכח, דאין המי רגלים נדחקים למקור. ואיל"הק אף דבשעת הטלת מי רגלי' א"א שירד דם ממקור. דכיון דמטלת בכח. נסתם אז מעין הדם. עכ"פ דלמא אחר הטלת מי רגלים ירד הדם לספל. י"ל דמיירי ביושבת על שפת הספל ופי המקור אחורי ספל, וכיון דדם אינו מקלח בחוזק כמ"רג. אחורי ספל אבעיי לה לאשכוחי לדם. ומדמצאתו בספל. ש"מ עם מ"רג בא הדם, וממכה שבכיס השתן. והכי קיי"ל [י"ד קנ"ב]:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Niddah 9:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:4:1)
-
-
-**ר' יוסי מטהר**
- אף דהכא כ"ש מרישא מדאיכא הכא ס"ס. קמ"ל דאפילו לכתחילה מטהר ר"י שתתעסק בטהרות. והכי קיי"ל [שם]:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Niddah 9:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:5:1)
-
-
-**השאילה חלוקה לנכרית**
- גדולה. שראוייה לראות:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Niddah 9:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:6:1)
-
-
-**או לנדה**
- ואח"כ לבשתו זאת ולא בדקה החלוק מקודם:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Niddah 9:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:7:1)
-
-
-**הרי זה תולה בה**
- דנדה או עכו"ם לא תתקלקל ע"י שתתלה בה:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Niddah 9:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:8:1)
-
-
-**או שישבו על ספסל אחד**
- זו אחר זו:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Niddah 9:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:9:1)
-
-
-**כולן טמאות**
- דהי מנייהו נקלקל. ק' נימא כאן נמצא כאן היה ?:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Niddah 9:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:10:1)
-
-
-**ישבו על ספסל של אבן**
- דאמק"ט וה"ה כ"ח מגבו ומטלית שאין בו גע"ג אצבעות. וקיי"ל כוותי' [י"ד ק"צ ס"י]:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Niddah 9:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:11:1)
-
-
-**שלש נשים שהיו ישנות במטה אחת**
- דבוקות יחד ורגליהן משולבות:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Niddah 9:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:12:1)
-
-
-**ושתיהן טהורות**
- ודוקא בלא שהתה בין מציאת הכתם לבדיקתה כשיעור בדיקה לחורין וסדקים. וה"ה בבדקה בכה"ג ומצאה טהורה היא טהורה וכולן טמאות [שם ס"נ ונ"א]:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Niddah 9:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:13:1)
-
-
-**ותולות זו בזו**
- בהיתה א' מהן. מד' נשים שמסולקות דם, תולה בחברותיה. אפילו מצאו א"ע כולן טהורות. ומכ"ש בלא בדקו כלל:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Niddah 9:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:14:1)
-
-
-**ואם לא היו ראויות לראות**
- שכולן מסולקות דם:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Niddah 9:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:15:1)
-
-
-**רואין אותן כאילו הן ראויות**
- וכולן טמאות [שם סנ"ב]:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Niddah 9:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:16:1)
-
-
-**שלש נשים שהיו ישנות במטה אחת**
- ואינן משולבות. יחד:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Niddah 9:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:17:1)
-
-
-**תחת הפנימית**
- ר"ל אותה ששכבה סמוך לקיר:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Niddah 9:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:18:1)
-
-
-**א"ר יהודה אימתי**
- רק ב' החיצונות טמאות:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Niddah 9:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:19:1)
-
-
-**בזמן שעברו דרך מרגלות המטה**
- ולא עברה פנימית על מקום הדם:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Niddah 9:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:20:1)
-
-
-**אבל אם עברו שלשתן דרך עליה**
- שכולן עברו על מקום הדם שתחת החצונה:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Niddah 9:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:21:1)
-
-
-**כולן טמאות**
- וקיי"ל כר"י [שם ס"נ] מיהו בנמצא בסדין שמתכסי' בו. בין כך וכך כולן טמאות מיהו תולות ז"בז כסי' י"ג:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Niddah 9:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:22:1)
-
-
-**כולן טמאות**
- ולא מחלקינן בין באו לשאול בב"א או בזה אחר זה כטהרות פ"ה מ"ה? עי' ש"ך י"ד קי"א ס"ק טו וע' מ"שכ י"ד ש"ך ק"צ סקנ"ח:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Niddah 9:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:23:1)
-
-
-**לגל טמא**
- שיש שם כזית ממת:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Niddah 9:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:24:1)
-
-
-**או לבתולה**
- קרקע שניכר שלא חפרוה עדיין ובלא מצא תלינן בעורב שנטלו, משא"כ בג' נשים מודו דטמאות, דהאי דם מהיכא:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Niddah 9:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:25:1)
-
-
-**שבעה סמנין מעבירין על הכתם**
- להכיר אם דם נדה הוא, ודוקא ע"י כולן. מיהו ע"י כבוס טוב נמי. בעמד בעינו. צבע הוא ומותרת לבעלה ולטהרות:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Niddah 9:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:26:1)
-
-
-**ונתר**
- מין קרקע:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Niddah 9:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:27:1)
-
-
-**ובורית**
- בורית קמוניא ואשלג כולן מין עשב:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Niddah 9:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:28:1)
-
-
-**הטבילו**
- להבגד שיש בו הכתם קודם שהעביר הסמני' עליו:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Niddah 9:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:29:1)
-
-
-**עבר או שדיהה**
- שחסר מאדמימותו:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Niddah 9:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:30:1)
-
-
-**וצריך להטביל**
- להבגד. דטבילה א' לא הועילה שהרי הקפיד עליו וחוצץ:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Niddah 9:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:31:1)
-
-
-**כל שלא טעם כלום**
- שלא אכל כל הלילה. וישן כל חצי ליל אחרון. ולא דיבר כלום משקם. ורק עד ג' שעות בבקר. וסי' אגיד:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Niddah 9:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:32:1)
-
-
-**לעיסת גריסין של פול חלוקת נפש**
- שנחלק האוכל מהקליפה שע"ג מנפשה. ר"ל מעצמה. ולא בידי אדם. ולועסו ומעבירו. רב"א:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Niddah 9:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:33:1)
-
-
-**מי רגלים שהחמיצו**
- ששהו ג' ימים והסריחו:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Niddah 9:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:34:1)
-
-
-**וצריך לכסכס**
- לשפשף הבגד עם הסם. בין ידיו. כדרך כבוס:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Niddah 9:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:35:1)
-
-
-**העבירן שלא כסדרן**
- שלא כסדר שנמנו במ"ו:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Niddah 9:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:36:1)
-
-
-**לא עשה ולא כלום**
- לא לבדיקה כנ"ל ולא לבטלו קודם טבילה היכא דודאי דם נדה הוא דלא יעבור עי"ז:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Niddah 9:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:37:1)
-
-
-**כל אשה שיש לה וסת**
- ברפ"ק מיירי בוסת שתלוי בזמן. והכא בוסת הגוף:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Niddah 9:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:38:1)
-
-
-**מפהקת**
- געהנען וי"א רענגען:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Niddah 9:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:39:1)
-
-
-**ומעטשת**
- למעלה או למטה [ש"ך סי' קפ"ט סקנ"ג]:
-
-
-
-### Seif 40
-
-###### Yachin on Mishnah Niddah 9:40:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:40:1)
-
-
-**וחוששת בפי כריסה**
- שכואב נגד טבורה:
-
-
-
-### Seif 41
-
-###### Yachin on Mishnah Niddah 9:41:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:41:1)
-
-
-**ובשפולי מעיה**
- נגד פי רחם:
-
-
-
-### Seif 42
-
-###### Yachin on Mishnah Niddah 9:42:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:42:1)
-
-
-**ושופעת**
- ששופעת ליחה מאותו מקום, קודם ראיית דם:
-
-
-
-### Seif 43
-
-###### Yachin on Mishnah Niddah 9:43:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:43:1)
-
-
-**וכמין צמרמורת**
- שוידער:
-
-
-
-### Seif 44
-
-###### Yachin on Mishnah Niddah 9:44:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:44:1)
-
-
-**וכן כיוצא בהן**
- שראשה כבד או אוחזת רתת או כאב לב:
-
-
-
-### Seif 45
-
-###### Yachin on Mishnah Niddah 9:45:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:45:1)
-
-
-**היתה למודה להיות רואה בתחלת הוסתות**
- בתחלת העטושין:
-
-
-
-### Seif 46
-
-###### Yachin on Mishnah Niddah 9:46:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:46:1)
-
-
-**טמאות**
- כשראתה דם אח"כ. דמדהוחזקה אמרינן כותלי בית הרחם העמידוהו:
-
-
-
-### Seif 47
-
-###### Yachin on Mishnah Niddah 9:47:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:47:1)
-
-
-**וסתות**
- דברגילה לראות בשעה ידוע ביום. מותרת לשמש באותו יום עד אותה שעה. ובעברה השעה ולא ראתה מותרת מיד. כיצד ? היתה וכו':
-
-
-
-### Seif 48
-
-###### Yachin on Mishnah Niddah 9:48:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:48:1)
-
-
-**ר' יהודה אומר כל היום שלה**
- דאחר נץ החמה מותרת ולא ליל שמקודם. ואנן קיי"ל דבוסת הגוף שאינו תלוי בזמן. אינה אסורה רק בשעת הוסת, ובוסת הגוף שקבוע ליום. לפניו מותר. ולאחריו אסורה עונה. דהיינו או יום או לילה [י"ד קפ"ט סקל"ט]. ובוסת הקבוע ליום לחודא. אסורה כל אותו יום או לילה שרגילה לראות אז [שם קפ"ב ס"ב]:
-
-
-
-### Seif 49
-
-###### Yachin on Mishnah Niddah 9:49:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:49:1)
-
-
-**ואינה מטהרת הוסת**
- שקבעתה ג"פ:
-
-
-
-### Seif 50
-
-###### Yachin on Mishnah Niddah 9:50:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:50:1)
-
-
-**עד שתעקר ממנה ג"פ**
- אבל וסת שקבעה רק פ"א נעקר בפ"א:
-
-
-
-### Seif 51
-
-###### Yachin on Mishnah Niddah 9:51:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:51:1)
-
-
-**נשים בבתוליהם**
- לענין טענת בתולים:
-
-
-
-### Seif 52
-
-###### Yachin on Mishnah Niddah 9:52:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:52:1)
-
-
-**ושאין בה יין הרי זה דורקטי**
- דור קטוע מלהוליד:
-
-
-
-## Chapter 10
-
-
-### Seif 1
-
-###### Yachin on Mishnah Niddah 10:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:1:1)
-
-
-**תינוקת שלא הגיע זמנה לראות**
- זמנה הוא בי"ב שנה ויום א' והביאה ב' שערות:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Niddah 10:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:2:1)
-
-
-**בש"א נותנין לה ד' לילות**
- כל ד' לילות ראשונות שתבעל לחתן. ואפי' מפוזרות, תולה דם שרואה אז, בדם בתולים:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Niddah 10:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:3:1)
-
-
-**ובה"א עד שתחיה המכה**
- שתתרפא מכת הבעילה. וזה ניכר באם שותת דמה כשעומדת ולא ביושבת. או בשותת כשיושבת על דבר קשה. משא"כ בשותת כך וכך. דם נדה הוא:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Niddah 10:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:4:1)
-
-
-**הגיע זמנה לראות**
- ולא ראתה עדיין:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Niddah 10:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:5:1)
-
-
-**ובה"א עד מוצאי שבת ד' לילות**
- דהרי בתולה נשאת ביום ד'. ונבעלה תחלה ליל ה'. וה"ה מפוזרות כלעיל:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Niddah 10:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:6:1)
-
-
-**ובה"א כל הלילה כולה**
- ואפי' בעילות הרבה מותרת. ובז"הז בועל בעילת מצוה ופורש ואפי' באבר חי:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Niddah 10:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:7:1)
-
-
-**ובין השמשות לא הפרישה**
- לא בדקה א"ע להפריש בטהרה. וטבלה ליל ח':
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Niddah 10:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:8:1)
-
-
-**הרי היא בחזקת טהרה**
- בימים שבין טבילה לראייה:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Niddah 10:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:9:1)
-
-
-**ומטמאה מעת לעת**
- ארישא קאי דעכ"פ מטמאה מע"לע למפרע:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Niddah 10:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:10:1)
-
-
-**ומפקידה**
- או:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Niddah 10:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:11:1)
-
-
-**ובין השמשות**
- של ליל ח':
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Niddah 10:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:12:1)
-
-
-**לא הפרישה ולאחר זמן בדקה ומצאה טמאה הרי זו בחזקת טהרה**
- ודוקא בב' לנדתה, אבל בדקה בא' לנדתה ולא הפרישה ב"הש לא מטהרי רבנן. דמדהוחזק מעין פתוח. בדיקה זו לאו מלתא היא. דודאי תראה עוד באותו יום:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Niddah 10:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:13:1)
-
-
-**הזב והזבה**
- שצריכים ז"נ:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Niddah 10:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:14:1)
-
-
-**שבדקו עצמן**
- אחר שהפסיקו בטהרה אתמול:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Niddah 10:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:15:1)
-
-
-**ביום ראשון**
- מז"נ:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Niddah 10:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:16:1)
-
-
-**רבי יהושע אומר אין להם אלא יום א' ויום ז' בלבד**
- ומונה עוד ה' נקיים, וקי"ל כר"א [י"ד קצ"ז ס"ד]:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Niddah 10:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:17:1)
-
-
-**מטמאין במשא**
- בש"ס מקשה אטו כל מת מי לא מטמא במשא. אלא מאי במשא במסמא. ונ"ל דלא הוה מצי לתרץ דמיירי בהיה הטומאה למטה וטהרה למעלה. דבכה"ג רק זב מטמא כפתיחת סי' כ"א. ליתא. דסתם משא היינו בנשא הטהור לטומאה. ובכה"ג זב ומת שוין. גם לא מצי לתרץ דמיירי בהיה התחתון כלי הראוי למשכב ומושב. דבכה"ג ג"כ אין המת מטמא אותו. כשלא נגע בו ולא האהיל עליו כר"ב פ"ה דזבי' מ"ג. ג"כ ליתא. דמדלא נקט משכב ומושב. ונקט משא משמע שהי' תחתיו אדם. שראוי לקבל טומאת משא. וע"ז מקשי הש"ס. הרי בכה"ג מת וזב שוין. ומשני מאי משא אבן מסמא. ור"ל דמיירי שתחב אדם טהור אצבעו תחת האבן שמת מונח עליו. נטמא. משא"כ מת אחר לא נטמא בכה"ג. אבל ודאי מדדינו כזב חי. מטמא גם משכב ומושב. אבל תמוהין דברי רש"י שם. שכ' דמיירי שהי' האבן ע"ג כלים והמת ע"ג האבן ואין זה משא הואיל ואין ראוי האבן להטלטל עמו. וכן העתיק כאן הר"ב בלשונו. ומשמע דבהי' ראוי האבן להטלטל נטמא גם ממת. וזה תמוה. דהרי אין כלי נטמא כשנשא למת כמ"ש רש"י גופי' (שבת דפ"ג ע"ב) וכ"כ ג"כ הר"ב גופי' כלים פ"א מ"ב. ותו אי בהי' התחתון כלי מיירי. א"צ לאוקמא שהי' אבן מסמא ביניהן. דגם בהופסק בדבר אחר אין המת מטמא אותו. וצ"ע. אמנם גזרו בהנך ד' שמתו דלטמאו כאילו הן חיים. גזירה שמא יטהרו גם מתעלף הדומה למת וכ"ה ברש"י שם בד"ה גזירה. אבל אין לומר שמא יטעו ויסברו שמת. ליתא דהרי גם בפקוח נפש אין בודק רק עד חוטמו (כיומא פ"ה ע"א) ומכאן תשובה לקושית הרופא מהו' הירץ שלעזינגער זצ"ל בספר שאלת חכם בענין הלנת מתי'. כך נ"ל:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Niddah 10:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:18:1)
-
-
-**עד שימוק הבשר**
- דאז לא אתו תו לאחלופי עם זב מתעלף:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Niddah 10:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:19:1)
-
-
-**עכו"ם שמת טהור מלטמא במשא**
- ר"ל מסמא. אף דמחיים מטמא באבן מסמא כזב. מד"ס הוא:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Niddah 10:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:20:1)
-
-
-**ב"ש אומרים כל הנשים מתות נדות**
- ר"ל דינן כאילו מתו כשהיו נדות. לטמא בגדים שפשטו סמוך למיתתן. דכשיטבלו רק אמתות נדות יתביישו נדות חיות:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Niddah 10:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:21:1)
-
-
-**האשה שמתה ויצא ממנה רביעית דם**
- לאחר מיתה:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Niddah 10:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:22:1)
-
-
-**מטמאה משום כתם**
- ר"ל במשהו כנדה, וא"צ רביעית כמת. דכבר טמא הי' במקור בחייה. משום דם נדה, דמקור מקומו טמא:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Niddah 10:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:23:1)
-
-
-**ומטמאה באוהל**
- אם הי' רביעית. מדנעקר ממקור לאחר מיתה:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Niddah 10:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:24:1)
-
-
-**שהיא מטמאה משום כתם**
- מדנעקר מחיים:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Niddah 10:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:25:1)
-
-
-**בראשונה היו אומרים היושבת על דם טוהר**
- דהיינו משטבלה אחר ז' לזכר וי"ד לנקבה. דהו"ל טבו"י ארוך ל"ג יום לזכר וס"ו לנקבה. דדינה כשני לטומאה:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Niddah 10:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:26:1)
-
-
-**היתה מערה מים לפסח**
- ר"ל לרחוץ הפסח. דמדאינה נוגעת רק בכלי. שני א"מט כלי. ובמים לא תגע. דחולין שעל טהרת קודש כקודש דמי. ואף דיש משקה טופח ע"ג כלי. שנעשה בנגיעתה ראשון. אינו חוזר ומטמא לכלי. דדוקא שאר משקה ראשון מטמא כלי מגזירת משקה זב וזבה שהוא אב. משא"כ משקה שנפסל מטבו"י א"מט כלי. רב"א:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Niddah 10:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:27:1)
-
-
-**חזרו לומר הרי היא כמגע טמא מת לקדשים**
- ר"ל החמירו בחדא שיהיה דינה כנוגע בטמא מת דהו"ל ראשון. והקילו בחדא דרק לקדשים מטמאה. אבל לחולין שעל טהרת קודש לאו כקודש דמו. והיינו דמקשה בש"ס רישא לסיפא. דכיון דבסיפא החמירו איך הקילו בהא. כך נ"ל ודלא כרב"א שמחק גי' הספרים. והק' בתוי"ט אמאי דנקט מתני' ט"מ. ולא נקט כמגע נדה. ונ"ל מדמגע נדה אב הטומאה אפי' באוכלין, קודם שפי' מטומאה כזבי' פ"ה מ"ב. להכי לא פסיקא לי'. משא"כ מגע ט"מ לעולם ולד כלשם מ"י:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Niddah 10:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:28:1)
-
-
-**בש"א אף כטמא מת**
- שהוא א"הט ומטמאה לכלי שמערת בו לפסח:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Niddah 10:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:29:1)
-
-
-**ומודים שהיא אוכלת במעשר**
- ככל טבו"י טבל ועלה אוכל במעשר:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Niddah 10:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:30:1)
-
-
-**וקוצה לה חלה**
- ואינה קורא שם עד שהניחתה לכלי. דטבו"י א"מט חולין הטבולים לחלה:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Niddah 10:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:31:1)
-
-
-**ומקפת**
- ר"ל מקרבת הכלי שהחלה בה להעיסה לתרום מהמוקף:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Niddah 10:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:32:1)
-
-
-**שהוא טהור**
- דמשקין של טבו"י טהורים:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Niddah 10:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:33:1)
-
-
-**בש"א צריכה טבילה באחרונה**
- בליל שמנים. ככל יולדת שטבילתן בלילה. ולמחר יהי' לה הע"ש לאכול בתרומה ליל פ"א ולכנס למקדש. וטעם טבילה זו מדהסיחה דעתה בין טבילה ראשונה להע"ש שלאחר ימי טוהר:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Niddah 10:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:34:1)
-
-
-**ובה"א אינה צריכה טבילה באחרונה**
- מיהו מודו. דצריכה טבילה למגע קודש. ככל מחוסר כפורים. דקודם הבאת קרבנותיו אסור ליגע בקודש עד שיטבול ואח"כ עכ"פ אסור לאכל עד שיטבול:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Niddah 10:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:35:1)
-
-
-**ושמשה**
- שראתה ביום י"א של ימי זיבה. והוא סוף ימי זיבה. והרי אף ע"ג דראיות שבימים שאח"כ שהן ימי נדות. א"מצ לראייה זו שתהי' זבה גדולה ע"י צרופן. עכ"פ ע"י ראייה זו אסורה לבעלה עד שתשמור מחר בטהרה. והיא לא שמרה וטבלה היום ושמשה:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Niddah 10:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:36:1)
-
-
-**בש"א מטמאין משכב ומושב**
- אפי' הבועל. דהו"ל כבועל שומרת יום. דס"ל גם יום י"א בעי שימור. מיהו משכב בועל קיל ממשכב נבעלת. כפתיחה סי' כ"ז:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Niddah 10:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:37:1)
-
-
-**וחייבין בקרבן**
- דהו"ל כבועל זבה:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Niddah 10:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:38:1)
-
-
-**בה"א פטורין מן הקרבן**
- דס"ל יום י"א לא בעי שימור. מיהו מד"ס טמאים משום גזירה תוך י"א. אבל קרבן לא. דהו"ל חולין בעזרה:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Niddah 10:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:39:1)
-
-
-**טבלה ביום שלאחריו ושמשה את ביתה**
- דמדהו"ל שימור קצת שרי. ותוך י"א אסור בכה"ג שמא תראה ותסתור. משא"כ הכא אינו מצטרף נדה לזיבה:
-
-
-
-### Seif 40
-
-###### Yachin on Mishnah Niddah 10:40:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:40:1)
-
-
-**בש"א מטמאין משכב ומושב**
- מד"ס:
-
-
-
-### Seif 41
-
-###### Yachin on Mishnah Niddah 10:41:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:41:1)
-
-
-**ובה"א הרי זה גרגרן**
- להוט לחטוא. ויבוא לבעול גם תוך י"א. ועכ"פ טהורים:
-
-
-
-### Seif 42
-
-###### Yachin on Mishnah Niddah 10:42:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:42:1)
-
-
-**ומודים ברואה בתוך י"א יום**
- ואפי' ביום י' דא"א לבוא לידי זיבה גדולה על ידה:
-
-
-
-### Seif 43
-
-###### Yachin on Mishnah Niddah 10:43:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:43:1)
-
-
-**הרי זו תרבות רעה**
- שמא תראה אח"כ ותסתור:
-
-
-
-### Seif 44
-
-###### Yachin on Mishnah Niddah 10:44:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:44:1)
-
-
-**ומגען**
- לטהרות:
-
-
-
-### Seif 45
-
-###### Yachin on Mishnah Niddah 10:45:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:45:1)
-
-
-**ובעילתן**
- לקרבן:
-
-
-
----
-
 # Yachin on Mishnah Makhshirin
 
 יכין מכשירין
@@ -35215,1959 +30136,6 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 247, License: Public Doma
 
 **והכלים שנטמאו במשקים**
  אף דאדם וכלים אמק"ט רק מאה"ט. גזרו בהו משום מעיינות זב וזבה דהו"ל אה"ט. ומטמא כלים מדאורייתא:
-
-
-
----
-
-# Yachin on Mishnah Tevul Yom
-
-יכין טבול יום
-
-Link: [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-First part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, containing brief explanations of the Mishnah’s simple meaning.
-
-Sections: Chapter-Seif-Comment
-
-Location: Mishnah/Acharonim on Mishnah/Yachin/Seder Tahorot
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 160, License: Public Domain)
-
-
-## Chapter 1
-
-
-### Seif 1
-
-###### Yachin on Mishnah Tevul Yom 1:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:1:1)
-
-
-**המכנס חלות**
- כהן המכנס חלות מהרבה בתים:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Tevul Yom 1:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:2:1)
-
-
-**על מנת להפריש**
- שדעתו להפרידן זמ"ז בביתו:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Tevul Yom 1:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:3:1)
-
-
-**ונשכו**
- נדבקו כל כך. עד שכשיפרידם ישאר קצת מזו בזו:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Tevul Yom 1:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:4:1)
-
-
-**בית שמאי אומרים חבור בטבול יום**
- בנגע טבול יום באחד. נפסלו כולן. דחלה דינה כתרומה. שנפסלת מטבול יום. דהוא שני שעושה שלישי בתרומה:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Tevul Yom 1:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:5:1)
-
-
-**ובית הלל אומרים אינו חבור**
- מדדעתו להפרידן:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Tevul Yom 1:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:6:1)
-
-
-**מקרצות**
- חתיכות בצק. ובתרומה קמיירי. וכן כל הנך דמייתי בפרקין. כולה בתרומה מיירי:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Tevul Yom 1:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:7:1)
-
-
-**נושכות זו בזו**
- או או:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Tevul Yom 1:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:8:1)
-
-
-**האופה חמיטה**
- עוגה קטנה של תרומה:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Tevul Yom 1:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:9:1)
-
-
-**עד שלא קרמו בתנור**
- עד שלא נאפה קרום סביב לחמיטת התחתון אפה זו עליה. דמדאין אש שולט ביניהן. אינו נאפה יפה ועתיד להפרידן:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Tevul Yom 1:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:10:1)
-
-
-**וקולית**
- קצף בל"א שוים:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Tevul Yom 1:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:11:1)
-
-
-**של מים המחולחלת**
- שהקצף גבוה וחלול. ואע"ג דבמים לא שייך תרומה ואי משום דנעשו על טהרת תרומה. הרי טבול יום אינו פוסל חולין שעל טהרות תרומה כתוספתא פ"ח. נ"ל כיון דלתרומה ממש בעי לה דינן כתרומה. כנדה פ"י מ"ו [והר"ש גריס קולית שלמים. והקשה הרא"ש על זה מחולין קכ"ה ע"ב. דבאמת מוח שבו אינו חבור ועיין שם]:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Tevul Yom 1:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:12:1)
-
-
-**ורתיחת גריסין של פול ראשונה**
- שאז עדיין המים שברתיחות. צלולים הן. משא"כ ברתיחה שנייה. כבר נמוחו הגריסין. והמרק עב וחשיב חבור לגריסין:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Tevul Yom 1:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:13:1)
-
-
-**ר' יהודה אומר אף של אורז**
- בכולהו פליגי ב"ש וב"ה וכדמסיק. ותמהו רבותינו. למה לא כייל הכל. בפלוגתא דגבי חלות ברישא. ורב"א רצה לתרץ דפלוגתא דסיפא איירי אפילו אין דעתו להפרידם. וק"ל א"כ מ"ט דב"ה. ולפעד"נ למאי דאמרינן [נדה דמ"ז] דאף דתרומה בזה"ז דאורייתא. חלה בזה"ז דרבנן. דבביאת כולכם תלוי. משום הכי פלגינהו לרישא מסיפא. דרישא איירי בדרבנן וסיפא בדאורייתא. ורישא קמ"ל רבותא אליבא דב"ש. וסיפא דמיירי בתרומה קמ"ל רבותא אליבייהו דב"ה. דאף דכייל נמי בסיפא כמה דברים שתרומתן מד"ס. עכ"פ שם תרומה. דררא דאורייתא נינהו:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Tevul Yom 1:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:14:1)
-
-
-**ומודים בשאר כל הטומאות**
- שנגעו בהנך דלעיל. דהוה חבור. דרק טבו"י קליש טומאה דידי' מדטבל:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Tevul Yom 1:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:15:1)
-
-
-**בין קלות בין חמורות**
- קלות ר"ל ולד הטומאה. וחמורות אה"ט:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Tevul Yom 1:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:16:1)
-
-
-**משקדמו בתנור**
- דמדנקרם כבר כח האש שולט ביניהן שתאפה יפה. וא"צ להפרידן:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Tevul Yom 1:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:17:1)
-
-
-**וקולית של מים שאינה מחולחלת**
- שאין הקצף גבוה. רק נמוך:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Tevul Yom 1:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:18:1)
-
-
-**ורתיחת יין ישן ושל שמן לעולם**
- אפילו חדש:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Tevul Yom 1:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:19:1)
-
-
-**רבי יהודה אומר אף של טופח**
- מין קטנית:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Tevul Yom 1:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:20:1)
-
-
-**טמאים**
- ר"ל הו"ל חבור:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Tevul Yom 1:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:21:1)
-
-
-**מסמר שאחר הככר**
- ר"ל בצק הבולט מהככר לסימן. ולרמב"ם הוא הבקוע שבלחם מאפי':
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Tevul Yom 1:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:22:1)
-
-
-**וגרגר מלח קטן**
- הדבוק בככר:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Tevul Yom 1:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:23:1)
-
-
-**וחרחור**
- מקום השרוף בלחם:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Tevul Yom 1:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:24:1)
-
-
-**פחות מכאצבע**
- מעובי אצבע:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Tevul Yom 1:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:25:1)
-
-
-**רבי יוסי אומר כל שהוא נאכל עליו**
- י"ג עליו ור"ל עמו:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Tevul Yom 1:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:26:1)
-
-
-**הצרור שבככר**
- אבן שבו. לסימן:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Tevul Yom 1:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:27:1)
-
-
-**וגרגר מלח גדול והתורמוס**
- מין באהנע שמדבקין בככר לסי':
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Tevul Yom 1:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:28:1)
-
-
-**והחרחור יתר מכאצבע**
- והוא הדין בעובי אצבע. דא"א לצמצם דאף למאי דקיי"ל בידי אדם אפשר לצמצם עכ"פ לחם ספוגיי הו"ל ככלי חרס דאית ביה גומות וא"א לצמצם [כבכורות די"ז ע"ב] כך נ"ל:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Tevul Yom 1:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:29:1)
-
-
-**ר' יוסי אומר כל שאינו נאכל עמו טהורים באב הטומאה**
- אינן חבור אפילו הן פחות מאצבע. ודלא כת"ק דמחלק בכהאי גוונא
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Tevul Yom 1:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:30:1)
-
-
-**בזמן שאינן קלופים**
- דמדלא חזי קליפתן לאדם. אינו חבור. ואף דמכל זרע זרוע דרשינן. כמו שמוציא לזריעה בקליפתו. הכא קליפה חיצונה לא חזי כלל:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Tevul Yom 1:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:31:1)
-
-
-**והאלום**
- מיני זרעים הן. ואשאינן קלופים קאי:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Tevul Yom 1:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:32:1)
-
-
-**רבי יהודה אומר אף אפונים שחורים**
- באהנען שחורים ג"כ לא חזי בקליפתן דנראו כזבובים בקערה [כשבת דע"ו ע"ב] נ"ל:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Tevul Yom 1:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:33:1)
-
-
-**טהורים באב הטומאה**
- ר"ל אינן חבור. וכתוספתא:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Tevul Yom 1:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:34:1)
-
-
-**הקצח**
- קיממעל:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Tevul Yom 1:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:35:1)
-
-
-**והשמשום**
- ליינזאאמען:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Tevul Yom 1:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:36:1)
-
-
-**והפלפל**
- פפעפפער אלו התבלין אם שם אותן בקדרה:
-
-
-
-## Chapter 2
-
-
-### Seif 1
-
-###### Yachin on Mishnah Tevul Yom 2:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:1:1)
-
-
-**משקה טבול יום**
- ר"ל רוקו. מי רגליו. דמעתו. דם פצעו. וחלב אשה:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Tevul Yom 2:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:2:1)
-
-
-**כמשקין שהוא נוגע בהן**
- כמשקין של תרומה שנגע. שנעשו שלישי:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Tevul Yom 2:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:3:1)
-
-
-**אלו ואלו**
- שמגופו ושנגע בהן:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Tevul Yom 2:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:4:1)
-
-
-**אינן מטמאין**
- דאינן מטמאין רק פוסלין לקודש:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Tevul Yom 2:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:5:1)
-
-
-**ושאר כל הטמאין בין קלין**
- שרץ:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Tevul Yom 2:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:6:1)
-
-
-**בין חמורין**
- זב:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Tevul Yom 2:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:7:1)
-
-
-**שהוא אב הטומאה**
- ר"ל חוץ ממעיינות הזב. אבל במת לא גזרו רק על דמו ולא על שאר מעיינותיו מדבדילי מיניה [כחולין דפ"ח]. (עיין פתיחה סי' כ"ו):
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Tevul Yom 2:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:8:1)
-
-
-**ונגע בה טבול יום**
- במשקין שבה:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Tevul Yom 2:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:9:1)
-
-
-**המשקין פסולין**
- דטבו"י שני. ומשקה שלישי. דכל הפוסל תרומה עושה למשקין תחלה חוץ מטבול יום:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Tevul Yom 2:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:10:1)
-
-
-**והקדרה טהורה**
- דמשקין שנגע טבול יום אפי' לאוכלי תרומה אמ"ט. וכ"ש כלי:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Tevul Yom 2:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:11:1)
-
-
-**ואם היו ידיו מסואבות הכל טמא**
- דמשקה שנטמא מידים מטמא לכלי. ולרמב"ם דס"ל דמשקה שמידים נמי אמ"ט כלי. קאי מלת הכל אחולין ותרומה:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Tevul Yom 2:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:12:1)
-
-
-**שספק ט"י פוסל את התרומה**
- בס' נגע בתרומה או לא. כפ"ב דידים מ"ד:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Tevul Yom 2:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:13:1)
-
-
-**המקפה**
- תבשיל עב כדייסא:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Tevul Yom 2:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:14:1)
-
-
-**והשום והשמן של חולין**
- נתונים בו:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Tevul Yom 2:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:15:1)
-
-
-**פסל את כולם**
- אפילו לא נגע רק במקצת השום והשמן שבה. אפ"ה נפסל הכל. דשום ושמן בטל לגבי מקפה. והוה כאילו כולו תרומה:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Tevul Yom 2:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:16:1)
-
-
-**לא פסל אלא מקום מגעו**
- דאין העיקר נגרר אחר הטפל. שתהיה המקפה כשום ושמן. ולהכי לא פסל אלא מקום מגע. דמקפה חולין מפסקת. ואף דמקפה ע"כ נעשה על טהרת תרומה. טבול יום אמ"ט לחולין על טהרת תרומה. כתוספתא רב"א:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Tevul Yom 2:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:17:1)
-
-
-**ואם היה השום מרובה**
- יותר ממקפה:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Tevul Yom 2:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:18:1)
-
-
-**הולכין אחר הרוב**
- בין ברישא בין בסיפא:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Tevul Yom 2:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:19:1)
-
-
-**א"ר יהודה אימתי**
- אזלינן בתר רוב דשום:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Tevul Yom 2:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:20:1)
-
-
-**בזמן שהן גוש בקערה**
- שמונח בתבשיל שלם. שלא נידך עדיין:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Tevul Yom 2:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:21:1)
-
-
-**אבל אם היה מפוזר במדוכה**
- ר"ל שנידך השום במדוכה. עם המרק:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Tevul Yom 2:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:22:1)
-
-
-**טהור**
- ר"ל אע"ג דהשום רובא לא פסל אלא מקום מגע בלבד. דלא הוי חבור. אע"ג שעדיין יש שם גוש. עכ"פ הוא רוצה בפזורו. וכפי' ר"ב ספ"ט דטהרות דמשתקע יתד לפזר. כמפוזר דמי. כ"כ א"מ הגאון זצוק"ל:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Tevul Yom 2:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:23:1)
-
-
-**ושאר כל הנדוכין שדכן במשקין**
- נמי כך דינן דבנגע טבו"י בשעה שנדוך. לא פסל רק מקום מגעו. ובגוש וקערה ורובא נפסל הכל:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Tevul Yom 2:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:24:1)
-
-
-**ודכן שלא במשקין והן גוש בקערה**
- ר"ל אע"ג שהן גוש בקערה:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Tevul Yom 2:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:25:1)
-
-
-**הדי אלו כעגול של דבלה**
- דאינו חבור ולא פסל רק מקום מגעו:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Tevul Yom 2:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:26:1)
-
-
-**המקפה והחמיטה**
- מיקראנע שתוך המקפה:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Tevul Yom 2:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:27:1)
-
-
-**ואם חיבץ**
- שטרפן יחד:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Tevul Yom 2:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:28:1)
-
-
-**בשר הקדש שקרם עליו הקיפה**
- המרק נקרש סביבו [עיין טהרות פ"א מ"ד]:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Tevul Yom 2:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:29:1)
-
-
-**חתיכות מותרות**
- דאינן חבור:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Tevul Yom 2:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:30:1)
-
-
-**ר"י בן נורי אומר שניהם חבור זה לזה**
- אפילו נגע בקיפה:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Tevul Yom 2:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:31:1)
-
-
-**וכן בקטניות שקרמו ע"ג פרוסות**
- של לחם. נמי דינן כך:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Tevul Yom 2:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:32:1)
-
-
-**מעשה קדרה בקטניות**
- ר"ל קטניות שנתמעכו ע"י בשול:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Tevul Yom 2:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:33:1)
-
-
-**הרי אלו ימנו**
- דאותו שנוגע בשרץ הו"ל ראשון. והסמוך לו ב' וכו':
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Tevul Yom 2:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:34:1)
-
-
-**חבית**
- של יין תרומה פתוח:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Tevul Yom 2:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:35:1)
-
-
-**ששקעה לתוך בור של יין**
- של חולין. וצף יין החולין ע"פ החבית:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Tevul Yom 2:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:36:1)
-
-
-**מן השפה ולפנים**
- שהושיט הטבול יום ידו לחלל החבית:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Tevul Yom 2:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:37:1)
-
-
-**חבור**
- ונפסל היין שבחבית. אף דמתחלה לא היתה החבית מלאה לגמרי. והושיט עתה ידו רק כגד היין שנתמלא לחבית בבור. אפ"ה כולהו חבור. וק"ל אף דיין שבחבית לא מחשב דמוע. דחולין שנתערב בחבית מעט הוא. עכ"פ מדצף היין שבבור ע"פ החבית. הרי נתערב הכל ודמוע אמק"ט מטבו"י כלקמן פ"ג מ"ד. ונ"ל דאע"ג דצף למעלה. כיון דדופני החבית מפסיק לא מחשב דמוע [וכמכות ד"ד ע"א]. מיהו יותר מסתבר כרב"א דבחבית ריקן שנפל לבור מיירי ונתמלא מתרומה:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Tevul Yom 2:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:38:1)
-
-
-**אינו חבור**
- והיין שבחבית טהור:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Tevul Yom 2:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:39:1)
-
-
-**ר"י בן נורי אומר אפילו על גבה רום קומה**
- מיין שבבור:
-
-
-
-### Seif 40
-
-###### Yachin on Mishnah Tevul Yom 2:40:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:40:1)
-
-
-**ונגע בו טבול יום**
- כנגד הנקב:
-
-
-
-### Seif 41
-
-###### Yachin on Mishnah Tevul Yom 2:41:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:41:1)
-
-
-**טמאה**
- תמה רתוי"ט דהול"ל פסולה. ולפעד"נ דר"ל כולה חבור כפ"א מ"ב:
-
-
-
-### Seif 42
-
-###### Yachin on Mishnah Tevul Yom 2:42:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:42:1)
-
-
-**רבי יהודה אומר מפיה ומשוליה טמאה**
- משום דבנגע בנקב שנגד פיה. הכל בסיס למה שלמעלה. וכ"כ בנגע נגד נקב שבשוליה הכל נמשך דרך שם:
-
-
-
-### Seif 43
-
-###### Yachin on Mishnah Tevul Yom 2:43:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:43:1)
-
-
-**מן הצדדין מכאן ומכאן טהורה**
- לא פסל רק מקום מגעו. והוא בטל בק"א:
-
-
-
-### Seif 44
-
-###### Yachin on Mishnah Tevul Yom 2:44:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:44:1)
-
-
-**ונגע טבול יום בקלוח**
- ובטבו"י ניצק אינו חבור אף למה שלמטה. ולא נפסל רק מה שבקלוח:
-
-
-
-### Seif 45
-
-###### Yachin on Mishnah Tevul Yom 2:45:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:45:1)
-
-
-**יעלה באחת ומאה**
- ודוקא במגע טבו"י דקליש טומאתו. ניצק אינו חבור אף למה שלמטה. אבל שאר משקין טמאין שנגעו בטהורים. דוקא למעלה אין נצוק חבור. אבל למטה. אם הטהורים בני קבול טומאה נינהו לא נתבטלו וכפ"ד דמכשירין. ונטמא הכל:
-
-
-
-### Seif 46
-
-###### Yachin on Mishnah Tevul Yom 2:46:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:46:1)
-
-
-**בעבוע שבחבית**
- חבית חרס שכשנשרף בכבשן העלה בעבוע חלול באמצע דפנו:
-
-
-
-### Seif 47
-
-###### Yachin on Mishnah Tevul Yom 2:47:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:47:1)
-
-
-**בין מבפנים בין מבחוץ**
- ר"ל שנתנקב דופן הבעבוע שלצד פנים ודופנו שלצד חוץ. והמשקה שמילא את הבעבוע מבצבץ ויוצא דרך נקב החיצון. ומיירי שאין בנקב כשיעור לטהר החבית:
-
-
-
-### Seif 48
-
-###### Yachin on Mishnah Tevul Yom 2:48:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:48:1)
-
-
-**ובין מלמעלן בין מלמטן זה כנגד זה טמא באב הטומאה**
- בנגע נגד נקב חיצון. נטמא כל המשקין שבחבית. ולרבותא דסיפא נקט אב. וה"ה טבו"י:
-
-
-
-### Seif 49
-
-###### Yachin on Mishnah Tevul Yom 2:49:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:49:1)
-
-
-**וטמא באהל המת**
- אם מונחת שם. אף דמוקף צמ"פ למעלה. אינו מציל:
-
-
-
-### Seif 50
-
-###### Yachin on Mishnah Tevul Yom 2:50:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:50:1)
-
-
-**הפנימי**
- אם נקב פנימי:
-
-
-
-### Seif 51
-
-###### Yachin on Mishnah Tevul Yom 2:51:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:51:1)
-
-
-**וטמא באוהל המת**
- דטומאה נכנסת דרך הנקבים משא"כ בנגע אב הטומאה בנקב החיצון. כיון דנקב פנימי. למעלה. מלמטה לצד מעלה בכל טומאה לא אמרינן נצוק חבור:
-
-
-
-## Chapter 3
-
-
-### Seif 1
-
-###### Yachin on Mishnah Tevul Yom 3:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:1:1)
-
-
-**כל ידות האוכלים**
- עוקץ הפרי:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Tevul Yom 3:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:2:1)
-
-
-**חבור בטבול יום**
- דבנגע בא' נטמא חבירו:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Tevul Yom 3:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:3:1)
-
-
-**אוכל שנפרס**
- לשון פרוסה:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Tevul Yom 3:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:4:1)
-
-
-**ומעורה**
- מחובר:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Tevul Yom 3:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:5:1)
-
-
-**ר' מאיד אומר אם אוחז בגדול**
- בחלק הפרוסה הגדול:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Tevul Yom 3:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:6:1)
-
-
-**והקטן עולה עמו**
- ואינו נפסק מכל וכל ממנו:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Tevul Yom 3:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:7:1)
-
-
-**הרי הוא כמוהו**
- והו"ל חבור:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Tevul Yom 3:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:8:1)
-
-
-**הרי הוא כמוהו ר' נחמיה אומר בטהור**
- באותו שלא נגע הטבו"י משערים אם אוחז בו. אם הטמא עולה עמו בין שהוא גדול או קטן:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Tevul Yom 3:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:9:1)
-
-
-**ושאר כל האוכלים**
- כירקות:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Tevul Yom 3:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:10:1)
-
-
-**את שדרכו ליאחז בעלה**
- כשמטלטלו:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Tevul Yom 3:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:11:1)
-
-
-**אוחז אותו בעלה**
- וכשלא נפסק הוה חבור לקלח:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Tevul Yom 3:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:12:1)
-
-
-**ירק של תרומה וביצה טרופה**
- שנטרף החלבון והחלמון בכף. דאל"כ אינו חבור. דנשמטת מעל הירק:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Tevul Yom 3:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:13:1)
-
-
-**ונגע טבול יום בביצה**
- דאמק"ט מטבו"י שהיא חולין. ונ"ל דל"ק מפ"א סי' י"א דהתם מערבו בתרומה:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Tevul Yom 3:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:14:1)
-
-
-**לא פסל אלא הקלח שכנגדו**
- שנגע בו:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Tevul Yom 3:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:15:1)
-
-
-**ר' יוסי אומר כל הסדר העליון**
- הקלחים העליונים שהביצה מחברן:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Tevul Yom 3:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:16:1)
-
-
-**אם היה כמין כובע**
- שנתנפחה הביצה ע"י בישול על הקלחים:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Tevul Yom 3:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:17:1)
-
-
-**אינה חבור**
- נ"ל דסתמא כב"ה רפ"א בקולית המים:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Tevul Yom 3:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:18:1)
-
-
-**שקרם על דפנות של לפס**
- אלפס שיש בו תבשיל תרומה:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Tevul Yom 3:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:19:1)
-
-
-**מן השפה**
- של אלפס:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Tevul Yom 3:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:20:1)
-
-
-**חבור**
- ונטמא התבשיל:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Tevul Yom 3:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:21:1)
-
-
-**ר' יוסי אומר חוט וכל שנקלף עמו**
- שכשיקלף החוט רק מה שיעלה עמו מתבשיל הוה חבור. וטפי לא. אפילו אם החוט לפנים:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Tevul Yom 3:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:22:1)
-
-
-**וכן בקטניות שקרמו על שפתה של קדרה**
- דינו כביצה:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Tevul Yom 3:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:23:1)
-
-
-**עסה שנדמעה**
- נתערב תרומה בחולין:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Tevul Yom 3:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:24:1)
-
-
-**אינה נפסלת בטבול יום**
- דדמוע מדרבנן דמדאורייתא חד בתרי בטל:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Tevul Yom 3:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:25:1)
-
-
-**ונילושה במי פירות**
- שאינן מז' משקין המכשירין:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Tevul Yom 3:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:26:1)
-
-
-**לא פסל אלא מקום מגעו**
- דמדאינו מכשיר אינו חבור:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Tevul Yom 3:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:27:1)
-
-
-**לא פסל אלא מקום מגעו**
- דמי פירות אף המכשירין אינן חבור:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Tevul Yom 3:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:28:1)
-
-
-**טהור שנגס**
- שלעס:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Tevul Yom 3:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:29:1)
-
-
-**ונפל**
- המאכל עם לחלוחית הרוק:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Tevul Yom 3:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:30:1)
-
-
-**ועל ככר של תרומה טהור**
- לא הוכשר הככר מדלא ניחא ליה שיפול על בגדיו. ותמיהני אם כן למה נקט תרומה. ותו בגדים ל"ל. גם בלא ירא שיטניף בגדיו. אינו רוצה לפלוט משקה שבפיו. והו"ל שלא לרצון דאינו מכשיר. והר"ש מוקי למתני' לענין טומאה. ומיירי הכא בידים מסואבות. ונטמא הרוק מחמת ידיו. ולפי דבריו יש ליישב קצת. לפי מאי דס"ל סוף זבים דמשקין שמחמת ידים מטמאין לכלים א"כ י"ל דבגדים וככר דנקט. או או קתני. אמנם עכ"פ ק' דידים לא נזכרו במשנה כלל. ותו דבסיפא מוכח דמתני' לענין הכשר מיירי. מדמסיים מכשירין לרצונו וכו'. ול"מ מרבותי נ"ל ממ"ד בפ"ח דכלים מ"י דרוק במחובר אמק"ט ואינו מכשיר. רק כשנתלש בפיו ע"ג מטבע וכמקואות פ"ח מ"ה. והכא דלא נתלש לרצונו. אף שנפל אח"כ אבגדו והרי בגד אוכלי חולין בטהרה. מדרס לתרומה. כפ"ב דחגיגה מ"ו. אעפ"כ לא נטמא הככר מהרוק שנגע בבגד. מדלא הוכשר הככר מרוק הזה שנתלש שלא לרצון. ולא הוה כמשקין טמאין דמכשירין ומטמאין כאחת לרצון ושלא לרצון. כריש מכשירין. דעכ"פ כיון דטומאת הבגד לתרומה אינו רק מעלה בעלמא. לא גזרי בה רבנן:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Tevul Yom 3:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:31:1)
-
-
-**היה אוכל זיתים פצועים ותמרים רטובות**
- דהיינו כל שהוא וכו':
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Tevul Yom 3:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:32:1)
-
-
-**כל שהוא רוצה למוץ את גרעינתו**
- דעי"ז מחשבו כתלוש כפ"ח דכלים מ"י בפונדין. להכי מכשירו ומק"ט מבגדיו כך נ"ל:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Tevul Yom 3:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:33:1)
-
-
-**כאלו**
- דינן שוה:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Tevul Yom 3:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:34:1)
-
-
-**וחכ"א אין טבול יום טמא**
- וליכא למימר גביה שיטמא אף שלא לרצון:
-
-
-
-## Chapter 4
-
-
-### Seif 1
-
-###### Yachin on Mishnah Tevul Yom 4:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:1:1)
-
-
-**או ידים מסואבות**
- דשניהן שניות הן:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Tevul Yom 4:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:2:1)
-
-
-**מפני שהוא**
- המאכל מעשר שנגע בו:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Tevul Yom 4:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:3:1)
-
-
-**והשלישי טהור לחולין**
- ומעשר אף בטבול לתרומת מעשר דינו כחולין:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Tevul Yom 4:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:4:1)
-
-
-**לשה**
- מותרת ללוש:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Tevul Yom 4:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:5:1)
-
-
-**וקוצה לה חלה**
- אבל אינה קוראה שם:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Tevul Yom 4:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:6:1)
-
-
-**או בנחותא**
- כלים שאין להן בית קבול ואמק"ט. וה"ט כדי שעי"ז תזכר שלא תגע בחלה אחר קריאת שם:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Tevul Yom 4:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:7:1)
-
-
-**ומקפת**
- מקרב החלה שבכלי להעיסה. כדי לתרום ממוקף:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Tevul Yom 4:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:8:1)
-
-
-**מפני שהיא שלישי**
- העיסה שנגעה:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Tevul Yom 4:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:9:1)
-
-
-**עריבה שהיה טבולת יום**
- ואע"ג דכבר שמעינן במ"ב דטבו"י מותר להפריש חלה. סד"א דוקא בטומאת גופה תזכר שלא תגע אחר קריאת שם. ולא בטומאת כלי. קמ"ל:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Tevul Yom 4:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:10:1)
-
-
-**לגין**
- כד עץ:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Tevul Yom 4:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:11:1)
-
-
-**ומלאהו מן החבית מעשר טבל**
- חבית שיש בו מעשר הטבול לתרומת מעשר:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Tevul Yom 4:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:12:1)
-
-
-**אם אמר הרי זו תרומת מעשר משתחשך**
- ר"ל לאחר שיהיה ללגין הערב שמש. דאי מקודם. הרי תפסל התרומה מהלגין טבו"י:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Tevul Yom 4:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:13:1)
-
-
-**אם אמר**
- מבעוד יום:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Tevul Yom 4:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:14:1)
-
-
-**לא אמר כלום**
- דאע"ג דמערבין בתרומה. כפ"ג דעירובין מ"א. עכ"פ הערוב צריך שיקנה מבעוד יום. ואז עדיין טבל הוא:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Tevul Yom 4:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:15:1)
-
-
-**נשברה החבית הלגין בטבלו**
- דבעת שיחול שם תרומה אין החבית בעולם:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Tevul Yom 4:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:16:1)
-
-
-**מחללין**
- מעשר שני:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Tevul Yom 4:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:17:1)
-
-
-**על פירות ע"ה**
- פי' א"מ הגאון זצוק"ל דר"ל בראשונה התירו לקנות בדמי מע"ש פירות מע"ה בירושלים דגם לשון חילול שייך במכר. כפ"א דמע"ש. ואין חוששין שמא הוכשרו ונטמאו. מדאיכא ס"ס כהר"ב פ"ב דדמאי מ"ג:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Tevul Yom 4:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:18:1)
-
-
-**חזרו לומר אף על מעותיו**
- ושוב הקילו גם לחלל חוץ לירושלים פירות חבר על מעות ע"ה. שנתן הע"ה לחבר בעד מה שנתחייב לו. ואין חוששין שמא המעות עצמן דמי מעשר שני הן:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Tevul Yom 4:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:19:1)
-
-
-**בראשונה היו אומרים היוצא בקולר**
- שהושם בסד רגלו ויוצא ליהרג:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Tevul Yom 4:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:20:1)
-
-
-**הרי אלו יכתבו ויתנו**
- דאגב מורא שכח לומר תנו:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Tevul Yom 4:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:21:1)
-
-
-**אף המפרש**
- לים:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Tevul Yom 4:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:22:1)
-
-
-**והיוצא בשיירא**
- אפילו יוצא בחברותא למדבר דליכא מורא כל כך:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Tevul Yom 4:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:23:1)
-
-
-**ר"ש שזורי אומר אף המסוכן**
- בחולי:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Tevul Yom 4:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:24:1)
-
-
-**הכדומן**
- מוט ובו ווין הרבה. להעלות על ידו כלי מבור. ונקט לה הכא. משום דר' יהושע פליג עלה. כדפליג אמשנה ב' באשה טבול יום וכו':
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Tevul Yom 4:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:25:1)
-
-
-**האשקלונים**
- שנעשין באשקלון:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Tevul Yom 4:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:26:1)
-
-
-**המעבר**
- מזלג להעביר הקשין ממקום למקום:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Tevul Yom 4:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:27:1)
-
-
-**והמזרה**
- כלי לזרות תבואה:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Tevul Yom 4:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:28:1)
-
-
-**והמגוב**
- הוא ג"כ כמזלג לנקות התבואה אחר שזרה אותה:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Tevul Yom 4:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:29:1)
-
-
-**הרי אלו טמאין**
- ר"ל דינן עתה ככלי מתכות:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Tevul Yom 4:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:30:1)
-
-
-**ואין לי מה להשיב**
- דמסתבר דפשוטי כלי עץ נינהו. ומשום שן א' ממתכות. לא יהא דינן ככלי מתכת:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Tevul Yom 4:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:31:1)
-
-
-**התורם את הבור**
- של יין. והשתא הדר למילתא דדמי למשנה ה' דאמדינן דעתי':
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Tevul Yom 4:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:32:1)
-
-
-**שלום מן השבר ומן השפיכה**
- דאמרינן מסתמא כך כוונתו:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Tevul Yom 4:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:33:1)
-
-
-**אבל לא מן הטומאה**
- להכי אף בנטמא. תרומתו תרומה:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Tevul Yom 4:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:34:1)
-
-
-**נשברה**
- ונשפך הכן לבור:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Tevul Yom 4:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:35:1)
-
-
-**אינה מדמעת**
- דלא חל עליה שם תרומה:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Tevul Yom 4:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:36:1)
-
-
-**עד היכן תשבר**
- כל זמן שלא נתרחקה מהבור כ"כ שאם תתגלגל תשוב לבור. לא עלתה קרינן בי' משא"כ בנשברה רחוק מהבור:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Tevul Yom 4:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:37:1)
-
-
-**ר' יוסי אומר אף מי שהיה בו דעת להתנות**
- שהוא חכם ויודע שראוי להתנות כך:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Tevul Yom 4:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:38:1)
-
-
-**ולא התנה**
- ששכח:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Tevul Yom 4:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:39:1)
-
-
-**מפני שהוא תנאי בית דין**
- על כל היודע שראוי להתנות. שיהיה כאלו התנה:
 
 
 
@@ -44284,197 +37252,6 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 24, License: Public Domai
 
 ---
 
-# Boaz on Mishnah Maasrot
-
-בועז על משנה מעשרות
-
-Link: [https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maasrot](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maasrot)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-Second part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, with lengthy analysis of the Mishnah’s topics.
-
-Sections: Chapter-comment
-
-Location: Mishnah/Acharonim on Mishnah/Boaz/Seder Zeraim
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 3, License: Public Domain)
-
-
-## Chapter 2
-
-###### Boaz on Mishnah Maasrot 2:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maasrot/r/2:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maasrot/r/2:1)
-
-
-ומכאן משמע דאף תרומ' תאנה מד"ס ודלא כרכ"מ פ"ב דתרומה וכן מוכח נמי מביצה (ד"ג ב') דמביא ראי' מליטרא קציעות דדבר שבמנין אפי' בדרבנן לא בטיל. ועתוס' ב"מ דפ"ח א' ד"ה הכא:
-
-
-
-## Chapter 3
-
-###### Boaz on Mishnah Maasrot 3:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maasrot/r/3:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maasrot/r/3:1)
-
-
-כך פירשתי לדעת רבותי. אמנם תמיהני דכיון דניכר דלא נגמ"ל כסי' ל' א"כ בלא נגמ"ל גם קבע שרי דהרי קיי"ל דקבע דבהמה כעראי דאדם דמי כפ"א דפאה מ"ו ואת"ל רמב"ם לשטתי' דס"ל (פ"ג דמעשר ה"כ) דאכילת קבע בבהמה אסור. (וכבר תמה רכ"מ עליו שם ה"ו) עכ"פ לר"ש ור"ב לשטתיי' ספ"א דפאה ק'. ואת"ל שאני הכא כיון דגם עראי לאדם אסור להכי חות חד דרג' דרק עראי דבהמה שרי עכ"פ הר"מ סתר א"ע דפ' כסתם משנה דהכא ולקמן פ"ד מ"ג פ' דלא כר"א ודוחק לחלק דדוקא בבהמה מועיל סברת שמחזיר את המותר ולא לגבי אדם. ולפע"ד אין פירוש שהוא מחזיר המותר דהכא שוה להך דפ"ד מ"ג דהכא ר"ל מפני שלא נתיבש כ"צ דהרי אם הי' נותר הי' מחזירן לגג להתיבש היטב להכי מותר להאכיל לבהמה אפי' קבע. אבל עדיין אף שהוא יודע שלא נתייבש כ"צ אין לן הוכחה על זה להרואין אם לא שהחרובין אינן מאכל בהמה עי"ז הכל יודעין שלא נתייבשו כל צרכן ויחזיר את המותר. אבל בנגמרו כ"צ שאין מחזיר המותר להתייבש בגג אסור קבע דבהמה:
-
-
-###### Boaz on Mishnah Maasrot 3:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maasrot/r/3:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maasrot/r/3:2)
-
-
-ורתוי"ט הביא כאן דעת רש"י שם דבעיקרו בפנים ונופו בחוץ אסור לאכלו בעיקרו. אא"כ פדאו קודם שנכנס וכ' עלה רבינו הגאון מהו' עקיבא שליט"א [באות ז] וז"ל ק"ל מנ"ל לרש"י הא דלמא הא דאמרי' דלא מצי אכיל בלא פדיי' כו'. וצ"ע עכלה"ט. ואני איני כדאי להשיב על ד"ק מיהו לולא דמסתאפינא מנזהי דאריא זה זה הי' נ"ל דלזה נתכוון רתוי"ט והטעים והוסיף בדברי רש"י במ"ש אסור להביאו לשם ולאכלו ור"ל דכוונת רש"י דבאם כבר נכנס המעשר לירושלים ממש אסור להחזירו לשם ולאכלו אא"כ פדאו קודם שנכנס ואת"ל גם הבא' לחוד לתסר י"ל כיון דמחיצות לאכול דאו' ולקלוט דרבנן (כב"מ דנ"ג ב') בכה"ג ל"ג. וכן משמע מלשון הש"ס הכי (מכות די"ב ב') וז"ל כי היכא דבנוף לא מצי אכיל ליה בלא פדייה ה"נ בעיקר משמע דרק לאכילה דמי עיקר לנוף ולא להבאה. ולפי פי' זה תו לא הו"ל תרי חומרי דסתרי אהדדי ואדרבה זו החומר' מוכרחת אפילו נימא דש"ס איירי בשלא הגיע עדיין לירושלים וכדעת מרן. דהרי אי בשלא נכנס עדיין לירושלים והגיע תחת העיקר שבפנים אסור לאכלו בלי פדיי' ממילא בשכבר נכנס לירושלים אסור להביאו ולאכלו שם. ומ"מ בחר רש"י לפרש בכה"ג לאשמעינן דהבאה לחודה בלא אכילה שרי דאי הוה נקט רש"י דבשלא נכנס עדיין מותר לפדותו ולאכלו שם. אכתי לא הוה ידעינן דמותר להביאו לשם בשכבר נכנס והרי מלשון הש"ס משמע דהבא' לחודא שרי וכמבואר לעיל ותו דאי הש"ס מיירי בשלא נכנס עדיין טפי הול"ל כי היכא דבנוף פריק ואכיל ליה ה"נ בעיקר ושמעת מינה תרתי הקולא דמותר לפדותו שם והחומרא דאסור לאכלו שם בלי פדיי' מדל"ק הכי רק קא' לא מצי אכיל ליה בלא פדיי' ש"מ דבכבר נכנס מיירי וכבר פדאו קודם שנכנס:
-
-
-
----
-
-# Boaz on Mishnah Maaser Sheni
-
-בועז על משנה מעשר שני
-
-Link: [https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-Second part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, with lengthy analysis of the Mishnah’s topics.
-
-Sections: Chapter-comment
-
-Location: Mishnah/Acharonim on Mishnah/Boaz/Seder Zeraim
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 9, License: Public Domain)
-
-
-## Chapter 1
-
-###### Boaz on Mishnah Maaser Sheni 1:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/1:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/1:1)
-
-
-כ"כ הר"ב וכ' עלה רבינו הגאון מהו' עקיבא שליט"א [באות א'] וז"ל משמע דס"ל כו' וצ"ע עכלה"ט. ואנא מרתתא כולה גופאי להשיב על ד"ק. וכי התם אמרי' לכ"ע ממון גבוה רק לכ"ע פטור מחלה קאמרי' והטעם משום דהעיסה לא חזי ליה ולא מקרי עריסותיכם. אבל לענין למכרה ק"ו הוא מתרומה וכמ"ש ירושלמי הכא וכ"כ תו' [בכורות ד"ט ב'] ד"ה תנן ותו' [קדושין דנ"ג ב'] ד"ה איהי. הוכיחו ובררו כשמלה חדשה דבסנהדרין רק לענין חלה מיירי. השבני רבינו הגנ"י וז"ל גם רש"י במקומו כ' ב' הפירושים אם מטעם ממון גבוה אם מטעם היתר אכילה. אמנם תוי"ט סוכה פ"ג מ"ג הוכיח ממאי דמותיב בסנהדרין שם אהך דלעיל ממעשר שני וכתבי קודש יגנוזו א"כ מוכח דהטעם דחוץ לירושלים פטור מחלה הוא משום דממון גבוה דאל"כ אין שייכות למפרך עלה ממע"ש בעיר הנדחת עכלה"ט. והתינוק שנמצא בצד העיס' עלובה עריסה אי בעית אימא להך גיסא עדיין בן זומא מבחוץ דלפע"ד שפיר יש ליישב קו' הש"ס התם דהכי מקשי דאי נימא דלענין חלה לא מקרי מע"ש בגבולין עריסותיכם ה"נ לענין עיר הנדחת לא מקרי שללה ולא גרע ממחובר דקאמר התם [ע"א] שאיע בדין עיר הנדחת מדכ' תקבוץ ואספת שאינו מחוסר רק קביצה ושריפה יצא זה שמחוסר תלישה קביצה ושריפה ה"נ מע"ש מחוסר פדייה קביצה ושריפה אח"כ מצאתי שגם תוס' בכורות הנ"ל כתבו קצת מזה:
-
-
-
-## Chapter 2
-
-###### Boaz on Mishnah Maaser Sheni 2:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/2:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/2:1)
-
-
-כתב הר"ב דלהכי סיכה מותר במע"ש דהו"ל כשתיה מדכתיב ותבא כמים בקרבו וכשמן בעצמותיו. וכ' עלה רבינו הגאון מהו' עקיבא שליט"א [באות ז'] וז"ל לפמ"ש תוי"ט רפ"ו דתרומות דהאי קרא אסמכתא בעלמא ק' איך הקילו כו'. וצ"ע עכלה"ט. ולא זכיתי להבין דלפע"ד ירושלמי ובבלי לא פליגי דכיון דממלת ממנו דקאי אטמא שמעינן דטמא מותר בסיכה מכ"ש טהור והא דנקט הבבלי טמא כבר כתבו רש"י ותו' התם דמש"ה נקט טמא דסד"א דאסור דהו"ל כמבערו בטומאה. וגם על רש"י התם הו"ל לרבינו לאקשויי שכ' אע"ג דקיי"ל בשבת סיכה כשתייה וכו'. הרי התם בשבת מבואר שאינו רק אסמכתא. אמנם לפעד"נ כיון דגם לאבד מע"ש בידים אינו רק מד"ס מדפליגי בה בירושלמי ריש דמאי דלר' בון אפי' מע"ש וודאי ואפי' הרבה מותר לאבדו להכי הם אמרו הם אמרו דאע"ג דהא דסיכה כשתיי' אינו רק מד"ס ורק ביו"כ ותרומה ואסורי הנאה כתוס' (יומא דע"ז א') במע"ש דגם לאבדו אינו רק מד"ס הקילו בו בסיכה דלהוי כשתיי':
-
-
-###### Boaz on Mishnah Maaser Sheni 2:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/2:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/2:2)
-
-
-הקשה רבינו הגאון אאמ"ו זצוק"ל וז"ל לי"א [בי"ד צ"ט] דלבטל איסור לכתחילה אינה רק מדרבנן. א"כ ק"ל לר"ש לבטל ברוב. ותו למה כ' כי ירחק ממך המקום כי לא תוכל שאתו לאכילה דכשנטמא יפדנו כפ"ג מ"ט [וב"מ דנ"ג א'] יבטל טומאתו ברוב. ואת"ל דקרא רבותא קמ"ל דגם פדיון מהני עכ"פ לקוח בכסף מעשר שנטמא למה יקבר כפ"ג מ"י נהי דלקוח בכסף מעשר שלא נפדה טהור בריחוק מקום. אינו נפדה טמא בקירוב מקום עכ"פ יבטלו ברוב. ואת"ל דאם נתבטל טומאתו כ"כ נתבטל קדושת מע"ש עכ"פ הרי אפשר לבטלו במע"ש קודש שלא הוכשר לק"ט. ולפע"ד בו"ת נראה ממ"ש תו' [בכורות דכ"ב ב'] ד"ה ובלבד דדוקא חולין טמאים בטלי בטהורי' ברוב. ולא חיישי שמא יחזור וירצה לבטל עם התערובות הזה חולין טמאים אחרים. ויהיה טומאה עוררת טומא' משום דהתערובות לא הועיל להתיר איסורו משא"כ בתרומה כפ"ה דתרומות סי' י"ז. א"כ במעשר דהועיל נמי התערובות להתירו באכילה אפי' בדיעבד לא מהני ודו"ק ותו שמא יוכשר אח"כ ויגרום טומאה לשאר המעשר. ועמ"ש בס"ד לקמן סי' ל"ג:
-
-
-
-## Chapter 3
-
-###### Boaz on Mishnah Maaser Sheni 3:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/3:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/3:1)
-
-
-אמר האזוב אשר בקיר מי"ג המשנה החמורה. הרבה יגיעה ועמל היה לי להבין דעת רבותי נ"ע בפירושה אמרתי אחכמה והיא רחוקה ממני בעוונותי. ומאן יהיב לן נגרא דפרזלא להבין ד"ק. דלר"ב דפלוגת' דב"ש וב"ה ברישא מיירי לענין לתרום ממוקף וכמדומה זה דעת ר' בא בירוש' דקאמר על השניי' קאי יע"ש. אבל לפי הנמסר לנו חלוקי המשניות לפי דעת זה סכינא חריפא פסקי לבבי דתרומה מהדדי טפי הו"ל להתחיל מי"ג עם בד"א וכו'. ב' ק' תו דהרי כל הבבות סתמא קתני ואיך נימא דרישא מיירי בתרומה ובד"א מיירי בפודה מעשר. ואבל אם רצה וכו' מיירי בקונה מע"ש בירושלים אתמהה. ג' הדין דלא יצא קנקן לחולין קאי אקונה במעות מע"ש בירושלים. ועיקר דינא דאנן קיימין ביה דלא קנה מעשר חסר לגמרי מהספר כקו' רתוי"ט. ד' לר"ב וראב"ד ז"ל היכן מצינו לשון להחמיר דלהוי משמע לשון קמצנות וכילות כדפרשו רבותי הנ"ל באבל אם רצה להחמיר וכו'. ה' היותר תמוה שבכולם פי' הר"ב בדברי ר"ש שכל עיקר העניין חסר מהספר וגם חבית למה לי כלל והר"ב הוצרך להגיה במשנה ולא הועיל לעני בדעת כמוני. והרמב"ם מפרש כולה מתניתי' במוכר יין בירושלים למע"ש גם זה תמוה דהא מאן דכר שמי' מלבד הקו' שהקשה רתוי"ט עליו יע"ש. ומרוב שיחי וצערי אמינא אפתח אנא פתח' לנפשי העלוב' וד' אלדי' יעזור לי בו בטח לבי ונאזרתי ונעזרתי. ימלא פי תהלתו:
-
-
-###### Boaz on Mishnah Maaser Sheni 3:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/3:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/3:2)
-
-
-ונלפע"ד דמהא מוכיח הירושלמי שפיר דכמו דבהא אף דע"כ היה צריך למלאות המעשר בקנקן. עכ"פ כיון שהיתה נמי כוונתו משום תנאו שאם בא חבירו ליקח מדת קנקן א' לא נעשה קנקן בסיס למעשר ה"ה וכ"ש בהי' בקנקן מעשר גם רביעית יין חולין. ג"כ לא נעשה הקנקן בסיס להמעשר:
-
-
-
-## Chapter 4
-
-###### Boaz on Mishnah Maaser Sheni 4:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/4:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/4:1)
-
-
-אמר הצעיר עלה נדף המשנה חמורה הזאת מרפסי איגרי ראיתי ההרים והנם רועשים רבותינו שבגולה נ"ע מקהי אקהייתא מרי פלוגתא זה פונה לכרמו סבסטי וזה פונה לזיתו הנטופי. רבינו הרא"ש ז"ל עומד בקרן זוית ומתפלל עלינו שיאיר ד' עינינו להבין המשנה הזאת ולא פירשה לנו. רבינו כ"מ מבטיח לנו שאלי' עתיד לפרשה לנו. ואני בעיני הטרוטות אנה אני בא. שבתי וראה שפי' הר"מ דנקטה הר"ב מלבד מלחמות תנופה שנתקשה בה הרא"ש ותוי"ט כל המשנה היא מלתא בלא טעמא גם היא מקולי ב"ש ומחומרי ב"ה ולא נשנה בעדיות גם הלחץ והדחק דנימא דאוכל עליו אחד עשר באיסר ר"ל עד אחד עשר ודנימא די"א באיסר מיירי בוודאי וא' מק' מיירי בדמאי ושיהיה י"א דב"ה דלא כי"א דת"ק ועוד הרבה דקדוקים מלבד הקושיא הגדולה דאם רבינו הגדול בידו החזקה כחו במתניו לפרש המשנה הקדושה דלא כפי' הירושלמי. אבל אנן יתמי דיתמי טוב לנו לאכול פת חריבה ושלוה בה בפי' הירושלמי המקובל שהיו סמוכים ונראי' למלאכי שרת האתנים בעלי המשנה והרי בירושלמי אמרי' להדיא דפלוגתייהו דב"ש וב"ה תלי' בפלוגתא דר"א וחכמים פ"ד מ"ג דדמאי אי נאמן לראשון נאמן לשני ובירושלמי שם. ולכן פניתי לפי' הר"ש והנה כסו פני פרושו שבושי הדפוס עד מאד וכפי הנראה דבריו הקדושים מסכימים לפי' הירושלמי. אולם גם עליו יורו המורים מעל החומה הרא"ש ז"ל נטה בכידון דמה דמאי וודאי שייך בע"ה ומה הרוויח הע"ה בתיקון אם חזר ועירב המתוקן בטבל. ורתוי"ט משך בקשת דאף לפי שיטת הר"ש דגרסי' בירוש' י"א איסר וא' מק' באיסר עכ"פ ק' הרי הר"ש מפרש א' מק' ר"ל א' מק' מי"א איסרין ואיך אמרה המשנה א' מק' באיסר. הן אמת דלפע"ד אפשר לומר דלפי שיטת הר"ש האי באיסר דנקט תנא ר"ל כמו אוכל בכסף תשברני ה"נ ה"פ אוכל י"א איסרין וא' מק' מי"א איסרין בשביל איסר א' שהניח. ואע"ג דכבר תני ליה שהניח אוסר א' הדר תו תני לי' לאשמעי' הרבות' דבשביל איסר א' אוכל יותר מי"א איסרין ועם כל זה לא נח' דעתי העלובה. דמלבד קושיות הרא"ש ק' נמי ב"ה היינו ת"ק. ותו למה לא נקטו ב"ה ג"כ האי א' מק' דנקט ת"ק ועוד בה. ומרוב צערי ואנחותי שמתי בעפר פי ועיני לשמים נטלית להיות עמי במסילה נעלה. באתרין דזקוקין דנור יעייל לבר נפחי לתמן ויושיט לו שרביט זהב חסדו ואמתו. ברוך המאיר עיני הכבויים:
-
-
-###### Boaz on Mishnah Maaser Sheni 4:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/4:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/4:2)
-
-
-והשתא נפתח לן שערי אורה להבין הירושלמי. אשר ידוע שכל דברי הירושלמי סתומים וחתומים דרך חידה כמ"ש הירושלמי בעצמו סוף דמאי ה"ז דקאמר התם נוטל ב' תשועין ותשוע תשוע. ופריך התם ונימא תשע עשרה אר"ז דברי חכמים וחידותם להורות נתן שכל דברי הש"ס ההוא לישנא קלילא ודרך חידה וכ"כ הר"ש ריש מע"ש דאנשי ירושלים היו חכמים גדולים להבין ברמז רצון המדבר [וכב"ק ד"ו ב'] וז"ל הירוש' הכא אר"ש לא מצי תניי אין יסוב חדא מיו"ד צריך למיסב חדא לק' אין יסוב חדא לק' צריך למיסב חדא לאלף אין יסוב חדא לאלף צריך למיסב חדא לי' אלפים עכ"ל. ונתקשו בה רבותינו הר"ש וכ"מ ותוי"ט והניחוהו בהפלא פלא בלי פירוש. ובפרטות רכ"מ שכ' שיהיה פירושו מונח עד שיבא אליהו ז"ל. ולפי דברינו הדברים מבוארים לפע"ד. דלכאורה ק' למה נקט מתניתין במניח איסר לפדיון כמה אוכל עליו. טפי הו"ל לתנא למנקט במניח מע"ש גופא כמה יאכל עליו מהטבל. אהא קא' הירושלמי דא"א לתקן טבל זה שקנה מע"ה. אם לא שיפדה מע"ש שלו. אליבא דב"ש וב"ה דהנאמן לראשון א"נ לשני. והיינו דקאמר לא מצי תני אם יסוב א' מי' למע"ש כמה יאכל עליו. זה א"א. דהרי צריך למיסב א' מק' לתמ"ע מתבואה זו שקנה מהע"ה. ואם יסוב א' מק' לתמ"ע מכל התבואה שקנה. הרי צריך למיסב מן התמ"ע א' מאלף שבכל התבואה שהוא שיעור מע"ש שבתמ"ע שנותן לכהן והרי הכהן אינו מחוייב להעלותו [כתרומות פ"ה מ"א] ועליה דידי' רמי' להעלות מע"ש שלו [כר"ב רפ"ג מ"א] ובמה יתקן אותו עשירית של א' מק' שקבל הכהן לתמ"ע מתבואה פטורה ומעושרת כבר א"א להפריש עליו ואם יסוב הוא לאלף מתבואה החייבת לתקן המע"ש שבתמ"ע שביד כהן. הרי צריך לחזור ולתקן אותה ההפרשה בא' מי' אלפים דשמא התמ"ע שקבל הכהן אינו זקוק כלל למע"ש והא' מאלף שהפריש טבל גמור הוא וצריך לחזור ולתקנו וכן לעולם שא"א לתקן התמ"ע שביד כהן כ"א על ידי פדיון ודו"ק ברוך אתה ד' יוצר המאורות:
-
-
-
-## Chapter 5
-
-###### Boaz on Mishnah Maaser Sheni 5:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/5:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/5:1)
-
-
-כתב רבינו הגאון מהו' עקיבא שליט"א [באות כ"א] ק' לי מהכא אמהרי"ט בתשו' ח"מ סי' פ"ג כו' וצ"ע עכ"ל. ולפעד"נ לתרץ קושי' הגאון נ"י דהכא שאני דהרי ר"ג היה יכול להפריש התמ"ע כגיטין דל"א והרי ר"ג הקרקע שלו היה וכיון דר"ג נתנו לר"י אדעתא דהכי ר"י שליחותי' דר"ג עבד:
-
-
-###### Boaz on Mishnah Maaser Sheni 5:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/5:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/5:2)
-
-
-וא"ת עכ"פ מדאו' אין ברירה. ומה הועיל באמירה זו. ומ"ש תוס' [קדושין כ"ו א'] שכבר מופרשין היו המעשרות רק שלא ניתנו לבעליהן. במחכ"ר עישור שאני עתיד למוד לא משמע כן. וכ"כ ק' לעיל [תרומות פ"ג מ"ה וע"ש ועיין עוד מ"ש בס"ד פ"ז דדמאי סי' י"ח] ובשלמא להרמב"ם [ספ"א דתרומות] דתרומת מעשר בזמן בית שני הוא דרבנן שפיר יתישב אלא להראב"ד שם דהוא דאור' ק'. וי"ל דהראב"ד ס"ל כתוס' תמורה [ד"ל ע"א] דהיכא דלא היה האיסור מבורר מעיקרא אף בדאו' יש ברירה. ולפ"ז גם להראב"ד יתיישב שפיר. וא"ת עכ"פ ק' להרמב"ם הנ"ל ממנחות [דל"א א'] בר"ש שנתערב לו טבל בחולין ושאל לו וא"ל דמדאו' בטל ולהכי רשאי להפריש על התערובות מדמאי. וק' ול"ל כולי האי. הרי בל"ז תרומה בזה"ז דרבנן. י"ל א"כ יש בהדמאי ב' דרבנן תרומה בזה"ז דרבנן וגם רוב ע"ה מעשרין דרבנן. להכי אי לאו שיש בהתערובות לומר מדאו' בטל ברוב ליכא אלא חד דרבנן והו"ל כמפריש מפטור על החיוב ודו"ק:
-
-
-
----
-
-# Boaz on Mishnah Challah
-
-בועז על משנה חלה
-
-Link: [https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Challah](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Challah)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-Second part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, with lengthy analysis of the Mishnah’s topics.
-
-Sections: Chapter-comment
-
-Location: Mishnah/Acharonim on Mishnah/Boaz/Seder Zeraim
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 1, License: Public Domain)
-
-
-## Chapter 4
-
-###### Boaz on Mishnah Challah 4:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Challah/r/4:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Challah/r/4:1)
-
-
-הרמב"ם [פ"ז מבכורים] פי' דה"ק עושה אדם עיסה בטהרה ולא יפריש חלתה רק יסמוך עליה שתהי' כולה חלה על עיסות אחרות דמאי דהיינו של ע"ה שיש בהן ספק אם הורם חלתן או לא ואע"ג דע"כ העיסות ע"ה טמאות אפ"ה מדמסופק בהן אם חייבות בחלה מותר להפריש מטהור על הטמא. ותמוה הרי הע"ה לא נחשד על החלה כמו שלא נחשד על ת"ג. ואת"ל כרבינו קרבן אהרן דרק באכילתה אינו חשוד אחלה אבל חשוד למכור הטבול לחלה. ק' דמלבד דלא אשכחן כן [וע' דמאי רפ"ה] ק' נמי בלא זה הרי העיסה הטהורה וודאי חייבת בחלה. ואם כן היאך יפריש מהחיוב על הספק פטור ואת"ל דמיירי דגם העיסה הטהורה יש בה ספק אם הופרש חלתה קשה מי ימדוד ב' ספיקות הללו זה מול זה דלמא א' מהן וודאי וא"כ יפריש מפטור על החיוב או אפכ'. והר"ש ונושא כליו הר"ב ז"ל פי' דה"ק דחבר שקנה תבואה מע"ה ועשה אותה החבר עיסה והרי פירות ע"ה טמאה נמצא שעיסה זו טמא וגם וודאי חייבת בחלה. והא דקרי לה חלת דמאי לא כמו שהבין הרמב"ם שמסופק אם חייב' בחלה רק ר"ל שהיא חלה מתבוא' ע"ה ולא נקט דמאי רק לאשמעינן שטמאה היא ואפ"ה מפריש עליה חלתה מעיסה טהורה. ותמוה גם פי' זה דכיון דעיסה זו וודאי טמאה טומאת ע"ה ששורפין עליה תרומה [כטהרות פ"ד מ"ה] וגם וודאי חייבת בחלה. דהרי החבר עשה העיסה. א"כ מה הקילו גבה להפריש מטהור על הטמא. ובתו' חדשים פי' דחלת דמאי דמשנתינו היינו תרומת מעשר של דמאי שמסופק בו שמא לא הפריש הע"ה מתבואה זו תרומ"ע ונמצא שהתרומ"ע שהפריש החבר פטור מחלה או שמא כבר הפריש הע"ה תרומ"ע ונמצא שתרומ"ע זה שיפריש החבר מספק חולין גמורים הוא וחייב בחלה ומדמפריש החבר חלה זו מספק מותר להפריש מטהור על הטמא. ואלו דבריו תמוהים ביותר. דהרי העיסה טהורה שיפריש ממנה החלה וודאי חייבת בחלה והיאך יפריש מחיוב על ס' הפטור. ואת"ל דמיירי דבעיסה הטהורה נמי יש בה ספק חיוב חלה ק' קושי' הנ"ל להרמב"ם דמאן מפיס שיהיו ב' הספקות שקולים בשוה ודלמא א' מהן וודאי חייב והב' וודאי פטור. והן אמת דבמהדורא קמא אני בתומי תמכתי על הגאון תוס' חדשים זצוק"ל והתיגעתי לישב דבריו דמיירי דהעיס' הטהורה והטמאה שניהן מתרומת מעשר א' הן ושניהן של אותו הדמאי אלא שזה נעשה בטהרה וזה בטומאה ונמצא שספק שניהן שוה. אולם השתא דקשישנא לדרדקי האיר ד' עיני וראיתי כי בדותא היא ובמחכ"ר הגאון הנ"ל כד ניים ושכיב אמר להא מלתא דכיון דאוקמה למשנתינו דכל העיסה הטמאה היא תרומת מעשר א"כ אסורה לכהן לאכלה א"כ תמוה למה יפריש עליה חלה כלל הרי הבצק שיפריש עליה החלה אסורה לאכילה:
-
-
-
----
-
 # Boaz on Mishnah Orlah
 
 בועז על משנה ערלה
@@ -51188,6 +43965,2169 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 217, License: Public Doma
 
 ---
 
+# Boaz on Mishnah Niddah
+
+בועז על משנה נדה
+
+Link: [https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Niddah](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Niddah)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+Second part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, with lengthy analysis of the Mishnah’s topics.
+
+Sections: Chapter-comment
+
+Location: Mishnah/Acharonim on Mishnah/Boaz/Seder Tahorot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 2, License: Public Domain)
+
+
+## Chapter 1
+
+###### Boaz on Mishnah Niddah 1:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Niddah/r/1:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Niddah/r/1:1)
+
+
+ואין להקשות בראתה ברה"ר [ר"ל בנגעה בתרומ' למפרע ברה"ר] הו"ל סט"ו ברה"ר דספיקו טהור. י"ל מדנמצא על גופה. הו"ל כרה"י כפ"ד דטהרות מ"ו. בנגע ברוק לח ברה"ר. כ"כ א"מ הגזצוק"ל. ולפע"ד בו"ת לכאורה יש לחלק בין נדה לרוק. דדוקא מגע רוק דלא הורע הגוף. הו"ל הגוף כרה"י. משא"כ הכא אם ראתה למפרע נטמא כל הגוף והו"ל הדם והגוף של האשה כטומאה א' המונחת ברה"ר. דהנוגע בה טהור כסט"ו ברה"ר. ועמ"ש פ"ה דטהרות ומכ"ש הכא דאין ס' במגע דם רק סט"ו במגע האשה. והיא הרי ברה"ר היא. וע"כ צריך לחלק כן לרמב"ן שכ' רמל"מ פ"ג ממשכב. דס"ל דבאמת הכא ברה"ר טהור. ועל כרחך דמחלק בחד מהנך גווני בין נדה לרוק. מיהו נ"ל דדוקא בספק השקול בספק טומ' ברה"ר טהו'. משא"כ הכא דמי' מצויין באשה (כנדה ד"ד ע"א ויומא ד"ו). ומטמא נמי למפרע. מיהו תוס' (נדה ד"ב ע"א ד"ה מעת) תרצו. דדוקא ס' מגע טהור ברה"ר. דדמי לסוטה דהוה נמי ס' מגע. משא"כ ס' ראיי' טמא ברה"ר. והקשו עוד עכ"פ למה מגע חולין טהור למפרע אפי' ברה"י. ותרצו שם. דטומאה דלמפרע לא דמי לטומאת סוטה דהו"ל להבא:
+
+
+
+## Chapter 4
+
+###### Boaz on Mishnah Niddah 4:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Niddah/r/4:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Niddah/r/4:1)
+
+
+ואין להקשות הרי משכב בועל נדה כיון דאינו מטמא אדם. ליכא לחייב להמכניסו משום כניסת אדם טמ' למקדש. רק משום מכניס בגדים טמאין. והרי בכה"ג אפי' אם הם אה"ט אין חייב כרת. מכ"ש משכב בועל נדה שאינו רק ראשון. א"כ למה נקט דוקא כותי'. תירץ בתוי"ט דלעולם אמשכבות קאי. ור"ל דאינו חייב מכות מרדות. או כיון דמתני' ר"מ היא. לשיטתי' אזיל דאפי' אהכנס' בגדים חייב כרת. ורמל"מ רצה לתרץ דאמשכב כותית דברישא קאי שהוא אבי אבות. ואם היתה נדה ודאית. הי' הנטמא במשכבה חייב אביאת מקדש. והכא דספיקא הוא פטור. ועיי' פתיחה סי' ד'. ורכ"מ פ"ג מביאת מקדש הי"ז:
+
+
+
+---
+
+# Boaz on Mishnah Parah
+
+בועז על משנה פרה
+
+Link: [https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+Second part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, with lengthy analysis of the Mishnah’s topics.
+
+Sections: Chapter-comment
+
+Location: Mishnah/Acharonim on Mishnah/Boaz/Seder Tahorot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 126, License: Public Domain)
+
+
+## Chapter 1
+
+###### Boaz on Mishnah Parah 1:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/1:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/1:1)
+
+
+כך נ"ל. ורמל"מ הקשה רפ"א דפרה. מדהוה ס"ל דבבא דכשרה הזקנה דברי ר"מ היא והקשה עי"ז להרמב"ם איך פסק כר"מ נגד החכמים. ועוד הקשה שם לר"א דס"ל הכא דרק בת שתים כשרה. והרי לקמן [רפ"ב] מכשיר ר"א פרה מעוברת. והרי פרה א"א שתתעבר פחות מבת ג' [כרפ"ג דבכורות]. נימא לי' לרמל"מ כפא דחייטי' נגרא בגוונה נשרף חרדלא. דבאותה רטיי' עצמה שמירח לנו רמל"מ [בפ"ב מאסומ"ז] דכל פסול שבזמן היותר מהראוי הוה רק מדרבנן. נרפא בה ב' קושיותיו הכא בחדא מחתא. דכיון דרק בדרבנן שייך לומר תחלה ודיעבד [כתוס' גיטין ד"ג סוף ע"ב] א"כ י"ל דפלוגתייהו הכא לכל מר כדאית לי'. היינו רק לכתחלה. ובבא דכשרה הזקנה. ד"ה היא וכדאמרן. מיהו גם בל"ז קו' שנייה הנ"ל של רמל"מ לא יעקץ כל כך חיכנו. דהרי עינינו ראו ולא זר דהאידנא נשתנה הטבע. ויולדות גם לאחר שנה. [עי' רמג"א קע"ג וקע"ט ושל"א. והאה"ע קנ"ו. ועמ"ש בס"ד בפירושנו פ"ג דבכורות סי' ג']. א"כ כיון דהשתא מעשים בכל יום שיולדות פחות מג' שנים. רחוק הוא מלחשוב שבזמן הקדום לא היה גם המיעוט יוצא מן הכלל להוליד כי האידנא. וא"כ שפיר צריך ר"מ להשמיענו לקמן דמעוברת כשרה:
+
+
+###### Boaz on Mishnah Parah 1:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/1:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/1:2)
+
+
+ואע"ג דלקמן [סי' ט"ו] לא חיישינן לכה"ג. ורק מפני הכבוד. י"ל ב' תשובות בדבר. א' משום דפרה דמיה מרובים [קדושין ל"א א'] ושמא יוודע שנפסלה. ויהיה ההפסד רב. אי משום דפרה היא מקור כל טהרה שבישראל. להכי חששו בה שמא לא יוודע פסולה בהנך ורצה להסיר כל נדנוד חשש פסול בהכשרה. מיהו גם לדברינו הנ"ל דשאין ממתינין דקאמר תנא. אקנין זקנה קאי. י"ל דמהאי טעמא נמי לא יקנו זקנה מדיש לחוש בה שמא כבר לא נזהרו בה בעול או במום. אבל בקנו רכה. ב"ד זהירין הן שתהיה נשמרת יפה יפה. וא"ת א"כ הול"ל שמא נשחרה או נפסלה בעול וכו'. י"ל דה"ק להכי קנו רכה ולא בת ימים שמא תשחיר או תפסל ביני:
+
+
+###### Boaz on Mishnah Parah 1:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/1:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/1:3)
+
+
+והא דלא הזכירה משנתנו רק פרים אילים וכבשים. ולא חשב נמי עגל ושעיר עזים. י"ל משום דעגל כבר שמעינן ממשנה א'. דעד כאן לא פליגי רבנן ור"א. רק בעגלה ערופה. ומדכתיב בה עגלת בקר. וע"כ ש"מ דבשאר עגל מודו לר"א. ושעירי עזים נמי לא איצטריך לאשמעינן. דהרי נקט לקמן משנה ד' חטאת הצבור בצאן דכשר מיום ל' והלאה. והרי אין חטאת הצבור בצאן רק בשעירי עזים. ש"מ דתוך שנה ראשונה כשר. ואתמה ארמב"ם [בפ"א ממע"ק] שכתב שכל מקום שנאמר שעיר לחטאת היינו בן ב' שנים כאיל בכבשים. א"כ למה לא הזכירה זאת משנתנו. ותו א"כ האיך לא כלל תנא לקמן [מ"ד] דכל חטאת צבור בן שנה. והאיכא שעיר חטאת שנזכר כמה פעמים בפרשת המוספים. והוא בן ב' שנים דוקא. ותו דהרי בפרשת ויקרא בחטאת נשיא כתיב שעיר וכתיב שעיר עזים. וכ"כ בשעירי יו"כ ר"פ אחרי כתיב שעירי עזים. וכתיב והשעיר. אלמא דדא ודא אחת היא. ואיך רצה רבינו לחלק עלינו את השוים. וצ"ע:
+
+
+###### Boaz on Mishnah Parah 1:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/1:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/1:4)
+
+
+ורב"א כתב דלמ"ד פלג גס ספיקא הוה אי כבש אי איל. ולפיכך בנדר להביא איזה מהן שירצה. כשר להביא זה. ולמ"ד נקוד דוקא בנדר להביא מן צאן. יכול להביא זה. ולמ"ד פרכדיגמא גם בכלל מין צאן אינו אלא בריה בפני עצמה היא. ותמהני א"כ במה פליגי ר' יוחנן ובר פדא אי ספיקא הוא או בריה בפ"ע [כחולין כג"א]. הול"ל דפלוגתא דתנאי היא. ותו דהרי סיפא דתני הקריבו מביא עליו נסכי איל. הרי בהא ליכא פלוגתא. וע"כ דכ"ע ס"ל הכא. דמביא נסכי איל. אלא דלר"ט דס"ל פלגס ספיקא הוה. מייתי נסכי איל ומתני. דאי איל הוא הרי נסכיו. ואי כבש. יהיה מותרם נדבה. ולבן עזאי דס"ל שהוא ספק מין צאן. נמי מצריך נסכי איל. ומייתי ומתני שאם הוא איל מוטב. ואם מין צאן. יהי' כל הנסכים נדבה. ולר' ישמעאל דס"ל אפילו מין צאן אינו. ואפ"ה כשר להביאו ואינו חולין בעזרה מדרביי' קרא במלת או לאיל. וא"כ מהאי טעמא יביא עמו נסכי איל וא"צ להתנות כלל. דמאותו קרא דמרבינן לי' שיהיה מותר להביאו. דהיינו מדכתיב או לאיל. מהך קרא גופא ילפינן נמי שיביא עמו נסכי איל ודאי. כך צ"ל לדברי רבינו הנ"ל זצוק"ל. א"כ ק' מה מקשה הש"ס התם לבן פדא במה מתני. אי בספק בריה אי בספק כבש ואיל. אדמקשי הש"ס הכי. טפי הו"ל לאקשויי כמאן ס"ל לבר פדא. אי כר"ט או כבן עזאי. וממילא נדע האיך יתנה. ותו ק' סוגיא דמנחות [דצא"ב] דמקשה הש"ס לבר פדא דס"ל ספיקא הוה. וע"כ דס"ל דמייתי נסכי איל ומתני. ומי איכא ספיקא קמי שמיא. וק' ממ"נ מה מקשה הש"ס. אי ס"ל להש"ס כדברינו הנ"ל דהא דתני בסיפא הקריבו מביא עליו נסכי איל ד"ה היא. א"כ מדמקשי לבר פדא טפי הו"ל לאקשויי לר"ט ולבן עזאי. דהרי גם הם ס"ל דספיקא היא. ומי איכא ספיקא קמי שמיא. ואי ס"ל להש"ס דסיפא דתני הקריבו מביא עליו נסכי איל. רק דברי ר' ישמעאל היא דס"ל כר' יוחנן דבריה בפ"ע היא. אבל לר"ט ולבן עזאי באמת לא יביא כלל נסכים. א"כ בר פדא דה"ל כחד מהנך תרתי. ודאי דס"ל נמי כחד מהנך ולא יביא נסכים כלל עליו. אע"כ דהנך תנאי דמתני' לאו בבריה וספיקא פליגי. רק דכ"ע ס"ל כר' יוחנן דבריה בפ"ע היא. ולהכי שפיר מסיק תנא אליבא דכ"ע דאם הקריבו מביא עליו נסכי איל מדרביי' קרא במלות או לאיל. והא דאשמעינן תנא האיך ובאיזה שם קרא לו כל חד מהנך תנאי. מילתא בעלמא קאמר. ומשום דחייב אדם לומר בלשון רבו [וכעדיות פ"א מ"ג]. הזכיר ג' השמות שקראו לו:
+
+
+###### Boaz on Mishnah Parah 1:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/1:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/1:5)
+
+
+והגאון הגדול מהו' עקיבא זצוק"ל הקשה לרתוי"ט שכתב. דהא דאמרינן הכא דלא יצא היינו רק בנדר איל לבד או בנדר כבש לבד. וק' הרי לר' יוחנן דדריש או לרבות פלגס. ע"כ פלגס לאו ספיקא. דאל"כ מי איצטריך קרא לרבויי ספיקא. אלא ודאי סבירא לי' לר' יוחנן דבריה הוא [כחולין כג"א]. וא"כ מה אריא דנדר איל לבד או נדר כבש לבד. הרי אפילו באמר מה שארצה איל או כבש אביא. נמי לא נפיק פלגס. עכלה"ט. ואומר הנה רתוי"ט העתיק רק לשון רש"י ממש בסוגיא הנ"ל. ואפ"ה אין כאן קושיא לרש"י דהרי באמת ספיקא היא אי קיי"ל כר' יוחנן בהא למדרש או ושיהיה פלגס בריה בפ"ע [כרכ"מ פט"ז ממע"ק]. וגם שמו המורגל בש"ס לכנותו בשם פילגס. דהיינו פלג גס. טפי נוטה דמסתפק הש"ס אם הוא דק או גס. ובפרט לרב"א הנ"ל שהבאנו דבריו [בסי' ד'] לעיל. וא"כ באמר הרי עלי איל או כבש. והקריב פלגס לא יצא. דשמא בריה הוא ואינו לא כבש ולא איל. אבל באמר סתם הרי עלי להביא כל מין שארצה. ודאי יצא בפלגס. דהרי התירה תורה להביאו. ויהי' ממלת או. או מדספק איל או כבש הוא. וא"כ גם לרחוי"ט לא קשה. דאע"ג דרתוי"ט נקט לעיל הדרשה שהביא הר"ב או לרבות הפלגס. והיינו כר' יוחנן דס"ל בריה בפ"ע הוא. אפ"ה כל שאמר הרי עלי כל מין שארצה. ודאי רשאי להביא פלגס. דהרי רביי' רחמנא. וא"כ הא דקאמר רתוי"ט איל לבד או כבש לבד. לא אתא לאפוקי בנדר להביא מה שירצה איל או כבש. אליא לאפוקי בנדר סתם להביא מין שירצה. ומלת לבד דנקט רתוי"ט. אינו מודחק. רק מדהביא לשון רש"י וכמבואר שם. מסרך סריך אבתרי' למנקט כלישני' ממש מדחייב אדם לומר בלשון רבו:
+
+
+
+## Chapter 2
+
+###### Boaz on Mishnah Parah 2:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/2:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/2:1)
+
+
+ורב"א כתב דלהכי לא חששו שמא נשאה משא. מדהי' להן סי' בזה. דכשעלה עליה עול נשרו ב' שערות ידועות שבצוארה כעובדא דפסיקתא: ולפענ"ד דסי' זה לא הי' רק מעשה נסים דא"א לומר שבדרך הטבע כשיפרוס טליתו הדק שעלי' ינשרו ב' שערות ידועות שבצוארו. ואם ע"י נס הי'. הרי אין מזכירין מעשה נסים [כחולין מג"א]. גם אין סומכין על הנס [שקלים פ"ו מ"ד ועי' מ"ש בס"ד אהלות פ"ה כב]. מיהו י"ל היכא דלא אפשר שאני. ואדרבה סברת שמא תכחיש רפופה היא דוכי ס"ד שמשום שפירס טלית עליה תכחיש עי"ז אלא צ"ל שהעכומ"ז ירא שמא פתאום יראה ישראל כך ויגיד לב"ד. ולא יקנוה עוד ממנו:
+
+
+###### Boaz on Mishnah Parah 2:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/2:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/2:2)
+
+
+ולרמב"ם [פ"ב מאסומ"ז ה"ד וה'] רק בטלפים אפי' נשאר קצת מהזכרות פסולה. אבל בקרנים רק בלא נשאר כלום מהזכרות פסולה מדהוה מום. אמנם לא זכיתי לידע למה קפדינן הכא בקרנים וטלפים רק בשחורות ולא בלבנות וכמו בשערות [לקמן מ"ו]. והרי בתרוויי' רק מאדומה תמימה ילפינן. ומ"ש הא מהא. ואפשר דלהממ"ס כך היא. ומינה ילפינן קרנים וטלפים. אבל קרא משמע רק בשערות. תדע דאי מקרא הול"ל שיצטרכו קרנים אדומות:
+
+
+###### Boaz on Mishnah Parah 2:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/2:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/2:3)
+
+
+וכך איתא נמי בתוספתא אליבא דר"מ: אמנם לא הבנתי. דמי איכא בהמה גסה או דקה שאין גלגל עינה שלה כולה שחור. וכך הוא ממש כל עינה. ואפשר דהתנא מיירי מהקו הלבן שמקיף בשפת העין סביב. והקו ההוא טמון תחת ריסי העין. ובזה קאמר שאם כל העין שחור בלי קו הסובב הנ"ל יש לזהר בו לכתחלה:
+
+
+###### Boaz on Mishnah Parah 2:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/2:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/2:4)
+
+
+וכתב הראב"ד [פ"א מפרה] הטעם. מדא"א שיהיה עולה בהשערות אדמימות גמורה: ונ"ל דא"כ ר"י גם בעלה בה שער אדום פסול. מדעכ"פ א"א שיהי' אדום גמור. לפיכך שפיר אפשר לומר דמה"ט שפיר קאמר ר"ש דדוקא בלא עלה בה שער אדום כלל פסול. אבל בעלה בה שער אדום לא חיישי' שמא אינו אדום כראוי: אולם ל"מ הי' נ"ל דלהכי אפי' עלה שם שער אדום פסולה, מדעכ"פ ניטל קצת מבשרה, ואינה תמימה, ואפי' גדל אח"כ שוב יבלת במקום שניטל, עכ"פ כל נראה ונדחה אינו חוזר ונראה [כסוכה לג"ב] וא"כ ה"ה בחתך ממנה בשר בשום מקום, וחזר וגדל והעלה שער אדום במקומו נמי פסול [ואפשר גם להראב"ד כך דמ"ש] רק חתך דלדול דנקט, אורחא דמלתא נקט. א"נ יבלת לרבותא נקטי' אף דמיותר לגמרי הי' אפ"ה פוסל בפרה אע"ג דבשאר קרבן כשר [כפסחים רפ"ו]:
+
+
+
+## Chapter 3
+
+###### Boaz on Mishnah Parah 3:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:1)
+
+
+כך כתב הרמב"ם [פ"ב מפרה] וכך כ' גם רב"א. וזה דלא כהר"ש והר"ב שכתב שבכל יום הזו עליו מפרה אחרת. וק"ל על זה. וכי אפשר כן. והרי משנתנו אמרה שמזין עליו מכל החטאות שהיו שם. והרי לכ"ע רק ו' ימי הזאה היו. דביום ד' לפרישתו לא הוזה עליו [כיומא דח"ב]. ולכ"ע לקמן [מ"ה] היו שם יותר משש חטאות. והכי אמרינן לקמן לא מצאו משבע וכו'. וא"כ כיון שהיו צריכין להזות עליו מכל החטאות בו' ימי הפרישה א"כ הזאה דמהחטאות שהיו יתירות על ימי הפרישה מתי עבד להו. ויש לדחוק דהא דקאמר תנא דהזו עליו מכל החטאות לאו דוקא. אלא ר"ל מכל הפרות האפשריים. בהו' ימים. הזו עליו. אבל לעולם הזו עליו בכל יום רק מפרה א'. והן אמת דממשנה ה' משמע קצת כפי' הר"ש והר"ב. דקאמר לא מצאו משבע וכו'. וק' אכתי שבע מאן דכר שמי' דנצטרך להזות משבע. אע"כ דסמיך אמאי דקאמר במשנתנו דמזין עליו כל ז' ימים מכל חטאות שהיו שם. והיינו כהר"ב דמזין עליו כל יום מפרה אחרת [אפ"ה כמו לעיל ל"ד ה"נ הכא]. אבל אעפ"כ אין בכל דקדוק זה כדאי לתרץ תמי' גדולה דק' לדברי הר"ב. דהרי כל הזאות הללו שמכל הפרות. הי' רק מחשש שאפילו יש מהן שלא נעשו בהכשר בדקדוק כתיקונא. אפ"ה לא ימלט שאחת מכל החטאות כתיקונה היתה בלי שום פגם. ואם כדברי רבותינו הנ"ל. מה הועילו חכמים בתקנתן. הרי לא הזו מכל א' רק הזאה א'. והרי הזאה א' בלי השנייה לא מהני כלום. ויש ליישב בדוחק:
+
+
+###### Boaz on Mishnah Parah 3:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:2)
+
+
+ונ"ל דלהכי לא בנו הבתים ע"ג כיפין כהכבש [לקמן מ"ו] דהרי גם בתים היו רגילין לבנות כן [כנגעים רפי"ב]. אפ"ה עשו כן הכא משום דבית שע"ג סלע קשה מנכר אזהרתן בהטהרה טפי. שבסלע אין חשש קבר. ואפ"ה נזהרו לעשות תחתיו חלול. אבל בכבש לא היה אפשר בענין אחר. א"נ הכא כבר מצאו חצרות בנויות ע"ג סלע. וכך משמע לישנא דמשנתנו. דקאמר היו בנויות. ולא קאמר בנו חצרות:
+
+
+###### Boaz on Mishnah Parah 3:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:3)
+
+
+וכך כתב רב"א. וזה דלא כהר"ב. וכן מסתבר לע"ד. דרק ר"י ס"ל בברייתא שלא היו מביאין דלתות דשמא יוציא התינוק אחד מאבריו מחוץ להדלתות ויתטמא. ולהכי רק לדידי' היה צריך להביא פרות שכריסן רחבה. כדי שלא יאהילו כפות רגליו על הקרקע שאפשר שטמון בתוכו מת [כסוכה כא"א]. אבל לרבנן כיון שהביאו דלתות. ל"ל כרס רחבה של פרות:
+
+
+###### Boaz on Mishnah Parah 3:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:4)
+
+
+וא"ת ומה מהני כל זה. והרי קיי"ל [גיטין דח"ב] דאהל זרוק לא שמי' אהל. וא"כ איך יחוץ אהל זה בין טומאה להתינוקות. ובשלמא לר' יהודה דס"ל בברייתא שלא הביאו דלתות כלל רק שוורים עם כרס רחבה. א"כ י"ל דאף דכרס נמי רק אהל זרוק הוא. עכ"פ שוורים שאני דגלי בהו רחמנא דהוו אהל כדיליף לה מקרא [סוכה כא ב']. אלא לרבנן דס"ל שהביאו דלתות והניחום על השוורים מה איכא למימר. דהרי דלתות ודאי אהל זרוק נינהו. ואי"ל כתי' רבעתו"ס [סוכה כא"ב] דבגיטין רק ר' יהודה ס"ל דלא שמי' אהל. ולהכי לדידי' באמת לקחו שוורים עם כרס רחבה. במחכ"ד א"א לומר כן. דהרי   אמרינן בפירוש [עירובין ד"ל ע"ב] דר' יהודה ס"ל אהל זרוק שמי' אהל. ואת"ל דכוונת רבותינו דהך תנא דפליג על ר' יהודה וס"ל דאהל זרוק לאו שמי' אהל. מודה בהא לר' יהודה שבאמת הביא שוורים עם כרס רחבה. עכ"פ קשה הלכתא אהלכתא. דאנן קיי"ל דמניחין דלתות על השוורים [כרמב"ם פ"ב מפרה]. ואנן גופן קיי"ל נמי דההולך בארץ העממים בשידה תיבה ומגדל נטמא. דאהל זרוק לאו שמי' אהל [כרמב"ם פ"א ממת ה"ה]. וי"ל דוקא גבי שידה תיבה ומגדל שהן כלים. אמרינן דכשהן כלים לא שמי' אהל. רק הן כשאר כלים. שנעשין אהל לטמא כל שתחתיהן ולא לטהר. דהיינו לחוץ בין טומאה לטהרה. ואע"ג שהן מחזיקין מ"ס ואמקט"ו. עכ"פ הרי גם כלי גללים ואבנים. ג"כ אמקט"ו. ואפ"ה מדהן כלים נעשין אהל לטמא ולא לטהר [כרפ"י דאהלות]. ורק כשכלי שמחזיק מ' סאה מונח במקומו נעשה אהל אף לטהר [כלעיל רפ"ד]. אבל הכא בהדלתות שאינן כלים לפיכך דוקא במונחים ע"ג אדם או ע"ג כלי המקט"ו. נעשים אהל לטמא אבל לא לטהר. אף שהדלתות בעצמן אמקט"ו. מדהן תשמישי קרקע [כפי"א דכלים מ"ב]. עכ"פ מדנתמכין מאדם וכלים שמקט"ו. דינן כאדם וכלים גופייהו [כרפ"ו]. משא"כ כשמונח הדלת ע"ג בהמה. שגם היא אמקט"ו. וגם חוצץ אף בשעה שמהלך ולא נח [וכעדר רפ"ח] להכי אף בשעה שמאהיל בשעת זריקה מחשב אהל גמור. בין לטמא כל שתחתיו ובין לחוץ בין טומאה לטהרה. וכן מבואר ג"כ [באהלות פ"ו סוף מ"א]. אבל אי"ל כיון דרגלי השוורים נוגעים בקרקע. להכי לא מחשב הדלתות שע"ג כאהל זרוק. ליתא דאדרבה כל עיקר פלוגתא דרבי ור' יוסי בר יהודא הוא בשרגלי שוורים נוגע בקרקע. וקיי"ל כרבי מחבירו. אבל כשעף באויר ממש לכ"ע ל"ש אהל. וכשמונח במקומו או אפילו נגרר ע"ג קרקע לכ"ע שמי' אהל [ועיין תוס' נזיר נה"א ד"ה והתניא ורמל"מ רפי"א דטומאה ד"ה ועוד נ' לומר]. וא"ת עכ"פ כיון דבכה"ג דלתות ע"ג שוורים חוצץ בפני הטומאה. א"כ למה אמרינן בחגיגה [פ"ג מ"ד] דאין מביאין נסכים מגליל מדהיה רצועה מתושבי כותים מפסיק בין גליל לא"י. ומקשינן התם. ולייתינהו בשידה תיבה ומגדל. ומשני דס"ל אהל זרוק לאו שמי' אהל. ולפי דברינו ק' דה"ל לאייתינהו בדלתות ע"ג שוורים. ואת"ל דהתם שאני. דמדאויר ארץ ז' העמים מקיף לכל צד. לא הוי מהני דלתות. ורק שידה וכו' מדסתומים לכל צד סד"א דלהני. לולא טעמא דאהל זרוק לאו שמי' אהל. וכן תי' באמת בתוס' חדשים. במח"כ ליתא. דא"כ הו"ל להעמיד ו' דלתות לו' רוחות ויאגדם יחד ולא הוו כלי ואמקט"ו. וחוצצין שפיר בפני הטומאה. דכמו שהדלת התחתון חוצץ בין הטומאה לטהרה. כ"כ הדלתות שבצדדים. וא"כ יכול שפיר להביאן דרך הרצועה הטמאה לא"י. ואי"ל כמו שעשו מעלה שאין כ"ח המוקף צמ"פ מציל בקודש. כ"כ אין דלתות מפסיקין הרי יש לחלק טובא. די"ל דבשלמא כ"ח במצ"פ מדעכ"פ לא מהני מלהוציא טומאה. [כפ"ח מ"ו] י"ל דבקודש החמירו דגם מלהכנים אינו מציל [ובזה יש ליישב קצת הצ"ע של תוס' חגיגה כ"ה ד"ה שונין] משא"כ הכא אמאי יחמירו בדלתות שמצילין בכל מקום. ומ"ש בקודש. וי"ל דשאני נסכים דלכל מסור' וחששו שמא לא יהיו נזהרים בהן יפה בהיותם על אדמה טמאה שגם אוירה טמא משא"כ פרה כל מעשי' ע"י ב"ד. והן יהיו נזהרים בהילדים שלא יטו א"ע נחוץ:
+
+
+###### Boaz on Mishnah Parah 3:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:5)
+
+
+ונ"ל דאין ר"ל שיהיו המים צבור מתחתית הכוס עד למעלה על פני המים אלא ר"ל ע"פ מה דאמרינן [סוטה טז"ב] דאחר שנתן האפר לתוך המים מצוה לערב קאמר הכא שיתן כל כך אפר במים עד שאם יערב אח"כ האפר בהמים יראה האפר על פני המים. א"נ ר"ל שיתן כל כך אפר לתוך המים עד שכשיושם האפר לתוך המים. יראה על פני המים האפר המונח בשולי הכוס ולאפוקי בשיהי' האפר כל כך מעט עד שכשיושם לתוך המים יאבד במעוטו ולא יראנו עוד וכן משמע מדברי הר"ב [ספ"ד]:
+
+
+###### Boaz on Mishnah Parah 3:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:6)
+
+
+ואע"ג דרק הזאה כשרה ע"י קטן [כפי"ב מ"י]. אבל קידוש הרי בפירוש תנינן [פ"ה מ"ד] דפסול ע"י קטן. ותו דגם במלוי פסק הרמב"ם [פ"ט מפרה] דפסול ע"י קטן. והכא הי' תרווייהו המלוי והקידוש ע"י קטן. י"ל התם בוודאי טמא. משא"כ הכא שבוודאי הכהנים והמתעסקים טהורים גמורים היו. וכל הדקדוקים שעשו היו רק לפרסם חומר טהרתה. לכן בחרו טפי בשנויים שא"א בהן להסתפק בשום פקפוק ספק טומאה. בהכהן ובהאפר ובהמים ובהכלים ובהממלאים ומזין. מדהיה הכל רק להכירא בעלמא בהך ניכר טפי:
+
+
+###### Boaz on Mishnah Parah 3:7
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:7)
+
+
+ולהר"ש והר"ב כל פלוגתתן הוא רק האיך עשו בני הגולה כשעלו מבבל בימי עזרא. שהיו כולן טמאי מתים. ולא היו יכולין לעשות פרה בטהרה רק בכל הדקדוקים הללו. והיינו משום דבחורבן בית ראשון לא נשרף רק התקרה של בהמ"ק. אבל הכותלים נשארו קיימין. והאפר של משמרת נשאר טמון אצל כותל העזרה. ולא היו יכולין להתטהר מאפר ההוא. מדהיו כולן טמאי מתים. וכשיגעו בהאפר יטמאוה. דאף דאפר אמקט"ו מן התורה. עכ"פ מקט"ו מד"ס. להכי הוצרכו לכל תחבולות הללו להוציא האפר מהכד ע"י דילוג האיל. וגם הקידוש וההזאות עשו הכל ע"י קטנים כאלו שאין שום חשש פקפוק בטהרתן. וא"ת עכ"פ למה לקחו הילדים הטהורים הללו את האפר מהכד בידיהן ממש. דהרי בל"ז הוכרחו אח"כ ליקח האפר בתוך קמטי הסבך. ואף לרתוי"ט שכ' שלדעת הר"ש לא היה הר הבית חלול בימי בית ראשון. וא"כ גם כשהגיעו להר הבית לא היו יכולין התינוקות הללו לירד מהשוורים להושיט ידן לתוך הכד ליקח משם האפר. אלא כשדלג האיל. נתז המקל עם סבך החבל והאפר שבין הסבך. על הדלת שהילד יושב עליו. עכ"פ קשה דאפ"ה היו יכולין ליתן כף אבן ביד הילדים. ובעודם על השוורים יושיטו הכף הזה לתוך הכד ליקח מתוכו האפר לקדש בהכד שבידם עם מים. ולהזות. י"ל דאע"ג שנזהרו מאד בטהרת הילדים. אפ"ה חששו שמא אח"כ יוודע שום חשש טומאה בהילדים. או שלא טבלו כראוי. ונמצא שטימאו כל האפר שכל טהרת ישראל תלוי בו. ולהכי התקינו שגם הם לא לקחו מהאפר. וגם בכף אבן לא רצו שיקחו האפר מהכד. דאולי יוודע בהם אח"כ חשש זיבה. ונמצא שכשהגיעו האפר שבהכד בהכף שבידם. פסלו כל האפר שבהכד. א"נ דלהכי לא הניחו להילדים ליגע בהאפר שבכד ואפילו ע"י מגע דבר אחר. דהיינו ע"י כף של אבן. הכל הי' להכירא בעלמא. כדי שילמדו הרואים כ"א ק"ו בעצמו לבלי ליגע בהאפר כ"א לצורך מאוד. משום דהי' הכד הזה עומד במקום שהכל מצויין שם. וידים משמשניות הן. וגם נ"ל עוד שהאפר הזה שבכד מימי בית ראשון. הי' טמון תחת הכותלים במקום צנוע שלא היה ידוע רק ליחידי הדור. דאל"כ איך לא חשש שנטמאת האפר בשעת החורבן שהיו עכומ"ז אז מרקדין בהיכלו. ואף שלא גזרו על מגען והסיטן עדיין שיהיו כזבין לכל דבריהם. עד ימי הלל ושמאי [כפ"ק דשבת]. אפ"ה שמא שקצוהו וטמאוהו בשרץ ונבלה וכדומה שטמא מדאורייתא. ואת"ל כיון דעזרה ר"ה היא בזמן בניינו [כפסחים יט"ב] וכ"ש בזמן חורבנו. והרי ליכא רק ספק טומאה והו"ל ספק טומאה בר"ה וטהור. תדע מדאצטריך לומר [בשבת כא"ב] דטמאו כל השמנים. משמע ודאי. הרי גם מספק הו"ל לטמא השמנים אע"כ מדהו"ל בעזרה סט"ו בר"ה. א"נ כיון דהאפר אמקט"ו רק מדרבנן וכמש"ל. הו"ל ספק דרבנן אם נטמא. ולא חיישיינן לה. עכ"פ הרי אמרינן [שבת קמב"ב] נ"ב שנה לא עבר איש ביהודה. א"כ נפסל האפר בהיסח הדעת. אע"כ כיון שהיה גנוז מעין כל חי. הו"ל כמונח בקופסא סגור. ובכה"ג אינו פסול משום היסח הדעת [וכמש"ל בס"ד לקמן]. אמנם תמוה מאד מה קמ"ל תנא בכל זה. הרי מה דהוה הוה. וכן הקשה הש"ס [יומא דה"ב]. וגם הכא מאי נ"מ במה שעשו בני הגולה כשעלו מבבל. ואת"ל דתנא רצה להשמיענו מה נעשה לעתיד למען נדע האיך נתעסק גם אנחנו להתטהר כאשר במהרה יבנה המקדש. ליתא דהרי או לא יהי' שום אפר פרה בעולם. כאשר הי' לבני הגולה. אלא ע"כ שכל קרבנות הצבור דחו הטומאה [כפסחים סו"א. ור"ה ד"ל ע"א. ותענית דיז"א]. ולכל קרבנות יחיד יצטרכו להמתין עד שיגדלו בני כהנים שלא נגעו בטומאת מת מעולם [כמ"ש הרמב"ם בפירושו כאן]. וא"כ הם ודאי יהיו יכולין לעשות פרה בטהרה בלי הזאות כלל. תדע דאלת"ה אלא דגם לעתיד בב"י לא יעשו פרה רק ע"י הזאות. קשה הרי לא יהי' אפשר כלל לעשות פרה הראשונה דהרי אין אפר בנמצא להזאה. וע"כ צ"ל שיעשוה בנ"א שלא נטמאו בטומאת מת מעולם א"כ למה הצריך לן תנא לאשמעינן מה שעשו עולי בבל שהי' להן עדיין אפר פרה טמון. ואף את"ל כרתוי"ט דעכ"פ אפר פרה שעשה משרע"ה היא קיימת לעד ויתגלה לעתיד מקום גניזתה ויתטהרו ממנה. עכ"פ ק' אם פלוגתתם רק האיך עשו כשעלו מהגולה היאך נעשו לעתיד. א"כ מה השיב ר' יוסי אל תתנו מקום וכו'. הרי בין בעלותם מבבל ובין בשובם לא"י לעתיד לא היו ולא יהיו צדוקים מצויין ואין לחוש ללגלוגן. דכשעלו מבבל היה לבם נשבר בקרבם. ובכו בכי רב בזמן חנוכו כנזכר בעזרא. וגם מדבנוהו בעוני ודלות [כקדושין סו"א ומנחות כח"ב]. ולכן לא היה להם שרירות לב כל כך ללגלג. וגם הצדוקים לא נצנצו רק זמן רב אח"כ. ואפילו את"ל דצדוקים דקאמר לאו דוקא. אלא ר"ל שאר אפיקורסים ככותיים וכדומה שגם בעלותם מבבל היו תמיד כספחת לבית ישראל. עכ"פ גם אם יהיו אני ולגלגו מה דהוה הוה. וגם לשון אל תתנו מקום לרדות. להבא משמע. ואי משום החשש לעתיד בב"י. ג"כ אין לחוש ללגלוג רשעים דאני יתמו חטאים מן הארץ ורשעים עוד אינם קודם ביאת משיח [כמגילה יז"ב]. וא"כ לגלוג מאן דכר שמי' אז. אלא ל"מ נ"ל דפלוגתתם במשנה היינו רק האיך יעשו פרה בכל פעם בזמן בית שני. וכן משמע סתמא דלישנא במתני'. ובתוספתא שעליה נסמך הר"ב בפירושו. קאמר רק שכשעלו מבבל הוכרחו מצד הדין לעשות כן בכל התחבולות ובדלוג האיל. מדהיו רוצים להקריב קרבנות היחיד מיד. והיה להן אפר. והיו כולן טמאי מתים. לכן לא הי' אפשר להם לעשות רק באופן הנזכר. ורק פלוגתייהו דרבנן ור' יוסי היינו האיך יעשו כל פרה בזמן הבית. שאע"ג שכבר הי' להם בני אדם טהורים. אפ"ה דקדקו לעשות בילדים ובכל השנויין להיכירא. ולזהירות לכל הרואים כדי שידעו כמה צריך להזהר בטהרת האפר שיהיה אח"כ נמסר לכל קהל עדת ישראל במושבותם. ור' יוסי מודה בילדים בכל השנויים. ורק בדלוג האיל פליג מדנראה בעיני הצדוקים כתעתוע ויעשונו לצחוק בעיני הרואים. מיהו לכ"ע דוקא להקידוש של מי חטאת שהזו על הכהן שעושה הפרה ועל המתעסקים. היו נזהרים לשאוב המים ע"י ילדים כאלה. לעשות כל השנווין לכל מר כדאית לי'. וזה משום שהפרה שעל ידה יתטהרו כל ישראל רצו שתעשה בלי שום חשש פקפוק ספק טומאה שאפשר. ולכן כל יום ויום מז' ימי הפרשת הכהן השוחט הפרה הזו עליו הילדים כמפורש במשנה [עיין רמב"ם פ"ב מפרה]. אבל אח"כ כשנתחלק האפר בכל גבול ישראל כלקמן בפרקין וכשרצו להזות על טמאי מתים. לא היו נזהרים בכל אלה. אלא כל הנצרך הולך אל ראש המשמר שאצלו היה מופקד האפר בטהרה. ומקבל ממנו האפר בשפופרת. וגם דוקא גדול צריך לשאוב אז המים ומקדש. ומזה. כדמוכח בכולה מכילתין:
+
+
+###### Boaz on Mishnah Parah 3:8
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:8)
+
+
+וא"ת הרי גם לרבא בסוגיא דברכות [כט"א] דס"ל דיוחנן לאו היינו ינאי. עכ"פ מודה דיוחנן החמיץ בסוף כדמשמע סתמא דהתם. והרי זה סותר לכללא דכייל הש"ס [יומא לח"ב] דכל שעברו רוב שנותיו של אדם ולא חטא. שוב אינו חוטא. ותו ק' דגם הם אמרו כל המזכה את הרבים אין חטא בא על ידו [אבות פ"ג]. ומי מהבאים אחריו זיכה את הרבים יותר ממנו. בשימושו בכהונה גדולה פ' שנה ובתקנותיו הנכונות. ואי"ל דהחמיץ כשעדיין לא עברו רוב שנותיו. דהרי לבסוף נעשה צדוקי קאמר. י"ל דאין למדין מן הכללות אפילו במקום שנאמר בהן חוץ [עירובין כז"א]:
+
+
+###### Boaz on Mishnah Parah 3:9
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:9](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:9)
+
+
+ואע"ג דפרה אמקט"ו מחיים [כחולין עה"א] ורכ"מ [פ"ב מטומאת אוכלין ציין. ריש העור והרוטב. ולא נמצא שם]. וגם המתעסקים לא היו צריכים לילך בכבש זה. דעד האידנא מאן נטריינהו דהרי לא הפרישו ולא הזו רק על הכהן השוחטה לבד. והרי אפילו הילדים שהיו עוסקים בשאיבת המים שעלול טפי לקבל טומאה. יותר מהאפר שעסקו בו אנשים האלו [כלעיל כ"ו]. ואפ"ה קיי"ל דלא הזו עליהן. וכ"ש דלא הזו על המתעסקים. ומה הועיל שעבר על הכבש. י"ל כיון דהוצרכו לעשות כבש להכהן. דלדידי' שהופרש והוזה ודאי הועיל שהוליכוהו מלשכתו שבהר הבית להר הזתים ע"י כבש הזה. להכי לכבודו הוליכו עמו גם המתעסקים. וגם הפרה בעצמה. למען יכירו הכל למה הי' הזהירות היתירה בטהרתו צריכה:
+
+
+###### Boaz on Mishnah Parah 3:10
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:10](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:10)
+
+
+כך פי' הר"ש והר"ב. וכך כתבו גם תוס' [יומא דב"א]. וא"ת למה הוצרכו לזה. הרי בשנטמא ע"י סמיכות ידים. אינו רק דרבנן וכל טומאה מד"ס א"צ הע"ש [כרש"י ביצה יח"א ורמב"ם רפ"ט מאהט"ו]. ורק משום מעלת חטאת גם טומאה דרבנן צריך הע"ש. ומה צורך לכל זה. הרי בל"ז היה טבו"י דאורייתא. דהרי הזו עליו ביום הז'. ומדאורייתא הרי נשא מי חטאת שלא לצורך וצריך טבילה והע"ש מדאורייתא [ועיין יומא דיד"ב]. וי"ל הרי הא דצריך פרישה ז"י ממלואים ילפינן לה [כיומא דב"א]. והרי התם לא הוכשרו לעבודה עד יום הח'. וכדכתיב ויהי ביום השמיני קרא משה וגו'. א"כ ה"נ לא נעשית הפרה עד יום ח' מהפרשתו. שלא הזו עליו בו ביום. וא"ת עכ"פ מה הועילו חכמים בתקנתן שיסמכו ידיהן עליו. הרי לצדוקים אין ממש בטומאה זו. דהרי הסנהדרין טהורים גמורים היו. הרי אפי' היו נטמאים בשרץ מקודם. אפ"ה לא היו מטמאים מדאורייתא לכה"ג ע"י סמיכת ידיהן עליו. דאדם וכלים אמקט"ו רק מאהט"ו [כב"ק דב"א]. י"ל כיון דכל כוונתנו כדי שישראל קדושים לא לגררו בתרייהו דצדוקים והרי כולם ידעו שאנו מחזיקין טומאה בסמיכת ידי כל אדם טהור. מדנחשב כטמא להטהור לחטאת. אמנם להרמב"ם טמאוהו בשרץ ממש. וכך כתב רש"י [חגיגה כג"א]. ונ"ל דרש"י הוצרך לפרש כן לשיטתי'. דהרי ס"ל [ביצה דיח"א]. דלטומאה דרבנן א"צ הע"ש. וכן מסקו התוס' [חגיגה כא"א]. וכ"כ הרמב"ם [רפ"ט מאהט"ו]. וא"כ לדברי רבותינו אלו צ"ל דסמכו ידיהן עליו. היינו כעין שסמך משרע"ה ידיו על יהושע. שיהי' מעתה במקומו. כ"כ סמכו סנהדרין ידיו עליו כדי להודיע כי ברצונם יעשה הפרה ולפי דעתן ושלא כדעת הצדוקים. וכמו ששאלו לקמן מה"ט. אזוב זה וכו':
+
+
+###### Boaz on Mishnah Parah 3:11
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:11](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:11)
+
+
+כך כתבו רבעתו"ס [עירובין נח"א] ד"ה בחבל. ונ"ל דמגג הוא מין גמי קשה שאינו ראוי רק לסכוך. ואמקט"ו [כסוכה דכע"א] דאי גמי רך. ודאי ראוי למפץ ומחצלת לשכוב עליו ומקט"ו. [כשבת פ"ד ע"ב וסוכה דכע"א]:
+
+
+###### Boaz on Mishnah Parah 3:12
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:12](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:12)
+
+
+והקשה רתוי"ט דביומא [פ"ג מ"ח] יהבינן טעמא דלהכי לא יפנה ראש פר יוה"כ למערב כדי שלא יהי' אחוריו למזבח. דשמא יטיל גללים. וא"כ הכא דליכא הך חששא דמזבח. הול"ל שיהיה ראשו למערב. ובמח"כ התם אמרינן רק דבשעת סמיכה היה ראוי להיות ראשו למערב. שהכהן היה ג"כ יכול לאמן את ידיו שיהיה גם הוא פניו למערב בשעת וודוי. אבל הכא דאיירי בשעת שחיטה. הרי קיי"ל [זבחים קי"ג] שחטה שלא כנגד פתח ההיכל פסולה. וא"כ אם בשעת שחיטה יהי' ראשה למערב. יהי' שחיטתה בין צפון לדרום. ולא כנגד פתח ההיכל. ותו דהרי אם יהיה בשעת שחיטה ראשה למערב. גם הכהן לא יהיה יכול לעמוד פניו למערב מול פתח ההיכל:
+
+
+###### Boaz on Mishnah Parah 3:13
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:13](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:13)
+
+
+ובתוספתא אמרי' ששאל ג"כ להב"ד אשליך אשליך אשליך. והן משיבין לו הן הן הן. ונ"ל דשאלה זו היתה לחכמים מדדרשו אל תוך. דהיינו שישליך האזוב אל תוכה ממש. להכי שאלן אם כבר נתבקעה כדינה עד שיהי' ראוי להשליך כבר לשם הג' מינין. ונ"ל עוד דכל השאלות הללו היו רק בדברים שהצדוקים מפקפקין בהן. דלהן כל מיני ארז ואזוב כשרים. וגם ס"ל דמותר להשליכן לג' המינין לתוך השרפה גם בעוד שלא נתבקעה הפרה. ולהכי להוציא מלבן של צדוקים. שאל להסנהדרין שם על כל דבר ודבר שעושה אם הוא כראוי לפי דעתם כדי לפרסם שכל מה שעושה עושה כפי דעתם. ובזה יתורץ קושית רתוי"ט למה לא שאלו כה"ג בשאיבת המים לקידוש ובהזיית טמא מת. וגם לא במילי אחרינהו כהזיית המצורע. די"ל דהנך כולהו גם הצדוקים היו מודים בהן. ומה"ט נמי בקצירת העומר בשבת. שהצדוקים הכחישו הדין. הוצרכו לשאלות אלו בפרסום. להודיע כי לא מפיהן אנו חיין. ועוד נ"ל דאפילו במה שהכחישו הצדוקים. דוקא במה שנעשה בפרסום רב. כשרפת הפרה. וגם לחומר טהרתה שע"י יתטהרו כל ישראל רצו לפרסם ברבים שאין הדבר כמחשבת הצדוקים. משא"כ טהרת מצורע אף שגם בו אפשר פקפקו באזוב וכדומה. וכ"כ בהזאות טמא מת אע"ג שגם בו אפשר פקפקו בג' מינים אלו. אפ"ה מדנעשים ביחיד וחוץ לעיר וגם לא חמיר טהרתו כל כך מדהוא רק טהרת יחיד. להכי לא דקדקו לשאל כל שאלות כאלו. רק עשו כדעת התורה. ודיו:
+
+
+###### Boaz on Mishnah Parah 3:14
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:14](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/3:14)
+
+
+והיינו מ"ד בתוספתא [ספ"ב דפרה]. של משמורות. ישראל מזין ממנו. זה שבהר המשחה. כהנים מקדשים בו וכו'. ונתקשה רתוי"ט מ"ש ישראל דקתני גבייהו מזין ומ"ש כהנים דנקט גבייהו מקדשין. אולם לפי דברינו בפנים מיושב שפיר דגבי הזאת כהנים נקט שפיר לישנא דמקדשין. מדאין הזאתן להתטהר. רק להתקדש בקדושה יתירה כפי הראוי לבהמ"ק. להכי הזו מהאפר המונח במקום המשומר בטהרה גמורה במקום שע"ג כיפין. אמנם רש"י בחומש פי' שאותו שבהר המשחה היה שמור רק להזאת כה"ג. וכמדומה דס"ל כר"א. דרק בכה"ג נעשית הפרה. ולהכי לטהרתו קודם שיעשה אותה. לוקחין לו מהאפר זה שבהר המשחה. אמנם לעיל [פ"ג מ"ג] משמע שהאפר של משמרת בהר הבית בו טיהרו הכהן העושה הפרה וכן פירשו כל רבותינו שם וצ"ע:
+
+
+
+## Chapter 4
+
+###### Boaz on Mishnah Parah 4:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/4:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/4:1)
+
+
+והנה הג"ש זו מחוקה חוקה. הזכירה הרמב"ם כאן בפירושו. והוא מספרי. ותמוה לפ"ז מ"ש רבינו בעצמו [בפ"א מפרה] דנעשית בבגדי כה"ד. והרי קיי"ל כרבי מחבירו [יומא יב"ב] דבכל ימות השנה הי' אבנטו של כה"ג ושל כה"ד שניהן של כלאים. ורק אבנטו של כה"ג ביוה"כ של בוץ הי'. וכך פסק הרמב"ם בעצמו [בפ"ח מכלי מקדש]. וא"כ האיך כתב הרמב"ם כאן דנעשית בבגדי כה"ד. והרי אבנטו של כלאים הוה. ואנן ילפינן ג"ש חוקה חוקה דנהוי כביו"כ שאבנטו של בוץ. ובכהאי גוונא ודאי ראוי לומר אין ג"ש למחצה [כריתות כב"ב]. וא"כ כשיחגור אבנט כלאים הוה מחוסר בגדים ופסול. והן אמת שבתוספתא [פ"ז דפרה] אמרי' בפירוש שנעשית בבגדי כה"ד. וע"כ צ"ל דתוספתא ס"ל דאבנטו של כה"ד באמת של בוץ הי'. וכהך מ"ד דפליג ארבי. אבל הרמב"ם דפסק כרבי ק' דידי' אדידי'. אח"כ מצאתי שגם רמל"מ העיר בזה על הרמב"ם והניח בצ"ע. ולפענ"ד נראה דהרמב"ם הוכרח לומר כן. משום דקשיא לי' קראי אהדדי. דהרי הא דצריך בפרה בגדי כהונה. ילפינן מדכתיב גבה אלעזר הכהן. דהיינו בכהונה [כיומא מג"א]. והרי באותה שעה עדיין אהרן קיים היה. כדמוכח בסוגיא דהתם. והיה אלעזר עדיין כה"ד. ואבנט שבבגדיו שעטנז הי'. וא"כ היכי נילף הג"ש דחוקה מיו"כ שהי' אבנט של בוץ. ורחוק מן הדעת לומר דהג"ש דחוקה לא קאי רק כשיעשה אותה לדורות הכה"ג. דמאן יהיב לן סכינא חריפא למפסק מלת חוקה דכתיב באותה פרשה. דנימא דקאי רק אכה"ג ולא אכה"ד. ותו דאי נימא דג"ש דחוקה רק אכה"ג קאי דנהוי כביו"כ נגמרה לגמרי מהתם דלדורות לא תהיה כשרה רק בכה"ג כביו"כ והרי קיי"ל כמ"ד [יומא דמב"ב] דלא יליף ג"ש דחוקה להכי וכשרה לדורות אף בכה"ד. וגם אי"ל דהך ג"ש דחוקה אסמכתא בעלמא היא ומדרבנן ואשכחנא ג"ש טובא דכוותיה בש"ס [ועיין תוס' קדושין דכע"ב ד"ה גאולתו. ועיין חגיגה דיע"א. ומ"ק דד"א רש"י ד"ה אתא ג"ש. ועיין עוד מגילה דכ"ב משפחה משפחה. וביצה דיב"ב ג"ש במתני' שם. וגיטין יא"ב היקש עדיף]. דעכ"פ הכא א"א לומר כן. דכיון דילפינן באותה פרשה מאלעזר הכהן דכשרה בבגדי כה"ד. היכא מצו רבנן עקרי מה שצותה תורה בפירוש [כמ"ק דד"א]. וכ"ש בפרה שכל הכתוב בה מעכב בה [כיומא עב"א]. אע"כ דילפותא דג"ש דחוקה. היינו רק למצוה בעלמא. שתהיה בכה"ג ובבגדי לבן. אבל בגדי כהונה דילפינן מאלעזר בכהונתו. ודאי מעכב [ועיין מ"ש בס"ד בפרקין סי' ה'. דרק שכתוב בפירוש בפרשת פרה. מעכב. ולא מה דילפינן בחד מהלימודים ממקום אחר]. וזה מדוייק מאוד במשנתנו. דלמה שני תנא בלישנא ולא נקיט כברישא. ונימא ואם עשאה שלא בבגדי לבן פסולה. אע"כ דרק לכתחלה צריך בגדי לבן. ובדיעבד גם בבגדי כה"ד כשרה. רק דקק"ל דא"כ עכ"פ הו"ל להרמב"ם. להשמיענו דלכתחלה מצוה בבגדי לבן. וי"ל:
+
+
+###### Boaz on Mishnah Parah 4:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/4:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/4:2)
+
+
+כך פירשו כל רבותינו טעמן. דמדכתיב ושרף את הפרה שרפה א' במשמע. אמנם תמהני מאד אי בשחלקה אפי' בשרפה בגת א' נמי פסולה. וכדאמרינן [חולין יא"א] ושחט ושרף. מה שחיטה שלמה אף שרפה כן. ואפילו את"ל דלא כפי' רבותינו. אלא מיירי הכא שהניחה שלימה ע"ג ב' מערכות. אפ"ה ק' סוגיא דהתם ממשנה שלמה דהכא דתני בפירוש לקמן הפשיטה ונתחה כשרה. ואי"ל דהיינו רק בדיעבד. אבל לכתחלה צריך שישרפה שלמה. וילפותא דרבה בר שילא התם דניזל בת"ר. היינו מדמצרכינן לכתחלה שלימה. ולא חיישינן שמא טרפה היא. מדרוב כשרות הן. ליתא דהרי כבר כתבו תוס' [גיטין דג"ב ד"ה וכי] דבדאורייתא אין חילוק בין לכתחלה לדיעבד. ונ"ל ראי' לדבריהן. מדקיי"ל בעינן קרא כדכתיב [כסנהדרין מה"ב]. ורק היכא דרבי קרא דאינו מעכב. מחלקינן בין אפשר ללא אפשר. כתכלת שאינו מעכב הלבן [מנחות לח"א]. וכ"כ נערה המאורסה שאין לה פתח בית אב [כתוס' כתובות מד"א ד"ה אין]. ואי נימא דאשכחנא בדאורייתא חילוק בין לכתחלה ודיעבד. נימא דרק הכא הצריכה תורה לכתחלה יד העדים ופתח בית אב. אבל בלא אפשר. הו"ל כדיעבד. ויקיימו מצות ב"ד גם בלא הנך. ודוחק לחלק ולומר דרק לענין קיום כל המצוה שייך דיעבד בדאורייתא. אבל לענין קיום חצי המצוה. אמרי' שמקיים כולה כדכתיב או שלא יקיימה כלל. וא"כ ה"נ אי נימא דבדיעבד גם כשלא נשרפה שלימה כשרה. הרי מהיקש ילפינן כן. מדכתיב ושחט ושרף הרי כל היקש דאורייתא הוא. וי"ל דהרי רבה בר שילא דיליף הך היקישא. ס"ל דפרה חטאת קריי' רחמנא (כחולין שם). וא"כ הרי בקדשים בעינן שינה עליו הכתוב לעכב (כזבחים מח"א). ותוס' מנחות לה"א ד"ה ואם. ויש לעיין בזה תוס' מנחות יט"א בסוף הד"ה ושאני. ודו"ק. ועיין עוד שם דיח"ב תוס' ד"ה ואמר. ופסחים יא"א ד"ה קוצרין). ולפ"ז יש שפיר לומר דרק לכתחלה בעינן שתהיה שלמה בשעת שרפה. מיהו בל"ז דברי התוס' הנ"ל בגיטין. דבכל התורה אין לחלק בין לכתחלה לדיעבד. תמוה מאד. דת"ש כה"ג לא ישא בוגרת ומוכת עץ. ואם נשא נשוי (יבמות נט"א). וזהו מן התורה (כתוס' כתובות דלע"א ד"ה איכא). וכ"כ ילפינן מקרא דלא תפסו קידושין באשת אב (כקידושין סז"ב). ומקשינן התם אימא תרווייהו באשת אב. והא לכתחלה והא דיעבד. ומשני. לכתחלה מאחות אשה נפקא. הרי דגם בדאורייתא מחלקינן בין לכתחלה לדיעבד. וכ"כ קי"ל בנזיר ממורט פטור מהעברת תער (כיומא סא"ב. ועמ"ש בס"ד נגעים פט"ו סי' ל"ב). הרי דגם בזה בדאורייתא מחלקינן בין לכתחלה לדיעבד. וגם רבעתו"ס בעצמן כתבו (פסחים יא"א) דגם בדאורייתא יש לחלק בין לכתחלה לדיעבד. אבל בכל זה לא נרפא קושיתינו הנ"ל דהרי בפרה אלעזר וחוקה כתיב בה. ולהכי כל הכתוב בה מעכב בה (כיומא דמב"א וא"כ מדמקשינן) שרפה לשחיטה שתהיה שלימה. האיך אמרי' במשנה דבהפשיט' ונתחה כשרה בדיעבד. ואפשר לחלק ולומר דדוקא מ"ש בה בפירוש מעכב מדכתיב בה חוקה. ולא מה דלא ילפינן רק בהיקש. וצ"ע:
+
+
+###### Boaz on Mishnah Parah 4:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/4:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/4:3)
+
+
+כך כתב הרמב"ם כאן. ובחיבורו [פ"ד מפרה]. וכך פירש נמי רב"א. ונ"ל דבהפסיק בהזאה פסולה בין הזאות כשרות. נפסלה הפרה. משום דעשה מלאכה בשעת עסקו בענייני מצות הפרה. וכמבואר במשנה ז'. והא דנקט תנא הך פסולא. בהזאות ו' וז'. ה"ה בהזאה א' וב' וכדומה. רק נקט ו' וז' מדבעי למנקט אבתרה ז' וח' דכשרה. אמנם הר"ש והר"ב פירשו שטעה במניין ההזאות. שההזאה הששית קרא אותה שביעית. אע"ג שחזר והזה שביעית כדינה. אפ"ה מדלא קרא לששית שם הראוי לה פסולה. ולפענ"ד נראה דאף דאילה"ק על פי' זה. דא"כ למה נקט הקרא לששית שביעית דוקא. הרי גם בקרא לה שם אחר שאינו ראוי לה פסול. די"ל אין הכי נמי רק אורחא דמילתא נקט. דרגיל לטעות בששית בשם מספר הסמוך לו דהיינו שביעית. אעפ"כ פשטות לשון המשנה משמע טפי כלשון הרמב"ם. מדלא קאמר קרא לששית שביעית וכו'. כדקאמר כה"ג לגבי מעשר [שלהי בכורות]. ודו"ק. מיהו גם לפירוש זה נ"ל דה"ה לקרא להזאה אחרת שם שאינו ראוי לה. ורק משום סיפא נקט הכי וכדאמרן. אמנם תמהני מאד דמנ"ל לרבותינו שיפסול בה טעות במניין ההזאות. וכי מספר ז' הזאות אמרה תורה כבספירת העומר שיהי' מניין הזאות מעכב בה. ורק במעשר בהמה אשכחן כה"ג [בכורות פ"ט מ"ח] דבקרא לתשיעי עשירי ולעשירי תשיעי וכו' שחל עליו שם שאינו שלו מדרביי' קרא. וכמ"ש הר"ב התם. מדכתיב וכל מעשר בקר לרבות תשיעי ואחד עשר. אבל הכא מנ"ל שיחול על הזאה שם הטעות. שתפסל הפרה עי"ז. ותו דהרי ביומא [דנה"א] פליגי בטעם הדבר למה הזאה ראשונה צריכה מניין עם כל א' וא'. אי משום שלא יטעה בהזאות. או מדרביי' קרא. וקאמרי מה נ"מ. איכא בינייהו דלא מני ולא טעה. דלמ"ד שלא יטעה. הרי לא טעה וכשר. ולמ"ד דרביי' קרא. לפיכך אף שלא טעה בהזאות. אפ"ה מדשינה ממה שאמרה תורה. נפסל ההזאה. ור"ל מדהוה לי' דברים הנעשים בבגדי לבן בפנים דמעכב [כמבואר שם ד"מ ע"א] ובאמת בהזאות שבפרוכת כה"ג לא נפסל. מדהן נעשין בבגדי לבן מבחוץ. אף דהוקשו הזאות דחוץ להזאות בפנים [כלשם נו"ב]. לא אמרי' בכה"ג אין היקש למחצה [כריתות כב"ב]. דהכא שאני. מדלא מסתבר להשוותן לגמרי [וזה כסברת תוס' יבמות דפו"א ד"ה אף]. עכ"פ הרי מבואר דלמ"ד דמדאורייתא צריך למנות הראשונה עם כל א'. אז אם לא מנה לא מעכב. משמע ודאי דהא בהזאות הז' שאינן מפורש בתורה שצריך למנותן. אם לא מנה לא מעכב. וגם התם קיי"ל דלא מערב [כרמב"ם פ"ג מיו"כ ה"ה]. וא"כ מ"ש הכא. ותו דאף למ"ד התם דמניין מעכב עכ"פ לא שמעינן שיפסל הדם עי"ז. די"ל דאף דמניין מעכב. עכ"פ בלא מנה חוזר ומזה וסופר. וא"כ מ"ש הכא דנימא שתפסל הפרה לגמרי ע"י שלא מנה כראוי. מיהו זה יש ליישב קצת דהכא כשלא היו ההזאות כראוי הו"ל כהפסיק במלאכה בשעת עסקו בה. ורבינו הרא"ש ז"ל הרגיש קצת בקושייתינו הנ"ל. וכ' בפירושו כאן וז"ל ואע"ג דהיכא דלא מנה כלל לא מעכב אפ"ה כשכינה להזאה שם שאינו ראוי לה נפסלה. אמנם אני בעניותי אכתי לא ידענא גם הא מנ"ל שתפסל הזאה בשכינה לה שם שאינו שלה. ותו ק' הרי בסיפא אמרינן דכשכי' לשביעית שמינית כשרה. אלמא דאע"ג שכינה לשביעית שם שמינית שאינו שלה לא נפסלה. ומ"ש ששית משביעית שתפסל ע"י שכינה לה שם שאינו שלה. ודוחק לומר שכוונת רבינו דמשום הפסק מלאכה פסל. שאין משמעות לשונו כך. וצ"ע:
+
+
+###### Boaz on Mishnah Parah 4:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/4:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/4:4)
+
+
+וא"ת להרמב"ם שמפרש דמשביעית שמינית ר"ל דמטבילה ז' הזה ז' וח'. ואח"כ תו טבל והזה הזאה ח'. א"כ אף שהזאה הח' נעשה ע"י כהן אחר. עכ"פ ע"י שעשה הכהן המופרש ב' הזאות מטבילת ז'. נפסלה הזאה ז' ע"י הזאה שנייה שעשה עמה משום מלאכה. י"ל כיון שאחר הזאת ז' צריך בל"ז לקנח אצבעו משיורי הדם. א"כ מה לי קינח או בשזרקו לרוח בהזאה ח'. א"כ אין בהזאה שעושה משיורי הדם משום מלאכה שלא בעסק הפרה. דהרי עסוק הוא לנקות אצבעו משיורי הדם. ודמי לקושר כד השאיבה באסל שאינו פוסלו משום הפסק מלאכה [כפ"ז מ"ה]: ולא דמי להזה מו' ז' דאמרינן לעיל שנפסלה. ונחשבת הזאת ז' דבהדי הזאה ו' כמלאכה. והרי התם נמי ודאי צריך לקנח אצבעו בין הזאה להזאה. י"ל התם מדמפסיק בין הזאות הצריכות עם הזאה פסול מחשבה שפיר כמלאכה. דהרי גם הוא אחשבה כך. והו"ל שפיר כאלו הפסיק במלאכה. ודו"ק:
+
+
+###### Boaz on Mishnah Parah 4:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/4:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/4:5)
+
+
+כך כ' הר"ש והרא"ש והר"ב. ותמהני מאד מה ענין טומאת בגדים של פרה שהוא אפילו רק בשעה שעוסק בענייניה ובשרפתה ואפילו לא נגע ולא נשא אותה. לטומאת בגדים של נבלה שהיא רק בשעה שנושאה. והרי אפילו בשעה שנגע בנבלה אינו מטמא בגדים [ככלים פ"א מ"ב] דתנינן וחשוכי בגדים במגע. וכ"ש בשעה שעוסק בשרפתה. וא"כ שפיר מצי תנא איירי בנתנבלה. ואפ"ה קמ"ל מתני' דעכ"פ אמ"ט בגדים משום טומאת פרה. בעסק מעסקי' אפילו נגע בה. ואת"ל דרבותינו דייקו דמדסתם תנא וקאמר אמ"ט בגדים. משמע אפילו בנשאה. הרי בכה"ג לא אפשר דמיירי בנתנבלה. עכ"פ ק' לרש"י [חולין כ"ט ב'] שכתב דאפשר דמיירי גם בנתנבלה. אלא דאפ"ה נ"מ בין טומאת נבלה לטומאת פרה. וכגון שאסף הפרה או שרפה ולא נגע בה. או שנגע בה בפשוטי כלי עץ שאמקט"ו. וזה תמוה טפי. דחדא ל"ל שנגעה בפשוטי כלי עץ. הרי אפילו נגע בה ממש בידו אין הנבלה מטמא בגדים במגע וכדאמרן. ואף אם תדחק ותאמר דמ"ש רש"י או בפשוטי כלי עץ. היינו שנגע בהאפר בשעה שכנסו. דאז א"א שלא הסיט האפר. והרי כל היסט הוא כמשא [כחולין קכד"ב] ולהכי אוקמה שנגע בו בכלי עץ דק באופן שלא הסיט האפר. אפ"ה ק' דהרי נבלה משנשרפה ונעשית אפר שוב אין שם נבלה עליה ואמ"ט כלל. דהרי אפילו מת שנשרף עד שנעשה אפר. אמ"ט כלל [כנדה כז"ב]. והקב"ה ברוב רחמיו יאיר עיני במאור תורתו הקדושה. כי הדבר צריך תלמוד וצ"ע מאוד:
+
+
+
+## Chapter 5
+
+###### Boaz on Mishnah Parah 5:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/5:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/5:1)
+
+
+והר"ש והר"ב כתבי דמיירי שנצרך הכ"ח לשום לתוכו אפר חטאת. ולכאורה א"א לומר כן. דהרי כל כלי שצריך להאפר צריך שבשעה שיתן לתוכו האפר. יהי' הכלי טבו"י [כרמב"ם ספ"א דפרה]. וא"כ צריך לטמאו מקודם. והרי כל כ"ח שנטמא אין לו טהרה במקוה [כשבת כד"ב]. וי"ל הרי ע"כ מ"ש הרמב"ם דלאפר לריך כלי טבו"י. הייני רק בכלי דשייך בי' טבילה. דאל"כ קשה האיך לקחו לו קלל אבן [כפ"ג מ"ג]. אע"ג דלא שייך בי' טבו"י מדא"א בו טומאה. א"כ י"ל דה"ה בכ"ח כיון דא"א בו טבו"י שרי. וע"כ צ"ל כן. דהרי תנינן [פ"י מ"ג] קלל של חטאת שנגע בשרץ טהור. ופי' הרמב"ם בעצמו [רפי"ד מפרה]. וז"ל כ"ח שיש בתוכו אפר פרה ונגע בשרץ טהור. הרי דשרינן ליתן אפרה לכ"ח. וא"ת עכ"פ כל כלים הנגמרים בטהרה צריכים טבילה לקודש וכ"ש לחטאת. אע"ג שגמרן חבר [כחגיגה פ"ג מ"ה]. וכ"ש הכא שגמרן ע"ה. והכא הרי כ"ח שנטמא לא מהני לי' טבילה. נ"ל דכיון דעיקר טעמא שצריך טבילה. ה"ט שמא קודם שנגמר נפל עליו רוק מע"ה ונשאר עליו לח עד אחר שנגמר. אע"ג דמשנגמר מזהר זהיר בי' חבר. א"כ הכא שהוציאו בטהרה להכ"ח מהכבשן. ליכא למיחש להכי. דהרי אין כ"ח מקבל טומאה עד שיצרפנו בכבשן [ככלים פ"ד מ"ד]. ולפיכך אפילו נזרק עליו תחלה מעט רוק טמא. כבר נתייבש בכבשן. ולפ"ז כל כ"ח שנגמר בטהרה אין לחוש בו כלל וטהור. ובזה יתורץ המשנה [חגיגה פ"ג מ"ה] וע"ש:
+
+
+###### Boaz on Mishnah Parah 5:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/5:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/5:2)
+
+
+ואמרינן בתוספתא [פ"ד] לן ואח"כ טבל. נטמאו הכלים. ונ"ל דר"ל אע"ג שלן על הכבשן ושמרו כראוי תמיד. ואפילו כשהניח שומר בשעה שהלך לטבול [זר זהב] אפ"ה לא מהני. ונ"ל טעם הדבר. דמשום דבשעת שמירתו הוא עצמו טמא הי'. חיישינן שמא לא שמר יפה יפה. דהרי אע"ג שהוא טהור גמור. חיישינן לגבי חטאת שמא לא דקדק בגופו ונטמא ממש. וכ"ש דחיישנן שטמא זה לא דקדק בשיגע הע"ה בהכלים הללו ששייכי' לו. ושמא טימאן ולאו אדעתי' של השומר הטמא:
+
+
+###### Boaz on Mishnah Parah 5:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/5:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/5:3)
+
+
+והר"ב כאן כתב דמיירי שתקנה לשום לתוכה האפר או מי חטאת משמע מדבריו דאף למי חטאת צריך שיהי' טבו"י דוקא. וק' הרי במשנה ה' לקמן אמרינן בפירוש דאפילו בכלי גללים ואבנים מקדשין. והרי הנך מדאמקט"ו א"א שיהיו טבו"י. ואי"ל דדוקא הכלי שמקדשין בו המים בהאפר שרי כשאמקט"ו. אבל הכלי ששואבין בה המים לחטאת צריך שתהי' כלי שמקט"ו. ליתא. דמ"ש זו מזו. ותו בפירוש תנינן שהתינוקות שאבו המים בכוסות של אבן [כפ"ג מ"ב]. גם אי"ל דהר"ב ס"ל דאף דרשאי ליקח להאפר או לקידוש גם כלי שאמקט"ו. עכ"פ כל שלוקח כלי שמקט"ו. צריך שיטמאנו ויטבלנו כדי שיהי' טבו"י דוקא. עכ"פ אי נימא כהר"ב דאין חילוק בין מי חטאת לאפר חטאת דבשניהן כשירצה להשתמש להן בכלי המקט"ו. צריך שיהי' טבו"י דוקא. דהיינו שיטמאנו ויטבלנו. וישתמש בו קודם הע"ש. א"כ א"א כלל שישתמש בכ"ח לחטאת. דהרי כ"ח שנטמא לא מהני לי' תו טבילה [כשבת דפ"ד]. וא"כ האיך נפרנס משנתנו בריש פרקין וכמה דוכתי בש"ס דאמרינן בפירוש שלקחו חבית חרס ושאר כ"ח לחטאת. ואת"ל כמ"ש לעיל (סי' א') דגם כ"ח שרי לאפר. עכ"פ ק' לרבינו הר"ב דידי' אדידי'. דלעיל במשנתנו כ' דלר' יהושע להכי לא שרי לכתחלה לשום מים שירצה לקדש. לתוך קרויי'. דחיישינן שמא יפלוט. וק' הרי בל"ז לר' יהושע א"א שיקדש בקרויי'. דהרי קודם שנטמאת טומאה דאורייתא בכל הכלים אסור לקדש. ולאחר שנטמאת. גם לת"ק אסור לקדש בקרויי'. א"כ דדוקא באפר החטאת שהקפידו הצדוקים בגופה לומר שבמעורבי שמש היתה נעשית. להכי תקנו חז"ל להוציא מלבן של צדוקים דגם אפר גופה תעשה בטבו"י דוקא. אבל במי חטאת לא גזרו. מדכבר מוכח לעין כל שלא כדבריהם. כשהקלנו באפרה. להכי אף דקיימא לן דלמלאות ולקדש ולהזות כולן סגי כשהן טבו"י. אפ"ה רשאי ליקח גם כלי שהוא טהור גמור. כגון כ"ח חדש או כלי גללים ואבנים וכדומה. והנה הרמב"ם אף שבפירוש המשנה הכא כתב כהר"ב. דמיירי הכא בירדו למלאותו אפר חטאת או מי חטאת. אפ"ה כפי הנראה שבימי זקנותו חזר בו בחיבורו [בספ"א דפרה] כתב בפירוש דרק אותו כלי שישום לתוכה האפר פרה. צריך שיהי' טבו"י. ובתר הכי מיד מייתי דין משנתנו שחתך שפופרת לשום לתוכו אפר חטאת. ורק בפ"ו [ה"ג] דייק וכתב דינא דמשנה ה'. דבכל הכלים מקדשין. ואפילו בכלי שאמקט"ו. ש"מ דס"ל לחלק בין כלים שצריך להאפר. היא צריכה שתהי' טבו"י. אבל הכלי שצריך להמי חטאת. לא. וכמו שכתבנו. ורק שבפ"י [ה"ה] כתב שגם למלוי ולקידוש והזיי' רשאי ליקח כלי טבו"י. וגם סוף דבריו שם יש ליישבן שכך כוונתו. ודו"ק. מיהו נ"ל דאף לפמ"ש דכל כלי שצריך להאפר הי' צריך שיהי' ראוי לקט"ו. כדי שיהי' אפשר שתהי' טבו"י. אפ"ה הקלל שהי' עומד בפתח העזרה עם אפר פרה. בו היו מקפידין שיהי' מאבן אף שכלי אבן מדאמקט"ו א"א שיהי' טבו"י. אפ"ה מדנצרך רק לכהן העושה הפרה. בו בעצמו כבר הי' בו הוכחה שלא כדעת הצדוקים. מדהי' הוא עצמו טבו"י להכי הא עדיף ליקח כלי שאמקט"ו כלל:
+
+
+###### Boaz on Mishnah Parah 5:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/5:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/5:4)
+
+
+וא"ת לפ"ז למאן דס"ל לעיל [פ"ג סי' מ"א] דסגי לן בשיטמאו להכהן בסמיכות ידים. דהו"ל רק טומאה דרבנן. והרי כל טומאה דרבנן א"צ הערב שמש [כרש"י ביצה דיח"א]. וכן מוכח נמי מלקמן [פי"א מ"ה] דקאמר כל הטעון ביאת מים מד"ס. מותר מיד בתרומה וקדשים לאחר שטבל. מדא"צ הע"ש. וא"כ לר' יהושע דקיי"ל הכא כוותי' לגבי ר"א דשמותי הוא. היכא סגי לן התם בשיטמאוהו בסמיכות ידים שא"צ הע"ש. ומה הועילו חכמים בתקנתן. ואת"ל דהא דקאמר הכא ר' יהושע יטמא ויטבול. לאו שיטמאו טומאה דאורייתא. אלא כי התם שיטמאוהו בסמיכות ידים. ואע"ג שבין זה או זה הו"ל טומאה מדרבנן וא"צ הע"ש. אפ"ה יוציאו מלבן של צדוקים. מדלא סמכו על טומאה דממילא. וגרמו טומאה מה שלא היו צריכים. בזה נפרסם שאין אנו חוששין לדבריהן שצריכין טהור גמור. ולעולם גם הכא בטומאה דרבנן טמאוהו. ליתא. דהרי בש"ס [חגיגה כג"א] קאמרי' דאי בשחתך ע"ה את השפופרת ל"ל לר' יהושע דמצריך שיטמאו בידים. הרי טמא וקאי. מאי קושיא. הרי הך טומאה דקאי בה. היא טומאה ממילא. אבל ר' יהושע מצריך להכירא דצדוקים שיטמאוהו בידים. גם אי"ל דדוקא לעיל בפ"ג שהכהן טהור לגמרי הוא. איכא שפיר היכרא כשיטמאוהו בידים. אבל הכא שפיר מקשה הש"ס דאי בשחתכו הע"ה כבר נטמא הכלי. ואין כאן היכרא בשנטמאו בידים. ליתא, דהרי להצדוקים גם טומאת כלי שחתכו ע"ה טהור גמור הוא. ואיכא שפיר היכרא בשנטמאו בידים. אולם נ"ל דהרי בל"ז קשה דברי הרמב"ם אהדדי. שהרי כתב [ברפ"ט מאהט"ו] דכיון דהאוכל אוכלים טמאים או שותה משקין טמאים. והבא ראשו ורובו במים שאובין. או בנפלו ג' לוגין שאובין על ראשו ורובו כולן טמאים מד"ס. לפיכך מיד שטבלו טהורים וא"צ הע"ש. וכן כתב רבינו בפירושי במכילתין [רפ"ט] דלכל טומאה דרבנן א"צ הע"ש. וק' והרי רבינו בכבודו ובעצמו כתב [בפ"י מאהט"ו ה"ב] דטבו"י אף שהי' טומאתו רק מד"ס. הרי הוא כשני לטומאה עד אחר הער"ש. וכן כתב עוד [פי"ג מאהטוה"ו]. דהמוצא סכין בי"ג בניסן. מזה עליו ומטבילו ושוחט בו למחר. והרי טומאת כלים הנמצאים. רק טומאה דרבנן היא [כפ"ד דטהרות מ"ה]. אע"כ דהא דתנינן לקמן [פי"א מ"ה] דטומאה דרבנן א"צ הע"ש היינו רק כשעיקר הטומאה היא דרבנן. ואין בה חשש סרך טומאה דאורייתא ככל הנך דחשיב הרמב"ם [רפ"ט מאהט"ו] דכולן רק משום גזירה טימאום [כפ"ק דשבת די"ד]. אבל בהן עצמן אין שום חשש טומאה דאורייתא. להכי כל כה"ג א"צ הע"ש. אבל כלי שנמצא. שיש בו ספק שמא נטמא טומאה דאורייתא. וכמו כן כל הטהור לקודש דטמא לחטאת כסמיכות ידים על הכה"ג. דמשום חומר טהרת חטאת. חיישינן שמא לא דקדקו כל כך להזהר מטומאה דאורייתא. להכי מדעיקרן חשש טומאה דאורייתא. צריכים הע"ש ככל טומאה דאורייתא. וכן רכ"מ [פ"י מאהט"ו ה"ב]. גם הוא שעינו כעין הבדולח. הציץ ונפגע כבר לחלק יצא. שיש בטומאות שמד"ס. שצריכים הער"ש. ויש שא"צ. אלא שלא תיחם גבול שביניהן. והרי אנא תלמיד מתלמידיו הקטע היוצא בקב שלו שאינו נקי. הא אנא מפסחים בזזו בז. קמתי אני לפתוח שערי צדק. לומר גבול יש בה. אח"כ ראיתי שהר"ש [טהרות פי"א מ"ג] חילק באופן אחר. דכל הטמא גם לחולין צריך הע"ש. אבל מה שהוא מצד מעל' א"צ הע"ש. ונ"ל דהיא היא. וכן מוכח לע"ד מחגיגה [כג"א] דמקשה הש"ס דחתכה מאן. אי דחתכה חבר ל"ל לר"א למטבלה. ואי דחתכה ע"ה ל"ל לר' יהושע שיטמאה ויטבול. הא טמא וקאי. ומשני לעולם שחתכה חבר. ואפ"ה מצריך לה ר"א טבילה. משום רוק ע"ה. וכדתנן כל כלים הנגמרים בטהרה צריכים טבילה מה"ט. וק' ע"ז א"כ הדרא קושיא לדוכתא. וכי בהא נימא ר' יהושע יטמא ויטבול הא טמא וקאי. אע"כ דאע"ג דטומאת רוק של ע"ה. או מגע ע"ה בכלי שעשה. יש בהן חשש טומאה דאורייתא. דשמא הע"ה זב הוא [כנדה לג"ב]. עכ"פ הרי שפופרת זה חתכה חבר. ורק משום דרוב בעלי מלאכות ע"ה הם. משום לא פלוג גזרו גם בחבר. ותו הרי כלי זה שעשה חבר. יש להכלי חזקת טהרה. ומהכ"ת ניחוש שנפל אח"כ רוק ע"ה. והרי ס"ס הוא. דאימא לא נפל. ואי נמי נפל. שמא הע"ה טהור הי'. וגם רוקו טהור הוא. ואע"ג דמחמרינן בהך ס"ס. עכ"פ רק חומרא דרבנן בעלמא הוא. והא ראי' דרק לקודש צריך טבילת כלי הנגמר בטהרה ולא לתרומה. לפיכך הו"ל כעיקר טומאה דרבנן וא"צ הע"ש. אבל בהס"ד דש"ס שחתכה ע"ה והרי ודאי נגע בה. והרי גם לחולין מטמא הע"ה במגעו בכלי מחשש שהוא זב [כנדה לג"ב]. הו"ל ספקו כספק טומאה דאורייתא. וצריך הער"ש. ולהכי שפיר מקשה שם לר' יהושע. ל"ל לטמאו תו הא טמא וקאי. א"נ י"ל דדוקא בכהן העושה הפרה. לא רצו לזלזל בטהרת גופו כל כך. לטמאו ממש [כתוס' יומא דב"א]. להכי הסתפקו במה שטמאוהו בפרסום לפני ישרים ועדה. משא"כ הכא בהכלי. הרי קידוש והזיי' לכל מסורה. להכי הצריכו לטמאו ממש. כדי לקעקע מכל וכל דעת צדוקים אצל כל יחיד ויחיד בחדרו. ודוק:
+
+
+###### Boaz on Mishnah Parah 5:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/5:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/5:5)
+
+
+ול"מ הי' נ"ל דמדנקט בסוף מקדשי' בה. דקאי אספינה לחוד. ולא כללה לספינה בהדי כל הכלים דרישא. ש"מ דבספינה לא בעי לאשמעינן דאע"ג שאמקט"ו מקדשין בה. והיינו כדאשמעינן הך מילתא בכלי גללים ואינך דנקט. אלא בספינה מילתא אחריתי קמ"ל. דאע"ג דמי חטאת אסור להעבירן בספינה [כפ"ט מ"ו] להכי קמ"ל הכא דדוקא להעבירן וכמעשה שהי', אסור. אבל בספינה עומדת או גוששת מותר לקדש. א"נ דוקא כלים שבהן מי חטאת אסור להביאן בספינה. אבל בספינה גופה שרי לקדש דהכל אסור רק בדהוה כעין מעשה שהי'. א"נ הכא בים הגדול מיירי דשרי להביאן בו בספינה [כרמב"ם פ"י מפרה ה"ג]:
+
+
+###### Boaz on Mishnah Parah 5:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/5:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/5:6)
+
+
+כך כ' רתוי"ט. ונ"ל דעכ"פ צריך שיהי' הב"ק ההוא בכדי להחזיק מים כל כך בכדי להטביל בו ראשי גבעולין [כלקמן פי"ב מ"ה. ויומא דיד"א]. וכתב הגאון רב"א. דמדלא קאמר הכא כבסיפא בעטרה. דאם הלכו המים לשם פסול. ש"מ דהכא אפילו מגיעים המים למעלה מהנקב. אפ"ה כשרים לקידוש והזאה. וא"כ אם זה בהזאה דאורייתא. כ"ש בנטילה דרבנן. עכת"ד. והן אמת שכך כ' ג"כ האגודה וזה דלא כהרא"ש כאן. שכ' דגם הכא דינו כבעטרה בסיפא. ורק כשהמים מגיעים עד תחת הנקב. כשר להקידוש. אולם לדברי רב"א ע"כ צריך לחלק בין רישא לסיפא. דדוקא בעטרה. שכל העטרה סביב אינה מגוף הכלי. וגם העטרה המקפת כולה אינה מהודקת יפה בהכלי בכדי שתנטל עמה. לפיכך הו"ל כליתא כלל. משא"כ הכא. שכל החלק שלמעלה מהנקב הוא מגוף הכלי ומהודק יפה יפה. להכי אפילו נימא דכל החלק שלמעלה מהנקב שמן הצד הו"ל כעטרה. הרי עכ"פ ניטל עמה. לפיכך אפילו המים שלמעלה מהנקב כשרים. אולם רטו"ז [א"ח קנ"ט סק"א] כתב שמתוך קושיא שממשנה זו. צריך לחלק דדוקא במי חטאת שאינו שופך דרך פיו של הכלי כשר נקב שמן הצד. אבל בנט"י שצריך לשפוך המים דרך פיו. והרי כל מה שלמעלה מהנקב. הו"ל כאילו אינו תוך כלי ועכתד"ק. ולא זכיתי להבין ד"ק. דהרי במי חטאת נמי טובל האזוב בהמים שלמעלה מהנקב. וא"כ שפיר הוכיח רבינו רב"א. דמדלא מחלק הכא כבעטרה. ש"מ דהכא אפילו הגיעו המים למעלה מהנקב כשר אפילו למי חטאת דאורייתא. וכ"ש לנט"י דרבנן. מיהו נ"ל דגם לפי דברי רב"א די לבא מן הדין להיות כנדון. דכמו במי חטאת. צריך עכ"פ שיהי' הנקב פקוק. ה"נ בנט"י אינו כשר רק בשפקקו. אפילו בדבר שאינו מהודק כסמרטוט או שעוה וכדומה. ונ"ל הטעם לחלק בין פקוק לשאינו פקוק. דדוקא כשהנקב פקוק. בטל מיעוט הסתימה של הפקק נגד הדופן כולו. ומחשב שפיר כאילו כולו עגול כלי מדכולו עכ"פ סתום. אבל כשהניח הנקב בלי סתימה. האיך יכשר. והרי נגד הנקב אינו עגול כלי. וע"כ צריך עתה לחלק בין פקוק לאינו פקוק גם בנט"י דאל"כ תיקשי להגאון רב"א. מהא דאמרינן [חולין קז"א. דכלי שניקב בכונס משקה פסול לנט"י. ודוחק לומר דהתם בניקב בשוליו מיירי. אע"כ דהתם בחולין מיירי בשלא פקקו. וכן מסתבר גם מהרמב"ם דגם בשניקב מצדו אפשר דכשר. שהרי כתב [פ"י מברכות הי"א] כלים שנשברו שבירה המטהרת אותן מטומאה פסול לנט"י. עכ"ל. ומדנקט לשון שנשבר ושנטהר עי"ז מטומאה. משמע שלא נשאר בה ב"ק שלם כלל דהיינו שניקב סמוך לשוליו ממש. ואילה"ק מדאמרינן [בטבו"י פ"י מ"ו] דכשנגע טבו"י בהמשקה שממעל לחלול החבית אינו חיבור להמשקה שבחוך החבית. י"ל התם המשקה שלמעלה מחלול החבית אינו נוגע בגוף החבית. אבל הכא המים שלמעלה מהנקב נוגע בדופן הכלי. א"נ שאני התם בטבו"י דאקליש כבר טומאתו [כמעילה דח"ב]. כל זה נ"ל להצדיק צדיק מעיקרא רבינו הגאון רב"א זצוק"ל. וכל זה דלא כרבינו תה"ד [רס"א] שמסופק אם דעת הרמב"ם שניקב בשוליו או בצדו. מיהו אפי' לרב"א הנ"ל דוקא לענין המים שלמעלה מהנקב שבכלי אין חילוק בין מי חטאת לנט"י. אבל לענין שיעור החלק של הכלי שנשאר למטה מהנקב ב"ק שלם. ודאי יש חילוק ביניהן. דבנט"י צריך שישאר למטה ב"ק שלם כדי להחזיק רביעית. דהיינו שיעור נט"י [חולין קז"א]. אבל בהזאה סגי כשישאר למטה ב"ק שלם בכדי להטביל ראשי גבעולין [כלקמן פי"ב מ"ה]:
+
+
+###### Boaz on Mishnah Parah 5:7
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/5:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/5:7)
+
+
+והא דלא תני פסולין. היינו משום ב' עריבות. דבהן באמת אין המים שבין חללן פסולין. דהרי יכול לחזור להטות כל עריבה לאט עד שתשב על שולי' כדרכה. ואז המים שישארו בכל עריבה כשרין שפיר לקדשן אח"כ. ואע"ג דבתחלה כשבאו המים לבין ב' העריבות. לא היה להחליל ההוא ב"ק שלם בשוליו דברי הי' שם סדק בין ב' הערובות. ונמצא שלא נתמלאו בכלי. אפ"ה כל שאיבה הרי כך הוא שאוחז הכלי בשפוע ושואב וחוזר ומטהו לאחור שיבוא השוליים כלפי מטה כי הכא. ותו וכי גרע זחילה זו שנזחל מהחלול שבין ב' העריבות. להחלול של כל א'. כשחזר והושיבן כדרכן על שוליהן. מאלו הזחיל מים ממעין לתוך חבית ע"ג עלי קנים ועלי אגוז. דכשרים המים לקידוש [כלקמן פ"ו מ"ד]. ואע"ג דהכא העריבות מקט"ו. מה בכך הרי היא היא העריבה ששאב בה. אלא שבתחלה היו המים על צד העריבה. וכשהחזיר והטה העריבה. באו המים על שולי'. ואפילו את"ל עלי קנים וזיתים שאני. משום דמתחלה הזחילן ע"ג העלין כדי למלא בהן את החבית. משא"כ הכא כשמילא המים לתוך החלול שבין ב' העריבות בתחלה לא היה דעתו לחזור ולהטות כל עריבה על מושבה כדרכה. ולהכי כבר נפסלו המים. ואינן חוזרין ונכשרין כשיטה אותן על מושבן. מדלא נשאבו בכלי. אפ"ה נקט אינן מקודשין. מדנכלל במלת מקודשין מלוי וקידוש [וכלעיל ריש משנה ה']. וכ"כ בסיפא דמשנתנו נקט מקודשין. ודאי רשאי לשאוב בהן כך. ולהזות מתוך חלל זה. ומדבעי למנקט סיפא מקודשין דאפילו לקדשן שרי. נקט גם הכא לשון אינן מקודשין. והיא היא עם לשון כשרין ופסולין:
+
+
+
+## Chapter 6
+
+###### Boaz on Mishnah Parah 6:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/6:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/6:1)
+
+
+כך פירשתי ע"ד הרמב"ם בפירושו כאן דכשר ופסול דמתני' אמים קאי. אמנם הר"ש והרא"ש והר"ב פירשו דהא דקאמר מתני' זקפה בארץ פסול. ר"ל האפר שבשפופרת נפסל. מדכתיב והיתה לבני ישראל למשמרת. ואין זו למשמרת. והד"ב מוסיף בה דברים דמדמונחת בארץ אינה למשמרת. ונ"ל דלפי שיטתו הוכרח לומר כן. דאל"כ משום מה יפסול האפר. אי משום מלאכת זקיפת השפופרת. הכי אין מלאכה פוסלת באפר משכנסה [כלעיל ספ"ד]. מכ"ש הכא שהמלאכה לא בגוף האפר הי'. שזקף השפופרת שלא יתפזר מה שבתוכה. אמנם לכאורה היה מוכח כרבותינו הנ"ל דפסול דקאמר תנא אאפר קאי. דאי רק אמים ולא אאפר. הגם דלא ק' כקו' הרא"ש דא"כ הו"ל למכלל הך בבא עם בבא דלעיל בהדי כיסה או הגוף. די"ל דלהכי לא כללינהו. משום דבזקיפה יש חילוק ביו זקפה בארץ או בידו. וכמש"ל. אבל עכ"פ ק' להרמב"ם דאי אמים לחוד קאי. הול"ל כלישנא דלעיל הקידוש כשר והמים פסולין. ולכה"פ הול"ל בלשון רבי'. וכלעיל. אבל מדשני תנא בלישני' ונקט הכא לשון יחיד פסול. ודאי משמע טפי דהכא אקידוש קאי. אלא תמהני מאד אהך טעמא דרבותינו. דמשום שהניח השפופרת עם האפר בארץ יפסול האפר. והיכן מצינו שלא יהא האפר שמור רק כשהוא ביד אדם. ושצריך שיהיה האפר תמיד בידי אדם. והרי אדרבה אמרינן [לעיל ספ"ג] ששליש א' מהאפר נתנו בהקלל שעמד בפתח העזרה. ושליש האחר נותנו בהר המשחה. ומשמע דלא הצריכו להעמיד שם שומר. ואפ"ה לא נפסל ע"י שהניחו בארץ. מכ"ש הכא שהאדם עומד אצל השפופרת. מהכ"ת יפסל מדהניח בארץ. ואת"ל התם ע"כ שהיה מכוסה ממי גשמים. אבל הכא בשפופרת מגולה מיירי. מלבד שזה דוחק מאד לחלק בכה"ג. דאי דבעומדת בארץ מקרי אינו שמור. א"כ מה לי מגולה או מכוסה. אבל ק' נמי. א"כ למה נקט זקפה בידו. לפלוג ולתני בדידה. דהיינו בזקפה בארץ גופה. בין מגולה למכוסה. ואת"ל דבמגולה גופה בעי לאפלוגי. בין זקפה בארץ או בידו. עכ"פ ק'. דהרי הך קרא שמביא הר"ש והיתה למשמרת. מלמד שיהא האפר שמור. הרי בספרי שצריך הך קרא רק שיהיו המים שמורים. וכמש"ל. ועוד ילפינן מהך קרא דצריך שיצניע מהאפר של פרה בחיל ובהר המשחה. וכמ"ש הר"מ וגם הר"ש בעצמו [לעיל ספ"ג]. ואף אי נימא דכולהו ילפינן מינה. וגם שכל האפר של פרה צריך שיהיה מונח במקום השמור מטומאה. עכ"פ הרי אין לך שמור מטומאה יותר מזה. שהשפופרת מונחת בארץ לפניו ולא העלים עיניו ממנו והאיך לא יהי' מקרי שמור. ותו הרי במים לכ"ע מודו דצריכין שמירה ושלא יסיח דעתו מהן משעת שאיבה עד שיתן בהן את האפר. ואפ"ה תנינן בהו [לקמן רפ"ז] דיחיד שמילא ה' חביות לקדשן. דכשרין אף שימלא כולן בבת אחת אם לא יניח ביני ביני איזה מהן בארץ ומסתמא משמע אפילו מגולין. אלמא דכל כה"ג מחשב שימור יפה במים. וכ"ש בהאפר. והן אמת דבתוספתא אמרי' בדינא דמשנתנו. זקפה בארץ אם יש שומרים כשר. ואם לאו פסולין. ונדחקו רבותינו לפרש דהיינו באין שומרים להשפופרת. וכתבו עוד דאע"ג דבמשנתנו סתמא קתני. אפ"ה על כרחך דמיירי באין שומרים להשפופרת. ול"מ נ"ל דלהרמב"ם דפסול דמתני' אמים ולא אאפר קאי. שפיר מסתבר טפי לומר דאם יש שומרים דקאמר בתוספתא. היינו שיש שומר להמים בשעה שזקף השפופרת. אז מותר לקדש המים. ולא מפסלי משום מלאכה של זקיפת השפופרת. וכדפסק הרמב"ם באמת [פ"ח דפרה ה"ב] דכל שמסר המים לשומר מותר המקדש לעשות מלאכה בין שאיבה לקידוש. וכן מוכח נמי מלקמן [פ"ז מ"י]. ומה"ט נקט במתני' סתמא. מדסמך תנא א"ע אהך דתני לקמן [שם]. משא"כ לרבותינו הנ"ל. האיך מסתם סתם תנא בדבר שלא נזכר בכולה מכלתין שצריך האפר שמירה. ואי משום קושייתנו הנ"ל להרמב"ם דנקט תנא לשון יחיד פסול. נ"ל דר"ל אותו אדם שזקף השפופרת פסול לקדש. ונקט לשון יחיד, לאשמעינן דמיירי כמורגל שהי' עצמו שומר המים. הא אם היה אחר שומר המים. אף שזה המקדשן זקף השפופרת בארץ בין נטילת האפר לקידוש מותר הזוקף לקדשן. ואילה"ק להרמב"ם עכ"פ אי הך פסול אמים קאי. הו"ל למכלל הך מלתא לעיל בהדי כסוי והגוף הדלת. מדבת בוקתי' נינהו. י"ל משום דבהא בעי לאפלוגי דבזקפה תוך ידו. אע"ג שהי' הוא שומר המים. אפ"ה כשר הוא עצמו לקדש. ואדרבה מוכח טפי כפי' הרמב"ם. דבהך בבא רק המים נפסלו. אבל האפר כבר מוכח לעיל גבי כיסוי והגיף דאין האפר נפסל ממלאכה. דאי כר"ש דפסול דמתני' אאפר קאי. עכ"פ גם המים פסולין והיכי שבק תנא מלפרש דין המים. והכי הול"ל האפר והמים פסולין. ותו בהגוף הדלת היכי מוקי לה. אי בשהיה השפופרת מונח בארץ. כבר נפסל לדעת רבותינו גם האפר. ואי בשהיתה בידו הרי ג"כ נפסל. והיכי קאמר דהקידוש כשר. ולא מפרש דעכ"פ דהאפר שבשפופרת פסול כמו דמפרש הכא:
+
+
+###### Boaz on Mishnah Parah 6:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/6:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/6:2)
+
+
+וא"ת אפילו לא נסחט הספוג. עכ"פ הרי המים שבתוך הספוג נגעו בהמים שבשוקת סביב לו. ונתערבו ונפסלו כולן. דהרי הספוג פתוח בכל צדדיו אל המים שבשוקת. י"ל דדוקא בנתערבו ממש מים פסולין בכשרין נפסלו כולן. אבל נגיעת מים פסולין לכשרים. לא מחשב כנתערבו [וכמ"ש מקואות פ"ו סי' ס']. וה"נ המים הפסולין שבהספוג עומדים נבדלין בתוכו. ואינן רק נוגעין בהמים המקיתון הספוג. ולא גרע מספוג שבלע ג' לוגין מים שאובין שנפל למקוה חסרה שלא נפסלה המקוה עי"ז [כמקואות פ"ו מ"ד]. אף דלכאורה יש לחלק דהתם בעינן שיתערבו נ"ל. והרי אין במים שע"פ הספוג נ"ל. דרק הן הן שנתערבו בהמים שבמקוה. משא"כ הכא גם מעט המים שבמקום הנגיעה שבין המים שבכלי להמים שבספוג יש בהן בכדי לפסול המים שבכלי. בורכא. דהכא כל המים שעל פני הספוג. שהוא הוא מקום הנגיעה מים במים. ודאי כשרים הם. דהרי הם תוך הכלי. והמים הבלועין בהספוג אינן בעין ומעורבין. רק נוגעין בהכשרים. והרי כל נגיעה אינה תערובות. ודו"ק:
+
+
+###### Boaz on Mishnah Parah 6:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/6:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/6:3)
+
+
+מיהו נ"ל דדוקא בנסחט הספוג אחר שקידש. והו"ל כמוסיף מים על מים שקידש. והרי צריך שיקדים המים בהכלי קודם קידוש. ולא שיקדים האפר להמים. אבל במילאם מים בהכלי שהספוג כבר בתוכה חזר וסחט הספוג לתוך המים שבכלי קודם שיקדשן. לא נפסלו. דאע"ג דהספוג אינו כלי. אפ"ה לא נפסלו המים שנבלעו בתוכו. ולא גרע ספוג מאלו ירדו המים לתוך החבית ע"ג עלי קנים ואגוז. דאפילו כולן כך כשרין [וכמ"ד] מכ"ש הכא שירדו המים תחלה לתוך כלי. ומשם נבלעו בספוג. וחזר וסחטן להכלי קודם שיקדש פשיטא דכשרים. כ"כ לקמן רפ"ז במילא ה' חביות ע"מ לחזור ולערן לתוך כלי א' דכשר. ואע"ג דביני ביני היו המים בקלוח שבין זה לזה בשפיכה. והרי הקלוח אינו כלי. אפ"ה כשר. וסחיטת המים מהספוג לא מחשב מלאכה בין שאיבה לקידוש. כמו דלא מחשב התם השפיכה מכלי אל כלי כמלאכה לפסול המים. מדהוא צורך זה הקידוש. וא"ת עכ"פ במים בטפי אמאי הוכשר בקידוש. הרי מדכתיב ונתן עליו מים דרשינן [בסוטה טז"ב] שאחר שנתן האפר על המים צריך שיערב האפר במים. והרי המים שבטפי א"א שיתערבו עם האפר שחוץ לטפי. י"ל דכיון שהמים שבטפי מחשבו כמחוברין להמים שחוץ לטפי. לפיכך כשעירב החיצונים מחשבו גם המים שבטפי כמעורבין:
+
+
+###### Boaz on Mishnah Parah 6:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/6:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/6:4)
+
+
+מיהו נ"ל דמדנקט כל הנהו ולא נקט כלים. דבהקלוח ע"ג מים לחבית פסולים. לכאורה היה נראה. דאם רק היו הכלים ההם טהורים לחטאת אז המים שבחבית שמילא אותה ע"ג הכלים כשרים לקידוש. דהרי כל עיקר טעם פסולן זה הוא מדילפינן מדכתיב מקוה מים יהיה טהור, שיהי' הויית המים שבמקוה ושלקידוש ע"י דבר טהור [כזבחים כה"ב]. והרי במקוה בהעביר הקלוח להמקוה ע"ג כלים כשרה המקוה [כמקואות פ"ה מ"ב]. וכ"ש במי חטאת. לא גרע קלוח שירד על גביהן בחוץ מאילו שאב באותן הכלים ושפכן לתוך החביות דכשרים [כלקמן רפ"ז]. ואע"ג דהא דמכשרינן בירדו ע"ג כלים למקוה היינו רק באפשר שירדו לתוך המקוה מבלי שיזחילו ע"ג אותן כלים. אבל הכא הרי א"א שירדו לחבית מבלי שירדו על הידים והירקות. וא"כ בכה"ג גם בעל גבן הו"ל למפסל. י"ל דהיינו רק לענין מקוה. דאילו שאב באותן כלים ושפכן למקוה. ודאי שאובין הן. אבל הכא מי גרע מים שירדו על גבן מאילו שאבן ממש באותן כלים ושפכן לחבית דוודאי כשרים. א"כ כ"ש בירדו על גביהן להחבית:
+
+
+###### Boaz on Mishnah Parah 6:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/6:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/6:5)
+
+
+וא"ת עכ"פ בכה"ג ששאב בהן באמת בכלי. למה יפסלו. מי גרע גת וגבא מעלי קנים ואגוזים שירדו עליהם מים לתוך החבית דכשרים [וכמ"ד]. וה"נ כיון שבאו המים שבגת וגבא לתוך החבית אמאי פסולים. י"ל התם לא נפסק הקלוח מהמעין עד שירד לתוך החבית. משא"כ הכא הרי נפסק הקלוח מהמעין קודם ששאב שם בכלי. והרי מה"ט גם התם בשאבו בעלים ושפכן מהעלים לתוך החבית. ג"כ פסולים כמ"ש לפני' סי' כ"ד. ונ"ל עוד דמה"ט נקט תנא תרתי גת וגבא. ואטו תנא כי רוכלא ממשיל משלים הוא. אלא נקט גת לרבותא דמצורע ומי חטאת. דאע"ג דגת נעשה בידי אדם. ומרוצף בפנים בקרשים. שכך עושין גת. דלאחר שחפרו הגומא בארץ. מהדקין קרשים או אבנים בשוליו ודפנותיו. וסיידין אותן להיות כותלים להגומא. כדי שלא יבלע היין בקרקע [פ"ב מ"ח דאבות]. אפ"ה לא מחשב ככלי שהי' תלוש וחברו בארץ. דשפיר מחשב כלי לקידוש [כפ"ה ל"ט] אע"ג דלענין קבלת טומאה לא מחשב כלי [ככלים פי"א מ"ב]. וקתני בור לרבותא דטבילת זב. דאע"ג דהגבא נעשה בידי שמים. ונמצא שהמים שבתוכה הם תוך קרקע עולם כמעיקרא. אפ"ה מדנפסקו מהמעין לא מחשבו תו מים חיים:
+
+
+
+## Chapter 7
+
+###### Boaz on Mishnah Parah 7:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/7:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/7:1)
+
+
+וא"ת והרי אמרינן [בפסחים לד"ב] מים חיים אל כלי שתהא חיותן בכלי. ופירש"י שלא ימלאן בכלי זה ויערן בכלי אחר. וא"כ היכי קאמר הכא בכולה מתני' ונמלך. הרי על כרחך צריך לקדשן באותה כלי ששאבן. ואפילו את"ל דהתם דוקא במילא ע"ד לקדש בכלי הראשין. לא יקדש בכלי אחר. אבל בנתכוון בתחלה לשאוב בכלי זה ולערן לכלי אחר ולקדש שם שרי. לא יתיישב בזה רק מציעתא וסיפא אבל לא רישא במילאו ה' חביות לקדש כל חבית לבד. והאיך יהי' כשר כשערבם אח"כ. אלא נ"ל דכיון דרק מעלה בעלמא הוא. וכדמסיק התם להכי רק לכתחלה צריך כך אבל בדיעבד אינו מעכב. והא דקאמר הכא כשר. לאו שיהא מותר וכשר לקדשן. אלא דאם קידש המים בדיעבד כשר הקידוש ולא נפסלו המים. אמנם הרמב"ם לא הביא דין זה שבאותו כלי שמילא יהא צריך לקדש [עיין בהל' פרה פ"ט]. וע"כ דטעמא משום דבש"ס [סוטה דטז"ב] לא קאמר אלא ואימא שתהא חיותן בכלי. ש"מ דבאמת במסקנא לא מצרכינן כן. והא דמייתי רבא סייעתא מינה בסוגיא דפסחים. לאו מדקי"ל כן. אלא מדאשכחן נמי תנא דמצריך דבר למצוה משום מעלה אף שאינו מחוייב מדינא. וא"כ הא דקאמר במשנתנו כשר. היינו דכשר לקדש המים לכתחלה. ורבעתו"ס [יומא מג"א ד"ה הכל] פירשו מלת ונתן עליו מים. ר"ל בשבילו. ותמה המהרש"א בסוגיא דסוטה [שם] וכ' שנעלם מהם מה דדרשינן בש"ס מלת עליו דהיינו לערבן. ובמחכ"ר כפי הנראה חשב המהרש"א דמ"ש רבעתו"ס בשבילו היינו בשביל המוזה. אבל אין הדבר כן. ורבעתו"ס ח"ו לא נעלם מהן ש"ס ערוך. אלא רצו להסביר יפה דרשת חז"ל האיך ילפו ממלת עליו דהיינו לערבן. להכי כתבו דה"ק הש"ס ונתן עליו בשביל האפר שנזכר בקרא הסמוך לו למעלה. בשביל האפר הזה שירצה לערבו אח"כ בהמים. יתן מים חיים בכלי תחלה. ואשכחנא בדוכתי טובא מלת על שכוונתו בשביל. כמו על הנער ועל אמתך. על הברכה אשר ברכו אביו. על בלי הגיד לו כי בורח הוא. על עזבם את תורתי. ועוד הרבה. ועיין עוד ברתוי"ט [תמורה פ"א מ"ה] שגם הוא התפלא על רבעתו"ס הנ"ל. וה' חנני לקיים דבריהם כראי מוצק:
+
+
+###### Boaz on Mishnah Parah 7:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/7:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/7:2)
+
+
+וא"ת עכ"פ מדעשאו שליח לקדש הרי שלוחו של אדם כמותו. ולהוי כאילו הפסיק הממלא בעצמו. וי"ל דדוקא בדבר שצריך שיעשה האדם בעצמו, אמרינן שלוחו של אדם כמותו. אבל הכא הרי גם במקדש אחר מימי הממלא בלי ידיעתו. המים מקודשין. וכדמשמע במשנה ג'. בכה"ג לא אמרינן שלוחו של אדם כמותו. תדע דוכי ס"ד דבשלא הפסיק השואב בין מלוי לקידוש אלא אמר לאחר שיעשה לו מלאכה ביני ביני. הרי נימא שיפסלו המים עי"ז. מדעשה שלוחו מלאכה ביני ביני [ועיין בפרקין מי"א]. ולפיכך לכאורה נראה דכיון דאותה מלאכה א"צ שיעשה אותה המשלח בעצמו לא אמרינן שלוחו של אדם כמותו. וכדאמרן. ולפ"ז אם עשה שליח לאדם אחר לקדש לו אשה ביני ביני. יפסלו המים. וזה לא מצינו. אלא נראה דהא דאמרינן שלותו של אדם כמותו. היינו לענין קיום המעשה ההוא בעצמו. אבל לא להחליש על ידה מלאכה או מעשה אחרת שעשה המשלח או שלוחו בעצמו. ואין לקהות על זה בשולח גט לאשתו שע"י מעשה השליח מפסיק האישות. דהתם מיגז גייז ולא פסל הקידושין למפרע. וזה נראה טעם הרמב"ם שפסק [בפ"ו משביעית ה"ד] דאין אדם עושה שליח להתיר נדרו. ואמאי. והרי בכל התורה כולה שלוחו של אדם כמותו. אע"כ כיון דרק מיגז גייז אבל חכם מעקר עקר. אין מעשה שליח אלים כל כך לאפס מעשה עצמו דמעיקרא. ואפילו לתוס' שחולקים על הרמב"ם. וס"ל שעושין שליח להתיר הנדר. היינו רק מדס"ל לתוס' דא"צ שליח כלל להתרת הנדר. דאם רק ידע החכם שמתחרט. יכול החכם להתירו אפילו בלי ידיעת הנודר. וכן כ' הר"ן [נדרים דח"ב]. אבל בכל דבר דבעי שליחות מודו להרמב"ם. ודו"ק:
+
+
+###### Boaz on Mishnah Parah 7:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/7:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/7:3)
+
+
+וא"ת למה נא נקט רבותא דאפילו נתכוון למלאות בה מים. אם לא נתכוון למלוי זה פסול. דלא עדיף הצנעה וכפיי' ממלוי ומלוי לב' קידושין. דהראשון פסול [וכמ"א]. י"ל דאידך רבותא קמ"ל. דאפילו להמליך מים אלו אחר שנתקדשו בהשוקת. אפ"ה פסול. מדהו"ל מלאכה שא"צ למלוי וקידוש זה. ונ"ל עוד דהא דמכשרינן בכולהו כשעשה מלאכה שצריך למלוי. ה"ט משום דכל עיקר פסול מלאכה בין מלוי לקידוש. הוא כדילפינן בספרי מדכתיב למשמרת למי נדה. וכשעשה מלאכה הסיח דעתו משמירתן [כר"ש ספ"ד]. ולפיכך כשעשה מלאכה שלצורך המלוי. אז עי"ז תהי' המלוי תמיד במחשבתו בשעת מלאכה. ואינו מסיח דעתו מהמים שמילא. הא למה זה דומה לכדאמרי' [פסחים יא"א] איהו גופא מחזיר עליו לשרפו מיכל אכל מיני'. ומ"ש רתוי"ט בשם מהר"ם דמיירי שכפאה על פיה כדי לנגבה למלוי לכשיצטרך משמע למלוי אחר. וזה תמוה דהרי אפילו ב' מיני מלוי עצמן מפסיקין זע"ז. כמבואר במשנה א' דקאמר יחיד שמילא וכו'. כ"ש כפיי' לצורך מלוי אחר וצ"ע:
+
+
+###### Boaz on Mishnah Parah 7:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/7:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/7:4)
+
+
+ולהר"ב דבר שהוא מלאכה. היינו הריגת נחש ועקרב ונטילת אוכלין. ושאינה מלאכה. היינו הורה הוראה. והראה דרך. ונ"ל דגם להר"ב לא פליג ר"י את"ק. וכדמשמע קצת לישנא דמתני' אמר ר"י ולא קאמר ר"י אומר. אלא ר"י מפרש דברי הת"ק. דהא דפסל ת"ק בהורה הוראה או דרך. היינו רק בשעמד. והא דמכשיר ת"ק בשהרג נחש וכו' לצורך שאיבה. היינו רק בשלא עמד:
+
+
+###### Boaz on Mishnah Parah 7:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/7:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/7:5)
+
+
+כך נ"ל. וכך פי' נמי הגאון רב"א זצוק"ל. ואילה"ק מ"ש ממלא לו ולחטאת. דכשמילא של חטאת תחלה פסול. אף דהיתה כוונתו כך כדי שיכול לישא של חטאת כנגדו. דהו"ל כהתנו הכי. אפ"ה לא פליג התם ר' יוסי ונפסלו המי חטאת מדהו"ל גורם דגורם [וכלעיל מ"ה]. וכ"ש הכא דהו"ל למחשבי' כגורם דגורם. י"ל התם אף שהתכוון ששואב השתא את שלו כדי לנשאה לעומת המי חטאת. עכ"פ הרי כבר היה יכול לשאוב את שלו תחלה. ולא יפסיק בשאיבתה בין מלוי לקידוש המי חטאת. ולהכי כשלא עשה כן נפסלו. משא"כ הכא הרי לא היה יודע קודם שאיבת מימיו שהגבהת דלי חבירו או נטילת קוצו מעכב הגבהת דלי החטאת של עצמו. עד שאמר לו חבירו כן אחר ששאבו שניהן מימיהן. ואף גם אם התנו כן יחד קודם שאיבתן. עכ"פ לא היו יכולים להגביה שניהן זל"ז עד אחר ששאבו שניהן. אמנם ק"ל מ"ש הכא ממלא לי ואקדש לך דשניהן פסולין [וכמ"ח]. וכי ס"ד דלהוי כסתם ואח"כ מחלוקת דאין הלכה כסתם [יבמות מב"ב] והרי אנן קי"ל כהך סתמא דמשנה ד'. ואת"ל התם אע"ג ששניהן התנו כך. עכ"פ היה יכול כל א' לעשות המעשה של עצמו ולא של חבירו. לפיכך לא מחשב המעשה שעשה לחבירו כאילו יש בו צורך מימיו. אבל הכא לא היה יכול כל א' להגביה דלי של עצמו על כתיפו. אי משום כובד המשא של דלי. אי משום הקוץ. ולהכי מחשב המעשה שעשה לחבירו כאילו יש בו צורך הבאת מימיו. ליתא דהרי התם והכא סתמא קתני. דהתם סתמא משמע אף שהיה לכל א' מניעה מלעשות מעשה שבמימי עצמו. אפ"ה שניהן פסולין. וסתמא דהכא משמע אף שהיה יכול כל א' להגבי' דלי שלו אף כשלא יעזור לו חבירו. ואעפ"כ התנה עם חבירו כך. כדי להקל לו המעשה של ההגבהה. אפ"ה מדהתנו שניהן שניהן כשרין. וי"ל התם מלוי וקידוש הם דברים עקריים למי חטאת. שא"א בלעדן. לפיכך לא מחשב כל א' טפל למי חטאת של חבירו. דנימא שיהי' זה או זה כאילו הוא דבר הנטפל לצורך המי חטאת של חבירו וכדאמרינן [זבחים דג"א] דמינה מחריב בה. אבל הכא הגבהת הדלי ונטילת הקוץ אינו דבר המוכרח בכל מי חטאת. לפיכך מחשב שפיר מלאכה זו שעשה לחברו כטפל למי חטאת של עצמו. וכאילו המלאכה שעשה לחבירו נצרך הוא למי חטאת של עצמו. ולא חשיב הפסק. והר"ש והרא"ש והר"ב. כפי הנראה רצו להשתמר מהקושיות שהקשינו. ולכן פירשו דאם התנו ביניהן דקאמר ר' יוסי. היינו שאמר כל א' לחבירו. בשעה שאעשה מלאכתך יהי' שלי ושלך ברשותך. וכוונת רבותינו שא"ל שיהי' אז חבירו שומר ב' הדליים. וזה תמוה. דמלבד דעיקר חסר מן הספר. דהעמדה ברשות לא נזכר כלל במשנתנו. קשה נמי א"כ האיך פליג ת"ק אהך. דהרי כשיש שומר להמים. לכ"ע מותר הממלא לעשות מלאכה [כרמב"ם פ"ח מפרה]. וביותר תמוה על הר"ב שכתב דאין הלכה כר' יוסי בזה. והרי קיימא לן כן. ודוחק לומר דלת"ק כיון דשומר ב' הדליים ביחד שמירת דלי של חבירו מחשב מלאכה בין מלוי מימיו לקידוש. ליתא דשמירה אינה מלאכה. ותו ל"ל הגבהה ונטילת קוץ דנקט. לפלגו בשמירת ב' דליים שלו ושל חבירו. וגם בל"ז קשה לחלק בין ב' דליים ששניהן שלו. דאמרינן שאפשר לשמרן וכמשנה ה'. ובא' שלו והב' של חבירו. נימא שא"א לשמרן:
+
+
+###### Boaz on Mishnah Parah 7:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/7:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/7:6)
+
+
+ומ"ש רתוי"ט דפריצה אינה מלאכה מדהוא מקלקל. ותמהני דמשמע מדבריו אלה דאפילו לא התכוון בפריצתו זו לתקן לו דרך להביא המים. ג"כ כשרים. ורק אדרבה מדהתכוון לעשות לו דרך. סד"א דנפסלים המים עי"ז. מדהוא מתקן עי"ז. ואפ"ה כשרים. מדעשה רק לצורך המים. וזה תמוה דאטו במלאכת שבת איירינן דכל מקלקל לא מחשב בשבת מלאכה והרי כל פסול מלאכה במים הוא רק משום היסח הדעת בשעת עסקו. וא"כ מה לי אם מסח דעתו משמירת המים ע"י תיקון או קלקול שום דבר. והרי בין כך וכך בשעה שעוסק בשום ענין מסיח דעתו משמירת המים. ואפשר דרבינו מדייק מדנקט תנא ע"מ לגדור. ולא נקט סתם הפורץ גדר. ש"מ דפריצה לחוד לא ס"ד שיחשב הפסק. אפילו לא התכוון לצורך המים. ורק מדהיה ע"מ לגדור ס"ד דפסול. קמ"ל דכשר. אמנם מה אעשה. והרי כל רבותינו לא פי' כן. דהרי כולם פה אחד דמתני' מיירי שפרץ כדי לעשות לו דרך. ואי כדברי רתוי"ט. ל"ל דנקט כדי לעשות לו דרך לפלוג וליתני בדידה. הפורץ כשר. מפני שהוא מקלקל. ואם ע"מ לגדור. פסול. אע"כ הא דנקט ע"מ לגדור לאו לרבותא דמתקן נקטי'. רק לאשמעינן דאף דהגידור ודאי אינו לצורך המילוי. אפ"ה לא מחשב כוונתו הפסק. ול"מ נ"ל עוד דהאי פורץ ע"מ לגדור הכא היינו כסותר ע"מ לבנות גבי שבת [כשבת דלא"ב]. דהיינו שבל"ז הי' דעתו לסתור הכותל ולחזור ולבנותה באופן אחר ממה שהיתה בתחלה. אי משום דהיא רעועה. או מטעם אחר. ולהכי סד"א דכיון דכוונתו ג"כ לסתור הכותל לצרכו כדי לחזור ולבנותה. להכי יהי' פירוץ זה הפסק. קמ"ל כיון דעכ"פ השתא מתכוון בפריצתו כדי לעשות לו דרך להביא מים. הו"ל מחשבתו בהפירוץ כזוז"ג ושרי. ולא עדיף מאכילה לעיל. שלא התנה התנא שיהיה תלוש ושיהיה לו כח לשאוב ולשאת מים רבים. משמע אף שכוונתו סתם לאכול. אפ"ה כיון שממילא יתחזק כחו לשאיבה שרי. א"כ מכ"ש שהתכוון בפירוש לעשות לעצמו דרך להביא מים. אע"ג שבל"ז ג"כ היה פורץ הגדר. אפ"ה שרי. ואילה"ק מלעיל [פ"ב ט"ו] דכשעשה מלאכה בפרה לצרכה ולצרכו פסול. די"ל דהתם שאני. דכתיב אשר לא עובד בה. מכל מקום. משא"כ הכא כל פסול מלאכה הוא משום היסח הדעת [כספרי שהבאנו לעיל כ"פ בפרקין. וזה דלא כרמב"ם פ"ז ה"ג מפרה]. א"כ כל שהתכוון במלאכתו גם לצורך המים. הרי לא הסיח דעתו מהמים וכשרים. והגאון רב"א זצוק"ל פירש ע"מ לגדור. ר"ל שלא הניחו חבירו לפרוץ הגדר. עד שקיבל ע"ע לחזור ולגדרו מיד. אף שבאמת גדרו מיד, כשר. דהגידור הוה צורך הפריצה. ושניהן צורך המלוי. אבל אם גדר מעצמו מבלי שהתנה עליו חבירו, פסול. עכלה"ט. וגם על זה אני תמה. דמ"ש מהגביהו זל"ז לעיל. דאע"ג דהתנו פסול לת"ק. דס"ל דגורם דגורם לא מחשב כמלאכה הצריכה למלוי זה. והרי אפילו מאן דס"ל דבר הגורם לממון כממון דמי. בגורם דגורם מודה דלאו כממון דמי [כשבועות לב"א]. וכ"כ כחולין [דטז"א] מחלקינן בין כח ראשון לכח שני. והיינו נמי לפע"ד מטעם גורם דגורם. וצ"ע. ובתוס' חדשים פי' רש"ח זצוקל"ל. דפורץ ע"מ לגדור. ר"ל שפרץ חתיכה מגדר זה. כדי לגדור חתיכה שפרץ לחזור ולבנותה במקום אחר. עכלה"ט. וא"כ קמ"ל דאע"ג דצריך לפריצה זו גם לצרכיו. אפ"ה כיון שמלאכתו הוא ג"כ לצורך המלוי כשר. וזה הפי' הוא קרוב לפירושנו הנ"ל. דר"ל פורץ ע"מ לגדור אותו גדר עצמו. ודו"ק. אמנם מה שהקשה רתוי"ט עוד דמ"ש הכא ממצניע חבית או כפאה ע"מ להוליך בה הקידוש דפסול. אף שבאמת לא הוליך בה עדיין הקידוש. וכלעיל [מ"ח]. ומ"ש הכא דאמרינן דבע"מ לחוד לא נפסל עד שגדר באמת. וי"ל דהחילוק הוא פשוט. דהתם עכ"פ ההצנעה והכפיי' בעצמן מלאכה הן. והן שלא לצורך המים. לא מחשבו הפסק בין מלוי לקידוש. ורק מחשבה עם מעשה ושניהן שלא לצורך המים פסלו:
+
+
+###### Boaz on Mishnah Parah 7:7
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/7:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/7:7)
+
+
+והר"ש והר"ב פירשו דמיירי שלקט תאנים ע"מ ליבשן לגרוגרת. ולאחר לקיטתן אכלן. אין מחשבתו לכבשן פוסלת המים. ותמוה מאד. דוודאי מחשבה לחוד אינה פוסלת. אבל מחשבה עם מעשה וודאי דפוסלים. והכא הרי מיד כשלקט ע"מ לקצות. הרי הו"ל מחשבה עם מעשה. ונפסלו המים מיד בשעת לקיטה. ומה מהני שחזר ונמלך לאכלן. והיותר תמוה דברי רתוי"ט בזה. שכ' דא"כ הול"ל הלוקט על מנת לקצות ואכלן. ודו"ק וצ"ע:
+
+
+###### Boaz on Mishnah Parah 7:8
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/7:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/7:8)
+
+
+ורב"א לדבריו הנ"ל. אוכל ע"מ לקצות. היינו שהתנה בעל התאנים שבשכר אכלו יקצה. לפיכך אפילו אם באמת קצה מיד. אפ"ה כשר המלוי. דגם הקצאתו מחשב צורך המלוי. אבל אם קצה מעצמו. דרך הכרת טובה. מבלי שהתנה בעל התאנים עמו כך, פסול. וכברישא בגדר. ולפי דברי רבינו ז"ל צ"ל דנקט פרץ ובנה לרבותא דרישא. אע"ג דבנין מלאכה שיש בה שהוי הוא. אפ"ה בהתנה כשר. ונקט אכילה לקצות. אע"ג דקצוי אין בה שהוי כל כך. אפ"ה לא התנה עליו. והקצה פסול:
+
+
+
+## Chapter 8
+
+###### Boaz on Mishnah Parah 8:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/8:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/8:1)
+
+
+כך פירשתי לשיטת הראב"ד [פי"ג מפרה]: אמנם הר"ב וכל שאר רבותינו ז"ל פירשו. דחיישי' שמא נפלו מים בעלמא על הסנדל. דאפילו היו המים טהורים. טמאין הן לחטאת [כפ"י מ"ב]. ואי"להק על זה. דל"ל שנפלו משקין על הסנדל. בל"ז הרי דורס כל היום בהן בשוק שיש שם מי שופכין וכדומה. ונטמאו לחטאת. י"ל אי משום הא הי' אפשר שינעל באותה שעה סנדלין חדשים. אבל אי"ל אי משום שופכין. הרי לא חזו למאכל אדם. ואין בהן טומאה דליתא. דזהו רק לענין שיקבלו טומאה. אבל שופכין כיון שכבר גזרו בהן טומאה [כמכשירין פ"ב מ"ג] לא פרח מנייהו טומאה עד שיפסלו מאכילת כלב [ועי' בכורות כג"א ורמב"ם]. אבל הראב"ד הקשה על פי' זה. דעד שניחוש למשקין. ניחוש שמא נגע הסנדל בשאר טומאות. ואם שי"ל דרק למשקין המצויין חששו. אבל לא לטומאות שאינן מצויין עכ"פ ק"ל א"כ כשטבל וטיהר הסנדל. יהי' מותר לנעלו ותו למה רק מהמקדש ואילך גזרו ולא בכל העוסקין בפרה ובאפרה ובמימה. ותו דאי מחשש משקין דעלמא קאמר תנא. הול"ל המקדש מי חטאת ונעל סנדל נפסלו. ואת"ל דרק לכתחלה חיישי' לנפילת משקין על הסנדל א"כ לא הול"ל שאם נפלו וכו'. אלא שמא נפלו משקין על הסנדל ותו ק' אי מחשש משקין דעלמא שנפלו על הסנדל. מה ארי' שלא ינעלם בשעה שמקדש. הרי אפילו רק לבשו אחר שטבל לחטאת וחזר ופשטו בשעה שמקדש. הרי כבר נטמא משעה שלבשו. ודוחק מאד לומר שזה באמת כוונת המשנה. אע"כ דרק לנפילת מי החטאת על הסנדל חיישי' לכתחילה. וה"ק שאם נפלו וכו' ור"ל שאם יתברר לו אח"כ שנפלו המשקין על סנדלו אחר שנתקדשו. נטמא הסנדל אבל בדיעבד שנעל הסנדל. כל שלא ראה שנפלו לא חיישי' שנפלו ולאו אדעתי':
+
+
+###### Boaz on Mishnah Parah 8:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/8:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/8:2)
+
+
+והרא"ש פי' דהא דקאמר אלא משקה. ר"ל אבל משקה שהוא וולד הטומאה מטמא כלים. וא"כ לדברי רבינו אלו צ"ל דמה דתני בתר הכי. נטמא משקה וכו'. פירושא דרישא הוא. ותני והדר מפרש. אולם הגם כי מלת אלא יתישב טפי יפה כדברי הרא"ש דקאי אמטמא מדנימא דקאי אנטמא עכ"פ יהי' דוחק קצת שלא נפרש אלא משקין שבמשנתנו כאלא משקין שבמשנה ו'. דהרי התם ודאי רק אנטמא קאי ודו"ק:
+
+
+###### Boaz on Mishnah Parah 8:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/8:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/8:3)
+
+
+כך הי' נראה פי' הרי זה אומר שבמשנה זו. שלא אמרו לנו רבותינו פירושו וכמדומה שסמכו א"ע. שאנו נמלים בכרם נבין דבר מתוך דבר ממה שפי' לנו הזה אומר במשניות הקודמין. אולם ק"ל לפ"ז. דא"כ כולה משנה שא"צ היא. דהיא היא כמשנה ה'. דהרי כל הפוסל תרומה דתני הכא היינו ממש כל ולד הטומאה מטמא משקין דתני התם. ולא חדית לן הכא אלא שהמשקין נעשין תחלה וזה תמוה. דוכי כעורה הי' בעיני התנא למנקט התם רק גם מלת תחלה. ולא הי' צריך למתני משנה יתירתא דגם חוץ מטבו"י דתני הכא שאין לו המשך כלל למטה בענין. דרק רצה להשמיענו הדין דטבו"י. דאף שהוא ג"כ ולד הטומאה. אפ"ה אין מטמא משקין רק פוסלן עכ"פ הרי בלתי חרצובות עקולי ופשורי ושפיר הוה אפשר למתני האי חוץ. ג"כ לעיל במשנה ה'. והי' מלמדנו דרך קצרה. מכל האמור הוכרע דעתי לומר. דה"ק תנא חוץ מטבו"י שאע"ג שפוסל תרומה אפ"ה אמ"ט משקה והרי זה אומר ר"ל הטבו"י אם הוא כלי. הוא אומר להמשקין שנטמא מהשני מטמאיך. דהיינו השני לא טמאני. דאיך יטמא שני להשני ואתה המשקין שנעשית תחלה תטמאני דהרי כשיגעו המשקין הללו בהכלי טבו"י. אף שלא הוסיף על טומאתו דהרי גם עתה לא נעשית הכלי מהמשקין רק שני. והרי גם קודם שנטמא מהמשקין. היתה הכלי טבו"י שני. עכ"פ הרי לא עדיף כלי טבו"י זה מכלי טהור ממש וצריך טבילה אחרת [רק שא"צ הער"ש] ולולא שלא נגעו בו המשקין תיכף כשהעריב שמשו. הי' מותר להשתמש בו תרומה בלי טבילה. ולפ"ז חידוש גדול משמיענו תנא במשנה זו. דטבו"י א"א שנטמא משקין טהור. ואפ"ה משקין טמאים יטמאו להטבול יום אף שהוא כבר טמא כמותה טומאה שיטמאוהו המשקין השתא ודו"ק. וזה כפתר ופרח ת"ל:
+
+
+###### Boaz on Mishnah Parah 8:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/8:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/8:4)
+
+
+וכך השיב נמי בתשובת הרא"ש לענין ברכת הים הגדול. ודלא כרב"י [א"ח רכ"ח ס"א]. ונ"ל עוד דהכא והתם לא אתא לאפוקי רק שאר ימים קטנים שאינן מחוברין כלל לים אוקינוס. כים כנרת. וים המלח. וים כספי וכדומה. אבל ים הגדול שבמערב א"י. וים פרס. וים המזרחי. וים הצפוני וכדומה. שכולן מעורין לאוקינוס. והן רק חלק ממנו. כולן דינן כים אוקינוס דהרי רמג"א כ' בשם תה"ד דהים המקיף אנגלעטעריא דינו כאוקינוס. והרי ידוע שהים ההוא הוא מקצוע וחלק מאוקינוס:
+
+
+###### Boaz on Mishnah Parah 8:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/8:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/8:5)
+
+
+וא"ת א"כ למה פליגי לעיל בים הגדול ובשאר ימים תיפוק ליה דפסולים מדכל הימים מלוחים הם. תי' רכ"מ [פ"ו מפרה הי"ב] מדיש מקום בים שהמים מתוקים ודוחק. ועוד תי' דהכא רק במים שאי אפשר להסיר מליחתן משא"כ מימי הים אפשר לתקן מליחתן כידוע להפנים עכ"ל. אולם לחולדה כמוני ידוע שאין מים בעולם שא"א להסיר מליחתן ע"י מעשה אומן. והר"ש כאן תי' דדוקא בנקראים מים מלוחין פסולין מדיש להם שם לווי וכדאמרינן [זבחים כב"ב] מים ולא שיש בהם שם לווי. וק"ל א"כ באר אחאב ומערת פמייס [במי"א]. אמאי כשרין. והרי יש להם שם לווי. ואת"ל דהנך שאני דלא אשתני שמם קודם מתן תורה דהרי אחאב בתר הכי הוה ופמייס נמי הרי הוא דן. וכמ"ש הר"ב. ובשעת מתן תורה לא הי' עוד לדן נחלה וכל כה"ג לא מחשב שם לווי [כסוכה דף יג"א] עכ"פ ק' מירדן וירמוך דפסלינהו תנא משום מי תערובות ול"ל הך טעמא נימא מדיש להמים הללו שם לווי שקודם מתן תורה. ותו ק"ל דאי נימא כהר"ש דבכל דוכתא דאמרה תורה מים. היינו שאין להם שם אחר. רק שם מים סתם. א"כ יהיו כל הטמאין אסורים לטבול בכל הנהרות שבעולם. משום דלכולן יש שם פרטי. וי"ל דשם לווי שפסלתו תורה. היינו בנתלווה להשם שהזכירה תורה עוד שם תואר כגון אזוב. ולא אזוב כוחלי. ולא אזוב מדברי [כסוכה דיג"א] וכ"כ במים. ולא מים מנוחים. ולא פושרין. ובכל הנך השם לווי מודיע שהוא מין אחר מאותו שהזכירה תורה משא"כ ירדן וירמוך קרמיון ופגיון. אע"ג דנלוה להן שם מים ונקראים מי ירדן וכו'. עכ"פ הן כשאר מין מים. ורק נקראים גם בשם פרטי על מקום מהלכן. אין זה שם לווי. וכדאמרי' כה"ג [סוכה דיג"א] במרירא דאגמא דלא מחשב שם לווי. דרק מדמשתכחו באגמא נקראו כן. ואת"ל הרי מי כיור הוא מין מים כשאר מימות. ואפ"ה ממעט להו בזבחים מדהוה שם לווי והרי אף דמי כיור אינו שם פרטי עכ"פ אינו גם שם תואר. והוא מין מים כשאר מימות. וכי מי שנתנן לכיור יהי' כיור שם לווי להם. ומ"ש ממרירא דאגמא דמדמרמז למקום שנמצא לא נקרא שם לווי. ה"נ דמדמודיע רק דמשתכחו בכיור לא נקרא שם לווי. י"ל דכיור שאני דמדהוא קודש שהרי מימיו נפסלין בלינה [כתמיד פ"א מ"ד]. וא"כ מים שבתוכן אסור ליתנן בכלי חול [כמנחות ד"צ ע"א] להכי שפיר הו"ל כיור שם תואר ממש למים שבתוכו. משא"כ מים שבכלי אחר. או ששייכים לפלוני. אע"ג שמכונים על שמן. כגון מימי הקנקן או מימי פלוני. זה אינו שם תואר. שאינו אלא מודיע איה הם. ושל מי הן וכמרירתא דאגמא הנ"ל. ואעפ"כ קשה עלינו לומר כפי' הר"ש. שיהא סתמא דמשנתנו כדבי שמואל בזבחים הנ"ל. והרי לא קיי"ל כוותי' דשמואל. אלא כאידך ברייתא. דס"ל דאדרבה מלת מים מרבה כל מימות שבעולם [כרמב"ם פ"ו ממעק"ר]. אע"כ צ"ל דאע"ג דגבי אזוב ממעטינן כל שיש לו שם לווי [כנגעים פי"ד מ"ו]. היינו מדהוא מין אחר לגמרי. אלא שנקרא ג"כ בשם אזוב. אבל מים וכי משום שהן מלוחין או פושרין ומפני שמעורבין בהן בטבע חלקי מלח. מדנזלו בארץ מלוחה. או שנפשרו או נתחממו מדנזלו מתחתיות ארץ במקום אש תוקד. יהיו מין אחר. אלא כולהו מין מים הן ולא מקרו שם לווי. ולהכי כשרים להדחת הקרביים בקרבנות וה"נ הו"ל למכשרינהו למי חטאת. ול"מ הי' נ"ל דמלוחין ופושרין דפסולים במשנתנו היינו שנמלחו או נתחממו בידי אדם במחובר ופסולין מדאינן מים חיים דהיינו כפי שהן בטבע:
+
+
+###### Boaz on Mishnah Parah 8:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/8:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/8:6)
+
+
+וק' לפי' קמא דלמה העפרורית שבתוך המים חוצץ. מי גרע מדין טבילה. דכל שהוא רפוי אינו חוצץ [כרפ"ו דשבת]. והרי אין לך רפוי יותר ממעט פירורי עפר וקרטין שצפין תוך המים. ואת"ל דוקא בטבילה שאמרה תורה ורחץ בשרו במים. וכשיש חציצה דבוק' לא בא כל בשרו במים. הא כשחציצה רפויה. עיילו מיא תותייהו. ולהכי אינו חוצץ. משא"כ במלוי מי חטאת. התורה אמרה ונתן עליו מים חיים אל כלי. הרי שהקפידה תורה על שעת ביאת המים אל תוך הכלי שבאותה שעה לא תהיה שם חציצה בין המים להכלי. ולפיכך אע"ג שאח"כ עיילו מיא תותייהו דהעפרורית. אפ"ה כיון דבשעת ביאת המים לתוך הכלי. קרטי העפרורית מתוך כבדם מקדימין ושוקעין לשולי הכלי קודם להמים. עכ"פ ק' הרי המקדש בשוקת שטפי או ספוג בתוכו. שהמים שבשוקת כשרים [כפ"י מ"ג]. וק' והאיך אפשר זה. והרי הטפי והספוג חוצצין. לבין המים לשולי הכלי. ואם כי הספוג חלחולי מחלחל. והמים עוברים בו. עכ"פ קודם עברם. דהיינו בשעה שבאים לתוך הכלי. המים נופלין תחלה על הספוג וטפי עצמן. ואח"כ באים תחתיו. והו"ל חציצה בשעת ביאת המים לתוך הכלי. ואת"ל דהתם מיירי שמילא מים בשוקת ריקה ואח"כ הניח שם הספוג והטפי. ליתא דא"כ למה בנתערבו מים שבספוג עם מים שבשוקת, נפסלו. וכדקאמר התם. ואמאי. הרי גם מים שבספוג היו בתחלה בהשוקת ונתקבלו גם הם בכלי. וכי בשביל שבאו ביני ביני תוך הספוג שאינו כלי נפסלו. ואת"ל אע"ג שהמים המובלעים בספוג נתקבלו תחלה בכלי. עכ"פ כיון שבשעת הטלת האפר לתוך המים לא היו המים בהשוקת רק בתוך הספוג שמובלעים בו. ולא נתקדשו עם המים שבשוקת. ולהכי כשדוחק אח"כ הספוג ויתערבו מים כבתוכו עם מים שנתקדשו. הו"ל כמוסיף מים על מים מקודשים, שנפסלו. עכ"פ ק' דהרי הר"ב בפירוש כ' שם דמיירי שהיו הטפי והספוג בהשוקת בשעת מלוי. וק' והרי חצצו. וגם לטעם ב' שכתבו רבותינו. דלהכי מי אחו פסולין מדאינן שוטפין בזרם. ק' דא"כ אמאי באר אחאב כשר. והרי כל מי באר בעמדם יעמודו בלי זרם. ואפ"ה כשר מדיש לו מעיינות בתחתיתו. וא"כ למה נגרע מי אחו שגם הם בלתי ספק יש להן מעיינות. דאל"כ מימיהן מאין באו. וגם בל"ז פסולים. ואת"ל באר אחאב שאני דמדמימיו עמוקים בעצמן הו"ל כיש להם זרם ונקראים שפיר מים חיים. אבל מי אחו שממש קרקעיתו בולט. וה"ה שעל שטחו. יש מהן רק מעט כאן ומעט כאן. ורק מעורין יחד. להכי אף שיש מעיינות בתחתיתו לא מקרו מים חיים. ליתא דא"כ קשה לר' יוסי [מ"ח] דס"ל דמימי ים כזוחלין. ומטעם שכל הנחלים זוחלין אליהן. אף שהן אין זוחלין בגלוי להנחלים מחשבו כמחוברים לנחלים. כר"ש והר"ב. או משום שבכל שעה רוח מצוייה מזרימם אנה ואנה מחשבו כזוחלין. ואפ"ה גם לר' יוסי פסולין למי חטאת ולכל דבר שצריך מים חיים [כתוס' שבת דקט"א]. וק' ואמאי. ומה נשתנו מי הים מבאר אחאב. והרי גם בלי זחילתן עכ"פ עמוק עמוק טפי מבאר אחאב. ויש לו מעיינות תהום רבה בקרקעיתו. ולמה לא יכשרו למים חיים. וי"ל דמעיינות הים שאני ממעייני באר אחאב. דמעיינות הים אין מביעין לו בכל מים רטובים וחדשים כמעיינות הבאר. ואדרבה דרך המעיינות ההם המים הן שבים ללכת להנהרות. להכי לא סגי להו עומק המים לשווינהו מים חיים. עוד י"ל דלא לחנם נקט תנא רק באר אחאב. אלא דאתא לאפוקי הא שאר בארות באמת פסולים ומטעם שאין להם זרם. ובאר אחאב שאני שעשו לו בתחלה סלונות למטה. דאע"ג שאין הזרם נראה. כיון שמזרמין מימיו בתחתיתו סגי. אולם ל"מ היה נ"ל דפסול דמי אחו הוא. מדיש להן ריח מעופש מהעשבים שנרקבים בתוכו. ולהכי לא נקראים מים חיים:
+
+
+###### Boaz on Mishnah Parah 8:7
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/8:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/8:7)
+
+
+וא"ת א"כ צא והבא לך אף אתה מים חיים לקידוש. דהרי כל הנחלים הולכים אל הים. והים בעצמו הרי פסול הוא. והנהרות מעורבין עמו. דאי"ל דמדלא סגי בלא"ה. התורה התירה תערו' זה. ליתא. דא"כ נילף מינה דכל תערובות מים כשרים עם פסולים דכשר. ואף די"ל אין דנין אפשר משאי אפשר [יבמות דמו"א]. ושאני היכא דגלי קרא [פסחים עה"א]. עכ"פ הרי כבר כתבו תוס' [פסחים דכו"א ד"ה כתיב]. דהיכא דאיכא בהמלמד ב' מיעוטי. לא גמרי מינה אפילו במילתא דמסתבר למגמר חד מחברי'. והיכא דליכא רק חד מיעוטא. גמרי עכ"פ מילתא דמסתבר למיגמר. וא"כ ש"מ דהיכא דליכא שום מיעוטא. גמרינן אפילו מילתא דלא מסתבר [ועיין עוד תוס' חולין קא"ב ד"ה תלמוד. ובר"ן נדרים דפח"א]. וא"כ הכא דליכא מיעוטא גבי מים חיים הפשוטים נגמור מינה דכל מעורבין כשרים. וכ"ש דק' דאי נימא דתערובות מים חיים עם מים פסולים אסור רק מדרבנן. דמדאורייתא חד בתרי בטל. א"כ ק' הרי רט"ו [י"ד רסי' קט"ז] כ' דכל דבר שהתורה התירה בפירוש. אין כח ביד חכמים לאסרו. ואני בעניי מצאתי לו חבר לרבינו בזה. שכך כתבו ג"כ רבתוס' [חולין לו"ב ד"ה מתיב]. והגם שלא זכיתי להבין הך כללא. דהרי שופר ויבום וסדין בציצית ועוד כדומה הרבה מצינן שהתורה התירתן בפירוש. ואפ"ה יש כח ביד חכמים לעקור דבר מן התורה בשב ואל תעשה [כיבמות ד"צ]. וכ"כ בזרוע בשלה שהתירה תורה לבטל איסור לכתחלה ואפ"ה אסרוהו חכמים. ע"כ צריך לחלק. דשאני הנך דהחששא קרובה שיבוא לאיסור דאורייתא עי"ז. מיהו הכא מה חשש קרוב יש כאן שאם נכשיר לו מי הירדן שמעורבין עמו מים פסולין. יקח נמי מים שכולן פסולין. דאם נגזור כן. נגזור בכל הנהרות. ואי"ל דאין הכי נמי ואין כשר למים חיים רק מעין יחידי שאינו הולך אל הים. ותערובתו שתחת הארץ עם הים ע"י המעיינות. לא מחשב תערובות. דאדרבה מתהלוכת מי הים מתחת לארץ להנהרות. זהו חיותן שהצריכה תורה. ליתא דהרי ממשנה י' משמע דרק הנהרות שזכרן התנא פסולים. משא"כ אינך אף שהולכים ומתערבים עם הים כשרים. ואת"ל דהילוך הנהרות אל הים לא מחשב תערובות. כיון דרק הנהרות הולכות אל הים. והים אינו הולך בגלוי אל הנהרות. ולא גריעי הנהרות הכשרים ממערת פמייס שמחובר אל הירדן הפסול. ואפ"ה משום דפמייס הולך וזורם אל הירדן ולא הירדן אליו כשר. וה"נ מה"ט אין כאן חשש תערובות מים פסולין. עכ"פ ק' הרי אין גג על הנהרות. ולפעמים רבו נוטפין על הזוחלין. והיכא מצינן מים חיים ביומי ניסן שיש שם רבוי הפשרת שלגים [כנדרים דמע"ב]. ואף בשאר ימות השנה שלא רבו הנוטפין. עכ"פ לא ימלט שנפלו לשם טפות מועטים מגשמים ושופכין וכדומה. והרי בריש פרק דלקמן חזינן דאפילו טפה א' פסולה פוסלת למי חטאת. וא"כ מים חיים היכי משכח"ל. דאי"ל דהא דפסלינן תערובות טפה א' פסולה. היינו בנתערב בכלי שיש בו מי חטאת מכונסין. אבל בנהרות דרדיפי מיא. להכי בנתערב בהן פ"א טפה או טיפין פסולין. אמרינן הנך פסולין אזלו לעלמא והנך אחרינהו נינהו. דהאחרונים דוחפין הראשונים הפסולין. כדאשכחן כה"ג טובא [במקואות פ"א מ"ה. ופ"ג מ"ב. מכשירין פ"ב מ"ג ועוד בדוכתי טובא]. עכ"פ הרי לא מצינו בשום דוכתא שיהיה אסור לשאוב מי חטאת. או זב מלטבול בזמן גשמים בנהרות. וגם דוחק לומר שבזמן גשמים. היו משתמשין במעיינות שבמערות שאין שום חשש תערובות מי גשמים. ואת"ל דהא דפסלינן אפילו תערובות טפה א' פסולה דהיינו ודאי מדרבנן משום חומר מי חטאת. דהרי מדאורייתא חד בתרי בטל. וכדאמרן. מיהו זהו רק בנתערב בתלוש כשכבר נשאבו המים לקידוש. משא"כ הכא בטפות גשמים שנתערבו בנהרות. במחובר. הו"ל כנתבטלו בזמן היתר קודם שייחד המים לקידוש. ואע"ג דאדרבה במחובר לא שייך ביטול [כרש"י גיטין נד"ב ד"ה דאתו]. נ"ל דזה דוקא בדבר שנח במקומו. ומטעם קבוע. אבל הכא מים מינד ניידי ושפיר שייך בהו ביטול. ולהכי דוקא בשנתערבו פסולין בכשרים שוה בשוה. כמימי ירדן. פסולים. והרי גם לענין המבטל איסור לכתחלה מחלקינן בכה"ג [כרטו"ז א"ח תמ"ז סק"ה] דכל שנתבטל בזמן היתר. תו אין על האיסור שם ביטול כלל. רק הו"ל כאילו אין האיסור עוד בעולם. עכ"פ ק' מ"ש מנדרים דאמרינן [בכורות נה"ב] דהנודר מפרם אסור בכל מימות שבעולם. מדכולן מעורבין עמו ע"י סולמי דצור. והיינו קנוקנות המעיינות שתחת הקרקע. וא"כ ה"נ הכא. כיון דמי הים פסולין. והם שבין ללכת תחת הקרקע לתוך הנהרות. לפסלו הכל. י"ל הכא בפירוש אמר' תורה מים חיים. דהיינו מי הים בעצמן שהוחיו והוכשרו בזחילתן בהמעיינות ההן. שבאו להנהרות בתחתית הארץ מהים לשם. הוא מקום הכשירן וחיותם. משא"כ נדר. שנדר ממים הללו. אף שהלכו אלף פרסאות תחת הקרקע. הרי הם הם ובאיסורייהו קיימו:
+
+
+###### Boaz on Mishnah Parah 8:8
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/8:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/8:8)
+
+
+כך כ' רתוי"ט. ולא הבנתי דעכ"פ לפמ"ש רש"י ותוס' והר"ש. דמי בצעין פסולין. מדמעורב בהן עפר שחוצץ בין המים להכלי. וכלעיל ל"ט. א"כ מ"ש הכא מהתם. דמה לי בטבע או שלא בטבע. עכ"פ העפר חוצץ הוא. אע"כ צ"ל כאידך טעמא. דמדאין מי בצעין רדופין, פסולין. או כהטעם האחר שכתבנו מדמעופשין קצת מרקבובי העשבים שם. אינן נקראים מים חיים. ואפשר דלרתוי"ט דעפר שבמי אחו הן בריות המים דדינן כמים ואין חוצצין [כמקואות פ"ו מ"ז]:
+
+
+
+## Chapter 9
+
+###### Boaz on Mishnah Parah 9:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:1)
+
+
+ונ"ל דלפ"ז לר"א רק פעם ראשון צריך להזה ב' הזאות וגם סגי בשישפוך כדי הזיאה א' לאיבוד אבל אי הוה ס"ל לר"א אין בילה. ואפ"ה כשיזה ב' הזאות נטהר משום דא' מהן ודאי כשר וכס"ד דש"ס [זבחים ד"פ ע"א] א"כ בכל פעם שיזה מהמים צריך שיזה ב' הזאות. דדלמא כל הזאות הראשונות כשרות היו וגם לא מהני שישפוך לאיבוד הזאה א': וא"ת לפי הס"ד דש"ס אע"ג דס"ל אין בילה. הרי מדאורייתא ברובא בטיל. ורק מדרבנן משום חומר מי חטאת לא בטל. הרי בדרבנן אמרי' שאני אומר [כפסחים ד"י ע"א] ונימא שאותה שהשליך לאיבוד טפת מים הפסולים הי' ואידך לתכשרו: י"ל משום חומר מי חטאת. גם שאני אומר לא אמרי'. וא"ת עכ"פ בין דס"ל יש בילה או אין בילה. היכי מכשיר ליה ר"א בב' הזאות. הרי יש לחוש דלימא ב' ההזאות כשרות. ונמצא נושא ההזאה שנייה שלא לצורך הזאה ונטמא ומטמא בגדים וכלים בשעה שהוזה. י"ל אין ה"נ והרי בל"ז טובל א"ע ובגדיו וכליו אחר שהוזה:
+
+
+###### Boaz on Mishnah Parah 9:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:2)
+
+
+ורב"ע תוס' [חולין דט"ב ד"ה אם] כ'. דלהכי לא בטל ברוב. מדס"ל דבלח בלח יש בילה. ונמצא שבכל הזאה מעורב קצת ממים הפסולין אע"ג דקיי"ל הזאה א"צ שיעור [כרמב"ם בפי"ב מפרה]. עכ"פ הנ"מ כשהן בעינא אבל בתערובות לא [כזבחים דצ"ג]. ונ"ל עוד דאפי' נימא דס"ל לר"א דכל המתבטל ברוב נהפך האיסור להיתר. א"כ יש שפיר בכל הזאה כשיעור. י"ל דה"מ בכל תערובות איסור בהיתר. אבל במידי דצריך שיעור. ואין כאן מהתערובות אלא כשיעור. אי נימא דהנתבטל כליתא. א"כ אין כאן כשיעור. וחילי מדאמרי' [זבחים עח"א] דפגול נותר וטמא שבללן זב"ז ואכלן פטור והיינו בהי' רק כזית בכל א' ולא אמרי' דמיעוט של כל א' שנתערב בחבירו. לצטרף להשלים שיעורו משום דבכל התורה אין היתר מצטרף לאיסור לבר מקדשים כשרים [כפסחים מה"א] ועכ"פ ק' דנימא דמיעוטו של כל א' שנתערב בחבירו נתבטל ונתהווה כחבירו. ע"כ דאין לומר כן מדצריך שיעור לחייב על כל א'. וא"כ אם זה בשיעור לחיוב כ"ש בשיעור לצאת. שלא מצינו שיתהפך בו הנתבטל להיות כמבטל [ועיי' בי"ד ק"ט וברמל"מ פ"ה מיסודי התורה בד"ה יש לחקור. ובפי"ד ממאכלות הי"ב] ודו"ק. וקיי"ל הכא כחכמים. והיינו משום דאע"ג דקיי"ל הזאה א"ל שיעור [כרמב"ם פ"י מפרה ה"ח] ורק בהכלי שטובל בו האזוב צריך שיהי' כדי לטבול בו ראשי גבעול האזוב [כיומא יד"א] והרי מדקיי"ל נמי יש בילה בלח. א"כ בכל הזאה והזאה שיוזה עליו מתערובות זה. יבוא משהו מהמים הכשרים על המוזה. י"ל דהא דהזאה א"צ שיעור היינו כשהיא בעינא. אבל כשהמשהו הוא בתערובות. אז כליתא דמי והרי גם ר"ש דס"ל כ"ש למכות מחלק בין כשהוא בעינא או כשהוא בתערובות [כתוס' מעילה דיח"א ד"ה תני] ואף לתוס' ע"ז [דסח"א] שדחו סברא א' י"ל דבחטאת דחמירא כ"ע מודו לחלק בין משהו בעינא למשהו בתערובות [וערכ"מ פ"ט מפרה ה"ח]:
+
+
+###### Boaz on Mishnah Parah 9:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:3)
+
+
+ויש לדקדק למה שני תנא בלישני'. דלעיל במים וטל נקט התנא לשון פסולים והכא במשקין שנתערבו נקט בלשון יערה ושצריך לנגב. והרי גם בהנך דלעיל ודאי דנמי צריך לנגב [כפ"ז מ"ח]. ונ"ל דבמלת משקין דנקט תנא הכא. כלל נמי מים וטל שהזכירם מקודם וכדומה רק דלעיל אשמעינן דין התערובות בעצמו שפסול להזיי' להכי נקט לשון פסולין אבל הכא אשמעינן דין הכלי כשרוצה לתת לתוכה מי חטאת. נקט לשון יערה וינגב. והא דחלקן לב' בבות היינו משום דכל משקין שהן מין בשאינו מינו עם מי חטאת. גם ר"א מודה דאין בילה. ופסולין לגמרי. ומה"ט נמי לא פליג ר"א ברוק לקמן משנה ג':
+
+
+###### Boaz on Mishnah Parah 9:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:4)
+
+
+ואע"ג דעכ"פ נשאר לחלוחית מהמשקין הפסולים בדופן הכלי. דהרי לא ניגב והוא יתערב אח"כ בהמים. י"ל כיון דמדאורייתא ברובא בטיל. ורק משום חומר המי חטאת החמירו בה. להכי לא גזרו רק בתערובות ממשות. ולא במשהו הדבוק בהכלי. ורק ברישא חיישי' שיהא נשאר ממשות המים. ומדאין בהן ממשות לא יהא ניכר. תדע דהרי גם ברישא כשינגב ישאר שם בלוע. ובפרט כשהיו המים הראשונים כבושים בהכלי. וכשיחזור ויתן לתוכן המים הכשרים זמן מרובה. יהי' הבלוע הישן נפלט לתוכן ושיהיה הבלוע ביני ביני נטל"פ [עי' י"ד ק"ה ברטו"ז סק"א] הרי לא שייך הכא. דגם דבר פגום שנתערב במי חטאת פוסלן אע"כ דרק בממשות גזרו בה רבנן:
+
+
+###### Boaz on Mishnah Parah 9:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:5)
+
+
+וכאן כ' הר"ש דהרי הא דלא כר"א. דס"ל לעיל [מ"א]. דיש תקנה בב' הזאות. ואו"אק א"א לומר כן. דהרי ר"א מסיים הכא אף העכבר וטפי הו"ל לרבינו לאקשויי לעיל מינה במשקין שנפלו לתוך המים ועי' מ"ש לתרץ זה לעיל סי' ז' ועי' עוד בסי' ו' לקמן:
+
+
+###### Boaz on Mishnah Parah 9:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:6)
+
+
+וא"ת האיך פסל הכא ר"א לגמרי. והרי במשנה א' ודאי נתערבו בם מים פסולים ואפ"ה מכשיר כשיזה מהתערובות ב' הזאות. וכ"ש הכא דרק ספק תערובות. י"ל היא הנותנת דהתם מדיודע שנתערב משהו להכי סגי בשיזה כל כך עד שידע שיש כדי הזאה מים כשרים חוץ מהמשהו הפסול. אבל הכא לא ידע כמה רוק רקקה העכבר. או כמה מים חזרו מפי'. עוי"ל דלר"א ה"נ קאמר דאף בעכבר צריך ב' הזאות:
+
+
+###### Boaz on Mishnah Parah 9:7
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:7)
+
+
+ואע"ג דלעיל [פ"ד מ"ג] ס"ל לר"א דאין מחשבה פוסלת בפרה. נ"ל דה"ט. משום דהתם משום מאי נפסלה. אי משום דמחשבה פוסלת בקדשים. הרי ר"א לטעמי' דס"ל דנפדית גם ע"ג מערכתה [כב"ק עז"ב] א"כ אין דינה כקדשים לפסול במחשבה. ואפילו בשחטה שלא לשמה כשרה [כפ"ד מ"א] ואי משום היסח הדעת דפוסל גם בה [כיומא מב"א] הרי הפרה שלימה לפניו. ועליי' הוא חושב. לא מסח דעתי' מנה במחשבה גרידא רק בעשה עם עסקה מלאכה אחרת ממש [כסוף פ"ד]. אבל הכא במים. בדבר קל מסח דעתי' משמירתן:
+
+
+###### Boaz on Mishnah Parah 9:8
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:8)
+
+
+וכך הי' נ"ל לכאורה פשוט. דכיון דנתבטל האפר מקלה ברוב. אפילו לכתחלה מותר לקדש בתערובות זה. דמ"ש מבאר שנפל לתוכו עפר דא"צ שימתין עד שתצל [כלעיל ספ"ח]. אף שיש לחלק קצת. אלא שהחמירו במי חטאת [כסי' לו]. אבל האיך יקילו בה מה"ט שלא תטמא. אלא דמהסוגיא דבכורות [דכג"א] משמע להדיא דמשנתנו מיירי בדין תערובות האפר בעצמו. דקאמר התם בפירוש דכשהרוב אפר מקלה. נהי דבמגע לא מטמא. עכ"פ במשא מיהו מטמא. והכי מוקי התם למשנתינו התם. ואי בנתקדשו כבר איירי. הרי כמו דפשיטא ליה דמטמא במשא. מדעכ"פ נשא הטומאה. ה"נ הו"ל להיות פשיטא ליה דלטמא במגע. מדעכ"פ נגע מי חטאת שנתקדשו: אע"כ דבהתערובות האפר עצמו מיירי. ולא מטמא במגע. דלמא לא נגע בגרגרי האפר פרה וכך כתב רש"י התם בפירוש. ורק מ"ש רש"י התם דביומא [דיד"א] אמרי' דגם אפר חטאת מטמא במשא בקשתי ולא מצאתי שם ביומא שום רמז מזה: ואדרבה מלעיל [פ"ד מ"ד] משמע דדוקא עד כנוס האפר מטמא בגדים. הא אח"כ לא. ואף די"ל דהיינו רק המתעסק שלא נגע ולא נשא. הרי הרמב"ם כתב בפירוש [פ"ה מפרה ה"ד] דמשנעשה אפר אפילו במגע אמ"ט. מכ"ש בנשאו. עוד מ"ש מפרים הנשרפין [זבחים דפ"ג] זהו בנין אב לכל הנשרפין שיהיו מטמאין בגדים עד שיעשו אפר וצ"ע: מיהו יהי' כרש"י או כרמב"ם. עכ"פ מוכח מכאן דלענין טומאה לא אמרי' דכשנתבטל ברוב הו"ל הנתבטל כאילו אינו בעולם אלא די"ל דזהו דוקא ביבש ביבש שנתערב [ועי' לעיל סי' ד'. ולקמן סי' ל"ו ודו"ק]:
+
+
+###### Boaz on Mishnah Parah 9:9
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:9](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:9)
+
+
+וא"ת כיון דאף כשהרוב אפר פרה אפ"ה פסול להזאה. א"כ היאך קאמר ברישא דיטמא. דמשמע ככל מי חטאת דמטמא במגע ובמשא שלא לצורך הזאה והרי במשנה ח' אמרי' דכשנפסלו שוב אין דינן כמי חטאת ומטמאים רק במגע ורק לתרומה. ודוחק לומר דלטמא דקאמר ברישא היינו רק במגע ורק לענין תרומה דהרי סתמא קתני: ואי"ל דהא דאמרי' דבנפסלו פרחה טומאה מנייהו. זהו רק בנפסלו מדאורייתא. וכגון שלא נשמרו כראוי וכדומה משא"כ הכא כשהרוב אפר פרה דמדאורייתא הרי בטל מקלה ברוב. ולא נפסלו המים אין כח ביד חכמים רק להחמיר בהו. לומר שפסולים להזיי' אבל לא להקל בהו ולומר שלא יטמאו במגע ובמשא: ליתא דהרי גם כשהמקלה הוא ברוב אמרי' [בכורות כג"א] נהי דבמגע לא מטמא במשא מיהו מטמא ואמאי הרי מדנתבטל האפר ברוב הו"ל המים שנתנו בהן. כאפר בעלמא שנתן להמים: ולכאורה הי' נראה דהא דקאמרי' במ"ח דכשנפסלו המי חטאת פרח טומאה מנייהו. היינו בשנפסלו כל המים. וכגון שנשתנה מראיתן וכדומה משא"כ כשהפסול הוא משום תערובות. כיון שעכ"פ יש בהתערובות גם מים כשרים. עדיין מטמאים כשאר מי חטאת. אבל הרי הרמב"ם [פט"ו מפרה] כ' דגם בשתה מהן בע"ח. ג"כ שוב אין מטמאים כשאר מי חטאת. והרי בכה"ג כל עיקר פסולין רק משום תערובות רוק הוא. ואפ"ה פרח טומאה מי חטאת מנייהו: אלא נ"ל דהא דתנינן דכשנפסלו המים פרחה טומאה מנייהו. היינו רק כדנקט תנא שהפסול הוא בהמים. ולא מבעיא כשנפסלו כל המים כגון שנשתנה מראיתן. אלא אפילו כשנפסלו ע"י תערובות מים פסולים. ואפילו כששתה מהן בע"ח שאין לחוש רק לתערובות רוק שהוא רק מעט. והרוב הם מים כשרין. ונמצא שלא נפסלו רק מדרבנן ומדאורייתא כולי מים כשרין הם. אפ"ה כיון דקיי"ל דבלח בלח יש בילה [כזבחים ד"פ ע"א]. א"כ בכל טפה וטפה מעורב בו מים פסולים. ולא קרינן ביה והנוגע במי נדה. דמשמע רק כשהן בלי תערובות להכי אף כשנתערב בהן רק מעט מים פסולים. דמדאורייתא כשרין להזאה. אפ"ה לא פסלי במגע. רק לענין תרומה ומשום חומרא בעלמא: אבל הכא שכל פסולן הוא מחמת תערובת האפר. דהו"ל תערובת יבש ביבש. להכי אף שאפר מקלה הוא הרוב. עכ"פ כיון שיש כאן אפר כשר כשיעור לקדש כל המים. להכי נהי דבמגע לא מטמא. עכ"פ במשא מיהו מטמא [כבכורות כג"א]. וכשהרוב אפר פרה. דמדאורייתא כל המים כשרים להזאה. לפיכך גם במגע מטמאי ככל מי חטאת כשרים: ובזה נ"ל ליישב נמי מה דאמרי' התוספתא דמכילתין [פ"ח] בנתערב מים בעלמא במי חטאת. אם הרוב מי חטאת מטמאין במשא. ואם הרוב משאר מים אמ"ט במשא. מחצה על מחצה. אמ"ט במשא. בין כך ובין כך אין מקדשין בהן. עכ"ל. וכלשון זה הביא הרמב"ם [בפט"ו מפרה פ"ד]: ולכאורה הי' נראה דהא דלא הביא התוספתא והרמב"ם דין מגע שבתערובות זה היינו משום דבכל מי חטאת אפילו כשהן בעין לא שייך מגע בלי היסט [כתוספתא פ"ק דזבים ורמב"ם פ"ו מאהט"ו וכך כתב גם רב"א זצוק"ל כלים פ"א מ"ב]. והרי כל היסט היינו משא. והרי משא כבר נקט לה התוספתא והרמב"ם: ואי"ל עכ"פ שייך גבי מי חטאת מגע בלי היסט כשקרשו המים [כר' קורקס שהביא רכ"מ פ"ו מאהט"ו]: י"ל דא"כ יהא דין קרח קרוש הזה כאוכל שנגע במי חטאת בשעה שהתחיל להקרש. ואין על הקרח רק דין ראשון [כטהרות רפ"ג]. והאיך יטמא אדם במגע. א"כ להכי לא נקט התוספתא שהתערובות יטמא במגע. מדא"א בשום אופן יטמא במגע: אלא דק' לפ"ז דהרי בסוגיא דבכורות [כג"א] אמרי' בפירוש דמטמא דקאמר תנא דמשנתינו היינו גם במגע והרי לרמב"ם [ספ"ה מפרה] כל אפר פרה אחר שאספו אפילו הוא בעינו אין בו שום טומאה כלל א"כ על כרחיך דהא דקאמר תנא דכשהרוב אפר פרה מטמא במגע. היינו רק בשקידש התערובות במים וק' הרי לפי דברינו הנ"ל לא שייך טומאת מגע כלל במים. אע"כ דנהי דבאדם לא שייך במי חטאת מגע בלי היסט. עכ"פ שייך גבייהו מגע בלי היסט. כשנגעו המי חטאת בכלים ואוכלין. דהרי הנך אין נטמאין בהסיטו או נשאו למי חטאת [כתוספתא פ"ה דזבים]. וא"כ הדרא קושיתינו לדוכתא דלמא גם התוספתא [פ"ח דפרה] וגם הרמב"ם בדין מי חטאת שנתערבו לא הביא האיך יהי' דינן בטומאת מגע כיון דנ"מ טובא בשנגע התערובות בכלים ואוכלין: אע"כ מה דשייר תנא במתני' מפרש לה תנא דברייתא דהרי במשנה ח' בפרקין לא נקט בהתערובות רק דין מגען. דאפילו כשהרוב מי חטאת ומיעוט מים פסולין כגון ששתה מהן בע"ח. אפ"ה אמ"ט במגע ואילו האיך דינן במשא לא נקט כלל. וזה מפרש בתוספתא דכשהרוב מי חטאת. נהי דמדיש בילה בלח בלח אמ"ט במגע עכ"פ כיון דהרוב מים כשרים ומדאורייתא כשרין להזאה. והרי כשנשא כל התערובות. נשא שיעור הזאה. לפיכך נטמא כשנשאן. אולם כשהרוב מים דעלמא. אע"ג דיש בכל התערובות מים כשרים כשיעור הזאה. אפ"ה כיון שנתבטלו ברוב כליתנהו דמי. ואפילו במשא אמ"ט [וה"ה במחצה על מחצה דהו"ל כרוב] וכ"ש כשנפסלו כל המים ע"י שנשתנה מראיתן. דגם במשא אינו מטמא מדלא גרע מרוב פסולין: אבל אפר שנתערב. אפילו כשהרוב מקלה. אפ"ה רק בלח בלח אמרי' דכשנתבטל כשר כליתא דמי. אבל לא בתערובות יבש ביבש [ועי' בי"ד סי' צ"ט ש"ך שם סקכ"א]. להכי בכה"ג אמרי' נהי דבמגע לא מטמא במשא מיהו מטמא [וכבכורות כג"א. ועי' ברכ"מ פט"ו מפרה ה"ד]:
+
+
+###### Boaz on Mishnah Parah 9:10
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:10](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:10)
+
+
+והר"ב פי' דר"א לטעמי' דס"ל הזאה א"צ שיעור [וכמ"א]. וא"א דליכא פורתא מאפר פרה. עכלה"ט: ולזה נוטין גם דברי הר"ש והרא"ש. ומזה הלשון של רבותינו משמע שפירשו מלת כולן דנקט ר"א. לאו דצריך שיקדש עם כל התערובות. דא"כ מה זה שכ' הר"ב דא"א דליכא פורתא מאפר חטאת והרי עם כל התערובות קידש ואי"ל דכוונת הר"ב דא"א שיהי' פורתא מהאפר כשר תוך ההזאה שיזה. ליתא דהיכא מצינו שצריך שיהי' פורתא מהאפר פרה תוך ההזאה אלא כיון שקידש המים. אפילו הזה אח"כ ממים הצלולים שנתקדשו סגי. אע"כ דס"ל להר"ב דמ"ש ר"א מקדש בכולן. ר"ל בין שהתערובות מרוב אפר פרה. או מרוב אפר מקלה מותר לקדש בהן. וא"צ לקדש עם כל התערובות. דא"א דליכא פורתא מהאפר חטאת בתוך האפר שיקדש בו: וזה תמוה דאפילו נימא דגם ביבש ביבש יש בילה. ויהי' במה שיתן לתוך המים פורתא מהאפר פרה. מה מהני הך פורתא. הרי קי"ל דצריך שיתן כל כך אפר בכדי שיראה על פני המים. ורק לר"ש דדריש ק"ו מסוטה. אינו מעכב בדיעבד [כסוטה טז"ב]. אבל קי"ל כרבנן דמעכב שיעורו. דאליעזר וחוקה כתיב בה [כיומא מב"א]. ותו שמעתי ולא אבין מ"ש רבינו דס"ל לר"א דהזאה א"צ שיעור. מזה ענין לכאן בתערובות אפר והרי סברת שיעור או בלתי שיעור לא שייך. רק בנתערבו מים כשרים ופסולין. דבכה"ג יש לחוש שמא בההזאה כשיעור שיזה. יהי' שם טפה מהמים הפסולים. על זה שייך שפיר לומר דכיון דהזאה א"צ שיעור ביחד לפיכך אפילו יש שם טיפה פסולה לית לן בה. אבל הכא כיון דלסברת הר"ב סגי בדיעבד כשקידש בפורתא אפר פרה. א"כ נתקדשו כל המים ויש שפיר כשיעור הזאה בהאזוב. ותמהני מאוד גם על רתוי"ט שרגיל הוא לחטוט אחר דברי רבינו הר"ב. והכא אמאי שתיק רב. וצ"ע:
+
+
+###### Boaz on Mishnah Parah 9:11
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:11](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:11)
+
+
+ועוד נ"ל דזהו דוקא בשנגע במי חטאת שכבר היו טמאים. אבל טמא שנגע בגופו במי חטאת טהורים אף שנטמאו השתא מנגיעתו וגם היא נגע בהן רק בגופו. אפ"ה נטמא גופו ככל נוגע במי חטאת טהורים. ולא אמרינן כיון דנטמאו בנגיעתו. הו"ל כנגע במי חטאת טמאים בגופו דלא נטמא גופו. די"ל דבכה"ג טומאת הבגדים וטומאת המים באים כאחד. אולם טעם דברינו. מדלא חילק הכתוב בנוגע במי חטאת טהורים בין שיהי' הנוגע טהור או טמא. ודוגמת זה כתב רש"י ביבמות (ד"צ ע"א) באוכל קדשים בטומאת הגוף דחייב כרת מדלא חילק הכתוב בין שהיה הבשר טהור או טמא. יש בו דין חיוב טומאת הגוף:
+
+
+###### Boaz on Mishnah Parah 9:12
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:12](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/9:12)
+
+
+ומכאן מוכח לכאורה דאפר פרה אחר שכנסם במקום שרפתה. קודם שיתנם למים מקודשים אמ"ט כלל להנוגע והנושאו. דהרי הכא לא נעשה עדיין מצותו של האפר. ורשאי לנגבו ולקדש בו מים מקודשים. וא"כ למה לא יטמא במגע ובמשא כשאר אפר (וע' פ"ו י"ג) אע"כ דאפר קודם שקדשו בו מים אמ"ט במגע ובמשא. וע' לעיל ל"ה:
+
+
+
+## Chapter 10
+
+###### Boaz on Mishnah Parah 10:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:1)
+
+
+והר"ש והר"ב נושא כליו. כתבו דמיירי בכלי הטהור לתרומה. משמע אבל הטהור לקודש לא. ואחמכ"ר הרי משנה שלימה שנינו [חגיגה פ"ב מ"ו] דבגדי אוכלי קודש מדרס לחטאת. ומנ"ל לחלק בין בגדי אוכלי קודש דחיישינן שישבה עליהן אשתו נדה לכר וכסת של קודש שאין מצויין בבית החול:
+
+
+###### Boaz on Mishnah Parah 10:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:2)
+
+
+ונ"ל דאצ"ל שכבת זרעו דמטמא בהיסט. דבש"ז אין הטעם דמטמא בהיסט מדבא מאדם שאינו טהור לחטאת. רק מדהוא עצמו אה"ט. ומשתמע טפי מסיפא. דקתני דכלי שנטמא במת. דמטמא לחטאת כמדרס. וכן הרמב"ם [פ"ג מפרה ה"ח]. כלל ש"ז בהדי דיני טמא מת. ולא שם בהלכה ז'. בהדי אדם שאינו טהור לחטאת. אמנם גם כאן כתבו הר"ש והר"ב דמיירי רק באדם הטהור. לתרומה דוקא. אבל סתמא דמשנתנו דמדמה אדם לכלים לא משמע כן. דהרי כבר הוכחנו בכלי. דאפילו טהור לקודש מדף הוא לחטאת. ואף לבתר מ"ש תוס' [חולין לה"ב ונדה לד"א] דרק בבגדי ע"ה גזרו שידונו כשל זב לענין חולין טהורים. משא"כ בגוף ע"ה עצמו לא גזרו שיהיה כזב לטמא במשא. מדהו"ל גזירה שאין רוב הצבור יכולין לעמוד בו. מדרוב הפועלים ונושאי משא ע"ה היו. ואפ"ה גזרו במגעו מדיכולין ליזהר שלא יגע בטהרות בלי הפסק דבר. וגם רתוי"ט [ספ"ב דחגיגה] קבע בה מסמרות. שכ' דמדנקט תנא בגדי ע"ה מדרס לפרושים. משמע דוקא בגדיו. הא הע"ה לא. וא"כ מה דתני נמי התם בגדי אוכלי תרומה וכו'. בגדי אוכלי קודש מדרס לחטאת. נמי נידק לה הכי. דהא האדם האוכל קודש גופי' אינו כזב. ואפ"ה לפע"ד אין בכל זה בכדי להכריע. דנימא דאוכלי קודש גופייהו לא יהיו כזבים. משום דק' מכדי דכל עיקר טעמא דלא גזרינן בגוף ע"ה שיהיה דינו כזב. היינו רק מדאין רוב הצבור יכולין לעמוד בו. א"כ מה אהני לן הר"ש והר"ב דאוקמה למתני' דקאמר דאדם הוה כמדרס לגבי חטאת דמיירי באדם הטהור לתרומה. הרי בטהור לתרומה נמי נימא האי טעמא שאין רוב הצבור יכולין לעמוד בו. אע"כ דדוקא בגוף ע"ה ולגבי חולין טהורים דשכיחי. שייך האי טעמא. אבל אוכלי תרומה. שרובן כהנים הן. ולגבי חטאת שאינה מצויה כל כך ביד כל אדם. וגם בל"ז כל בני אדם מופרשין ומוזהרין ממנה. שפיר יכולין לעמוד בגזירה זו בה. שיהי' גם גוף אוכלי תרומה או קודש כמדרס לחטאת. ואי משום דיוקא דרתוי"ט דמדנקט שם בחגיגה בכל חד בגדי בגדי. ש"מ דהן עצמן לא. ל"מ הי' נ"ל. מדדיוק זה פשוט. ואפ"ה לא הסתייעו בו רבעתו"ס בחולין ונדה הנ"ל לסברתם. דעל הגוף של ע"ה לא גזרו. ש"מ דגם רבעתו"ס ס"ל דאין מדיוק זה ראי'. די"ל דלא לדיוקא נקט תנא בגדי בגדי. אלא לרבותא נקט הכי. מדסד"א דוקא בגוף ע"ה חיישינן שמא זב הוא ולאו אדעתי'. אבל במטפחתו. הרי יש בו ס"ס. שמא אינו זב. ושמא לא ישב על מטפחתו. ולהכי אף דגזרו על גופו שיהיה כזב. לא נגזר על מטפחתו שלא ראינוהו שלבשו. קמ"ל דאפ"ה דינו כמדרס. מדליכא גבי מטפחת רק חד ספיקא שמא ישבה עליו אשתו נדה. שדמיה מצויין בה [כנדה דו"א]. תדע דאלת"ה מה יענה רבינו הרמב"ם [פ"י ממשכב. ופי"ג מאהט"ו] דפסק דגם גוף ע"ה מטמא כזב. ולפי דבריו א"כ למה נקט משנתנו בגדי בגדי. אע"כ דגם רבינו ס"ל דנקט בגדי בגדי לרבותא. וכדאמרן. והן אמת שדברי הרמב"ם בזה תמוהין. דק' דידי' אדידי'. דהרי הוא בעצמו פסק [פי"ב ממשכב הי"ג] דגוף ע"ה אינו עושה משכב. ואם נדונו כזב למה לא יעשה משכב. ותו דגם הראי' שהביאו רבעתוס' ממשנה ערוכה [פ"ז דטהרות מ"ו] דגוף ע"ה אינו עושה מדרס. יתד הוא שלא תמוט. וחזקה כראי מוצק. שגוף ע"ה אינו עושה מדרס. אבל כל זה בשאר מילי. משא"כ לענין חטאת שמצינו שעשו בה כמה מעלות יתירות. עדיין לא שמענו שלא יהי' גם גוף אוכלי קודש כמדרס לגבה. והגם שאף רבינו הגדול הרמב"ם [בפי"ג מאהט"ו] ג"כ כתב כהר"ש והר"ב דגוף אוכלי קודש אינו כזב לחטאת. אבל נעלם מעינינו הכהות מאיזה מעין דלה דלו לנו רבותינו דין זה. והרי סתם משנתנו משמע. דכל אדם כל שאינו משומר לחטאת להדיא. הוה מדרס לחטאת: אבל בירושלמי [ספ"ב דחגיגה] יש פלוגתא בב' ברייתות בזה. אי נימא דגוף הטהור לקודש יהי' מדרס לחטאת או לאו והרי הברייתא הראשונה כפי שהגי' אותה הקרבן עדה שם ה"ג ב' לגינין א' של חטאת וא' של קודש או תרומה שנגעו זב"ז. שניהן טהורים. ורצה הירושלמי להסתעיי' מנה דגוף הטהור לקודש אינו מדרס לחטאת והרי הברייתא זו סותרת להדיא למשנה ערוכה בפרקין [מ"ו] דתני בפירוש הלגין של חטאת ושל קודש או תרומה שנגעו זב"ז של חטאת טמא וע"כ דסמא ברייתא מקמי מתני' א"כ י"ל דאידך ברייתא דמייתי הירושלמי דס"ל דגם גוף האדם האוכל קודש מדרס לחטאת. דוקא היא. וקיי"ל כוותה וא"כ כלו כליותי בחיקי איך נקטו כל רבותינו דלא כהלכתא וצ"ע: אולם לאשר אנכי תולעת ולא איש. דחילנא מברייתא המה רבותינו הקדושים לפרש להדיא שלא כדבריהן. ואימת מפגיע הארי על החולדה הדרה בעקרי הבתים. לכן פירשתי כלשון הרא"ש:
+
+
+###### Boaz on Mishnah Parah 10:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:3)
+
+
+ולכאורה הי' נראה דכל הנטמא במת קאמר. דהיינו אפי' כלי חרס. אף שכ"ח א"א שיהי' אהט"ו לעולם [כרמב"ם פ"ה מטו"מ ה"ו] אפ"ה מדהיא כלי טמא גזרי' בה אטו משכב הזב וכן הי' נראה מסתימת לשון הרמב"ם [פי"ז מפרה ה"ח] אבל א"א לומר כן. דא"כ ל"ל דנקט הראוי ליטמא טמא מת. נהי דלא נקט הראוי להיות אהט"ו. היינו מדבעי לאפוקי מדרס עכ"פ הו"ל למנקט כל הראוי להטמא באהט"ו: אע"כ משום דבכה"ג לא נעשה הכלי רק ראשון. ולא גזרו גבי' שיטמא בהיסט אטו אהט"ו דמדרס רק נקט שנטמא הכלי במת. דאז נעשה הכלי אהט"ו. דשפיר גזרי' גבה אטו שנטמא הכלי אהט"ו דמדרס: ואע"ג די"ל דמדנקט במשנה ב' דמדף. והיינו ולד דרבנן מטמא להטהור לחטאת במגעו. הא בהסיטו לא משמע לכאורה הא ולד דאורייתא מטמאו גם בהיסט. י"ל דקמ"ל רבותא דאף ולד דרבנן. מטמא עכ"פ במגע. אף דאין ולד אפי' דאורייתא מטמא לאדם וכלי: מיהו הטהור לחטאת שהסיט שרץ וש"ז או אחד משאר אהט"ו שאמ"ט במשא והיסט. אפ"ה לענין חטאת גזרו שנטמאו בהיסט וכן דרך התנא בכל מקום שמזכיר ט"מ כוונתו א' מאהט"ו [ועי' רפכ"ד מכלים] וכן מפורש בתוספתא דמכילתין [פ"ט] דכל אהט"ו דינו כך: רק מ"ש שם בתוספתא או בנבילה וכן הועתק בהר"ש ט"ס הוא דהרי נבילה מטמא לכל מילי בהיסט וא"כ האיך בהא נימא ר"א בתוספתא דהמסיטה טהור לחטאת:
+
+
+###### Boaz on Mishnah Parah 10:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:4)
+
+
+כך נלפע"ד: ולכאורה נראה שאין דברי מסכימין עם דברי רתיו"ט ד"ה שנגע. דמדברי רבינו נלמוד שכל מיני מדף שבמשנה א' מטמאו רק בנגע בהן בידיו ומדף דמשנה ב' מטמאי גם בנגע בהן בגופו ורבינו הנ"ל אף הוא הי' מתכוון לגמור דבר זה בכוונת רבינו הר"מ קורקס שמביאו רבכ"מ [פי"ג מפרה ה"ט] וקצת נוטין לזה כל דברי רבותינו מפרשי משנתינו. שכולן מתנבאין בסגנון א'. ואוקמוה למשנה ב' דמיירי במין מדף אחר מהמדף שבמשנה א' וק' ואמאי והרי גם מדף שבמשנה א' מטמא במגע אע"כ דס"ל דשאני מגע דהתם ממגע דהכא: ואני עני וגווע. תותרנא אנא וניטל ממני גם חוש הטעם. דלמה לענין משא והיסט. חמיר מדף דמשנה א' טפי ממשנה ב'. ולענין מגע בגופו יהי' חמיר מדף דמשנה ב' טפי ממדף דמשנה א': ותו קשה עלינו כתורמוס לומר דכלי הנטמא בטומאות מת שנזכר במשנה א'. אפילו יהי' רק ראשון. עכ"פ טמא הוא מדאורייתא ואפ"ה רק בנגע בו בידיו יטמא לענין חטאת ועליונו של זב. דמדאורייתא טהור גמיר הוא [מהראב"ד פ"ו ממשכב]. גם בנגע בו בגופו יטמא לחטאת אתמהה: ובל"ז ידי יד כהה מלהשתמש בסכינא חריפא כזו. למפסק הנך ב' משניות הסמוכים משולבים אשה אל אחותה. ואיך נחלק עלינו את השוין. ונאמר דבמדף שבמשנה ב' לא נכלל נמי מדף דמשנה א': אמנם לדברי הננס הגמוד שע"ג הענקים צופה אנכי כל דברי רבותינו מזוקקים דהא דאוקמוה למשנה ב' גם במדף שבעליונו של זב. היינו משום דבמשנה ב' נזכר רק מגע. ואילו הנך מדף דמשנה א' הרי מטמא גם במשא מיהו לענין מגע כולן שוין. לטמא בין בנגע בהן בידו או בגופו ורק בנגע בכלי הטהור לגמרי. אלא שלא נטהר לשם חטאת. והוא ג"כ אינו ראוי למדרס. זהו לבד שדינו כאוכלין ומשקין לקמן במתני'. דמטמאי רק בנגע בהן בידו. ולא בנגע בהן בגופו: וגם דברי רבינו ר"י קורקס ז"ל אפשר לכוונם כיון יפה בדברינו הנ"ל וגם דברי רתיו"ט אפשר לכוון לפי' זה:
+
+
+###### Boaz on Mishnah Parah 10:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:5)
+
+
+כך כ' רב"א זצוק"ל הכא בפירושו וכך נראה ג"כ מדברי הרמב"ם בחיבורו [הלכות פרה פי"ג ה"י]: ורכ"מ שם כ' דמ"ש הרמב"ם שם נגע בהן ברגלו טהורים. דוקא אאוכלין ומשקין טהורים קאי דאילו טמאים לא גרע מכלי שהוא ולד הטומאה. ואפ"ה מטמא לאדם בכל מגע אפילו שבגופו עכלה"ט: ואני עני וכואב לא זכיתי להבין. דהרי הרמב"ם שפתיו ברור מללו. דפתח ואמר בין טהורים ובין טמאים בנגען בידו טמא. ברגלו טהור. ולפי דברי רכ"מ הנ"ל איך א"כ נפרד בין הדבקים. ונימא דפסק הדין דנקט הרמב"ם רק אטהורים קאי: וטמאים דנקט הרמב"ם לא יפרש דינן. דאף בנגען בגופו טמאים. ואי משום קושית רכ"מ דמ"ש אוכלין טמאין מכלים טמאים הרבה רווח והצלה לתרץ לפמ"ש הרמב"ם בפרקין סוף משנה ד'. דלהכי כ"ח הטמא מטמא רק במגע שביד. מדא"א שיהי' אב הטומאה. עכ"ל. וא"כ ה"נ אוכלין ומשקין טמאין: רק דיש להקשות על זה. דא"כ אדמפלגי באוכלין. לפלגו ולתני בכלים גופייהו. והול"ל דבכ"ח טמא שהסיטו ס"ל לרבנן דטהור לחטאת. דהרי גם כ"ח א"א שיהי' אב הטומאה. אולם מזה מוכח כמ"ש בפנים סי' ס'. דכ"ח שיש שם כלי עליו. אע"ג שא"א שיהי' אהט"ו. גזרי' גבי' אטו שאר כלים:
+
+
+###### Boaz on Mishnah Parah 10:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:6)
+
+
+כך מוכח. דהרי לא עדיפי משרץ. דכשנגע בו הקלל טהור [ועי' רמב"ם רפי"ד דפרה] ונקט שרץ לרבותא דר"א. ונקט אוכלין לרבותא דרבנן. וגם לאשמעינן דר' יוסי דמודה בשרץ לחכמים אפ"ה באוכלין מטהר: ונ"ל דאפ"ה נקט תנא סתם אוכלין. דמדהן חולין אין נזהרין בהן כל כך: אבל אי"ל דמיירי גם באוכלין ומשקין שידוע שהן טהורים. ואפ"ה נאמר עליהן בסיפא דמקומן טמא. משום דכשנגע בהן הטהור לחטאת בידו נטמא [כמשנה ב']. ליתא דא"כ למה אשמעינן הרמב"ם אוכלים שניים. הרי אפילו טהורים לגמרי נמי. אע"כ דכיון דרק משום מעלה בעלמא מטמאי את הטהור לחטאת. להכי דוקא בנגעו בהן מי חטאת גזרו שיטמאו. אבל לא שכשעמדו עליהן מי חטאת יקרא מקומן טמא:
+
+
+###### Boaz on Mishnah Parah 10:7
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:7)
+
+
+ונ"ל דמה"ט אם הם שלישי בתרומה או רביעי בקודש. נמי מקרי מקומן טמא דעכ"פ טמאים הן דמי גרע מכתבי קודש והא דנקט הרמב"ם שניי' ה"ט משום דשניי' אפשר גם בחולין המצויין אבל שלישי שבחולין אין בו טומאה כלל אפילו לקודש [כפ"ב דטהרות מ"ג]. ורביעי בחולין א"א כלל ודו"ק:
+
+
+###### Boaz on Mishnah Parah 10:8
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:8)
+
+
+ואעפ"כ יש חילוק בין אוכלים לכלים. דבאוכלין ומשקין בין טמאים ובין טהורים רק בנגע בהן בידיו נטמא לחטאת. אבל הכא בכלי. דוקא כשהכלי טהור לא נטמא בנגע בו ברגלו אבל אם הי' התנור טמא הרי אמרי' לעיל [במ"ב] דאפילו כשהכלי טמא רק מדרבנן אפ"ה נטמא גם כשנגע בו בגופו בכל מקום וכן לעיל [פ"ח מ"ב]. בשנטמא הסנדל מטומאה דרבנן. מטמא להאדם שנגע בו בגופו: אמנם כפי הנראה מפי' הרמב"ם והרא"ש כאן משמע דס"ל דמדנקט תנא סתם. משמע דבין בתנור טהור או טמא מיירי. ודוקא בתנור חרס אמרי' דאע"ג שהוא טמא אפ"ה בנגע בו ברגלו טהור. כבאוכלין ומשקין לעיל ומשום דבין כ"ח. ובין אוכומ"ש א"א שיהי' אהט"ו: ואני בער ולא אדע דעת קדושים. דאי גם בתנור הדין כבאוכלין ומשקין. א"כ למה פליג להו תנא בתרי בבי. ולא כללינהו יחד במ"ב. והכי הול"ל. נגע באוכלין ומשקין או כ"ח. בידיו טמא וכו'. ולכה"פ לא הו"ל להפסיק בינייהו עם משנה ג': ותו למה נקט תנור ולא שאר כלי: ותו לפי דברי רבותינו לא שמעינן במתני' כלל דין הנוגע בשאר כלי טהור מה דינו: אולם כפי הנראה חזר בו רבינו בחיבורו. דהרי בפי"ג מפרה לא חילק כלל בהלכה ח' בין כ"ח לשאר כלים. משמע דגם כ"ח הטמא דינו כשאר כלים טמאים:
+
+
+###### Boaz on Mishnah Parah 10:9
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:9](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:9)
+
+
+וא"ת עכ"פ לר"ע הרי האדם שעומד ע"ג התנור נוגע בו ונטמא. ואין מונין ראשון ושני בחטאת. וא"כ איך לא יטמא המי חטאת: י"ל כיון דהתנור טהור לפיכך דוקא במגע יד נטמא. ולא במגע הגוף: מיהו לפ"ז דוקא בהי' התנור טהור מטהר ר"ע. אבל בהי' התנור טמא. באמת גם לר"ע הי' האפר והמים טמאים. לא משום מקומו טמא. רק משום נגיעה. דבכלי טמא לא מחלקינן בין נגע בו בידו או בגופו. וכרבנן לעיל סוף מ"א ומשנה ב': ונ"ל עוד דלאו כי רוכלא חשיב ותני תנא אדם ולגין ואסל וקלל אלא נקט אדם ולגין לרבותא דר"ע דאע"ג דלגין כלי שטף ומקט"ו מגבו. והאדם הנוגע בהתנור חזר ונגע בהלגין שאוחזו. וסד"א דהו"ל כאילו נגע הלגין בהתנור. דטמא הלגין [וכמשנה ו']. ואע"ג דהכא שאני דמפסיק אדם עכ"פ הרי אין מונין ראשון ושני בחטאת להכי קמ"ל דאפ"ה כל שהמגע ע"י אדם. דוקא בהי' נוגע בהתנור בידו אז אין מונין ראשון ושני בחטאת. ונטמא הלגין [כשלהי פרקין]. אבל בנגע בתנור הטהור בשאר גופו. אז הלגין ומה שבתוכו טהור לר"ע: ונקט תו אסל וקלל לרבותא דרבנן. דאע"ג דאסל פשוטי כלי עץ הוא. ואמקט"ו רק כשיש בו ב"ק מעות [ככלים פי"ז מט"ז] וגם הקלל הוא כ"ח שאמקט"ו מגבו. וא"כ אפי' הי' נוגע בשרץ הי' טהור [כמ"ג]. וכ"ש הכא דהתנור טהור לגמרי והאסל אמקט"ו כלל והקלל אמקט"ו מגבו. אפ"ה מדחשבינן להקלל כאילו מונח על התנור. הרי בכה"ג אפילו מפסיק נייר או אסל שאמקט"ו הו"ל עכ"פ מקומו טמא. ונטמא הקלל עם מה שבתוכו: אמנם נ"ל פשוט דהכא מיירי שהי' בידו הלגין לצורך הזאה הא שלא לצורך הרי נטמא האדם הנושא מי חטאת שלא לצורך הזאה [כרמב"ם רפט"ו דפרה] ואף דאז עכ"פ הלגין נשאר בטהרתו עדיין [כר"ש פ"ח דפרה מ"ב והר"ב פ"ט מ"ח] עכ"פ התנור שנגע בו אז האדם בשעה שנטמא. והוא חוזר וטימא להאדם. והאדם להלגין. דכיון שנטמא התנור. מטמא להאדם לענין חטאת בין שנגע בהתנור בידו או ברגלו. וכמש"ל: ונ"ל עוד דרבנן ס"ל דדמי הכא להך דנגעים [פי"ג מ"י] בהי' עומד תוך בית מנוגע ופשט ידו לחוץ והניח אדם אחר טבעות בידיו. דהטבעות טמאות כאילו נכנסו לפנים דשדינן ידו בתר גופו. וה"נ הכא הו"ל כאילו הכלי עם המי חטאת ממעל להתנור. ור"ע ס"ל כי אמרי' שדינן ידו בתר גופו. ה"מ ברשויות דאע"ג שהוא בחוץ דנינן לה כאילו היא לפנים אבל דנידון ידו כאילו היא במקום גופו ממש לא:
+
+
+###### Boaz on Mishnah Parah 10:10
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:10](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:10)
+
+
+והרמב"ם והר"ב אבתרי' כתבו דטעם ר"ע מדס"ל קלוטה כמי שהונחה דמי והוא דלא כמסקנת הש"ס [זבחים צג"א] דמסיק כמ"ש בפנים: וי"ל דלרמב"ם לא הדר בי' הש"ס במסקנא לגמרי רק במה דס"ד דגם בזורק נמי אמרי' קלוטה כמונח וה"ק ר"ע סבר גזירה שמא יניח ר"ל כיון שהלגין בידו חיישי' שמא בשעה שמושיטו ממעל להתנור. ישהנו קצת באויר ממעל להתנור. ובכה"ג אמרי' קלוטה כמונח דמי. אבל בשזרק הזאה ממעל להתנור שכבר יצאה טפת הזאה מידו. והטפה ההיא שטה ממעל להתנור. בכה"ג א"א לחוש שמא תשהה הטפה ממעל להתנור. בכה"ג גם ר"ע מודה דלא אמרי' קלוטה כמונח דמי. כך נ"ל דעת הרמב"ם והר"ב אלא שמרש"י שם ומהר"ש הכא לא משמע כן. שהרי הזכירו מחשש הכנסה לתוך התנור: ואת"ל דק' להרמב"ם דהרי [בשבת צז"א] אמרי' דלר"ע גם בזריקה כמונח דמי: י"ל הרי לרש"י ור"ש ק' טפי וטפי דהרי לדידהו גם במושיט ס"ל לר"ע דלאו כמונח דמי. והרי בסוגיא דשבת שם בין במושיט ובין בזורק ס"ל לר"ע כמונח: ותו מה משני הש"ס הכא דבזרק ההזאה ממעל להתנור. כיון שיצאה מידו א"א לחוש שמא יכניסנה לאויר התנור וק' נהי דהך חששא ליכא. עכ"פ הרי לר"ע כל קלוטה כמונח דמי גם בנזרק אלא ע"כ דלא מדמינן טומאה לשבת לענין קלוטה. דבשבת רק ברשויות תליא אמרי' דבנקלט ברשות זה הו"ל כהונח שם: תדע דוכי ס"ד לר"ע הזורק ד' אמות בר"ה לפטור. דהרי קלוטה כהונח דמי. והו"ל כעוקר ומניח עוקר ומניח כל הד' אמות ובכה"ג הרי בודאי פטור אע"כ רק בב' רשויות. כשבא לרשות אחר באוירו הו"ל כמונח שם אבל ברשות א' לא. וה"נ לענין טומאה. וכ"כ מצינו לחלק בין שבח לטומאה לענין גלמי מחט [שבת נב"ב] ולענין שיעור ביצה וגרוגרת [שבת צא"א] ולענין עציץ [שבת צה"ב] ולענין שפוע אהלים [שבת קלח"ב ועירובין לו"א ועט"א]: וא"כ באותו סברא יש לתרץ ג"כ להרמב"ם דדוקא לענין שבת ס"ל דגם בזורק אמרי' קלוטה כמונח. אבל לענין טומאה לא אבל במושיט ושהה קצת ממעל להטומאה. גם בטומאה ס"ל לר"ע קלוט כמונח דמי: אמנם הקשה רתיו"ט. הרי שם בסוגיא דשבת מסיק דבקלוטה למעלה מי"ט גם לר"ע לא אמרי' דכמונח דמי ור"ל הרי הכא סתמא קתני: ותי' אאמ"ו ע"ר זצוק"ל. דזהו רק בזורק ולא במושיט: אבל לי בו"ת ק"ל לפ"ז משבת [דד"ב תוס' ד"ה אבל] אמרי' דבמונח בידו לא אמרי' קלוטה כמונח דמי: וי"ל התם דוקא בכולה טמונה בידו: אולם ק"ל איפכא הרי הכא סתמא קתני. אפילו בהושיט הלגין למטה מי'. והרי התם בשבת דלמטה מי' לכ"ע אמרי' קלוטה כמונח דמי: אע"כ לחלק בין שבת לטומאה וכמש"ל: איברא יש לדקדק טובא. למה נקטה המשנה פלוגתא דר"י ורבנן רק במי חטאת. ולא בשרן וכדומה שהושיטו למעלה מתנור. דאי"ל דדוקא במי חטאת מחמיר ר"ע ומשום חומר מי חטאת. ליתא דהרי גם בשבת צז"א ס"ל לר"ע קלוטה כמונח דמי. ודוחק לומר דרבותא בעי לאשמעינן אליבא דר' עקיבא. דאע"ג דהתנור טהור גמור וכל טומאתו לגבי חטאת רק מעלה בעלמא. אפילו הכי אמרינן לגבי קלוטה כמונח דמי. דטפי הו"ל לאשמעינן רבותא אליביי' דרבנן דקי"ל כוותייהו. דאפילו בשרץ שהוא טומאה דאורייתא לא אמרינן לגבי קלוטה כמונח. ותו מה נענה לפי גירסת הש"ס שבת הנ"ל דגרס ושרץ בתנור. א"כ הו"ל נמי טומאה דאורייתא. ומ"ש מי חטאת דנקט. וגם אי"ל דפלוגתייהו דר"ע ורבנן בזורק בשבת מרשות לרשות. ובמשנתנו במי חטאת. היינו רק בשהנ"מ הוא בדבר הנקלט. דבשבת אי נימא קלוט כמונח דמי. הו"ל כאילו הניח הדבר הנקלט וחייב. ובמי הזאה נמי אי נימא קלוט כמונח. הו"ל כהונחו המי חטאת על התנור ונטמאו המי חטאת. אבל בהושיט השרץ ממעל להתנור הרי בהא אין נ"מ בשרץ הנקלט. רק דאי נימא קלוט כמונח נטמא התנור המונח. בכה"ג גם ר"ע מודה דאין הקלוט כמונח. מדמקלינן כה"ג באין לטומאה מקום מושהה [כרפ"ד דטהרות]. בורכא דהרי מצי נמי למינקט איפכא שהושיט טהרה ממעל להשרץ. ואת"ל אין ה"נ דגם בכה"ג פליגי רק מכילתין בחטאת מיירי. להכי נקט פלוגתייהו במ"ח. ליתא דא"כ מצינו טומאת אהל גם בכל אהט"ו שהושיטו למעלה מטהרה. וכש"ס שבת הנ"ל והרי לא שמענוהו רק בטומאת מת. והרי אדרבה מצינו להפך בזרק שרץ ע"ג ככרות. אפילו במסופק אם נגע טהור [כטהרות רפ"ד]. אלא נ"ל מדלא מצינו פלוגתיי' דר"ע רק בד' מקומות, א) בשבת הנ"ל. בזורק מרשות לרשות. ב) בזרק לאשתו גט [גיטין דעט"א]. ג) באמר זרוק גניבה לחצירי ותקנה לי חצירי [ב"ק דעע"ב]. ד) הכא בהושיט לגין של חטאת למעלה מתנור. ובכל הנך ד' דוכתא נקט לשון קלוט כמונח דמי. אבל לא נקט כנוגע דמי. ומשום דכל הנך א"צ נגיעה ממש דאפילו מפסיק שום דבר. כיון דהונח שם סגי בכל ענין כפי מה שהוא. א"כ מה"ט נמי נקט פלוגתיי' רק במי חטאת דסגי לגביי' שיטמאו בשהונחו שם אף שלא נגעו. דאע"ג דמפסיק אויר לא עדיף מהפסק נייר שהוא הפסק ממש ואפ"ה טמא. דמקומו טהור בעינן וליכא [וכשלהי פרקין]. משא"כ בשרץ הרי אפילו נימא קלוט כמונח דמי. עדיין לאו כנוגע דמי דהרי מפסיק חויר דלא גרע מנייר מפסיק וטהור:
+
+
+###### Boaz on Mishnah Parah 10:11
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:11](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:11)
+
+
+כך כוונת רב"א זצוק"ל. וא"ת הרי אמרינן לעיל [מ"ב] דכלי או אוכלין טהורים אמ"ט להטהור לחטאת רק בנגע בהן בידיו. וא"כ איך יטמא הכא הלגין של חטאת כשנגע בלגין של קדש. והרי אין ללגין של חטאת לא יד ולא רגל. י"ל דג' מדריגות יש, א) אדם הטהור לחטאת שנגע בכלי או מאכל טהור. רק שלא נטהר לחטאת. רק בנגען בידו. מטמא אח"כ לחטאת. ב) כלי הטהור לחטאת שנגע בכלי או מאכל טהור רק שלא לחטאת. הואיל שאין להכלי לא יד ולא רגל באמת נשאר בטהרתו. ג) אבל כלי שיש בתוכו מי חטאת. אם נגע כלי זה בכלי או אוכל שאינו טהור לחטאת. אז נטמא הכלי ההיא. הואיל וחמירא. להכי דינו כאדם שנגע בה בידיו [עיין פ"ט מ"ה ודו"ק]. אולם ק"ל מלעיל [פ"ח מ"ט] דמשמע רק כשנפסלו לא נתבטל שם חטאת מינייהו. ודינן ככל מי חטאת. שהטהור לחטאת לא נטמא מהן בין בנגען בידו או בגופו צורך הואה. אף דהנך לא חזו להזאה. אבל כשנטמאו תו אין דינן כמי חטאת כשרים. ולהכי מטמאין להטהור לחטאת לכה"פ בנגע בהן בידו. דכשאר משקין טמאין דמו דמטמאין לאדם הטהור רק כשנגע בהן בידיו. ומטמאים המי חטאת הללו שנפסלו. גם לכלים. ככל משקין טמאים שמטמאים כלים מגזירת משקין של זב וזבה [כשבת יד"ב]. וא"כ כיון שככל משקין טמאין חשבינן להו. שנעשין ראשון לטומאה. אין עושין להלגין שהן בתוכו רק שני לטומאה. ואין הלגין חוזר ומטמא רק תרומה. מדשני עושה שלישי בתרומה. ואיך כתב רבינו הכא שהלגין יטמא גם חולין. י"ל דעכ"פ מסיפא דמשנתנו דקתני שניהן בב' ידיו. שניהן טמאים. הרי מוכח דדין מי חטאת טהורים יש להן. דאי כשאר משקין טמאים. איך הנושא אותן יטמא התרומה. אע"כ דוודאי אע"ג דנטמא גזרו עליהן שידונו כמי חטאת טהורים. שהכלי שנוגע בהן שלא לצורך הזאה יטמא חולין. ואפ"ה הם אמרו והם אמרו. שלא יטמאו לאדם שנגע בהן בגופו. דוגמת שאר משקים טמאים. והטעם משום הכירא כדי שידעו שכל טומאתן מד"ס ולא ישרפו על טומאתן תרומה וקדשים [ככלים פ"ה מ"ג והר"ב שם]:
+
+
+###### Boaz on Mishnah Parah 10:12
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:12](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:12)
+
+
+מיהו דוקא בהיו המי חטאת בתוך לגין. שהוא כלי שטף שמקט"ו מגבו. להכי נטמאו מהלגין של תרומה. אבל בהיו בקלל. שהוא כ"ח. אז גם מי החטאת טהורים. דהרי אפילו הקלל נוגע בשרץ היו טהורים [כמשנה ג']. ורק אותה הכלי שהתרומה והקודש בתוכה. בה אין חילוק בין שהוא כלי שטף או כ"ח. דבין כך או כך טהורה. מדאינה מקט"ו מהכלי של מי חטאת. שאין הכלי ההוא אהט"ו. ולכאורה היה נראה דמה"ט רק בשל חטאת נקט התנא מלת לגין. אבל בהקודש ותרומה נקט סתם מלת "בשל" ר"ל יהי' איזה כלי שירצה. רק דלפי האמת א"א לומר כן. דאי נימא דהתנא מיירי גם בשהתרומה בכ"ח. היכי קאמר בסיפא בשניהן בב' ידיו סתמא. דמשמע דמיירי בהנך שניהן דרישא. ואי בשהתרומה בכ"ח. הרי לא נטמא דאין כ"ח מקט"ו מגבו: מיהו נ"ל דהא דקאמר הכא דשל תרומה וקודש טהור היינו רק לעצמן. אבל לענין חטאת. אף שהכלים שחזרו ונגעו בהן היו טהורים לחטאת. אפ"ה השתא שנגעו בהלגין הטמא לחטאת נטמאו גם הם לחטאת. דהרי אין מונין ראשון ושני בחטאת [כלקמן פי"ב מ"ח]:
+
+
+###### Boaz on Mishnah Parah 10:13
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:13](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:13)
+
+
+אבל ק' הרי מדקתני סתמא משמע לכה"פ גם כשנשאן שלא לצורך הזאה [ועי' בהר"ב בד"ה של חטאת בנייר]. וא"כ ל"ל שיתטמא האדם מדנגע בכלי הקודש שהוא טומאה דרבנן. הרי בל"ז נטמא טומאה דאורייתא מדנשא מי חטאת שלא לצורך הזאה. וחוזר ומטמא לכלי הקודש ולכלי החטאת שנגען בשעה שנשא המי חטאת: ואת"ל הרי כבר כתב הרמב"ם בסוף פרק [כלל ז'] דדוקא הטהור לקודש ולא לחטאת נטמא בנגע או נשא המי חטאת וכן הביא רכ"מ בשמו [פי"ד מפרה ה"ו] א"כ י"ל דמשנתינו מיירי בשהטהור לחטאת ולא נטמא בנשא המי חטאת: אפ"ה ק' דהרי הרמב"ם בסוף פרקין ע"כ מיירי כשנשאן לצורך הזאה דאל"כ יסתור רבינו א"ע במ"ש בחיבורו [רפט"ו מפרה]. דדוקא בנגע או נשא המי חטאת שלא לצורך הזאה נטמא. והיכי איירי שם. אי בטהור לחטאת. הרי אמרת אפי' בטלטלן שלא לצורך הזאה נשאר בטהרתו. ואי בטהור לקודש לבד. הרי טמא לחטאת. וא"א בו שישאן לצורך הזאה דהרי טמא הוא: אע"כ דבנגען או נשאן שלא לצורך הזאה. אפילו טהור לחטאת נטמא: וגם פשטא דקרא והנוגע והנושא יכבס בגדיו. ודאי גם בטהור לחטאת מיירי. ולפ"ז רק בטהור לחטאת מחלקינן בטלטלן לצורך או שלא לצורך הזאה. והדרא קושיא לדוכתה דל"ל לטומאת הכלי קודש. הרי בל"ז נטמא האדם טומאה דאורייתא ממי חטאת גופייהו. וחוזר ומטמא אותן בנגיעתו: ודוחק לומר דלעולם הכא מיירי בשנשאן לצורך הזאה. ורק מדנטמא האדם מכלי של תרומה ונפסלו מלהזות בהן. הו"ל כנשאן שלא לצורך הזאה: אלא נ"ל דלעולם הכא מיירי בשנשאן שלא לצורך הזאה ואפ"ה לולא שנטמא האדם מכלי הקודש. אף שנטמא ממי החטאת. לא הי' חוזר ומטמא אותן אותה שעה באותה נגיעה. משום שכל טומאתו הוא מכחן. מדהן מי חטאת טהורים [ועמ"ש בס"ד פי"א כ"ב. דשם מבואר הדבר יותר]:
+
+
+###### Boaz on Mishnah Parah 10:14
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:14](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:14)
+
+
+ולפענ"ד נראה דהכא גם בלא"ה נטמא המי חטאת. דלא עדיף נייר שעל אוזן לגין החטאת. מאילו היו המי חטאת בקלל [לעיל מ"ג]. דהרי כלי חרס אינו מקבל טומאה מגבו. ואפ"ה מטמאו חכמים מדמקומו טמא. וה"נ יד הנושא שנטמא מלגין התרומה. כמקום טומאה דמי. ואע"ג שאין כלי החטאת מונח על פס ידו אלא שנשאן. עכ"פ הרי נסמכין על ידו. ושמעינן לעיל לחכמים [סוף מ"ד] דאסל שאמקט"ו הנתמך על דבר טמא. הוי כלי החטאת התלוי בו כמונח במקום טמא. ואף שמי החטאת תלויין למן הצד מכ"ש הכא שאותו הטמא בהן:
+
+
+###### Boaz on Mishnah Parah 10:15
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:15](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/10:15)
+
+
+והר"ב כ' דלהכי נטמא כלי החטאת. דאף דהנייר חוצץ. הרי אין מונין ראשון ושני בחטאת עכ"ל: ומדלא כ' כדברינו. דמש"ה מטמא למי חטאת. מדנשא אותן והוא טמא. וכמ"ש הרב בעצמו אח"כ ע"כ דס"ל להר"ב דהכא מיירי גם שנגע בהן דרך הנייר בזה או בזה. אף שלא נשא אותן. ולכך הוצרך לומר דאפ"ה נטמא כלי החטאת מדאין מונין ראשון ושני בחטאת: ותמוה מאד. דא"כ ע"כ מיירי בכלי נייר שמקבל טומאה. דאל"כ מה ראשון ושני שייך כאן. הרי לא נגע כלל. שהנייר מפסיק. אלא לאו ש"מ שאין הכלי נייר מפסיק. וא"כ ק' אמאי בתרומה בנייר אמאי חטאת טהור. הרי כלי נייר מקט"ו ואין מונין ראשון ושני בחטאת: ואי"ל דכיון דכלי אמקט"ו רק מאהט"ו. א"כ לא נטמא כלי הנייר מכלי התרומה ליתא דא"כ גם במפסיק כלי הנייר בין החטאת ליד האדם. נמי נימא הכי. דאין כלי הנייר מקט"ו מכלי החטאת. מדאין כלי החטאת אהט"ו: ואין לחלק בין ביאת הטומאה מהתרומה להחטאת דקילא טפי מהחזרת הטומאה מהחטאת להתרומה. משום דטומאת חטאת החוזרת חמירא טפי. ומש"ה אמרי' גבה דבטומאה חמורה כזו כלי מקבל טומאה אפילו מולד הטומאה: ליתא דאדרבה הרמב"ם בשלהי פרקין [כלל ג'] כ' להיפך דדוקא בביאת טומאה לחטאת יש ב' חומרות דאין מונין בה א' וב'. ובכלי מקט"ו גם מולד: ובל"ז א"א לומר דהך בבא בנגען בלי משא מיירי. דמדקתני סיפא. היו נתונין בארץ. ש"מ דרישא בנשאן מיירי וצ"ע:
+
+
+
+## Chapter 11
+
+###### Boaz on Mishnah Parah 11:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:1)
+
+
+ונ"ל דמה"ט אפילו עמד הצלוחית בר"ה. לא אמרינן ספק טומאה טהור מדאיכא עכ"פ רוב טמאים כנגדו. ואע"ג דבט' שרצים וצפרדע א' בר"ה ונגע א' ספיקן טהור [בכתובות טו"א]. התם שאני דקביעי. משא"כ הכא כל דפריש מרובא פריש. תדע דאל"כ ק' מהתם אישב בר"ה ודרס א' על בגדיו. דברוב העוברי' טמאים טמא [כטהרות פ"ה מ"ז]. אע"כ כדאמרן. וכ"כ י"ל הכא. והא דלא קתני הכא טמא. ה"ט מדכלל במשנתנו גם מים מקודשים שגם בל"ז מטמאים במגע [ועמ"ש בס"ד לעיל פ"ט סי' מ"ב] וגם בל"ז מדהניחן בלא שמירה בר"ה נטמאו. ורק בברייתא שהובאה בש"ס [חולין דטז"א] שם גרסינן טמא. מדמיירי התם רק במים שאינן מקודשין [כרש"י ותוס' שם]. א"נ התם מלת טמא אצלוחית קאי [כתוס' שם ד"ה טמא]. ור"ל אע"ג דהצלוחית לא נטמא ממי החטאת הכשרים. עכ"פ מדנפסלו ולא חזו תו להזאה טימאו להכלי [כפ"ט מ"ח] א"נ ברייתא אתיא כמ"ד [זבחים צג"א] דגם מי חטאת שנטמאו כשרים להזייה. ולהכי לא מצי למיתני פסולים [כתוס' שם ד"ה או]. וא"ת א"כ דגם בטהרות שהניחן מגולים ומצאן מכוסין טמאין [וכמש"ל מטהרות פ"ה מ"ז]. ל"ל לתנא למנקט משנתנו גבי חטאת. הרי גם בכל טהרות דלא נפיש רוב טמאים בהו כהרוב טמאים דגבי חטאת. נמי טמאים בכה"ג. י"ל דרק משום סיפא הניחה מכוסה ובא ומצאה מגולה. דרק גבי חטאת שייך. להכי נקט נמי רישא בחטאת. מיהו בהניחה מגולה וחזר ומצאה מגולה. אע"ג דיש רוב טמאים. אפ"ה כיון דאין כאן ריעותא. לא די דהקודש ותרומה טהור. כדמוכח [מטהרות פ"ז מ"ט] אלא גם בחטאת משמע להדיא במשנתנו דלא מחזקינן ריעותא. וא"ת עכ"פ הרי לא היו שמורים. ומי חטאת אפילו הם בשוקת שלא נתקדשו צריכים שמירה [כריש פ"ח והר"ב רפ"ט]. וי"ל דמיירי הכא שעמד הצלוחית ברה"י נעול. וכל כה"ג מחשב שפיר שמור [עיין ספ"ג]. ואף דתני במשנתנו שנפל בה טל. אלמא דבעומד תחת אויר רקיע מיירי. י"ל דמיירי בעומד בחצר נעול. דהיינו כרה"י [כספ"ו דבכורות] וס"ל דמי חטאת צריכים שמירה רק מטומאה. ולא שלא יפול לתוכו טל וכדומה:
+
+
+###### Boaz on Mishnah Parah 11:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:2)
+
+
+ורש"י [חולין דיע"א] כתב דגם בני אדם דרכן לגלות. ואפ"ה תלינן בשרצים שהן רובא. ותמהני א"כ גם כשיכולה חולדה לשתות הרי השרצים שאין פוסלין בשתייתן רובא הוה. אע"כ דבהזאת מי חטאת אין הולכים אחר הרוב להקל [כפ"ט מ"ז]. ונ"ל דס"ל לרבינו דהא דלא אזלינן במי חטאת בתר רובא להקל. היינו רק ברובא שבתערובות דחיישינן שפיר להמיעוט. דהרי מיעוט זה ודאי מעורב שם. אבל ברוב התלוי במקרה. דאין שם רק החשש שמא זה או זה עשה הפעולה. גם במי חטאת תלינן ברוב. ואפ"ה בשמצוי שם חולדה. לא תלינן ברוב שרצים שאינן מלקקין. מדאין ידוע אם שאר שרצים מצויין שם. אין ספק מוציא מידי ודאי [כנדה דטו"א]:
+
+
+###### Boaz on Mishnah Parah 11:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:3)
+
+
+ולפמ"ש תוס' [נדה דח"ב] דנקרא שמותי מדהיה מתלמידי ב"ש. נ"ל דר"ל הכא. משום דב"ש. במקום ב"ה אינה משנה. ר"ל כאילו לא נשנה כלל בפלוגתא [כביצה דיא"ב]. וגריע מחלוקת דב"ש וב"ה אפילו מפלוגתא דיחיד עם רבים דהוזכרו דברי היחיד במשנה מטעם שנזכר בעדיות פ"ק. ולכן כאן לפעמים גדולי האמוראים לפסוק כיחיד נגד רבים שבמשנה. ומה"ט נקט תנא נמי לפעמים סתם משנה אליבא דיחיד. ואמרינן עלה בגמרא מתני' מני ר' פלוני היא. משא"כ בב"ש וב"ה ליכא שום דוכתא דקיי"ל כוותייהו. רק בו' דברים [כהליכות עולם שער ה' פ"א]. להכי לא מצא תנא כל כך הכרע בדבריהם להזכיר שום משנה לפי שיטתם. ודי להזכיר דבריהם במקום שאמרוה הן בעצמן. והיינו נמי מה דא"ל ר' יוחנן לתנא [ביצה דיב"ב] פוק תני לברא. ב"ש במקום ב"ה אינה משנה. ור"ל לפיכך לא היה לך לשנות משנתך לפי שיטתם [ועמ"ש בס"ד נגעים פ"ח מ"ט]. והנראה עוד דדוקא דברי כ"א שהיה מתלמידי ב"ש. לא הזכיר התנא סתמא אליביי'. כי היכי דלא לגררו אבתרי' כמו קודם ב"ק. אבל לכ"ג אף שגם כמותו אין הלכה. אין כאן חשש שיגררו אבתרי'. דידוע לכל דיחיד ורבים הלכה כרבים. ואף דר"א נמי יחיד הוא. הוא לא אמר שום דבר שלא שמע מרבותיו [סוכה כז"ב]. ורבותנו ב"ש היו. להכי איכא למיחש גבי' טפי. אולם לפעד"נ דלהכי לא הזכיר תנא הדין אליבא דר"א. היינו מדבעי למנקט סמוך לזה או שירד לתוכו טל והכי לר"א מהני בזה תיקון [כרפ"ט]:
+
+
+###### Boaz on Mishnah Parah 11:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:4)
+
+
+והא דנקט הכא בלילה כלעיל [רפ"ט]. י"ל התם נקט רבותא אליבא דר"א. דאע"ג שיודע וודאי שירד הטל לתוכה. אפ"ה כשר כשיעמידנו בבוקר תחת השמים. והכא נקט רבותא אליבא דרבנן. דאע"ג שלא יודע בוודאי שירד הטל לתוכה. רק מדהעמידו בלילה תחת השמים. אפ"ה פסלו רבנן:
+
+
+###### Boaz on Mishnah Parah 11:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:5)
+
+
+וא"ת הרי מדס"ל הכסויין טהורים [ככלים פי"ד מ"ג] א"כ בהניחו מגולה ומצאו מכוסה. נמי ספק ספיקא הוא. ספק שמא כשכיסה לא נגע הטמא בהכלי של חטאת. ואח"ל נגע שמא טהור לחטאת היה האדם המכסה. נ"ל דמיירי שהיה הכסוי בתר קבלת טומאה. כגון מתכת במיחם [כלים פי"ד מ"ג] והכי בו בוודאי נגע המכסה. והכסוי חזר ונגע בכלי החטאת והכי אין מונין ראשון ושני בחטאת [כפי"ב מ"ו]. ואת"ל א"כ אפילו היה האדם המכסה טהור לחטאת. הרי נטמא כצלוחית והאדם. מדנגע הצלוחית עם מי חטאת בכסוי שלא נשמר לחטאת [כפ"י מ"ו]. וא"כ ל"ל לרבותינו לומר שהמכסה טמא היה. י"ל דמיירי שגם הכסוי היה שמור לחטאת. ומה שהיה מונח בצד הצלוחית לא היה נטמא הצלוחית. א"נ י"ל דמיירי אף כשהכסוי אינו מקבל טומאה. ואפ"ה לא הו"ל כהפסק נייר בבית אחיזה [כפ"י מ"ו]. דמיירי שהכסוי נוגע במים עצמו שבצלוחית. דאע"ג דבנגיעה ע"י דבר שאינו מקבל טומאה לא נטמאו המים. עכ"פ הכי אי אפשר נגיעה במים מבלי שיסיטו. והכי כשהסיט הטמא את המים נטמאו [כרמב"ם פ"י מאהט"ו ה"ט]. מיהו בהניח הצלוחית מגולה וחזר ומצאו מגולה כמו שהניחו. לא חיישינן לאדם טמא או לחולדה ונחש המקיאין אף שמצויין שם. ואע"ג דבאיסור מים מגולין חיישינן בכה"ג לארס נחש [כפ"ח דתרומות מ"ד]. התם חמירא סכנתא מאיסורא. ואע"ג דגם באיסורין חיישינן בכה"ג לפסלן לנסכים [כספ"ד דסוכה]. התם מחמרינן משום הקריבהו נא לפחתך [כסוכה ד"נ ע"א]. כמ"ש לעיל [סי' א']:
+
+
+###### Boaz on Mishnah Parah 11:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:6)
+
+
+וא"ת הרי בנזיר [סד"א] בסוגיא דמת שמונח בכלי. והכלי צף ע"פ המים. ומסופק אם נגע המת בטהרות. מיבעי' לן אי הו"ל כספק מגע בטומאה צפה דטהור. וקאמרינן התם. את"ל בתר כלי אזלינן שהמת מונח בתוכו ולא הו"ל כטומאה צפה [כך פי' רש"י ותוס' שם] וכו' והרי לפמ"ש הרא"ש (ב"מ פ' השואל סי' י"א) דכל את"ל פשטותא דאבעיי' היא. א"כ נפשטא האבעיי' זו. וכטומאה מונחת ולא כצפה דמי. ואע"ג דלכאורה ק' להרא"ש דהרי בעירובין (דצ"ג סט"א) קא מסיק הש"ס והלכתא אבעיין לקולא. והיינו דלא כאת"ל התם. די"ל דכללא דהרא"ש הנ"ל אינו רק במקום שאינו מפורש בש"ס בהיפוך מהאת"ל. והרי דגם הרמב"ם ס"ל ככללא דהרא"ש הנ"ל. דגם הוא פסק (באהט"ו פי"ד ה"ד) באבעיי' דלעיל. דכמונח ולא כצף דמי. ואע"ג דבשבת (דה"ב) באגוז בכלי וכלי צף הניח הש"ס אבעיי' זו בתיקו. אין לתמוה טל זה. דכבר מצינו הרבה דכוותה שהניחו הש"ס בחד דוכתא בתיקו. ובסוגיא אחריתי מפשט פשיט לה (כתוס' ע"ז דנג"א סד"ה או דלמא. וט"ז דסד"א ד"ה תיקו). וכן מצאתי בהוריות (דז"ב) איבעיי' לי' אי חלב ודם כיון דשוין בקרבן כחד חטא חשיבי. והניח בתיקו. ולעיל מינה דג"א מפשט פשיט לה הש"ס באת"ל דכחד חטא חשיבי. כ"כ י"ל אע"ג דבסוגיא בשבת סלקא הך אבעיי' בתיקו. אפ"ה בסוגיא דנזיר מפשט פשיט לה דכמונח דמי. והגם שיש להקשות הרמב"ם דידי' אדידי'. דהכא באהט"ו הנ"ל פסק דכמונח דמי. ואיהו גופי' פסק (פי"ג בשבח ה"ד) דלענין מלאכה בשבת פטור. אלמא דלאו כמונח דמי. ואף לבתר מ"ש רכ"מ שם. דכיון דסלקא האבעיי' בתיקו. להכי שפיר פסק כבינו דמשום דספק חיובא הוה. להכי פטור. עכ"פ הכי לפי דברינו הנ"ל. נפשטה האבעיי' דכמונח דמי. והו"ל נמי לחיובי' חטאת בשבת. י"ל דרבינו ס"ל דאיסור מטומאה לא גמרינן (כיבמות קג"ב). ולפיכך אף דלענין טומאה פשטינן דכמונח דמי. אפ"ה י"ל דלענין חיובא דשבח ספוקי מספקא לן. ועכ"פ ק' כיון דהכא במוקף צמיד פתיל באהל המת נמי לענין טומאה איירינן. א"כ כמו דהתם אמרינן דבתר הכלי אזלינן. והא נח הטומאה בתוכה. ה"נ הול"ל דבתר כלי אזלינן והמי חטאת טהורים. מדמונחין תוך הכ"ח שהוא טהור והו"ל שפיר מקומן טהור. י"ל דוקא התם לענין צף דבעינן שיהיה השרץ בעצמו צף ולא יהיה השרץ השורץ על הארץ. וכיון דהוא עצמו מינח נח תוך הכלי. אין דנין אותו כצף. אבל הכא דלא מצרכינן שיהיו המי חטאת בעצמו מונחים במקום טהור. דהכי גם במפסיק כ"ח שהם בתוכו בין המים להטומאה נמי מטמאינן. וככלי של מי חטאת שמונח על השרץ [פ"י מ"ג]. א"כ ה"נ בסגור הכלי בצמ"פ באהל המת עכ"פ כיון שהכלי שמי חטאת מונחים בתוכו מונח במקום טמא. מקומן טמא קרינן בי' [ועמ"ש בס"ד עוד בזה בטהרות פ"ד]:
+
+
+###### Boaz on Mishnah Parah 11:7
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:7)
+
+
+והר"ב כאן נראה שפי' מ"ש אזוב שהוכשר. דהיינו שנתקן לחטאת. ותמה עליו רתוי"ט. למה הוצרך להוציאו ממשמעו. והנה לא על הר"ב תלונתו. כ"א גם על הר"ש. שמתנורו הוציא הר"ב ז"ל חררה זו והיה לו לרתוי"ט לתמוה על הר"ש בזה. אולם נ"ל להצדיק רבותינו ז"ל בזה. דלא לר"ש ולא להר"ב קשיא די"ל דלדיוקא נקטו שתקנו לחטאת. דאילו שלקטו לחטאת. הרי קיי"ל [לקמן מ"ח] דהו"ל כמלקט לעצים. ולא שייך בי' הכשר. דמדנגבו והוא טהור. אלא דמיירי שלקטו לאכילה. והוכשר. ואח"כ תקנו לחטאת. ואי"ל כיון שתקנו לאכילה סתם הרי טמא לחטאת. דהרי אפילו אכל קודש טמא לחטאת. י"ל דמיירי שלקטו לאכלו בטהרת חטאת בשעה שעוסק בשאיבת המים ובקידוש והוכשר ג"כ במים הטהורים לחטאת. לאחר שהוכשר נמלך להשתמש בו להזי':
+
+
+###### Boaz on Mishnah Parah 11:8
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:8)
+
+
+והנה לא הביא תנא רק ב' מיני ספיקות. דהיינו הספק שבתרומה טהורה. והספק שבתרומה תלוי'. והא דלא אשמעינן נמי ספק שבתרומה טמא בחטאת נמי טמא. ואת"ל דה"ט משום דהא ממילא משתמע. דהשתא היכא שבתרומה תלוי. אמרינן דבחטאת ישפך. מכ"ש היכא דבתרומה טמא. בחטאת ישפך. ליתא דעכ"פ איצטריך לאשמעינן דהיכא דבתרומה טמא. בחטאת אם עשה ע"ג טהרות ישרפו. י"ל דלאיי לא איצטריך לאשמעינן רק ב' ספיקות דטהור ותלוי בתרומה. מדסד"א מדבכל דוכתא חמירא טהרת חטאת מתרומה. להכי נימא נמי דגם בספיקות שטהור ותלוי בתרומה יהיה טמא גבי חטאת. קמ"ל דבב' ספיקות אלו תרומה וחטאת שוין בדינייהו. אבל בכל ספק שטמא בתרומה. פשיטא שטמא גם בחטאת דחמירא. ולא אצטריך לאשמעינן לה. אמנם ק"ל משנה א' כולה. דהרישא שם מיותרת לגמרי. וסיפא שם סותרת למשנתנו. דהרי רישא שם דקתני צלוחית שהניח מגולה ומצאה מכוסה. דמיא ממש להך דטהרות [פ"ה מ"ז] במי שישב בר"ה ודרס א' על בגדיו אזלינן אחר רוב העוברים שם. דאם רוב העוברים טמאים טמא אפילו לגבי תרומה. א"כ כ"ש הכא בחטאת דנפישי רוב הטמאים לגבה טפי מרוב הטמאים דנגד תרומה וכמש"ל. וא"כ מה קמ"ל הכא ברישא דפסולין פשיטא. ותו דכיון דבבא דהניחה מגולה ובא ומצאה מכוסה. אמרינן גבה בש"ס [חולין דט"ב] שמא אדם טמא נכנס לשם. משמע ודאי דבצלוחית העומדת ברה"י מיירי. ובל"ז כבר הוכחנו בס"ד לעיל [סי' א'] דמשנתנו ע"כ מיירי בצלוחית העומד ברה"י. דאל"כ הרי אינו שמור. וא"כ הרי ברה"י גם בשהספק הוא ברוב טהורים טמא. כש"ס [כתובות טו"א] בט' צפרדעים ושרץ א' ביניהן ונגע בא' מהן. ברה"י טמא אפילו בתרומה וכ"ש בחטאת. וביותר ק' לכל רבותינו ל"ל לטעמא ברישא דפסול משום דרוב אדם טמא לחטאת. הרי כיון דהספק נולד. הרי שם גם רוב טהורים טמא. ואת"ל דדוקא סוגיא דחולין דקתני בה שמא נכנס וכו'. ודאי ברה"י מיירי. והתם ברייתא היא וכמ"ש רש"י ותוס' שם דרק ברייתא נקט התם בש"ס. אבל מתני' דידן. מדנקט סתמא. משמע דלא לבד ברה"י מיירי. דברה"י ודאי אפילו ברוב טהורים היה טמא וכדאמרן. אלא אפילו בר"ה מיירי רישא דמשנתנו ומיירי בשרוב העוברים טהורים. וקמ"ל שפיר דאע"ג דבתרומה בכה"ג היה טהור. אפ"ה בחטאת נפסלו המים. מדרוב בנ"א טמאים לגבי חטאת. א"נ דבאמת לא איצטריך לי' לרישא כלל. ולא נקט לה רק משום סיפא [וכלעיל סי' א'] נמצא דלא סתרה רישא למשנה ב'. עכ"פ ק' סיפא דמשנה א' דקתני הניחה מכוסה ומצאה מגולה. דמשמע משם דבאין חולדה מצוייה שם המים טהורים. מכח ס"ס. ואמאי. והרי בכל ס"ס בתרומה נהי דאין שורפין [כנדה לג"ב]. עכ"פ תולין [כרמב"ם פי"ג מאהט"ו הי"ב]. והרי כל שבתרומה תולין בחטאת ישפך. ומדקתני סיפא סתמא. משמע דאף ברה"י מיירי. והול"ל דאף באין חולדה מצוייה שם ישפך. וצ"ל דגם סיפא דמשנה א' רק בר"ה מיירי. ולהכי באין חולדה מצוייה שם ויכולה לשתות ממנו טהור מכח ס"ס. כמו ס"ס בר"ה בתרומה. רק דיש לעיין אי בר"ה הרי אינן שמורים:
+
+
+###### Boaz on Mishnah Parah 11:9
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:9](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:9)
+
+
+אמנם ק"ל דא"כ למה איצטריך לאשמעינן שאין בהן חילוק בין תרומה וקדשים לחטאת. ותו דמ"ש דנקט הנך ולא שאר פשוטי כלי עץ. ואת"ל דבעי לאשמעינן דגם למדרס לא חיישינן לגביי'. עכ"פ כיון דאינו מקבל טומאה כלל. ולתני אבנים. ומה קמ"ל דאין בהנך חילוק בין תרומה וקדשים לחטאת. וצ"ע:
+
+
+###### Boaz on Mishnah Parah 11:10
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:10](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:10)
+
+
+ויש לדקדק כיון דלא נקט הך בבא הכא. רק מדדמי לרישא דכל הספק הטהור וכו'. ולאשמעינן דהוא הדין ברפפות ורעדות. שוה חטאת לתרומה וקדשים. א"כ מ"ש לעיל דנקט רק תרומה. ומ"ש הכא דנקט נמי קודש. ולא עוד אלא דאקדים קודש לתרומה שלא כסדר מעלת טהרתן. ונ"ל דלעיל נקט תרומה לרבותא. דאע"ג דחטאת חמיר טפי אפילו מקודש. אפ"ה לענין ספק לא חמיר אפילו מתרומה דקיל טובא מקודש. והכא נקט תרומה לרבותא דרבנן דמקילי. ונקנו נמי קודש לרבותא דר"א דמחמיר בחטאת ברעדות. הא בקודש מקיל כבתרומה. והא דאקדים קודש לתרומה. היינו רק מדסמיך לעיל תרומה לחטאת. בעי למסמכינהו נמי הכא:
+
+
+###### Boaz on Mishnah Parah 11:11
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:11](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:11)
+
+
+מיהו כל זה להרמב"ם [פ"ב דתרומות]. דס"ל דכל גדולי קרקע שהן מאכל אדם ונשמר. חייב בתרומה מדאורייתא. אבל לאינך פוסקים דס"ל דרק דגן תירוש ויצהר חייבים בתרומה מן התורה. צ"ל דמיירי הכא בבכורים. שדינן כתרומה דאורייתא. א"נ דבאמת אינו חייב רק מכת מרדות. ואפ"ה נקט חייב מיתה. דהיינו לענין לקבר בין רשעים גמורים שחייבים מיתה. א"נ לסימנא בעלמא נקטי' דחייבו מיתה. ונ"מ להיכא דהוה תרומה דאורייתא. כל הנך תירוצים כתב רבינו הר"ש. ולכולהו ק"ל ל"ל לתנא לדחוקי אנפשי' למנקט דבילה. ונצטרך לאוקמה באוקימתא דחיקא כי הנך. וטפי הו"ל למנקט כפשוטה בתרומה. והיינו תרומה דאורייתא. וכגון שנפלה פרוסת לחם תרומה לתוך המי חטאת. ואת"ל דבעי לאשמעינן. דאף שלא הוכשר הדבילה. אפ"ה הכשר וטומאה באין לה כאחד [כלעיל סי' ע"א]. משא"כ פת הרי כבר הוכשר בלישה. ליתא דהרי גם פת אפשר שנילש במי פירות ולא הוכשר בלישה [כרמב"ם פ"א מאוכלין ה"ד]. וגם בל"ז הוה מצי למנקט זיתים שנדבקו יחד כגודל ביצה. אע"כ כרמב"ם הנ"ל. ונקט דבילה לאשמעינן אגב אורחא. דגם תרומת דבילה מדאורייתא. אמנם ק"ל למה חייב מיתה מדנטמא ממי חטאת. ואכלה בטומאת הגוף. הרי כשנפסלו המי חטאת. וכ"ש כשנטמאו. פרח דין מי חטאת מינייהו מדאורייתא [כרכ"מ פט"ו מפרה ה"ב]. והו"ל מדאורייתא רק כשאר משקין טמאין שאינן מטמאין לאדם. וא"כ אין כאן טוה"ג כלל להנוגע או נשאן. ואת"ל כיון דלא נטמאו המי חטאת רק מדנגעו בהדבילה. וזהו רק מדרבנן. וא"כ מדאורייתא המי חטאת הללו טהורים גמורים הם. להכי שפיר מטמאו להנוגען והנושאן שלא לצורך הזאה. עכ"פ ק' הא תינח בשהיתה הדבילה תרומה טהורה. אז היה שפיר טומאת המי חטאת שנגעו בהן רק מעלה בעלמא. אבל הרי גם בדבילה טמאה מיירי משנתנו. וכדקאמר להדיא בין טמאה ובין טהורה. והרי טמאה ודאי טימאה למי חטאת מדאורייתא. ככל אוכלין שמטמאים למשקין מדאורייתא [כרמב"ם רפ"ז מאהט"ו]. והרי כיון שנטמאו. ודאי תו אינן מטמאין להנוגען או נושאן. ואין כאן טוה"ג דאורייתא שיתחייב על ידה מיתה כשאכל התרומה. ואת"ל הרי בל"ז ק' דאפילו כשהאדם טמא טוה"ג. איך יתחייב מיתה כשאכל הדבילה הטמאה. הרי שמואל ס"ל [סנהדרין דפג"א] דאין האוכל תרומה בטוה"ג חייב מיתה רק כשהיא טהורה. אבל כשהיא טמאה. אף שהוא ג"כ טמא טוה"ג פטור. דכתיב ומתו בה כי יחללוה. פרט לזו שמחוללת ועומדת. אע"כ כמהר"י קורקס שהביאו רכ"מ [פי"ד מפרה ה"י] דמה דתני במשנתנו דחייב מיתה לא קאי אאכל תרומה טמאה. ורק אתרומה טהורה קאי. דאע"ג דתרומה טהורה נמי טימאה להמים [כפ"י מ"ו]. והמים חזרו וטימאו להתרומה. הרי מה שטימאה הדבילה להמים והמים חזרו וטימאו להדבילה. כל זה הוא מצד מעלה. דמדאורייתא לא נטמאו המים מהדבילה הטהורה. ואין כאן טומאה כלל. והדבילה נשארת בטהרתה. וא"כ גם קושיא קמא הנ"ל מתורצת דכיון דלא קאי חיוב מיתה דמשנתנו רק אאכל תרומה טהורה. א"כ בכה"ג לא נטמאו המים מדאורייתא. ונמצא האדם שנגען או נשאן שלא לצורך. נטמא ודאי טומאת הגוף מדאורייתא [כרמב"ם רפט"ו מפרה]. וכשאכל אח"כ תרומה שג"כ טהורה מדאורייתא שפיר חייב מיתה. עכ"פ ק' קושית הגאון הגדול מהו' עקיבא זצוק"ל. שהקשה הקשה כברזל. הרי מי חטאת הן אב הטומאה. וא"כ אף דנימא שחיוב מיתה קאי בשהיתה טהורה. עכ"פ כשנפלה הדבילה לתוכן. מיד נטמאה מהמי חטאת מדאורייתא והאיך יתחייב מיתה כשאכלה. הרי מחוללת ועומדת היא. ולא הביא תירוץ לקושיא זו. ולפע"ד נראה דאע"ג דוודאי מי חטאת מטמאין לאוכלין שנגעו בהן. וכדמוכח מלעיל [פ"ט מ"ה]. וגם לכ"ע לא גריעי מי חטאת משאר משקין טמאין דבין להטמא או להתטמא סגי כשהן כ"ש (כרמב"ם פ"ד מאוכלין ה"ב). וכ"ש מי חטאת שמטמאין אף כשאין בהן כדי הזייה (כרפ"ק דכלים). עכ"פ זה דוקא בשלא נשמרו האוכלין בטהרת חטאת לשם חטאת כדי שיאכלום השואבין והמקדשין והמזין בשעת עסקן במי החטאת. אבל כשנשמרו בטהרת חטאת לצורך העוסקים בהן. לא גריעי מהאדם הטהור לחטאת שנגע או נשא מי חטאת. לצורך הזאה דלא נטמא. כמו כן הדבילה זו כשנגעה בהמי חטאת לא נטמא (כלעיל פ"ז מ"ט). וראיה ברורה לדברי מלקמן סי' ל"ז יע"ש. ואל תתמה. דהרי גם בגדי המזה לא נטמאו בשעה שנוגע או נושא מי חטאת לצורך הזאה. על כרחך מדהבגדים ג"כ הן לצורך המזה. להכי כמזה עצמו דמי ולא מקבל טומאה מהמי חטאת. ה"נ בהאוכלין כשהן לצורך המזה. כמזה עצמו דמי ואינו מקבל טומאה מהמי חטאת. וכ"ש לפמ"ש לעיל (פ"י ל"ג) בשם הרמב"ם. דהטהור לחטאת אף שנגע בהמים שלא לצורך הזאה לא נטמא. א"כ מאכל שנשמר בטהרת חטאת אינו מקבל טומאה מהמי חטאת מדאורייתא. אבל מדנגעה הדבילה בהמי חטאת שלא לצורך הזאה לא עדיפי מאדם כה"ג בנגען שלא לצורך הזאה שנטמא עכ"פ מדרבנן. וחוזרים ומטמאים שפיר שוב להמי חטאת באותה נגיעה. דאע"ג דאדם שנטמא מהמי חטאת אינו חוזר ומטמא אותם (כהר"ב פ"י מ"ו. ועיין תוס' ישנים יומא די"ד ד"ה דאי שכתבו להיפך). שאני הכא. דמדנפלה לשם נפסלה בהיסח הדעת מדרבנן. דלא עדיפי מתרומה שנזרעה דנפסלה מה"ט (כפסחים לד"א). אמנם ק"ל הרי המי חטאת טהורים מדאורייתא קודם שנגע בהן האדם. ושפיר נטמא האדם בטוה"ג מדאורייתא. כשנגע בהמי חטאת שעל פני הדבילה כשנטלה. והרי באותה שעה ודאי טימא להדבילה מדאורייתא. והדרא קושיא לדוכתה. דאמאי חייב מיתה. הרי מחוללת ועומדת היא. ואי"ל כעין תירוץ רבעתוס' על קושיא אחריתא (חולין דקא"א ד"ה בנטמא) דמיירי שתחבה לו חבירו בבית הבליעה. ליתא. דא"כ היכי נטמא האוכלה טומאת הגוף. ותו אפילו היה האוכלה בל"ז טמא טומאת הגוף. עכ"פ הרי חבירו בעצמו נטמא כשנגע במי החטאת שעל פני הדבילה. וחזר וטימא להדבילה טומאה דאורייתא. וגם אין לדחוק ולומר דהכא מיירי שהאוכלה בעצמו תחבה בקינסא. והכניסו לתוך בית הבליעה שלו. ונשארת התרומה בטהרתה. ואעפ"כ נטמא האוכלה טומאת הגוף. דמיירי שהיה על פני הדבילה מים כשיעור הזאה. שנטמא האדם כשנשאה בקינסא. ואעפ"כ נשארת הדבילה בטהרתה. דהנושא מי חטאת מותר לישא תרומה (כלעיל פ"ו מ"ו). ולא נטמאת הדבילה רק ממי החטאת שנטמאה מהדבילה מד"ס. כל זהו דוחק גדול לאוקמה סתמא דמשנתנו בהכי. מלבד דנטלה ואכלה דקאמר תנא. משמע דנטלה להדיא. וגם דוחק לומר דכיון דרבי' דשמואל אשכחן לי' דפליג אשמואל דקאמר פרט לזו שמחוללת ועומדת (כחולין קיג"ב). א"כ י"ל דמשנתנו אתיא כרבי' דשמואל. וזהו כעין תי' הר"ש הכא. ליתא דא"כ ק' הלכתא אהלכתא. דהרי קיי"ל כסתם משנתנו (כרמב"ם ספי"ד מפרה). והרי קיי"ל נמי כהך דשמואל. דבאכל תרומה טמאה. והאוכל טמא טומאת הגוף פטור (כרמב"ם רפ"ז מתרומות). ומ"ש רש"י יבמות (ד"צ ע"א). דבין באכל בטומאת הגוף תרומה טהורה או טמאה קאי עלה במיתה. נ"ל דר"ל באיסור מיתה. וכן באמת פסק הרמב"ם הנ"ל דעכ"פ אסורה לו. והיינו על כרחך כטעמו של רש"י. מדלא חילק הכתוב בין טמאה לטהורה. אלא נראה לי לתרץ קושייתינו הנ"ל. דלבתר מה דמוכח (בחולין קיג"ב). דטעמי' דשמואל משום דאין איסור טומאת הגוף חל על איסור טומאת תרומה. וכך כתבו נמי רבותינו בעלי תוספות (סנהדרין דפג"ב ד"ה פרט). א"כ הכא שטומאת הגוף וטומאת הדבילה באין כאחת. דהיינו בשעה שנגע בהדבילה שהמי חטאת על פני'. והרי באיסור בת אחת כ"ע ס"ל דשניהן חלין. ושפיר חייב מיתה. ולא עוד אלא שיש לומר נמי שאיסור טומאת הגוף קדים לאיסור טומאת הדבילה. דהרי המי חטאת הם על פני הדבילה. ונמצא שבאותה רגע שאוחז הדבילה. קדים נגע במי חטאת שעל פניה. וזהו כעין תירוץ ע"ר אאמ"ו הגזצוק"ל. שהבאתי דבריו הקדושים במהדורא קמא. א"נ נ"ל תירוץ מרווח יותר די"ל דהא דקאמר הכא שהדבילה טהורה. היינו שלא הוכשרה קודם שנפלה למי החטאת. וכדאשכחן טובא במסכת מכשירין. דלשון טהור היינו שלא הוכשר. וא"כ אף שנפלה השתא לתוך המי חטאת. עכ"פ הרי נפילה זו שלא לרצון היה. ואינו מכשיר. ואע"ג דכל משקה טמא מכשיר ומטמא כאחת. אף כשנפל שלא לרצון [כרפ"א דמכשירין]. וכן משמע לכאורה מהרמב"ם [פ"ב מאוכלין הי"ג]. י"ל הרי כבר כ' רבינו הגאון רב"א זצוק"ל [רפ"ק דמכשירין] דזהו רק כשהמשקה אהט"ו מצ"ע. וכמו שהבאתי דברי קדשו שם בבועז סי' ג'. ונ"ל ראיה לדבריו. דהרי לא מני בפ"ו דמכשירין מ"ו. רק זובו ורוקו וכו'. שכולן הן אהט"ו מצ"ע. וכן הרמב"ם [פ"י מאוכלין ה"ה] לא מני אלא אלו. משא"כ במי חטאת שאינן אב רק מדקדש באפר חטאת. דינן כמשקה שנטמא מחמת שנגעו בטומאה. ואינן מטמאין ומכשירין כאחת ושלא לרצון. א"נ יש לומר דהא דמשקין טמאין מכשירין ומטמאים כאחת אפילו בנפלה שלא לרצון. זהו מדרבנן. ומדעכ"פ נטמאת מדרבנן. מטמאה שפיר להמים. ואעפ"כ מדאורייתא אין תרומה זו מחוללת ועומדת. וברוך ד' צורי המלמד ידי לקרב ואצבעותי למלחמת ד' בזכות אבותי הקדושים זצוק"ל:
+
+
+###### Boaz on Mishnah Parah 11:12
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:12](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:12)
+
+
+וגם הכא צ"ל כחד מהנך תירוצים שהבאנו בהדיבור הסמוך. מיהו במשניות שבגמרא. לא גרס לכולה הך בבא דאין בה כביצה. וע"כ משום דמרישא שמעינן לכולה. ולהספרים דל"ג הכא חייב מיתה. נ"ל דה"ט דא"כ הי' צריך לפרש דאכל ממנה כזית ודו"ק:
+
+
+###### Boaz on Mishnah Parah 11:13
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:13](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:13)
+
+
+וקצת מזה כבר כתב ע"ר אאמ"ו הגזצוק"ל. כמו שהבאתי דבריו הקדושים במהדורא קמא בס"ד. אולם בכל זה לא נתיישב רק למה נקט תנא שכא לתוך שאובי מי חטאת דוקא. די"ל דזהו לאשמעינן רבותא דאפילו מי חטאת שטהורים מאד. אפ"ה מטמאי כשאר שאובין. אבל עדיין ק' למה נקט תנא שהיה האדם טהור לחטאת. מה לי טהור לחטאת או טהור לשאר מילי. הרי בין כך ובין כך נטמא מהשאובים. ותו דל"ל למנקט שבא לתוכן רו"ר. שהוא רק טומאה דרבנן. הרי מיד שנגע בהן רגלו נטמא טומאה דאורייתא מדנגע מי חטאת שלא לצורך הזאה. ואת"ל הרי קיימא לן דטהור שנגע במי חטאת שלא לצורך הזאה. אע"ג שנטמא הוא עצמו. אפ"ה אינו מטמא למי החטאת באותה נגיעה [כהר"ב והר"ש פ"י מ"ו]. וא"כ אי הוה נקט טהור שנגע בהמי חטאת סד"א דוקא בנגע. שנשארו המים בטהרתן. וכדאמרן. אז נטמא הנוגע מהמי חטאת ונעשה ראשון דאורייתא. אבל בבא לתוכן ראשו ורובו שנטמא גופו מדהן שאובין. חוזר ומטמאן. דהרי טומאתו מהן אינו מדהן מי חטאת כשרין. רק מדהן שאובין. ולהכי שפיר חוזר ומטמא להמי חטאת. ולפיכך כיון שנטמאו המי חטאת סד"א דבכה"ג אין עושין להאדם הבא לתוכן ראשון. קמ"ל דכיון דמיד שנגע בהו ראש רגלו נעשה ראשון דאורייתא. דהרי אז המים טהורין היו. להכי אף שאח"כ כשבא לתוכן רו"ר נטמאו המים. שוב אין טומאת ראשון דאוריי' פורחת מגופו. ובהא יתורץ גם קו' השנויי'. דמה"ט נקט נמי הטהור בחטאת. מדבעי לאשמעינן רבותא. דאע"ג דמדהוא טהור לחטאת. אמ"ט להמים בנגיעתו [וכמ"ש לעיל בשם הרמב"ם]. אפ"ה בבא לתוכן רו"ר טימאן. ואעפ"כ נעשה האדם אהט"ו בשעה שהסיטן. אבל כל זה ליתא. דהרי נגיעתו בהן שלא לצורך הזאה היה וקודם שבא רו"ר. כבר נגע בהן ונטמא טומאה דאורייתא. והיכי ס"ד שתפקע ממנו הטומאה אח"כ כשיבוא לתוכן רו"ר ויטמא המים. וא"כ זו פשיטא ומה קמ"ל. והר"ב ז"ל כאן נשמר מזה. והביא דעת הרמב"ם שהזכרנו דבריו בפנים [סי' ל"ג] דהטהור לחטאת אינו נטמא כשנגע או נשא מי חטאת. ולפי דבריו הללו יש לומר דשפיר נקט הכא הטהור לחטאת לרבותא. דאף דכשהוא טהור לחטאת לא נטמא הוא כשנגע בהמי חטאת. אפ"ה כשאחר נגיעתו בא לתוכן ראשו ורובו, נטמא. וכ"ש מי שאינו טהור לחטאת. הרי מיד שנגע בהן נטמא וא"צ שיבוא לתוכן רו"ר. אבל הרי כבר הוכחנו לעיל (סי' י"א). דהרמב"ם חזר בו מזה בחיבורו. וס"ל באמת דאפילו היה טהור לחטאת ממש. כל שנגען או נשאן שלא לצורך הזאה נטמא. וא"כ ק' שפיר הכא למה צריך שיבוא לתוכן רו"ר ויטמא גם טומאה דרבנן. הרי כבר טמא ועומד הוא מטומאה דאורייתא משעה שנגע בהן ראש רגלו. ופשיטא טפי מביעא בכותח שאין טומאה זו פורחת ממנו אח"כ כשבא לתוכן רו"ר ונטמאו המים. ואם גם נתיגע לפשר דברי הרמב"ם שבפירושו במשניות עם דבריו שבחיבורו. ונאמר שמה שכתב רבינו בפירושו בכלל הז' סוף פ"י דמכילתין. דהטהור לחטאת אינו נטמא ממי חטאת היינו בנגען או נשאן לצורך הזאה. אבל היכי נדחק נמי לומר דמשנתנו דמשמע מינה שלא נטמא מנגיעת המי חטאת. נמי מיירי שבא לתוכן רו"ר לצורך הזאה. זהו הדבר שאין הדעת סובלתו כלל. וגם בל"ז קשה למה נקט שבא לתוכן ראשו ורובו. שהוא דבר שאינו מצוי. טפי הוה לי' למנקט שנפלו עליו ג' לוגין מי חטאת. שפשוט ג"כ שנטמא מהן כאילו הן שאר שאובין [סוף זבים]. והרי זה אפשר ומצוי טפי. ואת"ל לפמ"ש תוס' [שבת דיג"ב ד"ה וטהור] דדוקא טבו"י שבא רו"ר לשאובין נטמא. אבל בשנפלו ג' לוגין אפי' על טהור נטמא. א"כ י"ל דשפיר נקט שבא לתוכן רו"ר לרבותא. דאילו שנפלו עליו ג"ל פשיטא שנטמא. אלא אפילו בא לתוכן רו"ר. והרי טהור גמור הי'. דבכה"ג בשאר שאובין היה טהור. אפ"ה במי חטאת שהן בל"ז אהט"ו. גזרו בהו רבנן דאפילו טהור גמור שבא לתוכן רו"ר יטמא. אבל הרי הרמב"ם (רפ"ט מאהט"ו) פסק דלא כרבעתו"ס. אלא דגם טהור גמור שבא רו"ר בשאובין נטמא. ותו דגם לרבעתו"ס בעצמן לא יתיישב. דבאמת גם טבול יום מקרי טהור לחטאת. מדכתיב והזה הטהור על הטמא [כיבמות דע"ג. ועמ"ש בס"ד לעיל פ"ג מ"ז]. וא"כ גם הוא בשבא ראשו ורובו בשאר שאובין הי' נטמא. כמו במי שנפלו עליו הג' לוגין. וטפי הו"ל למנקט שנפלו עליו ג' לוגין דמצוי טפי. ומה רבותא יש בשבא לתוכן טפי ממי שנפלו עליו. ואפשר דטהור לחטאת דנקט תנא. לרבותא דטומאת המים נקטי' (ולא לרבותא דטומאת האדם כפי מ"ש לעיל). דלא מיבעיא בטמא לחטאת. הרי מיד שנגע טימא המים. אלא אפילו הטהור לחטאת. אע"ג שבתחלת נגיעתו נטמא הוא מהמים מדנגע בהן שלא לצורך הזאה וכמש"ל. עכ"פ לא חזר וטימא המים באותה נגיעה. דכיון דכל טומאתו היא מחמת שנגע במי חטאת טהורין. איך יחזור ויטמא אותן בטומאתו שבא מכח מי חטאת טהורים. ולא שייך בכה"ג לומר שיאמרו המי חטאת להאדם הנטמא מטמאיך לא טמאני ואתה תטמאני (כלעיל פ"ח מ"ב). דהכא שאני שכל הטומאה שנטמא בה האדם. מכח עצמות המי חטאת שהיו טהורים בא. דאילו היו טמאים. היו מדאורייתא הטומאה פורחת מהן (כרכ"מ פט"ו ה"ב מפרה). וא"כ לא טימא המים בתחלת נגיעתו בהן. ואפ"ה כשחזר ובא לתוכן רו"ר. הרי זאת הטומאה לא נגרם לו מחמת שהן מי חטאת רק מחמת שהן שאובין. אע"ג שכבר טמא היה טומאה דאורייתא. ואיך טומאה קלה חלה על טומאה חמורה. אפ"ה כיון שזאת הטומאה השנייה הוא ממין טומאה שחל ג"כ על מי חטאת. חלה ג"כ השתא על האדם שבא לתוכן. ותו הרי מיד שנגע בהן ראש רגלו נטמא והיה צריך ביאת מים מן התורה. ולפיכך כשחזר ובא לתוכן ראשו ורובו טימא למי החטאת כלקמן (מ"ו). ואי"ל כיון שלא מש גופו מהמים מתחלת נגיעתו בהן עד סוף שבא ראשו ורובו לתוכן. כנגיעה אחת חשיבא. והו"ל כאילו נגע במים ולא מש ידו מהם זמן ארוך. אפ"ה המים נשארו בטהרתן. שאני ושאני. דטומאה ראשונה משום נגיעה היא. ושנייה מביאת רו"ר לתוכן. והו"ל שפיר כאילו נגע וחזר ונגע בהן שוודאי טימאן (ודו"ק). אבל אם היה טמא לחטאת הרי גם קודם נגיעה היה צריך טבילה עכ"פ מד"ס. ומיד בנגיעתו בהן הי' מטמא המים. ולא היה צריך לומר שבא לתוכן רו"ר. וא"כ מה"ט לא הוה מצי למנקט שנפלו על הטהור לחטאת ג' לוגין מי חטאת. ושנטמא וטימא להמים. דהרי בכה"ג הנגיעה במי חטאת ונפילתן עליו באין כאחת. ובכה"ג לא נטמאו המים. דהטומאה חמורה לא הניחה להטומאה קלה שתחול. וכחדא נגיעה אריכא חשיבא. ולא נטמאו המים (ודו"ק). אולם אם שבכל זה הדין דין אמת וכדמוכח נמי מלעיל (פ"י מ"ו) כשנגע שניהן בשתי ידיו. דדוקא מדנגע בקנקן התרומה והקודש טימא להמי חטאת ולא מכח שנגע בהמי חטאת שלא לצורך הזאה. שנטמא וחזר וטימא להמי חטאת. אע"כ דכל טומאה שבא מכח מי חטאת טהורים. לא אלים לחזור ולטמא המים עצמן. אפ"ה דחיקא לן מילתא טובא לומר דמשנתנו אתא לאשמעינן טומאת המים. והרי במשנתנו לא נזכר כלל דין המים רק דין האדם שבא לתוכן. והרי בו אין חילוק בין שהיה טהור להן או טמא להן. או בין שנטמא מנגיעת המי חטאת או מחמת ביאת ראשו ורובו בהן. בין כך וכך נטמא האדם. ואדרבה טומאה שע"י נגיעת מי חטאת דאורייתא היא. וא"כ יד קרת השמיעני תנא שנטמא מדבא לתוכן רו"ר. ואעפ"כ אין לנו מקום מפלט להבין משנתנו הקדושה. רק בשנאמר שרצה התנא להשמיענו שגם המים טמאים ואע"ג שאין זכרון לדין המים במשנתנו. אפ"ה ע"כ צ"ל שסמך התנא א"ע במ"ש שנטמא. דהיינו שניתוסף להאדם טומאה יתירה ע"י ביאת רו"ר בשאובין. א"כ ממילא נטמאו על ידו גם המי חטאת. דאל"כ מה הוספה יש בטומאה השנייה מטומאה דאורייתא שכבר היה עליו תחלה. וכן כתבו הרא"ש והר"ב כדבר פשוט שהמים נטמאו. ואפשר דנטמאו גרסי' בסוף המשנה:
+
+
+###### Boaz on Mishnah Parah 11:14
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:14](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:14)
+
+
+כך נ"ל להוסיף בדברי רבינו הרא"ש. ול"מ היה נ"ל דדוקא בסיפא נקט לשון פוסל. מדפליגי רבנן בתרומה וקאמרו דבכולן רק פוסל. אבל הכא נקט לשון מטמא. כדי למכלל תרומה וקדשים בהדי חולין בחדא מחתא:
+
+
+###### Boaz on Mishnah Parah 11:15
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:15](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:15)
+
+
+כך כתב רב"א. והיינו בשיטת הרמב"ם (פ"ג מביאת מקדש הט"ו). ואני בעניי כתבתי לעיל סי' כ"ד. ליישב לשון המשנה גם לדעת הראב"ד דלעיל קמ"ל דאפי' חוץ לעזרת ישראל. עכ"פ איסורא איכא:
+
+
+###### Boaz on Mishnah Parah 11:16
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:16](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:16)
+
+
+ולתוס' (שבת יג"ב ד"ה וטהור) דרק בטבול יום גזרו הך גזירה. וא"כ בל"ז אסור בקודש ופוסל בתרומה לר"מ (במ"ד) מדהוא טבול יום. ול"ל שבא ראשו ורובו במים שאובין. י"ל דמיירי דאף שאח"כ העריב שמשו אסור בהן עד שיטבול שוב מחדש לביאתו רו"ר בשאובין. ולטבילה שנייה זו אין צריך הערב שמש:
+
+
+###### Boaz on Mishnah Parah 11:17
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:17](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:17)
+
+
+כך כ' הר"ש והרא"ש. ולא זכיתי לידע למה לא הביאו רבותינו גם טומאת עכומ"ז שהן כזבים לכל דבריהם מדברי סופרים (כנדה לד"א). וכ"כ לא הביאו טומאת ע"ה שדינו מד"ס כזב (כחגיגה די"ח ב') (רמב"ם פ"י ממשכב ופי"ג מאהט"ו). ועוד שיירו טובא. כגון גר שמל שצריך הזאה ג' וז' וטבילה. וישראל שמל עכ"פ טבילה צריך (כפסחים צב"א ועיין תוס' שם). וכ"כ בגדי פרושים שהם כמדרס לתרומה וקודש וכו' (כחגיגה יח"ב). וכ"כ היסח הדעת שלא ידע בוודאי שלא נטמא במת. צריך הזאה ג' וז' וטבילה מד"ס [כזבחים צט"א]. ואף הם צריכי טבילה רק מד"ס. אפ"ה מטמאי לקודש ולתרומה ולחולין. אלא אין למדין מן הכללות אפי' כשנאמר בהן חוץ (כעירובין כז"א):
+
+
+###### Boaz on Mishnah Parah 11:18
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:18](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:18)
+
+
+מיהו לרמב"ם (רפ"ט מאהט"ו) רק כל טומאה שעיקרה מדבריהם אין טבילתה צריך הע"ש. ולר"ש (טהרות פ"ח מ"ג) כל טומאה דלא שייך בחולין א"צ בטבילתה הערב שמש. ולכ"ע הטובל מדנטמא בעכומ"ז. או בטומאת ע"ה. וכ"כ טבילת גר אחר שמל (ואפשר גם אחר שטבל ישראל ערל אחר שמל). וכ"כ אחר הטבילה של הכהן השורף הפרה אחר שסמכו ידיהם על ראשו (כלעיל פ"ג מ"ז וח'. ועמ"ש שם בס"ד סי' מ"ב). וכ"כ אחר הטבילה של המסיח דעתו מטהרת גופו. כל אלו הטבילות צריכין ע"ש:
+
+
+###### Boaz on Mishnah Parah 11:19
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:19](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:19)
+
+
+ול"מ היה נ"ל דאם כפי' זה. טפי היה שייך להתנא לומר אזוב סתם. אלא מדיש כמה מיני אזוב. שכמה מהן נקראים סתם בשם אזוב. וכולן מה"ט כשרים. להכי קאמר התנא. דאפילו אותו המורגל טפי. שכששואלין לאדם לאיזה אזוב הוא מתכוון. צריך הנשאל להורות באצבע עליו. ולומר לאזוב זה אני מתכוון וכלעיל [פ"ג סי' ס"ב] ששואל ואומר אזוב זה אתם רוצים שאשליך. אפ"ה אין מלת "זה" כשם כנוי. והקשה לי מהו' משה טארן נ"י. למה לא הזכיר התנא בארז ושני תולעת שנצרכים ג"כ להשלכה לתוך שרפת הפרה. דשם לווי פוסל בהו. ואני חזקתי זרועות קושיתו. דמדקאמר גם בהו לעיל [פ"ג] זה זה. ש"מ דגם בהן יש מינין הרבה. וכדאשכחן באמת בארז. דקאמרי' גבי' בפירוש [ר"ה דכג"א] עשרה מיני ארז הן. וי"ל דאף דקאמר התם מיני ארז הן. היינו דדומין בצד מה בטבען להדדי. אבל עכ"פ בשם פרטי שלהן. יש לכל א' שם מיוחד לבד. וכמפורש בר"ה שם. שזה נקרא תדהר וזה הדס וכו'. וכמו כן בשני תולעת. יש כמה מינין שדומין קצת במראה. ולהכי המשליך שואל על הארז ושני תולעת שמשליך. זה זה. אם ישליך ארז ושני תולעת אלו. אבל בין בארז ובין בתולעת שני. אין בכולן גם אחד שנקרא בשם ארז או שני תולעת עם כנוי. ורק א' מהן נקרא כך ובלא שום כנוי. אבל באזוב יש כמה מינין שכולן נקראים בשם אזוב. ורק כמה מהן שנקראין אזוב עם שם כנוי. וסד"א מדעכ"פ נקרא בשם אזוב. יהיה כשר. קמ"ל. ובאמת לעיל [פ"ג] לא היה צריך לשאל על הארז ושני תולעת שמשליך. אם הן אותן שצותה תורה. דהרי אין בהנך מין אחר שנקרא כך. ואפ"ה מדיש כמה שדומין קצת במראה או בטבע למין הכשר. לפיכך שואל על המושלכים בפרהסיא. לפרסם שכל מעשיו עושה ע"פ ב"ד ולא כדעת הצדוקין:
+
+
+###### Boaz on Mishnah Parah 11:20
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:20](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:20)
+
+
+ובערוך ערך כחל פי' דכוחלי מראהו ככחל. וק"ל עכ"פ לפי מ"ד [בסוכה יג"א] דדוקא בהיה משונה בשם בשעת מתן תורה פסול. א"כ למה יפסול אזוב רומי. הרי על כרחך שם זה לא היה לו בשעת מתן תורה. דהרי רומי לא נבנית רק אחר שנשא שלמה את בת פרעה [כשבת נו"ב]. י"ל דמדכנינן למין זה שם לווי. ש"מ דמשונה במינו מסתם אזוב. ולהכי גם בשעת מתן תורה כשרצו להזכיר מין ההוא היו מכנין לו שם לווי אחר. ורק אח"כ כשנבנית רומי סביב למקום גידולו. כנוהו על שם רומי. וגם לרבא התם [בסוכה יג"א] דקאמר אמרור של פסח. הני מרריתא סתמא שמייהו והא דקרי להו מרריתא דאגמא דגדילי באגמא. דק' לכאורה. א"כ למה יון ורומי פסילי במשנתנו. הרי גם הנך על שם גדולן נקראים. י"ל התם אין שום מין אחר שנקרא מרריתא סתם רק הך מרריתא שגדל באגמא. וא"כ בשם מרריתא לבד כבר ניכר המין. דהרי בכל מיני מרור שהזכירה המשנה [פסחים פ"ב מ"ו] אין גם א' שנקרא מרירא. וכשיאמר אדם מרירא סתם. לא ממליך עלי' שליח לשאל לאיזה מין מרירא מתכוון. דהרי רק מין א' נקרא כך. ורק דהרוצה להודיע מקום גדולו. יפרש יותר ויאמר מרירא דאגמא. והא למה זה דומה כאומר חסא שבגן ראובן. מדגדל שם. דלא ס"ד שיפסול משום זה מדהוה כשם לווי. אבל הכא כשיש כמה מינין שנקראין בשם אזוב. והשואל אזוב סתם. לא יעלה על הדעת שמתכוון על אזוב יון וכו'. והרי כל מידי דלא ממלך עלי' שליח לאו בר מיני' הוא [כנדרים נד"א]:
+
+
+###### Boaz on Mishnah Parah 11:21
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:21](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:21)
+
+
+ורתוי"ט כתב דלעולם מיירי בסתם תרומה. ואפילו הכי אינו מטמא למי חטאת. דמיירי באין בו כביצה. ולפי דברי רבינו י"ל דהיינו דקמ"ל בסיפא ואם הזה כשר. דאע"ג דכיון דלא נשמר לשם חטאת. הוא אזוב זה טמא הוא לחטאת. דהרי כל לקבל טומאה בין כמאכל ובין במשקה א"צ שיעור [כרמב"ם פ"ד מאוכלין ה"א]. וכן פסק רש"י ורשב"ם [פסחים לג"ב. וקכא"א] ודלא כרבעתו"ס [לג"ב]. קמ"ל דאפ"ה בדיעבד מהני בשהוזה עמו. ואילה"ק לדבריו הרי לעיל [פ"י מ"ב] סתמא קתני. וכלל אוכלין בהדי משקין. דלכ"ע משהו משקין מטמאים אחרים. א"כ גם אוכלין כן אפילו משהו מהן מטמאין להמי חטאת. והיינו ודאי משום חומר דמי חטאת. ליתא דהרי בפרקין (מ"ג) מפורש יוצא דגם מי חטאת אינו מקבל טומאה מפחות מכביצה. אע"כ במשנה ב' דפרק י'. אוכלין ומשקין דקתני. לצדדין קתני. דבאוכלין צריך דוקא שיהיו בהן כביצה. מיהו אפ"ה לפענ"ד דחיקא לן מילתא. דכיון דעכ"פ טמא האזוב מד"ס למי חטאת. איך יהי' כשר להזות עמו. ומ"ש מתרומה טמאה ברישא פחות מכביצה. דוודאי כלל נמי כשטמא מד"ס. ולא מצינו להקל כ"כ במי חטאת. מלבד דסתמא דמשנתנו משמע בין יש או אין בו כשיעור [ועיין בדברינו לקמן סי' כ"ג] ודו"ק:
+
+
+###### Boaz on Mishnah Parah 11:22
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:22](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:22)
+
+
+כך פי' הר"ב. אמנם בתוספתא [ספ"י] אמרינן דלר"א יונקות היינו גבעולין שלא גמרו [והיינו ענפים רכים שלא נתקשו עוד]. תמרות. היינו שלא הנצו כל עיקר [ר"ל שאין בהם שום פרח עדיין]. ולרבנן. יונקות היינו שלא הנצו כל עיקר. ותמרות היינו גבעוליין שלא גמרו. ונ"ל דמדקרו לי' רבנן תמרות. על כרחך דשלא גמרו דקאמרו רבנן. ר"ל שלא גמרו פירות שבהן. אלא שהנץ שבראש האזוב שבאמצעיתו יגדל הפרי. עדיין עומד סגור כתמרה סביב הפרי שטמון תוך הנץ. והרי זהו מה שפי' הר"ב על יונקות:
+
+
+###### Boaz on Mishnah Parah 11:23
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:23](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:23)
+
+
+כך כתב רב"א. ומשמע מדבריו לכאורה הא איפכא לא. דהוקש אזוב למים שנפסלו במלאכה [כפ"ו מ"א] וכ"ש בעשה בעצמן מלאכה. לא עדיף מבנט"י מד"ס דנפסלו [כידים פ"א מ"ג]. ולפע"ד נראה דקמ"ל דאף שכשלקחוהו אחר ההזאה להמצורע. הרי הסיח דעתו מהמי חטאת שעדיין הגבעולין מלוחלחין בהן. והרי נטמא עי"ז המי חטאת וטימא האזוב. קמ"ל דלטהרת מצורע רשאי להזות גם להזות בו מי חטאת. דבהזאת מצורע ליכא במים שנשארו על האזוב שום חשש טומאה. וסגי במנגבו. מה אמרת. הרי לא שמר האזוב לשם חטאת. ונמצא שהוא טמא לחטאת. והרי באזוב טמא אסור להזות [כלעיל ל"ו] ליתא. דכמו שאם הכינו להזאת מי חטאת הו"ל כעצים שאינו מקבל טומאה [כלקמן מ"ו]. ה"ה בהיה מיוחד להזאת מצורע דינו כעצים שאינו מקבל טומאה כלל. גם א"א לפסול אזוב זה למי חטאת מדנעשה בו מלאכה. ולא מצינו מלאכה שפוסלת רק במים [כפ"ו מ"א] אבל באזוב לא:
+
+
+###### Boaz on Mishnah Parah 11:24
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:24](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:24)
+
+
+ונ"ל דכ"ש בשלוקח יותר מג' גבעולין. או בשיש בהשורש א' שבג' השרשים טפי מגבעול א', דכשר. דהרי לא כתיב גבה מנין. שיהיה שייך בה בל תוסיף. רק אגודה ילפינן בג"ש מפסח. והיינו רק שלא יהא פחות מג' גבעולין דאין אגודה פחות מג'. ופשוט דגם יותר מג' נקרא אגודה. אמנם קשה למה לא ילפינן נמי בהך ג"ש דנצטרך אגודה גבי השלכה לתוך שרפתה [לעיל פ"ג מי"א]. וכ"כ גבי טהרת מצורע [נגעים פי"ד מ"א]. והרי גם בהנך תרי כתיב אזוב והרי כל ג"ש סתם נאמרה. ומה עדיף הך מהנך [ועיין תוס' מנחות כז"א ד"ה לא. ותוס' שבת קל"א ד"ה סד"א]. ונ"ל דרק גבי הזאת מי חטאת ילפינן ג"ש זו. משום דבשניהן כתיב לקיחה סמוך לאזוב. דבפסח כ' ולקחתם לכם אגודת אזוב. ובמי חטאת כ' ולקח אזוב. משא"כ באינך. והרי כל דאיכא דדמי לה. לדדמי לה מדמינן [כיומא דב"ב].
+
+
+###### Boaz on Mishnah Parah 11:25
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:25](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:25)
+
+
+והא דנקט בכה"ג שיאגדם. והרי גם כשהיו קלחין וגבעולין נפרדים ג"כ צריך שיאגדם. נ"ל דקמ"ל דלא תימא הרי כשהן מחוברין יחד. אגודים ועומדין הן. וא"כ לא יחלקם ולא יצטרך לחזור ולאגדם יחד אח"כ. קמ"ל דאגוד בידי שמים לא שמי' אגוד [כסוכה יג"א]. ולרמב"ם הנ"ל שמחלק רק השרשים זמ"ז. י"ל דקמ"ל הכא דוקא כשמחלקם ואח"כ יאגדם. אבל שיאגדם ואח"כ יחלקם, לא. מדהו"ל כעין תעשה ולא מן העשוי. ואע"ג דאין האגוד מעכב. אפ"ה לכתחלה צריך אגוד. מיהו להך או לאינך גירסא. דהא בשיש רק גבעול א' משורש א' לא מהני שיחלקם לג':
+
+
+###### Boaz on Mishnah Parah 11:26
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:26](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:26)
+
+
+כך כתב רש"י שם. ומשמע דדוקא כשכבר הזה בהן נקרא שיריו וכ"כ במנחות [דלט"א] גבי ציצית נמי י"ל דדוקא כשכבר עשה בהן המצוה נקרא שיריו. אבל כשלא עשה בזה ובזה המצוה עדיין. רק שהיה מתחלה מזומן כדינו ונאבד א'. אין זה נקרא שיריו. ותמהני על רבינו הטור [בי"ד מ"ג] שכתוב דלשון שיור היינו פחות מחציו. והרי קמן דשיור הוא טפי מחציו. ואת"ל דרבינו הטור קאמר היכא דנזכר שיור בגוף א'. משא"כ הכא דמיירי בג' גופי'. ק' נמי מכלים [פ"ה משנה א'] דאמרינן שם בפירוש ושיריו ברובו. וא"כ מנ"ל דסגי בטחול בנשתייר פחות מחציו מדנקט הש"ס לשון נשתייר. והיותר תמוה שגם בש"ע שם ס"ד הועתק דין זה. ולא ראיתי לא' מרבותינו שהתעורר להקשות על זה וצ"ע:
+
+
+###### Boaz on Mishnah Parah 11:27
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:27](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/11:27)
+
+
+ולכאורה משמע אפילו בב' לריעותא שנשתייר רק ב' והן קצרים. אפ"ה כשר. והיינו דנקט גרדומיו לשון יחיד ולא גרדומין. ור"ל גרדומיו של שיעור זה שזכרנו. דהיינו ב' גרדומין מן השיעור ג' שאמרנו. וכ"כ ברישא נקט שיריו נשון יחיד. ר"נ שנ שיעור זה שנזכר מקמי הכי. ותמה רתוי"ט על הרמב"ם שכתב כן במצורע. ולא בהלכות פרה דמוקדם בחיבורו. ומנ"ל לחלק בינייהו. ותפס עליו הגאון הגדול מהו' עקיבא זצוק"ל דאשתמיטתי' לרתוי"ט דברי הרמב"ם [מפרה פ"ג ה"ב] שכתב להדיא באזוב דטהרת טמא מת אין פחות מטפח. עכלה"ט. ויאמר הקטע לא כתב הרמב"ם שם כן להדיא. רק לענין האזוב שמשליך תוך שרפת הפרה כ' גבי' וז"ל ואין אזוב פחות מטפח. וא"כ עדיין לא נרפאה הקושיא שהקשה רתוי"ט להרמב"ם. דאי נמי נימא שכוונת הרמב"ם שם. דאזוב שנזכר בכל מקום שיעורו טפח. הדרא הקושיא להרמב"ם ז"ל דלמה הוצרך שוב לפרש כן במצורע. ולא גם בהזאת מי חטאת [בפי"א] וצ"ע:
+
+
+
+## Chapter 12
+
+###### Boaz on Mishnah Parah 12:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:1)
+
+
+והיינו דקאמר בתוספתא ר"י פוסל בשנייה מפני שמימיו נסחטין. ר"ל לטעם קמא היינו שנסחטו מהאזוב מי ההזאה בהוצאה הראשונה. ולטעם ב'. ר"ל שבהזייה ב' מימי האזוב עצמו דהיינו שרף שלו נסחטים. ולהטעם ג'. ר"ל שע"י שנתרכך האזוב כבר בהזאה ב'. מימי חטאת שעליו נסחטין לצואר הצר. ורב"א הסביר לטעם ג' עוד טעם אחר לפסול הזאה שנייה וע"ש:
+
+
+###### Boaz on Mishnah Parah 12:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:2)
+
+
+כך נ"ל לשיטת הראב"ד [פ"י מפרה ה"ז]. אבל לרמב"ם שם צריך שיכוין ממש לטהרו בהזאתו. וצ"ל דס"ל דאע"ג דקיי"ל דדוקא במצוה שאינו פעולה כלום כגון שומע קול שופר וכדומה, צריך כוונה לצאת. אבל ביש בה מעשה. כגון אכילת פסח ומצה. ואפילו רק דיבור כקורא שמע וכדומה. אין צריך כוונה לצאת [כרמב"ם פ"ב משופר ה"ד]. אפ"ה הכא שאני דרביי' קרא דצריך שיכוון לטהרו [כרש"י סוטה לט"א]:
+
+
+###### Boaz on Mishnah Parah 12:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:3)
+
+
+וא"ת כיון דעיקר טעם משנתנו. מדצריך שיתכוון להזות על הכלי. א"כ ממ"נ. אם התכוון להכלים שבצדדים פשיטא דגם הכלי שבהצדדים שלאחוריו כשרים. דהרי התכוון גם להם. ואי לא התכוון לאותן שבצדדים. שלפניו אמאי כשרים. י"ל דמיירי שאמר שמתכוון להכלים שלפניו. וקמ"ל דבמלת שלפניו נכלל נמי צדדים שלפניו:
+
+
+###### Boaz on Mishnah Parah 12:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:4)
+
+
+ודברי הר"ב דמשמע מדבריו שהן טמאין. במחכ"ר אינן בדווקנא דא"כ הו"ל להתנא לומר בקיצור. התכוון להזות על הטמא והזה על הטהור. ותו דהרי מדמפרש תנא למילתא בסיפא. וקאמר על האדם והזה על הבהמה. הרי מבורר כדברינו. דאל"כ למה נקט בהמה ולא רבותא טפי. דהיינו אדם טהור [ועיין רמב"ם פ"י מפרה ה"א]:
+
+
+###### Boaz on Mishnah Parah 12:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:5)
+
+
+וא"ת עכ"פ גם בהתכוון לבהמה והזה על האדם. למה יפסול המים שבאזוב. ומ"ש ממים מקודשין שחישב עליהן לשתות שלא נפסלו. ואפילו הטה כבר החבית לשתות [כלעיל פ"ט מ"ד]. ונ"ל דארבה סתמא דהכא היינו כר' יהושע דהתם דקיי"ל כוותיה. דהרי הכא נמי אף שחישב על המים שבאזוב מחשבה שאינה ראויה. וגם עשה מעשה לשם כך. דהרי טבל על דעת מחשבה זו. אפ"ה לא נפסלו המים שבאזוב. וכדמסיק דהמים שחזרו ונטפו לתוך הכלי שהמי חטאת בו כשרים. ורק משום דהטבילה צריכה ג"כ להיות ע"ד הזאה כשרה וזו שחישב בשעת טבילה להזות על בהמה. הו"ל כאילו לא טבל כלל להזאה כשרה. ולכן אסור להזות בו:
+
+
+###### Boaz on Mishnah Parah 12:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:6)
+
+
+והקשה ע"ר אאמ"ו הגזצוק"ל לפי' הרב והרמב"ם דכיון דקתני התכוון להזות לבהמה ל"ל תו למיתני והזה על האדם. הרי כבר נפסל מדהתכוון לבהמה. ותי' דסד"א דמדחזר והזה על האדם. מעשה מוציא מידי מחשבה [כקדושין דנ"ט וספכ"ה דכלים]. קמ"ל דהכא שאני דמדנפסל תו לא יוכשר. עכלה"ט. ופשוט דלראב"ד ורב"א הנ"ל לא הקשה ע"ר זצוק"ל קושייתו. דלדידהו הרי ודאי אדרבה אצטריך לאשמעינן שהתכוון לשם כך והזה לשם כך. לאשמעינן אף שכבר נפסל. מעשה מוציא מידי מחשבה בתחלה. וחוזר לכשרותו. ול"מ היה נ"ל דבהא פליגי. דלרמב"ם דוקא מעשה שעשה בכוונה מוציא מידי מחשבה בתחלה. אף שגם עמה היה מעשה. ולראב"ד גם מעשה בלי כוונה מוציא מידי מחשבה בתחלה ודו"ק:
+
+
+###### Boaz on Mishnah Parah 12:7
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:7)
+
+
+ומ"ש בתוספתא מים המנטפים פסולים. צ"ל דהיינו המים שנטפו מהאזוב על הטמא. אפילו ע"י כח ההזאה בהרימו ידו פסולים. א"נ דלתוספתא בנטפו מהאזוב לכלי ריקן נפסלו. דדוקא בחזרו ונתערבו עם המי חטאת שבכלי מכשיר במשנתנו:
+
+
+###### Boaz on Mishnah Parah 12:8
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:8)
+
+
+ותמהני מאוד א"כ איך אפשר שיהיו המנטפין כשרים. והרי אותו האדם שהטביל את האזוב להרמב"ם או הזה בו להראב"ד על דבר שאינו מקבל טומאה. הרי נשא המי חטאת שבאזוב שלא לצורך הזאה. ונטמא האדם מיד [כרמב"ם רפט"ו מפרה]. והוא צריך ביאת מים חיים מן התורה. שפוסל המי חטאת שבאזוב כשנשאן [כפי"א מ"ו]. ותו גם בל"ז כיון שנטמא האדם. והוא נוגע בהאזוב. ואע"ג דהאזוב עצמו מדיחדו למי חטאת אינו מקבל טומאה [כלעיל פי"א מ"ח]. עכ"פ כיון שבאותו שעה שנגע האדם בהאזוב. האזוב נגע גם במי חטאת הבלועין בהן. הרי אין מונין ראשון ושני בחטאת והו"ל כאילו נגע האדם בהמי חטאת הבלועין בעצמן. ונטמאו המי חטאת גם במגע [כלקמן מ"ו]. ואת"ל כיון דכל טומאת האדם מכח מי חטאת הטהורים קאתי להכי אינו חוזר ומטמאן [כלעיל פי"א סי' כ"ב. ועי' תוס' ישנים יומא די"ד ד"ה דאי שכתבו להיפך]. עכ"פ ק' רישא בשטבל על דעת כך והזה על דעת כך. לרמב"ם ודעימי' שהכל הולך אחר כוונתו בשעה שהטביל ק' רישא וסיפא. רישא ק' דקאמר דבטבל האזוב להזות על אדם טהור הראוי לקבל טומאה. והזה באמת על הבהמה. רשאי להזות עם המים שמובלעין עדיין בהאזוב. ואמאי. נהי שלא נטמאו המי חטאת שבאזוב. עכ"פ האדם נטמא מדהזה הזאה פסולה ונשא מי חטאת שלא לצורך הזאה. וקרא צווח והזה הטהור על הטמא. וזה טמא הוא. וכ"ש דק' סיפא נמי. בשהתכוון בשעה שטבל האזוב להזות על הבהמה. האיך אמרינן שישנה ויחזור לטבול האזוב כדי להזות על הטהור. הרי כבר נטמא המזה מדנשא ודאי מי חטאת שלא לצורך הזאה. ואיך ישנה ויטבול האזוב תוך הכלי שהמי חטאת בתוכן. הרי יטמא המי חטאת שבכלי כשיסיטן. ואיך יזה מהן על הטמא. והרי הוא עצמו טמא. והתורה הצריכה שיהיה המזה טהור. ודוחק מאוד לומר דהא דקאמר במשנה ישנה. ר"ל אדם אחר יחזור ויטבול האזוב להזות על הטמא. ואיך כל רבותינו המפרשים יעלימו עין מאפרוחיהם הרכים שבקן הטהור מלפרש לנו כן. וגם להראב"ד ורב"א קשה רישא וסיפא. דברישא קאמר לא ישנה. ופי' הראב"ד דאסור להזות מהטפה שנשארה בהאזוב. והיינו משום שהזה באמת על דבר שאינו מקבל טומאה. וק' ול"ל הך טעמא. והרי בל"ז אסור להזות בהזאה שבידו מדהוא אדם טמא. וכ"ש דקשה סיפא בהתכוון בשעת טבילה להזות על בהמה. דאמרינן דרשאי לשנות להזות מי החטאת שנשארו עדיין בהאזוב. על אדם טמא. וק' והאיך יהיה רשאי הרי טמא הוא מדנשא מי חטאת שלא לצורך הזאה. ודוחק ג"כ לומר דדוקא כשנשא המי חטאת בעינא שראויין להטביל בהן האזוב ולהזות מהן, נטמא. אבל הנך מי חטאת שבלועין באזוב אין ראויין להזאה עד שיוחזרו לתוך המי חטאת שבכלי. להכי קודם שחזרו להמי חטאת שבכלי אינן ראויין להזאה. ואינן מטמאין להנוגע והנושא אותן. ליתא, דהרי אם גם נפסלו וגבלו בטיט מטמאין עכ"פ מדרבנן [כלעיל פ"ט מ"ה]. וכ"ש הנך דעדיין ראויין להזאה. ודאי לא גרעי מדבילה מלוחלחת מי חטאת. דהנוגעה טמא מדאורייתא וחייב מיתה כשאכלה והיא תרומה [כלעיל פי"א מ"ג]. וגם אי"ל דאע"ג שהיה מתחלה כוונתו להזות על הבהמה. אפ"ה כשהזה בסוף על הטמא. אמרינן ברירה. דהוברר הדבר מעיקרא שנשאן לצורך הזאה. גבי הא ליתא דהרי טומאת נושא מי חטאת שלא לצורך הזאה. דאורייתא היא. ובדאורייתא אמרינן אין ברירה [כביצה לח"א]. ותו גם להך מ"ד דאית לי' ברירה גם בדאורייתא לא אתיא שפיר דכל ברירה היינו רק כשבתחלה היה מחשבתו סתם. אמרינן שאח"כ כשפירש. הוברר הדבר למפרע כאלו פירש מתחלה מה שפי' בסוף. וה"ה הכא. אילו מתחלה היה טובל האזוב סתם שלא לשום כוונה. ואח"כ היה מזה ממנו על הטמא שייך שפיר לומר ברירה. דהיינו שנחשב כאלו מתחלה היתה כוונתו להזות על הטמא זה. אבל זה מתחלה טבל כדי להזות על הבהמה. ומיד נטמא מדנושא מי חטאת שלא לצורך הזאה. והאיך כשיזה ממנו אח"כ על הטמא יחזור לטהרתו. אתמהה. וכי טומאה שבו להיכן הלכה [כפסחים לג"ב]. ולכאורה היה מקום לומר דאתיא ככלל הג' שכתב הרמב"ם בפי' משניות [פרה פ"י מ"ו] דהטהור לחטאת אינו נטמא ממי חטאת. והרי הכא ע"כ רק בטהור לחטאת מיירי. אבל הרי כבר הוכחנו לעיל [פי"א בועז סי' י"ג] דהרמב"ם בחיבורו [רפט"ו מפרה] ס"ל דגם הטהור לחטאת שנגע או נשא המי חטאת שלא לצורך הזייה נטמא. אחר כל זה ויגל ד' את עיני וארא כי בתוס' ישנים [יומא די"ד] הביאו קושיא זו דאמאי בהתכוון להזות על דבר המקבל טומאה לא נפסלו המים עכ"פ הרי נטמא המזה. ותירצו דמדהאדם שהתכוון להזות עליו מקבל טומאה. אין דין המזה כנושא המי חטאת. ולא הבנתי מה יענו רבעתו"ס בסיפא בהתכוון להזות על הבהמה והזה על האדם. הרי כוונה להזאה כזו ודאי שלא לצורך מחשבה וטימאה להמזה. ואיך רשאי שוב להזות. ועמ"ש תוס' שם בגי' רבינו חננאל. ולא נשאר לנו דרך ישוב רק או שנאמר דרק אחר יטבול כשר להזות. או שנאמר דמיירי הכא שמיד בטבילה ראשונה התכוון להזות על הבהמה ואח"כ על האדם. וכיון דהזאת הבהמה כליתא דמיא הו"ל כאילו הטביל רק להזות על הטמא לחוד. והו"ל כנשא מי חטאת לצורך הזאה. אולם גם בב' תירוצים האלה לא מצאה היונה העיפה מנוח לשאר קושיות שהקשינו לעיל. והקב"ה ברוב רחמיו יאיר עינינו במאור תורתו:
+
+
+###### Boaz on Mishnah Parah 12:9
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:9](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:9)
+
+
+ורתוי"ט הביא דברי הר"ש. שפי' מחלון של רבים ר"ל שנטמא ע"י ספק טומאה שאירע לו מחלון של רבים. דהו"ל כסט"ו בר"ה. ותמה על הר"ש. דא"כ מחלון של יחיד בסיפא. היינו בסט"ו שאירע לו ברה"י. וקאמר דחייב קרבן. ואמאי. והרי ספק. ואיך יביא חולין לעזרה והרי אין מביאין קרבן על הספק מקדש וקדשיו מה"ט. ותו ברישא ל"ל הזאה הרי סט"ו בר"ה טהור. ולהכי יאחז צדיק בדרכו לפרש משנתנו כמהר"ם דמיירי שנפסלו המים מדהניחן מכוסה ומצאן מגולה [ור"ל שמצוי שם חולדה] או איפכא. ופטור מדהו"ל למפרע בסט"ו בר"ה, עכל"ר. ולפ"ז צ"ל דאע"ג דלעיל [רפי"א] פסלינן להמים בכה"ג. היינו רק לכתחלה. אבל בשכבר נכנס למקדש פטור מדלא נפסלו רק מחמת ספק. ול"מ יש לכוון גם דברי הר"ש שכוונתו כמהר"ם שהמים היו טמאים מספק טומאה בר"ה. וכן נוטין דברי הר"ש קצת. אמנם תמהני מאד דכיון דוודאי טמא וספק אם נטהר בהזאה כדינו. מי עדיפא הזאה מטבילה בכה"ג דאמרינן דאין ספק טבילה מוציא מידי ודאי טומאה [כרפ"ב דמקואות]. ותו תמוה מאד שהקו' שהקשה רתוי"ט אהר"ש ק' נמי לפי' מהר"ם דלמה יתחייב קרבן בסיפא בסט"ו ברה"י. ותו האיך קאמר ברישא דלהכי פטור מדהו"ל סט"ו בר"ה. הרי הא דמטהרינן ספק טומאה בר"ה. רק כשאין רוב טמאים אצלו [כטהרות פ"ה מ"ז]. והרי בספק נגיעה שבמי חטאת בר"ה. רוב טמאים אצלו [כלעיל ר"פ י"א]. וא"כ כיון דמדאורייתא אזלינן בתר רובא אפילו לענין מיתה ומלקות. אין ספק כלל כאן דפטור בנכנס למקדש. ואת"ל משום דהא דרוב טמאין אצל חטאת. היינו רק מד"ס. דמדאורייתא רק טמא גמור מטמא לחטאת. א"כ הו"ל ספק דרבנן ולקולא. ולהכי פטור. עכ"פ נהי דלא תקשי קו' רתוי"ט. דאי בספק טומאה איירי. האיך יחויב בקרבן בהוזה מחלון של יחיד. הרי אין מביאין קרבן על ספק טומאה [ככריתות פ"א מ"ב]. די"ל ספק טומאה שאני. דכוודאי דיינינן לה כשהספק הוא ברה"י [כנדה דג"א]. ומה"ט לא תיקשי אי משום ספק טומאה. למה לן לומר דלהכי מחלון של רבים פטור משום סט"ו בר"ה טהור. הרי בל"ז אין מביאין קרבן אספק וכדאמרן. די"ל דאי לאו סט"ו בר"ה טהור. הו"ל כספק טומאה ברה"י דכוודאי דיינינן לה. עכ"פ ק' אי משום סט"ו בר"ה טהור. א"כ הו"ל להתנא לאשמעינן רבותא טפי. דאפילו לכתחלה מותר לכנוס למקדש. ותו אי בספק טומאה איירינן מה אצטריך לאשמעינן דכהן גדול פטור גם אספק טומאה ברשות היחיד. מה אריא ספק טומאה. הרי אפילו ודאי נטמא ושגג ונכנס למקדש טמא פטור מדמעטי' קרא [כהוריות דט"ב]. אע"כ כדברינו בפירושנו בפנים דאפילו ודאי נפסלו או נטמאו המים. פטור כשכבר נכנס. ומשום דאנוס היה. דאין לו לדקדק אחר רבי'. ולפיכך לכתחלה באמת אסור לכנוס. עד שיחזור ויזה ממים כשרים. ונם לא תקשי בכה"ג דפטור. מה אריא דהוזה ממים הפסולים. הרי אפילו לא הוזה כלל. אם נכנס למקדש טמא בשוגג פטור. די"ל דסד"א דהא דמעטי קרא מקרבן. היינו בשוגג גמור. אבל בהוזה ממים פסולים שברה"י. דמדהו"ל לחקור. הרי פשע. סד"א שבשוגג שבא מכח פשיעה לא פטרי' רחמנא. קמ"ל:
+
+
+###### Boaz on Mishnah Parah 12:10
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:10](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:10)
+
+
+וחכ"א כתב דלעולם מיירי שהקרדום נגע אפילו במת. אבל גרסינן במשנתנו שאחזו בכנפיו ור"ל שאחזו בב' כנפיו של ב' בגדיו העליון והתחתון. ואז הקרדום שנגע בהמת. הרי הוא אבי אבות והכנף שהוא סמוך להקרדום הוא אב. והכנף העליון הוא ראשון. והרי כל ראשון אינו מטמא להאדם שנוגע בו. וקצת היה נראה לכאורה ראי' לדברי רבינו. מדנקט קרדום שהוא כלי מתכת. והיינו למ"ד דרק בכלי מתכת אמרינן חרב כחלל. ואי בשנגע הקרדום בהאדם שנטמא במת. עדיין ק' למה לי' למנקט קרדום. הול"ל כלי שטף שנטמא במת דג"כ נעשה אב. אע"כ דבעי למנקט דאף בקרדום שנטמא במת עצמו. שנעשה אבי אבות. אפ"ה יש תקנה ליטלו בב' כנפיו. אמנם קשה דברי רבינו דידי' אדידי'. דהרי הוא בעצמו כתב ריש אהלות כהרמב"ם. דבכל כלי שנטמא במת אמרינן חרב כחלל. אע"כ צ"ל דלהכי נקט קרדום שיש לו יד ארוך לאחזו מרחוק. באופן שיהיה יכול ליזהר שלא יפול ההזאה גם על גופו. או על כנפו. ויתטמא מהמי חטאת. וטפי ק"ל על דברי רבינו דאטו בשופטני עסקינן שבעבור שירצה לטהר הקרדום יטמא הבגד שעל גופו. אתמהה. ועוד שע"כ צריך לאוקמה שמהפך הכנפים ויאחז סמוך לקרדום בכנף הבגד העליון. דאם יאחזנו בכנף הבגד התחתון הרי יתטמא גופו מבגד התחתון. ואולם אם גם יאחזנו בבגד העליון מי יוכל ליזהר שלא יגע בהבגד ההוא כשיפשיטנו ויתטמא גופו עי"ז. ומה רבותא קמ"ל תנא באופן זה. דמה רבותא יש בין שהכלי שמזה עליו הוא אב או אבי אבות. אולם למ"ד דחרב כחלל מטמא גם במשא [עמ"ש בס"ד אהלות פ"א סי' ד']. ע"כ הכא לא מיירי בנגע הקורדם במת עצמו. דא"כ הרי נטמא האדם מדנשא הקרדום אע"ג שיש הפסק [כנדה מב"ב]:
+
+
+###### Boaz on Mishnah Parah 12:11
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:11](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:11)
+
+
+וא"ת אם הזייתו פסולה. א"כ אי אפשר שיהיו המים כשרים. הרי נטמא המזה מדנשא המי חטאת שבאזוב שלא לצורך הזאה. והרי הסיט המים שבכלי וטימאן [כפי"א מ"ו]. י"ל כל זמן שהאזוב עדיין מחובר להמים שבכלי. אע"ג שנטמא האדם שאחזו מדנשא המי חטאת שעליו. אפ"ה לא נטמאו המים שבכלי מהסיטו. משום שכל שטומאת האדם באה ע"י המי חטאת. אינו חוזר ומטמא אותן באותה נגיעה או משא [כפי"א כ"ב]. ואח"כ בהרגע שנפרד האזוב מהמי חטאת שבכלי. הרי שוב לא הסיט המים שבכלי:
+
+
+###### Boaz on Mishnah Parah 12:12
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:12](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:12)
+
+
+ולכאורה מדברי רכ"מ שהביא רתוי"ט כאן משמע אף שלא נטמא האזוב ממש. וכגון שלא נטמא ממי חטאת גופייהו. רק שהוא טמא רק למי חטאת. אפ"ה מטמא את האזוב או את המאכל הטהור לחטאת. ובמחכ"ד א"א לומר כן [ועמ"ש לעיל פ"י בבועז סי' י"א]. ועוד יגיד עליו רעו במשנה ז' וח'. דאע"ג דמשנה ז'. כיון דנגע בהמשקין בידיו. אפשר נמי לומר שהמשקין היו רק טמאים לחטאת עכ"פ מ"ח בלגין שנטמא מאחוריו במשקין. ודאי במשקין שטמאים גם לתרומה וקודש מיירי. ולא בשטמאים רק לחטאת:
+
+
+###### Boaz on Mishnah Parah 12:13
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:13](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:13)
+
+
+והקשה הר"ש מדאמרינן [זבחים עח"ב] דלי מלא מי חטאת שהטבילו. לא מהני לי' טבילה. עד שירבו מי טבילה שבתוכו. על המי חטאת שבתוכו ומוקי לה רבא בדלי שתוכו טהור וגבו טמא. דמדינא הוה סגי בשיטביל רק גבו וכל שפתו סביב. דהרי תוכו טהור ואין צריך טבילה. ואפ"ה גזרו רבנן בשיש בתוכו מי חטאת. שיטבילנו יפה. משום דחיישינן דילמא חיים על המי חטאת שלא יתערב בהן מי המקוה ולא יטביל שפת הכלי כראוי. להכי כיון דרובן ממי טבילה שנתערבו מהן. תו ליכא למיחש למידי. וקשה דלפי משנתנו וכי אפשר כן. הרי בנטמא גב הדלי נטמא תוכו לחטאת. ותי' רבינו דמי חטאת דקאמר התם היינו מים שאינן מקודשין. ואני בעניי שותא דמרנא לא ידענא. דמלבד דבכל מקום משמעות מלת מי חטאת. במים מקודשין מיירי. הרי גם בל"ז קשה הרי לא נטמא תוך הדלי רק לחטאת. ודילמא מיירי התם שרוצה לטבול הדלי לתרומה. ותו גם קו' רבינו בעצמה תורה חתומה נתנה. דלא ידענא מה ק"ל לרבינו. אי דק"ל כיון שנטמא גם תוכו של דלי לחטאת. א"כ הרי נטמאו המי חטאת ואיך יחוס תו עליהן. מה קושיא. דילמא באמת נטמאו. ואפ"ה קאמר התם דילמא חייס עלייהו. דאטו כ"ע דינא גמירי [כגיטין נה"א]. איהו סבר דחטאת ותרומה שוין. דבשניהן בנטמא גבו לא נטמא תוכו. ולהכי יחשוב שהמי חטאת שבתוכו עדיין טהורים. ולהכי יחוס שלא יתערב בהן מי המקוה. תדע דהרי בל"ז ק' למה הצריכו חכמים שירבו המים שבתוך הדלי על המי חטאת. הרי סגי כשיתקנו כשיבואו לתוכו רק מעט ממי המקוה. שאז כבר נפסלו המי חטאת [כלעיל רפ"ט]. ותו לא יחוס עליהן. ואפילו נוקי לה כרבינו הר"ש דמיירי במים שנשאבו לקדשן [ואין האדם הטובל הדלי הוא אותו אדם ששאב המים לקדשן. דאם הוא הוא השואב. הרי גם בלי תערובות מי המקוה. נפסלו המים ששאב. מחמת מלאכת הטבילה שעשה השואב בין שאיבה לקידוש [כפ"ז מ"ד]. עכ"פ ק'. ל"ל שיבואו לתוכן רוב מי המקוה. הרי גם בנתערב בתוכן רק טפה אחת מהן פסולים [כלעיל פ"ו מ"ג ותוספתא דמכלתין פ"ח]. ומדנפסלו המים תו לא יחוס מלהטביל הכלי כראוי. אע"כ כדברינו דחיישינן שיטעה בדין. ויחשוב שמעט מים אינו פוסל בשיתערב במי חטאת. כמו שיטעה ויחשוב שא"צ לטבול השפה של הכלי. א"כ ה"נ חיישינן שיטעה בהדין ויחשוב שהמי חטאת שבדלי זה נשארו בטהרתן. אף שגבו של דלי טמא. להכי תקנו שירבו המי מקוה תוך הדלי יותר ממי החטאת. כדי שידע שאין לו לחוס על מי חטאת אלו. מדכבר נפסלו מכלי שגבו טמא. ועי"ז תו לא יחוס מלהטביל שפת הדלי יפה יפה. אמנם אפשר דקושית רבינו היא דעכ"פ מדנטמאו המי חטאת מהדלי שגבו טמא. א"כ מדנטמא גבו תו לא חזי הדלי למי חטאת. נמצא שהמי חטאת שבתוכו אינן בתוכו לצורך הזייה. וטימאו כל הדלי גם מתוכו. ומה קמ"ל התם שצריך שירבו בתוכו מי מקוה דשמא יחוס על המי חטאת וכדאמרן. הרי אפילו לא יחוס הרי מדנטמא הדלי כולו. טבילה מעליא בעי מגבו ומתוכו אפילו לחולין. מדנטמא מהמי חטאת. וגם רבוי מי מקוה בתוכו לא מהני עד שיתכסה שפת הכלי. אלא צריך שיטבילנו כולו תחת המים. ול"מ היה נ"ל דגם קושיא זו אפשר לתרץ. דאע"ג דגם בדנטמאו המי חטאת טומאה דרבנן. אפ"ה חוזרין ומטמאין באותה נגיעה שנטמאו הן עצמן. להדבר שנוגע בהן שטימאן [כלעיל פ"י סי' ל"ח]. אפ"ה שאני הכא. דהרי הא שהדלי נטמא אחוריו במשקין הוא טומאה דרבנן. וגם הא דנימא דלגבי חטאת נטמא גבה נטמא תוכו. הוא ג"כ מדרבנן. וגם הא דנימא דמי חטאת שנפסלו יטמאו אדם וכלים הוא תו רק מדרבנן ומדאורייתא מי חטאת שנפסלו או שנטמאו פרח טומאה מינייהו [כרכ"מ פט"ו מפרה ה"ד]. והשתא כיון דהוה בהא ג' דרבנן. די לן שנגזר שמי חטאת שנטמאו בכה"ג מכלי שגבו טמא. יטמאו להבא לאדם וכלי גם לתרומה [כלעיל פ"ט מ"ח]. אבל לא שיטמאו להכלי עצמה באותה נגיעה שנטמאו הם מהכלי. ולהכי לא נטמא הדלי לתרומה באותה נגיעה. משום דאומר פנימית הדלי להמי חטאת. מטמאיך [דהיינו גבו של דלי שעל ידו באה הטומאה להמי חטאת] לא טמאני לתרומה. ואתה תטמאני לתרומה. ולהכי תוכו א"צ טבילה לתרומה:
+
+
+###### Boaz on Mishnah Parah 12:14
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:14](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:14)
+
+
+ולכאורה יש לתמוה טובא דהרי אדם הטהור לחטאת שנגע בכלי שאינו טהור לחטאת. דוקא בנגע בו בידו נטמא ולא בנגע בו בשאר גופו [כלעיל פ"י מ"ב סי' ז']. ומינה דכלי הטהור לחטאת שנגע בכלי שאינו טהור לחטאת. הואיל ואין להכלי הטהור לחטאת לא יד ולא רגל. כל שאין בהכלי הטהור לחטאת. מי חטאת גופייהו. נשאר הכלי הטהור לחטאת בטהרתו [ועיין מ"ש בס"ד פ"י סי' י"א]. וא"כ היכי משכחת לן הכא שיטמא חבירו וחבירו לחבירו שכולן טהורים לחטאת. וכ"כ קשה לעיל סי' מ"א דכלי הטהור לחטאת שנטמא אחוריו במשקין נטמא תוכו לחטאת. וכי אפשר זה. הרי בפירוש אמרינן לעיל [פ"י מ"ב סי' י"א] דאדם הטהור לחטאת שנגע אפילו במשקין טמאין. אבל רק בגופו ולא בידיו. נשאר בטהרתו. ומינה דכלי הטהור לחטאת שאין לה לא יד ולא רגל. בנגעו בו משקין טמאין. נשאר בטהרתו. אבל באמת ננפח בידן דב' הקושיות לא קשה מידי. דאי משום קושיא הראשונה מפ"י מ"ב [סי' ז']. י"ל התם דוקא בכלי הטהור לחטאת שנגע בכלי שאינו טהור לחטאת. הרי באמת טהור גמור היה הכלי המגיע. להכי הכלי הנוגע נשאר בטהרתו לחטאת. משא"כ הכא שנגע האזוב או הכלי. הטהורים לחטאת באזוב או בכלי שבאמת טמאים לכל דבר. הרי קי"ל התם [פ"י מ"א] כחכמים דכלי טמא מטמא לאדם הטהור לחטאת. אפילו רק בהסיטו. וכ"ש בנגע בו רק בגופו. וכ"ש דקושיא שנייה לא ק' כלל. דאע"ג דמשקין טמאין אין מטמאין אדם הטהור לחטאת. בנגע בהן רק בגופו. היינו רק משום דבאדם לא גזרו בו חכמים משום גזירת משקין זב וזבה. משום דאדם הטהור מרחיק את עצמו מכל אב הטומאה שלא יטמאו. אבל בכלי שפיר שייך בו הך גזירה. דהרי אפילו לחולין נטמא עכ"פ אחוריו ממשקין הטמאין מה"ט. לפיכך משום מעלה דחטאת. גזרו דבנטמא גבו נטמא תוכו. ולפי האמור, טובא קמ"ל הך בבא. דאע"ג דכל כלי הטהור לחטאת שנגע בכלי הטמא לחטאת נשאר הכלי הטהור לחטאת בטהרתו. אפ"ה הכא שנגע בכלי שטמא לכל מילי. אף שרק גבו טמא לכל מילי. אבל תוכו הוא רק לחטאת טמא. אפ"ה מטמא חביריו הטהורים לחטאת אפילו עד ק'. דאע"ג דמחמישי ואילך טהור לכל מילי. עכ"פ עיקר טומאתו מטמא לכל מילי:
+
+
+###### Boaz on Mishnah Parah 12:15
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:15](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:15)
+
+
+אמנם קשה לי כיון דכל עיקר סיוע שלה הוא משום כוונתה. ומה מועיל כוונתה. הרי כוונת איש בעינן. לכן נראה לי דמה דקאמר תנא ותינוק שאין בו דעת. הוא נמשך לדלעיל בכלל הפסולין להזייה. וה"ק חוץ מטומטום וכו' וקטן שאין בו דעת. והא דקאמר תו האשה מסייעתו ומזה. הוא פסקא חדשה. וה"ק האשה רשאה לתמוך תחת יד מי שכשר להזות. בין שהוא גדול. או קטן שיש בו דעת. ומשום דמסייע אין בו ממש, וכדאמרן. וכן נראה דעת הרמב"ם [פ"י מפרה ה"ו]. ורתוי"ט הביא בשם מהר"ם הגי' וקטן שיש בו דעת. וכן הוא גירסת הש"ס [יומא מג"א]. אולם לפי דברינו הנ"ל כפי שהראנו אבינו שבשמים א"צ לשבש גירסת המשנה הקדושה שלפנינו:
+
+
+###### Boaz on Mishnah Parah 12:16
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:16](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Parah/r/12:16)
+
+
+כך הי' נלע"ד לפרש המשנה. לולא שרבותינו ע"ר הר"מ והר"ש פירשו דאמסעדתו דלעיל קאי וה"ק כיצד מסעדתו. אוחזת לו את המים וכו'. וכמדומה מצאו רבותינו את עצמם מוכרחים לפרש כן. כי היכי דלא תיקשי רישא וסיפא אהדדי. דקתני בסיפא דבאחזתו בידו פסול. ובידנו יד כהה כבר ישבנו זה בס"ד [בסי' ס"ו]. ועכ"פ לדברי רבותינו מזה ומזה קק"ל. וגם כפי הנראה דלרבותינו מלת מסעדתו אינו לשון תמיכה. רק לשון עזרה. כמו פרה ומסעדי' [פרה פ"ג מ"ו]. דגם התם ר"ל כל העוזרים במלאכתה. ודעתי קלה טפי מחרגא דיומא. נגד דעת רבותינו הקדושים הענקים גבוהי קומה. ומה אני ומה חיי בקע בר יומא. ורק כחגב מנתר בכרם ד' דומה:
+
+
+
+---
+
+# Boaz on Mishnah Negaim
+
+בועז על משנה נגעים
+
+Link: [https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+Second part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, with lengthy analysis of the Mishnah’s topics.
+
+Sections: Chapter-comment
+
+Location: Mishnah/Acharonim on Mishnah/Boaz/Seder Tahorot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 124, License: Public Domain)
+
+
+## Chapter 1
+
+###### Boaz on Mishnah Negaim 1:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:1)
+
+
+ונ"ל דמדלא קאמר כקליפת ביצה. ש"מ דאין ר"ל כלובן של קליפה החיצונה של ביצה. אלא כלובן של הקרום הדק הדבוק בקליפת הביצה בפנים:
+
+
+###### Boaz on Mishnah Negaim 1:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:2)
+
+
+ולהראב"ד פ"א מטו"צ נ"מ נמי לדינא בין ר"מ לרבנן. דס"ל לכ"ע דרק ב' אבות מצטרפין. וכ"כ כל אב עם תולדה דידי' מצטרפין. אבל התולדות. או כל אב ותולדת חבירתה אמ"צ. ולפיכך שלג וסיד. או צמר וביצה. דבב' הנך אופנים. הו"ל אב עם תולדה דידי' לכו"ע מצטרפין. הא ביצה וסיד. וצמר וסיד. והרי לכו"ע סיד הו"ל תולדה. להכי לכ"ע אמ"צ. כי פליגי בשלג וצמר. דלת"ק מצטרף. מדהו"ל ב' אבות. ולר"מ אמ"צ מדהו"ל אב ותולדת חבירתה. וכ"כ שלג וביצה. פלוגתתן איפכא. דלת"ק אמ"צ. מדהו"ל אב ותולדת חבירת'. ולר"מ מצטרף מדהו"ל ב' אבות. ותמהני להראב"ד אם אין כל הד' מראות מצטרפות א"כ מה מקשי הש"ס [שבועות ד"ו א'] מפני מה מנו חכמים ד' מראות ולא אמרו כל למעלה מקרום טמא ואצטריך לתרוצי בדוחק. והרי צריך להודיענו איזהו אב ואיזהו תולדתו:
+
+
+###### Boaz on Mishnah Negaim 1:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:3)
+
+
+ונ"ל דה"ה דהוה מצי למנקט דמצטרף בתחלה להסגיר. כשהי' בו נגע כגריס מב' מראות מצטרף להחשב שיעור נגע בתחלה ויסגירו. אלא דזה כבר משתמע במאי דקאמר תנא מצטרפין זע"ז. דמשמע פשוט דב' חצאי נגע שכל חצי ממראה אחרת מצטרפין להחשב כשיעור נגע ממראה א'. אבל קמ"ל דאפילו צירוף באופן ב'. דהיינו אם בסוף שבוע א' התחלפה כל הנגע למראה אחרת. והר"ז אינו צירוף ממש. רק להחשב היא היא ואפ"ה מחשב צירוף. א"נ להכי נקט צירוף להסגר בסוף שבוע א' כדי לאשמועינן הקולא והחומרא בהצירוף. ואילו הוה נקט רק הצירוף שבתחלה. לא שמעינן רק החומרא:
+
+
+###### Boaz on Mishnah Negaim 1:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:4)
+
+
+אבל אי"ל דקמ"ל קרא דאע"ג דכהה משלג לכקרום. אפ"ה לא חשבינן לי' כנגע חדש. ליתא. דא"כ הו"ל לקרא לאשמעינן רבותא טפי מינה. דאפילו העיז הלובן מכקרום לשלג אפ"ה פוטרו. והרי כדנקט השתא באמת אפשר למטעי ולמידק ממלת כהה. דהא אם העיז מכקרום לשלג נדונו לנגע חדש. והא דלא נקט תנא לפטור בשבוע א' כשנשתנה אז לבנינותו ונתמעטה מכגריס. הא לא צריכה למימר דפשיטא ולענין מה נימא בזה דאע"ג שנשתנה מראיתו הרי הוא כבתחלה. הרי אפילו נימא דנגע חדש הוא נפטר מדנתמעט מכגריס:
+
+
+###### Boaz on Mishnah Negaim 1:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:5)
+
+
+אמנם סדר משנתינו כך הוא. דבתחלה נקט תנא לפטור. דלא כדמפרש בסיפא תחילה להסגיר. היינו משום דבעי למנקט כאורחא דקרא דפתח הכתוב בטהרה תחלה [כנזיר ס"ה ב'] להכי נקט תנא נמי לפטור קודם להחליט. ולבתר תרווייהו נקט להסגיר שהוא הממוצע בין שניהן. ואח"כ מפרש תנא תחלה להסגיר. כי כך דרך התנא לפעמים לפרש בתרא תחלה [כנדרים ד"ג א']. והא דלא מפרש מיד אחריו להחליט. דהרי הוא סמוך ללהסגיר. ה"ט משום דלסגור שייך בין בתחלה ובין בסוף שבוע א'. להכי שפיר נאות למנקט סמוך לו אבתרי' לפטור דשייך בסוף שבוע ב'. ולבתר תרווייהו נקט להחליט דשייך בכל הנך ג' דלעיל. דהיינו בתחלה ובסוף שבוע א'. ובסוף שבוע ב'. ומדאיירי במוחלט. נקט נמי סמוך לו אותו מוחלט שהוחלט מדהפך כולו לבן. ומדאיירי בהפך כולו לבן להחליט נקט בסמוך לו ובסוף כולהו. הפך לבן לפטור. והא דלא נקט הך לפטור דהפך כולו לבן. גבי אינך לפטור דנקט לעיל מינה ברישא. היינו משום דרצה למנקט ההופך לבן מתוך הסגר ומתוך החלט. והרי לעיל אכתי לא הוה תני כל אופני ההחלט. אבל הכא לבתר. דאשמועינן כל אופני ההחלט. שפיר שייך למתני אח"כ כשהפך לבן מתוך איזה מוחלט שזכרנו. דטהור. א"נ להכי פלגינהו לאופני פטור מדרצה לפתוח בפטור ולסיים בפטור. כדי לפתוח בטהרה ולסיים בטהרה:
+
+
+###### Boaz on Mishnah Negaim 1:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:6)
+
+
+כך היא דעת הר"ש. ולפעד"נ דאפשר דס"ל לר"ח. דרק ב' אבות. או אב ותולדה דידי' או ב' תולדות מצטרפין. אבל אב ותולדת חברתה אמ"צ. וא"כ שפיר הו"ל ד' צרופין. בהרת ושאת. בהרת וסיד. שאת וקרום. וסיד וקרום:
+
+
+###### Boaz on Mishnah Negaim 1:7
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:7)
+
+
+ול"מ היה נ"ל דר' דוסא לא חשיב הנך ד' דירקרק ואדמדם דבגדים ובתים. דהיאך יכלול אותן התנא בחשבונו. והרי אכתי לא איירי בהן תנא. אלא אפיק הנך ד'. ותעייל תותייהו ד' מיני צרופין. דהיינו של עור הבשר. ושל שחין. ושל קרחת וגבחת. ושל נתק. משום דבכל א' מכל הח' מצטרפין. אבל אין מצטרפין ממין א' לחבירו. להכי חשיב צרופי כל מין כחדא. והא דחשיב שחין ומכוה כחדא ולא חשיב ח' לכל חד. ה"ט משום דשחין ומכוה שוה לכל מילי שא"צ הסגר רק שבוע א'. שאם לא מצאו אז שפשה מטהרו. וגם שוין בב' סי' טומאה שלהן. שער לבן ופסיון. אבל מחי' אין בהם. ולא חילק הכתוב בין שחין למכוה רק לאשמעינן דאינן מצטרפין [כחולין ד"ח א']. ומה"ט נמי לא חשיב לקרחת וגבחת בתרתי. משום דגם הם דינן שוה שצריכין הסגר ב' שבועות. כשאר נגעי עור הבשר. אבל אין בהם רק ב' סימני טומ'. דהיינו פסיון ומחי' ולא חלקן הכתוב רק לאשמעינן דאמ"צ [שם]. והא דלא חשיב ירקרק ואדמדם בנתק. מדשוה בזה לבגדים ובתים כמו דשוה בד' מראות לנגעי אדם דחשיב להו נמי מהאי טעמא. י"ל דה"ט משום דלא שוה בהן אדם לבגדים ובתים. מדחלוקי' נגעי אדם מנגעי הנך במילי טובי. אולם לדברינו הנ"ל דלא חשיב תנא כלל במניינו נגעי בגדים ובתים בל"ז לק"מ:
+
+
+###### Boaz on Mishnah Negaim 1:8
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:8)
+
+
+והר"ש פי' דהל"ו דחשיב ר' דוסא. היינו דבנגעי עור הבשר יש י"ב מראות. דהיינו ד' חלוקות. ורק ב' צרופות. דס"ל דגם ב' אבות או ב' תולדות אינן מצטרפות. רק כל אב עם תולדה דידי' מצטרף. א"כ הא שיתא. וכנגדן יש ו' פתוכים. הרי י"ב. וכנגדן יש י"ב בשחין. ועוד י"ב במכוה. סך הכל ל"ו מראות נגעים בעור הבשר שלא במקום שער. ועקביא חשיב נמי י"ב בקרחת. ועוד י"ב בגבחת הרי ס'. ועוד יש ירקרק ואדמדם בבגד צמר. וכנגדן יש ב' בבגד פשתן וב' בשתי וערב צמר וב' בשתי וערב פשתן. וכנגדן עוד ב' בכלי עור. וכנגדן ב' בבתים. דבכל הנך ו' פוסל ירקרק ואדמדם. הרי תו י"ב. סך הכל ע"ב:
+
+
+###### Boaz on Mishnah Negaim 1:9
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:9](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:9)
+
+
+וא"ת מ"ש משאר הוראות איסור והיתר דשרי בשלמא בבכור דאמרינן נמי גבי' [ביצה כ"ו א'] דאין רואין מומי בכור ביו"ט. אילה"ק מ"ש מהוראת או"ה אחר דשרי. די"ל דבכור שאני. דכל עוד שהוא תם. הוא ממון גבוה. וכשמתירו ע"י מום נמצא שעושהו בהוראתו ממון כהן. הלכך הו"ל שפיר כדן דין בד"מ דאין דנין ביו"ט. אלא הכא בנגעים ק' שפיר. דוכי אין רשאי חכם להורות לאדם על דבר שהוא טמא או טהור אף שהוא בענין תקון גברא. ובזה נסתר נמי מה שתי' רט"ז על קו' זו מבכור [בא"ח תצ"ח סק"ט] שכתב דבכור שאני משאר הוראת או"ה דבכור הי' לו חזקת איסור. ובמחכת"ר הא ליתא דהרי מצורע נמי הי' לו תחלה חזקת טהרה דמה"ט מקילינן בספיקתו [כלקמן פ"ה מ"ד] והא קמן דאפ"ה לא מקילינן גבי'. ולפענד"נ דכיון דכל עיקר טעם דאין דנין בשבת ויו"ט. הוא משום גזירה שמא יכתוב [כביצה ל"ז א']. הלכך כל מידי שצריך בקיאות ועיון רב כד"מ שאחז"ל [בפ"א דאבות] הוו מתונים בדין דבשאר או"ה כל ספיקא לחומרא. אבל בממונא קולא למר הוא חומרא למר [כסנהדרין ד"ז ב']. וכ"כ דיני קדושין וגירושין. צריכין בקיאות רב. דכל שאינו בקי בהן לא יהא לו עסק עמהן [כקדושין י"ג א']. וכ"כ דיני מומי בכור צריכין מומחה גדול [כסנהדרין דכ"ב]. וכן דיני נגעים צריכין המחאה רבה [כשבועות ד"ו א']. לפיכך כל הנך חיישינן גבייהו מה"ט שמא בעומק עיונו ישכח בטרדתו דהשתא שבת ויו"ט ויכתוב טעמו מדיתירא שישכח טעמו ולהכי אסורי' בשבת ויו"ט. ומה"ט גם בתחלה אסור לראות הנגע בשבת ויו"ט [כרמב"ם פ"ט מטו"צ] וגם בחוה"מ אין רואין [כרמב"ם פ"ז מיו"ט]:
+
+
+###### Boaz on Mishnah Negaim 1:10
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:10](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:10)
+
+
+ומה שתירץ רבינו תוי"ט בשם מהר"ם דהכא אינן סי' טומאה ביום א' בהשחין כיון דב' השערות קדמו להשחין. תמהני א"כ אימא סיפא במשנה ו' דקאמר בהיו הב"ש בהשחין בשבת. וביום א' באה נגע במקומן טמא. ואמאי. והרי קדמו הב"ש להבהרת. אע"כ דאע"ג שקדמו הב"ש להבהרת במקום. אפ"ה כיון דעכ"פ בזמן קדים הבהרת להב"ש שפיר מחשב בהרת קדם להב"ש. וכן מוכח נמי מלקמן [פ"ד מ"ו]. א"כ ה"נ מי לא מצי איירי שקדם השחין להש"ל בזמן [ועי' עוד פ"ה מ"ג ודו"ק]. אלא הכי הול"ל כגון שהב"ש באמת קדמו בזמן להשחין. וגם רכ"מ שתי' דהרמב"ם מיירי במורדין. ע"כ כדברינו ס"ל. דאל"כ ק' במ"ש הרמב"ם [שם ה"ה] בהיו הב"ש תוך השחין. ואח"כ נכנס הבהרת תוך השחין טמ'. וק' ואמאי והרי קדמו הב"ש במקומן קודם הבהרת. אע"כ כיון דעכ"פ בזמן קדים להן הבהרת סגי:
+
+
+###### Boaz on Mishnah Negaim 1:11
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:11](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:11)
+
+
+ואע"ג שגם אם הי' כך. נתהווה לו היום קולא. דהרי אילו ראהו אתמול היה מחליטו. והשתא שלא ראהו עד היום. א"צ רק להסגירו רק שבוע א' אפ"ה לא נקט תנא בכה"ג. מדניחא לי' מלתא פסיקא. עם טעם הקולא. להכי נקט שלא נשאר היום מזה ומזה כגריס והוא הוא טעם הקולא. שהרי עי"ז מטהרו היום. אבל אי הוה נקיט. ויש בזה ובזה כגריס. לא הוה נקיט אמיתות טעם הקולא. דלא משום שנשאר משניהם היום כגריס. הוקל דינו היום טפי מאתמול. רק מדאינו היום יותר מכגריס. דהרי אפילו הי' תחלה כגריס ואתמול פשה עד כגריס וחצי והיום מצאו כגריס ורביע. עדיין הי' מחליטו. מדעכ"פ נשאר רביע א' מהפשיון. ואע"ג דעכ"פ הי' יכול למנקט שלא נשאר מאום כגריס דהוה שפיר מלתא בטעמא אפ"ה לא רצה תנא להאריך:
+
+
+###### Boaz on Mishnah Negaim 1:12
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:12](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:12)
+
+
+אמר הקטע. הרואה יראה כמה קשה כתורמס כפילות משנה ו' זו. שלכאורה כמשנה שא"צ כלל. דכבר שמעינן לה בהפוכי מטרתא ממשנה ה'. ואף שיש קצת פנים לומר דלהכי נקט כל הנהו גווני בסיפא לאשמעינן דדוקא בהנך גווני אי הוה בוודאי אז הו"ל להחמיר. הא במסופק אם הוא כך הו"ל ספק נגעים ומקילינן (כלקמן רפ"ה). עכ"פ לא נכחד לעצמנו כי לא נתישב דעתנו יפה בתירוץ עיף כזה. דמלבד שגם הא כבר שמעינן באר היטב מלקמן. בל"ז כל עין מחודד יראה ולבבו יבין כמה דברים שנראין גם בל"ז מיותרי' במשנה ה' ובמשנה ו'. ונזכיר רק אחד למשל. דקאמ' במשנה ה' וו' שהשחין הקיף או חילק או מיעט את המחי'. וק' ול"ל שמיעט השחין את המחי' משיעורו הרי אפילו נשארה שיעור מחי' עכ"פ כיון שהשחין סמוך לה. נמצא שאין המחי' מבוצרת מהבהרת הר"ז להקל. ועוד יש כמה דקדוקים כאלו רבים בב' המשניות. אמנם ל"מ הי' נ"ל. דמשום דבנגעים יש מקראו' מרובים. ואפ"ה אינן מפורשי' כראוי רק בהלכות מועטו' (כחגיגה די"א א'). ובל"ז העניינים שבהן הם עמומים וצריכים עיון רב כדי לבוא לעומק אמיתות הכוונה. וכדאמר ראב"ע לר"ע מה לך אצל אגדה כלך אצל נגעים ואהלות [חגיגה י"ד א']. ר"ל שהן הלכות עמוקות חמורות. ועי"ז כל עין חלש אשר לא נסה להציץ בהן. עיניו יראו זרות במו. עד שאמרו עליהן חז"ל (פסחים ד"נ א') שפירושן יקר בעוה"ז. לכן כדי להרגיל את חולשת חושינו בדינים הללו. הטריח התנא א"ע עמנו. וקופץ מאופן לאופן ומענין לענין בכל א' מג' סימני טומ' בב' וג' פרקים הראשונים שבמס' זו. להיות כמו מבוא לכל המס'. שבפרקים הללו כלולים כמה עניינים מדיר המס'. ולכן הזכיר בפרקי' הללו הדינין והפוכן. כאשר יסבו בלכתן הילך והילך. ומדלג מענין לענין. דהיינו מב"ש למחי'. וממחי' לפשיון. ולוקח בכל א' מהן אופנים שוני' כברקים ירוצצו. רצוא ושוב כמראה הבזק. והוא מסיבות מתהפך כאופן בתוך אופן יסבו הנה והנה. כדי להרגילנו יפה בכל ג' סימני הטומ'. ואופניהם המשונים. ואתה כאשר תהי' בקי באלה. אז תלך לבטח דרכיך ואז תשכיל לאוקמ' אגירסא בס"ד:
+
+
+
+## Chapter 2
+
+###### Boaz on Mishnah Negaim 2:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:1)
+
+
+כך כתב הר"ש והר"ב. א"כ לת"ק א"א שום נגע בגרמני. ול"מ א"א לומר כן. דהרי גרמני אינו לבן ממש יותר משלג ואיך נימא דנגע כמראה שלג יתראה בו טפי נמוך מכל הד' מראות לובן. רק עזה דקאמר תנא היינו מראה לובן שהכהה שתחתיו טהור. דהיינו שעזה כקרום ביצה. ולפי"ז גם לת"ק שייך בגרמני נגע:
+
+
+###### Boaz on Mishnah Negaim 2:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:2)
+
+
+ול"מ נ"ל דמשום דר' ישמעאל תמיד הי' משתבח בישראל שהן נאי' [כנדרים ס"ו א' וב"מ פ"ד א'] וכדכתיב בשפירי ירושלים ספיר גזרתם. אולם כאן הוצרך לומר שרובם אינן לבנים ביותר ולפיכך כדי שלא יחשבו שמחמת שאינו אוהבן נראי' בעיניו כאינן לבנים. להכי הקדים לומר הנני באהבתי להם כפרתן:
+
+
+###### Boaz on Mishnah Negaim 2:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:3)
+
+
+ונ"ל דלהכי לא קאמר בקיצור מביא צבע לובן בינוני. היינו משום דבעי לאשמעינן דלאו במראה בינוני ממש משערינן. דהיינו בסיד ובצמר לבן שהם בינונים בין שלו לקרום. דהרי אפילו גרמניא ולבקן [בכורות פ"ז מ"ו] אינן לבני' במין מראה לובן כזה. אלא ה"ק דמדיש להמציירים צבע מיוחד לצייר גרמני. וצבע מיוחד לצייר כושי. וצבע מיוחד לצייר בינוני שבין שתיהן. ומאותו צבע לובן בינוני מביא דבו משערינן:
+
+
+###### Boaz on Mishnah Negaim 2:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:4)
+
+
+כך כתב רתיו"ט וכך מוכרח נמי מלשון המשנה. ונ"ל דהקרא דלכל מראה עיני הכהן דמייתי תנא. היינו כדי למילף תרווייהו דיני' דסומא ודכהה מהך קרא. דמדכתיב עיני משמע שיש עכ"פ בכל א' מעיניו קצת ראיי'. דאל"כ לא נקרא עין. ומדכתיב נמי לכל מראה לשון יחיד משמע שיהא לכה"פ בא' מעיניו כל מראיתו. ולפ"ז הי' נראה לכאורה דכהן זקן שעיניו חלשי' ואינו יכול לראות יפה רק ע"י עששית שקורין בריללע. ורק על ידה יראה יפה. רשאי לראות הנגע. דהרי אמרו [ברכות כ"ה א'] דערוה בעששית אסור לקרות ק"ש כנגדה דכתיב ולא יראה בך ערוה והא מתחזי. אלמא דראיי' ע"י עששית שמה ראיי'. ואי"ל דלמ' רק לחומרא שמה ראיי'. ליתא. דהרי בתשו' לקט [ח"א סי' צ"ט] יליף מהתם גם לקרות בס"ת האות שנראה דרך השעוה שנטף עליו כשאינו יכול להסיר השעוה מחמת איסור שבת. וכן מעשים בכל יום שמברכין על התורה וקורין בה דרך הברילל [ועמ"ש בס"ד בכלכלת שבת סי' ל"ג] וכן מברכין על הנר במ"ש כשמכוסה בזכוכית [כמג"א רצ"ח סק"כ] וכן מברכין על הלבנה דרך זכוכית בהיר [כרמג"א סי' תכ"ו סק"א]. ומש"ש בסוף הסי' שהרש"ל פתח החלון לקדש הלבנה. היינו רק לזהירות בעלמא היכא דאפשר. וכן כל ברכה שעל ראיי' לית מאן דחש שלא לברך כשרואה דרך בריל [ודלא כתשובת דבר שמואל סימן רמ"ב]. מיהו נ"ל דאפ"ה י"ל דראיית נגע שאני. דכשיראה דרך זכוכית חיישינן לטעות. וכדאשכחן כה"ג בעדות ראיית הלבנה. שכשראה אותה דרך עששית אינו מעיד [כר"ה כ"ד א']. וכן אמרינן בתוספתא דמכילתן שכשיש חלון בבית המנוגע פותחו ורואה. וק' הרי כל חלון פתוח הוא כבר אע"כ דמיירי בסתום בזכוכית. ואף שי"ל דתוספתא בסתום בדלת עץ מיירי ולא נקט לה. אלא לאשמעינן דלא נהווי כבית אפל שאין עושין לו חלונות לכתחילה לראות את נגעו [כמשנה ג']. אפ"ה מסתבר דלא גרע ראיית נגע מראיית לבנה. דבשניהן ראיי' ברורה בעינן:
+
+
+###### Boaz on Mishnah Negaim 2:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:5)
+
+
+ורתוי"ט רצה להוכיח דמדקאמר ר"י אף. ש"מ דר"י מקיל בשמאלית טפי מת"ק. דלת"ק רואה בשמאלית כשיעור הימנית. והיינו חומרא מדמגביהתה טפי ממה שמגבהת השמאלית כשטווה פשתן. ובמחכ"ר אין דבריו מוכרחים. די"ל דלעולם לת"ק אין תחת שחי השמאלית דין נגע כלל דכל שמכוסה שם במורגל הו"ל ביהס"ת. אבל מלת אף דנקט ר"י. אשיעור קבוע דנקט ת"ק קאי. וה"ק גם בשמאל יש שיעור קבוע. כמו בימין לת"ק. וזה פשוט:
+
+
+###### Boaz on Mishnah Negaim 2:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:6)
+
+
+וא"ת בשלמא נגעים רחמנא אפקי' דכתיב והובא אל הכהן משמע אחר. ונדר נמי הלא כתיב לא יחל. רק אחרים מוחלין לו. ולפיכך הנך תרתי לאו משום חשדא אתסרו להאדם עצמו רק משום גזיה"כ. אלא ראיית מום בכור מ"ט אתסר בשל עצמו. ומ"ש משאר הוראת או"ה. דליכא מאן דחש מלהורות לעצמו בביתו דיני או"ה. ולא חיישינן לחשדא. וכדאמרינן [עירובין ס"ג א'] צ"מ חזי לנפשי'. ובשלמא מהטלת מום בבכור שפיר חשיד כהן עלה [כבכורות ל"ה א']. דהרי גם הגרמת מום אסור בו [כבכורות ל"ד א']. ולהכי חיישינן שמא הגרים הטלת המום. דמדלא כתיב להדיא. וגם לא קעביד מעשה האיסור. וגם אין בו מלקות. ותו דאף דגם הגרמה אסור מדאו'. עכ"פ אינו עושה האיסור רק פעם א' בבת אחת. דהרי אחר שהוגרם לו המום. מותר לשחטו ולאכלו מדאו'. ורק משום קנסא אסור [כבכורות ל"ה א']. אבל היאך נחשידנו שיתיר לשחוט הבכור בלי מום. שהוא איסור כרת לשחוט קדשים בחוץ. וגם באכילתו עבר על כל כזית וכזית. ואת"ל היא הנותנת מדיש בהא איסור כרת החמירו בו טובא טפי מבשאר הוראת או"ה. ליתא. דהרי גם נדה יש בה איסור כרת. ואפ"ה נאמן בעל לראות ולהורות בכתמי אשתו [כתוס' נדה ד"כ ב']. ונ"ל דאפ"ה כיון דטרחתו מרובה וקשה עליו לטפל בו כל ימי חייו. חיישינן שיורה בדדמי. במלתא דתליא בסברא. ומקלו יגיד לו. מיקל לו יגיד לו. ודמי להא דאמרינן [כתובות ק"ה ב'] לא לידן אינש למאן דרחים לי' ולא למאן דסני לי'. דמאן דרחים לי' לא מצי חזיא לי' חובא. ולמאן דסני לי' לא מצי חזי לי' זכותא. ומה"ט נמי לא האמינו לר' זכרי' בן הקצב שלא נעלמה אשתו מעיני' בשעה שנכבשה ירושלים [ככתובות פ"ב מ"ט]. לא משום דחששו שישקר. אלא דחששו דמשום דקשה לאדם לפרוש מאשת נעורים. חיישינן דאמר בדדמי וטועה [ועי' בתשוב' ח"י סי' קכ"א. ועתוס' ספ"ד דבכורות]. וא"ת עכ"פ למה לן למקנס מטיל מום בבכור שלא ישחוט באותו מום. הרי בל"ז מדינא אסור מדקיי"ל כרבא [תמורה ד"ד א'] דכל מידי דאמר רחמנא לא תעביד אי עביד לא מהני. י"ל מום בבכור שאני דמדמהני על כרחך שיפסל במום זה לגבי המזבח. אהני נמי להתירו להדיוט. ועיין תוס' שם [ד"ה רבא] שתרצו דמום בכור שאני. מדלא גרע מנפל בו מאיליו:
+
+
+
+## Chapter 3
+
+###### Boaz on Mishnah Negaim 3:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:1)
+
+
+אבל אי"ל דהכל לאתויי כהן בע"מ. דכשר לראות הנגע. והרי רק חלל נתמעט בת"כ [כרמב"ם פ"ט מטו"צ ה"ח]. ליתא. דא"כ לא הי' שייך לומר אח"כ שהטומ' והטהרה ביד כהן. והרי רישא נמי בכהן מיירי. והר"ש והר"ב נושא כליו כתבו. דהכל דהכא לאתויי כהן ע"ה. והוכרחו רבותינו לומר כן משום דבאמת הכי קאמר [כערכין ד"ג א']. אמנם במחכ"ר א"א לכוון זה בלישנא דמשנתינו. דאי במלת הכל נתרבה ע"ה. א"כ ל"ש לומר אלא שהטומ' וכו' דהרי רישא גם כן בכהן מיירי. וטפי הול"ל אלא שיוליך עמו חכם ישראל. ובל"ז ק' סוגיא דהתם. דז"ל הש"ס שם. הכל רואין את הנגעים הכל כשרים לראות את הנגעים. לאתויי מה. ומתרץ לאתויי כהן ע"ה עכלה"ג. וק' הרי עינינו ראו ולא זר דמה דמייתי הש"ס התם אינו לשון המשנה. והיאך הר"ש והר"ב בחדא מחתא מחתינהו. ואת"ל דס"ל לרבותינו כתוס' התם שכתבו בזה"ל דהאי הכל הכל לאו גבי הדדי תניא עכ"ל. וס"ל לרבותינו דהכל קמא ברייתא היא בשום מקום. והכל כשירין היינו משנתינו. ואהכל כשירין קאמר התם הש"ס לאתויי כהן ע"ה. אמנם ק' א"כ למה באמת מייתי הש"ס הנך תרתי תנויי דלאו גבי הדדי תניא. ותו היאך שביק הכל קמא לומר מה מרבה בי' ומפרש רק הכל בתרא. ותו למה לא קאמר הש"ס התם דהכל לאתויי ישראל. או כהן בע"מ. אלא האמת יורה דרכו. דכך הוא באמת דהכל רואין דמייתי הש"ס ברייתא היא. ועלה קבעי הש"ס הכל לאתויי מה. וכדי שלא ישיב דהכל לאתויי ישראל להכי מייתי סמיך לה הכל כשירין. דהיינו הכל דמשנתינו. דמוכח מכח המשנה בעצמה דהכל לאתויי ישראל. מדמסיים אלא שהטומאה והטהרה ביד כהן. ש"מ דרישא בישראל מיירי. ולהכי מקשו שפיר דכיון שכן. הכל רואין דברייתא לאתויי מה. ואהא משני לאתויי ע"ה. מדסד"א דאע"ג דממשנה מוכח דרשאי ישראל לראות משפט הנגע. עכ"פ הכהן הרואה הנגע בהבטה בעלמא וחורץ משפטה. צריך שיהי' עכ"פ בקי בדין. אע"ג שלא בחן דין נגע זו. לולא שבחנה והודיע לו ישראל העומד בצדו. אפ"ה מדידע לבחנה הו"ל כראוי לבילה. קמ"ל בהכל דברייתא דאפילו הכהן הוא ע"ה. שאינו אלא רואה לחוד' אפ"ה שפיר דמי. וא"ת עכ"פ למה לא משני הש"ס דהכל רואין דברייתא לאתויי כהן בע"מ דלא שמעינן לה ממתניתין וכדאמרן. י"ל הא מלתא דפשיטא לגמרי היא. דכיון דגם כהן בע"מ כל דיני כהונה עליו לענין טומ' מת ונשיאת נשים פסולות. וגם לקולא לאכול תרומה וקדשים ורק מהקרבה מיעטו קרא. פשיטא דגם לגבי נגעים כשר דכהן גמור הוא. ורק גבי פרה אדומה דרשינן הכהן בכיהונו. דלבעי בגדי כהונה [כיומא מ"ג א'] וכ"ש דפסל גבה בע"מ. והיינו משום דחטאת קרייה רחמנא לאשמעינן דדינה כקרבן [כחולין י"א ב']:
+
+
+###### Boaz on Mishnah Negaim 3:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:2)
+
+
+כך כתב הר"ש והר"ב. ותמהני למה לא פירשו רבותינו מדאין עושין מצות חבילות חבילות. וכמו דאין משקין ב' סוטות כא' מה"ט [כסוטה ד"ח א']. והרי ה"נ ראיית הכהן הנגע מצוה היא. ובין בהשקאת סוטה ובין בראיית הנגע. פשיט בעיני דהי' הכהן צריך לברך מקודם אקבו"צ. ונ"ל דרבותינו דייקי מתוספתא [פ"א] שהזכירה כל הדברים שאין עושין כאחד. וביניהן נקט אין מטהרין ב' מצורעין כא'. ועל כולן קאמרינן בפ"ק דסוטה [שם] דאין עושין מצות חבילות. ומדנקט רק טהרת המצורע. ולא נקט אין רואין ב' נגעים כא'. ש"מ לאו משום דשיירי' כדשייר טובא התם. דא"כ טפי הו"ל לשייר טהרת המצורע שמאוחר לראיית הנגע. אלא משום דדוקא כל מצוה שיש בה מעשה וטרחא. להכי כשעשה ב' כא' מחזי כאילו הן עליו למשא. וכמ"ש רש"י התם. משא"כ ראיי' אינו מעשה וטרחה. דניחוש שכשיראה שניהן כא'. היינו משום דהמצוות הן לו למשא. ואילה"ק לרש"י דלהכי אין עושין מצות חבילות מדמחזי עליו כמשא. א"כ באומר ב' קדושות על כוס א' אסור מדאין עושין מצות חבילות [כפסחים דק"ב ב'] ומה משא איכא בהא. י"ל מדטריחא לי' להביא כוס אחר לקדושה האחרת. ועכ"פ לרמג"א [קמ"ו סקי"א] דר"ל להרמב"ם אין משקין ב' סוטות כאחד ע"י ב' כהני'. ור"ל דמדלא השקה אותן כהן א' משמע דמחזי כמשא עלי'. ק"ל נהי דלא תקשי וכי אין רשאין ב' בנ"א להניח תפילין יחד. דהתם חובת הגוף הוא להניח כ"א תפיליו. עכ"פ הפסח שנשחט בג' כתות רבבות אלפי ישראל והרי רשאים כל א' לשחוט כל הפסחים כולן [קדושין מ"ב א']. ואפ"ה לא מחזי כמשא כשישחטו כל א' פסחו. וכולן בשעה א' ובמקום א'. ואת"ל התם עכ"פ לא רמיא חיובא על כל א' לשחוט פסח חבירו. ק' וכי רמי חיובא אכהן א' להשקות כל הסוטות ולטהר כל המצורע. וצ"ע:
+
+
+###### Boaz on Mishnah Negaim 3:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:3)
+
+
+אבל אי"ל דהנ"מ כשנרפא אח"כ שניהן. דאילו טימא הכהן להנגע הב' הי' צריך גם לה קרבנות לבד. ליתא דאפילו אם הי' הכהן מטמא הנגע הב'. עכ"פ כל הנגעים שנולדו קודם הבאת אשמו לנגע א'. די להן בקרבן של נגע א' [כרמב"ם פ"ה ממחוס"כ ה"ט] ועי' פ"ד סי' ל"ג מש"ש בס"ד:
+
+
+###### Boaz on Mishnah Negaim 3:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:4)
+
+
+ורבותינו הרא"ש והר"ש והר"ב פירשו דדוקא אם בתחלה ראה שניהן אז בסוף שבוע המסגיר מסגיר וכו'. ופשוט דאזלו לשיטתייהו. דס"ל דכל שלא נולדו שניהן בתחלה. אינו רואה הב' עד שיפטור מהראשון לגמרי. אולם בתוספתא [פ"א] אמרינן להיפך וז"ל שם. ואם משהסגיר נולד לו נגע אחר אינו נזקק לו עד סוף שבוע עכ"ל. הרי דבסוף שבוע נזקק לו אף שלא נולד הב' בתתלה ביחד עם הא'. ויש לדחוק דלרבותינו ה"פ דתוספתא. דבסוף שבוע אפשר שיזדקק להב'. כשיפטור אז מהא'. ואפ"ה לא ידענא מה הכריח לרבותינו לפרש כן התוספתא. וגם לישנא דמתני' דחוק לדבריהם. דנימא דהאי בתחלה דקאמר תנא היינו תנאי ור"ל אם בתחלה הסגיר שניהן. אז בסוף שבוע המסגיר וכו'. ודו"ק:
+
+
+###### Boaz on Mishnah Negaim 3:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:5)
+
+
+ומ"ש הר"ש והר"ב הכא. דה"ה דפוטר ומסגיר פוטר ומחליט. במחכ"ר אלו דברים מיותרים לגמרי. דהרי לדידהו איירי סיפא שכבר ראה נגע הב' בתחלה. וא"כ מה אריא בכה"ג הרי אפילו כשלא ראה הנגע הב' בתחלה. רק נולדה אח"כ אפ"ה כשפטר הא' וודאי מותר להסגיר או להחליט הנגע הב' מדנפטר כבר מקמא לגמרי. ורב"א חרז לבבא זו דה"ק. והמחליט [בשביל קמא] מחליט מסגיר ופוטר. ר"ל בין בזה או בזה פוסק אז על השני. ומה דנקט תנא תו. מחליט ופוטר. קאי על המסגיר מסגיר שהזכיר תנא תחלה. ור"ל שהמסגיר הראשון מסגיר ומחליט ופוטר הב'. ואף שלפי דברי רבינו אנן סכינא חריפא פסק לדיני המסגיר והפסיק בין דיניו עם דיני מחליט. אפ"ה הרווחנו בדבריו שאין חסר שום אופן במשנתינו:
+
+
+###### Boaz on Mishnah Negaim 3:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:6)
+
+
+כך כתב הרמב"ן בחומש. ולזה נוטין גם דברי הרמב"ם [פ"ה ורפ"ח מטו"צ]. ול"מ אין כאן לתמוה ע"ז. דבנשר כגריס טמא. ובנשר כל פאתי פניו או כל פאת אחורי קדקדו טהור. דהרי אשכחנא בת בוקתי' דכוותה בכולו הפך לבן טהור. אולם כל דברינו בזה היינו כדקיי"ל כת"כ. דבנתק אפילו אין הפסד בעור טמא [כרמב"ם רפ"ח מטו"צ]. אבל אי נימא כהתוספתא. דבנתק צריך שיהי' שנוי והשחתה בהעור. א"כ יש חילוק רב בין נתק שהושחת העור והוא טמ'. לקרחת וגבחת שאין שם השחתה בעור שהוא טהור. ורק אם במקום הקרחת וגבחת נתהווה בהרת. שמשונה בדיניו מדין נתק בכמה דברי'. צריך לומר או כרבינו רמב"ן או כדברי הנ"ל. כדי לחלק ביניהן:
+
+
+###### Boaz on Mishnah Negaim 3:7
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:7)
+
+
+כך משמע מהרמב"ם [טו"צ פי"ב ה"ח]. ול"מ היה נ"ל דחזרה בפשיון לאו דוקא. אלא כל שחזר מראה פסולה כגריס אחר שנפטר. פשיון קרי לי' ושורף הבגד:
+
+
+
+## Chapter 4
+
+###### Boaz on Mishnah Negaim 4:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:1)
+
+
+ומ"ש הר"ש והר"ב כמבצר שבאמצע עיר. וכן כתבו לקמן במשנה ה'. ט"ס הוא וצ"ל שבאמצעה העיר. אולם מה שפי' רבותינו הנ"ל וגם הרא"ש דשלא מבוצרת היינו בשחוט רחב ב' שערות יוצא ממנה נ"ל דרק לרבותא דב' שערות נקטי הכי. דאפילו כשגדלי' הב"ש בהחוט ההוא ג"כ מטמאי. וכ"ש בשגדלי' הב"ש בגוף הנגע על שפתה. אבל אפילו כשהיא בגוף הנגע ואינה רחוקה מהשפה רוחב ב"ש. אינה מטמאה:
+
+
+###### Boaz on Mishnah Negaim 4:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:2)
+
+
+ונ"ל דלהכי קאמר הכא מלת מלמטה. ולא נקט כלישנא דרישא. דהיינו היתה אחת בעיקרה ונחלקה בראשה. דה"ט משום דבעיקרו דרישא ר"ל סמוך לעיקרו כדי לקרוץ בזוג. וכדמפרש ברישא. וא"כ אי הוה נקט גם הכא היתה אחת בעיקרה. סד"א דגם הכא ר"ל כדי לקרוץ בזוג. ור"ל דדוקא כשנראה מגודל השער כדי לקרוץ בזוג כולו אחת. אז אפילו למעלה מזה נחלקה לשנים דיינינן לה כשער א'. אבל בשנראה כאחת רק בפחות מכדי לקרוץ בזוג נדונת כב' שערות. להכי נקט הכא לשון למטה. לאשמעינן דאפילו נראית כאחת רק למטה משיעור זו הנ"ל. אפ"ה נחשבה כאחת ואינה סימן טומאה. ואפשר עוד דלמטה דקאמר תנא היינו למטה תוך הבשר. וכל מה שמהשער מבחוץ על הבשר מפוצל ונראה כשתים. אפ"ה כיון שבאמת בשרשה אינה רק אחת. נדונת רק כשער א'. ואת"ל היאך נדרוש במכוסה ממנו לידע אם בתוך הבשר היא א' או שתים. ואי"ל כגון שהוחלט עבור פשיון או מחי'. ותלש השער בשער זו ומצאוה שהיתה ב' בתוך הבשר. ואח"כ עבר הפשיון והמחי'. הר"ז טמא משום ב' השערות שתלשן בשכבר הי' מוחלט. ליתא. דהא דאמרינן לאחר החלטו טמא היינו לאחר שהוחלט באותו סי' טומ' שתלשו [עי' פ"ז מ"ד]. אלא י"ל דנוכל לידע שפיר אם השער מחולק תוך הבשר. אם ב' פצולי שער אלו יוצאים מגומא א'. אז וודאי שער א' שנתפצלה רק בחוץ ונראת כב'. דברית כרותה לב"ש שאינן יוצאות מגומא אחת [כב"ב דט"ו א']:
+
+
+###### Boaz on Mishnah Negaim 4:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:3)
+
+
+ולרב"א מתניתין ב' בבי קתני לה. ברישא אשמעינן דאין שער שחור מציל משער לבן. כמו שמציל משער צהוב. והא דקאמר תו אין חוששין מילתא אחריתא ניהו. שאין השער ממעט שיעור הנגע. וי"ג או שער שחור. ולפי"ז מה דקאמר תנא שער לבן. היינו שיש בהנגע יותר מב"ש לבנות. וסד"א שהנוספי' ימעטו השיעור שלא יחליטוהו. קמ"ל. ומה דקאמר תו או שער שחור. תו קמ"ל דסד"א דעכ"פ ימעטו השיעור שלא יסגירוהו. ול"מ אמינא דזה קצת דוחק. דא"כ הל"ל סתמא שמא מיעט השער הבהרת. ועוד צריך לדחוק לפי"ז דנימא דטמא דתני לצדדין קתני לה דבשער לבן יחליט. ובשחור יסגיר:
+
+
+###### Boaz on Mishnah Negaim 4:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:4)
+
+
+אמנם מ"ש הר"ש ואחריו הר"ב נושא כליו. דגם כשנדונין כנגע א' יש נ"מ לקולא. דכשנולד בא' מהן פסיון או ש"ל. דאם נחשבים נגע א' מחליט על שתיהן. וכשנחשבין כב' נגעים מסגיר מזו ומחליט בזו. והנ"מ. דלכי מטהר בעי לאתויי ב' קרבנות עכל"ר. ובמחכ"ר אין הלשון מדוקדק דמה שכתבו מחליט על שניהן וכו' משמע דשניהן מוחלטין. והא ליתא. דאדרבה נחשבין כנגע א'. ותו מה זה שסיימו מסגיר בזו ומחליט בזו. ולכי מטהר בעי לאתויי ב' קרבנות. וגם הא ליתא. דמוסגר א"צ קרבן. והא דלא קאמרי כגון שיש מחי' בזו ומחי' בזו. דאם נחשבים כנגע א' הו"ל כב' מחיות בנגע א'. וכשנטהר משניהן מייתי רק קרבן א'. ואי מחשבו כב' נגעים חייב בב' קרבנות. מזה מוכח דס"ל לרבותינו. דמחי' צריך שתהי' באמצע הנגע ממש. דהיינו שיקיפה הנגע ברוחב שוה לכל הצדדים סביב [ודלא כמו שכתבנו בס"ד במראה כהן סי' יג וע"ש]. וא"כ הרי כששני המחיות בנגע א'. על כרחך שההיקף של הנגע אינו רחב סביב לכל צד לכל א' מהמחיות במרחק שוה. אולם כבר כתבנו [שם] דהרמב"ם מוכח שא"צ שיהיה הנגע מקיף להמחיה לכל צד במרחק. וגם בזה מחולקים על הרמב"ם. דאינהו ס"ל דכשהן ב' נגעים חייב קרבן על כל א' וא'. וכן כ' ג"כ לקמן משנה י'. ואולם הרמב"ם [פ"ה ממחוכ"פ ה"ח] כתב דכל הנגעים הנולדים קודם שהביא אשמו של נגע הראשונה מתכפרין בקרבנות שעל נגע הראשון. וערכ"מ שם ודו"ק. אבל לכאורה הי' נראה דאעפ"כ יש נ"מ לקולא כגון שהי' ב' נגעים ובכל א' כגריס. וכשהסגירם נולד ונתהווה חוט בהרת שחיבר שניהן. דאם החוט רחב כב' שערות שניהן נחשבין כנגע א' א"כ החוט שפשה הו"ל כפושה לתוכה. דהרי החוט ההוא באמצע ב' חלקי הנגע. וטהור [כלקמן פ"י מ"ח]. אמנם באמת א"א לומר כן. דלא מקרי פושה לתוכה. רק כשהאום מקיף להפשיון סביב. משא"כ הך חוט שפשה. אין האום מקיפו רק מב' הצדדים. ובב' הצדדים האחרים יש עור ובשר מכאן ומכאן:
+
+
+###### Boaz on Mishnah Negaim 4:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:5)
+
+
+כך כתבו הר"ש והר"ב. וכן משמע לישנא דמתניתין. ונ"ל דאידך ב' בבי דלא קתני. דהיינו ברישא שיש בהרת כגריס ובה מחי' כעדשה. והשער תוך הבהרתו. בכה"ג מודה ר"ש דטמא. וכ"כ בסיפא. בהרת ומחיתה כגריס וש"ל בתוך המחי' בכה"ג מודו גם חכמים דטהור:
+
+
+###### Boaz on Mishnah Negaim 4:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:6)
+
+
+ותמה רתוי"ט. למה ברישא בהלכה המחי' נקט טמאה לשון נקיבה. ובסיפא בהלך ש"ל נקט טמא לשון זכר. והניח בצ"ע. ולכאורה הי' נראה דהיכא דהוחלט בש"ל לא שייך למנקט טמא לשון זכר. דאז הוי משמע דקאי אמנוגע. והרי הש"ל יש בו עדיין צד טהרה. כשיהפוך כולו לבן. ואז אפילו ישארו הב' שערות. יהי' טהור [וכמ"ג]. להכי נקט טמאה. דהיינו זאת הנגע בתמונתה השתא טמאה. אבל במוחלט במחי'. דמעכב ההופך כולה לבן. דכל עוד שהמחי' במקומה לא אפשר בה צד טהרה שפיר שייך למתני גבה לשון טמא. אבל באמת הא ליתא. דהרי בסיפא ביש במקום הש"ל כגריס. דג"כ טמא משום הש"ל. ואפ"ה נקט לשון זכר טמא. ואת"ל שאני התם דמדאיכא בהמנוגע חזקת טומ' מהמחי' שהי' בו תחילה. להכי שייך שפיר לשון טמא. עכ"פ הרי במשנה ד' בהי' בו ש"ל ושער שחור שאין בו חזקת טומא' עדיין. ואפ"ה נקט תנא לשון טמא. אלא נ"ל דבהלכה המחי' טמאה קרינן במפיק. ור"ל הליכת המחי' טימאה להנגע משום השער לבן שנתהווה בה דמקודם לא הי' טמא משום השער לבן. מדלא הי' בתוך הנגע בעצמה. והשתא הן בתוכה. משא"כ בסיפא בהלך לו הש"ל שפיר קאמר טמא מפני המחי' דהרי גם מקודם טמא הי' משום המחי'. ולפי"ז בסיפא בהי' ש"ל בבהרת כגריס. נמי שפיר נקט טמא. משום דבכה"ג גם קודם שהלכה המחי' הי' טמא משום הש"ל. וכ"כ במשנה ד' בנולדו בהבהרת ש"ל ואח"כ גם שער שחור. ג"כ שפיר נקט טמ'. דר"ל גם אחר שנולד השער שחור עוד טומאתו בו כמקודם משום הש"ל. והאמת עד לעצמו:
+
+
+###### Boaz on Mishnah Negaim 4:7
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:7)
+
+
+ולכאור' היה נראה דגם כשלא הי' בהמחי' כשיעור לטמא הנגע או כשלא היתה המחי' מבוצרת ונולד במחי' זו ש"ל. ואח"כ התפשטה הנגע במקום המחי' אף דמחי' זו מדאינה מטמא וודאי אינה כהנגע להצטרף לשיעור גריס. וא"כ הש"ל שבה קדם להבהרת כשיעור. עכ"פ לא גרע הך מחי' משחין ובוהק ודכוותייהו. שכשהן באמצע הנגע. ובאמצע א' מהן יש ש"ל. ואח"כ התפשטה הנגע למקום השחין והבוהק. ועי"ז באו הש"ל לתוך הנגע. שהוא טמא [כפ"א מ"י]. אלא י"ל דדוקא שחין ומכוה דמין נגע הן. להכי אף דאין מצטרפין לנגע שבעור ובשר. עכ"פ מדהן מין נגע. שפיר קרינן בי' ושער בנגע הפך לבן. לענין שאם קדמו בזמן להש"ל סגי. ואפילו בוהק שטהור הוא לגמרי. עכ"פ שם נגע יש עליו. אלא שטיהרו הכתוב. ומה"ט לא לבד כשהן באמצע הנגע מחשבו לענין הב' שערות שבהן כעיקר הנגע. אלא אפילו הן בצד הבהרת. ובאמצע נתהוו הב' שערות ואח"כ עברו השחין והמכוה והבוהק. ונמצאו הב' שערות תוך הנגע. אזלינן בתר הזמן שקדם הבהרת לש"ל וטמא [כפ"א מ"ו]. אבל מחי' פחות מכעדשה. שהוא בשר בריא. ואין שם רושם נגע בהמחי'. להכי כמו שאם היו ב' שערות בבשר בריא בצד הבהרת. ואח"כ התפשטה הבהרת לשם. לא נטמא משום הב"ש. אף שקדמה להן הבהרת בזמן. מדעכ"פ לא קדמה להן במקומן. כ"כ כשהבשר בריא פחות מכעדשה. הוא באמצע הבהרת. וב"ש בהמחי'. ואח"כ התפשטה הבהרת למקומן. אף דקדים להן הבהרת בזמן. אפ"ה כיון דלא קדם להם במקום אינן סי' טומ'. והנה אחר כתבי זה מצאתי בתוספתא [פ"ב] דפלוגתא דר"מ ורבנן היא. דלרבנן מחי' פחות מכעדשה לא מחשב כנגע ואמ"צ לשיעור גריס. משא"כ לר"מ:
+
+
+###### Boaz on Mishnah Negaim 4:8
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:8)
+
+
+אבל אי"ל דאפילו בתרתי לטיבותא. שהבהרת היא ומחיית' רק כגריס. והב"ש עומדי' בהמחי'. נמי רבנן מטמאי כשהלכה המחי'. רק נקט שהב"ש בהבהרת. מדבעי לאשמעינן רבותא גם בהך בבא גם אליבא דר"ש. דלא תימא דטעמא דר"ש ברישא. משום דמחי' אינה כנגע. ולהכי הו"ל הב"ש שבה כקדמו לבהרת. וא"כ דוקא בשהב"ש במחי' מטהר ר"ש. קמ"ל בבבא זו דאפילו הש"ל תוך הבהרת עצמה. עכ"פ כיון שאין בה עצמה כגריס. אין הש"ל שבה סי' טומ'. ליתא דהיכא נימא דנקט תנא בב' בבי אליבא דר"ש רבותא. ולא ננקט רבותא טפי אליבייהו דרבנן דקיי"ל כוותייהו:
+
+
+###### Boaz on Mishnah Negaim 4:9
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:9](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:9)
+
+
+והרואה יראה ששמתי פני כחלמיש לפרש שלא כדעת רבותינו. שהם אמרו דגם קודם שהלכה המחי' הי' הנגע טמא משום הש"ל. דלפי דעתם הנשגבה חשיבה המחי' לכל מילי כנגע עצמה. ולפיכך בין שהש"ל הוא בהמחי' כברישא. ובין שהש"ל הוא בהנגע שהיא כגריס רק עם המחי' כבסיפא טמא. אמנם אנא בעניותא דחיקא לי מלתא טוב' דנימא דמ"ש הת"כ שהביא הר"ש. ושערה הפך לבן. ולא שער מחיתה. ושערה ולא שער מקצתה. עכ"ל. קשה בעיני דנימא דסתמא דת"כ יהי' רק אליבא דר"ש ודלא כהלכתא. וכמ"ש הר"ש באמת. אולם לפי דברינו יתיישב הכל בס"ד. וגם מלת טמאה. וכמש"ל. אבל אילה"ק לדברינו דכשנולדה וודאי הנגע עם הש"ל ביחד טמא. ואמאי. ונימא לגבי הנגע כל שאינו בזא"ז אפילו בבת אחת אינו [כקידושין ד"נ ב']. והרי הכא נמי כיון שאין הנגע טמאה משום הש"ל. אם נולד הש"ל קודם להנגע. הול"ל דגם כשנתהוו' השער לבן עם הנגע ביחד לא תתטמא הנגע מהש"ל. ואי"ל דהך דקידושין היינו רק בדבר התלוי בפעולות אדם. כמקדש ב' אחיות ביחד או שהניח עירוב בב' מקומות ביחד [כעירובין ד"נ א']. אבל הכא בנגעים דתליא במקרה. דהרי אין איסור חל על איסור. ובחלו שניהן כאחת חיילו [כיבמות ל"ד א']. ליתא. דהרי בקידושין [נ"א א'] פרכינן מהך שמעתתא מיצאו שניהן בעשירי. דהיא נמי תליא במקרה. ש"מ דאין לחלק בכה"ג. אלא במעשה אדם או במקרה דא ודא אחת היא. אלא נ"ל משום דעיקר הטעם דכל שאינו בזא"ז אפילו בב"א אינו. היינו רק משום דהי מינייהו מפקת [כתוס' זבחים ד"ל א'] וא"כ הכא בנגע וש"ל שנתהוו כאחת. מסתבר דהנגע היה הסיבה שילבינו השערות [כתוס' נדה די"ט א']. ועי' עוד במג"א [סי' ל"ב סקנ"ז] בהדפיס פרשיות התפילין. רק משום שמא נדפס האות המאוחר קודם הראוי להקדים ולא משום כל שאינו בזא"ז וכו'. ודו"ק:
+
+
+###### Boaz on Mishnah Negaim 4:10
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:10](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:10)
+
+
+ומהכא מוכח שא"צ שיהי' המחיה באמצע הנגע ממש. ודלא כהר"ש והר"ב שהבאנו לעיל סימן ל"א. דהרי מסתמא אין הפסיון מקיף סביב כל הנגע. וא"כ כשהלך הפשיון מצד א' איך יהיה טמא מהמחיה שהשתא אינה באמצע ממש. ואי"ל שבתחלה לא היה המחיה באמצע הנגע. ורק ע"י שהלך הפסיון בא המחיה לאמצע. ליתא. דהא בא מחיה משמע מחיה כדינה. וגם מדקאמר טמא טמא משמע שכבר היה טמא גם מקודם משום המחיה. וכמ"ש לעיל בס"ד סימן ל"ט:
+
+
+###### Boaz on Mishnah Negaim 4:11
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:11](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:11)
+
+
+ומ"ש הר"ש דבתוספתא קתני כנסה ופשתה. פשתה וכנסה. לאחר הפטור. הרי היא כמו שהיתה ולא קתני בה פלוגתא. ש"מ דלאחר הפטור לא פליגי. במחכ"ר היינו רק בשגם השנוי הראשון היה לאחר הפטור אמרינן מדכבר פטרו. ונסתלק הכהן בנגע שהיא יותר מכגריס. שעמדה בעיני' ב' שבועות. אין משגיחי בהשנויי' שנעשין בהנגע אח"כ שלא בפני הכהן כל שלא פשה יותר מבתחלה. משא"כ הכא שהשנוי הראשון נעשה בהסגרו. על נגע זו אנו דנין:
+
+
+###### Boaz on Mishnah Negaim 4:12
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:12](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:12)
+
+
+ונ"ל דבפירושא דקרא פליגי. דכתיב והנה נרפא נגע הצרעת מן הצרוע. ר"ע ס"ל דמדלא כתיב והנה נרפא הצרוע. ש"מ דה"ק שכל הנגע נרפא'. שלא נשאר כשיעור נגע. ורבנן ס"ל דמדכתיב מן הצרוע. והרי כיון שנרפא. כבר אינו צרוע. וטפי הול"ל מן האדם. אלא ש"מ דה"ק אע"ג שעדיין הוא צרוע דהיינו שיש בהנגע עדיין שיעור כגריס. והרי עלי' הי' סוגרו בתחלה. אפ"ה יטהרו הכהן. ונ"ל עוד דהיינו דדרשינן בת"כ [שהביאו רמב"ם ורחוי"ט לקמן רפ"ה]. וז"ל והנה נרפא. שהלך לו נגעו. נגע. שהלך לו שער לבן. הצרעת. שהלכה לה המחיה. דלר"ע נרפא משמע שנרפא מכל וכל. והיינו שהוחלט בפסיון. ולא סגי בשהלך לו הפשיון. אלא צריך שנתרפא כל הנגע. ולרבנן. כמו בהלך לו שער לבן או מחיה. אף שנשאר הנגע טהור. כ"כ בהלך הנגע דהיינו הפשיון שעל ידו נטמא אף שנשאר האום טהור. ולפ"ז משנה א' וב' לעיל דלא מנה גם הא במה שיתר הפסיון על מחיה וש"ל. דבפסיון כשיתטהר צריך שתעבור כל הנגע. היינו רק אליביי' דרבנן. דהרי במחי' וש"ל כ"ע מודו שא"צ שתעבור כל הנגע בעצמה. וכמפורש בת"כ. ואילה"ק מלקמן ספ"ט. דמטמא בכנס' שפשתה אח"כ לכמו שהיתה והר"ז כר"ע ולא כחכמים דהכא. נ"ל דהתם ה"ק שמא תתקטן לפחות מכגריס ויפטרנה הכהן. ואח"כ תחזור לכגריס. ותפשה אח"כ לכסלע [ומשו"ה נמי נקט התם לשון כנסה פשתה ודו"ק]. ופשיון כזה לכ"ע טמא. דאף דפשתה רק לכשהיתה עכ"פ מדהפסיקה להיות בינתיים פחות מכגריס. א"כ כשתחזור אח"כ לכגריס נגע חדש הוא. ולפיכך כשיחזור ויפשה ליתר מכגריס טמא. ובזה מתורץ קו' הראב"ד להרמב"ם [פ"ד מצרעת ה"ט] ע"ש. די"ל דהרמב"ם מיירי שכנסה לאחר הפטור. משא"כ במשנתינו ספ"ט מיירי שפטר' משום שכנסה [וע"ש מ"ש בס"ד סימן כ"ז]. ואאמ"ו ע"ר זצוק"ל. וכ"כ הגאון רב"א זצוק"ל. שני נביאים מתנבאים בסגנון א'. דכנסה ופשתה דמשנתינו ר"ל כנסה מצד א'. ואח"כ פשתה מצד אחר. או שתחלה פשתה מצ"א ואח"כ כנסה מצד האחר. ומשנה ח' וט' פירושא דהך בבא הם. רק נקט במשנה ח' פשתה וכנסה. היינו לפרושי הך בבא דסליק בה במשנה ז'. וה"ה בכנסה ופשתה. ולפי דברי רבותינו אלה צ"ל עוד. דהא דנקט במשנה ז' ר"ע מטמא. והרי במשנה ח' קאמר ר"ע תראה בתחלה. היינו משום דר"ע במשנה ז'. כולל פשתה חצי גריס דמשנה ח'. וגם פשתה ח"ג ועוד. דתני לה במשנה ט'. והרי במשנה ט' ס"ל לר"ע שהוא טמא. להכי ניח"ל למנקט בסוף ז'. דכייל להך ב' בבי. ר"ע מטמא. דבמלת מטמא נכלל דינא דתראה בתחלה דמ"ח וגם טמא דמשנה ט'. ולאפוקי מרבנן דמטהרי בתרווייהו לגמרי:
+
+
+###### Boaz on Mishnah Negaim 4:13
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:13](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:13)
+
+
+והא דהקדים התנא למתני ופשתה קודם שהזכיר הליכת האום והרי מסתבר טפי שראוי להקדים הליכת האום שהיא היא שכבר הסגירה. וכמו שהזכיר במשנה ז' כנסה ופשתה קודם לפשתה וכנסה. נ"ל דה"ט. דאילו היה נקט והלך מהאום כח"ג. ופשה כח"ג. סד"א דר"ל דבסוף הסגר לא מצא רק שהלך ח"ג מהאום ופטרו ואחר שפטרו מצא שפשה ח"ג מצד אחר. ורק בכה"ג אר"ע תראה בתחלה משום שכבר פטרו הכהן. להכי הו"ל הנגע הראשונה כליתא. וזו נגע חדשה היא. אבל כשתיכף בסוף הסגר מצא ב' השנויים ביחד. שהלך מצד זה ופשה מצד האחר. סד"א דכיון שלא פטרו הכהן עדיין גם ר"ע מודה. דנידן כעמד בעיניו. להכי נקט תנא בסוף ההסגר שפשתה. קודם דנקט שהלך. דהשתא תו ליכא למטעי ולומר דה"ק שבסוף ההסגר מצא שפשה ח"ג וטימאו. ואחר שהחליטו הלך ח"ג מהאום. ליתא. דבכה"ג שהחליטו בשביל הפסיון והוא עדיין במקומו הרי מדיש כאן עדיין שיעור נגע. לא הוי מטהרי רבנן. דהרי אפי' בהלכה כל האום ונשאר עדיין שיעור נגע מפשיון. ס"ל לרבנן [במ"ט] דתראה בתחלה. מכ"ש הכא שנשאר קצת מהאום שכבר טמאה היתה. אע"כ דמיירי דבסוף הסגר מצא ב' השינויים ביחד. ואפ"ה ס"ל לר"ע דנידון כנגע חדש:
+
+
+###### Boaz on Mishnah Negaim 4:14
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:14](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:14)
+
+
+ולא דמי לדלעיל סימן נ"ג. דבנתמעטה מכגריס ופטרה. ואח"כ חזרה למקומה הראשון. דאמרינן דתראה בתחלה ומצטרף הישן עם החדש. והכא אמרינן דמדנתמעט הישן עד פחות מכגריס נתבטל מכל וכל. ואמ"צ עם החדש. י"ל התם איכא רק חדא לטיבותא דנתמעטה מכגריס. אבל הרי חזרה למקומה הראשון. להכי אף ע"י שנתמעטה בטל שמה הראשון ממנה. עכ"פ כשחזרה למקומה הראשון. לא חשבינן להפחות מכגריס הנשאר כליתא. והרי גם לקמן [ספ"ט] דבנתמעטה משיעור גריס ביני ביני. אם חזרה ופשתה על יתר מכגריס אע"ג שזה הפשיון כבר הי' תחלה במקום הזה. אפ"ה לפמ"ש לעיל [סימן ס']. מחשב כפנים חדשות להחליט. מכ"ש בחזרה לכגריס למקומה הראשון כלעיל [סימן נ"ג]. שיחשוב כפנים חדשות להסגיר. משא"כ הכא דתרתי לטיבותא דלא נשאר כגריס. וגם לא חזרה למקומה. בכה"ג אמרינן דנתבטל לגמרי מה שנשאר מהישנה. וכליתא דמי. וי"א דמשנה זו וז' וח' כולהו לאחר פטור מיירי. ור"ל שעמדה נגע כגריס בעיני' ב' שבועות ופטרו. ואח"כ פשה ח"ג מצ"א והלך מהאום ח"ג מצד האחר. ר"ע ס"ל דכי היכי דבעמד בעיניו ב' שבועות ופטרו ואח"כ פשה לא חשבינן להאום שפטר. כליתא. ומצטרף להדי פסיון להחליט. ה"נ אם לאחר פטור זה הלך מהאום כח"ג ופשה כח"ג. לא חשבינן לח"ג הנשאר מהאום כליתא. ומצטרף להדי ח"ג של הפסיון. ותראה בתחלה. ורבנן ס"ל דדוקא בנשאר גריס מהאום. אז לא מחשב כליתא. ומצטרף להפשיון להחליט. אבל כשנשאר רק ח"ג מהאום. הו"ל כליתא כלל. ולא מצטרף תו בהדי ח"ג החדש. ולפיכך טהור לגמרי. ונ"ל דלפי פי' זה. אם לאחר הסגר א' או ב' מצא שהלך מהאום כח"ג ופשה ח"ג מצד האחר. גם לרבנן מצטרף הח"ג ישן עם החדש. מדלא פטרו הכהן עדיין משום הח"ג הנשאר מהישן. ודו"ק. ולפירוש דלן אם אירע כך לאחר הפטור. גם ר"ע מודה דאינו מצטרף:
+
+
+###### Boaz on Mishnah Negaim 4:15
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:15](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:15)
+
+
+וא"ת מ"ש דלעיל גררינן הח"ג. הנשאר מהישנה לח"ג החדש. ואמרינן דדיינינן הכל כנגע חדש. והכא אמרינן דגררינן הח"ג ועוד של החדשה להח"ג שנשאר מהישנה ומטמאינן לה מיד. י"ל דשאני הכא דכיון דאיכא בהפשיון הועוד יתר על מה שחסר מהאום. הועוד זה מכריע הח"ג של האום לעשותו עיקר. ויהי' הח"ג החדש מצטרף להח"ג ישן. לעשותו כולו ישן. והרי פשה הועוד:
+
+
+###### Boaz on Mishnah Negaim 4:16
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:16](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:16)
+
+
+ואע"ג דכשנולד הפשיון עם מחיה שבו ביחד. לא היה אפשר לטמא הנגע משום המחי' מדלא היתה המחיה אז מבוצרת. דהיינו לפי דעת הר"ש והר"ב באמצע הנגע ממש. וכמ"ש לעיל סימן ל"ג. הרי כבר הוכחנו בס"ד במראה כהן סי' י"ג דא"צ שיהיה המחיה באמצע הנגע ממש. אלא אפילו רחבה מצ"א של המחיה טפי מצד האחר. טמאה. רק סגי כשהמחיה לכה"פ רחוקה משפת הנגע ברוחב ב' שערות. ות"ש דגם מלישנא דמשנתינו מוכח כן:
+
+
+###### Boaz on Mishnah Negaim 4:17
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:17](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:17)
+
+
+ואף להר"ש והר"ב שהבאנו לעיל סימן ל"א. דמחיה צריכה שתהיה מבוצרת. וזו המחיה שנולדה באמצע הפסיון. על כרחך שבשעה שנולדה לא היתה מבוצרת. אפ"ה כיון דהשתא מבוצרת היא והפסיון דינו כאום. חשבינן כאילו היה בהאום סי' טומ' ועבר. ובא אחר תחתיו. ונשארת בטומאתה:
+
+
+###### Boaz on Mishnah Negaim 4:18
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:18](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:18)
+
+
+הפעם אודה את ה'. כי הראני נפלאות בתורתו הקדושה. אשר באורה נראה אור. דבתחלה כתיב ושערה לא הפך לבן בלי מפיק ה"א. ולבתר הכי בשחין ומכוה כתיב ושערה הפך לבן במפיק. ולמה שנתה תורה מדתה לכתוב פעם כה ופעם כה. אולם בתחלה בבהרת שבעור הבשר כתיב שער בנגע הפך לבן וגו' וטימא אותו הכהן. ואמרי' בת"כ כ"מ שנא' שער. הרי כאן שנים. לומר לך שכשיהי' בהנגע ב' שערות לבנות. יטמאו הכהן. ועל זה יפה אמר הכתוב. ואם בהרת לבנה היא וגו' ושערה לא הפך לבן דהיינו ששער א' לא הפך לבן. ורק שער א' הפך לבן. ע"ז קאמר הכתוב והסגיר הכהן את הנגע. דאם תתלבן גם השער שבצדה. יחליטנו. והדר כתיב בשחין ומכוה ושערה הפך לבן במפיק. דהיינו כאילו כתוב ושער שלה הפך לבן. והרי כל שער משמעותו ב"ש. ע"ז קאמר וטמאו הכהן:
+
+
+###### Boaz on Mishnah Negaim 4:19
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:19](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:19)
+
+
+ומ"ש הר"ש והר"ב הכא דכל היכא דתנינן בפרקן ובה שער לבן. לאו היינו שבאו ביחד אלא שבאו אחר הנגע. כבר כתבנו [סימן מ"ד] דלפי ננסות דעת. פשטיות לישנא דפרקן במשנה א'. דקתני השער לבן פוסל בתחלה. וכ"כ בהמשניות שאח"כ לא משמע כדברי רבותינו. ועד כאן לא פליגי חכמים ור' יהושע במשנה י"א אלא במסופק איזה מין קדם. הא ביודע בוודאי שבאו שניהן כאחת. לכ"ע מסתבר שהנגע היה סיבה להשערות. ויוחלט. וכן משמע מהרא"ש כדברינו שכ' שניהן כאחת. ויש מקום להסתפק איזה מהן קדים. משמע דהא ביודע בוודאי שבאו שניהן כאחת אין כאן פלוגתא. וכן מוכח ראיה ברורה לזה מהרמב"ם [פ"ז מטו"צ ה"ב]. שכ' שהבא בחחלה הפך לבן עם ש"ל יוחלט. א"כ כ"ש בבהרת קטנה שבא בתחלה עם ש"ל שנחלט:
+
+
+###### Boaz on Mishnah Negaim 4:20
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:20](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:20)
+
+
+ועוד נ"ל דלבתר דסיים תנא כל פלוגתייהו דר"ע וחכמים אשמעינן דמדכתיב ושער בנגע הפך לבן. דמשמע שכבר היה כל הנגע קודם להש"ל. וכתיב נמי קרא אחרינא. ושערה הפך לבן במפיק ה"א. דמשמע כל שער הראוי לה צריך שיהפכה הנגע ללבן. מהא שמעינן דכל הנגע צריך שיהפך כל השער. ולהכי נקט הכא ד' בבי. (א) בבא קדמאה. בהרת כח"ג וכו' ובהרת כח"ג ובה שער א'. דבכה"ג הפך כולה למקצת השער. אינה רק להסגיר.(ב)בבא תניינא. בהרת כח"ג ושער א'. ובהרת כח"ג בצדה ובה שער א' דבכה"ג הפך מקצתה למקצת השער. ומקצת האחר של הנגע הפך לשער האחר. אפ"ה לא הוה כהפך כולה את כולה. אלא אינה רק להסגיר. (ג) ב ב א תליתאי. בהרת כח"ג עם ב"ש. ובהרת כח"ג ושער א'. דהפך מקצת הנגע את כל השער. ומקצת האחר של הנגע הפך עכ"פ שער א' המגיע לחלקו. אפ"ה אינו רק להסגיר. (ד) בבא רביעאה. היינו כאשר צריך להיות באמת. דהיינו בהרת כח"ג. ובהרת כח"ג ובה ב"ש. דהיינו שהפך כולה את כולו. אז הוא להחליט. ומסיים עלה שפיר. מפני שאמרו אם קדמה בהרת לש"ל וכו'. ר"ל להכי הוצרכתי לפרש לך בכל הני בבי. באיזה אופן תהיה הקדימה שיוחלט על ידה. דצריך שתקדים כל הבהרת לכל השער הראוי לה. ומים עמוקה. דברי פי איש הגדול בענקים. ה"נ רבינו הגדול גאון עוזנו ואור עינינו רב"א זצוק"ל. הוא עוררני לדבר יקר. רק לא ראי זה כראי זה. שהרואה דברי קדשו בספרו הקדוש. יראה שרבינו בדרך אחר הלך. וגם שיבש בבא קדמאה. ואמר שאינה מן המשנה. ואולם אני עני וגוע. ישועתך אלהים תשגבני. וכאפטרוזא בר דנקא. אתנהלה לאטי לרגל המלאכה אשר לפני. בזה השלחן אשר לפני ה' המאזרני חיל ויתן תמים דרכי. ה' צורי וגואלי. ימלא פי תהלתו לנצח:
+
+
+###### Boaz on Mishnah Negaim 4:21
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:21](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:21)
+
+
+ומה שתירץ הר"ש דהתם האשה טוענת ברי. והא אלימא מספיקא דבעל אף שחזקת ממון מסייעתו. ולהכי חזקת הגוף עדיף. ק"ל דאמאי לא ניזל בתר חזקה דגופא גם בלי סיועת טענת ברי. והרי חזקה דאורייתא [כחולין ד"י ע"ב]. וא"כ ה"נ ניזיל בתר חזקה. וצ"ע:
+
+
+
+## Chapter 5
+
+###### Boaz on Mishnah Negaim 5:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:1)
+
+
+והר"ש פי' דלהכי לא נקט תנא וכן במחי'. משום דמחי' הבאה ממקום פסיון לא מטמא. דפסיון מטמא רק סמוך להאום מבחוץ. ומחי' בעינן שתהא מבוצרת. ונ"ל כוונתו דאף דהוה מצי למנקט דהמחי' לא נולדה במקום הפסיון. עכ"פ התנא לא רצה להאריך. ועל פי' זה רתוי"ט נטה בכידון. והקשה לשאול. דא"כ למה גבי מחי' לעיל נקט תנא וכן בפסיון. והרי לא ראי זה כראי זה דזה מבפנים וזה מבחוץ. ועוד המטיר כמה קושיית על פי' זה ולבסוף העמיד דברי הר"ש בקושיא. וכפי הנראה מדברי רבינו. רצה להוכיח שפי' הר"ב והר"מ אמת. מדהביא פירושם בראש דבריו דלהכי לא נקט תנא הכא בהלך הפסיון שבא מחי' חלופו. משום דכשהלך הפסיון ובא מחי'. לפעמים יהא טהור. וכגון שהמחי' מיעטה את הנגע. עד שאין הנגע סביב להמחי' כרוחב ב"ש. אולם מאד מאד גדלה עלי מדורת התימה על רבינו הגדול. איך אגב שטפי' הי' יכול לבו מקום אבני שיש טהור להתיישב בתירץ זה. שגם ע"ז ק' רישא דקתני הלך שער לבן ובא מחי' תחתיו דטמא. וק' והיאך נקט מחי'. והרי אפשר שאפילו יהי' מחי' ואפ"ה יהא טהור וכגון שמיעטה המחי' את הגריס של הנגע. עד שאין ברוחב ב"ש מהנגע סביב המחי'. אע"כ דלא חש תנא לזה דכה"ג לא מקרי מחי'. כמו דלא חש לפרש דמיירי שהמחי' כגודל עדשה ושהיא מכונסת. משום דעל כרחך הכי מיירי. דכל שאינה כן לא מקרי מחי'. וכמה ככרין דנרד למרי דכי כי האיר עיני בפירושי שבפנים. אשר כל הרוחות שבעולם לא יזיזוהו ממקומו. ועתה בא וראה כמה גדולים מעשה אלקינו. כי יודע אני כי כשל כח הסבל. כי פוסח עבדיך. ואף גם זאת פסחים בזזו בז. כי ד' דבר בקדשו אני את דכא. ועל כן ימלא פי תהלתו:
+
+
+###### Boaz on Mishnah Negaim 5:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:2)
+
+
+כך כ' הראב"ד. ורתוי"ט כתב בשם מהר"ם דס"ל לעקביא דמדחזרה נגע למקומ' מוכח דהיא היא. ותמהני דא"כ אדמפלגי בשער פקודה. לפלגי בבהרת גופה שהלכה לגמרי וחזרה [כפ"ד מ"ז]. דלעקביא היא היא הישנה. ויהי' עקביא לקולא. דהו"ל כעמדה בעיניה ולרבנן תראה בתחלה. ולאו ממילא שמעת מינה דבשער פקודה פליגי איפכא. ואת"ל דנקט שער פקוד' לרבותא דרבנן. דאע"ג דיש כאן ב' הוכחות דחזרה למקומה. וגם הוכחה דש"ל. וכסברת הראב"ד. אפ"ה מקילי רבנן. א"כ מאן לימא לן דלא מכח האי סברא גופי' עקביא מחמיר. ורק ביש גם שער פקודה. הא בסברת חזרה למקומה לחוד. כסברת מהר"ם מודה לרבנן דלא אמרינן דהיא היא. ומנ"ל להרחיק הפלוגתות דלעקביא אפילו בחד הוכח' מחמיר. ולרבנן אפילו בב' הוכחות שהיא היא אפ"ה מקלינן. אבל אין להקשות למהר"ם דלפי דברי' גם בבהרת בלי שער פקוד' פליגי. א"כ ע"כ הא דתנן לעיל [פ"ד מ"ז] דבכה"ג כשלא פטרו עדיין אמרינן דהיא היא. כעקביא דהכא אתיא. והו"ל סתם ואח"כ מחלוקת. דקיי"ל אין הלכה כסתם [יבמות מ"ב ב']. והרי קיי"ל כסתם מתניתן דהתם [כרמב"ם פ"ו מטו"צ]. י"ל דהא דקאמר דבכה"ג אין הלכה כסתם. אין ר"ל דהלכה דלא כסתם. אלא ר"ל שיוצא מהכלל דהלכה כסתם משנה. ומ"מ אפשר דהלכה כמר או כמר [ועי' רתוי"ט כלים פ"י מ"א ד"ה עצמו'. אולם מתוס' חולין ק"ד ב' ד"ה ר' יוסי נראה שלא פירשו כך הך כללא. דא"כ לא הוו מקשי מידי וע"ש]:
+
+
+###### Boaz on Mishnah Negaim 5:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:3)
+
+
+וא"ת הרי ר"ע עצמו קאמר לעיל [פ"ד מ"ח] דבנשאר ח"ג מהישנה. חשבינן לה כליתא. ולפיכך כשגדל אח"כ ח"ג אחר סמוך לה מצטרף ונדונין יחד ככולה חדשה. והרי הכא קאמר ר"ע בעצמו דנדונין ב' החציין כהישנה. ואי"ל דהכא ה"ט משום דהחצי השני חוזר למקומו תחלה. משא"כ לעיל הח"ג השני אינו במקום שכנס האום ח"ג. ליתא. דא"כ מדקאמר ר"ע דמודה דטהור רק בהלכה כולה. וחזרה. לנקט רבותא טפי דאפילו בהלך רק חצי'. וחזר חצי' שלא במקומו תחלה ג"כ נידון כחדש וטהור. י"ל כל שחזר שלא במקומה תחלה הו"ל כהלך כולה שאין כאן רבותא. עוי"ל דהכא שאני. דהשער פקודה מוכיח דהיא היא. ואדרב' ר"ע לשיטתו אזיל וכמ"ש בס"ד ביכין סימן כ"ב:
+
+
+###### Boaz on Mishnah Negaim 5:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:4)
+
+
+ומה"ט נקט נמי הכא מלת בתחלה. דלכאורה מיותר. אבל ר"ל דלא כהנך שהזכרנו במשנה ב' וג'. שהשנוי שבהן לא אירע בתחלה. רק לאחר שהוחלט. אבל הכא מיירי בספק שאירע בנגע בתחלה. וכדי שלא תטעה דבתחלה דקאמינא היינו קודם שהוסגר. להכי מפרש טפי דהיינו קודם שהוחלט והוחזק בטומ':
+
+
+###### Boaz on Mishnah Negaim 5:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:5)
+
+
+ומ"ש רתוי"ט דהה"נ בהי' הספק במחי'. נ"ל דר"ל בהי' בא' מהן בהרת עם מחי'. ובא' מהן בהרת בלי מחי'. וקצצו שניהם בהרתם. אחר שראום הכהן. אע"ג דשניהם עבדי אסורא [כשבת קל"ב ב']. ואפשר שגם אותו שקצץ בהרתו בלי סיט"ו. אף דלא אהני לי' מעשיו. אפ"ה לוקה [ועיי' לקמן פ"י סי' י"א.]. אפ"ה הרי אינו טמא רק אותו שהי' בו המחי'. ולהכי במסופק מי מהם שהי' בו הסיט"ו. שניהן טהורים. ואע"ג שא' מהם כבר נזקק לטומ'. עכ"פ מדלא הוחזקו שניהן לטומאה כלא הוחזקו דמי וכדמשמע במשנה ה'. ומהו' משה טארן נ"י אמר דכוונת רתוי"ט שהי' בו כגריס וסגרו שבוע א' או ב'. ובסוף ההסגר מצא בו ב' בהרות. ובאחת יש מחי'. ומסופק אם זאת שהמחי' בה היא הישנה. ונמצא שהאחרת חדשה וצריכה ב' הסגרות אחר שיטהר מהמחי' שבחברתה. או שאותה שהמחי' בה. חדשה היא. ונמצא שהאחרת נפטרה לגמרי אחר הסגר ב':
+
+
+
+## Chapter 6
+
+###### Boaz on Mishnah Negaim 6:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:1)
+
+
+ונ"ל דהא דצריך רבינו לומר דהנ"מ הוא שאם הלכה המחי' וכו'. וכ"כ גם רתוי"ט. וק' ול"ל שהלכה המחי'. והרי בל"ז מדפשתה הנגע מצ"א אין המחי' תו באמצע הנגע ממש. ש"מ דס"ל לרבותינו דא"צ שתהי' המחי' באמצע הנגע ממש. רק סגי בשרחוקה מכל שפה רוחב ב"ש. ואפילו רחבה בצ"א יותר מבחברתה. טמאה [עיין פ"ד סי' ל"ג]:
+
+
+###### Boaz on Mishnah Negaim 6:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:2)
+
+
+כך פירשתי ע"פ הגירסא השנייה שהביא הר"ש ואוקי למתני' כשהבהרת היא כגריס בלי המחיה. אמנם רבינו הרא"ש הניף ידו בעים רוחו על פי' זה. וכ' שתלמיד טועה הכניס בוקי סריקא אלו. ונטע קמשוניו על שדה קודש של רבינו שמשון. דאי כדבריו דמתני' מיירי בבהרת שהיא כגריס. א"כ אמאי אמרינן דכשנתמעט' הבהרת טהורה. הרי אפשר שתתמעט הבהרת עד שלא תשאר רק היא ומחיתה כגריס. ואפ"ה תהיה טמאה. דהרי לכ"ע בהכי סגי שתטמא הבהרת. ולכן רבינו הרא"ש רוח אחרת היה אתו בפי' המשנה. וכ' דמיירי בבהרת שהיא ומחיתה כגריס. וגרס בסיפא רבתה המחי' טהורה. והיינו מדאין כעדשה נגע סביב להמחי'. אולם לעני בדעת כמוני קשה לאוקמי מתני' כן. דהרי ברוב המשניות שבידינו גרסינן. רבתה המחי' טמאה. ותו דאי מתני' איירי כרבינו הרא"ש. מי הוה סני לתנא לומר בהרת שהיא ומחיתה כגריס כלעיל [פ"ד מ"ו]. ותו דאי נגרס בסיפא רבתה המחי' טהורה. למה לא כלל התנא במחי' רבתה או נתמעטה. דכיון דדיניהן שוה. הכי הול"ל רבתה המחי' או נתמעטה טהורה. ותו הרי במשנה ג' נקט ממש כהך לישנא דמשנה ב'. ושם א"א לומר דמיירי בהיא ומחיתה כגריס. דהרי מחי' פחותה מכעדשה וודאי אמ"צ לשיעור נגע [כתוספתא פ"ב]. וא"כ אמאי ברבתה בהרת טמאה. אלא וודאי מיירי התם בשהבהרת כגריס מלבד המחי'. וא"כ איך נימא דמשנה ב' דנקט בהך לישנא ממש מיירי בשהבהרת היא ומחיתה כגריס. אע"כ דגם משנתינו מיירי בבהרת שהיא כגריס מלבד המחי'. ואי משום קושיות דרבינו הרא"ש. דא"כ בנתמעט הבהרת אמאי טהורה. הרי אפשר שתתמעט עד שלא ישאר רק היא ומחיתה כגריס ותהי' עדיין טמאה. י"ל לר"ש לשיטתי' וודאי ל"ק כלל. דהרי לדידי' לא מצינן לאוקמא כגון שהעדשה שחסר מהגריס של הבהרת. הי' בולט ממנה מן הצד כזה . דהיינו שהמרובע הגדול הוא הבהרת. היא ומחיתה שבאמצעה שניהן יחד כגריס. ומזה המרובע היה בולט בהרת כעדשה מן הצד. ואי מיירי בכה"ג א"כ יפה הקשה רבינו הרא"ש. דהרי בין שיתרבה הנגע מתוך העדשה הזה או יתמעט משם. נשארת הנגע בטומאתה. דהרי אפילו יעבור כל עדשה ההוא שמן הצד של המרובע הגדול. עדיין נשאר בהרת שהיא ומחיתה יחד כגריס. אבל הרי להר"ש לשטתי' א"א דמיירי מתני' בכה"ג. שבולט כעדשה בהרת מן הצד. דהרי הר"ש ס"ל דמחי' צריך שיהא באמצע הנגע ממש [כמ"ש בס"ד במראה כהן סי' יג]. וא"כ אם יהי' כעדשה נגע בולט מהבהרת מן הצד. לא יהי' המחי' באמצע בהרת במדה שוה לכל צד. אלא דלהר"ש דאוקי למשנתינו שהבהרת בלי המחי' הוא כגריס. היינו שכשיעור עדשה החסר מהגריס של גוף הנגע ע"י המחי' שבאמצע' נתוסף בשיעור כזה כעדשה סביב הבהרת. דהיינו שנעשה מעדשה י"ב רצועות כזה ומפני שגודל עדשה הוא כרוחב ב"ש על ב"ש. א"כ הי' אורך כל הרצועה כרוחב ב"ש. ורוחב כל רצועה כרוחב ששית שער. ונקיף עם י"ב רצועות הנ"ל את ח' עדשי הנגע שמקיפין את המחי'. ומפני שד' עדשים שבד' זויות הנגע יש בהם ב' צדדי העדשה מגולים. לפיכך צריך י"ב הנ"ל לסבב כל קצוות החיצוניות של כל הנגע סביב כזה. נמצא יתרחב הנגע ע"י הקפה זו כרוחב ששית שער לכל צד. ויהי' מקצה המחי' עד שפת הנגע לכל צד. כרוחב ב"ש וששית כך מוכרחים אנו לומר לדעת הר"ש דמצריך למחי' שתהי' באמצע הנגע ממש. ואוקי למתני' דהכא שהבהרת היא כגריס מלבד המחי'. וא"כ סרה תלונת רבינו הרא"ש על פי' זה. שהקשה דא"כ כשנתמעט הנגע כגריס אמאי טהורה. הרי עדיין נשאר נגע שהיא ומחייתה כגריס. במהכ"ר אם לאחר שנתמעטה ישאר נגע שהיא ומחיתה כגריס. על כרחך שלא נתמעטה הנגע רק חלק ששית מרוחב שערה. ואיך יעלה על הדעת שיהי' הכהן יכול לשער שנתמעטה הנגע משהו מן המשהו כזה. והרי גם על רוחב שער א' אנו מצטערים היאך היה יכול הכהן לשער רחבה אם לא על ידי כלי אומנות נפלא מאד. ומה גם שיהיה יכול לשער הוספה או גירעון בהנגע בשטח חלק ששית מרוחב השער. אשר הוא רק קו מחשביי. ולא יגידוה לנו כל כלי אומנות הנפלאים שבעולם. אע"כ שנתמעטה באופן שיוכל הכהן להרגיש והיינו באופן שאמרנו שלא נשאר כגריס מהנגע. ושפיר קאמר תנא סתמא נתמעטה טהורה. כל שנתמעט הנגע באופן שניכר המיעוט ההוא לעין הכהן שוב לא נשאר כעדשה לכל צד סביב המחי'. אלא דאעיקרא ק"ל היכא אפשר דנוקמא להא דקא' הר"ש שהי' נגע כגריס מלבד המחי'. דהיינו שהיתה הבהרת מתפשטת סביב המחי' כשיעור ב"ש וחלק ששית מרוחב שערה. ולא יותר. במה אדע אותו חלק ששית מרוחב השער'. הר"ז למעלה מהשגת חוש הראיי' ומדידה. ותו ק"ל איפכא לדעת הר"ש. דא"כ אמאי ברבתה המחי' טמא' הרי כשתתרבה המחי' עד שיורגש לעין הכהן. והנגע היתה בולטת לכל צד סביב להמחי' רק ברוחב ב"ש וחלק ששית מרוחב שערה. על כרחך כשהרגיש הכהן שנתמעטה. לא נשאר מהנגע כעדשה סביב המחי'. ואמאי טמאה. אולם כבר אמרנו [במראה כהן שם] וגם הוכחנו בס"ד כמה פעמים במכילתן. דא"צ שיהי' באמצע הנגע ממש. רק סגי בשלא יהי' רוחב הנגע סביב המחי' פחות מעדשה. ואפילו יהי' בצד א' טפי מזה לית לן בה וטמא. וא"כ תתישב קושי' הרא"ש כפשוטו. די"ל דלעולם משנתינו מיירי כשהבהרת כגריס מלבד המחי'. והיינו שהעדשה החסר משיעור גריס שבהבהרת ע"י המחי' שבאמצעה. אותו עדשה בולט מן הצד של הבהרת. וכמ"ש בציור הראשון לעיל. והא דקאמר נתמעטה הבהרת טהורה ר"ל ברבתה הבהרת. א"א בשום גוונא שתהי' טהורה. דבין שרבתה לכל הצדדים סביב המחי' או שרבתה רק מצ"א. עכ"פ הרי פשתה וטמאה. אבל בנתמעטה הבהרת אפשר שיהא טהורה. דהיינו בנתמעטה בשום מקום שרחבה שם סביב המחי' רק כרוחב עדשה. חוץ בנתמעטה במקום עדשה הבולט. דשם פשיטא שאפילו ינטל העדשה כולו. תשאר עדיין היא ומחיתה כגריס. והדר קאמר. רבתה המחי' טמא'. ר"ל ג"כ כלעיל. דהיינו אפשר שתתרבה המחי' ותהי' טמאה. וכגון שתתרבה המחי' נגד מקום עדשה הבולט. אבל נתמעטה המחי' בכל מקום שתתמעט נטהרה הנגע. דהרי אין בה אז כעדשה. ובהא יתישב נמי מה שיש לדקדק במשנתינו. דכיון דדין רבוי ומיעוט הבהרת ורבוי ומיעוט המחי' שוין בדינן. דכשנתרבה זה או זה טמאין. וכשנתמעט זה או זה טהורי'. א"כ למה לא כללן תנא. והכי הול"ל. רבתה הבהרת או המחי' טמא'. נתמעט זה או זה טהור'. אבל לכי תידק בהנך מילי אתה תחזה דלא ראי זה כראי זה. ודין שניהן אינו שוה. דכשתתרבה הבהרת. בכ"מ שתתרבה טמא טמא יקרא. משא"כ במחי' שתתרבה. רק אפשר שיהי' טמא. והיינו כשתתרבה מול עדשה שבולט מהנגע מן הצד. ובנתמעט זה או זה הוא ממש להיפך. דכשנתמעטה הבהרת רק אפשר שיהא טהור. והיינו כשתתמעט שלא במקום עדשה הבולט. אבל המחי' בכ"מ שתתמעט טהור'. משום דבכל גוונא הרי לא נשאר מחי' כעדשה. לכן דעת שפתי' ברור מללו במשנתינו לבלי למחתינהו לבהרת ומחי' ברבויין ומיעוטן בחדא מחתא. וא"ת עכ"פ כיון דלפי"ז הא דקאמר התנא נתמעטה בהרת טהורה ורבתה המחי' טמאה. תרווייהו רק בדרך אפשר קאמר. ור"ל שזה אפשר שיהי' טהור וזה אפשר שיהי' טמא. והרי בכל א' מהן אפשר נמי להיפוך. א"כ הו"ל למנקטינהו לרבוי ומיעוט שבכל א' בחד לישנא. דהיינו רבתה או נתמעטה הבהרת טמאה. רבתה או נתמעטה המחי' טהור'. י"ל דרצה תנא למנקט גוונא שיהי' בהרת ומחי' שוין. דשניהן בנתרבו אפשר שיטמאו. ושניהן בנתמעטו אפשר שיטהרו. להכי בנתמעט בהרת נקט אפשריות טהרתה. כדי לדמותה לנתמעט המחי'. שא"א בה שלא יהי' טהור. דהרי בנתמעט אין בה כעדש'. ובנתרבה מחי' נקט לשון טמאה כדי לדמותה לנתרבה בהרת שא"א שלא תהי' טמאה. וקמ"ל בזה שאפשר שיהי' דין רבוי ומיעוט של בהרת ומחי' שוין. ולאפוקי ממשנה ג' כשהבהרת כגריס והמחי' שבתוכה פחותה מכעדשה לר"מ התם אין דינו שוה. דבהרת שרבתה וודאי טמאה. ונתמעטה וודאי טהורה. ובמחי' בין שרבתה ובין שנתמעטה לר"מ טמא'. ובהא מיושב נמי מה דק' דעכ"פ אמאי באמת לא נקט תנא בכה"ג. שהבהרת היא ומחיתה כגריס כיון דבהכי סגי. והול"ל דבכה"ג כשרבתה הבהרת טמא'. נתמעטה טהורה. ובמחי' בין שרבתה או נתמעטה טהורה. י"ל דהיינו דאמרן. דרצה למנקט גוונא שיהי' הבהרת ומחי' שוין. דבשניהן בנתרבו אפשר טומ'. ובנתמעטו אפשר טהרה וכדאמרן. אבל אי הוה נקט היא ומחיתה כגריס הרי בשרבתה בהרת טמא'. ובמחי' אפילו רבתה טהור'. מדנתמעט עי"ז הבהרת. עוד י"ל דלהכי נקט תנא גוונא שהבהרת לבד כגריס משום רבנן דמשנה ג'. ולאשמעינן דבשהמחי' אינה כגריס השוו חכמים מדתן בזה עם כשהבהרת לבד כגריס והמחי' לבד כעדשה דבשניהן ס"ל דכשרבתה מחי' טמאה וכשנתמעטה טהורה. ואברכה ד' בכל עת אל דעות ד' אשר חנני לברר כל זה:
+
+
+###### Boaz on Mishnah Negaim 6:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:3)
+
+
+וא"ת פשיטא ומאי קמ"ל. וי"ל משום דסד"א דרק בתחלה צריך שתהיה המחי' מבוצרת. אבל כשהוחלט פ"א ע"י שהיתה המחי' מבוצרת. אף שאח"כ רבתה המחי' לצד א' נשארת בטומאתה. דלא דמי לדלעיל [פ"א מ"ה] דמבוצרת ונעשת מן הצד. דנטהרה. התם לא הוחלט' עדיין אחמול. אבל הכא שהוחלטה כבר לא. וקמ"ל הכא דאפ"ה כל שהשתא אינה מבוצרת נטהרה. וקמ"ל עוד רבוי ונתמעט. דגם כשרבתה המחי' יותר מהעדשה. אם הבהרת מקיפו סביב ברוחב עדשה. ג"כ מצטרף המחי' שבתוכה לשיעור גריס. ולא תימא רק מחי' כעדשה מצטרף לשיעור גריס ולא כשמרוחק חלק הבהרת שמצד א' מהחלק שכנגדו טפי מכעדשה:
+
+
+###### Boaz on Mishnah Negaim 6:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:4)
+
+
+ונ"ל דהא דצריך למנקט תרתי. נתמעטה והלכה. ה"ט. דאי הוה תני רק נתמעטה סד"א דבנתמעט מצ"א סגי. והר"ז ליתא. מדעדיין נשאר שיעור מחי' בשאר הצדדים וראוי להשאר החיצונה בטומאתה. להכי נקט נמי גוונא דהלכה לה. לגלויי' דנתמעטה נמי בכה"ג מיירי. והיינו שנתמעטה בכל הצדדים סביב עד שלא נשאר רוחב עדשה ממנה בשום צד. דהו"ל דוגמת הלכה לה:
+
+
+###### Boaz on Mishnah Negaim 6:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:5)
+
+
+ול"מ הי' נ"ל דהך בבא ד"ה היא. דאפילו לר"ע לעיל במשנה ה'. דס"ל דגם כשפשתה פנימי' לא מחשב פשיון. זהו דוקא כשפשתה פנימי' לתוך מחי' של חיצונה. דכיון דגם כשלא פשתה חיצונה לתוך המחי' מקרי המחי' פנימי' להחיצונה. ונטמאת עי"ז להכי אינו בדין שיחשב אותו מקום חוץ לגבי פשיון פנימי'. אבל הכא שרק בהק מפסיק בין נגע הפנימי להחיצון. לפיכך דוקא לגבי פשיון של החיצונה לשם. שהבהק באמת פנימי לה אמרינן דאין נגע פושה לתוכה. אבל כשפשתה פנימי' שהבהק חוצה לה. הרי כל בהק כשאר עור הבשר הוא שהוא מחוץ להנגע. ושפיר מקרי פסיון לפנימי'. ומה"ט נמי נקט פחות מכעדשה לרבותא. דאע"ג שאין בו פנימי' לחיצונה רק רוחב פחות מכעדשה. דהיינו רק רוחב שער א'. אפ"ה מחשב אותו משהו חוץ לפנימי'. ופנים לחיצונה. ולפי"ז שפיר איצטריך לאשמעינן הך בבא. דקמ"ל דאף שכשהבוהק הוא בפנים נחשב כעור הבשר להפנימי'. שכשפשתה לשם. מחשב פשיון וטמאה. אפ"ה כשפשתה החיצונה להבהק. מחשב כפשה לתוכה. ואת"ל הרי הך רבותא הוה מצי נמי לאשמעינן בשיש מחי' פחות מכעדשה בין חיצון לפנימי. דמחשב אותו קצת מהעדש' פשיון לפנימי ולא לחיצונה. י"ל משום דמחי' פחות מכעדשה. פלוגתא דר"מ ורבנן היא [בתוספתא פ"ב]. דלר"מ כל נגע שאינו כגריס רק עם מחי' פחות מכעדשה שבתוכה יסגיר. דס"ל דגם מחי' פחות מכעדשה מחשב כפנימית של הנגע ומצטרף לה. א"כ לדידי' ה"נ הכא מחשב כפנימית נגד החיצון. ואין הנגע הפנימי פושה לתוך שם. מדהו"ל כפושה לתוכה ולרבנן שם כל מחי' פחות מכעדשה כעור הבשר דיינינן לה. ואמ"צ לשיעור גריס של הנגע. א"כ לדידהו כשאר עור הבשר דיינינן לה ויש בו סימן לפשיון לפנימית ולא לחיצונה [ועי' לעיל מ"ג ודו"ק]. אולם הרמב"ם והר"ב כתבו דלהכי לא נקט בהק כעדשה. משום דאז הי' טמא משום מחי'. דמחי' מטמא בכל מראה. ורתוי"ט הרבה להקשות קושיות עצומות ע"ז. והביא ראיות חזקות דכל שמראיתו כבוהק אמ"ט משום מחי'. לכן ידו הדה לפרש כפירוש הר"ש ז"ל יע"ש. ואני הדל לא הבאתי פי' זה. משום דלפי קוצר שכלי לא אוכל מלט משא מלומר דלפענ"ד זהו דוחק גדול לומר דהי' בוהק דקאמר משנתינו. היינו שהבהק מפסיק בין הנגע למחי'. והרי ההפסק שבין נגע למחי' לא נזכר לעיל מינה כלל. והיאך תלא תניא בדלא תניא. אולם כדי שלא לעשות רבותינו אשר מימיהן אנו שותין כל היום. כטועין ח"ו בדבר משנה. ועוד שהרי גם הרא"ש אשר ידוע כי כל דרכי' כעשתרות קרנים מידו לו גם הוא בפירושו שלא ראהו רתוי"ט [כדמוכח בכמה מקומות] פי' משנתינו כרמב"ם והר"ב. על כרחך נכוף אזנינו לשמוע. שכל המקומות שהביא רתוי"ט שנזכר שם דבהק אין דינו כמחי'. היינו בהק פחות מכעדשה. ואת"ל א"כ מראה מחי' נמי כשהיא פחות מכעדשה לא שמה מחי'. והו"ל להתנא למנקט מחי' פחות מכעדש'. י"ל דלרבותא נקט בוהק דאף שהוא לבן ומראה חולי. אפ"ה מדבוהק נמוך מד' מראו' טהור. ואדונינו רב"א זוצוק"ל פי' משנתינו דה"ק. בהק או מחי' פחות מכעדשה. וראו כי רבותינו הגבורים פלגי שויסקי. ואנא עניא קטין חריך שקא מקולבאי פלגינא אמגוזא ופסחים בזזו בז. כי יד ד' עשתה זאת ויהי לי לישועה:
+
+
+###### Boaz on Mishnah Negaim 6:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:6)
+
+
+ומ"ש רבינו הראב"ד שבראשי אברים אין גידול שיער. במחכ"ר זה היפך המוחש. דהרי בראש החוטם של זקנים יש לפעמים שערות קטנות כדי לקרוץ בזוג. ותו דגם לקמן ספ"ט לא הקשו לר"א רק מפס ידו שאין שם א' מג' סימני'. משמע דבראשי אברים שפיר אפשר בהם עכ"פ פסיון וש"ל. וצ"ע. ולע"ד אאמ"ו הגזצוק"ל להכי לא נקט אמ"ט בבהרת. מדסד"א דגם אין נגע פושה לתוכה. והא ליתא. דאע"ג דאין שם מטמא בבהרת. עכ"פ נגע שבחוץ פושה לתוכן [כהר"ב פ"ח מ"ה]. ורק בביהס"ת במשנה ח' דאין מטמא בבהרת. וגם אין נגע פושה לתוכן. קתני שפיר ואלו אמ"ט בבהרת ודפח"ח. דבזה מתורץ גם קושיתינו ביכין. ובזה תירץ ע"ר הגזצוק"ל גם קושיית הגאון יעב"ץ שהקשה דאי נימא כהראב"ד דרא"ב אפילו בנגע אמ"ט א"כ ל"ל קרא בר"א דמילה שמותר לקוצ' הרי רק בראויי' לטמ' אסור לקוץ [כפ"ז מ"ד] והרי לראב"ד אינו ראוי כלל. והשיב ע"ר זצוק"ל דהתם מיירי בפשה לתוכה. ולבו"ת נ' דהתם כשהנגע הוא מן הצד שבראש:
+
+
+
+## Chapter 7
+
+###### Boaz on Mishnah Negaim 7:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:1)
+
+
+ויש לדקדק ל"ל דכלל תרווייהו בכלל ופרט. והוצרך להאריך. הרי הוה סגי לן למנקט רק הפרט בלשון קצר. והכי הול"ל. בראש וזקן ונקרחו. בשחין ומכוה ונעשו צרבת. וכדנקט לעיל בעובד כוכבים. ונתגייר וכו'. וי"ל דה"ק. דאפילו הי' הבהרת בראש ובזקן. בשחין או מכוה שהי' שם. לא אמרינן דמדיש במקומ' ב' מיני פטור. הו"ל כליתא הבהרת כלל שם דמי. ולפיכך כשחזר ונקרח ונצרב. אז הבהרת שנראה שם עדיין פנים חדשות הוא. קמ"ל:
+
+
+###### Boaz on Mishnah Negaim 7:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:2)
+
+
+כך הי' נ"ל פי' משנה חמורה הזאת. וכן נראה ג"כ דעת הרמב"ם [בפ"ו מטו"צ] שפסק כרבנן וטהור' לגמרי. אולם שפיל ואזיל בר אווזא ועינוהי מטייפין בתוספתא [ספ"ב דמכילתין]. שם כתוב הדר הוא כך. ראב"י אומר הואיל ותחלתו וסופו טמא. טמא. וחכ"א יראה בתחלה. ופי' הר"ש. דנ"מ בפלוגתיי' אם פשתה השתא. לראב"י טמא. ולרבנן יראה בתחלה ויסגיר. מדאין פשיון מטמא בתחלה. עכ"ל הר"ש. וא"כ מדדחיקא לן מילתא טובא לאפושי בפלוגתא. לומר דרבנן דתוספתא אינן רבנן דמשנתינו לפיכך צ"ל דהא דקאמר משנתינו וחכמים מטהרים. ר"ל שלא יוחלט בפשיון. וכמו שפי' הר"ש התוספתא. ולפי"ז א"א תו לומר דפלוגתייהו דראב"י ורבנן יהי' בכל ד' אופנים הנ"ל. דהרי באופן א' שאמרנו. דהיינו בשאירעו כל השינויים שבמשנתינו מחיוב לפטור ומפטור לחיוב. הכל קודם שבא לפני הכהן. ואח"כ הובא לפני הכהן בזמן חיוב בתרא עם פשיון. בכה"ג א"א לומר שראב"י מטמא ע"י פשיון זה. דהרי השתא הוא הפעם הראשון שבא לפני הכהן. והרי כו"ע ס"ל דאין פשיון מטמא בתחלה. אע"כ דלפי התוספתא שזכרנו רק בג' האופנים האחרים הנ"ל פליגי. דהיינו שבא לפני הכהן בזמן חיוב. והסגירו. ובתוך ימי הסגרו נתהווה מקום פטור. ובסוף ההסגר שוב מצאו הכהן במקום חיוב עם פשיון. דלראב"י אמרינן דהיא היא הראשונה. ומדפשתה יחליטנה. ולרבנן ס"ל דמדהפסיק בינתיים מקום פטור. אמרינן דזאת בתרא נגע חדש הוא. ולהכי יסגירנה. ואע"ג דבהלכה תוך ימי ההסגר וחזרה בסוף ההסגר. אמרינן לעיל [פ"ד מ"ז] דדיינינן שהיא היא. י"ל התם בשעה שהלכה תוך ימי ההסגר הי' עכ"פ המקום ראוי לנגע. משא"כ הכא כיון שנתהווה מקום הנגע בינתיים מקום פטור. דיינינן לה כאילו פטרו הכהן לגמרי ביני וביני. וזאת הבתרא נגע חדש הוא ותראה בתחלה. וכ"כ פליגי באופן ג' הנ"ל. דהיינו שהסגירו הכהן בזמן חיוב. ובסוף ההסגר מצא' הכהן במקום פטור ופטרו. ולאחר הפטור שוב חזרה למקום חיוב עם פשיון. דלראב"י דיינינן לה שהיא היא הראשונה. ולפיכך הו"ל ככל פשיון שאחר הפטור דיוחלט [כפ"א מ"ג]. ואע"ג דלעיל [פ"ד מ"ז] אמרינן דבהלכה ופטרה. וחזרה לאחר הפטור תראה בתחלה. י"ל דס"ל לראב"י דהתם שאני שהלכה לגמרי ביני ביני. משא"כ הכא הרי הנגע נשארת ביני ביני במקומה. רק שהי' מקום פטור שם ביני ביני. אבל רבנן ס"ל דלא מחלקינן בהכי. אלא דיינינן לה הכא כהלכה וחזרה הנ"ל ותראה בתחלה. וכ"כ פליגי באופן הד' שזכרנו. דהיינו שכשהיתה בתחלה במקום חיוב היה בה סיט"ו. דהיינו ש"ל או מחי'. והחליטו הכהן. ואחר ההחלט נקמט מקומה. וטיהרו או לא טיהרו הכהן. ואח"כ חזרה להתהוות מקום חיוב. וגם עבר הש"ל והמחי'. אבל נגד זה בא לה פשיון. דלראב"י אמרינן דהיא היא. והרי בכה"ג אמרינן לעיל [פ"ה מ"ב] דבעבר ש"ל ומחי' ובא פשיון תחתיו דהרי הוא בחלוטו. ולרבנן שאני הכא. דהפסיק מקום פטור בינת ים. הו"ל הך בתראה כנגע חדש. ואין פשיון פוסל בה בתחלה. ולהכי יסגיר. כך נ"ל פי' המשנה לפי התוספתא. אבל להרמב"ם דס"ל דלרבנן טהור לגמרי אפשר לומר שהי' לו הגירסא בתוספתא לרבנן תראה כתחלה. בכ"ף הדמיון. וכ"ה הגירסא לפני בלשון התוספתא שהביא הר"ש [וכן מצינו בכמה דוכתי שמשונה גירסת התוספתא שבהר"ש מהגירסא שבתוספתא שלנו]. וס"ל להרמב"ם דמ"ש התוספתא כתחלה. ר"ל תראה כאילו עדיין היא במקום פטור. דהיינו כמו שהיתה קודם שחזרה למקום החיוב. א"נ שבאמת הי' להרמב"ם הגירסא בתוספתא. וחכמים אומרים טהור. אמנם אין להקשות במשנתינו למה לא הזכיר התנא היאך יהיה הדין אם נתהווה הנגע בזמן חיוב ונתקיימה עד זמן פטור. די"ל דה"ט משום דזה ממילא שמעינן לה. דבכה"ג לכ"ע טהור. וגם זה פשוט דכשראהו הכהן בזמן חיוב עם סי' טומאה והחליטו. אף דאח"כ נתהוות במקום פטור. לא אמרינן דטהור למפרע. דהרי לא עדיף מאילו עברה הנגע לגמרי. ולפיכך צריך להתטהר בצפרים וקרבנות מהטומאה דמקודם. אולם מה שלא הזכיר התנא. בהי' בהרת בעור. ונקמט. וחזר ונתפשט. מה דינו. בהא מסתפיקנא. מי נימא דדינו כאינך שזכר התנא. או דילמא שאני אינך שנתבטל הנגע לגמרי ביני ביני. אבל נגע שבעור הבשר ונקמט. הרי כיון שהנגע עומד בעינ' רק שנתכסת הו"ל כמוח' בקופסא. ואפילו לא חזרה הרי היא בטומאתה כבתחלה. וכן נראין הדברים דהרי פטור ביהס"ת ילפינן מדכתיב לכל מראה עיני הכהן [כהר"ש פ"ב מ"ד] והיינו שיהא הנגע במקום שנראה להכהן. וא"כ נגע זו שכבר ראהו הכהן וטימאו. ומה יועיל שחזר ונקמט. וכי צריך שיהי' הכהן רואהו לעולם. אלא כיון שראהו פעם אחת וטימאו משום סיט"ו שהי' בו. נשאר בטומאתו אף שנקמט העור ונתכסה אח"כ והרי הוא כאילו כסהו במטפחת דלא ס"ד שיטהר עי"ז. מדא"א בו כל מראה עיני הכהן. אבל להרמב"ם [ספ"ו מטו"צ] ילפינן פטור דביהס"ת. מדכתיב בעור בשרו. ור"ל דכל שנקמט ונתכסה המקום שבו הנגע. שוב איננה בעור הבשר. וכליתא דמי ונטהר ולפיכך צ"ע הך דינא:
+
+
+###### Boaz on Mishnah Negaim 7:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:3)
+
+
+ונ"ל עוד דבהא פליגי. דראב"ע ס"ל דכמו דלעיל [פ"ד מ"ז] בהי' בו נגע. ולאחר שנפטר ממנה נשתנה למראה אחרת שבד' מראות. אפ"ה אמרינן דהיא היא. ונשאר בפיטורו. ה"נ הכא בנתהווה הנגע בזמן פטור ונתקיימה עד זמן חיוב נדונת כהיא היא ופטור. ור"א חסמא ס"ל. דדוקא בב' לטיבותא שנולדה הנגע בזמן פטור. וגם בזמן חיוב הוכהה מראיתה נמוך מהמראה שבתחלה. והרי כל כהה הוא בכלל עז ולפיכך הו"ל שפיר כאילו זאת הכהה כבר היתה בזמן פטור. להכי בכה"ג מדמינן לה להוכהה מראיתה דהתם. ונשאר בפטורו. אבל בחדא לטיבותא דנולד בזמן פטור. אבל אח"כ בזמן חיוב הועז לבנינותה טפי מבתחלה. דוקא התם מקלינן דמשום דב' המראות הן בזמן חיוב אמרינן דהיא היא. אבל הכא דמראה הראשונה הי' בזמן פטור. לפיכך הו"ל כאילו עדיין איננה בעולם וכשנתהפכה השתא בזמן חיוב למראה אחרת שאינה בכלל מראה הראשונה. הו"ל כנגע חדש ממש. ותראה בתחלה. ור"ע ס"ל דבין שנתחזקה או הוכהה המראה. אין שום מראה בכלל חבירתה. וא"כ דוקא התם. שנתהוות בזמן חיוב. אמרינן דהיא היא. אף שנפטר ביני ביני. אבל הכא שנתהוות בזמן פטור. הו"ל כאילו עדיין אינה בעולם אז. וכשנתהוות השתא בזמן חיוב במראה אחרת הו"ל כפנים חדשות ותראה בתחלה:
+
+
+###### Boaz on Mishnah Negaim 7:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:4)
+
+
+והנה לא נזכר בתוספתא מי האומר התחלתי וכו' ומי הם שהשיבו לו יפה אמרת. ואעפ"כ מבואר הדבר דתנא דתוספתא אעובדא דמשנתינו קאי. וקיצר בלשון מדלא רצה בתוספתא רק לפרש קצת ראיות של ר"ע שלא נתפרשו במשנתינו. ולכן קיצר נמי בתוספתא ולא הביא דגם בתלש סיט"ו בעמדו לפני הכהן מטהר ר"ע. ובמחכ"ר תוי"ט טעה בזה. במה שהעתיק התוספתא מהר"ש. ושם כ' הר"ש אח"כ. וז"ל אחד עומד וכו'. והי' סבור רתוי"ט שזה ג"כ מדברי התוספתא. ולהכי כ' עלה רתוי"ט שמה שכתוב כך בתוספתא ד"ה היא. וגם במשנה רצה לפרש כן. דהאי אחד עומד וכו' בבא בפ"ע וד"ה היא. ובמחכ"ר גם זה א"א. דהרי בתוספתא חזינן דמיגז גייז בלישני' וכדאמרן. וגם לא הביא בהתוספתא כלל דין התולש סיט"ו בעמדו לפני הכהן. ולהכי לא הביא התוספתא נמי ראיית ר"ע על טהרתו בזה. ורק הסתפק בהתוספתא בהבאת הראיה דמפני שלא ראהו הכהן וכו' משום דבהך טעמא סגי לן משו"ה לטהר להתולש סיט"ו בתוך ימי הסגר. אבל תולש סיט"ו לפני הכהן שלא הביא דינו איך יביא ראי' לטהרתו. ובפרט שהראי' פשוטה ונגלת לכל עין שהראי' שהביא בתוספתא אינה ראי' העיקרית. דא"כ דזהו הטעם העיקר. דמפני שלא ראה הכהן עדיין סיט"ו שבו. ק' וכי טומאת הנגע בראיית הכהן תליא והרי בפירוש תנינן לעיל [מ"ג] עודהו מחליט וכו' פטור. אלמא דאף שראה הכהן הסיט"ו. אינו מוחלט עדיין עד שיחליטנו בפירוש. אלא כך כוונת הראי'. מפני מה עד שלא בא לפני הכהן טהור. מפני שלא ראה הכהן סיט"ו שבו ולא החליטו עדיין. א"כ ה"נ בין בתלש הסיט"ו תוך ימי הסגר. או בשעה שעומד לפני הכהן. עכ"פ כיון שבזה ובזה לא החליטו הכהן עדיין בפירוש טהור. והיינו דקאמר במשנתינו ובהתוספתא הביא להם ראיות. ומה לשון ראיות דקאמר לשון רבים. והרי רק ראי' א' הוא שהביא. אע"כ כדברינו שבאמת ב' ראיות הביא ר"ע. א' על התולש בימי הסגירו. והוא הראי' שהביא בתוספתא ומינה הוציא גם הראי' הב' על התולש סיט"ו בעמדו לפני כהן והוא הדין שהביא במשנתינו. ומה"ט נמי קאמר לשון התחלתי להביא להם ראיות וק' מה לשון התחלתי. וכי איזה ראיות הובא על זה בסוף. דקאמר על ראיותיו לשון התחלתי. הכי הול"ל הבאתי להם ראיה. אע"כ דה"ק מן הב' ראיות שהי' לי בזה התחלתי להביא מהם הראי' שהי' נצרך לי לתשובת שאלתי להם דמזה הוכחתי גם הראי' השני' על התולש סיט"ו לפני הכהן דטהור. ולהכי אחד העומד וכו'. א"נ ה"ק. התחלתי להביא ראי' גם על דבר חדש שלא שאלתי מהם עדיין עלי' שגם זה יהי' טהור. מיהו י"ל דלהכי קאמר התחלתי מדלא רצה להורות הלכה לפני רבותי' להכי קאמר לשון התחלתי. ר"ל לדון לפניהם בראיותי. והם גמרו הדין והודו לדברי. וכמפורש בתוספתא ואשכחן דכוותה לקמן [ספ"ט. ופי"א מ"ז] שאפילו טעם הדין לא התערב בנפשו התלמיד לומר לפני רבו בלי נטילת רשות. ועתה ראו נא אחי כי בחסדו מקים מעפר דל. דכמה הוה דחיק לן טובא לילך בעקבות רתוי"ט. ולומר שאחד הבא דקאמר תנא בבא חדשה היא. וד"ה היא. א"כ מה דקאמר ר"ע התחלתי להביא ראיות. לא פורש מה עשה לו. לטהרו או לטמאו. והיכן אשכחן דכוותה בכל סוגיית הש"ס. אבל לפי דברינו הנ"ל יבוא הכל על נכון בלי שום גמגום. אמנם יל"ד דמדחזינן בתשובתו בסוף דגם על התולש סיט"ו לפני הכהן יש להסתפק. א"כ למה לא שאל ר"ע גם על זה בתחלה מיד. ותו ק' כיון דר"ע לא שאלן רק על התולש תוך ימי ההסגר. א"כ וודאי מוכח שכבר ידע המשנה והדין של התולש סיט"ו קודם שבא לפני הכהן. או בתלשו אחר החלטו. וא"כ למה הוצרכו להביא לו המשנה שכבר ידעה. ולא דמיא כלל להך דכריתות [פ"ג מ"ז ח' ט'] דהתם אף דמסתבר דר"ע ידע כבר הדין של אותו דבר שלמדו ממנו תשובתם. אפ"ה הי' צריכים למנקט הדבר הידוע לו. כדי לומר לו הק"ו שיש ללמוד מהדבר הידוע. אבל הכא שלא חידשו בתשובתם כלל מה שלא ידע ר"ע. ק' שפיר דהו"ל מילתא שא"צ כלל מה שהשיבו לו אבל שמענו וכו'. אשר גם הוא כבר ידע כן. ונ"ל דאע"ג דר"ע ודאי כבר ידע המשנה וכדאמרן. אפ"ה ספוקי הוה מספקא ליה בהנך תרתי דהיינו בתולש סימן טומאה בעמדו כהן לפני ובתלשו בתוך ימי הסגרו. והיינו מדסתרי דיוקי דרישא וסיפא אהדדי במשנתינו. דברישא קאמר עד שלא בא אצל כהן טהור. משמע הא בעמדו לפני כהן או תוך ימי הסגרו טמא. ובסיפא הדר קאמר לאחר החלטו טמא. משמע הא הנך תרתי הנ"ל טהור. והנה בכל דוכתא דמקשינן בש"ס קו' כזו. מצינן גבה ב' אופני תרוצים. לפעמים משני הש"ס. נעשה דיוקא דרישא כמפורש בסיפא [כביצה דכ"ד ב' וקדושין ד"ה ב']. וכ"כ מתרץ לפעמים אלא רישא דוקא וסיפא לאו דוקא [כפסחים י"ט ב' ועירובין דט"ז ב'] וגם זהו סברת נעשה הנ"ל. אבל אשכחנא דוכתי טובא דמשני הש"ס על קושי' כזאת בזה"ל אלא מהא ליכא למשמע מינה. ור"ל דספיקא הוה הי מהב' בבי דוקא וכן פירש"י [שבת קכ"א א']. ולפיכך נ"ל דבכל דוכתא דמתרץ הש"ס הכי. אי הוה מלתא דרבנן אזלינן לקולא. כי התם בסוגיא דשבת הנ"ל באמירה לעובד כוכבים שבות. שרי לומר בפני עובד כוכבים כל המכבה אינו מפסיד. וכ"כ ביבמות [ע"ו א'] בעי בפצוע דכא אי מותר בנתינה. והרי איסור נתינה בקהל הוא רק מדרבנן [כיבמות דע"ח ב']. לפיכך מספיקא שרי. וכן עוד בדוכתי טובא. אבל היכא דבעי הכי באיסור דאורייתא. אמרי' ספיקא לחומרא [כנדה דלג"ב ומנחות דקב"א] ועוד בדוכתי טובא. וכ"כ בנדרים בכה"ג אזלינן לחומרא [כנדרים דסע"ב] והיינו משום דסתם נדרים להחמיר [כנדרים די"ח ב']. אולם בממונא בכל אבעייא דמתרץ כה"ג. הו"ל ספיקא דממונא והממע"ה [כב"מ כ"ו ב'. ודל"ד א'. וב"ב ק"ד ב'] ועוד בדוכתי טובא. ונחזור לעניינינו. דלפי"ז מדקשיא גם במשנתינו דיוקא דרישא וסיפא אהדדי. וכדאמרן. א"כ ספיקא הוה. ואע"ג דליכא למימר דכיון דהכא מיירי קודם שנזקק לטומ'. וכל ספק נגעים קודם שנזקק לטומ' טהור [כספ"ה וספי"א]. די"ל דהתם שאני דרביי' קרא. וכמ"ש הר"ש שם בשם ת"כ. עכ"פ י"ל כיון דכל עיקר טומאתו של זה מדרבנן הוא. דאע"ג דמייתי הר"ש קרא למילף טומאתו משם הרי כבר כתב הר"ש בעצמו. דהך קרא רק אסמכתא בעלמא הוא. א"כ דתרווייהו הנך גוונא ספיקא דרבנן ניהו והו"ל למיזל לקולא. או דילמא דלא דמי הך ספיקא לשאר ספק דרבנן. דהכא משום קנסא טמאוהו. מדעבר אאיסור דאורייתא להכי מסתבר דגם בהנך תרתי קנסוהו. וכדאשכחן כה"ג [במ"ק י"ג א'] דבעבר אאיסור דאו' קנסו בנו אחריו. אף דבעבר אדרבנן לא קנסו לבנו. כך י"ל שזה היתה ספיקתו של ר"ע. אלא כיון דמפשטות דיוקא דרישא דקתני דבתלש הסיט"ו קודם שבא אצל כהן. טהור. וודאי משמע טפי. דהא בתלש בשכבר הוא לפני הכהן טמ'. ולפיכך לא בעי ר"ע מהם הך דינא. רק אבעיא לי' בתלש סיט"ו בימי הסגרו מהו. מי נימא דהאי וודאי טהור וכדיוקא דסיפא. דמדתני בתלש לאחר החלטו טמא משמע וודאי דהא בתלש תוך הסגרו טהור. או דילמא דגם בתולש תוך הסגרו דייקינן מרישא. ואמרינן בתרוויי' הנך דיוקי דנעשים כמפורש בסיפא. ושניהן טמאים. דבתרווייהו קנסינן לי'. ואף שיש לומר דאולי גם בתלש לפני הכהן. אפ"ה מדעבר רק אדרבנן לא קנסו לי' כל שלא החליטו הכהן בפירוש. אפ"ה סבר ר"ע איבעי מנייהו חדא. ואשמע מתשובתם תרתי. וכדאשכחן דכוותי' בש"ס [זבחים ד"ל סע"ב]. כ"כ ה"נ סבר ר"ע איבעי מנייהו תולש תוך הסגרו. ואם ישיבו לי עליו שהוא טמא. א"כ כ"ש בתלש לפני כהן שהוא טמא. ובתרוויי' קנסינן לי'. ואם ישיבו לי שקבלו שהוא טהור כשתלש בימי הסגרו. וכדיוקא דסיפא. א"כ נשמע נמי מדיוקא דרישא דדוקא בתלש קודם שבא אצל כהן טהור. הא בתלש לפני הכהן טמא. ועוד דגם מפשטותם להתולש בימי הסגרו טהור. אוכל לדייק דהא בתולש לפני הכהן דטמא. דאל"כ הי' אומרים לי מה תבעי לך בתולש בימי הסגרו. הרי אפילו בתולש לפני הכהן טהור. ומדלא יאמרו לי כן. אדע דבאמת בתולש לפני כהן טמא. וכהדיוק הפשוט מהרישא. אבל הם השיבו לו. לא שמענו רק ב' הנקודות הללו. דהיינו התלישה היותר אפשרי בהקדמה. והיינו בתולש סיט"ו שבו קודם שבא לפני כהן. והתלישה היותר אפשרי באיחור דהיינו בתולש הסיט"ו לאחר שהוחלט. למצא שכל הדיוקי' שבין ב' הנקודות הנ"ל ספיקא הם. ועל זה השיב ר"ע כיון שאין לכם קבלה על ב' דיוקים הללו של רישא וסיפא. יש לי ללמוד. דרק דיוק דסיפא דווקא. דרק בתלש אחר החלטו טמא. הא בתלש מקודם טהור. אבל דיוק דרישא הוא לאו דוקא. דהכל תלוי רק באם תלש הסיט"ו קודם או אחר ההחלט. ורק התנא נקט התלישה היותר מוקדמת והתלישה היותר מאוחרת:
+
+
+###### Boaz on Mishnah Negaim 7:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:5)
+
+
+ומה"ט נמי נ"ל דלר"א בתלש הסיט"ו. ובא סיט"ו אחר. וחזר ועבר הסיט"ו השני ממילא. ובאופן שאין לחשדו שכמו שהעביר הסיט"ו הראשון במזיד כ"כ העביר השני. ג"כ טהור. וא"ת עכ"פ איך אפשר שיוחלט בסימן טומאה השני. הרי כבר נשאר בהחלטו מסיט"ו הראשון. והרי אין מחליטין את המוחלט [כפ"ג מ"א]. י"ל דזה שקצץ בהרתו. מדאו' טהור גמור הוא. דאף למה דקי"ל כרבא [תמורה דד"ב] דכל דא"ר לא תעביד אי עביד לא מהני. היינו דוקא בלא עשה שינוי בגוף הדבר. כממיר. או אונס שגירש. אבל הכא שעשה שנוי בגוף הנגע. הכי ס"ד דלא להני. ויהי' הנעשה כאילו לא נעשה. הרי משונה ועומד הוא. הרי שור שחוט לפניך. וכיון שכן במה נטמאו. ותו דאפילו נימא דגם בשיש שנוי בהגוף אפ"ה לא מהני. י"ל דשאני הכא דגלי קרא. דכתיב כל ימי אשר הנגע בו יטמא. ולא כשנקצצה [כהת"כ שהביא הר"ש בפרקן]. ורק מד"ס טמא משום קנסא. ולהכי גזרו דאף לאחר שיביא קרבנותיו. ישאר בטומאתו. דאל"כ מה הועילו חכמים בתקנתם [ככתובות די"א]. ולפיכך מדטומאתו רק מד"ס. משו"ה אין שורפין על טומאתו תרומה וקדשים. ומה"ט לכשיוולד לו נגע אחרת. לא די דרשאי להחליטו. אלא גם חייב להחליטו. כדי שלא להקיל בטומאתו. דבנכנס למקדש חייב כרת מעתה. והתרומה וקדשי' שיטמא יהא חייב לשרפן:
+
+
+###### Boaz on Mishnah Negaim 7:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:6)
+
+
+אמנם אפ"ה נ"ל כהר"ש. דעד שתהפך כולו דקאמר תנא. אבהרת השניי' קאי. דגם בפשה כולו מנגע ב' מטהרי רבנן. והרא"ש פי' שהבהרת הראשונה שתלש ממנה הסיט"ו. משם תתהפך כולו ללבן. ולכאורה ק' ע"ז בין להר"ש ובין להרא"ש האיך אפשר שיתטהר ע"י הפריחה. הרי מדתלש הסיט"ו נטהר מדאו'. וכמ"ש בסי' הקדום. וא"כ מה מהני שפרח אח"כ בכולו. הרי פרח מתוך הטהרה וטמא [כפ"ח מ"ח]. י"ל הרי מדקנסוהו א"א שיטהרנו הכהן. דאפילו מטהרנו יהי' נשאר בטומאתו. דאל"כ מה הועילו חכמים בתקנתם [כתובות די"א]. וא"כ הרי אפילו בעברו הסיט"ו מעצמן וקודם שטיהרו הכהן בפירוש פרח בכולו. דינו כפרח מתוך הטומאה וטהור. דאע"ג דלקמן [פ"ח מ"י] קאמר דבמראה כהן תליא מילתא. התם ע"כ לאו דוקא ראה קתני. אלא כל שלא החליטו או פטרו בפירוש דינו כלא ראהו. וכדמוכח מלעיל [פ"ז מ"ג ושם סי' מ"ט]. וכיון שלא טיהרו הכהן הרי הוא עדיין בטומאתו מדאו'. והו"ל שפיר פרח מתוך הטומ' וטהור. אמנם ל"מ הי' נ"ל דא"א כלל לומר כרבינו הרא"ש דעד שתפרח בכולו דקאמר תנא. אבהרת קמא שתלש ממנה הסיט"ו קאי. דהרי עד שתתמעט בהרתו מכגריס דתני בסיפא וודאי אבהרת ראשונה קאי. דאי אשניי'. מ"ש דתתמעט דמודו בה רבנן דנטהרה. ומ"ש כשנטהר' שניי' באופן אחר דפליגי בה רבנן על ר"א. ואת"ל דנתמעט עדיף מדהו"ל כאינה בעולם כלל. משא"כ בשעבר רק הסיט"ו שבו. הרי כשיחזור בה הסיט"ו תטמא. [מיי' פ"ד מ"ז]. עכ"פ אי עד שתתמעט אשניי' קאי א"כ במשנה ה' בקצצה במתכוין נמי הו"ל לרבנן לומר עד שתתמעט שניי'. אע"כ דעד שתתמעט דקאמרי רבנן. היינו הבהרת הראשונה. ולהכי רק ברישא דרק נתלש הסיט"ו ונשארת הבהרת. שפיר שייך לומר שתתמעט הראשונה. אבל במשנה ה' שנקצצה הבהרת שבה הסיט"ו לגמרי לא מצי למתני עד שתתמעט הראשונה. דהרי אינה בעולם עוד. וא"כ אי נימא כהרא"ש. דגם עד שתהפך בכולו אבהרת קמא קאי. א"כ יהי' מלת בהרת בסיפא מיותר לגמרי. דהרי גם פרח בכולו דקאמר באותו בהרת שתתמעט מיירי. אע"כ דתקנת הפך כולו. אבהרת שזכר ר"א קאי. והיינו הבהרת שניי'. וכהר"ש. ואף לפמ"ש לעיל דלרבנן לא מהני הוכחת טהרת נגע אחת על טהרת נגע חבירתה. וא"כ ה"נ הרי מדתלש הסיט"ו מנגע זו ולא התחיל ממנה הפריחה. איך נטהר הראשונה. מדפרחה בכולה האחרת. עכ"פ הפך בכולה שאני. דע"י הפריחה נשתתפה הראשונה עם השניי' ונעשה כולה כנגע אחת. והרי אפילו הי' נשאר הסיט"ו בהנגע הי' טהור. ולפיכך גם כשנתלש הסיט"ו נטהר:
+
+
+###### Boaz on Mishnah Negaim 7:7
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:7)
+
+
+ונ"ל דנקט פלוגתייהו לעיל בתולש הסיט"ו לרבותא דרבנן. דאע"ג שלא קצץ הנגע עצמו. אפ"ה קנסוהו שלא יתטהר ע"י הוכחת נגע אחרת. והדר נקט הכא תו פלוגתיי' בקצץ הבהרת לרבותא דר"א. דאע"ג דקצץ כל הבהרת עם הסיט"ו שבה אפ"ה לר"א נטהר ע"י הוכחת טהרה שבנגע אחרת. אמנם בקצץ כל הנגע. ועמה בשר חי שסביב סמוך להנגע כ' הרמב"ם [פ"י מטו"צ ה"ג]. דאע"ג דפרח אח"כ בכולו אין לו טהרה לעולם. ונ"ל דדייק הרמב"ם כן. מדנקט במשנתינו רק קצצה. משמע דהא בקצץ עוד בשר עמה. מודה תנא לר' יהודה דטמא לעולם [כתוספתא פ"ג]. וטעם הדבר כתב הר"ש הכא. דקנסוהו טפי. מדהתאכזר על עצמו לחטטה מעיקרה. ולרכ"מ שם הטעם הוא. דמדחתך הבשר עמה. אע"ג שפרח אח"כ בכולה. חשבינן כאילו הבשר החי ההוא עדיין במקומו עומד. ונ"ל כוונתו דאע"ג שיתרפא המקום שקצץ משם הבשר החי וחפרח גם לשם הבהרת עכ"פ כיון שאותו בשר שקצץ אינו עוד בגופו וא"א שתפשה עליו הבהרת הו"ל כאלו הבשר החי עדיין שם. אולם הר"ב כאן אוקי למשנתינו כר' יהודה בתוספתא. ולהכי כ' וז"ל. ובקצץ עמה בשר חי לכ"ע אין לו טהרה עולמית. ובקצץ מקצת ולא נשאר כגריס. כ"ע לא פליגי דנטהר בפריחה. דמדנשאר מקצת מנגע הטמאה. אמריני דבפרח אח"כ בכולה נא קנסוהו כל כך [דגם מה שקצץ הי' נפרח עליו]. כי פליגי בקצץ הנגע מצומצמת עכת"ד הר"ב. משמע מדבריו דבקצצה כולה מצומצמת לא מהני לה פריחה לר"א. ול"מ א"א לומר כן. דהרי מדקאמרי רבנן עד שתפרח בכולה. ש"מ דרבנן מחמרי טפי מר"א. ור"א מודה לרבנן. דפרח בכולו מטהרי. ורק רבנן פליגי עלי' בנולד בו נגע אחר ונטהר. וס"ל דאין נגע אחרת מכריע לטהר נגע הראשונה. וא"כ אם בקצץ כולה ס"ל לר"א דבין בפרח בכולה או בנטהר בנגע אחרת מהני לטהר הנגע שקצץ. כ"ש דהול"ל בקצץ מקצתה דבין שפרח בכולה או בנטהר בנגע אחרת דמהני לטהר הראשונה. ואי לרבנן בין בקצץ כולה או מקצתה לא נטהר ע"י הכרעת טהרה שבאחרת. רק ע"י הפך בכולה. א"כ מה דוחקא דהר"ב לומר דפלוגתייהו דר"א ורבנן דמשנתינו רק בקצץ כולה מצומצמת. הרי גם בקצץ מקצתה פליגי. וכמו שביררנו בס"ד. והא דקאמר ר' יהודה דפליגי רק בקצץ כולה. אבל בקצץ מקצתה לכ"ע מהני פרח בכולה. נ"ל דפליג את"ק דהתם בהא. וגם אסתמא דמשנתינו. וס"ל דפרח בכולה גרע מנולד בו נגע אחר ונטהר ממנה דבשלמא בנולד לו נגע אחר ונטהר. י"ל שפיר מדחס רחמנא עליה שנתרפא מנגע האחרת. אמרינן שאם זו שקצץ עדיין היתה בו הי' נתרפא. אבל בפרח בכולה. אין זה חייס משמיא שהוכה עד שמכף רגל ועד ראש אין בו מתום. ורק משום רחמנות יתיר' שעליו על כי גדל הכאב מאד צוה הקב"ה שנטהרו. אבל רק בשלא פשע בנפשו. אבל בזה החוטא שקצץ נגעו. אדרבה י"ל שענשו הקב"ה מדה כנגד מדה. הוא קצץ נגעו. ולכן נתהפך כולו לבן. ואם נטהרו הרי חוטא נשכר. והנה עיינתי בהתוספתא שעם פי' זר זהב מהגאון רב"א זצוק"ל. ושם לא גרסינן בדברי רבנן עד שתפרח בכולה. רק ה"ג משתפרח בכולה. ותאורנה עיני וששו בני מיעי. כאשר ראיתי שזה כדברינו הנ"ל. דרבנן דברייתא אינן רבנן דמשנתינו. אלא מקילי טפי מר"א. ודו"ק. והא דלא כלל תנא תולש סיט"ו וקוצץ בהרת בחד בבא. דהרי בתרוייהו פליגי ר"א ורבנן. י"ל דה"ט. משום דבתלש סיט"ו מהני לרבנן גם שיתמעט בהרתו מגריס. משא"כ בקוצץ וכמש"ל. ואף למה שפירשנו דגם בנקצץ מקצתה פליגי. וא"כ שפיר הוה מצי למנקט עד שתתמעט כגריס. דהיינו שיתמעט הנשאר עד שאפילו אם לא היה קוצץ לא היתה השתא כגריס [כתוס' בכורות ל"ד ב' וכן בר"ש הכא]. י"ל דהא תינח בשקצץ רק פחות מכגריס. אבל בשקצץ יתר מגריס. הרי בכה"ג אם היה השתא נשאר מה שקצץ היה נשאר כגריס. ולפיכך משום דבכה"ג לא מהני שתתמעט השתא מכגריס וגם בקצץ כולה לא שייך כלל לומר תקנת שתתמעט. להכי לא תני לה:
+
+
+###### Boaz on Mishnah Negaim 7:8
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:8)
+
+
+ונ"ל דלהראב"ד שהביא רתוי"ט [לעיל פ"ו מ"ז]. דגם בהרת בראשי אברים בלי מחיה אמ"ט. אילה"ק א"כ מה קמ"ל הכא הרי בל"ז אמ"ט. י"ל דאפילו להראב"ד דטהורה עכ"פ אסור לקצצה. דלא עדיף מבהק ושאר נגעים טהורים דאסור לקצצן מדאורייתא [וכשבת קל"ב ב]. א"נ י"ל דמיירי הכא שאין הנגע בראש הגיד רק מן הצד. ולאאמ"ו ע"ר הגזצוק"ל. מיירי הכא בפשה לשם דבכה"ג לכ"ע טמא [כהר"ב פ"ח מ"ה]:
+
+
+
+## Chapter 8
+
+###### Boaz on Mishnah Negaim 8:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:1)
+
+
+כך פי' הרמב"ם. ותמוה פשיטא וכי חזרת רא"ב תטהר המוחלט. ותו למה נקט שחזרו בו רא"ב הרי אפי' חזר בו רוב גופו הרי הוא בטומאתו. וכדמסיק עד שתחזור בהרתו וכו'. ואת"ל דלא מבעיא קאמר לא מבעיא שאר גופו שחזר הרי הו"ל מחיה ופשיטא דטמא אלא אפי' בחזרו בו רא"ב דאמ"ט משום מחיה אפ"ה טמא. עכ"פ פשיטא. דוכי עדיף חזרו מלא חזרו וודאי נשאר בטומאתו. ונ"ל דאיידי דסיפא נקט לה. לאשמעינן דאם לאחר שחזרו רא"ב חזרו ונתכסו לא תימא חזרת רא"ב לא מחשב חזרה וכשחזרו ונתכסו אח"כ נשאר בטומאתו שבפריחתו הראשונה קמ"ל דחזרת רא"ב מחשב חזרה. והו"ל עכשיו טומאה חדשה. ונ"ל עוד דכ"ש בפרח מטומ'. ואח"כ נולד בו מחיה וחזר ונתכסה. הו"ל המחיה כטומאה חדשה. וא"כ פרח שנית מתוך הטומאה וטהור:
+
+
+###### Boaz on Mishnah Negaim 8:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:2)
+
+
+ונ"ל דמשו"ה לא קאמר הכא עד שתתמעט בהרתו מכגריס. ה"ט מדבאמת א"צ כך. דאפילו היא עדיין כמה גריסין עכ"פ כיון שאין בה א' מסיט"ו טהורה היתה בתחלה. וכשתחזור השתא לשיעור זה נשאר בטהרתו. והא דלעיל לא מצי למימר שתחזור לכמות שהיתה ה"ט משום דקודם פריחה טמא הי'. ותו דהרי ברישא דפרח מתוך טומ'. כולל נמי שהי' בו ש"ל או מחיה. ונטמא על ידן ואח"כ פרח בכולו. או שמצאו בסוף שבוע א' שפרח בכולהו. והרי בהנך תרתי. דהיינו שנשאר בו עדיין הש"ל או המחיה. או שהוא עדיין תוך י"ד ימי הסגר. וודאי אינו נטהר עד שתתמעט בהרתו מכגריס. אולם אם הי' נטמא תחלה מפשיון. ואח"כ פרח בכולו. וחזר ונתמעט עד כגריס. אף שנשאר הפסיון בכלל הגריס טהור [כפ"ד מ"ח וט']:
+
+
+###### Boaz on Mishnah Negaim 8:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:3)
+
+
+ומה שהקשה רתוי"ט דא"כ מנ"ל לרבויי' בנתגלו רא"ב שיטמא. דלמא רק למעוטי ש"ל אתא. במתכ"ר אשתמיטתי' מ"ש רש"י בחומש דקרא הראות בו בשר חי כולה קרא יתירא הוא. דכבר כתיב לעיל מינה דמחיה סיט"ו. אלא לאשמעינן דבחזרה אפילו רא"ב מטמאו במחי' אולם הקרא דיליף מינה בתוספתא למעט ש"ל. קרא אחרינא הוא דכתיב אבתרא הבשר החי טמא הוא בשר חי מטמא ולא ש"ל. וכן מפורש בתוספתא [ומ"ש ברתוי"ט הקרא או כי ישוב הבשר החי. וודאי ט"ס הוא. דהרי קרא זה בטהרה כתוב ועי' בחומש]. אמנם עוד נ"ל דבכ"מ שצריך מחיה ממש כתיב מחיה בפירוש. מחית בשר חי. או עם הא הידיעה הבשר החי לאשמעינן דאמחיה שנזכר לעיל מינה קאי. משא"כ בחזרת הפך לבן. כתיב בשר חי בלי הא הידיעה משמע וודאי בשר מ"מ. וא"ת עכ"פ ק' לחכמים. דאע"ג דרק במחיה גלי קרא דמטמא בפרח בכולה. עכ"פ למה לא נילף מינה ש"ל במה מצינו שאדם דן אותה מעצמה. י"ל מדאיכא למפרך ולומר מה למחיה דחמירא דאפילו היתה קודם הנגע מטמא. משא"כ בש"ל שקדם לבהרת טהור [כספ"ד]. כך נ"ל פי' התוספתא דתני בטעמייהו דרבנן. דלהכי לא ילפי ש"ל ממחיה. משום דמחיה מטמא בתחלה ולא ש"ל. א"נ נ"ל דר"ל במלת בתחלה דהיינו כשהיתה המחיה קודם שפרח בכולה. וכגון שהי' בו בהרת כגריס ובה מחיה והוחלט ואח"כ הפך לבן. ונשאר המחיה. נשאר בטומאתו. משא"כ בש"ל שהי' בנגעו והוחלט ואח"כ הפך לבן. אע"ג שעדיין הש"ל במקומו אפ"ה טהור [וכמ"ז]:
+
+
+###### Boaz on Mishnah Negaim 8:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:4)
+
+
+ולאאמ"ו ע"ר הגזצוק"ל. קמ"ל מתניתין דסוף דינא כתחילת דינא. דבעכבו רא"ב בתחילה את הפריחה במשהו להכי בנתכסו וחזרו ונתגלו נמי שיעורו במשהו. וק' לבקא בר יומא א"כ בשאר מקום שבגוף נמי נימא סוף דינא כתחילת דינא במשהו. דהרי גם שם פחות מכעדשה מעכב הפריחה. וא"כ למה נקט הך דינא רק ברא"ב. ואת"ל רבותא קמ"ל דאף ברא"ב שאין בהם דין מחיה וקילי. אפ"ה פחות מכעדשה שעיכב בתחלה מעכב גם בסוף. עכ"פ קשה לאזני לשמוע. דמה דקאמר במתניתין כל פריחת רא"ב שבפריחתן טהרו טמא יהיה ר"ל שעכבו בתחלה הפריחה בשיעור זה. טפי הול"ל כל רא"ב שעכבו בתחלה מעכבי גם בסוף. וצ"ע:
+
+
+###### Boaz on Mishnah Negaim 8:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:5)
+
+
+וא"ת סיפא ל"ל דמדיוקא דרישא כבר שמעינן לה. וי"ל דאי מרישא סד"א דגם ראש וזקן בכלל וה"ק כל הראוי לטמא בנגע בשום גוונא. והרי גם ראש וזקן אפשר שיטמאו בבהרת כשיקרחו וכ"כ שחין ומכוה וקדח אפשר שיתטמאו בבהרת כשיתרפאו. להכי יעכבו הפריחה. ולא אתא לאפוקי רק תוך העין והאוזן והשחי והשאר שנזכרו לעיל [פ"ו מ"ח] דבהנך א"א בשום גוונא שיתטמאו בבהרת להכי נקט תנא נמי כללא דסיפא כל שאינו ראוי וכו' לגלויי' אכללא דרישא. דאי נימא דכל שראוי דרישא כולל נמי ראש וזקן. א"כ כל שאינו ראוי דסיפא ל"ל. הרי ממילא שמעינן לה מדיוקא דרישא. אע"כ דכל שראוי דרישא היינו רק עור ובשר. וכל שאינו ראוי דסיפא מרבה נמי ראש וזקן שלא נקרחו. דאע"ג דאפשר שיהיה ראויין להטמא כשיקרחו. עכ"פ כיון דהשתא בשעת פריחה. עדיין לא נקרחו. אינן ראויין להטמא בנגע. דבתר השתא אזלינן:
+
+
+###### Boaz on Mishnah Negaim 8:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:6)
+
+
+ולכאורה הי' נראה דה"ה קמט ונפשט נשאר מה"ט בטהרתו. אבל באמת אין הדבר כן. דבשלמא בראש וזקן וכו' לא נתהווה שום שינוי בגוף הנגע. רק עמדה בעינה. ובמקום הפטור הוא דנתהווה בו שינוי. להכי אזלינן בתר מעיקרא. אבל קמט ונפשט הרי עי"ז קצוות הנגע שסביב הקמט נתרחקו זמ"ז ונתגלה עי"ז הבשר שבתוך הקמט. והו"ל כשאר פרח בכולו שהתראה בו בשר חי שטמא [ועי' עוד לעיל פ"ז סימן ט"ו ודו"ק]. ולרמב"ם [פ"ו מטו"צ ה"ו] גרסינן הכא טמאים. ור"ל שדינו השתא כבהרת קטנה. ולא נטהר משום פרח בכולו. רק אם חייב עוד הסגר א' מסגירו. ואם נגדל בו ש"ל מקודם או השתא טמא. ואין דינו כש"ל הנשאר או גדל בפרח בכולה. אבל משום מחיה או בפשה הנגע לשם א"א שיטמא [כפ"ו סימן ס"ט]. ובל"ז ל"ש פסיון בפרת בכולו. דהרי הנגע מקיפתן. והרי אין הנגע פושה לתוכה. ולפי גירסא זו דנגרס הכא טמאים. צריך לפרש ב' כללי דרישא כל הראוי וכל שאינו ראוי. דה"ק לאשמעינן דדיינינן לכל נגע כפי מה שהיא. דבפרח בכולו בשעה שלא נקרח והרי אז לא היה הראש ראוי להטמא בבהרת. להכי אז אינו מעכב הפריחה וטהור. וכשחזר ונקרח הראש אחר שנטהר. והרי אז ראוי להטמא בבהרת. להכי חוזר ומעכב הפריחה וטמא. וה"ה בנקרח ופרח. דנטמא. ואח"כ חזר והעלה שער נידון כפרח וטהור. וא"כ לפי מה דגרסינן טמאים י"ל דמה"ט לא נקט קמט ונפשט. דזה פשיטא דטמא. וכדאמרן. ורכ"מ כ' שדברי רבינו תמוהים. ולא זכיתי לידע למה. [ועי' בסי' הסמוך ודו"ק]:
+
+
+###### Boaz on Mishnah Negaim 8:7
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:7)
+
+
+וא"ת בשלמא לדידן דחצי עדשה שסמוך לראש וכו' מעכב. שפיר נקט אפילו. ור"ל וכ"ש בנשאר החצי עדשה מגולה. שהרי הוא עצמו מעכב הפריחה. דבתחלה גם משהו בעור הבשר מעכב הפריחה. אלא להרמב"ם דהחצי עדשה שסמוך להראש וכו' ג"כ אינו מעכב הפריחה. א"כ מה אפילו. אדרבא כשנשאר חצי עדשה מגולה. והוא בעצמו אינו מעכב הפריחה. הרי הוא מפסיק בין הבהרת להקרחה. שמעכב השתא הפריחה. סד"א טפי שיהא דינו כפרח בכולו. ולא יזיק לו מה שנקרח הראש מדמופסק מעיקר הנגע ע"י החצי עדשה שאינו מעכב הפריחה. ואפילו את"ל שחצי עדשה ההוא אין דינו שלא יעכב הפריחה רק כל זמן שהראש וכו' ג"כ אינן מעכבין. אבל כשנעשה קרחת וצרבת. והן עצמן מהשתא מעכבין. אמרינן לא יהא כח הטפל עדיף מהעיקר. וכאן שהן עצמן מעכבין. להכי גם החצי עדשה מעכב. עכ"פ כיון דדינו כהראש ממש הו"ל האי אפילו כאומר אפילו נעשה מקצת הראש בהרת. והרי זה אינו רבותא כלל. אם כל המעכב נשאר מגולה או מקצתו. ונ"ל דמדאיצטריך למנקט הך בבא לאשמעינן דגם החצי עדשה שסמוך להראש וכו' אינו מעכב כל זמן שהן עצמן אינן מעכבין. להכי שפיר קאמר דלאחר שנקרח הראש וכו' לא מבעי' דבנשאר החצי עדשה ההוא ונתכסה בבהרת גם הקרחת וודאי מסתבר דהחצי עדשה יעכב הפריחה. דהרי אחר שנקרח הראש וכו' יהיה חצי העדשה כשאר הבשר ממש. ומעכב הפריחה. אלא אפילו נעשה הוא בהרת. והראש נשאר מגולה אפ"ה אין דינו כפרח בכולו:
+
+
+###### Boaz on Mishnah Negaim 8:8
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:8)
+
+
+כך כתב הר"ש הכא. וגם הרמב"ם [פ"ז מטו"צ ה"ו]. וא"ת מה אפילו. אדרבה שכהתחילה הפריחה מהטמאה הרי נשארה הטהורה בטהרתה. דהרי היא לא פשתה. וכשאח"כ פרח בכולו. היה פנים לטמאו כאילו פרח מטהורה. דהרי הא דאמרינן פרת מטהורה טמא. רק מדיוקא דקרא שמעינן לה. מדלא הזכיר טהרת פרח בכולו רק בשפרח על נגע טמאה [כרמב"ם בפרקן במ"א]. ומאותו דיוק ילפינן נמי בבבא תחלה הפך לבן דצריך סגירה. משום דבזה לא איירי הכתוב. א"כ מאותו דיוק. הוה מסתבר לכאורה דנידוק נמי. דדוקא כשפרח בכולו על נגע טמא לבד טהרו הכתוב. הא בשיש בו נגע טמא' וטהורה. לא נטהר בפריחה. אבל כשהתחיל הפסיון מהטהורה. הרי תיכף כשהתחיל הפסיון. נתהווה גם הטהורה טמאה מדפשתה. דאף דעדיין לא טימאו הכהן ועדיין טהור הוא [כלעיל פ"ז מ"ג]. עכ"פ מדהיתה סברא החיצונה נותנת דמשום כל הראוי לבילה אין בילה מעכבת בו [כר"ה י"ג ב']. וא"כ יהיה נחשב כטמא אף קודם שטמאו הכהן. לפיכך פשוט טפי שנטהרו בפשה באופן זה. מאילו נטהרה בהתחיל לפשה מהטמאה להטהורה ומה אפילו. ואע"ג דגם כשפרח מהטמאה להטהורה. מחשב פשיון לטהורה דהרי גם פשיון הבא מבחוץ ג"כ שמו פשיון [כמ"ש בס"ד פ"ד סי' ז']. עכ"פ לא שייך לשון אפי'. דמה רבותא יש בפרח בטהורה טפי מאילו פרח מהטמאה. י"ל דרבותינו הנ"ל מחוי לן במחוג ע"פ מה דתנינן בתוספתא דר' נחמי' ס"ל דדוקא בפרח מהטמאה טהור. אבל בפרח מהטהורה טמא. ע"כ דטעמי' דכיון דהתחיל לפרוח מהטהורה. א"א שיחליט הכהן גם נגע זו. דהרי אין מחליטין את המוחלט [כרפ"ג] א"כ כיון שנשארה נגע זו בטהרתה. וגם ממנה החחילה הפריחה הו"ל כפרח מהטהורה. ולפ"ז שפיר קאמרי רבותינו דסתמא דמתניתין משמע דבכל גוונא טהור אפילו בפרח מהטהורה. ונ"ל דמה"ט נקט נמי אחת טמאה והדר נקט אחת טהורה. הרי הוי מסתבר למנקט טהורה תחלה. מדפתח הכתוב בטהרה תחלה. ותו דאז הוה שייך למנקט בתר הכי פרח מזו לזו דהיינו אפילו מהטהורה להטמאה. אלא דאי הוה נקט הכי סד"א דמיירי דאחר שראה הכהן נגע א' וטיהרה נולד לו השנייה וטימאה. ואז הרי נפטר בטומאה מלפני הכהן. להכי אמרינן אחר אחרון אני בא. וכשפשה אח"כ. אע"ג שהתחיל הפריחה מהטהורה הו"ל כפרח מהטמא. אבל כשנולדו שניהן כאחת. וראה הכהן הטמאה ואח"כ הטהורה. והתחילה אח"כ הפריחה מהטהורה. סד"א דלא תלינן הפריחה בהטמאה. מדהו"ל ב' לטיבותא. שנפטר מלפני הכהן בטהורה וגם הפריחה התחילה מהטהורה להכי נקט אחת טמאה ואחת טהורה דתו א"א לומר שראה הכהן הטמאה והחליטה. והדר נולד לו השנייה וראה הכהן וטיהרו. ליתא דהרי אחר שהוחלט באחת אין רואין לו השנייה שנולד בו אח"כ. אע"כ דמיירי שנולדו לו שניהן כאחת. דאז רואין אותן זו אחר זו [כרפ"ג]. ואפילו ראה הטהורה לבסוף וגם ממנה התחיל הפריחה. אפ"ה כפרח מטמא הוה וטהור:
+
+
+###### Boaz on Mishnah Negaim 8:9
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:9](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:9)
+
+
+ונ"ל דהנ"מ בין ב' הטעמים. כשלא פרח מזו לזו תחלה אלא פרח על שניהן בבת אחת. דלהטעם דנתבטל הטהורה בטמאה כשפרח מזל"ז. א"כ כשנשארו כל א' לבד עד שפרח בכולו ולא נתבטל הטהורה מקודם הו"ל כפרח מהטהורה וטמא. דלא טיהר הכתוב פריחה בכולו רק כשהיה בו רק נגע א' טמאה (וכלעיל סי' מ"ה) אבל להרמב"ם דהטעם הוא דבכל מוחלט חשבינן לנגע טהור שבו כליתא. א"כ גם בנשארו ב' הנגעים מופרדים. עד שפרח על שניהן בבת אחת נמי הוה כפרח מהטמאה וטהור. וא"ת להרמב"ם א"כ למה נקט תנא שפרח מזו לזו תחלה. הרי גם בלא פרח. כך הוא דינו דהו"ל כפרח מהטמ'. ואת"ל דאתא לאשמעינן אע"ג שהתחיל הפריחה מהטהורה אפ"ה חשבינן כפרח מהטמאה. ליתא. דא"כ לאשמעינן רבותא טפי וטפי. דאפילו פרחה תחלה מהטהורה לחוץ. אפי' הכי לא חשבינן לכל הפריחה שהתפשטה מהטהורה אח"כ על כל הגוף. כאילו פרח מהטהורה. משום דכל טהור במוחלט. חשבינן לה כליתא. י"ל דהתנא רצה לאשמעינן רבותא. דאע"ג שנתערבו ב' הנגעים יחד קודם שפרח בכולו לא אמרינן דנתבטל טמאה בטהורה. מדא"א לטהורה שתעשה טמאה. אם לא יוולד שום שינוי בגופה. אבל טהורה אינה בטלה בטמאה. מדאפשר לטמאה שתעשה טהורה בלי שינוי בגופה. דהיינו כשיפרח בכולה [וכמנחות כ"ג א']. ולא מחשב פריחה שינוי בגופה כמו פסיון של טהורה דמחשבינן לה שינוי. ה"ט מדלא נטהר בפריחה רק בנקודה האחרונה שהשלימה הפריחה והרי נקודה ההיא רחוק מהאום. משא"כ פשיון של טהורה הרי נקודה הראשונה שפשתה האום משהו. שבה הוחלט מיד הוא שינוי בגופה. ודו"ק:
+
+
+###### Boaz on Mishnah Negaim 8:10
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:10](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:10)
+
+
+כך נ"ל לפרש ע"פ דעת הרא"ש ומהר"ם שכתבו דבבא זו נמי מיירי בפרח בכולהו. וכהרישא. דבלא דברינו לא זכיתי להלום סברת רבותינו בפירושם במלת אע"פ. דאדרבה מדנראין כאחת וודאי נתבטל טהורה בטמאה. אולם לפמ"ש בפנים לעיל סימן מ"ו. דלרמב"ם כל נגע טהורה שבאדם מוחלט חשבינן לה כליתא א"כ אפילו היו ב' הנגעים מופרדים. עד שפרח בכולהו על שניהן כאחת. ג"כ חשבינן כפרח מהטמאה. והא דנקט ברישא פרח מזל"ז. היינו רק לרבותא. מדסד"א דמדנתחברו ע"י חוט הפסיון בטלה טמאה בטהורה קמ"ל. א"כ לפ"ז מיושב שפיר מלת אט"פ שבבבא זו. דמדסד"א דדוקא במחוברים יחד בחוט הפשיון. לא נתבטל טמאה בטהורה. להכי קאמר הכא אע"פ שמדובקים יחד זב"ז והן נראין כנגע א'. אפ"ה אמ"צ. וטהור. ולפיכך כשפרח אח"כ בכולו סד"א דהו"ל ודאי לענין פריחה בכולו כאילו בטלה טמאה בטהורה. קמ"ל. אמנם לר"ש והר"ב מיירי הך בבא שיש חצי גריס כאן וחצי גריס כאן. ועי"ז כשהן מדובקין נראין כנגע א'. ותמוהין דברי רתוי"ט שכתב שלהר"ש והר"ב אין מלת אע"פ מדוייק ורק למהר"ם מדוייק. ובמחכ"ר הדבר הוא ממש מהיפך להיפך. והגם שרתוי"ט הוסיף בדברי הר"ש והר"ב דמיירי שאח"כ פשה בכולו. ולפי דבריו מלת טהור דקאמר תנא. היינו דהפריחה טהור. וא"כ לפ"ז באמת יקשה מלת אע"ג שמדובקין. והן אמת כי מוכרחים אנחנו להודות בזה לרתוי"ט דגם בבא זו מיירי בפרח בכולו. דאל"כ לא יהיה שייכות לבבא זו לא למעלה ולא למטה. דכולהו בפרח בכולהו מיירי. אבל אזנינו קשה לשמוע דברי רבינו במ"ש דטהור דקאמר מתני' אפריחה קאי ותלי תניא בדלא תניא. דהרי אכתי לא שמעינן בשום דוכתא במכילתין דח"ג באבר א'. וחצי גריס באבר השני הסמוך לו שמצטרפין. והיאך שבק תנא מלאשמעינן הך דינא הכא. כאילו הוא מלתא דפשיטא. ונקט טפי דין של הפורח בכולו על נגע מצורפת כזו כאילו זהו מלתא חדתא שהפורח מהטמא. טהור אתמהה. וגם בל"ז במחכ"ר. הך דינא קשה מאוד להולמו. דנימא דח"ג וח"ג שבב' אברים סמוכים וכ"ש בב' אצבעות שיש אויר רב מפסיק בין הביניים. ואפ"ה יצטרפו לכגריס. והרי לקמן [פי"א מי"א] בחמת ותורמל דנראין כדרכן. פי' רבותינו כולכ. דאה נגע בין השנצין מחשב ביהס"ת וטהור. ולא פי' לחומרא דאם נגע על קצוות השנצין למעלה מצטרף לכגריס. ש"מ דבאמת אמ"צ. וא"כ מה התם שרובא דרובא השנצין מונחין רצופין זא"ז אפ"ה אין נגע שעל גביהם מצטרף מכ"ש הכא שב' השפתות וב' הריסין. וב' האצבעות ברוב פעמים עומדים מרוחקים מהדדי. מכ"ש שלא יצטרף ח"ג שבזה לח"ג שבזה. ואפי' לדברינו שם דנגע שבראשי שנצות מצטרף אפ"ה יש לחלק בין התם להכא וכדאמרן. ואדרבה ל"מ היה נ"ל דהא דאמרי' לעיל [פ"ו מ"ח] ואין מצטרפין בנגעים. גם אקמטים קאי. דכשיש ח"ג מזה וח"ג מזה והקמט ביניהן אמ"צ. וא"כ מכ"ש ח"ג וח"ג שבב' אצבעות שאמ"צ. לפיכך מסתבר טפי לומר דלר"ש מלת טהור אנגע זו המצטרפת קאי וקמ"ל דאמ"צ וטהור. וממילא שמעינן דבפרח אח"כ בכולו אין לטהרו. ויהיה לפ"ז מלת אע"ג דבמתני' מדויק שפיר. ואפ"ה דחיקא לן מלתא טובא לאוקמא למתני' כרבינו הר"ש. דח"ג וח"ג וענין צירוף מאן דכר שמיה במתני'. והרמב"ם בפירושו כאן אוקי למתני' דאיירי בכולהו הפך לבן. ונשאר הריוח שבין ב' השפתות. או שבין ב' האצבעות וכו' שלא התפשטה לשם הנגע. וקאמר תנא אע"ג שרק כשמדובקין זל"ז נראין כנגע א'. וכשמתרחקין זמ"ז נראה בשר בריא שביניהן. אפ"ה דינו ככולו הפך לבן וטהור. ורכ"מ [פ"ז מטו"צ ה"ו] אף הוא היה מתכוין לפרש כן דברי רבינו בחיבורו ג"כ על דרך זה. וגם רתוי"ט הביא פי' זה ולא העיר עליו. ואשתומם מאוד על המראה. חדא. דא"כ מה זה דקאמר תנא בשפתו עליונה ותחתונה. וכי שם לבד הי' מנוגע. והרי מכף רגל ועד ראש אין בו מתום. דהרי בכולו הפך לבן מוקי לה רבינו. ולא הו"ל לתנא לומר אלא אם כולו הפך לבן ולא בין ב' שפתי' או בין ב' אצבעותי' טהור. ותו וכי ס"ד שהרווחים הללו לא יעכבו הפריחה. ואנחנו לא נדע מקומות שאין מעכבין הפריחה רק ביהס"ת או מקומות שאין נקראין עור הבשר. ככל המנויין לעיל [פ"ו מ"ח]. ותו בין ב' אצבעות מאי"ל. וכי ס"ד שהבשר שביניהן לא יעכב הפריחה. וצ"ע:
+
+
+###### Boaz on Mishnah Negaim 8:11
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:11](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:11)
+
+
+ונ"ל עוד דמדנקט הב' לטיבותא בחזרה משמע דהא בנשאר בתחלה בהק ברא"ב. אף דנמי הו"ל ב' לטיבותא הי' מעכב הפריחה. דלא עדיף בהק ברא"ב מבהק פחות מכעדשה. דהו"ל נמי ב' לטיבותא. ואפ"ה בתחלה מעכב הפריחה. וכמבואר בסיפא דמשנתינו. לפי פי' רבותינו. וכ"כ הרמב"ם בפירוש [פ"ז מטו"צ ה"ד]. ונ"ל טעמא דמלתא משום דכל חזרה מדיש לו כבר חזקת טהרה עדיף טפי מבתחלתו. דהרי כל א' משניהן אינו מעכב בסוף. ואפ"ה מעכב בתחלה. וא"כ כ"ש רא"ב פחות מכעדשה בתחלה דמעכב הפריחה:
+
+
+###### Boaz on Mishnah Negaim 8:12
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:12](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:12)
+
+
+ורבותינו רצו ליישב קושיתינו. דר"מ נמי בבהק שברא"ב פחות מכעדשה מיירי. דאפי' בג' לטיבותא מטמא בסוף. וכ"ש דפליג ברישא. בבהק ברא"ב. מדאינו רק ב' לטיבותא. ורבנן בסיפא נמי בג' לטיבותא מיירי. רק ר"מ לא הזכיר בהק. ורבנן לא הזכירו בדבריהן רא"ב. אולם כל אשר עינים לו בעיניו יראה כמה קושיות ודקדוקים יתעוררו לנו ע"י פי' זה במשנתינו שלפשטותם לא נאריך בהם. ומלבד זה דחיקא לנו נמי טובא. דמי סני ליה לר"מ מלת בהק. ולרבנן מלת ראשי אברים מלמתניי'.
+
+
+###### Boaz on Mishnah Negaim 8:13
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:13](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:13)
+
+
+ולפיכך ג' חלוקים יש בש"ל שהוא בפרח בכולו. (א) בהיה ש"ל בבהרת קטנה ונטמא. ואח"כ פרח בכולו. אף שהש"ל נשאר במקומו. לכ"ע טהור [כלעיל מ"ג]. (ב) ובבא בתחלה הפך לבן. בין שהביאו עמו הש"ל מיד. או שנולדו לו בסוף הסגר א' או ב'. או שנולדו לו אחר שפוטרו מדעמד בעיני' ב' שבועות. לכ"ע טמא. דדינו לגמרי כבהרת קטנה. (ג) ובהפך כולו לבן ונטהר. ואח"כ נולד לו ש"ל. פליגי ר"י ורבנן [לעיל מ"ב]:
+
+
+###### Boaz on Mishnah Negaim 8:14
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:14](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:14)
+
+
+ואע"ג דלראב"ד [פ"ו סי' ל"ז] אין שום בהרת מטמא ברא"ב. עכ"פ מודה דכשיש נגע בחוץ מרא"ב ופשה לתוכן מחשב פסיון [וכר"ב במ"ה]. ונ"ל עוד דמ"ש הר"ש והר"ב דמשנתינו מיירי שפרח במקצתן אחר שנתגלו. לרבותא נקטו הכי דאע"ג דחזרתן לא הועיל כלום. כמו דאמרי' ברישא דהרי הוא כמו שהיה. אפ"ה הפריחה לתוכה מהני. ומה"ט לא דמי לדלעיל [פ"ד מ"ז] בכנס ופשה דלא מחשב פסיון. דשאני הכא. דפסיון דהשתא הוא פחות מפסיון הראשון. ועוד שגם אינו ממינו. שהפסיון הראשון היה ממין פסיון המטהר. ודהשתא ממין פסיון המטמא:
+
+
+###### Boaz on Mishnah Negaim 8:15
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:15](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:15)
+
+
+והא דנקט פריעה קודם לפרימה. ותגלחת קודם לצפרים. ושניהן שלא כסדרן בקרא. נ"ל דתמיד נזכרין בדרך לא זו אף זו. ולהכי כשנזכרין בהן. כגון במוחלט מזכיר חיוב שחוץ מגופו קודם לדבר חיוב שבגופו. וכשנזכרין בלאו כגון אחר מיתת בני אהרן [ויקרא י' פ"א]. וכמו כן בפטור של המוסגר דתנא הכא. מזכיר דבר שבגופו קודם לדבר שחוץ מגופו [ועי' מ"ש בזה פ"א דמגילה סי' מ"ג]. והא דנקט דהנטהר מתוך הסגר פטור מהם. רק משום תגלחת וצפרים נקט בהך לישנא. וה"ק הטהור מתוך הסגר פטור היה מתחלת חיוב הסגרו עד שנטהר לגמרי מההסגר. מפריעה וכו' ודו"ק. אמנם פי' מלת פרימה. היינו שיהיה כל בגד מבגדיו קרוע קרע טפח בכל א'. כדרך שקורעין על מת [כרמב"ם בספר המצות מצוה קס"ד]. משא"כ מלת קרוע. כולל נמי קריעה קטנה. וכן משמע בסוטה [פ"א מ"ה] דקאמר אם נקרעו נקרעו אם נפרמו נפרמו. דמשמע קצת דפרימה יתירה מקריעה [ועי' מ"ש שם בס"ד סי' כ"ט]. ובפירוש מלת פריעה נחלקו רבותינו [במ"ק דט"ו א']. דלר"א פריעה היינו שיניח שערותי' לגדל בערבוביא שלא יגלחם. ולר"ע היינו לשון גילוי. שלא יניח בראשו כומתא וסודרא. ופי' בערוך דכומתא היינו כובע. אולם מלת סודרא. נ"ל דהיינו סודר חשוב שהיו רגילים החשובים לפרוס ממעל להכובע. וכדאמרי' [פסחים קי"א] סודרא דמר כי צורבא דרבנן. וה"נ אמרי' [קידושין כ"ט ב'] חזיי' דלא פריס סודרא ארישיה. ועי' רש"י שם. אבל א"א לומר דסודר היינו מטפחת פשוט שהיו רגילין כל אדם לעטף בו ראשן. ליתא. דוכי אפשר לומר כן שלא יעטף ראשו במטפחת. והרי התורה אדרבה צותה ועל שפם יעטה. דהיינו שיהיה ראשו מכוסה עד שפמו. ולפי מה דקי"ל דהלכה כר"ע מחבירו [כעירובין מ"ו ב']. וכ"ש נגד ר"א דשמותי הוא [כנדה ד"ז ב']. א"כ נפרש לפ"ז מלת פריעה אליבא דהלכתא דר"ל כומתא וסודרא. ורק התוס' במו"ק שם מסתפקין דדלמא לר"ע תרתי בעי. ומודה לר"א דצריך נמי שלוח פרע. ותמוהין דברי רש"י בחומש שפי' כר"א. והרי זה כנגד הכלל שזכרנו. וצ"ע. אמנם מה שנחלקו שם בפי' מלת שמותי. דלרש"י היינו משום דברכוהו [כב"מ נ"ט ב']. והקשו על זה בתוס' שם בשם ראב"י. הרי מנודה אסור בתפילין [כמ"ק דט"ו א'] והרי ר"א הניח תפילין. וכמו דאמרי' [סנהדרין ס"ח א'] שנכנס הורקנס לחלוץ תפיליו. ותמהני מאד על קושיתם זו. דכפי הנראה רצו להוכיח מזה שהתירו ברכתו לאחר שעבר כעס המחלוקת. וא"כ למה לא ניקום כוותיה בהלכתא. ואם כך הוא קושיתם. במחכ"ר הרי בכל הסוגיא שם מוכח שהי' מבורך עד אחר גויעתו. דהרי נכנסו חכמי ישראל אצלו לבקרו. וישבו לפניו בריחוק ד' אמות. ורק לבתר דנח נפשיה. אמר ר' יהושע בבכייה הותר הנדר. ואי משום קושיתם מהנחת תפילין על כרחך צ"ל דהורקנס לחלוץ תפילין של עצמו נכנס. ואעפ"כ נ"ל ראיה כפי' תוס' [שבת דק"ל ע"ב] שכתבו בשם הירושלמי דפי' מלת שמותי הוא מדהי' מתלמידי ב"ש. דאי משום דברכוהו לא היה ראוי לבטל דבריו היכא דמסתבר כוותיה. דאע"ג דביום המחלוקת הביאו כל הטהרות שטיהר ושרפום [כב"מ דנ"ט ב']. היינו רק להחמיר במקום שהקיל ר"א [כנדה ד"ז ב'] אבל לא להקל במקום שהחמיר. והרי אנן לא קי"ל כר"א בין להקל ובין להחמיר. וא"ת כיון דכל עיקר טעמא שנמנו וגמרו דלא ניקום הלכתא כר"א היינו כדי דלא לגררו כ"ע אבתריה. א"כ מה"ט היו רשאין להקל גם במקום שמחמיר. וכדאשכחן ממש כה"ג [ברכות ס"ג ב'] שהקילו במקום שהחמיר. נ"ל דהתם רק בדרך למוד ופלפול הקילו במקום שהחמיר. אבל ח"ו שמטעם דלא ליגררו אבתריה יקילו במקום שהדין כדבריו להחמיר. והרי ר"א לא אמר שום דבר מסברת עצמו רק מה שקיבל מרבותיו [כסוכה דכ"ז ב']. וא"כ אם החמיר ר"א בדבר שידעו חכמי דורו שכך הוא האמת כפי שקבל מרבותיו היאך היו יכולין להקל בדבר. הרי אין ב"ד יכול לבטל דברי ב"ד הקודם [כמו"ק ד"ג ב']. ותו הרי בסנהדרין שם מוכח ששאלוהו כמה דינים. ואי לא קי"ל כוותיה בשום דוכתא. לענין מה שאלוהו. ולא לבד התם דהוה שעת מיתתו כ"א גם בשעת בריאתו לאחר פטירת ר"ג. דהיינו בתר דברכוהו. מוכח בש"ס [מו"ק כ"ז א'] שהיה מורה הלכה ובא ואין מכלים דבר. ותו אי משום דברכוהו לא היו להם משום זה לבטל הלכה מדבריו לעולם. דהרי לבתר דנח נפשיה נענה ר' יהושע ואמר הותר הנדר. אע"כ דפי' מלת שמותי היינו מדהיה מתלמידי ב"ש. ולפיכך שאלוהו בשעת פטירתו כמה דינים. במילי דידעו דלא פליגי תלמידי ב"ה עמו. וכ"כ במקום דליכא קולא או חומרא כלל כהך דמו"ק הנ"ל [דכ"ז א'] היה מורה הוראות. ורק היכא דפליג עם תלמידי ב"ה לא קי"ל כוותיה:
+
+
+###### Boaz on Mishnah Negaim 8:16
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:16](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:16)
+
+
+ולכאורה אין למשנה זו שום המשך לא לעילא ולא לתתא. וטפי הוה מסתבר למסמך משנה ט' לרישא דמשנה ח'. מדמיירי תרווייהו מדין הפך לבן ככולה פירקין. ולמה פתק ושדא בינייהו הך בבא ולהפריד בין הדבקים. ואמר מהו' משה טהארען נ"י דמדסיים רישא דאם הפך לבן מתוך הטומאה טהור דהיינו בין מתוך טומאת הסגר או החלט. להכי קאמר מיד בסמוך לו. דדוקא טומאה או טהרה שוין נפטר מתוך הסגר והחלט. אבל לענין אופן הטומאה והטהרה דהיינו פריעה ופרימה יש חילוק רב ביניהן:
+
+
+###### Boaz on Mishnah Negaim 8:17
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:17](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:17)
+
+
+כך נראה לעני בדעת כמוני פי' משנה חמורה זו אשר רבו בה הפירושים מרבותינו ז"ל ובכולם לא מצאה נפשי העלובה כדי גאולתה להבין המשנה הקדושה על בורי'. ונספרם אחד לאחד כחרוזי פנינים. הר"ש ראש המדברים בפירוש סדרן ואחריו נושא כליו רבינו הר"ב. הביאו ב' פירושי' (פירוש א') דמתני' מיירי שבא כולו הפך לבן בתחלה ובו מחיה. ולא הספיק הכהן להחליטו עד שהפך כולו לבן שנתכסה גם המחיה [והסגירו כדין כל הבא בתחלה פרח בכולו]. ובסוף השבוע מצא שחזרו בו רא"ב. וס"ל לר' ישמעאל דהו"ל כחזירת רא"ב בבהרת גדולה. ר"ל דדינו כאילו בא בתחלה פרח בכולו בלי רא"ב ולפיכך צריך גם השתא הסגר [שנית]. וראב"ע ס"ל דכיון שבא בתחלה עם מחי' ולולא שפרחה מיד גם על המחיה הרי הי' מחליטו להכי דינו השתא כאילו היה בתחלה בו בהרת קטנה עם מחיה. דכי פרחה בכולו אח"כ ושוב חזרו בו רא"ב. הר"ז טמא. והרואה יראה כמה קמח הוצרכתי להוסיף בעיסה זו של דברי רבותינו. כדי לעשותה גלוסקא יפה. אשר נפש היפה תאכלנה. כלומר ליישב כוונתם דלא להוי כאגרתא דלא מפשרא. ואעפ"כ ערי ושכבי להוי סהדי רבה עלן. דעדיין שכלי קטיעא מבחוץ כחמור גרם רובץ בין המשפתים דלא ידענא מה קאמרו. (א) הגם דהדין דין אמת כדברי ר' ישמעאל. דהבא בתחלה פרח בכולו והסגירו. ובהסגר א' נתגלו בר רא"ב בסוף שבוע. חוזר ומסגירו שנית. וכן פסק כאן הרמב"ם בפירושו. עכ"פ ק' למה נקט תנא שבא בתחלה כולו הפך לבן ובו מחיה. וחזר ונתכסה גם המחיה ובהסגר נתגלו בו רא"ב. ול"ל כל השנויים הללו מעשה ידי אמן. ולא נקט בקיצור. הבא בתחלה כולו הפך לבן והסגירו וחזרו בו רא"ב. ואת"ל בהא גם ראב"ע היה מודה. ולהכי נקט שהיה בו בתחלה מחיה לרבותא אליבא דר' ישמעאל. דאע"ג דמדהיה בו בתחלה מחיה הוה מסתבר לדונה כבהרת קטנה. אפ"ה מדלא הספיק להחליטו עד שהפך כולו לבן דיינינן לה כבהרת גדולה. (ב) א"כ ק' דל"ל דנקט תנא דבא בתחלה כולו הפך לבן חוץ מהמחיה שבו. הו"ל להתנא למנקט רבותא טפי וטפי. דאפי' היה בא באמת בתחלה בבהרת קטנה כגריס ובה מחיה. וקודם שהספיק להחליטו. נתכסה המחיה. ונהפך כולו לבן והסגירו. ובסוף ההסגר מצא שחזרו בו רא"ב. דהרי גם בכה"ג כך הוא הדין שמסגירו שנית. ואת"ל דאע"ג דהמחיה שהיה בה בתחלה נקט לרבותא דר' ישמעאל וכדאמרן. עכ"פ הא דנקט שבא בתחלה הפך כולו לבן. היינו לרבותא דראב"ע דאע"ג שתחלת ביאתו ותחלת הסגרו בשניהן היה כולו הפך לבן. אפ"ה דיינינן לה בסוף הסגרו כבהרת קטנה. עכ"פ מלבד הדוחק דנימא דנקט רישא לרבותא דחד מ"ד. וסיפא לרבותא דאידך. ק' נמי דננקט הנך תרתי בבי לרבותא אליבא דר' ישמעאל דמיקל ואומר שאינו מוחלט. וכחו דהתירא עדיף. מלבד דקי"ל כר"י. והו"ל רבותא אליבא דדינא. (ג) תו ק"ל לרבותינו דל"ל לתנא למתני שחזרו הרא"ב בההסגר. הרי אפי' לא חזרו. ונשאר כולו הפך לבן כבתחלת ההסגר. נמי היה צריך הסגר שנית אליבא דר' ישמעאל. וגם סגי בהכי. ואת"ל בלא חזרו גם ראב"ע הוה מודה דסגי בהסגר שנית. ומה"ט לא תקשי נמי אי ראב"ע ס"ל דנדונו כאשר בא בתחלה. אף שלא הספיק לחרוץ משפטו עד שנשתנה. כדס"ל הכא דס"ל לראב"ע דנידון כחזרת רא"ב בבהרת קטנה. ומשום דכך היה מתחלה תיכף כשבא לפני הכהן. ואע"ג דלא הספיק לחרוץ משפטו עד שהפך כולו לבן ונעשה בהרת גדולה. אפ"ה דיינינן לה כמו שהיה בתחלה קודם שהפך כולו לבן. ועל זה לכאורה תקשי. והרי איתנהו דוכתי טובא במכילתין. דפסקינן להיפך. דאין משגיחין על כל השינויין שנולדו בהנגע קודם שחרץ הכהן משפטן. אלא שהטומאה והטהרה ביד כהן. והיאך לא אשתמיט תנא בשום מקום דלראב"ע אין הדבר כן. אלא דיינינן ליה כפי שהיה בתחלה קודם שנשתנה. י"ל כדברינו הנ"ל דהכא שאני. דגם השתא ע"י שחזרו בו רא"ב נעשה בהרת קטנה. ודוקא בכה"ג ס"ל לראב"ע דאזלינן בתר מה דהוה קודם שחרץ הכהן משפטו. מדשניהן מעידין עדות א' שבהרת קטנה היא. להכי אמרי' הוכיח סופו על תחלתו. מדאיכא נמי הוכחה מתחלתו [ועי' רש"י חולין ל"ט ב' ד"ה ודלמא]. (ד) עכ"פ ק' ותמוה מאד מ"ש רבותינו דחזרת רא"ב אחר שהפך כולו לבן טמא. וזה תמוה. דזו מניין לנו. והרי אדרבה ממשנה ד' לעיל מוכח דכל חזרת רא"ב שלא עכבו בתחלה הפריחה אין מעכבין אותה גם בסוף. ונפן גם אל פי' השני שהביאו רבותינו. ונראה אם נוכל להניח דעתנו בו בפי' המשנה. באמרם דמתני' מיירי שהחליט הכהן המחיה. ואח"כ פרח בכולו. וטהרו. ואח"כ חזרו בו רא"ב. דלר' ישמעאל אע"ג דכל הפך לבן שחזרו בו רא"ב טמא זהו דוקא היכא דהיה טהור בתורת פריחה [כגון שהיה בו מחיה או ש"ל והוחלט. ואח"כ פרח בכולו]. אבל זה לא מתורת פריחה בכולו [לבד] נטהר. רק מדנתכסה המחיה. דהרי אפי' לא היה פרח בכולו רק שהמחיה נתמעטה מכעדשה. נמי היה הכהן מטהרו. להכי בחזרו בו רא"ב הרי הוא בטהרתו כמקודם. עד כאן תוכן ד"ק בהוספה קצת. והנה אם כי לפי פי' זה רווח לן עלמא. דנסתרו על ידו ג' קושיות הראשונות שהקשינו לפירושם הראשון. דלפי דבריהם הללו ודאי צריך תנא למנקט שבא בתחלה כולו הפך לבן. דאילו הוה נקט שהיתה בהרת קטנה ובה מחיה והוחלט. ואח"כ הפך כולו לבן ונטהר. ואח"כ חזרו בו רא"ב. הרי בכה"ג ודאי היה טמא לפי שיטתם דס"ל דכל הפך לבן שחזרו בו רא"ב טמא. דהרי באופן זה ליכא למימר דמנוגע כזה לא משום פריחה נטהר. רק מדנתכסה המחיה. ליתא. דהרי אפי' נתכסה המחיה ע"י הפריחה. אפ"ה היה טמא משום פשיון. דהרי כשפרח פשה לחוץ. והיה טמא לולא שטהרה תורה כל פרח בכולו. ומדחזרו בו רא"ב לאחר הפריחה היה ראוי לטמאו לר' ישמעאל. מש"ה נקט תנא גוונא דהפך לבן לבר ממקום המחיה. דבכה"ג שפיר מצינן למימר שכשחזרו בו אח"כ רא"ב לא חזרו מתוך הפיכה שטיהרתו. רק שנטהר מדנתכסה המחיה שבו. ולהכי לר' ישמעאל טהור. אמנם יש לפקפק בפי' זה. (א) אם שלא הודיענו רבותינו דעת ראב"ע וטעמו. אפ"ה מדבריהם לר' ישמעאל נשמע לראב"ע. דעל כרחך לראב"ע כשחזרו רא"ב טמא. וע"כ טעמו דלא מחלק בחילוקו של ר' ישמעאל בין שחזרו הרא"ב מתוך הפיכה או שחזרו מתוך שנתכסה המחיה אלא דיינינן לכולהו כחזרו רא"ב מתוך הפיכה. וק' והיאך יתיישב לפ"ז לישנא דנקטו תרוויוהו. דר' ישמעאל קאמר דהו"ל כחזרת רא"ב בבהרת גדולה. והרי חזרת רא"ב מבהרת גדולה. דהיינו מכולה הפך לבן. יש מהן שהוא טמא כלעיל סי' כ"ו. וטפי הול"ל דהו"ל כחזרת רא"ב מבהרת קטנה. שהוא באמת טהור. דרא"ב אין נדונין משום מחיה [כפ"ו מ"ז]. ותו ראב"ע המטמא נקט דהו"ל כחזרת רא"ב בבהרת קטנה. ואתמהה. הרי חזרת רא"ב בבהרת קטנה טהור הוא. וכמש"ל. וטפי הול"ל כחזרת רא"ב בבהרת גדולה. דהיינו בחזרו מתוך הפיכה. דטמא. דלא מחלק בחילוקו של ר' ישמעאל הנ"ל בין שחזרו מתוך הפיכה או מתוך שנתכסה המחיה. (ב) ולא ידענא תו איזה מניעה מצאו רבותינו מלומר איפכא דר' ישמעאל טמויי מטמא. דחשב ליה כחזר רא"ב מתוך הפיכה. ולפיכך שפיר קאמר כחזר רא"ב מבהרת גדולה. וראב"ע ס"ל דטהור. דמחלק החילוק שכתבו רבותינו אליבא דר' ישמעאל דהיינו בין חזר רא"ב מתוך הפיכה לחזר רא"ב מתוך שנתכסה המחיה. ויתיישב שפיר לפ"ז הלשון דקאמר כחזרת רא"ב בבהרת קטנה שהוא באמת טהור. מדאין רא"ב נידון במחיה. (ג) מיהו כל זה לדעת רבותינו דס"ל דחזרת רא"ב מתוך הפיכה טמא. אבל מעיקרא דדינא פירכא. דהרי הוכחנו לעיל סי' ד' דחזרת רא"ב בהפך כולו לבן. כל שלא היה הפריחה מתחלה טהור. והרי רבותינו גם בפי' זה כתבו להיפך. ועתה נפשפש גם בפירושי שאר רבותינו זלה"ה. ותחזינה עינינו אם יספיק לנפשינו היבישה וללשונינו צחה צמא להבין המשנה הקדושה על ידו. הרא"ש הביא ב' הפירושים של הר"ש ככתבם וכלשונם ממש. אלא שיש שם ט"ס במלת א"כ כאילו הכל תירוץ א' הוא. וזה א"א שיהיה ב' הפכים בנושא א'. אלא תחת מלת א"כ צ"ל א"נ. וא"כ כבר הודענו שאנחנו נעבור חלוצים על ב' פירושי הר"ש שלא הבננום מכמה צדדים. והרמב"ם בפירושו כאן. כפי הנראה דבריו הם כפי הפי' שכתבנו למעלה בהערותינו על הפי' השני של הר"ש שהקשינו [בסי' ב'] שם. דלמה לא פירשו הר"ש והר"ב כן. והן הן הדברים שנאמרו ממשה רבינו. והפי' שאמרנו שהיה להם להר"ש והר"ב לפרש כן. הוא הוא אשר למשה היה למנה. אולם הרי כבר כתבנו שה [סי' ג'] דא"א לפרש כן. דהרי במשנה ד' בפרקין מוכח דחזרת רא"ב בהפך כולו לבן. אם בפריחתן לא טיהר תחלה את הטמא. גם השתא טהור הוא. ורתוי"ט בשם מהר"ם הביא שוב ב' פירושים: פי' א' כתב. דמתני' מיירי שבא בתחלה הפך לבן והסגירו. ובסוף שבוע א' או ב' או אחר הפטור. מצא שנולד בו מחיה. ולא הספיק להחליטו על המחיה עד שחזר ופרח שוב בכולו ונתכסה גם המחיה. ורק הרא"ב נשארו מגולים. ר' ישמעאל ס"ל דדינן כחזרת רא"ב בבהרת גדולה. ר"ל כיון שלא הספיק להחליטו עבור המחיה שנתהווה בינתיים. דיינינן כאילו היה מתחלה ועד השתא הפך לבן. ולא היה מחיה כלל בינתיים. ומדהסגירו בתחלה. והשתא בסוף ההסגר מצא שחזרו בו רא"ב. הו"ל ככל הפך לבן שחזרו בו רא"ב. ולהכי אם עומד השתא בסוף שבוע ראשון. יסגיר שנית. ואם עומד בסוף שבוע ב' או לאחר הפטור. יפטרנו. וראב"ע ס"ל כיון שבסוף ההסגר מצא בה מחיה. וגם כשנתכסה המחיה חזרו בו רא"ב דיינינן ליה כבהרת קטנה. וכיון שנתכסה המחיה. הרי הו"ל כפשתה. דס"ל כר"מ [פ"ו מ"ג] דנגע פושה לתוכה. ולפיכך יוחלט. עכת"ד. וכל אשר עינים לו יראה כמה הוצרכתי להוסיף ולגרוע גם בדברים הדברים הללו כדי לפרש הכוונה יפה יפה. והן אמת כי ע"פ הדברים האלו. יהיו מצודדים כל הקושיות שהקשינו על ב' פירושי הר"ש. אולם ראו נא כי עלה מן הארץ כקיטור הכבשן כמה קושיות עצומות מרפסין איגרא על פי' זה. (א) מ"ש דראב"ע כר"מ ס"ל דכל נגע פושה לתוכה. דא עקא. דהרי גם ר"מ לא ס"ל דנגע פושה לתוכה. רק כשפשתה על מחיה שפחותה מכעדשה. אבל בפשתה על מחיה בכעדשה. הרי גם ר"מ מודה. וכמבואר שם [פ"ו מ"ב]. ותו גם במחיה פחותה מכעדשה. נלפע"ד דמדקאמר התם ר"מ נתמעטה המחיה טמא. י"ל דדוקא בנתמעטה המחיה ונשאר עדיין עור הבשר בצד הפשיון שנולד השתא. ס"ל לר"מ דהו"ל כפושה לעור הבשר שבתוץ. אבל בנתכסת כל המחיה כי הכא שלא נשאר כאן עור הבשר בפנימית הנגע. י"ל גם לר"מ הי"ל כפושה לתוכה. וטהור. וכן מוכח מדקאמר ר"מ התם רק נתמעט המחיה. (ב) ותו קשה דלפי פי' זה מ"ש ר"י כחזר"א בבהרת גדולה וראב"ע כחזר"א בבהרת קטנה. יהיה דברים מיותרים לגמרי. דמה לי קטנה או גדולה. הרי לתרווייהו יש כאן פסיון. אלא למר אינה פושה לתוכה. ולמר כל נגע פושה לתוכה. ובהך לישנא הו"ל לתנא למנקט פלוגתייהו. ונחל לפשפש גם פי' השני. שכתבו דמתני' מיירי שבא בתחלה כולו הפך לבן. ובו מחיה והחליטו ושוב פרח בכולו ונתכסה המחיה. וטהרו. ושוב חזרו בו רא"ב. וס"ל לר"י דדינו כחזר"א בבה"ג. ר"ל דהפיכתו שאחר שהוחלט במחיה הו"ל כהפך לבן מן הטומאה שהוא טהור וכשחזרו בו רא"ב אח"כ נשאר טהור כמו שהיה [כבפרקין מ"ח]. וראב"ע ס"ל דדינו כחזר"א בבה"ק. דכיון דחזרו בו רא"ב לבסוף. דיינינן לה כבה"ק. וכיון דפשתה הנגע על המחיה. הרי פשה לתוכה וטמא. עכתד"ק. והגם כי בזה מתישב קצת טפי דברי ר' ישמעאל דקאמר כחזר"א בבה"ג. דנקט בהך לישנא כדי לכוון דין זה לדינא דריש פרקן. עכ"פ ב' הקושיות שהקשינו על פי' הראשון. גם על הך פירושא הרי הן בחזקתן ותקפן. ומשנה לא זזה ממקומה. והשתא אחר אחרון אני בא מזויין עם דברי רבינו מאור עינינו הגאון רב"א. ודעתו דעת קדושים אדע. דמתני' מיירי שבא כולו הפך לבן עם המחיה. והחליטו. ושוב נתכסה גם המחיה. וא"כ נתהווה בו עי"ז ב' סימני טהרה. שהלכה המחיה. וגם פרח בכולו. ואח"כ חזרו בו רא"ב. ר' ישמעאל ס"ל דהכא לא משום פרח בכולו נטהר. אלא משום דאזלה לה המחיה. ולפיכך הו"ל השתא כבא בתחלה כולו הפך לבן. והלכך חזירת רא"ב לא טימאתו. דדינו כחזר"א בבהרת גדולה. וכדתנן לעיל [מ"ג]. וכולן שחזרו בהן רא"ב טהור כמו שהיה. וראב"ע ס"ל דמשום פרח בכולו הוא דאטהר. והרי הוא כבהרת קטנה שנטהר בפריחתו. ובחזירתו שוב נטמא. וכדתנן לעיל [מ"ד] כל שבפריחתן טיהרו טמא כשיחזרו טמאין. עכתד"ק אשר אני פי מלך שמור. ורק מעט מזעיר שהוספתי. ואם כי דברי רבינו בכ"מ בוערות כגחלי אש. וככסף מזוקק שבעתיים. וקלורין לעיינן. אעפ"כ פה לא נכחד לעצמינו כי כאן הם. כאגרתא דלא מפשרא. והשגתינו המרוטה וקטיעא לא יכלה עוד הצפינו ולהלמו ולהבין בהן כוונת סברת ר' ישמעאל וסברת ראב"ע כלל וכלל. (א) שכ' דר' ישמעאל ס"ל דמשום שהלכה המחיה נטהר. ולא מקרי פריחה וכו'. ותוך כדי דבור קאמר רבינו תו דדינו כחזרת רא"ב בבה"ג וכו'. ואתמהה. הרי קאמר דלא מקרי פריחה. והיאך קאמר דינו כבה"ג. ומה בין זה לאוחז החבל בב' ראשין. ותו הרי ר' ישמעאל שפתיו ברור מללו דנידון כבה"ג. והיאך נימא בפירוש דבריו. דס"ל דלא מקרי פריחה. (ב) שכתב עוד. וראב"ע ס"ל משום פרחה בכולו הוא דאיטהר. והוה כבהרת קטנה שבפריחתו נטהר ובחזירתו נטמא וכמשנה ד' דקאמר כל שבפריחתו וכו'. גם פה דבריו הקדושים נשמע. ותמונה אין אנו רואים להבינם. דהרי גם פה נצטרך לאחוז החבל בב' ראשין. ותו מה שייכות יש למשנה ד' לכאן. דהתם הרי מיירי שכבר עכבו רא"ב הפריחה. וכפי שאמר רבינו בעצמו שם. ולאשר כל פינות שאתה פונה לדרך ימין. לא מצאתי דאתא לידי משמע מוציא מיד משמע מקום מחסה לנפשי העיפה שיאמר עליו הרואה ברק ברקא. בהבנת המשנה הקדושה. לכן את עניי ואת יגיע כפי ראה אלהים אלהא דמאיר עינינו. ויתן לי גם את זה הפירוש שבפנים. וה' אמר לשכון בערפל. ויתן עוז למן אשת נפל. לכן ימלא פי תהלתו לנצח. ולו אקריב מנחת דל בספל:
+
+
+###### Boaz on Mishnah Negaim 8:18
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:18](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:18)
+
+
+ומה שהקשה רתוי"ט דהרי אין זה דומה להיש מראה דקתני ברישא. דהרי הכא באמת הביא אופן שלא הזדרז להראות נגעו לכהן. וכדקתני לא הספיק להראותו. נ"ל דלא סגי ליה להתנא למתני בהכיצד זריזות הראייה אם לא ישמיענו תחלה דינו שבאיחור הראייה. דהרי רק ע"י שהתאחר להראות נגעו יהיה ניכר מה היה מרויח או מפסיד אם היה מזדרז להראותה:
+
+
+
+## Chapter 9
+
+###### Boaz on Mishnah Negaim 9:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/9:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/9:1)
+
+
+אמר קטין חריך שקא. בר יומא בקי דקה. בזיעת אפי אכלתי לחם משנה ג' החמורה. ערוכה בכל ושמורה. ורבותינו נותני לחמינו בכל עת בעוז וגבורה. הניחו פה העיסה לפנינו קמורה וטמורה. והן גוענו אבדנו כולנו בלעדם כשורה. דוהכי גמרא גמור זמורתא תהא אמורה. ומאן האי דלא חש לקמחיה ותהי לא ברורה. והכי נכסינן שערא כחמור חמורתים גמורה. דהרבה יש לדקדק במשנה זו בעין שמורה. (א) למה שאלו לר"א על בהרת כסלע. והרי הוה סגי בשישאלו שאלתם בבהרת כגריס. ולא עוד. אלא שבבהרת כסלע יהיה לו נקל להשיב להם כאשר השיב באמת שמא תכנס ותפשה. והרי עדיפא מינה הו"ל לשאול מיד על בהרת כגריס על צרבת כגריס. כמו ששאלו בסוף שלא מצא ר"א מענה להם שמא תכנס ותפשה. (ב) מה זו שאלה למה יסגיר. רחמנא אמר הסגר. וכך גזרה התורה. דאף שא"א שיתהווה בה סיט"ו אפ"ה עכ"פ יטמא ז"י בטומאת הסגר. (ג) מה זה שהשיב ר"א שמא תכנס ותפשה. ופי' הר"ב שמא ימצא הכהן בסוף שבועת ההסגר שכנסה עד כגריס. ויפטרנו. ולאחר הפטור יחזור ויפשה הבהרת על הצרבת. ואתמהה. דאי משום הא. ודאי א"צ הסגר. דראוי לו להמנוגע להמתין מלהסגר. עד שיראה שכנסה נגעו עד כגריס. ואז יסגירו הכהן. שאם תחזור ותפשה יחליטנו. (ד) גם התשובה בעצמה שהשיב ר"א תמוה מאד. דהרי לעיל [פ"ד סוף מ"ז] אמרי' בפירוש. כנסה ופשתה חכמים מטהרים. והרי הוכחנו שם בס"ד סי' נ"ח דמיירי התם בהיתה בתחלה יותר מכגריס. ונתמעטה בסוף ההסגר עד לכגריס. ופטרו. וחזרה ופשתה ליתר מכגריס. דלרבנן לא מחשב פסיון עד שיפשה טפי ממה שהיתה בתחלה. וא"כ למה הכא יחליטנו. (ה) הכי עמוק עמוק כ"כ תשובת ר"א להם. ותשובת ריב"ב לכולם. עד כי שרים עצרו במילין באין מענה למצוא דבר זה מכח סברא. (ו) מה זה שהקשו בקו' הב' והלה מקומה כגריס. ופירשו רבותינו. דהאי והלה. פירושו כמו ואם מקומה כגריס. ובמחכ"ר זה דחוק מאד. דטפי משמע לשון והלה. שהקשו לרבם ר"א כאילו נעלם ממנו דבר ידוע. וכן משמעות מלת הלה בכ"מ. והכא הרי זה פנים חדשות בא לכאן שלא שאלו עדיין עליה. (ז) מה זה הקילוס דקלסי' לריב"ב לחכם גדול לקיים דברי חכמים. וק' וכי הסגר זה מדרבנן הוא. ובכל מכילתין לא אשכחן הסגר מדרבנן. ואפן כה וכה. וארא כי אין איש מרבותינו עומד להוציאני ממבוכתי. חשבתי דרכי. דאלה אומנינו לחדודי נפשן הצעירה הוא דבעו. וכען עיני לשמיא נטלית. אנו ליה וליה עינינו. מן המצר קראתי. ולעזרתו מקודש צפה צפיתי וקוה קויתי. ויט אלי וישמע שועתי. ויושע ה' ביום ההוא את ישראל כי הוא מגיני וצנתי. מעוז צור ישועתי:
+
+
+###### Boaz on Mishnah Negaim 9:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/9:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/9:2)
+
+
+ונ"ל דגם הם גם ר"א ידעו החששות שיש לחוש בהנגע שתוך היד בבהרת כסלע שמא תכנס ותפשה. וגם בבהרת כגריס. שמא יולד שחין בצדה. אלא דסברו דמשום הנך חששות שרחוקות נינהו. מסתבר שלא חיישי' לה. והרי אמרי' [בסנהדרין מ"ה ב'] דבנקטע יד העדים פטור. דבעינן קרא כדכתיב. א"כ ה"נ. הרי בתר הסגירה כתיב ואם פשה תפשה. וכיון דחששות הנ"ל רחוקות ודאי לא חיישי' להו. להכי הוה מסתבר להו שמא באמת לא בכה"ג צותה תורה להסגיר [ומתורץ בזה קו' ב' וה' הנ"ל]. ולפיכך נמי לא שאלו מיד על בהרת כגריס. דלפי ס"ד שלהן בבהרת כגריס ודאי פשוט שא"צ להסגיר. דמהיכא תיתא נחוש לנגע חדש שיוולד בבשר בריא שבצד נגע זה. ומה"ט גם ר"א לא השיב להם על שאלתן בנגע כסלע שמא יולד נגע אחר חוצה לה. משום דלא מסתבר לחוש כן. אלא שאלו שאפי' בנגע זו כסלע שכבר איתרע מקום זה בשחין. ואיכא למיחש גבי' ששוב יארע בו קלקול שתכנס ותפשה. אפ"ה יש להסתפק שמא גם בכה"ג לא צותה תורה להסגיר. ולחוש ב' חששות שתכנס ותפשה. והרי הן הפכיות. להכי י"ל דגם בכה"ג לא צותה תורה להסגיר [ומתורץ בזה גם קו' א' הנ"ל]:
+
+
+###### Boaz on Mishnah Negaim 9:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/9:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/9:3)
+
+
+[ומתורץ בזה גם קו' ג' הנ"ל]. ואת"ל הרי אמרי' לעיל [פ"ד סוף מ"ז] דבכנסה ופשתה לאחר הפטור הרי היא כמו שהיתה ולא מחשב פסיון וטהור. נ"ל דהתם מיירי כשפטרו מדעמד בעינו כסלע. ולאחר הפטור כנס לכגריס. וחזר ופשה לכסלע כמו שהיה כשפטרו. דבכה"ג כיון דפטרו בכסלע. לא מחשב סלע דהשתא כפשיון. אף שראהו הכהן לאחר הפטור שנתמעט ביני ביני לכגריס. אבל הכא מדפטרו בכגריס. אם יפשה אח"כ מחשב שפיר פסיון. משום דהוא השתא טפי מהשיעור שפטרו בו [ומתורץ בזה גם קו' ד' הנ"ל]. ונ"ל עוד דמה"ט בפרשת שחין לא נכתב בתורה וראהו הכהן ביום השביעי והנה פשתה. כמ"ש בפרשת מכוה שאח"כ. רק כתיב אחר הסגר ראשון ואם פשה תפשה. אלא רצתה תורה לאשמעינן שאפי' א"א שיראנה הכהן ביום הז' שכשתה. כגון שהיתה כסלע תוך ידו כשאלה זו של תלמידי ר"א. אפ"ה כיון שאפשר שפשה תפשה בשום אופן. כגון לאחר הפטור. צריך להסגירו בתחלה. מיהו אילו היה כתוב גם במכוה כן. סד"א דדוקא כשגדול כ"כ שא"א שתפשה. כגון שהיא כסלע בתחלה יסגיר בשניהן. אבל בשגדולה בתחלה כגריס לא יסגיר. להכי כתב בחד גוונא בזו ובאידך בגוונא אחריתא. ללמדך שבשני האופנים יסגיר בשניהן. ובא זה ולמד על זה:
+
+
+###### Boaz on Mishnah Negaim 9:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/9:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/9:4)
+
+
+ונ"ל שריב"ב זה אינו אחיו של ר' יהושע ב"ב. ששניהן היו נשיאים ומחלו נשיאתן להלל הבבלי [כפסחים ס"ו א']. דהרי סתם ר' אליעזר שבמשנה הוא ר"א בן הורקנס. חבירו של ר' יהושע בן חנניא [כרמב"ם הקדמה לזרעים פ"ו]. שהיו שניהן תלמידי רבן יוחנן בן זכאי [כגיטין נ"ו א']. וחיו בזמן החורבן. וכמבואר שם. ושמעון גמליאל ושמעון שהיו כולם מיוצאי יריכו של הלל נהגו נשיאתן אחר הלל ק' שנה עד חורבן הבית [כשבת ט"ו א']. וא"כ הלל שהיה אבי אביהם של הנשיאים הנ"ל וריב"ב היה קודם ק' שנה לפני החורבן. וא"כ היאך אפשר שריב"ב שבזמן הלל שאם היה חי אז היה זקן מופלג בזמן ר"א תלמיד ריב"ז. יטול רשות מר"א שהוא תלמיד תלמידו של הלל. אע"כ ריב"ב אחר הוה:
+
+
+
+## Chapter 10
+
+###### Boaz on Mishnah Negaim 10:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:1)
+
+
+אמנם בת"כ שהביא הר"ש. קאמריננן ק"ו דר"ש יש לו פירכא. די"ל דוקא בש"ל מקילינן שאמ"ט רק בהפך. מדאית בה גם קולא אחריתא. דמטמא רק בנגע שהוא בא' מד' מראות. תאמר בשע"צ שחמור שמטמא בנתק שנסגר בכל מראה שיש בו. ור"ש מהקישא דנגע הנתק יליף. דמה נגע אין שערו מטמא רק הפוך. ה"נ בנתק. ור"י ס"ל דאצטריך להקישא שיהא שיעור הנתק כגריס כבשאר נגע. ואני העני בדעת לא זכיתי להבין. דוכי בשאר נגעים גריס כתיב והרי הלמ"מ הוא. וככל שיעורין שבתורה [רמב"ם פ"א מטו"צ ה"ח]. וא"כ וכי ס"ד שנא הי' הלממ"ס רק אבהרת ולא אנתק. ומ"ש זו מזו. והרי כל השיעורין הלממ"ס הן [כעירובין ד"ד א']. ואי נמי נימא דמבנין אב דצרעת גמיר לכולהו נגעים שצריכים להיות גדולים כגריס [כרמב"ם וכתוי"ט רפ"ו]. וכל הי"ג מדות הלממ"ס הן. א"כ נתק נמי ול"ל הקישא. וגם ר"ש לא היה צריך כלל לההיקש דאי משום הפרכא דפריך ר"י בת"כ. י"ל דר"ש לא חש להפירכא ההיא. כיון דעכ"פ בהש"ל עצמו לא אשכחן קולא אחריתא. מיהו מצינו בדוכתי טובא במשנה שהביא רבינו הקדוש רק התחלת המו"מ שבין התנאים. וכלעיל [פ"ז מ"ד]. וכ"כ אשכחן נמי בפ"ק דברכות בס"פ שם דקאמר ראב"י דבן זומא נצח לחכמים בחיוב הזכרת יציאת מצרים בלילות. מדכתיב כל ימי חייך. וקאמר דחכמים השיבו לו. דכל אתא לרבויי ימות המשיח. ותמוה א"כ היכי קאמר שנצחם. וע"כ צ"ל שלא חש רבי להביא תו תשובת בן זומא להם. דאפ"ה פשטותא דקרא משמע טפי דלאתויי לילות קאמר [ועי"ש בתוי"ט שם]: ומה שהקשה התוי"ט הכא הרי אין היקש למחצה כבר כ' תוס' [יבמות פ"ו א' ד"ה אף] דבלא מסתבר ל"א כן:
+
+
+###### Boaz on Mishnah Negaim 10:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:2)
+
+
+כך כ' הר"ש. ול"מ הי' נ"ל דאפשר דגם לר"ש אצטריך. דאע"ג דס"ל דשע"צ שקדם לנתק מציל היינו רק כשב' השערות שקדמו הן ממין מראה א'. ואל תתמה דהרי גם להרמב"ם מצרכינן לחלק כן באמת. [וכמ"ש במראה כהן סי' כ' וע"ש]: אולם מדברי רבינו הר"ש נלמד עוד דמה"ט לא פי' התנא דאיירי בשע"צ שקדם להנתק. משום שגם בשע"צ שמאוחר לנתק. שהוא סי' טומאה לכ"ע. אפ"ה אצטריך לאשמעינן. דסד"א דכיון שהוא רק א'. שפיר תצטרף להשער שחור דהרי שע"צ יחידי אינו סי' טומאה קמ"ל:
+
+
+###### Boaz on Mishnah Negaim 10:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:3)
+
+
+ועי' במ"ש בס"ד במראה כהן [סי' כ'] שמהרמב"ם לא משמע כן. וא"כ צ"ל דמדנקט לבנה וצהובה. ולא נקט לרבותא טפי דאפילו א' שחור וא' לבן אמ"צ. אע"כ דבעי לאשמעינן דאע"ג דאינן מצילין עכ"פ אמ"ט. ולפיכך שפיר נקט צהוב ולבן לרבותא דאף ע"ג דשניהן אינן סי' טהרה. אפ"ה אינן מטמאין. ומדנקט שאינן מצילין ממילא ש"מ דעכ"פ אינן מצטרף לטמא. דאל"כ לאשמעינן רבותא טפי שמטמאין:
+
+
+###### Boaz on Mishnah Negaim 10:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:4)
+
+
+ואפי' לפמ"ש לעיל [פ"ד סי' פ"א] דשער לבן שנולד עם הבהרת יחד טמא. ואילה"ק כיון דר"ש יליף שע"צ בק"ו מש"ל א"כ מ"ש בש"ל שנולד עם בהרת יחד כ"ע מודו שהוא טמא. ובש"צ שנולד עם הנתק ביחד נימא שהוא טהור י"ל דהא דקאמרי' התם טמא היינו רק לרבנן דפליגי התם אדר"ש. אבל לר"ש דס"ל הכא דטהור. י"ל דס"ל גם התם באמת שהוא טהור. א"נ י"ל דהא דקאמר הכא במ"ב אינו הפוך. היינו שאינו וודאי הפוך. רק מסופק אם הוא הפוך או לא ואפ"ה מטהר ר"ש. וכר' יהושע בספק ש"ל קדם [לעיל ספ"ד]. ובמשנתנו קמ"ל תו רבותא אליבא דר' יהודא. דאפילו שע"צ קדים. אפ"ה לר"י טמא:
+
+
+###### Boaz on Mishnah Negaim 10:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:5)
+
+
+ונ"ל דר"ש מיירי בנשר השע"צ הראשון. דאל"כ גם כשנולד שע"צ חדש או פשה נשאר בטהרתו. דהרי ר"ש ס"ל [לעיל מ"ד] דכל שאינו סי' טומ' בנתק. הוא בו סי' טהרה. ומתורץ בזה קו' רב"א. ואפשר לחלק עוד. דדוקא התם כשלא הי' בשע"צ זה טומאה מעולם. אמרינן שהוא סי' טהרה. אבל הכא שכבר הי' בשע"צ זה סיט"ו. רק שנתבטל אח"כ טומאתו. ואע"ג שבתוספתא קתני סתמא דגם בכה"ג הוא סי' טהרה. אפשר דמדלא נקט ר"ש במתניתין דלעיל [מ"ד] רבותא טפי דאפילו כשהי' השע"צ סיט"ו. אפ"ה כשנתבטל אח"כ טומאתו יהי' סי' טהרה. ש"מ דהאי דתוספתא תנא אחר הוא דמיקל טפי מר"ש. אולם עוד תמה רבינו הנ"ל דהיכא אשכחן כה"ג. דלתני תחלה מה שאמר חד מ"ד אליבא דר"ש. והדר נתני מ"ש ר"ש בעצמו סתמא ולהכי גרס ר"ש מקמי ר"ש בן יהודה ויהי' א"כ הדברים מסודרים טפי. דת"ק ס"ל. דאף שהלך השער שחור ונשאר השע"צ. אפ"ה נשאר בטהרתו. אבל כשנולד לו שע"צ אח"כ טמא. ור"ש ס"ל דהשע"צ שנטהר פ"א הוא סי' טהרה. אפילו כשנולד אח"כ שע"צ חדש. ור"ש בן יהודא מוסיף טפי משום ר"ש. דאפילו נשר השע"צ שנטהר ונולד שע"צ חדש אפ"ה טהור. ומה נמלצו אמרי נועם ודפח"ח:
+
+
+###### Boaz on Mishnah Negaim 10:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:6)
+
+
+ומדנקט במשנתנו שאינו ראוי לגדל שער. מזה הוכיח הר"ש שזהו החילוק שבין קרחת לנתק. ואולם כבר כתבנו בס"ד במראה כהן סי' ח' מה שיש לתמוה על זה. אלא התנא הודיענו שכשיש בהרת בראשו במקום שהי' לו מכה שאין ראוי לגדל שער. זהו טומאת קרחת וגבחת דקרא. אבל לא רצה להשמיענו דמניעת האפשריות שיגדל שער באותו מקום יהי' סי' ואות לכהן שהוא קרחת ולא נתק. דהאיך יהי' הכהן יכול לידע עתידות אם יגדל שם שער או לא. ואפשר דכוונת הר"ש דידיעת מניעת אפשרית גידול השער ידועות הן. וכגון שנשרו השערות מחמת זקנה או חולי. או ע"י אכילת וסיכת נשם. או שהי' לו בראשו מכה ונצלקה. וכשיאמרו להכהן שהי' סיבה זו או זו בהמנוגע. ידע שזהו קרחת דקרא. אבל כשינשרו השערות מחמת חולי שבעור בזה יכיר הכהן שהוא נתק דקרא:
+
+
+
+## Chapter 11
+
+###### Boaz on Mishnah Negaim 11:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:1)
+
+
+וא"ת מה אריא שקנה מעכומ"ז. הרי גם בקנה מישראל. ואפילו לא קנה כלל אלא הרי הוא של עצמו. כל שלא חרץ הכהן עדיין משפט הנגע. יראה השתא בתחלה. י"ל דלאו הקולא קמ"ל. דהיינו דאף שפשה ביני ביני יותר ממה שהיתה ביד העכו"ם. אפ"ה יראה כאלו השתא נולד ואינו מחליטו. אלא החומרא קמ"ל. מדסד"א דלהוי כנגעי אדם שנולדו בזמן פטור דטהור גם בזמן חיוב. להכי קמ"ל דבבגד שאני שגם ביד נכרי הי' הבגד עצמו מצ"ע ראוי להטמא כנגע לולא ששייך לעכו"ם. ולהכי כשבא השתא ליד ישראל. רק הימים הראשונים יפלו. ונדון מחדש:
+
+
+###### Boaz on Mishnah Negaim 11:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:2)
+
+
+אמנם ההיכר בין פשתן לקנבוס אף כשהן חוטין כמעט דומין זל"ז. אפ"ה משונה קנבוס מפשתן בו' דברים. (א) בתמונת גרעין הזרע. שזרע פשתן הוא בגדלו רק כגרעין דוחן. ורק שהדוחן עגול וזרע הפשתן הוא ארוך קצת. יותר מדוחן. ויש לו עוקץ מזה ומזה בב' קצוותי' משא"כ זרע הקנבוס הוא גס וגדול יותר מזרע פשתן וכל גרעין זרע שלו הוא בעל ג' יזויות כתמונת ערמון ובוך עקקען: (ב) בתמונת הצמח שתמונת צמח הפשתן הוא בד דק ארוך. ובהבד הזה גדלים זוג זוג עלים קטנים כגודל שעורה קטנה בכל אורך הבד. משא"כ צמח הקנבוס הוא בד עב וחזק יותר מבד של פשתן. ובכל אורך הבד גדלים ענפים קטנים. ובראש כל ענף גדלים ג' עלים גדולים משוכים כעלי ערבה. ורק שעלי הקנבוס קצרים בארכן מעלי ערבה. (ג) בחוזק החוטין הנטווים מהן. חוטי הקנבוס אינן מתנתקין כ"כ מהר כחוטי פשתן. (ד) השערות שמהן נטוו החוטין כשהן של קנבוס הם ארוכים טפי וחזקין טפי מאותן של חוטי הפשתן. (ה) כשידליקו החוט הנטווה. אם הוא של פשתן יכבה מהר בעוד שהחוט הקנבוס הולך ודולק וזה מחמת שמנונית יתירה שטמון בגדולו [ועי' בי"ד ססי' ש"ב]. (ו) אולם בש"ס ורש"י [זבחים י"ח ב'] נזכר עוד סי' שבין פשתן לקנבוס. באופן הצמח מהגרעין. שבפשתן מכל גרעין עולה בד א' משא"כ בקנבוס עולה מכל גרעין כמה בדים. ובש"ס [יומא ע"א ב'] דברי רש"י שם משובשים וכמדומה שכצ"ל בד בד. הוא הפשתן שאין לבדיו ענפים אלא עלין וכו'. והפשתן אינו בא רק מהבד וכו' והיינו האופן הב' שזכרנו למעלה. אלא שרש"י פי' דמה"ט נקרא בד בד.
+
+
+###### Boaz on Mishnah Negaim 11:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:3)
+
+
+והא דלא סגי בהיקש א' ונימא אין היקש למחצה [ככריתות כ"ב ב']. וגם בל"ז הוי סגי למילף שיהא לבן כפשתן שהוא לבן בטבע. ול"ל ב' היקשים. י"ל דאי בהיקש א' הוה מוקמינן לי' למסתבר דהיינו רק למעוטי הצבועים בידי אדם. וכעורות לר"ש והרי היכא דמסתבר לחלק ביניהן לא אמרינן אין היקש למחצה [כתוס' יבמות דפ"ו א' ד"ה אף]:
+
+
+###### Boaz on Mishnah Negaim 11:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:4)
+
+
+וא"ת מ"ש בבהרת באדם דלא פליג ר"י בנשתנה ממראה פסול נמראה פסול אחרת שיהא נידון כנגע חדש. אלא הרי הוא כמו שהי' [כדלעיל פ"ד מ"ז]. י"ל התם שאני דמדשניהן מין לובן. כמין א' ממש יחשב. משא"כ הכא אע"ג דב' מיני מראות מצטרפות. אפ"ה כשנשתנה א' מהן למראה חבירו. אינה היא היא:
+
+
+###### Boaz on Mishnah Negaim 11:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:5)
+
+
+ולכאורה הי' נראה דמה דקאמר במתניתין חזר נגע להבגד. דמדנקט סתמא. משמע בין לבגד ראשון או שני. דאף בבגד ב' שייך לשון חזרה משום המטלית שמחובר בו. דקמ"ל דדינו כאילו חזרה בו הנגע. וא"כ מי ומה יכריחנו לומר דרק בבגד הראשון מיירי. אלא דא"כ דגם בחזר נגע לבגד הב' מיירי. ק' האיך לא אשתמיט תנא להשמיענו דין ב' הבגדים. מדאין דינם פשוט כל כך. דבאמת בנראה הנגע בבנד הב' דיינינן להנגע שבבגד השני לענין הבגד שני עצמו כנגע חדש ויסגר. ולענין המטלית שבו דיינינן כאלו הנגע בו וישרף. וכמפורש בת"כ שהביא הר"ש והתויו"ט. והבגד הראשון. אע"ג שהמטלית שנחתך ממנו נשרף. היינו מדמחובר למקום המנוגע בבגד הב' [וגם זה שיהי' המטלית נשרף. חידוש הוא. דהיל"ל ממ"נ אי שדית להמטלית לבגד הראשון הרי הוא טהור לגמרי. ואי תשדיי' לבגד השני. הרי גם הוא אינו נשרף רק נסגר]. אבל הבגד הראשון שאין לו שום שייכות וזקוק עם הבגד הב' ולא חשבינן ליה כאילו חזר הנגע להמטלית עצמו אלא נשאר בטהרתו. והרי ב' דינים אלו אינם פשוטים כל כך. ושפיר סד"א דדיינין להבגד השני כאלו הוא גוף המטלית שמחובר בו דהרי חשבינן נגע שבו כאילו הוא במטלית. לענין שרפת המטלית. וא"כ יהי' נמי דין הבגד הב' כהמטלית לשרפו עמו. דהאיך יסבב נגע א' ב' דינין חלוקין לשרוף חלק א' ולסגור חלק אחר וכ"כ דין הבגד הראשון אינו פשוט כ"כ שישאר בטהרתו כשנראה הנגע בבגד הב' דהרי ודאי סד"א דכיון דלענין המטלית חשבינן הנגע שבבגד הב' כאילו חזרה נגע להמטלית. ה"נ לענין דין בגד הרחשון. ישרף גם הוא אע"כ דמשנתנו רק בחזר הנגע לבגד הראשון מיירי ובכה"ג דין ב' הבגדים פשוט. ולא אצטריך להו תנא לאשמעינן:
+
+
+###### Boaz on Mishnah Negaim 11:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:6)
+
+
+אולם הר"ש והר"ב העתיקו ברישא בחזר נגע להבגד דמציל המטלית. ונ"ל דאילה"ק לפ"ז כיון דאין המטלית מחובר להבגד המנוגע. מה הצלה שייך בו: י"ל דמלת מציל לא קאי על האדם רק על הבגד הב' או דקאי על חיבור שבבגד הב'. החיבור בזה מציל המטלית מלשרפו עם הבגד הא'. וא"ת א"כ בסיפא כשחזר הנגע להמטלית. אמאי בגד הראשון ישרף. דאם ברישא בחזר נגע להבגד. לא משך הבגד הראשון את המטלית הקטן להשרף עמו. האיך בסיפא כשחזר נגע למטלית ימשוך המטלית הקטן את הבגד להשרף עמו. י"ל דשאני רישא דלהכי לא משך עיקר הבגד את המטלית. משום דנתחבר השתא המטלית לבגד טהור. ולא נראה השתא שום ריעותא בהמטלית. ובהבגד שנתחבר בו. להכי אמרינן דנתבטל כל זיקת הטומ' מהמטלית משעה שחתכו מהבגד הראשון. אבל בסיפא שחזרה נגע להמטלית הרי עי"ז איתרע המטלית לפנינו ואגלאי מלתא למפרע דאתגלי בהחתיכה דמעיקרא ועדיין יש להמטלית שייכות עם הבגד הראשון ולא נתבטל זקוקם עי"ז ע"י שחיבר המטלית לבגד הב'. ולפיכך הו"ל הבגד הא' והמטלית. כבגד מוסגר שחלקו לשנים. דודאי בכל חלק שתחזור הנגע. ישרף השני עמו:
+
+
+###### Boaz on Mishnah Negaim 11:7
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:7)
+
+
+ולכאורה קשה מ"ש פספסים צבועים ולבנים מאילו עשוי הבגד מעורות הים שחיבר לו חוט או משיחה דכולו מטמא בנגע כלעיל סי' י"א. וכ"ש הכא דכולו עכ"פ ממין המקט"ו נגעים. וגם כולו מגוף א'. והול"ל דכולו גם במקום הצבוע מקט"ו נגעים. ועוד יש כמה דקדוקים בכל מיני תערובות שבפרקין. אשר בהן לא ראי זה כראי זה. וכאן הבן שואל מ"ש תערובות זה מתערובות זה. ונ"ל דכך הצעת הדברים. דה' מיני תערובות יש שנזכרו בפרקין: (א) עורות הים שחיבר לו קצת ממין המקט"ו ואפילו גם הדבר ההוא אמקט"ו נגעים. נמצא שאילו היה כל א' לבד לא היה שום א' מהן מקט"ו נגעים כגון שחיבר חוט קנבוס שהוא דבר הגדל בארי אל עורות הים. שכל א' מהן אמקט"ו נגעים. אפ"ה במחוברין יחד גזרת הכתוב הוא שכל א' מקט"ו נגעים [כרתוי"ט מ"א]. כך היה נ"ל דמדל"ק חיבר לו מן המקט"ו נגעים. משמע כל הגדל מהארץ ואפילו קנבוס. ואפשר דה"ה צמר גמלים ומשי וכדומה. וכמ"ש הרמב"ם בפי' המשניות כאן דאף צמר נקרא גדולו מן הארץ דכל בע"ח חי מהארץ. וא"כ ה"ה צמר גמלים ועזים ותולעת המשי כולן גדלים מגדולי ארץ. אולם הרמב"ם [פ"ג מצרעת ה"ה] סופר ומונה רק צמר ופשתן ועור בהמה וחיה המעובדין. ובהלכות כלים [פ"א ה"ב] כתב כלשון המשנה [כלים פי"ז] וכלשון משנתנו כאן אע"ג דהכא והתם חדא ילפותא הוא]. (ב) מין המקט"ו נגע שעירבו עם מין שאמקט"ו נגע. כגון שטרף צמר רחלים עם צמר גמלים. או קנבוס ופשתן יחדו. אז אולינן בת"ר ואידך בטל ברוב [מ"ב]. (ג) אבל כשאינן מעורבין. אלא השתי ממין חיוב והערב ממין פטור. או איפכא. אמ"ט כלל בנגעים. אפילו כשהערב שהוא רב מהשתי. הוא ממין החיוב [תוספתא וכלעיל סימן ז']. ונ"ל טעם הדבר. דכיון דאין ב' המינין מעורבים לא שייך שיתבטלו זה בזה. וא"כ נקודת הפטור שבשתי או שבערב מפסיק בין שיעור הגריס של הנגע בחוטי מין החיוב. וכל שאין כגריס נגע ביחד אמ"צ [כלעיל פ"ו מ"א]. ואע"ג שבבגד אפילו פשיון רחוק מצטרף כסימן ע'. אפילו הכי האום צריך שיהיה כגריס בלי הפסק. (ד) שתי צבוע וערב לבן. או איפכא. הכל הולך אחר הנראה. ואין משגיחין על הרוב. דחזותא חשיבא טפי מהרוב. משום שכל בגד נקרא רק על שם הנראה בהבגד. אולם כששניהן נראין נ"ל דאמ"ט כלל בנגעים. ומטעם הנ"ל [סי' ג'] שהנקודות הצבועות מפסיקין בין שיעור הגריס שבלבן. (ה) בגד שיש בו מקומות צבועות ומקומות לבנות הרי גם בכה"ג. מדאין מעורב החיוב בהפטור לא שייך גבי' ביטול. דהרי כל א' ניכר לעצמו ובכל כה"ג לא שייך ביטול [כי"ד רסי' ק"ט] ולכן הצבועים אמ"ט בנגעים. רק הלבן שבו. דלא דמי לדלעיל (סי' א') דכולו מטמא בנגעים. דהתם שאני דרביי' קרא וכדאמרן. וא"ת נילף מינה. חידוש הוא. דהרי כל א' לבד אמ"ט בנגעים. וכשהן מחוברים יטמאו. ודמיא הא לבו"ח [פסחים מ"ד ב'] דאמרינן דחידוש הוא ומחידוש לא ילפינן:
+
+
+###### Boaz on Mishnah Negaim 11:8
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:8)
+
+
+והא דאמרי' [פסחים ס"ה ב'] שר"א אמר הדין שהזא' דוחה השבת. ופלפל הרבה בזה עם ר"ע עד שלבסוף א"ל דיליף לה מק"ו. והרי ק"ו ידוע שאדם דן אותו מעצמו [כרש"י סוכה ל"א א']. י"ל שדוקא דין לא אמר אם לא שמעו מרבותיו אבל התם מקובל היה מרבותיו שהזא' דוחה השבת. והוא רק פשפש ומצא רק טעם הדין שקבלו כך. ולפי' השני שהבאנו ביכין סי' נ'. צ"ל דהתם גם הק"ו היה מקובל מרבותיו רק שלא אמרו לר"ע עד לבסוף. ור"ע וחביריו רבו עליו ופרכוהו:
+
+
+###### Boaz on Mishnah Negaim 11:9
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:9](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:9)
+
+
+ונ"ל דגם התלמידים וכל שכן ר"א רבם כולם כבר ידעו טעם פשוט כזה שלפיכך צריך הסגר שמא יעמוד בעיניו ב' שבועות. ואפילו הכי ר"א גם טעם הדין לא רצה לומר מדלא קבלו מרבו. ולהתלמידים היה נראה דוחק לאוקמה סגירה דקרא משום חשש זה. מדכתיב בתר סגירה ראשונה ואם פשה תפשה. משמע דוקא בשאפשר שיפשה בתר סגירה ראשונה. דהרי קיי"ל בעינן קרא כדכתיב [כסנהדרין מ"ה ב']. עד דאתא איהו וקאמר שבקי' לקרא דאיהו דחק ומוקי אנפשי' [כפסחים נ"ט ב'] דמדמקובל ביד חכמים שצריך הסגר. על כרחך רק מחשש זה הוא. ובכה"ג לא בעינן כולה קרא כדכתיב. מדאפשר לקיים מקצתו [ועיין תוס' כתובות מ"ד א' ד"ה אין]:
+
+
+###### Boaz on Mishnah Negaim 11:10
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:10](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:10)
+
+
+ונ"ל עוד דמ"ש בתוספתא דסדין פושט קמטיו ורואין נגעו. וכ"כ גם הרמב"ם [פי"ג מטו"צ ה"ז]. ע"כ צ"ל דזהו דוקא בסדין. מדרגילין לפתוח קמטיו. משא"כ קמטי כלי עור דמשנתנו אין רגילין לפתוח קמטם. תדע דאם היו רגילין לפתוח הקמטים לא הי' נחשב ביניהם ביהס"ת וככיס שנצות [כלים פכ"ו מ"ב] דרק בנפשט טהור:
+
+
+###### Boaz on Mishnah Negaim 11:11
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:11](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:11)
+
+
+ונ"ל דעכ"פ גם בבגד נגע חדש הוה. וזהו שאמרה תורה בבגדים בקרחתו או בגבחתו כמו גבי ראש אדם. מלבד פי' חז"ל הנ"ל סי' ע' רצה להודיענו ג"כ ששייך נגע בבגד בין בצד פניו ובין בצד אחוריו. וכן פי' הראב"ע בשם הגאון רבינו סעדי' דקרחתו וגבחתו האמור באדם ובבגדים פירוש שניהן שוה. ועוד נ"ל דגם בעור דמחשב בכה"ג פשיון. עכ"פ דינו כפשיון רחוק וצריך כגריס [כלעיל מ"ד]. דלא מסתבר להרחיק כל כך דין העור מהבגד. אלא שבשניהן צריך כגריס. אלא שבבגד נידון כנגע חדש ובעור הו"ל פסיון: חדש. ובעור הו"ל פשיון:
+
+
+###### Boaz on Mishnah Negaim 11:12
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:12](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:12)
+
+
+כך פירשתי לדעת הר"ש והרא"ש והר"ב. ודו"ק. וא"ת הרי אמרינן [כלים פכ"ח מ"ח]. דבגדי עניים אע"ג שאין בהם גע"ג אצבעות הרי אלו טמאים. ופי' שם הר"ש בשם התוספתא דמיירי שבלתה למטלניות קטנות שאין בכל א' מהן גע"ג אצבעות. ומעורות יחד בשפתותיהן. נ"ל דהתם היינו רק שמקט"ו להבא. אבל הכא קאמר דעכ"פ טומאה דלשעבר נתבטלה ממנו. ואע"ג דבכל דוכתי עיולי טומאה קשיא מאפוקי טומאה [ככריתות כ"א א']. הכא שאני דאחר שנתבטל מהיות כלי שוב אחשבי' העני להתלבש בו: והרמב"ם לא הביא בחיבורו המשנה דהתם. ועי' הר"ש שם שהאריך:
+
+
+
+## Chapter 12
+
+###### Boaz on Mishnah Negaim 12:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:1)
+
+
+ורתוי"ט כתב בשם מהר"ם. דמדלא הזכירה משנתנו רבותא טפי דאפילו בת ה' זויות אמ"ט בנגעים. ש"מ דלא ס"ל לחנא כהת"כ שאמרו שם דגם בעלת ה' אמ"ט בנגעים. ותמהני מאד דהרי אמרו רבנן בכפילא בש"ס. דהיינו [בב"ב קס"ד ב'. ובנזיר ד"ח ב'] דבעלת ה' אמ"ט בנגעים. ואי נימא דממשנתנו מוכח איפכא. האיך שביק הש"ס המשנה. ונקט כברייתא. הרי איפכא הול"ל סמי ברייתא מקמי מתניתין [עירובין צ"ב א']. ותו דגם לרמב"ם [פי"ד מטו"צ] ק' לפ"ז דפסק כברייתא ולא כסתם משנה. והרי ר' יוחנן מסר כלל בידינו דבכל דיכתא הלכה כסתם משנה [יבמות מ"ב ב']. ואי משום דיוקא דרבינו מהר"ם דהו"ל להתנא למנקט רבותא טפי. נ"ל דטריגון איצטריכא ליה. והיינו לפי מ"ד בב' סוגיות הנ"ל דלהכי מצרכינן להבית ד' כותלי' משום דכתיב בהך פרשה ד' פעמים קירות דהיינו ד' כותלי'. ויש לדקדק הרי בהך פרשה כתיב עוד קרא ומראהו שפל מן הקיר. והן אמת דרש"י בנזיר תי' דלא חשיב רק מלת קירות. דהוא לישנא יתורא. מדהוה מצ"ל קיר ש"מ דלדרשה אתא. ול"מ הי' נ"ל דבאמת גם למלת קיר נתכוון הסוגיא רק מדקיי"ל [סוכה ד"ו ב' ועי' תוס' שם] דדורשין תחילות וא"כ מצרכינן חד קיר לגופא ואינך ד' לדרשא ועל כרחך מוכרח לומר כדברינו דאי נמי כרש"י הנ"ל דמלת קיר לא דייק תנא בסוגיא דהתם כלל מדאין בו יתור בלשון א"כ האיך ילפינן מהב' מלות קירות דצריך ד' כותלי'. הרי קיי"ל דדרשינן תחילות וסגי בג' כותלי' לסוכה אלא ש"מ דבאמת מצריכינן קיר לגופה. ולאפוקי כשהנגע בתקרה או ברצפה שבבית. ולהכי דרשינן ב' מלות קירות שיהי' צריך ד' כותלי'. ומיהו תינח לדידן דקיי"ל כר"ע לקמן [מ"ג] דסגי כשהנגע בכותל א'. אבל לר"א בר"ש שם דס"ל דצריך שתהי' הנגע בזוית ודריש הכי מדכתיב קיר וכתיב קירות. איזהו קיר שהוא כקירות זהו זוית [כסנהדרין ע"א א']. א"כ סד"א כיון דראבר"ש מלת קירות משמע לי' זוית. לפיכך מדכתיב ב"פ קירות. תסגי לי' בשיהיו ב' זויות להבית דהיינו בשיהי' ג' כותלי' להבית להכי אצטריך תנא לאשמעינן טריגן. דגם לראבר"ש צריך ד' כותלי'. דלבתר דגלי קרא שתהי' הנגע בזוית מדכתיב חד קירות. דרשינן אידך קירות יתירא שיצטרך מלבד הזוית שבב' כותלי'. עוד ב' כותלי'. מלבד הב' כותלי' שמהן נעשה הזוית. אבל ודאי כ"ש בעלת ה' וו' דלכ"ע לא איירי בי' קרא וכה' בתים בתפילין. וד' ברכות לברכת כהנים. דלא קיים המצוה בו כלל ולא אצטריך תנא לאשמעינן. ולא דמי לטלית בת ה' או ו' כנפות דחייבת בציצית התם רביא קרא מדכתיב אשר תכסה בה [כמנחות מ"ג ב']. ואדרבה מדאצטריך קרא לרבויי ש"מ דבשאר דוכתי אם יש יותר ממה שהזכירה התורה. אין כאן מצוה. ואין לדמות צווי תורה מצווי הדיוט דקיי"ל [כתובות דצ"ט א' וזבחים ל"ד א'] דבכה"ג מוסיף על דבריו הוה [ועי' סנהדרין ד"ד א'] ודו"ק:
+
+
+###### Boaz on Mishnah Negaim 12:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:2)
+
+
+וא"ת בין כך ובין כך מה אצטריך לאשמעינן. דמ"ש מספינה עצמה שאמ"ט בנגעים. י"ל דסד"א דדוקא בבית הבנוי תוך הספינה. שכותליו מקיפין הבית. ובטל בית לגבי ספינה. להכי קמ"ל הנך. לאשמעינן דבכל גוונא כשבנוי על המים לא מחשב ארץ אחוזתכם. ולאו דוקא ספינה דרבי' קרא שאינו מקבל שום טומאה:
+
+
+###### Boaz on Mishnah Negaim 12:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:3)
+
+
+כך כתב הר"ש והר"ב. והנה לא פירשו לנו רבותינו למה שיש אינו ראוי לנגע. והרי אבן הוא וכל אבן ראוי לנגע. והרא"ש כתב מלה יתירה וז"ל דשיש אין ראוי לבוא בו נגע. וכמדומה כוונת רבינו במלת לבוא. שאין בטבע השיש שיולד בו נגע. והרמב"ם [פי"ד מטו"צ] פי' הכוונה ביותר. וז"ל דשיש לא מיקרי אבן. ולכאורה יש לתמוה דמנ"ל לרבינו הא. והרי אדרבה אשכחנא דוכתי טובא בתנ"ך דשיש מיקרי אבן כגון אבני שיש. ונדבכין דאבן גלל. וי"ל דרק אבן שיש מקרי ולא אבנים סתם. וכיון דהקפידה תורה וכתבה אבנים בלי שם לווי להכי דרשינן כמו באזוב ולא באזוב כוחלי ולא באזוב מדברי ולא באזוב שיש לו שם לווי [כסוכה י"ג א']. ה"נ דרשינן אבנים ולא אבני שיש. וא"ת בל"ז כיון דכל הכותל מחופה בשיש הרי אינו ראוי לנגע. דהרי קיי"ל כר"ע דצריך שתהיה הנגע על ב' אבנים שבכותל [וכמ"ג]. וי"ל דמי לא מצי מיירי אף שהכותל מחופה כולה בכמה טבלאות של שיש. אבל ק' מחופה בסלע ל"ל. הרי אפילו הי' מחופה באבן א' שתלוש וחברו שם ג"כ אמ"ט. ואי"ל דדוקא באותה כותל שהנגע בה צריך ב' אבנים. אבל בשאר הג' כתלים סגי בשיהי' בכ"א אבן א' שהוא ממין הראוי לטמא בנגעים. ליתא. דהרי קיי"ל כר"ע [במ"ג] דמצריך ח' אבנים דהיינו ב' אבנים לכל כותל. ודוחק לומר דמיירי שיש שם ב' סלעים. וסלע דנקט הוא לאו דוקא. אלא נ"ל דוודאי מיירי שיש בהכותל ב' אבנים ועפר ועצים כראוי רק מחופה בפנים בשיש או בסלע. אלא דק"ל כיון שכן. למה כותל כזה לא תטמא בנגעים. ואי משום דבעינן שיהא הנגע בהאבנים עצמן. וכדכתיב אשר בהם הנגע. א"כ ל"ל דנקט שיש דוקא דלרמב"ם אינו אבן. ולהרא"ש מדאין בטבעו שיתהווה בו נגע. הרי אפילו במחופה בעץ או בטיט נמי. דהרי צריך שיהיה הנגע בגוף האבנים. ודוחק לומר דאין ה"נ דגם במחופה בהנך מפסיקין. רק נקט שיש אף דמקרי אבן שיש. אפ"ה מדלא מקרי אבן סתם אין בה טומאת נגעים. דהרי קתני לבנים ועפר. ותו היכי ס"ד דבמחופה בעפר שאינה גוש לא תטמא בנגעים דהרי כתיב בסוף הפרשה וטח את הבית. דאין לומר דהיינו שיטוח במקום הפצימין בין אבן לאבן. ליתא. דהרי לא הוציא מחדש. אלא ודאי שצוותה תורה שיטוח כל פני הבית בפנים. ואפ"ה אפשר שתחזור ותראה בו נגע. אע"כ מ"ש תורה אשר בהן הנגע. דהיינו שהנגע כנגד אותן האבנים. דהטיט המחובר באבנים. כגוף האבן דמי. וא"כ ה"ה במחופה בפנים בעץ ג"כ י"ל כך. ומ"ש שיש או שאר מין שמפסיק. וצ"ל דדוקא כשמפסיקין עץ או טיט והנגע בהן נגד האבנים אינן מפסיקין מדהן מהג' מינים שזכרה התורה לחלצן. להכי לא מחשבו הפסק בין הנגע להאבנים. אבל הנך ד' מינין שזכר התנא. כיון שאינן מהמינים שזכרה תורה. מחשבו הפסק. ולא קרינן בהאבנים שכנגדן אשר בהן הנגע. ולא אמרינן גבי' מין במינו אינו חוצץ. מדאינו מין אבן סתם. ואעפ"כ צ"ל דתנא ושייר. דהרי איכא נמי עצם ומתכות וסיד וכדומה שכשהבית מחופה בהן בפנים אמ"ט בנגעים:
+
+
+###### Boaz on Mishnah Negaim 12:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:4)
+
+
+ודברי הרב במחכ"ר אינן מדוקדקים. שכתב וז"ל. אלא א' מהן הי' בו עכ"ל. ותמוה דהאי א' מהן אהי קאי. אי ר"ל שא' מהכותלים היו בו כל הג' מינין הללו. הרי אפילו אם היה בכל הג' כותלים כל הג' מינין. אפ"ה כיון שבא' מהן לא היה ג"כ אמ"ט בנגעים. ואי כוונתו על המינין. שא' מהמינין הי' בהכותל. ויהי' מלת היו ט"ס אלא צ"ל היה. אפ"ה אינו נכון. דהרי אפילו היו ב' מינין בהכותל ג"כ אמ"ט. עד שיהיה בכל כותל כל הג' מינין.
+
+
+###### Boaz on Mishnah Negaim 12:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:5)
+
+
+וא"ת מ"ש מבית שקנה מעכו"ם שבו נגע. דיראה בתחלה [כמשנה א']. וה"נ אמרינן בבגד [בפי"א]. וי"ל התם גם בתחלה בזמן פטורו של הבית והבגד. אפ"ה מצ"ע היו ראויין לנגע. אלא שרשות אחרים הי' עליהן. משא"כ הכא. ומה שהקשה רתוי"ט. הרי הא דגמרינן שצריך ג' אלו. היינו רק מדכתיב את אבניו ואת עציו ואת כל עפר הבית. ומנ"ל דצריך כולהו דילמא בחד מינייהו סגי. נ"ל דא"כ תקשה נמי מדאמרה תורה ולקחתם לכם פרי עץ הדר וגו'. מנ"ל דנבעי כולהו ד'. וכ"כ איתנהו בכמה מילי של תורה. אלא זהו הפלוגתא של ר' יונתן ור' יאשי' באיש אשר יקלל את אביו ואת אמו כדאיתא בריש השואל ובכמה דוכתי בש"ס. ועיין מ"ש בס"ד בזה בפירושנו [פ"ח דב"מ סי' ד'] שהארכנו וע"ש מה שיש ליישב גם הכא. אולם מלבד זה י"ל הכא. דהרי ע"כ מלת הבית שכתב בסוף קאי אכולהו ג' מינין. ללמדנו שכל שחסר א' מג' מינין אלו לא מקרי בית. ותו הרי אחר הסגר ראשון כתיב וחלצו האבנים ושפכו העפר ולקתו אבנים אחרות. ועפר אחר יקח. וא"כ בהנך תרתי ליכא לספוקי אי בעי קרא תרווייהו. ובא זה ולמד על זה שה"ה בעצים לאו או או קאמר:
+
+
+###### Boaz on Mishnah Negaim 12:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:6)
+
+
+ונ"ל דכ"ש כלי גללים כלי אבנים כלי אדמה. ואפילו במוקף בצמ"פ. כולן נטמאו כשלא הוציאן קודם שבא הכהן בשעה שמפנה הבית. והיינו מדכתיב בפירוש ולא יטמא כל אשר בבית. ולא עדיפי הנך מחבילי עצים וקנים שנטמאו. ואע"ג דאמרינן לקמן [פי"ג מי"ב]. דצמ"פ מציל בבית המנוגע. היינו רק בהכניסו לתוך הבית אחר שהסגירו או החליטו הכהן. ובכה"ג נם חבילי עצים וקנים וכלי גללים וכו' לא נטמאו. אבל כשהיו בתוך הבית בשעה שראה הכהן הנגע בתחלה להסגירו גזה"כ הוא שכל מה שהוא תוך הבית יטמא:
+
+
+###### Boaz on Mishnah Negaim 12:7
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:7)
+
+
+ונ"ל דאם אין ט"ס בהת"כ שהביא רתוי"ט שכתב דג' תחת ב' רשאי להניח. על כרחך צ"ל דדוקא אחר שחלץ הב'. רשאי להניח במקומן ג' או יותר. אבל לאחר שחלץ א' מהב' אסור להניח ב' תחת הא' שחלץ. עד שיחלוץ גם השני. אז מותר להניח ג' חחת הב' שחלץ. א"נ י"ל דלמשנתנו דוקא כשמניח האבן האמצעי בין ב' החיצונות יהי' מונח קצת מהאבן האמצעי על קצת המקום שהי' מונח האבן האחת שנטל. וקצת השני של אבן האמצעי. יהי' מונח על קצת המקום שהי' מונח האבן השני שנטל זה מותר. אבל בשמניח ב' אבנים במקום אבן א' שנטל. ואבן השלישי הניח תחת האבן הב' שנטל זה אסור.
+
+
+
+## Chapter 13
+
+###### Boaz on Mishnah Negaim 13:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:1)
+
+
+ורתי"ט אסברה לה דאחליצה קאי. מדלא תנא נותץ רק נוטל. ול"מ הי' נ"ל דאין זה ראי'. די"ל דמש"ה נקט נוטל מדקאי אתרווייהו. אחליצה ונתיצה. דבשניהן שייך שפיר לשון נוטל. ותו דמסתבר דכמו דלת"ק שלא הוכיר פתין כלל. ומחלק רק בהאבן שבזוית בין חליצה לנתיצה. והרי מזה משמע וודאי דס"ל דבפתין אין חילוק בין חליצה לנתיצה. דלעולם נוטל רק את שלו. ה"נ ר"א שלא הזכיר החילוק בין חליצה לנתיצה. ומחלק תחת זה בין ראש לפתין. אמרינן נמי דלדידי' שוב אין חילוק בין חליצה לנתיצה דבשניהן רק בראש נוטל כולו. אבל בפתין מניח את של חבירו. והיינו מדדרש לוחלצו דקרא רק אראש. וכ"ש בנתיצה ששניהן ינתצו הראש. ודרש גם קרא דקאמר ונתץ את אבניו. לענין פתין. דרק אותן ששייכים להבית המנוגע ינתץ. וכ"ש בחליצה שלא התפשטה עדיין כ"כ הטומאה אפילו בבית המנוגע בעצמו. מסתבר מה"ט לומר דבפתין אינו חולץ רק אותן שהן בבית המנוגע. ולא אותן שהן בבית חבירו:
+
+
+###### Boaz on Mishnah Negaim 13:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:2)
+
+
+ומה שתמה רמל"מ [פט"ו מטו"צ ה"ג]. דמנ"ל דמטמא במגע בפנים. הרי לא כתיב רק והבא אל הבית. נ"ל דהיינו טעמא מדאתקיש למת [וכמ"ש הר"ש סוף משנה ג']:
+
+
+###### Boaz on Mishnah Negaim 13:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:3)
+
+
+ולענ"ד פשוט דה"ה בנטל האבנים תוך ימי הסגר א' או ב' ואח"כ חלץ וקצה וטח אחר הסגר ואח"כ חזרה נגע להבית. נמי דינא הכי. וכן משמע סתמא דמתניתין וגם מהרמב"ם [פט"ו מטו"צ] רק דהר"ש והרא"ש והר"ב נקטו דמתניתין מיירי שנטלן אחר שקצה וטח. מדקאמר במתניתין חזר נגע לבית. דמשמע שנטלן לאחר שקצה וטח. דמשמע שאחר שבנאן בבית האחר. לא הי' חסר רק חזרה. ורבותא קמ"נ תנא. אע"ג שלא נטלן עד אחר שקצה וטח. דבשעה שנטלן כבר הוסרו האבנים המנוגעים מהבית. אפ"ה מחשבו האבנים שנטל זקוקים לטומא'. ולפיכך בחזרה נגע להבית נטמאו גם הם: ונ"ל עוד פשוט. דה"ה בנטל מבית המוסגר עצים ועפר ובנאן בבית אחר. וחזרה נגע להבית הראשון הר"ז מקעקע העפר והעצים שבנה מהבית השני. רק תנא אבנים משום סיפא. מדבעי למתני בסיפא חזרה נגע להאבנים. והרי בעפר ועצים א"א שיחזור בהן נגע. דהנגע צריך שיוולד בהאבנים עצמן [כפי"ב מ"ג]. ואף לבתר מה שכתבנו שם דסגי בשהנגע היא על הטיט שכנגד אבנים. עכ"פ אם העפר הוא מבית הראשון. ונולד בו נגע נגד אבני בית השני. לא שייך בו לשון חזרה. מדלא אתיילד ריעותא לבית הראשון כלל. מדעיקר הנגע בהאבנים תליא. ורק מדמחובר הטיט בהאבן מחשב הנגע שבו כאילו נולד בהאבנים עצמן ולהכי מדנקט בסיפא אבנים נקט גם ברישא הכי: ומה"ט נ"ל נמי דנקט במשנתנו אבנים לשון רבים. ג"כ משום סיפא נקט הכי. מדבעי למנקט חזרה נגע להאבנים והרי כל חזרה בבתים הוא בב' גריסין [כספי"ב]. והב' גריסין צריכין שיהיו על ב' אבנים [כפי"ב מ"ג]: והא דלא קאמר נותץ את האבנים. היינו משום דגם בית מנוגע בעצמו א"צ לכתת ולשבר האבנים והעצים. עד אשר דק לעפר. אלא שמהרס הבנין כולו. ומנתק כל חלקיו זה מזה. וכמ"ש הרמב"ן [ויקרא י"א פל"ה]. דמלת נתוץ אינו לשון כתיתה. כמו שרגילין קצת לפתרו צערשטאססען. וזה טעות אלא יפה תרגם החכם איינרייססען. דהיינו הריסת הבנין כולו וכמ"ש הרמב"ן. וכן מוכח לע"ד דהרי בתנור וכיריים נמי כתיב יחוץ. ואפ"ה אמרינן [כלים פ"ה מ"ז] דסגי בשחולקו לג'. אלמא דנתיצה רק לשון הירוס משמע. וא"כ ה"נ הכא ולפיכך באותן האבנים שלקח מהבית השני לא שייך לשון נתיצה. רק שייך בהם לשון חליצה. ועוד נראה פשוט דכשבולט כזית מאבנים הננו לחלול הבית השני נטמא כל אשר בבית השני כשחזרה הנגע להבית הראשון. אבל כשלא חזרה. הרי גם בבית הראשון טהור. ואיך יטמאו האבנים שנטל משם בעוד הנגע שם. דדוקא האבנים שבהן הנגע שחלצן מהמוסגר. מטמאין הבית שנכנסו בו [וכלעיל סימן כ"ב] אע"ג שלא חזרה הנגע להבית. אבל לא שאר אבני בית המוסגר:
+
+
+###### Boaz on Mishnah Negaim 13:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:4)
+
+
+והרא"ש כ' שלשון מסך לא משמע דמיירי בבית תוך בית. וגם נתקשה דא"כ מ"ט דראב"ע דמטהר הבית החיצון. הרי ודאי האהיל על האבנים הטמאים: ולהכי פי' דמתניתין מיירי שגג הבית הטהור או האילן. מאהילין על המקצת שמבית המנוגע. באופן שאין מאהילין על האבנים המנוגעים בעצמן. ובהא פליגי דלראב"ע כיון שהאבן המנוגע בעצמו אינו תחת אהל הטהור. להכי נשאר האהל בטהרתו. ולר"א כל אבני הבית מטמאים בביאה: וזה תמוה דהרי בית המנוגע ודאי גם מוחלט משמע. וכ"כ הרמב"ם [פט"ז מטו"צ] בפירוש. דמתניתין מיירי בין במוסגר ובין במוחלט. וא"כ בהרי במוחלט ודאי כל אבני הבית שוין בטומא'. כדכתיב בתה"ק בפירוש. א"כ מ"ט דראב"ע מטהר. ואין סברא כלל לומר דדוקא לאחר שנהרסו מבנין הבית טמאתן תורה אבל בעודן מחוברין יחד בהבית. אע"ג שהבא לתוך הבית טמא. אפ"ה אין הבית מטמא להנוגע בו או מאהיל ע"ג: ליתא דהרי בפירוש אמרינן במשנה ד' דגם במחובר מטמא במגע. וכן פי' רבינו בעצמו לשם וצ"ע: לשם וצ"ע:
+
+
+###### Boaz on Mishnah Negaim 13:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:5)
+
+
+קק"ל מפסחים [ד"ג ב'] דאמרו להמבשר ששעורים נעשו יפות צא ובשר לסוסים ולחמורים: ואי"ל דעכ"פ כמו שהן חזי רק לבהמה. אבל חיטין אע"ג דבעינייהו לא חזי כ"כ לאדם. וכדאמרינן [יבמות ס"ג א'] אדם מביא לביתו חיטין חיטין כוסס. אפ"ה יש שאוכל החיטין כמו שהן. וכדאמרינן [ברכות ל"ז א'] הכוסס חיטין מברך עליהן בפה"א ואילו לא חזו כלל לאדם לא הי' מברך עליהן כלל. או לכל היותר שהכל אלמא דחזי לאדם מקרי: אפ"ה ק' דעכ"פ גם שעורים לא לבד כשהן טחונים לקמח חזי לאדם שאוכל הקמח חי כמות שהוא. דהרי מברך עליו שהכל [כברכות ל"ו א'] אלא גם גרעיני שעורים חזי לאדם [כמעשרות פ"ד מ"ה]: וי"ל דאע"ג דמעוט השעורים שבעולם נאכלים לאדם בחלקי טרגיס וטיסנא. עכ"פ רוב השעורים שבעולם נזרעין כדי להאכילן לסוסים ולחמורים:
+
+
+###### Boaz on Mishnah Negaim 13:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:6)
+
+
+ולכאורה הי' נראה דמדנקט תנא שהיו הטבעות מלובשין בידיו ש"מ דדוקא בשמלובש בהן בידיו אמרינן דמדטפלין לגבי ידיו לפיכך משדינן ידו בתר גופו שלפנים. שדינן גם להו לפנים. אבל בהיו הטבעות תוך ידו. שאינן טפולין להיד. אינן נשדין בתר הגוף לפנים. דמהכ"ת נימא כשהן בחוץ יהיו כאלו הן לפנים: אבל א"א לומר כן. דהרי בתוספתא מפורש שגם כשהן תוך ידו נדונין כלפנים ואדרבה חמירי עוד טפי מאילו לבשן. מדכשהן תוך ידו נטמאו מיד. א"כ ק' למה לא אשמעינן התנא כן לרבותא אף שאינן טפולין. אלא נ"ל דלבוש רבותא קמ"ל. דאי הוה נקט וטבעותיו בידיו סד"א דדוקא בשמלובש בהן בפנים מקילינן דלא נטמא עד שישהה כדי אכילת פרס. אבל כשידו בחוץ דוקא לחומרא. דהיינו כשהן תוך ידו שדינן להו לפנים ונטמאו מיד. אבל לקולא כגון שמלובש בהן אע"ג דמדטפלין לידים כ"ש דשדינן לפני'. עכ"פ לקולא לענין שלא יתטמאו עד שישהה לא דיינינן להו כאילו מלובש בהן. אלא נטמאו מיד. והא דנקט שהן תוך ידו. רק לרבותא נקט הכי דאע"ג דאינן טפלין ליד אפ"ה שדינן להו לפנים להכי נקט מלובש לרבותא דג"כ דינו כמלובש בהן כלפנים: אמנם ק"ל לפי דין משנתנו אמאי בפשט ב"ב ידו לחוץ ונטל העני מתוכה אמאי שניהן פטורים כריש שבת ואמאי ולהוי ידו המלאה שבחוץ כאילו היא בפנים דשדינן ידו בתר גופו וכשנטל העני מתוכה אמאי שניהם פטורים ולהוי כנוטל מבפנים ומניח בחוץ: וכ"כ ק' מסיפא התם בפשט העני את ידו לפנים ונטל בעה"ב מתוכה אמאי שניהן פטורים. נשדיי' ליד העני כאילו הוא בחוץ וכאילו נטל בעה"ב בחוץ. והכנים לפנים: י"ל דדוקא לענין דין של הכלים שבתוך היד עצמן דיינינן להו כאילו הן בפנים. אבל התם חיובא דגברא הוא משום הוצחה והכנסה והרי לא הכניס ולא הוציא כלל [ועמ"ש בס"ד פ"י דפרה סימן כ"ו] ודו"ק:
+
+
+
+## Chapter 14
+
+###### Boaz on Mishnah Negaim 14:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:1)
+
+
+ול"מ הי' נ"ל דצריך רביעית מהלמ"ס. ככל השיעורין [עירובין ד"ד א']. ורק מה שמוזהר שלא יקח יותר הוא מד"ה דגזרו כך. דכשירבה כמים. לפעמים לא יהי' ממשות הדם ניכר בהמים [כסוטה דט"ז ב'] והרי כתיב וטבל אותם בדם. וא"ת בל"ז אסור להוסיף. דאף לבתר מה דקיי"ל [כתובות דצ"ט א'] דבא"ל לשלוחו זבין לי ליתכא וזבין לי' כורא. קנה עכ"פ ליתכא ולא מיקרי מעביר על דבריו. וא"כ שפיר אצטרכו חכמים לגזור שלא יטול יותר מרביעית. דאי משום הלמ"ס. הי' רשאי להוסיף. ליתא. דסוגיא דכתובות הנ"ל ע"כ היינו רק בציווי אדם אבל בציוויו של הקב"ה כל המוסיף על דבריו ית' הו"ל כמעביר על דבריו. תדע דוכי העושה ה' ציציות בבגדו וה' פרשיות בתפילין יצא יד"ח והכתוב צווח לא תוסיף עליו. וכ"כ אמרו [מנחות פ"א מ"ב] הקומץ היתר והחסר פסול [ולא דמי כלל לנדר קטן והביא גדול יצא. [מנחות ק"ז א']: וא"כ אי הלמ"ס שיהיו המים רביעית. אם יקח טפי לא קיים המצוה כלל. ול"ל מצוה דרבנן שלא יוסיף על רביעית: י"ל דהלמ"ס הוה שלא יהי' פחות מרביעי'. כמו שאר השיעורי' שנזכרים שם. עצם כשעורה ממת. ורביעית יין לנזיר. וגרוגרת להוצאת שבת ואינך דקתני התם. דכולם היינו רק שלא יהי' פחות. כמו כן ה"נ בהרביעית מים של מצורע: אמנם הרמב"ם [פי"א מטו"צ] בפירוש כתב שכל השיעור הזה מד"ס הוא [ועי' לעיל פי"א מש"ש בס"ד בבועז סי' יא].
+
+
+###### Boaz on Mishnah Negaim 14:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:2)
+
+
+מיהו במשולחת יש פלוגתא. דלתוס' [קידושין נ"ז א'] גם היא אסורה בהנאה. ולרמב"ם [פי"א מטו"צ] משולחת מותרת: ואין לדקדק להרמב"ם מדנקט התם בקידושין ציפורי מצורע לשון רבים וכקו' תוס' שם די"ל צפרים דעלמא נקט. מיהו גם לתוס'. רק קודם ששלחה אסורה בהנאה. אבל אחר ששלחה הותרה. וכדקאמר התם בש"ס. לא אמרה תורה שלח לתקלה. ומסמיך לה נמי אקרא דכתיב כל צפור טהורה תאכלו לרבות משולחת: ואפשר דגם הרמב"ם ס"ל כן. דרק אחר שישלחה מותרת. ודלא כנראה לכאורה מרתוי"ט [בקדושין פ"ב מ"ט] דס"ל דפליגי בהא:
+
+
+###### Boaz on Mishnah Negaim 14:3
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:3)
+
+
+ואינו דוקא ביצי תולעת הידועים. רק כמ"ש הרמב"ם [פ"ג מה' פרה ה"ב] דיש שצובעין צבע זה בפואה. ויש בלבא. ויש בתולעת והתולעת הן גרגרי' אדומים. ויש בכל גרגר כמו יתוש ולהכי נקרא תולעת עכ"ל: ואולם מדכתב הרמב"ם שהן גרגרים. וגם שאר לשון רבינו שם. משמע שאין כוונתו על קארמעזין שלנו. שהן באמת ביצי תולעת ורק פשוט לפע"ד מדהותרה הרצוע' לצבוע בכל מין שירצה וכמ"ש הרמב"ם א"כ גם שלנו כשר:
+
+
+###### Boaz on Mishnah Negaim 14:4
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:4)
+
+
+אולם רתוי"ט רצה לדייק ממלת נוטל שא"צ שיהיו כולם מוכנים לפניו מקודם: ובמחכ"ר הא בורכא. דמלבד דמלת נוטל משמע טפי שא"צ לילך ולבקש אחריהן. אלא נוטל מה שמוכן לפניו כמו נטל דם הפר והניח דם השעיר [יומא פ"ה מ"ד] והרי התם שניהן הם מוכנים לפניו גם בל"ז מוכח ממשנתנו גופה דבמוכנים לפניו מיירי. דמדלא קאמר הי' מביא כלעיל. משמע טפי דכולן מוכנים לפניו ואין מחוסר רק נטילה: וכן מ"ש רתוי"ט דהרמב"ם דנקט כלישנא דמתניתין. נמי ס"ל שא"צ שיהיו מוכנים לפניו: גם בזה כבודו במקומו מונח דהרי קמן דא"א לומר כן דהרי הרמב"ם בעצמו כ' [בפי"א מטו"צ ה"ו] וז"ל. שחט ואין שם אזוב ולא עץ ארז ולא שני תולעת. הר"ז אסור. וא"כ אי נימא כרתוי"ט. דא"צ שיהיו מוכנים נפניו. א"כ ע"כ הא דכ' הרמב"ם שחט ואין שם וכו'. ה"ק הרמב"ם דאם אחר ששחטה א"א שישיג הג' מינין. הר"ז אסורה והר"ז א"א לכוון בלשון הרמב"ם. דא"כ הול"ל או או. דהיינו ואין שם אזוב או עץ וכו': אע"כ דמ"ש הרמב"ם ואין שם וכו' אקודם שחיטה קאי. ור"ל אם קודם שחיטה לא היו שם כל הג' מינים מוכנים לפניו בשעת שחיטה פסול ודו"ק:
+
+
+###### Boaz on Mishnah Negaim 14:5
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:5)
+
+
+וא"ת ק' לרמב"ם שלא חילק הכא בין נקטעו קודם שנזקק להמצוה או לא. ומ"ש מעדים שנקטעו ידן בין נקטעו קודם הגדתן או אח"כ [כפי"ד מסנהדרין]. ולא עוד אלא שבנזיר שצריך לגלח ראשו ביום מלאת ימי נזרו פסק הרמב"ם דכשהוא קרח אינו מעכב [כפ"ח מנזיר]. נ"ל דבכל חד מהנך טעמא אחרינא אית בי' דבעדים ילפינן הכי מדכתיב יד העדים. וכש"ס שם. ר"ל דוקא אם הי' להם יד בשעה שהעידו [או בשעה שנעשו עדים דהיינו שעה שראו העדות] בעינן קרא כדכתיב. אבל כשמיד בתחלה לא הי' להן יד. לא הצריכה תורה כן: אבל הכא במצורע. דלא כתיב על יד המצורע או על בהן יד המתטהר. רק סתם על בהן ידו כתיב. משמע אפילו לא הי' לו מעולם נמי בעינן קרא כדכתיב: מיהו דוקא בהנך תרתי. בעדים שעונש החוטא תלוי בידן של עדים שזה נעשה עי"ז. וכ"כ במצורע הבאת האשם לטהרתו תלוי בנתינת דמו על בהונות להכי בתרויי' אמרינן בעינן קרא כדכתיב. מדתלוי דבר שנתבטל בדבר אחר שלא נתבטל: אבל בנזיר שאין לגלוח שערו שנתבטל שום שייכות עם הבאת קרבנותיו שלא נתבטלו. לפיכך אין גלוח שערו מעכב כלל התירו. דרק באת הקרבנות מעכבות הנזיר מהיתרו משא"כ גלוח אין לו שום שייכות עם היתרו שע"י הקרבנות וכ"כ הנפת שוק ע"י הנזיר אין לו שום שייכות עם הקרבן. כיון שכבר נזרק הדם. כבר נתכפר והלך לו ואפילו נטמא השוק או נאבד קודם שהניף אין זה מעכבו מלשתות יין. ואע"ג דתגלחת מצורע נמי אין לו שייכות בקרבנו ואפ"ה מעכב. י"ל התם שאני דהתורה הקפידה שיתגלח קודם שיביא קרבנו. א"כ יש לו שייכות עם קרבנו. ושאני התם דרביי' קרא בפירוש שיעכב כמפורש בת"כ. אבל גילוח נזיר מצוה באנפי נפשה היא. והרי היא כשאר המצות דבא"א לקיימן פטור. וכאין לו רק תפלה א' מניח'. ולא אמרינן בכה"ג בעינן קרא כדכתיב. וקרא צווח וקשרתם לאות על ידך והי' לטוטפות בין עיניך. ונבעי תרתי. אלא כל חד מנייהו מצוה לבדו היא. ה"נ בהבאת קרבנו' וגלוחו של נזיר. ורק גלוח מצורע מעכב מדגלי קרא. כדיליף בת"כ [שהביא הראב"ד פי"א מטו"צ ה"ד]. מדכתיב וטהרו. כל דבר שבו [ר"ל בגופו] מעכב טהרתו. אבל גלוח נזיר אינו מעכב היתרו [כיומא ס"א ב']: ומה"ט נערה המאורסה שאין לה לזו פתח בית אב. אפ"ה נסקלת [ככתובות מ"ד א'] ולא אמרינן גבה בעינן קרא כדכתיב. מדאין תלוי סקילה עם המקום שנסקלת. שהסקילה היא לה לעונש. ועל פתח בית אב הוא לעונש לאבי'. כלומר ראו גדולי' שגדלתם [ועי' תוס' שם]: ומה"ט בעיר הנדחת שאמרה תורה ואספת כל שללה אל תוך רחובה. ואמרינן [בסנהדרין פ"י מ"ו] דבאין לה רחוב עושין לה רחוב והיינו דבעינן קרא כדכתיב. והרי הי' מסתבר דא"צ כן. דהרי שרפת השלל אינו תלוי שיהא ברחוב דוקא. י"ל התם מדעכ"פ אפשר לעשות לה רחוב. אמרינן דגם לרחוב שיעשה לה אח"כ התכוונה תורה. דהרי לא אמרה תורה להרחוב שהי' לה מקודם. ובזה נתישבו ת"ל כל קושיות של רתוי"ט בטוב טעם ודעת בעזרת חונן לאדם דעת ית':
+
+
+###### Boaz on Mishnah Negaim 14:6
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:6)
+
+
+כך מוכח בברייתא [יומא ס"א א']: מיהו לאחר שגמר ג' המתנות מתנת הראש לכו"ע אינה מעכבת כמבואר בש"ס שם: וא"ת ק' להרמב"ם [פ"ד ממחוסכ"פ ה"ב] פסק כר"ע לעיל דמתנות הראש מעכבות דקאמר אם לא נתן מתן הראש לא כיפר. והרי רבינו גופי' [פ"ה ממחוכ"פ ה"ה] פסק דמתנות הראש אינן מעכבות: ואי"ל דהא דקאמר דמחנת הראש אין מעכבות. היינו שיוכל למלאות אז החסר משמן אחר. ור"ל שאין מעכב שיהי' מתנות הראש מאותו לוג שנתן ממנו על הבהונות. אבל עכ"פ צריך ליתן שם משמן שיוסיף. ליתא דהרי נשפך קאמר. דמשמע דנשפך כולו. ואפ"ה מסיים עלה דמתן הראש אינו מעכב. משמע ודאי דאינו מעכב כלל: נ"ל דהא דקיי"ל לא כיפר היינו בשישנו כאן. אבל בשנשפך כולו. אין מעכב תו ואפ"ה נתכפר [ומתורץ בזה קושיית תוס' יומא דס"א א']: ומה שתמה שם רכ"מ על הרמב"ם. דהרי ע"כ הכא בעשירים מיירי וכדאמרן. וכיון שהרמב"ם פסק כר"י לעיל [מי"ב] דהאשם קובע. והרי הכא קבעו האשה בעשירות. והאיך יצא אח"כ בחטאת העוף דהרי אפילו נתעני ממש צריך להביא בעשירות והניח הקו' בצ"ע: ולפענד"נ דהרמב"ם ס"ל. כיון דאם אין תקנה להאי גברא אמרינן אפילו בדאורייתא כדאי הוא ר"ש לסמוך עליו בשעת הדחק [כברכות ד"ט א'] ה"נ הכא מדמת א' מהן אי נימא כר"י לא יהי' תקנה להאי אמרינן כדאי הוא ר"ש לסמוך עליו בכה"ג:
+
+
+
+---
+
 # Boaz on Mishnah Oholot
 
 בועז על משנה אהלות
@@ -52797,1059 +47737,4 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 192, License: Public Doma
 
 
 וא"ת תינח בשר עצמות מי איכא למימר אכלום. י"ל נפל דרכיך גם בעצמות איכא למימר אכלום. א"נ מדמצויין שם הנך ודאי גררוהו למקום אחר (כפסחים דף ט ע"ב). וא"ת עכ"פ וכי חולדה קטנה יחידה יכולה לאכול ולגרור נפל שלם וגדול. י"ל חולדה כעכבר רשיעא דלא די דאכלו אלא דקראו לחברייה ואכלו עמהן (ירושלמי ב"מ פ"ג ה"ה). א"נ הא דנקט דחולדה מצויה שם. לאו בחולדה יחידה מיירי. אלא שם המין נקט. ור"ל דוקא במצוין שם חולדות רבות:
-
-
-
----
-
-# Boaz on Mishnah Negaim
-
-בועז על משנה נגעים
-
-Link: [https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-Second part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, with lengthy analysis of the Mishnah’s topics.
-
-Sections: Chapter-comment
-
-Location: Mishnah/Acharonim on Mishnah/Boaz/Seder Tahorot
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 124, License: Public Domain)
-
-
-## Chapter 1
-
-###### Boaz on Mishnah Negaim 1:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:1)
-
-
-ונ"ל דמדלא קאמר כקליפת ביצה. ש"מ דאין ר"ל כלובן של קליפה החיצונה של ביצה. אלא כלובן של הקרום הדק הדבוק בקליפת הביצה בפנים:
-
-
-###### Boaz on Mishnah Negaim 1:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:2)
-
-
-ולהראב"ד פ"א מטו"צ נ"מ נמי לדינא בין ר"מ לרבנן. דס"ל לכ"ע דרק ב' אבות מצטרפין. וכ"כ כל אב עם תולדה דידי' מצטרפין. אבל התולדות. או כל אב ותולדת חבירתה אמ"צ. ולפיכך שלג וסיד. או צמר וביצה. דבב' הנך אופנים. הו"ל אב עם תולדה דידי' לכו"ע מצטרפין. הא ביצה וסיד. וצמר וסיד. והרי לכו"ע סיד הו"ל תולדה. להכי לכ"ע אמ"צ. כי פליגי בשלג וצמר. דלת"ק מצטרף. מדהו"ל ב' אבות. ולר"מ אמ"צ מדהו"ל אב ותולדת חבירתה. וכ"כ שלג וביצה. פלוגתתן איפכא. דלת"ק אמ"צ. מדהו"ל אב ותולדת חבירת'. ולר"מ מצטרף מדהו"ל ב' אבות. ותמהני להראב"ד אם אין כל הד' מראות מצטרפות א"כ מה מקשי הש"ס [שבועות ד"ו א'] מפני מה מנו חכמים ד' מראות ולא אמרו כל למעלה מקרום טמא ואצטריך לתרוצי בדוחק. והרי צריך להודיענו איזהו אב ואיזהו תולדתו:
-
-
-###### Boaz on Mishnah Negaim 1:3
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:3)
-
-
-ונ"ל דה"ה דהוה מצי למנקט דמצטרף בתחלה להסגיר. כשהי' בו נגע כגריס מב' מראות מצטרף להחשב שיעור נגע בתחלה ויסגירו. אלא דזה כבר משתמע במאי דקאמר תנא מצטרפין זע"ז. דמשמע פשוט דב' חצאי נגע שכל חצי ממראה אחרת מצטרפין להחשב כשיעור נגע ממראה א'. אבל קמ"ל דאפילו צירוף באופן ב'. דהיינו אם בסוף שבוע א' התחלפה כל הנגע למראה אחרת. והר"ז אינו צירוף ממש. רק להחשב היא היא ואפ"ה מחשב צירוף. א"נ להכי נקט צירוף להסגר בסוף שבוע א' כדי לאשמועינן הקולא והחומרא בהצירוף. ואילו הוה נקט רק הצירוף שבתחלה. לא שמעינן רק החומרא:
-
-
-###### Boaz on Mishnah Negaim 1:4
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:4)
-
-
-אבל אי"ל דקמ"ל קרא דאע"ג דכהה משלג לכקרום. אפ"ה לא חשבינן לי' כנגע חדש. ליתא. דא"כ הו"ל לקרא לאשמעינן רבותא טפי מינה. דאפילו העיז הלובן מכקרום לשלג אפ"ה פוטרו. והרי כדנקט השתא באמת אפשר למטעי ולמידק ממלת כהה. דהא אם העיז מכקרום לשלג נדונו לנגע חדש. והא דלא נקט תנא לפטור בשבוע א' כשנשתנה אז לבנינותו ונתמעטה מכגריס. הא לא צריכה למימר דפשיטא ולענין מה נימא בזה דאע"ג שנשתנה מראיתו הרי הוא כבתחלה. הרי אפילו נימא דנגע חדש הוא נפטר מדנתמעט מכגריס:
-
-
-###### Boaz on Mishnah Negaim 1:5
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:5)
-
-
-אמנם סדר משנתינו כך הוא. דבתחלה נקט תנא לפטור. דלא כדמפרש בסיפא תחילה להסגיר. היינו משום דבעי למנקט כאורחא דקרא דפתח הכתוב בטהרה תחלה [כנזיר ס"ה ב'] להכי נקט תנא נמי לפטור קודם להחליט. ולבתר תרווייהו נקט להסגיר שהוא הממוצע בין שניהן. ואח"כ מפרש תנא תחלה להסגיר. כי כך דרך התנא לפעמים לפרש בתרא תחלה [כנדרים ד"ג א']. והא דלא מפרש מיד אחריו להחליט. דהרי הוא סמוך ללהסגיר. ה"ט משום דלסגור שייך בין בתחלה ובין בסוף שבוע א'. להכי שפיר נאות למנקט סמוך לו אבתרי' לפטור דשייך בסוף שבוע ב'. ולבתר תרווייהו נקט להחליט דשייך בכל הנך ג' דלעיל. דהיינו בתחלה ובסוף שבוע א'. ובסוף שבוע ב'. ומדאיירי במוחלט. נקט נמי סמוך לו אותו מוחלט שהוחלט מדהפך כולו לבן. ומדאיירי בהפך כולו לבן להחליט נקט בסמוך לו ובסוף כולהו. הפך לבן לפטור. והא דלא נקט הך לפטור דהפך כולו לבן. גבי אינך לפטור דנקט לעיל מינה ברישא. היינו משום דרצה למנקט ההופך לבן מתוך הסגר ומתוך החלט. והרי לעיל אכתי לא הוה תני כל אופני ההחלט. אבל הכא לבתר. דאשמועינן כל אופני ההחלט. שפיר שייך למתני אח"כ כשהפך לבן מתוך איזה מוחלט שזכרנו. דטהור. א"נ להכי פלגינהו לאופני פטור מדרצה לפתוח בפטור ולסיים בפטור. כדי לפתוח בטהרה ולסיים בטהרה:
-
-
-###### Boaz on Mishnah Negaim 1:6
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:6)
-
-
-כך היא דעת הר"ש. ולפעד"נ דאפשר דס"ל לר"ח. דרק ב' אבות. או אב ותולדה דידי' או ב' תולדות מצטרפין. אבל אב ותולדת חברתה אמ"צ. וא"כ שפיר הו"ל ד' צרופין. בהרת ושאת. בהרת וסיד. שאת וקרום. וסיד וקרום:
-
-
-###### Boaz on Mishnah Negaim 1:7
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:7)
-
-
-ול"מ היה נ"ל דר' דוסא לא חשיב הנך ד' דירקרק ואדמדם דבגדים ובתים. דהיאך יכלול אותן התנא בחשבונו. והרי אכתי לא איירי בהן תנא. אלא אפיק הנך ד'. ותעייל תותייהו ד' מיני צרופין. דהיינו של עור הבשר. ושל שחין. ושל קרחת וגבחת. ושל נתק. משום דבכל א' מכל הח' מצטרפין. אבל אין מצטרפין ממין א' לחבירו. להכי חשיב צרופי כל מין כחדא. והא דחשיב שחין ומכוה כחדא ולא חשיב ח' לכל חד. ה"ט משום דשחין ומכוה שוה לכל מילי שא"צ הסגר רק שבוע א'. שאם לא מצאו אז שפשה מטהרו. וגם שוין בב' סי' טומאה שלהן. שער לבן ופסיון. אבל מחי' אין בהם. ולא חילק הכתוב בין שחין למכוה רק לאשמעינן דאינן מצטרפין [כחולין ד"ח א']. ומה"ט נמי לא חשיב לקרחת וגבחת בתרתי. משום דגם הם דינן שוה שצריכין הסגר ב' שבועות. כשאר נגעי עור הבשר. אבל אין בהם רק ב' סימני טומ'. דהיינו פסיון ומחי' ולא חלקן הכתוב רק לאשמעינן דאמ"צ [שם]. והא דלא חשיב ירקרק ואדמדם בנתק. מדשוה בזה לבגדים ובתים כמו דשוה בד' מראות לנגעי אדם דחשיב להו נמי מהאי טעמא. י"ל דה"ט משום דלא שוה בהן אדם לבגדים ובתים. מדחלוקי' נגעי אדם מנגעי הנך במילי טובי. אולם לדברינו הנ"ל דלא חשיב תנא כלל במניינו נגעי בגדים ובתים בל"ז לק"מ:
-
-
-###### Boaz on Mishnah Negaim 1:8
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:8)
-
-
-והר"ש פי' דהל"ו דחשיב ר' דוסא. היינו דבנגעי עור הבשר יש י"ב מראות. דהיינו ד' חלוקות. ורק ב' צרופות. דס"ל דגם ב' אבות או ב' תולדות אינן מצטרפות. רק כל אב עם תולדה דידי' מצטרף. א"כ הא שיתא. וכנגדן יש ו' פתוכים. הרי י"ב. וכנגדן יש י"ב בשחין. ועוד י"ב במכוה. סך הכל ל"ו מראות נגעים בעור הבשר שלא במקום שער. ועקביא חשיב נמי י"ב בקרחת. ועוד י"ב בגבחת הרי ס'. ועוד יש ירקרק ואדמדם בבגד צמר. וכנגדן יש ב' בבגד פשתן וב' בשתי וערב צמר וב' בשתי וערב פשתן. וכנגדן עוד ב' בכלי עור. וכנגדן ב' בבתים. דבכל הנך ו' פוסל ירקרק ואדמדם. הרי תו י"ב. סך הכל ע"ב:
-
-
-###### Boaz on Mishnah Negaim 1:9
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:9](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:9)
-
-
-וא"ת מ"ש משאר הוראות איסור והיתר דשרי בשלמא בבכור דאמרינן נמי גבי' [ביצה כ"ו א'] דאין רואין מומי בכור ביו"ט. אילה"ק מ"ש מהוראת או"ה אחר דשרי. די"ל דבכור שאני. דכל עוד שהוא תם. הוא ממון גבוה. וכשמתירו ע"י מום נמצא שעושהו בהוראתו ממון כהן. הלכך הו"ל שפיר כדן דין בד"מ דאין דנין ביו"ט. אלא הכא בנגעים ק' שפיר. דוכי אין רשאי חכם להורות לאדם על דבר שהוא טמא או טהור אף שהוא בענין תקון גברא. ובזה נסתר נמי מה שתי' רט"ז על קו' זו מבכור [בא"ח תצ"ח סק"ט] שכתב דבכור שאני משאר הוראת או"ה דבכור הי' לו חזקת איסור. ובמחכת"ר הא ליתא דהרי מצורע נמי הי' לו תחלה חזקת טהרה דמה"ט מקילינן בספיקתו [כלקמן פ"ה מ"ד] והא קמן דאפ"ה לא מקילינן גבי'. ולפענד"נ דכיון דכל עיקר טעם דאין דנין בשבת ויו"ט. הוא משום גזירה שמא יכתוב [כביצה ל"ז א']. הלכך כל מידי שצריך בקיאות ועיון רב כד"מ שאחז"ל [בפ"א דאבות] הוו מתונים בדין דבשאר או"ה כל ספיקא לחומרא. אבל בממונא קולא למר הוא חומרא למר [כסנהדרין ד"ז ב']. וכ"כ דיני קדושין וגירושין. צריכין בקיאות רב. דכל שאינו בקי בהן לא יהא לו עסק עמהן [כקדושין י"ג א']. וכ"כ דיני מומי בכור צריכין מומחה גדול [כסנהדרין דכ"ב]. וכן דיני נגעים צריכין המחאה רבה [כשבועות ד"ו א']. לפיכך כל הנך חיישינן גבייהו מה"ט שמא בעומק עיונו ישכח בטרדתו דהשתא שבת ויו"ט ויכתוב טעמו מדיתירא שישכח טעמו ולהכי אסורי' בשבת ויו"ט. ומה"ט גם בתחלה אסור לראות הנגע בשבת ויו"ט [כרמב"ם פ"ט מטו"צ] וגם בחוה"מ אין רואין [כרמב"ם פ"ז מיו"ט]:
-
-
-###### Boaz on Mishnah Negaim 1:10
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:10](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:10)
-
-
-ומה שתירץ רבינו תוי"ט בשם מהר"ם דהכא אינן סי' טומאה ביום א' בהשחין כיון דב' השערות קדמו להשחין. תמהני א"כ אימא סיפא במשנה ו' דקאמר בהיו הב"ש בהשחין בשבת. וביום א' באה נגע במקומן טמא. ואמאי. והרי קדמו הב"ש להבהרת. אע"כ דאע"ג שקדמו הב"ש להבהרת במקום. אפ"ה כיון דעכ"פ בזמן קדים הבהרת להב"ש שפיר מחשב בהרת קדם להב"ש. וכן מוכח נמי מלקמן [פ"ד מ"ו]. א"כ ה"נ מי לא מצי איירי שקדם השחין להש"ל בזמן [ועי' עוד פ"ה מ"ג ודו"ק]. אלא הכי הול"ל כגון שהב"ש באמת קדמו בזמן להשחין. וגם רכ"מ שתי' דהרמב"ם מיירי במורדין. ע"כ כדברינו ס"ל. דאל"כ ק' במ"ש הרמב"ם [שם ה"ה] בהיו הב"ש תוך השחין. ואח"כ נכנס הבהרת תוך השחין טמ'. וק' ואמאי והרי קדמו הב"ש במקומן קודם הבהרת. אע"כ כיון דעכ"פ בזמן קדים להן הבהרת סגי:
-
-
-###### Boaz on Mishnah Negaim 1:11
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:11](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:11)
-
-
-ואע"ג שגם אם הי' כך. נתהווה לו היום קולא. דהרי אילו ראהו אתמול היה מחליטו. והשתא שלא ראהו עד היום. א"צ רק להסגירו רק שבוע א' אפ"ה לא נקט תנא בכה"ג. מדניחא לי' מלתא פסיקא. עם טעם הקולא. להכי נקט שלא נשאר היום מזה ומזה כגריס והוא הוא טעם הקולא. שהרי עי"ז מטהרו היום. אבל אי הוה נקיט. ויש בזה ובזה כגריס. לא הוה נקיט אמיתות טעם הקולא. דלא משום שנשאר משניהם היום כגריס. הוקל דינו היום טפי מאתמול. רק מדאינו היום יותר מכגריס. דהרי אפילו הי' תחלה כגריס ואתמול פשה עד כגריס וחצי והיום מצאו כגריס ורביע. עדיין הי' מחליטו. מדעכ"פ נשאר רביע א' מהפשיון. ואע"ג דעכ"פ הי' יכול למנקט שלא נשאר מאום כגריס דהוה שפיר מלתא בטעמא אפ"ה לא רצה תנא להאריך:
-
-
-###### Boaz on Mishnah Negaim 1:12
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:12](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/1:12)
-
-
-אמר הקטע. הרואה יראה כמה קשה כתורמס כפילות משנה ו' זו. שלכאורה כמשנה שא"צ כלל. דכבר שמעינן לה בהפוכי מטרתא ממשנה ה'. ואף שיש קצת פנים לומר דלהכי נקט כל הנהו גווני בסיפא לאשמעינן דדוקא בהנך גווני אי הוה בוודאי אז הו"ל להחמיר. הא במסופק אם הוא כך הו"ל ספק נגעים ומקילינן (כלקמן רפ"ה). עכ"פ לא נכחד לעצמנו כי לא נתישב דעתנו יפה בתירוץ עיף כזה. דמלבד שגם הא כבר שמעינן באר היטב מלקמן. בל"ז כל עין מחודד יראה ולבבו יבין כמה דברים שנראין גם בל"ז מיותרי' במשנה ה' ובמשנה ו'. ונזכיר רק אחד למשל. דקאמ' במשנה ה' וו' שהשחין הקיף או חילק או מיעט את המחי'. וק' ול"ל שמיעט השחין את המחי' משיעורו הרי אפילו נשארה שיעור מחי' עכ"פ כיון שהשחין סמוך לה. נמצא שאין המחי' מבוצרת מהבהרת הר"ז להקל. ועוד יש כמה דקדוקים כאלו רבים בב' המשניות. אמנם ל"מ הי' נ"ל. דמשום דבנגעים יש מקראו' מרובים. ואפ"ה אינן מפורשי' כראוי רק בהלכות מועטו' (כחגיגה די"א א'). ובל"ז העניינים שבהן הם עמומים וצריכים עיון רב כדי לבוא לעומק אמיתות הכוונה. וכדאמר ראב"ע לר"ע מה לך אצל אגדה כלך אצל נגעים ואהלות [חגיגה י"ד א']. ר"ל שהן הלכות עמוקות חמורות. ועי"ז כל עין חלש אשר לא נסה להציץ בהן. עיניו יראו זרות במו. עד שאמרו עליהן חז"ל (פסחים ד"נ א') שפירושן יקר בעוה"ז. לכן כדי להרגיל את חולשת חושינו בדינים הללו. הטריח התנא א"ע עמנו. וקופץ מאופן לאופן ומענין לענין בכל א' מג' סימני טומ' בב' וג' פרקים הראשונים שבמס' זו. להיות כמו מבוא לכל המס'. שבפרקים הללו כלולים כמה עניינים מדיר המס'. ולכן הזכיר בפרקי' הללו הדינין והפוכן. כאשר יסבו בלכתן הילך והילך. ומדלג מענין לענין. דהיינו מב"ש למחי'. וממחי' לפשיון. ולוקח בכל א' מהן אופנים שוני' כברקים ירוצצו. רצוא ושוב כמראה הבזק. והוא מסיבות מתהפך כאופן בתוך אופן יסבו הנה והנה. כדי להרגילנו יפה בכל ג' סימני הטומ'. ואופניהם המשונים. ואתה כאשר תהי' בקי באלה. אז תלך לבטח דרכיך ואז תשכיל לאוקמ' אגירסא בס"ד:
-
-
-
-## Chapter 2
-
-###### Boaz on Mishnah Negaim 2:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:1)
-
-
-כך כתב הר"ש והר"ב. א"כ לת"ק א"א שום נגע בגרמני. ול"מ א"א לומר כן. דהרי גרמני אינו לבן ממש יותר משלג ואיך נימא דנגע כמראה שלג יתראה בו טפי נמוך מכל הד' מראות לובן. רק עזה דקאמר תנא היינו מראה לובן שהכהה שתחתיו טהור. דהיינו שעזה כקרום ביצה. ולפי"ז גם לת"ק שייך בגרמני נגע:
-
-
-###### Boaz on Mishnah Negaim 2:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:2)
-
-
-ול"מ נ"ל דמשום דר' ישמעאל תמיד הי' משתבח בישראל שהן נאי' [כנדרים ס"ו א' וב"מ פ"ד א'] וכדכתיב בשפירי ירושלים ספיר גזרתם. אולם כאן הוצרך לומר שרובם אינן לבנים ביותר ולפיכך כדי שלא יחשבו שמחמת שאינו אוהבן נראי' בעיניו כאינן לבנים. להכי הקדים לומר הנני באהבתי להם כפרתן:
-
-
-###### Boaz on Mishnah Negaim 2:3
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:3)
-
-
-ונ"ל דלהכי לא קאמר בקיצור מביא צבע לובן בינוני. היינו משום דבעי לאשמעינן דלאו במראה בינוני ממש משערינן. דהיינו בסיד ובצמר לבן שהם בינונים בין שלו לקרום. דהרי אפילו גרמניא ולבקן [בכורות פ"ז מ"ו] אינן לבני' במין מראה לובן כזה. אלא ה"ק דמדיש להמציירים צבע מיוחד לצייר גרמני. וצבע מיוחד לצייר כושי. וצבע מיוחד לצייר בינוני שבין שתיהן. ומאותו צבע לובן בינוני מביא דבו משערינן:
-
-
-###### Boaz on Mishnah Negaim 2:4
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:4)
-
-
-כך כתב רתיו"ט וכך מוכרח נמי מלשון המשנה. ונ"ל דהקרא דלכל מראה עיני הכהן דמייתי תנא. היינו כדי למילף תרווייהו דיני' דסומא ודכהה מהך קרא. דמדכתיב עיני משמע שיש עכ"פ בכל א' מעיניו קצת ראיי'. דאל"כ לא נקרא עין. ומדכתיב נמי לכל מראה לשון יחיד משמע שיהא לכה"פ בא' מעיניו כל מראיתו. ולפ"ז הי' נראה לכאורה דכהן זקן שעיניו חלשי' ואינו יכול לראות יפה רק ע"י עששית שקורין בריללע. ורק על ידה יראה יפה. רשאי לראות הנגע. דהרי אמרו [ברכות כ"ה א'] דערוה בעששית אסור לקרות ק"ש כנגדה דכתיב ולא יראה בך ערוה והא מתחזי. אלמא דראיי' ע"י עששית שמה ראיי'. ואי"ל דלמ' רק לחומרא שמה ראיי'. ליתא. דהרי בתשו' לקט [ח"א סי' צ"ט] יליף מהתם גם לקרות בס"ת האות שנראה דרך השעוה שנטף עליו כשאינו יכול להסיר השעוה מחמת איסור שבת. וכן מעשים בכל יום שמברכין על התורה וקורין בה דרך הברילל [ועמ"ש בס"ד בכלכלת שבת סי' ל"ג] וכן מברכין על הנר במ"ש כשמכוסה בזכוכית [כמג"א רצ"ח סק"כ] וכן מברכין על הלבנה דרך זכוכית בהיר [כרמג"א סי' תכ"ו סק"א]. ומש"ש בסוף הסי' שהרש"ל פתח החלון לקדש הלבנה. היינו רק לזהירות בעלמא היכא דאפשר. וכן כל ברכה שעל ראיי' לית מאן דחש שלא לברך כשרואה דרך בריל [ודלא כתשובת דבר שמואל סימן רמ"ב]. מיהו נ"ל דאפ"ה י"ל דראיית נגע שאני. דכשיראה דרך זכוכית חיישינן לטעות. וכדאשכחן כה"ג בעדות ראיית הלבנה. שכשראה אותה דרך עששית אינו מעיד [כר"ה כ"ד א']. וכן אמרינן בתוספתא דמכילתן שכשיש חלון בבית המנוגע פותחו ורואה. וק' הרי כל חלון פתוח הוא כבר אע"כ דמיירי בסתום בזכוכית. ואף שי"ל דתוספתא בסתום בדלת עץ מיירי ולא נקט לה. אלא לאשמעינן דלא נהווי כבית אפל שאין עושין לו חלונות לכתחילה לראות את נגעו [כמשנה ג']. אפ"ה מסתבר דלא גרע ראיית נגע מראיית לבנה. דבשניהן ראיי' ברורה בעינן:
-
-
-###### Boaz on Mishnah Negaim 2:5
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:5)
-
-
-ורתוי"ט רצה להוכיח דמדקאמר ר"י אף. ש"מ דר"י מקיל בשמאלית טפי מת"ק. דלת"ק רואה בשמאלית כשיעור הימנית. והיינו חומרא מדמגביהתה טפי ממה שמגבהת השמאלית כשטווה פשתן. ובמחכ"ר אין דבריו מוכרחים. די"ל דלעולם לת"ק אין תחת שחי השמאלית דין נגע כלל דכל שמכוסה שם במורגל הו"ל ביהס"ת. אבל מלת אף דנקט ר"י. אשיעור קבוע דנקט ת"ק קאי. וה"ק גם בשמאל יש שיעור קבוע. כמו בימין לת"ק. וזה פשוט:
-
-
-###### Boaz on Mishnah Negaim 2:6
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/2:6)
-
-
-וא"ת בשלמא נגעים רחמנא אפקי' דכתיב והובא אל הכהן משמע אחר. ונדר נמי הלא כתיב לא יחל. רק אחרים מוחלין לו. ולפיכך הנך תרתי לאו משום חשדא אתסרו להאדם עצמו רק משום גזיה"כ. אלא ראיית מום בכור מ"ט אתסר בשל עצמו. ומ"ש משאר הוראת או"ה. דליכא מאן דחש מלהורות לעצמו בביתו דיני או"ה. ולא חיישינן לחשדא. וכדאמרינן [עירובין ס"ג א'] צ"מ חזי לנפשי'. ובשלמא מהטלת מום בבכור שפיר חשיד כהן עלה [כבכורות ל"ה א']. דהרי גם הגרמת מום אסור בו [כבכורות ל"ד א']. ולהכי חיישינן שמא הגרים הטלת המום. דמדלא כתיב להדיא. וגם לא קעביד מעשה האיסור. וגם אין בו מלקות. ותו דאף דגם הגרמה אסור מדאו'. עכ"פ אינו עושה האיסור רק פעם א' בבת אחת. דהרי אחר שהוגרם לו המום. מותר לשחטו ולאכלו מדאו'. ורק משום קנסא אסור [כבכורות ל"ה א']. אבל היאך נחשידנו שיתיר לשחוט הבכור בלי מום. שהוא איסור כרת לשחוט קדשים בחוץ. וגם באכילתו עבר על כל כזית וכזית. ואת"ל היא הנותנת מדיש בהא איסור כרת החמירו בו טובא טפי מבשאר הוראת או"ה. ליתא. דהרי גם נדה יש בה איסור כרת. ואפ"ה נאמן בעל לראות ולהורות בכתמי אשתו [כתוס' נדה ד"כ ב']. ונ"ל דאפ"ה כיון דטרחתו מרובה וקשה עליו לטפל בו כל ימי חייו. חיישינן שיורה בדדמי. במלתא דתליא בסברא. ומקלו יגיד לו. מיקל לו יגיד לו. ודמי להא דאמרינן [כתובות ק"ה ב'] לא לידן אינש למאן דרחים לי' ולא למאן דסני לי'. דמאן דרחים לי' לא מצי חזיא לי' חובא. ולמאן דסני לי' לא מצי חזי לי' זכותא. ומה"ט נמי לא האמינו לר' זכרי' בן הקצב שלא נעלמה אשתו מעיני' בשעה שנכבשה ירושלים [ככתובות פ"ב מ"ט]. לא משום דחששו שישקר. אלא דחששו דמשום דקשה לאדם לפרוש מאשת נעורים. חיישינן דאמר בדדמי וטועה [ועי' בתשוב' ח"י סי' קכ"א. ועתוס' ספ"ד דבכורות]. וא"ת עכ"פ למה לן למקנס מטיל מום בבכור שלא ישחוט באותו מום. הרי בל"ז מדינא אסור מדקיי"ל כרבא [תמורה ד"ד א'] דכל מידי דאמר רחמנא לא תעביד אי עביד לא מהני. י"ל מום בבכור שאני דמדמהני על כרחך שיפסל במום זה לגבי המזבח. אהני נמי להתירו להדיוט. ועיין תוס' שם [ד"ה רבא] שתרצו דמום בכור שאני. מדלא גרע מנפל בו מאיליו:
-
-
-
-## Chapter 3
-
-###### Boaz on Mishnah Negaim 3:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:1)
-
-
-אבל אי"ל דהכל לאתויי כהן בע"מ. דכשר לראות הנגע. והרי רק חלל נתמעט בת"כ [כרמב"ם פ"ט מטו"צ ה"ח]. ליתא. דא"כ לא הי' שייך לומר אח"כ שהטומ' והטהרה ביד כהן. והרי רישא נמי בכהן מיירי. והר"ש והר"ב נושא כליו כתבו. דהכל דהכא לאתויי כהן ע"ה. והוכרחו רבותינו לומר כן משום דבאמת הכי קאמר [כערכין ד"ג א']. אמנם במחכ"ר א"א לכוון זה בלישנא דמשנתינו. דאי במלת הכל נתרבה ע"ה. א"כ ל"ש לומר אלא שהטומ' וכו' דהרי רישא גם כן בכהן מיירי. וטפי הול"ל אלא שיוליך עמו חכם ישראל. ובל"ז ק' סוגיא דהתם. דז"ל הש"ס שם. הכל רואין את הנגעים הכל כשרים לראות את הנגעים. לאתויי מה. ומתרץ לאתויי כהן ע"ה עכלה"ג. וק' הרי עינינו ראו ולא זר דמה דמייתי הש"ס התם אינו לשון המשנה. והיאך הר"ש והר"ב בחדא מחתא מחתינהו. ואת"ל דס"ל לרבותינו כתוס' התם שכתבו בזה"ל דהאי הכל הכל לאו גבי הדדי תניא עכ"ל. וס"ל לרבותינו דהכל קמא ברייתא היא בשום מקום. והכל כשירין היינו משנתינו. ואהכל כשירין קאמר התם הש"ס לאתויי כהן ע"ה. אמנם ק' א"כ למה באמת מייתי הש"ס הנך תרתי תנויי דלאו גבי הדדי תניא. ותו היאך שביק הכל קמא לומר מה מרבה בי' ומפרש רק הכל בתרא. ותו למה לא קאמר הש"ס התם דהכל לאתויי ישראל. או כהן בע"מ. אלא האמת יורה דרכו. דכך הוא באמת דהכל רואין דמייתי הש"ס ברייתא היא. ועלה קבעי הש"ס הכל לאתויי מה. וכדי שלא ישיב דהכל לאתויי ישראל להכי מייתי סמיך לה הכל כשירין. דהיינו הכל דמשנתינו. דמוכח מכח המשנה בעצמה דהכל לאתויי ישראל. מדמסיים אלא שהטומאה והטהרה ביד כהן. ש"מ דרישא בישראל מיירי. ולהכי מקשו שפיר דכיון שכן. הכל רואין דברייתא לאתויי מה. ואהא משני לאתויי ע"ה. מדסד"א דאע"ג דממשנה מוכח דרשאי ישראל לראות משפט הנגע. עכ"פ הכהן הרואה הנגע בהבטה בעלמא וחורץ משפטה. צריך שיהי' עכ"פ בקי בדין. אע"ג שלא בחן דין נגע זו. לולא שבחנה והודיע לו ישראל העומד בצדו. אפ"ה מדידע לבחנה הו"ל כראוי לבילה. קמ"ל בהכל דברייתא דאפילו הכהן הוא ע"ה. שאינו אלא רואה לחוד' אפ"ה שפיר דמי. וא"ת עכ"פ למה לא משני הש"ס דהכל רואין דברייתא לאתויי כהן בע"מ דלא שמעינן לה ממתניתין וכדאמרן. י"ל הא מלתא דפשיטא לגמרי היא. דכיון דגם כהן בע"מ כל דיני כהונה עליו לענין טומ' מת ונשיאת נשים פסולות. וגם לקולא לאכול תרומה וקדשים ורק מהקרבה מיעטו קרא. פשיטא דגם לגבי נגעים כשר דכהן גמור הוא. ורק גבי פרה אדומה דרשינן הכהן בכיהונו. דלבעי בגדי כהונה [כיומא מ"ג א'] וכ"ש דפסל גבה בע"מ. והיינו משום דחטאת קרייה רחמנא לאשמעינן דדינה כקרבן [כחולין י"א ב']:
-
-
-###### Boaz on Mishnah Negaim 3:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:2)
-
-
-כך כתב הר"ש והר"ב. ותמהני למה לא פירשו רבותינו מדאין עושין מצות חבילות חבילות. וכמו דאין משקין ב' סוטות כא' מה"ט [כסוטה ד"ח א']. והרי ה"נ ראיית הכהן הנגע מצוה היא. ובין בהשקאת סוטה ובין בראיית הנגע. פשיט בעיני דהי' הכהן צריך לברך מקודם אקבו"צ. ונ"ל דרבותינו דייקי מתוספתא [פ"א] שהזכירה כל הדברים שאין עושין כאחד. וביניהן נקט אין מטהרין ב' מצורעין כא'. ועל כולן קאמרינן בפ"ק דסוטה [שם] דאין עושין מצות חבילות. ומדנקט רק טהרת המצורע. ולא נקט אין רואין ב' נגעים כא'. ש"מ לאו משום דשיירי' כדשייר טובא התם. דא"כ טפי הו"ל לשייר טהרת המצורע שמאוחר לראיית הנגע. אלא משום דדוקא כל מצוה שיש בה מעשה וטרחא. להכי כשעשה ב' כא' מחזי כאילו הן עליו למשא. וכמ"ש רש"י התם. משא"כ ראיי' אינו מעשה וטרחה. דניחוש שכשיראה שניהן כא'. היינו משום דהמצוות הן לו למשא. ואילה"ק לרש"י דלהכי אין עושין מצות חבילות מדמחזי עליו כמשא. א"כ באומר ב' קדושות על כוס א' אסור מדאין עושין מצות חבילות [כפסחים דק"ב ב'] ומה משא איכא בהא. י"ל מדטריחא לי' להביא כוס אחר לקדושה האחרת. ועכ"פ לרמג"א [קמ"ו סקי"א] דר"ל להרמב"ם אין משקין ב' סוטות כאחד ע"י ב' כהני'. ור"ל דמדלא השקה אותן כהן א' משמע דמחזי כמשא עלי'. ק"ל נהי דלא תקשי וכי אין רשאין ב' בנ"א להניח תפילין יחד. דהתם חובת הגוף הוא להניח כ"א תפיליו. עכ"פ הפסח שנשחט בג' כתות רבבות אלפי ישראל והרי רשאים כל א' לשחוט כל הפסחים כולן [קדושין מ"ב א']. ואפ"ה לא מחזי כמשא כשישחטו כל א' פסחו. וכולן בשעה א' ובמקום א'. ואת"ל התם עכ"פ לא רמיא חיובא על כל א' לשחוט פסח חבירו. ק' וכי רמי חיובא אכהן א' להשקות כל הסוטות ולטהר כל המצורע. וצ"ע:
-
-
-###### Boaz on Mishnah Negaim 3:3
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:3)
-
-
-אבל אי"ל דהנ"מ כשנרפא אח"כ שניהן. דאילו טימא הכהן להנגע הב' הי' צריך גם לה קרבנות לבד. ליתא דאפילו אם הי' הכהן מטמא הנגע הב'. עכ"פ כל הנגעים שנולדו קודם הבאת אשמו לנגע א'. די להן בקרבן של נגע א' [כרמב"ם פ"ה ממחוס"כ ה"ט] ועי' פ"ד סי' ל"ג מש"ש בס"ד:
-
-
-###### Boaz on Mishnah Negaim 3:4
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:4)
-
-
-ורבותינו הרא"ש והר"ש והר"ב פירשו דדוקא אם בתחלה ראה שניהן אז בסוף שבוע המסגיר מסגיר וכו'. ופשוט דאזלו לשיטתייהו. דס"ל דכל שלא נולדו שניהן בתחלה. אינו רואה הב' עד שיפטור מהראשון לגמרי. אולם בתוספתא [פ"א] אמרינן להיפך וז"ל שם. ואם משהסגיר נולד לו נגע אחר אינו נזקק לו עד סוף שבוע עכ"ל. הרי דבסוף שבוע נזקק לו אף שלא נולד הב' בתתלה ביחד עם הא'. ויש לדחוק דלרבותינו ה"פ דתוספתא. דבסוף שבוע אפשר שיזדקק להב'. כשיפטור אז מהא'. ואפ"ה לא ידענא מה הכריח לרבותינו לפרש כן התוספתא. וגם לישנא דמתני' דחוק לדבריהם. דנימא דהאי בתחלה דקאמר תנא היינו תנאי ור"ל אם בתחלה הסגיר שניהן. אז בסוף שבוע המסגיר וכו'. ודו"ק:
-
-
-###### Boaz on Mishnah Negaim 3:5
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:5)
-
-
-ומ"ש הר"ש והר"ב הכא. דה"ה דפוטר ומסגיר פוטר ומחליט. במחכ"ר אלו דברים מיותרים לגמרי. דהרי לדידהו איירי סיפא שכבר ראה נגע הב' בתחלה. וא"כ מה אריא בכה"ג הרי אפילו כשלא ראה הנגע הב' בתחלה. רק נולדה אח"כ אפ"ה כשפטר הא' וודאי מותר להסגיר או להחליט הנגע הב' מדנפטר כבר מקמא לגמרי. ורב"א חרז לבבא זו דה"ק. והמחליט [בשביל קמא] מחליט מסגיר ופוטר. ר"ל בין בזה או בזה פוסק אז על השני. ומה דנקט תנא תו. מחליט ופוטר. קאי על המסגיר מסגיר שהזכיר תנא תחלה. ור"ל שהמסגיר הראשון מסגיר ומחליט ופוטר הב'. ואף שלפי דברי רבינו אנן סכינא חריפא פסק לדיני המסגיר והפסיק בין דיניו עם דיני מחליט. אפ"ה הרווחנו בדבריו שאין חסר שום אופן במשנתינו:
-
-
-###### Boaz on Mishnah Negaim 3:6
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:6)
-
-
-כך כתב הרמב"ן בחומש. ולזה נוטין גם דברי הרמב"ם [פ"ה ורפ"ח מטו"צ]. ול"מ אין כאן לתמוה ע"ז. דבנשר כגריס טמא. ובנשר כל פאתי פניו או כל פאת אחורי קדקדו טהור. דהרי אשכחנא בת בוקתי' דכוותה בכולו הפך לבן טהור. אולם כל דברינו בזה היינו כדקיי"ל כת"כ. דבנתק אפילו אין הפסד בעור טמא [כרמב"ם רפ"ח מטו"צ]. אבל אי נימא כהתוספתא. דבנתק צריך שיהי' שנוי והשחתה בהעור. א"כ יש חילוק רב בין נתק שהושחת העור והוא טמ'. לקרחת וגבחת שאין שם השחתה בעור שהוא טהור. ורק אם במקום הקרחת וגבחת נתהווה בהרת. שמשונה בדיניו מדין נתק בכמה דברי'. צריך לומר או כרבינו רמב"ן או כדברי הנ"ל. כדי לחלק ביניהן:
-
-
-###### Boaz on Mishnah Negaim 3:7
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/3:7)
-
-
-כך משמע מהרמב"ם [טו"צ פי"ב ה"ח]. ול"מ היה נ"ל דחזרה בפשיון לאו דוקא. אלא כל שחזר מראה פסולה כגריס אחר שנפטר. פשיון קרי לי' ושורף הבגד:
-
-
-
-## Chapter 4
-
-###### Boaz on Mishnah Negaim 4:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:1)
-
-
-ומ"ש הר"ש והר"ב כמבצר שבאמצע עיר. וכן כתבו לקמן במשנה ה'. ט"ס הוא וצ"ל שבאמצעה העיר. אולם מה שפי' רבותינו הנ"ל וגם הרא"ש דשלא מבוצרת היינו בשחוט רחב ב' שערות יוצא ממנה נ"ל דרק לרבותא דב' שערות נקטי הכי. דאפילו כשגדלי' הב"ש בהחוט ההוא ג"כ מטמאי. וכ"ש בשגדלי' הב"ש בגוף הנגע על שפתה. אבל אפילו כשהיא בגוף הנגע ואינה רחוקה מהשפה רוחב ב"ש. אינה מטמאה:
-
-
-###### Boaz on Mishnah Negaim 4:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:2)
-
-
-ונ"ל דלהכי קאמר הכא מלת מלמטה. ולא נקט כלישנא דרישא. דהיינו היתה אחת בעיקרה ונחלקה בראשה. דה"ט משום דבעיקרו דרישא ר"ל סמוך לעיקרו כדי לקרוץ בזוג. וכדמפרש ברישא. וא"כ אי הוה נקט גם הכא היתה אחת בעיקרה. סד"א דגם הכא ר"ל כדי לקרוץ בזוג. ור"ל דדוקא כשנראה מגודל השער כדי לקרוץ בזוג כולו אחת. אז אפילו למעלה מזה נחלקה לשנים דיינינן לה כשער א'. אבל בשנראה כאחת רק בפחות מכדי לקרוץ בזוג נדונת כב' שערות. להכי נקט הכא לשון למטה. לאשמעינן דאפילו נראית כאחת רק למטה משיעור זו הנ"ל. אפ"ה נחשבה כאחת ואינה סימן טומאה. ואפשר עוד דלמטה דקאמר תנא היינו למטה תוך הבשר. וכל מה שמהשער מבחוץ על הבשר מפוצל ונראה כשתים. אפ"ה כיון שבאמת בשרשה אינה רק אחת. נדונת רק כשער א'. ואת"ל היאך נדרוש במכוסה ממנו לידע אם בתוך הבשר היא א' או שתים. ואי"ל כגון שהוחלט עבור פשיון או מחי'. ותלש השער בשער זו ומצאוה שהיתה ב' בתוך הבשר. ואח"כ עבר הפשיון והמחי'. הר"ז טמא משום ב' השערות שתלשן בשכבר הי' מוחלט. ליתא. דהא דאמרינן לאחר החלטו טמא היינו לאחר שהוחלט באותו סי' טומ' שתלשו [עי' פ"ז מ"ד]. אלא י"ל דנוכל לידע שפיר אם השער מחולק תוך הבשר. אם ב' פצולי שער אלו יוצאים מגומא א'. אז וודאי שער א' שנתפצלה רק בחוץ ונראת כב'. דברית כרותה לב"ש שאינן יוצאות מגומא אחת [כב"ב דט"ו א']:
-
-
-###### Boaz on Mishnah Negaim 4:3
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:3)
-
-
-ולרב"א מתניתין ב' בבי קתני לה. ברישא אשמעינן דאין שער שחור מציל משער לבן. כמו שמציל משער צהוב. והא דקאמר תו אין חוששין מילתא אחריתא ניהו. שאין השער ממעט שיעור הנגע. וי"ג או שער שחור. ולפי"ז מה דקאמר תנא שער לבן. היינו שיש בהנגע יותר מב"ש לבנות. וסד"א שהנוספי' ימעטו השיעור שלא יחליטוהו. קמ"ל. ומה דקאמר תו או שער שחור. תו קמ"ל דסד"א דעכ"פ ימעטו השיעור שלא יסגירוהו. ול"מ אמינא דזה קצת דוחק. דא"כ הל"ל סתמא שמא מיעט השער הבהרת. ועוד צריך לדחוק לפי"ז דנימא דטמא דתני לצדדין קתני לה דבשער לבן יחליט. ובשחור יסגיר:
-
-
-###### Boaz on Mishnah Negaim 4:4
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:4)
-
-
-אמנם מ"ש הר"ש ואחריו הר"ב נושא כליו. דגם כשנדונין כנגע א' יש נ"מ לקולא. דכשנולד בא' מהן פסיון או ש"ל. דאם נחשבים נגע א' מחליט על שתיהן. וכשנחשבין כב' נגעים מסגיר מזו ומחליט בזו. והנ"מ. דלכי מטהר בעי לאתויי ב' קרבנות עכל"ר. ובמחכ"ר אין הלשון מדוקדק דמה שכתבו מחליט על שניהן וכו' משמע דשניהן מוחלטין. והא ליתא. דאדרבה נחשבין כנגע א'. ותו מה זה שסיימו מסגיר בזו ומחליט בזו. ולכי מטהר בעי לאתויי ב' קרבנות. וגם הא ליתא. דמוסגר א"צ קרבן. והא דלא קאמרי כגון שיש מחי' בזו ומחי' בזו. דאם נחשבים כנגע א' הו"ל כב' מחיות בנגע א'. וכשנטהר משניהן מייתי רק קרבן א'. ואי מחשבו כב' נגעים חייב בב' קרבנות. מזה מוכח דס"ל לרבותינו. דמחי' צריך שתהי' באמצע הנגע ממש. דהיינו שיקיפה הנגע ברוחב שוה לכל הצדדים סביב [ודלא כמו שכתבנו בס"ד במראה כהן סי' יג וע"ש]. וא"כ הרי כששני המחיות בנגע א'. על כרחך שההיקף של הנגע אינו רחב סביב לכל צד לכל א' מהמחיות במרחק שוה. אולם כבר כתבנו [שם] דהרמב"ם מוכח שא"צ שיהיה הנגע מקיף להמחיה לכל צד במרחק. וגם בזה מחולקים על הרמב"ם. דאינהו ס"ל דכשהן ב' נגעים חייב קרבן על כל א' וא'. וכן כ' ג"כ לקמן משנה י'. ואולם הרמב"ם [פ"ה ממחוכ"פ ה"ח] כתב דכל הנגעים הנולדים קודם שהביא אשמו של נגע הראשונה מתכפרין בקרבנות שעל נגע הראשון. וערכ"מ שם ודו"ק. אבל לכאורה הי' נראה דאעפ"כ יש נ"מ לקולא כגון שהי' ב' נגעים ובכל א' כגריס. וכשהסגירם נולד ונתהווה חוט בהרת שחיבר שניהן. דאם החוט רחב כב' שערות שניהן נחשבין כנגע א' א"כ החוט שפשה הו"ל כפושה לתוכה. דהרי החוט ההוא באמצע ב' חלקי הנגע. וטהור [כלקמן פ"י מ"ח]. אמנם באמת א"א לומר כן. דלא מקרי פושה לתוכה. רק כשהאום מקיף להפשיון סביב. משא"כ הך חוט שפשה. אין האום מקיפו רק מב' הצדדים. ובב' הצדדים האחרים יש עור ובשר מכאן ומכאן:
-
-
-###### Boaz on Mishnah Negaim 4:5
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:5)
-
-
-כך כתבו הר"ש והר"ב. וכן משמע לישנא דמתניתין. ונ"ל דאידך ב' בבי דלא קתני. דהיינו ברישא שיש בהרת כגריס ובה מחי' כעדשה. והשער תוך הבהרתו. בכה"ג מודה ר"ש דטמא. וכ"כ בסיפא. בהרת ומחיתה כגריס וש"ל בתוך המחי' בכה"ג מודו גם חכמים דטהור:
-
-
-###### Boaz on Mishnah Negaim 4:6
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:6)
-
-
-ותמה רתוי"ט. למה ברישא בהלכה המחי' נקט טמאה לשון נקיבה. ובסיפא בהלך ש"ל נקט טמא לשון זכר. והניח בצ"ע. ולכאורה הי' נראה דהיכא דהוחלט בש"ל לא שייך למנקט טמא לשון זכר. דאז הוי משמע דקאי אמנוגע. והרי הש"ל יש בו עדיין צד טהרה. כשיהפוך כולו לבן. ואז אפילו ישארו הב' שערות. יהי' טהור [וכמ"ג]. להכי נקט טמאה. דהיינו זאת הנגע בתמונתה השתא טמאה. אבל במוחלט במחי'. דמעכב ההופך כולה לבן. דכל עוד שהמחי' במקומה לא אפשר בה צד טהרה שפיר שייך למתני גבה לשון טמא. אבל באמת הא ליתא. דהרי בסיפא ביש במקום הש"ל כגריס. דג"כ טמא משום הש"ל. ואפ"ה נקט לשון זכר טמא. ואת"ל שאני התם דמדאיכא בהמנוגע חזקת טומ' מהמחי' שהי' בו תחילה. להכי שייך שפיר לשון טמא. עכ"פ הרי במשנה ד' בהי' בו ש"ל ושער שחור שאין בו חזקת טומא' עדיין. ואפ"ה נקט תנא לשון טמא. אלא נ"ל דבהלכה המחי' טמאה קרינן במפיק. ור"ל הליכת המחי' טימאה להנגע משום השער לבן שנתהווה בה דמקודם לא הי' טמא משום השער לבן. מדלא הי' בתוך הנגע בעצמה. והשתא הן בתוכה. משא"כ בסיפא בהלך לו הש"ל שפיר קאמר טמא מפני המחי' דהרי גם מקודם טמא הי' משום המחי'. ולפי"ז בסיפא בהי' ש"ל בבהרת כגריס. נמי שפיר נקט טמא. משום דבכה"ג גם קודם שהלכה המחי' הי' טמא משום הש"ל. וכ"כ במשנה ד' בנולדו בהבהרת ש"ל ואח"כ גם שער שחור. ג"כ שפיר נקט טמ'. דר"ל גם אחר שנולד השער שחור עוד טומאתו בו כמקודם משום הש"ל. והאמת עד לעצמו:
-
-
-###### Boaz on Mishnah Negaim 4:7
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:7)
-
-
-ולכאור' היה נראה דגם כשלא הי' בהמחי' כשיעור לטמא הנגע או כשלא היתה המחי' מבוצרת ונולד במחי' זו ש"ל. ואח"כ התפשטה הנגע במקום המחי' אף דמחי' זו מדאינה מטמא וודאי אינה כהנגע להצטרף לשיעור גריס. וא"כ הש"ל שבה קדם להבהרת כשיעור. עכ"פ לא גרע הך מחי' משחין ובוהק ודכוותייהו. שכשהן באמצע הנגע. ובאמצע א' מהן יש ש"ל. ואח"כ התפשטה הנגע למקום השחין והבוהק. ועי"ז באו הש"ל לתוך הנגע. שהוא טמא [כפ"א מ"י]. אלא י"ל דדוקא שחין ומכוה דמין נגע הן. להכי אף דאין מצטרפין לנגע שבעור ובשר. עכ"פ מדהן מין נגע. שפיר קרינן בי' ושער בנגע הפך לבן. לענין שאם קדמו בזמן להש"ל סגי. ואפילו בוהק שטהור הוא לגמרי. עכ"פ שם נגע יש עליו. אלא שטיהרו הכתוב. ומה"ט לא לבד כשהן באמצע הנגע מחשבו לענין הב' שערות שבהן כעיקר הנגע. אלא אפילו הן בצד הבהרת. ובאמצע נתהוו הב' שערות ואח"כ עברו השחין והמכוה והבוהק. ונמצאו הב' שערות תוך הנגע. אזלינן בתר הזמן שקדם הבהרת לש"ל וטמא [כפ"א מ"ו]. אבל מחי' פחות מכעדשה. שהוא בשר בריא. ואין שם רושם נגע בהמחי'. להכי כמו שאם היו ב' שערות בבשר בריא בצד הבהרת. ואח"כ התפשטה הבהרת לשם. לא נטמא משום הב"ש. אף שקדמה להן הבהרת בזמן. מדעכ"פ לא קדמה להן במקומן. כ"כ כשהבשר בריא פחות מכעדשה. הוא באמצע הבהרת. וב"ש בהמחי'. ואח"כ התפשטה הבהרת למקומן. אף דקדים להן הבהרת בזמן. אפ"ה כיון דלא קדם להם במקום אינן סי' טומ'. והנה אחר כתבי זה מצאתי בתוספתא [פ"ב] דפלוגתא דר"מ ורבנן היא. דלרבנן מחי' פחות מכעדשה לא מחשב כנגע ואמ"צ לשיעור גריס. משא"כ לר"מ:
-
-
-###### Boaz on Mishnah Negaim 4:8
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:8)
-
-
-אבל אי"ל דאפילו בתרתי לטיבותא. שהבהרת היא ומחיית' רק כגריס. והב"ש עומדי' בהמחי'. נמי רבנן מטמאי כשהלכה המחי'. רק נקט שהב"ש בהבהרת. מדבעי לאשמעינן רבותא גם בהך בבא גם אליבא דר"ש. דלא תימא דטעמא דר"ש ברישא. משום דמחי' אינה כנגע. ולהכי הו"ל הב"ש שבה כקדמו לבהרת. וא"כ דוקא בשהב"ש במחי' מטהר ר"ש. קמ"ל בבבא זו דאפילו הש"ל תוך הבהרת עצמה. עכ"פ כיון שאין בה עצמה כגריס. אין הש"ל שבה סי' טומ'. ליתא דהיכא נימא דנקט תנא בב' בבי אליבא דר"ש רבותא. ולא ננקט רבותא טפי אליבייהו דרבנן דקיי"ל כוותייהו:
-
-
-###### Boaz on Mishnah Negaim 4:9
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:9](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:9)
-
-
-והרואה יראה ששמתי פני כחלמיש לפרש שלא כדעת רבותינו. שהם אמרו דגם קודם שהלכה המחי' הי' הנגע טמא משום הש"ל. דלפי דעתם הנשגבה חשיבה המחי' לכל מילי כנגע עצמה. ולפיכך בין שהש"ל הוא בהמחי' כברישא. ובין שהש"ל הוא בהנגע שהיא כגריס רק עם המחי' כבסיפא טמא. אמנם אנא בעניותא דחיקא לי מלתא טוב' דנימא דמ"ש הת"כ שהביא הר"ש. ושערה הפך לבן. ולא שער מחיתה. ושערה ולא שער מקצתה. עכ"ל. קשה בעיני דנימא דסתמא דת"כ יהי' רק אליבא דר"ש ודלא כהלכתא. וכמ"ש הר"ש באמת. אולם לפי דברינו יתיישב הכל בס"ד. וגם מלת טמאה. וכמש"ל. אבל אילה"ק לדברינו דכשנולדה וודאי הנגע עם הש"ל ביחד טמא. ואמאי. ונימא לגבי הנגע כל שאינו בזא"ז אפילו בבת אחת אינו [כקידושין ד"נ ב']. והרי הכא נמי כיון שאין הנגע טמאה משום הש"ל. אם נולד הש"ל קודם להנגע. הול"ל דגם כשנתהוו' השער לבן עם הנגע ביחד לא תתטמא הנגע מהש"ל. ואי"ל דהך דקידושין היינו רק בדבר התלוי בפעולות אדם. כמקדש ב' אחיות ביחד או שהניח עירוב בב' מקומות ביחד [כעירובין ד"נ א']. אבל הכא בנגעים דתליא במקרה. דהרי אין איסור חל על איסור. ובחלו שניהן כאחת חיילו [כיבמות ל"ד א']. ליתא. דהרי בקידושין [נ"א א'] פרכינן מהך שמעתתא מיצאו שניהן בעשירי. דהיא נמי תליא במקרה. ש"מ דאין לחלק בכה"ג. אלא במעשה אדם או במקרה דא ודא אחת היא. אלא נ"ל משום דעיקר הטעם דכל שאינו בזא"ז אפילו בב"א אינו. היינו רק משום דהי מינייהו מפקת [כתוס' זבחים ד"ל א'] וא"כ הכא בנגע וש"ל שנתהוו כאחת. מסתבר דהנגע היה הסיבה שילבינו השערות [כתוס' נדה די"ט א']. ועי' עוד במג"א [סי' ל"ב סקנ"ז] בהדפיס פרשיות התפילין. רק משום שמא נדפס האות המאוחר קודם הראוי להקדים ולא משום כל שאינו בזא"ז וכו'. ודו"ק:
-
-
-###### Boaz on Mishnah Negaim 4:10
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:10](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:10)
-
-
-ומהכא מוכח שא"צ שיהי' המחיה באמצע הנגע ממש. ודלא כהר"ש והר"ב שהבאנו לעיל סימן ל"א. דהרי מסתמא אין הפסיון מקיף סביב כל הנגע. וא"כ כשהלך הפשיון מצד א' איך יהיה טמא מהמחיה שהשתא אינה באמצע ממש. ואי"ל שבתחלה לא היה המחיה באמצע הנגע. ורק ע"י שהלך הפסיון בא המחיה לאמצע. ליתא. דהא בא מחיה משמע מחיה כדינה. וגם מדקאמר טמא טמא משמע שכבר היה טמא גם מקודם משום המחיה. וכמ"ש לעיל בס"ד סימן ל"ט:
-
-
-###### Boaz on Mishnah Negaim 4:11
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:11](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:11)
-
-
-ומ"ש הר"ש דבתוספתא קתני כנסה ופשתה. פשתה וכנסה. לאחר הפטור. הרי היא כמו שהיתה ולא קתני בה פלוגתא. ש"מ דלאחר הפטור לא פליגי. במחכ"ר היינו רק בשגם השנוי הראשון היה לאחר הפטור אמרינן מדכבר פטרו. ונסתלק הכהן בנגע שהיא יותר מכגריס. שעמדה בעיני' ב' שבועות. אין משגיחי בהשנויי' שנעשין בהנגע אח"כ שלא בפני הכהן כל שלא פשה יותר מבתחלה. משא"כ הכא שהשנוי הראשון נעשה בהסגרו. על נגע זו אנו דנין:
-
-
-###### Boaz on Mishnah Negaim 4:12
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:12](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:12)
-
-
-ונ"ל דבפירושא דקרא פליגי. דכתיב והנה נרפא נגע הצרעת מן הצרוע. ר"ע ס"ל דמדלא כתיב והנה נרפא הצרוע. ש"מ דה"ק שכל הנגע נרפא'. שלא נשאר כשיעור נגע. ורבנן ס"ל דמדכתיב מן הצרוע. והרי כיון שנרפא. כבר אינו צרוע. וטפי הול"ל מן האדם. אלא ש"מ דה"ק אע"ג שעדיין הוא צרוע דהיינו שיש בהנגע עדיין שיעור כגריס. והרי עלי' הי' סוגרו בתחלה. אפ"ה יטהרו הכהן. ונ"ל עוד דהיינו דדרשינן בת"כ [שהביאו רמב"ם ורחוי"ט לקמן רפ"ה]. וז"ל והנה נרפא. שהלך לו נגעו. נגע. שהלך לו שער לבן. הצרעת. שהלכה לה המחיה. דלר"ע נרפא משמע שנרפא מכל וכל. והיינו שהוחלט בפסיון. ולא סגי בשהלך לו הפשיון. אלא צריך שנתרפא כל הנגע. ולרבנן. כמו בהלך לו שער לבן או מחיה. אף שנשאר הנגע טהור. כ"כ בהלך הנגע דהיינו הפשיון שעל ידו נטמא אף שנשאר האום טהור. ולפ"ז משנה א' וב' לעיל דלא מנה גם הא במה שיתר הפסיון על מחיה וש"ל. דבפסיון כשיתטהר צריך שתעבור כל הנגע. היינו רק אליביי' דרבנן. דהרי במחי' וש"ל כ"ע מודו שא"צ שתעבור כל הנגע בעצמה. וכמפורש בת"כ. ואילה"ק מלקמן ספ"ט. דמטמא בכנס' שפשתה אח"כ לכמו שהיתה והר"ז כר"ע ולא כחכמים דהכא. נ"ל דהתם ה"ק שמא תתקטן לפחות מכגריס ויפטרנה הכהן. ואח"כ תחזור לכגריס. ותפשה אח"כ לכסלע [ומשו"ה נמי נקט התם לשון כנסה פשתה ודו"ק]. ופשיון כזה לכ"ע טמא. דאף דפשתה רק לכשהיתה עכ"פ מדהפסיקה להיות בינתיים פחות מכגריס. א"כ כשתחזור אח"כ לכגריס נגע חדש הוא. ולפיכך כשיחזור ויפשה ליתר מכגריס טמא. ובזה מתורץ קו' הראב"ד להרמב"ם [פ"ד מצרעת ה"ט] ע"ש. די"ל דהרמב"ם מיירי שכנסה לאחר הפטור. משא"כ במשנתינו ספ"ט מיירי שפטר' משום שכנסה [וע"ש מ"ש בס"ד סימן כ"ז]. ואאמ"ו ע"ר זצוק"ל. וכ"כ הגאון רב"א זצוק"ל. שני נביאים מתנבאים בסגנון א'. דכנסה ופשתה דמשנתינו ר"ל כנסה מצד א'. ואח"כ פשתה מצד אחר. או שתחלה פשתה מצ"א ואח"כ כנסה מצד האחר. ומשנה ח' וט' פירושא דהך בבא הם. רק נקט במשנה ח' פשתה וכנסה. היינו לפרושי הך בבא דסליק בה במשנה ז'. וה"ה בכנסה ופשתה. ולפי דברי רבותינו אלה צ"ל עוד. דהא דנקט במשנה ז' ר"ע מטמא. והרי במשנה ח' קאמר ר"ע תראה בתחלה. היינו משום דר"ע במשנה ז'. כולל פשתה חצי גריס דמשנה ח'. וגם פשתה ח"ג ועוד. דתני לה במשנה ט'. והרי במשנה ט' ס"ל לר"ע שהוא טמא. להכי ניח"ל למנקט בסוף ז'. דכייל להך ב' בבי. ר"ע מטמא. דבמלת מטמא נכלל דינא דתראה בתחלה דמ"ח וגם טמא דמשנה ט'. ולאפוקי מרבנן דמטהרי בתרווייהו לגמרי:
-
-
-###### Boaz on Mishnah Negaim 4:13
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:13](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:13)
-
-
-והא דהקדים התנא למתני ופשתה קודם שהזכיר הליכת האום והרי מסתבר טפי שראוי להקדים הליכת האום שהיא היא שכבר הסגירה. וכמו שהזכיר במשנה ז' כנסה ופשתה קודם לפשתה וכנסה. נ"ל דה"ט. דאילו היה נקט והלך מהאום כח"ג. ופשה כח"ג. סד"א דר"ל דבסוף הסגר לא מצא רק שהלך ח"ג מהאום ופטרו ואחר שפטרו מצא שפשה ח"ג מצד אחר. ורק בכה"ג אר"ע תראה בתחלה משום שכבר פטרו הכהן. להכי הו"ל הנגע הראשונה כליתא. וזו נגע חדשה היא. אבל כשתיכף בסוף הסגר מצא ב' השנויים ביחד. שהלך מצד זה ופשה מצד האחר. סד"א דכיון שלא פטרו הכהן עדיין גם ר"ע מודה. דנידן כעמד בעיניו. להכי נקט תנא בסוף ההסגר שפשתה. קודם דנקט שהלך. דהשתא תו ליכא למטעי ולומר דה"ק שבסוף ההסגר מצא שפשה ח"ג וטימאו. ואחר שהחליטו הלך ח"ג מהאום. ליתא. דבכה"ג שהחליטו בשביל הפסיון והוא עדיין במקומו הרי מדיש כאן עדיין שיעור נגע. לא הוי מטהרי רבנן. דהרי אפי' בהלכה כל האום ונשאר עדיין שיעור נגע מפשיון. ס"ל לרבנן [במ"ט] דתראה בתחלה. מכ"ש הכא שנשאר קצת מהאום שכבר טמאה היתה. אע"כ דמיירי דבסוף הסגר מצא ב' השינויים ביחד. ואפ"ה ס"ל לר"ע דנידון כנגע חדש:
-
-
-###### Boaz on Mishnah Negaim 4:14
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:14](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:14)
-
-
-ולא דמי לדלעיל סימן נ"ג. דבנתמעטה מכגריס ופטרה. ואח"כ חזרה למקומה הראשון. דאמרינן דתראה בתחלה ומצטרף הישן עם החדש. והכא אמרינן דמדנתמעט הישן עד פחות מכגריס נתבטל מכל וכל. ואמ"צ עם החדש. י"ל התם איכא רק חדא לטיבותא דנתמעטה מכגריס. אבל הרי חזרה למקומה הראשון. להכי אף ע"י שנתמעטה בטל שמה הראשון ממנה. עכ"פ כשחזרה למקומה הראשון. לא חשבינן להפחות מכגריס הנשאר כליתא. והרי גם לקמן [ספ"ט] דבנתמעטה משיעור גריס ביני ביני. אם חזרה ופשתה על יתר מכגריס אע"ג שזה הפשיון כבר הי' תחלה במקום הזה. אפ"ה לפמ"ש לעיל [סימן ס']. מחשב כפנים חדשות להחליט. מכ"ש בחזרה לכגריס למקומה הראשון כלעיל [סימן נ"ג]. שיחשוב כפנים חדשות להסגיר. משא"כ הכא דתרתי לטיבותא דלא נשאר כגריס. וגם לא חזרה למקומה. בכה"ג אמרינן דנתבטל לגמרי מה שנשאר מהישנה. וכליתא דמי. וי"א דמשנה זו וז' וח' כולהו לאחר פטור מיירי. ור"ל שעמדה נגע כגריס בעיני' ב' שבועות ופטרו. ואח"כ פשה ח"ג מצ"א והלך מהאום ח"ג מצד האחר. ר"ע ס"ל דכי היכי דבעמד בעיניו ב' שבועות ופטרו ואח"כ פשה לא חשבינן להאום שפטר. כליתא. ומצטרף להדי פסיון להחליט. ה"נ אם לאחר פטור זה הלך מהאום כח"ג ופשה כח"ג. לא חשבינן לח"ג הנשאר מהאום כליתא. ומצטרף להדי ח"ג של הפסיון. ותראה בתחלה. ורבנן ס"ל דדוקא בנשאר גריס מהאום. אז לא מחשב כליתא. ומצטרף להפשיון להחליט. אבל כשנשאר רק ח"ג מהאום. הו"ל כליתא כלל. ולא מצטרף תו בהדי ח"ג החדש. ולפיכך טהור לגמרי. ונ"ל דלפי פי' זה. אם לאחר הסגר א' או ב' מצא שהלך מהאום כח"ג ופשה ח"ג מצד האחר. גם לרבנן מצטרף הח"ג ישן עם החדש. מדלא פטרו הכהן עדיין משום הח"ג הנשאר מהישן. ודו"ק. ולפירוש דלן אם אירע כך לאחר הפטור. גם ר"ע מודה דאינו מצטרף:
-
-
-###### Boaz on Mishnah Negaim 4:15
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:15](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:15)
-
-
-וא"ת מ"ש דלעיל גררינן הח"ג. הנשאר מהישנה לח"ג החדש. ואמרינן דדיינינן הכל כנגע חדש. והכא אמרינן דגררינן הח"ג ועוד של החדשה להח"ג שנשאר מהישנה ומטמאינן לה מיד. י"ל דשאני הכא דכיון דאיכא בהפשיון הועוד יתר על מה שחסר מהאום. הועוד זה מכריע הח"ג של האום לעשותו עיקר. ויהי' הח"ג החדש מצטרף להח"ג ישן. לעשותו כולו ישן. והרי פשה הועוד:
-
-
-###### Boaz on Mishnah Negaim 4:16
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:16](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:16)
-
-
-ואע"ג דכשנולד הפשיון עם מחיה שבו ביחד. לא היה אפשר לטמא הנגע משום המחי' מדלא היתה המחיה אז מבוצרת. דהיינו לפי דעת הר"ש והר"ב באמצע הנגע ממש. וכמ"ש לעיל סימן ל"ג. הרי כבר הוכחנו בס"ד במראה כהן סי' י"ג דא"צ שיהיה המחיה באמצע הנגע ממש. אלא אפילו רחבה מצ"א של המחיה טפי מצד האחר. טמאה. רק סגי כשהמחיה לכה"פ רחוקה משפת הנגע ברוחב ב' שערות. ות"ש דגם מלישנא דמשנתינו מוכח כן:
-
-
-###### Boaz on Mishnah Negaim 4:17
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:17](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:17)
-
-
-ואף להר"ש והר"ב שהבאנו לעיל סימן ל"א. דמחיה צריכה שתהיה מבוצרת. וזו המחיה שנולדה באמצע הפסיון. על כרחך שבשעה שנולדה לא היתה מבוצרת. אפ"ה כיון דהשתא מבוצרת היא והפסיון דינו כאום. חשבינן כאילו היה בהאום סי' טומ' ועבר. ובא אחר תחתיו. ונשארת בטומאתה:
-
-
-###### Boaz on Mishnah Negaim 4:18
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:18](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:18)
-
-
-הפעם אודה את ה'. כי הראני נפלאות בתורתו הקדושה. אשר באורה נראה אור. דבתחלה כתיב ושערה לא הפך לבן בלי מפיק ה"א. ולבתר הכי בשחין ומכוה כתיב ושערה הפך לבן במפיק. ולמה שנתה תורה מדתה לכתוב פעם כה ופעם כה. אולם בתחלה בבהרת שבעור הבשר כתיב שער בנגע הפך לבן וגו' וטימא אותו הכהן. ואמרי' בת"כ כ"מ שנא' שער. הרי כאן שנים. לומר לך שכשיהי' בהנגע ב' שערות לבנות. יטמאו הכהן. ועל זה יפה אמר הכתוב. ואם בהרת לבנה היא וגו' ושערה לא הפך לבן דהיינו ששער א' לא הפך לבן. ורק שער א' הפך לבן. ע"ז קאמר הכתוב והסגיר הכהן את הנגע. דאם תתלבן גם השער שבצדה. יחליטנו. והדר כתיב בשחין ומכוה ושערה הפך לבן במפיק. דהיינו כאילו כתוב ושער שלה הפך לבן. והרי כל שער משמעותו ב"ש. ע"ז קאמר וטמאו הכהן:
-
-
-###### Boaz on Mishnah Negaim 4:19
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:19](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:19)
-
-
-ומ"ש הר"ש והר"ב הכא דכל היכא דתנינן בפרקן ובה שער לבן. לאו היינו שבאו ביחד אלא שבאו אחר הנגע. כבר כתבנו [סימן מ"ד] דלפי ננסות דעת. פשטיות לישנא דפרקן במשנה א'. דקתני השער לבן פוסל בתחלה. וכ"כ בהמשניות שאח"כ לא משמע כדברי רבותינו. ועד כאן לא פליגי חכמים ור' יהושע במשנה י"א אלא במסופק איזה מין קדם. הא ביודע בוודאי שבאו שניהן כאחת. לכ"ע מסתבר שהנגע היה סיבה להשערות. ויוחלט. וכן משמע מהרא"ש כדברינו שכ' שניהן כאחת. ויש מקום להסתפק איזה מהן קדים. משמע דהא ביודע בוודאי שבאו שניהן כאחת אין כאן פלוגתא. וכן מוכח ראיה ברורה לזה מהרמב"ם [פ"ז מטו"צ ה"ב]. שכ' שהבא בחחלה הפך לבן עם ש"ל יוחלט. א"כ כ"ש בבהרת קטנה שבא בתחלה עם ש"ל שנחלט:
-
-
-###### Boaz on Mishnah Negaim 4:20
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:20](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:20)
-
-
-ועוד נ"ל דלבתר דסיים תנא כל פלוגתייהו דר"ע וחכמים אשמעינן דמדכתיב ושער בנגע הפך לבן. דמשמע שכבר היה כל הנגע קודם להש"ל. וכתיב נמי קרא אחרינא. ושערה הפך לבן במפיק ה"א. דמשמע כל שער הראוי לה צריך שיהפכה הנגע ללבן. מהא שמעינן דכל הנגע צריך שיהפך כל השער. ולהכי נקט הכא ד' בבי. (א) בבא קדמאה. בהרת כח"ג וכו' ובהרת כח"ג ובה שער א'. דבכה"ג הפך כולה למקצת השער. אינה רק להסגיר.(ב)בבא תניינא. בהרת כח"ג ושער א'. ובהרת כח"ג בצדה ובה שער א' דבכה"ג הפך מקצתה למקצת השער. ומקצת האחר של הנגע הפך לשער האחר. אפ"ה לא הוה כהפך כולה את כולה. אלא אינה רק להסגיר. (ג) ב ב א תליתאי. בהרת כח"ג עם ב"ש. ובהרת כח"ג ושער א'. דהפך מקצת הנגע את כל השער. ומקצת האחר של הנגע הפך עכ"פ שער א' המגיע לחלקו. אפ"ה אינו רק להסגיר. (ד) בבא רביעאה. היינו כאשר צריך להיות באמת. דהיינו בהרת כח"ג. ובהרת כח"ג ובה ב"ש. דהיינו שהפך כולה את כולו. אז הוא להחליט. ומסיים עלה שפיר. מפני שאמרו אם קדמה בהרת לש"ל וכו'. ר"ל להכי הוצרכתי לפרש לך בכל הני בבי. באיזה אופן תהיה הקדימה שיוחלט על ידה. דצריך שתקדים כל הבהרת לכל השער הראוי לה. ומים עמוקה. דברי פי איש הגדול בענקים. ה"נ רבינו הגדול גאון עוזנו ואור עינינו רב"א זצוק"ל. הוא עוררני לדבר יקר. רק לא ראי זה כראי זה. שהרואה דברי קדשו בספרו הקדוש. יראה שרבינו בדרך אחר הלך. וגם שיבש בבא קדמאה. ואמר שאינה מן המשנה. ואולם אני עני וגוע. ישועתך אלהים תשגבני. וכאפטרוזא בר דנקא. אתנהלה לאטי לרגל המלאכה אשר לפני. בזה השלחן אשר לפני ה' המאזרני חיל ויתן תמים דרכי. ה' צורי וגואלי. ימלא פי תהלתו לנצח:
-
-
-###### Boaz on Mishnah Negaim 4:21
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:21](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/4:21)
-
-
-ומה שתירץ הר"ש דהתם האשה טוענת ברי. והא אלימא מספיקא דבעל אף שחזקת ממון מסייעתו. ולהכי חזקת הגוף עדיף. ק"ל דאמאי לא ניזל בתר חזקה דגופא גם בלי סיועת טענת ברי. והרי חזקה דאורייתא [כחולין ד"י ע"ב]. וא"כ ה"נ ניזיל בתר חזקה. וצ"ע:
-
-
-
-## Chapter 5
-
-###### Boaz on Mishnah Negaim 5:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:1)
-
-
-והר"ש פי' דלהכי לא נקט תנא וכן במחי'. משום דמחי' הבאה ממקום פסיון לא מטמא. דפסיון מטמא רק סמוך להאום מבחוץ. ומחי' בעינן שתהא מבוצרת. ונ"ל כוונתו דאף דהוה מצי למנקט דהמחי' לא נולדה במקום הפסיון. עכ"פ התנא לא רצה להאריך. ועל פי' זה רתוי"ט נטה בכידון. והקשה לשאול. דא"כ למה גבי מחי' לעיל נקט תנא וכן בפסיון. והרי לא ראי זה כראי זה דזה מבפנים וזה מבחוץ. ועוד המטיר כמה קושיית על פי' זה ולבסוף העמיד דברי הר"ש בקושיא. וכפי הנראה מדברי רבינו. רצה להוכיח שפי' הר"ב והר"מ אמת. מדהביא פירושם בראש דבריו דלהכי לא נקט תנא הכא בהלך הפסיון שבא מחי' חלופו. משום דכשהלך הפסיון ובא מחי'. לפעמים יהא טהור. וכגון שהמחי' מיעטה את הנגע. עד שאין הנגע סביב להמחי' כרוחב ב"ש. אולם מאד מאד גדלה עלי מדורת התימה על רבינו הגדול. איך אגב שטפי' הי' יכול לבו מקום אבני שיש טהור להתיישב בתירץ זה. שגם ע"ז ק' רישא דקתני הלך שער לבן ובא מחי' תחתיו דטמא. וק' והיאך נקט מחי'. והרי אפשר שאפילו יהי' מחי' ואפ"ה יהא טהור וכגון שמיעטה המחי' את הגריס של הנגע. עד שאין ברוחב ב"ש מהנגע סביב המחי'. אע"כ דלא חש תנא לזה דכה"ג לא מקרי מחי'. כמו דלא חש לפרש דמיירי שהמחי' כגודל עדשה ושהיא מכונסת. משום דעל כרחך הכי מיירי. דכל שאינה כן לא מקרי מחי'. וכמה ככרין דנרד למרי דכי כי האיר עיני בפירושי שבפנים. אשר כל הרוחות שבעולם לא יזיזוהו ממקומו. ועתה בא וראה כמה גדולים מעשה אלקינו. כי יודע אני כי כשל כח הסבל. כי פוסח עבדיך. ואף גם זאת פסחים בזזו בז. כי ד' דבר בקדשו אני את דכא. ועל כן ימלא פי תהלתו:
-
-
-###### Boaz on Mishnah Negaim 5:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:2)
-
-
-כך כ' הראב"ד. ורתוי"ט כתב בשם מהר"ם דס"ל לעקביא דמדחזרה נגע למקומ' מוכח דהיא היא. ותמהני דא"כ אדמפלגי בשער פקודה. לפלגי בבהרת גופה שהלכה לגמרי וחזרה [כפ"ד מ"ז]. דלעקביא היא היא הישנה. ויהי' עקביא לקולא. דהו"ל כעמדה בעיניה ולרבנן תראה בתחלה. ולאו ממילא שמעת מינה דבשער פקודה פליגי איפכא. ואת"ל דנקט שער פקוד' לרבותא דרבנן. דאע"ג דיש כאן ב' הוכחות דחזרה למקומה. וגם הוכחה דש"ל. וכסברת הראב"ד. אפ"ה מקילי רבנן. א"כ מאן לימא לן דלא מכח האי סברא גופי' עקביא מחמיר. ורק ביש גם שער פקודה. הא בסברת חזרה למקומה לחוד. כסברת מהר"ם מודה לרבנן דלא אמרינן דהיא היא. ומנ"ל להרחיק הפלוגתות דלעקביא אפילו בחד הוכח' מחמיר. ולרבנן אפילו בב' הוכחות שהיא היא אפ"ה מקלינן. אבל אין להקשות למהר"ם דלפי דברי' גם בבהרת בלי שער פקוד' פליגי. א"כ ע"כ הא דתנן לעיל [פ"ד מ"ז] דבכה"ג כשלא פטרו עדיין אמרינן דהיא היא. כעקביא דהכא אתיא. והו"ל סתם ואח"כ מחלוקת. דקיי"ל אין הלכה כסתם [יבמות מ"ב ב']. והרי קיי"ל כסתם מתניתן דהתם [כרמב"ם פ"ו מטו"צ]. י"ל דהא דקאמר דבכה"ג אין הלכה כסתם. אין ר"ל דהלכה דלא כסתם. אלא ר"ל שיוצא מהכלל דהלכה כסתם משנה. ומ"מ אפשר דהלכה כמר או כמר [ועי' רתוי"ט כלים פ"י מ"א ד"ה עצמו'. אולם מתוס' חולין ק"ד ב' ד"ה ר' יוסי נראה שלא פירשו כך הך כללא. דא"כ לא הוו מקשי מידי וע"ש]:
-
-
-###### Boaz on Mishnah Negaim 5:3
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:3)
-
-
-וא"ת הרי ר"ע עצמו קאמר לעיל [פ"ד מ"ח] דבנשאר ח"ג מהישנה. חשבינן לה כליתא. ולפיכך כשגדל אח"כ ח"ג אחר סמוך לה מצטרף ונדונין יחד ככולה חדשה. והרי הכא קאמר ר"ע בעצמו דנדונין ב' החציין כהישנה. ואי"ל דהכא ה"ט משום דהחצי השני חוזר למקומו תחלה. משא"כ לעיל הח"ג השני אינו במקום שכנס האום ח"ג. ליתא. דא"כ מדקאמר ר"ע דמודה דטהור רק בהלכה כולה. וחזרה. לנקט רבותא טפי דאפילו בהלך רק חצי'. וחזר חצי' שלא במקומו תחלה ג"כ נידון כחדש וטהור. י"ל כל שחזר שלא במקומה תחלה הו"ל כהלך כולה שאין כאן רבותא. עוי"ל דהכא שאני. דהשער פקודה מוכיח דהיא היא. ואדרב' ר"ע לשיטתו אזיל וכמ"ש בס"ד ביכין סימן כ"ב:
-
-
-###### Boaz on Mishnah Negaim 5:4
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:4)
-
-
-ומה"ט נקט נמי הכא מלת בתחלה. דלכאורה מיותר. אבל ר"ל דלא כהנך שהזכרנו במשנה ב' וג'. שהשנוי שבהן לא אירע בתחלה. רק לאחר שהוחלט. אבל הכא מיירי בספק שאירע בנגע בתחלה. וכדי שלא תטעה דבתחלה דקאמינא היינו קודם שהוסגר. להכי מפרש טפי דהיינו קודם שהוחלט והוחזק בטומ':
-
-
-###### Boaz on Mishnah Negaim 5:5
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/5:5)
-
-
-ומ"ש רתוי"ט דהה"נ בהי' הספק במחי'. נ"ל דר"ל בהי' בא' מהן בהרת עם מחי'. ובא' מהן בהרת בלי מחי'. וקצצו שניהם בהרתם. אחר שראום הכהן. אע"ג דשניהם עבדי אסורא [כשבת קל"ב ב']. ואפשר שגם אותו שקצץ בהרתו בלי סיט"ו. אף דלא אהני לי' מעשיו. אפ"ה לוקה [ועיי' לקמן פ"י סי' י"א.]. אפ"ה הרי אינו טמא רק אותו שהי' בו המחי'. ולהכי במסופק מי מהם שהי' בו הסיט"ו. שניהן טהורים. ואע"ג שא' מהם כבר נזקק לטומ'. עכ"פ מדלא הוחזקו שניהן לטומאה כלא הוחזקו דמי וכדמשמע במשנה ה'. ומהו' משה טארן נ"י אמר דכוונת רתוי"ט שהי' בו כגריס וסגרו שבוע א' או ב'. ובסוף ההסגר מצא בו ב' בהרות. ובאחת יש מחי'. ומסופק אם זאת שהמחי' בה היא הישנה. ונמצא שהאחרת חדשה וצריכה ב' הסגרות אחר שיטהר מהמחי' שבחברתה. או שאותה שהמחי' בה. חדשה היא. ונמצא שהאחרת נפטרה לגמרי אחר הסגר ב':
-
-
-
-## Chapter 6
-
-###### Boaz on Mishnah Negaim 6:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:1)
-
-
-ונ"ל דהא דצריך רבינו לומר דהנ"מ הוא שאם הלכה המחי' וכו'. וכ"כ גם רתוי"ט. וק' ול"ל שהלכה המחי'. והרי בל"ז מדפשתה הנגע מצ"א אין המחי' תו באמצע הנגע ממש. ש"מ דס"ל לרבותינו דא"צ שתהי' המחי' באמצע הנגע ממש. רק סגי בשרחוקה מכל שפה רוחב ב"ש. ואפילו רחבה בצ"א יותר מבחברתה. טמאה [עיין פ"ד סי' ל"ג]:
-
-
-###### Boaz on Mishnah Negaim 6:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:2)
-
-
-כך פירשתי ע"פ הגירסא השנייה שהביא הר"ש ואוקי למתני' כשהבהרת היא כגריס בלי המחיה. אמנם רבינו הרא"ש הניף ידו בעים רוחו על פי' זה. וכ' שתלמיד טועה הכניס בוקי סריקא אלו. ונטע קמשוניו על שדה קודש של רבינו שמשון. דאי כדבריו דמתני' מיירי בבהרת שהיא כגריס. א"כ אמאי אמרינן דכשנתמעט' הבהרת טהורה. הרי אפשר שתתמעט הבהרת עד שלא תשאר רק היא ומחיתה כגריס. ואפ"ה תהיה טמאה. דהרי לכ"ע בהכי סגי שתטמא הבהרת. ולכן רבינו הרא"ש רוח אחרת היה אתו בפי' המשנה. וכ' דמיירי בבהרת שהיא ומחיתה כגריס. וגרס בסיפא רבתה המחי' טהורה. והיינו מדאין כעדשה נגע סביב להמחי'. אולם לעני בדעת כמוני קשה לאוקמי מתני' כן. דהרי ברוב המשניות שבידינו גרסינן. רבתה המחי' טמאה. ותו דאי מתני' איירי כרבינו הרא"ש. מי הוה סני לתנא לומר בהרת שהיא ומחיתה כגריס כלעיל [פ"ד מ"ו]. ותו דאי נגרס בסיפא רבתה המחי' טהורה. למה לא כלל התנא במחי' רבתה או נתמעטה. דכיון דדיניהן שוה. הכי הול"ל רבתה המחי' או נתמעטה טהורה. ותו הרי במשנה ג' נקט ממש כהך לישנא דמשנה ב'. ושם א"א לומר דמיירי בהיא ומחיתה כגריס. דהרי מחי' פחותה מכעדשה וודאי אמ"צ לשיעור נגע [כתוספתא פ"ב]. וא"כ אמאי ברבתה בהרת טמאה. אלא וודאי מיירי התם בשהבהרת כגריס מלבד המחי'. וא"כ איך נימא דמשנה ב' דנקט בהך לישנא ממש מיירי בשהבהרת היא ומחיתה כגריס. אע"כ דגם משנתינו מיירי בבהרת שהיא כגריס מלבד המחי'. ואי משום קושיות דרבינו הרא"ש. דא"כ בנתמעט הבהרת אמאי טהורה. הרי אפשר שתתמעט עד שלא ישאר רק היא ומחיתה כגריס ותהי' עדיין טמאה. י"ל לר"ש לשיטתי' וודאי ל"ק כלל. דהרי לדידי' לא מצינן לאוקמא כגון שהעדשה שחסר מהגריס של הבהרת. הי' בולט ממנה מן הצד כזה . דהיינו שהמרובע הגדול הוא הבהרת. היא ומחיתה שבאמצעה שניהן יחד כגריס. ומזה המרובע היה בולט בהרת כעדשה מן הצד. ואי מיירי בכה"ג א"כ יפה הקשה רבינו הרא"ש. דהרי בין שיתרבה הנגע מתוך העדשה הזה או יתמעט משם. נשארת הנגע בטומאתה. דהרי אפילו יעבור כל עדשה ההוא שמן הצד של המרובע הגדול. עדיין נשאר בהרת שהיא ומחיתה יחד כגריס. אבל הרי להר"ש לשטתי' א"א דמיירי מתני' בכה"ג. שבולט כעדשה בהרת מן הצד. דהרי הר"ש ס"ל דמחי' צריך שיהא באמצע הנגע ממש [כמ"ש בס"ד במראה כהן סי' יג]. וא"כ אם יהי' כעדשה נגע בולט מהבהרת מן הצד. לא יהי' המחי' באמצע בהרת במדה שוה לכל צד. אלא דלהר"ש דאוקי למשנתינו שהבהרת בלי המחי' הוא כגריס. היינו שכשיעור עדשה החסר מהגריס של גוף הנגע ע"י המחי' שבאמצע' נתוסף בשיעור כזה כעדשה סביב הבהרת. דהיינו שנעשה מעדשה י"ב רצועות כזה ומפני שגודל עדשה הוא כרוחב ב"ש על ב"ש. א"כ הי' אורך כל הרצועה כרוחב ב"ש. ורוחב כל רצועה כרוחב ששית שער. ונקיף עם י"ב רצועות הנ"ל את ח' עדשי הנגע שמקיפין את המחי'. ומפני שד' עדשים שבד' זויות הנגע יש בהם ב' צדדי העדשה מגולים. לפיכך צריך י"ב הנ"ל לסבב כל קצוות החיצוניות של כל הנגע סביב כזה. נמצא יתרחב הנגע ע"י הקפה זו כרוחב ששית שער לכל צד. ויהי' מקצה המחי' עד שפת הנגע לכל צד. כרוחב ב"ש וששית כך מוכרחים אנו לומר לדעת הר"ש דמצריך למחי' שתהי' באמצע הנגע ממש. ואוקי למתני' דהכא שהבהרת היא כגריס מלבד המחי'. וא"כ סרה תלונת רבינו הרא"ש על פי' זה. שהקשה דא"כ כשנתמעט הנגע כגריס אמאי טהורה. הרי עדיין נשאר נגע שהיא ומחייתה כגריס. במהכ"ר אם לאחר שנתמעטה ישאר נגע שהיא ומחיתה כגריס. על כרחך שלא נתמעטה הנגע רק חלק ששית מרוחב שערה. ואיך יעלה על הדעת שיהי' הכהן יכול לשער שנתמעטה הנגע משהו מן המשהו כזה. והרי גם על רוחב שער א' אנו מצטערים היאך היה יכול הכהן לשער רחבה אם לא על ידי כלי אומנות נפלא מאד. ומה גם שיהיה יכול לשער הוספה או גירעון בהנגע בשטח חלק ששית מרוחב השער. אשר הוא רק קו מחשביי. ולא יגידוה לנו כל כלי אומנות הנפלאים שבעולם. אע"כ שנתמעטה באופן שיוכל הכהן להרגיש והיינו באופן שאמרנו שלא נשאר כגריס מהנגע. ושפיר קאמר תנא סתמא נתמעטה טהורה. כל שנתמעט הנגע באופן שניכר המיעוט ההוא לעין הכהן שוב לא נשאר כעדשה לכל צד סביב המחי'. אלא דאעיקרא ק"ל היכא אפשר דנוקמא להא דקא' הר"ש שהי' נגע כגריס מלבד המחי'. דהיינו שהיתה הבהרת מתפשטת סביב המחי' כשיעור ב"ש וחלק ששית מרוחב שערה. ולא יותר. במה אדע אותו חלק ששית מרוחב השער'. הר"ז למעלה מהשגת חוש הראיי' ומדידה. ותו ק"ל איפכא לדעת הר"ש. דא"כ אמאי ברבתה המחי' טמא' הרי כשתתרבה המחי' עד שיורגש לעין הכהן. והנגע היתה בולטת לכל צד סביב להמחי' רק ברוחב ב"ש וחלק ששית מרוחב שערה. על כרחך כשהרגיש הכהן שנתמעטה. לא נשאר מהנגע כעדשה סביב המחי'. ואמאי טמאה. אולם כבר אמרנו [במראה כהן שם] וגם הוכחנו בס"ד כמה פעמים במכילתן. דא"צ שיהי' באמצע הנגע ממש. רק סגי בשלא יהי' רוחב הנגע סביב המחי' פחות מעדשה. ואפילו יהי' בצד א' טפי מזה לית לן בה וטמא. וא"כ תתישב קושי' הרא"ש כפשוטו. די"ל דלעולם משנתינו מיירי כשהבהרת כגריס מלבד המחי'. והיינו שהעדשה החסר משיעור גריס שבהבהרת ע"י המחי' שבאמצעה. אותו עדשה בולט מן הצד של הבהרת. וכמ"ש בציור הראשון לעיל. והא דקאמר נתמעטה הבהרת טהורה ר"ל ברבתה הבהרת. א"א בשום גוונא שתהי' טהורה. דבין שרבתה לכל הצדדים סביב המחי' או שרבתה רק מצ"א. עכ"פ הרי פשתה וטמאה. אבל בנתמעטה הבהרת אפשר שיהא טהורה. דהיינו בנתמעטה בשום מקום שרחבה שם סביב המחי' רק כרוחב עדשה. חוץ בנתמעטה במקום עדשה הבולט. דשם פשיטא שאפילו ינטל העדשה כולו. תשאר עדיין היא ומחיתה כגריס. והדר קאמר. רבתה המחי' טמא'. ר"ל ג"כ כלעיל. דהיינו אפשר שתתרבה המחי' ותהי' טמאה. וכגון שתתרבה המחי' נגד מקום עדשה הבולט. אבל נתמעטה המחי' בכל מקום שתתמעט נטהרה הנגע. דהרי אין בה אז כעדשה. ובהא יתישב נמי מה שיש לדקדק במשנתינו. דכיון דדין רבוי ומיעוט הבהרת ורבוי ומיעוט המחי' שוין בדינן. דכשנתרבה זה או זה טמאין. וכשנתמעט זה או זה טהורי'. א"כ למה לא כללן תנא. והכי הול"ל. רבתה הבהרת או המחי' טמא'. נתמעט זה או זה טהור'. אבל לכי תידק בהנך מילי אתה תחזה דלא ראי זה כראי זה. ודין שניהן אינו שוה. דכשתתרבה הבהרת. בכ"מ שתתרבה טמא טמא יקרא. משא"כ במחי' שתתרבה. רק אפשר שיהי' טמא. והיינו כשתתרבה מול עדשה שבולט מהנגע מן הצד. ובנתמעט זה או זה הוא ממש להיפך. דכשנתמעטה הבהרת רק אפשר שיהא טהור. והיינו כשתתמעט שלא במקום עדשה הבולט. אבל המחי' בכ"מ שתתמעט טהור'. משום דבכל גוונא הרי לא נשאר מחי' כעדשה. לכן דעת שפתי' ברור מללו במשנתינו לבלי למחתינהו לבהרת ומחי' ברבויין ומיעוטן בחדא מחתא. וא"ת עכ"פ כיון דלפי"ז הא דקאמר התנא נתמעטה בהרת טהורה ורבתה המחי' טמאה. תרווייהו רק בדרך אפשר קאמר. ור"ל שזה אפשר שיהי' טהור וזה אפשר שיהי' טמא. והרי בכל א' מהן אפשר נמי להיפוך. א"כ הו"ל למנקטינהו לרבוי ומיעוט שבכל א' בחד לישנא. דהיינו רבתה או נתמעטה הבהרת טמאה. רבתה או נתמעטה המחי' טהור'. י"ל דרצה תנא למנקט גוונא שיהי' בהרת ומחי' שוין. דשניהן בנתרבו אפשר שיטמאו. ושניהן בנתמעטו אפשר שיטהרו. להכי בנתמעט בהרת נקט אפשריות טהרתה. כדי לדמותה לנתמעט המחי'. שא"א בה שלא יהי' טהור. דהרי בנתמעט אין בה כעדש'. ובנתרבה מחי' נקט לשון טמאה כדי לדמותה לנתרבה בהרת שא"א שלא תהי' טמאה. וקמ"ל בזה שאפשר שיהי' דין רבוי ומיעוט של בהרת ומחי' שוין. ולאפוקי ממשנה ג' כשהבהרת כגריס והמחי' שבתוכה פחותה מכעדשה לר"מ התם אין דינו שוה. דבהרת שרבתה וודאי טמאה. ונתמעטה וודאי טהורה. ובמחי' בין שרבתה ובין שנתמעטה לר"מ טמא'. ובהא מיושב נמי מה דק' דעכ"פ אמאי באמת לא נקט תנא בכה"ג. שהבהרת היא ומחיתה כגריס כיון דבהכי סגי. והול"ל דבכה"ג כשרבתה הבהרת טמא'. נתמעטה טהורה. ובמחי' בין שרבתה או נתמעטה טהורה. י"ל דהיינו דאמרן. דרצה למנקט גוונא שיהי' הבהרת ומחי' שוין. דבשניהן בנתרבו אפשר טומ'. ובנתמעטו אפשר טהרה וכדאמרן. אבל אי הוה נקט היא ומחיתה כגריס הרי בשרבתה בהרת טמא'. ובמחי' אפילו רבתה טהור'. מדנתמעט עי"ז הבהרת. עוד י"ל דלהכי נקט תנא גוונא שהבהרת לבד כגריס משום רבנן דמשנה ג'. ולאשמעינן דבשהמחי' אינה כגריס השוו חכמים מדתן בזה עם כשהבהרת לבד כגריס והמחי' לבד כעדשה דבשניהן ס"ל דכשרבתה מחי' טמאה וכשנתמעטה טהורה. ואברכה ד' בכל עת אל דעות ד' אשר חנני לברר כל זה:
-
-
-###### Boaz on Mishnah Negaim 6:3
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:3)
-
-
-וא"ת פשיטא ומאי קמ"ל. וי"ל משום דסד"א דרק בתחלה צריך שתהיה המחי' מבוצרת. אבל כשהוחלט פ"א ע"י שהיתה המחי' מבוצרת. אף שאח"כ רבתה המחי' לצד א' נשארת בטומאתה. דלא דמי לדלעיל [פ"א מ"ה] דמבוצרת ונעשת מן הצד. דנטהרה. התם לא הוחלט' עדיין אחמול. אבל הכא שהוחלטה כבר לא. וקמ"ל הכא דאפ"ה כל שהשתא אינה מבוצרת נטהרה. וקמ"ל עוד רבוי ונתמעט. דגם כשרבתה המחי' יותר מהעדשה. אם הבהרת מקיפו סביב ברוחב עדשה. ג"כ מצטרף המחי' שבתוכה לשיעור גריס. ולא תימא רק מחי' כעדשה מצטרף לשיעור גריס ולא כשמרוחק חלק הבהרת שמצד א' מהחלק שכנגדו טפי מכעדשה:
-
-
-###### Boaz on Mishnah Negaim 6:4
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:4)
-
-
-ונ"ל דהא דצריך למנקט תרתי. נתמעטה והלכה. ה"ט. דאי הוה תני רק נתמעטה סד"א דבנתמעט מצ"א סגי. והר"ז ליתא. מדעדיין נשאר שיעור מחי' בשאר הצדדים וראוי להשאר החיצונה בטומאתה. להכי נקט נמי גוונא דהלכה לה. לגלויי' דנתמעטה נמי בכה"ג מיירי. והיינו שנתמעטה בכל הצדדים סביב עד שלא נשאר רוחב עדשה ממנה בשום צד. דהו"ל דוגמת הלכה לה:
-
-
-###### Boaz on Mishnah Negaim 6:5
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:5)
-
-
-ול"מ הי' נ"ל דהך בבא ד"ה היא. דאפילו לר"ע לעיל במשנה ה'. דס"ל דגם כשפשתה פנימי' לא מחשב פשיון. זהו דוקא כשפשתה פנימי' לתוך מחי' של חיצונה. דכיון דגם כשלא פשתה חיצונה לתוך המחי' מקרי המחי' פנימי' להחיצונה. ונטמאת עי"ז להכי אינו בדין שיחשב אותו מקום חוץ לגבי פשיון פנימי'. אבל הכא שרק בהק מפסיק בין נגע הפנימי להחיצון. לפיכך דוקא לגבי פשיון של החיצונה לשם. שהבהק באמת פנימי לה אמרינן דאין נגע פושה לתוכה. אבל כשפשתה פנימי' שהבהק חוצה לה. הרי כל בהק כשאר עור הבשר הוא שהוא מחוץ להנגע. ושפיר מקרי פסיון לפנימי'. ומה"ט נמי נקט פחות מכעדשה לרבותא. דאע"ג שאין בו פנימי' לחיצונה רק רוחב פחות מכעדשה. דהיינו רק רוחב שער א'. אפ"ה מחשב אותו משהו חוץ לפנימי'. ופנים לחיצונה. ולפי"ז שפיר איצטריך לאשמעינן הך בבא. דקמ"ל דאף שכשהבוהק הוא בפנים נחשב כעור הבשר להפנימי'. שכשפשתה לשם. מחשב פשיון וטמאה. אפ"ה כשפשתה החיצונה להבהק. מחשב כפשה לתוכה. ואת"ל הרי הך רבותא הוה מצי נמי לאשמעינן בשיש מחי' פחות מכעדשה בין חיצון לפנימי. דמחשב אותו קצת מהעדש' פשיון לפנימי ולא לחיצונה. י"ל משום דמחי' פחות מכעדשה. פלוגתא דר"מ ורבנן היא [בתוספתא פ"ב]. דלר"מ כל נגע שאינו כגריס רק עם מחי' פחות מכעדשה שבתוכה יסגיר. דס"ל דגם מחי' פחות מכעדשה מחשב כפנימית של הנגע ומצטרף לה. א"כ לדידי' ה"נ הכא מחשב כפנימית נגד החיצון. ואין הנגע הפנימי פושה לתוך שם. מדהו"ל כפושה לתוכה ולרבנן שם כל מחי' פחות מכעדשה כעור הבשר דיינינן לה. ואמ"צ לשיעור גריס של הנגע. א"כ לדידהו כשאר עור הבשר דיינינן לה ויש בו סימן לפשיון לפנימית ולא לחיצונה [ועי' לעיל מ"ג ודו"ק]. אולם הרמב"ם והר"ב כתבו דלהכי לא נקט בהק כעדשה. משום דאז הי' טמא משום מחי'. דמחי' מטמא בכל מראה. ורתוי"ט הרבה להקשות קושיות עצומות ע"ז. והביא ראיות חזקות דכל שמראיתו כבוהק אמ"ט משום מחי'. לכן ידו הדה לפרש כפירוש הר"ש ז"ל יע"ש. ואני הדל לא הבאתי פי' זה. משום דלפי קוצר שכלי לא אוכל מלט משא מלומר דלפענ"ד זהו דוחק גדול לומר דהי' בוהק דקאמר משנתינו. היינו שהבהק מפסיק בין הנגע למחי'. והרי ההפסק שבין נגע למחי' לא נזכר לעיל מינה כלל. והיאך תלא תניא בדלא תניא. אולם כדי שלא לעשות רבותינו אשר מימיהן אנו שותין כל היום. כטועין ח"ו בדבר משנה. ועוד שהרי גם הרא"ש אשר ידוע כי כל דרכי' כעשתרות קרנים מידו לו גם הוא בפירושו שלא ראהו רתוי"ט [כדמוכח בכמה מקומות] פי' משנתינו כרמב"ם והר"ב. על כרחך נכוף אזנינו לשמוע. שכל המקומות שהביא רתוי"ט שנזכר שם דבהק אין דינו כמחי'. היינו בהק פחות מכעדשה. ואת"ל א"כ מראה מחי' נמי כשהיא פחות מכעדשה לא שמה מחי'. והו"ל להתנא למנקט מחי' פחות מכעדש'. י"ל דלרבותא נקט בוהק דאף שהוא לבן ומראה חולי. אפ"ה מדבוהק נמוך מד' מראו' טהור. ואדונינו רב"א זוצוק"ל פי' משנתינו דה"ק. בהק או מחי' פחות מכעדשה. וראו כי רבותינו הגבורים פלגי שויסקי. ואנא עניא קטין חריך שקא מקולבאי פלגינא אמגוזא ופסחים בזזו בז. כי יד ד' עשתה זאת ויהי לי לישועה:
-
-
-###### Boaz on Mishnah Negaim 6:6
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/6:6)
-
-
-ומ"ש רבינו הראב"ד שבראשי אברים אין גידול שיער. במחכ"ר זה היפך המוחש. דהרי בראש החוטם של זקנים יש לפעמים שערות קטנות כדי לקרוץ בזוג. ותו דגם לקמן ספ"ט לא הקשו לר"א רק מפס ידו שאין שם א' מג' סימני'. משמע דבראשי אברים שפיר אפשר בהם עכ"פ פסיון וש"ל. וצ"ע. ולע"ד אאמ"ו הגזצוק"ל להכי לא נקט אמ"ט בבהרת. מדסד"א דגם אין נגע פושה לתוכה. והא ליתא. דאע"ג דאין שם מטמא בבהרת. עכ"פ נגע שבחוץ פושה לתוכן [כהר"ב פ"ח מ"ה]. ורק בביהס"ת במשנה ח' דאין מטמא בבהרת. וגם אין נגע פושה לתוכן. קתני שפיר ואלו אמ"ט בבהרת ודפח"ח. דבזה מתורץ גם קושיתינו ביכין. ובזה תירץ ע"ר הגזצוק"ל גם קושיית הגאון יעב"ץ שהקשה דאי נימא כהראב"ד דרא"ב אפילו בנגע אמ"ט א"כ ל"ל קרא בר"א דמילה שמותר לקוצ' הרי רק בראויי' לטמ' אסור לקוץ [כפ"ז מ"ד] והרי לראב"ד אינו ראוי כלל. והשיב ע"ר זצוק"ל דהתם מיירי בפשה לתוכה. ולבו"ת נ' דהתם כשהנגע הוא מן הצד שבראש:
-
-
-
-## Chapter 7
-
-###### Boaz on Mishnah Negaim 7:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:1)
-
-
-ויש לדקדק ל"ל דכלל תרווייהו בכלל ופרט. והוצרך להאריך. הרי הוה סגי לן למנקט רק הפרט בלשון קצר. והכי הול"ל. בראש וזקן ונקרחו. בשחין ומכוה ונעשו צרבת. וכדנקט לעיל בעובד כוכבים. ונתגייר וכו'. וי"ל דה"ק. דאפילו הי' הבהרת בראש ובזקן. בשחין או מכוה שהי' שם. לא אמרינן דמדיש במקומ' ב' מיני פטור. הו"ל כליתא הבהרת כלל שם דמי. ולפיכך כשחזר ונקרח ונצרב. אז הבהרת שנראה שם עדיין פנים חדשות הוא. קמ"ל:
-
-
-###### Boaz on Mishnah Negaim 7:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:2)
-
-
-כך הי' נ"ל פי' משנה חמורה הזאת. וכן נראה ג"כ דעת הרמב"ם [בפ"ו מטו"צ] שפסק כרבנן וטהור' לגמרי. אולם שפיל ואזיל בר אווזא ועינוהי מטייפין בתוספתא [ספ"ב דמכילתין]. שם כתוב הדר הוא כך. ראב"י אומר הואיל ותחלתו וסופו טמא. טמא. וחכ"א יראה בתחלה. ופי' הר"ש. דנ"מ בפלוגתיי' אם פשתה השתא. לראב"י טמא. ולרבנן יראה בתחלה ויסגיר. מדאין פשיון מטמא בתחלה. עכ"ל הר"ש. וא"כ מדדחיקא לן מילתא טובא לאפושי בפלוגתא. לומר דרבנן דתוספתא אינן רבנן דמשנתינו לפיכך צ"ל דהא דקאמר משנתינו וחכמים מטהרים. ר"ל שלא יוחלט בפשיון. וכמו שפי' הר"ש התוספתא. ולפי"ז א"א תו לומר דפלוגתייהו דראב"י ורבנן יהי' בכל ד' אופנים הנ"ל. דהרי באופן א' שאמרנו. דהיינו בשאירעו כל השינויים שבמשנתינו מחיוב לפטור ומפטור לחיוב. הכל קודם שבא לפני הכהן. ואח"כ הובא לפני הכהן בזמן חיוב בתרא עם פשיון. בכה"ג א"א לומר שראב"י מטמא ע"י פשיון זה. דהרי השתא הוא הפעם הראשון שבא לפני הכהן. והרי כו"ע ס"ל דאין פשיון מטמא בתחלה. אע"כ דלפי התוספתא שזכרנו רק בג' האופנים האחרים הנ"ל פליגי. דהיינו שבא לפני הכהן בזמן חיוב. והסגירו. ובתוך ימי הסגרו נתהווה מקום פטור. ובסוף ההסגר שוב מצאו הכהן במקום חיוב עם פשיון. דלראב"י אמרינן דהיא היא הראשונה. ומדפשתה יחליטנה. ולרבנן ס"ל דמדהפסיק בינתיים מקום פטור. אמרינן דזאת בתרא נגע חדש הוא. ולהכי יסגירנה. ואע"ג דבהלכה תוך ימי ההסגר וחזרה בסוף ההסגר. אמרינן לעיל [פ"ד מ"ז] דדיינינן שהיא היא. י"ל התם בשעה שהלכה תוך ימי ההסגר הי' עכ"פ המקום ראוי לנגע. משא"כ הכא כיון שנתהווה מקום הנגע בינתיים מקום פטור. דיינינן לה כאילו פטרו הכהן לגמרי ביני וביני. וזאת הבתרא נגע חדש הוא ותראה בתחלה. וכ"כ פליגי באופן ג' הנ"ל. דהיינו שהסגירו הכהן בזמן חיוב. ובסוף ההסגר מצא' הכהן במקום פטור ופטרו. ולאחר הפטור שוב חזרה למקום חיוב עם פשיון. דלראב"י דיינינן לה שהיא היא הראשונה. ולפיכך הו"ל ככל פשיון שאחר הפטור דיוחלט [כפ"א מ"ג]. ואע"ג דלעיל [פ"ד מ"ז] אמרינן דבהלכה ופטרה. וחזרה לאחר הפטור תראה בתחלה. י"ל דס"ל לראב"י דהתם שאני שהלכה לגמרי ביני ביני. משא"כ הכא הרי הנגע נשארת ביני ביני במקומה. רק שהי' מקום פטור שם ביני ביני. אבל רבנן ס"ל דלא מחלקינן בהכי. אלא דיינינן לה הכא כהלכה וחזרה הנ"ל ותראה בתחלה. וכ"כ פליגי באופן הד' שזכרנו. דהיינו שכשהיתה בתחלה במקום חיוב היה בה סיט"ו. דהיינו ש"ל או מחי'. והחליטו הכהן. ואחר ההחלט נקמט מקומה. וטיהרו או לא טיהרו הכהן. ואח"כ חזרה להתהוות מקום חיוב. וגם עבר הש"ל והמחי'. אבל נגד זה בא לה פשיון. דלראב"י אמרינן דהיא היא. והרי בכה"ג אמרינן לעיל [פ"ה מ"ב] דבעבר ש"ל ומחי' ובא פשיון תחתיו דהרי הוא בחלוטו. ולרבנן שאני הכא. דהפסיק מקום פטור בינת ים. הו"ל הך בתראה כנגע חדש. ואין פשיון פוסל בה בתחלה. ולהכי יסגיר. כך נ"ל פי' המשנה לפי התוספתא. אבל להרמב"ם דס"ל דלרבנן טהור לגמרי אפשר לומר שהי' לו הגירסא בתוספתא לרבנן תראה כתחלה. בכ"ף הדמיון. וכ"ה הגירסא לפני בלשון התוספתא שהביא הר"ש [וכן מצינו בכמה דוכתי שמשונה גירסת התוספתא שבהר"ש מהגירסא שבתוספתא שלנו]. וס"ל להרמב"ם דמ"ש התוספתא כתחלה. ר"ל תראה כאילו עדיין היא במקום פטור. דהיינו כמו שהיתה קודם שחזרה למקום החיוב. א"נ שבאמת הי' להרמב"ם הגירסא בתוספתא. וחכמים אומרים טהור. אמנם אין להקשות במשנתינו למה לא הזכיר התנא היאך יהיה הדין אם נתהווה הנגע בזמן חיוב ונתקיימה עד זמן פטור. די"ל דה"ט משום דזה ממילא שמעינן לה. דבכה"ג לכ"ע טהור. וגם זה פשוט דכשראהו הכהן בזמן חיוב עם סי' טומאה והחליטו. אף דאח"כ נתהוות במקום פטור. לא אמרינן דטהור למפרע. דהרי לא עדיף מאילו עברה הנגע לגמרי. ולפיכך צריך להתטהר בצפרים וקרבנות מהטומאה דמקודם. אולם מה שלא הזכיר התנא. בהי' בהרת בעור. ונקמט. וחזר ונתפשט. מה דינו. בהא מסתפיקנא. מי נימא דדינו כאינך שזכר התנא. או דילמא שאני אינך שנתבטל הנגע לגמרי ביני ביני. אבל נגע שבעור הבשר ונקמט. הרי כיון שהנגע עומד בעינ' רק שנתכסת הו"ל כמוח' בקופסא. ואפילו לא חזרה הרי היא בטומאתה כבתחלה. וכן נראין הדברים דהרי פטור ביהס"ת ילפינן מדכתיב לכל מראה עיני הכהן [כהר"ש פ"ב מ"ד] והיינו שיהא הנגע במקום שנראה להכהן. וא"כ נגע זו שכבר ראהו הכהן וטימאו. ומה יועיל שחזר ונקמט. וכי צריך שיהי' הכהן רואהו לעולם. אלא כיון שראהו פעם אחת וטימאו משום סיט"ו שהי' בו. נשאר בטומאתו אף שנקמט העור ונתכסה אח"כ והרי הוא כאילו כסהו במטפחת דלא ס"ד שיטהר עי"ז. מדא"א בו כל מראה עיני הכהן. אבל להרמב"ם [ספ"ו מטו"צ] ילפינן פטור דביהס"ת. מדכתיב בעור בשרו. ור"ל דכל שנקמט ונתכסה המקום שבו הנגע. שוב איננה בעור הבשר. וכליתא דמי ונטהר ולפיכך צ"ע הך דינא:
-
-
-###### Boaz on Mishnah Negaim 7:3
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:3)
-
-
-ונ"ל עוד דבהא פליגי. דראב"ע ס"ל דכמו דלעיל [פ"ד מ"ז] בהי' בו נגע. ולאחר שנפטר ממנה נשתנה למראה אחרת שבד' מראות. אפ"ה אמרינן דהיא היא. ונשאר בפיטורו. ה"נ הכא בנתהווה הנגע בזמן פטור ונתקיימה עד זמן חיוב נדונת כהיא היא ופטור. ור"א חסמא ס"ל. דדוקא בב' לטיבותא שנולדה הנגע בזמן פטור. וגם בזמן חיוב הוכהה מראיתה נמוך מהמראה שבתחלה. והרי כל כהה הוא בכלל עז ולפיכך הו"ל שפיר כאילו זאת הכהה כבר היתה בזמן פטור. להכי בכה"ג מדמינן לה להוכהה מראיתה דהתם. ונשאר בפטורו. אבל בחדא לטיבותא דנולד בזמן פטור. אבל אח"כ בזמן חיוב הועז לבנינותה טפי מבתחלה. דוקא התם מקלינן דמשום דב' המראות הן בזמן חיוב אמרינן דהיא היא. אבל הכא דמראה הראשונה הי' בזמן פטור. לפיכך הו"ל כאילו עדיין איננה בעולם וכשנתהפכה השתא בזמן חיוב למראה אחרת שאינה בכלל מראה הראשונה. הו"ל כנגע חדש ממש. ותראה בתחלה. ור"ע ס"ל דבין שנתחזקה או הוכהה המראה. אין שום מראה בכלל חבירתה. וא"כ דוקא התם. שנתהוות בזמן חיוב. אמרינן דהיא היא. אף שנפטר ביני ביני. אבל הכא שנתהוות בזמן פטור. הו"ל כאילו עדיין אינה בעולם אז. וכשנתהוות השתא בזמן חיוב במראה אחרת הו"ל כפנים חדשות ותראה בתחלה:
-
-
-###### Boaz on Mishnah Negaim 7:4
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:4)
-
-
-והנה לא נזכר בתוספתא מי האומר התחלתי וכו' ומי הם שהשיבו לו יפה אמרת. ואעפ"כ מבואר הדבר דתנא דתוספתא אעובדא דמשנתינו קאי. וקיצר בלשון מדלא רצה בתוספתא רק לפרש קצת ראיות של ר"ע שלא נתפרשו במשנתינו. ולכן קיצר נמי בתוספתא ולא הביא דגם בתלש סיט"ו בעמדו לפני הכהן מטהר ר"ע. ובמחכ"ר תוי"ט טעה בזה. במה שהעתיק התוספתא מהר"ש. ושם כ' הר"ש אח"כ. וז"ל אחד עומד וכו'. והי' סבור רתוי"ט שזה ג"כ מדברי התוספתא. ולהכי כ' עלה רתוי"ט שמה שכתוב כך בתוספתא ד"ה היא. וגם במשנה רצה לפרש כן. דהאי אחד עומד וכו' בבא בפ"ע וד"ה היא. ובמחכ"ר גם זה א"א. דהרי בתוספתא חזינן דמיגז גייז בלישני' וכדאמרן. וגם לא הביא בהתוספתא כלל דין התולש סיט"ו בעמדו לפני הכהן. ולהכי לא הביא התוספתא נמי ראיית ר"ע על טהרתו בזה. ורק הסתפק בהתוספתא בהבאת הראיה דמפני שלא ראהו הכהן וכו' משום דבהך טעמא סגי לן משו"ה לטהר להתולש סיט"ו בתוך ימי הסגר. אבל תולש סיט"ו לפני הכהן שלא הביא דינו איך יביא ראי' לטהרתו. ובפרט שהראי' פשוטה ונגלת לכל עין שהראי' שהביא בתוספתא אינה ראי' העיקרית. דא"כ דזהו הטעם העיקר. דמפני שלא ראה הכהן עדיין סיט"ו שבו. ק' וכי טומאת הנגע בראיית הכהן תליא והרי בפירוש תנינן לעיל [מ"ג] עודהו מחליט וכו' פטור. אלמא דאף שראה הכהן הסיט"ו. אינו מוחלט עדיין עד שיחליטנו בפירוש. אלא כך כוונת הראי'. מפני מה עד שלא בא לפני הכהן טהור. מפני שלא ראה הכהן סיט"ו שבו ולא החליטו עדיין. א"כ ה"נ בין בתלש הסיט"ו תוך ימי הסגר. או בשעה שעומד לפני הכהן. עכ"פ כיון שבזה ובזה לא החליטו הכהן עדיין בפירוש טהור. והיינו דקאמר במשנתינו ובהתוספתא הביא להם ראיות. ומה לשון ראיות דקאמר לשון רבים. והרי רק ראי' א' הוא שהביא. אע"כ כדברינו שבאמת ב' ראיות הביא ר"ע. א' על התולש בימי הסגירו. והוא הראי' שהביא בתוספתא ומינה הוציא גם הראי' הב' על התולש סיט"ו בעמדו לפני כהן והוא הדין שהביא במשנתינו. ומה"ט נמי קאמר לשון התחלתי להביא להם ראיות וק' מה לשון התחלתי. וכי איזה ראיות הובא על זה בסוף. דקאמר על ראיותיו לשון התחלתי. הכי הול"ל הבאתי להם ראיה. אע"כ דה"ק מן הב' ראיות שהי' לי בזה התחלתי להביא מהם הראי' שהי' נצרך לי לתשובת שאלתי להם דמזה הוכחתי גם הראי' השני' על התולש סיט"ו לפני הכהן דטהור. ולהכי אחד העומד וכו'. א"נ ה"ק. התחלתי להביא ראי' גם על דבר חדש שלא שאלתי מהם עדיין עלי' שגם זה יהי' טהור. מיהו י"ל דלהכי קאמר התחלתי מדלא רצה להורות הלכה לפני רבותי' להכי קאמר לשון התחלתי. ר"ל לדון לפניהם בראיותי. והם גמרו הדין והודו לדברי. וכמפורש בתוספתא ואשכחן דכוותה לקמן [ספ"ט. ופי"א מ"ז] שאפילו טעם הדין לא התערב בנפשו התלמיד לומר לפני רבו בלי נטילת רשות. ועתה ראו נא אחי כי בחסדו מקים מעפר דל. דכמה הוה דחיק לן טובא לילך בעקבות רתוי"ט. ולומר שאחד הבא דקאמר תנא בבא חדשה היא. וד"ה היא. א"כ מה דקאמר ר"ע התחלתי להביא ראיות. לא פורש מה עשה לו. לטהרו או לטמאו. והיכן אשכחן דכוותה בכל סוגיית הש"ס. אבל לפי דברינו הנ"ל יבוא הכל על נכון בלי שום גמגום. אמנם יל"ד דמדחזינן בתשובתו בסוף דגם על התולש סיט"ו לפני הכהן יש להסתפק. א"כ למה לא שאל ר"ע גם על זה בתחלה מיד. ותו ק' כיון דר"ע לא שאלן רק על התולש תוך ימי ההסגר. א"כ וודאי מוכח שכבר ידע המשנה והדין של התולש סיט"ו קודם שבא לפני הכהן. או בתלשו אחר החלטו. וא"כ למה הוצרכו להביא לו המשנה שכבר ידעה. ולא דמיא כלל להך דכריתות [פ"ג מ"ז ח' ט'] דהתם אף דמסתבר דר"ע ידע כבר הדין של אותו דבר שלמדו ממנו תשובתם. אפ"ה הי' צריכים למנקט הדבר הידוע לו. כדי לומר לו הק"ו שיש ללמוד מהדבר הידוע. אבל הכא שלא חידשו בתשובתם כלל מה שלא ידע ר"ע. ק' שפיר דהו"ל מילתא שא"צ כלל מה שהשיבו לו אבל שמענו וכו'. אשר גם הוא כבר ידע כן. ונ"ל דאע"ג דר"ע ודאי כבר ידע המשנה וכדאמרן. אפ"ה ספוקי הוה מספקא ליה בהנך תרתי דהיינו בתולש סימן טומאה בעמדו כהן לפני ובתלשו בתוך ימי הסגרו. והיינו מדסתרי דיוקי דרישא וסיפא אהדדי במשנתינו. דברישא קאמר עד שלא בא אצל כהן טהור. משמע הא בעמדו לפני כהן או תוך ימי הסגרו טמא. ובסיפא הדר קאמר לאחר החלטו טמא. משמע הא הנך תרתי הנ"ל טהור. והנה בכל דוכתא דמקשינן בש"ס קו' כזו. מצינן גבה ב' אופני תרוצים. לפעמים משני הש"ס. נעשה דיוקא דרישא כמפורש בסיפא [כביצה דכ"ד ב' וקדושין ד"ה ב']. וכ"כ מתרץ לפעמים אלא רישא דוקא וסיפא לאו דוקא [כפסחים י"ט ב' ועירובין דט"ז ב'] וגם זהו סברת נעשה הנ"ל. אבל אשכחנא דוכתי טובא דמשני הש"ס על קושי' כזאת בזה"ל אלא מהא ליכא למשמע מינה. ור"ל דספיקא הוה הי מהב' בבי דוקא וכן פירש"י [שבת קכ"א א']. ולפיכך נ"ל דבכל דוכתא דמתרץ הש"ס הכי. אי הוה מלתא דרבנן אזלינן לקולא. כי התם בסוגיא דשבת הנ"ל באמירה לעובד כוכבים שבות. שרי לומר בפני עובד כוכבים כל המכבה אינו מפסיד. וכ"כ ביבמות [ע"ו א'] בעי בפצוע דכא אי מותר בנתינה. והרי איסור נתינה בקהל הוא רק מדרבנן [כיבמות דע"ח ב']. לפיכך מספיקא שרי. וכן עוד בדוכתי טובא. אבל היכא דבעי הכי באיסור דאורייתא. אמרי' ספיקא לחומרא [כנדה דלג"ב ומנחות דקב"א] ועוד בדוכתי טובא. וכ"כ בנדרים בכה"ג אזלינן לחומרא [כנדרים דסע"ב] והיינו משום דסתם נדרים להחמיר [כנדרים די"ח ב']. אולם בממונא בכל אבעייא דמתרץ כה"ג. הו"ל ספיקא דממונא והממע"ה [כב"מ כ"ו ב'. ודל"ד א'. וב"ב ק"ד ב'] ועוד בדוכתי טובא. ונחזור לעניינינו. דלפי"ז מדקשיא גם במשנתינו דיוקא דרישא וסיפא אהדדי. וכדאמרן. א"כ ספיקא הוה. ואע"ג דליכא למימר דכיון דהכא מיירי קודם שנזקק לטומ'. וכל ספק נגעים קודם שנזקק לטומ' טהור [כספ"ה וספי"א]. די"ל דהתם שאני דרביי' קרא. וכמ"ש הר"ש שם בשם ת"כ. עכ"פ י"ל כיון דכל עיקר טומאתו של זה מדרבנן הוא. דאע"ג דמייתי הר"ש קרא למילף טומאתו משם הרי כבר כתב הר"ש בעצמו. דהך קרא רק אסמכתא בעלמא הוא. א"כ דתרווייהו הנך גוונא ספיקא דרבנן ניהו והו"ל למיזל לקולא. או דילמא דלא דמי הך ספיקא לשאר ספק דרבנן. דהכא משום קנסא טמאוהו. מדעבר אאיסור דאורייתא להכי מסתבר דגם בהנך תרתי קנסוהו. וכדאשכחן כה"ג [במ"ק י"ג א'] דבעבר אאיסור דאו' קנסו בנו אחריו. אף דבעבר אדרבנן לא קנסו לבנו. כך י"ל שזה היתה ספיקתו של ר"ע. אלא כיון דמפשטות דיוקא דרישא דקתני דבתלש הסיט"ו קודם שבא אצל כהן. טהור. וודאי משמע טפי. דהא בתלש בשכבר הוא לפני הכהן טמ'. ולפיכך לא בעי ר"ע מהם הך דינא. רק אבעיא לי' בתלש סיט"ו בימי הסגרו מהו. מי נימא דהאי וודאי טהור וכדיוקא דסיפא. דמדתני בתלש לאחר החלטו טמא משמע וודאי דהא בתלש תוך הסגרו טהור. או דילמא דגם בתולש תוך הסגרו דייקינן מרישא. ואמרינן בתרוויי' הנך דיוקי דנעשים כמפורש בסיפא. ושניהן טמאים. דבתרווייהו קנסינן לי'. ואף שיש לומר דאולי גם בתלש לפני הכהן. אפ"ה מדעבר רק אדרבנן לא קנסו לי' כל שלא החליטו הכהן בפירוש. אפ"ה סבר ר"ע איבעי מנייהו חדא. ואשמע מתשובתם תרתי. וכדאשכחן דכוותי' בש"ס [זבחים ד"ל סע"ב]. כ"כ ה"נ סבר ר"ע איבעי מנייהו תולש תוך הסגרו. ואם ישיבו לי עליו שהוא טמא. א"כ כ"ש בתלש לפני כהן שהוא טמא. ובתרוויי' קנסינן לי'. ואם ישיבו לי שקבלו שהוא טהור כשתלש בימי הסגרו. וכדיוקא דסיפא. א"כ נשמע נמי מדיוקא דרישא דדוקא בתלש קודם שבא אצל כהן טהור. הא בתלש לפני הכהן טמא. ועוד דגם מפשטותם להתולש בימי הסגרו טהור. אוכל לדייק דהא בתולש לפני הכהן דטמא. דאל"כ הי' אומרים לי מה תבעי לך בתולש בימי הסגרו. הרי אפילו בתולש לפני הכהן טהור. ומדלא יאמרו לי כן. אדע דבאמת בתולש לפני כהן טמא. וכהדיוק הפשוט מהרישא. אבל הם השיבו לו. לא שמענו רק ב' הנקודות הללו. דהיינו התלישה היותר אפשרי בהקדמה. והיינו בתולש סיט"ו שבו קודם שבא לפני כהן. והתלישה היותר אפשרי באיחור דהיינו בתולש הסיט"ו לאחר שהוחלט. למצא שכל הדיוקי' שבין ב' הנקודות הנ"ל ספיקא הם. ועל זה השיב ר"ע כיון שאין לכם קבלה על ב' דיוקים הללו של רישא וסיפא. יש לי ללמוד. דרק דיוק דסיפא דווקא. דרק בתלש אחר החלטו טמא. הא בתלש מקודם טהור. אבל דיוק דרישא הוא לאו דוקא. דהכל תלוי רק באם תלש הסיט"ו קודם או אחר ההחלט. ורק התנא נקט התלישה היותר מוקדמת והתלישה היותר מאוחרת:
-
-
-###### Boaz on Mishnah Negaim 7:5
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:5)
-
-
-ומה"ט נמי נ"ל דלר"א בתלש הסיט"ו. ובא סיט"ו אחר. וחזר ועבר הסיט"ו השני ממילא. ובאופן שאין לחשדו שכמו שהעביר הסיט"ו הראשון במזיד כ"כ העביר השני. ג"כ טהור. וא"ת עכ"פ איך אפשר שיוחלט בסימן טומאה השני. הרי כבר נשאר בהחלטו מסיט"ו הראשון. והרי אין מחליטין את המוחלט [כפ"ג מ"א]. י"ל דזה שקצץ בהרתו. מדאו' טהור גמור הוא. דאף למה דקי"ל כרבא [תמורה דד"ב] דכל דא"ר לא תעביד אי עביד לא מהני. היינו דוקא בלא עשה שינוי בגוף הדבר. כממיר. או אונס שגירש. אבל הכא שעשה שנוי בגוף הנגע. הכי ס"ד דלא להני. ויהי' הנעשה כאילו לא נעשה. הרי משונה ועומד הוא. הרי שור שחוט לפניך. וכיון שכן במה נטמאו. ותו דאפילו נימא דגם בשיש שנוי בהגוף אפ"ה לא מהני. י"ל דשאני הכא דגלי קרא. דכתיב כל ימי אשר הנגע בו יטמא. ולא כשנקצצה [כהת"כ שהביא הר"ש בפרקן]. ורק מד"ס טמא משום קנסא. ולהכי גזרו דאף לאחר שיביא קרבנותיו. ישאר בטומאתו. דאל"כ מה הועילו חכמים בתקנתם [ככתובות די"א]. ולפיכך מדטומאתו רק מד"ס. משו"ה אין שורפין על טומאתו תרומה וקדשים. ומה"ט לכשיוולד לו נגע אחרת. לא די דרשאי להחליטו. אלא גם חייב להחליטו. כדי שלא להקיל בטומאתו. דבנכנס למקדש חייב כרת מעתה. והתרומה וקדשי' שיטמא יהא חייב לשרפן:
-
-
-###### Boaz on Mishnah Negaim 7:6
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:6)
-
-
-אמנם אפ"ה נ"ל כהר"ש. דעד שתהפך כולו דקאמר תנא. אבהרת השניי' קאי. דגם בפשה כולו מנגע ב' מטהרי רבנן. והרא"ש פי' שהבהרת הראשונה שתלש ממנה הסיט"ו. משם תתהפך כולו ללבן. ולכאורה ק' ע"ז בין להר"ש ובין להרא"ש האיך אפשר שיתטהר ע"י הפריחה. הרי מדתלש הסיט"ו נטהר מדאו'. וכמ"ש בסי' הקדום. וא"כ מה מהני שפרח אח"כ בכולו. הרי פרח מתוך הטהרה וטמא [כפ"ח מ"ח]. י"ל הרי מדקנסוהו א"א שיטהרנו הכהן. דאפילו מטהרנו יהי' נשאר בטומאתו. דאל"כ מה הועילו חכמים בתקנתם [כתובות די"א]. וא"כ הרי אפילו בעברו הסיט"ו מעצמן וקודם שטיהרו הכהן בפירוש פרח בכולו. דינו כפרח מתוך הטומאה וטהור. דאע"ג דלקמן [פ"ח מ"י] קאמר דבמראה כהן תליא מילתא. התם ע"כ לאו דוקא ראה קתני. אלא כל שלא החליטו או פטרו בפירוש דינו כלא ראהו. וכדמוכח מלעיל [פ"ז מ"ג ושם סי' מ"ט]. וכיון שלא טיהרו הכהן הרי הוא עדיין בטומאתו מדאו'. והו"ל שפיר פרח מתוך הטומ' וטהור. אמנם ל"מ הי' נ"ל דא"א כלל לומר כרבינו הרא"ש דעד שתפרח בכולו דקאמר תנא. אבהרת קמא שתלש ממנה הסיט"ו קאי. דהרי עד שתתמעט בהרתו מכגריס דתני בסיפא וודאי אבהרת ראשונה קאי. דאי אשניי'. מ"ש דתתמעט דמודו בה רבנן דנטהרה. ומ"ש כשנטהר' שניי' באופן אחר דפליגי בה רבנן על ר"א. ואת"ל דנתמעט עדיף מדהו"ל כאינה בעולם כלל. משא"כ בשעבר רק הסיט"ו שבו. הרי כשיחזור בה הסיט"ו תטמא. [מיי' פ"ד מ"ז]. עכ"פ אי עד שתתמעט אשניי' קאי א"כ במשנה ה' בקצצה במתכוין נמי הו"ל לרבנן לומר עד שתתמעט שניי'. אע"כ דעד שתתמעט דקאמרי רבנן. היינו הבהרת הראשונה. ולהכי רק ברישא דרק נתלש הסיט"ו ונשארת הבהרת. שפיר שייך לומר שתתמעט הראשונה. אבל במשנה ה' שנקצצה הבהרת שבה הסיט"ו לגמרי לא מצי למתני עד שתתמעט הראשונה. דהרי אינה בעולם עוד. וא"כ אי נימא כהרא"ש. דגם עד שתהפך בכולו אבהרת קמא קאי. א"כ יהי' מלת בהרת בסיפא מיותר לגמרי. דהרי גם פרח בכולו דקאמר באותו בהרת שתתמעט מיירי. אע"כ דתקנת הפך כולו. אבהרת שזכר ר"א קאי. והיינו הבהרת שניי'. וכהר"ש. ואף לפמ"ש לעיל דלרבנן לא מהני הוכחת טהרת נגע אחת על טהרת נגע חבירתה. וא"כ ה"נ הרי מדתלש הסיט"ו מנגע זו ולא התחיל ממנה הפריחה. איך נטהר הראשונה. מדפרחה בכולה האחרת. עכ"פ הפך בכולה שאני. דע"י הפריחה נשתתפה הראשונה עם השניי' ונעשה כולה כנגע אחת. והרי אפילו הי' נשאר הסיט"ו בהנגע הי' טהור. ולפיכך גם כשנתלש הסיט"ו נטהר:
-
-
-###### Boaz on Mishnah Negaim 7:7
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:7)
-
-
-ונ"ל דנקט פלוגתייהו לעיל בתולש הסיט"ו לרבותא דרבנן. דאע"ג שלא קצץ הנגע עצמו. אפ"ה קנסוהו שלא יתטהר ע"י הוכחת נגע אחרת. והדר נקט הכא תו פלוגתיי' בקצץ הבהרת לרבותא דר"א. דאע"ג דקצץ כל הבהרת עם הסיט"ו שבה אפ"ה לר"א נטהר ע"י הוכחת טהרה שבנגע אחרת. אמנם בקצץ כל הנגע. ועמה בשר חי שסביב סמוך להנגע כ' הרמב"ם [פ"י מטו"צ ה"ג]. דאע"ג דפרח אח"כ בכולו אין לו טהרה לעולם. ונ"ל דדייק הרמב"ם כן. מדנקט במשנתינו רק קצצה. משמע דהא בקצץ עוד בשר עמה. מודה תנא לר' יהודה דטמא לעולם [כתוספתא פ"ג]. וטעם הדבר כתב הר"ש הכא. דקנסוהו טפי. מדהתאכזר על עצמו לחטטה מעיקרה. ולרכ"מ שם הטעם הוא. דמדחתך הבשר עמה. אע"ג שפרח אח"כ בכולה. חשבינן כאילו הבשר החי ההוא עדיין במקומו עומד. ונ"ל כוונתו דאע"ג שיתרפא המקום שקצץ משם הבשר החי וחפרח גם לשם הבהרת עכ"פ כיון שאותו בשר שקצץ אינו עוד בגופו וא"א שתפשה עליו הבהרת הו"ל כאלו הבשר החי עדיין שם. אולם הר"ב כאן אוקי למשנתינו כר' יהודה בתוספתא. ולהכי כ' וז"ל. ובקצץ עמה בשר חי לכ"ע אין לו טהרה עולמית. ובקצץ מקצת ולא נשאר כגריס. כ"ע לא פליגי דנטהר בפריחה. דמדנשאר מקצת מנגע הטמאה. אמריני דבפרח אח"כ בכולה נא קנסוהו כל כך [דגם מה שקצץ הי' נפרח עליו]. כי פליגי בקצץ הנגע מצומצמת עכת"ד הר"ב. משמע מדבריו דבקצצה כולה מצומצמת לא מהני לה פריחה לר"א. ול"מ א"א לומר כן. דהרי מדקאמרי רבנן עד שתפרח בכולה. ש"מ דרבנן מחמרי טפי מר"א. ור"א מודה לרבנן. דפרח בכולו מטהרי. ורק רבנן פליגי עלי' בנולד בו נגע אחר ונטהר. וס"ל דאין נגע אחרת מכריע לטהר נגע הראשונה. וא"כ אם בקצץ כולה ס"ל לר"א דבין בפרח בכולה או בנטהר בנגע אחרת מהני לטהר הנגע שקצץ. כ"ש דהול"ל בקצץ מקצתה דבין שפרח בכולה או בנטהר בנגע אחרת דמהני לטהר הראשונה. ואי לרבנן בין בקצץ כולה או מקצתה לא נטהר ע"י הכרעת טהרה שבאחרת. רק ע"י הפך בכולה. א"כ מה דוחקא דהר"ב לומר דפלוגתייהו דר"א ורבנן דמשנתינו רק בקצץ כולה מצומצמת. הרי גם בקצץ מקצתה פליגי. וכמו שביררנו בס"ד. והא דקאמר ר' יהודה דפליגי רק בקצץ כולה. אבל בקצץ מקצתה לכ"ע מהני פרח בכולה. נ"ל דפליג את"ק דהתם בהא. וגם אסתמא דמשנתינו. וס"ל דפרח בכולה גרע מנולד בו נגע אחר ונטהר ממנה דבשלמא בנולד לו נגע אחר ונטהר. י"ל שפיר מדחס רחמנא עליה שנתרפא מנגע האחרת. אמרינן שאם זו שקצץ עדיין היתה בו הי' נתרפא. אבל בפרח בכולה. אין זה חייס משמיא שהוכה עד שמכף רגל ועד ראש אין בו מתום. ורק משום רחמנות יתיר' שעליו על כי גדל הכאב מאד צוה הקב"ה שנטהרו. אבל רק בשלא פשע בנפשו. אבל בזה החוטא שקצץ נגעו. אדרבה י"ל שענשו הקב"ה מדה כנגד מדה. הוא קצץ נגעו. ולכן נתהפך כולו לבן. ואם נטהרו הרי חוטא נשכר. והנה עיינתי בהתוספתא שעם פי' זר זהב מהגאון רב"א זצוק"ל. ושם לא גרסינן בדברי רבנן עד שתפרח בכולה. רק ה"ג משתפרח בכולה. ותאורנה עיני וששו בני מיעי. כאשר ראיתי שזה כדברינו הנ"ל. דרבנן דברייתא אינן רבנן דמשנתינו. אלא מקילי טפי מר"א. ודו"ק. והא דלא כלל תנא תולש סיט"ו וקוצץ בהרת בחד בבא. דהרי בתרוייהו פליגי ר"א ורבנן. י"ל דה"ט. משום דבתלש סיט"ו מהני לרבנן גם שיתמעט בהרתו מגריס. משא"כ בקוצץ וכמש"ל. ואף למה שפירשנו דגם בנקצץ מקצתה פליגי. וא"כ שפיר הוה מצי למנקט עד שתתמעט כגריס. דהיינו שיתמעט הנשאר עד שאפילו אם לא היה קוצץ לא היתה השתא כגריס [כתוס' בכורות ל"ד ב' וכן בר"ש הכא]. י"ל דהא תינח בשקצץ רק פחות מכגריס. אבל בשקצץ יתר מגריס. הרי בכה"ג אם היה השתא נשאר מה שקצץ היה נשאר כגריס. ולפיכך משום דבכה"ג לא מהני שתתמעט השתא מכגריס וגם בקצץ כולה לא שייך כלל לומר תקנת שתתמעט. להכי לא תני לה:
-
-
-###### Boaz on Mishnah Negaim 7:8
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/7:8)
-
-
-ונ"ל דלהראב"ד שהביא רתוי"ט [לעיל פ"ו מ"ז]. דגם בהרת בראשי אברים בלי מחיה אמ"ט. אילה"ק א"כ מה קמ"ל הכא הרי בל"ז אמ"ט. י"ל דאפילו להראב"ד דטהורה עכ"פ אסור לקצצה. דלא עדיף מבהק ושאר נגעים טהורים דאסור לקצצן מדאורייתא [וכשבת קל"ב ב]. א"נ י"ל דמיירי הכא שאין הנגע בראש הגיד רק מן הצד. ולאאמ"ו ע"ר הגזצוק"ל. מיירי הכא בפשה לשם דבכה"ג לכ"ע טמא [כהר"ב פ"ח מ"ה]:
-
-
-
-## Chapter 8
-
-###### Boaz on Mishnah Negaim 8:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:1)
-
-
-כך פי' הרמב"ם. ותמוה פשיטא וכי חזרת רא"ב תטהר המוחלט. ותו למה נקט שחזרו בו רא"ב הרי אפי' חזר בו רוב גופו הרי הוא בטומאתו. וכדמסיק עד שתחזור בהרתו וכו'. ואת"ל דלא מבעיא קאמר לא מבעיא שאר גופו שחזר הרי הו"ל מחיה ופשיטא דטמא אלא אפי' בחזרו בו רא"ב דאמ"ט משום מחיה אפ"ה טמא. עכ"פ פשיטא. דוכי עדיף חזרו מלא חזרו וודאי נשאר בטומאתו. ונ"ל דאיידי דסיפא נקט לה. לאשמעינן דאם לאחר שחזרו רא"ב חזרו ונתכסו לא תימא חזרת רא"ב לא מחשב חזרה וכשחזרו ונתכסו אח"כ נשאר בטומאתו שבפריחתו הראשונה קמ"ל דחזרת רא"ב מחשב חזרה. והו"ל עכשיו טומאה חדשה. ונ"ל עוד דכ"ש בפרח מטומ'. ואח"כ נולד בו מחיה וחזר ונתכסה. הו"ל המחיה כטומאה חדשה. וא"כ פרח שנית מתוך הטומאה וטהור:
-
-
-###### Boaz on Mishnah Negaim 8:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:2)
-
-
-ונ"ל דמשו"ה לא קאמר הכא עד שתתמעט בהרתו מכגריס. ה"ט מדבאמת א"צ כך. דאפילו היא עדיין כמה גריסין עכ"פ כיון שאין בה א' מסיט"ו טהורה היתה בתחלה. וכשתחזור השתא לשיעור זה נשאר בטהרתו. והא דלעיל לא מצי למימר שתחזור לכמות שהיתה ה"ט משום דקודם פריחה טמא הי'. ותו דהרי ברישא דפרח מתוך טומ'. כולל נמי שהי' בו ש"ל או מחיה. ונטמא על ידן ואח"כ פרח בכולו. או שמצאו בסוף שבוע א' שפרח בכולהו. והרי בהנך תרתי. דהיינו שנשאר בו עדיין הש"ל או המחיה. או שהוא עדיין תוך י"ד ימי הסגר. וודאי אינו נטהר עד שתתמעט בהרתו מכגריס. אולם אם הי' נטמא תחלה מפשיון. ואח"כ פרח בכולו. וחזר ונתמעט עד כגריס. אף שנשאר הפסיון בכלל הגריס טהור [כפ"ד מ"ח וט']:
-
-
-###### Boaz on Mishnah Negaim 8:3
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:3)
-
-
-ומה שהקשה רתוי"ט דא"כ מנ"ל לרבויי' בנתגלו רא"ב שיטמא. דלמא רק למעוטי ש"ל אתא. במתכ"ר אשתמיטתי' מ"ש רש"י בחומש דקרא הראות בו בשר חי כולה קרא יתירא הוא. דכבר כתיב לעיל מינה דמחיה סיט"ו. אלא לאשמעינן דבחזרה אפילו רא"ב מטמאו במחי' אולם הקרא דיליף מינה בתוספתא למעט ש"ל. קרא אחרינא הוא דכתיב אבתרא הבשר החי טמא הוא בשר חי מטמא ולא ש"ל. וכן מפורש בתוספתא [ומ"ש ברתוי"ט הקרא או כי ישוב הבשר החי. וודאי ט"ס הוא. דהרי קרא זה בטהרה כתוב ועי' בחומש]. אמנם עוד נ"ל דבכ"מ שצריך מחיה ממש כתיב מחיה בפירוש. מחית בשר חי. או עם הא הידיעה הבשר החי לאשמעינן דאמחיה שנזכר לעיל מינה קאי. משא"כ בחזרת הפך לבן. כתיב בשר חי בלי הא הידיעה משמע וודאי בשר מ"מ. וא"ת עכ"פ ק' לחכמים. דאע"ג דרק במחיה גלי קרא דמטמא בפרח בכולה. עכ"פ למה לא נילף מינה ש"ל במה מצינו שאדם דן אותה מעצמה. י"ל מדאיכא למפרך ולומר מה למחיה דחמירא דאפילו היתה קודם הנגע מטמא. משא"כ בש"ל שקדם לבהרת טהור [כספ"ד]. כך נ"ל פי' התוספתא דתני בטעמייהו דרבנן. דלהכי לא ילפי ש"ל ממחיה. משום דמחיה מטמא בתחלה ולא ש"ל. א"נ נ"ל דר"ל במלת בתחלה דהיינו כשהיתה המחיה קודם שפרח בכולה. וכגון שהי' בו בהרת כגריס ובה מחיה והוחלט ואח"כ הפך לבן. ונשאר המחיה. נשאר בטומאתו. משא"כ בש"ל שהי' בנגעו והוחלט ואח"כ הפך לבן. אע"ג שעדיין הש"ל במקומו אפ"ה טהור [וכמ"ז]:
-
-
-###### Boaz on Mishnah Negaim 8:4
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:4)
-
-
-ולאאמ"ו ע"ר הגזצוק"ל. קמ"ל מתניתין דסוף דינא כתחילת דינא. דבעכבו רא"ב בתחילה את הפריחה במשהו להכי בנתכסו וחזרו ונתגלו נמי שיעורו במשהו. וק' לבקא בר יומא א"כ בשאר מקום שבגוף נמי נימא סוף דינא כתחילת דינא במשהו. דהרי גם שם פחות מכעדשה מעכב הפריחה. וא"כ למה נקט הך דינא רק ברא"ב. ואת"ל רבותא קמ"ל דאף ברא"ב שאין בהם דין מחיה וקילי. אפ"ה פחות מכעדשה שעיכב בתחלה מעכב גם בסוף. עכ"פ קשה לאזני לשמוע. דמה דקאמר במתניתין כל פריחת רא"ב שבפריחתן טהרו טמא יהיה ר"ל שעכבו בתחלה הפריחה בשיעור זה. טפי הול"ל כל רא"ב שעכבו בתחלה מעכבי גם בסוף. וצ"ע:
-
-
-###### Boaz on Mishnah Negaim 8:5
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:5)
-
-
-וא"ת סיפא ל"ל דמדיוקא דרישא כבר שמעינן לה. וי"ל דאי מרישא סד"א דגם ראש וזקן בכלל וה"ק כל הראוי לטמא בנגע בשום גוונא. והרי גם ראש וזקן אפשר שיטמאו בבהרת כשיקרחו וכ"כ שחין ומכוה וקדח אפשר שיתטמאו בבהרת כשיתרפאו. להכי יעכבו הפריחה. ולא אתא לאפוקי רק תוך העין והאוזן והשחי והשאר שנזכרו לעיל [פ"ו מ"ח] דבהנך א"א בשום גוונא שיתטמאו בבהרת להכי נקט תנא נמי כללא דסיפא כל שאינו ראוי וכו' לגלויי' אכללא דרישא. דאי נימא דכל שראוי דרישא כולל נמי ראש וזקן. א"כ כל שאינו ראוי דסיפא ל"ל. הרי ממילא שמעינן לה מדיוקא דרישא. אע"כ דכל שראוי דרישא היינו רק עור ובשר. וכל שאינו ראוי דסיפא מרבה נמי ראש וזקן שלא נקרחו. דאע"ג דאפשר שיהיה ראויין להטמא כשיקרחו. עכ"פ כיון דהשתא בשעת פריחה. עדיין לא נקרחו. אינן ראויין להטמא בנגע. דבתר השתא אזלינן:
-
-
-###### Boaz on Mishnah Negaim 8:6
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:6)
-
-
-ולכאורה הי' נראה דה"ה קמט ונפשט נשאר מה"ט בטהרתו. אבל באמת אין הדבר כן. דבשלמא בראש וזקן וכו' לא נתהווה שום שינוי בגוף הנגע. רק עמדה בעינה. ובמקום הפטור הוא דנתהווה בו שינוי. להכי אזלינן בתר מעיקרא. אבל קמט ונפשט הרי עי"ז קצוות הנגע שסביב הקמט נתרחקו זמ"ז ונתגלה עי"ז הבשר שבתוך הקמט. והו"ל כשאר פרח בכולו שהתראה בו בשר חי שטמא [ועי' עוד לעיל פ"ז סימן ט"ו ודו"ק]. ולרמב"ם [פ"ו מטו"צ ה"ו] גרסינן הכא טמאים. ור"ל שדינו השתא כבהרת קטנה. ולא נטהר משום פרח בכולו. רק אם חייב עוד הסגר א' מסגירו. ואם נגדל בו ש"ל מקודם או השתא טמא. ואין דינו כש"ל הנשאר או גדל בפרח בכולה. אבל משום מחיה או בפשה הנגע לשם א"א שיטמא [כפ"ו סימן ס"ט]. ובל"ז ל"ש פסיון בפרת בכולו. דהרי הנגע מקיפתן. והרי אין הנגע פושה לתוכה. ולפי גירסא זו דנגרס הכא טמאים. צריך לפרש ב' כללי דרישא כל הראוי וכל שאינו ראוי. דה"ק לאשמעינן דדיינינן לכל נגע כפי מה שהיא. דבפרח בכולו בשעה שלא נקרח והרי אז לא היה הראש ראוי להטמא בבהרת. להכי אז אינו מעכב הפריחה וטהור. וכשחזר ונקרח הראש אחר שנטהר. והרי אז ראוי להטמא בבהרת. להכי חוזר ומעכב הפריחה וטמא. וה"ה בנקרח ופרח. דנטמא. ואח"כ חזר והעלה שער נידון כפרח וטהור. וא"כ לפי מה דגרסינן טמאים י"ל דמה"ט לא נקט קמט ונפשט. דזה פשיטא דטמא. וכדאמרן. ורכ"מ כ' שדברי רבינו תמוהים. ולא זכיתי לידע למה. [ועי' בסי' הסמוך ודו"ק]:
-
-
-###### Boaz on Mishnah Negaim 8:7
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:7)
-
-
-וא"ת בשלמא לדידן דחצי עדשה שסמוך לראש וכו' מעכב. שפיר נקט אפילו. ור"ל וכ"ש בנשאר החצי עדשה מגולה. שהרי הוא עצמו מעכב הפריחה. דבתחלה גם משהו בעור הבשר מעכב הפריחה. אלא להרמב"ם דהחצי עדשה שסמוך להראש וכו' ג"כ אינו מעכב הפריחה. א"כ מה אפילו. אדרבא כשנשאר חצי עדשה מגולה. והוא בעצמו אינו מעכב הפריחה. הרי הוא מפסיק בין הבהרת להקרחה. שמעכב השתא הפריחה. סד"א טפי שיהא דינו כפרח בכולו. ולא יזיק לו מה שנקרח הראש מדמופסק מעיקר הנגע ע"י החצי עדשה שאינו מעכב הפריחה. ואפילו את"ל שחצי עדשה ההוא אין דינו שלא יעכב הפריחה רק כל זמן שהראש וכו' ג"כ אינן מעכבין. אבל כשנעשה קרחת וצרבת. והן עצמן מהשתא מעכבין. אמרינן לא יהא כח הטפל עדיף מהעיקר. וכאן שהן עצמן מעכבין. להכי גם החצי עדשה מעכב. עכ"פ כיון דדינו כהראש ממש הו"ל האי אפילו כאומר אפילו נעשה מקצת הראש בהרת. והרי זה אינו רבותא כלל. אם כל המעכב נשאר מגולה או מקצתו. ונ"ל דמדאיצטריך למנקט הך בבא לאשמעינן דגם החצי עדשה שסמוך להראש וכו' אינו מעכב כל זמן שהן עצמן אינן מעכבין. להכי שפיר קאמר דלאחר שנקרח הראש וכו' לא מבעי' דבנשאר החצי עדשה ההוא ונתכסה בבהרת גם הקרחת וודאי מסתבר דהחצי עדשה יעכב הפריחה. דהרי אחר שנקרח הראש וכו' יהיה חצי העדשה כשאר הבשר ממש. ומעכב הפריחה. אלא אפילו נעשה הוא בהרת. והראש נשאר מגולה אפ"ה אין דינו כפרח בכולו:
-
-
-###### Boaz on Mishnah Negaim 8:8
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:8)
-
-
-כך כתב הר"ש הכא. וגם הרמב"ם [פ"ז מטו"צ ה"ו]. וא"ת מה אפילו. אדרבה שכהתחילה הפריחה מהטמאה הרי נשארה הטהורה בטהרתה. דהרי היא לא פשתה. וכשאח"כ פרח בכולו. היה פנים לטמאו כאילו פרח מטהורה. דהרי הא דאמרינן פרת מטהורה טמא. רק מדיוקא דקרא שמעינן לה. מדלא הזכיר טהרת פרח בכולו רק בשפרח על נגע טמאה [כרמב"ם בפרקן במ"א]. ומאותו דיוק ילפינן נמי בבבא תחלה הפך לבן דצריך סגירה. משום דבזה לא איירי הכתוב. א"כ מאותו דיוק. הוה מסתבר לכאורה דנידוק נמי. דדוקא כשפרח בכולו על נגע טמא לבד טהרו הכתוב. הא בשיש בו נגע טמא' וטהורה. לא נטהר בפריחה. אבל כשהתחיל הפסיון מהטהורה. הרי תיכף כשהתחיל הפסיון. נתהווה גם הטהורה טמאה מדפשתה. דאף דעדיין לא טימאו הכהן ועדיין טהור הוא [כלעיל פ"ז מ"ג]. עכ"פ מדהיתה סברא החיצונה נותנת דמשום כל הראוי לבילה אין בילה מעכבת בו [כר"ה י"ג ב']. וא"כ יהיה נחשב כטמא אף קודם שטמאו הכהן. לפיכך פשוט טפי שנטהרו בפשה באופן זה. מאילו נטהרה בהתחיל לפשה מהטמאה להטהורה ומה אפילו. ואע"ג דגם כשפרח מהטמאה להטהורה. מחשב פשיון לטהורה דהרי גם פשיון הבא מבחוץ ג"כ שמו פשיון [כמ"ש בס"ד פ"ד סי' ז']. עכ"פ לא שייך לשון אפי'. דמה רבותא יש בפרח בטהורה טפי מאילו פרח מהטמאה. י"ל דרבותינו הנ"ל מחוי לן במחוג ע"פ מה דתנינן בתוספתא דר' נחמי' ס"ל דדוקא בפרח מהטמאה טהור. אבל בפרח מהטהורה טמא. ע"כ דטעמי' דכיון דהתחיל לפרוח מהטהורה. א"א שיחליט הכהן גם נגע זו. דהרי אין מחליטין את המוחלט [כרפ"ג] א"כ כיון שנשארה נגע זו בטהרתה. וגם ממנה החחילה הפריחה הו"ל כפרח מהטהורה. ולפ"ז שפיר קאמרי רבותינו דסתמא דמתניתין משמע דבכל גוונא טהור אפילו בפרח מהטהורה. ונ"ל דמה"ט נקט נמי אחת טמאה והדר נקט אחת טהורה. הרי הוי מסתבר למנקט טהורה תחלה. מדפתח הכתוב בטהרה תחלה. ותו דאז הוה שייך למנקט בתר הכי פרח מזו לזו דהיינו אפילו מהטהורה להטמאה. אלא דאי הוה נקט הכי סד"א דמיירי דאחר שראה הכהן נגע א' וטיהרה נולד לו השנייה וטימאה. ואז הרי נפטר בטומאה מלפני הכהן. להכי אמרינן אחר אחרון אני בא. וכשפשה אח"כ. אע"ג שהתחיל הפריחה מהטהורה הו"ל כפרח מהטמא. אבל כשנולדו שניהן כאחת. וראה הכהן הטמאה ואח"כ הטהורה. והתחילה אח"כ הפריחה מהטהורה. סד"א דלא תלינן הפריחה בהטמאה. מדהו"ל ב' לטיבותא. שנפטר מלפני הכהן בטהורה וגם הפריחה התחילה מהטהורה להכי נקט אחת טמאה ואחת טהורה דתו א"א לומר שראה הכהן הטמאה והחליטה. והדר נולד לו השנייה וראה הכהן וטיהרו. ליתא דהרי אחר שהוחלט באחת אין רואין לו השנייה שנולד בו אח"כ. אע"כ דמיירי שנולדו לו שניהן כאחת. דאז רואין אותן זו אחר זו [כרפ"ג]. ואפילו ראה הטהורה לבסוף וגם ממנה התחיל הפריחה. אפ"ה כפרח מטמא הוה וטהור:
-
-
-###### Boaz on Mishnah Negaim 8:9
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:9](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:9)
-
-
-ונ"ל דהנ"מ בין ב' הטעמים. כשלא פרח מזו לזו תחלה אלא פרח על שניהן בבת אחת. דלהטעם דנתבטל הטהורה בטמאה כשפרח מזל"ז. א"כ כשנשארו כל א' לבד עד שפרח בכולו ולא נתבטל הטהורה מקודם הו"ל כפרח מהטהורה וטמא. דלא טיהר הכתוב פריחה בכולו רק כשהיה בו רק נגע א' טמאה (וכלעיל סי' מ"ה) אבל להרמב"ם דהטעם הוא דבכל מוחלט חשבינן לנגע טהור שבו כליתא. א"כ גם בנשארו ב' הנגעים מופרדים. עד שפרח על שניהן בבת אחת נמי הוה כפרח מהטמאה וטהור. וא"ת להרמב"ם א"כ למה נקט תנא שפרח מזו לזו תחלה. הרי גם בלא פרח. כך הוא דינו דהו"ל כפרח מהטמ'. ואת"ל דאתא לאשמעינן אע"ג שהתחיל הפריחה מהטהורה אפ"ה חשבינן כפרח מהטמאה. ליתא. דא"כ לאשמעינן רבותא טפי וטפי. דאפילו פרחה תחלה מהטהורה לחוץ. אפי' הכי לא חשבינן לכל הפריחה שהתפשטה מהטהורה אח"כ על כל הגוף. כאילו פרח מהטהורה. משום דכל טהור במוחלט. חשבינן לה כליתא. י"ל דהתנא רצה לאשמעינן רבותא. דאע"ג שנתערבו ב' הנגעים יחד קודם שפרח בכולו לא אמרינן דנתבטל טמאה בטהורה. מדא"א לטהורה שתעשה טמאה. אם לא יוולד שום שינוי בגופה. אבל טהורה אינה בטלה בטמאה. מדאפשר לטמאה שתעשה טהורה בלי שינוי בגופה. דהיינו כשיפרח בכולה [וכמנחות כ"ג א']. ולא מחשב פריחה שינוי בגופה כמו פסיון של טהורה דמחשבינן לה שינוי. ה"ט מדלא נטהר בפריחה רק בנקודה האחרונה שהשלימה הפריחה והרי נקודה ההיא רחוק מהאום. משא"כ פשיון של טהורה הרי נקודה הראשונה שפשתה האום משהו. שבה הוחלט מיד הוא שינוי בגופה. ודו"ק:
-
-
-###### Boaz on Mishnah Negaim 8:10
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:10](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:10)
-
-
-כך נ"ל לפרש ע"פ דעת הרא"ש ומהר"ם שכתבו דבבא זו נמי מיירי בפרח בכולהו. וכהרישא. דבלא דברינו לא זכיתי להלום סברת רבותינו בפירושם במלת אע"פ. דאדרבה מדנראין כאחת וודאי נתבטל טהורה בטמאה. אולם לפמ"ש בפנים לעיל סימן מ"ו. דלרמב"ם כל נגע טהורה שבאדם מוחלט חשבינן לה כליתא א"כ אפילו היו ב' הנגעים מופרדים. עד שפרח בכולהו על שניהן כאחת. ג"כ חשבינן כפרח מהטמאה. והא דנקט ברישא פרח מזל"ז. היינו רק לרבותא. מדסד"א דמדנתחברו ע"י חוט הפסיון בטלה טמאה בטהורה קמ"ל. א"כ לפ"ז מיושב שפיר מלת אט"פ שבבבא זו. דמדסד"א דדוקא במחוברים יחד בחוט הפשיון. לא נתבטל טמאה בטהורה. להכי קאמר הכא אע"פ שמדובקים יחד זב"ז והן נראין כנגע א'. אפ"ה אמ"צ. וטהור. ולפיכך כשפרח אח"כ בכולו סד"א דהו"ל ודאי לענין פריחה בכולו כאילו בטלה טמאה בטהורה. קמ"ל. אמנם לר"ש והר"ב מיירי הך בבא שיש חצי גריס כאן וחצי גריס כאן. ועי"ז כשהן מדובקין נראין כנגע א'. ותמוהין דברי רתוי"ט שכתב שלהר"ש והר"ב אין מלת אע"פ מדוייק ורק למהר"ם מדוייק. ובמחכ"ר הדבר הוא ממש מהיפך להיפך. והגם שרתוי"ט הוסיף בדברי הר"ש והר"ב דמיירי שאח"כ פשה בכולו. ולפי דבריו מלת טהור דקאמר תנא. היינו דהפריחה טהור. וא"כ לפ"ז באמת יקשה מלת אע"ג שמדובקין. והן אמת כי מוכרחים אנחנו להודות בזה לרתוי"ט דגם בבא זו מיירי בפרח בכולו. דאל"כ לא יהיה שייכות לבבא זו לא למעלה ולא למטה. דכולהו בפרח בכולהו מיירי. אבל אזנינו קשה לשמוע דברי רבינו במ"ש דטהור דקאמר מתני' אפריחה קאי ותלי תניא בדלא תניא. דהרי אכתי לא שמעינן בשום דוכתא במכילתין דח"ג באבר א'. וחצי גריס באבר השני הסמוך לו שמצטרפין. והיאך שבק תנא מלאשמעינן הך דינא הכא. כאילו הוא מלתא דפשיטא. ונקט טפי דין של הפורח בכולו על נגע מצורפת כזו כאילו זהו מלתא חדתא שהפורח מהטמא. טהור אתמהה. וגם בל"ז במחכ"ר. הך דינא קשה מאוד להולמו. דנימא דח"ג וח"ג שבב' אברים סמוכים וכ"ש בב' אצבעות שיש אויר רב מפסיק בין הביניים. ואפ"ה יצטרפו לכגריס. והרי לקמן [פי"א מי"א] בחמת ותורמל דנראין כדרכן. פי' רבותינו כולכ. דאה נגע בין השנצין מחשב ביהס"ת וטהור. ולא פי' לחומרא דאם נגע על קצוות השנצין למעלה מצטרף לכגריס. ש"מ דבאמת אמ"צ. וא"כ מה התם שרובא דרובא השנצין מונחין רצופין זא"ז אפ"ה אין נגע שעל גביהם מצטרף מכ"ש הכא שב' השפתות וב' הריסין. וב' האצבעות ברוב פעמים עומדים מרוחקים מהדדי. מכ"ש שלא יצטרף ח"ג שבזה לח"ג שבזה. ואפי' לדברינו שם דנגע שבראשי שנצות מצטרף אפ"ה יש לחלק בין התם להכא וכדאמרן. ואדרבה ל"מ היה נ"ל דהא דאמרי' לעיל [פ"ו מ"ח] ואין מצטרפין בנגעים. גם אקמטים קאי. דכשיש ח"ג מזה וח"ג מזה והקמט ביניהן אמ"צ. וא"כ מכ"ש ח"ג וח"ג שבב' אצבעות שאמ"צ. לפיכך מסתבר טפי לומר דלר"ש מלת טהור אנגע זו המצטרפת קאי וקמ"ל דאמ"צ וטהור. וממילא שמעינן דבפרח אח"כ בכולו אין לטהרו. ויהיה לפ"ז מלת אע"ג דבמתני' מדויק שפיר. ואפ"ה דחיקא לן מלתא טובא לאוקמא למתני' כרבינו הר"ש. דח"ג וח"ג וענין צירוף מאן דכר שמיה במתני'. והרמב"ם בפירושו כאן אוקי למתני' דאיירי בכולהו הפך לבן. ונשאר הריוח שבין ב' השפתות. או שבין ב' האצבעות וכו' שלא התפשטה לשם הנגע. וקאמר תנא אע"ג שרק כשמדובקין זל"ז נראין כנגע א'. וכשמתרחקין זמ"ז נראה בשר בריא שביניהן. אפ"ה דינו ככולו הפך לבן וטהור. ורכ"מ [פ"ז מטו"צ ה"ו] אף הוא היה מתכוין לפרש כן דברי רבינו בחיבורו ג"כ על דרך זה. וגם רתוי"ט הביא פי' זה ולא העיר עליו. ואשתומם מאוד על המראה. חדא. דא"כ מה זה דקאמר תנא בשפתו עליונה ותחתונה. וכי שם לבד הי' מנוגע. והרי מכף רגל ועד ראש אין בו מתום. דהרי בכולו הפך לבן מוקי לה רבינו. ולא הו"ל לתנא לומר אלא אם כולו הפך לבן ולא בין ב' שפתי' או בין ב' אצבעותי' טהור. ותו וכי ס"ד שהרווחים הללו לא יעכבו הפריחה. ואנחנו לא נדע מקומות שאין מעכבין הפריחה רק ביהס"ת או מקומות שאין נקראין עור הבשר. ככל המנויין לעיל [פ"ו מ"ח]. ותו בין ב' אצבעות מאי"ל. וכי ס"ד שהבשר שביניהן לא יעכב הפריחה. וצ"ע:
-
-
-###### Boaz on Mishnah Negaim 8:11
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:11](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:11)
-
-
-ונ"ל עוד דמדנקט הב' לטיבותא בחזרה משמע דהא בנשאר בתחלה בהק ברא"ב. אף דנמי הו"ל ב' לטיבותא הי' מעכב הפריחה. דלא עדיף בהק ברא"ב מבהק פחות מכעדשה. דהו"ל נמי ב' לטיבותא. ואפ"ה בתחלה מעכב הפריחה. וכמבואר בסיפא דמשנתינו. לפי פי' רבותינו. וכ"כ הרמב"ם בפירוש [פ"ז מטו"צ ה"ד]. ונ"ל טעמא דמלתא משום דכל חזרה מדיש לו כבר חזקת טהרה עדיף טפי מבתחלתו. דהרי כל א' משניהן אינו מעכב בסוף. ואפ"ה מעכב בתחלה. וא"כ כ"ש רא"ב פחות מכעדשה בתחלה דמעכב הפריחה:
-
-
-###### Boaz on Mishnah Negaim 8:12
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:12](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:12)
-
-
-ורבותינו רצו ליישב קושיתינו. דר"מ נמי בבהק שברא"ב פחות מכעדשה מיירי. דאפי' בג' לטיבותא מטמא בסוף. וכ"ש דפליג ברישא. בבהק ברא"ב. מדאינו רק ב' לטיבותא. ורבנן בסיפא נמי בג' לטיבותא מיירי. רק ר"מ לא הזכיר בהק. ורבנן לא הזכירו בדבריהן רא"ב. אולם כל אשר עינים לו בעיניו יראה כמה קושיות ודקדוקים יתעוררו לנו ע"י פי' זה במשנתינו שלפשטותם לא נאריך בהם. ומלבד זה דחיקא לנו נמי טובא. דמי סני ליה לר"מ מלת בהק. ולרבנן מלת ראשי אברים מלמתניי'.
-
-
-###### Boaz on Mishnah Negaim 8:13
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:13](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:13)
-
-
-ולפיכך ג' חלוקים יש בש"ל שהוא בפרח בכולו. (א) בהיה ש"ל בבהרת קטנה ונטמא. ואח"כ פרח בכולו. אף שהש"ל נשאר במקומו. לכ"ע טהור [כלעיל מ"ג]. (ב) ובבא בתחלה הפך לבן. בין שהביאו עמו הש"ל מיד. או שנולדו לו בסוף הסגר א' או ב'. או שנולדו לו אחר שפוטרו מדעמד בעיני' ב' שבועות. לכ"ע טמא. דדינו לגמרי כבהרת קטנה. (ג) ובהפך כולו לבן ונטהר. ואח"כ נולד לו ש"ל. פליגי ר"י ורבנן [לעיל מ"ב]:
-
-
-###### Boaz on Mishnah Negaim 8:14
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:14](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:14)
-
-
-ואע"ג דלראב"ד [פ"ו סי' ל"ז] אין שום בהרת מטמא ברא"ב. עכ"פ מודה דכשיש נגע בחוץ מרא"ב ופשה לתוכן מחשב פסיון [וכר"ב במ"ה]. ונ"ל עוד דמ"ש הר"ש והר"ב דמשנתינו מיירי שפרח במקצתן אחר שנתגלו. לרבותא נקטו הכי דאע"ג דחזרתן לא הועיל כלום. כמו דאמרי' ברישא דהרי הוא כמו שהיה. אפ"ה הפריחה לתוכה מהני. ומה"ט לא דמי לדלעיל [פ"ד מ"ז] בכנס ופשה דלא מחשב פסיון. דשאני הכא. דפסיון דהשתא הוא פחות מפסיון הראשון. ועוד שגם אינו ממינו. שהפסיון הראשון היה ממין פסיון המטהר. ודהשתא ממין פסיון המטמא:
-
-
-###### Boaz on Mishnah Negaim 8:15
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:15](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:15)
-
-
-והא דנקט פריעה קודם לפרימה. ותגלחת קודם לצפרים. ושניהן שלא כסדרן בקרא. נ"ל דתמיד נזכרין בדרך לא זו אף זו. ולהכי כשנזכרין בהן. כגון במוחלט מזכיר חיוב שחוץ מגופו קודם לדבר חיוב שבגופו. וכשנזכרין בלאו כגון אחר מיתת בני אהרן [ויקרא י' פ"א]. וכמו כן בפטור של המוסגר דתנא הכא. מזכיר דבר שבגופו קודם לדבר שחוץ מגופו [ועי' מ"ש בזה פ"א דמגילה סי' מ"ג]. והא דנקט דהנטהר מתוך הסגר פטור מהם. רק משום תגלחת וצפרים נקט בהך לישנא. וה"ק הטהור מתוך הסגר פטור היה מתחלת חיוב הסגרו עד שנטהר לגמרי מההסגר. מפריעה וכו' ודו"ק. אמנם פי' מלת פרימה. היינו שיהיה כל בגד מבגדיו קרוע קרע טפח בכל א'. כדרך שקורעין על מת [כרמב"ם בספר המצות מצוה קס"ד]. משא"כ מלת קרוע. כולל נמי קריעה קטנה. וכן משמע בסוטה [פ"א מ"ה] דקאמר אם נקרעו נקרעו אם נפרמו נפרמו. דמשמע קצת דפרימה יתירה מקריעה [ועי' מ"ש שם בס"ד סי' כ"ט]. ובפירוש מלת פריעה נחלקו רבותינו [במ"ק דט"ו א']. דלר"א פריעה היינו שיניח שערותי' לגדל בערבוביא שלא יגלחם. ולר"ע היינו לשון גילוי. שלא יניח בראשו כומתא וסודרא. ופי' בערוך דכומתא היינו כובע. אולם מלת סודרא. נ"ל דהיינו סודר חשוב שהיו רגילים החשובים לפרוס ממעל להכובע. וכדאמרי' [פסחים קי"א] סודרא דמר כי צורבא דרבנן. וה"נ אמרי' [קידושין כ"ט ב'] חזיי' דלא פריס סודרא ארישיה. ועי' רש"י שם. אבל א"א לומר דסודר היינו מטפחת פשוט שהיו רגילין כל אדם לעטף בו ראשן. ליתא. דוכי אפשר לומר כן שלא יעטף ראשו במטפחת. והרי התורה אדרבה צותה ועל שפם יעטה. דהיינו שיהיה ראשו מכוסה עד שפמו. ולפי מה דקי"ל דהלכה כר"ע מחבירו [כעירובין מ"ו ב']. וכ"ש נגד ר"א דשמותי הוא [כנדה ד"ז ב']. א"כ נפרש לפ"ז מלת פריעה אליבא דהלכתא דר"ל כומתא וסודרא. ורק התוס' במו"ק שם מסתפקין דדלמא לר"ע תרתי בעי. ומודה לר"א דצריך נמי שלוח פרע. ותמוהין דברי רש"י בחומש שפי' כר"א. והרי זה כנגד הכלל שזכרנו. וצ"ע. אמנם מה שנחלקו שם בפי' מלת שמותי. דלרש"י היינו משום דברכוהו [כב"מ נ"ט ב']. והקשו על זה בתוס' שם בשם ראב"י. הרי מנודה אסור בתפילין [כמ"ק דט"ו א'] והרי ר"א הניח תפילין. וכמו דאמרי' [סנהדרין ס"ח א'] שנכנס הורקנס לחלוץ תפיליו. ותמהני מאד על קושיתם זו. דכפי הנראה רצו להוכיח מזה שהתירו ברכתו לאחר שעבר כעס המחלוקת. וא"כ למה לא ניקום כוותיה בהלכתא. ואם כך הוא קושיתם. במחכ"ר הרי בכל הסוגיא שם מוכח שהי' מבורך עד אחר גויעתו. דהרי נכנסו חכמי ישראל אצלו לבקרו. וישבו לפניו בריחוק ד' אמות. ורק לבתר דנח נפשיה. אמר ר' יהושע בבכייה הותר הנדר. ואי משום קושיתם מהנחת תפילין על כרחך צ"ל דהורקנס לחלוץ תפילין של עצמו נכנס. ואעפ"כ נ"ל ראיה כפי' תוס' [שבת דק"ל ע"ב] שכתבו בשם הירושלמי דפי' מלת שמותי הוא מדהי' מתלמידי ב"ש. דאי משום דברכוהו לא היה ראוי לבטל דבריו היכא דמסתבר כוותיה. דאע"ג דביום המחלוקת הביאו כל הטהרות שטיהר ושרפום [כב"מ דנ"ט ב']. היינו רק להחמיר במקום שהקיל ר"א [כנדה ד"ז ב'] אבל לא להקל במקום שהחמיר. והרי אנן לא קי"ל כר"א בין להקל ובין להחמיר. וא"ת כיון דכל עיקר טעמא שנמנו וגמרו דלא ניקום הלכתא כר"א היינו כדי דלא לגררו כ"ע אבתריה. א"כ מה"ט היו רשאין להקל גם במקום שמחמיר. וכדאשכחן ממש כה"ג [ברכות ס"ג ב'] שהקילו במקום שהחמיר. נ"ל דהתם רק בדרך למוד ופלפול הקילו במקום שהחמיר. אבל ח"ו שמטעם דלא ליגררו אבתריה יקילו במקום שהדין כדבריו להחמיר. והרי ר"א לא אמר שום דבר מסברת עצמו רק מה שקיבל מרבותיו [כסוכה דכ"ז ב']. וא"כ אם החמיר ר"א בדבר שידעו חכמי דורו שכך הוא האמת כפי שקבל מרבותיו היאך היו יכולין להקל בדבר. הרי אין ב"ד יכול לבטל דברי ב"ד הקודם [כמו"ק ד"ג ב']. ותו הרי בסנהדרין שם מוכח ששאלוהו כמה דינים. ואי לא קי"ל כוותיה בשום דוכתא. לענין מה שאלוהו. ולא לבד התם דהוה שעת מיתתו כ"א גם בשעת בריאתו לאחר פטירת ר"ג. דהיינו בתר דברכוהו. מוכח בש"ס [מו"ק כ"ז א'] שהיה מורה הלכה ובא ואין מכלים דבר. ותו אי משום דברכוהו לא היו להם משום זה לבטל הלכה מדבריו לעולם. דהרי לבתר דנח נפשיה נענה ר' יהושע ואמר הותר הנדר. אע"כ דפי' מלת שמותי היינו מדהיה מתלמידי ב"ש. ולפיכך שאלוהו בשעת פטירתו כמה דינים. במילי דידעו דלא פליגי תלמידי ב"ה עמו. וכ"כ במקום דליכא קולא או חומרא כלל כהך דמו"ק הנ"ל [דכ"ז א'] היה מורה הוראות. ורק היכא דפליג עם תלמידי ב"ה לא קי"ל כוותיה:
-
-
-###### Boaz on Mishnah Negaim 8:16
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:16](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:16)
-
-
-ולכאורה אין למשנה זו שום המשך לא לעילא ולא לתתא. וטפי הוה מסתבר למסמך משנה ט' לרישא דמשנה ח'. מדמיירי תרווייהו מדין הפך לבן ככולה פירקין. ולמה פתק ושדא בינייהו הך בבא ולהפריד בין הדבקים. ואמר מהו' משה טהארען נ"י דמדסיים רישא דאם הפך לבן מתוך הטומאה טהור דהיינו בין מתוך טומאת הסגר או החלט. להכי קאמר מיד בסמוך לו. דדוקא טומאה או טהרה שוין נפטר מתוך הסגר והחלט. אבל לענין אופן הטומאה והטהרה דהיינו פריעה ופרימה יש חילוק רב ביניהן:
-
-
-###### Boaz on Mishnah Negaim 8:17
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:17](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:17)
-
-
-כך נראה לעני בדעת כמוני פי' משנה חמורה זו אשר רבו בה הפירושים מרבותינו ז"ל ובכולם לא מצאה נפשי העלובה כדי גאולתה להבין המשנה הקדושה על בורי'. ונספרם אחד לאחד כחרוזי פנינים. הר"ש ראש המדברים בפירוש סדרן ואחריו נושא כליו רבינו הר"ב. הביאו ב' פירושי' (פירוש א') דמתני' מיירי שבא כולו הפך לבן בתחלה ובו מחיה. ולא הספיק הכהן להחליטו עד שהפך כולו לבן שנתכסה גם המחיה [והסגירו כדין כל הבא בתחלה פרח בכולו]. ובסוף השבוע מצא שחזרו בו רא"ב. וס"ל לר' ישמעאל דהו"ל כחזירת רא"ב בבהרת גדולה. ר"ל דדינו כאילו בא בתחלה פרח בכולו בלי רא"ב ולפיכך צריך גם השתא הסגר [שנית]. וראב"ע ס"ל דכיון שבא בתחלה עם מחי' ולולא שפרחה מיד גם על המחיה הרי הי' מחליטו להכי דינו השתא כאילו היה בתחלה בו בהרת קטנה עם מחיה. דכי פרחה בכולו אח"כ ושוב חזרו בו רא"ב. הר"ז טמא. והרואה יראה כמה קמח הוצרכתי להוסיף בעיסה זו של דברי רבותינו. כדי לעשותה גלוסקא יפה. אשר נפש היפה תאכלנה. כלומר ליישב כוונתם דלא להוי כאגרתא דלא מפשרא. ואעפ"כ ערי ושכבי להוי סהדי רבה עלן. דעדיין שכלי קטיעא מבחוץ כחמור גרם רובץ בין המשפתים דלא ידענא מה קאמרו. (א) הגם דהדין דין אמת כדברי ר' ישמעאל. דהבא בתחלה פרח בכולו והסגירו. ובהסגר א' נתגלו בר רא"ב בסוף שבוע. חוזר ומסגירו שנית. וכן פסק כאן הרמב"ם בפירושו. עכ"פ ק' למה נקט תנא שבא בתחלה כולו הפך לבן ובו מחיה. וחזר ונתכסה גם המחיה ובהסגר נתגלו בו רא"ב. ול"ל כל השנויים הללו מעשה ידי אמן. ולא נקט בקיצור. הבא בתחלה כולו הפך לבן והסגירו וחזרו בו רא"ב. ואת"ל בהא גם ראב"ע היה מודה. ולהכי נקט שהיה בו בתחלה מחיה לרבותא אליבא דר' ישמעאל. דאע"ג דמדהיה בו בתחלה מחיה הוה מסתבר לדונה כבהרת קטנה. אפ"ה מדלא הספיק להחליטו עד שהפך כולו לבן דיינינן לה כבהרת גדולה. (ב) א"כ ק' דל"ל דנקט תנא דבא בתחלה כולו הפך לבן חוץ מהמחיה שבו. הו"ל להתנא למנקט רבותא טפי וטפי. דאפי' היה בא באמת בתחלה בבהרת קטנה כגריס ובה מחיה. וקודם שהספיק להחליטו. נתכסה המחיה. ונהפך כולו לבן והסגירו. ובסוף ההסגר מצא שחזרו בו רא"ב. דהרי גם בכה"ג כך הוא הדין שמסגירו שנית. ואת"ל דאע"ג דהמחיה שהיה בה בתחלה נקט לרבותא דר' ישמעאל וכדאמרן. עכ"פ הא דנקט שבא בתחלה הפך כולו לבן. היינו לרבותא דראב"ע דאע"ג שתחלת ביאתו ותחלת הסגרו בשניהן היה כולו הפך לבן. אפ"ה דיינינן לה בסוף הסגרו כבהרת קטנה. עכ"פ מלבד הדוחק דנימא דנקט רישא לרבותא דחד מ"ד. וסיפא לרבותא דאידך. ק' נמי דננקט הנך תרתי בבי לרבותא אליבא דר' ישמעאל דמיקל ואומר שאינו מוחלט. וכחו דהתירא עדיף. מלבד דקי"ל כר"י. והו"ל רבותא אליבא דדינא. (ג) תו ק"ל לרבותינו דל"ל לתנא למתני שחזרו הרא"ב בההסגר. הרי אפי' לא חזרו. ונשאר כולו הפך לבן כבתחלת ההסגר. נמי היה צריך הסגר שנית אליבא דר' ישמעאל. וגם סגי בהכי. ואת"ל בלא חזרו גם ראב"ע הוה מודה דסגי בהסגר שנית. ומה"ט לא תקשי נמי אי ראב"ע ס"ל דנדונו כאשר בא בתחלה. אף שלא הספיק לחרוץ משפטו עד שנשתנה. כדס"ל הכא דס"ל לראב"ע דנידון כחזרת רא"ב בבהרת קטנה. ומשום דכך היה מתחלה תיכף כשבא לפני הכהן. ואע"ג דלא הספיק לחרוץ משפטו עד שהפך כולו לבן ונעשה בהרת גדולה. אפ"ה דיינינן לה כמו שהיה בתחלה קודם שהפך כולו לבן. ועל זה לכאורה תקשי. והרי איתנהו דוכתי טובא במכילתין. דפסקינן להיפך. דאין משגיחין על כל השינויין שנולדו בהנגע קודם שחרץ הכהן משפטן. אלא שהטומאה והטהרה ביד כהן. והיאך לא אשתמיט תנא בשום מקום דלראב"ע אין הדבר כן. אלא דיינינן ליה כפי שהיה בתחלה קודם שנשתנה. י"ל כדברינו הנ"ל דהכא שאני. דגם השתא ע"י שחזרו בו רא"ב נעשה בהרת קטנה. ודוקא בכה"ג ס"ל לראב"ע דאזלינן בתר מה דהוה קודם שחרץ הכהן משפטו. מדשניהן מעידין עדות א' שבהרת קטנה היא. להכי אמרי' הוכיח סופו על תחלתו. מדאיכא נמי הוכחה מתחלתו [ועי' רש"י חולין ל"ט ב' ד"ה ודלמא]. (ד) עכ"פ ק' ותמוה מאד מ"ש רבותינו דחזרת רא"ב אחר שהפך כולו לבן טמא. וזה תמוה. דזו מניין לנו. והרי אדרבה ממשנה ד' לעיל מוכח דכל חזרת רא"ב שלא עכבו בתחלה הפריחה אין מעכבין אותה גם בסוף. ונפן גם אל פי' השני שהביאו רבותינו. ונראה אם נוכל להניח דעתנו בו בפי' המשנה. באמרם דמתני' מיירי שהחליט הכהן המחיה. ואח"כ פרח בכולו. וטהרו. ואח"כ חזרו בו רא"ב. דלר' ישמעאל אע"ג דכל הפך לבן שחזרו בו רא"ב טמא זהו דוקא היכא דהיה טהור בתורת פריחה [כגון שהיה בו מחיה או ש"ל והוחלט. ואח"כ פרח בכולו]. אבל זה לא מתורת פריחה בכולו [לבד] נטהר. רק מדנתכסה המחיה. דהרי אפי' לא היה פרח בכולו רק שהמחיה נתמעטה מכעדשה. נמי היה הכהן מטהרו. להכי בחזרו בו רא"ב הרי הוא בטהרתו כמקודם. עד כאן תוכן ד"ק בהוספה קצת. והנה אם כי לפי פי' זה רווח לן עלמא. דנסתרו על ידו ג' קושיות הראשונות שהקשינו לפירושם הראשון. דלפי דבריהם הללו ודאי צריך תנא למנקט שבא בתחלה כולו הפך לבן. דאילו הוה נקט שהיתה בהרת קטנה ובה מחיה והוחלט. ואח"כ הפך כולו לבן ונטהר. ואח"כ חזרו בו רא"ב. הרי בכה"ג ודאי היה טמא לפי שיטתם דס"ל דכל הפך לבן שחזרו בו רא"ב טמא. דהרי באופן זה ליכא למימר דמנוגע כזה לא משום פריחה נטהר. רק מדנתכסה המחיה. ליתא. דהרי אפי' נתכסה המחיה ע"י הפריחה. אפ"ה היה טמא משום פשיון. דהרי כשפרח פשה לחוץ. והיה טמא לולא שטהרה תורה כל פרח בכולו. ומדחזרו בו רא"ב לאחר הפריחה היה ראוי לטמאו לר' ישמעאל. מש"ה נקט תנא גוונא דהפך לבן לבר ממקום המחיה. דבכה"ג שפיר מצינן למימר שכשחזרו בו אח"כ רא"ב לא חזרו מתוך הפיכה שטיהרתו. רק שנטהר מדנתכסה המחיה שבו. ולהכי לר' ישמעאל טהור. אמנם יש לפקפק בפי' זה. (א) אם שלא הודיענו רבותינו דעת ראב"ע וטעמו. אפ"ה מדבריהם לר' ישמעאל נשמע לראב"ע. דעל כרחך לראב"ע כשחזרו רא"ב טמא. וע"כ טעמו דלא מחלק בחילוקו של ר' ישמעאל בין שחזרו הרא"ב מתוך הפיכה או שחזרו מתוך שנתכסה המחיה אלא דיינינן לכולהו כחזרו רא"ב מתוך הפיכה. וק' והיאך יתיישב לפ"ז לישנא דנקטו תרוויוהו. דר' ישמעאל קאמר דהו"ל כחזרת רא"ב בבהרת גדולה. והרי חזרת רא"ב מבהרת גדולה. דהיינו מכולה הפך לבן. יש מהן שהוא טמא כלעיל סי' כ"ו. וטפי הול"ל דהו"ל כחזרת רא"ב מבהרת קטנה. שהוא באמת טהור. דרא"ב אין נדונין משום מחיה [כפ"ו מ"ז]. ותו ראב"ע המטמא נקט דהו"ל כחזרת רא"ב בבהרת קטנה. ואתמהה. הרי חזרת רא"ב בבהרת קטנה טהור הוא. וכמש"ל. וטפי הול"ל כחזרת רא"ב בבהרת גדולה. דהיינו בחזרו מתוך הפיכה. דטמא. דלא מחלק בחילוקו של ר' ישמעאל הנ"ל בין שחזרו מתוך הפיכה או מתוך שנתכסה המחיה. (ב) ולא ידענא תו איזה מניעה מצאו רבותינו מלומר איפכא דר' ישמעאל טמויי מטמא. דחשב ליה כחזר רא"ב מתוך הפיכה. ולפיכך שפיר קאמר כחזר רא"ב מבהרת גדולה. וראב"ע ס"ל דטהור. דמחלק החילוק שכתבו רבותינו אליבא דר' ישמעאל דהיינו בין חזר רא"ב מתוך הפיכה לחזר רא"ב מתוך שנתכסה המחיה. ויתיישב שפיר לפ"ז הלשון דקאמר כחזרת רא"ב בבהרת קטנה שהוא באמת טהור. מדאין רא"ב נידון במחיה. (ג) מיהו כל זה לדעת רבותינו דס"ל דחזרת רא"ב מתוך הפיכה טמא. אבל מעיקרא דדינא פירכא. דהרי הוכחנו לעיל סי' ד' דחזרת רא"ב בהפך כולו לבן. כל שלא היה הפריחה מתחלה טהור. והרי רבותינו גם בפי' זה כתבו להיפך. ועתה נפשפש גם בפירושי שאר רבותינו זלה"ה. ותחזינה עינינו אם יספיק לנפשינו היבישה וללשונינו צחה צמא להבין המשנה הקדושה על ידו. הרא"ש הביא ב' הפירושים של הר"ש ככתבם וכלשונם ממש. אלא שיש שם ט"ס במלת א"כ כאילו הכל תירוץ א' הוא. וזה א"א שיהיה ב' הפכים בנושא א'. אלא תחת מלת א"כ צ"ל א"נ. וא"כ כבר הודענו שאנחנו נעבור חלוצים על ב' פירושי הר"ש שלא הבננום מכמה צדדים. והרמב"ם בפירושו כאן. כפי הנראה דבריו הם כפי הפי' שכתבנו למעלה בהערותינו על הפי' השני של הר"ש שהקשינו [בסי' ב'] שם. דלמה לא פירשו הר"ש והר"ב כן. והן הן הדברים שנאמרו ממשה רבינו. והפי' שאמרנו שהיה להם להר"ש והר"ב לפרש כן. הוא הוא אשר למשה היה למנה. אולם הרי כבר כתבנו שה [סי' ג'] דא"א לפרש כן. דהרי במשנה ד' בפרקין מוכח דחזרת רא"ב בהפך כולו לבן. אם בפריחתן לא טיהר תחלה את הטמא. גם השתא טהור הוא. ורתוי"ט בשם מהר"ם הביא שוב ב' פירושים: פי' א' כתב. דמתני' מיירי שבא בתחלה הפך לבן והסגירו. ובסוף שבוע א' או ב' או אחר הפטור. מצא שנולד בו מחיה. ולא הספיק להחליטו על המחיה עד שחזר ופרח שוב בכולו ונתכסה גם המחיה. ורק הרא"ב נשארו מגולים. ר' ישמעאל ס"ל דדינן כחזרת רא"ב בבהרת גדולה. ר"ל כיון שלא הספיק להחליטו עבור המחיה שנתהווה בינתיים. דיינינן כאילו היה מתחלה ועד השתא הפך לבן. ולא היה מחיה כלל בינתיים. ומדהסגירו בתחלה. והשתא בסוף ההסגר מצא שחזרו בו רא"ב. הו"ל ככל הפך לבן שחזרו בו רא"ב. ולהכי אם עומד השתא בסוף שבוע ראשון. יסגיר שנית. ואם עומד בסוף שבוע ב' או לאחר הפטור. יפטרנו. וראב"ע ס"ל כיון שבסוף ההסגר מצא בה מחיה. וגם כשנתכסה המחיה חזרו בו רא"ב דיינינן ליה כבהרת קטנה. וכיון שנתכסה המחיה. הרי הו"ל כפשתה. דס"ל כר"מ [פ"ו מ"ג] דנגע פושה לתוכה. ולפיכך יוחלט. עכת"ד. וכל אשר עינים לו יראה כמה הוצרכתי להוסיף ולגרוע גם בדברים הדברים הללו כדי לפרש הכוונה יפה יפה. והן אמת כי ע"פ הדברים האלו. יהיו מצודדים כל הקושיות שהקשינו על ב' פירושי הר"ש. אולם ראו נא כי עלה מן הארץ כקיטור הכבשן כמה קושיות עצומות מרפסין איגרא על פי' זה. (א) מ"ש דראב"ע כר"מ ס"ל דכל נגע פושה לתוכה. דא עקא. דהרי גם ר"מ לא ס"ל דנגע פושה לתוכה. רק כשפשתה על מחיה שפחותה מכעדשה. אבל בפשתה על מחיה בכעדשה. הרי גם ר"מ מודה. וכמבואר שם [פ"ו מ"ב]. ותו גם במחיה פחותה מכעדשה. נלפע"ד דמדקאמר התם ר"מ נתמעטה המחיה טמא. י"ל דדוקא בנתמעטה המחיה ונשאר עדיין עור הבשר בצד הפשיון שנולד השתא. ס"ל לר"מ דהו"ל כפושה לעור הבשר שבתוץ. אבל בנתכסת כל המחיה כי הכא שלא נשאר כאן עור הבשר בפנימית הנגע. י"ל גם לר"מ הי"ל כפושה לתוכה. וטהור. וכן מוכח מדקאמר ר"מ התם רק נתמעט המחיה. (ב) ותו קשה דלפי פי' זה מ"ש ר"י כחזר"א בבהרת גדולה וראב"ע כחזר"א בבהרת קטנה. יהיה דברים מיותרים לגמרי. דמה לי קטנה או גדולה. הרי לתרווייהו יש כאן פסיון. אלא למר אינה פושה לתוכה. ולמר כל נגע פושה לתוכה. ובהך לישנא הו"ל לתנא למנקט פלוגתייהו. ונחל לפשפש גם פי' השני. שכתבו דמתני' מיירי שבא בתחלה כולו הפך לבן. ובו מחיה והחליטו ושוב פרח בכולו ונתכסה המחיה. וטהרו. ושוב חזרו בו רא"ב. וס"ל לר"י דדינו כחזר"א בבה"ג. ר"ל דהפיכתו שאחר שהוחלט במחיה הו"ל כהפך לבן מן הטומאה שהוא טהור וכשחזרו בו רא"ב אח"כ נשאר טהור כמו שהיה [כבפרקין מ"ח]. וראב"ע ס"ל דדינו כחזר"א בבה"ק. דכיון דחזרו בו רא"ב לבסוף. דיינינן לה כבה"ק. וכיון דפשתה הנגע על המחיה. הרי פשה לתוכה וטמא. עכתד"ק. והגם כי בזה מתישב קצת טפי דברי ר' ישמעאל דקאמר כחזר"א בבה"ג. דנקט בהך לישנא כדי לכוון דין זה לדינא דריש פרקן. עכ"פ ב' הקושיות שהקשינו על פי' הראשון. גם על הך פירושא הרי הן בחזקתן ותקפן. ומשנה לא זזה ממקומה. והשתא אחר אחרון אני בא מזויין עם דברי רבינו מאור עינינו הגאון רב"א. ודעתו דעת קדושים אדע. דמתני' מיירי שבא כולו הפך לבן עם המחיה. והחליטו. ושוב נתכסה גם המחיה. וא"כ נתהווה בו עי"ז ב' סימני טהרה. שהלכה המחיה. וגם פרח בכולו. ואח"כ חזרו בו רא"ב. ר' ישמעאל ס"ל דהכא לא משום פרח בכולו נטהר. אלא משום דאזלה לה המחיה. ולפיכך הו"ל השתא כבא בתחלה כולו הפך לבן. והלכך חזירת רא"ב לא טימאתו. דדינו כחזר"א בבהרת גדולה. וכדתנן לעיל [מ"ג]. וכולן שחזרו בהן רא"ב טהור כמו שהיה. וראב"ע ס"ל דמשום פרח בכולו הוא דאטהר. והרי הוא כבהרת קטנה שנטהר בפריחתו. ובחזירתו שוב נטמא. וכדתנן לעיל [מ"ד] כל שבפריחתן טיהרו טמא כשיחזרו טמאין. עכתד"ק אשר אני פי מלך שמור. ורק מעט מזעיר שהוספתי. ואם כי דברי רבינו בכ"מ בוערות כגחלי אש. וככסף מזוקק שבעתיים. וקלורין לעיינן. אעפ"כ פה לא נכחד לעצמינו כי כאן הם. כאגרתא דלא מפשרא. והשגתינו המרוטה וקטיעא לא יכלה עוד הצפינו ולהלמו ולהבין בהן כוונת סברת ר' ישמעאל וסברת ראב"ע כלל וכלל. (א) שכ' דר' ישמעאל ס"ל דמשום שהלכה המחיה נטהר. ולא מקרי פריחה וכו'. ותוך כדי דבור קאמר רבינו תו דדינו כחזרת רא"ב בבה"ג וכו'. ואתמהה. הרי קאמר דלא מקרי פריחה. והיאך קאמר דינו כבה"ג. ומה בין זה לאוחז החבל בב' ראשין. ותו הרי ר' ישמעאל שפתיו ברור מללו דנידון כבה"ג. והיאך נימא בפירוש דבריו. דס"ל דלא מקרי פריחה. (ב) שכתב עוד. וראב"ע ס"ל משום פרחה בכולו הוא דאיטהר. והוה כבהרת קטנה שבפריחתו נטהר ובחזירתו נטמא וכמשנה ד' דקאמר כל שבפריחתו וכו'. גם פה דבריו הקדושים נשמע. ותמונה אין אנו רואים להבינם. דהרי גם פה נצטרך לאחוז החבל בב' ראשין. ותו מה שייכות יש למשנה ד' לכאן. דהתם הרי מיירי שכבר עכבו רא"ב הפריחה. וכפי שאמר רבינו בעצמו שם. ולאשר כל פינות שאתה פונה לדרך ימין. לא מצאתי דאתא לידי משמע מוציא מיד משמע מקום מחסה לנפשי העיפה שיאמר עליו הרואה ברק ברקא. בהבנת המשנה הקדושה. לכן את עניי ואת יגיע כפי ראה אלהים אלהא דמאיר עינינו. ויתן לי גם את זה הפירוש שבפנים. וה' אמר לשכון בערפל. ויתן עוז למן אשת נפל. לכן ימלא פי תהלתו לנצח. ולו אקריב מנחת דל בספל:
-
-
-###### Boaz on Mishnah Negaim 8:18
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:18](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/8:18)
-
-
-ומה שהקשה רתוי"ט דהרי אין זה דומה להיש מראה דקתני ברישא. דהרי הכא באמת הביא אופן שלא הזדרז להראות נגעו לכהן. וכדקתני לא הספיק להראותו. נ"ל דלא סגי ליה להתנא למתני בהכיצד זריזות הראייה אם לא ישמיענו תחלה דינו שבאיחור הראייה. דהרי רק ע"י שהתאחר להראות נגעו יהיה ניכר מה היה מרויח או מפסיד אם היה מזדרז להראותה:
-
-
-
-## Chapter 9
-
-###### Boaz on Mishnah Negaim 9:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/9:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/9:1)
-
-
-אמר קטין חריך שקא. בר יומא בקי דקה. בזיעת אפי אכלתי לחם משנה ג' החמורה. ערוכה בכל ושמורה. ורבותינו נותני לחמינו בכל עת בעוז וגבורה. הניחו פה העיסה לפנינו קמורה וטמורה. והן גוענו אבדנו כולנו בלעדם כשורה. דוהכי גמרא גמור זמורתא תהא אמורה. ומאן האי דלא חש לקמחיה ותהי לא ברורה. והכי נכסינן שערא כחמור חמורתים גמורה. דהרבה יש לדקדק במשנה זו בעין שמורה. (א) למה שאלו לר"א על בהרת כסלע. והרי הוה סגי בשישאלו שאלתם בבהרת כגריס. ולא עוד. אלא שבבהרת כסלע יהיה לו נקל להשיב להם כאשר השיב באמת שמא תכנס ותפשה. והרי עדיפא מינה הו"ל לשאול מיד על בהרת כגריס על צרבת כגריס. כמו ששאלו בסוף שלא מצא ר"א מענה להם שמא תכנס ותפשה. (ב) מה זו שאלה למה יסגיר. רחמנא אמר הסגר. וכך גזרה התורה. דאף שא"א שיתהווה בה סיט"ו אפ"ה עכ"פ יטמא ז"י בטומאת הסגר. (ג) מה זה שהשיב ר"א שמא תכנס ותפשה. ופי' הר"ב שמא ימצא הכהן בסוף שבועת ההסגר שכנסה עד כגריס. ויפטרנו. ולאחר הפטור יחזור ויפשה הבהרת על הצרבת. ואתמהה. דאי משום הא. ודאי א"צ הסגר. דראוי לו להמנוגע להמתין מלהסגר. עד שיראה שכנסה נגעו עד כגריס. ואז יסגירו הכהן. שאם תחזור ותפשה יחליטנו. (ד) גם התשובה בעצמה שהשיב ר"א תמוה מאד. דהרי לעיל [פ"ד סוף מ"ז] אמרי' בפירוש. כנסה ופשתה חכמים מטהרים. והרי הוכחנו שם בס"ד סי' נ"ח דמיירי התם בהיתה בתחלה יותר מכגריס. ונתמעטה בסוף ההסגר עד לכגריס. ופטרו. וחזרה ופשתה ליתר מכגריס. דלרבנן לא מחשב פסיון עד שיפשה טפי ממה שהיתה בתחלה. וא"כ למה הכא יחליטנו. (ה) הכי עמוק עמוק כ"כ תשובת ר"א להם. ותשובת ריב"ב לכולם. עד כי שרים עצרו במילין באין מענה למצוא דבר זה מכח סברא. (ו) מה זה שהקשו בקו' הב' והלה מקומה כגריס. ופירשו רבותינו. דהאי והלה. פירושו כמו ואם מקומה כגריס. ובמחכ"ר זה דחוק מאד. דטפי משמע לשון והלה. שהקשו לרבם ר"א כאילו נעלם ממנו דבר ידוע. וכן משמעות מלת הלה בכ"מ. והכא הרי זה פנים חדשות בא לכאן שלא שאלו עדיין עליה. (ז) מה זה הקילוס דקלסי' לריב"ב לחכם גדול לקיים דברי חכמים. וק' וכי הסגר זה מדרבנן הוא. ובכל מכילתין לא אשכחן הסגר מדרבנן. ואפן כה וכה. וארא כי אין איש מרבותינו עומד להוציאני ממבוכתי. חשבתי דרכי. דאלה אומנינו לחדודי נפשן הצעירה הוא דבעו. וכען עיני לשמיא נטלית. אנו ליה וליה עינינו. מן המצר קראתי. ולעזרתו מקודש צפה צפיתי וקוה קויתי. ויט אלי וישמע שועתי. ויושע ה' ביום ההוא את ישראל כי הוא מגיני וצנתי. מעוז צור ישועתי:
-
-
-###### Boaz on Mishnah Negaim 9:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/9:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/9:2)
-
-
-ונ"ל דגם הם גם ר"א ידעו החששות שיש לחוש בהנגע שתוך היד בבהרת כסלע שמא תכנס ותפשה. וגם בבהרת כגריס. שמא יולד שחין בצדה. אלא דסברו דמשום הנך חששות שרחוקות נינהו. מסתבר שלא חיישי' לה. והרי אמרי' [בסנהדרין מ"ה ב'] דבנקטע יד העדים פטור. דבעינן קרא כדכתיב. א"כ ה"נ. הרי בתר הסגירה כתיב ואם פשה תפשה. וכיון דחששות הנ"ל רחוקות ודאי לא חיישי' להו. להכי הוה מסתבר להו שמא באמת לא בכה"ג צותה תורה להסגיר [ומתורץ בזה קו' ב' וה' הנ"ל]. ולפיכך נמי לא שאלו מיד על בהרת כגריס. דלפי ס"ד שלהן בבהרת כגריס ודאי פשוט שא"צ להסגיר. דמהיכא תיתא נחוש לנגע חדש שיוולד בבשר בריא שבצד נגע זה. ומה"ט גם ר"א לא השיב להם על שאלתן בנגע כסלע שמא יולד נגע אחר חוצה לה. משום דלא מסתבר לחוש כן. אלא שאלו שאפי' בנגע זו כסלע שכבר איתרע מקום זה בשחין. ואיכא למיחש גבי' ששוב יארע בו קלקול שתכנס ותפשה. אפ"ה יש להסתפק שמא גם בכה"ג לא צותה תורה להסגיר. ולחוש ב' חששות שתכנס ותפשה. והרי הן הפכיות. להכי י"ל דגם בכה"ג לא צותה תורה להסגיר [ומתורץ בזה גם קו' א' הנ"ל]:
-
-
-###### Boaz on Mishnah Negaim 9:3
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/9:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/9:3)
-
-
-[ומתורץ בזה גם קו' ג' הנ"ל]. ואת"ל הרי אמרי' לעיל [פ"ד סוף מ"ז] דבכנסה ופשתה לאחר הפטור הרי היא כמו שהיתה ולא מחשב פסיון וטהור. נ"ל דהתם מיירי כשפטרו מדעמד בעינו כסלע. ולאחר הפטור כנס לכגריס. וחזר ופשה לכסלע כמו שהיה כשפטרו. דבכה"ג כיון דפטרו בכסלע. לא מחשב סלע דהשתא כפשיון. אף שראהו הכהן לאחר הפטור שנתמעט ביני ביני לכגריס. אבל הכא מדפטרו בכגריס. אם יפשה אח"כ מחשב שפיר פסיון. משום דהוא השתא טפי מהשיעור שפטרו בו [ומתורץ בזה גם קו' ד' הנ"ל]. ונ"ל עוד דמה"ט בפרשת שחין לא נכתב בתורה וראהו הכהן ביום השביעי והנה פשתה. כמ"ש בפרשת מכוה שאח"כ. רק כתיב אחר הסגר ראשון ואם פשה תפשה. אלא רצתה תורה לאשמעינן שאפי' א"א שיראנה הכהן ביום הז' שכשתה. כגון שהיתה כסלע תוך ידו כשאלה זו של תלמידי ר"א. אפ"ה כיון שאפשר שפשה תפשה בשום אופן. כגון לאחר הפטור. צריך להסגירו בתחלה. מיהו אילו היה כתוב גם במכוה כן. סד"א דדוקא כשגדול כ"כ שא"א שתפשה. כגון שהיא כסלע בתחלה יסגיר בשניהן. אבל בשגדולה בתחלה כגריס לא יסגיר. להכי כתב בחד גוונא בזו ובאידך בגוונא אחריתא. ללמדך שבשני האופנים יסגיר בשניהן. ובא זה ולמד על זה:
-
-
-###### Boaz on Mishnah Negaim 9:4
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/9:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/9:4)
-
-
-ונ"ל שריב"ב זה אינו אחיו של ר' יהושע ב"ב. ששניהן היו נשיאים ומחלו נשיאתן להלל הבבלי [כפסחים ס"ו א']. דהרי סתם ר' אליעזר שבמשנה הוא ר"א בן הורקנס. חבירו של ר' יהושע בן חנניא [כרמב"ם הקדמה לזרעים פ"ו]. שהיו שניהן תלמידי רבן יוחנן בן זכאי [כגיטין נ"ו א']. וחיו בזמן החורבן. וכמבואר שם. ושמעון גמליאל ושמעון שהיו כולם מיוצאי יריכו של הלל נהגו נשיאתן אחר הלל ק' שנה עד חורבן הבית [כשבת ט"ו א']. וא"כ הלל שהיה אבי אביהם של הנשיאים הנ"ל וריב"ב היה קודם ק' שנה לפני החורבן. וא"כ היאך אפשר שריב"ב שבזמן הלל שאם היה חי אז היה זקן מופלג בזמן ר"א תלמיד ריב"ז. יטול רשות מר"א שהוא תלמיד תלמידו של הלל. אע"כ ריב"ב אחר הוה:
-
-
-
-## Chapter 10
-
-###### Boaz on Mishnah Negaim 10:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:1)
-
-
-אמנם בת"כ שהביא הר"ש. קאמריננן ק"ו דר"ש יש לו פירכא. די"ל דוקא בש"ל מקילינן שאמ"ט רק בהפך. מדאית בה גם קולא אחריתא. דמטמא רק בנגע שהוא בא' מד' מראות. תאמר בשע"צ שחמור שמטמא בנתק שנסגר בכל מראה שיש בו. ור"ש מהקישא דנגע הנתק יליף. דמה נגע אין שערו מטמא רק הפוך. ה"נ בנתק. ור"י ס"ל דאצטריך להקישא שיהא שיעור הנתק כגריס כבשאר נגע. ואני העני בדעת לא זכיתי להבין. דוכי בשאר נגעים גריס כתיב והרי הלמ"מ הוא. וככל שיעורין שבתורה [רמב"ם פ"א מטו"צ ה"ח]. וא"כ וכי ס"ד שנא הי' הלממ"ס רק אבהרת ולא אנתק. ומ"ש זו מזו. והרי כל השיעורין הלממ"ס הן [כעירובין ד"ד א']. ואי נמי נימא דמבנין אב דצרעת גמיר לכולהו נגעים שצריכים להיות גדולים כגריס [כרמב"ם וכתוי"ט רפ"ו]. וכל הי"ג מדות הלממ"ס הן. א"כ נתק נמי ול"ל הקישא. וגם ר"ש לא היה צריך כלל לההיקש דאי משום הפרכא דפריך ר"י בת"כ. י"ל דר"ש לא חש להפירכא ההיא. כיון דעכ"פ בהש"ל עצמו לא אשכחן קולא אחריתא. מיהו מצינו בדוכתי טובא במשנה שהביא רבינו הקדוש רק התחלת המו"מ שבין התנאים. וכלעיל [פ"ז מ"ד]. וכ"כ אשכחן נמי בפ"ק דברכות בס"פ שם דקאמר ראב"י דבן זומא נצח לחכמים בחיוב הזכרת יציאת מצרים בלילות. מדכתיב כל ימי חייך. וקאמר דחכמים השיבו לו. דכל אתא לרבויי ימות המשיח. ותמוה א"כ היכי קאמר שנצחם. וע"כ צ"ל שלא חש רבי להביא תו תשובת בן זומא להם. דאפ"ה פשטותא דקרא משמע טפי דלאתויי לילות קאמר [ועי"ש בתוי"ט שם]: ומה שהקשה התוי"ט הכא הרי אין היקש למחצה כבר כ' תוס' [יבמות פ"ו א' ד"ה אף] דבלא מסתבר ל"א כן:
-
-
-###### Boaz on Mishnah Negaim 10:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:2)
-
-
-כך כ' הר"ש. ול"מ הי' נ"ל דאפשר דגם לר"ש אצטריך. דאע"ג דס"ל דשע"צ שקדם לנתק מציל היינו רק כשב' השערות שקדמו הן ממין מראה א'. ואל תתמה דהרי גם להרמב"ם מצרכינן לחלק כן באמת. [וכמ"ש במראה כהן סי' כ' וע"ש]: אולם מדברי רבינו הר"ש נלמד עוד דמה"ט לא פי' התנא דאיירי בשע"צ שקדם להנתק. משום שגם בשע"צ שמאוחר לנתק. שהוא סי' טומאה לכ"ע. אפ"ה אצטריך לאשמעינן. דסד"א דכיון שהוא רק א'. שפיר תצטרף להשער שחור דהרי שע"צ יחידי אינו סי' טומאה קמ"ל:
-
-
-###### Boaz on Mishnah Negaim 10:3
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:3)
-
-
-ועי' במ"ש בס"ד במראה כהן [סי' כ'] שמהרמב"ם לא משמע כן. וא"כ צ"ל דמדנקט לבנה וצהובה. ולא נקט לרבותא טפי דאפילו א' שחור וא' לבן אמ"צ. אע"כ דבעי לאשמעינן דאע"ג דאינן מצילין עכ"פ אמ"ט. ולפיכך שפיר נקט צהוב ולבן לרבותא דאף ע"ג דשניהן אינן סי' טהרה. אפ"ה אינן מטמאין. ומדנקט שאינן מצילין ממילא ש"מ דעכ"פ אינן מצטרף לטמא. דאל"כ לאשמעינן רבותא טפי שמטמאין:
-
-
-###### Boaz on Mishnah Negaim 10:4
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:4)
-
-
-ואפי' לפמ"ש לעיל [פ"ד סי' פ"א] דשער לבן שנולד עם הבהרת יחד טמא. ואילה"ק כיון דר"ש יליף שע"צ בק"ו מש"ל א"כ מ"ש בש"ל שנולד עם בהרת יחד כ"ע מודו שהוא טמא. ובש"צ שנולד עם הנתק ביחד נימא שהוא טהור י"ל דהא דקאמרי' התם טמא היינו רק לרבנן דפליגי התם אדר"ש. אבל לר"ש דס"ל הכא דטהור. י"ל דס"ל גם התם באמת שהוא טהור. א"נ י"ל דהא דקאמר הכא במ"ב אינו הפוך. היינו שאינו וודאי הפוך. רק מסופק אם הוא הפוך או לא ואפ"ה מטהר ר"ש. וכר' יהושע בספק ש"ל קדם [לעיל ספ"ד]. ובמשנתנו קמ"ל תו רבותא אליבא דר' יהודא. דאפילו שע"צ קדים. אפ"ה לר"י טמא:
-
-
-###### Boaz on Mishnah Negaim 10:5
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:5)
-
-
-ונ"ל דר"ש מיירי בנשר השע"צ הראשון. דאל"כ גם כשנולד שע"צ חדש או פשה נשאר בטהרתו. דהרי ר"ש ס"ל [לעיל מ"ד] דכל שאינו סי' טומ' בנתק. הוא בו סי' טהרה. ומתורץ בזה קו' רב"א. ואפשר לחלק עוד. דדוקא התם כשלא הי' בשע"צ זה טומאה מעולם. אמרינן שהוא סי' טהרה. אבל הכא שכבר הי' בשע"צ זה סיט"ו. רק שנתבטל אח"כ טומאתו. ואע"ג שבתוספתא קתני סתמא דגם בכה"ג הוא סי' טהרה. אפשר דמדלא נקט ר"ש במתניתין דלעיל [מ"ד] רבותא טפי דאפילו כשהי' השע"צ סיט"ו. אפ"ה כשנתבטל אח"כ טומאתו יהי' סי' טהרה. ש"מ דהאי דתוספתא תנא אחר הוא דמיקל טפי מר"ש. אולם עוד תמה רבינו הנ"ל דהיכא אשכחן כה"ג. דלתני תחלה מה שאמר חד מ"ד אליבא דר"ש. והדר נתני מ"ש ר"ש בעצמו סתמא ולהכי גרס ר"ש מקמי ר"ש בן יהודה ויהי' א"כ הדברים מסודרים טפי. דת"ק ס"ל. דאף שהלך השער שחור ונשאר השע"צ. אפ"ה נשאר בטהרתו. אבל כשנולד לו שע"צ אח"כ טמא. ור"ש ס"ל דהשע"צ שנטהר פ"א הוא סי' טהרה. אפילו כשנולד אח"כ שע"צ חדש. ור"ש בן יהודא מוסיף טפי משום ר"ש. דאפילו נשר השע"צ שנטהר ונולד שע"צ חדש אפ"ה טהור. ומה נמלצו אמרי נועם ודפח"ח:
-
-
-###### Boaz on Mishnah Negaim 10:6
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/10:6)
-
-
-ומדנקט במשנתנו שאינו ראוי לגדל שער. מזה הוכיח הר"ש שזהו החילוק שבין קרחת לנתק. ואולם כבר כתבנו בס"ד במראה כהן סי' ח' מה שיש לתמוה על זה. אלא התנא הודיענו שכשיש בהרת בראשו במקום שהי' לו מכה שאין ראוי לגדל שער. זהו טומאת קרחת וגבחת דקרא. אבל לא רצה להשמיענו דמניעת האפשריות שיגדל שער באותו מקום יהי' סי' ואות לכהן שהוא קרחת ולא נתק. דהאיך יהי' הכהן יכול לידע עתידות אם יגדל שם שער או לא. ואפשר דכוונת הר"ש דידיעת מניעת אפשרית גידול השער ידועות הן. וכגון שנשרו השערות מחמת זקנה או חולי. או ע"י אכילת וסיכת נשם. או שהי' לו בראשו מכה ונצלקה. וכשיאמרו להכהן שהי' סיבה זו או זו בהמנוגע. ידע שזהו קרחת דקרא. אבל כשינשרו השערות מחמת חולי שבעור בזה יכיר הכהן שהוא נתק דקרא:
-
-
-
-## Chapter 11
-
-###### Boaz on Mishnah Negaim 11:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:1)
-
-
-וא"ת מה אריא שקנה מעכומ"ז. הרי גם בקנה מישראל. ואפילו לא קנה כלל אלא הרי הוא של עצמו. כל שלא חרץ הכהן עדיין משפט הנגע. יראה השתא בתחלה. י"ל דלאו הקולא קמ"ל. דהיינו דאף שפשה ביני ביני יותר ממה שהיתה ביד העכו"ם. אפ"ה יראה כאלו השתא נולד ואינו מחליטו. אלא החומרא קמ"ל. מדסד"א דלהוי כנגעי אדם שנולדו בזמן פטור דטהור גם בזמן חיוב. להכי קמ"ל דבבגד שאני שגם ביד נכרי הי' הבגד עצמו מצ"ע ראוי להטמא כנגע לולא ששייך לעכו"ם. ולהכי כשבא השתא ליד ישראל. רק הימים הראשונים יפלו. ונדון מחדש:
-
-
-###### Boaz on Mishnah Negaim 11:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:2)
-
-
-אמנם ההיכר בין פשתן לקנבוס אף כשהן חוטין כמעט דומין זל"ז. אפ"ה משונה קנבוס מפשתן בו' דברים. (א) בתמונת גרעין הזרע. שזרע פשתן הוא בגדלו רק כגרעין דוחן. ורק שהדוחן עגול וזרע הפשתן הוא ארוך קצת. יותר מדוחן. ויש לו עוקץ מזה ומזה בב' קצוותי' משא"כ זרע הקנבוס הוא גס וגדול יותר מזרע פשתן וכל גרעין זרע שלו הוא בעל ג' יזויות כתמונת ערמון ובוך עקקען: (ב) בתמונת הצמח שתמונת צמח הפשתן הוא בד דק ארוך. ובהבד הזה גדלים זוג זוג עלים קטנים כגודל שעורה קטנה בכל אורך הבד. משא"כ צמח הקנבוס הוא בד עב וחזק יותר מבד של פשתן. ובכל אורך הבד גדלים ענפים קטנים. ובראש כל ענף גדלים ג' עלים גדולים משוכים כעלי ערבה. ורק שעלי הקנבוס קצרים בארכן מעלי ערבה. (ג) בחוזק החוטין הנטווים מהן. חוטי הקנבוס אינן מתנתקין כ"כ מהר כחוטי פשתן. (ד) השערות שמהן נטוו החוטין כשהן של קנבוס הם ארוכים טפי וחזקין טפי מאותן של חוטי הפשתן. (ה) כשידליקו החוט הנטווה. אם הוא של פשתן יכבה מהר בעוד שהחוט הקנבוס הולך ודולק וזה מחמת שמנונית יתירה שטמון בגדולו [ועי' בי"ד ססי' ש"ב]. (ו) אולם בש"ס ורש"י [זבחים י"ח ב'] נזכר עוד סי' שבין פשתן לקנבוס. באופן הצמח מהגרעין. שבפשתן מכל גרעין עולה בד א' משא"כ בקנבוס עולה מכל גרעין כמה בדים. ובש"ס [יומא ע"א ב'] דברי רש"י שם משובשים וכמדומה שכצ"ל בד בד. הוא הפשתן שאין לבדיו ענפים אלא עלין וכו'. והפשתן אינו בא רק מהבד וכו' והיינו האופן הב' שזכרנו למעלה. אלא שרש"י פי' דמה"ט נקרא בד בד.
-
-
-###### Boaz on Mishnah Negaim 11:3
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:3)
-
-
-והא דלא סגי בהיקש א' ונימא אין היקש למחצה [ככריתות כ"ב ב']. וגם בל"ז הוי סגי למילף שיהא לבן כפשתן שהוא לבן בטבע. ול"ל ב' היקשים. י"ל דאי בהיקש א' הוה מוקמינן לי' למסתבר דהיינו רק למעוטי הצבועים בידי אדם. וכעורות לר"ש והרי היכא דמסתבר לחלק ביניהן לא אמרינן אין היקש למחצה [כתוס' יבמות דפ"ו א' ד"ה אף]:
-
-
-###### Boaz on Mishnah Negaim 11:4
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:4)
-
-
-וא"ת מ"ש בבהרת באדם דלא פליג ר"י בנשתנה ממראה פסול נמראה פסול אחרת שיהא נידון כנגע חדש. אלא הרי הוא כמו שהי' [כדלעיל פ"ד מ"ז]. י"ל התם שאני דמדשניהן מין לובן. כמין א' ממש יחשב. משא"כ הכא אע"ג דב' מיני מראות מצטרפות. אפ"ה כשנשתנה א' מהן למראה חבירו. אינה היא היא:
-
-
-###### Boaz on Mishnah Negaim 11:5
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:5)
-
-
-ולכאורה הי' נראה דמה דקאמר במתניתין חזר נגע להבגד. דמדנקט סתמא. משמע בין לבגד ראשון או שני. דאף בבגד ב' שייך לשון חזרה משום המטלית שמחובר בו. דקמ"ל דדינו כאילו חזרה בו הנגע. וא"כ מי ומה יכריחנו לומר דרק בבגד הראשון מיירי. אלא דא"כ דגם בחזר נגע לבגד הב' מיירי. ק' האיך לא אשתמיט תנא להשמיענו דין ב' הבגדים. מדאין דינם פשוט כל כך. דבאמת בנראה הנגע בבנד הב' דיינינן להנגע שבבגד השני לענין הבגד שני עצמו כנגע חדש ויסגר. ולענין המטלית שבו דיינינן כאלו הנגע בו וישרף. וכמפורש בת"כ שהביא הר"ש והתויו"ט. והבגד הראשון. אע"ג שהמטלית שנחתך ממנו נשרף. היינו מדמחובר למקום המנוגע בבגד הב' [וגם זה שיהי' המטלית נשרף. חידוש הוא. דהיל"ל ממ"נ אי שדית להמטלית לבגד הראשון הרי הוא טהור לגמרי. ואי תשדיי' לבגד השני. הרי גם הוא אינו נשרף רק נסגר]. אבל הבגד הראשון שאין לו שום שייכות וזקוק עם הבגד הב' ולא חשבינן ליה כאילו חזר הנגע להמטלית עצמו אלא נשאר בטהרתו. והרי ב' דינים אלו אינם פשוטים כל כך. ושפיר סד"א דדיינין להבגד השני כאלו הוא גוף המטלית שמחובר בו דהרי חשבינן נגע שבו כאילו הוא במטלית. לענין שרפת המטלית. וא"כ יהי' נמי דין הבגד הב' כהמטלית לשרפו עמו. דהאיך יסבב נגע א' ב' דינין חלוקין לשרוף חלק א' ולסגור חלק אחר וכ"כ דין הבגד הראשון אינו פשוט כ"כ שישאר בטהרתו כשנראה הנגע בבגד הב' דהרי ודאי סד"א דכיון דלענין המטלית חשבינן הנגע שבבגד הב' כאילו חזרה נגע להמטלית. ה"נ לענין דין בגד הרחשון. ישרף גם הוא אע"כ דמשנתנו רק בחזר הנגע לבגד הראשון מיירי ובכה"ג דין ב' הבגדים פשוט. ולא אצטריך להו תנא לאשמעינן:
-
-
-###### Boaz on Mishnah Negaim 11:6
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:6)
-
-
-אולם הר"ש והר"ב העתיקו ברישא בחזר נגע להבגד דמציל המטלית. ונ"ל דאילה"ק לפ"ז כיון דאין המטלית מחובר להבגד המנוגע. מה הצלה שייך בו: י"ל דמלת מציל לא קאי על האדם רק על הבגד הב' או דקאי על חיבור שבבגד הב'. החיבור בזה מציל המטלית מלשרפו עם הבגד הא'. וא"ת א"כ בסיפא כשחזר הנגע להמטלית. אמאי בגד הראשון ישרף. דאם ברישא בחזר נגע להבגד. לא משך הבגד הראשון את המטלית הקטן להשרף עמו. האיך בסיפא כשחזר נגע למטלית ימשוך המטלית הקטן את הבגד להשרף עמו. י"ל דשאני רישא דלהכי לא משך עיקר הבגד את המטלית. משום דנתחבר השתא המטלית לבגד טהור. ולא נראה השתא שום ריעותא בהמטלית. ובהבגד שנתחבר בו. להכי אמרינן דנתבטל כל זיקת הטומ' מהמטלית משעה שחתכו מהבגד הראשון. אבל בסיפא שחזרה נגע להמטלית הרי עי"ז איתרע המטלית לפנינו ואגלאי מלתא למפרע דאתגלי בהחתיכה דמעיקרא ועדיין יש להמטלית שייכות עם הבגד הראשון ולא נתבטל זקוקם עי"ז ע"י שחיבר המטלית לבגד הב'. ולפיכך הו"ל הבגד הא' והמטלית. כבגד מוסגר שחלקו לשנים. דודאי בכל חלק שתחזור הנגע. ישרף השני עמו:
-
-
-###### Boaz on Mishnah Negaim 11:7
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:7)
-
-
-ולכאורה קשה מ"ש פספסים צבועים ולבנים מאילו עשוי הבגד מעורות הים שחיבר לו חוט או משיחה דכולו מטמא בנגע כלעיל סי' י"א. וכ"ש הכא דכולו עכ"פ ממין המקט"ו נגעים. וגם כולו מגוף א'. והול"ל דכולו גם במקום הצבוע מקט"ו נגעים. ועוד יש כמה דקדוקים בכל מיני תערובות שבפרקין. אשר בהן לא ראי זה כראי זה. וכאן הבן שואל מ"ש תערובות זה מתערובות זה. ונ"ל דכך הצעת הדברים. דה' מיני תערובות יש שנזכרו בפרקין: (א) עורות הים שחיבר לו קצת ממין המקט"ו ואפילו גם הדבר ההוא אמקט"ו נגעים. נמצא שאילו היה כל א' לבד לא היה שום א' מהן מקט"ו נגעים כגון שחיבר חוט קנבוס שהוא דבר הגדל בארי אל עורות הים. שכל א' מהן אמקט"ו נגעים. אפ"ה במחוברין יחד גזרת הכתוב הוא שכל א' מקט"ו נגעים [כרתוי"ט מ"א]. כך היה נ"ל דמדל"ק חיבר לו מן המקט"ו נגעים. משמע כל הגדל מהארץ ואפילו קנבוס. ואפשר דה"ה צמר גמלים ומשי וכדומה. וכמ"ש הרמב"ם בפי' המשניות כאן דאף צמר נקרא גדולו מן הארץ דכל בע"ח חי מהארץ. וא"כ ה"ה צמר גמלים ועזים ותולעת המשי כולן גדלים מגדולי ארץ. אולם הרמב"ם [פ"ג מצרעת ה"ה] סופר ומונה רק צמר ופשתן ועור בהמה וחיה המעובדין. ובהלכות כלים [פ"א ה"ב] כתב כלשון המשנה [כלים פי"ז] וכלשון משנתנו כאן אע"ג דהכא והתם חדא ילפותא הוא]. (ב) מין המקט"ו נגע שעירבו עם מין שאמקט"ו נגע. כגון שטרף צמר רחלים עם צמר גמלים. או קנבוס ופשתן יחדו. אז אולינן בת"ר ואידך בטל ברוב [מ"ב]. (ג) אבל כשאינן מעורבין. אלא השתי ממין חיוב והערב ממין פטור. או איפכא. אמ"ט כלל בנגעים. אפילו כשהערב שהוא רב מהשתי. הוא ממין החיוב [תוספתא וכלעיל סימן ז']. ונ"ל טעם הדבר. דכיון דאין ב' המינין מעורבים לא שייך שיתבטלו זה בזה. וא"כ נקודת הפטור שבשתי או שבערב מפסיק בין שיעור הגריס של הנגע בחוטי מין החיוב. וכל שאין כגריס נגע ביחד אמ"צ [כלעיל פ"ו מ"א]. ואע"ג שבבגד אפילו פשיון רחוק מצטרף כסימן ע'. אפילו הכי האום צריך שיהיה כגריס בלי הפסק. (ד) שתי צבוע וערב לבן. או איפכא. הכל הולך אחר הנראה. ואין משגיחין על הרוב. דחזותא חשיבא טפי מהרוב. משום שכל בגד נקרא רק על שם הנראה בהבגד. אולם כששניהן נראין נ"ל דאמ"ט כלל בנגעים. ומטעם הנ"ל [סי' ג'] שהנקודות הצבועות מפסיקין בין שיעור הגריס שבלבן. (ה) בגד שיש בו מקומות צבועות ומקומות לבנות הרי גם בכה"ג. מדאין מעורב החיוב בהפטור לא שייך גבי' ביטול. דהרי כל א' ניכר לעצמו ובכל כה"ג לא שייך ביטול [כי"ד רסי' ק"ט] ולכן הצבועים אמ"ט בנגעים. רק הלבן שבו. דלא דמי לדלעיל (סי' א') דכולו מטמא בנגעים. דהתם שאני דרביי' קרא וכדאמרן. וא"ת נילף מינה. חידוש הוא. דהרי כל א' לבד אמ"ט בנגעים. וכשהן מחוברים יטמאו. ודמיא הא לבו"ח [פסחים מ"ד ב'] דאמרינן דחידוש הוא ומחידוש לא ילפינן:
-
-
-###### Boaz on Mishnah Negaim 11:8
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:8](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:8)
-
-
-והא דאמרי' [פסחים ס"ה ב'] שר"א אמר הדין שהזא' דוחה השבת. ופלפל הרבה בזה עם ר"ע עד שלבסוף א"ל דיליף לה מק"ו. והרי ק"ו ידוע שאדם דן אותו מעצמו [כרש"י סוכה ל"א א']. י"ל שדוקא דין לא אמר אם לא שמעו מרבותיו אבל התם מקובל היה מרבותיו שהזא' דוחה השבת. והוא רק פשפש ומצא רק טעם הדין שקבלו כך. ולפי' השני שהבאנו ביכין סי' נ'. צ"ל דהתם גם הק"ו היה מקובל מרבותיו רק שלא אמרו לר"ע עד לבסוף. ור"ע וחביריו רבו עליו ופרכוהו:
-
-
-###### Boaz on Mishnah Negaim 11:9
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:9](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:9)
-
-
-ונ"ל דגם התלמידים וכל שכן ר"א רבם כולם כבר ידעו טעם פשוט כזה שלפיכך צריך הסגר שמא יעמוד בעיניו ב' שבועות. ואפילו הכי ר"א גם טעם הדין לא רצה לומר מדלא קבלו מרבו. ולהתלמידים היה נראה דוחק לאוקמה סגירה דקרא משום חשש זה. מדכתיב בתר סגירה ראשונה ואם פשה תפשה. משמע דוקא בשאפשר שיפשה בתר סגירה ראשונה. דהרי קיי"ל בעינן קרא כדכתיב [כסנהדרין מ"ה ב']. עד דאתא איהו וקאמר שבקי' לקרא דאיהו דחק ומוקי אנפשי' [כפסחים נ"ט ב'] דמדמקובל ביד חכמים שצריך הסגר. על כרחך רק מחשש זה הוא. ובכה"ג לא בעינן כולה קרא כדכתיב. מדאפשר לקיים מקצתו [ועיין תוס' כתובות מ"ד א' ד"ה אין]:
-
-
-###### Boaz on Mishnah Negaim 11:10
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:10](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:10)
-
-
-ונ"ל עוד דמ"ש בתוספתא דסדין פושט קמטיו ורואין נגעו. וכ"כ גם הרמב"ם [פי"ג מטו"צ ה"ז]. ע"כ צ"ל דזהו דוקא בסדין. מדרגילין לפתוח קמטיו. משא"כ קמטי כלי עור דמשנתנו אין רגילין לפתוח קמטם. תדע דאם היו רגילין לפתוח הקמטים לא הי' נחשב ביניהם ביהס"ת וככיס שנצות [כלים פכ"ו מ"ב] דרק בנפשט טהור:
-
-
-###### Boaz on Mishnah Negaim 11:11
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:11](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:11)
-
-
-ונ"ל דעכ"פ גם בבגד נגע חדש הוה. וזהו שאמרה תורה בבגדים בקרחתו או בגבחתו כמו גבי ראש אדם. מלבד פי' חז"ל הנ"ל סי' ע' רצה להודיענו ג"כ ששייך נגע בבגד בין בצד פניו ובין בצד אחוריו. וכן פי' הראב"ע בשם הגאון רבינו סעדי' דקרחתו וגבחתו האמור באדם ובבגדים פירוש שניהן שוה. ועוד נ"ל דגם בעור דמחשב בכה"ג פשיון. עכ"פ דינו כפשיון רחוק וצריך כגריס [כלעיל מ"ד]. דלא מסתבר להרחיק כל כך דין העור מהבגד. אלא שבשניהן צריך כגריס. אלא שבבגד נידון כנגע חדש ובעור הו"ל פסיון: חדש. ובעור הו"ל פשיון:
-
-
-###### Boaz on Mishnah Negaim 11:12
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:12](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/11:12)
-
-
-כך פירשתי לדעת הר"ש והרא"ש והר"ב. ודו"ק. וא"ת הרי אמרינן [כלים פכ"ח מ"ח]. דבגדי עניים אע"ג שאין בהם גע"ג אצבעות הרי אלו טמאים. ופי' שם הר"ש בשם התוספתא דמיירי שבלתה למטלניות קטנות שאין בכל א' מהן גע"ג אצבעות. ומעורות יחד בשפתותיהן. נ"ל דהתם היינו רק שמקט"ו להבא. אבל הכא קאמר דעכ"פ טומאה דלשעבר נתבטלה ממנו. ואע"ג דבכל דוכתי עיולי טומאה קשיא מאפוקי טומאה [ככריתות כ"א א']. הכא שאני דאחר שנתבטל מהיות כלי שוב אחשבי' העני להתלבש בו: והרמב"ם לא הביא בחיבורו המשנה דהתם. ועי' הר"ש שם שהאריך:
-
-
-
-## Chapter 12
-
-###### Boaz on Mishnah Negaim 12:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:1)
-
-
-ורתוי"ט כתב בשם מהר"ם. דמדלא הזכירה משנתנו רבותא טפי דאפילו בת ה' זויות אמ"ט בנגעים. ש"מ דלא ס"ל לחנא כהת"כ שאמרו שם דגם בעלת ה' אמ"ט בנגעים. ותמהני מאד דהרי אמרו רבנן בכפילא בש"ס. דהיינו [בב"ב קס"ד ב'. ובנזיר ד"ח ב'] דבעלת ה' אמ"ט בנגעים. ואי נימא דממשנתנו מוכח איפכא. האיך שביק הש"ס המשנה. ונקט כברייתא. הרי איפכא הול"ל סמי ברייתא מקמי מתניתין [עירובין צ"ב א']. ותו דגם לרמב"ם [פי"ד מטו"צ] ק' לפ"ז דפסק כברייתא ולא כסתם משנה. והרי ר' יוחנן מסר כלל בידינו דבכל דיכתא הלכה כסתם משנה [יבמות מ"ב ב']. ואי משום דיוקא דרבינו מהר"ם דהו"ל להתנא למנקט רבותא טפי. נ"ל דטריגון איצטריכא ליה. והיינו לפי מ"ד בב' סוגיות הנ"ל דלהכי מצרכינן להבית ד' כותלי' משום דכתיב בהך פרשה ד' פעמים קירות דהיינו ד' כותלי'. ויש לדקדק הרי בהך פרשה כתיב עוד קרא ומראהו שפל מן הקיר. והן אמת דרש"י בנזיר תי' דלא חשיב רק מלת קירות. דהוא לישנא יתורא. מדהוה מצ"ל קיר ש"מ דלדרשה אתא. ול"מ הי' נ"ל דבאמת גם למלת קיר נתכוון הסוגיא רק מדקיי"ל [סוכה ד"ו ב' ועי' תוס' שם] דדורשין תחילות וא"כ מצרכינן חד קיר לגופא ואינך ד' לדרשא ועל כרחך מוכרח לומר כדברינו דאי נמי כרש"י הנ"ל דמלת קיר לא דייק תנא בסוגיא דהתם כלל מדאין בו יתור בלשון א"כ האיך ילפינן מהב' מלות קירות דצריך ד' כותלי'. הרי קיי"ל דדרשינן תחילות וסגי בג' כותלי' לסוכה אלא ש"מ דבאמת מצריכינן קיר לגופה. ולאפוקי כשהנגע בתקרה או ברצפה שבבית. ולהכי דרשינן ב' מלות קירות שיהי' צריך ד' כותלי'. ומיהו תינח לדידן דקיי"ל כר"ע לקמן [מ"ג] דסגי כשהנגע בכותל א'. אבל לר"א בר"ש שם דס"ל דצריך שתהי' הנגע בזוית ודריש הכי מדכתיב קיר וכתיב קירות. איזהו קיר שהוא כקירות זהו זוית [כסנהדרין ע"א א']. א"כ סד"א כיון דראבר"ש מלת קירות משמע לי' זוית. לפיכך מדכתיב ב"פ קירות. תסגי לי' בשיהיו ב' זויות להבית דהיינו בשיהי' ג' כותלי' להבית להכי אצטריך תנא לאשמעינן טריגן. דגם לראבר"ש צריך ד' כותלי'. דלבתר דגלי קרא שתהי' הנגע בזוית מדכתיב חד קירות. דרשינן אידך קירות יתירא שיצטרך מלבד הזוית שבב' כותלי'. עוד ב' כותלי'. מלבד הב' כותלי' שמהן נעשה הזוית. אבל ודאי כ"ש בעלת ה' וו' דלכ"ע לא איירי בי' קרא וכה' בתים בתפילין. וד' ברכות לברכת כהנים. דלא קיים המצוה בו כלל ולא אצטריך תנא לאשמעינן. ולא דמי לטלית בת ה' או ו' כנפות דחייבת בציצית התם רביא קרא מדכתיב אשר תכסה בה [כמנחות מ"ג ב']. ואדרבה מדאצטריך קרא לרבויי ש"מ דבשאר דוכתי אם יש יותר ממה שהזכירה התורה. אין כאן מצוה. ואין לדמות צווי תורה מצווי הדיוט דקיי"ל [כתובות דצ"ט א' וזבחים ל"ד א'] דבכה"ג מוסיף על דבריו הוה [ועי' סנהדרין ד"ד א'] ודו"ק:
-
-
-###### Boaz on Mishnah Negaim 12:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:2)
-
-
-וא"ת בין כך ובין כך מה אצטריך לאשמעינן. דמ"ש מספינה עצמה שאמ"ט בנגעים. י"ל דסד"א דדוקא בבית הבנוי תוך הספינה. שכותליו מקיפין הבית. ובטל בית לגבי ספינה. להכי קמ"ל הנך. לאשמעינן דבכל גוונא כשבנוי על המים לא מחשב ארץ אחוזתכם. ולאו דוקא ספינה דרבי' קרא שאינו מקבל שום טומאה:
-
-
-###### Boaz on Mishnah Negaim 12:3
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:3)
-
-
-כך כתב הר"ש והר"ב. והנה לא פירשו לנו רבותינו למה שיש אינו ראוי לנגע. והרי אבן הוא וכל אבן ראוי לנגע. והרא"ש כתב מלה יתירה וז"ל דשיש אין ראוי לבוא בו נגע. וכמדומה כוונת רבינו במלת לבוא. שאין בטבע השיש שיולד בו נגע. והרמב"ם [פי"ד מטו"צ] פי' הכוונה ביותר. וז"ל דשיש לא מיקרי אבן. ולכאורה יש לתמוה דמנ"ל לרבינו הא. והרי אדרבה אשכחנא דוכתי טובא בתנ"ך דשיש מיקרי אבן כגון אבני שיש. ונדבכין דאבן גלל. וי"ל דרק אבן שיש מקרי ולא אבנים סתם. וכיון דהקפידה תורה וכתבה אבנים בלי שם לווי להכי דרשינן כמו באזוב ולא באזוב כוחלי ולא באזוב מדברי ולא באזוב שיש לו שם לווי [כסוכה י"ג א']. ה"נ דרשינן אבנים ולא אבני שיש. וא"ת בל"ז כיון דכל הכותל מחופה בשיש הרי אינו ראוי לנגע. דהרי קיי"ל כר"ע דצריך שתהיה הנגע על ב' אבנים שבכותל [וכמ"ג]. וי"ל דמי לא מצי מיירי אף שהכותל מחופה כולה בכמה טבלאות של שיש. אבל ק' מחופה בסלע ל"ל. הרי אפילו הי' מחופה באבן א' שתלוש וחברו שם ג"כ אמ"ט. ואי"ל דדוקא באותה כותל שהנגע בה צריך ב' אבנים. אבל בשאר הג' כתלים סגי בשיהי' בכ"א אבן א' שהוא ממין הראוי לטמא בנגעים. ליתא. דהרי קיי"ל כר"ע [במ"ג] דמצריך ח' אבנים דהיינו ב' אבנים לכל כותל. ודוחק לומר דמיירי שיש שם ב' סלעים. וסלע דנקט הוא לאו דוקא. אלא נ"ל דוודאי מיירי שיש בהכותל ב' אבנים ועפר ועצים כראוי רק מחופה בפנים בשיש או בסלע. אלא דק"ל כיון שכן. למה כותל כזה לא תטמא בנגעים. ואי משום דבעינן שיהא הנגע בהאבנים עצמן. וכדכתיב אשר בהם הנגע. א"כ ל"ל דנקט שיש דוקא דלרמב"ם אינו אבן. ולהרא"ש מדאין בטבעו שיתהווה בו נגע. הרי אפילו במחופה בעץ או בטיט נמי. דהרי צריך שיהיה הנגע בגוף האבנים. ודוחק לומר דאין ה"נ דגם במחופה בהנך מפסיקין. רק נקט שיש אף דמקרי אבן שיש. אפ"ה מדלא מקרי אבן סתם אין בה טומאת נגעים. דהרי קתני לבנים ועפר. ותו היכי ס"ד דבמחופה בעפר שאינה גוש לא תטמא בנגעים דהרי כתיב בסוף הפרשה וטח את הבית. דאין לומר דהיינו שיטוח במקום הפצימין בין אבן לאבן. ליתא. דהרי לא הוציא מחדש. אלא ודאי שצוותה תורה שיטוח כל פני הבית בפנים. ואפ"ה אפשר שתחזור ותראה בו נגע. אע"כ מ"ש תורה אשר בהן הנגע. דהיינו שהנגע כנגד אותן האבנים. דהטיט המחובר באבנים. כגוף האבן דמי. וא"כ ה"ה במחופה בפנים בעץ ג"כ י"ל כך. ומ"ש שיש או שאר מין שמפסיק. וצ"ל דדוקא כשמפסיקין עץ או טיט והנגע בהן נגד האבנים אינן מפסיקין מדהן מהג' מינים שזכרה התורה לחלצן. להכי לא מחשבו הפסק בין הנגע להאבנים. אבל הנך ד' מינין שזכר התנא. כיון שאינן מהמינים שזכרה תורה. מחשבו הפסק. ולא קרינן בהאבנים שכנגדן אשר בהן הנגע. ולא אמרינן גבי' מין במינו אינו חוצץ. מדאינו מין אבן סתם. ואעפ"כ צ"ל דתנא ושייר. דהרי איכא נמי עצם ומתכות וסיד וכדומה שכשהבית מחופה בהן בפנים אמ"ט בנגעים:
-
-
-###### Boaz on Mishnah Negaim 12:4
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:4)
-
-
-ודברי הרב במחכ"ר אינן מדוקדקים. שכתב וז"ל. אלא א' מהן הי' בו עכ"ל. ותמוה דהאי א' מהן אהי קאי. אי ר"ל שא' מהכותלים היו בו כל הג' מינין הללו. הרי אפילו אם היה בכל הג' כותלים כל הג' מינין. אפ"ה כיון שבא' מהן לא היה ג"כ אמ"ט בנגעים. ואי כוונתו על המינין. שא' מהמינין הי' בהכותל. ויהי' מלת היו ט"ס אלא צ"ל היה. אפ"ה אינו נכון. דהרי אפילו היו ב' מינין בהכותל ג"כ אמ"ט. עד שיהיה בכל כותל כל הג' מינין.
-
-
-###### Boaz on Mishnah Negaim 12:5
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:5)
-
-
-וא"ת מ"ש מבית שקנה מעכו"ם שבו נגע. דיראה בתחלה [כמשנה א']. וה"נ אמרינן בבגד [בפי"א]. וי"ל התם גם בתחלה בזמן פטורו של הבית והבגד. אפ"ה מצ"ע היו ראויין לנגע. אלא שרשות אחרים הי' עליהן. משא"כ הכא. ומה שהקשה רתוי"ט. הרי הא דגמרינן שצריך ג' אלו. היינו רק מדכתיב את אבניו ואת עציו ואת כל עפר הבית. ומנ"ל דצריך כולהו דילמא בחד מינייהו סגי. נ"ל דא"כ תקשה נמי מדאמרה תורה ולקחתם לכם פרי עץ הדר וגו'. מנ"ל דנבעי כולהו ד'. וכ"כ איתנהו בכמה מילי של תורה. אלא זהו הפלוגתא של ר' יונתן ור' יאשי' באיש אשר יקלל את אביו ואת אמו כדאיתא בריש השואל ובכמה דוכתי בש"ס. ועיין מ"ש בס"ד בזה בפירושנו [פ"ח דב"מ סי' ד'] שהארכנו וע"ש מה שיש ליישב גם הכא. אולם מלבד זה י"ל הכא. דהרי ע"כ מלת הבית שכתב בסוף קאי אכולהו ג' מינין. ללמדנו שכל שחסר א' מג' מינין אלו לא מקרי בית. ותו הרי אחר הסגר ראשון כתיב וחלצו האבנים ושפכו העפר ולקתו אבנים אחרות. ועפר אחר יקח. וא"כ בהנך תרתי ליכא לספוקי אי בעי קרא תרווייהו. ובא זה ולמד על זה שה"ה בעצים לאו או או קאמר:
-
-
-###### Boaz on Mishnah Negaim 12:6
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:6)
-
-
-ונ"ל דכ"ש כלי גללים כלי אבנים כלי אדמה. ואפילו במוקף בצמ"פ. כולן נטמאו כשלא הוציאן קודם שבא הכהן בשעה שמפנה הבית. והיינו מדכתיב בפירוש ולא יטמא כל אשר בבית. ולא עדיפי הנך מחבילי עצים וקנים שנטמאו. ואע"ג דאמרינן לקמן [פי"ג מי"ב]. דצמ"פ מציל בבית המנוגע. היינו רק בהכניסו לתוך הבית אחר שהסגירו או החליטו הכהן. ובכה"ג נם חבילי עצים וקנים וכלי גללים וכו' לא נטמאו. אבל כשהיו בתוך הבית בשעה שראה הכהן הנגע בתחלה להסגירו גזה"כ הוא שכל מה שהוא תוך הבית יטמא:
-
-
-###### Boaz on Mishnah Negaim 12:7
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:7](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/12:7)
-
-
-ונ"ל דאם אין ט"ס בהת"כ שהביא רתוי"ט שכתב דג' תחת ב' רשאי להניח. על כרחך צ"ל דדוקא אחר שחלץ הב'. רשאי להניח במקומן ג' או יותר. אבל לאחר שחלץ א' מהב' אסור להניח ב' תחת הא' שחלץ. עד שיחלוץ גם השני. אז מותר להניח ג' חחת הב' שחלץ. א"נ י"ל דלמשנתנו דוקא כשמניח האבן האמצעי בין ב' החיצונות יהי' מונח קצת מהאבן האמצעי על קצת המקום שהי' מונח האבן האחת שנטל. וקצת השני של אבן האמצעי. יהי' מונח על קצת המקום שהי' מונח האבן השני שנטל זה מותר. אבל בשמניח ב' אבנים במקום אבן א' שנטל. ואבן השלישי הניח תחת האבן הב' שנטל זה אסור.
-
-
-
-## Chapter 13
-
-###### Boaz on Mishnah Negaim 13:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:1)
-
-
-ורתי"ט אסברה לה דאחליצה קאי. מדלא תנא נותץ רק נוטל. ול"מ הי' נ"ל דאין זה ראי'. די"ל דמש"ה נקט נוטל מדקאי אתרווייהו. אחליצה ונתיצה. דבשניהן שייך שפיר לשון נוטל. ותו דמסתבר דכמו דלת"ק שלא הוכיר פתין כלל. ומחלק רק בהאבן שבזוית בין חליצה לנתיצה. והרי מזה משמע וודאי דס"ל דבפתין אין חילוק בין חליצה לנתיצה. דלעולם נוטל רק את שלו. ה"נ ר"א שלא הזכיר החילוק בין חליצה לנתיצה. ומחלק תחת זה בין ראש לפתין. אמרינן נמי דלדידי' שוב אין חילוק בין חליצה לנתיצה דבשניהן רק בראש נוטל כולו. אבל בפתין מניח את של חבירו. והיינו מדדרש לוחלצו דקרא רק אראש. וכ"ש בנתיצה ששניהן ינתצו הראש. ודרש גם קרא דקאמר ונתץ את אבניו. לענין פתין. דרק אותן ששייכים להבית המנוגע ינתץ. וכ"ש בחליצה שלא התפשטה עדיין כ"כ הטומאה אפילו בבית המנוגע בעצמו. מסתבר מה"ט לומר דבפתין אינו חולץ רק אותן שהן בבית המנוגע. ולא אותן שהן בבית חבירו:
-
-
-###### Boaz on Mishnah Negaim 13:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:2)
-
-
-ומה שתמה רמל"מ [פט"ו מטו"צ ה"ג]. דמנ"ל דמטמא במגע בפנים. הרי לא כתיב רק והבא אל הבית. נ"ל דהיינו טעמא מדאתקיש למת [וכמ"ש הר"ש סוף משנה ג']:
-
-
-###### Boaz on Mishnah Negaim 13:3
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:3)
-
-
-ולענ"ד פשוט דה"ה בנטל האבנים תוך ימי הסגר א' או ב' ואח"כ חלץ וקצה וטח אחר הסגר ואח"כ חזרה נגע להבית. נמי דינא הכי. וכן משמע סתמא דמתניתין וגם מהרמב"ם [פט"ו מטו"צ] רק דהר"ש והרא"ש והר"ב נקטו דמתניתין מיירי שנטלן אחר שקצה וטח. מדקאמר במתניתין חזר נגע לבית. דמשמע שנטלן לאחר שקצה וטח. דמשמע שאחר שבנאן בבית האחר. לא הי' חסר רק חזרה. ורבותא קמ"נ תנא. אע"ג שלא נטלן עד אחר שקצה וטח. דבשעה שנטלן כבר הוסרו האבנים המנוגעים מהבית. אפ"ה מחשבו האבנים שנטל זקוקים לטומא'. ולפיכך בחזרה נגע להבית נטמאו גם הם: ונ"ל עוד פשוט. דה"ה בנטל מבית המוסגר עצים ועפר ובנאן בבית אחר. וחזרה נגע להבית הראשון הר"ז מקעקע העפר והעצים שבנה מהבית השני. רק תנא אבנים משום סיפא. מדבעי למתני בסיפא חזרה נגע להאבנים. והרי בעפר ועצים א"א שיחזור בהן נגע. דהנגע צריך שיוולד בהאבנים עצמן [כפי"ב מ"ג]. ואף לבתר מה שכתבנו שם דסגי בשהנגע היא על הטיט שכנגד אבנים. עכ"פ אם העפר הוא מבית הראשון. ונולד בו נגע נגד אבני בית השני. לא שייך בו לשון חזרה. מדלא אתיילד ריעותא לבית הראשון כלל. מדעיקר הנגע בהאבנים תליא. ורק מדמחובר הטיט בהאבן מחשב הנגע שבו כאילו נולד בהאבנים עצמן ולהכי מדנקט בסיפא אבנים נקט גם ברישא הכי: ומה"ט נ"ל נמי דנקט במשנתנו אבנים לשון רבים. ג"כ משום סיפא נקט הכי. מדבעי למנקט חזרה נגע להאבנים והרי כל חזרה בבתים הוא בב' גריסין [כספי"ב]. והב' גריסין צריכין שיהיו על ב' אבנים [כפי"ב מ"ג]: והא דלא קאמר נותץ את האבנים. היינו משום דגם בית מנוגע בעצמו א"צ לכתת ולשבר האבנים והעצים. עד אשר דק לעפר. אלא שמהרס הבנין כולו. ומנתק כל חלקיו זה מזה. וכמ"ש הרמב"ן [ויקרא י"א פל"ה]. דמלת נתוץ אינו לשון כתיתה. כמו שרגילין קצת לפתרו צערשטאססען. וזה טעות אלא יפה תרגם החכם איינרייססען. דהיינו הריסת הבנין כולו וכמ"ש הרמב"ן. וכן מוכח לע"ד דהרי בתנור וכיריים נמי כתיב יחוץ. ואפ"ה אמרינן [כלים פ"ה מ"ז] דסגי בשחולקו לג'. אלמא דנתיצה רק לשון הירוס משמע. וא"כ ה"נ הכא ולפיכך באותן האבנים שלקח מהבית השני לא שייך לשון נתיצה. רק שייך בהם לשון חליצה. ועוד נראה פשוט דכשבולט כזית מאבנים הננו לחלול הבית השני נטמא כל אשר בבית השני כשחזרה הנגע להבית הראשון. אבל כשלא חזרה. הרי גם בבית הראשון טהור. ואיך יטמאו האבנים שנטל משם בעוד הנגע שם. דדוקא האבנים שבהן הנגע שחלצן מהמוסגר. מטמאין הבית שנכנסו בו [וכלעיל סימן כ"ב] אע"ג שלא חזרה הנגע להבית. אבל לא שאר אבני בית המוסגר:
-
-
-###### Boaz on Mishnah Negaim 13:4
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:4)
-
-
-והרא"ש כ' שלשון מסך לא משמע דמיירי בבית תוך בית. וגם נתקשה דא"כ מ"ט דראב"ע דמטהר הבית החיצון. הרי ודאי האהיל על האבנים הטמאים: ולהכי פי' דמתניתין מיירי שגג הבית הטהור או האילן. מאהילין על המקצת שמבית המנוגע. באופן שאין מאהילין על האבנים המנוגעים בעצמן. ובהא פליגי דלראב"ע כיון שהאבן המנוגע בעצמו אינו תחת אהל הטהור. להכי נשאר האהל בטהרתו. ולר"א כל אבני הבית מטמאים בביאה: וזה תמוה דהרי בית המנוגע ודאי גם מוחלט משמע. וכ"כ הרמב"ם [פט"ז מטו"צ] בפירוש. דמתניתין מיירי בין במוסגר ובין במוחלט. וא"כ בהרי במוחלט ודאי כל אבני הבית שוין בטומא'. כדכתיב בתה"ק בפירוש. א"כ מ"ט דראב"ע מטהר. ואין סברא כלל לומר דדוקא לאחר שנהרסו מבנין הבית טמאתן תורה אבל בעודן מחוברין יחד בהבית. אע"ג שהבא לתוך הבית טמא. אפ"ה אין הבית מטמא להנוגע בו או מאהיל ע"ג: ליתא דהרי בפירוש אמרינן במשנה ד' דגם במחובר מטמא במגע. וכן פי' רבינו בעצמו לשם וצ"ע: לשם וצ"ע:
-
-
-###### Boaz on Mishnah Negaim 13:5
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:5)
-
-
-קק"ל מפסחים [ד"ג ב'] דאמרו להמבשר ששעורים נעשו יפות צא ובשר לסוסים ולחמורים: ואי"ל דעכ"פ כמו שהן חזי רק לבהמה. אבל חיטין אע"ג דבעינייהו לא חזי כ"כ לאדם. וכדאמרינן [יבמות ס"ג א'] אדם מביא לביתו חיטין חיטין כוסס. אפ"ה יש שאוכל החיטין כמו שהן. וכדאמרינן [ברכות ל"ז א'] הכוסס חיטין מברך עליהן בפה"א ואילו לא חזו כלל לאדם לא הי' מברך עליהן כלל. או לכל היותר שהכל אלמא דחזי לאדם מקרי: אפ"ה ק' דעכ"פ גם שעורים לא לבד כשהן טחונים לקמח חזי לאדם שאוכל הקמח חי כמות שהוא. דהרי מברך עליו שהכל [כברכות ל"ו א'] אלא גם גרעיני שעורים חזי לאדם [כמעשרות פ"ד מ"ה]: וי"ל דאע"ג דמעוט השעורים שבעולם נאכלים לאדם בחלקי טרגיס וטיסנא. עכ"פ רוב השעורים שבעולם נזרעין כדי להאכילן לסוסים ולחמורים:
-
-
-###### Boaz on Mishnah Negaim 13:6
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/13:6)
-
-
-ולכאורה הי' נראה דמדנקט תנא שהיו הטבעות מלובשין בידיו ש"מ דדוקא בשמלובש בהן בידיו אמרינן דמדטפלין לגבי ידיו לפיכך משדינן ידו בתר גופו שלפנים. שדינן גם להו לפנים. אבל בהיו הטבעות תוך ידו. שאינן טפולין להיד. אינן נשדין בתר הגוף לפנים. דמהכ"ת נימא כשהן בחוץ יהיו כאלו הן לפנים: אבל א"א לומר כן. דהרי בתוספתא מפורש שגם כשהן תוך ידו נדונין כלפנים ואדרבה חמירי עוד טפי מאילו לבשן. מדכשהן תוך ידו נטמאו מיד. א"כ ק' למה לא אשמעינן התנא כן לרבותא אף שאינן טפולין. אלא נ"ל דלבוש רבותא קמ"ל. דאי הוה נקט וטבעותיו בידיו סד"א דדוקא בשמלובש בהן בפנים מקילינן דלא נטמא עד שישהה כדי אכילת פרס. אבל כשידו בחוץ דוקא לחומרא. דהיינו כשהן תוך ידו שדינן להו לפנים ונטמאו מיד. אבל לקולא כגון שמלובש בהן אע"ג דמדטפלין לידים כ"ש דשדינן לפני'. עכ"פ לקולא לענין שלא יתטמאו עד שישהה לא דיינינן להו כאילו מלובש בהן. אלא נטמאו מיד. והא דנקט שהן תוך ידו. רק לרבותא נקט הכי דאע"ג דאינן טפלין ליד אפ"ה שדינן להו לפנים להכי נקט מלובש לרבותא דג"כ דינו כמלובש בהן כלפנים: אמנם ק"ל לפי דין משנתנו אמאי בפשט ב"ב ידו לחוץ ונטל העני מתוכה אמאי שניהן פטורים כריש שבת ואמאי ולהוי ידו המלאה שבחוץ כאילו היא בפנים דשדינן ידו בתר גופו וכשנטל העני מתוכה אמאי שניהם פטורים ולהוי כנוטל מבפנים ומניח בחוץ: וכ"כ ק' מסיפא התם בפשט העני את ידו לפנים ונטל בעה"ב מתוכה אמאי שניהן פטורים. נשדיי' ליד העני כאילו הוא בחוץ וכאילו נטל בעה"ב בחוץ. והכנים לפנים: י"ל דדוקא לענין דין של הכלים שבתוך היד עצמן דיינינן להו כאילו הן בפנים. אבל התם חיובא דגברא הוא משום הוצחה והכנסה והרי לא הכניס ולא הוציא כלל [ועמ"ש בס"ד פ"י דפרה סימן כ"ו] ודו"ק:
-
-
-
-## Chapter 14
-
-###### Boaz on Mishnah Negaim 14:1
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:1)
-
-
-ול"מ הי' נ"ל דצריך רביעית מהלמ"ס. ככל השיעורין [עירובין ד"ד א']. ורק מה שמוזהר שלא יקח יותר הוא מד"ה דגזרו כך. דכשירבה כמים. לפעמים לא יהי' ממשות הדם ניכר בהמים [כסוטה דט"ז ב'] והרי כתיב וטבל אותם בדם. וא"ת בל"ז אסור להוסיף. דאף לבתר מה דקיי"ל [כתובות דצ"ט א'] דבא"ל לשלוחו זבין לי ליתכא וזבין לי' כורא. קנה עכ"פ ליתכא ולא מיקרי מעביר על דבריו. וא"כ שפיר אצטרכו חכמים לגזור שלא יטול יותר מרביעית. דאי משום הלמ"ס. הי' רשאי להוסיף. ליתא. דסוגיא דכתובות הנ"ל ע"כ היינו רק בציווי אדם אבל בציוויו של הקב"ה כל המוסיף על דבריו ית' הו"ל כמעביר על דבריו. תדע דוכי העושה ה' ציציות בבגדו וה' פרשיות בתפילין יצא יד"ח והכתוב צווח לא תוסיף עליו. וכ"כ אמרו [מנחות פ"א מ"ב] הקומץ היתר והחסר פסול [ולא דמי כלל לנדר קטן והביא גדול יצא. [מנחות ק"ז א']: וא"כ אי הלמ"ס שיהיו המים רביעית. אם יקח טפי לא קיים המצוה כלל. ול"ל מצוה דרבנן שלא יוסיף על רביעית: י"ל דהלמ"ס הוה שלא יהי' פחות מרביעי'. כמו שאר השיעורי' שנזכרים שם. עצם כשעורה ממת. ורביעית יין לנזיר. וגרוגרת להוצאת שבת ואינך דקתני התם. דכולם היינו רק שלא יהי' פחות. כמו כן ה"נ בהרביעית מים של מצורע: אמנם הרמב"ם [פי"א מטו"צ] בפירוש כתב שכל השיעור הזה מד"ס הוא [ועי' לעיל פי"א מש"ש בס"ד בבועז סי' יא].
-
-
-###### Boaz on Mishnah Negaim 14:2
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:2)
-
-
-מיהו במשולחת יש פלוגתא. דלתוס' [קידושין נ"ז א'] גם היא אסורה בהנאה. ולרמב"ם [פי"א מטו"צ] משולחת מותרת: ואין לדקדק להרמב"ם מדנקט התם בקידושין ציפורי מצורע לשון רבים וכקו' תוס' שם די"ל צפרים דעלמא נקט. מיהו גם לתוס'. רק קודם ששלחה אסורה בהנאה. אבל אחר ששלחה הותרה. וכדקאמר התם בש"ס. לא אמרה תורה שלח לתקלה. ומסמיך לה נמי אקרא דכתיב כל צפור טהורה תאכלו לרבות משולחת: ואפשר דגם הרמב"ם ס"ל כן. דרק אחר שישלחה מותרת. ודלא כנראה לכאורה מרתוי"ט [בקדושין פ"ב מ"ט] דס"ל דפליגי בהא:
-
-
-###### Boaz on Mishnah Negaim 14:3
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:3](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:3)
-
-
-ואינו דוקא ביצי תולעת הידועים. רק כמ"ש הרמב"ם [פ"ג מה' פרה ה"ב] דיש שצובעין צבע זה בפואה. ויש בלבא. ויש בתולעת והתולעת הן גרגרי' אדומים. ויש בכל גרגר כמו יתוש ולהכי נקרא תולעת עכ"ל: ואולם מדכתב הרמב"ם שהן גרגרים. וגם שאר לשון רבינו שם. משמע שאין כוונתו על קארמעזין שלנו. שהן באמת ביצי תולעת ורק פשוט לפע"ד מדהותרה הרצוע' לצבוע בכל מין שירצה וכמ"ש הרמב"ם א"כ גם שלנו כשר:
-
-
-###### Boaz on Mishnah Negaim 14:4
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:4](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:4)
-
-
-אולם רתוי"ט רצה לדייק ממלת נוטל שא"צ שיהיו כולם מוכנים לפניו מקודם: ובמחכ"ר הא בורכא. דמלבד דמלת נוטל משמע טפי שא"צ לילך ולבקש אחריהן. אלא נוטל מה שמוכן לפניו כמו נטל דם הפר והניח דם השעיר [יומא פ"ה מ"ד] והרי התם שניהן הם מוכנים לפניו גם בל"ז מוכח ממשנתנו גופה דבמוכנים לפניו מיירי. דמדלא קאמר הי' מביא כלעיל. משמע טפי דכולן מוכנים לפניו ואין מחוסר רק נטילה: וכן מ"ש רתוי"ט דהרמב"ם דנקט כלישנא דמתניתין. נמי ס"ל שא"צ שיהיו מוכנים לפניו: גם בזה כבודו במקומו מונח דהרי קמן דא"א לומר כן דהרי הרמב"ם בעצמו כ' [בפי"א מטו"צ ה"ו] וז"ל. שחט ואין שם אזוב ולא עץ ארז ולא שני תולעת. הר"ז אסור. וא"כ אי נימא כרתוי"ט. דא"צ שיהיו מוכנים נפניו. א"כ ע"כ הא דכ' הרמב"ם שחט ואין שם וכו'. ה"ק הרמב"ם דאם אחר ששחטה א"א שישיג הג' מינין. הר"ז אסורה והר"ז א"א לכוון בלשון הרמב"ם. דא"כ הול"ל או או. דהיינו ואין שם אזוב או עץ וכו': אע"כ דמ"ש הרמב"ם ואין שם וכו' אקודם שחיטה קאי. ור"ל אם קודם שחיטה לא היו שם כל הג' מינים מוכנים לפניו בשעת שחיטה פסול ודו"ק:
-
-
-###### Boaz on Mishnah Negaim 14:5
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:5](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:5)
-
-
-וא"ת ק' לרמב"ם שלא חילק הכא בין נקטעו קודם שנזקק להמצוה או לא. ומ"ש מעדים שנקטעו ידן בין נקטעו קודם הגדתן או אח"כ [כפי"ד מסנהדרין]. ולא עוד אלא שבנזיר שצריך לגלח ראשו ביום מלאת ימי נזרו פסק הרמב"ם דכשהוא קרח אינו מעכב [כפ"ח מנזיר]. נ"ל דבכל חד מהנך טעמא אחרינא אית בי' דבעדים ילפינן הכי מדכתיב יד העדים. וכש"ס שם. ר"ל דוקא אם הי' להם יד בשעה שהעידו [או בשעה שנעשו עדים דהיינו שעה שראו העדות] בעינן קרא כדכתיב. אבל כשמיד בתחלה לא הי' להן יד. לא הצריכה תורה כן: אבל הכא במצורע. דלא כתיב על יד המצורע או על בהן יד המתטהר. רק סתם על בהן ידו כתיב. משמע אפילו לא הי' לו מעולם נמי בעינן קרא כדכתיב: מיהו דוקא בהנך תרתי. בעדים שעונש החוטא תלוי בידן של עדים שזה נעשה עי"ז. וכ"כ במצורע הבאת האשם לטהרתו תלוי בנתינת דמו על בהונות להכי בתרויי' אמרינן בעינן קרא כדכתיב. מדתלוי דבר שנתבטל בדבר אחר שלא נתבטל: אבל בנזיר שאין לגלוח שערו שנתבטל שום שייכות עם הבאת קרבנותיו שלא נתבטלו. לפיכך אין גלוח שערו מעכב כלל התירו. דרק באת הקרבנות מעכבות הנזיר מהיתרו משא"כ גלוח אין לו שום שייכות עם היתרו שע"י הקרבנות וכ"כ הנפת שוק ע"י הנזיר אין לו שום שייכות עם הקרבן. כיון שכבר נזרק הדם. כבר נתכפר והלך לו ואפילו נטמא השוק או נאבד קודם שהניף אין זה מעכבו מלשתות יין. ואע"ג דתגלחת מצורע נמי אין לו שייכות בקרבנו ואפ"ה מעכב. י"ל התם שאני דהתורה הקפידה שיתגלח קודם שיביא קרבנו. א"כ יש לו שייכות עם קרבנו. ושאני התם דרביי' קרא בפירוש שיעכב כמפורש בת"כ. אבל גילוח נזיר מצוה באנפי נפשה היא. והרי היא כשאר המצות דבא"א לקיימן פטור. וכאין לו רק תפלה א' מניח'. ולא אמרינן בכה"ג בעינן קרא כדכתיב. וקרא צווח וקשרתם לאות על ידך והי' לטוטפות בין עיניך. ונבעי תרתי. אלא כל חד מנייהו מצוה לבדו היא. ה"נ בהבאת קרבנו' וגלוחו של נזיר. ורק גלוח מצורע מעכב מדגלי קרא. כדיליף בת"כ [שהביא הראב"ד פי"א מטו"צ ה"ד]. מדכתיב וטהרו. כל דבר שבו [ר"ל בגופו] מעכב טהרתו. אבל גלוח נזיר אינו מעכב היתרו [כיומא ס"א ב']: ומה"ט נערה המאורסה שאין לה לזו פתח בית אב. אפ"ה נסקלת [ככתובות מ"ד א'] ולא אמרינן גבה בעינן קרא כדכתיב. מדאין תלוי סקילה עם המקום שנסקלת. שהסקילה היא לה לעונש. ועל פתח בית אב הוא לעונש לאבי'. כלומר ראו גדולי' שגדלתם [ועי' תוס' שם]: ומה"ט בעיר הנדחת שאמרה תורה ואספת כל שללה אל תוך רחובה. ואמרינן [בסנהדרין פ"י מ"ו] דבאין לה רחוב עושין לה רחוב והיינו דבעינן קרא כדכתיב. והרי הי' מסתבר דא"צ כן. דהרי שרפת השלל אינו תלוי שיהא ברחוב דוקא. י"ל התם מדעכ"פ אפשר לעשות לה רחוב. אמרינן דגם לרחוב שיעשה לה אח"כ התכוונה תורה. דהרי לא אמרה תורה להרחוב שהי' לה מקודם. ובזה נתישבו ת"ל כל קושיות של רתוי"ט בטוב טעם ודעת בעזרת חונן לאדם דעת ית':
-
-
-###### Boaz on Mishnah Negaim 14:6
-
-[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:6](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Negaim/r/14:6)
-
-
-כך מוכח בברייתא [יומא ס"א א']: מיהו לאחר שגמר ג' המתנות מתנת הראש לכו"ע אינה מעכבת כמבואר בש"ס שם: וא"ת ק' להרמב"ם [פ"ד ממחוסכ"פ ה"ב] פסק כר"ע לעיל דמתנות הראש מעכבות דקאמר אם לא נתן מתן הראש לא כיפר. והרי רבינו גופי' [פ"ה ממחוכ"פ ה"ה] פסק דמתנות הראש אינן מעכבות: ואי"ל דהא דקאמר דמחנת הראש אין מעכבות. היינו שיוכל למלאות אז החסר משמן אחר. ור"ל שאין מעכב שיהי' מתנות הראש מאותו לוג שנתן ממנו על הבהונות. אבל עכ"פ צריך ליתן שם משמן שיוסיף. ליתא דהרי נשפך קאמר. דמשמע דנשפך כולו. ואפ"ה מסיים עלה דמתן הראש אינו מעכב. משמע ודאי דאינו מעכב כלל: נ"ל דהא דקיי"ל לא כיפר היינו בשישנו כאן. אבל בשנשפך כולו. אין מעכב תו ואפ"ה נתכפר [ומתורץ בזה קושיית תוס' יומא דס"א א']: ומה שתמה שם רכ"מ על הרמב"ם. דהרי ע"כ הכא בעשירים מיירי וכדאמרן. וכיון שהרמב"ם פסק כר"י לעיל [מי"ב] דהאשם קובע. והרי הכא קבעו האשה בעשירות. והאיך יצא אח"כ בחטאת העוף דהרי אפילו נתעני ממש צריך להביא בעשירות והניח הקו' בצ"ע: ולפענד"נ דהרמב"ם ס"ל. כיון דאם אין תקנה להאי גברא אמרינן אפילו בדאורייתא כדאי הוא ר"ש לסמוך עליו בשעת הדחק [כברכות ד"ט א'] ה"נ הכא מדמת א' מהן אי נימא כר"י לא יהי' תקנה להאי אמרינן כדאי הוא ר"ש לסמוך עליו בכה"ג:
 

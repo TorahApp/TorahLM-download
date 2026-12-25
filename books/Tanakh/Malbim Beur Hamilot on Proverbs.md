@@ -1408,7 +1408,7 @@ Version (He): Malbim on Proverbs--Wikisource (Segments: 621, License: Public Dom
 [https://torahapp.org/share/book/Malbim%20Beur%20Hamilot%20on%20Proverbs/r/7:12:1](https://torahapp.org/share/book/Malbim%20Beur%20Hamilot%20on%20Proverbs/r/7:12:1)
 
 
-**חוץ** **רחובות** - ע' לעיל (א' כ'):
+**חוץ רחובות** - ע' לעיל (א' כ'):
 
 
 

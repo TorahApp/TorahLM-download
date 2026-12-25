@@ -8184,7 +8184,7 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:1:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:1:1)
 
 
-**שנו חכמים בלשון המשנה**
+**שנו חכמים בלשון המשנה** 
  ר"ל מנו רבנן ברייתא בלשון המשנה:
 
 
@@ -8196,7 +8196,7 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:2:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:2:1)
 
 
-**ברוך**
+**ברוך** 
 הקב"ה:
 
 
@@ -8220,7 +8220,7 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:4:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:4:1)
 
 
-**ובמשנתם**
+**ובמשנתם** 
  שגם בלמודם בחר ה', מדאין מתכוונין בלמודם כדי להתפאר. לכן השמר לך מלהרהר אחריהם, שתחשוב דמשום שהתורה היא עסקם לכן יהללו לימודה בפרק זה:
 
 

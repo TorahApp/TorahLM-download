@@ -143,7 +143,7 @@ A person who causes embarrassment is not liable unless he acts intentionally, as
 
 A man is considered *mu'ad* at all times - whether acting intentionally or unintentionally, whether asleep or awake or intoxicated. If he injures a colleague or damages a colleague's property, he must always reimburse him from his choicest property.
 When is a person who causes damage while asleep required to make restitution? When they both went to sleep at the same time, and one turned over and injured his colleague or tore his garment. If, however, a person was sleeping and a colleague came and lay down next to him, only the one who lay down afterwards is considered *mu'ad*. If the person sleeping injures the one who came afterwards, he is not liable.
-Similarly, if a person places a utensil next to a person who is sleeping, and the one who is sleeping breaks it, he is not liable. For the one who placed the article down was the one who was*mu'ad* and who acted with negligence.
+Similarly, if a person places a utensil next to a person who is sleeping, and the one who is sleeping breaks it, he is not liable. For the one who placed the article down was the one who was *mu'ad* and who acted with negligence.
 
 
 ###### Mishneh Torah, One Who Injures a Person or Property 1:12

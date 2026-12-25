@@ -70,7 +70,7 @@ Response:
 [https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:5](https://torahapp.org/share/book/Pe%27er%20HaDor%20Teshuvot%20HaRambam/r/132:5)
 
 
-אין לה דין יפת תואר, לפי שזאת נתייחדה בדין תורה, משום שהותר ליקחה לאשה באותה העת, ר"ל בעת הכבוש, כשהיא בגיותה, מפני שלא דברה תורה אלא כנגד היצר, כמו שהותר להם באותה העת לאכול האסורים "ובתים מלאים כל טוב אפילו קדלי דחזירי", ואין להקיש על זה.
+(אין לה דין יפת תואר), לפי שזאת נתייחדה בדין תורה, משום שהותר ליקחה לאשה באותה העת, ר"ל בעת הכבוש, כשהיא בגיותה, מפני שלא דברה תורה אלא כנגד היצר, כמו שהותר להם באותה העת לאכול האסורים "ובתים מלאים כל טוב אפילו קדלי דחזירי", ואין להקיש על זה.
 
 
 She does not have the status of a beautiful captive woman, because this is a unique status conferred by Torah law, which permitted taking her as a wife at that specific time, namely, during a conquest, while she is still a gentile. The Torah spoke to counter the evil inclination, similar to the way it permitted them, at that time, to eat forbidden foods from the “homes fill with all manner of goodness” (Devarim 6:11), even bacon (Hullin 17a). Thus, this case is incomparable.

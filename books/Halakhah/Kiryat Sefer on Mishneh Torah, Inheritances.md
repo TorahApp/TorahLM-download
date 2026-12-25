@@ -369,7 +369,7 @@ Version (He): Friedberg Edition (Segments: 34, License: Public Domain)
 
 -העתקה מסוף פרק ז-
 [
-**ושאר** הפרק וכן פרק שמיני תקנת חכמים:]
+ **ושאר** הפרק וכן פרק שמיני תקנת חכמים:]
 
 
 

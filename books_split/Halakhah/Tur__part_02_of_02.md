@@ -1579,7 +1579,7 @@ One who curses the dead is exempt.
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/28:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/28:1)
 
 
-**הלכות עדות**
+**הלכות עדות** 
  כל מי שיודע עדות לחבירו וראוי להעידו ויש לחבירו תועלת בעדותו חייב להעיד לו בין אם הוא לבדו יודע בעדותו בין אם יש אחר עמו שכשם שב' העדים מחייבין ממון כך האחד מחייבו שבועה ואולי ישלם ולא ישבע ונמצא מרויח זה בעדותו:
 
 
@@ -3164,7 +3164,7 @@ One who curses the dead is exempt.
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/39:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/39:1)
 
 
-**הלכות הלוואות**
+**הלכות הלוואות** 
  המלוה את חבירו בעדים זהו נקרא מלוה על פה ואינו גובה מן המשועבדים ואם נתן לו כתב ידו גם זה דינו כמלוה על פה שאינו גובה מן המשועבדים ולקמן בסימן ס"ו יתבאר אם נאמן לומר פרעתי:
 
 
@@ -5117,7 +5117,7 @@ One who curses the dead is exempt.
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/61:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/61:1)
 
 
-**שאלה לא"א הרא"ש ז"ל**
+**שאלה לא"א הרא"ש ז"ל** 
  ששאלת על שתקנו הקהילות שכל חוזק של מקח וממכר מתנות והלואות שלא יועיל שום שטר אם לא יהיה מכתיבת יד סופרי העיר ואם יש בכלל זה מחילה שמחל ראובן לשמעון והכתב אינו מכתב יד הסופרים וראובן חתם שמו על המחילה אם מועיל מאחר שאינו כתיבת יד הסופרים תשובה נ"ל שהתקנה לא נתקנה אלא על שטר המתקיים בעדים וכך רגילין לתקן שלא יתקיים שום שטר רק בכתיבת יד הסופרים ובחתימת יד העדים המיוחדים בעיר
 
 
@@ -5894,7 +5894,7 @@ One who curses the dead is exempt.
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/67:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/67:1)
 
 
-**הלכות שמיטה ופרוזבול**
+**הלכות שמיטה ופרוזבול** 
  כל שטר חוב אפילו יש בו אחריות שביעית משמטתו ואפילו משכנתא באתרא דמסלקי:
 
 
@@ -6207,7 +6207,7 @@ One who curses the dead is exempt.
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/68:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/68:1)
 
 
-**הלכות שטרות הנעשים בערכאות של עכו"ם**
+**הלכות שטרות הנעשים בערכאות של עכו"ם** 
  שטרי מקח וממכר ושטרי הלואות שנעשו בערכאות של עכו"ם ועדי עכו"ם חתומים עליהם כשרים:
 
 
@@ -6272,7 +6272,7 @@ One who curses the dead is exempt.
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/69:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/69:1)
 
 
-**הלכות כתב ידו**
+**הלכות כתב ידו** 
  מי שלוה מחבירו ולא עשה לו שטר אלא כתב בכתב ידו כגון שכתב אני הבא על החתום מודה שאני חייב לפלוני מנה וחתם למטה:
 
 
@@ -6401,7 +6401,7 @@ One who curses the dead is exempt.
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/70:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/70:1)
 
 
-**הלכות מלוה ולוה**
+**הלכות מלוה ולוה** 
  אסור לאדם להלוות מעות לחבירו בלא עדים אפילו לתלמיד חכם אלא אם כן הלוהו על משכון ואם עושה עליו שטר הרי זה משובח:
 
 
@@ -6490,7 +6490,7 @@ One who curses the dead is exempt.
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/71:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/71:1)
 
 
-**הלכות נאמנות**
+**הלכות נאמנות** 
  לוה שהאמין למלוה שיהא נאמן לומר שלא נפרע הרי זה נוטל בלא שבועה אבל אם הביא הלוה עדים שפרעו פטור שלא האמינו אלא עליו ולא על העדים:
 
 
@@ -6806,7 +6806,7 @@ Question to the Rosh: Reuven has an IOU from Shimon for 3000, half of which can 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/72:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/72:1)
 
 
-**הלכות המלוה על המשכון**
+**הלכות המלוה על המשכון** 
  המלוה לחבירו על המשכון צריך ליזהר שלא ישתמש בו מפני שהוא כמו רבית:
 
 
@@ -7439,7 +7439,7 @@ Question to the Rosh: Reuven has an IOU from Shimon for 3000, half of which can 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/75:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/75:1)
 
 
-**הלכות טוען ונטען**
+**הלכות טוען ונטען** 
  התובע את חבירו בב"ד ואמר מנה לי בידך כתב הרמב"ם שבית דין אומרים לו ברר דבריך למה חייב לך הלוית לו או הפקדת בידו שאפשר שהוא חושב שהוא חייב לו ואינו חייב לו וכן הנתבע אם משיב אין לך בידי כלום או איני חייב לך כלום צריך לברר דבריו דשמא טועה וסבור שאינו חייב לו והוא חייב לו וא"א הרא"ש ז"ל כתב בתשובה שאין אדם צריך לברר לא פרעון מתי פרעו ובמה פרעו ולא הלואה היאך הלוה ומתי הלוה ומיהו הכל לפי הענין להוציא דין לאמיתו שאם יראה לדיין שבאין ברמאות יש לו לחפש ולפשפש בין בטענת התובע בין בטענת הנתבע כדי להוציא הדין לאמיתו:
 
 
@@ -8648,7 +8648,7 @@ Question to the Rosh: Reuven has an IOU from Shimon for 3000, half of which can 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/87:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/87:1)
 
 
-**הלכות שבועה בבית דין**
+**הלכות שבועה בבית דין** 
  התובע מחבירו ממון או חפץ שהיה יכול להחזיק בו כפי מה שביארתי למעלה אם הוא מודה במקצת או כופר בכל וע"א מכחישו חייב לישבע מן התורה אפילו אינו יודע שחייב לו אלא ע"פ העד כמו שפירשתי לעיל:
 
 
@@ -10497,7 +10497,7 @@ Question to the Rosh: Reuven has an IOU from Shimon for 3000, half of which can 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/97:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/97:1)
 
 
-**הלכות גביית מלוה**
+**הלכות גביית מלוה** 
  מצות עשה להלוות לעניי ישראל:
 
 
@@ -11906,7 +11906,7 @@ Question to the Rosh: Reuven has an IOU from Shimon for 3000, half of which can 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/107:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/107:1)
 
 
-**הלכות גביית חוב מהיתומים**
+**הלכות גביית חוב מהיתומים** 
  מצוה על היתומים לפרוע חוב אביהן וכופין אותן בכך כמו שכופין את אביהן:
 
 
@@ -12675,7 +12675,7 @@ Question to the Rosh: Reuven has an IOU from Shimon for 3000, half of which can 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/111:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/111:1)
 
 
-**הלכות גביית חוב מנכסים משועבדים**
+**הלכות גביית חוב מנכסים משועבדים** 
  המלוה את חבירו על פה אינו גובה אלא ממה שימצא ביד הלוה אבל אינו טורף לא מהלקוחות שקנו ממנו ולא ממתנות שנתן אבל מכל מה שימצא בידו גובה בין קרקעי בין מטלטלי אפילו קנאו אחר ההלואה:
 
 
@@ -13244,7 +13244,7 @@ Question to the Rosh: Reuven has an IOU from Shimon for 3000, half of which can 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/117:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/117:1)
 
 
-**הלכות אפותיקי**
+**הלכות אפותיקי** 
  העושה שדהו אפותיקי סתם שאמר לו אם לא אפרע אותך גבה מזו ושטפה נהר הרי זה גובה משאר נכסים ואם מכרו המכר קיים שכל זמן שימצא בני חורין אינו טורף את זאת ואם לא ימצא לו בני חורין טורף אותה ואף כשהיא בידו שלא מכרה יכול לסלקו בשאר נכסים עשאה אפותיקי מפורש שאמר לו לא יהא לך פרעון אלא מזו אינו יכול לסלקו בשאר נכסים אא"כ יתן מעות שבמעות יכול לסלקו ממנה שטפה נהר אינו גובה משאר נכסים ואם מכרה או משכנה לאחר הרי זו מכורה עד שיגיע זמן הפרעון וכשיגיע זמן הפרעון טורפה אפילו יש ללוה שאר נכסים בני חורין:
 
 
@@ -13389,7 +13389,7 @@ Question to the Rosh: Reuven has an IOU from Shimon for 3000, half of which can 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/120:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/120:1)
 
 
-**דיני החזרת חוב להפטר**
+**דיני החזרת חוב להפטר** 
  הלוה מעות מחבירו הם באחריותו עד שיגיעם ליד מלוה או ליד שלוחו ואם זרקן בפניו ונאבדו חייב לא מיבעיא סתם אלא אפילו א"ל זרוק לי חובי וזרקו קדום למלוה ונאבדו חייב דמסתמא זרוק ושמור קאמר ליה:
 
 
@@ -13430,7 +13430,7 @@ Question to the Rosh: Reuven has an IOU from Shimon for 3000, half of which can 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/121:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/121:1)
 
 
-**הלכות עושה שליח לגבות חוב או פקדון**
+**הלכות עושה שליח לגבות חוב או פקדון** 
  שלח לו חובו ע"י שליח אם עשאו המלוה שליח וא"ל ללוה לשלחו ע"י ונאבדו פטור אפי' לא א"ל פה אל פה אלא ששלח לו בכתב שלח לי ע"י פלוני ושלחם לו ע"י ונאבדו פטור ואפי' שהשליח עכו"ם חש"ו שאינן בני שליחות דכיון שא"ל שלח לי ע"י עכו"ם או ע"י חש"ו פטור:
 
 
@@ -13959,7 +13959,7 @@ Question to the Rosh: Reuven has an IOU from Shimon for 3000, half of which can 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/126:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/126:1)
 
 
-**הלכות מעמד שלשתן**
+**הלכות מעמד שלשתן** 
  ראובן שהיה לו מנה ביד שמעון בין מלוה בין פקדון ואמר ליה תנהו ללוי במעמד שלשתן קנה ואינו יכול לחזור בו אע"פ שעדיין עסוקין באותו ענין דלא אמרי' שיכולין לחזור כל זמן שעסוקין באותו ענין אלא בקנין סודר שאין הקנין נעשה בגוף הדבר אבל בשאר קנינים כגון משיכה ומסירה והגבהה הואיל ונעשה גוף הקנין באותו הדבר שנקנה אין אחד מהן יכול לחזור בו והוא הדין נמי מעמד שלשתן כבר נסתלק הזוכה מעל הממחה והמומחה נכנס במקומו ונמצא הכל עשוי ואין המומחה ולא הממחה יכולין לחזור בהם:
 
 
@@ -14256,7 +14256,7 @@ Question to the Rosh: Reuven has an IOU from Shimon for 3000, half of which can 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/129:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/129:1)
 
 
-**הלכות ערב**
+**הלכות ערב** 
  הערב לחבירו משתעבד מן התורה אפי' בלא קנין בד"א כשערבו בשעת מתן מעות אע"ג דמשעבד נפשיה בלשון אסמכתא אם לא יפרע לך פלוני אני אפרע לך חייב דבההיא הנאה דקא מהימן ליה גמר ומקני ומשעבד נפשיה אפילו אם אין נכסים ללוה אבל אם לאחר שהלוהו אמר אני ערב או שהיה אחד חונק את חבירו ליתן לו שלו ואומר לו הנח לו ואני אתן לך או שהמלוה תבע מלוה חובו ואמר לו הנה לו ואני ערב לך בכל אלו אינו משתעבד אלא בקנין וערב דב"ד לא בעי קנין:
 
 
@@ -14705,7 +14705,7 @@ Question to the Rosh: Reuven has an IOU from Shimon for 3000, half of which can 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/133:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/133:1)
 
 
-**הלכות חזקת מטלטלין**
+**הלכות חזקת מטלטלין** 
  כל דבר המיטלטל שהוא ביד האדם נאמן לטעון עליו שהוא שלו אפי' אם יביא המערער עדים שהוא שלו ואמר למוחזק הפקדתיו בידך או השאלתיו לך נאמן המוחזק לומר מכרתו או נתתו לי במתנה ונשבע היסת שהוא כדבריו:
 
 
@@ -15098,7 +15098,7 @@ Question to the Rosh: Reuven has an IOU from Shimon for 3000, half of which can 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/140:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/140:1)
 
 
-**הלכות חזקת קרקעות**
+**הלכות חזקת קרקעות** 
  אע"פ שאדם נאמן לטעון על המטלטלין שבידו לקוחין הן בידי קרקע בחזקת בעליה עומדת שקרקע הידוע לראובן בעדים שיודעין שהיה בחזקתו אפילו יום אחד והוא עתה בחזקת שמעון ומחזיק בו ואוכל פירותיו וטוען שלקחו וראובן מערער עליו לומר שהיא גזולה בידו נאמן וישבע ונוטל את שלו אא"כ החזיק בו שמעון כראוי ובטענה אז אין מוציאין אותה מידו אלא נשבע ועומד בשלו ואם אין עדים לראובן שהיה שלו אז א"צ שמעון חזקה אלא נשבע ועומד בשלו אע"פ שלא החזיק בו:
 
 
@@ -16515,7 +16515,7 @@ Question to the Rosh: Reuven has an IOU from Shimon for 3000, half of which can 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/153:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/153:1)
 
 
-**הלכות נזקי שכנים**
+**הלכות נזקי שכנים** 
  יש חזקה שאינה לגוף הקרקע אלא להשתמש בדרך שהחזיק להשתמש וכאשר יסיר תשמישו ישאר המקום פנוי לבעליו:
 
 
@@ -17676,7 +17676,7 @@ Question to the Rosh: Reuven has an IOU from Shimon for 3000, half of which can 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/157:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/157:1)
 
 
-**הלכות שותפים בקרקע**
+**הלכות שותפים בקרקע** 
  הלכתא היזק ראייה שמיה היזק:
 
 
@@ -19161,7 +19161,7 @@ But my master, my father, the Rosh, may his memory be blessed, wrote that even i
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/175:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/175:1)
 
 
-**הלכות מצרנות**
+**הלכות מצרנות** 
  לא היו כאן כל האחים ואותו שלפנינו מבקש לחלוק מקבץ ג' שבקיאים בשומא וחולק בפניהם ואם הן מעות שאין צריכים שומא א"צ ג' אלא ב' לראיה בעלמא וכתב ה"ר ישעיה דוקא מטלטלין אבל מקרקעי אין יכול לחלוק בלא דעת חבירו וא"א הרא"ש ז"ל כתב שאין חילוק בין מקרקעי למטלטלי ומיהו כשיבוא חבירו יכול לעלות על החלק שהגיע לחלקו של זה ולומר אותו החלק שוה בעיני יותר ואני אוסיף דמים יותר ממה ששמתם אותו שומעין לו לבטל החלוקה:
 
 
@@ -19898,7 +19898,7 @@ But my master, my father, the Rosh, may his memory be blessed, wrote that even i
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/176:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/176:1)
 
 
-**הלכות שותפים**
+**הלכות שותפים** 
  השותפין שבאין להשתתף אין השיתוף נגמר בדיבור לומר שאם אמרו בואו ונשתתף יחד בכך וכך שלא יוכלו לחזור בהם ואינו מתקיים אלא בקנין וכיון שצריך קנין כל דבר ודבר לפי קניינו מתקיים שיתופו:
 
 
@@ -20803,7 +20803,7 @@ But my master, my father, the Rosh, may his memory be blessed, wrote that even i
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/190:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/190:1)
 
 
-**הלכות קנין קרקע**
+**הלכות קנין קרקע** 
  קרקע נקנה בכסף בשטר ובחזקה ובקנין. בכסף כיצד מכר לו בית או שדה ונתן לו הכסף קנה ואין אחד מהן יכול לחזור בו:
 
 
@@ -21204,7 +21204,7 @@ But my master, my father, the Rosh, may his memory be blessed, wrote that even i
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/195:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/195:1)
 
 
-**הלכות קנין סודר**
+**הלכות קנין סודר** 
  בקנין כיצד הקונה יתן כלי למקנה והוא יקנה לו החפץ שלו חליפי הכלי שהוא נותן לו והוא הנקרא חליפין וכיון שמשך המקנה הכלי נקנו חליפין ללוקח או למקבל מתנה בכ"מ שהם:
 
 
@@ -21317,7 +21317,7 @@ But my master, my father, the Rosh, may his memory be blessed, wrote that even i
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/196:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/196:1)
 
 
-**הלכות קנין עבד**
+**הלכות קנין עבד** 
  עבד כנעני דינו כקרקע ונקנה בכסף ושטר וחזקה וחליפין:
 
 
@@ -21366,7 +21366,7 @@ But my master, my father, the Rosh, may his memory be blessed, wrote that even i
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/197:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/197:1)
 
 
-**הלכות קנין בהמה**
+**הלכות קנין בהמה** 
  בהמה בין גסה בין דקה נקנית במשיכה ואין צריך להגביהה ומה היא משיכתה אפילו לא תפש בה:
 
 
@@ -21487,7 +21487,7 @@ But my master, my father, the Rosh, may his memory be blessed, wrote that even i
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/198:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/198:1)
 
 
-**הלכות קנין מטלטלין**
+**הלכות קנין מטלטלין** 
  דבר תורה מעות קונות בכל המטלטלין אחד בעלי חיים ואחד שאר כל המטלטלין שכיון שפסקו סכום הדמים ונתנו למוכר חזר המקח לרשות לוקח לכל דבר ואין אחד מהם יכול לחזור בו לפיכך משקבל המוכר המעות הן שלו מן התורה ואם קדש בהם את האשה מקודשת:
 
 
@@ -21792,7 +21792,7 @@ But my master, my father, the Rosh, may his memory be blessed, wrote that even i
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/202:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/202:1)
 
 
-**הלכות קנין אגב קרקע**
+**הלכות קנין אגב קרקע** 
  מטלטלין נקנין אגב קרקע שאם מכר או נתן קרקע ומטלטלין לחבירו כיון שקנה הקרקע באחד מן הדרכים שקונין בהן קרקע נקנו לו גם המטלטלין בכל מקום שהן אפילו אם אינן בתוך הקרקע לא שנא אם שניהם במכר או במתנה לא שנא אם אחד במכר והשני במתנה:
 
 
@@ -21873,7 +21873,7 @@ But my master, my father, the Rosh, may his memory be blessed, wrote that even i
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/203:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/203:1)
 
 
-**הלכות קנין בחליפין**
+**הלכות קנין בחליפין** 
  מטלטלין קונין זה את זה בדרך חליפין לא מיבעיא אם אין המקנה מקפיד לידע סכום החפץ שנוטל בחליפין כעין שקונין בסודר דהיינו קנין גמור שמועיל לכל הדברים שכל דבר בין קרקע בין מטלטלין בין בעלי חיים נקנה בחליפין ופירות נמי אע"פ שאין קונין בהם נקנין בחליפין חוץ מדבר שאין בו ממש שאין קנין מועיל בו כגון שקנו ממנו שילך עם פלוני למקום פלוני או שיחלקו חצר שביניהם וכיוצא באלו שהן קנין דברים ואין לו על מה לחול אבל שאר כל דבר נקנה בקנין חוץ ממטבע:
 
 
@@ -22066,7 +22066,7 @@ But my master, my father, the Rosh, may his memory be blessed, wrote that even i
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/205:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/205:1)
 
 
-**הלכות מוכר באונס ומסירת מודעה**
+**הלכות מוכר באונס ומסירת מודעה** 
  מי שאנסוהו למכור ומכר וקבל הדמים הרי זה מכר בין במקרקעי בין במטלטלין דאגב אונסיה גמר ומקנה אלא שה"ר יונה חילק דבקרקעי אפילו לא נתן לו כל שויו לפי שאין אונאה לקרקע אבל מטלטלין כיון שיש בו כדי אונאה או כדי ביטול מקח אין כאן תורת מקח ונראה לפרש דבריו כשאינו כופהו אלא על המכירה אבל בסכום המעות אין כופהו אבל אם כופהו ליתן לו בפחות משויה אף בקרקע אין כאן תורת מקח והוי כמו שאנסוהו ליתן שאינה מתנה:
 
 
@@ -22227,7 +22227,7 @@ But my master, my father, the Rosh, may his memory be blessed, wrote that even i
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/207:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/207:1)
 
 
-**הלכות מוכר על תנאי ודיני אסמכתא**
+**הלכות מוכר על תנאי ודיני אסמכתא** 
  המקנה לחבירו בין קרקע בין מטלטלין על תנאי שאפשר לקיימו אם יתקיים התנאי נתקיים המקח שהוקנה לא נתקיים התנאי לא נתקיים המקח וכתב הרמב"ם בין שהתנה מקנה או הקונה ע"כ:
 
 
@@ -22468,7 +22468,7 @@ But my master, my father, the Rosh, may his memory be blessed, wrote that even i
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/209:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/209:1)
 
 
-**הלכות מוכר דבר שאינו מסויים או דבר שלא בא לעולם**
+**הלכות מוכר דבר שאינו מסויים או דבר שלא בא לעולם** 
  כתב הרמב"ם המקנה לחבירו דבר שאינו מסויים אם היה מינו ידוע אע"פ שאין מדתו ומשקלו ידוע קנה ואם אין מינו ידוע לא קנה כיצד ערימה זו של חטין אני מוכר לך בכך וכך מרתף זה של יין אני מוכר לך בכך וכך אע"פ שאין מדת הערימה ידוע ולא מנין הקנקנים ידוע מכרן קיים אף ע"פ שנמצא חסיר או יתיר על האומדן שהיה בדעתם ויש להן אונאה כפי שער שבשוק אבל האומר לחבירו כל מה שבבית זה או כל מה שבתיבה זו אני מוכר לך בכך וכך ורצה הלוקח ומשך אין כאן קנין כלום שלא סמכה דעת הלוקח שהרי אינו יודע מה שיש בו אם תבן או זהב ואין זה אלא כמשחק בקוביא:
 
 
@@ -22581,7 +22581,7 @@ But my master, my father, the Rosh, may his memory be blessed, wrote that even i
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/210:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/210:1)
 
 
-**הלכות מזכה לעובר**
+**הלכות מזכה לעובר** 
  כשם שאין אדם מקנה דבר שלא בא לעולם כך אין אדם מקנה לדבר שלא בא לעולם כמו המזכה לעובר ואפילו שהוכר העובר חשוב לדבר שלא בא לעולם והמוכר או המזכה לו לא קנה וכתב הרמ"ה אפילו אמר לכשיולד לא קנה אבל ר"ח אמר שאם אמר לכשיולד קנה ולזה הסכים א"א ז"ל והוא שלא מת המזכה וגם לא חזר בו קודם שנולד העובר אבל אם חזר בו המזכה או מת ונפלו נכסים קמי יתמי לא קנה שלא נגמר הקנין עד שיולד ומיירי נמי בשלא הקנה ליה בקנין סודר דאם כן לכשיולד הדר סודר למריה וגם לא בחזקה אלא במשיכה וישנו ברשות הזוכה כשנולד העובר או עמד באגם או קרקע והשטר קיים ביד הזוכה בשעה שנולד העובר:
 
 
@@ -25263,7 +25263,7 @@ But my master, my father, the Rosh, may his memory be blessed, wrote that even i
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/241:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/241:1)
 
 
-**הלכות מתנה ומחילה**
+**הלכות מתנה ומחילה** 
  כדרך שנקנה המקח כך נקנה המתנה כיצד נתן לו מטלטלין לא קנה עד שיגביה או ימשוך דבר שאין דרכו להגביה או באחד משאר הדרכים שהמטלטלין נקנין בהן וכל זמן שלא קנה כראוי יכול לחזור בו ממתנתו וכן עבדים וקרקעות נקנין מיד הנותן בחזקה או בשטר כדרך שנקנה במכירה:
 
 
@@ -26251,7 +26251,7 @@ And the Rosh wrote that today when we do not write in the deed "write it in the 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/250:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/250:1)
 
 
-**הלכות מתנת שכיב מרע**
+**הלכות מתנת שכיב מרע** 
  במה דברים אמורים שמתנה צריכה קנין או אחד מדרכי ההקנאות במתנת בריא אבל במתנת שכיב מרע אינה צריכה כלום שהחכמים תקנו שדברי ש"מ ככתובין וכמסורין דמו בין אם כתב או אמר נכסי לפלוני קונה לכשימות למפרע משעת נתינה אפילו בלא קנין:
 
 
@@ -27388,7 +27388,7 @@ And the Rosh wrote that today when we do not write in the deed "write it in the 
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/259:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/259:1)
 
 
-**הלכות אבידה ומציאה**
+**הלכות אבידה ומציאה** 
  הרואה את האבידה חייב ליטפל בה להשיבה לבעליה שנאמר השב תשיבם:
 
 
@@ -28388,7 +28388,7 @@ Hence a finder in a place where Torah scholars are common there - such as inside
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/272:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/272:1)
 
 
-**הלכות פריקה וטעינה**
+**הלכות פריקה וטעינה** 
  מי שפגע בחבירו ובהמתו רובצת תחת משאה חייב מן התורה לסייעו לפרקה וכן אם צריך להטעינה משאוי חייב לסייעו אלא שבטעינה רשאי לומר לו לא אטעון עמך עד שתתן לי שכרי אפילו אם הוא בטל ממלאכה לפיכך אם הוצרך להתנות עמו ביותר משכרו אין לו אלא שכרו הראוי לו אבל בפריקה צריך לסייעו בחנם:
 
 
@@ -28997,7 +28997,7 @@ Hence a finder in a place where Torah scholars are common there - such as inside
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/276:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/276:1)
 
 
-**הלכות נחלות**
+**הלכות נחלות** 
  כי ימות ובן אין לו והעברתם את נחלתו לבתו מפני שאין לו בן מעבירין את הנחלה לבת [אבל היה לו בן הוא קודם לבת ותנן נמי בן קודם לבת] וכל יוצאי יריכו של בן קודמין לבת בת קודמת לאחין וכל יוצאי יריכה של בת קודמין לאחין אחין קודמין לאחי האב וכל יוצאי יריכן של אחין קודמין לאחי האב והאב קודם לכל יוצאי יריכו [ס"א יריכן] נמצא סדר נחלות כך הוא מי שמת בנו יורשו לא נמצא לו בן רואין אם יש לו זרע
 
 
@@ -30022,7 +30022,7 @@ Hence a finder in a place where Torah scholars are common there - such as inside
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/290:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/290:1)
 
 
-**הלכות אפוטרופוס**
+**הלכות אפוטרופוס** 
  מי שמת והניח יורשין קטנים או שאשתו מעוברת או שהניח קטני' וגדולים צריך למנות עליהם אפוטרופוס שיתעסק בשביל הקטנים עד שיגדלו לא מינה אותו ב"ד חייבין למנות אפוטרופא שב"ד אביהם של יתומים הם:
 
 
@@ -30319,7 +30319,7 @@ Hence a finder in a place where Torah scholars are common there - such as inside
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/291:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/291:1)
 
 
-**הלכות פקדון**
+**הלכות פקדון** 
  כי יתן איש אל רעהו כסף או כלים לשמור וגו' פרשה ראשונה נאמרה בשומר חנם ופטר בה גניבה ואבדה ואצ"ל באונסין הגדולים מהן כגון שבורה ומתה ולא חייב בה אא"כ פשע בשמירתן ונגנבו או נאבדו בפשיעתו לכך פרט בה כסף או כלים שדרך לשמרן בחנם לפי שאין טורח בשמירתן וגם משמיענו אע"פ שאין כל כך טורח בשמירתן ובקל יכול לשמרם שלא יגנבו אפ"ה פטור ופרשה שנייה בש"ש ופטר בה אונסין כגון שבורה ומתה וחייב בה גניבה ואבדה ואצ"ל פשיעה ולכך פרט בה חמור או שור או שה לפי שיש טורח בשמירתן ואין דרך לשמרן בחנם וגם משמיענו אע"פ שיש טורח בשמירתן ואי אפשר לשמרם שלא יגנבו אלא בטורח אפ"ה חייב עליהם אבל לענין הדין אין חילוק בין כסף או כלים לבהמה ל"ש בשומר חנם ל"ש בש"ש ופרשה שלישית נאמרה בשואל וחייב בה אפילו אונסין ואינו פטור אא"כ מתה מחמת מלאכתו עוד רמז לדין רביעי דהיינו שוכר בהמה או כלים לעשות בהן מלאכתו דכתיב ואם שכיר הוא בא בשכרו ולא פירש דינו ונחלקו בו חכמים דאיכא מ"ד דינו כש"ח ואיכא מ"ד דינו כש"ש והכי קיי"ל והנני מפרש אותם כסדר חיובם ש"ח וש"ש ושואל ואקדים שוכר לשואל מפני שדינו כש"ש:
 
 
@@ -31168,7 +31168,7 @@ Hence a finder in a place where Torah scholars are common there - such as inside
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/303:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/303:1)
 
 
-**הלכות שומר שכר**
+**הלכות שומר שכר** 
  שומר שכר הוא שנותנים לו בהמה או כסף או כלים לשמור בשכר ודינו כשומר חנם לענין שאיני מתחייב בשמירתו עד שימשוך במקום שראוי למשוך לדעת הרמב"ם. אבל לדעת הר"י מיד כשקבל עליו לשמור ונסתלקו הבעלים משמירתו חייב אעפ"י שלא משך:
 
 
@@ -31457,7 +31457,7 @@ Hence a finder in a place where Torah scholars are common there - such as inside
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/307:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/307:1)
 
 
-**הלכות שוכר**
+**הלכות שוכר** 
  השוכר מחבירו בהמה או כלים דינו כשומר שכר להפטר מאונסין ולהתחייב בגנבה ואבדה מיד משעה שנסתלקו הבעלים:
 
 
@@ -32018,7 +32018,7 @@ Hence a finder in a place where Torah scholars are common there - such as inside
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/320:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/320:1)
 
 
-**הלכות חוכר ומקבל**
+**הלכות חוכר ומקבל** 
  החוכר שדה מחבירו ליתן לו ממנו דבר קצוב מן הפירו' לשנה דינו כאילו שכרה ממנו במעות קצובים בכל שנה ואין ביניהם אלא השם שזה נקרא שוכר וזה נקרא חוכר:
 
 
@@ -32227,7 +32227,7 @@ Hence a finder in a place where Torah scholars are common there - such as inside
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/331:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/331:1)
 
 
-**הלכות פועלים**
+**הלכות פועלים** 
  השוכר את הפועלים בסתם במקום שיש מנהג ידוע אינו יכול לשנות עליהם ממנהג המדינה לכל דבר בין לענין המזונות שצריך ליתן להם כפי המנהג:
 
 
@@ -32812,7 +32812,7 @@ Hence a finder in a place where Torah scholars are common there - such as inside
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/340:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/340:1)
 
 
-**הלכות שואל**
+**הלכות שואל** 
  השואל מחבירו בהמה או כלים או כל מטלטלין ונאנסו בידו כגון שמתה או נשבר או נשבה חייב ואין צ"ל שחייב בגניבה ואבידה אבל כל קלקול שאירע בה מחמת מלאכה ששאלה בשבילה לא מיבעיא אם הוכחשה מחמת מלאכה שהוא פטור מכל אלא אפי' מתה מחמת מלאכה פטור:
 
 
@@ -33293,7 +33293,7 @@ Hence a finder in a place where Torah scholars are common there - such as inside
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/348:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/348:1)
 
 
-**הלכות גניבה**
+**הלכות גניבה** 
  אסור לגנוב אפילו כל שהוא אפי' דרך שחוק ואפי' ע"מ להחזיר או ע"מ לשלם הכל אסור שלא ירגיל עצמו בכך וכל הגונב אפי' ש"פ עובר על לאו דלא תגנובו וחייב לשלם:
 
 
@@ -33966,7 +33966,7 @@ Hence a finder in a place where Torah scholars are common there - such as inside
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/359:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/359:1)
 
 
-**הלכות גזילה**
+**הלכות גזילה** 
  אסור לגזול אפי' כל שהוא לא שנא מישראל ול"ש מעכו"ם שגזל העכו"ם אסור:
 
 
@@ -35031,7 +35031,7 @@ Hence a finder in a place where Torah scholars are common there - such as inside
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/378:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/378:1)
 
 
-**הלכות נזיקין**
+**הלכות נזיקין** 
  כשם שאסור לגנוב ולגזול ממון חבירו כך אסור להזיק ממון שלו אפילו אם אינו נהנה כיון שמזיקו בין במזיד בין בשוגג חייב לשלם ובלבד שלא יהא אנוס כגון אם נפל מן הגג ברוח שאינה מצויה והזיק אבל אם נפל ברוח מצויה והזיק חייב דלאו אנוס הוא כתב הרמב"ם היה עולה בסולם ונשמטה השליבה מתחתיו ונפל והזיק אם לא היתה חזקה ומהודקת חייב ואם היתה חזקה ומהודקת והתליעה פטור שזו מכה בידי שמים היא וכל כיוצא בזה והראב"ד השיג עליו ואומר דאין זה אונס ליפטר טפי מרוח [שאינה] מצויה:
 
 
@@ -35481,7 +35481,7 @@ Hence a finder in a place where Torah scholars are common there - such as inside
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/389:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/389:1)
 
 
-**הלכות נזקי ממון**
+**הלכות נזקי ממון** 
  כשם שאסור לאדם שיזיק את חבירו ואם הזיק חייב לשלם כך צריך לשמור ממונו שלא יזיק ואם הזיק חייב לשלם לא שנא יש בו רוח חיים ל"ש אין בו רוח חיים יש בו רוח חיים בהמה חיה ועוף אין בו רוח חיים כגון בור ואש ותולדותיהן ובלבד שלא יהא בן דעת אבל עבד שישנו בן דעת אין רבו חייב על נזקיו שאם היה חייב על נזקיו אם יקניטנו רבו ילך ויזיק לחייב את רבו בהמה דכתיב וכי יגוף שור איש את וגו' ותנן אחד השור ואחד כל שאר בהמה והיה במשמע [אלא] שדבר הכתוב בהוה:
 
 
@@ -36937,7 +36937,7 @@ However, if workers entered the property of the homeowner to request their wages
 [https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/420:1](https://torahapp.org/share/book/Tur/s/Choshen%20Mishpat/r/420:1)
 
 
-**הלכות חובל בחבירו**
+**הלכות חובל בחבירו** 
  אסור לאדם שיכה לחבירו ואם הכהו עובר בלאו שנאמר פן יוסיף ואם הקפידה תורה בהכאת רשע קל וחומר בהכאת צדיק:
 
 

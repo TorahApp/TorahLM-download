@@ -7949,7 +7949,7 @@ Three times- In three places we have to remember the war with Amalek. [First] in
 זקיפא - פורק"א בלעז בצד אחד זה למטה מזה:
 
 
-***Zekifa:*** *Forche* in [old French]. On one side [of it], one below the other.
+***Zekifa:** Forche* in [old French]. On one side [of it], one below the other.
 
 
 

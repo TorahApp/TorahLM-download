@@ -148,7 +148,7 @@ The third inquiry is: The kabbalists say that the soul of man is a part of God a
 ג. חקירה הד': כיון שמרכבת הסטרא אחרא והקליפות רחוקה מקדושתו ית' מהקצה אל הקצה עד שלא תצויר הרחקה כזאת – איך אפשר שתתמשך ותתהוה מהקדושה ית'. ולא עוד אלא שקדושתו ית' תקיים אותה.
 
 
-The fourth inquiry is: The *sitra aḥra*[the “Other Side,” the forces of evil] and the *kelipot* [“husks,” a kabbalistic expression for negative aspects of reality] are unimaginably distant from God’s sanctity. How, then, could these emerge and come into being out of God’s sanctity?! Could it be that God’s sanctity actually exists within them?!
+The fourth inquiry is: The *sitra aḥra* [the “Other Side,” the forces of evil] and the *kelipot* [“husks,” a kabbalistic expression for negative aspects of reality] are unimaginably distant from God’s sanctity. How, then, could these emerge and come into being out of God’s sanctity?! Could it be that God’s sanctity actually exists within them?!
 
 
 ###### Baal HaSulam's Introduction to Zohar 3:2
@@ -1058,7 +1058,7 @@ During that time, the primary task is to acquire and expand the spiritual desire
 לא. וזה שאמרו בתקונים (זוהר, תקונים חדשים צז ע"ב) על הכתוב "ולעלוקה שתי בנות הב הב". שעלוקה פירושו גיהנם, והרשעים הנלכדים בגיהנם זה, צַוְחִין כְּכַלְבָּא הַב הַב (צווחים ככלב 'הב הב'). דהיינו, הַב לָן עוּתְרָא דְּעָלְמָא דֵּין, הַב לָן עוּתְרָא דְּעָלְמָא דְּאָתֵי (תן לנו עשרו של העולם הזה, תן לנו עשרו של העולם הבא).
 
 
-This [reality in the second stage] is explained in *Tikkunei Zohar*(*Tikkunim Ḥadashim* 97b), commenting on the verse, “The leech has two daughters: ‘Give’ and ‘Give.’” (Prov. 30:15). The word “leech” refers to *gehinnom*. The evildoers who are trapped there bark like a dog, saying, “*Hav*, *hav* – Give, give”: Give us the wealth of this world; give us the wealth of the World to Come.
+This [reality in the second stage] is explained in *Tikkunei Zohar* (*Tikkunim Ḥadashim* 97b), commenting on the verse, “The leech has two daughters: ‘Give’ and ‘Give.’” (Prov. 30:15). The word “leech” refers to *gehinnom*. The evildoers who are trapped there bark like a dog, saying, “*Hav*, *hav* – Give, give”: Give us the wealth of this world; give us the wealth of the World to Come.
 
 
 ###### Baal HaSulam's Introduction to Zohar 31:2
@@ -1306,7 +1306,7 @@ Know that the existence of all the world is generally divided into five parts: 1
 All of these worlds and everything that they contain are included in the tetragrammaton, the four-letter name of God, and in the tip [*kotzo*] of the letter *yod*. For the first world, *Adam Kadmon*, is incomprehensible [to humans], and is therefore hinted at only in the tip of the *yod* of God’s name. Hence, we do not mention it [*Adam Kadmon*] and speak only about four worlds, *ABYA*. The letter *yod* [in the tetragrammaton] is the world of *Atzilut*; the letter *heh* is the world of *Beria*; the letter *vav* is the world of *Yetzira*; and the [second] letter *heh* is the world of *Asiya*.
 Worlds of Existence
 *Sefirot* (*KaḤaV TuM*) | Lights *(YaḤNaRN)* | Tetragrammaton
-*Adam Kadmon*(Primordial Man) | *Keter* | *Yehida* | tip of the *yod*
+*Adam Kadmon* (Primordial Man) | *Keter* | *Yehida* | tip of the *yod*
 2. *Atzilut* (Emanation) | *Ḥokhma* | *Ḥaya* | *yod*
 3. *Beria* (Creation) | *Bina* | *Neshama* | *heh*
 4. *Yetzira* (Formation) | *Tiferet* | *Ruaḥ* | *vav*
@@ -1447,7 +1447,7 @@ That light of the soul is called “*domem dekedusha* – the light of the holy 
 מו. ודע, אע"פ שהספירות הן אלקיות ואין בהן שום שינוי והבדל מראש הכתר שבעולם א"ק עד סוף ספירת המלכות שבעולם עשיה, מכל מקום יש הבדל גדול כלפי המקבלים. כי הספירות נבחנות לאורות וכלים. והאור שבספירות הוא אלקיות גמורה כנ"ל, אבל הכלים הנקראים כח"ב תו"מ שבכל עולם מג' עולמות התחתונים הנקראים בריאה יצירה עשיה – אינם בחינת אלקיות, אלא הם בחינת כיסויים המעלימים אור א"ס ב"ה שבתוכם, ומודדים קצבה ושיעור אל הארתו כלפי המקבלים, שכל אחד מהם יקבל רק לפי שיעור הטהרה שבו.
 
 
-Know that because the *Sefirot* are Divine, there is no difference between the peak of [the highest *Sefira*of] *Keter* in the [highest] world of *Adam Kadmon* and the *Sefira* of *Malkhut* [the lowest *Sefira*] in the world of *Asiya* [the lowest world]. Nevertheless, there is a vast difference from the perspective of the recipients. For the *Sefirot* are perceived as both lights and vessels. The lights in the *Sefirot* are entirely Divine, as discussed. But the vessels, which are the *KaḤaV TuM* in the three lower worlds (*Beria*, *Yetzira*, *Asiya*), are not an aspect of the Divine, but an aspect of a cover which shields the light of *Ein Sof* that is in them [*KaḤAv TuM*]. They [the vessels] measure and allot the proper amount of enlightenment for the recipients. Each recipient receives only the measure appropriate for the person’s level of purity.
+Know that because the *Sefirot* are Divine, there is no difference between the peak of [the highest *Sefira* of] *Keter* in the [highest] world of *Adam Kadmon* and the *Sefira* of *Malkhut* [the lowest *Sefira*] in the world of *Asiya* [the lowest world]. Nevertheless, there is a vast difference from the perspective of the recipients. For the *Sefirot* are perceived as both lights and vessels. The lights in the *Sefirot* are entirely Divine, as discussed. But the vessels, which are the *KaḤaV TuM* in the three lower worlds (*Beria*, *Yetzira*, *Asiya*), are not an aspect of the Divine, but an aspect of a cover which shields the light of *Ein Sof* that is in them [*KaḤAv TuM*]. They [the vessels] measure and allot the proper amount of enlightenment for the recipients. Each recipient receives only the measure appropriate for the person’s level of purity.
 
 
 ###### Baal HaSulam's Introduction to Zohar 46:2
@@ -1525,7 +1525,7 @@ That point is also called the “animal” of holiness, which is focused on puri
 מט. ואחר שכבר זכה באור הגדול ההוא הנק' אור הנשמה, אשר תרי"ג האברים שבפרצוף ההוא כבר מאירים כל אחד מהם באור שלם ובהיר המיוחד לו, כמו פרצוף מיוחד לעצמו – אז נפתח לו הפתח לעסוק בכל מצוה ומצוה על פי כוונה אמיתית שבה. כי כל אבר של פרצוף הנשמה מאיר לו את דרכי כל מצוה המיוחסים לאותו אבר. ובכוחם הגדול של אורות ההם הוא הולך ומטהר את חלק המדבר שברצון לקבל שלו ומהפכו על רצון להשפיע, ובשיעור הזה הולכת ונבנית הנקודה של אור החיה המלובשת בו, ברמ"ח איבריה ושס"ה גידיה הרוחניים. וכשנשלמת לפרצוף שלם, אז עולה ומלבשת לספירת החכמה שבעולם העשיה הרוחני, אשר כלי הזה אין קץ לזכות שבו. ועל כן הוא מעביר לו אור גדול ועצום מאד מא"ס ב"ה, הנק' אור החיה או נשמה לנשמה. וכל הפרטים שבעולם העשיה שהם דומם וצומח וחי, המתייחסים לספירת החכמה, מסייעים לו לקבל אור ספירת החכמה בכל השלמות, על דרך שנתבאר באור הנפש, ע"ש.
 
 
-After the person has already merited this great light, known as the light of *Neshama*, his 613 limbs will each illuminate with a light that is perfect, clear, and distinct to it [the limb], like a unique, individual *Partzuf*. Then, it becomes possible to be involved in each and every mitzva, following its [the mitzva’s] proper intention. Each and every limb of the *Partzuf* of the soul [*Neshama*] illuminates the path of the particular mitzva that is linked to that limb. With the great force of those lights, the human aspect of his desire to receive becomes more purified and is transformed into a desire to give. To the extent [that the desire to receive becomes purifies], the point of light of *Ḥaya* that is enclothed in him is built inside the 248 spiritual limbs and 365 spiritual ligaments. When it becomes perfected as a complete *Partzuf*, he then rises to the *Sefira* of *Ḥokhma* within the spiritual world of *Asiya*. This vessel is infinitely pure. Therefore, it [the *Sefira*of *Ḥokhma*] transmits a great and mighty light from the *Ein Sof*, which is called the light of the *Ḥaya* or *Neshama* to *Neshama*. All of the particular things – inanimate, plant, and animal – that are related to the *Sefira* of *Ḥokhma* assist him in receiving the light from the *Sefira* of *Ḥokhma* perfectly, in the way that was explained above regarding the lights of the soul; see there.
+After the person has already merited this great light, known as the light of *Neshama*, his 613 limbs will each illuminate with a light that is perfect, clear, and distinct to it [the limb], like a unique, individual *Partzuf*. Then, it becomes possible to be involved in each and every mitzva, following its [the mitzva’s] proper intention. Each and every limb of the *Partzuf* of the soul [*Neshama*] illuminates the path of the particular mitzva that is linked to that limb. With the great force of those lights, the human aspect of his desire to receive becomes more purified and is transformed into a desire to give. To the extent [that the desire to receive becomes purifies], the point of light of *Ḥaya* that is enclothed in him is built inside the 248 spiritual limbs and 365 spiritual ligaments. When it becomes perfected as a complete *Partzuf*, he then rises to the *Sefira* of *Ḥokhma* within the spiritual world of *Asiya*. This vessel is infinitely pure. Therefore, it [the *Sefira* of *Ḥokhma*] transmits a great and mighty light from the *Ein Sof*, which is called the light of the *Ḥaya* or *Neshama* to *Neshama*. All of the particular things – inanimate, plant, and animal – that are related to the *Sefira* of *Ḥokhma* assist him in receiving the light from the *Sefira* of *Ḥokhma* perfectly, in the way that was explained above regarding the lights of the soul; see there.
 
 
 ###### Baal HaSulam's Introduction to Zohar 49:2
@@ -1600,7 +1600,7 @@ This is because the entire world of *Asiya*, with the five *Sefirot* of *KaḤaV
 נב. ואחר שמטהר גם חלק הצומח שברצון לקבל שלו בבחינת קביעות, הוא עולה לעולם היצירה בקביעות ומשיג שם עד מדרגת הרוח בקביעות. ויכול להשיג שם גם האורות נשמה וחיה מספירות בינה וחכמה אשר שם הנבחנות לנשמה דרוח וחיה דרוח, אפילו מטרם שזכה לטהרת חלק החי והמדבר בבחינת קביעות מוחלטת, על דרך שנתבאר בעולם העשיה. אבל רק שלא בקביעות. כי אחר שהשיג טהרת הצומח מהרצון לקבל שבו בבחינת הקביעות, כבר הוא בהשוואת הצורה לעולם היצירה כולו עד רום המעלות, כנ"ל בעולם העשיה.
 
 
-After a person permanently purifies the plant parts of his desire to receive, he completely ascends to the world of *Yetzira* and totally acquires the level of *Ruaḥ*. He can also receive there the lights of *Neshama* and *Ḥaya* from the *Sefirot*of *Bina* and *Ḥokhma*, which are defined as *Neshama* of *Ruaḥ* and *Ḥaya* of *Ruaḥ*. This can occur even before he completely and permanently purifies the animal and human aspects, parallel to what was described above regarding the world of *Asiya*. But this is only temporary. After he has permanently purified the plant aspect of his desire to receive, he has an equation of form with the entire world of *Yetzira* at the highest level (parallel to what was described about the world of *Asiya*.)
+After a person permanently purifies the plant parts of his desire to receive, he completely ascends to the world of *Yetzira* and totally acquires the level of *Ruaḥ*. He can also receive there the lights of *Neshama* and *Ḥaya* from the *Sefirot* of *Bina* and *Ḥokhma*, which are defined as *Neshama* of *Ruaḥ* and *Ḥaya* of *Ruaḥ*. This can occur even before he completely and permanently purifies the animal and human aspects, parallel to what was described above regarding the world of *Asiya*. But this is only temporary. After he has permanently purified the plant aspect of his desire to receive, he has an equation of form with the entire world of *Yetzira* at the highest level (parallel to what was described about the world of *Asiya*.)
 
 
 
@@ -1716,7 +1716,7 @@ I know that the true cause [of the drought and darkness of the generation] is th
 והוא שהעירני לעשות ביאור מספיק על כתבי האר"י ז"ל, ועתה על הזוהר הקדוש, והסרתי הפחד הזה לגמרי. כי ביארתי והוכחתי בעליל, את הנמשל הרוחני של כל דבר, שהוא מופשט מכל דמיון גשמי, למעלה מהמקום ולמעלה מהזמן, כמו שיראו המעיינים, למען לאפשר לכל המון בית ישראל ללמוד ספר הזוהר ולהתחמם באורו הקדוש.
 
 
-This darkness led me to write a commentary on the works of Rabbi Isaac Luria, the Ari **z”l, and later on the holy Zohar. I was able to remove this fear by explaining and demonstrating clearly that these parables are not speaking of something physical, but of something spiritual, something more abstract than anything that can be imagined in the physical world, something above place and time. Those who read [those commentaries] will realize that they can enable every Jew to study the Zohar and be warmed by its holy light.
+This darkness led me to write a commentary on the works of Rabbi Isaac Luria, the Ari z”l, and later on the holy Zohar. I was able to remove this fear by explaining and demonstrating clearly that these parables are not speaking of something physical, but of something spiritual, something more abstract than anything that can be imagined in the physical world, something above place and time. Those who read [those commentaries] will realize that they can enable every Jew to study the Zohar and be warmed by its holy light.
 
 
 ###### Baal HaSulam's Introduction to Zohar 58:3
@@ -1727,7 +1727,7 @@ This darkness led me to write a commentary on the works of Rabbi Isaac Luria, th
 וקראתי הביאור בשם 'הסולם', להורות שתפקיד ביאורי הוא כתפקיד כל סולם. שאם יש לך עליה מלאה כל טוב, אינך חסר אלא סולם לעלות בו, ואז כל טוב העולם בידיך.
 
 
-I titled this commentary *The Ladder*[*HaSulam*], for my commentary functions like a ladder. If an attic is full of treasure, you need only a ladder to ascend, and then all of the good in the world is available to you.
+I titled this commentary *The Ladder* [*HaSulam*], for my commentary functions like a ladder. If an attic is full of treasure, you need only a ladder to ascend, and then all of the good in the world is available to you.
 
 
 ###### Baal HaSulam's Introduction to Zohar 58:4
@@ -1798,7 +1798,7 @@ footnotes:
 
 
 **REVELATION IN RECENT GENERATIONS**
-This raises a question: Why was the Zohar not revealed to earlier generations, which were no doubt at a higher level than the later generations and more worthy of it? In addition, why was the [proper] interpretation of the Zohar not revealed until the time of the Ari **z”l and not [during the time of] the earlier kabbalists? And the greatest question of all: Why was the [proper] interpretation of the words of the Ari **z”l and the Zohar not revealed until this generation? (See *Panim Masbirot*, my commentary on [Rabbi Hayyim Vital’s] “*Etz Hayyim*,” number 8, s.v. *va’ita*.) Could it be that the later generations are better than the earlier ones?
+This raises a question: Why was the Zohar not revealed to earlier generations, which were no doubt at a higher level than the later generations and more worthy of it? In addition, why was the [proper] interpretation of the Zohar not revealed until the time of the Ari z”l and not [during the time of] the earlier kabbalists? And the greatest question of all: Why was the [proper] interpretation of the words of the Ari z”l and the Zohar not revealed until this generation? (See *Panim Masbirot*, my commentary on [Rabbi Hayyim Vital’s] “*Etz Hayyim*,” number 8, s.v. *va’ita*.) Could it be that the later generations are better than the earlier ones?
 
 
 ###### Baal HaSulam's Introduction to Zohar 61:2
@@ -1845,7 +1845,7 @@ The second two thousand years are linked to the vessels of *ḤaGaT*, and the li
 סב. גם הדרך היא בכל פרצוף פרטי, שבכלים דחב"ד חג"ת עד החזה שלו האורות מכוסים, ואינם מתחילים להאיר חסדים המגולים, שפירושו התגלות הארת חכמה עליונה, אלא מחזה ולמטה, דהיינו בנהי"מ שלו. והיא הסיבה שמטרם התחילו להתגלות הכלים דנהי"מ בפרצוף העולם, שהם ב' אלפים האחרונים, היתה חכמת הזוהר בכלל וחכמת הקבלה בפרט מכוסה מן העולם. אלא בזמן האריז"ל, שכבר נתקרב זמן השלמת הכלים שמחזה ולמטה, נתגלתה אז הארת חכמה העליונה בעולם ע"י נשמת האלהי ר' יצחק לוריא ז"ל, שהיה מוכן לקבל האור הגדול הזה, ועל כן גילה העיקרים שבספר הזוהר וגם חכמת הקבלה, עד שהעמיד בצד כל הראשונים שקדמוהו.
 
 
-The same is true of each individual *Partzuf*. Regarding the vessels of *ḤaBaD* and *ḤaGaT*, which symbolically reach until the chest, the lights are covered. They only begin to illuminate the revealed *Ḥesed*, i.e., the revelation of the illumination of the supernal *Ḥokhma*, from the chest and down – that is, regarding his vessels of *NaHYM*. For this reason, prior to the revelation of the vessels of *NaHYM* in the *Partzuf* of the world, namely in the last two thousand [of the world’s six thousand] years, the wisdom of the Zohar in general and the wisdom of Kabbala in particular was hidden [lit. covered] in the world. At the time of the Ari **z”l, when the time was approaching for the perfecting of the vessels from the chest down, the illumination of the upper *Ḥokhma* was revealed in the world through the soul of the divine Rabbi Isaac Luria, who was able to receive that great light. Hence, he revealed the core principles of the Zohar and the wisdom of Kabbala, setting aside all of the earlier sages.
+The same is true of each individual *Partzuf*. Regarding the vessels of *ḤaBaD* and *ḤaGaT*, which symbolically reach until the chest, the lights are covered. They only begin to illuminate the revealed *Ḥesed*, i.e., the revelation of the illumination of the supernal *Ḥokhma*, from the chest and down – that is, regarding his vessels of *NaHYM*. For this reason, prior to the revelation of the vessels of *NaHYM* in the *Partzuf* of the world, namely in the last two thousand [of the world’s six thousand] years, the wisdom of the Zohar in general and the wisdom of Kabbala in particular was hidden [lit. covered] in the world. At the time of the Ari z”l, when the time was approaching for the perfecting of the vessels from the chest down, the illumination of the upper *Ḥokhma* was revealed in the world through the soul of the divine Rabbi Isaac Luria, who was able to receive that great light. Hence, he revealed the core principles of the Zohar and the wisdom of Kabbala, setting aside all of the earlier sages.
 
 
 ###### Baal HaSulam's Introduction to Zohar 62:2
@@ -1859,7 +1859,7 @@ footnotes:
 ¹³ ביאור ענין הרשות, ראה לעיל עמ' ח' מאמר גילוי טפח וכיסוי טפחיים.
 
 
-Even with all of that, those vessels were not completely perfected. (The Ari z”l **died in the year 5332 from creation [1572], as is known.) Hence, the world was not yet prepared for the revelation of his words, and his sanctified words could be understood only by a few elite individuals, who were not permitted to publicize them to the world. But in our generation, now that we are nearing the end of the second two thousand years, it is permitted to reveal his [the Ari’s] words and the words of the Zohar to the world. This is very important. From our generation and on, the words of the Zohar will be increasingly revealed, until all that God has planned for the complete revelation will be completed.
+Even with all of that, those vessels were not completely perfected. (The Ari z”l died in the year 5332 from creation [1572], as is known.) Hence, the world was not yet prepared for the revelation of his words, and his sanctified words could be understood only by a few elite individuals, who were not permitted to publicize them to the world. But in our generation, now that we are nearing the end of the second two thousand years, it is permitted to reveal his [the Ari’s] words and the words of the Zohar to the world. This is very important. From our generation and on, the words of the Zohar will be increasingly revealed, until all that God has planned for the complete revelation will be completed.
 
 
 

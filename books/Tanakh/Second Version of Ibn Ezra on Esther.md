@@ -902,7 +902,7 @@ Version (He): Ibn Ezra's Commentary on the Book of Esther, London, 1850. (Segmen
 [https://torahapp.org/share/book/Second%20Version%20of%20Ibn%20Ezra%20on%20Esther/r/3:6:2](https://torahapp.org/share/book/Second%20Version%20of%20Ibn%20Ezra%20on%20Esther/r/3:6:2)
 
 
-**ויבקש.** המן**להשמיד** שם כלל לכל מיני מות:
+**ויבקש.** המן **להשמיד** שם כלל לכל מיני מות:
 
 
 

@@ -1143,7 +1143,7 @@ Similar principles apply with regard to garments of minor value that the prospec
 חָזְרָה הִיא בָּהּ חוֹזֵר הַכּל. וַאֲפִלּוּ הַמַּאֲכָל וְהַמַּשְׁקֶה נוֹתֶנֶת דָּמָיו בְּזוֹל. וּכְבָר הִסְכִּימוּ הַגְּאוֹנִים שֶׁאִם הָיוּ דְּמֵי מַאֲכָל וּמַשְׁקֶה [שָׁוֶה] שִׁשָּׁה מִשְׁתַּלֶּמֶת אַרְבָּעָה אִם חָזְרָה בָּהּ. שֶׁלֹּא נָתַן לָהּ מַתָּנָה זוֹ אֶלָּא לְדַעַת שֶׁלֹּא תַּחְזֹר בָּהּ:
 
 
-If, by contrast, the woman retracts, everything must be returned, even the food and drink. For the latter, however, she is required only to pay a lesser amount. The *Geonim* have agreed that if the food and the drink were worth six *zuz**,* she should pay four if she retracts. For he gave her these gifts only with the understanding that she would not retract.
+If, by contrast, the woman retracts, everything must be returned, even the food and drink. For the latter, however, she is required only to pay a lesser amount. The *Geonim* have agreed that if the food and the drink were worth six *zuz,* she should pay four if she retracts. For he gave her these gifts only with the understanding that she would not retract.
 
 
 ###### Mishneh Torah, Ownerless Property and Gifts 6:24
@@ -1426,7 +1426,7 @@ The following rule applies when a *sh'chiv me'ra* is asked: "To whom should your
 מַתְּנַת שְׁכִיב מֵרַע אֵינָהּ קוֹנָה אֶלָּא לְאַחַר מִיתָה. וְאֵין אַחֵר זוֹכֶה בַּדָּבָר שֶׁצִּוָּה לוֹ בֵּין מְקַרְקְעִין בֵּין מִטַּלְטְלִין אֶלָּא לְאַחַר מִיתָה:
 
 
-Ownership of a gift given by a *sh*'*chiv me*'*ra* is not transferred until after the death of the *sh'chiv* me'ra. No one acquires any of the landed property or movable property apportioned to him until after the death of the *sh'chiv me'ra**.*
+Ownership of a gift given by a *sh*'*chiv me*'*ra* is not transferred until after the death of the *sh'chiv* me'ra. No one acquires any of the landed property or movable property apportioned to him until after the death of the *sh'chiv me'ra.*
 
 
 ###### Mishneh Torah, Ownerless Property and Gifts 8:9
@@ -1438,7 +1438,7 @@ Ownership of a gift given by a *sh*'*chiv me*'*ra* is not transferred until afte
 
 
 For this reason, we expropriate money to pay the *ketubah,* and the living expenses for the deceased's wife and his daughters from the property that the *sh'chiv me'ra* apportioned to the intended recipients.
-The rationale is that with his death, his estate became obligated to pay his wife the money due her by virtue of her *ketubah* and her living expenses, and the recipients of the gifts did not acquire what was given to them until after the death of the *sh'chiv me'ra**.*
+The rationale is that with his death, his estate became obligated to pay his wife the money due her by virtue of her *ketubah* and her living expenses, and the recipients of the gifts did not acquire what was given to them until after the death of the *sh'chiv me'ra.*
 
 
 ###### Mishneh Torah, Ownerless Property and Gifts 8:10
@@ -1736,7 +1736,7 @@ The rationale is that when speaking about a potential heir, there is no differen
 לְפִיכָךְ אִם נָתַן לְגֵר מִשְּׁאָר הַגֵּרִים מַתְּנָתוֹ קַיֶּמֶת:
 
 
-Therefore, if the dying convert gave his estate as a gift to any other convert as a *matnat sh'chiv me'ra**,* the gift is effective.
+Therefore, if the dying convert gave his estate as a gift to any other convert as a *matnat sh'chiv me'ra,* the gift is effective.
 
 
 ###### Mishneh Torah, Ownerless Property and Gifts 9:9
@@ -1965,7 +1965,7 @@ When a *sh'chiv me'ra* says: "Give a *maneh to* so and so," the *maneh* should b
 
 Similarly, if a *sh'chiv me'ra* states: "I have loaned money..." or "...entrusted an object to so and so; give it to this and this person," his words are binding, and a *ma'amad sh'loshtam* is not required.
 Similarly, if a *sh'chiv me'ra* says: "Give so and so this particular promissory note," the recipients acquire the debt mentioned in the promissory note, as if the *sh'chiv me'ra* wrote the transfer on the promissory note and gave it to the intended recipient, even though the promissory note was not actually transferred. An heir does not have the right to waive payment of a promissory note that was given as a *matnat sh'chiv me'ra.*
-Why is that when a person sells or gives a promissory note to a colleague, and an heir waives payment, the waiver is binding, while when a *sh'chiv me'ra* apportions a promissory note as a *matnat sh'chiv me'ra**,* an heir cannot waive payment.
+Why is that when a person sells or gives a promissory note to a colleague, and an heir waives payment, the waiver is binding, while when a *sh'chiv me'ra* apportions a promissory note as a *matnat sh'chiv me'ra,* an heir cannot waive payment.
 The rationale is that the transfer of a promissory note is a Rabbinical ordinance. Therefore, according to Scriptural Law, the promissory note still belongs to the heir. Thus, his waiver of it is of consequence. The transfer of a gift given by a *sh'chiv me'ra* is also a Rabbinic ordinance. Nevertheless in this instance, our Sages reinforced their decision and conveyed upon it the power of Scriptural Law. Thus, it is as if the recipient acquired the money mentioned in the promissory note according to Scriptural Law, and the money already reached his possession. Thus, the heir no longer possesses any right to it. Therefore, he cannot waive its payment.
 
 
@@ -2358,7 +2358,7 @@ If, however, the *sh'chiv me'ra* said: "Let him take my daughter and give him 40
 שְׁכִיב מֵרַע שֶׁאָמַר תְּנוּ אַרְבַּע מֵאוֹת זוּז לְבִתִּי בִּכְתֻבָּתָהּ אוֹ לִכְתֻבָּתָהּ. אִם דֶּרֶךְ אַנְשֵׁי הָעִיר לְהוֹסִיף בְּשׁוּמַת הַנְּדוּנְיָא וְלִכְתֹּב שְׁוֵה מָנֶה בְּמָאתַיִם אֵינָהּ נוֹטֶלֶת אֶלָּא מָאתַיִם זוּז. שֶׁהֲרֵי לֹא אָמַר אַרְבַּע מֵאוֹת זוּז סְתָם אֶלָּא בִּכְתֻבָּתָהּ. כְּלוֹמַר תְּנוּ לָהּ מַה שֶּׁתִּהְיֶה שׁוּמָתוֹ בִּכְתֻבָּתָהּ אַרְבַּע מֵאוֹת זוּז:
 
 
-The following principle applies if a *sh'chiv me'ra* said: "Give 400 *zuz* to my daughter as her *ketubah"* or "...for her *ketubah."* If it is the custom of the people of that city to add to the appraisal of the dowry and to write a *maneh's* worth as 200 *zuz**,* the daughter should be given only 200 *zuz.* For the *sh'chiv me'ra* did not say "400 *zuz"* without any modifier, but rather "400 *zuz* as her *ketubah."* It is as if he said: "Give her what is necessary so that her *ketubah* will be appraised at 400 *zuz."*
+The following principle applies if a *sh'chiv me'ra* said: "Give 400 *zuz* to my daughter as her *ketubah"* or "...for her *ketubah."* If it is the custom of the people of that city to add to the appraisal of the dowry and to write a *maneh's* worth as 200 *zuz,* the daughter should be given only 200 *zuz.* For the *sh'chiv me'ra* did not say "400 *zuz"* without any modifier, but rather "400 *zuz* as her *ketubah."* It is as if he said: "Give her what is necessary so that her *ketubah* will be appraised at 400 *zuz."*
 
 
 ###### Mishneh Torah, Ownerless Property and Gifts 11:22
@@ -2442,7 +2442,7 @@ When a *sh'chiv me'ra* states: "My property should be given to so and so, and af
 וְאִם הָיָה הָרִאשׁוֹן רָאוּי לְיָרְשׁוֹ כְּגוֹן שֶׁהָיָה בֵּן מִכְּלַל הַבָּנִים אֵין לַשֵּׁנִי כְּלוּם. שֶׁכָּל לְשׁוֹן מַתָּנָה לַיּוֹרֵשׁ הֲרֵי הוּא כִּלְשׁוֹן יְרֻשָּׁה. וִירֻשָּׁה אֵין לָהּ הֶפְסֵק וְאַף עַל פִּי שֶׁאָמַר וְאַחֲרָיו לִפְלוֹנִי:
 
 
-If, however, the first person was fit to inherit the estate of the *sh'chiv me'ra* *-* e.g., he was one of his sons - the second person does not receive anything. For regardless of the expression used to give a gift to an heir, it is considered as if he were given an inheritance. And an inheritance never ends. This applies even though the giver said: "After him, it should be given to so and so."
+If, however, the first person was fit to inherit the estate of the *sh'chiv me'ra -* e.g., he was one of his sons - the second person does not receive anything. For regardless of the expression used to give a gift to an heir, it is considered as if he were given an inheritance. And an inheritance never ends. This applies even though the giver said: "After him, it should be given to so and so."
 
 
 ###### Mishneh Torah, Ownerless Property and Gifts 12:5

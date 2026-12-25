@@ -78,8 +78,8 @@ Overview**²**
 The גמרא asked if the seller (ראובן) has no other assets, what difference is it to him whether the buyer (שמעון) wins the case (against לוי), or not; in either case he does not have to pay (since he has no assets). תוספות struggles with this question.
 -------------------------------
 תוספות asks:
-**תימה דנפקא מינה שיפטרו אם יתעשר³ –
-It is astounding! there is a difference** to ראובן, whether שמעון retains the field or not, for if שמעון retains the field, ראובן **will be exempt** from paying יהודה, even **if** ראובן **becomes rich** later!
+**תימה דנפקא מינה שיפטרו אם יתעשר³ –**
+**It is astounding! there is a difference** to ראובן, whether שמעון retains the field or not, for if שמעון retains the field, ראובן **will be exempt** from paying יהודה, even **if** ראובן **becomes rich** later!
 תוספות answers:
 **ושמא בשביל כן אין לפוסלו לעדות כיון דהשתא⁴ לא מרויח מידי:**
 **And perhaps we cannot disqualify** ראובן **to testify on account of this** (which may happen in the future), **since now** (when he is testifying) **he is gaining nothing** (for now he has no assets, and cannot pay his creditor).
@@ -116,10 +116,10 @@ OVERVIEW
 The גמרא ruled that if ראובן sold a donkey to שמעון, and a gentile took away the donkey from שמעון (by force), claiming that this donkey was stolen from him, ראובן is obligated to reimburse שמעון. Our תוספות clarifies this ruling.
 ------------------------------------
 תוספות asks:
-**תימה לרבינו שמשון בן אברהם דלימא ליה אייתי ראיה דבדין טרפה ואשלם לך –
-The רשב"א is astounded; let** ראובן **say to** שמעון, **‘bring** me **proof that** the gentile **took it away from you legally, and** then **I will pay you’ –
-דאפילו לגבי ישראל מצי למימר הכי כל שכן לגבי עכו"ם –
-For even regarding a ישראל** (who took away an item by force from a buyer), the seller **can say** to the buyer, ‘prove that it was taken away from you legally, and I will pay you’, so **certainly regarding a gentile** (who is generally ‘dishonest’) that the seller can make this claim; why is the rule that the seller must reimburse him?!¹
+**תימה לרבינו שמשון בן אברהם דלימא ליה אייתי ראיה דבדין טרפה ואשלם לך –**
+**The רשב"א is astounded; let** ראובן **say to** שמעון, **‘bring** me **proof that** the gentile **took it away from you legally, and** then **I will pay you’ –**
+**דאפילו לגבי ישראל מצי למימר הכי כל שכן לגבי עכו"ם –**
+**For even regarding a ישראל** (who took away an item by force from a buyer), the seller **can say** to the buyer, ‘prove that it was taken away from you legally, and I will pay you’, so **certainly regarding a gentile** (who is generally ‘dishonest’) that the seller can make this claim; why is the rule that the seller must reimburse him?!¹
 תוספות answer:
 **ויש לומר דמיירי כגון שבדיני עכו"ם דן עמו ובדיניהם הויא דעכו"ם הלכך חייב לפצותו:**
 **And one can say; that this is a case where they went to a gentile court, and they ruled in the gentile’s favor, therefore he is obligated to reimburse him.**
@@ -146,75 +146,75 @@ footnotes:
 אבל מסר לו שלא בעדים מתוך שיכול לומר כו'. אין לפרש מתוך שהיה יכול לומר אין בידי כלל דהא בראה מיירי כדמוכח אתקפתא דאביי דראה עבדו אלא ה"פ מתוך שיכול לומר לא היו דברים מעולם שבא לידו בתורת אומנות אלא בתורת מכר אי נמי אתה מכרתו לאחר ואחר מכרו לי כדפי' הקונטרס ואם תאמר מאי איריא אומן דאין לו חזקה היכא דמסר לו בעדים אפי' אחר נמי כיון שיש עדים שבא לידו בתורת פקדון ואפילו לא ראה למאי דמסיק שצריך להחזיר לו בעדים ולקמן פריך לה אבל מכל מקום קשה דמאי ס"ד דרבה וי"ל כגון שמסר לו בעדים סתם ולא פירש בפניהם אם בתורת מכר אם בתורת פקדון ולהכי דוקא אומן אין לו חזקה דמסתמא לתקנו מסר לו כיון דלא פירש אבל אחר מדלא פירש שהוא פקדון מסתמא מכר או מתנה הוא ורב נחמן בר יצחק דפריך בסוף הסוגיא אומן הוא דאין לו חזקה הא אחר יש לו חזקה לא מסתבר ליה לרב נחמן לאוקומה בראיה בלא ידיעה דלא שכיח כדפריך [לעיל מיניה] אי דאיכא עדים ליחזו עדים מאי קאמרי דלא שכיח שימסור בפניהם ולא ידעי הקציצה והכא נמי רב נחמן בר יצחק לא פריך אלא מכח סברא זו והכי פריך אי דאיכא עדים אחר אמאי יש לו חזקה הא ע"כ ידעי עדים דבתורת פקדון אתא לידיה דלא מסתבר לאוקומה בדבר דלא ידעי דלא שכיח כלל הקשה בקונט' אמאי יש חזקה לאומן מ"ש מדברים העשויין להשאיל ולהשכיר ותירץ דדברים העשויין להשאיל ולהשכיר שייך גבי כל אדם אבל הכא מצי למימר אומן אינך רגיל אצלי לתקן ור"י אומר דאפי' רגיל לתקן אצלו יש לחלק דדברים העשויין להשאיל ולהשכיר שייך בין לגבי אדם שמכיר שהוא נאמן בין מכיר שאינו נאמן ואין יכול כל שעה להעמיד עדים כשרוצה להשאיל ולהשכיר שלא להשיא עצמו שם רע בשכיניו אבל לאומן אם צריך הוא לתקן יכול ליתן לאומן המכיר שהוא נאמן או להביא עדים לכך יש לו חזקה שלא בעדים:
 
 
-**אבל מסר לו שלא בעדים מתוך שיכול לומר כולי—However** if **he transferred
-it to him without witnesses, since he could say, etc.**
+**אבל מסר לו שלא בעדים מתוך שיכול לומר כולי—However** if **he transferred**
+**it to him without witnesses, since he could say, etc.**
 
 OVERVIEW
 The משנה rules that a craftsman (אומן) has no חזקה.¹ רבה qualified this rule that it applies only if there are witnesses that it was given to the אומן. However if there are no witnesses, the אומן is believed, for he has a מיגו, since he could have said, ‘this never happened (להד"ם)’. Our תוספות explains what is meant by the מיגו of להד"ם.
 --------------------------------------
-**אין לפרש² מתוך שהיה יכול לומר אין בידי כלל –
-We cannot explain** the מיגו to mean, **since he could have said, ‘I have nothing** of yours **in my possession’,** we should therefore believe him that he bought it; this cannot be –
-**דהא בראה³ מיירי כדמוכח אתקפתא דאביי⁴ דראה עבדו –
-For** this **is a case where** witnesses **saw** the item by the אומן, **as is evident from the challenge of אביי** in the ruling of ‘**he saw his slave’,** etc.
+**אין לפרש² מתוך שהיה יכול לומר אין בידי כלל –**
+**We cannot explain** the מיגו to mean, **since he could have said, ‘I have nothing** of yours **in my possession’,** we should therefore believe him that he bought it; this cannot be –
+**דהא בראה³ מיירי כדמוכח אתקפתא דאביי⁴ דראה עבדו –**
+**For** this **is a case where** witnesses **saw** the item by the אומן, **as is evident from the challenge of אביי** in the ruling of ‘**he saw his slave’,** etc.
 תוספות explains the meaning of להד"ם:
-**אלא הכי פירושו מתוך שיכול לומר לא היו דברים מעולם שבא לידו בתורת אומנות –
-Rather this is the explanation** of the מיגו; **since he could say, ‘it never happened that it came into my possession as a job –
-אלא בתורת מכר אי נמי אתה מכרתו לאחר ואחר מכרו לי כדפירש הקונטרס⁵ –
-Rather it was sold** to me’, **or** he may **also** claim, ‘**you sold it to someone else, and he sold it to me’, as the רשב"ם explained –**
+**אלא הכי פירושו מתוך שיכול לומר לא היו דברים מעולם שבא לידו בתורת אומנות –**
+**Rather this is the explanation** of the מיגו; **since he could say, ‘it never happened that it came into my possession as a job –**
+**אלא בתורת מכר אי נמי אתה מכרתו לאחר ואחר מכרו לי כדפירש הקונטרס⁵ –**
+**Rather it was sold** to me’, **or** he may **also** claim, ‘**you sold it to someone else, and he sold it to me’, as the רשב"ם explained –**
 In summation: the מיגו of להד"ם is that the אומן could have claimed. ‘it was never given to me as a craftsman, rather I bought it from you, or from someone else who bought it from you’, therefore if he claims, ‘I bought it from you after you gave it to me to repair’,⁶ the אומן is believed. However להד"ם cannot mean that the אומן claims that he does not have it, because we are (even) discussing a case where witnesses saw the item by the אומן.
 תוספות asks:
-**ואם תאמר מאי איריא אומן דאין לו חזקה היכא דמסר לו בעדים –
-And if you will say why** is the משנה **teaching that an אומן** (specifically) **has no חזקה,** (and only) in a case **where it was transferred to him** in the presence **of witnesses,** as רבה maintains **–
-אפילו אחר נמי כיון שיש עדים שבא לידו בתורת פקדון –
-Even another** who is not an אומן, **also** has no חזקה, **since there are עדים that it came into his possession as a deposit –**
-**ואפילו לא ראה למאי דמסיק⁷ שצריך להחזיר לו בעדים –
-And even if it was not seen** in his possession currently, nevertheless there is no חזקה, **according to this which** the גמרא **concludes** in the name of רבה **that he must return it to him with witnesses –
-ולקמן⁸ פריך לה אבל מכל מקום קשה דמאי סלקא דעתיה דרבה⁹ –
-And later,** indeed, ר"נ בר יצחק **asks this** very same question, **but nevertheless there is a difficulty, for what did רבה assume** to differentiate between an אומן and a non-אומן?!
+**ואם תאמר מאי איריא אומן דאין לו חזקה היכא דמסר לו בעדים –**
+**And if you will say why** is the משנה **teaching that an אומן** (specifically) **has no חזקה,** (and only) in a case **where it was transferred to him** in the presence **of witnesses,** as רבה maintains **–**
+**אפילו אחר נמי כיון שיש עדים שבא לידו בתורת פקדון –**
+**Even another** who is not an אומן, **also** has no חזקה, **since there are עדים that it came into his possession as a deposit –**
+**ואפילו לא ראה למאי דמסיק⁷ שצריך להחזיר לו בעדים –**
+**And even if it was not seen** in his possession currently, nevertheless there is no חזקה, **according to this which** the גמרא **concludes** in the name of רבה **that he must return it to him with witnesses –**
+**ולקמן⁸ פריך לה אבל מכל מקום קשה דמאי סלקא דעתיה דרבה⁹ –**
+**And later,** indeed, ר"נ בר יצחק **asks this** very same question, **but nevertheless there is a difficulty, for what did רבה assume** to differentiate between an אומן and a non-אומן?!
 תוספות answers:
-**ויש לומר כגון שמסר לו בעדים סתם¹⁰ ולא פירש בפניהם אם בתורת מכר אם בתורת פקדון¹¹ –
-And we can say** that we are discussing a case where **for instance he ‘merely’ transferred** the item **in the presence of witnesses, but did not specify in the presence** of the witnesses **whether** this transference is **for a sale or as a deposit –
-ולהכי דוקא אומן אין לו חזקה דמסתמא לתקנו מסר לו כיון דלא פירש¹² –
-So therefore** in this case, **only an אומן has no חזקה, for presumably, he** gave it to the אומן **to repair it, since** the אומן **did not specify** that it was a sale –
-**אבל אחר מדלא פירש שהוא פקדון¹³ מסתמא מכר או מתנה הוא –
-However** regarding someone **else,** who is not an אומן, **since** the owner **did not specify that it was a deposit, presumably it was** either **a sale or a gift –**
+**ויש לומר כגון שמסר לו בעדים סתם¹⁰ ולא פירש בפניהם אם בתורת מכר אם בתורת פקדון¹¹ –**
+**And we can say** that we are discussing a case where **for instance he ‘merely’ transferred** the item **in the presence of witnesses, but did not specify in the presence** of the witnesses **whether** this transference is **for a sale or as a deposit –**
+**ולהכי דוקא אומן אין לו חזקה דמסתמא לתקנו מסר לו כיון דלא פירש¹² –**
+**So therefore** in this case, **only an אומן has no חזקה, for presumably, he** gave it to the אומן **to repair it, since** the אומן **did not specify** that it was a sale –
+**אבל אחר מדלא פירש שהוא פקדון¹³ מסתמא מכר או מתנה הוא –**
+**However** regarding someone **else,** who is not an אומן, **since** the owner **did not specify that it was a deposit, presumably it was** either **a sale or a gift –**
 תוספות responds to an anticipated difficulty:¹⁴
-**ורב נחמן בר יצחק דפריך בסוף הסוגיא¹⁵ אומן הוא דאין לו חזקה הא אחר יש לו חזקה –
-And רנב"י who challenged** רבה **in the end of this סוגיא,** saying why is there this difference **that** only **an אומן אין לו חזקה however אחר יש לו חזקה;** what is the challenge, תוספות just explained the difference?!
+**ורב נחמן בר יצחק דפריך בסוף הסוגיא¹⁵ אומן הוא דאין לו חזקה הא אחר יש לו חזקה –**
+**And רנב"י who challenged** רבה **in the end of this סוגיא,** saying why is there this difference **that** only **an אומן אין לו חזקה however אחר יש לו חזקה;** what is the challenge, תוספות just explained the difference?!
 תוספות responds:
-**לא מסתבר ליה לרב נחמן לאוקומה בראיה¹⁶ בלא ידיעה דלא שכיח –
-It does not seem reasonable to ר"נ to establish** the rule of אומן in a case **where** עדים **saw, without knowing** what they saw, **for this is uncommon!**
-**כדפריך [לעיל מיניה¹⁷] אי דאיכא עדים ליחזו עדים מאי קאמרי¹⁸ –
-A** רבא **asked previously** on אביי, ‘**if there are עדים, let us see what the עדים say –
-דלא שכיח שימסור בפניהם ולא ידעי הקציצה –
-For it is not common that he transferred it in the presence** of עדים, **and** the עדים **do not know the fixed** price, so just as there we assume the עדים know the price –
-**והכא נמי רב נחמן בר יצחק לא פריך אלא מכח סברא זו –
-So here too ר"נ only asked his question** on רבה **based on this logic** that if there are עדים, they certainly are aware of the circumstances surrounding this transfer –
-**והכי פריך אי דאיכא עדים אחר אמאי יש לו חזקה –
-And this is the challenge** of רנב"י, **if there are עדים why does the אחר have a חזקה?!**
-**הא על כרחך ידעי עדים דבתורת פקדון אתא לידיה –
-For perforce the עדים know that it came into his possession as a deposit** (just like by the אומן) –
-**דלא מסתבר לאוקומה¹⁹ בדבר דלא ידעי דלא שכיח כלל –
-For it is not logical to establish** this ruling in a situation where **[for instance] it is a matter where** the עדים **do not know** the circumstances, **for it is totally unusual!**
+**לא מסתבר ליה לרב נחמן לאוקומה בראיה¹⁶ בלא ידיעה דלא שכיח –**
+**It does not seem reasonable to ר"נ to establish** the rule of אומן in a case **where** עדים **saw, without knowing** what they saw, **for this is uncommon!**
+**כדפריך [לעיל מיניה¹⁷] אי דאיכא עדים ליחזו עדים מאי קאמרי¹⁸ –**
+**A** רבא **asked previously** on אביי, ‘**if there are עדים, let us see what the עדים say –**
+**דלא שכיח שימסור בפניהם ולא ידעי הקציצה –**
+**For it is not common that he transferred it in the presence** of עדים, **and** the עדים **do not know the fixed** price, so just as there we assume the עדים know the price –
+**והכא נמי רב נחמן בר יצחק לא פריך אלא מכח סברא זו –**
+**So here too ר"נ only asked his question** on רבה **based on this logic** that if there are עדים, they certainly are aware of the circumstances surrounding this transfer –
+**והכי פריך אי דאיכא עדים אחר אמאי יש לו חזקה –**
+**And this is the challenge** of רנב"י, **if there are עדים why does the אחר have a חזקה?!**
+**הא על כרחך ידעי עדים דבתורת פקדון אתא לידיה –**
+**For perforce the עדים know that it came into his possession as a deposit** (just like by the אומן) –
+**דלא מסתבר לאוקומה¹⁹ בדבר דלא ידעי דלא שכיח כלל –**
+**For it is not logical to establish** this ruling in a situation where **[for instance] it is a matter where** the עדים **do not know** the circumstances, **for it is totally unusual!**
 In summation: רבה maintains that he reason an אומן is different from אחר (in a case where there are עדים), is because nothing was specified in the presence of the עדים, therefore by an אומן we assume that it was for repair and by אחר we assume it was for a sale. However רנב"י maintains that this is a very unusual situation that the עדים do not know the details, so the משנה is not discussing it. Therefore there is the question why is an אחר different from an אומן.
 תוספות cites a question and answer from the רשב"ם:
-**הקשה בקונטרס²⁰ אמאי יש חזקה לאומן מאי שנא מדברים העשויין להשאיל ולהשכיר²¹ –
-The רשב"ם asked why** did רבה **state that an אומן has a חזקה** if it was given to him without עדים; **why is this different from items which are made to lend out or to rent out;** where the rule is that by these items there is no חזקה?
-**ותירץ דדברים העשויין להשאיל ולהשכיר שייך גבי כל אדם –
-And he answered that דברים העשויין להשאיל ולהשכיר applies to all people –
-אבל הכא מצי למימר אומן אינך רגיל אצלי לתקן²² –**
+**הקשה בקונטרס²⁰ אמאי יש חזקה לאומן מאי שנא מדברים העשויין להשאיל ולהשכיר²¹ –**
+**The רשב"ם asked why** did רבה **state that an אומן has a חזקה** if it was given to him without עדים; **why is this different from items which are made to lend out or to rent out;** where the rule is that by these items there is no חזקה?
+**ותירץ דדברים העשויין להשאיל ולהשכיר שייך גבי כל אדם –**
+**And he answered that דברים העשויין להשאיל ולהשכיר applies to all people –**
+**אבל הכא מצי למימר אומן אינך רגיל אצלי לתקן²² –**
 **However here the אומן can claim, ‘you are not accustomed to have me repair** your items’ –
 תוספות offers his resolution to this issue:
-**ורבינו יצחק אומר דאפילו רגיל לתקן אצלו יש לחלק –
-And the ר"י says that even if he is accustomed to repair by this** אומן, **nevertheless we can distinguish** between דברים העשויין להשאיל ולהשכיר (where אין לו חזקה) and the case of אומן (where יש לו חזקה [if there are no עדים]) –
-**דדברים העשויין להשאיל ולהשכיר שייך בין לגבי אדם שמכיר שהוא נאמן –
-For** regarding the rule by **דברים העשויין להשאיל ולהשכיר** that there is no חזקה, this rule **applies whether** it is **regarding a person whom he recognizes as being honest –
-בין מכיר שאינו נאמן ואין יכול כל שעה להעמיד עדים כשרוצה להשאיל ולהשכיר –**
-Or **whether he recognizes that he is not honest** (he lends and rents to everyone), **and he cannot have עדים present every time when he wants to lend or rent out.** the reason he cannot always require witnesses to be present, is in order **–
-שלא להשיא עצמו שם רע בשכיניו²³ –
-That he should not make a bad name for himself** **among his neighbors –
-אבל לאומן אם צריך הוא לתקן יכול ליתן לאומן המכיר שהוא נאמן או להביא עדים –
-However** regarding an **אומן, if he needs** an item **to be repaired, he can give it to an אומן whom he recognizes as being honest, or to bring witnesses** when he gives him the item to repair –
+**ורבינו יצחק אומר דאפילו רגיל לתקן אצלו יש לחלק –**
+**And the ר"י says that even if he is accustomed to repair by this** אומן, **nevertheless we can distinguish** between דברים העשויין להשאיל ולהשכיר (where אין לו חזקה) and the case of אומן (where יש לו חזקה [if there are no עדים]) –
+**דדברים העשויין להשאיל ולהשכיר שייך בין לגבי אדם שמכיר שהוא נאמן –**
+**For** regarding the rule by **דברים העשויין להשאיל ולהשכיר** that there is no חזקה, this rule **applies whether** it is **regarding a person whom he recognizes as being honest –**
+**בין מכיר שאינו נאמן ואין יכול כל שעה להעמיד עדים כשרוצה להשאיל ולהשכיר –**
+Or **whether he recognizes that he is not honest** (he lends and rents to everyone), **and he cannot have עדים present every time when he wants to lend or rent out.** the reason he cannot always require witnesses to be present, is in order **–**
+**שלא להשיא עצמו שם רע בשכיניו²³ –**
+**That he should not make a bad name for himself among his neighbors –**
+**אבל לאומן אם צריך הוא לתקן יכול ליתן לאומן המכיר שהוא נאמן או להביא עדים –**
+**However** regarding an **אומן, if he needs** an item **to be repaired, he can give it to an אומן whom he recognizes as being honest, or to bring witnesses** when he gives him the item to repair –
 **לכך יש לו חזקה²⁴ שלא בעדים:**
 **Therefore** the אומן **has a חזקה** if it was **not** delivered to him in the presence of **עדים.**
 
@@ -270,27 +270,27 @@ footnotes:
 Overview¹
 אביי asked רבה, according to you that an אומן is believed, when there are no עדים, since he has a מגו of להד"ם, so too he should be believed even if there are עדים, since he has a מגו that he could have said, ‘I returned it to you’. תוספות discusses this question.
 --------------------------------------
-**פירוש² בשלמא לדידי דלא מפליגנא בין יש עדים לאין עדים³ –
-The explanation** of sאביי' question on רבה is; the משנה **is understood according to me** (אביי), **that I do not differentiates whether there was עדים** or whether there was **no עדים –
-אלא בראה⁴ הוא דמפליגנא –
-Rather, I differentiate** whether **it was ראה** or not; meaning that in a case –
-**היכא דראה אפילו היכא דליכא עדים לא מהימן כדאמר אביי בסמוך⁵ –
-Where it is ראה, even where there were no עדים** that can testify that he gave it to the אומן, nevertheless since it was ראה, **he is not believed, as אביי states shortly –
-והיכא דלא ראה אף על גב דאיכא עדים מהימן במיגו דמצי אמר החזרתיו לך⁶ –
-And where there was no ראה,** the rule is that **even though there are עדים** that he gave it to the אומן, **nevertheless** the אומן is believed that he bought it, **with a מגו that he could have said, ‘I returned it to you’,** and then he would be believed since there is no ראה **–
-אלא לדידך היכא דאיכא עדים אפילו לא ראה דלא מהימנא –
-However according to you** (רבה), since you maintain in a case **where there are עדים, so even if לא ראה he is not believed,** the question is –
-**אמאי אינו נאמן במיגו דאי בעי אמר החזרתיו לך –
-Why is he not believed with a מיגו that he could have said, ‘I returned it to you’?!**
+**פירוש² בשלמא לדידי דלא מפליגנא בין יש עדים לאין עדים³ –**
+**The explanation** of sאביי' question on רבה is; the משנה **is understood according to me** (אביי), **that I do not differentiates whether there was עדים** or whether there was **no עדים –**
+**אלא בראה⁴ הוא דמפליגנא –**
+**Rather, I differentiate** whether **it was ראה** or not; meaning that in a case –
+**היכא דראה אפילו היכא דליכא עדים לא מהימן כדאמר אביי בסמוך⁵ –**
+**Where it is ראה, even where there were no עדים** that can testify that he gave it to the אומן, nevertheless since it was ראה, **he is not believed, as אביי states shortly –**
+**והיכא דלא ראה אף על גב דאיכא עדים מהימן במיגו דמצי אמר החזרתיו לך⁶ –**
+**And where there was no ראה,** the rule is that **even though there are עדים** that he gave it to the אומן, **nevertheless** the אומן is believed that he bought it, **with a מגו that he could have said, ‘I returned it to you’,** and then he would be believed since there is no ראה **–**
+**אלא לדידך היכא דאיכא עדים אפילו לא ראה דלא מהימנא –**
+**However according to you** (רבה), since you maintain in a case **where there are עדים, so even if לא ראה he is not believed,** the question is –
+**אמאי אינו נאמן במיגו דאי בעי אמר החזרתיו לך –**
+**Why is he not believed with a מיגו that he could have said, ‘I returned it to you’?!**
 In summation, אביי is challenging רבה who maintains that believing the אומן is only dependent on whether there are עדים when it was given to the אומן, or not, but it makes no difference whether we know that the אומן has the item now (ראה), or not. The question then is just as he is believed when there are no עדים because of the מגו of להד"ם, the אומן should also be believed even if there are עדים because of the מיגו of החזרתיו. However according to אביי what matters is only if it is ראה or not, therefore the משנה is discussing a case of ראה, regardless whether there are עדים or not.
 תוספות is not satisfied with this explanation:
-**ומיהו קשה דלשון אי הכי אפילו בעדים נמי לא משמע הכי⁷ –
-However there is a difficulty** with this explanation, **for the language** of אביי asking, ‘**if this is so, even with עדים,** he should **also** be believed’, this language **does not fit** with the previous explanation –
-**אלא משמע אי הכי דשלא בעדים נאמן במיגו בעדים נמי הוה לך למימר מיגו –
-Rather it implies, ‘if it is so that without עדים** the אומן **is believed with the מיגו** of להד"ם, so **even with עדים we should also employ the מיגו** of החזרתי and he should be believed; however –
+**ומיהו קשה דלשון אי הכי אפילו בעדים נמי לא משמע הכי⁷ –**
+**However there is a difficulty** with this explanation, **for the language** of אביי asking, ‘**if this is so, even with עדים,** he should **also** be believed’, this language **does not fit** with the previous explanation –
+**אלא משמע אי הכי דשלא בעדים נאמן במיגו בעדים נמי הוה לך למימר מיגו –**
+**Rather it implies, ‘if it is so that without עדים** the אומן **is believed with the מיגו** of להד"ם, so **even with עדים we should also employ the מיגו** of החזרתי and he should be believed; however –
 **בשלמא לדידי דלית לי מיגו שלא בעדים, בעדים נמי לית לי מיגו⁸ –**
-**It is understood according to me** (אביי) **that I do not consider a מיגו when there are no עדים** (if it is ראה)**, so even when there are עדים there is also no מיגו –
-אלא לדידך קשה ורבינו תם דחק לפרש ואין נראה כלל לרבינו יצחק:**
+**It is understood according to me** (אביי) **that I do not consider a מיגו when there are no עדים** (if it is ראה)**, so even when there are עדים there is also no מיגו –**
+**אלא לדידך קשה ורבינו תם דחק לפרש ואין נראה כלל לרבינו יצחק:**
 **However according to you** (רבה) who maintains a מיגו when there are no עדים, t**he difficulty is,** there should also be a מיגו when there are עדים. **And the ר"ת insisted on explaining** the question of אביי (as we said previously?), **however it does not appear at all** to be correct **according to the ר"י.**
 
 SUMMARY
@@ -332,83 +332,83 @@ OVERVIEW
 רבה replied to אביי the reason the אומן is not believed that אתה מכרתו לי, with a מיגו of החזרתיו (when it was given to him with עדים), is because the rule is המפקיד אצל חבירו בעדים צריך להחזיר לו בעדים. Our תוספות explores why another מיגו is not available.
 -------------------------------------
 תוספות asks:
-**ואם תאמר אכתי להימניה במיגו דאי בעי אמר נאנסו¹ –
-And if you will say; still** (even tough that צריך להחזירו בעדים, nevertheless) **we should believe** the אומן (that he bought it), **with a מיגו for he could have said there was a mishap** and the item no longer exists –
-**כדאמרינן בסוף המוכר את הבית (לקמן דף ע,א ושם) גבי מפקיד אצל חבירו בשטר² –
-As** רב חסדא **states in the end of** פרק **המוכר את הבית, regarding one who deposits** an item **by his friend with a note –**
+**ואם תאמר אכתי להימניה במיגו דאי בעי אמר נאנסו¹ –**
+**And if you will say; still** (even tough that צריך להחזירו בעדים, nevertheless) **we should believe** the אומן (that he bought it), **with a מיגו for he could have said there was a mishap** and the item no longer exists –
+**כדאמרינן בסוף המוכר את הבית (לקמן דף ע,א ושם) גבי מפקיד אצל חבירו בשטר² –**
+**As** רב חסדא **states in the end of** פרק **המוכר את הבית, regarding one who deposits** an item **by his friend with a note –**
 תוספות responds to an anticipated difficulty:
-**ואפילו מאן דפליג התם היינו משום דשטרך בידי מאי בעי³ –
-And even** according **to the one who argues there** (and maintains that the שומר is not believed)**, that is because** the depositor can claim, **what is your שטר doing in my hand,** however here that issue does not exist. The question remains why is he not believed במיגו דנאנסו **–**
+**ואפילו מאן דפליג התם היינו משום דשטרך בידי מאי בעי³ –**
+**And even** according **to the one who argues there** (and maintains that the שומר is not believed)**, that is because** the depositor can claim, **what is your שטר doing in my hand,** however here that issue does not exist. The question remains why is he not believed במיגו דנאנסו **–**
 תוספות answers:
-**ותירץ רבינו תם דודאי הוה מצי אביי למיפרך ליה –
-And the ר"ת answered that certainly אביי could have asked this** question to רבה –
-**אי הכי בעדים נמי להימניה במיגו דאי בעי אמר נאנסו –
-‘if so** (that בלא עדים he is believed במיגו of להד"ם) then **even with עדים he should also be believed** (that he bought it) **with the מיגו that he could have claimed נאנסו –
-אלא דלא אסיק אדעתיה ואותביה מברייתא ואודי ליה דבראה איירי מתניתין –
-However** this question **did not enter into the mind of** אביי, **and** instead **he refuted** רבה **from the ברייתא** of ראה עבדו וכו', **and** רבה **admitted to** אביי **that our משנה is discussing a case of ראה** (where there is no מיגו at all) –
-**ותו ליכא למפרך מידי אנאנסו⁴ –
-So we cannot ask anything at all regarding נאנסו!**
+**ותירץ רבינו תם דודאי הוה מצי אביי למיפרך ליה –**
+**And the ר"ת answered that certainly אביי could have asked this** question to רבה –
+**אי הכי בעדים נמי להימניה במיגו דאי בעי אמר נאנסו –**
+**‘if so** (that בלא עדים he is believed במיגו of להד"ם) then **even with עדים he should also be believed** (that he bought it) **with the מיגו that he could have claimed נאנסו –**
+**אלא דלא אסיק אדעתיה ואותביה מברייתא ואודי ליה דבראה איירי מתניתין –**
+**However** this question **did not enter into the mind of** אביי, **and** instead **he refuted** רבה **from the ברייתא** of ראה עבדו וכו', **and** רבה **admitted to** אביי **that our משנה is discussing a case of ראה** (where there is no מיגו at all) –
+**ותו ליכא למפרך מידי אנאנסו⁴ –**
+**So we cannot ask anything at all regarding נאנסו!**
 In summation; we can ask why does רבה maintain that if מסרו בעדים he is not believed (by לא ראה), when he should be believed with a מיגו of נאנסו.
 תוספות offers an alternate approach:
-**ויש מפרשים דהא דקאמר הכא דצריך להחזיר לו בעדים –
-And there are those who explain that this which** רבה **stated here, that he is required to return** the פקדון **to** the owner **with עדים,** if he received it בעדים –
-**היינו אם רוצה להיות פטור משבועה⁵ –
-That is** only **if** the שומר (אומן) **wants to be exempt from an oath –
-אבל בשבועה נאמן במיגו דנאנסו ואין מחזיר לו בעדים –
-However,** if the שומר takes an **oath, he is believed** to claim החזרתי **with a מיגו** that he could have claimed **נאנסו, and** the שומר **is not** required **to return it with עדים –
-והכי פירשו⁶ לעיל לא שנו דאומן אין לו חזקה בלא שבועה⁷ אלא שמסר לו בעדים –
-And this is the explanation of the previous** גמרא, where רבה stated, ‘**we did not learn** this rule **that אומן אין לו חזקה without a שבועה, only if it was given to him בעדים –
-אבל מסר לו שלא בעדים נאמן בלא שבועה במיגו דאי בעי אמר לא היו דברים מעולם⁸ –
-However if it was given to him without עדים,** the אומן is believed **without a שבועה with the מיגו that he could have said להד"ם –**
+**ויש מפרשים דהא דקאמר הכא דצריך להחזיר לו בעדים –**
+**And there are those who explain that this which** רבה **stated here, that he is required to return** the פקדון **to** the owner **with עדים,** if he received it בעדים –
+**היינו אם רוצה להיות פטור משבועה⁵ –**
+**That is** only **if** the שומר (אומן) **wants to be exempt from an oath –**
+**אבל בשבועה נאמן במיגו דנאנסו ואין מחזיר לו בעדים –**
+**However,** if the שומר takes an **oath, he is believed** to claim החזרתי **with a מיגו** that he could have claimed **נאנסו, and** the שומר **is not** required **to return it with עדים –**
+**והכי פירשו⁶ לעיל לא שנו דאומן אין לו חזקה בלא שבועה⁷ אלא שמסר לו בעדים –**
+**And this is the explanation of the previous** גמרא, where רבה stated, ‘**we did not learn** this rule **that אומן אין לו חזקה without a שבועה, only if it was given to him בעדים –**
+**אבל מסר לו שלא בעדים נאמן בלא שבועה במיגו דאי בעי אמר לא היו דברים מעולם⁸ –**
+**However if it was given to him without עדים,** the אומן is believed **without a שבועה with the מיגו that he could have said להד"ם –**
 תוספות qualifies his statement:
-**ומיירי קודם שנתקנה שבועת היסת⁹ ולכך כי אמר לא היו דברים מעולם אין צריך שבועה –
-And we are discussing** a case **before the שבועת היסת was instituted, so therefore when he claims להד"ם, a שבועה is not required –**
+**ומיירי קודם שנתקנה שבועת היסת⁹ ולכך כי אמר לא היו דברים מעולם אין צריך שבועה –**
+**And we are discussing** a case **before the שבועת היסת was instituted, so therefore when he claims להד"ם, a שבועה is not required –**
 תוספות reverses this qualification:
-**אי נמי לאחר שנתקנה וללישנא דבעי בשבועה דררא דממונא¹⁰ ולא חשיב הכא דררא דממונא –
-Or** you may **also** say that this ruling (that the אומן is believed without a שבועה) is valid even **after** שבועת היסת **was instituted,** if we follow **the view that** שבועת היסת is only **required** when there is a **דררא דממונא, however** the case **here is not considered a דררא דממונא;** the reason this case is not a דררא דממונא **–
-דאמר לא בא לידי בתורת אומנות ואין מודה שנתחייב בו מעולם –
-For** the אומן **claims, ‘it never came into my possession as work’, and** the אומן **does not admit that he ever owed him** anything, therefore it is not a דררא דממונא –
-**ולא חשיב דררא דממונא אלא מנה לי בידך ואמר ליה הן –
-And a דררא דממונא is only** in case where for instance the claimant said, ‘**you owe me a hundred זוז’** and the respondent agrees **and said to him yes,** ‘I owe you the money’ –
-**למחר אמר ליה תנהו לי ואמר ליה נתתיו לך שמודה שנתחייב –
-The next day** the claimant **says to him, ‘give me** the money’, **and the respondent says to him, ‘I gave it to you’,** in this case **he admitted that he owed** money, so therefore even though that now he is a כופר הכל, nevertheless he is חייב a שבועת היסת, for this is considered a דררא דממונא, however in our case where the אומן did not admit to anything, there is no שבועה, since there is no דררא דממונא.
+**אי נמי לאחר שנתקנה וללישנא דבעי בשבועה דררא דממונא¹⁰ ולא חשיב הכא דררא דממונא –**
+**Or** you may **also** say that this ruling (that the אומן is believed without a שבועה) is valid even **after** שבועת היסת **was instituted,** if we follow **the view that** שבועת היסת is only **required** when there is a **דררא דממונא, however** the case **here is not considered a דררא דממונא;** the reason this case is not a דררא דממונא **–**
+**דאמר לא בא לידי בתורת אומנות ואין מודה שנתחייב בו מעולם –**
+**For** the אומן **claims, ‘it never came into my possession as work’, and** the אומן **does not admit that he ever owed him** anything, therefore it is not a דררא דממונא –
+**ולא חשיב דררא דממונא אלא מנה לי בידך ואמר ליה הן –**
+**And a דררא דממונא is only** in case where for instance the claimant said, ‘**you owe me a hundred זוז’** and the respondent agrees **and said to him yes,** ‘I owe you the money’ –
+**למחר אמר ליה תנהו לי ואמר ליה נתתיו לך שמודה שנתחייב –**
+**The next day** the claimant **says to him, ‘give me** the money’, **and the respondent says to him, ‘I gave it to you’,** in this case **he admitted that he owed** money, so therefore even though that now he is a כופר הכל, nevertheless he is חייב a שבועת היסת, for this is considered a דררא דממונא, however in our case where the אומן did not admit to anything, there is no שבועה, since there is no דררא דממונא.
 In summation; the י"מ maintain that one is believed with a שבועה to claim החזרתי or אתה מכרתו לי even if it was given to him בעדים, since there is a מיגו of נאנסו. When רבה said he is not believed, he meant without a שבועה. In a case where לא מסרו לו בעדים, the אומן is believed without a שבועה with the מיגו of להד"ם (even לאחר שבועת היסת, since there is no דררא דממונא).
 תוספות asks:
-**ועל פירוש זה¹¹ קשה לרבינו חננאל דמאי פריך לקמן מראה עבדו ביד אומן¹² –
-And the ר"ח has a difficulty with this פירוש** of the יש מפרשים, **for what does** אביי **challenge** רבה **later from** the case of **‘he saw his slave by an אומן’,** where אביי asks –
-**אי דאיכא עדים למה לי ראה לייתי עדים ולישקול –
-‘if there are עדים,** that the owner gave the עבד to the אומן, **why do we need ראה; let** the owner **bring these עדים and take** back his עבד, since according to רבה if there are עדים, the אומן is not believed, תוספות asks what is sאביי' question –
-**הא מהני ראה דאפילו בשבועה לא יהא נאמן דאין לו מיגו –
-ראה is effective, that the אומן will not be believed even with a שבועה, since he has no מיגו** of נאנסו, etc. –
-**דבלא ראה מהימן הוא בשבועה במיגו דנאנסו –
-For without ראה,** the אומן **is believed with a שבועה,** for he has the **מיגו of נאנסו!**
-**וברייתא משמע¹³ דלא אמר כלום דאפילו בשבועה אינו נאמן –
-And from the ברייתא** of ראה עבדו, which states **that לא אמר כלום, indicates that he is not believed even with a שבועה,** and according to the יש מפרשים that is true only if ראה, for otherwise he is believed בשבועה with a מיגו דנאנסו!
+**ועל פירוש זה¹¹ קשה לרבינו חננאל דמאי פריך לקמן מראה עבדו ביד אומן¹² –**
+**And the ר"ח has a difficulty with this פירוש** of the יש מפרשים, **for what does** אביי **challenge** רבה **later from** the case of **‘he saw his slave by an אומן’,** where אביי asks –
+**אי דאיכא עדים למה לי ראה לייתי עדים ולישקול –**
+**‘if there are עדים,** that the owner gave the עבד to the אומן, **why do we need ראה; let** the owner **bring these עדים and take** back his עבד, since according to רבה if there are עדים, the אומן is not believed, תוספות asks what is sאביי' question –
+**הא מהני ראה דאפילו בשבועה לא יהא נאמן דאין לו מיגו –**
+**ראה is effective, that the אומן will not be believed even with a שבועה, since he has no מיגו** of נאנסו, etc. –
+**דבלא ראה מהימן הוא בשבועה במיגו דנאנסו –**
+**For without ראה,** the אומן **is believed with a שבועה,** for he has the **מיגו of נאנסו!**
+**וברייתא משמע¹³ דלא אמר כלום דאפילו בשבועה אינו נאמן –**
+**And from the ברייתא** of ראה עבדו, which states **that לא אמר כלום, indicates that he is not believed even with a שבועה,** and according to the יש מפרשים that is true only if ראה, for otherwise he is believed בשבועה with a מיגו דנאנסו!
 In summation; the ר"ח asks, how can אביי ask on רבה, why does the ברייתא state ראה (if we are discussing that he gave over the עבד with עדים), since according to רבה, the עדים would be sufficient, but this is not so according to the י"מ, there is a difference whether it is ראה or not; by לא ראה, with עדים alone, the אומן would be believed בשבועה for he has a מיגו דנאנסו, however by ראה that מיגו no longer exists and the אומן is not believed at all (even with a שבועה) as it appears from the ברייתא which states לא אמר כלום, therefore it was necessary for the ברייתא to write ראה.
 The ר"ח disagrees with the י"מ and the ר"ת:¹⁴
 **ונראה לו לתרץ¹⁵ דהכא לא חשיב מיגו דטעמא דמאן דאמר דצריך להחזיר בעדים –**
-**And it appears to** the ר"ח **to explain that here** by רבה **it is not considered a** valid **מיגו** that he should be believed to claim החזרתי with a שבועה, **for the reason of the one who maintains that** המפקיד אצל חבירו בעדים **צריך להחזיר בעדים –
-משום דכיון דלא הימניה בשבועה כדאמר בשבועות¹⁶ (דף מא,ב ושם) –
-Is because that since he did not trust him** (even) **with a שבועה,¹⁷ as the** גמרא **states in** מסכת **שבועות –
-דהויא כאילו אמר ליה בהדיא אל תחזיר לי אלא בעדים¹⁸ –
-Therefore it is considered as if he told him explicitly, ‘do not return it to me, only with עדים’ –
-הלכך לא מהימן במיגו דאיהו דאפסיד אנפשיה¹⁹ –**
-**Therefore he is not believed with a מיגו because he caused the loss to himself –
-אבל התם בהמוכר²⁰ סבר דאין צריך להחזיר לו בעדים –
-However there in** פרק המוכר where there is a מיגו, they **maintain that אין צריך להחזיר לו בעדים –
-ולא חשיב כאילו אמר אל תחזירני אלא בעדים ולכך נאמן במיגו –
-So it is not considered as if he said ‘do not return it to me, only with עדים’, therefore he is believed with a מיגו.**
+**And it appears to** the ר"ח **to explain that here** by רבה **it is not considered a** valid **מיגו** that he should be believed to claim החזרתי with a שבועה, **for the reason of the one who maintains that** המפקיד אצל חבירו בעדים **צריך להחזיר בעדים –**
+**משום דכיון דלא הימניה בשבועה כדאמר בשבועות¹⁶ (דף מא,ב ושם) –**
+**Is because that since he did not trust him** (even) **with a שבועה,¹⁷ as the** גמרא **states in** מסכת **שבועות –**
+**דהויא כאילו אמר ליה בהדיא אל תחזיר לי אלא בעדים¹⁸ –**
+**Therefore it is considered as if he told him explicitly, ‘do not return it to me, only with עדים’ –**
+**הלכך לא מהימן במיגו דאיהו דאפסיד אנפשיה¹⁹ –**
+**Therefore he is not believed with a מיגו because he caused the loss to himself –**
+**אבל התם בהמוכר²⁰ סבר דאין צריך להחזיר לו בעדים –**
+**However there in** פרק המוכר where there is a מיגו, they **maintain that אין צריך להחזיר לו בעדים –**
+**ולא חשיב כאילו אמר אל תחזירני אלא בעדים ולכך נאמן במיגו –**
+**So it is not considered as if he said ‘do not return it to me, only with עדים’, therefore he is believed with a מיגו.**
 In summation, the ר"ח maintains that if the rule is המפקיד אצל חבירו בעדים צריך להחזיר לו בעדים, the שומר will not be believed with any claim (whether החזרתי or אתה מכרתו לי) with a מיגו of נאנסו, for the rule of צריך להחזירו בעדים is that it precludes any claim based on a מיגו, since איהו דאפסיד אנפשיה.
 תוספות disagrees with the ר"ח:
-**אבל אין נראה דאפילו מאן דאית ליה צריך להחזיר לו בעדים כי איכא מיגו מהימן –
-However it does not appear** that this is so; **for even** according to **the one who maintains צריך להחזיר לו בעדים,** nevertheless **when there is a מיגו** he is believed, even without עדים; not like the ר"ח –
-**דאי לאו הכי תקשי מאי פריך ליה אביי מההיא דראה עבדו ביד אומן –
-For if it were not so** (but rather a מיגו is ineffective if we maintain צריך להחזירו בעדים), **you have this difficulty; what did אביי challenge** רבה **from that** ברייתא of **ראה עבדו ביד אומן,** proving –
-**דסברא²¹ דאין צריך להחזיר לו בעדים –
-That** the ברייתא **maintains אין צריך להחזיר לו בעדים,** not like רבה; that is no challenge to רבה –
-**הא איכא תנא בשבועות²² דאית ליה המלוה את חבירו בעדים צריך להחזיר לו בעדים –
-Since there is a תנא in** מסכת **שבועות who maintains one who lends his friend with עדים, he is required to pay him back with עדים –
-ויסבור רבה כוותיה –**
+**אבל אין נראה דאפילו מאן דאית ליה צריך להחזיר לו בעדים כי איכא מיגו מהימן –**
+**However it does not appear** that this is so; **for even** according to **the one who maintains צריך להחזיר לו בעדים,** nevertheless **when there is a מיגו** he is believed, even without עדים; not like the ר"ח –
+**דאי לאו הכי תקשי מאי פריך ליה אביי מההיא דראה עבדו ביד אומן –**
+**For if it were not so** (but rather a מיגו is ineffective if we maintain צריך להחזירו בעדים), **you have this difficulty; what did אביי challenge** רבה **from that** ברייתא of **ראה עבדו ביד אומן,** proving –
+**דסברא²¹ דאין צריך להחזיר לו בעדים –**
+**That** the ברייתא **maintains אין צריך להחזיר לו בעדים,** not like רבה; that is no challenge to רבה –
+**הא איכא תנא בשבועות²² דאית ליה המלוה את חבירו בעדים צריך להחזיר לו בעדים –**
+**Since there is a תנא in** מסכת **שבועות who maintains one who lends his friend with עדים, he is required to pay him back with עדים –**
+**ויסבור רבה כוותיה –**
 **So רבה will maintain like that** תנא; what is sאביי' question?!
 **אלא משום דאפילו ההוא תנא דשבועות מודה בפקדון²³ דאיכא מיגו דנאנסו²⁴ –**
 **Rather** we must say that it is a valid question **because even that תנא in** מסכת **שבועות, agrees by a פקדון** that he is not required to return it בעדים, **since there is a מיגו of נאנסו** so therefore –
@@ -472,39 +472,39 @@ OVERVIEW
 The ברייתא teaches of a case where there is a dispute between the owner (בעה"ב) and the worker (the אומן) as to the price of the job done by the אומן, where the בעה"ב said it was one זוז and the אומן claims two. The ruling is if the אומן returned the repaired item to the בעה"ב and is claiming his pay within the proscribed time,¹ the אומן is believed and he swears that the fee is two זוזים and he collects it.²
 -------------------------------------
 תוספות asks:
-**ואם תאמר והא אמר בפרק המקבל (בבא מציעא דף קיב,ב ושם) אומן אומר שתים קצצת לי –
-And if you will say; but in פרק המקבל** the ברייתא **states** regarding a case **where the אומן claims, ‘you fixed** the price for **me** at **two’** זוזים –
-**והלה אומר לא קצצתי לך אלא אחת המוציא מחבירו עליו הראיה דקציצה מידע ידיע –
-And the** employer **claims, ‘I only fixed** the wages **for you at one’** זוז, the rule is **המע"ה,** and the אומן must prove his case; otherwise he receives only one, **for regarding the wage** the employer **certainly knows** what wage he agreed to.³ We have a contradictions between these two ברייתות; in our ברייתא the אומן is believed (נשבע ונוטל), and in ב"מ the בעה"ב is believed (המע"ה)!
+**ואם תאמר והא אמר בפרק המקבל (בבא מציעא דף קיב,ב ושם) אומן אומר שתים קצצת לי –**
+**And if you will say; but in פרק המקבל** the ברייתא **states** regarding a case **where the אומן claims, ‘you fixed** the price for **me** at **two’** זוזים –
+**והלה אומר לא קצצתי לך אלא אחת המוציא מחבירו עליו הראיה דקציצה מידע ידיע –**
+**And the** employer **claims, ‘I only fixed** the wages **for you at one’** זוז, the rule is **המע"ה,** and the אומן must prove his case; otherwise he receives only one, **for regarding the wage** the employer **certainly knows** what wage he agreed to.³ We have a contradictions between these two ברייתות; in our ברייתא the אומן is believed (נשבע ונוטל), and in ב"מ the בעה"ב is believed (המע"ה)!
 תוספות answers:
 **ובפרק⁴ כל הנשבעין (שבועות דף מו,א ושם) פריך ליה –**
 The גמרא **in פרק כל הנשבעין asks this** question regarding the contradiction between the two ברייתות –
-**ומשני דהך דהכא כרבי יהודה דקציצה נמי לא דכיר דטרוד הוא בפועליו –
-And answers that this** ברייתא **here** which believes the worker, **is according to ר"י** who maintains that the owner **does not even remember the** agreed upon **wage, since he is preoccupied with his workers,** and the ברייתא in ב"מ follows the opinion of the רבנן that קציצה מידע ידיע.
+**ומשני דהך דהכא כרבי יהודה דקציצה נמי לא דכיר דטרוד הוא בפועליו –**
+**And answers that this** ברייתא **here** which believes the worker, **is according to ר"י** who maintains that the owner **does not even remember the** agreed upon **wage, since he is preoccupied with his workers,** and the ברייתא in ב"מ follows the opinion of the רבנן that קציצה מידע ידיע.
 תוספות asks:
-**ואם תאמר אם כן לאחר זמנו נמי אמאי אמר המוציא מחבירו עליו הראיה –
-And if you will say; if** indeed it is **so,** that we are following the view of ר"י, so **even** if the worker is making his claim **after the** proscribed **time, why does** the ברייתא **rule** in this case that **המע"ה,** and the worker loses –
+**ואם תאמר אם כן לאחר זמנו נמי אמאי אמר המוציא מחבירו עליו הראיה –**
+**And if you will say; if** indeed it is **so,** that we are following the view of ר"י, so **even** if the worker is making his claim **after the** proscribed **time, why does** the ברייתא **rule** in this case that **המע"ה,** and the worker loses –
 **הוה לן למימר נשבע ונוטל –**
 The ברייתא **should have ruled** that the אומן **swears and takes** what he claims!
 תוספות explains the logic behind his question:
-**דמאי טעמא אמרינן בעלמא⁵ לאחר זמנו⁶ דאין נשבע ונוטל כדמפרש בריש כל הנשבעין⁷ –
-For what is the reason that we say elsewhere** regarding a dispute between the worker and the employer; if the worker made his claim that he was not paid, **after the time** (when he needs to be paid), the rule is that **he cannot swear** that he was not paid **and take** his wages (even though there is the סברא of בעה"ב טרוד בפועליו), **as** the גמרא **explains in the beginning of** פרק **כל הנשבעין –
-דחזקה דאין שכיר משהה שכרו ואין בעל הבית עובר בבל⁸ תלין⁹ –
-For there is a presumption that a hired** worker **will not wait** that long for his wages, **and the בעה"ב will not transgress** the prohibition of **בל תלין –
-והכא¹⁰ הרי שהה שכיר ובעל הבית עבר דמודה שקצץ לו אחת ועדיין חייב לו –
-However here** (where they are not disputing whether he was paid or not, rather the dispute is the amount of wages they agreed upon), so we see **that the worker tarried, and the owner transgresses** the לאו, **for he admits that he agreed to one** זוז, **and he still owes it¹¹ to him** (לאחר זמנו) –
+**דמאי טעמא אמרינן בעלמא⁵ לאחר זמנו⁶ דאין נשבע ונוטל כדמפרש בריש כל הנשבעין⁷ –**
+**For what is the reason that we say elsewhere** regarding a dispute between the worker and the employer; if the worker made his claim that he was not paid, **after the time** (when he needs to be paid), the rule is that **he cannot swear** that he was not paid **and take** his wages (even though there is the סברא of בעה"ב טרוד בפועליו), **as** the גמרא **explains in the beginning of** פרק **כל הנשבעין –**
+**דחזקה דאין שכיר משהה שכרו ואין בעל הבית עובר בבל⁸ תלין⁹ –**
+**For there is a presumption that a hired** worker **will not wait** that long for his wages, **and the בעה"ב will not transgress** the prohibition of **בל תלין –**
+**והכא¹⁰ הרי שהה שכיר ובעל הבית עבר דמודה שקצץ לו אחת ועדיין חייב לו –**
+**However here** (where they are not disputing whether he was paid or not, rather the dispute is the amount of wages they agreed upon), so we see **that the worker tarried, and the owner transgresses** the לאו, **for he admits that he agreed to one** זוז, **and he still owes it¹¹ to him** (לאחר זמנו) –
 תוספות anticipates a possible solution to his question:
-**וליכא למימר דמיירי כגון דאמר לא קצצתי לך אלא אחת ופרעתי לך¹² –
-And we cannot answer that we are discussing** a case **where for instance** the owner **claims, ‘I only made up** to pay **one** זוז, **and I paid you** the one זוז’ –
+**וליכא למימר דמיירי כגון דאמר לא קצצתי לך אלא אחת ופרעתי לך¹² –**
+**And we cannot answer that we are discussing** a case **where for instance** the owner **claims, ‘I only made up** to pay **one** זוז, **and I paid you** the one זוז’ –
 תוספות rejects this answer:
-**דאם כן בזמנו אמאי נשבע ונוטל הא כרבי יהודה מוקמי לה¹³ ואיהו בעי הודאה במקצת¹⁴ –
-For if** indeed it is **so** that the owner claims, ‘I owe you nothing’, **why** then is the rule that if the שכיר made his claim **בזמנו** that he is **נשבע ונוטל, for since we established this** ברייתא **according to ר"י,** but **he requires a partial admission** in order to rule נשבע ונוטל –
+**דאם כן בזמנו אמאי נשבע ונוטל הא כרבי יהודה מוקמי לה¹³ ואיהו בעי הודאה במקצת¹⁴ –**
+**For if** indeed it is **so** that the owner claims, ‘I owe you nothing’, **why** then is the rule that if the שכיר made his claim **בזמנו** that he is **נשבע ונוטל, for since we established this** ברייתא **according to ר"י,** but **he requires a partial admission** in order to rule נשבע ונוטל –
 תוספות anticipates another possible solution to his question:
-**ואין לתרץ נמי כגון שאומר אותה אחת שקצצתי לך ברשותך השהיתי דלא עבר בבל תלין¹⁵ –
-And we also cannot answer,** that we are discussing a case where **for instance** the בעה"ב **said, ‘this one** זוז **that I made up with you, I held it back with your permission’, so** the בעה"ב **did not** admit to **transgressing בל תלין –**
+**ואין לתרץ נמי כגון שאומר אותה אחת שקצצתי לך ברשותך השהיתי דלא עבר בבל תלין¹⁵ –**
+**And we also cannot answer,** that we are discussing a case where **for instance** the בעה"ב **said, ‘this one** זוז **that I made up with you, I held it back with your permission’, so** the בעה"ב **did not** admit to **transgressing בל תלין –**
 תוספות rejects this answer:
-**דמכל מקום חזקה דאין שכיר משהה שכרו ליכא¹⁶ דהרי שיהה אחת –
-But nevertheless the other חזקה,** against the שכיר, which is **that אין שכיר משהה, does not exist, for** we see that the שכיר **was משהה one** זוז –
+**דמכל מקום חזקה דאין שכיר משהה שכרו ליכא¹⁶ דהרי שיהה אחת –**
+**But nevertheless the other חזקה,** against the שכיר, which is **that אין שכיר משהה, does not exist, for** we see that the שכיר **was משהה one** זוז –
 תוספות rejects a possible response
 **ודוחק לומר דמאי דחזינן דשיהה שיהה¹⁷ ומאי דלא חזינן¹⁸ דלא שיהה לא שיהה:**
 **And it is unreasonable to assume that this which we saw that he tarried** (the one זוז), **he was משהה, however this which we did not see [know] that he tarried, he was not משהה;** this is a דוחק. Our תוספות does not answer the question, why is he not believed even לאחר זמנו.¹⁹
@@ -554,37 +554,37 @@ Overview¹
 רבא cited a ברייתא in support of רבה (against² אביי) that an אומן has a חזקה if there were no עדים when the item was given to him,³ even if ראה.⁴ The ברייתא rules that the אומן is believed in a case where there is a dispute between the אומן and the בעה"ב, what was the price they agreed upon for this job. רבא asked if there were עדים present when the בעה"ב gave the item to the אומן, we should ask the עדים what was the agrees upon price. This would indicate that there were no עדים at the transfer, and therefore the אומן is believed (even if ראה).
 -----------------------------
 תוספות explains the question of 'אי דאיכא עדים וכו':⁵
-**דודאי ידעי הקציצה⁶ דרגילות הוא⁷ –
-For** the עדים **certainly know the price for this is what is common –**
+**דודאי ידעי הקציצה⁶ דרגילות הוא⁷ –**
+**For** the עדים **certainly know the price for this is what is common –**
 תוספות asks:
-**תימה לרבינו יצחק דעדיפא מינה הוה ליה למיפרך⁸ –
-The ר"י is astounded!** רבא **should have asked even better –
-דאי איכא עדים וראה⁹ דאכתי לא מסיק אדעתיה לאוקמה בלא ראה¹⁰ –
-‘for if there are עדים** who witnessed the transaction **and** also **ראה’; (**תוספות explains why we assume that there were עדים and ראה) **for as of yet it did not enter our minds to establish** the ברייתא in a case of **לא ראה –
-אם כן אמאי מהימן אומן שהטלית¹¹ בידו¹² –
-‘If** indeed it is **so’** (that איכא עדים וראה) – the question should continue – ‘**why is the אומן believed when the garment is in his possession’ –
-והכי הוה ליה למימר בשלמא לרב' מוקי לה בדליכא עדים דמהימן לרבא¹³ במיגו¹⁴ –
-And this is what** רבא **should have said; it is understandable according to רבה, who will establish this** ברייתא **in** a case where **there are no עדים** by the transaction, in which case the אומן **is believed according to** (רבא) **[רבה] with a מיגו** of להד"ם (even if ראה) –
-**אלא לאביי¹⁵ במאי מוקי לה¹⁶ בין דאיכא עדים בין דליכא עדים לא מהימן במיגו –
-However according to אביי** (that it all depends on ראה), **how will he establish this** ברייתא, for **whether there are עדים and whether there are no עדים** to this transaction, the אומן **is not believed with a מיגו** of להד"ם, since it is ראה.
+**תימה לרבינו יצחק דעדיפא מינה הוה ליה למיפרך⁸ –**
+**The ר"י is astounded!** רבא **should have asked even better –**
+**דאי איכא עדים וראה⁹ דאכתי לא מסיק אדעתיה לאוקמה בלא ראה¹⁰ –**
+**‘for if there are עדים** who witnessed the transaction **and** also **ראה’; (**תוספות explains why we assume that there were עדים and ראה) **for as of yet it did not enter our minds to establish** the ברייתא in a case of **לא ראה –**
+**אם כן אמאי מהימן אומן שהטלית¹¹ בידו¹² –**
+**‘If** indeed it is **so’** (that איכא עדים וראה) – the question should continue – ‘**why is the אומן believed when the garment is in his possession’ –**
+**והכי הוה ליה למימר בשלמא לרב' מוקי לה בדליכא עדים דמהימן לרבא¹³ במיגו¹⁴ –**
+**And this is what** רבא **should have said; it is understandable according to רבה, who will establish this** ברייתא **in** a case where **there are no עדים** by the transaction, in which case the אומן **is believed according to** (רבא) **[רבה] with a מיגו** of להד"ם (even if ראה) –
+**אלא לאביי¹⁵ במאי מוקי לה¹⁶ בין דאיכא עדים בין דליכא עדים לא מהימן במיגו –**
+**However according to אביי** (that it all depends on ראה), **how will he establish this** ברייתא, for **whether there are עדים and whether there are no עדים** to this transaction, the אומן **is not believed with a מיגו** of להד"ם, since it is ראה.
 תוספות answers:
-**ויש לומר דהכי קאמר אי דאיכא עדים –
-And one can say; that this** indeed is **what** רבא **is saying; ‘if there are עדים’** for the transaction –
-**ואתא לאשמועינן דאף על גב דאיכא עדים אומן מהימן וכגון דלא ראה¹⁷ –
-So** the ברייתא **is coming to inform us that even though there are עדים,** nevertheless **the אומן is believed, and** this is in a case where **for instance it was לא ראה** (which would support the view of אביי); this cannot be, for as רבא continues –
-**ליחזי עדים מאי קאמרי –
-‘Let us see what** the עדים**say’;** why believe the אומן, when we can verify with עדים **–
-אלא לאו דליכא עדים דתו לא מצית לאוקומי בדלא ראה –
-‘Rather, is it not so; for there are no עדים’, so now you can no longer establish** the ברייתא **by לא ראה** (and no עדים) –
-**דאם כן מאי קא משמע לן פשיטא דכי ליכא עדים ולא ראה דמהימן¹⁸ ואין כאן שום חידוש –
-For if** indeed it is **so** (that ליכא עדים ולא ראה) **what is** the ברייתא **teaching us?! It is obvious that where ליכא עדים ולא ראה that** the אומן **is believed, and there is no novelty at all** in such a ruling –
-**אלא ודאי איירי בראה ואפילו הכי אומן מהימן¹⁹ –
-Rather** the ברייתא **is certainly discussing a case of ראה** (and ליכא עדים), **and nevertheless the אומן is מהימן;** proving רבה correct and disproving אביי –
+**ויש לומר דהכי קאמר אי דאיכא עדים –**
+**And one can say; that this** indeed is **what** רבא **is saying; ‘if there are עדים’** for the transaction –
+**ואתא לאשמועינן דאף על גב דאיכא עדים אומן מהימן וכגון דלא ראה¹⁷ –**
+**So** the ברייתא **is coming to inform us that even though there are עדים,** nevertheless **the אומן is believed, and** this is in a case where **for instance it was לא ראה** (which would support the view of אביי); this cannot be, for as רבא continues –
+**ליחזי עדים מאי קאמרי –**
+**‘Let us see what** the עדים**say’;** why believe the אומן, when we can verify with עדים **–**
+**אלא לאו דליכא עדים דתו לא מצית לאוקומי בדלא ראה –**
+**‘Rather, is it not so; for there are no עדים’, so now you can no longer establish** the ברייתא **by לא ראה** (and no עדים) –
+**דאם כן מאי קא משמע לן פשיטא דכי ליכא עדים ולא ראה דמהימן¹⁸ ואין כאן שום חידוש –**
+**For if** indeed it is **so** (that ליכא עדים ולא ראה) **what is** the ברייתא **teaching us?! It is obvious that where ליכא עדים ולא ראה that** the אומן **is believed, and there is no novelty at all** in such a ruling –
+**אלא ודאי איירי בראה ואפילו הכי אומן מהימן¹⁹ –**
+**Rather** the ברייתא **is certainly discussing a case of ראה** (and ליכא עדים), **and nevertheless the אומן is מהימן;** proving רבה correct and disproving אביי –
 תוספות continues with the explanation of the גמרא:²⁰
-**ומשני לעולם בדליכא עדים ולא ראה ולא תני לרישא לשום חידוש –
-And** the גמרא **answers** on behalf of אביי, **that** really **there are no עדים and it was לא ראה, and** indeed the ברייתא **did not teach us any חידוש in the רישא,** as רבא asked –
-**אלא משום סיפא דבעי לאשמועינן דינא בנתנה לו –
-Rather** the reason the ברייתא mentions the רישא, is **because he wanted to inform us the ruling in the סיפא** in the case where the אומן **gave back** the item **to** the בעה"ב (where there is the distinction between בזמנו and שלא בזמנו), therefore –
+**ומשני לעולם בדליכא עדים ולא ראה ולא תני לרישא לשום חידוש –**
+**And** the גמרא **answers** on behalf of אביי, **that** really **there are no עדים and it was לא ראה, and** indeed the ברייתא **did not teach us any חידוש in the רישא,** as רבא asked –
+**אלא משום סיפא דבעי לאשמועינן דינא בנתנה לו –**
+**Rather** the reason the ברייתא mentions the רישא, is **because he wanted to inform us the ruling in the סיפא** in the case where the אומן **gave back** the item **to** the בעה"ב (where there is the distinction between בזמנו and שלא בזמנו), therefore –
 **תנא נמי רישא כל זמן שהטלית ביד אומן אף על גב דפשיטא היא²¹ –**
 The ברייתא **also taught us the רישא** regarding the ruling that **as long as the garment is in the possession of the אומן,** he is believed, **even though this is obvious** since ליכא עדים ולא ראה.
 תוספות responds to an anticipated difficulty:
@@ -593,9 +593,9 @@ The ברייתא **also taught us the רישא** regarding the ruling that **as 
 **הוה ליה למיתני ראהו בידו אף על פי שהטלית ביד אומן²² –**
 The ברייתא **should have taught** a case where **it was seen in the** sאומן' **possession,** so **even though the טלית is in the sאומן' possession** the אומן is not believed –
 תוספות responds that this is not a difficulty:
-**דהא לא נחת תנא מידי בדינא דראה²³ –
-For the תנא is not interested in teaching us anything about the rules of ראה –
-ולהכי קתני נתנה לו והוא הדין דראה נמי כנתנה דמי²⁴ שהיה²⁵ צריך ליתנה לו על כרחו:**
+**דהא לא נחת תנא מידי בדינא דראה²³ –**
+**For the תנא is not interested in teaching us anything about the rules of ראה –**
+**ולהכי קתני נתנה לו והוא הדין דראה נמי כנתנה דמי²⁴ שהיה²⁵ צריך ליתנה לו על כרחו:**
 **So therefore** the ברייתא **taught נתנה לו** (which is what he wishes to teach us)**, and** it is self-understood that **the same ruling applies to ראה as well,** for ראה **is like נתנה,** for once it is ראה, the אומן **is required to return it to him** even **against his will.**
 
 SUMMARY
@@ -656,20 +656,20 @@ Overview¹
 רבא is attempting to prove that [the רישא of] the ברייתא is in a case of ליכא עדים.² Therefore the entire ברייתא is בדליכא עדים even the cases of נתנה לו. Our תוספות explains why there is no contradiction from another גמרא.
 -----------------------------
 תוספות asks:
-**הקשה רבינו יצחק בן מאיר דהיכי מצי לאורויי בדליכא עדים –
-The ריב"ם had a difficulty; for how is it possible to understand** the ברייתא **in a case of ליכא עדים** (and we say that by נתנה לו בזמנו the אומן is נשבע ונוטל) –
+**הקשה רבינו יצחק בן מאיר דהיכי מצי לאורויי בדליכא עדים –**
+**The ריב"ם had a difficulty; for how is it possible to understand** the ברייתא **in a case of ליכא עדים** (and we say that by נתנה לו בזמנו the אומן is נשבע ונוטל) –
 **אם כן אמאי בזמנו נשבע ונוטל הא אמרינן בריש כל הנשבעין (שבועות דף מה,ב ושם) –**
-For **if** indeed this is **so** (that it was given שלא בעדים), **why** is the ruling that if the אומן claimed his payment **בזמנו,** the אומן is **נשבע ונוטל, but** the גמרא **taught in the beginning of** פרק **כל הנשבעין –
-דאם שכרו שלא בעדים³ מתוך שיכול לומר לא שכרתיך מעולם –
-That if** the בעה"ב **hired** the אומן **without עדים,** the rule is **that since** the בעה"ב **can claim, ‘I never hired you’** so I do not owe you anything –
+For **if** indeed this is **so** (that it was given שלא בעדים), **why** is the ruling that if the אומן claimed his payment **בזמנו,** the אומן is **נשבע ונוטל, but** the גמרא **taught in the beginning of** פרק **כל הנשבעין –**
+**דאם שכרו שלא בעדים³ מתוך שיכול לומר לא שכרתיך מעולם –**
+**That if** the בעה"ב **hired** the אומן **without עדים,** the rule is **that since** the בעה"ב **can claim, ‘I never hired you’** so I do not owe you anything –
 **יכול לומר לו שכרתיך ונתתי לך שכרך⁴ –**
 The בעה"ב **can also tell** the אומן, ‘**I hired you and I paid you!**
 תוספות answers:
-**ואומר רבינו יצחק דלא קשה מידי דחדא דפלוגתא היא התם⁵ –
-And the ר"י says that there is no difficulty at all; firstly that this** ruling **is in dispute there** in שבועות where others (may) disagree –
-**ועוד דהכא⁶ ליכא האי מיגו כיון שמודה במקצת⁷ –
-And additionally here this מיגו** (of לא שכרתיך) **does not apply, since** the בעה"ב **admits partially –
-ואי אמר לא שכרתיך מעולם הוי כופר בכל וחזקה⁸ דאין אדם מעיז פניו בפני בעל חובו:**
+**ואומר רבינו יצחק דלא קשה מידי דחדא דפלוגתא היא התם⁵ –**
+**And the ר"י says that there is no difficulty at all; firstly that this** ruling **is in dispute there** in שבועות where others (may) disagree –
+**ועוד דהכא⁶ ליכא האי מיגו כיון שמודה במקצת⁷ –**
+**And additionally here this מיגו** (of לא שכרתיך) **does not apply, since** the בעה"ב **admits partially –**
+**ואי אמר לא שכרתיך מעולם הוי כופר בכל וחזקה⁸ דאין אדם מעיז פניו בפני בעל חובו:**
 **And if the** בעה"ב **would claim, ‘I never hired you’, he would be considered a כופר הכל (a complete denier), and there is the חזקה (presumption) that a person is not brazen** (enough to deny completely) **in the presence of his creditor.**
 
 SUMMARY
@@ -705,15 +705,15 @@ footnotes:
 OVERVIEW
 The גמרא is attempting to ascertain under which circumstances does the משנה rule that an אומן has no חזקה, however a non-אומן, has a חזקה. It cannot be in a case where there were witnesses who saw that the item was transferred to the recipient (with the intention of returning it to the owner), for in that case why does the ‘other’ (non-אומן) have a חזקה. Our תוספות further clarifies this case.
 -------------------------
-**ונראה דבראה¹ מיירי דאי בלא ראה אומן נמי יש לו חזקה –
-And it appears** to תוספות that this case of איכא עדים which the גמרא rejects (as the case where אומן אין לו חזקה, but אחר יש לו חזקה) **is in a situation of ראה, for if** it is in a situation where **לא ראה, so an אומן would also have a חזקה** and be believed with a –
-**מיגו דאי בעי אמר החזרתיו לך דאין צריך להחזיר לו בעדים² אלא ודאי בראה מיירי –
-מיגו that he could have claimed, ‘I returned it to you’, for it is not necessary to return** the item **in** the presence **of עדים, so certainly it is a case of ראה –
-אם כן אחר אמאי יש לו חזקה כיון דאיכא עדים דבתורת פקדון בא לידו –
-So therefore** the גמרא asks (if there are עדים [and ראה]) **why would another** (a non-אומן) **have a חזקה, since there are עדים that it come into his possession as a פקדון** (so he cannot claim that he bought it from him initially) –
-**ולא מצי למיטען נמי החזרתי לך שהרי ראה –
-And** the אחר **also cannot claim, ‘I returned it to you’, since it is ראה.** Therefore concludes the גמרא it must be in a case where ליכא עדים וראה where an אומן אין לו חזקה, however אחר יש לו חזקה.**
-ופירוש רבינו תם³ נראה לרבינו יצחק מאד רחוק על כן לא כתבתיו:**
+**ונראה דבראה¹ מיירי דאי בלא ראה אומן נמי יש לו חזקה –**
+**And it appears** to תוספות that this case of איכא עדים which the גמרא rejects (as the case where אומן אין לו חזקה, but אחר יש לו חזקה) **is in a situation of ראה, for if** it is in a situation where **לא ראה, so an אומן would also have a חזקה** and be believed with a –
+**מיגו דאי בעי אמר החזרתיו לך דאין צריך להחזיר לו בעדים² אלא ודאי בראה מיירי –**
+**מיגו that he could have claimed, ‘I returned it to you’, for it is not necessary to return** the item **in** the presence **of עדים, so certainly it is a case of ראה –**
+**אם כן אחר אמאי יש לו חזקה כיון דאיכא עדים דבתורת פקדון בא לידו –**
+**So therefore** the גמרא asks (if there are עדים [and ראה]) **why would another** (a non-אומן) **have a חזקה, since there are עדים that it come into his possession as a פקדון** (so he cannot claim that he bought it from him initially) –
+**ולא מצי למיטען נמי החזרתי לך שהרי ראה –**
+**And** the אחר **also cannot claim, ‘I returned it to you’, since it is ראה.** Therefore concludes the גמרא it must be in a case where ליכא עדים וראה where an אומן אין לו חזקה, however אחר יש לו חזקה.
+**ופירוש רבינו תם³ נראה לרבינו יצחק מאד רחוק על כן לא כתבתיו:**
 **And it appears to the ר"י that the sר"ת' explanation is very far-fetched, so therefore** תוספות **did not write** the פר"ת.
 
 SUMMARY
@@ -739,23 +739,23 @@ footnotes:
 וכי אין אדם עשוי לומר לאומן מכור לי טליתי. וטעה אומן ומכר את של זה שהיה סבור למכור את של חבירו ונתן לו את של חבירו תחתיו אבל אם לא היה עשוי לומר לאומן למכור לא היה מותר מחמת שטעה אומן ונתן את שלו לחבירו דהוי כנתחלפו לו בבית האבל או בבית המשתה וסופו שיחזיר חבירו את שלו לאומן ויחזור ויתבע ממנו טליתו:
 
 
-**וכי אין אדם עשוי לומר לאומן מכור לי טליתי—And is it then so
-that it is unusual to tell a craftsman, ‘sell my garment for me’**
+**וכי אין אדם עשוי לומר לאומן מכור לי טליתי—And is it then so**
+**that it is unusual to tell a craftsman, ‘sell my garment for me’**
 
 OVERVIEW
-The ברייתא rules that if ראובן gave his טלית to an אומן (for repair) and the אומן returned to ראובן the טלית of שמעון, he may use the טלית until his טלית is returned to him. However if ראובן took sשמעון' *Talis*by mistake in the בית האבל, he may not use it. רב חייא explained the reason he may use it when the אומן mixed them up is because it often happens that someone tells the אומן that he should sell his garment on his behalf. תוספות clarifies this explanation.
+The ברייתא rules that if ראובן gave his טלית to an אומן (for repair) and the אומן returned to ראובן the טלית of שמעון, he may use the טלית until his טלית is returned to him. However if ראובן took sשמעון' *Talis* by mistake in the בית האבל, he may not use it. רב חייא explained the reason he may use it when the אומן mixed them up is because it often happens that someone tells the אומן that he should sell his garment on his behalf. תוספות clarifies this explanation.
 ----------------------------------
-**וטעה אומן ומכר את של זה –
-And the אומן made a mistake and sold** the טלית of ראובן (who gave it to him to repair), instead of selling the טלית of שמעון (who asked him to sell it for him) –
+**וטעה אומן ומכר את של זה –**
+**And the אומן made a mistake and sold** the טלית of ראובן (who gave it to him to repair), instead of selling the טלית of שמעון (who asked him to sell it for him) –
 **שהיה סבור למכור את של חבירו ונתן לו את של חבירו תחתיו¹ –**
 **For** the אומן **was planning on selling** sשמעון' garment **and instead he gave** the buyer sראובן' garment –
-**אבל אם לא היה עשוי לומר לאומן למכור –
-However if it were not customary to ask the אומן to sell** on your behalf –
-**לא היה מותר מחמת שטעה אומן ונתן את שלו לחבירו² –
-It would not be permitted** for ראובן to use sשמעון' garment **because the אומן made a mistake and gave** sראובן' garment **to** שמעון (and sשמעון' garment to ראובן) –
-**דהוי כנתחלפו לו בבית האבל או בבית המשתה –
-For** then it is **like** the case where his garments **got mixed up in a mourner’s house or at a party house –
-וסופו שיחזיר חבירו את שלו לאומן ויחזור ויתבע³ ממנו טליתו:**
+**אבל אם לא היה עשוי לומר לאומן למכור –**
+**However if it were not customary to ask the אומן to sell** on your behalf –
+**לא היה מותר מחמת שטעה אומן ונתן את שלו לחבירו² –**
+**It would not be permitted** for ראובן to use sשמעון' garment **because the אומן made a mistake and gave** sראובן' garment **to** שמעון (and sשמעון' garment to ראובן) –
+**דהוי כנתחלפו לו בבית האבל או בבית המשתה –**
+**For** then it is **like** the case where his garments **got mixed up in a mourner’s house or at a party house –**
+**וסופו שיחזיר חבירו את שלו לאומן ויחזור ויתבע³ ממנו טליתו:**
 **Where eventually** שמעון **will return** sראובן' garment **to the אומן and will come back and demand from** the אומן **his** (sשמעון') garment.
 
 SUMMARY
@@ -788,8 +788,8 @@ footnotes:
 OVERVIEW
 The גמרא relates about the swindlers of פומבדיתא, that when a customer would approach a tailor and ask him for his garment, the tailor would respond להד"ם. The customer would say, ‘but I have witnesses who saw it by you’, the אומן would respond, ‘that is a different garment’. The אומן would not be willing to present the customer the garment in question for identification. The difficulty with this story is if the עדים positively identified the garment as belonging to the owner, how can the אומן be allowed to retain the garment; there are עדים?!
 --------------------------------
-**פירוש¹ טלית שהיו בו סימנים כעין שלי –
-The explanation** of the customer’s statement, הא אית לי סהדי דחזיוה גבך, is that the עדים saw **a garment that had identifying** marks **similar to my** garment –
+**פירוש¹ טלית שהיו בו סימנים כעין שלי –**
+**The explanation** of the customer’s statement, הא אית לי סהדי דחזיוה גבך, is that the עדים saw **a garment that had identifying** marks **similar to my** garment –
 **ולא שהיה להם טביעות עין² שהיו מכירים³ שהיא שלו:**
 **However,** the עדים **did not have a טביעות עין that they were able to recognize** positively **that it belongs to him**
 
@@ -824,30 +824,30 @@ Overview¹
 **דלא משוי ראה מאי טעמא דראה תניא² –**
 The אומן responded properly so **that he did not make** this a situation of **ראה; what is the reason** that he was שפיר, **because the ברייתא states ראה –**
 תוספת asks:
-**תימה לרבינו שמשון בן אברהם דמאי בעי למימר –
-The רשב"א is astounded, for what did** רבא **mean to say** when he said that the אומן was שפיר קאמר ליה; which statement of the אומן was רבא referring to –
-**אי בעי למימר שפיר קאמר דלא משוי ליה ראה דלא בעי לאפוקי דנחזייה³ –
-If** רבא **meant to say** that the אומן **responded properly in order not to make it** a case of **ראה**, **by not agreeing to bring it out so it could be seen;** if indeed this is what רבא was referring to **–
-דמה צריך למימר עלה ראה תניא⁴ –
-So why was it necessary** for רבא **to comment on this** statement of the אומן that he is correct since **ראה תניא;** it is not necessary to use this proof and comment –
-**פשיטא דאי מפיק ליה ויכירוה שהיא שלו דחייב להחזיר –
-It is obvious** that the אומן was ‘smart’ in not willing to show the item, **for if he would bring it out and** the עדים **would recognize that it belongs to the customer, that the** אומן **would be obligated to return it** to the customer –
-**שהרי כפר ואמר לא היו דברים מעולם⁵ –
-Since** the אומן **denied** having the item **and he claimed להד"ם,** so he is completely refuted by the עדים!
+**תימה לרבינו שמשון בן אברהם דמאי בעי למימר –**
+**The רשב"א is astounded, for what did** רבא **mean to say** when he said that the אומן was שפיר קאמר ליה; which statement of the אומן was רבא referring to –
+**אי בעי למימר שפיר קאמר דלא משוי ליה ראה דלא בעי לאפוקי דנחזייה³ –**
+**If** רבא **meant to say** that the אומן **responded properly in order not to make it** a case of **ראה**, **by not agreeing to bring it out so it could be seen;** if indeed this is what רבא was referring to **–**
+**דמה צריך למימר עלה ראה תניא⁴ –**
+**So why was it necessary** for רבא **to comment on this** statement of the אומן that he is correct since **ראה תניא;** it is not necessary to use this proof and comment –
+**פשיטא דאי מפיק ליה ויכירוה שהיא שלו דחייב להחזיר –**
+**It is obvious** that the אומן was ‘smart’ in not willing to show the item, **for if he would bring it out and** the עדים **would recognize that it belongs to the customer, that the** אומן **would be obligated to return it** to the customer –
+**שהרי כפר ואמר לא היו דברים מעולם⁵ –**
+**Since** the אומן **denied** having the item **and he claimed להד"ם,** so he is completely refuted by the עדים!
 תוספות offers his explanation:
-**ונראה לו לפרש הכי שפיר קאמר כלומר שטוען טענה זו לא היו דברים מעולם –
-And the** רשב"א **prefers to explain it thus;** רבא said that the craftsman **'שפיר קאמר', referring to his** original **response where he claimed להד"ם –
-דעל ידי כך לא משוי ליה ראה הואיל ולעדים לא היה בה טביעות עין ויכול לומר אחר היה –
-So that through this** claim of להד"ם, **he did not allow this** case to be considered **ראה,⁶ since the עדים did not** fully **recognize** the item, **so he could then claim, ‘it was another** garment; this is only because he initially claimed להד"ם –
-**אבל אי הוה טעין לקוח הוא בידי לא היה נאמן –
-However if he would have claimed** initially, **‘I bought it’, he would not be believed –
-דאין לו עוד מיגו דאי בעי אמר החזרתיו לך או לא היו דברים מעולם דירא לומר כן⁷ –
-For he no longer has the מיגו that he could have said, ‘I returned it to you’, or** he could have said **להד"ם,** these מיגו are no longer an option for him, **since he is afraid to make** any of **these** two מיגו claims; the reason he is afraid, is –
-**הואיל ויש עדים שראו טלית כאותו שהוא שלו בידו⁸ –
-Since there are witnesses who saw a טלית, in his possession similar to the** customer’s טלית –
-**והשתא אתי שפיר דקאמר מאי טעמא ראה⁹ תניא –
-And now it is properly understood** this which רבא **said, ‘what is the reason** why שפיר קאמר, it is because **ראה תניא –
-כלומר אף על פי שאינה ראיה גמורה של טביעות עין אלא שהיו בה סימנין כמו שלו –**
+**ונראה לו לפרש הכי שפיר קאמר כלומר שטוען טענה זו לא היו דברים מעולם –**
+**And the** רשב"א **prefers to explain it thus;** רבא said that the craftsman **'שפיר קאמר', referring to his** original **response where he claimed להד"ם –**
+**דעל ידי כך לא משוי ליה ראה הואיל ולעדים לא היה בה טביעות עין ויכול לומר אחר היה –**
+**So that through this** claim of להד"ם, **he did not allow this** case to be considered **ראה,⁶ since the עדים did not** fully **recognize** the item, **so he could then claim, ‘it was another** garment; this is only because he initially claimed להד"ם –
+**אבל אי הוה טעין לקוח הוא בידי לא היה נאמן –**
+**However if he would have claimed** initially, **‘I bought it’, he would not be believed –**
+**דאין לו עוד מיגו דאי בעי אמר החזרתיו לך או לא היו דברים מעולם דירא לומר כן⁷ –**
+**For he no longer has the מיגו that he could have said, ‘I returned it to you’, or** he could have said **להד"ם,** these מיגו are no longer an option for him, **since he is afraid to make** any of **these** two מיגו claims; the reason he is afraid, is –
+**הואיל ויש עדים שראו טלית כאותו שהוא שלו בידו⁸ –**
+**Since there are witnesses who saw a טלית, in his possession similar to the** customer’s טלית –
+**והשתא אתי שפיר דקאמר מאי טעמא ראה⁹ תניא –**
+**And now it is properly understood** this which רבא **said, ‘what is the reason** why שפיר קאמר, it is because **ראה תניא –**
+**כלומר אף על פי שאינה ראיה גמורה של טביעות עין אלא שהיו בה סימנין כמו שלו –**
 The word ראה in the ברייתא **means, even though it is not a perfect seeing of a טביעות עין, but rather it had signs similar to his** garment; that is also considered ראה –
 **דראה דקתני בברייתא משמע ליה בכל ענין ראיה (גמורה) אינו נאמן לומר לקוח הוא בידי:**
 **For it seems to** רבא **that the ראה in the ברייתא** means that by **any type of ראה the** אומן **is not believed to claim, ‘I bought it’.¹⁰**
@@ -891,39 +891,39 @@ footnotes:
 OVERVIEW
 Our תוספות discusses who is רב נחמן; mentioned many times in ש"ס
 ----------------------------------
-**רב נחמן סתם שבכל גמרא הוא רב נחמן בר יעקב –
-In the entire גמרא** when **ר"נ** is mentioned **סתם** (without a father’s name), **it is ר"נ בר יעקב** (not רב נחמן בר יצחק) –
+**רב נחמן סתם שבכל גמרא הוא רב נחמן בר יעקב –**
+**In the entire גמרא** when **ר"נ** is mentioned **סתם** (without a father’s name), **it is ר"נ בר יעקב** (not רב נחמן בר יצחק) –
 תוספות proves this:
-**תדע דבכל הגמרא לא תמצא רב נחמן בר יעקב נזכר שמו ושם אביו –
-You know** that this is so, **for in the entire גמרא you will not find** regarding **ר"נ בר יעקב** that **his name and his father’s name are mentioned –
-אלא אם כן יש רב נחמן אחר אצלו כי הכא¹ –
-Unless there is another ר"נ** mentioned **nearby, like here** where רנב"ח is mentioned together with ר"נ בר יעקב –
+**תדע דבכל הגמרא לא תמצא רב נחמן בר יעקב נזכר שמו ושם אביו –**
+**You know** that this is so, **for in the entire גמרא you will not find** regarding **ר"נ בר יעקב** that **his name and his father’s name are mentioned –**
+**אלא אם כן יש רב נחמן אחר אצלו כי הכא¹ –**
+**Unless there is another ר"נ** mentioned **nearby, like here** where רנב"ח is mentioned together with ר"נ בר יעקב –
 An additional proof:
-**ובירושלמי פליגי בכל מקום רב נחמן בר יעקב² ורב ששת –
-And in** the תלמוד **ירושלמי it is ר"נ בר יעקב and רב ששת who are always arguing –
-משמע דהוא רב נחמן סתם דהוא בר פלוגתיה דרב ששת בגמרא שלנו³ –
-Indicating that** רנב"י is **ר"נ סתם** for ר"נ **is the** usual **opponent of ר"ש in our** תלמוד בבלי –
+**ובירושלמי פליגי בכל מקום רב נחמן בר יעקב² ורב ששת –**
+**And in** the תלמוד **ירושלמי it is ר"נ בר יעקב and רב ששת who are always arguing –**
+**משמע דהוא רב נחמן סתם דהוא בר פלוגתיה דרב ששת בגמרא שלנו³ –**
+**Indicating that** רנב"י is **ר"נ סתם** for ר"נ **is the** usual **opponent of ר"ש in our** תלמוד בבלי –
 תוספות negates פרש"י:
-**ולא כמו שמשמע מתוך פירוש הקונטרס בסוף פרק כל הגט (גיטין דף לא,ב ושם דיבור המתחיל אנא) –
-And it is not as it seems from פרש"י in the end of פרק כל הגט –
-דרב נחמן בר יצחק הוה חתניה דבי נשיאה –
-That ר"נ בר יצחק was the son-in-law of the נשיא** (the ריש גלותא) –
-**דהיינו רב נחמן סתם כדמוכח בהעור והרוטב (חולין דף קכד,א) –
-For** the חתניה דבי נשיאה **was ר"נ סתם as is evident⁴ in⁵** פרק **העור והרוטב –**
+**ולא כמו שמשמע מתוך פירוש הקונטרס בסוף פרק כל הגט (גיטין דף לא,ב ושם דיבור המתחיל אנא) –**
+**And it is not as it seems from פרש"י in the end of פרק כל הגט –**
+**דרב נחמן בר יצחק הוה חתניה דבי נשיאה –**
+**That ר"נ בר יצחק was the son-in-law of the נשיא** (the ריש גלותא) –
+**דהיינו רב נחמן סתם כדמוכח בהעור והרוטב (חולין דף קכד,א) –**
+**For** the חתניה דבי נשיאה **was ר"נ סתם as is evident⁴ in⁵** פרק **העור והרוטב –**
 תוספות offers additional proof the ר"נ סתם is ר"נ בר יעקב:
-**ועוד דאמרינן בהשולח (גיטין דף לט,ב) אמר רב נחמן בר יצחק אנא אמינא [אין] הלכה –
-And additionally the** גמרא **states in** פרק **השולח** that **ר"נ בר יצחק stated, ‘I said the הלכה is not** like ר' שמעון –
-**ורבנן דאתו ממחוזא אמרי משמיה דרב נחמן הלכה –
-And the רבנן who came from מחוזא said in the name of ר"נ, the הלכה** is like ר"ש’ –
-**אלמא רב נחמן סתם לאו היינו רב נחמן בר יצחק –
-It is evident that ר"נ סתם is not the same as ר"נ בר יצחק –
-ובפרק מי שהוציאוהו (עירובין דף מג,ב ושם דיבור המתחיל יתיב) אמר –**
-**And** the גמרא **states in פרק מי שהוציאוהו –
-יתיב רב נחמן בר יצחק אחורי דרבא ויתיב רבא קמיה דרב נחמן –
-ר"נ בר יצחק was sitting behind רבא, and רבא was sitting in front of ר"נ;** this again proves that ר"נ בר יצחק is not ר"נ סתם –
-**וכן בכמה מקומות אמר רבא אמר רב נחמן –
-And similarly in many places** it says in the גמרא that **אמר רבא אמר ר"נ –
-ורב נחמן בר יצחק הוה תלמידיה דרבא⁶ כדמשמע⁷ בלא יחפור (לעיל דף כב,א) ואין להאריך :**
+**ועוד דאמרינן בהשולח (גיטין דף לט,ב) אמר רב נחמן בר יצחק אנא אמינא [אין] הלכה –**
+**And additionally the** גמרא **states in** פרק **השולח** that **ר"נ בר יצחק stated, ‘I said the הלכה is not** like ר' שמעון –
+**ורבנן דאתו ממחוזא אמרי משמיה דרב נחמן הלכה –**
+**And the רבנן who came from מחוזא said in the name of ר"נ, the הלכה** is like ר"ש’ –
+**אלמא רב נחמן סתם לאו היינו רב נחמן בר יצחק –**
+**It is evident that ר"נ סתם is not the same as ר"נ בר יצחק –**
+**ובפרק מי שהוציאוהו (עירובין דף מג,ב ושם דיבור המתחיל יתיב) אמר –**
+**And** the גמרא **states in פרק מי שהוציאוהו –**
+**יתיב רב נחמן בר יצחק אחורי דרבא ויתיב רבא קמיה דרב נחמן –**
+**ר"נ בר יצחק was sitting behind רבא, and רבא was sitting in front of ר"נ;** this again proves that ר"נ בר יצחק is not ר"נ סתם –
+**וכן בכמה מקומות אמר רבא אמר רב נחמן –**
+**And similarly in many places** it says in the גמרא that **אמר רבא אמר ר"נ –**
+**ורב נחמן בר יצחק הוה תלמידיה דרבא⁶ כדמשמע⁷ בלא יחפור (לעיל דף כב,א) ואין להאריך :**
 **But ר"נ בר יצחק was a student of רבא, as it seems in פרק לא יחפור, and there is no** need **to elaborate** further on this matter –
 
 SUMMARY
@@ -961,10 +961,10 @@ The גמרא reconciled two contradictory statements whether an אריס (sharec
 -------------------------------
 **לא יעיד דנוגע בעדות¹ הוא לפי שהיה נותן לו למחצה לשליש ולרביע² –**
 An אריס **cannot testify** that the land belongs to the owner (his employer), where there is fruit (produce) on the land, for **he has a vested** interest **in his testimony, since the owner would give him a half, a third, or a quarter** of the produce –
-**ואם יזכה המערער הרי שלא ברשותו³ ירד וידו על התחתונה⁴ –
-However if the מערער** (the one who is contesting the ownership of the field) **will win** the case, the אריס will not get paid that amount, **for** it is a case **where** the אריס **entered the property** to improve it **without permission** (from the real owner [the מערער]) so the rule is **he has the ‘underhand’** (which is much less than למחצה לשליש ולרביע –
+**ואם יזכה המערער הרי שלא ברשותו³ ירד וידו על התחתונה⁴ –**
+**However if the מערער** (the one who is contesting the ownership of the field) **will win** the case, the אריס will not get paid that amount, **for** it is a case **where** the אריס **entered the property** to improve it **without permission** (from the real owner [the מערער]) so the rule is **he has the ‘underhand’** (which is much less than למחצה לשליש ולרביע –
 **אבל לית ליה פירא בארעא לא חייש אם יסלקוהו דכמה שדות ימצא באריסות:**
-**However if there is no produce on the land,** the אריס may testify on behalf of his employer, even though he may lose his job if the מערער wins the case, nevertheless **he is not concerned** that **perhaps** the מערער **will remove him** from his job, **for the** אריס **can find** **many fields, which to sharecrop.**
+**However if there is no produce on the land,** the אריס may testify on behalf of his employer, even though he may lose his job if the מערער wins the case, nevertheless **he is not concerned** that **perhaps** the מערער **will remove him** from his job, **for the** אריס **can find many fields, which to sharecrop.**
 
 SUMMARY
 The מערער will pay the אריס much less than the owner. There is no shortage of אריסות opportunities.
@@ -997,66 +997,66 @@ footnotes:
 OVERVIEW
 The ברייתא states that if ראובן (seller) sold one field to לוי (the לוקח ראשון) and then ראובן sold another field to יהודה (the לוקח שני), the rule is that if שמעון (the מערער) comes and contests the ownership of sיהודה' field (which he bought from ראובן), the לוקח ראשון (לוי) may testify on behalf of the לוקח שני (which is יהודה), provided that either ראובן or יהודה have another field; otherwise, לוי may not testify for יהודה. There is a dispute between the רשב"ם and תוספות how to explain this ברייתא.
 --------------------------------
-**פירש הקונטרס² משום דחייש שמא יבא בעל חובו ויטרוף ממנו –
-The רשב"ם explained** the reason the לוקח ראשון cannot testify for the לוקח שני, if לית ליה ארעא אחריתי is because לוי is biased and wants the property to remain by יהודה (the לוקח שני), **since** לוי (the לוקח ראשון) **is concerned perhaps** sראובן' **creditor (**שמעון) **will come and collect from** לוי –
-**ולא יהא לו ממה לגבות מן המוכר³ –
-And** לוי **will not have from what to be compensated from the seller** (ראובן).
+**פירש הקונטרס² משום דחייש שמא יבא בעל חובו ויטרוף ממנו –**
+**The רשב"ם explained** the reason the לוקח ראשון cannot testify for the לוקח שני, if לית ליה ארעא אחריתי is because לוי is biased and wants the property to remain by יהודה (the לוקח שני), **since** לוי (the לוקח ראשון) **is concerned perhaps** sראובן' **creditor (**שמעון) **will come and collect from** לוי –
+**ולא יהא לו ממה לגבות מן המוכר³ –**
+**And** לוי **will not have from what to be compensated from the seller** (ראובן).
 תוספות asks on the פרשב"ם:
-**וקשה לרבינו יצחק דאם כן אפילו אית ליה ארעא אחריתי⁴ נמי –
-And the ר"י has a difficulty** with the פי' רשב"ם, **for if** it is indeed **so** that the לוקח ראשון is concerned that the seller (ראובן owes money), so **even if אית ליה ארעא אחריתי,** the לוקח ראשון should **also** not be allowed to testify –
-**דכי היכי דחייש לבעל חוב קטן –
-For just as** לוי **is concerned for a limited creditor** (of $100, the value of one field) –
-**הכי נמי ניחוש לבעל חוב גדול שיהא חובו כנגד שני קרקעות⁵ –
-He should be just as concerned for a major creditor that the loan** to ראובן **is equal** to the value of **both fields –**
+**וקשה לרבינו יצחק דאם כן אפילו אית ליה ארעא אחריתי⁴ נמי –**
+**And the ר"י has a difficulty** with the פי' רשב"ם, **for if** it is indeed **so** that the לוקח ראשון is concerned that the seller (ראובן owes money), so **even if אית ליה ארעא אחריתי,** the לוקח ראשון should **also** not be allowed to testify –
+**דכי היכי דחייש לבעל חוב קטן –**
+**For just as** לוי **is concerned for a limited creditor** (of $100, the value of one field) –
+**הכי נמי ניחוש לבעל חוב גדול שיהא חובו כנגד שני קרקעות⁵ –**
+**He should be just as concerned for a major creditor that the loan** to ראובן **is equal** to the value of **both fields –**
 תוספות responds to an anticipated difficulty:⁶
-**אלא נראה לרבינו יצחק דאף על גב דלעיל (דף מד,א) גבי מוכר שדה שלא באחריות –
-Rather it appears to the ר"י** that generally the לוקח is not concerned for a בע"ח, **for even though previously regarding** a case where **one sold a field** (even) **without a guarantee –
-אמרינן שאין מעיד לו עליה מפני שמעמידה בפני בעל חובו –
-We say that** the seller **cannot testify on behalf** of the buyer against a contester, **because the** seller want this field to remain by the buyer (instead of by the מערער), **so his creditor can collect from it;** we see that we are concerned for a בע"ח!
+**אלא נראה לרבינו יצחק דאף על גב דלעיל (דף מד,א) גבי מוכר שדה שלא באחריות –**
+**Rather it appears to the ר"י** that generally the לוקח is not concerned for a בע"ח, **for even though previously regarding** a case where **one sold a field** (even) **without a guarantee –**
+**אמרינן שאין מעיד לו עליה מפני שמעמידה בפני בעל חובו –**
+**We say that** the seller **cannot testify on behalf** of the buyer against a contester, **because the** seller want this field to remain by the buyer (instead of by the מערער), **so his creditor can collect from it;** we see that we are concerned for a בע"ח!
 תוספות responds:
-**התם ודאי חיישינן לבעל חוב לפי שאדם יודע אם יש לו בעלי חובים אם לאו –
-There we are certainly suspect that there is a בע"ח, since a person** (the seller, whom we are discussing) **knows if he has creditors or not –
-וכשאנו רואים שבא להעיד אנו חוששים שלכך מעיד לפי שרוצה להעמידה בפני בעל חובו –
-And so when we see** the seller **coming to testify** on behalf of the buyer, **we suspect that the reason he is testifying, is because he want to be מעמידה בפני בע"ח –
-והתם אפילו אית ליה ארעא אחריתי לא יעיד דחיישינן שמא יש לו בעל חוב גדול⁷ –**
+**התם ודאי חיישינן לבעל חוב לפי שאדם יודע אם יש לו בעלי חובים אם לאו –**
+**There we are certainly suspect that there is a בע"ח, since a person** (the seller, whom we are discussing) **knows if he has creditors or not –**
+**וכשאנו רואים שבא להעיד אנו חוששים שלכך מעיד לפי שרוצה להעמידה בפני בעל חובו –**
+**And so when we see** the seller **coming to testify** on behalf of the buyer, **we suspect that the reason he is testifying, is because he want to be מעמידה בפני בע"ח –**
+**והתם אפילו אית ליה ארעא אחריתי לא יעיד דחיישינן שמא יש לו בעל חוב גדול⁷ –**
 **And** indeed **there, even if** the seller **has other lands, he may not testify, because we are concerned that perhaps he has a major creditor** for which he will need all the lands (his own and that which he sold) to satisfy the loan –
 תוספות supports his view that if there is a concern for a בע"ח, it applies even if אית ליה ארעא אחריתי:
-**וכן אומר רבינו שמשון בן אברהם דמשמע לעיל⁸ כי פריך –
-And the רשב"א says similarly that** this is **indicated previously when** the גמרא **asks –
-וכי קנו מידו מאי הוי הרי מעמידה בפני בעל חובו⁹ –
-‘and even he made a קנין** that he is transferring the field to his partner, **what of it, but** there is still the issue of **מעמידה בפני בע"ח’ –
-ולא משני כגון דאית ליה ארעא אחריתי –
-And** the גמרא **does not answer, ‘for instance that** the granting שותף, **has other land** from where his בע"ח can collect from. The reason is that whenever we are concerned for a בע"ח, there is no limit, for we cannot know how much is owed –
+**וכן אומר רבינו שמשון בן אברהם דמשמע לעיל⁸ כי פריך –**
+**And the רשב"א says similarly that** this is **indicated previously when** the גמרא **asks –**
+**וכי קנו מידו מאי הוי הרי מעמידה בפני בעל חובו⁹ –**
+**‘and even he made a קנין** that he is transferring the field to his partner, **what of it, but** there is still the issue of **מעמידה בפני בע"ח’ –**
+**ולא משני כגון דאית ליה ארעא אחריתי –**
+**And** the גמרא **does not answer, ‘for instance that** the granting שותף, **has other land** from where his בע"ח can collect from. The reason is that whenever we are concerned for a בע"ח, there is no limit, for we cannot know how much is owed –
 תוספות anticipates an additional difficulty:
-**והא דקאמר לעיל¹⁰ אי דאית ליה ארעא אחריתי עליה הדר –
-And regarding this which** the גמרא **stated previously, ‘if** the seller **has** **other land,** the מלוה **will go after it’** so he can testify on behalf of the buyer –
-**לא תקשי היאך הדר עליה שמא יש לו בעל חוב גדול¹¹ –
-You should not ask, how can he go after** the other land, **perhaps he owes much money** and he needs both lands to satisfy the loan, so how can he testify?! –
+**והא דקאמר לעיל¹⁰ אי דאית ליה ארעא אחריתי עליה הדר –**
+**And regarding this which** the גמרא **stated previously, ‘if** the seller **has other land,** the מלוה **will go after it’** so he can testify on behalf of the buyer –
+**לא תקשי היאך הדר עליה שמא יש לו בעל חוב גדול¹¹ –**
+**You should not ask, how can he go after** the other land, **perhaps he owes much money** and he needs both lands to satisfy the loan, so how can he testify?! –
 תוספות responds:
-**דהכי פירושו אי אית ליה ארעא אחריתי כדי כל החוב עליה הדר –
-For this is the explanation** of that גמרא; ‘**if** the seller **has other lands sufficient for the entire loan** (no matter how large) **he will go after it –
-ואי לית ליה ארעא אחריתי כדי כל החוב מאי נפקא מינה¹² –
-And if he does not have other lands sufficient for the entire loan, what difference is there** to the seller.
+**דהכי פירושו אי אית ליה ארעא אחריתי כדי כל החוב עליה הדר –**
+**For this is the explanation** of that גמרא; ‘**if** the seller **has other lands sufficient for the entire loan** (no matter how large) **he will go after it –**
+**ואי לית ליה ארעא אחריתי כדי כל החוב מאי נפקא מינה¹² –**
+**And if he does not have other lands sufficient for the entire loan, what difference is there** to the seller.
 This applies when we are discussing the seller who is the לוה, and he knows whether he owes money (and how much), or not –
-**אבל אין לחוש שהלוקח מעיד לפי שיהיה לבעל חוב של מוכר ממה לגבות –
-However there is no concern that the buyer should testify** falsely **in order that the creditor of the seller should have from where to collect –
-דאין הלוקח יודע אם יש למוכר שום בעל חוב –
-Since the buyer does not know if the seller has any creditor!**
+**אבל אין לחוש שהלוקח מעיד לפי שיהיה לבעל חוב של מוכר ממה לגבות –**
+**However there is no concern that the buyer should testify** falsely **in order that the creditor of the seller should have from where to collect –**
+**דאין הלוקח יודע אם יש למוכר שום בעל חוב –**
+**Since the buyer does not know if the seller has any creditor!**
 תוספות rejects the פי' רשב"ם that we are concerned that the לוקח will testify falsely in order that the בע"ח of the מוכר should have from where to collect (to make sure that he does not collect from this לוקח), this is not so, for the לוקח has no idea whether the seller owes money or not.
 תוספות offers his explanation why the לוקח ראשון cannot testify for the לוקח שני:
-**אלא היינו טעמא דאין הלוקח ראשון מעיד ללוקח שני אף על גב דלא חייש לבעל חוב¹³ –
-Rather this is the reason why the לוקח ראשון cannot testify for the לוקח שני, for even though** the לוקח ראשון **is not concerned for the בע"ח** of the מוכר –
-**מיהו חייש שמא קרקע גזולה היא והיום או למחר יבא הנגזל ויקחנה –
-Nevertheless** the לוקח ראשון **is concerned perhaps this** (the field which the לוקח ראשון bought from the מוכר) **is stolen property, and** either **today or tomorrow** (anytime soon) **the victim of the theft will come and reclaim** his property –
-**ולא יהיה לו ממה לחזור על המוכר היכא דלית ליה ארעא אחריתי למוכר¹⁴ –
-And** if the לוקח שני will lose his field, the לוקח ראשון **will not have from what to collect from the seller,** in a case **where there is no other field** left by **the מוכר.**
+**אלא היינו טעמא דאין הלוקח ראשון מעיד ללוקח שני אף על גב דלא חייש לבעל חוב¹³ –**
+**Rather this is the reason why the לוקח ראשון cannot testify for the לוקח שני, for even though** the לוקח ראשון **is not concerned for the בע"ח** of the מוכר –
+**מיהו חייש שמא קרקע גזולה היא והיום או למחר יבא הנגזל ויקחנה –**
+**Nevertheless** the לוקח ראשון **is concerned perhaps this** (the field which the לוקח ראשון bought from the מוכר) **is stolen property, and** either **today or tomorrow** (anytime soon) **the victim of the theft will come and reclaim** his property –
+**ולא יהיה לו ממה לחזור על המוכר היכא דלית ליה ארעא אחריתי למוכר¹⁴ –**
+**And** if the לוקח שני will lose his field, the לוקח ראשון **will not have from what to collect from the seller,** in a case **where there is no other field** left by **the מוכר.**
 תוספות asks:
-**ואם תאמר ומלוה וערב (והלוקח) אמאי מעידים ללוה אף על גב דאית ליה ארעא אחריתי –
-And if you will say, why can the מלוה and the ערב (and the buyer) testify for the לוה, even if there is ארעא אחריתי –
-ניחוש שמא היא גזולה וכשיבא נגזל ויקחנה לא יהיה לו ממה לגבות –
-Let us be concerned that perhaps** the ארעא אחריתי **is stolen** property, **and when the נגזל will come and take it away** from the לוה, the מלוה and the ערב **will not have from where to collect** what is owed to them; we should be concerned שמא גזולה היא –
-**כדחיישינן לחד נגזל גבי לוקח הכי נמי ניחוש גבי ערב ומלוה¹⁵-
-Just as we are concerned for one נגזל regarding** the **לוקח** ראשון (for that is why he cannot testify for the לוקח שני), **we should be concerned just as well regarding the ערב ומלוה!**
+**ואם תאמר ומלוה וערב (והלוקח) אמאי מעידים ללוה אף על גב דאית ליה ארעא אחריתי –**
+**And if you will say, why can the מלוה and the ערב (and the buyer) testify for the לוה, even if there is ארעא אחריתי –**
+**ניחוש שמא היא גזולה וכשיבא נגזל ויקחנה לא יהיה לו ממה לגבות –**
+**Let us be concerned that perhaps** the ארעא אחריתי **is stolen** property, **and when the נגזל will come and take it away** from the לוה, the מלוה and the ערב **will not have from where to collect** what is owed to them; we should be concerned שמא גזולה היא –
+**כדחיישינן לחד נגזל גבי לוקח הכי נמי ניחוש גבי ערב ומלוה¹⁵-**
+**Just as we are concerned for one נגזל regarding** the **לוקח** ראשון (for that is why he cannot testify for the לוקח שני), **we should be concerned just as well regarding the ערב ומלוה!**
 תוספות answers:
 **ויש לומר דבשום מקום אין המלוה וערב והלוקח חוששין כל זמן שאחריות שלהן¹⁶ קיים:**
 **And one can say; that under no circumstances are the מלוה וערב ולוקח concerned** that that the field they depend on may be stolen, **as long as their security exists.**
@@ -1102,9 +1102,9 @@ Overview¹
 The ברייתא teaches that the לוקח ראשון can testify on behalf of the לוקח שני against a מערער if אית ליה ארעא אחריתי. Our תוספות questions the need for a לוקח שני.
 --------------------------------
 תוספות asks:
-**קשה לרבינו שמשון בן אברהם אמאי לא קאמר לוקח מעיד למוכר² –
-The רשב"א has a difficulty, why did not the** ברייתא **state that the לוקח can testify for the seller –
-והוא דאית ליה ארעא אחריתי בין (לפרש"י³)⁴ בין לפירוש⁵ רבינו יצחק:⁶**
+**קשה לרבינו שמשון בן אברהם אמאי לא קאמר לוקח מעיד למוכר² –**
+**The רשב"א has a difficulty, why did not the** ברייתא **state that the לוקח can testify for the seller –**
+**והוא דאית ליה ארעא אחריתי בין (לפרש"י³)⁴ בין לפירוש⁵ רבינו יצחק:⁶**
 **Provided that the** מוכר **has another field** besides the one being contested; this question is **both according to (פרש"י) [פרשב"ם] and also according to the פר"י.**
 
 SUMMARY
@@ -1144,48 +1144,48 @@ The ברייתא states that there is a dispute whether a קבלן may testify o
 **אף על גב דאית ליה ארעא אחריתי³ –**
 The קבלן may not testify (according to one view) for the לוה, **even though the** לוה **has other land –**
 תוספות asks:
-**תימה דמאי נפקא מינה דאי אתי מלוה וטריף את של קבלן⁴ –
-It is astounding! For what difference does** it make to the קבלן that the לוה should keep both fields (including the contested field), **for** even **if the מלוה will come and collect the sקבלן'** field –
-**אתי קבלן וקטריף את של לוה כיון דאית ליה ארעא אחריתי⁵ –
-The קבלן will come and collect the** uncontested field **of the לוה, since** the לוה **has another** uncontested **field –**
-תוספות considers a possible solution:**
-ואין נראה לומר כגון שיש לקבלן בינונית –
-And it does not appear** correct **to answer** that this is a case where **for instance the קבלן owns average** valued fields –
-**וההיא ארעא שרוצה להעיד עליה נמי בינונית –
-And that** contested **field which** the קבלן **wants to testify for** on behalf of the לוה **is also בינונית** (average) –
-**אבל ארעא אחריתי דאית ליה ללוה היא זיבורית –
-However the other** uncontested **field which** the לוה **owns is זיבורית** (inferior; below average value), in which case –
-**דמפסיד כשיבא מלוה וטריף את שלו דלא יהיה לו לגבות אלא מזיבורית⁶ –
-The** קבלן **will lose if the מלוה will come and take away** the sקבלן' **field, for** the קבלן **will only be able to collect the זיבורית** from the לוה –
+**תימה דמאי נפקא מינה דאי אתי מלוה וטריף את של קבלן⁴ –**
+**It is astounding! For what difference does** it make to the קבלן that the לוה should keep both fields (including the contested field), **for** even **if the מלוה will come and collect the sקבלן'** field –
+**אתי קבלן וקטריף את של לוה כיון דאית ליה ארעא אחריתי⁵ –**
+**The קבלן will come and collect the** uncontested field **of the לוה, since** the לוה **has another** uncontested **field –**
+תוספות considers a possible solution:
+**ואין נראה לומר כגון שיש לקבלן בינונית –**
+**And it does not appear** correct **to answer** that this is a case where **for instance the קבלן owns average** valued fields –
+**וההיא ארעא שרוצה להעיד עליה נמי בינונית –**
+**And that** contested **field which** the קבלן **wants to testify for** on behalf of the לוה **is also בינונית** (average) –
+**אבל ארעא אחריתי דאית ליה ללוה היא זיבורית –**
+**However the other** uncontested **field which** the לוה **owns is זיבורית** (inferior; below average value), in which case –
+**דמפסיד כשיבא מלוה וטריף את שלו דלא יהיה לו לגבות אלא מזיבורית⁶ –**
+**The** קבלן **will lose if the מלוה will come and take away** the sקבלן' **field, for** the קבלן **will only be able to collect the זיבורית** from the לוה –
 תוספות rejects this explanation:
-**דאם כן מלוה נמי לא יעיד ללוה אפילו אית ליה ארעא אחריתי כענין זה⁷ –
-For if** indeed **it is such** a case where the ארעא אחריתי is זיבורית, **even the מלוה should not be permitted to testify for the לוה even if** the לוה **has אחרא אחריתי in this** same **manner –**
+**דאם כן מלוה נמי לא יעיד ללוה אפילו אית ליה ארעא אחריתי כענין זה⁷ –**
+**For if** indeed **it is such** a case where the ארעא אחריתי is זיבורית, **even the מלוה should not be permitted to testify for the לוה even if** the לוה **has אחרא אחריתי in this** same **manner –**
 A second difficulty with this solution:
-**ועוד בכל ענין משמע דאינו מעיד דלא מפליג בין היא בינונית בין היא זיבורית⁸ –
-And additionally it seems** that the קבלן **cannot testify in any situation, since** the ברייתא **did not distinguish whether** the ארעא אחריתי **was בינונית, or whether it was זיבורית –**
+**ועוד בכל ענין משמע דאינו מעיד דלא מפליג בין היא בינונית בין היא זיבורית⁸ –**
+**And additionally it seems** that the קבלן **cannot testify in any situation, since** the ברייתא **did not distinguish whether** the ארעא אחריתי **was בינונית, or whether it was זיבורית –**
 A final difficulty with the proposed solution:
-**ועוד דצריך עיון בהניזקין (גיטין דף מט,ב) דנראה דמוכח התם –
-And furthermore that** additional **contemplation is required in** פרק **הניזקין, where it seems evident** from the גמרא **there –
-דאם אין ללוה אלא זיבורית גם קבלן לא יתן לו אלא זיבורית⁹ –
-That if the לוה possesses only זיבורית, the קבלן is not required to give** the מלוה, anything **but זיבורית –**
+**ועוד דצריך עיון בהניזקין (גיטין דף מט,ב) דנראה דמוכח התם –**
+**And furthermore that** additional **contemplation is required in** פרק **הניזקין, where it seems evident** from the גמרא **there –**
+**דאם אין ללוה אלא זיבורית גם קבלן לא יתן לו אלא זיבורית⁹ –**
+**That if the לוה possesses only זיבורית, the קבלן is not required to give** the מלוה, anything **but זיבורית –**
 תוספות offers his explanation why the קבלן cannot testify:
-**ונראה דהיינו טעמא דקבלן אינו מעיד ללוה אף על גב דאית ליה ארעא אחריתי –
-And it appears** to תוספות **that this is the reason why the קבלן cannot testify for the לוה, even if** the לוה **has another field –
-משום דטריחא ליה מילתא למיקם עליה בדינא ודיינא¹⁰ –
-Because it is bothersome** for the קבלן **to get involved with a lawsuit and judges –
-וכשיהיו ללוה קרקעות הרבה לא יגבה המלוה מן הקבלן –
-However if the לוה has many fields the מלוה will not collect from the קבלן,** so assumes the קבלן –
-**הואיל ויכול לגבות מן הלוה בהרווחה¹¹ –
-Since he can collect comfortably from the לוה,** for there are many options –
+**ונראה דהיינו טעמא דקבלן אינו מעיד ללוה אף על גב דאית ליה ארעא אחריתי –**
+**And it appears** to תוספות **that this is the reason why the קבלן cannot testify for the לוה, even if** the לוה **has another field –**
+**משום דטריחא ליה מילתא למיקם עליה בדינא ודיינא¹⁰ –**
+**Because it is bothersome** for the קבלן **to get involved with a lawsuit and judges –**
+**וכשיהיו ללוה קרקעות הרבה לא יגבה המלוה מן הקבלן –**
+**However if the לוה has many fields the מלוה will not collect from the קבלן,** so assumes the קבלן –
+**הואיל ויכול לגבות מן הלוה בהרווחה¹¹ –**
+**Since he can collect comfortably from the לוה,** for there are many options –
 תוספות responds to an anticipated question:¹²
-**אבל מלוה מעיד ללוה בכל ענין אפילו אותה שמעיד עליה היא בינונית ואחריתי זיבורית –
-However the מלוה may always testify for the לוה in any situation even if that** contested field **for which** the מלוה **is testifying is a בינונית and the other** field is a זיבורית (where seemingly the מלוה stands to lose), nevertheless he may testify –
-**דמשום איחלופי בינונית לזיבורית לא יעיד שקר¹³ –
-Because** the מלוה **will not testify falsely on account that the בינונית will be switched to זיבורית –
-דמכל מקום יש לו שוה בשוה¹⁴ –
-For nonetheless he is receiving equal** value **for equal** value –
-תוספות offers an alternate approach why the מלוה may testify:¹⁵**
-אי נמי ארעא אחריתי דכולה שמעתין כיוצא בו קאמר:**
+**אבל מלוה מעיד ללוה בכל ענין אפילו אותה שמעיד עליה היא בינונית ואחריתי זיבורית –**
+**However the מלוה may always testify for the לוה in any situation even if that** contested field **for which** the מלוה **is testifying is a בינונית and the other** field is a זיבורית (where seemingly the מלוה stands to lose), nevertheless he may testify –
+**דמשום איחלופי בינונית לזיבורית לא יעיד שקר¹³ –**
+**Because** the מלוה **will not testify falsely on account that the בינונית will be switched to זיבורית –**
+**דמכל מקום יש לו שוה בשוה¹⁴ –**
+**For nonetheless he is receiving equal** value **for equal** value –
+תוספות offers an alternate approach why the מלוה may testify:¹⁵
+**אי נמי ארעא אחריתי דכולה שמעתין כיוצא בו קאמר:**
 **Or you may also say that** the phrase **ארעא אחריתי in the entire גמרא means a similar** land, but not an inferior land, for then there is a bias and they will not be able to testify.
 
 SUMMARY
@@ -1244,45 +1244,45 @@ OVERVIEW
 רבא said (that even though ר' יוחנן taught that the grandson of a גזלן has a חזקה,¹ nevertheless) sometimes a grandson of a גזלן has no חזקה; that is in a case where the grandson claims that he inherited this item from his grandfather the גזלן.² Our תוספות discusses this issue.
 -----------------------------
 תוספות asks:
-**תימה לרבינו יצחק דאמאי אין לו חזקה הא טוענין ליורש³ –
-The ר"י is astounded; why does the** grandson **not have a חזקה, since we argue on behalf of an heir –
-והוה ליה למימר דלמא אי הוה אביו קיים דהיינו בן גזלן הוה טעין אנא הדר זבינתה מינך⁴ –
-So it should be said** by בי"ד on behalf of the grandson (the יורש of the son) **that perhaps if his father (meaning the son of the גזלן**) **was alive,** the בן גזלן **would have claimed, ‘I bought it from you later’** (after my father the גזלן had it), therefore the חזקה of the יורש is valid.
+**תימה לרבינו יצחק דאמאי אין לו חזקה הא טוענין ליורש³ –**
+**The ר"י is astounded; why does the** grandson **not have a חזקה, since we argue on behalf of an heir –**
+**והוה ליה למימר דלמא אי הוה אביו קיים דהיינו בן גזלן הוה טעין אנא הדר זבינתה מינך⁴ –**
+**So it should be said** by בי"ד on behalf of the grandson (the יורש of the son) **that perhaps if his father (meaning the son of the גזלן**) **was alive,** the בן גזלן **would have claimed, ‘I bought it from you later’** (after my father the גזלן had it), therefore the חזקה of the יורש is valid.
 תוספות (because of the abovementioned difficulty) presents a different גירסא:
 **ונראה לרבינו יצחק דגרס פעמים שבן גזלן יש לו חזקה⁵ –**
 **And it appears to the ר"י that the text reads, ‘sometimes the son of a גזלן has a חזקה** (not פעמים שבן בן גזלן אין לו חזקה) –
-**כגון דקאתי בטענתא דאבא דאבוה⁶ דהוא אבי הגזלן –
-For instance where** the בן גזלן **comes with the claim of his grandfather, meaning the father of the גזלן –
-וקא משמע לן דאף על גב שהיתה ביד מי שאין לו חזקה דהיינו אביו הגזלן –
-And** רבא **is teaching us that even though this** property **was in the possession of someone who does not have a חזקה, meaning his father the גזלן** (from whom he actually inherited it) –
-**מכל מקום יש לו חזקה כיון שאמר שהיתה של אבי אביו⁷ –
-Nevertheless** the בן גזלן **has a חזקה since he said it belonged to his grandfather –**
+**כגון דקאתי בטענתא דאבא דאבוה⁶ דהוא אבי הגזלן –**
+**For instance where** the בן גזלן **comes with the claim of his grandfather, meaning the father of the גזלן –**
+**וקא משמע לן דאף על גב שהיתה ביד מי שאין לו חזקה דהיינו אביו הגזלן –**
+**And** רבא **is teaching us that even though this** property **was in the possession of someone who does not have a חזקה, meaning his father the גזלן** (from whom he actually inherited it) –
+**מכל מקום יש לו חזקה כיון שאמר שהיתה של אבי אביו⁷ –**
+**Nevertheless** the בן גזלן **has a חזקה since he said it belonged to his grandfather –**
 תוספות reconsiders the first גירסא:
-**ויש ליישב גירסא ראשונה פעמים דבן בן גזלן אין לו חזקה והכי פירושה –
-And we can substantiate the first גירסא,** which is **פעמים דבן בן גזלן אין לו חזקה, and this is the explanation;** the בן בן גזלן has no חזקה in a case where **–
-כגון דאתא בטענתא דאבא דאבוה –
-For instance that the** grandson **comes with a claim of his grandfather** the גזלן –
-**ואומר שאמר לו אביו דהיינו בן הגזלן שהניחה לו הגזלן אביו⁸ –
-And** the grandson **claims that his father, meaning the son of the גזלן, said to him** (the grandson of the גזלן) **that his father the גזלן left him** this property –
+**ויש ליישב גירסא ראשונה פעמים דבן בן גזלן אין לו חזקה והכי פירושה –**
+**And we can substantiate the first גירסא,** which is **פעמים דבן בן גזלן אין לו חזקה, and this is the explanation;** the בן בן גזלן has no חזקה in a case where **–**
+**כגון דאתא בטענתא דאבא דאבוה –**
+**For instance that the** grandson **comes with a claim of his grandfather** the גזלן –
+**ואומר שאמר לו אביו דהיינו בן הגזלן שהניחה לו הגזלן אביו⁸ –**
+**And** the grandson **claims that his father, meaning the son of the גזלן, said to him** (the grandson of the גזלן) **that his father the גזלן left him** this property –
 **דאם איתא דהדר זבנתה⁹ מינך הוה אמר ליה אנא זבינא –**
 **For if it is true that** the בן הגזלן **went back and bought it from** the מערער, **he would have said to** his son (the grandson), **‘I bought it** from the מערער', instead of merely saying, ‘my father left it from me’, this proves that the בן הגזלן never bought it from the מערער –
 תוספות offers an alternate reason why here we are not טוען ליורש that his father bought it:
 **אי נמי¹⁰ נראה לרבינו יצחק דלא טענינן ליורש כי האי גוונא דמילתא דלא שכיחא היא –**
 **Additionally it appears to the ר"י that we are not טוען ליורש in such a case, for it is something uncommon** that the בן גזלן who inherited the field from his father should buy it back from the מערער –
 תוספות proves that we do not claim a מילתא דלא שכיחא (even) for יתומים:
-**כי היכי דאמר בסוף המוכר את הבית (לקמן דף ע,ב ושם דיבור המתחיל מאן) –
-Just as** the גמרא **states¹¹ in the end of** פרק **המוכר את הבית –
-דלא טענינן ליתמי נאנסו משום דמילתא דלא שכיחא היא –
-That we do not claim נאנסו on behalf of the יתומים since** אונס **is an uncommon occurrence –**
+**כי היכי דאמר בסוף המוכר את הבית (לקמן דף ע,ב ושם דיבור המתחיל מאן) –**
+**Just as** the גמרא **states¹¹ in the end of** פרק **המוכר את הבית –**
+**דלא טענינן ליתמי נאנסו משום דמילתא דלא שכיחא היא –**
+**That we do not claim נאנסו on behalf of the יתומים since** אונס **is an uncommon occurrence –**
 תוספות responds to an anticipated difficulty:
-**והא דקאמר לעיל [בן] בן גזלן בן אומן יש לו חזקה¹² –
-And this which** ר' יוחנן **ruled previously** that **the grandson of a גזלן and the son of an אומן** (both) **have a חזקה –**
+**והא דקאמר לעיל [בן] בן גזלן בן אומן יש לו חזקה¹² –**
+**And this which** ר' יוחנן **ruled previously** that **the grandson of a גזלן and the son of an אומן** (both) **have a חזקה –**
 תוספות responds:
-**היינו דוקא משום דאמר בפנינו הודה¹³ –
-That** ruling **is only because he claimed that** the מערער **admitted in our presence** that he sold it (to my grandfather [the גזלן]) –
-**ואדרבה משם יש להוכיח דמשמע הא לאו הכי אין לו חזקה –
-And on the contrary; from there we can prove** what תוספות claimed, **for it seems** that **were it not for this** (that he claimed בפנינו הודה לו) **he has no חזקה –
-כיון דמעיקרא בתורת אומנות ואריסות וגזלנות אתא לידיה:**
+**היינו דוקא משום דאמר בפנינו הודה¹³ –**
+**That** ruling **is only because he claimed that** the מערער **admitted in our presence** that he sold it (to my grandfather [the גזלן]) –
+**ואדרבה משם יש להוכיח דמשמע הא לאו הכי אין לו חזקה –**
+**And on the contrary; from there we can prove** what תוספות claimed, **for it seems** that **were it not for this** (that he claimed בפנינו הודה לו) **he has no חזקה –**
+**כיון דמעיקרא בתורת אומנות ואריסות וגזלנות אתא לידיה:**
 **Since initially it came into his possession through** either **אומנות, אריסות וגזלנות.**
 
 SUMMARY
@@ -1327,19 +1327,19 @@ footnotes:
 OVERVIEW
 The ברייתא rules that once a craftsman (אומן) leaves his trade and is no longer an אומן, he has a חזקה, meaning that he can claim that he bought any item which is in his possession (as opposed to an אומן who has no חזקה). The issue here is whether we mean that he has a חזקה even on the items which were in his possession while he was an אומן, or that he only has a חזקה on these items which came into his possession after he left the אומנות.
 --------------------------------
-**מצינו לפרש מאותן כלים שנתן לו לאחר שירד מאומנותו דומיא דאריס שירד מאריסותו¹ –
-We can explain** the ruling of ירד מאומנתו יש לו חזקה to be referring **to those utensils that were given to him after he left his אומנות, similar to a sharecropper (אריס) who left his אריסות –
-אי נמי אפילו אותן כלים שנתנו לו בשעה שהיה עדיין אומן –
-Or** we can **also** say that the אומן has a חזקה **even regarding those items which were given to him while he was still an אומן –
-והוא ששהו אחר אומנותו כל כך שהוא רגילות שמחזירם לבעלים² –
-Provided that they lingered** by the אומן **after he** left **his trade to the extent that normally they would be returned to their owners –**
+**מצינו לפרש מאותן כלים שנתן לו לאחר שירד מאומנותו דומיא דאריס שירד מאריסותו¹ –**
+**We can explain** the ruling of ירד מאומנתו יש לו חזקה to be referring **to those utensils that were given to him after he left his אומנות, similar to a sharecropper (אריס) who left his אריסות –**
+**אי נמי אפילו אותן כלים שנתנו לו בשעה שהיה עדיין אומן –**
+**Or** we can **also** say that the אומן has a חזקה **even regarding those items which were given to him while he was still an אומן –**
+**והוא ששהו אחר אומנותו כל כך שהוא רגילות שמחזירם לבעלים² –**
+**Provided that they lingered** by the אומן **after he** left **his trade to the extent that normally they would be returned to their owners –**
 תוספות draws a parallel ruling:
-**ונראה דבן אומן נמי דאמר לעיל³ דיש לו חזקה כי אמר⁴ בפנינו הודה –
-And it appears** to תוספות **that also regarding the son of the אומן, where** the גמרא **previously ruled that the** בן אומן **has a חזקה when he claims** that the מערער **admitted in my presence** to my father that he sold it to my father; the ruling is –
-**היינו אחר ששהה אחר מות אביו –
-Only** if the item **lingered after his father’s death** for the above-mentioned period –
-**דאי לאו הכי אין נראה שיהא נאמן במיגו דאי בעי אמר לקוח הוא בידי⁵ –
-For otherwise** (if the dispute took place immediately after the father’s death) **it does not appear that** the בן אומן **would be believed** (that בפני הודה) **with a מיגו that** the בן אומן **could have claimed, ‘I bought it**’ –
+**ונראה דבן אומן נמי דאמר לעיל³ דיש לו חזקה כי אמר⁴ בפנינו הודה –**
+**And it appears** to תוספות **that also regarding the son of the אומן, where** the גמרא **previously ruled that the** בן אומן **has a חזקה when he claims** that the מערער **admitted in my presence** to my father that he sold it to my father; the ruling is –
+**היינו אחר ששהה אחר מות אביו –**
+**Only** if the item **lingered after his father’s death** for the above-mentioned period –
+**דאי לאו הכי אין נראה שיהא נאמן במיגו דאי בעי אמר לקוח הוא בידי⁵ –**
+**For otherwise** (if the dispute took place immediately after the father’s death) **it does not appear that** the בן אומן **would be believed** (that בפני הודה) **with a מיגו that** the בן אומן **could have claimed, ‘I bought it**’ –
 **דאי טעין נמי לקחתיה ממך לא היה נאמן:**
 **For even if he would have claimed, ‘I bought it from you; he would not be believed.**
 
@@ -1373,14 +1373,14 @@ footnotes:
 מגורשת ואינה מגורשת בעלה חייב במזונותיה. וכגון שייחד לה ארעא אחריתי דאי לאו הכי אין לו חזקה דכיון דאית לה מזוני מזוני הוא דקא אכלה כדאמרי' לקמן:
 
 
-**מגורשת ואינה מגורשת¹ בעלה חייב במזונותיה—She is divorced and not
-divorced; her husband is liable for her sustenance**
+**מגורשת ואינה מגורשת¹ בעלה חייב במזונותיה—She is divorced and not**
+**divorced; her husband is liable for her sustenance**
 
 OVERVIEW
 The גמרא explained that the novelty that a divorced woman has a חזקה (in her husband’s assets) is in a case where her divorce is in doubt (מגורשת ואינה מגורשת), and since in this case her husband is liable for her מזונות, we may have thought that she has no חזקה בנכסי בעלה; the ברייתא teaches us that she does. תוספות clarifies the case, where she has a חזקה.
 -----------------------------
-**וכגון שייחד לה ארעא אחריתי² –
-And for instance where he designated for her** needs **another land** (not the contested land, which she claims as hers)**,** from where she can receive her מזונות –
+**וכגון שייחד לה ארעא אחריתי² –**
+**And for instance where he designated for her** needs **another land** (not the contested land, which she claims as hers)**,** from where she can receive her מזונות –
 **דאי לאו הכי אין לו³ חזקה דכיון דאית לה מזוני מזוני הוא דקא אכלה כדאמרינן⁴ לקמן:**
 **For if it were not so** (that the husband did not designate another property for her מזונונת), **she has no חזקה** בנכסי בעלה, **for since she is** entitled **to מזונות,** we can say that the reason the husband did not protest her occupying the field is because the husband can claim **she was eating her מזונות,** therefore I did not protest, **as the** גמרא **states later.**
 
@@ -1414,33 +1414,33 @@ footnotes:
 OVERVIEW
 רב הונא taught that all those who do not have a חזקה, nevertheless if they bought proof that the field is theirs, their proof is valid and we place the field in their possession, except for a robber that his proof is no proof, and we do not place the field in his possession. תוספות discusses the need for the duplication; ראייתן ראיה and מעמידין שדה בידן. They seemingly mean the same thing; the field is theirs.
 ---------------------------------
-**נראה לרבינו שמשון בן אברהפ דנקט תרוייהו –
-It appears to the רשב"א that** the reason ר"ה **mentions both of them,** ראייתו ראיה, and מעמידין שדה בידן, is –
-**איידי דבעי למיתני גבי גזלן אין ראייתו ראיה ואין מעמידין שדה בידו¹ –
-Since he wanted to teach** (in the סיפא) **regarding a robber** that **אין ראייתו ראיה** **and אין מעמידין שדה בידו,** therefore in the רישא he also mentioned both of them even though it was not necessary –
+**נראה לרבינו שמשון בן אברהפ דנקט תרוייהו –**
+**It appears to the רשב"א that** the reason ר"ה **mentions both of them,** ראייתו ראיה, and מעמידין שדה בידן, is –
+**איידי דבעי למיתני גבי גזלן אין ראייתו ראיה ואין מעמידין שדה בידו¹ –**
+**Since he wanted to teach** (in the סיפא) **regarding a robber** that **אין ראייתו ראיה and אין מעמידין שדה בידו,** therefore in the רישא he also mentioned both of them even though it was not necessary –
 תוספות explains why by גזלן it was necessary to mention both:
-**דהתם איצטריך תרוייהו דאי לא תנא אלא אין ראייתו ראייה –
-For there** by גזלן **it was necessary** to mention **both;** אין ראייתו ראיה and אין מעמידין שדה בידו, **for if** ר"ה **would have taught only אין ראייתו ראיה,** and not mention אין מעמידין שדה בידו –
-**הוה אמינא דאין ראייתו ראיה לגבי הא שאין מעמידין שדה² בידו אבל מעות יש לו³ –
-I would have said that** the ruling of **אין ראייתו ראיה** is only **regarding that we do not place the field in his possession however, he has the money –**
+**דהתם איצטריך תרוייהו דאי לא תנא אלא אין ראייתו ראייה –**
+**For there** by גזלן **it was necessary** to mention **both;** אין ראייתו ראיה and אין מעמידין שדה בידו, **for if** ר"ה **would have taught only אין ראייתו ראיה,** and not mention אין מעמידין שדה בידו –
+**הוה אמינא דאין ראייתו ראיה לגבי הא שאין מעמידין שדה² בידו אבל מעות יש לו³ –**
+**I would have said that** the ruling of **אין ראייתו ראיה** is only **regarding that we do not place the field in his possession however, he has the money –**
 The reason we would assume that we are [also] discussing a case where we know there was a transfer of money is because –
-**דלא היינו אומרים טעמא אי לאו דאודי ליה הוה ממטי ליה ולחמריה לשחוור –
-That we would not have assumed the reason** אין ראייתו ראיה (that the sale is invalid) is because that **if he would not admit to** the גזלן that he sold him the field, the גזלן **would have brought him and his donkey to the official** (as רב כהנא explained) –
-**אלא הוה מפרשינן טעמא משום דתליוהו וזבין לא הוו זביניה זביני⁴ אפילו מנה לו מעות –
-Rather we would have explained the reason** why the sale is invalid is **because** the rule is **תליוהו וזבין לא הוו זביניה זביני,⁵ even when** the robber **counted the money to** the נגזל in the presence of עדים. This is how we may have understood the ruling of ר"ה, had he only said אין ראייתו ראיה –
-**הלכך קאמרי תרוייהו דאין ראייתו ראיה כלל דאפילו מעות אין לו⁶ –
-Therefore** ר"ה **said both;** אין ראייתו ראיה and אין מעמידין שדה בידו, so now we understand **that אין ראייתו ראיה at all, that he even does not receive the money –
-דטעמא הוא משום דאי לאו דאודי ליה כולי –
-For the reason** of this ruling by a גזלן **is because** we assume **that if** the seller **would not have admitted to** the גזלן, **etc.** הוה ממטי ליה ולחמריה לשחוור. The admission is coerced and therefore meaningless.
+**דלא היינו אומרים טעמא אי לאו דאודי ליה הוה ממטי ליה ולחמריה לשחוור –**
+**That we would not have assumed the reason** אין ראייתו ראיה (that the sale is invalid) is because that **if he would not admit to** the גזלן that he sold him the field, the גזלן **would have brought him and his donkey to the official** (as רב כהנא explained) –
+**אלא הוה מפרשינן טעמא משום דתליוהו וזבין לא הוו זביניה זביני⁴ אפילו מנה לו מעות –**
+**Rather we would have explained the reason** why the sale is invalid is **because** the rule is **תליוהו וזבין לא הוו זביניה זביני,⁵ even when** the robber **counted the money to** the נגזל in the presence of עדים. This is how we may have understood the ruling of ר"ה, had he only said אין ראייתו ראיה –
+**הלכך קאמרי תרוייהו דאין ראייתו ראיה כלל דאפילו מעות אין לו⁶ –**
+**Therefore** ר"ה **said both;** אין ראייתו ראיה and אין מעמידין שדה בידו, so now we understand **that אין ראייתו ראיה at all, that he even does not receive the money –**
+**דטעמא הוא משום דאי לאו דאודי ליה כולי –**
+**For the reason** of this ruling by a גזלן **is because** we assume **that if** the seller **would not have admitted to** the גזלן, **etc.** הוה ממטי ליה ולחמריה לשחוור. The admission is coerced and therefore meaningless.
 In summation; had ר"ה just said one (either אין ראייתו ראיה or אין מעמידין), we could have mistakenly assumed that we are [also] discussing a case where money was transferred in the presence of עדים, however since (we are mistakenly assuming that) the rule is תליוהו וזבין לאו זביניה זביני, therefore the rule will be that the גזלן does not receive the field but he receives his money back (even if לא מנה לו המעות בפני עדים). Therefore ר"ה mentioned both rules, so now we know (from אין מעמידין השדה בידו) that the גזלן does not receive the field, and therefore אין ראייתו ראיה teaches us that the does not receive the money back (in a case where לא מנה המעות בפני עדים), the reason is that we assume that he did not pay money, and the reason why the נגזל admits that he received money is like רב כהנא (that דאי לאו דאודי לי' וכו'). However if מנה המעות בפני עדים the גזלן will retain the field, since תליוהו וזבין זביניה זביני.
 תוספות continues:
-**והאי כולן נראה לרבינו שמשון בן אברהם דקאי נמי אבן שלא חלק ואשה שלא נתגרשה –
-And it appears to the רשב"א that this** word **כולן** which ר"ה stated (וכולן שהביאו ראיה) **it also refers to the son who did not separate** from being supported by his father, **and a woman who was not divorced⁷** that by them too ראייתן ראיה וכו'.
-**ואף על גב דאמר לקמן⁸ [גבי אשה בנכסי בעלה⁹] דלגלויי זוזי הוא דבעי¹⁰ –
-And even though** the גמרא **later states regarding [a woman in her husband’s assets]** that she has no ראיה for we say, **he wanted to reveal her money –**
+**והאי כולן נראה לרבינו שמשון בן אברהם דקאי נמי אבן שלא חלק ואשה שלא נתגרשה –**
+**And it appears to the רשב"א that this** word **כולן** which ר"ה stated (וכולן שהביאו ראיה) **it also refers to the son who did not separate** from being supported by his father, **and a woman who was not divorced⁷** that by them too ראייתן ראיה וכו'.
+**ואף על גב דאמר לקמן⁸ [גבי אשה בנכסי בעלה⁹] דלגלויי זוזי הוא דבעי¹⁰ –**
+**And even though** the גמרא **later states regarding [a woman in her husband’s assets]** that she has no ראיה for we say, **he wanted to reveal her money –**
 תוספות responds:
-**כיון דאוקימנא בהודאה¹¹ לא שייך בה גלויי זוזי –
-Since we** have just **established** the ruling of ר"ה that ראייתו ראיה is (only) in a case of **admission** (however it does not apply in a case where מנה לו המעות), therefore the concept of **גלויי זוזי is not applicable –**
+**כיון דאוקימנא בהודאה¹¹ לא שייך בה גלויי זוזי –**
+**Since we** have just **established** the ruling of ר"ה that ראייתו ראיה is (only) in a case of **admission** (however it does not apply in a case where מנה לו המעות), therefore the concept of **גלויי זוזי is not applicable –**
 Another approach why ראייתו ראייה even by אשה שלא נתגרשה:
 **ועוד דמשמע לקמן דסבירא להו לרב הונא ולרב נחמן דלא אמר לגלויי זוזי הוא דבעי:**
 **And additionally, it seems later that ר"ה and ר"נ maintain that we do not say** that he sold it because of **לגלויי זוזי הוא דבעי,** but rather it is a good proof, therefore we can maintain here that ראייתן ראייה applies also to an אשה שלא נתגרשה.
@@ -1513,46 +1513,46 @@ The משנה in גיטין taught¹ that if a person bought a property from a ס
 **אלקח מן האיש וחזר ולקח מן האשה⁴ נמי קאי⁵ כדמוכח במתניתין⁶ בהניזקין (גיטין דף נח,ב ושם) –**
 This ruling of רב **applies also to** the case of, ‘**he bought from the man, and he went back and** also **bought from the woman’, as is evident (from the משנה) in** פרק **הניזקין.**
 תוספות asks:
-**וקשה דתניא בסוף מי שהיה נשוי (כתובות דף צה,א ושם דיבור המתחיל וכתבה) –
-And there is a difficulty for the ברייתא taught in פרק מי שהיה נשוי –
-כתב לראשון⁷ ולא חתמה לו לשני וחתמה לו איבדה כתובתה⁸ –**
-The husband **wrote a** שטר **to a first** buyer, **but she** (the wife) **did not sign it for him,** the husband then sold it **to a second** buyer **and she signed** the שטר **for him;** the rule is **she forfeited her כתובה.** This concludes the ברייתא. We can infer **–
-דוקא משום דלא חתמה לראשון אבל אי חתמה לראשון לא איבדה כתובתה⁹ כדמוכח התם –
-That it is only because she did not sign for the first** buyer, that is why she forfeits her כתובה, **however if she signed for the first** buyer **she did not forfeit her כתובה, as it is evident there;** this is true **–
-אף על פי שכתבה שטר¹⁰ –
-Even though she wrote a שטר,** however רב ruled that if she wrote a שטר to the buyer (after he bought it from her husband) it is a valid sale, and from the גמרא there it is apparent that even if she signed on a שטר, it is not a valid sale!
+**וקשה דתניא בסוף מי שהיה נשוי (כתובות דף צה,א ושם דיבור המתחיל וכתבה) –**
+**And there is a difficulty for the ברייתא taught in פרק מי שהיה נשוי –**
+**כתב לראשון⁷ ולא חתמה לו לשני וחתמה לו איבדה כתובתה⁸ –**
+The husband **wrote a** שטר **to a first** buyer, **but she** (the wife) **did not sign it for him,** the husband then sold it **to a second** buyer **and she signed** the שטר **for him;** the rule is **she forfeited her כתובה.** This concludes the ברייתא. We can infer **–**
+**דוקא משום דלא חתמה לראשון אבל אי חתמה לראשון לא איבדה כתובתה⁹ כדמוכח התם –**
+**That it is only because she did not sign for the first** buyer, that is why she forfeits her כתובה, **however if she signed for the first** buyer **she did not forfeit her כתובה, as it is evident there;** this is true **–**
+**אף על פי שכתבה שטר¹⁰ –**
+**Even though she wrote a שטר,** however רב ruled that if she wrote a שטר to the buyer (after he bought it from her husband) it is a valid sale, and from the גמרא there it is apparent that even if she signed on a שטר, it is not a valid sale!
 תוספות answers:
-**ונראה לרבינו יצחק דהא דקאמר רב בשטר קנה יש להעמיד בשטר הראיה שאחר הקנין¹¹ –
-And it appears to the ר"י that this which רב ruled** that **when a שטר** is given, **he acquires** the property, **we can establish** this ruling **by a שטר** that is used for **proof** of ownership, **which** is presented **after the קנין –
-דכיון שאחר הקנין עשתה שטר שייפתה כחו כל כך קנה –
-For since she made the שטר after the קנין, so she empowered him so much,** therefore **he acquires the field –
-וההיא דכתובות מיירי בשטר מתנה בלא קנין אחר אלא שטר¹² –
-And that גמרא in כתובות is discussing** a case of a **שטר מתנה without any other קנין except for the שטר,** therefor he is not קונה**.**
+**ונראה לרבינו יצחק דהא דקאמר רב בשטר קנה יש להעמיד בשטר הראיה שאחר הקנין¹¹ –**
+**And it appears to the ר"י that this which רב ruled** that **when a שטר** is given, **he acquires** the property, **we can establish** this ruling **by a שטר** that is used for **proof** of ownership, **which** is presented **after the קנין –**
+**דכיון שאחר הקנין עשתה שטר שייפתה כחו כל כך קנה –**
+**For since she made the שטר after the קנין, so she empowered him so much,** therefore **he acquires the field –**
+**וההיא דכתובות מיירי בשטר מתנה בלא קנין אחר אלא שטר¹² –**
+**And that גמרא in כתובות is discussing** a case of a **שטר מתנה without any other קנין except for the שטר,** therefor he is not קונה**.**
 תופות offers an alternate solution:
-**אי נמי חתמה דהתם לשון גמר כמו חתמו גבי תורף דגיטין –
-Or** you may **also** say that the word **חתמה there** (in כתובות) **is an expression of completion, like** the word **חתמו regarding the תורף of a divorce –
-וכמו תורה חתומה ניתנה בהניזקין (גיטין דף ס,א) כלומר שגמרה מקח ונתרצתה בעל פה¹³ –
-And** like the phrase **in** פרק **הניזקין,** ‘**the תורה was given complete’;** the חתמה in כתובות **means she completed the sale and agreed orally** to the sale, but not that she signed a שטר –
+**אי נמי חתמה דהתם לשון גמר כמו חתמו גבי תורף דגיטין –**
+**Or** you may **also** say that the word **חתמה there** (in כתובות) **is an expression of completion, like** the word **חתמו regarding the תורף of a divorce –**
+**וכמו תורה חתומה ניתנה בהניזקין (גיטין דף ס,א) כלומר שגמרה מקח ונתרצתה בעל פה¹³ –**
+**And** like the phrase **in** פרק **הניזקין,** ‘**the תורה was given complete’;** the חתמה in כתובות **means she completed the sale and agreed orally** to the sale, but not that she signed a שטר –
 A third and final answer:
-**אי נמי חתמה ממש ובשטר של בעל –
-Or** you may **also** say, **she actually signed** the שטר, however she signed **her husband’s שטר,** therefore the sale is not valid –
-**והא דאמר רב בשטר קנה שעשתה שטר מכירה בשמה –
-And this which רב ruled בשטר קנה, is where she made a** separate **bill of sale with her name** (not part of her husband’s שטר).
+**אי נמי חתמה ממש ובשטר של בעל –**
+**Or** you may **also** say, **she actually signed** the שטר, however she signed **her husband’s שטר,** therefore the sale is not valid –
+**והא דאמר רב בשטר קנה שעשתה שטר מכירה בשמה –**
+**And this which רב ruled בשטר קנה, is where she made a** separate **bill of sale with her name** (not part of her husband’s שטר).
 תוספות continues to explain the dispute between רב and שמואל:
-**ומסתבר דטעמא דרב כטעמא דשמואל**¹⁴ **דאמר בהניזקין (שם דף נח,א ושם דיבר המתחיל אבל) –
-And it is logical that the reason of רב,** who maintains that if there was a שטר, he is קונה, **is like the reasoning of שמואל, who rules in פרק הניזקין** that **–
-אף בשטר לא קנה עד שתכתוב לו אחריות¹⁵ –
-He is not קונה even with a שטר unless** the wife **writes** for the customer **a guarantee –
-ושמואל לטעמיה דאמר בפרק קמא דבבא מציעא (דף יד,א ושם) –
-For שמואל follows his view which he stated in the first פרק of** מסכת **ב"מ –
-אחריות לאו טעות סופר בשטרי מקח וממכר ורב סבר אחריות טעות סופר הוא¹⁶ –**
+**ומסתבר דטעמא דרב כטעמא דשמואל**¹⁴ **דאמר בהניזקין (שם דף נח,א ושם דיבר המתחיל אבל) –**
+**And it is logical that the reason of רב,** who maintains that if there was a שטר, he is קונה, **is like the reasoning of שמואל, who rules in פרק הניזקין** that **–**
+**אף בשטר לא קנה עד שתכתוב לו אחריות¹⁵ –**
+**He is not קונה even with a שטר unless** the wife **writes** for the customer **a guarantee –**
+**ושמואל לטעמיה דאמר בפרק קמא דבבא מציעא (דף יד,א ושם) –**
+**For שמואל follows his view which he stated in the first פרק of** מסכת **ב"מ –**
+**אחריות לאו טעות סופר בשטרי מקח וממכר ורב סבר אחריות טעות סופר הוא¹⁶ –**
 The lack of a **guarantee** in a שטר **of buying and selling**, **is not** to be attributed **to a mistake of the scribe, however רב maintains** that the lack of **אחריות is considered a mistake of the scribe.**
 תוספות presents a difficulty with this view that טעמא דרב כטעמא דשמואל:
-**אבל קצת קשה דלקמן¹⁷ פריך לרב הונא דאמר¹⁸ תליוהו וזבין זביניה זביני –
-However there is a slight difficulty for later** רב המנונא **challenges רב הונא who maintains that a forced sale is a valid sale;** the question was –
-**מהא דאמר שמואל¹⁹ אף בשטר לא קנה –
-From this which שמואל ruled that** the buyer **is not קונה even** if the sale was made **with a שטר –
-ואי תלוי הדבר באחריות מאי קשה ליה משמואל²⁰ טפי מרב:**
+**אבל קצת קשה דלקמן¹⁷ פריך לרב הונא דאמר¹⁸ תליוהו וזבין זביניה זביני –**
+**However there is a slight difficulty for later** רב המנונא **challenges רב הונא who maintains that a forced sale is a valid sale;** the question was –
+**מהא דאמר שמואל¹⁹ אף בשטר לא קנה –**
+**From this which שמואל ruled that** the buyer **is not קונה even** if the sale was made **with a שטר –**
+**ואי תלוי הדבר באחריות מאי קשה ליה משמואל²⁰ טפי מרב:**
 **However if** the validity of the sale **depends only if there was אחריות, so why is there a difficulty from שמואל more than from רב?!** תוספות does not answer this question.
 
 SUMMARY
@@ -1598,14 +1598,14 @@ footnotes:
 ורב ביבי מסיים בה כו'. ק"ק הלשון דהא רב ביבי פליג כדאמרי' לקמן ורב הונא לא מיירי בהכי אלא בהודה ולא במנה:
 
 
-**ורב ביבי מסיים בה כולי—And *Rav Bibi*******concluded it, etc.**
+**ורב ביבי מסיים בה כולי—And *Rav Bibi* concluded it, etc.**
 
 OVERVIEW
 רב נחמן related from the name of רב הונא that even if the גזלן brought proof that he bought the field (a שטר), nevertheless the proof is insufficient and he does not get to retain the field. The גמרא stated that רב ביבי concluded in the name of ר"נ that (even though) the גזלן does not receive the field, but he receives back the money¹ which he paid for the field.²
 ----------------------------
-**קצת קשה הלשון³ דהא רב ביבי פליג כדאמרינן לקמן⁴ –
-The language is somewhat difficult** to accept, **for ר"ב argues** with ר"ה **as** the גמרא **states later –
-ורב הונא לא מיירי בהכי⁵ אלא בהודה ולא במנה:**
+**קצת קשה הלשון³ דהא רב ביבי פליג כדאמרינן לקמן⁴ –**
+**The language is somewhat difficult** to accept, **for ר"ב argues** with ר"ה **as** the גמרא **states later –**
+**ורב הונא לא מיירי בהכי⁵ אלא בהודה ולא במנה:**
 **Since ר"ה is not discussing this** case **but rather only** a case where the owner **admitted** to receiving money, **but not a** case where the money **was counted** in the presence of עדים; in that case it is a valid sale
 
 SUMMARY

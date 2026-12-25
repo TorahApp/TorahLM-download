@@ -27,7 +27,7 @@ Versions (En):
 [https://torahapp.org/share/book/Amos/r/1:1](https://torahapp.org/share/book/Amos/r/1:1)
 
 
-דִּבְרֵ֣י עָמ֔וֹס אֲשֶׁר־הָיָ֥ה בַנֹּקְדִ֖ים מִתְּק֑וֹעַ אֲשֶׁר֩ חָזָ֨ה עַל־יִשְׂרָאֵ֜ל בִּימֵ֣י**׀** עֻזִּיָּ֣ה מֶלֶךְ־יְהוּדָ֗ה וּבִימֵ֞י יָרׇבְעָ֤ם בֶּן־יוֹאָשׁ֙ מֶ֣לֶךְ יִשְׂרָאֵ֔ל שְׁנָתַ֖יִם לִפְנֵ֥י הָרָֽעַשׁ׃
+דִּבְרֵ֣י עָמ֔וֹס אֲשֶׁר־הָיָ֥ה בַנֹּקְדִ֖ים מִתְּק֑וֹעַ אֲשֶׁר֩ חָזָ֨ה עַל־יִשְׂרָאֵ֜ל בִּימֵ֣י **׀** עֻזִּיָּ֣ה מֶלֶךְ־יְהוּדָ֗ה וּבִימֵ֞י יָרׇבְעָ֤ם בֶּן־יוֹאָשׁ֙ מֶ֣לֶךְ יִשְׂרָאֵ֔ל שְׁנָתַ֖יִם לִפְנֵ֥י הָרָֽעַשׁ׃
 
 
 The words of ῾Amos, who was among the herdmen of Teqoa which he saw concerning Yisra᾽el in the day of ῾Uzziyya king of Yehuda, and in the days of Yorov῾am the son of Yo᾽ash king of Yisra᾽el, two years before the earthquake.
@@ -38,7 +38,7 @@ The words of ῾Amos, who was among the herdmen of Teqoa which he saw concerning
 [https://torahapp.org/share/book/Amos/r/1:2](https://torahapp.org/share/book/Amos/r/1:2)
 
 
-וַיֹּאמַ֓ר**׀** יְהֹוָה֙ מִצִּיּ֣וֹן יִשְׁאָ֔ג וּמִירוּשָׁלַ֖͏ִם יִתֵּ֣ן קוֹל֑וֹ וְאָֽבְלוּ֙ נְא֣וֹת הָרֹעִ֔ים וְיָבֵ֖שׁ רֹ֥אשׁ הַכַּרְמֶֽל׃{פ}
+וַיֹּאמַ֓ר **׀** יְהֹוָה֙ מִצִּיּ֣וֹן יִשְׁאָ֔ג וּמִירוּשָׁלַ֖͏ִם יִתֵּ֣ן קוֹל֑וֹ וְאָֽבְלוּ֙ נְא֣וֹת הָרֹעִ֔ים וְיָבֵ֖שׁ רֹ֥אשׁ הַכַּרְמֶֽל׃ {פ}
 
 
 And he said, The Lord will roar from Żiyyon, and utter his voice from Yerushalayim; and the pastures of the shepherds shall mourn, and the top of Karmel shall wither.
@@ -71,7 +71,7 @@ but I will send a fire into the house of Ḥaza᾽el, which will devour the pala
 [https://torahapp.org/share/book/Amos/r/1:5](https://torahapp.org/share/book/Amos/r/1:5)
 
 
-וְשָֽׁבַרְתִּי֙ בְּרִ֣יחַ דַּמֶּ֔שֶׂק וְהִכְרַתִּ֤י יוֹשֵׁב֙ מִבִּקְעַת־אָ֔וֶן וְתוֹמֵ֥ךְ שֵׁ֖בֶט מִבֵּ֣ית עֶ֑דֶן וְגָל֧וּ עַם־אֲרָ֛ם קִ֖ירָה אָמַ֥ר יְהֹוָֽה׃{פ}
+וְשָֽׁבַרְתִּי֙ בְּרִ֣יחַ דַּמֶּ֔שֶׂק וְהִכְרַתִּ֤י יוֹשֵׁב֙ מִבִּקְעַת־אָ֔וֶן וְתוֹמֵ֥ךְ שֵׁ֖בֶט מִבֵּ֣ית עֶ֑דֶן וְגָל֧וּ עַם־אֲרָ֛ם קִ֖ירָה אָמַ֥ר יְהֹוָֽה׃ {פ}
 
 
 And I will break the bar of Dammeseq, and cut off the inhabitant from the valley of Aven, and him who holds the sceptre from the house of ῾Eden: and the people of Aram shall go into exile to Qir, says the Lord.
@@ -104,7 +104,7 @@ but I will send a fire on the wall of ῾Azza, which shall devour its palaces:
 [https://torahapp.org/share/book/Amos/r/1:8](https://torahapp.org/share/book/Amos/r/1:8)
 
 
-וְהִכְרַתִּ֤י יוֹשֵׁב֙ מֵֽאַשְׁדּ֔וֹד וְתוֹמֵ֥ךְ שֵׁ֖בֶט מֵֽאַשְׁקְל֑וֹן וַהֲשִׁיב֨וֹתִי יָדִ֜י עַל־עֶקְר֗וֹן וְאָֽבְדוּ֙ שְׁאֵרִ֣ית פְּלִשְׁתִּ֔ים אָמַ֖ר אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+וְהִכְרַתִּ֤י יוֹשֵׁב֙ מֵֽאַשְׁדּ֔וֹד וְתוֹמֵ֥ךְ שֵׁ֖בֶט מֵֽאַשְׁקְל֑וֹן וַהֲשִׁיב֨וֹתִי יָדִ֜י עַל־עֶקְר֗וֹן וְאָֽבְדוּ֙ שְׁאֵרִ֣ית פְּלִשְׁתִּ֔ים אָמַ֖ר אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 and I will cut off the inhabitant from Ashdod, and him who holds the sceptre from Ashqelon, and I will turn my hand against ῾Eqron: and the remnant of the Pelishtim shall perish, says the Lord God.
@@ -126,7 +126,7 @@ Thus says the Lord; For three transgressions of Żor, I will turn away its punis
 [https://torahapp.org/share/book/Amos/r/1:10](https://torahapp.org/share/book/Amos/r/1:10)
 
 
-וְשִׁלַּ֥חְתִּי אֵ֖שׁ בְּח֣וֹמַת צֹ֑ר וְאָכְלָ֖ה אַרְמְנוֹתֶֽיהָ׃{פ}
+וְשִׁלַּ֥חְתִּי אֵ֖שׁ בְּח֣וֹמַת צֹ֑ר וְאָכְלָ֖ה אַרְמְנוֹתֶֽיהָ׃ {פ}
 
 
 but I will send a fire on the wall of Żor, which shall devour its palaces.
@@ -148,7 +148,7 @@ Thus says the Lord; For three transgressions of Edom, I will turn away its punis
 [https://torahapp.org/share/book/Amos/r/1:12](https://torahapp.org/share/book/Amos/r/1:12)
 
 
-וְשִׁלַּ֥חְתִּי אֵ֖שׁ בְּתֵימָ֑ן וְאָכְלָ֖ה אַרְמְנ֥וֹת בׇּצְרָֽה׃{פ}
+וְשִׁלַּ֥חְתִּי אֵ֖שׁ בְּתֵימָ֑ן וְאָכְלָ֖ה אַרְמְנ֥וֹת בׇּצְרָֽה׃ {פ}
 
 
 but I will send a fire upon Teman, which shall devour the palaces of Bożra.
@@ -181,7 +181,7 @@ but I will kindle a fire in the wall of Rabba, and it shall devour its palaces, 
 [https://torahapp.org/share/book/Amos/r/1:15](https://torahapp.org/share/book/Amos/r/1:15)
 
 
-וְהָלַ֥ךְ מַלְכָּ֖ם בַּגּוֹלָ֑ה ה֧וּא וְשָׂרָ֛יו יַחְדָּ֖ו אָמַ֥ר יְהֹוָֽה׃{פ}
+וְהָלַ֥ךְ מַלְכָּ֖ם בַּגּוֹלָ֑ה ה֧וּא וְשָׂרָ֛יו יַחְדָּ֖ו אָמַ֥ר יְהֹוָֽה׃ {פ}
 
 
 and their king shall go into exile, he and his princes together, says the Lord.
@@ -217,7 +217,7 @@ but I will send a fire upon Mo᾽av, and it shall devour the palaces of Qeriyyot
 [https://torahapp.org/share/book/Amos/r/2:3](https://torahapp.org/share/book/Amos/r/2:3)
 
 
-וְהִכְרַתִּ֥י שׁוֹפֵ֖ט מִקִּרְבָּ֑הּ וְכׇל־שָׂרֶ֛יהָ אֶהֱר֥וֹג עִמּ֖וֹ אָמַ֥ר יְהֹוָֽה׃{פ}
+וְהִכְרַתִּ֥י שׁוֹפֵ֖ט מִקִּרְבָּ֑הּ וְכׇל־שָׂרֶ֛יהָ אֶהֱר֥וֹג עִמּ֖וֹ אָמַ֥ר יְהֹוָֽה׃ {פ}
 
 
 and I will cut off the judge from their midst, and will slay all his princes with him, says the Lord.
@@ -239,7 +239,7 @@ Thus says the Lord; For three transgressions of Yehuda, I will turn away his pun
 [https://torahapp.org/share/book/Amos/r/2:5](https://torahapp.org/share/book/Amos/r/2:5)
 
 
-וְשִׁלַּ֥חְתִּי אֵ֖שׁ בִּֽיהוּדָ֑ה וְאָכְלָ֖ה אַרְמְנ֥וֹת יְרוּשָׁלָֽ͏ִם׃{פ}
+וְשִׁלַּ֥חְתִּי אֵ֖שׁ בִּֽיהוּדָ֑ה וְאָכְלָ֖ה אַרְמְנ֥וֹת יְרוּשָׁלָֽ͏ִם׃ {פ}
 
 
 but I will send a fire upon Yehuda, and it shall devour the palaces of Yerushalayim.
@@ -360,7 +360,7 @@ nor shall he who handles the bow stand; and he who is swift of foot shall not de
 [https://torahapp.org/share/book/Amos/r/2:16](https://torahapp.org/share/book/Amos/r/2:16)
 
 
-וְאַמִּ֥יץ לִבּ֖וֹ בַּגִּבּוֹרִ֑ים עָר֛וֹם יָנ֥וּס בַּיּוֹם־הַה֖וּא נְאֻם־יְהֹוָֽה׃{פ}
+וְאַמִּ֥יץ לִבּ֖וֹ בַּגִּבּוֹרִ֑ים עָר֛וֹם יָנ֥וּס בַּיּוֹם־הַה֖וּא נְאֻם־יְהֹוָֽה׃ {פ}
 
 
 And he who is courageous among the mighty shall flee away naked on that day, says the Lord.
@@ -473,7 +473,7 @@ Publish in the palaces at Ashdod, and in the palaces in the land of Miżrayim, a
 [https://torahapp.org/share/book/Amos/r/3:10](https://torahapp.org/share/book/Amos/r/3:10)
 
 
-וְלֹא־יָדְע֥וּ עֲשׂוֹת־נְכֹחָ֖ה נְאֻם־יְהֹוָ֑ה הָא֥וֹצְרִ֛ים חָמָ֥ס וָשֹׁ֖ד בְּאַרְמְנוֹתֵיהֶֽם׃{פ}
+וְלֹא־יָדְע֥וּ עֲשׂוֹת־נְכֹחָ֖ה נְאֻם־יְהֹוָ֑ה הָא֥וֹצְרִ֛ים חָמָ֥ס וָשֹׁ֖ד בְּאַרְמְנוֹתֵיהֶֽם׃ {פ}
 
 
 For they know not to do right, says the Lord, who store up violence and robbery in their palaces.
@@ -528,7 +528,7 @@ that in the day that I shall visit the transgressions of Yisra᾽el upon him I w
 [https://torahapp.org/share/book/Amos/r/3:15](https://torahapp.org/share/book/Amos/r/3:15)
 
 
-וְהִכֵּיתִ֥י בֵית־הַחֹ֖רֶף עַל־בֵּ֣ית הַקָּ֑יִץ וְאָבְד֞וּ בָּתֵּ֣י הַשֵּׁ֗ן וְסָפ֛וּ בָּתִּ֥ים רַבִּ֖ים נְאֻם־יְהֹוָֽה׃{ס}
+וְהִכֵּיתִ֥י בֵית־הַחֹ֖רֶף עַל־בֵּ֣ית הַקָּ֑יִץ וְאָבְד֞וּ בָּתֵּ֣י הַשֵּׁ֗ן וְסָפ֛וּ בָּתִּ֥ים רַבִּ֖ים נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 And I will smite the winter house and the summer house together; and the houses of ivory shall perish, and the great houses shall have an end, says the Lord.
@@ -630,7 +630,7 @@ So two or three cities wandered to one city, to drink water; but they were not s
 [https://torahapp.org/share/book/Amos/r/4:9](https://torahapp.org/share/book/Amos/r/4:9)
 
 
-הִכֵּ֣יתִי אֶתְכֶם֮ בַּשִּׁדָּפ֣וֹן וּבַיֵּרָקוֹן֒ הַרְבּ֨וֹת גַּנּוֹתֵיכֶ֧ם וְכַרְמֵיכֶ֛ם וּתְאֵנֵיכֶ֥ם וְזֵיתֵיכֶ֖ם יֹאכַ֣ל הַגָּזָ֑ם וְלֹא־שַׁבְתֶּ֥ם עָדַ֖י נְאֻם־יְהֹוָֽה׃{ס}
+הִכֵּ֣יתִי אֶתְכֶם֮ בַּשִּׁדָּפ֣וֹן וּבַיֵּרָקוֹן֒ הַרְבּ֨וֹת גַּנּוֹתֵיכֶ֧ם וְכַרְמֵיכֶ֛ם וּתְאֵנֵיכֶ֥ם וְזֵיתֵיכֶ֖ם יֹאכַ֣ל הַגָּזָ֑ם וְלֹא־שַׁבְתֶּ֥ם עָדַ֖י נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 I have smitten you with blasting and mildew: when your gardens and your vineyards and your fig trees and your olive trees increased, the cutting locust devoured them: yet have you not returned to me, says the Lord.
@@ -674,7 +674,7 @@ Therefore thus will I do to thee, O Yisra᾽el: and because I will do this to th
 [https://torahapp.org/share/book/Amos/r/4:13](https://torahapp.org/share/book/Amos/r/4:13)
 
 
-כִּ֡י הִנֵּה֩ יוֹצֵ֨ר הָרִ֜ים וּבֹרֵ֣א ר֗וּחַ וּמַגִּ֤יד לְאָדָם֙ מַה־שֵּׂח֔וֹ עֹשֵׂ֥ה שַׁ֙חַר֙ עֵיפָ֔ה וְדֹרֵ֖ךְ עַל־בָּ֣מֳתֵי אָ֑רֶץ יְהֹוָ֥ה אֱלֹהֵֽי־צְבָא֖וֹת שְׁמֽוֹ׃{פ}
+כִּ֡י הִנֵּה֩ יוֹצֵ֨ר הָרִ֜ים וּבֹרֵ֣א ר֗וּחַ וּמַגִּ֤יד לְאָדָם֙ מַה־שֵּׂח֔וֹ עֹשֵׂ֥ה שַׁ֙חַר֙ עֵיפָ֔ה וְדֹרֵ֖ךְ עַל־בָּ֣מֳתֵי אָ֑רֶץ יְהֹוָ֥ה אֱלֹהֵֽי־צְבָא֖וֹת שְׁמֽוֹ׃ {פ}
 
 
 For, lo, he that forms the mountains, and creates the wind, and declares to man what is his thought, that makes the morning darkness, and treads upon the high places of the earth, The Lord, the God of hosts, is his name.
@@ -842,7 +842,7 @@ Seek good, and not evil, that you may live: and so the Lord, the God of hosts, s
 [https://torahapp.org/share/book/Amos/r/5:15](https://torahapp.org/share/book/Amos/r/5:15)
 
 
-שִׂנְאוּ־רָע֙ וְאֶ֣הֱבוּ ט֔וֹב וְהַצִּ֥יגוּ בַשַּׁ֖עַר מִשְׁפָּ֑ט אוּלַ֗י יֶחֱנַ֛ן יְהֹוָ֥ה אֱלֹהֵֽי־צְבָא֖וֹת שְׁאֵרִ֥ית יוֹסֵֽף׃{ס}
+שִׂנְאוּ־רָע֙ וְאֶ֣הֱבוּ ט֔וֹב וְהַצִּ֥יגוּ בַשַּׁ֖עַר מִשְׁפָּ֑ט אוּלַ֗י יֶחֱנַ֛ן יְהֹוָ֥ה אֱלֹהֵֽי־צְבָא֖וֹת שְׁאֵרִ֥ית יוֹסֵֽף׃ {ס}
 
 
 Hate the evil, and love the good, and establish justice in the gate: it may be that the Lord God of hosts will be gracious to the remnant of Yosef.
@@ -864,7 +864,7 @@ Therefore the Lord, the God of hosts, the Lord, says thus; Lamentation shall the
 [https://torahapp.org/share/book/Amos/r/5:17](https://torahapp.org/share/book/Amos/r/5:17)
 
 
-וּבְכׇל־כְּרָמִ֖ים מִסְפֵּ֑ד כִּֽי־אֶעֱבֹ֥ר בְּקִרְבְּךָ֖ אָמַ֥ר יְהֹוָֽה׃{פ}
+וּבְכׇל־כְּרָמִ֖ים מִסְפֵּ֑ד כִּֽי־אֶעֱבֹ֥ר בְּקִרְבְּךָ֖ אָמַ֥ר יְהֹוָֽה׃ {פ}
 
 
 And in all vineyards there shall be wailing: for I will pass through thee, says the Lord.
@@ -974,7 +974,7 @@ But you shall carry Sikkut your king, and Kiyyun, your images, the star image of
 [https://torahapp.org/share/book/Amos/r/5:27](https://torahapp.org/share/book/Amos/r/5:27)
 
 
-וְהִגְלֵיתִ֥י אֶתְכֶ֖ם מֵהָ֣לְאָה לְדַמָּ֑שֶׂק אָמַ֛ר יְהֹוָ֥ה אֱלֹהֵֽי־צְבָא֖וֹת שְׁמֽוֹ׃{פ}
+וְהִגְלֵיתִ֥י אֶתְכֶ֖ם מֵהָ֣לְאָה לְדַמָּ֑שֶׂק אָמַ֛ר יְהֹוָ֥ה אֱלֹהֵֽי־צְבָא֖וֹת שְׁמֽוֹ׃ {פ}
 
 
 and I will cause you to go into exile beyond Dammeseq, says the Lord, whose name is the God of hosts.
@@ -1087,7 +1087,7 @@ And it shall come to pass, if there remain ten men in one house, that they shall
 [https://torahapp.org/share/book/Amos/r/6:10](https://torahapp.org/share/book/Amos/r/6:10)
 
 
-וּנְשָׂא֞וֹ דּוֹד֣וֹ וּמְסָֽרְפ֗וֹ לְהוֹצִ֣יא עֲצָמִים֮ מִן־הַבַּיִת֒ וְאָמַ֞ר לַאֲשֶׁ֨ר בְּיַרְכְּתֵ֥י הַבַּ֛יִת הַע֥וֹד עִמָּ֖ךְ וְאָמַ֣ר אָ֑פֶס וְאָמַ֣ר הָ֔ס כִּ֛י לֹ֥א לְהַזְכִּ֖יר בְּשֵׁ֥ם יְהֹוָֽה׃{ס}
+וּנְשָׂא֞וֹ דּוֹד֣וֹ וּמְסָֽרְפ֗וֹ לְהוֹצִ֣יא עֲצָמִים֮ מִן־הַבַּיִת֒ וְאָמַ֞ר לַאֲשֶׁ֨ר בְּיַרְכְּתֵ֥י הַבַּ֛יִת הַע֥וֹד עִמָּ֖ךְ וְאָמַ֣ר אָ֑פֶס וְאָמַ֣ר הָ֔ס כִּ֛י לֹ֥א לְהַזְכִּ֖יר בְּשֵׁ֥ם יְהֹוָֽה׃ {ס}
 
 
 And if a man’s uncle, he that burns him, shall take him up, to bring the bones out of the house, and shall say to him that is in the recesses of the house, Is there yet any with thee? and he shall say, No; then shall he say, Hold thy tongue: for we must not make mention of the name of the Lord.
@@ -1131,7 +1131,7 @@ you who rejoice in a thing of nought, who say, Have we not taken to us horns by 
 [https://torahapp.org/share/book/Amos/r/6:14](https://torahapp.org/share/book/Amos/r/6:14)
 
 
-כִּ֡י הִנְנִי֩ מֵקִ֨ים עֲלֵיכֶ֜ם בֵּ֣ית יִשְׂרָאֵ֗ל נְאֻם־יְהֹוָ֛ה אֱלֹהֵ֥י הַצְּבָא֖וֹת גּ֑וֹי וְלָחֲצ֥וּ אֶתְכֶ֛ם מִלְּב֥וֹא חֲמָ֖ת עַד־נַ֥חַל הָעֲרָבָֽה׃{פ}
+כִּ֡י הִנְנִי֩ מֵקִ֨ים עֲלֵיכֶ֜ם בֵּ֣ית יִשְׂרָאֵ֗ל נְאֻם־יְהֹוָ֛ה אֱלֹהֵ֥י הַצְּבָא֖וֹת גּ֑וֹי וְלָחֲצ֥וּ אֶתְכֶ֛ם מִלְּב֥וֹא חֲמָ֖ת עַד־נַ֥חַל הָעֲרָבָֽה׃ {פ}
 
 
 For, behold, I will raise up against you a nation, O house of Yisra᾽el, says the Lord the God of hosts; and they shall afflict you from the entrance of Ḥamat to the wadi of the ῾Arava.
@@ -1200,7 +1200,7 @@ Then I said, O Lord God, cease, I beseech thee: how shall Ya῾aqov stand? for h
 [https://torahapp.org/share/book/Amos/r/7:6](https://torahapp.org/share/book/Amos/r/7:6)
 
 
-נִחַ֥ם יְהֹוָ֖ה עַל־זֹ֑את גַּם־הִיא֙ לֹ֣א תִֽהְיֶ֔ה אָמַ֖ר אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+נִחַ֥ם יְהֹוָ֖ה עַל־זֹ֑את גַּם־הִיא֙ לֹ֣א תִֽהְיֶ֔ה אָמַ֖ר אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 The Lord relented concerning this: This also shall not be, said the Lord God.
@@ -1233,7 +1233,7 @@ And the Lord said to me, ῾Amos, what dost thou see? And I said, A plumbline. T
 [https://torahapp.org/share/book/Amos/r/7:9](https://torahapp.org/share/book/Amos/r/7:9)
 
 
-וְנָשַׁ֙מּוּ֙ בָּמ֣וֹת יִשְׂחָ֔ק וּמִקְדְּשֵׁ֥י יִשְׂרָאֵ֖ל יֶחֱרָ֑בוּ וְקַמְתִּ֛י עַל־בֵּ֥ית יָרׇבְעָ֖ם בֶּחָֽרֶב׃{ס}
+וְנָשַׁ֙מּוּ֙ בָּמ֣וֹת יִשְׂחָ֔ק וּמִקְדְּשֵׁ֥י יִשְׂרָאֵ֖ל יֶחֱרָ֑בוּ וְקַמְתִּ֛י עַל־בֵּ֥ית יָרׇבְעָ֖ם בֶּחָֽרֶב׃ {ס}
 
 
 and the high places of Yisĥaq shall be desolate, and the sanctuaries of Yisra᾽el shall be laid waste; and I will rise against the house of Yorov῾am with the sword.
@@ -1255,7 +1255,7 @@ Then Amażya the priest of Bet-el sent to Yorov῾am king of Yisra᾽el, saying,
 [https://torahapp.org/share/book/Amos/r/7:11](https://torahapp.org/share/book/Amos/r/7:11)
 
 
-כִּי־כֹה֙ אָמַ֣ר עָמ֔וֹס בַּחֶ֖רֶב יָמ֣וּת יָרׇבְעָ֑ם וְיִ֨שְׂרָאֵ֔ל גָּלֹ֥ה יִגְלֶ֖ה מֵעַ֥ל אַדְמָתֽוֹ׃{ס}
+כִּי־כֹה֙ אָמַ֣ר עָמ֔וֹס בַּחֶ֖רֶב יָמ֣וּת יָרׇבְעָ֑ם וְיִ֨שְׂרָאֵ֔ל גָּלֹ֥ה יִגְלֶ֖ה מֵעַ֥ל אַדְמָתֽוֹ׃ {ס}
 
 
 For thus ῾Amos says, Yorov῾am shall die by the sword, and Yisra᾽el shall surely be led away into exile out of their own land.
@@ -1321,7 +1321,7 @@ Now therefore hear the word of the Lord: Thou sayst, Do not prophesy against Yis
 [https://torahapp.org/share/book/Amos/r/7:17](https://torahapp.org/share/book/Amos/r/7:17)
 
 
-לָכֵ֞ן כֹּה־אָמַ֣ר יְהֹוָ֗ה אִשְׁתְּךָ֞ בָּעִ֤יר תִּזְנֶה֙ וּבָנֶ֤יךָ וּבְנֹתֶ֙יךָ֙ בַּחֶ֣רֶב יִפֹּ֔לוּ וְאַדְמָתְךָ֖ בַּחֶ֣בֶל תְּחֻלָּ֑ק וְאַתָּ֗ה עַל־אֲדָמָ֤ה טְמֵאָה֙ תָּמ֔וּת וְיִ֨שְׂרָאֵ֔ל גָּלֹ֥ה יִגְלֶ֖ה מֵעַ֥ל אַדְמָתֽוֹ׃{פ}
+לָכֵ֞ן כֹּה־אָמַ֣ר יְהֹוָ֗ה אִשְׁתְּךָ֞ בָּעִ֤יר תִּזְנֶה֙ וּבָנֶ֤יךָ וּבְנֹתֶ֙יךָ֙ בַּחֶ֣רֶב יִפֹּ֔לוּ וְאַדְמָתְךָ֖ בַּחֶ֣בֶל תְּחֻלָּ֑ק וְאַתָּ֗ה עַל־אֲדָמָ֤ה טְמֵאָה֙ תָּמ֔וּת וְיִ֨שְׂרָאֵ֔ל גָּלֹ֥ה יִגְלֶ֖ה מֵעַ֥ל אַדְמָתֽוֹ׃ {פ}
 
 
 Therefore thus says the Lord; Thy wife shall be a harlot in the city, and thy sons and thy daughters shall fall by the sword, and thy land shall be divided by line; and thou shalt die in an unclean land: and Yisra᾽el shall surely go into Exile out of his land.
@@ -1357,7 +1357,7 @@ And he said, ῾Amos, what seest thou? And I said, A basket of summer fruit. The
 [https://torahapp.org/share/book/Amos/r/8:3](https://torahapp.org/share/book/Amos/r/8:3)
 
 
-וְהֵילִ֜ילוּ שִׁיר֤וֹת הֵיכָל֙ בַּיּ֣וֹם הַה֔וּא נְאֻ֖ם אֲדֹנָ֣י יֱהֹוִ֑ה רַ֣ב הַפֶּ֔גֶר בְּכׇל־מָק֖וֹם הִשְׁלִ֥יךְ הָֽס׃{פ}
+וְהֵילִ֜ילוּ שִׁיר֤וֹת הֵיכָל֙ בַּיּ֣וֹם הַה֔וּא נְאֻ֖ם אֲדֹנָ֣י יֱהֹוִ֑ה רַ֣ב הַפֶּ֔גֶר בְּכׇל־מָק֖וֹם הִשְׁלִ֥יךְ הָֽס׃ {פ}
 
 
 And the songs of the temple shall become wailings on that day, says the Lord God: many will be the dead bodies; in every place they shall be cast forth; O hush.
@@ -1412,7 +1412,7 @@ The Lord has sworn by the pride of Ya῾aqov, saying, Surely I will never forget
 [https://torahapp.org/share/book/Amos/r/8:8](https://torahapp.org/share/book/Amos/r/8:8)
 
 
-הַ֤עַל זֹאת֙ לֹא־תִרְגַּ֣ז הָאָ֔רֶץ וְאָבַ֖ל כׇּל־יוֹשֵׁ֣ב בָּ֑הּ וְעָלְתָ֤ה כָאֹר֙ כֻּלָּ֔הּ וְנִגְרְשָׁ֥ה (ונשקה) [וְנִשְׁקְעָ֖ה] כִּיא֥וֹר מִצְרָֽיִם׃{פ}
+הַ֤עַל זֹאת֙ לֹא־תִרְגַּ֣ז הָאָ֔רֶץ וְאָבַ֖ל כׇּל־יוֹשֵׁ֣ב בָּ֑הּ וְעָלְתָ֤ה כָאֹר֙ כֻּלָּ֔הּ וְנִגְרְשָׁ֥ה (ונשקה) [וְנִשְׁקְעָ֖ה] כִּיא֥וֹר מִצְרָֽיִם׃ {פ}
 
 
 Shall not the land tremble for this, and everyone mourn that dwells in it? and it shall all rise up like the River; and it shall overflow and sink down like the River of Miżrayim.
@@ -1423,7 +1423,7 @@ Shall not the land tremble for this, and everyone mourn that dwells in it? and i
 [https://torahapp.org/share/book/Amos/r/8:9](https://torahapp.org/share/book/Amos/r/8:9)
 
 
-וְהָיָ֣ה**׀** בַּיּ֣וֹם הַה֗וּא נְאֻם֙ אֲדֹנָ֣י יֱהֹוִ֔ה וְהֵבֵאתִ֥י הַשֶּׁ֖מֶשׁ בַּֽצׇּהֳרָ֑יִם וְהַחֲשַׁכְתִּ֥י לָאָ֖רֶץ בְּי֥וֹם אֽוֹר׃
+וְהָיָ֣ה **׀** בַּיּ֣וֹם הַה֗וּא נְאֻם֙ אֲדֹנָ֣י יֱהֹוִ֔ה וְהֵבֵאתִ֥י הַשֶּׁ֖מֶשׁ בַּֽצׇּהֳרָ֑יִם וְהַחֲשַׁכְתִּ֥י לָאָ֖רֶץ בְּי֥וֹם אֽוֹר׃
 
 
 And it shall come to pass on that day, says the Lord God, that I will cause the sun to go down at noon, and I will darken the earth in the clear day:
@@ -1434,7 +1434,7 @@ And it shall come to pass on that day, says the Lord God, that I will cause the 
 [https://torahapp.org/share/book/Amos/r/8:10](https://torahapp.org/share/book/Amos/r/8:10)
 
 
-וְהָפַכְתִּ֨י חַגֵּיכֶ֜ם לְאֵ֗בֶל וְכׇל־שִֽׁירֵיכֶם֙ לְקִינָ֔ה וְהַעֲלֵיתִ֤י עַל־כׇּל־מׇתְנַ֙יִם֙ שָׂ֔ק וְעַל־כׇּל־רֹ֖אשׁ קׇרְחָ֑ה וְשַׂמְתִּ֙יהָ֙ כְּאֵ֣בֶל יָחִ֔יד וְאַחֲרִיתָ֖הּ כְּי֥וֹם מָֽר׃{פ}
+וְהָפַכְתִּ֨י חַגֵּיכֶ֜ם לְאֵ֗בֶל וְכׇל־שִֽׁירֵיכֶם֙ לְקִינָ֔ה וְהַעֲלֵיתִ֤י עַל־כׇּל־מׇתְנַ֙יִם֙ שָׂ֔ק וְעַל־כׇּל־רֹ֖אשׁ קׇרְחָ֑ה וְשַׂמְתִּ֙יהָ֙ כְּאֵ֣בֶל יָחִ֔יד וְאַחֲרִיתָ֖הּ כְּי֥וֹם מָֽר׃ {פ}
 
 
 and I will turn your feasts into mourning, and all your songs into lamentation; and I will bring up sackcloth upon all loins, and baldness upon every head; and I will make it as the mourning for an only son, and its end like a bitter day.
@@ -1445,7 +1445,7 @@ and I will turn your feasts into mourning, and all your songs into lamentation; 
 [https://torahapp.org/share/book/Amos/r/8:11](https://torahapp.org/share/book/Amos/r/8:11)
 
 
-הִנֵּ֣ה**׀** יָמִ֣ים בָּאִ֗ים נְאֻם֙ אֲדֹנָ֣י יֱהֹוִ֔ה וְהִשְׁלַחְתִּ֥י רָעָ֖ב בָּאָ֑רֶץ לֹא־רָעָ֤ב לַלֶּ֙חֶם֙ וְלֹא־צָמָ֣א לַמַּ֔יִם כִּ֣י אִם־לִשְׁמֹ֔עַ אֵ֖ת דִּבְרֵ֥י יְהֹוָֽה׃
+הִנֵּ֣ה **׀** יָמִ֣ים בָּאִ֗ים נְאֻם֙ אֲדֹנָ֣י יֱהֹוִ֔ה וְהִשְׁלַחְתִּ֥י רָעָ֖ב בָּאָ֑רֶץ לֹא־רָעָ֤ב לַלֶּ֙חֶם֙ וְלֹא־צָמָ֣א לַמַּ֔יִם כִּ֣י אִם־לִשְׁמֹ֔עַ אֵ֖ת דִּבְרֵ֥י יְהֹוָֽה׃
 
 
 Behold, days are coming, says the Lord God, when I will send a famine in the land, not a famine for bread, nor a thirst for water, but for hearing the words of the 
@@ -1479,7 +1479,7 @@ In that day shall the fair virgins and young men faint for thirst.
 [https://torahapp.org/share/book/Amos/r/8:14](https://torahapp.org/share/book/Amos/r/8:14)
 
 
-הַנִּשְׁבָּעִים֙ בְּאַשְׁמַ֣ת שֹֽׁמְר֔וֹן וְאָמְר֗וּ חֵ֤י אֱלֹהֶ֙יךָ֙ דָּ֔ן וְחֵ֖י דֶּ֣רֶךְ בְּאֵֽר־שָׁ֑בַע וְנָפְל֖וּ וְלֹא־יָק֥וּמוּ עֽוֹד׃{פ}
+הַנִּשְׁבָּעִים֙ בְּאַשְׁמַ֣ת שֹֽׁמְר֔וֹן וְאָמְר֗וּ חֵ֤י אֱלֹהֶ֙יךָ֙ דָּ֔ן וְחֵ֖י דֶּ֣רֶךְ בְּאֵֽר־שָׁ֑בַע וְנָפְל֖וּ וְלֹא־יָק֥וּמוּ עֽוֹד׃ {פ}
 
 
 They that swear by the sin of Shomeron, and say, As thy god, O Dan, lives; and As the road to Be᾽er-sheva lives; they shall fall, and never rise up again.
@@ -1548,7 +1548,7 @@ And the Lord God of hosts is he that touches the land, and it melts, and all tha
 [https://torahapp.org/share/book/Amos/r/9:6](https://torahapp.org/share/book/Amos/r/9:6)
 
 
-הַבּוֹנֶ֤ה בַשָּׁמַ֙יִם֙ מַעֲלוֹתָ֔ו וַאֲגֻדָּת֖וֹ עַל־אֶ֣רֶץ יְסָדָ֑הּ הַקֹּרֵ֣א לְמֵֽי־הַיָּ֗ם וַֽיִּשְׁפְּכֵ֛ם עַל־פְּנֵ֥י הָאָ֖רֶץ יְהֹוָ֥ה שְׁמֽוֹ׃{פ}
+הַבּוֹנֶ֤ה בַשָּׁמַ֙יִם֙ מַעֲלוֹתָ֔ו וַאֲגֻדָּת֖וֹ עַל־אֶ֣רֶץ יְסָדָ֑הּ הַקֹּרֵ֣א לְמֵֽי־הַיָּ֗ם וַֽיִּשְׁפְּכֵ֛ם עַל־פְּנֵ֥י הָאָ֖רֶץ יְהֹוָ֥ה שְׁמֽוֹ׃ {פ}
 
 
 It is he that builds his upper chambers in the heavens, and has founded his stairway in the earth; he that calls for the waters of the sea, and pours them out upon the face of the earth: the Lord is his name.
@@ -1570,7 +1570,7 @@ Are you not as much mine as the children of the Kushiyyim, O children of Yisra�
 [https://torahapp.org/share/book/Amos/r/9:8](https://torahapp.org/share/book/Amos/r/9:8)
 
 
-הִנֵּ֞ה עֵינֵ֣י**׀** אֲדֹנָ֣י יֱהֹוִ֗ה בַּמַּמְלָכָה֙ הַֽחַטָּאָ֔ה וְהִשְׁמַדְתִּ֣י אֹתָ֔הּ מֵעַ֖ל פְּנֵ֣י הָאֲדָמָ֑ה אֶ֗פֶס כִּ֠י לֹ֣א הַשְׁמֵ֥יד אַשְׁמִ֛יד אֶת־בֵּ֥ית יַעֲקֹ֖ב נְאֻם־יְהֹוָֽה׃
+הִנֵּ֞ה עֵינֵ֣י **׀** אֲדֹנָ֣י יֱהֹוִ֗ה בַּמַּמְלָכָה֙ הַֽחַטָּאָ֔ה וְהִשְׁמַדְתִּ֣י אֹתָ֔הּ מֵעַ֖ל פְּנֵ֣י הָאֲדָמָ֑ה אֶ֗פֶס כִּ֠י לֹ֣א הַשְׁמֵ֥יד אַשְׁמִ֛יד אֶת־בֵּ֥ית יַעֲקֹ֖ב נְאֻם־יְהֹוָֽה׃
 
 
 Behold, the eyes of the Lord God are upon the sinful kingdom, and I will destroy it from off the face of the earth; except that I will not utterly destroy the house of Ya῾aqov, says the Lord.
@@ -1614,7 +1614,7 @@ On that day I will raise up the tabernacle of David that is fallen, and repair i
 [https://torahapp.org/share/book/Amos/r/9:12](https://torahapp.org/share/book/Amos/r/9:12)
 
 
-לְמַ֨עַן יִֽירְשׁ֜וּ אֶת־שְׁאֵרִ֤ית אֱדוֹם֙ וְכׇל־הַגּוֹיִ֔ם אֲשֶׁר־נִקְרָ֥א שְׁמִ֖י עֲלֵיהֶ֑ם נְאֻם־יְהֹוָ֖ה עֹ֥שֶׂה זֹּֽאת׃{פ}
+לְמַ֨עַן יִֽירְשׁ֜וּ אֶת־שְׁאֵרִ֤ית אֱדוֹם֙ וְכׇל־הַגּוֹיִ֔ם אֲשֶׁר־נִקְרָ֥א שְׁמִ֖י עֲלֵיהֶ֑ם נְאֻם־יְהֹוָ֖ה עֹ֥שֶׂה זֹּֽאת׃ {פ}
 
 
 that they may possess the remnant of Edom, and of all the nations, who are called by my name, says the Lord who does this.

@@ -59,7 +59,7 @@ Rebbi says, “There are four watches in a night. [There is a unit of time calle
 [https://torahapp.org/share/book/Tosefta%20Berakhot/r/1:4](https://torahapp.org/share/book/Tosefta%20Berakhot/r/1:4)
 
 
-מאימתי קורין את שמע בשחרית אחרים אומרי' כדי שיהא ממנו [רואה] חבירו ברחוק ד' אמות ומכירו מצותה עם הנץ החמה כדי שיהא סומך גאולה לתפלה ונמצא מתפלל ביום אמר רבי יהודה פעם אחת הייתי מהלך אחר ר"ע ואחר ר"א בן עזריה הגיע זמן קריאת שמע כמדומה אני שנתייאשו מלקרות אלא שעוסקין בצרכי צבור קריתי ושניתי ואח"כ התחילו הן וכבר נראתה חמה על ראשי ההרים.
+מאימתי קורין את שמע בשחרית אחרים אומרי' כדי שיהא (ממנו) [רואה] חבירו ברחוק ד' אמות ומכירו מצותה עם הנץ החמה כדי שיהא סומך גאולה לתפלה ונמצא מתפלל ביום אמר רבי יהודה פעם אחת הייתי מהלך אחר ר"ע ואחר ר"א בן עזריה הגיע זמן קריאת שמע כמדומה אני שנתייאשו מלקרות אלא שעוסקין בצרכי צבור קריתי ושניתי ואח"כ התחילו הן וכבר נראתה חמה על ראשי ההרים.
 
 
 From when do we read the Shema in the morning? Acherim (Others) say, “[from the time] when his friend will be four amot away from him and he recognizes him.” The mitzvah [to say it] is with sunrise in order to connect redemption (Geulah) to prayer (Tefillah), and it will come out that he will pray during the day. Rebbi Yehudah said, “One time I was walking behind Rebbi Akiva and Rebbi Elazar Ben Azaryah and the time came to read the Shema. I supposed they gave up on reading the Shema [right away] because they were busy with the needs of the community. I read [the Shema] and [then] learned [some Torah] and after that they began [reading the Shema], and the sun could already be seen above the mountain tops.”
@@ -114,7 +114,7 @@ These are the Berachot (blessings) which are [coined to be] short: One who bless
 [https://torahapp.org/share/book/Tosefta%20Berakhot/r/1:9](https://torahapp.org/share/book/Tosefta%20Berakhot/r/1:9)
 
 
-אלו ברכות שאין חותמין בהן [בברוך] המברך על הפירות ועל המצות ברכת המזון [הזימון] וברכה אחרונה שבברכת המזון ר"י הגלילי היה חותם בברכה אחרונה שבבהמ"ז ומאריך בה.
+אלו ברכות שאין חותמין בהן [בברוך] המברך על הפירות ועל המצות ברכת (המזון) [הזימון] וברכה אחרונה שבברכת המזון ר"י הגלילי היה חותם בברכה אחרונה שבבהמ"ז ומאריך בה.
 
 
 These are the Berachot (blessings) which do not seal off with [the phrase] Baruch [Ata Hashem] (Blessed are You Hashem): One that blesses on the fruit, and on the mitzvot, Birkat Hazimun, and the last Beracha in Birkat Hamazon. Rebbi Yossi Hagelili used to seal off the last Beracha in Birkat Hamazon and [therefore] make it long.
@@ -282,7 +282,7 @@ A carrier, even though his burden is on his shoulder, he may read [the Shema]. B
 [https://torahapp.org/share/book/Tosefta%20Berakhot/r/2:8](https://torahapp.org/share/book/Tosefta%20Berakhot/r/2:8)
 
 
-פועלין קורין בראש האילן ומתפללין בראש הזית או בראש התאנה ושאר כל האילנות יורדין למטה ומתפללין בעל הבית בין כך ובין כך יורד למטה ומתפלל פועלין קורין את שמע ומברכין לפניה ולאחריה אוכלין את פתן ומברכין לפניה ולאחריה ומתפללין שלש פעמים שמונה עשרה אבל אין יורדין [מורידין] לפני התיבה.
+פועלין קורין בראש האילן ומתפללין בראש הזית או בראש התאנה ושאר כל האילנות יורדין למטה ומתפללין בעל הבית בין כך ובין כך יורד למטה ומתפלל פועלין קורין את שמע ומברכין לפניה ולאחריה אוכלין את פתן ומברכין לפניה ולאחריה ומתפללין שלש פעמים שמונה עשרה אבל אין (יורדין) [מורידין] לפני התיבה.
 
 
 Workers [must] read [the Shema even while they are sitting] on top of a tree. And they [can] pray [Shmoneh Esreh] on top of an olive tree or on top of a fig tree. But [if they are on top of] all other trees, they [must] go down to pray [Shmoneh Esreh]. The owner of the house [must] go down regardless [what kind of tree he is on top of] and pray [Shmoneh Esreh]. Workers [must] read the Shema and say a Beracha (blessing) before it and after it. [When] they eat their bread they [must] say the Beracha before it and after it. And they [must] pray three times [a day] Shmoneh Esreh, but they do not go in front of the pulpit [to lead the congregation].
@@ -326,7 +326,7 @@ A man who had a seminal emission (Baal Keri) and is sick, if nine Kavs of water 
 [https://torahapp.org/share/book/Tosefta%20Berakhot/r/2:12](https://torahapp.org/share/book/Tosefta%20Berakhot/r/2:12)
 
 
-הזבין והזבות והנדות והיולדות מותרין לקרות בתורה ולשנות במשנה במדרש בהלכות ובאגדות ובעלי קריין אסורין בכולן ר' יהודה אומר אבל שונה הוא בהלכות הרגילות ובלבד שלא יציע את המשנה.
+הזבין והזבות והנדות והיולדות מותרין לקרות בתורה ולשנות במשנה במדרש בהלכות ובאגדות ובעלי קריין אסורין בכולן ר' יהודה אומר (אבל) שונה הוא בהלכות הרגילות ובלבד שלא יציע את המשנה.
 
 
 Zavim, Zavot, Niddot, and women who gave birth are permitted to read the Torah and to learn Mishna, Midrash, laws, and Aggadot. And men who had a seminal emission (Baalei Keraim) are forbidden in all of them. Rebbi Yossi says, “He can learn the laws that he is familiar with, as long as he does not arrange the Mishna.”
@@ -425,7 +425,7 @@ A person should not go into dirty alleyways and read the Shema [there]. And not 
 [https://torahapp.org/share/book/Tosefta%20Berakhot/r/2:21](https://torahapp.org/share/book/Tosefta%20Berakhot/r/2:21)
 
 
-הנכנס לבית המרחץ במקום שבני אדם עומדין לבושין יש שם מקרא ותפלה ואין צריך לומר שאילת שלום נותן את תפיליו ואינו צריך לומר שאינו חולץ את תפיליו מקום שבני אדם עומדין לבושין וערומין יש שם שאילת שלום ואין שם מקרא ותפלה ואינו חולץ את תפיליו ואינו נותן לכתחלה מקום שבני אדם עומדין ערומין אין שם שאילת שלום וא"צ לומר מקרא ותפלה וחולץ את תפיליו ואינו צריך לומר שאינו נותן לכתחלה.
+הנכנס לבית המרחץ במקום שבני אדם עומדין לבושין יש שם מקרא ותפלה ואין צריך לומר שאילת שלום נותן את תפיליו ואינו צריך לומר שאינו חולץ את תפיליו מקום שבני אדם עומדין לבושין וערומין יש שם שאילת שלום ואין שם מקרא ותפלה ואינו חולץ את תפיליו ואינו נותן לכתחלה מקום שבני אדם עומדין ערומין אין שם שאילת שלום וא"צ לומר מקרא ותפלה וחולץ את תפיליו ואינו צריך לומר שאינו נותן (לכתחלה).
 
 
 [A person] who enters a bathhouse: In a place where people are standing dressed, it is [permitted] there [to] read [the Shema], and [say the] prayer [of Shemoneh Esreh], and one does not even need to mention [that] greetings [are allowed there]. One can put on his Tefillin (Phylacteries) [there] and one does not even need to mention that he does not [need to] take his Tefillin off [there]. [In] a place where [some] people are standing dressed and [some people are standing] naked, it is [permitted] there [to say] greetings, but it is not [permitted] there [to] read the Shema and [say the] prayer [of Shemoneh Esreh], and one [does] not [have to] take off his Tefillin [there], but one may not put [his Tefillin] on [there] from the start. [In] a place where [all] people are standing naked, it is not [permitted to] greet there, and one does not even need to mention [that] reading [of the Shema], and prayer [of Shmoneh Esreh], and taking off his Tefillin [are all forbidden there], and one does not even need to mention that he may not put them on (i.e. Tefillin) [there as well].
@@ -483,7 +483,7 @@ Rebbi Yehudah says, “If a person is fluent with his prayer it is a good sign f
 [https://torahapp.org/share/book/Tosefta%20Berakhot/r/3:4](https://torahapp.org/share/book/Tosefta%20Berakhot/r/3:4)
 
 
-הוא אומר כל שרוח הבריות נוחה הימנו רוח המקום נוחה הימנו וכל שאין רוח הבריות נוחה הימנו אין רוח המקום נוחה הימנו כל שרוח עצמו נוחה הימנו בשלו סימן יפה לו אין רוח עצמו נוחה בשלו סימן רע לו.
+הוא אומר כל שרוח הבריות נוחה הימנו רוח המקום נוחה הימנו וכל שאין רוח הבריות נוחה הימנו אין רוח המקום נוחה הימנו כל שרוח עצמו נוחה (הימנו) בשלו סימן יפה לו אין רוח עצמו נוחה בשלו סימן רע לו.
 
 
 He used to say, “Whoever people like, God likes him, and whoever people do not like, God does not like him. Whoever likes his own deeds it is a good sign for him. Whoever does not like his own deeds it is a bad sign for him.”
@@ -593,7 +593,7 @@ If he did not mention [God’s] power [to bring down] rain in [the Beracha (bles
 [https://torahapp.org/share/book/Tosefta%20Berakhot/r/3:14](https://torahapp.org/share/book/Tosefta%20Berakhot/r/3:14)
 
 
-כל שאין בו מוסף כגון חנוכה ופורים ערבית שחרית ומנחה מתפלל שמונה עשרה ואומר מעין המאורע בהודאה ואם לא אמר מעין המאורע אין מחזירין אותו וכל שיש בו מוסף כגון ר"ח וחולו של מועד שחרית ומנחה מתפלל שמונה עשרה ואומר קדושת היום בעבודה רבי אליעזר אומר בהודאה ואם לאו מחזירין אותו ובמוספין מתפלל שבע ואומר קדושת היום באמצע שבת ויום הכפורים מתפלל שבע ואומר קדושת היום באמצע רבן שמעון ב"ג ורבי יוחנן בן ברוקא אומרים כל מקום שמתפלל שבע אומרים קדושת היום באמצע.
+כל שאין בו מוסף כגון חנוכה ופורים ערבית שחרית ומנחה מתפלל שמונה עשרה ואומר מעין המאורע בהודאה ואם לא אמר מעין המאורע (אין) מחזירין אותו וכל שיש בו מוסף כגון ר"ח וחולו של מועד שחרית ומנחה מתפלל שמונה עשרה ואומר קדושת היום בעבודה רבי אליעזר אומר בהודאה ואם לאו מחזירין אותו ובמוספין מתפלל שבע ואומר קדושת היום באמצע שבת ויום הכפורים מתפלל שבע ואומר קדושת היום באמצע רבן שמעון ב"ג ורבי יוחנן בן ברוקא אומרים כל מקום שמתפלל שבע אומרים קדושת היום באמצע.
 
 
 Any [holiday] on which there is no Mussaf [prayer] for example, Chanukah and Purim, on Shacharit and Mincha he prays [the Shmoneh Esreh with] eighteen [Berachot (blessings)] and he says [the paragraph] about the occasion in [the Beracha of] Hodaah (Thanks). And if he did not say [the paragraph] about the occasion, he does not have to go back [to the beginning of Shmoneh Esreh]. And any [holiday] which has on it [the] Mussaf [prayer], for example Rosh Chodesh (New Month), and Chol Hamoed (the intermediate days of Sukkot and Pesach), on Shacharit and Mincha10 he would pray [the prayer of Shmoneh Esreh with] eighteen [Berachot] and he says [the paragraph] about the holiness of the day11 in [the Beracha of] Avodah (Temple Service).12 Rebbi Eliezer says, “[he says the paragraph about the holiness of the day] in [the Beracha of] Hodaah, and if he did not say it then he has to go back [to the beginning of Shmoneh Esreh].” In [the] Mussaf [prayer] he prays [the Shmoneh Esreh consisting of] seven [Berachot] and he says [the paragraph about the] holiness of the day in the middle [Beracha]. [On] Shabbat that fell out on Rosh Chodesh or on Chol Hamoed, during Shacharit and during Mincha he prays [the Shmoneh Esreh prayer that consists of] seven [Berachot] and he says [the paragraph about the] occasion in [the Beracha of] Avodah. Rebbi Eliezer says, “[He says the paragraph about the holiness of the day] in [the Beracha of] Hodaah, and if he did not say it then he has to go back [to the beginning of Shmoneh Esreh].” In [the] Mussaf [prayer] he prays [the Shmoneh Esreh consisting of] seven [Berachot] and he says [the paragraph about the] holiness of the day in the middle [Beracha]. On Shabbat, on Yom Tov (Pesach, Shavuot and Sukkot), and on Yom Kippur] he prays [the Shmoneh Esreh consisting of] seven [Berachot] and he says [the paragraph about the] holiness of the day in the middle [Beracha]. Rabban Shimon Ben Gamliel and Rebbi Yishmael the son of Rebbi Yochanan Ben Beroka say, “Any time that he is supposed to say seven [Berachot in Shmoneh Esreh] he says [the paragraph about the] holiness of the day in the middle [Beracha].”

@@ -102,8 +102,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/1:2:3](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/1:2:3)
 
 
-**כי הם זכרים 
-ונקבות וגו'**. ודעת מקור חיים שמצאנו אותו בכתוב בלשון זכר ונקבה אולם כוונת הרב אינה סובלת 
+**כי הם זכרים** 
+**ונקבות וגו'**. ודעת מקור חיים שמצאנו אותו בכתוב בלשון זכר ונקבה אולם כוונת הרב אינה סובלת 
 פירושו דמשמע שנותן טעם למה נזכרים בלשון שנים וקפיד אזוגות אבל באמת טעמו ונמוקו בשביל 
 מים עליונים ותחתונים שעליון המשפיע נמשל לזכר וזה סודו:
 
@@ -122,8 +122,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/1:14:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/1:14:1)
 
 
-**ויאמר מלת יהי יהיה 
-בעבור שידברו וכו'**. וכן מצינו כמה ענינים כמו לאמר תנוח האל"ף כיון שהשתמשו הרבה במלת אמר 
+**ויאמר מלת יהי יהיה** 
+**בעבור שידברו וכו'**. וכן מצינו כמה ענינים כמו לאמר תנוח האל"ף כיון שהשתמשו הרבה במלת אמר 
 עם למ"ד עיין רד"ק מ"ג ע"ב הנה ראיתי בשם ספר החייט במלת יהי אור וז"ל אופני תנועות הם 
 חמשה. האחד שהוא תנועת החולם היא נפש אל הארבע והרמז בזה כי הא' מניע את הד' חיות שבכל 
 המרכבות עליונות ותחתונות שהולכות על ארבע ולעומתם חמשה אורות ב"ע בראשית עכ"ל וכיון 
@@ -149,8 +149,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/1:22:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/1:22:1)
 
 
-**ויברך טעם 
-פרו ורבו**. ולקמן השגתי על דברי הרב שדחק עצמו דפרו ורבו אינו ציווי רק ברכה ובאמת הוא אחת 
+**ויברך טעם** 
+**פרו ורבו**. ולקמן השגתי על דברי הרב שדחק עצמו דפרו ורבו אינו ציווי רק ברכה ובאמת הוא אחת 
 מתרי"ג מצות ולהכי אמרינן שהה ולא ילדה מצוה לגרשה:
 
 
@@ -173,8 +173,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/1:26:2](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/1:26:2)
 
 
-**ונכה בו שם 
-הפעל**. הנה המפרשים פירשו דלא נוכל לומר שהוא עתיד מהקל כיון דלא מצינו במקרא רק מן הכבד 
+**ונכה בו שם** 
+**הפעל**. הנה המפרשים פירשו דלא נוכל לומר שהוא עתיד מהקל כיון דלא מצינו במקרא רק מן הכבד 
 כמו לא נכו. ודבריהם אינם מוכרחים הרי מצינו מנפעל ונכה ומת ואף שכתב שורש יהודה אין לך 
 רשות לבנות הנפעל מן הקל או הקל מן הנפעל כי יש להם הוראות שונות לפעמים ע"ש אולם כל 
 המדקדקים לא אבו בדרכיו הלוך כי אין אב בלא תולדה ואין תולדה בלא אב. לכן יסדו חכמינו 
@@ -239,8 +239,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/2:8:2](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/2:8:2)
 
 
-**וה"א האדם 
-יש לו סוד**. המדקדקים מגלים סוד לומר שהוא גם כן שם עצם כללי. לפי ששם אדם נופל על כל חי 
+**וה"א האדם** 
+**יש לו סוד**. המדקדקים מגלים סוד לומר שהוא גם כן שם עצם כללי. לפי ששם אדם נופל על כל חי 
 מדבר גם האשה בכלל אדם. כדכתיב ויקרא את שמם אדם אבל לדעתי אין זה כוונתו כי במקום שכתב 
 יש לו סוד הוא על ג' פנים. לפעמים הוא דבר חכמה אשר אין בקיאין בה. כונתו מפני שאין אנו בקיאין 
 בחכמה זו. ולפעמים הוא דבר אשר נעלם גם כן ממנו כי לא ידע לפרש וקאמר שיש לו סוד. על דרך 
@@ -257,8 +257,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/2:16:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/2:16:1)
 
 
-**ויצו צווי 
-עם על מצות לא תעשה וכו'**. 
+**ויצו צווי** 
+**עם על מצות לא תעשה וכו'**. 
 ומצינו לפעמים צווי בלא על והוראתו על לא תעשה. עיין פרשת ואתחנן כאשר צוך ה' אלהיך לפי 
 דעת הרב:
 
@@ -333,8 +333,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/4:26:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/4:26:1)
 
 
-**אז הוחל ודקדק הוחל 
-מפעלי הכפל וכו'**. מה שכתב הרב היה השם סמוך אל המלה וכו' דעתו שתיבת בשם היה נסמך אל 
+**אז הוחל ודקדק הוחל** 
+**מפעלי הכפל וכו'**. מה שכתב הרב היה השם סמוך אל המלה וכו' דעתו שתיבת בשם היה נסמך אל 
 מלת לקרוא בנגינה דהיינו לקרוא במרכא בשם בטפחא וכשתבין למה נאמר בפרשת לך לך ויקרא בשם 
 ה' ובפרשת כי תשא נאמר ויקרא בשם. תבין שדברי כנים. ודברי אהל יוסף רחוקים מפשט ושאלתי 
 כמה קושיות בדברי הרב וזאת תשובתי. אחת שאלת בדברי ראב"ע פרשת בראשית בדקדוק אז הוחל 
@@ -368,8 +368,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/5:29:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/5:29:1)
 
 
-**כי העברים 
-ישמרו הטעמים ולא המלות וכו'**. עיין דבריו בצחות וז"ל תמצא נח ואיננו מגזרת ינחמנו. כי המ"ם 
+**כי העברים** 
+**ישמרו הטעמים ולא המלות וכו'**. עיין דבריו בצחות וז"ל תמצא נח ואיננו מגזרת ינחמנו. כי המ"ם 
 הוא שורש. ולא יסור שורש רק מאותיות נח שהם אהוי או מאותיות הכפל. רק טעם המלה שמרו. כי 
 הנחמה הוא להסיר עצב האבילות והוא נוח לנפש ע"ש. ועיין פרשת פנחס לימין משפחת הימיני מה 
 שכתב הרב שם:
@@ -418,8 +418,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/6:17:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/6:17:1)
 
 
-**החולם והשורק 
-מתחלפים**. כמו ישפוטו הם. לא תעבורי מזה ארון העדות. ועדותי אלמדם: שם
+**החולם והשורק** 
+**מתחלפים**. כמו ישפוטו הם. לא תעבורי מזה ארון העדות. ועדותי אלמדם: שם
 
 
 ###### Avi Ezer, Genesis 6:17:2
@@ -436,8 +436,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/6:18:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/6:18:1)
 
 
-**והקימותי את בריתי לאות 
-שהשם נשבע וכו'**. היינו בתחלת דברים נאמר ותאמרו נשלחה אנשים לפנינו. אף שלא מצינו במקרא 
+**והקימותי את בריתי לאות** 
+**שהשם נשבע וכו'**. היינו בתחלת דברים נאמר ותאמרו נשלחה אנשים לפנינו. אף שלא מצינו במקרא 
 שאמרו נשלחה אנשים סופו מוכיח שאמרו כן מצינו ישעי' נ"ד אשר נשבעתי מעבור מי נח עוד על 
 הארץ. שמע מניה שזאת היא הקמת ברית ושבועה:
 
@@ -482,8 +482,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/8:10:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/8:10:1)
 
 
-**ויחל 
-עוד**. על דעתי מתחלה דעת מדקדקים מחולקים בבנינה בגזרתה. יש סוברים שהוא מן נחי עיין מבנין 
+**ויחל** 
+**עוד**. על דעתי מתחלה דעת מדקדקים מחולקים בבנינה בגזרתה. יש סוברים שהוא מן נחי עיין מבנין 
 הפעיל. ויש סוברים מבנין נפעל. כמו ונבל כעלה כלנו. ויש סוברים מנחי פא יו"ד מפועל הדגש על דרך 
 ויבשהו. וכאן נשתנו להשלים חי"ת הדגושה. אף כי ברוב לא נשלם חי"ת הדגושה. ולפי דעת הרב 
 שיהיה מכופלים אין פתרונו עולה יפה ויפה כתב הרב ויתכן להיותה מלה זרה בדקדוק. והראיה. שכתב 
@@ -521,7 +521,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/8:12:2](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/8:12:2)
 
 
-**וַיָיחֶל.**.ואם מבנין התפעל ויתיחל כמו ויתיעצו ויתילדו:
+**וַיָיחֶל.** .ואם מבנין התפעל ויתיחל כמו ויתיעצו ויתילדו:
 
 
 ###### Avi Ezer, Genesis 8:17:1
@@ -584,8 +584,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/10:13:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/10:13:1)
 
 
-**ובעבור שהבן מאון האב 
-וכו'**. ועיין ברש"י בראשית בד"ה ועירד ילד ותמצא טעם למה נאמר פעמים בזכר הוליד ופעמים ילד. 
+**ובעבור שהבן מאון האב** 
+**וכו'**. ועיין ברש"י בראשית בד"ה ועירד ילד ותמצא טעם למה נאמר פעמים בזכר הוליד ופעמים ילד. 
 וקרובים לדברי הרב:
 
 
@@ -617,8 +617,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/11:7:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/11:7:1)
 
 
-**הבה 
-נרדה**. עיין דבור הרב באריכות. ומה שכתב ונבלע על משקל ונסבה טעות 
+**הבה** 
+**נרדה**. עיין דבור הרב באריכות. ומה שכתב ונבלע על משקל ונסבה טעות 
 המדפיס. וצ"ל
 
 
@@ -627,7 +627,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/11:7:2](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/11:7:2)
 
 
-**וְנָבֵלָה**.על 
+**וְנָבֵלָה** .על 
 משקל
 
 
@@ -660,8 +660,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/12:13:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/12:13:1)
 
 
-**ובאה אחותי את 
-מלעיל**. ובאה כן בעלילת נסוג אחור. ולא כן אחותי בת אבי פרשת וירא:
+**ובאה אחותי את** 
+**מלעיל**. ובאה כן בעלילת נסוג אחור. ולא כן אחותי בת אבי פרשת וירא:
 
 
 ###### Avi Ezer, Genesis 12:15:1
@@ -669,8 +669,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/12:15:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/12:15:1)
 
 
-**ויהללו קל הלמ"ד 
-הראשון וכו'**. כי קשה על הלשון לדבר שלשה למדי"ן רצופין בבת אחת. לכן חסר דגש הבנין:
+**ויהללו קל הלמ"ד** 
+**הראשון וכו'**. כי קשה על הלשון לדבר שלשה למדי"ן רצופין בבת אחת. לכן חסר דגש הבנין:
 
 
 ###### Avi Ezer, Genesis 12:19:1
@@ -722,8 +722,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/13:6:2](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/13:6:2)
 
 
-**וטעם הכנעני 
-והפריזי כרעיו**. כי קשה לרב שנאמר אז יושב הוי לומר יושבים. ועיין פרשת בא שכתב הרב וז"ל ולפי 
+**וטעם הכנעני** 
+**והפריזי כרעיו**. כי קשה לרב שנאמר אז יושב הוי לומר יושבים. ועיין פרשת בא שכתב הרב וז"ל ולפי 
 דעתי כי אמר ויושב את משה ואת אהרן. ולא אמר ויושבו בעבור כי משה הוא העיקר. וככה ותדבר 
 מרים ואהרן. גם בפרשת כי יביאך כתב הרב להזכיר הכנעני לבדו. כי הוא אב לכולם עכ"ל. לכן שפיר 
 נאמר כאן יושב על הכנעני כי הוא עיקר. והפרזי הוא כרוע וצותא בעלמא:
@@ -734,8 +734,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/14:10:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/14:10:1)
 
 
-**הרה נסו אל ההר 
-נסו**. ידוע לנו מאמר ר' נחמיה ביבמות י"ג כל תיבה שצריכה למ"ד בתחילתה הטיל לה ה"א בסופה. 
+**הרה נסו אל ההר** 
+**נסו**. ידוע לנו מאמר ר' נחמיה ביבמות י"ג כל תיבה שצריכה למ"ד בתחילתה הטיל לה ה"א בסופה. 
 וכן כאן. והוא מכפולים. והנפרד משקלה הרר בוי"ו נקודות. ומשמע דרב לא סבר כרש"י. וה"א בסופה 
 משמש שני שמושים. דהיינו אל ההר ידוע:
 
@@ -753,8 +753,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/15:10:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/15:10:1)
 
 
-**ויבתר אותם. כי 
-בהמה ואדם שנים המה**. ותרגום יונתן מסייעי' ליה שכתב וסידר פסגא. ועיין ריש עוקצין פסיגא של 
+**ויבתר אותם. כי** 
+**בהמה ואדם שנים המה**. ותרגום יונתן מסייעי' ליה שכתב וסידר פסגא. ועיין ריש עוקצין פסיגא של 
 אשכול וכו'. ואשר נכתב ביריעות אחותה. וכאן לא נאמר אחיו. לכן כתב הרב כי הבהמה ואדם שנים 
 היינו זכר ונקבה ושייך לומר רעהו. ולא שייך כן ביריעות כי איש באחיהו ידובקו. ומה שכתב הרב 
 פרשת משפטים שאין לשור ריע כי אם בן זוטא כתב כן בצחות לשונו כאשר כתב פרשת ויצא ובן 
@@ -787,8 +787,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/18:18:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/18:18:1)
 
 
-**ונברכו בו. ומלת 
-והתברכו איננה כן רק הם מתברכים**. לפי שבנין התפעל אינו יוצא לשני ופרושו שכל הגוים יתלו 
+**ונברכו בו. ומלת** 
+**והתברכו איננה כן רק הם מתברכים**. לפי שבנין התפעל אינו יוצא לשני ופרושו שכל הגוים יתלו 
 ברכתם בזרעך לומר האל יברכנו כמו שברך זרע אברהם. וכן מבואר במכלול: ונברכו מקבל הפעולה 
 מאביה. ולא כן דעת אונקלוס. כי לפי תרגומו גם והתברכו הוראת נפעל לו. ועיין דברי הרב בפרשת 
 מסעי ובדיבור המתחיל והתנחלתם אותם. מבואר בדבריו שיש להתפעל גם כן פעול. וקשים להולמו:
@@ -911,8 +911,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/22:13:2](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/22:13:2)
 
 
-**נשמט מן פרשת לך לך 
-אות א'**.ולדידי נראה דרב מוכיח מן הגמרא כדעת אגדה דבחלקו של שם נפלה ועיין בחלק צ"א מה 
+**נשמט מן פרשת לך לך** 
+**אות א'** .ולדידי נראה דרב מוכיח מן הגמרא כדעת אגדה דבחלקו של שם נפלה ועיין בחלק צ"א מה 
 שהשיב גביהה בן פסיסא אל בני אפריקא עבד שקנה נכסים וכו' ארור כנען עבד עבדים ועיין מה 
 שכתבתי בפרשת בראשית אות י"ט בענין הסוד ועתה תבין דברי הרב סודו:
 
@@ -922,8 +922,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/23:1:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/23:1:1)
 
 
-**חיי לשון רבים 
-ולא יתפרדו**. וכן זקונים נעורים בתולים עלומים:
+**חיי לשון רבים** 
+**ולא יתפרדו**. וכן זקונים נעורים בתולים עלומים:
 
 
 ###### Avi Ezer, Genesis 23:2:1
@@ -951,8 +951,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/23:9:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/23:9:1)
 
 
-**בכסף מלא. 
-וההיפך חסר**. עיין פרשת תולדות כתב הרב איש שער. וההיפך חלק. וכן בפרשת עקב ההיפך חלק. וזה 
+**בכסף מלא.** 
+**וההיפך חסר**. עיין פרשת תולדות כתב הרב איש שער. וההיפך חלק. וכן בפרשת עקב ההיפך חלק. וזה 
 לשון ערוגת הבושם. ומנהג הכתובים להניח דיבור עצמי. וישתמש בדבור מושאל. להשכילנו למוד מה 
 אגב אורחייהו. כמו כי קלו המים. הדבור העצמי היה כי מעטו המים וכו' עיין שם. ועיין פרשת מצורע 
 מה שכתב הרב על ואם דל הוא. ודע כי חסר יש לה שני מיני הפכיים. שלם ומלא. והיפך מלא הוסד' 
@@ -976,8 +976,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/24:1:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/24:1:1)
 
 
-**ודרש שבתו 
-היתה בכל וגו'**. ומצינו כמה פעמים שנחסר בי"ת המשרת. כמו הנמצא בית ה':
+**ודרש שבתו** 
+**היתה בכל וגו'**. ומצינו כמה פעמים שנחסר בי"ת המשרת. כמו הנמצא בית ה':
 
 
 ###### Avi Ezer, Genesis 24:3:1
@@ -985,8 +985,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/24:3:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/24:3:1)
 
 
-**כי בת פלוני 
-לפלוני**. עיין רש"י (בראשית ט׳:ו׳). בדיבור המתחיל לא טוב היות האדם לבדו ותבין סודו:
+**כי בת פלוני** 
+**לפלוני**. עיין רש"י (בראשית ט׳:ו׳). בדיבור המתחיל לא טוב היות האדם לבדו ותבין סודו:
 
 
 ###### Avi Ezer, Genesis 24:5:1
@@ -994,8 +994,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/24:5:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/24:5:1)
 
 
-**נפתח ה"א 
-ההשיב בפתח קטן וכו'**. וכן
+**נפתח ה"א** 
+**ההשיב בפתח קטן וכו'**. וכן
 
 
 ###### Avi Ezer, Genesis 24:5:2
@@ -1003,7 +1003,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/24:5:2](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/24:5:2)
 
 
-**הֶחָכָם**.עיניו בראשו. העלה נדף תערוץ. כולם היה משפטם בפתח לולא 
+**הֶחָכָם** .עיניו בראשו. העלה נדף תערוץ. כולם היה משפטם בפתח לולא 
 חי"ת הקמוצה:
 
 
@@ -1031,8 +1031,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/24:23:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/24:23:1)
 
 
-**ללין מן 
-הבנין הכבד הנוסף וכו'**. והוא מקור מבנין הפעיל. כמו להלין כמו לשיר לדין. וקמץ ה"א החסרה הוצג 
+**ללין מן** 
+**הבנין הכבד הנוסף וכו'**. והוא מקור מבנין הפעיל. כמו להלין כמו לשיר לדין. וקמץ ה"א החסרה הוצג 
 על הלמ"ד משרתה. אבל ללון הזה מקור מהקל כמו אקום יקום. ועל השנות דברי אליעזר מדברי רבקה 
 בשני בנינים. כי כן דרך המבקש טובה מחבירו. שואל צרכיו בלשון כבידות. לומר טובה גדולה אני 
 מבקש ממך. וידוע דאם מבוקש אחד עומד בשני בנינים. אז השני או השלישי מורה על חוזק הפעולה. 
@@ -1079,8 +1079,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/24:67:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/24:67:1)
 
 
-**האהלה שרה 
-אמו דרך קצרה וכו'**. ודוגמתו הדעת טוב ורע. כי מגדר הדקדוק שלא יבא ה"א הדעת על סמוך. והוי 
+**האהלה שרה** 
+**אמו דרך קצרה וכו'**. ודוגמתו הדעת טוב ורע. כי מגדר הדקדוק שלא יבא ה"א הדעת על סמוך. והוי 
 כאלו נכתב הדעת דעת טוב וכן כסאך כסא אלקים. כי גם לא יבא כיניי בסמוך:
 
 
@@ -1140,8 +1140,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/25:25:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/25:25:1)
 
 
-**ואין מלת 
-כאדרת סמוכה וכו'**. שאין הכרע אם סמוכה כבהמת או מוכרת כבהרת ודעת הרב שהיא נפרדת:
+**ואין מלת** 
+**כאדרת סמוכה וכו'**. שאין הכרע אם סמוכה כבהמת או מוכרת כבהרת ודעת הרב שהיא נפרדת:
 
 
 ###### Avi Ezer, Genesis 25:25:2
@@ -1200,8 +1200,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/27:25:2](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/27:25:2)
 
 
-**נשיקה עם למ"ד ביד או בכתף 
-וכו'**. דבריו האלה אינם מצד דקדוק הלשון. ולא מצד השכל. אולי קבל כן מאבותיו. ועיין רש"י פרשת 
+**נשיקה עם למ"ד ביד או בכתף** 
+**וכו'**. דבריו האלה אינם מצד דקדוק הלשון. ולא מצד השכל. אולי קבל כן מאבותיו. ועיין רש"י פרשת 
 ויצא בדיבור המתחיל וינשק לו אמר שמא מרגליות הביא והם בפיו. וכל דברי רש"י לקוחים מן 
 המדרשים. ודברי הרב בטלין נגדה:
 
@@ -1246,8 +1246,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/27:40:2](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/27:40:2)
 
 
-**מגזרת 
-מפרק הרים. ומהם מפרקתו וכו'**. דעת הרב דשם מפרקת נגזר מפועל. כיון שהוא עלול לשבור. וגם 
+**מגזרת** 
+**מפרק הרים. ומהם מפרקתו וכו'**. דעת הרב דשם מפרקת נגזר מפועל. כיון שהוא עלול לשבור. וגם 
 הוא בנוי מפרקים ובנינה אל יוצא:
 
 
@@ -1284,8 +1284,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/28:21:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/28:21:1)
 
 
-**וטעם 
-והי' ה' לי לאלהים וגו'**. הנה במגילת איכה ג' כתב הרב. כרוב חסדיו. כמו ירחם. כמו והיה ה' לי 
+**וטעם** 
+**והי' ה' לי לאלהים וגו'**. הנה במגילת איכה ג' כתב הרב. כרוב חסדיו. כמו ירחם. כמו והיה ה' לי 
 לאלהים עיין שם. ולכאורה דבר יעקב אבינו חלילה. כבעלי משכונות. שהביא בעל חובת הלבבות. 
 שהוא תנאי. שאינו יכול להתהפך. ודברי הרב שכתב כאן זה השם הנכבד וכו' עמוק מאוד. אמנם לפי 
 הפשט הוא על דרך אמרתי לה' אדוני אתה טובתי בל עליך. כי אינך חייב לי בטובת האלה רק לפי 
@@ -1351,8 +1351,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/29:17:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/29:17:1)
 
 
-**יפת תואר 
-וכמו ותאר לכם הגבול**. דעת הרב שמתכונת הפנים כמו האף והעינים ופה. כולם נכונו יחד. כמו צייר 
+**יפת תואר** 
+**וכמו ותאר לכם הגבול**. דעת הרב שמתכונת הפנים כמו האף והעינים ופה. כולם נכונו יחד. כמו צייר 
 אומן שמצייר הכל לפי גדלם ולפי מרחקם. וזה יפת תואר כאילו מתואר בשרד. ויפת מראה קאי אכל 
 הנך. שהמה גם יפים למראה בצבע הפנים לבנות ואדמימות. והנכון אצלי שהמה שמות נרדפים. 
 ומצחות הלשון לכפול הדבר במלות שונות:
@@ -1373,8 +1373,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/30:8:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/30:8:1)
 
 
-**נפתולי. שם מבנין 
-נפעל**. היינו מקור מבנין נפעל שנקרא בפי המדקדקים שם הפועל. וכן נכסף נכספתי והוראתו ידוע 
+**נפתולי. שם מבנין** 
+**נפעל**. היינו מקור מבנין נפעל שנקרא בפי המדקדקים שם הפועל. וכן נכסף נכספתי והוראתו ידוע 
 להגדיל הענין כאשר מצינו כמה פעמים בתנ"ך. שסמכו הענין אל שמות הקדושים. כדי להגדיל הענין. 
 כמו שלהבת יה. ארזי אל. לחרדת אלהים:
 
@@ -1393,8 +1393,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/30:37:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/30:37:1)
 
 
-**מקל. בפתח הקו"ף בעבור שהוא סמוך 
-וכו'**. ולפי דבריו יהיה מקל שקד לזרה. והמעיין במדקדקים יראה שיש להם שני משקלים. לא ראי זה 
+**מקל. בפתח הקו"ף בעבור שהוא סמוך** 
+**וכו'**. ולפי דבריו יהיה מקל שקד לזרה. והמעיין במדקדקים יראה שיש להם שני משקלים. לא ראי זה 
 כראי זה:
 
 
@@ -1433,8 +1433,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/31:28:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/31:28:1)
 
 
-**הסכלת עשו. שם הפועל 
-והוא סמוך**. כאלו נכתב הסכלת עשו זה או עשו כן. וכהנה רבות. כמו יפלו בלב אויבי המלך. כאלו 
+**הסכלת עשו. שם הפועל** 
+**והוא סמוך**. כאלו נכתב הסכלת עשו זה או עשו כן. וכהנה רבות. כמו יפלו בלב אויבי המלך. כאלו 
 נאמר יפלו חציך:
 
 
@@ -1475,8 +1475,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/32:8:2](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/32:8:2)
 
 
-**ויחץ. 
-נפתח היו"ד בעבור אות הגרון**. ועיין פרשת לך לך בפסוק ויעל אברם ממצרים:
+**ויחץ.** 
+**נפתח היו"ד בעבור אות הגרון**. ועיין פרשת לך לך בפסוק ויעל אברם ממצרים:
 
 
 ###### Avi Ezer, Genesis 32:11:1
@@ -1484,8 +1484,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/32:11:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/32:11:1)
 
 
-**קטונתי. כמו 
-יכולתי**. וכן מה יכולתי עשות ככם. אשר יגרתי מפניהם. והוא מדבר בעדו לגזרת פעול:
+**קטונתי. כמו** 
+**יכולתי**. וכן מה יכולתי עשות ככם. אשר יגרתי מפניהם. והוא מדבר בעדו לגזרת פעול:
 
 
 ###### Avi Ezer, Genesis 32:11:2
@@ -1493,8 +1493,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/32:11:2](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/32:11:2)
 
 
-**וכבר פירשתי 
-חסד ואמת**. ועיין בפרשת חיי שרה. שם תראה דקדוק חסד ואמת.
+**וכבר פירשתי** 
+**חסד ואמת**. ועיין בפרשת חיי שרה. שם תראה דקדוק חסד ואמת.
 
 
 ###### Avi Ezer, Genesis 32:12:1
@@ -1502,8 +1502,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/32:12:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/32:12:1)
 
 
-**והכני משרת עצמו ואחר 
-עמו**. ולדעתי תיבת והכני משרת לעצמו לבד. כי כן עמא דבר אם שר גדול הולך עם מחנהו לפני 
+**והכני משרת עצמו ואחר** 
+**עמו**. ולדעתי תיבת והכני משרת לעצמו לבד. כי כן עמא דבר אם שר גדול הולך עם מחנהו לפני 
 שונאיו. וקם עליו והכה מחנהו. אף אם השר נשאר חי אמרו עליו נלקה השר ההוא מכה רבה. כי הוא 
 ומחנהו כגוף אחד. וזה שאמר יעקב והכני אם על בנים. גם בלשון העמים מדוקדק היטב:
 
@@ -1610,8 +1610,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/35:26:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/35:26:1)
 
 
-**אשר יולד 
-לו וגו'**. ואפשר דזה רמז הכתוב באומרו אשר יולד לו. ולא נאמר יולדו לרמוז על האחד אשר נולד 
+**אשר יולד** 
+**לו וגו'**. ואפשר דזה רמז הכתוב באומרו אשר יולד לו. ולא נאמר יולדו לרמוז על האחד אשר נולד 
 בארץ כנען. ולכן חסר אות אחת. ודע כי לא לחנם ולא לזרות יחשב. כאשר מצינו בתורה לשון יחיד 
 לרבים. כמו והכנעני והפריזי אז יושב בארץ. או לשון זכרים לנקבות. כמו ויחמו הצאן. הכל הוראת 
 דבר סתר להם. ואין אתנו יודע סודם. ואף כי כתב הרב בפרשת ויצא שלא הקפיד הכתוב להפריש בין 
@@ -1623,7 +1623,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/37:4:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/37:4:1)
 
 
-**דברו כמו דבר לו לשלום**.דברי הרב 
+**דברו כמו דבר לו לשלום** .דברי הרב 
 ודברי רש"י עולים בקנה אחת דאף דלא שייך כינוי בפעל עומד. אולם במקור שהוא קרוב לשם. שייך 
 כינוי אף בעומדים כמו בהתחברך עם אחזיהו. בהתפללו בעד רעהו. וזהו שכתב רש"י לדבר עמו. כאלו 
 נכתב מקור עם בכל"ם ומלה אצלו. ולדעתי אפשר לפרש. לא יכלו אחיו לסבול דבריו של יוסף. אפילו 
@@ -1787,8 +1787,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/40:20:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/40:20:1)
 
 
-**ולא זכר שר 
-המשקים וגו'**. דקשה לרב איך שייך מלת את בפועל עומד. לכן מפרש לא הזכיר בפה של פרעה והוא 
+**ולא זכר שר** 
+**המשקים וגו'**. דקשה לרב איך שייך מלת את בפועל עומד. לכן מפרש לא הזכיר בפה של פרעה והוא 
 יוצא. כמו זכר את ושתי. בית הסוהר. הוראת השם לדעתי הוא לשון הקודש. כמו שדרך אגן הסהר. 
 ונאמר כן על דבר המקיף ובחרו שם זה על השבי. שאי אפשר להמלט ממנה שמוקף מכל צד. ואשר 
 כתב הרב בעבור שפירש אחריו וגו'. לא להודיע לנו הוראת שם בית הסוהר. רק להודיע לנו שנגע 
@@ -1800,8 +1800,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/41:1:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/41:1:1)
 
 
-**ופרעה חולם. היה 
-חולם**.תמצא פירושו בפסוק וירא בפרשת והנה איל אחר נאחז:
+**ופרעה חולם. היה** 
+**חולם** .תמצא פירושו בפסוק וירא בפרשת והנה איל אחר נאחז:
 
 
 ###### Avi Ezer, Genesis 41:2:1
@@ -1866,8 +1866,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/41:21:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/41:21:1)
 
 
-**ומראה כל אחת מהן 
-רע**. דהוה למכתב ומראיהן רעות. אולם הוא על דרך בנות צעדה עלי שור:
+**ומראה כל אחת מהן** 
+**רע**. דהוה למכתב ומראיהן רעות. אולם הוא על דרך בנות צעדה עלי שור:
 
 
 ###### Avi Ezer, Genesis 41:40:1
@@ -1875,8 +1875,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/41:40:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/41:40:1)
 
 
-**ויש אומרים מגזרת 
-נשיקה**. כטעם צדק ושלום נשקו מי שיש לו קרבת גדול ומרחם על עמו כאב על בנו. יכונה בלשון 
+**ויש אומרים מגזרת** 
+**נשיקה**. כטעם צדק ושלום נשקו מי שיש לו קרבת גדול ומרחם על עמו כאב על בנו. יכונה בלשון 
 נשיקה. וכן קחשיב בספר מאיר נתיב ישק בהוראת נשיקה: שם
 
 
@@ -2033,8 +2033,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/43:28:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/43:28:1)
 
 
-**ויקדו וישתחוו 
-וגו'**. נגזרת משם קדקד. וספיר גזרתה קדה והוכפל הפ"א. ודקדוק הרב דהוה כאלו נכתב וישתחו ויקדו. 
+**ויקדו וישתחוו** 
+**וגו'**. נגזרת משם קדקד. וספיר גזרתה קדה והוכפל הפ"א. ודקדוק הרב דהוה כאלו נכתב וישתחו ויקדו. 
 כי בטרם נעשה הקדקוד סמוך לארץ כבר השתחוו ורבים כמוהו במקרא וכבר נגלה לפניך מאמר 
 חכמינו זכרונם לברכה בסוכה אמרו עליו על רבן שמעון בן גמליאל וכו' וזו היא קידה וכו':
 
@@ -2044,8 +2044,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/43:29:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/43:29:1)
 
 
-**יחנך. 
-אין לו משקל**. דהוה למכתב יחנך בדגש הנו"ן לגזרת חנן והוקלה. ונפל תנועת החי"ת על היו"ד. 
+**יחנך.** 
+**אין לו משקל**. דהוה למכתב יחנך בדגש הנו"ן לגזרת חנן והוקלה. ונפל תנועת החי"ת על היו"ד. 
 ומדקדקים חשבו מלה זו בתוך שאר המורכבים ומה שכתב הרב שנשתנה בעבור אות הגרון לא ידעתי 
 אות הגרון מה עבידתיה:
 
@@ -2104,8 +2104,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/45:14:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/45:14:1)
 
 
-**צוארי 
-ימצא לשון רבים וכו'**. כי ימצא עד צואר יגיעו וגם נמצא באחת ענק מצורניך. ורש"י כתב במשלי 
+**צוארי** 
+**ימצא לשון רבים וכו'**. כי ימצא עד צואר יגיעו וגם נמצא באחת ענק מצורניך. ורש"י כתב במשלי 
 הטעם דצואר נקרא לפעמים בלשון רבים משום שהגרגרת עשוי טבעות הרבה:
 
 
@@ -2114,8 +2114,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/45:23:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/45:23:1)
 
 
-**בר דגן ולחם 
-כמשמעו וכו'**. שאר מינים נקראו מזון. כי לרוב מבשלין או מטגנין אותם לאפוקי דגן ושעורים שנאכלין 
+**בר דגן ולחם** 
+**כמשמעו וכו'**. שאר מינים נקראו מזון. כי לרוב מבשלין או מטגנין אותם לאפוקי דגן ושעורים שנאכלין 
 כשהן אפויין בתנור או דכו במדוכה וטחנו ברחיים אלו אין נקראים מזון. ועיין בפרשת חיי שרה כתב 
 הרב על פסוק ומספוא לחמורים שהשעורים בכלל מספוא. וגם מטעם זה הוציא שעורים מכלל מזון. 
 ואהל יוסף אוקמה לדברי הרב בדרך רחוקה. ואם אנחנו ידענו שרב אוהב לפרש בפשיטות. מדוע נפרש 
@@ -2171,8 +2171,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/48:2:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/48:2:1)
 
 
-**ויגד 
-המגיד ליעקב וכו'**. כי בתחלה נכתב ויאמר ליוסף. צריך גם כן לפרש האומר. או היה שליח מיעקב. 
+**ויגד** 
+**המגיד ליעקב וכו'**. כי בתחלה נכתב ויאמר ליוסף. צריך גם כן לפרש האומר. או היה שליח מיעקב. 
 ששלח לו ליוסף לבוא אליו. ואותו השליח בא אחר כך אל יעקב. וזה שנכתב ויגד ליעקב על כללות 
 התשובה לאמור באתי עד הלום עשיתי שליחותך. ואחר כך ויאמר הנה בנך יוסף בא. וזה נאוה בדקדוק 
 הלשון:
@@ -2251,8 +2251,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/49:12:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/49:12:1)
 
 
-**ולבן שנים. שם 
-התואר וכו'**. לא נפלאת היא ממך. כי כל משקל אשר ישקל בפלס שנים. כמו ידים רחיים רגלים. פי 
+**ולבן שנים. שם** 
+**התואר וכו'**. לא נפלאת היא ממך. כי כל משקל אשר ישקל בפלס שנים. כמו ידים רחיים רגלים. פי 
 שנים להם. כמו רחיים יש לה שכב ורכב. וכן כולם. וזה כונת הרב. על שם מערכות שנים יתרבו בלשון 
 שנים. ולא יתקיים על דרך בן בנים או קן קנים. ואל תפנה אל המזלג שלוש השנים. כי שאול הוא 
 מבעלי חיים. אמר המחבר רחוק הוא שיסולה ראשי שבטי ישראל. שלא יאכלו דבר טמא. משל למלך 
@@ -2408,8 +2408,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/1:14:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/1:14:1)
 
 
-**וגזרת 
-עבד בלא בי"ת**. קמשמע לן דגזרת עבד פעמים קאי על הנעבד. ופעמים קאי על העובד. כמו נשה 
+**וגזרת** 
+**עבד בלא בי"ת**. קמשמע לן דגזרת עבד פעמים קאי על הנעבד. ופעמים קאי על העובד. כמו נשה 
 פעמים קאי אלוה ופעמים אמלוה. כי גם שם תליה מלתא אם נכתב אחריה בי"ת:
 
 
@@ -2418,8 +2418,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/1:16:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/1:16:1)
 
 
-**ומלת וחיה 
-קשה**. דברי הרב פשוטים וחיים הם למוצאיהם דייק דאי אפשר להיות חיים מכפולים. כי פעל עתיד 
+**ומלת וחיה** 
+**קשה**. דברי הרב פשוטים וחיים הם למוצאיהם דייק דאי אפשר להיות חיים מכפולים. כי פעל עתיד 
 ממנה אינו דומה לכפולים כלל. ונוטה יותר לבעלי ה"א באחרונה. גם לא מצאנו יו"ד שורש בסוף 
 התיבה. כמו שלא מצינו וי"ו בסוף התיבה. וזה תוכן דבריו. וכן יתכן לפי דבריו יחי ויחי היו"ד בשוא. 
 כמו תיבת יהי ויהי. וכבר ביאר אותו הרב לעיל בדיבור המתחיל ויהי כל נפש:
@@ -2566,8 +2566,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/3:13:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/3:13:1)
 
 
-**ולא ימצא עוד בכל 
-התורה**. אף כי נמצא(דברים ג') . ה' 
+**ולא ימצא עוד בכל** 
+**התורה**. אף כי נמצא(דברים ג') . ה' 
 אלהים אתה החלות. ושם (ט') . ה' אלהים אל תשחת עמך. אבל שם נאמר באל"ף דלי"ת. ועיין פרשת 
 וארא:
 
@@ -2652,8 +2652,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/7:24:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/7:24:1)
 
 
-**ולפי דעתי כי 
-מכת הדם**. ואנו אין לנו אלא דברי רבותינו ז"ל כי ממכת דם נתעשרו ישראל. ואפילו נכרי וישראל 
+**ולפי דעתי כי** 
+**מכת הדם**. ואנו אין לנו אלא דברי רבותינו ז"ל כי ממכת דם נתעשרו ישראל. ואפילו נכרי וישראל 
 שותין בספל אחת היה חציו דם וחציו מים. ולפי דעתי תלמיד טועה ועני בדעת כתב הדברים האלה. 
 וכבר גליתי לך בריש בראשית שתלמידים טועים פקו פליליה:
 
@@ -2674,8 +2674,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/8:13:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/8:13:1)
 
 
-**ויפת 
-אמר וכו'**. עיין יהושע ז' והנם טמונים בארץ בתוך האהלי. גם שם נאמר ה"א הדעת עם הכינוי. ואלה 
+**ויפת** 
+**אמר וכו'**. עיין יהושע ז' והנם טמונים בארץ בתוך האהלי. גם שם נאמר ה"א הדעת עם הכינוי. ואלה 
 שניהם זרים המה:
 
 
@@ -2828,8 +2828,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/12:2:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/12:2:1)
 
 
-**ראש חדשים 
-וגו'.**. כי תיבת אחד מורה על יום הראשון בחודש ומלת ראש למותר. ואחרים טענו עליו מן באחד 
+**ראש חדשים** 
+**וגו'.**. כי תיבת אחד מורה על יום הראשון בחודש ומלת ראש למותר. ואחרים טענו עליו מן באחד 
 לחודש. גם טענו עליו מן ובראשי חדשיכם ולפי דבריו הוה לומר ובחדשיכם. והוא על חודש ניסן ידבר. 
 כי הוא ראש לחדשים. ולפי דבריו אין תוקעין בשאר חדשים על כן השיג הרב שהוא נגד סברת רבותינו 
 ז"ל ומכריע שבין חדש או ראש חדש חדא ענינא להם. ועיין בפרשת פינחס בדיבור המתחיל ובראשי 
@@ -2896,8 +2896,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/13:18:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/13:18:1)
 
 
-**ויסב 
-מפעלי הכפל**. כי משקלו סובל ששרשו נסב. כמו ויסב את אחיו. ויגש. אולם אחיו ובית אביו מעידים 
+**ויסב** 
+**מפעלי הכפל**. כי משקלו סובל ששרשו נסב. כמו ויסב את אחיו. ויגש. אולם אחיו ובית אביו מעידים 
 עליו כי הוא מכפולים:
 
 
@@ -2957,8 +2957,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/15:10:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/15:10:1)
 
 
-**מגזרת 
-מצולת**. ואי לא מסתפינא הייתי מוחק הוי"ו לגרוס מצלות. כמו על מצלות הסוס קודש. שהוא לשון 
+**מגזרת** 
+**מצולת**. ואי לא מסתפינא הייתי מוחק הוי"ו לגרוס מצלות. כמו על מצלות הסוס קודש. שהוא לשון 
 קול פעמון: וכן לקול צללו:
 
 
@@ -3101,8 +3101,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/18:8:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/18:8:1)
 
 
-**ויספר. זה 
-הפסוק וכו'**. לעיל בפסוק למשה ולישראל פירש הרב הלמ"ד הוא בעבור משה וישראל. והטעם על 
+**ויספר. זה** 
+**הפסוק וכו'**. לעיל בפסוק למשה ולישראל פירש הרב הלמ"ד הוא בעבור משה וישראל. והטעם על 
 המכות וטביעת פרעה. ועתה מעורר הרב שפירושו אמת מן ספור משה לחתנו אשר עשה אלהים 
 לפרעה ולמצרים אודות ישראל. ומצינו הרבה למדי"ן במקרא שישתמשו לשון בעבור:
 
@@ -3112,8 +3112,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/18:9:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/18:9:1)
 
 
-**ויחד מגזרת 
-חדוה**. המדקדקים הרבו לדבר בענין שני שואין בסוף התיבה. כי מצינו כן כמה תיבות מגזרת נחי למ"ד 
+**ויחד מגזרת** 
+**חדוה**. המדקדקים הרבו לדבר בענין שני שואין בסוף התיבה. כי מצינו כן כמה תיבות מגזרת נחי למ"ד 
 ה"א כמו וישב ישמעאל ויפת בסתר. וכתב רבינו יונה שבאו כן להריץ המלה לאחר זה. והתימא שלא 
 באו כן שאר גזרת נחי למ"ד ה"א. כמו ויתן ויקן. לכן כתב הרד"ק טעם אחר לזה. ואנן לא נפקא לן 
 מידי:
@@ -3170,8 +3170,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/19:23:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/19:23:1)
 
 
-**לא יוכל 
-העם**. אמר המחבר לא יתכן לדמות מוסר מלכים כלפי שמיא. כי לא מצינו שהשיב הנביא לאמר עשיתי 
+**לא יוכל** 
+**העם**. אמר המחבר לא יתכן לדמות מוסר מלכים כלפי שמיא. כי לא מצינו שהשיב הנביא לאמר עשיתי 
 שליחותך. ואם מצינו כמה פעמים בתורה הוא לדרשא. כמו ויעש אהרן ובניו להגיד שבחן. ובפרשת 
 אחרי ויעש כאשר צוה ה' אמרו להגיד שבחו של אהרן. וילכו ויעשו להגיד שבחן של ישראל. ובפרק 
 יום הכפורים אמר ר' יוחנן וכו' אי עבדת כד פקדוך לא אבעי לך לאהדורי עיין שם. משם תראה דלא 
@@ -3220,8 +3220,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/21:2:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/21:2:1)
 
 
-**שבאו שנים 
-משרתים**. כי לא יבואו כינוי עם ה"א הדעת יחדו על כן סובר הרב שבאו בה שני ידיעות. וגם כאן באו 
+**שבאו שנים** 
+**משרתים**. כי לא יבואו כינוי עם ה"א הדעת יחדו על כן סובר הרב שבאו בה שני ידיעות. וגם כאן באו 
 יו"ד חפשי ולמד ליחס והמלה שם התואר לבן חורין. ואף כי לא מצינו כלל הלמ"ד ליחס והשוה הרב 
 מלה זרה לזרה אחותה והדברים דחוקים:
 
@@ -3410,8 +3410,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/25:6:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/25:6:1)
 
 
-**לצורך המאור 
-כמשפט**. הנה הרב מפרש בקיצור נמרץ על פתחות הלמ"ד המורה במקום ה"א הדעת. כיון שידוע 
+**לצורך המאור** 
+**כמשפט**. הנה הרב מפרש בקיצור נמרץ על פתחות הלמ"ד המורה במקום ה"א הדעת. כיון שידוע 
 שהיה דולק תמיד להאיר בלילה. כמו שנאמר לבערם כמשפט. ושייך שפיר פתחות הלמ"ד כמשפט 
 הדקדוק. ואחר כך משיג הרב על הסוברים הסמים בעבור קטורת כי סוברים שלא היה בשמים בקטורת. 
 וסמים ובשמים לא היה אלא לשמן המשחה בלבד. ואנחנו מצינו בפרשת ויקהל את הבשם ואת השמן 
@@ -3487,8 +3487,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/29:20:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/29:20:1)
 
 
-**בהן ורבים 
-בהונות**. הנה יתכן מן בהן שלא יסור חול"ם פ"א הפעל אף ברבוי. כמו מן אהל אהלים. גם משקל בהן 
+**בהן ורבים** 
+**בהונות**. הנה יתכן מן בהן שלא יסור חול"ם פ"א הפעל אף ברבוי. כמו מן אהל אהלים. גם משקל בהן 
 הוא זר. כי נכון שיתרחב הסגול לפתח. כמו תואר. שהם. מהר. וכן הדין בכל משקל פועל שעי"ן הפעל 
 אות אחה"ע. לכן היתה לזרה בכפלים. ודברי הרב נכונים שיש לה שני משקלים. הנפרד מן בהונות בהן 
 בקמ"ץ הבי"ת וחולם הה"א כמו גדול רחוק קרוב. נאמר ממנו גדולים רחוקים קרובים והרבוי מן בהן 
@@ -3528,8 +3528,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/30:23:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/30:23:1)
 
 
-**וטעם 
-החצאים**. דבריו קשים להולמם אף שאין שוקלין בהכרעה למכור. אבל זאת היתה נדבה ושקל משה 
+**וטעם** 
+**החצאים**. דבריו קשים להולמם אף שאין שוקלין בהכרעה למכור. אבל זאת היתה נדבה ושקל משה 
 שני הכרעות בטוב עין כמו ששנויה בכריתות. וערש"י:
 
 
@@ -3570,8 +3570,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/31:15:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/31:15:1)
 
 
-**ובא 
-מלת יעשה**. כי הנכון תעשה לנקבה. לכן כתב שחסר מלת כל או חסר הענין:
+**ובא** 
+**מלת יעשה**. כי הנכון תעשה לנקבה. לכן כתב שחסר מלת כל או חסר הענין:
 
 
 ###### Avi Ezer, Exodus 31:17:1
@@ -3579,8 +3579,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/31:17:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/31:17:1)
 
 
-**ואמר וינפש כי 
-השם וכו'**. שאין כח הבנתינו להבין רק בלשון בני אדם. לכן נאמר וינפש כי גם אם נאמר בשביעי לא 
+**ואמר וינפש כי** 
+**השם וכו'**. שאין כח הבנתינו להבין רק בלשון בני אדם. לכן נאמר וינפש כי גם אם נאמר בשביעי לא 
 עשה הוא נגד הבנתינו. כי כמו שנעשים ברצונו כן עומדים תמיד ברצונו עד היום. לכן נקרא עושה 
 שמים בלשון בינוני. כיון שעומדים תמיד ברצונו לפנינו ולאחרינו. על כן אל תתמה על מלת וינפש 
 שדברה תורה בלשון בני אדם. ולדעתי נאמרה הרבה פעמים בתורה תיבת גשמית בכונה. כי בתיבות 
@@ -3742,8 +3742,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/36:8:1](https://torahapp.org/share/book/Avi%20Ezer/s/Exodus/r/36:8:1)
 
 
-**מספר 
-אחד בחשבון משונה**. כבר דברו בו המדקדקים מה שיש בו די. אולם מקור חיים לא דרך בעקבות 
+**מספר** 
+**אחד בחשבון משונה**. כבר דברו בו המדקדקים מה שיש בו די. אולם מקור חיים לא דרך בעקבות 
 המדקדקים:
 
 
@@ -3846,8 +3846,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/2:7:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/2:7:1)
 
 
-**מרחשת מעשה 
-מטוגן**. אתיא כדברי רש"י שכתב כל דבר רך על ידי משקה נראה כרוחש ומנענע. ואם איננה ככה לא 
+**מרחשת מעשה** 
+**מטוגן**. אתיא כדברי רש"י שכתב כל דבר רך על ידי משקה נראה כרוחש ומנענע. ואם איננה ככה לא 
 ידעתי השמעת קול האיך שייך להכא:
 
 
@@ -3928,8 +3928,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/6:14:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/6:14:1)
 
 
-**מורבכת אין 
-לו אח**. והנכון לדעתי שהוא לשון מעורבת. כמו שהורגל בפי המדקדקים לומר תיבה זו מורכבת משני 
+**מורבכת אין** 
+**לו אח**. והנכון לדעתי שהוא לשון מעורבת. כמו שהורגל בפי המדקדקים לומר תיבה זו מורכבת משני 
 שרשים או שני בנינים. וכן כאן מורבכת בהיפוך אותיות. כמו מתלעות עול ומלתעות כפירים עולה 
 עלוה. ומה שכתב הרב ועל דעתי כי כן הוא תי"ו תופיני וכו'. כי רבים אומרים שתיבת תופיני הוא שם 
 על מעשה אופה ודעת ר' יונה שהוא על משקל דוכיפת וצדקו דבריו. אולם דברי הרב עולים על כולם. 
@@ -4123,7 +4123,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/13:4:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/13:4:1)
 
 
-**הפך לבן**. בא הרב 
+**הפך לבן** . בא הרב 
 להגיד לנו כי תיבת הפך מפעלים העומדים. וזה שכתב טעמו נהפך מעצמו ללבן ולא כן הפך לבם הפך 
 את מראיהם לדם הפך משורש הרים:
 
@@ -4250,8 +4250,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/15:16:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/15:16:1)
 
 
-**כי תצא 
-ממנו שלא ברצונו**. דיוקא דהרב מדלא נכתב ואיש כי יוציא ושפיר דברי הרב דהפסוק לא מיירי 
+**כי תצא** 
+**ממנו שלא ברצונו**. דיוקא דהרב מדלא נכתב ואיש כי יוציא ושפיר דברי הרב דהפסוק לא מיירי 
 ברשיעי:
 
 
@@ -4419,8 +4419,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/18:26:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/18:26:1)
 
 
-**ואת משפטי תעשו 
-וגו'**. כי משפט סובל הוראות מצות וחוקים וגם סובל הוראת דין ועונש על העוברים וכמו ונסכיהם 
+**ואת משפטי תעשו** 
+**וגו'**. כי משפט סובל הוראות מצות וחוקים וגם סובל הוראת דין ועונש על העוברים וכמו ונסכיהם 
 כמשפטם חוק. בצדק תשפוט דין. ומצינו אצל עונש או שכר לעשות משפט עמו לעשות בהם משפט 
 עושה משפט לעשוקים אבל במקום שהוראתו דין וחוק ומצוה נאמרה לפרקים בלשון שמירה והרב רדף 
 אחר רוב המקרא שהוראתו דין ומשפט אף ששינה הכתוב בלשון שמירה ונעלם מן הרב גמרא יומא 
@@ -4455,8 +4455,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/19:3:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/19:3:1)
 
 
-**איש פעם 
-אחת בדרך קצרה**. כי נאמר איש איש אל כל שאר בשרו איש איש כי תשטה אשתו וכן צחות המליצה 
+**איש פעם** 
+**אחת בדרך קצרה**. כי נאמר איש איש אל כל שאר בשרו איש איש כי תשטה אשתו וכן צחות המליצה 
 לחזוק הדבר כטעם יהיה מי שיהיה הן גדול הן קטן וכאן קצר הכתוב ואפשר כיון שנכלל גם אשה לכן 
 דבר הכתוב בקצרה לדרוש ממנה גם האשה:
 
@@ -4551,8 +4551,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/19:34:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/19:34:1)
 
 
-**ואהבת לו גם 
-האמות וגו'**. הזהירה התורה שלא להונות את הגר הבא ממדינה אחרת אשר שם מדה קטנה ולא ידע 
+**ואהבת לו גם** 
+**האמות וגו'**. הזהירה התורה שלא להונות את הגר הבא ממדינה אחרת אשר שם מדה קטנה ולא ידע 
 משפט אמות המדינה הזאת או לפעמים נמכר במדינה אחת סחורה ידועה במדה גדולה ושאר במדה 
 קטנה והודיעה התורה שאל יורה היתר להונות רעהו או גר כי על כל נעלם יבאהו אלהים במשפט 
 ועיין בבא בתרא דף פ"ט בעניני המשקולות:
@@ -4595,8 +4595,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/21:13:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/21:13:1)
 
 
-**בבתוליה וגו' יש שמות בלשון הקודש שלא יתפרדו 
-וכו'**. כי מצינו לעולם בלשון רבים אשת נעורים. בן זקונים. אבל זהב וכסף לא ימצא בלשון רבים. וכבר 
+**בבתוליה וגו' יש שמות בלשון הקודש שלא יתפרדו** 
+**וכו'**. כי מצינו לעולם בלשון רבים אשת נעורים. בן זקונים. אבל זהב וכסף לא ימצא בלשון רבים. וכבר 
 כתבו המדקדקים טעם נכון שקראו חכמינו כספים בלשון רבים:
 
 
@@ -4638,8 +4638,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/23:39:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/23:39:1)
 
 
-**באספכם וגו' שם ויחסר יהיה לכם ואלו היה 
-שם התואר היה ה"א תחת שם השני**. והוה למכתב ראשון השבתון כמו חצר המשכן. ווי העמודים. 
+**באספכם וגו' שם ויחסר יהיה לכם ואלו היה** 
+**שם התואר היה ה"א תחת שם השני**. והוה למכתב ראשון השבתון כמו חצר המשכן. ווי העמודים. 
 ואינו דומה כלל לעוד היום גדול והמלאכה גדולה:
 
 
@@ -4667,8 +4667,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/24:19:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/24:19:1)
 
 
-**כן 
-יעשה לו**. כבר הזכיר דבריו בפרשת משפטים והמה נכוחים:
+**כן** 
+**יעשה לו**. כבר הזכיר דבריו בפרשת משפטים והמה נכוחים:
 
 
 ###### Avi Ezer, Leviticus 25:2:1
@@ -4686,8 +4686,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/25:4:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/25:4:1)
 
 
-**שבת שבתון 
-פרשתיו**. עיין פרשת אחרי שם פירש הרב דעתו:
+**שבת שבתון** 
+**פרשתיו**. עיין פרשת אחרי שם פירש הרב דעתו:
 
 
 ###### Avi Ezer, Leviticus 25:5:1
@@ -4706,8 +4706,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/25:10:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/25:10:1)
 
 
-**יובל כמו 
-שלוח**. עיין בפרשת יתרו בפסוק במשוך היובל:
+**יובל כמו** 
+**שלוח**. עיין בפרשת יתרו בפסוק במשוך היובל:
 
 
 ###### Avi Ezer, Leviticus 25:14:1
@@ -4776,8 +4776,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/25:35:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/25:35:1)
 
 
-**וחי עמך כמו 
-יחיה**. כי הנראה שהוא פעל עבר אבל תרגום אונקלוס מהפכו להבא וזה שכתב הרב כמו יחיה ועיין 
+**וחי עמך כמו** 
+**יחיה**. כי הנראה שהוא פעל עבר אבל תרגום אונקלוס מהפכו להבא וזה שכתב הרב כמו יחיה ועיין 
 במכלול:
 
 
@@ -4794,8 +4794,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/26:16:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/26:16:1)
 
 
-**והפקדתי 
-עליכם כאדם פקיד על אחר וכו'**. בדברי הפסוק הזה מרומז כי אין רע יורד מלמעלה לכן נאמר 
+**והפקדתי** 
+**עליכם כאדם פקיד על אחר וכו'**. בדברי הפסוק הזה מרומז כי אין רע יורד מלמעלה לכן נאמר 
 הפקדתי מבנין הפעיל וכן אשור שבט אפי והוראת הפקדתי לשון מינוי:
 
 
@@ -4804,8 +4804,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/26:21:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/26:21:1)
 
 
-**קרי והנה כתוב 
-כחטאתיכם**. הנה הרב מביא ראיה לדבריו שכתב לעיל ואין על חטאתיכם להוסיף שבעה וכו' וטעם על 
+**קרי והנה כתוב** 
+**כחטאתיכם**. הנה הרב מביא ראיה לדבריו שכתב לעיל ואין על חטאתיכם להוסיף שבעה וכו' וטעם על 
 חטאתיכם בעבור חטאתיכם וכו' ונכון דבריו. ומה שאמר ישעיה כי לקתה מיד ה' כפלים בכל חטאתיה 
 פרשתי באופן אחר ואף שאינו נוגע לכוונת זה החיבור אפרש לך בחפזון נמרץ אפס קצהו. הלא כבר 
 ידעת כי כל עונשים אשר הקב"ה מייסר האדם על חטא העבר מייסרו בעונשים הדומים למין אשר 
@@ -4887,8 +4887,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/27:2:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/27:2:1)
 
 
-**בערכך נפשות וגו' והה"א יקרא 
-לו ה"א הקריאה וכו'**. הנה כבר גלה הרב דעתו בכמה מקומות שאין מסכים כלל על ה"א הקריאה 
+**בערכך נפשות וגו' והה"א יקרא** 
+**לו ה"א הקריאה וכו'**. הנה כבר גלה הרב דעתו בכמה מקומות שאין מסכים כלל על ה"א הקריאה 
 אבל מביא כן דעת יש אומרים והוא לא סבירא ליה וגם לא יאות בדקדוק הלשון. לבוא ה"א הקריאה 
 בתיבת הכהן שהוא בסוף מאמר כי תמיד יבא ה"א הקריאה בתחלה כמו הדור אתם ראו ואשר כתב 
 במכסת הערכך זרה וחבירו ותהי הכנם בפרשת וארא כי לא יבוא ה"א הידיעה עם כינוי יחדיו ודעת 
@@ -4921,8 +4921,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/27:34:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/27:34:1)
 
 
-**בהר 
-סיני ומי שיש לו לב להבין וכו'**. אמר המחבר כל יודעי חן גלו לנו חשיבות מספר עשרה לכן קמה 
+**בהר** 
+**סיני ומי שיש לו לב להבין וכו'**. אמר המחבר כל יודעי חן גלו לנו חשיבות מספר עשרה לכן קמה 
 ונצבה בתחלת שם הגדול כי בעשרה לבושים התאזר וגם ברא מלאכין המשרשים ביו"ד מדרגות חיות 
 כרובים שרפים אופנים אראלים חשמלים תרשישים מלאכים אלקים אשים וגם עולם הגלגלים נברא 
 ביו"ד עיין בספרי המחקרים היטב ומה נחמד דברי חכמינו ז"ל באמרם העולם נברא ביו"ד מאמרות וכו' 
@@ -4944,7 +4944,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:4:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:4:1)
 
 
-**איש ראש דרך קצרה.**.כבר פרשתי בפרשת קדושים (ויקרא יט, 
+**איש ראש דרך קצרה.** .כבר פרשתי בפרשת קדושים (ויקרא יט, 
 ב). וטעם לדרך קצרה כיון דנאמר ברישא דקרא שני פעמים איש מושך עצמו 
 ואחרעמו:
 
@@ -4954,7 +4954,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:10:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:10:1)
 
 
-**לבני יוסף, בעבור כבוד רחל וכו'.**.כי לא מנה 
+**לבני יוסף, בעבור כבוד רחל וכו'.** .כי לא מנה 
 הכתוב דרך תולדתם כנאמר פרשת ויצא כזה ראובן שמעון לוי ויהודה דן ונפתלי 
 גד ואשר יששכר זבולן יוסף ובנימין, מפני כבוד רחל להקדים בניה לבני 
 השפחות, וכן נמנו בפרשת שמות (א, ב). מטעם זה. ומה שכתב שהקדים 
@@ -4968,11 +4968,11 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:16:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:16:1)
 
 
-**קרואי העדה, הטעם שהעדה לא יעשו 
-דבר עד שיקראום. ולפי דברי הרב נכון לפרש קרי וכתיב על אופן היאות, 
-היינו שהעדה סרים למשמעתם אם הנשיאים קוראים אותם לאסוף, גם 
-העדה לא יעשו דבר מבלי הגיד אל הנשיאים ולקרא להם. ועיין לקמן פרשת קרח 
-(טז, ב)**. קראי מועד, ועיין פרשת מטות (להלן לא, יד). פקודי
+**קרואי העדה, הטעם שהעדה לא יעשו** 
+**דבר עד שיקראום. ולפי דברי הרב נכון לפרש קרי וכתיב על אופן היאות,** 
+**היינו שהעדה סרים למשמעתם אם הנשיאים קוראים אותם לאסוף, גם** 
+**העדה לא יעשו דבר מבלי הגיד אל הנשיאים ולקרא להם. ועיין לקמן פרשת קרח** 
+**(טז, ב)**. קראי מועד, ועיין פרשת מטות (להלן לא, יד). פקודי
 החיל:
 
 
@@ -4981,7 +4981,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:19:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:19:1)
 
 
-**ויפקדם משה וכו'.**.לפי שלוי לא היה בתוך הדגלים, 
+**ויפקדם משה וכו'.** .לפי שלוי לא היה בתוך הדגלים, 
 ומשלים תחתיו בני יוסף לשנים עשר, וזה שכתב הרב והנה יש ללאה חמשה בנים 
 ויחסר האחד, פירוש לפי שלוי לא היה בתוך הדגלים כדאמרן. ודברי הרב 
 נאמרים יפה לפרש טעם הדגלים שחוברו יחד, לפי כבוד האמהות ולפי כבוד 
@@ -4993,7 +4993,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:19:2](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:19:2)
 
 
-**ואפרים מקום יוסף קודם מנשה.**.עיין בפרשת פנחס (להלן כו, 
+**ואפרים מקום יוסף קודם מנשה.** .עיין בפרשת פנחס (להלן כו, 
 יב). שם נחשב מנשה קודם אפרים, ושם כתב הרב טעם אחר:
 
 
@@ -5002,7 +5002,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:19:3](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:19:3)
 
 
-**לגלגלותם בראובן גם בשמעון להורות על אחרים וכו'.**.וכן לקמן 
+**לגלגלותם בראובן גם בשמעון להורות על אחרים וכו'.** .וכן לקמן 
 בפרשת נשא (ז, יח). נאמר הקריב אצל נתנאל לבד, ואחז הכתוב דרך 
 קצרה, גם כאן לא נאמר בשאר נשיאים לגלגלותם:
 
@@ -5012,8 +5012,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:47:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:47:1)
 
 
-**התפקדו משני 
-בנינים.**.כי הנקודה מורה על בנין הפעל, והתי"ו ודגש מורים על בנין 
+**התפקדו משני** 
+**בנינים.** .כי הנקודה מורה על בנין הפעל, והתי"ו ודגש מורים על בנין 
 התפעל, ונקרא בפי המדקדקים מורכב, וכל המורכבים הן מגזרות או מבנינים 
 מורים על דבר נסתר ונעלם ממנו:
 
@@ -5023,8 +5023,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:49:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:49:1)
 
 
-**אך את מטה לוי, כי השם צוה לו 
-כן.**.הנה דחוק לרב מפני שנאמר תחילה והלוים למטה אבותם לא התפקדו 
+**אך את מטה לוי, כי השם צוה לו** 
+**כן.** .הנה דחוק לרב מפני שנאמר תחילה והלוים למטה אבותם לא התפקדו 
 ואח"כ נאמר אל משה אך את מטה לוי לא תפקוד, לכן מפרש שהפסוק (זו). 
 [זה] מפרש טעמא דלעיל. וברם קושטא קאי, כי אין מוקדם ומאוחר בתורה 
 (פסחים ו:)., ולא צריכנא לדברי הרב:
@@ -5035,8 +5035,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:51:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:51:1)
 
 
-**והזר מבני לוי, וטעם 
-וחנו בני ישראל וכו'.**.הנה דברי הרב נעתקו ממקומם בדפוס, ומקומם לקמן 
+**והזר מבני לוי, וטעם** 
+**וחנו בני ישראל וכו'.** .הנה דברי הרב נעתקו ממקומם בדפוס, ומקומם לקמן 
 פסוק ב' איש על דגלו וגו' יחנו בני ישראל, שמלת יחנו נאמר פעמיים בפסוק, 
 לכן מפרש כשיחנו יחנו סביב לאהל מועד:
 
@@ -5046,8 +5046,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:53:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:53:1)
 
 
-**על עדת בני ישראל, אחד 
-מעדתם וכו'.**.אולם לדעתי הדברים כפשוטו, כטעם והוא איש אחד לא גוע 
+**על עדת בני ישראל, אחד** 
+**מעדתם וכו'.** .אולם לדעתי הדברים כפשוטו, כטעם והוא איש אחד לא גוע 
 בעונו(יהושע כב, כ) .וכדומה במקרא:
 
 
@@ -5056,8 +5056,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:53:2](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/1:53:2)
 
 
-**ושמרו הלוים, מצוה 
-עליהם לשמור המשכן.**.מדלא כתיב ושמרו הלוים את המשכן העדות, לכן מפרש 
+**ושמרו הלוים, מצוה** 
+**עליהם לשמור המשכן.** .מדלא כתיב ושמרו הלוים את המשכן העדות, לכן מפרש 
 ושמרו קאי על עשית המצוה, על דרך ושמרתם [וגו'] ואת משפטי(ויקרא יח 
 ה), ושייך שפיר ושמרו את משמרתי:
 
@@ -5067,8 +5067,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/2:5:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/2:5:1)
 
 
-**והחונים עליו, כמו עמו והם 
-אחריו וקודם השלישי.**.הרב מדייק מפני שהכתוב שינה מלכתוב בלשון עמו או 
+**והחונים עליו, כמו עמו והם** 
+**אחריו וקודם השלישי.** .הרב מדייק מפני שהכתוב שינה מלכתוב בלשון עמו או 
 אחריו, להורות גם כן שהוא קודם לשלישי המרומז במלת עליו. ובמקרא הרבה 
 כמוהו, וכן תרגם אונקלוס:
 
@@ -5078,7 +5078,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/2:16:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/2:16:1)
 
 
-**ושנים יסעו.**.עיין מה שכתב הרב 
+**ושנים יסעו.** .עיין מה שכתב הרב 
 בפרשת נח בפסוק תחתים ושנים(בראשית ו, טו).:
 
 
@@ -5087,8 +5087,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/3:9:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/3:9:1)
 
 
-**נתונים, 
-לעולם או הם ובניהם העומדים תחתם.**.כי בכל מקום שנכפלו המלות במקרא 
+**נתונים,** 
+**לעולם או הם ובניהם העומדים תחתם.** .כי בכל מקום שנכפלו המלות במקרא 
 מורים להפלגת התמדה, כמו מדהרות דהרות אביריו(שופטים ה, כב)., או 
 להפלגות הרבוי, כמו בארות בארות חמר (בראשית יד, י). .וזה כונת הרב 
 בצחות הקיצור:
@@ -5099,8 +5099,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/3:10:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/3:10:1)
 
 
-**והזר הקרב, ופרשת ואני הנה לקחתי גם היא דבקה 
-וכו'.**. ועיין פרשת וארא פסוק ויהי ביום דבר(שמות ו, כח), מה 
+**והזר הקרב, ופרשת ואני הנה לקחתי גם היא דבקה** 
+**וכו'.**. ועיין פרשת וארא פסוק ויהי ביום דבר(שמות ו, כח), מה 
 שכתבתי שם:
 
 
@@ -5126,7 +5126,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/3:13:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/3:13:1)
 
 
-**כי לי כל בכור, ביום הכותי טעמו זמן וכו'.**.כי היה 
+**כי לי כל בכור, ביום הכותי טעמו זמן וכו'.** .כי היה 
 בחצות הלילה. לכן מפרש הרב שתיבת יום נופל הוראתו על זמן, וכן אתה עובר 
 היום(דברים ט, א). .ועיין פרשת בהעלותך פסוק ביום הכותי וגו' 
 (להלן ח יז).:
@@ -5137,7 +5137,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/3:13:2](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/3:13:2)
 
 
-**לי יהיו וגו'.**.הרב מטעים מלת יהיו. 
+**לי יהיו וגו'.** .הרב מטעים מלת יהיו. 
 ולפי פשוטו נוכל לפרש, מאז הכותי כל בכור הקדשתי בכורי ישראל שיהיו לי. 
 אבל מפרש לפי האמת כדמפרש ואזיל:
 
@@ -5147,7 +5147,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/3:25:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/3:25:1)
 
 
-**מכסהו, ומכסה מכסהו בכלל.**.כמו שהוזכר בפרשת תרומה ועשית מכסה לאהל עורות אילם מאדמים ומכסה 
+**מכסהו, ומכסה מכסהו בכלל.** 
+.כמו שהוזכר בפרשת תרומה ועשית מכסה לאהל עורות אילם מאדמים ומכסה 
 עורות תחשים(עליו) .מלמעלה(שמות כו, יד), וזה שכתב הרב 
 ומכסה מכסהו בכלל:
 
@@ -5157,7 +5158,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/3:32:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/3:32:1)
 
 
-**ונשיא נשיאי הלוי.**.הא לך כלל גדול, כל 
+**ונשיא נשיאי הלוי.** .הא לך כלל גדול, כל 
 מקום שנזכר שני שמות סמוכים משורש אחד הוראתם להפלגה גדולה, וכן שמי 
 השמים (דברים י, יז).:
 
@@ -5167,7 +5168,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/3:45:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/3:45:1)
 
 
-**ונסמכה מלת פדויי.**.דעת הרב 
+**ונסמכה מלת פדויי.** .דעת הרב 
 לפי שמצינו ברוב מקומות שנאמר המספר תחילה ואחריו הנספר, כמו שלשה 
 אנשים (בראשית יח, ב), שבעה שבועות(דברים טז, ט)., שלשים 
 קרשים. ואם יבא הנספר קודם לא יבא בסמיכות, לכן תמה הרב שנסמך פדויי אל 
@@ -5181,7 +5182,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/4:6:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/4:6:1)
 
 
-**ונתנו עליו.**.כיוון שלא נכתב ונתנו "עליה" 
+**ונתנו עליו.** .כיוון שלא נכתב ונתנו "עליה" 
 כמו וכסו בה, לכן פירש שקאי על המסך לשון זכר. אבל יש אומרים שקאי על 
 הפרוכת. והכתוב לא חש לכתוב "עליה" כמו שלא הקפיד הכתוב גבי פנחס וכלב 
 לכתוב ותצפנם (יהושע ב, ד).:
@@ -5192,8 +5193,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/4:6:2](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/4:6:2)
 
 
-**מלמעלה, י"א על כסוי עור 
-תחש והנכון בעיני שכבר פרשו בגד כליל תכלת וכו'.**.עיין בפירוש מקור 
+**מלמעלה, י"א על כסוי עור** 
+**תחש והנכון בעיני שכבר פרשו בגד כליל תכלת וכו'.** .עיין בפירוש מקור 
 חיים. ואומר אני אם לדין הדקדוק יש תשובה לדעת האומרים שכבר פרשו בגד 
 כליל, כי בין העתידים לא מתוקם העבר:
 
@@ -5203,8 +5204,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/4:22:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/4:22:1)
 
 
-**נשא, שם הפעל וטעם נשא 
-שא עכ"ל.**.כמו כי תשא את ראש(שמות ל יא)., ושא את מספר שמותם 
+**נשא, שם הפעל וטעם נשא** 
+**שא עכ"ל.** .כמו כי תשא את ראש(שמות ל יא)., ושא את מספר שמותם 
 (לעיל ג, מ). כי חסרי פ"א נו"ן מהם באו בשלימות כמו נצור בני מצות 
 אביך (משלי ו, כ)., ומהם באו בצווי בחסרון נו"ן כמו גש פגע בו 
 (ש"ב א, טו)., ובשורש נשא כל אחיו וריעיו באו בצווי בחסרון נו"ן. 
@@ -5229,7 +5230,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/4:49:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/4:49:1)
 
 
-**איש איש, ע"כ ופקדיו.**.דהרב קאי לשיטתו, דכתב איש איש קאי על גרשון ומררי על כן נאמר שפיר 
+**איש איש, ע"כ ופקדיו.** 
+.דהרב קאי לשיטתו, דכתב איש איש קאי על גרשון ומררי על כן נאמר שפיר 
 ופקדיו. אבל לעיל פרשת במדבר (ב, ד). כתב הרב פקודיהם ופקדיו שוה 
 אין הפרש ביניהם. ושם דעתו דפקודיו קאי על ראש הצבא, ופקודיהם קאי על 
 שאר הפקודים, וכן פירשו המפרשים שם. אבל כאן מוכח שפיר 
@@ -5261,8 +5263,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/6:11:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/6:11:1)
 
 
-**אחד לחטאת והסוד שהוא שאמרו חז"ל 
-ושכר עבירה עבירה עכ"ל**. אפשר לפרש על דברי ר' יהודא המובא בגמרא ובילקוט ר' יהודה אומר 
+**אחד לחטאת והסוד שהוא שאמרו חז"ל** 
+**ושכר עבירה עבירה עכ"ל**. אפשר לפרש על דברי ר' יהודא המובא בגמרא ובילקוט ר' יהודה אומר 
 חסידים הראשונים היו מתאוים להביא קרבן חטאת לפי שאין הקדוש ברוך הוא מביא תקלה על ידם 
 מה היו עושין עומדין ומתנדבים בנזירות כדי שיתחייבו חטאת למקום וזה דברי הרב דקשה ליה למה 
 לא נאמר ועונש עבירה עבירה אלא כוונו בדבריהם אם צדיק וחסיד מבקש לטעום שכר עבירה שנהפכה 
@@ -5278,8 +5280,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/6:16:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/6:16:1)
 
 
-**את חטאתו 
-בעבור שהזכיר באחרונה ע"כ**. כי כן דרך הלשון כאשר נזכרו שני שמות בפסוק מתחיל אחר כך מן 
+**את חטאתו** 
+**בעבור שהזכיר באחרונה ע"כ**. כי כן דרך הלשון כאשר נזכרו שני שמות בפסוק מתחיל אחר כך מן 
 הנזכר אחרון וכן כאן נאמר לעיל מיניה וכבשה אחת בת שנתה תמימה לחטאת באחרונה ומינה פתח 
 ועיין פרשת בהעלותך בפסוק למה הרעות מפרש הרב גם כן כאשר כתבתי:
 
@@ -5289,8 +5291,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/6:18:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/6:18:1)
 
 
-**שער על שני 
-משקלים**. וכן שגר אלפיך הבל הבלים כירק עשב:
+**שער על שני** 
+**משקלים**. וכן שגר אלפיך הבל הבלים כירק עשב:
 
 
 ###### Avi Ezer, Numbers 6:19:1
@@ -5316,8 +5318,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/7:3:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/7:3:1)
 
 
-**כבר בארתי 
-בספר מאזנים שמ"ם שנים עשר דבק ומוכרת שוה כו'**. וזה לשון הרב בספר צחות ולפי דעתי 
+**כבר בארתי** 
+**בספר מאזנים שמ"ם שנים עשר דבק ומוכרת שוה כו'**. וזה לשון הרב בספר צחות ולפי דעתי 
 שמלות שנים עשר ושתים עשר כאלו הם דבקות ומוכרתות כי טעם שלשה עשר שלשה ועשרה שחסרו 
 הוא"ו בדרך קצרה וכן כתב הרב בספר מאזנים שהוא על דרך אדם שת אנוש בלא וי"ו העיטוף על כן 
 כתוב במ"ם:
@@ -5371,7 +5373,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/8:16:2](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/8:16:2)
 
 
-**פטרת ופטר שתי לשונות וכו'**. כתב אהל יוסף פטר לשון פתיחה ופטרת 
+**פטרת ופטר שתי לשונות וכו'** . כתב אהל יוסף פטר לשון פתיחה ופטרת 
 לשון שלוח ולא ידעתי למה הוציא דברי הרב מפשטא כמו צדקה וצדק ומוקד ומוקדה כמו מלחמה 
 מלחמת האמור ואמר ששתי הוראות להם ומה שהפריד בעל אהל יוסף בין צדקה וצדק הלא הרואה 
 יראה שהרב לא מחלק כלל בכל המקרא בין הוראת צדק לצדקה ומה אעשה שכתב כי כן פירש בעל 
@@ -5413,8 +5415,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/10:31:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/10:31:1)
 
 
-**והיית לנו לעינים ורבים אומרים כי 
-והיית לשון עבר**. אמר המחבר כשתדע דברי ערוגת הבושם בענין הפך עתיד לעבר ועבר לעתיד אז 
+**והיית לנו לעינים ורבים אומרים כי** 
+**והיית לשון עבר**. אמר המחבר כשתדע דברי ערוגת הבושם בענין הפך עתיד לעבר ועבר לעתיד אז 
 תדע פירוש הנבחר משני הפירושים האלה:
 
 
@@ -5475,8 +5477,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/11:8:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/11:8:1)
 
 
-**ברחיים של יד ולא יתכן 
-להפריד זה השם כי משנים הוא עכ"ל**. ידוע למדקדקים משקל שנים כמו ידים שמים כלאים המשקל 
+**ברחיים של יד ולא יתכן** 
+**להפריד זה השם כי משנים הוא עכ"ל**. ידוע למדקדקים משקל שנים כמו ידים שמים כלאים המשקל 
 הזה הוסד על דברים אשר ידוע לכל כי המה שנים לא יותר כמו אזנים. עינים. ידים. ברכים. גם הוסד 
 על דברים שלא יוגמר שלימתן כי אם בשנים כמו כלאים. וכן רחים שיש בה אבנים שנים לכן לא נפרד 
 זה השם לעולם וכן שמים כידוע לבעלי חן וכן מים על משקל שנים כי מצינו מים עליונים ותחתונים 
@@ -5489,8 +5491,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/11:8:2](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/11:8:2)
 
 
-**לשד השמן יש אומרים כי 
-הלמ"ד נוסף וכו' והיה ראוי להיות השמן מלרע וכו'**. פה כוון לדברי רש"י כי אז היתה הוראתו 
+**לשד השמן יש אומרים כי** 
+**הלמ"ד נוסף וכו' והיה ראוי להיות השמן מלרע וכו'**. פה כוון לדברי רש"י כי אז היתה הוראתו 
 לשון בהמה שמן חלקו והיה לו לנקד שמן בקמץ קטן והנגינה מלרע מפני שאין נח נראה אחר ת"ג בלא 
 נגינה לכן פירש מלשון שמן זית ומשקל שש נקודות הנגינה מלעיל כדינה:
 
@@ -5500,8 +5502,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/11:11:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/11:11:1)
 
 
-**למה הרעות הכתוב 
-דבר על הבא במהרה עכ"ל**. כיון דמסיים בעיני משה רע ובמה דמסיים פתח וכן לעיל פרשת נשא 
+**למה הרעות הכתוב** 
+**דבר על הבא במהרה עכ"ל**. כיון דמסיים בעיני משה רע ובמה דמסיים פתח וכן לעיל פרשת נשא 
 בפסוק את חטאתו וכן רות אמרה ותשאר האשה משני ילדיה ומאישה:
 
 
@@ -5518,8 +5520,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/11:18:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/11:18:1)
 
 
-**התקדשו נמצא לשבח 
-ולגנאי וכו'**. וכן מלת נרצה נמצא לרע ולטוב כמו אז תרצה הארץ והם ירצו את עונם עיין בדברי הרב 
+**התקדשו נמצא לשבח** 
+**ולגנאי וכו'**. וכן מלת נרצה נמצא לרע ולטוב כמו אז תרצה הארץ והם ירצו את עונם עיין בדברי הרב 
 שם:
 
 
@@ -5563,8 +5565,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/13:22:2](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/13:22:2)
 
 
-**וטעם להזכיר חברון להודיע 
-שהיא קדמונית**. במכלול מבוארים דברי הרב המעיין ימצאנה:
+**וטעם להזכיר חברון להודיע** 
+**שהיא קדמונית**. במכלול מבוארים דברי הרב המעיין ימצאנה:
 
 
 ###### Avi Ezer, Numbers 13:30:1
@@ -5572,8 +5574,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/13:30:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/13:30:1)
 
 
-**ויהס כלב אמר ר' יונה המדקדק 
-טעמו שאמר הסו עכ"ד**. אף שאחיו ורעיו המה עומדים אבל כאן ענינו מורה שיוצא וגם מלת את 
+**ויהס כלב אמר ר' יונה המדקדק** 
+**טעמו שאמר הסו עכ"ד**. אף שאחיו ורעיו המה עומדים אבל כאן ענינו מורה שיוצא וגם מלת את 
 מורה על הפעול ונראה כדעת ר' יונה שמפרש שאמר הסו ולא אמר שהשתיק אותם ונפל בתוך 
 דבריהם לומר בשבח ארץ ישראל כי באמת לא השתיקם כנאמר והאנשים אשר עלו עמו אמרו לא 
 נוכל לכן פירש שאמר להם הסו גם אריכות הלשון בפרשה מורה כדברי ר' יונה ומצאתי במדרש רבה 
@@ -5765,8 +5767,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/20:5:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/20:5:1)
 
 
-**העליתנו מלה 
-זרה**. פשוט בפי כל המדקדקים דהוה למכתב העליתם אותנו לנוכחים והומרה המ"ם בוי"ו הרבים:
+**העליתנו מלה** 
+**זרה**. פשוט בפי כל המדקדקים דהוה למכתב העליתם אותנו לנוכחים והומרה המ"ם בוי"ו הרבים:
 
 
 ###### Avi Ezer, Numbers 20:8:1
@@ -5876,8 +5878,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/22:7:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/22:7:1)
 
 
-**זקני מואב 
-וחכמים**. דעת הרב שזקנים היו גם כן חכמים לשאול בקסם כדכתיב וקסמים בידם וכן מנהג הכתוב 
+**זקני מואב** 
+**וחכמים**. דעת הרב שזקנים היו גם כן חכמים לשאול בקסם כדכתיב וקסמים בידם וכן מנהג הכתוב 
 לקרוא לחכמים זקנים כי נבחרו על הרוב חכמים זקנים שהם יותר משובחים מחכמים צעירים לימים 
 וכן כתוב אל זקני העיר השערה:
 
@@ -5896,8 +5898,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/22:14:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/22:14:1)
 
 
-**וטעם הלוך עמנו 
-ממקומו**. ועיין בפרשת בא אל פרעה מה שכתבתי שם:
+**וטעם הלוך עמנו** 
+**ממקומו**. ועיין בפרשת בא אל פרעה מה שכתבתי שם:
 
 
 ###### Avi Ezer, Numbers 22:18:1
@@ -5905,8 +5907,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/22:18:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/22:18:1)
 
 
-**מלא ביתו ביתו מלא וכן מלא כל 
-הארץ כבודו וגו'**. כי חשבו שנפסק מלא מן כל הארץ ולא כן רק מלא כל הארץ יחדיו ידיו ידובקו 
+**מלא ביתו ביתו מלא וכן מלא כל** 
+**הארץ כבודו וגו'**. כי חשבו שנפסק מלא מן כל הארץ ולא כן רק מלא כל הארץ יחדיו ידיו ידובקו 
 וכבודו נפסק וכן וכל הארץ האירה מכבודו והנגינה לעד ועיין במפרשים והנכון לדעתי כתבתי ועיין 
 פרשת ויחי וזרעו יהיה מלא הגוים ובפרשת בא ומלאו בתיך ותבין דברי הרב באר היטב:
 
@@ -5916,8 +5918,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/22:28:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/22:28:1)
 
 
-**והסוד 
-כי החלק לא ישנה את החלק וכו'**. כבר ראית מה שכתב הרב בפרשת חוקת במי מריבה כאשר ידע 
+**והסוד** 
+**כי החלק לא ישנה את החלק וכו'**. כבר ראית מה שכתב הרב בפרשת חוקת במי מריבה כאשר ידע 
 החלק את הכל ידבק בכל ויחדש בכל אותות ומופתים ועתה עשה אזנך כאפרכסת להבין ההפרש איזה 
 חלק אשר נדבק בכל איזה חלק אשר נדבק בחלק לכן היו יכולים אבותינו ונביאים הקדושים לחדש 
 אותות ומופתים והדברים רחבים קצהו הראיתיך: שם
@@ -5928,8 +5930,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/22:28:2](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/22:28:2)
 
 
-**והישר כי האתון דברה ואם תבין סוד מלאכי 
-אברהם וכו'**. הן אמת אנחנו המדברים ממוצעים בין הרוחני ובין החי בלתי מדברת ואם שמענו 
+**והישר כי האתון דברה ואם תבין סוד מלאכי** 
+**אברהם וכו'**. הן אמת אנחנו המדברים ממוצעים בין הרוחני ובין החי בלתי מדברת ואם שמענו 
 בתורתנו שהמלאכים דברו עם יעקב ועם אברהם וכדומה בהתלבשות חומר גשמי לנפש ממללא אל 
 תתמה אל החפץ בראותך החי מדבר:
 
@@ -5981,8 +5983,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/23:1:2](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/23:1:2)
 
 
-**ובתת 
-שלם לשלם**. היינו אם בא יבא כי אחרית לאיש שלם אל ויהי בשלם סוכו אז תתחדש רוח בינה ואז 
+**ובתת** 
+**שלם לשלם**. היינו אם בא יבא כי אחרית לאיש שלם אל ויהי בשלם סוכו אז תתחדש רוח בינה ואז 
 המשכילים יבינו ומלאה הארץ דעה לשמרה נזכה ועיין מטוט והטוב בעינך תבחר:
 
 
@@ -5991,8 +5993,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/23:13:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/23:13:1)
 
 
-**וקבנו מלה 
-זרה**. שרשו קבה ונו"ן וי"ו כינוי פעול כמו ישמרנו משפטו .(וקבנו). בדגש רק שהוקלה ובאה בחול"ם כמו 
+**וקבנו מלה** 
+**זרה**. שרשו קבה ונו"ן וי"ו כינוי פעול כמו ישמרנו משפטו .(וקבנו). בדגש רק שהוקלה ובאה בחול"ם כמו 
 עונותיו ילכדנו ישנו עם. ודע כי העתיד והצווי שוים ואין ביניהם רק הסי' דהיינו אותיות אית"ן ולפי 
 שלא מצאנו נו"ן עם חול"ם יחדיו על כן אמר הרב המלה זו מורכבת מנו"ן וחול"ם יחדיו על משקל 
 ירדפו ירדפנו ולדעת ר' יהודה חיוג באה הצווי ליחיד גם כן בוי"ו לבדו כמו פקדו אבל הרד"ק משיג על 
@@ -6043,8 +6045,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/26:12:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/26:12:1)
 
 
-**הימיני 
-אל תבקש דקדוק בשמות וכו'**. זה לשון הרב בצחות כאשר תסתכל בשמות העצם שהם מתייחסים 
+**הימיני** 
+**אל תבקש דקדוק בשמות וכו'**. זה לשון הרב בצחות כאשר תסתכל בשמות העצם שהם מתייחסים 
 לא תמצא שהם כולם על דרך סברא כמו לשפופם השופמי והנה ימנה על משקל ישוה ואמרו הישוי 
 ולא אמרו הימיני גם תמצא נח ואיננו מגזרת ינחמנו כו' ועיין פרשת בראשית בדיבור המתחיל זה 
 ינחמני ממעשינו וכו' ומה שכתב הרב ואחר ראובן שמעון וגד החונים עליו כי מנה אותן לפי סדר 
@@ -6085,8 +6087,8 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/27:18:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/27:18:1)
 
 
-**אשר רוח בו וכל איש חי יש בו רוח 
-וכו'**. רק פירוש רוח חכמה ודעת לכן נאמר עקב היתה רוח אחרת עמו והפסוק קיצר בלשון במקום 
+**אשר רוח בו וכל איש חי יש בו רוח** 
+**וכו'**. רק פירוש רוח חכמה ודעת לכן נאמר עקב היתה רוח אחרת עמו והפסוק קיצר בלשון במקום 
 שהענין יובן מאליו וכן הרגלנו בדבר איש אל רעהו לומר אשלם לך על פ"פ או לאחר פ"פ או קודם 
 פ"פ ואודה שכולם יבינו משפט יריד יומא דשוקא אשר הוא בפ"פ בחודש ידוע לכן קצרו בלשונם וכן 
 משפט כל הלשונות:
@@ -6223,8 +6225,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/32:12:2](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/32:12:2)
 
 
-**שם ומלת 
-מלאו כמו בקשו נפשי**. שאל תטעה לומר שהוא צווי מבנין הקל כמו מלאו ידכם לפי שהוקל הלמ"ד 
+**שם ומלת** 
+**מלאו כמו בקשו נפשי**. שאל תטעה לומר שהוא צווי מבנין הקל כמו מלאו ידכם לפי שהוקל הלמ"ד 
 אבל הענין מורה שהוא מהכבד כמו בקשו נפשי שלחו באש כי גם המה הוקלו ועיין רד"ק:
 
 
@@ -6236,8 +6238,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/32:22:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/32:22:1)
 
 
-**לפני 
-ה' כי לעולם הוא לשבח**. והמעיין במקרא יראה שנמצא לפעמים במקרא גם כן מלת לפני לגנאי והכל 
+**לפני** 
+**ה' כי לעולם הוא לשבח**. והמעיין במקרא יראה שנמצא לפעמים במקרא גם כן מלת לפני לגנאי והכל 
 לפי פתרון הענין:
 
 
@@ -6299,8 +6301,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/35:11:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/35:11:1)
 
 
-**ברש"י והקריתם אין הקרייה אלא לשון 
-הזמנה**. בעל המחבר באר רחובות לא הלך בפעם לקראת הדקדוק ושם אל הדרוש פניו ברם קושטא 
+**ברש"י והקריתם אין הקרייה אלא לשון** 
+**הזמנה**. בעל המחבר באר רחובות לא הלך בפעם לקראת הדקדוק ושם אל הדרוש פניו ברם קושטא 
 קאי לאפוקי מלשון קריה ומלשון קיר ודברי דרוש פה אך למותר:
 
 
@@ -6312,8 +6314,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/35:15:1](https://torahapp.org/share/book/Avi%20Ezer/s/Numbers/r/35:15:1)
 
 
-**לבני ישראל איננו דבוק עם 
-הפסוק הראשון וכו'**. ואם איננה כן תהיה תהיינה שנית למותר:
+**לבני ישראל איננו דבוק עם** 
+**הפסוק הראשון וכו'**. ואם איננה כן תהיה תהיינה שנית למותר:
 
 
 **To the children of Israel, it is not connected with the first verse, etc.** And if it is not so, let them be repeated again for the permissibility.
@@ -6400,8 +6402,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/1:17:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/1:17:1)
 
 
-**תכירו להכריח הדין 
-למי שיכיר**. דברי הרב קשים להולמם גם דברי מטוט קשים ואשר נראה לי כדבריו שהכתוב הזהיר 
+**תכירו להכריח הדין** 
+**למי שיכיר**. דברי הרב קשים להולמם גם דברי מטוט קשים ואשר נראה לי כדבריו שהכתוב הזהיר 
 לדיין לבל יטה הדין לזכות אל אוהבו ומכירו כטעם מאת מכרו (מלכים ב). וכטעם יהי מכירך ברוך והנה 
 נקט הכתוב בלשון תכיר כיון שסובל הדבר והפוכו כי הוראתו אהבה ושנאה כטעם ויהי בבאה והיא 
 מתנכרה למה זה את מתנכרה ומשתמע הפסוק לתרי אפי שלא לאהוב את חבירו ולזכותו בדין גם לא 
@@ -6470,8 +6472,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/2:16:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/2:16:1)
 
 
-**ויהי כאשר תמו 
-דבק**. עיין בפרשת וארא בפסוק ויהי ביום דבר ה':
+**ויהי כאשר תמו** 
+**דבק**. עיין בפרשת וארא בפסוק ויהי ביום דבר ה':
 
 
 ###### Avi Ezer, Deuteronomy 2:28:1
@@ -6490,8 +6492,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/2:37:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/2:37:1)
 
 
-**לא קרבת 
-כל יד מקום כמו יד הירדן**. וכן רועה על ידיהם ובלשון משנה הוראתו כמו בשביל וכמו ומרק אחר 
+**לא קרבת** 
+**כל יד מקום כמו יד הירדן**. וכן רועה על ידיהם ובלשון משנה הוראתו כמו בשביל וכמו ומרק אחר 
 שחיטה על ידו עיין ר"ע מברטנורא:
 
 
@@ -6514,8 +6516,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/4:5:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/4:5:1)
 
 
-**וטעם 
-למדתי ועוד כי יש לכם תפארת במצותיו**. הנה הרואה יתמה על דברי הפסוק ושמרתם ועשיתם וגו' 
+**וטעם** 
+**למדתי ועוד כי יש לכם תפארת במצותיו**. הנה הרואה יתמה על דברי הפסוק ושמרתם ועשיתם וגו' 
 ואמרו רק עם חכם וגו' האמור יאמר למוד היטב למען תחכם באחריתך ויהי לך התפארת על חבירך 
 ואנשי גילך ויקבלוך בכבוד לרב ולמורה. הלא זה היעוד לא נאה לבן דעת שיהיה הלמוד בשביל 
 התפארת וגאון ואף גם לאומה שלימה. והנכון בזה שרמז בתורה ענינים גדולים בפסוקים הללו. כי ידוע 
@@ -6566,8 +6568,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/4:26:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/4:26:1)
 
 
-**ושמא יטעון טוען כי שמים כעשן נמלחו 
-הטוען ער ולבו ישן**. לדעתי דברי הרב כפשוטו כיון שרמז ברישא כי השמים והארץ עדים בדבר ואם 
+**ושמא יטעון טוען כי שמים כעשן נמלחו** 
+**הטוען ער ולבו ישן**. לדעתי דברי הרב כפשוטו כיון שרמז ברישא כי השמים והארץ עדים בדבר ואם 
 הם נמלחו ויבלו הלא אז גם אדם אין בארץ על מי יעידון אז ודברי מטוט לא נראין לי: שם
 
 
@@ -6576,8 +6578,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/4:26:2](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/4:26:2)
 
 
-**תאבדון 
-כמו תלמדון**. בינוני קל עומד כמו תאבד מכהן תאמר תאכל. ומפני שאינו סמוך נאמר בצר"י תאבדון 
+**תאבדון** 
+**כמו תלמדון**. בינוני קל עומד כמו תאבד מכהן תאמר תאכל. ומפני שאינו סמוך נאמר בצר"י תאבדון 
 כמו ויהבלו ותימא על הרב שהביא ראיה מגזרה אחרת:
 
 
@@ -6586,8 +6588,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/4:28:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/4:28:1)
 
 
-**יראון וישמעון הזכיר ארבעה הרגשות 
-ואין צורך להזכיר החמישית**. כלפי לייא אמאי לא חשיב לגריעותא דאפילו חוש המשוש שיש לתולע 
+**יראון וישמעון הזכיר ארבעה הרגשות** 
+**ואין צורך להזכיר החמישית**. כלפי לייא אמאי לא חשיב לגריעותא דאפילו חוש המשוש שיש לתולע 
 עלי ארץ אין להם ומה וגם כי מצינו שדוד המלך חשבם באומרו ידיהם ולא ימישון לא יהגו בגרונם. 
 ובמורה לא קחשיב דבור והליכה ומשוש. והנכון לדעתי דהקרא לא קחשיב רק דברים השייכים בקרבן 
 דמצינו בקרבן אכילה ריח וראיה כטעם וישע ה' אל הבל ואל מנחתו גם מצינו לשון שמיעה בתפלה 
@@ -6629,8 +6631,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/5:5:2](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/5:5:2)
 
 
-**על כן שוא ושקר 
-כי הם אחים**. ונקראים בפי המדקדקים שמות נרדפים אבל באמת יש לכל אחד הוראה מיוחדת נגלה או 
+**על כן שוא ושקר** 
+**כי הם אחים**. ונקראים בפי המדקדקים שמות נרדפים אבל באמת יש לכל אחד הוראה מיוחדת נגלה או 
 נסתר. וכבר עמלו המדקדקים ליתן טעם והוראה על כל שמות הנרדפים כי לא במקרה יצאו וזה לשון 
 הזהר אמר רבי יוסי מאי ולא תתאוה כיון דכתיב ולא תחמוד דהא בהא סגיא אמר ליה זכאין אינון 
 מארי קשוט חמידא חד דרגא תאוה דרגא אחרא. חמידא דאי יכול אזיל למיתב דליה בגין האי חמידא 
@@ -6642,8 +6644,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/5:16:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/5:16:1)
 
 
-**ומלת 
-חמד מתפרשת בלשון קודש לשני טעמים כי אם אינו כן תהיה הארץ רעה וכו'**. ואנכי לא ידעתי 
+**ומלת** 
+**חמד מתפרשת בלשון קודש לשני טעמים כי אם אינו כן תהיה הארץ רעה וכו'**. ואנכי לא ידעתי 
 מדוע לא פירש הרב כאשר מפרש בפרשת יתרו בפסוק לא תחמוד כי המה יהיו בתכלית השפלות 
 בעיניהם לנגדנו שלא יתנו על לבם לחמוד ארצנו כי רחוק מאד בעיניהם כי שמעו את גבורתנו ויודעים 
 את אלהינו:
@@ -6665,8 +6667,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/5:23:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/5:23:1)
 
 
-**אלהים 
-חיים לשון רבים וטעם חיים להפריש בין אלהים ובין הצבא כי לא יתנועע מעצמו**. כבר ידעת כי 
+**אלהים** 
+**חיים לשון רבים וטעם חיים להפריש בין אלהים ובין הצבא כי לא יתנועע מעצמו**. כבר ידעת כי 
 חיים לשון רבים ולא יתפרדו ועיין ריש פרשת חיי שרה. וכבר ידעת כי שם אלהים נאמר גם על 
 המלאכים ושופטים ואצל הבורא לא יעמוד לבדו רק עם סמיכות כמו אלהים צבאות וכן כאן אלהים 
 חיים. ואף שמצינו ברא אלהים ויברא אלהים עיקר כוונת הענין לספר מעשה הבריאה אבל במקום 
@@ -6690,8 +6692,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/5:30:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/5:30:1)
 
 
-**בכל הדרך פירוש ימין ושמאל וכו' והנה עיקר כל המצות 
-אמונת הלב**. גם פה קשה לרב איך שייך היעוד הגשמי הזאת בעת אשר ראו ישראל מה שראו בהר 
+**בכל הדרך פירוש ימין ושמאל וכו' והנה עיקר כל המצות** 
+**אמונת הלב**. גם פה קשה לרב איך שייך היעוד הגשמי הזאת בעת אשר ראו ישראל מה שראו בהר 
 סיני ואיך נופל יעוד אריכות ימים וחיים על זאת ומתרץ הרב דעיקר המצות אמונת הלב בבורא הכל 
 ואמונת אומן דבשביל המצות אנו חיין כנאמר אם לא בריתי וגו'. ותיבת למען אינו מן היעוד ותשלום 
 גמול רק קאי למעלה ושמרתם לעשות ותאמינו כי בשבילה אתם חיים ומאריכים ימים בארץ אשר 
@@ -6754,8 +6756,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/8:1:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/8:1:1)
 
 
-**כל המצוה הטעם 
-אם רציתם לשמור המצות וכו'**. עיין סוף פרשת נצבים ואז תבין דברי הרב:
+**כל המצוה הטעם** 
+**אם רציתם לשמור המצות וכו'**. עיין סוף פרשת נצבים ואז תבין דברי הרב:
 
 
 ###### Avi Ezer, Deuteronomy 8:3:1
@@ -6763,8 +6765,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/8:3:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/8:3:1)
 
 
-**וירעיבך וגומר וזה 
-לא יתכן ויתכן מתאוות אחרות עכ"ל**. דהיינו תאות תענוגי חמדת טיול בגנות ובנינים נאים אשר לא 
+**וירעיבך וגומר וזה** 
+**לא יתכן ויתכן מתאוות אחרות עכ"ל**. דהיינו תאות תענוגי חמדת טיול בגנות ובנינים נאים אשר לא 
 היה להם במדבר ואין דעת הרב על תאות מאכלים שונים כי במן הוי כל מיני מטעמים אשר בחרו 
 בנפשם כידוע מדברי חז"ל: שם
 
@@ -6820,8 +6822,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/8:13:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/8:13:1)
 
 
-**ירביון היו"ד תחת ה"א ואין זה דעת רבי 
-משה הכהן הספרדי עכ"ל**. כבר בטלה דעת מדקדקים ראשונים כי אין היו"ד מיסוד בסוף התיבה. ועיין 
+**ירביון היו"ד תחת ה"א ואין זה דעת רבי** 
+**משה הכהן הספרדי עכ"ל**. כבר בטלה דעת מדקדקים ראשונים כי אין היו"ד מיסוד בסוף התיבה. ועיין 
 בדברי הרב פרשת שמות אם בת היא וגו' טעם נכון למה לא בא וי"ו או יו"ד בסוף התיבה:
 
 
@@ -6830,8 +6832,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/8:18:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/8:18:1)
 
 
-**וזכרת 
-הטעם אם עלה על לבבך לאמר כחי ועוצם ידי**. זכור הנותן לך כח וכן רגל על לשונו כאשר שמעתי 
+**וזכרת** 
+**הטעם אם עלה על לבבך לאמר כחי ועוצם ידי**. זכור הנותן לך כח וכן רגל על לשונו כאשר שמעתי 
 ממכחישי דת לאמר זאת היא הטבע שאלתי להם מי ברא הטבע ומי שת יסודותיה:
 
 
@@ -6840,8 +6842,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/10:16:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/10:16:1)
 
 
-**ומלתם 
-את ערלת לבבכם וגו'**. הרב מפרש שני פרושים אפשר דקרא סבר להסיר תאוות הגשמי מלבו כמו 
+**ומלתם** 
+**את ערלת לבבכם וגו'**. הרב מפרש שני פרושים אפשר דקרא סבר להסיר תאוות הגשמי מלבו כמו 
 תאוה הגנוזה בכח הכבד כאמרם בכל לבבך בשני לבבות או אפשר דקאי על הזדככות הנפש מכל סיג 
 לחשוב מחשבות כוזבת רק להאמין אמונת אומן כפיו כן לבו ומה נעמו דברי שלמה המלך ע"ה מכל 
 משמר נצור לבך כי שמירת החפצים אינם דומים. כלי כסף שמירתן מגניבה בדלתים ובריח וכלי זכוכית 
@@ -6854,8 +6856,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/10:17:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/10:17:1)
 
 
-**ואדוני האדונים 
-וגומר**. אף שמשה מוציא וכלב מכניס כאשר מסרו לנו בעלי המסורת אבל זו אחת משבעה שיוצאים מן 
+**ואדוני האדונים** 
+**וגומר**. אף שמשה מוציא וכלב מכניס כאשר מסרו לנו בעלי המסורת אבל זו אחת משבעה שיוצאים מן 
 הכלל וכאשר רמז לנו הרב על דברים נעלמים בספירות כמו שמבאר בקהלת על פסוק וגבוהים עליהם 
 ופרשת ואתחנן על פסוק הוא אלהים אין עוד אפשר שלזה נתכוין המקרא להפיק האלף ועתה די לך:
 
@@ -6874,8 +6876,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/11:8:2](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/11:8:2)
 
 
-**הנה טעם אחר שאתם חייבים 
-לשמור מצותיו וכו'**. שני טעמים בדבר. חדא שאתם צריכים שם השגחה גדולה כיון שהארץ הרים 
+**הנה טעם אחר שאתם חייבים** 
+**לשמור מצותיו וכו'**. שני טעמים בדבר. חדא שאתם צריכים שם השגחה גדולה כיון שהארץ הרים 
 ובקעות וצריכה למטר תמיד אף שאצל הקב"ה הכל כמישור אף על פי כן במקום סכנה שאני על כן 
 השמרו לכם ועוד שעיני ה' אלהיך בה תמיד ואינו דומה למי שעובד את המלך ממרחק למי שעובד 
 אותו במטרפולין ואף שהכל חד כלפי שמיא אף על פי כן מצינו כמה זהירות וקדושה במקום קדוש 
@@ -6923,8 +6925,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/11:29:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/11:29:1)
 
 
-**ונתתה את 
-הברכה כתרגומו ית מברכיא. רש"י**. ועיין באר רחובות שכתב דרש"י מדייק בשביל דלא שייך נתינה 
+**ונתתה את** 
+**הברכה כתרגומו ית מברכיא. רש"י**. ועיין באר רחובות שכתב דרש"י מדייק בשביל דלא שייך נתינה 
 על הברכה ולא אמר כלום ועיין מה שכתבתי בפסוק ואת כל אחיו נתתי לו לעבדים וכבר דבר בו הרב 
 מזרחי מה שיש בו די:
 
@@ -6943,8 +6945,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/12:25:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/12:25:1)
 
 
-**למען ייטב לך שלא יאכל נפש בהמה שתשבש נפשו וכו' גם הנפש והצורה בדמות האב 
-על כן לבניך אחריך עכ"ל**. והנה התורה הזהירה לנו שלא לתעב את נפשותינו בדברים המטמטמים 
+**למען ייטב לך שלא יאכל נפש בהמה שתשבש נפשו וכו' גם הנפש והצורה בדמות האב** 
+**על כן לבניך אחריך עכ"ל**. והנה התורה הזהירה לנו שלא לתעב את נפשותינו בדברים המטמטמים 
 מחשבותינו הזכים לחשוב דרך סלולה ושלא להלוך בדרך בהמיי להביט אל עמל והתורה חסה על 
 ישראל להסיר מהם כל מכשול המעיק אותם מעבודת ה' וצדקו המפרשים כנפש האב וכטבעו לפי 
 המזון ולפי הרגלו במדות כן נפש הבן וכן מבואר ומוכח בכמה מקומות בגמרא. וזה טופס דברי הרב:
@@ -6998,8 +7000,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/13:5:3](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/13:5:3)
 
 
-**ובו תדבקון 
-בלב בראש ובסוף**. הנה בדביקות הבורא תמצא בהרבה מקומות נפוצים בזוהר וענינים מופלאים עיין 
+**ובו תדבקון** 
+**בלב בראש ובסוף**. הנה בדביקות הבורא תמצא בהרבה מקומות נפוצים בזוהר וענינים מופלאים עיין 
 בפרשת ויקרא ופרשת אחרי גם המחקרים האלהים דברו בו הרבה ואין זו תוכן כוונת חבורי לדבר 
 בענינים האלה. גם הרב מרמז בה לעיל סוף פרשת עקב ולדבקה בו בסוף והוא סוד גדול עכ"ל. ולדרך 
 הפשט נראה לפרש דברי הרב שהדביקות יהיה בכל ענינים כי לפעמים הדביקות בסוף מתוך שלא 
@@ -7014,8 +7016,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/13:7:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/13:7:1)
 
 
-**כי יסיתך אחיך וגו' וטעם בן אמך 
-שהייתם בבטן אחת וכו'**. כי מצינו במקרא ברוב כשהזכיר אחים מזכיר מאם כמו מוזר הייתי לאחי 
+**כי יסיתך אחיך וגו' וטעם בן אמך** 
+**שהייתם בבטן אחת וכו'**. כי מצינו במקרא ברוב כשהזכיר אחים מזכיר מאם כמו מוזר הייתי לאחי 
 ונכרי לבני אמי. בני אמי נחרו בי. אחי בני אמי הם. וידברו אחי אמי. וילך שכמה אל אחי אמו. לכן 
 מפרש הרב טעם לזה כי על פי רוב אדם רוצה לשמע לעצת אחי אמו כי המה מגוף אחד אבל עם אחיו 
 מן אב שהיא בצורה אחת אין טבעו קשורה בנפשו להיות האחוה ביניהם מכח הנפשות והמדות אשר 
@@ -7028,8 +7030,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/14:4:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/14:4:1)
 
 
-**שור שה 
-כשבים חסר וי"ו וכו'**. על דרך שמש ירח:
+**שור שה** 
+**כשבים חסר וי"ו וכו'**. על דרך שמש ירח:
 
 
 ###### Avi Ezer, Deuteronomy 14:22:1
@@ -7047,8 +7049,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/14:22:2](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/14:22:2)
 
 
-**וזה סוד הבכור והמעשר 
-עכ"ל**. לרמז על עשר ספירות ועל אחד מיוחד:
+**וזה סוד הבכור והמעשר** 
+**עכ"ל**. לרמז על עשר ספירות ועל אחד מיוחד:
 
 
 ###### Avi Ezer, Deuteronomy 15:10:1
@@ -7056,8 +7058,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/15:10:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/15:10:1)
 
 
-**בגלל סבה לבעבור סבב הדבר וכו' בחלקי 
-הכל שהוא הגוף עכ"ל**. הרב מפרש ולא ירע לבבך כי לפעמים איש נותן צדקה ולבו בל עמו והוא 
+**בגלל סבה לבעבור סבב הדבר וכו' בחלקי** 
+**הכל שהוא הגוף עכ"ל**. הרב מפרש ולא ירע לבבך כי לפעמים איש נותן צדקה ולבו בל עמו והוא 
 כמשוכת חדק. אבל יהיה אצלך כמו שתתן עונג גשמי לאבר אחד מאברי גופך הלא אז תתענג בכל 
 גופך כן יחשב בעיניך כל סוגי חיים ההולכים בדרכי ה' כאלו כל אחד חלק אחד מאברי גופך וכשתתן 
 צדקה לעני אחד תמצא עונג בגופך ותחיה עונג גשמי וחשקת המצוה אשר יחדיו ידבקו יברכך ה' בכל 
@@ -7085,8 +7087,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/16:8:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/16:8:1)
 
 
-**בדיבור המתחיל ששת ימים וגו' ויתכן להיות ביום השביעי 
-דבק עם ששת ימים והבדילו מפאה אל פאה אחרת**. כי גם ביום השביעי חיוב לאכול מצות כמו 
+**בדיבור המתחיל ששת ימים וגו' ויתכן להיות ביום השביעי** 
+**דבק עם ששת ימים והבדילו מפאה אל פאה אחרת**. כי גם ביום השביעי חיוב לאכול מצות כמו 
 שנאמר שבעת ימים תאכל עליו מצות. וזה שכתב הרב והבדילו מפאה וכו' כלומר כי גם השביעי בכלל 
 היה ויצא מן הכלל להזהיר על המלאכה ואם איננו כן לא ידעתי פירושו והמפרשים העלימו דבריהם 
 ודברי רש"י ידועים: שם
@@ -7120,8 +7122,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/16:16:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/16:16:1)
 
 
-**את פני ה' 
-פרשתיו עכ"ל**. עיין פרשת משפטים בפסוק ולא יראו פני ריקם. כי נקודת יראה מורה על נפעל ומלת 
+**את פני ה'** 
+**פרשתיו עכ"ל**. עיין פרשת משפטים בפסוק ולא יראו פני ריקם. כי נקודת יראה מורה על נפעל ומלת 
 את מורה שתיבת יראה הוא פועל והוכיח הרב שהכלל הראשון גובר ומלת את פני מורה על תיבת 
 לפני:
 
@@ -7176,8 +7178,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/18:11:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/18:11:1)
 
 
-**וכאשר ישען על חכמתו לבקש האמת ומה שיהיה חוץ 
-מהשם הנה לבו חסר או הוא משובש וכו' עכ"ל**. ראה אתה הקורא איך הפליג הרב בחכמתו הגדולה 
+**וכאשר ישען על חכמתו לבקש האמת ומה שיהיה חוץ** 
+**מהשם הנה לבו חסר או הוא משובש וכו' עכ"ל**. ראה אתה הקורא איך הפליג הרב בחכמתו הגדולה 
 וצוה שלא לשען על החכמה בלתי אל ה' לבדו ידרושו דורשיו תמיד כי פשה הנגע זה בינינו מיום 
 ברוא אלהים אדם על הארץ ופעם עשו כשפים והעמיקו בהם ופעם עשו מסכה בחכמה או בכשפים 
 ופעם הלכו בסולם החקירה העיונית ומה שבשרו להם חכמתם האמינו וכל אשר לא חייבם חכמתם 
@@ -7197,8 +7199,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/19:3:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/19:3:1)
 
 
-**ושלשת תחלק הארץ 
-לשלש**. ולדעת השני של ראב"ע הוא פועל ממספר החלקי ועיין שמואל א' כ' ושלשת תרד מאב פירושו 
+**ושלשת תחלק הארץ** 
+**לשלש**. ולדעת השני של ראב"ע הוא פועל ממספר החלקי ועיין שמואל א' כ' ושלשת תרד מאב פירושו 
 תמתין שם אחר שלשה ימים ומשקלו וקדשת. סוף דבר הכל נשמע משם המספר כי יתחלק לכמה 
 גוונין ולכמה הוראות ולא כן טבע גזרת הפועלים והבנינים למיניהם:
 
@@ -7208,8 +7210,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/19:5:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/19:5:1)
 
 
-**ונדחה מבנין נפעל והקל 
-נדחי ישראל יכנס עכ"ל**. רצה לומר שהוקל נדחי ישראל כי נכון להיות דגש בדלי"ת לחסרון נו"ן פ"א 
+**ונדחה מבנין נפעל והקל** 
+**נדחי ישראל יכנס עכ"ל**. רצה לומר שהוקל נדחי ישראל כי נכון להיות דגש בדלי"ת לחסרון נו"ן פ"א 
 הפעל רק שהוקל. וסבר הרב דנדחי ישראל הוא מחסרי נו"ן וגם ונדחה ידו מזו הגזרה כאשר מורה דגש 
 הדלי"ת. ודע להוראה הזאת שני גזרות חסרי נו"ן ונחי למ"ד ה"א לכן רבים סוברים דנדחי ישראל 
 משורש דחה ובנינו נפעל. ויותר מסתבר להיות כדאמרן:
@@ -7241,8 +7243,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/20:7:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/20:7:1)
 
 
-**ארש אשה ולא 
-לקחה זה הכתוב לאות כי יש מי שימות בבא יומו עכ"ל**. דברי הרב ארוכים וקצרים הוכיח בשכלו 
+**ארש אשה ולא** 
+**לקחה זה הכתוב לאות כי יש מי שימות בבא יומו עכ"ל**. דברי הרב ארוכים וקצרים הוכיח בשכלו 
 דאי אמרת ימיו קצובים למות בכל מקום ובכל זמן כטעם מלאך המות מה לי הכא ומה לי התם. אם 
 כן למה לא יצא בצבא. לכן מוכיח דזמן קצוב לו כשיושב בביתו בהשקט ולא כן הליכות מלחמה. 
 ומיהו כל זאת להשיב נדחים ולדחות להם בקנה. אבל לדידן מאמינים בדברי חכמינו ז"ל כי הליכות 
@@ -7268,8 +7270,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/21:9:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/21:9:1)
 
 
-**והנכון בעיני כי לא ישפך דם נקי אם תעשה הישר בעיני ה' וכו' כסוד שכר מצוה 
-מצוה וכו'**. אמר המחבר אל תתמה על דברי הרב כיון שהבחירה חפשית וכי ישאל הרוצח החומד 
+**והנכון בעיני כי לא ישפך דם נקי אם תעשה הישר בעיני ה' וכו' כסוד שכר מצוה** 
+**מצוה וכו'**. אמר המחבר אל תתמה על דברי הרב כיון שהבחירה חפשית וכי ישאל הרוצח החומד 
 ממון חבירו ויהרוג אותו בערמה אם בני ישראל זכים וטובים או לאו. אבל באמת אם ישראל המה 
 בתכלית השלימות באחוה וריעות המה כולם כאיש אחד והמה בכלל לא יאונה לצדיק כל און כי 
 כאשר השתתף גופם לעזור איש את אחיו ואיש את רעהו כן ישתתף שכלם ורוחם יחד להציל נפש 
@@ -7293,8 +7295,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/21:13:2](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/21:13:2)
 
 
-**את אביה ואם אמה אם 
-קרוב**. ידוע להוי לך בפרשת קדושים נאמר איש אמו ואביו תיראו. ופירש"י לפי שגלוי לפניו שהבן 
+**את אביה ואם אמה אם** 
+**קרוב**. ידוע להוי לך בפרשת קדושים נאמר איש אמו ואביו תיראו. ופירש"י לפי שגלוי לפניו שהבן 
 מכבד את אמו יותר מאביו מפני שמשדלתו בדברים וגמרא ערוכה היא בקדושין דף למ"ד וזה שכתב 
 הרב לכן נאמר בבכיה אב קודם לאם מפני שהבכיה היא כעין כבוד ליולדיה ואם קרוב אליה מנעוריה 
 ומשדלתה לכן הקדים אב לאם והמפרשים מוחקים גרסא זו וגורסין אם הרוג דהיינו אם אבותיה 
@@ -7343,8 +7345,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/21:18:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/21:18:1)
 
 
-**ונסמכה זו הפרשה וכו' 
-והעד ושם אמו וכו'**. כי ברוב המקרא מצינו שיחס הכתוב לטוב או לרע על שם אמם שנאמר ושם אמו 
+**ונסמכה זו הפרשה וכו'** 
+**והעד ושם אמו וכו'**. כי ברוב המקרא מצינו שיחס הכתוב לטוב או לרע על שם אמם שנאמר ושם אמו 
 שלומית בת דברי וכן נמצא הרבה במקרא אבל אמת כי רוב תולדות בנים אחר מעשה אמם כמו 
 שכתב הרב לעיל כי האם כגוף והאב כצורה והצורה לא יבינוה רוב בני אדם על כן נהפך בן יפת תואר 
 לסורר ומורה וכבר נאמרו דבריו אלה בדברי חז"ל:
@@ -7377,8 +7379,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/22:6:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/22:6:1)
 
 
-**וכן 
-שור או שה עכ"ל**. נאמר אותו ואת בנו לא תשחטו מטעם הנ"ל:
+**וכן** 
+**שור או שה עכ"ל**. נאמר אותו ואת בנו לא תשחטו מטעם הנ"ל:
 
 
 ###### Avi Ezer, Deuteronomy 22:8:1
@@ -7386,8 +7388,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/22:8:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/22:8:1)
 
 
-**מעקה ידוע ואין ריע לו 
-והמדקדק מוציאו מגזרת עקת רשע והביא עצמו בעקה עכ"ל**. כי נתחלף לו מועקה עם מעקה 
+**מעקה ידוע ואין ריע לו** 
+**והמדקדק מוציאו מגזרת עקת רשע והביא עצמו בעקה עכ"ל**. כי נתחלף לו מועקה עם מעקה 
 מגזרת נחי למ"ד ה"א על משקל מעשה כמו שכתב הרשב"ם וכן בספר מאיר נתיב וזאת מגזרת עיק 
 מנחי עיין:
 
@@ -7416,8 +7418,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/25:9:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/25:9:1)
 
 
-**וחלצה 
-כמו וחלצו שד והטעם תסיר עכ"ל**. נראה לי טעות הדפוס שנכתב חי"ת במקום תי"ו ונכון לגרוס תסיר 
+**וחלצה** 
+**כמו וחלצו שד והטעם תסיר עכ"ל**. נראה לי טעות הדפוס שנכתב חי"ת במקום תי"ו ונכון לגרוס תסיר 
 כמו שנכתב במכלול תחליץ ותסיר ותימה על המפרשים שלא פירשו בו כלל:
 
 
@@ -7426,8 +7428,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/26:3:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/26:3:1)
 
 
-**הגדתי היום 
-וכו' או הוא כדמות הודיה וכו'**. וכן תרגם יונתן ואודינן וירושלמי מוסיף ואודינן ושבחינן:
+**הגדתי היום** 
+**וכו' או הוא כדמות הודיה וכו'**. וכן תרגם יונתן ואודינן וירושלמי מוסיף ואודינן ושבחינן:
 
 
 ###### Avi Ezer, Deuteronomy 26:16:1
@@ -7435,8 +7437,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/26:16:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/26:16:1)
 
 
-**היום 
-הזה. אלה דברי משה עכ"ל**. דלא תטעה לומר שגם פסוק היום הזה אומר המביא ביכורים:
+**היום** 
+**הזה. אלה דברי משה עכ"ל**. דלא תטעה לומר שגם פסוק היום הזה אומר המביא ביכורים:
 
 
 ###### Avi Ezer, Deuteronomy 26:17:1
@@ -7444,8 +7446,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/26:17:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/26:17:1)
 
 
-**ואמר 
-ר' יהודה הלוי הספרדי נשמתו עדן**. והוא על דרך שמצינו במקרא והיה ה' לך לאלהים וכן והיה ה' 
+**ואמר** 
+**ר' יהודה הלוי הספרדי נשמתו עדן**. והוא על דרך שמצינו במקרא והיה ה' לך לאלהים וכן והיה ה' 
 לי לאלהים עיין פרשת ויצא מה שכתבתי שם:
 
 
@@ -7475,8 +7477,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/28:2:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/28:2:1)
 
 
-**טעם ובאו שיבואו מעצמם 
-והשיגוך ואם לא תבקשם והטעם שלא תיגע עכ"ל**. ואפשר לפרש והשיגוך שלא יגזלו החומסים בדרך 
+**טעם ובאו שיבואו מעצמם** 
+**והשיגוך ואם לא תבקשם והטעם שלא תיגע עכ"ל**. ואפשר לפרש והשיגוך שלא יגזלו החומסים בדרך 
 כמו שהוא בעון הדור חומסים אומות העולם התמצית ואנחנו יונקים משיורי המאכל כידוע וזה ובאו 
 עליך והשיגוך בשלימות שלא יקרה מקרה בדרך. אמר המחבר גם כל הקללות משתמעין לתרי אפי אם 
 אנחנו עושים רצונו יתברך כמאמר חז"ל במועד קטן פרק א' יהא רעוא דתזרע ולא תחצד וכו' ועיין 
@@ -7502,8 +7504,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/28:7:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/28:7:1)
 
 
-**ובשבעה 
-לשון רבים וכו'**. פירוש לכן נאמר המשל על רוב מכות ורוב שמחות במספר שבע כי הוא חשבון שלם 
+**ובשבעה** 
+**לשון רבים וכו'**. פירוש לכן נאמר המשל על רוב מכות ורוב שמחות במספר שבע כי הוא חשבון שלם 
 לשבוע ולשמטה וליובל ורב כח המספר שבעה בתורה חצבה עמודיה שבעה ובכנור של מקדש שבע 
 נימין וכן קולות המוזאקה שבעה והשמיני חוזר לאחד. גם בזוהר הקדוש פרשת וישב הפליג מאד 
 באמרו ואשביעך בה' אלהי השמים מאי ואשביעך לאתלבשא ברזא דשבע נהורין עילאין דאינון רזא 
@@ -7516,8 +7518,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/28:27:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/28:27:1)
 
 
-**ובחרס יש אומרים שיצטרך אל חרס כאיוב ואם הוא 
-בסמ"ך עכ"ל**. וכן מצינו ושמת שכין בלעך בשי"ן ובוקע עצים יסכן בם בסמ"ך. מהוראה זו לפי דעת 
+**ובחרס יש אומרים שיצטרך אל חרס כאיוב ואם הוא** 
+**בסמ"ך עכ"ל**. וכן מצינו ושמת שכין בלעך בשי"ן ובוקע עצים יסכן בם בסמ"ך. מהוראה זו לפי דעת 
 בעל מאיר נתיב וכן רבים:
 
 
@@ -7553,8 +7555,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/28:53:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/28:53:1)
 
 
-**יציק לך כל אחד מאויביך. או 
-הוא כן בעבור היותו בסוף עכ"ל**. כיון שתיבת יציק הוא לשון יחיד ואויבך רבים או תוכל לומר 
+**יציק לך כל אחד מאויביך. או** 
+**הוא כן בעבור היותו בסוף עכ"ל**. כיון שתיבת יציק הוא לשון יחיד ואויבך רבים או תוכל לומר 
 שאויבך לשון יחיד ונשתנה החיר"ק לסגו"ל בעבור סוף פסוק. ולדעת המדקדקים דאמרו דאין משיבין מן 
 תיבה אשר נאמר כן על פי המסורה דיש טעם נסתר בדבר וכיון שתיבת אויבך נמסר עליו שהוא חסר 
 יו"ד על כן לא קשה מידי:
@@ -7690,8 +7692,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/32:5:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/32:5:1)
 
 
-**הלה' תגמלו זאת וגו'. וכבר פירשתי טעם הה"א בספר 
-מאזנים**. וזה לשון הרב בספר מאזנים אמר ר' שמואל הנגיד נתברר אצלנו שה"א הלה' לבדה והיא זרה 
+**הלה' תגמלו זאת וגו'. וכבר פירשתי טעם הה"א בספר** 
+**מאזנים**. וזה לשון הרב בספר מאזנים אמר ר' שמואל הנגיד נתברר אצלנו שה"א הלה' לבדה והיא זרה 
 והנה זה הה"א יגלה סוד גדול והוא שהה"א לא יתכן להיות בשו"א ובפת"ח כי אין יכולת באדם לקרוא 
 שו"א נע אם לא יהיה אחריו אות בתנועה על כן יהיה הה"א בפת"ח כדרך ההאי"ן התמהין וידוע כי 
 הלמ"ד יהיה שו"א נע כמשפט כל למ"ד נוסף כמו ליעקב ואל תשים אל לבך הקריאה שאנו קוראין כי 
@@ -7717,8 +7719,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/32:13:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/32:13:1)
 
 
-**במותי בוי"ו לא ישתנה וכו' ואין כמוהו ואת עשיר במותיו 
-עכ"ל**. עיין ישעיה נ"ג כי שם הוראתו על מות כמבואר במכלול והבי"ת אינה מן היסוד וכאן הבי"ת מן 
+**במותי בוי"ו לא ישתנה וכו' ואין כמוהו ואת עשיר במותיו** 
+**עכ"ל**. עיין ישעיה נ"ג כי שם הוראתו על מות כמבואר במכלול והבי"ת אינה מן היסוד וכאן הבי"ת מן 
 היסוד גם נוסחא ישנה שפיר כי שם פירש עשיר רשע:
 
 
@@ -7727,8 +7729,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/32:14:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/32:14:1)
 
 
-**חמר כמו יין ותי"ו תשתה לנוכח וכו' 
-ויש אומרים כי ענב לשון נקבה וכו'**. דעת הרב כי תשתה לנקבה נסתרת כי ענב לשון נקבה ופרושו 
+**חמר כמו יין ותי"ו תשתה לנוכח וכו'** 
+**ויש אומרים כי ענב לשון נקבה וכו'**. דעת הרב כי תשתה לנקבה נסתרת כי ענב לשון נקבה ופרושו 
 הענבה תשקה את ישראל מדמה ומלת תשתה יוצא לשני לכן פריך הרב שצריך לינקד תשתה בפת"ח 
 התי"ו כי תשתה בחיר"ק אינו יוצא כלל ויש אומרים כי תשתה לנסתר ואינו יוצא כלל וקאי על ישראל 
 הנקראים לפעמים בשם נקבה וחסר בפסוק מי השותה כמו אשר ילדה אותה:
@@ -7739,9 +7741,9 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/32:15:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/32:15:1)
 
 
-**כשית. יש אומרים 
-שהוא כמו כסה וכו' ואחרים אמרו שהוא כמו תעיתי כשה אבד וזה לא ימצא באחד מהפעלים 
-עכ"ל**. כי אם תהיה כשית לשון שם יהיה לזרא אשר לא נמצא כמוהו כ"ף נוספת בפעלים. ולא ידעתי 
+**כשית. יש אומרים** 
+**שהוא כמו כסה וכו' ואחרים אמרו שהוא כמו תעיתי כשה אבד וזה לא ימצא באחד מהפעלים** 
+**עכ"ל**. כי אם תהיה כשית לשון שם יהיה לזרא אשר לא נמצא כמוהו כ"ף נוספת בפעלים. ולא ידעתי 
 מדוע כתב הרב שהמלה הזו אין לה אח. גם אח ואחיות יש לה בשורש כסה:
 
 
@@ -7782,8 +7784,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/32:26:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/32:26:1)
 
 
-**אפאיהם יש אומרים שהם שלש מלות וכו' וטעמו כמו אשחיתם וכו' 
-ואלו היה כדעת המדקדקים כו' לא ידבק הטעם וכו'**. כי אפיצם מורה על הגרות וטלטול ואשביתה 
+**אפאיהם יש אומרים שהם שלש מלות וכו' וטעמו כמו אשחיתם וכו'** 
+**ואלו היה כדעת המדקדקים כו' לא ידבק הטעם וכו'**. כי אפיצם מורה על הגרות וטלטול ואשביתה 
 מורה על אבדון חלילה לכן מביא הרב יש אומרים אחריבם באפי כטעם וחרה אפי בכם אבל ראוי 
 להיות אפיהם כי אין דגש להשלים הנו"ן ודברי הרב שניהם כאחד טובים:
 
@@ -7793,8 +7795,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/32:28:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/32:28:1)
 
 
-**כי גוי אבד עצות 
-המה וגו' רק פי' עצות שב אל אובד וכו'**. וכיון שאובד מהפעלים עומדים לא יתכן לפרש שגוי היו 
+**כי גוי אבד עצות** 
+**המה וגו' רק פי' עצות שב אל אובד וכו'**. וכיון שאובד מהפעלים עומדים לא יתכן לפרש שגוי היו 
 מאבדים העצות אלא עצות ואובד יחדו ידובקו והגוי מכונה בשם אובד עצות כמו שמכונה האילן בשם 
 נובלת כיון שעליה נובלין וכן ותאבדו דרך נקראים הרשעים בשם אובדים וכן תנו יין לאובד וכן קרועי 
 בגדים אף שהבגדים קרועים יקראו הם קרועים וכן מגולחי זקן:
@@ -7805,8 +7807,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/32:31:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/32:31:1)
 
 
-**כי לא כצורנו צורם דברי משה 
-וכו'**. כיון שאיכה ירדוף אחד אלף קאי על צרי ישראל דהיה להם לומר כן בלבבם אם לא כי צורם 
+**כי לא כצורנו צורם דברי משה** 
+**וכו'**. כיון שאיכה ירדוף אחד אלף קאי על צרי ישראל דהיה להם לומר כן בלבבם אם לא כי צורם 
 מכרם ועתה מתחיל משה לומר לישראל כי לא כצורנו צורם וגו':
 
 
@@ -7815,8 +7817,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/33:3:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/33:3:1)
 
 
-**תכו בלא אח ונכון שהוא 
-כמו נמשכו והטעם שילכו אל המקום ששם הארון עכ"ל**. ונראה לדעת הרב גזרתו נתק למו ירמיה ז' 
+**תכו בלא אח ונכון שהוא** 
+**כמו נמשכו והטעם שילכו אל המקום ששם הארון עכ"ל**. ונראה לדעת הרב גזרתו נתק למו ירמיה ז' 
 נתכת אל המקום הזה ויתכו כמים שאגתי איוב ג' כי גזרת נתך נופל הוראתו על דבר הנמס ועל דבר 
 הנמשך ומתחבר לדבר אחר:
 
@@ -7826,8 +7828,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/33:6:1](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/33:6:1)
 
 
-**יחי ראובן. הנה החל מהבכור וכו' ובעבור כבוד אהרן נתלה 
-השבט ממנו וכו'**. לכן ברך משה שבטו של לוי מפני כבוד אהרן אבל בשמעון לא היה גדול כמותו לכן 
+**יחי ראובן. הנה החל מהבכור וכו' ובעבור כבוד אהרן נתלה** 
+**השבט ממנו וכו'**. לכן ברך משה שבטו של לוי מפני כבוד אהרן אבל בשמעון לא היה גדול כמותו לכן 
 לא ברכם. ומה שכתב הרב ואם יטעון טוען וכו' כי נאמר בדברי הימים ה' ובחללו יצועי אביו נתנה 
 בכורתו לבני יוסף ולא להתיחס לבכורה כי יהודה גבר באחיו ולנגיד ממנו והבכורה ליוסף עד כאן. 
 ודברי הרב דכתב למה בירך לאו דוקא אלא למה התחיל ממנו תחלה ותירץ כי גם יעקב התחיל ממנו 
@@ -7840,8 +7842,8 @@ Kaleb ben Yefuneh. I have already explained its interpretation in Parshat Bamidb
 [https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/33:6:2](https://torahapp.org/share/book/Avi%20Ezer/s/Deuteronomy/r/33:6:2)
 
 
-**יחי ראובן. תפלה ואל ימוח 
-וכו'**. עיין פרשת במדבר כתב הרב וחיו ולא ימותו בכרת ויוסיפו חיים עיין שם. ואם כן אפשר דעת הרב 
+**יחי ראובן. תפלה ואל ימוח** 
+**וכו'**. עיין פרשת במדבר כתב הרב וחיו ולא ימותו בכרת ויוסיפו חיים עיין שם. ואם כן אפשר דעת הרב 
 אף אם נקצבים שניו מתחלת לידה יוסיף חיים כמו שכתב הרב כמה פעמים לפעמים מת אדם קודם 
 ימים הקצובים לו כגון במלחמה וכדומה ולפעמים מאריך על ימיו הקצובים לו בטבעו אם ידבק בה' 
 וביראתו וזה טופס דברי הרב:A

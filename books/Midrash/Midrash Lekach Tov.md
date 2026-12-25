@@ -224,7 +224,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:1:25](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:1:25)
 
 
-** ד"א לכך התחיל בב'.** לומר שיש עולם שני להפרע מן הרשעים. וליתן שכר טוב לצדיקים. שנאמר כי עת לכל חפץ ועל כל המעשה שם (קהלת ג יז). כי אין העוה"ז אלא פרוזדור לפני העוה"ב. דתנן התקן עצמך בפרוזדור כדי שתכנס לטרקלין.
+**ד"א לכך התחיל בב'.** לומר שיש עולם שני להפרע מן הרשעים. וליתן שכר טוב לצדיקים. שנאמר כי עת לכל חפץ ועל כל המעשה שם (קהלת ג יז). כי אין העוה"ז אלא פרוזדור לפני העוה"ב. דתנן התקן עצמך בפרוזדור כדי שתכנס לטרקלין.
 
 
 ###### Midrash Lekach Tov, Genesis 1:1:26
@@ -376,7 +376,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:5:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:5:3)
 
 
-** חמשה אור כתוב בפרשה.** כנגד חמשה חומשי תורה.
+**חמשה אור כתוב בפרשה.** כנגד חמשה חומשי תורה.
 
 
 ###### Midrash Lekach Tov, Genesis 1:5:4
@@ -544,7 +544,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:13:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:13:2)
 
 
-** מארת.** כתיב חסר. לפי שהן לוקין בשעה שהקב"ה מלקה את האומות. שנא' כה אמר ה' אל דרך הגוים אל תלמדו. ומאותות השמים אל תחתו. כי יחתו הגוים מהמה (ירמיה י ב).
+**מארת.** כתיב חסר. לפי שהן לוקין בשעה שהקב"ה מלקה את האומות. שנא' כה אמר ה' אל דרך הגוים אל תלמדו. ומאותות השמים אל תחתו. כי יחתו הגוים מהמה (ירמיה י ב).
 
 
 ###### Midrash Lekach Tov, Genesis 1:13:3
@@ -632,7 +632,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:13:13](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:13:13)
 
 
-** ולשנים.** זה קידוש שנים. אמר רב נחמן והוא סימן טוב. עשו מונה לגדול. והוא מושל ביום כדרך שעשו מושל בעולם הזה. יעקב מונה לקטן והוא מושל בעולם הזה מעט וכולו לעתיד. כי הרקיע מתגלגל במערב. וכל המאורות הולכים אל המערב. שנאמר וצבא השמים לך משתחווים (נחמיה ט ו). כי שכינה במערב לפיכך היה הארון במשכן במערב. וכן הדביר קודש קדשים במערב. והרקיע מתחלק לשבעה חלקים. כנגד שבעה כוכבים. חנכ"ל שצ"מ. חמה. נוגה. כוכב. לבנה. שבתי. צדק. מאדים. הלבנה כעין הרקיע. והנוגע בעובי הרקיע בחלק שני. והצדק בשלישי. והחמה ברביעי. והכוכב בחמישי. והמאדים בששי. ושבתי בשביעי. והכוכבים עמהם. ויש הפרש בין כל אחד ואחד כעובי גלגל הרקיע. לפיכך ביאת הלבנה בדרך קצרה. והחמה בארוכה.
+**ולשנים.** זה קידוש שנים. אמר רב נחמן והוא סימן טוב. עשו מונה לגדול. והוא מושל ביום כדרך שעשו מושל בעולם הזה. יעקב מונה לקטן והוא מושל בעולם הזה מעט וכולו לעתיד. כי הרקיע מתגלגל במערב. וכל המאורות הולכים אל המערב. שנאמר וצבא השמים לך משתחווים (נחמיה ט ו). כי שכינה במערב לפיכך היה הארון במשכן במערב. וכן הדביר קודש קדשים במערב. והרקיע מתחלק לשבעה חלקים. כנגד שבעה כוכבים. חנכ"ל שצ"מ. חמה. נוגה. כוכב. לבנה. שבתי. צדק. מאדים. הלבנה כעין הרקיע. והנוגע בעובי הרקיע בחלק שני. והצדק בשלישי. והחמה ברביעי. והכוכב בחמישי. והמאדים בששי. ושבתי בשביעי. והכוכבים עמהם. ויש הפרש בין כל אחד ואחד כעובי גלגל הרקיע. לפיכך ביאת הלבנה בדרך קצרה. והחמה בארוכה.
 
 
 ###### Midrash Lekach Tov, Genesis 1:13:14
@@ -640,7 +640,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:13:14](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:13:14)
 
 
-** סידור כוכבי המזלות.** גובה המזל העשירי לו ושפילתו ברביעי. והמסתכל בשבתי. גובהו בין חמה וטלה. ושפילתו מאזנים. צדק גבהו סרטן ושפילתו גדי. מאדים גובהו גדי ושפילתו סרטן. נוגה גובהו דגים ושפילתו בתולה. כוכב גובהו בתולה ושפילתו דגים. לבנה גובהו שור ושפילתו עקרב. מקום שפילתו של זה גובהו של זה. ומקום גובהו של זה שפילתו של זה.
+**סידור כוכבי המזלות.** גובה המזל העשירי לו ושפילתו ברביעי. והמסתכל בשבתי. גובהו בין חמה וטלה. ושפילתו מאזנים. צדק גבהו סרטן ושפילתו גדי. מאדים גובהו גדי ושפילתו סרטן. נוגה גובהו דגים ושפילתו בתולה. כוכב גובהו בתולה ושפילתו דגים. לבנה גובהו שור ושפילתו עקרב. מקום שפילתו של זה גובהו של זה. ומקום גובהו של זה שפילתו של זה.
 
 
 ###### Midrash Lekach Tov, Genesis 1:13:15
@@ -672,7 +672,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:16:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:16:2)
 
 
-** ד"א הגדולים.** שוים היו בגודל וחזר ומיעט את הירח לפיכך קראו קטן.
+**ד"א הגדולים.** שוים היו בגודל וחזר ומיעט את הירח לפיכך קראו קטן.
 
 
 ###### Midrash Lekach Tov, Genesis 1:16:3
@@ -680,7 +680,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:16:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:16:3)
 
 
-** ואת הכוכבים.** ה' כוכבים וחמה ולבנה הרי שבעה.
+**ואת הכוכבים.** ה' כוכבים וחמה ולבנה הרי שבעה.
 
 
 ###### Midrash Lekach Tov, Genesis 1:18:1
@@ -952,7 +952,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:31:6](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:31:6)
 
 
-** ת"ר אדם יחידי נברא.** מפני מה נברא יחידי. שלא יהיו המינין אומרים רשויות הרבה בשמים.
+**ת"ר אדם יחידי נברא.** מפני מה נברא יחידי. שלא יהיו המינין אומרים רשויות הרבה בשמים.
 
 
 ###### Midrash Lekach Tov, Genesis 1:31:7
@@ -984,7 +984,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:31:10](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/1:31:10)
 
 
-** מתניתין.** ולהגיד גדולתו של מלך מלכי המלכים הקב"ה שאדם טובע כמה מטבעות בחותם אחד. וכולן דומין זה לזה אבל הקב"ה טובע את כל האדם בחותמו של אדם הראשון. ואין אחד מהם דומה לחבירו. שנא' תתהפך כחומר חותם ויתיצבו כמו לבוש (איוב לח יד). ומפני מה אין פרצופותיהן דומות זו לזו. שלא יראה אדם דירה נאה לחבירו. ואשה נאה לחבירו. ויאמר שלי הן. שנא' וימנע מרשעים אורם וזרוע רמה תשבר (שם שם טו). תניא היה רבי מאיר אומר בשלשה דברים אדם נשתנה מחבירו. בקול. ובמראה. ובדעת. בקול ובמראה משום ערוה. בדעת מפני הגזלנין ומפני החמסנין.
+**מתניתין.** ולהגיד גדולתו של מלך מלכי המלכים הקב"ה שאדם טובע כמה מטבעות בחותם אחד. וכולן דומין זה לזה אבל הקב"ה טובע את כל האדם בחותמו של אדם הראשון. ואין אחד מהם דומה לחבירו. שנא' תתהפך כחומר חותם ויתיצבו כמו לבוש (איוב לח יד). ומפני מה אין פרצופותיהן דומות זו לזו. שלא יראה אדם דירה נאה לחבירו. ואשה נאה לחבירו. ויאמר שלי הן. שנא' וימנע מרשעים אורם וזרוע רמה תשבר (שם שם טו). תניא היה רבי מאיר אומר בשלשה דברים אדם נשתנה מחבירו. בקול. ובמראה. ובדעת. בקול ובמראה משום ערוה. בדעת מפני הגזלנין ומפני החמסנין.
 
 
 ###### Midrash Lekach Tov, Genesis 1:31:11
@@ -1139,7 +1139,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/2:4:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/2:4:4)
 
 
-** בהבראם.** בה"א בראם. כלומר בלא יגיעה. כי כל האותיות יש בהן יגיעה בקריאתן עקימת הפה וניענוע לשון ושפתים. אבל ה' אין בה נענוע כלל. לכך נאמר בהבראם.
+**בהבראם.** בה"א בראם. כלומר בלא יגיעה. כי כל האותיות יש בהן יגיעה בקריאתן עקימת הפה וניענוע לשון ושפתים. אבל ה' אין בה נענוע כלל. לכך נאמר בהבראם.
 
 
 ###### Midrash Lekach Tov, Genesis 2:4:5
@@ -1291,7 +1291,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/2:8:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/2:8:2)
 
 
-** מקדם.** ממזרחו של עדן נטע הגן.
+**מקדם.** ממזרחו של עדן נטע הגן.
 
 
 ###### Midrash Lekach Tov, Genesis 2:8:3
@@ -1331,7 +1331,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/2:12:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/2:12:2)
 
 
-** פישון.** שהוא פושה והולך בנחת שהוא נהר שלום.
+**פישון.** שהוא פושה והולך בנחת שהוא נהר שלום.
 
 
 ###### Midrash Lekach Tov, Genesis 2:12:3
@@ -1355,7 +1355,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/2:12:5](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/2:12:5)
 
 
-** פרת.** שמימיו פרין ורבין. והוא נהר רביעי. ואם תאמר הא כתיב עד הנהר הגדול נהר פרת (דברים א ז). מפני כבוד ארץ ישראל נקרא לשם גדול. היינו דאמרי אינשי זיל לגבי דהינא ואידהן. ויש אומרים עבדא דמלכא כמלכא.
+**פרת.** שמימיו פרין ורבין. והוא נהר רביעי. ואם תאמר הא כתיב עד הנהר הגדול נהר פרת (דברים א ז). מפני כבוד ארץ ישראל נקרא לשם גדול. היינו דאמרי אינשי זיל לגבי דהינא ואידהן. ויש אומרים עבדא דמלכא כמלכא.
 
 
 ###### Midrash Lekach Tov, Genesis 2:12:6
@@ -1555,7 +1555,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/2:22:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/2:22:2)
 
 
-** ד"א ויבן.** שנתן בה בינה וערמומית יותר מן האיש.
+**ד"א ויבן.** שנתן בה בינה וערמומית יותר מן האיש.
 
 
 ###### Midrash Lekach Tov, Genesis 2:22:3
@@ -1579,7 +1579,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/2:23:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/2:23:2)
 
 
-** ד"א זאת הפעם.** כלומר זאת האשה. הפעם. המפעמתו. כמו ותחל רוח ה' לפעמו במחנה דן (שופטים יג כה). והוא לשון ניעור. כמו פעמון זהב ורמון (שמות כח לד). שהאשה מפעמת את האיש לכל עבודה ועבודה.
+**ד"א זאת הפעם.** כלומר זאת האשה. הפעם. המפעמתו. כמו ותחל רוח ה' לפעמו במחנה דן (שופטים יג כה). והוא לשון ניעור. כמו פעמון זהב ורמון (שמות כח לד). שהאשה מפעמת את האיש לכל עבודה ועבודה.
 
 
 ###### Midrash Lekach Tov, Genesis 2:23:3
@@ -2107,7 +2107,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/3:20:1](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/3:20:1)
 
 
-** חוה.** חיה כמו שפי ואינם (בראשית לו כג). שפו ואינם (דה"א א מ).
+**חוה.** חיה כמו שפי ואינם (בראשית לו כג). שפו ואינם (דה"א א מ).
 
 
 ###### Midrash Lekach Tov, Genesis 3:21:1
@@ -2211,7 +2211,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/3:24:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/3:24:3)
 
 
-** את הכרובים.** אלו המלאכים. שנא' כי היא החיה אשר ראיתי תחת אלהי ישראל בנהר כבר ואדע כי כרובים המה (יחזקאל י כ). מלמד ששם מלאכים לשמור את הגן.
+**את הכרובים.** אלו המלאכים. שנא' כי היא החיה אשר ראיתי תחת אלהי ישראל בנהר כבר ואדע כי כרובים המה (יחזקאל י כ). מלמד ששם מלאכים לשמור את הגן.
 
 
 ###### Midrash Lekach Tov, Genesis 3:24:4
@@ -2443,7 +2443,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/4:10:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/4:10:2)
 
 
-** ד"א דמי אחיך.** שעשאו פצעות פצעות חבורות חבורות. שלא היה יודע מהיכן נשמה יוצאה.
+**ד"א דמי אחיך.** שעשאו פצעות פצעות חבורות חבורות. שלא היה יודע מהיכן נשמה יוצאה.
 
 
 ###### Midrash Lekach Tov, Genesis 4:10:3
@@ -2883,7 +2883,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/6:4:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/6:4:4)
 
 
-** ד"א אנשי השם.** אלו שנזכרו שמותם למעלה בלשון מרדות. עירד. עורדן אני מן העולם. מחוייאל. מוחן אני מן העולם. מתושאל מתישם אני מן העולם.
+**ד"א אנשי השם.** אלו שנזכרו שמותם למעלה בלשון מרדות. עירד. עורדן אני מן העולם. מחוייאל. מוחן אני מן העולם. מתושאל מתישם אני מן העולם.
 
 
 ###### Midrash Lekach Tov, Genesis 6:4:5
@@ -2963,7 +2963,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/6:7:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/6:7:3)
 
 
-** אם אדם חטא.** בהמה ורמש מה חטאו. אלא מלמד שאף הבהמות והחיות השחיתו בעבירה. דכתיב כי השחית כל בשר את דרכו על הארץ (בראשית ו יב). כדבעינן לפרושי לקמן בפרשת אלה תולדות נח.
+**אם אדם חטא.** בהמה ורמש מה חטאו. אלא מלמד שאף הבהמות והחיות השחיתו בעבירה. דכתיב כי השחית כל בשר את דרכו על הארץ (בראשית ו יב). כדבעינן לפרושי לקמן בפרשת אלה תולדות נח.
 
 
 ###### Midrash Lekach Tov, Genesis 6:7:4
@@ -3011,7 +3011,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/6:7:9](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/6:7:9)
 
 
-** ד"א אהבו את הצדיק.** כמו שנאמר מה תאמר נפשך ואעשה לך (ש"א כ ד) והוא מה תאהב נפשך.
+**ד"א אהבו את הצדיק.** כמו שנאמר מה תאמר נפשך ואעשה לך (ש"א כ ד) והוא מה תאהב נפשך.
 
 
 ###### Midrash Lekach Tov, Genesis 6:7:10
@@ -3107,7 +3107,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/6:9:10](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/6:9:10)
 
 
-** ד"א היה.** כל מקום שנאמר היה מתחדש עליו עולמו.
+**ד"א היה.** כל מקום שנאמר היה מתחדש עליו עולמו.
 
 
 ###### Midrash Lekach Tov, Genesis 6:9:11
@@ -3195,7 +3195,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/6:12:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/6:12:3)
 
 
-** ד"א כל בשר.** אינו אלא בני אדם. וכן הוא אומר ביחזקאל. ונתתי את רוחי על כל בשר ונבאו בניכם ובנותיכם (יואל ג א).
+**ד"א כל בשר.** אינו אלא בני אדם. וכן הוא אומר ביחזקאל. ונתתי את רוחי על כל בשר ונבאו בניכם ובנותיכם (יואל ג א).
 
 
 ###### Midrash Lekach Tov, Genesis 6:12:4
@@ -3851,7 +3851,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/8:11:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/8:11:2)
 
 
-** טרף לשון מזונות.** וכן הוא אומר הטריפני לחם חוקי (משלי ל ח).
+**טרף לשון מזונות.** וכן הוא אומר הטריפני לחם חוקי (משלי ל ח).
 
 
 ###### Midrash Lekach Tov, Genesis 8:11:3
@@ -3867,7 +3867,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/8:11:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/8:11:4)
 
 
-** טרף לשון זכר.** לפי שהעלה לשון זכר. וכה"א קול עלה נדף (ויקרא כו לו). אבל יונה לשון נקבה. טרף שב אל העלה. כלומר העלה טרף שתחב העלה בפיה של יונה. ר' קיראי אמר נפתחו לה שערי גן עדן והביאה העלה. ולמה זית. אמרה לו מוטב לי מר מזה. ולא מתוק מידך לפי שנלאו בתבה.
+**טרף לשון זכר.** לפי שהעלה לשון זכר. וכה"א קול עלה נדף (ויקרא כו לו). אבל יונה לשון נקבה. טרף שב אל העלה. כלומר העלה טרף שתחב העלה בפיה של יונה. ר' קיראי אמר נפתחו לה שערי גן עדן והביאה העלה. ולמה זית. אמרה לו מוטב לי מר מזה. ולא מתוק מידך לפי שנלאו בתבה.
 
 
 ###### Midrash Lekach Tov, Genesis 8:12:1
@@ -3883,7 +3883,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/8:12:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/8:12:2)
 
 
-** ד"א שבעת ימים אחרים.** הכל שלשה שבועים ימים. כנגדן נתענה דניאל שלשה שבועים ימים. י"ב חודש היה בתבה. דכתיב בחודש השני בשבעה עשר יום לחודש. וכתיב ויהי הגשם על הארץ זה מרחשוון וכסליו. ויגברו המים על הארץ חמשים ומאת יום. טבת שבט אדר ניסן ואייר. ותנח התבה בחדש השביעי. זה סיון שהוא שביעי למבול. המים טפח ומחצה בכל יום אמה ל"ד ימים. מכאן שהתבה שקועה במים אחת עשרה אמה. וכולם ל' יום חסרו הלוך וחסור עד חודש העשירי. זה אב שהוא עשירי לגשמים. והוא עיקר.
+**ד"א שבעת ימים אחרים.** הכל שלשה שבועים ימים. כנגדן נתענה דניאל שלשה שבועים ימים. י"ב חודש היה בתבה. דכתיב בחודש השני בשבעה עשר יום לחודש. וכתיב ויהי הגשם על הארץ זה מרחשוון וכסליו. ויגברו המים על הארץ חמשים ומאת יום. טבת שבט אדר ניסן ואייר. ותנח התבה בחדש השביעי. זה סיון שהוא שביעי למבול. המים טפח ומחצה בכל יום אמה ל"ד ימים. מכאן שהתבה שקועה במים אחת עשרה אמה. וכולם ל' יום חסרו הלוך וחסור עד חודש העשירי. זה אב שהוא עשירי לגשמים. והוא עיקר.
 
 
 ###### Midrash Lekach Tov, Genesis 8:13:1
@@ -4027,7 +4027,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/8:21:5](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/8:21:5)
 
 
-** לא אוסיף.** לנח. ולא אוסיף. לדורות.
+**לא אוסיף.** לנח. ולא אוסיף. לדורות.
 
 
 ###### Midrash Lekach Tov, Genesis 8:21:6
@@ -4131,7 +4131,7 @@ Version (En): Sefaria Community Translation (Segments: 34)
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/9:5:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/9:5:3)
 
 
-** ומיד האדם.** אלו ישראל. דכתיב ואתן צאני צאן מרעיתי אדם אתם (יחזקאל לד לא).
+**ומיד האדם.** אלו ישראל. דכתיב ואתן צאני צאן מרעיתי אדם אתם (יחזקאל לד לא).
 
 
 ###### Midrash Lekach Tov, Genesis 9:5:4
@@ -4302,7 +4302,7 @@ And I established my covenant with you. You are the main thing and everything is
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/9:18:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/9:18:3)
 
 
-** וכי שם גדול היה.** והלא יפת גדול היה. ולמה הקדימו. שהיה כשר.
+**וכי שם גדול היה.** והלא יפת גדול היה. ולמה הקדימו. שהיה כשר.
 
 
 ###### Midrash Lekach Tov, Genesis 9:18:4
@@ -4374,7 +4374,7 @@ And I established my covenant with you. You are the main thing and everything is
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/9:20:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/9:20:4)
 
 
-** ד"א איש האדמה.** שעשה פנים לאדמה שבשבילו נתיישבה האדמה ושמלא פני כל האדמה.
+**ד"א איש האדמה.** שעשה פנים לאדמה שבשבילו נתיישבה האדמה ושמלא פני כל האדמה.
 
 
 ###### Midrash Lekach Tov, Genesis 9:21:1
@@ -4406,7 +4406,7 @@ And I established my covenant with you. You are the main thing and everything is
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/9:22:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/9:22:2)
 
 
-** ויגד.** בלעג בשחיקה הגיד להם. לפיכך דין העבד לצאת בשן ועין. דכתיב אם שן עבדו ואם עין עבדו (שמות כא כו כז). כנגד וירא. וכנגד ויגד.
+**ויגד.** בלעג בשחיקה הגיד להם. לפיכך דין העבד לצאת בשן ועין. דכתיב אם שן עבדו ואם עין עבדו (שמות כא כו כז). כנגד וירא. וכנגד ויגד.
 
 
 ###### Midrash Lekach Tov, Genesis 9:23:1
@@ -4569,7 +4569,7 @@ And these are the history of Noah's sons. They added to their father and did not
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/10:10:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/10:10:3)
 
 
-** ד"א ארץ שנער.** שננערת מן המצות לא תרומה ולא מעשרות.
+**ד"א ארץ שנער.** שננערת מן המצות לא תרומה ולא מעשרות.
 
 
 ###### Midrash Lekach Tov, Genesis 10:11:1
@@ -4916,7 +4916,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/12:1:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/12:1:3)
 
 
-** ד"א לך לך.** רמז רמז לו שבן מאה שנה יוליד בן. מנין לך לך. בגימטריא מאה.
+**ד"א לך לך.** רמז רמז לו שבן מאה שנה יוליד בן. מנין לך לך. בגימטריא מאה.
 
 
 ###### Midrash Lekach Tov, Genesis 12:1:4
@@ -4988,7 +4988,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/12:2:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/12:2:2)
 
 
-** ר"א ואגדלה שמך.** זו מוניטון שלו. מטבע שלו. ובאיזה צד היה. זקן וזקנה מכאן. ובחור ובתולה מכאן. מטבע של יהושע שור מכאן וראם מכאן. דכתיב ויהי ה' את יהושע ויהי שמעו בכל הארץ (יהושע ו כז). מטבע של דוד. מקל ותרמיל מכאן ומגדל מכאן. דכתיב ויצא שם דוד בכל הארצות (דה"א יד יז). מרדכי. כי גדול מרדכי בבית המלך ושמעו הולך בכל המדינות. (אסתר ט ד). מה היה המטבע שלו. שק ואפר מכאן ועטרת זהב מכאן.
+**ר"א ואגדלה שמך.** זו מוניטון שלו. מטבע שלו. ובאיזה צד היה. זקן וזקנה מכאן. ובחור ובתולה מכאן. מטבע של יהושע שור מכאן וראם מכאן. דכתיב ויהי ה' את יהושע ויהי שמעו בכל הארץ (יהושע ו כז). מטבע של דוד. מקל ותרמיל מכאן ומגדל מכאן. דכתיב ויצא שם דוד בכל הארצות (דה"א יד יז). מרדכי. כי גדול מרדכי בבית המלך ושמעו הולך בכל המדינות. (אסתר ט ד). מה היה המטבע שלו. שק ואפר מכאן ועטרת זהב מכאן.
 
 
 ###### Midrash Lekach Tov, Genesis 12:2:3
@@ -5700,7 +5700,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/14:7:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/14:7:4)
 
 
-** הוא כתיב.** הוא שקידש שמו של הקב"ה בכבשן האש. לפיכך לא הצליחו.
+**הוא כתיב.** הוא שקידש שמו של הקב"ה בכבשן האש. לפיכך לא הצליחו.
 
 
 ###### Midrash Lekach Tov, Genesis 14:7:5
@@ -5908,7 +5908,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/14:18:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/14:18:3)
 
 
-** ד"א ומלכי צדק.** אדני צדק. ירושלים נקרא צדק. שנאמר צדק ילין בה (ישעיה א כא).
+**ד"א ומלכי צדק.** אדני צדק. ירושלים נקרא צדק. שנאמר צדק ילין בה (ישעיה א כא).
 
 
 ###### Midrash Lekach Tov, Genesis 14:18:4
@@ -6140,7 +6140,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/15:5:6](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/15:5:6)
 
 
-** ד"א הכוכבים.** כדכתיב והמשכילים יזהירו כזוהר הרקיע ומצדיקי הרבים ככוכבים לעולם ועד (דניאל יב ג).
+**ד"א הכוכבים.** כדכתיב והמשכילים יזהירו כזוהר הרקיע ומצדיקי הרבים ככוכבים לעולם ועד (דניאל יב ג).
 
 
 ###### Midrash Lekach Tov, Genesis 15:5:7
@@ -6244,7 +6244,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/15:10:7](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/15:10:7)
 
 
-** ויבתר אותם בתוך.** כדי להתישם.
+**ויבתר אותם בתוך.** כדי להתישם.
 
 
 ###### Midrash Lekach Tov, Genesis 15:10:8
@@ -6252,7 +6252,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/15:10:8](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/15:10:8)
 
 
-** ואת הצפור לא בתר.** אלו ישראל דכתיב אל תתן לחית נפש תורך (תהלים עד יט).
+**ואת הצפור לא בתר.** אלו ישראל דכתיב אל תתן לחית נפש תורך (תהלים עד יט).
 
 
 ###### Midrash Lekach Tov, Genesis 15:11:1
@@ -6308,7 +6308,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/15:13:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/15:13:2)
 
 
-** ואחרי כן.** אחר כן לא נאמר אלא אחרי כן הוסיף י'. כנגד עשרה מכות.
+**ואחרי כן.** אחר כן לא נאמר אלא אחרי כן הוסיף י'. כנגד עשרה מכות.
 
 
 ###### Midrash Lekach Tov, Genesis 15:15:1
@@ -6500,7 +6500,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/16:4:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/16:4:2)
 
 
-** ולמה נתעקרו האמהות.** ר' חלבו משום ר' יוחנן אמר לפי שהקב"ה מתאוה לתפלתן של צדיקים.
+**ולמה נתעקרו האמהות.** ר' חלבו משום ר' יוחנן אמר לפי שהקב"ה מתאוה לתפלתן של צדיקים.
 
 
 ###### Midrash Lekach Tov, Genesis 16:4:3
@@ -6612,7 +6612,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/16:12:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/16:12:4)
 
 
-** ד"א בעוה"ז ישכון.** לעתיד לבא נפל.
+**ד"א בעוה"ז ישכון.** לעתיד לבא נפל.
 
 
 ###### Midrash Lekach Tov, Genesis 16:13:1
@@ -6692,7 +6692,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/17:1:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/17:1:4)
 
 
-** ד"א והיה תמים.** שאברם שמך והיה שמך אברהם. נהיה השם של אברהם אבינו שלם. שאברהם כנגד אברים שבאדם רמ"ח הוא אברהם.
+**ד"א והיה תמים.** שאברם שמך והיה שמך אברהם. נהיה השם של אברהם אבינו שלם. שאברהם כנגד אברים שבאדם רמ"ח הוא אברהם.
 
 
 ###### Midrash Lekach Tov, Genesis 17:3:1
@@ -6860,7 +6860,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/17:13:12](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/17:13:12)
 
 
-** וקטן המסורבל בבשר.** רואין אותו כל זמן שנתקשה ונראה מהול. אינו צריך למול. ואם לאו צריך למול.
+**וקטן המסורבל בבשר.** רואין אותו כל זמן שנתקשה ונראה מהול. אינו צריך למול. ואם לאו צריך למול.
 
 
 ###### Midrash Lekach Tov, Genesis 17:13:13
@@ -6892,7 +6892,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/17:13:16](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/17:13:16)
 
 
-** ומצות מילה לברך מעומד.** דילפינן ברכת העומר מן בקמה. וכתיב בעומר וספרתם לכם (ויקרא כג טו). למדנו כל מצוה שנאמר בה לכם. מצותה בקומה. דומיא דברכת העומר. וכתיב במילה המול לכם. וכן בציצית והיו לכם לציצית. וכן בלולב ולקחתם לכם ביום הראשון. א"ר ישמעאל גדולה מילה שנכרתו עליה שלשה עשר בריתות. ומאוסה ערלה שנתגנו הגוים בה. דכתיב כי כל הגוים ערלים (שם ט כה).
+**ומצות מילה לברך מעומד.** דילפינן ברכת העומר מן בקמה. וכתיב בעומר וספרתם לכם (ויקרא כג טו). למדנו כל מצוה שנאמר בה לכם. מצותה בקומה. דומיא דברכת העומר. וכתיב במילה המול לכם. וכן בציצית והיו לכם לציצית. וכן בלולב ולקחתם לכם ביום הראשון. א"ר ישמעאל גדולה מילה שנכרתו עליה שלשה עשר בריתות. ומאוסה ערלה שנתגנו הגוים בה. דכתיב כי כל הגוים ערלים (שם ט כה).
 
 
 ###### Midrash Lekach Tov, Genesis 17:13:17
@@ -7372,7 +7372,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/18:11:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/18:11:2)
 
 
-** חדל.** פסק. כמו וכי תחדל לנדור (דברים כג כג).
+**חדל.** פסק. כמו וכי תחדל לנדור (דברים כג כג).
 
 
 ###### Midrash Lekach Tov, Genesis 18:12:1
@@ -7396,7 +7396,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/18:12:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/18:12:3)
 
 
-** ד"א היתה לי עדנה.** עידן זמן ווסת נשים.
+**ד"א היתה לי עדנה.** עידן זמן ווסת נשים.
 
 
 ###### Midrash Lekach Tov, Genesis 18:12:4
@@ -7836,7 +7836,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/19:11:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/19:11:2)
 
 
-** וילאו.** נשתטו. כמו כי הואיל הלך אחר צו (הושע ה יא).
+**וילאו.** נשתטו. כמו כי הואיל הלך אחר צו (הושע ה יא).
 
 
 ###### Midrash Lekach Tov, Genesis 19:13:1
@@ -8108,7 +8108,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/20:1:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/20:1:2)
 
 
-** ד"א ויסע משם אברהם.** בוא וראה כמה היה מתאוה אברהם אבינו בהכנסת אורחין. שמשעה שנחרב מקומה של סדום פסקו העוברים ושבים. אמר למה אני מפסיק צדקה מביתי הלך ונטה לו אהל בגרר.
+**ד"א ויסע משם אברהם.** בוא וראה כמה היה מתאוה אברהם אבינו בהכנסת אורחין. שמשעה שנחרב מקומה של סדום פסקו העוברים ושבים. אמר למה אני מפסיק צדקה מביתי הלך ונטה לו אהל בגרר.
 
 
 ###### Midrash Lekach Tov, Genesis 20:1:3
@@ -8500,7 +8500,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/21:1:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/21:1:4)
 
 
-** ד"א כאשר אמר.** ע"י המלאך ויאמר שוב אשוב אליך כעת חיה.
+**ד"א כאשר אמר.** ע"י המלאך ויאמר שוב אשוב אליך כעת חיה.
 
 
 ###### Midrash Lekach Tov, Genesis 21:1:5
@@ -9116,7 +9116,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/22:13:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/22:13:2)
 
 
-** ד"א אחר.** סימן לישראל אחרית הגלות ישראל נסבכים בצרות. וסופן להגאל בקרניו של איל. הה"ד וה' אלהים בשופר יתקע (זכריה ט יד). ובראש השנה נוטלין שופר ומתריעין וסופן להגאל. ר' יוסי דסכנין בש"ר לוי. לפי שהיה אבינו אברהם רואה את האיל ניתש מן חורש זה. הולך ומסתבך בחורש אחר. א"ל הקב"ה כך עתידין בניך להסתבך במלכיות. מבבל למדי. וממדי ליון. ומיון לאדום. וסופן להגאל בקרניו של איל. הה"ד וה' אלהים בשופר יתקע.
+**ד"א אחר.** סימן לישראל אחרית הגלות ישראל נסבכים בצרות. וסופן להגאל בקרניו של איל. הה"ד וה' אלהים בשופר יתקע (זכריה ט יד). ובראש השנה נוטלין שופר ומתריעין וסופן להגאל. ר' יוסי דסכנין בש"ר לוי. לפי שהיה אבינו אברהם רואה את האיל ניתש מן חורש זה. הולך ומסתבך בחורש אחר. א"ל הקב"ה כך עתידין בניך להסתבך במלכיות. מבבל למדי. וממדי ליון. ומיון לאדום. וסופן להגאל בקרניו של איל. הה"ד וה' אלהים בשופר יתקע.
 
 
 ###### Midrash Lekach Tov, Genesis 22:13:3
@@ -9172,7 +9172,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/22:14:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/22:14:3)
 
 
-** ד"א יראה.** בהר ה' יראה. מלמד שצפה ברוח הקודש בניינו וחרבנו. דכתיב על הר ציון ששמם (איכה ה יח). ועוד בנוי. דכתיב יראה.
+**ד"א יראה.** בהר ה' יראה. מלמד שצפה ברוח הקודש בניינו וחרבנו. דכתיב על הר ציון ששמם (איכה ה יח). ועוד בנוי. דכתיב יראה.
 
 
 ###### Midrash Lekach Tov, Genesis 22:14:4
@@ -9348,7 +9348,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/23:2:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/23:2:2)
 
 
-** ד"א קרית ארבע.** שנקברו שם ארבע זוגות. אדם וחוה. אברהם ושרה. יצחק ורבקה. יעקב ולאה.
+**ד"א קרית ארבע.** שנקברו שם ארבע זוגות. אדם וחוה. אברהם ושרה. יצחק ורבקה. יעקב ולאה.
 
 
 ###### Midrash Lekach Tov, Genesis 23:2:3
@@ -10156,7 +10156,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/24:50:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/24:50:2)
 
 
-** מה' יצא הדבר.** מהיכן יצא. ר' ישמעאל ור' נחמיה אומרים מהר המוריה יצא.
+**מה' יצא הדבר.** מהיכן יצא. ר' ישמעאל ור' נחמיה אומרים מהר המוריה יצא.
 
 
 ###### Midrash Lekach Tov, Genesis 24:50:3
@@ -10556,7 +10556,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/25:21:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/25:21:2)
 
 
-** ד"א ויעתר יצחק.** כמו ויחתר. כי עי"ן וחי"ת משמשין. (לה) כמו עשקה לי ערבני (ישעיה לא יד). והוא חשקה וכאלה הרבה. שהיה חותר בתפלתו כאדם שחותר לו בקיר לפתוח לו פתח.
+**ד"א ויעתר יצחק.** כמו ויחתר. כי עי"ן וחי"ת משמשין. (לה) כמו עשקה לי ערבני (ישעיה לא יד). והוא חשקה וכאלה הרבה. שהיה חותר בתפלתו כאדם שחותר לו בקיר לפתוח לו פתח.
 
 
 ###### Midrash Lekach Tov, Genesis 25:21:3
@@ -10612,7 +10612,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/25:22:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/25:22:3)
 
 
-** ד"א למה זה אנכי.** למה לי ללדת שנים עשר בזה העיבור. ז"ה בגימ' שנים עשר.
+**ד"א למה זה אנכי.** למה לי ללדת שנים עשר בזה העיבור. ז"ה בגימ' שנים עשר.
 
 
 ###### Midrash Lekach Tov, Genesis 25:22:4
@@ -10628,7 +10628,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/25:22:5](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/25:22:5)
 
 
-** ע"א ויתרוצצו.** לשון מריצה. כשהיתה רבקה עוברת אל מקום מקודש כגון בית הכנסת ובית המדרש. היה מפרכס יעקב לצאת. וכשהיתה עוברת לפני מקום שיקוץ. כגון אשירה וע"ז. היה עשו מפרכס לצאת.
+**ע"א ויתרוצצו.** לשון מריצה. כשהיתה רבקה עוברת אל מקום מקודש כגון בית הכנסת ובית המדרש. היה מפרכס יעקב לצאת. וכשהיתה עוברת לפני מקום שיקוץ. כגון אשירה וע"ז. היה עשו מפרכס לצאת.
 
 
 ###### Midrash Lekach Tov, Genesis 25:22:6
@@ -10756,7 +10756,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/25:25:6](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/25:25:6)
 
 
-** ע"א כלו כאדרת שער.** הה"ד כעור מן אדרי קיט (דניאל ב לה).
+**ע"א כלו כאדרת שער.** הה"ד כעור מן אדרי קיט (דניאל ב לה).
 
 
 ###### Midrash Lekach Tov, Genesis 25:25:7
@@ -10772,7 +10772,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/25:25:8](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/25:25:8)
 
 
-** ד"א עשו לשון עשב.** שהיה דומה לבהמה שהיא אוכלת עשב.
+**ד"א עשו לשון עשב.** שהיה דומה לבהמה שהיא אוכלת עשב.
 
 
 ###### Midrash Lekach Tov, Genesis 25:25:9
@@ -11052,7 +11052,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/26:3:6](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/26:3:6)
 
 
-** ד"א האל.** מקצתן אבל לעתיד לבא אתן את השאר. שנא' וירד מיד עד ים ומנהר עד אפסי ארץ (תהלים עב ח).
+**ד"א האל.** מקצתן אבל לעתיד לבא אתן את השאר. שנא' וירד מיד עד ים ומנהר עד אפסי ארץ (תהלים עב ח).
 
 
 ###### Midrash Lekach Tov, Genesis 26:4:1
@@ -11508,7 +11508,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/27:1:5](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/27:1:5)
 
 
-** ד"א מראות.** על עסק שראה השכינה בשעת העקידה. לפיכך בעת זקנתו כהו עיניו.
+**ד"א מראות.** על עסק שראה השכינה בשעת העקידה. לפיכך בעת זקנתו כהו עיניו.
 
 
 ###### Midrash Lekach Tov, Genesis 27:1:6
@@ -11556,7 +11556,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/27:3:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/27:3:2)
 
 
-** ד"א שא נא כליך.** שלא תאכילני גזל וחמס.
+**ד"א שא נא כליך.** שלא תאכילני גזל וחמס.
 
 
 ###### Midrash Lekach Tov, Genesis 27:3:3
@@ -12268,7 +12268,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/27:46:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/27:46:2)
 
 
-** אהליבמה נקראת.** וחזרה להיקרות יהודית. עדה נקראת. וחזרה להיקרות בשמת להתבשם במעשיה. שנאמר ויקח אשה את יהודית בת בארי החתי ואת בשמת בת אילון החתי (שם כו לד). ולהלן הוא אומר את אהליבמה ואת עדה בת אילון (שם לו ב). לכך נאמר קצתי בחיי מפני בנות חת. שקצה בחייה להדריכן בדרך ישרה. ואם לוקח גם יעקב מבנות חת למה לי חיים.
+**אהליבמה נקראת.** וחזרה להיקרות יהודית. עדה נקראת. וחזרה להיקרות בשמת להתבשם במעשיה. שנאמר ויקח אשה את יהודית בת בארי החתי ואת בשמת בת אילון החתי (שם כו לד). ולהלן הוא אומר את אהליבמה ואת עדה בת אילון (שם לו ב). לכך נאמר קצתי בחיי מפני בנות חת. שקצה בחייה להדריכן בדרך ישרה. ואם לוקח גם יעקב מבנות חת למה לי חיים.
 
 
 ###### Midrash Lekach Tov, Genesis 28:1:1
@@ -13100,7 +13100,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/29:11:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/29:11:4)
 
 
-** ד"א למה בכה.** ראה שאינה נכנסת עמו בקבורה. וגם היא בוכה ומבכה. שנאמר רחל מבכה על בניה (ירמיה לא יד). לפי שנביאה היתה.
+**ד"א למה בכה.** ראה שאינה נכנסת עמו בקבורה. וגם היא בוכה ומבכה. שנאמר רחל מבכה על בניה (ירמיה לא יד). לפי שנביאה היתה.
 
 
 ###### Midrash Lekach Tov, Genesis 29:12:1
@@ -13501,7 +13501,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/30:8:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/30:8:4)
 
 
-** ד"א נפתלתי.** לשון פתלתול. כלומר בשעה שהכניסו את לאה לבעלי רימו את בעלי כאילו רימו דעת של מעלה.
+**ד"א נפתלתי.** לשון פתלתול. כלומר בשעה שהכניסו את לאה לבעלי רימו את בעלי כאילו רימו דעת של מעלה.
 
 
 ###### Midrash Lekach Tov, Genesis 30:8:5
@@ -13541,7 +13541,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/30:11:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/30:11:2)
 
 
-** בגד.** ב' שני בנים של זלפה. ג"ד שבעה בנים נולדו ללאה עם דינה והכל תשעה. מנין בג"ד. ד' בראשונה וג' באחרונה עם דינה. וב' לזלפה. הרי בג"ד. ד"א בא גד. בא מי שהוא גודד את האומות. וכן מצינו כשהמליכוהו את דוד. בדברי הימים כתוב. ומן הגדי נבדלו אל דויד למצד מדברה גבורי החיל. אנשי הצבא למלחמה עורכי צנה ורומח ופני אריה פניהם וכצבאים על ההרים (דה"א יב ט). וכתוב אלה מבני גד ראשי הצבא אחד למאה הקטן והגדול לאלף (שם שם טו). לפיכך יש אם למקרא. בראשית רבה נימנו חכמים (אלו הם) [אליהו] מבני בניו של רחל מבנימין.
+**בגד.** ב' שני בנים של זלפה. ג"ד שבעה בנים נולדו ללאה עם דינה והכל תשעה. מנין בג"ד. ד' בראשונה וג' באחרונה עם דינה. וב' לזלפה. הרי בג"ד. ד"א בא גד. בא מי שהוא גודד את האומות. וכן מצינו כשהמליכוהו את דוד. בדברי הימים כתוב. ומן הגדי נבדלו אל דויד למצד מדברה גבורי החיל. אנשי הצבא למלחמה עורכי צנה ורומח ופני אריה פניהם וכצבאים על ההרים (דה"א יב ט). וכתוב אלה מבני גד ראשי הצבא אחד למאה הקטן והגדול לאלף (שם שם טו). לפיכך יש אם למקרא. בראשית רבה נימנו חכמים (אלו הם) [אליהו] מבני בניו של רחל מבנימין.
 
 
 ###### Midrash Lekach Tov, Genesis 30:12:1
@@ -13621,7 +13621,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/30:16:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/30:16:4)
 
 
-** התורה רבה ביששכר.** לכך נאמר הדודאים נתנו ריח.
+**התורה רבה ביששכר.** לכך נאמר הדודאים נתנו ריח.
 
 
 ###### Midrash Lekach Tov, Genesis 30:16:5
@@ -13741,7 +13741,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/30:28:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/30:28:2)
 
 
-** נקבה.** פרש. מלשון אשר נקבו בשמות (במדבר א יז).
+**נקבה.** פרש. מלשון אשר נקבו בשמות (במדבר א יז).
 
 
 ###### Midrash Lekach Tov, Genesis 30:29:1
@@ -13973,7 +13973,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/30:41:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/30:41:4)
 
 
-** ד"א המקושרות.** כשהיו מולידים בפעם ראשון. אז היה משים המקלות. אבל ובהעטיף הצאן. כשהיו מולידים בפעם שני. והיה העטופים ללבן. כלומר שהיו נולדים בפעם שני היו ללבן. והקשורים ליעקב. אותם שהיו נולדים בפעם ראשון היה ליעקב.
+**ד"א המקושרות.** כשהיו מולידים בפעם ראשון. אז היה משים המקלות. אבל ובהעטיף הצאן. כשהיו מולידים בפעם שני. והיה העטופים ללבן. כלומר שהיו נולדים בפעם שני היו ללבן. והקשורים ליעקב. אותם שהיו נולדים בפעם ראשון היה ליעקב.
 
 
 ###### Midrash Lekach Tov, Genesis 30:43:1
@@ -14069,7 +14069,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/31:9:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/31:9:2)
 
 
-** ד"א ויצל.** הפריש. כמו ואל תצל מפי דבר אמת (תהלים קיט מג).
+**ד"א ויצל.** הפריש. כמו ואל תצל מפי דבר אמת (תהלים קיט מג).
 
 
 ###### Midrash Lekach Tov, Genesis 31:9:3
@@ -14373,7 +14373,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/31:34:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/31:34:3)
 
 
-** ד"א בכר הגמל אינטיישרו"ן.** כלומר בכלי שהוא אוכל הגמל.
+**ד"א בכר הגמל אינטיישרו"ן.** כלומר בכלי שהוא אוכל הגמל.
 
 
 ###### Midrash Lekach Tov, Genesis 31:34:4
@@ -15373,7 +15373,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/32:33:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/32:33:3)
 
 
-** ונוהג בשליל.** והאוכל גיד הנשה סופג את הארבעים מפני שעובר בלאו. א"ר יהושע בן לוי למה שמו שמו גיד הנשה. שנשה ממקומו. וכה"א נשתה גבורתם והיו לנשים (ירמיה נא ל).
+**ונוהג בשליל.** והאוכל גיד הנשה סופג את הארבעים מפני שעובר בלאו. א"ר יהושע בן לוי למה שמו שמו גיד הנשה. שנשה ממקומו. וכה"א נשתה גבורתם והיו לנשים (ירמיה נא ל).
 
 
 ###### Midrash Lekach Tov, Genesis 32:33:4
@@ -15565,7 +15565,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/33:12:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/33:12:2)
 
 
-** ד"א לאטי.** כמו הנה היא לוטה (ש"א כא י). כלומר בפנים כרוכות אני מהלך במלכיות. ולא אשא פני ועיני בפניהם.
+**ד"א לאטי.** כמו הנה היא לוטה (ש"א כא י). כלומר בפנים כרוכות אני מהלך במלכיות. ולא אשא פני ועיני בפניהם.
 
 
 ###### Midrash Lekach Tov, Genesis 33:12:3
@@ -16445,7 +16445,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/35:24:1](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/35:24:1)
 
 
-** בני רחל יוסף ובנימין.** לכך נאמר ולא להתייחס לבכורה (ד"ה א ה א).
+**בני רחל יוסף ובנימין.** לכך נאמר ולא להתייחס לבכורה (ד"ה א ה א).
 
 
 ###### Midrash Lekach Tov, Genesis 35:25:1
@@ -16773,7 +16773,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/37:1:6](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/37:1:6)
 
 
-** ד"א וישב יעקב.** בעוה"ז אין מנוחה לצדיקים. שהרי יעקב אבינו לא נח מפני עשו. ולא שקט בבית לבן. וכשבא לישב ולשקוט נזדווג לו שטנו של יוסף.
+**ד"א וישב יעקב.** בעוה"ז אין מנוחה לצדיקים. שהרי יעקב אבינו לא נח מפני עשו. ולא שקט בבית לבן. וכשבא לישב ולשקוט נזדווג לו שטנו של יוסף.
 
 
 ###### Midrash Lekach Tov, Genesis 37:1:7
@@ -16829,7 +16829,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/37:2:5](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/37:2:5)
 
 
-** והוא נער.** שהיה מתגעגע. מתקן בשערו. מתלה בעקיבו. והוא מעשה נערות.
+**והוא נער.** שהיה מתגעגע. מתקן בשערו. מתלה בעקיבו. והוא מעשה נערות.
 
 
 ###### Midrash Lekach Tov, Genesis 37:2:6
@@ -16909,7 +16909,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/37:3:7](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/37:3:7)
 
 
-** ד"א פסים.** על שם עצמן שנמסר להם פ' פוטיפר. ס' סוחרים. י' ישמעאלים. מ' מדינים. מיכן ארז"ל אל ישנה אדם את בנו משאר בניו. ויש אומרים פסים פזים. כמו נתעלסה נתעלזה.
+**ד"א פסים.** על שם עצמן שנמסר להם פ' פוטיפר. ס' סוחרים. י' ישמעאלים. מ' מדינים. מיכן ארז"ל אל ישנה אדם את בנו משאר בניו. ויש אומרים פסים פזים. כמו נתעלסה נתעלזה.
 
 
 ###### Midrash Lekach Tov, Genesis 37:4:1
@@ -16933,7 +16933,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/37:6:1](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/37:6:1)
 
 
-** ויאמר אליהם שמעו נא.** מלא מלמד שהיה רואה שעה שהיו כולם מקובצים ומספר להם חלומותיו.
+**ויאמר אליהם שמעו נא.** מלא מלמד שהיה רואה שעה שהיו כולם מקובצים ומספר להם חלומותיו.
 
 
 ###### Midrash Lekach Tov, Genesis 37:6:2
@@ -16957,7 +16957,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/37:7:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/37:7:2)
 
 
-** ד"א אלומים.** ערומים. עי"ן מתחלף באל"ף. כמו מגועל מגואל. ל' תחת ר' כמו אלמנותיו ארמנותיו. אמר להם עתידין אתם לכנוס פירות ואני כונס. שכשם שראה פרעה חלום הרעב. כך ראהו יעקב אבינו. והשבטים כינסו פירות ולא הצליחו. שנאמר והנה קמה אלומתי וגם נצבה. שלכם מתרקבים ושלי עומדים. לפי שהכניס התבואה בשיבולת ולא מירחן לו לפיכך עמדו. מאלמים אלומים תרי. קמה אלומתי חד. תסבינה אלומותיכם חד. ותשתחוינה לאלומתי חד. כנגד ה' פעמים שהיו עתידין להשתחוות לו.
+**ד"א אלומים.** ערומים. עי"ן מתחלף באל"ף. כמו מגועל מגואל. ל' תחת ר' כמו אלמנותיו ארמנותיו. אמר להם עתידין אתם לכנוס פירות ואני כונס. שכשם שראה פרעה חלום הרעב. כך ראהו יעקב אבינו. והשבטים כינסו פירות ולא הצליחו. שנאמר והנה קמה אלומתי וגם נצבה. שלכם מתרקבים ושלי עומדים. לפי שהכניס התבואה בשיבולת ולא מירחן לו לפיכך עמדו. מאלמים אלומים תרי. קמה אלומתי חד. תסבינה אלומותיכם חד. ותשתחוינה לאלומתי חד. כנגד ה' פעמים שהיו עתידין להשתחוות לו.
 
 
 ###### Midrash Lekach Tov, Genesis 37:7:3
@@ -17525,7 +17525,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/38:14:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/38:14:4)
 
 
-** ד"א ותתעלף ותתחלף.** שעד עתה לבושה בגדי אלמנותה. ועתה החליפה ולבשה בגדים נאים.
+**ד"א ותתעלף ותתחלף.** שעד עתה לבושה בגדי אלמנותה. ועתה החליפה ולבשה בגדים נאים.
 
 
 ###### Midrash Lekach Tov, Genesis 38:14:5
@@ -17541,7 +17541,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/38:14:6](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/38:14:6)
 
 
-** ד"א בפתח עינים.** פותחה לו עינים. אמרה לו טהורה אני. פנויה אני. ויש אומרים פתח עינים. שם מקום. כמו שנאמר ביהודה תפוח והעינים (יהושע טו לד).
+**ד"א בפתח עינים.** פותחה לו עינים. אמרה לו טהורה אני. פנויה אני. ויש אומרים פתח עינים. שם מקום. כמו שנאמר ביהודה תפוח והעינים (יהושע טו לד).
 
 
 ###### Midrash Lekach Tov, Genesis 38:14:7
@@ -17701,7 +17701,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/38:24:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/38:24:2)
 
 
-** ד"א כמשלש חדשים.** רובו של ראשון ואמצעי כולו ורובו של אחרון.
+**ד"א כמשלש חדשים.** רובו של ראשון ואמצעי כולו ורובו של אחרון.
 
 
 ###### Midrash Lekach Tov, Genesis 38:24:3
@@ -17829,7 +17829,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/38:30:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/38:30:2)
 
 
-** ארבעה ידות כתיב בפרשה.** כנגד ד' דברים שפשט בהן עכן. שנא' וארא בשלל אדרת שנער אחת טובה וגו' (יהושע ז כא).
+**ארבעה ידות כתיב בפרשה.** כנגד ד' דברים שפשט בהן עכן. שנא' וארא בשלל אדרת שנער אחת טובה וגו' (יהושע ז כא).
 
 
 ###### Midrash Lekach Tov, Genesis 39:1:1
@@ -17853,7 +17853,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/39:1:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/39:1:3)
 
 
-** ד"א ויוסף הורד מצרימה.** הורד את אביו ואת אחיו מצרימה. שנאמר בחבלי אדם אמשכם בעבותות אהבה ואהיה להם כמרימי עול על לחיהם ואט אליו אוכיל (הושע יא ד). הפסוק הזה מתפרש על השבטים. שהיו עתידין לירד למצרים בשלשלאות של ברזל. והקב"ה הורידן בכבוד שנאמר בחבלי אדם אמשכם. מהו בחבלי אדם. בעולת חבלים שמשכו את יוסף מן הבור. בעבותות אהבה. בשביל האהבה שאהב יעקב אביו את יוסף מכל אחיו. נתקנאו בו אחיו ומכרוהו. ונתגלגל הדבר וירדו למצרים. ואהיה להם כמרימי עול על לחיהם. שרוממתי צרות הרעב בעולם כדי שירדו למצרים. ואט אליו אוכיל. שהקדמתי יוסף במצרים שליט על הארץ. ויכלכל יוסף את אביו ואת אחיו ואת כל בית אביו לחם לפי הטף (בראשית מז יב). ופשטיה דקרא בחבלי אדם אמשכם. כאדם שפושט ב' ידיו בבנו קטן ואומר לו בוא בני בוא. וחבלי אדם אלו האצבעות. עבותות אהבה אלו הזרועות. ואהיה להם כמרימי עול על לחיהם כאדם שמשים פניו על פני בנו מרוב חיבתו. ואט אליו אוכיל כאדם שמחתך המאכל בשיניו ונותן לתוך פיו של בנו. משל על אבותינו שנהג הקב"ה את ישראל כמשפט האב על הבן. וכה"א כאשר ייסר איש את בנו ה' אלהיך מיסרך (דברים ח ה). עתידין היו יעקב ובניו לרדת מצרים. לפיכך הקדים את יוסף לפניהם. משל לפרה שהיתה ממאנת ליכנס. הכניסו את בנה והיא נכנסה אחריו.
+**ד"א ויוסף הורד מצרימה.** הורד את אביו ואת אחיו מצרימה. שנאמר בחבלי אדם אמשכם בעבותות אהבה ואהיה להם כמרימי עול על לחיהם ואט אליו אוכיל (הושע יא ד). הפסוק הזה מתפרש על השבטים. שהיו עתידין לירד למצרים בשלשלאות של ברזל. והקב"ה הורידן בכבוד שנאמר בחבלי אדם אמשכם. מהו בחבלי אדם. בעולת חבלים שמשכו את יוסף מן הבור. בעבותות אהבה. בשביל האהבה שאהב יעקב אביו את יוסף מכל אחיו. נתקנאו בו אחיו ומכרוהו. ונתגלגל הדבר וירדו למצרים. ואהיה להם כמרימי עול על לחיהם. שרוממתי צרות הרעב בעולם כדי שירדו למצרים. ואט אליו אוכיל. שהקדמתי יוסף במצרים שליט על הארץ. ויכלכל יוסף את אביו ואת אחיו ואת כל בית אביו לחם לפי הטף (בראשית מז יב). ופשטיה דקרא בחבלי אדם אמשכם. כאדם שפושט ב' ידיו בבנו קטן ואומר לו בוא בני בוא. וחבלי אדם אלו האצבעות. עבותות אהבה אלו הזרועות. ואהיה להם כמרימי עול על לחיהם כאדם שמשים פניו על פני בנו מרוב חיבתו. ואט אליו אוכיל כאדם שמחתך המאכל בשיניו ונותן לתוך פיו של בנו. משל על אבותינו שנהג הקב"ה את ישראל כמשפט האב על הבן. וכה"א כאשר ייסר איש את בנו ה' אלהיך מיסרך (דברים ח ה). עתידין היו יעקב ובניו לרדת מצרים. לפיכך הקדים את יוסף לפניהם. משל לפרה שהיתה ממאנת ליכנס. הכניסו את בנה והיא נכנסה אחריו.
 
 
 ###### Midrash Lekach Tov, Genesis 39:1:4
@@ -17989,7 +17989,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/39:7:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/39:7:2)
 
 
-** ד"א אחר הדברים האלה.** מה הרהור יוסף. אמר אבא נתנסה. זקיני נתנסה. ואני איני מתנסה. אמר לו הקב"ה אני מנסה אותך יותר מהם.
+**ד"א אחר הדברים האלה.** מה הרהור יוסף. אמר אבא נתנסה. זקיני נתנסה. ואני איני מתנסה. אמר לו הקב"ה אני מנסה אותך יותר מהם.
 
 
 ###### Midrash Lekach Tov, Genesis 39:7:3
@@ -18085,7 +18085,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/39:10:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/39:10:3)
 
 
-** לשכב אצלה.** בעולם הזה להיות עמה ליום הדין.
+**לשכב אצלה.** בעולם הזה להיות עמה ליום הדין.
 
 
 ###### Midrash Lekach Tov, Genesis 39:10:4
@@ -18133,7 +18133,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/39:11:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/39:11:4)
 
 
-** ויש דורשין לעשות מלאכתו.** ודאי אלא ואין איש. שלא נמצא איש שנראתה דמות דיוקנו של אביו בחלון. אמר לו יוסף עתידין אחיך להיות חקוקין על אבני השוהם. שנאמר ששה משמותם על האבן האחת (שמות כח י). רצונך שלא תמנה עמהם. ומיד ותשב באיתן קשתו (בראשית מט כד). מלמד ששבה קשתו לאיתנה.
+**ויש דורשין לעשות מלאכתו.** ודאי אלא ואין איש. שלא נמצא איש שנראתה דמות דיוקנו של אביו בחלון. אמר לו יוסף עתידין אחיך להיות חקוקין על אבני השוהם. שנאמר ששה משמותם על האבן האחת (שמות כח י). רצונך שלא תמנה עמהם. ומיד ותשב באיתן קשתו (בראשית מט כד). מלמד ששבה קשתו לאיתנה.
 
 
 ###### Midrash Lekach Tov, Genesis 39:12:1
@@ -18405,7 +18405,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/40:11:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/40:11:2)
 
 
-** ד"א כנגד ד' גאולות.** ד' מלכיות. ר' יהושע בן לוי אמר כנגד ד' כוסות התרעלה שהקב"ה משקה את עובדי כוכבים. קח את כוס היין החמה (ירמיה כה טו). כוס זהב בבל ביד ה' (שם נא ז). כי כוס ביד ה' וגו' (תהלים עה ט). ימטר על רשעים פחים וגו' מנת כוסם (שם יא ו). וכנגדן ארבע כוסות של ישועות. ה' מנת חלקי וכוסי (שם טז ה). דשנת בשמן ראשי כוסי רויה (שם כג ה) כוס ישועות אשא (שם קטז יג). ישועות תרי. הא ד' כוסות של ישועות. אחת לימות המשיח. ואחת לגוג ומגוג. אמר לו אתה בשרתני בשורות טובות. אף אני מבשרך בשורה טובה. שנאמר ויאמר לו יוסף זה פתרונו בעוד שלשת ימים.
+**ד"א כנגד ד' גאולות.** ד' מלכיות. ר' יהושע בן לוי אמר כנגד ד' כוסות התרעלה שהקב"ה משקה את עובדי כוכבים. קח את כוס היין החמה (ירמיה כה טו). כוס זהב בבל ביד ה' (שם נא ז). כי כוס ביד ה' וגו' (תהלים עה ט). ימטר על רשעים פחים וגו' מנת כוסם (שם יא ו). וכנגדן ארבע כוסות של ישועות. ה' מנת חלקי וכוסי (שם טז ה). דשנת בשמן ראשי כוסי רויה (שם כג ה) כוס ישועות אשא (שם קטז יג). ישועות תרי. הא ד' כוסות של ישועות. אחת לימות המשיח. ואחת לגוג ומגוג. אמר לו אתה בשרתני בשורות טובות. אף אני מבשרך בשורה טובה. שנאמר ויאמר לו יוסף זה פתרונו בעוד שלשת ימים.
 
 
 ###### Midrash Lekach Tov, Genesis 40:14:1
@@ -18893,7 +18893,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/41:43:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/41:43:2)
 
 
-** ד"א אברך.** אב המלך שהרי המלך נקרא רך.
+**ד"א אברך.** אב המלך שהרי המלך נקרא רך.
 
 
 ###### Midrash Lekach Tov, Genesis 41:43:3
@@ -19949,7 +19949,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/44:19:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/44:19:2)
 
 
-** אדוני.** ז' אדוני כתוב בפרשה. כדרך שאמר יעקב לאחיו. אלא שיעקב הוסיף אחד. שזה ריחם. וזה לא ריחם.
+**אדוני.** ז' אדוני כתוב בפרשה. כדרך שאמר יעקב לאחיו. אלא שיעקב הוסיף אחד. שזה ריחם. וזה לא ריחם.
 
 
 ###### Midrash Lekach Tov, Genesis 44:20:1
@@ -20573,7 +20573,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/46:1:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/46:1:2)
 
 
-** ד"א אביו יצחק.** אמר יעקב אבינו. אבי ברכני ברכות יעבדוך עמים וישתחוו לך לאומים (בראשית כז כט). סבור אני שהקב"ה מברכני מאותן הברכות. ור' ברכיה אמר שאין הקב"ה מייחד שמו על אדם חי אלא על בעל יסורים. ויצחק אבינו היה בעל יסורים. שנאמר ותכהין עיניו (שם שם א). לפיכך לאלהי אביו יצחק.
+**ד"א אביו יצחק.** אמר יעקב אבינו. אבי ברכני ברכות יעבדוך עמים וישתחוו לך לאומים (בראשית כז כט). סבור אני שהקב"ה מברכני מאותן הברכות. ור' ברכיה אמר שאין הקב"ה מייחד שמו על אדם חי אלא על בעל יסורים. ויצחק אבינו היה בעל יסורים. שנאמר ותכהין עיניו (שם שם א). לפיכך לאלהי אביו יצחק.
 
 
 ###### Midrash Lekach Tov, Genesis 46:1:3
@@ -21701,7 +21701,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/49:10:6](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/49:10:6)
 
 
-** ע"א שילה.** זה שאמר הכתוב אשרי המחכה ויגיע לימים אלף שלש מאות שלשים וחמשה (דניאל יב יב). רמזו יעקב אבינו בברכתו אלף והוא הכלל. והפרט הוא של"ה. וכן רמזו משה רבינו ואנכי הסתר אסתיר פני ביום ההוא (דברים לא יח). אלף ושלש מאות ושלשים וחמש. כי א' דאסתיר טפל. כי הסתירה עיקר. ובא דניאל ופירשו אשרי המחכה ויגיע לימים אלף ושלש מאות שלשים וחמשה והם עידן עידונין ופלג עידן מועד מועדים וחצי מספרים יהיו שלש שנים ומחצה שבהם יהיה ימי הצרה וממנה יושע. אבל התחלתן אין אנו יודעין אימתי. וע"ז נאמר פתאום יבא אל היכלו (מלאכי ג א). זש"ה כי יבא שילה. פתאום יבא. ויש לומר יקהת לשון יקהל. כענין להקת נביאים (ש"א יט כ). וכה"א כי אז אהפוך אל עמים שפה ברורה לקרוא כלם בשם ה' ולעבדו שכם אחד (צפניה ג ט).
+**ע"א שילה.** זה שאמר הכתוב אשרי המחכה ויגיע לימים אלף שלש מאות שלשים וחמשה (דניאל יב יב). רמזו יעקב אבינו בברכתו אלף והוא הכלל. והפרט הוא של"ה. וכן רמזו משה רבינו ואנכי הסתר אסתיר פני ביום ההוא (דברים לא יח). אלף ושלש מאות ושלשים וחמש. כי א' דאסתיר טפל. כי הסתירה עיקר. ובא דניאל ופירשו אשרי המחכה ויגיע לימים אלף ושלש מאות שלשים וחמשה והם עידן עידונין ופלג עידן מועד מועדים וחצי מספרים יהיו שלש שנים ומחצה שבהם יהיה ימי הצרה וממנה יושע. אבל התחלתן אין אנו יודעין אימתי. וע"ז נאמר פתאום יבא אל היכלו (מלאכי ג א). זש"ה כי יבא שילה. פתאום יבא. ויש לומר יקהת לשון יקהל. כענין להקת נביאים (ש"א יט כ). וכה"א כי אז אהפוך אל עמים שפה ברורה לקרוא כלם בשם ה' ולעבדו שכם אחד (צפניה ג ט).
 
 
 ###### Midrash Lekach Tov, Genesis 49:11:1
@@ -21749,7 +21749,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/49:11:6](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/49:11:6)
 
 
-** ביין.** רמז לתורה שנקראת יין. שנא' הביאני אל בית היין (שה"ש ב ד).
+**ביין.** רמז לתורה שנקראת יין. שנא' הביאני אל בית היין (שה"ש ב ד).
 
 
 ###### Midrash Lekach Tov, Genesis 49:11:7
@@ -22389,7 +22389,7 @@ Egypt gave birth to Lodim, Anamim, and Lehabim. Rabbi Abba bar Kahana said that 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/50:13:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Genesis/r/50:13:4)
 
 
-** ד"א מה ראו.** לפי שכל חיי אביהם היו אוכלים על שלחנו. משמת לא אכלו על שלחנו.
+**ד"א מה ראו.** לפי שכל חיי אביהם היו אוכלים על שלחנו. משמת לא אכלו על שלחנו.
 
 
 ###### Midrash Lekach Tov, Genesis 50:16:1
@@ -22785,7 +22785,7 @@ Reuben, Simeon, Levi, and Judah. The twelve tribes, corresponding to the twelve 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/1:9:5](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/1:9:5)
 
 
-** ממנו.** דגש, כלומר מהיכן ישראל פרים ורבים ממנו, מן אלהיהם הוא הצלחתם.
+**ממנו.** דגש, כלומר מהיכן ישראל פרים ורבים ממנו, מן אלהיהם הוא הצלחתם.
 
 
 ###### Midrash Lekach Tov, Exodus 1:10:1
@@ -22825,7 +22825,7 @@ Reuben, Simeon, Levi, and Judah. The twelve tribes, corresponding to the twelve 
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/1:10:5](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/1:10:5)
 
 
-** ד״א ועלה מן הארץ.** עלייה תהא להם, שאין ישראל נגאלין אלא מתוך צרה, וכה״א כי שחה לעפר נפשנו דבקה לארץ בטננו (תהליס מז כו), וכתיב קומה עזרתה לנו (שם שם כ׳).
+**ד״א ועלה מן הארץ.** עלייה תהא להם, שאין ישראל נגאלין אלא מתוך צרה, וכה״א כי שחה לעפר נפשנו דבקה לארץ בטננו (תהליס מז כו), וכתיב קומה עזרתה לנו (שם שם כ׳).
 
 
 ###### Midrash Lekach Tov, Exodus 1:11:1
@@ -23519,7 +23519,7 @@ By the way, why did Pharaoh decree that males be thrown into the Nile, according
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/2:18:1](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/2:18:1)
 
 
-** ותבאן אל רעואל אביהן.** זה יתרו.
+**ותבאן אל רעואל אביהן.** זה יתרו.
 
 
 ###### Midrash Lekach Tov, Exodus 2:19:1
@@ -23663,7 +23663,7 @@ By the way, why did Pharaoh decree that males be thrown into the Nile, according
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/3:1:5](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/3:1:5)
 
 
-** ד״א אחר המדבר.** הרחיק את הצאן מן היישוב, כדי שלא יפשוט ידו בגזל, שלא יקפצו הצאן בשדות ובכרמים.
+**ד״א אחר המדבר.** הרחיק את הצאן מן היישוב, כדי שלא יפשוט ידו בגזל, שלא יקפצו הצאן בשדות ובכרמים.
 
 
 ###### Midrash Lekach Tov, Exodus 3:1:6
@@ -23687,7 +23687,7 @@ By the way, why did Pharaoh decree that males be thrown into the Nile, according
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/3:1:8](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/3:1:8)
 
 
-** ד"א חרבה.** שמהר חורב יצאו ד' מיתות להחריב הרשעם מן העולם.
+**ד"א חרבה.** שמהר חורב יצאו ד' מיתות להחריב הרשעם מן העולם.
 
 
 ###### Midrash Lekach Tov, Exodus 3:1:9
@@ -23695,7 +23695,7 @@ By the way, why did Pharaoh decree that males be thrown into the Nile, according
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/3:1:9](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/3:1:9)
 
 
-** ד"א חרבה.** חברה, שנתחברו ישראל לאביהן שבשמים, כמו שלמה שמלה. כיון שהגיע לחורב מיד
+**ד"א חרבה.** חברה, שנתחברו ישראל לאביהן שבשמים, כמו שלמה שמלה. כיון שהגיע לחורב מיד
 
 
 ###### Midrash Lekach Tov, Exodus 3:2:1
@@ -24087,7 +24087,7 @@ By the way, why did Pharaoh decree that males be thrown into the Nile, according
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/3:17:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/3:17:2)
 
 
-** אל מקום הכנעני והחוי.** והגרגשי לא זכר, כי בכלל אלו היה.
+**אל מקום הכנעני והחוי.** והגרגשי לא זכר, כי בכלל אלו היה.
 
 
 ###### Midrash Lekach Tov, Exodus 3:18:1
@@ -24407,7 +24407,7 @@ By the way, why did Pharaoh decree that males be thrown into the Nile, according
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/4:18:5](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/4:18:5)
 
 
-** אל אחי.** אלו ישראל, אמר לו יתרו אתה הולך להוציא אחרים, ותוליך את אלו לשם, אמר לו משה כדי שיעמדו על הר סיני עם ישראל, אמר לו לך לשלום.
+**אל אחי.** אלו ישראל, אמר לו יתרו אתה הולך להוציא אחרים, ותוליך את אלו לשם, אמר לו משה כדי שיעמדו על הר סיני עם ישראל, אמר לו לך לשלום.
 
 
 ###### Midrash Lekach Tov, Exodus 4:18:6
@@ -26326,7 +26326,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/9:32:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/9:32:2)
 
 
-** ד״א כי אפילות.** פלאות נעשו בהם שהרי כתיב ואת כל עשב השדה הכה הברד (לעיל פסוק כה), והחטה והכוסמת איך לא הוכו, אלא אפילות פלאות.
+**ד״א כי אפילות.** פלאות נעשו בהם שהרי כתיב ואת כל עשב השדה הכה הברד (לעיל פסוק כה), והחטה והכוסמת איך לא הוכו, אלא אפילות פלאות.
 
 
 ###### Midrash Lekach Tov, Exodus 9:33:1
@@ -26438,7 +26438,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/10:2:1](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/10:2:1)
 
 
-** ולמען תספר באזני בנך.** פסוק זה למשה אמרו, למען תספר בתורה להודיע לדורות.
+**ולמען תספר באזני בנך.** פסוק זה למשה אמרו, למען תספר בתורה להודיע לדורות.
 
 
 ###### Midrash Lekach Tov, Exodus 10:2:2
@@ -26974,8 +26974,8 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/12:1:1](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/12:1:1)
 
 
-**פרשת החודש
-ויאמר ה' אל משה ואל אהרן.** שומע אני שהיה הדבור למשה ולאהרן, ת״ל ויהי ביום דבר ה׳ אל משה בארץ מצרים (שמות ו כח), א״כ למה נאמר למשה ולאהרן, ללמדך שכשם שהיה משה (ד) כלל לדברות ולמאמרות, כך היה אהרן.
+**פרשת החודש**
+**ויאמר ה' אל משה ואל אהרן.** שומע אני שהיה הדבור למשה ולאהרן, ת״ל ויהי ביום דבר ה׳ אל משה בארץ מצרים (שמות ו כח), א״כ למה נאמר למשה ולאהרן, ללמדך שכשם שהיה משה (ד) כלל לדברות ולמאמרות, כך היה אהרן.
 
 
 ###### Midrash Lekach Tov, Exodus 12:1:2
@@ -27007,7 +27007,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/12:1:5](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/12:1:5)
 
 
-** ד״א לאמר.** לך אמור להם, מיכן לאומר לחבירו דבר, שהוא בבל יאמר, עד שיאמר לו לך ואמרו.
+**ד״א לאמר.** לך אמור להם, מיכן לאומר לחבירו דבר, שהוא בבל יאמר, עד שיאמר לו לך ואמרו.
 
 
 ###### Midrash Lekach Tov, Exodus 12:2:1
@@ -27071,7 +27071,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/12:2:8](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/12:2:8)
 
 
-** וכשם שהחודש מתחדש.** כך ישראל עתידין להתחדש.
+**וכשם שהחודש מתחדש.** כך ישראל עתידין להתחדש.
 
 
 ###### Midrash Lekach Tov, Exodus 12:2:9
@@ -27135,7 +27135,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/12:2:16](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/12:2:16)
 
 
-** ד״א עת הזמיר הגיע.** לומר עזי וזמרת יה (שמות טו ב), וקול התור, קול מתן תורה, התאנה חנטה פגיה, אלו רשעי ישראל שמתו בשלשת ימי אפלה, והגפנים סמדר, (נט) אלו בחורי ישראל, נחנו ריח, במעשיהם הטובים.
+**ד״א עת הזמיר הגיע.** לומר עזי וזמרת יה (שמות טו ב), וקול התור, קול מתן תורה, התאנה חנטה פגיה, אלו רשעי ישראל שמתו בשלשת ימי אפלה, והגפנים סמדר, (נט) אלו בחורי ישראל, נחנו ריח, במעשיהם הטובים.
 
 
 ###### Midrash Lekach Tov, Exodus 12:2:17
@@ -27255,7 +27255,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/12:4:5](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/12:4:5)
 
 
-** ד״א במכסת נפשות.** מה ת״ל, לפי שאמר איש לפי אכלו, אין לי אלא איש, אשה טומטום ואנדרוגינוס מנין, ת״ל נפשות.
+**ד״א במכסת נפשות.** מה ת״ל, לפי שאמר איש לפי אכלו, אין לי אלא איש, אשה טומטום ואנדרוגינוס מנין, ת״ל נפשות.
 
 
 ###### Midrash Lekach Tov, Exodus 12:4:6
@@ -28175,7 +28175,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/12:21:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/12:21:4)
 
 
-** ד״א משכו.** מי שיש לו צאן בעדרו.
+**ד״א משכו.** מי שיש לו צאן בעדרו.
 
 
 ###### Midrash Lekach Tov, Exodus 12:21:5
@@ -28279,7 +28279,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/12:23:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/12:23:2)
 
 
-** ד״א ועבר.** נותן הוא עברתו במצרים.
+**ד״א ועבר.** נותן הוא עברתו במצרים.
 
 
 ###### Midrash Lekach Tov, Exodus 12:23:3
@@ -28383,7 +28383,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/12:27:6](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/12:27:6)
 
 
-** ד״א ויקוד העם וישתחוו.** על מה השתחוו, על שקברו מתיהם בג׳ ימי אפילה, כדי שלא יראו בהם המצריים וישמחו.
+**ד״א ויקוד העם וישתחוו.** על מה השתחוו, על שקברו מתיהם בג׳ ימי אפילה, כדי שלא יראו בהם המצריים וישמחו.
 
 
 ###### Midrash Lekach Tov, Exodus 12:28:1
@@ -29575,7 +29575,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/13:16:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/13:16:3)
 
 
-** ד״א ידכה.** יד כהה ואיזה זו זו שמאל.
+**ד״א ידכה.** יד כהה ואיזה זו זו שמאל.
 
 
 ###### Midrash Lekach Tov, Exodus 13:16:4
@@ -30191,7 +30191,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/14:10:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/14:10:3)
 
 
-** ד״א ופרעה הקריב.** הקריב את ישראל לאבינו שבשמים, שנאמר וישאו בני ישראל את עיניהם, [תלו עיניהם] למרום.
+**ד״א ופרעה הקריב.** הקריב את ישראל לאבינו שבשמים, שנאמר וישאו בני ישראל את עיניהם, [תלו עיניהם] למרום.
 
 
 ###### Midrash Lekach Tov, Exodus 14:10:4
@@ -30738,7 +30738,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:1:13](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:1:13)
 
 
-** ד״א סוס ורכבו.** מלמד שהסוס קשור ברכבו ורוכבו בסוס.
+**ד״א סוס ורכבו.** מלמד שהסוס קשור ברכבו ורוכבו בסוס.
 
 
 ###### Midrash Lekach Tov, Exodus 15:1:14
@@ -30850,7 +30850,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:2:13](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:2:13)
 
 
-** ד״א אלהי אבי וארוממנהו.** על נסים שעשה את אבותינו, ואשר עתיד לעשות לנו מכאן ולהבא.
+**ד״א אלהי אבי וארוממנהו.** על נסים שעשה את אבותינו, ואשר עתיד לעשות לנו מכאן ולהבא.
 
 
 ###### Midrash Lekach Tov, Exodus 15:3:1
@@ -30866,7 +30866,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:3:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:3:2)
 
 
-** ד"א ה' איש מלחמה.** למה נאמר איש, לפי שנגלה על הים כגבור עושה מלחמות, נגלה בסיני כזקן מלא רחמים, שנאמר ויראו את אלהי ישראל ותחת רגליו כמעשה לבנת הספיר (שמות כד י), וכתיב חזה הוית עד די כרסוון דמיו ועתיק יומין יתיב (דניאל ז ט),לכך נאמר ה׳ איש מלחמה, הוא שהיה והוא שיהיה בכל דור ודור, שנאמר ראו עתה כי אני אני הוא (דברים לב לט), ואומר עד זקנה אני הוא ועד שיבה אני אסבול (ישעיה מו ד), ואומר אני ראשון ואני אחרון (שם מד ו). יש גבור ועליו כלי זיין, אבל אין בו כח, ולא טכסיס מלחמה, אבל מי שאמר והיה העולם הוא איש מלחמה והכל נאה לו, יש גבור עד ארבעים שנה ויש עד ששים, ואינו דומה גבורת זמן הראשון לזמן אחרון, אבל הקב״ה כתוב בו כי אני ה׳ לא שניתי (מלאכי ג ו).
+**ד"א ה' איש מלחמה.** למה נאמר איש, לפי שנגלה על הים כגבור עושה מלחמות, נגלה בסיני כזקן מלא רחמים, שנאמר ויראו את אלהי ישראל ותחת רגליו כמעשה לבנת הספיר (שמות כד י), וכתיב חזה הוית עד די כרסוון דמיו ועתיק יומין יתיב (דניאל ז ט),לכך נאמר ה׳ איש מלחמה, הוא שהיה והוא שיהיה בכל דור ודור, שנאמר ראו עתה כי אני אני הוא (דברים לב לט), ואומר עד זקנה אני הוא ועד שיבה אני אסבול (ישעיה מו ד), ואומר אני ראשון ואני אחרון (שם מד ו). יש גבור ועליו כלי זיין, אבל אין בו כח, ולא טכסיס מלחמה, אבל מי שאמר והיה העולם הוא איש מלחמה והכל נאה לו, יש גבור עד ארבעים שנה ויש עד ששים, ואינו דומה גבורת זמן הראשון לזמן אחרון, אבל הקב״ה כתוב בו כי אני ה׳ לא שניתי (מלאכי ג ו).
 
 
 ###### Midrash Lekach Tov, Exodus 15:3:3
@@ -30906,7 +30906,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:3:7](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:3:7)
 
 
-** ד״א ה׳ שמו.** אע״פ שכתב ה׳ איש מלחמה תאמר שהוא צריך לשום כלי זיין, ת״ל שמו, בשמו הוא עושה מלחמות, שנאמר אלה ברכב ואלה בסוסים, ואנחנו בשם ה׳ אלהינו נזכיר (תהלים כ ח), ואומר בדוד אתה בא אלי בחרב ובחנית ואני בא אליך בשם ה׳ צבאות אלהי מערכות ישראל (ש״א יז מה).
+**ד״א ה׳ שמו.** אע״פ שכתב ה׳ איש מלחמה תאמר שהוא צריך לשום כלי זיין, ת״ל שמו, בשמו הוא עושה מלחמות, שנאמר אלה ברכב ואלה בסוסים, ואנחנו בשם ה׳ אלהינו נזכיר (תהלים כ ח), ואומר בדוד אתה בא אלי בחרב ובחנית ואני בא אליך בשם ה׳ צבאות אלהי מערכות ישראל (ש״א יז מה).
 
 
 ###### Midrash Lekach Tov, Exodus 15:3:8
@@ -30954,7 +30954,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:4:5](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:4:5)
 
 
-** טובעו.** בטיט, שנאמר טבעתי ביון מצולה (תהלים סט ג), הם מררו חיי ישראל בטיט ובלבנים, לפיכך טבעו בטיט בתוך ים סוף.
+**טובעו.** בטיט, שנאמר טבעתי ביון מצולה (תהלים סט ג), הם מררו חיי ישראל בטיט ובלבנים, לפיכך טבעו בטיט בתוך ים סוף.
 
 
 ###### Midrash Lekach Tov, Exodus 15:5:1
@@ -31010,7 +31010,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:6:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:6:4)
 
 
-** [תרעץ אויב.** זה פרעה. שנאמר אמר אויב וגו׳. ד״א זה עשו, שנאמר יען אמר האויב וגו׳ (יחזקאל לו ב)].
+**[תרעץ אויב.** זה פרעה. שנאמר אמר אויב וגו׳. ד״א זה עשו, שנאמר יען אמר האויב וגו׳ (יחזקאל לו ב)].
 
 
 ###### Midrash Lekach Tov, Exodus 15:7:1
@@ -31186,7 +31186,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:11:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:11:3)
 
 
-** ד״א באלם.** באלמים בעבודת כוכבים עושה תחלה ולבסוף מקירות לבם בפה מלא.
+**ד״א באלם.** באלמים בעבודת כוכבים עושה תחלה ולבסוף מקירות לבם בפה מלא.
 
 
 ###### Midrash Lekach Tov, Exodus 15:11:4
@@ -31202,7 +31202,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:11:5](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:11:5)
 
 
-** ד״א מי כמוכה באלם.** באלו שמשמשין לפניך במרום, שנא׳ כי מי בשחק יערוך (לך)[לה׳] וגו׳ אל נערץ בסוד קדושים רבה (תהלים פט ז ח).
+**ד״א מי כמוכה באלם.** באלו שמשמשין לפניך במרום, שנא׳ כי מי בשחק יערוך (לך)[לה׳] וגו׳ אל נערץ בסוד קדושים רבה (תהלים פט ז ח).
 
 
 ###### Midrash Lekach Tov, Exodus 15:11:6
@@ -31226,7 +31226,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:11:8](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:11:8)
 
 
-** ד״א נורא תהלות.** מדת בשם ודם מורא על הרחוקים יותר מקרובים אבל הקב״ה מוראו על הקרובים שנא׳ בקרובי אקדש (ויקרא י ג), ואומר וסביביו נשערה מאד (תהלים נ ג), מדקדק עם עבדיו אפילו כחוט השערה.
+**ד״א נורא תהלות.** מדת בשם ודם מורא על הרחוקים יותר מקרובים אבל הקב״ה מוראו על הקרובים שנא׳ בקרובי אקדש (ויקרא י ג), ואומר וסביביו נשערה מאד (תהלים נ ג), מדקדק עם עבדיו אפילו כחוט השערה.
 
 
 ###### Midrash Lekach Tov, Exodus 15:11:9
@@ -31250,7 +31250,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:12:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:12:2)
 
 
-** ד״א נטית ימינך.** מגיד שהיה הים זרקן ליבשה, ויבשה זורקן לים, אמרה היבשה ומה אם בשביל דמו של הבל שקבלתי נתאררתי, שנא׳ ארורה האדמה (בראשית ג יז), דמן של כל אלו על אחת כמה וכמה. עד שנשבע לה הקב״ה שאינה תובעה בדין בשבילן. שנאמר נטית ימינך תבלעמו ארץ, זו שבועה, שנאמר נשבע ה׳ בימינו (ישעיה סב ח).
+**ד״א נטית ימינך.** מגיד שהיה הים זרקן ליבשה, ויבשה זורקן לים, אמרה היבשה ומה אם בשביל דמו של הבל שקבלתי נתאררתי, שנא׳ ארורה האדמה (בראשית ג יז), דמן של כל אלו על אחת כמה וכמה. עד שנשבע לה הקב״ה שאינה תובעה בדין בשבילן. שנאמר נטית ימינך תבלעמו ארץ, זו שבועה, שנאמר נשבע ה׳ בימינו (ישעיה סב ח).
 
 
 ###### Midrash Lekach Tov, Exodus 15:13:1
@@ -31274,7 +31274,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:13:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:13:3)
 
 
-** ד״א עם זו.** אלו י״ג שבטים עם שבט אפרים בן יוסף.
+**ד״א עם זו.** אלו י״ג שבטים עם שבט אפרים בן יוסף.
 
 
 ###### Midrash Lekach Tov, Exodus 15:13:4
@@ -31306,7 +31306,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:14:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:14:2)
 
 
-** ד״א שמעו עמים ירגזון.** כיון ששמעו שהקב״ה הגביה קרן של ישראל ומכניסן לארץ, התחילו מתרגזין, אמר להם [הקב״ה] שוטים כמה מלכים מלכו מכם, כמה שלטונים שלטו מכם, והם לא חששו, ואתם עתה מה לכם.
+**ד״א שמעו עמים ירגזון.** כיון ששמעו שהקב״ה הגביה קרן של ישראל ומכניסן לארץ, התחילו מתרגזין, אמר להם [הקב״ה] שוטים כמה מלכים מלכו מכם, כמה שלטונים שלטו מכם, והם לא חששו, ואתם עתה מה לכם.
 
 
 ###### Midrash Lekach Tov, Exodus 15:14:3
@@ -31354,7 +31354,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:15:5](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:15:5)
 
 
-** נמוגו.** נמסו, כענין שנאמר נמוגים ארץ וכל יושביה (תהלים עה ד), למען נמוג לב העם (יחזקאל כא כ).
+**נמוגו.** נמסו, כענין שנאמר נמוגים ארץ וכל יושביה (תהלים עה ד), למען נמוג לב העם (יחזקאל כא כ).
 
 
 ###### Midrash Lekach Tov, Exodus 15:16:1
@@ -31386,7 +31386,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:16:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:16:4)
 
 
-** ד״א כגדול זרועך.** אלו שנתקבצו בימי יהושע, שנאמר ויהי כשמוע יבין מלך כנען וגו' הכנעני ממזרח ומים וגו׳ ויצאו הם וגו' ויוועדו כל המלכים ויתקבצו יחדיו (יהושע יא א ג ה).
+**ד״א כגדול זרועך.** אלו שנתקבצו בימי יהושע, שנאמר ויהי כשמוע יבין מלך כנען וגו' הכנעני ממזרח ומים וגו׳ ויצאו הם וגו' ויוועדו כל המלכים ויתקבצו יחדיו (יהושע יא א ג ה).
 
 
 ###### Midrash Lekach Tov, Exodus 15:16:5
@@ -31594,7 +31594,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:22:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/15:22:2)
 
 
-** ד״א ויסע משה.** כיון שאמר להם משה סעו לא אמרו לו להיכן ניסע, והיכן נלך דרך המדבר הזה בלא צידה, אלא מיד נסעו ולא איחרו, עליהם נאמר הלוך וקראת באזני ירושלים לאמר כה אמר ה' זכרתי לך חסד נעוריך וגו׳ לכתך אחרי במדבר בארץ לא זרועה (ירמיה ב ב), וג׳ מסעות חזרו לאחוריהם, שכן כתוב בפרשת אלה מסעי, ויסעו מפי החירות (במדבר לג ח), ויסעו ממרה (שם שם ט), ויסעו מאלים ויחנו על ים סוף (שם שם י).
+**ד״א ויסע משה.** כיון שאמר להם משה סעו לא אמרו לו להיכן ניסע, והיכן נלך דרך המדבר הזה בלא צידה, אלא מיד נסעו ולא איחרו, עליהם נאמר הלוך וקראת באזני ירושלים לאמר כה אמר ה' זכרתי לך חסד נעוריך וגו׳ לכתך אחרי במדבר בארץ לא זרועה (ירמיה ב ב), וג׳ מסעות חזרו לאחוריהם, שכן כתוב בפרשת אלה מסעי, ויסעו מפי החירות (במדבר לג ח), ויסעו ממרה (שם שם ט), ויסעו מאלים ויחנו על ים סוף (שם שם י).
 
 
 ###### Midrash Lekach Tov, Exodus 15:22:3
@@ -31882,7 +31882,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/16:4:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/16:4:2)
 
 
-** לכם.** ולא עשה כן לכל גוי.
+**לכם.** ולא עשה כן לכל גוי.
 
 
 ###### Midrash Lekach Tov, Exodus 16:4:3
@@ -32002,7 +32002,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/16:5:9](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/16:5:9)
 
 
-** ד״א משנה.** משונה בטעמו ובריחו.
+**ד״א משנה.** משונה בטעמו ובריחו.
 
 
 ###### Midrash Lekach Tov, Exodus 16:5:10
@@ -32250,7 +32250,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/16:14:6](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/16:14:6)
 
 
-** ד״א מחספס.** דבר שנימוח על פיסת יד, וכה״א וחם השמש ונמס (להלן פסוק כא).
+**ד״א מחספס.** דבר שנימוח על פיסת יד, וכה״א וחם השמש ונמס (להלן פסוק כא).
 
 
 ###### Midrash Lekach Tov, Exodus 16:14:7
@@ -33066,7 +33066,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/17:12:5](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/17:12:5)
 
 
-** ד״א ויהי ידיו אמונה.** שב' ידיו שוות כאחת, עומדות ומתאמצות בתפלה, לכך נאמר ויהי בלשון יחיד, וכן אמונה בלשון יחיד.
+**ד״א ויהי ידיו אמונה.** שב' ידיו שוות כאחת, עומדות ומתאמצות בתפלה, לכך נאמר ויהי בלשון יחיד, וכן אמונה בלשון יחיד.
 
 
 ###### Midrash Lekach Tov, Exodus 17:12:6
@@ -34229,7 +34229,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/19:5:5](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/19:5:5)
 
 
-** ד״א סגולה.** מה סגולה חביבה עליו לאדם כך תהיו חביבין עלי, שמא תאמר כשם שהאשה מסגלת אחר בעלה, ועבד אחר אדונו, והבן אחר אביו, יכול אף אתם כן מסוגלים לי מאחרים, ת״ל כי לי כל הארץ, וכתיב ומבלעדי אין אלהים (ישעיה מד ו).
+**ד״א סגולה.** מה סגולה חביבה עליו לאדם כך תהיו חביבין עלי, שמא תאמר כשם שהאשה מסגלת אחר בעלה, ועבד אחר אדונו, והבן אחר אביו, יכול אף אתם כן מסוגלים לי מאחרים, ת״ל כי לי כל הארץ, וכתיב ומבלעדי אין אלהים (ישעיה מד ו).
 
 
 ###### Midrash Lekach Tov, Exodus 19:6:1
@@ -34453,7 +34453,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/19:11:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/19:11:4)
 
 
-** ד״א לעיני כל העם.** מלמד שראו באותה שעה מה שלא ראו ישעיה ויחזקאל, שנאמר וביד הנביאים אדמה (הושע יב יא).
+**ד״א לעיני כל העם.** מלמד שראו באותה שעה מה שלא ראו ישעיה ויחזקאל, שנאמר וביד הנביאים אדמה (הושע יב יא).
 
 
 ###### Midrash Lekach Tov, Exodus 19:12:1
@@ -34821,7 +34821,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/19:25:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/19:25:3)
 
 
-** ד״א ויאמר אליהם.** אמר להם היו עתידין לקבל מלכות שמים בשמחה.
+**ד״א ויאמר אליהם.** אמר להם היו עתידין לקבל מלכות שמים בשמחה.
 
 
 ###### Midrash Lekach Tov, Exodus 19:25:4
@@ -34829,7 +34829,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/19:25:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/19:25:4)
 
 
-** ד״א אמר להם.** היו אומרים על הן הן ועל לאו לאו.
+**ד״א אמר להם.** היו אומרים על הן הן ועל לאו לאו.
 
 
 ###### Midrash Lekach Tov, Exodus 20:1:1
@@ -34925,7 +34925,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/20:2:9](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/20:2:9)
 
 
-** ד״א מבית עבדים.** שהיו עובדים ע״ז.
+**ד״א מבית עבדים.** שהיו עובדים ע״ז.
 
 
 ###### Midrash Lekach Tov, Exodus 20:2:10
@@ -35861,7 +35861,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/21:1:7](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/21:1:7)
 
 
-** ד״א אשר תשים לפניהם.** אשר תלמדם מיבעי ליה, א״ר חנן אלו כלי הדיינין רצועה ושיפורא וסנדלא, רצועה להלקות מלקות למחויב, ושיפורא למחויב שמתא, וסנדלא לשליח בית דין.
+**ד״א אשר תשים לפניהם.** אשר תלמדם מיבעי ליה, א״ר חנן אלו כלי הדיינין רצועה ושיפורא וסנדלא, רצועה להלקות מלקות למחויב, ושיפורא למחויב שמתא, וסנדלא לשליח בית דין.
 
 
 ###### Midrash Lekach Tov, Exodus 21:1:8
@@ -36893,7 +36893,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/21:28:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/21:28:4)
 
 
-** ד״א ובעל השור נקי.** נקי מחצי נזק, שלא תאמר הואיל ושור שהמית את השור בתשלומין ושור שהמית את האדם בתשלומין מה להלן מועד משלם נזק שלם ותם משלם חצי נזק, אף כאן מועד משלם נזק שלם ותם משלם חצי נזק, ת״ל ובעל השור נקי, נקי מחצי נזק, רבן שמעון בן גמליאל אומר ובעל השור נקי. נקי מדמי העבד, שלא תאמר הואיל ומועד בסקילה ותם בסקילה, כשם שהמועד משלם דמי עבד, אף תם משלם דמי עבד, ת״ל ובעל השור נקי, מדמי עבד.
+**ד״א ובעל השור נקי.** נקי מחצי נזק, שלא תאמר הואיל ושור שהמית את השור בתשלומין ושור שהמית את האדם בתשלומין מה להלן מועד משלם נזק שלם ותם משלם חצי נזק, אף כאן מועד משלם נזק שלם ותם משלם חצי נזק, ת״ל ובעל השור נקי, נקי מחצי נזק, רבן שמעון בן גמליאל אומר ובעל השור נקי. נקי מדמי העבד, שלא תאמר הואיל ומועד בסקילה ותם בסקילה, כשם שהמועד משלם דמי עבד, אף תם משלם דמי עבד, ת״ל ובעל השור נקי, מדמי עבד.
 
 
 ###### Midrash Lekach Tov, Exodus 21:28:5
@@ -37245,7 +37245,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/21:37:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/21:37:3)
 
 
-** ד״א וטבחו או מכרו.** הקיש טובח למוכר. מה מכירה חוץ לרשותו, אף טובח חוץ לרשותו, ומה מכירה מותרת באכילה, אף טביחה מותרת באכילה, ומה טביחה שאינה יכולה לחזור, אף מכירה שאינה יכולה לחזור, ומה טביחה כולה, אף מכירה כולה, מלמד שאם מכר חציה אינו משלם ארבעה וחמשה.
+**ד״א וטבחו או מכרו.** הקיש טובח למוכר. מה מכירה חוץ לרשותו, אף טובח חוץ לרשותו, ומה מכירה מותרת באכילה, אף טביחה מותרת באכילה, ומה טביחה שאינה יכולה לחזור, אף מכירה שאינה יכולה לחזור, ומה טביחה כולה, אף מכירה כולה, מלמד שאם מכר חציה אינו משלם ארבעה וחמשה.
 
 
 ###### Midrash Lekach Tov, Exodus 21:37:4
@@ -37509,7 +37509,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/22:6:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/22:6:3)
 
 
-** ד״א כסף או כלים.** מה כלים שנים, אף כסף שנים, ומה כסף דבר חשוב, אף כלים דבר חשוב, מיכן אמרו, הטענה שתי כסף.
+**ד״א כסף או כלים.** מה כלים שנים, אף כסף שנים, ומה כסף דבר חשוב, אף כלים דבר חשוב, מיכן אמרו, הטענה שתי כסף.
 
 
 ###### Midrash Lekach Tov, Exodus 22:6:4
@@ -37637,7 +37637,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/22:8:6](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/22:8:6)
 
 
-** ד״א ישלם שנים לרעהו.** ולא להקדש.
+**ד״א ישלם שנים לרעהו.** ולא להקדש.
 
 
 ###### Midrash Lekach Tov, Exodus 22:9:1
@@ -37669,7 +37669,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/22:9:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/22:9:4)
 
 
-** ונשבר.** ששברתו חיה.
+**ונשבר.** ששברתו חיה.
 
 
 ###### Midrash Lekach Tov, Exodus 22:9:5
@@ -37853,7 +37853,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/22:15:6](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/22:15:6)
 
 
-** מהר ימהרנה לו לאשה.** שומעני בין שהאב רוצה, בין שאין האב רוצה, תלמוד לומר ואם מאן ימאן אביה לתתה לו.
+**מהר ימהרנה לו לאשה.** שומעני בין שהאב רוצה, בין שאין האב רוצה, תלמוד לומר ואם מאן ימאן אביה לתתה לו.
 
 
 ###### Midrash Lekach Tov, Exodus 22:16:1
@@ -37909,7 +37909,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/22:20:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/22:20:2)
 
 
-** ד״א וגר לא תונה.** לא תוננו בדברים, שלא תאמר לו הפה שהיה אוכל נבלות וטרפות שקצים ורמשים, עכשיו הוגה טעמי תורה, עד עכשיו היו חזירין נושרין מבין שיניך ועובד היית לכל, ואתה עומד ומתריס כנגדו, לכך נאמר לא תונה.
+**ד״א וגר לא תונה.** לא תוננו בדברים, שלא תאמר לו הפה שהיה אוכל נבלות וטרפות שקצים ורמשים, עכשיו הוגה טעמי תורה, עד עכשיו היו חזירין נושרין מבין שיניך ועובד היית לכל, ואתה עומד ומתריס כנגדו, לכך נאמר לא תונה.
 
 
 ###### Midrash Lekach Tov, Exodus 22:20:3
@@ -38125,7 +38125,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/22:29:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/22:29:3)
 
 
-** ד״א עם אמו.** שלא יינקו אלא מן החולין מיכן לכל הקדשים להיות יונקים מן החולין.
+**ד״א עם אמו.** שלא יינקו אלא מן החולין מיכן לכל הקדשים להיות יונקים מן החולין.
 
 
 ###### Midrash Lekach Tov, Exodus 22:29:4
@@ -38381,7 +38381,7 @@ By this you will know, by this plague.
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/23:7:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/23:7:3)
 
 
-** ד״א מדבר שקר תרחק.** מדבר על חכם שהוא יושב ושומע שחבירו אומר הלכה כראוי ואומר הרי אני פורצה וסותרה מידו וחוזר ובונה אותה בשביל שאקרא חכם, ת״ל מדבר שקר תרחק.
+**ד״א מדבר שקר תרחק.** מדבר על חכם שהוא יושב ושומע שחבירו אומר הלכה כראוי ואומר הרי אני פורצה וסותרה מידו וחוזר ובונה אותה בשביל שאקרא חכם, ת״ל מדבר שקר תרחק.
 
 
 ###### Midrash Lekach Tov, Exodus 23:7:4
@@ -39171,7 +39171,7 @@ Rabbi Yishmael said, "'You shall not cook a kid in its mother’s milk,' is stat
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/24:7:1](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/24:7:1)
 
 
-** ויקח את ספר הברית.** זהו שכתוב מתחלת בראשית עד כאן, דברי ר׳ יוסי בר יהודה, ר׳ ישמעאל אומר ברכות וקללות, שנא׳ אלה דברי הברית (דברים כח סט).
+**ויקח את ספר הברית.** זהו שכתוב מתחלת בראשית עד כאן, דברי ר׳ יוסי בר יהודה, ר׳ ישמעאל אומר ברכות וקללות, שנא׳ אלה דברי הברית (דברים כח סט).
 
 
 ###### Midrash Lekach Tov, Exodus 24:7:2
@@ -39459,7 +39459,7 @@ Rabbi Yishmael said, "'You shall not cook a kid in its mother’s milk,' is stat
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/25:1:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/25:1:2)
 
 
-** ד״א לקח טוב.** שהרי כל סחורה שבעולם אדם נוטלה ויוצא לדרך, ספק שמא יטלוה הימנו לסטים, אבל התורה אינה כן, לכך נקראת לקה טוב.
+**ד״א לקח טוב.** שהרי כל סחורה שבעולם אדם נוטלה ויוצא לדרך, ספק שמא יטלוה הימנו לסטים, אבל התורה אינה כן, לכך נקראת לקה טוב.
 
 
 ###### Midrash Lekach Tov, Exodus 25:1:3
@@ -40254,7 +40254,7 @@ Rabbi Yishmael said, "'You shall not cook a kid in its mother’s milk,' is stat
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/26:26:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/26:26:2)
 
 
-** ועשית את הקרשים למשכן.** ארבעים ושמנה קרשים, וכנגדן נתן הקב״ה לישראל ארבעים ושמנה ערי מקלט; ומיני מכסאות היו שבעה, שש משזר ותכלת וארגמן ותולעת שני ומעשה עזים ועורות אילם מאדמים ועורות תחשים, וכנגדן נתן הקב״ה לישראל שבעה ענני כבוד, ארבעה בארבע דפנות, ואחד מלמעלה, ואחד מלמטה, ואחד ההולך לפניהם.
+**ועשית את הקרשים למשכן.** ארבעים ושמנה קרשים, וכנגדן נתן הקב״ה לישראל ארבעים ושמנה ערי מקלט; ומיני מכסאות היו שבעה, שש משזר ותכלת וארגמן ותולעת שני ומעשה עזים ועורות אילם מאדמים ועורות תחשים, וכנגדן נתן הקב״ה לישראל שבעה ענני כבוד, ארבעה בארבע דפנות, ואחד מלמעלה, ואחד מלמטה, ואחד ההולך לפניהם.
 
 
 ###### Midrash Lekach Tov, Exodus 26:31:1
@@ -40318,7 +40318,7 @@ Rabbi Yishmael said, "'You shall not cook a kid in its mother’s milk,' is stat
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/27:3:2](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/27:3:2)
 
 
-** [ויעיו.** אלו המגרפות שהיו גורפין בה את הדשן] ומקבצין אותו.
+**[ויעיו.** אלו המגרפות שהיו גורפין בה את הדשן] ומקבצין אותו.
 
 
 ###### Midrash Lekach Tov, Exodus 27:3:3
@@ -40350,7 +40350,7 @@ Rabbi Yishmael said, "'You shall not cook a kid in its mother’s milk,' is stat
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/27:3:6](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/27:3:6)
 
 
-** ד״א ומזרקותיו.** לקבל הדם, ומחתותיו להוציא הדשן.
+**ד״א ומזרקותיו.** לקבל הדם, ומחתותיו להוציא הדשן.
 
 
 ###### Midrash Lekach Tov, Exodus 27:4:1
@@ -41318,7 +41318,7 @@ Rabbi Yishmael said, "'You shall not cook a kid in its mother’s milk,' is stat
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/30:13:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/30:13:3)
 
 
-** לה׳.** שיהא נותן לשם שמים.
+**לה׳.** שיהא נותן לשם שמים.
 
 
 ###### Midrash Lekach Tov, Exodus 30:13:4
@@ -41806,7 +41806,7 @@ Rabbi Yishmael said, "'You shall not cook a kid in its mother’s milk,' is stat
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/31:14:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/31:14:4)
 
 
-** ד״א מחלליה.** שאם חילל חצי שבת מחמת אונס יכול יחלל שאר היום, תלמוד לומר מחלליה מות יומת.
+**ד״א מחלליה.** שאם חילל חצי שבת מחמת אונס יכול יחלל שאר היום, תלמוד לומר מחלליה מות יומת.
 
 
 ###### Midrash Lekach Tov, Exodus 31:14:5
@@ -41838,7 +41838,7 @@ Rabbi Yishmael said, "'You shall not cook a kid in its mother’s milk,' is stat
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/31:15:1](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/31:15:1)
 
 
-** ששת ימים תעשה מלאכה.** בזמן שישראל עושין רצונו של מקום, מלאכתן נעשית על ידי אחרים, ואם לאו ששת ימים תעבוד [וגו׳] (שמות כ ט) שאפילו מלאכת אחרים נעשית על ידן.
+**ששת ימים תעשה מלאכה.** בזמן שישראל עושין רצונו של מקום, מלאכתן נעשית על ידי אחרים, ואם לאו ששת ימים תעבוד [וגו׳] (שמות כ ט) שאפילו מלאכת אחרים נעשית על ידן.
 
 
 ###### Midrash Lekach Tov, Exodus 31:15:2
@@ -42302,7 +42302,7 @@ Rabbi Yishmael said, "'You shall not cook a kid in its mother’s milk,' is stat
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/32:27:1](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/32:27:1)
 
 
-** ויאמר אלהם כה אמר ה׳.** לפי השעה נאמר לו, כענין כה אמר ה׳ כחצות הלילה (שמות יא ד), והיכן אמר אלא לפי השעה אמר לו.
+**ויאמר אלהם כה אמר ה׳.** לפי השעה נאמר לו, כענין כה אמר ה׳ כחצות הלילה (שמות יא ד), והיכן אמר אלא לפי השעה אמר לו.
 
 
 ###### Midrash Lekach Tov, Exodus 32:28:1
@@ -42718,7 +42718,7 @@ Rabbi Yishmael said, "'You shall not cook a kid in its mother’s milk,' is stat
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/34:9:4](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/34:9:4)
 
 
-** ד״א ונחלתנו.** תקחנו לנחלה לך, שנאמר כי חלק ה׳ עמו יעקב חבל נחלתו (דברים לב ט).
+**ד״א ונחלתנו.** תקחנו לנחלה לך, שנאמר כי חלק ה׳ עמו יעקב חבל נחלתו (דברים לב ט).
 
 
 ###### Midrash Lekach Tov, Exodus 34:10:1
@@ -43142,7 +43142,7 @@ Rabbi Yishmael said, "'You shall not cook a kid in its mother’s milk,' is stat
 [https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/35:3:3](https://torahapp.org/share/book/Midrash%20Lekach%20Tov/s/Exodus/r/35:3:3)
 
 
-** ד״א לא תבערו אש.** למה נאמר לפי שהוא אומר אש תמיד תוקד על המזבח לא תכבה (ויקרא ו ו), תאמר אפילו בגבולין, ת״ל בכל מושבותיכם, במושבותיכם אי אתה מבעיר, אבל אתה מבעיר במקדש. משום ר׳ ישמעאל אומר תלמיד אחד, לא תבערו אש בכל מושבותיכם, מושבות דכתב רחמנא גבי שבת למה לי, מכדי שבת חובת הגוף הוא, וחובת הגוף נוהגת בין בארץ ובין בחוצה לארץ, ולמה נאמר מושבות גבי הבערה, לפי שנאמר והיה אלה לכם לחקת משפט לדורותיכם בכל מושבותיכם (במדבר לה כט), יכול שאם חייב שריפה לבית דין ישרף בשבת, ת״ל לא תבערו אש בכל מושבותיכם ביום השבת, אין הבערה אלא בידים, וכה״א ובער עליה הכהן עצים (ויקרא ו ה), ואם תאמר והרי נאמר מי עשה זאת ויאמרו שמשון חתן התמני (שופטים טו ו), פירושו כל שמכח הגרמה אינו אסור בשבת, שהרי אדם זורע חטים בקרקע ביום ששי והם נשרשין בשבת, אדם משים עורות בארץ בעפץ בערב שבת ומתעבדין בשבת, וכן הרבה עבודות נשלמות בשבת, ולא אסרה תורה אלא מלאכת מחשבת, למדנו שאם מבעיר האש מערב שבת והוא דולק בשבת אין זה מבעיר בשבת, שהבערתו מאתמול, והוא דומה למי שמשקה את השדה ופתח את הנהר מערב שבת, והזרעים שותין כל יום השבת, ובוא וראה שהרי לא נאמר ולא יראה לך אש, ולא ימצא לך אש, כדרך שכתוב בחמץ, ועוד שהרי נאמר ביום השבת, וכל מקום שנאמר ביום אינו אלא בו ביום, כגון ביום השבת ביום השבת יערכנו (ויקרא כד ח), ואומר ביום החדש הראשון באחד לחדש תקים את משכן (שמות מ ב), וכן כיוצא בהן, ללמדך שלא נאסרה הבערה אלא לבו ביום, אבל אם הובערה מאתמול אינה אסורה, וכל חכמי הדורות לא נחלקו כלל, [אלא במה מדליקין ובמה אין מדליקין, אבל בהבערה עצמה שראוי להדליק לא נחלקו כלל], ללמדך שקבלה היתה לישראל מימי משה רבינו להדליק הנר. וחכמים אומרים מצוה להדליק מפני שלום ביתו, ושלא יבא אדם לידי חילול שבת, ולידי חילול מזיד, כגון שהוצרכה לו נר לחולה ולחיה, ועוד משום שלא יאכל בחשך, ואפילו שרץ בקערה אינו רואה, ואם נאמר יאכל מבעוד יום, אין זה כבוד שבת, שהרי לא נתקדש היום, ונכרי שהודלק הנר לצרכו מותר לישראל להשתמש לאורו.
+**ד״א לא תבערו אש.** למה נאמר לפי שהוא אומר אש תמיד תוקד על המזבח לא תכבה (ויקרא ו ו), תאמר אפילו בגבולין, ת״ל בכל מושבותיכם, במושבותיכם אי אתה מבעיר, אבל אתה מבעיר במקדש. משום ר׳ ישמעאל אומר תלמיד אחד, לא תבערו אש בכל מושבותיכם, מושבות דכתב רחמנא גבי שבת למה לי, מכדי שבת חובת הגוף הוא, וחובת הגוף נוהגת בין בארץ ובין בחוצה לארץ, ולמה נאמר מושבות גבי הבערה, לפי שנאמר והיה אלה לכם לחקת משפט לדורותיכם בכל מושבותיכם (במדבר לה כט), יכול שאם חייב שריפה לבית דין ישרף בשבת, ת״ל לא תבערו אש בכל מושבותיכם ביום השבת, אין הבערה אלא בידים, וכה״א ובער עליה הכהן עצים (ויקרא ו ה), ואם תאמר והרי נאמר מי עשה זאת ויאמרו שמשון חתן התמני (שופטים טו ו), פירושו כל שמכח הגרמה אינו אסור בשבת, שהרי אדם זורע חטים בקרקע ביום ששי והם נשרשין בשבת, אדם משים עורות בארץ בעפץ בערב שבת ומתעבדין בשבת, וכן הרבה עבודות נשלמות בשבת, ולא אסרה תורה אלא מלאכת מחשבת, למדנו שאם מבעיר האש מערב שבת והוא דולק בשבת אין זה מבעיר בשבת, שהבערתו מאתמול, והוא דומה למי שמשקה את השדה ופתח את הנהר מערב שבת, והזרעים שותין כל יום השבת, ובוא וראה שהרי לא נאמר ולא יראה לך אש, ולא ימצא לך אש, כדרך שכתוב בחמץ, ועוד שהרי נאמר ביום השבת, וכל מקום שנאמר ביום אינו אלא בו ביום, כגון ביום השבת ביום השבת יערכנו (ויקרא כד ח), ואומר ביום החדש הראשון באחד לחדש תקים את משכן (שמות מ ב), וכן כיוצא בהן, ללמדך שלא נאסרה הבערה אלא לבו ביום, אבל אם הובערה מאתמול אינה אסורה, וכל חכמי הדורות לא נחלקו כלל, [אלא במה מדליקין ובמה אין מדליקין, אבל בהבערה עצמה שראוי להדליק לא נחלקו כלל], ללמדך שקבלה היתה לישראל מימי משה רבינו להדליק הנר. וחכמים אומרים מצוה להדליק מפני שלום ביתו, ושלא יבא אדם לידי חילול שבת, ולידי חילול מזיד, כגון שהוצרכה לו נר לחולה ולחיה, ועוד משום שלא יאכל בחשך, ואפילו שרץ בקערה אינו רואה, ואם נאמר יאכל מבעוד יום, אין זה כבוד שבת, שהרי לא נתקדש היום, ונכרי שהודלק הנר לצרכו מותר לישראל להשתמש לאורו.
 
 
 ###### Midrash Lekach Tov, Exodus 35:3:4

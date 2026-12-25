@@ -1658,8 +1658,7 @@ Version (He): Vilna Edition (Segments: 665, License: Public Domain)
 [https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Chullin/r/41b:2](https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Chullin/r/41b:2)
 
 
-**
-פרק** אלו טריפות 
+**פרק** אלו טריפות 
 :
 
 

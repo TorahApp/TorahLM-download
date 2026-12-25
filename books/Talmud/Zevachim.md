@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English (Segments: 3803)
 מַתְנִי׳ **כׇּל הַזְּבָחִים** שֶׁנִּזְבְּחוּ שֶׁלֹּא לִשְׁמָן – כְּשֵׁרִים, אֶלָּא שֶׁלֹּא עָלוּ לַבְּעָלִים לְשֵׁם חוֹבָה; חוּץ מִן הַפֶּסַח וְהַחַטָּאת – הַפֶּסַח בִּזְמַנּוֹ, וְהַחַטָּאת בְּכׇל זְמַן.
 
 
-**MISHNA:** **All slaughtered offerings that were slaughtered not for their own sake,** i.e., during the slaughtering the slaughterer’s intent was to sacrifice a different offering, **are fit,** and one may continue their sacrificial rites and partake of their meat where that applies. **But** these offerings **did not satisfy the obligation of the owner,** who is therefore required to bring another offering. This is the *halakha* with regard to all offerings **except for the Paschal offering and the sin offering.** In those cases, if the owner sacrificed them not for their own sake, they are unfit. But there is a difference between the two exceptions. **The Paschal offering** is unfit only when sacrificed not for its sake **at its** appointed **time,** on the fourteenth day of Nisan after noon, while **the sin offering** is unfit **any time** that it is sacrificed not for its sake.
+**MISHNA: All slaughtered offerings that were slaughtered not for their own sake,** i.e., during the slaughtering the slaughterer’s intent was to sacrifice a different offering, **are fit,** and one may continue their sacrificial rites and partake of their meat where that applies. **But** these offerings **did not satisfy the obligation of the owner,** who is therefore required to bring another offering. This is the *halakha* with regard to all offerings **except for the Paschal offering and the sin offering.** In those cases, if the owner sacrificed them not for their own sake, they are unfit. But there is a difference between the two exceptions. **The Paschal offering** is unfit only when sacrificed not for its sake **at its** appointed **time,** on the fourteenth day of Nisan after noon, while **the sin offering** is unfit **any time** that it is sacrificed not for its sake.
 
 
 ###### Zevachim 2a:2
@@ -4739,7 +4739,7 @@ The Gemara answers: The **primary** mention of the distinction is in **this** mi
 **גְּמָ׳** אָמַר רַבִּי אֶלְעָזָר אָמַר רַבִּי אוֹשַׁעְיָא: מַכְשִׁיר הָיָה בֶּן בְּתִירָא בְּפֶסַח שֶׁשְּׁחָטוֹ שַׁחֲרִית בְּאַרְבָּעָה עָשָׂר לִשְׁמוֹ, דְּכוּלֵּיהּ יוֹמָא זִימְנֵיהּ הוּא.
 
 
-**GEMARA:** **Rabbi Elazar says** that **Rabbi Oshaya says: With regard to a Paschal offering that one slaughtered** on the **morning of** the **fourteenth** of Nisan **for its sake, ben Beteira would deem** it **fit, as** he held that **the entire day,** not only the afternoon, **is its** designated **time.**
+**GEMARA: Rabbi Elazar says** that **Rabbi Oshaya says: With regard to a Paschal offering that one slaughtered** on the **morning of** the **fourteenth** of Nisan **for its sake, ben Beteira would deem** it **fit, as** he held that **the entire day,** not only the afternoon, **is its** designated **time.**
 
 
 ###### Zevachim 11b:19
@@ -6619,7 +6619,7 @@ If **he collected** the blood **with** his **left** hand, he **disqualified** th
 **גְּמָ׳** זָר מְנָלַן? דְּתָנֵי לֵוִי: ״דַּבֵּר אֶל אַהֲרֹן וְאֶל בָּנָיו לֵאמֹר, וְיִנָּזְרוּ מִקׇּדְשֵׁי בְּנֵי יִשְׂרָאֵל וְגוֹ׳״ – ״בְּנֵי יִשְׂרָאֵל״ לְמַעוֹטֵי מַאי? אִילֵּימָא לְמַעוֹטֵי נָשִׁים – קׇרְבַּן נָשִׁים בְּטוּמְאָה קָרֵב?!
 
 
-**GEMARA:** **From where do we** derive that **a non-priest** who performs sacrificial rites disqualifies an offering? **As Levi teaches:** The verse states: **“Speak to Aaron and to his sons, that they separate themselves from the sacred items of the children of Israel [*benei Yisrael*]”** (Leviticus 22:2). Levi continues: **“The children of Israel”** serves **to exclude what** from the prohibition against sacrificing an offering in a state of impurity? **If we say** that it serves **to exclude** the offerings of **women,** and the verse states “*benei*” in the masculine to indicate sons but not daughters, is it conceivable that **an offering of women is sacrificed in** a state of **impurity?**
+**GEMARA: From where do we** derive that **a non-priest** who performs sacrificial rites disqualifies an offering? **As Levi teaches:** The verse states: **“Speak to Aaron and to his sons, that they separate themselves from the sacred items of the children of Israel [*benei Yisrael*]”** (Leviticus 22:2). Levi continues: **“The children of Israel”** serves **to exclude what** from the prohibition against sacrificing an offering in a state of impurity? **If we say** that it serves **to exclude** the offerings of **women,** and the verse states “*benei*” in the masculine to indicate sons but not daughters, is it conceivable that **an offering of women is sacrificed in** a state of **impurity?**
 
 
 ###### Zevachim 15b:12
@@ -9833,7 +9833,7 @@ The Gemara responds: The verbal analogy **is necessary only for the handful of a
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״וְלָקַח הַכֹּהֵן הַמָּשִׁיחַ מִדַּם הַפָּר״ – מִדַּם הַנֶּפֶשׁ, וְלֹא מִדַּם הָעוֹר וְלֹא מִדַּם הַתַּמְצִית.
 
 
-**GEMARA:** **The Sages taught:** The verse states: **“And the anointed priest shall take from the blood of the bull [*middam happar*]”** (Leviticus 4:5). This means that the priest shall take **from the blood of the soul,** i.e., the blood that flows from the place of slaughter as the animal dies, **but not from the blood of the skin,** which bleeds out when the skin is cut before the slaughter, **nor from the blood of exudate,** i.e., that exudes from the neck of the animal after the initial spurt of its slaughter concludes.
+**GEMARA: The Sages taught:** The verse states: **“And the anointed priest shall take from the blood of the bull [*middam happar*]”** (Leviticus 4:5). This means that the priest shall take **from the blood of the soul,** i.e., the blood that flows from the place of slaughter as the animal dies, **but not from the blood of the skin,** which bleeds out when the skin is cut before the slaughter, **nor from the blood of exudate,** i.e., that exudes from the neck of the animal after the initial spurt of its slaughter concludes.
 
 
 ###### Zevachim 25a:7
@@ -10392,7 +10392,7 @@ His father asked him further: If the priest **suspended** the offering in the ai
 **גְּמָ׳** אָמַר שְׁמוּאֵל: פָּסוּל בָּשָׂר, אֲבָל בְּעָלִים נִתְכַּפְּרוּ. מַאי טַעְמָא? דְּאָמַר קְרָא: ״וַאֲנִי נְתַתִּיו לָכֶם עַל הַמִּזְבֵּחַ לְכַפֵּר״ – כֵּיוָן שֶׁהִגִּיעַ דָּם לַמִּזְבֵּחַ, נִתְכַּפְּרוּ בְּעָלִים.
 
 
-**GEMARA:** **Shmuel says:** When the mishna states that the offering is **disqualified,** it means that the **meat** is unfit for consumption. **But** the **owner** of the offering has **achieved atonement** through it. **What is the reason** for this? It is **as the verse states** with regard to the blood: **“And I have given it to you upon the altar to atone** for your souls” (Leviticus 17:11), from which it is derived that **once the blood reaches** any location on **the altar,** the **owner** of the offering has **achieved atonement.**
+**GEMARA: Shmuel says:** When the mishna states that the offering is **disqualified,** it means that the **meat** is unfit for consumption. **But** the **owner** of the offering has **achieved atonement** through it. **What is the reason** for this? It is **as the verse states** with regard to the blood: **“And I have given it to you upon the altar to atone** for your souls” (Leviticus 17:11), from which it is derived that **once the blood reaches** any location on **the altar,** the **owner** of the offering has **achieved atonement.**
 
 
 ###### Zevachim 26b:2
@@ -11510,7 +11510,7 @@ The Gemara responds: **He requires it for** that **which Rabbi Yannai** says, **
 **מַתְנִי׳** זֶה הַכְּלָל: כׇּל הַשּׁוֹחֵט, וְהַמְקַבֵּל, וְהַמְהַלֵּךְ, וְהַזּוֹרֵק; לֶאֱכוֹל דָּבָר שֶׁדַּרְכּוֹ לֶאֱכוֹל, וּלְהַקְטִיר דָּבָר שֶׁדַּרְכּוֹ לְהַקְטִיר; כְּזַיִת; חוּץ לִמְקוֹמוֹ – פָּסוּל, וְאֵין בּוֹ כָּרֵת. חוּץ לִזְמַנּוֹ – פִּגּוּל, וְחַיָּיבִין עָלָיו כָּרֵת; וּבִלְבַד שֶׁיַּקְרִיב הַמַּתִּיר כְּמִצְוָתוֹ.
 
 
-**MISHNA:** **This is the principle:** With regard to **anyone who slaughters** the animal, **or who collects** the blood, **or who conveys** the blood, **or who sprinkles** the blood, with intent **to partake of an item whose** typical **manner** is such that one **partakes** of it, e.g., the meat of the offering, **or to burn an item whose** typical **manner** is such that one **burns** it on the altar, if his intent was to partake of or to burn the measure of **an olive-bulk outside its** designated **area,** the offering is **disqualified, but there is no** liability for ***karet* for** burning or partaking of **it.** If his intent was to do so **beyond its** designated **time,** the offering is ***piggul* and one is liable** to receive ***karet* for** burning or partaking of **it, provided that the permitting factor,** the blood, **is sacrificed in accordance with its mitzva.**
+**MISHNA: This is the principle:** With regard to **anyone who slaughters** the animal, **or who collects** the blood, **or who conveys** the blood, **or who sprinkles** the blood, with intent **to partake of an item whose** typical **manner** is such that one **partakes** of it, e.g., the meat of the offering, **or to burn an item whose** typical **manner** is such that one **burns** it on the altar, if his intent was to partake of or to burn the measure of **an olive-bulk outside its** designated **area,** the offering is **disqualified, but there is no** liability for ***karet* for** burning or partaking of **it.** If his intent was to do so **beyond its** designated **time,** the offering is ***piggul* and one is liable** to receive ***karet* for** burning or partaking of **it, provided that the permitting factor,** the blood, **is sacrificed in accordance with its mitzva.**
 
 
 ###### Zevachim 29b:11
@@ -13344,7 +13344,7 @@ For the same reason, one who consumes **the milk of sacrificial** female animals
 **גְּמָ׳** אָמַר רַבִּי אֶלְעָזָר: פִּיגֵּל בַּזֶּבַח – נִתְפַּגֵּל הַשְּׁלִיל. בַּשְּׁלִיל – לֹא נִתְפַּגֵּל הַזֶּבַח. פִּיגֵּל בָּאָלָל – נִתְפַּגְּלָה מוּרְאָה. בַּמּוּרְאָה – לֹא נִתְפַּגֵּל אָלָל.
 
 
-**GEMARA:** **Rabbi Elazar says:** If one **renders an offering *piggul*** by slaughtering it with the intent to partake of it beyond its designated time, its **fetus is rendered *piggul*** as well, and one who eats it is liable to receive *karet*. But if he intended to partake **of the fetus** beyond its designated time, **the offering has not been rendered *piggul*.** Likewise, if **he rendered** a bird offering ***piggul* by** having intent to partake of **a tendon in the neck,** which is edible, beyond its designated time, then **the crop** of the bird **is rendered *piggul*** as well, although it is not considered an item that is usually eaten, since there are people who eat it. But if he intended to partake **of the crop** beyond its designated time, then **a tendon in the neck is not rendered *piggul*.**
+**GEMARA: Rabbi Elazar says:** If one **renders an offering *piggul*** by slaughtering it with the intent to partake of it beyond its designated time, its **fetus is rendered *piggul*** as well, and one who eats it is liable to receive *karet*. But if he intended to partake **of the fetus** beyond its designated time, **the offering has not been rendered *piggul*.** Likewise, if **he rendered** a bird offering ***piggul* by** having intent to partake of **a tendon in the neck,** which is edible, beyond its designated time, then **the crop** of the bird **is rendered *piggul*** as well, although it is not considered an item that is usually eaten, since there are people who eat it. But if he intended to partake **of the crop** beyond its designated time, then **a tendon in the neck is not rendered *piggul*.**
 
 
 ###### Zevachim 35a:17
@@ -13977,7 +13977,7 @@ The Gemara presents **another version** of the proof and its rejection: **But** 
 מַתְנִי׳ **בֵּית שַׁמַּאי** אוֹמְרִים: כׇּל הַנִּיתָּנִין עַל מִזְבֵּחַ הַחִיצוֹן, שֶׁנָּתַן בְּמַתָּנָה אַחַת – כִּיפֵּר. וּבְחַטָּאת – שְׁתֵּי מַתָּנוֹת. וּבֵית הִלֵּל אוֹמְרִים: אַף חַטָּאת שֶׁנְּתָנָהּ מַתָּנָה אַחַת – כִּיפֵּר.
 
 
-**MISHNA:** **Beit Shammai say:** With regard to **all** the offerings **whose** blood is to be **placed on the external altar,** even those that require that the blood be sprinkled on two opposite corners of the altar so that it will run down each of its four sides, in a case **where** the priest **placed** the blood on the altar **with** only **one placement, he facilitated atonement. And in** the case of **a sin offering,** which requires four placements, one on each of the four corners of the altar, at least **two placements** are necessary to facilitate atonement. **And Beit Hillel say: Even** with regard to **a sin offering,** in a case **where** the priest **placed** the blood with **one placement, he facilitated atonement** after the fact.
+**MISHNA: Beit Shammai say:** With regard to **all** the offerings **whose** blood is to be **placed on the external altar,** even those that require that the blood be sprinkled on two opposite corners of the altar so that it will run down each of its four sides, in a case **where** the priest **placed** the blood on the altar **with** only **one placement, he facilitated atonement. And in** the case of **a sin offering,** which requires four placements, one on each of the four corners of the altar, at least **two placements** are necessary to facilitate atonement. **And Beit Hillel say: Even** with regard to **a sin offering,** in a case **where** the priest **placed** the blood with **one placement, he facilitated atonement** after the fact.
 
 
 ###### Zevachim 36b:17
@@ -14021,7 +14021,7 @@ All this applies to those offerings whose blood is to be placed on the external 
 **גְּמָ׳** תָּנוּ רַבָּנַן: מִנַּיִן לַנִּיתָּנִין עַל מִזְבֵּחַ הַחִיצוֹן, שֶׁנְּתָנָן בְּמַתָּנָה אַחַת – שֶׁכִּיפֵּר? תַּלְמוּד לוֹמַר: ״וְדַם זְבָחֶיךָ יִשָּׁפֵךְ״. וְהַאי לְהָכִי הוּא דַּאֲתָא?! הַאי מִיבְּעֵי לֵיהּ לְכִדְתַנְיָא:
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **From where** is it derived **with regard to** those offerings whose blood is **placed on the external altar, that** if the priest **placed** the blood **with one placement, he facilitated atonement? The verse states: “And the blood of your offerings shall be poured** upon the altar of the Lord your God” (Deuteronomy 12:27), indicating that a single pouring of blood suffices. The Gemara asks: **But does this** verse **come to** teach **this** *halakha*? **That** verse **is necessary for that which is taught** in another *baraita* discussing a different matter:
+**GEMARA: The Sages taught** in a *baraita*: **From where** is it derived **with regard to** those offerings whose blood is **placed on the external altar, that** if the priest **placed** the blood **with one placement, he facilitated atonement? The verse states: “And the blood of your offerings shall be poured** upon the altar of the Lord your God” (Deuteronomy 12:27), indicating that a single pouring of blood suffices. The Gemara asks: **But does this** verse **come to** teach **this** *halakha*? **That** verse **is necessary for that which is taught** in another *baraita* discussing a different matter:
 
 
 
@@ -15729,7 +15729,7 @@ The Gemara refutes this interpretation: **One** counterclaim is **that** if this
 **מַתְנִי׳** וְאֵלּוּ דְּבָרִים שֶׁאֵין חַיָּיבִין עֲלֵיהֶם מִשּׁוּם פִּיגּוּל – הַקּוֹמֶץ, וְהַקְּטֹרֶת, וְהַלְּבוֹנָה,
 
 
-**MISHNA:** **And these are** the **items for which one is not liable** to receive *karet* **due to** violation of the prohibition of ***piggul*.** One is liable to receive *karet* only if he partakes of an item that was permitted for consumption or for the altar by another item. As for the items listed here, either nothing else renders them permitted for consumption or for the altar, or they themselves render other items permitted. They are as follows: **The handful** of flour, which permits consumption of the meal offering; **the incense,** which is burned in its entirety, without another item rendering it permitted for the altar; **the frankincense,** which is burned together with the handful of the meal offering;
+**MISHNA: And these are** the **items for which one is not liable** to receive *karet* **due to** violation of the prohibition of ***piggul*.** One is liable to receive *karet* only if he partakes of an item that was permitted for consumption or for the altar by another item. As for the items listed here, either nothing else renders them permitted for consumption or for the altar, or they themselves render other items permitted. They are as follows: **The handful** of flour, which permits consumption of the meal offering; **the incense,** which is burned in its entirety, without another item rendering it permitted for the altar; **the frankincense,** which is burned together with the handful of the meal offering;
 
 
 
@@ -15787,7 +15787,7 @@ The mishna elaborates: **The burnt offering, its blood permits its flesh to** be
 **גְּמָ׳** אָמַר עוּלָּא: קוֹמֶץ פִּיגּוּל שֶׁהֶעֱלוֹ עַל גַּבֵּי הַמִּזְבֵּחַ – פָּקַע פִּיגּוּלוֹ מִמֶּנּוּ; אִם אֲחֵרִים מֵבִיא לִידֵי פִּיגּוּל, הוּא עַצְמוֹ לֹא כׇּל שֶׁכֵּן?! מַאי קָאָמַר? הָכִי קָאָמַר: אִם אֵינוֹ מִתְקַבֵּל, הֵיאַךְ מֵבִיא אֲחֵרִים לִידֵי פִּיגּוּל?
 
 
-**GEMARA:** **Ulla says:** With regard to **a handful** of a meal offering that is ***piggul* that was offered up on the altar, its *piggul*** status **has left it.** His reasoning is as follows: **If** this handful **brings other** items **to** a status of ***piggul*,** with regard to **itself** is it **not all the more so?** The Gemara asks: **What is** Ulla **saying?** This consideration does not explain why the status of *piggul* should leave the handful. The Gemara answers that **this** is what **he is saying: If** the handful **is not accepted,** i.e., if its sacrifice is disqualified, **how can it bring other** items **to** a status of ***piggul*?** A meal offering is considered *piggul* only if its handful is properly sacrificed.
+**GEMARA: Ulla says:** With regard to **a handful** of a meal offering that is ***piggul* that was offered up on the altar, its *piggul*** status **has left it.** His reasoning is as follows: **If** this handful **brings other** items **to** a status of ***piggul*,** with regard to **itself** is it **not all the more so?** The Gemara asks: **What is** Ulla **saying?** This consideration does not explain why the status of *piggul* should leave the handful. The Gemara answers that **this** is what **he is saying: If** the handful **is not accepted,** i.e., if its sacrifice is disqualified, **how can it bring other** items **to** a status of ***piggul*?** A meal offering is considered *piggul* only if its handful is properly sacrificed.
 
 
 ###### Zevachim 43a:6
@@ -16492,7 +16492,7 @@ Does one issue **a *halakha* for the messianic** period, when the Temple will be
 **גְּמָ׳** תָּנוּ רַבָּנַן: קׇדְשֵׁי גוֹיִם – לֹא נֶהֱנִין וְלֹא מוֹעֲלִין, וְאֵין חַיָּיבִין עֲלֵיהֶן מִשּׁוּם פִּיגּוּל, נוֹתָר וְטָמֵא,
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: With regard to **offerings** consecrated by **gentiles,** one **may not derive benefit** from them *ab initio*, **but** if one derived benefit from them, he is **not** liable after the fact for **misusing** consecrated property. **And one is not liable for** eating **them,** neither **due to** violation of the prohibition of ***piggul*** if the sacrificial rites were performed with the intent to eat the offering beyond its designated time, nor due to violation of the prohibition of ***notar*, nor** due to violation of the prohibition against eating the meat while **ritually impure.**
+**GEMARA: The Sages taught** in a *baraita*: With regard to **offerings** consecrated by **gentiles,** one **may not derive benefit** from them *ab initio*, **but** if one derived benefit from them, he is **not** liable after the fact for **misusing** consecrated property. **And one is not liable for** eating **them,** neither **due to** violation of the prohibition of ***piggul*** if the sacrificial rites were performed with the intent to eat the offering beyond its designated time, nor due to violation of the prohibition of ***notar*, nor** due to violation of the prohibition against eating the meat while **ritually impure.**
 
 
 ###### Zevachim 45a:4
@@ -16726,7 +16726,7 @@ But if he sprinkled the blood **intentionally,** the offering is **not accepted.
 **גְּמָ׳** תָּנוּ רַבָּנַן: יָכוֹל לֹא יְהוּ חַיָּיבִין מִשּׁוּם טוּמְאָה אֶלָּא עַל דָּבָר שֶׁיֵּשׁ לוֹ מַתִּירִין – בֵּין לְאָדָם בֵּין לְמִזְבֵּחַ?
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: It **might** have been thought that **one should be liable due to** violation of the prohibition against eating consecrated food while in a state of **ritual impurity only for an item that has permitting factors, either for** consumption by **a person or for** burning on **the altar.**
+**GEMARA: The Sages taught** in a *baraita*: It **might** have been thought that **one should be liable due to** violation of the prohibition against eating consecrated food while in a state of **ritual impurity only for an item that has permitting factors, either for** consumption by **a person or for** burning on **the altar.**
 
 
 ###### Zevachim 45b:8
@@ -17128,7 +17128,7 @@ The Gemara raises a difficulty: **But doesn’t the Master say** that the term: 
 **מַתְנִי׳** לְשֵׁם שִׁשָּׁה דְּבָרִים הַזֶּבַח נִזְבָּח: לְשֵׁם זֶבַח, לְשֵׁם זוֹבֵחַ, לְשֵׁם הַשֵּׁם, לְשֵׁם אִשִּׁים, לְשֵׁם רֵיחַ, לְשֵׁם נִיחוֹחַ. וְהַחַטָּאת וְהָאָשָׁם – לְשֵׁם חֵטְא.
 
 
-**MISHNA:** **The slaughtered offering is slaughtered for the sake of six matters,** and one must have all of these matters in mind: **For the sake of** the particular type of **offering** being sacrificed; **for the sake of the one who sacrifices** the offering; **for the sake of God; for the sake of** consumption by the **fires** of the altar; **for the sake of** the **aroma; for the sake of** the **pleasing** of God, i.e., in fulfillment of God’s will; **and,** in the cases of **a sin offering and a guilt offering, for the sake of** atonement for the **sin.**
+**MISHNA: The slaughtered offering is slaughtered for the sake of six matters,** and one must have all of these matters in mind: **For the sake of** the particular type of **offering** being sacrificed; **for the sake of the one who sacrifices** the offering; **for the sake of God; for the sake of** consumption by the **fires** of the altar; **for the sake of** the **aroma; for the sake of** the **pleasing** of God, i.e., in fulfillment of God’s will; **and,** in the cases of **a sin offering and a guilt offering, for the sake of** atonement for the **sin.**
 
 
 ###### Zevachim 46b:11
@@ -17150,7 +17150,7 @@ The Gemara raises a difficulty: **But doesn’t the Master say** that the term: 
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר רַב: ״עוֹלָה״ – לְשֵׁם עוֹלָה, לְאַפּוֹקֵי לְשֵׁם שְׁלָמִים דְּלָא. ״אִשִּׁים״ – לְשֵׁם אִשִּׁים, לְאַפּוֹקֵי כְּבָבָא דְּלָא.
 
 
-**GEMARA:** **Rav Yehuda says** that **Rav says** with regard to the verse: “A burnt offering, an offering made by fire, of a pleasing aroma to the Lord” (Leviticus 1:9), the term **“a burnt offering”** means that one must intend that it be **for the sake of a burnt offering, to the exclusion of** one who sacrifices a burnt offering **for the sake of a peace offering, which** one may **not** do. The mention of **fires,** i.e., the term “an offering made by fire,” teaches that the offering must be sacrificed **for the sake of** complete consumption by the **fires** of the altar, **to the exclusion of** one who intends that its portions should only be **roasted** on the fire, **as** one may **not** do so.
+**GEMARA: Rav Yehuda says** that **Rav says** with regard to the verse: “A burnt offering, an offering made by fire, of a pleasing aroma to the Lord” (Leviticus 1:9), the term **“a burnt offering”** means that one must intend that it be **for the sake of a burnt offering, to the exclusion of** one who sacrifices a burnt offering **for the sake of a peace offering, which** one may **not** do. The mention of **fires,** i.e., the term “an offering made by fire,” teaches that the offering must be sacrificed **for the sake of** complete consumption by the **fires** of the altar, **to the exclusion of** one who intends that its portions should only be **roasted** on the fire, **as** one may **not** do so.
 
 
 ###### Zevachim 46b:13
@@ -17348,7 +17348,7 @@ But **Rabbi Eliezer does not** necessarily **accept** as *halakha* the ruling **
 מַתְנִי׳ **אֵיזֶהוּ מְקוֹמָן** שֶׁל זְבָחִים? קׇדְשֵׁי קָדָשִׁים – שְׁחִיטָתָן בַּצָּפוֹן.
 
 
-**MISHNA:** **What is the location** of the slaughtering and consumption **of offerings?** The principle is that with regard to **offerings of the most sacred order, their slaughter** is **in the north** of the Temple courtyard.
+**MISHNA: What is the location** of the slaughtering and consumption **of offerings?** The principle is that with regard to **offerings of the most sacred order, their slaughter** is **in the north** of the Temple courtyard.
 
 
 ###### Zevachim 47a:13
@@ -19474,7 +19474,7 @@ The Gemara asks: **Is that to say** that **Rabbi Yoḥanan does not** agree with
 **גְּמָ׳** הֵיכִי עָבֵיד? רַבִּי יוֹחָנָן וְרַבִּי אֶלְעָזָר; חַד אָמַר: נוֹתֵן אַמָּה אֵילָךְ וְאַמָּה אֵילָךְ, וְחַד אָמַר: מְחַטֵּא וְיוֹרֵד כְּנֶגֶד חוּדּוֹ שֶׁל קֶרֶן.
 
 
-**GEMARA:** **How does** the priest **perform** the rite of sprinkling the blood on the corners of the altar? There is a dispute between **Rabbi Yoḥanan and Rabbi Elazar. One says** that the priest **places** the blood within **a cubit on this** side **or a cubit on that** side. He places the blood wherever he wants, provided that it is within one cubit of the corner of the altar. **And one says** that **he sprinkles** the blood **on the** outer **edge of** the **corner** of the altar, **and** it flows **down** on both sides of the altar.
+**GEMARA: How does** the priest **perform** the rite of sprinkling the blood on the corners of the altar? There is a dispute between **Rabbi Yoḥanan and Rabbi Elazar. One says** that the priest **places** the blood within **a cubit on this** side **or a cubit on that** side. He places the blood wherever he wants, provided that it is within one cubit of the corner of the altar. **And one says** that **he sprinkles** the blood **on the** outer **edge of** the **corner** of the altar, **and** it flows **down** on both sides of the altar.
 
 
 ###### Zevachim 53a:3
@@ -19631,7 +19631,7 @@ The Gemara clarifies: **Granted, according to the one who says** that the blood 
 **מַתְנִי'** הָעוֹלָה קׇדְשֵׁי קָדָשִׁים, שְׁחִיטָתָהּ בַּצָּפוֹן, וְקִיבּוּל דָּמָהּ בִּכְלֵי שָׁרֵת בַּצָּפוֹן, וְדָמָהּ טָעוּן שְׁתֵּי מַתָּנוֹת שֶׁהֵן אַרְבַּע, וּטְעוּנָה הֶפְשֵׁט וְנִיתּוּחַ, וְכָלִיל לָאִשִּׁים.
 
 
-**MISHNA:** **The burnt offering** is **an offering of the most sacred order. Its slaughter** is **in the north** of the Temple courtyard **and the collection of its blood in a service vessel** is **in the north, and its blood requires two placements that are four, and** it **requires flaying** of its carcass **and the cutting** of the sacrificial animal into pieces, **and** it is consumed **in its entirety,** with the exception of its hide, **by the fire** of the altar.
+**MISHNA: The burnt offering** is **an offering of the most sacred order. Its slaughter** is **in the north** of the Temple courtyard **and the collection of its blood in a service vessel** is **in the north, and its blood requires two placements that are four, and** it **requires flaying** of its carcass **and the cutting** of the sacrificial animal into pieces, **and** it is consumed **in its entirety,** with the exception of its hide, **by the fire** of the altar.
 
 
 ###### Zevachim 53b:3
@@ -19642,7 +19642,7 @@ The Gemara clarifies: **Granted, according to the one who says** that the blood 
 **גְּמָ׳** עוֹלָה מַאי טַעְמָא תָּנֵי לֵיהּ קׇדְשֵׁי קָדָשִׁים? מִשּׁוּם דְּלָא כְּתִיב בַּהּ ״(לַה׳) קׇדְשֵׁי קָדָשִׁים הִיא״.
 
 
-**GEMARA:** **What is the reason** that the *tanna* **taught** that **a burnt offering** is **an offering of the most sacred order,** when the mishna earlier (52b) did not mention that a sin offering is of the most sacred order? The Gemara answers: It is **because** in the Torah **it is not written** explicitly **with regard to** the burnt offering: **It is most sacred,** as it states concerning the sin offering and the guilt offering in a verse concerning a meal offering: “It shall not be baked with leaven. I have given it as their portion of My offerings made by fire; it is most sacred, as the sin offering, and as the guilt offering” (Leviticus 6:10). Consequently, the *tanna* explicitly states that a burnt offering is likewise of the most sacred order.
+**GEMARA: What is the reason** that the *tanna* **taught** that **a burnt offering** is **an offering of the most sacred order,** when the mishna earlier (52b) did not mention that a sin offering is of the most sacred order? The Gemara answers: It is **because** in the Torah **it is not written** explicitly **with regard to** the burnt offering: **It is most sacred,** as it states concerning the sin offering and the guilt offering in a verse concerning a meal offering: “It shall not be baked with leaven. I have given it as their portion of My offerings made by fire; it is most sacred, as the sin offering, and as the guilt offering” (Leviticus 6:10). Consequently, the *tanna* explicitly states that a burnt offering is likewise of the most sacred order.
 
 
 ###### Zevachim 53b:4
@@ -19970,7 +19970,7 @@ Concerning all of these, **their slaughter** is **in the north** of the Temple c
 **גְּמָ׳** מְנָא לַן דְּבָעֵי צָפוֹן? דְּתָנֵי רַבָּה בַּר רַב חָנָן קַמֵּיהּ דְּרָבָא: ״וַעֲשִׂיתֶם שְׂעִיר עִזִּים אֶחָד לְחַטָּאת״ – מָה חַטָּאת בַּצָּפוֹן, אַף שַׁלְמֵי צִבּוּר בַּצָּפוֹן.
 
 
-**GEMARA:** **From where do we** derive **that** the communal peace offerings, i.e., the two sheep brought on *Shavuot*, **require** slaughter in the **north** of the Temple courtyard? The Gemara answers: **As Rabba bar Rav Ḥanan taught before Rava:** The passage in the Torah discussing the offerings of *Shavuot* states: **“And you shall offer one he-goat for a sin offering,** and two male sheep in their first year for a sacrifice of peace offerings” (Leviticus 23:19). The peace offerings are juxtaposed with the sin offering. **Just as** the **sin offering** must be slaughtered **in the north** of the Temple courtyard, **so too, communal peace offerings** must be slaughtered **in the north** of the Temple courtyard.
+**GEMARA: From where do we** derive **that** the communal peace offerings, i.e., the two sheep brought on *Shavuot*, **require** slaughter in the **north** of the Temple courtyard? The Gemara answers: **As Rabba bar Rav Ḥanan taught before Rava:** The passage in the Torah discussing the offerings of *Shavuot* states: **“And you shall offer one he-goat for a sin offering,** and two male sheep in their first year for a sacrifice of peace offerings” (Leviticus 23:19). The peace offerings are juxtaposed with the sin offering. **Just as** the **sin offering** must be slaughtered **in the north** of the Temple courtyard, **so too, communal peace offerings** must be slaughtered **in the north** of the Temple courtyard.
 
 
 ###### Zevachim 55a:2
@@ -20058,7 +20058,7 @@ The Gemara offers another explanation: **And if you wish, say** that the foreleg
 **מַתְנִי'** הַתּוֹדָה וְאֵיל נָזִיר, קָדָשִׁים קַלִּים, שְׁחִיטָתָן בְּכׇל מָקוֹם בָּעֲזָרָה, וְדָמָן טָעוּן שְׁתֵּי מַתָּנוֹת שֶׁהֵן אַרְבַּע, וְנֶאֱכָלִין בְּכׇל הָעִיר, לְכׇל אָדָם, בְּכׇל מַאֲכָל, לְיוֹם וָלַיְלָה עַד חֲצוֹת. הַמּוּרָם מֵהֶם כְּיוֹצֵא בָּהֶן, אֶלָּא שֶׁהַמּוּרָם נֶאֱכָל לַכֹּהֲנִים, לִנְשֵׁיהֶם וְלִבְנֵיהֶם וּלְעַבְדֵיהֶם.
 
 
-**MISHNA:** **The thanks offering and nazirite’s ram** are **offerings of lesser sanctity. Their slaughter** is **anywhere in the** Temple **courtyard, and their blood requires two placements that are four, and they are eaten throughout the city** of Jerusalem, **by every person,** i.e., any ritually pure Jew, prepared **in any** manner of **food** preparation, **on** the **day** the offering was sacrificed **and** during the **night** that follows, **until midnight.** The status of the portion **that is separated from them** and given to the priests **is similar to theirs; but** the portion **that is separated is eaten by the priests, by their wives, and by their children, and by their slaves.**
+**MISHNA: The thanks offering and nazirite’s ram** are **offerings of lesser sanctity. Their slaughter** is **anywhere in the** Temple **courtyard, and their blood requires two placements that are four, and they are eaten throughout the city** of Jerusalem, **by every person,** i.e., any ritually pure Jew, prepared **in any** manner of **food** preparation, **on** the **day** the offering was sacrificed **and** during the **night** that follows, **until midnight.** The status of the portion **that is separated from them** and given to the priests **is similar to theirs; but** the portion **that is separated is eaten by the priests, by their wives, and by their children, and by their slaves.**
 
 
 ###### Zevachim 55a:10
@@ -20069,7 +20069,7 @@ The Gemara offers another explanation: **And if you wish, say** that the foreleg
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״אֶת חֲזֵה הַתְּנוּפָה וְאֵת שׁוֹק הַתְּרוּמָה תֹּאכְלוּ בְּמָקוֹם טָהוֹר״ – אָמַר רַבִּי נְחֶמְיָה: וְכִי רִאשׁוֹנִים בְּטוּמְאָה אֲכָלוּם?!
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: The verse states with regard to the priests: **“And the breast of waving and the thigh of heaving you shall eat in a pure place;** you, and your sons, and your daughters with you; for they are given as your due, and your sons’ due, out of the peace offerings of the children of Israel” (Leviticus 10:14). **Rabbi Neḥemya said: But did they eat** the **first** offerings, mentioned in the previous two verses, **in** a place of **impurity?** The previous verses make reference to the remainder of the meal offering, which also had to be eaten in a pure place.
+**GEMARA: The Sages taught** in a *baraita*: The verse states with regard to the priests: **“And the breast of waving and the thigh of heaving you shall eat in a pure place;** you, and your sons, and your daughters with you; for they are given as your due, and your sons’ due, out of the peace offerings of the children of Israel” (Leviticus 10:14). **Rabbi Neḥemya said: But did they eat** the **first** offerings, mentioned in the previous two verses, **in** a place of **impurity?** The previous verses make reference to the remainder of the meal offering, which also had to be eaten in a pure place.
 
 
 ###### Zevachim 55a:11
@@ -20146,7 +20146,7 @@ The Gemara asks: **If so, also** with regard to **removing it,** why not say tha
 **מַתְנִי׳** שְׁלָמִים – קָדָשִׁים קַלִּים – שְׁחִיטָתָן בְּכׇל מָקוֹם בָּעֲזָרָה, וְדָמָן טָעוּן שְׁתֵּי מַתָּנוֹת שֶׁהֵן אַרְבַּע, וְנֶאֱכָלִין בְּכׇל הָעִיר, לְכׇל אָדָם, בְּכׇל מַאֲכָל, לִשְׁנֵי יָמִים וְלַיְלָה אֶחָד; הַמּוּרָם מֵהֶם כַּיּוֹצֵא בָּהֶם, אֶלָּא שֶׁהַמּוּרָם נֶאֱכָל לַכֹּהֲנִים, לִנְשֵׁיהֶם, וְלִבְנֵיהֶם, וּלְעַבְדֵיהֶם.
 
 
-**MISHNA:** **Peace offerings** are **offerings of lesser sanctity. Their slaughter** is **anywhere in the** Temple **courtyard, and their blood requires two placements that are four, and they are eaten throughout the city** of Jerusalem, **by every person,** i.e., any ritually pure Jew, prepared **in any** manner of **food** preparation, **for two days and one night,** i.e., the day on which they are slaughtered, the following day, and the intervening night. The status of the portion **that is separated from them** and given to the priests **is similar to theirs; but** the portion **that is separated is eaten by the priests, by their wives, and by their children, and by their slaves.**
+**MISHNA: Peace offerings** are **offerings of lesser sanctity. Their slaughter** is **anywhere in the** Temple **courtyard, and their blood requires two placements that are four, and they are eaten throughout the city** of Jerusalem, **by every person,** i.e., any ritually pure Jew, prepared **in any** manner of **food** preparation, **for two days and one night,** i.e., the day on which they are slaughtered, the following day, and the intervening night. The status of the portion **that is separated from them** and given to the priests **is similar to theirs; but** the portion **that is separated is eaten by the priests, by their wives, and by their children, and by their slaves.**
 
 
 ###### Zevachim 55a:18
@@ -20157,7 +20157,7 @@ The Gemara asks: **If so, also** with regard to **removing it,** why not say tha
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״וּשְׁחָטוֹ פֶּתַח אֹהֶל מוֹעֵד״; ״וְשָׁחַט אֹתוֹ לִפְנֵי אֹהֶל מוֹעֵד״; ״וְשָׁחַט אוֹתוֹ לִפְנֵי אֹהֶל מוֹעֵד״ –
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: With regard to cattle peace offerings, the verse states: “And he shall lay his hand upon the head of his offering, **and slaughter it at the entrance of the Tent of Meeting”** (Leviticus 3:2). With regard to sheep peace offerings the verse states: “And he shall lay his hand upon the head of his offering, **and slaughter it before the Tent of Meeting”** (Leviticus 3:8). With regard to goat peace offerings the verse states: “And he shall lay his hand upon the head of it, **and slaughter it before the Tent of Meeting”** (Leviticus 3:13).
+**GEMARA: The Sages taught** in a *baraita*: With regard to cattle peace offerings, the verse states: “And he shall lay his hand upon the head of his offering, **and slaughter it at the entrance of the Tent of Meeting”** (Leviticus 3:2). With regard to sheep peace offerings the verse states: “And he shall lay his hand upon the head of his offering, **and slaughter it before the Tent of Meeting”** (Leviticus 3:8). With regard to goat peace offerings the verse states: “And he shall lay his hand upon the head of it, **and slaughter it before the Tent of Meeting”** (Leviticus 3:13).
 
 
 ###### Zevachim 55a:19
@@ -20584,7 +20584,7 @@ To counter this logic, **the verse states:** “And if any remains of the flesh 
 **מַתְנִי׳** הַבְּכוֹר וְהַמַּעֲשֵׂר וְהַפֶּסַח – קָדָשִׁים קַלִּים – שְׁחִיטָתָן בְּכׇל מָקוֹם בָּעֲזָרָה; וְדָמָן טָעוּן מַתָּנָה אֶחָת, וּבִלְבַד שֶׁיִּתֵּן כְּנֶגֶד הַיְסוֹד.
 
 
-**MISHNA:** **The firstborn** offering, **the** animal **tithe** offering, **and the Paschal offering are offerings of lesser sanctity. Their slaughter is anywhere in the** Temple **courtyard, and their blood requires one placement, provided that** the priest **places it** so that the blood goes **on the base** of the altar.
+**MISHNA: The firstborn** offering, **the** animal **tithe** offering, **and the Paschal offering are offerings of lesser sanctity. Their slaughter is anywhere in the** Temple **courtyard, and their blood requires one placement, provided that** the priest **places it** so that the blood goes **on the base** of the altar.
 
 
 ###### Zevachim 56b:11
@@ -20606,7 +20606,7 @@ The *halakha* **differs with regard to their consumption. The firstborn** offeri
 **גְּמָ׳** מַאן תַּנָּא? אָמַר רַב חִסְדָּא: רַבִּי יוֹסֵי הַגְּלִילִי הִיא. דְּתַנְיָא, רַבִּי יוֹסֵי הַגְּלִילִי אוֹמֵר: ״חֶלְבּוֹ״ לֹא נֶאֱמַר אֶלָּא ״חֶלְבָּם״; ״דָּמוֹ״ לֹא נֶאֱמַר אֶלָּא ״דָּמָם״; לִימֵּד עַל בְּכוֹר וּמַעֲשֵׂר וּפֶסַח, שֶׁטְּעוּנִין מַתַּן דָּמִים וְאֵימוּרִין לְגַבֵּי מִזְבֵּחַ.
 
 
-**GEMARA:** **Who** is the *tanna* who **taught** that the blood of these offerings is placed, not poured, so that it goes on the base of the altar? **Rav Ḥisda says** that **it is Rabbi Yosei HaGelili, as it is taught** in a *baraita*: **Rabbi Yosei HaGelili says:** The verse states: “But the firstborn of an ox, or the firstborn of a sheep, or the firstborn of a goat, you shall not redeem; they are sacred; you shall sprinkle their blood upon the altar and you shall burn their fat for an offering made by fire, for a pleasing aroma to the Lord” (Numbers 18:17). **It is not stated: Its fat, but** rather: **“Their fat.”** Similarly, **it is not stated: Its blood, but** rather: **“Their blood.”** This **teaches with regard to a firstborn** offering, which is mentioned explicitly in the verse, **and** an animal **tithe** offering, **and a Paschal offering,** which are similar in their sanctity to a firstborn offering, **that they** all **require placement of their blood and** the burning of their **sacrificial portions on the altar.**
+**GEMARA: Who** is the *tanna* who **taught** that the blood of these offerings is placed, not poured, so that it goes on the base of the altar? **Rav Ḥisda says** that **it is Rabbi Yosei HaGelili, as it is taught** in a *baraita*: **Rabbi Yosei HaGelili says:** The verse states: “But the firstborn of an ox, or the firstborn of a sheep, or the firstborn of a goat, you shall not redeem; they are sacred; you shall sprinkle their blood upon the altar and you shall burn their fat for an offering made by fire, for a pleasing aroma to the Lord” (Numbers 18:17). **It is not stated: Its fat, but** rather: **“Their fat.”** Similarly, **it is not stated: Its blood, but** rather: **“Their blood.”** This **teaches with regard to a firstborn** offering, which is mentioned explicitly in the verse, **and** an animal **tithe** offering, **and a Paschal offering,** which are similar in their sanctity to a firstborn offering, **that they** all **require placement of their blood and** the burning of their **sacrificial portions on the altar.**
 
 
 ###### Zevachim 56b:13
@@ -21008,7 +21008,7 @@ The Gemara asks: **If so, why** must **the verse state: “On that night,”** w
 **גְּמָ׳** אָמַר רַב אַסִּי אָמַר רַבִּי יוֹחָנָן: אוֹמֵר הָיָה ר׳ יוֹסֵי, כּוּלֵּיהּ מִזְבֵּחַ בְּצָפוֹן קָאֵי. וּמַאי ״כְּאִילּוּ״? מַהוּ דְּתֵימָא בָּעֵינַן ״עַל יָרֵךְ״ – וְלֵיכָּא; קָא מַשְׁמַע לַן.
 
 
-**GEMARA:** **Rav Asi says** that **Rabbi Yoḥanan says: Rabbi Yosei used to say: The entire altar stands in the north** section of the Temple courtyard. The Gemara asks: **And what** is the meaning of Rabbi Yosei’s statement that if one slaughtered offerings of the most sacred order atop the altar it is **as though** they were slaughtered in the north, which indicates that they were not actually slaughtered in the north? The Gemara answers: Rabbi Yosei said this **lest you say** that **we require** that the offering be slaughtered **“on the side** of the altar northward” (Leviticus 1:11), i.e., on the ground beside the altar, **and** that requirement **is not** fulfilled when it is slaughtered on top of the altar. Therefore, Rabbi Yosei **teaches us** that the offering is still valid.
+**GEMARA: Rav Asi says** that **Rabbi Yoḥanan says: Rabbi Yosei used to say: The entire altar stands in the north** section of the Temple courtyard. The Gemara asks: **And what** is the meaning of Rabbi Yosei’s statement that if one slaughtered offerings of the most sacred order atop the altar it is **as though** they were slaughtered in the north, which indicates that they were not actually slaughtered in the north? The Gemara answers: Rabbi Yosei said this **lest you say** that **we require** that the offering be slaughtered **“on the side** of the altar northward” (Leviticus 1:11), i.e., on the ground beside the altar, **and** that requirement **is not** fulfilled when it is slaughtered on top of the altar. Therefore, Rabbi Yosei **teaches us** that the offering is still valid.
 
 
 ###### Zevachim 58a:3
@@ -22490,7 +22490,7 @@ The Gemara continues: **And it was necessary** for the verse **to write: “Roun
 **מַתְנִי׳** מְנָחוֹת הָיוּ נִקְמָצוֹת בְּכׇל מָקוֹם בָּעֲזָרָה, וְנֶאֱכָלוֹת לִפְנִים מִן הַקְּלָעִים – לְזִכְרֵי כְהוּנָּה, בְּכׇל מַאֲכָל, לְיוֹם וָלַיְלָה עַד חֲצוֹת.
 
 
-**MISHNA:** **Handfuls were removed from the meal offerings in any place in the** Temple **courtyard and were consumed within** the area enclosed by **the curtains by males of the priesthood,** prepared **in any** form of **food** preparation that he chooses, e.g., roasted or boiled, **for** one **day and night, until midnight.**
+**MISHNA: Handfuls were removed from the meal offerings in any place in the** Temple **courtyard and were consumed within** the area enclosed by **the curtains by males of the priesthood,** prepared **in any** form of **food** preparation that he chooses, e.g., roasted or boiled, **for** one **day and night, until midnight.**
 
 
 ###### Zevachim 63a:3
@@ -22501,7 +22501,7 @@ The Gemara continues: **And it was necessary** for the verse **to write: “Roun
 **גְּמָ׳** אָמַר רַבִּי אֶלְעָזָר: מִנְחָה שֶׁנִּקְמְצָה בַּהֵיכָל – כְּשֵׁירָה, שֶׁכֵּן מָצִינוּ בְּסִילּוּק בָּזִיכִין.
 
 
-**GEMARA:** **Rabbi Elazar says: A meal offering that had its handful removed in the Sanctuary** is **valid, as we found with regard to** the **removal of** the two **bowls** of frankincense that were placed beside the shewbread on the Table, which was located in the Sanctuary. On Shabbat, these bowls of frankincense were removed and burned on the altar, which allowed the shewbread to be eaten. Removal of the bowls of frankincense paralleled the process of removing a handful from a meal offering; just as the removal of the bowls took place in the Sanctuary, so could the removal of a handful of the meal offering be done in the Sanctuary.
+**GEMARA: Rabbi Elazar says: A meal offering that had its handful removed in the Sanctuary** is **valid, as we found with regard to** the **removal of** the two **bowls** of frankincense that were placed beside the shewbread on the Table, which was located in the Sanctuary. On Shabbat, these bowls of frankincense were removed and burned on the altar, which allowed the shewbread to be eaten. Removal of the bowls of frankincense paralleled the process of removing a handful from a meal offering; just as the removal of the bowls took place in the Sanctuary, so could the removal of a handful of the meal offering be done in the Sanctuary.
 
 
 ###### Zevachim 63a:4
@@ -22994,7 +22994,7 @@ The Gemara objects: **But let** the *baraita* be consistent and **teach** both *
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״וְהִזָּה מִדַּם הַחַטָּאת״ – מִגּוּף הַחַטָּאת. הָא כֵּיצַד? אוֹחֵז בָּרֹאשׁ וּבַגּוּף, וּמַזֶּה עַל קִיר הַמִּזְבֵּחַ; וְלֹא עַל קִיר הַכֶּבֶשׁ, וְלֹא עַל קִיר הֵיכָל, וְלֹא עַל קִיר אוּלָם. וְאֵיזֶה? זֶה קִיר הַתַּחְתּוֹן.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: The verse states with regard to the bird sin offering: **“And he shall sprinkle of the blood of the sin offering** upon the side of the altar” (Leviticus 5:9). This teaches that the blood is sprinkled directly **from the body of the sin offering,** not with the priest’s finger or from a vessel. **How so?** The priest **holds the head and the body and sprinkles** its blood **on the wall of the altar. And** he does **not** sprinkle it **on the wall of the ramp, and not on the wall of** the **Sanctuary, and not on the wall of** the **Entrance Hall. And which** is this wall of the altar that the blood is sprinkled on? **This is the lower wall,** below the red line.
+**GEMARA: The Sages taught** in a *baraita*: The verse states with regard to the bird sin offering: **“And he shall sprinkle of the blood of the sin offering** upon the side of the altar” (Leviticus 5:9). This teaches that the blood is sprinkled directly **from the body of the sin offering,** not with the priest’s finger or from a vessel. **How so?** The priest **holds the head and the body and sprinkles** its blood **on the wall of the altar. And** he does **not** sprinkle it **on the wall of the ramp, and not on the wall of** the **Sanctuary, and not on the wall of** the **Entrance Hall. And which** is this wall of the altar that the blood is sprinkled on? **This is the lower wall,** below the red line.
 
 
 ###### Zevachim 64b:7
@@ -23195,7 +23195,7 @@ If his intent was **to eat half an olive-bulk and to burn half an olive-bulk** n
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״וְהִקְרִיבוֹ״ – מָה תַּלְמוּד לוֹמַר?
 
 
-**GEMARA:** **The Sages taught** a *baraita* with regard to the verse pertaining to a bird burnt offering: “And the priest shall bring it to the altar, and pinch off its head, and make it smoke on the altar” (Leviticus 1:15). **What** is the meaning when **the verse states: And** the priest **shall bring it** to the altar? Since the previous verse states that “he shall bring his offering,” this verse should have started with the phrase “And he shall pinch off its head.”
+**GEMARA: The Sages taught** a *baraita* with regard to the verse pertaining to a bird burnt offering: “And the priest shall bring it to the altar, and pinch off its head, and make it smoke on the altar” (Leviticus 1:15). **What** is the meaning when **the verse states: And** the priest **shall bring it** to the altar? Since the previous verse states that “he shall bring his offering,” this verse should have started with the phrase “And he shall pinch off its head.”
 
 
 ###### Zevachim 65a:6
@@ -23740,7 +23740,7 @@ The Gemara answers: **Indeed, the first clause and the last clause** are referri
 **מַתְנִי׳** וְכוּלָּן אֵין מְטַמְּאִין בְּבֵית הַבְּלִיעָה, וּמוֹעֲלִים בָּהֶן; חוּץ מֵחַטַּאת הָעוֹף שֶׁעֲשָׂאָהּ לְמַטָּה כְּמַעֲשֵׂה חַטָּאת לְשֵׁם חַטָּאת.
 
 
-**MISHNA:** **And all of** the offerings enumerated in the previous mishna, even those that are disqualified and may not be eaten or sacrificed, still differ from carcasses of unslaughtered kosher birds in that they **do not render** one who swallows their meat **ritually impure** when the meat is **in the throat.** This is because the pinching of the napes of bird offerings, like the slaughter of animals, prevents them from assuming the status of a carcass. **But** nevertheless, since they are forbidden to the priests, one who derives benefit from any of **them** is liable for **misusing** consecrated property. This is the *halakha* in all cases **except for the bird sin offering that one sacrificed below** the red line **according to the procedure of** the **sin offering** and **for the sake of a sin offering.** Since it was sacrificed properly and it is permitted for priests to partake of a fit sin offering, there is no liability for misuse of consecrated property.
+**MISHNA: And all of** the offerings enumerated in the previous mishna, even those that are disqualified and may not be eaten or sacrificed, still differ from carcasses of unslaughtered kosher birds in that they **do not render** one who swallows their meat **ritually impure** when the meat is **in the throat.** This is because the pinching of the napes of bird offerings, like the slaughter of animals, prevents them from assuming the status of a carcass. **But** nevertheless, since they are forbidden to the priests, one who derives benefit from any of **them** is liable for **misusing** consecrated property. This is the *halakha* in all cases **except for the bird sin offering that one sacrificed below** the red line **according to the procedure of** the **sin offering** and **for the sake of a sin offering.** Since it was sacrificed properly and it is permitted for priests to partake of a fit sin offering, there is no liability for misuse of consecrated property.
 
 
 ###### Zevachim 66b:14
@@ -24214,7 +24214,7 @@ or if he pinched **doves whose time** of fitness for sacrifice **has not** yet *
 **גְּמָ׳** אָמַר רַב: שְׂמֹאל וְלַיְלָה – אֵין מְטַמְּאִין בְּבֵית הַבְּלִיעָה, זָר וְסַכִּין – מְטַמְּאִין בְּבֵית הַבְּלִיעָה.
 
 
-**GEMARA:** **Rav says:** Pinching with the thumbnail of the **left** hand **and** pinching at **night do not** cause the offering’s meat to **render** one who swallows it **ritually impure** when it is **in the throat** as would the carcass of an unslaughtered bird; but pinching by **a non-priest and** pinching, i.e., cutting from the nape of the neck, with **a knife** rather than the fingernail do cause the meat to **render** one **ritually impure** when it is **in the throat.**
+**GEMARA: Rav says:** Pinching with the thumbnail of the **left** hand **and** pinching at **night do not** cause the offering’s meat to **render** one who swallows it **ritually impure** when it is **in the throat** as would the carcass of an unslaughtered bird; but pinching by **a non-priest and** pinching, i.e., cutting from the nape of the neck, with **a knife** rather than the fingernail do cause the meat to **render** one **ritually impure** when it is **in the throat.**
 
 
 ###### Zevachim 68b:4
@@ -25213,7 +25213,7 @@ The Gemara asks: If the *baraita* is referring only to a heifer that died before
 מַתְנִי׳ **כׇּל הַזְּבָחִים שֶׁנִּתְעָרְבוּ** בְּחַטָּאוֹת הַמֵּתוֹת אוֹ בְּשׁוֹר הַנִּסְקָל, אֲפִילּוּ אַחַת בְּרִיבּוֹא – יָמוּתוּ כּוּלָּן. נִתְעָרְבוּ בְּשׁוֹר שֶׁנֶּעֶבְדָה בּוֹ עֲבֵירָה, אוֹ
 
 
-**MISHNA:** **All the offerings that were intermingled with** animals from which deriving benefit is forbidden, e.g., **sin offerings** left to **die, or with an ox that** was sentenced to be **stoned, even** if the ratio is **one in ten thousand,** deriving benefit from them all is prohibited and **they all must die.** If the offerings **were intermingled with** animals whose sacrifice is forbidden but deriving benefit from them is not, the *halakha* is different. Examples of this are **an ox with which a transgression was performed,** which disqualifies it from being sacrificed as an offering, **or**
+**MISHNA: All the offerings that were intermingled with** animals from which deriving benefit is forbidden, e.g., **sin offerings** left to **die, or with an ox that** was sentenced to be **stoned, even** if the ratio is **one in ten thousand,** deriving benefit from them all is prohibited and **they all must die.** If the offerings **were intermingled with** animals whose sacrifice is forbidden but deriving benefit from them is not, the *halakha* is different. Examples of this are **an ox with which a transgression was performed,** which disqualifies it from being sacrificed as an offering, **or**
 
 
 
@@ -26671,7 +26671,7 @@ Rav Reḥumi continued: Since this option was not suggested, one can **learn fro
 **גְּמָ׳** מַאי טַעְמָא דְּרַבִּי אֱלִיעֶזֶר? אָמַר קְרָא: ״וְאֶל הַמִּזְבֵּחַ לֹא יַעֲלוּ לְרֵיחַ נִיחֹחַ״ – לְרֵיחַ נִיחוֹחַ אִי אַתָּה מַעֲלֶה, אֲבָל אַתָּה מַעֲלֶה לְשֵׁם עֵצִים.
 
 
-**GEMARA:** **What is the reason of Rabbi Eliezer** for deeming it permitted to burn the limbs of the sin offering on the altar as wood? The Gemara explains: **The verse states:** “No meal offering that you shall bring to the Lord shall be made with leaven; for you shall make no leaven, nor any honey, smoke as an offering made by fire to the Lord. As an offering of first fruits you may bring them to the Lord; **but they shall not come up for a pleasing aroma on the altar”** (Leviticus 2:11–12). This indicates that **you may not offer up** leaven and honey **as a pleasing aroma,** i.e., as an offering. **But you may offer up** leaven and honey and other substances that are prohibited to be sacrificed upon the altar, such as the limbs of a sin offering, **for the sake of wood.**
+**GEMARA: What is the reason of Rabbi Eliezer** for deeming it permitted to burn the limbs of the sin offering on the altar as wood? The Gemara explains: **The verse states:** “No meal offering that you shall bring to the Lord shall be made with leaven; for you shall make no leaven, nor any honey, smoke as an offering made by fire to the Lord. As an offering of first fruits you may bring them to the Lord; **but they shall not come up for a pleasing aroma on the altar”** (Leviticus 2:11–12). This indicates that **you may not offer up** leaven and honey **as a pleasing aroma,** i.e., as an offering. **But you may offer up** leaven and honey and other substances that are prohibited to be sacrificed upon the altar, such as the limbs of a sin offering, **for the sake of wood.**
 
 
 ###### Zevachim 77a:9
@@ -26828,7 +26828,7 @@ The Gemara asks: **And the Rabbis,** how do they respond to this claim of Rabbi 
 **גְּמָ׳** אָמַר רַבִּי אֶלְעָזָר: לֹא הִכְשִׁיר רַבִּי אֱלִיעֶזֶר אֶלָּא שְׁנַיִם שְׁנַיִם, אֲבָל אֶחָד אֶחָד – לֹא. מֵתִיב רַבִּי יִרְמְיָה, וַחֲכָמִים אוֹמְרִים: אֲפִילּוּ קָרְבוּ כּוּלָּן חוּץ מֵאֶחָד מֵהֶן – יֵצֵא לְבֵית הַשְּׂרֵיפָה!
 
 
-**GEMARA:** **Rabbi Elazar says: Rabbi Eliezer permitted** the sacrificing of all the heads **only** if they were sacrificed **two** by **two,** as at least one of each pair is certainly permitted; **but** he did **not** permit them to be sacrificed **one** by **one,** in case the priest may be sacrificing the prohibited head by itself. **Rabbi Yirmeya raises an objection** from the mishna, which states: **And the Rabbis say: Even** if **all** the limbs **were sacrificed except for one of them,** all the limbs **must go out to the place of burning** in the Temple courtyard. This indicates that even in this situation, where only one of the limbs remains, the dispute between Rabbi Eliezer and the Rabbis still applies, which means that Rabbi Eliezer permits it to be sacrificed despite the fact that it is only one limb.
+**GEMARA: Rabbi Elazar says: Rabbi Eliezer permitted** the sacrificing of all the heads **only** if they were sacrificed **two** by **two,** as at least one of each pair is certainly permitted; **but** he did **not** permit them to be sacrificed **one** by **one,** in case the priest may be sacrificing the prohibited head by itself. **Rabbi Yirmeya raises an objection** from the mishna, which states: **And the Rabbis say: Even** if **all** the limbs **were sacrificed except for one of them,** all the limbs **must go out to the place of burning** in the Temple courtyard. This indicates that even in this situation, where only one of the limbs remains, the dispute between Rabbi Eliezer and the Rabbis still applies, which means that Rabbi Eliezer permits it to be sacrificed despite the fact that it is only one limb.
 
 
 ###### Zevachim 77b:9
@@ -28811,7 +28811,7 @@ Accordingly, it may **enter your mind to say** that **since the Master says** th
 **מַתְנִי׳** אֵלּוּ אִם עָלוּ לֹא יֵרְדוּ: הַלָּן, וְהַיּוֹצֵא, וְהַטָּמֵא, וְשֶׁנִּשְׁחַט חוּץ לִזְמַנּוֹ וְחוּץ לִמְקוֹמוֹ, וְשֶׁקִּבְּלוּ פְּסוּלִין וְזָרְקוּ אֶת דָּמוֹ.
 
 
-**MISHNA:** **These** are the items that even if they were disqualified, **if they ascended** the altar **they shall not descend:** Blood, sacrificial portions, or limbs of a burnt offering, any of **which were left overnight** off the altar, **or that emerge** from the Temple courtyard, **or that** become **ritually impure, or** that came from an animal **that was slaughtered** with the intent to sacrifice it **beyond its** designated **time or outside its** designated **area, or** an offering **that** people **unfit** to perform the Temple service **collected and** then **sprinkled its blood.**
+**MISHNA: These** are the items that even if they were disqualified, **if they ascended** the altar **they shall not descend:** Blood, sacrificial portions, or limbs of a burnt offering, any of **which were left overnight** off the altar, **or that emerge** from the Temple courtyard, **or that** become **ritually impure, or** that came from an animal **that was slaughtered** with the intent to sacrifice it **beyond its** designated **time or outside its** designated **area, or** an offering **that** people **unfit** to perform the Temple service **collected and** then **sprinkled its blood.**
 
 
 ###### Zevachim 84a:7
@@ -28855,7 +28855,7 @@ Concerning those animals that, if they ascended, do not descend, **just as if th
 **גְּמָ׳** תַּנְיָא, רַבִּי יְהוּדָה אוֹמֵר: ״זֹאת״, ״הִיא״, ״הָעֹלָה״ – הֲרֵי אֵלּוּ שְׁלֹשָׁה מִיעוּטִין; פְּרָט לְשֶׁנִּשְׁחֲטָה בַּלַּיְלָה, וְשֶׁנִּשְׁפַּךְ דָּמָהּ, וְשֶׁיָּצָא דָּמָהּ חוּץ לַקְּלָעִים – שֶׁאִם עָלְתָה, תֵּרֵד.
 
 
-**GEMARA:** **It is taught** in a *baraita* that **Rabbi Yehuda says:** The verse from which is derived the *halakha* that items that ascended upon the altar shall not descend, states: **“This** is the law of the burnt offering: **It is the burnt offering** on the pyre upon the altar” (Leviticus 6:2). **These are three** terms of **exclusion** used in the verse: “This,” “it,” and “the,” from which it is derived that three instances are **excluded** from this *halakha*: A sacrificial animal **that was slaughtered at night, and** one **whose blood was spilled, and** one **whose blood emerged outside the curtains,** i.e., outside the Temple courtyard. With regard to these cases, the *halakha* is **that if** one of them **ascended** upon the altar **it shall descend.**
+**GEMARA: It is taught** in a *baraita* that **Rabbi Yehuda says:** The verse from which is derived the *halakha* that items that ascended upon the altar shall not descend, states: **“This** is the law of the burnt offering: **It is the burnt offering** on the pyre upon the altar” (Leviticus 6:2). **These are three** terms of **exclusion** used in the verse: “This,” “it,” and “the,” from which it is derived that three instances are **excluded** from this *halakha*: A sacrificial animal **that was slaughtered at night, and** one **whose blood was spilled, and** one **whose blood emerged outside the curtains,** i.e., outside the Temple courtyard. With regard to these cases, the *halakha* is **that if** one of them **ascended** upon the altar **it shall descend.**
 
 
 ###### Zevachim 84a:11
@@ -29381,7 +29381,7 @@ The Gemara elaborates: According to **the one who teaches** Ulla’s statement, 
 **מַתְנִי׳** וְאֵלּוּ אִם עָלוּ יֵרְדוּ: בְּשַׂר קׇדְשֵׁי קָדָשִׁים, וּבְשַׂר קָדָשִׁים קַלִּים, וּמוֹתַר הָעוֹמֶר, וּשְׁתֵּי הַלֶּחֶם, וְלֶחֶם הַפָּנִים, וּשְׁיָרֵי מְנָחוֹת, וְהַקְּטוֹרֶת.
 
 
-**MISHNA:** **And these** are the items that **if they ascended** upon the altar **they descend,** because they are completely unfit for the altar: **The meat of offerings of the most sacred order,** i.e., a guilt offering and a sin offering, the meat of which is eaten by priests; **and the meat of offerings of lesser sanctity,** which is eaten by the owners; **and the surplus of the *omer*** meal offering brought on the second day of Passover after the handful was removed and burned on the altar; **and the two loaves** meal offering brought on the festival of *Shavuot*; **and the shewbread; and the remainder of the meal offerings** after the handful was removed, which are all eaten by the priests; **and the incense** that ascended upon the external altar and not the golden altar where it should be burned.
+**MISHNA: And these** are the items that **if they ascended** upon the altar **they descend,** because they are completely unfit for the altar: **The meat of offerings of the most sacred order,** i.e., a guilt offering and a sin offering, the meat of which is eaten by priests; **and the meat of offerings of lesser sanctity,** which is eaten by the owners; **and the surplus of the *omer*** meal offering brought on the second day of Passover after the handful was removed and burned on the altar; **and the two loaves** meal offering brought on the festival of *Shavuot*; **and the shewbread; and the remainder of the meal offerings** after the handful was removed, which are all eaten by the priests; **and the incense** that ascended upon the external altar and not the golden altar where it should be burned.
 
 
 ###### Zevachim 85b:16
@@ -29403,7 +29403,7 @@ With regard to **the wool that is on the heads of the sheep** brought as burnt o
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״וְהִקְטִיר הַכֹּהֵן אֶת הַכֹּל הַמִּזְבֵּחָה״ – לְרַבּוֹת הַעֲצָמוֹת וְהַגִּידִים וְהַקְּרָנַיִם וְהַטְּלָפַיִם. יָכוֹל אֲפִילּוּ פֵּרְשׁוּ? תַּלְמוּד לוֹמַר: ״וְעָשִׂיתָ עֹלֹתֶיךָ הַבָּשָׂר וְהַדָּם״.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **“And the priest shall make the whole smoke on the altar”** (Leviticus 1:9). The term “the whole” serves **to include the bones and the tendons and the horns and the hooves** among those items that are sacrificed on the altar. One **might** have thought that **even** if **they separated** from the flesh of the burnt offering they are sacrificed upon the altar. Therefore, **the verse states: “And you shall offer your burnt offerings, the flesh and the blood”** (Deuteronomy 12:27), indicating that only those items and anything attached to them are sacrificed upon the altar.
+**GEMARA: The Sages taught** in a *baraita*: **“And the priest shall make the whole smoke on the altar”** (Leviticus 1:9). The term “the whole” serves **to include the bones and the tendons and the horns and the hooves** among those items that are sacrificed on the altar. One **might** have thought that **even** if **they separated** from the flesh of the burnt offering they are sacrificed upon the altar. Therefore, **the verse states: “And you shall offer your burnt offerings, the flesh and the blood”** (Deuteronomy 12:27), indicating that only those items and anything attached to them are sacrificed upon the altar.
 
 
 ###### Zevachim 85b:18
@@ -29560,7 +29560,7 @@ The Gemara answers: **Say** that the *baraita* meant the following: **But** conc
 **מַתְנִי׳** וְכוּלָּן שֶׁפָּקְעוּ מֵעַל גַּבֵּי הַמִּזְבֵּחַ – לֹא יַחְזִיר, וְכֵן גַּחֶלֶת שֶׁפָּקְעָה מֵעַל גַּבֵּי הַמִּזְבֵּחַ – לֹא יַחֲזִיר. אֵיבָרִים שֶׁפָּקְעוּ מֵעַל גַּבֵּי הַמִּזְבֵּחַ קוֹדֶם חֲצוֹת – יַחְזִיר, וּמוֹעֲלִין בָּהֶן; לְאַחַר חֲצוֹת – לֹא יַחְזִיר, וְאֵין מוֹעֲלִין בָּהֶם.
 
 
-**MISHNA:** **And all of** those disqualified offerings with regard to which it was taught (84a) that if they ascended they do not descend, in a case **where they were dislodged from upon the altar,** the priest **does not restore** them to the altar. **And likewise,** with regard to **an ember that was dislodged from upon the altar,** the priest **does not restore** it to the altar. As for **limbs** of a fit burnt offering **that were dislodged from upon the altar,** if they were dislodged **before midnight,** the priest **should restore** them to the altar **and** one is liable for **misusing them.** But if they were dislodged **after midnight,** the priest **does not restore them and** one is **not** liable for **misusing them,** as one is not liable for misuse of consecrated property after it has fulfilled the purpose for which it was designated.
+**MISHNA: And all of** those disqualified offerings with regard to which it was taught (84a) that if they ascended they do not descend, in a case **where they were dislodged from upon the altar,** the priest **does not restore** them to the altar. **And likewise,** with regard to **an ember that was dislodged from upon the altar,** the priest **does not restore** it to the altar. As for **limbs** of a fit burnt offering **that were dislodged from upon the altar,** if they were dislodged **before midnight,** the priest **should restore** them to the altar **and** one is liable for **misusing them.** But if they were dislodged **after midnight,** the priest **does not restore them and** one is **not** liable for **misusing them,** as one is not liable for misuse of consecrated property after it has fulfilled the purpose for which it was designated.
 
 
 ###### Zevachim 86a:14
@@ -30301,7 +30301,7 @@ The Gemara answers: With regard to bloodshed, it is **not difficult,** as **this
 מַתְנִי׳ **כׇּל הַתָּדִיר** מֵחֲבֵירוֹ – קוֹדֵם אֶת חֲבֵירוֹ. הַתְּמִידִין קוֹדְמִין לְמוּסָפִין. מוּסְפֵי שַׁבָּת קוֹדְמִין לְמוּסְפֵי רֹאשׁ חֹדֶשׁ. מוּסְפֵי רֹאשׁ חֹדֶשׁ קוֹדְמִין לְמוּסְפֵי רֹאשׁ הַשָּׁנָה, שֶׁנֶּאֱמַר: ״מִלְּבַד עֹלַת הַבֹּקֶר אֲשֶׁר לְעֹלַת הַתָּמִיד תַּעֲשׂוּ אֶת אֵלֶּה״.
 
 
-**MISHNA:** **Any** offering **that is** more **frequent than another precedes the other** offering. Therefore, **the daily offerings precede the additional offerings,** which are sacrificed only on certain days. When Shabbat and the New Moon coincide, the **additional Shabbat offerings precede** the **additional New Moon offerings.** Likewise, the **additional New Moon offerings precede** the **additional New Year offerings.** The mishna cites the source for the principle that the frequent precedes the less frequent: **As it is stated** with regard to the additional offerings of the first day of Passover: **“Besides the burnt offering of the morning, which is for a daily burnt offering, you shall offer these”** (Numbers 28:23). The verse indicates that the daily offering is sacrificed first, and then the additional offerings are sacrificed.
+**MISHNA: Any** offering **that is** more **frequent than another precedes the other** offering. Therefore, **the daily offerings precede the additional offerings,** which are sacrificed only on certain days. When Shabbat and the New Moon coincide, the **additional Shabbat offerings precede** the **additional New Moon offerings.** Likewise, the **additional New Moon offerings precede** the **additional New Year offerings.** The mishna cites the source for the principle that the frequent precedes the less frequent: **As it is stated** with regard to the additional offerings of the first day of Passover: **“Besides the burnt offering of the morning, which is for a daily burnt offering, you shall offer these”** (Numbers 28:23). The verse indicates that the daily offering is sacrificed first, and then the additional offerings are sacrificed.
 
 
 ###### Zevachim 89a:2
@@ -30378,7 +30378,7 @@ The Gemara challenges: **And still,** one can **say** that **these** specific of
 **מַתְנִי׳** כׇּל הַמְקוּדָּשׁ מֵחֲבֵירוֹ – קוֹדֵם אֶת חֲבֵירוֹ. דַּם הַחַטָּאת קוֹדֵם לְדַם הָעוֹלָה, מִפְּנֵי שֶׁהוּא מְרַצֶּה. אֵיבְרֵי עוֹלָה קוֹדְמִין לְאֵימוּרֵי חַטָּאת, מִפְּנֵי שֶׁהוּא כָּלִיל לָאִישִּׁים.
 
 
-**MISHNA:** **Any** offering **that is** more **sacred than another precedes the other** offering. The mishna elaborates: If there is blood of a sin offering and blood of a burnt offering to be presented, **the blood of the sin offering precedes the blood of the burnt offering because it effects acceptance,** i.e., atonement, for severe transgressions punishable by *karet*. Likewise, if there are limbs of a burnt offering and portions of a sin offering to be burned on the altar, the burning of **the limbs of** the **burnt offering precedes the portions of** the **sin offering, because** the burnt offering **is entirely** burned **in the flames** on the altar, whereas only part of the sin offering is burned.
+**MISHNA: Any** offering **that is** more **sacred than another precedes the other** offering. The mishna elaborates: If there is blood of a sin offering and blood of a burnt offering to be presented, **the blood of the sin offering precedes the blood of the burnt offering because it effects acceptance,** i.e., atonement, for severe transgressions punishable by *karet*. Likewise, if there are limbs of a burnt offering and portions of a sin offering to be burned on the altar, the burning of **the limbs of** the **burnt offering precedes the portions of** the **sin offering, because** the burnt offering **is entirely** burned **in the flames** on the altar, whereas only part of the sin offering is burned.
 
 
 ###### Zevachim 89a:9
@@ -31080,7 +31080,7 @@ The Gemara answers: **Here,** in Babylonia, **they explained** that the fact tha
 **מַתְנִי׳** כׇּל הַחַטָּאוֹת שֶׁבַּתּוֹרָה קוֹדְמוֹת לָאֲשָׁמוֹת, חוּץ מֵאֲשַׁם מְצוֹרָע – מִפְּנֵי שֶׁהוּא בָּא עַל הֶכְשֵׁר.
 
 
-**MISHNA:** **All the sin offerings** mandated **by the Torah take precedence over the guilt offerings,** as explained in the previous mishna (89a), **except for the guilt offering of a leper, because it comes to** render one **fit.** One who has been cured of leprosy must undergo a process through which he is rendered ritually pure before coming into contact with consecrated items. Although he must also bring a sin offering, his guilt offering is more central to that process of purification and therefore it takes precedence over the sin offering.
+**MISHNA: All the sin offerings** mandated **by the Torah take precedence over the guilt offerings,** as explained in the previous mishna (89a), **except for the guilt offering of a leper, because it comes to** render one **fit.** One who has been cured of leprosy must undergo a process through which he is rendered ritually pure before coming into contact with consecrated items. Although he must also bring a sin offering, his guilt offering is more central to that process of purification and therefore it takes precedence over the sin offering.
 
 
 ###### Zevachim 90b:11
@@ -31124,7 +31124,7 @@ The Gemara answers: **Here,** in Babylonia, **they explained** that the fact tha
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: תָּדִיר וּמְקוּדָּשׁ, אֵיזֶה מֵהֶם קוֹדֵם? תָּדִיר קוֹדֵם – מִשּׁוּם דִּתְדִיר, אוֹ דִלְמָא מְקוּדָּשׁ קָדֵים – דְּקַדִּישׁ? תָּא שְׁמַע: תְּמִידִין קוֹדְמִין לְמוּסָפִין.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: The *mishnayot* (89a) taught that a frequent offering precedes other offerings, and also that an offering of greater sanctity precedes others. If there is **a frequent** offering **and** an offering **of** greater **sanctity** to be sacrificed, **which of them precedes** the other? Does the **frequent** offering **take precedence, due to** the fact **that** it is **frequent, or perhaps** the offering **of** greater **sanctity takes precedence, as** it is **of** greater **sanctity?** The Gemara suggests: **Come** and **hear** the ruling of the first mishna in this chapter, that the **daily offerings precede** the **additional offerings** because they are frequent.
+**GEMARA: A dilemma was raised before** the Sages: The *mishnayot* (89a) taught that a frequent offering precedes other offerings, and also that an offering of greater sanctity precedes others. If there is **a frequent** offering **and** an offering **of** greater **sanctity** to be sacrificed, **which of them precedes** the other? Does the **frequent** offering **take precedence, due to** the fact **that** it is **frequent, or perhaps** the offering **of** greater **sanctity takes precedence, as** it is **of** greater **sanctity?** The Gemara suggests: **Come** and **hear** the ruling of the first mishna in this chapter, that the **daily offerings precede** the **additional offerings** because they are frequent.
 
 
 
@@ -31347,7 +31347,7 @@ The Gemara rejects this proof as well: **Here we are dealing with** a case **whe
 **מַתְנִי׳** אָמַר רַבִּי שִׁמְעוֹן: אִם רָאִיתָ שֶׁמֶן שֶׁהוּא מִתְחַלֵּק בַּעֲזָרָה – אֵין צָרִיךְ לִשְׁאוֹל מַהוּ; אֶלָּא מוֹתַר רְקִיקֵי מְנָחוֹת יִשְׂרָאֵל, וְלוֹג שֶׁמֶן שֶׁל מְצוֹרָע.
 
 
-**MISHNA:** **Rabbi Shimon said: If you saw oil that is being distributed in the Temple courtyard** for consumption by the priests and you seek to ascertain its nature, you **do not need to ask what it is. Rather,** it is **left over** from the oil **of the wafers of the meal offerings of Israelites** after they smeared a bit of oil on them, **or** it is left over from the ***log* of oil of a leper** after a small amount of the oil was placed on him.
+**MISHNA: Rabbi Shimon said: If you saw oil that is being distributed in the Temple courtyard** for consumption by the priests and you seek to ascertain its nature, you **do not need to ask what it is. Rather,** it is **left over** from the oil **of the wafers of the meal offerings of Israelites** after they smeared a bit of oil on them, **or** it is left over from the ***log* of oil of a leper** after a small amount of the oil was placed on him.
 
 
 ###### Zevachim 91a:21
@@ -31372,7 +31372,7 @@ The Gemara rejects this proof as well: **Here we are dealing with** a case **whe
 **גְּמָ׳** אָמַר שְׁמוּאֵל: לְדִבְרֵי רַבִּי טַרְפוֹן, הַמִּתְנַדֵּב שֶׁמֶן – קוֹמְצוֹ וּשְׁיָרָיו נֶאֱכָלִין. מַאי טַעְמָא? אָמַר קְרָא: ״קׇרְבַּן מִנְחָה״ – מְלַמֵּד שֶׁמִּתְנַדְּבִין שֶׁמֶן; וְכִי מִנְחָה – מָה מִנְחָה קוֹמְצָהּ וּשְׁיָרֶיהָ נֶאֱכָלִין, אַף שֶׁמֶן קוֹמְצוֹ וּשְׁיָרָיו נֶאֱכָלִין.
 
 
-**GEMARA:** **Shmuel says: According to the statement of Rabbi Tarfon** that oil may be sacrificed as a gift offering, in the case of **one who contributes oil,** a priest **removes a handful of** the oil and sacrifices it on the altar, **and its remainder is eaten** by the priests. **What is the reason** for the ruling of Shmuel? The **verse states:** “And when one brings **a meal offering [*korban minḥa*]”** (Leviticus 2:1). The superfluous word *korban* **teaches that one may contribute oil, and** its status is **like** that of **a meal offering: Just as** with regard to **a meal offering** the priest **removes a handful and its remainder is eaten, so too** with regard to **oil,** the priest **removes a handful and its remainder is eaten.**
+**GEMARA: Shmuel says: According to the statement of Rabbi Tarfon** that oil may be sacrificed as a gift offering, in the case of **one who contributes oil,** a priest **removes a handful of** the oil and sacrifices it on the altar, **and its remainder is eaten** by the priests. **What is the reason** for the ruling of Shmuel? The **verse states:** “And when one brings **a meal offering [*korban minḥa*]”** (Leviticus 2:1). The superfluous word *korban* **teaches that one may contribute oil, and** its status is **like** that of **a meal offering: Just as** with regard to **a meal offering** the priest **removes a handful and its remainder is eaten, so too** with regard to **oil,** the priest **removes a handful and its remainder is eaten.**
 
 
 ###### Zevachim 91b:2
@@ -32757,7 +32757,7 @@ The Gemara rejects another solution: **And if you would say that** the urine **i
 **מַתְנִי׳** אֶחָד שֶׁבִּישֵּׁל בּוֹ וְאֶחָד שֶׁעֵירָה לְתוֹכוֹ רוֹתֵחַ, אֶחָד קׇדְשֵׁי (הקדשים) [קֳּדָשִׁים] וְאֶחָד קָדָשִׁים קַלִּים – טְעוּנִין מְרִיקָה וּשְׁטִיפָה. רַבִּי שִׁמְעוֹן אוֹמֵר: קָדָשִׁים קַלִּים אֵין טְעוּנִין מְרִיקָה וּשְׁטִיפָה.
 
 
-**MISHNA:** **Whether** with regard to a copper vessel **in which** one **cooked** the meat of an offering **or whether** with regard to one **into which** one **poured** the **boiling** meat of an offering, **whether** the meat is from **offerings of the most sacred order or whether** it is from **offerings of lesser sanctity,** such vessels **require scouring and rinsing. Rabbi Shimon says:** Vessels in which **offerings of lesser sanctity** were cooked or poured **do not require scouring and rinsing.**
+**MISHNA: Whether** with regard to a copper vessel **in which** one **cooked** the meat of an offering **or whether** with regard to one **into which** one **poured** the **boiling** meat of an offering, **whether** the meat is from **offerings of the most sacred order or whether** it is from **offerings of lesser sanctity,** such vessels **require scouring and rinsing. Rabbi Shimon says:** Vessels in which **offerings of lesser sanctity** were cooked or poured **do not require scouring and rinsing.**
 
 
 ###### Zevachim 95b:4
@@ -33126,7 +33126,7 @@ The Gemara asks: **This works out well according to the one who says** that **sc
 **מַתְנִי׳** רַבִּי טַרְפוֹן אוֹמֵר: בִּישֵּׁל מִתְּחִילַּת הָרֶגֶל – יְבַשֵּׁל בּוֹ כָּל הָרֶגֶל. וַחֲכָמִים אוֹמְרִים: עַד זְמַן אֲכִילָה. מְרִיקָה וּשְׁטִיפָה – מְרִיקָה כִּמְרִיקַת הַכּוֹס, וּשְׁטִיפָה כִּשְׁטִיפַת הַכּוֹס. מְרִיקָה וּשְׁטִיפָה בְּצוֹנֵן.
 
 
-**MISHNA:** **Rabbi Tarfon says:** If one **cooked** a sin offering in a copper vessel **from the beginning of the** pilgrimage **Festival,** one **may cook in it** for **the entire** pilgrimage **Festival;** he need not scour and rinse the vessel after every use. **And the Rabbis say:** One may not continue using it in this manner; rather, one must perform **scouring and rinsing before** the end of the **period** during which **partaking** of the particular cooked offering is permitted. **Scouring** is **like the scouring of** the inside of **a cup,** the cleaning done when wine sticks to the cup, **and rinsing** is **like the rinsing of** the outside of **a cup. Scouring and rinsing** are both performed **with cold** water.
+**MISHNA: Rabbi Tarfon says:** If one **cooked** a sin offering in a copper vessel **from the beginning of the** pilgrimage **Festival,** one **may cook in it** for **the entire** pilgrimage **Festival;** he need not scour and rinse the vessel after every use. **And the Rabbis say:** One may not continue using it in this manner; rather, one must perform **scouring and rinsing before** the end of the **period** during which **partaking** of the particular cooked offering is permitted. **Scouring** is **like the scouring of** the inside of **a cup,** the cleaning done when wine sticks to the cup, **and rinsing** is **like the rinsing of** the outside of **a cup. Scouring and rinsing** are both performed **with cold** water.
 
 
 
@@ -35560,7 +35560,7 @@ Nevertheless, in a case of **a burnt offering that was slaughtered not for its s
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״עֹלַת אִישׁ״ – פְּרָט לְעוֹלַת הֶקְדֵּשׁ. דִּבְרֵי רַבִּי יְהוּדָה. רַבִּי יוֹסֵי בְּרַבִּי יְהוּדָה אוֹמֵר: פְּרָט לְעוֹלַת גֵּרִים.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: The phrase **“a man’s burnt offering”** in the verse mentioned above serves **to exclude the burnt offering of consecrated** property, meaning that the priests do not acquire the hides of such offerings. This is **the statement of Rabbi Yehuda. Rabbi Yosei, son of Rabbi Yehuda, says:** The phrase serves **to exclude the burnt offering of converts.**
+**GEMARA: The Sages taught** in a *baraita*: The phrase **“a man’s burnt offering”** in the verse mentioned above serves **to exclude the burnt offering of consecrated** property, meaning that the priests do not acquire the hides of such offerings. This is **the statement of Rabbi Yehuda. Rabbi Yosei, son of Rabbi Yehuda, says:** The phrase serves **to exclude the burnt offering of converts.**
 
 
 ###### Zevachim 103a:5
@@ -36829,7 +36829,7 @@ The Gemara asks: **What is** the difference **between** the opinion of the first
 מַתְנִי׳ **הַשּׁוֹחֵט וְהַמַּעֲלֶה** בַּחוּץ – חַיָּיב עַל הַשְּׁחִיטָה, וְחַיָּיב עַל הַעֲלָאָה.
 
 
-**MISHNA:** **One who slaughters** an offering outside the Temple courtyard **and one who offers** it **up outside** the Temple courtyard is **liable for the slaughter and liable for** the **offering up,** as each act involves an independent prohibition. If done intentionally, he is liable to receive excision from the World-to-Come [*karet*] for each act, and if done unwittingly, he is liable to bring a sin offering for each act.
+**MISHNA: One who slaughters** an offering outside the Temple courtyard **and one who offers** it **up outside** the Temple courtyard is **liable for the slaughter and liable for** the **offering up,** as each act involves an independent prohibition. If done intentionally, he is liable to receive excision from the World-to-Come [*karet*] for each act, and if done unwittingly, he is liable to bring a sin offering for each act.
 
 
 ###### Zevachim 106a:10
@@ -38178,7 +38178,7 @@ The Gemara questions the formulation of the *baraita*: If the *baraita* was refe
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״אֲשֶׁר יַעֲלֶה עֹלָה אוֹ זָבַח״ – אֵין לִי אֶלָּא עוֹלָה; מִנַּיִן לְרַבּוֹת אֵימוּרֵי אָשָׁם, וְאֵימוּרֵי חַטָּאת, וְאֵימוּרֵי קׇדְשֵׁי קָדָשִׁים, וְאֵימוּרֵי קָדָשִׁים קַלִּים? תַּלְמוּד לוֹמַר: ״זֶבַח״.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: The verse states with regard to offering up outside the courtyard: **“That offers up a burnt offering or sacrifice,** and he will not bring it to the entrance of the Tent of Meeting, to sacrifice it to the Lord” (Leviticus 17:8–9). From the term “burnt offering” **I have** derived **only** that one is liable for offering up **a burnt offering,** which is burned entirely on the altar. **From where** do I derive **to include** that one is liable for offering up outside the courtyard **the sacrificial portions of a guilt offering, the sacrificial portions of a sin offering, the sacrificial portions of offerings of the most sacred order, or the sacrificial portions of offerings of lesser sanctity? The verse states: “Sacrifice,”** which includes the sacrificial portions of all other offerings that are to be burned on the altar.
+**GEMARA: The Sages taught** in a *baraita*: The verse states with regard to offering up outside the courtyard: **“That offers up a burnt offering or sacrifice,** and he will not bring it to the entrance of the Tent of Meeting, to sacrifice it to the Lord” (Leviticus 17:8–9). From the term “burnt offering” **I have** derived **only** that one is liable for offering up **a burnt offering,** which is burned entirely on the altar. **From where** do I derive **to include** that one is liable for offering up outside the courtyard **the sacrificial portions of a guilt offering, the sacrificial portions of a sin offering, the sacrificial portions of offerings of the most sacred order, or the sacrificial portions of offerings of lesser sanctity? The verse states: “Sacrifice,”** which includes the sacrificial portions of all other offerings that are to be burned on the altar.
 
 
 ###### Zevachim 109a:4
@@ -38379,7 +38379,7 @@ The Gemara clarifies the final clause of the *baraita*: **What is the relevance 
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַמַּקְטִיר כְּזַיִת בַּחוּץ – חַיָּיב. חֲצִי פְרָס בִּפְנִים – פָּטוּר.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: Each morning and afternoon, a *peras*, i.e., half a *maneh*, of incense must be burned in the Sanctuary. Nevertheless, **one who burns** only **an olive-bulk** of incense **outside** the courtyard is **liable.** If one burns **half a *peras* inside** the Temple, he is **exempt.**
+**GEMARA: The Sages taught** in a *baraita*: Each morning and afternoon, a *peras*, i.e., half a *maneh*, of incense must be burned in the Sanctuary. Nevertheless, **one who burns** only **an olive-bulk** of incense **outside** the courtyard is **liable.** If one burns **half a *peras* inside** the Temple, he is **exempt.**
 
 
 ###### Zevachim 109b:8
@@ -38822,7 +38822,7 @@ The Gemara concludes: The dilemma **shall stand** unresolved.
 **מַתְנִי׳** הַזּוֹרֵק מִקְצָת דָּם בַּחוּץ –
 
 
-**MISHNA:** **One who sprinkles part of** the **blood** of an offering, e.g., one sprinkling instead of four, **outside** the Temple courtyard
+**MISHNA: One who sprinkles part of** the **blood** of an offering, e.g., one sprinkling instead of four, **outside** the Temple courtyard
 
 
 
@@ -38847,7 +38847,7 @@ is **liable. Rabbi Elazar says: So too, one who pours as a libation water** cons
 **גְּמָ׳** אָמַר רָבָא: וּמוֹדֶה רַבִּי אֶלְעָזָר בְּדָמִים.
 
 
-**GEMARA:** **Rava says:** Rabbi Elazar generally holds that one is liable for sacrificing outside only when he sacrifices a complete offering, **but Rabbi Elazar concedes with regard to** the sprinkling of the **blood** of an offering, that one is liable for sprinkling outside even part of the blood, e.g., one sprinkling instead of four. This is clearly the *halakha* with regard to offerings whose blood is sprinkled on the external altar, as a single sprinkling renders such an offering valid (see 36b), and it can be regarded as a complete offering. Rabbi Elazar concedes that this is the *halakha* even with regard to offerings whose blood is sprinkled on the inner altar, despite the fact that such offerings are valid only once all the sprinklings have been completed.
+**GEMARA: Rava says:** Rabbi Elazar generally holds that one is liable for sacrificing outside only when he sacrifices a complete offering, **but Rabbi Elazar concedes with regard to** the sprinkling of the **blood** of an offering, that one is liable for sprinkling outside even part of the blood, e.g., one sprinkling instead of four. This is clearly the *halakha* with regard to offerings whose blood is sprinkled on the external altar, as a single sprinkling renders such an offering valid (see 36b), and it can be regarded as a complete offering. Rabbi Elazar concedes that this is the *halakha* even with regard to offerings whose blood is sprinkled on the inner altar, despite the fact that such offerings are valid only once all the sprinklings have been completed.
 
 
 ###### Zevachim 110b:3
@@ -39125,7 +39125,7 @@ In light of this, the Gemara explains the discussion between Rabbi Akiva and Rab
 **מַתְנִי׳** הַמּוֹלֵק אֶת הָעוֹף בִּפְנִים וְהֶעֱלָה בַּחוּץ – חַיָּיב. מָלַק בַּחוּץ וְהֶעֱלָה בַּחוּץ – פָּטוּר. הַשּׁוֹחֵט אֶת הָעוֹף בִּפְנִים וְהֶעֱלָה בַּחוּץ – פָּטוּר.
 
 
-**MISHNA:** **One who pinches** the nape of **a bird** offering **inside** the Temple courtyard **and** then **offers** it **up outside** the courtyard is **liable.** But if **one pinched** its nape **outside** the courtyard **and** then **offered** it **up outside** the courtyard he is **exempt,** as pinching the nape of a bird outside the courtyard is not considered valid pinching. **One who slaughters,** with a knife, **a bird** offering **inside** the courtyard **and offers** it **up outside** the courtyard is **exempt,** as slaughtering a bird offering in the Temple courtyard disqualifies it as an offering.
+**MISHNA: One who pinches** the nape of **a bird** offering **inside** the Temple courtyard **and** then **offers** it **up outside** the courtyard is **liable.** But if **one pinched** its nape **outside** the courtyard **and** then **offered** it **up outside** the courtyard he is **exempt,** as pinching the nape of a bird outside the courtyard is not considered valid pinching. **One who slaughters,** with a knife, **a bird** offering **inside** the courtyard **and offers** it **up outside** the courtyard is **exempt,** as slaughtering a bird offering in the Temple courtyard disqualifies it as an offering.
 
 
 

@@ -27,7 +27,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:1:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:1:1)
 
 
-**שומרים בבית המקדש.**בלילות:
+**שומרים בבית המקדש.** בלילות:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:1:2
@@ -35,7 +35,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:1:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:1:2)
 
 
-**בבית אבטינס.**שם מפטמין את הקטורת:
+**בבית אבטינס.** שם מפטמין את הקטורת:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:1:3
@@ -43,7 +43,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:1:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:1:3)
 
 
-**ובית הניצוץ.**מפרש לקמן עלייה בנויה על גבה. שערי עזרה הכהנים שומרים מלמעלה והלוים מלמטה אותן לוים שבמשמר השומרים את העזרה והם למנין עם עשרים ואחד מקום שהלוים שומרים בשערי הבית ובשערי העזרה כמפורש:
+**ובית הניצוץ.** מפרש לקמן עלייה בנויה על גבה. שערי עזרה הכהנים שומרים מלמעלה והלוים מלמטה אותן לוים שבמשמר השומרים את העזרה והם למנין עם עשרים ואחד מקום שהלוים שומרים בשערי הבית ובשערי העזרה כמפורש:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:1:4
@@ -51,7 +51,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:1:4](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:1:4)
 
 
-**ובבית המוקד.**באותן ב' לשכות שהיו לבית המוקד הבנויות בקדש כדתנן לקמן ובשתי לשכות הבנויות לו בחיל הלוים שומרים מבחוץ:
+**ובבית המוקד.** באותן ב' לשכות שהיו לבית המוקד הבנויות בקדש כדתנן לקמן ובשתי לשכות הבנויות לו בחיל הלוים שומרים מבחוץ:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:1:5
@@ -59,7 +59,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:1:5](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:1:5)
 
 
-**חמשה.**שומרים לוים על חמשה משערי הר הבית יש לו חמשה שערים המנויים לפנינו:
+**חמשה.** שומרים לוים על חמשה משערי הר הבית יש לו חמשה שערים המנויים לפנינו:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:1:6
@@ -67,7 +67,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:1:6](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:1:6)
 
 
-**ארבעה.**שומרים על ארבע פינותיו של הבית מתוכן כלומר [אלו] ואלו מתוכן שומרי הפינות ושומרי השערים בתוך החומה היו יושבין שכן כל אדם רשאי לישב שם:
+**ארבעה.** שומרים על ארבע פינותיו של הבית מתוכן כלומר [אלו] ואלו מתוכן שומרי הפינות ושומרי השערים בתוך החומה היו יושבין שכן כל אדם רשאי לישב שם:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:1:7
@@ -75,7 +75,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:1:7](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:1:7)
 
 
-**חמשה.**שומרים לוים על חמשה משערי העזרה שבעה שערים מונה לקמן בעזרה מפרש במסכת תמיד (דף כו.) ב' מהן היו תכופין לשאר השערים שאינן צריכין שימור אלא לה' שערים (*נ"א מרוחקים) מדובקים:
+**חמשה.** שומרים לוים על חמשה משערי העזרה שבעה שערים מונה לקמן בעזרה מפרש במסכת תמיד (דף כו.) ב' מהן היו תכופין לשאר השערים שאינן צריכין שימור אלא לה' שערים (*נ"א מרוחקים) מדובקים:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:1:8
@@ -83,7 +83,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:1:8](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:1:8)
 
 
-**ארבעה שומרים על ארבע פינותיה של עזרה מבחוץ.**כלומר אלו ואלו מבחוץ היו עומדים חוץ לעזרה שהרי אין ישיבה בעזרה ולא היו יושבים מבפנים הרי שמנה עשר שומרים בין שער ופינה וג' מוסיף עוד אחד כו':
+**ארבעה שומרים על ארבע פינותיה של עזרה מבחוץ.** כלומר אלו ואלו מבחוץ היו עומדים חוץ לעזרה שהרי אין ישיבה בעזרה ולא היו יושבים מבפנים הרי שמנה עשר שומרים בין שער ופינה וג' מוסיף עוד אחד כו':
 
 
 
@@ -94,7 +94,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:2:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:2:1)
 
 
-**איש הר הבית.**ממונה על כל משמר ומשמר מהשומרים בעזרה:
+**איש הר הבית.** ממונה על כל משמר ומשמר מהשומרים בעזרה:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:2:2
@@ -102,7 +102,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:2:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:2:2)
 
 
-**בן לוי לוקה.**מאותן השומרים:
+**בן לוי לוקה.** מאותן השומרים:
 
 
 
@@ -113,7 +113,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:3:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:3:1)
 
 
-**חמשה שערים היו להר הבית.**לחומת עזרת נשים המקפת כל ההר לפנים מן החיל:
+**חמשה שערים היו להר הבית.** לחומת עזרת נשים המקפת כל ההר לפנים מן החיל:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:3:2
@@ -121,7 +121,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:3:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:3:2)
 
 
-**שני שערי חולדה.**כך שמם:
+**שני שערי חולדה.** כך שמם:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:3:3
@@ -129,7 +129,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:3:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:3:3)
 
 
-**וקיפונוס.**שם השער:
+**וקיפונוס.** שם השער:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:3:4
@@ -137,7 +137,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:3:4](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:3:4)
 
 
-**טדי.**בדל"ת והוא שער לא היה משמש כלום שום יציאה וביאה אלא בעל קרי היה יוצא בו לרבי אליעזר בן יעקב כדמפרש בשילהי פרקין:
+**טדי.** בדל"ת והוא שער לא היה משמש כלום שום יציאה וביאה אלא בעל קרי היה יוצא בו לרבי אליעזר בן יעקב כדמפרש בשילהי פרקין:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:3:5
@@ -145,7 +145,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:3:5](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:3:5)
 
 
-**שער המזרחי.**שבחומת עזרת נשים שהכל נכנסין דרך שם לכל העזרות ועל אותו השער שושן הבירה צורה צא ולמד במס' יומא:
+**שער המזרחי.** שבחומת עזרת נשים שהכל נכנסין דרך שם לכל העזרות ועל אותו השער שושן הבירה צורה צא ולמד במס' יומא:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:3:6
@@ -153,7 +153,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:3:6](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:3:6)
 
 
-**שבו.**בשער המזרח זה כהן השורף הפרה וכל מסעדיה העוסקים יוצאין דרך שם להר הזיתים שבמזרח שהוא כנגד אותו שער וכבש היו עושין מהשער להר מפני קבר התהום:
+**שבו.** בשער המזרח זה כהן השורף הפרה וכל מסעדיה העוסקים יוצאין דרך שם להר הזיתים שבמזרח שהוא כנגד אותו שער וכבש היו עושין מהשער להר מפני קבר התהום:
 
 
 
@@ -164,7 +164,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:4:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:4:1)
 
 
-**שבעה שערים היו בעזרת ישראל.**שער נקנור. הוא שער האיתון והוא משמש כל כניסה ויציאה של עזרה הגדולה איתון לשון ביאה כמו אתא בוקר (ישעיה כא):
+**שבעה שערים היו בעזרת ישראל.** שער נקנור. הוא שער האיתון והוא משמש כל כניסה ויציאה של עזרה הגדולה איתון לשון ביאה כמו אתא בוקר (ישעיה כא):
 
 
 ###### R' Shemaiah on Mishnah Middot 1:4:2
@@ -172,7 +172,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:4:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:4:2)
 
 
-**המלביש.**בגדי כהונה מונחין שם:
+**המלביש.** בגדי כהונה מונחין שם:
 
 
 
@@ -183,7 +183,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:5:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:5:1)
 
 
-**בית המוקד.**היה כולו בחיל שכן זקני בית אב ישנים שם אלא הלשכות שלו חציין בחול וחציין בקדש:
+**בית המוקד.** היה כולו בחיל שכן זקני בית אב ישנים שם אלא הלשכות שלו חציין בחול וחציין בקדש:
 
 
 
@@ -194,7 +194,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:6:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:6:1)
 
 
-**לשכת קרבן.**שהיו שם טלאים המבוקרים: (שייך לע"ב)
+**לשכת קרבן.** שהיו שם טלאים המבוקרים: (שייך לע"ב)
 
 
 
@@ -205,7 +205,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:7:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:7:1)
 
 
-**לבלוש את העזרה.**כדתנן במסכת תמיד (דף כח.) נטל את המפתח ופתח את הפשפש שנכנס מבית המוקד לעזרה היו בודקין והולכין הגיעו אלו באלו אמרו שלום הכל שלום כלי השרת מוצאין כתיקונן:
+**לבלוש את העזרה.** כדתנן במסכת תמיד (דף כח.) נטל את המפתח ופתח את הפשפש שנכנס מבית המוקד לעזרה היו בודקין והולכין הגיעו אלו באלו אמרו שלום הכל שלום כלי השרת מוצאין כתיקונן:
 
 
 
@@ -216,7 +216,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:8:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:8:1)
 
 
-**בית המוקד כיפה.**ככיפה היה עשוי:
+**בית המוקד כיפה.** ככיפה היה עשוי:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:8:2
@@ -224,7 +224,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:8:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:8:2)
 
 
-**ובית גדול והיה מוקף רובדין של אבן.**רצפה חלקה וגבוה לשכב שם:
+**ובית גדול והיה מוקף רובדין של אבן.** רצפה חלקה וגבוה לשכב שם:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:8:3
@@ -232,7 +232,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:8:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:8:3)
 
 
-**איש כסותו בארץ.**כר וכסת שלו שטוח בקרקע שלא על הרובדין העשויין לזקנים וישן על הארץ:
+**איש כסותו בארץ.** כר וכסת שלו שטוח בקרקע שלא על הרובדין העשויין לזקנים וישן על הארץ:
 
 
 
@@ -243,7 +243,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:9:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:9:1)
 
 
-**אמה על אמה.**בארץ וטבלא עליו:
+**אמה על אמה.** בארץ וטבלא עליו:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:9:2
@@ -251,7 +251,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:9:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:9:2)
 
 
-**הגיע זמן הנעילה.**שעת הגפת דלתות:
+**הגיע זמן הנעילה.** שעת הגפת דלתות:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:9:3
@@ -259,7 +259,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:9:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:9:3)
 
 
-**הגביה את הטבלא.**הכהן השוער:
+**הגביה את הטבלא.** הכהן השוער:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:9:4
@@ -267,7 +267,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:9:4](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:9:4)
 
 
-**מן השלשלת.**בשלשלת היו תלויות ונעל הכהן מבפנים כל השערים שיש בו לנעול ובעודו עוסק בנעילת שערים בן לוי ישן לו מבחוץ:
+**מן השלשלת.** בשלשלת היו תלויות ונעל הכהן מבפנים כל השערים שיש בו לנעול ובעודו עוסק בנעילת שערים בן לוי ישן לו מבחוץ:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:9:5
@@ -283,7 +283,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:9:6](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:9:6)
 
 
-**מסיבה ההולכת תחת הבירה.**תחת המקדש במה ששואלין (צ"ל שעולין) עליו וגבוהין משולי החיל שהרי מחילות לא נתקדשו:
+**מסיבה ההולכת תחת הבירה.** תחת המקדש במה ששואלין (צ"ל שעולין) עליו וגבוהין משולי החיל שהרי מחילות לא נתקדשו:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:9:7
@@ -291,7 +291,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:9:7](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:9:7)
 
 
-**במסיבה ההולכת תחת החיל.**במה שהוא גבוה מרגלי ההר:
+**במסיבה ההולכת תחת החיל.** במה שהוא גבוה מרגלי ההר:
 
 
 ###### R' Shemaiah on Mishnah Middot 1:9:8
@@ -299,7 +299,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:9:8](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/1:9:8)
 
 
-**והולך לו בטדי.**שער (הדרום) [הצפון] שלא היה משמש כלום:
+**והולך לו בטדי.** שער (הדרום) [הצפון] שלא היה משמש כלום:
 
 
 
@@ -313,7 +313,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:1:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:1:1)
 
 
-**הר הבית היה כו'.**הר המוריה שעליו הבית בנוי רובו מן הדר בדרום ההר שבדרום ההר היה רוב תשמיש העזרה :
+**הר הבית היה כו'.** הר המוריה שעליו הבית בנוי רובו מן הדר בדרום ההר שבדרום ההר היה רוב תשמיש העזרה :
 
 
 ###### R' Shemaiah on Mishnah Middot 2:1:2
@@ -321,7 +321,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:1:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:1:2)
 
 
-**לא (*צ"ל לו) מן המזרח.**פחות מן הרוב במזרח שתשמיש המזרח מועט מתשמיש הדרום ותשמיש הצפון פחות משל מזרח ומועט שבכולם במערב שאין תשמיש היכל כל כך ולבי מגמגם בלשון:
+**לא (*צ"ל לו) מן המזרח.** פחות מן הרוב במזרח שתשמיש המזרח מועט מתשמיש הדרום ותשמיש הצפון פחות משל מזרח ומועט שבכולם במערב שאין תשמיש היכל כל כך ולבי מגמגם בלשון:
 
 
 
@@ -332,7 +332,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:2:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:2:1)
 
 
-**מה לך מקיף לשמאל.**שואלין לו וזה משיב שאני אבל והם עונין השוכן וכן שאני מנודה:
+**מה לך מקיף לשמאל.** שואלין לו וזה משיב שאני אבל והם עונין השוכן וכן שאני מנודה:
 
 
 
@@ -343,7 +343,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:1)
 
 
-**לפנים ממנו.**מכותל חומת הר הבית:
+**לפנים ממנו.** מכותל חומת הר הבית:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:3:2
@@ -351,7 +351,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:2)
 
 
-**סורג גבוה י' טפחים.**מקלעות עצים כגון לט"ש ארוגות זו על גב זו באלכסון כעין שמסרגין את המטות:
+**סורג גבוה י' טפחים.** מקלעות עצים כגון לט"ש ארוגות זו על גב זו באלכסון כעין שמסרגין את המטות:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:3:3
@@ -359,7 +359,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:3)
 
 
-**י"ג השתחואות.**על הנס שזכו לגודרה:
+**י"ג השתחואות.** על הנס שזכו לגודרה:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:3:4
@@ -367,7 +367,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:4](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:4)
 
 
-**לפנים ממנו.**מן הסורג:
+**לפנים ממנו.** מן הסורג:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:3:5
@@ -375,7 +375,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:5](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:5)
 
 
-**החיל י' אמות.**עשר אמות רחבה מן הסורג לחיל מדלא קתני הכא גבוה כדקתני בסורג שמע מינה אורך ורוחב קא חשיב ובגובה לא נתנו שיעור דתנן לקמן כל הכתלים שהיו שם גבוהים חוץ מכותל מזרחי שבו הכהן השורף את הפרה מכוין ורואה פתחו של היכל בשעת הזאת הדם ואם לא היה נמוך כותל מזרחי זה של החיל לא היה מצינו (*צ"ל מצי) רואה מעל גבי פתח היכל כדמפרש ביומא (דף טז.): !ושתים עשרה מעלות היו שם:
+**החיל י' אמות.** עשר אמות רחבה מן הסורג לחיל מדלא קתני הכא גבוה כדקתני בסורג שמע מינה אורך ורוחב קא חשיב ובגובה לא נתנו שיעור דתנן לקמן כל הכתלים שהיו שם גבוהים חוץ מכותל מזרחי שבו הכהן השורף את הפרה מכוין ורואה פתחו של היכל בשעת הזאת הדם ואם לא היה נמוך כותל מזרחי זה של החיל לא היה מצינו (*צ"ל מצי) רואה מעל גבי פתח היכל כדמפרש ביומא (דף טז.): !ושתים עשרה מעלות היו שם:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:3:6
@@ -383,7 +383,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:6](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:6)
 
 
-**ושלחה.**משך שלה ופעם אמר רבי החיל עשר אמות גובה כותלו ומוסב על גובה הכותל הסורג:
+**ושלחה.** משך שלה ופעם אמר רבי החיל עשר אמות גובה כותלו ומוסב על גובה הכותל הסורג:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:3:7
@@ -391,7 +391,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:7](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:7)
 
 
-**חוץ משל אולם.**שתים עשרה מעלות שבין אולם ולמזבח שנינו לקמן ושלחה אמה:
+**חוץ משל אולם.** שתים עשרה מעלות שבין אולם ולמזבח שנינו לקמן ושלחה אמה:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:3:8
@@ -399,7 +399,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:8](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:8)
 
 
-**(על) כל הפתחים כו' חוץ משל אולם.**שרוחבו עשרים אמה ברוחב הבית וגובהו ארבעים אמה:
+**(על) כל הפתחים כו' חוץ משל אולם.** שרוחבו עשרים אמה ברוחב הבית וגובהו ארבעים אמה:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:3:9
@@ -407,7 +407,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:9](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:9)
 
 
-**היו להן שקופות.**סיפין עשויין בבנין לשם הקשת הדלת ואפילו בשל אולם שאין בו דלת היו שקופות מזוזות לעצמן אלים וסיפים כל צורך הדלת:
+**היו להן שקופות.** סיפין עשויין בבנין לשם הקשת הדלת ואפילו בשל אולם שאין בו דלת היו שקופות מזוזות לעצמן אלים וסיפים כל צורך הדלת:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:3:10
@@ -415,7 +415,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:10](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:10)
 
 
-**חוץ משל טדי.**שאין לו בנין סף:
+**חוץ משל טדי.** שאין לו בנין סף:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:3:11
@@ -423,7 +423,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:11](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:11)
 
 
-**ב' אבנים מונחות זו על גב זו.**באחד חקוק חצי הפתח משקוף העליון וחקק חצי מזוזה מכאן וחקק חצי מזוזה מכאן ובאחד חקוק מפתן הצחחתון וחצי מזוזה חקוקה מכאן וחצי מזוזה חקוקה מכאן:
+**ב' אבנים מונחות זו על גב זו.** באחד חקוק חצי הפתח משקוף העליון וחקק חצי מזוזה מכאן וחקק חצי מזוזה מכאן ובאחד חקוק מפתן הצחחתון וחצי מזוזה חקוקה מכאן וחצי מזוזה חקוקה מכאן:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:3:12
@@ -431,7 +431,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:12](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:12)
 
 
-**מוטות.**לא ידעתי לשונו:
+**מוטות.** לא ידעתי לשונו:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:3:13
@@ -439,7 +439,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:13](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:13)
 
 
-**שנעשה בהן נס.**מפורש ביומא (דף לח.):
+**שנעשה בהן נס.** מפורש ביומא (דף לח.):
 
 
 ###### R' Shemaiah on Mishnah Middot 2:3:14
@@ -447,7 +447,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:14](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:3:14)
 
 
-**מצהיב.**קריל"ש כזהב:
+**מצהיב.** קריל"ש כזהב:
 
 
 
@@ -458,7 +458,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:4:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:4:1)
 
 
-**מן הכותל המזרחי.**של החיל שהיה נמוך כעשר אמות לראות מעליו פתחו של היכל במסכת יומא (דף טז.):
+**מן הכותל המזרחי.** של החיל שהיה נמוך כעשר אמות לראות מעליו פתחו של היכל במסכת יומא (דף טז.):
 
 
 
@@ -469,7 +469,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:5:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:5:1)
 
 
-**עזרת נשים.**היא חומת העזרה החיצונה והמקום קרוי כן:
+**עזרת נשים.** היא חומת העזרה החיצונה והמקום קרוי כן:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:5:2
@@ -477,7 +477,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:5:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:5:2)
 
 
-**היה קל"ה על קל"ה.**והכל פנוי חצר גדולה חוץ שבד' מקצעותיה של ארבעים כל אחת ואחת ואיני יודע אם מרובעות היו אבל של יחזקאל היו ארבעים אורך ושלשים רוחב ולסוף קל"ה אמות היתה חומה והבדילה בין עזרת נשים לעזרת ישראל מלבד ט"ו מעלות העולות מתוכה לעזרת ישראל כמפורש:
+**היה קל"ה על קל"ה.** והכל פנוי חצר גדולה חוץ שבד' מקצעותיה של ארבעים כל אחת ואחת ואיני יודע אם מרובעות היו אבל של יחזקאל היו ארבעים אורך ושלשים רוחב ולסוף קל"ה אמות היתה חומה והבדילה בין עזרת נשים לעזרת ישראל מלבד ט"ו מעלות העולות מתוכה לעזרת ישראל כמפורש:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:5:3
@@ -485,7 +485,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:5:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:5:3)
 
 
-**ולא היו מקורות.**הלשכות האלה אלא כמין חצרות הן:
+**ולא היו מקורות.** הלשכות האלה אלא כמין חצרות הן:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:5:4
@@ -501,7 +501,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:5:5](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:5:5)
 
 
-**היא היתה לשכת המצורעים.**ששם היו טובלין תיכף להכניס ידיהם לבהונות להזות עליהן מדם האשם והשמן שכל הנכנס לעזרה טעון ביאת מים והלשכה לא נתקדשה:
+**היא היתה לשכת המצורעים.** ששם היו טובלין תיכף להכניס ידיהם לבהונות להזות עליהן מדם האשם והשמן שכל הנכנס לעזרה טעון ביאת מים והלשכה לא נתקדשה:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:5:6
@@ -509,7 +509,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:5:6](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:5:6)
 
 
-**וחלקה היתה.**כל חומת העזרה החיצונה פנויה מכולם בראשונה ולבסוף הקיפוה בסיסטרא זיזין וגזוזטראות נעצו בחומה ובנו עליה תקרה ומרפסת לצורך שמחת בית השואבה המפורש בסוכה שלא יתערבו שם אנשים ונשים:
+**וחלקה היתה.** כל חומת העזרה החיצונה פנויה מכולם בראשונה ולבסוף הקיפוה בסיסטרא זיזין וגזוזטראות נעצו בחומה ובנו עליה תקרה ומרפסת לצורך שמחת בית השואבה המפורש בסוכה שלא יתערבו שם אנשים ונשים:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:5:7
@@ -517,7 +517,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:5:7](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:5:7)
 
 
-**מתוכה.**מעזרת נשים לעזרת ישראל:
+**מתוכה.** מעזרת נשים לעזרת ישראל:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:5:8
@@ -525,7 +525,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:5:8](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:5:8)
 
 
-**עומדים בשיר.**לוים בתחלת עזרת ישראל אצל שער נקנור:
+**עומדים בשיר.** לוים בתחלת עזרת ישראל אצל שער נקנור:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:5:9
@@ -533,7 +533,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:5:9](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:5:9)
 
 
-**ולא היו טרוטות.**לא היו המעלות עולות כשורה זו על זו כמעלות החיל וכמעלות האולם אלא מוקפות היו בהיקף ועיגול אחת הנה ואחת הנה כעוגל חצי הלבנה כדי שלא יעלו יותר מדאי עד עזרת ישראל לשון טרוטות איני יודע לכוין:
+**ולא היו טרוטות.** לא היו המעלות עולות כשורה זו על זו כמעלות החיל וכמעלות האולם אלא מוקפות היו בהיקף ועיגול אחת הנה ואחת הנה כעוגל חצי הלבנה כדי שלא יעלו יותר מדאי עד עזרת ישראל לשון טרוטות איני יודע לכוין:
 
 
 
@@ -544,7 +544,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:1)
 
 
-**ולשכות היו תחת עזרת ישראל.**מחילות תחתיה:
+**ולשכות היו תחת עזרת ישראל.** מחילות תחתיה:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:6:2
@@ -552,7 +552,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:2)
 
 
-**ופתוחות לעזרת הנשים.**בגובה אותן ט"ו מעלות ששוליה של זו גבוהין משיפוליה של זו:
+**ופתוחות לעזרת הנשים.** בגובה אותן ט"ו מעלות ששוליה של זו גבוהין משיפוליה של זו:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:6:3
@@ -560,7 +560,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:3)
 
 
-**עזרת ישראל.**היתה לפנים מחומתה מט"ו מעלות הללו (ומעלה) אורך קל"ה כנגד הרוחב של עזרת נשים אלא שלגבי עזרת ישראל קרי ליה אורך מתוך שרוחב שלה אינו אלא י"א אמה ומנהג המקרא בכל מקום מדה היתירה קרויה אורך והמועטת קרויה רוחב ואפי' הוא אורך לפי דבר אחר וכן עזרת הכהנים מישראל והלאה קל"ה באורך כלפי דריסת הישראל וי"א ברוחב כלפי המזבח:
+**עזרת ישראל.** היתה לפנים מחומתה מט"ו מעלות הללו (ומעלה) אורך קל"ה כנגד הרוחב של עזרת נשים אלא שלגבי עזרת ישראל קרי ליה אורך מתוך שרוחב שלה אינו אלא י"א אמה ומנהג המקרא בכל מקום מדה היתירה קרויה אורך והמועטת קרויה רוחב ואפי' הוא אורך לפי דבר אחר וכן עזרת הכהנים מישראל והלאה קל"ה באורך כלפי דריסת הישראל וי"א ברוחב כלפי המזבח:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:6:4
@@ -568,7 +568,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:4](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:4)
 
 
-**וראשי פספסין.**גיזרין של עץ מונחין בארץ רושם וסימן בין דריסת ישראל לדריסת כהנים ועוד רשאין היו ישראל להיות נמשכין אצל כותלי הדרום רחוק מן המזרח ותשמישן עד לאחורי בית הכפרת כשהם צפופים והכהנים מהלכין בכל מקום אלא שהללו י"א אמה תשמיש לעצמו:
+**וראשי פספסין.** גיזרין של עץ מונחין בארץ רושם וסימן בין דריסת ישראל לדריסת כהנים ועוד רשאין היו ישראל להיות נמשכין אצל כותלי הדרום רחוק מן המזרח ותשמישן עד לאחורי בית הכפרת כשהם צפופים והכהנים מהלכין בכל מקום אלא שהללו י"א אמה תשמיש לעצמו:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:6:5
@@ -576,7 +576,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:5](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:5)
 
 
-**מעלה היה שם.**בין י"א של ישראל לי"א של כהנים:
+**מעלה היה שם.** בין י"א של ישראל לי"א של כהנים:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:6:6
@@ -584,7 +584,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:6](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:6)
 
 
-**ודוכן.**הכהנים לברך את העם קבוע בה בתחלת עזרה שלהן וכן נאה ברכת כהנים בראש עזרתם ושל לוים בראש עזרתם וישראל ביני וביני ובאותו דוכן עולות עוד שלש מעלות ששלחה של כל אחד חצי אמה שהן אמה וחצי מלבד מעלה הראשונה של אמה הרי שתי אמות ומחצה שגבהו הכהנים מישראל:
+**ודוכן.** הכהנים לברך את העם קבוע בה בתחלת עזרה שלהן וכן נאה ברכת כהנים בראש עזרתם ושל לוים בראש עזרתם וישראל ביני וביני ובאותו דוכן עולות עוד שלש מעלות ששלחה של כל אחד חצי אמה שהן אמה וחצי מלבד מעלה הראשונה של אמה הרי שתי אמות ומחצה שגבהו הכהנים מישראל:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:6:7
@@ -592,7 +592,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:7](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:7)
 
 
-**כל העזרה כולה היתה אורך קפ"ז.**מעזרת ישראל שעלתה וגבהה על עזרת הנשים ועוד לאחורי הכפורת והרוחב שלה קל"ה כמו שמצינו שיעור זה לכל אחת ואחת מצפון לדרום ובפ' אחרון מונה החשבון של קפ"ז באורך ממזרח למערב:
+**כל העזרה כולה היתה אורך קפ"ז.** מעזרת ישראל שעלתה וגבהה על עזרת הנשים ועוד לאחורי הכפורת והרוחב שלה קל"ה כמו שמצינו שיעור זה לכל אחת ואחת מצפון לדרום ובפ' אחרון מונה החשבון של קפ"ז באורך ממזרח למערב:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:6:8
@@ -600,7 +600,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:8](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:8)
 
 
-**וי"ג השתחויות היו שם.**בעזרה הגדולה והטעם פירש כנגד י"ג פירצות ?: ואבא יוסי חולק על חכמים ומפרשן כנגד י"ג שערים שהוא מעמיד בעזרה ומונה אותם והולך ומודים היו על נוי הבניין ומה הן י"ג שערים לדבריו שערים הדרומים סמוכין למערבה היו וכך שם כולם ולא פירש טעם אלא בשער המים:
+**וי"ג השתחויות היו שם.** בעזרה הגדולה והטעם פירש כנגד י"ג פירצות ?: ואבא יוסי חולק על חכמים ומפרשן כנגד י"ג שערים שהוא מעמיד בעזרה ומונה אותם והולך ומודים היו על נוי הבניין ומה הן י"ג שערים לדבריו שערים הדרומים סמוכין למערבה היו וכך שם כולם ולא פירש טעם אלא בשער המים:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:6:9
@@ -608,7 +608,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:9](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:9)
 
 
-**מבפנים (*מפכים).**מפורש ביחזקאל:
+**מבפנים (*מפכים).** מפורש ביחזקאל:
 
 
 ###### R' Shemaiah on Mishnah Middot 2:6:10
@@ -616,7 +616,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:10](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/2:6:10)
 
 
-**שער יכניה.**לבדו נותן לו טעם. ושנים במערב אחורי הכפרת ולא ידעתי מה הם משמשים:
+**שער יכניה.** לבדו נותן לו טעם. ושנים במערב אחורי הכפרת ולא ידעתי מה הם משמשים:
 
 
 
@@ -630,7 +630,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:1:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:1:1)
 
 
-**המזבח**כו' עלה אמה וכנס אמה עלה ה' וכנס אמה. הכניסות (*שוה בשוה כצ"ל. יעב"ץ) שנה (בשנה) אבל עלה שלישי זה מקום הקרנות שלא היה שם כניסה לא קחשיב ואותן ג' כתובות במקרא וג' אמות קומתו משפת סובב ולמעלה ושנויות הן בפ' איזהו מקומן (זבחים דף נד.):
+**המזבח** כו' עלה אמה וכנס אמה עלה ה' וכנס אמה. הכניסות (*שוה בשוה כצ"ל. יעב"ץ) שנה (בשנה) אבל עלה שלישי זה מקום הקרנות שלא היה שם כניסה לא קחשיב ואותן ג' כתובות במקרא וג' אמות קומתו משפת סובב ולמעלה ושנויות הן בפ' איזהו מקומן (זבחים דף נד.):
 
 
 ###### R' Shemaiah on Mishnah Middot 3:1:2
@@ -638,7 +638,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:1:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:1:2)
 
 
-**זהו סובב.**וחוזר ומביא מלבן של כ"ח על כ"ח וגבהו (*צ"ל ג' אמות) אמה זהו מקום מערכה וחוזר ומביא מלבן אמה על אמה וגבהו אמה זהו קרן וכן לכל קרן וקרן הוסיפו עליו כדי לקיים המדה שלמדה יחזקאל ברוח הקודש ומפני שלא היה בו ספוק שהדמים ניתנין על יסוד מערבי ועל יסוד דרומי באותה אמה שהיסוד אוכל בדרום ויורדין בהן באותן שני נקבים שבאותה הקרן ומתערבין באמת המים העוברת בעזרה ויוצאין הדמים עם המים לנחל קדרון דרך הדרום:
+**זהו סובב.** וחוזר ומביא מלבן של כ"ח על כ"ח וגבהו (*צ"ל ג' אמות) אמה זהו מקום מערכה וחוזר ומביא מלבן אמה על אמה וגבהו אמה זהו קרן וכן לכל קרן וקרן הוסיפו עליו כדי לקיים המדה שלמדה יחזקאל ברוח הקודש ומפני שלא היה בו ספוק שהדמים ניתנין על יסוד מערבי ועל יסוד דרומי באותה אמה שהיסוד אוכל בדרום ויורדין בהן באותן שני נקבים שבאותה הקרן ומתערבין באמת המים העוברת בעזרה ויוצאין הדמים עם המים לנחל קדרון דרך הדרום:
 
 
 
@@ -649,7 +649,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:3:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:3:1)
 
 
-**אמה על אמה.**בחפירה:
+**אמה על אמה.** בחפירה:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:3:2
@@ -657,7 +657,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:3:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:3:2)
 
 
-**ורבובה.**כעין ארובה חקוקה בכבש במערבו ושם נותנין פסולי חטאת העוף עד שתעובר צורתן ויצאו לבית השרפה:
+**ורבובה.** כעין ארובה חקוקה בכבש במערבו ושם נותנין פסולי חטאת העוף עד שתעובר צורתן ויצאו לבית השרפה:
 
 
 
@@ -668,7 +668,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:4:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:4:1)
 
 
-**למטה מן הבתולה.**מה שקורין טור"ק בלע"ז שלא נחפר בו מעולם:
+**למטה מן הבתולה.** מה שקורין טור"ק בלע"ז שלא נחפר בו מעולם:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:4:2
@@ -676,7 +676,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:4:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:4:2)
 
 
-**והפגימה לכל דבר.**בין באצבע בין בעץ בין בברזל היא פוסלת:
+**והפגימה לכל דבר.** בין באצבע בין בעץ בין בברזל היא פוסלת:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:4:3
@@ -684,7 +684,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:4:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:4:3)
 
 
-**מלבנין אותן.**המזבח וקירותיו:
+**מלבנין אותן.** המזבח וקירותיו:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:4:4
@@ -692,7 +692,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:4:4](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:4:4)
 
 
-**מפני הדמים.**שמזין כל השבוע בקיר ובקרן:
+**מפני הדמים.** שמזין כל השבוע בקיר ובקרן:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:4:5
@@ -700,7 +700,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:4:5](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:4:5)
 
 
-**בכפיס של ברזל.**טרואיל"א שסדין בה הטיט:
+**בכפיס של ברזל.** טרואיל"א שסדין בה הטיט:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:4:6
@@ -708,7 +708,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:4:6](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:4:6)
 
 
-**אינו בדין שיניף.**שיהא מונף עליו:
+**אינו בדין שיניף.** שיהא מונף עליו:
 
 
 
@@ -719,7 +719,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:5:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:5:1)
 
 
-**ו' סדרים.**היו הטבעות בשורה אחת ובכל סדר ארבעה טבעות שהן כ"ד טבעות לכ"ד משמרות וי"א ד' סדרים היו של שש שש טבעות שהן נמי כ"ד:
+**ו' סדרים.** היו הטבעות בשורה אחת ובכל סדר ארבעה טבעות שהן כ"ד טבעות לכ"ד משמרות וי"א ד' סדרים היו של שש שש טבעות שהן נמי כ"ד:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:5:2
@@ -727,7 +727,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:5:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:5:2)
 
 
-**שעליהן שוחטין.**נותן צואר הבהמה בטבעת שיש לה ב' ראשין ונועצה בקרקע והצואר תקוע שם ויכול יחיד לשוחטה:
+**שעליהן שוחטין.** נותן צואר הבהמה בטבעת שיש לה ב' ראשין ונועצה בקרקע והצואר תקוע שם ויכול יחיד לשוחטה:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:5:3
@@ -735,7 +735,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:5:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:5:3)
 
 
-**בית המטבחיים.**שקורין מיצקר"ה:
+**בית המטבחיים.** שקורין מיצקר"ה:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:5:4
@@ -743,7 +743,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:5:4](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:5:4)
 
 
-**ועליו.**כלומר באותו מקום ח' עמודים ננסים קצרים ולא גבוהים:
+**ועליו.** כלומר באותו מקום ח' עמודים ננסים קצרים ולא גבוהים:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:5:5
@@ -751,7 +751,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:5:5](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:5:5)
 
 
-**ורביעים של ארז.**כרותות ארזים על גבי שני העמודים ארבע קורות על ח' עמודים:
+**ורביעים של ארז.** כרותות ארזים על גבי שני העמודים ארבע קורות על ח' עמודים:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:5:6
@@ -759,7 +759,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:5:6](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:5:6)
 
 
-**ואונקליות.**יתידות ברזל קבועות בקורות ג' סדרים של יתידות תקעו בכל קורה וקורה סדר זה גבוה מחבירו ואומר אני הנמוך לתלות בו כבש ובאמצעי לתלות בו איל והגבוה לתלות בו פר ומפשיטין ומנתחין ומביאין הקרביים על שלחנות של שיש שלמטה בין העמודים:
+**ואונקליות.** יתידות ברזל קבועות בקורות ג' סדרים של יתידות תקעו בכל קורה וקורה סדר זה גבוה מחבירו ואומר אני הנמוך לתלות בו כבש ובאמצעי לתלות בו איל והגבוה לתלות בו פר ומפשיטין ומנתחין ומביאין הקרביים על שלחנות של שיש שלמטה בין העמודים:
 
 
 
@@ -770,7 +770,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:6:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:6:1)
 
 
-**משוך כלפי הדרום.**שלא היה עומד באמצע בינתים אלא כבין האולם ולמזבח:
+**משוך כלפי הדרום.** שלא היה עומד באמצע בינתים אלא כבין האולם ולמזבח:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:6:2
@@ -778,7 +778,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:6:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:6:2)
 
 
-**רום מעלה חצי אמה.**הרי ו' אמות גובה לי"ב מעלות:
+**רום מעלה חצי אמה.** הרי ו' אמות גובה לי"ב מעלות:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:6:3
@@ -786,7 +786,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:6:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:6:3)
 
 
-**ושלחה.**משך שלה כלפי האולם אמה אמה ורובד שלש כשעלה אמה אמה בשלח שתי מעלות היתה אמה שלישית חלוקה ברובד שלש אמות רחב שוה הרי חמש אמות בשלשה מעלות אמה אמה ורובד שלש שלש כן עשה בשלשה מעלות אחרות שהן חמש אמות הרי עשר אמות והעליונה היתה אמה אמה ורובד ארבע שהן שש אמות הרי ששה עשר אמות העלאה ושש אמות של רום חצי אמה לשנים עשר מעלות הרי עשרים ושתים אמות אין הדבר מכוון לי שכן רום המעלה אינו מאריך במדה כלל ורובד חמש רצפה חלקה ה' אמות היה בעליונה שאצל אולם ולרבי יהודה (*נ"א בג') כ"ג אמות היו וא"א לומר כן שלא להותיר סכום המדה אף רבינו לא עמד במדה זו:
+**ושלחה.** משך שלה כלפי האולם אמה אמה ורובד שלש כשעלה אמה אמה בשלח שתי מעלות היתה אמה שלישית חלוקה ברובד שלש אמות רחב שוה הרי חמש אמות בשלשה מעלות אמה אמה ורובד שלש שלש כן עשה בשלשה מעלות אחרות שהן חמש אמות הרי עשר אמות והעליונה היתה אמה אמה ורובד ארבע שהן שש אמות הרי ששה עשר אמות העלאה ושש אמות של רום חצי אמה לשנים עשר מעלות הרי עשרים ושתים אמות אין הדבר מכוון לי שכן רום המעלה אינו מאריך במדה כלל ורובד חמש רצפה חלקה ה' אמות היה בעליונה שאצל אולם ולרבי יהודה (*נ"א בג') כ"ג אמות היו וא"א לומר כן שלא להותיר סכום המדה אף רבינו לא עמד במדה זו:
 
 
 
@@ -797,7 +797,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:7:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:7:1)
 
 
-**ורחבו עשרים.**כרוחב הבית:
+**ורחבו עשרים.** כרוחב הבית:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:7:2
@@ -805,7 +805,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:7:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:7:2)
 
 
-**מלתריות של מילא.**קורות שקורין יש"ט שיממשין בחומה בין נדבך לנדבך והן של עץ נאה ומיופה זהו של מילא. ולי נראה לשון כלי מילת כ"ש כציורי המעיל:
+**מלתריות של מילא.** קורות שקורין יש"ט שיממשין בחומה בין נדבך לנדבך והן של עץ נאה ומיופה זהו של מילא. ולי נראה לשון כלי מילת כ"ש כציורי המעיל:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:7:3
@@ -813,7 +813,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:7:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:7:3)
 
 
-**על גביו.**על גב פתח אולם:
+**על גביו.** על גב פתח אולם:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:7:4
@@ -821,7 +821,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:7:4](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:7:4)
 
 
-**אמה מזה ואמה מזה.**עודפות על כ' אמה של רחב הפתח וכן חבירתה הרי ראשונה בת כ"ב ושניה כ"ד ושלישית כ"ו ורביעית בת כ"ח וחמישית היא עליונה בת ל':
+**אמה מזה ואמה מזה.** עודפות על כ' אמה של רחב הפתח וכן חבירתה הרי ראשונה בת כ"ב ושניה כ"ד ושלישית כ"ו ורביעית בת כ"ח וחמישית היא עליונה בת ל':
 
 
 
@@ -832,7 +832,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:8:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:8:1)
 
 
-**וכלונסות.**פרק"ס מכותל של היכל לכותלו של אולם למעלה מפתח גבוה מ' קבועות ראשיהן בבנין מכן ומכן כדי שלא יבעט ויפריד כותל אולם מכותל היכל:
+**וכלונסות.** פרק"ס מכותל של היכל לכותלו של אולם למעלה מפתח גבוה מ' קבועות ראשיהן בבנין מכן ומכן כדי שלא יבעט ויפריד כותל אולם מכותל היכל:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:8:2
@@ -840,7 +840,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:8:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:8:2)
 
 
-**קבועות בתקרת האולם.**ותולות למטה באולם שאוחזין בהן פרחי כהונה מפסגין ועולין ליהנות בהדר העטרות שעשו חלם וחביריו בימי חגי זכריה ומלאכי בחלונות עליות האולם לנוי וליופי כעין שעושין שרים לטייל ולהתענג וקוריו ייטו"ש:
+**קבועות בתקרת האולם.** ותולות למטה באולם שאוחזין בהן פרחי כהונה מפסגין ועולין ליהנות בהדר העטרות שעשו חלם וחביריו בימי חגי זכריה ומלאכי בחלונות עליות האולם לנוי וליופי כעין שעושין שרים לטייל ולהתענג וקוריו ייטו"ש:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:8:3
@@ -848,7 +848,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:8:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:8:3)
 
 
-**ומודלה.**כעין דלית טרייל"א:
+**ומודלה.** כעין דלית טרייל"א:
 
 
 ###### R' Shemaiah on Mishnah Middot 3:8:4
@@ -856,7 +856,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:8:4](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/3:8:4)
 
 
-**שלש מאות כהנים.**לפנותה ולפרק משוי גרגירים ואשכולות שתלוי עליה:
+**שלש מאות כהנים.** לפנותה ולפרק משוי גרגירים ואשכולות שתלוי עליה:
 
 
 
@@ -878,7 +878,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:1:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:1:2)
 
 
-**להיכל ולקודש.**להיכל כלפי חוץ ולקודש כלפי פנים:
+**להיכל ולקודש.** להיכל כלפי חוץ ולקודש כלפי פנים:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:1:3
@@ -886,7 +886,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:1:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:1:3)
 
 
-**החיצונות נפתחות כו'.**וכמין איסתרמיטא דרבי יהודה פי' רבינו זכור לטוב יפה יפה במשכנות יחזקאל על המקרא:
+**החיצונות נפתחות כו'.** וכמין איסתרמיטא דרבי יהודה פי' רבינו זכור לטוב יפה יפה במשכנות יחזקאל על המקרא:
 
 
 
@@ -897,7 +897,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:2:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:2:1)
 
 
-**לשער הגדול.**ההיכל:
+**לשער הגדול.** ההיכל:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:2:2
@@ -905,7 +905,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:2:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:2:2)
 
 
-**פשפש.**פנשטרנו"ן:
+**פשפש.** פנשטרנו"ן:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:2:3
@@ -913,7 +913,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:2:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:2:3)
 
 
-**נטל.**הכהן את המפתח בשחרית ופתח את הפשפש שבצפון השער הגדול ונכנס להתא לאחד מן התאים שבזוית צפונית מזרחית של היכל הוא האחרון שבשורה והיה מקצת חללו כנגד עובי כותל היכל חקקו כותלו של היכל כנגד התא ועשו פתח בתא שיכנס ממנו לעובי כותל ההיכל עד שמגיע לפשפש הצפוני שאצל שער הגדול הרי שיכול ליכנס מפשפש להתא ועוד עשו לו פתח לאותו התא כנגד חלל ההיכל ונכנס מהתא להיכל ופותח שם דלתות פנימיות של היכל ושוב דלתות חיצוניות שלו וזהו לרבנן דלקמן חמשה פתחים היו לאותו התא אחד לפשפש ואחד להיכל ולרבי יהודה לא היה צריך התא לשני פתחים הללו שהרי מפשפש היה נכנס בעובי כותל היכל ומהלך בעוביו לצד הדרום עד שעומד בין שני זוגות שערים שבשער הגדול ופתח חיצונות מבפנים ממקום העובי שהוא עומד שם ופנימיות של צד היכל פתח מבחוץ מקום רגליו קרי חוץ כלפי הפנימיות. רבי יהודה לא בעי להאי תא אלא ג' פתחים כשיעור לחביריו אלא אחד מהם למסיבה כמפורש להלן ואף בבנין יחזקאל ה' אמות מונח לפני התא האחרון מכוון חללו כנגד עובי כותלו של היכל לפי החשבון ואפשר להעמיד לו שני פתחים אחד לפשפש וא' להיכל בדברי הימים וה' פתחים לו:
+**נטל.** הכהן את המפתח בשחרית ופתח את הפשפש שבצפון השער הגדול ונכנס להתא לאחד מן התאים שבזוית צפונית מזרחית של היכל הוא האחרון שבשורה והיה מקצת חללו כנגד עובי כותל היכל חקקו כותלו של היכל כנגד התא ועשו פתח בתא שיכנס ממנו לעובי כותל ההיכל עד שמגיע לפשפש הצפוני שאצל שער הגדול הרי שיכול ליכנס מפשפש להתא ועוד עשו לו פתח לאותו התא כנגד חלל ההיכל ונכנס מהתא להיכל ופותח שם דלתות פנימיות של היכל ושוב דלתות חיצוניות שלו וזהו לרבנן דלקמן חמשה פתחים היו לאותו התא אחד לפשפש ואחד להיכל ולרבי יהודה לא היה צריך התא לשני פתחים הללו שהרי מפשפש היה נכנס בעובי כותל היכל ומהלך בעוביו לצד הדרום עד שעומד בין שני זוגות שערים שבשער הגדול ופתח חיצונות מבפנים ממקום העובי שהוא עומד שם ופנימיות של צד היכל פתח מבחוץ מקום רגליו קרי חוץ כלפי הפנימיות. רבי יהודה לא בעי להאי תא אלא ג' פתחים כשיעור לחביריו אלא אחד מהם למסיבה כמפורש להלן ואף בבנין יחזקאל ה' אמות מונח לפני התא האחרון מכוון חללו כנגד עובי כותלו של היכל לפי החשבון ואפשר להעמיד לו שני פתחים אחד לפשפש וא' להיכל בדברי הימים וה' פתחים לו:
 
 
 
@@ -924,7 +924,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:3:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:3:1)
 
 
-**חמשה ע"ג חמשה וחמשה על גביהם.**רוחב התא מפורש לפנינו התא שש וכותל התא חמש בין תאי המערב בין תאי הצפון אבל לאורכו לא ניתן בו שיעור לא במשנה ולא במקרא (*[נ"א ולפי החשבון של רבינו מנחם צריך ג"כ]) ולפי חשבון הנביא צריך רבינו מנחם ג"כ ליתן ט"ז אמה בין אורך התא וכותל ואין במקרא אלא שלשה ושלשים תאים א' תן למערב על פני כל הבית וחמשה לדרום וחמשה לצפון ויונתן כך תירגם חד עסרי דסידרא וי"א וי"א חלל בזה על גב זה כן הגיה רבי:
+**חמשה ע"ג חמשה וחמשה על גביהם.** רוחב התא מפורש לפנינו התא שש וכותל התא חמש בין תאי המערב בין תאי הצפון אבל לאורכו לא ניתן בו שיעור לא במשנה ולא במקרא (*[נ"א ולפי החשבון של רבינו מנחם צריך ג"כ]) ולפי חשבון הנביא צריך רבינו מנחם ג"כ ליתן ט"ז אמה בין אורך התא וכותל ואין במקרא אלא שלשה ושלשים תאים א' תן למערב על פני כל הבית וחמשה לדרום וחמשה לצפון ויונתן כך תירגם חד עסרי דסידרא וי"א וי"א חלל בזה על גב זה כן הגיה רבי:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:3:2
@@ -932,7 +932,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:3:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:3:2)
 
 
-**ובקרן מזרחית צפונית.**כלומר בתא שבקרן מזרחית צפונית של היכל היו חמשה פתחים אתאן לרבנן:
+**ובקרן מזרחית צפונית.** כלומר בתא שבקרן מזרחית צפונית של היכל היו חמשה פתחים אתאן לרבנן:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:3:3
@@ -940,7 +940,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:3:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:3:3)
 
 
-**אחד לפשפש ואחד להיכל.**כבר פירשנו לדבריהם:
+**אחד לפשפש ואחד להיכל.** כבר פירשנו לדבריהם:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:3:4
@@ -948,7 +948,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:3:4](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:3:4)
 
 
-**ואחד למסיבה.**תנא לקמן מסיבה היתה עולה מקרן מזרחית צפונית לקרן צפונית מערבית שבה היו עולין לגגות התאים ובמקרא כתב ופתח הצלע למונח פתח אחד דרך הצפון ופתח אחד לדרום ואומר אני בקרן זוית של צלע זה האחרון בלשונית מזרחית שלו עשו לו פתח במורשא דקרנתא הרי התא הוא פתוח למונח שלפניו במזרח פונה דרך הצפון שהקרן זוית משמש שני צדדין ורגל המסיבה שם הוא בקרן הצפון שמהלכת בצידי התאים כולם ורגליה כלין בקרן התא הזה נמצא פתח הקרן ממנו עולין למסיבה הרי המשנה והמקרא מכוונים ואם לא היה מונח בבית שניתן הפתח כולו לצפון התא והיינו אחד למסיבה דמתני':
+**ואחד למסיבה.** תנא לקמן מסיבה היתה עולה מקרן מזרחית צפונית לקרן צפונית מערבית שבה היו עולין לגגות התאים ובמקרא כתב ופתח הצלע למונח פתח אחד דרך הצפון ופתח אחד לדרום ואומר אני בקרן זוית של צלע זה האחרון בלשונית מזרחית שלו עשו לו פתח במורשא דקרנתא הרי התא הוא פתוח למונח שלפניו במזרח פונה דרך הצפון שהקרן זוית משמש שני צדדין ורגל המסיבה שם הוא בקרן הצפון שמהלכת בצידי התאים כולם ורגליה כלין בקרן התא הזה נמצא פתח הקרן ממנו עולין למסיבה הרי המשנה והמקרא מכוונים ואם לא היה מונח בבית שניתן הפתח כולו לצפון התא והיינו אחד למסיבה דמתני':
 
 
 
@@ -959,7 +959,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:4:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:4:1)
 
 
-**התחתונה.**התא התחתונה:
+**התחתונה.** התא התחתונה:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:4:2
@@ -967,7 +967,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:4:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:4:2)
 
 
-**ה' רוחב ורובד שש.**שיעור התיקרה שע"ג שש אמות שהקורות כונסות במגרעות החומה של היכל אמה אחת לכך נמצאת האמצעית שש רחבה ורובד שלה היא תקרה עליונה של אמצעית שכונסת היא אמה בחומה יותר מתיקרה של תחתונה לכך נמצאת העליונה רוחב שבע:
+**ה' רוחב ורובד שש.** שיעור התיקרה שע"ג שש אמות שהקורות כונסות במגרעות החומה של היכל אמה אחת לכך נמצאת האמצעית שש רחבה ורובד שלה היא תקרה עליונה של אמצעית שכונסת היא אמה בחומה יותר מתיקרה של תחתונה לכך נמצאת העליונה רוחב שבע:
 
 
 
@@ -978,7 +978,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:5:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:5:1)
 
 
-**לגגות התאים.**לראות בבדק הבית: !ה"ג הולך כל פני הצפון של היכל דרך גגות התאים:
+**לגגות התאים.** לראות בבדק הבית: !ה"ג הולך כל פני הצפון של היכל דרך גגות התאים:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:5:2
@@ -986,7 +986,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:5:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:5:2)
 
 
-**היה מהלך בדרום.**היכל מעל גגות התאים עד שהוא מגיע בבין קדש הקדשים ובין ההיכל ושם פתח לעליות תקרה ומעזיבה שעל כל אורך סיפון הבית שמבפנים ובפתחה של עלייה בפנים על המערכה היו שני כלונסות זקופות למעלה כלפי גג הבית ובין הכלונסות שליבות שבהן עולין לגגה של עלייה ובראשן פספסין בראשי כלונסות של מטה שראשן העב הופכין למטה וחודו של כלונסות הדק זוקפין למעלה שם היו פספסין וגיזרין מונחין כלפי של אמה טרקסין והן מבדילין בעליה בין עליית ההיכל ובין עליית קדשי הקדשים ובפ' הוציאו לו (יומא דף נד.) אמרו שתים פרכות בדביר וב' כנגדן בעלייה כדי להפסיק בין ב' עליות:
+**היה מהלך בדרום.** היכל מעל גגות התאים עד שהוא מגיע בבין קדש הקדשים ובין ההיכל ושם פתח לעליות תקרה ומעזיבה שעל כל אורך סיפון הבית שמבפנים ובפתחה של עלייה בפנים על המערכה היו שני כלונסות זקופות למעלה כלפי גג הבית ובין הכלונסות שליבות שבהן עולין לגגה של עלייה ובראשן פספסין בראשי כלונסות של מטה שראשן העב הופכין למטה וחודו של כלונסות הדק זוקפין למעלה שם היו פספסין וגיזרין מונחין כלפי של אמה טרקסין והן מבדילין בעליה בין עליית ההיכל ובין עליית קדשי הקדשים ובפ' הוציאו לו (יומא דף נד.) אמרו שתים פרכות בדביר וב' כנגדן בעלייה כדי להפסיק בין ב' עליות:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:5:3
@@ -994,7 +994,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:5:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:5:3)
 
 
-**ולולים.**ארובות פתוחות לעליית קדש הקדשים שדרך שם משלשלין את האומנין למטה בדביר לבדוק סדקי הכתלים וכדי שלא יזונו עיניהם מזיו שכינה מורידין אותן בתיבות:
+**ולולים.** ארובות פתוחות לעליית קדש הקדשים שדרך שם משלשלין את האומנין למטה בדביר לבדוק סדקי הכתלים וכדי שלא יזונו עיניהם מזיו שכינה מורידין אותן בתיבות:
 
 
 
@@ -1005,7 +1005,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:6:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:6:1)
 
 
-**ההיכל מאה על מאה.**מפורש לפניו ממזרח למערב מצפון לדרום ועל רום מאה מפרש עכשיו:
+**ההיכל מאה על מאה.** מפורש לפניו ממזרח למערב מצפון לדרום ועל רום מאה מפרש עכשיו:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:6:2
@@ -1013,7 +1013,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:6:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:6:2)
 
 
-**האוטם שש אמות.**המפתן גבוה מהארץ שש אמה בבנין אטום חומה סתומה וצריך לומר מעלות היו באולם שמהן עולים על המפתן ומורדות בהיכל לירד בהן מהמפתן:
+**האוטם שש אמות.** המפתן גבוה מהארץ שש אמה בבנין אטום חומה סתומה וצריך לומר מעלות היו באולם שמהן עולים על המפתן ומורדות בהיכל לירד בהן מהמפתן:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:6:3
@@ -1021,7 +1021,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:6:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:6:3)
 
 
-**גובהו.**[של] כותל מהאוטם ומעלה ארבעים אמה:
+**גובהו.** [של] כותל מהאוטם ומעלה ארבעים אמה:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:6:4
@@ -1029,7 +1029,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:6:4](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:6:4)
 
 
-**אמה כיור.**ציורין וצורות באמה אחת:
+**אמה כיור.** ציורין וצורות באמה אחת:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:6:5
@@ -1037,7 +1037,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:6:5](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:6:5)
 
 
-**ואמתים בית דילפה.**מקום עשו שם אם ידלף הבית יקלח לחוץ:
+**ואמתים בית דילפה.** מקום עשו שם אם ידלף הבית יקלח לחוץ:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:6:6
@@ -1045,7 +1045,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:6:6](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:6:6)
 
 
-**ואמה תיקרה.**הוא הסיפון ועליה מעזיבה עובי אמה וגובה של עליה מהסיפון ומעלה ארבעים אמה ושוב אמה כיור ואמתים בית דילפה בראש העלייה כמו (*בקרוי יעב"ץ) בקלע הבית ואמתים תיקרה ומעזיבה למעלה כמו למטה ושלש אמות מעקה סביב גג המעזיבה וגג עשוי על המעזיבה משפע ועולה עד לשוה גובהו של מעקה:
+**ואמה תיקרה.** הוא הסיפון ועליה מעזיבה עובי אמה וגובה של עליה מהסיפון ומעלה ארבעים אמה ושוב אמה כיור ואמתים בית דילפה בראש העלייה כמו (*בקרוי יעב"ץ) בקלע הבית ואמתים תיקרה ומעזיבה למעלה כמו למטה ושלש אמות מעקה סביב גג המעזיבה וגג עשוי על המעזיבה משפע ועולה עד לשוה גובהו של מעקה:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:6:7
@@ -1053,7 +1053,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:6:7](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:6:7)
 
 
-**ואמה כלה עורב.**מהמעקה ולמעלה שפודים נעוצין בגג אמה גובהו לכלא ולמימנע העוף מעליו שלא יטנף: ר' יהודה לא צידד לאמה כלה עורב ומגביה המעקה ארבע והרי ק' אמה: מסיבה וכותלה שמנה הורדת (משם) המים וכותלה שמנה זה שיעור המשנה אבל למקרא צריך לעשותן של עשרה מתוך שממעט ברוחב התא מיכן שכן כתב ורוחב הצלע ארבע אמות הרי מיעט בתאים ארבע אמות מזה ומזה כנגדן הרחיב מסיבה והורדה בד' אמות למלאות ע' רחב בהיכל לאחוריו כך השיב לי רבינו ולחבירי:
+**ואמה כלה עורב.** מהמעקה ולמעלה שפודים נעוצין בגג אמה גובהו לכלא ולמימנע העוף מעליו שלא יטנף: ר' יהודה לא צידד לאמה כלה עורב ומגביה המעקה ארבע והרי ק' אמה: מסיבה וכותלה שמנה הורדת (משם) המים וכותלה שמנה זה שיעור המשנה אבל למקרא צריך לעשותן של עשרה מתוך שממעט ברוחב התא מיכן שכן כתב ורוחב הצלע ארבע אמות הרי מיעט בתאים ארבע אמות מזה ומזה כנגדן הרחיב מסיבה והורדה בד' אמות למלאות ע' רחב בהיכל לאחוריו כך השיב לי רבינו ולחבירי:
 
 
 
@@ -1064,7 +1064,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:7:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:7:1)
 
 
-**והאולם עודף עליו כו'.**מלבד החליפות צריך להרחיב כותלי האולם לצפון כנגד התא להמסיבה והכותל ולדרום כנגד התא והורדת מים וכותלה שהן י"ט אמות מזה ומזה וצורך היה לו כן לחזק ולתקף בנין גבוה כזה שכן שלמה עשאו ק"כ גבוה כדכתיב בדברי הימים אע"פ שגובה הבית בל' כל שכן בני הגולה שהרימו היכל ק' והם עשו באולם ושו נדבק בכותלי בית החליפות הרי לך מאה לפניו:
+**והאולם עודף עליו כו'.** מלבד החליפות צריך להרחיב כותלי האולם לצפון כנגד התא להמסיבה והכותל ולדרום כנגד התא והורדת מים וכותלה שהן י"ט אמות מזה ומזה וצורך היה לו כן לחזק ולתקף בנין גבוה כזה שכן שלמה עשאו ק"כ גבוה כדכתיב בדברי הימים אע"פ שגובה הבית בל' כל שכן בני הגולה שהרימו היכל ק' והם עשו באולם ושו נדבק בכותלי בית החליפות הרי לך מאה לפניו:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:7:2
@@ -1072,7 +1072,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:7:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:7:2)
 
 
-**סכינים.**בלשון ערבי חלפא:
+**סכינים.** בלשון ערבי חלפא:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:7:3
@@ -1080,7 +1080,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:7:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:7:3)
 
 
-**צר מאחוריו.**ע' אמה:
+**צר מאחוריו.** ע' אמה:
 
 
 ###### R' Shemaiah on Mishnah Middot 4:7:4
@@ -1088,7 +1088,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:7:4](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/4:7:4)
 
 
-**ורחב מלפניו.**ק' אמה:
+**ורחב מלפניו.** ק' אמה:
 
 
 
@@ -1102,7 +1102,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/5:1:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/5:1:1)
 
 
-**כל העזרה היתה קפ"ז.**מגובה של עזרת ישראל עד לאחורי הכפורת כמו שמפרש באורך ורחבה קל"ה בעזרת נשים שהרוחב לא שונה שכותלי כל העזרות כולן הולכות בשוה ובמישור מן הצפון לדרום מפרש לו מה היה משמשת העזרה הכבש לעצמו שלשים אורך מקום הטבעות כ"ד אמות שלחנות של שיש בשש עמודים הננסים שנויים בפרק שלישי והנותר הוא עשרים וחמש אמות פרוס אותו בין כבש לכותל מזה ובין מקום הננסין מצד א':
+**כל העזרה היתה קפ"ז.** מגובה של עזרת ישראל עד לאחורי הכפורת כמו שמפרש באורך ורחבה קל"ה בעזרת נשים שהרוחב לא שונה שכותלי כל העזרות כולן הולכות בשוה ובמישור מן הצפון לדרום מפרש לו מה היה משמשת העזרה הכבש לעצמו שלשים אורך מקום הטבעות כ"ד אמות שלחנות של שיש בשש עמודים הננסים שנויים בפרק שלישי והנותר הוא עשרים וחמש אמות פרוס אותו בין כבש לכותל מזה ובין מקום הננסין מצד א':
 
 
 
@@ -1113,7 +1113,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/5:3:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/5:3:1)
 
 
-**שם היו מולחין עורות קדשים.**לכך נקרא פרוה על שם עורות הפרים שבה דומיא דחברותיה שנקראו על שם מעשיהן וזכר לדבר זהב פרוים (ד"ה ב ג) שדומה לדם הפרים אבל בית טבילה שעל גבה פרוה ?מגושא בנאו ועשאה דומה לדומה:
+**שם היו מולחין עורות קדשים.** לכך נקרא פרוה על שם עורות הפרים שבה דומיא דחברותיה שנקראו על שם מעשיהן וזכר לדבר זהב פרוים (ד"ה ב ג) שדומה לדם הפרים אבל בית טבילה שעל גבה פרוה ?מגושא בנאו ועשאה דומה לדומה:
 
 
 ###### R' Shemaiah on Mishnah Middot 5:3:2
@@ -1121,7 +1121,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/5:3:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/5:3:2)
 
 
-**בית טבילה.**בחול שבנו על גב שער המים אמת נ"ל:
+**בית טבילה.** בחול שבנו על גב שער המים אמת נ"ל:
 
 
 
@@ -1132,7 +1132,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/5:4:1](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/5:4:1)
 
 
-**לשכת כ"ג.**לשכת פרהדרין:
+**לשכת כ"ג.** לשכת פרהדרין:
 
 
 ###### R' Shemaiah on Mishnah Middot 5:4:2
@@ -1140,7 +1140,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/5:4:2](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/5:4:2)
 
 
-**היתה אחורי שתיהן.**אחד לשכת הגולה ואחד לשכת הגזית:
+**היתה אחורי שתיהן.** אחד לשכת הגולה ואחד לשכת הגזית:
 
 
 ###### R' Shemaiah on Mishnah Middot 5:4:3
@@ -1148,7 +1148,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/5:4:3](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/5:4:3)
 
 
-**וגג שלשתן שוה.**למעלה:
+**וגג שלשתן שוה.** למעלה:
 
 
 ###### R' Shemaiah on Mishnah Middot 5:4:4
@@ -1156,7 +1156,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/5:4:4](https://torahapp.org/share/book/R%27%20Shemaiah%20on%20Mishnah%20Middot/r/5:4:4)
 
 
-**בור הגולה.**מים מתוקים לשתיה ואמת המים להדחה:
+**בור הגולה.** מים מתוקים לשתיה ואמת המים להדחה:
 
 
 
@@ -3784,7 +3784,7 @@ Version (He): Al Gozalav Yerahef, Motar Kinnim by Rabbi Yitzhak Aizik of Komarno
 [https://torahapp.org/share/book/Motar%20Kinnim/r/1:1:1](https://torahapp.org/share/book/Motar%20Kinnim/r/1:1:1)
 
 
-**חַטַּאת.**למטה י[י]מצה אל יסוד המזבח שהשירי[י]ם מתמצין אל יסוד המזבח ולא אל הסובב:
+**חַטַּאת.** למטה י[י]מצה אל יסוד המזבח שהשירי[י]ם מתמצין אל יסוד המזבח ולא אל הסובב:
 
 
 ###### Motar Kinnim 1:1:2
@@ -4012,7 +4012,7 @@ Version (He): Al Gozalav Yerahef, Motar Kinnim by Rabbi Yitzhak Aizik of Komarno
 [https://torahapp.org/share/book/Motar%20Kinnim/r/3:1:1](https://torahapp.org/share/book/Motar%20Kinnim/r/3:1:1)
 
 
-**בַּמֶּה דְבָרִים אֲמוּרִים**אפירקא קמא קאי, ובבבא הזה אין חילוק בין ששלש לזו כולן סתומת ביחד ובין שכל קן בפ"ע סתומה ונתערבו של שני נשים ואינו ניכר, הכל **מֶחֱצָה כָשֵׁר וּמֶחֱצָה פָסוּל**. למעלה כשר עולת ולמטה כשר החטא':
+**בַּמֶּה דְבָרִים אֲמוּרִים** אפירקא קמא קאי, ובבבא הזה אין חילוק בין ששלש לזו כולן סתומת ביחד ובין שכל קן בפ"ע סתומה ונתערבו של שני נשים ואינו ניכר, הכל **מֶחֱצָה כָשֵׁר וּמֶחֱצָה פָסוּל**. למעלה כשר עולת ולמטה כשר החטא':
 
 
 
@@ -4023,7 +4023,7 @@ Version (He): Al Gozalav Yerahef, Motar Kinnim by Rabbi Yitzhak Aizik of Komarno
 [https://torahapp.org/share/book/Motar%20Kinnim/r/3:2:1](https://torahapp.org/share/book/Motar%20Kinnim/r/3:2:1)
 
 
-**אַחַת לָזוֹ**כאן מיירי בין שהם סתומת ביחד ובין שכל קן בפ"ע סתומה:
+**אַחַת לָזוֹ** כאן מיירי בין שהם סתומת ביחד ובין שכל קן בפ"ע סתומה:
 
 
 ###### Motar Kinnim 3:2:2
@@ -4069,7 +4069,7 @@ Version (He): Al Gozalav Yerahef, Motar Kinnim by Rabbi Yitzhak Aizik of Komarno
 [https://torahapp.org/share/book/Motar%20Kinnim/r/3:4:1](https://torahapp.org/share/book/Motar%20Kinnim/r/3:4:1)
 
 
-**חַטָּאת לָזוֹ**מפורש**וְעוֹלָה לָזוֹ** מפורש בקן אחד, וקן אחד סתומה, וקן מפורשת, ולא נתפרשו הבעלים היינו שאינו ידוע של מי הוא כי אינו ניכר בין חטאת לעולה, **אֵין כָּשֵׁר אֶלָּא סְתוּמָה**. אבל שני המפורשים פסולים, דילמא עשה חטאת למעלה ועולה למטה כי מיירי בשאינו ניכר איזה לחטאת ואיזה לעולה. ולאפוקי מדרב[א] דאמר (זבחים עג ע"ב) השתא דאמר רבנן לא תקריב אי מקריב לא מרצה קמ"ל דסתומת כשר[ות] אף שהכא מיירי שאינו יודע איזה סתומת ואיזה מפורשת אלא שכל קן עומד בפ"ע ולכתחלה הכל פסול אבל בדיעבד הכל כשר. ולדעתי מפורשת היינו שנתפרשו הבעלים של מי החטאת ושל מי העולה ונשכח למי החטאת ולמי העולה וגם אינו ניכר איזה חטאת ואיז' עולה. דוק היטב כי קיימא לן אין ברירה ולמה מחצה כשר? אלא על כרחך בנתפרשו הבעלים ונתערב, דיקריב כל אחת למי שהוא:
+**חַטָּאת לָזוֹ** מפורש **וְעוֹלָה לָזוֹ** מפורש בקן אחד, וקן אחד סתומה, וקן מפורשת, ולא נתפרשו הבעלים היינו שאינו ידוע של מי הוא כי אינו ניכר בין חטאת לעולה, **אֵין כָּשֵׁר אֶלָּא סְתוּמָה**. אבל שני המפורשים פסולים, דילמא עשה חטאת למעלה ועולה למטה כי מיירי בשאינו ניכר איזה לחטאת ואיזה לעולה. ולאפוקי מדרב[א] דאמר (זבחים עג ע"ב) השתא דאמר רבנן לא תקריב אי מקריב לא מרצה קמ"ל דסתומת כשר[ות] אף שהכא מיירי שאינו יודע איזה סתומת ואיזה מפורשת אלא שכל קן עומד בפ"ע ולכתחלה הכל פסול אבל בדיעבד הכל כשר. ולדעתי מפורשת היינו שנתפרשו הבעלים של מי החטאת ושל מי העולה ונשכח למי החטאת ולמי העולה וגם אינו ניכר איזה חטאת ואיז' עולה. דוק היטב כי קיימא לן אין ברירה ולמה מחצה כשר? אלא על כרחך בנתפרשו הבעלים ונתערב, דיקריב כל אחת למי שהוא:
 
 
 
@@ -4131,7 +4131,7 @@ Version (He): Al Gozalav Yerahef, Motar Kinnim by Rabbi Yitzhak Aizik of Komarno
 [https://torahapp.org/share/book/Motar%20Kinnim/r/3:6:5](https://torahapp.org/share/book/Motar%20Kinnim/r/3:6:5)
 
 
-**נְתָנָתַם לַכֹּהֵן וְאֵין יָדוּעַ מַה נָּתְנָה** אם שני תורים ושני בני יונה או כולם תורים וכולם בני יונה או נתנה תור לעולה ובן יונה לחטאת או להיפוך, והכהן **אֵין יָדוּעַ מֶה עָשָׂה**אפשר עשה כולן למעלה או כולן למטה או אפשר עתה נדרה למטה וניפסול והחובה עשה חטאת למעלה ועולה למטה מעתה ניפסול הכל, או אפשר עשה חובה חטאתה למטה וניכשור חטאתה וגם העולת עשה למטה וניפסלו העולת. ולתקן כל זה תביא שתי תורים ושני בני יונה כולן עולת לנדרה שהרי אינה יודעת מה קבעה, אם תורים או בני יונה, והראשוני' אפשר ניפסלו, ועוד תביא שתים שתי עולת לחובתה וחטאת אחת כי חטאת מוכרחת להביא, [ש]אפשר [ש]ניפסול חטאת', ושתי עולת מוכרחת להביא כי אינה יודעת איזה מין הביא, אם חטאתה של עכשיו תור אפשר כבר יצאה ידי חובתה בחטאת בהקרבה ראשונה וחטאת הראשונה אפשר היה בן יונה. מעתה מוכרחת להביא בן יונה ממין חטאת שיצא' ידי חובתה ובבן יונה אינה יצאה דילמא ניפסול החטאת הראשון וחטאתה של עכשיו הוא תור. ואפשר היו כל אלו הדרכים בהיפוך. ומספק זה צריכה להביא שני עולת וחטאת א'. דבשלמא לעיל דהכהן עשה שתים למעלה ושתים למטה, אם כן בהכרח שיש לו או שני עולת כשרים וחטאת אחת או עכ"פ לפחות עולה אחת כשירה, אם כן בהקריב עולה וחטאת יוצא ידי כל אבל בכאן שאפשר [ש]ניפסול הכל ואפשר החטאת כשירה והשאר הכל פסול, אם כן מוכרח להביא כנ"ל:
+**נְתָנָתַם לַכֹּהֵן וְאֵין יָדוּעַ מַה נָּתְנָה** אם שני תורים ושני בני יונה או כולם תורים וכולם בני יונה או נתנה תור לעולה ובן יונה לחטאת או להיפוך, והכהן **אֵין יָדוּעַ מֶה עָשָׂה** אפשר עשה כולן למעלה או כולן למטה או אפשר עתה נדרה למטה וניפסול והחובה עשה חטאת למעלה ועולה למטה מעתה ניפסול הכל, או אפשר עשה חובה חטאתה למטה וניכשור חטאתה וגם העולת עשה למטה וניפסלו העולת. ולתקן כל זה תביא שתי תורים ושני בני יונה כולן עולת לנדרה שהרי אינה יודעת מה קבעה, אם תורים או בני יונה, והראשוני' אפשר ניפסלו, ועוד תביא שתים שתי עולת לחובתה וחטאת אחת כי חטאת מוכרחת להביא, [ש]אפשר [ש]ניפסול חטאת', ושתי עולת מוכרחת להביא כי אינה יודעת איזה מין הביא, אם חטאתה של עכשיו תור אפשר כבר יצאה ידי חובתה בחטאת בהקרבה ראשונה וחטאת הראשונה אפשר היה בן יונה. מעתה מוכרחת להביא בן יונה ממין חטאת שיצא' ידי חובתה ובבן יונה אינה יצאה דילמא ניפסול החטאת הראשון וחטאתה של עכשיו הוא תור. ואפשר היו כל אלו הדרכים בהיפוך. ומספק זה צריכה להביא שני עולת וחטאת א'. דבשלמא לעיל דהכהן עשה שתים למעלה ושתים למטה, אם כן בהכרח שיש לו או שני עולת כשרים וחטאת אחת או עכ"פ לפחות עולה אחת כשירה, אם כן בהקריב עולה וחטאת יוצא ידי כל אבל בכאן שאפשר [ש]ניפסול הכל ואפשר החטאת כשירה והשאר הכל פסול, אם כן מוכרח להביא כנ"ל:
 
 
 ###### Motar Kinnim 3:6:6
@@ -4211,7 +4211,7 @@ Version (He): Al Gozalav Yerahef, Motar Kinnim by Rabbi Yitzhak Aizik of Komarno
 [https://torahapp.org/share/book/Motar%20Kinnim/r/3:6:15](https://torahapp.org/share/book/Motar%20Kinnim/r/3:6:15)
 
 
-**מֵסִיר שָׂפָה**שכינה **לְנֶאֱמָנִים** מי שאין בו אלא הדבור והשיחה של תורה ואין בו חיות פנימי:
+**מֵסִיר שָׂפָה** שכינה **לְנֶאֱמָנִים** מי שאין בו אלא הדבור והשיחה של תורה ואין בו חיות פנימי:
 
 
 ###### Motar Kinnim 3:6:16
@@ -4219,7 +4219,7 @@ Version (He): Al Gozalav Yerahef, Motar Kinnim by Rabbi Yitzhak Aizik of Komarno
 [https://torahapp.org/share/book/Motar%20Kinnim/r/3:6:16](https://torahapp.org/share/book/Motar%20Kinnim/r/3:6:16)
 
 
-**וְטַעַם**של**זְקֵנִים**הללו**יִקָּח** שאין להם טעם מתיקות ידידות חביבות התורה, עם נבל ולא חכם שהלכו כל ימי חייהם בנובלת התורה ואין מוסרין עצמן ליטעום מנגה אור הזוהר ומרן האר"י, מתיקות התורה ורזיה עד כלות הנפש:
+**וְטַעַם** של **זְקֵנִים** הללו **יִקָּח** שאין להם טעם מתיקות ידידות חביבות התורה, עם נבל ולא חכם שהלכו כל ימי חייהם בנובלת התורה ואין מוסרין עצמן ליטעום מנגה אור הזוהר ומרן האר"י, מתיקות התורה ורזיה עד כלות הנפש:
 
 
 ###### Motar Kinnim 3:6:17
@@ -4474,7 +4474,7 @@ Version (He): Petah Einayim, Livorno, 1790 (Segments: 191, License: Public Domai
 [https://torahapp.org/share/book/Zeroa%20Yamin/r/1:5:2](https://torahapp.org/share/book/Zeroa%20Yamin/r/1:5:2)
 
 
-**וסופו יורש גהינם**נקט לה בלשון ירושה משום דאמרו רז״ל כל אדם יש לו שני חלקים אחד בג״ע וא׳ בגהינם זכה נוטל חלקו וחלק חבירו בג״ע לא זכה נוטל חלקו וחלק חבירו בגיהנם וזה שלא זכה יורש חלק חבירו בגהינם.
+**וסופו יורש גהינם** נקט לה בלשון ירושה משום דאמרו רז״ל כל אדם יש לו שני חלקים אחד בג״ע וא׳ בגהינם זכה נוטל חלקו וחלק חבירו בג״ע לא זכה נוטל חלקו וחלק חבירו בגיהנם וזה שלא זכה יורש חלק חבירו בגהינם.
 
 
 ###### Zeroa Yamin 1:5:3
@@ -17880,10 +17880,10 @@ Version (He): Hon Ashir, Amsterdam, 1731 (Segments: 210, License: Public Domain)
 [https://torahapp.org/share/book/Hon%20Ashir%20on%20Mishnah%20Shabbat/r/1:1:1](https://torahapp.org/share/book/Hon%20Ashir%20on%20Mishnah%20Shabbat/r/1:1:1)
 
 
-**בְּלִי פַחַד שְׁבָא קָצִיר בְּעֵת מוֹעֵד.
-אֱכוֹל וּשְׁתֶה בְּכוֹס יַיִן וּבִשְׂמֹאלָךְ.
-כְּמוֹ יִצְחָק בְּעֵת בָּצִיר תְּהֶא סוֹעֵד. 
-וְיִרָאֵה וְיִמָצֵא אֱלֹהִים לָךְ:**
+**בְּלִי פַחַד שְׁבָא קָצִיר בְּעֵת מוֹעֵד.**
+**אֱכוֹל וּשְׁתֶה בְּכוֹס יַיִן וּבִשְׂמֹאלָךְ.**
+**כְּמוֹ יִצְחָק בְּעֵת בָּצִיר תְּהֶא סוֹעֵד.** 
+**וְיִרָאֵה וְיִמָצֵא אֱלֹהִים לָךְ:**
 
 
 ###### Hon Ashir on Mishnah Shabbat 1:1:2
@@ -25265,10 +25265,10 @@ Version (He): Hon Ashir, Amsterdam, 1731 (Segments: 71, License: Public Domain)
 [https://torahapp.org/share/book/Hon%20Ashir%20on%20Mishnah%20Yevamot/r/1:1:1](https://torahapp.org/share/book/Hon%20Ashir%20on%20Mishnah%20Yevamot/r/1:1:1)
 
 
-**וְנָשִׁים אִם לְךָ יִהְיוּ שְׂמַח אִתָּם.
-וְתִפְאֶרֶת יְדֹוָד אָז בְּךָ הוֹלֵם.
-וְגוּף קָדוֹשׁ וְחוֹסֶן יַעֲקֹב אִישׁ תָּם.
-בְּךָ יִהְיֶה וְלֹא תִהְיֶה כְּאִישׁ חוֹלֵם.**
+**וְנָשִׁים אִם לְךָ יִהְיוּ שְׂמַח אִתָּם.**
+**וְתִפְאֶרֶת יְדֹוָד אָז בְּךָ הוֹלֵם.**
+**וְגוּף קָדוֹשׁ וְחוֹסֶן יַעֲקֹב אִישׁ תָּם.**
+**בְּךָ יִהְיֶה וְלֹא תִהְיֶה כְּאִישׁ חוֹלֵם.**
 
 
 ###### Hon Ashir on Mishnah Yevamot 1:1:2
@@ -30071,10 +30071,10 @@ Version (He): Hon Ashir, Amsterdam, 1731 (Segments: 99, License: Public Domain)
 [https://torahapp.org/share/book/Hon%20Ashir%20on%20Mishnah%20Bava%20Kamma/r/1:1:1](https://torahapp.org/share/book/Hon%20Ashir%20on%20Mishnah%20Bava%20Kamma/r/1:1:1)
 
 
-**בְּשׁוֹק יָמִין כְּמֹשֶה תַּחֲרוֹק שֵׁן 
-יְשׁוּעוֹת מִנְּזִיקִין תֶּחֱזֶה סָבִיב 
-אֲשֶׁר נֶצַח לְמוּלָךְ עֵר וְגַם יָשֵׁן 
-יְדֹוָד עִם צְבָאוֹת רוּם כְּבֵן חָבִיב**
+**בְּשׁוֹק יָמִין כְּמֹשֶה תַּחֲרוֹק שֵׁן** 
+**יְשׁוּעוֹת מִנְּזִיקִין תֶּחֱזֶה סָבִיב** 
+**אֲשֶׁר נֶצַח לְמוּלָךְ עֵר וְגַם יָשֵׁן** 
+**יְדֹוָד עִם צְבָאוֹת רוּם כְּבֵן חָבִיב**
 
 
 ###### Hon Ashir on Mishnah Bava Kamma 1:1:2
@@ -36195,10 +36195,10 @@ Version (He): Hon Ashir, Amsterdam, 1731 (Segments: 67, License: Public Domain)
 [https://torahapp.org/share/book/Hon%20Ashir%20on%20Mishnah%20Zevachim/r/1:1:1](https://torahapp.org/share/book/Hon%20Ashir%20on%20Mishnah%20Zevachim/r/1:1:1)
 
 
-**אֱלֹהֵי הַצְבָאוֹת אַהֲרֹן יִגְדָל.
-בְּחָכְמַת הַקֳּדָשִׁים הוֹד מְעוֹן קָדְשׁוֹ.
-וְעַמּוּד שֶׁשְּׁמוֹ בוֹעַז כְּמוֹ מִגְדָל.
-בְּעֵת יִשְׁרוֹק הֲלֹא תָקוּם בְּמִקְדָשׁוֹ.**
+**אֱלֹהֵי הַצְבָאוֹת אַהֲרֹן יִגְדָל.**
+**בְּחָכְמַת הַקֳּדָשִׁים הוֹד מְעוֹן קָדְשׁוֹ.**
+**וְעַמּוּד שֶׁשְּׁמוֹ בוֹעַז כְּמוֹ מִגְדָל.**
+**בְּעֵת יִשְׁרוֹק הֲלֹא תָקוּם בְּמִקְדָשׁוֹ.**
 
 
 ###### Hon Ashir on Mishnah Zevachim 1:1:2
@@ -40517,10 +40517,10 @@ Version (He): Hon Ashir, Amsterdam, 1731 (Segments: 110, License: Public Domain)
 [https://torahapp.org/share/book/Hon%20Ashir%20on%20Mishnah%20Kelim/r/1:1:1](https://torahapp.org/share/book/Hon%20Ashir%20on%20Mishnah%20Kelim/r/1:1:1)
 
 
-**יְסוֹד שׁוֹרֵק מְלֹא פוּם לוֹ פְרִי דַעַת.
-וְיוֹסֵף טַהֲרוֹת עַל אוֹת בְּרִית קֹדֶֹש.
-בְּכֵן אָז יַהֲפוֹךְ אֵל חַי לְתוֹלַעַת.
-בְּלָבָן עָז כְּזִיו שַׁדַּי בְּכָל חֹדֶשׁ:**
+**יְסוֹד שׁוֹרֵק מְלֹא פוּם לוֹ פְרִי דַעַת.**
+**וְיוֹסֵף טַהֲרוֹת עַל אוֹת בְּרִית קֹדֶֹש.**
+**בְּכֵן אָז יַהֲפוֹךְ אֵל חַי לְתוֹלַעַת.**
+**בְּלָבָן עָז כְּזִיו שַׁדַּי בְּכָל חֹדֶשׁ:**
 
 
 ###### Hon Ashir on Mishnah Kelim 1:1:2
@@ -45472,9 +45472,9 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Marit%20HaAyin%20on%20Pirkei%20Avot/r/1:1:1](https://torahapp.org/share/book/Marit%20HaAyin%20on%20Pirkei%20Avot/r/1:1:1)
 
 
-**הלכה למשה מסיני שאין אליהו הנביא זכור לטוב בא לטמא ולטהר וכו' וחכמים אומרים וכו' אלא לעשות שלום בעולם שנאמר הנה אנכי שלח לכם את אליה הנביא ונאמר והשיב לב אבות וכו'.** אפשר לרמוז לעשות רמז עשו ת' גונדא דיליה לאבדם וזה רמז לעשות. וכשימחה עשו שהוא מספר שלום אז יהיה ש' בעולם רמז ליקבה"ו שלום יסוד עולם מ'. וז"ש הנה שעשו סט"א שהוא קנה כמ"ש ברעיא מהימנא תשבר הקו"ף ומקנה יעשה הנה ויקים את סוכת דוד וז"ש הנה אנכי יהיה הנה בכח אנכי ויבא אליהו הנביא זכור לטוב במהרה בימינו לראות בטוב ה' בארץ **חיים: 
-מסכתא זו נקראת מסכת אבות וכתבו המפרשים שהטעם שבה שלשלת הקבלה ממשה רבינו ע"ה עד סוף התנאים והן הן אבות ישראל. ואע"ג דאמרינן אין קורין אבות אלא לשלשה. אפשר דכי האי גונא דשם זה כולל ממשה רבינו ע"ה וכל קדושים ע"ס התנאים לית לן בה אמנם לפי מ"ש הר"ן והריטב"א והבאתיו בקונטריס פה אחד גבי ועכשיו קרבנו וכו' דהא דאין קורין אבות אינו אלא בתפילה ניחא: 
-ודרך רמז אפשר דקרא מסכתא זו אבות לעורר לב איש ישראל דחייבים אנחנו לקבל דבריהם כמצות אבות על בנים וכמה זכו בני יונדב בן רכב על ששמרו מצות אביהם ולא תימא משנת חסידים היא זו וכה תאמר לא חסיד אני להכי אסיק שמא אבות כלומר הרי אלו מעשה אבות. ובזה תשביל להטיב להדמות לאבותיך. ועוד דאם תקבל עליך אהניא לך זכות אבות להיות לך לעזר ומגן לאשר ולקיים ועוד רמז כי אבות גימטריא קדוש עם הכולל דמי שמקיים דבריהם נקרא קדוש. ועוד רמז כי אבות גימטריא שפל עם הכולל דמי שהוא עניו באמת יהיה נקל לקיים הכל ויהיה קדוש גימטריא שפל והוא כמספר אבות:**
+**הלכה למשה מסיני שאין אליהו הנביא זכור לטוב בא לטמא ולטהר וכו' וחכמים אומרים וכו' אלא לעשות שלום בעולם שנאמר הנה אנכי שלח לכם את אליה הנביא ונאמר והשיב לב אבות וכו'.** אפשר לרמוז לעשות רמז עשו ת' גונדא דיליה לאבדם וזה רמז לעשות. וכשימחה עשו שהוא מספר שלום אז יהיה ש' בעולם רמז ליקבה"ו שלום יסוד עולם מ'. וז"ש הנה שעשו סט"א שהוא קנה כמ"ש ברעיא מהימנא תשבר הקו"ף ומקנה יעשה הנה ויקים את סוכת דוד וז"ש הנה אנכי יהיה הנה בכח אנכי ויבא אליהו הנביא זכור לטוב במהרה בימינו לראות בטוב ה' בארץ **חיים:** 
+**מסכתא** זו נקראת מסכת **אבות וכתבו המפרשים שהטעם שבה שלשלת הקבלה ממשה רבינו ע"ה עד סוף התנאים והן הן אבות ישראל. ואע"ג דאמרינן אין קורין אבות אלא לשלשה. אפשר דכי האי גונא דשם זה כולל ממשה רבינו ע"ה וכל קדושים ע"ס התנאים לית לן בה אמנם לפי מ"ש הר"ן והריטב"א והבאתיו בקונטריס פה אחד גבי ועכשיו קרבנו וכו' דהא דאין קורין אבות אינו אלא בתפילה ניחא:** 
+**ודרך** רמז אפשר דקרא מסכתא זו אבות לעורר לב איש ישראל דחייבים אנחנו לקבל דבריהם כמצות אבות על בנים וכמה זכו בני יונדב בן רכב על ששמרו מצות אביהם ולא תימא משנת חסידים היא זו וכה תאמר לא חסיד אני להכי אסיק שמא אבות כלומר הרי אלו מעשה אבות. ובזה תשביל להטיב להדמות לאבותיך. ועוד דאם תקבל עליך אהניא לך זכות אבות להיות לך לעזר ומגן לאשר ולקיים ועוד רמז כי אבות גימטריא קדוש עם הכולל דמי שמקיים דבריהם נקרא קדוש. ועוד רמז כי אבות גימטריא שפל עם הכולל דמי שהוא עניו באמת יהיה נקל לקיים הכל ויהיה קדוש גימטריא שפל והוא כמספר אבות:
 
 
 ###### Marit HaAyin on Pirkei Avot 1:1:2
@@ -47831,7 +47831,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 9, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Eduyot/r/1:4:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Eduyot/r/1:4:1)
 
 
-**שהרי אבות העולם לא עמדו על דבריהם.**יש להעיר דאמרינן פ"ב דברכות דף ט"ז אין קורין אבות אלא לשלשה ומדוע קראו לשמאי והלל אבות העולם. ואחר החיפוש ראיתי להגאון החסיד בעל מעשה רקח שנתן טעם על דרך האמת ששמאי והלל וחכמים המכריעין הם בסוד חג"ת בסוד האבות ולכן בשום מקום דאינו מזכיר החכמים המכריעין אינו קורא אותם אבות העולם ע"ש באורך. אך בזהר הקדוש קאמר ינוחון אבהן דעלמא על שמאי והלל לחוד. שוב ראיתי בספר לחם שמים ח"ב להרב יעב"ץ שכתב אבות העולם מיקרו אבות סתמא לא מיקרו:
+**שהרי אבות העולם לא עמדו על דבריהם.** יש להעיר דאמרינן פ"ב דברכות דף ט"ז אין קורין אבות אלא לשלשה ומדוע קראו לשמאי והלל אבות העולם. ואחר החיפוש ראיתי להגאון החסיד בעל מעשה רקח שנתן טעם על דרך האמת ששמאי והלל וחכמים המכריעין הם בסוד חג"ת בסוד האבות ולכן בשום מקום דאינו מזכיר החכמים המכריעין אינו קורא אותם אבות העולם ע"ש באורך. אך בזהר הקדוש קאמר ינוחון אבהן דעלמא על שמאי והלל לחוד. שוב ראיתי בספר לחם שמים ח"ב להרב יעב"ץ שכתב אבות העולם מיקרו אבות סתמא לא מיקרו:
 
 
 
@@ -47842,7 +47842,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 9, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Eduyot/r/1:6:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Eduyot/r/1:6:1)
 
 
-**א"ר יהודה א"כ למה מזכירין דברי היחיד וכו'.**כתב הרב יעב"ץ בלחם שמים אומר אני מכאן ראיה להניח הנוסחאות המוטעות הנמצאות במשנה ותלמוד ואין למהר למחקם מפני שני הטעמים שנזכרו כאן אבל יש להעיר עליהם ולא להסירם מהספרים וכו' גם בגמרא דפרק יש נוחלין (בבא בתרא דף ק"ל) סוף ע"ב יש ראיה גמורה עכ"ל וראיה זו שהביא מפרק יש נוחלין הזכירם התייר הגדול רבינו תם זצ"ל בתהילת ספר הישר שלו כ"י ואגב חביבותיה ראיתי להעתיק קצת דבריו וז"ל ספר הישר קראתי בשם את הספר הזה יען כל פקודי כל ישרתי בין שמועות הראשונות והגרסאות אשר מעולם כי ראיתי אשר שותים מים הרעים הבאים לקרות מגיהי ספרים בלא שכר תרומת הלשכה כי אם לזרועו היו והזריז הרי זה משובח ואע"ג דלייט רבינו גרשון מאור הגולה כל מאן דמשבש תלמודא הכי והכי תהוי לא נמנעו מלשבש ולא די בגרסות הנראין פירוש לשבש כי אם בדברי האמוראים והתנאין עצמן ולא יתכן כן לכל יראי השם כי גם רבינו שלמה זקני זצ"ל אם הגיה הגירסא בפירושו הגיה אך בספרו לא הגיה כי אם שותי מימיו הגיהו על פירושיו אשר לא מלאו לבו לעשות כן בחייו זולתי במסכת זבחים לבדה ובדקתי ומצאתי בספרים שלו כי לא הוגהו מכתיבת ידו שאם ידע אדם הלכה יכתוב פתרונו לפי ראות עיניו אם ירצה אך הספרים לא ימחוק שדברי תורה עניים הם במקומם ועשירים במקום אחר ואם דבר רק הוא ממנו הוא רק כדאמר רבא לתלמידיה כי אתי פסק דינא דידי קמייכו לא מקרע תקרעוניה וכו' עכ"ל ועוד האריך:
+**א"ר יהודה א"כ למה מזכירין דברי היחיד וכו'.** כתב הרב יעב"ץ בלחם שמים אומר אני מכאן ראיה להניח הנוסחאות המוטעות הנמצאות במשנה ותלמוד ואין למהר למחקם מפני שני הטעמים שנזכרו כאן אבל יש להעיר עליהם ולא להסירם מהספרים וכו' גם בגמרא דפרק יש נוחלין (בבא בתרא דף ק"ל) סוף ע"ב יש ראיה גמורה עכ"ל וראיה זו שהביא מפרק יש נוחלין הזכירם התייר הגדול רבינו תם זצ"ל בתהילת ספר הישר שלו כ"י ואגב חביבותיה ראיתי להעתיק קצת דבריו וז"ל ספר הישר קראתי בשם את הספר הזה יען כל פקודי כל ישרתי בין שמועות הראשונות והגרסאות אשר מעולם כי ראיתי אשר שותים מים הרעים הבאים לקרות מגיהי ספרים בלא שכר תרומת הלשכה כי אם לזרועו היו והזריז הרי זה משובח ואע"ג דלייט רבינו גרשון מאור הגולה כל מאן דמשבש תלמודא הכי והכי תהוי לא נמנעו מלשבש ולא די בגרסות הנראין פירוש לשבש כי אם בדברי האמוראים והתנאין עצמן ולא יתכן כן לכל יראי השם כי גם רבינו שלמה זקני זצ"ל אם הגיה הגירסא בפירושו הגיה אך בספרו לא הגיה כי אם שותי מימיו הגיהו על פירושיו אשר לא מלאו לבו לעשות כן בחייו זולתי במסכת זבחים לבדה ובדקתי ומצאתי בספרים שלו כי לא הוגהו מכתיבת ידו שאם ידע אדם הלכה יכתוב פתרונו לפי ראות עיניו אם ירצה אך הספרים לא ימחוק שדברי תורה עניים הם במקומם ועשירים במקום אחר ואם דבר רק הוא ממנו הוא רק כדאמר רבא לתלמידיה כי אתי פסק דינא דידי קמייכו לא מקרע תקרעוניה וכו' עכ"ל ועוד האריך:
 
 
 
@@ -47856,7 +47856,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 9, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Eduyot/r/2:9:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Eduyot/r/2:9:1)
 
 
-**האב זוכה לבן בנוי בכח בעושר ובחכמה ובשנים וכו'.**הא דלא קאמר בנוי בכח ובחכמה ובעושר דנוי כח וחכמה יחדיו ידובקו עם האדם והעושר חוץ ממנו אפשר דרמז דנוי כח ועושר באים אליו מכח אביו ממילא דנוי וכח מצד תכונת גופו ואיבריו והעושר אביו הניח לו עושרו. אך החכמה על הרוב ידבר שאביו למדו כמו שפירש הרמב"ם בפירושו כשהוא חכם הוא מלמד לבנו על הרוב וא"כ אם נשאר אחר אביו קטן או אם אביו אגב טרדיה לא למדו ישאר בן לא חכם. וכבר אמרו מפני [מה] אין ת"ח מצויין שבניהם ת"ח שלא יאמרו ירושה היא להם. אמנם אם האב טורח עם בנו וניכר לכל שהוא אינו סובר דירושה היא ולכן מטריח עצמו הרבה עם בנו אז זוכה שבנו ת"ח ולהכי השאיר החכמה באחרונה:
+**האב זוכה לבן בנוי בכח בעושר ובחכמה ובשנים וכו'.** הא דלא קאמר בנוי בכח ובחכמה ובעושר דנוי כח וחכמה יחדיו ידובקו עם האדם והעושר חוץ ממנו אפשר דרמז דנוי כח ועושר באים אליו מכח אביו ממילא דנוי וכח מצד תכונת גופו ואיבריו והעושר אביו הניח לו עושרו. אך החכמה על הרוב ידבר שאביו למדו כמו שפירש הרמב"ם בפירושו כשהוא חכם הוא מלמד לבנו על הרוב וא"כ אם נשאר אחר אביו קטן או אם אביו אגב טרדיה לא למדו ישאר בן לא חכם. וכבר אמרו מפני [מה] אין ת"ח מצויין שבניהם ת"ח שלא יאמרו ירושה היא להם. אמנם אם האב טורח עם בנו וניכר לכל שהוא אינו סובר דירושה היא ולכן מטריח עצמו הרבה עם בנו אז זוכה שבנו ת"ח ולהכי השאיר החכמה באחרונה:
 
 
 ###### Petach Einayim on Mishnah Eduyot 2:9:2
@@ -47883,7 +47883,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 9, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Eduyot/r/2:10:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Eduyot/r/2:10:1)
 
 
-**משפט רשעים בגהינם י"ב חדש.**דייק לומר בגהינם דכי מטי לגהינם עלתה לו שנה אמנם זימנין דמקמי גהינם רבות בשנים ענש יענש רשע כרשעתו כמו שאמר רוח אחד לרבינו מהרח"ו זצ"ל בימי רבינו האר"י זצ"ל כידוע:
+**משפט רשעים בגהינם י"ב חדש.** דייק לומר בגהינם דכי מטי לגהינם עלתה לו שנה אמנם זימנין דמקמי גהינם רבות בשנים ענש יענש רשע כרשעתו כמו שאמר רוח אחד לרבינו מהרח"ו זצ"ל בימי רבינו האר"י זצ"ל כידוע:
 
 
 
@@ -47897,7 +47897,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 9, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Eduyot/r/5:6:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Eduyot/r/5:6:1)
 
 
-**שאין העזרה ננעלת בפני כל אדם מישראל בחכמה וביראת חטא כעקביא בן מהללאל וכו'.**היינו רבותיה דבערב פסח שכלם טהורים ובעומדם יעמודו אל מקום הקדש דהזמן והמקום גורם לקדש ישראל אפ"ה הוא היה הראשון במעלה לפי שהוא היה לפנים כלי שרת והוחזק לקדש א"כ כשיורד השפע והקדושה מן השמים כל אחד נשפע לו כפי הכנתו וכפי צחצוח נפשו'. והא דקאמר בחכמה ויראת חטא אפשר שבא למעט דמי שזכה לרוח הקדש גדול הימנו. ולא היה ראשון במעלה עקביא בן מהללאל אלא בחכמה ויראת חטא. אבל יש גדול ממנו מי שכבר זכה לרוח הקדש. ואע"ג דשנינו כל שיראת חטאו קודמת לחכמתו וכפ"ז הול"ל ביראת חטא וחכמה. ל"ק דהכא איירי ביראת החטא העליונה שהיא אחר החכמה על דרך שפירש הרב מהר"ש פרימו ביראת חטא דבריתא דר' פנחס בן יאיר דתמיד ירא וחרד אם קיים המצוות כהוגן או חסר לו איזה נקודה וכן בתלמודו והיא יראת החטא העליונה מאד כמו שהארכנו בדוכתי אחריני ורמז דעקביא זכה למעלה זו העליונה יראת חטא הבאה אחר החכמה:
+**שאין העזרה ננעלת בפני כל אדם מישראל בחכמה וביראת חטא כעקביא בן מהללאל וכו'.** היינו רבותיה דבערב פסח שכלם טהורים ובעומדם יעמודו אל מקום הקדש דהזמן והמקום גורם לקדש ישראל אפ"ה הוא היה הראשון במעלה לפי שהוא היה לפנים כלי שרת והוחזק לקדש א"כ כשיורד השפע והקדושה מן השמים כל אחד נשפע לו כפי הכנתו וכפי צחצוח נפשו'. והא דקאמר בחכמה ויראת חטא אפשר שבא למעט דמי שזכה לרוח הקדש גדול הימנו. ולא היה ראשון במעלה עקביא בן מהללאל אלא בחכמה ויראת חטא. אבל יש גדול ממנו מי שכבר זכה לרוח הקדש. ואע"ג דשנינו כל שיראת חטאו קודמת לחכמתו וכפ"ז הול"ל ביראת חטא וחכמה. ל"ק דהכא איירי ביראת החטא העליונה שהיא אחר החכמה על דרך שפירש הרב מהר"ש פרימו ביראת חטא דבריתא דר' פנחס בן יאיר דתמיד ירא וחרד אם קיים המצוות כהוגן או חסר לו איזה נקודה וכן בתלמודו והיא יראת החטא העליונה מאד כמו שהארכנו בדוכתי אחריני ורמז דעקביא זכה למעלה זו העליונה יראת חטא הבאה אחר החכמה:
 
 
 
@@ -47911,7 +47911,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 9, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Eduyot/r/8:6:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Eduyot/r/8:6:1)
 
 
-**שקדושה ראשונה קדשה לשעתה וקדשה לע"ל.**הרמב"ם פ"ז דבית הבחירה כתב דדוקא מקדש וירושלם אבל שאר א"י לא וכתב דמקום שהחזיקו עולי גולה הוא מקודש היום והאריך לתת טעם. ומרן בכ"מ תמה על דבריו והרב תי"ט האריך לתרץ ודבריו קשים כאשר הארכתי בעניותי במקומו בס"ד ושם כתבתי מאי דאתחזי לי ההדיוט לתרוצי דברי הרמב"ם. ועתה ראיתי בשו"ת מקום שמואל בתשובותיו סימן ל"ז דתירץ דבבית ראשון הקב"ה נתן להם ארצות גוים בעבור ישמרו חקיו ועברו התנאי ובטלה החזקה אבל בבית שני ששמרו המצות וקיימו התנאי כי לא היה אלא שנאת חנם כמ"ש פ"ק דיומא לא בטלה החזקה עש"ב ואינו מחוור דשם נאמר בפ"ק דיומא דשנאת חנם כע"ז ג"ע ש"ד והרי בטלו התנאי. ותו דהיו כמה ש"ד וג"ע בסוף בזמן הפריצים וכונת הש"ס היינו דשנאת חנם גרמא החרבן ובאו לידי כך לעבור עבירות דג"ע וש"ד ביד רמה דאי לא היתה שנאת חנם לא באו לזה ונמצא שבטלו התנאי. וכעת ראיתי מ"ש הרב להם שמים שתירץ על דרך הרב תי"ט ולפום ריהטא נראה תירוץ הגון:
+**שקדושה ראשונה קדשה לשעתה וקדשה לע"ל.** הרמב"ם פ"ז דבית הבחירה כתב דדוקא מקדש וירושלם אבל שאר א"י לא וכתב דמקום שהחזיקו עולי גולה הוא מקודש היום והאריך לתת טעם. ומרן בכ"מ תמה על דבריו והרב תי"ט האריך לתרץ ודבריו קשים כאשר הארכתי בעניותי במקומו בס"ד ושם כתבתי מאי דאתחזי לי ההדיוט לתרוצי דברי הרמב"ם. ועתה ראיתי בשו"ת מקום שמואל בתשובותיו סימן ל"ז דתירץ דבבית ראשון הקב"ה נתן להם ארצות גוים בעבור ישמרו חקיו ועברו התנאי ובטלה החזקה אבל בבית שני ששמרו המצות וקיימו התנאי כי לא היה אלא שנאת חנם כמ"ש פ"ק דיומא לא בטלה החזקה עש"ב ואינו מחוור דשם נאמר בפ"ק דיומא דשנאת חנם כע"ז ג"ע ש"ד והרי בטלו התנאי. ותו דהיו כמה ש"ד וג"ע בסוף בזמן הפריצים וכונת הש"ס היינו דשנאת חנם גרמא החרבן ובאו לידי כך לעבור עבירות דג"ע וש"ד ביד רמה דאי לא היתה שנאת חנם לא באו לזה ונמצא שבטלו התנאי. וכעת ראיתי מ"ש הרב להם שמים שתירץ על דרך הרב תי"ט ולפום ריהטא נראה תירוץ הגון:
 
 
 
@@ -47922,7 +47922,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 9, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Eduyot/r/8:7:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Eduyot/r/8:7:1)
 
 
-**לעשות שלום בעולם שנאמר הנה אנכי וכו'.**כתב הרב יעב"ץ בלח"ש דמ"ש בהגהת תי"ט שתיק"ו נוטריקון תשבי וכו' הבל הוא כי אין יו"ד בתיבת תיקו והאריך ע"ש ובספר התשבי כתבה ביו"ד. אבל גם הוא כתב דנוטריקון זה הבל ע"ש ערך תיקו. ובכל הספרים כתוב תיק"ו ביו"ד כמ"ש התשבי וספרין פתיחו. וזכיתי ומצאתי בספר הקדוש קנה כ"י שבו כתוב נוטריקון זה תשבי יתרץ קושיות ואבעיות. ושרי להו מאריהו. וסיים בספר הקנה דרמוז בתורה דכתיב הואיל משה באר את התורה ותיבת הואיל הוא רבו של משה שנקרא י"הואל המלאך. וגם הואיל הוא אותיות אליהו שעתיד לפרש התורה בע' פנים וכו' ע"ש:
+**לעשות שלום בעולם שנאמר הנה אנכי וכו'.** כתב הרב יעב"ץ בלח"ש דמ"ש בהגהת תי"ט שתיק"ו נוטריקון תשבי וכו' הבל הוא כי אין יו"ד בתיבת תיקו והאריך ע"ש ובספר התשבי כתבה ביו"ד. אבל גם הוא כתב דנוטריקון זה הבל ע"ש ערך תיקו. ובכל הספרים כתוב תיק"ו ביו"ד כמ"ש התשבי וספרין פתיחו. וזכיתי ומצאתי בספר הקדוש קנה כ"י שבו כתוב נוטריקון זה תשבי יתרץ קושיות ואבעיות. ושרי להו מאריהו. וסיים בספר הקנה דרמוז בתורה דכתיב הואיל משה באר את התורה ותיבת הואיל הוא רבו של משה שנקרא י"הואל המלאך. וגם הואיל הוא אותיות אליהו שעתיד לפרש התורה בע' פנים וכו' ע"ש:
 
 
 
@@ -47957,7 +47957,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 8, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Middot/r/2:2:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Middot/r/2:2:1)
 
 
-**א"ל ר' יוסי עשיתן כאלו עברו עליו את הדין וכו'.**יש להבין דאטו נעלם מר' מאיר דבר זה. ואפשר דבעינן תרי מילי אחד שישוב וא' שיכירו בו שאינו עושה להערים רק פיו ולבו שוין ולכך ר"מ נקט סוף הדבר דכשישוב יתן בלבם שהוא שב בכל לב ואינו לגנוב דעתם ויכירו האמת וז"ש יתן בלבם ויקרבוך. והגם שזה כונת ר' מאיר סובר ר' יוסי דאין לומר לו כך דהוא לא יבין את זאת רק יסבור שעברו עליו את הדין ולכן צריך שיאמרו בלשון ברור יתן בלבד ותשמע לדברי חבירך ויקרבוך שיכירו שבאמת אתה שב. ונמצא שבדברים הללו נכלל הכל תחילת הכל שתשמע. ולא יחשדוך שאינו מלבד אלא יקרבוך ואין להקשות דמה הלשון אומרת השוכן בבית הזה יתן בלבך וכו' והלא הכל בידי שמים חוץ מיראת שמים ואיך קאמר יתן בלבך. די"ל דבהכנעה זו שהוא אומר שהוא מנודה זהו אתערותא דלתתא ובעו רחמי שה' יגמור בעדו מאחר דאיכא התחלה יען כי נכנע ודוק:
+**א"ל ר' יוסי עשיתן כאלו עברו עליו את הדין וכו'.** יש להבין דאטו נעלם מר' מאיר דבר זה. ואפשר דבעינן תרי מילי אחד שישוב וא' שיכירו בו שאינו עושה להערים רק פיו ולבו שוין ולכך ר"מ נקט סוף הדבר דכשישוב יתן בלבם שהוא שב בכל לב ואינו לגנוב דעתם ויכירו האמת וז"ש יתן בלבם ויקרבוך. והגם שזה כונת ר' מאיר סובר ר' יוסי דאין לומר לו כך דהוא לא יבין את זאת רק יסבור שעברו עליו את הדין ולכן צריך שיאמרו בלשון ברור יתן בלבד ותשמע לדברי חבירך ויקרבוך שיכירו שבאמת אתה שב. ונמצא שבדברים הללו נכלל הכל תחילת הכל שתשמע. ולא יחשדוך שאינו מלבד אלא יקרבוך ואין להקשות דמה הלשון אומרת השוכן בבית הזה יתן בלבך וכו' והלא הכל בידי שמים חוץ מיראת שמים ואיך קאמר יתן בלבך. די"ל דבהכנעה זו שהוא אומר שהוא מנודה זהו אתערותא דלתתא ובעו רחמי שה' יגמור בעדו מאחר דאיכא התחלה יען כי נכנע ודוק:
 
 
 
@@ -47971,7 +47971,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 8, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Middot/r/3:4:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Middot/r/3:4:1)
 
 
-**שהברזל נברא וכו'.**אפשר לרמוז כי החרב חלק עשו כמ"ש ועל חרבך תחיה וכן ברזל גימטריא לחרב עם הכולל גימטריא אל זר עם הכולל. והמזבח נברא להאריך ימים כמ"ש פ"ק דכתובות א"ר אלעזר מזבח מזין ומזיח מחבב ומכפר היינו מכפר היינו מזיח מזיח גזרות ומכפר עונות ונמצא דהמזבח סיבה להאריך ימים כמשז"ל שאלו לחכמה חוטא מה עונשו וכו' הנפש החוטאת היא תמות והתורה אמרה יביא קרבן ויתכפר למדנו שע"י הקרבן בטל עונשו שהיה לו למות במעלו וכשמקריב קרבן מזיח גזרות ומכפר עונות ומאריך ימים:
+**שהברזל נברא וכו'.** אפשר לרמוז כי החרב חלק עשו כמ"ש ועל חרבך תחיה וכן ברזל גימטריא לחרב עם הכולל גימטריא אל זר עם הכולל. והמזבח נברא להאריך ימים כמ"ש פ"ק דכתובות א"ר אלעזר מזבח מזין ומזיח מחבב ומכפר היינו מכפר היינו מזיח מזיח גזרות ומכפר עונות ונמצא דהמזבח סיבה להאריך ימים כמשז"ל שאלו לחכמה חוטא מה עונשו וכו' הנפש החוטאת היא תמות והתורה אמרה יביא קרבן ויתכפר למדנו שע"י הקרבן בטל עונשו שהיה לו למות במעלו וכשמקריב קרבן מזיח גזרות ומכפר עונות ומאריך ימים:
 
 
 
@@ -47985,7 +47985,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 8, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Middot/r/4:7:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Middot/r/4:7:1)
 
 
-**ההיכל צר מאחריו ורחב מלפניו.**אפשר לרמוז כי היכל גימטריא אדני ורומז לשכינה כשהיא אב"א כשהיא בסוד נקודה צר לה וז"ש ההיכל צר מאחריו כשהיא לאחורי ז"א וכשיושפע אור החסדים והמוחין מתגדלת ובאה לפניו בעת היחוד פב"פ ואז רחב מלפניו ודוק והארך וא"ש ההי"ב:
+**ההיכל צר מאחריו ורחב מלפניו.** אפשר לרמוז כי היכל גימטריא אדני ורומז לשכינה כשהיא אב"א כשהיא בסוד נקודה צר לה וז"ש ההיכל צר מאחריו כשהיא לאחורי ז"א וכשיושפע אור החסדים והמוחין מתגדלת ובאה לפניו בעת היחוד פב"פ ואז רחב מלפניו ודוק והארך וא"ש ההי"ב:
 
 
 
@@ -47999,7 +47999,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 8, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Middot/r/5:3:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Middot/r/5:3:1)
 
 
-**לשכת הפרוה.**פירש הריטב"א בחידושי יומא על דף י"ט מגוש א' שמו פרוה והיה חופר מחילות תחת המקדש שיראה עבודת יה"כ לפני ולפנים והרגישו בו כשהיה חופר בעזרה והרגוהו שם ועשו שם לשכה וקראוה על שמו. ועיין בפירוש רבינו הרמב"ם והרא"ש משם ר"ח ויש שינוי ביניהם כמבואר אל עין הקורא. אבל מ"ש רבינו עובדיה אינו מחוור וכבר השיגו הרב תוספת י"ט ועיין בפירוש רבינו שמעיא:
+**לשכת הפרוה.** פירש הריטב"א בחידושי יומא על דף י"ט מגוש א' שמו פרוה והיה חופר מחילות תחת המקדש שיראה עבודת יה"כ לפני ולפנים והרגישו בו כשהיה חופר בעזרה והרגוהו שם ועשו שם לשכה וקראוה על שמו. ועיין בפירוש רבינו הרמב"ם והרא"ש משם ר"ח ויש שינוי ביניהם כמבואר אל עין הקורא. אבל מ"ש רבינו עובדיה אינו מחוור וכבר השיגו הרב תוספת י"ט ועיין בפירוש רבינו שמעיא:
 
 
 ###### Petach Einayim on Mishnah Middot 5:3:2
@@ -48007,7 +48007,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 8, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Middot/r/5:3:2](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Middot/r/5:3:2)
 
 
-**ועל גגה היה בית הטבילה.**פירוש שהיה שם מקוה שמשכו לו מים מעין עיטם. הריטב"א שם וכ"כ הרמב"ם:
+**ועל גגה היה בית הטבילה.** פירוש שהיה שם מקוה שמשכו לו מים מעין עיטם. הריטב"א שם וכ"כ הרמב"ם:
 
 
 ###### Petach Einayim on Mishnah Middot 5:3:3
@@ -48015,7 +48015,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 8, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Middot/r/5:3:3](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Middot/r/5:3:3)
 
 
-**לשכת העץ.**עמ"ש הראב"ד בהשגות פ"א דבית הבחירה ומ"ש מרן בכ"מ והתי"ט ולח"ש ובמכילתא:
+**לשכת העץ.** עמ"ש הראב"ד בהשגות פ"א דבית הבחירה ומ"ש מרן בכ"מ והתי"ט ולח"ש ובמכילתא:
 
 
 
@@ -48026,7 +48026,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 8, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Middot/r/5:4:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Middot/r/5:4:1)
 
 
-**לשכת הגולה.**ראיתי לאחד קדוש שנקד הגולה הו' בשורק מלשון וגולה על ראשה עכ"ד. והוא דעת הראב"ד ורבינו יהונתן. אבל רש"י פירש שנקראת כן שעשאוה בני גולה:
+**לשכת הגולה.** ראיתי לאחד קדוש שנקד הגולה הו' בשורק מלשון וגולה על ראשה עכ"ד. והוא דעת הראב"ד ורבינו יהונתן. אבל רש"י פירש שנקראת כן שעשאוה בני גולה:
 
 
 ###### Petach Einayim on Mishnah Middot 5:4:2
@@ -48034,7 +48034,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 8, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Middot/r/5:4:2](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Middot/r/5:4:2)
 
 
-**לשכת הגזית.**פירש הריטב"א שהיתה בנויה אבני גזית שלא נאסר אלא במזבח אבל בשאר מקומות מותר ובלבד שיגררוהו בחוץ כדכתיב כל כלי ברזל לא נשמע בבית בהבנותו ויש שפירש שנקראת לשכת הגזית ששם דנין את הכהנים ומסלקין הפסולין מלשון ויגז שלוים וכן גזי נזרך וכן פירש בתשובות הגאונים עכ"ד הריטב"א ועיין להרב יעב"ץ בלחם שמים במשנתינו ובביאורו להלכות בית הבחירה בסוף לחם שמים ח"א שחתר וחקר בזה. ונעלם ממנו פירוש הגאונים הנזכרים שהביא הריטב"א ע"ש:
+**לשכת הגזית.** פירש הריטב"א שהיתה בנויה אבני גזית שלא נאסר אלא במזבח אבל בשאר מקומות מותר ובלבד שיגררוהו בחוץ כדכתיב כל כלי ברזל לא נשמע בבית בהבנותו ויש שפירש שנקראת לשכת הגזית ששם דנין את הכהנים ומסלקין הפסולין מלשון ויגז שלוים וכן גזי נזרך וכן פירש בתשובות הגאונים עכ"ד הריטב"א ועיין להרב יעב"ץ בלחם שמים במשנתינו ובביאורו להלכות בית הבחירה בסוף לחם שמים ח"א שחתר וחקר בזה. ונעלם ממנו פירוש הגאונים הנזכרים שהביא הריטב"א ע"ש:
 
 
 
@@ -48069,7 +48069,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 4, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kinnim/r/1:2:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kinnim/r/1:2:1)
 
 
-**חטאת שנתערבה בחובה וכו'.**עמ"ש הגאון מהר"ר מנחם עזריה מפאנו בתשובותיו סימן כ"ג לישב דעת הרמב"ם בפירושו ובחיבורו ע"ש:
+**חטאת שנתערבה בחובה וכו'.** עמ"ש הגאון מהר"ר מנחם עזריה מפאנו בתשובותיו סימן כ"ג לישב דעת הרמב"ם בפירושו ובחיבורו ע"ש:
 
 
 
@@ -48083,7 +48083,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 4, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kinnim/r/3:6:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kinnim/r/3:6:1)
 
 
-**ר"ש בן עקשיא אומר זקני עם הארץ כל זמן שמזקינין וכו'.**אפשר לתת טעם לזה דעם הארץ שאין בו תורה על הרוב חוטא כמה חטאים בבלי דעת ובכל חטא הסט"א נכנסת בקרבו וכשהזקין הרי הוא מלא זוהמת הסט"א ולכן דעתם מטרפת עליהם שהסט"א הזקינה ונשתרשה בו וניצוצי השכינה אשר היו בו מעט מעט בלכתם ילכו ולכן אובד עצות הוא וז"ש מסיר שפ"ה גימטריא שכינה. כל קבל דנא זקני תורה מנגד לאיש כסיל כי הרבו תורה ונתרבית הקדושה ולכן דעתם מתישבת עליהם:
+**ר"ש בן עקשיא אומר זקני עם הארץ כל זמן שמזקינין וכו'.** אפשר לתת טעם לזה דעם הארץ שאין בו תורה על הרוב חוטא כמה חטאים בבלי דעת ובכל חטא הסט"א נכנסת בקרבו וכשהזקין הרי הוא מלא זוהמת הסט"א ולכן דעתם מטרפת עליהם שהסט"א הזקינה ונשתרשה בו וניצוצי השכינה אשר היו בו מעט מעט בלכתם ילכו ולכן אובד עצות הוא וז"ש מסיר שפ"ה גימטריא שכינה. כל קבל דנא זקני תורה מנגד לאיש כסיל כי הרבו תורה ונתרבית הקדושה ולכן דעתם מתישבת עליהם:
 
 
 ###### Petach Einayim on Mishnah Kinnim 3:6:2
@@ -48134,7 +48134,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 14, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/1:1:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/1:1:1)
 
 
-**אבות וכו' וש"ז וכו'.**כתב רבינו שמשון והש"ז דישראל דוקא ולא דגוי ואפילו מדרבנן לא גזור כדאמרינן פרק בנות כותים קטן טהור אפילו לבית הלל ודוקא ש"ז של גדול אבל של קטן לא מטמאה וכו' והאי דכתב קטן טהור אינו מובן. ובדפוס פפד"מ המוגה מהגאון מהר"ר יוסף שמואל מקראקא הגיה וכן ש"ז של קטן טהור ואינו מחוור דמאי קאמר אפילו לבית הלל ותו דאח"כ כתב הא דקטן. ולי ההדיוט נראה פשוט דצ"ל כדאמרינן פרק בנות כותים קרויו טהור אפילו לבית הלל והוא לשון הש"ס פרק בנות כותים שרמז והוא בדף ל"ד ע"א. וכן מוכח מפירוש הרא"ש ורבינו עובדיה:
+**אבות וכו' וש"ז וכו'.** כתב רבינו שמשון והש"ז דישראל דוקא ולא דגוי ואפילו מדרבנן לא גזור כדאמרינן פרק בנות כותים קטן טהור אפילו לבית הלל ודוקא ש"ז של גדול אבל של קטן לא מטמאה וכו' והאי דכתב קטן טהור אינו מובן. ובדפוס פפד"מ המוגה מהגאון מהר"ר יוסף שמואל מקראקא הגיה וכן ש"ז של קטן טהור ואינו מחוור דמאי קאמר אפילו לבית הלל ותו דאח"כ כתב הא דקטן. ולי ההדיוט נראה פשוט דצ"ל כדאמרינן פרק בנות כותים קרויו טהור אפילו לבית הלל והוא לשון הש"ס פרק בנות כותים שרמז והוא בדף ל"ד ע"א. וכן מוכח מפירוש הרא"ש ורבינו עובדיה:
 
 
 
@@ -48145,7 +48145,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 14, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/1:6:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/1:6:1)
 
 
-**שמביאים ממנה העומר והבכורים וכו'.**עיין מה שכתבתי בעניותי על דברי הרב הגדול מהרח"א בספר דרך הקדש ועל דברי מורינו הרב מהר"א נחום בספר חזון נחום. בספרי הקטן ברכי יוסף א"ח סימן תפ"ט ע"ש ובקונטריס זה לעיל שילהי בכורות בס"ד:
+**שמביאים ממנה העומר והבכורים וכו'.** עיין מה שכתבתי בעניותי על דברי הרב הגדול מהרח"א בספר דרך הקדש ועל דברי מורינו הרב מהר"א נחום בספר חזון נחום. בספרי הקטן ברכי יוסף א"ח סימן תפ"ט ע"ש ובקונטריס זה לעיל שילהי בכורות בס"ד:
 
 
 
@@ -48159,7 +48159,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 14, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/2:1:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/2:1:1)
 
 
-**כלי עץ וכו' פשוטיהן טהורין וכו' כלי חרס וכו' ושבירתן היא טהרתן.**פירש רבינו האר"י זצ"ל כי מדבר בסוד המלכים דמיתו טעם היותם נשברים נטהרים מאותה קליפה בסוד הקליפה קדמה לפרי וזה טעם אשר פשוטי כלי עץ טהורים כי המ' דמלכים לא מתה ממש כי אם מעולפת ספירים וע"כ אינה מקבלת טומאה וז"ס וארעא אתבטלת ולא מיתת:
+**כלי עץ וכו' פשוטיהן טהורין וכו' כלי חרס וכו' ושבירתן היא טהרתן.** פירש רבינו האר"י זצ"ל כי מדבר בסוד המלכים דמיתו טעם היותם נשברים נטהרים מאותה קליפה בסוד הקליפה קדמה לפרי וזה טעם אשר פשוטי כלי עץ טהורים כי המ' דמלכים לא מתה ממש כי אם מעולפת ספירים וע"כ אינה מקבלת טומאה וז"ס וארעא אתבטלת ולא מיתת:
 
 
 
@@ -48173,7 +48173,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 14, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/3:2:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/3:2:1)
 
 
-**ר' יהודה אומר כאגוזים.**כן פסק הרמב"ם בחיבורו וכתב הרב תי"ט דקי"ל הלכה כר' יהודה לגבי ר"מ ור"ש. ואפשר דהוא שיעור הבנוני לפי שראיתי למהריק"ו בתשובה שרש קס"ה [כצ"ל] דהכללות לא נאמרו על הדינים הבלתי נהוגים בדורנו עכ"ל הרב תי"ט. ובדפוס חדש כתב בגליון משם הרב מהר"ר שמשון חסיד וז"ל אבל הרמב"ם לא ס"ל כן שתמיד הולך בכל ספרו אפילו באינם נהוגים בכללות אלו וכו' וכן מוכח בגמרא מנחות דף נ"ב וכו' ופירש"י דקי"ל ר"י ור"ש הלכה כר"י וכו' עכ"ל וכבר אני בעניי כתבתי דהרמב"ם והראב"ד והסמ"ג ורבינו עובדיה משתמשין תדיר בקדוש"ה ובטהר"ה בסדר קדשים וטהרות בכללות אלו ואין לסמוך על כלל מהר"י קולון כמ"ש בשער יוסף ומפורש בקונטריס אחורי תרעא דף ק"ע ע"ש. ומאי דמייתי מהש"ס דמנחות ופירש"י גם זה כיונתי לדבריו בשער יוסף דף צ"ה ע"ב ע"ש והוספתי להקשות למהר"י קולון דהוא ז"ל כתב זה הכלל בעד רש"י והרי רש"י סבר להפך ע"ש. דמורינו הרב חזון נחום הביא זה של מהריק"ו (יש שם ט"ס) משם הרב עץ חיים במשנה א' ולא זכר שהם דברי הרב תוספות י"ט במשנתנו והרב עץ החיים העתיק דבריו:
+**ר' יהודה אומר כאגוזים.** כן פסק הרמב"ם בחיבורו וכתב הרב תי"ט דקי"ל הלכה כר' יהודה לגבי ר"מ ור"ש. ואפשר דהוא שיעור הבנוני לפי שראיתי למהריק"ו בתשובה שרש קס"ה [כצ"ל] דהכללות לא נאמרו על הדינים הבלתי נהוגים בדורנו עכ"ל הרב תי"ט. ובדפוס חדש כתב בגליון משם הרב מהר"ר שמשון חסיד וז"ל אבל הרמב"ם לא ס"ל כן שתמיד הולך בכל ספרו אפילו באינם נהוגים בכללות אלו וכו' וכן מוכח בגמרא מנחות דף נ"ב וכו' ופירש"י דקי"ל ר"י ור"ש הלכה כר"י וכו' עכ"ל וכבר אני בעניי כתבתי דהרמב"ם והראב"ד והסמ"ג ורבינו עובדיה משתמשין תדיר בקדוש"ה ובטהר"ה בסדר קדשים וטהרות בכללות אלו ואין לסמוך על כלל מהר"י קולון כמ"ש בשער יוסף ומפורש בקונטריס אחורי תרעא דף ק"ע ע"ש. ומאי דמייתי מהש"ס דמנחות ופירש"י גם זה כיונתי לדבריו בשער יוסף דף צ"ה ע"ב ע"ש והוספתי להקשות למהר"י קולון דהוא ז"ל כתב זה הכלל בעד רש"י והרי רש"י סבר להפך ע"ש. דמורינו הרב חזון נחום הביא זה של מהריק"ו (יש שם ט"ס) משם הרב עץ חיים במשנה א' ולא זכר שהם דברי הרב תוספות י"ט במשנתנו והרב עץ החיים העתיק דבריו:
 
 
 
@@ -48187,7 +48187,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 14, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/5:3:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/5:3:1)
 
 
-**בית הפך ובית התבלין וכו' מטמאין במגע ואינן מתטמאין באויר דברי ר"מ ור"ש מטהר.**הרמב"ם פי"ז דכלים דין ה' פסק כר"מ וכתב מרן בכ"מ אע"ג דר' שמעון פליג עליה פסק כר"מ משום דבפרק במה טומנין אמרינן וכו' ועוד דר' מאיר מחמיר עכ"ל והרב תי"ט פירש במ"ש אע"ג דר"ש פליג כלומר ובעירובין דף מ"ו קאי בתיק"ו היכא דפליגי ר"מ ור"ש עכ"ד ונראה דהכונה דכיון דר"מ ור"ש בעיא דלא איפשיטא וא"כ בשל סופרים הלך אחר המקל והו"ל לפסוק לקולא כר"ש בדין זה ועל זה תירץ דמשמע פרק במה טומנין דהלכה כר' מאיר. אמנם מה שסיים מרן ועוד דר' מאיר מחמיר לפום ריהטא לא ידענא כונתו שהרי מה שהוקשה לו למרן היינו דהו"ל לפסוק לקולא בדרבנן מאחר דמספ"ל הלכה כמי. ומאחר שכן מה תירץ דר' מאיר מחמיר הלא מצד שהוא מחמיר הוא מאי דקשיא לן אמאי פסק כר"מ ודוק:
+**בית הפך ובית התבלין וכו' מטמאין במגע ואינן מתטמאין באויר דברי ר"מ ור"ש מטהר.** הרמב"ם פי"ז דכלים דין ה' פסק כר"מ וכתב מרן בכ"מ אע"ג דר' שמעון פליג עליה פסק כר"מ משום דבפרק במה טומנין אמרינן וכו' ועוד דר' מאיר מחמיר עכ"ל והרב תי"ט פירש במ"ש אע"ג דר"ש פליג כלומר ובעירובין דף מ"ו קאי בתיק"ו היכא דפליגי ר"מ ור"ש עכ"ד ונראה דהכונה דכיון דר"מ ור"ש בעיא דלא איפשיטא וא"כ בשל סופרים הלך אחר המקל והו"ל לפסוק לקולא כר"ש בדין זה ועל זה תירץ דמשמע פרק במה טומנין דהלכה כר' מאיר. אמנם מה שסיים מרן ועוד דר' מאיר מחמיר לפום ריהטא לא ידענא כונתו שהרי מה שהוקשה לו למרן היינו דהו"ל לפסוק לקולא בדרבנן מאחר דמספ"ל הלכה כמי. ומאחר שכן מה תירץ דר' מאיר מחמיר הלא מצד שהוא מחמיר הוא מאי דקשיא לן אמאי פסק כר"מ ודוק:
 
 
 
@@ -48201,7 +48201,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 14, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/11:5:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/11:5:1)
 
 
-**וחכמים אומרים אין טמא אלא עקרב.**כתב הרב תי"ט צ"ע חכמים היינו ת"ק ואני עני בספרי הקטן שער יוסף בקונטרס שבסופו סימן יו"ד דף ל"ג ע"ד הבאתי שהרב הון עשיר תידץ דחכמים אתו לאפוקי השרשרת וכו' ולא הונח לי כמ"ש שם. ועוד הבאתי שם שהרב בית דוד השיג על הרב תי"ט דאשתמיט מהרב תי"ט דברי התוס' ספ"ק דמנחות שהקשו התם כי האי גונא ותירוצו דמאי דקתני וחכמים וכו' היינו למסתם כת"ק ודקדקתי דהו"ל להקשות דזהו תלמוד ערוך פרק המפלת והזכירוה התוס' שם ספ"ק דמנחות. ותו דלא אתמר הא אלא כי מסתבר טעמיה דחולק והכא סבר הרב תי"ט דלא מסתבר טעמיה דר"א ומשו"ה איכא לאקשויי חכמים היינו ת"ק:
+**וחכמים אומרים אין טמא אלא עקרב.** כתב הרב תי"ט צ"ע חכמים היינו ת"ק ואני עני בספרי הקטן שער יוסף בקונטרס שבסופו סימן יו"ד דף ל"ג ע"ד הבאתי שהרב הון עשיר תידץ דחכמים אתו לאפוקי השרשרת וכו' ולא הונח לי כמ"ש שם. ועוד הבאתי שם שהרב בית דוד השיג על הרב תי"ט דאשתמיט מהרב תי"ט דברי התוס' ספ"ק דמנחות שהקשו התם כי האי גונא ותירוצו דמאי דקתני וחכמים וכו' היינו למסתם כת"ק ודקדקתי דהו"ל להקשות דזהו תלמוד ערוך פרק המפלת והזכירוה התוס' שם ספ"ק דמנחות. ותו דלא אתמר הא אלא כי מסתבר טעמיה דחולק והכא סבר הרב תי"ט דלא מסתבר טעמיה דר"א ומשו"ה איכא לאקשויי חכמים היינו ת"ק:
 
 
 ###### Petach Einayim on Mishnah Kelim 11:5:2
@@ -48223,7 +48223,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 14, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/14:5:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/14:5:1)
 
 
-**הסייף מאימתי מקבל טומאה משישופנו וכו'.**במשנתו של רבי אליעזר בן יעקב נחום הוא מורינו הרב סבא קדישא מהר"א נחום בספרו הבהיר חזון נחום הקשה על דברי הרמב"ם פ"ח ופי"א דלפי דבריו מתניתין אתיא דלא כר"י ור"ל וצ"ע. ואני השפל אומר דקושיא זו הקשו לי ואני בעניותי תירצתי ובאתי לכלל י"שוב כמש"ל במציעא על דף פ"ד עש"ב:
+**הסייף מאימתי מקבל טומאה משישופנו וכו'.** במשנתו של רבי אליעזר בן יעקב נחום הוא מורינו הרב סבא קדישא מהר"א נחום בספרו הבהיר חזון נחום הקשה על דברי הרמב"ם פ"ח ופי"א דלפי דבריו מתניתין אתיא דלא כר"י ור"ל וצ"ע. ואני השפל אומר דקושיא זו הקשו לי ואני בעניותי תירצתי ובאתי לכלל י"שוב כמש"ל במציעא על דף פ"ד עש"ב:
 
 
 
@@ -48237,7 +48237,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 14, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/17:9:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/17:9:1)
 
 
-**יתירה על של משה.**שהיא בת ששה טפחים כן פירשו המפרשים וכן פירש"י במנחות דף צ"ח וכן פירש"י בעירובין דף מ"ח ד"ה של קדש. והתימה על מ"ש הרב תי"ט בשם רש"י דערובין וכבר התמרמר הרב יעב"ץ על הרב תי"ט הרבה:
+**יתירה על של משה.** שהיא בת ששה טפחים כן פירשו המפרשים וכן פירש"י במנחות דף צ"ח וכן פירש"י בעירובין דף מ"ח ד"ה של קדש. והתימה על מ"ש הרב תי"ט בשם רש"י דערובין וכבר התמרמר הרב יעב"ץ על הרב תי"ט הרבה:
 
 
 
@@ -48248,7 +48248,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 14, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/17:14:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/17:14:1)
 
 
-**בשני אין בו טומאה.**שבו נברא רקיע כתב הרב יעבץ מכאן ק"ל עמ"ש פד"מ דף נ"ט ברשב"ח דנחיתו ליה אטמהתא ושאיל וא"ל אין דבר טמא יורד מן השמים דמאי מיבעיא ליה מתניתין היא והוא ז"ל האריך בזה וכתב דרבי רמזה במתניתין עיין בספר באורך שדבריו אינם מחוורין והפשוט דליכא ס"ד דאיכא ברקיעא טומאה דלפשוט ממתניתין אך דאסתפק כי לא ידע מהיכן באו וכמו שצדד גם הרב הנזכר והשיבוהו דכיון דמן השמים ירדו להצילו מן האריות ודאי הם טהורים מאחר שבאו ע"י נס והוא לא ידע מהיכן באו דאם לא היו טהורין מן השמים היו עושים שיראה רשב"ח מהיכן באו וז"ש אין דבר יורד מן השמים בנס ובסתם ודוק כי קצרתי:
+**בשני אין בו טומאה.** שבו נברא רקיע כתב הרב יעבץ מכאן ק"ל עמ"ש פד"מ דף נ"ט ברשב"ח דנחיתו ליה אטמהתא ושאיל וא"ל אין דבר טמא יורד מן השמים דמאי מיבעיא ליה מתניתין היא והוא ז"ל האריך בזה וכתב דרבי רמזה במתניתין עיין בספר באורך שדבריו אינם מחוורין והפשוט דליכא ס"ד דאיכא ברקיעא טומאה דלפשוט ממתניתין אך דאסתפק כי לא ידע מהיכן באו וכמו שצדד גם הרב הנזכר והשיבוהו דכיון דמן השמים ירדו להצילו מן האריות ודאי הם טהורים מאחר שבאו ע"י נס והוא לא ידע מהיכן באו דאם לא היו טהורין מן השמים היו עושים שיראה רשב"ח מהיכן באו וז"ש אין דבר יורד מן השמים בנס ובסתם ודוק כי קצרתי:
 
 
 
@@ -48259,7 +48259,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 14, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/17:16:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/17:16:1)
 
 
-**ומקל שיש בו בית קבול מזוזה ומרגליות וכו'.**הרמב"ם בפירושו ורבינו שמשון והרא"ש ורבינו עובדיה פירשו שעושים כן לגנוב. והרב תי"ט דקדק מדברי הרמב"ם בחיבורו פ"ב שבית קבול מזוזה אינו משום גניבת מכס. וראיתי בערוך ערך מקל שפירש במשנתנו וז"ל פירוש אם יש בו עובי כדי לעשות נרתק למזוזה או למרגלית עכ"ל:
+**ומקל שיש בו בית קבול מזוזה ומרגליות וכו'.** הרמב"ם בפירושו ורבינו שמשון והרא"ש ורבינו עובדיה פירשו שעושים כן לגנוב. והרב תי"ט דקדק מדברי הרמב"ם בחיבורו פ"ב שבית קבול מזוזה אינו משום גניבת מכס. וראיתי בערוך ערך מקל שפירש במשנתנו וז"ל פירוש אם יש בו עובי כדי לעשות נרתק למזוזה או למרגלית עכ"ל:
 
 
 ###### Petach Einayim on Mishnah Kelim 17:16:2
@@ -48267,7 +48267,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 14, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/17:16:2](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/17:16:2)
 
 
-**ועל כלן אמר ר' יוחנן בן זכאי אוי לי אם אומר וכו'.**עמ"ש בעניותי בספרי הקטן דברים אחדים דף נ"ט ע"ב במה ששייך לזה בס"ד:
+**ועל כלן אמר ר' יוחנן בן זכאי אוי לי אם אומר וכו'.** עמ"ש בעניותי בספרי הקטן דברים אחדים דף נ"ט ע"ב במה ששייך לזה בס"ד:
 
 
 
@@ -48281,7 +48281,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 14, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/28:5:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/28:5:1)
 
 
-**כפה שהוא טמא מדרס ונתנו על הספר וכו'.**מכאן הביאו ראיה הרב מר וקציעה סימן קמ"ז והרב באר יעקב דמעיל שלבשה אשה יכולה להתנדב שיעשוהו לספר תורה ע"ש. ובמר וקציעה גזר אומר דאשתמיטיתיה למור"ם משנה שלימה זו דמוכח בהדיא דאפילו בגדי אשה שרו לתשמיש קדושה. אך אוסיף להביט בספרו לחם שמים שכתב מכאן יש להוכיח קצת דכליה של אשה ובגדיה רשאין לעשות כלי קדש לס"ת וכן יש ללמוד ממראות הצובאות עכ"ל עין רואה דהכא כתב דיש להוכיח קצת ולא בא בטרוניא כמ"ש במר וקציעה. והאמת שיש מקום לדוחה דהא בדיעבד. וגם כלי הנעשה לצניעות דוקא ככפה שעל ראשה וגם הרב באר יעקב לא למד אלא לבגד הנעשה לצניעות. וממראות הצובאות אין ראיה אשר לא עלו עליה ודוק:
+**כפה שהוא טמא מדרס ונתנו על הספר וכו'.** מכאן הביאו ראיה הרב מר וקציעה סימן קמ"ז והרב באר יעקב דמעיל שלבשה אשה יכולה להתנדב שיעשוהו לספר תורה ע"ש. ובמר וקציעה גזר אומר דאשתמיטיתיה למור"ם משנה שלימה זו דמוכח בהדיא דאפילו בגדי אשה שרו לתשמיש קדושה. אך אוסיף להביט בספרו לחם שמים שכתב מכאן יש להוכיח קצת דכליה של אשה ובגדיה רשאין לעשות כלי קדש לס"ת וכן יש ללמוד ממראות הצובאות עכ"ל עין רואה דהכא כתב דיש להוכיח קצת ולא בא בטרוניא כמ"ש במר וקציעה. והאמת שיש מקום לדוחה דהא בדיעבד. וגם כלי הנעשה לצניעות דוקא ככפה שעל ראשה וגם הרב באר יעקב לא למד אלא לבגד הנעשה לצניעות. וממראות הצובאות אין ראיה אשר לא עלו עליה ודוק:
 
 
 
@@ -48295,7 +48295,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 14, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/30:4:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Kelim/r/30:4:1)
 
 
-**א"ר יוסי אשריך כלים וכו'.**כתב רבינו שמשון בספר כריתות בחלק לשון למודים שער ב' סימן נ"ח דמכאן ראיה שהמשניות היו סדורות קודם לכן אלא שרבי בירר וסלת וקבע הלכה אבל המשנה והמסכתא לא זזה ממקומה שהרי רבי יוסי שקדם אמר אשריך כלים וכו' ע"ש והרב יעב"ץ כתבה מדנפשיה והיא של כת הקודמין חלקם בחיים:
+**א"ר יוסי אשריך כלים וכו'.** כתב רבינו שמשון בספר כריתות בחלק לשון למודים שער ב' סימן נ"ח דמכאן ראיה שהמשניות היו סדורות קודם לכן אלא שרבי בירר וסלת וקבע הלכה אבל המשנה והמסכתא לא זזה ממקומה שהרי רבי יוסי שקדם אמר אשריך כלים וכו' ע"ש והרב יעב"ץ כתבה מדנפשיה והיא של כת הקודמין חלקם בחיים:
 
 
 
@@ -48330,7 +48330,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 12, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oholot/r/1:6:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oholot/r/1:6:1)
 
 
-**אדם אינו מטמא וכו'.**הרב מהר"י חאגי"ז זלה"ה פלפל במשנה זו וקשיתיה מאותה שאמרו פרק שבועת העדות גבי שתי כתי עדים כפרה ראשונה וכו' ותירץ ופלפל בזה בספר קרבן מנחה סימן שנ"א ע"ש ודוק:
+**אדם אינו מטמא וכו'.** הרב מהר"י חאגי"ז זלה"ה פלפל במשנה זו וקשיתיה מאותה שאמרו פרק שבועת העדות גבי שתי כתי עדים כפרה ראשונה וכו' ותירץ ופלפל בזה בספר קרבן מנחה סימן שנ"א ע"ש ודוק:
 
 
 
@@ -48341,7 +48341,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 12, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oholot/r/1:8:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oholot/r/1:8:1)
 
 
-**מאתים וארבעים ושמנה אברים באדם.**והאברים היתרים שבאשה אמר רב בש"ס בכורות דף מ"ה ע"א שאינן מטמאין באהל דכתיב זאת התורה אדם כי ימות באהל דבר השוה לכל אדם והרמב"ם פ"ב דט"מ דין ז' כתב ואמרו חכמים רמ"ח אברים יש באיש וכו' ובאשה רנ"א וכו' חוץ מג' אברים יתרים שבאשה וכו' ותמה מרן בכ"מ שכתב רנ"א אברים באשה והוא דלא כמאן מתנאי דסוגית בכורות הנזכרת ונדחק עצמו דר"א דאמר דצירים לאשה ור' יהושע דאמר דלתות פליגי ור"ע דאמר מפתח מוסיף אחד מינייהו ופסק כר' עקיבא זהת"ד והם דחוקים דפשטא דסוגיין דלא פליגי והא והא איתא וכמעשה של תלמידי רבי ישמעאל ששלקו זונה שנתחייבה שריפה ומצאו רנ"ב אברים וא"ל ר' ישמעאל דיש באשה שני צירים ושני דלתות. וכן מוכח מדפריך אביי סתמא ובאיש ליכא והכתיב צירים אחזוני ואי ס"ד דפליגי לא ה"ל לאביי להקשות סתמא אלא הול"ל לר' אליעזר קשה ובאיש ליכא. ותו למאי דמשני דבאיש הם צירי בשר ולא חשיב אלא אבר שיש בו עצם וקאמר עלה ה"נ מסתברא דאלת"ה רמ"ח היכי משכחת וכו' מוכח דתלמידי ר' ישמעאל מנו האברים שיש בהם עצם וא"כ מ"ט דר"א ור"י דלא חשיבי אלא תרתי מר צירים ומר דלתות והרי בכלן יש עצם:
+**מאתים וארבעים ושמנה אברים באדם.** והאברים היתרים שבאשה אמר רב בש"ס בכורות דף מ"ה ע"א שאינן מטמאין באהל דכתיב זאת התורה אדם כי ימות באהל דבר השוה לכל אדם והרמב"ם פ"ב דט"מ דין ז' כתב ואמרו חכמים רמ"ח אברים יש באיש וכו' ובאשה רנ"א וכו' חוץ מג' אברים יתרים שבאשה וכו' ותמה מרן בכ"מ שכתב רנ"א אברים באשה והוא דלא כמאן מתנאי דסוגית בכורות הנזכרת ונדחק עצמו דר"א דאמר דצירים לאשה ור' יהושע דאמר דלתות פליגי ור"ע דאמר מפתח מוסיף אחד מינייהו ופסק כר' עקיבא זהת"ד והם דחוקים דפשטא דסוגיין דלא פליגי והא והא איתא וכמעשה של תלמידי רבי ישמעאל ששלקו זונה שנתחייבה שריפה ומצאו רנ"ב אברים וא"ל ר' ישמעאל דיש באשה שני צירים ושני דלתות. וכן מוכח מדפריך אביי סתמא ובאיש ליכא והכתיב צירים אחזוני ואי ס"ד דפליגי לא ה"ל לאביי להקשות סתמא אלא הול"ל לר' אליעזר קשה ובאיש ליכא. ותו למאי דמשני דבאיש הם צירי בשר ולא חשיב אלא אבר שיש בו עצם וקאמר עלה ה"נ מסתברא דאלת"ה רמ"ח היכי משכחת וכו' מוכח דתלמידי ר' ישמעאל מנו האברים שיש בהם עצם וא"כ מ"ט דר"א ור"י דלא חשיבי אלא תרתי מר צירים ומר דלתות והרי בכלן יש עצם:
 
 
 ###### Petach Einayim on Mishnah Oholot 1:8:2
@@ -48379,7 +48379,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 12, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oholot/r/2:2:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oholot/r/2:2:1)
 
 
-**מלא תרוד רקב שגבלו במים וכו'.**מה שהקשה הרב תי"ט על הרמב"ם אינה קושיא וכבר ראיתי להרב חזון נחום והרב שושנים לדוד שתמהו על קושיתו עיין בדבריהם. ואם נפשך לומר לא הו"ל להרב תי"ט לכתוב ותמהני ודוק. ומ"ש הרב תי"ט במשנה א' ד"ה מלא תרווד שהביא מרבינו עובדיה במשנה זו דאין בו אלא טומאת משא ע"ש גם הרב מודה דמשא ואהל כי הדדי שאם נשאו כלו והאהיל על כלו מטמא ואם האהיל על מקצתו או לא נשא כלו אינו מטמא וכונת הרב תי"ט אינו אלא דאינו מטמע במגע דהא קאי על מה ששנינו דמטמא באהל וזה אין צורך להזכירו אלא שכתב דאין בו אלא טומאת משא לאפוקי מגע וזה נראה ברור בכונת הרב תי"ט. וראיתי להרב יעבץ בלחם שמים שכתב במשנה א' על דברי התי"ט שם דלא ידע מאי קאמר תרי תמיהי נינהו דילמא כי ניים ושכיב גמרא גמר זמורתא זמר עכ"ל ואם כונתו שחשב דהרב תי"ט מעיט אהל ועל זה חרה אפו שהוא הפך משנתנו ודברי רבינו עובדיה שהביא הוא עצמו. הדבר ברור שכונת הרב תי"ט כדכתיבנא ואחרי כן ראיתי להרב שושנים לדוד שפירש דברי הרב תי"ט כדאמרן ושם האריך הרבה ע"ש ואם כונת הרב לח"ש אינה כן. לכאורה לא ידעתי תמיהותיו ודוק הטב:
+**מלא תרוד רקב שגבלו במים וכו'.** מה שהקשה הרב תי"ט על הרמב"ם אינה קושיא וכבר ראיתי להרב חזון נחום והרב שושנים לדוד שתמהו על קושיתו עיין בדבריהם. ואם נפשך לומר לא הו"ל להרב תי"ט לכתוב ותמהני ודוק. ומ"ש הרב תי"ט במשנה א' ד"ה מלא תרווד שהביא מרבינו עובדיה במשנה זו דאין בו אלא טומאת משא ע"ש גם הרב מודה דמשא ואהל כי הדדי שאם נשאו כלו והאהיל על כלו מטמא ואם האהיל על מקצתו או לא נשא כלו אינו מטמא וכונת הרב תי"ט אינו אלא דאינו מטמע במגע דהא קאי על מה ששנינו דמטמא באהל וזה אין צורך להזכירו אלא שכתב דאין בו אלא טומאת משא לאפוקי מגע וזה נראה ברור בכונת הרב תי"ט. וראיתי להרב יעבץ בלחם שמים שכתב במשנה א' על דברי התי"ט שם דלא ידע מאי קאמר תרי תמיהי נינהו דילמא כי ניים ושכיב גמרא גמר זמורתא זמר עכ"ל ואם כונתו שחשב דהרב תי"ט מעיט אהל ועל זה חרה אפו שהוא הפך משנתנו ודברי רבינו עובדיה שהביא הוא עצמו. הדבר ברור שכונת הרב תי"ט כדכתיבנא ואחרי כן ראיתי להרב שושנים לדוד שפירש דברי הרב תי"ט כדאמרן ושם האריך הרבה ע"ש ואם כונת הרב לח"ש אינה כן. לכאורה לא ידעתי תמיהותיו ודוק הטב:
 
 
 
@@ -48390,7 +48390,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 12, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oholot/r/2:3:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oholot/r/2:3:1)
 
 
-**באיזה מקדח אמרו וכו'.**ראיתי למורינו הרב חזון נחום שכתב וז"ל נראה מכאן דארחא דמילתא לאפלוגי תנאי אף אליבא דמאן דלית הלכתא כותיה דהא ב"ש במקום ב"ה אינה משנה ועם כל זה פליגי ר"מ וחכמים בפירוש דבריהם ומכאן קשה למה שנראה מדברי הר"ן פרק אע"פ גבי העדפה שלא ע"י הדחק שאין דרך לחלוק אליבא דמאן דלית הלכתא כותיה ואין לדחות דשאני התם וכו' ואין דרך למבעי בעיא אליבא דמאן דלית הלכתא כותיה אמנם דרך הוא לחלוק בפירוש דבריו וכו' ואולי יש לחלק בזה בין תנאים לאמוראים א"נ קודם בת קול עכ"ל והנה הרב ז"ל קבע קושיתו על דברי הר"ן בשגם הר"ן לא אמרה אלא בבעיית אמוראי דלא בעו אליבא דמאן דלית הלכתא כותיה בכל זאת קשתו לא נסוג אחור דהאיכא אחרונים שלמדו מדברי הר"ן אפילו שהמחלקת בפירוש דבריו כמבואר בספרו הבהיר. ולא זכר שר שהתוס' בסוכה דף ט' ע"א כתבו בהדיא דהיכא דפליגי תנאי אליבא דבית שמאי קשיא ועליהם הי"ל להקשות ממשנתינו. גם לא זכר דמרן הקדוש בספר כללי הגמרא דף ק' ע"ב (מספר יבין שמועה) הקשה על דברי התוס' ממשנתנו דהא בפלוגתא דר"מ וחכמים לא נפקא לן מידי לבית הלל ונחלקו ע"ש והיא קושית הרב ז"ל. ואין כונתנו שעל התוס' יש להקשות ממשנתנו דעליהם ל"ק וכבר הם אמרו דבפלוגתא דתנאי קשיא. רק הכונה דלשיטת התוס' קשיא:
+**באיזה מקדח אמרו וכו'.** ראיתי למורינו הרב חזון נחום שכתב וז"ל נראה מכאן דארחא דמילתא לאפלוגי תנאי אף אליבא דמאן דלית הלכתא כותיה דהא ב"ש במקום ב"ה אינה משנה ועם כל זה פליגי ר"מ וחכמים בפירוש דבריהם ומכאן קשה למה שנראה מדברי הר"ן פרק אע"פ גבי העדפה שלא ע"י הדחק שאין דרך לחלוק אליבא דמאן דלית הלכתא כותיה ואין לדחות דשאני התם וכו' ואין דרך למבעי בעיא אליבא דמאן דלית הלכתא כותיה אמנם דרך הוא לחלוק בפירוש דבריו וכו' ואולי יש לחלק בזה בין תנאים לאמוראים א"נ קודם בת קול עכ"ל והנה הרב ז"ל קבע קושיתו על דברי הר"ן בשגם הר"ן לא אמרה אלא בבעיית אמוראי דלא בעו אליבא דמאן דלית הלכתא כותיה בכל זאת קשתו לא נסוג אחור דהאיכא אחרונים שלמדו מדברי הר"ן אפילו שהמחלקת בפירוש דבריו כמבואר בספרו הבהיר. ולא זכר שר שהתוס' בסוכה דף ט' ע"א כתבו בהדיא דהיכא דפליגי תנאי אליבא דבית שמאי קשיא ועליהם הי"ל להקשות ממשנתינו. גם לא זכר דמרן הקדוש בספר כללי הגמרא דף ק' ע"ב (מספר יבין שמועה) הקשה על דברי התוס' ממשנתנו דהא בפלוגתא דר"מ וחכמים לא נפקא לן מידי לבית הלל ונחלקו ע"ש והיא קושית הרב ז"ל. ואין כונתנו שעל התוס' יש להקשות ממשנתנו דעליהם ל"ק וכבר הם אמרו דבפלוגתא דתנאי קשיא. רק הכונה דלשיטת התוס' קשיא:
 
 
 ###### Petach Einayim on Mishnah Oholot 2:3:2
@@ -48428,7 +48428,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 12, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oholot/r/7:3:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oholot/r/7:3:1)
 
 
-**ובו פתחים הרבה וכו'.**עמ"ש התוס' פ"ק דביצה דף יו"ד והרב מר קשישא מורינו ורבינו החסיד ועניו כמהר"ר משה מזרחי זלה"ה בתשובה הובאה בשו"ת פרי הארץ ח"א להרב מר אחיו זלה"ה הקשה עליהם ממשנתנו והרב מהר"ם יצחקי זלה"ה בספרו הבהיר אור יקרות שם בביצה תריץ יתיב ע"ש:
+**ובו פתחים הרבה וכו'.** עמ"ש התוס' פ"ק דביצה דף יו"ד והרב מר קשישא מורינו ורבינו החסיד ועניו כמהר"ר משה מזרחי זלה"ה בתשובה הובאה בשו"ת פרי הארץ ח"א להרב מר אחיו זלה"ה הקשה עליהם ממשנתנו והרב מהר"ם יצחקי זלה"ה בספרו הבהיר אור יקרות שם בביצה תריץ יתיב ע"ש:
 
 
 ###### Petach Einayim on Mishnah Oholot 7:3:2
@@ -48471,7 +48471,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 8, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Negaim/r/2:3:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Negaim/r/2:3:1)
 
 
-**מאור עיניו.**כתב הרב תוספת י"ט יראה לי דתרי עיניו קאמר וכו' ע"ש ויראה קצת ראיה לדבריו ממ"ש בירושלמי דנדרים ריש פ"י ר' ירמיה כד לא הוי בעי מידון אמר עייני בהאיא. הרי דהוצרך לומר ששתי עיניו כהות. ועמ"ש מורינו הרב חזון נחום במשנה זו ועמ"ש אני הדל על דבריו ז"ל בספרי הקטן ברכי יוסף ח"מ סימן ה' דף ט"ז ע"א והיו עיניך רואות ודוק:
+**מאור עיניו.** כתב הרב תוספת י"ט יראה לי דתרי עיניו קאמר וכו' ע"ש ויראה קצת ראיה לדבריו ממ"ש בירושלמי דנדרים ריש פ"י ר' ירמיה כד לא הוי בעי מידון אמר עייני בהאיא. הרי דהוצרך לומר ששתי עיניו כהות. ועמ"ש מורינו הרב חזון נחום במשנה זו ועמ"ש אני הדל על דבריו ז"ל בספרי הקטן ברכי יוסף ח"מ סימן ה' דף ט"ז ע"א והיו עיניך רואות ודוק:
 
 
 
@@ -48485,7 +48485,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 8, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Negaim/r/4:11:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Negaim/r/4:11:1)
 
 
-**ור' יהושע קיהה.**עמ"ש הרב תוס' י"ט ועמ"ש אני בעניי בספרי הקטן ראש דוד פרשת תזריע על דברי הרמב"ם וסוגית נזיר ומ"ש הגאון מהר"ר שאול בחיר ה' נר"ו בספרו הבהיר בנין אריאל ע"ש ודוק:
+**ור' יהושע קיהה.** עמ"ש הרב תוס' י"ט ועמ"ש אני בעניי בספרי הקטן ראש דוד פרשת תזריע על דברי הרמב"ם וסוגית נזיר ומ"ש הגאון מהר"ר שאול בחיר ה' נר"ו בספרו הבהיר בנין אריאל ע"ש ודוק:
 
 
 
@@ -48499,7 +48499,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 8, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Negaim/r/7:1:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Negaim/r/7:1:1)
 
 
-**אלו בהרות טהורות שהיו בו קודם למתן תורה וכו'.**מכאן הקשה הרב המוסמך מהר"ח אבואלעפיא זלה"ה על התוס' והר"ן בנדרים דף ז' גבי דתן ואבירם דמצורעין לא הוו דהא בעדה בתוך המחנה היו יושבין וכו' ע"ש. והרב הגדול נכדו מופת הדור בספר ישרש יעקב ריש ברכות חתר לישב קושית מז"ה ואנכי עפר דל עמדתי על דברי קדשו בספרי הקטן שער יוסף דף צ"ב ע"ג ע"ש ומשם באר"ה ודו"ק במ"ש שם דהקושיא גדולה היא במ"ש התוס' והר"ן בריש דבריהם ועיין היטב:
+**אלו בהרות טהורות שהיו בו קודם למתן תורה וכו'.** מכאן הקשה הרב המוסמך מהר"ח אבואלעפיא זלה"ה על התוס' והר"ן בנדרים דף ז' גבי דתן ואבירם דמצורעין לא הוו דהא בעדה בתוך המחנה היו יושבין וכו' ע"ש. והרב הגדול נכדו מופת הדור בספר ישרש יעקב ריש ברכות חתר לישב קושית מז"ה ואנכי עפר דל עמדתי על דברי קדשו בספרי הקטן שער יוסף דף צ"ב ע"ג ע"ש ומשם באר"ה ודו"ק במ"ש שם דהקושיא גדולה היא במ"ש התוס' והר"ן בריש דבריהם ועיין היטב:
 
 
 
@@ -48513,7 +48513,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 8, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Negaim/r/12:1:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Negaim/r/12:1:1)
 
 
-**בית הבנוי בספינה וכו'.**עמ"ש הרב עדות ביעקב סימן קי"ג שהאריך בדין חזקה ולמד ממשנתנו ומת"כ ע"ש באורך:
+**בית הבנוי בספינה וכו'.** עמ"ש הרב עדות ביעקב סימן קי"ג שהאריך בדין חזקה ולמד ממשנתנו ומת"כ ע"ש באורך:
 
 
 
@@ -48524,7 +48524,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 8, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Negaim/r/12:5:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Negaim/r/12:5:1)
 
 
-**אפילו ת"ח ויודע וכו'.**הרב גור אריה כתב דטעמא משום דובר שקרים דכל זמן שלא נזקק הכהן לאו נגע הוא. והשיגו הרב קרבן אהרן דודאי נגע הוא קודם שיבא הכהן אלא שהכהן מטמא. והרב תי"ט הליץ בעד מהר"ר ליווא בגור אריה דכיון דמרבית העם קורין נגע כשהוא טמא דוקא א"כ אם יאמר נגע יהיה משמעו כדאמרי אינשי והכהן לא בא עכ"ד ויש לרמוז זה בכתוב ובא וכו' והגיד לכהן לאמר כנגע נראה לי דידוע מ"ש בזהר הקדוש דאין הגדה אלא דברי חכמה וממנו נקח לפי פשטן של דברים והגיד לכהן דברי חכמה דאע"ג דלפי האמת הוא נגע ונגע אינו מוכרח שיהיה טמא עם כל זה בעבור לאמר דהיינו אמירה בעלמא שאומרים נגע לטמא אני אומר כנגע ולא נגע משום לתא דשקר:
+**אפילו ת"ח ויודע וכו'.** הרב גור אריה כתב דטעמא משום דובר שקרים דכל זמן שלא נזקק הכהן לאו נגע הוא. והשיגו הרב קרבן אהרן דודאי נגע הוא קודם שיבא הכהן אלא שהכהן מטמא. והרב תי"ט הליץ בעד מהר"ר ליווא בגור אריה דכיון דמרבית העם קורין נגע כשהוא טמא דוקא א"כ אם יאמר נגע יהיה משמעו כדאמרי אינשי והכהן לא בא עכ"ד ויש לרמוז זה בכתוב ובא וכו' והגיד לכהן לאמר כנגע נראה לי דידוע מ"ש בזהר הקדוש דאין הגדה אלא דברי חכמה וממנו נקח לפי פשטן של דברים והגיד לכהן דברי חכמה דאע"ג דלפי האמת הוא נגע ונגע אינו מוכרח שיהיה טמא עם כל זה בעבור לאמר דהיינו אמירה בעלמא שאומרים נגע לטמא אני אומר כנגע ולא נגע משום לתא דשקר:
 
 
 ###### Petach Einayim on Mishnah Negaim 12:5:2
@@ -48546,7 +48546,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 8, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Negaim/r/14:6:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Negaim/r/14:6:1)
 
 
-**לא אזוב יון וכו'.**לכאורה מכאן יש לעמוד עמ"ש הרמב"ן בפירושו לחומש פרשת האזינו דאזוביון הוא אזוב רק שקורין לו אזוביון כמו סבתיון חוריון מוליון שנוהגין בלשונם להוסיף יון על התיבה וכו' ע"ש ומהכא משמע שאינו אזוב פשוט רק אזוב יון הוא שם ליווי. ואפשר דהכא גריס אזוב יון ור"ל מארץ יון. ועוד יש לישב. ועמ"ש בהגהת הר"ש לקמן פי"א דפרה. ובענין שם לווי עמ"ש הרשב"ץ ח"ב סימן ד' ע"ש:
+**לא אזוב יון וכו'.** לכאורה מכאן יש לעמוד עמ"ש הרמב"ן בפירושו לחומש פרשת האזינו דאזוביון הוא אזוב רק שקורין לו אזוביון כמו סבתיון חוריון מוליון שנוהגין בלשונם להוסיף יון על התיבה וכו' ע"ש ומהכא משמע שאינו אזוב פשוט רק אזוב יון הוא שם ליווי. ואפשר דהכא גריס אזוב יון ור"ל מארץ יון. ועוד יש לישב. ועמ"ש בהגהת הר"ש לקמן פי"א דפרה. ובענין שם לווי עמ"ש הרשב"ץ ח"ב סימן ד' ע"ש:
 
 
 
@@ -48557,7 +48557,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 8, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Negaim/r/14:12:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Negaim/r/14:12:1)
 
 
-**וכל קרבן שהיא חייבת.**הרב תוס' י"ט כתב שלא מצא להרמב"ם שהעתיק משנה דהכא. ותימה על הרב ז"ל שלא זכר שהרמב"ם פסקה פ"י דשגגות. וכבר השיגו מורינו הרב בספר חזון נחום ושאר אחרונים. ואני בעניי כתבתי בענין זה בספרי הקטן ראש דוד פרשת ויקרא ועוד בסוף פאת הראש אשר בסוף מחב"ר ועמ"ש לעיל בנדה [על דף ל"ג ע"ב] ועוד כתוב אצלי על דברי הרב תוספת י"ט במשנתנו. ויען זה ימים נהייתי ונחליתי כמו חלאי"ם השתא קשיא רישא ולמחר כריסא והכי קטנ"י הוא ברחמיו המרובים ישלח דברו וירפאני לעבוד עבודתו ולעסוק בתורה לשמה לאורך ימים ושנות חיים כי"ר אך עצרתי לא נצרכא אלא איזה גרגיר קטן בכל מסכת וגם זה אגב דוחקא ה' יעזרנו על דבר כבוד שמו בהלו נרו נר מצוה ותורה אור החיים:
+**וכל קרבן שהיא חייבת.** הרב תוס' י"ט כתב שלא מצא להרמב"ם שהעתיק משנה דהכא. ותימה על הרב ז"ל שלא זכר שהרמב"ם פסקה פ"י דשגגות. וכבר השיגו מורינו הרב בספר חזון נחום ושאר אחרונים. ואני בעניי כתבתי בענין זה בספרי הקטן ראש דוד פרשת ויקרא ועוד בסוף פאת הראש אשר בסוף מחב"ר ועמ"ש לעיל בנדה [על דף ל"ג ע"ב] ועוד כתוב אצלי על דברי הרב תוספת י"ט במשנתנו. ויען זה ימים נהייתי ונחליתי כמו חלאי"ם השתא קשיא רישא ולמחר כריסא והכי קטנ"י הוא ברחמיו המרובים ישלח דברו וירפאני לעבוד עבודתו ולעסוק בתורה לשמה לאורך ימים ושנות חיים כי"ר אך עצרתי לא נצרכא אלא איזה גרגיר קטן בכל מסכת וגם זה אגב דוחקא ה' יעזרנו על דבר כבוד שמו בהלו נרו נר מצוה ותורה אור החיים:
 
 
 
@@ -48592,7 +48592,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 15, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/1:2:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/1:2:1)
 
 
-**זקנים מפני הכבוד.**עמ"ש גאון עוזנו הרב משנה למלך פ"ב דאיסור מזבח דין ו' ועמ"ש אני בעניי בתמורה דף [כ"ח ע"ב] בס"ד:
+**זקנים מפני הכבוד.** עמ"ש גאון עוזנו הרב משנה למלך פ"ב דאיסור מזבח דין ו' ועמ"ש אני בעניי בתמורה דף [כ"ח ע"ב] בס"ד:
 
 
 
@@ -48606,7 +48606,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 15, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/2:3:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/2:3:1)
 
 
-**בית ה' אלהיך ואין זו באה לבית.**כתב הרב תי"ט דלרבנן כיון דקדשי ב"ה היא ולקיחתה מתרומת הלשכה באה לבית קרינן בה. וכתוב בדפוס חדש בגליון משם הרב מהר"ש חסיד דנעלם מהרב תי"ט בריתא דע"ז דף מ"ו ותמורה דף ל' דדריש בית ה' אלהיך לרבות הריקועים וכו' וא"ל דהרב תי"ט רצה לישב למה לא דרשי רבנן כר"א דלחומרא מקשינן עכ"ד ובעיני לא שמא מתיא דהגם דמרבינן רקועים משמעותא דקרא דדוקא בא לבית ואין זו באה לבית ולא שייך הכא לחומרא מקשינן דתרוייהו נפקי מדכתיב בית ה' דמשמעותא דקרא הוא דכל לבית מעיט ומינה דמידי דליתיה בהבאה לבית אינו בכלל וזה פשוט:
+**בית ה' אלהיך ואין זו באה לבית.** כתב הרב תי"ט דלרבנן כיון דקדשי ב"ה היא ולקיחתה מתרומת הלשכה באה לבית קרינן בה. וכתוב בדפוס חדש בגליון משם הרב מהר"ש חסיד דנעלם מהרב תי"ט בריתא דע"ז דף מ"ו ותמורה דף ל' דדריש בית ה' אלהיך לרבות הריקועים וכו' וא"ל דהרב תי"ט רצה לישב למה לא דרשי רבנן כר"א דלחומרא מקשינן עכ"ד ובעיני לא שמא מתיא דהגם דמרבינן רקועים משמעותא דקרא דדוקא בא לבית ואין זו באה לבית ולא שייך הכא לחומרא מקשינן דתרוייהו נפקי מדכתיב בית ה' דמשמעותא דקרא הוא דכל לבית מעיט ומינה דמידי דליתיה בהבאה לבית אינו בכלל וזה פשוט:
 
 
 ###### Petach Einayim on Mishnah Parah 2:3:2
@@ -48622,7 +48622,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 15, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/2:3:3](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/2:3:3)
 
 
-**נתן טליתו עליה וכו'.**הרואה יראה דברי הרמב"ם פ"א דין ז' דא(ד)רכבה אתרי ריכשי לכאורה דנקיט בידיה ג"ש דעול עול מעגלה ופסק בסמוך נתן עליה כסות של שקין וכו' והיא מימרת רב יהודה בסוטה דף מ"ו ומבואר שם בש"ס דלרב יהודה לא ילפינן ג"ש אלא מגופה דפרה שמעינן:
+**נתן טליתו עליה וכו'.** הרואה יראה דברי הרמב"ם פ"א דין ז' דא(ד)רכבה אתרי ריכשי לכאורה דנקיט בידיה ג"ש דעול עול מעגלה ופסק בסמוך נתן עליה כסות של שקין וכו' והיא מימרת רב יהודה בסוטה דף מ"ו ומבואר שם בש"ס דלרב יהודה לא ילפינן ג"ש אלא מגופה דפרה שמעינן:
 
 
 ###### Petach Einayim on Mishnah Parah 2:3:4
@@ -48652,7 +48652,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 15, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/3:1:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/3:1:1)
 
 
-**ללשכה שעל פני הבירה.**רבינו עובדיה כתב דאית דאמרי מקום היה בהר הבית ובירה שמו ואית דאמרי כל המקדש קרוי בירה. ועיין מה שכתבנו בעניותנו בקונטריס זה לעיל בריש מסכת יומא בס"ד:
+**ללשכה שעל פני הבירה.** רבינו עובדיה כתב דאית דאמרי מקום היה בהר הבית ובירה שמו ואית דאמרי כל המקדש קרוי בירה. ועיין מה שכתבנו בעניותנו בקונטריס זה לעיל בריש מסכת יומא בס"ד:
 
 
 
@@ -48663,7 +48663,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 15, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/3:5:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/3:5:1)
 
 
-**והשניה עשה עזרא.**אין מכאן ראיה דעזרא כ"ג רק נקראת על שמו שהוא היה הגדול בחכמה ונביא וכ"כ ספר יוחסין דעזרא לא היה כ"ג וכ"כ הרשב"ץ בריש פירוש אבות משם רז"ל במדרש חזית וק"ק על הרמב"ם בהקדמתו ועל רבינו עובדיא שכתבו דשמעון הצדיק היה כ"ג אחר עזרא ומשמע דעזרא היה כ"ג ויש לידחק דלא רצו לומר דעזרא כ"ג רק להיות עזרא הראש כתבו דשמעון היה אחריו שוב ראיתי בלחם שמים שכתב שמכאן יצא להר"מ והאריך הרבה ע"ש ואין מכאן ראיה ובפרט שהוא נגד רז"ל וגם הכתובים מסייעין כמ"ש הוא ז"ל וספר יוחסין ודוק:
+**והשניה עשה עזרא.** אין מכאן ראיה דעזרא כ"ג רק נקראת על שמו שהוא היה הגדול בחכמה ונביא וכ"כ ספר יוחסין דעזרא לא היה כ"ג וכ"כ הרשב"ץ בריש פירוש אבות משם רז"ל במדרש חזית וק"ק על הרמב"ם בהקדמתו ועל רבינו עובדיא שכתבו דשמעון הצדיק היה כ"ג אחר עזרא ומשמע דעזרא היה כ"ג ויש לידחק דלא רצו לומר דעזרא כ"ג רק להיות עזרא הראש כתבו דשמעון היה אחריו שוב ראיתי בלחם שמים שכתב שמכאן יצא להר"מ והאריך הרבה ע"ש ואין מכאן ראיה ובפרט שהוא נגד רז"ל וגם הכתובים מסייעין כמ"ש הוא ז"ל וספר יוחסין ודוק:
 
 
 
@@ -48674,7 +48674,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 15, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/3:11:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/3:11:1)
 
 
-**ואחד היה מתחלק לכל המשמרות.**מדברי הרב תוספת י"ט מוכח דתרגום שבידינו המיוחס ליונתן בן עוזיאל כן הוא האמת. וכבר נתברר שאין הדבר כן ואין תרגום הנזכר מיונתן בן עוזיאל רק הוא תרגום ירושלמי ואית ביה תרי נסחי וכמ"ש הרב מהר"י חאגיש זלה"ה וכמו שהארכתי בעניותי בשם הגדולים ח"א וח"ב ע"ש ומשם בא"רה:
+**ואחד היה מתחלק לכל המשמרות.** מדברי הרב תוספת י"ט מוכח דתרגום שבידינו המיוחס ליונתן בן עוזיאל כן הוא האמת. וכבר נתברר שאין הדבר כן ואין תרגום הנזכר מיונתן בן עוזיאל רק הוא תרגום ירושלמי ואית ביה תרי נסחי וכמ"ש הרב מהר"י חאגיש זלה"ה וכמו שהארכתי בעניותי בשם הגדולים ח"א וח"ב ע"ש ומשם בא"רה:
 
 
 
@@ -48688,7 +48688,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 15, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/4:1:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/4:1:1)
 
 
-**ושלא רחוץ וכו'.**מה שהקשה הרב תוספת יו"ט וסלקא בצ"ע. כבר פריק לה הרב מהר"ש חסיד בתוספות חדשים אשר בדפוס חדש. אמנם מה שתירץ הרב לחם שמים הלא בספרתו לי ההדיוט אינו מחוור עיין בדבריו ודוק בדברי הש"ס:
+**ושלא רחוץ וכו'.** מה שהקשה הרב תוספת יו"ט וסלקא בצ"ע. כבר פריק לה הרב מהר"ש חסיד בתוספות חדשים אשר בדפוס חדש. אמנם מה שתירץ הרב לחם שמים הלא בספרתו לי ההדיוט אינו מחוור עיין בדבריו ודוק בדברי הש"ס:
 
 
 ###### Petach Einayim on Mishnah Parah 4:1:2
@@ -48696,7 +48696,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 15, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/4:1:2](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/4:1:2)
 
 
-**ושלא בכהן גדול פסולה.**אנכי חזו"ן הרביתי משנתו של רבי אליעזר בן יעקב הוא מורינו הרב חזון נחום שכתב וז"ל דברי הסמ"ג בזה דפוסל בכה"ג תמוהים דהא תנינן אישי כ"ג בפרקין דלעיל משנה ח' עכ"ל ואני בעניי אומר דאין כאן תימה דהרואה יראה דהסמ"ג גריס במשנתנו בכ"ג פסולה ור"י מכשיר ע"ש בעשין רל"ג ואין ספק דהסמ"ג קבל מרבותיו גרסת משנתנו כן ומאחר שכן מה מקשה מדתנן פ"ג אישי כהן גדול וכו' הא הויא סתם ואח"ך מחלקת דאין הלכה כסתם וההוא סתמא אתיא כמ"ד שהכה"ג הרשות בידו לעשות אבל ת"ק דמשנתנו פסל בכה"ג והלכתא כוותיה ועמ"ש בספרי הקטן שער יוסף דף ק"א ע"א:
+**ושלא בכהן גדול פסולה.** אנכי חזו"ן הרביתי משנתו של רבי אליעזר בן יעקב הוא מורינו הרב חזון נחום שכתב וז"ל דברי הסמ"ג בזה דפוסל בכה"ג תמוהים דהא תנינן אישי כ"ג בפרקין דלעיל משנה ח' עכ"ל ואני בעניי אומר דאין כאן תימה דהרואה יראה דהסמ"ג גריס במשנתנו בכ"ג פסולה ור"י מכשיר ע"ש בעשין רל"ג ואין ספק דהסמ"ג קבל מרבותיו גרסת משנתנו כן ומאחר שכן מה מקשה מדתנן פ"ג אישי כהן גדול וכו' הא הויא סתם ואח"ך מחלקת דאין הלכה כסתם וההוא סתמא אתיא כמ"ד שהכה"ג הרשות בידו לעשות אבל ת"ק דמשנתנו פסל בכה"ג והלכתא כוותיה ועמ"ש בספרי הקטן שער יוסף דף ק"א ע"א:
 
 
 
@@ -48710,7 +48710,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 15, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/5:5:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/5:5:1)
 
 
-**בכלי גללים וכו'.**עמ"ש הרשב"ץ בתשובה ח"א סימן קכ"א והרב מהר"א הלוי בספר גן המלך סימן ק"ט. ועיין מ"ש אנכי עפר דל בספרי הקטן ברכי יוסף בא"ח סימן קנ"ט ובמחזיק ברכה שם בס"ד:
+**בכלי גללים וכו'.** עמ"ש הרשב"ץ בתשובה ח"א סימן קכ"א והרב מהר"א הלוי בספר גן המלך סימן ק"ט. ועיין מ"ש אנכי עפר דל בספרי הקטן ברכי יוסף בא"ח סימן קנ"ט ובמחזיק ברכה שם בס"ד:
 
 
 
@@ -48724,7 +48724,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 15, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/9:3:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/9:3:1)
 
 
-**כל העופות פוסלין וכו' חוץ מן היונה שהיא מוצצת וכו'.**מכאן הביא הרב בית חדש בתשובה סימן קט"ו לענין שק קמח שאכלו ממנו עכברים וכו' ע"ש ואנכי איש צעיר לא זכיתי להבין דבריו מסיפא דמשנתנו דלת"ק כל השרצים ובכלל עכבר אינם פוסלים וכמו שכתבתי בעניותי בספרי הקטן ברכי יוסף א"ח סימן תס"ו בס"ד ע"ש ודוק הטב:
+**כל העופות פוסלין וכו' חוץ מן היונה שהיא מוצצת וכו'.** מכאן הביא הרב בית חדש בתשובה סימן קט"ו לענין שק קמח שאכלו ממנו עכברים וכו' ע"ש ואנכי איש צעיר לא זכיתי להבין דבריו מסיפא דמשנתנו דלת"ק כל השרצים ובכלל עכבר אינם פוסלים וכמו שכתבתי בעניותי בספרי הקטן ברכי יוסף א"ח סימן תס"ו בס"ד ע"ש ודוק הטב:
 
 
 
@@ -48738,7 +48738,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 15, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/11:9:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/11:9:1)
 
 
-**וגרדומיו כל שהוא.**עמ"ש הרב מהרי"ח בפירושו ועמ"ש הרב בית דוד א"ח סוף סימן תנ"ג:
+**וגרדומיו כל שהוא.** עמ"ש הרב מהרי"ח בפירושו ועמ"ש הרב בית דוד א"ח סוף סימן תנ"ג:
 
 
 
@@ -48752,7 +48752,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 15, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/12:1:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Parah/r/12:1:1)
 
 
-**האזוב הקצר מספקו בחוט ובכוש וכו'.**מכאן הביא הרב עדות ביעקב סימן ק"ח ראיה ללולב קצר ויש בו שיעור שיכול להאריכו דלקיחה ע"י דבר אחר שמה לקיחה כמ"ש בסוכה ומייתי שם משנתנו ע"ש באורך. והגם דלפום ריהטא יש לדחות. המעיין יראה דראיה טובה היא. שוב ראיתי להרב בית דוד א"ח סימן תנ"ג שדחה דבריו ומסיק דאין לסמוך על זה שיבואו לטעות דאף שאין בו שיעור מותר להשלימו בקנה ואני בעניי אומר דאין לנו לגזור גזרות מדעתנו וכמ"ש הרא"ש בפסקיו בשבת וכ"כ הרב פר"ח הלכות פסח וכמ"ש בעניותנו במקום אחר וגם מה שחשש עוד דאינה לקיחה דרך כבוד יש לדחות כאשר יראה המעיין ודוק הטב כי קצרתי:
+**האזוב הקצר מספקו בחוט ובכוש וכו'.** מכאן הביא הרב עדות ביעקב סימן ק"ח ראיה ללולב קצר ויש בו שיעור שיכול להאריכו דלקיחה ע"י דבר אחר שמה לקיחה כמ"ש בסוכה ומייתי שם משנתנו ע"ש באורך. והגם דלפום ריהטא יש לדחות. המעיין יראה דראיה טובה היא. שוב ראיתי להרב בית דוד א"ח סימן תנ"ג שדחה דבריו ומסיק דאין לסמוך על זה שיבואו לטעות דאף שאין בו שיעור מותר להשלימו בקנה ואני בעניי אומר דאין לנו לגזור גזרות מדעתנו וכמ"ש הרא"ש בפסקיו בשבת וכ"כ הרב פר"ח הלכות פסח וכמ"ש בעניותנו במקום אחר וגם מה שחשש עוד דאינה לקיחה דרך כבוד יש לדחות כאשר יראה המעיין ודוק הטב כי קצרתי:
 
 
 
@@ -48787,7 +48787,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 9, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Tahorot/r/2:1:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Tahorot/r/2:1:1)
 
 
-**האשה שכובשת ירק וכו'.**בתעניות דף כ"ד אתמר כי מטא רב יהודה בעוקצין האשה שכובשת ירק בקדרה ואמרי לה זתים שכבשן בטרפיהן אמר הויות דרב ושמואל קחזינן הכא ופירש הרב חזון נחום דהני לישני פליגי בפלוגתא דהר"ש ורמב"ם בסדר המשנה דהר"ש סבר דמסכת טהרות צריכה להיות אחר עוקצין והרמב"ם ס"ל דעוקצין נשנית באחרונה ומסתמא האמוראים היו שונים כסדר המשנה לכך אמרו אמרי לה וכו' ואמרי לה וכו' ופליגי בפלוגתת דהרמב"ם והר"ש דמ"ד שהיה מקשה הכי בהגיעו להאשה שכובשת ירק ס"ל כהרמב"ם שהיא קודמת למסכת עוקצין דתנן בה זתים שכבשן בטרפיהן ומ"ד שהיה מקשה כן כשהיה מגיע להא דתנן זתים שכבשן בטרפיהן ס"ל כהר"ש דמסכת עוקצין קודמת למסכת טהרות ולכן כשהיה מגיע שם היה מקשה ממנה עלה דמסכת טהרות האשה שכובשת הצד השוה שבהן שהיה מקשה הני תרתי מתניתא אהדדי ובקדימה ואיחור לבד פליגי עכ"ל:
+**האשה שכובשת ירק וכו'.** בתעניות דף כ"ד אתמר כי מטא רב יהודה בעוקצין האשה שכובשת ירק בקדרה ואמרי לה זתים שכבשן בטרפיהן אמר הויות דרב ושמואל קחזינן הכא ופירש הרב חזון נחום דהני לישני פליגי בפלוגתא דהר"ש ורמב"ם בסדר המשנה דהר"ש סבר דמסכת טהרות צריכה להיות אחר עוקצין והרמב"ם ס"ל דעוקצין נשנית באחרונה ומסתמא האמוראים היו שונים כסדר המשנה לכך אמרו אמרי לה וכו' ואמרי לה וכו' ופליגי בפלוגתת דהרמב"ם והר"ש דמ"ד שהיה מקשה הכי בהגיעו להאשה שכובשת ירק ס"ל כהרמב"ם שהיא קודמת למסכת עוקצין דתנן בה זתים שכבשן בטרפיהן ומ"ד שהיה מקשה כן כשהיה מגיע להא דתנן זתים שכבשן בטרפיהן ס"ל כהר"ש דמסכת עוקצין קודמת למסכת טהרות ולכן כשהיה מגיע שם היה מקשה ממנה עלה דמסכת טהרות האשה שכובשת הצד השוה שבהן שהיה מקשה הני תרתי מתניתא אהדדי ובקדימה ואיחור לבד פליגי עכ"ל:
 
 
 ###### Petach Einayim on Mishnah Tahorot 2:1:2
@@ -48825,7 +48825,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 9, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Tahorot/r/3:4:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Tahorot/r/3:4:1)
 
 
-**הניחן בגשמים ונתפחו וכו'.**מכאן למד הרב מהר"א הלוי בספר גן המלך סימן קכ"ב לענין ברכה אחרונה דבורא נפשות דדבר שדרכו לשרותו במים ותפח ומתרבה וכך הוא דרך הנאתו חשיב ליה האי תפיחה לשיעור. וצידד כמה צדדין ומסיק הכי להלכה עש"ב:
+**הניחן בגשמים ונתפחו וכו'.** מכאן למד הרב מהר"א הלוי בספר גן המלך סימן קכ"ב לענין ברכה אחרונה דבורא נפשות דדבר שדרכו לשרותו במים ותפח ומתרבה וכך הוא דרך הנאתו חשיב ליה האי תפיחה לשיעור. וצידד כמה צדדין ומסיק הכי להלכה עש"ב:
 
 
 
@@ -48836,7 +48836,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 9, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Tahorot/r/3:6:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Tahorot/r/3:6:1)
 
 
-**וכל שאין בו דעת להשאל ספיקו טהור.**עיין בסוטה פרק כשם ומ"ש מורינו הרב הגדול מר קשישא מהר"י הכהן בספר הבהיר בתי כהונה ח"א בחלק בית ועד תחילת דף ב' ע"ש:
+**וכל שאין בו דעת להשאל ספיקו טהור.** עיין בסוטה פרק כשם ומ"ש מורינו הרב הגדול מר קשישא מהר"י הכהן בספר הבהיר בתי כהונה ח"א בחלק בית ועד תחילת דף ב' ע"ש:
 
 
 
@@ -48850,7 +48850,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 9, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Tahorot/r/6:8:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Tahorot/r/6:8:1)
 
 
-**בסילקי רה"י לשבת.**עמ"ש מורינו הרב בתי כהונה ריש חלק בית ועד דף א' עמוד ג' ע"ש ודוק:
+**בסילקי רה"י לשבת.** עמ"ש מורינו הרב בתי כהונה ריש חלק בית ועד דף א' עמוד ג' ע"ש ודוק:
 
 
 
@@ -48864,7 +48864,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 9, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Tahorot/r/7:4:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Tahorot/r/7:4:1)
 
 
-**אשת חבר שהניחה לאשת עם הארץ וכו'.**עמ"ש רבינו שמשון ועמ"ש אני בעניי בספרי הקטן שער יוסף א"ח סימן תכ"ג. ועמ"ש בקונטריס זה לעיל במסכת אבות פ"ב משנה ב' ע"ש ודוק:
+**אשת חבר שהניחה לאשת עם הארץ וכו'.** עמ"ש רבינו שמשון ועמ"ש אני בעניי בספרי הקטן שער יוסף א"ח סימן תכ"ג. ועמ"ש בקונטריס זה לעיל במסכת אבות פ"ב משנה ב' ע"ש ודוק:
 
 
 
@@ -48878,7 +48878,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 9, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Tahorot/r/10:8:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Tahorot/r/10:8:1)
 
 
-**מישנן כל י"ב חדש.**עמ"ש הרב עדות ביעקב סימן ק"ט ע"ש:
+**מישנן כל י"ב חדש.** עמ"ש הרב עדות ביעקב סימן ק"ט ע"ש:
 
 
 
@@ -48913,7 +48913,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 6, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Mikvaot/r/4:4:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Mikvaot/r/4:4:1)
 
 
-**מים שאובין ומי גשמים וכו'.**הרב מופת דורנו מהר"י בכר דוד בספרו הבהיר דברי אמת בחלק הקונטריסין קונטרס שלישי האריך במשנה זו ואביזרה וביאר דברי הרמב"ם במשנה זו והפליא עצה הגדיל תושיה מענין לענין ע"ש:
+**מים שאובין ומי גשמים וכו'.** הרב מופת דורנו מהר"י בכר דוד בספרו הבהיר דברי אמת בחלק הקונטריסין קונטרס שלישי האריך במשנה זו ואביזרה וביאר דברי הרמב"ם במשנה זו והפליא עצה הגדיל תושיה מענין לענין ע"ש:
 
 
 
@@ -48927,7 +48927,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 6, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Mikvaot/r/5:5:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Mikvaot/r/5:5:1)
 
 
-**נוטפין שעשאן זוחלין וכו'.**עמ"ש הרשב"ץ בתשובותיו ח"א סימן י"ז ועמ"ש שם בח"ג סימן ל"ה ויראה המעיין שיש לדקדק בדבריו ובמקום אחר כתבתי בזה:
+**נוטפין שעשאן זוחלין וכו'.** עמ"ש הרשב"ץ בתשובותיו ח"א סימן י"ז ועמ"ש שם בח"ג סימן ל"ה ויראה המעיין שיש לדקדק בדבריו ובמקום אחר כתבתי בזה:
 
 
 
@@ -48941,7 +48941,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 6, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Mikvaot/r/7:1:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Mikvaot/r/7:1:1)
 
 
-**והביאו שלג ועשו מקוה בתחילה וכו'.**ממ"ש מרן בבית יוסף י"ד סימן ר"א משם באר"ה דרוב הפוסקים מכשירים לכשיפשר וכן פסק מהריק"ש בהגהותיו וק"ק על מרן בש"ע שם שסתם והי"ל לפרש ולא לסתום. ולמעשה אין להתיר רק לכשיפשר. וכן עשינו מעשה בעה"ק ירושלים ת"ו זה שלשים שנה והותר במקוה שהיה חסר מהשיעור ומלאוה שלג ונפשר והיה זה בהסכמת מורי הרב ושאר רבנים זלה"ה. ובו בפרק אמר לי הצעיר רב אחד המיוחד שלבו היה מהסס להכשיר כי ראה שהרב פרישה שם אות ל"ז כתב וז"ל ועשה ממנו מקוה כשר ואפילו לא נפשר השלג וכן פירש רבינו שמריה אבל ר"א אסרו אפילו הופשר וכו' וב"י פסק להתיר אלא שיש להחמיר כדברי ר"א עכ"ל הרי דמסיק שיש להחמיר כדברי ר"א שאסר אפילו הופשר. ואני בעניי נומיתי להרב הנזכר שיש להתיר כדברי מרן ז"ל וכל הוראות מרן קבלנו עלינו. ותו דדברי הרב פרישה קשים לשמוע ועל כן נראה שהוא ט"ס בפרישה וצ"ל אבל ר"א אסרו אם לא שהופשר והכרחתי כמה הכרחיות לזה. והודה הרב הנזכר לדברי והסכים גם הוא להתיר. ובמקום אחר כתבתי קצת שקלא וטריא בזה והזכרתי דברי הרז"ה בהשגותיו על בעלי הנפש:
+**והביאו שלג ועשו מקוה בתחילה וכו'.** ממ"ש מרן בבית יוסף י"ד סימן ר"א משם באר"ה דרוב הפוסקים מכשירים לכשיפשר וכן פסק מהריק"ש בהגהותיו וק"ק על מרן בש"ע שם שסתם והי"ל לפרש ולא לסתום. ולמעשה אין להתיר רק לכשיפשר. וכן עשינו מעשה בעה"ק ירושלים ת"ו זה שלשים שנה והותר במקוה שהיה חסר מהשיעור ומלאוה שלג ונפשר והיה זה בהסכמת מורי הרב ושאר רבנים זלה"ה. ובו בפרק אמר לי הצעיר רב אחד המיוחד שלבו היה מהסס להכשיר כי ראה שהרב פרישה שם אות ל"ז כתב וז"ל ועשה ממנו מקוה כשר ואפילו לא נפשר השלג וכן פירש רבינו שמריה אבל ר"א אסרו אפילו הופשר וכו' וב"י פסק להתיר אלא שיש להחמיר כדברי ר"א עכ"ל הרי דמסיק שיש להחמיר כדברי ר"א שאסר אפילו הופשר. ואני בעניי נומיתי להרב הנזכר שיש להתיר כדברי מרן ז"ל וכל הוראות מרן קבלנו עלינו. ותו דדברי הרב פרישה קשים לשמוע ועל כן נראה שהוא ט"ס בפרישה וצ"ל אבל ר"א אסרו אם לא שהופשר והכרחתי כמה הכרחיות לזה. והודה הרב הנזכר לדברי והסכים גם הוא להתיר. ובמקום אחר כתבתי קצת שקלא וטריא בזה והזכרתי דברי הרז"ה בהשגותיו על בעלי הנפש:
 
 
 ###### Petach Einayim on Mishnah Mikvaot 7:1:2
@@ -48960,7 +48960,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 6, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Mikvaot/r/7:3:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Mikvaot/r/7:3:1)
 
 
-**עד שיחזרו מראיהן למראה מים.**ואין זה ענין למאי דאמרינן בעלמא אין מבטלין איסור לכתחילה דהתם נשאר האיסור אבל הכא נסתלק האיסור מעיקרא וחזרו למראה מים. הרב עדות ביעקב סימן קי"א:
+**עד שיחזרו מראיהן למראה מים.** ואין זה ענין למאי דאמרינן בעלמא אין מבטלין איסור לכתחילה דהתם נשאר האיסור אבל הכא נסתלק האיסור מעיקרא וחזרו למראה מים. הרב עדות ביעקב סימן קי"א:
 
 
 
@@ -48974,7 +48974,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 6, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Mikvaot/r/10:1:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Mikvaot/r/10:1:1)
 
 
-**וקלמרין של יוסף הכהן וכו'.**מצאתי כתוב לרב אחד שכתב שקבל מרבותיו דזהו יוסף הכהן בן גוריון הידוע שהיה כהן משוח מלחמה וחיבר ספר יוסיפון ועליו אמרו במשנתנו קלמרין של יוסף הכהן וכו':
+**וקלמרין של יוסף הכהן וכו'.** מצאתי כתוב לרב אחד שכתב שקבל מרבותיו דזהו יוסף הכהן בן גוריון הידוע שהיה כהן משוח מלחמה וחיבר ספר יוסיפון ועליו אמרו במשנתנו קלמרין של יוסף הכהן וכו':
 
 
 
@@ -49009,7 +49009,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 3, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Makhshirin/r/2:10:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Makhshirin/r/2:10:1)
 
 
-**וישראל אחד מטיל לתוכו דמאי.**כתב הרב תוספת י"ט לא ידענא טעמא מאי וכו' והרמב"ם בחבורו לא העתיק לבבא זו כלל עכ"ל. מקשים על הרב תי"ט דמאי קשיא ליה דאפילו תרומה עולה באחד ומאה. ועוד שמעתי מקשים במ"ש דהרמב"ם לא הביא בבא זו דהרי הרמב"ם פי"ג דמעשר הוא פסק בפירות ח"ל שנתערבו בפירות הארץ שאם הרוב מח"ל מותר ואין זה דמאי והוא מהתוספתא וא"כ פסק כר"מ דהיינו פירות נכרי כמו פירות ח"ל. ויש מי שהקשה דזה תערובת דמאי ומפורש בחולין דף ז' דפטור ותירצו דההיא בטעמו של דמאי וכן הוא בתוס' ע"ז פרק אין מעמידין שהתירו טעם פת גוי מטעם זה והביאו מרן בב"י י"ד סימן קי"ב וכן פסק בש"ע. ועוד הרי טבל חמור מתרומת מעשר ופ"ב דערלה תנן דתרומת מעשר דמאי עולה באחד ומאה ולדברי המקשן הנזכר הרי הוא תערובת דמאי. ומ"ש הרב תי"ט דהרמב"ם לא העתיק פט"ו דמ"א תערובת דמאי שס"ל כהר"ש דלא קי"ל הכי עש"ב נעלם ממנו דהרמב"ם ביאר סוף הלכות תרומות דאין הפרש בין תרומת מעשר של ודאי או דמאי וכ"כ בפירושו במשנה זו ע"כ מ"כ:
+**וישראל אחד מטיל לתוכו דמאי.** כתב הרב תוספת י"ט לא ידענא טעמא מאי וכו' והרמב"ם בחבורו לא העתיק לבבא זו כלל עכ"ל. מקשים על הרב תי"ט דמאי קשיא ליה דאפילו תרומה עולה באחד ומאה. ועוד שמעתי מקשים במ"ש דהרמב"ם לא הביא בבא זו דהרי הרמב"ם פי"ג דמעשר הוא פסק בפירות ח"ל שנתערבו בפירות הארץ שאם הרוב מח"ל מותר ואין זה דמאי והוא מהתוספתא וא"כ פסק כר"מ דהיינו פירות נכרי כמו פירות ח"ל. ויש מי שהקשה דזה תערובת דמאי ומפורש בחולין דף ז' דפטור ותירצו דההיא בטעמו של דמאי וכן הוא בתוס' ע"ז פרק אין מעמידין שהתירו טעם פת גוי מטעם זה והביאו מרן בב"י י"ד סימן קי"ב וכן פסק בש"ע. ועוד הרי טבל חמור מתרומת מעשר ופ"ב דערלה תנן דתרומת מעשר דמאי עולה באחד ומאה ולדברי המקשן הנזכר הרי הוא תערובת דמאי. ומ"ש הרב תי"ט דהרמב"ם לא העתיק פט"ו דמ"א תערובת דמאי שס"ל כהר"ש דלא קי"ל הכי עש"ב נעלם ממנו דהרמב"ם ביאר סוף הלכות תרומות דאין הפרש בין תרומת מעשר של ודאי או דמאי וכ"כ בפירושו במשנה זו ע"כ מ"כ:
 
 
 
@@ -49023,7 +49023,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 3, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Makhshirin/r/6:4:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Makhshirin/r/6:4:1)
 
 
-**והשמן.**הוא שמן זית ואין שמן שומשמין מכשיר וכדתנן פי"א דתרומות דאינו מטמא משום משקה אלא היוצא מזתים וענבים ומזה דקדקתי על הרב גנת ורדים כלל א' סימן כ"ט שכתב בזה והביא ראיות ולא זכר משנה שלימה ועיין בשו"ת הרב כנה"ג א"ח ח"ב סימן ס"ח ועמ"ש מופת דורנו הרב מהר"י בכ"ר דוד בספרו הבהיר בקונטריסים:
+**והשמן.** הוא שמן זית ואין שמן שומשמין מכשיר וכדתנן פי"א דתרומות דאינו מטמא משום משקה אלא היוצא מזתים וענבים ומזה דקדקתי על הרב גנת ורדים כלל א' סימן כ"ט שכתב בזה והביא ראיות ולא זכר משנה שלימה ועיין בשו"ת הרב כנה"ג א"ח ח"ב סימן ס"ח ועמ"ש מופת דורנו הרב מהר"י בכ"ר דוד בספרו הבהיר בקונטריסים:
 
 
 ###### Petach Einayim on Mishnah Makhshirin 6:4:2
@@ -49031,7 +49031,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 3, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Makhshirin/r/6:4:2](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Makhshirin/r/6:4:2)
 
 
-**דבש צרעים טהור ומותר באכילה.**אני הצעיר הארכתי בענין זה בדברי רבוואתא קמאי ובתראי ובסוגית פ"ק דבכורות ואביזרא והעולה על רוחי רוח נשברה הלא הוא בספרי הקטן מחזיק ברכה י"ד סימן פ"א בס"ד ע"ש באריכות:
+**דבש צרעים טהור ומותר באכילה.** אני הצעיר הארכתי בענין זה בדברי רבוואתא קמאי ובתראי ובסוגית פ"ק דבכורות ואביזרא והעולה על רוחי רוח נשברה הלא הוא בספרי הקטן מחזיק ברכה י"ד סימן פ"א בס"ד ע"ש באריכות:
 
 
 
@@ -49066,7 +49066,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 5, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Zavim/r/1:2:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Zavim/r/1:2:1)
 
 
-**ר' עקיבא אומר וכו'.**כתב הרב תי"ט דקמ"ל מאן תנא קמא ר' עקיבא. והרב חזון נחום השיג עליו מהתוספתא. ולק"מ. ויש לגמגם בדברי הרב הנזכר כאשר יראה המעיין והנכון אצלי מ"ש הרב מהר"ר שמשון חסיד דר' ישמעאל ור' עקיבא פליגי בדעת ת"ק וכו' ע"ש וזו דרך ישרה וכמה זמני התוספות והראשונים מפרשי מתניתין ומתניתא כיוצא בזה. כאשר גלוי וידוע לתופסי התורה ודוק הטב:
+**ר' עקיבא אומר וכו'.** כתב הרב תי"ט דקמ"ל מאן תנא קמא ר' עקיבא. והרב חזון נחום השיג עליו מהתוספתא. ולק"מ. ויש לגמגם בדברי הרב הנזכר כאשר יראה המעיין והנכון אצלי מ"ש הרב מהר"ר שמשון חסיד דר' ישמעאל ור' עקיבא פליגי בדעת ת"ק וכו' ע"ש וזו דרך ישרה וכמה זמני התוספות והראשונים מפרשי מתניתין ומתניתא כיוצא בזה. כאשר גלוי וידוע לתופסי התורה ודוק הטב:
 
 
 
@@ -49080,7 +49080,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 5, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Zavim/r/2:1:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Zavim/r/2:1:1)
 
 
-**אף הגרים אף העבדים בין משוחררין בין שאינן משוחררין.**כתב רבינו עובדיה דכתיב פרשת זב דבר אל בני ישראל אין לי אלא בני ישראל מנין לרבות גרים ועבדים ת"ל ואמרת אליהם. עכ"ל וכן הוא בריתא בתורת כהנים. ובריתא זו נעלמה מרבותינו בעלי התוס' בסוכה דף כ"ח ע"ב דהקשו דכתיב בני ישראל גבי זיבה ולא מעיט גרים ומשוחררים. והרי בת"כ מרבה להו מדכתיב ואמרת אליהם. וכבר כתבו התוס' בסוף דבריהם ושמא בכל הני יש ריבוי דמרבינן גרים ומשוחררים ע"ש. ובכי האי גונא לא אמרו אהוב את השמא דבריתא מפורשת היא. וכזאת וכזאת דקדקתי במקום אחר על כל הני דמקשו עלייהו התוס' דהם בריתות מפורשות:
+**אף הגרים אף העבדים בין משוחררין בין שאינן משוחררין.** כתב רבינו עובדיה דכתיב פרשת זב דבר אל בני ישראל אין לי אלא בני ישראל מנין לרבות גרים ועבדים ת"ל ואמרת אליהם. עכ"ל וכן הוא בריתא בתורת כהנים. ובריתא זו נעלמה מרבותינו בעלי התוס' בסוכה דף כ"ח ע"ב דהקשו דכתיב בני ישראל גבי זיבה ולא מעיט גרים ומשוחררים. והרי בת"כ מרבה להו מדכתיב ואמרת אליהם. וכבר כתבו התוס' בסוף דבריהם ושמא בכל הני יש ריבוי דמרבינן גרים ומשוחררים ע"ש. ובכי האי גונא לא אמרו אהוב את השמא דבריתא מפורשת היא. וכזאת וכזאת דקדקתי במקום אחר על כל הני דמקשו עלייהו התוס' דהם בריתות מפורשות:
 
 
 ###### Petach Einayim on Mishnah Zavim 2:1:2
@@ -49139,7 +49139,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 14, License: Public Doma
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Tevul%20Yom/r/4:7:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Tevul%20Yom/r/4:7:1)
 
 
-**על מנת שתעלה שלום וכו' ר' שמעון אומר וכו'.**בירושלמי דתרומות פ"ב מייתי משנתנו ואתמר עלה אמר ר' יוסי בר חנינא בטומאת טבולי יום היא מתניתא א"ר אילא שכן טבולי יום מצויין בין הגתות אמר ר' יוסי אין לטבול יום מגע אצל טבל. ונראה ברור דכונת הירושלמי היינו דמדחזינן דכאן שנה רבי משנה זו במסכת טבול יום משום הכי אמר ר' יוסי בטומאת טבולי יום היא מתניתא אבל בשאר טומאה גם ר"ש מודה דשלום מן השבר ומן השפיכה אבל לא מן הטומאה דדוקא טבולי יום מיקרי שכיח שכן טבולי יום מצויין אצל הגתות ודעתו שיהיה שלום גם מן הטומאה דטבול יום והיינו דקמפרש א"ר אילא שכן טבולי יום מצויין אצל הגתות והוסיף לפרש ר' יוסי שאין לטבול יום מגע אצל טבל ומשו"ה מצויין בין הגתות שאין מגען של טבולי יום פוסלין את הטבל וכ"ש לחולין:
+**על מנת שתעלה שלום וכו' ר' שמעון אומר וכו'.** בירושלמי דתרומות פ"ב מייתי משנתנו ואתמר עלה אמר ר' יוסי בר חנינא בטומאת טבולי יום היא מתניתא א"ר אילא שכן טבולי יום מצויין בין הגתות אמר ר' יוסי אין לטבול יום מגע אצל טבל. ונראה ברור דכונת הירושלמי היינו דמדחזינן דכאן שנה רבי משנה זו במסכת טבול יום משום הכי אמר ר' יוסי בטומאת טבולי יום היא מתניתא אבל בשאר טומאה גם ר"ש מודה דשלום מן השבר ומן השפיכה אבל לא מן הטומאה דדוקא טבולי יום מיקרי שכיח שכן טבולי יום מצויין אצל הגתות ודעתו שיהיה שלום גם מן הטומאה דטבול יום והיינו דקמפרש א"ר אילא שכן טבולי יום מצויין אצל הגתות והוסיף לפרש ר' יוסי שאין לטבול יום מגע אצל טבל ומשו"ה מצויין בין הגתות שאין מגען של טבולי יום פוסלין את הטבל וכ"ש לחולין:
 
 
 ###### Petach Einayim on Mishnah Tevul Yom 4:7:2
@@ -49297,7 +49297,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 7, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Yadayim/r/1:2:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Yadayim/r/1:2:1)
 
 
-**ואין נוטלים לידים אלא בכלי.**ספוג מלא מים וסמך וסח"ט על ידיו לא עלתה לו נטילה דספוג אינו כלי כדתנן פ"ו דפרה. מורינו הרב מר קשישא מהר"ם מזרחי זלה"ה בספר אדמת קדש ח"ב סימן ה'. והדברים פשוטים:
+**ואין נוטלים לידים אלא בכלי.** ספוג מלא מים וסמך וסח"ט על ידיו לא עלתה לו נטילה דספוג אינו כלי כדתנן פ"ו דפרה. מורינו הרב מר קשישא מהר"ם מזרחי זלה"ה בספר אדמת קדש ח"ב סימן ה'. והדברים פשוטים:
 
 
 
@@ -49308,7 +49308,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 7, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Yadayim/r/1:3:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Yadayim/r/1:3:1)
 
 
-**ונשתנו מראיהן.**הרב תי"ט הביא דברי הרא"ה דמייתי מרן בב"י סימן ק"ס ועיין מה שכתבתי בעניותי בספרי הקטן ברכי יוסף שם בס"ד:
+**ונשתנו מראיהן.** הרב תי"ט הביא דברי הרא"ה דמייתי מרן בב"י סימן ק"ס ועיין מה שכתבתי בעניותי בספרי הקטן ברכי יוסף שם בס"ד:
 
 
 
@@ -49322,7 +49322,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 7, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Yadayim/r/3:2:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Yadayim/r/3:2:1)
 
 
-**אין דנין דברי תורה מדברי סופרים וכו'.**עיין מה שכתבתי אני בעניי בספרי הקטן מחזיק ברכה א"ח ריש סימן מ"ז בס"ד:
+**אין דנין דברי תורה מדברי סופרים וכו'.** עיין מה שכתבתי אני בעניי בספרי הקטן מחזיק ברכה א"ח ריש סימן מ"ז בס"ד:
 
 
 
@@ -49336,7 +49336,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 7, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Yadayim/r/4:3:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Yadayim/r/4:3:1)
 
 
-**הלכה למשה מסיני שעמון ומואב מעשרין מעשר עני בשביעית.**מרן בכסף משנה פ"ו דמתנות עניים כתב דהל"מ לאו דוקא. וכן כתבו רבינו שמשון והרא"ש על משנתנו דהל"מ לאו דוקא. ומיהו הר"ש אחר התוספתא שהביא כתב דמשמע מהתוספתא שהיא הל"מ ממש וכ"כ רבינו עובדיה. וק"ק על מרן דלא זכר מ"ש הר"ש מהתוספתא. הן אמת דמהר"ש בפירושו משמע קצת דלא חייש למשמעות התוספתא. ומ"מ קשה על מרן דמדברי הרמב"ם בהקדמתו לסדר זרעים מוכח בהדיא דהרמב"ם סובר דהוא הל"מ. ואחר זמן רב ראיתי למהר"ש אבוהב בספר דבר שמואל סוף סימן נ"א שכתב דמ"ש הרמב"ם בהקדמתו לסדר זרעים לאו דוקא ע"ש ולי ההדיוט דבריו קשים לשמוע. ועוד כתבתי בעניותי בזה במקומו בס"ד:
+**הלכה למשה מסיני שעמון ומואב מעשרין מעשר עני בשביעית.** מרן בכסף משנה פ"ו דמתנות עניים כתב דהל"מ לאו דוקא. וכן כתבו רבינו שמשון והרא"ש על משנתנו דהל"מ לאו דוקא. ומיהו הר"ש אחר התוספתא שהביא כתב דמשמע מהתוספתא שהיא הל"מ ממש וכ"כ רבינו עובדיה. וק"ק על מרן דלא זכר מ"ש הר"ש מהתוספתא. הן אמת דמהר"ש בפירושו משמע קצת דלא חייש למשמעות התוספתא. ומ"מ קשה על מרן דמדברי הרמב"ם בהקדמתו לסדר זרעים מוכח בהדיא דהרמב"ם סובר דהוא הל"מ. ואחר זמן רב ראיתי למהר"ש אבוהב בספר דבר שמואל סוף סימן נ"א שכתב דמ"ש הרמב"ם בהקדמתו לסדר זרעים לאו דוקא ע"ש ולי ההדיוט דבריו קשים לשמוע. ועוד כתבתי בעניותי בזה במקומו בס"ד:
 
 
 
@@ -49347,7 +49347,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 7, License: Public Domai
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Yadayim/r/4:5:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Yadayim/r/4:5:1)
 
 
-**עד שיכתבנו אשורית.**עמ"ש הרמב"ם בפירושו. ועמ"ש אני בעניי בקונטרס זה לעיל ריש פ"ק דמגילה בס"ד ומשם באר"ה:
+**עד שיכתבנו אשורית.** עמ"ש הרמב"ם בפירושו. ועמ"ש אני בעניי בקונטרס זה לעיל ריש פ"ק דמגילה בס"ד ומשם באר"ה:
 
 
 
@@ -49382,7 +49382,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 23, License: unknown)
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oktzin/r/2:1:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oktzin/r/2:1:1)
 
 
-**זתים שכבשן בטרפיהן וכו'.**הרב חזון נחום האריך והעיר בלשונות רש"י בההיא דאמרו כי מטא רב יהודה וכו'. וכבר העיר על זה הרב באר שבע פרק חלק. ומ"ש הרב הנזכר אין בו כדי שביעה ועיין בעץ החיים. ועמ"ש עוד הרב חזון נחום דף קנ"ה ומ"ש אני בעניי שם פ"ב דטהרות על דבריו בס"ד:
+**זתים שכבשן בטרפיהן וכו'.** הרב חזון נחום האריך והעיר בלשונות רש"י בההיא דאמרו כי מטא רב יהודה וכו'. וכבר העיר על זה הרב באר שבע פרק חלק. ומ"ש הרב הנזכר אין בו כדי שביעה ועיין בעץ החיים. ועמ"ש עוד הרב חזון נחום דף קנ"ה ומ"ש אני בעניי שם פ"ב דטהרות על דבריו בס"ד:
 
 
 
@@ -49396,7 +49396,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 23, License: unknown)
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oktzin/r/3:12:1](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oktzin/r/3:12:1)
 
 
-**אמר ר' יהושע בן לוי עתיד הקב"ה להנחיל לכל צדיק וצדיק י"ש עולמות וכו'.**כתב מורנו הרב חזון נחום שמצא כתוב דבבבא דחלות דבש סיימו הר"ש והרא"ש פירוש המשנה אבל הרמב"ם בפירושו הביאה אף שהיא מימרא ומייתי לה פרק חלק (סנהדרין דף ק') וכו' ע"ש. והרב הכותב הזה מר ניהו הרב החסיד מהר"ר שלמה עדני זלה"ה [מרבנן קשישאי דבעה"ק חברון וכתב הוא ז"ל דהיה תלמיד הרב מהר"ר בצלאל אשכנזי והרב מהר"ר חיים ויטאל זכרם לברכה] וכן הוא בספרו מלאכת שלמה פירוש המשנה כ"י וסיים וז"ל וגם ה"ר יוסף כתב דבס"א לא גריס אריב"ל במשנה ואומר אני אשריך משנה שנכנסת בק"ש דאוריתא ויצאת במשקה דבש שהוא נעשה תחלה מדברי סופרים עכ"ל:
+**אמר ר' יהושע בן לוי עתיד הקב"ה להנחיל לכל צדיק וצדיק י"ש עולמות וכו'.** כתב מורנו הרב חזון נחום שמצא כתוב דבבבא דחלות דבש סיימו הר"ש והרא"ש פירוש המשנה אבל הרמב"ם בפירושו הביאה אף שהיא מימרא ומייתי לה פרק חלק (סנהדרין דף ק') וכו' ע"ש. והרב הכותב הזה מר ניהו הרב החסיד מהר"ר שלמה עדני זלה"ה [מרבנן קשישאי דבעה"ק חברון וכתב הוא ז"ל דהיה תלמיד הרב מהר"ר בצלאל אשכנזי והרב מהר"ר חיים ויטאל זכרם לברכה] וכן הוא בספרו מלאכת שלמה פירוש המשנה כ"י וסיים וז"ל וגם ה"ר יוסף כתב דבס"א לא גריס אריב"ל במשנה ואומר אני אשריך משנה שנכנסת בק"ש דאוריתא ויצאת במשקה דבש שהוא נעשה תחלה מדברי סופרים עכ"ל:
 
 
 ###### Petach Einayim on Mishnah Oktzin 3:12:2
@@ -49436,7 +49436,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 23, License: unknown)
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oktzin/r/3:12:6](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oktzin/r/3:12:6)
 
 
-**אמר ר"ש בן חלפתא לא מצא הקב"ה כלי מחזיק ברכה לישראל אלא השלום וכו'.**פירש רבינו האר"י זצ"ל דזה מדבר בסוד המלך הח' יסוד הנקרא חי על שלא נשבר כ"כ מהרה כמו שאר מלכים בסוד בן ישי ח"י ונמצא כי בכל הכלים לא מצא הקב"ה כלי אשר יחזיק ברכתו בתוכו זולת השלום שהוא היסוד שלא נשבר כל כך. עד כאן אמרי קדוש זי"ע:
+**אמר ר"ש בן חלפתא לא מצא הקב"ה כלי מחזיק ברכה לישראל אלא השלום וכו'.** פירש רבינו האר"י זצ"ל דזה מדבר בסוד המלך הח' יסוד הנקרא חי על שלא נשבר כ"כ מהרה כמו שאר מלכים בסוד בן ישי ח"י ונמצא כי בכל הכלים לא מצא הקב"ה כלי אשר יחזיק ברכתו בתוכו זולת השלום שהוא היסוד שלא נשבר כל כך. עד כאן אמרי קדוש זי"ע:
 
 
 ###### Petach Einayim on Mishnah Oktzin 3:12:7
@@ -49564,7 +49564,7 @@ Version (He): Petach Einayim, Jerusalem 1959 (Segments: 23, License: unknown)
 [https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oktzin/r/3:12:22](https://torahapp.org/share/book/Petach%20Einayim%20on%20Mishnah%20Oktzin/r/3:12:22)
 
 
-**בינ"ו עמ"י שע"ו. שומר הפתח.**אם דלת היא נצו"ר עליה לו"ח אר"ש זו היא נטירה לעשות כווני"ם: אם יש בהן בפות"ח מה שיקלוט העי"ן על אשר נשמ"ט שג"א נפל טע"ו במדכ"ר ויחנו בחס"רות מינים ממינים: אם קראתי ויענני אל רחום יעזרנו ע"ד כבוד שמו כי הוא הנותן ליעף כח ולאין אונים:
+**בינ"ו עמ"י שע"ו. שומר הפתח.** אם דלת היא נצו"ר עליה לו"ח אר"ש זו היא נטירה לעשות כווני"ם: אם יש בהן בפות"ח מה שיקלוט העי"ן על אשר נשמ"ט שג"א נפל טע"ו במדכ"ר ויחנו בחס"רות מינים ממינים: אם קראתי ויענני אל רחום יעזרנו ע"ד כבוד שמו כי הוא הנותן ליעף כח ולאין אונים:
 
 
 
@@ -49599,7 +49599,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:1:1)
 
 
-[אות א] **בהרע"ב ד"ה עד סוף. לא מיקרי תו זמן ק"ש.**פלוגתייהו דר"א ור"ג בהמשך זמן ק"ש בפירושא דקרא דר"א ס"ל ובשכבך הוא כ"ז שב"א עוסקים לילך ולשכב זה מקדים וזה מאחר ונמשך עד סוף האשמורה ראשונה דכל שדעתו לישן כבר שכב בזמן ההוא ור"ג ס"ל בשכבך היינו שהם שוכבים ויש בכלל הזה כל הלילה. רש"י (ד' ד'):
+[אות א] **בהרע"ב ד"ה עד סוף. לא מיקרי תו זמן ק"ש.** פלוגתייהו דר"א ור"ג בהמשך זמן ק"ש בפירושא דקרא דר"א ס"ל ובשכבך הוא כ"ז שב"א עוסקים לילך ולשכב זה מקדים וזה מאחר ונמשך עד סוף האשמורה ראשונה דכל שדעתו לישן כבר שכב בזמן ההוא ור"ג ס"ל בשכבך היינו שהם שוכבים ויש בכלל הזה כל הלילה. רש"י (ד' ד'):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 1:1:2
@@ -49607,7 +49607,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:1:2)
 
 
-[אות ב] **שם בא"ד וקי"ל דעבד כר"י.**וכ"כ התוס' ויש לדון דהא מה דאמרינן מאן דעבד כו' ע"כ משום דהוי ספק הלכה כמאן וזה נכון בתפלה דרבנן אבל בקריאת שמע דהיא דאורייתא לרוב הפוסקים הוי ספק בדאורייתא ולחומרא. וכעת מצאתי שעמד בזה הפר"ח בספר מים חיים:
+[אות ב] **שם בא"ד וקי"ל דעבד כר"י.** וכ"כ התוס' ויש לדון דהא מה דאמרינן מאן דעבד כו' ע"כ משום דהוי ספק הלכה כמאן וזה נכון בתפלה דרבנן אבל בקריאת שמע דהיא דאורייתא לרוב הפוסקים הוי ספק בדאורייתא ולחומרא. וכעת מצאתי שעמד בזה הפר"ח בספר מים חיים:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 1:1:3
@@ -49615,7 +49615,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:1:3)
 
 
-[אות ג] **בהרע"ב ד"ה עד שיעלה כו'. אסור לסעוד.**וכ"כ התוס' (דף ד' ע"ב) עלה דברייתא שלא יאמר אדם אוכל קימעא מכאן משמע שמשעה שהגיע זמן ק"ש של לילה שאין לו לאכול סעודה עד שיקרא ק"ש ויתפלל. ודייק מזה המג"א (סי' רל"ה) דדוקא סעודה אסור אבל טעימה שרי. אבל תמוה לי דא"כ למאי צריכי ללמוד כן מברייתא זו הא משנה ערוכה היא (פ"א דשבת מ"ב) מפסיקים לק"ש וא"כ מכש"כ דאין מתחילין אלא ודאי מוכח דכוונתם לאסור אף טעימה וס"ל דלא יאכל קימעא משמע אף דבר מועט ואף דהתוס' נקטו בלשונם לסעוד ע"כ דחיק ומוקי אנפשיה דלא בדקדוק כתבו הכי וכן נראה בדעת המהרש"א בריש מכלתין בתוס' ד"ה משעה שהעני שמקשו הא משהגיע זמן ק"ש אסור להתחיל בסעודה כדלקמן (דף ד'). הקשה המהרש"א דאמאי לא הקשו כן על מתני' דמשעה שהכהנים נכנסים לאכול בתרומתן ותירץ די"ל דה"ק משעה שהכהנים היינו שמותרים לאכול בתרומה ואין להם טומאה עוד ע"ש. ואי ס"ל להמהרש"א כהמג"א אין התחלה לקושייתו דעל מתני' ליכא קושיא די"ל לאכול היינו עראי משום הכי הקשו על הברייתא דקתני משעה שהעני נכנס לאכול פתו משמע דזהו סעודתו. אע"כ דס"ל להמהרש"א בדעת התוס' כשיטת התה"ד דאף טעימה אסור מכח הוכחתנו הנ"ל ואף דמ"מ התוס' בקושייתם על העני נכנס לא הוצרכו למינקט הקושיא מכח הברייתא דלא יאכל קימעא דהא בלא"ה עכ"פ סעודה אסורה ממתני' דשבת י"ל דבאו לאלם קושייתם דאפילו טעימה אסור. ובזה יש ליישב לענ"ד מה שהקשה המאור על רש"י במה שכתב בסוגיין דלמא ביאת אורו היינו שיאור השמש ביום השמיני ויביא קרבנותיו למאי הוצרכו במערבא לפשוט מברייתא הא נפשט ממתני' דמשעה שהכהנים דפשיטא דק"ש דלילה אינו מתחיל אחר שיאור היום והובא במהרש"א והוא באמת תמיה נשגבה ולפי הנ"ל ניחא דהיינו דמאי דאמרינן והא קמ"ל דכפרה לא מעכבא אף די"ל דמיירי באין הכהנים מחוסרי כפרה צ"ל דמכח יתור מורה לנו מתני' דכל כהנים אפילו מחוסרי כפרה אוכלים. וקשה דלמה ליה למימר דאשמע לן במידי דלא אסיק ורק מיתורא לימא דלאכול היינו אכילה ממש וקמ"ל דאכילה מועטת שרי. אע"כ משום דבאמת מוכחא מברייתא אוכל קימעא דגם אכילה מועטת אסור וע"כ האי לאכול היינו שהותרו בתרומה וא"כ ליכא חידוש ומוכח דקמ"ל דכפרה לא מעכבא. וכיון שכן במערבא לא רצו לפשוט ממתני' די"ל דלא ידעו הברייתא דלא יאכל קימעא והיה אפשר לומר דעראי מותר וא"כ י"ל דמתני' לא מיירי ממחוסרי כפרה והחידוש דטעימה מותר. אבל מברייתא פשטו שפיר דלא קתני לשון אוכלים אלא זכאים דמיניה בודאי ליכא למשמע דטעימה מותר א"כ החידוש דאפילו מחוסרי כפרה הותרו בתרומה. ואף דלא היה צריך לזה הסיפא דסימן לדבר צאת הכוכבים דבלא"ה פשיטא דק"ש אינו מתחיל אחר שיאיר היום מ"מ כיון דהוצרך למפשט מברייתא מביא יותר ממה דמפורש דהוא צאת הכוכבים. וכעין זה כ' התוספות עירובין (דף ל"א ע"ב ד"ה והיכא איתמר). וברייתא דמעילה וכו' לא שמיע להו ע"ש. ובאמת גם לזה הדוחק דלא שמיע להו לא צריכנא די"ל כיון דעכ"פ ממתני' לחוד לא הו"מ למפשט רק בצירוף הברייתא דלא יאכל קימעא ניחא להו יותר למפשט מברייתא לחוד דמשעה שהכהנים זכאים וכו'. ומה"ט גם תוספות בעירובין הנ"ל לא הוצרכו לזה דלא שמיע להו הבריי' די"ל כפשוטו דהא ר"ח לא היה רוצה להעמיד הקושיא והתירוץ, דעומד ורואהו על מתני' דהא י"ל בדרבנן מהימני אלא דטעמא דמתני' דלא אלימי למיקני ומש"ה באמר לאחר לקבלו מהני. והיה הקושיא רק מכח צירוף הברייתא דנתנו על הפיל דמוכח מזה דטעמא דמתני' בחש"ו משום דלא מהימני וכיון שהוצרך לזה בריית' ניחא לר"ח יותר להעמיד קושייתו והתירוץ דעומד ורואה על ברייתא לחוד דנתנו לפיל דודאי לא שייך נאמנות לפיל. והוא נכון בעזה"י:
+[אות ג] **בהרע"ב ד"ה עד שיעלה כו'. אסור לסעוד.** וכ"כ התוס' (דף ד' ע"ב) עלה דברייתא שלא יאמר אדם אוכל קימעא מכאן משמע שמשעה שהגיע זמן ק"ש של לילה שאין לו לאכול סעודה עד שיקרא ק"ש ויתפלל. ודייק מזה המג"א (סי' רל"ה) דדוקא סעודה אסור אבל טעימה שרי. אבל תמוה לי דא"כ למאי צריכי ללמוד כן מברייתא זו הא משנה ערוכה היא (פ"א דשבת מ"ב) מפסיקים לק"ש וא"כ מכש"כ דאין מתחילין אלא ודאי מוכח דכוונתם לאסור אף טעימה וס"ל דלא יאכל קימעא משמע אף דבר מועט ואף דהתוס' נקטו בלשונם לסעוד ע"כ דחיק ומוקי אנפשיה דלא בדקדוק כתבו הכי וכן נראה בדעת המהרש"א בריש מכלתין בתוס' ד"ה משעה שהעני שמקשו הא משהגיע זמן ק"ש אסור להתחיל בסעודה כדלקמן (דף ד'). הקשה המהרש"א דאמאי לא הקשו כן על מתני' דמשעה שהכהנים נכנסים לאכול בתרומתן ותירץ די"ל דה"ק משעה שהכהנים היינו שמותרים לאכול בתרומה ואין להם טומאה עוד ע"ש. ואי ס"ל להמהרש"א כהמג"א אין התחלה לקושייתו דעל מתני' ליכא קושיא די"ל לאכול היינו עראי משום הכי הקשו על הברייתא דקתני משעה שהעני נכנס לאכול פתו משמע דזהו סעודתו. אע"כ דס"ל להמהרש"א בדעת התוס' כשיטת התה"ד דאף טעימה אסור מכח הוכחתנו הנ"ל ואף דמ"מ התוס' בקושייתם על העני נכנס לא הוצרכו למינקט הקושיא מכח הברייתא דלא יאכל קימעא דהא בלא"ה עכ"פ סעודה אסורה ממתני' דשבת י"ל דבאו לאלם קושייתם דאפילו טעימה אסור. ובזה יש ליישב לענ"ד מה שהקשה המאור על רש"י במה שכתב בסוגיין דלמא ביאת אורו היינו שיאור השמש ביום השמיני ויביא קרבנותיו למאי הוצרכו במערבא לפשוט מברייתא הא נפשט ממתני' דמשעה שהכהנים דפשיטא דק"ש דלילה אינו מתחיל אחר שיאור היום והובא במהרש"א והוא באמת תמיה נשגבה ולפי הנ"ל ניחא דהיינו דמאי דאמרינן והא קמ"ל דכפרה לא מעכבא אף די"ל דמיירי באין הכהנים מחוסרי כפרה צ"ל דמכח יתור מורה לנו מתני' דכל כהנים אפילו מחוסרי כפרה אוכלים. וקשה דלמה ליה למימר דאשמע לן במידי דלא אסיק ורק מיתורא לימא דלאכול היינו אכילה ממש וקמ"ל דאכילה מועטת שרי. אע"כ משום דבאמת מוכחא מברייתא אוכל קימעא דגם אכילה מועטת אסור וע"כ האי לאכול היינו שהותרו בתרומה וא"כ ליכא חידוש ומוכח דקמ"ל דכפרה לא מעכבא. וכיון שכן במערבא לא רצו לפשוט ממתני' די"ל דלא ידעו הברייתא דלא יאכל קימעא והיה אפשר לומר דעראי מותר וא"כ י"ל דמתני' לא מיירי ממחוסרי כפרה והחידוש דטעימה מותר. אבל מברייתא פשטו שפיר דלא קתני לשון אוכלים אלא זכאים דמיניה בודאי ליכא למשמע דטעימה מותר א"כ החידוש דאפילו מחוסרי כפרה הותרו בתרומה. ואף דלא היה צריך לזה הסיפא דסימן לדבר צאת הכוכבים דבלא"ה פשיטא דק"ש אינו מתחיל אחר שיאיר היום מ"מ כיון דהוצרך למפשט מברייתא מביא יותר ממה דמפורש דהוא צאת הכוכבים. וכעין זה כ' התוספות עירובין (דף ל"א ע"ב ד"ה והיכא איתמר). וברייתא דמעילה וכו' לא שמיע להו ע"ש. ובאמת גם לזה הדוחק דלא שמיע להו לא צריכנא די"ל כיון דעכ"פ ממתני' לחוד לא הו"מ למפשט רק בצירוף הברייתא דלא יאכל קימעא ניחא להו יותר למפשט מברייתא לחוד דמשעה שהכהנים זכאים וכו'. ומה"ט גם תוספות בעירובין הנ"ל לא הוצרכו לזה דלא שמיע להו הבריי' די"ל כפשוטו דהא ר"ח לא היה רוצה להעמיד הקושיא והתירוץ, דעומד ורואהו על מתני' דהא י"ל בדרבנן מהימני אלא דטעמא דמתני' דלא אלימי למיקני ומש"ה באמר לאחר לקבלו מהני. והיה הקושיא רק מכח צירוף הברייתא דנתנו על הפיל דמוכח מזה דטעמא דמתני' בחש"ו משום דלא מהימני וכיון שהוצרך לזה בריית' ניחא לר"ח יותר להעמיד קושייתו והתירוץ דעומד ורואה על ברייתא לחוד דנתנו לפיל דודאי לא שייך נאמנות לפיל. והוא נכון בעזה"י:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 1:1:4
@@ -49623,7 +49623,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:1:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:1:4)
 
 
-[אות ד] **בהר"ב ד"ה מעשה וכו'. ואמר להו רבנן כוותי סבירא להו.**מצאתי בשם אא"ז הגאון מו"ה אברהם ברודא זצ"ל דבר נחמד למה דאמרי' (בסוגיא דף ד') חכמים כמאן ס"ל בדרשא דבשכבך אי כר"א דהיינו כ"ז שב"א הולכים לישכב לימרו כר"א. ואי כר"ג ס"ל דכ"ז שב"א שוכבים לימרו כר"ג. ומשני לעולם כר"ג ס"ל והא דקאמרי ע"ח כדי להרחיק. וא"כ י"ל דשאלת בניו כן היה אם חכמים ס"ל דמדינא ע"ח משום דשיעור אדהולכים לישכב הוא ע"ח והא דקאמר ר"א ע"ס האשמורה הראשונה היינו משום הרחקה או דר"א מדינא קאמר דשיעורא דהולכים לישכב הוא ע"ס האשמורה הראשונה וע"כ הא דקאמר רבנן ע"ח היינו דס"ל דבשכבך הוא כ"ז שב"א שוכבים ומדינא עד שיעלה ע"ה ואמרו ע"ח משום הרחקה והשיב להם ר"ג כוותי ס"ל. והביא להם ראיה. ולא עוד אלא כל מה שאמרו וכו' היינו כיון דממנ"פ מוכח סברת הרחקה אי בדרבנן אי בדר"א מסתבר יותר דטעמייהו דחכמים ע"ח הוא משום הרחקה כיון דענין הרחקה זו ע"ח מצינו ג"כ בשארי דברים. ודפח"ח:
+[אות ד] **בהר"ב ד"ה מעשה וכו'. ואמר להו רבנן כוותי סבירא להו.** מצאתי בשם אא"ז הגאון מו"ה אברהם ברודא זצ"ל דבר נחמד למה דאמרי' (בסוגיא דף ד') חכמים כמאן ס"ל בדרשא דבשכבך אי כר"א דהיינו כ"ז שב"א הולכים לישכב לימרו כר"א. ואי כר"ג ס"ל דכ"ז שב"א שוכבים לימרו כר"ג. ומשני לעולם כר"ג ס"ל והא דקאמרי ע"ח כדי להרחיק. וא"כ י"ל דשאלת בניו כן היה אם חכמים ס"ל דמדינא ע"ח משום דשיעור אדהולכים לישכב הוא ע"ח והא דקאמר ר"א ע"ס האשמורה הראשונה היינו משום הרחקה או דר"א מדינא קאמר דשיעורא דהולכים לישכב הוא ע"ס האשמורה הראשונה וע"כ הא דקאמר רבנן ע"ח היינו דס"ל דבשכבך הוא כ"ז שב"א שוכבים ומדינא עד שיעלה ע"ה ואמרו ע"ח משום הרחקה והשיב להם ר"ג כוותי ס"ל. והביא להם ראיה. ולא עוד אלא כל מה שאמרו וכו' היינו כיון דממנ"פ מוכח סברת הרחקה אי בדרבנן אי בדר"א מסתבר יותר דטעמייהו דחכמים ע"ח הוא משום הרחקה כיון דענין הרחקה זו ע"ח מצינו ג"כ בשארי דברים. ודפח"ח:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 1:1:5
@@ -49631,7 +49631,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:1:5](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:1:5)
 
 
-[אות ה] **שם בהרע"ב ד"ה כדי להרחיק. שלא יבא לאכלן.**וכ"כ רש"י והא דלא נקטו הטעם שלא יאמר עדיין יש לי שהות ותעבור זמן עונתה כמו דהטעם בק"ש. י"ל דבאו לתרץ הא דבאמת ר"ג לא ס"ל להרחקה בק"ש ואילו באכילת קדשים משמע דלא פליגי. ודוחק לחלק דבק"ש עובר רק על מ"ע אבל קדשים עובר על לאו דלא תותירו ועשה דאכילת קדשים. לזה פירשו דאכילת קדשים חמור דיעבור בקום ועשה לאכול אח"ז וגם יתחייב כרת משא"כ בק"ש דהוא שב וא"ת. ומ"ש וכן בק"ש היינו דר"ג אומר דרבנן ס"ל הכי גם בק"ש. ובתוס' (זבחים דף נ"ז ע"ב) כתבו דלנאכלין לשני ימים ולילה א' לא עשו הרחקה ע"ח דניכר הוא מתי יהיה שקיעת החמה אבל לילה אינו ניכר ואף דלרבנן דעשו גם בק"ש הרחקה משום שלא יאמר וכו' צ"ל דגם בזה יש החילוק דניכר ומרגיש שהגיע העונה לשקוע וממהר לאכול מקודם:
+[אות ה] **שם בהרע"ב ד"ה כדי להרחיק. שלא יבא לאכלן.** וכ"כ רש"י והא דלא נקטו הטעם שלא יאמר עדיין יש לי שהות ותעבור זמן עונתה כמו דהטעם בק"ש. י"ל דבאו לתרץ הא דבאמת ר"ג לא ס"ל להרחקה בק"ש ואילו באכילת קדשים משמע דלא פליגי. ודוחק לחלק דבק"ש עובר רק על מ"ע אבל קדשים עובר על לאו דלא תותירו ועשה דאכילת קדשים. לזה פירשו דאכילת קדשים חמור דיעבור בקום ועשה לאכול אח"ז וגם יתחייב כרת משא"כ בק"ש דהוא שב וא"ת. ומ"ש וכן בק"ש היינו דר"ג אומר דרבנן ס"ל הכי גם בק"ש. ובתוס' (זבחים דף נ"ז ע"ב) כתבו דלנאכלין לשני ימים ולילה א' לא עשו הרחקה ע"ח דניכר הוא מתי יהיה שקיעת החמה אבל לילה אינו ניכר ואף דלרבנן דעשו גם בק"ש הרחקה משום שלא יאמר וכו' צ"ל דגם בזה יש החילוק דניכר ומרגיש שהגיע העונה לשקוע וממהר לאכול מקודם:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 1:1:6
@@ -49639,7 +49639,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:1:6](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:1:6)
 
 
-[אות ו] **שם בתוי"ט ד"ה א"כ וכו'. אלא מדתניא בתוספתא.**זה תמוה דהא גם התוספתא מיירי לענין אכילה כמ"ש התוי"ט לענין חיוב אם נותר לאכלו. והקטרה מנין לנו וצ"ע (עי' תוס' פסחים דף ק"כ ע"ב ד"ה אמר רבא וכו'):
+[אות ו] **שם בתוי"ט ד"ה א"כ וכו'. אלא מדתניא בתוספתא.** זה תמוה דהא גם התוספתא מיירי לענין אכילה כמ"ש התוי"ט לענין חיוב אם נותר לאכלו. והקטרה מנין לנו וצ"ע (עי' תוס' פסחים דף ק"כ ע"ב ד"ה אמר רבא וכו'):
 
 
 
@@ -49650,7 +49650,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:2:1)
 
 
-[אות ז] **בתי"ט ד"ה וגומרה. כדי שיסמוך.**זה תמוה דהא גם ר"י מודה דלכתחלה יש לעשות כוותיקין כמ"ש הרע"ב וכ"ה להדיא בסוגיין עלה דמתני' (פ"ג מ"ה) לימא תנן סתמא כר"א דאמר עד הנץ החמה אפי' תימא רבי יהושע ודילמא כוותיקין. אע"כ דפליגי בעיקר הדין דר"א ס"ל דאחר הנץ לא הוי זמן קימה דרובא דעלמא עומדים ממטתם קודם הנץ. ור"י ס"ל דמקרי קימה משום מיעוטא דבני מלכים. ואולי דכוונת התי"ט לתרץ הנוסחא וגומרה דאמאי לא קתני סתם עד הנץ כמו דקתני במתני' עד שיעלה. ולזה בא לתרץ דאתא לאשמעי' ולרמז דרק בדיעבד זמנו משעה שיכיר בין תכלת לכרתי אבל לכתחלה ראוי לגומרה עם הנץ כדי שיתפלל מיד ויסמוך גאולה לתפלה:
+[אות ז] **בתי"ט ד"ה וגומרה. כדי שיסמוך.** זה תמוה דהא גם ר"י מודה דלכתחלה יש לעשות כוותיקין כמ"ש הרע"ב וכ"ה להדיא בסוגיין עלה דמתני' (פ"ג מ"ה) לימא תנן סתמא כר"א דאמר עד הנץ החמה אפי' תימא רבי יהושע ודילמא כוותיקין. אע"כ דפליגי בעיקר הדין דר"א ס"ל דאחר הנץ לא הוי זמן קימה דרובא דעלמא עומדים ממטתם קודם הנץ. ור"י ס"ל דמקרי קימה משום מיעוטא דבני מלכים. ואולי דכוונת התי"ט לתרץ הנוסחא וגומרה דאמאי לא קתני סתם עד הנץ כמו דקתני במתני' עד שיעלה. ולזה בא לתרץ דאתא לאשמעי' ולרמז דרק בדיעבד זמנו משעה שיכיר בין תכלת לכרתי אבל לכתחלה ראוי לגומרה עם הנץ כדי שיתפלל מיד ויסמוך גאולה לתפלה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 1:2:2
@@ -49658,7 +49658,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:2:2)
 
 
-[אות ח] **שם בתי"ט ד"ה שכן וכו'. זמן קימה למקצת.**והא דאינו יוצא ג"כ בק"ש של לילה ונימא דמקרי זמן שכיבה הואיל דבני מלכים שוכבים עד ג"ש. דבשלמא ק"ש דיום כיון דבאמת יממא הוא מש"ה אזלי' בתר מיעוטא דבני מלכים אבל לקרות ק"ש של לילה ביום משום ב"מ לא דמיעוטא דמיעוטא נינהו. רשב"א בחידושיו:
+[אות ח] **שם בתי"ט ד"ה שכן וכו'. זמן קימה למקצת.** והא דאינו יוצא ג"כ בק"ש של לילה ונימא דמקרי זמן שכיבה הואיל דבני מלכים שוכבים עד ג"ש. דבשלמא ק"ש דיום כיון דבאמת יממא הוא מש"ה אזלי' בתר מיעוטא דבני מלכים אבל לקרות ק"ש של לילה ביום משום ב"מ לא דמיעוטא דמיעוטא נינהו. רשב"א בחידושיו:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 1:2:3
@@ -49666,7 +49666,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:2:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:2:3)
 
 
-[אות ט] **שם מתני' כאדם הקורא בתורה.**אתא לאשמעינן שאע"ג שדברים שבכתב לא נתנו לאמרן על פה אפ"ה ק"ש יכול לקרותה ע"פ ואע"פ שאינו קורא אותה לשם חובה דכיון שניתנה לאומרה על פה לחובה יכול לאומרה ע"פ אפילו שלא לחובה. רבינו יונה. ועיין בב"י (א"ח סי' מ"ט) שיטות הרבה רבוואתא דנתנו טעם להיתר ק"ש וקרבנות בע"פ. ולדידהו ליתא לפירוש זה:
+[אות ט] **שם מתני' כאדם הקורא בתורה.** אתא לאשמעינן שאע"ג שדברים שבכתב לא נתנו לאמרן על פה אפ"ה ק"ש יכול לקרותה ע"פ ואע"פ שאינו קורא אותה לשם חובה דכיון שניתנה לאומרה על פה לחובה יכול לאומרה ע"פ אפילו שלא לחובה. רבינו יונה. ועיין בב"י (א"ח סי' מ"ט) שיטות הרבה רבוואתא דנתנו טעם להיתר ק"ש וקרבנות בע"פ. ולדידהו ליתא לפירוש זה:
 
 
 
@@ -49677,7 +49677,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:3:1)
 
 
-[אות י] **שעברת על דברי ב"ה.**בתשו' רמ"א (סי' צ"א) כתב שאין להקשות מהא דאיתא (סוף פרק ח') באכל ושכח ולא ברך דחד עביד בשוגג כב"ש ואשכח ארנקי דדהבא דשמעינן מיניה דיש להחמיר כב"ש. די"ל דוקא בדבר שאין בו קולא כלל אבל במקום שיש קצת קולא בדבר כגון לשכב ולקרות ק"ש דעדיף מעומד דהוא יותר דרך כבוד אלא דיוצא ג"כ בשכיבה לב"ה ולב"ש דוקא בשכיבה אין להחמיר כב"ש עכ"ל. ולפ"ז יהא הדין דבק"ש של שחרית מותר להחמיר כב"ש לעמוד ולקרות ק"ש כיון דאין בו צד קולא וזה דלא כפסק הש"ע (סי' ס"ג ס"ב) דגם בזה מקרי עבריינא. ובאמת נפלאתי על מאור עינינו הרמ"א שלא הביא דברי הרא"ש בההיא דאכל ושכח ולא בירך שכתב להדיא דאפילו ב"ה מודו שטוב יותר לעשות כב"ש אלא דלא הטריחוהו חכמים עכ"ל. אם כן ממילא לק"מ דהתם רשאי להחמיר כב"ש כיון דלב"ה ג"כ טוב יותר לעשות כן משא"כ הכא בק"ש בין דשחרית בין דערבית אין שום מעלייתא לב"ה אם מחמיר כב"ש. וכ"כ התי"ט (פ"א מ"ט דשבת ובמ"א סימן הנ"ל). ובזה מיושב ג"כ קושית הבאר שבע (סי' כ"א) על הרא"ש (פ"ב דשבת) ע"ש. די"ל דגם לר"ע יותר טוב להדליק בפתילה מחורכת דאין בו שייכות חשש הטייה:
+[אות י] **שעברת על דברי ב"ה.** בתשו' רמ"א (סי' צ"א) כתב שאין להקשות מהא דאיתא (סוף פרק ח') באכל ושכח ולא ברך דחד עביד בשוגג כב"ש ואשכח ארנקי דדהבא דשמעינן מיניה דיש להחמיר כב"ש. די"ל דוקא בדבר שאין בו קולא כלל אבל במקום שיש קצת קולא בדבר כגון לשכב ולקרות ק"ש דעדיף מעומד דהוא יותר דרך כבוד אלא דיוצא ג"כ בשכיבה לב"ה ולב"ש דוקא בשכיבה אין להחמיר כב"ש עכ"ל. ולפ"ז יהא הדין דבק"ש של שחרית מותר להחמיר כב"ש לעמוד ולקרות ק"ש כיון דאין בו צד קולא וזה דלא כפסק הש"ע (סי' ס"ג ס"ב) דגם בזה מקרי עבריינא. ובאמת נפלאתי על מאור עינינו הרמ"א שלא הביא דברי הרא"ש בההיא דאכל ושכח ולא בירך שכתב להדיא דאפילו ב"ה מודו שטוב יותר לעשות כב"ש אלא דלא הטריחוהו חכמים עכ"ל. אם כן ממילא לק"מ דהתם רשאי להחמיר כב"ש כיון דלב"ה ג"כ טוב יותר לעשות כן משא"כ הכא בק"ש בין דשחרית בין דערבית אין שום מעלייתא לב"ה אם מחמיר כב"ש. וכ"כ התי"ט (פ"א מ"ט דשבת ובמ"א סימן הנ"ל). ובזה מיושב ג"כ קושית הבאר שבע (סי' כ"א) על הרא"ש (פ"ב דשבת) ע"ש. די"ל דגם לר"ע יותר טוב להדליק בפתילה מחורכת דאין בו שייכות חשש הטייה:
 
 
 
@@ -49688,7 +49688,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:4:1)
 
 
-[אות יא] **בהר"ב ד"ה אחת ארוכה כו'. אהבה קצרה.**דסמוכה לחברתה ליוצר אור מש"ה אינה פותחת בברוך דפתיחת ברכה הראשונה קאי ג"כ לשניה ואמת ואמונה והשכיבנו כולם מקרי סמוכה למעריב ערבים אף דמפסיק בק"ש מ"מ ברכה שלאחריה מקרי סמוכות לשלפניה:
+[אות יא] **בהר"ב ד"ה אחת ארוכה כו'. אהבה קצרה.** דסמוכה לחברתה ליוצר אור מש"ה אינה פותחת בברוך דפתיחת ברכה הראשונה קאי ג"כ לשניה ואמת ואמונה והשכיבנו כולם מקרי סמוכה למעריב ערבים אף דמפסיק בק"ש מ"מ ברכה שלאחריה מקרי סמוכות לשלפניה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 1:4:2
@@ -49696,7 +49696,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:4:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:4:2)
 
 
-[אות יב] **שם בהרע"ב ד"ה שלא לחתום כו'. כגון ברכת הפירות.**כיון שאין בו ענינים הרבה פתיחתה זו היא חתימתה:
+[אות יב] **שם בהרע"ב ד"ה שלא לחתום כו'. כגון ברכת הפירות.** כיון שאין בו ענינים הרבה פתיחתה זו היא חתימתה:
 
 
 
@@ -49707,7 +49707,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/1:5:1)
 
 
-[אות יג] **מתני' להביא לימות המשיח.**הא דלא קאמר בקיצור כל ימי חייך לימות המשיח כמו דקאמר ראב"ע כל ימי חייך הלילות י"ל דדייק בלשון להביא לומר דימות המשיח אינו בזה כמו העוה"ז כי אז לא יהיה הזכרת יצ"מ עיקר אלא טפילה לשעבוד מלכיות כדאיתא בברייתא הובא בתוי"ט כאן:
+[אות יג] **מתני' להביא לימות המשיח.** הא דלא קאמר בקיצור כל ימי חייך לימות המשיח כמו דקאמר ראב"ע כל ימי חייך הלילות י"ל דדייק בלשון להביא לומר דימות המשיח אינו בזה כמו העוה"ז כי אז לא יהיה הזכרת יצ"מ עיקר אלא טפילה לשעבוד מלכיות כדאיתא בברייתא הובא בתוי"ט כאן:
 
 
 
@@ -49721,7 +49721,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:1:1)
 
 
-[אות יד] **בהר"ב ד"ה והגיע זמן כו'. לאפוקי קורא להגיה.**מהרר"י כ' דקורא להגיה היינו דדרך מאן שמביט בספר להגי' מעצמו נופלים דברים מפיו מבלי שרוצה לדברם והוי מתעסק וכמו דאמרינן בשופר דמנבח נבוחי. שלא רצה לתקוע אלא דמעצמו נעשה התקיעה מפיו דהוי מתעסק ולכ"ע לא יצא:
+[אות יד] **בהר"ב ד"ה והגיע זמן כו'. לאפוקי קורא להגיה.** מהרר"י כ' דקורא להגיה היינו דדרך מאן שמביט בספר להגי' מעצמו נופלים דברים מפיו מבלי שרוצה לדברם והוי מתעסק וכמו דאמרינן בשופר דמנבח נבוחי. שלא רצה לתקוע אלא דמעצמו נעשה התקיעה מפיו דהוי מתעסק ולכ"ע לא יצא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 2:1:2
@@ -49729,7 +49729,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:1:2)
 
 
-[אות טו] **בהר"ב ד"ה ר"י אומר באמצע כו'. עליו לכבדו.**כתבו בתוס' (דף י"ג ע"ב) ד"ה שואל ר"מ ור"י הלכה כר"י דאמר אפילו באמצע משיב מפה"כ אם כן נראה שמותר לענות קדיש וקדושה באמצע ק"ש דאין לך מפה"כ גדול מזה עכ"ל. ורצונם כיון דכל הציבור עוסקים באמירת קדושה הוי כמו משיב וע"כ דקדקו בלשונם דאין לך מפה"כ כו' משמע דמדמו זה למשיב. ולפ"ז בשמע קול רעמים דכל הצבור עוסקים בק"ש. אפשר לא הוי כמשיב ואין לו להפסיק כ"א בין הפרקי' דגם שואל מפני הכבוד. והמג"א (סי' ס"ו ס"ק ה') על מ"ש בש"ע (סי' ג') דמפסיק לקדיש באמצע כתב וז"ל דאם פוסק לשאול מפ"כ ב"ו ק"ו מפ"כ הקב"ה ומה"ט נ"ל דאם שמע קול רעמי' יפסיק ויברך ולענ"ד יש לדון בזה. ואעפ"כ בתשובה העליתי דהדין עם המג"א:
+[אות טו] **בהר"ב ד"ה ר"י אומר באמצע כו'. עליו לכבדו.** כתבו בתוס' (דף י"ג ע"ב) ד"ה שואל ר"מ ור"י הלכה כר"י דאמר אפילו באמצע משיב מפה"כ אם כן נראה שמותר לענות קדיש וקדושה באמצע ק"ש דאין לך מפה"כ גדול מזה עכ"ל. ורצונם כיון דכל הציבור עוסקים באמירת קדושה הוי כמו משיב וע"כ דקדקו בלשונם דאין לך מפה"כ כו' משמע דמדמו זה למשיב. ולפ"ז בשמע קול רעמים דכל הצבור עוסקים בק"ש. אפשר לא הוי כמשיב ואין לו להפסיק כ"א בין הפרקי' דגם שואל מפני הכבוד. והמג"א (סי' ס"ו ס"ק ה') על מ"ש בש"ע (סי' ג') דמפסיק לקדיש באמצע כתב וז"ל דאם פוסק לשאול מפ"כ ב"ו ק"ו מפ"כ הקב"ה ומה"ט נ"ל דאם שמע קול רעמי' יפסיק ויברך ולענ"ד יש לדון בזה. ואעפ"כ בתשובה העליתי דהדין עם המג"א:
 
 
 
@@ -49740,7 +49740,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:2:1)
 
 
-[אות טז] **בהר"ב ד"ה בין ויאמר כו'. הלכך אין מפסיקין.**ואפילו מפני היראה. הרא"ש. (עי' טור וב"י סי' ס"ו):
+[אות טז] **בהר"ב ד"ה בין ויאמר כו'. הלכך אין מפסיקין.** ואפילו מפני היראה. הרא"ש. (עי' טור וב"י סי' ס"ו):
 
 
 
@@ -49751,7 +49751,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:5:1)
 
 
-[אות יז] **בתי"ט ד"ה בלילה הראשון כו'. כסברת הר"ר מנוח שכתב בשמו בכ"מ (פ"ד מהלכות ק"ש).**לא מצאתי שם בכ"מ אלא בב"י סימן ע' איתא וכתב הר"ר מנוח בשם הראב"ד דהא דפטור כונס את הבתולה דוקא בלילות שהוא מתייחד עמה אבל אם היתה נדה או חולה כו' חייב. אבל הטור כ' דפטור גם בימים. ונראה דמ"מ בנדה ודאי חייב כיון דאסור למבעל לא טריד כדאיתא (פ"ק דכתובות) דס"ל לרבא דלמאן דאסר למבעל בתחלה בשבת חייב בשבת בק"ש. ומסתפקנא דאפשר דמעידן טבילה מחשביה דפטור מק"ש ד' לילות אם לא עשה מעשה אף שהם מרוחקים מזמן נשואים דאפשר בעוד שהיא נדה דאסור בכל מיני קורבה וחיבוק ונישוק ויחוד לא נעשה לבו גס בה כ"כ:
+[אות יז] **בתי"ט ד"ה בלילה הראשון כו'. כסברת הר"ר מנוח שכתב בשמו בכ"מ (פ"ד מהלכות ק"ש).** לא מצאתי שם בכ"מ אלא בב"י סימן ע' איתא וכתב הר"ר מנוח בשם הראב"ד דהא דפטור כונס את הבתולה דוקא בלילות שהוא מתייחד עמה אבל אם היתה נדה או חולה כו' חייב. אבל הטור כ' דפטור גם בימים. ונראה דמ"מ בנדה ודאי חייב כיון דאסור למבעל לא טריד כדאיתא (פ"ק דכתובות) דס"ל לרבא דלמאן דאסר למבעל בתחלה בשבת חייב בשבת בק"ש. ומסתפקנא דאפשר דמעידן טבילה מחשביה דפטור מק"ש ד' לילות אם לא עשה מעשה אף שהם מרוחקים מזמן נשואים דאפשר בעוד שהיא נדה דאסור בכל מיני קורבה וחיבוק ונישוק ויחוד לא נעשה לבו גס בה כ"כ:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 2:5:2
@@ -49759,7 +49759,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:5:2)
 
 
-[אות יח] **שם בא"ד דסירכא דלישנא.**והפר"ח בס' מים חיים כתב דנקט מניינא דל"ת עד ולא עד בכלל וליכא אלא ג' לילות (עי' בפר"ח סי' ע' ס"ק ו'):
+[אות יח] **שם בא"ד דסירכא דלישנא.** והפר"ח בס' מים חיים כתב דנקט מניינא דל"ת עד ולא עד בכלל וליכא אלא ג' לילות (עי' בפר"ח סי' ע' ס"ק ו'):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 2:5:3
@@ -49767,7 +49767,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:5:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:5:3)
 
 
-[אות יט] **תוי"ט ד"ה מעשה בר"ג. לאו מעשה לסתור הוא.**לא הבנתי קושית תוס' בזה דהא משנה זו לא מיירי רק לענין הפטור אבל לענין אם רצה לקרות אם רשאי מזה לא מיירי הכא עד מתני' ח'. ולגבי הפטור מביא ראיה ממה דאמרו לו תלמידיו לא למדתנו רבינו שחתן פטור מק"ש. וגם הוא לא חזר מהוראתו רק שאמר איני שומע לכם כו' היינו שהוא אינו רוצה לבטל מ"ש. משמע דמדינא פטור וצ"ע (* וראי' לזה מדלא פריך הגמרא הכא מעשה לסתור כמו שמקשינן בסוכה):
+[אות יט] **תוי"ט ד"ה מעשה בר"ג. לאו מעשה לסתור הוא.** לא הבנתי קושית תוס' בזה דהא משנה זו לא מיירי רק לענין הפטור אבל לענין אם רצה לקרות אם רשאי מזה לא מיירי הכא עד מתני' ח'. ולגבי הפטור מביא ראיה ממה דאמרו לו תלמידיו לא למדתנו רבינו שחתן פטור מק"ש. וגם הוא לא חזר מהוראתו רק שאמר איני שומע לכם כו' היינו שהוא אינו רוצה לבטל מ"ש. משמע דמדינא פטור וצ"ע (* וראי' לזה מדלא פריך הגמרא הכא מעשה לסתור כמו שמקשינן בסוכה):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 2:5:4
@@ -49775,7 +49775,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:5:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:5:4)
 
 
-[אות כ] **שם בא"ד אם אדם גדול.**היינו דבתחלה בא מתני' לאורויי דאדם גדול וראוי ליטול השם בודאי רשאי להחמיר וזה ודאי מוכח ממעשה דר"ג דלכל הפחות אדם גדול רשאי להחמיר. ואח"כ (במשנה ח') הוסיף מתני' דבאינש דעלמא יש בזה פלוגתא אם רשאי לקרות ק"ש:
+[אות כ] **שם בא"ד אם אדם גדול.** היינו דבתחלה בא מתני' לאורויי דאדם גדול וראוי ליטול השם בודאי רשאי להחמיר וזה ודאי מוכח ממעשה דר"ג דלכל הפחות אדם גדול רשאי להחמיר. ואח"כ (במשנה ח') הוסיף מתני' דבאינש דעלמא יש בזה פלוגתא אם רשאי לקרות ק"ש:
 
 
 
@@ -49786,7 +49786,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:7:1)
 
 
-[אות כא] **שאין מקבלין תנחומין על העבדים.**אף דבלא"ה אין מקבלין תנחומין על הרחוקים כבר פירשו בירושלמי שתלמידו חביב כבנו וכן עבדו המשמשו כרצונו היה עליו כבנו רשב"א בחי':
+[אות כא] **שאין מקבלין תנחומין על העבדים.** אף דבלא"ה אין מקבלין תנחומין על הרחוקים כבר פירשו בירושלמי שתלמידו חביב כבנו וכן עבדו המשמשו כרצונו היה עליו כבנו רשב"א בחי':
 
 
 
@@ -49797,7 +49797,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/2:8:1)
 
 
-[אות כב] **בהר"ב ד"ה לא כל הרוצה וכו'. אין זה אלא גאוה.**אפשר דבלילה ב' אף אם לא עשה מעשה רשאי לקרות דלא מיחזי כיוהרא דמאן דחזא סבר דעבד מעשה:
+[אות כב] **בהר"ב ד"ה לא כל הרוצה וכו'. אין זה אלא גאוה.** אפשר דבלילה ב' אף אם לא עשה מעשה רשאי לקרות דלא מיחזי כיוהרא דמאן דחזא סבר דעבד מעשה:
 
 
 
@@ -49811,7 +49811,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:1:1)
 
 
-[אות כג] **ומן התפילין.**אגב אחרינא נקט דהא מן התפילין בלא"ה פטור אף אחר הקבורה דאבל יום ראשון אסור בתפילין. רשב"א. ולפ"ז ניחא דנקט תפילין באחרונה עיין תוי"ט. ונראה דהרשב"א לטעמי' אזיל דס"ל בתשוב' דחה"מ לאו זמן תפילין הוא. אבל להסוברים דחה"מ זמן תפילין (ונלע"ד דרש"י ס"ל כן ממ"ש בסוכה (דף מ"ו ע"א) ד"ה מצות הרבה ליטול לולב לישב בסוכה להניח תפילין) בפשוטו ניחא דנקט תפילין דבחה"מ דאבל ביום ראשון חייב בתפילין דלא שייך ביה מעולל בעפר קרנו וכמ"ש להדיא המג"א (סי' תקמ"ח ס"ק ה') (וק"ל ממ"ש הוא בעצמו סי' תרצ"ו ס"ק ט"ז דאבל ביום ראשון בפורים פטור מתפילין דאקרי פאר הא למה דקי"ל דאין אבילות נוהג בפורים ל"ש בי' מעולל בעפר קרנו והוי כחה"מ) מ"מ כ"ז שמתו מוטל לפניו פטור:
+[אות כג] **ומן התפילין.** אגב אחרינא נקט דהא מן התפילין בלא"ה פטור אף אחר הקבורה דאבל יום ראשון אסור בתפילין. רשב"א. ולפ"ז ניחא דנקט תפילין באחרונה עיין תוי"ט. ונראה דהרשב"א לטעמי' אזיל דס"ל בתשוב' דחה"מ לאו זמן תפילין הוא. אבל להסוברים דחה"מ זמן תפילין (ונלע"ד דרש"י ס"ל כן ממ"ש בסוכה (דף מ"ו ע"א) ד"ה מצות הרבה ליטול לולב לישב בסוכה להניח תפילין) בפשוטו ניחא דנקט תפילין דבחה"מ דאבל ביום ראשון חייב בתפילין דלא שייך ביה מעולל בעפר קרנו וכמ"ש להדיא המג"א (סי' תקמ"ח ס"ק ה') (וק"ל ממ"ש הוא בעצמו סי' תרצ"ו ס"ק ט"ז דאבל ביום ראשון בפורים פטור מתפילין דאקרי פאר הא למה דקי"ל דאין אבילות נוהג בפורים ל"ש בי' מעולל בעפר קרנו והוי כחה"מ) מ"מ כ"ז שמתו מוטל לפניו פטור:
 
 
 
@@ -49822,7 +49822,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:3:1)
 
 
-[אות כד] **בהרע"ב ד"ה נשים וכו'. ותפילין מ"ע.**אינו מדוקדק דהא יסוד הדין במ"ע שהז"ג דפטורות ילפינן מתפילין דהוקשה כה"ת לתפילין וא"כ ל"ש טעם זה לפטרן מתפילין אלא דבתפילין פטורות מהקישא לת"ת. ובתר הכי ילפי' כה"ת מתפילין לפוטר' ממ"ע שהז"ג:
+[אות כד] **בהרע"ב ד"ה נשים וכו'. ותפילין מ"ע.** אינו מדוקדק דהא יסוד הדין במ"ע שהז"ג דפטורות ילפינן מתפילין דהוקשה כה"ת לתפילין וא"כ ל"ש טעם זה לפטרן מתפילין אלא דבתפילין פטורות מהקישא לת"ת. ובתר הכי ילפי' כה"ת מתפילין לפוטר' ממ"ע שהז"ג:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 3:3:2
@@ -49830,7 +49830,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:3:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:3:2)
 
 
-[אות כז] **בתי"ט ד"ה ועבדים. פ"ק דחגיגה.**בירושלמי כאן איתא טעמא דעבדים פטורים מק"ש שנאמר ה' אלהינו ה' אחד מי שאין לו אדון אלא הקב"ה יצא עבד שיש לו אדון אחר. לפ"ז גם חציו עבד וחציו ב"ח פטור. ועיין בתי"ט ריש חגיגה דלרש"י למשנה אחרונה חציו עבד וחציו בן חורין חייב בראיה דכיון דכופין רבו לשחררו אין לו אלא אדון אחד מקרי א"כ ה"נ דחייב בק"ש ומ"מ נ"מ בסריס דאין כופין רבו לשחררו:
+[אות כז] **בתי"ט ד"ה ועבדים. פ"ק דחגיגה.** בירושלמי כאן איתא טעמא דעבדים פטורים מק"ש שנאמר ה' אלהינו ה' אחד מי שאין לו אדון אלא הקב"ה יצא עבד שיש לו אדון אחר. לפ"ז גם חציו עבד וחציו ב"ח פטור. ועיין בתי"ט ריש חגיגה דלרש"י למשנה אחרונה חציו עבד וחציו בן חורין חייב בראיה דכיון דכופין רבו לשחררו אין לו אלא אדון אחד מקרי א"כ ה"נ דחייב בק"ש ומ"מ נ"מ בסריס דאין כופין רבו לשחררו:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 3:3:3
@@ -49838,7 +49838,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:3:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:3:3)
 
 
-[אות כח] **בא"ד או חפשה לא ניתן לה.**בפשוטו משמע דנותן טעם להא דעבדים פטורים ממ"ע שהז"ג דילפי' לה לה מאשה. אבל יקשה דמאי ראיה הא הך לה כתיב גבי שפחה חרופה ופטורה ממילא כמו כל הנשים אבל מצד עבדות לפטור עבד לא שמענו. אע"כ העיקר דלא ידענו כלל מצות על עבדים וילפי' לחייב מגז"ש דלה לה מאשה וממילא לא ילפי' חיוב יותר מאשה. ואולם מדברי הרמב"ם (פרק י"ב מהלכות ע"ז) לא משמע כן מדפסק דעבדים חייבים בהקפה ולפי דברינו הא לא מצינו חיוב מצות בעבדים רק במה דמצינו בנשים. ועמ"ש בזה בחדושי ליו"ד ריש הלכות עבדים (* עיין תוס' ב"ק דף פ"ח ע"א ד"ה יהא עבד וכו'):
+[אות כח] **בא"ד או חפשה לא ניתן לה.** בפשוטו משמע דנותן טעם להא דעבדים פטורים ממ"ע שהז"ג דילפי' לה לה מאשה. אבל יקשה דמאי ראיה הא הך לה כתיב גבי שפחה חרופה ופטורה ממילא כמו כל הנשים אבל מצד עבדות לפטור עבד לא שמענו. אע"כ העיקר דלא ידענו כלל מצות על עבדים וילפי' לחייב מגז"ש דלה לה מאשה וממילא לא ילפי' חיוב יותר מאשה. ואולם מדברי הרמב"ם (פרק י"ב מהלכות ע"ז) לא משמע כן מדפסק דעבדים חייבים בהקפה ולפי דברינו הא לא מצינו חיוב מצות בעבדים רק במה דמצינו בנשים. ועמ"ש בזה בחדושי ליו"ד ריש הלכות עבדים (* עיין תוס' ב"ק דף פ"ח ע"א ד"ה יהא עבד וכו'):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 3:3:4
@@ -49846,8 +49846,8 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:3:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:3:4)
 
 
-[אות כה] **בהר"ב ד"ה ובמזוזה. דמהו דתימא.**כן הוא בגמ' וה"ה דהמ"ל דמהו דתימא כיון דכתיב ביתך למעט ולא ביתה קמ"ל דחייבות דאטו גברי בעי חיי כו' וכדאי' הכי ביומא (דף י"א ע"ב) ת"ר בהכ"נ ובית האשה ובית השותפין חייבין במזוזה פשיטא מהו דתימא ביתך ולא ביתה ביתך ולא בתיהם קמל"ן ואימא ה"נ אמר קרא למען כו' הני בעי חיי וכו' עי"ש ומה דלא משני התם כי הכא דמ"ד דנקיש מזוזה לת"ת היינו דבעי לשנויי בחד טעמא גם על בית השותפין ובחידושי ליומא נתקשתי בשינויי דהש"ס הנ"ל דזהו שייך שלא לפטור נשים דבעו ג"כ חיי אבל לענין בית השותפין דאנו דנין על בית כזה דאינו חייב במזוזה בזה ל"ש לומר דבעי חיי דהא גברא בר חיוב מזוזה אם יהיה לו בית ביחוד וכמו דפטור בדר כל ימיו בבית שאין בו ד"א על ד"א או שהוא דר בשכירות כל ימיו וצ"ע:
-**[אב"ה**עי' בתוס' מנחות ד' מ"ד דלחד תירוצא מה"ת אף לאחר ל' יום פטור]:
+[אות כה] **בהר"ב ד"ה ובמזוזה. דמהו דתימא.** כן הוא בגמ' וה"ה דהמ"ל דמהו דתימא כיון דכתיב ביתך למעט ולא ביתה קמ"ל דחייבות דאטו גברי בעי חיי כו' וכדאי' הכי ביומא (דף י"א ע"ב) ת"ר בהכ"נ ובית האשה ובית השותפין חייבין במזוזה פשיטא מהו דתימא ביתך ולא ביתה ביתך ולא בתיהם קמל"ן ואימא ה"נ אמר קרא למען כו' הני בעי חיי וכו' עי"ש ומה דלא משני התם כי הכא דמ"ד דנקיש מזוזה לת"ת היינו דבעי לשנויי בחד טעמא גם על בית השותפין ובחידושי ליומא נתקשתי בשינויי דהש"ס הנ"ל דזהו שייך שלא לפטור נשים דבעו ג"כ חיי אבל לענין בית השותפין דאנו דנין על בית כזה דאינו חייב במזוזה בזה ל"ש לומר דבעי חיי דהא גברא בר חיוב מזוזה אם יהיה לו בית ביחוד וכמו דפטור בדר כל ימיו בבית שאין בו ד"א על ד"א או שהוא דר בשכירות כל ימיו וצ"ע:
+**[אב"ה** עי' בתוס' מנחות ד' מ"ד דלחד תירוצא מה"ת אף לאחר ל' יום פטור]:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 3:3:5
@@ -49855,8 +49855,8 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:3:5](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:3:5)
 
 
-[אות כו] **בהר"ב ד"ה בברכת המזון. מבעיא לן כו' והארץ לא נתנה לנקבות.**ובתוס' כתבו משום דליתנהו לא בברית ולא בתורה ואמרינן לקמן (דף מ"ט) מי שלא אמר ברית ותורה בבהמ"ז לא יצא יד"ח. ובין כך ובין כך קשה לי דבסוגיין פרכינן ובבהמ"ז פשיטא ומשני' מהו דתימא כיון דכתיב ולחם בבוקר לשבוע כמ"ע שהז"ג דמי קמ"ל. ואיך שייך למפרך פשיטא הא ממנ"פ לפי הצד דחייבות רק מדרבנן פשיטא דאצטריך לאשמועינן דחייבו אותן רבנן לברך ולפי הצד דחייבות מדאורייתא היא גופא אשמועינן דלא לפטרו מצד דלא נטלו חלק בארץ או מפני שאינן בברית ותורה:
-**[אב"ה**ע' בס' דו"ח לאבא מארי זצ"ל ישוב לקושי' זו]:
+[אות כו] **בהר"ב ד"ה בברכת המזון. מבעיא לן כו' והארץ לא נתנה לנקבות.** ובתוס' כתבו משום דליתנהו לא בברית ולא בתורה ואמרינן לקמן (דף מ"ט) מי שלא אמר ברית ותורה בבהמ"ז לא יצא יד"ח. ובין כך ובין כך קשה לי דבסוגיין פרכינן ובבהמ"ז פשיטא ומשני' מהו דתימא כיון דכתיב ולחם בבוקר לשבוע כמ"ע שהז"ג דמי קמ"ל. ואיך שייך למפרך פשיטא הא ממנ"פ לפי הצד דחייבות רק מדרבנן פשיטא דאצטריך לאשמועינן דחייבו אותן רבנן לברך ולפי הצד דחייבות מדאורייתא היא גופא אשמועינן דלא לפטרו מצד דלא נטלו חלק בארץ או מפני שאינן בברית ותורה:
+**[אב"ה** ע' בס' דו"ח לאבא מארי זצ"ל ישוב לקושי' זו]:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 3:3:6
@@ -49864,7 +49864,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:3:6](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:3:6)
 
 
-[אות כט] **תי"ט ד"ה ובמזוזה וכו'. ואימא גברי בעי חיי.**עוד תירצו דכי היא חייך לא קאי את"ת אלא אקיום מצות כלומר התורה מלמדת לך מצות שהם חייך:
+[אות כט] **תי"ט ד"ה ובמזוזה וכו'. ואימא גברי בעי חיי.** עוד תירצו דכי היא חייך לא קאי את"ת אלא אקיום מצות כלומר התורה מלמדת לך מצות שהם חייך:
 
 
 
@@ -49875,7 +49875,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:4:1)
 
 
-[אות ל] **מהרהר בלבו.**בסוגיין אמר רבינא זאת אומרת הרהור כדבור דמי (וכל אדם נמי יצא יד"ח בהרהור רש"י) וקשיא לי בסוגיא דהכא דאמרי' א"ל רבינא לרבא נשים בבהמ"ז דאורייתא או דרבנן למאי נ"מ לאפוקי רבים ידי חובתן הא לרבינא ממילא יוצא השומע מדין הרהור: (אב"ה עי' בדו"ח לאבא מארי זצ"ל):
+[אות ל] **מהרהר בלבו.** בסוגיין אמר רבינא זאת אומרת הרהור כדבור דמי (וכל אדם נמי יצא יד"ח בהרהור רש"י) וקשיא לי בסוגיא דהכא דאמרי' א"ל רבינא לרבא נשים בבהמ"ז דאורייתא או דרבנן למאי נ"מ לאפוקי רבים ידי חובתן הא לרבינא ממילא יוצא השומע מדין הרהור: (אב"ה עי' בדו"ח לאבא מארי זצ"ל):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 3:4:2
@@ -49883,7 +49883,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:4:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:4:2)
 
 
-[אות לא] **שם במשנה מברך לאחריו.**מדלא מפליג בבהמ"ז עצמו משמע דאפילו ברכה רביעית הטוב והמטיב דביבנה תקנוה והוי דרבנן מ"מ מברך דכי תיקנו רבנן ברכה הרביעית תקנו שיהיה חד תכסיסא דכל היכא דמברך ג' ברכות מברך ג"כ הרביעית. פר"ח בלקוטיו סי' ר"ט:
+[אות לא] **שם במשנה מברך לאחריו.** מדלא מפליג בבהמ"ז עצמו משמע דאפילו ברכה רביעית הטוב והמטיב דביבנה תקנוה והוי דרבנן מ"מ מברך דכי תיקנו רבנן ברכה הרביעית תקנו שיהיה חד תכסיסא דכל היכא דמברך ג' ברכות מברך ג"כ הרביעית. פר"ח בלקוטיו סי' ר"ט:
 
 
 
@@ -49894,7 +49894,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:5:1)
 
 
-[אות לב] **בהרע"ב ד"ה ולקרות. דכתיב ייראוך.**בגמרא איתא ותיקין היו גומרין אותה עם הנץ החמה כדי שיסמוך גאולה לתפלה מאי קרא (פירש רש"י דמצוה להתפלל עם הנץ) ייראוך עם שמש ומבואר מדברי הרר"י דהיינו דעיקר זמן ק"ש לכתחילה משיכיר בין תכלת וכו' עד הנץ. והותיקין היו רוצים לקרות ק"ש כדינו לכתחילה. ואם היו קורין מיד אחר משיכיר לא היו יכולים לסמוך גאל"ת דעיקר זמן תפלה מהנץ ואילך דכתיב עם שמש מש"ה היו מאחרים לגמור עם הנץ וכ"כ הרא"ש משמע דק"ש לכתחלה עד הנץ לא נפקא מקרא דייראוך אלא הטעם דעיקר זמן קימה לרוב העולם רק עד הנץ. והא דאמרינן בסוגיין דלמא כר"י ולותיקין היינו דמדבריהם מוכח דס"ל דלכתחלה זמנו עד הנץ מדלא איחרו מלקרות אחר הנץ. אבל מלשון הרב משמע דקרא דייראוך ע"ש קאי אק"ש ומיניה ילפי' דאין לקרותה לכתחלה אחר הנץ דייראוך היינו קבלת מ"ש ועם שמש היינו קודם הנץ. ועי' ביומא (דף ל"ז) בתוס' ד"ה אמר אביי וכו' בשם הר"ר חננאל. ודוק (* עיין בספר עטרת ראש):
+[אות לב] **בהרע"ב ד"ה ולקרות. דכתיב ייראוך.** בגמרא איתא ותיקין היו גומרין אותה עם הנץ החמה כדי שיסמוך גאולה לתפלה מאי קרא (פירש רש"י דמצוה להתפלל עם הנץ) ייראוך עם שמש ומבואר מדברי הרר"י דהיינו דעיקר זמן ק"ש לכתחילה משיכיר בין תכלת וכו' עד הנץ. והותיקין היו רוצים לקרות ק"ש כדינו לכתחילה. ואם היו קורין מיד אחר משיכיר לא היו יכולים לסמוך גאל"ת דעיקר זמן תפלה מהנץ ואילך דכתיב עם שמש מש"ה היו מאחרים לגמור עם הנץ וכ"כ הרא"ש משמע דק"ש לכתחלה עד הנץ לא נפקא מקרא דייראוך אלא הטעם דעיקר זמן קימה לרוב העולם רק עד הנץ. והא דאמרינן בסוגיין דלמא כר"י ולותיקין היינו דמדבריהם מוכח דס"ל דלכתחלה זמנו עד הנץ מדלא איחרו מלקרות אחר הנץ. אבל מלשון הרב משמע דקרא דייראוך ע"ש קאי אק"ש ומיניה ילפי' דאין לקרותה לכתחלה אחר הנץ דייראוך היינו קבלת מ"ש ועם שמש היינו קודם הנץ. ועי' ביומא (דף ל"ז) בתוס' ד"ה אמר אביי וכו' בשם הר"ר חננאל. ודוק (* עיין בספר עטרת ראש):
 
 
 
@@ -49905,7 +49905,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/3:6:1)
 
 
-[אות לג] **בהר"ב ד"ה ור"י פוטר. אף במשמשת.**ר"ל דמש"ה קתני והמשמשת שראתה נדה לרבותא דר"י דאפ"ה פוטר דאילו לת"ק ל"צ למתני' כיון דאפי' זב שרא' קרי דמעיקרא לאו בר טבילה הוא מחייבו מכ"ש במשמשת שראתה נדה דמעיקרא בת טבילה היא. ואף דלר"י ב"ק א"צ טבילה כדקתני במתני' ד' וא"כ אף בלא ראתה נדה פטורה זהו דוקא לק"ש ולתפלה אבל לד"ת דצריך להעמיק בהם מודה ר"י דצריך טבילה מש"ה קתני דמשמשת שראתה נדה פוטר ר"י מתפלה אף לדברי תורה. כ"ז מבואר בסוגיין (דף כ"א). ומזה תבין מ"ש התי"ט ד"ה והמשמשת וכו' ומהאי טעמא איצטריך למתני ולא איצטריך למתני ב"ק שראה זיבה. זהו לישנא קלילא. דמשמע דב"ק שראה זיבה לא היה צריך למתני. והרי בסוגיין הנ"ל מפורש דצריך למתני' לאורויי דאף דבר טבילה הוא מקודם שראה זיבה מ"מ פוטר ר"י אלא דכוונת התי"ט הא דנקט הך חדושא במשמשת שראתה נדה ולא נקט הך חדוש בב"ק שראה זיבה ובפרט אם נאמר דלד"ת קאמר דזהו שייך יותר באיש היינו דאגב אורחיה אשמעינן ג"כ דטמאה אף בלא פליטה. ומ"מ משום הא לחודיה לאשמעינן בעלמא במשמשת לחוד מש"ה הוצרכו בסוגיין לומר דלרבותא דר"י קתני לה. ומ"ש התי"ט ד"ה ור"י פוטר לדבריו דת"ק וכו' א"נ בת"ת. הוא תמוה דהא להדיא מפורש בסוגיין הנ"ל כהא"נ ואיך בחר לו התי"ט עוד דרך דלדבריו דת"ק קאמר הא בסוגיין לא ניחא להו בכך:
+[אות לג] **בהר"ב ד"ה ור"י פוטר. אף במשמשת.** ר"ל דמש"ה קתני והמשמשת שראתה נדה לרבותא דר"י דאפ"ה פוטר דאילו לת"ק ל"צ למתני' כיון דאפי' זב שרא' קרי דמעיקרא לאו בר טבילה הוא מחייבו מכ"ש במשמשת שראתה נדה דמעיקרא בת טבילה היא. ואף דלר"י ב"ק א"צ טבילה כדקתני במתני' ד' וא"כ אף בלא ראתה נדה פטורה זהו דוקא לק"ש ולתפלה אבל לד"ת דצריך להעמיק בהם מודה ר"י דצריך טבילה מש"ה קתני דמשמשת שראתה נדה פוטר ר"י מתפלה אף לדברי תורה. כ"ז מבואר בסוגיין (דף כ"א). ומזה תבין מ"ש התי"ט ד"ה והמשמשת וכו' ומהאי טעמא איצטריך למתני ולא איצטריך למתני ב"ק שראה זיבה. זהו לישנא קלילא. דמשמע דב"ק שראה זיבה לא היה צריך למתני. והרי בסוגיין הנ"ל מפורש דצריך למתני' לאורויי דאף דבר טבילה הוא מקודם שראה זיבה מ"מ פוטר ר"י אלא דכוונת התי"ט הא דנקט הך חדושא במשמשת שראתה נדה ולא נקט הך חדוש בב"ק שראה זיבה ובפרט אם נאמר דלד"ת קאמר דזהו שייך יותר באיש היינו דאגב אורחיה אשמעינן ג"כ דטמאה אף בלא פליטה. ומ"מ משום הא לחודיה לאשמעינן בעלמא במשמשת לחוד מש"ה הוצרכו בסוגיין לומר דלרבותא דר"י קתני לה. ומ"ש התי"ט ד"ה ור"י פוטר לדבריו דת"ק וכו' א"נ בת"ת. הוא תמוה דהא להדיא מפורש בסוגיין הנ"ל כהא"נ ואיך בחר לו התי"ט עוד דרך דלדבריו דת"ק קאמר הא בסוגיין לא ניחא להו בכך:
 
 
 
@@ -49919,7 +49919,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/5:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/5:3:1)
 
 
-[אות לד] **מתחלת הברכה שטעה בה.**ובג' ראשונות מתחיל מראש ובג' אחרונות מתחיל מרצה:
+[אות לד] **מתחלת הברכה שטעה בה.** ובג' ראשונות מתחיל מראש ובג' אחרונות מתחיל מרצה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 5:3:2
@@ -49927,7 +49927,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/5:3:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/5:3:2)
 
 
-[אות לה] **מ"ד בתוי"ט ד"ה ואם הבטחתו וכו'. וכ"כ הר"מ.**ודקדק כן מדקתני ואם אין שם כהן אלא הוא ולא קתני ואפילו אם וכו' אע"כ דנקט כן משום סיפא ואם הבטחתו וכו' דמיירי רק בכה"ג דאין שם כהן אלא הוא:
+[אות לה] **מ"ד בתוי"ט ד"ה ואם הבטחתו וכו'. וכ"כ הר"מ.** ודקדק כן מדקתני ואם אין שם כהן אלא הוא ולא קתני ואפילו אם וכו' אע"כ דנקט כן משום סיפא ואם הבטחתו וכו' דמיירי רק בכה"ג דאין שם כהן אלא הוא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 5:3:3
@@ -49935,7 +49935,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/5:3:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/5:3:3)
 
 
-[אות לו] **שם בא"ד שאין למדין הל' ממדרש רבות.**הפר"ח בס' מים חיים השיג ע"ז דהך כללא הוא רק לענין פסק הלכה כדברי מי היכא דלא מפרש בש"ס ההלכתא אבל דינא דלא אתפריש בש"ס מצינו כמה פעמים דלמדין ממדרשות:
+[אות לו] **שם בא"ד שאין למדין הל' ממדרש רבות.** הפר"ח בס' מים חיים השיג ע"ז דהך כללא הוא רק לענין פסק הלכה כדברי מי היכא דלא מפרש בש"ס ההלכתא אבל דינא דלא אתפריש בש"ס מצינו כמה פעמים דלמדין ממדרשות:
 
 
 
@@ -49949,7 +49949,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/6:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/6:1:1)
 
 
-[אות לז] **המוציא.**בש"ס (דף ל"ח) פליגי דלרבנן המוצי' דאפיק משמע דכתיב המוציא לך מים ור"נ ס"ל להבא משמע שנאמר המוציא אתכם מתחת סבלות מצרים. ורבנן וכו'. עי' רש"י דר"נ יתרץ לקרא דרבנן דעדיין היה מוציא להם מים במדבר. וקשה לי מה יעשה ר"נ בקרא דהמעלה אתכם מארץ מצרים. וכן המוציא אתכם מארץ מצרים וע"כ דאפיק משמע ועיין עירובין (דף י"ט) וצ"ע:
+[אות לז] **המוציא.** בש"ס (דף ל"ח) פליגי דלרבנן המוצי' דאפיק משמע דכתיב המוציא לך מים ור"נ ס"ל להבא משמע שנאמר המוציא אתכם מתחת סבלות מצרים. ורבנן וכו'. עי' רש"י דר"נ יתרץ לקרא דרבנן דעדיין היה מוציא להם מים במדבר. וקשה לי מה יעשה ר"נ בקרא דהמעלה אתכם מארץ מצרים. וכן המוציא אתכם מארץ מצרים וע"כ דאפיק משמע ועיין עירובין (דף י"ט) וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 6:1:2
@@ -49957,7 +49957,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/6:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/6:1:2)
 
 
-[אות לח] **בהרע"ב ד"ה בורא מיני דשאים. דשא וזרעים כגון קטניות.**ולפ"ז לדידן אם בדיעבד ברך על ירקות בורא מיני דשאים ועל קטניות בורא מיני זרעים יצא כיון דלר"י לכתחלה מברכין כן. ובברך על ירקות בורא מיני זרעים יש להסתפק אם יצא. ברכי יוסף (סי' ר"ה אות ד'):
+[אות לח] **בהרע"ב ד"ה בורא מיני דשאים. דשא וזרעים כגון קטניות.** ולפ"ז לדידן אם בדיעבד ברך על ירקות בורא מיני דשאים ועל קטניות בורא מיני זרעים יצא כיון דלר"י לכתחלה מברכין כן. ובברך על ירקות בורא מיני זרעים יש להסתפק אם יצא. ברכי יוסף (סי' ר"ה אות ד'):
 
 
 
@@ -49968,7 +49968,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/6:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/6:3:1)
 
 
-[אות לט] **בהרע"ב ד"ה נובלות. שנתבשלו כל צרכן.**וכ"כ הרמב"ם ורבינו יונה והטור. ועיין בב"י והב"ח (סימן ר"ד) דתמהו הא מסקנת הסוגי' בתמרי דזיקא כ"ע ל"פ דמברך בפה"ע. ובלחם משנה למשניות כתב לתרץ דס"ל כדעת הר"ש במס' דמאי (פ"א) דמפרש בושלי כמרא היינו תאנים שנופלות קודם בישולם ואינם מתבשלין עד שמניחין אותן במחצלת וזהו כוונת הרע"ב ולדבריו כוון ג"כ תשובת שער אפרים (סי' כ"ג):
+[אות לט] **בהרע"ב ד"ה נובלות. שנתבשלו כל צרכן.** וכ"כ הרמב"ם ורבינו יונה והטור. ועיין בב"י והב"ח (סימן ר"ד) דתמהו הא מסקנת הסוגי' בתמרי דזיקא כ"ע ל"פ דמברך בפה"ע. ובלחם משנה למשניות כתב לתרץ דס"ל כדעת הר"ש במס' דמאי (פ"א) דמפרש בושלי כמרא היינו תאנים שנופלות קודם בישולם ואינם מתבשלין עד שמניחין אותן במחצלת וזהו כוונת הרע"ב ולדבריו כוון ג"כ תשובת שער אפרים (סי' כ"ג):
 
 
 
@@ -49979,7 +49979,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/6:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/6:5:1)
 
 
-[אות מ] **פטר את הפרפרת שלאחר המזון.**דהפת אינו פוטרו כיון דהביאו לאחר המזון. והא דקתני בסיפא ברך על הפת פטר את הפרפרת מיירי בהביאו תוך המזון. ודעת התוס' דמיירי בבא לסעוד מש"ה בתוך הסעודה לא בעי ברוכי אבל באין בא לסעוד אפילו תוך הסעודה לא נפטר בפת. ודעת הרשב"א דבבא לסעוד אפילו לאחהמ"ז לא בעי ברוכי אלא דפרפרת הוא רקיקים דקים שבא לקנוח בעלמא ומ"מ בתוך המזון לא בעי ברוכי אף דפירות וכדומה בעי ברוכי מ"מ כיון דמין פת הוא ואילו קבע סעודתו עליה טעון המוציא ובהמ"ז כפת דיינינן ליה ונפטר בברכת הפת:
+[אות מ] **פטר את הפרפרת שלאחר המזון.** דהפת אינו פוטרו כיון דהביאו לאחר המזון. והא דקתני בסיפא ברך על הפת פטר את הפרפרת מיירי בהביאו תוך המזון. ודעת התוס' דמיירי בבא לסעוד מש"ה בתוך הסעודה לא בעי ברוכי אבל באין בא לסעוד אפילו תוך הסעודה לא נפטר בפת. ודעת הרשב"א דבבא לסעוד אפילו לאחהמ"ז לא בעי ברוכי אלא דפרפרת הוא רקיקים דקים שבא לקנוח בעלמא ומ"מ בתוך המזון לא בעי ברוכי אף דפירות וכדומה בעי ברוכי מ"מ כיון דמין פת הוא ואילו קבע סעודתו עליה טעון המוציא ובהמ"ז כפת דיינינן ליה ונפטר בברכת הפת:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 6:5:2
@@ -49987,7 +49987,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/6:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/6:5:2)
 
 
-[אות מא] **בהרע"ב ד"ה בא להם כו'. א"כ חיישינן.**צ"ל א"נ חיישינן:
+[אות מא] **בהרע"ב ד"ה בא להם כו'. א"כ חיישינן.** צ"ל א"נ חיישינן:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 6:5:3
@@ -49995,7 +49995,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/6:5:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/6:5:3)
 
 
-[אות מב] **בא"ד כשבא לענות אמן.**ואפילו אם שומע כעונה ויוצא בלא עניית אמן חיישינן שמא יענה אמן טור א"ח סימן קע"ד לשון זה מוקשה במ"ש אפילו אם שומע כעונה דמשמע דמסופק אם יוצא בלא עניית אמן ובטור (סי' רי"ג) כתב בפשיטות דיוצאים אפילו בלא עניית אמן. ועיין בחידושי לש"ע א"ח סימן רי"ט:
+[אות מב] **בא"ד כשבא לענות אמן.** ואפילו אם שומע כעונה ויוצא בלא עניית אמן חיישינן שמא יענה אמן טור א"ח סימן קע"ד לשון זה מוקשה במ"ש אפילו אם שומע כעונה דמשמע דמסופק אם יוצא בלא עניית אמן ובטור (סי' רי"ג) כתב בפשיטות דיוצאים אפילו בלא עניית אמן. ועיין בחידושי לש"ע א"ח סימן רי"ט:
 
 
 
@@ -50006,7 +50006,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/6:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/6:7:1)
 
 
-[אות מג] **זה הכלל.**אפשר לומר דנקט כן דלא נימא דדוקא מליח דברכתו שהכל דשייך ג"כ על הפת דאם אמר על הפת שהכל יצא מש"ה בטפל נפטר ואפילו למ"ד דשהכל אינו פוטר פת הטעם משום שיש לו חשיבות ואם הוא טפל בטל החשיבות ממנו והוי כשאר דברים אשר ברכת שהכל פוטר ומש"ה בטפל נפטר אבל בעלמא היכא דברכת עיקר ל"ש לטפל כגון שהעיקר בפה"ע והטפל בפה"א לא נפטר מש"ה נקט זה הכלל כנלע"ד בעזה"י:
+[אות מג] **זה הכלל.** אפשר לומר דנקט כן דלא נימא דדוקא מליח דברכתו שהכל דשייך ג"כ על הפת דאם אמר על הפת שהכל יצא מש"ה בטפל נפטר ואפילו למ"ד דשהכל אינו פוטר פת הטעם משום שיש לו חשיבות ואם הוא טפל בטל החשיבות ממנו והוי כשאר דברים אשר ברכת שהכל פוטר ומש"ה בטפל נפטר אבל בעלמא היכא דברכת עיקר ל"ש לטפל כגון שהעיקר בפה"ע והטפל בפה"א לא נפטר מש"ה נקט זה הכלל כנלע"ד בעזה"י:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Berakhot 6:7:2
@@ -50014,7 +50014,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/6:7:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/6:7:2)
 
 
-[אות מד] **שם בתוי"ט ד"ה שהפת טפלה. ונ"ל דלפי' קמא.**ולפע"ד נראה דכוונת התוס' שלא אכל הפירות באותו מעמד היינו דאחר אכילת הפירות שינה מקומו ואכל שם המליח דבזה צריך לברך על המליח דאף שהוא טפל מ"מ לא עדיף טפל יותר מאילו הוא חלק מהפירות עצמן דבשינה מקומו וחוזר ואוכל מפירות עצמן דצריך לברך כדקי"ל דעכ"פ בדברים שאינן טעונים ברכה אחריהן במקומן לכ"ע שינוי מקום דצריך לברך:
+[אות מד] **שם בתוי"ט ד"ה שהפת טפלה. ונ"ל דלפי' קמא.** ולפע"ד נראה דכוונת התוס' שלא אכל הפירות באותו מעמד היינו דאחר אכילת הפירות שינה מקומו ואכל שם המליח דבזה צריך לברך על המליח דאף שהוא טפל מ"מ לא עדיף טפל יותר מאילו הוא חלק מהפירות עצמן דבשינה מקומו וחוזר ואוכל מפירות עצמן דצריך לברך כדקי"ל דעכ"פ בדברים שאינן טעונים ברכה אחריהן במקומן לכ"ע שינוי מקום דצריך לברך:
 
 
 
@@ -50028,7 +50028,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/7:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/7:3:1)
 
 
-[אות מה] **משנה ג יושב הכרובים.**אית דגרסי כן משום דקתני בסיפא כך עונין אחריו וכו' יושב הכרובים. ואית דגורעים מהסיפא יושב הכרובים. ובתשובת מ"ע (סי' ז') כתב שלא לגרוס ברישא יושב הכרובים אבל בסיפא יש לגרוס כן. והיינו מדקאמר ת"ק א' עשרה וא' עשרה רבוא. משמע דריה"ג עד כאן מוסיף והולך. והיינו דברבוא אינו אומר יושב הכרובים ולא חשיב לומר כן בי' רבוא דאטו כי רוכלא לחשוב וליזל. ובסיפא מיירי בעשרה רבוא. מש"ה אומר יושב הכרובים:
+[אות מה] **משנה ג יושב הכרובים.** אית דגרסי כן משום דקתני בסיפא כך עונין אחריו וכו' יושב הכרובים. ואית דגורעים מהסיפא יושב הכרובים. ובתשובת מ"ע (סי' ז') כתב שלא לגרוס ברישא יושב הכרובים אבל בסיפא יש לגרוס כן. והיינו מדקאמר ת"ק א' עשרה וא' עשרה רבוא. משמע דריה"ג עד כאן מוסיף והולך. והיינו דברבוא אינו אומר יושב הכרובים ולא חשיב לומר כן בי' רבוא דאטו כי רוכלא לחשוב וליזל. ובסיפא מיירי בעשרה רבוא. מש"ה אומר יושב הכרובים:
 
 
 
@@ -50042,7 +50042,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/8:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/8:1:1)
 
 
-[אות מו] **בתוי"ט ד"ה מברך. כ"ה הלשון בברייתא.**ר"ל דבברייתא קתני בטעמא דב"ש שהיום גורם ליין שיבא וכבר קידש היום ועדיין יין לא בא. והרע"ב רמז בזה ב' הטעמים שתחלה קידש היום ואח"כ בא היין. היינו טעם הב' הנ"ל ואח"כ בשביל היום. והיינו טעם הא' שהיום גורם ליין שיבא. ומ"ש אח"כ וכשם שקדם לכניסה זה ביאור להטעם הא' שכתב שתחלה קידש היום. וכמו שפירש רש"י כן על הברייתא זו:
+[אות מו] **בתוי"ט ד"ה מברך. כ"ה הלשון בברייתא.** ר"ל דבברייתא קתני בטעמא דב"ש שהיום גורם ליין שיבא וכבר קידש היום ועדיין יין לא בא. והרע"ב רמז בזה ב' הטעמים שתחלה קידש היום ואח"כ בא היין. היינו טעם הב' הנ"ל ואח"כ בשביל היום. והיינו טעם הא' שהיום גורם ליין שיבא. ומ"ש אח"כ וכשם שקדם לכניסה זה ביאור להטעם הא' שכתב שתחלה קידש היום. וכמו שפירש רש"י כן על הברייתא זו:
 
 
 
@@ -50053,7 +50053,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/8:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/8:2:1)
 
 
-[אות מז] **בהרע"ב ד"ה בש"א וכו'. כדי שלא יקבלו המשקים שאחורי הכלי.**עיין תוי"ט (פ"ב מ"ז דחגיגה):
+[אות מז] **בהרע"ב ד"ה בש"א וכו'. כדי שלא יקבלו המשקים שאחורי הכלי.** עיין תוי"ט (פ"ב מ"ז דחגיגה):
 
 
 
@@ -50064,7 +50064,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/8:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/8:5:1)
 
 
-[אות מח] **בהרע"ב ד"ה ב"ש אומרים וכו'. ולא בורא דמשמע להבא.**והא דלא פליגי בנוסח הברכה בורא פרי העץ בכה"ג דהתם מתחדש תמיד הגידולים משא"כ הכא דפ"א נברא ואינו מתחדש תמיד עיין בלשון רש"י בסוגיין ד"ה בורא. ובסוגיין מסקי' דבברא ובבורא לא פליגי דהא מקרא מלא יוצר אור ובורא חושך בורא רוח בורא השמים. הרי דבורא לשעבר משמע אלא דפליגי רק במאור ומאורי וצ"ע (* ע' שנו"א להגאון מהר"א ז"ל מווילנא):
+[אות מח] **בהרע"ב ד"ה ב"ש אומרים וכו'. ולא בורא דמשמע להבא.** והא דלא פליגי בנוסח הברכה בורא פרי העץ בכה"ג דהתם מתחדש תמיד הגידולים משא"כ הכא דפ"א נברא ואינו מתחדש תמיד עיין בלשון רש"י בסוגיין ד"ה בורא. ובסוגיין מסקי' דבברא ובבורא לא פליגי דהא מקרא מלא יוצר אור ובורא חושך בורא רוח בורא השמים. הרי דבורא לשעבר משמע אלא דפליגי רק במאור ומאורי וצ"ע (* ע' שנו"א להגאון מהר"א ז"ל מווילנא):
 
 
 
@@ -50075,7 +50075,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/8:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/8:6:1)
 
 
-[אות מט] **בהרע"ב ולא על נר ובשמים. דעובדי כוכבים לפי שאסורין בהנאה)**עיין ביצה (דף ל"ט) דאמרינן גחלת אסורה שלהבת מותרת וכתב עלה הרא"ש הא דאסרינן לברך בשלהבת עבודת כוכבי' ואע"ג דשריא משום דיש עמה גחלת ואע"פ שאין הברכה אלא על השלהבת עכ"ל:
+[אות מט] **בהרע"ב ולא על נר ובשמים. דעובדי כוכבים לפי שאסורין בהנאה)** עיין ביצה (דף ל"ט) דאמרינן גחלת אסורה שלהבת מותרת וכתב עלה הרא"ש הא דאסרינן לברך בשלהבת עבודת כוכבי' ואע"ג דשריא משום דיש עמה גחלת ואע"פ שאין הברכה אלא על השלהבת עכ"ל:
 
 
 
@@ -50086,7 +50086,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/8:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/8:8:1)
 
 
-[אות נ] **בתוי"ט ד"ה מברך על היין. אם ירצה.**קשה לי דלתני בעדיות גבי קולי ב"ש וחומרי ב"ה. והרשב"א בתשובה (סי' שמ"ב) כתב לפרש דלב"ש צריך לברך על היין מקודם דס"ל ואכלת זו אכילה ושבעת זו שתיה והדר וברכת מש"ה צריך לברך על היין תחילה כדי שיברך כשהוא שבע. ולפ"ז א"ל הא דאמרי ב"ה מברך על המזון היינו אם ירצה ועכ"פ דברי ב"ש הם ג"כ חומרא דצריך לברך תחלה על היין. ובתי"ט (בפרקין מ"ד) ד"ה נוטלין וכו' כתב דכי אתשל בביה"מ לענין נ"י אתשל. וכה"ג צ"ל ג"כ בסוף פרקין עכ"ל מבואר דהוקשה להתי"ט קושייתנו. אבל לא ידעתי במה הונח לו דלענין מה איתשל אם לא כדברינו. עוד י"ל דתנא דעדיות ס"ל כהך תנא דמ"ה דלעיל דגם לב"ש בהמ"ז טעון כוס:
+[אות נ] **בתוי"ט ד"ה מברך על היין. אם ירצה.** קשה לי דלתני בעדיות גבי קולי ב"ש וחומרי ב"ה. והרשב"א בתשובה (סי' שמ"ב) כתב לפרש דלב"ש צריך לברך על היין מקודם דס"ל ואכלת זו אכילה ושבעת זו שתיה והדר וברכת מש"ה צריך לברך על היין תחילה כדי שיברך כשהוא שבע. ולפ"ז א"ל הא דאמרי ב"ה מברך על המזון היינו אם ירצה ועכ"פ דברי ב"ש הם ג"כ חומרא דצריך לברך תחלה על היין. ובתי"ט (בפרקין מ"ד) ד"ה נוטלין וכו' כתב דכי אתשל בביה"מ לענין נ"י אתשל. וכה"ג צ"ל ג"כ בסוף פרקין עכ"ל מבואר דהוקשה להתי"ט קושייתנו. אבל לא ידעתי במה הונח לו דלענין מה איתשל אם לא כדברינו. עוד י"ל דתנא דעדיות ס"ל כהך תנא דמ"ה דלעיל דגם לב"ש בהמ"ז טעון כוס:
 
 
 
@@ -50100,7 +50100,7 @@ Version (He): Vilna, 1908-1909 (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/9:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Berakhot/r/9:1:1)
 
 
-[אות נא] **ברוך שעקר.**והעוקר מברך ברוך וכו' וצונו לעקור עבודת כוכבים מארצנו. מהרש"א בח"א:
+[אות נא] **ברוך שעקר.** והעוקר מברך ברוך וכו' וצונו לעקור עבודת כוכבים מארצנו. מהרש"א בח"א:
 
 
 
@@ -50135,7 +50135,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:1:1)
 
 
-[אות ג] **תוי"ט ד"ה אלו דברים. והתוס' במס' חגיגה.**קשה לי הא מ"מ מדאורייתא אין חילוק בין עין יפה לרעה. והרי מתני' לא חשיב רק דאורייתא כמו פאה וכנ"ל. וביותר בממנ"פ דאם בדרבנן מה צריך לן דיש חילוק בין עין יפה לעין רעה הא בפשוטו ניחא. דמדרבנן יש לו שיעור דלא יפחות מאחד מששים ובדאורייתא ל"ש דיש חילוק בין עין יפה לרעה וצלע"ג:
+[אות ג] **תוי"ט ד"ה אלו דברים. והתוס' במס' חגיגה.** קשה לי הא מ"מ מדאורייתא אין חילוק בין עין יפה לרעה. והרי מתני' לא חשיב רק דאורייתא כמו פאה וכנ"ל. וביותר בממנ"פ דאם בדרבנן מה צריך לן דיש חילוק בין עין יפה לעין רעה הא בפשוטו ניחא. דמדרבנן יש לו שיעור דלא יפחות מאחד מששים ובדאורייתא ל"ש דיש חילוק בין עין יפה לרעה וצלע"ג:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 1:1:2
@@ -50143,7 +50143,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:1:2)
 
 
-[אות ד] **שם בא"ד דפאה נמי דכותה וצ"ע.**אף דהתוי"ט כתב בפרקין ד"ה אם שייר וכו' בשם הר"ש דאם שייר במחובר אף דנתן כבר שיעור פאה יכול להוסיף ופטור ממעשר. היינו דוקא אם נתן תחלה מתחלת השדה או מאמצעה אבל אם נתן כשיעור בסוף השדה א"י להוסיף כמ"ש הר"ש להדיא וכן מדוקדק לשון התוי"ט בדבור הסמוך במ"ש ומיהו היכא דנתן פאה כדינו בסוף שדהו. והוא ברור ולחנם השיג הפר"ח בס' מ"ח על התי"ט בזה:
+[אות ד] **שם בא"ד דפאה נמי דכותה וצ"ע.** אף דהתוי"ט כתב בפרקין ד"ה אם שייר וכו' בשם הר"ש דאם שייר במחובר אף דנתן כבר שיעור פאה יכול להוסיף ופטור ממעשר. היינו דוקא אם נתן תחלה מתחלת השדה או מאמצעה אבל אם נתן כשיעור בסוף השדה א"י להוסיף כמ"ש הר"ש להדיא וכן מדוקדק לשון התוי"ט בדבור הסמוך במ"ש ומיהו היכא דנתן פאה כדינו בסוף שדהו. והוא ברור ולחנם השיג הפר"ח בס' מ"ח על התי"ט בזה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 1:1:3
@@ -50151,7 +50151,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:1:3)
 
 
-[אות א] **בהר"ב ד"ה וגמ"ח. כגון בקור חולים.**והא דלא תני כיבוד או"א משום דאי בגופו בכלל גמ"ח הוא ואי בממונו למ"ד משל אב היינו בגופו אבל למ"ד משל בן קשה ושמא למטה יש לו שעור אפי' מדאורייתא. (הר"ש):
+[אות א] **בהר"ב ד"ה וגמ"ח. כגון בקור חולים.** והא דלא תני כיבוד או"א משום דאי בגופו בכלל גמ"ח הוא ואי בממונו למ"ד משל אב היינו בגופו אבל למ"ד משל בן קשה ושמא למטה יש לו שעור אפי' מדאורייתא. (הר"ש):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 1:1:4
@@ -50159,7 +50159,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:1:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:1:4)
 
 
-[אות ב] **שם בא"ד אבל גמ"ח דבממונו.**והר"ש כתב דלמאי דמפרשינן דמתני' מיירי בדאורייתא מיירי גם בממונו. ומדברי תוס' חדשים מבואר דמפרש כוונת הר"ש דמדאורייתא אין לו שיעור למעלה. ולענ"ד הא מתני' חשיב רק מה שאין לו שיעור גם למטה דהרי בחולין אומרים דהא דקתני במתני' פאה היינו מדאורייתא דאילו מדרבנן יש לו שיעור דהתנן אין פוחתין לפאה מששים. והא מ"מ למעלה אין לו שיעור אע"כ דאין לו שיעור היינו לגמרי אפילו למטה וכ"כ הר"ש להדיא. אבל לענ"ד כוונת הר"ש דמדאורייתא גם למטה אין לו שיעור דמה דדרשו בספרי עשר תעשר לרבות פרקמטיא היינו אסמכתא בעלמא. וזה ברור לענ"ד:
+[אות ב] **שם בא"ד אבל גמ"ח דבממונו.** והר"ש כתב דלמאי דמפרשינן דמתני' מיירי בדאורייתא מיירי גם בממונו. ומדברי תוס' חדשים מבואר דמפרש כוונת הר"ש דמדאורייתא אין לו שיעור למעלה. ולענ"ד הא מתני' חשיב רק מה שאין לו שיעור גם למטה דהרי בחולין אומרים דהא דקתני במתני' פאה היינו מדאורייתא דאילו מדרבנן יש לו שיעור דהתנן אין פוחתין לפאה מששים. והא מ"מ למעלה אין לו שיעור אע"כ דאין לו שיעור היינו לגמרי אפילו למטה וכ"כ הר"ש להדיא. אבל לענ"ד כוונת הר"ש דמדאורייתא גם למטה אין לו שיעור דמה דדרשו בספרי עשר תעשר לרבות פרקמטיא היינו אסמכתא בעלמא. וזה ברור לענ"ד:
 
 
 
@@ -50170,7 +50170,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:4:1)
 
 
-[אות ה] **וגידוליו מן הארץ.**התוס' בנדה (דף ג' ע"א) כתבו דכמו דמגיה הש"ס בברכות (דף מ' ע"ב) תני על דבר שאינו יונק מן הארץ. ה"נ צריכין להגי' כאן במתני' ויונק מן הארץ דבזה ממעט שפיר כמהין ופטריות דמירבא רבו מארעא ולא ינקי:
+[אות ה] **וגידוליו מן הארץ.** התוס' בנדה (דף ג' ע"א) כתבו דכמו דמגיה הש"ס בברכות (דף מ' ע"ב) תני על דבר שאינו יונק מן הארץ. ה"נ צריכין להגי' כאן במתני' ויונק מן הארץ דבזה ממעט שפיר כמהין ופטריות דמירבא רבו מארעא ולא ינקי:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 1:4:2
@@ -50178,7 +50178,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:4:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:4:2)
 
 
-[אות ו] **שם ומכניסו לקיום.**ובמכניסו לקיום ע"י דבר אחר פליגי אנשי יריחו וחכמים בפסחים (פ"ד משנה ח') הר"ש וצ"ע שהשמיטו הרמב"ם:
+[אות ו] **שם ומכניסו לקיום.** ובמכניסו לקיום ע"י דבר אחר פליגי אנשי יריחו וחכמים בפסחים (פ"ד משנה ח') הר"ש וצ"ע שהשמיטו הרמב"ם:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 1:4:3
@@ -50186,7 +50186,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:4:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:4:3)
 
 
-[אות ז] **בהרע"ב ד"ה ולקיטתו כאחד. למעוטי תאנה.**מזה קשה לי דברי התוס' ברכות (דף לה ד"ה דבר שאין וכו') שכתבו בפשיטות דכל שבעת המינים חייבים בפאה וכן בכל האילנות והרי תאנה א"ח בפאה אח"כ מצאתי בעזה"י בפ"י שהקשה כן. גם סותרים דבריהם הנ"ל למ"ש תוס' בפ"ק דר"ה (דף י"ב ע"א) דמדאורייתא ליכא חיוב פאה רק מתירוש ויצהר וכ"כ הר"ש בפרקין:
+[אות ז] **בהרע"ב ד"ה ולקיטתו כאחד. למעוטי תאנה.** מזה קשה לי דברי התוס' ברכות (דף לה ד"ה דבר שאין וכו') שכתבו בפשיטות דכל שבעת המינים חייבים בפאה וכן בכל האילנות והרי תאנה א"ח בפאה אח"כ מצאתי בעזה"י בפ"י שהקשה כן. גם סותרים דבריהם הנ"ל למ"ש תוס' בפ"ק דר"ה (דף י"ב ע"א) דמדאורייתא ליכא חיוב פאה רק מתירוש ויצהר וכ"כ הר"ש בפרקין:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 1:4:4
@@ -50194,7 +50194,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:4:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:4:4)
 
 
-[אות ח] **בתוי"ט ד"ה ומכניסו לקיום. למעוטי ירק.**דברי הר"ש דכאן לחלק בין פאה דלא חייבו חז"ל בירק ובין מעשרות דחייבו חז"ל בירק כתבם התוי"ט לקמן (פ"ח מ"ד):
+[אות ח] **בתוי"ט ד"ה ומכניסו לקיום. למעוטי ירק.** דברי הר"ש דכאן לחלק בין פאה דלא חייבו חז"ל בירק ובין מעשרות דחייבו חז"ל בירק כתבם התוי"ט לקמן (פ"ח מ"ד):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 1:4:5
@@ -50213,7 +50213,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:5:1)
 
 
-[אות י] **בהרע"ב ד"ה האוג. ולאו דוקא אלו.**דהא איכא בנות שוח דלקיטתן כא' כדמוכח פ"ק דר"ה הר"ש במתניתין הקדום:
+[אות י] **בהרע"ב ד"ה האוג. ולאו דוקא אלו.** דהא איכא בנות שוח דלקיטתן כא' כדמוכח פ"ק דר"ה הר"ש במתניתין הקדום:
 
 
 
@@ -50224,7 +50224,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:6:1)
 
 
-[אות יב] **בהרע"ב ד"ה לעולם. פטורה מן המעשרות.**והטעם דפאה פטור ממעשרות ג"כ ילפינן מקרא דובא הלוי כי אין לו חלק ונחלה עמך יצא פאה דיש לו חלק ונחלה עמך אם הלוי עני דיש לו חלק בפאה כן כתב הרא"ש וכן כתבו התוספות בבא קמא (דף כ"ח ע"א) דבור המתחיל זה וזה. ומכל מקום הפקר לעניים ולא לעשירים לא מצינן למיפטר מטעם זה דלב"ה (לקמן רפ"ו) דהפקר לעניים אינו הפקר כלל ואף אם זכה בו העני חייב להחזיר ואין ללוי חלק ונחלה עמו. הר"ש:
+[אות יב] **בהרע"ב ד"ה לעולם. פטורה מן המעשרות.** והטעם דפאה פטור ממעשרות ג"כ ילפינן מקרא דובא הלוי כי אין לו חלק ונחלה עמך יצא פאה דיש לו חלק ונחלה עמך אם הלוי עני דיש לו חלק בפאה כן כתב הרא"ש וכן כתבו התוספות בבא קמא (דף כ"ח ע"א) דבור המתחיל זה וזה. ומכל מקום הפקר לעניים ולא לעשירים לא מצינן למיפטר מטעם זה דלב"ה (לקמן רפ"ו) דהפקר לעניים אינו הפקר כלל ואף אם זכה בו העני חייב להחזיר ואין ללוי חלק ונחלה עמו. הר"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 1:6:2
@@ -50232,7 +50232,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:6:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:6:2)
 
 
-[אות יא] **מתני' דברי רע"ק.**קאי על ונוטל מן הגורן וזורע. וע"ז אמר הרע"ב דאין הלכה כר"ע ועיין תוי"ט (פ"ה מ"א דמעשרות):
+[אות יא] **מתני' דברי רע"ק.** קאי על ונוטל מן הגורן וזורע. וע"ז אמר הרע"ב דאין הלכה כר"ע ועיין תוי"ט (פ"ה מ"א דמעשרות):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 1:6:3
@@ -50240,7 +50240,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:6:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:6:3)
 
 
-[אות יג] **בהרע"ב ד"ה עד שימרח. אלא הפאה הנטלה קודם המרוח.**ואפילו למאן דאית ליה ברירה כל זמן שלא הפריש פאה ולא בררה היה הכל שלו ונתחייב הכל במעשר ושוב לא יפטור תוס' ב"ק (דף צ"ד ע"א). והר"ש בפרקין (מ"ג) כתב והאי דמעשר ונותן לו ואפילו מיפטר מדאורייתא מחייב מדרבנן כדאשכחן בפרק כיצד מברכין (דף מ') הלקט והשכחה והפאה שעשאן לגורן הוקבעו עכ"ל. וכ"כ רש"י שם ב"ק וז"ל מרחו מעשר ונותן לו כדי שלא יפסיד העני שאילו היה נותנו קודם מירוח אע"פ שעני מצרף לקט שכחה ופאה הרבה ועושה מהן כרי פטור מן המעשרות שהרי הפקר הוא אבל עכשיו שנתמרח ביד בע"ה נתחייב במעשר דהכי אמרינן במס' ברכות לקט שכחה ופאה שעשאן בגורן הוקבעו עכ"ל:
+[אות יג] **בהרע"ב ד"ה עד שימרח. אלא הפאה הנטלה קודם המרוח.** ואפילו למאן דאית ליה ברירה כל זמן שלא הפריש פאה ולא בררה היה הכל שלו ונתחייב הכל במעשר ושוב לא יפטור תוס' ב"ק (דף צ"ד ע"א). והר"ש בפרקין (מ"ג) כתב והאי דמעשר ונותן לו ואפילו מיפטר מדאורייתא מחייב מדרבנן כדאשכחן בפרק כיצד מברכין (דף מ') הלקט והשכחה והפאה שעשאן לגורן הוקבעו עכ"ל. וכ"כ רש"י שם ב"ק וז"ל מרחו מעשר ונותן לו כדי שלא יפסיד העני שאילו היה נותנו קודם מירוח אע"פ שעני מצרף לקט שכחה ופאה הרבה ועושה מהן כרי פטור מן המעשרות שהרי הפקר הוא אבל עכשיו שנתמרח ביד בע"ה נתחייב במעשר דהכי אמרינן במס' ברכות לקט שכחה ופאה שעשאן בגורן הוקבעו עכ"ל:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 1:6:4
@@ -50248,7 +50248,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:6:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:6:4)
 
 
-[אות יד] **בהרע"ב ד"ה ונותן משום הפקר. אין ההפקר ההוא פוטר מן המעשר.**לדעת ר"ת (פ"ז דב"מ) דלוקח קודם מרוח חייב במעשר ולוקח לאחר מירוח פטור מה"ת ניחא הא דצריך קרא לפטור הפקר אפילו קודם מרוח. ולאחר מרוח דחייב הכא בהפקר באמת רק מדרבנן. אבל מה"ת אינו חייב דהזוכה מן ההפקר הוי כמו לוקח. ולאינך פוסקים דסברי בהיפוך דלוקח קודם מרוח פטור מה"ת ולאחר מרוח חייב. א"כ הא דהכא הפקר אחר מרוח חייב היינו מדאורייתא והא דאיצטריך קרא לפטור הפקר קודם מירוח ולא פטרי' מדין לוקח היינו לענין אם חזר הבעה"ב וזכה בו כדאיתא בב"ק (דף כ"ח ע"א) דכה"ג חייב בפאה וכו' ופטור מן המעשרות כך למדתי מדברי הר"ש דכאן:
+[אות יד] **בהרע"ב ד"ה ונותן משום הפקר. אין ההפקר ההוא פוטר מן המעשר.** לדעת ר"ת (פ"ז דב"מ) דלוקח קודם מרוח חייב במעשר ולוקח לאחר מירוח פטור מה"ת ניחא הא דצריך קרא לפטור הפקר אפילו קודם מרוח. ולאחר מרוח דחייב הכא בהפקר באמת רק מדרבנן. אבל מה"ת אינו חייב דהזוכה מן ההפקר הוי כמו לוקח. ולאינך פוסקים דסברי בהיפוך דלוקח קודם מרוח פטור מה"ת ולאחר מרוח חייב. א"כ הא דהכא הפקר אחר מרוח חייב היינו מדאורייתא והא דאיצטריך קרא לפטור הפקר קודם מירוח ולא פטרי' מדין לוקח היינו לענין אם חזר הבעה"ב וזכה בו כדאיתא בב"ק (דף כ"ח ע"א) דכה"ג חייב בפאה וכו' ופטור מן המעשרות כך למדתי מדברי הר"ש דכאן:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 1:6:5
@@ -50256,7 +50256,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:6:5](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/1:6:5)
 
 
-[אות טו] **המקדיש ופודה.**עי' בתוס' ב"מ (דף כ"א ע"ב) ד"ה ופטורות ובפ"י שם:
+[אות טו] **המקדיש ופודה.** עי' בתוס' ב"מ (דף כ"א ע"ב) ד"ה ופטורות ובפ"י שם:
 
 
 
@@ -50270,7 +50270,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:1:1)
 
 
-[אות טז] **בר"ב ד"ה הנחל. נהר.**מלשון נחלי מים אבל אין לפרש מלשון נחל איתן דא"כ היינו בור. כ"כ הר"ש. אבל הרא"ש כתב דאפשר לפרש נחל איתן דהוי טפי מבור דאין עשוי לזרוע ומשום סיפא דאין מפסיקין לאילן תנייה והרשב"ם ב"ב (דף נ"ה) כתב ג"כ הנחל כנחל איתן קרקע מלא צרורות ואבנים שא"ר לזריעה. ועי' (פ"ט מ"ח) דסוטה ובתוי"ט שם ובפסחים (דף נ"ג ע"א) סי' לנחלים קנים נ"מ לנחל איתן משמע כהרמב"ם דנחל איתן היינו מקום מים שדרך לגדל שם קנים:
+[אות טז] **בר"ב ד"ה הנחל. נהר.** מלשון נחלי מים אבל אין לפרש מלשון נחל איתן דא"כ היינו בור. כ"כ הר"ש. אבל הרא"ש כתב דאפשר לפרש נחל איתן דהוי טפי מבור דאין עשוי לזרוע ומשום סיפא דאין מפסיקין לאילן תנייה והרשב"ם ב"ב (דף נ"ה) כתב ג"כ הנחל כנחל איתן קרקע מלא צרורות ואבנים שא"ר לזריעה. ועי' (פ"ט מ"ח) דסוטה ובתוי"ט שם ובפסחים (דף נ"ג ע"א) סי' לנחלים קנים נ"מ לנחל איתן משמע כהרמב"ם דנחל איתן היינו מקום מים שדרך לגדל שם קנים:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 2:1:2
@@ -50278,7 +50278,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:1:2)
 
 
-[אות יז] **בהר"ב ד"ה וזרע אחר. מענית המחרישה.**וכתב הרא"ש וז"ל ונ"ל שצריך שיהא אורך ההפסק מקצה שדהו אל קצהו שלא ישאר בו כדי שיעבור הבקר וכליו דהיינו ארבע אמות בלי הפסק דכיון שהמחרישה יכול לעבור משדה לשדה בלי הפסק חשיב כשדה אחת עכ"ל:
+[אות יז] **בהר"ב ד"ה וזרע אחר. מענית המחרישה.** וכתב הרא"ש וז"ל ונ"ל שצריך שיהא אורך ההפסק מקצה שדהו אל קצהו שלא ישאר בו כדי שיעבור הבקר וכליו דהיינו ארבע אמות בלי הפסק דכיון שהמחרישה יכול לעבור משדה לשדה בלי הפסק חשיב כשדה אחת עכ"ל:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 2:1:3
@@ -50286,7 +50286,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:1:3)
 
 
-[אות יח] **בר"ב ד"ה והקוצר לשחת. וקוצרים אותו להאכיל לבהמות.**משמע דוקא לבהמה אבל קוצר קודם שהביא שליש לאדם דהיינו לקליות הוי התחלה דקצירה והיינו ממש כדסבר ר"י (פ"י מ"ח) דמנחות. אבל באמת תמוה לי דהא במנחות שם אמרי' להדיא דע"כ ר"מ לאו בשיטת ר"י אמרה דאימר דשמעת ליה לר"י לבהמה אבל לאדם מי שמעת ליה. ופירש"י שם ור"מ אפילו בקוצר לאדם מדלא קתני והקוצר לבהמה וצ"ע:
+[אות יח] **בר"ב ד"ה והקוצר לשחת. וקוצרים אותו להאכיל לבהמות.** משמע דוקא לבהמה אבל קוצר קודם שהביא שליש לאדם דהיינו לקליות הוי התחלה דקצירה והיינו ממש כדסבר ר"י (פ"י מ"ח) דמנחות. אבל באמת תמוה לי דהא במנחות שם אמרי' להדיא דע"כ ר"מ לאו בשיטת ר"י אמרה דאימר דשמעת ליה לר"י לבהמה אבל לאדם מי שמעת ליה. ופירש"י שם ור"מ אפילו בקוצר לאדם מדלא קתני והקוצר לבהמה וצ"ע:
 
 
 
@@ -50297,7 +50297,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:2:1)
 
 
-[אות כ] **בתוי"ט ד"ה שאינה. וקוצר מכאן ומכאן מפסיק.**ובפר"ח בס' מים חיים כ' דעיקר הגירסא אינו מפסיק ואם לאו מפסיק והיינו כהרע"ב:
+[אות כ] **בתוי"ט ד"ה שאינה. וקוצר מכאן ומכאן מפסיק.** ובפר"ח בס' מים חיים כ' דעיקר הגירסא אינו מפסיק ואם לאו מפסיק והיינו כהרע"ב:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 2:2:2
@@ -50305,7 +50305,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:2:2)
 
 
-[אות יט] **בר"ב ד"ה הוא נותן. הואיל והם נעדרים.**ולשון אע"פ דנקט במתני' הוא קצת דחוק דהא אדרבא מזה הטעם הוא דאין מפסיקין. והרמב"ם בפי' תיקן קצת דבא לומר אע"פ שאין הבקרים יכולין לחרוש אותה ונשאר בור מ"מ אין מפסיק עי"ש באורך. והרמב"ם לנפשיה כ' פי' אחר שהוא מקום שאינו מישור ויש בה תלוליות ומקום א' גבוה ומקום א' נמוך. ואמר מתני' אף על פי שא"א לחורש לבקוע אותה בכלי המחרישה במענה א' אבל חורש אותה מקומות מקומות מ"מ אין לחשוב אותה מוחלקת להפריש פאה מכל הר וגבע אלא נותן פאה אחת לכל מפני שכל הזרע מחובר. וכ"כ הרמב"ם בחבורו:
+[אות יט] **בר"ב ד"ה הוא נותן. הואיל והם נעדרים.** ולשון אע"פ דנקט במתני' הוא קצת דחוק דהא אדרבא מזה הטעם הוא דאין מפסיקין. והרמב"ם בפי' תיקן קצת דבא לומר אע"פ שאין הבקרים יכולין לחרוש אותה ונשאר בור מ"מ אין מפסיק עי"ש באורך. והרמב"ם לנפשיה כ' פי' אחר שהוא מקום שאינו מישור ויש בה תלוליות ומקום א' גבוה ומקום א' נמוך. ואמר מתני' אף על פי שא"א לחורש לבקוע אותה בכלי המחרישה במענה א' אבל חורש אותה מקומות מקומות מ"מ אין לחשוב אותה מוחלקת להפריש פאה מכל הר וגבע אלא נותן פאה אחת לכל מפני שכל הזרע מחובר. וכ"כ הרמב"ם בחבורו:
 
 
 
@@ -50316,7 +50316,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:4:1)
 
 
-[אות כא] **כל הרואין זא"ז.**היינו שאדם עומד בצד חרוב זה וחבירו עומד בצד חרוב זה ורואים זא"ז כ"כ הרמב"ם. והראב"ד כתב שראיה זו היא שאדם עומד בראש חרוב זה ורואה החרוב שבצד אחר. ואם היו ג' אילנות החיצונים רואים את האמצעי והחיצונים אינם רואים זא"ז נותן מן החיצונים על האמצעי ומאמצעי על החיצונים אבל לא מן החיצונים מזה על זה. ירושלמי:
+[אות כא] **כל הרואין זא"ז.** היינו שאדם עומד בצד חרוב זה וחבירו עומד בצד חרוב זה ורואים זא"ז כ"כ הרמב"ם. והראב"ד כתב שראיה זו היא שאדם עומד בראש חרוב זה ורואה החרוב שבצד אחר. ואם היו ג' אילנות החיצונים רואים את האמצעי והחיצונים אינם רואים זא"ז נותן מן החיצונים על האמצעי ומאמצעי על החיצונים אבל לא מן החיצונים מזה על זה. ירושלמי:
 
 
 
@@ -50327,7 +50327,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:5:1)
 
 
-[אות כב] **תוי"ט ד"ה עשאן גורן. וז"ל הירושל' קצר.**בפר"ח בס' מ"ח בחי' להרמב"ם (פ"ג הט"ו) כתב שפי' הירושלמי דאם קצר ח"א וח"ש לעשותן גורן א' ונמלך ועשאן ב"ג נעשה הכל כב' מינין בין הקציר ובין הקמה וא"י להפריש מזה ע"ז כ"א מאגדו לאגדו ומשחמתית לשחמתית אבל אם קצר ח"א וח"ש לעשות ב"ג ונמלך ועשאן גורן אחת כל הקציר נעשה מין אחד וכן כל הקמה ואינו יכול להפריש מן האגדו שלבסוף על השחמתית שבתחלה אבל יכול להפריש מן האגדו שבסוף על האגדו שבתחלה וכן מן השחמתית על השחמתית שבקמה אבל לא מאגדו שבקמה לשחמתית שבתלוש וכן בהיפוך עי"ש:
+[אות כב] **תוי"ט ד"ה עשאן גורן. וז"ל הירושל' קצר.** בפר"ח בס' מ"ח בחי' להרמב"ם (פ"ג הט"ו) כתב שפי' הירושלמי דאם קצר ח"א וח"ש לעשותן גורן א' ונמלך ועשאן ב"ג נעשה הכל כב' מינין בין הקציר ובין הקמה וא"י להפריש מזה ע"ז כ"א מאגדו לאגדו ומשחמתית לשחמתית אבל אם קצר ח"א וח"ש לעשות ב"ג ונמלך ועשאן גורן אחת כל הקציר נעשה מין אחד וכן כל הקמה ואינו יכול להפריש מן האגדו שלבסוף על השחמתית שבתחלה אבל יכול להפריש מן האגדו שבסוף על האגדו שבתחלה וכן מן השחמתית על השחמתית שבקמה אבל לא מאגדו שבקמה לשחמתית שבתלוש וכן בהיפוך עי"ש:
 
 
 
@@ -50338,7 +50338,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:7:1)
 
 
-[אות כג] **בר"ב ד"ה שדה. ולא שקצרו פועלי כותים.**כ' הפר"ח בס' מים חיים דמסתברא אף שאינם פועלים כותים כל שקצרוהו לצורך הישראל אף בלא ידיעתו חייב בפאה ועיין (פ"א הי"א מהל' תרומות) בכ"מ ד"ה כתב בא"ח:
+[אות כג] **בר"ב ד"ה שדה. ולא שקצרו פועלי כותים.** כ' הפר"ח בס' מים חיים דמסתברא אף שאינם פועלים כותים כל שקצרוהו לצורך הישראל אף בלא ידיעתו חייב בפאה ועיין (פ"א הי"א מהל' תרומות) בכ"מ ד"ה כתב בא"ח:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 2:7:2
@@ -50346,7 +50346,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:7:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:7:2)
 
 
-[אות כד] **בר"ב ד"ה קרסמוה גמלים. קנה השבולת מלמטה.**ואם קרסמוה באמצע אינו מפסיק אא"כ חרש. ברייתא מנחות (דף ע"א) ופסקה הרמב"ם:
+[אות כד] **בר"ב ד"ה קרסמוה גמלים. קנה השבולת מלמטה.** ואם קרסמוה באמצע אינו מפסיק אא"כ חרש. ברייתא מנחות (דף ע"א) ופסקה הרמב"ם:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 2:7:3
@@ -50354,7 +50354,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:7:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:7:3)
 
 
-[אות כה] **בר"ב ד"ה קרסמוה. לשון יכרסמנה.**וכן הוא בפ"ב מ"ג דשביעית:
+[אות כה] **בר"ב ד"ה קרסמוה. לשון יכרסמנה.** וכן הוא בפ"ב מ"ג דשביעית:
 
 
 
@@ -50365,7 +50365,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:8:1)
 
 
-[אות כו] **קצר חציה.**ואם מכר חציה וקצר חציה זה נותן פאה לעצמו. ואם התחיל לקצור ואח"כ מכר חציה מהנשאר במחובר הבעל השדה נותן פאה לכל כן מתבאר ממתני' דלקמן פרק הסמוך (מ"ה):
+[אות כו] **קצר חציה.** ואם מכר חציה וקצר חציה זה נותן פאה לעצמו. ואם התחיל לקצור ואח"כ מכר חציה מהנשאר במחובר הבעל השדה נותן פאה לכל כן מתבאר ממתני' דלקמן פרק הסמוך (מ"ה):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 2:8:2
@@ -50373,7 +50373,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:8:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/2:8:2)
 
 
-[אות כז] **שם הפודה מיד הגזבר.**בעודו במחוב' קודם קצירה עי' לקמן (פ"ד מ"ז):
+[אות כז] **שם הפודה מיד הגזבר.** בעודו במחוב' קודם קצירה עי' לקמן (פ"ד מ"ז):
 
 
 
@@ -50387,7 +50387,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:1:1)
 
 
-[אות כח] **בר"ב ד"ה שבין הזיתים. ונקט זיתים.**דלב"ש אפילו אילנות שא"ח בפאה מפסיקין כדאיתא בירוש'. הר"ש:
+[אות כח] **בר"ב ד"ה שבין הזיתים. ונקט זיתים.** דלב"ש אפילו אילנות שא"ח בפאה מפסיקין כדאיתא בירוש'. הר"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 3:1:2
@@ -50395,7 +50395,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:1:2)
 
 
-[אות כט] **בר"ב ד"ה ב"ש. שלא בשביל האילנות נעשו המלבנות.**ומיירי שיש הפסק בור כשיעור ג' תלמים כדלעיל (רפ"ב) והכא כשיש אילנות רצופים לא הוי הבור הפסק דהא דזרע מלבן ומלבן ולא זרע כאחד משום הפסק אילנות עשה כן כך ביאר הלח"מ. ועיין בהראב"ד והר"ש שהיה להם גירסא מהופכת בירו' דבמרוחקות מודו ב"ש דאין הפסק האילנות ניכרת כ"כ. ובמקורבות ביותר מודו ב"ה דהוי הפסק:
+[אות כט] **בר"ב ד"ה ב"ש. שלא בשביל האילנות נעשו המלבנות.** ומיירי שיש הפסק בור כשיעור ג' תלמים כדלעיל (רפ"ב) והכא כשיש אילנות רצופים לא הוי הבור הפסק דהא דזרע מלבן ומלבן ולא זרע כאחד משום הפסק אילנות עשה כן כך ביאר הלח"מ. ועיין בהראב"ד והר"ש שהיה להם גירסא מהופכת בירו' דבמרוחקות מודו ב"ש דאין הפסק האילנות ניכרת כ"כ. ובמקורבות ביותר מודו ב"ה דהוי הפסק:
 
 
 
@@ -50406,7 +50406,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:2:1)
 
 
-[אות ל] **בר"ב ד"ה שהוא נותן. משום דלזרע עבידי.**כדתנן (פ"ג מ"ב) דכלאים. חרדל מין זרעים. ובפ"ד מ"ה דמעשרו' השבת מתעשרת זרק וירק. הר"ש:
+[אות ל] **בר"ב ד"ה שהוא נותן. משום דלזרע עבידי.** כדתנן (פ"ג מ"ב) דכלאים. חרדל מין זרעים. ובפ"ד מ"ה דמעשרו' השבת מתעשרת זרק וירק. הר"ש:
 
 
 
@@ -50417,7 +50417,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:3:1)
 
 
-[אות לא] **בר"ב ד"ה המדל. לפי שתקנת הנשארים הוא.**ואפשר דהטעם דירק בעלמא הוא ועדיין לא הגיע לחיוב פאה ושאני מגמר לקליות דמכניסו לקיום ע"י שמייבשים אותם לקליות אבל הנך בצלים דלא גמרו כ"צ נרקבים ואין מכניסן לקיום. הר"ש:
+[אות לא] **בר"ב ד"ה המדל. לפי שתקנת הנשארים הוא.** ואפשר דהטעם דירק בעלמא הוא ועדיין לא הגיע לחיוב פאה ושאני מגמר לקליות דמכניסו לקיום ע"י שמייבשים אותם לקליות אבל הנך בצלים דלא גמרו כ"צ נרקבים ואין מכניסן לקיום. הר"ש:
 
 
 
@@ -50428,7 +50428,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:5:1)
 
 
-[אות לב] **לקח זה צפונו.**אע"ג דאילן א' הוא כיון דמתחלה לקח זה צפונו וזה דרומו ולא היו שותפים מעולם. אבל אחין שחלקו האילן נותנים פאה א' מדלא תני דין אילן באחין שחלקו. הרא"ש:
+[אות לב] **לקח זה צפונו.** אע"ג דאילן א' הוא כיון דמתחלה לקח זה צפונו וזה דרומו ולא היו שותפים מעולם. אבל אחין שחלקו האילן נותנים פאה א' מדלא תני דין אילן באחין שחלקו. הרא"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 3:5:2
@@ -50436,7 +50436,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:5:2)
 
 
-[אות לג] **בר"ב ד"ה המוכר קלחי אילן. שרשי צמחים.**והרמב"ם (פי"ג הי"ח מהלכות מ"ע) מפרש שמוכר מקומות מקומות משדהו לאנשים הרבה ונותן פאה מכל אחד וא' היינו שכל אחד מהלוקחים נותן פאה אחד מחלקו ע"ש:
+[אות לג] **בר"ב ד"ה המוכר קלחי אילן. שרשי צמחים.** והרמב"ם (פי"ג הי"ח מהלכות מ"ע) מפרש שמוכר מקומות מקומות משדהו לאנשים הרבה ונותן פאה מכל אחד וא' היינו שכל אחד מהלוקחים נותן פאה אחד מחלקו ע"ש:
 
 
 
@@ -50447,7 +50447,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:6:1)
 
 
-[אות לד] **בתי"ט ד"ה העושה סאתים. בפרק המקבל.**(דף ק"ה ע"ב). ומ"ש אלא דלפירוש רש"י דהתם. עיין במהרש"א שם שדחק ליישב דברי רש"י שיהיה מתקיים בידינו דסאתים דחצר המשכן היינו לפי הזריעה עיי"ש:
+[אות לד] **בתי"ט ד"ה העושה סאתים. בפרק המקבל.** (דף ק"ה ע"ב). ומ"ש אלא דלפירוש רש"י דהתם. עיין במהרש"א שם שדחק ליישב דברי רש"י שיהיה מתקיים בידינו דסאתים דחצר המשכן היינו לפי הזריעה עיי"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 3:6:2
@@ -50455,7 +50455,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:6:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:6:2)
 
 
-[אות לה] **בתי"ט ד"ה כל שהוא. וכן בסמ"ג דלאו דוקא.**היינו שצריך לקצור קצת לעצמו. והטעם דמקודם לזה לא נתחייב השדה בפאה כמ"ש התי"ט ברפ"ק. ובפר"ח בס' מ"ח בחידושיו להרמב"ם (בפ"ב הי"א מהמ"ע) דקדק מלשון הרמב"ם אף במי שקצר כל שדהו אינו יכול ליתן כל הקציר משום פאה עי"ש:
+[אות לה] **בתי"ט ד"ה כל שהוא. וכן בסמ"ג דלאו דוקא.** היינו שצריך לקצור קצת לעצמו. והטעם דמקודם לזה לא נתחייב השדה בפאה כמ"ש התי"ט ברפ"ק. ובפר"ח בס' מ"ח בחידושיו להרמב"ם (בפ"ב הי"א מהמ"ע) דקדק מלשון הרמב"ם אף במי שקצר כל שדהו אינו יכול ליתן כל הקציר משום פאה עי"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 3:6:3
@@ -50463,7 +50463,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:6:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:6:3)
 
 
-[אות לו] **בא"ד וריב"ב דקדים ליה.**הפר"ח בס' מ"ח כ' דליתא דלא קדים ליה אלא בדור אחד היה ובשבת ר"פ הזורק איתא א"ל ריב"ב רע"ק וכו':
+[אות לו] **בא"ד וריב"ב דקדים ליה.** הפר"ח בס' מ"ח כ' דליתא דלא קדים ליה אלא בדור אחד היה ובשבת ר"פ הזורק איתא א"ל ריב"ב רע"ק וכו':
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 3:6:4
@@ -50471,7 +50471,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:6:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:6:4)
 
 
-[אות לז] **בתי"ט ד"ה ובבכורים. מן האדמה אשר נתת לנו.**מחשב עוד הראיון דמי שאין לו קרקע פטור מן הראיה דכתיב ולא יחמוד איש את ארצך. הובא בהר"ש. והכי איתא בפסחים (דף ח' ע"ב) מימרא דר' אמי. ובמ"ל פ"ב מהל' חגיגה תמה על השמטת הרמב"ם דין זה:
+[אות לז] **בתי"ט ד"ה ובבכורים. מן האדמה אשר נתת לנו.** מחשב עוד הראיון דמי שאין לו קרקע פטור מן הראיה דכתיב ולא יחמוד איש את ארצך. הובא בהר"ש. והכי איתא בפסחים (דף ח' ע"ב) מימרא דר' אמי. ובמ"ל פ"ב מהל' חגיגה תמה על השמטת הרמב"ם דין זה:
 
 
 
@@ -50482,7 +50482,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:8:1)
 
 
-[אות לח] **בהר"ב ד"ה הכותב כל נכסיו. הרע"ב הוסיף תיבת כל.**עיין ברשב"א ור"ן (פ"א דגיטין) שכתבו דאם לא כתב בלשון כל נכסי אין העבד בכלל. כיון שנותן להעבד. אבל בנותן לאחר אף שכתב רק נכסי לפלוני גם עבד בכלל:
+[אות לח] **בהר"ב ד"ה הכותב כל נכסיו. הרע"ב הוסיף תיבת כל.** עיין ברשב"א ור"ן (פ"א דגיטין) שכתבו דאם לא כתב בלשון כל נכסי אין העבד בכלל. כיון שנותן להעבד. אבל בנותן לאחר אף שכתב רק נכסי לפלוני גם עבד בכלל:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 3:8:2
@@ -50490,7 +50490,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:8:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/3:8:2)
 
 
-[אות לט] **בהרע"ב ד"ה שייר. דלא פלגינן דיבורא.**תמוה לי טובא. הא בפ"ק דגיטין מסקינן דלכ"ע פלגינן דיבורא וטעמא דת"ק משום דלא כרות גיטא הוא וצ"ע. ובאמת גם על רש"י יש לתמוה כן דבגיטין (דף מ"ב ע"א) כתב רש"י הטעם משום דלא פלגינן דיבורא. אמנם כתבתי בחידושי ליישב למה דס"ל לרש"י בשמעתין דלאו כרות גיטא היינו כיון דנחית לשיורא ואיכא למימר דשייר גם להעבד לאו כריתות הוא. באור הדברים דאף דודאי ראוי לומר דמה דשייר שייר ומאי דלא שייר לא שייר ולקושטא דמילתא לא דנין דשייר להעבד כדמוכח מלישנא דלאו כרות גיטא ולא קאמר בפשוטו דדלמא שייר להעבד. וגם בעלמא בכל שטרי מתנות אם שייר דבר ידוע דפשיטא דקנה השאר. אלא בגט בעי כריתות מוכח דלא יהא נדנוד ספק בלשון השטר וכיון דאיכא לספוקי קצת דשיירו אין עליו שם כריתות. וכיון שכן היה קשה לרש"י באותו סוגיא (דף מ"ב) דמאי פריך רפרם דלמא האמת דאנן מפרשינן דעבדי היינו עבדי שהיה כבר אבל מ"מ כיון דיש מקום לספק קצת דמשייר אותו במה דקורא אותו עבדי לא הוי כריתות מבורר ומוקי ברייתא דל"ק עצמו כרבנן דהכא דבעינן כריתות מבורר.לזה הוכרח רש"י דרפרם ס"ל כרב אדא בר מתנה דטעמא דת"ק משום דל"פ דיבורא מש"ה פריך שפיר כיון דלר"ש מוכח דעבדי היינו עבדי שהיה כבר ה"נ לרבנן כיון דפלוגתייהו רק לענין פלגינן דיבורא. ובזה ניחא דאיך באמת יתרץ ר"א קושית רפרם ממתניתין ערוכה וגם אמאי ל"א תיובתא דר"א והיינו דר"א לשיטתיה דמפרש בפ"ק משום דלאו כרות גיטא הוא ליתא לפירכת רפרם די"ל דלשון עבדי תלי' בפלוגתא דר"ש ורבנן ודו"ק. והנה במה דאמרי' דהטעם משום דלאו כרות גיטא כתב הרי"ף לפרש כיון דיש זכות להאדון בשטר זה במה דנכתב בו חוץ מקרקע הוי כאילו השטר עדיין אגוד בו ולא מקרי כריתות. ולפ"ז גם במפורש עצמך וכל נכסי חוץ מקרקע פלוני לא מהני. וקשה לי מסוגיא דגיטין (דף מ' ע"א) דאמר לה צאי והתקדשי בו דמ"ס יש בלשון הזה לשון שחרור. הא מ"מ כתב זה הוא ג"כ זכותו דהאדון דמתקדשת אליו בזה ולא מקרי כריתות. ונראה לענ"ד דדוקא הכא דאילו כתב כל נכסי בלא שיור ואח"כ רצה העבד להקנות לרבו לחזרה איזה קרקע בשטר היה העבד כותב שטר לרבו כדין כל מוכר דכותב שטר ללוקח. א"כ במה דכתוב בו חוץ מקרקע פלוני הוי ע"ז כמו שטר מהעבד לרבו ויש זכות לרבו בשטר זה כאילו היה שטרו זה מקרי אגידא ביה. אבל בקידושין דגם שטר קידושין הבעל כותב לה א"כ כל השטר כולו לשון השחרור ולשון הקידושין לכל היא בעהש"ט. לא מקרי אגיד ביה אף דהקידושין זכות לו. אבל אין לו שייכות בגוף השטר דהא גם בקידושין הוא שטר שלה:
+[אות לט] **בהרע"ב ד"ה שייר. דלא פלגינן דיבורא.** תמוה לי טובא. הא בפ"ק דגיטין מסקינן דלכ"ע פלגינן דיבורא וטעמא דת"ק משום דלא כרות גיטא הוא וצ"ע. ובאמת גם על רש"י יש לתמוה כן דבגיטין (דף מ"ב ע"א) כתב רש"י הטעם משום דלא פלגינן דיבורא. אמנם כתבתי בחידושי ליישב למה דס"ל לרש"י בשמעתין דלאו כרות גיטא היינו כיון דנחית לשיורא ואיכא למימר דשייר גם להעבד לאו כריתות הוא. באור הדברים דאף דודאי ראוי לומר דמה דשייר שייר ומאי דלא שייר לא שייר ולקושטא דמילתא לא דנין דשייר להעבד כדמוכח מלישנא דלאו כרות גיטא ולא קאמר בפשוטו דדלמא שייר להעבד. וגם בעלמא בכל שטרי מתנות אם שייר דבר ידוע דפשיטא דקנה השאר. אלא בגט בעי כריתות מוכח דלא יהא נדנוד ספק בלשון השטר וכיון דאיכא לספוקי קצת דשיירו אין עליו שם כריתות. וכיון שכן היה קשה לרש"י באותו סוגיא (דף מ"ב) דמאי פריך רפרם דלמא האמת דאנן מפרשינן דעבדי היינו עבדי שהיה כבר אבל מ"מ כיון דיש מקום לספק קצת דמשייר אותו במה דקורא אותו עבדי לא הוי כריתות מבורר ומוקי ברייתא דל"ק עצמו כרבנן דהכא דבעינן כריתות מבורר.לזה הוכרח רש"י דרפרם ס"ל כרב אדא בר מתנה דטעמא דת"ק משום דל"פ דיבורא מש"ה פריך שפיר כיון דלר"ש מוכח דעבדי היינו עבדי שהיה כבר ה"נ לרבנן כיון דפלוגתייהו רק לענין פלגינן דיבורא. ובזה ניחא דאיך באמת יתרץ ר"א קושית רפרם ממתניתין ערוכה וגם אמאי ל"א תיובתא דר"א והיינו דר"א לשיטתיה דמפרש בפ"ק משום דלאו כרות גיטא הוא ליתא לפירכת רפרם די"ל דלשון עבדי תלי' בפלוגתא דר"ש ורבנן ודו"ק. והנה במה דאמרי' דהטעם משום דלאו כרות גיטא כתב הרי"ף לפרש כיון דיש זכות להאדון בשטר זה במה דנכתב בו חוץ מקרקע הוי כאילו השטר עדיין אגוד בו ולא מקרי כריתות. ולפ"ז גם במפורש עצמך וכל נכסי חוץ מקרקע פלוני לא מהני. וקשה לי מסוגיא דגיטין (דף מ' ע"א) דאמר לה צאי והתקדשי בו דמ"ס יש בלשון הזה לשון שחרור. הא מ"מ כתב זה הוא ג"כ זכותו דהאדון דמתקדשת אליו בזה ולא מקרי כריתות. ונראה לענ"ד דדוקא הכא דאילו כתב כל נכסי בלא שיור ואח"כ רצה העבד להקנות לרבו לחזרה איזה קרקע בשטר היה העבד כותב שטר לרבו כדין כל מוכר דכותב שטר ללוקח. א"כ במה דכתוב בו חוץ מקרקע פלוני הוי ע"ז כמו שטר מהעבד לרבו ויש זכות לרבו בשטר זה כאילו היה שטרו זה מקרי אגידא ביה. אבל בקידושין דגם שטר קידושין הבעל כותב לה א"כ כל השטר כולו לשון השחרור ולשון הקידושין לכל היא בעהש"ט. לא מקרי אגיד ביה אף דהקידושין זכות לו. אבל אין לו שייכות בגוף השטר דהא גם בקידושין הוא שטר שלה:
 
 
 
@@ -50504,7 +50504,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/4:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/4:7:1)
 
 
-[אות מ] **בהרע"ב ד"ה קמה ופדה עומרים. ולענין שכחה פליגי.**קשה לי דנראה דר"י מודה בפדה עומרים כיון דבשעת העמור היה דהקדש וכדדייק לישנא דר"י לעיל שאין השכחה אלא בשעת העמור וכמ"ש הרע"ב שם ובשעת עמור מיהא גר היה משמע דבנתגייר אחר העמור פטור. ואדרבה מדנקט המתני' ופדה עומרים ולא נקט ופדה הקציר היינו דנקט מה שהוא לכ"ע. והרמב"ם בפי' המשנה כתב ואם הקדיש קמה וקצר הגזבר ועשאן עומרים ואח"כ פדאן לא יתחייב אפילו בשכחה וזה דעת החכמים עכ"ל ותמוה אמאי דקדק ועשאן עומרים ואח"כ פדאן הא גם בפדה קודם שעשה העומרים פטור לרבנן כיון דבשעת הקצירה היה דהקדש ולא היה בו דין שכחת קמה. והרמב"ם בחיבורו כתב באמת קצר הגזבר ואח"כ פדאה פטורה ומתני' דנקט ופדה עומרים צ"ל דנקט מה דהוא לכ"ע וכנ"ל וצ"ע:
+[אות מ] **בהרע"ב ד"ה קמה ופדה עומרים. ולענין שכחה פליגי.** קשה לי דנראה דר"י מודה בפדה עומרים כיון דבשעת העמור היה דהקדש וכדדייק לישנא דר"י לעיל שאין השכחה אלא בשעת העמור וכמ"ש הרע"ב שם ובשעת עמור מיהא גר היה משמע דבנתגייר אחר העמור פטור. ואדרבה מדנקט המתני' ופדה עומרים ולא נקט ופדה הקציר היינו דנקט מה שהוא לכ"ע. והרמב"ם בפי' המשנה כתב ואם הקדיש קמה וקצר הגזבר ועשאן עומרים ואח"כ פדאן לא יתחייב אפילו בשכחה וזה דעת החכמים עכ"ל ותמוה אמאי דקדק ועשאן עומרים ואח"כ פדאן הא גם בפדה קודם שעשה העומרים פטור לרבנן כיון דבשעת הקצירה היה דהקדש ולא היה בו דין שכחת קמה. והרמב"ם בחיבורו כתב באמת קצר הגזבר ואח"כ פדאה פטורה ומתני' דנקט ופדה עומרים צ"ל דנקט מה דהוא לכ"ע וכנ"ל וצ"ע:
 
 
 
@@ -50515,7 +50515,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/4:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/4:8:1)
 
 
-[אות מא] **שבשעת חובתן היו פטורים.**אף דבלא המרוח ג"כ היה אסור לאכול קבע. י"ל כיון דאפשר לבא לידי חיוב לכשיתמרח אבל מרחו הקדש דלעולם לא יבא לידי חיוב מותר לאכול קבע. והתוס' במנחות (דף ס"ז ע"ב) שכתבו הטעם דמשום פסידא דהקדש אוקמי רבנן אדאורייתא. היינו למה דרצו לומר דמרוח כותי אינו פוטר לענין אכילת קבע דהוי כלא נתמרח כלל מש"ה הוצרכו לטעם הנ"ל בהקדש. אבל למה דמסקו דמרוח כותי ג"כ פוטר אפילו מקבע צ"ל דהטעם כפי' הנ"ל כיון דלעולם לא יבא לידי חיוב. וכעין זה כתבו התוס' שם לענין הכניסה במוץ:
+[אות מא] **שבשעת חובתן היו פטורים.** אף דבלא המרוח ג"כ היה אסור לאכול קבע. י"ל כיון דאפשר לבא לידי חיוב לכשיתמרח אבל מרחו הקדש דלעולם לא יבא לידי חיוב מותר לאכול קבע. והתוס' במנחות (דף ס"ז ע"ב) שכתבו הטעם דמשום פסידא דהקדש אוקמי רבנן אדאורייתא. היינו למה דרצו לומר דמרוח כותי אינו פוטר לענין אכילת קבע דהוי כלא נתמרח כלל מש"ה הוצרכו לטעם הנ"ל בהקדש. אבל למה דמסקו דמרוח כותי ג"כ פוטר אפילו מקבע צ"ל דהטעם כפי' הנ"ל כיון דלעולם לא יבא לידי חיוב. וכעין זה כתבו התוס' שם לענין הכניסה במוץ:
 
 
 
@@ -50526,7 +50526,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/4:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/4:9:1)
 
 
-[אות מג] **בתוי"ט ד"ה ר' אליעזר. או אף בעל השדה עצמו.**לענ"ד תמוה דאיך שייך לומר בזה מגו דאי בעי מפקיר לנכסיה ולא הוי בעל השדה הא מ"מ בשעת שקצר היה בעל השדה ונאסר לו ליטול ומה בכך שהפקיר עתה הא כבר מוזהר בלא תלקט והשקלא וטריא דתוי"ט לקמן (פ"ה מ"ה) בפי' הסוגיא דמפקיר כרמו והשכים ובצרו דמקרי בעל השדה י"ל דדוקא בבצרו לזכות גם בשדה. זה תמוה דאף אם נימא כן דבאינו חוזר משדה לא מקרי בעל השדה היינו בהפקיר השדה קודם קצירה דבעידן קצירה לא היה בעל השדה ולא חל עליו חיוב דלא תלקט. אבל הכא אם מפקיר נכסיו עתה מ"מ כיון דבשעת קצירה לא היה הפקר ובעידן חיובא דמתנות עניים היה בעל השדה קיימא האזהרה דלא תלקט:
+[אות מג] **בתוי"ט ד"ה ר' אליעזר. או אף בעל השדה עצמו.** לענ"ד תמוה דאיך שייך לומר בזה מגו דאי בעי מפקיר לנכסיה ולא הוי בעל השדה הא מ"מ בשעת שקצר היה בעל השדה ונאסר לו ליטול ומה בכך שהפקיר עתה הא כבר מוזהר בלא תלקט והשקלא וטריא דתוי"ט לקמן (פ"ה מ"ה) בפי' הסוגיא דמפקיר כרמו והשכים ובצרו דמקרי בעל השדה י"ל דדוקא בבצרו לזכות גם בשדה. זה תמוה דאף אם נימא כן דבאינו חוזר משדה לא מקרי בעל השדה היינו בהפקיר השדה קודם קצירה דבעידן קצירה לא היה בעל השדה ולא חל עליו חיוב דלא תלקט. אבל הכא אם מפקיר נכסיו עתה מ"מ כיון דבשעת קצירה לא היה הפקר ובעידן חיובא דמתנות עניים היה בעל השדה קיימא האזהרה דלא תלקט:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 4:9:2
@@ -50534,7 +50534,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/4:9:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/4:9:2)
 
 
-[אות מב] **בהר"ב ד"ה אלא אם כן הפקיר. אין קנין לעובד כוכבים.**בגיטין (ספ"ד) משני די"ל דיש קנין ומיירי בשדה ישראל ולקטינהו כותי. ואף דבלא"ה מפקרי וקיימי. נהי דמפקרי אדעתא דישראל אדעתא דכותי מי מפקרי. ונתקשיתי הא מ"מ כיון שנעשה לקט נעשה הפקר ופקע ממנה חיוב מעשר. והכותי שנטלו גזל את העניים. אבל מאיזה טעם יפקע מזה כח ההפקר ויחול עליו חיוב המעשר וראיתי במ"ל (פ"ב מהלכות תרומות) ה"ט דהוכיח מזה דפאה לא מפטרא משעה שהניח פאה אלא משעה שזכו בו העניים. ואם לקחה עשיר חייב במעשר כמו בלקחה כותי. וכתב עלה וכ"ת תקשה משבולת של לקט שנתערבה בגדיש דצריך להביא ב' שבלים וכו' כי היכי דלא לפרוש מחיוב על הפטור והא לא נפטרה עד אחר שבא ליד העני. ואף השבולת לקט חייב במעשר. ל"ק דשאני לקט מפאה דתליא בדעתו של בעה"ב עכ"ל. ותמהני הא לפי הראיה שלו לענין פאה מסוגיא הנ"ל מזה עצמו מוכח דגם לקט לא מפטר עד שזכו בו עניים הא במשנתינו נקט גם לקט דחייב במעשרות אא"כ הפקיר וקושייתו מב' שבלי' במחכתה"ג לענ"ד לק"מ דגבי שבולת דהבעה"ב אינו רוצה להחזיק בלקט בגזילה אלא שנתערבה בגדיש ומקודם שמזכה להעני בכל הגדיש א"י לקרוא שם על השבולת ההוא. דהא של עניים הוא ואינו שלו ולאחר שמזכה להעני בגדיש או שהבעה"ב זוכה בשביל העני. או שעשו שאינו זוכה כזוכה. ממילא כיון דזכה בו העני מפטר ממעשר. ואך ביסוד דינא דהמל"מ דלא מפטר עד שיזכה בו העני אינו מובן. דהא טעמא דפאה ולקט דפטור ממעשר דילפינן מקרא דובא הלוי וכו' יצאו אלו דיש לו חלק ונחלה עמך דאם הלוי עני יש לו חלק בהם וכמש"ל (פ"א מ"ו). א"כ מיד שנעשו פאה ולקט שייך טעם זה ומפטרו. ועתה זכני ה' לספר ריטב"א גיטין. ומצאתי שעמד בזה והעלה דמיירי במקום דליכא עניים. ואינו ראוי לבוא לשם עניים מש"ה אין לו דין הפקר דהא א"א למזכי בהו עי"ש. ובסוגיא הנ"ל קשה לי אמאי לא מוקי בפשוטו שמביא שליש ביד ישראל והכותי קנהו אח"כ וקצר והניח פאה ולקט. דבכה"ג אף למ"ד אין קנין מחייב במעשר כדקתני להדיא בברייתא שהובא שם. וכ"כ התוס' (גיטין כ"ג ע"ב) עלה דמתני' (ספ"ב דתרומות) עי"ש וצ"ע:
+[אות מב] **בהר"ב ד"ה אלא אם כן הפקיר. אין קנין לעובד כוכבים.** בגיטין (ספ"ד) משני די"ל דיש קנין ומיירי בשדה ישראל ולקטינהו כותי. ואף דבלא"ה מפקרי וקיימי. נהי דמפקרי אדעתא דישראל אדעתא דכותי מי מפקרי. ונתקשיתי הא מ"מ כיון שנעשה לקט נעשה הפקר ופקע ממנה חיוב מעשר. והכותי שנטלו גזל את העניים. אבל מאיזה טעם יפקע מזה כח ההפקר ויחול עליו חיוב המעשר וראיתי במ"ל (פ"ב מהלכות תרומות) ה"ט דהוכיח מזה דפאה לא מפטרא משעה שהניח פאה אלא משעה שזכו בו העניים. ואם לקחה עשיר חייב במעשר כמו בלקחה כותי. וכתב עלה וכ"ת תקשה משבולת של לקט שנתערבה בגדיש דצריך להביא ב' שבלים וכו' כי היכי דלא לפרוש מחיוב על הפטור והא לא נפטרה עד אחר שבא ליד העני. ואף השבולת לקט חייב במעשר. ל"ק דשאני לקט מפאה דתליא בדעתו של בעה"ב עכ"ל. ותמהני הא לפי הראיה שלו לענין פאה מסוגיא הנ"ל מזה עצמו מוכח דגם לקט לא מפטר עד שזכו בו עניים הא במשנתינו נקט גם לקט דחייב במעשרות אא"כ הפקיר וקושייתו מב' שבלי' במחכתה"ג לענ"ד לק"מ דגבי שבולת דהבעה"ב אינו רוצה להחזיק בלקט בגזילה אלא שנתערבה בגדיש ומקודם שמזכה להעני בכל הגדיש א"י לקרוא שם על השבולת ההוא. דהא של עניים הוא ואינו שלו ולאחר שמזכה להעני בגדיש או שהבעה"ב זוכה בשביל העני. או שעשו שאינו זוכה כזוכה. ממילא כיון דזכה בו העני מפטר ממעשר. ואך ביסוד דינא דהמל"מ דלא מפטר עד שיזכה בו העני אינו מובן. דהא טעמא דפאה ולקט דפטור ממעשר דילפינן מקרא דובא הלוי וכו' יצאו אלו דיש לו חלק ונחלה עמך דאם הלוי עני יש לו חלק בהם וכמש"ל (פ"א מ"ו). א"כ מיד שנעשו פאה ולקט שייך טעם זה ומפטרו. ועתה זכני ה' לספר ריטב"א גיטין. ומצאתי שעמד בזה והעלה דמיירי במקום דליכא עניים. ואינו ראוי לבוא לשם עניים מש"ה אין לו דין הפקר דהא א"א למזכי בהו עי"ש. ובסוגיא הנ"ל קשה לי אמאי לא מוקי בפשוטו שמביא שליש ביד ישראל והכותי קנהו אח"כ וקצר והניח פאה ולקט. דבכה"ג אף למ"ד אין קנין מחייב במעשר כדקתני להדיא בברייתא שהובא שם. וכ"כ התוס' (גיטין כ"ג ע"ב) עלה דמתני' (ספ"ב דתרומות) עי"ש וצ"ע:
 
 
 
@@ -50545,7 +50545,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/4:11:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/4:11:1)
 
 
-[אות מד] **רמ"א הכל לעניים.**במרדכי חולין הקשה דניזיל בתר רובא ונימא דכל דפריש מרובא פריש שהוא מהקמה של בעה"ב והא ברובא דאיתא קמן ר"מ מודה. ותירץ רבינו ברוך דה"ט דגלי קרא עני ורש הצדיקו צדק משלך ותן לו ומה שתירץ שם עוד כבר תמהו בזה המל"מ (פ"א הי"ד) מהלכות טומאת משכב ומושב. ובטורי אבן בר"ה באבני מלואים בדף י"ד ד"ה ונהג ב' עשורים עי"ש:
+[אות מד] **רמ"א הכל לעניים.** במרדכי חולין הקשה דניזיל בתר רובא ונימא דכל דפריש מרובא פריש שהוא מהקמה של בעה"ב והא ברובא דאיתא קמן ר"מ מודה. ותירץ רבינו ברוך דה"ט דגלי קרא עני ורש הצדיקו צדק משלך ותן לו ומה שתירץ שם עוד כבר תמהו בזה המל"מ (פ"א הי"ד) מהלכות טומאת משכב ומושב. ובטורי אבן בר"ה באבני מלואים בדף י"ד ד"ה ונהג ב' עשורים עי"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 4:11:2
@@ -50553,7 +50553,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/4:11:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/4:11:2)
 
 
-[אות מה] **בתוי"ט ד"ה שספק לקט לקט. דאע"ג דס"ל נמי שספק לקט לקט.**וכ"כ התוס' חולין (דף קל"ד) דפרכת הש"ס על מתני' דשם דגר שנתגייר אם ספק פטור ממתני' דהכא. דגם מדרבנן פריך דס"ל ג"כ דספק לקט לקט אלא דס"ל דהתחתונים כיון דנוטין להשחיר בודאי מישן הוא ע"ש. ודלא כפירש"י שם דהפרכא בדרך סתם מתני' ר"מ. ולשטת רש"י קשה דאמאי פרכינן בדרך סתם מתני' ר"מ ולא פרכינן יותר סתמא אסתמא דמתניתין דפאה (פ"ז מ"ד) אם ספק לעניים. ונראה בפשוטו בכוונת תוס' הנ"ל דמפשט פשיטא להו כן דרבנן ס"ל ג"כ ספק לקט לקט מדס"ל העליונים לעניים והא פשיטא דעליונים אפשר דמן הקמה הביאו מחדש. ולרש"י הנ"ל באמת קשה טובא למה עליונים לעניים. והנה דברי הכ"מ שהביא התי"ט בדבור זה בטעמא דהרמב"ם דפסק כר"מ דהכי משמע מסוגיא דפ' הזרוע. בהכרח צ"ל דהרמב"ם לא יסבור כהתוס' וגם פרש"י דחיקא ליה דהפרכא יהיה מסתם מתני' ר"מ אע"כ דהלכה כר"מ ופרכינן מכח ההלכה. ובאמת אם ננקוט דלא כהתוס' הו"ל להכ"מ לומר ביותר דטעמא דפסק כר"מ משום דהוי מחלוקת ואח"כ סתם מכח סתמא דפרק ז' (מ"ד). ומכל מקום סידור דברי התוי"ט צ"ע דבתחילה נקט בפשיטות גמור דגם רבנן ס"ל ספק לקט לקט אלא דס"ל דהתחתונים הם ודאי מהקמה ולא נקט כלל פי' אחר לרבנן. ותיכף ומיד הביא לדברי הכ"מ בראיה מפרק הזרוע דזהו רק אם נימא דרבנן ור"מ פליגי בדין ספק לקט:
+[אות מה] **בתוי"ט ד"ה שספק לקט לקט. דאע"ג דס"ל נמי שספק לקט לקט.** וכ"כ התוס' חולין (דף קל"ד) דפרכת הש"ס על מתני' דשם דגר שנתגייר אם ספק פטור ממתני' דהכא. דגם מדרבנן פריך דס"ל ג"כ דספק לקט לקט אלא דס"ל דהתחתונים כיון דנוטין להשחיר בודאי מישן הוא ע"ש. ודלא כפירש"י שם דהפרכא בדרך סתם מתני' ר"מ. ולשטת רש"י קשה דאמאי פרכינן בדרך סתם מתני' ר"מ ולא פרכינן יותר סתמא אסתמא דמתניתין דפאה (פ"ז מ"ד) אם ספק לעניים. ונראה בפשוטו בכוונת תוס' הנ"ל דמפשט פשיטא להו כן דרבנן ס"ל ג"כ ספק לקט לקט מדס"ל העליונים לעניים והא פשיטא דעליונים אפשר דמן הקמה הביאו מחדש. ולרש"י הנ"ל באמת קשה טובא למה עליונים לעניים. והנה דברי הכ"מ שהביא התי"ט בדבור זה בטעמא דהרמב"ם דפסק כר"מ דהכי משמע מסוגיא דפ' הזרוע. בהכרח צ"ל דהרמב"ם לא יסבור כהתוס' וגם פרש"י דחיקא ליה דהפרכא יהיה מסתם מתני' ר"מ אע"כ דהלכה כר"מ ופרכינן מכח ההלכה. ובאמת אם ננקוט דלא כהתוס' הו"ל להכ"מ לומר ביותר דטעמא דפסק כר"מ משום דהוי מחלוקת ואח"כ סתם מכח סתמא דפרק ז' (מ"ד). ומכל מקום סידור דברי התוי"ט צ"ע דבתחילה נקט בפשיטות גמור דגם רבנן ס"ל ספק לקט לקט אלא דס"ל דהתחתונים הם ודאי מהקמה ולא נקט כלל פי' אחר לרבנן. ותיכף ומיד הביא לדברי הכ"מ בראיה מפרק הזרוע דזהו רק אם נימא דרבנן ור"מ פליגי בדין ספק לקט:
 
 
 
@@ -50567,7 +50567,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:1:1)
 
 
-[אות מו] **בר"ב ד"ה כל הנוגעות. ואפילו הגדיש חטים.**איתא בירו' אפילו שוגג ואפילו גדשו אחרים חוץ מדעתו ואפילו קרא לעניים ולא באו:
+[אות מו] **בר"ב ד"ה כל הנוגעות. ואפילו הגדיש חטים.** איתא בירו' אפילו שוגג ואפילו גדשו אחרים חוץ מדעתו ואפילו קרא לעניים ולא באו:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 5:1:2
@@ -50575,7 +50575,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:1:2)
 
 
-[אות מז] **בתוי"ט ד"ה הרי הוא. פטורים מן המעשרות.**ואף דהפקר לעניים חייב במעשרות כדאיתא בפרקין דלעיל (מ"ט) היינו התם לא חלה כלל ההפקר ואם העני נטלו צריך להחזיר דהפקר לעניים לחוד לא מהני אף לעניים וממילא חייב במעשר דלא אמעט מקרא דובא הלוי. וכמש"ל (בפ"א מ"ו) בשם הר"ש משא"כ הכא דע"י הפקר ב"ד נתקיים ההפקר לעניים. ואם זוכים בו העניים הוא שלהם דהב"ד נתנו להם מקרי יש ללוי חלק עמך ודו"ק:
+[אות מז] **בתוי"ט ד"ה הרי הוא. פטורים מן המעשרות.** ואף דהפקר לעניים חייב במעשרות כדאיתא בפרקין דלעיל (מ"ט) היינו התם לא חלה כלל ההפקר ואם העני נטלו צריך להחזיר דהפקר לעניים לחוד לא מהני אף לעניים וממילא חייב במעשר דלא אמעט מקרא דובא הלוי. וכמש"ל (בפ"א מ"ו) בשם הר"ש משא"כ הכא דע"י הפקר ב"ד נתקיים ההפקר לעניים. ואם זוכים בו העניים הוא שלהם דהב"ד נתנו להם מקרי יש ללוי חלק עמך ודו"ק:
 
 
 
@@ -50586,7 +50586,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:2:1)
 
 
-[אות מח] **של בעה"ב.**בירושל' שני שבלים והפנימית נקצרת עם הקמה ואין החיצונה יכולה להקצר עם הקמה הפנימית נצלת ומצלת:
+[אות מח] **של בעה"ב.** בירושל' שני שבלים והפנימית נקצרת עם הקמה ואין החיצונה יכולה להקצר עם הקמה הפנימית נצלת ומצלת:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 5:2:2
@@ -50594,7 +50594,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:2:2)
 
 
-[אות מט] **בר"ב ד"ה מעשר שבולת. הר"ז השלישית מעשר על הראשונה.**וכשבא אח"כ לתקן הגדיש א"י להפריש מיניה ובי' דשמא שבולת של לקט מעורב בו ומפריש מפטור על החיוב או איפכא. אלא צריך לבקש לו פרנסה ממק"א לעשר על הגדיש חוץ מעל שבולת אחת ואח"כ עומד ומתנה אם שבולת הלקט בגדיש הרי טוב ואם לאו אותה שבולת שלא עישר עליו ממק"א מעשרותיו יהיו קבועים באלו שני שבולות. והא דאינו עושה כן מיד בלי שום ריבוי תנאים. ויפריש ממק"א חוץ מעל שבולת אחת דבשעת הקציר אין כ"כ פרנסתו מזומנת לו ממק"א וגם היה צריך להביא לכאן לעשר מן המוקף. הר"ש:
+[אות מט] **בר"ב ד"ה מעשר שבולת. הר"ז השלישית מעשר על הראשונה.** וכשבא אח"כ לתקן הגדיש א"י להפריש מיניה ובי' דשמא שבולת של לקט מעורב בו ומפריש מפטור על החיוב או איפכא. אלא צריך לבקש לו פרנסה ממק"א לעשר על הגדיש חוץ מעל שבולת אחת ואח"כ עומד ומתנה אם שבולת הלקט בגדיש הרי טוב ואם לאו אותה שבולת שלא עישר עליו ממק"א מעשרותיו יהיו קבועים באלו שני שבולות. והא דאינו עושה כן מיד בלי שום ריבוי תנאים. ויפריש ממק"א חוץ מעל שבולת אחת דבשעת הקציר אין כ"כ פרנסתו מזומנת לו ממק"א וגם היה צריך להביא לכאן לעשר מן המוקף. הר"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 5:2:3
@@ -50602,7 +50602,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:2:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:2:3)
 
 
-[אות נ] **שם בר"ב ד"ה אמר ר"א. דמתנה ע"מ להחזיר.**ויש לעיין דמה צורך לזה שמזכה העני בכל הגדיש בדרך מתנה ע"מ להחזיר הא אפשר לתקן בפשוטו שיגביה העני כל הגדיש לקנות בזה השבולת לקט שבתוכו כל היכא דאיתא וצ"ע:
+[אות נ] **שם בר"ב ד"ה אמר ר"א. דמתנה ע"מ להחזיר.** ויש לעיין דמה צורך לזה שמזכה העני בכל הגדיש בדרך מתנה ע"מ להחזיר הא אפשר לתקן בפשוטו שיגביה העני כל הגדיש לקנות בזה השבולת לקט שבתוכו כל היכא דאיתא וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 5:2:4
@@ -50610,7 +50610,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:2:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:2:4)
 
 
-[אות נא] **בתוי"ט ד"ה אלא מזכה. לפי שעשו שאינו זוכה כזוכה.**קשה לי לפ"ז סוגיא דגיטין (דף למ"ד ע"א) דלא מוקי כעולא דיחידאי הוא והא רבנן דמתני' נמי סברי כר"י ולא הוי יחידאי וצ"ע:
+[אות נא] **בתוי"ט ד"ה אלא מזכה. לפי שעשו שאינו זוכה כזוכה.** קשה לי לפ"ז סוגיא דגיטין (דף למ"ד ע"א) דלא מוקי כעולא דיחידאי הוא והא רבנן דמתני' נמי סברי כר"י ולא הוי יחידאי וצ"ע:
 
 
 
@@ -50621,7 +50621,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:3:1)
 
 
-[אות נב] **בר"ב ד"ה אין מגלגלין. והלכה כחכמים.**והרמב"ם בחיבורו לא הביא כלל דין זה. וכבר תמה בזה הפר"ח בס' מ"ח בחדושיו להרמב"ם:
+[אות נב] **בר"ב ד"ה אין מגלגלין. והלכה כחכמים.** והרמב"ם בחיבורו לא הביא כלל דין זה. וכבר תמה בזה הפר"ח בס' מ"ח בחדושיו להרמב"ם:
 
 
 
@@ -50632,7 +50632,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:4:1)
 
 
-[אות נג] **בר"ב ד"ה עני היה. ופטור מלשלם.**והרמב"ם בפי' כתב וז"ל וא"ח לשלם כשיחזור לביתו אלא במידת חסידות עכ"ל וכן דקדק בחבורו (פ"ט הט"ו מהמ"ע) שכתב ולכשיגיע לביתו אינו חייב לשלם. דמשמע דחיובא הוא דליכא. אבל מד"ח איכא. ותמיה לי טובא הא להדיא איתא ר"פ הזרוע אמתני' דהכא דהא דאמרו חכמים עני היה באותה שעה. אבל עשיר לא היינו דעשיר משום מד"ח אבל מדינא גם עשיר פטור דמזיק מתנות כהונה פטור. הרי דהך ס' דעני היה באותה שעה מהני לפוטרו גם ממד"ח וצ"ע:
+[אות נג] **בר"ב ד"ה עני היה. ופטור מלשלם.** והרמב"ם בפי' כתב וז"ל וא"ח לשלם כשיחזור לביתו אלא במידת חסידות עכ"ל וכן דקדק בחבורו (פ"ט הט"ו מהמ"ע) שכתב ולכשיגיע לביתו אינו חייב לשלם. דמשמע דחיובא הוא דליכא. אבל מד"ח איכא. ותמיה לי טובא הא להדיא איתא ר"פ הזרוע אמתני' דהכא דהא דאמרו חכמים עני היה באותה שעה. אבל עשיר לא היינו דעשיר משום מד"ח אבל מדינא גם עשיר פטור דמזיק מתנות כהונה פטור. הרי דהך ס' דעני היה באותה שעה מהני לפוטרו גם ממד"ח וצ"ע:
 
 
 
@@ -50643,7 +50643,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:5:1)
 
 
-[אות נד] **בתוי"ט ד"ה שקבלו. ולכך הרמב"ם.**אין זה ראיה כ"כ די"ל דטעמא דהרמב"ם דס"ל דסוגיא דגיטין דאזלא למ"ד תופס לבע"ח במקום שחב לאחרים קנה אבל לדידן דקי"ל דל"ק וזהו טעמא דרבנן דהכא. א"כ גם לרבנן אייתר קרא דלא תלקט. ואתי' להזהיר העני על שלו. ואף דבתוס' (פ"א דגיטין) כתבו דהך גופא למדו מהך קרא דלא תלקט דתופס לבע"ח במקום שחלא"ח דל"ק. מ"מ אפשר דהרמב"ם לא ס"ל כן. אולם כדברי התי"ט מפורש להדיא בתוס' ב"מ (דף י"ב ע"א) ד"ה ואבוה. וז"ל כדדרשינן ל"ת להזהיר עני על שלו ולרבנן נמי או נפקא להו מקרא אחרינא או תרתי שמע מינה עכ"ל. ומ"מ דברי התוס' רק לר"ח דס"ל דגם במציאה דהוי חד מגו ל"ק חבירו שפיר י"ל דההיא דתופס לבע"ח ל"ק ילפינן מקרא דלא תלקט לעני בשביל עני. אבל לדידן דקי"ל דעני לעני זכה לו כמ"ש הר"ב והרמב"ם (פ"ב מהלכות מ"ע) ממילא אין טעמא דרבנן מקרא דלא תלקט לעני בשביל עני דהא פשטא דקרא סתם משמע אף בבעה"ב עני וע"כ גם רבנן דרשי לא תלקט להזהיר העני על שלו. ודברי הרמב"ם בפשוטו ניחא. ומה"ט כתבתי בחידושי לגיטין דמ"ש תוס' שם (דף י"ב ע"א) ד"ה דלמא. דיחוי בעלמא הוא דר"פ אית ליה תופס לבע"ח ל"ק. די"ל דמ"מ ר"פ ס"ל לקושטא דמלתא בטעמא דרבנן משום לא תלקט בשביל עני דמה דאמר דלמא ע"כ לא קאמר ר"א אלא דאיכא מיגו דס"ל דסברת מגו הוא לכ"ע ובאמת במציאה או בתופס לבע"ח והוא עצמו ג"כ בע"ח כיון דאיכא מגו קנה. וטעמא דרבנן רק משום ל"ת בשביל עני. וכיון דבאמת טעמא משום ל"ת בשביל עני ממילא לא נלמד מדבריהם דתופס לבע"ח לא קני:
+[אות נד] **בתוי"ט ד"ה שקבלו. ולכך הרמב"ם.** אין זה ראיה כ"כ די"ל דטעמא דהרמב"ם דס"ל דסוגיא דגיטין דאזלא למ"ד תופס לבע"ח במקום שחב לאחרים קנה אבל לדידן דקי"ל דל"ק וזהו טעמא דרבנן דהכא. א"כ גם לרבנן אייתר קרא דלא תלקט. ואתי' להזהיר העני על שלו. ואף דבתוס' (פ"א דגיטין) כתבו דהך גופא למדו מהך קרא דלא תלקט דתופס לבע"ח במקום שחלא"ח דל"ק. מ"מ אפשר דהרמב"ם לא ס"ל כן. אולם כדברי התי"ט מפורש להדיא בתוס' ב"מ (דף י"ב ע"א) ד"ה ואבוה. וז"ל כדדרשינן ל"ת להזהיר עני על שלו ולרבנן נמי או נפקא להו מקרא אחרינא או תרתי שמע מינה עכ"ל. ומ"מ דברי התוס' רק לר"ח דס"ל דגם במציאה דהוי חד מגו ל"ק חבירו שפיר י"ל דההיא דתופס לבע"ח ל"ק ילפינן מקרא דלא תלקט לעני בשביל עני. אבל לדידן דקי"ל דעני לעני זכה לו כמ"ש הר"ב והרמב"ם (פ"ב מהלכות מ"ע) ממילא אין טעמא דרבנן מקרא דלא תלקט לעני בשביל עני דהא פשטא דקרא סתם משמע אף בבעה"ב עני וע"כ גם רבנן דרשי לא תלקט להזהיר העני על שלו. ודברי הרמב"ם בפשוטו ניחא. ומה"ט כתבתי בחידושי לגיטין דמ"ש תוס' שם (דף י"ב ע"א) ד"ה דלמא. דיחוי בעלמא הוא דר"פ אית ליה תופס לבע"ח ל"ק. די"ל דמ"מ ר"פ ס"ל לקושטא דמלתא בטעמא דרבנן משום לא תלקט בשביל עני דמה דאמר דלמא ע"כ לא קאמר ר"א אלא דאיכא מיגו דס"ל דסברת מגו הוא לכ"ע ובאמת במציאה או בתופס לבע"ח והוא עצמו ג"כ בע"ח כיון דאיכא מגו קנה. וטעמא דרבנן רק משום ל"ת בשביל עני. וכיון דבאמת טעמא משום ל"ת בשביל עני ממילא לא נלמד מדבריהם דתופס לבע"ח לא קני:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 5:5:2
@@ -50651,7 +50651,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:5:2)
 
 
-[אות נה] **בא"ד והכי דייק לישניה שכתב דהדר איהו ולקט ביה בפאה.**נראה דהבין התי"ט דלשון בפאה קאי אלמעלה דהדר וזכי רק בפאה. אבל באמת לשון רש"י דהדר איהו וזכי ביה בלקט ופאה כתיב תעזוב יתירא. ופשוט דבלקט ופאה קאי אלמטה דבהם כתיב תעזוב:
+[אות נה] **בא"ד והכי דייק לישניה שכתב דהדר איהו ולקט ביה בפאה.** נראה דהבין התי"ט דלשון בפאה קאי אלמעלה דהדר וזכי רק בפאה. אבל באמת לשון רש"י דהדר איהו וזכי ביה בלקט ופאה כתיב תעזוב יתירא. ופשוט דבלקט ופאה קאי אלמטה דבהם כתיב תעזוב:
 
 
 
@@ -50662,7 +50662,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:6:1)
 
 
-[אות נו] **בר"ב ד"ה המוכר שדהו. שניהם אסורים.**הפר"ח בס' מ"ח כתב ומסתברא דמעשר עני המוכר מותר בו דאין חיובו אלא אחר הקציר. ולענ"ד לא משמע כן מלשון הרמב"ם (פ"ז הט"ז מהמ"ע). שכתב המוכר שדהו קרקע ופירות והעני הר"ז מותר בלקט וכו'. ומעשר עני שלו עכ"ל. מדכייל מ"ע בהדי אינך משמע דשוו להדדי. דדוקא במוכר גם הקרקע אבל מכר פירות לחוד לא:
+[אות נו] **בר"ב ד"ה המוכר שדהו. שניהם אסורים.** הפר"ח בס' מ"ח כתב ומסתברא דמעשר עני המוכר מותר בו דאין חיובו אלא אחר הקציר. ולענ"ד לא משמע כן מלשון הרמב"ם (פ"ז הט"ז מהמ"ע). שכתב המוכר שדהו קרקע ופירות והעני הר"ז מותר בלקט וכו'. ומעשר עני שלו עכ"ל. מדכייל מ"ע בהדי אינך משמע דשוו להדדי. דדוקא במוכר גם הקרקע אבל מכר פירות לחוד לא:
 
 
 
@@ -50673,7 +50673,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/5:7:1)
 
 
-[אות נז] . **בר"ב ד"ה ולא שכחו. דקאי גביה.**ואף אם שכחו אח"כ לא הוי שכחה כיון דבשעה ששכחוהו פועלים היה מתחיל שם השכחה עדיין היה זכור לבעה"ב באותו שעה זכתה לו שדהו ובעי שיהיה שכחת בעה"ב קודם שכחת פועלים. דבשעה שהתחיל לחול עליו שם שכחה לא זכתה לו שדהו. כך מבואר בסוגיא (דפ"ק דב"מ) ומה שסיים הרע"ב דאם בעה"ב בעיר הוי שכחה אע"ג דלא שכחו בעה"ב. משמע דשכחת פועלים הוי שכחה. אבל ל' הסוגיא לא משמע כן דאמרינן שם אבל בעיר אפילו זכור ולבסוף שכוח הוי שכחה. משמע דבעינן עכ"פ סוף שכוח להבעה"ב. וכ"כ להדיא בשיטה מקובצת שם בשם הר"ן ומהר"י אבוהב ושארי פוסקים כולם וכן ברמב"ם העתיק לישנא דהש"ס הנ"ל. ודלא כהפר"ח בסמ"ח שכתב בפשיטות דבעיר אפילו לא שכחו בעה"ב לבסוף הוי שכחה. והא דנקט בסוגיא ולבסוף שכוח לרבותא דבשדה אפילו זה לא מהני. ואשתמיטתיה כל הפוסקים הנ"ל:
+[אות נז] . **בר"ב ד"ה ולא שכחו. דקאי גביה.** ואף אם שכחו אח"כ לא הוי שכחה כיון דבשעה ששכחוהו פועלים היה מתחיל שם השכחה עדיין היה זכור לבעה"ב באותו שעה זכתה לו שדהו ובעי שיהיה שכחת בעה"ב קודם שכחת פועלים. דבשעה שהתחיל לחול עליו שם שכחה לא זכתה לו שדהו. כך מבואר בסוגיא (דפ"ק דב"מ) ומה שסיים הרע"ב דאם בעה"ב בעיר הוי שכחה אע"ג דלא שכחו בעה"ב. משמע דשכחת פועלים הוי שכחה. אבל ל' הסוגיא לא משמע כן דאמרינן שם אבל בעיר אפילו זכור ולבסוף שכוח הוי שכחה. משמע דבעינן עכ"פ סוף שכוח להבעה"ב. וכ"כ להדיא בשיטה מקובצת שם בשם הר"ן ומהר"י אבוהב ושארי פוסקים כולם וכן ברמב"ם העתיק לישנא דהש"ס הנ"ל. ודלא כהפר"ח בסמ"ח שכתב בפשיטות דבעיר אפילו לא שכחו בעה"ב לבסוף הוי שכחה. והא דנקט בסוגיא ולבסוף שכוח לרבותא דבשדה אפילו זה לא מהני. ואשתמיטתיה כל הפוסקים הנ"ל:
 
 
 
@@ -50687,7 +50687,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:1:1)
 
 
-[אות נח] **ב"ש אומרים אינו שכחה.**וה"ה אם שכח עומרים ובהם ד' קבין דזהו נלמד בק"ו דר"ג בפרקין (מ"ו) והכא ל"ש תשובת חכמים דלשם דהא עיקר טעמא דב"ש דאפשר לחלק לעומרים. (משנה למלך):
+[אות נח] **ב"ש אומרים אינו שכחה.** וה"ה אם שכח עומרים ובהם ד' קבין דזהו נלמד בק"ו דר"ג בפרקין (מ"ו) והכא ל"ש תשובת חכמים דלשם דהא עיקר טעמא דב"ש דאפשר לחלק לעומרים. (משנה למלך):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 6:1:2
@@ -50695,7 +50695,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:1:2)
 
 
-[אות נט] **בתוי"ט ד"ה ואחד. וב"ה לית להו רואין.**מזה משמע דה"ה אפילו אם הוא יותר מד' קבין הוי שכחה (מדכתב) כיון דלית להו רואין. אולם הרמב"ם (בפ"ה הי"ז מהמ"ע) כתב דביתר מד' קבין לא הוי שכחה. וכבר תמה המ"ל בזה. והרע"ב (פ"ד מ"ג דעדיות) כתב ג"כ כהרמב"ם:
+[אות נט] **בתוי"ט ד"ה ואחד. וב"ה לית להו רואין.** מזה משמע דה"ה אפילו אם הוא יותר מד' קבין הוי שכחה (מדכתב) כיון דלית להו רואין. אולם הרמב"ם (בפ"ה הי"ז מהמ"ע) כתב דביתר מד' קבין לא הוי שכחה. וכבר תמה המ"ל בזה. והרע"ב (פ"ד מ"ג דעדיות) כתב ג"כ כהרמב"ם:
 
 
 
@@ -50706,7 +50706,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:2:1)
 
 
-[אות ס] **ב"ש אומרים אינו שכחה.**בר"ש הביא קושיית הירושלמי והתנן העומר שהוא סמוך לגפה שהוא חומר לעניים. ותני להו במקולי ב"ש בעדיות. וכתב הר"ש לא מצאנוה בעדיות ופלוגתא בעומר של ד' קבין שנויה שם עכ"ל. ותמהני הלא לפנינו שנויה היא בעדיות (פ"ד מ"ד) ואולם קשה אירושלמי אמאי לא פריך נמי מעומר של ד' קבין שהיא בעדיות במשנה הקודם למשנה דגפה. וביותר קשה דתחלה פריך הירושלמי ממשנה דהפקר לעניים ואח"כ ממשנה דגפה והשמיט בבא האמצעי דא' של ד' קבין למפרך ממנה וצ"ע:
+[אות ס] **ב"ש אומרים אינו שכחה.** בר"ש הביא קושיית הירושלמי והתנן העומר שהוא סמוך לגפה שהוא חומר לעניים. ותני להו במקולי ב"ש בעדיות. וכתב הר"ש לא מצאנוה בעדיות ופלוגתא בעומר של ד' קבין שנויה שם עכ"ל. ותמהני הלא לפנינו שנויה היא בעדיות (פ"ד מ"ד) ואולם קשה אירושלמי אמאי לא פריך נמי מעומר של ד' קבין שהיא בעדיות במשנה הקודם למשנה דגפה. וביותר קשה דתחלה פריך הירושלמי ממשנה דהפקר לעניים ואח"כ ממשנה דגפה והשמיט בבא האמצעי דא' של ד' קבין למפרך ממנה וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 6:2:2
@@ -50714,7 +50714,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:2:2)
 
 
-[אות סא] **בתוי"ט ד"ה וב"ה. וטעמא איכא למימר.**והמל"מ כתב הטעם דכשנתנו אצל דבר המסויים הוי כחוזר מדעתו הראשונה וכאילו לא נטלו להוליכו לעיר אלא להניחו במקום אחר ידוע. מש"ה אם שכחו אח"כ הוי שכחה. אבל כל שלא הניחו במקום ידוע עדיין כונתו הראשונה במקומה עומדת. אלא דלפי שעה הניחו במקום אחר דאי לא לאיזה תכלית נטלה ממקום זה והניחה במקום אחר. מש"ה לא הוי שכחה:
+[אות סא] **בתוי"ט ד"ה וב"ה. וטעמא איכא למימר.** והמל"מ כתב הטעם דכשנתנו אצל דבר המסויים הוי כחוזר מדעתו הראשונה וכאילו לא נטלו להוליכו לעיר אלא להניחו במקום אחר ידוע. מש"ה אם שכחו אח"כ הוי שכחה. אבל כל שלא הניחו במקום ידוע עדיין כונתו הראשונה במקומה עומדת. אלא דלפי שעה הניחו במקום אחר דאי לא לאיזה תכלית נטלה ממקום זה והניחה במקום אחר. מש"ה לא הוי שכחה:
 
 
 
@@ -50725,7 +50725,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:5:1)
 
 
-[אות סב] **ושלשה אינן שכחה.**ואף אם אחד מהם יותר מד' קבין. דס"ל להרמב"ם והרע"ב דלא הוי שכחה כמ"ש לעיל. וא"כ העומר הזה אף אם היה לבדו אינו שכחה מ"מ מצטרף עם הב' עומרים אחרים לדונם בכלל שלשה כדאמרינן (פ"ד דב"ב) גבי עומר שיש בו סאתים דאינו שכחה דמ"מ שנים והוא אינו שכחה. (מל"מ):
+[אות סב] **ושלשה אינן שכחה.** ואף אם אחד מהם יותר מד' קבין. דס"ל להרמב"ם והרע"ב דלא הוי שכחה כמ"ש לעיל. וא"כ העומר הזה אף אם היה לבדו אינו שכחה מ"מ מצטרף עם הב' עומרים אחרים לדונם בכלל שלשה כדאמרינן (פ"ד דב"ב) גבי עומר שיש בו סאתים דאינו שכחה דמ"מ שנים והוא אינו שכחה. (מל"מ):
 
 
 
@@ -50736,7 +50736,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:6:1)
 
 
-[אות סג] **בר"ב ד"ה העומר. דכתיב לא תשוב לקחתו.**ובירושלמי איתא עוד טעם דסאתים הוי גדיש וכתיב ושכחת עומר ולא גדיש. וכתב הרא"ש דלישנא דמתני' הכי משמע. מדקתני לא א"א בעומר א' שהוא כגדיש. וכן (בספ"ד דב"ב) עומר שיש בו סאתים תורת עומר עליו להשלים השורה דשנים והוא נידון לג' עומרים דאינם שכחה ותורת גדיש עליו. דאם הוא לבדו אינו שכחה משמע דמדין גדיש הוא דלא הוי שכחה:
+[אות סג] **בר"ב ד"ה העומר. דכתיב לא תשוב לקחתו.** ובירושלמי איתא עוד טעם דסאתים הוי גדיש וכתיב ושכחת עומר ולא גדיש. וכתב הרא"ש דלישנא דמתני' הכי משמע. מדקתני לא א"א בעומר א' שהוא כגדיש. וכן (בספ"ד דב"ב) עומר שיש בו סאתים תורת עומר עליו להשלים השורה דשנים והוא נידון לג' עומרים דאינם שכחה ותורת גדיש עליו. דאם הוא לבדו אינו שכחה משמע דמדין גדיש הוא דלא הוי שכחה:
 
 
 
@@ -50747,7 +50747,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:7:1)
 
 
-[אות סד] **בר"ב ד"ה ענוה. ענוה בוי"ו.**ע' בהרע"ב לעיל (פ"א מ"ב):
+[אות סד] **בר"ב ד"ה ענוה. ענוה בוי"ו.** ע' בהרע"ב לעיל (פ"א מ"ב):
 
 
 
@@ -50758,7 +50758,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:8:1)
 
 
-[אות סה] **הקמה מצלת.**ודוקא כ"ז שלא ניטלה הקמה בין שכחה לזכירה אבל אם ניטלה קודם שנזכר אינה מצלת הר"ש בשם תוספתא. אין קמת חבירו מציל עומר שלו ואין קמת שעורים מציל על עומר חטים עד שיהא העומר והקמה ממין אחד. רמב"ם והוא מירושלמי ותוספתא:
+[אות סה] **הקמה מצלת.** ודוקא כ"ז שלא ניטלה הקמה בין שכחה לזכירה אבל אם ניטלה קודם שנזכר אינה מצלת הר"ש בשם תוספתא. אין קמת חבירו מציל עומר שלו ואין קמת שעורים מציל על עומר חטים עד שיהא העומר והקמה ממין אחד. רמב"ם והוא מירושלמי ותוספתא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 6:8:2
@@ -50766,7 +50766,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:8:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:8:2)
 
 
-[אות סו] **בתוי"ט ד"ה העומר. שיפה כח העני בה.**וכתב הר"ש ומיהו יכולים ללמוד ק"ו מקמה דעומר יציל עומר והיינו דאמרינן בירושלמי. ואין קמה מצלת את הקמה והיינו ממה דלא נלמד ממה דקמה מציל קמה מכ"ש דעומר מציל קמה:
+[אות סו] **בתוי"ט ד"ה העומר. שיפה כח העני בה.** וכתב הר"ש ומיהו יכולים ללמוד ק"ו מקמה דעומר יציל עומר והיינו דאמרינן בירושלמי. ואין קמה מצלת את הקמה והיינו ממה דלא נלמד ממה דקמה מציל קמה מכ"ש דעומר מציל קמה:
 
 
 
@@ -50777,7 +50777,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:9:1)
 
 
-[אות סז] **בר"ב ד"ה עקורה. ודוקא בשכח שניהם.**היינו דשכח תחלה לאינה עקורה אבל בשכח תחלה לעקורה כיון דהיה הדין דאינה עקורה מצלת אותה וכששכח אח"כ גם האינה עקורה הוא גורם לשכחה על כולו. הוי כאילו היה האינה עקורה סאתים. הר"ש בשם הירושלמי:
+[אות סז] **בר"ב ד"ה עקורה. ודוקא בשכח שניהם.** היינו דשכח תחלה לאינה עקורה אבל בשכח תחלה לעקורה כיון דהיה הדין דאינה עקורה מצלת אותה וכששכח אח"כ גם האינה עקורה הוא גורם לשכחה על כולו. הוי כאילו היה האינה עקורה סאתים. הר"ש בשם הירושלמי:
 
 
 
@@ -50788,7 +50788,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:10:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:10:1)
 
 
-[אות סח] **בר"ב ד"ה לאלומה. לקצור.**והרמב"ם בפי' ובחבורו מפרש לאלומה. היינו אגודות קטנות ולא עשאן עמרים. ואגודי שום. היינו ג"כ שתלשן אגודות קטנות למכור בשוק ולא עשאן עמרים להעמיד מהן גורן:
+[אות סח] **בר"ב ד"ה לאלומה. לקצור.** והרמב"ם בפי' ובחבורו מפרש לאלומה. היינו אגודות קטנות ולא עשאן עמרים. ואגודי שום. היינו ג"כ שתלשן אגודות קטנות למכור בשוק ולא עשאן עמרים להעמיד מהן גורן:
 
 
 
@@ -50799,7 +50799,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:11:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/6:11:1)
 
 
-[אות סט] **בר"ב ד"ה ע"מ. ותנאו בטל.**קשה לי דמה צורך לזה. לו יהא דבעלמא תנאו קיים. הא תנאי שייך רק שעושה המעשה על תנאי שבאם לא יתקיים התנאי לא יתקיים המעשה. כמו מקדש ומגרש ומוכר ע"ת. אבל הכא עם מי מתנה. ומה שייך לתלות קצירה על תנאי. דאיך שייך לומר דאם לא יתקיים התנאי לא יהיה הקצירה קצירה וצ"ע. ובההיא דע"מ שלא תשמיטני שביעית י"ל דהתנאי אם תרצה להשמיטני יהיה המעות למפרע רק דרך פקדון. ובההיא דע"מ שאין לך עלי אונאה היינו ג"כ דאם ירצה הלוקח שיחזיר לו אונאתו ויהא המקח קיים התנה דלא יהא מקח למפרע ותבטל המקח. ובמציל מתוך הנהר דאם יש ב"ד יתנה בפני ב"ד. היינו רק הודעה שאינו רוצה להציל בשכר כפועל בטל דניחא ליה טפי בעבידתא ולהרויח הרבה וממילא מגיע לו שכרו משלם. ואני נבוך ביותר בע"מ שאין לך עלי אונאה לא היה כלל בדרך תנאי רק שאינו רוצה למכרו רק בזכות זה שלא יהיה עליו אונאה ומשקבל עליו הלוקח הוי כסילק עצמו הלוקח מדין חזרת אונאה. וכן בשמיטה אינו רוצה להלוות לו רק בזכיה זו שלא ישמטנו שביעית והלוה קבל עליו כן. ואף על פי כן לא מצי מסלק נפשו מזה נגד ד"ת. וכההיא דכתובות ר"פ הכותב דו"ד אין לי בנכסיך דג"כ מקרי מתנה על מה שכתוב בתורה אם חכמים עשו חיזוק כשל תורה. אף דאינו בדרך תנאי כדכתבו התוס' שם מדלא התנתה היא עמו. ואך העומד לנגדי דברי תוס' שם (דף נ"ו) בע"מ שאין לך עלי שאר כסות ועונה דהקשו דהא לר"מ בעי' תנאי כפול ולפי הנ"ל אינו בדרך תנאי. רק שמקדשה בגרעון זכות זה שלא תהיה עליו חיוב שאר כסות ועונה. ודברי תוס' דלא נחתי לזה צע"ג:
+[אות סט] **בר"ב ד"ה ע"מ. ותנאו בטל.** קשה לי דמה צורך לזה. לו יהא דבעלמא תנאו קיים. הא תנאי שייך רק שעושה המעשה על תנאי שבאם לא יתקיים התנאי לא יתקיים המעשה. כמו מקדש ומגרש ומוכר ע"ת. אבל הכא עם מי מתנה. ומה שייך לתלות קצירה על תנאי. דאיך שייך לומר דאם לא יתקיים התנאי לא יהיה הקצירה קצירה וצ"ע. ובההיא דע"מ שלא תשמיטני שביעית י"ל דהתנאי אם תרצה להשמיטני יהיה המעות למפרע רק דרך פקדון. ובההיא דע"מ שאין לך עלי אונאה היינו ג"כ דאם ירצה הלוקח שיחזיר לו אונאתו ויהא המקח קיים התנה דלא יהא מקח למפרע ותבטל המקח. ובמציל מתוך הנהר דאם יש ב"ד יתנה בפני ב"ד. היינו רק הודעה שאינו רוצה להציל בשכר כפועל בטל דניחא ליה טפי בעבידתא ולהרויח הרבה וממילא מגיע לו שכרו משלם. ואני נבוך ביותר בע"מ שאין לך עלי אונאה לא היה כלל בדרך תנאי רק שאינו רוצה למכרו רק בזכות זה שלא יהיה עליו אונאה ומשקבל עליו הלוקח הוי כסילק עצמו הלוקח מדין חזרת אונאה. וכן בשמיטה אינו רוצה להלוות לו רק בזכיה זו שלא ישמטנו שביעית והלוה קבל עליו כן. ואף על פי כן לא מצי מסלק נפשו מזה נגד ד"ת. וכההיא דכתובות ר"פ הכותב דו"ד אין לי בנכסיך דג"כ מקרי מתנה על מה שכתוב בתורה אם חכמים עשו חיזוק כשל תורה. אף דאינו בדרך תנאי כדכתבו התוס' שם מדלא התנתה היא עמו. ואך העומד לנגדי דברי תוס' שם (דף נ"ו) בע"מ שאין לך עלי שאר כסות ועונה דהקשו דהא לר"מ בעי' תנאי כפול ולפי הנ"ל אינו בדרך תנאי. רק שמקדשה בגרעון זכות זה שלא תהיה עליו חיוב שאר כסות ועונה. ודברי תוס' דלא נחתי לזה צע"ג:
 
 
 
@@ -50813,7 +50813,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/7:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/7:1:1)
 
 
-[אות ע] **שם בשדה.**בירושלמי מסיק כיון שעשה רוב השנים בריבוי אע"פ שאינו עושה בכל שנה ושנה סגי בהכי להיות לו שם:
+[אות ע] **שם בשדה.** בירושלמי מסיק כיון שעשה רוב השנים בריבוי אע"פ שאינו עושה בכל שנה ושנה סגי בהכי להיות לו שם:
 
 
 
@@ -50824,7 +50824,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/7:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/7:2:1)
 
 
-[אות עא] **בהרע"ב ד"ה כל זמן. ולא חשיבא שכחה.**וכתב הרא"ש ותמיה לי מ"ש מעומר שאינו מציל את הקמה ושמא דרך מלקטי זיתים בעוד שיש להם זיתים תחת האילן כשמביאים הזיתים מסתכלין למעלה אם יש זיתים למעלה ולא סלקו דעתן מהם עכ"ל. ועיין בכ"מ (פ"א הי"ב מהמ"ע) מ"ש אליבא דהרמב"ם לפרש מתני' בארוכה. ובלח"מ למשניות פירש כ"ז שיש לעניים תחת האילן שכחה אפילו אם נתייאשו מאלו שבראש האילן מ"מ אסורים לכל אדם וכן בהיפוך. וכן העלה ג"כ הפר"ח בס' מ"ח:
+[אות עא] **בהרע"ב ד"ה כל זמן. ולא חשיבא שכחה.** וכתב הרא"ש ותמיה לי מ"ש מעומר שאינו מציל את הקמה ושמא דרך מלקטי זיתים בעוד שיש להם זיתים תחת האילן כשמביאים הזיתים מסתכלין למעלה אם יש זיתים למעלה ולא סלקו דעתן מהם עכ"ל. ועיין בכ"מ (פ"א הי"ב מהמ"ע) מ"ש אליבא דהרמב"ם לפרש מתני' בארוכה. ובלח"מ למשניות פירש כ"ז שיש לעניים תחת האילן שכחה אפילו אם נתייאשו מאלו שבראש האילן מ"מ אסורים לכל אדם וכן בהיפוך. וכן העלה ג"כ הפר"ח בס' מ"ח:
 
 
 
@@ -50835,7 +50835,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/7:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/7:6:1)
 
 
-[אות עב] **תוי"ט ד"ה וב"ה. שתופס דמיו.**ואינו יוצא לחולין כ"כ בתוס' שם:
+[אות עב] **תוי"ט ד"ה וב"ה. שתופס דמיו.** ואינו יוצא לחולין כ"כ בתוס' שם:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 7:6:2
@@ -50843,7 +50843,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/7:6:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/7:6:2)
 
 
-[אות עג] **בא"ד שאינו תופס דמיו.**לשון זה שבתוס' לישנא קלילא ור"ל שיוצא לחולין:
+[אות עג] **בא"ד שאינו תופס דמיו.** לשון זה שבתוס' לישנא קלילא ור"ל שיוצא לחולין:
 
 
 
@@ -50854,7 +50854,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/7:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/7:7:1)
 
 
-[אות עד] **בר"ב ד"ה אם אין בציר. שעושים רביעית.**הוא מהירושלמי וה"נ לר"ע אין העניים זוכים ליטול עוללות עד שיבצור בעה"ב ג' אשכולות שעושים רביעית. וכמ"ש הרמב"ם בחבורו:
+[אות עד] **בר"ב ד"ה אם אין בציר. שעושים רביעית.** הוא מהירושלמי וה"נ לר"ע אין העניים זוכים ליטול עוללות עד שיבצור בעה"ב ג' אשכולות שעושים רביעית. וכמ"ש הרמב"ם בחבורו:
 
 
 
@@ -50868,7 +50868,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:1:1)
 
 
-[אות עו] **בתוי"ט ד"ה בלקט. ועוד מצינו בלשון הר"ב והר"ש.**להדיא מצינו בל' המשנה במסכתין לעיל (פ"ד מ"ט) מי שליקט את הפאה:
+[אות עו] **בתוי"ט ד"ה בלקט. ועוד מצינו בלשון הר"ב והר"ש.** להדיא מצינו בל' המשנה במסכתין לעיל (פ"ד מ"ט) מי שליקט את הפאה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 8:1:2
@@ -50876,7 +50876,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:1:2)
 
 
-[אות עה] **שם בהרע"ב ד"ה מאימתי. אית דמפרשי.**היינו פלוגתייהו דר' יוחנן ור"ל בפרק קמא דתענית. דר"י אמר סבי דאזלי אתגרי. ור"ל אמר לקוטי בתר לקוטי. והרמב"ם בחבורו העתיק לדר"ל. וכתב הכ"מ בשם הרשב"א דס"ל להרמב"ם דר"י ור"ל לאו בדיני פליגי אלא בפירוש תיבת נמושות והראיה ע"ז דאטו באתר דליכא סבי יהיה כל אדם אסור לעולם ליטול. אע"כ דלא פליגי ונקט הרמב"ם לישנא דר"ל שהוא שכיח בכל אתר עיי"ש. ועיין בהרמב"ם בפי' המשניות ותמצא דגם לר"י עיקר מילתא דהזקנים הם הם המלקטים שניים והוי לקוטי בתר לקוטי. ור"י ור"ל חדא מילתא קאמרי עיי"ש. אבל רש"י מפרש דטעמא דר"י שהזקנים הולכים בנחת ועיניהם למטה ומעיינו טפי. משום הכי נתייאשו העניים ממנה עיין שם:
+[אות עה] **שם בהרע"ב ד"ה מאימתי. אית דמפרשי.** היינו פלוגתייהו דר' יוחנן ור"ל בפרק קמא דתענית. דר"י אמר סבי דאזלי אתגרי. ור"ל אמר לקוטי בתר לקוטי. והרמב"ם בחבורו העתיק לדר"ל. וכתב הכ"מ בשם הרשב"א דס"ל להרמב"ם דר"י ור"ל לאו בדיני פליגי אלא בפירוש תיבת נמושות והראיה ע"ז דאטו באתר דליכא סבי יהיה כל אדם אסור לעולם ליטול. אע"כ דלא פליגי ונקט הרמב"ם לישנא דר"ל שהוא שכיח בכל אתר עיי"ש. ועיין בהרמב"ם בפי' המשניות ותמצא דגם לר"י עיקר מילתא דהזקנים הם הם המלקטים שניים והוי לקוטי בתר לקוטי. ור"י ור"ל חדא מילתא קאמרי עיי"ש. אבל רש"י מפרש דטעמא דר"י שהזקנים הולכים בנחת ועיניהם למטה ומעיינו טפי. משום הכי נתייאשו העניים ממנה עיין שם:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 8:1:3
@@ -50884,7 +50884,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:1:3)
 
 
-[אות עז] **בא"ד כבר נתייאשו העניים.**אף על גב דאיכא עניים בדוכתי אחריתא דלא ידעי מזה ולא הוי יאוש לגבייהו. מ"מ כיון דאיכא עניים הכא הנך מעיקרא יאושי מייאשי דאמרי עניים דהתם מלקטי ליה גמ' רפ"ב דב"מ. וקשה לי הא מ"מ גם לעניים קטנים יש חלק בזה. ולגבייהו הוי יאוש של"מ וכדאי' בסוגיא דשם גבי תמרי דזיקי עיין בתוס' ב"ב (דף קמ"ג ע"ב) ד"ה ואם שכתבו הכא כיון דאין מפסידים ולא בא הריוח לידם שפיר מחלי ועדיין צ"ע:
+[אות עז] **בא"ד כבר נתייאשו העניים.** אף על גב דאיכא עניים בדוכתי אחריתא דלא ידעי מזה ולא הוי יאוש לגבייהו. מ"מ כיון דאיכא עניים הכא הנך מעיקרא יאושי מייאשי דאמרי עניים דהתם מלקטי ליה גמ' רפ"ב דב"מ. וקשה לי הא מ"מ גם לעניים קטנים יש חלק בזה. ולגבייהו הוי יאוש של"מ וכדאי' בסוגיא דשם גבי תמרי דזיקי עיין בתוס' ב"ב (דף קמ"ג ע"ב) ד"ה ואם שכתבו הכא כיון דאין מפסידים ולא בא הריוח לידם שפיר מחלי ועדיין צ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 8:1:4
@@ -50892,7 +50892,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:1:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:1:4)
 
 
-[אות עח] **בא"ד וכל הנמצא בה אח"כ הוא הפקר.**קשה לי הא הלקט שנופל בעת הקצירה שהוא על שדה דבעל הבית כשנתייאשו העניים ונעשה הפקר מיד יזכה בעל השדה מדין קנין חצירו דקונה שלא מדעתו. ואי דהבעלים אינם עומדים שם והוי חצר שאינו משתמר. מ"מ תקשה מפ"ק דב"מ (דף י"א) דאותביה ר' אבא לעולא ממעשה דר"ג וזקנים ומוכיח מזה דחצר שאינו משתמר ג"כ קונה. ולדידיה יקשה מתני' דהכא אמאי אינו זוכה בעל השדה מדין חצר. וצע"ג:
+[אות עח] **בא"ד וכל הנמצא בה אח"כ הוא הפקר.** קשה לי הא הלקט שנופל בעת הקצירה שהוא על שדה דבעל הבית כשנתייאשו העניים ונעשה הפקר מיד יזכה בעל השדה מדין קנין חצירו דקונה שלא מדעתו. ואי דהבעלים אינם עומדים שם והוי חצר שאינו משתמר. מ"מ תקשה מפ"ק דב"מ (דף י"א) דאותביה ר' אבא לעולא ממעשה דר"ג וזקנים ומוכיח מזה דחצר שאינו משתמר ג"כ קונה. ולדידיה יקשה מתני' דהכא אמאי אינו זוכה בעל השדה מדין חצר. וצע"ג:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 8:1:5
@@ -50900,7 +50900,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:1:5](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:1:5)
 
 
-[אות עט] [שם] **במשנה ובזיתים .**וכתב הרמב"ם בחבורו אבל צבורי זיתים ששכחן תחת האילן הרי זה מותר בהם משיפסקו העניים מלחזור אחריהם ועי' מ"ש לעיל בפרק הקודם (משנה ב'):
+[אות עט] [שם] **במשנה ובזיתים .** וכתב הרמב"ם בחבורו אבל צבורי זיתים ששכחן תחת האילן הרי זה מותר בהם משיפסקו העניים מלחזור אחריהם ועי' מ"ש לעיל בפרק הקודם (משנה ב'):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 8:1:6
@@ -50908,7 +50908,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:1:6](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:1:6)
 
 
-[אות פ] **בתוי"ט ד"ה הנמושות. כמו לא ימושו.**והרא"ש כתב סבי דאזלי אתיגרא מתוך שהולכים כפופים ועיניהם מסתכלות למטה רואים כל מה שמוטל לפניהם בקרקע ואינם משאירים כלום עכ"ל. וא"כ גם להך מ"ד נמושות מלשון לא ימיש:
+[אות פ] **בתוי"ט ד"ה הנמושות. כמו לא ימושו.** והרא"ש כתב סבי דאזלי אתיגרא מתוך שהולכים כפופים ועיניהם מסתכלות למטה רואים כל מה שמוטל לפניהם בקרקע ואינם משאירים כלום עכ"ל. וא"כ גם להך מ"ד נמושות מלשון לא ימיש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Peah 8:1:7
@@ -50916,7 +50916,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:1:7](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:1:7)
 
 
-[אות פב] **בתו"ח ד"ה ובן לוי. דגם בבן לוי מצאו כן.**ולפמ"ש הרע"ב (רפ"ד דדמאי) דאין ע"ה נזהרים בתרומת מעשר דסברי דאינה במיתה כ"ז שלא הופרש מעשר ראשון א"כ הלוי שבא לידו מעשר ראשון נזהר בתרומת מעשר:
+[אות פב] **בתו"ח ד"ה ובן לוי. דגם בבן לוי מצאו כן.** ולפמ"ש הרע"ב (רפ"ד דדמאי) דאין ע"ה נזהרים בתרומת מעשר דסברי דאינה במיתה כ"ז שלא הופרש מעשר ראשון א"כ הלוי שבא לידו מעשר ראשון נזהר בתרומת מעשר:
 
 
 
@@ -50927,7 +50927,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:3:1)
 
 
-[אות פא] **בהרע"ב ד"ה שעורה. אית דמפרשי.**כך פירש הרמב"ם בפירושו ולשיטתם אזלי דמפרשי למתני' דמיירי בלקט שכחה ופאה. אבל הר"ש דמפרש למתני' במעשר עני דחה מלפרש שבולת של אורז דאדרבא כשנתמרח עדיף טפי שאין דרך לעשר עד אחר מרוח מש"ה מפרש דשעורה היינו אחר שנכתש והוסרה קליפתה. והרע"ב ארכביה אתרי רכשי. להנך אית דמפרשי שבולת דמיירי במעשר עני:
+[אות פא] **בהרע"ב ד"ה שעורה. אית דמפרשי.** כך פירש הרמב"ם בפירושו ולשיטתם אזלי דמפרשי למתני' דמיירי בלקט שכחה ופאה. אבל הר"ש דמפרש למתני' במעשר עני דחה מלפרש שבולת של אורז דאדרבא כשנתמרח עדיף טפי שאין דרך לעשר עד אחר מרוח מש"ה מפרש דשעורה היינו אחר שנכתש והוסרה קליפתה. והרע"ב ארכביה אתרי רכשי. להנך אית דמפרשי שבולת דמיירי במעשר עני:
 
 
 
@@ -50938,7 +50938,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:4:1)
 
 
-[אות פג] **מוציא מלפסו.**וסיים הרמב"ם בחבורו ומתוך שיכול לומר בעה"ב נתנו לי יכול לומר אני בשלתיו ממתנותי עכ"ל ותמיה לי הא בלא"ה נאמן לומר אני בשלתי וכמ"ש הר"ש והרע"ב ודוחק לומר דהרמב"ם חולק עליהם. ולא מצאתי מי שהעיר בזה וצ"ע:
+[אות פג] **מוציא מלפסו.** וסיים הרמב"ם בחבורו ומתוך שיכול לומר בעה"ב נתנו לי יכול לומר אני בשלתיו ממתנותי עכ"ל ותמיה לי הא בלא"ה נאמן לומר אני בשלתי וכמ"ש הר"ש והרע"ב ודוחק לומר דהרמב"ם חולק עליהם. ולא מצאתי מי שהעיר בזה וצ"ע:
 
 
 
@@ -50949,7 +50949,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:6:1)
 
 
-[אות פד] **תוי"ט ד"ה מדה זו. והר"ש מפרש.**להרא"ש דמפרש בכהנים לתרומה ובלוים למעשר. היינו כשיש לו הרבה תרומה או מעשר חלק שיגיע לכל אחד כשיעור הזה. ועיין במל"מ שנתכוין בזה בתחילת דבורו לפרש כן ואח"כ דחה זה דאיתא בהדיא בתוספתא אין פוחתין לעני מחצי קב חטים וכו' והשאר מתנות כהונה ולויה נותן כ"ש ואינו חושש עיי"ש:
+[אות פד] **תוי"ט ד"ה מדה זו. והר"ש מפרש.** להרא"ש דמפרש בכהנים לתרומה ובלוים למעשר. היינו כשיש לו הרבה תרומה או מעשר חלק שיגיע לכל אחד כשיעור הזה. ועיין במל"מ שנתכוין בזה בתחילת דבורו לפרש כן ואח"כ דחה זה דאיתא בהדיא בתוספתא אין פוחתין לעני מחצי קב חטים וכו' והשאר מתנות כהונה ולויה נותן כ"ש ואינו חושש עיי"ש:
 
 
 
@@ -50960,7 +50960,7 @@ Version (He): Vilna, 1908-1909 (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Peah/r/8:9:1)
 
 
-[אות פה] **בתי"ט ד"ה ולא פסח. פירוש בשתי רגליו.**ר"ל דתרווייהו במשמע בין ברגל אחד ובין בב' רגלים ונקרא פסח ע"ש שצריך לפסוח בהליכתו וכ"ה בהדיא בת"כ (פ' אמור) וז"ל פסח בין חגר בב' רגלים ובין חגר ברגל אחד נקרא פסח כו'. וזכורני שבק"ק ליסא סמכו ע"ז הבד"צ יצ"ו בגט שהי' בעיר עוד אחד ששמו ושם אביו ואבי אביו כשם המגרש ועשו סי' וכתבו הפסח שהמגרש היה חגר ברגל אחד וכדי שלא יהא נראה ששמו פסח כתבו הפסח. ולא רצו לכתוב חגר כי התיבה משתנה פעמים חיגר ביו"ד ופעמים בלא יו"ד ופעמים חגיר ופעמים חגרא: סליק מסכת פאה
+[אות פה] **בתי"ט ד"ה ולא פסח. פירוש בשתי רגליו.** ר"ל דתרווייהו במשמע בין ברגל אחד ובין בב' רגלים ונקרא פסח ע"ש שצריך לפסוח בהליכתו וכ"ה בהדיא בת"כ (פ' אמור) וז"ל פסח בין חגר בב' רגלים ובין חגר ברגל אחד נקרא פסח כו'. וזכורני שבק"ק ליסא סמכו ע"ז הבד"צ יצ"ו בגט שהי' בעיר עוד אחד ששמו ושם אביו ואבי אביו כשם המגרש ועשו סי' וכתבו הפסח שהמגרש היה חגר ברגל אחד וכדי שלא יהא נראה ששמו פסח כתבו הפסח. ולא רצו לכתוב חגר כי התיבה משתנה פעמים חיגר ביו"ד ופעמים בלא יו"ד ופעמים חגיר ופעמים חגרא: סליק מסכת פאה
 
 
 
@@ -50995,7 +50995,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:1)
 
 
-[אות א] **בהרע"ב ד"ה הקלין כו'. ואית בהו תרי ספיקי.**וכ"כ הרמב"ם בפי'. ומינה משמע דבודאי חייב לעשר והוא כדעת ר"ל בירושלמי. אבל ר"י חולק התם דאף בודאי פטור והובא בהרא"ש ועיין בהרמב"ם בחיבורו (פי"ג ה"א מהל' מ"ע) חזר בו וסיים שם ואפילו אמר לו ע"ה שאינם מעושרים. ועיי"ש בכ"מ דהטעם דפסק כר"י. ומסוגיא דברכות (דף מ) מבואר דסתמא דהש"ס כר"ל עיי"ש:
+[אות א] **בהרע"ב ד"ה הקלין כו'. ואית בהו תרי ספיקי.** וכ"כ הרמב"ם בפי'. ומינה משמע דבודאי חייב לעשר והוא כדעת ר"ל בירושלמי. אבל ר"י חולק התם דאף בודאי פטור והובא בהרא"ש ועיין בהרמב"ם בחיבורו (פי"ג ה"א מהל' מ"ע) חזר בו וסיים שם ואפילו אמר לו ע"ה שאינם מעושרים. ועיי"ש בכ"מ דהטעם דפסק כר"י. ומסוגיא דברכות (דף מ) מבואר דסתמא דהש"ס כר"ל עיי"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 1:1:2
@@ -51003,7 +51003,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:2)
 
 
-[אות ב] **שם בא"ד לפי שהיא במיתה.**עי' לקמן (רפ"ד) בהרע"ב:
+[אות ב] **שם בא"ד לפי שהיא במיתה.** עי' לקמן (רפ"ד) בהרע"ב:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 1:1:3
@@ -51011,7 +51011,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:3)
 
 
-[אות ג] **בא"ד שהאוכל טבל שלא הורמו.**לשון זה אינו מובן. דגם בטבל למעשר ראשון ולעני חייב מיתה. אלא כיון דקרא שם יצא מידי טבל וא"צ להפריש אבל תרומת מעשר צריך להפריש אף דבקריאת שם נפיק מידי טבל. והי"ל להר"ב לכתוב דהאוכל תרומה חייב מיתה:
+[אות ג] **בא"ד שהאוכל טבל שלא הורמו.** לשון זה אינו מובן. דגם בטבל למעשר ראשון ולעני חייב מיתה. אלא כיון דקרא שם יצא מידי טבל וא"צ להפריש אבל תרומת מעשר צריך להפריש אף דבקריאת שם נפיק מידי טבל. והי"ל להר"ב לכתוב דהאוכל תרומה חייב מיתה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 1:1:4
@@ -51019,7 +51019,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:4)
 
 
-[אות ה] **בתוי"ט ד"ה הדמאי. יהא חייב להפרישו ולמכרו ללוים.**עי' בתוס' יומא (דף ט ע"א) דכתב אההיא מתני' דלקמן (פ"ז מ"ה) זה שעשיתי עשוי תרומת מעשר עליו ומעשר ב' בצפונו וז"ל ושותה הכל אפילו אותם התשעה שהם מעשר למ"ד מעשר ראשון מותר לזרים. ולר"מ דאמר אסור לזרים אם הוא לוי שותהו. הרי דס"ל לתו' דבאמת לר"מ מעשר ראשון של דמאי אסור לזרים. ועיין בתוי"ט (פ"ד מ"ו) דמכשירין:
+[אות ה] **בתוי"ט ד"ה הדמאי. יהא חייב להפרישו ולמכרו ללוים.** עי' בתוס' יומא (דף ט ע"א) דכתב אההיא מתני' דלקמן (פ"ז מ"ה) זה שעשיתי עשוי תרומת מעשר עליו ומעשר ב' בצפונו וז"ל ושותה הכל אפילו אותם התשעה שהם מעשר למ"ד מעשר ראשון מותר לזרים. ולר"מ דאמר אסור לזרים אם הוא לוי שותהו. הרי דס"ל לתו' דבאמת לר"מ מעשר ראשון של דמאי אסור לזרים. ועיין בתוי"ט (פ"ד מ"ו) דמכשירין:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 1:1:5
@@ -51027,7 +51027,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:5](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:5)
 
 
-[אות ו] **בא"ד תקינו רבנן שיתננה לכהנים.**ובסוטה (דף מח ע"א) פירש"י הטעם דל"א שימכור תרומת מעשר לכהן דחיישי' דלמא משהי גביה ואכיל ליה אבל מעשר ראשון ומעשר שני מותר לזרים ע"ש. ובטור יו"ד (סי' שלא) כתב דמוכרה לכהן. ונראה לענ"ד ראיה דתקנת חז"ל היה שיתן לכהן ולא למכור מסוגיא דבב"ק (דף קטו ע"ב) דמוקי התם ברייתא דעשר חביות של טבל טמא כר' נחמיה ובשל דמאי. ובסיפא קתני ובשמן לא יעשה כן מפני הפסד כהן. ואם איתא דבדמאי יכול למכור לכהן וליטול דמים מאי הפסד כהן שייך בזה. אלא ע"כ דצריך ליתן בחנם. גם מסוגיא דסוכה (דף לה ע"ב) דאמרינן דטעמא דב"ה דיצא באתרוג דמאי משום דאי בעי מפקיר לנכסיה ולב"ש דאין מאכילין לעניים דמאי באמת אינו יוצא באתרוג דמאי ע"ש. ולשיטת התוס' שם ד"ה אתיא לחם לחם דטבל לא מקרי לכם היינו משום שותפות דיש לכהן חלק בו ע"ש. וכיון דחזינן דבדמאי אינו יוצא לב"ש וגם לב"ה רק מדין אי בעי מפקיר לנכסיה מוכח דגם בדמאי יש לכהן חלק בו. הרי מוכח דא"י למוכרו כהן. ועי' מ"ש בגליון במסכתין (פ"ג מ"א). ועיין (רפ"ב) דערלה מ"ש על הגליון שם:
+[אות ו] **בא"ד תקינו רבנן שיתננה לכהנים.** ובסוטה (דף מח ע"א) פירש"י הטעם דל"א שימכור תרומת מעשר לכהן דחיישי' דלמא משהי גביה ואכיל ליה אבל מעשר ראשון ומעשר שני מותר לזרים ע"ש. ובטור יו"ד (סי' שלא) כתב דמוכרה לכהן. ונראה לענ"ד ראיה דתקנת חז"ל היה שיתן לכהן ולא למכור מסוגיא דבב"ק (דף קטו ע"ב) דמוקי התם ברייתא דעשר חביות של טבל טמא כר' נחמיה ובשל דמאי. ובסיפא קתני ובשמן לא יעשה כן מפני הפסד כהן. ואם איתא דבדמאי יכול למכור לכהן וליטול דמים מאי הפסד כהן שייך בזה. אלא ע"כ דצריך ליתן בחנם. גם מסוגיא דסוכה (דף לה ע"ב) דאמרינן דטעמא דב"ה דיצא באתרוג דמאי משום דאי בעי מפקיר לנכסיה ולב"ש דאין מאכילין לעניים דמאי באמת אינו יוצא באתרוג דמאי ע"ש. ולשיטת התוס' שם ד"ה אתיא לחם לחם דטבל לא מקרי לכם היינו משום שותפות דיש לכהן חלק בו ע"ש. וכיון דחזינן דבדמאי אינו יוצא לב"ש וגם לב"ה רק מדין אי בעי מפקיר לנכסיה מוכח דגם בדמאי יש לכהן חלק בו. הרי מוכח דא"י למוכרו כהן. ועי' מ"ש בגליון במסכתין (פ"ג מ"א). ועיין (רפ"ב) דערלה מ"ש על הגליון שם:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 1:1:6
@@ -51035,7 +51035,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:6](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:6)
 
 
-[אות ד] **ברע"ב ד"ה ונובלות. קודם בישולן.**בסוגיא דברכות פרכינן עלה דמאי היא דלא הא ודאי בעי עשורי ואמאי הא הפקר נינהו ומשני דמיירי שעשאן גורן ע"ש:
+[אות ד] **ברע"ב ד"ה ונובלות. קודם בישולן.** בסוגיא דברכות פרכינן עלה דמאי היא דלא הא ודאי בעי עשורי ואמאי הא הפקר נינהו ומשני דמיירי שעשאן גורן ע"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 1:1:7
@@ -51043,7 +51043,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:7](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:7)
 
 
-[אות ז] **בתי"ט ד"ה וביהודה כו'. ולמעוטי דהפקר.**לפמ"ש הר"ב בטעמא דמתניתין דהכא דהוי ס"ס ספק מן ההפקר וספק שמא נתעשרו. דמשמע דבודאי חייב לעשר וכדעת ר"ל בירושלמי וסתמא דסוגיא דידן ברכות (דף מ) ג"כ משמע כן הרי דלא הוי ודאי הפקר מש"ה חייב בפאה. ואף לר"י בירוש' דאף בודאי פטור וכן פסק הרמב"ם (פ"ג ה"א מהל' מ"ע) מ"מ הא הטעם דחזקתן מן ההפקר אבל פשיטא דמשכחת לה בידוע שלא הפקירן הבעלים. וי"ל דמזה מיירי מתני' דפאה:
+[אות ז] **בתי"ט ד"ה וביהודה כו'. ולמעוטי דהפקר.** לפמ"ש הר"ב בטעמא דמתניתין דהכא דהוי ס"ס ספק מן ההפקר וספק שמא נתעשרו. דמשמע דבודאי חייב לעשר וכדעת ר"ל בירושלמי וסתמא דסוגיא דידן ברכות (דף מ) ג"כ משמע כן הרי דלא הוי ודאי הפקר מש"ה חייב בפאה. ואף לר"י בירוש' דאף בודאי פטור וכן פסק הרמב"ם (פ"ג ה"א מהל' מ"ע) מ"מ הא הטעם דחזקתן מן ההפקר אבל פשיטא דמשכחת לה בידוע שלא הפקירן הבעלים. וי"ל דמזה מיירי מתני' דפאה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 1:1:8
@@ -51051,7 +51051,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:8](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:8)
 
 
-[אות ח] **בא"ד דלא נחית לחלק בין הארצות.**לפמ"ש הרע"ב דטעמא דמתני' משום ספק דמשמע דבודאי חייב לעשר. א"כ הרי דלא הוי ודאי הפקר מש"ה חייב בפאה ואף לדעת הרמב"ם הנ"ל מ"מ הטעם דחזקתן מן ההפקר אבל פשיטא דמשכחת לה בידוע שלא הפקירן בעליהן. וי"ל דמזה מיירי מתני' דפאה: [דברים הללו כבר נזכרו באות ז'].
+[אות ח] **בא"ד דלא נחית לחלק בין הארצות.** לפמ"ש הרע"ב דטעמא דמתני' משום ספק דמשמע דבודאי חייב לעשר. א"כ הרי דלא הוי ודאי הפקר מש"ה חייב בפאה ואף לדעת הרמב"ם הנ"ל מ"מ הטעם דחזקתן מן ההפקר אבל פשיטא דמשכחת לה בידוע שלא הפקירן בעליהן. וי"ל דמזה מיירי מתני' דפאה: [דברים הללו כבר נזכרו באות ז'].
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 1:1:9
@@ -51059,7 +51059,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:9](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:9)
 
 
-[אות ח] **בתוס' חדשים ד"ה דמאי. הא ר"מ חייש למיעוטא.**עי' בתוס' יבמות (דף קיט ע"א) ד"ה מחוורתא דלר"מ דחייש למעוטא היכי משכחת להו דמאי כו' ומיהו אי לא חייש ר"מ למעוטי רק מדרבנן כו'. ובחידושי ליבמות הקשיתי הא סמוך מיעוטא לחזקה ע"כ דהוי דאורייתא לר"מ כמבואר בסוגיא דקדושין (דף פ) גבי תינוק שנמצא בצד העיסה דאפילו להקל אמרינן סמוך מעוטא לחזקה והוי פלגא ופלגא. א"כ עדיין יקשה על כל דמאי הא מדינא אסור דסמוך מיעוטא לחזקת טבל:
+[אות ח] **בתוס' חדשים ד"ה דמאי. הא ר"מ חייש למיעוטא.** עי' בתוס' יבמות (דף קיט ע"א) ד"ה מחוורתא דלר"מ דחייש למעוטא היכי משכחת להו דמאי כו' ומיהו אי לא חייש ר"מ למעוטי רק מדרבנן כו'. ובחידושי ליבמות הקשיתי הא סמוך מיעוטא לחזקה ע"כ דהוי דאורייתא לר"מ כמבואר בסוגיא דקדושין (דף פ) גבי תינוק שנמצא בצד העיסה דאפילו להקל אמרינן סמוך מעוטא לחזקה והוי פלגא ופלגא. א"כ עדיין יקשה על כל דמאי הא מדינא אסור דסמוך מיעוטא לחזקת טבל:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 1:1:10
@@ -51067,7 +51067,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:10](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:1:10)
 
 
-[אות ט] **תוס' חדשים ד"ה והחומץ שביהודה וכו'. דחששו משום שאר טומאות וכו'.**וכ"כ המאירי למגילה בדף ט' ע"ב אההיא דאמרי' שם אההיא עובדא דיוסף בן אולם הצפורי שם. ובתוס' ישנים יומא (דף כא) כתבו דאיכא בירושלמי מעשה ואירע קרי לכה"ג ונכנס יוסף בן אולם. ועיי"ש:
+[אות ט] **תוס' חדשים ד"ה והחומץ שביהודה וכו'. דחששו משום שאר טומאות וכו'.** וכ"כ המאירי למגילה בדף ט' ע"ב אההיא דאמרי' שם אההיא עובדא דיוסף בן אולם הצפורי שם. ובתוס' ישנים יומא (דף כא) כתבו דאיכא בירושלמי מעשה ואירע קרי לכה"ג ונכנס יוסף בן אולם. ועיי"ש:
 
 
 
@@ -51078,7 +51078,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:2:1)
 
 
-[אות י] **ומאבדין את מעוטו.**להרמב"ם פחות מכגרוגרות ולהראב"ד כגרוגרת. ותליא בחילוף נוסחאות בירושלמי:
+[אות י] **ומאבדין את מעוטו.** להרמב"ם פחות מכגרוגרות ולהראב"ד כגרוגרת. ותליא בחילוף נוסחאות בירושלמי:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 1:2:2
@@ -51086,7 +51086,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:2:2)
 
 
-[אות יא] **בהרע"ב ד"ה ונכנס. שהמחיצות קולטות כו' ובדמאי לא גזר.**דמחיצה קולטת רק דרבנן כדאיתא בב"מ (דף נג) ובדמאי ל"ג. הר"ש. והיינו דוקא בטבל של דמאי אבל אם קרא שם למע"ש ונכנס לירושלים אינו נפדה. עי' לקמן (פ"ג מ"ו דמעשר שני) ובהרע"ב שם ובמ"ש שם על הגליון:
+[אות יא] **בהרע"ב ד"ה ונכנס. שהמחיצות קולטות כו' ובדמאי לא גזר.** דמחיצה קולטת רק דרבנן כדאיתא בב"מ (דף נג) ובדמאי ל"ג. הר"ש. והיינו דוקא בטבל של דמאי אבל אם קרא שם למע"ש ונכנס לירושלים אינו נפדה. עי' לקמן (פ"ג מ"ו דמעשר שני) ובהרע"ב שם ובמ"ש שם על הגליון:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 1:2:3
@@ -51094,7 +51094,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:2:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:2:3)
 
 
-[אות יב] **בתוי"ט ד"ה כסף. דאפי' ודאי מדוחק שרי**והרא"ש כתב דבאמת כסף על כסף שרי בדמאי דוקא מדוחק. וכסף על נחשת אפי' שלא מדוחק ונחתי' חד דרגא:
+[אות יב] **בתוי"ט ד"ה כסף. דאפי' ודאי מדוחק שרי** והרא"ש כתב דבאמת כסף על כסף שרי בדמאי דוקא מדוחק. וכסף על נחשת אפי' שלא מדוחק ונחתי' חד דרגא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 1:2:4
@@ -51102,7 +51102,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:2:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:2:4)
 
 
-[אות יג] **בתוי"ט ד"ה ובלבד. כתב הר"ב דלא גרס ליה.**ובלח"מ כתב לפרש דה"ק מחליף כסף על נחושת ואותו נחושת גם על הפירות. אך לא שיקיים כן אלא יחזור ויפדה הפירות על הכסף. דאילו בודאי תני מחללים כסף על נחשת מדוחק ולא שיקיים כן אלא חוזר ומחללן על כסף והכא שרי אפילו שלא מדוחק ואפילו על הפירות אך שלא יקיים כן אלא יחזור ויפדה על כסף. וחכמים פליגי וס"ל דלא התירו לו לפדות הפירות. או דחכמים ס"ל דא"צ לפדות הפירות ויוכל להעלותן כך לירושלים ע"ש:
+[אות יג] **בתוי"ט ד"ה ובלבד. כתב הר"ב דלא גרס ליה.** ובלח"מ כתב לפרש דה"ק מחליף כסף על נחושת ואותו נחושת גם על הפירות. אך לא שיקיים כן אלא יחזור ויפדה הפירות על הכסף. דאילו בודאי תני מחללים כסף על נחשת מדוחק ולא שיקיים כן אלא חוזר ומחללן על כסף והכא שרי אפילו שלא מדוחק ואפילו על הפירות אך שלא יקיים כן אלא יחזור ויפדה על כסף. וחכמים פליגי וס"ל דלא התירו לו לפדות הפירות. או דחכמים ס"ל דא"צ לפדות הפירות ויוכל להעלותן כך לירושלים ע"ש:
 
 
 
@@ -51113,7 +51113,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:3:1)
 
 
-[אות יד] **ושירי המנחות פטורים מן הדמאי.**קשה לי אמאי שייר תוס' בכורים. דפטור מדמאי כדאי' סוף מסכת בכורים:
+[אות יד] **ושירי המנחות פטורים מן הדמאי.** קשה לי אמאי שייר תוס' בכורים. דפטור מדמאי כדאי' סוף מסכת בכורים:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 1:3:2
@@ -51121,7 +51121,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:3:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:3:2)
 
 
-[אות טו] **בר"ב ד"ה מכזיב. הלכך מכזיב ולהלן.**וכזיב עצמו כלחוץ ירושלמי:
+[אות טו] **בר"ב ד"ה מכזיב. הלכך מכזיב ולהלן.** וכזיב עצמו כלחוץ ירושלמי:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 1:3:3
@@ -51129,7 +51129,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:3:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:3:3)
 
 
-[אות טז] **בתוי"ט ד"ה שמן ערב. לשון הר"ש דעיקרו.**התי"ט קיצר בהעתקתו. דמלשון זה משמע דטעמא דשמן ערב פטור כיון דאין עיקרו לאכילה אבל באמת מבואר בהר"ש דהטעם כיון דמעורב עם בשמים הוי תערובות דמאי דל"ג. אלא הא דלא הוכיחו בסוגיא דפ"ק דחולין ממשנתינו זו דל"ג בתערובות דמאי. היינו י"ל דהכא קיל יותר. כיון דעיקרו למשיחה וי"ל דבעומד לאכילה חמור יותר ואפילו בתערובות דמאי גזרו אבל לפי האמת דמסקינן בחולין דתערובות דמאי לא גזרו אין חילוק בין עיקרו למשיחה או לא. אמנם הרמב"ם (פי"ג הט"ז מה' מעשר) כתב שמן ערב פטור מדמאי שאין חזקתו לאכילה עכ"ל:
+[אות טז] **בתוי"ט ד"ה שמן ערב. לשון הר"ש דעיקרו.** התי"ט קיצר בהעתקתו. דמלשון זה משמע דטעמא דשמן ערב פטור כיון דאין עיקרו לאכילה אבל באמת מבואר בהר"ש דהטעם כיון דמעורב עם בשמים הוי תערובות דמאי דל"ג. אלא הא דלא הוכיחו בסוגיא דפ"ק דחולין ממשנתינו זו דל"ג בתערובות דמאי. היינו י"ל דהכא קיל יותר. כיון דעיקרו למשיחה וי"ל דבעומד לאכילה חמור יותר ואפילו בתערובות דמאי גזרו אבל לפי האמת דמסקינן בחולין דתערובות דמאי לא גזרו אין חילוק בין עיקרו למשיחה או לא. אמנם הרמב"ם (פי"ג הט"ז מה' מעשר) כתב שמן ערב פטור מדמאי שאין חזקתו לאכילה עכ"ל:
 
 
 
@@ -51140,7 +51140,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/1:4:1)
 
 
-[אות יז] **בתוי"ט ד"ה חייב. וסיכה כשתיה.**וכת' הרא"ש וק"ל דהאי סיכה לאו לתענוג וגבי יה"כ ל"א סיכה כשתיה רק בסיכה לתענוג אבל מי שיש לו חטטין בראשו סך כדרכו ואינו חושש וסיכה דהכא לאו לתענוג אלא לצורך מלאכה ושמא להנאת עצמו צריך שלא תזיק לו האריגה עכ"ל:
+[אות יז] **בתוי"ט ד"ה חייב. וסיכה כשתיה.** וכת' הרא"ש וק"ל דהאי סיכה לאו לתענוג וגבי יה"כ ל"א סיכה כשתיה רק בסיכה לתענוג אבל מי שיש לו חטטין בראשו סך כדרכו ואינו חושש וסיכה דהכא לאו לתענוג אלא לצורך מלאכה ושמא להנאת עצמו צריך שלא תזיק לו האריגה עכ"ל:
 
 
 
@@ -51154,7 +51154,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/2:2:1)
 
 
-[אות יח] **אצל ע"ה.**וצריך לקבל עליו דברי חברות ברבים [דהיינו ג' חברים כדאיתא (בבכורות דף ל ע"ב)] וכשיבואו עדים נאמנים שיקבל דברים אלו ברבים ושהוא רגיל בהם תמיד ה"ז נאמן על פירותיו לומר מעושרים הם. הרמב"ם: [א"ה כבר הקדימו התוי"ט והעתיק דברי הרמב"ם אלו בד"ה מעשר]:
+[אות יח] **אצל ע"ה.** וצריך לקבל עליו דברי חברות ברבים [דהיינו ג' חברים כדאיתא (בבכורות דף ל ע"ב)] וכשיבואו עדים נאמנים שיקבל דברים אלו ברבים ושהוא רגיל בהם תמיד ה"ז נאמן על פירותיו לומר מעושרים הם. הרמב"ם: [א"ה כבר הקדימו התוי"ט והעתיק דברי הרמב"ם אלו בד"ה מעשר]:
 
 
 
@@ -51165,7 +51165,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/2:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/2:3:1)
 
 
-[אות יט] **בתי"ט ד"ה ואינו מתארח. ואפילו עישר.**א"נ י"ל דאינו מתארח אצל מי שאינו חבר דבגדיו בחזקת טמא ומ"מ הוא נאמן. וכיון דאינו חבר לטהרה קוראו בשם ע"ה:
+[אות יט] **בתי"ט ד"ה ואינו מתארח. ואפילו עישר.** א"נ י"ל דאינו מתארח אצל מי שאינו חבר דבגדיו בחזקת טמא ומ"מ הוא נאמן. וכיון דאינו חבר לטהרה קוראו בשם ע"ה:
 
 
 
@@ -51176,7 +51176,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/2:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/2:4:1)
 
 
-[אות כ] **במדה גסה רשאין למכור כו'.**בפשוטו נראה דנחתום שמשפיע במדה גסה א"צ להפריש תרומת מעשר דבדמאי הקילו. אבל לענין חלה דאצל הנחתום נתחייב והוי ודאי טבל לחלה לא מהני מדה גסה. ואולם מדברי הירושלמי שהעתקתי לקמן (רפ"ה) מבואר דאף לענין חלה כן דאם הוא משפיע בגסה דא"צ להפריש חלה וצ"ע:
+[אות כ] **במדה גסה רשאין למכור כו'.** בפשוטו נראה דנחתום שמשפיע במדה גסה א"צ להפריש תרומת מעשר דבדמאי הקילו. אבל לענין חלה דאצל הנחתום נתחייב והוי ודאי טבל לחלה לא מהני מדה גסה. ואולם מדברי הירושלמי שהעתקתי לקמן (רפ"ה) מבואר דאף לענין חלה כן דאם הוא משפיע בגסה דא"צ להפריש חלה וצ"ע:
 
 
 
@@ -51187,7 +51187,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/2:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/2:5:1)
 
 
-[אות כא] **אכסרה פטור.**תיבה זו מצינו ג"כ במע"ש (פ"ד מ"ב):
+[אות כא] **אכסרה פטור.** תיבה זו מצינו ג"כ במע"ש (פ"ד מ"ב):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 2:5:2
@@ -51195,7 +51195,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/2:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/2:5:2)
 
 
-[אות כב] **בהרע"ב ד"ה אכסרה. ואין הלכה כר"י.**והראב"ד ז"ל בהשגות כתב לא ראינו מחלוקת על ר"י בזה:
+[אות כב] **בהרע"ב ד"ה אכסרה. ואין הלכה כר"י.** והראב"ד ז"ל בהשגות כתב לא ראינו מחלוקת על ר"י בזה:
 
 
 
@@ -51209,7 +51209,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:1:1)
 
 
-[אות כג] **בר"ב ד"ה מאכילין כו'. אפילו הן חברים.**בירושל' איתא א"ר יונה מתני' בעניים חברים כו' רי"א בעניי ע"ה כו' ופירש הר"ש דר' יונה מוקי מתני' דוקא בעניי חברים הוא דנותן להם ומודיעם שאינו מעושר אבל לע"ה לא ור"י מוקי לה אף בעניי ע"ה. והרע"ב דנקט אפילו הן חברים משמע דמתני' אינו בדוקא רק בחברים והיינו כר"י והא דנקט בלישנא אפילו הן חברים והא עניים ע"ה הוי רבותא יותר. היינו אף דעניים חברים רק ברצו לתקן מתקנים אבל אינם מחוייבים לתקן ולאפוקי ממ"ש הרא"ש בפירושו דר"י מוקי דוקא בעניי ע"ה אבל חברים מחוייבים הם לעשר. והא דלא נקט הרע"ב בהיפך אפילו עניי ע"ה. היינו דבאמת זהו ליכא חידושא כ"כ דאף אי מתני' מיירי בחברים כיון דאינן מחוייבים לעשר מה"ת יהא אסור להאכיל לע"ה וכדהקשה הר"ש באמת על ר' יונה והניח בקושיא:
+[אות כג] **בר"ב ד"ה מאכילין כו'. אפילו הן חברים.** בירושל' איתא א"ר יונה מתני' בעניים חברים כו' רי"א בעניי ע"ה כו' ופירש הר"ש דר' יונה מוקי מתני' דוקא בעניי חברים הוא דנותן להם ומודיעם שאינו מעושר אבל לע"ה לא ור"י מוקי לה אף בעניי ע"ה. והרע"ב דנקט אפילו הן חברים משמע דמתני' אינו בדוקא רק בחברים והיינו כר"י והא דנקט בלישנא אפילו הן חברים והא עניים ע"ה הוי רבותא יותר. היינו אף דעניים חברים רק ברצו לתקן מתקנים אבל אינם מחוייבים לתקן ולאפוקי ממ"ש הרא"ש בפירושו דר"י מוקי דוקא בעניי ע"ה אבל חברים מחוייבים הם לעשר. והא דלא נקט הרע"ב בהיפך אפילו עניי ע"ה. היינו דבאמת זהו ליכא חידושא כ"כ דאף אי מתני' מיירי בחברים כיון דאינן מחוייבים לעשר מה"ת יהא אסור להאכיל לע"ה וכדהקשה הר"ש באמת על ר' יונה והניח בקושיא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 3:1:2
@@ -51217,7 +51217,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:1:2)
 
 
-[אות כד] **בר"ב ד"ה ואת האכסנאי. חיל של מלך ישראל.**ותוס' ברכות (דף מ"ז) כתבו וא"נ באכסנאי של עובד כוכבים שהטיל עליהם המלך. ומ"מ דוקא דמאי אבל ודאי לא דא"כ פורע חובו בממונו של כהן (וזהו לדעת הפוסקים הובאו בתוי"ט במסכתין (פ"א מ"א) דתקנת חז"ל בדמאי ליתן התרומה לכהן ולא למכרה דאילו להסוברים דרשאי למכרה לכהן אמאי ס"ל לב"ש דאין מאכילין אכסנאי דמאי הא בדמאי ל"ש דפורע חובו בממונו של כהן כיון דרשאי ליטול דמים מכהן) ובעירובין (דף י"ז) כתבו דאיצטריך לאשמעינן דמאכילין אכסנאי עובדי כוכבים דמאי דטבל אסור בהנאה ובדמאי הקילו:
+[אות כד] **בר"ב ד"ה ואת האכסנאי. חיל של מלך ישראל.** ותוס' ברכות (דף מ"ז) כתבו וא"נ באכסנאי של עובד כוכבים שהטיל עליהם המלך. ומ"מ דוקא דמאי אבל ודאי לא דא"כ פורע חובו בממונו של כהן (וזהו לדעת הפוסקים הובאו בתוי"ט במסכתין (פ"א מ"א) דתקנת חז"ל בדמאי ליתן התרומה לכהן ולא למכרה דאילו להסוברים דרשאי למכרה לכהן אמאי ס"ל לב"ש דאין מאכילין אכסנאי דמאי הא בדמאי ל"ש דפורע חובו בממונו של כהן כיון דרשאי ליטול דמים מכהן) ובעירובין (דף י"ז) כתבו דאיצטריך לאשמעינן דמאכילין אכסנאי עובדי כוכבים דמאי דטבל אסור בהנאה ובדמאי הקילו:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 3:1:3
@@ -51225,7 +51225,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:1:3)
 
 
-[אות כה] **בתו"ח ד"ה והרוצה. יש להקשות על זה.**לא ידעתי מה קשיא ליה הא התוי"ט נזהר והעתיק לשון הרמב"ם ונפל לכל אחד מהם חלק טוב וכו' היינו לפרש שלא נטעה בלשון הרע"ב דתליה הכל אם אוכל אצל בעה"ב או לא אלא דתליה באם אוכל כפי השיעור העני שאוכל [אצל] בעה"ב או שהגיע לידו יותר וע"ז כתב התוי"ט והלכך ל"ק וכו' היינו דבפשוטו היה קשה מההיא דעירובין אבל ללשון הרמב"ם הנ"ל ניחא. ומ"ש הגאון זצ"ל לתרץ דלישנא דמאכילין לרבותא דב"ש נקט. לענ"ד אינו. דלקשי דליתני רבותא לב"ה דאפילו אוכלים דהוי כחא דהתירא. וגם ב"ש במקום ב"ה אינה משנה ועיין ריש ביצה:
+[אות כה] **בתו"ח ד"ה והרוצה. יש להקשות על זה.** לא ידעתי מה קשיא ליה הא התוי"ט נזהר והעתיק לשון הרמב"ם ונפל לכל אחד מהם חלק טוב וכו' היינו לפרש שלא נטעה בלשון הרע"ב דתליה הכל אם אוכל אצל בעה"ב או לא אלא דתליה באם אוכל כפי השיעור העני שאוכל [אצל] בעה"ב או שהגיע לידו יותר וע"ז כתב התוי"ט והלכך ל"ק וכו' היינו דבפשוטו היה קשה מההיא דעירובין אבל ללשון הרמב"ם הנ"ל ניחא. ומ"ש הגאון זצ"ל לתרץ דלישנא דמאכילין לרבותא דב"ש נקט. לענ"ד אינו. דלקשי דליתני רבותא לב"ה דאפילו אוכלים דהוי כחא דהתירא. וגם ב"ש במקום ב"ה אינה משנה ועיין ריש ביצה:
 
 
 
@@ -51236,7 +51236,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:2:1)
 
 
-[אות כו] **בתוי"ט ד"ה לא ישליך. דהיינו דקה.**והרא"ש כתב וז"ל ולא ידענא מה צורך לטעם זה הא מה דאמרינן לעיל דמוכר במדה גסה פטור מלעשר דמאי היינו במוכר לחבר. לפי שיודע שפטרו חכמים למוכר ויעשר הוא. אבל במוכר לע"ה בכל ענין חייב לעשר. וה"נ חייב לעשר משום ע"ה שימצאם עכ"ל. ואולי י"ל דהירושל' בא ליתן טעם אף בעיר שרובם חברים ותולין שאחד מהרוב ימצאם דאפ"ה חייב משום מדה דקה. ועדיין אין זה מספיק דהא החבר יכול לתלות שנפל מהרוב דהיינו מהחבר וקיימא אחזקה דחבר אינו מוציא מתחת ידו דבר שאינו מתוקן עי' פ"ק דפסחים (דף ט') דעכ"פ יכול לאכול עראי דהוי ספק וספק דשמא הכניסה במוץ וא"כ יהיה מכשול. שהחבר המוצא יאכל עראי בלא מעשר:
+[אות כו] **בתוי"ט ד"ה לא ישליך. דהיינו דקה.** והרא"ש כתב וז"ל ולא ידענא מה צורך לטעם זה הא מה דאמרינן לעיל דמוכר במדה גסה פטור מלעשר דמאי היינו במוכר לחבר. לפי שיודע שפטרו חכמים למוכר ויעשר הוא. אבל במוכר לע"ה בכל ענין חייב לעשר. וה"נ חייב לעשר משום ע"ה שימצאם עכ"ל. ואולי י"ל דהירושל' בא ליתן טעם אף בעיר שרובם חברים ותולין שאחד מהרוב ימצאם דאפ"ה חייב משום מדה דקה. ועדיין אין זה מספיק דהא החבר יכול לתלות שנפל מהרוב דהיינו מהחבר וקיימא אחזקה דחבר אינו מוציא מתחת ידו דבר שאינו מתוקן עי' פ"ק דפסחים (דף ט') דעכ"פ יכול לאכול עראי דהוי ספק וספק דשמא הכניסה במוץ וא"כ יהיה מכשול. שהחבר המוצא יאכל עראי בלא מעשר:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 3:2:2
@@ -51244,7 +51244,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:2:2)
 
 
-[אות כז] **בתוי"ט ד"ה עד שיעשר. לאו דוקא.**ובתוס' חדשים הקשה מסוגיא דב"ב (דף פ"ז) דפריך ממתני' משך ולא מדד וממתני' בהמה דקה במשיכה ולא אמר דמשך לאו דקה. ולק"מ דהתם דעסיק בדינא דקני' הו"ל לתנא לדקדק ולמתני הגבהה. אבל הכא דלא עסיק בדינא דקנין אלא דעסיק לומר דכל כמה דלא קנה יכול להחזיר בלי עישור לא חש התנא לדקדק בלישנא:
+[אות כז] **בתוי"ט ד"ה עד שיעשר. לאו דוקא.** ובתוס' חדשים הקשה מסוגיא דב"ב (דף פ"ז) דפריך ממתני' משך ולא מדד וממתני' בהמה דקה במשיכה ולא אמר דמשך לאו דקה. ולק"מ דהתם דעסיק בדינא דקני' הו"ל לתנא לדקדק ולמתני הגבהה. אבל הכא דלא עסיק בדינא דקנין אלא דעסיק לומר דכל כמה דלא קנה יכול להחזיר בלי עישור לא חש התנא לדקדק בלישנא:
 
 
 
@@ -51255,7 +51255,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:4:1)
 
 
-[אות כח] **ברע"ב ד"ה אצל העובד כוכבים. ופירות של עובד כוכבים פטורין מן המעשר.**וכ"כ הרמב"ם והראב"ד בהשגות מפרש כפירותיו דחייב לעשר ודאי דודאי אחלפינהו בפירותיו דחייבין מדרבנן [משום בעלי כיסין כדאי' במנחות (דף ס"ו)] ור"ש סבר דמאי דהוי רק ספק אם אחלפינהו. ולזה פריך בירושלמי דמ"ש ברישא דהוא דמאי ומשני כאן קופה בקופה וכאן פירות בפירות. ר"ל דרישא מיירי בקופה ומתירא שמא אינו מכוין למלאות המדה. משום הכי ליכא ודאי דאחלפינהו. ובהרא"ש רצה ג"כ לפרש כן ודחה דמה"ת הוי ודאי דאחלפינהו. ואמאי ל"א המע"ה ולזה מפרש כפירותיו היינו כפי הפירות שיש לעובד כוכבים כגון שהפקיד אצלו ב' קופות ויש לעובד כוכבים ב' קופות שניהם דמאי ואם אין לעובד כוכבים אלא קופה א' קופה א' דמאי וקופה א' ודאי מתוקן. וכתב לפרש בזה דברי הירושלמי הנ"ל עי"ש. ותמוה לי מאד על הרמב"ם והרא"ש והרע"ב. הלא סוגיא ערוכה פ"א דבכורות (דף י"א) דקאמר על מתני' דהכא א"ר אליעזר להפריש כ"ע ל"פ כו' ליתנם לכהן דת"ק ס' ודאי אחלפינהו ובעי ליתנם לכהן ור"ש סבר דמאי הרי מפורש כהראב"ד דכפירותיו היינו דחייב לעשר ודאי וצע"ג:
+[אות כח] **ברע"ב ד"ה אצל העובד כוכבים. ופירות של עובד כוכבים פטורין מן המעשר.** וכ"כ הרמב"ם והראב"ד בהשגות מפרש כפירותיו דחייב לעשר ודאי דודאי אחלפינהו בפירותיו דחייבין מדרבנן [משום בעלי כיסין כדאי' במנחות (דף ס"ו)] ור"ש סבר דמאי דהוי רק ספק אם אחלפינהו. ולזה פריך בירושלמי דמ"ש ברישא דהוא דמאי ומשני כאן קופה בקופה וכאן פירות בפירות. ר"ל דרישא מיירי בקופה ומתירא שמא אינו מכוין למלאות המדה. משום הכי ליכא ודאי דאחלפינהו. ובהרא"ש רצה ג"כ לפרש כן ודחה דמה"ת הוי ודאי דאחלפינהו. ואמאי ל"א המע"ה ולזה מפרש כפירותיו היינו כפי הפירות שיש לעובד כוכבים כגון שהפקיד אצלו ב' קופות ויש לעובד כוכבים ב' קופות שניהם דמאי ואם אין לעובד כוכבים אלא קופה א' קופה א' דמאי וקופה א' ודאי מתוקן. וכתב לפרש בזה דברי הירושלמי הנ"ל עי"ש. ותמוה לי מאד על הרמב"ם והרא"ש והרע"ב. הלא סוגיא ערוכה פ"א דבכורות (דף י"א) דקאמר על מתני' דהכא א"ר אליעזר להפריש כ"ע ל"פ כו' ליתנם לכהן דת"ק ס' ודאי אחלפינהו ובעי ליתנם לכהן ור"ש סבר דמאי הרי מפורש כהראב"ד דכפירותיו היינו דחייב לעשר ודאי וצע"ג:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 3:4:2
@@ -51263,7 +51263,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:4:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:4:2)
 
 
-[אות כט] **בא"ד נתחלפה קופה זו בקופות אחרות של ישראל.**והראב"ד בהשגות הקשה הא הוי ס"ס ספק לא אחלפינהו וספק שמא אותם פירות מעושרים מבעליהם. והכ"מ תי' דמאחר דקי"ל דרוב ע"ה מעשרין ואפ"ה אחמור בהו רבנן לחוש למיעוטא אחמור בהו ג"כ לחוש לס"ס. ויש לעיין לר"ל בירושלמי בריש מסכתין ובשיטה זו אצל הרע"ב שם דהקלין שבדמאי השיתין וכו' הוא מטעם ס"ס הרי דבדמאי מהני ס"ס. ויש לחלק דכי היכי דהרוב דהוי עכ"פ תחלה חיוב מעשר אלא דרוב מעשרים ואחמור בהו רבנן ה"נ אם הס"ס הוא כה"ג דלכל צד היו פירות האלו מחוייבים בודאי במעשר אלא דב' הספיקות אם הם מעושרים. אבל בההיא דהקלין שבדמאי דיש בהם חד צד דלא נתחייבו במעשר שהם הפקר בזה מקילין. אח"ז בא לידי ספר שער המלך ומצאתי שכוונתי בזה לדעתו הגדולה (בהל' י"ט פ"א ה"ב ע"ש) ומ"מ עדיין קשה כיון דהרמב"ם והרע"ב כתבו דכפירותיו היינו דפירות עובד כוכבים פטור ממעשר. א"כ בטוחן עובד כוכבים הוי ס"ס. ספק לא החליפן וספק החליפן בשל עובד כוכבים דהא פשיטא דעובד כוכבים ג"כ באים לטוחן לטחון והוי ס"ס מעלי':
+[אות כט] **בא"ד נתחלפה קופה זו בקופות אחרות של ישראל.** והראב"ד בהשגות הקשה הא הוי ס"ס ספק לא אחלפינהו וספק שמא אותם פירות מעושרים מבעליהם. והכ"מ תי' דמאחר דקי"ל דרוב ע"ה מעשרין ואפ"ה אחמור בהו רבנן לחוש למיעוטא אחמור בהו ג"כ לחוש לס"ס. ויש לעיין לר"ל בירושלמי בריש מסכתין ובשיטה זו אצל הרע"ב שם דהקלין שבדמאי השיתין וכו' הוא מטעם ס"ס הרי דבדמאי מהני ס"ס. ויש לחלק דכי היכי דהרוב דהוי עכ"פ תחלה חיוב מעשר אלא דרוב מעשרים ואחמור בהו רבנן ה"נ אם הס"ס הוא כה"ג דלכל צד היו פירות האלו מחוייבים בודאי במעשר אלא דב' הספיקות אם הם מעושרים. אבל בההיא דהקלין שבדמאי דיש בהם חד צד דלא נתחייבו במעשר שהם הפקר בזה מקילין. אח"ז בא לידי ספר שער המלך ומצאתי שכוונתי בזה לדעתו הגדולה (בהל' י"ט פ"א ה"ב ע"ש) ומ"מ עדיין קשה כיון דהרמב"ם והרע"ב כתבו דכפירותיו היינו דפירות עובד כוכבים פטור ממעשר. א"כ בטוחן עובד כוכבים הוי ס"ס. ספק לא החליפן וספק החליפן בשל עובד כוכבים דהא פשיטא דעובד כוכבים ג"כ באים לטוחן לטחון והוי ס"ס מעלי':
 
 
 
@@ -51274,7 +51274,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:5:1)
 
 
-[אות ל] **ואת שהוא נוטל.**והא דאינו חושש לשביעית היינו דמיירי שהוא רחוק משביעית כגון רביעית וחמישית בזה אין חוששים שנשתיירו להם פירות שביעית אבל בקרוב לשביעית באמת חוששין. רשב"א פ"ק דחולין (דף ו') בשם רבינו שמואל. והא דקתני במתני' דבסמוך מודה ר"י בנותן לחמותו שביעית צ"ל רבותא נקט אפילו בנותן בשביעית ומכ"ש בקרוב לשביעית. או דשביעית היינו בזמן קרוב דיש לחוש לשביעית. אולם ברמב"ם (פ"א הי"ב מה' מעשר) משמע להדיא דדוקא בשנת שמיטה ממש אסור והרשב"א שם בשם הרמב"ן כתב דע"ה אינו חשוד כלל על שביעית והא דתני במתני' הקדום בחזקתן למעשרות ולשביעית לצדדין קתני דלשביעית קאי אכותי עיי"ש. וכ"כ התוספות כתובות (דף כ"ד ע"א) בשם ר"ת וכתבו עוד א"נ התם בודאי חשוד איירי. ועי' מה שאכתוב בגליון (פ"ה מ"ט דשביעית):
+[אות ל] **ואת שהוא נוטל.** והא דאינו חושש לשביעית היינו דמיירי שהוא רחוק משביעית כגון רביעית וחמישית בזה אין חוששים שנשתיירו להם פירות שביעית אבל בקרוב לשביעית באמת חוששין. רשב"א פ"ק דחולין (דף ו') בשם רבינו שמואל. והא דקתני במתני' דבסמוך מודה ר"י בנותן לחמותו שביעית צ"ל רבותא נקט אפילו בנותן בשביעית ומכ"ש בקרוב לשביעית. או דשביעית היינו בזמן קרוב דיש לחוש לשביעית. אולם ברמב"ם (פ"א הי"ב מה' מעשר) משמע להדיא דדוקא בשנת שמיטה ממש אסור והרשב"א שם בשם הרמב"ן כתב דע"ה אינו חשוד כלל על שביעית והא דתני במתני' הקדום בחזקתן למעשרות ולשביעית לצדדין קתני דלשביעית קאי אכותי עיי"ש. וכ"כ התוספות כתובות (דף כ"ד ע"א) בשם ר"ת וכתבו עוד א"נ התם בודאי חשוד איירי. ועי' מה שאכתוב בגליון (פ"ה מ"ט דשביעית):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 3:5:2
@@ -51282,7 +51282,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:5:2)
 
 
-[אות לא] **בתוי"ט ד"ה אר"י. ולא משום מעשרות.**לפ"ז לישנא דמודה ר"י כפשטיה דמודה לרבנן דסברי דחמותו כשכנתו ואינה חשודה להחליף מודה להו ר"י לענין שביעית דאינה חשודה להחליף. אבל הרמב"ם בפי' מפרש דדינא דר"י מעשר את שהוא נוטל בא לחלוק על ר' יוסי דאמר א"א אחראין לרמאין ועלה קאמר דמודה ר"י בנותן לחמותו פירות של שביעית דאין לו לחוש שתאכיל לאנשי ביתה פירות שביעית שלא בקדושת שביעית. דחמירא להו שביעית:
+[אות לא] **בתוי"ט ד"ה אר"י. ולא משום מעשרות.** לפ"ז לישנא דמודה ר"י כפשטיה דמודה לרבנן דסברי דחמותו כשכנתו ואינה חשודה להחליף מודה להו ר"י לענין שביעית דאינה חשודה להחליף. אבל הרמב"ם בפי' מפרש דדינא דר"י מעשר את שהוא נוטל בא לחלוק על ר' יוסי דאמר א"א אחראין לרמאין ועלה קאמר דמודה ר"י בנותן לחמותו פירות של שביעית דאין לו לחוש שתאכיל לאנשי ביתה פירות שביעית שלא בקדושת שביעית. דחמירא להו שביעית:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 3:5:3
@@ -51290,7 +51290,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:5:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/3:5:3)
 
 
-[אות לב] **בתוי"ט סד"ה אר"י. בספ"ד דבכורות.**אינו מובן דהתם לא נזכר כלל מענין חשודה להחליף. והתם מיירי רק בלקנות מהם אבל לא בנותן להם:
+[אות לב] **בתוי"ט סד"ה אר"י. בספ"ד דבכורות.** אינו מובן דהתם לא נזכר כלל מענין חשודה להחליף. והתם מיירי רק בלקנות מהם אבל לא בנותן להם:
 
 
 
@@ -51304,7 +51304,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:1:1)
 
 
-[אות לג] **הלוקח פירות ממי שאינו נאמן.**בפשוטו נראה דהך קולא דשאלה בשבת הקילו רק בע"ה אבל לא בחשוד ממש על המעשרות [ועי' בפ"י בחידושי כתובות (דף כד) ושם תמצא דדעתו דאף בחשוד סמכינן אהך קולא עיי"ש]:
+[אות לג] **הלוקח פירות ממי שאינו נאמן.** בפשוטו נראה דהך קולא דשאלה בשבת הקילו רק בע"ה אבל לא בחשוד ממש על המעשרות [ועי' בפ"י בחידושי כתובות (דף כד) ושם תמצא דדעתו דאף בחשוד סמכינן אהך קולא עיי"ש]:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 4:1:2
@@ -51312,7 +51312,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:1:2)
 
 
-[אות לד] **בתי"ט ד"ה מוצאי שבת וכו'. והאמינוהו אלא לצורך אותו שבת וכו'.**קשה לי אמאי נסמוך ע"ז להתיר האכילה דיש חשש טבל דבמיתה נתיר להפריש בשבת דהוי רק שבות ולסמוך על הרוב ועל שאילתו שכבר הוא מתוקן ואין בקריאת שמו משום מתקן. ואפשר דחיישינן שמא יאמרו דמפרישין דמאי בשבת. אבל במה שאוכל ליכא חשש דיאמרו דקמו רבנן במלתא וידעו שזה היה מעושר. וכעין זה כתבו התוס' ביבמות (דף כ"ד ע"א ד"ה וספק):
+[אות לד] **בתי"ט ד"ה מוצאי שבת וכו'. והאמינוהו אלא לצורך אותו שבת וכו'.** קשה לי אמאי נסמוך ע"ז להתיר האכילה דיש חשש טבל דבמיתה נתיר להפריש בשבת דהוי רק שבות ולסמוך על הרוב ועל שאילתו שכבר הוא מתוקן ואין בקריאת שמו משום מתקן. ואפשר דחיישינן שמא יאמרו דמפרישין דמאי בשבת. אבל במה שאוכל ליכא חשש דיאמרו דקמו רבנן במלתא וידעו שזה היה מעושר. וכעין זה כתבו התוס' ביבמות (דף כ"ד ע"א ד"ה וספק):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 4:1:3
@@ -51320,7 +51320,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:1:3)
 
 
-[אות לו] **בתוי"ט ד"ה אמר לו אחד. כסתם דספ"ד דבכורות.**בספר תפארת למשה (יו"ד סימן קי"ט) כתב דאינו מוכרח די"ל דאותו האחר אומר רק ששמע מפי המוכר שמעושרים הן ומש"ה קתני לא מצאו דאילו מצאו צריך שישאל למוכר עצמו כיון דאותו אחר א"י רק מפי מוכר עי"ש. ובספר מחנה אפרים (בהל' עדות סי' י"ב) כתב לתרץ דנהי דחשוד נאמן על אחרים מ"מ אין ע"א נאמן במידי דאתחזק איסורא כל כמה דאין בידו לתקן כדמוכח בהאשה רבה אלא דבדמאי הקילו גבי שבת. ומה שכתב הרמב"ם החשוד על הדבר מעיד על של אחרים מיירי באחר עמו עכ"ל. ולענ"ד הא בפרק האשה רבה הוא איבעיא דלא אפשיטא אם ע"א נאמן באתחזק איסורא ולפשוט ממתני' דהכא דא"נ גם אינו ברור דמקרי הכא אתחזק איסורא כיון דרוב ע"ה מעשרין אלא דחששו חז"ל משום דהוי מיעוט דשכיח עכ"פ הרוב מסלק לחזקה ועיין:
+[אות לו] **בתוי"ט ד"ה אמר לו אחד. כסתם דספ"ד דבכורות.** בספר תפארת למשה (יו"ד סימן קי"ט) כתב דאינו מוכרח די"ל דאותו האחר אומר רק ששמע מפי המוכר שמעושרים הן ומש"ה קתני לא מצאו דאילו מצאו צריך שישאל למוכר עצמו כיון דאותו אחר א"י רק מפי מוכר עי"ש. ובספר מחנה אפרים (בהל' עדות סי' י"ב) כתב לתרץ דנהי דחשוד נאמן על אחרים מ"מ אין ע"א נאמן במידי דאתחזק איסורא כל כמה דאין בידו לתקן כדמוכח בהאשה רבה אלא דבדמאי הקילו גבי שבת. ומה שכתב הרמב"ם החשוד על הדבר מעיד על של אחרים מיירי באחר עמו עכ"ל. ולענ"ד הא בפרק האשה רבה הוא איבעיא דלא אפשיטא אם ע"א נאמן באתחזק איסורא ולפשוט ממתני' דהכא דא"נ גם אינו ברור דמקרי הכא אתחזק איסורא כיון דרוב ע"ה מעשרין אלא דחששו חז"ל משום דהוי מיעוט דשכיח עכ"פ הרוב מסלק לחזקה ועיין:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 4:1:4
@@ -51328,7 +51328,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:1:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:1:4)
 
 
-[אות לה] **בתו"ח ד"ה מוצאי שבת וכו'. רק לכבוד שבת הקילו וכו' שצריך להפריש על הכל וכו'.**לפ"ז קשה על מ"ש הרמב"ם דבה"ש דמ"ש יוכל לאכול ממנו כמ"ש התי"ט והא בזה ליכא צורך שבת דהא יכול להפריש עתה בבה"ש כדקתני במתני' (ספ"ב דשבת) דספק חשיכה מעשרין את הדמאי ופשוטו אף בבה"ש דמוצאי שבת וכמ"ש בתוס' חדשים שם. והארכתי בזה בתשובה בעזה"י. גם קשה אמאי ביו"ט ב' אוכלין על פיו ואמאי א"י לעשר מס"ס. ספק דשמא מעושר כבר. וס' שמא הוא חול. כן דעת המחבר (סי' שצ"ז) דספק מוכן ביו"ט ב' כשר. ומה"ט יש לעיין במה דפסק הרמב"ם פי"ב ה"ב מהל' מעשר דאם שאלו ביו"ט א' אוכל על פיו ביו"ט ב' והוא מהירושלמי דאף דב' קדושות הן מ"מ לא נראה לעשר בינתים ואמאי לא נראה לעשר ביו"ט ב' מטעם ס"ס. וצ"ע בכל זה ואין כאן מקום לקבל ארוך:
+[אות לה] **בתו"ח ד"ה מוצאי שבת וכו'. רק לכבוד שבת הקילו וכו' שצריך להפריש על הכל וכו'.** לפ"ז קשה על מ"ש הרמב"ם דבה"ש דמ"ש יוכל לאכול ממנו כמ"ש התי"ט והא בזה ליכא צורך שבת דהא יכול להפריש עתה בבה"ש כדקתני במתני' (ספ"ב דשבת) דספק חשיכה מעשרין את הדמאי ופשוטו אף בבה"ש דמוצאי שבת וכמ"ש בתוס' חדשים שם. והארכתי בזה בתשובה בעזה"י. גם קשה אמאי ביו"ט ב' אוכלין על פיו ואמאי א"י לעשר מס"ס. ספק דשמא מעושר כבר. וס' שמא הוא חול. כן דעת המחבר (סי' שצ"ז) דספק מוכן ביו"ט ב' כשר. ומה"ט יש לעיין במה דפסק הרמב"ם פי"ב ה"ב מהל' מעשר דאם שאלו ביו"ט א' אוכל על פיו ביו"ט ב' והוא מהירושלמי דאף דב' קדושות הן מ"מ לא נראה לעשר בינתים ואמאי לא נראה לעשר ביו"ט ב' מטעם ס"ס. וצ"ע בכל זה ואין כאן מקום לקבל ארוך:
 
 
 
@@ -51339,7 +51339,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:3:1)
 
 
-[אות לז] **לקרות שם למ"ע.**אמרינן בגמ' מכות (דף יז) טעמא דר"א דע"ה מפריש מ"ע דממונא הוא [ותי' דידיה שבתוי"ט ט"ס] ופי' רש"י דר"ל מדאין בו איסור אכילה אלא גזל ואיהו אגזל עניים לא חש עכ"ל. ולתוס' יומא (דף נה ע"ב) אף דע"ה לא חשיד אגזל הכא לא חשיב ליה גזל מדהוא ממון שאין לו תובעים. ועוד כל כמה דלא הופרש לא חשיב ליה גזל עכ"ל. ולפי תירוצם ב' קשה מהכא דנימא אדרבה מה"ט אינו מפריש מ"ע שלא יהא גזל. ואולי י"ל דהתוס' ס"ל בפירוש סוגי' דמכות כנדרים (דף פד ע"ב) דטעמא דר"א דלא נחשד על מ"ע. דאילו בעי מפקיר נכסיה והוי עני ושקיל ליה ולית ליה פסידא. וזה פי' דממונא הוא ר"ל שבידו להפקיר נכסיו. אלא טעמא דרבנן שנויה במכות. דבנדרים אמרי' דטעמייהו דמירתת להפקיר דלמא זכי ביה אחרינא ובמכות אמרינן דטעמא דרבנן דטריחא ליה מלתא. ובסוגי' דנדרים תמיה לי הא ע"י הפקר לא חזי ליה דהא לא תלקט להזהיר העני על שלו ועי' תי"ט (פאה פ"ה מ"ג) א"כ הדר הו"ל גזל. ואף אם נדחוק דע"ה לא ס"ל דרשא דלא תלקט. מ"מ עכ"פ הו"ל להש"ס לומר דה"ט דרבנן דס"ל דנחשדו וצ"ע:
+[אות לז] **לקרות שם למ"ע.** אמרינן בגמ' מכות (דף יז) טעמא דר"א דע"ה מפריש מ"ע דממונא הוא [ותי' דידיה שבתוי"ט ט"ס] ופי' רש"י דר"ל מדאין בו איסור אכילה אלא גזל ואיהו אגזל עניים לא חש עכ"ל. ולתוס' יומא (דף נה ע"ב) אף דע"ה לא חשיד אגזל הכא לא חשיב ליה גזל מדהוא ממון שאין לו תובעים. ועוד כל כמה דלא הופרש לא חשיב ליה גזל עכ"ל. ולפי תירוצם ב' קשה מהכא דנימא אדרבה מה"ט אינו מפריש מ"ע שלא יהא גזל. ואולי י"ל דהתוס' ס"ל בפירוש סוגי' דמכות כנדרים (דף פד ע"ב) דטעמא דר"א דלא נחשד על מ"ע. דאילו בעי מפקיר נכסיה והוי עני ושקיל ליה ולית ליה פסידא. וזה פי' דממונא הוא ר"ל שבידו להפקיר נכסיו. אלא טעמא דרבנן שנויה במכות. דבנדרים אמרי' דטעמייהו דמירתת להפקיר דלמא זכי ביה אחרינא ובמכות אמרינן דטעמא דרבנן דטריחא ליה מלתא. ובסוגי' דנדרים תמיה לי הא ע"י הפקר לא חזי ליה דהא לא תלקט להזהיר העני על שלו ועי' תי"ט (פאה פ"ה מ"ג) א"כ הדר הו"ל גזל. ואף אם נדחוק דע"ה לא ס"ל דרשא דלא תלקט. מ"מ עכ"פ הו"ל להש"ס לומר דה"ט דרבנן דס"ל דנחשדו וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 4:3:2
@@ -51347,7 +51347,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:3:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:3:2)
 
 
-[אות לח] **בתוי"ט ד"ה אין [אדם] צריך. מ"ס לא נחשדו.**קשה לי למ"ש התוס' יומא (דף נה) עלה דהלוקח יין מבין הכותים וז"ל אע"ג שאין חשודים על הגזל עמי הארץ נמי אין חשודים על הגזל ואפ"ה חשידי על המעשרות דלא חשיב להו גזל כיון דהוא ממון שאין לו תובעים ועוד כל כמה דלא הופרש לא חשיב להו גזל עכ"ל ולפי תי' הב' איך אמרינן דלא נחשדו על מעשר עני כיון דממונא הוא. וכן חכמים ס"ל רק משום דטריחא להו. הא כיון דלא רוצים לגזול אלא כמה דלא הופרש ל"ח להו גזל. א"כ מה"ט לא מפרשו דאם יפרשו יצטרכו ליתן לעניים שלא יהיה בידם גזל וצ"ע:
+[אות לח] **בתוי"ט ד"ה אין [אדם] צריך. מ"ס לא נחשדו.** קשה לי למ"ש התוס' יומא (דף נה) עלה דהלוקח יין מבין הכותים וז"ל אע"ג שאין חשודים על הגזל עמי הארץ נמי אין חשודים על הגזל ואפ"ה חשידי על המעשרות דלא חשיב להו גזל כיון דהוא ממון שאין לו תובעים ועוד כל כמה דלא הופרש לא חשיב להו גזל עכ"ל ולפי תי' הב' איך אמרינן דלא נחשדו על מעשר עני כיון דממונא הוא. וכן חכמים ס"ל רק משום דטריחא להו. הא כיון דלא רוצים לגזול אלא כמה דלא הופרש ל"ח להו גזל. א"כ מה"ט לא מפרשו דאם יפרשו יצטרכו ליתן לעניים שלא יהיה בידם גזל וצ"ע:
 
 
 
@@ -51358,7 +51358,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:4:1)
 
 
-[אות לט] **בהרע"ב ד"ה מי שקרא שם וכו'. אבל תרומת מעשר של ודאי וכו'.**קשה לי דהא מצי למנקט בלוי שקרא שם לתרומת מעשר דלא יטלם בשבת. ובפשוטו היה נראה דנקט לדמאי לרבותא דאף דרוב ע"ה מעשרין ס"ד דלא ניחוש בזה לאיסור נתינה לכהן בשבת:
+[אות לט] **בהרע"ב ד"ה מי שקרא שם וכו'. אבל תרומת מעשר של ודאי וכו'.** קשה לי דהא מצי למנקט בלוי שקרא שם לתרומת מעשר דלא יטלם בשבת. ובפשוטו היה נראה דנקט לדמאי לרבותא דאף דרוב ע"ה מעשרין ס"ד דלא ניחוש בזה לאיסור נתינה לכהן בשבת:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 4:4:2
@@ -51366,7 +51366,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:4:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:4:2)
 
 
-[אות מ] **בהרע"ב ד"ה לא יטלם. הו"ל כמאכיל כו'.**מזה נראה ראיה ברורה לדעת רש"י ותוס' שהבאתי בריש מכילתין דצריך ליתן התרומת מעשר בחנם לכהן ולא למוכרה. דלדעת הטור שמוכרה לכהן. א"כ במה שמאכילם בחנם הוי כנותן להם מכיסו ואמאי צריך להודיעם:
+[אות מ] **בהרע"ב ד"ה לא יטלם. הו"ל כמאכיל כו'.** מזה נראה ראיה ברורה לדעת רש"י ותוס' שהבאתי בריש מכילתין דצריך ליתן התרומת מעשר בחנם לכהן ולא למוכרה. דלדעת הטור שמוכרה לכהן. א"כ במה שמאכילם בחנם הוי כנותן להם מכיסו ואמאי צריך להודיעם:
 
 
 
@@ -51377,7 +51377,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:5:1)
 
 
-[אות מא] **בהרע"ב סד"ה אינו נאמן כו'. דהא אינו רשאי ליקח.**משמע דוקא כשאמר לו שיקח מאיש פלוני אבל באמר לו סתם קח לי ממי שהוא נאמן והוא אומר שלקח מאיש פלוני שידוע לנו שהוא נאמן לא מהני. דאף דאפשר לגלויי מ"מ מצי לאשתמוטי כיון דלא אמר ליה ביחוד מאיש פלוני היה אצלי מלתא דלא רמיא ולקחתי מאחר שמוחזק אצלי לנאמן. ואולם מדברי הטור בשם הרשב"א ביו"ד (ססי' קיט) מבואר דס"ל דאף בכה"ג נאמן. ובאמת לכאורה לישנא דמתניתין מורה כהרע"ב מדקתני דאומר לו קח מאיש פלוני נאמן הא לא תלי באמירתו אלא באמירת השליח דאם אומר מאיש פלוני לקחתי דנאמן. וצ"ע:
+[אות מא] **בהרע"ב סד"ה אינו נאמן כו'. דהא אינו רשאי ליקח.** משמע דוקא כשאמר לו שיקח מאיש פלוני אבל באמר לו סתם קח לי ממי שהוא נאמן והוא אומר שלקח מאיש פלוני שידוע לנו שהוא נאמן לא מהני. דאף דאפשר לגלויי מ"מ מצי לאשתמוטי כיון דלא אמר ליה ביחוד מאיש פלוני היה אצלי מלתא דלא רמיא ולקחתי מאחר שמוחזק אצלי לנאמן. ואולם מדברי הטור בשם הרשב"א ביו"ד (ססי' קיט) מבואר דס"ל דאף בכה"ג נאמן. ובאמת לכאורה לישנא דמתניתין מורה כהרע"ב מדקתני דאומר לו קח מאיש פלוני נאמן הא לא תלי באמירתו אלא באמירת השליח דאם אומר מאיש פלוני לקחתי דנאמן. וצ"ע:
 
 
 
@@ -51388,7 +51388,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:6:1)
 
 
-[אות מב] **בתי"ט ד"ה אמר לו. אמר לו איש פלוני.**ולפ"ז הפירוש א"ל אחד אני. היינו שאני הנאמן. א"נ לגבי עצמו. אבל א"ל איש פלוני נאמן הר"ז נאמן. ובאמת גם כפי הגירסא שלפנינו איש פלוני יש לפרש וכאילו קתני אבל א"ל איש פלוני. אך התוס' בכתובות העתיקו נוסח המשנה א"ל אין אני נאמן איש פלוני נאמן. מש"ה פירשו דאומר ומעיד על עצמו שא"נ רק דאיש פלוני הוא הנאמן מש"ה הקשו שם מה שהקשו. ועי' בפ"י שם:
+[אות מב] **בתי"ט ד"ה אמר לו. אמר לו איש פלוני.** ולפ"ז הפירוש א"ל אחד אני. היינו שאני הנאמן. א"נ לגבי עצמו. אבל א"ל איש פלוני נאמן הר"ז נאמן. ובאמת גם כפי הגירסא שלפנינו איש פלוני יש לפרש וכאילו קתני אבל א"ל איש פלוני. אך התוס' בכתובות העתיקו נוסח המשנה א"ל אין אני נאמן איש פלוני נאמן. מש"ה פירשו דאומר ומעיד על עצמו שא"נ רק דאיש פלוני הוא הנאמן מש"ה הקשו שם מה שהקשו. ועי' בפ"י שם:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 4:6:2
@@ -51396,7 +51396,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:6:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:6:2)
 
 
-[אות מג] **בתוי"ט ד"ה הר"ז נאמן. ומתני' דר"פ.**והפר"ח והתפל"מ ביו"ד (סי' קי"ט) כוונו לדבר אחד דפרכת הירושלמי לאו מדין חשוד על הדבר. דאף לרשב"ג דס"ל דחשוד נאמן בשל אחרים זהו במעיד על המאכל שהוא מותר. אבל הכא דמעיד על האיש ההוא שהוא נאמן למעשרות בזה לא מהני עדות ע"א. דלהחזיקו לגברא נאמן בעי' ב' עדים עי"ש:
+[אות מג] **בתוי"ט ד"ה הר"ז נאמן. ומתני' דר"פ.** והפר"ח והתפל"מ ביו"ד (סי' קי"ט) כוונו לדבר אחד דפרכת הירושלמי לאו מדין חשוד על הדבר. דאף לרשב"ג דס"ל דחשוד נאמן בשל אחרים זהו במעיד על המאכל שהוא מותר. אבל הכא דמעיד על האיש ההוא שהוא נאמן למעשרות בזה לא מהני עדות ע"א. דלהחזיקו לגברא נאמן בעי' ב' עדים עי"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 4:6:3
@@ -51404,7 +51404,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:6:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/4:6:3)
 
 
-[אות מד] **בתי"ט ד"ה מי כאן. לרבותא דר"י נקט.**והא דקתני במתני' דהכא הרי אלו נאמנים לאו דוקא. דאינו חושש על נאמנותו דלאו לענין איסור והיתר קאמר. הרא"ש:
+[אות מד] **בתי"ט ד"ה מי כאן. לרבותא דר"י נקט.** והא דקתני במתני' דהכא הרי אלו נאמנים לאו דוקא. דאינו חושש על נאמנותו דלאו לענין איסור והיתר קאמר. הרא"ש:
 
 
 
@@ -51418,7 +51418,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:1:1)
 
 
-[אות מה] **בהרע"ב ד"ה הלוקח. כשהנחתום מוכר במדה גסה כו'.**זהו בשינויא דר' אלעזר בירושלמי אבל ר' יוחנן משני שם דלעיל בעושה בטהרה. וכאן בעושה בטומאה. ופי' הר"ש (בפ' דלעיל) דבעושה בטהרה הנחתום מפריש כיון דראוי לכהן לאכילה אבל בעושה בטומאה שלקח מע"ה כשהוכשרו דנטמאו לא הטריחו להמוכר להפריש כיון דלא חזי לכהן אלא להסקה ויפריש הלוקח. ומדברי הרמב"ם (פ"י הי"ב מהל' מעשר) משמע דפסק כר"י כמ"ש הכ"מ שם. והא דלא משני הירושלמי בקיצור דהכא מיירי בלוקח מנחתום ע"ה צ"ל דמשמע ליה דנחתום דהכא כנחתום דלעיל הכל בחבר (הר"ש בפ"ב):
+[אות מה] **בהרע"ב ד"ה הלוקח. כשהנחתום מוכר במדה גסה כו'.** זהו בשינויא דר' אלעזר בירושלמי אבל ר' יוחנן משני שם דלעיל בעושה בטהרה. וכאן בעושה בטומאה. ופי' הר"ש (בפ' דלעיל) דבעושה בטהרה הנחתום מפריש כיון דראוי לכהן לאכילה אבל בעושה בטומאה שלקח מע"ה כשהוכשרו דנטמאו לא הטריחו להמוכר להפריש כיון דלא חזי לכהן אלא להסקה ויפריש הלוקח. ומדברי הרמב"ם (פ"י הי"ב מהל' מעשר) משמע דפסק כר"י כמ"ש הכ"מ שם. והא דלא משני הירושלמי בקיצור דהכא מיירי בלוקח מנחתום ע"ה צ"ל דמשמע ליה דנחתום דהכא כנחתום דלעיל הכל בחבר (הר"ש בפ"ב):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 5:1:2
@@ -51426,7 +51426,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:1:2)
 
 
-[אות מו] **בהרע"ב ד"ה והשאר חלה. א' ממ"ח.**מ"ש בתו' חדשים דסתם קונה מנחתום הוא פלטר אבל בעה"ב צריך להפריש א' מכ"ד א"צ לזה כיון דמיירי בלקח הנחתום מע"ה דהכל בחזקת טומאה והוי כמו נטמאה העיסה דמפריש א' ממ"ח כדאי' במתני' (רפ"ב) דחלה:
+[אות מו] **בהרע"ב ד"ה והשאר חלה. א' ממ"ח.** מ"ש בתו' חדשים דסתם קונה מנחתום הוא פלטר אבל בעה"ב צריך להפריש א' מכ"ד א"צ לזה כיון דמיירי בלקח הנחתום מע"ה דהכל בחזקת טומאה והוי כמו נטמאה העיסה דמפריש א' ממ"ח כדאי' במתני' (רפ"ב) דחלה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 5:1:3
@@ -51434,7 +51434,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:1:3)
 
 
-[אות מז] **בתוי"ט ד"ה ושאר מעשר וכו'. הלכך קובע מקום וכו'.**קשה לי דבמתני' שאח"ז דמיירי בודאי טבל כמ"ש התי"ט שם בשם הר"ש וצריך ליתן המעשר ראשון ללוי ואעפ"כ קתני זה שעשיתי וכו' ושאר מעשר סמוך לו וצ"ע:
+[אות מז] **בתוי"ט ד"ה ושאר מעשר וכו'. הלכך קובע מקום וכו'.** קשה לי דבמתני' שאח"ז דמיירי בודאי טבל כמ"ש התי"ט שם בשם הר"ש וצריך ליתן המעשר ראשון ללוי ואעפ"כ קתני זה שעשיתי וכו' ושאר מעשר סמוך לו וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 5:1:4
@@ -51442,7 +51442,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:1:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:1:4)
 
 
-[אות מח] **בתי"ט ד"ה והשאר חלה. וא"ת הרי חלה.**בירושלמי איתא ולמה קדמה ראשון מפני שקדמה לגורן. והרי שני קדמה לגורן הראשון קדמה לגורן וכתיב בו ראשית. שני אע"פ שקדמה לגורן אין כתיב בו ראשית עכ"ל. והובא בר"ש. משמע דהטעם דראשון כיון דלענין ראשית שניהם שוין שוב אזלינן בתר מעלה שיש לראשון יותר מחלה שקדמה לגורן משא"כ שני אע"פ שקדם חיובו בגורן מ"מ אין בו מעלה לקרוא ראשית כמו חלה מש"ה חלה עדיפא וא"כ אין מקום לקושית התי"ט:
+[אות מח] **בתי"ט ד"ה והשאר חלה. וא"ת הרי חלה.** בירושלמי איתא ולמה קדמה ראשון מפני שקדמה לגורן. והרי שני קדמה לגורן הראשון קדמה לגורן וכתיב בו ראשית. שני אע"פ שקדמה לגורן אין כתיב בו ראשית עכ"ל. והובא בר"ש. משמע דהטעם דראשון כיון דלענין ראשית שניהם שוין שוב אזלינן בתר מעלה שיש לראשון יותר מחלה שקדמה לגורן משא"כ שני אע"פ שקדם חיובו בגורן מ"מ אין בו מעלה לקרוא ראשית כמו חלה מש"ה חלה עדיפא וא"כ אין מקום לקושית התי"ט:
 
 
 
@@ -51453,7 +51453,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:3:1)
 
 
-[אות מט] **בר"ב ד"ה ר"י אוסר. אפילו מדפוס א' אסר.**בתוס' ב"מ (דף נ"ו ד"ה הלוקח). כתבו דר"י אוסר בצוננת על החמה היכי שהם מדפוסים הרבה דיש בהו תרתי לריעותא ע"ש:
+[אות מט] **בר"ב ד"ה ר"י אוסר. אפילו מדפוס א' אסר.** בתוס' ב"מ (דף נ"ו ד"ה הלוקח). כתבו דר"י אוסר בצוננת על החמה היכי שהם מדפוסים הרבה דיש בהו תרתי לריעותא ע"ש:
 
 
 
@@ -51464,7 +51464,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:4:1)
 
 
-[אות נ] **מעשר מכל טפוס וטפוס.**ותו ליכא למיחש דלעולם משונה טפוס של נחתום זה משל אחר כ"כ בהר"ש ע"ש וממילא בלוקח מן המנפול דלוקח מן הרבה פלטרין כמ"ש הר"ב והר"ש צריך לעשר מכל ככר דשמא לקח מן הרבה פלטרין שלקחו מנחתום אחד ופלטר אחד עישר ואחד לא עישר. ומ"ש הרמב"ם (פי"ד ה"ו מהלכות מעשר) גבי מנפול ג"כ לעשר מכל דפוס. היינו לטעמי' שכתב שם הטעם שהמנפול לוקח משני נחתומים. אבל לפי' הרע"ב שהמנפול לוקח מפלטרין הדבר ברור שצריך לעשר מכל ככר. ומהתימה בזה על המל"מ שכתב שם בפשיטות גם לשיטת הר"ש דא"צ לעשר רק מכל דפוס וצ"ע. ונ"ל דהטעם דמתני' מיירי היכי דאין הנחתומין והפלטרין מחוייבין לעשר דהם משפיעים במדה גסה כמ"ש הר"ב בר"פ. וא"כ מסתמא לא עישרו הם. אלא דהחשש דהמנפול לקח מב' פלטרין ואפשר דהפלטרין לקחו מב' נחתומין שאחד קנה ממעשר וא' קנה משאינו מעשר. וא"כ בדפוס א' דהכל מנחתום אחד יכול לעשר מזה על זה:
+[אות נ] **מעשר מכל טפוס וטפוס.** ותו ליכא למיחש דלעולם משונה טפוס של נחתום זה משל אחר כ"כ בהר"ש ע"ש וממילא בלוקח מן המנפול דלוקח מן הרבה פלטרין כמ"ש הר"ב והר"ש צריך לעשר מכל ככר דשמא לקח מן הרבה פלטרין שלקחו מנחתום אחד ופלטר אחד עישר ואחד לא עישר. ומ"ש הרמב"ם (פי"ד ה"ו מהלכות מעשר) גבי מנפול ג"כ לעשר מכל דפוס. היינו לטעמי' שכתב שם הטעם שהמנפול לוקח משני נחתומים. אבל לפי' הרע"ב שהמנפול לוקח מפלטרין הדבר ברור שצריך לעשר מכל ככר. ומהתימה בזה על המל"מ שכתב שם בפשיטות גם לשיטת הר"ש דא"צ לעשר רק מכל דפוס וצ"ע. ונ"ל דהטעם דמתני' מיירי היכי דאין הנחתומין והפלטרין מחוייבין לעשר דהם משפיעים במדה גסה כמ"ש הר"ב בר"פ. וא"כ מסתמא לא עישרו הם. אלא דהחשש דהמנפול לקח מב' פלטרין ואפשר דהפלטרין לקחו מב' נחתומין שאחד קנה ממעשר וא' קנה משאינו מעשר. וא"כ בדפוס א' דהכל מנחתום אחד יכול לעשר מזה על זה:
 
 
 
@@ -51475,8 +51475,8 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:5:1)
 
 
-[אות נא] **בר"ב ד"ה בולל. יש בלילה בדבר היבש.**והרא"ש כתב א"נ בדמאי הקילו עיי"ש. וכן הוא בירושלמי. אבל בודאי טבל אף דתרומת פירות דרבנן אין מקילין לומר שיש בילה. ורק בדמאי דקיל הקילו. וזה ליכא למימר דמש"ה הקילו דהוי תרתי דרבנן תרומת פירות וגם דמאי. דהא משמע דבפרוסת פת הטעם משום דאין נבללין אבל אילו היה נבלל היה מותר אף דתרומות פת דאורייתא. וע"כ דמשום דמאי לחוד וכ"כ בטורי אבן ר"ה (דף יג ע"ב ד"ה כיצד):
-**בתי"ט ד"ה אבל בזמן וכו'. וחיישינן שמא.**הלח"מ כתב לפרש דבזמן שמתנה מרובה היינו שיש לו הרבה לא הטריחו לעשר מכל אחד. אבל בזמן שמתנה מועטת ונקל לעשר מכל אחד ואחד צריך להפריש וזהו פי' הירושלמי. דאיתא התם בדמאי התירו לומר דיש בלילה דתנא ר"י אומר בזמן שמתנה מרובה וכו' והיינו מדמחלק בין מרובה למועט ע"כ הטעם דמקולי דמאי ולא הקילו רק במרובה עי"ש:
+[אות נא] **בר"ב ד"ה בולל. יש בלילה בדבר היבש.** והרא"ש כתב א"נ בדמאי הקילו עיי"ש. וכן הוא בירושלמי. אבל בודאי טבל אף דתרומת פירות דרבנן אין מקילין לומר שיש בילה. ורק בדמאי דקיל הקילו. וזה ליכא למימר דמש"ה הקילו דהוי תרתי דרבנן תרומת פירות וגם דמאי. דהא משמע דבפרוסת פת הטעם משום דאין נבללין אבל אילו היה נבלל היה מותר אף דתרומות פת דאורייתא. וע"כ דמשום דמאי לחוד וכ"כ בטורי אבן ר"ה (דף יג ע"ב ד"ה כיצד):
+**בתי"ט ד"ה אבל בזמן וכו'. וחיישינן שמא.** הלח"מ כתב לפרש דבזמן שמתנה מרובה היינו שיש לו הרבה לא הטריחו לעשר מכל אחד. אבל בזמן שמתנה מועטת ונקל לעשר מכל אחד ואחד צריך להפריש וזהו פי' הירושלמי. דאיתא התם בדמאי התירו לומר דיש בלילה דתנא ר"י אומר בזמן שמתנה מרובה וכו' והיינו מדמחלק בין מרובה למועט ע"כ הטעם דמקולי דמאי ולא הקילו רק במרובה עי"ש:
 
 
 
@@ -51487,7 +51487,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:6:1)
 
 
-[אות נג] **ברע"ב ד"ה ואפילו מאותו הסוג. במס' כלים.**פט"ז מ"ג:
+[אות נג] **ברע"ב ד"ה ואפילו מאותו הסוג. במס' כלים.** פט"ז מ"ג:
 
 
 
@@ -51498,7 +51498,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:8:1)
 
 
-[אות נד] **בתו"ח ד"ה תוי"ט ד"ה אע"פ שאמרו וכו'. והוי מן החיוב על הפטור קמ"ל.**דברים אלו תמוהים. דלפמ"ש מקודם דהא דאין מוכרים טבל אלא לצורך דאין רשאי להוציא פירות מחיוב דאורייתא. מזה ממילא מוכח דאצל הלוקח יהיה פטור. א"כ איך קאמר אע"פ שאמרו וכו' הא אדרבא כיון דאין מוכרים וכו' משום שאצל הלוקח יהיה פטור מדאורייתא מזה הטעם מעשר מזה על זה. כיון דשניהם פטורים מדאורייתא:
+[אות נד] **בתו"ח ד"ה תוי"ט ד"ה אע"פ שאמרו וכו'. והוי מן החיוב על הפטור קמ"ל.** דברים אלו תמוהים. דלפמ"ש מקודם דהא דאין מוכרים טבל אלא לצורך דאין רשאי להוציא פירות מחיוב דאורייתא. מזה ממילא מוכח דאצל הלוקח יהיה פטור. א"כ איך קאמר אע"פ שאמרו וכו' הא אדרבא כיון דאין מוכרים וכו' משום שאצל הלוקח יהיה פטור מדאורייתא מזה הטעם מעשר מזה על זה. כיון דשניהם פטורים מדאורייתא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 5:8:2
@@ -51506,7 +51506,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:8:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:8:2)
 
 
-[אות נה] **בא"ד אפילו הטבל מועט מותר.**זה נסתר מסוגיא ערוכה מנחות (דף לא ע"א) דקתני בברייתא פ"א נתערב לי טבל בחולין ושאלתי את ר"ט ואמר לי לך קח מן השוק ועשר עליו. קסבר מדאוריי' ברוב בטל ורוב ע"ה מעשרין הן. הרי דדוקא לוקח דמאי ומטעם רוב ע"ה מעשרין. אבל לוקח ודאי לא. דהוי מפריש מן החיוב על הפטור. אף דלוקח פטור מדאורייתא צ"ל כמ"ש תוס' שם דמ"מ דמי יותר לחיוב נגד טבל דבטל ברוב:
+[אות נה] **בא"ד אפילו הטבל מועט מותר.** זה נסתר מסוגיא ערוכה מנחות (דף לא ע"א) דקתני בברייתא פ"א נתערב לי טבל בחולין ושאלתי את ר"ט ואמר לי לך קח מן השוק ועשר עליו. קסבר מדאוריי' ברוב בטל ורוב ע"ה מעשרין הן. הרי דדוקא לוקח דמאי ומטעם רוב ע"ה מעשרין. אבל לוקח ודאי לא. דהוי מפריש מן החיוב על הפטור. אף דלוקח פטור מדאורייתא צ"ל כמ"ש תוס' שם דמ"מ דמי יותר לחיוב נגד טבל דבטל ברוב:
 
 
 
@@ -51517,7 +51517,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:9:1)
 
 
-[אות נו] **בתי"ט בד"ה על של כותים. גירי אמת הן.**לא ידענא למאי צריך התוי"ט לזה הא אף אם גירי אריות לא גרעי מעובד כוכבים. והרי משנתינו ס"ל דתורמין משל ישראל על של עובד כוכבים ומה"ט תמוה לי על דברי רש"י גיטין (דף כה ע"א) ד"ה מבין הכותים וכותים גירי אמת ואין א"י נפקעת מקדושתה. הא התם דקתני דברי ר"מ ור"י. והם הא ס"ל במנחות (דף ס"ו) דאפילו משל עובד כוכבים על של ישראל מעשרים. א"כ גם בעובדי כוכבים אין א"י נפקעת מקדושתה דאין קנין. ור' יוסי ור"ש דפליגי התם דאוסרים הא הם ס"ל באמת במנחות שם דכותים גירי אריות. וע"כ הא דאוסרים היינו מדרבנן דגם בשל עובדי כוכבים חייב מדרבנן. עכ"פ מ"ש רש"י דגירי אמת צע"ג:
+[אות נו] **בתי"ט בד"ה על של כותים. גירי אמת הן.** לא ידענא למאי צריך התוי"ט לזה הא אף אם גירי אריות לא גרעי מעובד כוכבים. והרי משנתינו ס"ל דתורמין משל ישראל על של עובד כוכבים ומה"ט תמוה לי על דברי רש"י גיטין (דף כה ע"א) ד"ה מבין הכותים וכותים גירי אמת ואין א"י נפקעת מקדושתה. הא התם דקתני דברי ר"מ ור"י. והם הא ס"ל במנחות (דף ס"ו) דאפילו משל עובד כוכבים על של ישראל מעשרים. א"כ גם בעובדי כוכבים אין א"י נפקעת מקדושתה דאין קנין. ור' יוסי ור"ש דפליגי התם דאוסרים הא הם ס"ל באמת במנחות שם דכותים גירי אריות. וע"כ הא דאוסרים היינו מדרבנן דגם בשל עובדי כוכבים חייב מדרבנן. עכ"פ מ"ש רש"י דגירי אמת צע"ג:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 5:9:2
@@ -51525,7 +51525,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:9:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:9:2)
 
 
-[אות נז] **בא"ד בסופו כדתני בהשוכר.**נ"ל שצ"ל ועוד דסמכו כותים על הא דדרשי' ואכלת ולא מוכר וכ"ה בתוס' יומא (דף נה ע"ב):
+[אות נז] **בא"ד בסופו כדתני בהשוכר.** נ"ל שצ"ל ועוד דסמכו כותים על הא דדרשי' ואכלת ולא מוכר וכ"ה בתוס' יומא (דף נה ע"ב):
 
 
 
@@ -51536,7 +51536,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:10:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:10:1)
 
 
-[אות נח] **עד שיוציא עליה תרומה ומעשרות.**בהרמב"ם (פ"ה הט"ו מה"ת) כת' עד שיוציא עליה תרומות ומעשרות ממקום אחר. וכ"ה הנוסחא בסוגיא דיבמות (דף פט) שהובא שם משנה זו ובתוס' שם אור"י דמיניה וביה לא משום דלא ליתי לאכול השירים לזרים כיון שנקרא עליו שם מעשר לא יזהרו עליו לשומרו בדרך תרומה וכולא גריוא תרומה מדרבנן דהא מתקן ביה שאינו נקוב:
+[אות נח] **עד שיוציא עליה תרומה ומעשרות.** בהרמב"ם (פ"ה הט"ו מה"ת) כת' עד שיוציא עליה תרומות ומעשרות ממקום אחר. וכ"ה הנוסחא בסוגיא דיבמות (דף פט) שהובא שם משנה זו ובתוס' שם אור"י דמיניה וביה לא משום דלא ליתי לאכול השירים לזרים כיון שנקרא עליו שם מעשר לא יזהרו עליו לשומרו בדרך תרומה וכולא גריוא תרומה מדרבנן דהא מתקן ביה שאינו נקוב:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 5:10:2
@@ -51544,7 +51544,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:10:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:10:2)
 
 
-[אות נט] **בהרע"ב ד"ה תרומה וכו'. דמן הפטור על החיוב הפריש.**וכ"כ הרא"ש ולא ידעתי למה לא קאמר בפשוטו. דמדאינו נקוב מדרבנן לגבי דרבנן הוי מחיוב על החיוב. והו"ל תרומה מדרבנן. וכיון דמדאורייתא הו"ל מפטור על החיוב להכי לא מפטר נקוב בתרומה הזאת. ואולי י"ל דמדינא הו"ל קריאת שם בטעות דהיה רק אדעתא למפטר הנקוב והרי לא נפטר וצ"ע:
+[אות נט] **בהרע"ב ד"ה תרומה וכו'. דמן הפטור על החיוב הפריש.** וכ"כ הרא"ש ולא ידעתי למה לא קאמר בפשוטו. דמדאינו נקוב מדרבנן לגבי דרבנן הוי מחיוב על החיוב. והו"ל תרומה מדרבנן. וכיון דמדאורייתא הו"ל מפטור על החיוב להכי לא מפטר נקוב בתרומה הזאת. ואולי י"ל דמדינא הו"ל קריאת שם בטעות דהיה רק אדעתא למפטר הנקוב והרי לא נפטר וצ"ע:
 
 
 
@@ -51555,7 +51555,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:11:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:11:1)
 
 
-[אות ס] **תרם מן הדמאי על הדמאי.**קשה לי הא הוי ס"ס שמא שניהם אינם מעושרי' או שניהם מעושרים. ובטורי אבן הקשה כעין זה אמאי טומטום אינו מוציא מינו הא הוי ס"ס. שמא שניהם זכרים או שניהם נקבות ותירץ דא"כ גם הך טומטום יוציא אחר והוי ב' ספיקות דסתרי עיי"ש. וזה ל"ש הכא דלאחר שתרם עליו א"י להפריש ממנו למק"א. ולדברי הכ"מ שכתבתי (פ"ג מ"ד) ניחא [אב"ה עי' בתשובת אבא מארי חלק א' מה שכתב על דברי הטורי אבן]:
+[אות ס] **תרם מן הדמאי על הדמאי.** קשה לי הא הוי ס"ס שמא שניהם אינם מעושרי' או שניהם מעושרים. ובטורי אבן הקשה כעין זה אמאי טומטום אינו מוציא מינו הא הוי ס"ס. שמא שניהם זכרים או שניהם נקבות ותירץ דא"כ גם הך טומטום יוציא אחר והוי ב' ספיקות דסתרי עיי"ש. וזה ל"ש הכא דלאחר שתרם עליו א"י להפריש ממנו למק"א. ולדברי הכ"מ שכתבתי (פ"ג מ"ד) ניחא [אב"ה עי' בתשובת אבא מארי חלק א' מה שכתב על דברי הטורי אבן]:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 5:11:2
@@ -51563,7 +51563,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:11:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/5:11:2)
 
 
-[אות סא] **בהרע"ב ד"ה תרומה. ורוב ע"ה מעשרין וכו'.**תמיה לי דכמו דיחזור ויתרום דחיישינן מה שהפריש הוי ממעושר והך הוא טבל והוי מפטור על החיוב ונשאר בטבלו. הא ניחוש ג"כ בהיפוך דשמא מה שהפריש הוא טבל והך מעושר ומפריש מן החיוב על הפטור ונשאר בטבל. ואפשר כיון שנותנו לכהן ואוכל בקדושת תרומה לא גזרו עליו חששות דדמאי. כמו דמצינו לעיל (פ"א מ"ג) בחלה ובמעשר שני ובמדומע דלא אסרו משום דמאי. ואף דיש לחלק דהתם בודאי הוי קדושת חלה וכן אינך אבל הכא ע"ג גופא דנין דשמא הוי מן החיוב על הפטור ולא חלה עליו שם תרומה. מ"מ י"ל כיון דמחזיקים ליה בקדושה כדין תרומה ל"ג בו חששות דדמאי ואף לר' אושעיא הובא בתוי"ט שם דמיירי בחלת ע"ה ומשום דאימת קדשים עליו. צ"ל דהכא דלחוש כולי האי שאחד מעושר ואחד אינו מעושר לא החמירו כיון דקדושת תרומה עליו ודו"ק:
+[אות סא] **בהרע"ב ד"ה תרומה. ורוב ע"ה מעשרין וכו'.** תמיה לי דכמו דיחזור ויתרום דחיישינן מה שהפריש הוי ממעושר והך הוא טבל והוי מפטור על החיוב ונשאר בטבלו. הא ניחוש ג"כ בהיפוך דשמא מה שהפריש הוא טבל והך מעושר ומפריש מן החיוב על הפטור ונשאר בטבל. ואפשר כיון שנותנו לכהן ואוכל בקדושת תרומה לא גזרו עליו חששות דדמאי. כמו דמצינו לעיל (פ"א מ"ג) בחלה ובמעשר שני ובמדומע דלא אסרו משום דמאי. ואף דיש לחלק דהתם בודאי הוי קדושת חלה וכן אינך אבל הכא ע"ג גופא דנין דשמא הוי מן החיוב על הפטור ולא חלה עליו שם תרומה. מ"מ י"ל כיון דמחזיקים ליה בקדושה כדין תרומה ל"ג בו חששות דדמאי ואף לר' אושעיא הובא בתוי"ט שם דמיירי בחלת ע"ה ומשום דאימת קדשים עליו. צ"ל דהכא דלחוש כולי האי שאחד מעושר ואחד אינו מעושר לא החמירו כיון דקדושת תרומה עליו ודו"ק:
 
 
 
@@ -51577,7 +51577,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/6:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/6:2:1)
 
 
-[אות סג] **בתוי"ט ד"ה מעשר ונותן לו. הלכך לא הוי אלא קנס.**ואע"ג דלוקח מעובד כוכבים חייב מדרבנן הנ"מ בלוקח לאכילה משא"כ הכא קנסא בעלמא כדי שתשאר בורה ביד העובד כוכבים, אע"ג דמה"ט היה ראוי לקנוס גם במקבל מ"מ לא קנסו אלא בחוכר דדמי יותר לפורע חובו. (הר"ש):
+[אות סג] **בתוי"ט ד"ה מעשר ונותן לו. הלכך לא הוי אלא קנס.** ואע"ג דלוקח מעובד כוכבים חייב מדרבנן הנ"מ בלוקח לאכילה משא"כ הכא קנסא בעלמא כדי שתשאר בורה ביד העובד כוכבים, אע"ג דמה"ט היה ראוי לקנוס גם במקבל מ"מ לא קנסו אלא בחוכר דדמי יותר לפורע חובו. (הר"ש):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 6:2:2
@@ -51585,7 +51585,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/6:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/6:2:2)
 
 
-[אות סב] **בר"ב ד"ה שדה. וכשיכבד עליו המעשר.**זהו כפי' רש"י בב"מ (דף קא ע"א) אבל תוס' כתבו שם בשם ר"ח דהטעם כדי שיכבד עליו המעשר וימנע מלקבלה ויהא השדה בורה ביד העובד כוכבים ויצטרך למוכרה, ולאחר לא הוצרכו לקנות דבלא"ה שומע לנו מלקבלו אבל יורש דחביבא ליה לא יועיל אזהרה. וכה"ג כ' הרמב"ם בפי' ובחבורו. ובהרא"ש (במתני' א') משמע דס"ל כפי' תוס' וכאן במשנה פי' כפירש"י עי"ש:
+[אות סב] **בר"ב ד"ה שדה. וכשיכבד עליו המעשר.** זהו כפי' רש"י בב"מ (דף קא ע"א) אבל תוס' כתבו שם בשם ר"ח דהטעם כדי שיכבד עליו המעשר וימנע מלקבלה ויהא השדה בורה ביד העובד כוכבים ויצטרך למוכרה, ולאחר לא הוצרכו לקנות דבלא"ה שומע לנו מלקבלו אבל יורש דחביבא ליה לא יועיל אזהרה. וכה"ג כ' הרמב"ם בפי' ובחבורו. ובהרא"ש (במתני' א') משמע דס"ל כפי' תוס' וכאן במשנה פי' כפירש"י עי"ש:
 
 
 
@@ -51596,7 +51596,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/6:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/6:4:1)
 
 
-[אות סד] **בתוי"ט ד"ה ר"י. בסופו. דאין מעשר שני נמכר בירושלים.**ובירושלים אין דעתו לטרוח מסתמא ע"כ כצ"ל:
+[אות סד] **בתוי"ט ד"ה ר"י. בסופו. דאין מעשר שני נמכר בירושלים.** ובירושלים אין דעתו לטרוח מסתמא ע"כ כצ"ל:
 
 
 
@@ -51607,7 +51607,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/6:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/6:7:1)
 
 
-[אות סה] **בתוי"ט ד"ה וחלקו בכ"מ שהוא. דהכא שכבר חלקו כי חזרו ונתערבו.**וכ"כ התוס' להדיא בתמורה הובא בתוי"ט (פ"ו מ"ג) דתמורה:
+[אות סה] **בתוי"ט ד"ה וחלקו בכ"מ שהוא. דהכא שכבר חלקו כי חזרו ונתערבו.** וכ"כ התוס' להדיא בתמורה הובא בתוי"ט (פ"ו מ"ג) דתמורה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 6:7:2
@@ -51615,7 +51615,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/6:7:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/6:7:2)
 
 
-[אות סו] **בר"ב בסד"ה וחלקו וכו'. וחצי חלק חבירו בידו.**דדנין דהחצי שבידו חציו שלו וחציו של חבירו ומכאן ראיה לדברי רש"י גיטין (דף מ"ז ע"ב) דאם א"ב אין לך כל חטה וחטה שאינו של שניהם. דאילו לשיטת תוס' שם דאם א"ב אפשר שהגיע לו כל חלק של חבירו. א"כ הכא אמאי אינו חייב לעשר שנית על כל החצי שבידו דשמא הכל של ע"ה. ואולם ממ"ש הר"ש תחלה בדברי ר"א שבירושל' מ"מ קרי ליה דמאי לפי שהוא ספק שמא חלקו בידו הוא וכו' וממילא הוי ספק דשמא הגיע לו רק חלק חבירו והיינו כשיטת התוספות אם כן משמע דר' אליעזר ור"י פליגי בפלוגתא דרש"י ותוס' הנ"ל וצ"ע:
+[אות סו] **בר"ב בסד"ה וחלקו וכו'. וחצי חלק חבירו בידו.** דדנין דהחצי שבידו חציו שלו וחציו של חבירו ומכאן ראיה לדברי רש"י גיטין (דף מ"ז ע"ב) דאם א"ב אין לך כל חטה וחטה שאינו של שניהם. דאילו לשיטת תוס' שם דאם א"ב אפשר שהגיע לו כל חלק של חבירו. א"כ הכא אמאי אינו חייב לעשר שנית על כל החצי שבידו דשמא הכל של ע"ה. ואולם ממ"ש הר"ש תחלה בדברי ר"א שבירושל' מ"מ קרי ליה דמאי לפי שהוא ספק שמא חלקו בידו הוא וכו' וממילא הוי ספק דשמא הגיע לו רק חלק חבירו והיינו כשיטת התוספות אם כן משמע דר' אליעזר ור"י פליגי בפלוגתא דרש"י ותוס' הנ"ל וצ"ע:
 
 
 
@@ -51626,7 +51626,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/6:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/6:8:1)
 
 
-[אות סז] **בתוי"ט ד"ה טול אתה חטים. ה"נ בקמותיה.**הקשה בתוס' חדשים אם בקמותיה הא בודאי אינם טמאים והם טבלים ודאי ואיך שייך בזה דין דמאי. ונראה לענ"ד לפמ"ש התוי"ט בסמוך משנה י"ב י"ל דהכא אף דחלקו הפירות מ"מ כיון דהם לא קצרוהו ולא עשו מעשה המורה שרוצים לעמוד בשותפות אמרינן דיש ברירה:
+[אות סז] **בתוי"ט ד"ה טול אתה חטים. ה"נ בקמותיה.** הקשה בתוס' חדשים אם בקמותיה הא בודאי אינם טמאים והם טבלים ודאי ואיך שייך בזה דין דמאי. ונראה לענ"ד לפמ"ש התוי"ט בסמוך משנה י"ב י"ל דהכא אף דחלקו הפירות מ"מ כיון דהם לא קצרוהו ולא עשו מעשה המורה שרוצים לעמוד בשותפות אמרינן דיש ברירה:
 
 
 
@@ -51637,7 +51637,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/6:10:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/6:10:1)
 
 
-[אות סט] **ואם משבאו לרשות הגר אסור.**דחלופי ע"ז שקיל בתוס' (פ"ק דקדושין) כתבו והא דקאמר הש"ס התם ארישא דאי אמרת ירושת הגר דאורייתא חלופי ע"ז קשקיל. ואין לומר טעמא משום ברירה. דהשתא הוברר הדבר דזה חלקו דא"כ אפילו באו לרשותו נמי יהא מותר מה"ט עכ"ל. ועיין בפ"י שם מה דמפקפק על תירוצם. ואנכי לא זכיתי להבין קושייתם דהרי מבואר בכולי פרקין דענין יש ברירה לא שייך רק בחד מינא משא"כ בב' מינים ל"ש יש ברירה. דבכל מין יש לכל אחד ואחד חלק וכדאמרינן להדיא בבכורות ל"ש אלא שחלקו גדיים נגד גדיים אבל גדיים נגד טלאים וכו' וצלע"ג:
+[אות סט] **ואם משבאו לרשות הגר אסור.** דחלופי ע"ז שקיל בתוס' (פ"ק דקדושין) כתבו והא דקאמר הש"ס התם ארישא דאי אמרת ירושת הגר דאורייתא חלופי ע"ז קשקיל. ואין לומר טעמא משום ברירה. דהשתא הוברר הדבר דזה חלקו דא"כ אפילו באו לרשותו נמי יהא מותר מה"ט עכ"ל. ועיין בפ"י שם מה דמפקפק על תירוצם. ואנכי לא זכיתי להבין קושייתם דהרי מבואר בכולי פרקין דענין יש ברירה לא שייך רק בחד מינא משא"כ בב' מינים ל"ש יש ברירה. דבכל מין יש לכל אחד ואחד חלק וכדאמרינן להדיא בבכורות ל"ש אלא שחלקו גדיים נגד גדיים אבל גדיים נגד טלאים וכו' וצלע"ג:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 6:10:2
@@ -51645,7 +51645,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/6:10:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/6:10:2)
 
 
-[אות סח] **בתוס' י"ט ד"ה טול אתה. ויחזור לעבודת כוכבים.**קשה לי הא מ"מ אינו יורש את אביו דמיד שנתגייר הוי קטן שנולד וכשחזר לעבודת כוכבים הוי כישראל מומר לעבודת כוכבים. ומצאתי אחר כך בעזה"י דהקשו כן בתו"י פ"ק דקידושין (דף יז) ותירצו שיטעה בדין דיחשוב שע"י כן יהיה לו ירושה ע"ש ולפ"ז באמת י"ל דאם חזר לסורו לעבודת כוכבי' ומת אביו אינו יורש דבכה"ג לא תקנו ואוקמוה אדינא דאינו יורש את אביו. ואף דאם מת אביו לאחר שנתגייר ואח"כ חזר לסורו י"ל דכבר זכה בירושתו ולא פקע מיניה אבל בחזר לסורו בחיי אביו י"ל דאינו יורש. דאילו מומר לעבודת כוכבים בעלמא יורש אביו ורק דהיה לב"ד לקנסו שלא יירש. ומ"מ אם יש לו בנים המה יורשים עי' חוה"מ (סי' רפ"ב) אבל בגר שחזר לסורו לעבודת כוכבים י"ל דאוקמוהו אד"ת דגר אינו יורש אביו. ולא מצאתי גילוי לדין זה עדיין:
+[אות סח] **בתוס' י"ט ד"ה טול אתה. ויחזור לעבודת כוכבים.** קשה לי הא מ"מ אינו יורש את אביו דמיד שנתגייר הוי קטן שנולד וכשחזר לעבודת כוכבים הוי כישראל מומר לעבודת כוכבים. ומצאתי אחר כך בעזה"י דהקשו כן בתו"י פ"ק דקידושין (דף יז) ותירצו שיטעה בדין דיחשוב שע"י כן יהיה לו ירושה ע"ש ולפ"ז באמת י"ל דאם חזר לסורו לעבודת כוכבי' ומת אביו אינו יורש דבכה"ג לא תקנו ואוקמוה אדינא דאינו יורש את אביו. ואף דאם מת אביו לאחר שנתגייר ואח"כ חזר לסורו י"ל דכבר זכה בירושתו ולא פקע מיניה אבל בחזר לסורו בחיי אביו י"ל דאינו יורש. דאילו מומר לעבודת כוכבים בעלמא יורש אביו ורק דהיה לב"ד לקנסו שלא יירש. ומ"מ אם יש לו בנים המה יורשים עי' חוה"מ (סי' רפ"ב) אבל בגר שחזר לסורו לעבודת כוכבים י"ל דאוקמוהו אד"ת דגר אינו יורש אביו. ולא מצאתי גילוי לדין זה עדיין:
 
 
 
@@ -51659,7 +51659,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/7:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/7:1:1)
 
 
-[אות ע] **עשוי תרומת מעשר עליו.**ובירושלמי ר' ירמיה בעי קומי ר' זירא ואינו אסור משום איבוד אוכלין (פי' התרומה שהוא מפריש למחר צריך לאבדם שלא יכשל בה הבעה"ב) א"ל מפרר כ"ש ואוכל (פי' דרך אכילתו מפרר אותה כ"ש פירורים דקים אין בהם משום איבוד אוכלים. הרא"ש) א"ל וכי אינו אסור משום גזל. כי הזמינו לאכול אצלו ולא לאבד האוכלים. א"ל שיהא לו קורת רוח (פירוש הואיל והזמינו יש לו נחת רוח בהם ואפילו מפרר לא איכפת ליה. הרא"ש):
+[אות ע] **עשוי תרומת מעשר עליו.** ובירושלמי ר' ירמיה בעי קומי ר' זירא ואינו אסור משום איבוד אוכלין (פי' התרומה שהוא מפריש למחר צריך לאבדם שלא יכשל בה הבעה"ב) א"ל מפרר כ"ש ואוכל (פי' דרך אכילתו מפרר אותה כ"ש פירורים דקים אין בהם משום איבוד אוכלים. הרא"ש) א"ל וכי אינו אסור משום גזל. כי הזמינו לאכול אצלו ולא לאבד האוכלים. א"ל שיהא לו קורת רוח (פירוש הואיל והזמינו יש לו נחת רוח בהם ואפילו מפרר לא איכפת ליה. הרא"ש):
 
 
 
@@ -51670,7 +51670,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/7:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/7:2:1)
 
 
-[אות עא] **בתי"ט ד"ה שאני עתיד לשייר. ומסיים הר"ש.**קיצר בהעתקתו. וקו' הר"ש בנויה על הירושלמי שהקשה אההיא דמעכשיו לכשאשתה ולא נמצא מטלטל תרומה טמאה בשבת. אר"א משייר כ"ש חולין כההיא דתנינן מטלטלין תרומה טהורה עם הטמאה. ולא דמיא תמן טמאה לצורך טהורה הכא חולין לצורך טמאה עם יציאתו מהכוס הוא קדוש ע"ז כתב הר"ש וקשה ע"ז הא ע"כ מעכשיו קדשה דאל"כ נמצא שותה טבלים למפרע כדאמר מעיקרא עכ"ל. כוונת הר"ש דמה מהני דעם יציאתו הוא קדוש דהיינו ע"כ דהקדושה מתחיל רק אחר יציאתו מהכוס ששפכו למקום אחר דאם איתא למפרע קדוש הא טלטל למפרע ת"ט וע"ז הקשה הר"ש דהא באמת ע"כ למפרע קדוש ומדין ברירה דאל"כ הא שותה טבלים למפרע. וא"כ למפרע הוי טלטול מוקצה. ועל דברי הירושלמי אלו קשה לי הא מבואר בש"ע או"ח (סי' ש"ח ס"ג) דאם כבר המוקצה בידו מותר לטלטלו למקום שהוא רוצה. וא"כ מה צריך לשייר כ"ש חולין הא בתחלת שתייתו בהיתר נטלו ואח"כ כבר הוא בידו ומותר לטלטלו ולהניחו במקום שירצה. ואף לדעת אבן העוזר (סי' רס"ו) דלא שרי זה אלא בכלי שמלאכתו לאיסור כיון דבלא"ה יש לו היתר לצורך גופו ומקומו אבל במוקצה גמור לא. מ"מ הא הכא לכאורה לא נעשה הכוס בסיס דהא בה"ש לא היה היין בתוכו כדקתני מזגו לו את הכוס וגם אם היה בו בה"ש היה בסיס גם להחולין. ואף להפוסקים דבשבת נעשה ג"כ בסיס. הא א"י לעשות בסיס כלי של חבירו כמ"ש המג"א (סס"י ש"ט) והכא הא הכוס של ע"ה. וא"כ כיון דלא הוי בסיס יש לו היתר לטלטל לצורך מקומו וממילא מהני התירא דכבר הוא בידו (וכמ"ש הראב"ד בעצמו לענין שכח מעות בכיס ע"ש) וצ"ע:
+[אות עא] **בתי"ט ד"ה שאני עתיד לשייר. ומסיים הר"ש.** קיצר בהעתקתו. וקו' הר"ש בנויה על הירושלמי שהקשה אההיא דמעכשיו לכשאשתה ולא נמצא מטלטל תרומה טמאה בשבת. אר"א משייר כ"ש חולין כההיא דתנינן מטלטלין תרומה טהורה עם הטמאה. ולא דמיא תמן טמאה לצורך טהורה הכא חולין לצורך טמאה עם יציאתו מהכוס הוא קדוש ע"ז כתב הר"ש וקשה ע"ז הא ע"כ מעכשיו קדשה דאל"כ נמצא שותה טבלים למפרע כדאמר מעיקרא עכ"ל. כוונת הר"ש דמה מהני דעם יציאתו הוא קדוש דהיינו ע"כ דהקדושה מתחיל רק אחר יציאתו מהכוס ששפכו למקום אחר דאם איתא למפרע קדוש הא טלטל למפרע ת"ט וע"ז הקשה הר"ש דהא באמת ע"כ למפרע קדוש ומדין ברירה דאל"כ הא שותה טבלים למפרע. וא"כ למפרע הוי טלטול מוקצה. ועל דברי הירושלמי אלו קשה לי הא מבואר בש"ע או"ח (סי' ש"ח ס"ג) דאם כבר המוקצה בידו מותר לטלטלו למקום שהוא רוצה. וא"כ מה צריך לשייר כ"ש חולין הא בתחלת שתייתו בהיתר נטלו ואח"כ כבר הוא בידו ומותר לטלטלו ולהניחו במקום שירצה. ואף לדעת אבן העוזר (סי' רס"ו) דלא שרי זה אלא בכלי שמלאכתו לאיסור כיון דבלא"ה יש לו היתר לצורך גופו ומקומו אבל במוקצה גמור לא. מ"מ הא הכא לכאורה לא נעשה הכוס בסיס דהא בה"ש לא היה היין בתוכו כדקתני מזגו לו את הכוס וגם אם היה בו בה"ש היה בסיס גם להחולין. ואף להפוסקים דבשבת נעשה ג"כ בסיס. הא א"י לעשות בסיס כלי של חבירו כמ"ש המג"א (סס"י ש"ט) והכא הא הכוס של ע"ה. וא"כ כיון דלא הוי בסיס יש לו היתר לטלטל לצורך מקומו וממילא מהני התירא דכבר הוא בידו (וכמ"ש הראב"ד בעצמו לענין שכח מעות בכיס ע"ש) וצ"ע:
 
 
 
@@ -51681,7 +51681,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/7:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/7:3:1)
 
 
-[אות עה] **מפני שהוא ממעט מלאכתו.**בירושלמי הובא בהר"ש לא יחרוש אדם בפרתו בלילה וישכירנה ביום ולא יעשה בשלו בלילה וישכיר עצמו ביום. לא ירעיב עצמו ולא יסגף נפשו מפני שממעט במלאכת בעה"ב. ר"י אזיל לחד אתר אשכח חד ספרא אטימויי (כך קורים לחולה בלשון יון) א"ל מהו כן אמרו ליה ציים אמר ליה אסור לך אם מלאכת בשר ודם אסור מלאכת הקב"ה לא כ"ש:
+[אות עה] **מפני שהוא ממעט מלאכתו.** בירושלמי הובא בהר"ש לא יחרוש אדם בפרתו בלילה וישכירנה ביום ולא יעשה בשלו בלילה וישכיר עצמו ביום. לא ירעיב עצמו ולא יסגף נפשו מפני שממעט במלאכת בעה"ב. ר"י אזיל לחד אתר אשכח חד ספרא אטימויי (כך קורים לחולה בלשון יון) א"ל מהו כן אמרו ליה ציים אמר ליה אסור לך אם מלאכת בשר ודם אסור מלאכת הקב"ה לא כ"ש:
 
 
 
@@ -51692,7 +51692,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/7:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/7:4:1)
 
 
-[אות עב] **בהרע"ב ד"ה הלוקח. א"א לחללו.**גם אם אפשר לחללו הא מ"מ א"י לשתותו בחילול בלא הפרשה כיון דאמר מה שאני עתיד להפריש ואם אינו בא לידי הפרשה בטל הקריאת שם למפרע. התוס' והר"ש:
+[אות עב] **בהרע"ב ד"ה הלוקח. א"א לחללו.** גם אם אפשר לחללו הא מ"מ א"י לשתותו בחילול בלא הפרשה כיון דאמר מה שאני עתיד להפריש ואם אינו בא לידי הפרשה בטל הקריאת שם למפרע. התוס' והר"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 7:4:2
@@ -51700,7 +51700,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/7:4:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/7:4:2)
 
 
-[אות עג] **בתוס' חדשים ד"ה תי"ט ועשרה מעשר. ותוס' כתבו בשם י"מ כו' חטה אחת.**והר"ש כתב ע"ז ולא יתכן כלל דנהי דחטה אחת פוטרת הא מ"מ יכול להפריש כמו שירצה לתרומה רק שישייר מקצת כדאיתא בתרומות (פ"ה מ"ה):
+[אות עג] **בתוס' חדשים ד"ה תי"ט ועשרה מעשר. ותוס' כתבו בשם י"מ כו' חטה אחת.** והר"ש כתב ע"ז ולא יתכן כלל דנהי דחטה אחת פוטרת הא מ"מ יכול להפריש כמו שירצה לתרומה רק שישייר מקצת כדאיתא בתרומות (פ"ה מ"ה):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Demai 7:4:3
@@ -51708,7 +51708,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/7:4:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/7:4:3)
 
 
-[אות עד] **בהרע"ב ד"ה מיחל ושותה. כו' אבל בדאוריית' א"ב.**ואף לשיטת ר"ת שהעתקתי לעיל (פ"א מ"ו דפאה) דלוקח לאחר מירוח פטור מדאורייתא וכן דעת הרמב"ם (רפ"ה דמעשרות) מ"מ הכא מקרי שורש דאורייתא ופסקינן דאין ברירה. ועי' בתוס' בכורות (דף יא) ולפ"ז י"ל בישוב קושית התוי"ט בסמוך (מ"ה) דלמאי אצטריך תו הא שמעינן לה ממתני' הקודמת. י"ל דתנא ס"ל דגם בשורש דאורייתא יש ברירה אבל לא בדאורייתא גמור. ואשמעי' בלוקח יין דהוא דרבנן מחמת לקוח. וכן בתאנים שבביתו דהוי תרומת פירות. אבל ביין שבתוך ביתו באמת לא סמכי' על ברירה. ומש"ה נקט במתני' תאנים של טבל ולא נקט יין של טבל. דבזה באמת לא סמכינן על ברירה. ומיושב ג"כ קושיית התוס' בגיטין מדברי ר"מ בבכורות אשר רמז עליו התוי"ט כאן. דר"י לא ס"ל דיש ברירה רק בדרבנן אף דיש לו שורש דאורייתא. ואולם עדיין יקשה למה דאמרי' בעירובין (דף לז ע"ב) קסבר ר' יוסף מאן דלית ליה ברירה בדאוריי' גם בדרבנן אין ברירה. דאין סברא לחלק עד שמקשים מכח זה דר"ש אדר"ש א"כ מוכח דסבר ר"מ י"ב אפי' בדאורייתא ויקשה מההיא דבכורות. וצריכים לתירוצא דתוס' דגיטין אההיא דבכורות (ואפשר דסברת ר"י כר' ירמיה בבכורות בטעמא דר"מ דזיל הכא קמדחי) ולפ"ז יקשה לר"י אמאי נקט במתני' תאנים של טבל ולא נקט יין של טבל כדקתני במתני' הקדום הלוקח יין והוי רבותא טפי דאפי' בדאורייתא יש ברירה:
+[אות עד] **בהרע"ב ד"ה מיחל ושותה. כו' אבל בדאוריית' א"ב.** ואף לשיטת ר"ת שהעתקתי לעיל (פ"א מ"ו דפאה) דלוקח לאחר מירוח פטור מדאורייתא וכן דעת הרמב"ם (רפ"ה דמעשרות) מ"מ הכא מקרי שורש דאורייתא ופסקינן דאין ברירה. ועי' בתוס' בכורות (דף יא) ולפ"ז י"ל בישוב קושית התוי"ט בסמוך (מ"ה) דלמאי אצטריך תו הא שמעינן לה ממתני' הקודמת. י"ל דתנא ס"ל דגם בשורש דאורייתא יש ברירה אבל לא בדאורייתא גמור. ואשמעי' בלוקח יין דהוא דרבנן מחמת לקוח. וכן בתאנים שבביתו דהוי תרומת פירות. אבל ביין שבתוך ביתו באמת לא סמכי' על ברירה. ומש"ה נקט במתני' תאנים של טבל ולא נקט יין של טבל. דבזה באמת לא סמכינן על ברירה. ומיושב ג"כ קושיית התוס' בגיטין מדברי ר"מ בבכורות אשר רמז עליו התוי"ט כאן. דר"י לא ס"ל דיש ברירה רק בדרבנן אף דיש לו שורש דאורייתא. ואולם עדיין יקשה למה דאמרי' בעירובין (דף לז ע"ב) קסבר ר' יוסף מאן דלית ליה ברירה בדאוריי' גם בדרבנן אין ברירה. דאין סברא לחלק עד שמקשים מכח זה דר"ש אדר"ש א"כ מוכח דסבר ר"מ י"ב אפי' בדאורייתא ויקשה מההיא דבכורות. וצריכים לתירוצא דתוס' דגיטין אההיא דבכורות (ואפשר דסברת ר"י כר' ירמיה בבכורות בטעמא דר"מ דזיל הכא קמדחי) ולפ"ז יקשה לר"י אמאי נקט במתני' תאנים של טבל ולא נקט יין של טבל כדקתני במתני' הקדום הלוקח יין והוי רבותא טפי דאפי' בדאורייתא יש ברירה:
 
 
 
@@ -51719,7 +51719,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/7:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/7:6:1)
 
 
-[אות עו] **בהר"ב ד"ה מעשרותיהן. דבכל אחת שייר טבל.**וז"ל התוס' בתמורה (דף ד ע"א) מעשרותיהם מעשר כלכלה בחברתה קרא שם. שהרי מתוקנים הם יחד זה בזה אע"ג דקיי"ל כל שאינו בזה אחר זה אפילו בב"א אינו [עיין בפ"ב מ"ז דקדושין בתוי"ט] הכא כיון דדעתיה לתקוני תרווייהו הוי כאומר מעשר שלה תהא בשנייה חוץ מיו"ד שישארו בראשונה טבל לתקן השנייה וחל המעשר של זו בזו וזו בזו עכ"ל:
+[אות עו] **בהר"ב ד"ה מעשרותיהן. דבכל אחת שייר טבל.** וז"ל התוס' בתמורה (דף ד ע"א) מעשרותיהם מעשר כלכלה בחברתה קרא שם. שהרי מתוקנים הם יחד זה בזה אע"ג דקיי"ל כל שאינו בזה אחר זה אפילו בב"א אינו [עיין בפ"ב מ"ז דקדושין בתוי"ט] הכא כיון דדעתיה לתקוני תרווייהו הוי כאומר מעשר שלה תהא בשנייה חוץ מיו"ד שישארו בראשונה טבל לתקן השנייה וחל המעשר של זו בזו וזו בזו עכ"ל:
 
 
 
@@ -51730,7 +51730,7 @@ Version (He): Vilna, 1908-1909 (Segments: 77, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/7:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Demai/r/7:7:1)
 
 
-[אות עז] **בתוי"ט ד"ה נוטל. וטעמא כמ"ש הרע"ב וכו'.**ותמצית הדבר דמיירי דאין לו פרנסה ממקום אחר וצריך להפריש מיניה וביה ונוטל מאה ומפריש מהם מעשר ראשון ושני והלוי נותן תרומת מעשר. ומהמאה הב' מפריש עשרה למעשר א' כדי שיקרא שם לתרומת מעשר. ומפריש התרומת מעשר והשאר מערב עם פירותיו ומיירי בדבר לח דיש בילה:
+[אות עז] **בתוי"ט ד"ה נוטל. וטעמא כמ"ש הרע"ב וכו'.** ותמצית הדבר דמיירי דאין לו פרנסה ממקום אחר וצריך להפריש מיניה וביה ונוטל מאה ומפריש מהם מעשר ראשון ושני והלוי נותן תרומת מעשר. ומהמאה הב' מפריש עשרה למעשר א' כדי שיקרא שם לתרומת מעשר. ומפריש התרומת מעשר והשאר מערב עם פירותיו ומיירי בדבר לח דיש בילה:
 
 
 
@@ -51765,7 +51765,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/1:1:1)
 
 
-[אות ב] **בתוי"ט ד"ה אקדים כו'. הראויין למאכל אדם.**ופי' בכ"מ דלאו דוקא נקט רבינו מאכל אדם אלא כל דבר שרוצה בקיומו אסור ואפי' רוצה בקיומו למאכל בהמה (דהא מה"ט הוי זונין כלאים שמקיימין אותם למאכל יונים כמ"ש הרע"ב וכן בקוצים בכרם דספ"ה שמקיים אותן לגמלים) ולא נתכוון רבינו לשלול אלא עשבים המרים בלבד כדדייק סיפא דלישנא עיי"ש:
+[אות ב] **בתוי"ט ד"ה אקדים כו'. הראויין למאכל אדם.** ופי' בכ"מ דלאו דוקא נקט רבינו מאכל אדם אלא כל דבר שרוצה בקיומו אסור ואפי' רוצה בקיומו למאכל בהמה (דהא מה"ט הוי זונין כלאים שמקיימין אותם למאכל יונים כמ"ש הרע"ב וכן בקוצים בכרם דספ"ה שמקיים אותן לגמלים) ולא נתכוון רבינו לשלול אלא עשבים המרים בלבד כדדייק סיפא דלישנא עיי"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Kilayim 1:1:2
@@ -51773,7 +51773,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/1:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/1:1:2)
 
 
-[אות א] **בר"ב ד"ה השעורים. אבל לענין כלאים.**אף דתנן בפרק ב' דתרומות כל שהוא כלאים בחבירו לא יתרום מזה על זה. היינו דוקא לענין תרומה דניטלת מן התבואה אבל חלה שנטלת מן העיסה כל שעיסות הן דומות זו לזו מפריש מזה על זה. או דכשיש בכל א' שיעור חלה בפ"ע אין תורמין ממין על שא"מ אבל לצרף יחד לשיעור חלה מצטרפין חטין עם כוסמין. ושעורים עם הכל חוץ מן החטין תוס' מנחות (דף ע' ע"ב) והר"ש (ועיין ברש"י פסחים דף לה) תנא כוסמין מין חטין לענין תרומה ועי' בהר"ן שם שתמה על דברי רש"י הנ"ל:
+[אות א] **בר"ב ד"ה השעורים. אבל לענין כלאים.** אף דתנן בפרק ב' דתרומות כל שהוא כלאים בחבירו לא יתרום מזה על זה. היינו דוקא לענין תרומה דניטלת מן התבואה אבל חלה שנטלת מן העיסה כל שעיסות הן דומות זו לזו מפריש מזה על זה. או דכשיש בכל א' שיעור חלה בפ"ע אין תורמין ממין על שא"מ אבל לצרף יחד לשיעור חלה מצטרפין חטין עם כוסמין. ושעורים עם הכל חוץ מן החטין תוס' מנחות (דף ע' ע"ב) והר"ש (ועיין ברש"י פסחים דף לה) תנא כוסמין מין חטין לענין תרומה ועי' בהר"ן שם שתמה על דברי רש"י הנ"ל:
 
 
 
@@ -51784,7 +51784,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/1:2:1)
 
 
-[אות ג] **הקשות.**וכן פליגי ספ"ב דתרומות:
+[אות ג] **הקשות.** וכן פליגי ספ"ב דתרומות:
 
 
 
@@ -51795,7 +51795,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/1:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/1:9:1)
 
 
-[אות ד] **וכוסמת.**עיין תוי"ט פ"ק מ"ה דשבת ד"ה וכרשינים:
+[אות ד] **וכוסמת.** עיין תוי"ט פ"ק מ"ה דשבת ד"ה וכרשינים:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Kilayim 1:9:2
@@ -51803,7 +51803,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/1:9:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/1:9:2)
 
 
-[אות ה] **בתו"ח ד"ה תי"ט ד"ה שני. לאו מין זרע הוא.**ועדיין קשה לר' יהודה נהי דשדך היינו זרוע מ"מ נימא דלא תזרע כלאים היינו בהדי שדך שזורע מין אחר והוי כלאים עם החבור לשדך כמו כלאים דבהמתך:
+[אות ה] **בתו"ח ד"ה תי"ט ד"ה שני. לאו מין זרע הוא.** ועדיין קשה לר' יהודה נהי דשדך היינו זרוע מ"מ נימא דלא תזרע כלאים היינו בהדי שדך שזורע מין אחר והוי כלאים עם החבור לשדך כמו כלאים דבהמתך:
 
 
 
@@ -51817,7 +51817,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/2:1:1)
 
 
-[אות ו] **רובע ממין אחר ימעט.**נלע"ד מסוגיא דב"ב (דף צ"ד ע"א) במה דמשני רובע דכלאים כי רובע דהכא דמי. מבואר דדוקא ברובע דהמיעוט הוי רק חומרא דכלאים אבל ביותר מרובע צריך למעט הכל. ואף לחד תירוצא בתוס' שם דקאי ללישנא דקנסא. מ"מ הא כמה פוסקים פסקו כהך לישנא דקנסא כמו שפסק הטור ח"מ רסי' רכ"ט ובהגהות שם. ומ"מ י"ל דכיון דהוי ספיקא אם קיי"ל כלישנא דדינא או קנסא מש"ה במוכר פירות ונמצא יותר מרובע טנופת לסאה מספק לא מחייבינן למוכר לברור כולו היכא דידעינן דלא עריב בכוונה. דשמא כלישנא דקנסא וכמ"ש בב"י שם. והכא בכלאים אזלינן לקולא כלישנא דדינא ואף ביותר מרובע הדין דימעט כיון דמדאור' בלא"ה לא הוי כלאים אזלינן לקולא. ומ"מ לאידך תירוצא דתוס' דקאי גם ללישנא דדינא א"כ בודאי הדין דביותר מרובע יבור כולו. ועיין בשיטה מקובצת דהביא ג"כ כמה שיטות שסוברים דקאי גם ללישנא דדינא. ולדינא יש לדון דהוי כמו ס"ס להחמיר ספק דקיי"ל כלישנא דקנסא וספק דאף ללישנא דדינא צריך לבור את כולו. וחידוש שלא העלו האחרונים כלל מזה. והרמב"ם (רפ"ב דכלאים) כתב זרע שנתערב בו זרע אחר אם היה אחד מכ"ד כו' עד שימעט את החטים או יוסיף על השעורים ואם זרע לוקה. ותמהני דהא מבואר בסוגיא דב"ב הנ"ל דברובע כל עיקר המיעוט הוי רק חומרא דכלאים וגם בירושלמי הובא בכ"מ במקומו מבואר הא דמותר להניף ולא הוי כמבטל איסור כיון דמרבה לבטל מפני מראית עיין היינו דמדאורייתא ממילא מותר כיון דלא עירב אדעתא לזרוע. וא"כ איך כתב הרמב"ם דזרע לוקה הא מדאורייתא לא הוי כלאים וצל"ע ועיין בתשובת מוצל מאש (סי' מ'):
+[אות ו] **רובע ממין אחר ימעט.** נלע"ד מסוגיא דב"ב (דף צ"ד ע"א) במה דמשני רובע דכלאים כי רובע דהכא דמי. מבואר דדוקא ברובע דהמיעוט הוי רק חומרא דכלאים אבל ביותר מרובע צריך למעט הכל. ואף לחד תירוצא בתוס' שם דקאי ללישנא דקנסא. מ"מ הא כמה פוסקים פסקו כהך לישנא דקנסא כמו שפסק הטור ח"מ רסי' רכ"ט ובהגהות שם. ומ"מ י"ל דכיון דהוי ספיקא אם קיי"ל כלישנא דדינא או קנסא מש"ה במוכר פירות ונמצא יותר מרובע טנופת לסאה מספק לא מחייבינן למוכר לברור כולו היכא דידעינן דלא עריב בכוונה. דשמא כלישנא דקנסא וכמ"ש בב"י שם. והכא בכלאים אזלינן לקולא כלישנא דדינא ואף ביותר מרובע הדין דימעט כיון דמדאור' בלא"ה לא הוי כלאים אזלינן לקולא. ומ"מ לאידך תירוצא דתוס' דקאי גם ללישנא דדינא א"כ בודאי הדין דביותר מרובע יבור כולו. ועיין בשיטה מקובצת דהביא ג"כ כמה שיטות שסוברים דקאי גם ללישנא דדינא. ולדינא יש לדון דהוי כמו ס"ס להחמיר ספק דקיי"ל כלישנא דקנסא וספק דאף ללישנא דדינא צריך לבור את כולו. וחידוש שלא העלו האחרונים כלל מזה. והרמב"ם (רפ"ב דכלאים) כתב זרע שנתערב בו זרע אחר אם היה אחד מכ"ד כו' עד שימעט את החטים או יוסיף על השעורים ואם זרע לוקה. ותמהני דהא מבואר בסוגיא דב"ב הנ"ל דברובע כל עיקר המיעוט הוי רק חומרא דכלאים וגם בירושלמי הובא בכ"מ במקומו מבואר הא דמותר להניף ולא הוי כמבטל איסור כיון דמרבה לבטל מפני מראית עיין היינו דמדאורייתא ממילא מותר כיון דלא עירב אדעתא לזרוע. וא"כ איך כתב הרמב"ם דזרע לוקה הא מדאורייתא לא הוי כלאים וצל"ע ועיין בתשובת מוצל מאש (סי' מ'):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Kilayim 2:1:2
@@ -51825,7 +51825,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/2:1:2)
 
 
-[אות ז] **בהרע"ב ד"ה יבור. דמיחזי כמקיים.**לפ"ז בב' מינים צריך לבור כל הב' מינים כן כתב הר"ש. אבל הרא"ש כתב די"ל דוקא מאותו מין שהתחיל לבור אם ישייר ממנו נראה כמקיים אבל מין האחר כיון דאין בו רובע ולא התחיל לבור ממנו לא הוי כמקיים:
+[אות ז] **בהרע"ב ד"ה יבור. דמיחזי כמקיים.** לפ"ז בב' מינים צריך לבור כל הב' מינים כן כתב הר"ש. אבל הרא"ש כתב די"ל דוקא מאותו מין שהתחיל לבור אם ישייר ממנו נראה כמקיים אבל מין האחר כיון דאין בו רובע ולא התחיל לבור ממנו לא הוי כמקיים:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Kilayim 2:1:3
@@ -51833,7 +51833,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/2:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/2:1:3)
 
 
-[אות ח] **במתני' אלא ממין אחד.**וכשם שאין מצטרפין לאסור כך אין מצטרפין להתיר כגון כ"ב רבעים וחצי חטים וחצי רובע שעורים ונפל לתוכם פחות מרובע עדשים ירושלמי הובא בהר"ש. והרמב"ם בפירושו מפרש כן בדברי ר"ש במתני' שלאח"ז ר"ש אומר כשם שאמרו להחמיר. היינו כמו שאין מצטרפין לחומרא כך אין מצטרפין להקל. ומה דאמר אח"כ הפשתן בתבואה זהו חוזר לדברי ת"ק ואשמעינן דפשתן כזרעוני גינה:
+[אות ח] **במתני' אלא ממין אחד.** וכשם שאין מצטרפין לאסור כך אין מצטרפין להתיר כגון כ"ב רבעים וחצי חטים וחצי רובע שעורים ונפל לתוכם פחות מרובע עדשים ירושלמי הובא בהר"ש. והרמב"ם בפירושו מפרש כן בדברי ר"ש במתני' שלאח"ז ר"ש אומר כשם שאמרו להחמיר. היינו כמו שאין מצטרפין לחומרא כך אין מצטרפין להקל. ומה דאמר אח"כ הפשתן בתבואה זהו חוזר לדברי ת"ק ואשמעינן דפשתן כזרעוני גינה:
 
 
 
@@ -51844,7 +51844,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/2:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/2:5:1)
 
 
-[אות ט] **שאינן עושין.**והרמב"ם בפי' ובחבורו כתב דה"ק דאע"פ שאין עושין עד אחר ג' שנים מ"מ אסור לזרוע בתוך כך מין אחר עד שיעקור השרשים:
+[אות ט] **שאינן עושין.** והרמב"ם בפי' ובחבורו כתב דה"ק דאע"פ שאין עושין עד אחר ג' שנים מ"מ אסור לזרוע בתוך כך מין אחר עד שיעקור השרשים:
 
 
 
@@ -51855,7 +51855,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/2:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/2:6:1)
 
 
-[אות י] **וקרובין וכו'.**וכן במתני' שביעית (פ"א מ"א):
+[אות י] **וקרובין וכו'.** וכן במתני' שביעית (פ"א מ"א):
 
 
 
@@ -51902,7 +51902,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/3:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/3:7:1)
 
 
-[אות יד] **ר"מ אומר וכו'.**כתב הרא"ש בירושל' מפרש דלא פליגי ר"מ ור"י בן החוטף אפרתי אלא בתחלת ימיו שנה לר"מ בית סאה ושוב חזר בו ושנה לר' יוסי בית כור:
+[אות יד] **ר"מ אומר וכו'.** כתב הרא"ש בירושל' מפרש דלא פליגי ר"מ ור"י בן החוטף אפרתי אלא בתחלת ימיו שנה לר"מ בית סאה ושוב חזר בו ושנה לר' יוסי בית כור:
 
 
 
@@ -51916,7 +51916,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/4:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/4:4:1)
 
 
-[אות טו] **בתוי"ט ד"ה כנגד הפרצה. וכ"כ הר"ש.**כדמוכח בשלהי פ"ק דעירובין גבי ג' מדות במחיצות עכ"ל הר"ש. ותמהני מאד הא אדרבא בסוגיא דעירובין שם מבואר ההיפוך דלפי שינויא דרבא דקאמר מדסיפא רשב"ג וכו' מבואר למה דקי"ל כרבנן דגם למעלה שיעור לבוד ג"ט ה"נ היה מקום חשוב להתיר לזרוע בצדו נגד העומד אם הוא רחב ג"ט וצלע"ג. אח"כ מצאתי תה"ל בחידושי הריטב"א עירובין שכ"כ להדיא בשם הר"י והראב"ד וצל"ע על הר"ש והתוי"ט:
+[אות טו] **בתוי"ט ד"ה כנגד הפרצה. וכ"כ הר"ש.** כדמוכח בשלהי פ"ק דעירובין גבי ג' מדות במחיצות עכ"ל הר"ש. ותמהני מאד הא אדרבא בסוגיא דעירובין שם מבואר ההיפוך דלפי שינויא דרבא דקאמר מדסיפא רשב"ג וכו' מבואר למה דקי"ל כרבנן דגם למעלה שיעור לבוד ג"ט ה"נ היה מקום חשוב להתיר לזרוע בצדו נגד העומד אם הוא רחב ג"ט וצלע"ג. אח"כ מצאתי תה"ל בחידושי הריטב"א עירובין שכ"כ להדיא בשם הר"י והראב"ד וצל"ע על הר"ש והתוי"ט:
 
 
 
@@ -51927,7 +51927,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/4:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/4:8:1)
 
 
-[אות טז] **בר"ב ד"ה בין שורה. והמקום שבין כל שתי וכו'.**לשון הר"ש ט"ז אמות היינו בין ב' החיצונות אי נמי יש לפרש בין חיצונה לאמצעי' דכיון דאיכא ג' שורות גלי אדעתיה שבא לנטוע כרם כענין זה ומצטרפין בפחות מט"ז ולא דמי לב' שורות דאין מצטרפין אפילו בשמונה דג' שורות הוי ככרם גדול דקרחה שלה ט"ז אמה:
+[אות טז] **בר"ב ד"ה בין שורה. והמקום שבין כל שתי וכו'.** לשון הר"ש ט"ז אמות היינו בין ב' החיצונות אי נמי יש לפרש בין חיצונה לאמצעי' דכיון דאיכא ג' שורות גלי אדעתיה שבא לנטוע כרם כענין זה ומצטרפין בפחות מט"ז ולא דמי לב' שורות דאין מצטרפין אפילו בשמונה דג' שורות הוי ככרם גדול דקרחה שלה ט"ז אמה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Kilayim 4:8:2
@@ -51935,7 +51935,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/4:8:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/4:8:2)
 
 
-[אות יז] **בתוי"ט ד"ה ראב"י. דשורה אחת הוי כרם.**והוי כמו קרחת הכרם ולענין זה כב"ה דקרחת הכרם הוי ט"ז אמה. והא דקאמר שאילו מתחלה נטען הר"ז מותר בח' אמות הא כיון דסבר כב"ש צריך לכל שורה הרחקה ד' אמות. בירושלמי פריך לה ומשני דמותר בח' אמות היינו בח' ומשהו הובא בהר"ש:
+[אות יז] **בתוי"ט ד"ה ראב"י. דשורה אחת הוי כרם.** והוי כמו קרחת הכרם ולענין זה כב"ה דקרחת הכרם הוי ט"ז אמה. והא דקאמר שאילו מתחלה נטען הר"ז מותר בח' אמות הא כיון דסבר כב"ש צריך לכל שורה הרחקה ד' אמות. בירושלמי פריך לה ומשני דמותר בח' אמות היינו בח' ומשהו הובא בהר"ש:
 
 
 
@@ -51949,7 +51949,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/5:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/5:3:1)
 
 
-[אות יח] **בתוי"ט ד"ה שער כותש. וכותש ממילא ע"כ.**וכתב עוד וי"מ כאן ובפאה שער כותש עפר הנפרד ונכתש ולפעמים הרוח מפזרו והוי כפחות מארבעה ועשרה ובירושלמי מפרש וכו':
+[אות יח] **בתוי"ט ד"ה שער כותש. וכותש ממילא ע"כ.** וכתב עוד וי"מ כאן ובפאה שער כותש עפר הנפרד ונכתש ולפעמים הרוח מפזרו והוי כפחות מארבעה ועשרה ובירושלמי מפרש וכו':
 
 
 
@@ -51960,7 +51960,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/5:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/5:7:1)
 
 
-[אות יט] **תוי"ט ד"ה ואם הביאה. ועי' וכו'.**ולר' אושעיא הגי' לקמן משתשליש ולר"י משתשריש כ"ה בירושלמי (לקמן פ"ז) ועי' מ"ש בס"ד:
+[אות יט] **תוי"ט ד"ה ואם הביאה. ועי' וכו'.** ולר' אושעיא הגי' לקמן משתשליש ולר"י משתשריש כ"ה בירושלמי (לקמן פ"ז) ועי' מ"ש בס"ד:
 
 
 
@@ -51974,7 +51974,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/6:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/6:9:1)
 
 
-[אות כ] **המותח זמורה.**מל' הכתוב וימתחם כאהל (ישעיה מ):
+[אות כ] **המותח זמורה.** מל' הכתוב וימתחם כאהל (ישעיה מ):
 
 
 
@@ -51988,7 +51988,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/7:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/7:2:1)
 
 
-[אות כא] **ואם לאו אינן מצטרפות.**וכתב הרא"ש ולא ידענא למה הוצרך לשנות ואם לאו אינן מצטרפות פשיטא וכי עדיף מנוטע ה' גפנים בתחילה:
+[אות כא] **ואם לאו אינן מצטרפות.** וכתב הרא"ש ולא ידענא למה הוצרך לשנות ואם לאו אינן מצטרפות פשיטא וכי עדיף מנוטע ה' גפנים בתחילה:
 
 
 
@@ -51999,7 +51999,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/7:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/7:3:1)
 
 
-[אות כב] **בר"ב ד"ה אבל כו'. חוץ לעבודת הגפן.**ומשם ואילך תחתיו אסור מן הצד מותר עי' בהר"ש:
+[אות כב] **בר"ב ד"ה אבל כו'. חוץ לעבודת הגפן.** ומשם ואילך תחתיו אסור מן הצד מותר עי' בהר"ש:
 
 
 
@@ -52010,7 +52010,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/7:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/7:5:1)
 
 
-[אות כד] **בר"ב ד"ה אין אדם כו'. ולא דמי לשאר איסורים שבתורה כגון הנותן חלב ודם.**ובתוס' יבמות (דף פ"ג) כתבו לחלק דבדבר התלוי במחשבה כגון משתחוה לבהמת חבירו בזה אמרינן אין אדם אוסר דבר שאינו שלו. וה"נ איסור כלאים תלוי במחשבה כההיא דלעיל (פ"ה מ"ו) וע' בר"ש כאן:
+[אות כד] **בר"ב ד"ה אין אדם כו'. ולא דמי לשאר איסורים שבתורה כגון הנותן חלב ודם.** ובתוס' יבמות (דף פ"ג) כתבו לחלק דבדבר התלוי במחשבה כגון משתחוה לבהמת חבירו בזה אמרינן אין אדם אוסר דבר שאינו שלו. וה"נ איסור כלאים תלוי במחשבה כההיא דלעיל (פ"ה מ"ו) וע' בר"ש כאן:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Kilayim 7:5:2
@@ -52018,7 +52018,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/7:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/7:5:2)
 
 
-[אות כג] **וחייב באחריותו.**בריש ב"ב איתא ברייתא מחיצת הכרם שנפרצה אומרים לו גדור וכו' וחייב באחריותה. וכתבו התוס' שם נראה לר"י דהאי חשיב היזק ניכר וכו' אבל אין לומר דהוי אינו ניכר וקנסוהו כמו במטמא וכו' ועוד אי קנס הוא במזיד דוקא היה לו להתחייב עכ"ל תמוה לי דהא בסוגיא דבב"ק (דף ק') מביא ראיה מהך ברייתא דר"מ דאין דינא דגרמי הרי דמוקי להברייתא כר"מ ור"מ הא סבר במטמא וכו' דגם בשוגג חייב דקנסו שוגג אטו מזיד. ואע"ג דאיתא בגיטין (דף נ"ג) דרק בדרבנן קניס ר"מ שוגג אטו מזיד אבל לא במבשל בשבת כיון דהוא דאורייתא הא י"ל דר"מ ס"ל דמקיים כלאים לא הוי דאורייתא דלא כרע"ק עיין בב"ק (דף פ"א) בתוס' שם או דמיירי בכלאים בח"ל דרבנן ובדרבנן קניס ר"מ שוגג אטו מזיד. ואדרבא בזה היה מיושב קושיית התוס' בב"ק (דף ק') דמנ"ל להגמ' דהך ברייתא כר"מ והיינו ממה דחייב אף בשוגג ע"כ דהוא ר"מ דקניס שוגג אטו מזיד בדרבנן. ואולם עדיין אינו מספיק כל הצורך. דלמא הברייתא כר"י ס"ל דבדאורייתא קנסו שוגג אטו מזיד וס"ל דמקיים הוי דאורייתא ומיירי בכלאים בא"י. ועכ"פ קושית התוס' לק"מ כיון דמוקמינן לה כר"מ ממילא ניחא דס"ל דבדרבנן קנסו שוגג אטו מזיד. ועל משנתינו דהכא דלכאורה קשה מסתמא דמתני' דגיטין דהמטמא בשוגג פטור י"ל דמיירי בכלאים בא"י דהוא דאורייתא דקנסו שוגג אטו מזיד וק"ל:
+[אות כג] **וחייב באחריותו.** בריש ב"ב איתא ברייתא מחיצת הכרם שנפרצה אומרים לו גדור וכו' וחייב באחריותה. וכתבו התוס' שם נראה לר"י דהאי חשיב היזק ניכר וכו' אבל אין לומר דהוי אינו ניכר וקנסוהו כמו במטמא וכו' ועוד אי קנס הוא במזיד דוקא היה לו להתחייב עכ"ל תמוה לי דהא בסוגיא דבב"ק (דף ק') מביא ראיה מהך ברייתא דר"מ דאין דינא דגרמי הרי דמוקי להברייתא כר"מ ור"מ הא סבר במטמא וכו' דגם בשוגג חייב דקנסו שוגג אטו מזיד. ואע"ג דאיתא בגיטין (דף נ"ג) דרק בדרבנן קניס ר"מ שוגג אטו מזיד אבל לא במבשל בשבת כיון דהוא דאורייתא הא י"ל דר"מ ס"ל דמקיים כלאים לא הוי דאורייתא דלא כרע"ק עיין בב"ק (דף פ"א) בתוס' שם או דמיירי בכלאים בח"ל דרבנן ובדרבנן קניס ר"מ שוגג אטו מזיד. ואדרבא בזה היה מיושב קושיית התוס' בב"ק (דף ק') דמנ"ל להגמ' דהך ברייתא כר"מ והיינו ממה דחייב אף בשוגג ע"כ דהוא ר"מ דקניס שוגג אטו מזיד בדרבנן. ואולם עדיין אינו מספיק כל הצורך. דלמא הברייתא כר"י ס"ל דבדאורייתא קנסו שוגג אטו מזיד וס"ל דמקיים הוי דאורייתא ומיירי בכלאים בא"י. ועכ"פ קושית התוס' לק"מ כיון דמוקמינן לה כר"מ ממילא ניחא דס"ל דבדרבנן קנסו שוגג אטו מזיד. ועל משנתינו דהכא דלכאורה קשה מסתמא דמתני' דגיטין דהמטמא בשוגג פטור י"ל דמיירי בכלאים בא"י דהוא דאורייתא דקנסו שוגג אטו מזיד וק"ל:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Kilayim 7:5:3
@@ -52026,7 +52026,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/7:5:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/7:5:3)
 
 
-[אות כה] **בר"ב ד"ה בשמיטה כו'. שהכל הפקר.**ודוקא ענבים לא נאסרו אבל הגפנים נאסרו אם הוסיפו מאתים שאין הזמורות הפקר. הר"ש. וראיתי להגאון ר' פנחס ז"ל בספר כתובה לכתובות (דף פ' ע"א ד"ה אכלה ערלה) כתב בפשיטות דאף העצים מותרים עי"ש ובמחכ"ת אשתמיטתיה דברי הר"ש שכ' בהיפוך:
+[אות כה] **בר"ב ד"ה בשמיטה כו'. שהכל הפקר.** ודוקא ענבים לא נאסרו אבל הגפנים נאסרו אם הוסיפו מאתים שאין הזמורות הפקר. הר"ש. וראיתי להגאון ר' פנחס ז"ל בספר כתובה לכתובות (דף פ' ע"א ד"ה אכלה ערלה) כתב בפשיטות דאף העצים מותרים עי"ש ובמחכ"ת אשתמיטתיה דברי הר"ש שכ' בהיפוך:
 
 
 
@@ -52037,7 +52037,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/7:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/7:6:1)
 
 
-[אות כו] **בר"ב ד"ה קוצרו כו'. א"נ כו' שמא יוסיף מאתים.**וכן כתב הרא"ש. ויש לעיין הא אם לא נתיר לו לקצור הוי אנוס ולא מקרי ניחא ליה ולא ליתסר. וא"כ לא הוי דבר האבד:
+[אות כו] **בר"ב ד"ה קוצרו כו'. א"נ כו' שמא יוסיף מאתים.** וכן כתב הרא"ש. ויש לעיין הא אם לא נתיר לו לקצור הוי אנוס ולא מקרי ניחא ליה ולא ליתסר. וא"כ לא הוי דבר האבד:
 
 
 
@@ -52048,7 +52048,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/7:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/7:7:1)
 
 
-[אות כז] **ואינו מקדש.**אם לא יחזור. והא דאמרי' לעיל משנה ג' דתחת הגפן מקדש. היינו כשעיקר התבואה תחת הגפן כמו המסכך גפנים ע"ג תבואה. אבל הכא עיקר התבואה עומד חוץ לגפן ונוטה תחת הגפן הרא"ש:
+[אות כז] **ואינו מקדש.** אם לא יחזור. והא דאמרי' לעיל משנה ג' דתחת הגפן מקדש. היינו כשעיקר התבואה תחת הגפן כמו המסכך גפנים ע"ג תבואה. אבל הכא עיקר התבואה עומד חוץ לגפן ונוטה תחת הגפן הרא"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Kilayim 7:7:2
@@ -52056,7 +52056,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/7:7:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/7:7:2)
 
 
-[אות כח] **בר"ב ד"ה וענבים משיעשו וכו'. למאן דגריס משתשליש.**בהר"ש מבואר דהגירסות לא פליגי לדינא דכללא הוא דזרוע מעיקרא בהשרשה כדאי' (פ"ב דפסחים) ומשנתנו דהכא דקתני בענבים עד שיעשו כפול הלבן היינו ע"כ בזרוע ובא. כגון שהכרם היה נטוע כבר מקודם שהביא הזרוע. וא"כ להך גירסא התבואה משתשריש מיירי שזרע התבואה לתוך הכרם. והוי לגבי התבואה זרוע מעיקרא. ולהגירסא משתשליש מיירי שהעביר עציץ נקוב הזרוע בכרם והוי לגבי שניהם זרוע ובא. אכן בירושל' משמע דלב' הגירסות מיירי בזרע התבואה בתוך הכרם. ופליגי לדינא. דלהגירסא משתשריש ס"ל דלענין התבואה מקרי זרוע מעיקרא ולהגי' משתשליש ס"ל דלא מקרי זרוע מעיקרא אלא היכא דזרעו שניהם באיסור התבואה והכרם יחדיו אבל אם קדם זה את זה דהוי ראשון בהיתר מקרי לגבי שניהם זרוע ובא. עיי"ש:
+[אות כח] **בר"ב ד"ה וענבים משיעשו וכו'. למאן דגריס משתשליש.** בהר"ש מבואר דהגירסות לא פליגי לדינא דכללא הוא דזרוע מעיקרא בהשרשה כדאי' (פ"ב דפסחים) ומשנתנו דהכא דקתני בענבים עד שיעשו כפול הלבן היינו ע"כ בזרוע ובא. כגון שהכרם היה נטוע כבר מקודם שהביא הזרוע. וא"כ להך גירסא התבואה משתשריש מיירי שזרע התבואה לתוך הכרם. והוי לגבי התבואה זרוע מעיקרא. ולהגירסא משתשליש מיירי שהעביר עציץ נקוב הזרוע בכרם והוי לגבי שניהם זרוע ובא. אכן בירושל' משמע דלב' הגירסות מיירי בזרע התבואה בתוך הכרם. ופליגי לדינא. דלהגירסא משתשריש ס"ל דלענין התבואה מקרי זרוע מעיקרא ולהגי' משתשליש ס"ל דלא מקרי זרוע מעיקרא אלא היכא דזרעו שניהם באיסור התבואה והכרם יחדיו אבל אם קדם זה את זה דהוי ראשון בהיתר מקרי לגבי שניהם זרוע ובא. עיי"ש:
 
 
 
@@ -52070,7 +52070,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/8:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/8:1:1)
 
 
-[אות כט] **תוי"ט ד"ה אסורים. ונמשך אחריו הר"ב.**עי' תשובת הרשב"א סימן תצ"א:
+[אות כט] **תוי"ט ד"ה אסורים. ונמשך אחריו הר"ב.** עי' תשובת הרשב"א סימן תצ"א:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Kilayim 8:1:2
@@ -52078,7 +52078,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/8:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/8:1:2)
 
 
-[אות ל] **בא"ד דק"ו מעיקרא פריכא.**ובבאר היטיב ש"ע יו"ד סימן רצ"ז הובא בשם הגאון מו"ה עוזר ז"ל שתמה על דברי הרא"ש אלו. דהא הרא"ש לשיטתיה דפסק בהלכות כלאים דלא הוי כלאים אלא היכא דהצמר ופשתים מתחברים יחד ממש. משא"כ היכא דחגורת שני ראשי' צמר ופשתים ובאמצע משיחה של עור שמחברן לא הוי חיבור וליכא כלאים. א"כ שפיר יליף הירושלמי בק"ו מה כלאי בגדים דמותר ללבוש זע"ז אף אם חברן זע"ז ע"י רצועה של עור אפ"ה אסורים בתערובתן כלאי בהמה שאסורים אם קשרן זה לזה ברצועה לכ"ש דאסור בתערובתן עי"ש. וראיתי שכן הקשה בתוס' חדשים ומה שכתב שם בסה"ד אח"כ מצאתי כן מפורש בגמ'. במחכ"ת התם דנין רק דמותר להדיוט באכילה אבל עדיין י"ל דאסור לעבוד בו. דהבהמה עצמה כלאים דיש בו צד חמור וצד סוס:
+[אות ל] **בא"ד דק"ו מעיקרא פריכא.** ובבאר היטיב ש"ע יו"ד סימן רצ"ז הובא בשם הגאון מו"ה עוזר ז"ל שתמה על דברי הרא"ש אלו. דהא הרא"ש לשיטתיה דפסק בהלכות כלאים דלא הוי כלאים אלא היכא דהצמר ופשתים מתחברים יחד ממש. משא"כ היכא דחגורת שני ראשי' צמר ופשתים ובאמצע משיחה של עור שמחברן לא הוי חיבור וליכא כלאים. א"כ שפיר יליף הירושלמי בק"ו מה כלאי בגדים דמותר ללבוש זע"ז אף אם חברן זע"ז ע"י רצועה של עור אפ"ה אסורים בתערובתן כלאי בהמה שאסורים אם קשרן זה לזה ברצועה לכ"ש דאסור בתערובתן עי"ש. וראיתי שכן הקשה בתוס' חדשים ומה שכתב שם בסה"ד אח"כ מצאתי כן מפורש בגמ'. במחכ"ת התם דנין רק דמותר להדיוט באכילה אבל עדיין י"ל דאסור לעבוד בו. דהבהמה עצמה כלאים דיש בו צד חמור וצד סוס:
 
 
 
@@ -52089,7 +52089,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/8:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/8:2:1)
 
 
-[אות לא] **בתוי"ט ד"ה בהמה. א"כ ה"נ וכו'.**לענ"ד אינו מספיק דאף שאפשר שגזרו ע"ז מ"מ מהיכא פסיקא להירושלמי להקשות דלמא בימי דוד ובניו עדיין לא גזרו וב"ד של אחריהם גזרו. וכעין זה כתב המשנה למלך (פ"ז ה"ו מהלכות בית הבחירה). אמנם ראיתי בטורי אבן חגיגה (ד' ו' ע"א ד"ה והא שמואל וכו') וצ"ל דקים ליה לר' שכבר גזרו רבנן על חינוך קטן:
+[אות לא] **בתוי"ט ד"ה בהמה. א"כ ה"נ וכו'.** לענ"ד אינו מספיק דאף שאפשר שגזרו ע"ז מ"מ מהיכא פסיקא להירושלמי להקשות דלמא בימי דוד ובניו עדיין לא גזרו וב"ד של אחריהם גזרו. וכעין זה כתב המשנה למלך (פ"ז ה"ו מהלכות בית הבחירה). אמנם ראיתי בטורי אבן חגיגה (ד' ו' ע"א ד"ה והא שמואל וכו') וצ"ל דקים ליה לר' שכבר גזרו רבנן על חינוך קטן:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Kilayim 8:2:2
@@ -52097,7 +52097,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/8:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/8:2:2)
 
 
-[אות לב] **בתו"ח ד"ה בהמה. אגב ריהטא וכו'.**במחכ"ת הוא כתב כן אגב ריהטא דהא מכח קושית הירושל' מדוד ובניו מוכח דגם זה הוא דאורייתא:
+[אות לב] **בתו"ח ד"ה בהמה. אגב ריהטא וכו'.** במחכ"ת הוא כתב כן אגב ריהטא דהא מכח קושית הירושל' מדוד ובניו מוכח דגם זה הוא דאורייתא:
 
 
 
@@ -52108,7 +52108,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/8:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/8:6:1)
 
 
-[אות לג] **[בתו"ח ד"ה] בא"ד דנ"מ לענין מלקות כו'. רק בטמאה וטהורה.**ועיין בזה בספר גינת וורדים (כלל כ"ט) באורך:
+[אות לג] **[בתו"ח ד"ה] בא"ד דנ"מ לענין מלקות כו'. רק בטמאה וטהורה.** ועיין בזה בספר גינת וורדים (כלל כ"ט) באורך:
 
 
 
@@ -52122,7 +52122,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:1:1)
 
 
-[אות לד] **והקנבוס.**בתוס' ישנים ביומא פרק בא לו הביא ראיה דאין הכוונה למה שאנו קורין קנבוס דהרי לעיל (פ"ב מ"ה) מבואר דקנבוס אינו עושה אלא לג' שנים וזהו אינו בקנבוס שלנו:
+[אות לד] **והקנבוס.** בתוס' ישנים ביומא פרק בא לו הביא ראיה דאין הכוונה למה שאנו קורין קנבוס דהרי לעיל (פ"ב מ"ה) מבואר דקנבוס אינו עושה אלא לג' שנים וזהו אינו בקנבוס שלנו:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Kilayim 9:1:2
@@ -52130,7 +52130,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:1:2)
 
 
-[אות לה] **בר"ב ד"ה מותר. לערב עמהן פשתן וכו' נתבטל ברוב כו'.**ואף שיש היתר עכשיו שיוכל ללבשו בלא פשתן ועי' בתשובת הר"ן (סימן נ"ט). ותימה על הר"ן נדרים (דנ"ב ע"א) שכתב ליישב דברי הרי"ף שכתב בפת שצלאו עם בשר בתנור א' דאסור לאכלו בחלב דריח הוי כמו משהו. ולא בטל דהוי דבר שיל"מ דאפשר לאוכלו עם בשר אף דבמין בשא"מ אינו בו דין דשיל"מ. היינו דוקא בדבר שאסור עכשיו ולמחר יהיה לו היתר. אבל בדבר שיש לו עכשיו היתר לא בטל אף במבשא"מ ע"ש וצע"ג ועי' בהגהות ש"ע יו"ד (סי' צ"ט) במ"ש הש"ך שם (ס"ק כ"ב) בשם הת"ח דמים שנתערבו בחלב דמותר ליתנם לבשר. וע' בתשובה שלי (סי' ר"ז וסי' ר"ט) ושם הארכתי בזה בעזה"י:
+[אות לה] **בר"ב ד"ה מותר. לערב עמהן פשתן וכו' נתבטל ברוב כו'.** ואף שיש היתר עכשיו שיוכל ללבשו בלא פשתן ועי' בתשובת הר"ן (סימן נ"ט). ותימה על הר"ן נדרים (דנ"ב ע"א) שכתב ליישב דברי הרי"ף שכתב בפת שצלאו עם בשר בתנור א' דאסור לאכלו בחלב דריח הוי כמו משהו. ולא בטל דהוי דבר שיל"מ דאפשר לאוכלו עם בשר אף דבמין בשא"מ אינו בו דין דשיל"מ. היינו דוקא בדבר שאסור עכשיו ולמחר יהיה לו היתר. אבל בדבר שיש לו עכשיו היתר לא בטל אף במבשא"מ ע"ש וצע"ג ועי' בהגהות ש"ע יו"ד (סי' צ"ט) במ"ש הש"ך שם (ס"ק כ"ב) בשם הת"ח דמים שנתערבו בחלב דמותר ליתנם לבשר. וע' בתשובה שלי (סי' ר"ז וסי' ר"ט) ושם הארכתי בזה בעזה"י:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Kilayim 9:1:3
@@ -52138,7 +52138,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:1:3)
 
 
-[אות לו] **בתוי"ט ד"ה אם רוב. ובמידי דיבש ביבש מין במינו.**ול"נ דהכא לא תלי בזה. דאף אם הוי אינו מינו הא גם במין בשא"מ מדאורייתא בטל ברוב רק מדרבנן בעי' ס' דחיישינן שמא יבשלם ויתן טעם וזהו ל"ש הכא:
+[אות לו] **בתוי"ט ד"ה אם רוב. ובמידי דיבש ביבש מין במינו.** ול"נ דהכא לא תלי בזה. דאף אם הוי אינו מינו הא גם במין בשא"מ מדאורייתא בטל ברוב רק מדרבנן בעי' ס' דחיישינן שמא יבשלם ויתן טעם וזהו ל"ש הכא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Kilayim 9:1:4
@@ -52146,7 +52146,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:1:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:1:4)
 
 
-[אות לז] **בא"ד ובתר שמא אזלינן.**כ"כ הרמ"א בהגהת ש"ע סימן צ"ח וכבר תמה שם הש"ך ע"ז:
+[אות לז] **בא"ד ובתר שמא אזלינן.** כ"כ הרמ"א בהגהת ש"ע סימן צ"ח וכבר תמה שם הש"ך ע"ז:
 
 
 
@@ -52157,7 +52157,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:2:1)
 
 
-[אות לח] **בר"ב ד"ה הכרים. מותר להציעו תחתיך.**ואף דמדרבנן אסור שמא תכרך נימא על בשרו מ"מ הכא דהוי קשין לא גזרו רבנן. ומ"מ לא הוי קשין לגמרי ע' בהרע"ב לקמן מ"ד:
+[אות לח] **בר"ב ד"ה הכרים. מותר להציעו תחתיך.** ואף דמדרבנן אסור שמא תכרך נימא על בשרו מ"מ הכא דהוי קשין לא גזרו רבנן. ומ"מ לא הוי קשין לגמרי ע' בהרע"ב לקמן מ"ד:
 
 
 
@@ -52168,7 +52168,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:3:1)
 
 
-[אות לט] **בר"ב ד"ה אסורים משום כלאים. לפי שיש להן בית ראש.**וכן הוא בש"ע. ותמיה לי דאף באין לו בית ראש ואינו דרך מלבוש מ"מ כיון דהוא על גופו והוי העלאה ומנין שלא יתלכלכו בגדיהם ליתסר כמו מרדעת על כתיפו דאינו דרך מלבוש ואסור אפילו להוציא הזבל דאינו דרך חימום רק להצילה מטינופות. ועיין בפרישה וט"ז. וצ"ע:
+[אות לט] **בר"ב ד"ה אסורים משום כלאים. לפי שיש להן בית ראש.** וכן הוא בש"ע. ותמיה לי דאף באין לו בית ראש ואינו דרך מלבוש מ"מ כיון דהוא על גופו והוי העלאה ומנין שלא יתלכלכו בגדיהם ליתסר כמו מרדעת על כתיפו דאינו דרך מלבוש ואסור אפילו להוציא הזבל דאינו דרך חימום רק להצילה מטינופות. ועיין בפרישה וט"ז. וצ"ע:
 
 
 
@@ -52179,7 +52179,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:4:1)
 
 
-[אות מ] **לא יתן המרדעת.**והא דלא הוי דבר שאינו מתכוון כמו במוכרי כסות היינו דמכוין הוא ליטול המרדעת כדי שלא ילכלך בגדיו וגם זה מקרי נהנה מכלאים כדאיתא בירושל' דאסור ליקח ביצה חמה בבגד כלאים דכיון דניצל מלכוות בחום הביצה הוי כניצל במניעת הקור ש"ך ביו"ד (סי' ש"א ס"ק ח'):
+[אות מ] **לא יתן המרדעת.** והא דלא הוי דבר שאינו מתכוון כמו במוכרי כסות היינו דמכוין הוא ליטול המרדעת כדי שלא ילכלך בגדיו וגם זה מקרי נהנה מכלאים כדאיתא בירושל' דאסור ליקח ביצה חמה בבגד כלאים דכיון דניצל מלכוות בחום הביצה הוי כניצל במניעת הקור ש"ך ביו"ד (סי' ש"א ס"ק ח'):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Kilayim 9:4:2
@@ -52187,7 +52187,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:4:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:4:2)
 
 
-[אות מא] **בר"ב ד"ה תכריכי המת. חפשי מן המצות.**והא דלא הוי לועג לרש דזהו רק בציצית ששקול כנגד כל התורה א"נ בכה"ג דלגבי המת לא הוי דרך חימום בכה"ג גם בחי ליכא איסור תוס' נדה (דף ס"א):
+[אות מא] **בר"ב ד"ה תכריכי המת. חפשי מן המצות.** והא דלא הוי לועג לרש דזהו רק בציצית ששקול כנגד כל התורה א"נ בכה"ג דלגבי המת לא הוי דרך חימום בכה"ג גם בחי ליכא איסור תוס' נדה (דף ס"א):
 
 
 
@@ -52198,7 +52198,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:5:1)
 
 
-[אות מב] **שלא יתכוונו.**ומ"מ בעינן בענין דלא הוי פסיק רישא תוס' בשבת (דף כ"ט) אבל הר"ן (פ"ד דחולין דף רצ"א) כתב להתיר אף בפ"ר וע' מ"ש בגליון בשבת (פ"ה מ"ג):
+[אות מב] **שלא יתכוונו.** ומ"מ בעינן בענין דלא הוי פסיק רישא תוס' בשבת (דף כ"ט) אבל הר"ן (פ"ד דחולין דף רצ"א) כתב להתיר אף בפ"ר וע' מ"ש בגליון בשבת (פ"ה מ"ג):
 
 
 
@@ -52209,7 +52209,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:7:1)
 
 
-[אות מג] **בר"ב ד"ה ומנעל. קרויים של זרב.**מלשון שרב דזיי"ן ושי"ן מתחלפין ע' תי"ט (רפ"י דמקואות):
+[אות מג] **בר"ב ד"ה ומנעל. קרויים של זרב.** מלשון שרב דזיי"ן ושי"ן מתחלפין ע' תי"ט (רפ"י דמקואות):
 
 
 
@@ -52220,7 +52220,7 @@ Version (He): Vilna, 1908-1909 (Segments: 44, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Kilayim/r/9:8:1)
 
 
-[אות מד] **בר"ב ד"ה נוז. בשתי תכיפות.**דעת הרמב"ם באף בלא קשר חייב. ובקשר חייב אף בתכיפה א' וקשר ב' ראשי חוטים אהדדי. ודעת הטור דבעינן תרתי ב' תכיפות וקשר ב' ראשי חוטין להדדי. ודעת הפרישה והט"ז דהטור מיירי דוקא בחוט משי שמחבר צמר ופשתים יחד וקושר רק ב' ראשי חוטי המשי בזה הוא דלא מהני קשר לחוד. אבל בתוכף חוט פשתים דרך חוט צמר אף בתכיפה א' וקושר ב' ראשי חוטי פשתים להדדי הוו כלאים. והמג"א בהלכות ציצית לא ס"ל כן:
+[אות מד] **בר"ב ד"ה נוז. בשתי תכיפות.** דעת הרמב"ם באף בלא קשר חייב. ובקשר חייב אף בתכיפה א' וקשר ב' ראשי חוטים אהדדי. ודעת הטור דבעינן תרתי ב' תכיפות וקשר ב' ראשי חוטין להדדי. ודעת הפרישה והט"ז דהטור מיירי דוקא בחוט משי שמחבר צמר ופשתים יחד וקושר רק ב' ראשי חוטי המשי בזה הוא דלא מהני קשר לחוד. אבל בתוכף חוט פשתים דרך חוט צמר אף בתכיפה א' וקושר ב' ראשי חוטי פשתים להדדי הוו כלאים. והמג"א בהלכות ציצית לא ס"ל כן:
 
 
 
@@ -52255,7 +52255,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:1:1)
 
 
-[אות א] **וקרובין.**וכן ברפ"ב מ"ו דכלאים:
+[אות א] **וקרובין.** וכן ברפ"ב מ"ו דכלאים:
 
 
 
@@ -52266,7 +52266,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:2:1)
 
 
-[אות ב] **של ששים מנה.**היינו דשלשתן יחד עושים כך וכל אחד עושה שליש כבר. וכדאי' בירוש' שיהא משולשים והיינו מתני' דבסמוך היה אחד עושה וב' אינן עושים. היינו אף שאחד עושה ככר וכן או ב' עושים ואחד אינו עושה היינו ג"כ אף דהוי ככר ע"י שנים מ"מ אם השלישי אינו עושה שליש ככר אין חורשין. ומזה תמוהין לי דברי הר"ש במתני' ג' רואים אותם כאילו הם תאנים אם ראוים לעשות ככר שכל אחד עושה ככר וכ"כ הרע"ב. ולא ידעתי מנ"ל הא לומר כיון דרק רואים כאילו תאנים בעינן שאם היה של תאנים היה כל אחד ראוי לעשות ככר ולא ע"י צירוף שלשתן והא בפשוטו דאם ראויין היינו בין שלשתן כמו דאם ראויין במתני' דהכא וצע"ג:
+[אות ב] **של ששים מנה.** היינו דשלשתן יחד עושים כך וכל אחד עושה שליש כבר. וכדאי' בירוש' שיהא משולשים והיינו מתני' דבסמוך היה אחד עושה וב' אינן עושים. היינו אף שאחד עושה ככר וכן או ב' עושים ואחד אינו עושה היינו ג"כ אף דהוי ככר ע"י שנים מ"מ אם השלישי אינו עושה שליש ככר אין חורשין. ומזה תמוהין לי דברי הר"ש במתני' ג' רואים אותם כאילו הם תאנים אם ראוים לעשות ככר שכל אחד עושה ככר וכ"כ הרע"ב. ולא ידעתי מנ"ל הא לומר כיון דרק רואים כאילו תאנים בעינן שאם היה של תאנים היה כל אחד ראוי לעשות ככר ולא ע"י צירוף שלשתן והא בפשוטו דאם ראויין היינו בין שלשתן כמו דאם ראויין במתני' דהכא וצע"ג:
 
 
 
@@ -52277,7 +52277,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:4:1)
 
 
-[אות ג] **בר"ב ד"ה שנאמר. שכבר נאמר ששת ימים.**משמע דמכח יתורא הוא דלא מוקמינן על שבת אבל קשה לי דמנ"ל למדרש דקאי על תוספת שביעית. דלמא קאי על תוספת שבת בראשית. וברש"י ר"ה (דף ט' ע"א) כתב דע"כ אע"ג דרישא דקרא בשבת קאי דכתיב ששת ימים תעבוד סיפיה אשביעית קאי דאי אשבת חריש וקציר הוא דאסור שאר מלאכות מי שרי עכ"ל ומ"מ עדיין קשה לי קצת דדלמא קאי על תוס' שבת ולא רצה התורה לאסור בתוס' שבת רק מלאכת חרישה וקצירה ולא בשארי מלאכות:
+[אות ג] **בר"ב ד"ה שנאמר. שכבר נאמר ששת ימים.** משמע דמכח יתורא הוא דלא מוקמינן על שבת אבל קשה לי דמנ"ל למדרש דקאי על תוספת שביעית. דלמא קאי על תוספת שבת בראשית. וברש"י ר"ה (דף ט' ע"א) כתב דע"כ אע"ג דרישא דקרא בשבת קאי דכתיב ששת ימים תעבוד סיפיה אשביעית קאי דאי אשבת חריש וקציר הוא דאסור שאר מלאכות מי שרי עכ"ל ומ"מ עדיין קשה לי קצת דדלמא קאי על תוס' שבת ולא רצה התורה לאסור בתוס' שבת רק מלאכת חרישה וקצירה ולא בשארי מלאכות:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Sheviit 1:4:2
@@ -52285,7 +52285,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:4:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:4:2)
 
 
-[אות ד] **בתוי"ט ד"ה עד. ואי נמי שלשה שכל אחד עושה כו'.**לא ידעתי למה נקט שכל אחד עושה ככר אף אם ג' עושים יחד ככר יהא רשאי לחרוש כל בית סאה בשבילם:
+[אות ד] **בתוי"ט ד"ה עד. ואי נמי שלשה שכל אחד עושה כו'.** לא ידעתי למה נקט שכל אחד עושה ככר אף אם ג' עושים יחד ככר יהא רשאי לחרוש כל בית סאה בשבילם:
 
 
 
@@ -52296,7 +52296,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:5:1)
 
 
-[אות ה] **תוי"ט ד"ה וחורשין. עד ר"ה.**וכתב הרא"ש ע"ז ולא ידענא טעמא מאי וכי עדיפא ליה משאם היה לאיש אחד:
+[אות ה] **תוי"ט ד"ה וחורשין. עד ר"ה.** וכתב הרא"ש ע"ז ולא ידענא טעמא מאי וכי עדיפא ליה משאם היה לאיש אחד:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Sheviit 1:5:2
@@ -52304,7 +52304,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:5:2)
 
 
-[אות ו] **בא"ד היינו לאחר תקנת ר"ג.**קשה לי דלמה לי ג' אילנות עושים ככר הא אף בפחות לשתרי דהא גם בשדה לבן שרי עד ר"ה אחר תקנת ר"ג וב"ד וצ"ע:
+[אות ו] **בא"ד היינו לאחר תקנת ר"ג.** קשה לי דלמה לי ג' אילנות עושים ככר הא אף בפחות לשתרי דהא גם בשדה לבן שרי עד ר"ה אחר תקנת ר"ג וב"ד וצ"ע:
 
 
 
@@ -52315,7 +52315,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:6:1)
 
 
-[אות ז] **בר"ב ד"ה נטיעות. אין חורשין וכו'.**קשה לי דמנ"ל דדין נטיעות הוא לחומרא הא בפשוטו דדינא לקולא. דבעשר אילנות בין עושין בין אין עושין הוי שדה אילן וחורשין רק עד עצרת. ובנטיעות חורשין עד ר"ה. דחסה התורה כמ"ש הר"ש. אבל אה"נ דבג' נטיעות חורשים עכ"פ עד עצרת ולא חמירי מאילנות. וכן משמע להדיא ברמב"ם (פ"ג ה"ה) היו יו"ד אילנות וכו' עשר נטיעות וכו' משמע דבנטיעות חלוקים מדין עשר אילנות דחורשים עד ר"ה. ולא מצאתי מי שיאמר דנטיעות חמירי מאילנות לענין אם הם פחות מעשרה וצ"ע. ואולם מלשון הרמב"ם בפי' בסוף פרקין שכתב וז"ל וכבר נתבאר לך ההפרש בין הנטיעה והאילן שהאילנות ג' לבית סאה והנטיעות עשר לבית סאה. ואז נקרא שדה אילן עכ"ל משמע להדיא כהרע"ב דיש בזה חומרא בנטיעות דלא מקרי שדה אילן לחרוש כל בית סאה עד שיהו יו"ד. ומ"מ צ"ע דמנ"ל זה. וגם עכ"פ אמאי לא כתב הרמב"ם גם ההפרש זה דבאילנות חורשים רק עד עצרת ובנטיעות עד ר"ה וצ"ע:
+[אות ז] **בר"ב ד"ה נטיעות. אין חורשין וכו'.** קשה לי דמנ"ל דדין נטיעות הוא לחומרא הא בפשוטו דדינא לקולא. דבעשר אילנות בין עושין בין אין עושין הוי שדה אילן וחורשין רק עד עצרת. ובנטיעות חורשין עד ר"ה. דחסה התורה כמ"ש הר"ש. אבל אה"נ דבג' נטיעות חורשים עכ"פ עד עצרת ולא חמירי מאילנות. וכן משמע להדיא ברמב"ם (פ"ג ה"ה) היו יו"ד אילנות וכו' עשר נטיעות וכו' משמע דבנטיעות חלוקים מדין עשר אילנות דחורשים עד ר"ה. ולא מצאתי מי שיאמר דנטיעות חמירי מאילנות לענין אם הם פחות מעשרה וצ"ע. ואולם מלשון הרמב"ם בפי' בסוף פרקין שכתב וז"ל וכבר נתבאר לך ההפרש בין הנטיעה והאילן שהאילנות ג' לבית סאה והנטיעות עשר לבית סאה. ואז נקרא שדה אילן עכ"ל משמע להדיא כהרע"ב דיש בזה חומרא בנטיעות דלא מקרי שדה אילן לחרוש כל בית סאה עד שיהו יו"ד. ומ"מ צ"ע דמנ"ל זה. וגם עכ"פ אמאי לא כתב הרמב"ם גם ההפרש זה דבאילנות חורשים רק עד עצרת ובנטיעות עד ר"ה וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Sheviit 1:6:2
@@ -52323,7 +52323,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:6:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:6:2)
 
 
-[אות ח] **בא"ד עד שיהיו עשרה.**אבל ט' אין כל סאה צריכה להם. ובי"א עומדים ליעקר. הרא"ש:
+[אות ח] **בא"ד עד שיהיו עשרה.** אבל ט' אין כל סאה צריכה להם. ובי"א עומדים ליעקר. הרא"ש:
 
 
 
@@ -52334,7 +52334,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:8:1)
 
 
-[אות ט] **נטיעה כשמה.**מבואר דרע"ק ס"ל דנטיעות קיל מזקינה לענין תוספת שביעית. ועיין בטורי אבן ר"ה (דף ט' ע"א) שתמה דממה דאמרינן במ"ק (דף ד') הלכתא לר"י קראי לר"ע. משמע דרע"ק ליה ליה הלכה די' נטיעות. ועיין בכפות תמרים בחי' לסוכה (בדף ל"ד) בתוס' ד"ה ואחת למקדש:
+[אות ט] **נטיעה כשמה.** מבואר דרע"ק ס"ל דנטיעות קיל מזקינה לענין תוספת שביעית. ועיין בטורי אבן ר"ה (דף ט' ע"א) שתמה דממה דאמרינן במ"ק (דף ד') הלכתא לר"י קראי לר"ע. משמע דרע"ק ליה ליה הלכה די' נטיעות. ועיין בכפות תמרים בחי' לסוכה (בדף ל"ד) בתוס' ד"ה ואחת למקדש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Sheviit 1:8:2
@@ -52342,7 +52342,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:8:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/1:8:2)
 
 
-[אות י] **בר"ב ד"ה כנטיעה. בין לענין ערלה.**והרמב"ם (פ"י מהלכות נטע רבעי) פסק לענין ערלה כחכמים דאינו חייב עד שיגמום מן הארץ ובפ"ג מהלכות שמיטה פסק כר"ש ובירושל' משוי להדדי וצ"ע. גם קשה הא הרמב"ם שם (פ"י מהלכות נטע רבעי) פסק כראב"י דס"פ משוח מלחמה דילדה פחות מטפח חייב בערלה לעולם. דלעולם מיחזי כנטיעה בת שנתה א"כ בגומם עד פחות מטפח אמאי פטור. הא בפחות מטפח מיחזי כנטיעה בת שנתה. ובפרט שראב"י הוא מרא דשני דינים דבס"פ משוח מלחמה אמר כן לענין ילדה פחות מטפח. ובירושלמי כאן אמר כן לענין גומם עד פחות מטפח. ומה"ת לן לדינא לחלק ביניהם וצ"ע:
+[אות י] **בר"ב ד"ה כנטיעה. בין לענין ערלה.** והרמב"ם (פ"י מהלכות נטע רבעי) פסק לענין ערלה כחכמים דאינו חייב עד שיגמום מן הארץ ובפ"ג מהלכות שמיטה פסק כר"ש ובירושל' משוי להדדי וצ"ע. גם קשה הא הרמב"ם שם (פ"י מהלכות נטע רבעי) פסק כראב"י דס"פ משוח מלחמה דילדה פחות מטפח חייב בערלה לעולם. דלעולם מיחזי כנטיעה בת שנתה א"כ בגומם עד פחות מטפח אמאי פטור. הא בפחות מטפח מיחזי כנטיעה בת שנתה. ובפרט שראב"י הוא מרא דשני דינים דבס"פ משוח מלחמה אמר כן לענין ילדה פחות מטפח. ובירושלמי כאן אמר כן לענין גומם עד פחות מטפח. ומה"ת לן לדינא לחלק ביניהם וצ"ע:
 
 
 
@@ -52356,7 +52356,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/2:2:1)
 
 
-[אות יא] **בר"ב ד"ה מעדרין. בתוספת שביעית.**אבל דבר שאינו לצורך פירות אלא לצורך אילן אף קודם תוספת שביעית כדתנן בפ"ק דלא שרינן אלא עד העצרת. וליטע אילן בתחלה בתוס' שביעית אסור. קודם לכן מותר. הר"ן. וטעמא דמלתא דקיל ליטע אילן בתחלה מחרישה לאילן נטוע. ע' בתוי"ט בפרקין (מ"ו):
+[אות יא] **בר"ב ד"ה מעדרין. בתוספת שביעית.** אבל דבר שאינו לצורך פירות אלא לצורך אילן אף קודם תוספת שביעית כדתנן בפ"ק דלא שרינן אלא עד העצרת. וליטע אילן בתחלה בתוס' שביעית אסור. קודם לכן מותר. הר"ן. וטעמא דמלתא דקיל ליטע אילן בתחלה מחרישה לאילן נטוע. ע' בתוי"ט בפרקין (מ"ו):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Sheviit 2:2:2
@@ -52364,7 +52364,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/2:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/2:2:2)
 
 
-[אות יב] **בתוי"ט ד"ה מעדרין. וא"ת ואמאי לא שרינן וכו' דחרישה מד"ס.**קשה לי איך אפשר לומר כן בטעמא דמתני' הא מתני' זו דס"ל תוס' שביעית אסור אף שלא בזמן המקדש ע"כ דס"ל דתוס' נפקא מקרא בחריש ובקציר תשבות דקאי אשביעית לומר חריש של ערב שביעית שנכנס לשביעית (וכפ"א מ"ד) וא"כ הרי מפורש דחריש וששית לשביעית אסור מה"ת. וכן הרמב"ם ריש הלכות שמיטה כתב מ"ע לשבות מעבודת הארץ ואילן בשביעית שנאמר ושבתה ונאמר בחריש ובקציר תשבות. וא"כ הרי מפורש דאסור מה"ת. ואח"כ מצאתי שתמה כך הפר"ח (בס' מ"ח). ולי קשה עוד על הרמב"ם הנ"ל וכן הרא"ה בחינוך הביא עשה דשביעית מקרא דבחריש והרמב"ם (בפ"ב) פסק דתוס' שביעית הלכה ורק בזמן המקדש. וזהו כר"י דבחריש וקציר לא קאי אתוספת שביעית אלא לאורויי מה חריש רשות כו' יצא קציר העומר בשבת דמותר. וכדפי' הרמב"ם (פ"ז דתמידין) וא"כ קרא דבחריש קאי אשבת. ואיך הביא הרמב"ם אשביעית וצ"ע:
+[אות יב] **בתוי"ט ד"ה מעדרין. וא"ת ואמאי לא שרינן וכו' דחרישה מד"ס.** קשה לי איך אפשר לומר כן בטעמא דמתני' הא מתני' זו דס"ל תוס' שביעית אסור אף שלא בזמן המקדש ע"כ דס"ל דתוס' נפקא מקרא בחריש ובקציר תשבות דקאי אשביעית לומר חריש של ערב שביעית שנכנס לשביעית (וכפ"א מ"ד) וא"כ הרי מפורש דחריש וששית לשביעית אסור מה"ת. וכן הרמב"ם ריש הלכות שמיטה כתב מ"ע לשבות מעבודת הארץ ואילן בשביעית שנאמר ושבתה ונאמר בחריש ובקציר תשבות. וא"כ הרי מפורש דאסור מה"ת. ואח"כ מצאתי שתמה כך הפר"ח (בס' מ"ח). ולי קשה עוד על הרמב"ם הנ"ל וכן הרא"ה בחינוך הביא עשה דשביעית מקרא דבחריש והרמב"ם (בפ"ב) פסק דתוס' שביעית הלכה ורק בזמן המקדש. וזהו כר"י דבחריש וקציר לא קאי אתוספת שביעית אלא לאורויי מה חריש רשות כו' יצא קציר העומר בשבת דמותר. וכדפי' הרמב"ם (פ"ז דתמידין) וא"כ קרא דבחריש קאי אשבת. ואיך הביא הרמב"ם אשביעית וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Sheviit 2:2:3
@@ -52372,7 +52372,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/2:2:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/2:2:3)
 
 
-[אות יג] **בר"ב ד"ה כזירודה. כך מזרדין וכו'.**והרמב"ם פי' דר' יהושע קאמר שלא יזמור אותה עד ר"ה אלא הוא עושה עד זמן שדרך בני אדם לעשות בכל השנים שלא יזמור אחריו עכ"ל:
+[אות יג] **בר"ב ד"ה כזירודה. כך מזרדין וכו'.** והרמב"ם פי' דר' יהושע קאמר שלא יזמור אותה עד ר"ה אלא הוא עושה עד זמן שדרך בני אדם לעשות בכל השנים שלא יזמור אחריו עכ"ל:
 
 
 
@@ -52383,7 +52383,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/2:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/2:5:1)
 
 
-[אות יד] **בר"ב ד"ה ר"ש מתיר באילן. שהוא מלא פירות.**אבל ליכא למימר דמיירי מסיכה וקאי ארישא. דאפילו רבנן מודו דשרי לסוך אילן אפי' בשביעית כדאי' במסכת ע"ז (ד' ג') ומטעם דאוקמי אילנא ולא אסור אלא לסוך הפירות דהוי פטומא פירא וגם ל"ל דר"ש מיירי בשאר עבודת האילן ומתיר אף בשביעית עצמה דהא לעיל אסר ר"ש בפסולו של אילן וגם הא כתיב כרמך לא תזמור אע"כ דמיירי בשאר עבודת אילן ומיירי במוצאי שביעית הר"ש:
+[אות יד] **בר"ב ד"ה ר"ש מתיר באילן. שהוא מלא פירות.** אבל ליכא למימר דמיירי מסיכה וקאי ארישא. דאפילו רבנן מודו דשרי לסוך אילן אפי' בשביעית כדאי' במסכת ע"ז (ד' ג') ומטעם דאוקמי אילנא ולא אסור אלא לסוך הפירות דהוי פטומא פירא וגם ל"ל דר"ש מיירי בשאר עבודת האילן ומתיר אף בשביעית עצמה דהא לעיל אסר ר"ש בפסולו של אילן וגם הא כתיב כרמך לא תזמור אע"כ דמיירי בשאר עבודת אילן ומיירי במוצאי שביעית הר"ש:
 
 
 
@@ -52394,7 +52394,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/2:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/2:6:1)
 
 
-[אות טו] **בתוי"ט ד"ה פחות משלשים יום. ומצאתי בפירוש.**והוא מדברי תוס' פ"ק דר"ה (דף ט' ע"ב ד"ה ומותר לקיימן וכו'). והר"ש בריש מסכתין דחה תירוצם הא' דודאי גם בנטיעה תוספת שביעית דאורייתא והעלה לעיקר כאידך תירוצא דבחרישה כיון דלא מהני לאילן נראה כמתקן שדהו לצורך שביעית:
+[אות טו] **בתוי"ט ד"ה פחות משלשים יום. ומצאתי בפירוש.** והוא מדברי תוס' פ"ק דר"ה (דף ט' ע"ב ד"ה ומותר לקיימן וכו'). והר"ש בריש מסכתין דחה תירוצם הא' דודאי גם בנטיעה תוספת שביעית דאורייתא והעלה לעיקר כאידך תירוצא דבחרישה כיון דלא מהני לאילן נראה כמתקן שדהו לצורך שביעית:
 
 
 
@@ -52405,7 +52405,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/2:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/2:7:1)
 
 
-[אות טז] **בתוי"ט ד"ה מתעשרין. אבל הוא וכו'.**היינו דמתעשרין לשעבר מיירי בשאר שנים דמהני שהשרישו לפני ר"ה מתעשרין כדין שנה שעברה ואח"כ אמר דאם היה כן קודם ר"ה של שביעית מותרים בשביעית ואח"כ ואם לאו היינו ג"כ בשאר שנים שלא השרישו עד אחר ר"ה מתעשרין כדין השנה הבאה. ואם כן בשביעית אסורין:
+[אות טז] **בתוי"ט ד"ה מתעשרין. אבל הוא וכו'.** היינו דמתעשרין לשעבר מיירי בשאר שנים דמהני שהשרישו לפני ר"ה מתעשרין כדין שנה שעברה ואח"כ אמר דאם היה כן קודם ר"ה של שביעית מותרים בשביעית ואח"כ ואם לאו היינו ג"כ בשאר שנים שלא השרישו עד אחר ר"ה מתעשרין כדין השנה הבאה. ואם כן בשביעית אסורין:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Sheviit 2:7:2
@@ -52413,7 +52413,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/2:7:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/2:7:2)
 
 
-[אות יז] **בא"ד ואינה אלא אסמכתא.**זה תמוה דהא השתא קיימינן לענין שביעית דמיניה מיירי דרשא דת"כ ואינו ענין למעשרות:
+[אות יז] **בא"ד ואינה אלא אסמכתא.** זה תמוה דהא השתא קיימינן לענין שביעית דמיניה מיירי דרשא דת"כ ואינו ענין למעשרות:
 
 
 
@@ -52427,7 +52427,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/3:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/3:5:1)
 
 
-[אות יח] **בהרע"ב ד"ה עד שיהא. שכל שורה מהם וכו'.**והרמב"ם בחבורו כתב ופצל ממנה שבעה ועשרים אבנים ברבוע ג' ע"ג ברום ג' כל אבן מהם אמה על אמה ברום אמה. מבואר דמפרש למשנתינו דג' שורות יחד הם ג' אמות אורך על ג' אמות רוחב ועל רום ג' אמות. גם מלשון ופצל ממנה משמע דבעינן שפסל מהם האבנים האלו קודם שביעית וכמ"ש הרמב"ם בפירושו וכ"כ הר"ש והרא"ש בשמו:
+[אות יח] **בהרע"ב ד"ה עד שיהא. שכל שורה מהם וכו'.** והרמב"ם בחבורו כתב ופצל ממנה שבעה ועשרים אבנים ברבוע ג' ע"ג ברום ג' כל אבן מהם אמה על אמה ברום אמה. מבואר דמפרש למשנתינו דג' שורות יחד הם ג' אמות אורך על ג' אמות רוחב ועל רום ג' אמות. גם מלשון ופצל ממנה משמע דבעינן שפסל מהם האבנים האלו קודם שביעית וכמ"ש הרמב"ם בפירושו וכ"כ הר"ש והרא"ש בשמו:
 
 
 
@@ -52438,7 +52438,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/3:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/3:6:1)
 
 
-[אות יט] **מה שהוא רוצה יטול.**אפילו הוא קבלן. הרמב"ם בחבורו. ע' במשנה ט' במ"ש הרע"ב בפי' א':
+[אות יט] **מה שהוא רוצה יטול.** אפילו הוא קבלן. הרמב"ם בחבורו. ע' במשנה ט' במ"ש הרע"ב בפי' א':
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Sheviit 3:6:2
@@ -52446,7 +52446,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/3:6:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/3:6:2)
 
 
-[אות כ] **שם בהרע"ב ד"ה מה שהוא רוצה וכו'. מערב שביעית.**וכתב הרא"ש דמזה נסתר פירוש הרמב"ם במתני' דלעיל שכתבתי שם בגליון:
+[אות כ] **שם בהרע"ב ד"ה מה שהוא רוצה וכו'. מערב שביעית.** וכתב הרא"ש דמזה נסתר פירוש הרמב"ם במתני' דלעיל שכתבתי שם בגליון:
 
 
 
@@ -52460,7 +52460,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/4:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/4:2:1)
 
 
-[אות כא] **בהרע"ב ד"ה שנטייבה. שנחרשה היטב.**בירושל' שדה שנתקוצה תמן אמרי בשנטלו קוציה ורבנן דהכא אמרין משחרש על דעתיי' דרבנן דהכא איזהו הטיוב כל העם חורש פעם א' והוא חורש ב' פעמים הובא בהר"ש. לפ"ז מבואר דאם מפרשים שנתקוצה שנטלו קוציו י"ל שנטייבה היינו חרש פ"א ואם מפרשים שנתקוצה שחרש צריך לפרש שנטייבה שנחרש ב' פעמים. וא"כ הרע"ב מזכה שטרי לבי תרי:
+[אות כא] **בהרע"ב ד"ה שנטייבה. שנחרשה היטב.** בירושל' שדה שנתקוצה תמן אמרי בשנטלו קוציה ורבנן דהכא אמרין משחרש על דעתיי' דרבנן דהכא איזהו הטיוב כל העם חורש פעם א' והוא חורש ב' פעמים הובא בהר"ש. לפ"ז מבואר דאם מפרשים שנתקוצה שנטלו קוציו י"ל שנטייבה היינו חרש פ"א ואם מפרשים שנתקוצה שחרש צריך לפרש שנטייבה שנחרש ב' פעמים. וא"כ הרע"ב מזכה שטרי לבי תרי:
 
 
 
@@ -52471,7 +52471,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/4:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/4:4:1)
 
 
-[אות כב] **ומודים במחליק.**עי' תי"ט (פ"ג מ"ג) דפאה ד"ה המחליק:
+[אות כב] **ומודים במחליק.** עי' תי"ט (פ"ג מ"ג) דפאה ד"ה המחליק:
 
 
 
@@ -52482,7 +52482,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/4:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/4:8:1)
 
 
-[אות כג] **הבוסר וכו'.**מדנקט לשון משהביא מים מזה דקדק רבינו משולם בתוספות ע"ז (דף כ"ט ע"ב) דמשקה שבבוסר לא נקרא יין רק מים ומותר במגע עובד כוכבים עי"ש:
+[אות כג] **הבוסר וכו'.** מדנקט לשון משהביא מים מזה דקדק רבינו משולם בתוספות ע"ז (דף כ"ט ע"ב) דמשקה שבבוסר לא נקרא יין רק מים ומותר במגע עובד כוכבים עי"ש:
 
 
 
@@ -52493,7 +52493,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/4:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/4:9:1)
 
 
-[אות כד] **בהרע"ב ד"ה הכניסו שליש כו'. כשנתבשלו יפה.**והרא"ש כתב ופי' הראשון עיקר. דעונתן למעשרות הוא הביאו שליש כדאיתא (פ"א דמעשרות) התבואה והזיתים משהביאו שליש עכ"ל. ותמיה לי דלאידך פי' שמוציא מהן עכשיו ממה שמוציא לסאה כשנתבשלו גם התם פירושו כך והרע"ב שם מביא ג"כ ב' פירושים אלו:
+[אות כד] **בהרע"ב ד"ה הכניסו שליש כו'. כשנתבשלו יפה.** והרא"ש כתב ופי' הראשון עיקר. דעונתן למעשרות הוא הביאו שליש כדאיתא (פ"א דמעשרות) התבואה והזיתים משהביאו שליש עכ"ל. ותמיה לי דלאידך פי' שמוציא מהן עכשיו ממה שמוציא לסאה כשנתבשלו גם התם פירושו כך והרע"ב שם מביא ג"כ ב' פירושים אלו:
 
 
 
@@ -52507,7 +52507,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/5:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/5:8:1)
 
 
-[אות כה] **וכולן בפירוש אסורין.**לשון הרמב"ם כגון שאמר לו מכור לי זו הפרה אחרוש בה או אזרע בה זרע פלוני ותן לי הסאה אמוד בה הזרע אשר דשתי ותן לי מעות בזהוב זה אתן ממנו שכירות הפועלין שנתעסקו לי בעבודת הארץ אסור לו לעזרו בדבר מכל הדברים אשר זכרנו:
+[אות כה] **וכולן בפירוש אסורין.** לשון הרמב"ם כגון שאמר לו מכור לי זו הפרה אחרוש בה או אזרע בה זרע פלוני ותן לי הסאה אמוד בה הזרע אשר דשתי ותן לי מעות בזהוב זה אתן ממנו שכירות הפועלין שנתעסקו לי בעבודת הארץ אסור לו לעזרו בדבר מכל הדברים אשר זכרנו:
 
 
 
@@ -52518,7 +52518,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/5:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/5:9:1)
 
 
-[אות כו] **לאשת ע"ה.**מכאן הוכיח הרמב"ן דסתם ע"ה אינו חשוד על השביעית הובא כן בשמו בחידושי הרשב"א פ"ק דחולין (דף ו' ע"א) ועיין מ"ש בגליון (פ"ג מ"ח) דדמאי והוכחה זו כתבו ג"כ התוס' בכורות (דף י"א ע"ב):
+[אות כו] **לאשת ע"ה.** מכאן הוכיח הרמב"ן דסתם ע"ה אינו חשוד על השביעית הובא כן בשמו בחידושי הרשב"א פ"ק דחולין (דף ו' ע"א) ועיין מ"ש בגליון (פ"ג מ"ח) דדמאי והוכחה זו כתבו ג"כ התוס' בכורות (דף י"א ע"ב):
 
 
 
@@ -52532,7 +52532,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/6:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/6:1:1)
 
 
-[אות כז] **בר"ב ד"ה ועד אמנום. אם נעבד בשביעית נאכל.**היינו בקדושת שביעית והיכא דנאכל ונעבד אוכל בתורת חולין. ולאידך פירושא דנאכל היינו אחר הביעור מסתפק במ"ל אם גם קודם הביעור מותר לאכול בתורת חולין או דצריך לאכול בקדושת שביעית ורק בביעור הקילו. והרמב"ם בחבורו מפרש דנאכל ולא נאכל דמשנתנו לענין ספיחים דאסרו חז"ל לאכלו (עיין לקמן פ"ט) בזה לא החמירו לענין כיבוש עולי מצרים אבל כל שאר דיני שביעית נוהג בו. ועיין לקמן (פ"ט מ"ב) מ"ש שם על הגליון:
+[אות כז] **בר"ב ד"ה ועד אמנום. אם נעבד בשביעית נאכל.** היינו בקדושת שביעית והיכא דנאכל ונעבד אוכל בתורת חולין. ולאידך פירושא דנאכל היינו אחר הביעור מסתפק במ"ל אם גם קודם הביעור מותר לאכול בתורת חולין או דצריך לאכול בקדושת שביעית ורק בביעור הקילו. והרמב"ם בחבורו מפרש דנאכל ולא נאכל דמשנתנו לענין ספיחים דאסרו חז"ל לאכלו (עיין לקמן פ"ט) בזה לא החמירו לענין כיבוש עולי מצרים אבל כל שאר דיני שביעית נוהג בו. ועיין לקמן (פ"ט מ"ב) מ"ש שם על הגליון:
 
 
 
@@ -52543,7 +52543,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/6:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/6:3:1)
 
 
-[אות כח] **בר"ב ד"ה בצלים שירדו עליהם גשמים. אע"פ שהוא מרובה.**וכ"כ הר"ש והרא"ש. אבל הרמב"ם כתב מה שצמח מהן יהיה כאילו צמח בארץ ויחשבו כפירות שביעית עכ"ל. משמע דגדולים בלחוד הוא דאסורים. וכ"כ בחבורו (פ"ד ה"כ) ואותן העלים אסורים משום ספיחים. והבצלים עצמם מותרים ועומדים. ועיין בתוי"ט בס"פ שאח"ז:
+[אות כח] **בר"ב ד"ה בצלים שירדו עליהם גשמים. אע"פ שהוא מרובה.** וכ"כ הר"ש והרא"ש. אבל הרמב"ם כתב מה שצמח מהן יהיה כאילו צמח בארץ ויחשבו כפירות שביעית עכ"ל. משמע דגדולים בלחוד הוא דאסורים. וכ"כ בחבורו (פ"ד ה"כ) ואותן העלים אסורים משום ספיחים. והבצלים עצמם מותרים ועומדים. ועיין בתוי"ט בס"פ שאח"ז:
 
 
 
@@ -52554,7 +52554,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/6:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/6:4:1)
 
 
-[אות כט] **בתוי"ט סד"ה משיעשה כיוצא בו. בשביעית.**ועוד דבירק שנגמר גידולו בשביעית לא אזלינן בתר לקיטה עכ"ל:
+[אות כט] **בתוי"ט סד"ה משיעשה כיוצא בו. בשביעית.** ועוד דבירק שנגמר גידולו בשביעית לא אזלינן בתר לקיטה עכ"ל:
 
 
 
@@ -52568,7 +52568,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/7:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/7:1:1)
 
 
-[אות ל] **בתוי"ט ד"ה כלל גדול. במאכל בהמה ליתא.**ובשבת (רפ"ז) תני ג"כ כלל גדול דגדול ענשו של שבת משל שביעית דשבת איתא בין בתלוש בין במחובר ושביעית במחובר איתא בתלוש ליתא:
+[אות ל] **בתוי"ט ד"ה כלל גדול. במאכל בהמה ליתא.** ובשבת (רפ"ז) תני ג"כ כלל גדול דגדול ענשו של שבת משל שביעית דשבת איתא בין בתלוש בין במחובר ושביעית במחובר איתא בתלוש ליתא:
 
 
 
@@ -52579,7 +52579,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/7:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/7:3:1)
 
 
-[אות לא] **בתו"ח סד"ה לא בבכורות. וצ"ע.**הרמב"ם כתבו (פ"ה ה"ט) מהלכות בכורות:
+[אות לא] **בתו"ח סד"ה לא בבכורות. וצ"ע.** הרמב"ם כתבו (פ"ה ה"ט) מהלכות בכורות:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Sheviit 7:3:2
@@ -52587,7 +52587,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/7:3:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/7:3:2)
 
 
-[אות לב] **בתוי"ט סד"ה ולא בנבלות. לסחורה שריא.**וכך הקשה במ"ל (פ"ח מהל' מאכלות אסורות) וניחא ליה לסחורה היינו באם נזדמנו לו עי"ש:
+[אות לב] **בתוי"ט סד"ה ולא בנבלות. לסחורה שריא.** וכך הקשה במ"ל (פ"ח מהל' מאכלות אסורות) וניחא ליה לסחורה היינו באם נזדמנו לו עי"ש:
 
 
 
@@ -52598,7 +52598,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/7:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/7:6:1)
 
 
-[אות לג] **בהר"ב ד"ה מפני. ודינן כעצים.**אף דבודאי הקטף בעצמו הנאתו וביעורו שוה דאל"כ אמאי לת"ק נוהג בו שביעית הא אפי' בפירי ממש בעי' ג"כ הנאתו וביעורו שוה. מ"מ בטל הוא לגבי העץ כיון דהוא רק לחלוחית העץ מש"ה דינו כהעץ. הר"ש כאן ותו' (פ"ק דנדה):
+[אות לג] **בהר"ב ד"ה מפני. ודינן כעצים.** אף דבודאי הקטף בעצמו הנאתו וביעורו שוה דאל"כ אמאי לת"ק נוהג בו שביעית הא אפי' בפירי ממש בעי' ג"כ הנאתו וביעורו שוה. מ"מ בטל הוא לגבי העץ כיון דהוא רק לחלוחית העץ מש"ה דינו כהעץ. הר"ש כאן ותו' (פ"ק דנדה):
 
 
 
@@ -52609,7 +52609,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/7:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/7:7:1)
 
 
-[אות לד] **בתו"ח בסד"ה בתוי"ט ד"ה ורד חדש. ויאכלום בקדושת שביעית.**גם אנכי כוונתי לזה בעזה"י ובביאור יותר דהטעם דא"ח בביעור דבלוע בעלמא הוא כמבוער כדקי"ל לקמן (פ"ט מ"ח) כר"ג ועמ"ש שם בעזה"י:
+[אות לד] **בתו"ח בסד"ה בתוי"ט ד"ה ורד חדש. ויאכלום בקדושת שביעית.** גם אנכי כוונתי לזה בעזה"י ובביאור יותר דהטעם דא"ח בביעור דבלוע בעלמא הוא כמבוער כדקי"ל לקמן (פ"ט מ"ח) כר"ג ועמ"ש שם בעזה"י:
 
 
 
@@ -52623,7 +52623,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/8:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/8:1:1)
 
 
-[אות לה] **כגון הסיאה.**אע"ג דבפ"ג מ"ט דמעשרות משמע דהוי מאכל אדם היינו דוקא כשהם בחצר סתמן למאכל אדם לפי שרואה ויודע מתי לוקטן עד שלא יתקשו כ"כ תוס' בנדה (דף נ"א ע"א) ד"ה אלא דזרעינהו וכו':
+[אות לה] **כגון הסיאה.** אע"ג דבפ"ג מ"ט דמעשרות משמע דהוי מאכל אדם היינו דוקא כשהם בחצר סתמן למאכל אדם לפי שרואה ויודע מתי לוקטן עד שלא יתקשו כ"כ תוס' בנדה (דף נ"א ע"א) ד"ה אלא דזרעינהו וכו':
 
 
 
@@ -52634,7 +52634,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/8:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/8:2:1)
 
 
-[אות לו] **אבל סך הוא את השמן.**ושמן שהגרדי סך באצבעותיו מותר ושהסורק נותן בצמר אסור בהיפוך מדינא דדמאי. במתני' (ספ"ב דדמאי) הר"ש שם בשם התוספתא:
+[אות לו] **אבל סך הוא את השמן.** ושמן שהגרדי סך באצבעותיו מותר ושהסורק נותן בצמר אסור בהיפוך מדינא דדמאי. במתני' (ספ"ב דדמאי) הר"ש שם בשם התוספתא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Sheviit 8:2:2
@@ -52642,7 +52642,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/8:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/8:2:2)
 
 
-[אות לז] **בר"ב ד"ה שנתנה. אבל בטהור מותר.**תמוה לי דהא במ"ש ואכלת כתיב. ושתיי' וסיכה ילפי' דמותר. דשתייה בכלל אכילה וסיכה כשתייה. אבל הבערה לאו בכלל אכילה הוא. ומהא דכתיב לא בערתי ממנו בטמא אין לדייק דבטהור מותר די"ל דאיצטריך דלא נימא דבטמא כיון דלא אפשר באכילה הותר בהבערה וכמו בתרומה דטהורה אסור בהבערה וטמאה מותר. ולא מצאתי גילוי לדין זה דמ"ש טהור מותר בהבערה בש"ס ופוסקים זולת בהר"ש והרע"ב כאן וצ"ע. אח"כ מצאתי מפורש בפירש"י יבמות (ד' ע"ג ע"א) דכתב להדיא דקרא דלא בערתי ממנו בטמא אתי לאורויי דלא נימא דמשום הטומאה הותרה ההבערה:
+[אות לז] **בר"ב ד"ה שנתנה. אבל בטהור מותר.** תמוה לי דהא במ"ש ואכלת כתיב. ושתיי' וסיכה ילפי' דמותר. דשתייה בכלל אכילה וסיכה כשתייה. אבל הבערה לאו בכלל אכילה הוא. ומהא דכתיב לא בערתי ממנו בטמא אין לדייק דבטהור מותר די"ל דאיצטריך דלא נימא דבטמא כיון דלא אפשר באכילה הותר בהבערה וכמו בתרומה דטהורה אסור בהבערה וטמאה מותר. ולא מצאתי גילוי לדין זה דמ"ש טהור מותר בהבערה בש"ס ופוסקים זולת בהר"ש והרע"ב כאן וצ"ע. אח"כ מצאתי מפורש בפירש"י יבמות (ד' ע"ג ע"א) דכתב להדיא דקרא דלא בערתי ממנו בטמא אתי לאורויי דלא נימא דמשום הטומאה הותרה ההבערה:
 
 
 
@@ -52653,7 +52653,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/8:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/8:6:1)
 
 
-[אות לח] **אבל קוצה אותם בחרבה.**הר"ש כתב בשם ת"כ דבשמור אסור כדרכו ובחרבה מותר ובהפקר בכל ענין מותר. וכ"כ תוס' סוכה (דף ל"ט ע"ב) אלא שתמהו דבודאי מתני' דהכא מיירי בסתם שביעית שדרך להפקיר. אולם בר"ה (דף ט' ע"א) ד"ה וקציר וכו' כתבו בהיפוך דבשמור בכל ענין אסור ובמופקר רק ע"י שינוי מותר עי"ש:
+[אות לח] **אבל קוצה אותם בחרבה.** הר"ש כתב בשם ת"כ דבשמור אסור כדרכו ובחרבה מותר ובהפקר בכל ענין מותר. וכ"כ תוס' סוכה (דף ל"ט ע"ב) אלא שתמהו דבודאי מתני' דהכא מיירי בסתם שביעית שדרך להפקיר. אולם בר"ה (דף ט' ע"א) ד"ה וקציר וכו' כתבו בהיפוך דבשמור בכל ענין אסור ובמופקר רק ע"י שינוי מותר עי"ש:
 
 
 
@@ -52664,7 +52664,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/8:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/8:7:1)
 
 
-[אות לט] **בר"ב ד"ה שלא יביאנו. בשביל שמן של תרומה.**כן פי' הרמב"ם. והר"ש פי' שלא יביא שמן של תרומה לידי פסול דשביעית עד הביעור ותו לא ועיין בפ' שאח"ז (במשנה ח') בתי"ט וצ"ע:
+[אות לט] **בר"ב ד"ה שלא יביאנו. בשביל שמן של תרומה.** כן פי' הרמב"ם. והר"ש פי' שלא יביא שמן של תרומה לידי פסול דשביעית עד הביעור ותו לא ועיין בפ' שאח"ז (במשנה ח') בתי"ט וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Sheviit 8:7:2
@@ -52672,7 +52672,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/8:7:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/8:7:2)
 
 
-[אות מ] **בתו"ח ד"ה בר"ב ד"ה שלא וכו' שלא יוכל לאוכלו אלא כו'.**ובהיפוך לבשל ירק תרומה בשמן שביעית י"ל דמותר כיון דתרומת ירק דרבנן מותר להביא התרומה לידי פסול. גם י"ל כיון דהוי תיקון להתרומה שמשביח בזה מותר. עיין בזבחים (דף ע"ו ע"א) ובתוס' שם ד"ה שביעית:
+[אות מ] **בתו"ח ד"ה בר"ב ד"ה שלא וכו' שלא יוכל לאוכלו אלא כו'.** ובהיפוך לבשל ירק תרומה בשמן שביעית י"ל דמותר כיון דתרומת ירק דרבנן מותר להביא התרומה לידי פסול. גם י"ל כיון דהוי תיקון להתרומה שמשביח בזה מותר. עיין בזבחים (דף ע"ו ע"א) ובתוס' שם ד"ה שביעית:
 
 
 
@@ -52686,7 +52686,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/9:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/9:1:1)
 
 
-[אות מא] **כל הספיחין אסורים.**ור"ש פי' דמיירי מספיחי ששית שנכנסו לשביעית דהיינו שנגמר גדולם בששית ונתלקטו בשביעית ומותרים ואסורים דקתני הכא במתני' היינו דמותר לאוכלן בתורת חולין חוץ מספיחי כרוב דצריך לנהוג בהם קדושת שביעית שלא ילך ויביא מן האיסור דבכרוב אין ניכר בין אותם של ששית לאותם של שביעית. והא דשאר ספיחים מותרים אף דנלקטו בז' וקיי"ל שבירק אזלינן בתר לקיטה היינו דאזלינן בתר גמר פירי ולא בתר לקיטה ממש (ועמ"ש בגליון תוי"ט לעיל (פ"ו מ"ד)) ובפסחים איתא בהיפך כל הספיחים אסורים חוץ מספיחי כרוב דר"ש וחכ"א כל הספיחים אסורים דהתם מיירי בספיחי שביעית דכל הספיחים אסורים לאכלם. (לרע"ק דאורייתא דיליף לה מקרא כדאיתא בפסחים ולרבנן אסורים מדרבנן כדאיתא בת"כ) חוץ מספיחי כרוב דכרוב יש לו קלח גדול וענפים כאילן ואינו בכלל לא נזרע. וחכמים גזרו ספיחי כרוב אטו שאר ספיחים דסברי כרע"ק דאסורים מדאורייתא. והא דמבואר במתני' דמסכתין כמה פעמים דירק נאכל בקדושת שביעית היינו דגדל מעט קודם שביעית וכיון דלא היה תחלת גדולו בז' לא מיקרי ספיחי שביעית. ומ"מ כיון דלא נגמר קודם שביעית יש בו קדושת שביעית ואם נגמר קודם שביעית הוי ספיחי ששית דמיניה מיירי משנתנו. ואם היה תחלת גדולו בשביעית אסור לאכלו. ומיני' מיירי בסוגיא דפסחים. ועיין בהר"ש לעיל (פ"ח מ"ג) הובא בתוי"ט שם ועי' לעיל (פ"ז מ"ג) בתוי"ט ד"ה ירקות:
+[אות מא] **כל הספיחין אסורים.** ור"ש פי' דמיירי מספיחי ששית שנכנסו לשביעית דהיינו שנגמר גדולם בששית ונתלקטו בשביעית ומותרים ואסורים דקתני הכא במתני' היינו דמותר לאוכלן בתורת חולין חוץ מספיחי כרוב דצריך לנהוג בהם קדושת שביעית שלא ילך ויביא מן האיסור דבכרוב אין ניכר בין אותם של ששית לאותם של שביעית. והא דשאר ספיחים מותרים אף דנלקטו בז' וקיי"ל שבירק אזלינן בתר לקיטה היינו דאזלינן בתר גמר פירי ולא בתר לקיטה ממש (ועמ"ש בגליון תוי"ט לעיל (פ"ו מ"ד)) ובפסחים איתא בהיפך כל הספיחים אסורים חוץ מספיחי כרוב דר"ש וחכ"א כל הספיחים אסורים דהתם מיירי בספיחי שביעית דכל הספיחים אסורים לאכלם. (לרע"ק דאורייתא דיליף לה מקרא כדאיתא בפסחים ולרבנן אסורים מדרבנן כדאיתא בת"כ) חוץ מספיחי כרוב דכרוב יש לו קלח גדול וענפים כאילן ואינו בכלל לא נזרע. וחכמים גזרו ספיחי כרוב אטו שאר ספיחים דסברי כרע"ק דאסורים מדאורייתא. והא דמבואר במתני' דמסכתין כמה פעמים דירק נאכל בקדושת שביעית היינו דגדל מעט קודם שביעית וכיון דלא היה תחלת גדולו בז' לא מיקרי ספיחי שביעית. ומ"מ כיון דלא נגמר קודם שביעית יש בו קדושת שביעית ואם נגמר קודם שביעית הוי ספיחי ששית דמיניה מיירי משנתנו. ואם היה תחלת גדולו בשביעית אסור לאכלו. ומיני' מיירי בסוגיא דפסחים. ועיין בהר"ש לעיל (פ"ח מ"ג) הובא בתוי"ט שם ועי' לעיל (פ"ז מ"ג) בתוי"ט ד"ה ירקות:
 
 
 
@@ -52697,7 +52697,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/9:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/9:2:1)
 
 
-[אות מב] **ועבר הירדן.**בתוס' יבמות (דף ט"ז ע"א) ד"ה עמון כתבו בשם ר"ת להוכיח מהך מתני' דבעבר הירדן כבשו עולי בבל. ועיין במ"ל (פ"ד הכ"ו מהלכות שמטה) דע"כ ס"ל כפי' הר"ש שהוא פי' הב' שכתב הרע"ב לעיל (רפ"ו) דהא דקתני החזיקו עולי מצרים נאכל ולא נעבד היינו נאכל אחר הביעור. וכיון דהכא מצריך הביעור לעבר הירדן ע"כ שהוא מכיבוש עולי בבל דאילו לפי' הא' שכתב שם הרע"ב שהוא פי' הרמב"ם וכן פי' הרמב"ם בחבורו שהעתקתי שם בגליון דנאכל היינו דאין בו איסור ספיחים א"כ גם כיבוש עולי מצרים חייב בביעור ליתא לראיית תוספות. ובספר פתח עינים להרב אזולאי הביא כאן דברי כפתור ופרח המעיד דעבר הירדן אינו עבר הירדן דסיחון ועוג אלא האי עבר הירדן הוא מגוף א"י:
+[אות מב] **ועבר הירדן.** בתוס' יבמות (דף ט"ז ע"א) ד"ה עמון כתבו בשם ר"ת להוכיח מהך מתני' דבעבר הירדן כבשו עולי בבל. ועיין במ"ל (פ"ד הכ"ו מהלכות שמטה) דע"כ ס"ל כפי' הר"ש שהוא פי' הב' שכתב הרע"ב לעיל (רפ"ו) דהא דקתני החזיקו עולי מצרים נאכל ולא נעבד היינו נאכל אחר הביעור. וכיון דהכא מצריך הביעור לעבר הירדן ע"כ שהוא מכיבוש עולי בבל דאילו לפי' הא' שכתב שם הרע"ב שהוא פי' הרמב"ם וכן פי' הרמב"ם בחבורו שהעתקתי שם בגליון דנאכל היינו דאין בו איסור ספיחים א"כ גם כיבוש עולי מצרים חייב בביעור ליתא לראיית תוספות. ובספר פתח עינים להרב אזולאי הביא כאן דברי כפתור ופרח המעיד דעבר הירדן אינו עבר הירדן דסיחון ועוג אלא האי עבר הירדן הוא מגוף א"י:
 
 
 
@@ -52708,7 +52708,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/9:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/9:5:1)
 
 
-[אות מג] **בתוי"ט סד"ה ר"ג. דלא כהלכתא.**לק"מ דהתם מיירי דאוסר בנ"ט לענין דצריך לאכלו בקדושת שביעית שלא לעשות בו סחורה וכדומה. אבל מ"מ אינו חייב בביעור ופשוט. ועי' במעשר שני (פ"ה מ"ו) בתי"ט ד"ה התבשיל. הרי דבג' מקומות נחת רבינו התי"ט לדמות קדושת שביעית לביעור. והברור דז"א וכמ"ש:
+[אות מג] **בתוי"ט סד"ה ר"ג. דלא כהלכתא.** לק"מ דהתם מיירי דאוסר בנ"ט לענין דצריך לאכלו בקדושת שביעית שלא לעשות בו סחורה וכדומה. אבל מ"מ אינו חייב בביעור ופשוט. ועי' במעשר שני (פ"ה מ"ו) בתי"ט ד"ה התבשיל. הרי דבג' מקומות נחת רבינו התי"ט לדמות קדושת שביעית לביעור. והברור דז"א וכמ"ש:
 
 
 
@@ -52722,7 +52722,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/10:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/10:3:1)
 
 
-[אות מד] **בר"ב ד"ה פרוזבול. ורבנן הוא דתקינו.**ומשום דהפקר ב"ד הי' הפקר. ומ"מ בזמן דשמטה מדאורייתא לא היה מהראוי להלל לתקן לעקור מצוה דאוריית' מש"ה מוכרחים לומר דמיירי בשביעית בזה"ז. תו':
+[אות מד] **בר"ב ד"ה פרוזבול. ורבנן הוא דתקינו.** ומשום דהפקר ב"ד הי' הפקר. ומ"מ בזמן דשמטה מדאורייתא לא היה מהראוי להלל לתקן לעקור מצוה דאוריית' מש"ה מוכרחים לומר דמיירי בשביעית בזה"ז. תו':
 
 
 
@@ -52733,7 +52733,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/10:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/10:6:1)
 
 
-[אות מה] **בתוי"ט ד"ה וליתומים. דמתקנת הגאונים.**בפשוטו הומ"ל למנקט בשעבד לו אביהם גם מטלטלי בפירוש או מטלטלי אג"ק ימכר אח"כ הקרקע דבהך מדינא דגמרא גובה ממטלטלי דיתמי:
+[אות מה] **בתוי"ט ד"ה וליתומים. דמתקנת הגאונים.** בפשוטו הומ"ל למנקט בשעבד לו אביהם גם מטלטלי בפירוש או מטלטלי אג"ק ימכר אח"כ הקרקע דבהך מדינא דגמרא גובה ממטלטלי דיתמי:
 
 
 
@@ -52744,7 +52744,7 @@ Version (He): Vilna, 1908-1909 (Segments: 46, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/10:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Sheviit/r/10:7:1)
 
 
-[אות מו] **בר"ב ד"ה כוורת. כשהיה מחוברת בטיט.**תמוה לי דזה לא כס"ד דהש"ס ב"ב דפליגי בתלוש ולבסוף חברו א"כ מיירי דוקא במחובר בטיט. ולמסקנא גם ר"א ס"ל דכתלוש דמי. וטעמא דר"א מקרא ויטבול ביערת הדבש וקאי הכל אדבש. ומיירי אפילו בתלוש לגמרי ולרבנן דלא דרשי כן אפילו במחובר בטיט הוי כתלוש וצ"ע:
+[אות מו] **בר"ב ד"ה כוורת. כשהיה מחוברת בטיט.** תמוה לי דזה לא כס"ד דהש"ס ב"ב דפליגי בתלוש ולבסוף חברו א"כ מיירי דוקא במחובר בטיט. ולמסקנא גם ר"א ס"ל דכתלוש דמי. וטעמא דר"א מקרא ויטבול ביערת הדבש וקאי הכל אדבש. ומיירי אפילו בתלוש לגמרי ולרבנן דלא דרשי כן אפילו במחובר בטיט הוי כתלוש וצ"ע:
 
 
 
@@ -52779,7 +52779,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:1:1)
 
 
-[אות א] **החש"ו כו'.**אף דחש"ו יש להם מעשה במתני' דמכשירין (פ"ו) הכא שאני דכתיב בהדיא ונחשב. ירושלמי:
+[אות א] **החש"ו כו'.** אף דחש"ו יש להם מעשה במתני' דמכשירין (פ"ו) הכא שאני דכתיב בהדיא ונחשב. ירושלמי:
 
 
 
@@ -52790,7 +52790,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:2:1)
 
 
-[אות ב] **שאינו לא שומע ולא מדבר.**ברמב"ם בפי' כתב וז"ל ודע כי כשנולד באדם החרשות אחר ששמע או נשתתק אחר שהיה מדבר מותר לו לתרום עכ"ל. והוא תמוה דהרי הטעם דלא יתרום דא"א לו לברך. וא"כ בכל גווני. ואדרבא מתני' מיירי שנולד לו החרשות אח"כ דאם בנולד חרש ממילא אינו מדבר ואפילו בדיעבד אין תרומתו תרומה וצ"ע:
+[אות ב] **שאינו לא שומע ולא מדבר.** ברמב"ם בפי' כתב וז"ל ודע כי כשנולד באדם החרשות אחר ששמע או נשתתק אחר שהיה מדבר מותר לו לתרום עכ"ל. והוא תמוה דהרי הטעם דלא יתרום דא"א לו לברך. וא"כ בכל גווני. ואדרבא מתני' מיירי שנולד לו החרשות אח"כ דאם בנולד חרש ממילא אינו מדבר ואפילו בדיעבד אין תרומתו תרומה וצ"ע:
 
 
 
@@ -52801,7 +52801,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:4:1)
 
 
-[אות ג] **אין תורמין זיתים וכו'.**בהר"ש הקשה וא"ת לר' מנא דמפרש טעמא דזיתים על שמן וכו' זיתים על זיתים לשתרי וכו' ולא זכיתי להבין דר' מנא נותן טעמו רק להא דאפילו בדיעבד אין תרומתו תרומה. ובזה מפרש הטעם משום דתורם לפי זיתים ולא לפי שמן. ובאמת זיתים על זיתים דיעבד תרומתו תרומה אבל לענין לכתחילה בלא"ה אסור *) מנגמר מלאכתו לאין נגמר ופשוט וצע"ג: *) צ"ל משלא נגמר
+[אות ג] **אין תורמין זיתים וכו'.** בהר"ש הקשה וא"ת לר' מנא דמפרש טעמא דזיתים על שמן וכו' זיתים על זיתים לשתרי וכו' ולא זכיתי להבין דר' מנא נותן טעמו רק להא דאפילו בדיעבד אין תרומתו תרומה. ובזה מפרש הטעם משום דתורם לפי זיתים ולא לפי שמן. ובאמת זיתים על זיתים דיעבד תרומתו תרומה אבל לענין לכתחילה בלא"ה אסור *) מנגמר מלאכתו לאין נגמר ופשוט וצע"ג: *) צ"ל משלא נגמר
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 1:4:2
@@ -52809,7 +52809,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:4:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:4:2)
 
 
-[אות ד] **בהר"ב ד"ה אין תורמין. דכתיב כדגן מן הגורן מן הגמור וכו'.**אע"ג דהת' בדיעבד תרומתו תרומה הכא שאני דהוי פסידא לכהן כך איתא בירושלמי וכתב הר"ב בפירקין (מ"ח) ומזה תמוה לי על הר"ב אימא משנתנו מיירי גם בזיתים הנכבשים דהוי נגמרה מלאכתן ואפ"ה לא הוי תרומה משום פסידא דכהן וכן נראה בדעת הרמב"ם (פ"ה הי"ח מה' תרומ') עי"ש. וצ"ע:
+[אות ד] **בהר"ב ד"ה אין תורמין. דכתיב כדגן מן הגורן מן הגמור וכו'.** אע"ג דהת' בדיעבד תרומתו תרומה הכא שאני דהוי פסידא לכהן כך איתא בירושלמי וכתב הר"ב בפירקין (מ"ח) ומזה תמוה לי על הר"ב אימא משנתנו מיירי גם בזיתים הנכבשים דהוי נגמרה מלאכתן ואפ"ה לא הוי תרומה משום פסידא דכהן וכן נראה בדעת הרמב"ם (פ"ה הי"ח מה' תרומ') עי"ש. וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 1:4:3
@@ -52817,7 +52817,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:4:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:4:3)
 
 
-[אות ו] **בתוי"ט ד"ה ולא ממעשר שני. ולא מפירות כו'.**ולענ"ד י"ל דטעם הפטור הכא היינו שנפדו אחר המירוח כמו בהקדש ה"נ במ"ש ומטעם דבשעת מירוח דחל חיוב תרומה היה ממון גבוה כיון דקרא עליו שם מעשר שני ועיין (פ"א מ"ג דחלה):
+[אות ו] **בתוי"ט ד"ה ולא ממעשר שני. ולא מפירות כו'.** ולענ"ד י"ל דטעם הפטור הכא היינו שנפדו אחר המירוח כמו בהקדש ה"נ במ"ש ומטעם דבשעת מירוח דחל חיוב תרומה היה ממון גבוה כיון דקרא עליו שם מעשר שני ועיין (פ"א מ"ג דחלה):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 1:4:4
@@ -52825,7 +52825,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:4:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:4:4)
 
 
-[אות ז] **בתוי"ט ד"ה ולא מן החיוב. אמאי פסיק התבואה והזיתים.**נלע"ד בהדיא מבואר בתוס' פ"ק דר"ה (דף י"ב) ובר"ש (פ"ב דשביעית) דבכל מילי שיעורו בהבאת שליש ומטעם דבעינן שזורעה ומצמחת אלא דבכולהון אפשר ליתן סי' להבאת שליש (והיינו בתלתן דיש לידע אם זורע ומצמחת כמ"ש הרע"ב שם שנותן לתוך המים וכל פרידה ששוקעת רובה במים ידוע שמצמחת) ובאינך נקט מתני' סימנים ורק בתבואה וזיתים אין לידע אימתי הגיע לזורעת ומצמחת ולית בהם סי' דשוקעת כמו בתלתן והכל ניחא:
+[אות ז] **בתוי"ט ד"ה ולא מן החיוב. אמאי פסיק התבואה והזיתים.** נלע"ד בהדיא מבואר בתוס' פ"ק דר"ה (דף י"ב) ובר"ש (פ"ב דשביעית) דבכל מילי שיעורו בהבאת שליש ומטעם דבעינן שזורעה ומצמחת אלא דבכולהון אפשר ליתן סי' להבאת שליש (והיינו בתלתן דיש לידע אם זורע ומצמחת כמ"ש הרע"ב שם שנותן לתוך המים וכל פרידה ששוקעת רובה במים ידוע שמצמחת) ובאינך נקט מתני' סימנים ורק בתבואה וזיתים אין לידע אימתי הגיע לזורעת ומצמחת ולית בהם סי' דשוקעת כמו בתלתן והכל ניחא:
 
 
 
@@ -52836,7 +52836,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:5:1)
 
 
-[אות ה] **ולא מן המחובר.**נלע"ד אף ממה שנתייבש כל צרכו ולא צריך עוד לינק מן הקרקע מקרי מחובר לענין דלא הוי תרומה. כך נ"ל מוכח בסוגיא דפסחים (דף ל"ג ע"א) במה דמוקי שם דאחמיץ במחובר. והיינו בנתייבש כל צרכו כמ"ש הרשב"א בתשובה והובא בב"י א"ח (רסי' תס"ז) ואפ"ה אמרינן שם דלא היה לו שעת הכושר לענין תרומה. ומ"מ יש לדחות די"ל דהברייתא דהתם ס"ל דעומד לתלוש לאו כתלוש דמי. אבל למאי דקי"ל (פ"ו דשבועות מ"ו) דעומד לתלוש כתלוש דמי כמ"ש הר"ב שם י"ל דגם לענין תרומה כן. אח"ז ראיתי דמדברי תוס' סנהדרין (דט"ו ע"א) ד"ה שערו וכו' מבואר דס"ל בפשיטות דאף למ"ד דעומד לקצור כתלוש דמי אעפ"כ לא הוי כתלוש לענין תרומה:
+[אות ה] **ולא מן המחובר.** נלע"ד אף ממה שנתייבש כל צרכו ולא צריך עוד לינק מן הקרקע מקרי מחובר לענין דלא הוי תרומה. כך נ"ל מוכח בסוגיא דפסחים (דף ל"ג ע"א) במה דמוקי שם דאחמיץ במחובר. והיינו בנתייבש כל צרכו כמ"ש הרשב"א בתשובה והובא בב"י א"ח (רסי' תס"ז) ואפ"ה אמרינן שם דלא היה לו שעת הכושר לענין תרומה. ומ"מ יש לדחות די"ל דהברייתא דהתם ס"ל דעומד לתלוש לאו כתלוש דמי. אבל למאי דקי"ל (פ"ו דשבועות מ"ו) דעומד לתלוש כתלוש דמי כמ"ש הר"ב שם י"ל דגם לענין תרומה כן. אח"ז ראיתי דמדברי תוס' סנהדרין (דט"ו ע"א) ד"ה שערו וכו' מבואר דס"ל בפשיטות דאף למ"ד דעומד לקצור כתלוש דמי אעפ"כ לא הוי כתלוש לענין תרומה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 1:5:2
@@ -52844,7 +52844,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:5:2)
 
 
-[אות ח] **במשנה ואם תרמו וכו'.**היינו דוקא בהתורם מן החיוב על הפטור גמור או להיפך אבל בתורם מחיוב דאוריי' על חיוב דרבנן או להיפוך מבואר דינו לעיל (פ"ה דדמאי מ"י וי"א) ע"ש:
+[אות ח] **במשנה ואם תרמו וכו'.** היינו דוקא בהתורם מן החיוב על הפטור גמור או להיפך אבל בתורם מחיוב דאוריי' על חיוב דרבנן או להיפוך מבואר דינו לעיל (פ"ה דדמאי מ"י וי"א) ע"ש:
 
 
 
@@ -52855,7 +52855,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:6:1)
 
 
-[אות ט] **האלם.**ומ"מ אית ליה תקנתא שאחר יברך והוא ישמע הברכה. כ"כ הב"י ביו"ד (סי' א') ועי' בט"ז (שם ס"ק י"ז):
+[אות ט] **האלם.** ומ"מ אית ליה תקנתא שאחר יברך והוא ישמע הברכה. כ"כ הב"י ביו"ד (סי' א') ועי' בט"ז (שם ס"ק י"ז):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 1:6:2
@@ -52863,7 +52863,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:6:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:6:2)
 
 
-[אות י] **תרומתן תרומה.**וכתבו התוס' בבכורות (דף נ"ט ע"א) ובמנחות (דף נ"ה ע"א) דמדהוי תרומתו תרומה באלם וגם לכתחילה דלא יתרום הוא רק משום הברכה מזה מוכח דמהני קריאתו שם תרומה במחשבה בלא דבור. וע' בתי"ט (פרק ג' מ"ח):
+[אות י] **תרומתן תרומה.** וכתבו התוס' בבכורות (דף נ"ט ע"א) ובמנחות (דף נ"ה ע"א) דמדהוי תרומתו תרומה באלם וגם לכתחילה דלא יתרום הוא רק משום הברכה מזה מוכח דמהני קריאתו שם תרומה במחשבה בלא דבור. וע' בתי"ט (פרק ג' מ"ח):
 
 
 
@@ -52874,7 +52874,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:8:1)
 
 
-[אות יא] **ויחזור ויתרום.**והא דבסוף פרקין לא קתני דיחזור ויתרום תירץ בירושל' דהכא משום גדר מי חטאת נגעו בה. ודהכא בשאין הראשונה קיימת. עי' בהר"ש (במתני' ד') והא דקתני הראשונה מדמעת היינו דנמצאת אחר כך. הרא"ש:
+[אות יא] **ויחזור ויתרום.** והא דבסוף פרקין לא קתני דיחזור ויתרום תירץ בירושל' דהכא משום גדר מי חטאת נגעו בה. ודהכא בשאין הראשונה קיימת. עי' בהר"ש (במתני' ד') והא דקתני הראשונה מדמעת היינו דנמצאת אחר כך. הרא"ש:
 
 
 
@@ -52885,7 +52885,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:10:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:10:1)
 
 
-[אות יב] **ואם תרמו.**וא"ת מדבר שלא נגמר מלאכתו אמאי תרומתו תרומה מ"ש ממפריש חלה קמח דתנן (פ"ב דחלה) דאינה חלה וי"ל דשאני הכא דרבי' קרא כדדרשינן מקרא דמ"ר שהקדימו בשבלים דפטור מתרומה גדולה. הר"ש:
+[אות יב] **ואם תרמו.** וא"ת מדבר שלא נגמר מלאכתו אמאי תרומתו תרומה מ"ש ממפריש חלה קמח דתנן (פ"ב דחלה) דאינה חלה וי"ל דשאני הכא דרבי' קרא כדדרשינן מקרא דמ"ר שהקדימו בשבלים דפטור מתרומה גדולה. הר"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 1:10:2
@@ -52893,7 +52893,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:10:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:10:2)
 
 
-[אות יג] **בר"ב ד"ה ואם תרם. ודוקא בשאר פירות.**בהר"ש והרא"ש דחו זה דלהדיא איתא בירושלמי חזקיה אמר לא שנו אלא זיתים על שמן וענבים על יין אבל על שאר דברים לא ור"י אמר לא שנא היא זיתים היא שאר דברים הרי ר"י דס"ל משום פסידא דכהן ס"ל דאין חילוק בין זיתים וענבים לשאר פירות ולזה העלו לתרץ על רומיא דמתני' דלעיל (משנה ד') מיירי שתרם שלא מדעת והכא מיירי במדעת כהן:
+[אות יג] **בר"ב ד"ה ואם תרם. ודוקא בשאר פירות.** בהר"ש והרא"ש דחו זה דלהדיא איתא בירושלמי חזקיה אמר לא שנו אלא זיתים על שמן וענבים על יין אבל על שאר דברים לא ור"י אמר לא שנא היא זיתים היא שאר דברים הרי ר"י דס"ל משום פסידא דכהן ס"ל דאין חילוק בין זיתים וענבים לשאר פירות ולזה העלו לתרץ על רומיא דמתני' דלעיל (משנה ד') מיירי שתרם שלא מדעת והכא מיירי במדעת כהן:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 1:10:3
@@ -52901,7 +52901,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:10:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/1:10:3)
 
 
-[אות יד] **בתוי"ט ד"ה ואם תרמו. וה"נ בתורם שמן.**נראה דבא לומר דיש עוד חילוק בין פירות לזיתים. דבשאר פירות מדבר שנגמרה על דבר שלא נגמרה א"צ לחזור ולתרום ובשמן על זיתים צריך לתרום. אבל א"י דהיא גופא קשיא לי דמה חילוק בין פירות לזיתים דהא בזה ל"ש משום פסידא דכהן. א"ו דבזה אין חילוק אלא דתליה באם התרומה הראשונה קיימת או לא כמש"ל (במ"ח):
+[אות יד] **בתוי"ט ד"ה ואם תרמו. וה"נ בתורם שמן.** נראה דבא לומר דיש עוד חילוק בין פירות לזיתים. דבשאר פירות מדבר שנגמרה על דבר שלא נגמרה א"צ לחזור ולתרום ובשמן על זיתים צריך לתרום. אבל א"י דהיא גופא קשיא לי דמה חילוק בין פירות לזיתים דהא בזה ל"ש משום פסידא דכהן. א"ו דבזה אין חילוק אלא דתליה באם התרומה הראשונה קיימת או לא כמש"ל (במ"ח):
 
 
 
@@ -52915,7 +52915,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:1:1)
 
 
-[אות טו] **וכן אגודה.**כתב הר"ש מפורש בירושלמי בשנטמאת ועודה אגודה. אבל נטמאת קלחין ואגדן לא:
+[אות טו] **וכן אגודה.** כתב הר"ש מפורש בירושלמי בשנטמאת ועודה אגודה. אבל נטמאת קלחין ואגדן לא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 2:1:2
@@ -52923,7 +52923,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:1:2)
 
 
-[אות טז] **בתו"ח סד"ה בר"ב ד"ה העגול וכו' והביאו הר"ש.**עי' לקמן (פ"ב מ"ב דחלה) בהר"ב שם ובמ"ש שם על הגליון:
+[אות טז] **בתו"ח סד"ה בר"ב ד"ה העגול וכו' והביאו הר"ש.** עי' לקמן (פ"ב מ"ב דחלה) בהר"ב שם ובמ"ש שם על הגליון:
 
 
 
@@ -52934,7 +52934,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:2:1)
 
 
-[אות יז] **בר"ב ד"ה ואם תרם כו'. קודם שהגיעה לעונת מעשרות.**תמהני דאם הכוונה לעונת מעשרות שבמתני' (פ"א דמעשרות) והא במחובר ל"ש נטמאת. ואם הכוונה לענין עונת גמר מלאכה הא אף בנטמא מקודם לזה מקרי שעת הכושר דמיד שתלשה אם קרא עלה שם תרומה. מהני. והר"ש כתב כגון דנפל עליה מים במחובר ותלשה הטמא בעוד משקה טופח עליה דחל עליו ההכשר והטומאה כאחד:
+[אות יז] **בר"ב ד"ה ואם תרם כו'. קודם שהגיעה לעונת מעשרות.** תמהני דאם הכוונה לעונת מעשרות שבמתני' (פ"א דמעשרות) והא במחובר ל"ש נטמאת. ואם הכוונה לענין עונת גמר מלאכה הא אף בנטמא מקודם לזה מקרי שעת הכושר דמיד שתלשה אם קרא עלה שם תרומה. מהני. והר"ש כתב כגון דנפל עליה מים במחובר ותלשה הטמא בעוד משקה טופח עליה דחל עליו ההכשר והטומאה כאחד:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 2:2:2
@@ -52942,7 +52942,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:2:2)
 
 
-[אות יח] **בא"ד לא הויא תרומה מדאו'.**דכתי' תתן לו ודרשינן לו ולא לאורו:
+[אות יח] **בא"ד לא הויא תרומה מדאו'.** דכתי' תתן לו ודרשינן לו ולא לאורו:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 2:2:3
@@ -52950,7 +52950,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:2:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:2:3)
 
 
-[אות יט] **בתוי"ט ד"ה היה מפריש. ומפרש לכולה מתני' לענין טומאה.**ועוד הפרש יש בין דברי הרמב"ם בפירושו לחבורו. דבפי' כתב אע"פ שהוא שוגג ששכח שהוא טמא וכפי' הר"ש והר"ב. ובחבורו כתב וז"ל אבל אם ידע ושגג שמותר לתרום מן הטמא על הטהור הרי הוא כמזיד. נראה דמפרש למתני' אע"פ שהוא שוגג היינו שטועה בדין ואומר מותר. אך הלשון דהיה יודע בו בתחילה. תיבת בתחילה אינו מדוקדק כ"כ. ובאמת הרמב"ם בחבורו השמיט תיבת בתחילה. וע' בפמ"ג ליו"ד בש"ך (סי' צ"ט ס"ק י"ב) בסופו:
+[אות יט] **בתוי"ט ד"ה היה מפריש. ומפרש לכולה מתני' לענין טומאה.** ועוד הפרש יש בין דברי הרמב"ם בפירושו לחבורו. דבפי' כתב אע"פ שהוא שוגג ששכח שהוא טמא וכפי' הר"ש והר"ב. ובחבורו כתב וז"ל אבל אם ידע ושגג שמותר לתרום מן הטמא על הטהור הרי הוא כמזיד. נראה דמפרש למתני' אע"פ שהוא שוגג היינו שטועה בדין ואומר מותר. אך הלשון דהיה יודע בו בתחילה. תיבת בתחילה אינו מדוקדק כ"כ. ובאמת הרמב"ם בחבורו השמיט תיבת בתחילה. וע' בפמ"ג ליו"ד בש"ך (סי' צ"ט ס"ק י"ב) בסופו:
 
 
 
@@ -52961,7 +52961,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:3:1)
 
 
-[אות כ] **בר"ב ד"ה והמבשל בשבת. אבל אחרים אוכלים למ"ש דכתיב.**כצ"ל אבל אחרים אוכלים למ"ש ולא אסרינן ליה מקרא דל"ת כל תועבה כל שתעבתי לך ה"ה בב"ת. דכתיב ושמרתם וכו':
+[אות כ] **בר"ב ד"ה והמבשל בשבת. אבל אחרים אוכלים למ"ש דכתיב.** כצ"ל אבל אחרים אוכלים למ"ש ולא אסרינן ליה מקרא דל"ת כל תועבה כל שתעבתי לך ה"ה בב"ת. דכתיב ושמרתם וכו':
 
 
 
@@ -52972,7 +52972,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:6:1)
 
 
-[אות כא] **ותורמין .**קשה לי להרמב"ן דסבר דזיתים וענבים כשאר פירות שאין חייבים מדאורייתא רק אחר שיעשו תירוש ויצהר. וכ"כ רבינו יונה ברכות (דף מ"ה ע"א) ד"ה כל שטבולו במשקה. ולכאורה ראיה מפורשת לזה מהירושלמי (ספ"ג דחלה) בסוגיא דטבל מדרבנן בטל ברוב. והא תנן כיוצא בה וכו' אמר ר' מנא קיימתא בשמן של זית מסק. הרי להדיא דזיתים עצמן רק טבל מדרבנן וכ"כ המהרש"א בחי' אגדות יומא (דף ע"ו ע"ב) א"כ איך תורמין זיתים על שמן לולא הפסד כהן (כפ"א מ"ח). וכ"כ תורמין משמן על זיתים הנכבשים כשם מ"ט הרי מפריש מחיוב על הפטור או איפכא דאפילו בדיעבד אין תרומתו תרומה וצ"ע:
+[אות כא] **ותורמין .** קשה לי להרמב"ן דסבר דזיתים וענבים כשאר פירות שאין חייבים מדאורייתא רק אחר שיעשו תירוש ויצהר. וכ"כ רבינו יונה ברכות (דף מ"ה ע"א) ד"ה כל שטבולו במשקה. ולכאורה ראיה מפורשת לזה מהירושלמי (ספ"ג דחלה) בסוגיא דטבל מדרבנן בטל ברוב. והא תנן כיוצא בה וכו' אמר ר' מנא קיימתא בשמן של זית מסק. הרי להדיא דזיתים עצמן רק טבל מדרבנן וכ"כ המהרש"א בחי' אגדות יומא (דף ע"ו ע"ב) א"כ איך תורמין זיתים על שמן לולא הפסד כהן (כפ"א מ"ח). וכ"כ תורמין משמן על זיתים הנכבשים כשם מ"ט הרי מפריש מחיוב על הפטור או איפכא דאפילו בדיעבד אין תרומתו תרומה וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 2:6:2
@@ -52980,7 +52980,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:6:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:6:2)
 
 
-[אות כב] **בר"ב ד"ה תורמין. העומדים להוציא שמנן.**וקשה הא הוי דבר שלא נגמר מלאכתו וצ"ע:
+[אות כב] **בר"ב ד"ה תורמין. העומדים להוציא שמנן.** וקשה הא הוי דבר שלא נגמר מלאכתו וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 2:6:3
@@ -52988,7 +52988,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:6:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:6:3)
 
 
-[אות כד] **בתוי"ט ד"ה כל שהוא כלאים. לא כ"ש.**ואף למה דקי"ל דאינו חייב משום כלאי הכרם עד שיזרע חטה ושעורה וחרצן במפולת יד כמ"ש הר"ב (ספ"א דכלאים) וא"כ בדגן ותירוש אינו חייב משום כלאים מ"מ הוי ק"ו מה תירוש ויצהר שאינן כלאים זה בזה אפילו ע"י דבר א' אמרה תורה תן חלב תירוש ודגן שהם כלאים זה בזה ע"י דבר א' לא כ"ש. בכורות (דף נ"ד ע"א). ואינו דומה למתני' (דרפ"ט דבכורות) דמעשרין מעשר בהמה מן הכבשים על העזים אף דאיכא כהאי ק"ו מחדש וישן. משום דוצאן כתיב משמע כל צאן א' עי"ש. וא"כ ה"נ כל מיני דגן א' הוא. היינו התם אייתר קרא דה"ל לכתוב וכל מעשר בהמה וניליף תחת תחת מקדשים דאין חיה בכלל בהמה. וגם ניליף דאין מעשרין מבקר על צאן ולא מן כבשים על עזים בק"ו דחדש וישן אע"כ דקרא אתי לאורויי דדוקא בקר וצאן הוא דאין מעשרין מזה ע"ז אבל כל צאן א'. אבל הכא אצטריך למכתב דגן למעוטי שאר מינים. גמרא שם:
+[אות כד] **בתוי"ט ד"ה כל שהוא כלאים. לא כ"ש.** ואף למה דקי"ל דאינו חייב משום כלאי הכרם עד שיזרע חטה ושעורה וחרצן במפולת יד כמ"ש הר"ב (ספ"א דכלאים) וא"כ בדגן ותירוש אינו חייב משום כלאים מ"מ הוי ק"ו מה תירוש ויצהר שאינן כלאים זה בזה אפילו ע"י דבר א' אמרה תורה תן חלב תירוש ודגן שהם כלאים זה בזה ע"י דבר א' לא כ"ש. בכורות (דף נ"ד ע"א). ואינו דומה למתני' (דרפ"ט דבכורות) דמעשרין מעשר בהמה מן הכבשים על העזים אף דאיכא כהאי ק"ו מחדש וישן. משום דוצאן כתיב משמע כל צאן א' עי"ש. וא"כ ה"נ כל מיני דגן א' הוא. היינו התם אייתר קרא דה"ל לכתוב וכל מעשר בהמה וניליף תחת תחת מקדשים דאין חיה בכלל בהמה. וגם ניליף דאין מעשרין מבקר על צאן ולא מן כבשים על עזים בק"ו דחדש וישן אע"כ דקרא אתי לאורויי דדוקא בקר וצאן הוא דאין מעשרין מזה ע"ז אבל כל צאן א'. אבל הכא אצטריך למכתב דגן למעוטי שאר מינים. גמרא שם:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 2:6:4
@@ -52996,7 +52996,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:6:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/2:6:4)
 
 
-[אות כג] **תרומתו תרומה.**משמע אף במזיד. ולעיל מ"ב בתורם מטמא על הטהור אחמור טפי כיון דלא חזי כלל לאכילה. הר"ש במתני' דלעיל:
+[אות כג] **תרומתו תרומה.** משמע אף במזיד. ולעיל מ"ב בתורם מטמא על הטהור אחמור טפי כיון דלא חזי כלל לאכילה. הר"ש במתני' דלעיל:
 
 
 
@@ -53010,7 +53010,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/3:1:1)
 
 
-[אות כה] **ואין חייבין עליה חומש.**במשנה ו (פ"ג דחלה) העתקתי דברי המ"ל (פ"י ה"ו מהלכות תרומות) דבכל ספיקות צריך להפריש החומש דהוי ספק כפרה ומוכרה לכהן:
+[אות כה] **ואין חייבין עליה חומש.** במשנה ו (פ"ג דחלה) העתקתי דברי המ"ל (פ"י ה"ו מהלכות תרומות) דבכל ספיקות צריך להפריש החומש דהוי ספק כפרה ומוכרה לכהן:
 
 
 
@@ -53021,7 +53021,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/3:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/3:4:1)
 
 
-[אות כו] **חוץ מן הדרוכות.**והרמב"ם בפי' כתב ודרוכות הם דורכי ענבים בגתות ואין רשאים לטמא הגת כשמתחילין לדרוך מפני שיהיה מוכשר לטומאה וכיון ששכר אותם לדרוך ומסר להם גתו הנה הניחם במקומו וקבל עליו מעשיהם עכ"ל. וכ"כ בחבורו וז"ל חוץ מן הדרוכים בגת שאם ירצה לטמא את היין הרי הן מטמאין מיד ולפי שמסר להן והאמינן ע"כ הרי הן כשלוחים ואם תרמו תרומתן תרומה:
+[אות כו] **חוץ מן הדרוכות.** והרמב"ם בפי' כתב ודרוכות הם דורכי ענבים בגתות ואין רשאים לטמא הגת כשמתחילין לדרוך מפני שיהיה מוכשר לטומאה וכיון ששכר אותם לדרוך ומסר להם גתו הנה הניחם במקומו וקבל עליו מעשיהם עכ"ל. וכ"כ בחבורו וז"ל חוץ מן הדרוכים בגת שאם ירצה לטמא את היין הרי הן מטמאין מיד ולפי שמסר להן והאמינן ע"כ הרי הן כשלוחים ואם תרמו תרומתן תרומה:
 
 
 
@@ -53032,7 +53032,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/3:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/3:8:1)
 
 
-[אות כז] **לא אמר כלום.**משמע דהוי חולין גמורים ומהימן לומר שכן היה דעתו להוציא בפיו וטעה והוציא בענין אחר ואפילו אינש אחרינא סמיך עליו ומצי שחיט הבהמה לחוץ ולהאכיל התרומה לזרים ואע"ג דאתחזיק אסורו כל כמה דלא אמר אטעייה בדבורו הא לא מקרי אתחזיק איסורא אלא היכא דאף לדברי העד הבא להתיר מכאן ולהבא מודה הוא דמעיקרא אסור היה וכגון ההיא דריש גיטין גבי בפ"נ דאתחזיק איסורא דא"א אף לדברי השליח אבל הכא דלפי דברי העד דטעה בדבורו מעולם לא היה אסור. תשובת מיי' (הלכות אישות סימן ג'):
+[אות כז] **לא אמר כלום.** משמע דהוי חולין גמורים ומהימן לומר שכן היה דעתו להוציא בפיו וטעה והוציא בענין אחר ואפילו אינש אחרינא סמיך עליו ומצי שחיט הבהמה לחוץ ולהאכיל התרומה לזרים ואע"ג דאתחזיק אסורו כל כמה דלא אמר אטעייה בדבורו הא לא מקרי אתחזיק איסורא אלא היכא דאף לדברי העד הבא להתיר מכאן ולהבא מודה הוא דמעיקרא אסור היה וכגון ההיא דריש גיטין גבי בפ"נ דאתחזיק איסורא דא"א אף לדברי השליח אבל הכא דלפי דברי העד דטעה בדבורו מעולם לא היה אסור. תשובת מיי' (הלכות אישות סימן ג'):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 3:8:2
@@ -53040,7 +53040,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/3:8:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/3:8:2)
 
 
-[אות כח] **בתוי"ט ד"ה עד שיהא כו'. הו"ל להביא משנתנו.**אינו מוכרח דמההיא אין ראיה דמחשבה מהני דדלמא דיבור בעי' (כמו מחשבת פיגול דבעי' דיבור וכן חישב לשלוח יד בפקדון דבעיא דיבור עי' בתי"ט (ספ"ג) דמציעא) לזה מביא ראיה מההיא דשבועות דמייתי התם לענין גמר בלבו. ועיין בגיטין (דל"א ע"א) בתוס' ד"ה במחשבה שהביאו ראי' דהר"ש מההיא דשבועות לענין תרומה ע"ש דמשמע להדי' כמ"ש דהראי' הוא דלא בעיא דיבור ושם הביאו עוד ראי' ממתני' (ו') דפ"ק דתרומות אלם מהני דהוי רק במחשבה עמ"ש לעיל (בפ"א משנה ו') בגליון:
+[אות כח] **בתוי"ט ד"ה עד שיהא כו'. הו"ל להביא משנתנו.** אינו מוכרח דמההיא אין ראיה דמחשבה מהני דדלמא דיבור בעי' (כמו מחשבת פיגול דבעי' דיבור וכן חישב לשלוח יד בפקדון דבעיא דיבור עי' בתי"ט (ספ"ג) דמציעא) לזה מביא ראיה מההיא דשבועות דמייתי התם לענין גמר בלבו. ועיין בגיטין (דל"א ע"א) בתוס' ד"ה במחשבה שהביאו ראי' דהר"ש מההיא דשבועות לענין תרומה ע"ש דמשמע להדי' כמ"ש דהראי' הוא דלא בעיא דיבור ושם הביאו עוד ראי' ממתני' (ו') דפ"ק דתרומות אלם מהני דהוי רק במחשבה עמ"ש לעיל (בפ"א משנה ו') בגליון:
 
 
 
@@ -53051,7 +53051,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/3:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/3:9:1)
 
 
-[אות כט] **ור"ש פוטר.**בתוספות ישנים ביומא (דף נה ד"ה עשרה מעשר ראשון כו') כתבו דמדנקט מתני' בתחלה עובד כוכבים וכותי וכאן לא נקט תרומת עובד כוכבים וכותי ש"מ דבכותי מודה ר' שמעון דמדמעת אף דס"ל במנחו' (דף ס"ו) דגרי אריות הן מ"מ כיון שגר הוא ובידו לתקן עצמו מיד בני ברית קרינא להו עכ"ל מלשון זה משמע דר"ש ס"ל ג"כ דאינה מדמעת דלא כהר"ש והרע"ב:
+[אות כט] **ור"ש פוטר.** בתוספות ישנים ביומא (דף נה ד"ה עשרה מעשר ראשון כו') כתבו דמדנקט מתני' בתחלה עובד כוכבים וכותי וכאן לא נקט תרומת עובד כוכבים וכותי ש"מ דבכותי מודה ר' שמעון דמדמעת אף דס"ל במנחו' (דף ס"ו) דגרי אריות הן מ"מ כיון שגר הוא ובידו לתקן עצמו מיד בני ברית קרינא להו עכ"ל מלשון זה משמע דר"ש ס"ל ג"כ דאינה מדמעת דלא כהר"ש והרע"ב:
 
 
 
@@ -53065,7 +53065,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/4:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/4:1:1)
 
 
-[אות ל] **בהרע"ב ד"ה אבל לא. דלגבי אחרים תלינן.**קשה לי דגם ממנו איך מצי להוציא תרומה עליו. הא קי"ל אין בילה אלא ביין ושמן בלבד. אח"כ מצאתי בשו"ת מוהר"י מטראני (ח"א סי' ח"י) דנתקשה בזה. ולענ"ד אף למ"ד יש בילה קשה דהתינח אם מפריש עוד ב' סאין דיינינן מכח יש בילה דיש בהנך ב' סאין חצי חולין וחצי טבל אבל כיון דמפריש רק סאה הוי חצי סאה טבל וא"כ לא הפריש על חמשים הסאין טבל רק חצי סאה:
+[אות ל] **בהרע"ב ד"ה אבל לא. דלגבי אחרים תלינן.** קשה לי דגם ממנו איך מצי להוציא תרומה עליו. הא קי"ל אין בילה אלא ביין ושמן בלבד. אח"כ מצאתי בשו"ת מוהר"י מטראני (ח"א סי' ח"י) דנתקשה בזה. ולענ"ד אף למ"ד יש בילה קשה דהתינח אם מפריש עוד ב' סאין דיינינן מכח יש בילה דיש בהנך ב' סאין חצי חולין וחצי טבל אבל כיון דמפריש רק סאה הוי חצי סאה טבל וא"כ לא הפריש על חמשים הסאין טבל רק חצי סאה:
 
 
 
@@ -53076,7 +53076,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/4:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/4:8:1)
 
 
-[אות לא] **בהר"ב ד"ה עגולי דבילה. מסייעות כולן לבטל.**והיינו דגדולים מעלים את הקטנים במשקל והקטנים מעלים את הגדולים במנין. דאם היו תשעים עגולים קטנים בכל אחד מהן ב' שלישי ליטרא שעולים יחד ס' ליטרות ועוד י' עגולים גדולים שכל אחד מהן ארבע ליטרות ונתערב בתוכם עגול של ד' ליטרו'. אף דבמשקל ליכא ק' מ"מ עולים כיון דהוי במנין מאה כ"כ הרמב"ם בפי' המשנה. גם בחבורו (פרק י"ד מהלכות תרומות ה"ב) כתב כה"ג לפסק הלכה באם לא ידע מה נפל אף דאפשר דנפל הגדול וליכא מאה תלינן דקטן נפל ואיכא מאה בין נפל למאה עגולים גדולים וקטנים בין נפל למ' עגולים מהן כ' עגולים שכל א' ד' ליטרות ומהן כ' עגולים שכל אחד ליטרא הואיל ומשקל הכל ק' ליטרות תולין דקטן נפל ומגביה אחד מהקטנים עיין שם. מדברי הרמב"ם אלו משמע דאף בנפל לק' עגולים גדולים וקטנים ההיתר רק דתלינן דקטן נפל אבל אם היינו חוששים דגדול נפל לא היה עולה אף דאיכא ק' במנין כיון דליכ' ק' במשקל. וצ"ע בלישנא דהרמב"ם שם. דבתחלה כתב הרי הן מעלים בין במנין בין במשקל ובסוף דבריו משמע דאינו עולה במנין לחוד וכנ"ל וגם למאי הילכתא אמרינן דעולה במנין לחודי' הא כיון דהוא רק באינו ידוע מה נפל ואפשר לתלות דקטן נפל. ממילא כל היכא דאיכא ק' במנין איכא ג"כ ק' במשקל וצלע"ג:
+[אות לא] **בהר"ב ד"ה עגולי דבילה. מסייעות כולן לבטל.** והיינו דגדולים מעלים את הקטנים במשקל והקטנים מעלים את הגדולים במנין. דאם היו תשעים עגולים קטנים בכל אחד מהן ב' שלישי ליטרא שעולים יחד ס' ליטרות ועוד י' עגולים גדולים שכל אחד מהן ארבע ליטרות ונתערב בתוכם עגול של ד' ליטרו'. אף דבמשקל ליכא ק' מ"מ עולים כיון דהוי במנין מאה כ"כ הרמב"ם בפי' המשנה. גם בחבורו (פרק י"ד מהלכות תרומות ה"ב) כתב כה"ג לפסק הלכה באם לא ידע מה נפל אף דאפשר דנפל הגדול וליכא מאה תלינן דקטן נפל ואיכא מאה בין נפל למאה עגולים גדולים וקטנים בין נפל למ' עגולים מהן כ' עגולים שכל א' ד' ליטרות ומהן כ' עגולים שכל אחד ליטרא הואיל ומשקל הכל ק' ליטרות תולין דקטן נפל ומגביה אחד מהקטנים עיין שם. מדברי הרמב"ם אלו משמע דאף בנפל לק' עגולים גדולים וקטנים ההיתר רק דתלינן דקטן נפל אבל אם היינו חוששים דגדול נפל לא היה עולה אף דאיכא ק' במנין כיון דליכ' ק' במשקל. וצ"ע בלישנא דהרמב"ם שם. דבתחלה כתב הרי הן מעלים בין במנין בין במשקל ובסוף דבריו משמע דאינו עולה במנין לחוד וכנ"ל וגם למאי הילכתא אמרינן דעולה במנין לחודי' הא כיון דהוא רק באינו ידוע מה נפל ואפשר לתלות דקטן נפל. ממילא כל היכא דאיכא ק' במנין איכא ג"כ ק' במשקל וצלע"ג:
 
 
 
@@ -53090,7 +53090,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/5:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/5:2:1)
 
 
-[אות לב] **כביצה.**היינו כביצה תרומה שהתרומה היא חלק א' ממאה וא'. וצריך שלא יהיה בעיסה ק"א ביצים. תו' והר"ש:
+[אות לב] **כביצה.** היינו כביצה תרומה שהתרומה היא חלק א' ממאה וא'. וצריך שלא יהיה בעיסה ק"א ביצים. תו' והר"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 5:2:2
@@ -53098,7 +53098,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/5:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/5:2:2)
 
 
-[אות לג] **שם בתי"ט סד"ה תעלה ותאכל נקודים. דקדושת תרומה יש בה.**הלכך נר' תעלה בעלי' ממש. והא דנקט תעלה משום שהיא בטילה בחולין מטומאתה ותאכל כמו החולין קליות. אבל לר"א הסאה תירום ותשרף והחולין תאכל נקודים עכ"ל הרא"ש:
+[אות לג] **שם בתי"ט סד"ה תעלה ותאכל נקודים. דקדושת תרומה יש בה.** הלכך נר' תעלה בעלי' ממש. והא דנקט תעלה משום שהיא בטילה בחולין מטומאתה ותאכל כמו החולין קליות. אבל לר"א הסאה תירום ותשרף והחולין תאכל נקודים עכ"ל הרא"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 5:2:3
@@ -53106,7 +53106,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/5:2:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/5:2:3)
 
 
-[אות לד] **שם בתי"ט ד"ה כדי. משום גזירה דאמר עולא התם.**היינו גזירה שמא יביא קב חולין טמאים ממקום אחר וקב ועוד ממין זה סבר אבטלינהו ברובא וכיון דאיכא משהו מצא מין את מינו וניעור:
+[אות לד] **שם בתי"ט ד"ה כדי. משום גזירה דאמר עולא התם.** היינו גזירה שמא יביא קב חולין טמאים ממקום אחר וקב ועוד ממין זה סבר אבטלינהו ברובא וכיון דאיכא משהו מצא מין את מינו וניעור:
 
 
 
@@ -53117,7 +53117,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/5:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/5:6:1)
 
 
-[אות לה] **בהרע"ב ד"ה אין המדומע. בעינן מאה מן החולין.**עי' בהר"ש שכתב דאף החולין שבדמוע מסייעי' לבטל ולפ"ז ממילא הדין לכאורה בדינא דמתני' הקודם בסאה תרומה שנפלה לק' והגביהה ונפלה למק"א בכל ענין אינה מדמעת דהא בכל פעם יש באותו מדומע א' מק"א תרומה והשאר חולין. וכן ראיתי שכתב הרא"ש להדיא. אולם דעת הרמב"ם בפי' ובחבורו דאין החולין שבמדומע מסייעי' לבטל ע"ש. אח"כ מצאתי בעזה"י שכ"כ ג"כ הפר"ח יו"ד (סי' צ"ט ס"ק כ"א) דבודאי במתני' דהכא אינה מדמעת כלל דהא החולין שבו מבטלין. ותמה ג"כ על הרמב"ם בפירושו הנ"ל וכתב דבדברי הרמב"ם בחבורו אינו הכרח כ"כ דחולק על הר"ש:
+[אות לה] **בהרע"ב ד"ה אין המדומע. בעינן מאה מן החולין.** עי' בהר"ש שכתב דאף החולין שבדמוע מסייעי' לבטל ולפ"ז ממילא הדין לכאורה בדינא דמתני' הקודם בסאה תרומה שנפלה לק' והגביהה ונפלה למק"א בכל ענין אינה מדמעת דהא בכל פעם יש באותו מדומע א' מק"א תרומה והשאר חולין. וכן ראיתי שכתב הרא"ש להדיא. אולם דעת הרמב"ם בפי' ובחבורו דאין החולין שבמדומע מסייעי' לבטל ע"ש. אח"כ מצאתי בעזה"י שכ"כ ג"כ הפר"ח יו"ד (סי' צ"ט ס"ק כ"א) דבודאי במתני' דהכא אינה מדמעת כלל דהא החולין שבו מבטלין. ותמה ג"כ על הרמב"ם בפירושו הנ"ל וכתב דבדברי הרמב"ם בחבורו אינו הכרח כ"כ דחולק על הר"ש:
 
 
 
@@ -53128,7 +53128,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/5:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/5:9:1)
 
 
-[אות לו] **בהרע"ב ד"ה ופחתו. ואין כאן מאה ואחד.**והר"ש כתב דאפי' היה כן היה מותר דכבר נתבטל. ומש"ה לא קתני ברישא אם ידוע שהחטים של תרומה יפות. ועיין ברשב"א בתהה"א הובא בב"י יו"ד (סי' צ"ט) שכתב אלמא עד דאיכא למימר דפחתה תרומה מותר הא לא פחתה תרומה אסור ע"ש אולם בשו"ת הרשב"א (סי' תס"ג) כתב דמדלא תני ברישא ואם ידוע דהחטים תרומה יפות דאסורים ע"כ דדוקא בנפלה אחרת ממש בעינה אסורה אבל לא בכה"ג דהתרומה עצמה הותירה. ומקולי תרומה הוא כיון דהחמירו בה מצד א' להצריך ק' הקילו בה מצדדים אחרים עיי"ש:
+[אות לו] **בהרע"ב ד"ה ופחתו. ואין כאן מאה ואחד.** והר"ש כתב דאפי' היה כן היה מותר דכבר נתבטל. ומש"ה לא קתני ברישא אם ידוע שהחטים של תרומה יפות. ועיין ברשב"א בתהה"א הובא בב"י יו"ד (סי' צ"ט) שכתב אלמא עד דאיכא למימר דפחתה תרומה מותר הא לא פחתה תרומה אסור ע"ש אולם בשו"ת הרשב"א (סי' תס"ג) כתב דמדלא תני ברישא ואם ידוע דהחטים תרומה יפות דאסורים ע"כ דדוקא בנפלה אחרת ממש בעינה אסורה אבל לא בכה"ג דהתרומה עצמה הותירה. ומקולי תרומה הוא כיון דהחמירו בה מצד א' להצריך ק' הקילו בה מצדדים אחרים עיי"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 5:9:2
@@ -53136,7 +53136,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/5:9:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/5:9:2)
 
 
-[אות לז] **שם בתי"ט ד"ה כך פחתה. ולא הוי מבטל וכו'.**אבל הר"ש כתב דמתני' ר' יוסי היא דאמר אף מתכוין וילקוט ויעלה בק"א עכ"ל. והיינו ר"י דמתני' ו' (פ"ק דערלה). ואם כן להלכה דלא קיי"ל כר"י דהתם ה"נ אסור לכתחלה לטחון. ועיין פר"ח יו"ד (סס"י ס"ד) שכתב הטעם בשם הירושלמי. כיון דאין כוונתו לבטל רק לטחון החטים מש"ה מותר לכתחלה ע"ש. וכ"כ הרא"ש הובא דבריו בשו"ת רשב"א (סי' תס"ג):
+[אות לז] **שם בתי"ט ד"ה כך פחתה. ולא הוי מבטל וכו'.** אבל הר"ש כתב דמתני' ר' יוסי היא דאמר אף מתכוין וילקוט ויעלה בק"א עכ"ל. והיינו ר"י דמתני' ו' (פ"ק דערלה). ואם כן להלכה דלא קיי"ל כר"י דהתם ה"נ אסור לכתחלה לטחון. ועיין פר"ח יו"ד (סס"י ס"ד) שכתב הטעם בשם הירושלמי. כיון דאין כוונתו לבטל רק לטחון החטים מש"ה מותר לכתחלה ע"ש. וכ"כ הרא"ש הובא דבריו בשו"ת רשב"א (סי' תס"ג):
 
 
 
@@ -53150,7 +53150,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:1:1)
 
 
-[אות לח] **במשנה שוגג .**אע"פ שיודע שהוא תרומה ושמוזהר עליו רק שלא ידע שחייבים עליו מיתה. נקרא ג"כ שוגג. הרמב"ם (רפ"י מהלכות תרומות):
+[אות לח] **במשנה שוגג .** אע"פ שיודע שהוא תרומה ושמוזהר עליו רק שלא ידע שחייבים עליו מיתה. נקרא ג"כ שוגג. הרמב"ם (רפ"י מהלכות תרומות):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 6:1:2
@@ -53158,7 +53158,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:1:2)
 
 
-[אות לט] **שם במשנה ואחד השותה.**שיעורו בכזית הרמב"ם שם והוא מהתוספתא:
+[אות לט] **שם במשנה ואחד השותה.** שיעורו בכזית הרמב"ם שם והוא מהתוספתא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 6:1:3
@@ -53166,7 +53166,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:1:3)
 
 
-[אות מ] **שם בהרע"ב ד"ה אחד השותה יין.**בשותה שמן אזוקי מזיק ולא מקרי אכילה ומשלם קרן ולא חומש:
+[אות מ] **שם בהרע"ב ד"ה אחד השותה יין.** בשותה שמן אזוקי מזיק ולא מקרי אכילה ומשלם קרן ולא חומש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 6:1:4
@@ -53174,7 +53174,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:1:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:1:4)
 
 
-[אות מא] **שם בהרע"ב ד"ה והן נעשין תרומה. אותן חולין.**וכתב הר"ש ופליגי בתורת כהנים ובירושלמי אם משעת הפרשה קדשי כתרומה או משעת נתינה לכהן. ופי' במ"ל (רפ"י מה"ת) משעת הפרשה והמחלוקת רק בתשלומי תרומה ע"ש:
+[אות מא] **שם בהרע"ב ד"ה והן נעשין תרומה. אותן חולין.** וכתב הר"ש ופליגי בתורת כהנים ובירושלמי אם משעת הפרשה קדשי כתרומה או משעת נתינה לכהן. ופי' במ"ל (רפ"י מה"ת) משעת הפרשה והמחלוקת רק בתשלומי תרומה ע"ש:
 
 
 
@@ -53185,7 +53185,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:2:1)
 
 
-[אות מב] **תי"ט ד"ה והוא משלם. ופריך בירוש' וכו'.**הר"ש והרא"ש פירשו דקאי אשלמעלה. דאיתא בירושלמי הא רבי מאיר אומר משלמין ורבנן אמרי משלמין מה ביניהון (היינו דגם לר"מ צריך הבעה"ב לשלם דמי החולין דלא כהרע"ב וא"כ מה ביניהון) ומשני אמר ר' יוחנן עיקר סעודה ביניהן רמ"א עיקר סעודה לבעל הבית ורבנן אמרי לפועלים (פי' עיקר סעודה על מי לטרוח ר"מ סבר על הבעה"ב לטרוח ולכך משלם כל הקרן ורבנן סברי על הפועלים לטרוח ולקנות ובעה"ב נותן להם הדמים והיינו פחות מהקרן) ר"ש בן לקיש אומר טפילה א"ב רמ"א טפילה לבעל הבית ורבנן אמרי לפועלים. (פי' מי חייב לטפל ולקנות חולין מתוקנים) וע"ז פריך הירושל' והלא כבר אכלו היינו לר"י אליבא דר"מ דאמר עיקר סעודה לבעל הבית ומש"ה משלם כל הקרן. ואמאי והרי כבר טרח והכין והאכילן ולא היה לו לשלם אלא דמים ומשני דההיא טורח לא חשיב טורח שנפשו של אדם קצה באכילת איסור הלכך צריך לשלם להם כל הקרן והם לא יפסידו כלום בתשלומי הקרן. והרמב"ם (בפ"י מה"ת) פסק כרבנן והעתיק להירושלמי וז"ל המאכיל הפועלים וכו' הם משלמין קרן וחומש מפני שהם כשוגגין והוא משלם להם דמי סעודתן שדמי החולין יתירים מדמי תרומה שאכלו שדבר האסור נפשו של אדם חותה ממנו עכ"ל. משמע דהרמב"ם ס"ל דפירכת הירושלמי אף לרבנן דלא כהר"ש והרא"ש שכתבו דלר"י אליבא דר"מ פריך ותמיה לי דמאי פירכא יש לרבנן הא מה שאכלו סעודתן את התרומה הם משלמין לכהן חולין מתוקנים וא"כ לא נהנו כלל מסעודתן דהוי כלא אכלו כלל. ובאמת גם אם הפירכא לר"מ קשה. דאף דכבר טרח הבעה"ב והכין והאכילן הא כיון דטורח על הבעה"ב שמוטל עליו הטורח לעשות לפועלים חפשי מן הטורח והכא אם הפועלים יצטרכו לשלם הקרן דהיינו כדין האוכל דמשלמין חולין יהי' הטורח עליהם. עכ"פ על רבנן בודאי ליכא פירכא. ונראה דמזה ראי' דס"ל להרמב"ם כיון דקיי"ל דלפי דמים משלם. משלם רק פירות חולין בשיווי התרומה שאכל כדס"ל להתי"ט בד"ה וקרן. וזה פרכת הירושלמי כיון דהפועלים משלמים רק כפי שיווי התרומה אמאי הבעלים צריכים (לשלם) להם דמי סעודתן מן החולין הא הם אכלו כבר ופטורים מלשלם רק דמי תרומה יהא הדין דהבעלים יחזרו להם רק הפסדן דהא נהנו באכילתן כאילו היה חולין:
+[אות מב] **תי"ט ד"ה והוא משלם. ופריך בירוש' וכו'.** הר"ש והרא"ש פירשו דקאי אשלמעלה. דאיתא בירושלמי הא רבי מאיר אומר משלמין ורבנן אמרי משלמין מה ביניהון (היינו דגם לר"מ צריך הבעה"ב לשלם דמי החולין דלא כהרע"ב וא"כ מה ביניהון) ומשני אמר ר' יוחנן עיקר סעודה ביניהן רמ"א עיקר סעודה לבעל הבית ורבנן אמרי לפועלים (פי' עיקר סעודה על מי לטרוח ר"מ סבר על הבעה"ב לטרוח ולכך משלם כל הקרן ורבנן סברי על הפועלים לטרוח ולקנות ובעה"ב נותן להם הדמים והיינו פחות מהקרן) ר"ש בן לקיש אומר טפילה א"ב רמ"א טפילה לבעל הבית ורבנן אמרי לפועלים. (פי' מי חייב לטפל ולקנות חולין מתוקנים) וע"ז פריך הירושל' והלא כבר אכלו היינו לר"י אליבא דר"מ דאמר עיקר סעודה לבעל הבית ומש"ה משלם כל הקרן. ואמאי והרי כבר טרח והכין והאכילן ולא היה לו לשלם אלא דמים ומשני דההיא טורח לא חשיב טורח שנפשו של אדם קצה באכילת איסור הלכך צריך לשלם להם כל הקרן והם לא יפסידו כלום בתשלומי הקרן. והרמב"ם (בפ"י מה"ת) פסק כרבנן והעתיק להירושלמי וז"ל המאכיל הפועלים וכו' הם משלמין קרן וחומש מפני שהם כשוגגין והוא משלם להם דמי סעודתן שדמי החולין יתירים מדמי תרומה שאכלו שדבר האסור נפשו של אדם חותה ממנו עכ"ל. משמע דהרמב"ם ס"ל דפירכת הירושלמי אף לרבנן דלא כהר"ש והרא"ש שכתבו דלר"י אליבא דר"מ פריך ותמיה לי דמאי פירכא יש לרבנן הא מה שאכלו סעודתן את התרומה הם משלמין לכהן חולין מתוקנים וא"כ לא נהנו כלל מסעודתן דהוי כלא אכלו כלל. ובאמת גם אם הפירכא לר"מ קשה. דאף דכבר טרח הבעה"ב והכין והאכילן הא כיון דטורח על הבעה"ב שמוטל עליו הטורח לעשות לפועלים חפשי מן הטורח והכא אם הפועלים יצטרכו לשלם הקרן דהיינו כדין האוכל דמשלמין חולין יהי' הטורח עליהם. עכ"פ על רבנן בודאי ליכא פירכא. ונראה דמזה ראי' דס"ל להרמב"ם כיון דקיי"ל דלפי דמים משלם. משלם רק פירות חולין בשיווי התרומה שאכל כדס"ל להתי"ט בד"ה וקרן. וזה פרכת הירושלמי כיון דהפועלים משלמים רק כפי שיווי התרומה אמאי הבעלים צריכים (לשלם) להם דמי סעודתן מן החולין הא הם אכלו כבר ופטורים מלשלם רק דמי תרומה יהא הדין דהבעלים יחזרו להם רק הפסדן דהא נהנו באכילתן כאילו היה חולין:
 
 
 
@@ -53196,7 +53196,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:4:1)
 
 
-[אות מג] **בהרע"ב ד"ה שני חומשים. חד משום אוכל.**ושיעורו בכזית וחד משום נהנה מהקדש ושיעורו בשוה פרוטה והא דחל איסור הקדש על התרומה משום דמכח ההקדש נאסר גם לכהן. הרמב"ם בפי' ובחבורו. ובלא"ה י"ל כיון דאקדשיה ניתוסף עליו איסור הנאה שאינו של כליון דשרי לזר בתרומה:
+[אות מג] **בהרע"ב ד"ה שני חומשים. חד משום אוכל.** ושיעורו בכזית וחד משום נהנה מהקדש ושיעורו בשוה פרוטה והא דחל איסור הקדש על התרומה משום דמכח ההקדש נאסר גם לכהן. הרמב"ם בפי' ובחבורו. ובלא"ה י"ל כיון דאקדשיה ניתוסף עליו איסור הנאה שאינו של כליון דשרי לזר בתרומה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 6:4:2
@@ -53204,7 +53204,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:4:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:4:2)
 
 
-[אות מד] **שם בתי"ט ד"ה וקרן. דמשלם מן החולין וכו'.**אבל הר"ש כתב וז"ל דמי תרומה שאין יקרים כחולין גם יכול לשלם דמים וא"צ לשלם פירות הראוים להיות קדש עכ"ל. ומזה דקדק המ"ל (בפ"י מה"ת) דס"ל להר"ש דיש ב' חילוקים דהיכא דמשלם דמי תרומה היינו כשווי תרומה וגם משלם דמים והיכא דמשלם מן החולין היינו דמשערין תרומה כאילו היתה חולין וגם משלם מדברים הראוים להיות קדש. ונ"ל ראיה לזה מסוגיא דפ"ב דפסחים (דף ל"ב) דמבעי אם לפי מדה משלם או לפי דמים. וה"ד כגון דמעיקרא שויא זוזא ולבסוף שויא ארבעה ולא נקט הנ"מ בפשוטו דאם לפי מדה משלם צריך לשלם סאה פירות מן החולין מתוקנים ואם לפי דמים משלם משלם מפירות חולין כשיווי סאה פירות תרומה שאכל אלא ע"כ אף אם לפי דמים משלם מ"מ שמין התרומ' שאכל כאילו היתה חולין כן נראה לענ"ד בעזה"י. ומ"מ עדיין קשה לי למ"ד התם היכא דמעיקרא שויא ארבעה ולבסוף זוזא לא תיבעי לך דלא גרע מגזלן הא מ"מ נ"מ דאי לפי דמים צריך לשלם כל הד' זוזי בפירות והחומש מהד' זוזי. ואי לפי מדה משלם רק סאה אחת והחומש מאותה סאה דזהו תשלומי תרומה והשאר דמשלם מטעם גזלן משלם רק במעות וא"צ להוסיף חומש וצ"ע:
+[אות מד] **שם בתי"ט ד"ה וקרן. דמשלם מן החולין וכו'.** אבל הר"ש כתב וז"ל דמי תרומה שאין יקרים כחולין גם יכול לשלם דמים וא"צ לשלם פירות הראוים להיות קדש עכ"ל. ומזה דקדק המ"ל (בפ"י מה"ת) דס"ל להר"ש דיש ב' חילוקים דהיכא דמשלם דמי תרומה היינו כשווי תרומה וגם משלם דמים והיכא דמשלם מן החולין היינו דמשערין תרומה כאילו היתה חולין וגם משלם מדברים הראוים להיות קדש. ונ"ל ראיה לזה מסוגיא דפ"ב דפסחים (דף ל"ב) דמבעי אם לפי מדה משלם או לפי דמים. וה"ד כגון דמעיקרא שויא זוזא ולבסוף שויא ארבעה ולא נקט הנ"מ בפשוטו דאם לפי מדה משלם צריך לשלם סאה פירות מן החולין מתוקנים ואם לפי דמים משלם משלם מפירות חולין כשיווי סאה פירות תרומה שאכל אלא ע"כ אף אם לפי דמים משלם מ"מ שמין התרומ' שאכל כאילו היתה חולין כן נראה לענ"ד בעזה"י. ומ"מ עדיין קשה לי למ"ד התם היכא דמעיקרא שויא ארבעה ולבסוף זוזא לא תיבעי לך דלא גרע מגזלן הא מ"מ נ"מ דאי לפי דמים צריך לשלם כל הד' זוזי בפירות והחומש מהד' זוזי. ואי לפי מדה משלם רק סאה אחת והחומש מאותה סאה דזהו תשלומי תרומה והשאר דמשלם מטעם גזלן משלם רק במעות וא"צ להוסיף חומש וצ"ע:
 
 
 
@@ -53215,7 +53215,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:5:1)
 
 
-[אות מה] **בהרע"ב ד"ה וחכמים. במע"ש.**וכ"כ הרמב"ם בפי' ובחבורו כתב דמשלמים גם מלקט וכו' וכתב בכ"מ דפליגי בזה ר"י ור"ל בירושלמי וקיי"ל כר"י לגבי ר"ל דוחכמים מתירים קאי אכולהו:
+[אות מה] **בהרע"ב ד"ה וחכמים. במע"ש.** וכ"כ הרמב"ם בפי' ובחבורו כתב דמשלמים גם מלקט וכו' וכתב בכ"מ דפליגי בזה ר"י ור"ל בירושלמי וקיי"ל כר"י לגבי ר"ל דוחכמים מתירים קאי אכולהו:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 6:5:2
@@ -53223,7 +53223,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:5:2)
 
 
-[אות מו] **שם בתי"ט ד"ה שנטלה תרומתו. ובשום דוכתא לא מהני.**לא ידעתי מאי קושיא הא גם התם בהקדימו בשבלים ולא נטלו ממנו תרומה גדולה הוי כחולין ממש. ומ"ש והקדש שלא נפדו י"ל דהיינו דמ"ש והקדש נפדו ולא נתן את החומש דחומש אין מעכב וכההיא דברכות ואינך. וראיתי בכ"מ שכתב וז"ל וגירסת רבינו כגירסת הירושלמי דגרס ממעשר ראשון שנטלה תרומתו ומפרש לה בשהקדימו בשבלים שפטור מתרומה גדולה דאילו לא ניטלה תרומתו כלל מודים חכמים שאין משלמין ממנה. וכן גורס מע"ש והקדש שנפדו ומפ' שנפדו שלא כהלכתן דהיינו מעשר שני על אסימון והקדש על קרקע דאילו לא נפדו כלל פשיטא דאין משלמין מהן עכ"ל. ובזה באמת תמוה דכיון דעל אסימון והקדש על קרקע לא מהני הפדיון שוב הוי כלא נפדו כלל וכהנך מקומות דמייתי התי"ט ברכות שבת עירובין ואמאי סגי ליה להכ"מ לפרש שלא נפדו כהלכתן. היינו בלא הוספת חומש וכנ"ל ואי דא"כ מ"ט דר"מ הא זהו עדיין יקשה על ר"מ בהקדימו בשבלים ולא נתן ת"ג. וכיון דהכ"מ מפרש דמיירי בהקדימו בשבלים. הו"ל לפרש מ"ש והקדש שלא נפדו כהלכתן היינו בלא נתן החומש. והרמב"ם בפי' כתב שפדאו על אסימון אבל לא פירש על ניטלה תרומתו. וי"ל באמת דמיירי בהקדימו בכרי אבל לחלק ולפרש דניטלה תרומתו היינו בשבלים ומ"ש והקדש על אסימון וקרקע מנין לנו. וצלע"ג:
+[אות מו] **שם בתי"ט ד"ה שנטלה תרומתו. ובשום דוכתא לא מהני.** לא ידעתי מאי קושיא הא גם התם בהקדימו בשבלים ולא נטלו ממנו תרומה גדולה הוי כחולין ממש. ומ"ש והקדש שלא נפדו י"ל דהיינו דמ"ש והקדש נפדו ולא נתן את החומש דחומש אין מעכב וכההיא דברכות ואינך. וראיתי בכ"מ שכתב וז"ל וגירסת רבינו כגירסת הירושלמי דגרס ממעשר ראשון שנטלה תרומתו ומפרש לה בשהקדימו בשבלים שפטור מתרומה גדולה דאילו לא ניטלה תרומתו כלל מודים חכמים שאין משלמין ממנה. וכן גורס מע"ש והקדש שנפדו ומפ' שנפדו שלא כהלכתן דהיינו מעשר שני על אסימון והקדש על קרקע דאילו לא נפדו כלל פשיטא דאין משלמין מהן עכ"ל. ובזה באמת תמוה דכיון דעל אסימון והקדש על קרקע לא מהני הפדיון שוב הוי כלא נפדו כלל וכהנך מקומות דמייתי התי"ט ברכות שבת עירובין ואמאי סגי ליה להכ"מ לפרש שלא נפדו כהלכתן. היינו בלא הוספת חומש וכנ"ל ואי דא"כ מ"ט דר"מ הא זהו עדיין יקשה על ר"מ בהקדימו בשבלים ולא נתן ת"ג. וכיון דהכ"מ מפרש דמיירי בהקדימו בשבלים. הו"ל לפרש מ"ש והקדש שלא נפדו כהלכתן היינו בלא נתן החומש. והרמב"ם בפי' כתב שפדאו על אסימון אבל לא פירש על ניטלה תרומתו. וי"ל באמת דמיירי בהקדימו בכרי אבל לחלק ולפרש דניטלה תרומתו היינו בשבלים ומ"ש והקדש על אסימון וקרקע מנין לנו. וצלע"ג:
 
 
 
@@ -53234,7 +53234,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/6:6:1)
 
 
-[אות מז] **בהרע"ב סד"ה לפיכך. דדמי לסחורה.**למ"ש הרע"ב במתני' שלפני' דגם לחכמים אין משלמין מלקט וכו' א"כ בלא"ה א"א לשלם משביעית דהוי הפקר. וזה הטעם כתב הרמב"ם בפי' ואולם בחבורו למה דס"ל דוחכמים מתירים קאי אכולהו גם אלקט וכו' מש"ה הוצרך למנקט הטעם דאין פורעין חוב מדמי שביעית. ויש לעיין דהא קשואין של שביעית בלא"ה א"א לשלם דהא ספיחי שביעית אסורים באכילה לגמרי לשיטת התוס' (פ"ד דפסחים דנ"א ע"ב) ולרע"ק מדאורייתא אסורים וצ"ל דבעי ליתן טעם דסתמא קתני. דמשמע דא"א לשלם אף בקישואין שגדלו קצת קודם שביעית ונגמרו בשביעית דלא מקרי ספיחים. כיון דתחילת גידולם בששית. וכמ"ש (רפ"ט דשביעית) בגליון בשם הר"ש:
+[אות מז] **בהרע"ב סד"ה לפיכך. דדמי לסחורה.** למ"ש הרע"ב במתני' שלפני' דגם לחכמים אין משלמין מלקט וכו' א"כ בלא"ה א"א לשלם משביעית דהוי הפקר. וזה הטעם כתב הרמב"ם בפי' ואולם בחבורו למה דס"ל דוחכמים מתירים קאי אכולהו גם אלקט וכו' מש"ה הוצרך למנקט הטעם דאין פורעין חוב מדמי שביעית. ויש לעיין דהא קשואין של שביעית בלא"ה א"א לשלם דהא ספיחי שביעית אסורים באכילה לגמרי לשיטת התוס' (פ"ד דפסחים דנ"א ע"ב) ולרע"ק מדאורייתא אסורים וצ"ל דבעי ליתן טעם דסתמא קתני. דמשמע דא"א לשלם אף בקישואין שגדלו קצת קודם שביעית ונגמרו בשביעית דלא מקרי ספיחים. כיון דתחילת גידולם בששית. וכמ"ש (רפ"ט דשביעית) בגליון בשם הר"ש:
 
 
 
@@ -53248,7 +53248,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/7:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/7:3:1)
 
 
-[אות מח] **בהרע"ב ד"ה המאכיל וכו'. דלאו בני חיובא.**משמע דלגדולים הם חייבים לשלם וכדאיתא ר"פ הגוזל ומאכיל אר"ח גזל ולא נתייאשו הבעלים ובא אחר ואכלו רצה מזה גובה ורמז"ג. ומ"מ קשה לרמב"ח שם דלא ס"ל להא דר"ח יקשה ממתני' דהכא דמאי איריא דנקט בניו קטנים ועבדים וצ"ע. ונראה לענ"ד ליישב דהא כל עיקר דינא דמתני' דא"צ לשלם חומש כיון שלא אכלו בעצמו. וא"כ י"ל דנקט בניו קטנים עבדים לרבותא ל"מ לאחרים גדולים דהאוכל ישלם חומש אף לרמב"ח היינו דמצד גזילה א"צ האחר האוכל לשלם אבל פשיטא דבתרומה צריך לשלם החומש מדין אכילת תרומה בשוגג (וגם הקרן צריך להפריש שיהא תרומה ויחזיק לעצמו למכור לכהנים אבל החומש צריך ליתן לכהנים) בזה אין המאכיל משלם חומש. אבל במאכיל לקטנים ועבדיו דלית להם לשלם ס"ד דהמאכיל ישלם חומש קמ"ל דגם בזה המאכיל פטור ודו"ק:
+[אות מח] **בהרע"ב ד"ה המאכיל וכו'. דלאו בני חיובא.** משמע דלגדולים הם חייבים לשלם וכדאיתא ר"פ הגוזל ומאכיל אר"ח גזל ולא נתייאשו הבעלים ובא אחר ואכלו רצה מזה גובה ורמז"ג. ומ"מ קשה לרמב"ח שם דלא ס"ל להא דר"ח יקשה ממתני' דהכא דמאי איריא דנקט בניו קטנים ועבדים וצ"ע. ונראה לענ"ד ליישב דהא כל עיקר דינא דמתני' דא"צ לשלם חומש כיון שלא אכלו בעצמו. וא"כ י"ל דנקט בניו קטנים עבדים לרבותא ל"מ לאחרים גדולים דהאוכל ישלם חומש אף לרמב"ח היינו דמצד גזילה א"צ האחר האוכל לשלם אבל פשיטא דבתרומה צריך לשלם החומש מדין אכילת תרומה בשוגג (וגם הקרן צריך להפריש שיהא תרומה ויחזיק לעצמו למכור לכהנים אבל החומש צריך ליתן לכהנים) בזה אין המאכיל משלם חומש. אבל במאכיל לקטנים ועבדיו דלית להם לשלם ס"ד דהמאכיל ישלם חומש קמ"ל דגם בזה המאכיל פטור ודו"ק:
 
 
 
@@ -53259,7 +53259,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/7:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/7:5:1)
 
 
-[אות מט] **אכל אחת מהן פטור.**ע' חלה (פ"ג מ"ו) מה שהעתקתי שם בגליון בשם המ"ל (פ"ו ה"י מה' תרומות):
+[אות מט] **אכל אחת מהן פטור.** ע' חלה (פ"ג מ"ו) מה שהעתקתי שם בגליון בשם המ"ל (פ"ו ה"י מה' תרומות):
 
 
 
@@ -53273,7 +53273,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/8:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/8:1:1)
 
 
-[אות נ] **בהר"ב ד"ה ורבי יהושע פוטר. מפני שזמנו בהול.**קשה לי הא לסתם מתני' (פי"ט מ"ד דשבת) סבר ר"י דבמל של אחר השבת בשבת דחייב כיון שלא עשה מצוה. הרי אף דזמנו בהול מחייב היכא דלא עשה מצוה. וצ"ע. ובפסחים (פ"ז) איתא עוד שינוי' דטעמא דר"י דפוטר הכא דתרומה אקרי עבודה. ועבודה רחמנא שרי' כדס"ל בעומד ומקריב דכשרי'. ועוד קשה לי אדקאמר בפסחים (דף ע"ב) ואלא ר"י דתרומה דתנן הי' אוכל בתרומה ונודע שהוא בן גרושה וכו'. וקשה לי אדפריך מסיפא לפרוך מרישא דא"ל מת בעלך מת רבך וביותר קשה על מה דמתרץ התם שאני תרומה דאקרי עבודה ועבודה רחמנא אכשר. וזה שייך בבן גרושה דהו"ל עבודת חלל. אבל אכתי קשה מת בעלך ורבך דהוא זר וצלע"ג:
+[אות נ] **בהר"ב ד"ה ורבי יהושע פוטר. מפני שזמנו בהול.** קשה לי הא לסתם מתני' (פי"ט מ"ד דשבת) סבר ר"י דבמל של אחר השבת בשבת דחייב כיון שלא עשה מצוה. הרי אף דזמנו בהול מחייב היכא דלא עשה מצוה. וצ"ע. ובפסחים (פ"ז) איתא עוד שינוי' דטעמא דר"י דפוטר הכא דתרומה אקרי עבודה. ועבודה רחמנא שרי' כדס"ל בעומד ומקריב דכשרי'. ועוד קשה לי אדקאמר בפסחים (דף ע"ב) ואלא ר"י דתרומה דתנן הי' אוכל בתרומה ונודע שהוא בן גרושה וכו'. וקשה לי אדפריך מסיפא לפרוך מרישא דא"ל מת בעלך מת רבך וביותר קשה על מה דמתרץ התם שאני תרומה דאקרי עבודה ועבודה רחמנא אכשר. וזה שייך בבן גרושה דהו"ל עבודת חלל. אבל אכתי קשה מת בעלך ורבך דהוא זר וצלע"ג:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 8:1:2
@@ -53281,7 +53281,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/8:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/8:1:2)
 
 
-[אות נא] **שם בהרע"ב ד"ה נודע. ולא כשהוא חסר.**בקידושין (דף סו ע"ב) אמרי' עלה והא שלום כתיב. אר"נ וי"ו דשלום קטיעא הוא ועיין בריטב"א שכתב דהיינו דהוי"ו כרות ונחלק באמצע מדלא קאמר וי"ו זעירתא היא והסכים לזה בספר אור תורה ובתשוב' בתי כהונה ח"ב ביו"ד (סי' כ"א) כתבו חכמי וויניצי' ליישב דעת הרמב"ם ויתר עמודי ההוראה שהשמיטו דין זה לגמרי דיש לכתוב וי"ו קטיעא היינו משום דס"ל דפירכת הש"ס בעל מום מנלן דפסול היינו לשינויא דשמואל דילפינן דבן גרושה דעבודתו כשירה מקרא דוהיתה לו ולזרעו אחריו דזרעו בין כשר ובין פסול משמע מש"ה ראוי דגם בע"מ בכלל וצריכא לשינוי' שלם ולא כשהוא חסר אבל לאבוה דשמואל דיליף מקרא דברך ה' חילו אפי' חללים שבך זהו שייך רק לענין חלל אבל בע"מ מה"ת לומר דכשר. ומש"ה ר"י א"ש בעצמו משני כשהוא שלם ולא כשהוא חסר דלשיטתיה הוא דאצטריך לכך. ואם כן לדינא א"צ להך לימודא וממילא אין צריך לדרשא דוי"ו קטיעא. והרב המחבר הוסיף בטעם לשבח דדברי חכמי וויניצי' אינם מספיקים כיון דר"נ אמר וי"ו דשלום קטיעא הוא אף דלאבוה דשמואל ל"צ לדרשא זו מ"מ לא יחלוק על מציאת נוסח הכתיבה. ולזה כתב הוא דודאי לשמואל דילפי' מהאי דרשא דוי"ו קטיעא דבע"מ מחלל עבודתו א"כ הוי עיכוב לכתוב כן אבל למה דקיי"ל כאבוה דשמואל דא"צ לדרשא זו כנ"ל וא"כ הוי"ו קטיעא אתא לענין אחר ולא ללמוד ממנו הלכה אינו מעכב בדיעבד וא"כ י"ל דמש"ה השמיט הרמב"ם ז"ל דמידי דהוי כשאר אותיות זעירות שלא פירשם אלא כ' (בפ"ז ה"ח) ויזהר באותיות גדולות וקטנות וכו' לפי שסמך על המנהג הפשוט הרגיל בין הסופרים ודברי פח"ח. ולעיקר הדין העלה שם דיש לכתוב וי"ו זעירא ולא וי"ו הנחלקת לשנים וע' בתשובתי ח"א (סי' ע"ה):
+[אות נא] **שם בהרע"ב ד"ה נודע. ולא כשהוא חסר.** בקידושין (דף סו ע"ב) אמרי' עלה והא שלום כתיב. אר"נ וי"ו דשלום קטיעא הוא ועיין בריטב"א שכתב דהיינו דהוי"ו כרות ונחלק באמצע מדלא קאמר וי"ו זעירתא היא והסכים לזה בספר אור תורה ובתשוב' בתי כהונה ח"ב ביו"ד (סי' כ"א) כתבו חכמי וויניצי' ליישב דעת הרמב"ם ויתר עמודי ההוראה שהשמיטו דין זה לגמרי דיש לכתוב וי"ו קטיעא היינו משום דס"ל דפירכת הש"ס בעל מום מנלן דפסול היינו לשינויא דשמואל דילפינן דבן גרושה דעבודתו כשירה מקרא דוהיתה לו ולזרעו אחריו דזרעו בין כשר ובין פסול משמע מש"ה ראוי דגם בע"מ בכלל וצריכא לשינוי' שלם ולא כשהוא חסר אבל לאבוה דשמואל דיליף מקרא דברך ה' חילו אפי' חללים שבך זהו שייך רק לענין חלל אבל בע"מ מה"ת לומר דכשר. ומש"ה ר"י א"ש בעצמו משני כשהוא שלם ולא כשהוא חסר דלשיטתיה הוא דאצטריך לכך. ואם כן לדינא א"צ להך לימודא וממילא אין צריך לדרשא דוי"ו קטיעא. והרב המחבר הוסיף בטעם לשבח דדברי חכמי וויניצי' אינם מספיקים כיון דר"נ אמר וי"ו דשלום קטיעא הוא אף דלאבוה דשמואל ל"צ לדרשא זו מ"מ לא יחלוק על מציאת נוסח הכתיבה. ולזה כתב הוא דודאי לשמואל דילפי' מהאי דרשא דוי"ו קטיעא דבע"מ מחלל עבודתו א"כ הוי עיכוב לכתוב כן אבל למה דקיי"ל כאבוה דשמואל דא"צ לדרשא זו כנ"ל וא"כ הוי"ו קטיעא אתא לענין אחר ולא ללמוד ממנו הלכה אינו מעכב בדיעבד וא"כ י"ל דמש"ה השמיט הרמב"ם ז"ל דמידי דהוי כשאר אותיות זעירות שלא פירשם אלא כ' (בפ"ז ה"ח) ויזהר באותיות גדולות וקטנות וכו' לפי שסמך על המנהג הפשוט הרגיל בין הסופרים ודברי פח"ח. ולעיקר הדין העלה שם דיש לכתוב וי"ו זעירא ולא וי"ו הנחלקת לשנים וע' בתשובתי ח"א (סי' ע"ה):
 
 
 
@@ -53292,7 +53292,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/8:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/8:8:1)
 
 
-[אות נב] **בתוי"ט ד"ה ספק טומאה. אין לטמא שתיהן וכו'.**ומ"מ לענין זה ילפי' מסוטה דלא אזלי' בתר חזקה בספק טומאה ברה"י. ומש"ה שניהן בספק. אבל אם הי' ברה"ר אף דליכא ללמוד מסוטה דספק טומאה ברה"ר טהור. כיון דהכא איכא חד מינייהו טמא. מ"מ כל חד וחד מוקמי' אחזקתי' ושניהם טהורים מדינא עי' במהר"ם לובלין בפ"ק דחולין (דף ט') ועי' מ"ש בגליון (פ"ה מ"ה דטהרות) ובל' הר"ש בפרקין דלעיל:
+[אות נב] **בתוי"ט ד"ה ספק טומאה. אין לטמא שתיהן וכו'.** ומ"מ לענין זה ילפי' מסוטה דלא אזלי' בתר חזקה בספק טומאה ברה"י. ומש"ה שניהן בספק. אבל אם הי' ברה"ר אף דליכא ללמוד מסוטה דספק טומאה ברה"ר טהור. כיון דהכא איכא חד מינייהו טמא. מ"מ כל חד וחד מוקמי' אחזקתי' ושניהם טהורים מדינא עי' במהר"ם לובלין בפ"ק דחולין (דף ט') ועי' מ"ש בגליון (פ"ה מ"ה דטהרות) ובל' הר"ש בפרקין דלעיל:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Terumot 8:8:2
@@ -53300,7 +53300,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/8:8:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/8:8:2)
 
 
-[אות נג] **שם בהרע"ב ד"ה אל יחדש. והלכה כר"ג.**עיין בהרע"ב (פ"ג מ"ב דחלה) ובתי"ט שם:
+[אות נג] **שם בהרע"ב ד"ה אל יחדש. והלכה כר"ג.** עיין בהרע"ב (פ"ג מ"ב דחלה) ובתי"ט שם:
 
 
 
@@ -53314,7 +53314,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/9:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/9:5:1)
 
 
-[אות נד] **בהר"ב ד"ה כולן. שאין הקרקע.**וכן במתני' (פ"א מ"ו דערלה):
+[אות נד] **בהר"ב ד"ה כולן. שאין הקרקע.** וכן במתני' (פ"א מ"ו דערלה):
 
 
 
@@ -53328,7 +53328,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/10:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/10:8:1)
 
 
-[אות נה] **בהרע"ב ד"ה ורבי יוסי אומר. והלכתא דציר בטל.**והטעם דאיתא בירושלמי הורה ר"י בר בון בעכברא (שם מקום) אחד לאלף. וס"ל להרע"ב) דהורה היינו לאיסור דבאלף אסור וביותר מותר. כ"כ הפר"ח יו"ד (סי' פ"ג). והר"ש פי' דמתני' לא מיירי בטעם רק בדג טמא שנתערב עם דגים טהורים דמתסרי כולהו משום דבריה לא בטילה אא"כ בתתק"ס. ולמד מזה דבריה בטל בתתק"ס וההוא דירושלמי הנ"ל דהורה א' לאלף לאו דוקא דה"ה בתתק"ס ע"ש:
+[אות נה] **בהרע"ב ד"ה ורבי יוסי אומר. והלכתא דציר בטל.** והטעם דאיתא בירושלמי הורה ר"י בר בון בעכברא (שם מקום) אחד לאלף. וס"ל להרע"ב) דהורה היינו לאיסור דבאלף אסור וביותר מותר. כ"כ הפר"ח יו"ד (סי' פ"ג). והר"ש פי' דמתני' לא מיירי בטעם רק בדג טמא שנתערב עם דגים טהורים דמתסרי כולהו משום דבריה לא בטילה אא"כ בתתק"ס. ולמד מזה דבריה בטל בתתק"ס וההוא דירושלמי הנ"ל דהורה א' לאלף לאו דוקא דה"ה בתתק"ס ע"ש:
 
 
 
@@ -53339,7 +53339,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/10:10:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/10:10:1)
 
 
-[אות נו] **בתי"ט ד"ה כל הנכבשים. קיימי בקושיא.**עיין מ"ש בגליון משניות (רפ"ו דנדרים):
+[אות נו] **בתי"ט ד"ה כל הנכבשים. קיימי בקושיא.** עיין מ"ש בגליון משניות (רפ"ו דנדרים):
 
 
 
@@ -53353,7 +53353,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/11:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/11:3:1)
 
 
-[אות נז] **מן הזיתים.**עמ"ש בגליון לקמן (רפ"ג דערלה):
+[אות נז] **מן הזיתים.** עמ"ש בגליון לקמן (רפ"ג דערלה):
 
 
 
@@ -53364,7 +53364,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/11:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/11:6:1)
 
 
-[אות נח] **בתי"ט ד"ה אלא. הואיל ואינו מתכוין לבטל.**בשו"ת הרשב"א (סי' רפ"ב) מוקי להך מתני' דהכא ושל אח"ז בתרומה דרבנן דוקא ע"ש דמסיק דמדברי הרמב"ם ז"ל נראה דפירש בתרומה דאורייתא וכן נראה דעת מקצת מרבותיו ז"ל ולדעתם משהו בעין כיוצא בכענין גרגירי תרומה שבמגורה וטפיחת שמן שבכד שאין דרכן של ב"א ללקט ולטפח מבטלין לכתחלה עכ"ל. ועיין בהרשב"א במשמרת הבית (בית ד' שער ד') בדיני הכשר כלים (דף קכ"ה) שכתב דדוקא בתרומה הקילו בה אבל לא בשאר איסורין גמורין כנבלה ע"ש:
+[אות נח] **בתי"ט ד"ה אלא. הואיל ואינו מתכוין לבטל.** בשו"ת הרשב"א (סי' רפ"ב) מוקי להך מתני' דהכא ושל אח"ז בתרומה דרבנן דוקא ע"ש דמסיק דמדברי הרמב"ם ז"ל נראה דפירש בתרומה דאורייתא וכן נראה דעת מקצת מרבותיו ז"ל ולדעתם משהו בעין כיוצא בכענין גרגירי תרומה שבמגורה וטפיחת שמן שבכד שאין דרכן של ב"א ללקט ולטפח מבטלין לכתחלה עכ"ל. ועיין בהרשב"א במשמרת הבית (בית ד' שער ד') בדיני הכשר כלים (דף קכ"ה) שכתב דדוקא בתרומה הקילו בה אבל לא בשאר איסורין גמורין כנבלה ע"ש:
 
 
 
@@ -53375,7 +53375,7 @@ Version (He): Vilna, 1908-1909 (Segments: 59, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/11:10:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Terumot/r/11:10:1)
 
 
-[אות נט] **בתי"ט ד"ה ועל. מפרש בירושלמי.**ובתוס' פסחים (דף ל"ד ע"א) כתבו וז"ל ובמסכת תרומות אמרינן מדליקין בבתי כנסיות ובבתי מדרשות בשמן של תרומה שנטמא ברשות כהן עכ"ל. הרי דס"ל דברשות כהן קאי גם ארישא ועיין במ"ל (פ"ב הי"ד דתרומות):
+[אות נט] **בתי"ט ד"ה ועל. מפרש בירושלמי.** ובתוס' פסחים (דף ל"ד ע"א) כתבו וז"ל ובמסכת תרומות אמרינן מדליקין בבתי כנסיות ובבתי מדרשות בשמן של תרומה שנטמא ברשות כהן עכ"ל. הרי דס"ל דברשות כהן קאי גם ארישא ועיין במ"ל (פ"ב הי"ד דתרומות):
 
 
 
@@ -53410,7 +53410,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/1:2:1)
 
 
-[אות א] **מאימתי הפירות חייבות במעשרות.**היינו דמקרי אוכל ומחויבין במעשרות לכשיגמרו מלאכתן אבל לענין שנת המעשר אזלינן בתר חנטה כדאיתא במס' ר"ה (דף ט"ו ע"ב) ומזה תמוה לי על הרמב"ם שם דבפ"ב (ה"ה) מהלכות מעשר כתב איזה היא עונת המעשרות משיגיעו וכו' כיצד התאנים וכו' ובפ"א מהלכות מעשר שני כתב בא' בתשרי הוא ר"ה למעשר תבואה וכו' ובט"ו בשבט הוא ר"ה למעשר אילנות כיצד וכו' וכן פירות האילן שבאו לעונת המעשרות קודם ט"ו בשבט וכו' דמשמע דעונת מעשרות דפרקין היינו ג"כ לענין שנת המעשר וכ"כ רש"י ז"ל ר"ה (דף י"ב ע"ב) ד"ה משתצמח ובד"ה והזיתים. והא לענין שנת המעשר אזלי' בתר חנטה ואיך תולה הרמב"ם שנת המעשר בעונת המעשרות הן אם הכוונה לענין גמר המלאכה הן לענין עונת המעשרות דפרקין הא תליא רק בחנטה. והרמב"ם לא הביא דין זה דאזלינן בתר חנטה רק בדרך שלילות בשם בהלכה ג' והחרובים אעפ"י שחנטו דמשמע דבשאר אילנות אזלינן בתר חנטה וה' יאיר עיני:
+[אות א] **מאימתי הפירות חייבות במעשרות.** היינו דמקרי אוכל ומחויבין במעשרות לכשיגמרו מלאכתן אבל לענין שנת המעשר אזלינן בתר חנטה כדאיתא במס' ר"ה (דף ט"ו ע"ב) ומזה תמוה לי על הרמב"ם שם דבפ"ב (ה"ה) מהלכות מעשר כתב איזה היא עונת המעשרות משיגיעו וכו' כיצד התאנים וכו' ובפ"א מהלכות מעשר שני כתב בא' בתשרי הוא ר"ה למעשר תבואה וכו' ובט"ו בשבט הוא ר"ה למעשר אילנות כיצד וכו' וכן פירות האילן שבאו לעונת המעשרות קודם ט"ו בשבט וכו' דמשמע דעונת מעשרות דפרקין היינו ג"כ לענין שנת המעשר וכ"כ רש"י ז"ל ר"ה (דף י"ב ע"ב) ד"ה משתצמח ובד"ה והזיתים. והא לענין שנת המעשר אזלי' בתר חנטה ואיך תולה הרמב"ם שנת המעשר בעונת המעשרות הן אם הכוונה לענין גמר המלאכה הן לענין עונת המעשרות דפרקין הא תליא רק בחנטה. והרמב"ם לא הביא דין זה דאזלינן בתר חנטה רק בדרך שלילות בשם בהלכה ג' והחרובים אעפ"י שחנטו דמשמע דבשאר אילנות אזלינן בתר חנטה וה' יאיר עיני:
 
 
 
@@ -53421,7 +53421,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/1:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/1:7:1)
 
 
-[אות ב] **רי"א.**הכי פליגי ג"כ בפ"ג(מ"ה) דשבת:
+[אות ב] **רי"א.** הכי פליגי ג"כ בפ"ג(מ"ה) דשבת:
 
 
 
@@ -53432,7 +53432,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/1:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/1:8:1)
 
 
-[אות ג] **בר"ב ד"ה לא הוכשר. ובמשקה העומד לצחצח.**וכ"כ הר"ש וקשה לי דהרי זה רק לאוקימתא דשבת (דף קמ"ה ע"א) גבי חולב לקדירה שיש בה אוכל דמשקה הבא לאוכל לאו כאוכל דמי אבל למאי דקי"ל כר"ח חולב אדם עז לקדירה דמשקה הבא לאוכל כאוכל דמי כמ"ש הרי"ף והרמב"ם (פ"ח דשבת) ע"כ טעמא דת"ק דהכא דלא הוכשר משום דכאוכל דמי ואפשר דר"ש והרע"ב ס"ל כתוס' שם בשם ר"ח דקי"ל דאין הולכין לקדירה דכמשקה דמי. אחר כך ראיתי בהרשב"א בחי' לשבת דגי' הגאונים דכ"ע כאוכל דמי ע"ש:
+[אות ג] **בר"ב ד"ה לא הוכשר. ובמשקה העומד לצחצח.** וכ"כ הר"ש וקשה לי דהרי זה רק לאוקימתא דשבת (דף קמ"ה ע"א) גבי חולב לקדירה שיש בה אוכל דמשקה הבא לאוכל לאו כאוכל דמי אבל למאי דקי"ל כר"ח חולב אדם עז לקדירה דמשקה הבא לאוכל כאוכל דמי כמ"ש הרי"ף והרמב"ם (פ"ח דשבת) ע"כ טעמא דת"ק דהכא דלא הוכשר משום דכאוכל דמי ואפשר דר"ש והרע"ב ס"ל כתוס' שם בשם ר"ח דקי"ל דאין הולכין לקדירה דכמשקה דמי. אחר כך ראיתי בהרשב"א בחי' לשבת דגי' הגאונים דכ"ע כאוכל דמי ע"ש:
 
 
 
@@ -53446,7 +53446,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/2:1:1)
 
 
-[אות ד] **אוכלין ופטורין.**היינו עראי:
+[אות ד] **אוכלין ופטורין.** היינו עראי:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 2:1:2
@@ -53454,7 +53454,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/2:1:2)
 
 
-[אות ה] **שם בהרע"ב ד"ה מתקנים ודאי כו' ואסור. דמסתמא וכו'.**דהוי כאילו אמר לו שכבר נתחייב במעשר אלא שהוא עישר ואנו מאמינים אותו במה שאמר שכבר נתחייב במעשר לפיכך לא יאכלו מהם עראי שאין אנו מאמינים אותו במה שאומר שעישר הכ"מ. (פ"ה דמעשר):
+[אות ה] **שם בהרע"ב ד"ה מתקנים ודאי כו' ואסור. דמסתמא וכו'.** דהוי כאילו אמר לו שכבר נתחייב במעשר אלא שהוא עישר ואנו מאמינים אותו במה שאמר שכבר נתחייב במעשר לפיכך לא יאכלו מהם עראי שאין אנו מאמינים אותו במה שאומר שעישר הכ"מ. (פ"ה דמעשר):
 
 
 
@@ -53468,7 +53468,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/3:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/3:8:1)
 
 
-[אות ו] **ואם צירף חייב.**בפ"ז דב"מ (דף פ"ח ע"א) כתבו התוס' דהכא מיירי דאין הבעה"ב רוצה ללקוט יותר מש"ה הוי כנגמר מלאכתו אבל אם רצה ללקוט יותר אינו חייב. ומ"מ בשכר פועל לכך ללקוט הרבה וקצץ לו מזונו' היכא דאינו אוכל מדינא חייב בצירוף ב' דלוקח דעתו אתאנה והוי כנגמר מלאכתו:
+[אות ו] **ואם צירף חייב.** בפ"ז דב"מ (דף פ"ח ע"א) כתבו התוס' דהכא מיירי דאין הבעה"ב רוצה ללקוט יותר מש"ה הוי כנגמר מלאכתו אבל אם רצה ללקוט יותר אינו חייב. ומ"מ בשכר פועל לכך ללקוט הרבה וקצץ לו מזונו' היכא דאינו אוכל מדינא חייב בצירוף ב' דלוקח דעתו אתאנה והוי כנגמר מלאכתו:
 
 
 
@@ -53479,7 +53479,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/3:10:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/3:10:1)
 
 
-[אות ז] **בתוי"ט סד"ה ובירושלים. קודם שיכנס לנוף.**ומ"מ קשה לי דמהיכן הכרי' רש"י כן דלמא מה דאמרי' בלא פדייה היינו כפשוטו דלא מצי לאכול בפנים בעיקרו בלי שפודה תחלה שם בעיקרו. דנהי דלא מצי לפדות שם להוציאו אבל מ"מ י"ל דיכול לפדות לאכלו שם. דבממנ"פ אם תתפוס החומרא לדונו כבחוץ מהני הפדיה ואם תתפוס החומרא לדונו כבפנים ולא מהני הפדיה ממילא מותר לאכלו כיון דהוי כבפנים. ולא אזלינן בתר תרי חומרי דסתרי אהדדי לאסור לאכלו דהוי כמבחוץ והפדיה לא מהני דהוי כבפנים וצ"ע:
+[אות ז] **בתוי"ט סד"ה ובירושלים. קודם שיכנס לנוף.** ומ"מ קשה לי דמהיכן הכרי' רש"י כן דלמא מה דאמרי' בלא פדייה היינו כפשוטו דלא מצי לאכול בפנים בעיקרו בלי שפודה תחלה שם בעיקרו. דנהי דלא מצי לפדות שם להוציאו אבל מ"מ י"ל דיכול לפדות לאכלו שם. דבממנ"פ אם תתפוס החומרא לדונו כבחוץ מהני הפדיה ואם תתפוס החומרא לדונו כבפנים ולא מהני הפדיה ממילא מותר לאכלו כיון דהוי כבפנים. ולא אזלינן בתר תרי חומרי דסתרי אהדדי לאסור לאכלו דהוי כמבחוץ והפדיה לא מהני דהוי כבפנים וצ"ע:
 
 
 
@@ -53493,7 +53493,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/4:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/4:1:1)
 
 
-[אות ח] **בתי"ט ד"ה השולק. וצל"ע.**ועי' בתי"ט (פ"ו מ"ט) דנזיר:
+[אות ח] **בתי"ט ד"ה השולק. וצל"ע.** ועי' בתי"ט (פ"ו מ"ט) דנזיר:
 
 
 
@@ -53504,7 +53504,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/4:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/4:2:1)
 
 
-[אות ט] **במשנה תינוקות שטמנו.**לר' יוחנן דאמר שבת טובלת בכל ענין אפילו לא יחדו (הובא בתוי"ט לעיל פ"ב מ"ג) הא דנקט הכא שטמנו תאנים לשבת לרבותא דאפ"ה למ"ש הוא דלא יאכל אבל בע"ש שרי. הר"ש בשם הירושלמי:
+[אות ט] **במשנה תינוקות שטמנו.** לר' יוחנן דאמר שבת טובלת בכל ענין אפילו לא יחדו (הובא בתוי"ט לעיל פ"ב מ"ג) הא דנקט הכא שטמנו תאנים לשבת לרבותא דאפ"ה למ"ש הוא דלא יאכל אבל בע"ש שרי. הר"ש בשם הירושלמי:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 4:2:2
@@ -53512,7 +53512,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/4:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/4:2:2)
 
 
-[אות י] **שם בהרע"ב ד"ה תינוקות. הניכרת מתוך מעשיהן.**היינו שליקטו עם דמדומי חמה. ירושלמי:
+[אות י] **שם בהרע"ב ד"ה תינוקות. הניכרת מתוך מעשיהן.** היינו שליקטו עם דמדומי חמה. ירושלמי:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 4:2:3
@@ -53520,7 +53520,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/4:2:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/4:2:3)
 
 
-[אות יא] **שם בהרע"ב ד"ה וב"ה. דכיון שיחדה לשבת.**והר"ש כתב בדבר שאינה מיוחדת לה אין שבת טובלת כגון בפירות מוקצה אבל טובלת בכלכלה שנתייחדה לה עכ"ל ולכאורה זהו לדעת ר"ל אבל לדעת ר"י בירושלמי וכדפסיק הרמב"ם שבת טובלת אף בלא יחדו לשבת:
+[אות יא] **שם בהרע"ב ד"ה וב"ה. דכיון שיחדה לשבת.** והר"ש כתב בדבר שאינה מיוחדת לה אין שבת טובלת כגון בפירות מוקצה אבל טובלת בכלכלה שנתייחדה לה עכ"ל ולכאורה זהו לדעת ר"ל אבל לדעת ר"י בירושלמי וכדפסיק הרמב"ם שבת טובלת אף בלא יחדו לשבת:
 
 
 
@@ -53531,7 +53531,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/4:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/4:5:1)
 
 
-[אות יב] **בהרע"ב ד"ה המולל. וממעכן.**שמשפשפן ביד מל' הכתוב מולל ברגליו (משלי ו') :
+[אות יב] **בהרע"ב ד"ה המולל. וממעכן.** שמשפשפן ביד מל' הכתוב מולל ברגליו (משלי ו') :
 
 
 
@@ -53545,7 +53545,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/5:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/5:3:1)
 
 
-[אות יג] **[במשנה] לא ימכור אדם את פירותיו.**בירוש' מפרש לא ימכור שדהו משבאו לעונת מעשרות למי שאינו נאמן דעובר משום לפני עור. הר"ש:
+[אות יג] **[במשנה] לא ימכור אדם את פירותיו.** בירוש' מפרש לא ימכור שדהו משבאו לעונת מעשרות למי שאינו נאמן דעובר משום לפני עור. הר"ש:
 
 
 
@@ -53556,7 +53556,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/5:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/5:6:1)
 
 
-[אות יד] **הרע"ב ד"ה פטור. לא חשיב טעם גמור.**והרמב"ן בחידושיו לב"ב כ' לתרץ דשמרים לאו טבל הוא. ואינו אוסר מדין טבל כיון דפסולת אוכלים בעלמא הוא דאפילו בפסולת של תרומה שנינו (פי"א מ"ה דתרומות) המורסן מותר סובין של חדשות וכו' ורק כשמתמד השמרים ונעשים יין עכשיו הוא שנקבע למעשר מדין יין מש"ה אינו חייב אלא בנתן ג' ומצא ד' דמקרי יין עיי"ש:
+[אות יד] **הרע"ב ד"ה פטור. לא חשיב טעם גמור.** והרמב"ן בחידושיו לב"ב כ' לתרץ דשמרים לאו טבל הוא. ואינו אוסר מדין טבל כיון דפסולת אוכלים בעלמא הוא דאפילו בפסולת של תרומה שנינו (פי"א מ"ה דתרומות) המורסן מותר סובין של חדשות וכו' ורק כשמתמד השמרים ונעשים יין עכשיו הוא שנקבע למעשר מדין יין מש"ה אינו חייב אלא בנתן ג' ומצא ד' דמקרי יין עיי"ש:
 
 
 
@@ -53567,7 +53567,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/5:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/5:8:1)
 
 
-[אות טו] **בהר"ב ד"ה רכפא. שם מקום.**והרמב"ם כתב עוד דנקרא כן על שם שהוא חריף מאד כשיקרב לעין האדם מדמעת דמעות הרבה ותרגום חשרת מים (שמואל ב' כ"ב) רכפת מיא:
+[אות טו] **בהר"ב ד"ה רכפא. שם מקום.** והרמב"ם כתב עוד דנקרא כן על שם שהוא חריף מאד כשיקרב לעין האדם מדמעת דמעות הרבה ותרגום חשרת מים (שמואל ב' כ"ב) רכפת מיא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 5:8:2
@@ -53575,7 +53575,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/5:8:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maasrot/r/5:8:2)
 
 
-[אות טז] **שם סד"ה ועדשים. לפיכך פטורים מן המעשרות.**וכ"כ הרמב"ם אבל הר"ש כתב עפ"י הירושלמי דדברים אלו אינם באים רק מחוצה לארץ. ולא חייבו חז"ל פירות חו"ל במעשר אלא אותן שדוגמתן בא"י:
+[אות טז] **שם סד"ה ועדשים. לפיכך פטורים מן המעשרות.** וכ"כ הרמב"ם אבל הר"ש כתב עפ"י הירושלמי דדברים אלו אינם באים רק מחוצה לארץ. ולא חייבו חז"ל פירות חו"ל במעשר אלא אותן שדוגמתן בא"י:
 
 
 
@@ -53610,7 +53610,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/1:1:1)
 
 
-[אות א] **בהרע"ב ד"ה מעשר שני. וסתם מתני' כר"מ.**משמע דס"ל דלרבנן אף חוץ לירושלים מוכרין אותו וע"כ דס"ל להר"ב דלרבנן אף חוץ לירושלים ממון הדיוט הוא. ועי' בתי"ט (פ"ג מ"ה דסוכה בד"ה בירושלים) דכ' בפשיטות דמוכח בסנהדרין (ד' קי"ב) דחוץ לירושלים לכ"ע ממון גבוה הוא וצ"ע:
+[אות א] **בהרע"ב ד"ה מעשר שני. וסתם מתני' כר"מ.** משמע דס"ל דלרבנן אף חוץ לירושלים מוכרין אותו וע"כ דס"ל להר"ב דלרבנן אף חוץ לירושלים ממון הדיוט הוא. ועי' בתי"ט (פ"ג מ"ה דסוכה בד"ה בירושלים) דכ' בפשיטות דמוכח בסנהדרין (ד' קי"ב) דחוץ לירושלים לכ"ע ממון גבוה הוא וצ"ע:
 
 
 
@@ -53621,7 +53621,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/1:2:1)
 
 
-[אות ב] **חי ושחוט.**היינו מדרבנן גזירה אטו קודם שחיטה:
+[אות ב] **חי ושחוט.** היינו מדרבנן גזירה אטו קודם שחיטה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 1:2:2
@@ -53629,7 +53629,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/1:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/1:2:2)
 
 
-[אות ג] **שם בתי"ט סוף ד"ה הבכור וכו'. ומש"ה ל"מ קתני שחוט.**לכאורה דשחוט בזמן הבית יכול למכור דמה דאין מוכרין חי תמים משום שעומד להקרבה ואין זכות לכהן בו היינו קודם הקטרה כמ"ש רש"י להדיא אבל אחר ההקטרה דזכה בו כהן יכול למוכרו. ומ"מ אינו מוכרח דהא לרבא דמוקי מתני' בזמן הבית הא דקתני חי אבל שחוט לא. צ"ל הטעם כמ"ש רש"י דלאו אורח ארעא לעשות סחורה בדבר שקרב למזבח. א"כ י"ל דבהך סברא לא פליג ר"נ אלא דס"ל דגם חי א"י למוכרו דאין לכהן זכות עד אחר ההקטרה. ובאמת קשה לי בסוגיין (תמורה דף ז' ע"ב) דפריך רבא לר"נ מדקתני חי. חי אין שחוט לא. ואי בזה"ז מי איכא תם שחוט הא כי היכי דהוא סבר לנפשיה דתם שחוט אין מוכרין דהוי בזיון דלמא גם ר"נ סבר כן. והכי קתני דמוכרים תם חי היינו דלא משכחת מכירה רק בחי דמשכחת בזה"ז אבל שחוט אין מוכרין בשום פעם ואשמעינן דאף בזמן הבית א"י למכור אף דאחר הקטרה זכה הכהן מ"מ אין מוכרין משום דהוי בזיון וצ"ע:
+[אות ג] **שם בתי"ט סוף ד"ה הבכור וכו'. ומש"ה ל"מ קתני שחוט.** לכאורה דשחוט בזמן הבית יכול למכור דמה דאין מוכרין חי תמים משום שעומד להקרבה ואין זכות לכהן בו היינו קודם הקטרה כמ"ש רש"י להדיא אבל אחר ההקטרה דזכה בו כהן יכול למוכרו. ומ"מ אינו מוכרח דהא לרבא דמוקי מתני' בזמן הבית הא דקתני חי אבל שחוט לא. צ"ל הטעם כמ"ש רש"י דלאו אורח ארעא לעשות סחורה בדבר שקרב למזבח. א"כ י"ל דבהך סברא לא פליג ר"נ אלא דס"ל דגם חי א"י למוכרו דאין לכהן זכות עד אחר ההקטרה. ובאמת קשה לי בסוגיין (תמורה דף ז' ע"ב) דפריך רבא לר"נ מדקתני חי. חי אין שחוט לא. ואי בזה"ז מי איכא תם שחוט הא כי היכי דהוא סבר לנפשיה דתם שחוט אין מוכרין דהוי בזיון דלמא גם ר"נ סבר כן. והכי קתני דמוכרים תם חי היינו דלא משכחת מכירה רק בחי דמשכחת בזה"ז אבל שחוט אין מוכרין בשום פעם ואשמעינן דאף בזמן הבית א"י למכור אף דאחר הקטרה זכה הכהן מ"מ אין מוכרין משום דהוי בזיון וצ"ע:
 
 
 
@@ -53640,7 +53640,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/1:3:1)
 
 
-[אות ד] **תוי"ט ד"ה אינו נלקח. וכן לאותו המלח.**עי' בשבת (דף ע"ג ע"ב) דאמרינן האי מאן דכניף מילחא ממלחתא דאינו חייב משום מעמר דאין עימור אלא בגד"ק. ופירש"י שם שצבר מלח ממשרפות המים וכו'. הרי מבואר דמלח לא מקרי גד"ק. ודוחק לחלק דלענין שבת דבעי' גד"ק ממש ובע"ח לא מקרי גד"ק כמ"ש תוס' ד"ה מפרק מש"ה גם מלח לא מקרי גד"ק. משא"כ לענין מעשר דבע"ח הוי גד"ק דלכאורה דוקא לענין בע"ח שייך לחלק דשבת בעי' צומח מן הארץ ובמעשר מהני מה שניזון ומתפרנס מן הארץ. אבל במלח דל"ש ניזון מהארץ ואנו דנין אותו לקרקע כיון דנובעים מהארץ נראה לעין כאילו הם גדלים ורבים מן הארץ. א"כ ממילא הוי כצומח מן הארץ וגבי שבת גם כן להוי גד"ק:
+[אות ד] **תוי"ט ד"ה אינו נלקח. וכן לאותו המלח.** עי' בשבת (דף ע"ג ע"ב) דאמרינן האי מאן דכניף מילחא ממלחתא דאינו חייב משום מעמר דאין עימור אלא בגד"ק. ופירש"י שם שצבר מלח ממשרפות המים וכו'. הרי מבואר דמלח לא מקרי גד"ק. ודוחק לחלק דלענין שבת דבעי' גד"ק ממש ובע"ח לא מקרי גד"ק כמ"ש תוס' ד"ה מפרק מש"ה גם מלח לא מקרי גד"ק. משא"כ לענין מעשר דבע"ח הוי גד"ק דלכאורה דוקא לענין בע"ח שייך לחלק דשבת בעי' צומח מן הארץ ובמעשר מהני מה שניזון ומתפרנס מן הארץ. אבל במלח דל"ש ניזון מהארץ ואנו דנין אותו לקרקע כיון דנובעים מהארץ נראה לעין כאילו הם גדלים ורבים מן הארץ. א"כ ממילא הוי כצומח מן הארץ וגבי שבת גם כן להוי גד"ק:
 
 
 
@@ -53651,7 +53651,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/1:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/1:7:1)
 
 
-[אות ה] **בהרע"ב ד"ה יאכל כנגדן. א"נ מתני' איירי במזיד.**וכ"כ הרמב"ם בפי' המשנה. אבל תמוה לי דהא בפ"ב דקידושין (דף נ"ו) מסקינן דאפילו מזיד יחזרו דמים למקומן דקנסוהו למוכר דלא עכברא גנב אלא חורא גנב וקנסוהו דאיסורא איתא גבי' ומוקי מתני' דהכא כשברח המוכר והרמב"ם בחבורו (פ"ז מהל' מעשר שני) כתב באמת דבין בשוגג בין במזיד יחזרו דמים למקומם והיינו כסוגיא הנ"ל וצל"ע:
+[אות ה] **בהרע"ב ד"ה יאכל כנגדן. א"נ מתני' איירי במזיד.** וכ"כ הרמב"ם בפי' המשנה. אבל תמוה לי דהא בפ"ב דקידושין (דף נ"ו) מסקינן דאפילו מזיד יחזרו דמים למקומן דקנסוהו למוכר דלא עכברא גנב אלא חורא גנב וקנסוהו דאיסורא איתא גבי' ומוקי מתני' דהכא כשברח המוכר והרמב"ם בחבורו (פ"ז מהל' מעשר שני) כתב באמת דבין בשוגג בין במזיד יחזרו דמים למקומם והיינו כסוגיא הנ"ל וצל"ע:
 
 
 
@@ -53665,7 +53665,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/2:1:1)
 
 
-[אות ו] **[במשנה] לסיכה .**ק"ל אמאי שייר הבערה לדעת הרע"ב והר"ש (פ"ח מ"ב דשביעית) ועמ"ש שם בגליון:
+[אות ו] **[במשנה] לסיכה .** ק"ל אמאי שייר הבערה לדעת הרע"ב והר"ש (פ"ח מ"ב דשביעית) ועמ"ש שם בגליון:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 2:1:2
@@ -53673,7 +53673,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/2:1:2)
 
 
-[אות ז] שם **בהרע"ב ד"ה מ"ש. וסיכה כשתיה.**ע' בתי"ט (רפ"ו דתרומות). וכאן קשה איך הקילו בקום ועשה לסוך במ"ש. והרמב"ם והר"ש נקטו דרשא דר"א בירושלמי מדכתיב ולא נתתי ממנו למת. אם להביא לו ארון ותכריכים לחי אסור כ"ש למת. אלא איזה דבר מותר לחי ולא למת הוי אומר זה סיכה. ובסוגיין דיבמות (דף ע"ד) דרשינן להאי קרא דלא נתתי ממנו במ"ש שנטמא וקאי אדלעיל ולא בערתי ממנו בטמא. ודייקינן מיניה דמ"ש שנטמא מותר בסיכה עי"ש וא"כ אין ראיה דמ"ש (טהור) להוי מותר בסיכה וצ"ע:
+[אות ז] שם **בהרע"ב ד"ה מ"ש. וסיכה כשתיה.** ע' בתי"ט (רפ"ו דתרומות). וכאן קשה איך הקילו בקום ועשה לסוך במ"ש. והרמב"ם והר"ש נקטו דרשא דר"א בירושלמי מדכתיב ולא נתתי ממנו למת. אם להביא לו ארון ותכריכים לחי אסור כ"ש למת. אלא איזה דבר מותר לחי ולא למת הוי אומר זה סיכה. ובסוגיין דיבמות (דף ע"ד) דרשינן להאי קרא דלא נתתי ממנו במ"ש שנטמא וקאי אדלעיל ולא בערתי ממנו בטמא. ודייקינן מיניה דמ"ש שנטמא מותר בסיכה עי"ש וא"כ אין ראיה דמ"ש (טהור) להוי מותר בסיכה וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 2:1:3
@@ -53681,7 +53681,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/2:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/2:1:3)
 
 
-[אות ח] **שם בתי"ט ד"ה ולשתיה. דלמא ע"י אניגרון.**לאו משום הך קושיא לא קיימא הך דרשא דעל זה אינו מספיק גם הלימוד שכר שכר מנזיר דמ"מ דלמא ע"י אניגרון. אלא ע"י אניגרון לא מיירי דשכר מידי דמשכר וע"י אניגרון לא משכר ואך דלמא מיירי בדבילה קעילית דמשכר. ועלה מתרצי' דיליף שכר שכר מנזיר דמיירי ביין. וכיון דמיירי במידי דמשכר ע"כ לא ע"י אניגרון עיי"ש:
+[אות ח] **שם בתי"ט ד"ה ולשתיה. דלמא ע"י אניגרון.** לאו משום הך קושיא לא קיימא הך דרשא דעל זה אינו מספיק גם הלימוד שכר שכר מנזיר דמ"מ דלמא ע"י אניגרון. אלא ע"י אניגרון לא מיירי דשכר מידי דמשכר וע"י אניגרון לא משכר ואך דלמא מיירי בדבילה קעילית דמשכר. ועלה מתרצי' דיליף שכר שכר מנזיר דמיירי ביין. וכיון דמיירי במידי דמשכר ע"כ לא ע"י אניגרון עיי"ש:
 
 
 
@@ -53692,7 +53692,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/2:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/2:6:1)
 
 
-[אות ט] **[במשנה] מביא בסלע מעות.**לאו דוקא אלא דצריך בסלע וחומשו של קרן. דהיינו אם הסלע של מעשר הוא כולו קרן צריך להביא בסלע וחומשו מעות דעל הקרן שני ג"כ מוסיף חומש. ואם בסלע הראשון היה קרן וחומש של הפירות מ"ש. מוסיף חומש כפי הקרן שיש בסלע אבל לא על החומש שיש בסלע כי אין מוסיפין חומש על חומש. בב"מ (דף נ"ד ע"ב) ותוס' שם:
+[אות ט] **[במשנה] מביא בסלע מעות.** לאו דוקא אלא דצריך בסלע וחומשו של קרן. דהיינו אם הסלע של מעשר הוא כולו קרן צריך להביא בסלע וחומשו מעות דעל הקרן שני ג"כ מוסיף חומש. ואם בסלע הראשון היה קרן וחומש של הפירות מ"ש. מוסיף חומש כפי הקרן שיש בסלע אבל לא על החומש שיש בסלע כי אין מוסיפין חומש על חומש. בב"מ (דף נ"ד ע"ב) ותוס' שם:
 
 
 
@@ -53706,7 +53706,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/3:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/3:2:1)
 
 
-[אות י] **בהרע"ב ד"ה מפני. דתרומה אסורה לטב"י.**וגם ממעט באכילת תרומה כי תרומ' מותר לאונן ונאכל בכ"מ ומע"ש אסור לאונן ואינו נאכל אלא בירושלים:
+[אות י] **בהרע"ב ד"ה מפני. דתרומה אסורה לטב"י.** וגם ממעט באכילת תרומה כי תרומ' מותר לאונן ונאכל בכ"מ ומע"ש אסור לאונן ואינו נאכל אלא בירושלים:
 
 
 
@@ -53717,7 +53717,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/3:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/3:4:1)
 
 
-[אות יא] **במשנה ומעות במדינה.**עי' בתוי"ט (פ"א מ"ג) דשקלים:
+[אות יא] **במשנה ומעות במדינה.** עי' בתוי"ט (פ"א מ"ג) דשקלים:
 
 
 
@@ -53728,7 +53728,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/3:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/3:6:1)
 
 
-[אות יב] **בהרע"ב ד"ה והדמאי. טבל של דמאי.**משמע דוקא טבל אבל מ"ש של דמאי אינו נכנס ויוצא ומש"ה הוצרך לפרש דהך סיפא לת"ק איצטריך וכ"כ הר"ש בפשיטות ואף שהרמב"ם בפי' כתב כי מ"ש של דמאי נכנס ויוצא מ"מ בחבורו חזר בו שכתב (בפ"ב ה"ט) מ"ש שנכנס לירושלים אפי' של דמאי אסור להוציאו וכתב הכ"מ להדיא מפורש בירושלמי דאיתא התם א"ר זעירא ובלבד בפירות שהן טבולין לדמאי הא דמאי עצמו כבר תפסתן מחיצות:
+[אות יב] **בהרע"ב ד"ה והדמאי. טבל של דמאי.** משמע דוקא טבל אבל מ"ש של דמאי אינו נכנס ויוצא ומש"ה הוצרך לפרש דהך סיפא לת"ק איצטריך וכ"כ הר"ש בפשיטות ואף שהרמב"ם בפי' כתב כי מ"ש של דמאי נכנס ויוצא מ"מ בחבורו חזר בו שכתב (בפ"ב ה"ט) מ"ש שנכנס לירושלים אפי' של דמאי אסור להוציאו וכתב הכ"מ להדיא מפורש בירושלמי דאיתא התם א"ר זעירא ובלבד בפירות שהן טבולין לדמאי הא דמאי עצמו כבר תפסתן מחיצות:
 
 
 
@@ -53739,7 +53739,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/3:11:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/3:11:1)
 
 
-[אות יג] **בהרע"ב ד"ה ר"ש. ובהא קמיפלגי.**והר"ש כתב ומפרש בירושלמי ר' יוסי בשם ר' יוחנן צבי עשו אותו כקדשי בדק הבית וטעון העמדה והערכה ור"ש לטעמיה דס"ל קדשי ב"ה לא היו בכלל העמדה והערכה. ובסיפא בשחטו ונטמא ס"ל לת"ק דשחוטה לא משוינן ליה למת אלא דדמי לפירות כיון דהוכשר לאכילה. ור' יוסי עביד ליה כמת ובלקחו שחוט אפי' ר"י מודה שהוא כפירות דל"ש ביה העמדה והערכה. ועל פי' הרע"ב דטעמא דאין פודין הקשה בשער המלך (פ"א מהל' אסורי מזבח) דמ"מ יפדה משום עורה כדאמרי' פ"א דשבועות (דף י"א ע"ב) גבי פרה וע' בתוס' שם דבקדשי ב"ה פודים משום עורה. והכא ג"כ ע"כ דבקדשי ב"ה. מדס"ל לר"ש דפודין אע"ג דליכא העמדה והערכה עיי"ש. ולי קשה עוד דתקשי לר"א דס"ל בפסחים (דף כ"ט) דאף למ"ד אין פודין מ"מ פודין להסיקו תחת תבשילו. ועכ"פ בקדושת ב"ה ס"ל הכי כמ"ש רש"י ותוס' שם. וא"כ אמאי לת"ק יקבר הא אפשר לפדותו להסיקו. ולפירוש הר"ש דמטעם העמדה והערכה הוא ניחא הכל:
+[אות יג] **בהרע"ב ד"ה ר"ש. ובהא קמיפלגי.** והר"ש כתב ומפרש בירושלמי ר' יוסי בשם ר' יוחנן צבי עשו אותו כקדשי בדק הבית וטעון העמדה והערכה ור"ש לטעמיה דס"ל קדשי ב"ה לא היו בכלל העמדה והערכה. ובסיפא בשחטו ונטמא ס"ל לת"ק דשחוטה לא משוינן ליה למת אלא דדמי לפירות כיון דהוכשר לאכילה. ור' יוסי עביד ליה כמת ובלקחו שחוט אפי' ר"י מודה שהוא כפירות דל"ש ביה העמדה והערכה. ועל פי' הרע"ב דטעמא דאין פודין הקשה בשער המלך (פ"א מהל' אסורי מזבח) דמ"מ יפדה משום עורה כדאמרי' פ"א דשבועות (דף י"א ע"ב) גבי פרה וע' בתוס' שם דבקדשי ב"ה פודים משום עורה. והכא ג"כ ע"כ דבקדשי ב"ה. מדס"ל לר"ש דפודין אע"ג דליכא העמדה והערכה עיי"ש. ולי קשה עוד דתקשי לר"א דס"ל בפסחים (דף כ"ט) דאף למ"ד אין פודין מ"מ פודין להסיקו תחת תבשילו. ועכ"פ בקדושת ב"ה ס"ל הכי כמ"ש רש"י ותוס' שם. וא"כ אמאי לת"ק יקבר הא אפשר לפדותו להסיקו. ולפירוש הר"ש דמטעם העמדה והערכה הוא ניחא הכל:
 
 
 
@@ -53750,7 +53750,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/3:12:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/3:12:1)
 
 
-[אות יד] **בהרע"ב ד"ה משגפן מקדשות בכ"ש.**דחביות סתומות מקדשות בכ"ש כדאיתא פרק בתרא דערלה (מ"ז):
+[אות יד] **בהרע"ב ד"ה משגפן מקדשות בכ"ש.** דחביות סתומות מקדשות בכ"ש כדאיתא פרק בתרא דערלה (מ"ז):
 
 
 
@@ -53764,7 +53764,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/4:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/4:1:1)
 
 
-[אות טו] **[במשנה] כשער מקומו.**ודוקא בודאי אבל בדמאי פודין כשער הזול. ירושל' ופסקה הרמב"ם:
+[אות טו] **[במשנה] כשער מקומו.** ודוקא בודאי אבל בדמאי פודין כשער הזול. ירושל' ופסקה הרמב"ם:
 
 
 
@@ -53775,7 +53775,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/4:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/4:2:1)
 
 
-[אות טז] **[במשנה] אכסרה .**תיבה זו מצינו ג"כ (ספ"ב) דדמאי:
+[אות טז] **[במשנה] אכסרה .** תיבה זו מצינו ג"כ (ספ"ב) דדמאי:
 
 
 
@@ -53789,7 +53789,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/5:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/5:1:1)
 
 
-[אות יז] **בהר"ב ד"ה והצנועים. כשהיה להם כרם רבעי בשביעית.**בתוס' בפרק מרובה (דף ס"ט) הוכיחו דע"כ לא מיירי בשביעית דאי בשביעית כיון שזכו מן ההפקר לא היו יכולין לחלל עי"ש (ועי' בפ"י שם) ולע"ד י"ל דהצנועים קאי בין אשביעית בין בשאר שני שבוע ובשביעית אף דזכה מן ההפקר מ"מ הוא זכות להם שיתחלל זה ולא יאכלו בלא חילול וזכין לאדם שלא בפניו אלא דבשאר השנים ליכא למימר מדין זכין לאדם דהא הזוכה גופיה א"י לחלל כיון דלא קנהו. וכיון דאיהו לא מצי עביד שלוחו נמי לא מצי עביד מש"ה הכריח בסוגיא דבב"ק הנ"ל דס"ל להצנועי' דגזל ולא נתייאשו הבעלים הנגזל יכול להקדישו ולחללו וכמ"ש להדיא תוס' בקידושין (דף נ"ו סוף ע"א). והא דאמרי' בסוגי' דבב"ק מאן תנא צנועין רשב"ג והאמר רבב"ח אר"י כ"מ ששנה רשב"ג במשנתנו הלכה כמותו. והא לרשב"ג אין עושין התיקון רק בשביעית ומהני זכי' צ"ל דס"ל להש"ס דמה דארשב"ג דהצנועין עושים לפנים משה"ד בתרתי. דאף בשאר שני שבוע עושים תיקון ג"כ על אופן שמניחים המעות וכו' ובלא"ה צ"ל לדברי תוס' בב"ק הנ"ל דאית להו דצנועים קאי רק על שאר שני שבוע ואיך אפשר לומר דכולה רשב"ג. הא לרשב"ג בשאר שני שבוע ל"צ תקון אע"כ כפי הנ"ל דהצנועין עושים כן בשאר שני שבוע אף דלא דמי כ"כ דלדברי תוס' בב"ק לפי הצד דכולה רשב"ג מוכרחים לומר דהצנועים עושים לפנים משה"ד לעשות תיקון בשאר שני שבוע. אבל לתוס' קידושין דגם בשביעית מהני החילול מדין זכי' עדיין יקשה מנ"ל להש"ס למפרך כיון דרשב"ג קאמר לה י"ל דקאי רק אשביעית ואך מ"מ ההכרח לומר לפי דברי תוס' בקידושין דס"ל להש"ס בהחלט דהצנועין קאי גם אשאר שני שבוע אף לרשב"ג. ובזה מיושב היטב דברי הרמב"ם דפסק כהצנועים והרי קי"ל כר"י דגזל ולא נתייאשו הבעלים שניהם אינם יכולים להקדישו. והשיגו בזה הרמב"ן בתולדות אדם (סי' קנ"ז) ולפמ"ש ניחא. דהרמב"ם דקדק וכתב והצנועים מניחי' את המעו' בשנת השמיטה וכו' ובשמיטה אפשר לקיים ההלכה כצנועים כיון דהזוכה זכה מן ההפקר ויכול לחללו גם הבעלים יכולים לחללו מדין זכין לאדם אף די"ל דהרמב"ם נקט בשנה שמיטה משום דבשאר שנים הלעיטהו לרשע וימות מ"מ עכ"פ ממילא מיושב קושית הרמב"ן וסוגי' דבב"ק הוא רק בשאר שני שבוע וכמו שצ"ל כן לדברי תוס' קידושין הנ"ל כן נראה לפענ"ד נכון בעזה"י:
+[אות יז] **בהר"ב ד"ה והצנועים. כשהיה להם כרם רבעי בשביעית.** בתוס' בפרק מרובה (דף ס"ט) הוכיחו דע"כ לא מיירי בשביעית דאי בשביעית כיון שזכו מן ההפקר לא היו יכולין לחלל עי"ש (ועי' בפ"י שם) ולע"ד י"ל דהצנועים קאי בין אשביעית בין בשאר שני שבוע ובשביעית אף דזכה מן ההפקר מ"מ הוא זכות להם שיתחלל זה ולא יאכלו בלא חילול וזכין לאדם שלא בפניו אלא דבשאר השנים ליכא למימר מדין זכין לאדם דהא הזוכה גופיה א"י לחלל כיון דלא קנהו. וכיון דאיהו לא מצי עביד שלוחו נמי לא מצי עביד מש"ה הכריח בסוגיא דבב"ק הנ"ל דס"ל להצנועי' דגזל ולא נתייאשו הבעלים הנגזל יכול להקדישו ולחללו וכמ"ש להדיא תוס' בקידושין (דף נ"ו סוף ע"א). והא דאמרי' בסוגי' דבב"ק מאן תנא צנועין רשב"ג והאמר רבב"ח אר"י כ"מ ששנה רשב"ג במשנתנו הלכה כמותו. והא לרשב"ג אין עושין התיקון רק בשביעית ומהני זכי' צ"ל דס"ל להש"ס דמה דארשב"ג דהצנועין עושים לפנים משה"ד בתרתי. דאף בשאר שני שבוע עושים תיקון ג"כ על אופן שמניחים המעות וכו' ובלא"ה צ"ל לדברי תוס' בב"ק הנ"ל דאית להו דצנועים קאי רק על שאר שני שבוע ואיך אפשר לומר דכולה רשב"ג. הא לרשב"ג בשאר שני שבוע ל"צ תקון אע"כ כפי הנ"ל דהצנועין עושים כן בשאר שני שבוע אף דלא דמי כ"כ דלדברי תוס' בב"ק לפי הצד דכולה רשב"ג מוכרחים לומר דהצנועים עושים לפנים משה"ד לעשות תיקון בשאר שני שבוע. אבל לתוס' קידושין דגם בשביעית מהני החילול מדין זכי' עדיין יקשה מנ"ל להש"ס למפרך כיון דרשב"ג קאמר לה י"ל דקאי רק אשביעית ואך מ"מ ההכרח לומר לפי דברי תוס' בקידושין דס"ל להש"ס בהחלט דהצנועין קאי גם אשאר שני שבוע אף לרשב"ג. ובזה מיושב היטב דברי הרמב"ם דפסק כהצנועים והרי קי"ל כר"י דגזל ולא נתייאשו הבעלים שניהם אינם יכולים להקדישו. והשיגו בזה הרמב"ן בתולדות אדם (סי' קנ"ז) ולפמ"ש ניחא. דהרמב"ם דקדק וכתב והצנועים מניחי' את המעו' בשנת השמיטה וכו' ובשמיטה אפשר לקיים ההלכה כצנועים כיון דהזוכה זכה מן ההפקר ויכול לחללו גם הבעלים יכולים לחללו מדין זכין לאדם אף די"ל דהרמב"ם נקט בשנה שמיטה משום דבשאר שנים הלעיטהו לרשע וימות מ"מ עכ"פ ממילא מיושב קושית הרמב"ן וסוגי' דבב"ק הוא רק בשאר שני שבוע וכמו שצ"ל כן לדברי תוס' קידושין הנ"ל כן נראה לפענ"ד נכון בעזה"י:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 5:1:2
@@ -53797,7 +53797,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/5:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/5:1:2)
 
 
-[אות יח] **בתוי"ט ד"ה הנלקט. וכתב בפירוש וכו'.**דברים אלו הם בהר"ש כאן מ"ה ובתוס' בב"ק (דף ס"ט) ושם תירצו א"נ שלא היה מועיל חילול למה שיגדיל אח"כ:
+[אות יח] **בתוי"ט ד"ה הנלקט. וכתב בפירוש וכו'.** דברים אלו הם בהר"ש כאן מ"ה ובתוס' בב"ק (דף ס"ט) ושם תירצו א"נ שלא היה מועיל חילול למה שיגדיל אח"כ:
 
 
 
@@ -53808,7 +53808,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/5:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/5:2:1)
 
 
-[אות יט] **בתוי"ט ד"ה ותנאי. לר"פ מתקנות ר"י בן זכאי שאחר החרבן.**ומ"מ קשה לי דהתם אמרי' נמנו עליך חביריך והתירוה ואילו תקנה דהכא כפי מ"ש התוי"ט לעיל הוי התקנה שאסור להעלות הפירות וצריך דוקא פדי' וכן ברמב"ם כתב רק נפדה אפי' סמוך לחומה ולא כתב שצריכים לעשות כן:
+[אות יט] **בתוי"ט ד"ה ותנאי. לר"פ מתקנות ר"י בן זכאי שאחר החרבן.** ומ"מ קשה לי דהתם אמרי' נמנו עליך חביריך והתירוה ואילו תקנה דהכא כפי מ"ש התוי"ט לעיל הוי התקנה שאסור להעלות הפירות וצריך דוקא פדי' וכן ברמב"ם כתב רק נפדה אפי' סמוך לחומה ולא כתב שצריכים לעשות כן:
 
 
 
@@ -53819,7 +53819,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/5:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/5:6:1)
 
 
-[אות כ] **בתי"ט ד"ה התבשיל. דהא גבי שביעית וכו'.**כבר הראיתי לדעת בשביעית (ספ"ז ובפ"ט מ"ה) דלא אזלינן בתר טעמא רק לאכלו בקדושת שביעית. אבל לא להתחייב בביעור:
+[אות כ] **בתי"ט ד"ה התבשיל. דהא גבי שביעית וכו'.** כבר הראיתי לדעת בשביעית (ספ"ז ובפ"ט מ"ה) דלא אזלינן בתר טעמא רק לאכלו בקדושת שביעית. אבל לא להתחייב בביעור:
 
 
 
@@ -53830,7 +53830,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/5:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/5:9:1)
 
 
-[אות כא] **[במשנה] א"ר יהושע כו' ומקומו מושכר לו.**קשה לי מהכא אמהר"י מטראני בתשו' חוה"מ (סי' פ"ג) שכתב דאף דקיי"ל קרקע בשכירות ומטלטלין במתנה מקרי אג"ק זהו דוקא בהיה הקרקע להמקנה בקנין גמור ולא בשהקרקע רק מושכר להמקנה. והגאב"ד דברעסלויא בספרו פתח הבית מסתפק וכתב שלא מצא מקום מבואר בזה. ונפלאתי על האריות האלו הא הדין מפורש בכאן בהיפוך דדייקינן מיניה בקידושין (דף כ"ז) דקרקע בשכירות ומטלטלין במתנה מהני. וא"כ בסיפא דחזר ר"י ואמר לראב"ע מושכר לו. הרי אג"ק שהיה לו לר"י רק בשכירות הקנה לראב"ע מטלטלים וצ"ע:
+[אות כא] **[במשנה] א"ר יהושע כו' ומקומו מושכר לו.** קשה לי מהכא אמהר"י מטראני בתשו' חוה"מ (סי' פ"ג) שכתב דאף דקיי"ל קרקע בשכירות ומטלטלין במתנה מקרי אג"ק זהו דוקא בהיה הקרקע להמקנה בקנין גמור ולא בשהקרקע רק מושכר להמקנה. והגאב"ד דברעסלויא בספרו פתח הבית מסתפק וכתב שלא מצא מקום מבואר בזה. ונפלאתי על האריות האלו הא הדין מפורש בכאן בהיפוך דדייקינן מיניה בקידושין (דף כ"ז) דקרקע בשכירות ומטלטלין במתנה מהני. וא"כ בסיפא דחזר ר"י ואמר לראב"ע מושכר לו. הרי אג"ק שהיה לו לר"י רק בשכירות הקנה לראב"ע מטלטלים וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 5:9:2
@@ -53838,7 +53838,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/5:9:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/5:9:2)
 
 
-[אות כב] שם **ומקומו מושכר לו ונתקבלו זה מזה שכר.**בשו"ת בני אהרן (סי' א') הביא בשם בעל העיטור אות שכירות שכ' וז"ל ור"י ששכרה לראב"ע כשנתן לו ר"ג רשות דהא קיי"ל אין השואל רשאי להשאיל ואין השוכר רשאי להשכיר אא"כ נתנו לו הבעלים רשות עכ"ל. וכ' בתשובה הנ"ל דהבהע"ט ס"ל כסברת הראב"ד בהשגות (פ"ה מהלכות שכירות) דאף בקרקע הדין דאין השוכר רשאי להשכיר. ואף דטעמא דהראב"ד שיש בני אדם שמחריבים הבית ל"ש הכא מ"מ י"ל לא פלוג עי"ש:
+[אות כב] שם **ומקומו מושכר לו ונתקבלו זה מזה שכר.** בשו"ת בני אהרן (סי' א') הביא בשם בעל העיטור אות שכירות שכ' וז"ל ור"י ששכרה לראב"ע כשנתן לו ר"ג רשות דהא קיי"ל אין השואל רשאי להשאיל ואין השוכר רשאי להשכיר אא"כ נתנו לו הבעלים רשות עכ"ל. וכ' בתשובה הנ"ל דהבהע"ט ס"ל כסברת הראב"ד בהשגות (פ"ה מהלכות שכירות) דאף בקרקע הדין דאין השוכר רשאי להשכיר. ואף דטעמא דהראב"ד שיש בני אדם שמחריבים הבית ל"ש הכא מ"מ י"ל לא פלוג עי"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 5:9:3
@@ -53846,7 +53846,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/5:9:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/5:9:3)
 
 
-[אות כג] **שם ברע"ב ד"ה ומקומו. ויקנה המעשר אג"ק.**דמדין חצר אינו קונה כיון דלא היה עומד בצדו ואינו משתמר לגבי השוכר. ועיין בשאגת אריה (סי' ע"ז) דתמה דלפ"ז מוכח מהכא דס"ל לר"י דט"ה ממון מדיכול להקנותו באג"ק. וכמבואר בסוגיין וא"כ איך ס"ל לר"י פ"ג דפסחים (דף מ"ג) דלא זהו חמץ שמוזהרים עליו. הא כיון דט"ה ממון הוי שלו ועובר בב"י עיי"ש:
+[אות כג] **שם ברע"ב ד"ה ומקומו. ויקנה המעשר אג"ק.** דמדין חצר אינו קונה כיון דלא היה עומד בצדו ואינו משתמר לגבי השוכר. ועיין בשאגת אריה (סי' ע"ז) דתמה דלפ"ז מוכח מהכא דס"ל לר"י דט"ה ממון מדיכול להקנותו באג"ק. וכמבואר בסוגיין וא"כ איך ס"ל לר"י פ"ג דפסחים (דף מ"ג) דלא זהו חמץ שמוזהרים עליו. הא כיון דט"ה ממון הוי שלו ועובר בב"י עיי"ש:
 
 
 
@@ -53857,7 +53857,7 @@ Version (He): Vilna, 1908-1909 (Segments: 24, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/5:12:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Maaser%20Sheni/r/5:12:1)
 
 
-[אות כד] **ברע"ב ד"ה לא לקחתי וכו'. וכה"ג אפילו וכו'.**ורש"י ז"ל ביבמות (דף ע"ד ע"א) פי' דמיירי במ"ש שנטמא דקאי אדלעיל מיניה לא בערתי ממנו בטמא ומהא דכתיב ולא נתתי ממנו כלומר ממעשר טמא ובכה"ג כיון שנטמא מותר לחללו וליקח ממנו חלוק ולמת אסור עיי"ש ועי' מ"ש בגליון (רפ"ב דמכלתין):
+[אות כד] **ברע"ב ד"ה לא לקחתי וכו'. וכה"ג אפילו וכו'.** ורש"י ז"ל ביבמות (דף ע"ד ע"א) פי' דמיירי במ"ש שנטמא דקאי אדלעיל מיניה לא בערתי ממנו בטמא ומהא דכתיב ולא נתתי ממנו כלומר ממעשר טמא ובכה"ג כיון שנטמא מותר לחללו וליקח ממנו חלוק ולמת אסור עיי"ש ועי' מ"ש בגליון (רפ"ב דמכלתין):
 
 
 
@@ -53892,7 +53892,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/1:3:1)
 
 
-[אות א] **במשנה ומותר העומר.**ומותר שתי הלחם ולחם הפנים כשיפדו חייבים בחלה ופטורים ממעשרות. רמב"ם:
+[אות א] **במשנה ומותר העומר.** ומותר שתי הלחם ולחם הפנים כשיפדו חייבים בחלה ופטורים ממעשרות. רמב"ם:
 
 
 
@@ -53903,7 +53903,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/1:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/1:4:1)
 
 
-[אות ב] **במשנה פטורין מן החלה.**וכתב הר"ש ומשמע במסקנא בירושלמי הא דדמוע פטור מן החלה היינו כשאין מן החולין ה' רבעים דאם נתערב סאה תרומה בצ"ט של חולין ולקח מהן ה' רבעים קמח וגלגלן נמצא א' מק' שבהן תרומה ולכך פטורה מן החלה אבל אם אחר שתסיר א' מק' נשתיירו עדיין ה' רבעים לפי חשבון תרומה שנתערבה נתחייבה בחלה:
+[אות ב] **במשנה פטורין מן החלה.** וכתב הר"ש ומשמע במסקנא בירושלמי הא דדמוע פטור מן החלה היינו כשאין מן החולין ה' רבעים דאם נתערב סאה תרומה בצ"ט של חולין ולקח מהן ה' רבעים קמח וגלגלן נמצא א' מק' שבהן תרומה ולכך פטורה מן החלה אבל אם אחר שתסיר א' מק' נשתיירו עדיין ה' רבעים לפי חשבון תרומה שנתערבה נתחייבה בחלה:
 
 
 
@@ -53914,7 +53914,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/1:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/1:5:1)
 
 
-[אות ג] **במשנה וסופה סופגנין.**היינו דנמלך אח"כ לעשותה סופגנין אבל אם גלגלה ע"ד לעשותה סופגנין ועשאה סופגנין פטורה מחלה. הרמב"ם והרמב"ן הר"ש והרא"ש וכן פסקי' בש"ע:
+[אות ג] **במשנה וסופה סופגנין.** היינו דנמלך אח"כ לעשותה סופגנין אבל אם גלגלה ע"ד לעשותה סופגנין ועשאה סופגנין פטורה מחלה. הרמב"ם והרמב"ן הר"ש והרא"ש וכן פסקי' בש"ע:
 
 
 
@@ -53925,7 +53925,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/1:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/1:7:1)
 
 
-[אות ד] **במשנה אם אין בשל אחת מהן כשיעור.**ולש הכל בב"א שלא מדעתן לשון הר"ש. משמע דמדעתן חייב. וכ"כ ב"י בשם סמ"ג ופסקי' הכי בש"ע (סי' שכ"ו):
+[אות ד] **במשנה אם אין בשל אחת מהן כשיעור.** ולש הכל בב"א שלא מדעתן לשון הר"ש. משמע דמדעתן חייב. וכ"כ ב"י בשם סמ"ג ופסקי' הכי בש"ע (סי' שכ"ו):
 
 
 
@@ -53936,7 +53936,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/1:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/1:8:1)
 
 
-[אות ה] **בהרע"ב ד"ה עיסת כלבים. ומורסן.**וכ"כ הר"ש בשם ירושלמי דעירב בה מורסן כ"כ דלא חזי' לרועים. והם דברי ר"ל בירושלמי. אבל הטור כתב בשם הרמב"ן דאפילו הי' סולת נקי' אם עשאה לשם כלבים פטורה. והיינו כר' בא בשם שמואל דאמר כן בירושלמי:
+[אות ה] **בהרע"ב ד"ה עיסת כלבים. ומורסן.** וכ"כ הר"ש בשם ירושלמי דעירב בה מורסן כ"כ דלא חזי' לרועים. והם דברי ר"ל בירושלמי. אבל הטור כתב בשם הרמב"ן דאפילו הי' סולת נקי' אם עשאה לשם כלבים פטורה. והיינו כר' בא בשם שמואל דאמר כן בירושלמי:
 
 
 
@@ -53947,7 +53947,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/1:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/1:9:1)
 
 
-[אות ו] **בהרע"ב ד"ה עד שישייר. דחלה ותרומה כתיב בהו ראשית.**וקשה הא בראשית הגז נמי כתיב ראשית והו"ל למימר ג"כ דבעי' שיריה ניכרין והו"ל למתניתין למיחשביה ג"כ ראשית הגז ולהדיא דייקי' בחולין (דף קלו) ממשנתינו הא כל גזיי ראשית דבריו קיימין ובתוס' שם כתבו דהא דבעיא בתרומה שיריה ניכרים משום דילפי' מחלה דחלה אקרי תרומה ובחלה כתיב מראשית ולא כל ראשית:
+[אות ו] **בהרע"ב ד"ה עד שישייר. דחלה ותרומה כתיב בהו ראשית.** וקשה הא בראשית הגז נמי כתיב ראשית והו"ל למימר ג"כ דבעי' שיריה ניכרין והו"ל למתניתין למיחשביה ג"כ ראשית הגז ולהדיא דייקי' בחולין (דף קלו) ממשנתינו הא כל גזיי ראשית דבריו קיימין ובתוס' שם כתבו דהא דבעיא בתרומה שיריה ניכרים משום דילפי' מחלה דחלה אקרי תרומה ובחלה כתיב מראשית ולא כל ראשית:
 
 
 
@@ -53961,7 +53961,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/2:1:1)
 
 
-[אות ז] **[במשנה] ור"ע פוטר.**וכן הדין לענין תרומות ומעשרות. ודעת הרמב"ם (פ"א הכ"ב מהל' תרומות) דאף מדרבנן פטור. ודעת הראב"ד בהשגות שם דלא נחלקו בזה אלא בחיוב תורה ובפטור תורה דר"א אזיל בתר גמר פירי ורע"ק אזיל בתר קביעות למעשרו' דהיינו מירוח אבל מדרבנן מיהא אע"פ שיצאו חו"ל ונמרחו חייבים וכו' ע"ש ועי' במ"ל שם שכתב דלא פטר רע"ק אלא כשהחיוב הי' בחו"ל כגון שגלגל העיסה ומירח הכרי בחו"ל אבל אם גלגל העיסה ומירח הכרי בא"י בזה פשיטא אף שיצאו חו"ל חייב בחלה ומעשר מה"ת דהחיוב שנתחייב בהיותם בארץ לא פקע מינייהו ע"ש. ועי' בתי"ט (רפ"ב) דדמאי:
+[אות ז] **[במשנה] ור"ע פוטר.** וכן הדין לענין תרומות ומעשרות. ודעת הרמב"ם (פ"א הכ"ב מהל' תרומות) דאף מדרבנן פטור. ודעת הראב"ד בהשגות שם דלא נחלקו בזה אלא בחיוב תורה ובפטור תורה דר"א אזיל בתר גמר פירי ורע"ק אזיל בתר קביעות למעשרו' דהיינו מירוח אבל מדרבנן מיהא אע"פ שיצאו חו"ל ונמרחו חייבים וכו' ע"ש ועי' במ"ל שם שכתב דלא פטר רע"ק אלא כשהחיוב הי' בחו"ל כגון שגלגל העיסה ומירח הכרי בחו"ל אבל אם גלגל העיסה ומירח הכרי בא"י בזה פשיטא אף שיצאו חו"ל חייב בחלה ומעשר מה"ת דהחיוב שנתחייב בהיותם בארץ לא פקע מינייהו ע"ש. ועי' בתי"ט (רפ"ב) דדמאי:
 
 
 
@@ -53972,7 +53972,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/2:2:1)
 
 
-[אות ח] **בהרע"ב ד"ה עיסה. שאין הלכה וכו'.**אתיא כר"א בר יהודה איש ברתותא משום ר"י (פ"ג מ"ד) דטבול יום אבל למה דקי"ל כרע"ק שם אין מי פירות מחברן. ועי' במתני' (רפ"ב) דתרומות:
+[אות ח] **בהרע"ב ד"ה עיסה. שאין הלכה וכו'.** אתיא כר"א בר יהודה איש ברתותא משום ר"י (פ"ג מ"ד) דטבול יום אבל למה דקי"ל כרע"ק שם אין מי פירות מחברן. ועי' במתני' (רפ"ב) דתרומות:
 
 
 
@@ -53983,7 +53983,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/2:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/2:4:1)
 
 
-[אות ט] **תוי"ט ד"ה הסל מצרפן. כ"כ סמ"ג עשין.**אבל דעת הר"ש דלא בעי נגיעה מדקתני הסל מצרפן ולא קתני הסל מחברן כדדייקי' כה"ג במנחות (דף כ"ד):
+[אות ט] **תוי"ט ד"ה הסל מצרפן. כ"כ סמ"ג עשין.** אבל דעת הר"ש דלא בעי נגיעה מדקתני הסל מצרפן ולא קתני הסל מחברן כדדייקי' כה"ג במנחות (דף כ"ד):
 
 
 
@@ -53997,7 +53997,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/3:1:1)
 
 
-[אות י] **בהרע"ב ד"ה ובלבד. ועל הקמח הנשאר.**ולא הוי דבר שלא בא לעולם. דכל שבידו לעשות כן ולגלגלה לאו כמחוסר מעשה דמי:
+[אות י] **בהרע"ב ד"ה ובלבד. ועל הקמח הנשאר.** ולא הוי דבר שלא בא לעולם. דכל שבידו לעשות כן ולגלגלה לאו כמחוסר מעשה דמי:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Challah 3:1:2
@@ -54005,7 +54005,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/3:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/3:1:2)
 
 
-[אות יא] **שם בהרע"ב בא"ד קודם עריכת הלחם.**מפני שמערבות קמח עם הנקרצות בשעה שעורכים אותה ועושים מהן ככרות. שאותו קמח נעשה עיסה ואע"פ שאין מערבים בכל א' וא' ה' רבעים קמח כיון דבין כולה איכא ה' רבעים התנור מצרפן ואפי' התנאי אינו מועיל אם הושלכה לאור. הר"ש:
+[אות יא] **שם בהרע"ב בא"ד קודם עריכת הלחם.** מפני שמערבות קמח עם הנקרצות בשעה שעורכים אותה ועושים מהן ככרות. שאותו קמח נעשה עיסה ואע"פ שאין מערבים בכל א' וא' ה' רבעים קמח כיון דבין כולה איכא ה' רבעים התנור מצרפן ואפי' התנאי אינו מועיל אם הושלכה לאור. הר"ש:
 
 
 
@@ -54016,7 +54016,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/3:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/3:6:1)
 
 
-[אות יג] **שם בתוי"ט ד"ה ואם ספק. וכ"מ בירושלמי.**עי' מ"ש בגליון בריש דמאי בשם רש"י דסוטה. ועי' במ"ל (פ"ט ה"ב מה' מעשר) שכתב לחלק דבדמאי דס' דרוב ע"ה מעשרי' חיישי' יותר לתקלה דאכיל להו משא"כ הכא ועיי"ש עוד לחלק בזה:
+[אות יג] **שם בתוי"ט ד"ה ואם ספק. וכ"מ בירושלמי.** עי' מ"ש בגליון בריש דמאי בשם רש"י דסוטה. ועי' במ"ל (פ"ט ה"ב מה' מעשר) שכתב לחלק דבדמאי דס' דרוב ע"ה מעשרי' חיישי' יותר לתקלה דאכיל להו משא"כ הכא ועיי"ש עוד לחלק בזה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Challah 3:6:2
@@ -54024,7 +54024,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/3:6:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/3:6:2)
 
 
-[אות יב] **בהרע"ב ד"ה ואין חייבין. כפרה נינהו.**וכ"כ ג"כ הרא"ש אמנם צל"ע טובא דהיכן מצינו דהקרן הוי כפרה והחומש לא הוי כפרה דממה שהוכיחו תוספו' פ"ג דכתובות (דף ל' ע"ב) והר"ש (רפ"ז דתרומות) מהא דהכהן אינו יכול למחול ע"כ הטעם משום דכפרה הוא מהך גופא מוכח דגם חומש הוי כפרה דהא ברפ"ז דתרומות משמע דגם החומש א"י למחול אלא ודאי דבאמת הכא גם החומש צריך להפריש אלא דאינו נותנו לכהן והא דקתני ואין חייבים עליה חומש ולא נקט קרן י"ל דלרבותא נקט כן דהרי האוכל תרומת עצמו כגון ישראל שנפל לו תרומה מאבי אמו כהן הדין דנותן קרן וחומש לכהן והכהן משלם לו כפי הדמים שהיה יכול למכור התרומה שאכלו כמ"ש הרמב"ם (פרק י' הכ"ב מה"ת) והוא מהירושלמי וה"נ בחלה זו דאילו איתא בעיני' הדין דמוכרה לכהן והייתי אומר דדינו כתרומת עצמו ואם אכלה נותן החומש לכהן. לזה אשמעי' דאף החומש סגי בהפרשה כיון דהוא ספק תרומה כן נראה לענ"ד נכון בעזה"י. אח"כ מצאתי להדיא במ"ל (פ"י הי"ד) מה' תרומות שכ' להדיא דבכל הפרשות תרומה שאכל מפריש קרן וחומש ומוכרה לכהנים עיי"ש. וחידוש שלא הערה דבר מדברי הרא"ש והרע"ב דכאן:
+[אות יב] **בהרע"ב ד"ה ואין חייבין. כפרה נינהו.** וכ"כ ג"כ הרא"ש אמנם צל"ע טובא דהיכן מצינו דהקרן הוי כפרה והחומש לא הוי כפרה דממה שהוכיחו תוספו' פ"ג דכתובות (דף ל' ע"ב) והר"ש (רפ"ז דתרומות) מהא דהכהן אינו יכול למחול ע"כ הטעם משום דכפרה הוא מהך גופא מוכח דגם חומש הוי כפרה דהא ברפ"ז דתרומות משמע דגם החומש א"י למחול אלא ודאי דבאמת הכא גם החומש צריך להפריש אלא דאינו נותנו לכהן והא דקתני ואין חייבים עליה חומש ולא נקט קרן י"ל דלרבותא נקט כן דהרי האוכל תרומת עצמו כגון ישראל שנפל לו תרומה מאבי אמו כהן הדין דנותן קרן וחומש לכהן והכהן משלם לו כפי הדמים שהיה יכול למכור התרומה שאכלו כמ"ש הרמב"ם (פרק י' הכ"ב מה"ת) והוא מהירושלמי וה"נ בחלה זו דאילו איתא בעיני' הדין דמוכרה לכהן והייתי אומר דדינו כתרומת עצמו ואם אכלה נותן החומש לכהן. לזה אשמעי' דאף החומש סגי בהפרשה כיון דהוא ספק תרומה כן נראה לענ"ד נכון בעזה"י. אח"כ מצאתי להדיא במ"ל (פ"י הי"ד) מה' תרומות שכ' להדיא דבכל הפרשות תרומה שאכל מפריש קרן וחומש ומוכרה לכהנים עיי"ש. וחידוש שלא הערה דבר מדברי הרא"ש והרע"ב דכאן:
 
 
 
@@ -54035,7 +54035,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/3:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/3:8:1)
 
 
-[אות יד] **בהרע"ב סד"ה אם יש לו. מחמשת רבעים.**או שיש לו עיסה אחרת שמחוייבת בחלה מפריש ע"ז ולא הוי כמפריש מן החיוב על הפטור שאין השאור בטל בעיסה דטעם כעיקר דאוריית'. הר"ש. ובמשנה שאח"ז בזיתי מסיק מיירי כשהטבל הרוב או דמפריש תחלה מיני' תרומה גדולה ואח"כ קונה מן השוק מע"ה דהוי רק דמאי ומפריש מדרבנן על דרבנן. או למ"ד יש קנין לעובד כוכבים קונה מעובד כוכבים. הר"ש:
+[אות יד] **בהרע"ב סד"ה אם יש לו. מחמשת רבעים.** או שיש לו עיסה אחרת שמחוייבת בחלה מפריש ע"ז ולא הוי כמפריש מן החיוב על הפטור שאין השאור בטל בעיסה דטעם כעיקר דאוריית'. הר"ש. ובמשנה שאח"ז בזיתי מסיק מיירי כשהטבל הרוב או דמפריש תחלה מיני' תרומה גדולה ואח"כ קונה מן השוק מע"ה דהוי רק דמאי ומפריש מדרבנן על דרבנן. או למ"ד יש קנין לעובד כוכבים קונה מעובד כוכבים. הר"ש:
 
 
 
@@ -54046,7 +54046,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/3:10:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/3:10:1)
 
 
-[אות טו] **במשנה ואם לאו פטורה.**אע"ג דדינא דמחמץ שיש בו כדי לחמץ אע"פ שאינו נ"ט דאסור הוא ג"כ במין בשא"מ. (וכמ"ש בגליון פ"ב מ"ז דערלה) היינו דוקא בעיסה של ה' מיני דגן שהוא בר חימוץ אבל אורז ודוחן ושאר מיני קטניות דאינן באין לידי חימוץ אלא לידי סרחון אין בו דין מחמץ. פר"ח יו"ד (סי' צ"ח):
+[אות טו] **במשנה ואם לאו פטורה.** אע"ג דדינא דמחמץ שיש בו כדי לחמץ אע"פ שאינו נ"ט דאסור הוא ג"כ במין בשא"מ. (וכמ"ש בגליון פ"ב מ"ז דערלה) היינו דוקא בעיסה של ה' מיני דגן שהוא בר חימוץ אבל אורז ודוחן ושאר מיני קטניות דאינן באין לידי חימוץ אלא לידי סרחון אין בו דין מחמץ. פר"ח יו"ד (סי' צ"ח):
 
 
 
@@ -54060,7 +54060,7 @@ Version (He): Vilna, 1908-1909 (Segments: 16, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/4:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Challah/r/4:8:1)
 
 
-[אות טז] **בהר"ב ד"ה וטבול יום. ואוכלה הכהן בקרויו.**ודעת תוספות (ברפ"ח דחולין ובבכורות) דטבול יום אוכלה קאי על חלת הכהן אבל של אור אסור אף לכהן טהור כיון דמקרבא לא"י מחזי כחלת ארץ טמא. והך סוגיא דבכורות דמבואר דאי איכא כהן קטן אינו מפריש אלא חלה אחת ואי ליכא כהן קטן מפריש ב' א' של אור והב' לכהן גדול היינו בבבל דמרחקא מא"י. אבל במקומות הסמוכים לעולם היו מפרישים ב' חלות ושל אור אסורה אף לכהן טהור והשנית נאכלת לכהן שאין עליו טומא' היוצאת מגופו:
+[אות טז] **בהר"ב ד"ה וטבול יום. ואוכלה הכהן בקרויו.** ודעת תוספות (ברפ"ח דחולין ובבכורות) דטבול יום אוכלה קאי על חלת הכהן אבל של אור אסור אף לכהן טהור כיון דמקרבא לא"י מחזי כחלת ארץ טמא. והך סוגיא דבכורות דמבואר דאי איכא כהן קטן אינו מפריש אלא חלה אחת ואי ליכא כהן קטן מפריש ב' א' של אור והב' לכהן גדול היינו בבבל דמרחקא מא"י. אבל במקומות הסמוכים לעולם היו מפרישים ב' חלות ושל אור אסורה אף לכהן טהור והשנית נאכלת לכהן שאין עליו טומא' היוצאת מגופו:
 
 
 
@@ -54095,7 +54095,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/1:1:1)
 
 
-[אות א] **במשנה פטור מן הערלה.**ואם אח"כ חישב עליו לאכילה חייב בערלה וברבעי ומונה לו משעת נטיעה. ואם לא חישב עליו לאכילה עד סוף שנה ג' אינו חייב ברבעי דאין דין רבעי בלא ערלה ואם נטעו למאכל ואח"כ חשב עליו לאחד מאלו חייב. ש"ע (סי' רצ"ד) והוא מהירוש':
+[אות א] **במשנה פטור מן הערלה.** ואם אח"כ חישב עליו לאכילה חייב בערלה וברבעי ומונה לו משעת נטיעה. ואם לא חישב עליו לאכילה עד סוף שנה ג' אינו חייב ברבעי דאין דין רבעי בלא ערלה ואם נטעו למאכל ואח"כ חשב עליו לאחד מאלו חייב. ש"ע (סי' רצ"ד) והוא מהירוש':
 
 
 
@@ -54106,7 +54106,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/1:2:1)
 
 
-[אות ב] **במשנה נטעו .**להך לישנא דפ"ק דחולין (דף י"ז ע"א) דהא דדרשי' ובתים מלאים כל טוב דבז' שכבשו אפילו כתלי דחזירי הותר להם הוא דוקא משלל של כותים אבל דידהו לא אשתרי. א"ש הך דהכא. ולאידך לישנא דהתם דהכל אשתרי צ"ל הא דקתני הכא חייב היינו לענין אם הצניעו הפירות עד אחר ז' שכבשו אסורים משום ערלה. טורי אבן בחי' לר"ה (דף יב.):
+[אות ב] **במשנה נטעו .** להך לישנא דפ"ק דחולין (דף י"ז ע"א) דהא דדרשי' ובתים מלאים כל טוב דבז' שכבשו אפילו כתלי דחזירי הותר להם הוא דוקא משלל של כותים אבל דידהו לא אשתרי. א"ש הך דהכא. ולאידך לישנא דהתם דהכל אשתרי צ"ל הא דקתני הכא חייב היינו לענין אם הצניעו הפירות עד אחר ז' שכבשו אסורים משום ערלה. טורי אבן בחי' לר"ה (דף יב.):
 
 
 
@@ -54117,7 +54117,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/1:3:1)
 
 
-[אות ג] **במשנה אם יכול לחיות פטור.**עי' בתשובת רשב"א ח"ג (סי' רכ"ה):
+[אות ג] **במשנה אם יכול לחיות פטור.** עי' בתשובת רשב"א ח"ג (סי' רכ"ה):
 
 
 
@@ -54128,7 +54128,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/1:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/1:5:1)
 
 
-[אות ד] **במשנה אם הוסיף במאתים אסור.**ולהיפך ילדה ובה פירות שסיבך בזקינה אף שהוסיף וגדל בהיתר:
+[אות ד] **במשנה אם הוסיף במאתים אסור.** ולהיפך ילדה ובה פירות שסיבך בזקינה אף שהוסיף וגדל בהיתר:
 
 
 
@@ -54139,7 +54139,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/1:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/1:6:1)
 
 
-[אות ה] **במשנה הרי זה לא ילקוט.**וכן בפ"ט (מ"ה) דתרומות:
+[אות ה] **במשנה הרי זה לא ילקוט.** וכן בפ"ט (מ"ה) דתרומות:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Orlah 1:6:2
@@ -54147,7 +54147,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/1:6:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/1:6:2)
 
 
-[אות ו] **ר' יוסי אומר אף יתכוין.**בגיטין (דף נ"ד) בגירסא שלפנינו רי"א אף המתכוין וכו' משמע דר"י מיקל רק אם ביטל במתכוין דבטל אבל לא לבטל לכתחלה וכן נראה מלשון רש"י שם עיי"ש. אח"כ מצאתי בפר"ח (בס' מ"ח) בחי' לגיטין שהקשה על הרמב"ם שפסק דלכתחלה ילקט הא ר"י לא אמר רק אף המתכוין דהיינו דיעבד ע"ש:
+[אות ו] **ר' יוסי אומר אף יתכוין.** בגיטין (דף נ"ד) בגירסא שלפנינו רי"א אף המתכוין וכו' משמע דר"י מיקל רק אם ביטל במתכוין דבטל אבל לא לבטל לכתחלה וכן נראה מלשון רש"י שם עיי"ש. אח"כ מצאתי בפר"ח (בס' מ"ח) בחי' לגיטין שהקשה על הרמב"ם שפסק דלכתחלה ילקט הא ר"י לא אמר רק אף המתכוין דהיינו דיעבד ע"ש:
 
 
 
@@ -54158,7 +54158,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/1:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/1:9:1)
 
 
-[אות ז] **בהר"ב ד"ה בכפניות. רבי יוסי לטעמיה.**הוא תמוה הא בסוגיא דרפ"ו דברכות מבואר להדיא דבשאר אילנות לא פליגי רבנן עליה ומוכחי לה התם ממתני' (דספ"ד) דשביעית ע"ש:
+[אות ז] **בהר"ב ד"ה בכפניות. רבי יוסי לטעמיה.** הוא תמוה הא בסוגיא דרפ"ו דברכות מבואר להדיא דבשאר אילנות לא פליגי רבנן עליה ומוכחי לה התם ממתני' (דספ"ד) דשביעית ע"ש:
 
 
 
@@ -54172,7 +54172,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/2:1:1)
 
 
-[אות ח] **במשנה וצריך להרים.**מכאן ראיה לדעת הסוברים דתרומת מעשר של דמאי נותנה לכהן בחנם ודלא כדעת הטור ביו"ד (סי' של"א) דמוכרה לכהן דא"כ למה צריך להרים הא האיסור נתבטל וגזל השבט ליכא דהא הדין דמוכרה לכהן כ"כ בשער המלך (רפ"ט מה' מעשר):
+[אות ח] **במשנה וצריך להרים.** מכאן ראיה לדעת הסוברים דתרומת מעשר של דמאי נותנה לכהן בחנם ודלא כדעת הטור ביו"ד (סי' של"א) דמוכרה לכהן דא"כ למה צריך להרים הא האיסור נתבטל וגזל השבט ליכא דהא הדין דמוכרה לכהן כ"כ בשער המלך (רפ"ט מה' מעשר):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Orlah 2:1:2
@@ -54180,7 +54180,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/2:1:2)
 
 
-[אות ט] **בהר"ב ד"ה וצריך להרים. מפני גזל השבט.**ואם רצה אינו מרים ונותן דמיו לכהן. כ"כ רש"י בכורות (דף כ"ב ע"ב) ובתוס' שם ובהר"ש (פרק ה' מ"ב) דתרומות חלקו על רש"י ז"ל הובא בתוי"ט שם:
+[אות ט] **בהר"ב ד"ה וצריך להרים. מפני גזל השבט.** ואם רצה אינו מרים ונותן דמיו לכהן. כ"כ רש"י בכורות (דף כ"ב ע"ב) ובתוס' שם ובהר"ש (פרק ה' מ"ב) דתרומות חלקו על רש"י ז"ל הובא בתוי"ט שם:
 
 
 
@@ -54191,7 +54191,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/2:2:1)
 
 
-[אות י] **בתוי"ט ד"ה סאה תרומה. ותמיהני וכו'.**לענ"ד דברי הר"ש ברורים דהרי הכא אילו נפלו התרומה והערלה בב"א היו מצטרפין לאסור כיון דהם מין אחד אלא בנפלו זא"ז כיון דהראשונה נתבטלה מעלה את השניה וא"כ היכא דלא היה בתחלה שיעור ביטול רק ע"י נפילת הערלה פשיטא דהוי כנפלו בב"א מש"ה פירש הר"ש דמותר רק לכהנים. ומה דקתני אח"כ והערלה מעלה את התרומה מיירי באמת ע"כ בגוונא אחרינא דבתחילה היה שיעור לבטל הערלה ונפל אח"כ תרומה הרבה דליכא מאה כנגדו אלא בצירוף הערלה. והוא ברור בעזה"י. גם דעת הרמב"ם (פרק ט"ז הי"ז מהל' מ"א) כהר"ש אח"כ מצאתי בעזה"י שכונתי בזה לדעת הפרי חדש יו"ד (סי' צ"ט ס"ק כ"א):
+[אות י] **בתוי"ט ד"ה סאה תרומה. ותמיהני וכו'.** לענ"ד דברי הר"ש ברורים דהרי הכא אילו נפלו התרומה והערלה בב"א היו מצטרפין לאסור כיון דהם מין אחד אלא בנפלו זא"ז כיון דהראשונה נתבטלה מעלה את השניה וא"כ היכא דלא היה בתחלה שיעור ביטול רק ע"י נפילת הערלה פשיטא דהוי כנפלו בב"א מש"ה פירש הר"ש דמותר רק לכהנים. ומה דקתני אח"כ והערלה מעלה את התרומה מיירי באמת ע"כ בגוונא אחרינא דבתחילה היה שיעור לבטל הערלה ונפל אח"כ תרומה הרבה דליכא מאה כנגדו אלא בצירוף הערלה. והוא ברור בעזה"י. גם דעת הרמב"ם (פרק ט"ז הי"ז מהל' מ"א) כהר"ש אח"כ מצאתי בעזה"י שכונתי בזה לדעת הפרי חדש יו"ד (סי' צ"ט ס"ק כ"א):
 
 
 
@@ -54202,7 +54202,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/2:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/2:3:1)
 
 
-[אות יא] **בתו"ח ד"ה הר"ב ד"ה והערלה .**וקשה דהא יש לו וכו'. עי' בשער המלך (פט"ו ה"ה) מה' מאכלו' אסורות (דף קמ"ה ע"א):
+[אות יא] **בתו"ח ד"ה הר"ב ד"ה והערלה .** וקשה דהא יש לו וכו'. עי' בשער המלך (פט"ו ה"ה) מה' מאכלו' אסורות (דף קמ"ה ע"א):
 
 
 
@@ -54213,7 +54213,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/2:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/2:6:1)
 
 
-[אות יב] **במשנה שנפל תוך עיסת חטים.**אף דשאור בעיסה חלוק בשמא ובטעמא מ"מ כיון דהעיסה ראויה להמתין ותעשה שאור מש"ה מעכשיו הו"ל מב"מ. ר"ן בשם הרמב"ן. ויש לעיין ממה דאמרינן בסוגיא דע"ז (דף ס"ו ע"ב) חמרא לגו חלא רבא אמר בנ"ט דריחיה חלא וטעמיה חמרא חמרא הא מ"מ סוף לירד למטה ולהפך היין בטעם לחלא:
+[אות יב] **במשנה שנפל תוך עיסת חטים.** אף דשאור בעיסה חלוק בשמא ובטעמא מ"מ כיון דהעיסה ראויה להמתין ותעשה שאור מש"ה מעכשיו הו"ל מב"מ. ר"ן בשם הרמב"ן. ויש לעיין ממה דאמרינן בסוגיא דע"ז (דף ס"ו ע"ב) חמרא לגו חלא רבא אמר בנ"ט דריחיה חלא וטעמיה חמרא חמרא הא מ"מ סוף לירד למטה ולהפך היין בטעם לחלא:
 
 
 
@@ -54224,7 +54224,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/2:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/2:7:1)
 
 
-[אות יג] **תוי"ט ד"ה כגון. דכל מין בשא"מ.**משמע דס"ל דמחמץ ליכא אלא במין במינו והפר"ח יו"ד (סימן צ"ח) הארי' להוכיח דמחמץ איכא גם במבשא"מ וכמ"ש הרע"ב (מ"ד) דמחמץ בתפוח שרסקו לתוך עיסה עי"ש:
+[אות יג] **תוי"ט ד"ה כגון. דכל מין בשא"מ.** משמע דס"ל דמחמץ ליכא אלא במין במינו והפר"ח יו"ד (סימן צ"ח) הארי' להוכיח דמחמץ איכא גם במבשא"מ וכמ"ש הרע"ב (מ"ד) דמחמץ בתפוח שרסקו לתוך עיסה עי"ש:
 
 
 
@@ -54235,7 +54235,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/2:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/2:9:1)
 
 
-[אות יד] **בהר"ב ד"ה ור"ש מתיר. ברישא לא פליג.**תמוה לי על הר"ב ותוי"ט דשתיק ליה ולא השיגו. הא להדיא מבואר בפרק בתרא דע"ז (דף ס"ח) דלר"ש אפילו נפלו בבת אחת מותר. דמה שממהרת להחמיץ זהו נעשה בצירוף השאור של חולין וס"ל לר"ש כיון דאיסור ואיסור אין מצטרפין כדאיתא בריש פירקין איסור והיתר מבעיא ואחר שעה שפעולת החימוץ מכל א' לבדו אז הוי נ"ט לפגם עיי"ש. וצ"ע:
+[אות יד] **בהר"ב ד"ה ור"ש מתיר. ברישא לא פליג.** תמוה לי על הר"ב ותוי"ט דשתיק ליה ולא השיגו. הא להדיא מבואר בפרק בתרא דע"ז (דף ס"ח) דלר"ש אפילו נפלו בבת אחת מותר. דמה שממהרת להחמיץ זהו נעשה בצירוף השאור של חולין וס"ל לר"ש כיון דאיסור ואיסור אין מצטרפין כדאיתא בריש פירקין איסור והיתר מבעיא ואחר שעה שפעולת החימוץ מכל א' לבדו אז הוי נ"ט לפגם עיי"ש. וצ"ע:
 
 
 
@@ -54249,7 +54249,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/3:1:1)
 
 
-[אות טו] **במשנה ידלק.**אע"ג דתנן (במ"ג (פט"ו) [פי"א] דתרומו') אין סופגין על הערלה אלא על היוצא מזיתים וענבים בלבד דשאר מי פירות הוי זיעה בעלמא וממילא דמותר לצבוע בהם ומכ"ש במים דישורו בהם הקליפין צ"ל הך דהכא באמת רק מדרבנן אסור. והא דדרשי' מקרא דלא יצבע היינו דקרא אתיא שלא יצבע בזיתים וענבים וביוצא מהם או בממשות עפרורית של הקליפין. או דדוקא פרי דערלה גמרינן פרי פרי מבכורים וממעט משקה דידהו אבל שומר לפרי דאתרבי מאת פריו את הטפל לפריו לא אמעיט משקה דידהו דליכא למעוטי מפרי דבכורים דבכורים ליתנהו בשומר לפרי כלל. תוס' בב"ק (דף ק"א ע"א):
+[אות טו] **במשנה ידלק.** אע"ג דתנן (במ"ג (פט"ו) [פי"א] דתרומו') אין סופגין על הערלה אלא על היוצא מזיתים וענבים בלבד דשאר מי פירות הוי זיעה בעלמא וממילא דמותר לצבוע בהם ומכ"ש במים דישורו בהם הקליפין צ"ל הך דהכא באמת רק מדרבנן אסור. והא דדרשי' מקרא דלא יצבע היינו דקרא אתיא שלא יצבע בזיתים וענבים וביוצא מהם או בממשות עפרורית של הקליפין. או דדוקא פרי דערלה גמרינן פרי פרי מבכורים וממעט משקה דידהו אבל שומר לפרי דאתרבי מאת פריו את הטפל לפריו לא אמעיט משקה דידהו דליכא למעוטי מפרי דבכורים דבכורים ליתנהו בשומר לפרי כלל. תוס' בב"ק (דף ק"א ע"א):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Orlah 3:1:2
@@ -54257,7 +54257,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/3:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/3:1:2)
 
 
-[אות טז] **שם בתי"ט ד"ה ידלק. דחזותא לאו מילתא היא.**ועי' (פ"ג מ"ב) דאהלות ובתוי"ט שם ד"ה אם מתכבסת וכו':
+[אות טז] **שם בתי"ט ד"ה ידלק. דחזותא לאו מילתא היא.** ועי' (פ"ג מ"ב) דאהלות ובתוי"ט שם ד"ה אם מתכבסת וכו':
 
 
 
@@ -54268,7 +54268,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/3:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/3:2:1)
 
 
-[אות יז] **במשנה ידלק הבגד.**הא דלא קתני גם הכא נתערבו באחרים כולם ידלקו. עי' ברשב"א (בתהה"א דף קט"ו) ובתוס' זבחים (דף ע"ב ע"א ד"ה נתערבו) ובהר"ש כאן משנה ו:
+[אות יז] **במשנה ידלק הבגד.** הא דלא קתני גם הכא נתערבו באחרים כולם ידלקו. עי' ברשב"א (בתהה"א דף קט"ו) ובתוס' זבחים (דף ע"ב ע"א ד"ה נתערבו) ובהר"ש כאן משנה ו:
 
 
 
@@ -54279,7 +54279,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/3:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/3:6:1)
 
 
-[אות יח] **בתוי"ט ד"ה ידלקו. והשתא מעיקרא לאו קושיא וכו' יש להם דין יי"נ ממש.**לענ"ד הא דהתם רק בסתם יינם שרי זהו יין ביין. אבל חביות בחביות אפילו ביין נסך דאורייתא שרי למכור חוץ מדמי האיסור. והרי כולהו הנך דהכא דהוי יבש ביבש דמי לחביות בחביות ונכון:
+[אות יח] **בתוי"ט ד"ה ידלקו. והשתא מעיקרא לאו קושיא וכו' יש להם דין יי"נ ממש.** לענ"ד הא דהתם רק בסתם יינם שרי זהו יין ביין. אבל חביות בחביות אפילו ביין נסך דאורייתא שרי למכור חוץ מדמי האיסור. והרי כולהו הנך דהכא דהוי יבש ביבש דמי לחביות בחביות ונכון:
 
 
 
@@ -54290,7 +54290,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/3:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Orlah/r/3:9:1)
 
 
-[אות יט] **במשנה יורד ולוקח.**והא דאמר רנב"י בע"ז (דף לה ע"ב) דאסרו גבינות העובדי כוכבים מפני שמעמידין אותם בשרף ערלה אף דספק ערלה בחו"ל מותר כיון דאסור בארץ ואסרו גבינתם מחמת כן בארץ לא חלקו בגזירתם ואסרו אף בחו"ל ריטב"א קידושין (דף לח ע"ב ד"ה תנן התם) נ"ל ביאור הדברים דגבינה דאין טעמו ידוע ומש"ה כשיאכלו גבינה בחו"ל יאכלו גם בא"י דלא ידעו דיש בו חשש ערלה מש"ה חמיר גבינה מפירות עצמן שהן ספק ערלה והנה מדכתבו התוס' בקידושין ובע"ז (דף לה ע"ב) דמההיא דרנב"י הנ"ל מוכח דערלה נוהג בשל עובד כוכבים ע"כ דלא ס"ל כהריטב"א דהא ליכא ראיה די"ל דס"ל לרנב"י כמ"ד אין קנין לעובד כוכבים בא"י ואסרו גבינתם בארץ ולא חילקו בגזירתם וא"כ לתוס' ישאר קושיית הריטב"א הנ"ל. אמנם אחר כך ראיתי שהריטב"א בקידושין (דף לו ע"ב) הביא ג"כ ראיה זו דתוס' דערלה נוהג בשל עובד כוכבים והא לדברי הריטב"א הנ"ל אין ראיה די"ל דלא חלקו בגזירתם. ואפשר דדחיקא ליה להריטב"א בזה דא"כ יקשה לרנב"י להנך תנאי דס"ל דיש קנין לעובד כוכבים בא"י אמאי אסרו גבינות עובדי כוכבים דמשמע דדינא דגבינות עובדי כוכבים לכ"ע הוא. ומה דאמרי' שם בע"ז כמאן כי האי תנא דתני וכו' אפילו תימא ר' יהושע י"ל דבאמת הוא בדרך קושיא כמאן כי האי תנא וא"כ לר"י אמאי אסרו גבינות עובדי כוכבים:
+[אות יט] **במשנה יורד ולוקח.** והא דאמר רנב"י בע"ז (דף לה ע"ב) דאסרו גבינות העובדי כוכבים מפני שמעמידין אותם בשרף ערלה אף דספק ערלה בחו"ל מותר כיון דאסור בארץ ואסרו גבינתם מחמת כן בארץ לא חלקו בגזירתם ואסרו אף בחו"ל ריטב"א קידושין (דף לח ע"ב ד"ה תנן התם) נ"ל ביאור הדברים דגבינה דאין טעמו ידוע ומש"ה כשיאכלו גבינה בחו"ל יאכלו גם בא"י דלא ידעו דיש בו חשש ערלה מש"ה חמיר גבינה מפירות עצמן שהן ספק ערלה והנה מדכתבו התוס' בקידושין ובע"ז (דף לה ע"ב) דמההיא דרנב"י הנ"ל מוכח דערלה נוהג בשל עובד כוכבים ע"כ דלא ס"ל כהריטב"א דהא ליכא ראיה די"ל דס"ל לרנב"י כמ"ד אין קנין לעובד כוכבים בא"י ואסרו גבינתם בארץ ולא חילקו בגזירתם וא"כ לתוס' ישאר קושיית הריטב"א הנ"ל. אמנם אחר כך ראיתי שהריטב"א בקידושין (דף לו ע"ב) הביא ג"כ ראיה זו דתוס' דערלה נוהג בשל עובד כוכבים והא לדברי הריטב"א הנ"ל אין ראיה די"ל דלא חלקו בגזירתם. ואפשר דדחיקא ליה להריטב"א בזה דא"כ יקשה לרנב"י להנך תנאי דס"ל דיש קנין לעובד כוכבים בא"י אמאי אסרו גבינות עובדי כוכבים דמשמע דדינא דגבינות עובדי כוכבים לכ"ע הוא. ומה דאמרי' שם בע"ז כמאן כי האי תנא דתני וכו' אפילו תימא ר' יהושע י"ל דבאמת הוא בדרך קושיא כמאן כי האי תנא וא"כ לר"י אמאי אסרו גבינות עובדי כוכבים:
 
 
 
@@ -54325,7 +54325,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/1:2:1)
 
 
-[אות א] **במשנה האריסין.**עיין מתני' דסוף פרקין:
+[אות א] **במשנה האריסין.** עיין מתני' דסוף פרקין:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Bikkurim 1:2:2
@@ -54333,7 +54333,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/1:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/1:2:2)
 
 
-[אות ב] שם **והסקריקין.**עי' גיטין (פ"ה מ"ו):
+[אות ב] שם **והסקריקין.** עי' גיטין (פ"ה מ"ו):
 
 
 
@@ -54344,7 +54344,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/1:3:1)
 
 
-[אות ג] **בהר"ב ד"ה אלא. חטה ושעורה.**בס' פני יהושע פסחים (דל"ז) העלה דדוקא חטה ושעורה אבל אינך כוסמין ושבולת שועל ושיפון לא:
+[אות ג] **בהר"ב ד"ה אלא. חטה ושעורה.** בס' פני יהושע פסחים (דל"ז) העלה דדוקא חטה ושעורה אבל אינך כוסמין ושבולת שועל ושיפון לא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Bikkurim 1:3:2
@@ -54352,7 +54352,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/1:3:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/1:3:2)
 
 
-[אות ד] **בא"ד דבש תמרים.**יכול דבש ממש. רבי תנחומא בשם רבי יצחק ב"ר לעזר כתיב וכפרוץ הדבר הרבו בני ישראל ראשית דגן תירוש ויצהר ודבש (דה"י ב לא) ודבש חייב במעשרות אלא אלו התמרים שהן חייבים במעשרות. ירושלמי:
+[אות ד] **בא"ד דבש תמרים.** יכול דבש ממש. רבי תנחומא בשם רבי יצחק ב"ר לעזר כתיב וכפרוץ הדבר הרבו בני ישראל ראשית דגן תירוש ויצהר ודבש (דה"י ב לא) ודבש חייב במעשרות אלא אלו התמרים שהן חייבים במעשרות. ירושלמי:
 
 
 
@@ -54363,7 +54363,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/1:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/1:5:1)
 
 
-[אות ה] **במשנה והשליח.**דעת הרשב"ם פ"ה דב"ב (דף פא ב) דדוקא השליח אינו קורא אבל הבעלים קורים. ותוס' שם חלקו עליו:
+[אות ה] **במשנה והשליח.** דעת הרשב"ם פ"ה דב"ב (דף פא ב) דדוקא השליח אינו קורא אבל הבעלים קורים. ותוס' שם חלקו עליו:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Bikkurim 1:5:2
@@ -54371,7 +54371,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/1:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/1:5:2)
 
 
-[אות ו] שם **מביאין ולא קורין.**והא דלא הוי מ"ע שהז"ג דהא זמן הבאת בכורים הוא מן החג ועד חנוכה דדוקא מצוה שאינו נוהג בכל זמן מצד עצמו זהו מקרי זמן גרמא אבל הא דמן חנוכה ואילך אינו מביא. אינו מצד עצמו של הימים שגורם שאינם בני הבאה אלא דבר אחד גורם להם שאין מצויין ע"פ השדה עוד ואילו היו מצויין עוד ע"פ השדה היו הימים ימי הבאה. וכן הא דאחר החג אינו זמן קריאה אינו מצד עצמן של הימים אלא ד"א גורם להן דאין קריאה אלא בזמן שמחה שזהו בזמן קצירה ולקיטה שאדם שמח בהם ואילו היה גם אחר החג זמן קצירה ולקיטה היה באמת ראוי לקריאה. הלכך לאו מ"ע שהז"ג נינהו מש"ה נשים מביאות וגם מקריאה לא מפטרי רק ממקרא דא"י לומר אשר נתת לי. טורי אבן (במגילה דף כ ע"ב ד"ה ולוידוי מעשר):
+[אות ו] שם **מביאין ולא קורין.** והא דלא הוי מ"ע שהז"ג דהא זמן הבאת בכורים הוא מן החג ועד חנוכה דדוקא מצוה שאינו נוהג בכל זמן מצד עצמו זהו מקרי זמן גרמא אבל הא דמן חנוכה ואילך אינו מביא. אינו מצד עצמו של הימים שגורם שאינם בני הבאה אלא דבר אחד גורם להם שאין מצויין ע"פ השדה עוד ואילו היו מצויין עוד ע"פ השדה היו הימים ימי הבאה. וכן הא דאחר החג אינו זמן קריאה אינו מצד עצמן של הימים אלא ד"א גורם להן דאין קריאה אלא בזמן שמחה שזהו בזמן קצירה ולקיטה שאדם שמח בהם ואילו היה גם אחר החג זמן קצירה ולקיטה היה באמת ראוי לקריאה. הלכך לאו מ"ע שהז"ג נינהו מש"ה נשים מביאות וגם מקריאה לא מפטרי רק ממקרא דא"י לומר אשר נתת לי. טורי אבן (במגילה דף כ ע"ב ד"ה ולוידוי מעשר):
 
 
 
@@ -54382,7 +54382,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/1:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/1:6:1)
 
 
-[אות ז] **בתו"ח ד"ה הקונה. ודלמא בכורים הן ובעי קריי' וכו'.**אף דקריאה אינו מעכב מ"מ בעי' ראוי לקרות דכל הראוי לבילה (וכו') והכא כיון דמספק אינו יכול לקרות מש"ה חיישי' שמא חייב בבכורים וטעון קריאה. וכיון דלדידן מספקא לן וא"י לקרות מספק מקרי אינו ראוי לבילה עי' מנחות פי"ב מ"ד:
+[אות ז] **בתו"ח ד"ה הקונה. ודלמא בכורים הן ובעי קריי' וכו'.** אף דקריאה אינו מעכב מ"מ בעי' ראוי לקרות דכל הראוי לבילה (וכו') והכא כיון דמספק אינו יכול לקרות מש"ה חיישי' שמא חייב בבכורים וטעון קריאה. וכיון דלדידן מספקא לן וא"י לקרות מספק מקרי אינו ראוי לבילה עי' מנחות פי"ב מ"ד:
 
 
 
@@ -54393,7 +54393,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/1:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/1:9:1)
 
 
-[אות ח] **בהר"ב ד"ה הרי שהביא. לא נצרכה וכו'.**קשה לי הא גם לרבנן איצטריך דהא באדם אחר ממין אחר מביא וקורא והכא באדם אחד אפי' ממין אחר אינו מביא וקורא:
+[אות ח] **בהר"ב ד"ה הרי שהביא. לא נצרכה וכו'.** קשה לי הא גם לרבנן איצטריך דהא באדם אחר ממין אחר מביא וקורא והכא באדם אחד אפי' ממין אחר אינו מביא וקורא:
 
 
 
@@ -54407,7 +54407,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/2:1:1)
 
 
-[אות ט] **במשנה חייבין עליהן מיתה.**והוא שיאכלם הבכורים אחר שיכנסו לחומת ירושלים. רמב"ם ועי' בהר"ש כאן:
+[אות ט] **במשנה חייבין עליהן מיתה.** והוא שיאכלם הבכורים אחר שיכנסו לחומת ירושלים. רמב"ם ועי' בהר"ש כאן:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Bikkurim 2:1:2
@@ -54415,7 +54415,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/2:1:2)
 
 
-[אות י] שם **הרי אלו וכו'.**ותנא ושייר דנוהגים בכל שנות שמיטה ואין להם פדיון משא"כ מ"ש דאינו נוהג בג' ובו' ויש לו פדיון. גמ' (יבמות דע"ד ע"א):
+[אות י] שם **הרי אלו וכו'.** ותנא ושייר דנוהגים בכל שנות שמיטה ואין להם פדיון משא"כ מ"ש דאינו נוהג בג' ובו' ויש לו פדיון. גמ' (יבמות דע"ד ע"א):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Bikkurim 2:1:3
@@ -54423,7 +54423,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/2:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/2:1:3)
 
 
-[אות יא] **בהרע"ב ד"ה משא"כ. והנוגע בו.**אבל לאכילה אף חולין בעי נטילה כדאיתא (פ"ב מ"ה) דחגיגה ובגמ' שם איכא עוד שינויא דאידי ואידי לאכילה הא בנהמא הא בפרי והובא בתי"ט שם:
+[אות יא] **בהרע"ב ד"ה משא"כ. והנוגע בו.** אבל לאכילה אף חולין בעי נטילה כדאיתא (פ"ב מ"ה) דחגיגה ובגמ' שם איכא עוד שינויא דאידי ואידי לאכילה הא בנהמא הא בפרי והובא בתי"ט שם:
 
 
 
@@ -54434,7 +54434,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/2:2:1)
 
 
-[אות יב] **בהר"ב ד"ה ואסורין לאונן. ובבכורים נאמר.**וכן כתב הרמב"ם בפי' ובחבורו (פ"ג מהל' בכורים) והכ"מ כתב עלה בפ' כ"ש (דף ל"ו ע"ב) אבל באמת תמוה לי דשם בפסחים אית' טעמא דרבנן דכתיב ל"ת לאכול בשעריך וכו' ותרומת ידך אלו בכורים ואתקש בכורים למעשר. וכן הוא בפ"ח דיבמות (דף ע"ג ע"ב) והכי אמרי' התם ג"כ לענין דבכורים חייב בביעור משום דאתקש למעשר. והטעם שכתב הרמב"ם והר"ב איתא בפסחים שם דרך קושיא על ר"ש נהי דלית ליה הקישא שמחה מיהא כתיבא ביה ומשני ההיא לזמן שמחה הוא דאתי וא"כ למסקנא גם רבנן ס"ל דלזמן שמחה הוא דאתא אלא דטעמייהו דאתקש בכורים למעשר. ונ"מ לדינא דלטעמייהו דהרמב"ם והר"ב אם אכל אונן בכורים א"ח במלקות וכדאיתא להדיא בהרמב"ם שם ומטעם דהוה רק לאו הבא מכלל עשה אבל לטעם דאתקש חייב מלקות כמו במעשר ובפרט לענין חיוב ביעור דנקטו הרמב"ם בפי' והר"ב מדכתיב הקדש. דזה הטעם לא נזכר בסוגיין רק בירושלמי ואמאי שבקו לסוגיא דידן דיבמות הנ"ל דמפורש דמקשי' בכורים למעשר וצלע"ג: והא דלא ילפינן ג"כ בהקישא מעשר מבכורים לחייב מיתה בטומאת הגוף דדרשינן ומתו בו פרט למעשר ולענין ביטול באחד ומאה ל"ש למילף דבתרומה ג"כ בטילה ברוב מדאוריי' ורק מדרבנן בעינן אחד ומאה ולענין הערב שמש ילפי' לה ביבמות מקרא דמ"ש לא בעי הערב שמש הר"ש כאן ותוס' ביבמות ובתוס' שם הניחו בקושיא אמאי לא ילפינן בכורים ממ"ש דלא להוו נכסי כהן עי"ש:
+[אות יב] **בהר"ב ד"ה ואסורין לאונן. ובבכורים נאמר.** וכן כתב הרמב"ם בפי' ובחבורו (פ"ג מהל' בכורים) והכ"מ כתב עלה בפ' כ"ש (דף ל"ו ע"ב) אבל באמת תמוה לי דשם בפסחים אית' טעמא דרבנן דכתיב ל"ת לאכול בשעריך וכו' ותרומת ידך אלו בכורים ואתקש בכורים למעשר. וכן הוא בפ"ח דיבמות (דף ע"ג ע"ב) והכי אמרי' התם ג"כ לענין דבכורים חייב בביעור משום דאתקש למעשר. והטעם שכתב הרמב"ם והר"ב איתא בפסחים שם דרך קושיא על ר"ש נהי דלית ליה הקישא שמחה מיהא כתיבא ביה ומשני ההיא לזמן שמחה הוא דאתי וא"כ למסקנא גם רבנן ס"ל דלזמן שמחה הוא דאתא אלא דטעמייהו דאתקש בכורים למעשר. ונ"מ לדינא דלטעמייהו דהרמב"ם והר"ב אם אכל אונן בכורים א"ח במלקות וכדאיתא להדיא בהרמב"ם שם ומטעם דהוה רק לאו הבא מכלל עשה אבל לטעם דאתקש חייב מלקות כמו במעשר ובפרט לענין חיוב ביעור דנקטו הרמב"ם בפי' והר"ב מדכתיב הקדש. דזה הטעם לא נזכר בסוגיין רק בירושלמי ואמאי שבקו לסוגיא דידן דיבמות הנ"ל דמפורש דמקשי' בכורים למעשר וצלע"ג: והא דלא ילפינן ג"כ בהקישא מעשר מבכורים לחייב מיתה בטומאת הגוף דדרשינן ומתו בו פרט למעשר ולענין ביטול באחד ומאה ל"ש למילף דבתרומה ג"כ בטילה ברוב מדאוריי' ורק מדרבנן בעינן אחד ומאה ולענין הערב שמש ילפי' לה ביבמות מקרא דמ"ש לא בעי הערב שמש הר"ש כאן ותוס' ביבמות ובתוס' שם הניחו בקושיא אמאי לא ילפינן בכורים ממ"ש דלא להוו נכסי כהן עי"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Bikkurim 2:2:2
@@ -54442,7 +54442,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/2:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/2:2:2)
 
 
-[אות יג] **תוי"ט ד"ה ואסורים בכ"ש. וצ"ל במינן.**ועיין בפרי חדש (סימן ק"ב ס"ק ח'):
+[אות יג] **תוי"ט ד"ה ואסורים בכ"ש. וצ"ל במינן.** ועיין בפרי חדש (סימן ק"ב ס"ק ח'):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Bikkurim 2:2:3
@@ -54450,7 +54450,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/2:2:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/2:2:3)
 
 
-[אות יד] **במשנה הרי אלו במעשר.**ותנא ושייר דאסורים לבער בטומאה דבמ"ש כתיב ולא בערתי ממנו בטמא (ובכורים הא אתקש למ"ש לת"ק דר"ש) משא"כ בתרומה וכן האוכלן בטומאת עצמן לוקה משא"כ האוכל תרומה בטומאת עצמן עובר רק בעשה. גמרא יבמות (דף ע"ד ע"א):
+[אות יד] **במשנה הרי אלו במעשר.** ותנא ושייר דאסורים לבער בטומאה דבמ"ש כתיב ולא בערתי ממנו בטמא (ובכורים הא אתקש למ"ש לת"ק דר"ש) משא"כ בתרומה וכן האוכלן בטומאת עצמן לוקה משא"כ האוכל תרומה בטומאת עצמן עובר רק בעשה. גמרא יבמות (דף ע"ד ע"א):
 
 
 
@@ -54461,7 +54461,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/2:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/2:5:1)
 
 
-[אות טו] **במשנה ושלא מן המוקף.**אע"ג דעיקר מוקף כתיב בתרומת מעשר והרמותם ממנו מן הסמוך לו. אמרי' בירוש' (פ"ב דתרומות) התורה למידה ומלמדת. ותרומת מעשר מלמדת ואינה למידה דכתיב מכל מעשרותיכם אפילו א' ביהודה וא' בגליל. תוס' (גיטין דף ל' ע"ב). וכ"כ הרא"ש כאן:
+[אות טו] **במשנה ושלא מן המוקף.** אע"ג דעיקר מוקף כתיב בתרומת מעשר והרמותם ממנו מן הסמוך לו. אמרי' בירוש' (פ"ב דתרומות) התורה למידה ומלמדת. ותרומת מעשר מלמדת ואינה למידה דכתיב מכל מעשרותיכם אפילו א' ביהודה וא' בגליל. תוס' (גיטין דף ל' ע"ב). וכ"כ הרא"ש כאן:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Bikkurim 2:5:2
@@ -54469,7 +54469,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/2:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/2:5:2)
 
 
-[אות טז] **תו"ח ד"ה תי"ט ד"ה ושלא מן המוקף. דהוא מדרבנן.**ומתני' דהכא מיירי בדאורייתא. והא דקתני ויש לה שיעור כתרומה אף דמדאורייתא אין שיעור לתרומה גדולה מ"מ הא יש לו שיעור למעלה דא"י לעשות כל גרנו תרומה דבעי' שיריה ניכרים. תוס' שם והרא"ש כאן:
+[אות טז] **תו"ח ד"ה תי"ט ד"ה ושלא מן המוקף. דהוא מדרבנן.** ומתני' דהכא מיירי בדאורייתא. והא דקתני ויש לה שיעור כתרומה אף דמדאורייתא אין שיעור לתרומה גדולה מ"מ הא יש לו שיעור למעלה דא"י לעשות כל גרנו תרומה דבעי' שיריה ניכרים. תוס' שם והרא"ש כאן:
 
 
 
@@ -54483,7 +54483,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/3:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/3:3:1)
 
 
-[אות יז] **הפחות.**מל' הכתוב הפחות והסגנים ירמיה (נ"א כ"ג):
+[אות יז] **הפחות.** מל' הכתוב הפחות והסגנים ירמיה (נ"א כ"ג):
 
 
 
@@ -54494,7 +54494,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/3:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/3:8:1)
 
 
-[אות יח] **תוי"ט ד"ה והסלים. והעשירים לא היו נותנים וכו'.**אין זה לשון הש"ס אלא דרש"י כ"כ שם. ועי' בס' של"ה:
+[אות יח] **תוי"ט ד"ה והסלים. והעשירים לא היו נותנים וכו'.** אין זה לשון הש"ס אלא דרש"י כ"כ שם. ועי' בס' של"ה:
 
 
 
@@ -54505,7 +54505,7 @@ Version (He): Vilna, 1908-1909 (Segments: 19, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/3:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Bikkurim/r/3:9:1)
 
 
-[אות יט] **במשנה מעטרין וכו'.**בר"ן בחי' לחולין (דף קכ ע"ב ד"ה ומינה) דייק ממתני' שאין חיוב בכורים רק בז' מינים מ"מ אם רצה להביא משאר מינים מביא וצ"ע:
+[אות יט] **במשנה מעטרין וכו'.** בר"ן בחי' לחולין (דף קכ ע"ב ד"ה ומינה) דייק ממתני' שאין חיוב בכורים רק בז' מינים מ"מ אם רצה להביא משאר מינים מביא וצ"ע:
 
 
 
@@ -54540,7 +54540,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:1:1)
 
 
-[אות ב] **פשט בעה"ב את ידו וכו' ונתן לתוך ידו של עני.**דוקא כשידו תוך יו"ד אבל למעלה מיו"ד הוי מקום פטור ודינו כדין הזורק בכותל (פי"א מ"ג) הרשב"א בחידושיו והובא בקצרה בהה"מ (פי"ג מהלכות שבת):
+[אות ב] **פשט בעה"ב את ידו וכו' ונתן לתוך ידו של עני.** דוקא כשידו תוך יו"ד אבל למעלה מיו"ד הוי מקום פטור ודינו כדין הזורק בכותל (פי"א מ"ג) הרשב"א בחידושיו והובא בקצרה בהה"מ (פי"ג מהלכות שבת):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:1:2
@@ -54548,7 +54548,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:1:2)
 
 
-[אות א] **בר"ב ד"ה או שנטל מתוכה והוציא. החפץ והניח ברה"ר.**וכ"כ רש"י במתני' ובאמת כפי מה דמסקי' בסוגין דעקירת גופו כעקירת חפץ דמי וה"נ הנחת גופו כהנחת חפץ דמי ואף בלא הניח ברה"ר אלא אחזו בידו ג"כ חייב דכיון שהוציא ידו לחוץ והיא עומד הוי כהנחת חפץ ועל רש"י אין קושיא שכן דרכו לפרש כפי ס"ד דהש"ס כמ"ש התוי"ט (פ"ב מ"ב דפאה). ולפי האיבעיא דעקירת גופו כו'. דלא תקשה דנפשט ממתני' הוצרך לפרש די"ל דמיירי בהניח ברה"ר וכמ"ש התוס' בסוגיין ואף דהתוס' ישנים כתבו דהרשב"א פי' דהנחה פשיטא ליה דהוי הנחה והאיבעיא רק על העקירה. מ"מ י"ל דרש"י ס"ל כתוס' דגם לענין הנחה מיבעי'. ובאמת דברי התוס' ישנים תמוהים לי דאיך חשיב ר' דהוי עקירה ואינה דומה לידו וכו' הא בלא"ה צריך הך חילוק דאינו דומה לידו דהא ידו אפי' הנחה לא הוי. דהא פשט בעה"ב את ידו לחוץ ונטל העני ממנו פטור ול"א דבעה"ב חייב מכח הנחת גופו דהנחת חפץ דמי וצע"ג אבל על הרע"ב קשה כהנ"ל:
+[אות א] **בר"ב ד"ה או שנטל מתוכה והוציא. החפץ והניח ברה"ר.** וכ"כ רש"י במתני' ובאמת כפי מה דמסקי' בסוגין דעקירת גופו כעקירת חפץ דמי וה"נ הנחת גופו כהנחת חפץ דמי ואף בלא הניח ברה"ר אלא אחזו בידו ג"כ חייב דכיון שהוציא ידו לחוץ והיא עומד הוי כהנחת חפץ ועל רש"י אין קושיא שכן דרכו לפרש כפי ס"ד דהש"ס כמ"ש התוי"ט (פ"ב מ"ב דפאה). ולפי האיבעיא דעקירת גופו כו'. דלא תקשה דנפשט ממתני' הוצרך לפרש די"ל דמיירי בהניח ברה"ר וכמ"ש התוס' בסוגיין ואף דהתוס' ישנים כתבו דהרשב"א פי' דהנחה פשיטא ליה דהוי הנחה והאיבעיא רק על העקירה. מ"מ י"ל דרש"י ס"ל כתוס' דגם לענין הנחה מיבעי'. ובאמת דברי התוס' ישנים תמוהים לי דאיך חשיב ר' דהוי עקירה ואינה דומה לידו וכו' הא בלא"ה צריך הך חילוק דאינו דומה לידו דהא ידו אפי' הנחה לא הוי. דהא פשט בעה"ב את ידו לחוץ ונטל העני ממנו פטור ול"א דבעה"ב חייב מכח הנחת גופו דהנחת חפץ דמי וצע"ג אבל על הרע"ב קשה כהנ"ל:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:1:3
@@ -54556,7 +54556,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:1:3)
 
 
-[אות ג] **תוי"ט ד"ה פשט העני. משא"כ במילה ולולב.**אינו מובן הא גבי לולב ג"כ לא ניתן לדחות דהא הנטילה הוי רק טילטול בעלמא והעברה ברה"ר באמת אסור וראיית התוי"ט משתי תינוקות אינו מהדומה דהתם בתינוקות אינו טרוד כלל דהא אין לו למול שום תינוק באותו יום. משא"כ בלולב דטרוד הוא ליטול לולב וה"נ בצדקה דטרוד ליתן צדקה הוי ממש כלולב:
+[אות ג] **תוי"ט ד"ה פשט העני. משא"כ במילה ולולב.** אינו מובן הא גבי לולב ג"כ לא ניתן לדחות דהא הנטילה הוי רק טילטול בעלמא והעברה ברה"ר באמת אסור וראיית התוי"ט משתי תינוקות אינו מהדומה דהתם בתינוקות אינו טרוד כלל דהא אין לו למול שום תינוק באותו יום. משא"כ בלולב דטרוד הוא ליטול לולב וה"נ בצדקה דטרוד ליתן צדקה הוי ממש כלולב:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:1:4
@@ -54564,7 +54564,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:1:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:1:4)
 
 
-[אות ד] **תוי"ט ד"ה ובעה"ב פטור. דבלתא דידיה לא מיירי.**ויש אפילו נ"מ דהא קיי"ל מומר לדבר אחד לא הוי מומר לכה"ת כולה אבל מומר לחלל שבת בפרהסיא הוי מומר לכה"ת כולה ושחיטתו אסורה ודעת הרבה מהאחרונים דאפי' במומר לחלל שבת באיסור דרבנן הוי מומר לכל התורה כולה. וא"כ היכא דהוא פטור אבל אסור מצד שבת אם עושה כן בפרהסיא הוי מומר לכה"ת כולה. ולזה אמרי' דהכא פטור ומותר מצד שבת ולא עבר רק על לפני עור דהוא כמו לאו בעלמא. ואינו בכלל מומר לחלל שבת:
+[אות ד] **תוי"ט ד"ה ובעה"ב פטור. דבלתא דידיה לא מיירי.** ויש אפילו נ"מ דהא קיי"ל מומר לדבר אחד לא הוי מומר לכה"ת כולה אבל מומר לחלל שבת בפרהסיא הוי מומר לכה"ת כולה ושחיטתו אסורה ודעת הרבה מהאחרונים דאפי' במומר לחלל שבת באיסור דרבנן הוי מומר לכל התורה כולה. וא"כ היכא דהוא פטור אבל אסור מצד שבת אם עושה כן בפרהסיא הוי מומר לכה"ת כולה. ולזה אמרי' דהכא פטור ומותר מצד שבת ולא עבר רק על לפני עור דהוא כמו לאו בעלמא. ואינו בכלל מומר לחלל שבת:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:1:5
@@ -54572,7 +54572,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:1:5](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:1:5)
 
 
-[אות ה] **ברע"ב ד"ה שניהם פטורים וכו'. משום דל"ח אלא עקירות.**והכי אמרי' בסוגי' פטורי דאתי בהו לידי חיוב חטאת קא חשיב ועלה פרכי' שניהם פטורין והא אתעבידא מלאכה מבינייהו וכתבו תוספות להוכיח דהפירכא לא קאי אמתני' אלא אשינוי' זו דפטורי דאתי לידח"ח. מ"מ תמוה מאד הא באמת הקושיא על מתני' עצמה ואמאי תולה הקושיא בשינויא זו והנלע"ד דעל מתני' י"ל דבפשט ידו לחוץ ונטל העני מתוכה דנמצא דידו דבעה"ב נחה והרגיעה מעט כדי שיטול העני ממנו י"ל דהעני פטור דהוו כמונח כמו הנחת גופו דכהנחת חפץ דמי. והא דלא מחייב הבעה"ב בהרגיע ידו היינו משום דאגד יד שמיה אגד, עי' בתוס' בשמעתין ד"ה ידו לא נייח ולקמן (דף צ"ב ע"א) כתוס' שם. וא"כ לא איתעביד מלאכה מבינייהו דכשנטלו העני נטלו ממקום המונח ברה"ר ואגוד ברה"י ונתבטל עקירה ראשונה דבעה"ב. אבל ברישא דפשט לחוץ ונתנו לידו דעני דלא הרגיעה ידו דבעה"ב ועסק בנענוע ידו בהושטה לידו דעני לא נעשה כמונח בינתיים. אבל לבתר דמשני פטורי דאתי לידי חיוב חטאת חשיב אלו דפושט ע"ד שיטול העני ממנו דבזה ירגיע ידו מעט מ"מ אתי לידי חיוב חטאת אם הוא עצמו יגמור ויעשה מה שעושה העני. היינו אף שיניח ידו מעט ויניח אח"כ ברה"ר יתחייב. ומוכח דלא מקרי הנחה כלל כיון דידו וגופו אינם ברשות א' וכדאי' באמת בסוגיין משחשיכה אי שדי להו אתי לידי חיוב חטאת לזה שפיר פרכי' והא אתעבידו מלאכה מבינייהו ונכון בעזה"י:
+[אות ה] **ברע"ב ד"ה שניהם פטורים וכו'. משום דל"ח אלא עקירות.** והכי אמרי' בסוגי' פטורי דאתי בהו לידי חיוב חטאת קא חשיב ועלה פרכי' שניהם פטורין והא אתעבידא מלאכה מבינייהו וכתבו תוספות להוכיח דהפירכא לא קאי אמתני' אלא אשינוי' זו דפטורי דאתי לידח"ח. מ"מ תמוה מאד הא באמת הקושיא על מתני' עצמה ואמאי תולה הקושיא בשינויא זו והנלע"ד דעל מתני' י"ל דבפשט ידו לחוץ ונטל העני מתוכה דנמצא דידו דבעה"ב נחה והרגיעה מעט כדי שיטול העני ממנו י"ל דהעני פטור דהוו כמונח כמו הנחת גופו דכהנחת חפץ דמי. והא דלא מחייב הבעה"ב בהרגיע ידו היינו משום דאגד יד שמיה אגד, עי' בתוס' בשמעתין ד"ה ידו לא נייח ולקמן (דף צ"ב ע"א) כתוס' שם. וא"כ לא איתעביד מלאכה מבינייהו דכשנטלו העני נטלו ממקום המונח ברה"ר ואגוד ברה"י ונתבטל עקירה ראשונה דבעה"ב. אבל ברישא דפשט לחוץ ונתנו לידו דעני דלא הרגיעה ידו דבעה"ב ועסק בנענוע ידו בהושטה לידו דעני לא נעשה כמונח בינתיים. אבל לבתר דמשני פטורי דאתי לידי חיוב חטאת חשיב אלו דפושט ע"ד שיטול העני ממנו דבזה ירגיע ידו מעט מ"מ אתי לידי חיוב חטאת אם הוא עצמו יגמור ויעשה מה שעושה העני. היינו אף שיניח ידו מעט ויניח אח"כ ברה"ר יתחייב. ומוכח דלא מקרי הנחה כלל כיון דידו וגופו אינם ברשות א' וכדאי' באמת בסוגיין משחשיכה אי שדי להו אתי לידי חיוב חטאת לזה שפיר פרכי' והא אתעבידו מלאכה מבינייהו ונכון בעזה"י:
 
 
 
@@ -54583,7 +54583,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:2:1)
 
 
-[אות ו] **במשנה לא ישב אדם.**לא ערבי' עם אידך דבזה שייך הגזירה טפי מכלהו משום דבאינך כשיראה שעובר הזמן אם ירצה יוכל להפסיק משא"כ בזה לא יפסיק באמצע התספרת משום כבוד הבריות (ש"ל):
+[אות ו] **במשנה לא ישב אדם.** לא ערבי' עם אידך דבזה שייך הגזירה טפי מכלהו משום דבאינך כשיראה שעובר הזמן אם ירצה יוכל להפסיק משא"כ בזה לא יפסיק באמצע התספרת משום כבוד הבריות (ש"ל):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:2:2
@@ -54591,7 +54591,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:2:2)
 
 
-[אות ז] **בהר"ב ד"ה סמוך למנחה. מנחה גדולה.**ושיעור דמתני' כך היא דלא יתחיל אפי' סמוך למ"ג. אבל אם התחילו אין מפסיקין אפי' סמוך למ"ק, כ"כ הרמב"ן במלחמות בשיטת הרי"ף. ודעת תוס' דאף בהתחילו מפסיקים למ"ק ומתני' רק במ"ג. ודעת המאור דמתני' רק במ"ק אבל במ"ג שרי הכל אפי' סעודה גדולה:
+[אות ז] **בהר"ב ד"ה סמוך למנחה. מנחה גדולה.** ושיעור דמתני' כך היא דלא יתחיל אפי' סמוך למ"ג. אבל אם התחילו אין מפסיקין אפי' סמוך למ"ק, כ"כ הרמב"ן במלחמות בשיטת הרי"ף. ודעת תוס' דאף בהתחילו מפסיקים למ"ק ומתני' רק במ"ג. ודעת המאור דמתני' רק במ"ק אבל במ"ג שרי הכל אפי' סעודה גדולה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:2:3
@@ -54599,7 +54599,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:2:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:2:3)
 
 
-[אות ח] **בתוי"ט ד"ה מפסיקין כו'. דאל"ה הא כבר תנא לה רישא.**וקשה לי הא סיפא מיירי בתפלת ערבית כדקתני מפסיקין לק"ש (וגם להרבה פוסקים צריך להפסיק לתפלת שחרית משום ל"ת על הדם) והוי חידוש אף דשכיח שכרות וגם כיון דכוליה לילה זמניה אתי לאמשוכי דהא מהנך טעמי חמיר מתפלת מנחה לענין משיתיר חגורו דצריך להפסיק לתפלת ערבית למ"ד חובה לזה קמ"ל בסיפא דגם לתפלת ערבית אין מפסיקין אי משום דת"ע רשות אי משום דבהתחיל ממש גם בזה אין מפסיקין ורק משיתיר חגורה לא מהני כמ"ש הר"ן. וא"כ לא היינו יודעים זה מרישא דמיירי בתפלת מנחה. וצ"ע:
+[אות ח] **בתוי"ט ד"ה מפסיקין כו'. דאל"ה הא כבר תנא לה רישא.** וקשה לי הא סיפא מיירי בתפלת ערבית כדקתני מפסיקין לק"ש (וגם להרבה פוסקים צריך להפסיק לתפלת שחרית משום ל"ת על הדם) והוי חידוש אף דשכיח שכרות וגם כיון דכוליה לילה זמניה אתי לאמשוכי דהא מהנך טעמי חמיר מתפלת מנחה לענין משיתיר חגורו דצריך להפסיק לתפלת ערבית למ"ד חובה לזה קמ"ל בסיפא דגם לתפלת ערבית אין מפסיקין אי משום דת"ע רשות אי משום דבהתחיל ממש גם בזה אין מפסיקין ורק משיתיר חגורה לא מהני כמ"ש הר"ן. וא"כ לא היינו יודעים זה מרישא דמיירי בתפלת מנחה. וצ"ע:
 
 
 
@@ -54610,7 +54610,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:3:1)
 
 
-[אות ט] **במשנה ולא הלבלר בקולמוסו.**אפילו הקולמוס שהוא גדול מן המחט ולא שייך ביה שכחה כולי האי. ומש"ה לא ערבי' עם המחט דעביד להשכח יותר (הרמ"ז):
+[אות ט] **במשנה ולא הלבלר בקולמוסו.** אפילו הקולמוס שהוא גדול מן המחט ולא שייך ביה שכחה כולי האי. ומש"ה לא ערבי' עם המחט דעביד להשכח יותר (הרמ"ז):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:3:2
@@ -54618,7 +54618,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:3:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:3:2)
 
 
-[אות י] **ולא יפלה את כליו.**ק"ל אמאי דייק למנקט את כליו דהיינו בגדיו כמ"ש הרע"ב. והא בודאי גם ראשו אסור דשמא יטה. ובברייתא קתני סתם אין פולין ואין קורים. וכ"כ הרמב"ם אין פולין לאור הנר ולא הזכיר כליו. ובמתני' אפשר לומר דנקט כליו לדיוקא דאפילו כליו דוקא לאור הנר אסור אבל ביום שרי. דאף דמפלה גם מפרעושים דמצויים בבגדים דההורגו חייב. מ"מ לא חיישינן לשמא יהרוג (ומ"מ לפי האיבעי דהגמ' אם לא יפלה היינו אפילו ביום ור"א היא דאמר ההורג כנה חייב וקשה אמאי נקט כליו הא אדרבה ראש הוי רבותא יותר דליכא פרעוש אפ"ה אסור דההורג כנה חייב) אבל בש"ע (רס"י ער"ה) דנקט סתם אין פולין. והרמ"א ביאר הפירוש לבער את הכנים מהבגדים כו' לא ידעתי אמאי דייק מהבגדים הא בפשוטו גם ראשו אסור. ובלבוש השמיט הגהה זו ועיין. ואולי י"ל דמפלה ראשו א"א על ידי עצמו ואחר המפלה לראשו י"ל דמותר כיון דאם יבוא להטות ירגיש זה שמניחו לפלות ראשו והוי כעסוקים ב' בענין [אחד]. ואולם אינו מספיק לדעת הב"ח הובא במג"א (סי' ער"ה) דהא דשריא בב' קורים לאור הנר זהו רק משום מצוה אבל לא בדבר הרשות ע"ש:
+[אות י] **ולא יפלה את כליו.** ק"ל אמאי דייק למנקט את כליו דהיינו בגדיו כמ"ש הרע"ב. והא בודאי גם ראשו אסור דשמא יטה. ובברייתא קתני סתם אין פולין ואין קורים. וכ"כ הרמב"ם אין פולין לאור הנר ולא הזכיר כליו. ובמתני' אפשר לומר דנקט כליו לדיוקא דאפילו כליו דוקא לאור הנר אסור אבל ביום שרי. דאף דמפלה גם מפרעושים דמצויים בבגדים דההורגו חייב. מ"מ לא חיישינן לשמא יהרוג (ומ"מ לפי האיבעי דהגמ' אם לא יפלה היינו אפילו ביום ור"א היא דאמר ההורג כנה חייב וקשה אמאי נקט כליו הא אדרבה ראש הוי רבותא יותר דליכא פרעוש אפ"ה אסור דההורג כנה חייב) אבל בש"ע (רס"י ער"ה) דנקט סתם אין פולין. והרמ"א ביאר הפירוש לבער את הכנים מהבגדים כו' לא ידעתי אמאי דייק מהבגדים הא בפשוטו גם ראשו אסור. ובלבוש השמיט הגהה זו ועיין. ואולי י"ל דמפלה ראשו א"א על ידי עצמו ואחר המפלה לראשו י"ל דמותר כיון דאם יבוא להטות ירגיש זה שמניחו לפלות ראשו והוי כעסוקים ב' בענין [אחד]. ואולם אינו מספיק לדעת הב"ח הובא במג"א (סי' ער"ה) דהא דשריא בב' קורים לאור הנר זהו רק משום מצוה אבל לא בדבר הרשות ע"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:3:3
@@ -54626,7 +54626,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:3:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:3:3)
 
 
-[אות יא] **ולא יקרא לאור הנר.**הא דברישא גבי לא יצא החייט נקט הטעם משום דשמא ישכח וכן בסיפא לא יאכל הזב נקט הטעם מפני הרגל עבירה. והכא לא נקט הטעם דשמא יטה היינו דבעי לומר דאפי' היכא דל"ש כ"כ שמא יטה כגון דגבוה ב' קומות מ"מ אסור משום לא פלוג. כ"כ הפנ"י בסוגיא דרבה דאמר אפילו ב' קומות למד זה מדלא נקט מתני' טעמא דשמא יטה. ועדיין יש לעיין קצת דמה מיבעי בש"ס אם לא יפלה היינו ביום ומשום שמא יהרוג דתקשה אמאי לא קתני הטעם דאסור לפלות דמשום שמא יהרוג דבזה ל"ש תירוצא הנ"ל וי"ל:
+[אות יא] **ולא יקרא לאור הנר.** הא דברישא גבי לא יצא החייט נקט הטעם משום דשמא ישכח וכן בסיפא לא יאכל הזב נקט הטעם מפני הרגל עבירה. והכא לא נקט הטעם דשמא יטה היינו דבעי לומר דאפי' היכא דל"ש כ"כ שמא יטה כגון דגבוה ב' קומות מ"מ אסור משום לא פלוג. כ"כ הפנ"י בסוגיא דרבה דאמר אפילו ב' קומות למד זה מדלא נקט מתני' טעמא דשמא יטה. ועדיין יש לעיין קצת דמה מיבעי בש"ס אם לא יפלה היינו ביום ומשום שמא יהרוג דתקשה אמאי לא קתני הטעם דאסור לפלות דמשום שמא יהרוג דבזה ל"ש תירוצא הנ"ל וי"ל:
 
 
 
@@ -54637,7 +54637,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:4:1)
 
 
-[אות יב] **בתוי"ט ד"ה י"ח דברים. וכתבו התוס' דאוכלין ממשקין נמי לא הוי ידעינן דה"א דוקא משקין דחמירי אבל אוכל לא פסיל כלל.**וקשה לי דהא קושית תוס' לא הוי דהאוכל אוכל ראשון הוא מיותר דנלמוד ממשקים דזהו אינו מתורץ בתירוצם דהא נהי דממשקים לא גמירי הא מ"מ נלמוד מאוכל אוכל שני והא דקתני לה דה"א דטמויי נמי מטמא אע"כ דקושית תוס' דאוכל אוכל שני הוא מיותר דנלמוד ממשקים הא גם זה לק"מ דהא מה דאוכל שני שני היינו דמצינו כיוצא בזה ע"י משקים והיינו משום דבלא"ה היה כחוכא וטלולא שיהיה שני עושה שני וכמ"ש הרע"ב והתוי"ט (פ"ב דטהרות מ"ב). והא דשני עושה שני ע"י משקים היינו כיון דבדעתם היה לגזור דכל הפוסל תרומה מטמא משקה להיות תחלה וכמ"ש התוס'. וכיון שכן פשיטא דהוצרך למנקט אוכל שני שני דה"א דהויא כחוכא וטלולא דשני יעשה שני. ומשותה משקים טמאים דסתמא קתני אף משקים שני אין ראיה דכיון דבדעתם לגזור דמשקים הוי תחלה א"כ הוי תמיד שותה משקים ראשון. מש"ה ראוי לומר דהשותה נעשה שני מש"ה צריך למתני' דאוכל אוכל שני הוי שני משום דמצינו כן ע"י משקים. וצע"ג. והא דהוצרך למתני' דהאוכל ראשון אף דהשותה משקים סתמא קתני אפי' הן משקים ראשון דאורייתא ואפ"ה לא מטמא. צ"ל דהא סד"א דשאני התם דל"ש כ"כ שיאכל עם שתייתו אבל זה שכיח יותר דשותה עם אכילתו. ועיין במהרש"א:
+[אות יב] **בתוי"ט ד"ה י"ח דברים. וכתבו התוס' דאוכלין ממשקין נמי לא הוי ידעינן דה"א דוקא משקין דחמירי אבל אוכל לא פסיל כלל.** וקשה לי דהא קושית תוס' לא הוי דהאוכל אוכל ראשון הוא מיותר דנלמוד ממשקים דזהו אינו מתורץ בתירוצם דהא נהי דממשקים לא גמירי הא מ"מ נלמוד מאוכל אוכל שני והא דקתני לה דה"א דטמויי נמי מטמא אע"כ דקושית תוס' דאוכל אוכל שני הוא מיותר דנלמוד ממשקים הא גם זה לק"מ דהא מה דאוכל שני שני היינו דמצינו כיוצא בזה ע"י משקים והיינו משום דבלא"ה היה כחוכא וטלולא שיהיה שני עושה שני וכמ"ש הרע"ב והתוי"ט (פ"ב דטהרות מ"ב). והא דשני עושה שני ע"י משקים היינו כיון דבדעתם היה לגזור דכל הפוסל תרומה מטמא משקה להיות תחלה וכמ"ש התוס'. וכיון שכן פשיטא דהוצרך למנקט אוכל שני שני דה"א דהויא כחוכא וטלולא דשני יעשה שני. ומשותה משקים טמאים דסתמא קתני אף משקים שני אין ראיה דכיון דבדעתם לגזור דמשקים הוי תחלה א"כ הוי תמיד שותה משקים ראשון. מש"ה ראוי לומר דהשותה נעשה שני מש"ה צריך למתני' דאוכל אוכל שני הוי שני משום דמצינו כן ע"י משקים. וצע"ג. והא דהוצרך למתני' דהאוכל ראשון אף דהשותה משקים סתמא קתני אפי' הן משקים ראשון דאורייתא ואפ"ה לא מטמא. צ"ל דהא סד"א דשאני התם דל"ש כ"כ שיאכל עם שתייתו אבל זה שכיח יותר דשותה עם אכילתו. ועיין במהרש"א:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:4:2
@@ -54645,7 +54645,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:4:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:4:2)
 
 
-[אות יג] **שם בא"ד לא רצו לגזור יותר אלא דוקא בנפילה.**אבל ברמב"ם מבואר דבין טהור בין טבו"י בין בא ראשו ורובו בין נפל טמא:
+[אות יג] **שם בא"ד לא רצו לגזור יותר אלא דוקא בנפילה.** אבל ברמב"ם מבואר דבין טהור בין טבו"י בין בא ראשו ורובו בין נפל טמא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:4:3
@@ -54653,7 +54653,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:4:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:4:3)
 
 
-[אות יד] **ברע"ב ד"ה וי"ח דברים וכו'. אוכלין דתרומה בפיו ופסיל להו.**והתורה הזהירה על התרומה לשמרה בטהרה דכתיב את משמרת תרומתי לפיכך גזרו שלא יהא רגיל אצל תרומה. עכ"ל רש"י. וכתב המהרש"א דלא הוצרך לזה ועדיפא מיניה הוה ליה למנקט דקאכיל תרומה טמאה שהיא במיתה. ולענ"ד י"ל דרש"י בא לתרץ דלא יקשה מה הועילו חז"ל בזה דאמרו שהוא טמא דאם ישכח דהאוכלים טמאים בפיו ושדי משקים דתרומה ופוסל להו. לזה מפרש דכיון דהוא מוזהר ועומד שלא לטמא תרומה כשגזרו עליו שהוא טמא יהיה בדיל ולא יהא רגיל להיות אצל תרומה אבל אם הוא טהור מתוך שהוא רגיל אצל תרומה חיישינן שישכח ויתן לתוך פיו. ומה דנקט מהרש"א דשותה תרומה טמאה במיתה. באמת כ"כ רש"י בבכורות (דף י"ב ע"ב) ד"ה חלה טמאה וכן נקטו תוס' ע"ז (דף מ"ו ע"ב) ד"ה אביי אמר. אבל מאד תמהני הא אוכל תרומה טמאה אינה במיתה אלא בעשה אלא דבאוכל בטומאת הגוף במיתה כדאיתא ביבמות (דף ע"ג) וצ"ע:
+[אות יד] **ברע"ב ד"ה וי"ח דברים וכו'. אוכלין דתרומה בפיו ופסיל להו.** והתורה הזהירה על התרומה לשמרה בטהרה דכתיב את משמרת תרומתי לפיכך גזרו שלא יהא רגיל אצל תרומה. עכ"ל רש"י. וכתב המהרש"א דלא הוצרך לזה ועדיפא מיניה הוה ליה למנקט דקאכיל תרומה טמאה שהיא במיתה. ולענ"ד י"ל דרש"י בא לתרץ דלא יקשה מה הועילו חז"ל בזה דאמרו שהוא טמא דאם ישכח דהאוכלים טמאים בפיו ושדי משקים דתרומה ופוסל להו. לזה מפרש דכיון דהוא מוזהר ועומד שלא לטמא תרומה כשגזרו עליו שהוא טמא יהיה בדיל ולא יהא רגיל להיות אצל תרומה אבל אם הוא טהור מתוך שהוא רגיל אצל תרומה חיישינן שישכח ויתן לתוך פיו. ומה דנקט מהרש"א דשותה תרומה טמאה במיתה. באמת כ"כ רש"י בבכורות (דף י"ב ע"ב) ד"ה חלה טמאה וכן נקטו תוס' ע"ז (דף מ"ו ע"ב) ד"ה אביי אמר. אבל מאד תמהני הא אוכל תרומה טמאה אינה במיתה אלא בעשה אלא דבאוכל בטומאת הגוף במיתה כדאיתא ביבמות (דף ע"ג) וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:4:4
@@ -54661,7 +54661,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:4:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:4:4)
 
 
-[אות טו] **בר"ב [בא"ד] והגזירה הט"ו והט"ז אין פולין ואין קורין.**ודעת התוס' דגם הך דלא יאכל הזב עם הזבה דקתני בתר אין פולין וכו' היא מן המנין. אלא דאוכל אוכל ראשון ואוכל אוכל שני כחדא חשיב להו או דהבא ראשו ורובו וטהור שנפלו על ראשו כחדא חשיב להו:
+[אות טו] **בר"ב [בא"ד] והגזירה הט"ו והט"ז אין פולין ואין קורין.** ודעת התוס' דגם הך דלא יאכל הזב עם הזבה דקתני בתר אין פולין וכו' היא מן המנין. אלא דאוכל אוכל ראשון ואוכל אוכל שני כחדא חשיב להו או דהבא ראשו ורובו וטהור שנפלו על ראשו כחדא חשיב להו:
 
 
 
@@ -54672,7 +54672,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:5:1)
 
 
-[אות טז] **שם ד"ה אין שורין דיו. לכתיבה.**דהוי מלאכה משום לישה דנתינת מים זהו גיבולו. ואי עביד הכי בשבת חייב. וההיא דפרק בתרא מ"ג דנותנין מים למורסן היינו כיון דבר גיבול אינו חייב עד שיגבל אבל דיו לאו בר גיבול הוא ונתינת מים זה הוא גיבולו וזהו לשיטת תוס' והראב"ד והר"ן אבל דעת הרמב"ם (פ"ח מה"ש הלכה ט"ז) דבמידי דלאו בר גיבול אין בו חיוב לישה אפי' במגבלו. והכא החיוב משום צובע המים כמ"ש (פ"ט הל' י"ד) וכמ"ש הה"מ שם:
+[אות טז] **שם ד"ה אין שורין דיו. לכתיבה.** דהוי מלאכה משום לישה דנתינת מים זהו גיבולו. ואי עביד הכי בשבת חייב. וההיא דפרק בתרא מ"ג דנותנין מים למורסן היינו כיון דבר גיבול אינו חייב עד שיגבל אבל דיו לאו בר גיבול הוא ונתינת מים זה הוא גיבולו וזהו לשיטת תוס' והראב"ד והר"ן אבל דעת הרמב"ם (פ"ח מה"ש הלכה ט"ז) דבמידי דלאו בר גיבול אין בו חיוב לישה אפי' במגבלו. והכא החיוב משום צובע המים כמ"ש (פ"ט הל' י"ד) וכמ"ש הה"מ שם:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:5:2
@@ -54680,7 +54680,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:5:2)
 
 
-[אות יז] **בתוי"ט ד"ה וכרשינין. שכוסמת אינו כוסמין.**ממתני' דספ"ק דכלאים דקתני או חטה ושעורה וכוסמת משמע דכוסמת היינו כוסמין ועיין מ"ש הב"ד בשם הרמ"ח (ש"ל):
+[אות יז] **בתוי"ט ד"ה וכרשינין. שכוסמת אינו כוסמין.** ממתני' דספ"ק דכלאים דקתני או חטה ושעורה וכוסמת משמע דכוסמת היינו כוסמין ועיין מ"ש הב"ד בשם הרמ"ח (ש"ל):
 
 
 
@@ -54691,7 +54691,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:6:1)
 
 
-[אות יח] **בהרע"ב ד"ה אונין. אגודות של פשתן.**עמ"ש בגליון (פי"א מ"ח) דנגעים:
+[אות יח] **בהרע"ב ד"ה אונין. אגודות של פשתן.** עמ"ש בגליון (פי"א מ"ח) דנגעים:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:6:2
@@ -54699,7 +54699,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:6:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:6:2)
 
 
-[אות יט] **שם בא"ד ונותנין אותן בתנור.**ברש"י נקט ונותנין אותו בקדירה לתנור ומתלבן. ולפי מה דאמרינן בסוגיא הא דלא חיישינן לשמא יחתה דכיון דקשה להו זיקא לא מגלי. מוכח דלא הוי בקדירה כמ"ש המג"א (סי' רנ"ד) לענין בשר דגדיא דאם הוא נתין בקדירה ל"ש קשה להו זיקא. ואף דלכאורה מוכח דאיירי בנותן האונין בקדירה דהרי בסוגיין במה דאמרינן מאן תנא להא דת"ר וכו' אפילו תימא ב"ה גזירה שמא יחתה. וכתבו תוס' וא"ת מעיקרא דלא ידע האי טעמא תקשי ליה מתני' דבשר ובצל. וי"ל דהתם ידע שפיר דהוי טעמא משום שמא יחתה כיון שאין דבר מפסיק בינו לגחלים עכ"ל. ולכאורה קשה דמאי הקשו הא י"ל דהמקשן סבר משום שמא יחתה לא היה ראוי לאסור בדיעבד לאכלו וכדס"ל לרבה ור"י לקמן (דף ל"ח) מבשל הוא דקא עביד מעשה אבל האי דלא קא עביד מעשה במזיד נמי יאכל ועי' בתוס' שם דהו"מ למפרך מברייתא דהכא דאפילו למ"ש אסורים בכ"ש. וא"כ ממילא י"ל דהמקשן היה ס"ל כן לקושטא דמלתא דמשום שמא יחתה אינו אסור בדיעבד ועכ"פ אינו ראוי כ"כ לאסור למ"ש בכ"ש מש"ה מוקי כב"ש משום שביתת כלים ועבר אדאורייתא. והוינא מרויחים בזה קושית הרשב"א דהא גם לב"ש לא אתסר כמו דאמרינן בגיגית נר וקדירה דאפקורי מפקר להו והיינו דלב ב"ד מתנה עליהם דיהיה הפקר ע"ש. ולפי הנ"ל ניחא דדוקא נר וקדירה דעביד ברשות ובהיתר בזה אמרינן דלב ב"ד מתנה. אבל בקדירה עססיות דאסור להניחו משום שמא יחתה וכיון דעבר ע"ד חכמים ל"א בזה לב ב"ד מתנה וממילא עבר אדאורייתא מש"ה דיעבד אסור. אמנם באמת יפה הקשו תוספות דאם איתא דהמקשן ידע לטעמא דשמא יחתה אלא דהיה ס"ל שלא לאסרו בדיעבד. א"כ לבתר דמשני שמא יחתה דפרכי' א"ה מוגמר וגפרית נמי לגזור וכן אונין של פשתן לגזור. הא בל"ז היה קשה דאמאי מותר לכתחילה ניחוש ליחתה כמו דאין צולין בשר ובצל מש"ה הוצרכו לתירוצא דהיכא דקדירה מפסיק בינו לגחלים היה ס"ד שלא לגזור. ולפ"ז יהיה מוכח דאונין של פשתן מיירי בקדירה ממה דהיה ניחא ליה מעיקרא דל"ח בזה שמא יחתה. ואפ"ה משני כיון דקשה לה זיקא הרי דאפי' בקדירה אמרינן קשה להו זיקא. אמנם נראה דלק"מ דהכי אמרינן דבל"ז לא היה קשה להמקשן מאונין של פשתן דלגזור שמא יחתה דהיה אפשר למוקמי בקדירה מפסיק אבל השתא דקאמרת דאפילו בקדירה אמרינן שמא יחתה יקשה. ומשני התרצן משום דקשה להו זיקא והיינו דאדרבה דמיירי דוקא בלא קדירה ומשום דקשה להו זיקא. ועדיין קשה לי בדברי תוס' בתירוצם הנ"ל דמ"מ קשה הא במתני' דריש כירה אסור לשהות בקדירה משום שמא יחתה. ואף אם נימא דהמקשן היה סבר דלהחזיר מיירי אבל לשהות משהין. הא מה דצדדו הש"ס ר"פ כירה לפרש כן היינו משום דתיתי כחנניא דאמר כל שהוא כמאכל בן דרוסאי מותר לשהותו ע"ג כירה וא"כ בממנ"פ אם ידע מברייתא דחנניא הרי דבפחות מכמאב"ד אסור אפילו לשהות ע"ג כירה דהיינו בקדירה. ואם לא ידע מברייתא זו ממילא מתני' כפשטא דלשהות תנן. וצע"ג:
+[אות יט] **שם בא"ד ונותנין אותן בתנור.** ברש"י נקט ונותנין אותו בקדירה לתנור ומתלבן. ולפי מה דאמרינן בסוגיא הא דלא חיישינן לשמא יחתה דכיון דקשה להו זיקא לא מגלי. מוכח דלא הוי בקדירה כמ"ש המג"א (סי' רנ"ד) לענין בשר דגדיא דאם הוא נתין בקדירה ל"ש קשה להו זיקא. ואף דלכאורה מוכח דאיירי בנותן האונין בקדירה דהרי בסוגיין במה דאמרינן מאן תנא להא דת"ר וכו' אפילו תימא ב"ה גזירה שמא יחתה. וכתבו תוס' וא"ת מעיקרא דלא ידע האי טעמא תקשי ליה מתני' דבשר ובצל. וי"ל דהתם ידע שפיר דהוי טעמא משום שמא יחתה כיון שאין דבר מפסיק בינו לגחלים עכ"ל. ולכאורה קשה דמאי הקשו הא י"ל דהמקשן סבר משום שמא יחתה לא היה ראוי לאסור בדיעבד לאכלו וכדס"ל לרבה ור"י לקמן (דף ל"ח) מבשל הוא דקא עביד מעשה אבל האי דלא קא עביד מעשה במזיד נמי יאכל ועי' בתוס' שם דהו"מ למפרך מברייתא דהכא דאפילו למ"ש אסורים בכ"ש. וא"כ ממילא י"ל דהמקשן היה ס"ל כן לקושטא דמלתא דמשום שמא יחתה אינו אסור בדיעבד ועכ"פ אינו ראוי כ"כ לאסור למ"ש בכ"ש מש"ה מוקי כב"ש משום שביתת כלים ועבר אדאורייתא. והוינא מרויחים בזה קושית הרשב"א דהא גם לב"ש לא אתסר כמו דאמרינן בגיגית נר וקדירה דאפקורי מפקר להו והיינו דלב ב"ד מתנה עליהם דיהיה הפקר ע"ש. ולפי הנ"ל ניחא דדוקא נר וקדירה דעביד ברשות ובהיתר בזה אמרינן דלב ב"ד מתנה. אבל בקדירה עססיות דאסור להניחו משום שמא יחתה וכיון דעבר ע"ד חכמים ל"א בזה לב ב"ד מתנה וממילא עבר אדאורייתא מש"ה דיעבד אסור. אמנם באמת יפה הקשו תוספות דאם איתא דהמקשן ידע לטעמא דשמא יחתה אלא דהיה ס"ל שלא לאסרו בדיעבד. א"כ לבתר דמשני שמא יחתה דפרכי' א"ה מוגמר וגפרית נמי לגזור וכן אונין של פשתן לגזור. הא בל"ז היה קשה דאמאי מותר לכתחילה ניחוש ליחתה כמו דאין צולין בשר ובצל מש"ה הוצרכו לתירוצא דהיכא דקדירה מפסיק בינו לגחלים היה ס"ד שלא לגזור. ולפ"ז יהיה מוכח דאונין של פשתן מיירי בקדירה ממה דהיה ניחא ליה מעיקרא דל"ח בזה שמא יחתה. ואפ"ה משני כיון דקשה לה זיקא הרי דאפי' בקדירה אמרינן קשה להו זיקא. אמנם נראה דלק"מ דהכי אמרינן דבל"ז לא היה קשה להמקשן מאונין של פשתן דלגזור שמא יחתה דהיה אפשר למוקמי בקדירה מפסיק אבל השתא דקאמרת דאפילו בקדירה אמרינן שמא יחתה יקשה. ומשני התרצן משום דקשה להו זיקא והיינו דאדרבה דמיירי דוקא בלא קדירה ומשום דקשה להו זיקא. ועדיין קשה לי בדברי תוס' בתירוצם הנ"ל דמ"מ קשה הא במתני' דריש כירה אסור לשהות בקדירה משום שמא יחתה. ואף אם נימא דהמקשן היה סבר דלהחזיר מיירי אבל לשהות משהין. הא מה דצדדו הש"ס ר"פ כירה לפרש כן היינו משום דתיתי כחנניא דאמר כל שהוא כמאכל בן דרוסאי מותר לשהותו ע"ג כירה וא"כ בממנ"פ אם ידע מברייתא דחנניא הרי דבפחות מכמאב"ד אסור אפילו לשהות ע"ג כירה דהיינו בקדירה. ואם לא ידע מברייתא זו ממילא מתני' כפשטא דלשהות תנן. וצע"ג:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:6:3
@@ -54707,7 +54707,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:6:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:6:3)
 
 
-[אות כ] **בתוי"ט ד"ה וב"ה מתירין. לא פי' הר"ן צריכותא.**בפשוטו י"ל דקמ"ל דבצמר ליורה אף דלא קשה להו זיקא מ"מ לא חיישינן לשמא יחתה כיון דשריק וטח בטיט כולי האי לא טריח ומדכר:
+[אות כ] **בתוי"ט ד"ה וב"ה מתירין. לא פי' הר"ן צריכותא.** בפשוטו י"ל דקמ"ל דבצמר ליורה אף דלא קשה להו זיקא מ"מ לא חיישינן לשמא יחתה כיון דשריק וטח בטיט כולי האי לא טריח ומדכר:
 
 
 
@@ -54718,7 +54718,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:9:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:9:1)
 
 
-[אות כא] **במשנה נוהגין.**והא דלא תני הך מלתא בהדי ג' דברים דר"ג מחמיר כב"ש במתני' (פ"ב מ"ו דביצה) משום דהתם לא מיירי רק במילי די"ט. אבל במידי דחול לא מיירי. תוס' מס' ע"ז דכ"א ע"ב:
+[אות כא] **במשנה נוהגין.** והא דלא תני הך מלתא בהדי ג' דברים דר"ג מחמיר כב"ש במתני' (פ"ב מ"ו דביצה) משום דהתם לא מיירי רק במילי די"ט. אבל במידי דחול לא מיירי. תוס' מס' ע"ז דכ"א ע"ב:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:9:2
@@ -54726,7 +54726,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:9:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:9:2)
 
 
-[אות כב] **בהר"ב ד"ה ועגולי הגת וכו'. ליכא חיוב חטאת.**ואתיא כר"י (בפ"ב דעדיות משנה ו') (כאוקימתא דריב"ח בסוגיין (דף י"ט)):
+[אות כב] **בהר"ב ד"ה ועגולי הגת וכו'. ליכא חיוב חטאת.** ואתיא כר"י (בפ"ב דעדיות משנה ו') (כאוקימתא דריב"ח בסוגיין (דף י"ט)):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:9:3
@@ -54734,7 +54734,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:9:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:9:3)
 
 
-[אות כג] **שם בא"ד ובלאו קורה נמי.**ומלישנא דהר"ן במ"ש ובמתני' מיירי שלא עשה מבע"י אלא ריסוק שהקורה והעיגולים מבעו"י אינן אלא מרסקים וכו' נ"ל דמפרש למתני' דמש"ה טוענים קורות בית הבד דע"י אותה טעינה מבעו"י מתרסק ואם כן במה שמונחים עליהם בשבת אז אין שם סחיטה עליה מדאורייתא ולית ביה משום שביתת כלים דבשבת תו ליכא דאורייתא כיון דע"י הקורה כבר נתרסקו קודם שבת אף דבמתני' מפורש ג"כ בדברי הר"ן כפירש"י שהוא לישנא דהרע"ב מ"מ מלישנא דהר"ן הנ"ל נלענ"ד כמו שכתבתי. ואף לדעת תוס' דטעמא דב"ש משום גזירה שיעשה כן בשבת. מ"מ אם המלאכה דאורייתא נעשית ממילא בשבת ע"י הכלי חיישינן שמא יעשה כן בידים. אבל בקורה אף דאם יטעון הקורה בשבת חייב מ"מ עתה שטוען מבעו"י ונתרסק עי"ז מבעו"י לא נעשה כלל מלאכה דאורייתא בשבת אף בממילא מש"ה לא גזרינן: ודע דמדברי תוס' בסוגיין ד"ה ולימא מר דלרבה דטעמא דב"ש לאו משום שביתת כלים אלא דטעמיה דגזרינן דלמא אתי למיעבד בשבת הטעם דטוענים קורה כיון דאי עביד בשבת א"ח חטאת ל"ג. ולרב יוסף דס"ל דטעמא דב"ש משום שביתת כלים לא תקשה אמאי טוענים קורה היינו דאזיל ממילא טפי מכל הנך דמתני'. מזה נסתר לענ"ד דברי המג"א (סי' ש"ה סק"ו) דס"ל בפשיטות דבכרמלית ליכא משום שביתת בהמה כדאמרי' ר"פ מי שהחשיך דכל שחבירו פטור אבל אסור בבהמתו מותר לכתחלה. דא"כ הא בפשוטו לרב יוסף ניחא. די"ל דכמו לדידן דבמילי דרבנן ליכא משום שביתת בהמתו ה"נ לב"ש לענין שביתת כלים מש"ה בטעינת קורה דהוי רק דרבנן אין בו משום שביתת כלים. עי' בס' תוס' שבת שם. אך לדברי הר"ן דנקט באמת הכי כיון דהוי דרבנן אין בו משום שביתת כלים. י"ל דה"נ לדידן לענין שביתת בהמתו:
+[אות כג] **שם בא"ד ובלאו קורה נמי.** ומלישנא דהר"ן במ"ש ובמתני' מיירי שלא עשה מבע"י אלא ריסוק שהקורה והעיגולים מבעו"י אינן אלא מרסקים וכו' נ"ל דמפרש למתני' דמש"ה טוענים קורות בית הבד דע"י אותה טעינה מבעו"י מתרסק ואם כן במה שמונחים עליהם בשבת אז אין שם סחיטה עליה מדאורייתא ולית ביה משום שביתת כלים דבשבת תו ליכא דאורייתא כיון דע"י הקורה כבר נתרסקו קודם שבת אף דבמתני' מפורש ג"כ בדברי הר"ן כפירש"י שהוא לישנא דהרע"ב מ"מ מלישנא דהר"ן הנ"ל נלענ"ד כמו שכתבתי. ואף לדעת תוס' דטעמא דב"ש משום גזירה שיעשה כן בשבת. מ"מ אם המלאכה דאורייתא נעשית ממילא בשבת ע"י הכלי חיישינן שמא יעשה כן בידים. אבל בקורה אף דאם יטעון הקורה בשבת חייב מ"מ עתה שטוען מבעו"י ונתרסק עי"ז מבעו"י לא נעשה כלל מלאכה דאורייתא בשבת אף בממילא מש"ה לא גזרינן: ודע דמדברי תוס' בסוגיין ד"ה ולימא מר דלרבה דטעמא דב"ש לאו משום שביתת כלים אלא דטעמיה דגזרינן דלמא אתי למיעבד בשבת הטעם דטוענים קורה כיון דאי עביד בשבת א"ח חטאת ל"ג. ולרב יוסף דס"ל דטעמא דב"ש משום שביתת כלים לא תקשה אמאי טוענים קורה היינו דאזיל ממילא טפי מכל הנך דמתני'. מזה נסתר לענ"ד דברי המג"א (סי' ש"ה סק"ו) דס"ל בפשיטות דבכרמלית ליכא משום שביתת בהמה כדאמרי' ר"פ מי שהחשיך דכל שחבירו פטור אבל אסור בבהמתו מותר לכתחלה. דא"כ הא בפשוטו לרב יוסף ניחא. די"ל דכמו לדידן דבמילי דרבנן ליכא משום שביתת בהמתו ה"נ לב"ש לענין שביתת כלים מש"ה בטעינת קורה דהוי רק דרבנן אין בו משום שביתת כלים. עי' בס' תוס' שבת שם. אך לדברי הר"ן דנקט באמת הכי כיון דהוי דרבנן אין בו משום שביתת כלים. י"ל דה"נ לדידן לענין שביתת בהמתו:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 1:9:4
@@ -54742,7 +54742,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:9:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:9:4)
 
 
-[אות כד] **שם בתוי"ט ד"ה שטוענין. איכא חיוב חטאת משום הצד.**לענ"ד נראה דהתוס' לא הוצרכו לזה אלא למה דס"ל דהא דאמרינן (בדף י"ט) דהנך דאי עביד בשבת חייב חטאת גזרו בהו ערב שבת עם חשיכה היינו דלאו משום שביתת כלים הוא אלא מטעם גזירה שיעשה כן בשבת כמבואר בדבריהם (בדף י"ח ע"א) ד"ה ולימא מר מש"ה הוצרכו לומר בטעמא דאין פורסים מצודה דשמא בשעת פריסתו בשבת ילכוד המצודה משא"כ למה דנקט התוי"ט דטעמא דב"ש משום שביתת כלים הטעם הוא כל מלאכה שאם היה הוא עושה מה שהכלי עושה היה חייב חטאת מצווה על שביתת הכלי שלא יעשה הכלי מלאכה זו. א"כ בלאו הכי אף אם ליכא חשש דבשעת פריסתו ילכוד מ"מ בשעה שיצוד בשבת באותה שעה כשהכלי לוכד הבא לתוכו עושה הכלי מלאכה גמורה מלאכת צידה מה שאדם חייב חטאת אם עושה כיוצא בו שלוכד וצד דבר כנלע"ד ברור. אח"ז מצאתי ת"ל שכ"כ בחי' הרשב"א במקומו. **ומ"מ**בעיקר קושית תוס' לא הבנתי דהא מדבריהם בד"ה ולימא מר וכו' מבואר דס"ל דלרב יוסף דטעמא דב"ש בכולהו משום שביתת כלים ולרבה ס"ל דלב"ש שביתת כלים שייך רק בעביד מעשה אבל לא במה דאתי ממילא. וא"כ י"ל דלמא באמת בצידה אין הטעם משום גזירה אלא משום שביתת כלים ומיירי במצודה ממש ולא בלחי וקוקרי. ואדרבה בזה מרווח יותר. דלכאורה באמת תמוה כיון דרבה ס"ל לחלק בדין שביתת כלים בין עביד מעשה לאתי ממילא מנ"ל לרבה דרק ב"ש ס"ל ש"כ דאורייתא דלמא גם ב"ה ס"ל כך. והנך דמתירים כגון הני כיון דלא עביד מעשה. גם קשה איך שייך דרבה ס"ל דברייתא דש"כ אתיא כב"ש היכן מצינו דב"ש ס"ל ש"כ דאורייתא הא טעמייהו משום גזירה ולפי הנ"ל ניחא דבמצודה לא שייך גזירה כקושית תוס' כיון דגם בפירש מצודה בשבת אינו חייב אלא ע"כ דבמצודה דהכלי עביד מעשה אסור משום שביתת כלים ולא מיירי בלחי וקוקרי. וממילא מוכח דב"ה ס"ל דגם בעביד מעשה ליכא איסור ש"כ ומרווח שמעתא ודו"ק ותוס' בסוף דבריהם (דף י"ח ע"א) ד"ה ולימא מר סיימו ומתני' דבמצודה בלחי וקוקרי. ולא זכיתי להבין דמנ"ל זה ואדרבה אם לא מיירי בהכי מרווח שמעתא יותר וכנ"ל:
+[אות כד] **שם בתוי"ט ד"ה שטוענין. איכא חיוב חטאת משום הצד.** לענ"ד נראה דהתוס' לא הוצרכו לזה אלא למה דס"ל דהא דאמרינן (בדף י"ט) דהנך דאי עביד בשבת חייב חטאת גזרו בהו ערב שבת עם חשיכה היינו דלאו משום שביתת כלים הוא אלא מטעם גזירה שיעשה כן בשבת כמבואר בדבריהם (בדף י"ח ע"א) ד"ה ולימא מר מש"ה הוצרכו לומר בטעמא דאין פורסים מצודה דשמא בשעת פריסתו בשבת ילכוד המצודה משא"כ למה דנקט התוי"ט דטעמא דב"ש משום שביתת כלים הטעם הוא כל מלאכה שאם היה הוא עושה מה שהכלי עושה היה חייב חטאת מצווה על שביתת הכלי שלא יעשה הכלי מלאכה זו. א"כ בלאו הכי אף אם ליכא חשש דבשעת פריסתו ילכוד מ"מ בשעה שיצוד בשבת באותה שעה כשהכלי לוכד הבא לתוכו עושה הכלי מלאכה גמורה מלאכת צידה מה שאדם חייב חטאת אם עושה כיוצא בו שלוכד וצד דבר כנלע"ד ברור. אח"ז מצאתי ת"ל שכ"כ בחי' הרשב"א במקומו. **ומ"מ** בעיקר קושית תוס' לא הבנתי דהא מדבריהם בד"ה ולימא מר וכו' מבואר דס"ל דלרב יוסף דטעמא דב"ש בכולהו משום שביתת כלים ולרבה ס"ל דלב"ש שביתת כלים שייך רק בעביד מעשה אבל לא במה דאתי ממילא. וא"כ י"ל דלמא באמת בצידה אין הטעם משום גזירה אלא משום שביתת כלים ומיירי במצודה ממש ולא בלחי וקוקרי. ואדרבה בזה מרווח יותר. דלכאורה באמת תמוה כיון דרבה ס"ל לחלק בדין שביתת כלים בין עביד מעשה לאתי ממילא מנ"ל לרבה דרק ב"ש ס"ל ש"כ דאורייתא דלמא גם ב"ה ס"ל כך. והנך דמתירים כגון הני כיון דלא עביד מעשה. גם קשה איך שייך דרבה ס"ל דברייתא דש"כ אתיא כב"ש היכן מצינו דב"ש ס"ל ש"כ דאורייתא הא טעמייהו משום גזירה ולפי הנ"ל ניחא דבמצודה לא שייך גזירה כקושית תוס' כיון דגם בפירש מצודה בשבת אינו חייב אלא ע"כ דבמצודה דהכלי עביד מעשה אסור משום שביתת כלים ולא מיירי בלחי וקוקרי. וממילא מוכח דב"ה ס"ל דגם בעביד מעשה ליכא איסור ש"כ ומרווח שמעתא ודו"ק ותוס' בסוף דבריהם (דף י"ח ע"א) ד"ה ולימא מר סיימו ומתני' דבמצודה בלחי וקוקרי. ולא זכיתי להבין דמנ"ל זה ואדרבה אם לא מיירי בהכי מרווח שמעתא יותר וכנ"ל:
 
 
 
@@ -54753,7 +54753,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:10:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/1:10:1)
 
 
-[אות כה] **בהר"ב ד"ה כדי שיקרום. דהוא נאפה תחלה.**ורש"י פי' איפכא דר"א חומרא היא דפניה שכלפי האור ממהר לקרום והדבר קשה שיחלקו במציאות. ונראה דרש"י מיירי בתנור שאינו גרוף וכיון שיש בו עדיין אש בודאי הצד שכלפי האש נאפה תחלה. והר"ב מיירי בתנור גרופה שאז צד המדובק נאפה תחלה מן הצד שכלפי האויר ודייקא לישנא דרש"י שכתב לצד האור והר"ב כתב כלפי אויר התנור והיינו כנ"ל (ש"ל):
+[אות כה] **בהר"ב ד"ה כדי שיקרום. דהוא נאפה תחלה.** ורש"י פי' איפכא דר"א חומרא היא דפניה שכלפי האור ממהר לקרום והדבר קשה שיחלקו במציאות. ונראה דרש"י מיירי בתנור שאינו גרוף וכיון שיש בו עדיין אש בודאי הצד שכלפי האש נאפה תחלה. והר"ב מיירי בתנור גרופה שאז צד המדובק נאפה תחלה מן הצד שכלפי האויר ודייקא לישנא דרש"י שכתב לצד האור והר"ב כתב כלפי אויר התנור והיינו כנ"ל (ש"ל):
 
 
 
@@ -54767,7 +54767,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:1:1)
 
 
-[אות כט] **במשנ' ולא באליה.**היינו לא בשומן טהור ולא בחלב ושומן חזי להדלקה טפי מחלב. והא דלא תני איפכא דלהוי זו אף זו משום דבעי למתני עלה דחלב פלוגתא דנחום ורבנן (ב"ד):
+[אות כט] **במשנ' ולא באליה.** היינו לא בשומן טהור ולא בחלב ושומן חזי להדלקה טפי מחלב. והא דלא תני איפכא דלהוי זו אף זו משום דבעי למתני עלה דחלב פלוגתא דנחום ורבנן (ב"ד):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:1:2
@@ -54775,7 +54775,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:1:2)
 
 
-[אות כו] **ברע"ב ד"ה לא בזפת.**בהרמ"ז כתב שהיא הגי' הנכונה בלא וי"ו משום דהוא ראשית השמנים:
+[אות כו] **ברע"ב ד"ה לא בזפת.** בהרמ"ז כתב שהיא הגי' הנכונה בלא וי"ו משום דהוא ראשית השמנים:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:1:3
@@ -54783,7 +54783,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:1:3)
 
 
-[אות כז] **ברע"ב ד"ה לא בשמן קיק. שמא יטה.**טעם זה כתב הרמב"ם (פ"ה מהל' שבת) וכן מבואר בתוס'. וטעם הב' כתב הרמב"ם בפירושו ולא הזכיר רק טעם ההוא. אבל באמת קשה לי דהא מוכרח דהטעם שמא יטה מהא דאסרינן להדליק בהם נר חנוכה בשבת למ"ד דמותר להשתמש באורה והיינו ע"כ משום שמא יטה וכ"כ הה"מ:
+[אות כז] **ברע"ב ד"ה לא בשמן קיק. שמא יטה.** טעם זה כתב הרמב"ם (פ"ה מהל' שבת) וכן מבואר בתוס'. וטעם הב' כתב הרמב"ם בפירושו ולא הזכיר רק טעם ההוא. אבל באמת קשה לי דהא מוכרח דהטעם שמא יטה מהא דאסרינן להדליק בהם נר חנוכה בשבת למ"ד דמותר להשתמש באורה והיינו ע"כ משום שמא יטה וכ"כ הה"מ:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:1:4
@@ -54791,7 +54791,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:1:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:1:4)
 
 
-[אות כח] **ברע"ב ד"ה ולא בשמן שרפה. דכתיב והנותר.**אע"ג דיכול להנות בשעת שריפה והוי הבערה לצורך כמו שמן חולין. מ"מ כיון דאסרה תורה לכל הנאות זולת בשעת שריפה עיקרו משום מצות שריפה והוי כמו נדרים ונדבות דאין קריבים ביו"ט דמשלחן גבוה קזכו. ריב"א. ולר"י נראה דבתרומה טמאה דאין עושין ממנו דבר לגבוה ל"ש בזה משלחן גבוה קזכו אלא דגזרו חכמים אטו שריפת קדשים. תוס':
+[אות כח] **ברע"ב ד"ה ולא בשמן שרפה. דכתיב והנותר.** אע"ג דיכול להנות בשעת שריפה והוי הבערה לצורך כמו שמן חולין. מ"מ כיון דאסרה תורה לכל הנאות זולת בשעת שריפה עיקרו משום מצות שריפה והוי כמו נדרים ונדבות דאין קריבים ביו"ט דמשלחן גבוה קזכו. ריב"א. ולר"י נראה דבתרומה טמאה דאין עושין ממנו דבר לגבוה ל"ש בזה משלחן גבוה קזכו אלא דגזרו חכמים אטו שריפת קדשים. תוס':
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:1:5
@@ -54799,7 +54799,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:1:5](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:1:5)
 
 
-[אות ל] **שם בהרע"ב ד"ה וחכ"א אחד מבושל. דשרי להדליק בחלב מבושל כשמערב בו שמן.**אף דבכל פסולי שמנים לא מהני ליתן בו שמן כ"ש. היינו דגזרינן דלמא אתי לאדלוקי בעינייהו (ולא חשיב גזירה לגזירה דודאי יטה כיון דאינו נמשך אחר הפתילה) אבל בחלב מהותך דאסור רק משום גזירה אטו שאינו מהותך (ולא הוי גזירה לגזירה כנ"ל תוס' (דף כ"ג ע"ב) ד"ה גזירה) מש"ה בנתן לתוכו שמן כל שהוא הוי גזירה לגזירה. גמ' (דף כ"א ע"א):
+[אות ל] **שם בהרע"ב ד"ה וחכ"א אחד מבושל. דשרי להדליק בחלב מבושל כשמערב בו שמן.** אף דבכל פסולי שמנים לא מהני ליתן בו שמן כ"ש. היינו דגזרינן דלמא אתי לאדלוקי בעינייהו (ולא חשיב גזירה לגזירה דודאי יטה כיון דאינו נמשך אחר הפתילה) אבל בחלב מהותך דאסור רק משום גזירה אטו שאינו מהותך (ולא הוי גזירה לגזירה כנ"ל תוס' (דף כ"ג ע"ב) ד"ה גזירה) מש"ה בנתן לתוכו שמן כל שהוא הוי גזירה לגזירה. גמ' (דף כ"א ע"א):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:1:6
@@ -54807,7 +54807,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:1:6](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:1:6)
 
 
-[אות לא] **שם בא"ד ולא נתברר לחכמי הש"ס.**ולא אמרי' דתנא בתרא לטפויי אתא כיון דאיכא למימר דלא אתא לטפויי אלא אנחום המדי תוס' ד"ה א"ב (דף כ"ד ע"ב). ועמ"ש בגליון (פ"א דעירובין מ"ב):
+[אות לא] **שם בא"ד ולא נתברר לחכמי הש"ס.** ולא אמרי' דתנא בתרא לטפויי אתא כיון דאיכא למימר דלא אתא לטפויי אלא אנחום המדי תוס' ד"ה א"ב (דף כ"ד ע"ב). ועמ"ש בגליון (פ"א דעירובין מ"ב):
 
 
 
@@ -54818,7 +54818,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:2:1)
 
 
-[אות לב] **במשנה בשמן שריפה ביו"ט.**מסתפקנא אם רשאי להדליק בעיו"ט שמנים שאין נמשכים אחר הפתילה והם תרומה שנטמאת. די"ל כיון דאין נמשכים חיישי' שמא יטה ונמצא שורף שמן שריפה ביו"ט, ולכאורה יש הכרע מסוגיא דלא חיישי' לזה דהרי רבה מפרש למתני' דלעיל ולא בשמן שריפה דמיירי בע"ש דעלמא מתוך שמצוה עליו לבערו חיישינן שמא יטה. ופריך ליה אביי אלא מעתה בי"ט לישתרי אלמה תנן אין מדליקין בש"ש ביו"ט. ובתוס' שם כתבו בשם הרשב"א אף דאביי לנפשיה ס"ל דאין מדליקין שמן שריפה ביו"ט דאין מדליקים קדשים ביו"ט מ"מ פריך ליה דמה שייך יו"ט למתני הכא כיון דביו"ט טעמא אחרינא הוא ע"ש (ומזה קשה לי על תוס' שם ד"ה גזירה י"ט אטו שבת וקשה להרשב"א הא דתני (בפ"ב דביצה) מעשה ושאל ר"ט עליה ועל החלה שנטמאת וכו' הא להרשב"א לשיטתיה לק"מ די"ל דס"ל לרבה ג"כ הדין דאין שורפין תרומה טהורה ביו"ט משום דאין שורפין קדשים ביו"ט אלא דאי אפשר לפרש כן במתני' דמה שייך למתני הכא אע"כ דמיירי בעיו"ט ומשום גזירה יו"ט אטו שבת וצ"ע) והרווחנו בזה ליישב ג"כ קושיות תוס' דלרבה דגזרו בש"ש יו"ט אטו שבת ואמאי לא גזרינן בכל השמנים שאין נמשכים אחר הפתילה יו"ט אטו שבת ולפי הנ"ל דדוקא בש"ש דבי"ט עצמו מדינא אין מדליקים ומש"ה אם יראו דמדליקין בעי"ט מה שאין מדליקים בי"ט. יתירו ג"כ להדליק בע"ש. ונכון בעזה"י. אח"כ ראיתי במאור שכ"כ אבל לא ידעתי דבתחלת דברי המאור אין מורה כן אלא כתוס' דלרבה אין בשריפת ת"ט איסור בי"ט וחילוק בין שמן לההיא דחלה שנטמאה. וסוף דבריו נוטים ממש לדברינו דגם לרבה אסור ת"ט משום שריפת קדשים אלא דל"ש למתני' בפרקין וע"כ דמיירי בעי"ט ע"ש ואולי יש חיסור לשון והוא כמו ב' תירוצים. ולכאורה קשה דהא מ"מ יש לפרש דמתני' מיירי בעי"ט וכיון דמצוה עליו לבערו חיישינן שמא יטה והוי שורף ש"ש ביו"ט ושייך שפיר למתני הכא כיון דחד טעמא עם שבת דכמו דאסור בע"ש אסור ג"כ בעי"ט, אלא ע"כ מוכח כיון דמדינא מותר להבעיר תרומה טמאה בי"ט דהא יכול להנות בשעת שריפה אלא דאסור אטו קדשים מש"ה לא חיישינן לשמא יטה כיון דגם אם יטה ליכא איסור מדינא. ולשיטת הריב"א הנ"ל דשריפת ת"ט בי"ט הוי דאורייתא יקשה כנ"ל דהא תרוצא א' דתוס' שם דאביי ורבא קיימיה רק על דינא דאין שורפין קדשים בי"ט אבל לא ס"ל דת"ט אין שורפין דל"ס להו הגזירה אטו קדשים הא זהו ל"ש להריב"א דת"ט הוי ג"כ בכלל קדשים בזה ועל תרוצא דהרשב"א ג"כ לריב"א קשה כנ"ל זולת דנימא דס"ל לאביי דביו"ט דאיסור לאו ל"ש למגזר שמא יטה וצ"ע. מ"מ י"ל דדוקא בשמנים טובים דהחשש הוא שמא יטה אינו קרוב לודאי אלא כיון דמצווה עליו לבערו חיישינן שמא יטה בזה לא חיישינן בעי"ט. אבל באין נמשכים אחר הפתילה דודאי יטה כמ"ש תוס' הנ"ל י"ל דגם בעי"ט אסור דאם יטה הוי שורף שמן שריפה בי"ט וצ"ע לדינא:
+[אות לב] **במשנה בשמן שריפה ביו"ט.** מסתפקנא אם רשאי להדליק בעיו"ט שמנים שאין נמשכים אחר הפתילה והם תרומה שנטמאת. די"ל כיון דאין נמשכים חיישי' שמא יטה ונמצא שורף שמן שריפה ביו"ט, ולכאורה יש הכרע מסוגיא דלא חיישי' לזה דהרי רבה מפרש למתני' דלעיל ולא בשמן שריפה דמיירי בע"ש דעלמא מתוך שמצוה עליו לבערו חיישינן שמא יטה. ופריך ליה אביי אלא מעתה בי"ט לישתרי אלמה תנן אין מדליקין בש"ש ביו"ט. ובתוס' שם כתבו בשם הרשב"א אף דאביי לנפשיה ס"ל דאין מדליקין שמן שריפה ביו"ט דאין מדליקים קדשים ביו"ט מ"מ פריך ליה דמה שייך יו"ט למתני הכא כיון דביו"ט טעמא אחרינא הוא ע"ש (ומזה קשה לי על תוס' שם ד"ה גזירה י"ט אטו שבת וקשה להרשב"א הא דתני (בפ"ב דביצה) מעשה ושאל ר"ט עליה ועל החלה שנטמאת וכו' הא להרשב"א לשיטתיה לק"מ די"ל דס"ל לרבה ג"כ הדין דאין שורפין תרומה טהורה ביו"ט משום דאין שורפין קדשים ביו"ט אלא דאי אפשר לפרש כן במתני' דמה שייך למתני הכא אע"כ דמיירי בעיו"ט ומשום גזירה יו"ט אטו שבת וצ"ע) והרווחנו בזה ליישב ג"כ קושיות תוס' דלרבה דגזרו בש"ש יו"ט אטו שבת ואמאי לא גזרינן בכל השמנים שאין נמשכים אחר הפתילה יו"ט אטו שבת ולפי הנ"ל דדוקא בש"ש דבי"ט עצמו מדינא אין מדליקים ומש"ה אם יראו דמדליקין בעי"ט מה שאין מדליקים בי"ט. יתירו ג"כ להדליק בע"ש. ונכון בעזה"י. אח"כ ראיתי במאור שכ"כ אבל לא ידעתי דבתחלת דברי המאור אין מורה כן אלא כתוס' דלרבה אין בשריפת ת"ט איסור בי"ט וחילוק בין שמן לההיא דחלה שנטמאה. וסוף דבריו נוטים ממש לדברינו דגם לרבה אסור ת"ט משום שריפת קדשים אלא דל"ש למתני' בפרקין וע"כ דמיירי בעי"ט ע"ש ואולי יש חיסור לשון והוא כמו ב' תירוצים. ולכאורה קשה דהא מ"מ יש לפרש דמתני' מיירי בעי"ט וכיון דמצוה עליו לבערו חיישינן שמא יטה והוי שורף ש"ש ביו"ט ושייך שפיר למתני הכא כיון דחד טעמא עם שבת דכמו דאסור בע"ש אסור ג"כ בעי"ט, אלא ע"כ מוכח כיון דמדינא מותר להבעיר תרומה טמאה בי"ט דהא יכול להנות בשעת שריפה אלא דאסור אטו קדשים מש"ה לא חיישינן לשמא יטה כיון דגם אם יטה ליכא איסור מדינא. ולשיטת הריב"א הנ"ל דשריפת ת"ט בי"ט הוי דאורייתא יקשה כנ"ל דהא תרוצא א' דתוס' שם דאביי ורבא קיימיה רק על דינא דאין שורפין קדשים בי"ט אבל לא ס"ל דת"ט אין שורפין דל"ס להו הגזירה אטו קדשים הא זהו ל"ש להריב"א דת"ט הוי ג"כ בכלל קדשים בזה ועל תרוצא דהרשב"א ג"כ לריב"א קשה כנ"ל זולת דנימא דס"ל לאביי דביו"ט דאיסור לאו ל"ש למגזר שמא יטה וצ"ע. מ"מ י"ל דדוקא בשמנים טובים דהחשש הוא שמא יטה אינו קרוב לודאי אלא כיון דמצווה עליו לבערו חיישינן שמא יטה בזה לא חיישינן בעי"ט. אבל באין נמשכים אחר הפתילה דודאי יטה כמ"ש תוס' הנ"ל י"ל דגם בעי"ט אסור דאם יטה הוי שורף שמן שריפה בי"ט וצ"ע לדינא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:2:2
@@ -54826,7 +54826,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:2:2)
 
 
-[אות לג] **בהרע"ב ד"ה ובנפט. מין זפת הוא ולבן.**עי' בס' ש"ל דתיבת לבן ט"ס דהרי הר"ב כתב אח"כ וחוץ משמן אפרסמון ונפט לבן אע"כ דנפט דמתני' לאו היינו נפט לבן ע"ש:
+[אות לג] **בהרע"ב ד"ה ובנפט. מין זפת הוא ולבן.** עי' בס' ש"ל דתיבת לבן ט"ס דהרי הר"ב כתב אח"כ וחוץ משמן אפרסמון ונפט לבן אע"כ דנפט דמתני' לאו היינו נפט לבן ע"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:2:3
@@ -54834,7 +54834,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:2:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:2:3)
 
 
-[אות לד] **שם בא"ד והמסתפק ממנו.**בתוס' (פ"ב דביצה דף כ"ב) כתבו דאין החיוב מפני שממהר כבוי דזהו לא הוי רק גרם כיבוי דאינו חייב (עי' לקמן פט"ז מ"ה) אלא ה"ט דבאותה שעה שהוא מסתפק ממנה מכבה קצת ומכהה אורו דלא יכול לאנהורי כולי האי כי איכא שמן מועט בנר. והרא"ש כתב דלפ"ז יקשה הא בסמוך מ"ד בשפופרת שע"פ הנר דבזה כשמסתפק מהשפופרת אינו מכחיש מאור הנר כלל וליכא אלא משום מהירת הכיבוי. אלא העיקר דע"כ לא שריא לקמן פט"ז אלא משום דאינו נוגע בדבר הדולק אלא עושה דבר החוצה לה הגורם את הכיבוי כשמגיע שמה הדליקה אבל הכא השמן והפתילה שתיהן גורמים את הדליקה והממעט מא' מהן וממהר הכיבוי חייב. ע"ש:
+[אות לד] **שם בא"ד והמסתפק ממנו.** בתוס' (פ"ב דביצה דף כ"ב) כתבו דאין החיוב מפני שממהר כבוי דזהו לא הוי רק גרם כיבוי דאינו חייב (עי' לקמן פט"ז מ"ה) אלא ה"ט דבאותה שעה שהוא מסתפק ממנה מכבה קצת ומכהה אורו דלא יכול לאנהורי כולי האי כי איכא שמן מועט בנר. והרא"ש כתב דלפ"ז יקשה הא בסמוך מ"ד בשפופרת שע"פ הנר דבזה כשמסתפק מהשפופרת אינו מכחיש מאור הנר כלל וליכא אלא משום מהירת הכיבוי. אלא העיקר דע"כ לא שריא לקמן פט"ז אלא משום דאינו נוגע בדבר הדולק אלא עושה דבר החוצה לה הגורם את הכיבוי כשמגיע שמה הדליקה אבל הכא השמן והפתילה שתיהן גורמים את הדליקה והממעט מא' מהן וממהר הכיבוי חייב. ע"ש:
 
 
 
@@ -54845,7 +54845,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:3:1)
 
 
-[אות לה] **במשנה טומאת אוהלים.**היינו בקבעו וחברו לקרקע דבטל מתורת בגד ואינו מטמא אלא פשתן דגמרינן ממשכן דהוו קבוע. וכ"כ בתוס' והיינו דדייק הרע"ב אם עשה מהן אהל והוי כשאר בית וכו' היינו בקבעו. הרמ"ז והב"ד:
+[אות לה] **במשנה טומאת אוהלים.** היינו בקבעו וחברו לקרקע דבטל מתורת בגד ואינו מטמא אלא פשתן דגמרינן ממשכן דהוו קבוע. וכ"כ בתוס' והיינו דדייק הרע"ב אם עשה מהן אהל והוי כשאר בית וכו' היינו בקבעו. הרמ"ז והב"ד:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:3:2
@@ -54853,7 +54853,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:3:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:3:2)
 
 
-[אות לו] **בהרע"ב ד"ה הבהבה. על השלהבת.**מלשון הקרא זבחי הבהבי (הושע ח'):
+[אות לו] **בהרע"ב ד"ה הבהבה. על השלהבת.** מלשון הקרא זבחי הבהבי (הושע ח'):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:3:3
@@ -54861,7 +54861,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:3:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:3:3)
 
 
-[אות לז] **שם בסוף א"ד מצומצמות עסקינן.**תמוה לי דהא מבואר בסוגיין דהך בבא פלוגתייהו בטומאה מיירי אף ביותר מג' על ג' אלא דפלוגתייהו דמדליקין זה מיירי רק בג' על ג' מצומצמות דבזה דוקא אמר ר"א אין מדליקין דמכי אדליק בה פורתא ונעשה פחות מג' על ג' נעשה שבר כלי כמ"ש הרע"ב. וצע"ג:
+[אות לז] **שם בסוף א"ד מצומצמות עסקינן.** תמוה לי דהא מבואר בסוגיין דהך בבא פלוגתייהו בטומאה מיירי אף ביותר מג' על ג' אלא דפלוגתייהו דמדליקין זה מיירי רק בג' על ג' מצומצמות דבזה דוקא אמר ר"א אין מדליקין דמכי אדליק בה פורתא ונעשה פחות מג' על ג' נעשה שבר כלי כמ"ש הרע"ב. וצע"ג:
 
 
 
@@ -54872,7 +54872,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:4:1)
 
 
-[אות לח] **בהר"ב ד"ה שפופרת של ביצה. הקליפה הקשה.**במהרי"ל בסופו בליקוטים פי' שהוא קנה אגם. ביצה פירוש בריכה שגדילים בו קנים עכ"ל. והוא מלשון הכתוב היגאה גמא בלא בצה (איוב ח׳:י״א):
+[אות לח] **בהר"ב ד"ה שפופרת של ביצה. הקליפה הקשה.** במהרי"ל בסופו בליקוטים פי' שהוא קנה אגם. ביצה פירוש בריכה שגדילים בו קנים עכ"ל. והוא מלשון הכתוב היגאה גמא בלא בצה (איוב ח׳:י״א):
 
 
 
@@ -54883,7 +54883,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:5:1)
 
 
-[אות לט] **בהר"ב ד"ה ואם בשביל החולה.**כך גירסת הרע"ב והא דלא ערבי' ותני' מפני חולה היינו משום דתלת דרישא הוי עושה מלאכה בשבילו שהוא מתיירא מפני עכו"ם כו' ובשביל החולה היינו לצורך אדם אחר (ש"ל):
+[אות לט] **בהר"ב ד"ה ואם בשביל החולה.** כך גירסת הרע"ב והא דלא ערבי' ותני' מפני חולה היינו משום דתלת דרישא הוי עושה מלאכה בשבילו שהוא מתיירא מפני עכו"ם כו' ובשביל החולה היינו לצורך אדם אחר (ש"ל):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:5:2
@@ -54891,7 +54891,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:5:2)
 
 
-[אות מ] **שם בא"ד האי חולה חולה שיש בו סכנה.**מדנקט הר"ב האי חולה ולא נקט לה כולהו דמפני הפרסיים וכו' כולהו ביש בו סכנה. משמע דס"ל כהר"מ דאינך כולהו סתמא הויין סכנה ועכ"פ ספק סכנה ודלא כרש"י:
+[אות מ] **שם בא"ד האי חולה חולה שיש בו סכנה.** מדנקט הר"ב האי חולה ולא נקט לה כולהו דמפני הפרסיים וכו' כולהו ביש בו סכנה. משמע דס"ל כהר"מ דאינך כולהו סתמא הויין סכנה ועכ"פ ספק סכנה ודלא כרש"י:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:5:3
@@ -54899,7 +54899,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:5:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:5:3)
 
 
-[אות מא] **שם בהרע"ב ד"ה שהוא עושה פחם. שהוא מתכוין לעשותה.**וכ"כ רש"י ולפ"ז במה דקאמר חוץ מן הפתילה דבזה ג"כ פוטר אא"כ דמכבה בשביל לעשות פחם. אבל לענ"ד צ"ע דבסוגיין איתא סתם בפתילה שצריך להבהבה עסקי' וא"כ י"ל דה"ק דמיירי בפתילה שלא הבהבה מבעו"י ובזה אף דהכיבוי עכשיו משום דחס על הפתילה מ"מ כיון דרצונו להדליק אותו לזה מקרי צריכה לגופו דהא אפילו באינו מתכוין למלאכה רק דהוי פסיק רישא אם ניחא ליה חייב אפי' לר"ש וכדאיתא בסוגיא דשבת (דף ק"ג ע"א) דבתולש עולשים לאכילה פחות מכגרוגרת בארעא דידיה חייב משום בונה אפילו לר"ש דאע"ג דלא מתכוון לבנין. מ"מ כיון דהוי פסיק רישא ומקרי מלאכה שצריכה לגופה כיון דניחא ליה בכך. מכש"כ הכא דמכוין למלאכת כיבוי. וכיון דנעשה פחם וניחא ליה מקרי צריכה לגופא. וצל"ע. ומצאתי און לי בדברי תוס' במסכתין (ד' צ"ד ע"א) ד"ה ר"ש וכו' על הפתילה המהובהבת כבר. משמע דאם אינה מהובהבת ומכבה משום דחס על הפתילה חייב:
+[אות מא] **שם בהרע"ב ד"ה שהוא עושה פחם. שהוא מתכוין לעשותה.** וכ"כ רש"י ולפ"ז במה דקאמר חוץ מן הפתילה דבזה ג"כ פוטר אא"כ דמכבה בשביל לעשות פחם. אבל לענ"ד צ"ע דבסוגיין איתא סתם בפתילה שצריך להבהבה עסקי' וא"כ י"ל דה"ק דמיירי בפתילה שלא הבהבה מבעו"י ובזה אף דהכיבוי עכשיו משום דחס על הפתילה מ"מ כיון דרצונו להדליק אותו לזה מקרי צריכה לגופו דהא אפילו באינו מתכוין למלאכה רק דהוי פסיק רישא אם ניחא ליה חייב אפי' לר"ש וכדאיתא בסוגיא דשבת (דף ק"ג ע"א) דבתולש עולשים לאכילה פחות מכגרוגרת בארעא דידיה חייב משום בונה אפילו לר"ש דאע"ג דלא מתכוון לבנין. מ"מ כיון דהוי פסיק רישא ומקרי מלאכה שצריכה לגופה כיון דניחא ליה בכך. מכש"כ הכא דמכוין למלאכת כיבוי. וכיון דנעשה פחם וניחא ליה מקרי צריכה לגופא. וצל"ע. ומצאתי און לי בדברי תוס' במסכתין (ד' צ"ד ע"א) ד"ה ר"ש וכו' על הפתילה המהובהבת כבר. משמע דאם אינה מהובהבת ומכבה משום דחס על הפתילה חייב:
 
 
 
@@ -54910,7 +54910,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:6:1)
 
 
-[אות מב] **במשנה ובהדלקת הנר.**הא דלא תני סתם ובנר כמו דתני ובחלה ולא תני ובהפרשת חלה. התנא רצה לרמז למה דאיתא בתקוני זהר שבעה"ב יתקן את הנרות ואשתו תדליק משום הכי תני ובהדלקת הנר לומר דתיקון לאו עלה רמי (ש"ל):
+[אות מב] **במשנה ובהדלקת הנר.** הא דלא תני סתם ובנר כמו דתני ובחלה ולא תני ובהפרשת חלה. התנא רצה לרמז למה דאיתא בתקוני זהר שבעה"ב יתקן את הנרות ואשתו תדליק משום הכי תני ובהדלקת הנר לומר דתיקון לאו עלה רמי (ש"ל):
 
 
 
@@ -54921,7 +54921,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:7:1)
 
 
-[אות מג] **במשנה אבל מעשרין את הדמאי.**עיין מ"ש לקמן (ר"פ כ"א) על הגליון:
+[אות מג] **במשנה אבל מעשרין את הדמאי.** עיין מ"ש לקמן (ר"פ כ"א) על הגליון:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:7:2
@@ -54929,7 +54929,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:7:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/2:7:2)
 
 
-[אות מד] **שם בתוי"ט ד"ה אין מעשרין וכו'. ומיהו קשיא למה החמירו.**לענ"ד למ"ש תוס' דאף דיעבד אם עירב ע"ת בה"ש לא מהני דדוקא במתני' (ד' פ"ג) דעירובין מקילים בספק עירוב דאוקמי' אחזקתה. דהשתא הוא דנטמאת או נשרף. א"כ ממילא לק"מ דאין הטעם דאין מערבין ע"ת בין השמשות משום איסור מעשה העירוב אלא משום דלא מהני העירוב מספיקא להתיר לילך חוץ לתחומו. ואף לשיטת הרמב"ם דפסק דבדיעבד עירובו עירוב. מ"מ י"ל דחמיר בזה מע"ח דלכתחלה אין מערבין בענין ספק. ואף דבאמת רש"י פי' בהדיא בסוגיין בטעמא דא"מ ע"ת בבה"ש. משום דהוי תיקון דאסמכוה אקרא. י"ל דרש"י לשיטתו דפי' במתני' דס"ל דמשום שבות גזרו בבה"ש מש"ה ג"כ אין מערבין ע"ת. ובאמת י"ל להלכה למאי דקי"ל דמשום שבות ל"ג בה"ש הדין דמערבין ע"ת. ואין מהצורך למה דכ' תוס' בסוגיין בההוא מימרא דרבה אמרו לו שנים צא וערב דלפירש"י דמיירי בע"ת מוכח לחלק בין לכתחלה בין דיעבד די"ל דבאמת דרבה אף לכתחלה קאמר לפי ההלכה דקי"ל משום שבות ל"ג בה"ש אבל הרמב"ם דפסק לדינא דאין מערבין ע"ת בה"ש ובדיעבד מהני נ"ל דהטעם דאין לערב לכתחלה בדרך ספק עירוב. אבל מ"ש התוי"ט דעשאוהו לענין זה כשל תורה שגזרו עלי' בה"ש. לענ"ד אינו נראה דלו יהא דבאמת תחומים דאורייתא הא מ"מ מלאכת העירוב דהוי כמתקן זהו לא הוי רק שבות בעלמא כמו הפרשת תרומה ומעשרות דג"כ דאורייתא ומותר בבה"ש לצורך מצוה. ובתוס' חדשים ראיתי דבר נחמד דספק חשיכה היינו ה"ש דעיולי יומא וספק אינה חשיכה היינו בה"ש דאפוקי יומא. ועי' במג"א (סי' שמ"ב). וקשה לי איך כייל במתני' זו וטומנין את החמין הא בסוגיא פרכינן דבה"ש נמי נגזור שמא ימצא קדרה צוננת וירתיחנה ומשנינן סתם קדרות רותחות בה"ש וזהו לא שייך בבה"ש דאפוקי יומא וצ"ע. ואולי י"ל דביה"ש דאפוקי יומא כיון דהזמן מועט עד הלילה לא בהיל כ"כ ולא ירתיחנה:
+[אות מד] **שם בתוי"ט ד"ה אין מעשרין וכו'. ומיהו קשיא למה החמירו.** לענ"ד למ"ש תוס' דאף דיעבד אם עירב ע"ת בה"ש לא מהני דדוקא במתני' (ד' פ"ג) דעירובין מקילים בספק עירוב דאוקמי' אחזקתה. דהשתא הוא דנטמאת או נשרף. א"כ ממילא לק"מ דאין הטעם דאין מערבין ע"ת בין השמשות משום איסור מעשה העירוב אלא משום דלא מהני העירוב מספיקא להתיר לילך חוץ לתחומו. ואף לשיטת הרמב"ם דפסק דבדיעבד עירובו עירוב. מ"מ י"ל דחמיר בזה מע"ח דלכתחלה אין מערבין בענין ספק. ואף דבאמת רש"י פי' בהדיא בסוגיין בטעמא דא"מ ע"ת בבה"ש. משום דהוי תיקון דאסמכוה אקרא. י"ל דרש"י לשיטתו דפי' במתני' דס"ל דמשום שבות גזרו בבה"ש מש"ה ג"כ אין מערבין ע"ת. ובאמת י"ל להלכה למאי דקי"ל דמשום שבות ל"ג בה"ש הדין דמערבין ע"ת. ואין מהצורך למה דכ' תוס' בסוגיין בההוא מימרא דרבה אמרו לו שנים צא וערב דלפירש"י דמיירי בע"ת מוכח לחלק בין לכתחלה בין דיעבד די"ל דבאמת דרבה אף לכתחלה קאמר לפי ההלכה דקי"ל משום שבות ל"ג בה"ש אבל הרמב"ם דפסק לדינא דאין מערבין ע"ת בה"ש ובדיעבד מהני נ"ל דהטעם דאין לערב לכתחלה בדרך ספק עירוב. אבל מ"ש התוי"ט דעשאוהו לענין זה כשל תורה שגזרו עלי' בה"ש. לענ"ד אינו נראה דלו יהא דבאמת תחומים דאורייתא הא מ"מ מלאכת העירוב דהוי כמתקן זהו לא הוי רק שבות בעלמא כמו הפרשת תרומה ומעשרות דג"כ דאורייתא ומותר בבה"ש לצורך מצוה. ובתוס' חדשים ראיתי דבר נחמד דספק חשיכה היינו ה"ש דעיולי יומא וספק אינה חשיכה היינו בה"ש דאפוקי יומא. ועי' במג"א (סי' שמ"ב). וקשה לי איך כייל במתני' זו וטומנין את החמין הא בסוגיא פרכינן דבה"ש נמי נגזור שמא ימצא קדרה צוננת וירתיחנה ומשנינן סתם קדרות רותחות בה"ש וזהו לא שייך בבה"ש דאפוקי יומא וצ"ע. ואולי י"ל דביה"ש דאפוקי יומא כיון דהזמן מועט עד הלילה לא בהיל כ"כ ולא ירתיחנה:
 
 
 
@@ -54943,7 +54943,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:1:1)
 
 
-[אות מה] **במשנה. עד שיגרוף.**יש לעיין דמ"מ נגזור שמא יגיס בה דחייב משום מבשל כמו באונין של פשתן באינה טוחה כמ"ש הרע"ב (פ"א מ"ו) ועי' בהרשב"א בחי' (פ"ק) אההיא דאמרינן בעקורה וטוחה דלפי תירוצו בתרא מיירי דהכא בנתבשל כמאכל בן דרוסאי דבזה אף אם יגיס א"ח משום מבשל ע"ש לפ"ז בלא הגיע למאכל ב"ד אסור להשהות אף בגרופה. אולם הרשב"א בחי' כאן האריך אם מותר להשהות בגרופה בלא הגיע למאכל ב"ד אי חיישי' לחיתוי ולא הזכיר כלל דמחששא דשמא יגיס יש מקום לאסור בלא הגיע למאכל ב"ד וצ"ע. ויש לדחוק דספיקו דהרשב"א בטוחה דל"ש שמא יגיס אם מ"מ אסור בגרופה קודם שנתבשל כמאב"ד משום חששא דחיתוי. אח"כ ראיתי דבכ"מ (רפ"ט מהלכות שבת) במ"ש שם בשם הרמ"ך מבואר דעתו דקודם מאב"ד אסור לשהות ולא מהני גו"ק דשמא יגיס וחייב משום מבשל. וחידוש בעיני דבש"ע (סי' רכ"ג ס"א) נקט בפשיטות ולא הוזכרו אלא גו"ק כשהתחיל להתבשל ולא הגיע למאב"ד. והאחרונים כולם שתקו ולא הערו. דלהרשב"א וכן לדעת הרמ"ך אסור משום שמא יגיס. וביותר דהא מ"ש הרא"ש בשם רבינו יונה דמה דקתני אין צולין בשר וכו' וכמה כדי שיצולו מבעוד יום כמאב"ד אתיא בין לחנניא בין לרבנן וכו' ולרבנן בגרוף הרי דאף בגרוף צריך שיצולו מבע"י כמאב"ד וצ"ע:
+[אות מה] **במשנה. עד שיגרוף.** יש לעיין דמ"מ נגזור שמא יגיס בה דחייב משום מבשל כמו באונין של פשתן באינה טוחה כמ"ש הרע"ב (פ"א מ"ו) ועי' בהרשב"א בחי' (פ"ק) אההיא דאמרינן בעקורה וטוחה דלפי תירוצו בתרא מיירי דהכא בנתבשל כמאכל בן דרוסאי דבזה אף אם יגיס א"ח משום מבשל ע"ש לפ"ז בלא הגיע למאכל ב"ד אסור להשהות אף בגרופה. אולם הרשב"א בחי' כאן האריך אם מותר להשהות בגרופה בלא הגיע למאכל ב"ד אי חיישי' לחיתוי ולא הזכיר כלל דמחששא דשמא יגיס יש מקום לאסור בלא הגיע למאכל ב"ד וצ"ע. ויש לדחוק דספיקו דהרשב"א בטוחה דל"ש שמא יגיס אם מ"מ אסור בגרופה קודם שנתבשל כמאב"ד משום חששא דחיתוי. אח"כ ראיתי דבכ"מ (רפ"ט מהלכות שבת) במ"ש שם בשם הרמ"ך מבואר דעתו דקודם מאב"ד אסור לשהות ולא מהני גו"ק דשמא יגיס וחייב משום מבשל. וחידוש בעיני דבש"ע (סי' רכ"ג ס"א) נקט בפשיטות ולא הוזכרו אלא גו"ק כשהתחיל להתבשל ולא הגיע למאב"ד. והאחרונים כולם שתקו ולא הערו. דלהרשב"א וכן לדעת הרמ"ך אסור משום שמא יגיס. וביותר דהא מ"ש הרא"ש בשם רבינו יונה דמה דקתני אין צולין בשר וכו' וכמה כדי שיצולו מבעוד יום כמאב"ד אתיא בין לחנניא בין לרבנן וכו' ולרבנן בגרוף הרי דאף בגרוף צריך שיצולו מבע"י כמאב"ד וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:1:2
@@ -54951,7 +54951,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:1:2)
 
 
-[אות מו] **שם בהרע"ב ד"ה או שיתן. ורע לו מותר להשהותו.**ודוקא להשהותו אבל להחזיר אף במצטמק ורע לו אסור אא"כ גרופה וקטומה. ועוד חמיר לענין חזרה דאף בגרוף אינו מותר אלא על גבה אבל תוכה אסור משא"כ בשהייה היכא דבעינן גרוף מהני ג"כ להשהות בתוכה:
+[אות מו] **שם בהרע"ב ד"ה או שיתן. ורע לו מותר להשהותו.** ודוקא להשהותו אבל להחזיר אף במצטמק ורע לו אסור אא"כ גרופה וקטומה. ועוד חמיר לענין חזרה דאף בגרוף אינו מותר אלא על גבה אבל תוכה אסור משא"כ בשהייה היכא דבעינן גרוף מהני ג"כ להשהות בתוכה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:1:3
@@ -54959,7 +54959,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:1:3)
 
 
-[אות מז] **שם בהרע"ב ד"ה וב"ה אומרים. אבל לאחר שהניחן בקרקע.**תמוה לי הא בסוגיין איכא ב' לישני דלל"ק בעי ב' לטיבותא עודן בידו ודעתו להחזיר. ולל"ב אינו אסור אלא בב' לריעותא. הניח ע"ג קרקע ואין דעתו להחזיר וא"כ או דהו"ל להרע"ב לכתוב דבעי' ג"כ דעתו להחזיר [או] דהו"ל לכתוב דעג"ק אסור בלא היה דעתו להחזיר וצ"ע:
+[אות מז] **שם בהרע"ב ד"ה וב"ה אומרים. אבל לאחר שהניחן בקרקע.** תמוה לי הא בסוגיין איכא ב' לישני דלל"ק בעי ב' לטיבותא עודן בידו ודעתו להחזיר. ולל"ב אינו אסור אלא בב' לריעותא. הניח ע"ג קרקע ואין דעתו להחזיר וא"כ או דהו"ל להרע"ב לכתוב דבעי' ג"כ דעתו להחזיר [או] דהו"ל לכתוב דעג"ק אסור בלא היה דעתו להחזיר וצ"ע:
 
 
 
@@ -54970,7 +54970,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:2:1)
 
 
-[אות מח] **בהרע"ב ד"ה כופח. שפיתת קדרה אחת.**ומש"ה דייק התנא הכא דתני ה"ז ככירים בלשון כפל ע"ש שמשמשת בב' קדירות בכפליים ככופח (הרמ"ז):
+[אות מח] **בהרע"ב ד"ה כופח. שפיתת קדרה אחת.** ומש"ה דייק התנא הכא דתני ה"ז ככירים בלשון כפל ע"ש שמשמשת בב' קדירות בכפליים ככופח (הרמ"ז):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:2:2
@@ -54978,7 +54978,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:2:2)
 
 
-[אות מט] **שם בתוי"ט ד"ה לא יתן. והלכך כל דשרי בכירה.**ומ"מ יש חילוק דבכירה אף היכא דאסור להשהות מ"מ מותר לסמוך אף באינו גרוף ובתנור אסור לסמוך אף בגרוף וכן בכופח בהסיקו בגפת ובעצים:
+[אות מט] **שם בתוי"ט ד"ה לא יתן. והלכך כל דשרי בכירה.** ומ"מ יש חילוק דבכירה אף היכא דאסור להשהות מ"מ מותר לסמוך אף באינו גרוף ובתנור אסור לסמוך אף בגרוף וכן בכופח בהסיקו בגפת ובעצים:
 
 
 
@@ -54989,7 +54989,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:3:1)
 
 
-[אות נ] **במשנה בצד המיחם.**ובדיעבד חייב חטאת (כן מבואר בגמ'):
+[אות נ] **במשנה בצד המיחם.** ובדיעבד חייב חטאת (כן מבואר בגמ'):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:3:2
@@ -54997,7 +54997,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:3:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:3:2)
 
 
-[אות נא] **בהרע"ב ד"ה ולא יפקיענה. דגזרינן תולדות חמה.**אבל בחמה עצמה מותר להחם דל"ש לגזור חמה אטו אור:
+[אות נא] **בהרע"ב ד"ה ולא יפקיענה. דגזרינן תולדות חמה.** אבל בחמה עצמה מותר להחם דל"ש לגזור חמה אטו אור:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:3:3
@@ -55005,7 +55005,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:3:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:3:3)
 
 
-[אות נב] **שם בהרע"ב ד"ה לא יטמיננה. דגזר חול אטו רמץ.**אבל הפקעת סודרים ל"ג אטו רמץ דסודרים לא דמי לרמץ. תוס'. וק"ל הא גם בחול לא אסור לר"י רק דרך הטמנה וא"כ הפקעת סודרים דלא הוי הטמנה שרי עי' בתוס' ד"ה ואין מגלגלין דכתבו להדיא דלגלגל על חול שרי. ואי דס"ל דמדלא קתני ולא יטמיננה בסודרים משמע דבסודר אפילו דרך הטמנה א"כ מה תירצו בזה דסודר ל"ד לרמץ הא הטמנה בדבר המוסיף אסור בכל מילי וכי חמי טבריא דומה לרמץ. וצל"ע:
+[אות נב] **שם בהרע"ב ד"ה לא יטמיננה. דגזר חול אטו רמץ.** אבל הפקעת סודרים ל"ג אטו רמץ דסודרים לא דמי לרמץ. תוס'. וק"ל הא גם בחול לא אסור לר"י רק דרך הטמנה וא"כ הפקעת סודרים דלא הוי הטמנה שרי עי' בתוס' ד"ה ואין מגלגלין דכתבו להדיא דלגלגל על חול שרי. ואי דס"ל דמדלא קתני ולא יטמיננה בסודרים משמע דבסודר אפילו דרך הטמנה א"כ מה תירצו בזה דסודר ל"ד לרמץ הא הטמנה בדבר המוסיף אסור בכל מילי וכי חמי טבריא דומה לרמץ. וצל"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:3:4
@@ -55013,7 +55013,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:3:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:3:4)
 
 
-[אות נג] **שם בתוי"ט ד"ה ולא יפקיענה. ובערוך ערך כו'.**נ"ב מדברי הרמב"ם (פ"ט) דייקא הכי דכתב המפקיע את הביצה בבגד חם או בחול ובאבק דרכים. ומדכיילינהו בחדא מחתא משמע בגד דומיא דחול ואינו שוברו (ש"ל):
+[אות נג] **שם בתוי"ט ד"ה ולא יפקיענה. ובערוך ערך כו'.** נ"ב מדברי הרמב"ם (פ"ט) דייקא הכי דכתב המפקיע את הביצה בבגד חם או בחול ובאבק דרכים. ומדכיילינהו בחדא מחתא משמע בגד דומיא דחול ואינו שוברו (ש"ל):
 
 
 
@@ -55024,7 +55024,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:4:1)
 
 
-[אות נד] **במשנה שעשו אנשי טבריא.**תמוה לי דלא ביאר הרע"ב כלל אהיכא קאי הך מעשה. דלפי הטעם דכ' הרע"ב במ"ג דר"י מודה דלא יטמיננה בחול משום שמא יטמין ברמץ קאי עלה המעשה זו להוכיח זה דבדרך הטמנה אסור. ולאידך טעמא שכ' הרע"ב במ"ג דהא דמודה ר"י דלא יטמיננה בחול משום שמא יזיז עפר וזה לא שייך במעשה זו. ע"כ דקאי ארישא דחכמים באו להוכיח ממעשה זו דתולדת חמה אסור. (ומוכח באמת דהך מעשה לא היה בהטמנה אלא דהמים באו לשם בשבת ונתבשלו ועי' במהר"מ לובלין). ור"י ס"ל דליכא ראיה דחמי טבריא הוו תולדה דאור דחלפי ועברי אפתחא דגיהנם וכך מבואר בסוגיין:
+[אות נד] **במשנה שעשו אנשי טבריא.** תמוה לי דלא ביאר הרע"ב כלל אהיכא קאי הך מעשה. דלפי הטעם דכ' הרע"ב במ"ג דר"י מודה דלא יטמיננה בחול משום שמא יטמין ברמץ קאי עלה המעשה זו להוכיח זה דבדרך הטמנה אסור. ולאידך טעמא שכ' הרע"ב במ"ג דהא דמודה ר"י דלא יטמיננה בחול משום שמא יזיז עפר וזה לא שייך במעשה זו. ע"כ דקאי ארישא דחכמים באו להוכיח ממעשה זו דתולדת חמה אסור. (ומוכח באמת דהך מעשה לא היה בהטמנה אלא דהמים באו לשם בשבת ונתבשלו ועי' במהר"מ לובלין). ור"י ס"ל דליכא ראיה דחמי טבריא הוו תולדה דאור דחלפי ועברי אפתחא דגיהנם וכך מבואר בסוגיין:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:4:2
@@ -55032,9 +55032,9 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:4:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:4:2)
 
 
-[אות נה] **שם בהרע"ב ד"ה סלון. שאסורים לרחוץ בהם כל הגוף.**מבואר דאילו הוחמו מעיו"ט שרי לרחוץ בהם כל הגוף. וכ"כ הרע"ב להדיא (פ"ב דביצה מ"ה). וזהו דעת הרי"ף והרמב"ם אבל דעת תוס' דאסור. והא דמוכח ממתני' דיש חילוק בין הוחמו מעיו"ט להוחמו ביו"ט היינו להשתטף בהם כל גופו דבזה גם בשבת מותר בהוחמו מע"ש ומתני' כר"ש דס"ל הכי בברייתא (אבל להלכה קי"ל כר"י בברייתא דאף שיטוף אסור):
-**ומ"מ**קשה לי על הרע"ב דמפרש למשנתינו דלצדדים קתני דכחמים שהוחמו בשבת היינו לרחיצת פניו ידיו ורגליו וכחמים שהוחמו ביו"ט היינו לרחיצת כל גופו וכ"כ הרמב"ם בפי' והרי בסוגיין פרכינן לה מאי רחיצה אילימא רחיצת כל גופו הא חמים שהוחמו מע"ש ג"כ אסור אלא ברחיצת פניו וכו' הא חמים שהוחמו ביו"ט מותר ומשנינן להשתטף כל גופו עסקינן. הרי דלא רצו לפרש דמתני' לצדדים קתני וה"ל להר"ב לפרש דלהשתטף עסקינן. ואפשר לדחות כיון דלהלכה קי"ל כר"י דגם שיטוף אסור בחמים שהוחמו בע"ש ניחא ליה להרע"ב יותר לפרש כפי ההלכתא ובדרך לצדדים קתני. ודוחק:
-**ולשיטת**תוס' הנ"ל מהך בבא עצמה דכחמים שהוחמו ביו"ט ג"כ מוכרח דמיירי בשיטוף דהא לענין רחיצה אין חילוק בין הוחמו ביו"ט להוחמו בעיו"ט דכל גופו אף בהוחמו מעיו"ט אסור ופניו יו"ר גם בהוחמו ביו"ט שרי. והא דפרכינן בסוגיא מכח הרישא כנ"ל ולא פריך מסיפא כתבו התוס' דדרך הש"ס כמה דיכול לדקדק מרישא מדקדק וכ"כ הרשב"א בחי' אבל קשה לי הא הרשב"א בחי' בד"ה ואצ"ל חמין שהוחמו ביו"ט כתב דמדלא קתני וה"ה לחמים שהוחמו מעיו"ט שמעינן דהוחמו מעיו"ט רוחץ בהם כל גופו אבר אבר והרי"ף התיר לרחוץ כל גופו עכ"ל. הרי דס"ל להרשב"א דעכ"פ מוכח מברייתא זו דכל גופו אבר אבר שרי (וכך נראה מסברא ג"כ כפי מה שביאר הר"ן מחלוקת תוס' והרי"ף דכיון דס"ל לתוס' דלהחם חמים לרחיצת כל גופו ביו"ט אסור מדאורייתא ממילא בחמים שהוחמו מעיו"ט אסור ברחיצת כל גופו וכמו בשבת ע"ש. והרי הרשב"א בחי' ביאר דאף להתוספות מ"מ שרי מדאורייתא להחם ביו"ט לרחיצת כל גופו אבר אבר ע"ש א"כ ממילא שרי בהוחמו מעיו"ט) וא"כ ממילא ל"ק לקושית תוס' הנ"ל דהא מסיפא לא הו"מ לדקדק די"ל דמיירי ברחיצת כ"ג אבר אבר דבהוחמו מעי"ט שרי ובהוחמו בי"ט אסור. לזה מדייק מרישא דבהוחמו מע"ש אסור ג"כ אבר אבר. וצע"ג:
+[אות נה] **שם בהרע"ב ד"ה סלון. שאסורים לרחוץ בהם כל הגוף.** מבואר דאילו הוחמו מעיו"ט שרי לרחוץ בהם כל הגוף. וכ"כ הרע"ב להדיא (פ"ב דביצה מ"ה). וזהו דעת הרי"ף והרמב"ם אבל דעת תוס' דאסור. והא דמוכח ממתני' דיש חילוק בין הוחמו מעיו"ט להוחמו ביו"ט היינו להשתטף בהם כל גופו דבזה גם בשבת מותר בהוחמו מע"ש ומתני' כר"ש דס"ל הכי בברייתא (אבל להלכה קי"ל כר"י בברייתא דאף שיטוף אסור):
+**ומ"מ** קשה לי על הרע"ב דמפרש למשנתינו דלצדדים קתני דכחמים שהוחמו בשבת היינו לרחיצת פניו ידיו ורגליו וכחמים שהוחמו ביו"ט היינו לרחיצת כל גופו וכ"כ הרמב"ם בפי' והרי בסוגיין פרכינן לה מאי רחיצה אילימא רחיצת כל גופו הא חמים שהוחמו מע"ש ג"כ אסור אלא ברחיצת פניו וכו' הא חמים שהוחמו ביו"ט מותר ומשנינן להשתטף כל גופו עסקינן. הרי דלא רצו לפרש דמתני' לצדדים קתני וה"ל להר"ב לפרש דלהשתטף עסקינן. ואפשר לדחות כיון דלהלכה קי"ל כר"י דגם שיטוף אסור בחמים שהוחמו בע"ש ניחא ליה להרע"ב יותר לפרש כפי ההלכתא ובדרך לצדדים קתני. ודוחק:
+**ולשיטת** תוס' הנ"ל מהך בבא עצמה דכחמים שהוחמו ביו"ט ג"כ מוכרח דמיירי בשיטוף דהא לענין רחיצה אין חילוק בין הוחמו ביו"ט להוחמו בעיו"ט דכל גופו אף בהוחמו מעיו"ט אסור ופניו יו"ר גם בהוחמו ביו"ט שרי. והא דפרכינן בסוגיא מכח הרישא כנ"ל ולא פריך מסיפא כתבו התוס' דדרך הש"ס כמה דיכול לדקדק מרישא מדקדק וכ"כ הרשב"א בחי' אבל קשה לי הא הרשב"א בחי' בד"ה ואצ"ל חמין שהוחמו ביו"ט כתב דמדלא קתני וה"ה לחמים שהוחמו מעיו"ט שמעינן דהוחמו מעיו"ט רוחץ בהם כל גופו אבר אבר והרי"ף התיר לרחוץ כל גופו עכ"ל. הרי דס"ל להרשב"א דעכ"פ מוכח מברייתא זו דכל גופו אבר אבר שרי (וכך נראה מסברא ג"כ כפי מה שביאר הר"ן מחלוקת תוס' והרי"ף דכיון דס"ל לתוס' דלהחם חמים לרחיצת כל גופו ביו"ט אסור מדאורייתא ממילא בחמים שהוחמו מעיו"ט אסור ברחיצת כל גופו וכמו בשבת ע"ש. והרי הרשב"א בחי' ביאר דאף להתוספות מ"מ שרי מדאורייתא להחם ביו"ט לרחיצת כל גופו אבר אבר ע"ש א"כ ממילא שרי בהוחמו מעיו"ט) וא"כ ממילא ל"ק לקושית תוס' הנ"ל דהא מסיפא לא הו"מ לדקדק די"ל דמיירי ברחיצת כ"ג אבר אבר דבהוחמו מעי"ט שרי ובהוחמו בי"ט אסור. לזה מדייק מרישא דבהוחמו מע"ש אסור ג"כ אבר אבר. וצע"ג:
 
 
 
@@ -55045,7 +55045,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:5:1)
 
 
-[אות נו] **במשנה האילפס והקדרה.**בתוס' הקשו הדיוקים אהדדי דברישא משמע דדוקא לתוכו אסור אבל לערות על התבלין שרי דעירוי אינו מבשל. ובסיפא קתני אבל נותן הוא לתוך הקערה דמשמע לערות עליהם מכלי ראשון אסור ע"ש. ולכאורה י"ל דעירוי מבשל מדרבנן ונקט לא יתן לתוכו דאפילו בה"ש אסור. ובסיפא נקט הנותן לתוך הקערה אפי' בשבת. ובעירוי יש חילוק דבשבת אסור ובה"ש מותר. גם בלא"ה י"ל דדיוקא דסיפא עיקר ורישא דנקט לא יתן לתוכו לרבותא דר"י דאף בתוכו מותר אא"כ יש בו חומץ וציר. ולפי אידך צד איבעיא דר"י אסיפא פליג י"ל בהיפוך דדיוקא דרישא עיקר וסיפא נקט דנותן לתוך הקערה לרבותא דר"י דאפי' בכ"ש אוסר ביש בו חומץ וציר. והא דלא נקט רבותא לת"ק דהוי כהא דהתירא דזה כבר נשמע מדיוקא דרישא דעירוי מותר. ובזה היה מרווח האיבעיא אי ר"י ארישא קאי או אסיפא די"ל דנ"מ גם להלכתא דאם ר"י ארישא קאי מוכח דדיוקא דסיפא דוקא ועירוי אסור לת"ק. ואם ר"י אסיפא קאי מוכח דדיוקא דרישא עיקר ועירוי מותר. גם י"ל עוד האיבעי' אליבא דהלכתא להפוסקים שסוברים דכ"ש שיש בו חומץ וציר אינו בולע ומפליט. די"ל זה לפי האמת דר"י ארישא קאי ולא מצינו כלל דבר ממשנתינו בכ"ש. אבל אי אסיפא קאי י"ל כיון דר"י ס"ל דכ"ש מבשל ביש בו חומץ וציר י"ל דלרבנן נהי דאינו מבשל עכ"פ מבליע ומפליט וק"ל:
+[אות נו] **במשנה האילפס והקדרה.** בתוס' הקשו הדיוקים אהדדי דברישא משמע דדוקא לתוכו אסור אבל לערות על התבלין שרי דעירוי אינו מבשל. ובסיפא קתני אבל נותן הוא לתוך הקערה דמשמע לערות עליהם מכלי ראשון אסור ע"ש. ולכאורה י"ל דעירוי מבשל מדרבנן ונקט לא יתן לתוכו דאפילו בה"ש אסור. ובסיפא נקט הנותן לתוך הקערה אפי' בשבת. ובעירוי יש חילוק דבשבת אסור ובה"ש מותר. גם בלא"ה י"ל דדיוקא דסיפא עיקר ורישא דנקט לא יתן לתוכו לרבותא דר"י דאף בתוכו מותר אא"כ יש בו חומץ וציר. ולפי אידך צד איבעיא דר"י אסיפא פליג י"ל בהיפוך דדיוקא דרישא עיקר וסיפא נקט דנותן לתוך הקערה לרבותא דר"י דאפי' בכ"ש אוסר ביש בו חומץ וציר. והא דלא נקט רבותא לת"ק דהוי כהא דהתירא דזה כבר נשמע מדיוקא דרישא דעירוי מותר. ובזה היה מרווח האיבעיא אי ר"י ארישא קאי או אסיפא די"ל דנ"מ גם להלכתא דאם ר"י ארישא קאי מוכח דדיוקא דסיפא דוקא ועירוי אסור לת"ק. ואם ר"י אסיפא קאי מוכח דדיוקא דרישא עיקר ועירוי מותר. גם י"ל עוד האיבעי' אליבא דהלכתא להפוסקים שסוברים דכ"ש שיש בו חומץ וציר אינו בולע ומפליט. די"ל זה לפי האמת דר"י ארישא קאי ולא מצינו כלל דבר ממשנתינו בכ"ש. אבל אי אסיפא קאי י"ל כיון דר"י ס"ל דכ"ש מבשל ביש בו חומץ וציר י"ל דלרבנן נהי דאינו מבשל עכ"פ מבליע ומפליט וק"ל:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:5:2
@@ -55053,7 +55053,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:5:2)
 
 
-[אות נז] **שם במשנה רי"א לכל הוא נותן.**כתבו התוס' דדוקא בתבלין פליג אבל בשאר דברים מודה דכ"ר מבשל אף כשהעבירו מעל האור. ולפ"ז ניחא דלא פליג ר"י ברישא במיחם. וביותר לפמש"ל דהמיחם שפינהו כר"י דדבר שא"מ אסור. ובפ"י תמה ממתני' (דפ"א מ"ז דמעשרות) דמבואר דס"ל דאפילו בשמן פליג ועיין מ"ש בגליון לקמן (פכ"ב מ"ב):
+[אות נז] **שם במשנה רי"א לכל הוא נותן.** כתבו התוס' דדוקא בתבלין פליג אבל בשאר דברים מודה דכ"ר מבשל אף כשהעבירו מעל האור. ולפ"ז ניחא דלא פליג ר"י ברישא במיחם. וביותר לפמש"ל דהמיחם שפינהו כר"י דדבר שא"מ אסור. ובפ"י תמה ממתני' (דפ"א מ"ז דמעשרות) דמבואר דס"ל דאפילו בשמן פליג ועיין מ"ש בגליון לקמן (פכ"ב מ"ב):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:5:3
@@ -55061,7 +55061,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:5:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:5:3)
 
 
-[אות נח] **שם בהרע"ב ד"ה שפינהו. ויש בתוכו מים חמין.**דמדלא קתני שפינה מים משמע שפינהו עם המים דבזה דוקא נותן לתוכו מים להפשירן אבל בפינה ממנו מים אסור ליתן לתוכה מים דהוי מצרף ואף דהוי דבר שאינו מתכוין אתיא מתני' כר"י דאמר דבר שא"מ אסור. גמרא. ומהתימה על הרע"ב דלא ביאר דלפסק ההלכה גם בפינה מים מותר:
+[אות נח] **שם בהרע"ב ד"ה שפינהו. ויש בתוכו מים חמין.** דמדלא קתני שפינה מים משמע שפינהו עם המים דבזה דוקא נותן לתוכו מים להפשירן אבל בפינה ממנו מים אסור ליתן לתוכה מים דהוי מצרף ואף דהוי דבר שאינו מתכוין אתיא מתני' כר"י דאמר דבר שא"מ אסור. גמרא. ומהתימה על הרע"ב דלא ביאר דלפסק ההלכה גם בפינה מים מותר:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:5:4
@@ -55069,7 +55069,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:5:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:5:4)
 
 
-[אות נט] **שם בהרע"ב ד"ה או לתוך הכוס. דוקא להפשירן.**ובתוס' בשמעתין ד"ה מי סברת וכו' מבואר דס"ל בפי' דלתוך הכוס בכל גווני שרי. וע"כ מתני' ה"ק אבל נותן לתוכו להפשירן או לתוך הכוס דהוי תמיד רק להפשירן כיון דכ"ש אינו מבשל. וכ"כ הר"ן והרשב"א. ומ"מ מה דנקטו תוס' זה להוכחה דר' שמעון ב"מ אסיפא קאי אבל ברישא בכוס מודה דשרי בכל גווני אף בצונן מועטים לחמים מרובים ואתי מתני' דשרי בכוס כהלכתא. קשה מאי ראי' היא הא י"ל דרשב"מ ארישא קאי ומתני' באמת בכוס בעינן גם כן כדי להפשירן כפשטא דמתני' וצ"ע:
+[אות נט] **שם בהרע"ב ד"ה או לתוך הכוס. דוקא להפשירן.** ובתוס' בשמעתין ד"ה מי סברת וכו' מבואר דס"ל בפי' דלתוך הכוס בכל גווני שרי. וע"כ מתני' ה"ק אבל נותן לתוכו להפשירן או לתוך הכוס דהוי תמיד רק להפשירן כיון דכ"ש אינו מבשל. וכ"כ הר"ן והרשב"א. ומ"מ מה דנקטו תוס' זה להוכחה דר' שמעון ב"מ אסיפא קאי אבל ברישא בכוס מודה דשרי בכל גווני אף בצונן מועטים לחמים מרובים ואתי מתני' דשרי בכוס כהלכתא. קשה מאי ראי' היא הא י"ל דרשב"מ ארישא קאי ומתני' באמת בכוס בעינן גם כן כדי להפשירן כפשטא דמתני' וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:5:5
@@ -55077,7 +55077,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:5:5](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:5:5)
 
 
-[אות ס] **שם בהרע"ב ד"ה לא יתן לתוכו תבלין. משתחשך.**עיין מ"ש בגליון לקמן פרק כ"ב מ"ב:
+[אות ס] **שם בהרע"ב ד"ה לא יתן לתוכו תבלין. משתחשך.** עיין מ"ש בגליון לקמן פרק כ"ב מ"ב:
 
 
 
@@ -55088,7 +55088,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:6:1)
 
 
-[אות סא] **במשנה ר"ש אומר כל הנרות.**מדברי הר"ן (ביצה פ"ג קצ"ו ע"ב) גבי שפוד שצלו בו בשר. נ"ל ללמוד פלוגתייהו דר"י ור"ש דעתה שרוצה להשתמש ואינו חושש למיאוסו נסתלקה ממנו הקצאתו. ור"י אוסר משום מיגו דאיתקצאי ביה"ש. ובאם ביה"ש לא היה מאוס ובאמצע שבת נעשה מאוס. באמת מותר להשתמש כיון דאינו חושש עתה למיאוסו בטלה הקצאתו ובה"ש ג"כ לא היה מוקצה הדרינן לכללא דקי"ל אין מוקצה לחצי שבת ור"ש ס"ל דלא אמרינן מיגו דאיתקצאי ע"ש. לפ"ז מותר לר"ש לטלטל רק לאשתמושי ביה אבל לטלטל ממקום למקום עדיין מאיסותיה עליו לשמש בו והוי מוקצה לאסור בטלטול:
+[אות סא] **במשנה ר"ש אומר כל הנרות.** מדברי הר"ן (ביצה פ"ג קצ"ו ע"ב) גבי שפוד שצלו בו בשר. נ"ל ללמוד פלוגתייהו דר"י ור"ש דעתה שרוצה להשתמש ואינו חושש למיאוסו נסתלקה ממנו הקצאתו. ור"י אוסר משום מיגו דאיתקצאי ביה"ש. ובאם ביה"ש לא היה מאוס ובאמצע שבת נעשה מאוס. באמת מותר להשתמש כיון דאינו חושש עתה למיאוסו בטלה הקצאתו ובה"ש ג"כ לא היה מוקצה הדרינן לכללא דקי"ל אין מוקצה לחצי שבת ור"ש ס"ל דלא אמרינן מיגו דאיתקצאי ע"ש. לפ"ז מותר לר"ש לטלטל רק לאשתמושי ביה אבל לטלטל ממקום למקום עדיין מאיסותיה עליו לשמש בו והוי מוקצה לאסור בטלטול:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:6:2
@@ -55096,7 +55096,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:6:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:6:2)
 
 
-[אות סב] **שם בהרע"ב ד"ה כלי. אסור לבטל כלי מהיכנו.**בהג"א כתב דדוקא שמן דלא ירצה לנער משום הפסד שמן אבל לקבל שעוה מותר דיכול לנער והיינו דהכלי לא הוי בסיס כיון דלא היה בסיס בה"ש או דאין דעתו להניח שם לכל השבת. מג"א (סי' רס"ה) ומה דפרכינן בסוגיא מההיא דנותנין כלי לקבל ניצוצות עי' מג"א דכתב ליישב דבניצוצות אין רשאי לנער מיד קודם שכבו. ומ"מ קשה לי דמאי פרכי' מנותנים כלי תחת הדלף. הא זהו ממש כמו שעוה דיכול לנער מיד ואין לו הפסד בהניעור וצריך עיון:
+[אות סב] **שם בהרע"ב ד"ה כלי. אסור לבטל כלי מהיכנו.** בהג"א כתב דדוקא שמן דלא ירצה לנער משום הפסד שמן אבל לקבל שעוה מותר דיכול לנער והיינו דהכלי לא הוי בסיס כיון דלא היה בסיס בה"ש או דאין דעתו להניח שם לכל השבת. מג"א (סי' רס"ה) ומה דפרכינן בסוגיא מההיא דנותנין כלי לקבל ניצוצות עי' מג"א דכתב ליישב דבניצוצות אין רשאי לנער מיד קודם שכבו. ומ"מ קשה לי דמאי פרכי' מנותנים כלי תחת הדלף. הא זהו ממש כמו שעוה דיכול לנער מיד ואין לו הפסד בהניעור וצריך עיון:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:6:3
@@ -55104,7 +55104,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:6:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:6:3)
 
 
-[אות סג] **שם בסוף הדבור מוקצה הוא ואסור לטלטלו.**ולפ"ז ממילא מוקצה מחמת מיאוס אסור לטלטלו לצורך מקומו דכל זמן דלא ביטל הקצאתו דמיאוס ואינו עומד לשום שמוש ולשמוש דהדלקה הא לא חזי בשבת הוי כמו אוכל דלא חזו בו ביום דהוי מוקצה כמו אבנים עי' במג"א (רס"י תקט"ו) ה"נ הכא בכלי דלא חזי בו ביום לשום דבר והכי מוכח מדברי הר"ן הנ"ל דמדאמר שם בביצה דשומטו בקרן זוית כקוץ ברה"ר ומשמע משום הזיקא דרבים שרי לטלטל מוקצה והא כיון דנוטלו ממקום הילוך הרבים שלא יזוקו הוי טלטול לצורך מקומו ואפי' בטלטול גמור לשתרי אע"כ דאף לצורך מקומו אסור:
+[אות סג] **שם בסוף הדבור מוקצה הוא ואסור לטלטלו.** ולפ"ז ממילא מוקצה מחמת מיאוס אסור לטלטלו לצורך מקומו דכל זמן דלא ביטל הקצאתו דמיאוס ואינו עומד לשום שמוש ולשמוש דהדלקה הא לא חזי בשבת הוי כמו אוכל דלא חזו בו ביום דהוי מוקצה כמו אבנים עי' במג"א (רס"י תקט"ו) ה"נ הכא בכלי דלא חזי בו ביום לשום דבר והכי מוכח מדברי הר"ן הנ"ל דמדאמר שם בביצה דשומטו בקרן זוית כקוץ ברה"ר ומשמע משום הזיקא דרבים שרי לטלטל מוקצה והא כיון דנוטלו ממקום הילוך הרבים שלא יזוקו הוי טלטול לצורך מקומו ואפי' בטלטול גמור לשתרי אע"כ דאף לצורך מקומו אסור:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:6:4
@@ -55112,7 +55112,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:6:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:6:4)
 
 
-[אות סד] **שם בהרע"ב ד"ה אין ניאותין. אין נהנין.**ואף לר"ש דוקא מותר השמן אחר שכבה הנר מותר. אבל בשעה שדולק אף המטפטף אסור דהוקצה למצותו. תוס' והרשב"א:
+[אות סד] **שם בהרע"ב ד"ה אין ניאותין. אין נהנין.** ואף לר"ש דוקא מותר השמן אחר שכבה הנר מותר. אבל בשעה שדולק אף המטפטף אסור דהוקצה למצותו. תוס' והרשב"א:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:6:5
@@ -55120,7 +55120,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:6:5](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/3:6:5)
 
 
-[אות סה] **שם בהרע"ב ד"ה חוץ מן הנר. גזירה שמא יכבה.**וכ"כ רש"י ז"ל וכתב עלה המהרש"א לא קאי הכי לקמן אלא דמסיק הטעם דנר שמן ופתילה הוי בסיס לשלהבת, ומ"מ אין זה תמוה כ"כ על רש"י שכן דרכו לפרש המשנה כס"ד דש"ס כמ"ש התוי"ט (בפ"ב מ"ב דפאה) אבל על הרע"ב צד התמוה במקומה עומדת דהוא צריך לפרש כפי המסקנא כמ"ש התוי"ט שם. והא דאינו אסור בלא"ה משום דאתקצאי למצותו כמ"ש לעיל דר' שמעון מודה דאין ניאותין משמן המטפטף בשעה שדולק היינו דאין ביטול מצוה במה שמטלטלו תוס' (דף מ"ב ע"ב) ד"ה ואין ניאותין. ומ"מ נראה לענ"ד דשמן המטפטף בשעה שדולק אסור כיון דאסור בשתיה ובסיכה ממילא הוי מוקצה כמו אבן וכמו כל מאכל האסור דהוי מוקצה כיון דלא חזי למידי. ודוקא לטלטל הנר הדולק היה ראוי להתיר דמטלטלו להנאתו להאיר. ומסולק בזה קושית המהרש"א בתוס' הנ"ל ודו"ק. ובהא דאמרינן הנח לנר שמן ופתילה דהוי בסיס כתבו תוס' וא"ת פתילה אמאי משום בסיס היא עצמה הוי דבר האסור כדאמרינן לקמן וכו' וי"ל דשברי פתילה וכו' וכן הביא המג"א (סי' ש"ח ס"ק י"ח). ובעניי איני מבין החילוק דהא דפתילה הוי כלי משום דהודלקה ואמאי שברי פתילה לא הוי כלי מה"ט והא עושה מעין מלאכתו ומ"ש פתילה שלימה וקטנה מאינה שלימה וגדולה יותר. ולולי שאיני כדאי היה נ"ל על קושית תוס' דפתילה לא הוי כלי כלל והיינו דמלאכתו לאיסור ואין משתמשין בחול שום דבר אחר רק הדלקה. והרי בחצוצרות כתבו תוס' שבת (דף ל"ו) דגרע משאר כלי שמלאכתו לאיסור כיון דלא חזי להיתר רק מעט. ואף דכתבו שם דלר' שמעון שרי מ"מ דוקא חצוצרות כיון דחזי קצת להיתר אבל פתילה דלא חזי לשום היתר אפילו ר' שמעון מודה וכמו מטה שיחדה למעות דצידדו תוס' (דף מ"ד ע"ב) דאפילו לר' שמעון אסור. וזהו הכל בפתילה הכבוי בין שלימה בין חתוכה דלא חזי לשום דבר בשבת אבל הכא בנר הדלוק דחזי הפתילה לתשמישו להאיר לו אינה מוקצה והיה רשאי לטלטלו מש"ה צריכה לטעמא דבסיס לשלהבת. וצע"ג:
+[אות סה] **שם בהרע"ב ד"ה חוץ מן הנר. גזירה שמא יכבה.** וכ"כ רש"י ז"ל וכתב עלה המהרש"א לא קאי הכי לקמן אלא דמסיק הטעם דנר שמן ופתילה הוי בסיס לשלהבת, ומ"מ אין זה תמוה כ"כ על רש"י שכן דרכו לפרש המשנה כס"ד דש"ס כמ"ש התוי"ט (בפ"ב מ"ב דפאה) אבל על הרע"ב צד התמוה במקומה עומדת דהוא צריך לפרש כפי המסקנא כמ"ש התוי"ט שם. והא דאינו אסור בלא"ה משום דאתקצאי למצותו כמ"ש לעיל דר' שמעון מודה דאין ניאותין משמן המטפטף בשעה שדולק היינו דאין ביטול מצוה במה שמטלטלו תוס' (דף מ"ב ע"ב) ד"ה ואין ניאותין. ומ"מ נראה לענ"ד דשמן המטפטף בשעה שדולק אסור כיון דאסור בשתיה ובסיכה ממילא הוי מוקצה כמו אבן וכמו כל מאכל האסור דהוי מוקצה כיון דלא חזי למידי. ודוקא לטלטל הנר הדולק היה ראוי להתיר דמטלטלו להנאתו להאיר. ומסולק בזה קושית המהרש"א בתוס' הנ"ל ודו"ק. ובהא דאמרינן הנח לנר שמן ופתילה דהוי בסיס כתבו תוס' וא"ת פתילה אמאי משום בסיס היא עצמה הוי דבר האסור כדאמרינן לקמן וכו' וי"ל דשברי פתילה וכו' וכן הביא המג"א (סי' ש"ח ס"ק י"ח). ובעניי איני מבין החילוק דהא דפתילה הוי כלי משום דהודלקה ואמאי שברי פתילה לא הוי כלי מה"ט והא עושה מעין מלאכתו ומ"ש פתילה שלימה וקטנה מאינה שלימה וגדולה יותר. ולולי שאיני כדאי היה נ"ל על קושית תוס' דפתילה לא הוי כלי כלל והיינו דמלאכתו לאיסור ואין משתמשין בחול שום דבר אחר רק הדלקה. והרי בחצוצרות כתבו תוס' שבת (דף ל"ו) דגרע משאר כלי שמלאכתו לאיסור כיון דלא חזי להיתר רק מעט. ואף דכתבו שם דלר' שמעון שרי מ"מ דוקא חצוצרות כיון דחזי קצת להיתר אבל פתילה דלא חזי לשום היתר אפילו ר' שמעון מודה וכמו מטה שיחדה למעות דצידדו תוס' (דף מ"ד ע"ב) דאפילו לר' שמעון אסור. וזהו הכל בפתילה הכבוי בין שלימה בין חתוכה דלא חזי לשום דבר בשבת אבל הכא בנר הדלוק דחזי הפתילה לתשמישו להאיר לו אינה מוקצה והיה רשאי לטלטלו מש"ה צריכה לטעמא דבסיס לשלהבת. וצע"ג:
 
 
 
@@ -55134,7 +55134,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/4:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/4:1:1)
 
 
-[אות סו] **במשנה ולא בחול.**עי' מ"ש בגליון לקמן (פכ"ג מ"ח):
+[אות סו] **במשנה ולא בחול.** עי' מ"ש בגליון לקמן (פכ"ג מ"ח):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 4:1:2
@@ -55142,7 +55142,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/4:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/4:1:2)
 
 
-[אות סז] שם **ולא בעשבים בזמן שהן לחים.**והא דלא תני ולא בעשבים כשהן לחים כדקתני בסיפא כשהן יבשים לאורויי דדוקא בזמן שהם לחים היינו שהם לחים מעצמם. אבל יש זמן שהם לחים ומותרים כגון מד"א (ש"ל):
+[אות סז] שם **ולא בעשבים בזמן שהן לחים.** והא דלא תני ולא בעשבים כשהן לחים כדקתני בסיפא כשהן יבשים לאורויי דדוקא בזמן שהם לחים היינו שהם לחים מעצמם. אבל יש זמן שהם לחים ומותרים כגון מד"א (ש"ל):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 4:1:3
@@ -55150,7 +55150,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/4:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/4:1:3)
 
 
-[אות סח] **שם בהרע"ב ד"ה נעורת. דק דק.**עי' רש"י חולין (דף נ"א ע"ב) בהא דאמרי' דקתא חיישינן:
+[אות סח] **שם בהרע"ב ד"ה נעורת. דק דק.** עי' רש"י חולין (דף נ"א ע"ב) בהא דאמרי' דקתא חיישינן:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 4:1:4
@@ -55158,8 +55158,8 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/4:1:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/4:1:4)
 
 
-[אות סט] **שם בהרע"ב ד"ה ר"י אוסר בדקה. ואסרו להטמין בשבת.**דהכי מוכח מדקתני במתני' דלעיל (סוף פ"ב) וטומנין את החמין. הרי דרק בה"ש מותר אבל משהחשיך אסור. והא ליכא למימר דלעיל מיירי במוסיף הבל דזהו אסור משחשיכה אבל בה"ש מותר וכ"ש מבע"י. ומתניתין דהכא מיירי במשחשיכה דהא ממתני' דלעיל בפרקין (מ"ד) במעשה דאנשי טבריא מוכח דמוסיף הבל אפי' מבעו"י אסור וע"כ מתני' (דספ"ב) מיירי במעמיד הבל ואפ"ה רק בה"ש מותר אבל משחשיכה אסור:
-**ומזה**תמוה לי על תוס' (דף ל"ט ע"ב ד"ה ממעשה וכו') דמשחשיכה אפי' בדבר שאינו מוסיף הבל אסור כדאמר בפ"ב (דף ל"ד). הא י"ל דלעיל קאי למסקנא דהכא דמכח מעשה דאנשי טבריא מוכח דמוסיף הבל מבעו"י אסור וממילא דמתני' ספ"ב מיירי באינו מוסיף הבל ואפ"ה משחשיכה אסור. אבל אלולי הוכחה דאנשי טבריא הוי אמינא דמשנתינו דהכא מיירי במשחשיכה ולעיל (סוף פ"ב) מיירי במוסיף הבל. וצ"ע, ואפשר לומר דתוס' ס"ל דלענין חששא דשמא ימצא קדירתו צונן וירתיחנה לא שייך להקל במעמיד הבל אא"כ דהטעם שמא יטמין ברמץ וא"כ גם בה"ש לתסר דהא בסוגיא פרכי' א"ה בה"ש נמי לתסר ומשני סתם קדירות רותחות בה"ש וזה לא שייך לענין גזירה שמא יטמין ברמץ. וברש"י (דף ל"ד ע"ב) בההיא דמפני מה אמרו אין טומנין בדבר המוסיף הבל מבעו"י כ' דההיא דתנן אין טומנין בגפת וסתם הטמנה מבע"י הא דלא נקט רש"י הראיה דמוכח דמיירי מבע"י דהא משחשיכה אפי' מעמיד הבל אסור. צ"ל לקושטא דמלתא כקושייתנו הנ"ל דדילמא באמת משחשיכה אסור רק מוסיף הבל. וטומנין את החמין מיירי במוסיף הבל. אך באמת לא היה צריך ראיה לזה דבודאי מתני' דאין טומנין ע"כ לא מיירי משחשיכה דהיאך קתני וטומנים בגיזי צמר הא הוי מוקצה. אלא נראה דרש"י בא לומר דדילמא מתני' דאין טומנין מיירי בבה"ש דמוסיף הבל אסור ומעמיד הבל מותר לזה כ' רש"י דסתם הטמנה מבע"י דהא אסור משחשיכה ובזה מובן דברי רש"י אלו דבפשוטו תמוהים במ"ש רש"י דהא אסור משחשיכה דהא ע"ז אנו דנין דלמא משחשיכה מותר בדבר שאינו מוסיף הבל. ולפי הנ"ל ניחא דזהו ודאי דמשחשיכה אסור באמ"ה דהא מתני' לא מיירי משחשיכה (ומותר בדבר שאין מוסיף הבל ולפי הנ"ל) מדקתני טומנין בגיזי צמר ואם מיירי בבה"ש וקתני דמוסיף הבל אסור. א"כ הא דקתני ספק חשיכה. וטומנין את החמין ע"כ מיירי באמ"ה ומוכח דבודאי לילה אסור גם באמ"ה א"כ ממילא אין דרך הטמנה בבה"ש דמה"ת יצמצם הזמן להטמין בבה"ש דאי יעבור זמן מעט ויחשך יהא אסור לו להטמין. ונכון בעזה"י. אבל מ"מ קשה לי דלמאי הוצרך רש"י לכל זה ולא בפשוטו דהא דאמרי' מפני מה אסור להטמין במוסיף הבל היינו דממעשה אנשי טבריא נשמע דזהו אסור וצ"ע:
+[אות סט] **שם בהרע"ב ד"ה ר"י אוסר בדקה. ואסרו להטמין בשבת.** דהכי מוכח מדקתני במתני' דלעיל (סוף פ"ב) וטומנין את החמין. הרי דרק בה"ש מותר אבל משהחשיך אסור. והא ליכא למימר דלעיל מיירי במוסיף הבל דזהו אסור משחשיכה אבל בה"ש מותר וכ"ש מבע"י. ומתניתין דהכא מיירי במשחשיכה דהא ממתני' דלעיל בפרקין (מ"ד) במעשה דאנשי טבריא מוכח דמוסיף הבל אפי' מבעו"י אסור וע"כ מתני' (דספ"ב) מיירי במעמיד הבל ואפ"ה רק בה"ש מותר אבל משחשיכה אסור:
+**ומזה** תמוה לי על תוס' (דף ל"ט ע"ב ד"ה ממעשה וכו') דמשחשיכה אפי' בדבר שאינו מוסיף הבל אסור כדאמר בפ"ב (דף ל"ד). הא י"ל דלעיל קאי למסקנא דהכא דמכח מעשה דאנשי טבריא מוכח דמוסיף הבל מבעו"י אסור וממילא דמתני' ספ"ב מיירי באינו מוסיף הבל ואפ"ה משחשיכה אסור. אבל אלולי הוכחה דאנשי טבריא הוי אמינא דמשנתינו דהכא מיירי במשחשיכה ולעיל (סוף פ"ב) מיירי במוסיף הבל. וצ"ע, ואפשר לומר דתוס' ס"ל דלענין חששא דשמא ימצא קדירתו צונן וירתיחנה לא שייך להקל במעמיד הבל אא"כ דהטעם שמא יטמין ברמץ וא"כ גם בה"ש לתסר דהא בסוגיא פרכי' א"ה בה"ש נמי לתסר ומשני סתם קדירות רותחות בה"ש וזה לא שייך לענין גזירה שמא יטמין ברמץ. וברש"י (דף ל"ד ע"ב) בההיא דמפני מה אמרו אין טומנין בדבר המוסיף הבל מבעו"י כ' דההיא דתנן אין טומנין בגפת וסתם הטמנה מבע"י הא דלא נקט רש"י הראיה דמוכח דמיירי מבע"י דהא משחשיכה אפי' מעמיד הבל אסור. צ"ל לקושטא דמלתא כקושייתנו הנ"ל דדילמא באמת משחשיכה אסור רק מוסיף הבל. וטומנין את החמין מיירי במוסיף הבל. אך באמת לא היה צריך ראיה לזה דבודאי מתני' דאין טומנין ע"כ לא מיירי משחשיכה דהיאך קתני וטומנים בגיזי צמר הא הוי מוקצה. אלא נראה דרש"י בא לומר דדילמא מתני' דאין טומנין מיירי בבה"ש דמוסיף הבל אסור ומעמיד הבל מותר לזה כ' רש"י דסתם הטמנה מבע"י דהא אסור משחשיכה ובזה מובן דברי רש"י אלו דבפשוטו תמוהים במ"ש רש"י דהא אסור משחשיכה דהא ע"ז אנו דנין דלמא משחשיכה מותר בדבר שאינו מוסיף הבל. ולפי הנ"ל ניחא דזהו ודאי דמשחשיכה אסור באמ"ה דהא מתני' לא מיירי משחשיכה (ומותר בדבר שאין מוסיף הבל ולפי הנ"ל) מדקתני טומנין בגיזי צמר ואם מיירי בבה"ש וקתני דמוסיף הבל אסור. א"כ הא דקתני ספק חשיכה. וטומנין את החמין ע"כ מיירי באמ"ה ומוכח דבודאי לילה אסור גם באמ"ה א"כ ממילא אין דרך הטמנה בבה"ש דמה"ת יצמצם הזמן להטמין בבה"ש דאי יעבור זמן מעט ויחשך יהא אסור לו להטמין. ונכון בעזה"י. אבל מ"מ קשה לי דלמאי הוצרך רש"י לכל זה ולא בפשוטו דהא דאמרי' מפני מה אסור להטמין במוסיף הבל היינו דממעשה אנשי טבריא נשמע דזהו אסור וצ"ע:
 
 
 
@@ -55170,8 +55170,8 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/4:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/4:2:1)
 
 
-[אות ע] **תוי"ט ד"ה ומטלטלין. כי היכי דלא תיקשי ממשנה ח'**(פ"ק דביצה). כ"כ התוס' וז"ל הא דאמר פ"ק דביצה נותנין העור לפני הדורסן דהתירו סופן משום תחלתן אבל עור דבעי"ט משמע התם דאסור לטלטל וכו'. לכאורה דבריהם תמוהין דמהיכן משמע דאסור לטלטלן הא י"ל דרק ליתן לפני הדורסן בזה הטעם סופן משום תחלתן ובנשחטה מעי"ט אסור דמחזי כעיבוד אבל בטלטול י"ל דבלא"ה שרי. וצ"ל דעיקר קושייתם מדקתני בש"א אין נותנין את העור לפני הדורסן ולא יגביהנו אא"כ יש עליו כזית בשר וב"ה מתירין א"כ מדאסר ב"ש להגביה משום דאסור לטלטל וע"כ לא פליגי ב"ה רק דהתירו סופן משום תחלתן כמו דהתירו מה"ט ליתן לפני דורסן:
-**אמנם**עדיין י"ל דדוקא בנשחטה בי"ט אסור לב"ש אבל בנשחטה מעי"ט י"ל דשרי והיינו דאף דהעור חזי למזגא מ"מ דמי לעצמות וקליפים דבנתפרקו בשבת הוי מוקצה דמעיקרא שהיה יחד עם הבשר היה אוכל ועתה שנתפרקו הוי מאכל בהמה ובנתפרקו מע"ש שרי דנעשה מקודם מאכל בהמה ה"נ י"ל בעור דבנשחטה מערב יו"ט נעשה מקום מוכן לישיבה מבעוד יום אבל נשחטה ביו"ט נהי דמחזי למזגא מ"מ בתחלה היה אוכל אדם ועתה נעשה כסא לישיבה. ולישנא דהש"ס בביצה סופן משום תחלתן די"ט אין דערב יו"ט לא י"ל דהיינו ליתן לפני הדורסן דמיניה מיירי התם ואסור משום דמחזי כעיבוד אבל לטלטל י"ל דנשחטה מעי"ט שרי יותר. או אפשר גם בנשחטה מעיו"ט ולא הופשט העור מבעי"ט י"ל דבעוד הבשר עם העור יחד הוי כמו עצמות וגרע יותר מן בני מעיים עי' שבת (כ"ט ע"א) אבל נפשט מע"ש הוא דשרי. ואף דבמתני' (סוף פכ"א דשבת) בש"א מגביהין מן השולחן עצמות וקליפין א"כ אם איתא דהעור חזי למזגא ובנפשט מעי"ט שרי גם בנפשט בי"ט לשתרי מ"מ הא אמרי' שם אר"נ אנו אין לנו אלא ב"ש כר"י וב"ה כר"ש וא"כ ב"ש לשיטתיה שפיר סבר דלא יגביהנה ולב"ה לשיטתיה י"ל באמת דהגבהה מדינא שרי אלא דליתן לפני הדורסן דמחזי כעיבוד צריכים לטעמא דסופן משום תחלתן. ואולי דקושייתם לר"נ דס"ל בריש ביצה דמתני' בתרנגולת העומדת לגדל ביצים ובי"ט ס"ל לב"ש דמוקצה שרי אמאי ס"ל דלא יגביהנה. ועדיין לשון התוס' צ"ע:
+[אות ע] **תוי"ט ד"ה ומטלטלין. כי היכי דלא תיקשי ממשנה ח'** (פ"ק דביצה). כ"כ התוס' וז"ל הא דאמר פ"ק דביצה נותנין העור לפני הדורסן דהתירו סופן משום תחלתן אבל עור דבעי"ט משמע התם דאסור לטלטל וכו'. לכאורה דבריהם תמוהין דמהיכן משמע דאסור לטלטלן הא י"ל דרק ליתן לפני הדורסן בזה הטעם סופן משום תחלתן ובנשחטה מעי"ט אסור דמחזי כעיבוד אבל בטלטול י"ל דבלא"ה שרי. וצ"ל דעיקר קושייתם מדקתני בש"א אין נותנין את העור לפני הדורסן ולא יגביהנו אא"כ יש עליו כזית בשר וב"ה מתירין א"כ מדאסר ב"ש להגביה משום דאסור לטלטל וע"כ לא פליגי ב"ה רק דהתירו סופן משום תחלתן כמו דהתירו מה"ט ליתן לפני דורסן:
+**אמנם** עדיין י"ל דדוקא בנשחטה בי"ט אסור לב"ש אבל בנשחטה מעי"ט י"ל דשרי והיינו דאף דהעור חזי למזגא מ"מ דמי לעצמות וקליפים דבנתפרקו בשבת הוי מוקצה דמעיקרא שהיה יחד עם הבשר היה אוכל ועתה שנתפרקו הוי מאכל בהמה ובנתפרקו מע"ש שרי דנעשה מקודם מאכל בהמה ה"נ י"ל בעור דבנשחטה מערב יו"ט נעשה מקום מוכן לישיבה מבעוד יום אבל נשחטה ביו"ט נהי דמחזי למזגא מ"מ בתחלה היה אוכל אדם ועתה נעשה כסא לישיבה. ולישנא דהש"ס בביצה סופן משום תחלתן די"ט אין דערב יו"ט לא י"ל דהיינו ליתן לפני הדורסן דמיניה מיירי התם ואסור משום דמחזי כעיבוד אבל לטלטל י"ל דנשחטה מעי"ט שרי יותר. או אפשר גם בנשחטה מעיו"ט ולא הופשט העור מבעי"ט י"ל דבעוד הבשר עם העור יחד הוי כמו עצמות וגרע יותר מן בני מעיים עי' שבת (כ"ט ע"א) אבל נפשט מע"ש הוא דשרי. ואף דבמתני' (סוף פכ"א דשבת) בש"א מגביהין מן השולחן עצמות וקליפין א"כ אם איתא דהעור חזי למזגא ובנפשט מעי"ט שרי גם בנפשט בי"ט לשתרי מ"מ הא אמרי' שם אר"נ אנו אין לנו אלא ב"ש כר"י וב"ה כר"ש וא"כ ב"ש לשיטתיה שפיר סבר דלא יגביהנה ולב"ה לשיטתיה י"ל באמת דהגבהה מדינא שרי אלא דליתן לפני הדורסן דמחזי כעיבוד צריכים לטעמא דסופן משום תחלתן. ואולי דקושייתם לר"נ דס"ל בריש ביצה דמתני' בתרנגולת העומדת לגדל ביצים ובי"ט ס"ל לב"ש דמוקצה שרי אמאי ס"ל דלא יגביהנה. ועדיין לשון התוס' צ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 4:2:2
@@ -55179,7 +55179,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/4:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/4:2:2)
 
 
-[אות עא] **שם בהרע"ב ד"ה רא"א קופה. לא יוכל לטלטל הגיזין.**והרמב"ם בפי' המשניות כ' ונמצא כמי שטומן בשבת. ולפי"ז גם בטומן בדבר שניטל בשבת אם נתקלקלה הגומא אסור להחזירה והב"י כתב דנראה כן ג"כ מדברי הרמב"ם בחבורו וקבע כן בשולחנו הטהור (בסי' רנ"ט ס"ג) בשם י"א. ותמוה לי הא כבר מוטמן מע"ש והוי מהטמנה להטמנה דקי"ל בסי' רנ"ז ס"ד דאפילו ליטלו כולו ולתת אחר במקומו שרי. וצע"ג:
+[אות עא] **שם בהרע"ב ד"ה רא"א קופה. לא יוכל לטלטל הגיזין.** והרמב"ם בפי' המשניות כ' ונמצא כמי שטומן בשבת. ולפי"ז גם בטומן בדבר שניטל בשבת אם נתקלקלה הגומא אסור להחזירה והב"י כתב דנראה כן ג"כ מדברי הרמב"ם בחבורו וקבע כן בשולחנו הטהור (בסי' רנ"ט ס"ג) בשם י"א. ותמוה לי הא כבר מוטמן מע"ש והוי מהטמנה להטמנה דקי"ל בסי' רנ"ז ס"ד דאפילו ליטלו כולו ולתת אחר במקומו שרי. וצע"ג:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 4:2:3
@@ -55187,7 +55187,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/4:2:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/4:2:3)
 
 
-[אות עב] **שם בתוי"ט ד"ה ואינו יכול להחזיר. שמא יטלטל.**לשון הרא"ש דודאי יטלטל הגיזין בידו לתקן מושב הקדירה וע"י הקדירה לא יטלטל פן ישפך התבשיל אם ינענע ועי' לקמן (סוף פ"כ) בהרע"ב:
+[אות עב] **שם בתוי"ט ד"ה ואינו יכול להחזיר. שמא יטלטל.** לשון הרא"ש דודאי יטלטל הגיזין בידו לתקן מושב הקדירה וע"י הקדירה לא יטלטל פן ישפך התבשיל אם ינענע ועי' לקמן (סוף פ"כ) בהרע"ב:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 4:2:4
@@ -55195,7 +55195,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/4:2:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/4:2:4)
 
 
-[אות עג] **שם בהרע"ב ד"ה ונותן. שמשים מראשותיו.**שלא יחמו בחום הקיץ והחמה. רש"י. אבל הר"ן כתב דמותר להטמין שיחום קצת או שלא יתקרר יותר כיון שהוא צונן אינו דרך הטמנה בכך ולא גזרו:
+[אות עג] **שם בהרע"ב ד"ה ונותן. שמשים מראשותיו.** שלא יחמו בחום הקיץ והחמה. רש"י. אבל הר"ן כתב דמותר להטמין שיחום קצת או שלא יתקרר יותר כיון שהוא צונן אינו דרך הטמנה בכך ולא גזרו:
 
 
 
@@ -55209,7 +55209,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/5:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/5:1:1)
 
 
-[אות עד] **בהרע"ב ד"ה במה יוצאה. על שביתת בהמתו.**דכתיב למען ינוח וגו'. ומיהו לאו דל"ת מלאכה אתה ובהמתך ליכא אלא במחמר אחר בהמתו. תוס', ואני מסתפק אם נשים מצווין על שביתת בהמתן היכא דליכא משום מחמר כיון דהוי רק עשה. י"ל דהוי מ"ע שהז"ג דנשים פטורות אף דחייבות בקידוש היום מהקישא דזכור ושמור י"ל דדוקא בקידוש דהיינו הזכירה אבל בשאר מ"ע י"ל דפטורות. ועי' בהר"ן (פ' כל כתבי) שכתב דכל מילי דשבת נשים שווין לאנשים. ועי' בב"י בא"ח (סס"י רצ"א) וצ"ע (אמר י"מ התלמיד בדין הנ"ל שמסתפק רבינו כמו כן מצאתי שמסתפק בזה הפרי מגדים בא"ח (סימן רמ"ה) ובספרו תיבת גמא (פ' בשלח) ולי העני צריך עיון דמלשון הגמרא גבי פרתו של ראב"ע של שכנתו וכו' מיחה בה כו' לשון שכנתו ולשון בה מוכח בהדיא דנשים מצווין על שביתת בהמתן ומוכח כסברת הר"ן הנ"ל):
+[אות עד] **בהרע"ב ד"ה במה יוצאה. על שביתת בהמתו.** דכתיב למען ינוח וגו'. ומיהו לאו דל"ת מלאכה אתה ובהמתך ליכא אלא במחמר אחר בהמתו. תוס', ואני מסתפק אם נשים מצווין על שביתת בהמתן היכא דליכא משום מחמר כיון דהוי רק עשה. י"ל דהוי מ"ע שהז"ג דנשים פטורות אף דחייבות בקידוש היום מהקישא דזכור ושמור י"ל דדוקא בקידוש דהיינו הזכירה אבל בשאר מ"ע י"ל דפטורות. ועי' בהר"ן (פ' כל כתבי) שכתב דכל מילי דשבת נשים שווין לאנשים. ועי' בב"י בא"ח (סס"י רצ"א) וצ"ע (אמר י"מ התלמיד בדין הנ"ל שמסתפק רבינו כמו כן מצאתי שמסתפק בזה הפרי מגדים בא"ח (סימן רמ"ה) ובספרו תיבת גמא (פ' בשלח) ולי העני צריך עיון דמלשון הגמרא גבי פרתו של ראב"ע של שכנתו וכו' מיחה בה כו' לשון שכנתו ולשון בה מוכח בהדיא דנשים מצווין על שביתת בהמתן ומוכח כסברת הר"ן הנ"ל):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 5:1:2
@@ -55217,7 +55217,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/5:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/5:1:2)
 
 
-[אות עה] **שם בהרע"ב ד"ה בחטם. חוטם הנאקה.**אבל נאקה באפסר לא כיון דלא מנטרא בי' הוי משאוי. וכן גמל בחטם. דכל נטירותא יתירה הוי משאוי וכן דבר שהוא לנוי הוי משאוי וכההיא דסוף פירקין. ודעת הר"ן דנוי הרגיל בחול אפילו בשבת שרי. זולת דבר שאינו רגיל בו בכל אלא מקצתם עושים כן לעתים אסור. ומיניה מיירי בסוף פרקין ומיישב בזה קושיות תוספות בפרקין (מ"ד) והובא בתוס' יו"ט ד"ה ולא בזוג:
+[אות עה] **שם בהרע"ב ד"ה בחטם. חוטם הנאקה.** אבל נאקה באפסר לא כיון דלא מנטרא בי' הוי משאוי. וכן גמל בחטם. דכל נטירותא יתירה הוי משאוי וכן דבר שהוא לנוי הוי משאוי וכההיא דסוף פירקין. ודעת הר"ן דנוי הרגיל בחול אפילו בשבת שרי. זולת דבר שאינו רגיל בו בכל אלא מקצתם עושים כן לעתים אסור. ומיניה מיירי בסוף פרקין ומיישב בזה קושיות תוספות בפרקין (מ"ד) והובא בתוס' יו"ט ד"ה ולא בזוג:
 
 
 
@@ -55228,7 +55228,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/5:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/5:2:1)
 
 
-[אות עח] **במשנה אבל לא לחלב.**היינו לשמור החלב בדדיה שלא יזוב לארץ ובזה שרי לת"ק דהוי כמו רחלים כבונות דחשבינן ליה מלבוש אע"פ שאינו עשוי לצורך עצמן אלא לשמור הצמר. אבל ברוצה שיקבל הכיס החלב הנוטף מדדיהן גם הת"ק מודה דאסור דהוי משאוי במה שנושאת החלב והוא מלאכה הצריכה לגופה. תוס' בשם הר"ר פורת:
+[אות עח] **במשנה אבל לא לחלב.** היינו לשמור החלב בדדיה שלא יזוב לארץ ובזה שרי לת"ק דהוי כמו רחלים כבונות דחשבינן ליה מלבוש אע"פ שאינו עשוי לצורך עצמן אלא לשמור הצמר. אבל ברוצה שיקבל הכיס החלב הנוטף מדדיהן גם הת"ק מודה דאסור דהוי משאוי במה שנושאת החלב והוא מלאכה הצריכה לגופה. תוס' בשם הר"ר פורת:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 5:2:2
@@ -55236,7 +55236,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/5:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/5:2:2)
 
 
-[אות עו] **ברע"ב ד"ה בזמן וכו'. מערב שבת.**ומוכח כן מסיפא דמתני' אין חמור יוצא במרדעת בזמן שאינה קשורה לו ואי בשאינה קשורה כלל פשיטא שאסור אלא ע"כ דבזמן שאינה קשורה לו מע"ש קאמר הגמרא. והא דלא דייק מרישא דבזמן שהיא קשורה לו דפשיטא דבעי קשורה י"ל דה"א דבא לומר בהיפוך דיוצאת בקשורה אפילו בקשורה בשבת. תוס':
+[אות עו] **ברע"ב ד"ה בזמן וכו'. מערב שבת.** ומוכח כן מסיפא דמתני' אין חמור יוצא במרדעת בזמן שאינה קשורה לו ואי בשאינה קשורה כלל פשיטא שאסור אלא ע"כ דבזמן שאינה קשורה לו מע"ש קאמר הגמרא. והא דלא דייק מרישא דבזמן שהיא קשורה לו דפשיטא דבעי קשורה י"ל דה"א דבא לומר בהיפוך דיוצאת בקשורה אפילו בקשורה בשבת. תוס':
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 5:2:3
@@ -55244,7 +55244,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/5:2:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/5:2:3)
 
 
-[אות עז] **ברע"ב ד"ה צרורות. שלא יטפטף החלב.**ובתוס' הקשו דהא במה שהבהמה נושאת החלב הוי משא ואסור משום שביתת בהמתו. ולזה פירשו דמיירי הכל שקושר בשביל שלא יסרטו דדיהן וליבש היינו בזמן שאין חפץ בחלב שרי לפי שמהדקו אבל לחלוב שאינו רוצה שיתייבשו אינו מהדק וחיישי' דלמא נפל ואתי לאתויי:
+[אות עז] **ברע"ב ד"ה צרורות. שלא יטפטף החלב.** ובתוס' הקשו דהא במה שהבהמה נושאת החלב הוי משא ואסור משום שביתת בהמתו. ולזה פירשו דמיירי הכל שקושר בשביל שלא יסרטו דדיהן וליבש היינו בזמן שאין חפץ בחלב שרי לפי שמהדקו אבל לחלוב שאינו רוצה שיתייבשו אינו מהדק וחיישי' דלמא נפל ואתי לאתויי:
 
 
 
@@ -55255,7 +55255,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/5:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/5:3:1)
 
 
-[אות עט] **ברע"ב ד"ה ובלבד שלא יכרוך. דכי כריך להו הוו כלאים.**וס"ל למתני' כר"י דבדבר שא"מ אסור, פירש"י. ובשלטי הגבורים כתב דהוי פסיק רישא דא"א דע"י אחיזתן שלא תחמם ידיו ועי' מ"ש בכלאים (פ"ט מ"ה):
+[אות עט] **ברע"ב ד"ה ובלבד שלא יכרוך. דכי כריך להו הוו כלאים.** וס"ל למתני' כר"י דבדבר שא"מ אסור, פירש"י. ובשלטי הגבורים כתב דהוי פסיק רישא דא"א דע"י אחיזתן שלא תחמם ידיו ועי' מ"ש בכלאים (פ"ט מ"ה):
 
 
 
@@ -55269,7 +55269,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/6:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/6:1:1)
 
 
-[אות פ] **תוי"ט ד"ה שבראשה. לא חיישי' בהו שתתירם.**דאשה שרצונה לטבול בשבת צריכה לסתור שערות קליעותיה מבע"י. הרא"ש:
+[אות פ] **תוי"ט ד"ה שבראשה. לא חיישי' בהו שתתירם.** דאשה שרצונה לטבול בשבת צריכה לסתור שערות קליעותיה מבע"י. הרא"ש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 6:1:2
@@ -55277,7 +55277,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/6:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/6:1:2)
 
 
-[אות פא] **שם בתוי"ט ד"ה לרה"ר. דה"ה בבית.**וכן הוכיחו תוס' מנחות (דף ל"ו ע"ב) ד"ה אי קסבר וכו'. ולכאורה דברי תוס' דמסכתין (ס"ד ע"ב) סותרים לזה ועיין במהרש"א:
+[אות פא] **שם בתוי"ט ד"ה לרה"ר. דה"ה בבית.** וכן הוכיחו תוס' מנחות (דף ל"ו ע"ב) ד"ה אי קסבר וכו'. ולכאורה דברי תוס' דמסכתין (ס"ד ע"ב) סותרים לזה ועיין במהרש"א:
 
 
 
@@ -55288,7 +55288,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/6:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/6:2:1)
 
 
-[אות פב] **תוי"ט סד"ה בסנדל. בעשיית מלאכה.**ואף דתענית צבור דגשמים אסור במלאכה כדקתני (פ"א דתענית) מ"מ הותרה במלאכה בלילה כדאיתא שם (דף י"ב ע"ב) ואינו דומה כל כך לשבת:
+[אות פב] **תוי"ט סד"ה בסנדל. בעשיית מלאכה.** ואף דתענית צבור דגשמים אסור במלאכה כדקתני (פ"א דתענית) מ"מ הותרה במלאכה בלילה כדאיתא שם (דף י"ב ע"ב) ואינו דומה כל כך לשבת:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 6:2:2
@@ -55296,7 +55296,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/6:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/6:2:2)
 
 
-[אות פג] **בתוס' חדשים ד"ה תוי"ט ד"ה ולא בתפלין וכו'. צריכין ג"כ האי טעמא.**וכן הוא להדיא ברש"י סנהדרין (דף ס"ח ע"א) בד"ה לחלוץ תפילין וכו'. דקסבר שבת לאו זמן תפילין הוא ואסור להניחן בשבת שמא יצא בהם לרה"ר עכ"ל:
+[אות פג] **בתוס' חדשים ד"ה תוי"ט ד"ה ולא בתפלין וכו'. צריכין ג"כ האי טעמא.** וכן הוא להדיא ברש"י סנהדרין (דף ס"ח ע"א) בד"ה לחלוץ תפילין וכו'. דקסבר שבת לאו זמן תפילין הוא ואסור להניחן בשבת שמא יצא בהם לרה"ר עכ"ל:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 6:2:3
@@ -55304,7 +55304,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/6:2:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/6:2:3)
 
 
-[אות פד] **ברע"ב סד"ה מגיפין. אסור ללבשן בשבת.**שלא יחשדוהו באיסור. פירש"י (דף ס"ד ע"ב) ד"ה כ"מ שאסרו:
+[אות פד] **ברע"ב סד"ה מגיפין. אסור ללבשן בשבת.** שלא יחשדוהו באיסור. פירש"י (דף ס"ד ע"ב) ד"ה כ"מ שאסרו:
 
 
 
@@ -55315,7 +55315,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/6:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/6:5:1)
 
 
-[אות פה] **במשנה ובלבד שלא תתן לכתחלה בשבת.**בתוס' כ' פי' הר"ר פורת גזירה משום שחיקת סממנים כיון דלרפואה הוא. וקשה לי הא איתא בתוספתא הובא בהרי"ף (סו"פ שמנה שרצים) אין לועסים מצטיכי בשבת אימתי בזמן שמכוין לרפואה ואם מפני ריח הפה מותר וכן פסקינן בש"ע (סי' שכ"ח) הרי דמפני ריח הפה לא מקרי רפואה והא הכא דפלפל דהוא משום ריח הפה ואסור. ולמאי דמסקו תוספות דהטעם דמחזי כמערמת להוציא ניחא אבל להר"ר פורת קשה וצ"ע:
+[אות פה] **במשנה ובלבד שלא תתן לכתחלה בשבת.** בתוס' כ' פי' הר"ר פורת גזירה משום שחיקת סממנים כיון דלרפואה הוא. וקשה לי הא איתא בתוספתא הובא בהרי"ף (סו"פ שמנה שרצים) אין לועסים מצטיכי בשבת אימתי בזמן שמכוין לרפואה ואם מפני ריח הפה מותר וכן פסקינן בש"ע (סי' שכ"ח) הרי דמפני ריח הפה לא מקרי רפואה והא הכא דפלפל דהוא משום ריח הפה ואסור. ולמאי דמסקו תוספות דהטעם דמחזי כמערמת להוציא ניחא אבל להר"ר פורת קשה וצ"ע:
 
 
 
@@ -55329,7 +55329,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:1:1)
 
 
-[אות פו] **בר"ב ד"ה היודע עיקר. אלא שלא נזכר במלאכות.**תוס' הקשו ע"ז והוכיחו דזה לא מקרי ידיעה כיון דלא נודע לו דחטא והעלו דהוי גזה"כ לחייב על כל שבת ושבת:
+[אות פו] **בר"ב ד"ה היודע עיקר. אלא שלא נזכר במלאכות.** תוס' הקשו ע"ז והוכיחו דזה לא מקרי ידיעה כיון דלא נודע לו דחטא והעלו דהוי גזה"כ לחייב על כל שבת ושבת:
 
 
 
@@ -55340,7 +55340,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:2:1)
 
 
-[אות פז] **במשנה אבות מלאכות.**בתוס' (דף ע"ח ע"ב) ד"ה חסר אחת מבואר דהי' גרסתם גם ברישא דמתני' אלו אבות מלאכות:
+[אות פז] **במשנה אבות מלאכות.** בתוס' (דף ע"ח ע"ב) ד"ה חסר אחת מבואר דהי' גרסתם גם ברישא דמתני' אלו אבות מלאכות:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 7:2:2
@@ -55348,7 +55348,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:2:2)
 
 
-[אות פח] **שם במשנה והקוצר.**ואפי' בעומד ליקצר דאין צריך לקרקע אפי' לר"מ דס"ל (בפ"ו מ"ו דשבועות) דאינו כקרקע מ"מ לענין שבת מחייב דקצירת סמנין במשכן מסתמא הי' אחרי שעומדים ליקצר. תוס' בשבועות (דף מ"ג ע"א):
+[אות פח] **שם במשנה והקוצר.** ואפי' בעומד ליקצר דאין צריך לקרקע אפי' לר"מ דס"ל (בפ"ו מ"ו דשבועות) דאינו כקרקע מ"מ לענין שבת מחייב דקצירת סמנין במשכן מסתמא הי' אחרי שעומדים ליקצר. תוס' בשבועות (דף מ"ג ע"א):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 7:2:3
@@ -55356,7 +55356,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:2:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:2:3)
 
 
-[אות פט] **שם במשנה והאופה.**וחייב סקילה אם התרו בו קודם שהדביק פת בתנור ולא הוי התראת ספק דשמא היה בדעתו לרדות פת קודם שתאפה ומה שלא רדה דשכח ההתראה. דכיון שהודבק תוכ"ד של התראה ובודאי תאפה אם לא ירדנה ואין האפיה מחוסר מעשה לאו התראת ספק היא דודאי לא היה בדעתו לרדות קודם אפייה (תוס' שבת דף ד' ע"א ד"ה קודם שיבא) מלשון זה משמע דדוקא כיון דלא היה בדעתו לרדותו וגם מחוסר מעשה וקשה לי ממה דסיימו בתוס' וכן בשבועה שלא אוכל ככר זו אם אוכל זו ואכליה לאיסור והדר אכליה לתנאי דכשמתנה בו בשעת אכילת איסור עדיין מחוסר מעשה אכילה של תנאי קודם שיתחייב מלקות עכ"ל משמע דאם אמר שבועה שלא אוכל ככר זו אם לא אוכל ככר זו למחר ואכליה לאיסורא ולא אכליה לתנאי דלוקה דלא הוי התראת ספק כיון דהוא מחוסר מעשה לאכול לתנאי. והא בזה ל"ש דלא היה בדעתו לאכלו דהא אדרבה דנראה דמקשר עצמו לאכלו וקונס עצמו שאם לא יאכלנו אסור בככר זו לאכלו א"כ משמע דבמחוסר מעשה לחוד מספיק דלא הוי התראת ספק וצ"ע. והנה הדבר פשוט דאף אם בלא אוכל זו אם לא אוכל זו לא הוי התראת ספק כיון דמחוסר מעשה. מ"מ לא מלקי' ליה עד שעבר ממש ולא אכל להתנאי דרק ההתראה לא מקרי בכלל התראת ספק כיון דמחוסר מעשה אבל פשיטא דא"י להלקות בספק ומזה נ"ל לדון במ"ש תוס' גיטין (דף ל"ג ע"א) ד"ה ואפקעינהו דהקשו דבא על א"א איך ממיתין הא הוי התראת ספק שמא ישלח לה גט ויבטל הגט שלא בפניו דאפקעינהו רבנן לקידושיה מיניה ותהיה פנויה למפרע. וכן בנזיר דשותה יין דקתני במתני' דלוקה הא הוי התראת ספק שמא ישאל על נדרו ומדלא הקשו דאף למ"ד שמה התראה מ"מ איך ממיתין בבא על א"א קטנה או באונס במקום דאין ממיתין אותה איך ממיתין אותו שמא ע"י ביטול גט שלא בפניו תהיה פנויה למפרע ולא נתחייב מיתה. וכן בנזיר שמא ישאל ולא נתחייב מלקות. נלע"ד די"ל דבאמת אין ממיתין אותו מיד אלא דממתינים עד שתמות היא או בעלה. ובנזיר מלקין אותו אחר שכלו ימי נזירתו. דאף דקי"ל אכלה כולה נשאל עליה מ"מ הא כתב בתשובת שער אפרים סימן ע"ב דדוקא היכא דאיכא עונש כרת או מלקות אבל במזיד ולא אתרו לא. וכ"כ בכנה"ג בשם הראב"ד בס' תמים דעים. ואף דהרא"ש כתב דגם במזיד ולא אתרו נשאל. מ"מ הא כתב הרא"ש הטעם ומיהו איכא עונש מלקות. א"כ במה שמלקים אותו אין עוד ספק שישאל דלאחר שלקה דהרי הוא כאחיך אין מה לחול עליו השאלה. לזה נקטו הקושיא רק למ"ד התראת ספק ל"ש התראה. ולפ"ז י"ל דאף לאחר דתירצו תוס' דלא מקרי התראת ספק דרוב אין מגרשים וכן בנזיר. היינו דלא מקרי בגדר התראת ספק וכדדייקי בלשונם שם דהתראה כה"ג שמה התראה. אבל מ"מ י"ל דאין ממיתין אותו עד שיתברר שאינה פנויה למפרע דהיינו אחר שתמות היא. ובנזיר אחר שיכלו ימי הנזירות. וכן בתוס' בנדה (דמ"ו ב') ד"ה ר"י וכו' וי"ל דאזלי בתר רוב שמביאים ב"ש. היינו ג"כ דמקרי התראה מעליא אבל מ"מ אין מלקים עד אחר שנתברר דהיה מופלא סמוך לאיש דהרי בכל מילי דאורייתא לא סמכי' על רוב זה שהביאו ב"ש בזמנן לחליצה וכדומה כך היה נלע"ד. ואולם קשה לי מסוגיא דסנהדרין (דף ס"ט) ואמאי דלמא איילונית היא. ועיין במהרש"א קדושין (דף ט"ו) הא אפשר לומר דממיתין אותו אחר שתגדל ויתברר דאינה איילונית היינו דא"כ הוי התראת ספק ע"ש ולפי הנ"ל הא מ"מ י"ל דכה"ג כיון דרובן לאו איילונית מקרי התראה מעליא אבל מ"מ אין ממיתין אותו עד שיתברר שאינה איילונית. ובאמת בלאו כל הנ"ל קשה מסברא דאיך אפשר לדמות העונש המיתה לההתראה. דהא כיון דבכל התורה אזלי' בתר רוב א"כ מקרי התראה ודאי דזהו הוי כמו כה"ת דרוב כודאי. אלא לענין נפשות לא אזלי' בתר רובא וממתינין להמית אותו עד שתגדיל ויתברר דאינה איילונית. וכן יש ראיה לכאורה מתוס' סנהדרין (דף ס"ח ע"ב) ד"ה בן סורר וא"ת דלמא שנה לפני גדלות כדאשכחן נדה (דף מ"ו) וכו'. והיינו ע"כ דלאו התראת ס' הוא דשמא לא יביא ב"ש לסוף השנה ואינו סמוך לאיש. היינו ג"כ כיון דרוב מביאים ב"ש בזמנן לא מקרי התראת ס' ואם נימא דזהו רק לענין ההתראה אבל מ"מ אין עונשים על זה עד שיתברר אח"כ א"כ אם נדרוש סמוך לאיש דהיינו שנת י"ג. א"כ לאחר י"ג אינו נעשה בן סו"מ דהוא איש וממילא לא משכחת במופלא סמוך לאיש דין בן סו"מ דהא עתה א"י להענישו דשמא לא יביא ב"ש סוף השנה ואינו עתה סמוך לאיש ואם נמתין עד אחר שיביא ב' שערות סוף השנה הא אח"כ יפטר כיון דאשתני דינא כדאיתא במתני' סנהדרין (דף ע"א ע"ב) ברח עד שלא נגמר דינו ואח"כ הקיף זקן התחתון פטור. ואמרי' שם בסוגיא הטעם דכיון דאשתני דינא ח"נ בזה כשיביא ב"ש אשתני דינא כיון דאלו עבד השתא אינו מחייב. ואם דגומרים דינו עתה וממתינין בעונש עד אחר שיביא ב"ש הא הוי בכלל עינוי הדין לגמור דינו עתה להמיתו אח"ז. כדאיתא בסנהדרין (דף ל"ה ע"א) ולומר דגומרים דינו שמחייב מיתה אם יביא ב"ש בסוף השנה. ובזה ליכא עינוי הדין כיון דעדיין ליכא חיוב מיתה ודאי רק על תנאי. הא מ"מ בכה"ג נימא אשתני דינא דהא הטעם דנגמר דינא ואח"כ הקיף זקן התחתון דפטור דגברא קטילא הוא וזהו שייך אם היה ראוי להמיתו אז דבזה קודם שהקיף זקן בר קטלא היא והוי כהוקף אחר דקטלו ליה אבל אם זהו עצמו הגמר דין שמחייב מיתה לאחר שיביא ב"ש ועתה א"י להמיתו א"כ עדיין אינו בר קטלא עד זמן שהביא ב"ש וא"כ מקרי אשתני דינו. אע"כ דבאמת יכולים להמיתו מיד מכח הרוב דיביא ב"ש בזמנו וצע"ג:
+[אות פט] **שם במשנה והאופה.** וחייב סקילה אם התרו בו קודם שהדביק פת בתנור ולא הוי התראת ספק דשמא היה בדעתו לרדות פת קודם שתאפה ומה שלא רדה דשכח ההתראה. דכיון שהודבק תוכ"ד של התראה ובודאי תאפה אם לא ירדנה ואין האפיה מחוסר מעשה לאו התראת ספק היא דודאי לא היה בדעתו לרדות קודם אפייה (תוס' שבת דף ד' ע"א ד"ה קודם שיבא) מלשון זה משמע דדוקא כיון דלא היה בדעתו לרדותו וגם מחוסר מעשה וקשה לי ממה דסיימו בתוס' וכן בשבועה שלא אוכל ככר זו אם אוכל זו ואכליה לאיסור והדר אכליה לתנאי דכשמתנה בו בשעת אכילת איסור עדיין מחוסר מעשה אכילה של תנאי קודם שיתחייב מלקות עכ"ל משמע דאם אמר שבועה שלא אוכל ככר זו אם לא אוכל ככר זו למחר ואכליה לאיסורא ולא אכליה לתנאי דלוקה דלא הוי התראת ספק כיון דהוא מחוסר מעשה לאכול לתנאי. והא בזה ל"ש דלא היה בדעתו לאכלו דהא אדרבה דנראה דמקשר עצמו לאכלו וקונס עצמו שאם לא יאכלנו אסור בככר זו לאכלו א"כ משמע דבמחוסר מעשה לחוד מספיק דלא הוי התראת ספק וצ"ע. והנה הדבר פשוט דאף אם בלא אוכל זו אם לא אוכל זו לא הוי התראת ספק כיון דמחוסר מעשה. מ"מ לא מלקי' ליה עד שעבר ממש ולא אכל להתנאי דרק ההתראה לא מקרי בכלל התראת ספק כיון דמחוסר מעשה אבל פשיטא דא"י להלקות בספק ומזה נ"ל לדון במ"ש תוס' גיטין (דף ל"ג ע"א) ד"ה ואפקעינהו דהקשו דבא על א"א איך ממיתין הא הוי התראת ספק שמא ישלח לה גט ויבטל הגט שלא בפניו דאפקעינהו רבנן לקידושיה מיניה ותהיה פנויה למפרע. וכן בנזיר דשותה יין דקתני במתני' דלוקה הא הוי התראת ספק שמא ישאל על נדרו ומדלא הקשו דאף למ"ד שמה התראה מ"מ איך ממיתין בבא על א"א קטנה או באונס במקום דאין ממיתין אותה איך ממיתין אותו שמא ע"י ביטול גט שלא בפניו תהיה פנויה למפרע ולא נתחייב מיתה. וכן בנזיר שמא ישאל ולא נתחייב מלקות. נלע"ד די"ל דבאמת אין ממיתין אותו מיד אלא דממתינים עד שתמות היא או בעלה. ובנזיר מלקין אותו אחר שכלו ימי נזירתו. דאף דקי"ל אכלה כולה נשאל עליה מ"מ הא כתב בתשובת שער אפרים סימן ע"ב דדוקא היכא דאיכא עונש כרת או מלקות אבל במזיד ולא אתרו לא. וכ"כ בכנה"ג בשם הראב"ד בס' תמים דעים. ואף דהרא"ש כתב דגם במזיד ולא אתרו נשאל. מ"מ הא כתב הרא"ש הטעם ומיהו איכא עונש מלקות. א"כ במה שמלקים אותו אין עוד ספק שישאל דלאחר שלקה דהרי הוא כאחיך אין מה לחול עליו השאלה. לזה נקטו הקושיא רק למ"ד התראת ספק ל"ש התראה. ולפ"ז י"ל דאף לאחר דתירצו תוס' דלא מקרי התראת ספק דרוב אין מגרשים וכן בנזיר. היינו דלא מקרי בגדר התראת ספק וכדדייקי בלשונם שם דהתראה כה"ג שמה התראה. אבל מ"מ י"ל דאין ממיתין אותו עד שיתברר שאינה פנויה למפרע דהיינו אחר שתמות היא. ובנזיר אחר שיכלו ימי הנזירות. וכן בתוס' בנדה (דמ"ו ב') ד"ה ר"י וכו' וי"ל דאזלי בתר רוב שמביאים ב"ש. היינו ג"כ דמקרי התראה מעליא אבל מ"מ אין מלקים עד אחר שנתברר דהיה מופלא סמוך לאיש דהרי בכל מילי דאורייתא לא סמכי' על רוב זה שהביאו ב"ש בזמנן לחליצה וכדומה כך היה נלע"ד. ואולם קשה לי מסוגיא דסנהדרין (דף ס"ט) ואמאי דלמא איילונית היא. ועיין במהרש"א קדושין (דף ט"ו) הא אפשר לומר דממיתין אותו אחר שתגדל ויתברר דאינה איילונית היינו דא"כ הוי התראת ספק ע"ש ולפי הנ"ל הא מ"מ י"ל דכה"ג כיון דרובן לאו איילונית מקרי התראה מעליא אבל מ"מ אין ממיתין אותו עד שיתברר שאינה איילונית. ובאמת בלאו כל הנ"ל קשה מסברא דאיך אפשר לדמות העונש המיתה לההתראה. דהא כיון דבכל התורה אזלי' בתר רוב א"כ מקרי התראה ודאי דזהו הוי כמו כה"ת דרוב כודאי. אלא לענין נפשות לא אזלי' בתר רובא וממתינין להמית אותו עד שתגדיל ויתברר דאינה איילונית. וכן יש ראיה לכאורה מתוס' סנהדרין (דף ס"ח ע"ב) ד"ה בן סורר וא"ת דלמא שנה לפני גדלות כדאשכחן נדה (דף מ"ו) וכו'. והיינו ע"כ דלאו התראת ס' הוא דשמא לא יביא ב"ש לסוף השנה ואינו סמוך לאיש. היינו ג"כ כיון דרוב מביאים ב"ש בזמנן לא מקרי התראת ס' ואם נימא דזהו רק לענין ההתראה אבל מ"מ אין עונשים על זה עד שיתברר אח"כ א"כ אם נדרוש סמוך לאיש דהיינו שנת י"ג. א"כ לאחר י"ג אינו נעשה בן סו"מ דהוא איש וממילא לא משכחת במופלא סמוך לאיש דין בן סו"מ דהא עתה א"י להענישו דשמא לא יביא ב"ש סוף השנה ואינו עתה סמוך לאיש ואם נמתין עד אחר שיביא ב' שערות סוף השנה הא אח"כ יפטר כיון דאשתני דינא כדאיתא במתני' סנהדרין (דף ע"א ע"ב) ברח עד שלא נגמר דינו ואח"כ הקיף זקן התחתון פטור. ואמרי' שם בסוגיא הטעם דכיון דאשתני דינא ח"נ בזה כשיביא ב"ש אשתני דינא כיון דאלו עבד השתא אינו מחייב. ואם דגומרים דינו עתה וממתינין בעונש עד אחר שיביא ב"ש הא הוי בכלל עינוי הדין לגמור דינו עתה להמיתו אח"ז. כדאיתא בסנהדרין (דף ל"ה ע"א) ולומר דגומרים דינו שמחייב מיתה אם יביא ב"ש בסוף השנה. ובזה ליכא עינוי הדין כיון דעדיין ליכא חיוב מיתה ודאי רק על תנאי. הא מ"מ בכה"ג נימא אשתני דינא דהא הטעם דנגמר דינא ואח"כ הקיף זקן התחתון דפטור דגברא קטילא הוא וזהו שייך אם היה ראוי להמיתו אז דבזה קודם שהקיף זקן בר קטלא היא והוי כהוקף אחר דקטלו ליה אבל אם זהו עצמו הגמר דין שמחייב מיתה לאחר שיביא ב"ש ועתה א"י להמיתו א"כ עדיין אינו בר קטלא עד זמן שהביא ב"ש וא"כ מקרי אשתני דינו. אע"כ דבאמת יכולים להמיתו מיד מכח הרוב דיביא ב"ש בזמנו וצע"ג:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 7:2:4
@@ -55364,7 +55364,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:2:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:2:4)
 
 
-[אות צ] **שם במשנה הקורע על מנת לתפור.**נראה דהטעם דבאינו על מנת לתפור פטור משום דהוי מקלקל אבל היכא דהוי תיקון חייב אף באינו על מנת לתפור. וראיה לזה ממתני' (ג' דפי"ג) הקורע על מתו המוטל עליו דחייב הרי אף דאינו על מנת לתפור חייב. אולם מדברי הב"י (סי' שי"ז) הובא במג"א שם סק"י מבואר דכל שאינו על מנת לתפור ממש אף במקום תיקון אינו חייב וצלע"ג. אחר כך מצאתי בעזה"י בעולת שבת שהקשה כן על הב"י מסברא דנפשיה דהא דבעינן על מנת לתפור משום דאל"ה הוה ליה מקלקל אבל לענ"ד ראיה מוכרחת כן וכנ"ל. והנה באמת משמע להדיא בתוס' כהב"י שכתבו בפרקין (דף ע"ג) ד"ה וצריך לעצים וכו' דלא מיקרי בעצים קוצר אלא בענין זה מידי דהוה כקורע ע"מ לתפור. הרי מפורש דס"ל דבעצמותו ליכא מלאכה בקריעה אלא בצריך לתפור דמזה באו לדמות דלא מקרי קצירה אלא בצריך לעצים וצלע"ג:
+[אות צ] **שם במשנה הקורע על מנת לתפור.** נראה דהטעם דבאינו על מנת לתפור פטור משום דהוי מקלקל אבל היכא דהוי תיקון חייב אף באינו על מנת לתפור. וראיה לזה ממתני' (ג' דפי"ג) הקורע על מתו המוטל עליו דחייב הרי אף דאינו על מנת לתפור חייב. אולם מדברי הב"י (סי' שי"ז) הובא במג"א שם סק"י מבואר דכל שאינו על מנת לתפור ממש אף במקום תיקון אינו חייב וצלע"ג. אחר כך מצאתי בעזה"י בעולת שבת שהקשה כן על הב"י מסברא דנפשיה דהא דבעינן על מנת לתפור משום דאל"ה הוה ליה מקלקל אבל לענ"ד ראיה מוכרחת כן וכנ"ל. והנה באמת משמע להדיא בתוס' כהב"י שכתבו בפרקין (דף ע"ג) ד"ה וצריך לעצים וכו' דלא מיקרי בעצים קוצר אלא בענין זה מידי דהוה כקורע ע"מ לתפור. הרי מפורש דס"ל דבעצמותו ליכא מלאכה בקריעה אלא בצריך לתפור דמזה באו לדמות דלא מקרי קצירה אלא בצריך לעצים וצלע"ג:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 7:2:5
@@ -55372,7 +55372,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:2:5](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:2:5)
 
 
-[אות צא] **שם במשנה המוציא מרשות לרשות.**מדלא קתני המוציא לרה"ר מוכח דבעי לכלול גם הכנסה מרה"ר לרה"י גמרא ריש שבועות והא דתני הכנסה שהיא תולדה דהוצאה ולא תני שארי תולדות כיון דיכול לכוללו בקוצר הלשון. תוס' שם ובריש מסכתין:
+[אות צא] **שם במשנה המוציא מרשות לרשות.** מדלא קתני המוציא לרה"ר מוכח דבעי לכלול גם הכנסה מרה"ר לרה"י גמרא ריש שבועות והא דתני הכנסה שהיא תולדה דהוצאה ולא תני שארי תולדות כיון דיכול לכוללו בקוצר הלשון. תוס' שם ובריש מסכתין:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 7:2:6
@@ -55380,8 +55380,8 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:2:6](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:2:6)
 
 
-[אות צב] **שם בתוי"ט ד"ה והמתיר. אלא שהתוס'.**לענ"ד אין כונת תוס' לדייק מל' רש"י כן דלא בעי' ע"מ שיקשור אלא דכוונת תוס' דאם נפרש כפירש"י דקטר חד היינו שמניח חדא קשר ממילא אף למסקנא כן דמה"ת לומר דמחולקים לענין הדין:
-**ואף**דבאמת מל' רש"י גבי צדי חלזון משמע דלמסקנא בעינן ע"מ שיקשור וע"כ דבאמת הס"ד והמסקנא פליגי בזה לדינא. מ"מ תוס' לנפשייהו לא רצו בזה:
+[אות צב] **שם בתוי"ט ד"ה והמתיר. אלא שהתוס'.** לענ"ד אין כונת תוס' לדייק מל' רש"י כן דלא בעי' ע"מ שיקשור אלא דכוונת תוס' דאם נפרש כפירש"י דקטר חד היינו שמניח חדא קשר ממילא אף למסקנא כן דמה"ת לומר דמחולקים לענין הדין:
+**ואף** דבאמת מל' רש"י גבי צדי חלזון משמע דלמסקנא בעינן ע"מ שיקשור וע"כ דבאמת הס"ד והמסקנא פליגי בזה לדינא. מ"מ תוס' לנפשייהו לא רצו בזה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 7:2:7
@@ -55389,11 +55389,11 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:2:7](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:2:7)
 
 
-[אות צג] **שם בהרע"ב ד"ה מכה בפטיש. ומנינא דרישא וכו'.**בסוגיא אמרי' מנינא דרישא למ"ל אר"י שאם עשאן כולם בהעלם אחד חייב על כל אחת ואחת וסוגיא זו הובא ג"כ לעיל (פ"ק דף ז' ע"ב) ושם פירש"י כהרע"ב דאשמעינן סכום חטאות דלא מחייב יותר דאתולדה במקום אב לא מחייב אלא חד וזה באמת תמוה. דהא בסוגיא אמרי' כן על הסיפא דאלו אבות למעוטי מאי למעוטי דלא מחייב אתולדה במקום אב וכמו שתמה התוי"ט. אבל בשמעתין פירש"י דאשמעינן דנתעלמו כל הלכות שבת ממנו דחייב כמה חטאות דקדק לומר דנתעלם כל הלכות שבת היינו דאף דכבר תנא בריש פרקין חייב על כל אב מלאכה ומלאכה. היינו דהתם קאמר עשה מלאכות הרבה חייב על כל אב מלאכה ושמעי' רק דשגג באיזה מלאכות וידע לשבת באינך מלאכות. אבל בנתעלם ממנו כל המלאכות היה ס"ד דמקרי שגגת שבת ואינו חייב אלא אחת לזה אשמעינן דמשכחת דחייב ל"ט חטאות וכגון דשגג בכרת והזיד בלאו או דידע בתחומים ואליבא דרע"ק וכ"כ התוס' ישנים בפ"ק. והנה כזה מוכרחים לומר בפי' הסוגיא דפ"ק דפריך על איסי מההיא מימרא דר"י דמניינא אתיא שאם עשאן כולם וכו' וקשה ג"כ אמאי לא פריך ממה דמפורש בריש פרקין דחייב על כל אב מלאכה ומלאכה (ועי' בתוס' שם ד"ה ואר"י וכו', א"צ לפרש דפריך דמסתמא לא פליג וכו' והא לכאורה א"א לפרש דפריך מכח זה דא"כ הו"ל לפרוך מר"פ דחייב על כל אב מלאכה) וצ"ל ג"כ כפי' הנ"ל דמר"פ ליכא למפרך די"ל דגם איסי ס"ל דיש חילוק מלאכות לשבת אלא דאיסי אמר דאם עשה כל הל"ט מלאכות בהעלם אחת בזה אינו חייב אלא א' כיון דנעלם ממנו כל הלכות שבת מיקרי שגגת שבת. ולזה פריך מהך דמניינא למ"ל דאתי לומר דאפי' בכה"ג חייב על כל מלאכה ומלאכה:
-**ואולם**עדיין קשה הא באמת לא משכחת לה אלא בידע בשבת בלאו ושגג בכרת או ידע בתחומין אליבא דרע"ק. וא"כ דלמא איסי ס"ל כר' דיליף דבעי זדונו כרת מגז"ש דעליה עליה מאחות אשתו וממילא בעי' ג"כ ששגג בלאו כמ"ש תוס' (דף ס"ט ע"א) ד"ה כגון ששגג וכו' וס"ל ג"כ כרבנן דרע"ק דתחומים לאו דאורייתא ומש"ה ס"ל דא"א לחייב ל"ט כיון דלא ידע לשבת בכלום ואינו חייב אלא אחת. ואף דמשכחת לה בידע בעשה דשבת. הא חזינן דסוגיא לא ניחא ליה בכך. ותוס' (דף ס"ט ע"א) ד"ה דידע הניחו בקושיא דאמאי לא משני לר"ל דמיירי בשגג בעשה עכ"פ כיון דסוגיא לא ניחא ליה בכך. יהיה מאיזה טעם שיהיה ממילא ליכא קושיא על איסי וכנ"ל:
-**ולהכרח**קושיא צ"ל באמת דלא פרכי' בדרך דמסתמא לא פליג איסי. אלא דפריך מכח דהא גם לישנא דאיסי דקאמר מ' חסר א' מוכחים לומר דמנינא אתא לומר דחייב ל"ט חטאות. ודלא כמשמעות תוס' הנ"ל דיש מקום לפרש דפריך בדרך דמסתמא לא פליג. ואף דעדיין י"ל דדלמא מניינא דאיסי היינו דדוקא בעשה כל ל"ט מלאכות ואינו חייב אלא א' דהוי שגגת שבת דס"ל דלא כרע"ק וס"ל כר' דבעינן שישגוג בלאו וכנ"ל. י"ל דס"ל להש"ס לדוחק לומר דאיסי בא לומר דדוקא בעשה כל ל"ט מלאכות אינו חייב אלא אחת דזהו לא נזכר במפורש ומסתמא מיירי אף בעשה איזה מלאכות מהל"ט דמ"מ אינו חייב אלא א'. והא דלא פריך מריש פרקין דחייב על כל אב מלאכה. די"ל דרצה למפרך מדברי איסי דכיון דנקט מנינא מוכח דאשמעי' דחייב ל"ט חטאות ודו"ק:
-**ודע**דלפי דברי תוס' (דף ס"ט) הנ"ל דלר' דיליף עליה עליה מאחות אשתו בודאי בעינן עד שישגוג בלאו ור"י דקאמר כיון ששגג בכרת היינו לרבנן דר' דוקא. קשה לי בהאי דאמרי' (בדף ס"ט) הניחא לר"י דאמר שגג בכרת. הא גם לר"י תיקשי בברייתא דר' דברים הדברים אלו ל"ט מלאכות וכו' והיינו דקרא אשמעי' דאם עשה כולם בהעלם אחת חייב ל"ט וכמ"ש תוס' שם וע"ז יקשה דידע לשבת במאי דהא ר"י מודה דלר' בעי' דוקא עד שישגוג בלאו וצע"ג:
-**עוד**כתב בת"י שם לתרץ דקמ"ל אף דיש מלאכה א' שאינו חייב סקילה מ"מ חייב חטאת עליה. תירוץ זה קשה להולמו לענ"ד דאיך תלינן זה לענין אם עשאן בהעלם א' דאף אם היה בדין דבהעלם א' אינו חייב אלא אחת. מ"מ נ"מ דאם עשאן כולן שלא בהעלם א' דחייב ל"ט אף דבחדא ליכא סקילה גם הא עדיין יקשה בסוגיא דפ"ק כשהביא המקשן להך מימרא דר"י דעדיין לא ידעינן מדאיסי דאינו חייב סקילה על א' מהן היאך היה מפרש חידושא דר"י ומוכרחים לתירוצם הא'. א"כ מה הרויחו בתירוצם השני. וצ"ע:
+[אות צג] **שם בהרע"ב ד"ה מכה בפטיש. ומנינא דרישא וכו'.** בסוגיא אמרי' מנינא דרישא למ"ל אר"י שאם עשאן כולם בהעלם אחד חייב על כל אחת ואחת וסוגיא זו הובא ג"כ לעיל (פ"ק דף ז' ע"ב) ושם פירש"י כהרע"ב דאשמעינן סכום חטאות דלא מחייב יותר דאתולדה במקום אב לא מחייב אלא חד וזה באמת תמוה. דהא בסוגיא אמרי' כן על הסיפא דאלו אבות למעוטי מאי למעוטי דלא מחייב אתולדה במקום אב וכמו שתמה התוי"ט. אבל בשמעתין פירש"י דאשמעינן דנתעלמו כל הלכות שבת ממנו דחייב כמה חטאות דקדק לומר דנתעלם כל הלכות שבת היינו דאף דכבר תנא בריש פרקין חייב על כל אב מלאכה ומלאכה. היינו דהתם קאמר עשה מלאכות הרבה חייב על כל אב מלאכה ושמעי' רק דשגג באיזה מלאכות וידע לשבת באינך מלאכות. אבל בנתעלם ממנו כל המלאכות היה ס"ד דמקרי שגגת שבת ואינו חייב אלא אחת לזה אשמעינן דמשכחת דחייב ל"ט חטאות וכגון דשגג בכרת והזיד בלאו או דידע בתחומים ואליבא דרע"ק וכ"כ התוס' ישנים בפ"ק. והנה כזה מוכרחים לומר בפי' הסוגיא דפ"ק דפריך על איסי מההיא מימרא דר"י דמניינא אתיא שאם עשאן כולם וכו' וקשה ג"כ אמאי לא פריך ממה דמפורש בריש פרקין דחייב על כל אב מלאכה ומלאכה (ועי' בתוס' שם ד"ה ואר"י וכו', א"צ לפרש דפריך דמסתמא לא פליג וכו' והא לכאורה א"א לפרש דפריך מכח זה דא"כ הו"ל לפרוך מר"פ דחייב על כל אב מלאכה) וצ"ל ג"כ כפי' הנ"ל דמר"פ ליכא למפרך די"ל דגם איסי ס"ל דיש חילוק מלאכות לשבת אלא דאיסי אמר דאם עשה כל הל"ט מלאכות בהעלם אחת בזה אינו חייב אלא א' כיון דנעלם ממנו כל הלכות שבת מיקרי שגגת שבת. ולזה פריך מהך דמניינא למ"ל דאתי לומר דאפי' בכה"ג חייב על כל מלאכה ומלאכה:
+**ואולם** עדיין קשה הא באמת לא משכחת לה אלא בידע בשבת בלאו ושגג בכרת או ידע בתחומין אליבא דרע"ק. וא"כ דלמא איסי ס"ל כר' דיליף דבעי זדונו כרת מגז"ש דעליה עליה מאחות אשתו וממילא בעי' ג"כ ששגג בלאו כמ"ש תוס' (דף ס"ט ע"א) ד"ה כגון ששגג וכו' וס"ל ג"כ כרבנן דרע"ק דתחומים לאו דאורייתא ומש"ה ס"ל דא"א לחייב ל"ט כיון דלא ידע לשבת בכלום ואינו חייב אלא אחת. ואף דמשכחת לה בידע בעשה דשבת. הא חזינן דסוגיא לא ניחא ליה בכך. ותוס' (דף ס"ט ע"א) ד"ה דידע הניחו בקושיא דאמאי לא משני לר"ל דמיירי בשגג בעשה עכ"פ כיון דסוגיא לא ניחא ליה בכך. יהיה מאיזה טעם שיהיה ממילא ליכא קושיא על איסי וכנ"ל:
+**ולהכרח** קושיא צ"ל באמת דלא פרכי' בדרך דמסתמא לא פליג איסי. אלא דפריך מכח דהא גם לישנא דאיסי דקאמר מ' חסר א' מוכחים לומר דמנינא אתא לומר דחייב ל"ט חטאות. ודלא כמשמעות תוס' הנ"ל דיש מקום לפרש דפריך בדרך דמסתמא לא פליג. ואף דעדיין י"ל דדלמא מניינא דאיסי היינו דדוקא בעשה כל ל"ט מלאכות ואינו חייב אלא א' דהוי שגגת שבת דס"ל דלא כרע"ק וס"ל כר' דבעינן שישגוג בלאו וכנ"ל. י"ל דס"ל להש"ס לדוחק לומר דאיסי בא לומר דדוקא בעשה כל ל"ט מלאכות אינו חייב אלא אחת דזהו לא נזכר במפורש ומסתמא מיירי אף בעשה איזה מלאכות מהל"ט דמ"מ אינו חייב אלא א'. והא דלא פריך מריש פרקין דחייב על כל אב מלאכה. די"ל דרצה למפרך מדברי איסי דכיון דנקט מנינא מוכח דאשמעי' דחייב ל"ט חטאות ודו"ק:
+**ודע** דלפי דברי תוס' (דף ס"ט) הנ"ל דלר' דיליף עליה עליה מאחות אשתו בודאי בעינן עד שישגוג בלאו ור"י דקאמר כיון ששגג בכרת היינו לרבנן דר' דוקא. קשה לי בהאי דאמרי' (בדף ס"ט) הניחא לר"י דאמר שגג בכרת. הא גם לר"י תיקשי בברייתא דר' דברים הדברים אלו ל"ט מלאכות וכו' והיינו דקרא אשמעי' דאם עשה כולם בהעלם אחת חייב ל"ט וכמ"ש תוס' שם וע"ז יקשה דידע לשבת במאי דהא ר"י מודה דלר' בעי' דוקא עד שישגוג בלאו וצע"ג:
+**עוד** כתב בת"י שם לתרץ דקמ"ל אף דיש מלאכה א' שאינו חייב סקילה מ"מ חייב חטאת עליה. תירוץ זה קשה להולמו לענ"ד דאיך תלינן זה לענין אם עשאן בהעלם א' דאף אם היה בדין דבהעלם א' אינו חייב אלא אחת. מ"מ נ"מ דאם עשאן כולן שלא בהעלם א' דחייב ל"ט אף דבחדא ליכא סקילה גם הא עדיין יקשה בסוגיא דפ"ק כשהביא המקשן להך מימרא דר"י דעדיין לא ידעינן מדאיסי דאינו חייב סקילה על א' מהן היאך היה מפרש חידושא דר"י ומוכרחים לתירוצם הא'. א"כ מה הרויחו בתירוצם השני. וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 7:2:8
@@ -55401,7 +55401,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:2:8](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:2:8)
 
 
-[אות צד] **שם בתוי"ט ד"ה הרי. דאי מהתם ה"א.**וכ"כ הריב"א בתוס' ישנים (פ"א דף ו' ע"ב) בחד תירוצא:
+[אות צד] **שם בתוי"ט ד"ה הרי. דאי מהתם ה"א.** וכ"כ הריב"א בתוס' ישנים (פ"א דף ו' ע"ב) בחד תירוצא:
 
 
 
@@ -55412,7 +55412,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:3:1)
 
 
-[אות צה] **במשנה כל הכשר.**אתא לאפוקי דם נדה דלא חזי להצניע דאין מצניעים אותה ליתן לחתול משום דהמאכיל דם אדם לחתול נעשה חלוש אותו אדם. גמרא:
+[אות צה] **במשנה כל הכשר.** אתא לאפוקי דם נדה דלא חזי להצניע דאין מצניעים אותה ליתן לחתול משום דהמאכיל דם אדם לחתול נעשה חלוש אותו אדם. גמרא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 7:3:2
@@ -55420,7 +55420,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:3:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:3:2)
 
 
-[אות צו] **שם בהר"ב ד"ה ומצניעים כמוהו. שיש בו שיעור.**היינו דתרתי למעליותא בעי'. דבעי' דבר הראוי להצניע ושיעור הראוי להצניע אבל עצי אשירה אף בשיעור גדול מ"מ הוי אינו כשר להצניע ופטור. עי' בתוי"ט (פ' דלקמן מ"ו). ומה דקתני בסיפא וכל שאינו כשר להצניע ואין מצניעים כמוהו. ואין הוי וי"ו המחלקת כמו או שאין מצניעים כמוהו הה"מ (פי"ח הלכה כ"ב) מהל' שבת:
+[אות צו] **שם בהר"ב ד"ה ומצניעים כמוהו. שיש בו שיעור.** היינו דתרתי למעליותא בעי'. דבעי' דבר הראוי להצניע ושיעור הראוי להצניע אבל עצי אשירה אף בשיעור גדול מ"מ הוי אינו כשר להצניע ופטור. עי' בתוי"ט (פ' דלקמן מ"ו). ומה דקתני בסיפא וכל שאינו כשר להצניע ואין מצניעים כמוהו. ואין הוי וי"ו המחלקת כמו או שאין מצניעים כמוהו הה"מ (פי"ח הלכה כ"ב) מהל' שבת:
 
 
 
@@ -55431,7 +55431,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:4:1)
 
 
-[אות צז] **במשנה ואין מצטרפין זה עם זה.**היינו דדבר ששיעורו גדול אינו מצטרף לדבר ששיעורו קטן דהיינו עצה אינו מצטרף לתבן להתחייב במלא פי פרה. אבל בהיפוך דבר ששיעורו קטן מצטרף לדבר ששיעורו גדול. ומצטרף תבן לעצה להתחייב במלא פי גמל. גמ':
+[אות צז] **במשנה ואין מצטרפין זה עם זה.** היינו דדבר ששיעורו גדול אינו מצטרף לדבר ששיעורו קטן דהיינו עצה אינו מצטרף לתבן להתחייב במלא פי פרה. אבל בהיפוך דבר ששיעורו קטן מצטרף לדבר ששיעורו גדול. ומצטרף תבן לעצה להתחייב במלא פי גמל. גמ':
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 7:4:2
@@ -55439,7 +55439,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:4:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:4:2)
 
 
-[אות צח] **שם בהרע"ב ד"ה פי טלה. נפיש כו'.**שיעורו כגרוגרת והא דלא קתני עמיר כגרוגרת כתבו תוס' דא"כ לא הוי ידעי' למה נתנו בו חכמים שיעור זה:
+[אות צח] **שם בהרע"ב ד"ה פי טלה. נפיש כו'.** שיעורו כגרוגרת והא דלא קתני עמיר כגרוגרת כתבו תוס' דא"כ לא הוי ידעי' למה נתנו בו חכמים שיעור זה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 7:4:3
@@ -55447,7 +55447,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:4:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/7:4:3)
 
 
-[אות צט] **שם תוי"ט סד"ה חוץ. במסכת חלה שם.**באלי' רבה (סי' תנ"ד) כתב ליישב דבמס' חלה דקתני סובן ומורסן מצטרף משמע כהרמב"ם דמורסן גרע דאם לא כן הוי זו ואין צ"ל זו וכן במסכת תרומות דקתני המורסן מותר וסובין ישינות מותר חדשות אסור משמע דסובין קיל יותר ומוכח כהרמב"ם דמורסן גרע מסובין. אבל במתני' דהכא דקתני וסובן ומורסנן אין מצטרף דייקא יותר כפירש"י דמורסן עדיף דאם לא כן הוי זו ואין צ"ל זו. משום הכי הביא הרע"ב גם כן פירש"י ע"ש:
+[אות צט] **שם תוי"ט סד"ה חוץ. במסכת חלה שם.** באלי' רבה (סי' תנ"ד) כתב ליישב דבמס' חלה דקתני סובן ומורסן מצטרף משמע כהרמב"ם דמורסן גרע דאם לא כן הוי זו ואין צ"ל זו וכן במסכת תרומות דקתני המורסן מותר וסובין ישינות מותר חדשות אסור משמע דסובין קיל יותר ומוכח כהרמב"ם דמורסן גרע מסובין. אבל במתני' דהכא דקתני וסובן ומורסנן אין מצטרף דייקא יותר כפירש"י דמורסן עדיף דאם לא כן הוי זו ואין צ"ל זו. משום הכי הביא הרע"ב גם כן פירש"י ע"ש:
 
 
 
@@ -55461,7 +55461,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/8:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/8:1:1)
 
 
-[אות ק] **בהר"ב ד"ה אבר קטן. אצבע קטנה.**וכ"כ הרמב"ם בפירושו ובחבורו. אבל רש"י כתב אבר קטן א' מפרקי אצבע קטנה:
+[אות ק] **בהר"ב ד"ה אבר קטן. אצבע קטנה.** וכ"כ הרמב"ם בפירושו ובחבורו. אבל רש"י כתב אבר קטן א' מפרקי אצבע קטנה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 8:1:2
@@ -55469,7 +55469,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/8:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/8:1:2)
 
 
-[אות קא] **תוי"ט ד"ה מים. דכל משקין.**היינו דלא תקשה הא דיין כדי מזיגה וחלב כדי גמיעה אף דג"כ אפשר לשוף בהם קילור מ"מ כיון דזהו אפשר במים מקרי רפואתו ביין וחלב לא שכיח ואזלינן בתר שכיח לקולא א"כ ה"נ במים נימא דרפואתו אפשר ג"כ ביין וחלב ניזול בתר שתייתו לקולא לזה צריכים לטעמא דכל משקים וכו'. גמרא:
+[אות קא] **תוי"ט ד"ה מים. דכל משקין.** היינו דלא תקשה הא דיין כדי מזיגה וחלב כדי גמיעה אף דג"כ אפשר לשוף בהם קילור מ"מ כיון דזהו אפשר במים מקרי רפואתו ביין וחלב לא שכיח ואזלינן בתר שכיח לקולא א"כ ה"נ במים נימא דרפואתו אפשר ג"כ ביין וחלב ניזול בתר שתייתו לקולא לזה צריכים לטעמא דכל משקים וכו'. גמרא:
 
 
 
@@ -55480,7 +55480,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/8:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/8:2:1)
 
 
-[אות קב] **תוי"ט ד"ה והמוציא. תוספות.**ואפשר לומר עוד דמתני' אשמעינן אף דכבר הראהו למוכס דלא חזי עוד מ"מ חייב וכדעת רבי יהודה בברייתא וכדמפרש ר"א לטעמיה דצריך להראות למוכס שני דא"ל חזי גברא דמוכס אנא. ומה"ט י"ל פסק הרמב"ם כר"י. ובכ"מ נתן טעם כיון דסתמא קתני במתני' והמוציא קשר מוכסין משמע דסתם כר"י בכל גוונא חייב ע"ש. ולפי הנ"ל י"ל דלהרמב"ם קושית תוס' דוחקתו כיון דקתני נייר כדי לכתוב קשר מוכסים למאי צריך עוד למתני דהמוציא ק"מ חייב. אלא ע"כ דבא לומר דאפי' כבר הראהו למוכס חייב וסתמא כר"י:
+[אות קב] **תוי"ט ד"ה והמוציא. תוספות.** ואפשר לומר עוד דמתני' אשמעינן אף דכבר הראהו למוכס דלא חזי עוד מ"מ חייב וכדעת רבי יהודה בברייתא וכדמפרש ר"א לטעמיה דצריך להראות למוכס שני דא"ל חזי גברא דמוכס אנא. ומה"ט י"ל פסק הרמב"ם כר"י. ובכ"מ נתן טעם כיון דסתמא קתני במתני' והמוציא קשר מוכסין משמע דסתם כר"י בכל גוונא חייב ע"ש. ולפי הנ"ל י"ל דלהרמב"ם קושית תוס' דוחקתו כיון דקתני נייר כדי לכתוב קשר מוכסים למאי צריך עוד למתני דהמוציא ק"מ חייב. אלא ע"כ דבא לומר דאפי' כבר הראהו למוכס חייב וסתמא כר"י:
 
 
 
@@ -55491,7 +55491,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/8:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/8:4:1)
 
 
-[אות קג] **בתו"ח ד"ה פטפוט. בכל שיעורי דשבת.**מדאמר במשנה ב' כדי ליטול ממנו מדת מנעל לקטן:
+[אות קג] **בתו"ח ד"ה פטפוט. בכל שיעורי דשבת.** מדאמר במשנה ב' כדי ליטול ממנו מדת מנעל לקטן:
 
 
 
@@ -55502,7 +55502,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/8:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/8:5:1)
 
 
-[אות קד] **הר"ב ד"ה כדי לעשות כו'. של אמצע אצבעותיו.**בגמ' תנא קולמוס המגיע לקשרי אצבעותיו בעי ר"א קשר העליון או קשר תחתון תיקו. ופירש"י קשר עליון של אמצע היד או קשר תחתון של אמצע האצבע. וכיון דהוא איבעיא דלא אפשיטא ממילא מספק אינו חייב חטאת אא"כ הוציאו כשיעור המגיע לקשר עליון שהוא של אמצע היד וכן פסק הרמב"ם וז"ל (בפח"י הל"ד) קולמס המגיע לראשי אצבעותיו. אבל הרע"ב שכתב באמצע אצבעותיו והיינו קשר תחתון צ"ע:
+[אות קד] **הר"ב ד"ה כדי לעשות כו'. של אמצע אצבעותיו.** בגמ' תנא קולמוס המגיע לקשרי אצבעותיו בעי ר"א קשר העליון או קשר תחתון תיקו. ופירש"י קשר עליון של אמצע היד או קשר תחתון של אמצע האצבע. וכיון דהוא איבעיא דלא אפשיטא ממילא מספק אינו חייב חטאת אא"כ הוציאו כשיעור המגיע לקשר עליון שהוא של אמצע היד וכן פסק הרמב"ם וז"ל (בפח"י הל"ד) קולמס המגיע לראשי אצבעותיו. אבל הרע"ב שכתב באמצע אצבעותיו והיינו קשר תחתון צ"ע:
 
 
 
@@ -55516,7 +55516,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/9:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/9:3:1)
 
 
-[אות קה] **ברע"ב ד"ה שהיא טמאה. הראוי להזריע.**ועי' ריש כלים ובריש פ"ז דנדה:
+[אות קה] **ברע"ב ד"ה שהיא טמאה. הראוי להזריע.** ועי' ריש כלים ובריש פ"ז דנדה:
 
 
 
@@ -55527,7 +55527,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/9:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/9:6:1)
 
 
-[אות קו] **במשנה ועטרן.**עיין פירושו בהרע"ב לעיל (פ"ב מ"ב):
+[אות קו] **במשנה ועטרן.** עיין פירושו בהרע"ב לעיל (פ"ב מ"ב):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 9:6:2
@@ -55535,7 +55535,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/9:6:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/9:6:2)
 
 
-[אות קז] **שם תוי"ט ד"ה פלפלת. וכפירש"י ונ"ל.**ועיין בט"ז ובנקוה"כ יו"ד (סוף סי' ק"ח):
+[אות קז] **שם תוי"ט ד"ה פלפלת. וכפירש"י ונ"ל.** ועיין בט"ז ובנקוה"כ יו"ד (סוף סי' ק"ח):
 
 
 
@@ -55549,7 +55549,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/10:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/10:2:1)
 
 
-[אות קח] **במשנה שהוציאן אחר פטור.**וקמ"ל טעמא דנח בכרמלית אבל לא נח אע"ג דהעבירו דרך כרמלית חייב ול"א מהלך כעומד דמי. גמ':
+[אות קח] **במשנה שהוציאן אחר פטור.** וקמ"ל טעמא דנח בכרמלית אבל לא נח אע"ג דהעבירו דרך כרמלית חייב ול"א מהלך כעומד דמי. גמ':
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 10:2:2
@@ -55557,7 +55557,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/10:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/10:2:2)
 
 
-[אות קט] **שם בהרע"ב ד"ה עד שיוציא. אא"כ הוציא בראשונה.**וכ"כ רש"י. וכתב הה"מ (פי"ב מה' שבת הלכה י"א) ביאור דבריו שאם אחר שהניח הקופה מקצתה ברשות זו ומקצתה ברשות זו עקרה וגמר להוצאה אינו חייב לפי שלא היתה בשעת עקירה שניה הוצאה בבת אחת שכבר היה מקצת הכלי ברה"ר עכ"ל. ומזה תמוה לי לכאורה על מ"ש תוס' שבת (דף צ"ב ע"א) ד"ה התם למעלה מג' וכו' דרבה סבר אגד יד שמיה אגד או דבלמעלה מג' אגד יד שמיה אגד ע"ש. א"כ יקשה בהיפוך בנתן לתוך ידו של בעל הבית או בנטל ממנו והוציא אמאי חייב הא תיכף כשהכניס העני ידו עם החפץ או כשנטל החפץ מבעה"ב החפץ כמונח מכח קלוטה דלא גרע מדרך הלוכו באויר וכשחזר והוציאו הוי עקירה חדשה ופטור כיון דכבר היה מקצתו בחוץ וצע"ג. והנלע"ד עפ"י דברי תוס' לעיל (דף ד' ע"א) ד"ה קלוטה וכו' לא דמיא כלל דכיון דכמי שהונחה דמי. ובת"י כ' לדחות דלקולא לא אמרינן קלוטה כמי שהונחה דמי דאל"כ כל זורק ד"א ברה"ר נימא דבתוך ד"א כהונחה עיי"ש. ולענ"ד כוונת תוס' עפ"י מ"ש תוס' (כתובות דף ל"א ע"ב) ד"ה מהלך כעומד וכו' ומעביר ד"א הלכתא גמירי לה ולא ילפי' מיניה דהתם מקום חיובא הוא אבל בן עזאי מיירי במקום פטור ועי' מהרש"א הא דגם במקום חיוב אמרינן מהלך כעומד בנטל חפץ ע"מ להצניע ונמלך להוציאו היינו דלחיובא אמרינן בכל מקום מהלך כעומד וממעביר ילפינן דלקולא ל"א דמקום חיובא מהלך כעומד ומ"מ במקום פטור ליכא למילף ממעביר דלא נימא לקולא מהלך כעומד עי"ש. א"כ שפיר כ' תוס' דאם איתא דרע"ק ס"ל דקלוטה כמי שהונחה אין ראוי למילף זורק ממושיט דבמקום פטור הו"ל לומר דאפי' לקולא קלוטה כהונחה דליכא ראיה מזורק דהתם הוי במקום חיובא. וגם אין לומר נהי דבן עזאי ס"ל כן. מ"מ דלמא רע"ק סבר דלגמרי ילפי' מזורק ד"א דלקולא ל"א קלוטה כהונחה ולא ס"ל לחלק בין מקום חיוב למקום פטור דא"כ יקשה מנ"ל לדידן דנטל חפץ להצניע ונמלך להוציאו דפטור דמהלך לאו כעומד הא מצינו דבן עזאי ס"ל דמהלך כעומד והיכן מצינו חולק בזה. ורבנן דבן עזאי היינו דס"ל דלקולא לא אמרינן מהלך כעומד דילפינן ממעביר ד"א אבל לחיובא מצי סברי דמהלך כעומד. אע"כ דזהו סברא החלטית דאם איתא דמהלך כעומד וילפי' רק דלקולא ל"א הכי ממעביר ד"א אין לך ראיה רק במקום חיוב. אבל במקום פטור ראוי לומר דאפי' לקולא מהלך כעומד. ומדחייבו רבנן ע"כ דלא ס"ל כלל מהלך כעומד. א"כ שפיר קאמרי' דלרע"ק אם איתא דמהלך כעומד אין ללמוד זורק ממושיט די"ל דזורק פטור דבמקום פטור אף לקולא ראוי לומר דקלוטה כהונחה דעל זה ליכא ראיה מזורק ד"א וא"כ כ"ז בזורק למעלה מי' אבל על קושייתנו הנ"ל דבנתן לתוך ידו של בעה"ב או בנטל ממנו והוציא דלפטור מכח קלוטה בזה שפיר יש לומר דבמקום חיובא לא אמרי' לקולא כמי שהונחה. ודו"ק:
+[אות קט] **שם בהרע"ב ד"ה עד שיוציא. אא"כ הוציא בראשונה.** וכ"כ רש"י. וכתב הה"מ (פי"ב מה' שבת הלכה י"א) ביאור דבריו שאם אחר שהניח הקופה מקצתה ברשות זו ומקצתה ברשות זו עקרה וגמר להוצאה אינו חייב לפי שלא היתה בשעת עקירה שניה הוצאה בבת אחת שכבר היה מקצת הכלי ברה"ר עכ"ל. ומזה תמוה לי לכאורה על מ"ש תוס' שבת (דף צ"ב ע"א) ד"ה התם למעלה מג' וכו' דרבה סבר אגד יד שמיה אגד או דבלמעלה מג' אגד יד שמיה אגד ע"ש. א"כ יקשה בהיפוך בנתן לתוך ידו של בעל הבית או בנטל ממנו והוציא אמאי חייב הא תיכף כשהכניס העני ידו עם החפץ או כשנטל החפץ מבעה"ב החפץ כמונח מכח קלוטה דלא גרע מדרך הלוכו באויר וכשחזר והוציאו הוי עקירה חדשה ופטור כיון דכבר היה מקצתו בחוץ וצע"ג. והנלע"ד עפ"י דברי תוס' לעיל (דף ד' ע"א) ד"ה קלוטה וכו' לא דמיא כלל דכיון דכמי שהונחה דמי. ובת"י כ' לדחות דלקולא לא אמרינן קלוטה כמי שהונחה דמי דאל"כ כל זורק ד"א ברה"ר נימא דבתוך ד"א כהונחה עיי"ש. ולענ"ד כוונת תוס' עפ"י מ"ש תוס' (כתובות דף ל"א ע"ב) ד"ה מהלך כעומד וכו' ומעביר ד"א הלכתא גמירי לה ולא ילפי' מיניה דהתם מקום חיובא הוא אבל בן עזאי מיירי במקום פטור ועי' מהרש"א הא דגם במקום חיוב אמרינן מהלך כעומד בנטל חפץ ע"מ להצניע ונמלך להוציאו היינו דלחיובא אמרינן בכל מקום מהלך כעומד וממעביר ילפינן דלקולא ל"א דמקום חיובא מהלך כעומד ומ"מ במקום פטור ליכא למילף ממעביר דלא נימא לקולא מהלך כעומד עי"ש. א"כ שפיר כ' תוס' דאם איתא דרע"ק ס"ל דקלוטה כמי שהונחה אין ראוי למילף זורק ממושיט דבמקום פטור הו"ל לומר דאפי' לקולא קלוטה כהונחה דליכא ראיה מזורק דהתם הוי במקום חיובא. וגם אין לומר נהי דבן עזאי ס"ל כן. מ"מ דלמא רע"ק סבר דלגמרי ילפי' מזורק ד"א דלקולא ל"א קלוטה כהונחה ולא ס"ל לחלק בין מקום חיוב למקום פטור דא"כ יקשה מנ"ל לדידן דנטל חפץ להצניע ונמלך להוציאו דפטור דמהלך לאו כעומד הא מצינו דבן עזאי ס"ל דמהלך כעומד והיכן מצינו חולק בזה. ורבנן דבן עזאי היינו דס"ל דלקולא לא אמרינן מהלך כעומד דילפינן ממעביר ד"א אבל לחיובא מצי סברי דמהלך כעומד. אע"כ דזהו סברא החלטית דאם איתא דמהלך כעומד וילפי' רק דלקולא ל"א הכי ממעביר ד"א אין לך ראיה רק במקום חיוב. אבל במקום פטור ראוי לומר דאפי' לקולא מהלך כעומד. ומדחייבו רבנן ע"כ דלא ס"ל כלל מהלך כעומד. א"כ שפיר קאמרי' דלרע"ק אם איתא דמהלך כעומד אין ללמוד זורק ממושיט די"ל דזורק פטור דבמקום פטור אף לקולא ראוי לומר דקלוטה כהונחה דעל זה ליכא ראיה מזורק ד"א וא"כ כ"ז בזורק למעלה מי' אבל על קושייתנו הנ"ל דבנתן לתוך ידו של בעה"ב או בנטל ממנו והוציא דלפטור מכח קלוטה בזה שפיר יש לומר דבמקום חיובא לא אמרי' לקולא כמי שהונחה. ודו"ק:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 10:2:3
@@ -55565,7 +55565,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/10:2:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/10:2:3)
 
 
-[אות קי] **שם בא"ד כל הקופה וחייב.**והרמב"ם פי"ב פסק דפטור עד שיוציא את הקופה דאגד כלים שמיה אגד ופירושא דמתני' אע"ג דרוב פירות מבחוץ פטור ולא רוב פירות בלבד אלא אפילו כל הפירות עד שיוציא את כל הקופה. גמ':
+[אות קי] **שם בא"ד כל הקופה וחייב.** והרמב"ם פי"ב פסק דפטור עד שיוציא את הקופה דאגד כלים שמיה אגד ופירושא דמתני' אע"ג דרוב פירות מבחוץ פטור ולא רוב פירות בלבד אלא אפילו כל הפירות עד שיוציא את כל הקופה. גמ':
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 10:2:4
@@ -55573,7 +55573,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/10:2:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/10:2:4)
 
 
-[אות קיא] **שם תוי"ט ד"ה עד שיוציא. והא דתנן.**לא ידעתי המשך דברים אלו דזהו קושיא בפ"ע בלא"ה על מתני' דלעיל ואיך תלי' זה בדינא דאגד כלי ל"ש אגד דאטו אם שמיה אגד לא מצינן למימר דמתני' אשמעינן דאינו חייב עד שיוציא כל הקופה דזהו לא נזכר במתני' ותוס' הקשו באמת בסתם לעיל במתני' ואולי י"ל בכוונת התוי"ט במה שתרצו תוס' שם בתחלה דאשמעינן דאף דבעלמא באכל ב' זיתי חלב בהעלם א' ונודע לו וחזר ונודע או בהפריש וחזר ונודע מחייב ב' הכא כיון דהכל בכלי א' פטור. ולזה ס"ל להתוי"ט דאף דבקושייתם לא היה ס"ל לחלק כן לדינא היינו למ"ד לא שמיה אגד אבל למ"ד שמיה אגד כיון דלא נעשה הוצאה עד גמר הוצאת הקופה הויא רק הוצאה א' ואפי' בנודע וחזו"נ אינו חייב אלא א' ושפיר אשמעינן מתני' דא"כ שמיה אגד מש"ה פטור וא"ח אלא אחת. אף בנו"נ ולזה קושייתם רק למ"ד ל"ש אגד דראוי לחייב באמת בנו"נ כמו בעלמא כיון דמלאכת הוצאה מכל מין ומין כשיצא לחוץ נגמר חיובו:
+[אות קיא] **שם תוי"ט ד"ה עד שיוציא. והא דתנן.** לא ידעתי המשך דברים אלו דזהו קושיא בפ"ע בלא"ה על מתני' דלעיל ואיך תלי' זה בדינא דאגד כלי ל"ש אגד דאטו אם שמיה אגד לא מצינן למימר דמתני' אשמעינן דאינו חייב עד שיוציא כל הקופה דזהו לא נזכר במתני' ותוס' הקשו באמת בסתם לעיל במתני' ואולי י"ל בכוונת התוי"ט במה שתרצו תוס' שם בתחלה דאשמעינן דאף דבעלמא באכל ב' זיתי חלב בהעלם א' ונודע לו וחזר ונודע או בהפריש וחזר ונודע מחייב ב' הכא כיון דהכל בכלי א' פטור. ולזה ס"ל להתוי"ט דאף דבקושייתם לא היה ס"ל לחלק כן לדינא היינו למ"ד לא שמיה אגד אבל למ"ד שמיה אגד כיון דלא נעשה הוצאה עד גמר הוצאת הקופה הויא רק הוצאה א' ואפי' בנודע וחזו"נ אינו חייב אלא א' ושפיר אשמעינן מתני' דא"כ שמיה אגד מש"ה פטור וא"ח אלא אחת. אף בנו"נ ולזה קושייתם רק למ"ד ל"ש אגד דראוי לחייב באמת בנו"נ כמו בעלמא כיון דמלאכת הוצאה מכל מין ומין כשיצא לחוץ נגמר חיובו:
 
 
 
@@ -55584,7 +55584,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/10:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/10:5:1)
 
 
-[אות קיא] ב **במשנה הוציאוהו שנים.**ושיעור א' לשניהם. עי' לקמן (פי"ג מ"ו) היה כח בא' להוציא לבדו והב' אין יכול להוציא לבדו ונשתתפו שניהם והוציא זה שיכול חייב וזה שא"י הוי מסייע ואין בו ממש ואפי' הוא בעל כח הרבה אלא שנושא הקורה באצבעו דאלמלא האחר לא היה בכחו להוציאו בכה"ג דמה לנו לכחו כיון דהשתא מיהא אינו יכול. תוספות. ובסוגיא איתא אמר מר זה יכול וזה יכול ר"מ מחייב. איבעיא להו בעינן שיעור לזה ושיעור לזה או דילמא שיעור א' לכולן וכו' אר"פ משמיה דרבא אף אנן נמי תנינא היה יושב ע"ג מטה וכו' ארנב"י אף אנן נמי תנינא צבי שנכנס לבית וכו'. ובתוס' הקשו למאן דס"ל דבעי' שיעור לכל א' אטו מי לא שמיע לי' מתני' דצבי ותירצו דבאמת בזה א"י וזה א"י כולהו מודים דשיעור א' לכולם ומאן דמייתי מצבי לא נראה לו לחלק בין זה יכול וזה יכול לבין זה א"י וזה א"י. ותמוה לי דמה הועילו בזה הא מ"מ תשאר הקושיא על ר"פ משמיה דרבא דפשיט מההיא דזב יושב על המטה דצ"ל ג"כ דלא ס"ל לחלק בזה א"כ אמאי פשיט ממתני' דזב ובדמיון שבת למשכב הזב אמאי לא פשיט מדמוקדם ומדין זה דעשו מלאכה ממתני' דצבי וצע"ג:
+[אות קיא] ב **במשנה הוציאוהו שנים.** ושיעור א' לשניהם. עי' לקמן (פי"ג מ"ו) היה כח בא' להוציא לבדו והב' אין יכול להוציא לבדו ונשתתפו שניהם והוציא זה שיכול חייב וזה שא"י הוי מסייע ואין בו ממש ואפי' הוא בעל כח הרבה אלא שנושא הקורה באצבעו דאלמלא האחר לא היה בכחו להוציאו בכה"ג דמה לנו לכחו כיון דהשתא מיהא אינו יכול. תוספות. ובסוגיא איתא אמר מר זה יכול וזה יכול ר"מ מחייב. איבעיא להו בעינן שיעור לזה ושיעור לזה או דילמא שיעור א' לכולן וכו' אר"פ משמיה דרבא אף אנן נמי תנינא היה יושב ע"ג מטה וכו' ארנב"י אף אנן נמי תנינא צבי שנכנס לבית וכו'. ובתוס' הקשו למאן דס"ל דבעי' שיעור לכל א' אטו מי לא שמיע לי' מתני' דצבי ותירצו דבאמת בזה א"י וזה א"י כולהו מודים דשיעור א' לכולם ומאן דמייתי מצבי לא נראה לו לחלק בין זה יכול וזה יכול לבין זה א"י וזה א"י. ותמוה לי דמה הועילו בזה הא מ"מ תשאר הקושיא על ר"פ משמיה דרבא דפשיט מההיא דזב יושב על המטה דצ"ל ג"כ דלא ס"ל לחלק בזה א"כ אמאי פשיט ממתני' דזב ובדמיון שבת למשכב הזב אמאי לא פשיט מדמוקדם ומדין זה דעשו מלאכה ממתני' דצבי וצע"ג:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 10:5:2
@@ -55592,7 +55592,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/10:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/10:5:2)
 
 
-[אות קיב] **שם במשנה שנים חייבים.**ואם זה יכול וזה אינו יכול זה שיכול חייב וזה שא"י פטור דמסייע אין בו ממש. גמ'. ובתוס' שם ד"ה אר"ז הקשו דהכא אית ליה לר"ז דמסייע אין בו ממש ובפ"ב דביצה אמרי' אמימר כחל עינא ע"י עובד כוכבים בשבת כו' משמע דר"ז סובר דיש בו ממש ע"כ. ולדעתי לכאורה קשה להיפוך איך ס"ל לאמימר שם בכוחל דמסייע אין בו ממש הא אי לא עמיץ ופתח אין העובד כוכבים יכול לכחול והוי כמו זה אינו יכול וזה אינו יכול דלא מקרי מסייע. ולזה נראה דהם תרי ענינים. דהתם בביצה מה דעמיץ ופותח אינו עושה ועצם מעשה כוחל שהוא אינו נותן הכחל לעיניו אלא דמסייע בסבה ועושה הכנה שיכול העובד כוכבים לכחול וזהו אין בו ממש היינו דהגורם אינו נקרא כוחל. משא"כ הכא דשניהם עושים בעצמות ההוצאה. בזה אם זה א"י וזה א"י שניהם מקרי עושי מלאכת ההוצאה. וא"כ ממילא ליתא לקושית התוס' דר"ז ור"א היה סבירא להו דהתם הוי ג"כ כמו הכא כיון דהעובד כוכבים א"י לכחול אם לא עמיץ ופתח הוא לא מקרי מסייע ואמימר ס"ל דמ"מ מסייע כזה לא מקרי כוחל דהא אינו נותן הכחול רק מכין שיכחול העובד כוכבים:
+[אות קיב] **שם במשנה שנים חייבים.** ואם זה יכול וזה אינו יכול זה שיכול חייב וזה שא"י פטור דמסייע אין בו ממש. גמ'. ובתוס' שם ד"ה אר"ז הקשו דהכא אית ליה לר"ז דמסייע אין בו ממש ובפ"ב דביצה אמרי' אמימר כחל עינא ע"י עובד כוכבים בשבת כו' משמע דר"ז סובר דיש בו ממש ע"כ. ולדעתי לכאורה קשה להיפוך איך ס"ל לאמימר שם בכוחל דמסייע אין בו ממש הא אי לא עמיץ ופתח אין העובד כוכבים יכול לכחול והוי כמו זה אינו יכול וזה אינו יכול דלא מקרי מסייע. ולזה נראה דהם תרי ענינים. דהתם בביצה מה דעמיץ ופותח אינו עושה ועצם מעשה כוחל שהוא אינו נותן הכחל לעיניו אלא דמסייע בסבה ועושה הכנה שיכול העובד כוכבים לכחול וזהו אין בו ממש היינו דהגורם אינו נקרא כוחל. משא"כ הכא דשניהם עושים בעצמות ההוצאה. בזה אם זה א"י וזה א"י שניהם מקרי עושי מלאכת ההוצאה. וא"כ ממילא ליתא לקושית התוס' דר"ז ור"א היה סבירא להו דהתם הוי ג"כ כמו הכא כיון דהעובד כוכבים א"י לכחול אם לא עמיץ ופתח הוא לא מקרי מסייע ואמימר ס"ל דמ"מ מסייע כזה לא מקרי כוחל דהא אינו נותן הכחול רק מכין שיכחול העובד כוכבים:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 10:5:3
@@ -55600,7 +55600,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/10:5:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/10:5:3)
 
 
-[אות קיג] שם **וכן כזית מן המת.**אבל פחות מכזית פטור. ודוקא שהוציא חצי זית מזית ומחצה אבל חצי זית מזית חייב דהוצאה חשובה היא להציל שלא ישאר בבית שיעור טומאה. גמ':
+[אות קיג] שם **וכן כזית מן המת.** אבל פחות מכזית פטור. ודוקא שהוציא חצי זית מזית ומחצה אבל חצי זית מזית חייב דהוצאה חשובה היא להציל שלא ישאר בבית שיעור טומאה. גמ':
 
 
 
@@ -55611,7 +55611,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/10:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/10:6:1)
 
 
-[אות קיד] **ברע"ב ד"ה וחכמים אוסרים. שתי שערות חייב.**ובמלקט לבנה מתוך שחורות אף על שער א' חייב וזה אף בחול אסור משום לא ילבש גבר. גמ':
+[אות קיד] **ברע"ב ד"ה וחכמים אוסרים. שתי שערות חייב.** ובמלקט לבנה מתוך שחורות אף על שער א' חייב וזה אף בחול אסור משום לא ילבש גבר. גמ':
 
 
 
@@ -55625,7 +55625,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:1:1)
 
 
-[אות קטו] **בהרע"ב ד"ה הזורק מרשות היחיד לרה"ר. וביניהן ד' טפחים.**היינו בחללו. ואם ליכא ד' רק בצירוף עובי המחיצות לא הוי רה"י רק על גבי מחיצות דחזי לאשתמושי עלייהו להניח דבר מזה על זה אבל תוכו לא הוי רשות היחיד והרשב"א (פ"ק דשבת דף ח') כתב דאם המחיצות חלושות גם על גבן לא הוי רה"י:
+[אות קטו] **בהרע"ב ד"ה הזורק מרשות היחיד לרה"ר. וביניהן ד' טפחים.** היינו בחללו. ואם ליכא ד' רק בצירוף עובי המחיצות לא הוי רה"י רק על גבי מחיצות דחזי לאשתמושי עלייהו להניח דבר מזה על זה אבל תוכו לא הוי רשות היחיד והרשב"א (פ"ק דשבת דף ח') כתב דאם המחיצות חלושות גם על גבן לא הוי רה"י:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 11:1:2
@@ -55633,7 +55633,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:1:2)
 
 
-[אות קטז] **ברע"ב בא"ד ועובי הכתלים של רה"י נדון.**אף היכא דרוחב חללו כעשר אמות או כעשרים דלא חזי לאשתמושי על גבי הכתלים. מ"מ כיון דלאחרים עושים מחיצה לעצמו לכ"ש (תוס' סוכה דף ד' ע"ב ועיין שבת דף צ"ט ע"ב):
+[אות קטז] **ברע"ב בא"ד ועובי הכתלים של רה"י נדון.** אף היכא דרוחב חללו כעשר אמות או כעשרים דלא חזי לאשתמושי על גבי הכתלים. מ"מ כיון דלאחרים עושים מחיצה לעצמו לכ"ש (תוס' סוכה דף ד' ע"ב ועיין שבת דף צ"ט ע"ב):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 11:1:3
@@ -55641,10 +55641,10 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:1:3)
 
 
-[אות קיז] **שם במשנה ר"ע מחייב.**דסבר ר"ע דלא בעי הנחה על מקום ד' על ד'. ובגמ' (דף ד') ודלמא הנחה הוא דלא בעי הא עקירה בעי. משמע דלא פסיקא ליה איך סבר בעקירה אך רש"י פי' דדייק מדלא מחייב רע"ק שתים א' משום הוצאה וא' משום הכנסה משמע דזה ודאי דעקירה בעי לר"ע ממקום ד' על ד'. ובתוס' בד"ה ודלמא הנחה הקשו על רש"י דדילמא הא דלא מחייב ב' משום דלא מחייב אתולדה במקום אב ויראה דבתוס' (דף צ"ז ד"ה למימרא) הקשה הר"פ מנ"ל דמחייב אתולדה במקום אב דלמא הא דמחייב ב' היינו בנודע וחזר ונודע ואור"י דא"כ לא היה ר"י משמיענו שום חידוש וע"ש. ולכאורה קשה הא מ"מ יש חידוש דמחייב ב' דמיניה ידעינן דאפילו עקירה לא בעי מקום ד'. אמנם לק"מ דהא אמרי' דלא מחייב ר' אלא ברה"י מקורה דכמאן דמליא דמי ובזה אין חילוק בין הנחה לעקירה. וכיון שכן מיושב קושית תוס' דשפיר מוכח מדלא קתני ר"ע מחייב שתים היינו אף אם אינו מחייב אתולדה במק"א מ"מ משכחת דחייב ב' בנודע וחזר ונודע. והחידוש דאפי' עקירה לא בעי ממקום ד' אע"כ דבאמת עקירה בעי. ובהכי מתיישב לי הא דאמרו ודלמא הנחה לא בעי. ולרש"י דבא מכח הוכחה א"כ ודאי הכי הוא ואמאי נקט בלשון ודלמא ומצאתי אח"כ דהקשה כן הרשב"א (ובפשוטו י"ל דההוכחה רק דעקירה שני' מהנחה אבל מ"מ אינו מוכח דבעי ממקום ד' די"ל דעקירה בעי ממקום מונח ממש ולא מאויר אלא כיון דעכ"פ מוכח דעקירה גרע לזה פריך ודלמא בעי ממקום ד') ולפי האמור ניחא דהכי אמרי' דהא כפי דקתני התם ר"ע מחייב אפשר למטעי ולספק דדלמא הנחה לא בעי דיש מקום סברא לחלק. ממילא מוכח דהאמת כן הוא מדלא קתני ר"ע מחייב ב' לאשמועינן דאפי' עקירה לא בעי. דודאי אם לא הוה שום סברא לחלק בין הנחה לעקירה לא היה הוכחה כלל די"ל מה דלא קתני מחייב ב' היינו דבהעלם א' אינו חייב אלא א' ובנודע וחזר ונודע אין חידוש. לזה הקדים דהא באמת יש לטעות דדלמא הנחה לא בעי. ממילא ההוכחה קיימת מדלא קתני להדיא מחייב ב' לאפוקי מסברא זו. ע"כ משום דבאמת עקירה בעי:
-**ומה**דהכריח רש"י לזה ולא כפשוטו דמקשה רק דרך דלמא הנחה לא בעי. דהיה קשה לרש"י דמה מרויח רב יוסף בתירוצו דה"מ ר' היא דמ"מ יקשה ודלמא הנחה הוא דלא בעי וכקושית תוס'. וכן במה דמשני ר"ז הא מני אחרים קשה דמה מרויח בזה הא מ"מ לא שמעינן רק הנחה ולא עקירה. והגאון מוהר"ש איידלס בתוס' ד"ה זרק ונח הרגיש בזה דתוס' הו"מ להקשות בפשיטות על ר"ז. אבל באמת יותר הוי מצי להקשות דמה הועיל ר"ת בתירוצו דגרסינן בהזורק יתיב ר"י כו' הא זהו מספיק על ר"י דמה דקאמר ר' היא היינו ההיא דזרק מרה"ר דלא ס"ל דמיירי ברה"י מקורה אבל מ"מ תשאר הקושיא על שנויא דר"ז דאמר ה"מ אחרים היא דמה הרויח בזה. הא עדיין קשה דלמא הנחה הוא דלא בעי. וזהו שהכריח לרש"י לפירושו והיינו דמדר"ע מוכח דס"ל דעקירה בעי והוי קושיא אלימתא. והרויחו בתירוצם דה"מ ר' היא וה"מ אחרים דעכ"פ אינה הוכחה ויכולים לסבור דגם עקירה לא בעי:
-**ובהכי**מיושב היטב גם קושית תוס' ד"ה זרק ונח במ"ש דלגרסת ר"ת בהזורק יתיב ר"י וקשיא ליה אתי שפיר דר"י היה מתני דברי ר"י על רבי וע"ז הקשו מבסמוך דפריך והא איתמר כו' הו"מ למפרך הא דקשיא ליה לר"י בהזורק דר' לא מחייב אתולדה במקום אב. וזהו אינו קושיא כל כך דבפירכא זו דר' לא מחייב ב' ליכא קושיא רק על העקירה דדלמא בעי ד' לזה עדיפא פריך דאפי' על הנחה ליכא ראיה וכדמוכח בהא דפרכינן ודלמא כאביי. אבל באמת לענ"ד קשה ביותר דעדיין יקשה איך אמר ר"י ה"מ ר' היא והיינו ההיא דהזורק מרה"ר לרה"ר ורה"י באמצע הא ר"י בעצמו הקשה בהזורק על דברי ריא"ש. וא"כ אין קיום לדברי ריא"ש דר' מחייב ב'. וא"כ עדיין קשה דלמא עקירה בעי. ולפי הנ"ל מיושב היטב דהא כפי מה דביארנו בכונת תוס' בהזורק הנ"ל דעיקר הקושיא רק לפי האמת דמיירי ברה"י מקורה דבזה אא"ל דמיירי בנודע וחזר ונודע דא"כ ליכא חידוש דחייב ב'. אבל אילו לא מיירי ברה"י מקורה שפיר היה מקום לומר דמחייב ב' ומיירי בנודע וחזר ונודע. והחידוש דאפי' עקירה לא בעי ד'. וכיון שכן רווחא שמעתתא דר"י לנפשיה ס"ל דר' מיירי ברה"י שאינו מקורה. ולזה ס"ל דמה שקיבל ריא"ש מרבותיו דר' מחייב ב' מתקיימות היטב דליכא עלה קושיא ומיירי בנודע וחזר ונודע והחידוש דאפי' עקירה לא בעי. מש"ה אר"י שפיר ה"מ ר' היא אלא דבהזורק הקשה על שמואל לשיטתיה דאמר לא מחייב ר' אלא ברה"י מקורה וליכא למימר בנוחו"נ דא"כ מאי למימרא. אבל מ"מ ס"ל לר"י דקבלת ריא"ש מרבותיו היא אמת דר' מחייב ב' וקושייתו בהזורק רק על שמואל לשיטתיה. ודו"ק:
-**אך**עדיין יש לפקפק קצת דמאי פריך ר"י בהזורק על שמואל דלמא הא דאמר שמואל לא חייב ר' רק ברה"י מקורה לא דקדק כן מדלא נקט רה"ר באמצע כדס"ל ר"י לנפשיה. דאין זה דקדוק אלא דס"ל לשמואל בפשיטות דעקירה בעי ודאי ממקום ד' וכיון דקיבל מרבותיו דר' מחייב שתים מוכח דמיירי ברה"י מקורה. וא"כ שפיר י"ל דמיירי בנודע וחו"נ והחידוש דחייב ב' דמזה נדע דמיירי ברה"י מקורה ומשום דכמאן דמליא דמי. ואילו לא היה אמר דחייב ב' היה אפשר לומר דלא מיירי במקורה או דאף במקורה לאו כמליא דמי אלא דחייב על ההנחה. דאפשר דלא בעי מקום ד' כדס"ל לרע"ק ויש ליישב:
+[אות קיז] **שם במשנה ר"ע מחייב.** דסבר ר"ע דלא בעי הנחה על מקום ד' על ד'. ובגמ' (דף ד') ודלמא הנחה הוא דלא בעי הא עקירה בעי. משמע דלא פסיקא ליה איך סבר בעקירה אך רש"י פי' דדייק מדלא מחייב רע"ק שתים א' משום הוצאה וא' משום הכנסה משמע דזה ודאי דעקירה בעי לר"ע ממקום ד' על ד'. ובתוס' בד"ה ודלמא הנחה הקשו על רש"י דדילמא הא דלא מחייב ב' משום דלא מחייב אתולדה במקום אב ויראה דבתוס' (דף צ"ז ד"ה למימרא) הקשה הר"פ מנ"ל דמחייב אתולדה במקום אב דלמא הא דמחייב ב' היינו בנודע וחזר ונודע ואור"י דא"כ לא היה ר"י משמיענו שום חידוש וע"ש. ולכאורה קשה הא מ"מ יש חידוש דמחייב ב' דמיניה ידעינן דאפילו עקירה לא בעי מקום ד'. אמנם לק"מ דהא אמרי' דלא מחייב ר' אלא ברה"י מקורה דכמאן דמליא דמי ובזה אין חילוק בין הנחה לעקירה. וכיון שכן מיושב קושית תוס' דשפיר מוכח מדלא קתני ר"ע מחייב שתים היינו אף אם אינו מחייב אתולדה במק"א מ"מ משכחת דחייב ב' בנודע וחזר ונודע. והחידוש דאפי' עקירה לא בעי ממקום ד' אע"כ דבאמת עקירה בעי. ובהכי מתיישב לי הא דאמרו ודלמא הנחה לא בעי. ולרש"י דבא מכח הוכחה א"כ ודאי הכי הוא ואמאי נקט בלשון ודלמא ומצאתי אח"כ דהקשה כן הרשב"א (ובפשוטו י"ל דההוכחה רק דעקירה שני' מהנחה אבל מ"מ אינו מוכח דבעי ממקום ד' די"ל דעקירה בעי ממקום מונח ממש ולא מאויר אלא כיון דעכ"פ מוכח דעקירה גרע לזה פריך ודלמא בעי ממקום ד') ולפי האמור ניחא דהכי אמרי' דהא כפי דקתני התם ר"ע מחייב אפשר למטעי ולספק דדלמא הנחה לא בעי דיש מקום סברא לחלק. ממילא מוכח דהאמת כן הוא מדלא קתני ר"ע מחייב ב' לאשמועינן דאפי' עקירה לא בעי. דודאי אם לא הוה שום סברא לחלק בין הנחה לעקירה לא היה הוכחה כלל די"ל מה דלא קתני מחייב ב' היינו דבהעלם א' אינו חייב אלא א' ובנודע וחזר ונודע אין חידוש. לזה הקדים דהא באמת יש לטעות דדלמא הנחה לא בעי. ממילא ההוכחה קיימת מדלא קתני להדיא מחייב ב' לאפוקי מסברא זו. ע"כ משום דבאמת עקירה בעי:
+**ומה** דהכריח רש"י לזה ולא כפשוטו דמקשה רק דרך דלמא הנחה לא בעי. דהיה קשה לרש"י דמה מרויח רב יוסף בתירוצו דה"מ ר' היא דמ"מ יקשה ודלמא הנחה הוא דלא בעי וכקושית תוס'. וכן במה דמשני ר"ז הא מני אחרים קשה דמה מרויח בזה הא מ"מ לא שמעינן רק הנחה ולא עקירה. והגאון מוהר"ש איידלס בתוס' ד"ה זרק ונח הרגיש בזה דתוס' הו"מ להקשות בפשיטות על ר"ז. אבל באמת יותר הוי מצי להקשות דמה הועיל ר"ת בתירוצו דגרסינן בהזורק יתיב ר"י כו' הא זהו מספיק על ר"י דמה דקאמר ר' היא היינו ההיא דזרק מרה"ר דלא ס"ל דמיירי ברה"י מקורה אבל מ"מ תשאר הקושיא על שנויא דר"ז דאמר ה"מ אחרים היא דמה הרויח בזה. הא עדיין קשה דלמא הנחה הוא דלא בעי. וזהו שהכריח לרש"י לפירושו והיינו דמדר"ע מוכח דס"ל דעקירה בעי והוי קושיא אלימתא. והרויחו בתירוצם דה"מ ר' היא וה"מ אחרים דעכ"פ אינה הוכחה ויכולים לסבור דגם עקירה לא בעי:
+**ובהכי** מיושב היטב גם קושית תוס' ד"ה זרק ונח במ"ש דלגרסת ר"ת בהזורק יתיב ר"י וקשיא ליה אתי שפיר דר"י היה מתני דברי ר"י על רבי וע"ז הקשו מבסמוך דפריך והא איתמר כו' הו"מ למפרך הא דקשיא ליה לר"י בהזורק דר' לא מחייב אתולדה במקום אב. וזהו אינו קושיא כל כך דבפירכא זו דר' לא מחייב ב' ליכא קושיא רק על העקירה דדלמא בעי ד' לזה עדיפא פריך דאפי' על הנחה ליכא ראיה וכדמוכח בהא דפרכינן ודלמא כאביי. אבל באמת לענ"ד קשה ביותר דעדיין יקשה איך אמר ר"י ה"מ ר' היא והיינו ההיא דהזורק מרה"ר לרה"ר ורה"י באמצע הא ר"י בעצמו הקשה בהזורק על דברי ריא"ש. וא"כ אין קיום לדברי ריא"ש דר' מחייב ב'. וא"כ עדיין קשה דלמא עקירה בעי. ולפי הנ"ל מיושב היטב דהא כפי מה דביארנו בכונת תוס' בהזורק הנ"ל דעיקר הקושיא רק לפי האמת דמיירי ברה"י מקורה דבזה אא"ל דמיירי בנודע וחזר ונודע דא"כ ליכא חידוש דחייב ב'. אבל אילו לא מיירי ברה"י מקורה שפיר היה מקום לומר דמחייב ב' ומיירי בנודע וחזר ונודע. והחידוש דאפי' עקירה לא בעי ד'. וכיון שכן רווחא שמעתתא דר"י לנפשיה ס"ל דר' מיירי ברה"י שאינו מקורה. ולזה ס"ל דמה שקיבל ריא"ש מרבותיו דר' מחייב ב' מתקיימות היטב דליכא עלה קושיא ומיירי בנודע וחזר ונודע והחידוש דאפי' עקירה לא בעי. מש"ה אר"י שפיר ה"מ ר' היא אלא דבהזורק הקשה על שמואל לשיטתיה דאמר לא מחייב ר' אלא ברה"י מקורה וליכא למימר בנוחו"נ דא"כ מאי למימרא. אבל מ"מ ס"ל לר"י דקבלת ריא"ש מרבותיו היא אמת דר' מחייב ב' וקושייתו בהזורק רק על שמואל לשיטתיה. ודו"ק:
+**אך** עדיין יש לפקפק קצת דמאי פריך ר"י בהזורק על שמואל דלמא הא דאמר שמואל לא חייב ר' רק ברה"י מקורה לא דקדק כן מדלא נקט רה"ר באמצע כדס"ל ר"י לנפשיה. דאין זה דקדוק אלא דס"ל לשמואל בפשיטות דעקירה בעי ודאי ממקום ד' וכיון דקיבל מרבותיו דר' מחייב שתים מוכח דמיירי ברה"י מקורה. וא"כ שפיר י"ל דמיירי בנודע וחו"נ והחידוש דחייב ב' דמזה נדע דמיירי ברה"י מקורה ומשום דכמאן דמליא דמי. ואילו לא היה אמר דחייב ב' היה אפשר לומר דלא מיירי במקורה או דאף במקורה לאו כמליא דמי אלא דחייב על ההנחה. דאפשר דלא בעי מקום ד' כדס"ל לרע"ק ויש ליישב:
 
 
 
@@ -55655,7 +55655,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:2:1)
 
 
-[אות קיח] **בהר"ב ד"ה הזורק פטור כו'. למעלה מעשרה שמצינו.**ובמושיט למטה מעשרה רצו בתוס' להוכיח דחייב וכתבו (בדף ד') ד"ה אבל למעלה וז"ל יש להוכיח קצת מכאן דמושיט חייב נמי למטה מי' דאת"ל פטור לפי שלא מצינו במשכן מושיט למטה מי' כו' א"כ לימא הכא אבל למעלה מי' ד"ה חייב דילפינן זורק ממושיט עכ"ל. וקשה לי הא לפי האמת דהוכיחו דלמטה מי' חייב ג"כ במושיט א"כ מוכח דאף דקי"ל כרבנן דר"ע דלא ילפינן זורק ממושיט דבעי דמי ליה ממש מ"מ למטה ממעלה ילפינן דדמי יותר זה לזה וא"כ מה הוכיחו דלמא באמת לדידן דלא ילפינן זורק ממושיט דבעי דמי ליה ממש גם למטה ממעלה לא ילפינן. אבל למאן דיליף זורק ממושיט דלא בעי דמי ליה ממש מכ"ש דיליף למטה מלמעלה ומש"ה לא הוי מצי למימר איפכא דלמעלה מי' ד"ה חייב דאם ילפינן זורק ממושיט מכ"ש דילפינן למטה מלמעלה אבל לעולם לדידן דלא ילפינן זורק ממושיט גם למטה מלמעלה לא ילפינן וה' יגיה חשכי:
+[אות קיח] **בהר"ב ד"ה הזורק פטור כו'. למעלה מעשרה שמצינו.** ובמושיט למטה מעשרה רצו בתוס' להוכיח דחייב וכתבו (בדף ד') ד"ה אבל למעלה וז"ל יש להוכיח קצת מכאן דמושיט חייב נמי למטה מי' דאת"ל פטור לפי שלא מצינו במשכן מושיט למטה מי' כו' א"כ לימא הכא אבל למעלה מי' ד"ה חייב דילפינן זורק ממושיט עכ"ל. וקשה לי הא לפי האמת דהוכיחו דלמטה מי' חייב ג"כ במושיט א"כ מוכח דאף דקי"ל כרבנן דר"ע דלא ילפינן זורק ממושיט דבעי דמי ליה ממש מ"מ למטה ממעלה ילפינן דדמי יותר זה לזה וא"כ מה הוכיחו דלמא באמת לדידן דלא ילפינן זורק ממושיט דבעי דמי ליה ממש גם למטה ממעלה לא ילפינן. אבל למאן דיליף זורק ממושיט דלא בעי דמי ליה ממש מכ"ש דיליף למטה מלמעלה ומש"ה לא הוי מצי למימר איפכא דלמעלה מי' ד"ה חייב דאם ילפינן זורק ממושיט מכ"ש דילפינן למטה מלמעלה אבל לעולם לדידן דלא ילפינן זורק ממושיט גם למטה מלמעלה לא ילפינן וה' יגיה חשכי:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 11:2:2
@@ -55663,7 +55663,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:2:2)
 
 
-[אות קיט] **שם בר"ב ד"ה חולית הבור. דבור וחולייתו מצטרפים.**כתבו תוס' דמתני' מיירי דהחוליא בעצמה גבוה יו"ד כיון דקתני והנותן ע"ג וע"י צירוף י' לא הוי רה"י אלא תוך הבור אבל לא על החוליא אלא ע"כ דמיירי בחוליא עצמה גבוה י' ומיירי שאין בחללו רוחב ד' אלא חללו ועובי החוליא הם ד' ואשמעינן מתני' דבור וחולייתו מצטרפים לרוחב ד' ומחייב בנותן ע"ג חוליא דראוי' להשתמש וליתן שם נסר רחב אבל חללו לא הוי רה"י כיון דבחללו אינו רחב ד'. ועי' תוי"ט (פ' בתרא דערובין מ"ז) ד"ה ממלאים:
+[אות קיט] **שם בר"ב ד"ה חולית הבור. דבור וחולייתו מצטרפים.** כתבו תוס' דמתני' מיירי דהחוליא בעצמה גבוה יו"ד כיון דקתני והנותן ע"ג וע"י צירוף י' לא הוי רה"י אלא תוך הבור אבל לא על החוליא אלא ע"כ דמיירי בחוליא עצמה גבוה י' ומיירי שאין בחללו רוחב ד' אלא חללו ועובי החוליא הם ד' ואשמעינן מתני' דבור וחולייתו מצטרפים לרוחב ד' ומחייב בנותן ע"ג חוליא דראוי' להשתמש וליתן שם נסר רחב אבל חללו לא הוי רה"י כיון דבחללו אינו רחב ד'. ועי' תוי"ט (פ' בתרא דערובין מ"ז) ד"ה ממלאים:
 
 
 
@@ -55674,7 +55674,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:3:1)
 
 
-[אות קכ] **שם בהר"ב ד"ה למטה. אלא ד"א מצומצמות.**ודעת תוספות בפירקין (דף צ"ט ע"ב) דבעי' ד"א חוץ מעובי דבילה:
+[אות קכ] **שם בהר"ב ד"ה למטה. אלא ד"א מצומצמות.** ודעת תוספות בפירקין (דף צ"ט ע"ב) דבעי' ד"א חוץ מעובי דבילה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 11:3:2
@@ -55682,7 +55682,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:3:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:3:2)
 
 
-[אות קכא] **תוי"ט ד"ה בכותל. בפני הכותל.**וכי אמרינן למטה מי' ברוחב ד' הוי כרמלית וכשאין רחב ד' הוי מקום פטור היינו בתשמיש מסויים כגון ע"ג כותל או עמוד אבל אויר כגון פני הכותל דבר הנדבק בו לא הוי רשותא לנפשיה אלא אי למטה מי' הוא הוי רה"ר גמור ולמעלה מי' מקום פטור עכ"ל רש"י (פ"ק דף ז' ע"א) ד"ה חייב. ובתוס' שם דר"ת ס"ל דמ"מ בעי' שיהא פני הכותל רחב ד' דבעי' הנחה ע"ג ד' וריב"א ס"ל דלא בעי' ד' דכיון דנח בפני הכותל וראה את הקרקע חשוב כמונח בקרקע:
+[אות קכא] **תוי"ט ד"ה בכותל. בפני הכותל.** וכי אמרינן למטה מי' ברוחב ד' הוי כרמלית וכשאין רחב ד' הוי מקום פטור היינו בתשמיש מסויים כגון ע"ג כותל או עמוד אבל אויר כגון פני הכותל דבר הנדבק בו לא הוי רשותא לנפשיה אלא אי למטה מי' הוא הוי רה"ר גמור ולמעלה מי' מקום פטור עכ"ל רש"י (פ"ק דף ז' ע"א) ד"ה חייב. ובתוס' שם דר"ת ס"ל דמ"מ בעי' שיהא פני הכותל רחב ד' דבעי' הנחה ע"ג ד' וריב"א ס"ל דלא בעי' ד' דכיון דנח בפני הכותל וראה את הקרקע חשוב כמונח בקרקע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 11:3:3
@@ -55690,8 +55690,8 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:3:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:3:3)
 
 
-[אות קכב] **שם בתוי"ט ד"ה הזורק. גמרא גמירי לה.**בירושלמי פריך על דעתיה דבן עזאי דמהלך כעומד דמי אין אדם מתחייב על ד"א ברה"ר לעולם דנעשה כמי שהונחה על כל אמה ואמה ויפטר ומשני משכחת לה בקופץ. ובשבת (דף ח' ע"ב) תוס' ד"ה בשלמא לבן עזאי כתבו והש"ס דידן לא חשיב לה פירכא כדאמר בהזורק ד"א ברה"ר הלכתא גמירי לה ולהכי לא מקשה עלה וכן קלוטה לרע"ק אע"ג דכמי שהונחה דמי בזורק ד"א ברה"ר חייב ול"א כמי שהונחה תוך ד"א ברה"ר. וריב"א מספקא ליה כיון דבד' אמות ברה"ר לא אמרי' מהלך כעומד דמי אע"ג דבעלמא כעומד דמי לבן עזאי אם חייב לב"ע אפי' עמד לפוש תוך ד"א אם לאו וכן אם לא עמד וכו' וכן קלוטה לר"ע אם אמר כמי שהונחה דמי חוץ לד"א אפי' קלטה אחר כו' כיון דתוך ד"א לא אמרינן עכ"ד. (וקשה לי לאידך צד דמ"מ בסוף ד' אמרי' לב"ע מהלך כעומד וכן לרע"ק קלוטה כמי שהונחה א"כ מעביר ח' אמות ברה"ר לבן עזאי וזורק ח' אמות לרע"ק לחייב שתים בנודע וחזר ונודע דבסוף ד' הוי כמונח ואח"כ הוי עוד מחדש מעביר או זורק וצ"ע) וקשה לי דלכאורה נפשט ספיקתם מסוגיין בדף צ"ז ע"ב מרה"י לרה"ר ועבר ד"א ברה"ר ר"י מחייב וחכמים פוטרין ואמרינן עליה מחייב היה ר"י שתים א' משום הוצאה וא' משום העברה דאי ס"ד חדא הוא דמחייב מכלל דרבנן פטרי לגמרי הא אפיק לה מרה"י לרה"ר ע"ש. והיינו דרבנן לא ס"ל דקלוטה כמי שהונחה שתהיה כמו שהונחה משיצאה מפתח הבית דחזרה ונעקרה לסוף ד' ור"י סובר דכמי שהונחה כשיצאה מפתח הבית וחזרה ונעקרה ונחה לבסוף וע"ש ברש"י. הרי דאלו לא מחשבינן להונח בתחלת ד' וחזרה ונעקרה לא היה מחייב משום העברה דבהעברת ד"א ברה"ר בעינן שיהיה עקירה ברה"ר תחלת ד' והנחה בסוף ד' (ומ"ש תוס' בסוכה (מ"ג א' ד"ה ויעבירנו כו') וטעם זה לא יתכן דגבי העברה נמי כו' וטעם ראשון נראה א"כ משמע לכאורה דאם עוקרו מכרמלית ומעבירו ד"א ברה"ר חייב. נראה דרק כוונתם דלטעם א' י"ל דחיישינן לענין דיעמוד לפוש בינתיים והוצאה ליכא דהא לא הוציא מרה"י ומטעם מעביר איכא כיון דעמד לפוש הוי אח"כ עקירה ברה"ר. ואולם בתוס' עירובין (ל"ג א') כתבו דמעביר מרה"י לרה"י דרך רה"ר חייב משום מעביר ד"א ברה"ר והובא דבריהם בח"ר שבת (צ"ז א') וצ"ע הרי דחייב לר"י משום מעביר אף ע"י קלוטה. ול"א דממנ"פ אם תדין להקלוטה להונחה להוי כהונחה בכל אמה ואולי יש לחלק דהתם דכבר היינו דנין קלוטה להונחה לענין דנגמר מלאכת ההוצאה מרה"י לרה"ר מש"ה ממילא הוי אח"כ עקירה גם לענין מעביר ד"א. ודוחק:
-**אבל**עוד תמה אני בדבריהם איך הונח להם בתירוצם דזורק לרע"ק הוא משום דזורק ד"א ברה"ר הלכתא גמירא לה. הא עדיין יקשה מסוגיא הנ"ל דלר"י חייב ב' משום הוצאה ומשום מעביר. וע' תוס' שבת (פ' א') ד"ה והא אמר רבא דהוכיחו מסוגיא דעירובין דר"י לא ס"ל דקלוטה באויר כהונחה דמי אלא דר"י מיירי במתגלגל על הקרקע ברה"ר. וא"כ בזה תשאר הקושיא דנימא בכל אמה הוי כמונח דהא ההלכה דזורק משכחת לה באינו מתגלגל על הקרקע דלא הוי כמונח וכן למה דתירצו תוס' (עירובין צ"ח ע"ב) דלר"י לא הוי כמונח אלא באומר כ"מ שתרצה תנוח אבל באם אינו רוצה שתנוח כאן ל"א בי' קלוטה כמי שהונחה דמי וקשה ג"כ כהנ"ל. דבאומר כ"מ שתרצה תנוח אמאי חייב לר"י משום מעביר נימא דכל אמה ואמה הוי כמונח. וההלכתא מתקיימת באינו רוצה שתנוח עד סוף ד' דלא הוי כהינחה וה' יאיר עיני:
+[אות קכב] **שם בתוי"ט ד"ה הזורק. גמרא גמירי לה.** בירושלמי פריך על דעתיה דבן עזאי דמהלך כעומד דמי אין אדם מתחייב על ד"א ברה"ר לעולם דנעשה כמי שהונחה על כל אמה ואמה ויפטר ומשני משכחת לה בקופץ. ובשבת (דף ח' ע"ב) תוס' ד"ה בשלמא לבן עזאי כתבו והש"ס דידן לא חשיב לה פירכא כדאמר בהזורק ד"א ברה"ר הלכתא גמירי לה ולהכי לא מקשה עלה וכן קלוטה לרע"ק אע"ג דכמי שהונחה דמי בזורק ד"א ברה"ר חייב ול"א כמי שהונחה תוך ד"א ברה"ר. וריב"א מספקא ליה כיון דבד' אמות ברה"ר לא אמרי' מהלך כעומד דמי אע"ג דבעלמא כעומד דמי לבן עזאי אם חייב לב"ע אפי' עמד לפוש תוך ד"א אם לאו וכן אם לא עמד וכו' וכן קלוטה לר"ע אם אמר כמי שהונחה דמי חוץ לד"א אפי' קלטה אחר כו' כיון דתוך ד"א לא אמרינן עכ"ד. (וקשה לי לאידך צד דמ"מ בסוף ד' אמרי' לב"ע מהלך כעומד וכן לרע"ק קלוטה כמי שהונחה א"כ מעביר ח' אמות ברה"ר לבן עזאי וזורק ח' אמות לרע"ק לחייב שתים בנודע וחזר ונודע דבסוף ד' הוי כמונח ואח"כ הוי עוד מחדש מעביר או זורק וצ"ע) וקשה לי דלכאורה נפשט ספיקתם מסוגיין בדף צ"ז ע"ב מרה"י לרה"ר ועבר ד"א ברה"ר ר"י מחייב וחכמים פוטרין ואמרינן עליה מחייב היה ר"י שתים א' משום הוצאה וא' משום העברה דאי ס"ד חדא הוא דמחייב מכלל דרבנן פטרי לגמרי הא אפיק לה מרה"י לרה"ר ע"ש. והיינו דרבנן לא ס"ל דקלוטה כמי שהונחה שתהיה כמו שהונחה משיצאה מפתח הבית דחזרה ונעקרה לסוף ד' ור"י סובר דכמי שהונחה כשיצאה מפתח הבית וחזרה ונעקרה ונחה לבסוף וע"ש ברש"י. הרי דאלו לא מחשבינן להונח בתחלת ד' וחזרה ונעקרה לא היה מחייב משום העברה דבהעברת ד"א ברה"ר בעינן שיהיה עקירה ברה"ר תחלת ד' והנחה בסוף ד' (ומ"ש תוס' בסוכה (מ"ג א' ד"ה ויעבירנו כו') וטעם זה לא יתכן דגבי העברה נמי כו' וטעם ראשון נראה א"כ משמע לכאורה דאם עוקרו מכרמלית ומעבירו ד"א ברה"ר חייב. נראה דרק כוונתם דלטעם א' י"ל דחיישינן לענין דיעמוד לפוש בינתיים והוצאה ליכא דהא לא הוציא מרה"י ומטעם מעביר איכא כיון דעמד לפוש הוי אח"כ עקירה ברה"ר. ואולם בתוס' עירובין (ל"ג א') כתבו דמעביר מרה"י לרה"י דרך רה"ר חייב משום מעביר ד"א ברה"ר והובא דבריהם בח"ר שבת (צ"ז א') וצ"ע הרי דחייב לר"י משום מעביר אף ע"י קלוטה. ול"א דממנ"פ אם תדין להקלוטה להונחה להוי כהונחה בכל אמה ואולי יש לחלק דהתם דכבר היינו דנין קלוטה להונחה לענין דנגמר מלאכת ההוצאה מרה"י לרה"ר מש"ה ממילא הוי אח"כ עקירה גם לענין מעביר ד"א. ודוחק:
+**אבל** עוד תמה אני בדבריהם איך הונח להם בתירוצם דזורק לרע"ק הוא משום דזורק ד"א ברה"ר הלכתא גמירא לה. הא עדיין יקשה מסוגיא הנ"ל דלר"י חייב ב' משום הוצאה ומשום מעביר. וע' תוס' שבת (פ' א') ד"ה והא אמר רבא דהוכיחו מסוגיא דעירובין דר"י לא ס"ל דקלוטה באויר כהונחה דמי אלא דר"י מיירי במתגלגל על הקרקע ברה"ר. וא"כ בזה תשאר הקושיא דנימא בכל אמה הוי כמונח דהא ההלכה דזורק משכחת לה באינו מתגלגל על הקרקע דלא הוי כמונח וכן למה דתירצו תוס' (עירובין צ"ח ע"ב) דלר"י לא הוי כמונח אלא באומר כ"מ שתרצה תנוח אבל באם אינו רוצה שתנוח כאן ל"א בי' קלוטה כמי שהונחה דמי וקשה ג"כ כהנ"ל. דבאומר כ"מ שתרצה תנוח אמאי חייב לר"י משום מעביר נימא דכל אמה ואמה הוי כמונח. וההלכתא מתקיימת באינו רוצה שתנוח עד סוף ד' דלא הוי כהינחה וה' יאיר עיני:
 
 
 
@@ -55702,7 +55702,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:4:1)
 
 
-[אות קכג] **בהר"ב ד"ה רקק מים ורשות הרבים מהלכת בו כו'. לאשמעי'.**בש"ס משמע דאשמעי' דדיוקא דהילוך ע"י הדחק שמיה הילוך אבל תשמיש ע"י הדחק ל"ש תשמיש:
+[אות קכג] **בהר"ב ד"ה רקק מים ורשות הרבים מהלכת בו כו'. לאשמעי'.** בש"ס משמע דאשמעי' דדיוקא דהילוך ע"י הדחק שמיה הילוך אבל תשמיש ע"י הדחק ל"ש תשמיש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 11:4:2
@@ -55710,7 +55710,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:4:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/11:4:2)
 
 
-[אות קכד] **שם בתי"ט ד"ה רקק. לאשמעי' דאפי' רקק רחב ד' אמות.**דסד"א דאקופי מקפי ליה כו' כצ"ל:
+[אות קכד] **שם בתי"ט ד"ה רקק. לאשמעי' דאפי' רקק רחב ד' אמות.** דסד"א דאקופי מקפי ליה כו' כצ"ל:
 
 
 
@@ -55724,7 +55724,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/12:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/12:2:1)
 
 
-[אות קכה] **[במשנה] אם להסיק.**היינו באילן יבש דליכא תיקון וכן בסיפא במלקט עשבים אם לבהמה היינו באגם דליכא תיקון שדה דאל"כ אף דאינו מכוין רק להסיק חייב בכ"ש דהוי פסיק רישא ומשכחת לה נמי בעביד בארעא דחבריה דהוי פסיק רישא דלא ניחא ליה. גמרא. וברש"י כתב בארעא דחבריה דלא איכפת ליה ליפות. וקשה לי' ממ"ש רש"י לעיל (דף ע"ה ע"א) ד"ה טפי ניחא לי' וכו' מודה ר"ש במידי דלא איכפת ליה וצלע"ג:
+[אות קכה] **[במשנה] אם להסיק.** היינו באילן יבש דליכא תיקון וכן בסיפא במלקט עשבים אם לבהמה היינו באגם דליכא תיקון שדה דאל"כ אף דאינו מכוין רק להסיק חייב בכ"ש דהוי פסיק רישא ומשכחת לה נמי בעביד בארעא דחבריה דהוי פסיק רישא דלא ניחא ליה. גמרא. וברש"י כתב בארעא דחבריה דלא איכפת ליה ליפות. וקשה לי' ממ"ש רש"י לעיל (דף ע"ה ע"א) ד"ה טפי ניחא לי' וכו' מודה ר"ש במידי דלא איכפת ליה וצלע"ג:
 
 
 
@@ -55735,7 +55735,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/12:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/12:3:1)
 
 
-[אות קכו] **ברע"ב ד"ה בין. שתיהן אלפין.**וכן פירש"י ותמהני מנ"ל לרש"י והרע"ב לפרש כן הא מדברי הסוגיא נראה שני שמות דהיינו שם גד וכדומה ושם א' היינו שש גג כיון שהוא תיבה אבל אא דאינו תיבה כלל אינו חייב וכדס"ל לר' יהודה בברייתא אלא דהש"ס בעי לומר דר"ש מחייב אף באא דאאזרך ודחי לה וא"כ למסקנא לא מצינו מאן דמחייב באא וכן פסק הרמב"ם (פי"א הלכה י"ג) הכותב אות כפולה פעמיים והוא שם א' כמו דד תת. חייב. משמע להדיא דדוקא כה"ג אבל אא פטור וכמ"ש הה"מ שם. וצריך לדחוק דס"ל לרש"י והרע"ב דמדקתני סתמא במתני' בין משם א' משמע דכל אותיות כפולים חייב אפי' אא ודוקא ר' יהודה דקאמר בברייתא אפילו לא כתב אלא ב' אותיות והן משם א' חייב כגון תת וכו' הרי דפירש בהדיא כגון תת וכו' וממעט אא אבל מתני' סתמא קתני ומשמע בכל ענין חייב:
+[אות קכו] **ברע"ב ד"ה בין. שתיהן אלפין.** וכן פירש"י ותמהני מנ"ל לרש"י והרע"ב לפרש כן הא מדברי הסוגיא נראה שני שמות דהיינו שם גד וכדומה ושם א' היינו שש גג כיון שהוא תיבה אבל אא דאינו תיבה כלל אינו חייב וכדס"ל לר' יהודה בברייתא אלא דהש"ס בעי לומר דר"ש מחייב אף באא דאאזרך ודחי לה וא"כ למסקנא לא מצינו מאן דמחייב באא וכן פסק הרמב"ם (פי"א הלכה י"ג) הכותב אות כפולה פעמיים והוא שם א' כמו דד תת. חייב. משמע להדיא דדוקא כה"ג אבל אא פטור וכמ"ש הה"מ שם. וצריך לדחוק דס"ל לרש"י והרע"ב דמדקתני סתמא במתני' בין משם א' משמע דכל אותיות כפולים חייב אפי' אא ודוקא ר' יהודה דקאמר בברייתא אפילו לא כתב אלא ב' אותיות והן משם א' חייב כגון תת וכו' הרי דפירש בהדיא כגון תת וכו' וממעט אא אבל מתני' סתמא קתני ומשמע בכל ענין חייב:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 12:3:2
@@ -55743,7 +55743,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/12:3:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/12:3:2)
 
 
-[אות קכז] **בתוי"ט ד"ה שם. לא נחוש אלא הלשון.**קשה לי הא אין מתקיימת במקום אחר דבכותב שם במ' פתוחה א"א לקיימו במקום תיבה שלימה שם ואינו דומה לאורג ב' חוטים מבגד גדול דמתקיימת במקום א' דב' חוטים שוים למי שירצה לארוג רק ב' חוטים ודמי לגד מגדיאל ולהדיא אמרינן בסוגיא דזאת אומרת דר' יהודה ס"ל דסתום ועשאו פתוח כשר ואנן לא קיי"ל הכי אלא כאידך תנא דבעינן כתיבה תמה ע' בסוגיא וצ"ע. גם מ"ש ברמב"ם ויארוג כל השבת ויהי' פטור וכו' משמע דלמדים זה מסברא דל"ש לומר שיארוג כל השבת ויהיה פטור. הוא תמוה דהא בברייתא לא ילפינן כן מסברא אלא מקרא מאחת מהנה דרשינן אחת מהנה דהיינו שם משמעון וארג מקצת בגד מכל הבגד. והתוי"ט כתב עלה ומבואר בברייתא. ולא ידעתי הכוונה אי לענין גוף הדין הא תני זה הכא במתני' שם קטן משם גדול. ואי הטעם. הא הטעם זה לא נזכר. אלא דיליף מקרא וצריך עיון:
+[אות קכז] **בתוי"ט ד"ה שם. לא נחוש אלא הלשון.** קשה לי הא אין מתקיימת במקום אחר דבכותב שם במ' פתוחה א"א לקיימו במקום תיבה שלימה שם ואינו דומה לאורג ב' חוטים מבגד גדול דמתקיימת במקום א' דב' חוטים שוים למי שירצה לארוג רק ב' חוטים ודמי לגד מגדיאל ולהדיא אמרינן בסוגיא דזאת אומרת דר' יהודה ס"ל דסתום ועשאו פתוח כשר ואנן לא קיי"ל הכי אלא כאידך תנא דבעינן כתיבה תמה ע' בסוגיא וצ"ע. גם מ"ש ברמב"ם ויארוג כל השבת ויהי' פטור וכו' משמע דלמדים זה מסברא דל"ש לומר שיארוג כל השבת ויהיה פטור. הוא תמוה דהא בברייתא לא ילפינן כן מסברא אלא מקרא מאחת מהנה דרשינן אחת מהנה דהיינו שם משמעון וארג מקצת בגד מכל הבגד. והתוי"ט כתב עלה ומבואר בברייתא. ולא ידעתי הכוונה אי לענין גוף הדין הא תני זה הכא במתני' שם קטן משם גדול. ואי הטעם. הא הטעם זה לא נזכר. אלא דיליף מקרא וצריך עיון:
 
 
 
@@ -55754,7 +55754,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/12:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/12:5:1)
 
 
-[אות קכח] **במשנה נתכוין לכתוב ח' וכתב ב' זייני"ן.**משום דזייני"ן בעי זיוני. והיינו אף דנתכוין לכתוב ב' אותיות איזה שתי אותיות שיהיו דנתכוין למלאכת איסור ונעשית מחשבתו והא דלא קתני נתכוין לכתוב ב' זייני"ן וכתבן בלא זיון פטור. דאשמעי' רבותא לדייק הא ב' אותיות אחרות דלא בעי זיון חייב אף דהשתא מיהא לאחת הוא דמכוין. תוס':
+[אות קכח] **במשנה נתכוין לכתוב ח' וכתב ב' זייני"ן.** משום דזייני"ן בעי זיוני. והיינו אף דנתכוין לכתוב ב' אותיות איזה שתי אותיות שיהיו דנתכוין למלאכת איסור ונעשית מחשבתו והא דלא קתני נתכוין לכתוב ב' זייני"ן וכתבן בלא זיון פטור. דאשמעי' רבותא לדייק הא ב' אותיות אחרות דלא בעי זיון חייב אף דהשתא מיהא לאחת הוא דמכוין. תוס':
 
 
 
@@ -55768,7 +55768,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/13:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/13:1:1)
 
 
-[אות קכט] **במשנה בין בסוף.**לאו בסוף הבגד ממש דבזה כיון דהשלימה לבגד אפי' בחוט א' חייב כדאיתא בסוגיין (דף ק"ד ע"ב) אלא באמצע הבגד קרי לה בין בסוף. תוס':
+[אות קכט] **במשנה בין בסוף.** לאו בסוף הבגד ממש דבזה כיון דהשלימה לבגד אפי' בחוט א' חייב כדאיתא בסוגיין (דף ק"ד ע"ב) אלא באמצע הבגד קרי לה בין בסוף. תוס':
 
 
 
@@ -55779,7 +55779,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/13:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/13:3:1)
 
 
-[אות קל] **בהרע"ב ד"ה בחמתו. הא מתני' אדחיא לה.**זהו להרע"ב לשיטתיה דפסק לעיל (פ"ב מ"ה) דמלאכה שאינה צריכה לגופה חייב. אבל לרוב הפוסקים דפסקו כר' יוסי שם דמלאכת שאצל"ג פטור קיימא מתני' להלכה דבחמתו דפטור דהוי מלאכה שאצל"ג עיין בסוגיין:
+[אות קל] **בהרע"ב ד"ה בחמתו. הא מתני' אדחיא לה.** זהו להרע"ב לשיטתיה דפסק לעיל (פ"ב מ"ה) דמלאכה שאינה צריכה לגופה חייב. אבל לרוב הפוסקים דפסקו כר' יוסי שם דמלאכת שאצל"ג פטור קיימא מתני' להלכה דבחמתו דפטור דהוי מלאכה שאצל"ג עיין בסוגיין:
 
 
 
@@ -55793,7 +55793,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/14:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/14:1:1)
 
 
-[אות קלא] **בהרע"ב ד"ה והחובל. שהיא תולדה דדש.**לטעם זה בעינן שיצא דם כגרוגרת וכ"כ הרמב"ם (פ"ח ה"ז מהל' שבת) וקשה לי דהרמב"ם כתב ריש פי"א דהשוחט חייב משום נטילת נשמה ואמאי אינו חייב גם משום מפרק הדם כמו בחובל ואף אם אין צריך ליתן הדם לכלבו מ"מ הא בחובל להזיק פטור רק משום מקלקל והא שחיטה לא הוי קלקול. ודוחק לומר דמיירי בלא יצא דם או שלא יצא כגרוגרת:
+[אות קלא] **בהרע"ב ד"ה והחובל. שהיא תולדה דדש.** לטעם זה בעינן שיצא דם כגרוגרת וכ"כ הרמב"ם (פ"ח ה"ז מהל' שבת) וקשה לי דהרמב"ם כתב ריש פי"א דהשוחט חייב משום נטילת נשמה ואמאי אינו חייב גם משום מפרק הדם כמו בחובל ואף אם אין צריך ליתן הדם לכלבו מ"מ הא בחובל להזיק פטור רק משום מקלקל והא שחיטה לא הוי קלקול. ודוחק לומר דמיירי בלא יצא דם או שלא יצא כגרוגרת:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 14:1:2
@@ -55801,7 +55801,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/14:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/14:1:2)
 
 
-[אות קלב] **שם ד"ה ושאר שקצים. וחלזונות.**לטעם הא' שכתב הרמב"ם דחובל משום מפרק והוי תולדה דדש. בחלזון. בלא"ה פטור אף אילו היה לו עור כדקיי"ל דאין דישה אלא בגד"ק כדאיתא בשבת (דף ע"ה ע"א) דחלזון דאין בו משום מפרק ובבהמה ס"ל להרמב"ם דהוי גד"ק עיי"ש. ובהיפוך קשה ג"כ כיון דחלזון אין לו עור איך פליגי ר"י ורבנן בשבת (דף ע"ה) אי חייב בחלזון משום מפרק אם יש דישה שלא בגד"ק או לא. הא בשאר שקצים דאין להם עור חובל פטור ואפילו ביצא מהם דם כמ"ש הרמב"ם במפורש (בפ"ח ה"ז) (ודחה סוגיא דחולין (דמ"ו ע"ב) מהלכה ע' בכ"מ) וע"כ משום דבלא עור לא מקרי מפרק א"כ בחלזון ל"ש כלל מפרק. ומצאתי שעמד בזה הפמ"ג בס' א"א סי' שט"ז סקט"ו. וכזה ק' לי על רש"י (דף ע"ח ע"ב) ד"ה משום נטילת נשמה דנטנ"ש הוה במשכן באילים מאדמים ותחש וחלזון עכ"ל קשה לי במה דנקט חלזון הא מסקי' לעיל (דף ע"ה ע"א) דבחלזון שמוציא דמו לצביעה אין בו משום נטילת נשמה דהוי מתעסק דכל כמה דאית ביה חיותא וכו'. ואף דלר"י דמשני שם שפצעו מת ס"ל דיש בו משום נטילת נשמה מ"מ הא רבא מסיק התם דאפ"ת שפצעו חי ובפשטא דמלתא קי"ל הכי וא"כ מאי בעי רש"י בזה למנקט חלזון מה דהוי רק לר"י וצ"ע:
+[אות קלב] **שם ד"ה ושאר שקצים. וחלזונות.** לטעם הא' שכתב הרמב"ם דחובל משום מפרק והוי תולדה דדש. בחלזון. בלא"ה פטור אף אילו היה לו עור כדקיי"ל דאין דישה אלא בגד"ק כדאיתא בשבת (דף ע"ה ע"א) דחלזון דאין בו משום מפרק ובבהמה ס"ל להרמב"ם דהוי גד"ק עיי"ש. ובהיפוך קשה ג"כ כיון דחלזון אין לו עור איך פליגי ר"י ורבנן בשבת (דף ע"ה) אי חייב בחלזון משום מפרק אם יש דישה שלא בגד"ק או לא. הא בשאר שקצים דאין להם עור חובל פטור ואפילו ביצא מהם דם כמ"ש הרמב"ם במפורש (בפ"ח ה"ז) (ודחה סוגיא דחולין (דמ"ו ע"ב) מהלכה ע' בכ"מ) וע"כ משום דבלא עור לא מקרי מפרק א"כ בחלזון ל"ש כלל מפרק. ומצאתי שעמד בזה הפמ"ג בס' א"א סי' שט"ז סקט"ו. וכזה ק' לי על רש"י (דף ע"ח ע"ב) ד"ה משום נטילת נשמה דנטנ"ש הוה במשכן באילים מאדמים ותחש וחלזון עכ"ל קשה לי במה דנקט חלזון הא מסקי' לעיל (דף ע"ה ע"א) דבחלזון שמוציא דמו לצביעה אין בו משום נטילת נשמה דהוי מתעסק דכל כמה דאית ביה חיותא וכו'. ואף דלר"י דמשני שם שפצעו מת ס"ל דיש בו משום נטילת נשמה מ"מ הא רבא מסיק התם דאפ"ת שפצעו חי ובפשטא דמלתא קי"ל הכי וא"כ מאי בעי רש"י בזה למנקט חלזון מה דהוי רק לר"י וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 14:1:3
@@ -55809,7 +55809,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/14:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/14:1:3)
 
 
-[אות קלג] **תוי"ט ד"ה והחובל. ודומה זה לכותב שם משמעון.**והוא תמוה לענ"ד דשאני התם דבכותב שם לחוד הוי מלאכה וחייב מש"ה אף ברצה לכתוב שמעון לא גרע וחייב מיד כשכתב שם אף כשעדיין לא נתקיים כל מחשבתו. מ"מ שם מלאכה עלה. אבל הכא דבנצרר הדם ולא יצא דא"י ליתנו לכלבו. אם היה תחלת מחשבתו לחבול בענין שיצרור לחוד ולא יצא היה פטור משום מקלקל וא"כ מה בכך דחשב שיצא הדם ויתן לכלבו. הא מ"מ עתה שלא יצא הדם לא נעשה מלאכת חיוב דהא מקלקל הוא. והרי מפורש בתוס' (דף ק"ו ע"א) ד"ה בחובל וכו' דהא דר' אבהו ס"ל לר"ש דמקלקל גמור בחבורה אף דא"צ לכלבו חייב. היינו דהוא היה סבור שיכול ליתן לכלבו (דבלא"ה הוי מלאכה שאצ"ל) אלא דהיה איסורי הנאה וא"י ליתן לכלבו. הרי אף דלפי מחשבתו לא היה מקלקל מ"מ מקרי מקלקל כיון דבאמת נעשה קלקול. וא"כ לר' יוחנן דס"ל שם דבאמת בזה דהוי מקלקל גמור גם בחובל פטור אלא בענין דנותנין באמת לכלבו. ומכש"כ לדידן דקי"ל כר' יהודה דגם בחובל מקלקל פטור. ובנצרר הדם אמאי חייב הא הוי מקלקל. ואולי יש לדחוק דגם בנצרר יכול ליתן לכלבו הדם כשהוא נצרר שישליך הבשר הצרור לכלבו אלא דס"ל להתוי"ט דכפשוטו מיירי אף שדעתו היה בחבלה שיצא הדם ליתן לכלבו אם כן עדיין לא גמר כל מחשבתו. דמ"מ חייב ודמי לשם משמעון דגם זה בנצרר מלאכה גמורה ליתן כך לכלבו. ועדיין צ"ע.
+[אות קלג] **תוי"ט ד"ה והחובל. ודומה זה לכותב שם משמעון.** והוא תמוה לענ"ד דשאני התם דבכותב שם לחוד הוי מלאכה וחייב מש"ה אף ברצה לכתוב שמעון לא גרע וחייב מיד כשכתב שם אף כשעדיין לא נתקיים כל מחשבתו. מ"מ שם מלאכה עלה. אבל הכא דבנצרר הדם ולא יצא דא"י ליתנו לכלבו. אם היה תחלת מחשבתו לחבול בענין שיצרור לחוד ולא יצא היה פטור משום מקלקל וא"כ מה בכך דחשב שיצא הדם ויתן לכלבו. הא מ"מ עתה שלא יצא הדם לא נעשה מלאכת חיוב דהא מקלקל הוא. והרי מפורש בתוס' (דף ק"ו ע"א) ד"ה בחובל וכו' דהא דר' אבהו ס"ל לר"ש דמקלקל גמור בחבורה אף דא"צ לכלבו חייב. היינו דהוא היה סבור שיכול ליתן לכלבו (דבלא"ה הוי מלאכה שאצ"ל) אלא דהיה איסורי הנאה וא"י ליתן לכלבו. הרי אף דלפי מחשבתו לא היה מקלקל מ"מ מקרי מקלקל כיון דבאמת נעשה קלקול. וא"כ לר' יוחנן דס"ל שם דבאמת בזה דהוי מקלקל גמור גם בחובל פטור אלא בענין דנותנין באמת לכלבו. ומכש"כ לדידן דקי"ל כר' יהודה דגם בחובל מקלקל פטור. ובנצרר הדם אמאי חייב הא הוי מקלקל. ואולי יש לדחוק דגם בנצרר יכול ליתן לכלבו הדם כשהוא נצרר שישליך הבשר הצרור לכלבו אלא דס"ל להתוי"ט דכפשוטו מיירי אף שדעתו היה בחבלה שיצא הדם ליתן לכלבו אם כן עדיין לא גמר כל מחשבתו. דמ"מ חייב ודמי לשם משמעון דגם זה בנצרר מלאכה גמורה ליתן כך לכלבו. ועדיין צ"ע.
 
 
 
@@ -55823,7 +55823,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/15:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/15:1:1)
 
 
-[אות קלד] **ברע"ב ד"ה קשר הגמלים. והוי דומיא דקושרי חוטי יריעות הנפסקים.**ואח"כ בהא דחייב על התירן כתב שכן צדי חלזון וכו'. וקשה לי הא זהו דקושרים יריעות הנפסקות אמרינן כן בפ' כלל גדול (דף ע"ד ע"ב) לס"ד ואח"כ כדאמר ליה רבא תרצת קושר מתיר מאי איכא למימר ומסקי' אלא וכו' שכן צדי חלזון וכו' ל"צ תו לההיא דקושרי יריעות אלא דבצדי חלזון היה קשירה והתרה. וכן הרע"ב בפ' כלל גדול במתני' דקתני הקושר והמתיר כ' הר"ב על שניהם שכן צדי חלזון וכו' וצ"ע:
+[אות קלד] **ברע"ב ד"ה קשר הגמלים. והוי דומיא דקושרי חוטי יריעות הנפסקים.** ואח"כ בהא דחייב על התירן כתב שכן צדי חלזון וכו'. וקשה לי הא זהו דקושרים יריעות הנפסקות אמרינן כן בפ' כלל גדול (דף ע"ד ע"ב) לס"ד ואח"כ כדאמר ליה רבא תרצת קושר מתיר מאי איכא למימר ומסקי' אלא וכו' שכן צדי חלזון וכו' ל"צ תו לההיא דקושרי יריעות אלא דבצדי חלזון היה קשירה והתרה. וכן הרע"ב בפ' כלל גדול במתני' דקתני הקושר והמתיר כ' הר"ב על שניהם שכן צדי חלזון וכו' וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 15:1:2
@@ -55831,7 +55831,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/15:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/15:1:2)
 
 
-[אות קלה] **שם בא"ד וקשר של קיימא ואינו מעשה אומן.**זהו שיטת הרי"ף דליכא חילוקים בין קיימא לגמרי לקצת קיימא אלא דאם הוא ג"כ מעשה אומן חייב ובליכא מעשה אומן אסור מדרבנן ואם לא הוי קיימא וגם לא מעשה אומן מותר. והרע"ב כ' במתני' ב' דקשר שאינו של קיימא לעולם רק לזמן קבוע אסור מדרבנן וזהו שיטת רש"י וארכביה אתרי ריכשי וצ"ע:
+[אות קלה] **שם בא"ד וקשר של קיימא ואינו מעשה אומן.** זהו שיטת הרי"ף דליכא חילוקים בין קיימא לגמרי לקצת קיימא אלא דאם הוא ג"כ מעשה אומן חייב ובליכא מעשה אומן אסור מדרבנן ואם לא הוי קיימא וגם לא מעשה אומן מותר. והרע"ב כ' במתני' ב' דקשר שאינו של קיימא לעולם רק לזמן קבוע אסור מדרבנן וזהו שיטת רש"י וארכביה אתרי ריכשי וצ"ע:
 
 
 
@@ -55842,7 +55842,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/15:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/15:3:1)
 
 
-[אות קלו] **במשנה אפילו ארבעה וכו'.**עי' תוי"ט לקמן (רפי"ח):
+[אות קלו] **במשנה אפילו ארבעה וכו'.** עי' תוי"ט לקמן (רפי"ח):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 15:3:2
@@ -55850,7 +55850,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/15:3:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/15:3:2)
 
 
-[אות קלז] **שם בתוי"ט ד"ה רע"ק אומר. שקרבים ביו"ט.**בסוגיא אמרי' דר"י ס"ל דנדרים ונדבות קריבים ביו"ט ול"צ קרא דקריבים ביו"ט ורע"ק ס"ל נו"נ א"ק ביו"ט. וק"ל הא פלוגתייהו רק בשלמי נדבה אבל בעולת נדבה לכ"ע א"ק וכמ"ש תוס' חגיגה (דף ז' ע"ב) וא"כ הכא דמיירי בעולה לכ"ע א"ק וצ"ע:
+[אות קלז] **שם בתוי"ט ד"ה רע"ק אומר. שקרבים ביו"ט.** בסוגיא אמרי' דר"י ס"ל דנדרים ונדבות קריבים ביו"ט ול"צ קרא דקריבים ביו"ט ורע"ק ס"ל נו"נ א"ק ביו"ט. וק"ל הא פלוגתייהו רק בשלמי נדבה אבל בעולת נדבה לכ"ע א"ק וכמ"ש תוס' חגיגה (דף ז' ע"ב) וא"כ הכא דמיירי בעולה לכ"ע א"ק וצ"ע:
 
 
 
@@ -55864,7 +55864,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:1:1)
 
 
-[אות קלט] **במשנה שאינו מפולש.**והא דנקט במתני' ג' לחצר מעורבת ולא נקט למבוי המשותפת היינו דמבוי עצמו יש הפרש דבכ"ק דהכא מהני מבוי שיש לו ג' מחיצות ולחי א' אבל לענין שאר דברים לא מהני לחי א' דס"ל כר"א (פ"א דעירובין מ"ב) דבעי' לחיים גמרא עפ"י פירש"י אבל הרשב"א כ' דא"ל דמתני' ס"ל כת"ק דהתם דבעלמא מהני ג"כ לחי א'. אלא דהא דלא נקט במתני' דלקמן למבוי המשותפת משום דאינו פסיקא דהא לר"א אסור בלחי א' אבל הכא נקט למבוי דגם ר"א מודה הכא לענין כתבי קודש:
+[אות קלט] **במשנה שאינו מפולש.** והא דנקט במתני' ג' לחצר מעורבת ולא נקט למבוי המשותפת היינו דמבוי עצמו יש הפרש דבכ"ק דהכא מהני מבוי שיש לו ג' מחיצות ולחי א' אבל לענין שאר דברים לא מהני לחי א' דס"ל כר"א (פ"א דעירובין מ"ב) דבעי' לחיים גמרא עפ"י פירש"י אבל הרשב"א כ' דא"ל דמתני' ס"ל כת"ק דהתם דבעלמא מהני ג"כ לחי א'. אלא דהא דלא נקט במתני' דלקמן למבוי המשותפת משום דאינו פסיקא דהא לר"א אסור בלחי א' אבל הכא נקט למבוי דגם ר"א מודה הכא לענין כתבי קודש:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 16:1:2
@@ -55872,7 +55872,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:1:2)
 
 
-[אות קלח] **ברע"ב ד"ה כל כתבי. אע"פ שלא ערבו.**וכ"כ רש"י וכה"פ והכי מוכח דבמתני' ג' קתני לחצר המעורבת הכא לא קתני המעורבת. ואולם תמוה לי דברי רש"י שבת (דף ס"א ע"ב) ד"ה לאצולינהו לחצר המעורבת כשאר כתבי קודש עכ"ל משמע דבכ"ק מצילין רק למעורבת וצ"ע:
+[אות קלח] **ברע"ב ד"ה כל כתבי. אע"פ שלא ערבו.** וכ"כ רש"י וכה"פ והכי מוכח דבמתני' ג' קתני לחצר המעורבת הכא לא קתני המעורבת. ואולם תמוה לי דברי רש"י שבת (דף ס"א ע"ב) ד"ה לאצולינהו לחצר המעורבת כשאר כתבי קודש עכ"ל משמע דבכ"ק מצילין רק למעורבת וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 16:1:3
@@ -55880,7 +55880,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:1:3)
 
 
-[אות קמ] **שם בהר"ב ד"ה ואע"פ. ואיכא למ"ד דלא נתנו לקרות בהן.**היינו רשב"ג במתני' (פ"א דמגילה מ"ח) ונ"מ ג"כ לאידך תנא בכתובים שלא בדיו עיין בסוגיא ובתוס'. ולישנא דהר"ב ואיכא למ"ד מגומגם דהא הר"ב במגילה שם כתב דהלכה כרשב"ג:
+[אות קמ] **שם בהר"ב ד"ה ואע"פ. ואיכא למ"ד דלא נתנו לקרות בהן.** היינו רשב"ג במתני' (פ"א דמגילה מ"ח) ונ"מ ג"כ לאידך תנא בכתובים שלא בדיו עיין בסוגיא ובתוס'. ולישנא דהר"ב ואיכא למ"ד מגומגם דהא הר"ב במגילה שם כתב דהלכה כרשב"ג:
 
 
 
@@ -55891,7 +55891,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:2:1)
 
 
-[אות קמא] **בהר"ב ד"ה מצילין. בהול על ממונו.**ואע"פ דלקמן ריש פרק בתרא במי שהחשיך אמרי' בהיפוך דהקילו חז"ל דאין אדם מעמיד עצמו על ממונו ואי לא שריית ליה אתי לאתויי ד"א ברה"ר כ' הר"ן לקמן דכל הפסד שהוא נופל פתאום דאפי' בלא איסור שבת אדם בהול עליו וצריך שימהר הצלתו כמו בדליקה בכה"ג אמרי' מתוך שאדם בהול אי שריית ליה אתי לכבויי לפי שהדבר נחפז הרבה ואין לבו עליו ואי שריית ליה מידי לא יתן דבריו לשיעורים וכל כה"ג איכא למיחש טפי למתוך שאדם בהול ממאי דאיכא למיחש דאין אדם מעמיד. אבל במי שהחשיך אין השעה דחוקה לו ואי שריית ליה אף היא יציל בכה"ג דשריית לי' לחוד ואי לא שריית ליה מידי אפי' הוא לא יעמיד עצמו על ממונו ויציל כי היכי דבעי ע"ש:
+[אות קמא] **בהר"ב ד"ה מצילין. בהול על ממונו.** ואע"פ דלקמן ריש פרק בתרא במי שהחשיך אמרי' בהיפוך דהקילו חז"ל דאין אדם מעמיד עצמו על ממונו ואי לא שריית ליה אתי לאתויי ד"א ברה"ר כ' הר"ן לקמן דכל הפסד שהוא נופל פתאום דאפי' בלא איסור שבת אדם בהול עליו וצריך שימהר הצלתו כמו בדליקה בכה"ג אמרי' מתוך שאדם בהול אי שריית ליה אתי לכבויי לפי שהדבר נחפז הרבה ואין לבו עליו ואי שריית ליה מידי לא יתן דבריו לשיעורים וכל כה"ג איכא למיחש טפי למתוך שאדם בהול ממאי דאיכא למיחש דאין אדם מעמיד. אבל במי שהחשיך אין השעה דחוקה לו ואי שריית ליה אף היא יציל בכה"ג דשריית לי' לחוד ואי לא שריית ליה מידי אפי' הוא לא יעמיד עצמו על ממונו ויציל כי היכי דבעי ע"ש:
 
 
 
@@ -55902,7 +55902,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:4:1)
 
 
-[אות קמב] **במשנה ולובש כל מה שיכול ללבוש.**בסמ"ג והג"מ והובא ברמ"א דאפילו לחצר שאינה מעורבת מותר כיון דהוא דרך מלבוש והוי בבא בפ"ע ולא קאי על ולשם מוציא. ולענ"ד אולי גם למבוי שאינו מפולש ואפשר אף לרה"ר מותר כיון דליכא בזה איסור הוצאה הוי כמו חצר המעורבת. ואולם לדעת הר"ן שהעתקתי לקמן בסמוך אצל דברי התוי"ט ד"ה רי"א יש בזה איסור הוצאה ואינו מותר רק למעורבת:
+[אות קמב] **במשנה ולובש כל מה שיכול ללבוש.** בסמ"ג והג"מ והובא ברמ"א דאפילו לחצר שאינה מעורבת מותר כיון דהוא דרך מלבוש והוי בבא בפ"ע ולא קאי על ולשם מוציא. ולענ"ד אולי גם למבוי שאינו מפולש ואפשר אף לרה"ר מותר כיון דליכא בזה איסור הוצאה הוי כמו חצר המעורבת. ואולם לדעת הר"ן שהעתקתי לקמן בסמוך אצל דברי התוי"ט ד"ה רי"א יש בזה איסור הוצאה ואינו מותר רק למעורבת:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 16:4:2
@@ -55910,7 +55910,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:4:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:4:2)
 
 
-[אות קמג] **בהר"ב ד"ה בואו. יותר ממה שהם יכולים להציל.**מזה נשמע דדעת הרע"ב דהאחרים ג"כ א"י להציל רק מזון ג"ס דלא כדעת הר"י טראני שכ' הר"ן בשמו דהאחרים דלאו ממונם הוא לא בהילי ול"ח לאתי לכבויי ומותרים להציל כמה דבעו:
+[אות קמג] **בהר"ב ד"ה בואו. יותר ממה שהם יכולים להציל.** מזה נשמע דדעת הרע"ב דהאחרים ג"כ א"י להציל רק מזון ג"ס דלא כדעת הר"י טראני שכ' הר"ן בשמו דהאחרים דלאו ממונם הוא לא בהילי ול"ח לאתי לכבויי ומותרים להציל כמה דבעו:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 16:4:3
@@ -55918,7 +55918,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:4:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:4:3)
 
 
-[אות קמד] **בתוי"ט ד"ה רבי יוסי אומר. דלמא נפיק בהו לרה"ר.**ואפשר דע"כ לא פליגי רבנן עליה אלא משום דכיון דאינו מציל אלא ברה"י לא חיישי' להכי אבל היכא דנפק לרה"ר בהא מודו דאסור משום משא. ולפ"ז אסור לצאת ברה"ר במלבושים הרבה שאין דרך לישא אותם ביחד. הר"ן:
+[אות קמד] **בתוי"ט ד"ה רבי יוסי אומר. דלמא נפיק בהו לרה"ר.** ואפשר דע"כ לא פליגי רבנן עליה אלא משום דכיון דאינו מציל אלא ברה"י לא חיישי' להכי אבל היכא דנפק לרה"ר בהא מודו דאסור משום משא. ולפ"ז אסור לצאת ברה"ר במלבושים הרבה שאין דרך לישא אותם ביחד. הר"ן:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 16:4:4
@@ -55926,7 +55926,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:4:4](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:4:4)
 
 
-[אות קמה] **בתוי"ט ד"ה בואו והצילו עמי. כמ"ש שם הר"ן.**אבל רש"י כתב דהוי הפקר כיון דאמר בואו והצילו לכם וכ"ה בש"ע (סי' של"ד) וכ' המג"א דבלא אמירה יכול לומר הייתי ממציא לי אנשים שהיו מצילים ומחזירים לי. ולענ"ד היה נראה דבאוכלים דא"א לו להציל יותר מג' סעודות הוי הפקר דכמציל מזוטו של ים הוא. אבל במלבושים דהיה ביד הבעל הבית לחזור פעם אחר פעם לא הוי הפקר ואפשר דזהו כוונת הש"ס דברישא תני הצילו לכם כיון דלא חזי אלא ג"ס וממילא הוי הפקר אבל במלבושים דחזי לכולי יומא לא הוי הפקר מש"ה אומר בואו והצילו עמי:
+[אות קמה] **בתוי"ט ד"ה בואו והצילו עמי. כמ"ש שם הר"ן.** אבל רש"י כתב דהוי הפקר כיון דאמר בואו והצילו לכם וכ"ה בש"ע (סי' של"ד) וכ' המג"א דבלא אמירה יכול לומר הייתי ממציא לי אנשים שהיו מצילים ומחזירים לי. ולענ"ד היה נראה דבאוכלים דא"א לו להציל יותר מג' סעודות הוי הפקר דכמציל מזוטו של ים הוא. אבל במלבושים דהיה ביד הבעל הבית לחזור פעם אחר פעם לא הוי הפקר ואפשר דזהו כוונת הש"ס דברישא תני הצילו לכם כיון דלא חזי אלא ג"ס וממילא הוי הפקר אבל במלבושים דחזי לכולי יומא לא הוי הפקר מש"ה אומר בואו והצילו עמי:
 
 
 
@@ -55937,7 +55937,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:5:1)
 
 
-[אות קמו] **ברע"ב ד"ה שאין יכולין לקבל. וסבר ר"י גרם כיבוי אסור.**היינו בדליקה דחיישינן כיון דבהול דלמא אתי לכבויי. גמרא:
+[אות קמו] **ברע"ב ד"ה שאין יכולין לקבל. וסבר ר"י גרם כיבוי אסור.** היינו בדליקה דחיישינן כיון דבהול דלמא אתי לכבויי. גמרא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 16:5:2
@@ -55945,7 +55945,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:5:2)
 
 
-[אות קמז] **בתוי"ט ד"ה פורסין. וביו"ט אף בלחין.**היינו בנשחטה ביו"ט שרי לטלטל עור הלח דהתירו סופן משום תחלתן שלא ימנע לשחוט ביו"ט כדאיתא בביצה (פ"א מ"ה):
+[אות קמז] **בתוי"ט ד"ה פורסין. וביו"ט אף בלחין.** היינו בנשחטה ביו"ט שרי לטלטל עור הלח דהתירו סופן משום תחלתן שלא ימנע לשחוט ביו"ט כדאיתא בביצה (פ"א מ"ה):
 
 
 
@@ -55956,7 +55956,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:6:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:6:1)
 
 
-[אות קמח] **במשנה אין אומרים לו כבה.**בסוגיין (דף קכ"א) אמרי' אמר ר' אמי בדליקה התירו לומר כל המכבה אינו מפסיד. והנה אם מותר לומר לנכרי אם תכבה לא תפסיד לא נתבאר בפוסקים ומדברי תוס' כתובות (דף ע' ע"ב) שכתבו שם דבמודר הנאה דמותר לומר כל הזן אינו מפסיד דמ"מ לומר ליחיד אם תזון לא תפסיד אסור דדמי לשלוחו א"כ הכא בדליקה מדלא נקט רבותא יותר דמותר לומר אם תכבה ל"ת מוכח דזהו באמת אסור. אמנם קשה לי דהא בסוגיין אמרינן נימא מסייע ליה אין אומרים לו כבה וכו' כבה הוא דלא אמרינן ליה הא כל המכבה א"מ אמרינן ליה והא מהך דיוקא יהא מוכח דדוקא כבה ממש אסור אבל לומר לו אם תכבה ל"ת רשאי וא"כ אמאי לא נקט ר"א יותר רבותא דגם זה מותר. וכן ק' למסקנא דאמרי' אימא סיפא אל תכבה ל"א ליה וכל המכבה אינו מפסיד נמי ל"א ליה אלא מהא ליכא למשמע מיניה. והא זהו ל"ש רק היכא דאפשר לקיים דיוקא אי דרישא אי דסיפא. אבל הכא דעכ"פ דיוקא דרישא בודאי לא הוי דיוק דהא אסור לומר אם תכבה ל"ת וכיון דדיוקא דרישא בודאי ל"ד ממילא ננקיט לעיקר דיוקא דסיפא דהכל אסור. מכל הלין יהא מוכח לכאורה דבאמת מותר לומר אם תכבה ל"ת וצ"ע לדינא. ובמה דאמרי' מהא ליכא למשמע מיניה ק"ל הא י"ל דמתני' מילתא פסיקא נקט לה במה דאיתא לכ"ע והיי' דנימא דכל המכבה א"מ תליא בפלוגת' דר"ש ור"י דאם מלאכה שאצ"ל דאורייתא והוי כיבוי מלאכה דאורייתא לא מקילי' לומר כל המכבה א"מ אבל לר"ש דכיבוי הוי דרבנן אם אינו עושה לעשות פחם מותר לומר כל המכבה א"מ ובזה לא יסתרו הדיוקים די"ל דנקט מלתא דפסיקא דכבה לכ"ע לא אמרינן ואל תכבה לכ"ע ל"צ לומר לו. ולומר כל המכבה א"מ תליא בפלוגתא דר"י ור"ש:
+[אות קמח] **במשנה אין אומרים לו כבה.** בסוגיין (דף קכ"א) אמרי' אמר ר' אמי בדליקה התירו לומר כל המכבה אינו מפסיד. והנה אם מותר לומר לנכרי אם תכבה לא תפסיד לא נתבאר בפוסקים ומדברי תוס' כתובות (דף ע' ע"ב) שכתבו שם דבמודר הנאה דמותר לומר כל הזן אינו מפסיד דמ"מ לומר ליחיד אם תזון לא תפסיד אסור דדמי לשלוחו א"כ הכא בדליקה מדלא נקט רבותא יותר דמותר לומר אם תכבה ל"ת מוכח דזהו באמת אסור. אמנם קשה לי דהא בסוגיין אמרינן נימא מסייע ליה אין אומרים לו כבה וכו' כבה הוא דלא אמרינן ליה הא כל המכבה א"מ אמרינן ליה והא מהך דיוקא יהא מוכח דדוקא כבה ממש אסור אבל לומר לו אם תכבה ל"ת רשאי וא"כ אמאי לא נקט ר"א יותר רבותא דגם זה מותר. וכן ק' למסקנא דאמרי' אימא סיפא אל תכבה ל"א ליה וכל המכבה אינו מפסיד נמי ל"א ליה אלא מהא ליכא למשמע מיניה. והא זהו ל"ש רק היכא דאפשר לקיים דיוקא אי דרישא אי דסיפא. אבל הכא דעכ"פ דיוקא דרישא בודאי לא הוי דיוק דהא אסור לומר אם תכבה ל"ת וכיון דדיוקא דרישא בודאי ל"ד ממילא ננקיט לעיקר דיוקא דסיפא דהכל אסור. מכל הלין יהא מוכח לכאורה דבאמת מותר לומר אם תכבה ל"ת וצ"ע לדינא. ובמה דאמרי' מהא ליכא למשמע מיניה ק"ל הא י"ל דמתני' מילתא פסיקא נקט לה במה דאיתא לכ"ע והיי' דנימא דכל המכבה א"מ תליא בפלוגת' דר"ש ור"י דאם מלאכה שאצ"ל דאורייתא והוי כיבוי מלאכה דאורייתא לא מקילי' לומר כל המכבה א"מ אבל לר"ש דכיבוי הוי דרבנן אם אינו עושה לעשות פחם מותר לומר כל המכבה א"מ ובזה לא יסתרו הדיוקים די"ל דנקט מלתא דפסיקא דכבה לכ"ע לא אמרינן ואל תכבה לכ"ע ל"צ לומר לו. ולומר כל המכבה א"מ תליא בפלוגתא דר"י ור"ש:
 
 
 
@@ -55967,7 +55967,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:8:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/16:8:1)
 
 
-[אות קמט] **במשנה וירדו בו ר"ג.**במתני' שברי"ף איתא וירדו אחריו ר"ג וזקנים:
+[אות קמט] **במשנה וירדו בו ר"ג.** במתני' שברי"ף איתא וירדו אחריו ר"ג וזקנים:
 
 
 
@@ -55981,8 +55981,8 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/17:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/17:2:1)
 
 
-[אות קנ] **ברע"ב ד"ה ליטול בה את הקוץ. ובלבד שלא יתכוין.**אף דזהו מספיק רק לר"ש דהלכה כמותו דדשא"מ מותר מ"מ מתני' כ"ע הוא דפשיטא ליה להש"ס דליכא פלוגתא במשנה זו. תוס' במסכתין (ריש דף ק"ז). וטעמא דשרי לר' יהודה משום דהוא סובר מקלקל בחבורה פטור. גמרא סנהדרין (דף פ"ד ע"ב). וזה שאמר בעלמא בגמרא דר"י סובר מקלקל בחבורה פטור ממתני' דהכא שמעינן לה דכיון דס' דמשאצ"ל חייב ע"כ טעמא דשרי ליטול הקוץ משום דמקלקל בחבורה פטור. תוס' סנהדרין שם ד"ה מאן. והיינו ג"כ משום דמסתברא להש"ס שאין חולק כלל בדין זה דמחט של יד. והנה מצינו בכריתות (דף כ') דמה דמחייב ר"א במל את שלאחר השבת בשבת כיון דמקלקל בחבורה חייב גם מתעסק חייב. וא"כ לכאורה ממה דשרי ליטול הקוץ יחויב דיסבור דמשאצ"ל פטור. וא"כ באינו מתכוין דממילא א"צ לגופו אינו חייב. ולפ"ז ע"כ מה דמחייב ר"א חטאת במכבד ומרבץ בפסחים (דף ס"ה) אף דהוי אינו מתכוין דהא לרבנן שרי משום דשא"מ. צ"ל או כמ"ש התוס' פ' המצניע דבזהו עצמו פליגי דרבנן ס' דלא הוי פסיק רישא ור"א ס' דהוי פ"ר או כמ"ש התוס' בסנהדרין (דף פ"ה ע"א) דס"ל לר"א דהך תיקון דכיבוד וריבוץ זהו בעצמו ענין בנין וע"כ קשיא לי מה דמבואר מדבריהם שם דמכח ההקדמה שהקדימו דגם לר"י דשא"מ בשבת רק מדרבנן אסור הוצרכו לכך. אבל לולא ההקדמה היה אפשר לומר בפשיטות דר"א דהמכבד ס"ל כר"י והרי בלא"ה צ"ל הכי דהא ר"א ע"כ סובר דשא"מ מותר וצ"ע:
-**ועוד**תימה על התוס' אי מהכא ידעינן לה לר"י דמקלקל בחבורה פטור א"כ איך מספקינן פ"ק דכתובות גבי דם מפקיד פקיד דדלמא הלכה דדשא"מ אסור וגם מקלקל בחבורה חייב הא זהו א"א דא"כ מחט של יד ליתסר לדינא והרי לפי שיטתם ס"ל להש"ס דמחט של יד אתיא ככ"ע ואין בזה חולק ואיך נאמר דלדידן להלכה באמת אסור. ותו קשיא לי דלדבריהם צ"ל הא דאמרינן בשבת ג"כ דמקלקל בהבערה תלוי בדר"ש ור"י היינו דזה תלוי בזה דמאן דס' מקלקל בחבורה חייב וע"כ דיליף לה מדאיצטריך קרא למשרי מילה בשבת ומוכח דס"ל דתיקון מצוה לא הוי תיקון ממילא מדאסר רחמנא הבערת בת כהן והא בישול פתילה דלמצוה לא הוי תיקון ע"כ מוכח דמקלקל בהבערה חייב. וכיון שכן יקשה לראב"צ בכריתות לשינויא דר"א דמיירי בנתכוין לכבות העליונות והובערו התחתונות ומיירי ע"כ בלא ניחא ליה דאל"כ גם לר"ש חייב א"כ הוי מקלקל לענין הבערה. ומוכח דס"ל לראב"צ דמשאצ"ל חייב וגם מקלקל בהבערה חייב. וממילא יחויב שגם מקלקל בחבורה חייב וכנ"ל, הרי דאפשר שיסברו תרווייהו בהדדי דמשאצל"ג חייב וגם מקלקל בחבורה חייב וא"כ דלמא גם ר"י סובר כן. וצע"ג:
+[אות קנ] **ברע"ב ד"ה ליטול בה את הקוץ. ובלבד שלא יתכוין.** אף דזהו מספיק רק לר"ש דהלכה כמותו דדשא"מ מותר מ"מ מתני' כ"ע הוא דפשיטא ליה להש"ס דליכא פלוגתא במשנה זו. תוס' במסכתין (ריש דף ק"ז). וטעמא דשרי לר' יהודה משום דהוא סובר מקלקל בחבורה פטור. גמרא סנהדרין (דף פ"ד ע"ב). וזה שאמר בעלמא בגמרא דר"י סובר מקלקל בחבורה פטור ממתני' דהכא שמעינן לה דכיון דס' דמשאצ"ל חייב ע"כ טעמא דשרי ליטול הקוץ משום דמקלקל בחבורה פטור. תוס' סנהדרין שם ד"ה מאן. והיינו ג"כ משום דמסתברא להש"ס שאין חולק כלל בדין זה דמחט של יד. והנה מצינו בכריתות (דף כ') דמה דמחייב ר"א במל את שלאחר השבת בשבת כיון דמקלקל בחבורה חייב גם מתעסק חייב. וא"כ לכאורה ממה דשרי ליטול הקוץ יחויב דיסבור דמשאצ"ל פטור. וא"כ באינו מתכוין דממילא א"צ לגופו אינו חייב. ולפ"ז ע"כ מה דמחייב ר"א חטאת במכבד ומרבץ בפסחים (דף ס"ה) אף דהוי אינו מתכוין דהא לרבנן שרי משום דשא"מ. צ"ל או כמ"ש התוס' פ' המצניע דבזהו עצמו פליגי דרבנן ס' דלא הוי פסיק רישא ור"א ס' דהוי פ"ר או כמ"ש התוס' בסנהדרין (דף פ"ה ע"א) דס"ל לר"א דהך תיקון דכיבוד וריבוץ זהו בעצמו ענין בנין וע"כ קשיא לי מה דמבואר מדבריהם שם דמכח ההקדמה שהקדימו דגם לר"י דשא"מ בשבת רק מדרבנן אסור הוצרכו לכך. אבל לולא ההקדמה היה אפשר לומר בפשיטות דר"א דהמכבד ס"ל כר"י והרי בלא"ה צ"ל הכי דהא ר"א ע"כ סובר דשא"מ מותר וצ"ע:
+**ועוד** תימה על התוס' אי מהכא ידעינן לה לר"י דמקלקל בחבורה פטור א"כ איך מספקינן פ"ק דכתובות גבי דם מפקיד פקיד דדלמא הלכה דדשא"מ אסור וגם מקלקל בחבורה חייב הא זהו א"א דא"כ מחט של יד ליתסר לדינא והרי לפי שיטתם ס"ל להש"ס דמחט של יד אתיא ככ"ע ואין בזה חולק ואיך נאמר דלדידן להלכה באמת אסור. ותו קשיא לי דלדבריהם צ"ל הא דאמרינן בשבת ג"כ דמקלקל בהבערה תלוי בדר"ש ור"י היינו דזה תלוי בזה דמאן דס' מקלקל בחבורה חייב וע"כ דיליף לה מדאיצטריך קרא למשרי מילה בשבת ומוכח דס"ל דתיקון מצוה לא הוי תיקון ממילא מדאסר רחמנא הבערת בת כהן והא בישול פתילה דלמצוה לא הוי תיקון ע"כ מוכח דמקלקל בהבערה חייב. וכיון שכן יקשה לראב"צ בכריתות לשינויא דר"א דמיירי בנתכוין לכבות העליונות והובערו התחתונות ומיירי ע"כ בלא ניחא ליה דאל"כ גם לר"ש חייב א"כ הוי מקלקל לענין הבערה. ומוכח דס"ל לראב"צ דמשאצ"ל חייב וגם מקלקל בהבערה חייב. וממילא יחויב שגם מקלקל בחבורה חייב וכנ"ל, הרי דאפשר שיסברו תרווייהו בהדדי דמשאצל"ג חייב וגם מקלקל בחבורה חייב וא"כ דלמא גם ר"י סובר כן. וצע"ג:
 
 
 
@@ -55993,7 +55993,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/17:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/17:4:1)
 
 
-[אות קנא] **בהר"ב ד"ה רבי נחמיה. ולא לצורך דבר אחר.**ולצורך מקומו שרי לרבי נחמיה. גמרא:
+[אות קנא] **בהר"ב ד"ה רבי נחמיה. ולא לצורך דבר אחר.** ולצורך מקומו שרי לרבי נחמיה. גמרא:
 
 
 
@@ -56007,7 +56007,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/18:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/18:1:1)
 
 
-[אות קנב] **תוי"ט ד"ה ודמאי. וכתבו התוס' דהמ"ל.**והרשב"א כתב דדוקא תרומה מותר לישראל דעומד ליתנה לכהן אבל דמאי שאינו עומד לעניים אלא להחזיק לעצמו ע"י הפרשה וכיון דהיום אסור להפריש לא חזי היום לכלום אלא כיון דאי בעי חזי ליה השתא נמי מטלטל ליה דראוי הוא לו עיי"ש ועי' מה שכתבתי בגליון במסכתין פכ"ד מ"ד:
+[אות קנב] **תוי"ט ד"ה ודמאי. וכתבו התוס' דהמ"ל.** והרשב"א כתב דדוקא תרומה מותר לישראל דעומד ליתנה לכהן אבל דמאי שאינו עומד לעניים אלא להחזיק לעצמו ע"י הפרשה וכיון דהיום אסור להפריש לא חזי היום לכלום אלא כיון דאי בעי חזי ליה השתא נמי מטלטל ליה דראוי הוא לו עיי"ש ועי' מה שכתבתי בגליון במסכתין פכ"ד מ"ד:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 18:1:2
@@ -56015,7 +56015,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/18:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/18:1:2)
 
 
-[אות קנג] **במשנה מתיר בלוף.**היינו בלוף ומכש"כ בחרדל תוס' (דף קכ"ח ע"א ד"ה רשב"ג):
+[אות קנג] **במשנה מתיר בלוף.** היינו בלוף ומכש"כ בחרדל תוס' (דף קכ"ח ע"א ד"ה רשב"ג):
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 18:1:3
@@ -56023,7 +56023,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/18:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/18:1:3)
 
 
-[אות קנד] **ברע"ב ד"ה לעורבים. עורבים לגדולה.**דכל ישראל בני מלכים הם כדס"ל לר"ש לעיל (ספי"ד). גמ':
+[אות קנד] **ברע"ב ד"ה לעורבים. עורבים לגדולה.** דכל ישראל בני מלכים הם כדס"ל לר"ש לעיל (ספי"ד). גמ':
 
 
 
@@ -56034,7 +56034,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/18:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/18:3:1)
 
 
-[אות קנה] **תוי"ט ד"ה ומחללין. ותיובתא לחולקים עליו.**עיין בחידושי רשב"א דהקשה כן ומוכח מזה דמילדים את האשה היינו מלאכה ולא טורח בעלמא ופירכת הש"ס דלמאי קתני ומחללים עליה את השבת הא כבר קתני ומילדים את האשה:
+[אות קנה] **תוי"ט ד"ה ומחללין. ותיובתא לחולקים עליו.** עיין בחידושי רשב"א דהקשה כן ומוכח מזה דמילדים את האשה היינו מלאכה ולא טורח בעלמא ופירכת הש"ס דלמאי קתני ומחללים עליה את השבת הא כבר קתני ומילדים את האשה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 18:3:2
@@ -56042,7 +56042,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/18:3:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/18:3:2)
 
 
-[אות קנו] **בתוי"ט ד"ה וכל וכו'. מביום השמיני.**ושם בעי תחלה למילף מק"ו ומה צרעת שדוחה עבודה ועבודה דוחה שבת מילה דוחה אותה שבת שנדחית מפני העבודה אינו דין שתהא מילה דוחה אותה. ובתוס' הקשו לימא רציחה תוכיח שדוחה את העבודה ואינה דוחה שבת אף אני אביא מילה וכי תימא מילה עדיפא שדוחה צרעת הדוחה את העבודה אכתי נימא קבורת מ"מ תוכיח דעדיפא ממילה שדוחה את המילה מולאחותו הדוחה את הצרעת הדוחה את העבודה הדוחה את השבת אפילו הכי לא דחיא שבת ע"כ. ותמהני הא לאותו ס"ד מהראוי שקבורת מ"מ תהיה דוחה שבת כיון שדוחה מילה הדוחה את השבת דהא בסנהדרין (דף ל"ח) פרכינן ותהא קבורת מ"מ דוחה שבת מק"ו כיון דדוחה עבודה ועבודה דוחה שבת משנינן רציחה תוכיח שדוחה עבודה ואינה דוחה שבת. ובתוס' שם הקשו דנלמד הק"ו קבורת מ"מ דדוחה מילה ומילה דוחה שבת ותירצו דמ"מ שייך רציחה תוכיח שדוחה עבודה שדוחה שבת והיא גופה אינה דוחה שבת ה"נ י"ל קבורת מ"מ אף שדוחה מילה שדוחה שבת היא גופה לא תדחה שבת ולכאורה קשה דמ"מ קבורת מ"מ עדיפא שדוחה מילה דדוחה צרעת דדוחה עבודה דדוחה שבת ועדיף משבת בכמה מדרגות וכמ"ש תוס' כאן וכ"ת כו' וצ"ל למסקנא ניחא דצרעת לא משום דחמירא אלא משום דגברא לא חזי ולרב ספרא בתירוץ א' בתוס' לקמן בד"ה הדר אמר דלא ס"ל דהך סברא דגברא לא חזי. באמת צ"ל דבלא"ה ל"ל קו"ח כזה כמ"ש הרש"א שם או דבאמת נסתר סברת תוס' בוכי תימא שכ' כאן. ואין חילוק בין אם עדיף במדרגות או לא כיון דמצינו גבי רציחה דדוחה דבר שדוחה שבת ומ"מ היא אינו דוחה נסתר הק"ו מכל וכל. עכ"פ לפי מה דקיימי התוס' השתא בסברת וכ"ת מילה כו' ק' איך כתבו אכתי נימא קבורת מ"מ תוכיח נימא דהיא גופה אתיא בק"ו דדוחה שבת כיון דדוחה מילה דדוחה צרעת כו' ולאותו הו"א ל"ש רציחה תוכיח כי היכי דל"ש רציחה תוכיח על מילה ומאי אולמא הק"ו לגבי מילה מלגבי קמ"מ ותרווייהו נילף בקו"ח שדוחה שבת וצע"ג וה' יפתח לבבי בתורתו:
+[אות קנו] **בתוי"ט ד"ה וכל וכו'. מביום השמיני.** ושם בעי תחלה למילף מק"ו ומה צרעת שדוחה עבודה ועבודה דוחה שבת מילה דוחה אותה שבת שנדחית מפני העבודה אינו דין שתהא מילה דוחה אותה. ובתוס' הקשו לימא רציחה תוכיח שדוחה את העבודה ואינה דוחה שבת אף אני אביא מילה וכי תימא מילה עדיפא שדוחה צרעת הדוחה את העבודה אכתי נימא קבורת מ"מ תוכיח דעדיפא ממילה שדוחה את המילה מולאחותו הדוחה את הצרעת הדוחה את העבודה הדוחה את השבת אפילו הכי לא דחיא שבת ע"כ. ותמהני הא לאותו ס"ד מהראוי שקבורת מ"מ תהיה דוחה שבת כיון שדוחה מילה הדוחה את השבת דהא בסנהדרין (דף ל"ח) פרכינן ותהא קבורת מ"מ דוחה שבת מק"ו כיון דדוחה עבודה ועבודה דוחה שבת משנינן רציחה תוכיח שדוחה עבודה ואינה דוחה שבת. ובתוס' שם הקשו דנלמד הק"ו קבורת מ"מ דדוחה מילה ומילה דוחה שבת ותירצו דמ"מ שייך רציחה תוכיח שדוחה עבודה שדוחה שבת והיא גופה אינה דוחה שבת ה"נ י"ל קבורת מ"מ אף שדוחה מילה שדוחה שבת היא גופה לא תדחה שבת ולכאורה קשה דמ"מ קבורת מ"מ עדיפא שדוחה מילה דדוחה צרעת דדוחה עבודה דדוחה שבת ועדיף משבת בכמה מדרגות וכמ"ש תוס' כאן וכ"ת כו' וצ"ל למסקנא ניחא דצרעת לא משום דחמירא אלא משום דגברא לא חזי ולרב ספרא בתירוץ א' בתוס' לקמן בד"ה הדר אמר דלא ס"ל דהך סברא דגברא לא חזי. באמת צ"ל דבלא"ה ל"ל קו"ח כזה כמ"ש הרש"א שם או דבאמת נסתר סברת תוס' בוכי תימא שכ' כאן. ואין חילוק בין אם עדיף במדרגות או לא כיון דמצינו גבי רציחה דדוחה דבר שדוחה שבת ומ"מ היא אינו דוחה נסתר הק"ו מכל וכל. עכ"פ לפי מה דקיימי התוס' השתא בסברת וכ"ת מילה כו' ק' איך כתבו אכתי נימא קבורת מ"מ תוכיח נימא דהיא גופה אתיא בק"ו דדוחה שבת כיון דדוחה מילה דדוחה צרעת כו' ולאותו הו"א ל"ש רציחה תוכיח כי היכי דל"ש רציחה תוכיח על מילה ומאי אולמא הק"ו לגבי מילה מלגבי קמ"מ ותרווייהו נילף בקו"ח שדוחה שבת וצע"ג וה' יפתח לבבי בתורתו:
 
 
 
@@ -56056,7 +56056,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/19:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/19:1:1)
 
 
-[אות קנז] **תוי"ט ד"ה מביאו בשבת. למהר המצוה.**ותוס' הניחו בקושיא בסוגיין ד"ה שלא ברצון ר"א דהא מ"מ אפשר לקיים שניהם דבכה"ג אין עשה דוחה ל"ת והרשב"א בחידושיו תירץ כיון דמ"מ צריך לחלל שבת במילה גופה מש"ה הכל שרי:
+[אות קנז] **תוי"ט ד"ה מביאו בשבת. למהר המצוה.** ותוס' הניחו בקושיא בסוגיין ד"ה שלא ברצון ר"א דהא מ"מ אפשר לקיים שניהם דבכה"ג אין עשה דוחה ל"ת והרשב"א בחידושיו תירץ כיון דמ"מ צריך לחלל שבת במילה גופה מש"ה הכל שרי:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 19:1:2
@@ -56064,7 +56064,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/19:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/19:1:2)
 
 
-[אות קנח] **שם ד"ה על פי עדים. לתני ע"פ א'.**עי' בהרא"ש (פ"ק דמציעא סוף סי' ג') שכתב וז"ל ואיכא למימר שלא דקדק התנא בלשונו לשנות עדים ולאשמועינן דע"א לא מהני ואלא אגב רהיטיה נקט דאורחיה בכל דוכתא למיתני עדים ופירוש עדות המועלת לו עכ"ל. וצ"ע מפירכת הש"ס בשמעתין דליתני ואם יש ע"א. ואח"כ מצאתי בעזה"י שעמד בזה הראנ"ח בתשובה (ח"א סי' פ"ט):
+[אות קנח] **שם ד"ה על פי עדים. לתני ע"פ א'.** עי' בהרא"ש (פ"ק דמציעא סוף סי' ג') שכתב וז"ל ואיכא למימר שלא דקדק התנא בלשונו לשנות עדים ולאשמועינן דע"א לא מהני ואלא אגב רהיטיה נקט דאורחיה בכל דוכתא למיתני עדים ופירוש עדות המועלת לו עכ"ל. וצ"ע מפירכת הש"ס בשמעתין דליתני ואם יש ע"א. ואח"כ מצאתי בעזה"י שעמד בזה הראנ"ח בתשובה (ח"א סי' פ"ט):
 
 
 
@@ -56075,7 +56075,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/19:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/19:2:1)
 
 
-[אות קנח] ב **במשנה אפילו מחצר אחרת.**משמע דמרה"ר אסור וכ"כ המג"א להדיא (בסי' של"א ס"ק ה'). אבל בהר"ן במה שהביא דברי הרמב"ן להוכיח דנשפכו מים שלאחר המילה יכול למולו ולהחם חמין באמצע דבריו כתב ומביא דרך רה"ר וצ"ע ובאמת לכאורה ק' אמאי נימא דאסור מרה"ר דמ"ש מלועס בשיניו דהוי טחינה כלאחר יד דשרי ומ"ש הוצאה מרה"ר כלאחד יד. וגם ק' לי בדברי הרמב"ן שבר"ן הנ"ל דנקט ההוכחה מדשרינן למול אף דיודע שיהיה צריך להביא הסמרטוטין לכרוך על אצבעו להביא מרה"ר דהוי שבות דלא דחי במכשירים אמאי הניח מלהביא ראיה מלועס בשיניו דהוי נמי שבות דהוא טוחן כלאחר יד:
+[אות קנח] ב **במשנה אפילו מחצר אחרת.** משמע דמרה"ר אסור וכ"כ המג"א להדיא (בסי' של"א ס"ק ה'). אבל בהר"ן במה שהביא דברי הרמב"ן להוכיח דנשפכו מים שלאחר המילה יכול למולו ולהחם חמין באמצע דבריו כתב ומביא דרך רה"ר וצ"ע ובאמת לכאורה ק' אמאי נימא דאסור מרה"ר דמ"ש מלועס בשיניו דהוי טחינה כלאחר יד דשרי ומ"ש הוצאה מרה"ר כלאחד יד. וגם ק' לי בדברי הרמב"ן שבר"ן הנ"ל דנקט ההוכחה מדשרינן למול אף דיודע שיהיה צריך להביא הסמרטוטין לכרוך על אצבעו להביא מרה"ר דהוי שבות דלא דחי במכשירים אמאי הניח מלהביא ראיה מלועס בשיניו דהוי נמי שבות דהוא טוחן כלאחר יד:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 19:2:2
@@ -56083,7 +56083,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/19:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/19:2:2)
 
 
-[אות קנט] **בר"ב ד"ה אם לא טרף. בדרך שטורפים ביצים בקערה.**נראה דדקדק בזה לאורויי דדוקא בכה"ג לטרוף ולערב יפה יפה אסור אבל בלא עירב כל כך שרי וזהו בכלל ינתן זה בעצמו וכדאיתא בסוגיין:
+[אות קנט] **בר"ב ד"ה אם לא טרף. בדרך שטורפים ביצים בקערה.** נראה דדקדק בזה לאורויי דדוקא בכה"ג לטרוף ולערב יפה יפה אסור אבל בלא עירב כל כך שרי וזהו בכלל ינתן זה בעצמו וכדאיתא בסוגיין:
 
 
 
@@ -56094,8 +56094,8 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/19:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/19:3:1)
 
 
-[אות קס] **במשנה ספק ואנדרוגינוס.**בהרי"ף איתא במתני' ספק בן ז' ספק בן ח' ולענ"ד הוא ט"ס וראוי למחקו וצ"ל כמו שלפנינו בש"ס ספק ואנדרוגינוס וראיה לזה מהא דאמרי' (דף קל"ו ע"א) ואלא הא דתניא ספק בן ז' ספק בן ח' אין מחללין עליו את השבת אמאי נימהליה ממנ"פ. ואמאי פריך מברייתא ולא ממשנתנו זו. ולכאורה היה אפשר לומר דצ"ל דתנן וכו' ובאמת הפירכא ממתני'. והיינו מרויחים בזה כי באמת תמוה לכאורה לפמ"ש הטור והש"ע או"ח סי' ש"ל דספק בן ז' ספק בן ח' אין מחללים עליו את השבת לפיקוח נפשו. והיינו מברייתא הנ"ל דס"ל דסתמא קתני אין מחללים ולא מיירי ממילא א"כ מאי פרכי' נימהליה ממנ"פ הא לא מיירי כלל ממילה. אבל אי הפירכא ממתני' דמיירי ממילה ניחא. **ואולם**קשה דאיך תלוי הפירכא על רב אדא דאמר דבן ח' מחתך בבשר בעלמא בלא"ה יקשה ממתני' זו דקתני עלה ור"י מתיר באנדרוגינוס דמשמע דבספק מודה והא לר"י דס"ל דמקלקל בחבורה פטור והא דצריך קרא למילה היינו דמה לי תיקון גברא מה לי תקון כלי ולדידיה ס' בן ז' או ח' נימהליה ממנ"פ דאם בן ח' [הוא] וליכא תיקון גברא לא הוי תיקון. ואולי י"ל כיון דצריך למצוץ אח"כ דהוי חבורה דבזה הוי תיקון גם בבן ח' לחיות חיי שעה ולהטור וש"ע הנ"ל דאסור לחלל שבת בפקוח נפשו דס' בן ז'. מ"מ א"א למולו להניחו בלא מציצה לגרום בידים סכנה כמו דאסור להרגו מספק. לזה פריך מדרב אדא דהוי כבשר ואין בו משום חבורה. אך מ"מ האמת יורה דרכו דל"ג במתני' ס' בן ז' והראיה מדאמרי (דף קל"ה ע"א) אמר מר ולא ספק דוחה את השבת לאתויי מאי לאתויי הא דת"ר ספק בן ז'. ול"ק לאתויי הא דקתני במתני' א"ו דלא גרסי' ליה וממתני' ליכא ראיה די"ל דמיירי בנולד בה"ש. ומה"ט קשה לי על רש"י והרע"ב דמפרשי במתני' ספק בן ח' ספק בן ט'. והרי מסוגיא משמע דממתני' ליכא הכרח לדין זה די"ל ספק היינו נולד לבה"ש וא"כ למה נדחוק דמיירי בס' בן ח' וממילא ע"כ דמיירי במכשירים ואליבא דר"א כדמשנינן אברייתא ואמאי לא פירשו בפשוטו בנולד בה"ש וצ"ע:
-**ובקושיא**הנ"ל דמאי פרכינן ואלא הא דתנא לא מיירי ממילה צריך לדחוק דכוונת הש"ס על הברייתא דערלתו ודאי דוחה את השבת דאמרי' עלה לאתויי מאי (דנולד בין השמשות קתני בסיפא בברייתא) לאתויי הא מתני' ספק בן ז' ספק בן ח' אין מחללים:
+[אות קס] **במשנה ספק ואנדרוגינוס.** בהרי"ף איתא במתני' ספק בן ז' ספק בן ח' ולענ"ד הוא ט"ס וראוי למחקו וצ"ל כמו שלפנינו בש"ס ספק ואנדרוגינוס וראיה לזה מהא דאמרי' (דף קל"ו ע"א) ואלא הא דתניא ספק בן ז' ספק בן ח' אין מחללין עליו את השבת אמאי נימהליה ממנ"פ. ואמאי פריך מברייתא ולא ממשנתנו זו. ולכאורה היה אפשר לומר דצ"ל דתנן וכו' ובאמת הפירכא ממתני'. והיינו מרויחים בזה כי באמת תמוה לכאורה לפמ"ש הטור והש"ע או"ח סי' ש"ל דספק בן ז' ספק בן ח' אין מחללים עליו את השבת לפיקוח נפשו. והיינו מברייתא הנ"ל דס"ל דסתמא קתני אין מחללים ולא מיירי ממילא א"כ מאי פרכי' נימהליה ממנ"פ הא לא מיירי כלל ממילה. אבל אי הפירכא ממתני' דמיירי ממילה ניחא. **ואולם** קשה דאיך תלוי הפירכא על רב אדא דאמר דבן ח' מחתך בבשר בעלמא בלא"ה יקשה ממתני' זו דקתני עלה ור"י מתיר באנדרוגינוס דמשמע דבספק מודה והא לר"י דס"ל דמקלקל בחבורה פטור והא דצריך קרא למילה היינו דמה לי תיקון גברא מה לי תקון כלי ולדידיה ס' בן ז' או ח' נימהליה ממנ"פ דאם בן ח' [הוא] וליכא תיקון גברא לא הוי תיקון. ואולי י"ל כיון דצריך למצוץ אח"כ דהוי חבורה דבזה הוי תיקון גם בבן ח' לחיות חיי שעה ולהטור וש"ע הנ"ל דאסור לחלל שבת בפקוח נפשו דס' בן ז'. מ"מ א"א למולו להניחו בלא מציצה לגרום בידים סכנה כמו דאסור להרגו מספק. לזה פריך מדרב אדא דהוי כבשר ואין בו משום חבורה. אך מ"מ האמת יורה דרכו דל"ג במתני' ס' בן ז' והראיה מדאמרי (דף קל"ה ע"א) אמר מר ולא ספק דוחה את השבת לאתויי מאי לאתויי הא דת"ר ספק בן ז'. ול"ק לאתויי הא דקתני במתני' א"ו דלא גרסי' ליה וממתני' ליכא ראיה די"ל דמיירי בנולד בה"ש. ומה"ט קשה לי על רש"י והרע"ב דמפרשי במתני' ספק בן ח' ספק בן ט'. והרי מסוגיא משמע דממתני' ליכא הכרח לדין זה די"ל ספק היינו נולד לבה"ש וא"כ למה נדחוק דמיירי בס' בן ח' וממילא ע"כ דמיירי במכשירים ואליבא דר"א כדמשנינן אברייתא ואמאי לא פירשו בפשוטו בנולד בה"ש וצ"ע:
+**ובקושיא** הנ"ל דמאי פרכינן ואלא הא דתנא לא מיירי ממילה צריך לדחוק דכוונת הש"ס על הברייתא דערלתו ודאי דוחה את השבת דאמרי' עלה לאתויי מאי (דנולד בין השמשות קתני בסיפא בברייתא) לאתויי הא מתני' ספק בן ז' ספק בן ח' אין מחללים:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 19:3:2
@@ -56103,7 +56103,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/19:3:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/19:3:2)
 
 
-[אות קסא] א **שם בהרע"ב ד"ה ראב"ע. בין לפני המילה.**לכאורה קשה דהיכן מצינו דפליג ראב"ע על לפני המילה וכיון דלת"ק מותר רק זילוף ה"נ לראב"ע ולא פליג רק על לאחר המילה. וכזה הקשה הר"ן על הרי"ף דפסק להלכה דמרחיצים את הקטן לפני המילה ותירץ דהרי"ף פסק כאוקימתא דרבא דלת"ק ג"כ מרחיצים ממש וסיפא דקתני מזלפים היינו ביום ג' עיי"ש. וזהו אינו מספיק על הר"ב דכ' תחלה כאוקימתא דר"י ורב"א דמרחיצים דת"ק היינו מזלפים וצ"ע. ועיין במהרש"א דכתב דלהך אוקימתא דמרחיצים דתנא קמא היינו מזלפין ה"נ מרחיצים דראב"ע היינו מזלפים והוסיף רק דאפילו ביום ג' מזלפין וא"כ אפילו אחר המילה לא שרי רחיצה רק זילוף. אח"כ ראיתי בכ"מ (פ"ב מה' מילה) שכ' על הר"ן הנ"ל די"ל אף לשינויא דמרחיצים דקאמר דת"ק היינו מזלפים מ"מ ראב"ע פליג דמרחיצים כדרכו בין לפני המילה בין לאחר המילה ואפי' ביום הג' והיינו כדברי הר"ב:
+[אות קסא] א **שם בהרע"ב ד"ה ראב"ע. בין לפני המילה.** לכאורה קשה דהיכן מצינו דפליג ראב"ע על לפני המילה וכיון דלת"ק מותר רק זילוף ה"נ לראב"ע ולא פליג רק על לאחר המילה. וכזה הקשה הר"ן על הרי"ף דפסק להלכה דמרחיצים את הקטן לפני המילה ותירץ דהרי"ף פסק כאוקימתא דרבא דלת"ק ג"כ מרחיצים ממש וסיפא דקתני מזלפים היינו ביום ג' עיי"ש. וזהו אינו מספיק על הר"ב דכ' תחלה כאוקימתא דר"י ורב"א דמרחיצים דת"ק היינו מזלפים וצ"ע. ועיין במהרש"א דכתב דלהך אוקימתא דמרחיצים דתנא קמא היינו מזלפין ה"נ מרחיצים דראב"ע היינו מזלפים והוסיף רק דאפילו ביום ג' מזלפין וא"כ אפילו אחר המילה לא שרי רחיצה רק זילוף. אח"כ ראיתי בכ"מ (פ"ב מה' מילה) שכ' על הר"ן הנ"ל די"ל אף לשינויא דמרחיצים דקאמר דת"ק היינו מזלפים מ"מ ראב"ע פליג דמרחיצים כדרכו בין לפני המילה בין לאחר המילה ואפי' ביום הג' והיינו כדברי הר"ב:
 
 
 
@@ -56114,7 +56114,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/19:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/19:4:1)
 
 
-[אות קסא] ב **תוי"ט ד"ה חייב. מתקן הוא.**ואף דמל קודם זמנו צ"ל דמ"מ מקרי תקוני גברא דהוא נימול וא"צ עוד למולו. ומ"מ קשה לי הא בכריתות פרכינן עלה דמשנתנו דליפטר מטעם מתעסק ומשני הנח לחבורה כיון דמקלקל חייב מתעסק ג"כ חייב. הרי דמתני' זו צ"ל דס"ל דמקלקל בחבורה חייב. ובסוגיא זו קשה לי דהתינח מתעסק שנתכוין לחתוך מחובר זה וחתך מחובר אחר דבכל התורה חייב ורק בשבת פטור משום מלאכת מחשבת אסרה תורה בזה שייך לומר דחבורה כיון דמקלקל חייב ולא בעי' מלאכת מחשבת הוי כמו שאר איסורים אבל מתעסק שנתכוין באמת לחתוך זה אבל סבר שהוא תלוש דכפי מה שהיה חושב היה באמת היתר זה בכל התורה כולה פטור ורק בחלבים ועריות שהיה סבר שהוא שומן או שהיא אשתו חייב שכן נהנה וכך מבואר להדיא בתוס' א"כ ה"נ נהי דמצד מתעסק שחשב לימול תינוק זה ומל זה הדין דחייב התינח אם שניהם לא היה זמנם היום דבשניהם איכא איסור אבל כיון דאחד זמנו היום והוא חושב שתינוק זה זמנו היום והוי מלאכת היתר דהא התורה התירה והוי כמו נתכוין לחתוך תלוש וחתך מחובר ובזה גם בחבורה לפטר כיון דגם בשאר איסורים פטור. ודוחק לחלק דדוקא כסבור תלוש דליכא כלל מלאכת שבת אבל הכא דגם בתינוק שזמנו היום מכל מקום הוי מלאכ' אלא דהתורה התירה זהו לא הוי מתעסק. וצ"ע:
+[אות קסא] ב **תוי"ט ד"ה חייב. מתקן הוא.** ואף דמל קודם זמנו צ"ל דמ"מ מקרי תקוני גברא דהוא נימול וא"צ עוד למולו. ומ"מ קשה לי הא בכריתות פרכינן עלה דמשנתנו דליפטר מטעם מתעסק ומשני הנח לחבורה כיון דמקלקל חייב מתעסק ג"כ חייב. הרי דמתני' זו צ"ל דס"ל דמקלקל בחבורה חייב. ובסוגיא זו קשה לי דהתינח מתעסק שנתכוין לחתוך מחובר זה וחתך מחובר אחר דבכל התורה חייב ורק בשבת פטור משום מלאכת מחשבת אסרה תורה בזה שייך לומר דחבורה כיון דמקלקל חייב ולא בעי' מלאכת מחשבת הוי כמו שאר איסורים אבל מתעסק שנתכוין באמת לחתוך זה אבל סבר שהוא תלוש דכפי מה שהיה חושב היה באמת היתר זה בכל התורה כולה פטור ורק בחלבים ועריות שהיה סבר שהוא שומן או שהיא אשתו חייב שכן נהנה וכך מבואר להדיא בתוס' א"כ ה"נ נהי דמצד מתעסק שחשב לימול תינוק זה ומל זה הדין דחייב התינח אם שניהם לא היה זמנם היום דבשניהם איכא איסור אבל כיון דאחד זמנו היום והוא חושב שתינוק זה זמנו היום והוי מלאכת היתר דהא התורה התירה והוי כמו נתכוין לחתוך תלוש וחתך מחובר ובזה גם בחבורה לפטר כיון דגם בשאר איסורים פטור. ודוחק לחלק דדוקא כסבור תלוש דליכא כלל מלאכת שבת אבל הכא דגם בתינוק שזמנו היום מכל מקום הוי מלאכ' אלא דהתורה התירה זהו לא הוי מתעסק. וצ"ע:
 
 
 
@@ -56128,7 +56128,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/20:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/20:3:1)
 
 
-[אות קסב] **ברע"ב ד"ה אבל. דדבר שא"מ מותר.**וכ"כ רש"י עיין בהר"ש (פ"ט מ"ב דכלאים) במ"ש להקשות על סוגיא דשבת (דף פ"א ע"ב) דפריך על ר"י מסתם מתני' דנזיר חופף דדשא"מ מותר הא איכא סתמא בכלאים שם מ"ב דלא ילבש כלאים לגנוב את המכס דדשא"מ אסור ותירץ דאיכא שם סתם בתרא במתני' ה' דמוכרי כסות מוכרין כדרכן וע"ז חזר והקשה דמ"מ הא איכא סתמא בשבת (פ"ג) מיחם שפינהו לאוקימתא דאביי וכן מתני' שם (פ"ה מ"ג) ובלבד שלא יכרוך עיי"ש. וקשה לי דגם ע"ז יש לתרץ דהוי סתם בתרא מתני' דהכא דנוטל בכברה דסתם דדשא"מ מותר. ועל תירוצו דהר"ש שם דפירכת הש"ס בדרך מאי אולמא האי סתמא מהאי סתמא יש לעיין דדלמא באמת מכח מאי אולמא כו' מהאי סתמא הוי ספק איזה סתם עיקר מש"ה אר"י דאסור לקנח בחרס. ועל מ"ש תוס' חולין (דף מ"ג ע"א) ד"ה והאר"י וכו' דפירכת הש"ס מכח מאי אולמא וכו' ל"ק כנ"ל דמ"מ מספיקא אסור בלא נשתייר כזית. די"ל דמ"מ מדאמר ר"י הלכה כדברי האומר כזית דמשמע דהלכה ברורה כן והוי ודאי טריפות ולא ספק ושפיר פריך. אבל בההיא דהנ"ל דאמרי' אסור לקנח בחרס שפיר י"ל דמספק הוא דאסור. וצ"ל כיון דדבר שא"מ בשבת גם לר"י הוי רק דרבנן כמ"ש תוס' שבת (דף מ"א ע"ב) ד"ה מיחם וכ"כ רש"י שבת (דף קכ"א ע"ב) ד"ה דילמא לפ"ת ולזה פריך הש"ס מכח מאי אולמיה והוי ספק בדרבנן ולקולא. ובזה ניחא דבסוף מסכתין דמשנינן סתמא אחרינא אשכח דתנן מגביהין מעל השלחן. ולכאורה קשה מאי אולמיה האי סתמא מהאי סתמא ולפי הנ"ל ניחא דבאמת כיון דהוי ספק מקילים דמוקצה מותר כיון דאף לר"י מוקצה רק דרבנן ואף דהוי דשיל"מ מ"מ בספק דדינא בדרבנן לקולא כמ"ש הפר"ח. ואף למ"ש התוי"ט (פ"א דביצה) דמוקצה חמור כעין דאורייתא וספיקו אסור היינו בספק בנולד ביו"ט דכיון דאילו נולד הוה אסור משום מוקצה למאן דס"ל מוקצה אסור מש"ה גם ספיקו אסור. אבל הכא דדנין על היסוד אם סתמא כר"י עיקר ומוקצה אסור או סתמא כר"ש עיקר ומוקצה מותר כיון דהספק על היסוד איסור מוקצה בזה הוי כמו כל ספק דרבנן. ואולם עדיין קשה מההיא תוס' דחולין הנ"ל דהא התם מהספק בעי' נשתייר כזית. אלא דקושיא על לשון ההלכה שאמר ר"י וא"כ גם הכא בסוף מסכתין דאמר ר"י הלכה כר"ש יקשה נהי דמדינא מספק מותר מ"מ לא הו"ל לומר בלשון הלכה. ואולי יש לחלק דהכא אין חילוק אם מתירים מוקצה משום דודאי הלכה כרבי שמעון או דהוי ספק דשמא הלכה כר"ש. אבל בטריפות דהוי נ"מ גדול בין ודאי טריפה לספק טריפה לענין כסוי הדם וכדומה לא הו"ל לומר בלשון הלכה:
+[אות קסב] **ברע"ב ד"ה אבל. דדבר שא"מ מותר.** וכ"כ רש"י עיין בהר"ש (פ"ט מ"ב דכלאים) במ"ש להקשות על סוגיא דשבת (דף פ"א ע"ב) דפריך על ר"י מסתם מתני' דנזיר חופף דדשא"מ מותר הא איכא סתמא בכלאים שם מ"ב דלא ילבש כלאים לגנוב את המכס דדשא"מ אסור ותירץ דאיכא שם סתם בתרא במתני' ה' דמוכרי כסות מוכרין כדרכן וע"ז חזר והקשה דמ"מ הא איכא סתמא בשבת (פ"ג) מיחם שפינהו לאוקימתא דאביי וכן מתני' שם (פ"ה מ"ג) ובלבד שלא יכרוך עיי"ש. וקשה לי דגם ע"ז יש לתרץ דהוי סתם בתרא מתני' דהכא דנוטל בכברה דסתם דדשא"מ מותר. ועל תירוצו דהר"ש שם דפירכת הש"ס בדרך מאי אולמא האי סתמא מהאי סתמא יש לעיין דדלמא באמת מכח מאי אולמא כו' מהאי סתמא הוי ספק איזה סתם עיקר מש"ה אר"י דאסור לקנח בחרס. ועל מ"ש תוס' חולין (דף מ"ג ע"א) ד"ה והאר"י וכו' דפירכת הש"ס מכח מאי אולמא וכו' ל"ק כנ"ל דמ"מ מספיקא אסור בלא נשתייר כזית. די"ל דמ"מ מדאמר ר"י הלכה כדברי האומר כזית דמשמע דהלכה ברורה כן והוי ודאי טריפות ולא ספק ושפיר פריך. אבל בההיא דהנ"ל דאמרי' אסור לקנח בחרס שפיר י"ל דמספק הוא דאסור. וצ"ל כיון דדבר שא"מ בשבת גם לר"י הוי רק דרבנן כמ"ש תוס' שבת (דף מ"א ע"ב) ד"ה מיחם וכ"כ רש"י שבת (דף קכ"א ע"ב) ד"ה דילמא לפ"ת ולזה פריך הש"ס מכח מאי אולמיה והוי ספק בדרבנן ולקולא. ובזה ניחא דבסוף מסכתין דמשנינן סתמא אחרינא אשכח דתנן מגביהין מעל השלחן. ולכאורה קשה מאי אולמיה האי סתמא מהאי סתמא ולפי הנ"ל ניחא דבאמת כיון דהוי ספק מקילים דמוקצה מותר כיון דאף לר"י מוקצה רק דרבנן ואף דהוי דשיל"מ מ"מ בספק דדינא בדרבנן לקולא כמ"ש הפר"ח. ואף למ"ש התוי"ט (פ"א דביצה) דמוקצה חמור כעין דאורייתא וספיקו אסור היינו בספק בנולד ביו"ט דכיון דאילו נולד הוה אסור משום מוקצה למאן דס"ל מוקצה אסור מש"ה גם ספיקו אסור. אבל הכא דדנין על היסוד אם סתמא כר"י עיקר ומוקצה אסור או סתמא כר"ש עיקר ומוקצה מותר כיון דהספק על היסוד איסור מוקצה בזה הוי כמו כל ספק דרבנן. ואולם עדיין קשה מההיא תוס' דחולין הנ"ל דהא התם מהספק בעי' נשתייר כזית. אלא דקושיא על לשון ההלכה שאמר ר"י וא"כ גם הכא בסוף מסכתין דאמר ר"י הלכה כר"ש יקשה נהי דמדינא מספק מותר מ"מ לא הו"ל לומר בלשון הלכה. ואולי יש לחלק דהכא אין חילוק אם מתירים מוקצה משום דודאי הלכה כרבי שמעון או דהוי ספק דשמא הלכה כר"ש. אבל בטריפות דהוי נ"מ גדול בין ודאי טריפה לספק טריפה לענין כסוי הדם וכדומה לא הו"ל לומר בלשון הלכה:
 
 
 
@@ -56142,7 +56142,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/21:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/21:1:1)
 
 
-[אות קסג] **בתוי"ט ד"ה והאבן בידו. דאינו צריך כ"כ טלטול התינוק.**קשה לי דלפ"ז ביש לו געגועים דודאי צריך לטלטול התינוק הוי היתר גמור כמו בכלכלה ולמאי צ"ל דלא העמידו טלטול שלא בידים במקום סכנה הא הוי היתר גמור. וביותר ק' לפ"מ דפירשו תוס' בל' אי הכי היינו דהמקשן ידע דדינר אסור משום דלמא נפיל ואתי לאתויי אלא דמקשה כמו דמטלטלים טלטול האבן שביד תינוק משום סכנה ה"נ נתיר טלטול הדינר בידו ומאי דומיא הא הטלטול האבן שביד התינוק הוי היתר גמור היכא דצריך לתינוק ביש לו געגועים וצע"ג:
+[אות קסג] **בתוי"ט ד"ה והאבן בידו. דאינו צריך כ"כ טלטול התינוק.** קשה לי דלפ"ז ביש לו געגועים דודאי צריך לטלטול התינוק הוי היתר גמור כמו בכלכלה ולמאי צ"ל דלא העמידו טלטול שלא בידים במקום סכנה הא הוי היתר גמור. וביותר ק' לפ"מ דפירשו תוס' בל' אי הכי היינו דהמקשן ידע דדינר אסור משום דלמא נפיל ואתי לאתויי אלא דמקשה כמו דמטלטלים טלטול האבן שביד תינוק משום סכנה ה"נ נתיר טלטול הדינר בידו ומאי דומיא הא הטלטול האבן שביד התינוק הוי היתר גמור היכא דצריך לתינוק ביש לו געגועים וצע"ג:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 21:1:2
@@ -56150,8 +56150,8 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/21:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/21:1:2)
 
 
-[אות קסד] **בתו"ח ד"ה הר"ב ד"ה אף מעלין. דיכול לאוכלו מן המדומע קודם.**ע"י שנותן עיניו בצד זה להעלותו ואוכל בצד אחר. ועיין בפ"ק דחולין (דף ז' ע"א) ובבכורות (דף נ"ט ע"א) דהקשו תוס' הא גם בדמאי רשאי לקרות שם ע"י שנותן עיניו בצד זה ואוכל בצד אחר כדמוכח (פ"ק דחולין ) א"כ אמאי קתני במתני' דפ"ב דשבת בספק חשיכה מעשרין את הדמאי גם בשבת לשתרי ותירצו דשאני מדומע דכבר היה מתוקן אבל תחלת טבל לא שרי ע"י דאפשר שנותן עיניו בצד זה וכו' וכזה כתב ג"כ הרמב"ן (פ"ק דביצה) בסוגיא דגלגל עיסה:
-**ובעיקר**קושית תוספות י"ל דהרי בסוגיין אמרינן דר"י עדיפא מדרשב"א והיינו דרשב"א מיקל רק על ידי שנותן עיניו ור"י מיקל טפי דכיון דיכול ליתן עיניו לא הוי מתקן בהעלאתו. א"כ י"ל דמתני' דפ"ב דשבת כרשב"א אתיא ואפשר דגם רבנן דר"י ס"ל דבמדומע מותר על ידי שנותן כו' אלא דס"ל דמ"מ הוי מתקן בהעלאתו ור"י הוא שחידש סברא זו דלא מקרי מתקן וכ"כ הרמב"ן (פ"ק דביצה) וז"ל שר"י אומר מעלין את המדומע וחביריו חולקים עליו שאעפ"כ אסור לקרוא שם עכ"ל ואם כן ממילא ליתא לקושי' תוס':
+[אות קסד] **בתו"ח ד"ה הר"ב ד"ה אף מעלין. דיכול לאוכלו מן המדומע קודם.** ע"י שנותן עיניו בצד זה להעלותו ואוכל בצד אחר. ועיין בפ"ק דחולין (דף ז' ע"א) ובבכורות (דף נ"ט ע"א) דהקשו תוס' הא גם בדמאי רשאי לקרות שם ע"י שנותן עיניו בצד זה ואוכל בצד אחר כדמוכח (פ"ק דחולין ) א"כ אמאי קתני במתני' דפ"ב דשבת בספק חשיכה מעשרין את הדמאי גם בשבת לשתרי ותירצו דשאני מדומע דכבר היה מתוקן אבל תחלת טבל לא שרי ע"י דאפשר שנותן עיניו בצד זה וכו' וכזה כתב ג"כ הרמב"ן (פ"ק דביצה) בסוגיא דגלגל עיסה:
+**ובעיקר** קושית תוספות י"ל דהרי בסוגיין אמרינן דר"י עדיפא מדרשב"א והיינו דרשב"א מיקל רק על ידי שנותן עיניו ור"י מיקל טפי דכיון דיכול ליתן עיניו לא הוי מתקן בהעלאתו. א"כ י"ל דמתני' דפ"ב דשבת כרשב"א אתיא ואפשר דגם רבנן דר"י ס"ל דבמדומע מותר על ידי שנותן כו' אלא דס"ל דמ"מ הוי מתקן בהעלאתו ור"י הוא שחידש סברא זו דלא מקרי מתקן וכ"כ הרמב"ן (פ"ק דביצה) וז"ל שר"י אומר מעלין את המדומע וחביריו חולקים עליו שאעפ"כ אסור לקרוא שם עכ"ל ואם כן ממילא ליתא לקושי' תוס':
 
 
 
@@ -56162,10 +56162,10 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/21:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/21:2:1)
 
 
-[אות קסה] **בר"ב ד"ה מטה כו'. לא יטול אותה.**בגמ' מאן תנא כו' בהתירא טרחינן באסורא לא טרחינן. דקתני מגביה ומטה על צידה כו' בחביות דהוי התירא ולא יטול האבן ממש דהוי איסור רש"י. ולא זכיתי להבין דאיך שייך היתר נטילת האבן הא א"א לטלטל מוקצה בשביל שתיית היין דהא חזינן במניח דהחבית נעשה בסיס ואסור לנער ולא שרינן טלטול חביות המוקצה בשביל שתיית היין (והא דהחבית הוי בסיס ול"א דהוי מוקצה לדבר איסור והיתר דהא היין היתר הוא עי' בס' ת"ש (סי' שי"ט) כיון דהאבן מונח על החבית גבוה מן היין מקרי בסיס לאבן לחוד) וא"כ מה לי טלטול אבן דלשתרי מטלטול חבית דאסורה. והאי דנוטל את הפסולת. צ"ל באמת דטלטול מוקצה ביו"ט לצורך אוכל נפש שרי כמ"ש התוס' ריש ביצה (דף ח' ע"א ד"ה אר"י ובדף כ"ה ע"ב ד"ה גריפת ובדף ל"א ע"ב ד"ה אר"ז) ע"ש אבל בשבת דאסור כדמוכח מניעור חבית במניח דאסור וכנ"ל א"כ איך אפשר לטלטל האבן וליכא היתר רק בניעור החבית דהוי לגבי האבן טלטול מן הצד לצורך דבר המותר וצלע"ג:
-**ואולם**לשיטת התוס' ניחא דפרכת הש"ס דנימא דבטל האבן לגביה כמו באוכלים מרובה על הפסולת ובזה ל"ק דמנ"ל הך סברא דבטל הא התם אף אם אין הפסולת בטל לגבי אוכלים מ"מ הא טלטול מוקצה לצורך א"נ מותר ביו"ט. בזה י"ל דזהו דוקא בא"א בעניין אחר אבל היכא דאפשר לברר האוכל אלא דנפיש בטרחא לא היה לנו להתיר טלטול מוקצה אע"כ דפקע שם מוקצה מיניה דבטל לגבי האוכל ושפיר פריך:
-**וביותר**י"ל דפריך בדרך הכרח דהא בסיפא בפסולת מרובה על האוכלים דנוטל האוכל ולשיטת התוספות הפירוש דנפיש בטרחא וזוטר בשיעורא קאי על האוכלים הרי דמחייבי' ליה לאפושי בטרחא ולא מתירין לו טלטול מוקצה דפסולת. וא"כ מ"ש ברישא דהאוכל מרובה בשעורי' ומ"ש בסיפא דהפסולת מרובה בשעורי'. הא מ"מ בזה ובזה נפיש טרחא לברור האוכל. ע"כ ברישא הטעם כיון דהאוכל מרובה בשיעורי' בטל הפסולת לגבי האוכלים:
-**ובזה**אפשר לפרש כוונת תוס' בהמשך דבריהם במ"ש והא דמוקי לה בפ"ק דביצה כו'. ודו"ק:
+[אות קסה] **בר"ב ד"ה מטה כו'. לא יטול אותה.** בגמ' מאן תנא כו' בהתירא טרחינן באסורא לא טרחינן. דקתני מגביה ומטה על צידה כו' בחביות דהוי התירא ולא יטול האבן ממש דהוי איסור רש"י. ולא זכיתי להבין דאיך שייך היתר נטילת האבן הא א"א לטלטל מוקצה בשביל שתיית היין דהא חזינן במניח דהחבית נעשה בסיס ואסור לנער ולא שרינן טלטול חביות המוקצה בשביל שתיית היין (והא דהחבית הוי בסיס ול"א דהוי מוקצה לדבר איסור והיתר דהא היין היתר הוא עי' בס' ת"ש (סי' שי"ט) כיון דהאבן מונח על החבית גבוה מן היין מקרי בסיס לאבן לחוד) וא"כ מה לי טלטול אבן דלשתרי מטלטול חבית דאסורה. והאי דנוטל את הפסולת. צ"ל באמת דטלטול מוקצה ביו"ט לצורך אוכל נפש שרי כמ"ש התוס' ריש ביצה (דף ח' ע"א ד"ה אר"י ובדף כ"ה ע"ב ד"ה גריפת ובדף ל"א ע"ב ד"ה אר"ז) ע"ש אבל בשבת דאסור כדמוכח מניעור חבית במניח דאסור וכנ"ל א"כ איך אפשר לטלטל האבן וליכא היתר רק בניעור החבית דהוי לגבי האבן טלטול מן הצד לצורך דבר המותר וצלע"ג:
+**ואולם** לשיטת התוס' ניחא דפרכת הש"ס דנימא דבטל האבן לגביה כמו באוכלים מרובה על הפסולת ובזה ל"ק דמנ"ל הך סברא דבטל הא התם אף אם אין הפסולת בטל לגבי אוכלים מ"מ הא טלטול מוקצה לצורך א"נ מותר ביו"ט. בזה י"ל דזהו דוקא בא"א בעניין אחר אבל היכא דאפשר לברר האוכל אלא דנפיש בטרחא לא היה לנו להתיר טלטול מוקצה אע"כ דפקע שם מוקצה מיניה דבטל לגבי האוכל ושפיר פריך:
+**וביותר** י"ל דפריך בדרך הכרח דהא בסיפא בפסולת מרובה על האוכלים דנוטל האוכל ולשיטת התוספות הפירוש דנפיש בטרחא וזוטר בשיעורא קאי על האוכלים הרי דמחייבי' ליה לאפושי בטרחא ולא מתירין לו טלטול מוקצה דפסולת. וא"כ מ"ש ברישא דהאוכל מרובה בשעורי' ומ"ש בסיפא דהפסולת מרובה בשעורי'. הא מ"מ בזה ובזה נפיש טרחא לברור האוכל. ע"כ ברישא הטעם כיון דהאוכל מרובה בשיעורי' בטל הפסולת לגבי האוכלים:
+**ובזה** אפשר לפרש כוונת תוס' בהמשך דבריהם במ"ש והא דמוקי לה בפ"ק דביצה כו'. ודו"ק:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 21:2:2
@@ -56173,8 +56173,8 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/21:2:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/21:2:2)
 
 
-[אות קסו] **תוי"ט ד"ה מטה. ובדין דכר.**בסוגיין איתא ב' מימרות משמיה דרב. הא'. על אבן ל"ש בשוכח. והב'. על מעות שעל הכר ל"ש אלא בשוכח. ובתוס' הקשו תרתי דרב למ"ל. ותירצו דחדא מכלל חברתה אתמר. ולענ"ד נראה לתרץ קושייתם דהנה במסכתין פ' כל הכלים [דף קכ"ה ע"ב] איתא תנן התם אבן שעל פי החבית מטה על צדה והיא נופלת. אמר רבה א"ר אמי אר"י ל"ש אלא בשוכח אבל במניח נעשה בסיס לדבר האסור. ורב יוסף א"ר אסי אר"י ל"ש אלא בשוכח אבל במניח נעשה כיסוי להחבית אמר רבה מותבי' אשמעתין האבן שבקירויה וכו'. וכ' רש"י שם במימרא דרבה ל"ש דמותר לטלטל החבית והאבן עליה דקתני ואם היתה בין החביות מגביהה ומטה על צידה בשכח האבן שעליה. אבל במניח נעשית החבית בסיס להאבן ואין מטלטלים את החבית. והיא תמוה דאמאי נקט רש"י ל"ש אלא בשוכח קאי אסיפא דמתני' דמגביהים להחבית ולא בפשוטו על הרישא דמטה על צידה דל"ש אלא בשוכח אבל במניח אסור להטות על צידה דהא באמת בבסיס אפי' ניעור אסור דהא בההיא דמעות שעל הכר דלא קתני במתני' רק דינא דניעור ועלה אמר רב דבמניח אסור ובפרט דהגמרא מביא רק הרישא. ונדחק רש"י לפרש דקאי אסיפא. וטעמא בעי. ורש"י בפ' נוטל [דף קמ"ב ע"ב] כ' בפשוטו דל"ש דמטה ע"צ וכו'. אח"כ ראיתי שהקשה כן המהרש"א. ומה שתירץ דכ' רש"י כן דלא ליהוי פלוגתא דר' אמי ור"א פלוגתא רחוקה בתלתא דרגי דלר' אמי אפילו ניעור אסור ולר' אסי אפילו האבן עצמו מותר לטלטלה. דחיק טובא. דבדינא דבסיס ל"פ דתרווייהו ס"ל דהיכא דהוי בסיס אפי' ניעור אסור אלא דפליגי אם האבן עצמו הותר בנעשה כלי או דלא נעשה כלי. וממילא החבית בסיס לדבר אסור וא"כ הפלוגתא רק בחד מלתא ביסוד זה אם האבן נעשה כלי או לא וליכא בזה פלוגתא רחוקה דגם רב אסי מודה היכא דלא נעשה האבן כלי אפילו ניעור אסור ובזה ממילא נדחה גם תירוצו השני של המהרש"א דלכך פירש בטלטול ולא בניעור דהוי דומיא דמייתי עלה ואזדי לטעמייהו. כיון דשורש הפלוגתא רק אם האבן נעשה כלי או לא. שייך שפיר ואזדי לטעמייהו. והנלע"ד דהנה לעיל (פרק ד' מ"ב) נוטל את הכיסוי והן נופלות. כ' רש"י והרע"ב דלא נעשית בסיס להן שאין עשוי אלא לכסות הקדירה. ונראה דכוונתם למ"ש הר"ן שם (דף כ"ה ע"א) בשם הרז"ה שאין הקדירה תשמיש להטמנה וכיסוי אלא אדרבה דהם תשמישים לקדירה. והוא במג"א (סי' רנ"ט סק"ט) [ובתוספות פרק כירה (דף מ"ג ע"ב) ד"ה דכ"ע כ' טעם אחר כיון דאין דעתו להניח שם כל השבת לא מקרי בסיס]. ולכאורה תמוה משמעתין דאמר רבה אבל במניח נעשה בסיס. נהי דס"ל לרבה דהאבן לא נעשה כלי ואסור משום מוקצה. מ"מ למה יהיה החבית בסיס הא החבית אינו משמש להאבן. אלא אדרבא האבן משמש לחבית לכסוי. והוי ממש כההיא דטמן וכיסה. וראיתי ברז"ה פ' כל הכלים ונראה תוכן דבריו הקדושים דבאמת מה דאמר רבה אבל במניח. היינו במניח שלא ע"ד כיסוי. וע"ד כיסוי הוי כשוכח ע"ש. והא דאמר רבה ומותבינן אשמעתין אף דמיירי במניח שלא ע"ד כיסוי. וצ"ל דמ"מ מדלא אמר עוד בבא אבל במניח לכיסוי הותר גם האבן. ומוכח דלא נעשה כלי ואין כאן אלא ב' דינים. דבמניח ע"ד כיסוי דינו כשוכח וע"ז אמר ומותבי' אשמעתי'. אמנם עדיין דחוק דאמאי אמר ל"ש אלא בשוכח ה"ל למנקט ל"ש אלא במניח ע"ד כיסוי. ולזה י"ל דרש"י ס"ל כמ"ש תוס' (דף קכ"ג ע"א) ד"ה האי פיגלא כו' דבמניח ע"מ ליטלה בשבת אף דלא הוי בסיס ומותר לנער מ"מ לא הוי כשוכח ממש ואסור בטלטול החבית ואבן עליו דלא היה לו להניחו באותו ענין דיצטרך לטלטלו עיי"ש היטב. ה"נ י"ל לשיטת רש"י הנ"ל דנהי דהיכא דההיתר אינו משמש להאיסור לא מקרי בסיס מ"מ רק בניעור מותר אבל לא בטלטול גמור ואינו בזה כשוכח. ולפ"ז מדוקדקים דברי רש"י (דבדף קכ"ה) במימרא דרבה אבל במניח נעשה בסיס דמיירי ע"כ אף במניח ע"ד כיסוי מדקאמר ומותבינן אשמעתין. וגם מדקאמר ל"ש אלא בשוכח ולא קאמר ל"ש אלא במניח ע"ד כיסוי וכנ"ל. לזה פירש"י דקאי אסיפא דקתני מגביהה ומטה ע"צ דאילו ארישא דמטה ע"צ גם במניח ע"ד כיסוי מותר כיון דהחביות אינו משמש להאבן. אבל (בדף קמ"ב) במימרא דרב דאפשר לפרש דמה דקאמר אבל במניח היינו שלא ע"ד כיסוי ומה דלא קאמר לא שנו אלא במניח ע"ד כיסוי י"ל דסבר דע"ד כיסוי נעשה האבן כלי כרב אסי מש"ה נקט רש"י בפשוטו דקאי ארישא ולפ"ז מיושב קושית תוס'. די"ל באמת דרב מיירי ג"כ במניח ע"ד כיסוי דס"ל כר' אמי וקאי באמת רק אסיפא לענין טלטול החבית כדצ"ל במימרא דרבה א"ר אמי וכיון דקאי אסיפא עדיין לא שמענו דבבסיס גמור אפי' הניעור אסור. לזה הוצרך לאידך מימרא דרבה במעות שעל הכר דלא קתני במתני' רק דין ניעור ועלה אמר דבמניח נעשה בסיס דאפי' ניעור לחוד אסור. ומימרא קמייתא דרב אצטריך דלא נימא דהאבן עצמו אשתרי דנעשה כלי ולאפוקי מרב אסי וק"ל:
-**ובאמת**מזה תמוהים לי דברי הר"ן דבפרק במה טומנים כ' כהרז"ה כיון דאין הקדירה משמש להכיסוי לא מקרי בסיס ובפרק נוטל (דף ס"ה ע"ב) כ' ל"ש דמטה ע"צ וכו' אלא בשוכח וכו' וא"ת והא קיי"ל בחריות של דקל וכו'. ובזה נשאר הקושיא דמ"מ אף דלא דמי לחריות ואין האבן נעשה כלי מ"מ הא החבית אינו משמש להאבן ולא יהיה בסיס ובזה ליכא למימר כמש"ל בשיטת רש"י דמ"מ אסור להגביה החבית. דהא כ' הר"ן ל"ש אלא דמטה ע"צ הרי דמפרש דקאי ארישא דבמניח אפילו מטה ע"צ אסור. וגם ל"ל כמו שתירץ הרז"ה את עצמו דאבל במניח היינו שלא ע"ד כיסוי דא"כ לא שייך עלה דברי הר"ן במ"ש להקשות מחריות של דקל דהא מיירי במניח של ע"ד כיסוי וצע"ג:
+[אות קסו] **תוי"ט ד"ה מטה. ובדין דכר.** בסוגיין איתא ב' מימרות משמיה דרב. הא'. על אבן ל"ש בשוכח. והב'. על מעות שעל הכר ל"ש אלא בשוכח. ובתוס' הקשו תרתי דרב למ"ל. ותירצו דחדא מכלל חברתה אתמר. ולענ"ד נראה לתרץ קושייתם דהנה במסכתין פ' כל הכלים [דף קכ"ה ע"ב] איתא תנן התם אבן שעל פי החבית מטה על צדה והיא נופלת. אמר רבה א"ר אמי אר"י ל"ש אלא בשוכח אבל במניח נעשה בסיס לדבר האסור. ורב יוסף א"ר אסי אר"י ל"ש אלא בשוכח אבל במניח נעשה כיסוי להחבית אמר רבה מותבי' אשמעתין האבן שבקירויה וכו'. וכ' רש"י שם במימרא דרבה ל"ש דמותר לטלטל החבית והאבן עליה דקתני ואם היתה בין החביות מגביהה ומטה על צידה בשכח האבן שעליה. אבל במניח נעשית החבית בסיס להאבן ואין מטלטלים את החבית. והיא תמוה דאמאי נקט רש"י ל"ש אלא בשוכח קאי אסיפא דמתני' דמגביהים להחבית ולא בפשוטו על הרישא דמטה על צידה דל"ש אלא בשוכח אבל במניח אסור להטות על צידה דהא באמת בבסיס אפי' ניעור אסור דהא בההיא דמעות שעל הכר דלא קתני במתני' רק דינא דניעור ועלה אמר רב דבמניח אסור ובפרט דהגמרא מביא רק הרישא. ונדחק רש"י לפרש דקאי אסיפא. וטעמא בעי. ורש"י בפ' נוטל [דף קמ"ב ע"ב] כ' בפשוטו דל"ש דמטה ע"צ וכו'. אח"כ ראיתי שהקשה כן המהרש"א. ומה שתירץ דכ' רש"י כן דלא ליהוי פלוגתא דר' אמי ור"א פלוגתא רחוקה בתלתא דרגי דלר' אמי אפילו ניעור אסור ולר' אסי אפילו האבן עצמו מותר לטלטלה. דחיק טובא. דבדינא דבסיס ל"פ דתרווייהו ס"ל דהיכא דהוי בסיס אפי' ניעור אסור אלא דפליגי אם האבן עצמו הותר בנעשה כלי או דלא נעשה כלי. וממילא החבית בסיס לדבר אסור וא"כ הפלוגתא רק בחד מלתא ביסוד זה אם האבן נעשה כלי או לא וליכא בזה פלוגתא רחוקה דגם רב אסי מודה היכא דלא נעשה האבן כלי אפילו ניעור אסור ובזה ממילא נדחה גם תירוצו השני של המהרש"א דלכך פירש בטלטול ולא בניעור דהוי דומיא דמייתי עלה ואזדי לטעמייהו. כיון דשורש הפלוגתא רק אם האבן נעשה כלי או לא. שייך שפיר ואזדי לטעמייהו. והנלע"ד דהנה לעיל (פרק ד' מ"ב) נוטל את הכיסוי והן נופלות. כ' רש"י והרע"ב דלא נעשית בסיס להן שאין עשוי אלא לכסות הקדירה. ונראה דכוונתם למ"ש הר"ן שם (דף כ"ה ע"א) בשם הרז"ה שאין הקדירה תשמיש להטמנה וכיסוי אלא אדרבה דהם תשמישים לקדירה. והוא במג"א (סי' רנ"ט סק"ט) [ובתוספות פרק כירה (דף מ"ג ע"ב) ד"ה דכ"ע כ' טעם אחר כיון דאין דעתו להניח שם כל השבת לא מקרי בסיס]. ולכאורה תמוה משמעתין דאמר רבה אבל במניח נעשה בסיס. נהי דס"ל לרבה דהאבן לא נעשה כלי ואסור משום מוקצה. מ"מ למה יהיה החבית בסיס הא החבית אינו משמש להאבן. אלא אדרבא האבן משמש לחבית לכסוי. והוי ממש כההיא דטמן וכיסה. וראיתי ברז"ה פ' כל הכלים ונראה תוכן דבריו הקדושים דבאמת מה דאמר רבה אבל במניח. היינו במניח שלא ע"ד כיסוי. וע"ד כיסוי הוי כשוכח ע"ש. והא דאמר רבה ומותבינן אשמעתין אף דמיירי במניח שלא ע"ד כיסוי. וצ"ל דמ"מ מדלא אמר עוד בבא אבל במניח לכיסוי הותר גם האבן. ומוכח דלא נעשה כלי ואין כאן אלא ב' דינים. דבמניח ע"ד כיסוי דינו כשוכח וע"ז אמר ומותבי' אשמעתי'. אמנם עדיין דחוק דאמאי אמר ל"ש אלא בשוכח ה"ל למנקט ל"ש אלא במניח ע"ד כיסוי. ולזה י"ל דרש"י ס"ל כמ"ש תוס' (דף קכ"ג ע"א) ד"ה האי פיגלא כו' דבמניח ע"מ ליטלה בשבת אף דלא הוי בסיס ומותר לנער מ"מ לא הוי כשוכח ממש ואסור בטלטול החבית ואבן עליו דלא היה לו להניחו באותו ענין דיצטרך לטלטלו עיי"ש היטב. ה"נ י"ל לשיטת רש"י הנ"ל דנהי דהיכא דההיתר אינו משמש להאיסור לא מקרי בסיס מ"מ רק בניעור מותר אבל לא בטלטול גמור ואינו בזה כשוכח. ולפ"ז מדוקדקים דברי רש"י (דבדף קכ"ה) במימרא דרבה אבל במניח נעשה בסיס דמיירי ע"כ אף במניח ע"ד כיסוי מדקאמר ומותבינן אשמעתין. וגם מדקאמר ל"ש אלא בשוכח ולא קאמר ל"ש אלא במניח ע"ד כיסוי וכנ"ל. לזה פירש"י דקאי אסיפא דקתני מגביהה ומטה ע"צ דאילו ארישא דמטה ע"צ גם במניח ע"ד כיסוי מותר כיון דהחביות אינו משמש להאבן. אבל (בדף קמ"ב) במימרא דרב דאפשר לפרש דמה דקאמר אבל במניח היינו שלא ע"ד כיסוי ומה דלא קאמר לא שנו אלא במניח ע"ד כיסוי י"ל דסבר דע"ד כיסוי נעשה האבן כלי כרב אסי מש"ה נקט רש"י בפשוטו דקאי ארישא ולפ"ז מיושב קושית תוס'. די"ל באמת דרב מיירי ג"כ במניח ע"ד כיסוי דס"ל כר' אמי וקאי באמת רק אסיפא לענין טלטול החבית כדצ"ל במימרא דרבה א"ר אמי וכיון דקאי אסיפא עדיין לא שמענו דבבסיס גמור אפי' הניעור אסור. לזה הוצרך לאידך מימרא דרבה במעות שעל הכר דלא קתני במתני' רק דין ניעור ועלה אמר דבמניח נעשה בסיס דאפי' ניעור לחוד אסור. ומימרא קמייתא דרב אצטריך דלא נימא דהאבן עצמו אשתרי דנעשה כלי ולאפוקי מרב אסי וק"ל:
+**ובאמת** מזה תמוהים לי דברי הר"ן דבפרק במה טומנים כ' כהרז"ה כיון דאין הקדירה משמש להכיסוי לא מקרי בסיס ובפרק נוטל (דף ס"ה ע"ב) כ' ל"ש דמטה ע"צ וכו' אלא בשוכח וכו' וא"ת והא קיי"ל בחריות של דקל וכו'. ובזה נשאר הקושיא דמ"מ אף דלא דמי לחריות ואין האבן נעשה כלי מ"מ הא החבית אינו משמש להאבן ולא יהיה בסיס ובזה ליכא למימר כמש"ל בשיטת רש"י דמ"מ אסור להגביה החבית. דהא כ' הר"ן ל"ש אלא דמטה ע"צ הרי דמפרש דקאי ארישא דבמניח אפילו מטה ע"צ אסור. וגם ל"ל כמו שתירץ הרז"ה את עצמו דאבל במניח היינו שלא ע"ד כיסוי דא"כ לא שייך עלה דברי הר"ן במ"ש להקשות מחריות של דקל דהא מיירי במניח של ע"ד כיסוי וצע"ג:
 
 
 
@@ -56185,7 +56185,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/21:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/21:3:1)
 
 
-[אות קסז] **במשנה עצמות וקליפין.**נלענ"ד דנקט תרווייהו דעצמות הוי רבותא לב"ה דאף דמכוסין מ"מ מותר לטלטלם. וקליפים רבותא לב"ש דאף דמגולין מ"מ אסור לטלטלם וכדאמרינן בשבת (דכ"ט ע"א) ואי אשמעינן גרעינין הו"א דמעיקרא מכסיין וכו' אבל קליפי אגוזין דמעיקרא מיגלו וכו'. ובזה מיושב לי היטב קושית תוספות דשם ד"ה והא דרב וכו' וא"ת ובאגוזים וכו' והיינו דלכאורה קשה היאך אמרינן שם והא דרב לאו בפירוש איתמר וכו' הא בלא"ה מוכח כן ממתני' דהכא דלר"י אפילו גרעינין הוי מוקצה ונולד מדס"ל לבית שמאי דאסור לטלטלם וכיון דמהא דאין מסיקין בשברי כלים ידעינן דס"ל כר"י ממילא ידעינן דגם בגרעי' אסור ומה צריכים לראיה מכללא דס"ל לרב הכי. אמנם נראה דלק"מ דס"ד לומר דדלמא באמת זהו גופיה טעמא דב"ה דמסלקים מעל הטבלא דס"ל דלא הוי מוקצה דמעיקרא עצמות והשתא עצמות ואדרבא היינו מרויחים בזה דלא תקשה דהא ב"ה אית להו מוקצה גבי ביצה שנולדה ביו"ט כדפרכינן בריש ביצה דבאמת ס"ל דמוקצה אסור אלא דהכא לא הוי מוקצה ולפ"ז מיושב קושית תוס' דכיון דס"ל לרב דבגרעין אסור דל"א מעיקרא גרעין ממילא ידעינן דאוסר אף בקליפי אגוזין דהא ע"כ ר"י ס"ל דקליפי אגוזים אף דמגולין הוי מוקצה מדחזינן דב"ש ס"ל דקליפות אסורים לטלטלם דבזה ליכא למימר דלמא זהו באמת טעמא דב"ה דהא ב"ה מתיר אפי' עצמות דמכוסין דהוי מוקצה ומוכח דב"ה ס"ל כר"ש ממילא נקטינן מדברי ב"ש דלר"י אפילו קליפים אסור וכיון דרב ס"ל כר"י גם קליפים אסורים. והוא נכון מאד בעזה"י:
+[אות קסז] **במשנה עצמות וקליפין.** נלענ"ד דנקט תרווייהו דעצמות הוי רבותא לב"ה דאף דמכוסין מ"מ מותר לטלטלם. וקליפים רבותא לב"ש דאף דמגולין מ"מ אסור לטלטלם וכדאמרינן בשבת (דכ"ט ע"א) ואי אשמעינן גרעינין הו"א דמעיקרא מכסיין וכו' אבל קליפי אגוזין דמעיקרא מיגלו וכו'. ובזה מיושב לי היטב קושית תוספות דשם ד"ה והא דרב וכו' וא"ת ובאגוזים וכו' והיינו דלכאורה קשה היאך אמרינן שם והא דרב לאו בפירוש איתמר וכו' הא בלא"ה מוכח כן ממתני' דהכא דלר"י אפילו גרעינין הוי מוקצה ונולד מדס"ל לבית שמאי דאסור לטלטלם וכיון דמהא דאין מסיקין בשברי כלים ידעינן דס"ל כר"י ממילא ידעינן דגם בגרעי' אסור ומה צריכים לראיה מכללא דס"ל לרב הכי. אמנם נראה דלק"מ דס"ד לומר דדלמא באמת זהו גופיה טעמא דב"ה דמסלקים מעל הטבלא דס"ל דלא הוי מוקצה דמעיקרא עצמות והשתא עצמות ואדרבא היינו מרויחים בזה דלא תקשה דהא ב"ה אית להו מוקצה גבי ביצה שנולדה ביו"ט כדפרכינן בריש ביצה דבאמת ס"ל דמוקצה אסור אלא דהכא לא הוי מוקצה ולפ"ז מיושב קושית תוס' דכיון דס"ל לרב דבגרעין אסור דל"א מעיקרא גרעין ממילא ידעינן דאוסר אף בקליפי אגוזין דהא ע"כ ר"י ס"ל דקליפי אגוזים אף דמגולין הוי מוקצה מדחזינן דב"ש ס"ל דקליפות אסורים לטלטלם דבזה ליכא למימר דלמא זהו באמת טעמא דב"ה דהא ב"ה מתיר אפי' עצמות דמכוסין דהוי מוקצה ומוכח דב"ה ס"ל כר"ש ממילא נקטינן מדברי ב"ש דלר"י אפילו קליפים אסור וכיון דרב ס"ל כר"י גם קליפים אסורים. והוא נכון מאד בעזה"י:
 
 
 
@@ -56199,7 +56199,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/22:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/22:1:1)
 
 
-[אות קסח] **במשנ' מצילין הימנה.**דחיישי' שמא יביא כלים דרך רה"ר. וכתבו תוס' (דף קי"ז ע"ב) ד"ה הא דתניא בשם ר"ת דוקא נשברה דבהול אבל נסדקה דעושה טיף טיף מותר להציל הרבה:
+[אות קסח] **במשנ' מצילין הימנה.** דחיישי' שמא יביא כלים דרך רה"ר. וכתבו תוס' (דף קי"ז ע"ב) ד"ה הא דתניא בשם ר"ת דוקא נשברה דבהול אבל נסדקה דעושה טיף טיף מותר להציל הרבה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 22:1:2
@@ -56207,7 +56207,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/22:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/22:1:2)
 
 
-[אות קסט] **במשנה ור' אליעזר מתיר.**צ"ל ור' אלעזר. ועיין במסכתין (דף י"ט ע"ב) וברש"י שם ד"ה ר"א:
+[אות קסט] **במשנה ור' אליעזר מתיר.** צ"ל ור' אלעזר. ועיין במסכתין (דף י"ט ע"ב) וברש"י שם ד"ה ר"א:
 
 
 
@@ -56218,8 +56218,8 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/22:2:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/22:2:1)
 
 
-[אות קע] **במשנה מדיחין אותו.**לפירוש הרשב"א דעירוי ככלי שני א"ש הכא דאין שורים בכלי אחד אבל מדיחים אותו מכלי אחד דרך עירוי אבל לר"ת דעירוי ככלי ראשון ע"כ מדיחים היינו מכלי שני וא"כ מאי איריא מדיחים דאפי' שורים נמי לשרי בכלי שני ואומר ר"י דאפילו בכ"ש אין שורין דהואיל דהמים חמין מחזי כמבשל ואע"ג דתנן (פ"ג מ"ה) אבל נותן הוא לתוך הקערה. היינו דוקא תבלין שהן עשויין למתק את הקדרה ולא מיחזי כמבשל א"נ ה"ה דשורים בכ"ש והא דנקט מדיחים לרבותא דסיפא דבמליח הישן קולייס האיספנין אפילו הדחה מכלי שני אסור. תוספות לעיל (דף ל"ט ע"א) ד"ה כל. וקשה לי דלפ"ז אמאי מותר במתני' (פ"ג מ"ה) ליתן לתוך הכוס והיינו אפילו צונן מועטין לתוך חמים מרובים הא מחזי כמבשל. ומצאתי בס' תוס' שבת (סי' שי"ח ס"ק מ"ו) שעמד בזה ותירץ דהתם בכוס שתייה אינו נראה אלא כמו שמצנן החמים ע"ש ולפ"ז י"ל במ"ש הרע"ב לעיל במתני' הנ"ל בשיטתו דנותן לתוכו או לתוך הכוס כדי להפשירן דכדי להפשירן קאי ג"כ אכוס כפשטא דמתני' משום דס"ל למתני' זו דכ"ש מבשל וסיפא דמתני' דנותן לתוך הקערה ס"ל דכ"ש אינו מבשל ודחוק. ולפי הנ"ל י"ל דבכוס אסור משום דכל כ"ש אסור מדרבנן דמחזי כמבשל משא"כ בתבלין דלמתק לא מחזי כ"כ כמבשל. ומה"ט י"ל ג"כ ליישב הא דס"ל לר"י דלכל קדרה הוא נותן חוץ מדבר שיש בו חומץ וציר ולא פליג ברישא דהמיחם שפנהו ועמ"ש שם על הגליון. ולפי הנ"ל ניחא דאף דבהעבירוהו מהאור ס"ל לר"י דלא מבשל מ"מ י"ל דלא עדיף מכ"ש לדידן דמ"מ מדרבנן אסור דמחזי כמבשל ורק בתבלין דלמתק אוקמי אדינא בזה ס"ל לר"י דשרי בהעבירוהו מעל האור:
-**ובעיקר**דברי תוס' הנ"ל שהמציאו חילוק דבתבלין דלמתק קיל. לענ"ד היה מקום לומר כיון דחזינן דר"י מתיר בתבלין בהעבירוהו מעל האור ועיין בתוס' שם דדוקא בתבלין פליג אבל בשאר דברים מודה דמבשל בכ"ר א"כ י"ל דת"ק דאוסר בתבלין ס"ל באמת דתבלין לא הוי בישול דאורייתא בכלי ראשון בהעבירוהו מהאור אלא מדרבנן אסור (וממילא צ"ל כן לרב ששת דאמר במסכתין (דף קל"ח ע"א) מי איכא מידי דחד תנא מחייב חטאת ולחד תנא שרי לכתחילה). א"כ י"ל דמש"ה מותר בכלי ב' כיון דאף בכלי ראשון הוי רק דרבנן. ובזה מיושב לשון רש"י והרע"ב לעיל שכתב האלפס והקדרה שהעבירן מרותחים בהש"מ לא יתן לתוכן משתחשך. ולכאורה תמוה אמאי דייקי משתחשך והא בה"ש ג"כ אסור ליתן תוכו ולפי הנ"ל ניחא דתבלין דלא הוי בישול דאורייתא מותר בה"ש למ"ד משום שבות ל"ג בה"ש:
+[אות קע] **במשנה מדיחין אותו.** לפירוש הרשב"א דעירוי ככלי שני א"ש הכא דאין שורים בכלי אחד אבל מדיחים אותו מכלי אחד דרך עירוי אבל לר"ת דעירוי ככלי ראשון ע"כ מדיחים היינו מכלי שני וא"כ מאי איריא מדיחים דאפי' שורים נמי לשרי בכלי שני ואומר ר"י דאפילו בכ"ש אין שורין דהואיל דהמים חמין מחזי כמבשל ואע"ג דתנן (פ"ג מ"ה) אבל נותן הוא לתוך הקערה. היינו דוקא תבלין שהן עשויין למתק את הקדרה ולא מיחזי כמבשל א"נ ה"ה דשורים בכ"ש והא דנקט מדיחים לרבותא דסיפא דבמליח הישן קולייס האיספנין אפילו הדחה מכלי שני אסור. תוספות לעיל (דף ל"ט ע"א) ד"ה כל. וקשה לי דלפ"ז אמאי מותר במתני' (פ"ג מ"ה) ליתן לתוך הכוס והיינו אפילו צונן מועטין לתוך חמים מרובים הא מחזי כמבשל. ומצאתי בס' תוס' שבת (סי' שי"ח ס"ק מ"ו) שעמד בזה ותירץ דהתם בכוס שתייה אינו נראה אלא כמו שמצנן החמים ע"ש ולפ"ז י"ל במ"ש הרע"ב לעיל במתני' הנ"ל בשיטתו דנותן לתוכו או לתוך הכוס כדי להפשירן דכדי להפשירן קאי ג"כ אכוס כפשטא דמתני' משום דס"ל למתני' זו דכ"ש מבשל וסיפא דמתני' דנותן לתוך הקערה ס"ל דכ"ש אינו מבשל ודחוק. ולפי הנ"ל י"ל דבכוס אסור משום דכל כ"ש אסור מדרבנן דמחזי כמבשל משא"כ בתבלין דלמתק לא מחזי כ"כ כמבשל. ומה"ט י"ל ג"כ ליישב הא דס"ל לר"י דלכל קדרה הוא נותן חוץ מדבר שיש בו חומץ וציר ולא פליג ברישא דהמיחם שפנהו ועמ"ש שם על הגליון. ולפי הנ"ל ניחא דאף דבהעבירוהו מהאור ס"ל לר"י דלא מבשל מ"מ י"ל דלא עדיף מכ"ש לדידן דמ"מ מדרבנן אסור דמחזי כמבשל ורק בתבלין דלמתק אוקמי אדינא בזה ס"ל לר"י דשרי בהעבירוהו מעל האור:
+**ובעיקר** דברי תוס' הנ"ל שהמציאו חילוק דבתבלין דלמתק קיל. לענ"ד היה מקום לומר כיון דחזינן דר"י מתיר בתבלין בהעבירוהו מעל האור ועיין בתוס' שם דדוקא בתבלין פליג אבל בשאר דברים מודה דמבשל בכ"ר א"כ י"ל דת"ק דאוסר בתבלין ס"ל באמת דתבלין לא הוי בישול דאורייתא בכלי ראשון בהעבירוהו מהאור אלא מדרבנן אסור (וממילא צ"ל כן לרב ששת דאמר במסכתין (דף קל"ח ע"א) מי איכא מידי דחד תנא מחייב חטאת ולחד תנא שרי לכתחילה). א"כ י"ל דמש"ה מותר בכלי ב' כיון דאף בכלי ראשון הוי רק דרבנן. ובזה מיושב לשון רש"י והרע"ב לעיל שכתב האלפס והקדרה שהעבירן מרותחים בהש"מ לא יתן לתוכן משתחשך. ולכאורה תמוה אמאי דייקי משתחשך והא בה"ש ג"כ אסור ליתן תוכו ולפי הנ"ל ניחא דתבלין דלא הוי בישול דאורייתא מותר בה"ש למ"ד משום שבות ל"ג בה"ש:
 
 
 
@@ -56233,7 +56233,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/23:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/23:1:1)
 
 
-[אות קעא] **ברע"ב ד"ה ובלבד וכו'. לזמן מרובה משמע וקי"ל.**אבל בשאלה יכול לתובעו כל עת שירצה ואע"ג דהכא בכדי יין דלא הדרא בעינא ולא שייך בזה ענין השאלה אלא לשון הלואה הכי קא"ל הריני מחזיר לך כל זמן שתרצה כמו שאל' אבל באומר הלויני ע"מ שאחזיר לך כל זמן שתרצה אסור. הרשב"א בחידושיו:
+[אות קעא] **ברע"ב ד"ה ובלבד וכו'. לזמן מרובה משמע וקי"ל.** אבל בשאלה יכול לתובעו כל עת שירצה ואע"ג דהכא בכדי יין דלא הדרא בעינא ולא שייך בזה ענין השאלה אלא לשון הלואה הכי קא"ל הריני מחזיר לך כל זמן שתרצה כמו שאל' אבל באומר הלויני ע"מ שאחזיר לך כל זמן שתרצה אסור. הרשב"א בחידושיו:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 23:1:2
@@ -56241,8 +56241,8 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/23:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/23:1:2)
 
 
-[אות קעב] **בתוי"ט ד"ה וכן האשה. ומש"ה נמי בגמ' כי דייק.**לענ"ד מלבד שהוא דחוק הא מ"מ הו"מ למפרך מרישא דמתני' דבב"מ אבל אומר הלויני עד שיבא בני וב"ה אוסר א"כ הוי מצי למפרך על רישא דמתני' דהכא גבי כדי יין מרישא דמתני' דבב"מ, וביותר דהא ע"כ פירכת הש"ס מכח הרישא דהא מהך בבא דלא תלוה כד ליכא קושיא דדלמא ב"ה מודה דביש לו שרי כמו לדידן בפירש סאה בסאה. אע"כ דסמיך ארישא דקתני וב"ה אוסר דלא מהני יש לו וא"כ יקשה כנ"ל:
-**ולזה**נלע"ד לפי מ"ש בחי' הרשב"א בשם הרמב"ן שהקשה בדברי ב"ה דלא תלוה הא בשעת הלואה לאו מידי עביד ולא הול"ל רק אשה שהלותה ככר והוקר נותנת לה דמים ותירץ דמתוך שהוא דבר מועט חוששים שאע"פ שהוקרו תתן לה הככר דאומרת שמא תוחזק בשכונתה לצרת עין. א"כ זהו רק בככר דהוא דבר מועט אבל בשאר מילי אסור רק סאה בסאה. אבל להלוות סתם סאה מותר דאם יתייקר תתן לו דמים וא"כ ממילא ברישא כדי יין ליכא קושיא דלא פירש כדי יין בכדי יין. מש"ה פריך רק אסיפא דאשה מחברתה ככרות. וכן למה שתירץ הרשב"א לנפשי' שם קושית הרמב"ן הנ"ל הוא דוקא בככר והוא נכון מאד בעזה"י:
+[אות קעב] **בתוי"ט ד"ה וכן האשה. ומש"ה נמי בגמ' כי דייק.** לענ"ד מלבד שהוא דחוק הא מ"מ הו"מ למפרך מרישא דמתני' דבב"מ אבל אומר הלויני עד שיבא בני וב"ה אוסר א"כ הוי מצי למפרך על רישא דמתני' דהכא גבי כדי יין מרישא דמתני' דבב"מ, וביותר דהא ע"כ פירכת הש"ס מכח הרישא דהא מהך בבא דלא תלוה כד ליכא קושיא דדלמא ב"ה מודה דביש לו שרי כמו לדידן בפירש סאה בסאה. אע"כ דסמיך ארישא דקתני וב"ה אוסר דלא מהני יש לו וא"כ יקשה כנ"ל:
+**ולזה** נלע"ד לפי מ"ש בחי' הרשב"א בשם הרמב"ן שהקשה בדברי ב"ה דלא תלוה הא בשעת הלואה לאו מידי עביד ולא הול"ל רק אשה שהלותה ככר והוקר נותנת לה דמים ותירץ דמתוך שהוא דבר מועט חוששים שאע"פ שהוקרו תתן לה הככר דאומרת שמא תוחזק בשכונתה לצרת עין. א"כ זהו רק בככר דהוא דבר מועט אבל בשאר מילי אסור רק סאה בסאה. אבל להלוות סתם סאה מותר דאם יתייקר תתן לו דמים וא"כ ממילא ברישא כדי יין ליכא קושיא דלא פירש כדי יין בכדי יין. מש"ה פריך רק אסיפא דאשה מחברתה ככרות. וכן למה שתירץ הרשב"א לנפשי' שם קושית הרמב"ן הנ"ל הוא דוקא בככר והוא נכון מאד בעזה"י:
 
 
 
@@ -56253,7 +56253,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/23:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/23:3:1)
 
 
-[אות קעג] **במשנה ולהביא פירות.**היינו מן המחובר אבל מחוץ לתחום או דרך רה"ר שרי להחשיך כיון דאפשר לעשותו בשבת אם היה מחיצות. הכי מסקי' בסוגיא. וצ"ע על הר"ב שסתם בזה:
+[אות קעג] **במשנה ולהביא פירות.** היינו מן המחובר אבל מחוץ לתחום או דרך רה"ר שרי להחשיך כיון דאפשר לעשותו בשבת אם היה מחיצות. הכי מסקי' בסוגיא. וצ"ע על הר"ב שסתם בזה:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 23:3:2
@@ -56261,7 +56261,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/23:3:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/23:3:2)
 
 
-[אות קעד] **שם ברע"ב ד"ה ולא יאמר כו'. אבל אומר לו הנרא' שתעמוד עמי לערב.**בתוס' כתבו דה"ה דשרי לומר לעובד כוכבים כן. ובהג"א (פ"א דע"ז) כתב לאסור. ונראה לי כדעת הג"א דהא ר"א אקשי לר"פ הא אמירה לעובד כוכבים שבות. והיינו כבר תני לה במתני' דלעיל דא"א לו כבה. רש"י. וכיון שכן קשה לי למה אוקי ר"א בחבר ישראל ולדיוקא. והרי זהו דחוק מאד דגוף הדין דלא יאמר לחבירו ישראל אין לו מציאות בדין דהא אף אם היה רשאי לומר הא מ"מ חבירו ישראל אינו יכול לשכור ונקטו רק משום הדיוק והו"ל לר"א יותר לומר כדר"פ בחבירו עובד כוכבים דיש לו שייכות לעצם הדין. אלא דמשנה שא"צ היא דכבר תני לה וע"ז י"ל שפיר דתני לה משום דיוקא דאומר לו הנראה כו' אע"כ כדעת הג"א דלעובד כוכבים באמת אסור:
+[אות קעד] **שם ברע"ב ד"ה ולא יאמר כו'. אבל אומר לו הנרא' שתעמוד עמי לערב.** בתוס' כתבו דה"ה דשרי לומר לעובד כוכבים כן. ובהג"א (פ"א דע"ז) כתב לאסור. ונראה לי כדעת הג"א דהא ר"א אקשי לר"פ הא אמירה לעובד כוכבים שבות. והיינו כבר תני לה במתני' דלעיל דא"א לו כבה. רש"י. וכיון שכן קשה לי למה אוקי ר"א בחבר ישראל ולדיוקא. והרי זהו דחוק מאד דגוף הדין דלא יאמר לחבירו ישראל אין לו מציאות בדין דהא אף אם היה רשאי לומר הא מ"מ חבירו ישראל אינו יכול לשכור ונקטו רק משום הדיוק והו"ל לר"א יותר לומר כדר"פ בחבירו עובד כוכבים דיש לו שייכות לעצם הדין. אלא דמשנה שא"צ היא דכבר תני לה וע"ז י"ל שפיר דתני לה משום דיוקא דאומר לו הנראה כו' אע"כ כדעת הג"א דלעובד כוכבים באמת אסור:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 23:3:3
@@ -56269,7 +56269,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/23:3:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/23:3:3)
 
 
-[אות קעה] **שם בתוי"ט ד"ה ולא יאמר וכו'. ומ"ש חבירו כדאיתא בגמ'**בסוגיא מקשה מ"ש הוא ומ"ש חבירו אר"פ חבר עובד כוכבים מתקיף לה ר"א אמירה לעובד כוכבים שבות. וכבר סתמה ר' למתני' נכרי שבא לכבות א"א לו כבה. רש"י. וקשה לי הא מהך מתני' דעובד כוכבים שבא לכבות שמעינן רק דאמירה לעובד כוכבים אסור במלאכה דאורייתא ואשמעה לן מתני' דהכא דאף במלאכה דרבנן דהא שכירות עצמו מדרבנן והוי שבות דשבות דמ"מ אסור. וי"ל דמשמע ליה דמתני' דלעיל ככו"ע אתי ואף ר' שמעון דס' דאינו חייב בכבוי משום דהוי משאצ"ל מודה בה הרי אף דכבוי עצמה הוי שבות מ"מ אסור לומר לעובד כוכבים. אבל אין לתרץ דהכי קא קשיא ליה דלתני מתני' דהכא ולמה ליה למתני מתני' דלעיל דהא שם החידוש דאף במקום פסידא אסור גם דדוקא לומר כבה אסור אבל א"צ למחות לומר אל תכבה אך בתוס' (דף קכ"א ע"א) ד"ה ש"מ וכו' צ"ל דמוקי מתני' כר"י. הרי דהיה ס"ד לאוקמי מתני' כר"י דוקא. ותו קשה לי למ"ש הר"ן בפ' חביות דשבות דשבות מותר במקום פסידא. והא דא"א לכבות אף לר"ש דמשאצ"ל פטור היינו דמ"מ כיון דכבוי הוי מלאכה אם עושים לגופו לא חילקו בין עושה לגופו או לא עיי"ש א"כ הרי לקושטא דמלתא אמירה לכבות חמור מאמירה לעשות שבות דעלמא. א"כ ממתני' דכבוי לא שמעינן דיהא אסור האמירה לעובד כוכבים לשכור פועלים וצ"ע. גם קשה לי אמאי נקט רש"י דכבר סתם ר' במתני' דעובד כוכבים שבא לכבות ולא נקט מתני' שלפני זה בפרק קמא דאין נותנים עורות לעבדן כו' ובכולן ב"ה מתירים עם השמש. הרי דבשבת לכ"ע אסור. ולפמ"ש היה ניחא דמשם ליכא קושיא די"ל משום דהוא מלאכה דאורייתא. וצ"ע:
+[אות קעה] **שם בתוי"ט ד"ה ולא יאמר וכו'. ומ"ש חבירו כדאיתא בגמ'** בסוגיא מקשה מ"ש הוא ומ"ש חבירו אר"פ חבר עובד כוכבים מתקיף לה ר"א אמירה לעובד כוכבים שבות. וכבר סתמה ר' למתני' נכרי שבא לכבות א"א לו כבה. רש"י. וקשה לי הא מהך מתני' דעובד כוכבים שבא לכבות שמעינן רק דאמירה לעובד כוכבים אסור במלאכה דאורייתא ואשמעה לן מתני' דהכא דאף במלאכה דרבנן דהא שכירות עצמו מדרבנן והוי שבות דשבות דמ"מ אסור. וי"ל דמשמע ליה דמתני' דלעיל ככו"ע אתי ואף ר' שמעון דס' דאינו חייב בכבוי משום דהוי משאצ"ל מודה בה הרי אף דכבוי עצמה הוי שבות מ"מ אסור לומר לעובד כוכבים. אבל אין לתרץ דהכי קא קשיא ליה דלתני מתני' דהכא ולמה ליה למתני מתני' דלעיל דהא שם החידוש דאף במקום פסידא אסור גם דדוקא לומר כבה אסור אבל א"צ למחות לומר אל תכבה אך בתוס' (דף קכ"א ע"א) ד"ה ש"מ וכו' צ"ל דמוקי מתני' כר"י. הרי דהיה ס"ד לאוקמי מתני' כר"י דוקא. ותו קשה לי למ"ש הר"ן בפ' חביות דשבות דשבות מותר במקום פסידא. והא דא"א לכבות אף לר"ש דמשאצ"ל פטור היינו דמ"מ כיון דכבוי הוי מלאכה אם עושים לגופו לא חילקו בין עושה לגופו או לא עיי"ש א"כ הרי לקושטא דמלתא אמירה לכבות חמור מאמירה לעשות שבות דעלמא. א"כ ממתני' דכבוי לא שמעינן דיהא אסור האמירה לעובד כוכבים לשכור פועלים וצ"ע. גם קשה לי אמאי נקט רש"י דכבר סתם ר' במתני' דעובד כוכבים שבא לכבות ולא נקט מתני' שלפני זה בפרק קמא דאין נותנים עורות לעבדן כו' ובכולן ב"ה מתירים עם השמש. הרי דבשבת לכ"ע אסור. ולפמ"ש היה ניחא דמשם ליכא קושיא די"ל משום דהוא מלאכה דאורייתא. וצ"ע:
 
 
 
@@ -56280,7 +56280,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/23:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/23:4:1)
 
 
-[אות קעו] **ארון ותכריכין.**היינו ג"כ למיגזא ליה גלימא דבכה"ג דוקא למת שרי אבל לאחר אסור דאלו להביא מחוץ לתחום או דרך רה"ר גם לאחר שרי כמש"ל. גמרא:
+[אות קעו] **ארון ותכריכין.** היינו ג"כ למיגזא ליה גלימא דבכה"ג דוקא למת שרי אבל לאחר אסור דאלו להביא מחוץ לתחום או דרך רה"ר גם לאחר שרי כמש"ל. גמרא:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 23:4:2
@@ -56288,7 +56288,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/23:4:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/23:4:2)
 
 
-[אות קעז] **בתוי"ט ד"ה עשו לו ארון. ולרש"י טעמא.**למאי דמסיק רש"י דעיקר הגירסא ת"כ דשמואל ומספק לא בעי' כדי שיעשו ל"צ לאוקמי בעומד באסרטיא וע"כ הך אוקימתא קאי לרב וכמ"ש המהרש"א אף דמהרש"א כ' רק דלתוס' דבחלילין אסור רק כ"ש ומוכח דשמואל דמיקל מספק היינו אף לענין כ"ש א"כ ע"כ פירכת הש"ס גבי קבר דלבעי כ"ש היינו דרב אבל באמת דברי מהרש"א תמוהים דאף לרש"י דלא יספוד בהן לעולם מ"מ א"א לומר דלשמואל מקילים בספק רק לענין איסור עולם אבל מ"מ צריך כד"ש דאיך אמרי' בסוגיא ת"כ דרב ומייתי ממרחץ והא לענין כ"ש גם שמואל מודה דמחמרי' מספק וכן להגיה ת"כ דשמואל דהיינו מדר"י דאם יש רשות דמ"מ הוי ספק. הרי דמספק לא בעינן כ"ש. וכ"כ רש"י להדיא דלשמואל סופדין בהן למ"ש מיד. וברור. ואולם קשה לי כיון דגם לרש"י פירכת הש"ס רק לרב א"כ אמאי פריך דלצטריך כד"ש ולא פריך דליתסר לעולם כמו בחלילים דאסור מספק לעולם וצ"ע:
+[אות קעז] **בתוי"ט ד"ה עשו לו ארון. ולרש"י טעמא.** למאי דמסיק רש"י דעיקר הגירסא ת"כ דשמואל ומספק לא בעי' כדי שיעשו ל"צ לאוקמי בעומד באסרטיא וע"כ הך אוקימתא קאי לרב וכמ"ש המהרש"א אף דמהרש"א כ' רק דלתוס' דבחלילין אסור רק כ"ש ומוכח דשמואל דמיקל מספק היינו אף לענין כ"ש א"כ ע"כ פירכת הש"ס גבי קבר דלבעי כ"ש היינו דרב אבל באמת דברי מהרש"א תמוהים דאף לרש"י דלא יספוד בהן לעולם מ"מ א"א לומר דלשמואל מקילים בספק רק לענין איסור עולם אבל מ"מ צריך כד"ש דאיך אמרי' בסוגיא ת"כ דרב ומייתי ממרחץ והא לענין כ"ש גם שמואל מודה דמחמרי' מספק וכן להגיה ת"כ דשמואל דהיינו מדר"י דאם יש רשות דמ"מ הוי ספק. הרי דמספק לא בעינן כ"ש. וכ"כ רש"י להדיא דלשמואל סופדין בהן למ"ש מיד. וברור. ואולם קשה לי כיון דגם לרש"י פירכת הש"ס רק לרב א"כ אמאי פריך דלצטריך כד"ש ולא פריך דליתסר לעולם כמו בחלילים דאסור מספק לעולם וצ"ע:
 
 
 
@@ -56299,7 +56299,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/23:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/23:5:1)
 
 
-[אות קעח] **על החול.**ומה דמשמע לעיל במתני' (רפ"ד) דחול מחמם תירץ הר"ן שם דטבע חול להוסיף איכות על איכותו אם קר מקרר ואם חם מחמם ועי' בתוי"ט (ריש פ"ב דב"ב) ד"ה ואת הסלעים:
+[אות קעח] **על החול.** ומה דמשמע לעיל במתני' (רפ"ד) דחול מחמם תירץ הר"ן שם דטבע חול להוסיף איכות על איכותו אם קר מקרר ואם חם מחמם ועי' בתוי"ט (ריש פ"ב דב"ב) ד"ה ואת הסלעים:
 
 
 
@@ -56313,7 +56313,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/24:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/24:1:1)
 
 
-[אות קעט] **במשנה והשקים נופלים.**ואם הם דברים שישברו בנפילתם מניח כרים וכסתות תחתיהם. ודוקא במשאות קטנות דאפשר לנער הכרים (דלא הוי בסיס כיון דאין דעתו להניח שם כל השבת כמ"ש תוס' (רפ"ק דביצה) בתירוצם הא'. והובא בתוס' חדשים לעיל (פכ"א מ"ג) לאידך תירוצם דשם דלא ברירא להו כן וע"כ דס"ל דאפי' במניח בשבת כההיא דעצמות וקליפים ואין דעתו להניח כל השבת ג"כ הוי מוקצה וכן מוכח דעת תוס' בשבת (דף מ"ד ע"ב) ד"ה יש עליה מעות. ולפ"ז קשה ההיא דהכא איך יכול לנער הכרים הא הוי בסיס וא"כ גם משאות קטנות יהיה ביטול כלי מהיכנו וצ"ע. ובגליון המג"א כתבתי די"ל דכשירצו להשתמש בכרים יגיד עליה גם דבר המותר חשוב וכיון דבה"ש לא הי' בסיס וגם עתה אחר הנחת ההיתר עליה לא הוי בסיס אף דשעה א' היה בסיס לדבר אסור מ"מ הוי בכלל אין מוקצה לחצי שבת) אבל משאות גדולות דא"א לנער לא דהוי ביטול כלי מהיכנו (עיין לעיל פ"ג מ"ו) ודוקא דאיכא פסידא בשבירתם. אבל בלא"ה אף משאות קטנות אסור. גמרא:
+[אות קעט] **במשנה והשקים נופלים.** ואם הם דברים שישברו בנפילתם מניח כרים וכסתות תחתיהם. ודוקא במשאות קטנות דאפשר לנער הכרים (דלא הוי בסיס כיון דאין דעתו להניח שם כל השבת כמ"ש תוס' (רפ"ק דביצה) בתירוצם הא'. והובא בתוס' חדשים לעיל (פכ"א מ"ג) לאידך תירוצם דשם דלא ברירא להו כן וע"כ דס"ל דאפי' במניח בשבת כההיא דעצמות וקליפים ואין דעתו להניח כל השבת ג"כ הוי מוקצה וכן מוכח דעת תוס' בשבת (דף מ"ד ע"ב) ד"ה יש עליה מעות. ולפ"ז קשה ההיא דהכא איך יכול לנער הכרים הא הוי בסיס וא"כ גם משאות קטנות יהיה ביטול כלי מהיכנו וצ"ע. ובגליון המג"א כתבתי די"ל דכשירצו להשתמש בכרים יגיד עליה גם דבר המותר חשוב וכיון דבה"ש לא הי' בסיס וגם עתה אחר הנחת ההיתר עליה לא הוי בסיס אף דשעה א' היה בסיס לדבר אסור מ"מ הוי בכלל אין מוקצה לחצי שבת) אבל משאות גדולות דא"א לנער לא דהוי ביטול כלי מהיכנו (עיין לעיל פ"ג מ"ו) ודוקא דאיכא פסידא בשבירתם. אבל בלא"ה אף משאות קטנות אסור. גמרא:
 
 
 
@@ -56324,7 +56324,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/24:4:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/24:4:1)
 
 
-[אות קפ] **ברע"ב ד"ה מחתכין. אלא לאדם. וכ"כ רש"י במתני'.**ולפ"ז צ"ל דאף דהדלועים עדיין עומדים להצניעם עד אחר שבת ולבשלם לאדם מ"מ מותר לר"ש להאכילו לכלבים. ונ"ל לא מיבעי' לשיטת תוס' פרק מפנין (דף קכ"ח ע"א) ד"ה דג תפל דס"ל שם דלר"ש מותר לטלטל בשבת בשר תפל כיון דראוי לכלבים. וכן נ"ל לדייק בדעת רש"י ומלשונו פרק כירה (דף מ"ה ע"ב) ד"ה דאית בה ביצת אפרוח. דהכא שרי. אלא אפילו לדעת הרשב"א בחידושיו פרק מפנין ופרק נוטל. וכ"ה דעת הרז"ה (פרק נוטל) דגם לר"ש בשר חי אסור לטלטל כיון דעדיין עומדת לאדם לא שדי להו לכלבים ובההיא דמפנין אינו מותר אלא בבשר סרוח דעומדת לכלבים כמו נבלה. מ"מ י"ל דמודו דבשר חי מותר להאכילו לכלבים לר"ש דדוקא לטלטול בעלמא אסור דאמרינן מסתמא לא יתנהו לכלבים ולא חזי היום לכלום. אבל אם באמת רוצה ליתנהו לכלבים מותר דעתה שמזמינו לכלבים עומד לכלבים. אלא דבה"ש עדיין לא היה עומד לכלבים ודמי לנבלה שנתנבלה בשבת. באופן די"ל דפי' הרע"ב עולה יפה אף לשיטת הרז"ה והרשב"א הנ"ל. ובתוי"ט כתב וכתבו התוס' (בחולין דף י"ד) דקמ"ל דמשוי אוכלא וכו'. ולענ"ד דברי רש"י והרע"ב לא מפרשי' כן אלא דגם דלועים שייכים בפלוגתא דר"י ור"ש דלר"י אסור לחתכם לפני הכלבים כיון דבה"ש לא היה עומד לכלבים והוי כמו נתנבלה בשבת והקושיא באמת על תוס' דנדחקו ולא נחתי להכי וצ"ע:
+[אות קפ] **ברע"ב ד"ה מחתכין. אלא לאדם. וכ"כ רש"י במתני'.** ולפ"ז צ"ל דאף דהדלועים עדיין עומדים להצניעם עד אחר שבת ולבשלם לאדם מ"מ מותר לר"ש להאכילו לכלבים. ונ"ל לא מיבעי' לשיטת תוס' פרק מפנין (דף קכ"ח ע"א) ד"ה דג תפל דס"ל שם דלר"ש מותר לטלטל בשבת בשר תפל כיון דראוי לכלבים. וכן נ"ל לדייק בדעת רש"י ומלשונו פרק כירה (דף מ"ה ע"ב) ד"ה דאית בה ביצת אפרוח. דהכא שרי. אלא אפילו לדעת הרשב"א בחידושיו פרק מפנין ופרק נוטל. וכ"ה דעת הרז"ה (פרק נוטל) דגם לר"ש בשר חי אסור לטלטל כיון דעדיין עומדת לאדם לא שדי להו לכלבים ובההיא דמפנין אינו מותר אלא בבשר סרוח דעומדת לכלבים כמו נבלה. מ"מ י"ל דמודו דבשר חי מותר להאכילו לכלבים לר"ש דדוקא לטלטול בעלמא אסור דאמרינן מסתמא לא יתנהו לכלבים ולא חזי היום לכלום. אבל אם באמת רוצה ליתנהו לכלבים מותר דעתה שמזמינו לכלבים עומד לכלבים. אלא דבה"ש עדיין לא היה עומד לכלבים ודמי לנבלה שנתנבלה בשבת. באופן די"ל דפי' הרע"ב עולה יפה אף לשיטת הרז"ה והרשב"א הנ"ל. ובתוי"ט כתב וכתבו התוס' (בחולין דף י"ד) דקמ"ל דמשוי אוכלא וכו'. ולענ"ד דברי רש"י והרע"ב לא מפרשי' כן אלא דגם דלועים שייכים בפלוגתא דר"י ור"ש דלר"י אסור לחתכם לפני הכלבים כיון דבה"ש לא היה עומד לכלבים והוי כמו נתנבלה בשבת והקושיא באמת על תוס' דנדחקו ולא נחתי להכי וצ"ע:
 
 
 
@@ -56335,7 +56335,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/24:5:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/24:5:1)
 
 
-[אות קפא] **במשנה לצורך השבת.**בנדרים (דף ע"ז ע"א) כתב הר"ן כיון דצריך חכם או ג' הדיוטות מחזי כדינא. א"נ שאין שעה עוברת לשאלה. תמוה לי הא ע"כ מוכח טעם הב' דאילו לטעם הא' ממילא בהפרת בעל דלא מחזי כדינא אף אלו לא היה שעה עוברת יכול להפר בשבת ומה דקתני במתני' דנדרים נדרה עם חשיכה מיפר עד שלא תחשך שאם חשכה ולא הפר אינו יכול להפר. זהו לאו דרך נתינת טעם הוא אלא דהוא מלתא באפי נפשה כיון דיכול להפר בשבת צריך להקדים עצמו להפר מיד עם חשיכה דאם חשכה אינו יכול להפר (וכדמוכחי' לומר לפי צד האיבעי' דבעל מפר ג"כ רק נדרים שלצורך שבת דודאי לאו נתינת טעם היא דהא לצורך שבת אף חכם דאין שעה עוברת מותר) א"כ יקשה מה פרכי' בנדרים (דף ע"ט ע"א) אמאי להוי כשותק ע"מ למיקט. דהא אף אם נידון כן ויהיה בידו להפר למחר מ"מ יכול להפר בשבת וממילא שתיקתו לא הוי כמו ע"מ למיקט. אע"כ דס"ל להש"ס דלפי האמת דפשטי' ממתני' דנדרה עם חשיכה דבזמן מועט כזה דלאו צורך שבת היא מ"מ מיפר ומוכח דמיפר אף שלא לצורך שבת בזה צריכים לטעם דשעה עוברת ושפיר פרכינן דאמאי מקרי שעה עוברת הא יהיה כשותק ע"מ למיקט. וכן בסוגיא דנדרים (דף ע"ז) מסקי' דלהך תנא דס"ל הפרת נדרים מעל"ע אינו יכול להפר בשבת הרי דבאין שעה עוברת גם בעל דלא מחזי כדינא אינו יכול להפר ומוכח כטעם שני דהר"ן הנ"ל וצ"ע:
+[אות קפא] **במשנה לצורך השבת.** בנדרים (דף ע"ז ע"א) כתב הר"ן כיון דצריך חכם או ג' הדיוטות מחזי כדינא. א"נ שאין שעה עוברת לשאלה. תמוה לי הא ע"כ מוכח טעם הב' דאילו לטעם הא' ממילא בהפרת בעל דלא מחזי כדינא אף אלו לא היה שעה עוברת יכול להפר בשבת ומה דקתני במתני' דנדרים נדרה עם חשיכה מיפר עד שלא תחשך שאם חשכה ולא הפר אינו יכול להפר. זהו לאו דרך נתינת טעם הוא אלא דהוא מלתא באפי נפשה כיון דיכול להפר בשבת צריך להקדים עצמו להפר מיד עם חשיכה דאם חשכה אינו יכול להפר (וכדמוכחי' לומר לפי צד האיבעי' דבעל מפר ג"כ רק נדרים שלצורך שבת דודאי לאו נתינת טעם היא דהא לצורך שבת אף חכם דאין שעה עוברת מותר) א"כ יקשה מה פרכי' בנדרים (דף ע"ט ע"א) אמאי להוי כשותק ע"מ למיקט. דהא אף אם נידון כן ויהיה בידו להפר למחר מ"מ יכול להפר בשבת וממילא שתיקתו לא הוי כמו ע"מ למיקט. אע"כ דס"ל להש"ס דלפי האמת דפשטי' ממתני' דנדרה עם חשיכה דבזמן מועט כזה דלאו צורך שבת היא מ"מ מיפר ומוכח דמיפר אף שלא לצורך שבת בזה צריכים לטעם דשעה עוברת ושפיר פרכינן דאמאי מקרי שעה עוברת הא יהיה כשותק ע"מ למיקט. וכן בסוגיא דנדרים (דף ע"ז) מסקי' דלהך תנא דס"ל הפרת נדרים מעל"ע אינו יכול להפר בשבת הרי דבאין שעה עוברת גם בעל דלא מחזי כדינא אינו יכול להפר ומוכח כטעם שני דהר"ן הנ"ל וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 24:5:2
@@ -56343,7 +56343,7 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/24:5:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/24:5:2)
 
 
-[אות קפב] **ברע"ב ד"ה שהן לצורך. דאלו בעל או אב.**הכי מסקינן בנדרים (דף ע"ז) דמוכח ממתני' דמיפר אף שלא לצורך שבת. ואם כן מתני' דהכא דקתני שהן לצורך השבת קאי רק על ונשאלין לחכם. מזה קשה לי בסוגיא בשבת (דמ"ו ע"ב) מתיב רמב"ח מפירים נדרים בשבת. ואמאי נימא מי יימר דמיזדקק לה בעל. ומאי קושיא דלמא באמת לא תותר לאכול בשבת וההפרה מועיל על אחר שבת דהא מיפר אף של"צ שבת. ודוחק לומר דפריך מברייתא דמייתי בנדרים שם דתני ר"ז דבר"פ אין מפירין נדרים אלא לצורך שבת ומקצר הלשון. וגם מהרש"ל מגיה דצ"ל מפירין נדרים בשבת ונשאלים דמשמע ליה דפרכת הש"ס ממתני' דהכא וצ"ע:
+[אות קפב] **ברע"ב ד"ה שהן לצורך. דאלו בעל או אב.** הכי מסקינן בנדרים (דף ע"ז) דמוכח ממתני' דמיפר אף שלא לצורך שבת. ואם כן מתני' דהכא דקתני שהן לצורך השבת קאי רק על ונשאלין לחכם. מזה קשה לי בסוגיא בשבת (דמ"ו ע"ב) מתיב רמב"ח מפירים נדרים בשבת. ואמאי נימא מי יימר דמיזדקק לה בעל. ומאי קושיא דלמא באמת לא תותר לאכול בשבת וההפרה מועיל על אחר שבת דהא מיפר אף של"צ שבת. ודוחק לומר דפריך מברייתא דמייתי בנדרים שם דתני ר"ז דבר"פ אין מפירין נדרים אלא לצורך שבת ומקצר הלשון. וגם מהרש"ל מגיה דצ"ל מפירין נדרים בשבת ונשאלים דמשמע ליה דפרכת הש"ס ממתני' דהכא וצ"ע:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 24:5:3
@@ -56351,5 +56351,5 @@ Version (He): Vilna, 1908-1909 (Segments: 186, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/24:5:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Shabbat/r/24:5:3)
 
 
-[אות קפג] **בתי"ט ד"ה שפקקו כו'. עד לטפיח.**וע' (פ"ו מ"ב דאהלו') ובתי"ט שם:
+[אות קפג] **בתי"ט ד"ה שפקקו כו'. עד לטפיח.** וע' (פ"ו מ"ב דאהלו') ובתי"ט שם:
 

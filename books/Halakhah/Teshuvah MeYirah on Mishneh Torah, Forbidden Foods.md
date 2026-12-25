@@ -27,8 +27,8 @@ Version (He): Friedberg Edition (Segments: 12, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/3:7:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/3:7:1)
 
 
-**יראה**
-**לי שהאוכל ביצי דגים טמאים הנמצאים במעיהם וכו'.**
+**יראה** 
+ **לי שהאוכל ביצי דגים טמאים הנמצאים במעיהם וכו'.**
 
 
 
@@ -39,8 +39,8 @@ Version (He): Friedberg Edition (Segments: 12, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/3:16:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/3:16:1)
 
 
-**יראה**
-**לי שאם לקח חמאה מן העכו"ם ובשלה עד שהלכו להם צחצוחי חלב הרי זו מותרת שאם תאמר נתערבו ונתבשלו כולן בטלו במיעוטם.** עיי"ש בנושאי כליו ועי' ש"ך סי' (צ"ט) [צ"ב] בשם הכ"מ והר"י בן חביב ועוד י"ל.
+**יראה** 
+ **לי שאם לקח חמאה מן העכו"ם ובשלה עד שהלכו להם צחצוחי חלב הרי זו מותרת שאם תאמר נתערבו ונתבשלו כולן בטלו במיעוטם.** עיי"ש בנושאי כליו ועי' ש"ך סי' (צ"ט) [צ"ב] בשם הכ"מ והר"י בן חביב ועוד י"ל.
 
 
 
@@ -68,8 +68,8 @@ Version (He): Friedberg Edition (Segments: 12, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/10:15:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/10:15:1)
 
 
-**יראה**
-**לי שאין דין נטע רבעי נוהג בחו"ל וכו' וק"ו הדברים ומה סוריא שחייבת במעשרות וכו'.** עי' ר"ן פ"ק דר"ה וספ"ק דקדושין ובתוס' ותלמיד הר' יונה ריש פ"ו דברכות ובכ"מ.
+**יראה** 
+ **לי שאין דין נטע רבעי נוהג בחו"ל וכו' וק"ו הדברים ומה סוריא שחייבת במעשרות וכו'.** עי' ר"ן פ"ק דר"ה וספ"ק דקדושין ובתוס' ותלמיד הר' יונה ריש פ"ו דברכות ובכ"מ.
 
 
 
@@ -94,8 +94,8 @@ Version (He): Friedberg Edition (Segments: 12, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/11:19:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/11:19:1)
 
 
-**ויראה**
-**לי שאין הדבר אלא כשנכנסו לקיום וכו'.** עיי"ש בכ"מ ובב"י.
+**ויראה** 
+ **לי שאין הדבר אלא כשנכנסו לקיום וכו'.** עיי"ש בכ"מ ובב"י.
 
 
 
@@ -134,8 +134,8 @@ Version (He): Friedberg Edition (Segments: 12, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/14:6:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/14:6:1)
 
 
-**יראה**
-**לי שכל החייב בתרומה ומעשרות מצטרף לכזית בטבל וכו'.** והראב"ד ז"ל השיג שצריך טעמן שוה ועיי"ש בנו"כ.
+**יראה** 
+ **לי שכל החייב בתרומה ומעשרות מצטרף לכזית בטבל וכו'.** והראב"ד ז"ל השיג שצריך טעמן שוה ועיי"ש בנו"כ.
 
 
 
@@ -149,8 +149,8 @@ Version (He): Friedberg Edition (Segments: 12, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/15:12:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/15:12:1)
 
 
-**יראה**
-**לי שאפילו דבר שיש לו מתירין אם נתערב בשאינו מינו בטל ברוב וכו'.** ידוע הלכה זו, עי' בראב"ד ובכ"מ.
+**יראה** 
+ **לי שאפילו דבר שיש לו מתירין אם נתערב בשאינו מינו בטל ברוב וכו'.** ידוע הלכה זו, עי' בראב"ד ובכ"מ.
 
 
 
@@ -161,8 +161,8 @@ Version (He): Friedberg Edition (Segments: 12, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/15:25:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/15:25:1)
 
 
-**ויראה**
-**לי שכיון שהוא קנס אין אוסרין תערובות זו אלא על זה העובר וכו'.** עיי"ש בכ"מ.
+**ויראה** 
+ **לי שכיון שהוא קנס אין אוסרין תערובות זו אלא על זה העובר וכו'.** עיי"ש בכ"מ.
 
 
 
@@ -176,6 +176,6 @@ Version (He): Friedberg Edition (Segments: 12, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/16:9:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/16:9:1)
 
 
-**יראה**
-**לי שכל דבר שהוא חשוב אצל בני מקום מן המקומות כגון אגוזי פרך וכו'.**
+**יראה** 
+ **לי שכל דבר שהוא חשוב אצל בני מקום מן המקומות כגון אגוזי פרך וכו'.**
 

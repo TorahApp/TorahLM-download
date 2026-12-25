@@ -35,7 +35,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/2](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/2)
 
 
-מטרתו של**התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
+מטרתו של **התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 3
@@ -595,7 +595,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/72](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/72)
 
 
-**+ 4693**(חלק עליון) צורף אל: 4690
+**+ 4693** (חלק עליון) צורף אל: 4690
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 73
@@ -619,7 +619,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/75](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/75)
 
 
-**7885**			**[קטע עסיס]**
+**7885			[קטע עסיס]**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 76
@@ -739,7 +739,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/90](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/90)
 
 
-**+ 4984**(פינה חיצונית עליונה)
+**+ 4984** (פינה חיצונית עליונה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 91
@@ -747,7 +747,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/91](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/91)
 
 
-**+ 5698**(פינה פנימית עליונה)
+**+ 5698** (פינה פנימית עליונה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 92
@@ -1003,7 +1003,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/123](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/123)
 
 
-**7335	229.2**		**[קטע וידר]**
+**7335	229.2		[קטע וידר]**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 124
@@ -2643,7 +2643,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/328](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/328)
 
 
-אומה ותולדותיה א המרכז בנציבין בתקופת המשנה (אהרן אופנהיימר)
+אומה ותולדותיה א > המרכז בנציבין בתקופת המשנה (אהרן אופנהיימר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 329
@@ -2651,7 +2651,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/329](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/329)
 
 
-אסופות יא לדרכי שילובן של האגדות בירושלמי (לייב מוסקוביץ)
+אסופות יא > לדרכי שילובן של האגדות בירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 330
@@ -2659,7 +2659,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/330](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/330)
 
 
-ארץ ישראל: מחקרים בידיעת הארץ ועתיקותיה ד על מכתבים עברים וארמים קדומים ועל "חלה" (אברהם מ' הברמן)
+ארץ ישראל: מחקרים בידיעת הארץ ועתיקותיה ד > על מכתבים עברים וארמים קדומים ועל "חלה" (אברהם מ' הברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 331
@@ -2667,7 +2667,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/331](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/331)
 
 
-בין יוספוס לחז"ל א בית חוניו (טל אילן)
+בין יוספוס לחז"ל א > בית חוניו (טל אילן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 332
@@ -2675,7 +2675,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/332](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/332)
 
 
-בית מקרא כה בימי שיבת ציון (בן ציון לוריא)
+בית מקרא כה > בימי שיבת ציון (בן ציון לוריא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 333
@@ -2683,7 +2683,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/333](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/333)
 
 
-בר אילן ט ()
+בר אילן ט > ()
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 334
@@ -2691,7 +2691,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/334](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/334)
 
 
-בר אילן ל-לא מסביב ל"סידרא" (משה עסיס)
+בר אילן ל-לא > מסביב ל"סידרא" (משה עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 335
@@ -2699,7 +2699,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/335](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/335)
 
 
-גנזי הירושלמי הערות ללשון קטעי הגניזה של התלמוד הירושלמי (שלמה נאה)
+גנזי הירושלמי > הערות ללשון קטעי הגניזה של התלמוד הירושלמי (שלמה נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 336
@@ -2707,7 +2707,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/336](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/336)
 
 
-דברי הקונגרס העולמי החמישי למדעי היהדות ד משמעותם ההיסטורית של הדיאלוגים בין חכמים לגדולי רומי (משה ד' הר)
+דברי הקונגרס העולמי החמישי למדעי היהדות ד > משמעותם ההיסטורית של הדיאלוגים בין חכמים לגדולי רומי (משה ד' הר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 337
@@ -2715,7 +2715,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/337](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/337)
 
 
-דברי הקונגרס העולמי למדעי היהדות ט, ב-1 ההנהגה היהודית בדרום בשלהי תקופת התלמוד (בן-ציון רוזנפלד)
+דברי הקונגרס העולמי למדעי היהדות ט, ב-1 > ההנהגה היהודית בדרום בשלהי תקופת התלמוד (בן-ציון רוזנפלד)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 338
@@ -2723,7 +2723,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/338](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/338)
 
 
-דברי הקונגרס העולמי למדעי היהדות י, ג-1 מהותו של "מופנה": התפתחויות מתקופת התנאים עד סוף התקופה התלמודית (מיכאל צ'רניק)
+דברי הקונגרס העולמי למדעי היהדות י, ג-1 > מהותו של "מופנה": התפתחויות מתקופת התנאים עד סוף התקופה התלמודית (מיכאל צ'רניק)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 339
@@ -2731,7 +2731,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/339](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/339)
 
 
-דברי הקונגרס העולמי למדעי היהדות יא, ב-1 משחקי ילדים בעת העתיקה (מאיר בר-אילן)
+דברי הקונגרס העולמי למדעי היהדות יא, ב-1 > משחקי ילדים בעת העתיקה (מאיר בר-אילן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 340
@@ -2739,7 +2739,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/340](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/340)
 
 
-דברי הקונגרס העולמי למדעי היהדות" יא, ג היחס בין התלמוד הירושלמי לבין ויקרא רבה: בחינה מחודשת (לייב מוסקוביץ)
+דברי הקונגרס העולמי למדעי היהדות" יא, ג > היחס בין התלמוד הירושלמי לבין ויקרא רבה: בחינה מחודשת (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 341
@@ -2747,7 +2747,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/341](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/341)
 
 
-דברי הקונגרס העולמי למדעי היהדות" יב, ב יהודים עובדי עבודה זרה בארץ ישראל בתקופת המשנה והתלמוד (עמנואל פרידהיים)
+דברי הקונגרס העולמי למדעי היהדות" יב, ב > יהודים עובדי עבודה זרה בארץ ישראל בתקופת המשנה והתלמוד (עמנואל פרידהיים)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 342
@@ -2755,7 +2755,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/342](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/342)
 
 
-דברי חכמים וחידותם: פרשנות התנ"ך בספרות חז"ל וימי הביניים טף של עיר הנידחת: מקרא, מדרש, רמב”ם (דוד הנשקה)
+דברי חכמים וחידותם: פרשנות התנ"ך בספרות חז"ל וימי הביניים > טף של עיר הנידחת: מקרא, מדרש, רמב”ם (דוד הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 343
@@ -2763,7 +2763,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/343](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/343)
 
 
-דרכי דניאל: מחקרים במדעי היהדות לכבוד הרב פרופסור דניאל שפרבר מעשה באחיזת עיניים (שמא י' פרידמן)
+דרכי דניאל: מחקרים במדעי היהדות לכבוד הרב פרופסור דניאל שפרבר > מעשה באחיזת עיניים (שמא י' פרידמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 344
@@ -2771,7 +2771,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/344](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/344)
 
 
-היגיון ליונה על "פתח" ועל הפתיחה: עיון חדש (פינחס מנדל)
+היגיון ליונה > על "פתח" ועל הפתיחה: עיון חדש (פינחס מנדל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 345
@@ -2779,7 +2779,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/345](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/345)
 
 
-והנה רבקה יוצאת: עיונים במדעי היהדות לכבוד רבקה דגן יום הכיפורים והתשובה: על משמעותו המתפתחת של יום הכיפורים (חיים בורגנסקי)
+והנה רבקה יוצאת: עיונים במדעי היהדות לכבוד רבקה דגן > יום הכיפורים והתשובה: על משמעותו המתפתחת של יום הכיפורים (חיים בורגנסקי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 346
@@ -2787,7 +2787,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/346](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/346)
 
 
-והנה רבקה יוצאת: עיונים במדעי היהדות לכבוד רבקה דגן מסירות נפש ופיקוח נפש בתלמוד הירושלמי (לייב מוסקוביץ)
+והנה רבקה יוצאת: עיונים במדעי היהדות לכבוד רבקה דגן > מסירות נפש ופיקוח נפש בתלמוד הירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 347
@@ -2795,7 +2795,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/347](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/347)
 
 
-זיכרונות האקדמיה ללשון העברית כרך לא-לד סורסי לאילייא - ארמית מארץ ישראל תצווח (יוסף יהלום)
+זיכרונות האקדמיה ללשון העברית כרך לא-לד > סורסי לאילייא - ארמית מארץ ישראל תצווח (יוסף יהלום)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 348
@@ -2803,7 +2803,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/348](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/348)
 
 
-זמנים: רבעון להיסטוריה 109 מאימתי חשובה השכלה גבוהה לעם ישראל? (אהרן אופנהיימר)
+זמנים: רבעון להיסטוריה 109 > מאימתי חשובה השכלה גבוהה לעם ישראל? (אהרן אופנהיימר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 349
@@ -2811,7 +2811,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/349](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/349)
 
 
-טבריה - מייסודה עד הכיבוש המוסלמי מוסדות ההנהגה וטבריה (אהרן אופנהיימר)
+טבריה - מייסודה עד הכיבוש המוסלמי > מוסדות ההנהגה וטבריה (אהרן אופנהיימר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 350
@@ -2819,7 +2819,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/350](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/350)
 
 
-טללי אורות יג "אחרי רבים להטות": מקרא או מדרש? דוגמה לתהליך התהוות פרשנות הלכתית (דניאל רביב)
+טללי אורות יג > "אחרי רבים להטות": מקרא או מדרש? דוגמה לתהליך התהוות פרשנות הלכתית (דניאל רביב)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 351
@@ -2827,7 +2827,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/351](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/351)
 
 
-יובל שי: מאמרים לכבוד שמואל י' עגנון בהגיעו לשיבה לשונות סופרים (אליעזר ש' רוזנטל)
+יובל שי: מאמרים לכבוד שמואל י' עגנון בהגיעו לשיבה > לשונות סופרים (אליעזר ש' רוזנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 352
@@ -2835,7 +2835,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/352](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/352)
 
 
-לשוננו מב מונחי פריחה והנצה במקורות (יהודה פליקס)
+לשוננו מב > מונחי פריחה והנצה במקורות (יהודה פליקס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 353
@@ -2843,7 +2843,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/353](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/353)
 
 
-לשוננו נז הערות למילון של הארמית היהודית של ארץ-ישראל (מרדכי ע' פרידמן)
+לשוננו נז > הערות למילון של הארמית היהודית של ארץ-ישראל (מרדכי ע' פרידמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 354
@@ -2851,7 +2851,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/354](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/354)
 
 
-לשוננו נח לשון "התעמר" בפרשנות התנאים (דוד הנשקה)
+לשוננו נח > לשון "התעמר" בפרשנות התנאים (דוד הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 355
@@ -2859,7 +2859,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/355](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/355)
 
 
-לשוננו עד שלוש הערות לנוסח הירושלמי ולפירושו (שלמה נאה)
+לשוננו עד > שלוש הערות לנוסח הירושלמי ולפירושו (שלמה נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 356
@@ -2867,7 +2867,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/356](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/356)
 
 
-לשוננו עו פרקו נאה (דב ספטימוס)
+לשוננו עו > פרקו נאה (דב ספטימוס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 357
@@ -2875,7 +2875,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/357](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/357)
 
 
-לשוננו פ "אליסיס דטיבריא" (משה עסיס)
+לשוננו פ > "אליסיס דטיבריא" (משה עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 358
@@ -2883,7 +2883,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/358](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/358)
 
 
-מאמר שהוצג בכנס ״מדרשי אגדה בארץ ישראל ותפוצתם״, יד יצחק בן צבי, ירושלים, 1-5 ביוני 2011 תשובותיו של מנשה - התבחנות רבנית בארץ ישראל של שלהי העת העתיקה (רון ניולד)
+מאמר שהוצג בכנס ״מדרשי אגדה בארץ ישראל ותפוצתם״, יד יצחק בן צבי, ירושלים, 1-5 ביוני 2011 > תשובותיו של מנשה - התבחנות רבנית בארץ ישראל של שלהי העת העתיקה (רון ניולד)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 359
@@ -2891,7 +2891,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/359](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/359)
 
 
-מגדים ז הבא במחתרת - לייחסו של המדרש לפשט (דוד הנשקה)
+מגדים ז > הבא במחתרת - לייחסו של המדרש לפשט (דוד הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 360
@@ -2899,7 +2899,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/360](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/360)
 
 
-מחקרי גבעה תשע"ח "ואחות לוטן תמנע" - תיקון נוסח לא ידוע במקרא? (ירון זילברשטיין)
+מחקרי גבעה תשע"ח > "ואחות לוטן תמנע" - תיקון נוסח לא ידוע במקרא? (ירון זילברשטיין)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 361
@@ -2907,7 +2907,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/361](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/361)
 
 
-מחקרי ירושלים בספרות עברית כו הסיפור המקראי המורחב על אביגיל המונעת מדוד לבוא בדמים (גלעד ששון)
+מחקרי ירושלים בספרות עברית כו > הסיפור המקראי המורחב על אביגיל המונעת מדוד לבוא בדמים (גלעד ששון)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 362
@@ -2915,7 +2915,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/362](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/362)
 
 
-מחקרי משפט כו "כי המשפט לאלהים הוא" - על הזיקה בין האל להליך השיפוטי במקרא ובמסורת ההלכתית (חיים שפירא)
+מחקרי משפט כו > "כי המשפט לאלהים הוא" - על הזיקה בין האל להליך השיפוטי במקרא ובמסורת ההלכתית (חיים שפירא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 363
@@ -2923,7 +2923,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/363](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/363)
 
 
-מחקרי עיר דוד וירושלים הקדומה 3 המדרון המזרחי של עיר דוד בימי הבית השני ותחומי החומה השנייה (אשר גרוסברג)
+מחקרי עיר דוד וירושלים הקדומה 3 > המדרון המזרחי של עיר דוד בימי הבית השני ותחומי החומה השנייה (אשר גרוסברג)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 364
@@ -2931,7 +2931,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/364](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/364)
 
 
-מחקרי תלמוד ג, א אגדת יהונתן בן גרשם בן משה (משה בר)
+מחקרי תלמוד ג, א > אגדת יהונתן בן גרשם בן משה (משה בר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 365
@@ -2939,7 +2939,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/365](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/365)
 
 
-מחקרים בתלמוד ובמדרש - ספר זיכרון לתרצה ליפשיץ** "**והחי יתן אל לבו": על מנהגי הספד ותנחומים בבבל ובארץ ישראל בתקופת התלמוד (פינחס מנדל)
+מחקרים בתלמוד ובמדרש - ספר זיכרון לתרצה ליפשיץ **> "**והחי יתן אל לבו": על מנהגי הספד ותנחומים בבבל ובארץ ישראל בתקופת התלמוד (פינחס מנדל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 366
@@ -2947,7 +2947,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/366](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/366)
 
 
-מעשה סיפור - מחקרים בסיפורת היהודית ב על מעשים שנרמזו בתלמוד ונתפרשו ברש"י ובמקורות אחרים (ירמיהו מלחי)
+מעשה סיפור - מחקרים בסיפורת היהודית ב > על מעשים שנרמזו בתלמוד ונתפרשו ברש"י ובמקורות אחרים (ירמיהו מלחי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 367
@@ -2955,7 +2955,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/367](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/367)
 
 
-משאת אהרן: מחקרים בלשון מוגשים לאהרן דותן גיניי גינייה, גנתה גננה, גנונית גנונייה (מרדכי ע' פרידמן)
+משאת אהרן: מחקרים בלשון מוגשים לאהרן דותן > גיניי גינייה, גנתה גננה, גנונית גנונייה (מרדכי ע' פרידמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 368
@@ -2963,7 +2963,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/368](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/368)
 
 
-נטועים טז למשמעות הביטויים "דחית בקנה" ו"להוציאך חלק אי אפשר" שבספרות חז"ל (עמרם טרופר)
+נטועים טז > למשמעות הביטויים "דחית בקנה" ו"להוציאך חלק אי אפשר" שבספרות חז"ל (עמרם טרופר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 369
@@ -2971,7 +2971,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/369](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/369)
 
 
-סידרא ב ממון לזה ונפשות לזה (דוד הנשקה)
+סידרא ב > ממון לזה ונפשות לזה (דוד הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 370
@@ -2979,7 +2979,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/370](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/370)
 
 
-סידרא טז פרשת המלך כיצד? לדרכי עריכת המשנה (דוד הנשקה)
+סידרא טז > פרשת המלך כיצד? לדרכי עריכת המשנה (דוד הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 371
@@ -2987,7 +2987,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/371](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/371)
 
 
-סידרא יז מסוגיות עריכתה של המכילתא דר' שמעון בן יוחאי (אברהם ח' בורגנסקי)
+סידרא יז > מסוגיות עריכתה של המכילתא דר' שמעון בן יוחאי (אברהם ח' בורגנסקי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 372
@@ -2995,7 +2995,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/372](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/372)
 
 
-סידרא כ "לא הרגו נהרגין, הרגו אין נהרגין"': משפח או משפט? (שמא י' פרידמן)
+סידרא כ > "לא הרגו נהרגין, הרגו אין נהרגין"': משפח או משפט? (שמא י' פרידמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 373
@@ -3003,7 +3003,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/373](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/373)
 
 
-סידרא כג פסולי עדות (מרדכי סבתו)
+סידרא כג > פסולי עדות (מרדכי סבתו)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 374
@@ -3011,7 +3011,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/374](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/374)
 
 
-סיני ספר יובל הפסח שעשה חזקיהו המלך לשיטת הירושלמי (שאול ליברמן)
+סיני ספר יובל > הפסח שעשה חזקיהו המלך לשיטת הירושלמי (שאול ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 375
@@ -3019,7 +3019,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/375](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/375)
 
 
-סיני סא על סנדל המסומר (דניאל שפרבר)
+סיני סא > על סנדל המסומר (דניאל שפרבר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 376
@@ -3027,7 +3027,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/376](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/376)
 
 
-סיני צט לפירושה של סוגיא אחת בירושלמי סנהדרין (משה עסיס)
+סיני צט > לפירושה של סוגיא אחת בירושלמי סנהדרין (משה עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 377
@@ -3035,7 +3035,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/377](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/377)
 
 
-ספר היובל לרב מרדכי ברויאר בית דין של בוררים (מרדכי סבתו)
+ספר היובל לרב מרדכי ברויאר > בית דין של בוררים (מרדכי סבתו)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 378
@@ -3043,7 +3043,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/378](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/378)
 
 
-ספר היובל לשמואל קרויס שרידים מדבי רבי ישמעאל לספר ויקרא (יעקב נ' אפשטיין)
+ספר היובל לשמואל קרויס > שרידים מדבי רבי ישמעאל לספר ויקרא (יעקב נ' אפשטיין)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 379
@@ -3051,7 +3051,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/379](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/379)
 
 
-ספר חנוך ילון קצת הערות לתחילת רות רבה (שאול ליברמן)
+ספר חנוך ילון > קצת הערות לתחילת רות רבה (שאול ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 380
@@ -3059,7 +3059,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/380](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/380)
 
 
-ספר יצחק אריה זליגמן על דרך טיפולם של חז"ל בחילופי נוסח במקרא (דוד רוזנטל)
+ספר יצחק אריה זליגמן > על דרך טיפולם של חז"ל בחילופי נוסח במקרא (דוד רוזנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 381
@@ -3067,7 +3067,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/381](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/381)
 
 
-ספר ירושלים - תקופת המקרא ירושלים בימי שלטון פרס: מתאר העיר והרקע ההיסטורי (חנן אשל)
+ספר ירושלים - תקופת המקרא > ירושלים בימי שלטון פרס: מתאר העיר והרקע ההיסטורי (חנן אשל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 382
@@ -3075,7 +3075,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/382](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/382)
 
 
-עיונים בהיסטוריוגרפיה מקורות ארץ ישראליים היסטוריוגרפיים קדומים במסורת התלמוד הבבלי (שמואל ספראי)
+עיונים בהיסטוריוגרפיה > מקורות ארץ ישראליים היסטוריוגרפיים קדומים במסורת התלמוד הבבלי (שמואל ספראי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 383
@@ -3083,7 +3083,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/383](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/383)
 
 
-עלי משפט יב לשאלת סופיות הדיון במשפט העברי (דניאל קינן)
+עלי משפט יב > לשאלת סופיות הדיון במשפט העברי (דניאל קינן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 384
@@ -3091,7 +3091,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/384](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/384)
 
 
-ציון נד משיכת עורלה ותקנת הפריעה (ניסן רובין)
+ציון נד > משיכת עורלה ותקנת הפריעה (ניסן רובין)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 385
@@ -3099,7 +3099,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/385](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/385)
 
 
-קדושת החיים וחירוף הנפש: קובץ מאמרים לזכרו של אמיר יקותיאל "מה הוה ליה מימר? וחי בהם" (דניאל שוורץ)
+קדושת החיים וחירוף הנפש: קובץ מאמרים לזכרו של אמיר יקותיאל > "מה הוה ליה מימר? וחי בהם" (דניאל שוורץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 386
@@ -3107,7 +3107,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/386](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/386)
 
 
-קדושת החיים וחירוף הנפש: קובץ מאמרים לזכרו של אמיר יקותיאל קדושת החיים וחירוף הנפש בעקבות מרד בר-כוכבא (אהרן אופנהיימר)
+קדושת החיים וחירוף הנפש: קובץ מאמרים לזכרו של אמיר יקותיאל > קדושת החיים וחירוף הנפש בעקבות מרד בר-כוכבא (אהרן אופנהיימר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 387
@@ -3115,7 +3115,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/387](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/387)
 
 
-קהל ישראל: השלטון העצמי היהודי לדורותיו א מעמד הנשיא במאות השלישית והרביעית (ישראל ל' לוין)
+קהל ישראל: השלטון העצמי היהודי לדורותיו א > מעמד הנשיא במאות השלישית והרביעית (ישראל ל' לוין)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 388
@@ -3123,7 +3123,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/388](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/388)
 
 
-קהל ישראל: השלטון העצמי היהודי לדורותיו א קשרי ארץ ישראל והתפוצות בתקופה הרומית והביזנטית (שמואל ספראי)
+קהל ישראל: השלטון העצמי היהודי לדורותיו א > קשרי ארץ ישראל והתפוצות בתקופה הרומית והביזנטית (שמואל ספראי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 389
@@ -3131,7 +3131,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/389](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/389)
 
 
-קתדרה 39 כפר איכו - חוקוק, המבצר הלא-נודע של יוסף בן-מתתיהו (עמנואל דמתי)
+קתדרה 39 > כפר איכו - חוקוק, המבצר הלא-נודע של יוסף בן-מתתיהו (עמנואל דמתי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 390
@@ -3139,7 +3139,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/390](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/390)
 
 
-קתדרה 155 על היוונית בארץ ישראל בתקופת התלמוד (הווארד ג'ייקובסון)
+קתדרה 155 > על היוונית בארץ ישראל בתקופת התלמוד (הווארד ג'ייקובסון)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 391
@@ -3147,7 +3147,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/391](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/391)
 
 
-קתרסיס 3 הכחשה (שאול ליברמן)
+קתרסיס 3 > הכחשה (שאול ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 392
@@ -3155,7 +3155,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/392](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/392)
 
 
-רצף ותמורה: יהודים ויהדות בארץ ישראל הביזנטית-נוצרית למקומה של הכהונה בחברה היהודית של שלהי העת העתיקה (עודד עיר-שי)
+רצף ותמורה: יהודים ויהדות בארץ ישראל הביזנטית-נוצרית > למקומה של הכהונה בחברה היהודית של שלהי העת העתיקה (עודד עיר-שי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 393
@@ -3163,7 +3163,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/393](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/393)
 
 
-שנתון המשפט העברי ו-ז מיתה לזה ותשלומין לזה (ברכיהו ליפשיץ)
+שנתון המשפט העברי ו-ז > מיתה לזה ותשלומין לזה (ברכיהו ליפשיץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 394
@@ -3171,7 +3171,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/394](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/394)
 
 
-שנתון המשפט העברי כ הדיינים היהודים בארץ ישראל משנת 70 עד 500 (צבי פ' חיות)
+שנתון המשפט העברי כ > הדיינים היהודים בארץ ישראל משנת 70 עד 500 (צבי פ' חיות)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 395
@@ -3179,7 +3179,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/395](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/395)
 
 
-שנתון המשפט העברי כו דין ודברים בקרב שופטים (איתי ליפשיץ)
+שנתון המשפט העברי כו > דין ודברים בקרב שופטים (איתי ליפשיץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 396
@@ -3187,7 +3187,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/396](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/396)
 
 
-שנתון המשפט העברי כז ריאליזם הלכתי (יאיר לורברבוים)
+שנתון המשפט העברי כז > ריאליזם הלכתי (יאיר לורברבוים)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 397
@@ -3195,7 +3195,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/397](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/397)
 
 
-שערי לשון ב קריינא דאיגרתא: הערות לדיפלומטיקה התלמודית (שלמה נאה)
+שערי לשון ב > קריינא דאיגרתא: הערות לדיפלומטיקה התלמודית (שלמה נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 398
@@ -3203,7 +3203,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/398](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/398)
 
 
-תלפיות ב, ג-ד משנת ראשונים (שאול ליברמן)
+תלפיות ב, ג-ד > משנת ראשונים (שאול ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 399
@@ -3211,7 +3211,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/399](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/399)
 
 
-תעודה יא האיפטיה (המניין המלכותי) בשטרות ובמדרש (מרדכי ע' פרידמן)
+תעודה יא > האיפטיה (המניין המלכותי) בשטרות ובמדרש (מרדכי ע' פרידמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 400
@@ -3219,7 +3219,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/400](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/400)
 
 
-תרביץ א (ג) לליקסיקון התלמודי (יעקב נ' אפשטיין)
+תרביץ א (ג) > לליקסיקון התלמודי (יעקב נ' אפשטיין)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 401
@@ -3227,7 +3227,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/401](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/401)
 
 
-תרביץ יב בקורת - שערי תורת ארץ ישראל (גדליהו אלון)
+תרביץ יב > בקורת - שערי תורת ארץ ישראל (גדליהו אלון)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 402
@@ -3235,7 +3235,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/402](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/402)
 
 
-תרביץ כ שוב על כת"י ליידן של הירושלמי (שאול ליברמן)
+תרביץ כ > שוב על כת"י ליידן של הירושלמי (שאול ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 403
@@ -3243,7 +3243,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/403](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/403)
 
 
-תרביץ כד לגלגוליהן של הפטרות אחדות (עזרא צ' מלמד)
+תרביץ כד > לגלגוליהן של הפטרות אחדות (עזרא צ' מלמד)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 404
@@ -3251,7 +3251,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/404](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/404)
 
 
-תרביץ לב סמיכה ומינוי בזמן הבית (חיים ד' מנטל)
+תרביץ לב > סמיכה ומינוי בזמן הבית (חיים ד' מנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 405
@@ -3259,7 +3259,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/405](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/405)
 
 
-תרביץ לה המקומות לקידוש חודשים ולעיבור השנה בארץ לאחר החורבן (שמואל ספראי)
+תרביץ לה > המקומות לקידוש חודשים ולעיבור השנה בארץ לאחר החורבן (שמואל ספראי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 406
@@ -3267,7 +3267,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/406](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/406)
 
 
-תרביץ לט בן סטרא בן פנטירא הוא: לבירורה של בעיה פילולוגית-היסטורית (דוד רוקח)
+תרביץ לט > בן סטרא בן פנטירא הוא: לבירורה של בעיה פילולוגית-היסטורית (דוד רוקח)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 407
@@ -3275,7 +3275,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/407](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/407)
 
 
-תרביץ מו הערות לקטע ירושלמי סנהדרין (שאול ליברמן)
+תרביץ מו > הערות לקטע ירושלמי סנהדרין (שאול ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 408
@@ -3283,7 +3283,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/408](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/408)
 
 
-תרביץ מו קטע של ירושלמי סנהדרין (משה עסיס)
+תרביץ מו > קטע של ירושלמי סנהדרין (משה עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 409
@@ -3291,7 +3291,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/409](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/409)
 
 
-תרביץ נא קטע חדש מן המעשים לבני ארץ-ישראל (מרדכי ע' פרידמן)
+תרביץ נא > קטע חדש מן המעשים לבני ארץ-ישראל (מרדכי ע' פרידמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 410
@@ -3299,7 +3299,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/410](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/410)
 
 
-תרביץ נב למקורה של מובאה באיגרת ר' שלמה בן יהודה ועיונים במדרש שיר השירים (מירון ב' לרנר)
+תרביץ נב > למקורה של מובאה באיגרת ר' שלמה בן יהודה ועיונים במדרש שיר השירים (מירון ב' לרנר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 411
@@ -3307,7 +3307,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/411](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/411)
 
 
-תרביץ נג כתובות יהודיות מתקופת המשנה והתלמוד באיזור קצרין שבגולן (דן אורמן)
+תרביץ נג > כתובות יהודיות מתקופת המשנה והתלמוד באיזור קצרין שבגולן (דן אורמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 412
@@ -3315,7 +3315,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/412](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/412)
 
 
-תרביץ נט חקר תולדות ההלכה ומגילות מדבר יהודה: הרהורים תלמודיים ראשונים לאור מגילת 'מקצת מעשי התורה' (יעקב זוסמן)
+תרביץ נט > חקר תולדות ההלכה ומגילות מדבר יהודה: הרהורים תלמודיים ראשונים לאור מגילת 'מקצת מעשי התורה' (יעקב זוסמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 413
@@ -3323,7 +3323,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/413](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/413)
 
 
-תרביץ ס סוגיות מוחלפות בירושלמי (לייב מוסקוביץ)
+תרביץ ס > סוגיות מוחלפות בירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 414
@@ -3331,7 +3331,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/414](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/414)
 
 
-תרביץ ס סוגיות מקבילות ומסורת נוסח הירושלמי (לייב מוסקוביץ)
+תרביץ ס > סוגיות מקבילות ומסורת נוסח הירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 415
@@ -3339,7 +3339,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/415](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/415)
 
 
-תרביץ סב תפילת שמונה עשרה - עיונים באופיה, סדרה, תוכנה ומגמותיה (עזרא פליישר)
+תרביץ סב > תפילת שמונה עשרה - עיונים באופיה, סדרה, תוכנה ומגמותיה (עזרא פליישר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 416
@@ -3347,7 +3347,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/416](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/416)
 
 
-תרביץ סד לחקר הגופים הזרים האגדיים בירושלמי (לייב מוסקוביץ)
+תרביץ סד > לחקר הגופים הזרים האגדיים בירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 417
@@ -3355,7 +3355,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/417](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/417)
 
 
-תרביץ סו כפלי גרסה בירושלמי (לייב מוסקוביץ)
+תרביץ סו > כפלי גרסה בירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 418
@@ -3363,7 +3363,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/418](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/418)
 
 
-תרביץ סט לתולדות מדרש הכתוב "קללת אלהים תלוי" (דוד הנשקה)
+תרביץ סט > לתולדות מדרש הכתוב "קללת אלהים תלוי" (דוד הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 419
@@ -3371,7 +3371,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/419](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/419)
 
 
-תרביץ עא תלמוד ירושלמי במהדורת האקדמיה ללשון העברית (שלמה נאה)
+תרביץ עא > תלמוד ירושלמי במהדורת האקדמיה ללשון העברית (שלמה נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 420
@@ -3379,7 +3379,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/420](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/420)
 
 
-תרביץ פא עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (משה עסיס)
+תרביץ פא > עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (משה עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 421
@@ -3387,7 +3387,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/421](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/421)
 
 
-תרביץ פב גזרת מלך וגזרת הכתוב בספרות התלמודית (יאיר לורברבוים)
+תרביץ פב > גזרת מלך וגזרת הכתוב בספרות התלמודית (יאיר לורברבוים)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 422
@@ -3395,7 +3395,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/422](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/422)
 
 
-תרביץ פב על המיאון: תולדותיה הסבוכות של תופעה הלכתית חריגה (משה הלברטל ואהרן שמש)
+תרביץ פב > על המיאון: תולדותיה הסבוכות של תופעה הלכתית חריגה (משה הלברטל ואהרן שמש)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 423
@@ -3403,7 +3403,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/423](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/423)
 
 
-תרביץ פד הדרשות במשנה וההלכות במדרש: בחינת זיקות גומלין (מנחם י' כהנא)
+תרביץ פד > הדרשות במשנה וההלכות במדרש: בחינת זיקות גומלין (מנחם י' כהנא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 424
@@ -3411,7 +3411,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/424](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/424)
 
 
-תרביץ פד לשילובן של דרשות "מיכן אמרו" במדרשי ההלכה (מרדכי סבתו)
+תרביץ פד > לשילובן של דרשות "מיכן אמרו" במדרשי ההלכה (מרדכי סבתו)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 425
@@ -3419,7 +3419,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/425](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/425)
 
 
-AJS 33:2 עיונים היסטוריים בשאלת ההתמודדות ההלכתית של החכמים עם תרבות יוון ורומא בארץ ישראל בימי המשנה והתלמוד (עמנואל פרידהיים)
+AJS 33:2 > עיונים היסטוריים בשאלת ההתמודדות ההלכתית של החכמים עם תרבות יוון ורומא בארץ ישראל בימי המשנה והתלמוד (עמנואל פרידהיים)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 426
@@ -3427,7 +3427,7 @@ AJS 33:2 עיונים היסטוריים בשאלת ההתמודדות ההלכ�
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/426](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/426)
 
 
-48 HUCA הגהות ופירושים בירושלמי שבת (משה עסיס)
+48 HUCA > הגהות ופירושים בירושלמי שבת (משה עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 427
@@ -3435,7 +3435,7 @@ AJS 33:2 עיונים היסטוריים בשאלת ההתמודדות ההלכ�
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/427](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/427)
 
 
-JSIJ 10 "דֹדיך מיין": משהו למסורות המקרא שלתנאים (דוד הנשקה)
+JSIJ 10 > "דֹדיך מיין": משהו למסורות המקרא שלתנאים (דוד הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 428
@@ -3443,7 +3443,7 @@ JSIJ 10 "דֹדיך מיין": משהו למסורות המקרא שלתנאים
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/428](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/428)
 
 
-PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מוסקוביץ)
+PAAJR 61 > עוד על הברייתות החסרות בירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 429
@@ -3483,7 +3483,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/433](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/433)
 
 
-**יהושע**ב"ר משה**בוך**
+**יהושע** ב"ר משה **בוך**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 434
@@ -5367,7 +5367,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 
 
 **סמיכת חכמים**
-מציעים ברייתא: **תני:** – שונה [התנא]: **הסמיכוּת** (מתמיהת הירושלמי להלן על הברייתא עולה שהברייתא שונה 'הסמיכה והסמיכות', כמו הברייתא המקבילה שבתוספתא ובבבלי, וכן גרס ב"קורבן העדה") **- בשלשה** (בנפרד - סמיכה, בנסמך - סמיכוּת (במקום סמיכַת. מעבר -ַת -וּת בהשפעת הארמית). אך כאן 'סמיכות' משמשת כצורת נפרד)**.**
+מציעים ברייתא: **תני:** – שונה [התנא]: **הסמיכוּת** (מתמיהת הירושלמי להלן על הברייתא עולה שהברייתא שונה 'הסמיכה והסמיכות', כמו הברייתא המקבילה שבתוספתא ובבבלי, וכן גרס ב"קורבן העדה") **- בשלשה** (בנפרד - סמיכה, בנסמך - סמיכוּת (במקום סמיכַת. מעבר -ַת > -וּת בהשפעת הארמית). אך כאן 'סמיכות' משמשת כצורת נפרד)**.**
 ותמהים: **לא** (צריך להוסיף: '**היא**') **סמיכה היא סמיכות?!** (בתמיהה) – וכי אין סמיכה וסמיכות זהות?! שכן משמע שתיהן הוא סמיכת הזקנים על ראש פר העלם דבר. ומדוע הברייתא שונה את שתיהן?
 ומתרצים: **תמן קריי** (בקטע גניזה: 'קריין') **למנוייה - סמיכותא** – שָׁם (בבבל) קוראים (בשֵׁם) למינוי (לסמיכת חכמים - סמיכת ידי חכמים על אדם כדי למנות אותו לדיין) - סמיכותא (בארץ ישראל נקראה סמיכת חכמים בתקופת האמוראים בשם מינוי, אבל בתקופת התנאים היא נקראה בשם סמיכה. כדי להבדיל בין סמיכה על הפר לסמיכת חכמים, הברייתא משתמשת בשם הבבלי סמיכות ולא בשם הארץ ישראלי סמיכה. הרי שסמיכה, שהיא סמיכה על הפר, וסמיכות, שהיא סמיכת חכמים, אינן זהות. הברייתא מחדשת שגם סמיכת חכמים נעשית על ידי שלושה חכמים מהסנהדרין)**.**
 
@@ -6182,13 +6182,13 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 
 **אמר ליה:** – אמר לו (רבן יוחנן בן זכאי להגמון): **והכתיב:** – והרי כתוב: **"וּנְחֹשֶׁת הַתְּנוּפָה שִׁבְעִים כִּכָּר** וְאַלְפַּיִם וְאַרְבַּע מֵאוֹת שָׁקֶל**"** (שמות לח,כט)**, והיידא לון** (צריך לומר כמו בקטע גניזה: 'והייד**י**לון') **סלקין תשעין ושית ליטרין ואית** (צריך לומר כמו בקטע גניזה: '**ואת**') **עביד ליה** (צריך לומר כמו בקטע גניזה: '**לון**') **פרוטרוט!** – והרי הם (2,400 שקלים העודפים על 70 הכיכר) עולים תשעים ושש ליטרין (96 מנה = 25 שקלים למנה / 2,400 שקלים) ואתה עושה (מחשב) אותם פרוטרוט (מטבעות קטנים)! (הכתוב מונה את 2,400 השקלים העודפים בשקלים ולא בכיכרים, משום שאינם מגיעים לכדי כיכר אחד. הרי שאין לחשב כיכר 60 מנה, משום שלפי חישוב זה הם מגיעים ליותר מכדי כיכר אחד, ולא היה לו לחשב אותם פרוטרוט)
 
-**אמר ליה:** – אמר לו (ההגמון): **משום דלא סליק** – שלא עולה **קינטירא** (נראה שצריך לומר: '**קינטירין**') – משום ש-96 מנה אינם מגיעים לכדי כיכרות (שתי כיכרות לפחות, לכן הוא מחשב אותם פרוטרוט. הרי שאפשר לחשב כיכר גם 60 מנה)**. ואין תימר** – ואם תאמר, **דסלק קינטירא** (אין מובן למילים אלו, ונראה שצריך לומר: '**דשיתין ליטרין קינטרא**') **- פלגא** – חצי **גנב** – אם תחשב: 1 כיכר = 60 מנה, הרי שמשה גנב חצי, כאמור לעיל (אולי השיבוש נוצר כך: דשיתין ליטרין קינטרא דס' ל' קינטרא דסל' קינטרא דסלק קינטרא)**.**
+**אמר ליה:** – אמר לו (ההגמון): **משום דלא סליק** – שלא עולה **קינטירא** (נראה שצריך לומר: '**קינטירין**') – משום ש-96 מנה אינם מגיעים לכדי כיכרות (שתי כיכרות לפחות, לכן הוא מחשב אותם פרוטרוט. הרי שאפשר לחשב כיכר גם 60 מנה)**. ואין תימר** – ואם תאמר, **דסלק קינטירא** (אין מובן למילים אלו, ונראה שצריך לומר: '**דשיתין ליטרין קינטרא**') **- פלגא** – חצי **גנב** – אם תחשב: 1 כיכר = 60 מנה, הרי שמשה גנב חצי, כאמור לעיל (אולי השיבוש נוצר כך: דשיתין ליטרין קינטרא > דס' ל' קינטרא > דסל' קינטרא > דסלק קינטרא)**.**
 
 **אמר ליה:** – אמר לו (רבן יוחנן בן זכאי להגמון): **והכתיב:** – והרי כתוב: **"וְאֶת הָאֶלֶף וּשְׁבַע הַמֵּאוֹת וַחֲמִשָּׁה וְשִׁבְעִים** עָשָׂה וָוִים לָעַמּוּדִים**"** (שמות לח,כח) – מ-1,775 שקלי הכסף העודפים על 100 הכיכר (= 300,000 השקלים) עשו ווים לעמודי החצר**, והיידא לון** (צריך לומר כמו בקטע גניזה: 'והייד**י**לון') **סלקין שבעין וחד** (בקטע גניזה: 'שובעין וחדה') **ליטרין ואת עביד ליה** (צריך לומר כמו בקטע גניזה: '**לון**') **פרוטרוט!** – והרי הם (1,775 שקלים העודפים על 100 הכיכר) עולים שבעים ואחת ליטרין (71 מנה = 25 שקלים למנה / 1,775 שקלים) ואתה עושה (מחשב) אותם פרוטרוט (מטבעות קטנים)! (הכתוב מונה את 1,775 השקלים העודפים בשקלים ולא בכיכרים, משום שאינם מגיעים לכדי כיכר אחד. הרי שאין לחשב כיכר 60 מנה, משום שלפי חישוב זה הם מגיעים ליותר מכדי כיכר אחד, ולא היה לו לחשב אותם פרוטרוט)
 
 **אמר ליה:** – אמר לו (ההגמון): **משום דלא סליק** – שלא עולה **קינטירא.** (בקטע גניזה נוסף כמו לעיל: '**אין תימר דסלק קינטירא -**') **פלגא** – חצי **גנב** (יש להגיה ולפרש משפטים אלה כמו לעיל)**.**
 
-**אמר ליה:** – אמר לו (רבן יוחנן בן זכאי להגמון): **והכתיב:** – והרי כתוב: **"וְהַשֶּׁקֶל עֶשְׂרִים גֵּרָה**; **עֶשְׂרִים שְׁקָלִים**, **חֲמִשָּׁה וְעֶשְׂרִים שְׁקָלִים**, **עֲשָׂרָה וַחֲמִשָּׁה שֶׁקֶל**, **הַמָּנֶה יִהְיֶה לָכֶם"** (יחזקאל מה,יב) – משקל של 20 שקלים, של 25, של 10 ושל 5 ביחד הם מנה, הרי שהמנה הוא 60 שקל. ערך המנה של חול הוא 25 שקל, ואילו מנה של קודש ערכו כפול - 50 שקל, ויחזקאל הוסיף שישית על ערכו של השקל, ולכן המנה של קודש לפי יחזקאל הוא 60 שקל**! ככרו של הקב"ה** (צריך לומר: 'של **הקודש**'. השיבוש נוצר כך: שלקודש שלק' שלהקב"ה) **כפול היה** (בקטע גניזה: 'הוא') – כיכר של קודש שהשתמשו בו לצורך המשכן היה ערכו כפול מכיכר של חול, משום חשיבות הקודש. ואם תחשב: 1 כיכר = 60 מנה, הרי: 100 כיכר לאדנים = 6,000 מנה = 300,000 שקלים (לפי: 1 מנה של קודש = 50 שקלים), שהוא הכסף שנתקבל ללא השקלים שהשתמשו לווים**.**
+**אמר ליה:** – אמר לו (רבן יוחנן בן זכאי להגמון): **והכתיב:** – והרי כתוב: **"וְהַשֶּׁקֶל עֶשְׂרִים גֵּרָה**; **עֶשְׂרִים שְׁקָלִים**, **חֲמִשָּׁה וְעֶשְׂרִים שְׁקָלִים**, **עֲשָׂרָה וַחֲמִשָּׁה שֶׁקֶל**, **הַמָּנֶה יִהְיֶה לָכֶם"** (יחזקאל מה,יב) – משקל של 20 שקלים, של 25, של 10 ושל 5 ביחד הם מנה, הרי שהמנה הוא 60 שקל. ערך המנה של חול הוא 25 שקל, ואילו מנה של קודש ערכו כפול - 50 שקל, ויחזקאל הוסיף שישית על ערכו של השקל, ולכן המנה של קודש לפי יחזקאל הוא 60 שקל**! ככרו של הקב"ה** (צריך לומר: 'של **הקודש**'. השיבוש נוצר כך: שלקודש > שלק' > שלהקב"ה) **כפול היה** (בקטע גניזה: 'הוא') – כיכר של קודש שהשתמשו בו לצורך המשכן היה ערכו כפול מכיכר של חול, משום חשיבות הקודש. ואם תחשב: 1 כיכר = 60 מנה, הרי: 100 כיכר לאדנים = 6,000 מנה = 300,000 שקלים (לפי: 1 מנה של קודש = 50 שקלים), שהוא הכסף שנתקבל ללא השקלים שהשתמשו לווים**.**
 
 **אמר ליה:** – אמר לו (ההגמון): **[**צריך להוסיף כמו בקטע גניזה: **משה רבכם] גיזבר נאמן** היה – ולא היה גנב, **ובקי בחשבון היה** – בזה חזר בו ההגמון והסכים לדבריו של רבן יוחנן בן זכאי**.**
 
@@ -6239,7 +6239,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 ופושטים את השאלה ממקור תנאי בתוספת מימרות אמוראיות: **נישמעינה מהדא:** – נשמע (נלמד) אותה מזאת (מברייתא): **אין מלך יושב** – אינו מתמנה לדיין, **בסנהדרין** – גדולה של שבעים ואחד דיינים**, ולא מלך וכהן גדול יושבין בעיבור** – אינם מתמנים לדיינים בבית דין של שבעה דיינים שדן בעיבור השנה**.** ומביאים מחלוקת אמוראים בהסבר הברייתא: **רבי חנינה** (בקטע גניזה: 'חנניה'. - אמורא ארץ ישראלי בדור החמישי) **ורבי מנא** (השני, מגדולי אמוראי ארץ ישראל בדור החמישי) – נחלקו שני החכמים, **- חד אמר:** – [חכם] אחד אומר: **אין מלך** (בקטע גניזה נוסף 'ישראל') **יושב בסנהדרין מפני החשד** – שלא יחשדו בו בני אדם שדעתו מושפעת משיקולים לא ענייניים**, ולא בעיבור מפני החשד, ולא מלך וכהן גדול** (בקטע גניזה: 'ולא [כהן גדול]') **יושבין בעיבור [מפני כבודו של מלך; וחרנה אמר:** – ו[החכם] האחר אומר: **אין מלך ישראל יושב בסנהדרין מפני החשד, ולא בעיבור מפני החשד, ולא מלך ולא כהן גדול יושבין בעיבור מפני] שאין כבוד המלך** (בקטע גניזה כמו לעיל: 'כבודו [של מ]לך') **לישב בשבעה** – אין מכבודו של המלך ושל הכוהן הגדול להיות חבר בבית דין קטן של שבעה בלבד שבו דנים בעיבור השנה (במסירה שלפנינו נשמט מחמת הדומות מ'יושבין בעיבור' במימרה הראשונה עד 'יושבין בעיבור' במימרה השנייה, והושלם על פי קטע גניזה)**.** ומציעים היסק בתמיהה: **תא חמי:** – בוא [ו]ראה: **בשבעה אין כבודו לישב, לא כל שכן בשלשה?!** (בתמיהה) – בוודאי ובוודאי שאין כבודו של כוהן גדול להיות חבר בבית דין קטן יותר של שלושה בלבד שבו דנים דיני ממונות! ויש להציע את פשיטת השאלה: **הדא אמרה:** – זאת אומרת: **דיני ממונות שלו בעשרים ושלשה** – כוהן גדול דן את אחרים בדיני ממונות בעשרים ושלושה דיינים**.**
 
 יש כמה קשיים בשתי המימרות האמוראיות כפי שהן לפנינו לאחר השלמת החיסרון במסירה שלפנינו על פי קטע גניזה. בכל אחת מהמימרות נכפל הסבר בעניין אי ישיבת מלך בעיבור וחסר הסבר בעניין אי ישיבת כוהן גדול בעיבור, ולמעשה שתי המימרות זהות כמעט לגמרי ואין הבדל ביניהן. יש קושי נוסף, והוא שלפי ההיסק המוצע מן המימרה השנייה עולה בבירור שההסבר "שאין כבודו לישב בשבעה" נאמר גם לגבי כוהן גדול ולא רק לגבי מלך, ואילו במימרה זו ההסבר נאמר רק לגבי מלך. לכן נראה שבתהליך מסירת המימרות הועתקו בטעות חלקים מכל מימרה לתוך חברתה. אפשר שיש לשחזר את הנוסח המקורי של שתי המימרות כך:
-**חד אמר:** **אין מלך יושב בסנהדרין מפני החשד, ולא מלך ולא כהן גדול יושבין בעיבור מפני החשד; וחרנה אמר:** **אין מלך יושב בסנהדרין מפני החשד, ולא מלך ולא כהן גדול יושבין בעיבור מפני כבודן, שאין כבודן לישב בשבעה.**
+**חד אמר: אין מלך יושב בסנהדרין מפני החשד, ולא מלך ולא כהן גדול יושבין בעיבור מפני החשד; וחרנה אמר: אין מלך יושב בסנהדרין מפני החשד, ולא מלך ולא כהן גדול יושבין בעיבור מפני כבודן, שאין כבודן לישב בשבעה.**
 
 ב**תוספתא סנהדרין** ב,יד שנו: אין המלך יושב בסנהדרין, ולא מלך ולא כוהן גדול יושבים בעיבור שנה.
 
@@ -6271,13 +6271,13 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 
 ומספרים: **שמע רבי יודן נשייא** (רבי יהודה השני, הנשיא בדור הראשון והשני לאמוראים) – את דברי ריש לקיש שנשיא שחטא מלקים אותו, **וכעס** – עליו**. שלח גנתון** (צריך לומר כמו במקבילה ובקטע גניזה: '**גותיין**') **למיתפוס לריש לקיש** – שלח גותיים (חיילים או עבדים ממוצא גרמני. הגותיים הם בני השבטים הגרמאנים) לתפוס את ריש לקיש**. טרפוֹן** – היכה (ריש לקיש) אותם (את הגותיים)**,** ו**ערק לדא** (להדא) **מוגדלא** – וערק (ברח, נמלט) למגדל הזאת (יישוב בחוף הכינרת לרגלי הרי הגליל התחתון)**, ואית דמרין:** – ויש שאומרים (מציעים מסורת חלופית): **להדא כפר חיטיא** – (ערק) לכפר חיטים הזאת (יישוב בגליל התחתון בסביבות טבריה. - השימוש במילה 'הדא' לפני שמות מקומות רגיל מאוד בארמית הגלילית)**.**
 
-**למחר** (במקבילה ובקטע גניזה ובקונטרס אחרון של "ילקוט שמעוני" אין מילה זו) **סלק רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני) **לבית וועדא** – עלה רבי יוחנן לבית הוועד (לבית המדרש), **וסלק רבי יודן נשייא לבית וועדא** – ועלה רבי יודן הנשיא לבית הוועד (כדי לשמוע את שיעורו של רבי יוחנן)**. אמר ליה:** – אמר לו (רבי יודן הנשיא לרבי יוחנן): **למה לי(ה)[ת]** (תוקן כמו במקבילה ובקטע גניזה) **מרי אמר לן מילה דאורייא?** – למה אין אדוני אומר לנו דבר תורה? **שרי טפח בחדא ידיה** (בקטע גניזה: 'ידה') – התחיל (רבי יוחנן) טופח (מוחא) ביד אחת**. אמר ליה:** – אמר לו (רבי יודן הנשיא לרבי יוחנן): **ובחדא** (במקבילה ובקטע גניזה ובקונטרס אחרון של "ילקוט שמעוני" נוסף 'יד' / 'ידא') **טפחין?** – וביד אחת טופחים? (וכי אפשר למחוא ביד אחת?) **אלא** (אין לגרוס מילה זו, ואינה במקבילה ובקטע גניזה ובקונטרס אחרון של "ילקוט שמעוני". ונראה שהיא פתרון בטעות של הקיצור א' ל' = 'אמר ליה' (א' ל' אל' אלא) ובשל כך נוסף אחריה 'אמר ליה') **אמר ליה:** – אמר לו (רבי יוחנן לרבי יודן הנשיא): **לא** – אי אפשר למחוא ביד אחת (בכך רמז רבי יוחנן שאי אפשר לו לומר דבר תורה כשהוא לבדו בלא נוכחותו של ריש לקיש, וכפי שאמר במפורש בהמשך דבריו)**, ולא** (צריך לומר כמו במקבילה ובקטע גניזה: '**ואִין לא**') **בן לקיש - לא אמר ליה** (בקטע גניזה: '**לה**') – ואם לא בן לקיש - לא אומר אותה (מילה דאורייא. - אם ריש לקיש אינו כאן, איני יכול לומר דבר תורה)**. [לא** (מילה זו יתירה)**. אמר ליה:** – אמר לו (רבי יודן הנשיא לרבי יוחנן):**]** (הושלם כמו במקבילה ובקטע גניזה ובקונטרס אחרון של "ילקוט שמעוני") **אלא** (אין לגרוס מילה זו, ואינה במקבילה ובקטע גניזה ובקונטרס אחרון של "ילקוט שמעוני". ונראה שהיא פתרון בטעות של הקיצור א' ל' = 'אמר ליה' (א' ל' אל' אלא)) **אני מפתחה?** (צריך לומר כמו במקבילה: '**ואנו** (=ואן הוא) מפתחא?', ובקטע גניזה: '**והנו** מופתחה?') – ואיפה הוא מי (ריש לקיש) שהוא פתוח (בלשון נקייה: סגור, נעול)? (רבי יודן הנשיא כינה ולא רצה לומר על ריש לקיש שהוא סגור ("הירושלמי כפשוטו", עמוד 22)) **אמר ליה:** – אמר לו (רבי יוחנן לרבי יודן הנשיא): **בהדא מגדלא** – במגדל הזאת (לפי המסורת הראשונה לעיל)**. אמר ליה:** – אמר לו (רבי יודן הנשיא לרבי יוחנן): **למחר** (במקבילה ובקטע גניזה ובקונטרס אחרון של "ילקוט שמעוני" אין מילה זו) **אנא ואת ניפוק לקדמיה** – אני ואתה נצא לפניו (לקראת ריש לקיש)**.**
+**למחר** (במקבילה ובקטע גניזה ובקונטרס אחרון של "ילקוט שמעוני" אין מילה זו) **סלק רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני) **לבית וועדא** – עלה רבי יוחנן לבית הוועד (לבית המדרש), **וסלק רבי יודן נשייא לבית וועדא** – ועלה רבי יודן הנשיא לבית הוועד (כדי לשמוע את שיעורו של רבי יוחנן)**. אמר ליה:** – אמר לו (רבי יודן הנשיא לרבי יוחנן): **למה לי(ה)[ת]** (תוקן כמו במקבילה ובקטע גניזה) **מרי אמר לן מילה דאורייא?** – למה אין אדוני אומר לנו דבר תורה? **שרי טפח בחדא ידיה** (בקטע גניזה: 'ידה') – התחיל (רבי יוחנן) טופח (מוחא) ביד אחת**. אמר ליה:** – אמר לו (רבי יודן הנשיא לרבי יוחנן): **ובחדא** (במקבילה ובקטע גניזה ובקונטרס אחרון של "ילקוט שמעוני" נוסף 'יד' / 'ידא') **טפחין?** – וביד אחת טופחים? (וכי אפשר למחוא ביד אחת?) **אלא** (אין לגרוס מילה זו, ואינה במקבילה ובקטע גניזה ובקונטרס אחרון של "ילקוט שמעוני". ונראה שהיא פתרון בטעות של הקיצור א' ל' = 'אמר ליה' (א' ל' > אל' > אלא) ובשל כך נוסף אחריה 'אמר ליה') **אמר ליה:** – אמר לו (רבי יוחנן לרבי יודן הנשיא): **לא** – אי אפשר למחוא ביד אחת (בכך רמז רבי יוחנן שאי אפשר לו לומר דבר תורה כשהוא לבדו בלא נוכחותו של ריש לקיש, וכפי שאמר במפורש בהמשך דבריו)**, ולא** (צריך לומר כמו במקבילה ובקטע גניזה: '**ואִין לא**') **בן לקיש - לא אמר ליה** (בקטע גניזה: '**לה**') – ואם לא בן לקיש - לא אומר אותה (מילה דאורייא. - אם ריש לקיש אינו כאן, איני יכול לומר דבר תורה)**. [לא** (מילה זו יתירה)**. אמר ליה:** – אמר לו (רבי יודן הנשיא לרבי יוחנן):**]** (הושלם כמו במקבילה ובקטע גניזה ובקונטרס אחרון של "ילקוט שמעוני") **אלא** (אין לגרוס מילה זו, ואינה במקבילה ובקטע גניזה ובקונטרס אחרון של "ילקוט שמעוני". ונראה שהיא פתרון בטעות של הקיצור א' ל' = 'אמר ליה' (א' ל' > אל' > אלא)) **אני מפתחה?** (צריך לומר כמו במקבילה: '**ואנו** (=ואן הוא) מפתחא?', ובקטע גניזה: '**והנו** מופתחה?') – ואיפה הוא מי (ריש לקיש) שהוא פתוח (בלשון נקייה: סגור, נעול)? (רבי יודן הנשיא כינה ולא רצה לומר על ריש לקיש שהוא סגור ("הירושלמי כפשוטו", עמוד 22)) **אמר ליה:** – אמר לו (רבי יוחנן לרבי יודן הנשיא): **בהדא מגדלא** – במגדל הזאת (לפי המסורת הראשונה לעיל)**. אמר ליה:** – אמר לו (רבי יודן הנשיא לרבי יוחנן): **למחר** (במקבילה ובקטע גניזה ובקונטרס אחרון של "ילקוט שמעוני" אין מילה זו) **אנא ואת ניפוק לקדמיה** – אני ואתה נצא לפניו (לקראת ריש לקיש)**.**
 
 **שלח רבי יוחנן גבי** – אצל (בקטע גניזה: 'ל-') **ריש לקיש: עתיר** (צריך לומר כמו בקטע גניזה ובקונטרס אחרון של "ילקוט שמעוני": '**עתיד**') **לך מילה דאורייא** – הכן לך דבר תורה**, דנשייא נפיק לקדמך** – (מפני) שהנשיא יוצא לקראתך (בדבר התורה שיאמר ריש לקיש לנשיא יפייסו)**. נפק לקדמון ומר:** – יצא (ריש לקיש) לפניהם (לקראת רבי יודן הנשיא ורבי יוחנן כדי לחלוק להם כבוד) ואמר: **דיגמא דידכון דמייא לבירייתכון** (צריך לומר כמו במקבילה ובקונטרס אחרון של "ילקוט שמעוני": '**לברייכון**') – הדוגמה שלכם (שיצאתם לקראתי) דומה לבוראכם (כפי שריש לקיש מפרש בהמשך דבריו. - מקור המילה 'דיגמא' ביוונית)**. כד אתא רחמנא למיפרוק ית ישראל** (במקבילה ובקטע גניזה ובקונטרס אחרון של "ילקוט שמעוני" נוסף 'ממצרים') – כאשר בא הרחמן (תואר לה') לגאול את ישראל**, לא שלח לא שליח ולא מלאך אלא הוא** (במקבילה ובקטע גניזה ובקונטרס אחרון של "ילקוט שמעוני": 'הקב"ה') **בעצמו, דכתיב:** – שכתוב (בדברי ה' בעניין פסח מצרים): **"וְעָבַרְתִּי בְאֶרֶץ מִצְרַיִם** בַּלַּיְלָה הַזֶּה**"** (שמות יב,יב) – בלילה ההוא, בשעה שתהיו עסוקים באכילת קורבן הפסח, אעבור בארץ מצרים. הרי שה' יעבור בעצמו לגאול את ישראל ממצרים**, [ולא עוד אלא** – לא זו בלבד אלא גם**]** (הושלם כמו במקבילה ובקטע גניזה ובקונטרס אחרון של "ילקוט שמעוני") **הוא וכל דרגון דידיה** – הוא (הקב"ה) וכל הדרגון (בני הלוויה, חבר המלווים) שלו (מקור המילה 'דרגון' ביוונית), **[- 'אשר הלך אלהים' אין כתוב כאן, אלא "**וּמִי כְעַמְּךָ כְּיִשְׂרָאֵל גּוֹי אֶחָד בָּאָרֶץ, **אֲשֶׁר הָלְכוּ אֱלֹהִים** לִפְדּוֹת לוֹ לְעָם**"** (שמואל ב ז,כג) – עם ישראל שונה מכל שאר העמים בגלל שאלוהים פדה אותו למען יהיה לו לעם; ויש לדרוש מהמילה "הלכו" בלשון רבים שה' בליווי הדרגון שלו באו לפדות את ישראל ממצרים. (ריש לקיש דימה את הנשיא, שלא שלח שליח אלא הוא בעצמו הלך לקראתו בליווי רבי יוחנן, כדי להוציאו מהמקום שבו היה סגור, לקב"ה, שלא שלח שליח אלא הוא בעצמו הלך לקראת עם ישראל בליווי הדרגון שלו, כדי להוציאם ממצרים)**]** (הושלם כמו במקבילה ובקונטרס אחרון של "ילקוט שמעוני")**.**
 **אמרון ליה:** – אמרו לו (רבי יודן הנשיא ורבי יוחנן לריש לקיש): **ומה חמית מימר הא** (צריך לומר כמו במקבילה: '**הדא**') **מילתא?** – ומה ראית לומר את הדבר הזה (שנשיא שחטא מלקים אותו)? **אמר לון:** – אמר להם (ריש לקיש): **מה אתון סברין?** – מה אתם סוברים (חושבים)? **מה** (צריך לומר כמו במקבילה: '**מי**') **דחיל מינכון הוינא מנע אולפניה דרחמנא?** – (וכי) בפוחדי מכם הייתי מונע את תלמודו של הרחמן (תורתו של ה')? (וכי מפני יראתי מהנשיא ומרבי יוחנן שהיה מקורב לנשיא אמנע מלהורות הלכה?)
 
 מניין למדים שנשיא שחטא מעבירים אותו מגדולתו? -
-**דמר** (צריך לומר כמו במקבילה: '**אמר**') **רבי שמואל בר רב יצחק** (אמורא בדור השלישי)**:** כתוב (בדברי עלי הכוהן לבניו): **"אַל**, **בָּנָי**, **כִּי לוֹא טוֹבָה הַשְּׁמֻעָה** אֲשֶׁר אָנֹכִי שֹׁמֵעַ, מַעֲבִרִים עַם י'י**"** (שמואל א ב,כד) – אל תעשו כדברים הרעים שאתם עושים, כי השמועה שהעם מספרים עליכם אינה טובה, **["מַעֲבִרִים עַם** **י'י" - מעבירין אותו]** (הושלם כמו במקבילה) – יש לדרוש מהמילים האלה שעם ישראל מעבירים מגדולתו נשיא שחטא, כמו שאמר רבי חגיי לעיל**.**
+**דמר** (צריך לומר כמו במקבילה: '**אמר**') **רבי שמואל בר רב יצחק** (אמורא בדור השלישי)**:** כתוב (בדברי עלי הכוהן לבניו): **"אַל**, **בָּנָי**, **כִּי לוֹא טוֹבָה הַשְּׁמֻעָה** אֲשֶׁר אָנֹכִי שֹׁמֵעַ, מַעֲבִרִים עַם י'י**"** (שמואל א ב,כד) – אל תעשו כדברים הרעים שאתם עושים, כי השמועה שהעם מספרים עליכם אינה טובה, **["מַעֲבִרִים עַם י'י" - מעבירין אותו]** (הושלם כמו במקבילה) – יש לדרוש מהמילים האלה שעם ישראל מעבירים מגדולתו נשיא שחטא, כמו שאמר רבי חגיי לעיל**.**
 
 עד כאן המקבילה בירושלמי הוריות.
 
@@ -7443,7 +7443,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 
 נראה ששיטתו של רבי יוחנן, כפי שנתבארה בירושלמי, היא זו שהובאה בשמו על ידי רב דימי לבבל. בלשון זו ישנם שני המרכיבים שמצאנו בדעת רבי יוחנן בירושלמי. האחד - שלדעת רבי יוחנן מתיר רבי מאיר לפסול שני עדים, והשני - שההיתר הוא רק כשיש לבעל דינו אפשרות להביא כת אחרת ("בבלי סנהדרין פרק שלישי", עמודים 132-133).
 
-**אמר** (במסירה שלפנינו: אמ'. אמ' אמר אמ' ר' (אמר רבי)) **זעירה** (מגדולי אמוראי ארץ ישראל בדור השלישי)**: והוא ואחד מן השוק מצטרפין לפסול עדות זה** – בעל דין יכול לפסול עדים שהביא בעל הדין האחר רק אם הוא מצרף עימו אחד מן השוק לומר שהעדים פסולים לעדות**.**
+**אמר** (במסירה שלפנינו: אמ'. אמ' < אמר < אמ' ר' (אמר רבי)) **זעירה** (מגדולי אמוראי ארץ ישראל בדור השלישי)**: והוא ואחד מן השוק מצטרפין לפסול עדות זה** – בעל דין יכול לפסול עדים שהביא בעל הדין האחר רק אם הוא מצרף עימו אחד מן השוק לומר שהעדים פסולים לעדות**.**
 
 העובדה שלדעת רבי זעירה צריך לצרף אחד מן השוק, מלמדת שלדעתו פסילת העדים אין פירושה שבעל הדין טוען שאינו רוצה להידון על פי עדותם, אלא שהוא טוען שהעדים פסולים על פי דין. אם דבריו של רבי זעירה מוסבים על דברי רבי יוחנן, נצטרך לומר שרבי זעירה מוציא את דברי רבי יוחנן מפשוטם, שהרי רבי יוחנן דיבר על זכותו של בעל הדין להימנע מלהידון על פי עדים אלו שכן בבית דין של בוררים אנו עסוקים. מסתבר שרבי זעירה אינו מודה במעמדו המיוחד של בית דין של בוררים, ולכן הוציא את דברי רבי יוחנן, וכן את דברי רבי מאיר, מפשוטם, והעמידם באוקימתא המתאימה לכל בית דין. עמדת רבי זעירה בירושלמי ביחס לבית דין של בוררים שווה לעמדת הבבלי.
 ייתכן שיש קשר בין דברי רבי זעירה אלו לדבריו לעיל בפסול דיינים 'בטפילה שנו'. גם שם ביקש רבי זעירה לצמצם את זכות פסילת הדיין לפי רבי יוחנן לשיטת רבי מאיר רק לדיינים הנוספים על השלושה העיקריים, ובכך ניתק את זכות פסילת הדיין מאופיו המיוחד של בית דין של בוררים.
@@ -8366,7 +8366,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 
 כרבי ישמעאל (מגדולי התנאים בדור השלישי) **מניין** (במקבילה אין מילה זו, ובהתאם לסגנון הרגיל של הירושלמי אין לגרוס אותה)**?** – כיצד אפשר ללמוד דין זה לפי רבי ישמעאל, שגישתו שונה מגישת רבי עקיבה? (לרבי עקיבא ולרבי ישמעאל היו כללי מדרש שונים)
 ומשיבים בהצעת ברייתא: **תני** – שונה **רבי ישמעאל:** נאמר בדינו של רוצח: **"וְשָׁפְטוּ הָעֵדָה** בֵּין הַמַּכֶּה וּבֵין גֹּאֵל הַדָּם**"** (במדבר לה,כד)**, "וְהִצִּילוּ הָעֵדָה** אֶת הָרֹצֵחַ מִיַּד גֹּאֵל הַדָּם**"** (במדבר לה,כה) **- שלא יהא העדה לא קרובי מכה ולא קרובי מוכה** – יש לדרוש את "ושפטו העדה" כמתייחס לחיוב הנידון, ואת "והצילו העדה" כמתייחס לזיכוי הנידון (השווה ללשון המשנה סנהדרין א,ו: "'ושפטו העדה' 'והצילו העדה', עדה שופטת ועדה מצלת"). מ"ושפטו העדה" למדים שלא יהיו הדיינים קרובים למכה כדי שדעתם לא תהיה נוטה לזיכויו, ומ"והצילו העדה" למדים שלא יהיו הדיינים קרובים למוכה כדי שדעתם לא תהיה נוטה לחיובו (במקבילה: '"ושפטו העדה בין המכה" וגו' - שלא תהא העדה קרובה לא למכה ולא למוכה')**.**
-ומפרשים את הברייתא: **אמר רבי יוסי** (מגדולי אמוראי ארץ ישראל בדור הרביעי)**: אם אתה אומר כן** (במקבילה נוסף 'קרובין לניכה' (צריך לומר: 'למוכה')) – שדיינים שהם קרובים למוכה כשרים לדון**, נמצאת אומר:** (צריך לומר כמו במקבילה: '**נמצאו**' (נמצאו נמצ או נמצאת אומר)) **בית דין גואלי הדם** – הרי שהם גואלי הדם עצמם, והרי הכתוב מבחין בין הדיינים לבין גואל הדם (רבי יוסי למד זאת מהלשון: "ושפטו העדה בין המכה ובין גואל הדם"). לכן יש לדחות את האפשרות שיהיו הדיינים קרובים לנידונים**.**
+ומפרשים את הברייתא: **אמר רבי יוסי** (מגדולי אמוראי ארץ ישראל בדור הרביעי)**: אם אתה אומר כן** (במקבילה נוסף 'קרובין לניכה' (צריך לומר: 'למוכה')) – שדיינים שהם קרובים למוכה כשרים לדון**, נמצאת אומר:** (צריך לומר כמו במקבילה: '**נמצאו**' (נמצאו > נמצ או > נמצאת אומר)) **בית דין גואלי הדם** – הרי שהם גואלי הדם עצמם, והרי הכתוב מבחין בין הדיינים לבין גואל הדם (רבי יוסי למד זאת מהלשון: "ושפטו העדה בין המכה ובין גואל הדם"). לכן יש לדחות את האפשרות שיהיו הדיינים קרובים לנידונים**.**
 **מיכן שלא יהו הדיינין קרובי הנידונין** (במקבילה כאן ולהלן: 'קרובין לנידונין')**.**
 
 **ומניין שלא יהו העדים קרובי הנידונין?**
@@ -8434,7 +8434,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 
 
 במשנה שבועות ד,א שנינו: **"בפני בית דין"** (פסקה זו מן המשנה מוטעית ואין לגרוס אותה, שכן הירושלמי ממשיך כאן בדרשת הכתוב שהובא לעיל)**.**
-אִם לוֹא יַגִּיד (ויקרא ה,א) - **להוציא עד אחד** – עד אחד אינו נחשב בכלל של פרשת שבועת העדות, הואיל ואינו מועיל כלום בעדותו**. בשאמרו לו: הרי את** (אתה) **מקובל עלינו כשנים** (במקבילה: 'כשני עדים') – במקרה שהתובע והנתבע קיבלו עליהם עד אחד שיביא כל אחד מהם כשני עדים**, יכול יהא חייב!** – אולי יעלה על דעתך שיהיה העד האחד חייב בקורבן עולה ויורד אם לא יעיד, משום שבמקרה זה הוא מועיל בעדותו לחייב את הנתבע ממון! **תלמוד לומר** (הכתוב מלמד לומר)**: "וְהוּא עֵד** **אוֹ רָאָה אוֹ יָדָע"** (ויקרא ה,א) – יש ללמוד מהכתוב "והוא עד": **- את שהוא כשר להעיד עדות תורה** (בהבאת הירושלמי ברמב"ן וברשב"א ובר"ן כאן ולהלן: 'עדות **ממון**') – רק עד שעדותו בענייני ממון כשרה מן התורה, הוא בכלל של פרשת שבועת העדות**. יָצָא** – מן הכלל, **עד אחד שאין כשר להעיד עדות תורה** – עד שאין עדותו בענייני ממון כשרה מן התורה, אינו בכלל של פרשת שבועת העדות, והוא פטור מקורבן עולה ויורד. ועד אחד, אפילו קיבלוהו עליהם, אינו כשר להעיד מן התורה**.**
+אִם לוֹא יַגִּיד (ויקרא ה,א) - **להוציא עד אחד** – עד אחד אינו נחשב בכלל של פרשת שבועת העדות, הואיל ואינו מועיל כלום בעדותו**. בשאמרו לו: הרי את** (אתה) **מקובל עלינו כשנים** (במקבילה: 'כשני עדים') – במקרה שהתובע והנתבע קיבלו עליהם עד אחד שיביא כל אחד מהם כשני עדים**, יכול יהא חייב!** – אולי יעלה על דעתך שיהיה העד האחד חייב בקורבן עולה ויורד אם לא יעיד, משום שבמקרה זה הוא מועיל בעדותו לחייב את הנתבע ממון! **תלמוד לומר** (הכתוב מלמד לומר)**: "וְהוּא עֵד אוֹ רָאָה אוֹ יָדָע"** (ויקרא ה,א) – יש ללמוד מהכתוב "והוא עד": **- את שהוא כשר להעיד עדות תורה** (בהבאת הירושלמי ברמב"ן וברשב"א ובר"ן כאן ולהלן: 'עדות **ממון**') – רק עד שעדותו בענייני ממון כשרה מן התורה, הוא בכלל של פרשת שבועת העדות**. יָצָא** – מן הכלל, **עד אחד שאין כשר להעיד עדות תורה** – עד שאין עדותו בענייני ממון כשרה מן התורה, אינו בכלל של פרשת שבועת העדות, והוא פטור מקורבן עולה ויורד. ועד אחד, אפילו קיבלוהו עליהם, אינו כשר להעיד מן התורה**.**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin 3:9:17
@@ -9544,7 +9544,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 
 **תלמוד**
 **בדיקת העדים בשבע חקירות**
-במשנה שנינו: **"היו בודקין אותו בשבע חקירות" כול'.** **ולא תנינן:** – ולא שנינו (במשנה): **באי זה יובל** – המשנה לא אמרה שבודקים את העדים: באיזה יובל היה הדבר שאתם מעידים עליו?**,** מפני **שאין הדבר מצוי** – אינו שכיח שהמעשה שהעדים מעידים עליו אינו באותו יובל שבו הם מעידים בבית דין, ולכן אין צורך לשאול את העדים באיזה יובל היה המעשה שהם מעידים עליו**.** ומציעים ברייתא חולקת: **אשכח תני:** – נמצא [תנא ש]שונה: **רבי שמעון בן יוחי** (תנא בדור הרביעי) **אומר: אף באי זה יובל** – בודקים את העדים אף בדבר הזה. לדעה זו בודקים את העדים בשמונה חקירות**.** ומציעים פרשנות לברייתא: **וקיימונה** – וקיימו אותה (יישבו את הברייתא), **בהוא דעאל ובהוא** (וי'ו של 'ובהוא' = או) **דנפק** – בההוא (באותו יובל) שנכנס או בההוא (באותו יובל) שיצא (שואלים את העדים באיזה יובל היה המעשה שהם מעידים עליו, האם ביובל שעבר (שיצא) או ביובל הזה (שנכנס)?. - חקירת 'באיזה יובל' אינה כשאר חקירות הזמן, שעל העד לציין בהן את מספר העונָה שנשאל עליה, אלא כוונת החקירה היא רק לברר האם המקרה אירע ביובל זה או ביובל שעבר ("קטע של ירושלמי סנהדרין", "תרביץ" מו, עמוד 39))**.**
+במשנה שנינו: **"היו בודקין אותו בשבע חקירות" כול'. ולא תנינן:** – ולא שנינו (במשנה): **באי זה יובל** – המשנה לא אמרה שבודקים את העדים: באיזה יובל היה הדבר שאתם מעידים עליו?**,** מפני **שאין הדבר מצוי** – אינו שכיח שהמעשה שהעדים מעידים עליו אינו באותו יובל שבו הם מעידים בבית דין, ולכן אין צורך לשאול את העדים באיזה יובל היה המעשה שהם מעידים עליו**.** ומציעים ברייתא חולקת: **אשכח תני:** – נמצא [תנא ש]שונה: **רבי שמעון בן יוחי** (תנא בדור הרביעי) **אומר: אף באי זה יובל** – בודקים את העדים אף בדבר הזה. לדעה זו בודקים את העדים בשמונה חקירות**.** ומציעים פרשנות לברייתא: **וקיימונה** – וקיימו אותה (יישבו את הברייתא), **בהוא דעאל ובהוא** (וי'ו של 'ובהוא' = או) **דנפק** – בההוא (באותו יובל) שנכנס או בההוא (באותו יובל) שיצא (שואלים את העדים באיזה יובל היה המעשה שהם מעידים עליו, האם ביובל שעבר (שיצא) או ביובל הזה (שנכנס)?. - חקירת 'באיזה יובל' אינה כשאר חקירות הזמן, שעל העד לציין בהן את מספר העונָה שנשאל עליה, אלא כוונת החקירה היא רק לברר האם המקרה אירע ביובל זה או ביובל שעבר ("קטע של ירושלמי סנהדרין", "תרביץ" מו, עמוד 39))**.**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin 5:1:3
@@ -9552,7 +9552,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/r/5:1:3](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/r/5:1:3)
 
 
-ושואלים: **מניין לשבע חקירות?** – מאיפה למדים שבודקים את העדים בשבע חקירות? ומשיבים בהצעת ברייתא: **תנא** – שנה **שמואל הזקן קומי** – לפני **רבי אחא** (אמורא ארץ ישראלי בדור הרביעי)**:** נאמר בעניין עיר הנידחת: **"וְדָרַשְׁתָּ וְחָקַרְתָּ וְשָׁאַלְתָּ הֵיטֵב וְהִנֵּה אֱמֶת נָכוֹן** הַדָּבָר נֶעֶשְׂתָה הַתּוֹעֵבָה הַזֹּאת בְּקִרְבֶּךָ**"** (דברים יג,טו) – שבע המילים הראשונות של הפסוק הן המקור לשבע החקירות**.** **אמר ליה:** – אמר לו (רבי אחא לשמואל הזקן): **לא תהא קרא ואזיל** – אל תהיה קורא והולך (אין ללמוד שבודקים את העדים בשבע חקירות מקריאת פסוק וספירת המילים שבו לפי סדרן, שכן המילים 'וְהִנֵּה', 'אֱמֶת' ו'נָכוֹן' אין הן לשונות של חקירה, או לפי שלא למדנו חקירות מהמילים האלו אלא בדיקות, ראה ספרי דברים), **אלא** – יש ללמוד שבודקים את העדים בשבע חקירות בגזירה שווה: נאמר בעניין עיר הנידחת: **"וְדָרַשְׁתָּ וְחָקַרְתָּ וְשָׁאַלְתָּ הֵיטֵב** וְהִנֵּה אֱמֶת נָכוֹן הַדָּבָר נֶעֶשְׂתָה הַתּוֹעֵבָה הַזֹּאת בְּקִרְבֶּךָ**"** (דברים יג,טו)**,** ונאמר בעניין עובד עבודה זרה: **"וְהֻגַּד לְךָ וְשָׁמָעְתָּ וְדָרַשְׁתָּ הֵיטֵב** וְהִנֵּה אֱמֶת נָכוֹן הַדָּבָר נֶעֶשְׂתָה הַתּוֹעֵבָה הַזֹּאת בְּיִשְׂרָאֵל**"** (דברים יז,ד) **- "הֵיטֵב" "הֵיטֵב" לגזירה שוה** – למדים עניין אחד מעניין שני על פי המילים הדומות הכתובות בשני העניינים**, ליתן [ל]כל** (תוקן כמו בקטע עסיס) **אחת ואחת שמועה** (בקטע עסיס: 'שמ**י**עה') **שאלה דרישה וחקירה** – יש לרבות לכל פסוק את מה שאין בו. לפסוק הראשון (דברים יג,טו) יש לרבות שמיעה, ולפסוק השני (דברים יז,ד) יש לרבות חקירה ושאלה. נמצא עכשיו שיש בכל פסוק ארבע לשונות של חקירה. וכשנותנים את האמור של זה בזה, נמצא בסך הכול שמונה חקירות. וזה כולל חקירת באיזה יובל, אלא שלתנא של המשנה אין נזקקים לחקירה זו לפי שאין הדבר מצוי. לפי זה אין 'היטב' נמנית בכלל החקירות. והלשון 'ליתן לכל אחת ואחת' קשה, שהיה צריך לומר: לכל אחד ואחד, כלומר, לכל פסוק ופסוק. ושמא רוצה לומר: לכל עבירה ועבירה ("קטע של ירושלמי סנהדרין", "תרביץ" מו, עמודים 40-41)**.**
+ושואלים: **מניין לשבע חקירות?** – מאיפה למדים שבודקים את העדים בשבע חקירות? ומשיבים בהצעת ברייתא: **תנא** – שנה **שמואל הזקן קומי** – לפני **רבי אחא** (אמורא ארץ ישראלי בדור הרביעי)**:** נאמר בעניין עיר הנידחת: **"וְדָרַשְׁתָּ וְחָקַרְתָּ וְשָׁאַלְתָּ הֵיטֵב וְהִנֵּה אֱמֶת נָכוֹן** הַדָּבָר נֶעֶשְׂתָה הַתּוֹעֵבָה הַזֹּאת בְּקִרְבֶּךָ**"** (דברים יג,טו) – שבע המילים הראשונות של הפסוק הן המקור לשבע החקירות**. אמר ליה:** – אמר לו (רבי אחא לשמואל הזקן): **לא תהא קרא ואזיל** – אל תהיה קורא והולך (אין ללמוד שבודקים את העדים בשבע חקירות מקריאת פסוק וספירת המילים שבו לפי סדרן, שכן המילים 'וְהִנֵּה', 'אֱמֶת' ו'נָכוֹן' אין הן לשונות של חקירה, או לפי שלא למדנו חקירות מהמילים האלו אלא בדיקות, ראה ספרי דברים), **אלא** – יש ללמוד שבודקים את העדים בשבע חקירות בגזירה שווה: נאמר בעניין עיר הנידחת: **"וְדָרַשְׁתָּ וְחָקַרְתָּ וְשָׁאַלְתָּ הֵיטֵב** וְהִנֵּה אֱמֶת נָכוֹן הַדָּבָר נֶעֶשְׂתָה הַתּוֹעֵבָה הַזֹּאת בְּקִרְבֶּךָ**"** (דברים יג,טו)**,** ונאמר בעניין עובד עבודה זרה: **"וְהֻגַּד לְךָ וְשָׁמָעְתָּ וְדָרַשְׁתָּ הֵיטֵב** וְהִנֵּה אֱמֶת נָכוֹן הַדָּבָר נֶעֶשְׂתָה הַתּוֹעֵבָה הַזֹּאת בְּיִשְׂרָאֵל**"** (דברים יז,ד) **- "הֵיטֵב" "הֵיטֵב" לגזירה שוה** – למדים עניין אחד מעניין שני על פי המילים הדומות הכתובות בשני העניינים**, ליתן [ל]כל** (תוקן כמו בקטע עסיס) **אחת ואחת שמועה** (בקטע עסיס: 'שמ**י**עה') **שאלה דרישה וחקירה** – יש לרבות לכל פסוק את מה שאין בו. לפסוק הראשון (דברים יג,טו) יש לרבות שמיעה, ולפסוק השני (דברים יז,ד) יש לרבות חקירה ושאלה. נמצא עכשיו שיש בכל פסוק ארבע לשונות של חקירה. וכשנותנים את האמור של זה בזה, נמצא בסך הכול שמונה חקירות. וזה כולל חקירת באיזה יובל, אלא שלתנא של המשנה אין נזקקים לחקירה זו לפי שאין הדבר מצוי. לפי זה אין 'היטב' נמנית בכלל החקירות. והלשון 'ליתן לכל אחת ואחת' קשה, שהיה צריך לומר: לכל אחד ואחד, כלומר, לכל פסוק ופסוק. ושמא רוצה לומר: לכל עבירה ועבירה ("קטע של ירושלמי סנהדרין", "תרביץ" מו, עמודים 40-41)**.**
  ומציעים קושיה: **רבי יצחק** (נפחא, אמורא ארץ ישראלי בדור השני והשלישי) **מקשי לה** (בקטע עסיס אין המילה 'לה', ונוספה בטעות במסירה שלפנינו ואין לגרוס אותה) – מקשה**: הוון תפיסין בחד ליסטיס** (צריך לומר כמו בקטע עסיס: 'בחד **בהדא אלסים**') **דטיבריא אמרין:** – היו (העדים) תופסים באחד (שהרג את חברו) באֵלִיסִים (בגן ציבורי נרחב (מקור המילה בלטינית)) הזאת של טיבריה ואומרים: **כדון קטול** (צריך לומר כמו בקטע עסיס: '**קטל**')**, כדון קטל** – עכשיו הרג! עכשיו הרג! (הכפל מחמת ההתרגשות)**, ומניין לזה שבע חקירות?** – מניין לנו שצריכים עדים אלה להשיב על שבע חקירות (ואם הוכחשו בהן או אפילו אמרו שאינם יודעים - עדותם בטלה), אף על פי שכבר צווחו עליו בפומבי שהרג עכשיו, והודיעונו בכך את זמן ומקום הרצח? והרי זה תמוה מאוד! (אין מתרצים את הקושיה. ומאמר איסי שלהלן מאמר בפני עצמו הוא, שהרי איסי קדם לרבי יצחק)
 
 במסירה שלפנינו: 'תפיסין בחד ליסטיס דטיבריא'. וכנראה שהיה כתוב בתחילה 'בחד בחד אליסים', והמילה 'בחד' השנייה נשתבשה מן 'בהדה', והשיבוש הזה רגיל מאוד בירושלמי ("הערות לקטע ירושלמי סנהדרין", "תרביץ" מו, עמוד 92, הערה 3), ואחר כך נמחקה 'בחד' אחת בשל כפילותה.
@@ -9620,7 +9620,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/r/5:1:7](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/r/5:1:7)
 
 
-ומפרטים את הדינים החלים בשני מקרים לפי רבי שמעון בן יוחי ורבי יהודה. **היתה מיתתו בחמורה והתרו בו בקלה –** אדם שעבר עבירה שהוא מתחייב עליה במיתה חמורה, אך כשעבר את העבירה התרו בו שיתחייב במיתה קלה, **- יכיל מימר:** – יכול (המותרה) לומר (לדיינים): (בקטע עסיס: 'יכ(ו)[י]ל הוא מימור לון:') **אִילּוּ הוה ידע** – אילו היה (המותרה) יודע **שמיתתו בחמורה, לא הוה עבד הדא מילתא** – לא היה עושה את הדבר הזה (ורק משום שהתרו בו במיתה קלה לא נמנע מלעבור את העבירה. - במקרה זה אין מחלוקת בין רבי שמעון בן יוחי ורבי יהודה, ולדעת הכול אין זו התראה, ואין המותרה נידון אפילו במיתה הקלה שהתרו בו)**.** **היתה מיתתו בקלה והתרוהו** (בקטע עסיס: 'והתרו בו') **בחמורה –** אדם שעבר עבירה שהוא מתחייב עליה במיתה קלה, אך כשעבר את העבירה התרו בו שיתחייב במיתה חמורה, **- על דעתיה ד-** – על דעתו של **רבי יודן בירבי אילעאי** (צריך להוסיף כמו בקטע עסיס: '**דאמר**') **שיערימוהו באי זו מיתה** הוא **מת** (צריך לומר כמו שהוגה לעיל) **[- חייב** – במיתה הקלה, שמאחר שהתרו בו במיתה חמורה וקיבל עליו, כל שכן שקיבל עליו את המיתה הקלה**, על דעתיה דרבי שמעון בן יוחי דאמר שיודיעוהו באי זו מיתה הוא מת - פטור** – ממיתה, שמכיוון שלא התרו בו שיתחייב במיתה הראויה לעבירה שעבר, אינה התראה**]** (המוסגר קטוע גם בקטע עסיס, והושלם ב"קטע של ירושלמי סנהדרין", "תרביץ" מו, עמוד 44. ב"שערי תורת ארץ ישראל" הגיה באופן דומה)**.**
+ומפרטים את הדינים החלים בשני מקרים לפי רבי שמעון בן יוחי ורבי יהודה. **היתה מיתתו בחמורה והתרו בו בקלה –** אדם שעבר עבירה שהוא מתחייב עליה במיתה חמורה, אך כשעבר את העבירה התרו בו שיתחייב במיתה קלה, **- יכיל מימר:** – יכול (המותרה) לומר (לדיינים): (בקטע עסיס: 'יכ(ו)[י]ל הוא מימור לון:') **אִילּוּ הוה ידע** – אילו היה (המותרה) יודע **שמיתתו בחמורה, לא הוה עבד הדא מילתא** – לא היה עושה את הדבר הזה (ורק משום שהתרו בו במיתה קלה לא נמנע מלעבור את העבירה. - במקרה זה אין מחלוקת בין רבי שמעון בן יוחי ורבי יהודה, ולדעת הכול אין זו התראה, ואין המותרה נידון אפילו במיתה הקלה שהתרו בו)**. היתה מיתתו בקלה והתרוהו** (בקטע עסיס: 'והתרו בו') **בחמורה –** אדם שעבר עבירה שהוא מתחייב עליה במיתה קלה, אך כשעבר את העבירה התרו בו שיתחייב במיתה חמורה, **- על דעתיה ד-** – על דעתו של **רבי יודן בירבי אילעאי** (צריך להוסיף כמו בקטע עסיס: '**דאמר**') **שיערימוהו באי זו מיתה** הוא **מת** (צריך לומר כמו שהוגה לעיל) **[- חייב** – במיתה הקלה, שמאחר שהתרו בו במיתה חמורה וקיבל עליו, כל שכן שקיבל עליו את המיתה הקלה**, על דעתיה דרבי שמעון בן יוחי דאמר שיודיעוהו באי זו מיתה הוא מת - פטור** – ממיתה, שמכיוון שלא התרו בו שיתחייב במיתה הראויה לעבירה שעבר, אינה התראה**]** (המוסגר קטוע גם בקטע עסיס, והושלם ב"קטע של ירושלמי סנהדרין", "תרביץ" מו, עמוד 44. ב"שערי תורת ארץ ישראל" הגיה באופן דומה)**.**
 
 ב**תוספתא סנהדרין** יא,א שנו: ושאר חייבי מיתות בית דין (חוץ ממסית שאינו צריך התראה) אין מחייבים / ממיתים אותם אלא על פי עדים והתראה, ועד שיודיעוהו שחייב מיתה בבית דין (ואף על פי שלא הודיעוהו באיזו מיתה הוא מת). רבי יוסי ברבי יהודה אומר: עד שיודיעוהו באיזו מיתה הוא מת.
 
@@ -9628,8 +9628,8 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 תנא קמא יליף ממקושש (שהיה בימי משה, שהתרו בו שחייב מיתה ולא התרו בו באיזו מיתה הוא מת, שהרי לא ידעו מה מיתתו, ומכל מקום נידון למיתה. וכן הדבר בכל התראה לדורות), ורבי יהודה - מקושש הוראת שעה היתה (על פי דבר ה', ואין למדים ממנה לדורות; או: מכיוון שלא היה אפשר להודיעו בשעת התראה באיזו מיתה הוא מת, אין דנים אפשר משאי אפשר).
 
 דעת רבי שמעון בן יוחי בירושלמי היא דעת רבי יוסי ברבי יהודה בתוספתא. ובבבלי היא דעת רבי יהודה. דעת רבי יהודה בירושלמי היא דעת תנא קמא בתוספתא ובבבלי.
- אולי יש להגיה בירושלמי את דברי רבי שמעון בן יוחי במקום דברי רבי יהודה, וכך צריך לומר: תני: רבי שמעון בן יוחי אומר: ...שיודיעוהו **שהוא מת**. תני: רבי יודה בירבי אלעאי אומר: ...שיערימוהו **באי זו מיתה הוא מת**. ...היתה מיתתו בקלה והתרוהו בחמורה - על דעתיה דרבי יודן בירבי אילעאי דאמר שיערימוהו באי זו מיתה הוא מת [- **פטור, על דעתיה דרבי שמעון בן יוחי דאמר שיודיעוהו שהוא מת -** **חייב**]. יודיעוהו היא ידיעה סתמית שהוא מת, ו"יערימוהו" (יחכימוהו) היא ידיעה מפורשת באיזו מיתה הוא מת. לפי הגהה זו, דעת רבי יהודה בירושלמי היא דעתו בבבלי. וכן הגיה ריצ"ד.
- ואולי יש להחליף בירושלמי את דברי רבי שמעון בן יוחי ודברי רבי יהודה, וכך צריך לומר: תני: **רבי יודה בירבי אלעאי** אומר: ...שיודיעוהו באי זו מיתה הוא מת. תני: **רבי שמעון בן יוחי** אומר: ...שיערימוהו שהוא מת. ...היתה מיתתו בקלה והתרוהו בחמורה - על דעתיה דרבי יודן בירבי אילעאי דאמר **שיודיעוהו** באי זו מיתה הוא מת [- **פטור, על דעתיה דרבי שמעון בן יוחי דאמר שיערימוהו שהוא מת -** **חייב**]. גם לפי הגהה זו, דעת רבי יהודה בירושלמי היא דעתו בבבלי.
+ אולי יש להגיה בירושלמי את דברי רבי שמעון בן יוחי במקום דברי רבי יהודה, וכך צריך לומר: תני: רבי שמעון בן יוחי אומר: ...שיודיעוהו **שהוא מת**. תני: רבי יודה בירבי אלעאי אומר: ...שיערימוהו **באי זו מיתה הוא מת**. ...היתה מיתתו בקלה והתרוהו בחמורה - על דעתיה דרבי יודן בירבי אילעאי דאמר שיערימוהו באי זו מיתה הוא מת [- **פטור, על דעתיה דרבי שמעון בן יוחי דאמר שיודיעוהו שהוא מת - חייב**]. יודיעוהו היא ידיעה סתמית שהוא מת, ו"יערימוהו" (יחכימוהו) היא ידיעה מפורשת באיזו מיתה הוא מת. לפי הגהה זו, דעת רבי יהודה בירושלמי היא דעתו בבבלי. וכן הגיה ריצ"ד.
+ ואולי יש להחליף בירושלמי את דברי רבי שמעון בן יוחי ודברי רבי יהודה, וכך צריך לומר: תני: **רבי יודה בירבי אלעאי** אומר: ...שיודיעוהו באי זו מיתה הוא מת. תני: **רבי שמעון בן יוחי** אומר: ...שיערימוהו שהוא מת. ...היתה מיתתו בקלה והתרוהו בחמורה - על דעתיה דרבי יודן בירבי אילעאי דאמר **שיודיעוהו** באי זו מיתה הוא מת [- **פטור, על דעתיה דרבי שמעון בן יוחי דאמר שיערימוהו שהוא מת - חייב**]. גם לפי הגהה זו, דעת רבי יהודה בירושלמי היא דעתו בבבלי.
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin 5:1:8
@@ -9637,7 +9637,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/r/5:1:8](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/r/5:1:8)
 
 
-ומביאים ברייתא בעניין קבלת ההתראה: **היו** – העדים **מתרין בו** – באדם העובר עבירה, **ושותק** – שמראה את עצמו בשתיקתו כמקבל את ההתראה**,** או שהיו **מתרין בו ומרכין** (כופף, מוריד כלפי מטה) **בראשו** – שרומז בהרכנתו שהוא מקבל את ההתראה**, אף על פי שאומר:** "**יודע אני** – שאני עובר עבירה שיש בה מיתת בית דין" **- פטור** – ממיתה**, עד שיאמר:** "(צריך להוסיף כאן ולהלן כמו בקטע עסיס: '**יודע אני ו-**') **על מנת כן** (אף על פי כן) **אני עושה**" – רק אם יאמר כך - הוא יתחייב במיתה**.** **ראוהו שופך** את ה**דם** – ראו העדים אדם העומד להרוג את חברו**, אמרו לו:** "**הוי יודע שבן ברית** (כינוי ליהודי) **הוא** – הנרצח**, והתורה אמרה** – בהוראות ה' לנח ולבניו לאחר היציאה מן התיבה**: "שֹׁפֵךְ דַּם הָאָדָם בָּאָדָם דָּמוֹ יִשָּׁפֵךְ"** (בראשית ט,ו)" – מי ששופך את דם האדם (מי שהורג אדם במזיד), יישפך דמו (הוא חייב מיתה) בידי אדם (אזהרה זו שנאמרה לבני נח חלה גם על ישראל)**, אף על פי שאמר:** "**יודע אני**" **- פטור, עד שיאמר:** "**על מנת כן אני עושה**"**.** **ראוהו מחלל** את ה**שבת** – ראו העדים אדם העומד לעשות מלאכה בשבת**, אמרו לו:** "**הוי יודע שהוא שבת, והתורה אמרה** – בעניין שמירת השבת**: "מְחַלְלֶיהָ מוֹת יוּמָת"** (שמות לא,יד)" – מי שמחלל את השבת ועושה בה מלאכה במזיד חייב מיתה**, אף על פי שאמר:** "**יודע אני**" **- פטור, עד שיאמר:** "**על מנת כן אני עושה**"**.**
+ומביאים ברייתא בעניין קבלת ההתראה: **היו** – העדים **מתרין בו** – באדם העובר עבירה, **ושותק** – שמראה את עצמו בשתיקתו כמקבל את ההתראה**,** או שהיו **מתרין בו ומרכין** (כופף, מוריד כלפי מטה) **בראשו** – שרומז בהרכנתו שהוא מקבל את ההתראה**, אף על פי שאומר:** "**יודע אני** – שאני עובר עבירה שיש בה מיתת בית דין" **- פטור** – ממיתה**, עד שיאמר:** "(צריך להוסיף כאן ולהלן כמו בקטע עסיס: '**יודע אני ו-**') **על מנת כן** (אף על פי כן) **אני עושה**" – רק אם יאמר כך - הוא יתחייב במיתה**. ראוהו שופך** את ה**דם** – ראו העדים אדם העומד להרוג את חברו**, אמרו לו:** "**הוי יודע שבן ברית** (כינוי ליהודי) **הוא** – הנרצח**, והתורה אמרה** – בהוראות ה' לנח ולבניו לאחר היציאה מן התיבה**: "שֹׁפֵךְ דַּם הָאָדָם בָּאָדָם דָּמוֹ יִשָּׁפֵךְ"** (בראשית ט,ו)" – מי ששופך את דם האדם (מי שהורג אדם במזיד), יישפך דמו (הוא חייב מיתה) בידי אדם (אזהרה זו שנאמרה לבני נח חלה גם על ישראל)**, אף על פי שאמר:** "**יודע אני**" **- פטור, עד שיאמר:** "**על מנת כן אני עושה**"**. ראוהו מחלל** את ה**שבת** – ראו העדים אדם העומד לעשות מלאכה בשבת**, אמרו לו:** "**הוי יודע שהוא שבת, והתורה אמרה** – בעניין שמירת השבת**: "מְחַלְלֶיהָ מוֹת יוּמָת"** (שמות לא,יד)" – מי שמחלל את השבת ועושה בה מלאכה במזיד חייב מיתה**, אף על פי שאמר:** "**יודע אני**" **- פטור, עד שיאמר:** "**על מנת כן אני עושה**"**.**
 
 ב**תוספתא סנהדרין** יא,ב-ד שנו: מתרים בו ושותק, מתרים בו ומרכין את ראשו, אף על פי שאמר: "יודע אני" - פטור, עד שיאמר: "יודע אני ועל מנת כן אני עושה".
 כיזה צד? ראוהו שמחלל את השבת, אמרו לו: "הווי יודע שהוא שבת, ונאמר: 'מחלליה מות יומת' (שמות לא,יד)", אף על פי שאמר: "יודע אני" - פטור, עד שיאמר: "יודע אני ועל מנת כן אני עושה".
@@ -9676,7 +9676,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 
 ב**בבלי סנהדרין** עח,ב אמרו: תניא: יודע היה משה רבנו שהמקושש במיתה, שנאמר: "מחלליה מות יומת" (שמות לא,יד), אלא לא היה יודע באיזו מיתה הוא נהרג, שנאמר: "כי לא פורש מה ייעשה לו" (במדבר טו,לד). אבל מגדף לא נאמר בו אלא "לפרוש להם על פי ה'" (ויקרא כד,יב), שלא היה משה יודע אם הוא בן מיתה כל עיקר אם לאו.
  
-בפרשת המקלל את שם ה' נאמר: **"וַיֵּצֵא בֶּן אִשָּׁה יִשְׂרְאֵלִית... בְּתוֹךְ בְּנֵי יִשְׂרָאֵל... וַיִּקֹּב בֶּן הָאִשָּׁה הַיִּשְׂרְאֵלִית אֶת הַשֵּׁם וַיְקַלֵּל, וַיָּבִיאוּ אֹתוֹ אֶל מֹשֶׁה... וַיַּנִּיחֻהוּ בַּמִּשְׁמָר לִפְרֹשׁ לָהֶם עַל פִּי ה'. וַיְדַבֵּר ה' אֶל מֹשֶׁה לֵּאמֹר: הוֹצֵא אֶת הַמְקַלֵּל אֶל מִחוּץ לַמַּחֲנֶה, וְסָמְכוּ כָל הַשֹּׁמְעִים אֶת יְדֵיהֶם עַל רֹאשׁוֹ, וְרָגְמוּ אֹתוֹ כָּל הָעֵדָה... וַיְדַבֵּר מֹשֶׁה אֶל בְּנֵי יִשְׂרָאֵל, וַיּוֹצִיאוּ אֶת הַמְקַלֵּל אֶל מִחוּץ לַמַּחֲנֶה וַיִּרְגְּמוּ אֹתוֹ אָבֶן, וּבְנֵי יִשְׂרָאֵל עָשׂוּ כַּאֲשֶׁר צִוָּה ה' אֶת מֹשֶׁה" (ויקרא כד,י-יד; כג).** **[**נראה שנשמטה כאן שאלה דומה בעניין המקלל את שם ה': **מקלל - במה היתה התראתו?** – שהרי לא היו יודעים אם חייב מיתה אם לאו, שנאמר בעניין המקלל: "וַיַּנִּיחֻהוּ בַּמִּשְׁמָר לִפְרֹשׁ לָהֶם עַל פִּי ה'" (ויקרא כד,יב. וראה ספרא "אמור" פרשה יד ובבלי סנהדרין עח,ב לעיל)?**]** ומציעים את פשיטת השאלה ממקור תנאי: **אשכח תני רבי חייה** (בדור המעבר שבין התנאים לאמוראים)**:** – נמצא [ש]רבי חייא שונה: **"הוֹצֵא אֶת הַמְקַלֵּל אֶל מִחוּץ לַמַּחֲנֶה**... וְרָגְמוּ אֹתוֹ כָּל הָעֵדָה**"** (ויקרא כד,יד) **- במה היתה מיתתו? בסקילה** – ה' ציווה את משה לסקול את המקלל בלא שהתרו בו כלל, משום שהיתה זו הוראת שעה (רמב"ן בבא בתרא קיט,א); או משום שמגדף (המקלל את שם ה') אינו צריך התראה לפי שאין בו מעשה; או משום שהיה גלוי וידוע לפני ה' שאילו היו מתרים במקלל שהיה בימי משה היה מקבל את ההתראה (היה אומר: יודע אני ועל מנת כן אני עושה) ולפיכך ציווה ה' לסקול אותו (שו"ת רדב"ז חלק ו סימן ב אלפים ריא) (כך נראה לנו לפרש משפט זה. 'אשכח תני' אינו תוספת לפשיטת הבעיה לעיל 'נישמעינה מהדא' אלא מציע פשיטת בעיה אחרת שנשמטה בשל הדמיון לבעיה לעיל)**.**
+בפרשת המקלל את שם ה' נאמר: **"וַיֵּצֵא בֶּן אִשָּׁה יִשְׂרְאֵלִית... בְּתוֹךְ בְּנֵי יִשְׂרָאֵל... וַיִּקֹּב בֶּן הָאִשָּׁה הַיִּשְׂרְאֵלִית אֶת הַשֵּׁם וַיְקַלֵּל, וַיָּבִיאוּ אֹתוֹ אֶל מֹשֶׁה... וַיַּנִּיחֻהוּ בַּמִּשְׁמָר לִפְרֹשׁ לָהֶם עַל פִּי ה'. וַיְדַבֵּר ה' אֶל מֹשֶׁה לֵּאמֹר: הוֹצֵא אֶת הַמְקַלֵּל אֶל מִחוּץ לַמַּחֲנֶה, וְסָמְכוּ כָל הַשֹּׁמְעִים אֶת יְדֵיהֶם עַל רֹאשׁוֹ, וְרָגְמוּ אֹתוֹ כָּל הָעֵדָה... וַיְדַבֵּר מֹשֶׁה אֶל בְּנֵי יִשְׂרָאֵל, וַיּוֹצִיאוּ אֶת הַמְקַלֵּל אֶל מִחוּץ לַמַּחֲנֶה וַיִּרְגְּמוּ אֹתוֹ אָבֶן, וּבְנֵי יִשְׂרָאֵל עָשׂוּ כַּאֲשֶׁר צִוָּה ה' אֶת מֹשֶׁה" (ויקרא כד,י-יד; כג). [**נראה שנשמטה כאן שאלה דומה בעניין המקלל את שם ה': **מקלל - במה היתה התראתו?** – שהרי לא היו יודעים אם חייב מיתה אם לאו, שנאמר בעניין המקלל: "וַיַּנִּיחֻהוּ בַּמִּשְׁמָר לִפְרֹשׁ לָהֶם עַל פִּי ה'" (ויקרא כד,יב. וראה ספרא "אמור" פרשה יד ובבלי סנהדרין עח,ב לעיל)?**]** ומציעים את פשיטת השאלה ממקור תנאי: **אשכח תני רבי חייה** (בדור המעבר שבין התנאים לאמוראים)**:** – נמצא [ש]רבי חייא שונה: **"הוֹצֵא אֶת הַמְקַלֵּל אֶל מִחוּץ לַמַּחֲנֶה**... וְרָגְמוּ אֹתוֹ כָּל הָעֵדָה**"** (ויקרא כד,יד) **- במה היתה מיתתו? בסקילה** – ה' ציווה את משה לסקול את המקלל בלא שהתרו בו כלל, משום שהיתה זו הוראת שעה (רמב"ן בבא בתרא קיט,א); או משום שמגדף (המקלל את שם ה') אינו צריך התראה לפי שאין בו מעשה; או משום שהיה גלוי וידוע לפני ה' שאילו היו מתרים במקלל שהיה בימי משה היה מקבל את ההתראה (היה אומר: יודע אני ועל מנת כן אני עושה) ולפיכך ציווה ה' לסקול אותו (שו"ת רדב"ז חלק ו סימן ב אלפים ריא) (כך נראה לנו לפרש משפט זה. 'אשכח תני' אינו תוספת לפשיטת הבעיה לעיל 'נישמעינה מהדא' אלא מציע פשיטת בעיה אחרת שנשמטה בשל הדמיון לבעיה לעיל)**.**
 • • •
 
 
@@ -9973,7 +9973,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 
 **העלאת המלמד זכות למושב הדיינים**
 **("אם מצאו לו זכות - פטרוהו" כול'.)**
-מציעים מקור תנאי: **תני:** – שונה [התנא]: (במקומות מסוימים נראה שהמונח 'תני' מציע פסקאות מן המשנה, ובמקרים ספורים - בעיות ("הטרמינולוגיה של הירושלמי", עמוד 590). - נראה שכאן המונח 'תני' אינו מציע את הבעיה שבהמשך אלא מציע פסקה מן המשנה. הפסקה שהוצעה נשמטה, וכך צריך להשלים: "**אמר אחד מן העדים: יש לי ללמד עליו זכות, או אחד מן התלמידים: יש לי ללמד עליו חובה - משתקין אותו.** **אמר אחד מן התלמידים: יש לי ללמד עליו זכות - מעלין ומושיבין אותו עמהן, ולא היה יורד משם כל היום. אם יש ממש בדבריו - שומעין לו. אפילו אמר: יש לי ללמד על עצמי זכות - שומעין לו, ובלבד שיהא ממש בדבריו**" (הלכה ד))
+מציעים מקור תנאי: **תני:** – שונה [התנא]: (במקומות מסוימים נראה שהמונח 'תני' מציע פסקאות מן המשנה, ובמקרים ספורים - בעיות ("הטרמינולוגיה של הירושלמי", עמוד 590). - נראה שכאן המונח 'תני' אינו מציע את הבעיה שבהמשך אלא מציע פסקה מן המשנה. הפסקה שהוצעה נשמטה, וכך צריך להשלים: "**אמר אחד מן העדים: יש לי ללמד עליו זכות, או אחד מן התלמידים: יש לי ללמד עליו חובה - משתקין אותו. אמר אחד מן התלמידים: יש לי ללמד עליו זכות - מעלין ומושיבין אותו עמהן, ולא היה יורד משם כל היום. אם יש ממש בדבריו - שומעין לו. אפילו אמר: יש לי ללמד על עצמי זכות - שומעין לו, ובלבד שיהא ממש בדבריו**" (הלכה ד))
 בדיני נפשות - עֵד אינו מלמד לא זכות ולא חובה, ולדעת רבי יוסי ברבי יהודה (תוספתא ט,ד) עד מלמד זכות; תלמיד מלמד זכות ומעלים ומושיבים אותו עם הדיינים, ואינו מלמד חובה; העומד בדין מלמד זכות, ואינו מלמד חובה (משנה ה,ד וירושלמי לעיל ד,א).
 בדיני ממונות - הכל מלמדים זכות וחובה (משנה לעיל ד,א), ואפילו עֵד ואפילו העומד בדין.
 ומציעים בעיה: **אחד מן העדים** (נראה שצריך לומר כהגהת ריצ"ד: 'אחד מן **התלמידים**') **שאמר: יש לי ללמד עליו** – על העומד בדין, **זכות** (ייתכן שהמילים 'אחד מן העדים שאמר: יש לי ללמד עליו זכות' הן תחילת הפסקה מן המשנה שהוצעה במונח 'תני', והסופר דילג בהעתקתו מתחילת הפסקה עד לכאן מחמת הדומות)**, ובא חבירו** – תלמיד שני, (בכתב יד ליידן הוסיף המגיה: 'וסייעו ובא חבירו'. ואנו אין לנו אלא כגרסת גוף כתב יד ליידן וקטע עסיס) **וסייעו** – לתלמיד הראשון, שלימד גם הוא זכות על העומד בדין, **- את מי ממנין?** – את מי משני התלמידים מעלים ומושיבים עם הדיינים כדי להימנות עימהם בדין כשיעמדו למניין? **לראשון? לשיני? לשניהן?** – אין פושטים את הבעיה (אין מינוי זה לעולם, אלא לשעה, לצורך אותו דין. ואין חוששים כאן לבית דין שקול, אילו היו ממנים רק את הראשון (או את השני), שזה דומה למה שאמר רבי אבהו בבבלי סנהדרין יז,א: 'במוסיפין עושין בית דין שקול לכתחילה', וכן אמרו להלן: 'מכיון שנראה דינו ליגמר בארבעה' ("קטע של ירושלמי סנהדרין", "תרביץ" מו, עמוד 62))
@@ -10637,7 +10637,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 
 ב**תוספתא סוטה** יא,כ שנו: כתוב אחד אומר: "ואת חמשת בני מיכל", וכתוב אחד אומר: "ולמיכל בת שאול לא היה לה ולד עד יום מותה". כיצד יתקיימו שני פסוקים הללו? אמור מעתה: בניה של מירב היו, ילדה מירב, וגידלה אותם מיכל, ונקראו על שמה.
 
-**"וַיִּתְּנֵם בְּיַד הַגִּבְעֹנִים**, **וַיֹּקִיעֻם בָּהָר לִפְנֵי י'י**, **וַיִּפְּלוּ שְׁבַעְתָּם יָחַד"** (שמואל ב כא,ט) – הגבעונים תלו את צאצאי שאול לפני מזבח ה', ולאחר שהומתו נפלו הגוויות של השבעה יחד**. "שבעתים" כתיב חסר חד** (במקבילה: 'חסר יו'ד'. ונראה שצריך לומר: '"שבעתים" כתיב **יתר** **יו"ד**', או שצריך לומר: '**"שְׁבַעְתָּם" חסר יו"ד**') – בספרי המקרא שלנו כתובה יו"ד יתירה בין התי"ו ובין המי"ם במילה "שבעתים", והשמיטו את היו"ד הזאת מהקרי**. זה מפיבושת** – בן יהונתן בן שאול, שלא היה בין השבעה שהומתו וניצל, והיו"ד היתירה רומזת לכך**, שנתפלל עליו דוד וקלטו המזבח** (מילים אלו אין מקומן כאן, וצריך לומר כמו במקבילה ובקטע גניזה במקבילה: '**ונתן דוד עיניו בו להצילו מידם, שהיה אדם גדול בתורה**')**. אמר להן** (במקבילה: 'אמר דוד') – לגבעונים**: הריני מעבירן** – את צאצאי שאול, **לפני המזבח, כל** (במקבילה נוסף '**מי**') **שהמזבח קולטו** (מקבל אותו) **הרי הוא שלו** (במקבילה: 'שלי') – שהמזבח מציל ממיתה (וכל מי שאין המזבח קולטו, יינתן ביד הגבעונים ויומת)**. מפני מפיבושת שהיה גדול בתורה** (מילים אלו אין מקומן כאן)**, והעבירו לפני המזבח וקלטו** (צריך לומר כמו במקבילה: '**והעבירן לפני המזבח ונתפלל עליו** (דוד על מפיבושת) **וקלטו** (המזבח)')**.**
+**"וַיִּתְּנֵם בְּיַד הַגִּבְעֹנִים**, **וַיֹּקִיעֻם בָּהָר לִפְנֵי י'י**, **וַיִּפְּלוּ שְׁבַעְתָּם יָחַד"** (שמואל ב כא,ט) – הגבעונים תלו את צאצאי שאול לפני מזבח ה', ולאחר שהומתו נפלו הגוויות של השבעה יחד**. "שבעתים" כתיב חסר חד** (במקבילה: 'חסר יו'ד'. ונראה שצריך לומר: '"שבעתים" כתיב **יתר יו"ד**', או שצריך לומר: '**"שְׁבַעְתָּם" חסר יו"ד**') – בספרי המקרא שלנו כתובה יו"ד יתירה בין התי"ו ובין המי"ם במילה "שבעתים", והשמיטו את היו"ד הזאת מהקרי**. זה מפיבושת** – בן יהונתן בן שאול, שלא היה בין השבעה שהומתו וניצל, והיו"ד היתירה רומזת לכך**, שנתפלל עליו דוד וקלטו המזבח** (מילים אלו אין מקומן כאן, וצריך לומר כמו במקבילה ובקטע גניזה במקבילה: '**ונתן דוד עיניו בו להצילו מידם, שהיה אדם גדול בתורה**')**. אמר להן** (במקבילה: 'אמר דוד') – לגבעונים**: הריני מעבירן** – את צאצאי שאול, **לפני המזבח, כל** (במקבילה נוסף '**מי**') **שהמזבח קולטו** (מקבל אותו) **הרי הוא שלו** (במקבילה: 'שלי') – שהמזבח מציל ממיתה (וכל מי שאין המזבח קולטו, יינתן ביד הגבעונים ויומת)**. מפני מפיבושת שהיה גדול בתורה** (מילים אלו אין מקומן כאן)**, והעבירו לפני המזבח וקלטו** (צריך לומר כמו במקבילה: '**והעבירן לפני המזבח ונתפלל עליו** (דוד על מפיבושת) **וקלטו** (המזבח)')**.**
 **אמר רבי אבין** (מגדולי אמוראי ארץ ישראל בדור החמישי)**:** (במקבילה: 'הדא הוא דכתיב:') **"אֶקְרָא לֵאלֹהִים עֶלְיוֹן לָאֵל גֹּמֵר עָלָי"** (תהילים נז,ג) – אני קורא לאלוהים העליון, הגומר (המשלים, המקיים) את רצוני ובקשתי, שיעזור לי**,** ויש לדרוש את המילים שאמר דוד "לָאֵל גֹּמֵר עָלָי": **שהסכים הקב"ה עם דוד** – שיינצל מפיבושת ולא ייהרג, ולכן קלטו המזבח, שנאמר: "וַיַּחְמֹל הַמֶּלֶךְ עַל מְפִי בֹשֶׁת בֶּן יְהוֹנָתָן בֶּן שָׁאוּל" (שמואל ב כא,ז) (הכתוב הזה בתהילים נדרש בכמה מקומות לא רק כלפי דוד, אלא גם כלפי אחרים, שהקב"ה הסכים עימהם)**.**
 
 רצפה בת איה
@@ -11056,7 +11056,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/r/7:2:5](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/r/7:2:5)
 
 
-ומביאים ברייתא: (בקטע גניזה נוסף: 'תני:') **אמר רבי לעזר בירבי צדוק: תינוק הייתי ורוכב על כתיפו דאבא** (בקטע גניזה: 'ורכוב על כתיפי ')**, וראיתי בת כהן שזינת** (שזינתה) **והקיפוה חבילי זמורות ושרפוה. אמרו לו** – החכמים לרבי לעזר בירבי צדוק**: תינוק היית** – באותה שעה שאתה מעיד עליה**, ואין עדות לתינוק** – קטן אינו יכול להעיד כשנעשה גדול על מה שראה כשהיה קטן, שמא לא דקדק יפה במה שראה**.**
+ומביאים ברייתא: (בקטע גניזה נוסף: 'תני:') **אמר רבי לעזר בירבי צדוק: תינוק הייתי ורוכב על כתיפו דאבא** (בקטע גניזה: 'ורכוב על כתיפי <>')**, וראיתי בת כהן שזינת** (שזינתה) **והקיפוה חבילי זמורות ושרפוה. אמרו לו** – החכמים לרבי לעזר בירבי צדוק**: תינוק היית** – באותה שעה שאתה מעיד עליה**, ואין עדות לתינוק** – קטן אינו יכול להעיד כשנעשה גדול על מה שראה כשהיה קטן, שמא לא דקדק יפה במה שראה**.**
 ומעירים: **כד חמא דא מילתא לא הוה פחות מבן** (צריך לומר כמו בקטע גניזה: 'פחית מן') **עשר שנין** – כאשר ראה (רבי לעזר בירבי צדוק) דבר זה (את המעשה בבת כהן שזינתה, כמסופר בברייתא) לא היה פחות מעשר שנים (שהיה קטן באותה שעה שהעיד עליה, כמו שאמר רבי לעזר בירבי צדוק: "תינוק הייתי...")**. כד הוה מהלך עם רבי** (רבי יהודה הנשיא, תנא בדור החמישי) **לא הוה פחות** (צריך לומר כמו בקטע גניזה: 'פחית') **מן תלתין שנין** – כאשר היה (רבי לעזר בירבי צדוק) מהלך עם רבי (כמסופר בברייתא להלן) לא היה (רבי) פחות משלושים שנים**, דלית אורחא דגברא רבא מהלך עם בר נש פחות** (צריך לומר: 'פחית') **מתלתין שנין** – שאין הדרך של אדם גדול (כמו רבי לעזר בירבי צדוק) להלך עם אדם פחות משלושים שנים**.**
 ומציעים ברייתא המסייעת לאמור לפני כן: **ותני כֵן:** – ושונה [התנא] כך: (הגרסה בקטע גניזה: 'ותמן'. - הלשון קשה ("אוצר לשונות ירושלמיים", עמוד 608, הערה 1436). - אפשר שלפנינו חילוף גרפי פשוט ("הטרמינולוגיה של הירושלמי", עמוד 598, הערה 207). - מעל המילה יש הגהה. כנראה כתוב שם 'ותני כן'. והמילה עצמה סומנה למחיקה ("רשימת תיקונים ב'גנזי הירושלמי'")) **אמר רבי: מעשה שהייתי אני בא ורבי אלעזר בירבי צדוק מבית שיריין** – מבית שערים (עיר בגליל התחתון), **ואכלנו תאנים וענבים עראי** (באופן זמני, לא בקביעות) **חוץ לסוכה** – בחג הסוכות, כמו ששנינו במשנה סוכה ב,ד: "אוכלים ושותים עראי חוץ לסוכה"**.**
 
@@ -12754,7 +12754,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 
 ושואלים: **הי דינו** (במקבילה: 'היידינו') – איזהו **גנב? והי דינו** (במקבילה: 'היידינו') – ואיזהו **גזלן?** – מה ההבדל בין גנב וגזלן?
 ומשיבים: **אמר רבי הילא** (רבי אלעאי, אמורא ארץ ישראלי בדור השלישי)**: גנב בפני עדים** – ושלא בפני הבעלים, **- גנב, בפני הבעלים - גזלן** – ההבדל בין גנב וגזלן אינו בעצם המעשה שלהם אלא האם עשה את המעשה בפני הבעלים או שלא (גנב משלם כפל, וגזלן אינו משלם כפל)**.**
-ומציעים קושיה (כדי לפרוך את הדעה של רבי הילא): **רבי זעורה** (רבי זירא, מגדולי אמוראי ארץ ישראל בדור השלישי) **בעי** – שואל (מקשה) (במקבילה: 'אמר רבי זעירה')**:** **מעתה** – אם הדברים שלפני כן נכונים, מתעורר קושי כמוצע בהמשך**, אפילו נתכוון לגזילה** (במקבילה: 'לגוזלה') **ולבעליה** (נראה שצריך לומר: 'אפילו נתכוון **לגזול ל**בעליה') **- אין** (נראה שצריך לומר: '**הרי**', וכך הגיה ב"שערי תורת ארץ ישראל") **זה גוזלן!** – אם הגוזל גזילה התכוון לגזול עימה גם את בעליה של הגזילה - הרי זה גזלן ולא גנב לפי רבי הילא, שכן גנב בפני הבעלים, והרי הגוזל נפש נקרא בתורה גנב! (כפירושנו פירשו ב"שערי תורת ארץ ישראל" וכן ב"על הירושלמי" עמוד 35. - אין מתרצים את הקושיה)
+ומציעים קושיה (כדי לפרוך את הדעה של רבי הילא): **רבי זעורה** (רבי זירא, מגדולי אמוראי ארץ ישראל בדור השלישי) **בעי** – שואל (מקשה) (במקבילה: 'אמר רבי זעירה')**: מעתה** – אם הדברים שלפני כן נכונים, מתעורר קושי כמוצע בהמשך**, אפילו נתכוון לגזילה** (במקבילה: 'לגוזלה') **ולבעליה** (נראה שצריך לומר: 'אפילו נתכוון **לגזול ל**בעליה') **- אין** (נראה שצריך לומר: '**הרי**', וכך הגיה ב"שערי תורת ארץ ישראל") **זה גוזלן!** – אם הגוזל גזילה התכוון לגזול עימה גם את בעליה של הגזילה - הרי זה גזלן ולא גנב לפי רבי הילא, שכן גנב בפני הבעלים, והרי הגוזל נפש נקרא בתורה גנב! (כפירושנו פירשו ב"שערי תורת ארץ ישראל" וכן ב"על הירושלמי" עמוד 35. - אין מתרצים את הקושיה)
 
 ושואלים: **והידינו** – ואיזהו **גוזלן על דעתיה דרבי זעורה** – על דעתו של רבי זעורה**?** – מה ההבדל בין גנב וגזלן לפי רבי זעורה, שלפיו אף בפני הבעלים - הרי זה גנב?
 ומשיבים: **רבי שמואל בר סוסרטא** (אמורא ארץ ישראלי בדור השלישי) אמר **בשם רבי אבהו** (אמורא ארץ ישראלי בדור השלישי)**:** לעולם אינו גזלן **עד שיגזלנו** (במקבילה: 'שיגזול') **בפני עשרה בני אדם** – אינו נקרא גזלן אלא אם גזל בפני עשרה אנשים לפחות. אבל אם גזל בפני תשעה או פחות - נקרא גנב**.**
@@ -12817,7 +12817,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/r/8:5:1](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/r/8:5:1)
 
 
-**היה אחד מהן** – מן ההורים, **גידם** (מי שידו קטועה)**, או חיגר** (צולע, בעל מום ברגליו הגורם לצליעה)**, או אילם** (שאינו יכול לדבר)**, או סומא** (עיוור)**, או חרש - אינו נעשה בן סורר ומורה, שנאמר** – בפרשת בן סורר ומורה**: "וְתָפְשׂוּ בוֹ** אָבִיו וְאִמּוֹ**"** (דברים כא,יט) – משמע שהם יכולים לתפוש את בנם בידיהם, **- לא גידמים, "וְהוֹצִיאוּ אֹתוֹ** אֶל זִקְנֵי עִירוֹ**"** (שם) – משמע שהם יכולים להוציא את בנם, **- לא חיגרים, "וְאָמְרוּ** אֶל זִקְנֵי עִירוֹ**"** (דברים כא,כ) – משמע שהם יכולים לומר, **- לא אילמים, "בְּנֵנוּ זֶה** סוֹרֵר וּמֹרֶה**"** (שם) – משמע שהם רואים את בנם ויכולים להראות עליו באצבע ולומר "זה", **- לא סומים, "אֵינֶנּוּ שֹׁמֵעַ בְּקֹלֵנוּ"** (שם) – משמע שהם שומעים את בנם שהוא אומר להם שאינו מקבל את דבריהם, **- לא חרשים.** **מתרין בו בפני שלשה ומלקין אותו** – לאחר שהבן גנב ואכל בפעם הראשונה, אביו ואימו מביאים אותו בפני בית דין של שלושה, מתרים בו לעתיד, ומלקים אותו על שגנב ואכל**. חזר וקילקל** – חזר וגנב מאביו וזלל וסבא, **- נידון בעשרים ושלשה** – דיינים לסקילה**. אינו נסקל עד שיהו שם** – בעשרים ושלושה הדיינים, **שלשה ראשונים** – שלקה בפניהם**, שנאמר: "**וְאָמְרוּ אֶל זִקְנֵי עִירוֹ: **בְּנֵנוּ זֶה** סוֹרֵר וּמֹרֶה, אֵינֶנּוּ שֹׁמֵעַ בְּקֹלֵנוּ, זוֹלֵל וְסֹבֵא. וּרְגָמֻהוּ כָּל אַנְשֵׁי עִירוֹ בָאֲבָנִים וָמֵת**"** (דברים כא,כ-כא) **- זה הוא שלקה בפניכם.**
+**היה אחד מהן** – מן ההורים, **גידם** (מי שידו קטועה)**, או חיגר** (צולע, בעל מום ברגליו הגורם לצליעה)**, או אילם** (שאינו יכול לדבר)**, או סומא** (עיוור)**, או חרש - אינו נעשה בן סורר ומורה, שנאמר** – בפרשת בן סורר ומורה**: "וְתָפְשׂוּ בוֹ** אָבִיו וְאִמּוֹ**"** (דברים כא,יט) – משמע שהם יכולים לתפוש את בנם בידיהם, **- לא גידמים, "וְהוֹצִיאוּ אֹתוֹ** אֶל זִקְנֵי עִירוֹ**"** (שם) – משמע שהם יכולים להוציא את בנם, **- לא חיגרים, "וְאָמְרוּ** אֶל זִקְנֵי עִירוֹ**"** (דברים כא,כ) – משמע שהם יכולים לומר, **- לא אילמים, "בְּנֵנוּ זֶה** סוֹרֵר וּמֹרֶה**"** (שם) – משמע שהם רואים את בנם ויכולים להראות עליו באצבע ולומר "זה", **- לא סומים, "אֵינֶנּוּ שֹׁמֵעַ בְּקֹלֵנוּ"** (שם) – משמע שהם שומעים את בנם שהוא אומר להם שאינו מקבל את דבריהם, **- לא חרשים. מתרין בו בפני שלשה ומלקין אותו** – לאחר שהבן גנב ואכל בפעם הראשונה, אביו ואימו מביאים אותו בפני בית דין של שלושה, מתרים בו לעתיד, ומלקים אותו על שגנב ואכל**. חזר וקילקל** – חזר וגנב מאביו וזלל וסבא, **- נידון בעשרים ושלשה** – דיינים לסקילה**. אינו נסקל עד שיהו שם** – בעשרים ושלושה הדיינים, **שלשה ראשונים** – שלקה בפניהם**, שנאמר: "**וְאָמְרוּ אֶל זִקְנֵי עִירוֹ: **בְּנֵנוּ זֶה** סוֹרֵר וּמֹרֶה, אֵינֶנּוּ שֹׁמֵעַ בְּקֹלֵנוּ, זוֹלֵל וְסֹבֵא. וּרְגָמֻהוּ כָּל אַנְשֵׁי עִירוֹ בָאֲבָנִים וָמֵת**"** (דברים כא,כ-כא) **- זה הוא שלקה בפניכם.**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin 8:5:2
@@ -14698,7 +14698,7 @@ PAAJR 61 עוד על הברייתות החסרות בירושלמי (לייב מ
 **אף על גב** (צריך להוסיף: '**כן**') **לא קם אלא בר נש ביש** – אף על פי כן (אף על פי שנשא חזקיהו את בתו של ישעיהו), לא עמד (לחזקיהו) אלא אדם רע (והוא מנשה בנו שהיה רשע)**. הדא היא דכתיב:** – זה הוא שכתוב (זה הוא הדבר שכתוב): **"וְכֵלַי כֵּלָיו רָעִים"** (ישעיהו לב,ז) – האמצעים שהכִּילַי (נוכל, רמאי) משתמש בהם רעים הם. ויש לדרוש, שחזקיהו קרא על עצמו את הכתוב הזה, שהיו לו מחשבות רעות, ולכן נולדו לו בנים רעים**.**
 
 **אמר ליה:** – אמר לו (חזקיהו לישעיהו): **לא לך אנא שמע** – לא לך אני שומע (איני מקבל את דבריך שאמות ולא אחיה)**. איני קופץ** (מזדרז ביותר) **אלא למה שאמר לי זקיני** – שלמה המלך**, שאמר לי: אם ראית חלומות קשים או חזיונות** (מראות) **קשים, קפוץ לשלשה דברים ואת** (ואתה) **ניצול** – שלא יתקיימו עליו החלומות הרעים**, ואֵילּוּ הן: לתפילה ולצדקה** (נדבה לעני) **ולתשובה** (חזרה מהדרך הרעה) – כך נדרש הכתוב שאמר שלמה: "כִּי בְרֹב חֲלֹמוֹת וַהֲבָלִים וּדְבָרִים הַרְבֵּה, כִּי אֶת הָאֱלֹהִים יְרָא" (קוהלת ה,ו), ראה להלן קוהלת רבה. ולכן היה חזקיהו בטוח שבזכות הדברים האלה שיעשה יירפא מחוליו ולא ימות**.**
-**ושלשתן** – תפילה וצדקה ותשובה, נאמרו **בפסוק אחד** – בדברי ה' לשלמה בתשובה על התפילה שהתפלל על עצירת גשמים ועל צרות ארבה ודבר**: "וְיִכָּנְעוּ עַמִּי אֲשֶׁר נִקְרָא שְׁמִי עֲלֵיהֶם וְיִתְפַּלְלוּ"** (דברי הימים ב ז,יד) **- זה תפילה; "וִיבַקְשׁוּ פָנַי"** (שם) **- זו צדקה** – שעל ידי צדקה יזכו לבקש את פני ה'**,** ומציעים פסוק כסימוכין לפירוש המוצע: **כמה דת מר:** – כמו שאתה אומר (כמו שנאמר): **"אֲנִי בְּצֶדֶק אֶחֱזֶה פָנֶיךָ, אֶשְׂבְּעָה בְהָקִיץ תְּמוּנָתֶךָ"** (תהילים יז,טו) – בגלל צדקי אזכה לראות את פני ה'; ויש לדרוש את הכתוב, שבזכות צדקה לעני אזכה לראות את פני ה'**; "וְיָשֻׁבוּ מִדַּרְכֵיהֶם הָרָעִים"** (דברי הימים ב ז,יד) **- זו תשובה. אם עשו כן** – אם עשו ישראל את שלושת הדברים האלה**, מה כתיב תמן:** – מה כתוב שם (בהמשך הפסוק): **"וַאֲנִי אֶשְׁמַע מִן הַשָּׁמַיִם וְאֶסְלַח לְחַטָּאתָם וְאֶרְפָּא אֶת אַרְצָם"** (שם) (קטע זה ישנו בירושלמי תעניות ב,א)**.** **מיד "וַיַּסֵּב",**
+**ושלשתן** – תפילה וצדקה ותשובה, נאמרו **בפסוק אחד** – בדברי ה' לשלמה בתשובה על התפילה שהתפלל על עצירת גשמים ועל צרות ארבה ודבר**: "וְיִכָּנְעוּ עַמִּי אֲשֶׁר נִקְרָא שְׁמִי עֲלֵיהֶם וְיִתְפַּלְלוּ"** (דברי הימים ב ז,יד) **- זה תפילה; "וִיבַקְשׁוּ פָנַי"** (שם) **- זו צדקה** – שעל ידי צדקה יזכו לבקש את פני ה'**,** ומציעים פסוק כסימוכין לפירוש המוצע: **כמה דת מר:** – כמו שאתה אומר (כמו שנאמר): **"אֲנִי בְּצֶדֶק אֶחֱזֶה פָנֶיךָ, אֶשְׂבְּעָה בְהָקִיץ תְּמוּנָתֶךָ"** (תהילים יז,טו) – בגלל צדקי אזכה לראות את פני ה'; ויש לדרוש את הכתוב, שבזכות צדקה לעני אזכה לראות את פני ה'**; "וְיָשֻׁבוּ מִדַּרְכֵיהֶם הָרָעִים"** (דברי הימים ב ז,יד) **- זו תשובה. אם עשו כן** – אם עשו ישראל את שלושת הדברים האלה**, מה כתיב תמן:** – מה כתוב שם (בהמשך הפסוק): **"וַאֲנִי אֶשְׁמַע מִן הַשָּׁמַיִם וְאֶסְלַח לְחַטָּאתָם וְאֶרְפָּא אֶת אַרְצָם"** (שם) (קטע זה ישנו בירושלמי תעניות ב,א)**. מיד "וַיַּסֵּב",**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin 10:2:8

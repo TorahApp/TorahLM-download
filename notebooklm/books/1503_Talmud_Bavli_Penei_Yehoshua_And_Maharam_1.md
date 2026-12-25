@@ -11994,8 +11994,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/20a:2](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/20a:2)
 
 
-**
-כל** שעה פרק שני :
+**כל** שעה פרק שני :
 
 
 
@@ -12448,8 +12447,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/41b:2](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/41b:2)
 
 
-**
-אלו** עוברין פרק שלישי :
+**אלו** עוברין פרק שלישי :
 
 
 
@@ -12695,8 +12693,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/49a:2](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/49a:2)
 
 
-**
-מקום** שנהגו פרק רביעי :
+**מקום** שנהגו פרק רביעי :
 
 
 
@@ -12850,8 +12847,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/55b:2](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/55b:2)
 
 
-**
-תמיד** נשחט פרק חמישי:
+**תמיד** נשחט פרק חמישי:
 
 
 
@@ -13043,8 +13039,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/64b:2](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/64b:2)
 
 
-**
-אלו** דברים פרק ששי :
+**אלו** דברים פרק ששי :
 
 
 
@@ -13321,8 +13316,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/73a:4](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/73a:4)
 
 
-**
-כיצד** צולין פרק שביעי :
+**כיצד** צולין פרק שביעי :
 
 
 
@@ -13523,8 +13517,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/86b:2](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/86b:2)
 
 
-**
-האשה** פרק שמיני :
+**האשה** פרק שמיני :
 
 
 
@@ -13679,8 +13672,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/92a:3](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/92a:3)
 
 
-**
-מי** שהיה פרק תשיעי :
+**מי** שהיה פרק תשיעי :
 
 
 
@@ -13707,8 +13699,7 @@ Version (He): Vilna Edition (Segments: 255, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/93a:3](https://torahapp.org/share/book/Maharam%20on%20Pesachim/r/93a:3)
 
 
-**
-ערבי** פסחים פרק עשירי :
+**ערבי** פסחים פרק עשירי :
 
 
 
@@ -40394,8 +40385,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Maharam%20on%20Avodah%20Zarah/r/22a:4](https://torahapp.org/share/book/Maharam%20on%20Avodah%20Zarah/r/22a:4)
 
 
-**
-אין** מעמידין פרק שני :
+**אין** מעמידין פרק שני :
 
 
 
@@ -41126,8 +41116,7 @@ Tosafot, beginning with “משום נשג”ז וכו’”: Indeed, it is diff
 [https://torahapp.org/share/book/Maharam%20on%20Avodah%20Zarah/r/40a:2](https://torahapp.org/share/book/Maharam%20on%20Avodah%20Zarah/r/40a:2)
 
 
-**
-כל** הצלמים פרק שלישי :
+**כל** הצלמים פרק שלישי :
 
 
 
@@ -41819,8 +41808,7 @@ The Gemara says: 'If that is so, then the image of a human face alone should be 
 [https://torahapp.org/share/book/Maharam%20on%20Avodah%20Zarah/r/49b:6](https://torahapp.org/share/book/Maharam%20on%20Avodah%20Zarah/r/49b:6)
 
 
-**
-רבי** ישמעאל פרק רביעי :
+**רבי** ישמעאל פרק רביעי :
 
 
 
@@ -42457,8 +42445,7 @@ The Gemara says: 'If that is so, then the image of a human face alone should be 
 [https://torahapp.org/share/book/Maharam%20on%20Avodah%20Zarah/r/61b:2](https://torahapp.org/share/book/Maharam%20on%20Avodah%20Zarah/r/61b:2)
 
 
-**
-השוכר** פרק חמישי :
+**השוכר** פרק חמישי :
 
 
 

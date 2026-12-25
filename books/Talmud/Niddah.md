@@ -1918,7 +1918,7 @@ The Gemara answers: The level of purity required for non-sacred food items that 
 **מַתְנִי'** רַבִּי אֱלִיעֶזֶר אוֹמֵר: אַרְבַּע נָשִׁים דַּיָּין שְׁעָתָן — בְּתוּלָה, מְעוּבֶּרֶת, מְנִיקָה, וּזְקֵינָה. אָמַר רַבִּי יְהוֹשֻׁעַ: אֲנִי לֹא שָׁמַעְתִּי אֶלָּא בְּתוּלָה.
 
 
-**MISHNA:** **Rabbi Eliezer says:** Unlike the women with regard to whom it was taught that they transmit impurity retroactively, there are **four women** who discern menstrual blood and **their time is sufficient,** i.e., they transmit impurity only from the moment that they saw the blood: **A virgin, a pregnant woman, a nursing woman, and an elderly woman. Rabbi Yehoshua says: I heard** this *halakha* from my teachers **only** with regard to **a virgin,**
+**MISHNA: Rabbi Eliezer says:** Unlike the women with regard to whom it was taught that they transmit impurity retroactively, there are **four women** who discern menstrual blood and **their time is sufficient,** i.e., they transmit impurity only from the moment that they saw the blood: **A virgin, a pregnant woman, a nursing woman, and an elderly woman. Rabbi Yehoshua says: I heard** this *halakha* from my teachers **only** with regard to **a virgin,**
 
 
 
@@ -3317,7 +3317,7 @@ The Gemara presents **another version** of Rav Huna’s statement. **Rav Huna sa
 **מַתְנִי'** אַף עַל פִּי שֶׁאָמְרוּ דַּיָּהּ שְׁעָתָהּ, צְרִיכָה לִהְיוֹת בּוֹדֶקֶת, חוּץ מִן הַנִּדָּה וְהַיּוֹשֶׁבֶת עַל דַּם טוֹהַר.
 
 
-**MISHNA:** **Although** the Rabbis **said** that for a woman with a fixed menstrual cycle **her time is sufficient** and she does not transmit impurity retroactively, **she is required to examine herself** each day to ensure that she is ritually pure and will not impurify pure items that she is handling. All women must examine themselves each day **except for a menstruating woman,** whose impure status is known, **and** a woman after childbirth **who is observing** the period of the **blood of purity,** whose ritually pure status is known even if she experiences bleeding.
+**MISHNA: Although** the Rabbis **said** that for a woman with a fixed menstrual cycle **her time is sufficient** and she does not transmit impurity retroactively, **she is required to examine herself** each day to ensure that she is ritually pure and will not impurify pure items that she is handling. All women must examine themselves each day **except for a menstruating woman,** whose impure status is known, **and** a woman after childbirth **who is observing** the period of the **blood of purity,** whose ritually pure status is known even if she experiences bleeding.
 
 
 ###### Niddah 11a:8
@@ -5021,7 +5021,7 @@ The Gemara notes: **And Reish Lakish similarly says,** like Rav, that the woman 
 **מַתְנִי'** כׇּל הַנָּשִׁים בְּחֶזְקַת טׇהֳרָה לְבַעְלֵיהֶן, הַבָּאִין מִן הַדֶּרֶךְ — נְשֵׁיהֶן לָהֶן בְּחֶזְקַת טׇהֳרָה.
 
 
-**MISHNA:** **All women have the presumptive status of purity for their husbands,** and therefore one is not required to ascertain whether his wife is ritually pure before engaging in intercourse with her. Even with regard to husbands **returning from a journey,** if their wives were ritually pure when they left, **their wives have the presumptive status of purity for them.**
+**MISHNA: All women have the presumptive status of purity for their husbands,** and therefore one is not required to ascertain whether his wife is ritually pure before engaging in intercourse with her. Even with regard to husbands **returning from a journey,** if their wives were ritually pure when they left, **their wives have the presumptive status of purity for them.**
 
 
 ###### Niddah 15a:17
@@ -5032,7 +5032,7 @@ The Gemara notes: **And Reish Lakish similarly says,** like Rav, that the woman 
 **גְּמָ'** לְמָה לֵיהּ לְמִתְנֵי ״הַבָּאִין מִן הַדֶּרֶךְ״? סָלְקָא דַעְתָּךְ אָמֵינָא: הָנֵי מִילֵּי הֵיכָא דְּאִיתֵיהּ בְּמָתָא, דְּרָמְיָא אַנַּפְשַׁהּ וּבָדְקָה, אֲבָל הֵיכָא דְּלֵיתֵיהּ בְּמָתָא, דְּלָא רָמְיָא אַנַּפְשַׁהּ — לָא. קָא מַשְׁמַע לַן.
 
 
-**GEMARA:** **Why** does the *tanna* of the mishna need **to teach** the *halakha* of husbands **returning from a journey?** In what manner are they different from other husbands? The Gemara explains that it might **enter your mind to say: This statement,** that women have the presumptive status of purity, applies only in a case **where** the husband **is in the city** of his residence, **as** the woman **takes upon herself** the responsibility of being ready for her husband at all times, **and** therefore **she examines** herself. **But** in a case **where** the husband **is not in the city, since she does not take upon herself** the responsibility of being constantly ready for him, perhaps she should **not** have the presumptive status of purity. Therefore, the *tanna* of the mishna **teaches us** that even in this case she has a presumptive status of purity.
+**GEMARA: Why** does the *tanna* of the mishna need **to teach** the *halakha* of husbands **returning from a journey?** In what manner are they different from other husbands? The Gemara explains that it might **enter your mind to say: This statement,** that women have the presumptive status of purity, applies only in a case **where** the husband **is in the city** of his residence, **as** the woman **takes upon herself** the responsibility of being ready for her husband at all times, **and** therefore **she examines** herself. **But** in a case **where** the husband **is not in the city, since she does not take upon herself** the responsibility of being constantly ready for him, perhaps she should **not** have the presumptive status of purity. Therefore, the *tanna* of the mishna **teaches us** that even in this case she has a presumptive status of purity.
 
 
 ###### Niddah 15a:18
@@ -5489,7 +5489,7 @@ The Gemara clarifies its suggestion: **What, is it not** the case that these Sag
 **מַתְנִי'** בֵּית שַׁמַּאי אוֹמְרִים: צְרִיכָה שְׁנֵי עֵדִים עַל כׇּל תַּשְׁמִישׁ וְתַשְׁמִישׁ, אוֹ תְּשַׁמֵּשׁ לְאוֹר הַנֵּר. בֵּית הִלֵּל אוֹמְרִים: דַּיָּהּ בִּשְׁנֵי עֵדִים כׇּל הַלַּיְלָה.
 
 
-**MISHNA:** **Beit Shammai say:** A woman is **required** to examine herself with **two cloths,** once before and once after **each and every** act of **intercourse** in which she engages throughout the night, and she must inspect them for blood the following morning, **or** she must **engage in intercourse by the light of a lamp** and inspect the cloths before and after each act of intercourse. **Beit Hillel say:** She is not required to examine herself between each act of intercourse. Rather, it is **sufficient** for her to examine herself **with two cloths throughout the night,** once before the first act of intercourse and once after the final act of intercourse.
+**MISHNA: Beit Shammai say:** A woman is **required** to examine herself with **two cloths,** once before and once after **each and every** act of **intercourse** in which she engages throughout the night, and she must inspect them for blood the following morning, **or** she must **engage in intercourse by the light of a lamp** and inspect the cloths before and after each act of intercourse. **Beit Hillel say:** She is not required to examine herself between each act of intercourse. Rather, it is **sufficient** for her to examine herself **with two cloths throughout the night,** once before the first act of intercourse and once after the final act of intercourse.
 
 
 
@@ -5982,7 +5982,7 @@ Therefore, **even** if the earthenware vessel was **full** of items as small as 
 **גְּמָ'** רָמֵי בַּר שְׁמוּאֵל וְרַב יִצְחָק בְּרֵיהּ דְּרַב יְהוּדָה תְּנוֹ נִדָּה בֵּי רַב הוּנָא. אַשְׁכְּחִינְהוּ רַבָּה בַּר רַב הוּנָא דְּיָתְבִי וְקָאָמְרִי: הַחֶדֶר מִבִּפְנִים, וְהַפְּרוֹזְדוֹר מִבַּחוּץ, וַעֲלִיָּיה בְּנוּיָה עַל שְׁתֵּיהֶן, וְלוּל פָּתוּחַ בֵּין עֲלִיָּיה לַפְּרוֹזְדוֹר.
 
 
-**GEMARA:** **Rami bar Shmuel and Rav Yitzḥak, son of Rav Yehuda, were learning** tractate ***Nidda*** in **the study hall of Rav Huna. Rabba bar Rav Huna found them sitting and saying** an interpretation of this mishna: **The room,** i.e., the uterus, is the **inner** part of the reproductive organs, **and the corridor** is the **outer** part. **And the upper story,** the bladder, **is built,** i.e., found, **above them both. And** there is **an open vestibule between** the **upper story and the corridor.**
+**GEMARA: Rami bar Shmuel and Rav Yitzḥak, son of Rav Yehuda, were learning** tractate ***Nidda*** in **the study hall of Rav Huna. Rabba bar Rav Huna found them sitting and saying** an interpretation of this mishna: **The room,** i.e., the uterus, is the **inner** part of the reproductive organs, **and the corridor** is the **outer** part. **And the upper story,** the bladder, **is built,** i.e., found, **above them both. And** there is **an open vestibule between** the **upper story and the corridor.**
 
 
 ###### Niddah 17b:5
@@ -9968,7 +9968,7 @@ The Gemara asks: **But according to Rabbi Shimon, who said** that an offspring w
 **גְּמָ'** תָּנוּ רַבָּנַן: שִׁלְיָא — תְּחִלָּתָהּ דּוֹמָה לְחוּט שֶׁל עֵרֶב, וְסוֹפָהּ דּוֹמָה כְּתוֹרְמוֹס, וַחֲלוּלָה כַּחֲצוֹצֶרֶת, וְאֵין שִׁלְיָא פְּחוּתָה מִטֶּפַח. רַבִּי שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: שִׁלְיָא דּוֹמֶה לְקוּרְקְבָן שֶׁל תַּרְנְגוֹלִין, שֶׁהַדַּקִּין יוֹצְאִין מִמֶּנָּה.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* with regard to the appearance of the afterbirth: At **the outset of** the pregnancy, the **afterbirth** is so thin that it is **similar to a string of the woof, and** at the **end of** the pregnancy it is much wider, **similar** in width **to a lupine. And** the afterbirth is **hollow like a trumpet, and there is no afterbirth** whose length is **less than a handbreadth. Rabbi Shimon ben Gamliel says: An afterbirth is similar to the craw of roosters, from which the small** intestine **emerges.**
+**GEMARA: The Sages taught** in a *baraita* with regard to the appearance of the afterbirth: At **the outset of** the pregnancy, the **afterbirth** is so thin that it is **similar to a string of the woof, and** at the **end of** the pregnancy it is much wider, **similar** in width **to a lupine. And** the afterbirth is **hollow like a trumpet, and there is no afterbirth** whose length is **less than a handbreadth. Rabbi Shimon ben Gamliel says: An afterbirth is similar to the craw of roosters, from which the small** intestine **emerges.**
 
 
 ###### Niddah 26a:13
@@ -11196,7 +11196,7 @@ The Gemara asks: **But doesn’t** the mishna **teach** that the fetus emerged i
 **גְּמָ'** אָמַר רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי: עָבְרָה נָהָר וְהִפִּילָה — מְבִיאָה קׇרְבָּן וְנֶאֱכָל, הַלֵּךְ אַחַר רוֹב נָשִׁים, וְרוֹב נָשִׁים וָלָד מְעַלְּיָא יָלְדָן.
 
 
-**GEMARA:** **Rabbi Yehoshua ben Levi says:** With regard to a pregnant woman who **passed across a river and she discharged** her fetus into the river, and she does not know whether the fetus was fully formed, **she brings** the **offering** of a woman after childbirth, which is a burnt offering and a sin offering. **And** the sin offering, which is a bird, **is eaten** after the nape of its neck has been pinched, in the manner of a regular bird sin offering. This is the *halakha* despite the uncertainty that this fetus might not have been fully formed, in which case the woman would not be obligated to bring this offering, and a bird that is not an offering may not be eaten if its nape was pinched. Rabbi Yehoshua ben Levi explains the reasoning behind this ruling: One must **follow the majority of** pregnant **women, and most** pregnant **women give birth to full-fledged offspring.**
+**GEMARA: Rabbi Yehoshua ben Levi says:** With regard to a pregnant woman who **passed across a river and she discharged** her fetus into the river, and she does not know whether the fetus was fully formed, **she brings** the **offering** of a woman after childbirth, which is a burnt offering and a sin offering. **And** the sin offering, which is a bird, **is eaten** after the nape of its neck has been pinched, in the manner of a regular bird sin offering. This is the *halakha* despite the uncertainty that this fetus might not have been fully formed, in which case the woman would not be obligated to bring this offering, and a bird that is not an offering may not be eaten if its nape was pinched. Rabbi Yehoshua ben Levi explains the reasoning behind this ruling: One must **follow the majority of** pregnant **women, and most** pregnant **women give birth to full-fledged offspring.**
 
 
 ###### Niddah 29a:19
@@ -13277,7 +13277,7 @@ Rav Pappa raised an objection to Rav Shimi bar Ashi: **And let** one **derive** 
 **גְּמָ'** אִיבַּעְיָא לְהוּ: סְתָמָא מַאי? תָּא שְׁמַע: בְּנוֹת צַדּוּקִין, בִּזְמַן שֶׁנּוֹהֲגוֹת לָלֶכֶת בְּדַרְכֵי אֲבוֹתֵיהֶן — הֲרֵי הֵן כְּכוּתִיּוֹת. הָא סְתָמָא — כְּיִשְׂרְאֵלִיּוֹת! אֵימָא סֵיפָא: פֵּרְשׁוּ לָלֶכֶת בְּדַרְכֵי יִשְׂרָאֵל — הֲרֵי הֵן כְּיִשְׂרְאֵלִיּוֹת. הָא סְתָמָא — כְּכוּתִיּוֹת! אֶלָּא מֵהָא לֵיכָּא לְמִשְׁמַע מִינַּהּ.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: **What** is the *halakha* in **an unspecified** case, i.e., when the custom of a Sadducee woman is unknown? The Gemara suggests: **Come** and **hear** evidence from the mishna: With regard to **Sadducee girls, when they are accustomed to follow in the ways of their** Sadducee **ancestors their** status **is like** that of **Samaritan women.** It can be inferred from the mishna **that** in **an unspecified** case their status **is like** that of **a Jewish woman.** The Gemara rejects this suggestion: **Say the latter clause:** If the Sadducee women **abandoned** the customs of their ancestors in order **to follow in the ways of the Jewish people their** status **is like** that of **a Jewish woman.** One may infer from this **that** in **an unspecified** case their status **is like** that of **Samaritan women. Rather, no** inference is **to be learned from this** mishna.
+**GEMARA: A dilemma was raised before** the Sages: **What** is the *halakha* in **an unspecified** case, i.e., when the custom of a Sadducee woman is unknown? The Gemara suggests: **Come** and **hear** evidence from the mishna: With regard to **Sadducee girls, when they are accustomed to follow in the ways of their** Sadducee **ancestors their** status **is like** that of **Samaritan women.** It can be inferred from the mishna **that** in **an unspecified** case their status **is like** that of **a Jewish woman.** The Gemara rejects this suggestion: **Say the latter clause:** If the Sadducee women **abandoned** the customs of their ancestors in order **to follow in the ways of the Jewish people their** status **is like** that of **a Jewish woman.** One may infer from this **that** in **an unspecified** case their status **is like** that of **Samaritan women. Rather, no** inference is **to be learned from this** mishna.
 
 
 ###### Niddah 33b:17
@@ -17471,7 +17471,7 @@ The Gemara relates that the Sages **asked the *tanna’im*,** i.e., those who re
 **מַתְנִי'** תִּנוֹקֶת בַּת יוֹם אֶחָד — מִטַּמְּאָה בְּנִדָּה. בַּת עֲשָׂרָה יָמִים — מִטַּמְּאָה בְּזִיבָה.
 
 
-**MISHNA:** **A baby girl,** even one who is **one day old,** who experiences an emission of blood, **becomes impure with** the impurity of **a menstruating woman.** A baby girl who is **ten days old** who experiences an emission of blood for three consecutive days after the conclusion of the seven days fit for menstruation **becomes impure with** the impurity of ***ziva*,** and is therefore obligated to observe seven clean days before immersion.
+**MISHNA: A baby girl,** even one who is **one day old,** who experiences an emission of blood, **becomes impure with** the impurity of **a menstruating woman.** A baby girl who is **ten days old** who experiences an emission of blood for three consecutive days after the conclusion of the seven days fit for menstruation **becomes impure with** the impurity of ***ziva*,** and is therefore obligated to observe seven clean days before immersion.
 
 
 ###### Niddah 43b:28
@@ -17785,7 +17785,7 @@ The Gemara comments: **In accordance with whose** opinion is this stated? It is 
 **מַתְנִי'** בַּת שָׁלֹשׁ שָׁנִים וְיוֹם אֶחָד — מִתְקַדֶּשֶׁת בְּבִיאָה, וְאִם בָּא עָלֶיהָ יָבָם — קְנָאָהּ, וְחַיָּיבִין עָלֶיהָ מִשּׁוּם אֵשֶׁת אִישׁ,
 
 
-**MISHNA:** **A girl** who is **three years and one day old,** whose father arranged her betrothal, **is betrothed through intercourse,** as the halakhic status of intercourse with her is that of intercourse in all halakhic senses. **And** in a case where the childless husband of a girl three years and one day old dies, **if** his brother the ***yavam* engages in intercourse with her, he acquires her** as his wife; **and** if she is married, a man other than her husband **is liable for** engaging in intercourse with **her due to** violation of the prohibition against intercourse with **a married woman.**
+**MISHNA: A girl** who is **three years and one day old,** whose father arranged her betrothal, **is betrothed through intercourse,** as the halakhic status of intercourse with her is that of intercourse in all halakhic senses. **And** in a case where the childless husband of a girl three years and one day old dies, **if** his brother the ***yavam* engages in intercourse with her, he acquires her** as his wife; **and** if she is married, a man other than her husband **is liable for** engaging in intercourse with **her due to** violation of the prohibition against intercourse with **a married woman.**
 
 
 ###### Niddah 44b:10
@@ -17829,7 +17829,7 @@ If the girl is **less than that** age, younger than three years and one day, the
 **גְּמָ'** תָּנוּ רַבָּנַן: בַּת שָׁלֹשׁ שָׁנִים מִתְקַדֶּשֶׁת בְּבִיאָה, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: בַּת שָׁלֹשׁ שָׁנִים וְיוֹם אֶחָד. מַאי בֵּינַיְיהוּ? אָמְרִי דְּבֵי רַבִּי יַנַּאי: עֶרֶב רֹאשׁ הַשָּׁנָה אִיכָּא בֵּינַיְיהוּ.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **A girl** who is **three years** old **is betrothed through intercourse;** this is **the statement of Rabbi Meir. And the Rabbis say:** She must be **three years and one day old.** The Gemara asks: **What** is the difference **between** their opinions, as both agree that she cannot be betrothed before the age of three? The Sages **of the school of Rabbi Yannai said:** There is a difference **between** their opinions in the case of a girl on **the eve of the first day of** the fourth **year** of her life. According to Rabbi Meir, she can be betrothed through intercourse, as on this day three years are complete, whereas the Rabbis maintain that she cannot be betrothed in this manner, as she has not yet entered the first day of her fourth year.
+**GEMARA: The Sages taught** in a *baraita*: **A girl** who is **three years** old **is betrothed through intercourse;** this is **the statement of Rabbi Meir. And the Rabbis say:** She must be **three years and one day old.** The Gemara asks: **What** is the difference **between** their opinions, as both agree that she cannot be betrothed before the age of three? The Sages **of the school of Rabbi Yannai said:** There is a difference **between** their opinions in the case of a girl on **the eve of the first day of** the fourth **year** of her life. According to Rabbi Meir, she can be betrothed through intercourse, as on this day three years are complete, whereas the Rabbis maintain that she cannot be betrothed in this manner, as she has not yet entered the first day of her fourth year.
 
 
 ###### Niddah 44b:14
@@ -18933,7 +18933,7 @@ According to this *baraita*, the separation of *ḥalla* is an obligation by Tor
 **מַתְנִי'** מָשָׁל מָשְׁלוּ חֲכָמִים בָּאִשָּׁה — ״פַּגָּה״, ״בּוֹחַל״, וָ״צֶמֶל״. ״פַּגָּה״ — עוֹדָהּ תִּינוֹקֶת, ״בּוֹחַל״ — אֵלּוּ יְמֵי נְעוּרֶיהָ.
 
 
-**MISHNA:** **The Sages stated a parable** based on the development of the fruit of a fig tree with regard to the three stages of development **in a woman:** Minority, young womanhood, and grown womanhood. **An unripe fig, a ripening fig, and a ripe fig. An unripe fig** represents the stage when **she is still a child** and has not yet developed the signs of puberty; **a ripening fig** represents **the days of her young womanhood,** when she reaches twelve years and one day and has developed two pubic hairs.
+**MISHNA: The Sages stated a parable** based on the development of the fruit of a fig tree with regard to the three stages of development **in a woman:** Minority, young womanhood, and grown womanhood. **An unripe fig, a ripening fig, and a ripe fig. An unripe fig** represents the stage when **she is still a child** and has not yet developed the signs of puberty; **a ripening fig** represents **the days of her young womanhood,** when she reaches twelve years and one day and has developed two pubic hairs.
 
 
 ###### Niddah 47a:10
@@ -19767,7 +19767,7 @@ The Gemara answers: It is necessary for the *tanna* to state that the *halakha* 
 **מַתְנִי'** כַּיּוֹצֵא בוֹ, כׇּל כְּלִי חֶרֶס שֶׁהוּא מַכְנִיס — מוֹצִיא, וְיֵשׁ שֶׁמּוֹצִיא וְאֵינוֹ מַכְנִיס.
 
 
-**MISHNA:** **Similar to** the order of the appearance of the signs of puberty in a girl, where it is impossible for the upper sign to appear before the lower sign, there is an analogous principle with regard to the mutual dependency of two items: **Any earthenware vessel** with a hole **that enables entry** of liquid into the vessel certainly **enables exit** of liquid through that hole, and it thereby ceases to be a vessel fit for sanctification of the waters mixed with the ashes of the red heifer. **And there are** holes **that enable exit** of liquids from the earthenware vessels **but do not enable entry** of liquids from outside the vessel, and therefore it remains a vessel.
+**MISHNA: Similar to** the order of the appearance of the signs of puberty in a girl, where it is impossible for the upper sign to appear before the lower sign, there is an analogous principle with regard to the mutual dependency of two items: **Any earthenware vessel** with a hole **that enables entry** of liquid into the vessel certainly **enables exit** of liquid through that hole, and it thereby ceases to be a vessel fit for sanctification of the waters mixed with the ashes of the red heifer. **And there are** holes **that enable exit** of liquids from the earthenware vessels **but do not enable entry** of liquids from outside the vessel, and therefore it remains a vessel.
 
 
 ###### Niddah 49a:6
@@ -19957,7 +19957,7 @@ Therefore, **the verse states:** “And he who sits on any object **whereon the 
 **מַתְנִי'** כׇּל הָרָאוּי לָדוּן דִּינֵי נְפָשׁוֹת — רָאוּי לָדוּן דִּינֵי מָמוֹנוֹת, וְיֵשׁ שֶׁרָאוּי לָדוּן דִּינֵי מָמוֹנוֹת וְאֵינוֹ רָאוּי לָדוּן דִּינֵי נְפָשׁוֹת.
 
 
-**MISHNA:** **Any** person **who is fit to adjudicate** cases of **capital law is fit to adjudicate** cases of **monetary law, and there are** those **who are fit to adjudicate** cases of **monetary law but are unfit to adjudicate** cases of **capital law.**
+**MISHNA: Any** person **who is fit to adjudicate** cases of **capital law is fit to adjudicate** cases of **monetary law, and there are** those **who are fit to adjudicate** cases of **monetary law but are unfit to adjudicate** cases of **capital law.**
 
 
 ###### Niddah 49b:13
@@ -19968,7 +19968,7 @@ Therefore, **the verse states:** “And he who sits on any object **whereon the 
 **גְּמָ'** אָמַר רַב יְהוּדָה: לְאֵתוֹיֵי מַמְזֵר.
 
 
-**GEMARA:** **Rav Yehuda said:** The statement of the mishna that some are fit to adjudicate cases of monetary law but are unfit to adjudicate cases of capital law serves **to add** the case of **a *mamzer*.** Although he may not adjudicate cases of capital law, nevertheless he may adjudicate cases of monetary law.
+**GEMARA: Rav Yehuda said:** The statement of the mishna that some are fit to adjudicate cases of monetary law but are unfit to adjudicate cases of capital law serves **to add** the case of **a *mamzer*.** Although he may not adjudicate cases of capital law, nevertheless he may adjudicate cases of monetary law.
 
 
 ###### Niddah 49b:14
@@ -20012,7 +20012,7 @@ The Gemara explains: **And** both additions **are necessary. As, if** the *mishn
 **מַתְנִי'** כׇּל הַכָּשֵׁר לָדוּן — כָּשֵׁר לְהָעִיד, וְיֵשׁ שֶׁכָּשֵׁר לְהָעִיד וְאֵינוֹ כָּשֵׁר לָדוּן.
 
 
-**MISHNA:** **Any** person **who is fit to adjudicate** a case and serve as a judge **is fit to testify** as a witness, **and there are** those **who are fit to testify but are not fit to adjudicate.**
+**MISHNA: Any** person **who is fit to adjudicate** a case and serve as a judge **is fit to testify** as a witness, **and there are** those **who are fit to testify but are not fit to adjudicate.**
 
 
 ###### Niddah 49b:18
@@ -20114,7 +20114,7 @@ The Gemara asks: **And** in **what** manner is **the strength of that unattribut
 **מַתְנִי'** כֹּל שֶׁחַיָּיב בַּמַּעַשְׂרוֹת — מִטַּמֵּא טוּמְאַת אֳוכָלִין, וְיֵשׁ שֶׁמִּטַּמֵּא טוּמְאַת אֳוכָלִין וְאֵינוֹ חַיָּיב בַּמַּעַשְׂרוֹת.
 
 
-**MISHNA:** **Any** food from **which** one is **obligated to** separate **tithes becomes impure with the ritual impurity of food; and there is** food **that becomes impure with the ritual impurity of food but** from **which one is not obligated to** separate **tithes.**
+**MISHNA: Any** food from **which** one is **obligated to** separate **tithes becomes impure with the ritual impurity of food; and there is** food **that becomes impure with the ritual impurity of food but** from **which one is not obligated to** separate **tithes.**
 
 
 ###### Niddah 50a:9
@@ -20852,7 +20852,7 @@ fragrant **spices.**
 **מַתְנִי'** תִּינוֹקֶת שֶׁהֵבִיאָה שְׁתֵּי שְׂעָרוֹת — אוֹ חוֹלֶצֶת אוֹ מִתְיַבֶּמֶת, וְחַיֶּיבֶת בְּכׇל מִצְוֹת הָאֲמוּרוֹת בַּתּוֹרָה.
 
 
-**MISHNA:** **A young girl who** reached the age of puberty and **grew two** pubic **hairs** is an adult. If her childless husband dies, **she either performs *ḥalitza*** and is thereby permitted to marry anyone, **or enters into levirate marriage** with her husband’s brother. **And** furthermore, such a girl is **obligated to** fulfill **all the mitzvot stated in the Torah** in which women are obligated.
+**MISHNA: A young girl who** reached the age of puberty and **grew two** pubic **hairs** is an adult. If her childless husband dies, **she either performs *ḥalitza*** and is thereby permitted to marry anyone, **or enters into levirate marriage** with her husband’s brother. **And** furthermore, such a girl is **obligated to** fulfill **all the mitzvot stated in the Torah** in which women are obligated.
 
 
 ###### Niddah 52a:3
@@ -21207,7 +21207,7 @@ Rabbi Shimon continued: **When I reached Rabbi Akiva,** and I said what I had be
 **גְּמָ'** אָמַר רַב חִסְדָּא, אָמַר מָר עוּקְבָא: הֲלָכָה כְּדִבְרֵי כּוּלָּן לְהַחֲמִיר.
 
 
-**GEMARA:** **Rav Ḥisda says** that **Mar Ukva says** with regard to the various opinions in the mishna on the measure of hairs: The ***halakha*** is **in accordance with the statements of all of them to be stringent.** One should consider it hair only if all of the criteria are met, or consider it to be hair if any one condition is met, depending on which standard yields the more stringent result.
+**GEMARA: Rav Ḥisda says** that **Mar Ukva says** with regard to the various opinions in the mishna on the measure of hairs: The ***halakha*** is **in accordance with the statements of all of them to be stringent.** One should consider it hair only if all of the criteria are met, or consider it to be hair if any one condition is met, depending on which standard yields the more stringent result.
 
 
 ###### Niddah 52b:10
@@ -22052,7 +22052,7 @@ In the case of a woman whose set pattern is that **ten days** she is **impure an
 מַתְנִי' **דַּם** הַנִּדָּה, וּבְשַׂר הַמֵּת — מְטַמְּאִין לַחִין, וּמְטַמְּאִין יְבֵשִׁין. אֲבָל הַזּוֹב, וְהַנִּיעַ, וְהָרוֹק, וְהַשֶּׁרֶץ, וְהַנְּבֵלָה, (והשכבת) [וְשִׁכְבַת] זֶרַע — מְטַמְּאִין לַחִין, וְאֵין מְטַמְּאִין יְבֵשִׁין. וְאִם יְכוֹלִין לְהִשָּׁרוֹת וְלַחְזוֹר לִכְמוֹת שֶׁהֵן — מְטַמְּאִין לַחִין וּמְטַמְּאִין יְבֵשִׁין.
 
 
-**MISHNA:** **The blood of a menstruating woman and the flesh of a corpse transmit impurity** by contact and by carrying when they are **moist, and** likewise **transmit impurity** when they are **dry. But** with regard to **the** gonorrhea-like **discharge of a *zav* [*ziva*], and the mucus and the saliva** of a *zav*, **and** the carcass of **a creeping animal, and an animal carcass, and semen,** all **transmit impurity** when they are **moist but do not transmit impurity** when they are **dry. And if one could soak** those dry substances in water **and** thereby **restore** them **to their** previous **state, they transmit impurity** when **moist and transmit impurity** when **dry.**
+**MISHNA: The blood of a menstruating woman and the flesh of a corpse transmit impurity** by contact and by carrying when they are **moist, and** likewise **transmit impurity** when they are **dry. But** with regard to **the** gonorrhea-like **discharge of a *zav* [*ziva*], and the mucus and the saliva** of a *zav*, **and** the carcass of **a creeping animal, and an animal carcass, and semen,** all **transmit impurity** when they are **moist but do not transmit impurity** when they are **dry. And if one could soak** those dry substances in water **and** thereby **restore** them **to their** previous **state, they transmit impurity** when **moist and transmit impurity** when **dry.**
 
 
 ###### Niddah 54b:11
@@ -22966,7 +22966,7 @@ The Gemara asks: With regard to the moist carcass of **a creeping animal as well
 **מַתְנִי'** כׇּל הַכְּתָמִין הַבָּאִין מֵרְקָם — טְהוֹרִין, רַבִּי יְהוּדָה מְטַמֵּא מִפְּנֵי שֶׁהֵם גֵּרִים וְטוֹעִין. הַבָּאִין מִבֵּין הַגּוֹיִם — טְהוֹרִין, מִבֵּין יִשְׂרָאֵל וּמִבֵּין הַכּוּתִים — רַבִּי מֵאִיר מְטַמֵּא, וַחֲכָמִים מְטַהֲרִים מִפְּנֵי שֶׁלֹּא נֶחְשְׁדוּ עַל כִּתְמֵיהֶן.
 
 
-**MISHNA:** **Any** blood **stains** on garments **that come from** the town of **Rekem are ritually pure,** as most of the residents there are gentiles, and the blood stains of gentile women are not ritually impure. **Rabbi Yehuda deems** those stains **impure because** in his opinion the residents of Rekem are not gentiles; rather, **they are converts** whose halakhic status is that of Jews, **but they are misguided** and do not put away their bloodstained garments. The blood stains on garments **that come from among the gentiles are ritually pure.** With regard to blood stains on garments that come **from among the Jews and from among the Samaritans, Rabbi Meir deems** them **impure,** as they may have come from the Jews. **And the Rabbis deem** them **ritually pure due to** the fact **that** Jews **are not suspected of** failing to put away **their** garments on which there are blood **stains.**
+**MISHNA: Any** blood **stains** on garments **that come from** the town of **Rekem are ritually pure,** as most of the residents there are gentiles, and the blood stains of gentile women are not ritually impure. **Rabbi Yehuda deems** those stains **impure because** in his opinion the residents of Rekem are not gentiles; rather, **they are converts** whose halakhic status is that of Jews, **but they are misguided** and do not put away their bloodstained garments. The blood stains on garments **that come from among the gentiles are ritually pure.** With regard to blood stains on garments that come **from among the Jews and from among the Samaritans, Rabbi Meir deems** them **impure,** as they may have come from the Jews. **And the Rabbis deem** them **ritually pure due to** the fact **that** Jews **are not suspected of** failing to put away **their** garments on which there are blood **stains.**
 
 
 ###### Niddah 56b:12
@@ -23076,7 +23076,7 @@ The Gemara continues paraphrasing the mishna: With regard to blood stains **that
 **מַתְנִי'** כׇּל הַכְּתָמִים הַנִּמְצָאִים בְּכׇל מָקוֹם — טְהוֹרִין, חוּץ מִן הַנִּמְצָאִים בַּחֲדָרִים, וּבִסְבִיבוֹת בֵּית הַטְּמָאוֹת.
 
 
-**MISHNA:** **All** blood **stains** on garments **that are found anywhere** where Jews and gentiles reside **are ritually pure,** since they must not belong to Jews, who put away their stained garments. This is the *halakha* **except for** the stained garments **that are found in the** inner **rooms** of the house, as these might be garments that the Jews put away there; **and** except for the stained garments found **in proximity to the house of impurity,** i.e., the room that women used when they were impure due to menstruation.
+**MISHNA: All** blood **stains** on garments **that are found anywhere** where Jews and gentiles reside **are ritually pure,** since they must not belong to Jews, who put away their stained garments. This is the *halakha* **except for** the stained garments **that are found in the** inner **rooms** of the house, as these might be garments that the Jews put away there; **and** except for the stained garments found **in proximity to the house of impurity,** i.e., the room that women used when they were impure due to menstruation.
 
 
 ###### Niddah 56b:22
@@ -23811,7 +23811,7 @@ The *baraita* elaborates: **How so?** If **she passed through a marketplace of b
 **מַתְנִי'** וְתוֹלָה בְּכׇל דָּבָר שֶׁהִיא יְכוֹלָה לִתְלוֹת. שָׁחֲטָה בְּהֵמָה, חַיָּה וָעוֹף, נִתְעַסְּקָה בִּכְתָמִים, אוֹ שֶׁיָּשְׁבָה בְּצַד הָעֲסוּקִין בָּהֶן, הָרְגָה מַאֲכוֹלֶת — הֲרֵי זוֹ תּוֹלָה בָּהּ.
 
 
-**MISHNA:** **And** a woman who discovers a blood stain on her body or her garment **may attribute** its existence **to any matter to which she can attribute** it: If she **slaughtered a domesticated animal, an undomesticated animal, or a bird;** or if she **was occupied with** the removal of blood **stains** from the garments of other women or from her own garment, from any source, such as blood that originated from a wound elsewhere on her body or even her own menstrual blood from a prior menstrual cycle; **or if she sat alongside** others **who were occupied with** removing blood stains; or if **she killed a louse;** in all of these cases, **that** woman **may attribute** the blood stain **to it.**
+**MISHNA: And** a woman who discovers a blood stain on her body or her garment **may attribute** its existence **to any matter to which she can attribute** it: If she **slaughtered a domesticated animal, an undomesticated animal, or a bird;** or if she **was occupied with** the removal of blood **stains** from the garments of other women or from her own garment, from any source, such as blood that originated from a wound elsewhere on her body or even her own menstrual blood from a prior menstrual cycle; **or if she sat alongside** others **who were occupied with** removing blood stains; or if **she killed a louse;** in all of these cases, **that** woman **may attribute** the blood stain **to it.**
 
 
 ###### Niddah 58b:5
@@ -24463,7 +24463,7 @@ If **they sat on a stone bench or on the bench [*ha’itzteva*] of a bathhouse,*
 **גְּמָ'** אָמַר רַב: בְּנׇכְרִית
 
 
-**GEMARA:** **Rav says:** The ruling of the mishna is stated **with regard to a gentile woman**
+**GEMARA: Rav says:** The ruling of the mishna is stated **with regard to a gentile woman**
 
 
 
@@ -26107,7 +26107,7 @@ If **she deviated** from the norm **to see** the flow of blood **on** the **twen
 **גְּמָ'** אִיתְּמַר, רָאֲתָה יוֹם חֲמִשָּׁה עָשָׂר לְחֹדֶשׁ זֶה, וְיוֹם שִׁשָּׁה עָשָׂר לְחֹדֶשׁ זֶה, וְיוֹם שִׁבְעָה עָשָׂר לְחֹדֶשׁ זֶה — רַב אָמַר: קָבְעָה לָהּ וֶסֶת לְדִילּוּג, וּשְׁמוּאֵל אָמַר: עַד שֶׁתְּשַׁלֵּשׁ בְּדִילּוּג.
 
 
-**GEMARA:** **It was stated:** If a woman **saw** menstrual blood on the **fifteenth of this month, and** on the **sixteenth of** the **month** after **that, and** on the **seventeenth of** the **month** after **that, Rav says: She has** thereby **determined her** menstrual **cycle by skipping,** i.e., as a month and a day. **And Shmuel says:** Her menstrual cycle is not determined **until she skips** a day **three times.** According to Shmuel, as the cycle is established in this case not by the date itself but by the pattern of one additional day every month, the pattern is established only when this occurs three consecutive times, i.e., when she menstruates on the fourth occasion.
+**GEMARA: It was stated:** If a woman **saw** menstrual blood on the **fifteenth of this month, and** on the **sixteenth of** the **month** after **that, and** on the **seventeenth of** the **month** after **that, Rav says: She has** thereby **determined her** menstrual **cycle by skipping,** i.e., as a month and a day. **And Shmuel says:** Her menstrual cycle is not determined **until she skips** a day **three times.** According to Shmuel, as the cycle is established in this case not by the date itself but by the pattern of one additional day every month, the pattern is established only when this occurs three consecutive times, i.e., when she menstruates on the fourth occasion.
 
 
 ###### Niddah 64a:2
@@ -26286,7 +26286,7 @@ If the **thirtieth day arrived and she saw** a flow of blood, and then the **twe
 **מַתְנִי'** נָשִׁים בִּבְתוּלֵיהֶם כִּגְפָנִים, יֵשׁ גֶּפֶן שֶׁיֵּינָהּ אָדוֹם, וְיֵשׁ גֶּפֶן שֶׁיֵּינָהּ שָׁחוֹר, וְיֵשׁ גֶּפֶן שֶׁיֵּינָהּ מְרוּבֶּה, וְיֵשׁ גֶּפֶן שֶׁיֵּינָהּ מוּעָט. רַבִּי יְהוּדָה אוֹמֵר: כׇּל גֶּפֶן יֵשׁ בָּהּ יַיִן, וְשֶׁאֵין בָּהּ יַיִן — הֲרֵי זֶה דּוֹרְקְטִי.
 
 
-**MISHNA:** **Women, with regard to** the blood that flows when **their hymens** are ruptured, **are like grapevines: There is a vine that** produces **wine** that **is red, and there is a vine that** produces **wine** that **is black; and there is a vine that** produces **wine in abundance, and there is a vine that** produces only **a meager** amount of **wine. Rabbi Yehuda says: In every vine, there are** grapes fit to produce **wine, but** any vine in **which there are no** grapes fit to produce **wine, this is a dry vine [*durkati*].** Likewise, any woman who experiences bleeding is capable of giving birth, whereas one who does not experience bleeding is like a dry vine, unable to give birth.
+**MISHNA: Women, with regard to** the blood that flows when **their hymens** are ruptured, **are like grapevines: There is a vine that** produces **wine** that **is red, and there is a vine that** produces **wine** that **is black; and there is a vine that** produces **wine in abundance, and there is a vine that** produces only **a meager** amount of **wine. Rabbi Yehuda says: In every vine, there are** grapes fit to produce **wine, but** any vine in **which there are no** grapes fit to produce **wine, this is a dry vine [*durkati*].** Likewise, any woman who experiences bleeding is capable of giving birth, whereas one who does not experience bleeding is like a dry vine, unable to give birth.
 
 
 ###### Niddah 64b:3
@@ -28976,7 +28976,7 @@ The Gemara raises a difficulty with regard to the opinion of Rabbi Yehuda. **And
 **מַתְנִי'** בָּרִאשׁוֹנָה הָיוּ אוֹמְרִים: הַיּוֹשֶׁבֶת עַל דַּם טוֹהַר הָיְתָה מְעָרָה מַיִם לְפֶסַח.
 
 
-**MISHNA:** **Initially** the Sages **would say,** with regard to a woman who gave birth and observed the seven or fourteen days of impurity for a male or female child, respectively, and then immersed in a ritual bath and **who is observing** the period **of the blood of purity,** that **she would pour water** from a vessel in her hands **to** rinse **the Paschal offering.** Although it is permitted for such a woman to engage in intercourse with her husband, her halakhic status is like that of one who immersed that day and the sun has not yet set. She therefore assumes second-degree ritual impurity and confers third-degree ritual impurity upon *teruma* with which she comes into contact. Consequently, she may touch the vessel, as second-degree ritual impurity does not render a vessel impure. She may not touch the water, as it is designated for rinsing the Paschal offering and therefore it is treated with the sanctity of sacrificial food, which is rendered impure by second-degree ritual impurity.
+**MISHNA: Initially** the Sages **would say,** with regard to a woman who gave birth and observed the seven or fourteen days of impurity for a male or female child, respectively, and then immersed in a ritual bath and **who is observing** the period **of the blood of purity,** that **she would pour water** from a vessel in her hands **to** rinse **the Paschal offering.** Although it is permitted for such a woman to engage in intercourse with her husband, her halakhic status is like that of one who immersed that day and the sun has not yet set. She therefore assumes second-degree ritual impurity and confers third-degree ritual impurity upon *teruma* with which she comes into contact. Consequently, she may touch the vessel, as second-degree ritual impurity does not render a vessel impure. She may not touch the water, as it is designated for rinsing the Paschal offering and therefore it is treated with the sanctity of sacrificial food, which is rendered impure by second-degree ritual impurity.
 
 
 ###### Niddah 71b:5
@@ -29031,7 +29031,7 @@ The Gemara explains: **Whose** opinion is expressed in the latter clause of **th
 **מַתְנִי'** וּמוֹדִים שֶׁהִיא אוֹכֶלֶת בְּמַעֲשֵׂר, וְקוֹצָה לָהּ חַלָּה, וּמַקֶּפֶת וְקוֹרָא לָהּ שֵׁם,
 
 
-**MISHNA:** **And** Beit Shammai **concede** to Beit Hillel that a woman observing the days of purity **partakes of** second-**tithe** produce, as it is permitted for one who immersed that day to eat second-tithe produce. **And she separates** part of **her** dough as ***ḥalla*, and she draws** the vessel with the part of the dough that she separated **near** the rest of the dough, **and she designates it** with the **name** of *ḥalla*.
+**MISHNA: And** Beit Shammai **concede** to Beit Hillel that a woman observing the days of purity **partakes of** second-**tithe** produce, as it is permitted for one who immersed that day to eat second-tithe produce. **And she separates** part of **her** dough as ***ḥalla*, and she draws** the vessel with the part of the dough that she separated **near** the rest of the dough, **and she designates it** with the **name** of *ḥalla*.
 
 
 ###### Niddah 71b:10
@@ -29199,7 +29199,7 @@ If she saw blood in the midst of the eleven days and observed part of a correspo
 **גְּמָ'** תָּנוּ רַבָּנַן: וְשָׁוִין בִּטְבִילַת לַיְלָה לְזָבָה — שֶׁאֵינָהּ טְבִילָה, וְשָׁוִין בְּרוֹאָה בְּתוֹךְ אַחַד עָשָׂר יוֹם וְטָבְלָה לָעֶרֶב וְשִׁמְּשָׁה — שֶׁמְּטַמְּאָה מִשְׁכָּב וּמוֹשָׁב, וְחַיָּיבִין בְּקׇרְבָּן.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **And** Beit Shammai and Beit Hillel **agree with regard to** a woman who **immersed** at **night to** purify herself after having been a lesser ***zava*, that it is not** a valid **immersion. And** Beit Shammai and Beit Hillel also **agree with regard to** a woman **who sees** blood **in the midst of** her **eleven days** of *ziva*, rendering her a lesser *zava* who must wait one clean day and immerse the day after, **but** she **immersed in the** first **evening** without waiting one clean day **and engaged in intercourse** with her husband, **that she transmits impurity** to items designated for **lying or sitting** that came in contact with the couple, **and** she and her husband **are liable to** bring a sin **offering.**
+**GEMARA: The Sages taught** in a *baraita*: **And** Beit Shammai and Beit Hillel **agree with regard to** a woman who **immersed** at **night to** purify herself after having been a lesser ***zava*, that it is not** a valid **immersion. And** Beit Shammai and Beit Hillel also **agree with regard to** a woman **who sees** blood **in the midst of** her **eleven days** of *ziva*, rendering her a lesser *zava* who must wait one clean day and immerse the day after, **but** she **immersed in the** first **evening** without waiting one clean day **and engaged in intercourse** with her husband, **that she transmits impurity** to items designated for **lying or sitting** that came in contact with the couple, **and** she and her husband **are liable to** bring a sin **offering.**
 
 
 ###### Niddah 72a:6

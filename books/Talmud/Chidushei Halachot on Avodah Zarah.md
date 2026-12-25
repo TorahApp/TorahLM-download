@@ -888,8 +888,7 @@ On Tosafot, in the commentary beginning "Come and hear: If they stipulated..." T
 [https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Avodah%20Zarah/r/22a:3](https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Avodah%20Zarah/r/22a:3)
 
 
-**
-תוס'** בד"ה אין מעמידין כו' דהא לא קם האי כו' ובתרי מסכתי לכ"ע אין סדר עכ"ל ק"ק לל"ל דכ"ע אין סדר א"נ דיש סדר הא הוי סתם ואח"כ מחלוקת סתמא הכא בסדר נזיקין במסכת ע"ז ומחלוקת אח"כ בסדר טהרות במסכת פרה ודו"ק:
+**תוס'** בד"ה אין מעמידין כו' דהא לא קם האי כו' ובתרי מסכתי לכ"ע אין סדר עכ"ל ק"ק לל"ל דכ"ע אין סדר א"נ דיש סדר הא הוי סתם ואח"כ מחלוקת סתמא הכא בסדר נזיקין במסכת ע"ז ומחלוקת אח"כ בסדר טהרות במסכת פרה ודו"ק:
 
 
 On Tosafot, in the commentary beginning "We do not place an animal, etc." Tosafot write, "This reasoning does not stand, etc. And in two tractates, everyone agrees there is no order." This is difficult to understand: Why is it necessary to mention that "everyone agrees there is no order"? Even if there were an order, the case here involves an anonymous Mishnah (stam) followed by a dispute. The anonymous ruling is here in Seder Nezikin in Tractate Avodah Zarah, and the dispute appears later in Seder Taharot in Tractate Parah. Investigate this carefully.

@@ -26,7 +26,7 @@ Version (En): The Koren Jerusalem Bible (Segments: 1273, License: CC-BY-NC)
 [https://torahapp.org/share/book/Ezekiel/r/1:1](https://torahapp.org/share/book/Ezekiel/r/1:1)
 
 
-וַיְהִ֣י**׀** בִּשְׁלֹשִׁ֣ים שָׁנָ֗ה בָּֽרְבִיעִי֙ בַּחֲמִשָּׁ֣ה לַחֹ֔דֶשׁ וַאֲנִ֥י בְתֽוֹךְ־הַגּוֹלָ֖ה עַל־נְהַר־כְּבָ֑ר נִפְתְּחוּ֙ הַשָּׁמַ֔יִם וָאֶרְאֶ֖ה מַרְא֥וֹת אֱלֹהִֽים׃
+וַיְהִ֣י **׀** בִּשְׁלֹשִׁ֣ים שָׁנָ֗ה בָּֽרְבִיעִי֙ בַּחֲמִשָּׁ֣ה לַחֹ֔דֶשׁ וַאֲנִ֥י בְתֽוֹךְ־הַגּוֹלָ֖ה עַל־נְהַר־כְּבָ֑ר נִפְתְּחוּ֙ הַשָּׁמַ֔יִם וָאֶרְאֶ֖ה מַרְא֥וֹת אֱלֹהִֽים׃
 
 
 Now it came to pass in the thirtieth year, in the fourth month, on the fifth day of the month, as I was among the exiles by the river Kevar, that the heavens were opened, and I saw visions of God.
@@ -312,7 +312,7 @@ And above the firmament that was over their heads was the likeness of a throne, 
 [https://torahapp.org/share/book/Ezekiel/r/1:27](https://torahapp.org/share/book/Ezekiel/r/1:27)
 
 
-וָאֵ֣רֶא**׀** כְּעֵ֣ין חַשְׁמַ֗ל כְּמַרְאֵה־אֵ֤שׁ בֵּֽית־לָהּ֙ סָבִ֔יב מִמַּרְאֵ֥ה מׇתְנָ֖יו וּלְמָ֑עְלָה וּמִמַּרְאֵ֤ה מׇתְנָיו֙ וּלְמַ֔טָּה רָאִ֙יתִי֙ כְּמַרְאֵה־אֵ֔שׁ וְנֹ֥גַֽהּ ל֖וֹ סָבִֽיב׃
+וָאֵ֣רֶא **׀** כְּעֵ֣ין חַשְׁמַ֗ל כְּמַרְאֵה־אֵ֤שׁ בֵּֽית־לָהּ֙ סָבִ֔יב מִמַּרְאֵ֥ה מׇתְנָ֖יו וּלְמָ֑עְלָה וּמִמַּרְאֵ֤ה מׇתְנָיו֙ וּלְמַ֔טָּה רָאִ֙יתִי֙ כְּמַרְאֵה־אֵ֔שׁ וְנֹ֥גַֽהּ ל֖וֹ סָבִֽיב׃
 
 
 And I saw something like the colour of electrum, like the appearance of fire round about enclosing it; from what appeared to be his loins upward, and from what appeared to be his loins downward, I saw what appeared to be fire, and there was a brightness round about him.
@@ -323,7 +323,7 @@ And I saw something like the colour of electrum, like the appearance of fire rou
 [https://torahapp.org/share/book/Ezekiel/r/1:28](https://torahapp.org/share/book/Ezekiel/r/1:28)
 
 
-כְּמַרְאֵ֣ה הַקֶּ֡שֶׁת אֲשֶׁר֩ יִהְיֶ֨ה בֶעָנָ֜ן בְּי֣וֹם הַגֶּ֗שֶׁם כֵּ֣ן מַרְאֵ֤ה הַנֹּ֙גַהּ֙ סָבִ֔יב ה֕וּא מַרְאֵ֖ה דְּמ֣וּת כְּבוֹד־יְהֹוָ֑ה וָֽאֶרְאֶה֙ וָאֶפֹּ֣ל עַל־פָּנַ֔י וָאֶשְׁמַ֖ע ק֥וֹל מְדַבֵּֽר׃{פ}
+כְּמַרְאֵ֣ה הַקֶּ֡שֶׁת אֲשֶׁר֩ יִהְיֶ֨ה בֶעָנָ֜ן בְּי֣וֹם הַגֶּ֗שֶׁם כֵּ֣ן מַרְאֵ֤ה הַנֹּ֙גַהּ֙ סָבִ֔יב ה֕וּא מַרְאֵ֖ה דְּמ֣וּת כְּבוֹד־יְהֹוָ֑ה וָֽאֶרְאֶה֙ וָאֶפֹּ֣ל עַל־פָּנַ֔י וָאֶשְׁמַ֖ע ק֥וֹל מְדַבֵּֽר׃ {פ}
 
 
 As the appearance of the bow that is in the cloud in the day of rain, so was the appearance of the brightness round about. This was the appearance of the likeness of the glory of the Lord. And when I saw it, I fell upon my face, and I heard the voice of one that spoke.
@@ -348,7 +348,7 @@ And he said to me, Son of man, stand upon thy feet, and I will speak to thee.
 [https://torahapp.org/share/book/Ezekiel/r/2:2](https://torahapp.org/share/book/Ezekiel/r/2:2)
 
 
-וַתָּ֧בֹא בִ֣י ר֗וּחַ כַּֽאֲשֶׁר֙ דִּבֶּ֣ר אֵלַ֔י וַתַּעֲמִדֵ֖נִי עַל־רַגְלָ֑י וָאֶשְׁמַ֕ע אֵ֖ת מִדַּבֵּ֥ר אֵלָֽי׃{פ}
+וַתָּ֧בֹא בִ֣י ר֗וּחַ כַּֽאֲשֶׁר֙ דִּבֶּ֣ר אֵלַ֔י וַתַּעֲמִדֵ֖נִי עַל־רַגְלָ֑י וָאֶשְׁמַ֕ע אֵ֖ת מִדַּבֵּ֥ר אֵלָֽי׃ {פ}
 
 
 And a spirit entered into me when he spoke to me, and set me upon my feet, and I heard him that spoke to me.
@@ -381,7 +381,7 @@ For the children are defiant and stiffhearted. I do send thee to them; and thou 
 [https://torahapp.org/share/book/Ezekiel/r/2:5](https://torahapp.org/share/book/Ezekiel/r/2:5)
 
 
-וְהֵ֙מָּה֙ אִם־יִשְׁמְע֣וּ וְאִם־יֶחְדָּ֔לוּ כִּ֛י בֵּ֥ית מְרִ֖י הֵ֑מָּה וְיָ֣דְע֔וּ כִּ֥י נָבִ֖יא הָיָ֥ה בְתוֹכָֽם׃{פ}
+וְהֵ֙מָּה֙ אִם־יִשְׁמְע֣וּ וְאִם־יֶחְדָּ֔לוּ כִּ֛י בֵּ֥ית מְרִ֖י הֵ֑מָּה וְיָ֣דְע֔וּ כִּ֥י נָבִ֖יא הָיָ֥ה בְתוֹכָֽם׃ {פ}
 
 
 And they, whether they will hear, or whether they will refuse to hear, (for they are a rebellious house,) yet they shall know that there has been a prophet among them.
@@ -403,7 +403,7 @@ And thou, son of man, be not afraid of them, neither be afraid of their words, t
 [https://torahapp.org/share/book/Ezekiel/r/2:7](https://torahapp.org/share/book/Ezekiel/r/2:7)
 
 
-וְדִבַּרְתָּ֤ אֶת־דְּבָרַי֙ אֲלֵיהֶ֔ם אִֽם־יִשְׁמְע֖וּ וְאִם־יֶחְדָּ֑לוּ כִּ֥י מְרִ֖י הֵֽמָּה׃{פ}
+וְדִבַּרְתָּ֤ אֶת־דְּבָרַי֙ אֲלֵיהֶ֔ם אִֽם־יִשְׁמְע֖וּ וְאִם־יֶחְדָּ֑לוּ כִּ֥י מְרִ֖י הֵֽמָּה׃ {פ}
 
 
 And thou shalt speak my words to them, whether they will hear, or whether they will refuse to hear: for they are most rebellious.
@@ -436,7 +436,7 @@ And when I looked, behold, a hand was sent to me; and, lo, a scroll of a book wa
 [https://torahapp.org/share/book/Ezekiel/r/2:10](https://torahapp.org/share/book/Ezekiel/r/2:10)
 
 
-וַיִּפְרֹ֤שׂ אוֹתָהּ֙ לְפָנַ֔י וְהִ֥יא כְתוּבָ֖ה פָּנִ֣ים וְאָח֑וֹר וְכָת֣וּב אֵלֶ֔יהָ קִנִ֥ים וָהֶ֖גֶה וָהִֽי׃{ס}
+וַיִּפְרֹ֤שׂ אוֹתָהּ֙ לְפָנַ֔י וְהִ֥יא כְתוּבָ֖ה פָּנִ֣ים וְאָח֑וֹר וְכָת֣וּב אֵלֶ֔יהָ קִנִ֥ים וָהֶ֖גֶה וָהִֽי׃ {ס}
 
 
 and he spread it before me; and it was written inside and outside: and in it was written lamentations, and mourning, and woe.
@@ -472,7 +472,7 @@ So I opened my mouth, and he caused me to eat that scroll.
 [https://torahapp.org/share/book/Ezekiel/r/3:3](https://torahapp.org/share/book/Ezekiel/r/3:3)
 
 
-וַיֹּ֣אמֶר אֵלַ֗י בֶּן־אָדָם֙ בִּטְנְךָ֤ תַֽאֲכֵל֙ וּמֵעֶ֣יךָ תְמַלֵּ֔א אֵ֚ת הַמְּגִלָּ֣ה הַזֹּ֔את אֲשֶׁ֥ר אֲנִ֖י נֹתֵ֣ן אֵלֶ֑יךָ וָאֹ֣כְלָ֔ה וַתְּהִ֥י בְּפִ֖י כִּדְבַ֥שׁ לְמָתֽוֹק׃{פ}
+וַיֹּ֣אמֶר אֵלַ֗י בֶּן־אָדָם֙ בִּטְנְךָ֤ תַֽאֲכֵל֙ וּמֵעֶ֣יךָ תְמַלֵּ֔א אֵ֚ת הַמְּגִלָּ֣ה הַזֹּ֔את אֲשֶׁ֥ר אֲנִ֖י נֹתֵ֣ן אֵלֶ֑יךָ וָאֹ֣כְלָ֔ה וַתְּהִ֥י בְּפִ֖י כִּדְבַ֥שׁ לְמָתֽוֹק׃ {פ}
 
 
 And he said to me, Son of man, feed thy belly, and fill thy bowels with this scroll that I give thee. Then I did eat it; and it became as sweet as honey in my mouth.
@@ -505,7 +505,7 @@ For thou art not sent to a people of a strange speech and of a hard language, bu
 [https://torahapp.org/share/book/Ezekiel/r/3:6](https://torahapp.org/share/book/Ezekiel/r/3:6)
 
 
-לֹ֣א**׀** אֶל־עַמִּ֣ים רַבִּ֗ים עִמְקֵ֤י שָׂפָה֙ וְכִבְדֵ֣י לָשׁ֔וֹן אֲשֶׁ֥ר לֹא־תִשְׁמַ֖ע דִּבְרֵיהֶ֑ם אִם־לֹ֤א אֲלֵיהֶם֙ שְׁלַחְתִּ֔יךָ הֵ֖מָּה יִשְׁמְע֥וּ אֵלֶֽיךָ׃
+לֹ֣א **׀** אֶל־עַמִּ֣ים רַבִּ֗ים עִמְקֵ֤י שָׂפָה֙ וְכִבְדֵ֣י לָשׁ֔וֹן אֲשֶׁ֥ר לֹא־תִשְׁמַ֖ע דִּבְרֵיהֶ֑ם אִם־לֹ֤א אֲלֵיהֶם֙ שְׁלַחְתִּ֔יךָ הֵ֖מָּה יִשְׁמְע֥וּ אֵלֶֽיךָ׃
 
 
 not to many peoples of a strange speech and of a hard language, whose words thou canst not understand. Surely, had I sent thee to them, they would have hearkened to thee.
@@ -538,7 +538,7 @@ Behold, I have made thy face hard against their faces, and forehead strong again
 [https://torahapp.org/share/book/Ezekiel/r/3:9](https://torahapp.org/share/book/Ezekiel/r/3:9)
 
 
-כְּשָׁמִ֛יר חָזָ֥ק מִצֹּ֖ר נָתַ֣תִּי מִצְחֶ֑ךָ לֹֽא־תִירָ֤א אוֹתָם֙ וְלֹא־תֵחַ֣ת מִפְּנֵיהֶ֔ם כִּ֛י בֵּ֥ית מְרִ֖י הֵֽמָּה׃{פ}
+כְּשָׁמִ֛יר חָזָ֥ק מִצֹּ֖ר נָתַ֣תִּי מִצְחֶ֑ךָ לֹֽא־תִירָ֤א אוֹתָם֙ וְלֹא־תֵחַ֣ת מִפְּנֵיהֶ֔ם כִּ֛י בֵּ֥ית מְרִ֖י הֵֽמָּה׃ {פ}
 
 
 Like adamant harder than flint have I made thy forehead: fear them not, neither be downcast at their looks, though they are a rebellious house.
@@ -582,7 +582,7 @@ Then a spirit took me up, and I heard behind me a voice of a great rushing, sayi
 [https://torahapp.org/share/book/Ezekiel/r/3:13](https://torahapp.org/share/book/Ezekiel/r/3:13)
 
 
-וְק֣וֹל**׀** כַּנְפֵ֣י הַחַיּ֗וֹת מַשִּׁיקוֹת֙ אִשָּׁ֣ה אֶל־אֲחוֹתָ֔הּ וְק֥וֹל הָאוֹפַנִּ֖ים לְעֻמָּתָ֑ם וְק֖וֹל רַ֥עַשׁ גָּדֽוֹל׃
+וְק֣וֹל **׀** כַּנְפֵ֣י הַחַיּ֗וֹת מַשִּׁיקוֹת֙ אִשָּׁ֣ה אֶל־אֲחוֹתָ֔הּ וְק֥וֹל הָאוֹפַנִּ֖ים לְעֻמָּתָ֑ם וְק֖וֹל רַ֥עַשׁ גָּדֽוֹל׃
 
 
 also the noise of the wings of the living creatures as they touched one another, and the noise of the wheels along with them, and a noise of a great rushing,
@@ -615,7 +615,7 @@ Then I came to the exiles at Tel-aviv, that dwelt by the river Kevar, and I sat 
 [https://torahapp.org/share/book/Ezekiel/r/3:16](https://torahapp.org/share/book/Ezekiel/r/3:16)
 
 
-וַיְהִ֕י מִקְצֵ֖ה שִׁבְעַ֣ת יָמִ֑ים{פ}
+וַיְהִ֕י מִקְצֵ֖ה שִׁבְעַ֣ת יָמִ֑ים {פ}
 וַיְהִ֥י דְבַר־יְהֹוָ֖ה אֵלַ֥י לֵאמֹֽר׃
 
 
@@ -671,7 +671,7 @@ Again, when a righteous man turns from his righteousness, and commits iniquity, 
 [https://torahapp.org/share/book/Ezekiel/r/3:21](https://torahapp.org/share/book/Ezekiel/r/3:21)
 
 
-וְאַתָּ֞ה כִּ֧י הִזְהַרְתּ֣וֹ צַדִּ֗יק לְבִלְתִּ֥י חֲטֹ֛א צַדִּ֖יק וְה֣וּא לֹֽא־חָטָ֑א חָי֤וֹ יִֽחְיֶה֙ כִּ֣י נִזְהָ֔ר וְאַתָּ֖ה אֶֽת־נַפְשְׁךָ֥ הִצַּֽלְתָּ׃{פ}
+וְאַתָּ֞ה כִּ֧י הִזְהַרְתּ֣וֹ צַדִּ֗יק לְבִלְתִּ֥י חֲטֹ֛א צַדִּ֖יק וְה֣וּא לֹֽא־חָטָ֑א חָי֤וֹ יִֽחְיֶה֙ כִּ֣י נִזְהָ֔ר וְאַתָּ֖ה אֶֽת־נַפְשְׁךָ֥ הִצַּֽלְתָּ׃ {פ}
 
 
 Nevertheless if thou warn the righteous man, that the righteous sin not, and he does not sin, then he shall surely live, because he is warned; and thou hast saved thy soul.
@@ -737,7 +737,7 @@ and I will make thy tongue cleave to the roof of thy mouth, that thou shalt be d
 [https://torahapp.org/share/book/Ezekiel/r/3:27](https://torahapp.org/share/book/Ezekiel/r/3:27)
 
 
-וּֽבְדַבְּרִ֤י אֽוֹתְךָ֙ אֶפְתַּ֣ח אֶת־פִּ֔יךָ וְאָמַרְתָּ֣ אֲלֵיהֶ֔ם כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יֱהֹוִ֑ה הַשֹּׁמֵ֤עַ׀יִשְׁמָע֙ וְהֶחָדֵ֣ל׀יֶחְדָּ֔ל כִּ֛י בֵּ֥ית מְרִ֖י הֵֽמָּה׃{פ}
+וּֽבְדַבְּרִ֤י אֽוֹתְךָ֙ אֶפְתַּ֣ח אֶת־פִּ֔יךָ וְאָמַרְתָּ֣ אֲלֵיהֶ֔ם כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יֱהֹוִ֑ה הַשֹּׁמֵ֤עַ ׀ יִשְׁמָע֙ וְהֶחָדֵ֣ל ׀ יֶחְדָּ֔ל כִּ֛י בֵּ֥ית מְרִ֖י הֵֽמָּה׃ {פ}
 
 
 But when I speak with thee, I will open thy mouth, and thou shalt say to them, Thus says the Lord God; He that hears, let him hear; and he that refuses to hear, let him refuse: for they are a rebellious house.
@@ -773,7 +773,7 @@ and lay siege against it, and build a siege wall against it, and cast a mound ag
 [https://torahapp.org/share/book/Ezekiel/r/4:3](https://torahapp.org/share/book/Ezekiel/r/4:3)
 
 
-וְאַתָּ֤ה קַח־לְךָ֙ מַחֲבַ֣ת בַּרְזֶ֔ל וְנָתַתָּ֤ה אוֹתָהּ֙ קִ֣יר בַּרְזֶ֔ל בֵּינְךָ֖ וּבֵ֣ין הָעִ֑יר וַהֲכִינֹתָה֩ אֶת־פָּנֶ֨יךָ אֵלֶ֜יהָ וְהָיְתָ֤ה בַמָּצוֹר֙ וְצַרְתָּ֣ עָלֶ֔יהָ א֥וֹת הִ֖יא לְבֵ֥ית יִשְׂרָאֵֽל׃{פ}
+וְאַתָּ֤ה קַח־לְךָ֙ מַחֲבַ֣ת בַּרְזֶ֔ל וְנָתַתָּ֤ה אוֹתָהּ֙ קִ֣יר בַּרְזֶ֔ל בֵּינְךָ֖ וּבֵ֣ין הָעִ֑יר וַהֲכִינֹתָה֩ אֶת־פָּנֶ֨יךָ אֵלֶ֜יהָ וְהָיְתָ֤ה בַמָּצוֹר֙ וְצַרְתָּ֣ עָלֶ֔יהָ א֥וֹת הִ֖יא לְבֵ֥ית יִשְׂרָאֵֽל׃ {פ}
 
 
 And take thou an iron pan, and set it for a wall of iron between thee and the city: and set thy face towards it, and it shall be besieged, and thou shalt lay siege against it. This shall be a sign to the house of Yisra᾽el.
@@ -839,7 +839,7 @@ And, behold, I will lay cords upon thee, so that thou shalt not be able to turn 
 [https://torahapp.org/share/book/Ezekiel/r/4:9](https://torahapp.org/share/book/Ezekiel/r/4:9)
 
 
-וְאַתָּ֣ה קַח־לְךָ֡ חִטִּ֡ין וּ֠שְׂעֹרִ֠ים וּפ֨וֹל וַעֲדָשִׁ֜ים וְדֹ֣חַן וְכֻסְּמִ֗ים וְנָתַתָּ֤ה אוֹתָם֙ בִּכְלִ֣י אֶחָ֔ד וְעָשִׂ֧יתָ אוֹתָ֛ם לְךָ֖ לְלָ֑חֶם מִסְפַּ֨ר הַיָּמִ֜ים אֲשֶׁר־אַתָּ֣ה**׀** שׁוֹכֵ֣ב עַֽל־צִדְּךָ֗ שְׁלֹשׁ־מֵא֧וֹת וְתִשְׁעִ֛ים י֖וֹם תֹּאכְלֶֽנּוּ׃
+וְאַתָּ֣ה קַח־לְךָ֡ חִטִּ֡ין וּ֠שְׂעֹרִ֠ים וּפ֨וֹל וַעֲדָשִׁ֜ים וְדֹ֣חַן וְכֻסְּמִ֗ים וְנָתַתָּ֤ה אוֹתָם֙ בִּכְלִ֣י אֶחָ֔ד וְעָשִׂ֧יתָ אוֹתָ֛ם לְךָ֖ לְלָ֑חֶם מִסְפַּ֨ר הַיָּמִ֜ים אֲשֶׁר־אַתָּ֣ה **׀** שׁוֹכֵ֣ב עַֽל־צִדְּךָ֗ שְׁלֹשׁ־מֵא֧וֹת וְתִשְׁעִ֛ים י֖וֹם תֹּאכְלֶֽנּוּ׃
 
 
 Take thou also wheat, and barley, and beans, and lentils, and millet, and spelt, and put them in one vessel, and make thee bread from them; for the number of the days that thou shalt lie upon thy side, three hundred and ninety days shalt thou eat it.
@@ -872,7 +872,7 @@ Thou shalt drink also water by measure, the sixth part of a hin: once a day shal
 [https://torahapp.org/share/book/Ezekiel/r/4:12](https://torahapp.org/share/book/Ezekiel/r/4:12)
 
 
-וְעֻגַ֥ת שְׂעֹרִ֖ים תֹּאכְלֶ֑נָּה וְהִ֗יא בְּגֶֽלְלֵי֙ צֵאַ֣ת הָֽאָדָ֔ם תְּעֻגֶ֖נָה לְעֵינֵיהֶֽם׃{ס}
+וְעֻגַ֥ת שְׂעֹרִ֖ים תֹּאכְלֶ֑נָּה וְהִ֗יא בְּגֶֽלְלֵי֙ צֵאַ֣ת הָֽאָדָ֔ם תְּעֻגֶ֖נָה לְעֵינֵיהֶֽם׃ {ס}
 
 
 And thou shalt eat it like barley cakes, and thou shalt bake it with human excrement, in their sight.
@@ -894,7 +894,7 @@ And the Lord said, Thus shall the children of Yisra᾽el eat their bread, unclea
 [https://torahapp.org/share/book/Ezekiel/r/4:14](https://torahapp.org/share/book/Ezekiel/r/4:14)
 
 
-וָאֹמַ֗ר אֲהָהּ֙ אֲדֹנָ֣י יֱהֹוִ֔ה הִנֵּ֥ה נַפְשִׁ֖י לֹ֣א מְטֻמָּאָ֑ה וּנְבֵלָ֨ה וּטְרֵפָ֤ה לֹא־אָכַ֙לְתִּי֙ מִנְּעוּרַ֣י וְעַד־עַ֔תָּה וְלֹא־בָ֥א בְּפִ֖י בְּשַׂ֥ר פִּגּֽוּל׃{ס}
+וָאֹמַ֗ר אֲהָהּ֙ אֲדֹנָ֣י יֱהֹוִ֔ה הִנֵּ֥ה נַפְשִׁ֖י לֹ֣א מְטֻמָּאָ֑ה וּנְבֵלָ֨ה וּטְרֵפָ֤ה לֹא־אָכַ֙לְתִּי֙ מִנְּעוּרַ֣י וְעַד־עַ֔תָּה וְלֹא־בָ֥א בְּפִ֖י בְּשַׂ֥ר פִּגּֽוּל׃ {ס}
 
 
 Then I said, Ah Lord God, behold my soul has never been polluted: for from my youth up even till now I have not eaten that which dies of itself, or is torn by beasts, nor did loathsome meat ever come into my mouth.
@@ -905,7 +905,7 @@ Then I said, Ah Lord God, behold my soul has never been polluted: for from my yo
 [https://torahapp.org/share/book/Ezekiel/r/4:15](https://torahapp.org/share/book/Ezekiel/r/4:15)
 
 
-וַיֹּ֣אמֶר אֵלַ֔י רְאֵ֗ה נָתַ֤תִּֽי לְךָ֙ אֶת־[צְפִיעֵ֣י] (צפועי) הַבָּקָ֔ר תַּ֖חַת גֶּלְלֵ֣י הָאָדָ֑ם וְעָשִׂ֥יתָ אֶֽת־לַחְמְךָ֖ עֲלֵיהֶֽם׃{ס}
+וַיֹּ֣אמֶר אֵלַ֔י רְאֵ֗ה נָתַ֤תִּֽי לְךָ֙ אֶת־[צְפִיעֵ֣י] (צפועי) הַבָּקָ֔ר תַּ֖חַת גֶּלְלֵ֣י הָאָדָ֑ם וְעָשִׂ֥יתָ אֶֽת־לַחְמְךָ֖ עֲלֵיהֶֽם׃ {ס}
 
 
 Then he said to me, Lo, I have given thee cow’s dung instead of human dung, and thou shalt pre­pare thy bread upon that.
@@ -927,7 +927,7 @@ Moreover he said to me, Son of man, behold, I will break the staff of bread in Y
 [https://torahapp.org/share/book/Ezekiel/r/4:17](https://torahapp.org/share/book/Ezekiel/r/4:17)
 
 
-לְמַ֥עַן יַחְסְר֖וּ לֶ֣חֶם וָמָ֑יִם וְנָשַׁ֙מּוּ֙ אִ֣ישׁ וְאָחִ֔יו וְנָמַ֖קּוּ בַּעֲוֺנָֽם׃{פ}
+לְמַ֥עַן יַחְסְר֖וּ לֶ֣חֶם וָמָ֑יִם וְנָשַׁ֙מּוּ֙ אִ֣ישׁ וְאָחִ֔יו וְנָמַ֖קּוּ בַּעֲוֺנָֽם׃ {פ}
 
 
 that they may lack bread and water, and be appalled with one another, and waste away for their iniquity.
@@ -941,7 +941,7 @@ that they may lack bread and water, and be appalled with one another, and waste 
 [https://torahapp.org/share/book/Ezekiel/r/5:1](https://torahapp.org/share/book/Ezekiel/r/5:1)
 
 
-וְאַתָּ֨ה בֶן־אָדָ֜ם קַח־לְךָ֣**׀** חֶ֣רֶב חַדָּ֗ה תַּ֤עַר הַגַּלָּבִים֙ תִּקָּחֶ֣נָּה לָּ֔ךְ וְהַעֲבַרְתָּ֥ עַל־רֹאשְׁךָ֖ וְעַל־זְקָנֶ֑ךָ וְלָקַחְתָּ֥ לְךָ֛ מֹאזְנֵ֥י מִשְׁקָ֖ל וְחִלַּקְתָּֽם׃
+וְאַתָּ֨ה בֶן־אָדָ֜ם קַח־לְךָ֣ **׀** חֶ֣רֶב חַדָּ֗ה תַּ֤עַר הַגַּלָּבִים֙ תִּקָּחֶ֣נָּה לָּ֔ךְ וְהַעֲבַרְתָּ֥ עַל־רֹאשְׁךָ֖ וְעַל־זְקָנֶ֑ךָ וְלָקַחְתָּ֥ לְךָ֛ מֹאזְנֵ֥י מִשְׁקָ֖ל וְחִלַּקְתָּֽם׃
 
 
 And thou, Son of man, take a sharp knife; a barber’s razor take for thyself; and pass it over thy head, and over thy beard: then take balances to weigh, and divide the hair.
@@ -974,7 +974,7 @@ Thou shalt also take from these a small number, and bind them in thy skirts.
 [https://torahapp.org/share/book/Ezekiel/r/5:4](https://torahapp.org/share/book/Ezekiel/r/5:4)
 
 
-וּמֵהֶם֙ ע֣וֹד תִּקָּ֔ח וְהִשְׁלַכְתָּ֤ אוֹתָם֙ אֶל־תּ֣וֹךְ הָאֵ֔שׁ וְשָׂרַפְתָּ֥ אֹתָ֖ם בָּאֵ֑שׁ מִמֶּ֥נּוּ תֵֽצֵא־אֵ֖שׁ אֶל־כׇּל־בֵּ֥ית יִשְׂרָאֵֽל׃{פ}
+וּמֵהֶם֙ ע֣וֹד תִּקָּ֔ח וְהִשְׁלַכְתָּ֤ אוֹתָם֙ אֶל־תּ֣וֹךְ הָאֵ֔שׁ וְשָׂרַפְתָּ֥ אֹתָ֖ם בָּאֵ֑שׁ מִמֶּ֥נּוּ תֵֽצֵא־אֵ֖שׁ אֶל־כׇּל־בֵּ֥ית יִשְׂרָאֵֽל׃ {פ}
 
 
 Then take more of them, and cast them into the midst of the fire, and burn them in the fire; from there a fire shall come forth into all the house of Yisra᾽el.
@@ -996,7 +996,7 @@ Thus says the Lord God; This is Yerushalayim: I have set it in the midst of the 
 [https://torahapp.org/share/book/Ezekiel/r/5:6](https://torahapp.org/share/book/Ezekiel/r/5:6)
 
 
-וַתֶּ֨מֶר אֶת־מִשְׁפָּטַ֤י לְרִשְׁעָה֙ מִן־הַגּוֹיִ֔ם וְאֶ֨ת־חֻקּוֹתַ֔י מִן־הָאֲרָצ֖וֹת אֲשֶׁ֣ר סְבִיבוֹתֶ֑יהָ כִּ֤י בְמִשְׁפָּטַי֙ מָאָ֔סוּ וְחֻקּוֹתַ֖י לֹא־הָלְכ֥וּ בָהֶֽם׃{ס}
+וַתֶּ֨מֶר אֶת־מִשְׁפָּטַ֤י לְרִשְׁעָה֙ מִן־הַגּוֹיִ֔ם וְאֶ֨ת־חֻקּוֹתַ֔י מִן־הָאֲרָצ֖וֹת אֲשֶׁ֣ר סְבִיבוֹתֶ֑יהָ כִּ֤י בְמִשְׁפָּטַי֙ מָאָ֔סוּ וְחֻקּוֹתַ֖י לֹא־הָלְכ֥וּ בָהֶֽם׃ {ס}
 
 
 And she has rebelled against my judgments more wickedly than the nations, and against my statutes more than the countries that are round her: for they have refused my judgments, and as for my statutes, they have not followed them.
@@ -1007,7 +1007,7 @@ And she has rebelled against my judgments more wickedly than the nations, and ag
 [https://torahapp.org/share/book/Ezekiel/r/5:7](https://torahapp.org/share/book/Ezekiel/r/5:7)
 
 
-לָכֵ֞ן כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה יַ֤עַן הֲמׇנְכֶם֙ מִן־הַגּוֹיִם֙ אֲשֶׁ֣ר סְבִיבוֹתֵיכֶ֔ם בְּחֻקּוֹתַי֙ לֹ֣א הֲלַכְתֶּ֔ם וְאֶת־מִשְׁפָּטַ֖י לֹ֣א עֲשִׂיתֶ֑ם וּֽכְמִשְׁפְּטֵ֧י הַגּוֹיִ֛ם אֲשֶׁ֥ר סְבִיבוֹתֵיכֶ֖ם לֹ֥א עֲשִׂיתֶֽם׃
+לָכֵ֞ן כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה יַ֤עַן הֲמׇנְכֶם֙ מִן־הַגּוֹיִם֙ אֲשֶׁ֣ר סְבִיבוֹתֵיכֶ֔ם בְּחֻקּוֹתַי֙ לֹ֣א הֲלַכְתֶּ֔ם וְאֶת־מִשְׁפָּטַ֖י לֹ֣א עֲשִׂיתֶ֑ם וּֽכְמִשְׁפְּטֵ֧י הַגּוֹיִ֛ם אֲשֶׁ֥ר סְבִיבוֹתֵיכֶ֖ם לֹ֥א עֲשִׂיתֶֽם׃
 
 
 Therefore thus says the Lord God; Because you have been more turbulent than the nations that are round about you, and have not walked in my statutes, nor have you kept my judgments, nor have you done according to the practices of the nations that are round about you;
@@ -1029,7 +1029,7 @@ therefore thus says the Lord God; Behold, I, even I, am against thee, and will e
 [https://torahapp.org/share/book/Ezekiel/r/5:9](https://torahapp.org/share/book/Ezekiel/r/5:9)
 
 
-וְעָשִׂ֣יתִי בָ֗ךְ אֵ֚ת אֲשֶׁ֣ר לֹֽא־עָשִׂ֔יתִי וְאֵ֛ת אֲשֶֽׁר־לֹא־אֶעֱשֶׂ֥ה כָמֹ֖הוּ ע֑וֹד יַ֖עַן כׇּל־תּוֹעֲבֹתָֽיִךְ׃{פ}
+וְעָשִׂ֣יתִי בָ֗ךְ אֵ֚ת אֲשֶׁ֣ר לֹֽא־עָשִׂ֔יתִי וְאֵ֛ת אֲשֶֽׁר־לֹא־אֶעֱשֶׂ֥ה כָמֹ֖הוּ ע֑וֹד יַ֖עַן כׇּל־תּוֹעֲבֹתָֽיִךְ׃ {פ}
 
 
 And I will do in thee that which I have not done, and like which I will not do again, because of all thy abominations.
@@ -1040,7 +1040,7 @@ And I will do in thee that which I have not done, and like which I will not do a
 [https://torahapp.org/share/book/Ezekiel/r/5:10](https://torahapp.org/share/book/Ezekiel/r/5:10)
 
 
-לָכֵ֗ן אָב֞וֹת יֹאכְל֤וּ בָנִים֙ בְּתוֹכֵ֔ךְ וּבָנִ֖ים יֹאכְל֣וּ אֲבוֹתָ֑ם וְעָשִׂ֤יתִי בָךְ֙ שְׁפָטִ֔ים וְזֵרִיתִ֥י אֶת־כׇּל־שְׁאֵרִיתֵ֖ךְ לְכׇל־רֽוּחַ׃{ס}
+לָכֵ֗ן אָב֞וֹת יֹאכְל֤וּ בָנִים֙ בְּתוֹכֵ֔ךְ וּבָנִ֖ים יֹאכְל֣וּ אֲבוֹתָ֑ם וְעָשִׂ֤יתִי בָךְ֙ שְׁפָטִ֔ים וְזֵרִיתִ֥י אֶת־כׇּל־שְׁאֵרִיתֵ֖ךְ לְכׇל־רֽוּחַ׃ {ס}
 
 
 Therefore the fathers shall eat the sons in the midst of thee, and the sons shall eat their fathers; and I will execute judgments in thee, and the whole remnant of thee will I scatter to all the winds.
@@ -1117,7 +1117,7 @@ When I shall send upon them the evil arrows of famine, which shall be for destru
 [https://torahapp.org/share/book/Ezekiel/r/5:17](https://torahapp.org/share/book/Ezekiel/r/5:17)
 
 
-וְשִׁלַּחְתִּ֣י עֲ֠לֵיכֶ֠ם רָעָ֞ב וְחַיָּ֤ה רָעָה֙ וְשִׁכְּלֻ֔ךְ וְדֶ֥בֶר וָדָ֖ם יַעֲבׇר־בָּ֑ךְ וְחֶ֙רֶב֙ אָבִ֣יא עָלַ֔יִךְ אֲנִ֥י יְהֹוָ֖ה דִּבַּֽרְתִּי׃{פ}
+וְשִׁלַּחְתִּ֣י עֲ֠לֵיכֶ֠ם רָעָ֞ב וְחַיָּ֤ה רָעָה֙ וְשִׁכְּלֻ֔ךְ וְדֶ֥בֶר וָדָ֖ם יַעֲבׇר־בָּ֑ךְ וְחֶ֙רֶב֙ אָבִ֣יא עָלַ֔יִךְ אֲנִ֥י יְהֹוָ֖ה דִּבַּֽרְתִּי׃ {פ}
 
 
 so will I send upon you famine and evil beasts, and they shall bereave thee; and pestilence and blood shall pass through thee; and I will bring the sword upon thee. I the Lord have spoken.
@@ -1230,7 +1230,7 @@ And your fugitives shall remember me among the nations whither they shall be car
 [https://torahapp.org/share/book/Ezekiel/r/6:10](https://torahapp.org/share/book/Ezekiel/r/6:10)
 
 
-וְיָדְע֖וּ כִּֽי־אֲנִ֣י יְהֹוָ֑ה לֹ֤א אֶל־חִנָּם֙ דִּבַּ֔רְתִּי לַעֲשׂ֥וֹת לָהֶ֖ם הָרָעָ֥ה הַזֹּֽאת׃{פ}
+וְיָדְע֖וּ כִּֽי־אֲנִ֣י יְהֹוָ֑ה לֹ֤א אֶל־חִנָּם֙ דִּבַּ֔רְתִּי לַעֲשׂ֥וֹת לָהֶ֖ם הָרָעָ֥ה הַזֹּֽאת׃ {פ}
 
 
 And they shall know that I am the Lord, and that not in vain did I say that I would do this evil to them.
@@ -1263,7 +1263,7 @@ He that is far off shall die of the pestilence; and he that is near shall fall b
 [https://torahapp.org/share/book/Ezekiel/r/6:13](https://torahapp.org/share/book/Ezekiel/r/6:13)
 
 
-וִֽידַעְתֶּם֙ כִּֽי־אֲנִ֣י יְהֹוָ֔ה בִּֽהְי֣וֹת חַלְלֵיהֶ֗ם בְּתוֹךְ֙ גִּלּ֣וּלֵיהֶ֔ם סְבִיב֖וֹת מִזְבְּחוֹתֵיהֶ֑ם אֶל֩ כׇּל־גִּבְעָ֨ה רָמָ֜ה בְּכֹ֣ל**׀** רָאשֵׁ֣י הֶהָרִ֗ים וְתַ֨חַת כׇּל־עֵ֤ץ רַֽעֲנָן֙ וְתַ֙חַת֙ כׇּל־אֵלָ֣ה עֲבֻתָּ֔ה מְק֗וֹם אֲשֶׁ֤ר נָֽתְנוּ־שָׁם֙ רֵ֣יחַ נִיחֹ֔חַ לְכֹ֖ל גִּלּוּלֵיהֶֽם׃
+וִֽידַעְתֶּם֙ כִּֽי־אֲנִ֣י יְהֹוָ֔ה בִּֽהְי֣וֹת חַלְלֵיהֶ֗ם בְּתוֹךְ֙ גִּלּ֣וּלֵיהֶ֔ם סְבִיב֖וֹת מִזְבְּחוֹתֵיהֶ֑ם אֶל֩ כׇּל־גִּבְעָ֨ה רָמָ֜ה בְּכֹ֣ל **׀** רָאשֵׁ֣י הֶהָרִ֗ים וְתַ֨חַת כׇּל־עֵ֤ץ רַֽעֲנָן֙ וְתַ֙חַת֙ כׇּל־אֵלָ֣ה עֲבֻתָּ֔ה מְק֗וֹם אֲשֶׁ֤ר נָֽתְנוּ־שָׁם֙ רֵ֣יחַ נִיחֹ֔חַ לְכֹ֖ל גִּלּוּלֵיהֶֽם׃
 
 
 Then shall you know that I am the Lord, when their slain men shall be among their idols round about their altars, upon every high hill, in all the tops of the mountains, and under every green tree, and under every thick oak, the place where they did offer sweet savour to all their idols.
@@ -1274,7 +1274,7 @@ Then shall you know that I am the Lord, when their slain men shall be among thei
 [https://torahapp.org/share/book/Ezekiel/r/6:14](https://torahapp.org/share/book/Ezekiel/r/6:14)
 
 
-וְנָטִ֤יתִי אֶת־יָדִי֙ עֲלֵיהֶ֔ם וְנָתַתִּ֨י אֶת־הָאָ֜רֶץ שְׁמָמָ֤ה וּמְשַׁמָּה֙ מִמִּדְבַּ֣ר דִּבְלָ֔תָה בְּכֹ֖ל מוֹשְׁבֽוֹתֵיהֶ֑ם וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהֹוָֽה׃{פ}
+וְנָטִ֤יתִי אֶת־יָדִי֙ עֲלֵיהֶ֔ם וְנָתַתִּ֨י אֶת־הָאָ֜רֶץ שְׁמָמָ֤ה וּמְשַׁמָּה֙ מִמִּדְבַּ֣ר דִּבְלָ֔תָה בְּכֹ֖ל מוֹשְׁבֽוֹתֵיהֶ֑ם וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 So will I stretch out my hand upon them, and make the land desolate and waste, from the wilderness to Divla, in all their habitations: and they shall know that I am the Lord.
@@ -1321,7 +1321,7 @@ Now is the end come upon thee, and I will send my anger upon thee, and I will ju
 [https://torahapp.org/share/book/Ezekiel/r/7:4](https://torahapp.org/share/book/Ezekiel/r/7:4)
 
 
-וְלֹא־תָח֥וֹס עֵינִ֛י עָלַ֖יִךְ וְלֹ֣א אֶחְמ֑וֹל כִּ֣י דְרָכַ֜יִךְ עָלַ֣יִךְ אֶתֵּ֗ן וְתוֹעֲבוֹתַ֙יִךְ֙ בְּתוֹכֵ֣ךְ תִּֽהְיֶ֔יןָ וִידַעְתֶּ֖ם כִּי־אֲנִ֥י יְהֹוָֽה׃{פ}
+וְלֹא־תָח֥וֹס עֵינִ֛י עָלַ֖יִךְ וְלֹ֣א אֶחְמ֑וֹל כִּ֣י דְרָכַ֜יִךְ עָלַ֣יִךְ אֶתֵּ֗ן וְתוֹעֲבוֹתַ֙יִךְ֙ בְּתוֹכֵ֣ךְ תִּֽהְיֶ֔יןָ וִידַעְתֶּ֖ם כִּי־אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 And my eye shall not spare thee, neither will I have pity: but I will recompense thy ways upon thee, and thy abominations shall be in the midst of thee: and you shall know that I am the Lord.
@@ -1398,7 +1398,7 @@ Behold the day, behold, it is coming: the dawn has gone forth; the rod has bloss
 [https://torahapp.org/share/book/Ezekiel/r/7:11](https://torahapp.org/share/book/Ezekiel/r/7:11)
 
 
-הֶחָמָ֥ס׀קָ֖ם לְמַטֵּה־רֶ֑שַׁע לֹא־מֵהֶ֞ם וְלֹ֧א מֵהֲמוֹנָ֛ם וְלֹ֥א מֶהֱמֵהֶ֖ם וְלֹא־נֹ֥הַּ בָּהֶֽם׃
+הֶחָמָ֥ס ׀ קָ֖ם לְמַטֵּה־רֶ֑שַׁע לֹא־מֵהֶ֞ם וְלֹ֧א מֵהֲמוֹנָ֛ם וְלֹ֥א מֶהֱמֵהֶ֖ם וְלֹא־נֹ֥הַּ בָּהֶֽם׃
 
 
 Violence is risen up into a rod of wickedness: none of them shall remain, nothing of their multitude, nor of their splendour: neither shall there be wailing for them.
@@ -1519,7 +1519,7 @@ And I will give it into the hands of the strangers for a prey, and to the wicked
 [https://torahapp.org/share/book/Ezekiel/r/7:22](https://torahapp.org/share/book/Ezekiel/r/7:22)
 
 
-וַהֲסִבּוֹתִ֤י פָנַי֙ מֵהֶ֔ם וְחִלְּל֖וּ אֶת־צְפוּנִ֑י וּבָאוּ־בָ֥הּ פָּרִיצִ֖ים וְחִלְּלֽוּהָ׃{פ}
+וַהֲסִבּוֹתִ֤י פָנַי֙ מֵהֶ֔ם וְחִלְּל֖וּ אֶת־צְפוּנִ֑י וּבָאוּ־בָ֥הּ פָּרִיצִ֖ים וְחִלְּלֽוּהָ׃ {פ}
 
 
 My face will I turn also from them, and they shall profane my secret place: for the robbers shall enter into it, and profane it.
@@ -1574,7 +1574,7 @@ Calamity shall follow upon calamity, and rumour shall come upon rumour; then sha
 [https://torahapp.org/share/book/Ezekiel/r/7:27](https://torahapp.org/share/book/Ezekiel/r/7:27)
 
 
-הַמֶּ֣לֶךְ יִתְאַבָּ֗ל וְנָשִׂיא֙ יִלְבַּ֣שׁ שְׁמָמָ֔ה וִידֵ֥י עַם־הָאָ֖רֶץ תִּבָּהַ֑לְנָה מִדַּרְכָּ֞ם אֶעֱשֶׂ֤ה אֹתָם֙ וּבְמִשְׁפְּטֵיהֶ֣ם אֶשְׁפְּטֵ֔ם וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהֹוָֽה׃{פ}
+הַמֶּ֣לֶךְ יִתְאַבָּ֗ל וְנָשִׂיא֙ יִלְבַּ֣שׁ שְׁמָמָ֔ה וִידֵ֥י עַם־הָאָ֖רֶץ תִּבָּהַ֑לְנָה מִדַּרְכָּ֞ם אֶעֱשֶׂ֤ה אֹתָם֙ וּבְמִשְׁפְּטֵיהֶ֣ם אֶשְׁפְּטֵ֔ם וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 The king shall mourn, and the prince shall be wrapped in despair, and the hands of the people of the land shall be enfeebled: I will do to them after their way, and according to their deserts will I judge them; and they shall know that I am the Lord.
@@ -1588,7 +1588,7 @@ The king shall mourn, and the prince shall be wrapped in despair, and the hands 
 [https://torahapp.org/share/book/Ezekiel/r/8:1](https://torahapp.org/share/book/Ezekiel/r/8:1)
 
 
-וַיְהִ֣י**׀** בַּשָּׁנָ֣ה הַשִּׁשִּׁ֗ית בַּשִּׁשִּׁי֙ בַּחֲמִשָּׁ֣ה לַחֹ֔דֶשׁ אֲנִי֙ יוֹשֵׁ֣ב בְּבֵיתִ֔י וְזִקְנֵ֥י יְהוּדָ֖ה יוֹשְׁבִ֣ים לְפָנָ֑י וַתִּפֹּ֤ל עָלַי֙ שָׁ֔ם יַ֖ד אֲדֹנָ֥י יֱהֹוִֽה׃
+וַיְהִ֣י **׀** בַּשָּׁנָ֣ה הַשִּׁשִּׁ֗ית בַּשִּׁשִּׁי֙ בַּחֲמִשָּׁ֣ה לַחֹ֔דֶשׁ אֲנִי֙ יוֹשֵׁ֣ב בְּבֵיתִ֔י וְזִקְנֵ֥י יְהוּדָ֖ה יוֹשְׁבִ֣ים לְפָנָ֑י וַתִּפֹּ֤ל עָלַי֙ שָׁ֔ם יַ֖ד אֲדֹנָ֥י יֱהֹוִֽה׃
 
 
 And it came to pass in the sixth year, in the sixth month, on the fifth day of the month, as I sat in my house, and the elders of Yehuda sat before me, that the hand of the Lord God fell there upon me.
@@ -1610,7 +1610,7 @@ Then I beheld, and lo a likeness as the appearance of fire: from what appeared t
 [https://torahapp.org/share/book/Ezekiel/r/8:3](https://torahapp.org/share/book/Ezekiel/r/8:3)
 
 
-וַיִּשְׁלַח֙ תַּבְנִ֣ית יָ֔ד וַיִּקָּחֵ֖נִי בְּצִיצִ֣ת רֹאשִׁ֑י וַתִּשָּׂ֣א אֹתִ֣י ר֣וּחַ׀בֵּֽין־הָאָ֣רֶץ וּבֵ֣ין הַשָּׁמַ֡יִם וַתָּבֵא֩ אֹתִ֨י יְרוּשָׁלַ֜͏ְמָה בְּמַרְא֣וֹת אֱלֹהִ֗ים אֶל־פֶּ֜תַח שַׁ֤עַר הַפְּנִימִית֙ הַפּוֹנֶ֣ה צָפ֔וֹנָה אֲשֶׁר־שָׁ֣ם מוֹשַׁ֔ב סֵ֖מֶל הַקִּנְאָ֥ה הַמַּקְנֶֽה׃
+וַיִּשְׁלַח֙ תַּבְנִ֣ית יָ֔ד וַיִּקָּחֵ֖נִי בְּצִיצִ֣ת רֹאשִׁ֑י וַתִּשָּׂ֣א אֹתִ֣י ר֣וּחַ ׀ בֵּֽין־הָאָ֣רֶץ וּבֵ֣ין הַשָּׁמַ֡יִם וַתָּבֵא֩ אֹתִ֨י יְרוּשָׁלַ֜͏ְמָה בְּמַרְא֣וֹת אֱלֹהִ֗ים אֶל־פֶּ֜תַח שַׁ֤עַר הַפְּנִימִית֙ הַפּוֹנֶ֣ה צָפ֔וֹנָה אֲשֶׁר־שָׁ֣ם מוֹשַׁ֔ב סֵ֖מֶל הַקִּנְאָ֥ה הַמַּקְנֶֽה׃
 
 
 And he put out the shape of a hand, and took me by a lock of my head; and a wind lifted me up between the earth and the heaven, and brought me in the visions of God to Yerushalayim, to the door of the inner gate that looks towards the north; where was the seat of the image of jealousy, which provokes to jealousy.
@@ -1643,7 +1643,7 @@ Then he said to me, Son of man, lift up thy eyes now the way towards the north. 
 [https://torahapp.org/share/book/Ezekiel/r/8:6](https://torahapp.org/share/book/Ezekiel/r/8:6)
 
 
-וַיֹּ֣אמֶר אֵלַ֔י בֶּן־אָדָ֕ם הֲרֹאֶ֥ה אַתָּ֖ה (מהם) [מָ֣ה הֵ֣ם] עֹשִׂ֑ים תּוֹעֵב֨וֹת גְּדֹל֜וֹת אֲשֶׁ֥ר בֵּ֥ית יִשְׂרָאֵ֣ל**׀** עֹשִׂ֣ים פֹּ֗ה לְרׇֽחֳקָה֙ מֵעַ֣ל מִקְדָּשִׁ֔י וְעוֹד֙ תָּשׁ֣וּב תִּרְאֶ֔ה תּוֹעֵב֖וֹת גְּדֹלֽוֹת׃{פ}
+וַיֹּ֣אמֶר אֵלַ֔י בֶּן־אָדָ֕ם הֲרֹאֶ֥ה אַתָּ֖ה (מהם) [מָ֣ה הֵ֣ם] עֹשִׂ֑ים תּוֹעֵב֨וֹת גְּדֹל֜וֹת אֲשֶׁ֥ר בֵּ֥ית יִשְׂרָאֵ֣ל **׀** עֹשִׂ֣ים פֹּ֗ה לְרׇֽחֳקָה֙ מֵעַ֣ל מִקְדָּשִׁ֔י וְעוֹד֙ תָּשׁ֣וּב תִּרְאֶ֔ה תּוֹעֵב֖וֹת גְּדֹלֽוֹת׃ {פ}
 
 
 And he said to me, Son of man, seest thou what they do? the great abominations that the house of Yisra᾽el commits here, to drive me far off from my sanctuary? but thou shalt see yet again greater abominations.
@@ -1665,7 +1665,7 @@ And he brought me to the door of the court; and when I looked, behold a hole in 
 [https://torahapp.org/share/book/Ezekiel/r/8:8](https://torahapp.org/share/book/Ezekiel/r/8:8)
 
 
-וַיֹּ֣אמֶר אֵלַ֔י בֶּן־אָדָ֖ם חֲתׇר־נָ֣א בַקִּ֑יר וָאֶחְתֹּ֣ר בַּקִּ֔יר וְהִנֵּ֖ה פֶּ֥תַח אֶחָֽד׃{ס}
+וַיֹּ֣אמֶר אֵלַ֔י בֶּן־אָדָ֖ם חֲתׇר־נָ֣א בַקִּ֑יר וָאֶחְתֹּ֣ר בַּקִּ֔יר וְהִנֵּ֖ה פֶּ֥תַח אֶחָֽד׃ {ס}
 
 
 Then said he to me, Son of man, dig now in the wall: and when I had dug in the wall, behold a door.
@@ -1687,7 +1687,7 @@ And he said to me, Go in, and behold the wicked abominations that they are doing
 [https://torahapp.org/share/book/Ezekiel/r/8:10](https://torahapp.org/share/book/Ezekiel/r/8:10)
 
 
-וָאָבוֹא֮ וָאֶרְאֶה֒ וְהִנֵּ֨ה כׇל־תַּבְנִ֜ית רֶ֤מֶשׂ וּבְהֵמָה֙ שֶׁ֔קֶץ וְכׇל־גִּלּוּלֵ֖י בֵּ֣ית יִשְׂרָאֵ֑ל מְחֻקֶּ֥ה עַל־הַקִּ֖יר סָבִ֥יב׀סָבִֽיב׃
+וָאָבוֹא֮ וָאֶרְאֶה֒ וְהִנֵּ֨ה כׇל־תַּבְנִ֜ית רֶ֤מֶשׂ וּבְהֵמָה֙ שֶׁ֔קֶץ וְכׇל־גִּלּוּלֵ֖י בֵּ֣ית יִשְׂרָאֵ֑ל מְחֻקֶּ֥ה עַל־הַקִּ֖יר סָבִ֥יב ׀ סָבִֽיב׃
 
 
 So I went in and saw; and behold every form of creeping thing, and abominable beast, and all the idols of the house of Yisra᾽el, traced upon the wall round about.
@@ -1731,7 +1731,7 @@ He said also to me. Thou shalt see yet again greater abominations that they do.
 [https://torahapp.org/share/book/Ezekiel/r/8:14](https://torahapp.org/share/book/Ezekiel/r/8:14)
 
 
-וַיָּבֵ֣א אֹתִ֗י אֶל־פֶּ֙תַח֙ שַׁ֣עַר בֵּית־יְהֹוָ֔ה אֲשֶׁ֖ר אֶל־הַצָּפ֑וֹנָה וְהִנֵּה־שָׁם֙ הַנָּשִׁ֣ים יֹשְׁב֔וֹת מְבַכּ֖וֹת אֶת־הַתַּמּֽוּז׃{ס}
+וַיָּבֵ֣א אֹתִ֗י אֶל־פֶּ֙תַח֙ שַׁ֣עַר בֵּית־יְהֹוָ֔ה אֲשֶׁ֖ר אֶל־הַצָּפ֑וֹנָה וְהִנֵּה־שָׁם֙ הַנָּשִׁ֣ים יֹשְׁב֔וֹת מְבַכּ֖וֹת אֶת־הַתַּמּֽוּז׃ {ס}
 
 
 Then he brought me to the door of the gate of the Lord’s house which was towards the north; and, behold, there sat women weeping for Tammuz.
@@ -1800,7 +1800,7 @@ And he cried in my ears with a loud voice, saying, Cause them that have charge o
 [https://torahapp.org/share/book/Ezekiel/r/9:2](https://torahapp.org/share/book/Ezekiel/r/9:2)
 
 
-וְהִנֵּ֣ה שִׁשָּׁ֣ה אֲנָשִׁ֡ים בָּאִ֣ים**׀** מִדֶּרֶךְ־שַׁ֨עַר הָעֶלְי֜וֹן אֲשֶׁ֣ר**׀** מׇפְנֶ֣ה צָפ֗וֹנָה וְאִ֨ישׁ כְּלִ֤י מַפָּצוֹ֙ בְּיָד֔וֹ וְאִישׁ־אֶחָ֤ד בְּתוֹכָם֙ לָבֻ֣שׁ בַּדִּ֔ים וְקֶ֥סֶת הַסֹּפֵ֖ר בְּמׇתְנָ֑יו וַיָּבֹ֙אוּ֙ וַיַּ֣עַמְד֔וּ אֵ֖צֶל מִזְבַּ֥ח הַנְּחֹֽשֶׁת׃
+וְהִנֵּ֣ה שִׁשָּׁ֣ה אֲנָשִׁ֡ים בָּאִ֣ים **׀** מִדֶּרֶךְ־שַׁ֨עַר הָעֶלְי֜וֹן אֲשֶׁ֣ר **׀** מׇפְנֶ֣ה צָפ֗וֹנָה וְאִ֨ישׁ כְּלִ֤י מַפָּצוֹ֙ בְּיָד֔וֹ וְאִישׁ־אֶחָ֤ד בְּתוֹכָם֙ לָבֻ֣שׁ בַּדִּ֔ים וְקֶ֥סֶת הַסֹּפֵ֖ר בְּמׇתְנָ֑יו וַיָּבֹ֙אוּ֙ וַיַּ֣עַמְד֔וּ אֵ֖צֶל מִזְבַּ֥ח הַנְּחֹֽשֶׁת׃
 
 
 And, behold, six men came from the way of the higher gate, which lies towards the north, and every man a slaughter weapon in his hand; and one man among them was clothed in linen, with a writer’s ink well by his side: and they went in, and stood beside the brazen altar.
@@ -1811,7 +1811,7 @@ And, behold, six men came from the way of the higher gate, which lies towards th
 [https://torahapp.org/share/book/Ezekiel/r/9:3](https://torahapp.org/share/book/Ezekiel/r/9:3)
 
 
-וּכְב֣וֹד**׀** אֱלֹהֵ֣י יִשְׂרָאֵ֗ל נַֽעֲלָה֙ מֵעַ֤ל הַכְּרוּב֙ אֲשֶׁ֣ר הָיָ֣ה עָלָ֔יו אֶ֖ל מִפְתַּ֣ן הַבָּ֑יִת וַיִּקְרָ֗א אֶל־הָאִישׁ֙ הַלָּבֻ֣שׁ הַבַּדִּ֔ים אֲשֶׁ֛ר קֶ֥סֶת הַסֹּפֵ֖ר בְּמׇתְנָֽיו׃{פ}
+וּכְב֣וֹד **׀** אֱלֹהֵ֣י יִשְׂרָאֵ֗ל נַֽעֲלָה֙ מֵעַ֤ל הַכְּרוּב֙ אֲשֶׁ֣ר הָיָ֣ה עָלָ֔יו אֶ֖ל מִפְתַּ֣ן הַבָּ֑יִת וַיִּקְרָ֗א אֶל־הָאִישׁ֙ הַלָּבֻ֣שׁ הַבַּדִּ֔ים אֲשֶׁ֛ר קֶ֥סֶת הַסֹּפֵ֖ר בְּמׇתְנָֽיו׃ {פ}
 
 
 And the glory of the God of Yisra᾽el had ascended from the keruv, on which it was, to the threshold of the house. And he called to the man clothed in linen, who had the writer’s ink well by his side;
@@ -1899,7 +1899,7 @@ And as for me also, my eye shall not spare, nor will I have pity, but I will rec
 [https://torahapp.org/share/book/Ezekiel/r/9:11](https://torahapp.org/share/book/Ezekiel/r/9:11)
 
 
-וְהִנֵּ֞ה הָאִ֣ישׁ**׀** לְבֻ֣שׁ הַבַּדִּ֗ים אֲשֶׁ֤ר הַקֶּ֙סֶת֙ בְּמׇתְנָ֔יו מֵשִׁ֥יב דָּבָ֖ר לֵאמֹ֑ר עָשִׂ֕יתִי (כאשר) [כְּכֹ֖ל אֲשֶׁ֥ר] צִוִּיתָֽנִי׃{פ}
+וְהִנֵּ֞ה הָאִ֣ישׁ **׀** לְבֻ֣שׁ הַבַּדִּ֗ים אֲשֶׁ֤ר הַקֶּ֙סֶת֙ בְּמׇתְנָ֔יו מֵשִׁ֥יב דָּבָ֖ר לֵאמֹ֑ר עָשִׂ֕יתִי (כאשר) [כְּכֹ֖ל אֲשֶׁ֥ר] צִוִּיתָֽנִי׃ {פ}
 
 
 And, behold, the man clothed in linen, who had the ink well by his side, reported the matter, saying, I have done as Thou hast commanded me.
@@ -1924,7 +1924,7 @@ Then I looked, and, behold, in the firmament that was above the head of the keru
 [https://torahapp.org/share/book/Ezekiel/r/10:2](https://torahapp.org/share/book/Ezekiel/r/10:2)
 
 
-וַיֹּ֜אמֶר אֶל־הָאִ֣ישׁ**׀** לְבֻ֣שׁ הַבַּדִּ֗ים וַיֹּ֡אמֶר בֹּא֩ אֶל־בֵּינ֨וֹת לַגַּלְגַּ֜ל אֶל־תַּ֣חַת לַכְּר֗וּב וּמַלֵּ֨א חׇפְנֶ֤יךָ גַֽחֲלֵי־אֵשׁ֙ מִבֵּינ֣וֹת לַכְּרֻבִ֔ים וּזְרֹ֖ק עַל־הָעִ֑יר וַיָּבֹ֖א לְעֵינָֽי׃
+וַיֹּ֜אמֶר אֶל־הָאִ֣ישׁ **׀** לְבֻ֣שׁ הַבַּדִּ֗ים וַיֹּ֡אמֶר בֹּא֩ אֶל־בֵּינ֨וֹת לַגַּלְגַּ֜ל אֶל־תַּ֣חַת לַכְּר֗וּב וּמַלֵּ֨א חׇפְנֶ֤יךָ גַֽחֲלֵי־אֵשׁ֙ מִבֵּינ֣וֹת לַכְּרֻבִ֔ים וּזְרֹ֖ק עַל־הָעִ֑יר וַיָּבֹ֖א לְעֵינָֽי׃
 
 
 And he spoke to the man clothed in linen, and said, Go in between the wheelwork, under the keruv, and fill thy hands with coals of fire from between the keruvim, and scatter them over the city. And he went in in my sight.
@@ -2158,7 +2158,7 @@ And as for the likeness of their faces, the faces were the same which I saw by t
 [https://torahapp.org/share/book/Ezekiel/r/11:1](https://torahapp.org/share/book/Ezekiel/r/11:1)
 
 
-וַתִּשָּׂ֨א אֹתִ֜י ר֗וּחַ וַתָּבֵ֣א אֹ֠תִ֠י אֶל־שַׁ֨עַר בֵּית־יְהֹוָ֤ה הַקַּדְמוֹנִי֙ הַפּוֹנֶ֣ה קָדִ֔ימָה וְהִנֵּה֙ בְּפֶ֣תַח הַשַּׁ֔עַר עֶשְׂרִ֥ים וַחֲמִשָּׁ֖ה אִ֑ישׁ וָאֶרְאֶ֨ה בְתוֹכָ֜ם אֶת־יַאֲזַנְיָ֧ה בֶן־עַזֻּ֛ר וְאֶת־פְּלַטְיָ֥הוּ בֶן־בְּנָיָ֖הוּ שָׂרֵ֥י הָעָֽם׃{פ}
+וַתִּשָּׂ֨א אֹתִ֜י ר֗וּחַ וַתָּבֵ֣א אֹ֠תִ֠י אֶל־שַׁ֨עַר בֵּית־יְהֹוָ֤ה הַקַּדְמוֹנִי֙ הַפּוֹנֶ֣ה קָדִ֔ימָה וְהִנֵּה֙ בְּפֶ֣תַח הַשַּׁ֔עַר עֶשְׂרִ֥ים וַחֲמִשָּׁ֖ה אִ֑ישׁ וָאֶרְאֶ֨ה בְתוֹכָ֜ם אֶת־יַאֲזַנְיָ֧ה בֶן־עַזֻּ֛ר וְאֶת־פְּלַטְיָ֥הוּ בֶן־בְּנָיָ֖הוּ שָׂרֵ֥י הָעָֽם׃ {פ}
 
 
 Then a spirit lifted me up, and brought me to the east gate of the Lord’s house, which looks eastward: and behold at the door of the gate twenty five men: among whom I saw Ya᾽azanya the son of ῾Azzur and Pelatyahu the son of Benayahu, the princes of the people.
@@ -2180,7 +2180,7 @@ Then he said to me, Son of man, these are the men that devise mischief, and give
 [https://torahapp.org/share/book/Ezekiel/r/11:3](https://torahapp.org/share/book/Ezekiel/r/11:3)
 
 
-הָאֹ֣מְרִ֔ים לֹ֥א בְקָר֖וֹב בְּנ֣וֹת בָּתִּ֑ים הִ֣יא הַסִּ֔יר וַאֲנַ֖חְנוּ הַבָּשָֽׂר׃{ס}
+הָאֹ֣מְרִ֔ים לֹ֥א בְקָר֖וֹב בְּנ֣וֹת בָּתִּ֑ים הִ֣יא הַסִּ֔יר וַאֲנַ֖חְנוּ הַבָּשָֽׂר׃ {ס}
 
 
 who say, It is not near; let us build houses: this city is the cauldron, and we are the meat.
@@ -2213,7 +2213,7 @@ And the spirit of the Lord fell upon me, and said to me, Speak; Thus says the Lo
 [https://torahapp.org/share/book/Ezekiel/r/11:6](https://torahapp.org/share/book/Ezekiel/r/11:6)
 
 
-הִרְבֵּיתֶ֥ם חַלְלֵיכֶ֖ם בָּעִ֣יר הַזֹּ֑את וּמִלֵּאתֶ֥ם חוּצֹתֶ֖יהָ חָלָֽל׃{פ}
+הִרְבֵּיתֶ֥ם חַלְלֵיכֶ֖ם בָּעִ֣יר הַזֹּ֑את וּמִלֵּאתֶ֥ם חוּצֹתֶ֖יהָ חָלָֽל׃ {פ}
 
 
 You have multiplied your slain in this city, and you have filled the streets of it with the slain.
@@ -2290,7 +2290,7 @@ and you shall know that I am the Lord; for you have not walked in my statutes, n
 [https://torahapp.org/share/book/Ezekiel/r/11:13](https://torahapp.org/share/book/Ezekiel/r/11:13)
 
 
-וַֽיְהִי֙ כְּהִנָּ֣בְאִ֔י וּפְלַטְיָ֥הוּ בֶן־בְּנָיָ֖ה מֵ֑ת וָאֶפֹּ֨ל עַל־פָּנַ֜י וָאֶזְעַ֣ק קוֹל־גָּד֗וֹל וָֽאֹמַר֙ אֲהָהּ֙ אֲדֹנָ֣י יֱהֹוִ֔ה כָּלָה֙ אַתָּ֣ה עֹשֶׂ֔ה אֵ֖ת שְׁאֵרִ֥ית יִשְׂרָאֵֽל׃{פ}
+וַֽיְהִי֙ כְּהִנָּ֣בְאִ֔י וּפְלַטְיָ֥הוּ בֶן־בְּנָיָ֖ה מֵ֑ת וָאֶפֹּ֨ל עַל־פָּנַ֜י וָאֶזְעַ֣ק קוֹל־גָּד֗וֹל וָֽאֹמַר֙ אֲהָהּ֙ אֲדֹנָ֣י יֱהֹוִ֔ה כָּלָה֙ אַתָּ֣ה עֹשֶׂ֔ה אֵ֖ת שְׁאֵרִ֥ית יִשְׂרָאֵֽל׃ {פ}
 
 
 And it came to pass, when I prophesied, that Pelatyahu the son of Benaya died. Then I fell down upon my face, and cried with a loud voice, and said, Ah Lord God! wilt thou make a full end of the remnant of Yisra᾽el?
@@ -2312,7 +2312,7 @@ Again the word of the Lord came to me, saying,
 [https://torahapp.org/share/book/Ezekiel/r/11:15](https://torahapp.org/share/book/Ezekiel/r/11:15)
 
 
-בֶּן־אָדָ֗ם אַחֶ֤יךָ אַחֶ֙יךָ֙ אַנְשֵׁ֣י גְאֻלָּתֶ֔ךָ וְכׇל־בֵּ֥ית יִשְׂרָאֵ֖ל כֻּלֹּ֑ה אֲשֶׁר֩ אָמְר֨וּ לָהֶ֜ם יֹשְׁבֵ֣י יְרוּשָׁלַ֗͏ִם רַֽחֲקוּ֙ מֵעַ֣ל יְהֹוָ֔ה לָ֥נוּ הִ֛יא נִתְּנָ֥ה הָאָ֖רֶץ לְמוֹרָשָֽׁה׃{ס}
+בֶּן־אָדָ֗ם אַחֶ֤יךָ אַחֶ֙יךָ֙ אַנְשֵׁ֣י גְאֻלָּתֶ֔ךָ וְכׇל־בֵּ֥ית יִשְׂרָאֵ֖ל כֻּלֹּ֑ה אֲשֶׁר֩ אָמְר֨וּ לָהֶ֜ם יֹשְׁבֵ֣י יְרוּשָׁלַ֗͏ִם רַֽחֲקוּ֙ מֵעַ֣ל יְהֹוָ֔ה לָ֥נוּ הִ֛יא נִתְּנָ֥ה הָאָ֖רֶץ לְמוֹרָשָֽׁה׃ {ס}
 
 
 Son of man, thy brethren, thy brothers, thy next of kin, and all the house of Yisra᾽el entire are they to whom the inhabitants of Yerushalayim have said, Get you far from the Lord: to us is this land given in possession.
@@ -2323,7 +2323,7 @@ Son of man, thy brethren, thy brothers, thy next of kin, and all the house of Yi
 [https://torahapp.org/share/book/Ezekiel/r/11:16](https://torahapp.org/share/book/Ezekiel/r/11:16)
 
 
-לָכֵ֣ן אֱמֹ֗ר כֹּֽה־אָמַר֮ אֲדֹנָ֣י יֱהֹוִה֒ כִּ֤י הִרְחַקְתִּים֙ בַּגּוֹיִ֔ם וְכִ֥י הֲפִיצוֹתִ֖ים בָּאֲרָצ֑וֹת וָאֱהִ֤י לָהֶם֙ לְמִקְדָּ֣שׁ מְעַ֔ט בָּאֲרָצ֖וֹת אֲשֶׁר־בָּ֥אוּ שָֽׁם׃{ס}
+לָכֵ֣ן אֱמֹ֗ר כֹּֽה־אָמַר֮ אֲדֹנָ֣י יֱהֹוִה֒ כִּ֤י הִרְחַקְתִּים֙ בַּגּוֹיִ֔ם וְכִ֥י הֲפִיצוֹתִ֖ים בָּאֲרָצ֑וֹת וָאֱהִ֤י לָהֶם֙ לְמִקְדָּ֣שׁ מְעַ֔ט בָּאֲרָצ֖וֹת אֲשֶׁר־בָּ֥אוּ שָֽׁם׃ {ס}
 
 
 Therefore say, Thus says the Lord God; Although I have cast them far off among the nations, and although I have scattered them among the countries, and I have been to them a little sanctuary in the countries where they have come,
@@ -2422,7 +2422,7 @@ Afterwards a spirit took me up, and brought me in a vision by the spirit of God 
 [https://torahapp.org/share/book/Ezekiel/r/11:25](https://torahapp.org/share/book/Ezekiel/r/11:25)
 
 
-וָאֲדַבֵּ֖ר אֶל־הַגּוֹלָ֑ה אֵ֛ת כׇּל־דִּבְרֵ֥י יְהֹוָ֖ה אֲשֶׁ֥ר הֶרְאָֽנִי׃{פ}
+וָאֲדַבֵּ֖ר אֶל־הַגּוֹלָ֑ה אֵ֛ת כׇּל־דִּבְרֵ֥י יְהֹוָ֖ה אֲשֶׁ֥ר הֶרְאָֽנִי׃ {פ}
 
 
 Then I related to the exiles all the things that the Lord had shown me.
@@ -2502,7 +2502,7 @@ In their sight shalt thou bear it upon thy shoulders, and carry it out in the da
 [https://torahapp.org/share/book/Ezekiel/r/12:7](https://torahapp.org/share/book/Ezekiel/r/12:7)
 
 
-וָאַ֣עַשׂ כֵּן֮ כַּאֲשֶׁ֣ר צֻוֵּ֒יתִי֒ כֵּ֠לַ֠י הוֹצֵ֜אתִי כִּכְלֵ֤י גוֹלָה֙ יוֹמָ֔ם וּבָעֶ֛רֶב חָתַֽרְתִּי־לִ֥י בַקִּ֖יר בְּיָ֑ד בָּעֲלָטָ֥ה הוֹצֵ֛אתִי עַל־כָּתֵ֥ף נָשָׂ֖אתִי לְעֵינֵיהֶֽם׃{פ}
+וָאַ֣עַשׂ כֵּן֮ כַּאֲשֶׁ֣ר צֻוֵּ֒יתִי֒ כֵּ֠לַ֠י הוֹצֵ֜אתִי כִּכְלֵ֤י גוֹלָה֙ יוֹמָ֔ם וּבָעֶ֛רֶב חָתַֽרְתִּי־לִ֥י בַקִּ֖יר בְּיָ֑ד בָּעֲלָטָ֥ה הוֹצֵ֛אתִי עַל־כָּתֵ֥ף נָשָׂ֖אתִי לְעֵינֵיהֶֽם׃ {פ}
 
 
 And I did as I was commanded: I brought out my gear by day, as gear for exile, and in the evening I dug through the wall with my hand; I brought it out in the dark and I bore it on my shoulder in their sight.
@@ -2601,7 +2601,7 @@ And they shall know that I am the Lord, when I shall scatter them among the nati
 [https://torahapp.org/share/book/Ezekiel/r/12:16](https://torahapp.org/share/book/Ezekiel/r/12:16)
 
 
-וְהוֹתַרְתִּ֤י מֵהֶם֙ אַנְשֵׁ֣י מִסְפָּ֔ר מֵחֶ֖רֶב מֵרָעָ֣ב וּמִדָּ֑בֶר לְמַ֨עַן יְסַפְּר֜וּ אֶת־כׇּל־תּוֹעֲבֽוֹתֵיהֶ֗ם בַּגּוֹיִם֙ אֲשֶׁר־בָּ֣אוּ שָׁ֔ם וְיָדְע֖וּ כִּי־אֲנִ֥י יְהֹוָֽה׃{פ}
+וְהוֹתַרְתִּ֤י מֵהֶם֙ אַנְשֵׁ֣י מִסְפָּ֔ר מֵחֶ֖רֶב מֵרָעָ֣ב וּמִדָּ֑בֶר לְמַ֨עַן יְסַפְּר֜וּ אֶת־כׇּל־תּוֹעֲבֽוֹתֵיהֶ֗ם בַּגּוֹיִם֙ אֲשֶׁר־בָּ֣אוּ שָׁ֔ם וְיָדְע֖וּ כִּי־אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 But I will leave a few men of them over from the sword, from the famine, and from the pestilence; that they may confess all their abominations among the nations where they come; and they shall know that I am the Lord.
@@ -2645,7 +2645,7 @@ and say to the people of the land, Thus says the Lord God of the inhabitants of 
 [https://torahapp.org/share/book/Ezekiel/r/12:20](https://torahapp.org/share/book/Ezekiel/r/12:20)
 
 
-וְהֶעָרִ֤ים הַנּֽוֹשָׁבוֹת֙ תֶּחֱרַ֔בְנָה וְהָאָ֖רֶץ שְׁמָמָ֣ה תִֽהְיֶ֑ה וִידַעְתֶּ֖ם כִּֽי־אֲנִ֥י יְהֹוָֽה׃{פ}
+וְהֶעָרִ֤ים הַנּֽוֹשָׁבוֹת֙ תֶּחֱרַ֔בְנָה וְהָאָ֖רֶץ שְׁמָמָ֣ה תִֽהְיֶ֑ה וִידַעְתֶּ֖ם כִּֽי־אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 And the cities that are inhabited shall be laid waste, and the land shall be desolate; and you shall know that I am the Lord.
@@ -2700,7 +2700,7 @@ For there shall be no more any vain vision nor flattering divination within the 
 [https://torahapp.org/share/book/Ezekiel/r/12:25](https://torahapp.org/share/book/Ezekiel/r/12:25)
 
 
-כִּ֣י**׀** אֲנִ֣י יְהֹוָ֗ה אֲדַבֵּר֙ אֵת֩ אֲשֶׁ֨ר אֲדַבֵּ֤ר דָּבָר֙ וְיֵ֣עָשֶׂ֔ה לֹ֥א תִמָּשֵׁ֖ךְ ע֑וֹד כִּ֣י בִימֵיכֶ֞ם בֵּ֣ית הַמֶּ֗רִי אֲדַבֵּ֤ר דָּבָר֙ וַעֲשִׂיתִ֔יו נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+כִּ֣י **׀** אֲנִ֣י יְהֹוָ֗ה אֲדַבֵּר֙ אֵת֩ אֲשֶׁ֨ר אֲדַבֵּ֤ר דָּבָר֙ וְיֵ֣עָשֶׂ֔ה לֹ֥א תִמָּשֵׁ֖ךְ ע֑וֹד כִּ֣י בִימֵיכֶ֞ם בֵּ֣ית הַמֶּ֗רִי אֲדַבֵּ֤ר דָּבָר֙ וַעֲשִׂיתִ֔יו נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 For I am the Lord: I will speak, and the word that I shall speak shall come to pass; it shall be no more prolonged: for in your days, O rebellious house, will I say the word, and will perform it, says the Lord God.
@@ -2733,7 +2733,7 @@ Son of man, behold, they of the house of Yisra᾽el say, The vision that he sees
 [https://torahapp.org/share/book/Ezekiel/r/12:28](https://torahapp.org/share/book/Ezekiel/r/12:28)
 
 
-לָכֵ֞ן אֱמֹ֣ר אֲלֵיהֶ֗ם כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יֱהֹוִ֔ה לֹא־תִמָּשֵׁ֥ךְ ע֖וֹד כׇּל־דְּבָרָ֑י אֲשֶׁ֨ר אֲדַבֵּ֤ר דָּבָר֙ וְיֵ֣עָשֶׂ֔ה נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+לָכֵ֞ן אֱמֹ֣ר אֲלֵיהֶ֗ם כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יֱהֹוִ֔ה לֹא־תִמָּשֵׁ֥ךְ ע֖וֹד כׇּל־דְּבָרָ֑י אֲשֶׁ֨ר אֲדַבֵּ֤ר דָּבָר֙ וְיֵ֣עָשֶׂ֔ה נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 Therefore say to them, Thus says the Lord God; None of my words shall be delayed any more, but the word which I have spoken shall be done, says the Lord God.
@@ -2813,7 +2813,7 @@ They have seen vanity and lying divination; they say, The Lord says: and the Lor
 [https://torahapp.org/share/book/Ezekiel/r/13:7](https://torahapp.org/share/book/Ezekiel/r/13:7)
 
 
-הֲל֤וֹא מַֽחֲזֵה־שָׁוְא֙ חֲזִיתֶ֔ם וּמִקְסַ֥ם כָּזָ֖ב אֲמַרְתֶּ֑ם וְאֹֽמְרִים֙ נְאֻם־יְהֹוָ֔ה וַאֲנִ֖י לֹ֥א דִבַּֽרְתִּי׃{ס}
+הֲל֤וֹא מַֽחֲזֵה־שָׁוְא֙ חֲזִיתֶ֔ם וּמִקְסַ֥ם כָּזָ֖ב אֲמַרְתֶּ֑ם וְאֹֽמְרִים֙ נְאֻם־יְהֹוָ֔ה וַאֲנִ֖י לֹ֥א דִבַּֽרְתִּי׃ {ס}
 
 
 Have you not seen a vain vision, and have you not spoken a lying divination, in that you say, The Lord says; yet I have not spoken?
@@ -2857,7 +2857,7 @@ Because, even because they have led my people astray, saying, Peace; and there w
 [https://torahapp.org/share/book/Ezekiel/r/13:11](https://torahapp.org/share/book/Ezekiel/r/13:11)
 
 
-אֱמֹ֛ר אֶל־טָחֵ֥י תָפֵ֖ל וְיִפֹּ֑ל הָיָ֣ה**׀** גֶּ֣שֶׁם שׁוֹטֵ֗ף וְאַתֵּ֜נָה אַבְנֵ֤י אֶלְגָּבִישׁ֙ תִּפֹּ֔לְנָה וְר֥וּחַ סְעָר֖וֹת תְּבַקֵּֽעַ׃
+אֱמֹ֛ר אֶל־טָחֵ֥י תָפֵ֖ל וְיִפֹּ֑ל הָיָ֣ה **׀** גֶּ֣שֶׁם שׁוֹטֵ֗ף וְאַתֵּ֜נָה אַבְנֵ֤י אֶלְגָּבִישׁ֙ תִּפֹּ֔לְנָה וְר֥וּחַ סְעָר֖וֹת תְּבַקֵּֽעַ׃
 
 
 say to them who daub it with whitewash that it shall fall: there shall be a deluge of rain; and you, O you great hailstones, shall fall; and a stormy wind shall break out.
@@ -2868,7 +2868,7 @@ say to them who daub it with whitewash that it shall fall: there shall be a delu
 [https://torahapp.org/share/book/Ezekiel/r/13:12](https://torahapp.org/share/book/Ezekiel/r/13:12)
 
 
-וְהִנֵּ֖ה נָפַ֣ל הַקִּ֑יר הֲלוֹא֙ יֵאָמֵ֣ר אֲלֵיכֶ֔ם אַיֵּ֥ה הַטִּ֖יחַ אֲשֶׁ֥ר טַחְתֶּֽם׃{ס}
+וְהִנֵּ֖ה נָפַ֣ל הַקִּ֑יר הֲלוֹא֙ יֵאָמֵ֣ר אֲלֵיכֶ֔ם אַיֵּ֥ה הַטִּ֖יחַ אֲשֶׁ֥ר טַחְתֶּֽם׃ {ס}
 
 
 Lo, when the wall is fallen, shall it not be said to you, Where is the daubing with which you daubed it?
@@ -2912,7 +2912,7 @@ Thus will I spend my wrath upon the wall, and upon those who have daubed it with
 [https://torahapp.org/share/book/Ezekiel/r/13:16](https://torahapp.org/share/book/Ezekiel/r/13:16)
 
 
-נְבִיאֵ֣י יִשְׂרָאֵ֗ל הַֽנִּבְּאִים֙ אֶל־יְר֣וּשָׁלַ֔͏ִם וְהַחֹזִ֥ים לָ֖הּ חֲז֣וֹן שָׁלֹ֑ם וְאֵ֣ין שָׁלֹ֔ם נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+נְבִיאֵ֣י יִשְׂרָאֵ֗ל הַֽנִּבְּאִים֙ אֶל־יְר֣וּשָׁלַ֔͏ִם וְהַחֹזִ֥ים לָ֖הּ חֲז֣וֹן שָׁלֹ֑ם וְאֵ֣ין שָׁלֹ֔ם נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 namely, the prophets of Yisra᾽el who prophesied concerning Yerushalayim, and saw visions of peace concerning her, when there was no peace, says the Lord God.
@@ -2934,7 +2934,7 @@ And thou son of man, set thy face against the daughters of thy people, who proph
 [https://torahapp.org/share/book/Ezekiel/r/13:18](https://torahapp.org/share/book/Ezekiel/r/13:18)
 
 
-וְאָמַרְתָּ֞ כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה הוֹי֩ לִֽמְתַפְּר֨וֹת כְּסָת֜וֹת עַ֣ל**׀** כׇּל־אַצִּילֵ֣י יָדַ֗י וְעֹשׂ֧וֹת הַמִּסְפָּח֛וֹת עַל־רֹ֥אשׁ כׇּל־קוֹמָ֖ה לְצוֹדֵ֣ד נְפָשׁ֑וֹת הַנְּפָשׁוֹת֙ תְּצוֹדֵ֣דְנָה לְעַמִּ֔י וּנְפָשׁ֖וֹת לָכֶ֥נָה תְחַיֶּֽינָה׃
+וְאָמַרְתָּ֞ כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה הוֹי֩ לִֽמְתַפְּר֨וֹת כְּסָת֜וֹת עַ֣ל **׀** כׇּל־אַצִּילֵ֣י יָדַ֗י וְעֹשׂ֧וֹת הַמִּסְפָּח֛וֹת עַל־רֹ֥אשׁ כׇּל־קוֹמָ֖ה לְצוֹדֵ֣ד נְפָשׁ֑וֹת הַנְּפָשׁוֹת֙ תְּצוֹדֵ֣דְנָה לְעַמִּ֔י וּנְפָשׁ֖וֹת לָכֶ֥נָה תְחַיֶּֽינָה׃
 
 
 and say, Thus says the Lord God; Woe to the women that sew bands upon all arms, and make veils upon the head of people of every height, for hunting souls! will you hunt the souls of my people, and will you save your own souls alive?
@@ -2945,7 +2945,7 @@ and say, Thus says the Lord God; Woe to the women that sew bands upon all arms, 
 [https://torahapp.org/share/book/Ezekiel/r/13:19](https://torahapp.org/share/book/Ezekiel/r/13:19)
 
 
-וַתְּחַלֶּלְ֨נָה אֹתִ֜י אֶל־עַמִּ֗י בְּשַׁעֲלֵ֣י שְׂעֹרִים֮ וּבִפְת֣וֹתֵי לֶחֶם֒ לְהָמִ֤ית נְפָשׁוֹת֙ אֲשֶׁ֣ר לֹֽא־תְמוּתֶ֔נָה וּלְחַיּ֥וֹת נְפָשׁ֖וֹת אֲשֶׁ֣ר לֹא־תִֽחְיֶ֑ינָה בְּכַ֨זֶּבְכֶ֔ם לְעַמִּ֖י שֹׁמְעֵ֥י כָזָֽב׃{ס}
+וַתְּחַלֶּלְ֨נָה אֹתִ֜י אֶל־עַמִּ֗י בְּשַׁעֲלֵ֣י שְׂעֹרִים֮ וּבִפְת֣וֹתֵי לֶחֶם֒ לְהָמִ֤ית נְפָשׁוֹת֙ אֲשֶׁ֣ר לֹֽא־תְמוּתֶ֔נָה וּלְחַיּ֥וֹת נְפָשׁ֖וֹת אֲשֶׁ֣ר לֹא־תִֽחְיֶ֑ינָה בְּכַ֨זֶּבְכֶ֔ם לְעַמִּ֖י שֹׁמְעֵ֥י כָזָֽב׃ {ס}
 
 
 And will you profane me among my people for handfuls of barley and for pieces of bread, to slay the souls that should not die, and to save the souls alive that should not live, by your lying to my people who hear your lies?
@@ -2956,7 +2956,7 @@ And will you profane me among my people for handfuls of barley and for pieces of
 [https://torahapp.org/share/book/Ezekiel/r/13:20](https://torahapp.org/share/book/Ezekiel/r/13:20)
 
 
-לָכֵ֞ן כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה הִנְנִ֤י אֶל־כִּסְּתוֹתֵיכֶ֙נָה֙ אֲשֶׁ֣ר אַ֠תֵּ֠נָה מְצֹדְד֨וֹת שָׁ֤ם אֶת־הַנְּפָשׁוֹת֙ לְפֹ֣רְח֔וֹת וְקָרַעְתִּ֣י אֹתָ֔ם מֵעַ֖ל זְרוֹעֹֽתֵיכֶ֑ם וְשִׁלַּחְתִּי֙ אֶת־הַנְּפָשׁ֔וֹת אֲשֶׁ֥ר אַתֶּ֛ם מְצֹדְד֥וֹת אֶת־נְפָשִׁ֖ים לְפֹרְחֹֽת׃
+לָכֵ֞ן כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה הִנְנִ֤י אֶל־כִּסְּתוֹתֵיכֶ֙נָה֙ אֲשֶׁ֣ר אַ֠תֵּ֠נָה מְצֹדְד֨וֹת שָׁ֤ם אֶת־הַנְּפָשׁוֹת֙ לְפֹ֣רְח֔וֹת וְקָרַעְתִּ֣י אֹתָ֔ם מֵעַ֖ל זְרוֹעֹֽתֵיכֶ֑ם וְשִׁלַּחְתִּי֙ אֶת־הַנְּפָשׁ֔וֹת אֲשֶׁ֥ר אַתֶּ֛ם מְצֹדְד֥וֹת אֶת־נְפָשִׁ֖ים לְפֹרְחֹֽת׃
 
 
 Therefore, thus says the Lord God; Behold, I am against your armbands, with which you hunt the souls there, whisking them off to destruction; and I will tear them from your arms, and I will let the souls go free, namely the souls that you hunt, whisking them to destruction.
@@ -3003,7 +3003,7 @@ therefore you shall see no more vanity, nor divine divinations: for I will deliv
 [https://torahapp.org/share/book/Ezekiel/r/14:1](https://torahapp.org/share/book/Ezekiel/r/14:1)
 
 
-וַיָּב֤וֹא אֵלַי֙ אֲנָשִׁ֔ים מִזִּקְנֵ֖י יִשְׂרָאֵ֑ל וַיֵּשְׁב֖וּ לְפָנָֽי׃{פ}
+וַיָּב֤וֹא אֵלַי֙ אֲנָשִׁ֔ים מִזִּקְנֵ֖י יִשְׂרָאֵ֑ל וַיֵּשְׁב֖וּ לְפָנָֽי׃ {פ}
 
 
 Then came certain of the elders of Yisra᾽el to me, and sat before me.
@@ -3025,7 +3025,7 @@ And the word of the Lord came to me, saying,
 [https://torahapp.org/share/book/Ezekiel/r/14:3](https://torahapp.org/share/book/Ezekiel/r/14:3)
 
 
-בֶּן־אָדָ֗ם הָאֲנָשִׁ֤ים הָאֵ֙לֶּה֙ הֶעֱל֤וּ גִלּֽוּלֵיהֶם֙ עַל־לִבָּ֔ם וּמִכְשׁ֣וֹל עֲוֺנָ֔ם נָתְנ֖וּ נֹ֣כַח פְּנֵיהֶ֑ם הַאִדָּרֹ֥שׁ אִדָּרֵ֖שׁ לָהֶֽם׃{ס}
+בֶּן־אָדָ֗ם הָאֲנָשִׁ֤ים הָאֵ֙לֶּה֙ הֶעֱל֤וּ גִלּֽוּלֵיהֶם֙ עַל־לִבָּ֔ם וּמִכְשׁ֣וֹל עֲוֺנָ֔ם נָתְנ֖וּ נֹ֣כַח פְּנֵיהֶ֑ם הַאִדָּרֹ֥שׁ אִדָּרֵ֖שׁ לָהֶֽם׃ {ס}
 
 
 Son of man, these men have set up their idols in their heart, and put the stumblingblock of their iniquity before their faces: should I let myself be inquired of at all by them?
@@ -3036,7 +3036,7 @@ Son of man, these men have set up their idols in their heart, and put the stumbl
 [https://torahapp.org/share/book/Ezekiel/r/14:4](https://torahapp.org/share/book/Ezekiel/r/14:4)
 
 
-לָכֵ֣ן דַּבֵּר־א֠וֹתָ֠ם וְאָמַרְתָּ֨ אֲלֵיהֶ֜ם כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה אִ֣ישׁ אִ֣ישׁ מִבֵּ֣ית יִשְׂרָאֵ֡ל אֲשֶׁר֩ יַעֲלֶ֨ה אֶת־גִּלּוּלָ֜יו אֶל־לִבּ֗וֹ וּמִכְשׁ֤וֹל עֲוֺנוֹ֙ יָשִׂים֙ נֹ֣כַח פָּנָ֔יו וּבָ֖א אֶל־הַנָּבִ֑יא אֲנִ֣י יְהֹוָ֗ה נַעֲנֵ֧יתִי ל֦וֹ (בה) [בָ֖א] בְּרֹ֥ב גִּלּוּלָֽיו׃
+לָכֵ֣ן דַּבֵּר־א֠וֹתָ֠ם וְאָמַרְתָּ֨ אֲלֵיהֶ֜ם כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה אִ֣ישׁ אִ֣ישׁ מִבֵּ֣ית יִשְׂרָאֵ֡ל אֲשֶׁר֩ יַעֲלֶ֨ה אֶת־גִּלּוּלָ֜יו אֶל־לִבּ֗וֹ וּמִכְשׁ֤וֹל עֲוֺנוֹ֙ יָשִׂים֙ נֹ֣כַח פָּנָ֔יו וּבָ֖א אֶל־הַנָּבִ֑יא אֲנִ֣י יְהֹוָ֗ה נַעֲנֵ֧יתִי ל֦וֹ (בה) [בָ֖א] בְּרֹ֥ב גִּלּוּלָֽיו׃
 
 
 Therefore speak to them, and say to them, Thus says the Lord God; Every man of the house of Yisra᾽el that sets up his idols in his heart, and puts the stumblingblock of his iniquity before his face, and comes to the prophet; I the Lord will answer him that comes with the multitude of his idols;
@@ -3047,7 +3047,7 @@ Therefore speak to them, and say to them, Thus says the Lord God; Every man of t
 [https://torahapp.org/share/book/Ezekiel/r/14:5](https://torahapp.org/share/book/Ezekiel/r/14:5)
 
 
-לְמַ֛עַן תְּפֹ֥שׂ אֶת־בֵּֽית־יִשְׂרָאֵ֖ל בְּלִבָּ֑ם אֲשֶׁ֤ר נָזֹ֙רוּ֙ מֵֽעָלַ֔י בְּגִלּוּלֵיהֶ֖ם כֻּלָּֽם׃{ס}
+לְמַ֛עַן תְּפֹ֥שׂ אֶת־בֵּֽית־יִשְׂרָאֵ֖ל בְּלִבָּ֑ם אֲשֶׁ֤ר נָזֹ֙רוּ֙ מֵֽעָלַ֔י בְּגִלּוּלֵיהֶ֖ם כֻּלָּֽם׃ {ס}
 
 
 that I may catch the house of Yisra᾽el in their own heart, because they are all estranged from me through their idols.
@@ -3058,7 +3058,7 @@ that I may catch the house of Yisra᾽el in their own heart, because they are al
 [https://torahapp.org/share/book/Ezekiel/r/14:6](https://torahapp.org/share/book/Ezekiel/r/14:6)
 
 
-לָכֵ֞ן אֱמֹ֣ר**׀** אֶל־בֵּ֣ית יִשְׂרָאֵ֗ל כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יֱהֹוִ֔ה שׁ֣וּבוּ וְהָשִׁ֔יבוּ מֵעַ֖ל גִּלּוּלֵיכֶ֑ם וּמֵעַ֥ל כׇּל־תּוֹעֲבֹתֵיכֶ֖ם הָשִׁ֥יבוּ פְנֵיכֶֽם׃
+לָכֵ֞ן אֱמֹ֣ר **׀** אֶל־בֵּ֣ית יִשְׂרָאֵ֗ל כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יֱהֹוִ֔ה שׁ֣וּבוּ וְהָשִׁ֔יבוּ מֵעַ֖ל גִּלּוּלֵיכֶ֑ם וּמֵעַ֥ל כׇּל־תּוֹעֲבֹתֵיכֶ֖ם הָשִׁ֥יבוּ פְנֵיכֶֽם׃
 
 
 Therefore say to the house of Yisra᾽el, Thus says the Lord God; Repent, and turn yourselves from your idols; and turn away your faces from all your abominations.
@@ -3080,7 +3080,7 @@ For everyone of the house of Yisra᾽el, and of the stranger that sojourns in Yi
 [https://torahapp.org/share/book/Ezekiel/r/14:8](https://torahapp.org/share/book/Ezekiel/r/14:8)
 
 
-וְנָתַתִּ֨י פָנַ֜י בָּאִ֣ישׁ הַה֗וּא וַהֲשִׂמֹתִ֙יהוּ֙ לְא֣וֹת וְלִמְשָׁלִ֔ים וְהִכְרַתִּ֖יו מִתּ֣וֹךְ עַמִּ֑י וִידַעְתֶּ֖ם כִּי־אֲנִ֥י יְהֹוָֽה׃{ס}
+וְנָתַתִּ֨י פָנַ֜י בָּאִ֣ישׁ הַה֗וּא וַהֲשִׂמֹתִ֙יהוּ֙ לְא֣וֹת וְלִמְשָׁלִ֔ים וְהִכְרַתִּ֖יו מִתּ֣וֹךְ עַמִּ֑י וִידַעְתֶּ֖ם כִּי־אֲנִ֥י יְהֹוָֽה׃ {ס}
 
 
 and I will set my face against that man, and will make him a sign and a proverb, and I will cut him off from the midst of my people; and you shall know that I am the Lord.
@@ -3113,7 +3113,7 @@ And they shall bear the punishment of their iniquity: the punishment of the prop
 [https://torahapp.org/share/book/Ezekiel/r/14:11](https://torahapp.org/share/book/Ezekiel/r/14:11)
 
 
-לְ֠מַ֠עַן לֹא־יִתְע֨וּ ע֤וֹד בֵּֽית־יִשְׂרָאֵל֙ מֵֽאַחֲרַ֔י וְלֹא־יִטַּמְּא֥וּ ע֖וֹד בְּכׇל־פִּשְׁעֵיהֶ֑ם וְהָיוּ־לִ֣י לְעָ֗ם וַאֲנִי֙ אֶהְיֶ֤ה לָהֶם֙ לֵֽאלֹהִ֔ים נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+לְ֠מַ֠עַן לֹא־יִתְע֨וּ ע֤וֹד בֵּֽית־יִשְׂרָאֵל֙ מֵֽאַחֲרַ֔י וְלֹא־יִטַּמְּא֥וּ ע֖וֹד בְּכׇל־פִּשְׁעֵיהֶ֑ם וְהָיוּ־לִ֣י לְעָ֗ם וַאֲנִי֙ אֶהְיֶ֤ה לָהֶם֙ לֵֽאלֹהִ֔ים נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 that the house of Yisra᾽el may no more go astray from me, neither be defiled any more by all their transgressions; but that they may be my people, and I may be their God, says the Lord God.
@@ -3212,7 +3212,7 @@ Or if I send a pestilence into that land, and pour out my fury upon it in blood,
 [https://torahapp.org/share/book/Ezekiel/r/14:20](https://torahapp.org/share/book/Ezekiel/r/14:20)
 
 
-וְנֹ֨חַ (דנאל) [דָּנִיֵּ֣אל] וְאִיּוֹב֮ בְּתוֹכָהּ֒ חַי־אָ֗נִי נְאֻם֙ אֲדֹנָ֣י יֱהֹוִ֔ה אִם־בֵּ֥ן אִם־בַּ֖ת יַצִּ֑ילוּ הֵ֥מָּה בְצִדְקָתָ֖ם יַצִּ֥ילוּ נַפְשָֽׁם׃{פ}
+וְנֹ֨חַ (דנאל) [דָּנִיֵּ֣אל] וְאִיּוֹב֮ בְּתוֹכָהּ֒ חַי־אָ֗נִי נְאֻם֙ אֲדֹנָ֣י יֱהֹוִ֔ה אִם־בֵּ֥ן אִם־בַּ֖ת יַצִּ֑ילוּ הֵ֥מָּה בְצִדְקָתָ֖ם יַצִּ֥ילוּ נַפְשָֽׁם׃ {פ}
 
 
 though Noaĥ, Dani᾽el, and Iyyov, were in it, as I live, says the Lord God, they shall deliver neither son nor daughter; they shall but save their own lives by their righteousness.
@@ -3223,7 +3223,7 @@ though Noaĥ, Dani᾽el, and Iyyov, were in it, as I live, says the Lord God, th
 [https://torahapp.org/share/book/Ezekiel/r/14:21](https://torahapp.org/share/book/Ezekiel/r/14:21)
 
 
-כִּי֩ כֹ֨ה אָמַ֜ר אֲדֹנָ֣י יֱהֹוִ֗ה אַ֣ף כִּֽי־אַרְבַּ֣עַת שְׁפָטַ֣י׀הָרָעִ֡ים חֶ֠רֶב וְרָעָ֞ב וְחַיָּ֤ה רָעָה֙ וָדֶ֔בֶר שִׁלַּ֖חְתִּי אֶל־יְרוּשָׁלָ֑͏ִם לְהַכְרִ֥ית מִמֶּ֖נָּה אָדָ֥ם וּבְהֵמָֽה׃
+כִּי֩ כֹ֨ה אָמַ֜ר אֲדֹנָ֣י יֱהֹוִ֗ה אַ֣ף כִּֽי־אַרְבַּ֣עַת שְׁפָטַ֣י ׀ הָרָעִ֡ים חֶ֠רֶב וְרָעָ֞ב וְחַיָּ֤ה רָעָה֙ וָדֶ֔בֶר שִׁלַּ֖חְתִּי אֶל־יְרוּשָׁלָ֑͏ִם לְהַכְרִ֥ית מִמֶּ֖נָּה אָדָ֥ם וּבְהֵמָֽה׃
 
 
 For thus says the Lord God; How much more when I send my four severe judgments upon Yerushalayim, namely the sword, and the famine, and the evil beast, and the pestilence, to cut off from it man and beast?
@@ -3245,7 +3245,7 @@ Yet, behold, therein shall be left a remnant to be brought out, both sons and da
 [https://torahapp.org/share/book/Ezekiel/r/14:23](https://torahapp.org/share/book/Ezekiel/r/14:23)
 
 
-וְנִחֲמ֣וּ אֶתְכֶ֔ם כִּֽי־תִרְא֥וּ אֶת־דַּרְכָּ֖ם וְאֶת־עֲלִילוֹתָ֑ם וִידַעְתֶּ֗ם כִּי֩ לֹ֨א חִנָּ֤ם עָשִׂ֙יתִי֙ אֵ֣ת כׇּל־אֲשֶׁר־עָשִׂ֣יתִי בָ֔הּ נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+וְנִחֲמ֣וּ אֶתְכֶ֔ם כִּֽי־תִרְא֥וּ אֶת־דַּרְכָּ֖ם וְאֶת־עֲלִילוֹתָ֑ם וִידַעְתֶּ֗ם כִּי֩ לֹ֨א חִנָּ֤ם עָשִׂ֙יתִי֙ אֵ֣ת כׇּל־אֲשֶׁר־עָשִׂ֣יתִי בָ֔הּ נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 And they shall console you, when you see their ways and their doings: and you shall know that not without cause have I done all that I have done in it, says the Lord God.
@@ -3303,7 +3303,7 @@ Behold, it is cast into the fire for fuel; the fire devours both ends of it, and
 [https://torahapp.org/share/book/Ezekiel/r/15:5](https://torahapp.org/share/book/Ezekiel/r/15:5)
 
 
-הִנֵּה֙ בִּֽהְיוֹת֣וֹ תָמִ֔ים לֹ֥א יֵעָשֶׂ֖ה לִמְלָאכָ֑ה אַ֣ף כִּי־אֵ֤שׁ אֲכָלַ֙תְהוּ֙ וַיֵּחָ֔ר וְנַעֲשָׂ֥ה ע֖וֹד לִמְלָאכָֽה׃{ס}
+הִנֵּה֙ בִּֽהְיוֹת֣וֹ תָמִ֔ים לֹ֥א יֵעָשֶׂ֖ה לִמְלָאכָ֑ה אַ֣ף כִּי־אֵ֤שׁ אֲכָלַ֙תְהוּ֙ וַיֵּחָ֔ר וְנַעֲשָׂ֥ה ע֖וֹד לִמְלָאכָֽה׃ {ס}
 
 
 Behold, when it was whole, it was meet for no work: how much less shall it be meet yet for any work, when the fire has devoured it, and it is burned?
@@ -3336,7 +3336,7 @@ And I will set my face against them; they shall go out from one fire, and anothe
 [https://torahapp.org/share/book/Ezekiel/r/15:8](https://torahapp.org/share/book/Ezekiel/r/15:8)
 
 
-וְנָתַתִּ֥י אֶת־הָאָ֖רֶץ שְׁמָמָ֑ה יַ֚עַן מָ֣עֲלוּ מַ֔עַל נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+וְנָתַתִּ֥י אֶת־הָאָ֖רֶץ שְׁמָמָ֑ה יַ֚עַן מָ֣עֲלוּ מַ֔עַל נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 And I will make the land desolate, because they have acted faithlessly, says the Lord God.
@@ -3493,7 +3493,7 @@ Thus wast thou decked with gold and silver; and thy raiment was of fine linen, a
 [https://torahapp.org/share/book/Ezekiel/r/16:14](https://torahapp.org/share/book/Ezekiel/r/16:14)
 
 
-וַיֵּ֨צֵא לָ֥ךְ שֵׁ֛ם בַּגּוֹיִ֖ם בְּיׇפְיֵ֑ךְ כִּ֣י**׀** כָּלִ֣יל ה֗וּא בַּהֲדָרִי֙ אֲשֶׁר־שַׂ֣מְתִּי עָלַ֔יִךְ נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃
+וַיֵּ֨צֵא לָ֥ךְ שֵׁ֛ם בַּגּוֹיִ֖ם בְּיׇפְיֵ֑ךְ כִּ֣י **׀** כָּלִ֣יל ה֗וּא בַּהֲדָרִי֙ אֲשֶׁר־שַׂ֣מְתִּי עָלַ֔יִךְ נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃
 
 
 And thy renown went forth among the nations for thy beauty: for it was perfect through my splendour which I had bestowed upon thee, says the Lord God.
@@ -3724,7 +3724,7 @@ And the contrary is in thee from other women, in that thou didst solicit to harl
 [https://torahapp.org/share/book/Ezekiel/r/16:35](https://torahapp.org/share/book/Ezekiel/r/16:35)
 
 
-לָכֵ֣ן זוֹנָ֔ה שִׁמְעִ֖י דְּבַר־יְהֹוָֽה׃{פ}
+לָכֵ֣ן זוֹנָ֔ה שִׁמְעִ֖י דְּבַר־יְהֹוָֽה׃ {פ}
 
 
 Wherefore, O harlot, hear the word of the Lord:
@@ -3812,7 +3812,7 @@ So will I relieve my fury upon thee, and my jealousy shall depart from thee, and
 [https://torahapp.org/share/book/Ezekiel/r/16:43](https://torahapp.org/share/book/Ezekiel/r/16:43)
 
 
-יַ֗עַן אֲשֶׁ֤ר לֹֽא־[זָכַרְתְּ֙] (זכרתי) אֶת־יְמֵ֣י נְעוּרַ֔יִךְ וַתִּרְגְּזִי־לִ֖י בְּכׇל־אֵ֑לֶּה וְגַם־אֲנִ֨י הֵ֜א דַּרְכֵּ֣ךְ**׀** בְּרֹ֣אשׁ נָתַ֗תִּי נְאֻם֙ אֲדֹנָ֣י יֱהֹוִ֔ה וְלֹ֤א (עשיתי) [עָשִׂית֙] אֶת־הַזִּמָּ֔ה עַ֖ל כׇּל־תּוֹעֲבֹתָֽיִךְ׃
+יַ֗עַן אֲשֶׁ֤ר לֹֽא־[זָכַרְתְּ֙] (זכרתי) אֶת־יְמֵ֣י נְעוּרַ֔יִךְ וַתִּרְגְּזִי־לִ֖י בְּכׇל־אֵ֑לֶּה וְגַם־אֲנִ֨י הֵ֜א דַּרְכֵּ֣ךְ **׀** בְּרֹ֣אשׁ נָתַ֗תִּי נְאֻם֙ אֲדֹנָ֣י יֱהֹוִ֔ה וְלֹ֤א (עשיתי) [עָשִׂית֙] אֶת־הַזִּמָּ֔ה עַ֖ל כׇּל־תּוֹעֲבֹתָֽיִךְ׃
 
 
 Because thou hast not remembered the days of thy youth, but hast fretted me in all these things; behold, therefore I also will recompense thy ways upon thy head, says the Lord God: for thou hast not taken thought concerning thy abominations.
@@ -3889,7 +3889,7 @@ Behold this was the iniquity of thy sister Sedom: she and her daughters had prid
 [https://torahapp.org/share/book/Ezekiel/r/16:50](https://torahapp.org/share/book/Ezekiel/r/16:50)
 
 
-וַֽתִּגְבְּהֶ֔ינָה וַתַּעֲשֶׂ֥ינָה תוֹעֵבָ֖ה לְפָנָ֑י וָאָסִ֥יר אֶתְהֶ֖ן כַּאֲשֶׁ֥ר רָאִֽיתִי׃{ס}
+וַֽתִּגְבְּהֶ֔ינָה וַתַּעֲשֶׂ֥ינָה תוֹעֵבָ֖ה לְפָנָ֑י וָאָסִ֥יר אֶתְהֶ֖ן כַּאֲשֶׁ֥ר רָאִֽיתִי׃ {ס}
 
 
 And they were haughty, and committed abomination before me: therefore I removed them when I saw it.
@@ -3911,7 +3911,7 @@ Nor did Shomeron commit half of thy sins; but thou hast multiplied thy abominati
 [https://torahapp.org/share/book/Ezekiel/r/16:52](https://torahapp.org/share/book/Ezekiel/r/16:52)
 
 
-גַּם־אַ֣תְּ**׀** שְׂאִ֣י כְלִמָּתֵ֗ךְ אֲשֶׁ֤ר פִּלַּלְתְּ֙ לַאֲחוֹתֵ֔ךְ בְּחַטֹּאתַ֛יִךְ אֲשֶׁר־הִתְעַ֥בְתְּ מֵהֵ֖ן תִּצְדַּ֣קְנָה מִמֵּ֑ךְ וְגַם־אַ֥תְּ בּ֙וֹשִׁי֙ וּשְׂאִ֣י כְלִמָּתֵ֔ךְ בְּצַדֶּקְתֵּ֖ךְ אַחְיוֹתֵֽךְ׃
+גַּם־אַ֣תְּ **׀** שְׂאִ֣י כְלִמָּתֵ֗ךְ אֲשֶׁ֤ר פִּלַּלְתְּ֙ לַאֲחוֹתֵ֔ךְ בְּחַטֹּאתַ֛יִךְ אֲשֶׁר־הִתְעַ֥בְתְּ מֵהֵ֖ן תִּצְדַּ֣קְנָה מִמֵּ֑ךְ וְגַם־אַ֥תְּ בּ֙וֹשִׁי֙ וּשְׂאִ֣י כְלִמָּתֵ֔ךְ בְּצַדֶּקְתֵּ֖ךְ אַחְיוֹתֵֽךְ׃
 
 
 Thou also, bear thy own disgrace, in that thou hast given judgment for thy sisters: through thy sins that thou hast committed more abominable than they, they are become more righteous than thou: yea, be thou confounded also, and bear thy shame, in that thou hast made thy sisters seem righteous.
@@ -3977,7 +3977,7 @@ before thy wickedness was laid bare, it was at the time of the taunt of the daug
 [https://torahapp.org/share/book/Ezekiel/r/16:58](https://torahapp.org/share/book/Ezekiel/r/16:58)
 
 
-אֶת־זִמָּתֵ֥ךְ וְאֶת־תּוֹעֲבוֹתַ֖יִךְ אַ֣תְּ נְשָׂאתִ֑ים נְאֻ֖ם יְהֹוָֽה׃{ס}
+אֶת־זִמָּתֵ֥ךְ וְאֶת־תּוֹעֲבוֹתַ֖יִךְ אַ֣תְּ נְשָׂאתִ֑ים נְאֻ֖ם יְהֹוָֽה׃ {ס}
 
 
 Thou hast borne thy lewdness and thy abominations, says the Lord.
@@ -4032,7 +4032,7 @@ And I will establish my covenant with thee; and thou shalt know that I am the Lo
 [https://torahapp.org/share/book/Ezekiel/r/16:63](https://torahapp.org/share/book/Ezekiel/r/16:63)
 
 
-לְמַ֤עַן תִּזְכְּרִי֙ וָבֹ֔שְׁתְּ וְלֹ֨א יִֽהְיֶה־לָּ֥ךְ עוֹד֙ פִּתְח֣וֹן פֶּ֔ה מִפְּנֵ֖י כְּלִמָּתֵ֑ךְ בְּכַפְּרִי־לָךְ֙ לְכׇל־אֲשֶׁ֣ר עָשִׂ֔ית נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+לְמַ֤עַן תִּזְכְּרִי֙ וָבֹ֔שְׁתְּ וְלֹ֨א יִֽהְיֶה־לָּ֥ךְ עוֹד֙ פִּתְח֣וֹן פֶּ֔ה מִפְּנֵ֖י כְּלִמָּתֵ֑ךְ בְּכַפְּרִי־לָךְ֙ לְכׇל־אֲשֶׁ֣ר עָשִׂ֔ית נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 that thou mayst remember, and be put to shame, and never open thy mouth any more because of thy shame, when I have forgiven thee for all that thou hast done, says the Lord God.
@@ -4068,7 +4068,7 @@ Son of man, propound a riddle, and speak a parable to the house of Yisra᾽el;
 [https://torahapp.org/share/book/Ezekiel/r/17:3](https://torahapp.org/share/book/Ezekiel/r/17:3)
 
 
-וְאָמַרְתָּ֞ כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה הַנֶּ֤שֶׁר הַגָּדוֹל֙ גְּד֤וֹל הַכְּנָפַ֙יִם֙ אֶ֣רֶךְ הָאֵ֔בֶר מָלֵא֙ הַנּוֹצָ֔ה אֲשֶׁר־ל֖וֹ הָרִקְמָ֑ה בָּ֚א אֶל־הַלְּבָנ֔וֹן וַיִּקַּ֖ח אֶת־צַמֶּ֥רֶת הָאָֽרֶז׃
+וְאָמַרְתָּ֞ כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה הַנֶּ֤שֶׁר הַגָּדוֹל֙ גְּד֤וֹל הַכְּנָפַ֙יִם֙ אֶ֣רֶךְ הָאֵ֔בֶר מָלֵא֙ הַנּוֹצָ֔ה אֲשֶׁר־ל֖וֹ הָרִקְמָ֑ה בָּ֚א אֶל־הַלְּבָנ֔וֹן וַיִּקַּ֖ח אֶת־צַמֶּ֥רֶת הָאָֽרֶז׃
 
 
 and say, Thus says the Lord God; A great eagle with great wings and long pinions, rich in plumage of many colours, came to the Levanon, and took the top of the cedar:
@@ -4134,7 +4134,7 @@ It was planted in a good soil by many waters, that it might bring forth branches
 [https://torahapp.org/share/book/Ezekiel/r/17:9](https://torahapp.org/share/book/Ezekiel/r/17:9)
 
 
-אֱמֹ֗ר כֹּ֥ה אָמַ֛ר אֲדֹנָ֥י יֱהֹוִ֖ה תִּצְלָ֑ח הֲלוֹא֩ אֶת־שׇׁרָשֶׁ֨יהָ יְנַתֵּ֜ק וְאֶת־פִּרְיָ֣הּ**׀** יְקוֹסֵ֣ס וְיָבֵ֗שׁ כׇּל־טַרְפֵּ֤י צִמְחָהּ֙ תִּיבָ֔שׁ וְלֹֽא־בִזְרֹ֤עַ גְּדוֹלָה֙ וּבְעַם־רָ֔ב לְמַשְׂא֥וֹת אוֹתָ֖הּ מִשׇּׁרָשֶֽׁיהָ׃
+אֱמֹ֗ר כֹּ֥ה אָמַ֛ר אֲדֹנָ֥י יֱהֹוִ֖ה תִּצְלָ֑ח הֲלוֹא֩ אֶת־שׇׁרָשֶׁ֨יהָ יְנַתֵּ֜ק וְאֶת־פִּרְיָ֣הּ **׀** יְקוֹסֵ֣ס וְיָבֵ֗שׁ כׇּל־טַרְפֵּ֤י צִמְחָהּ֙ תִּיבָ֔שׁ וְלֹֽא־בִזְרֹ֤עַ גְּדוֹלָה֙ וּבְעַם־רָ֔ב לְמַשְׂא֥וֹת אוֹתָ֖הּ מִשׇּׁרָשֶֽׁיהָ׃
 
 
 Say thou, Thus says the Lord God; Shall it prosper? shall he not pull up its roots, and cut off its fruit, that it wither? it shall wither in all its sprouting leaves; it will not need great power or many people to pluck it up by its roots.
@@ -4145,7 +4145,7 @@ Say thou, Thus says the Lord God; Shall it prosper? shall he not pull up its roo
 [https://torahapp.org/share/book/Ezekiel/r/17:10](https://torahapp.org/share/book/Ezekiel/r/17:10)
 
 
-וְהִנֵּ֥ה שְׁתוּלָ֖ה הֲתִצְלָ֑ח הֲלֹא֩ כְגַ֨עַת בָּ֜הּ ר֤וּחַ הַקָּדִים֙ תִּיבַ֣שׁ יָבֹ֔שׁ עַל־עֲרֻגֹ֥ת צִמְחָ֖הּ תִּיבָֽשׁ׃{פ}
+וְהִנֵּ֥ה שְׁתוּלָ֖ה הֲתִצְלָ֑ח הֲלֹא֩ כְגַ֨עַת בָּ֜הּ ר֤וּחַ הַקָּדִים֙ תִּיבַ֣שׁ יָבֹ֔שׁ עַל־עֲרֻגֹ֥ת צִמְחָ֖הּ תִּיבָֽשׁ׃ {פ}
 
 
 Yea, behold, planted though it is, shall it prosper? shall it not utterly wither, when the east wind touches it? it shall wither in the plantations where it grew.
@@ -4233,7 +4233,7 @@ Neither shall Par῾o with his mighty army and great company help him in the war
 [https://torahapp.org/share/book/Ezekiel/r/17:18](https://torahapp.org/share/book/Ezekiel/r/17:18)
 
 
-וּבָזָ֥ה אָלָ֖ה לְהָפֵ֣ר בְּרִ֑ית וְהִנֵּ֨ה נָתַ֥ן יָד֛וֹ וְכׇל־אֵ֥לֶּה עָשָׂ֖ה לֹ֥א יִמָּלֵֽט׃{ס}
+וּבָזָ֥ה אָלָ֖ה לְהָפֵ֣ר בְּרִ֑ית וְהִנֵּ֨ה נָתַ֥ן יָד֛וֹ וְכׇל־אֵ֥לֶּה עָשָׂ֖ה לֹ֥א יִמָּלֵֽט׃ {ס}
 
 
 seeing he despised the oath by breaking the covenant; for, surely, having given his hand, and having done all these things, he shall not escape.
@@ -4266,7 +4266,7 @@ And I will spread my net upon him, and he shall be taken in my snare, and I will
 [https://torahapp.org/share/book/Ezekiel/r/17:21](https://torahapp.org/share/book/Ezekiel/r/17:21)
 
 
-וְאֵ֨ת כׇּל־מִבְרָחָ֤ו בְּכׇל־אֲגַפָּיו֙ בַּחֶ֣רֶב יִפֹּ֔לוּ וְהַנִּשְׁאָרִ֖ים לְכׇל־ר֣וּחַ יִפָּרֵ֑שׂוּ וִידַעְתֶּ֕ם כִּ֛י אֲנִ֥י יְהֹוָ֖ה דִּבַּֽרְתִּי׃{פ}
+וְאֵ֨ת כׇּל־מִבְרָחָ֤ו בְּכׇל־אֲגַפָּיו֙ בַּחֶ֣רֶב יִפֹּ֔לוּ וְהַנִּשְׁאָרִ֖ים לְכׇל־ר֣וּחַ יִפָּרֵ֑שׂוּ וִידַעְתֶּ֕ם כִּ֛י אֲנִ֥י יְהֹוָ֖ה דִּבַּֽרְתִּי׃ {פ}
 
 
 And all his fugitives of all his troops shall fall by the sword, and they that remain shall be scattered to all the winds: and you shall know that I the Lord have spoken it.
@@ -4299,7 +4299,7 @@ in the mountain of the height of Yisra᾽el will I plant it: and it shall bring 
 [https://torahapp.org/share/book/Ezekiel/r/17:24](https://torahapp.org/share/book/Ezekiel/r/17:24)
 
 
-וְֽיָדְע֞וּ כׇּל־עֲצֵ֣י הַשָּׂדֶ֗ה כִּ֣י אֲנִ֤י יְהֹוָה֙ הִשְׁפַּ֣לְתִּי**׀** עֵ֣ץ גָּבֹ֗הַּ הִגְבַּ֙הְתִּי֙ עֵ֣ץ שָׁפָ֔ל הוֹבַ֙שְׁתִּי֙ עֵ֣ץ לָ֔ח וְהִפְרַ֖חְתִּי עֵ֣ץ יָבֵ֑שׁ אֲנִ֥י יְהֹוָ֖ה דִּבַּ֥רְתִּי וְעָשִֽׂיתִי׃{פ}
+וְֽיָדְע֞וּ כׇּל־עֲצֵ֣י הַשָּׂדֶ֗ה כִּ֣י אֲנִ֤י יְהֹוָה֙ הִשְׁפַּ֣לְתִּי **׀** עֵ֣ץ גָּבֹ֗הַּ הִגְבַּ֙הְתִּי֙ עֵ֣ץ שָׁפָ֔ל הוֹבַ֙שְׁתִּי֙ עֵ֣ץ לָ֔ח וְהִפְרַ֖חְתִּי עֵ֣ץ יָבֵ֑שׁ אֲנִ֥י יְהֹוָ֖ה דִּבַּ֥רְתִּי וְעָשִֽׂיתִי׃ {פ}
 
 
 And all the trees of the field shall know that I the Lord have brought down the high tree, and have exalted the low tree; have dried up the green tree, and have made the dry tree to flourish: I the Lord have spoken and have done it.
@@ -4522,7 +4522,7 @@ Yet you say, Why? does not the son bear the iniquity of the father? When the son
 [https://torahapp.org/share/book/Ezekiel/r/18:20](https://torahapp.org/share/book/Ezekiel/r/18:20)
 
 
-הַנֶּ֥פֶשׁ הַחֹטֵ֖את הִ֣יא תָמ֑וּת בֵּ֞ן לֹא־יִשָּׂ֣א**׀** בַּעֲוֺ֣ן הָאָ֗ב וְאָב֙ לֹ֤א יִשָּׂא֙ בַּעֲוֺ֣ן הַבֵּ֔ן צִדְקַ֤ת הַצַּדִּיק֙ עָלָ֣יו תִּֽהְיֶ֔ה וְרִשְׁעַ֥ת (רשע) [הָרָשָׁ֖ע] עָלָ֥יו תִּֽהְיֶֽה׃{ס}
+הַנֶּ֥פֶשׁ הַחֹטֵ֖את הִ֣יא תָמ֑וּת בֵּ֞ן לֹא־יִשָּׂ֣א **׀** בַּעֲוֺ֣ן הָאָ֗ב וְאָב֙ לֹ֤א יִשָּׂא֙ בַּעֲוֺ֣ן הַבֵּ֔ן צִדְקַ֤ת הַצַּדִּיק֙ עָלָ֣יו תִּֽהְיֶ֔ה וְרִשְׁעַ֥ת (רשע) [הָרָשָׁ֖ע] עָלָ֥יו תִּֽהְיֶֽה׃ {ס}
 
 
 The soul that sins, it shall die. The son shall not bear the iniquity of the father, neither shall the father bear the iniquity of the son: the righteousness of the righteous shall be upon him, and the wickedness of the wicked shall be upon him.
@@ -4555,7 +4555,7 @@ None of his transgressions that he has committed shall be remembered against him
 [https://torahapp.org/share/book/Ezekiel/r/18:23](https://torahapp.org/share/book/Ezekiel/r/18:23)
 
 
-הֶחָפֹ֤ץ אֶחְפֹּץ֙ מ֣וֹת רָשָׁ֔ע נְאֻ֖ם אֲדֹנָ֣י יֱהֹוִ֑ה הֲל֛וֹא בְּשׁוּב֥וֹ מִדְּרָכָ֖יו וְחָיָֽה׃{ס}
+הֶחָפֹ֤ץ אֶחְפֹּץ֙ מ֣וֹת רָשָׁ֔ע נְאֻ֖ם אֲדֹנָ֣י יֱהֹוִ֑ה הֲל֛וֹא בְּשׁוּב֥וֹ מִדְּרָכָ֖יו וְחָיָֽה׃ {ס}
 
 
 Have I any pleasure at all that the wicked should die? says the Lord God: and not that he should return from his ways, and live?
@@ -4588,7 +4588,7 @@ Yet you say, The way of the Lord is unfair. Hear now, O house of Yisra᾽el; Is 
 [https://torahapp.org/share/book/Ezekiel/r/18:26](https://torahapp.org/share/book/Ezekiel/r/18:26)
 
 
-בְּשׁוּב־צַדִּ֧יק מִצִּדְקָת֛וֹ וְעָ֥שָׂה עָ֖וֶל וּמֵ֣ת עֲלֵיהֶ֑ם בְּעַוְל֥וֹ אֲשֶׁר־עָשָׂ֖ה יָמֽוּת׃{ס}
+בְּשׁוּב־צַדִּ֧יק מִצִּדְקָת֛וֹ וְעָ֥שָׂה עָ֖וֶל וּמֵ֣ת עֲלֵיהֶ֑ם בְּעַוְל֥וֹ אֲשֶׁר־עָשָׂ֖ה יָמֽוּת׃ {ס}
 
 
 When a righteous man turns away from his righteousness, and commits iniquity, and dies in them; for his iniquity that he has done he shall die.
@@ -4654,7 +4654,7 @@ Cast away from you all your transgressions, in which you have transgressed; and 
 [https://torahapp.org/share/book/Ezekiel/r/18:32](https://torahapp.org/share/book/Ezekiel/r/18:32)
 
 
-כִּ֣י לֹ֤א אֶחְפֹּץ֙ בְּמ֣וֹת הַמֵּ֔ת נְאֻ֖ם אֲדֹנָ֣י יֱהֹוִ֑ה וְהָשִׁ֖יבוּ וִֽחְיֽוּ׃{פ}
+כִּ֣י לֹ֤א אֶחְפֹּץ֙ בְּמ֣וֹת הַמֵּ֔ת נְאֻ֖ם אֲדֹנָ֣י יֱהֹוִ֑ה וְהָשִׁ֖יבוּ וִֽחְיֽוּ׃ {פ}
 
 
 For I have no pleasure in the death of him that dies, says the Lord God: therefore turn, and live.
@@ -4756,7 +4756,7 @@ Then the nations set on him on every side from the provinces, and spread their n
 [https://torahapp.org/share/book/Ezekiel/r/19:9](https://torahapp.org/share/book/Ezekiel/r/19:9)
 
 
-וַֽיִּתְּנֻ֤הוּ בַסּ֙וּגַר֙ בַּחַחִ֔ים וַיְבִאֻ֖הוּ אֶל־מֶ֣לֶךְ בָּבֶ֑ל יְבִאֻ֙הוּ֙ בַּמְּצֹד֔וֹת לְמַ֗עַן לֹא־יִשָּׁמַ֥ע קוֹל֛וֹ ע֖וֹד אֶל־הָרֵ֥י יִשְׂרָאֵֽל׃{פ}
+וַֽיִּתְּנֻ֤הוּ בַסּ֙וּגַר֙ בַּחַחִ֔ים וַיְבִאֻ֖הוּ אֶל־מֶ֣לֶךְ בָּבֶ֑ל יְבִאֻ֙הוּ֙ בַּמְּצֹד֔וֹת לְמַ֗עַן לֹא־יִשָּׁמַ֥ע קוֹל֛וֹ ע֖וֹד אֶל־הָרֵ֥י יִשְׂרָאֵֽל׃ {פ}
 
 
 And they put him in a cage with hooks, and brought him to the king of Bavel: they brought him into strongholds, that his voice should no more be heard upon the mountains of Yisra᾽el.
@@ -4811,7 +4811,7 @@ And now she is planted in the wilderness, in a dry and thirsty ground.
 [https://torahapp.org/share/book/Ezekiel/r/19:14](https://torahapp.org/share/book/Ezekiel/r/19:14)
 
 
-וַתֵּצֵ֨א אֵ֜שׁ מִמַּטֵּ֤ה בַדֶּ֙יהָ֙ פִּרְיָ֣הּ אָכָ֔לָה וְלֹא־הָ֥יָה בָ֛הּ מַטֵּה־עֹ֖ז שֵׁ֣בֶט לִמְשׁ֑וֹל קִ֥ינָה הִ֖יא וַתְּהִ֥י לְקִינָֽה׃{פ}
+וַתֵּצֵ֨א אֵ֜שׁ מִמַּטֵּ֤ה בַדֶּ֙יהָ֙ פִּרְיָ֣הּ אָכָ֔לָה וְלֹא־הָ֥יָה בָ֛הּ מַטֵּה־עֹ֖ז שֵׁ֣בֶט לִמְשׁ֑וֹל קִ֥ינָה הִ֖יא וַתְּהִ֥י לְקִינָֽה׃ {פ}
 
 
 And fire is gone out of the rod of her branches; it has devoured her fruit, so that she has no strong rod to be a sceptre to rule. This is a lamentation, and a lamentation it has become.
@@ -4825,7 +4825,7 @@ And fire is gone out of the rod of her branches; it has devoured her fruit, so t
 [https://torahapp.org/share/book/Ezekiel/r/20:1](https://torahapp.org/share/book/Ezekiel/r/20:1)
 
 
-וַיְהִ֣י**׀** בַּשָּׁנָ֣ה הַשְּׁבִיעִ֗ית בַּחֲמִשִׁי֙ בֶּעָשׂ֣וֹר לַחֹ֔דֶשׁ בָּ֧אוּ אֲנָשִׁ֛ים מִזִּקְנֵ֥י יִשְׂרָאֵ֖ל לִדְרֹ֣שׁ אֶת־יְהֹוָ֑ה וַיֵּשְׁב֖וּ לְפָנָֽי׃{ס}
+וַיְהִ֣י **׀** בַּשָּׁנָ֣ה הַשְּׁבִיעִ֗ית בַּחֲמִשִׁי֙ בֶּעָשׂ֣וֹר לַחֹ֔דֶשׁ בָּ֧אוּ אֲנָשִׁ֛ים מִזִּקְנֵ֥י יִשְׂרָאֵ֖ל לִדְרֹ֣שׁ אֶת־יְהֹוָ֑ה וַיֵּשְׁב֖וּ לְפָנָֽי׃ {ס}
 
 
 And it came to pass in the seventh year, in the fifth month, on the tenth day of the month, that certain of the elders of Yisra᾽el came to inquire of the Lord, and sat before me.
@@ -5100,7 +5100,7 @@ So I too gave them statutes that were not good, and judgments whereby they shoul
 [https://torahapp.org/share/book/Ezekiel/r/20:26](https://torahapp.org/share/book/Ezekiel/r/20:26)
 
 
-וָאֲטַמֵּ֤א אוֹתָם֙ בְּמַתְּנוֹתָ֔ם בְּהַעֲבִ֖יר כׇּל־פֶּ֣טֶר רָ֑חַם לְמַ֣עַן אֲשִׁמֵּ֔ם לְמַ֙עַן֙ אֲשֶׁ֣ר יֵדְע֔וּ אֲשֶׁ֖ר אֲנִ֥י יְהֹוָֽה׃{ס}
+וָאֲטַמֵּ֤א אוֹתָם֙ בְּמַתְּנוֹתָ֔ם בְּהַעֲבִ֖יר כׇּל־פֶּ֣טֶר רָ֑חַם לְמַ֣עַן אֲשִׁמֵּ֔ם לְמַ֙עַן֙ אֲשֶׁ֣ר יֵדְע֔וּ אֲשֶׁ֖ר אֲנִ֥י יְהֹוָֽה׃ {ס}
 
 
 and I polluted them by their gifts, in that they caused to pass (through the fire) all that opens the womb, that I might blight them, that they might know that I am the Lord.
@@ -5133,7 +5133,7 @@ For when I had brought them into the land, about which I lifted up my hand to gi
 [https://torahapp.org/share/book/Ezekiel/r/20:29](https://torahapp.org/share/book/Ezekiel/r/20:29)
 
 
-וָאֹמַ֣ר אֲלֵהֶ֔ם מָ֣ה הַבָּמָ֔ה אֲשֶׁר־אַתֶּ֥ם הַבָּאִ֖ים שָׁ֑ם וַיִּקָּרֵ֤א שְׁמָהּ֙ בָּמָ֔ה עַ֖ד הַיּ֥וֹם הַזֶּֽה׃{ס}
+וָאֹמַ֣ר אֲלֵהֶ֔ם מָ֣ה הַבָּמָ֔ה אֲשֶׁר־אַתֶּ֥ם הַבָּאִ֖ים שָׁ֑ם וַיִּקָּרֵ֤א שְׁמָהּ֙ בָּמָ֔ה עַ֖ד הַיּ֥וֹם הַזֶּֽה׃ {ס}
 
 
 Then I said to them, What is the high place to which you go? And its name is called Bama to this day.
@@ -5144,7 +5144,7 @@ Then I said to them, What is the high place to which you go? And its name is cal
 [https://torahapp.org/share/book/Ezekiel/r/20:30](https://torahapp.org/share/book/Ezekiel/r/20:30)
 
 
-לָכֵ֞ן אֱמֹ֣ר**׀** אֶל־בֵּ֣ית יִשְׂרָאֵ֗ל כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יֱהֹוִ֔ה הַבְּדֶ֥רֶךְ אֲבוֹתֵיכֶ֖ם אַתֶּ֣ם נִטְמְאִ֑ים וְאַחֲרֵ֥י שִׁקּֽוּצֵיהֶ֖ם אַתֶּ֥ם זֹנִֽים׃
+לָכֵ֞ן אֱמֹ֣ר **׀** אֶל־בֵּ֣ית יִשְׂרָאֵ֗ל כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יֱהֹוִ֔ה הַבְּדֶ֥רֶךְ אֲבוֹתֵיכֶ֖ם אַתֶּ֣ם נִטְמְאִ֑ים וְאַחֲרֵ֥י שִׁקּֽוּצֵיהֶ֖ם אַתֶּ֥ם זֹנִֽים׃
 
 
 Therefore say to the house of Yisra᾽el, Thus says the Lord God; Are you polluted after the manner of your fathers? and do you go astray after their abominations?
@@ -5155,7 +5155,7 @@ Therefore say to the house of Yisra᾽el, Thus says the Lord God; Are you pollut
 [https://torahapp.org/share/book/Ezekiel/r/20:31](https://torahapp.org/share/book/Ezekiel/r/20:31)
 
 
-וּבִשְׂאֵ֣ת מַתְּנֹתֵיכֶ֡ם בְּֽהַעֲבִיר֩ בְּנֵיכֶ֨ם בָּאֵ֜שׁ אַתֶּם֩ נִטְמְאִ֤֨ים לְכׇל־גִּלּֽוּלֵיכֶם֙ עַד־הַיּ֔וֹם{ס}וַאֲנִ֛י אִדָּרֵ֥שׁ לָכֶ֖ם בֵּ֣ית יִשְׂרָאֵ֑ל חַי־אָ֗נִי נְאֻם֙ אֲדֹנָ֣י יֱהֹוִ֔ה אִם־אִדָּרֵ֖שׁ לָכֶֽם׃
+וּבִשְׂאֵ֣ת מַתְּנֹתֵיכֶ֡ם בְּֽהַעֲבִיר֩ בְּנֵיכֶ֨ם בָּאֵ֜שׁ אַתֶּם֩ נִטְמְאִ֤֨ים לְכׇל־גִּלּֽוּלֵיכֶם֙ עַד־הַיּ֔וֹם {ס} וַאֲנִ֛י אִדָּרֵ֥שׁ לָכֶ֖ם בֵּ֣ית יִשְׂרָאֵ֑ל חַי־אָ֗נִי נְאֻם֙ אֲדֹנָ֣י יֱהֹוִ֔ה אִם־אִדָּרֵ֖שׁ לָכֶֽם׃
 
 
 For when you offer your gifts, and make your sons pass through the fire, you defile yourselves with all your idols, to this day: and shall I be inquired of by you, O house of Yisra᾽el? As I live, says the Lord God, I will not be inquired of by you.
@@ -5166,7 +5166,7 @@ For when you offer your gifts, and make your sons pass through the fire, you def
 [https://torahapp.org/share/book/Ezekiel/r/20:32](https://torahapp.org/share/book/Ezekiel/r/20:32)
 
 
-וְהָֽעֹלָה֙ עַל־ר֣וּחֲכֶ֔ם הָי֖וֹ לֹ֣א תִֽהְיֶ֑ה אֲשֶׁ֣ר**׀** אַתֶּ֣ם אֹמְרִ֗ים נִֽהְיֶ֤ה כַגּוֹיִם֙ כְּמִשְׁפְּח֣וֹת הָאֲרָצ֔וֹת לְשָׁרֵ֖ת עֵ֥ץ וָאָֽבֶן׃
+וְהָֽעֹלָה֙ עַל־ר֣וּחֲכֶ֔ם הָי֖וֹ לֹ֣א תִֽהְיֶ֑ה אֲשֶׁ֣ר **׀** אַתֶּ֣ם אֹמְרִ֗ים נִֽהְיֶ֤ה כַגּוֹיִם֙ כְּמִשְׁפְּח֣וֹת הָאֲרָצ֔וֹת לְשָׁרֵ֖ת עֵ֥ץ וָאָֽבֶן׃
 
 
 And that which comes into your mind shall never come about, that you say, We will be like the nations, like the families of the countries, to serve wood and stone.
@@ -5243,7 +5243,7 @@ and I will purge out from among you the rebels, and them that transgress against
 [https://torahapp.org/share/book/Ezekiel/r/20:39](https://torahapp.org/share/book/Ezekiel/r/20:39)
 
 
-וְאַתֶּ֨ם בֵּֽית־יִשְׂרָאֵ֜ל כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה אִ֤ישׁ גִּלּוּלָיו֙ לְכ֣וּ עֲבֹ֔דוּ וְאַחַ֕ר אִם־אֵינְכֶ֖ם שֹׁמְעִ֣ים אֵלָ֑י וְאֶת־שֵׁ֤ם קׇדְשִׁי֙ לֹ֣א תְחַלְּלוּ־ע֔וֹד בְּמַתְּנוֹתֵיכֶ֖ם וּבְגִלּוּלֵיכֶֽם׃
+וְאַתֶּ֨ם בֵּֽית־יִשְׂרָאֵ֜ל כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה אִ֤ישׁ גִּלּוּלָיו֙ לְכ֣וּ עֲבֹ֔דוּ וְאַחַ֕ר אִם־אֵינְכֶ֖ם שֹׁמְעִ֣ים אֵלָ֑י וְאֶת־שֵׁ֤ם קׇדְשִׁי֙ לֹ֣א תְחַלְּלוּ־ע֔וֹד בְּמַתְּנוֹתֵיכֶ֖ם וּבְגִלּוּלֵיכֶֽם׃
 
 
 As for you, O house of Yisra᾽el, thus says the Lord God; Go serve every man his idols; but afterwards you will surely hearken to me, and profane my holy name no more with your gifts, and with your idols.
@@ -5254,7 +5254,7 @@ As for you, O house of Yisra᾽el, thus says the Lord God; Go serve every man hi
 [https://torahapp.org/share/book/Ezekiel/r/20:40](https://torahapp.org/share/book/Ezekiel/r/20:40)
 
 
-כִּ֣י בְהַר־קׇדְשִׁ֞י בְּהַ֣ר**׀** מְר֣וֹם יִשְׂרָאֵ֗ל נְאֻם֙ אֲדֹנָ֣י יֱהֹוִ֔ה שָׁ֣ם יַעַבְדֻ֜נִי כׇּל־בֵּ֧ית יִשְׂרָאֵ֛ל כֻּלֹּ֖ה בָּאָ֑רֶץ שָׁ֣ם אֶרְצֵ֔ם וְשָׁ֞ם אֶדְר֣וֹשׁ אֶת־תְּרוּמֹֽתֵיכֶ֗ם וְאֶת־רֵאשִׁ֛ית מַשְׂאוֹתֵיכֶ֖ם בְּכׇל־קׇדְשֵׁיכֶֽם׃
+כִּ֣י בְהַר־קׇדְשִׁ֞י בְּהַ֣ר **׀** מְר֣וֹם יִשְׂרָאֵ֗ל נְאֻם֙ אֲדֹנָ֣י יֱהֹוִ֔ה שָׁ֣ם יַעַבְדֻ֜נִי כׇּל־בֵּ֧ית יִשְׂרָאֵ֛ל כֻּלֹּ֖ה בָּאָ֑רֶץ שָׁ֣ם אֶרְצֵ֔ם וְשָׁ֞ם אֶדְר֣וֹשׁ אֶת־תְּרוּמֹֽתֵיכֶ֗ם וְאֶת־רֵאשִׁ֛ית מַשְׂאוֹתֵיכֶ֖ם בְּכׇל־קׇדְשֵׁיכֶֽם׃
 
 
 For in my holy mountain, in the mountain of the height of Yisra᾽el, says the Lord God, there shall all the house of Yisra᾽el all of them in the land, serve me: there will I accept them, and there will I require your offerings, and the firstfruits of your gifts, with all your holy things.
@@ -5298,7 +5298,7 @@ And there shall you remember your ways, and all your doings, in which you have b
 [https://torahapp.org/share/book/Ezekiel/r/20:44](https://torahapp.org/share/book/Ezekiel/r/20:44)
 
 
-וִֽידַעְתֶּם֙ כִּֽי־אֲנִ֣י יְהֹוָ֔ה בַּעֲשׂוֹתִ֥י אִתְּכֶ֖ם לְמַ֣עַן שְׁמִ֑י לֹא֩ כְדַרְכֵיכֶ֨ם הָרָעִ֜ים וְכַעֲלִילוֹתֵיכֶ֤ם הַנִּשְׁחָתוֹת֙ בֵּ֣ית יִשְׂרָאֵ֔ל נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+וִֽידַעְתֶּם֙ כִּֽי־אֲנִ֣י יְהֹוָ֔ה בַּעֲשׂוֹתִ֥י אִתְּכֶ֖ם לְמַ֣עַן שְׁמִ֑י לֹא֩ כְדַרְכֵיכֶ֨ם הָרָעִ֜ים וְכַעֲלִילוֹתֵיכֶ֤ם הַנִּשְׁחָתוֹת֙ בֵּ֣ית יִשְׂרָאֵ֔ל נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 And you shall know that I am the Lord, when I have acted with you for my name’s sake, not according to your wicked ways, nor according to your corrupt doings, O house of Yisra᾽el, says the Lord God.
@@ -5334,7 +5334,7 @@ Son of man, set thy face towards the south, and preach towards the south, and pr
 [https://torahapp.org/share/book/Ezekiel/r/21:3](https://torahapp.org/share/book/Ezekiel/r/21:3)
 
 
-וְאָֽמַרְתָּ֙ לְיַ֣עַר הַנֶּ֔גֶב שְׁמַ֖ע דְּבַר־יְהֹוָ֑ה כֹּה־אָמַ֣ר אֲדֹנָ֣י יֱהֹוִ֡ה הִנְנִ֣י מַֽצִּית־בְּךָ֣׀אֵ֡שׁ וְאָכְלָ֣ה בְךָ֣ כׇל־עֵֽץ־לַח֩ וְכׇל־עֵ֨ץ יָבֵ֤שׁ לֹֽא־תִכְבֶּה֙ לַהֶ֣בֶת שַׁלְהֶ֔בֶת וְנִצְרְבוּ־בָ֥הּ כׇּל־פָּנִ֖ים מִנֶּ֥גֶב צָפֽוֹנָה׃
+וְאָֽמַרְתָּ֙ לְיַ֣עַר הַנֶּ֔גֶב שְׁמַ֖ע דְּבַר־יְהֹוָ֑ה כֹּה־אָמַ֣ר אֲדֹנָ֣י יֱהֹוִ֡ה הִנְנִ֣י מַֽצִּית־בְּךָ֣ ׀ אֵ֡שׁ וְאָכְלָ֣ה בְךָ֣ כׇל־עֵֽץ־לַח֩ וְכׇל־עֵ֨ץ יָבֵ֤שׁ לֹֽא־תִכְבֶּה֙ לַהֶ֣בֶת שַׁלְהֶ֔בֶת וְנִצְרְבוּ־בָ֥הּ כׇּל־פָּנִ֖ים מִנֶּ֥גֶב צָפֽוֹנָה׃
 
 
 and say to the forest of the Negev, Hear the word of the Lord; Thus says the Lord God; Behold, I will kindle a fire in thee, and it shall devour every green tree in thee, and every dry tree; it shall not be quenched; it shall be a flaming flame, and all faces from the Negev northwards shall be scorched by it.
@@ -5356,7 +5356,7 @@ And all flesh shall see that I the Lord have kindled it: it shall not be quenche
 [https://torahapp.org/share/book/Ezekiel/r/21:5](https://torahapp.org/share/book/Ezekiel/r/21:5)
 
 
-וָאֹמַ֕ר אֲהָ֖הּ אֲדֹנָ֣י יֱהֹוִ֑ה הֵ֚מָּה אֹמְרִ֣ים לִ֔י הֲלֹ֛א מְמַשֵּׁ֥ל מְשָׁלִ֖ים הֽוּא׃{פ}
+וָאֹמַ֕ר אֲהָ֖הּ אֲדֹנָ֣י יֱהֹוִ֑ה הֵ֚מָּה אֹמְרִ֣ים לִ֔י הֲלֹ֛א מְמַשֵּׁ֥ל מְשָׁלִ֖ים הֽוּא׃ {פ}
 
 
 Then said I, Ah Lord God! they say of me. Does he not speak in allegories?
@@ -5411,7 +5411,7 @@ Seeing then that I will cut off from thee the righteous and the wicked, therefor
 [https://torahapp.org/share/book/Ezekiel/r/21:10](https://torahapp.org/share/book/Ezekiel/r/21:10)
 
 
-וְיָֽדְעוּ֙ כׇּל־בָּשָׂ֔ר כִּ֚י אֲנִ֣י יְהֹוָ֔ה הוֹצֵ֥אתִי חַרְבִּ֖י מִתַּעְרָ֑הּ לֹ֥א תָשׁ֖וּב עֽוֹד׃{ס}
+וְיָֽדְעוּ֙ כׇּל־בָּשָׂ֔ר כִּ֚י אֲנִ֣י יְהֹוָ֔ה הוֹצֵ֥אתִי חַרְבִּ֖י מִתַּעְרָ֑הּ לֹ֥א תָשׁ֖וּב עֽוֹד׃ {ס}
 
 
 that all flesh may know that I the Lord, have drawn my sword out of its sheath: it shall not return any more.
@@ -5433,7 +5433,7 @@ Sigh therefore, thou son of man; with the breaking of thy loins, and with bitter
 [https://torahapp.org/share/book/Ezekiel/r/21:12](https://torahapp.org/share/book/Ezekiel/r/21:12)
 
 
-וְהָיָה֙ כִּי־יֹאמְר֣וּ אֵלֶ֔יךָ עַל־מָ֖ה אַתָּ֣ה נֶאֱנָ֑ח וְאָמַרְתָּ֡ אֶל־שְׁמוּעָ֣ה כִֽי־בָאָ֡ה וְנָמֵ֣ס כׇּל־לֵב֩ וְרָפ֨וּ כׇל־יָדַ֜יִם וְכִהֲתָ֣ה כׇל־ר֗וּחַ וְכׇל־בִּרְכַּ֙יִם֙ תֵּלַ֣כְנָה מַּ֔יִם הִנֵּ֤ה בָאָה֙ וְנִֽהְיָ֔תָה נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+וְהָיָה֙ כִּי־יֹאמְר֣וּ אֵלֶ֔יךָ עַל־מָ֖ה אַתָּ֣ה נֶאֱנָ֑ח וְאָמַרְתָּ֡ אֶל־שְׁמוּעָ֣ה כִֽי־בָאָ֡ה וְנָמֵ֣ס כׇּל־לֵב֩ וְרָפ֨וּ כׇל־יָדַ֜יִם וְכִהֲתָ֣ה כׇל־ר֗וּחַ וְכׇל־בִּרְכַּ֙יִם֙ תֵּלַ֣כְנָה מַּ֔יִם הִנֵּ֤ה בָאָה֙ וְנִֽהְיָ֔תָה נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 And it shall be, when they say to thee, Why dost thou sigh? then thou shalt answer, For the tidings; because it comes: and every heart shall melt, and all hands shall be feeble, and every spirit shall faint, and all knees shall drip with water: behold, it comes, and shall be brought to pass, says the Lord God.
@@ -5499,7 +5499,7 @@ Cry and howl, son of man: for it shall be upon my people, it shall be upon all t
 [https://torahapp.org/share/book/Ezekiel/r/21:18](https://torahapp.org/share/book/Ezekiel/r/21:18)
 
 
-כִּ֣י בֹ֔חַן וּמָ֕ה אִם־גַּם־שֵׁ֥בֶט מֹאֶ֖סֶת לֹ֣א יִֽהְיֶ֑ה נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+כִּ֣י בֹ֔חַן וּמָ֕ה אִם־גַּם־שֵׁ֥בֶט מֹאֶ֖סֶת לֹ֣א יִֽהְיֶ֑ה נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 For there is a testing time; and what if there is also this rod of spurning? he could not continue to be, says the Lord God.
@@ -5521,7 +5521,7 @@ Thou therefore, son of man, prophesy, and smite thy hands together, and let the 
 [https://torahapp.org/share/book/Ezekiel/r/21:20](https://torahapp.org/share/book/Ezekiel/r/21:20)
 
 
-לְמַ֣עַן**׀** לָמ֣וּג לֵ֗ב וְהַרְבֵּה֙ הַמִּכְשֹׁלִ֔ים עַ֚ל כׇּל־שַׁ֣עֲרֵיהֶ֔ם נָתַ֖תִּי אִבְחַת־חָ֑רֶב אָ֛ח עֲשׂוּיָ֥ה לְבָרָ֖ק מְעֻטָּ֥ה לְטָֽבַח׃
+לְמַ֣עַן **׀** לָמ֣וּג לֵ֗ב וְהַרְבֵּה֙ הַמִּכְשֹׁלִ֔ים עַ֚ל כׇּל־שַׁ֣עֲרֵיהֶ֔ם נָתַ֖תִּי אִבְחַת־חָ֑רֶב אָ֛ח עֲשׂוּיָ֥ה לְבָרָ֖ק מְעֻטָּ֥ה לְטָֽבַח׃
 
 
 I have set the point of the sword against all their gates, that their heart may melt, and their stumblings be multiplied: ah! it is made bright, it is wrapped up for the slaughter.
@@ -5543,7 +5543,7 @@ Go thee one way or other, either to the right hand, or the left, wherever thy ed
 [https://torahapp.org/share/book/Ezekiel/r/21:22](https://torahapp.org/share/book/Ezekiel/r/21:22)
 
 
-וְגַם־אֲנִ֗י אַכֶּ֤ה כַפִּי֙ אֶל־כַּפִּ֔י וַהֲנִיחֹתִ֖י חֲמָתִ֑י אֲנִ֥י יְהֹוָ֖ה דִּבַּֽרְתִּי׃{פ}
+וְגַם־אֲנִ֗י אַכֶּ֤ה כַפִּי֙ אֶל־כַּפִּ֔י וַהֲנִיחֹתִ֖י חֲמָתִ֑י אֲנִ֥י יְהֹוָ֖ה דִּבַּֽרְתִּי׃ {פ}
 
 
 I will also smite my hands together, and I will relieve my anger: I the Lord have said it.
@@ -5565,7 +5565,7 @@ The word of the Lord came to me again, saying,
 [https://torahapp.org/share/book/Ezekiel/r/21:24](https://torahapp.org/share/book/Ezekiel/r/21:24)
 
 
-וְאַתָּ֨ה בֶן־אָדָ֜ם שִׂים־לְךָ֣**׀** שְׁנַ֣יִם דְּרָכִ֗ים לָבוֹא֙ חֶ֣רֶב מֶלֶךְ־בָּבֶ֔ל מֵאֶ֥רֶץ אֶחָ֖ד יֵצְא֣וּ שְׁנֵיהֶ֑ם וְיָ֣ד בָּרֵ֔א בְּרֹ֥אשׁ דֶּרֶךְ־עִ֖יר בָּרֵֽא׃
+וְאַתָּ֨ה בֶן־אָדָ֜ם שִׂים־לְךָ֣ **׀** שְׁנַ֣יִם דְּרָכִ֗ים לָבוֹא֙ חֶ֣רֶב מֶלֶךְ־בָּבֶ֔ל מֵאֶ֥רֶץ אֶחָ֖ד יֵצְא֣וּ שְׁנֵיהֶ֑ם וְיָ֣ד בָּרֵ֔א בְּרֹ֥אשׁ דֶּרֶךְ־עִ֖יר בָּרֵֽא׃
 
 
 Also, thou son of man, appoint thee two ways, that the sword of the king of Bavel may come: the two of them shall come out of one land: and construct a signpost, at the head of the way to the city construct it.
@@ -5598,7 +5598,7 @@ For the king of Bavel stood at the parting of the way, at the head of the two wa
 [https://torahapp.org/share/book/Ezekiel/r/21:27](https://torahapp.org/share/book/Ezekiel/r/21:27)
 
 
-בִּימִינ֞וֹ הָיָ֣ה**׀** הַקֶּ֣סֶם יְרוּשָׁלַ֗͏ִם לָשׂ֤וּם כָּרִים֙ לִפְתֹּ֤חַ פֶּה֙ בְּרֶ֔צַח לְהָרִ֥ים ק֖וֹל בִּתְרוּעָ֑ה לָשׂ֤וּם כָּרִים֙ עַל־שְׁעָרִ֔ים לִשְׁפֹּ֥ךְ סֹלְלָ֖ה לִבְנ֥וֹת דָּיֵֽק׃
+בִּימִינ֞וֹ הָיָ֣ה **׀** הַקֶּ֣סֶם יְרוּשָׁלַ֗͏ִם לָשׂ֤וּם כָּרִים֙ לִפְתֹּ֤חַ פֶּה֙ בְּרֶ֔צַח לְהָרִ֥ים ק֖וֹל בִּתְרוּעָ֑ה לָשׂ֤וּם כָּרִים֙ עַל־שְׁעָרִ֔ים לִשְׁפֹּ֥ךְ סֹלְלָ֖ה לִבְנ֥וֹת דָּיֵֽק׃
 
 
 At this right hand was the divination for Yerushalayim, to set battering rams, to open the mouth for the slaughter, to lift up the voice with shouting, to set battering rams against the gates, to cast up a mound, to build a fort.
@@ -5609,7 +5609,7 @@ At this right hand was the divination for Yerushalayim, to set battering rams, t
 [https://torahapp.org/share/book/Ezekiel/r/21:28](https://torahapp.org/share/book/Ezekiel/r/21:28)
 
 
-וְהָיָ֨ה לָהֶ֤ם (כקסום) [כִּקְסׇם־]שָׁוְא֙ בְּעֵ֣ינֵיהֶ֔ם שְׁבֻעֵ֥י שְׁבֻע֖וֹת לָהֶ֑ם וְהוּא־מַזְכִּ֥יר עָוֺ֖ן לְהִתָּפֵֽשׂ׃{ס}
+וְהָיָ֨ה לָהֶ֤ם (כקסום) [כִּקְסׇם־]שָׁוְא֙ בְּעֵ֣ינֵיהֶ֔ם שְׁבֻעֵ֥י שְׁבֻע֖וֹת לָהֶ֑ם וְהוּא־מַזְכִּ֥יר עָוֺ֖ן לְהִתָּפֵֽשׂ׃ {ס}
 
 
 And it shall be to them as a false divination in their sight, (they have sword oaths to this effect: ) but it brings their iniquity to remembrance, that they may be taken.
@@ -5620,7 +5620,7 @@ And it shall be to them as a false divination in their sight, (they have sword o
 [https://torahapp.org/share/book/Ezekiel/r/21:29](https://torahapp.org/share/book/Ezekiel/r/21:29)
 
 
-לָכֵ֗ן כֹּה־אָמַר֮ אֲדֹנָ֣י יֱהֹוִה֒ יַ֗עַן הַזְכַּרְכֶם֙ עֲוֺ֣נְכֶ֔ם בְּהִגָּל֣וֹת פִּשְׁעֵיכֶ֗ם לְהֵֽרָאוֹת֙ חַטֹּ֣אותֵיכֶ֔ם בְּכֹ֖ל עֲלִילֽוֹתֵיכֶ֑ם יַ֚עַן הִזָּ֣כֶרְכֶ֔ם בַּכַּ֖ף תִּתָּפֵֽשׂוּ׃{פ}
+לָכֵ֗ן כֹּה־אָמַר֮ אֲדֹנָ֣י יֱהֹוִה֒ יַ֗עַן הַזְכַּרְכֶם֙ עֲוֺ֣נְכֶ֔ם בְּהִגָּל֣וֹת פִּשְׁעֵיכֶ֗ם לְהֵֽרָאוֹת֙ חַטֹּ֣אותֵיכֶ֔ם בְּכֹ֖ל עֲלִילֽוֹתֵיכֶ֑ם יַ֚עַן הִזָּ֣כֶרְכֶ֔ם בַּכַּ֖ף תִּתָּפֵֽשׂוּ׃ {פ}
 
 
 Therefore thus says the Lord God; Because you have made your iniquity to be remembered, in that your transgressions are laid bare, so that in all your doings your sins do appear; because, you are come to remembrance, you shall be seized with the hand.
@@ -5631,7 +5631,7 @@ Therefore thus says the Lord God; Because you have made your iniquity to be reme
 [https://torahapp.org/share/book/Ezekiel/r/21:30](https://torahapp.org/share/book/Ezekiel/r/21:30)
 
 
-וְאַתָּה֙ חָלָ֣ל רָשָׁ֔ע נְשִׂ֖יא יִשְׂרָאֵ֑ל אֲשֶׁר־בָּ֣א יוֹמ֔וֹ בְּעֵ֖ת עֲוֺ֥ן קֵֽץ׃{ס}
+וְאַתָּה֙ חָלָ֣ל רָשָׁ֔ע נְשִׂ֖יא יִשְׂרָאֵ֑ל אֲשֶׁר־בָּ֣א יוֹמ֔וֹ בְּעֵ֖ת עֲוֺ֥ן קֵֽץ׃ {ס}
 
 
 And thou, profane wicked prince of Yisra᾽el whose day is come, in the time of his final punishment,
@@ -5653,7 +5653,7 @@ thus says the Lord God; Remove the turban, and take off the crown: this shall no
 [https://torahapp.org/share/book/Ezekiel/r/21:32](https://torahapp.org/share/book/Ezekiel/r/21:32)
 
 
-עַוָּ֥ה עַוָּ֖ה עַוָּ֣ה אֲשִׂימֶ֑נָּה גַּם־זֹאת֙ לֹ֣א הָיָ֔ה עַד־בֹּ֛א אֲשֶׁר־ל֥וֹ הַמִּשְׁפָּ֖ט וּנְתַתִּֽיו׃{פ}
+עַוָּ֥ה עַוָּ֖ה עַוָּ֣ה אֲשִׂימֶ֑נָּה גַּם־זֹאת֙ לֹ֣א הָיָ֔ה עַד־בֹּ֛א אֲשֶׁר־ל֥וֹ הַמִּשְׁפָּ֖ט וּנְתַתִּֽיו׃ {פ}
 
 
 A ruin, a ruin, a ruin will I make of it. For all that it shall not be, until he come, whose right it is, and whom I have appointed.
@@ -5708,7 +5708,7 @@ And I will pour out my indignation upon thee, I will blow against thee with the 
 [https://torahapp.org/share/book/Ezekiel/r/21:37](https://torahapp.org/share/book/Ezekiel/r/21:37)
 
 
-לָאֵ֤שׁ תִּֽהְיֶה֙ לְאׇכְלָ֔ה דָּמֵ֥ךְ יִהְיֶ֖ה בְּת֣וֹךְ הָאָ֑רֶץ לֹ֣א תִזָּכֵ֔רִי כִּ֛י אֲנִ֥י יְהֹוָ֖ה דִּבַּֽרְתִּי׃{פ}
+לָאֵ֤שׁ תִּֽהְיֶה֙ לְאׇכְלָ֔ה דָּמֵ֥ךְ יִהְיֶ֖ה בְּת֣וֹךְ הָאָ֑רֶץ לֹ֣א תִזָּכֵ֔רִי כִּ֛י אֲנִ֥י יְהֹוָ֖ה דִּבַּֽרְתִּי׃ {פ}
 
 
 Thou shalt be for fuel to the fire; thy blood shall be in the midst of the land; thou shalt be no more remembered: for I the Lord have spoken it.
@@ -5832,7 +5832,7 @@ In thee they have uncovered their father’s nakedness: in thee they have abused
 [https://torahapp.org/share/book/Ezekiel/r/22:11](https://torahapp.org/share/book/Ezekiel/r/22:11)
 
 
-וְאִ֣ישׁ**׀** אֶת־אֵ֣שֶׁת רֵעֵ֗הוּ עָשָׂה֙ תּוֹעֵבָ֔ה וְאִ֥ישׁ אֶת־כַּלָּת֖וֹ טִמֵּ֣א בְזִמָּ֑ה וְאִ֛ישׁ אֶת־אֲחֹת֥וֹ בַת־אָבִ֖יו עִנָּה־בָֽךְ׃
+וְאִ֣ישׁ **׀** אֶת־אֵ֣שֶׁת רֵעֵ֗הוּ עָשָׂה֙ תּוֹעֵבָ֔ה וְאִ֥ישׁ אֶת־כַּלָּת֖וֹ טִמֵּ֣א בְזִמָּ֑ה וְאִ֛ישׁ אֶת־אֲחֹת֥וֹ בַת־אָבִ֖יו עִנָּה־בָֽךְ׃
 
 
 One has committed a disgusting act with his neighbour’s wife; and another has lewdly defiled his daughter in law; and another in thee has abused his sister, his father’s daughter.
@@ -5887,7 +5887,7 @@ And I will scatter thee among the nations, and disperse thee in the countries, a
 [https://torahapp.org/share/book/Ezekiel/r/22:16](https://torahapp.org/share/book/Ezekiel/r/22:16)
 
 
-וְנִחַ֥לְתְּ בָּ֖ךְ לְעֵינֵ֣י גוֹיִ֑ם וְיָדַ֖עַתְּ כִּי־אֲנִ֥י יְהֹוָֽה׃{פ}
+וְנִחַ֥לְתְּ בָּ֖ךְ לְעֵינֵ֣י גוֹיִ֑ם וְיָדַ֖עַתְּ כִּי־אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 And thou shalt be profaned by thyself in the sight of the nations, and thou shalt know that I am the Lord.
@@ -5909,7 +5909,7 @@ And the word of the Lord came to me, saying,
 [https://torahapp.org/share/book/Ezekiel/r/22:18](https://torahapp.org/share/book/Ezekiel/r/22:18)
 
 
-בֶּן־אָדָ֕ם הָיוּ־לִ֥י בֵֽית־יִשְׂרָאֵ֖ל (לסוג) [לְסִ֑יג] כֻּלָּ֡ם נְ֠חֹ֠שֶׁת וּבְדִ֨יל וּבַרְזֶ֤ל וְעוֹפֶ֙רֶת֙ בְּת֣וֹךְ כּ֔וּר סִגִ֥ים כֶּ֖סֶף הָיֽוּ׃{ס}
+בֶּן־אָדָ֕ם הָיוּ־לִ֥י בֵֽית־יִשְׂרָאֵ֖ל (לסוג) [לְסִ֑יג] כֻּלָּ֡ם נְ֠חֹ֠שֶׁת וּבְדִ֨יל וּבַרְזֶ֤ל וְעוֹפֶ֙רֶת֙ בְּת֣וֹךְ כּ֔וּר סִגִ֥ים כֶּ֖סֶף הָיֽוּ׃ {ס}
 
 
 Son of man, the house of Yisra᾽el is to me become dross: all of them, brass, and tin, and iron, and lead, in the midst of the furnace; they are even the dross of silver.
@@ -5953,7 +5953,7 @@ And I will gather you, and blow upon you in the fire of my wrath, and you shall 
 [https://torahapp.org/share/book/Ezekiel/r/22:22](https://torahapp.org/share/book/Ezekiel/r/22:22)
 
 
-כְּהִתּ֥וּךְ כֶּ֙סֶף֙ בְּת֣וֹךְ כּ֔וּר כֵּ֖ן תֻּתְּכ֣וּ בְתוֹכָ֑הּ וִֽידַעְתֶּם֙ כִּֽי־אֲנִ֣י יְהֹוָ֔ה שָׁפַ֥כְתִּי חֲמָתִ֖י עֲלֵיכֶֽם׃{פ}
+כְּהִתּ֥וּךְ כֶּ֙סֶף֙ בְּת֣וֹךְ כּ֔וּר כֵּ֖ן תֻּתְּכ֣וּ בְתוֹכָ֑הּ וִֽידַעְתֶּם֙ כִּֽי־אֲנִ֣י יְהֹוָ֔ה שָׁפַ֥כְתִּי חֲמָתִ֖י עֲלֵיכֶֽם׃ {פ}
 
 
 As silver is melted in the midst of the furnace, so shall you be melted in the midst of it; and you shall know that I the Lord have poured out my fury upon you.
@@ -6052,7 +6052,7 @@ And I sought for a man among them, that should make up the hedge, and stand in t
 [https://torahapp.org/share/book/Ezekiel/r/22:31](https://torahapp.org/share/book/Ezekiel/r/22:31)
 
 
-וָאֶשְׁפֹּ֤ךְ עֲלֵיהֶם֙ זַעְמִ֔י בְּאֵ֥שׁ עֶבְרָתִ֖י כִּלִּיתִ֑ים דַּרְכָּם֙ בְּרֹאשָׁ֣ם נָתַ֔תִּי נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+וָאֶשְׁפֹּ֤ךְ עֲלֵיהֶם֙ זַעְמִ֔י בְּאֵ֥שׁ עֶבְרָתִ֖י כִּלִּיתִ֑ים דַּרְכָּם֙ בְּרֹאשָׁ֣ם נָתַ֔תִּי נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 Therefore I have poured out my indignation upon them; I have consumed them with the fire of my wrath: their own way have I recompensed upon their heads, says the Lord God.
@@ -6165,7 +6165,7 @@ Therefore I have delivered her into the hand of her lovers, into the hand of the
 [https://torahapp.org/share/book/Ezekiel/r/23:10](https://torahapp.org/share/book/Ezekiel/r/23:10)
 
 
-הֵ֘מָּה֮ גִּלּ֣וּ עֶרְוָתָהּ֒ בָּנֶ֤יהָ וּבְנוֹתֶ֙יהָ֙ לָקָ֔חוּ וְאוֹתָ֖הּ בַּחֶ֣רֶב הָרָ֑גוּ וַתְּהִי־שֵׁם֙ לַנָּשִׁ֔ים וּשְׁפוּטִ֖ים עָ֥שׂוּ בָֽהּ׃{ס}
+הֵ֘מָּה֮ גִּלּ֣וּ עֶרְוָתָהּ֒ בָּנֶ֤יהָ וּבְנוֹתֶ֙יהָ֙ לָקָ֔חוּ וְאוֹתָ֖הּ בַּחֶ֣רֶב הָרָ֑גוּ וַתְּהִי־שֵׁם֙ לַנָּשִׁ֔ים וּשְׁפוּטִ֖ים עָ֥שׂוּ בָֽהּ׃ {ס}
 
 
 These uncovered her nakedness: they took her sons and her daughters, and slew her with the sword: and she became notorious among women; for they had executed judgment upon her.
@@ -6286,7 +6286,7 @@ For she doted upon her paramours there, whose members were like those of asses, 
 [https://torahapp.org/share/book/Ezekiel/r/23:21](https://torahapp.org/share/book/Ezekiel/r/23:21)
 
 
-וַֽתִּפְקְדִ֔י אֵ֖ת זִמַּ֣ת נְעוּרָ֑יִךְ בַּעְשׂ֤וֹת מִמִּצְרַ֙יִם֙ דַּדַּ֔יִךְ לְמַ֖עַן שְׁדֵ֥י נְעוּרָֽיִךְ׃{ס}
+וַֽתִּפְקְדִ֔י אֵ֖ת זִמַּ֣ת נְעוּרָ֑יִךְ בַּעְשׂ֤וֹת מִמִּצְרַ֙יִם֙ דַּדַּ֔יִךְ לְמַ֖עַן שְׁדֵ֥י נְעוּרָֽיִךְ׃ {ס}
 
 
 Thus thou didst call to remembrance the lewdness of thy youth, when those of Miżrayim handled thy teats, for the breasts of thy youth.
@@ -6352,7 +6352,7 @@ They shall also strip thee of thy clothes, and take away thy fair jewels.
 [https://torahapp.org/share/book/Ezekiel/r/23:27](https://torahapp.org/share/book/Ezekiel/r/23:27)
 
 
-וְהִשְׁבַּתִּ֤י זִמָּתֵךְ֙ מִמֵּ֔ךְ וְאֶת־זְנוּתֵ֖ךְ מֵאֶ֣רֶץ מִצְרָ֑יִם וְלֹֽא־תִשְׂאִ֤י עֵינַ֙יִךְ֙ אֲלֵיהֶ֔ם וּמִצְרַ֖יִם לֹ֥א תִזְכְּרִי־עֽוֹד׃{פ}
+וְהִשְׁבַּתִּ֤י זִמָּתֵךְ֙ מִמֵּ֔ךְ וְאֶת־זְנוּתֵ֖ךְ מֵאֶ֣רֶץ מִצְרָ֑יִם וְלֹֽא־תִשְׂאִ֤י עֵינַ֙יִךְ֙ אֲלֵיהֶ֔ם וּמִצְרַ֖יִם לֹ֥א תִזְכְּרִי־עֽוֹד׃ {פ}
 
 
 Thus will I make thy lewdness to cease from thee, and thy harlotry brought from the land of Miżrayim: so that thou shalt not lift up thy eyes to them, nor remember Miżrayim any more.
@@ -6396,7 +6396,7 @@ I will do these things to thee, because thou hast gone astray after the nations,
 [https://torahapp.org/share/book/Ezekiel/r/23:31](https://torahapp.org/share/book/Ezekiel/r/23:31)
 
 
-בְּדֶ֥רֶךְ אֲחוֹתֵ֖ךְ הָלָ֑כְתְּ וְנָתַתִּ֥י כוֹסָ֖הּ בְּיָדֵֽךְ׃{ס}
+בְּדֶ֥רֶךְ אֲחוֹתֵ֖ךְ הָלָ֑כְתְּ וְנָתַתִּ֥י כוֹסָ֖הּ בְּיָדֵֽךְ׃ {ס}
 
 
 Thou hast walked in the way of thy sister; therefore will I give her cup into thy hand.
@@ -6429,7 +6429,7 @@ Thou shalt be filled with drunkenness and sorrow, with the cup of astonishment a
 [https://torahapp.org/share/book/Ezekiel/r/23:34](https://torahapp.org/share/book/Ezekiel/r/23:34)
 
 
-וְשָׁתִ֨ית אוֹתָ֜הּ וּמָצִ֗ית וְאֶת־חֲרָשֶׂ֛יהָ תְּגָרֵ֖מִי וְשָׁדַ֣יִךְ תְּנַתֵּ֑קִי כִּ֚י אֲנִ֣י דִבַּ֔רְתִּי נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{ס}
+וְשָׁתִ֨ית אוֹתָ֜הּ וּמָצִ֗ית וְאֶת־חֲרָשֶׂ֛יהָ תְּגָרֵ֖מִי וְשָׁדַ֣יִךְ תְּנַתֵּ֑קִי כִּ֚י אֲנִ֣י דִבַּ֔רְתִּי נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {ס}
 
 
 Thou shalt drink it and drain it out, and thou shalt break its fragments in pieces, and tear thy own breasts, for I have spoken it, says the Lord God.
@@ -6440,7 +6440,7 @@ Thou shalt drink it and drain it out, and thou shalt break its fragments in piec
 [https://torahapp.org/share/book/Ezekiel/r/23:35](https://torahapp.org/share/book/Ezekiel/r/23:35)
 
 
-לָכֵ֗ן כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יֱהֹוִ֔ה יַ֚עַן שָׁכַ֣חַתְּ אוֹתִ֔י וַתַּשְׁלִ֥יכִי אוֹתִ֖י אַחֲרֵ֣י גַוֵּ֑ךְ וְגַם־אַ֛תְּ שְׂאִ֥י זִמָּתֵ֖ךְ וְאֶת־תַּזְנוּתָֽיִךְ׃{ס}
+לָכֵ֗ן כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יֱהֹוִ֔ה יַ֚עַן שָׁכַ֣חַתְּ אוֹתִ֔י וַתַּשְׁלִ֥יכִי אוֹתִ֖י אַחֲרֵ֣י גַוֵּ֑ךְ וְגַם־אַ֛תְּ שְׂאִ֥י זִמָּתֵ֖ךְ וְאֶת־תַּזְנוּתָֽיִךְ׃ {ס}
 
 
 Therefore thus says the Lord God; Because thou hast forgotten me, and cast me behind thy back, therefore bear thou also thy lewdness and thy harlotries.
@@ -6550,7 +6550,7 @@ Yet they went in to her, as they go in to a woman that plays the harlot: so went
 [https://torahapp.org/share/book/Ezekiel/r/23:45](https://torahapp.org/share/book/Ezekiel/r/23:45)
 
 
-וַאֲנָשִׁ֣ים צַדִּיקִ֗ם הֵ֚מָּה יִשְׁפְּט֣וּ אֽוֹתְהֶ֔ם מִשְׁפַּט֙ נֹֽאֲפ֔וֹת וּמִשְׁפַּ֖ט שֹׁפְכ֣וֹת דָּ֑ם כִּ֤י נֹֽאֲפֹת֙ הֵ֔נָּה וְדָ֖ם בִּידֵיהֶֽן׃{ס}
+וַאֲנָשִׁ֣ים צַדִּיקִ֗ם הֵ֚מָּה יִשְׁפְּט֣וּ אֽוֹתְהֶ֔ם מִשְׁפַּט֙ נֹֽאֲפ֔וֹת וּמִשְׁפַּ֖ט שֹׁפְכ֣וֹת דָּ֑ם כִּ֤י נֹֽאֲפֹת֙ הֵ֔נָּה וְדָ֖ם בִּידֵיהֶֽן׃ {ס}
 
 
 And righteous men, they shall judge them after the judgment due to adulteresses, and after the judgment due to women that shed blood; because they are adulteresses, and blood is on their hands.
@@ -6594,7 +6594,7 @@ Thus will I cause lewdness to cease out of the land, that all women may be taugh
 [https://torahapp.org/share/book/Ezekiel/r/23:49](https://torahapp.org/share/book/Ezekiel/r/23:49)
 
 
-וְנָתְנ֤וּ זִמַּתְכֶ֙נָה֙ עֲלֵיכֶ֔ן וַחֲטָאֵ֥י גִלּוּלֵיכֶ֖ן תִּשֶּׂ֑אינָה וִידַעְתֶּ֕ם כִּ֥י אֲנִ֖י אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+וְנָתְנ֤וּ זִמַּתְכֶ֙נָה֙ עֲלֵיכֶ֔ן וַחֲטָאֵ֥י גִלּוּלֵיכֶ֖ן תִּשֶּׂ֑אינָה וִידַעְתֶּ֕ם כִּ֥י אֲנִ֖י אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 And your lewdness will be requited upon you, and you shall bear the sins of your idols: and you shall know that I am the Lord God.
@@ -6652,7 +6652,7 @@ gather the pieces of meat into it, every good piece, the thigh, and the shoulder
 [https://torahapp.org/share/book/Ezekiel/r/24:5](https://torahapp.org/share/book/Ezekiel/r/24:5)
 
 
-מִבְחַ֤ר הַצֹּאן֙ לָק֔וֹחַ וְגַ֛ם דּ֥וּר הָעֲצָמִ֖ים תַּחְתֶּ֑יהָ רַתַּ֣ח רְתָחֶ֔יהָ גַּם־בָּשְׁל֥וּ עֲצָמֶ֖יהָ בְּתוֹכָֽהּ׃{ס}
+מִבְחַ֤ר הַצֹּאן֙ לָק֔וֹחַ וְגַ֛ם דּ֥וּר הָעֲצָמִ֖ים תַּחְתֶּ֑יהָ רַתַּ֣ח רְתָחֶ֔יהָ גַּם־בָּשְׁל֥וּ עֲצָמֶ֖יהָ בְּתוֹכָֽהּ׃ {ס}
 
 
 Take the choice of the flock, and also pile the bones under it; make it boil well, and let the bones of it be cooked in it.
@@ -6663,7 +6663,7 @@ Take the choice of the flock, and also pile the bones under it; make it boil wel
 [https://torahapp.org/share/book/Ezekiel/r/24:6](https://torahapp.org/share/book/Ezekiel/r/24:6)
 
 
-לָכֵ֞ן כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה אוֹי֮ עִ֣יר הַדָּמִים֒ סִ֚יר אֲשֶׁ֣ר חֶלְאָתָ֣הֿ בָ֔הּ וְחֶ֨לְאָתָ֔הּ לֹ֥א יָצְאָ֖ה מִמֶּ֑נָּה לִנְתָחֶ֤יהָ לִנְתָחֶ֙יהָ֙ הֽוֹצִיאָ֔הּ לֹא־נָפַ֥ל עָלֶ֖יהָ גּוֹרָֽל׃
+לָכֵ֞ן כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה אוֹי֮ עִ֣יר הַדָּמִים֒ סִ֚יר אֲשֶׁ֣ר חֶלְאָתָ֣הֿ בָ֔הּ וְחֶ֨לְאָתָ֔הּ לֹ֥א יָצְאָ֖ה מִמֶּ֑נָּה לִנְתָחֶ֤יהָ לִנְתָחֶ֙יהָ֙ הֽוֹצִיאָ֔הּ לֹא־נָפַ֥ל עָלֶ֖יהָ גּוֹרָֽל׃
 
 
 Therefore thus says the Lord God; Woe to the bloody city, to the pot in which there is filth, for its filth is not gone out of it! bring it out piece by piece; no lot has fallen upon it.
@@ -6685,7 +6685,7 @@ For her blood is in the midst of her; she set it upon the bare rock; she poured 
 [https://torahapp.org/share/book/Ezekiel/r/24:8](https://torahapp.org/share/book/Ezekiel/r/24:8)
 
 
-לְהַעֲל֤וֹת חֵמָה֙ לִנְקֹ֣ם נָקָ֔ם נָתַ֥תִּי אֶת־דָּמָ֖הּ עַל־צְחִ֣יחַ סָ֑לַע לְבִלְתִּ֖י הִכָּסֽוֹת׃{פ}
+לְהַעֲל֤וֹת חֵמָה֙ לִנְקֹ֣ם נָקָ֔ם נָתַ֥תִּי אֶת־דָּמָ֖הּ עַל־צְחִ֣יחַ סָ֑לַע לְבִלְתִּ֖י הִכָּסֽוֹת׃ {פ}
 
 
 that it might cause fury to come, that vengeance might be taken, for I have set her blood upon the bare rock, that it should not be covered.
@@ -6751,7 +6751,7 @@ Because of thy lewd uncleanliness, because I have purged thee, and thou wast not
 [https://torahapp.org/share/book/Ezekiel/r/24:14](https://torahapp.org/share/book/Ezekiel/r/24:14)
 
 
-אֲנִ֨י יְהֹוָ֤ה דִּבַּ֙רְתִּי֙ בָּאָ֣ה וְעָשִׂ֔יתִי לֹא־אֶפְרַ֥ע וְלֹא־אָח֖וּס וְלֹ֣א אֶנָּחֵ֑ם כִּדְרָכַ֤יִךְ וְכַעֲלִילוֹתַ֙יִךְ֙ שְׁפָט֔וּךְ נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+אֲנִ֨י יְהֹוָ֤ה דִּבַּ֙רְתִּי֙ בָּאָ֣ה וְעָשִׂ֔יתִי לֹא־אֶפְרַ֥ע וְלֹא־אָח֖וּס וְלֹ֣א אֶנָּחֵ֑ם כִּדְרָכַ֤יִךְ וְכַעֲלִילוֹתַ֙יִךְ֙ שְׁפָט֔וּךְ נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 I the Lord have spoken it: it shall come to pass, and I will do it; I will not go back, neither will I spare, neither will I repent; according to thy ways, and according to thy doings, shall they judge thee, says the Lord God.
@@ -6784,7 +6784,7 @@ Son of man, behold, I am about to take away from thee the delight of thy eyes at
 [https://torahapp.org/share/book/Ezekiel/r/24:17](https://torahapp.org/share/book/Ezekiel/r/24:17)
 
 
-הֵאָנֵ֣ק**׀** דֹּ֗ם מֵתִים֙ אֵ֣בֶל לֹא־תַֽעֲשֶׂ֔ה פְּאֵֽרְךָ֙ חֲב֣וֹשׁ עָלֶ֔יךָ וּנְעָלֶ֖יךָ תָּשִׂ֣ים בְּרַגְלֶ֑יךָ וְלֹ֤א תַעְטֶה֙ עַל־שָׂפָ֔ם וְלֶ֥חֶם אֲנָשִׁ֖ים לֹ֥א תֹאכֵֽל׃
+הֵאָנֵ֣ק **׀** דֹּ֗ם מֵתִים֙ אֵ֣בֶל לֹא־תַֽעֲשֶׂ֔ה פְּאֵֽרְךָ֙ חֲב֣וֹשׁ עָלֶ֔יךָ וּנְעָלֶ֖יךָ תָּשִׂ֣ים בְּרַגְלֶ֑יךָ וְלֹ֤א תַעְטֶה֙ עַל־שָׂפָ֔ם וְלֶ֥חֶם אֲנָשִׁ֖ים לֹ֥א תֹאכֵֽל׃
 
 
 Sigh in silence; make no mourning for the dead, bind on thy turban, and put on thy shoes upon thy feet, and cover not thy lips, nor eat the bread of men.
@@ -6828,7 +6828,7 @@ Then I answered them, The word of the Lord has come to me, saying,
 [https://torahapp.org/share/book/Ezekiel/r/24:21](https://torahapp.org/share/book/Ezekiel/r/24:21)
 
 
-אֱמֹ֣ר**׀** לְבֵ֣ית יִשְׂרָאֵ֗ל כֹּה־אָמַר֮ אֲדֹנָ֣י יֱהֹוִה֒ הִנְנִ֨י מְחַלֵּ֤ל אֶת־מִקְדָּשִׁי֙ גְּא֣וֹן עֻזְּכֶ֔ם מַחְמַ֥ד עֵינֵיכֶ֖ם וּמַחְמַ֣ל נַפְשְׁכֶ֑ם וּבְנֵיכֶ֧ם וּבְנוֹתֵיכֶ֛ם אֲשֶׁ֥ר עֲזַבְתֶּ֖ם בַּחֶ֥רֶב יִפֹּֽלוּ׃
+אֱמֹ֣ר **׀** לְבֵ֣ית יִשְׂרָאֵ֗ל כֹּה־אָמַר֮ אֲדֹנָ֣י יֱהֹוִה֒ הִנְנִ֨י מְחַלֵּ֤ל אֶת־מִקְדָּשִׁי֙ גְּא֣וֹן עֻזְּכֶ֔ם מַחְמַ֥ד עֵינֵיכֶ֖ם וּמַחְמַ֣ל נַפְשְׁכֶ֑ם וּבְנֵיכֶ֧ם וּבְנוֹתֵיכֶ֛ם אֲשֶׁ֥ר עֲזַבְתֶּ֖ם בַּחֶ֥רֶב יִפֹּֽלוּ׃
 
 
 Speak to the house of Yisra᾽el, Thus says the Lord God; Behold, I will profane my sanctuary, the pride of your strength, the delight of your eyes, and the longing of your soul; and your sons and your daughters whom you have left behind shall fall by the sword.
@@ -6861,7 +6861,7 @@ And your turbans shall remain upon your heads, and your shoes upon your feet: yo
 [https://torahapp.org/share/book/Ezekiel/r/24:24](https://torahapp.org/share/book/Ezekiel/r/24:24)
 
 
-וְהָיָ֨ה יְחֶזְקֵ֤אל לָכֶם֙ לְמוֹפֵ֔ת כְּכֹ֥ל אֲשֶׁר־עָשָׂ֖ה תַּעֲשׂ֑וּ בְּבוֹאָ֕הּ וִידַעְתֶּ֕ם כִּ֥י אֲנִ֖י אֲדֹנָ֥י יֱהֹוִֽה׃{ס}
+וְהָיָ֨ה יְחֶזְקֵ֤אל לָכֶם֙ לְמוֹפֵ֔ת כְּכֹ֥ל אֲשֶׁר־עָשָׂ֖ה תַּעֲשׂ֑וּ בְּבוֹאָ֕הּ וִידַעְתֶּ֕ם כִּ֥י אֲנִ֖י אֲדֹנָ֥י יֱהֹוִֽה׃ {ס}
 
 
 Thus shall Yeĥezqel be a sign for you: according to all that he has done shall you do: and when this comes about, you shall know that I am the Lord God.
@@ -6894,7 +6894,7 @@ that on that day he that escapes shall come to thee, to cause thee to hear it wi
 [https://torahapp.org/share/book/Ezekiel/r/24:27](https://torahapp.org/share/book/Ezekiel/r/24:27)
 
 
-בַּיּ֣וֹם הַה֗וּא יִפָּ֤תַח פִּ֙יךָ֙ אֶת־הַפָּלִ֔יט וּתְדַבֵּ֕ר וְלֹ֥א תֵאָלֵ֖ם ע֑וֹד וְהָיִ֤יתָ לָהֶם֙ לְמוֹפֵ֔ת וְיָדְע֖וּ כִּי־אֲנִ֥י יְהֹוָֽה׃{פ}
+בַּיּ֣וֹם הַה֗וּא יִפָּ֤תַח פִּ֙יךָ֙ אֶת־הַפָּלִ֔יט וּתְדַבֵּ֕ר וְלֹ֥א תֵאָלֵ֖ם ע֑וֹד וְהָיִ֤יתָ לָהֶם֙ לְמוֹפֵ֔ת וְיָדְע֖וּ כִּי־אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 On that day shall thy mouth be opened to the fugitive, and thou shalt speak, and be no more dumb: and thou shalt be a sign to them; and they shall know that I am the Lord.
@@ -6952,7 +6952,7 @@ behold, therefore I will deliver thee to the men of the east for a possession, a
 [https://torahapp.org/share/book/Ezekiel/r/25:5](https://torahapp.org/share/book/Ezekiel/r/25:5)
 
 
-וְנָתַתִּ֤י אֶת־רַבָּה֙ לִנְוֵ֣ה גְמַלִּ֔ים וְאֶת־בְּנֵ֥י עַמּ֖וֹן לְמִרְבַּץ־צֹ֑אן וִידַעְתֶּ֖ם כִּי־אֲנִ֥י יְהֹוָֽה׃{פ}
+וְנָתַתִּ֤י אֶת־רַבָּה֙ לִנְוֵ֣ה גְמַלִּ֔ים וְאֶת־בְּנֵ֥י עַמּ֖וֹן לְמִרְבַּץ־צֹ֑אן וִידַעְתֶּ֖ם כִּי־אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 And I will make Rabba a pasture for camels, and the children of ῾Ammon a couching place for flocks: and you shall know that I am the Lord.
@@ -6974,7 +6974,7 @@ For thus says the Lord God; Because thou hast clapped thy hands, and stamped wit
 [https://torahapp.org/share/book/Ezekiel/r/25:7](https://torahapp.org/share/book/Ezekiel/r/25:7)
 
 
-לָכֵ֡ן הִנְנִי֩ נָטִ֨יתִי אֶת־יָדִ֜י עָלֶ֗יךָ וּנְתַתִּ֤יךָֽ (לבג) [לְבַז֙] לַגּוֹיִ֔ם וְהִכְרַתִּ֙יךָ֙ מִן־הָ֣עַמִּ֔ים וְהַאֲבַדְתִּ֖יךָ מִן־הָאֲרָצ֑וֹת אַשְׁמִ֣ידְךָ֔ וְיָדַעְתָּ֖ כִּֽי־אֲנִ֥י יְהֹוָֽה׃{פ}
+לָכֵ֡ן הִנְנִי֩ נָטִ֨יתִי אֶת־יָדִ֜י עָלֶ֗יךָ וּנְתַתִּ֤יךָֽ (לבג) [לְבַז֙] לַגּוֹיִ֔ם וְהִכְרַתִּ֙יךָ֙ מִן־הָ֣עַמִּ֔ים וְהַאֲבַדְתִּ֖יךָ מִן־הָאֲרָצ֑וֹת אַשְׁמִ֣ידְךָ֔ וְיָדַעְתָּ֖ כִּֽי־אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 behold, therefore I have stretched out my hand upon thee, and I will deliver thee for a spoil to the nations; and I will cut thee off from the peoples, and I will cause thee to perish out of the countries: I will destroy thee; and thou shalt know that I am the Lord.
@@ -7018,7 +7018,7 @@ to the children of the east I will give it (along with the children of ῾Ammon)
 [https://torahapp.org/share/book/Ezekiel/r/25:11](https://torahapp.org/share/book/Ezekiel/r/25:11)
 
 
-וּבְמוֹאָ֖ב אֶעֱשֶׂ֣ה שְׁפָטִ֑ים וְיָדְע֖וּ כִּי־אֲנִ֥י יְהֹוָֽה׃{פ}
+וּבְמוֹאָ֖ב אֶעֱשֶׂ֣ה שְׁפָטִ֑ים וְיָדְע֖וּ כִּי־אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 And I will execute judgments upon Mo᾽av; and they shall know that I am the Lord.
@@ -7084,7 +7084,7 @@ therefore thus says the Lord God; Behold, I stretch out my hand upon the Pelisht
 [https://torahapp.org/share/book/Ezekiel/r/25:17](https://torahapp.org/share/book/Ezekiel/r/25:17)
 
 
-וְעָשִׂ֤יתִי בָם֙ נְקָמ֣וֹת גְּדֹל֔וֹת בְּתוֹכְח֖וֹת חֵמָ֑ה וְיָֽדְעוּ֙ כִּֽי־אֲנִ֣י יְהֹוָ֔ה בְּתִתִּ֥י אֶת־נִקְמָתִ֖י בָּֽם׃{פ}
+וְעָשִׂ֤יתִי בָם֙ נְקָמ֣וֹת גְּדֹל֔וֹת בְּתוֹכְח֖וֹת חֵמָ֑ה וְיָֽדְעוּ֙ כִּֽי־אֲנִ֣י יְהֹוָ֔ה בְּתִתִּ֥י אֶת־נִקְמָתִ֖י בָּֽם׃ {פ}
 
 
 and I will execute great vengeance upon them with furious rebukes; and they shall know that I am the Lord, when I shall lay my vengeance upon them.
@@ -7153,7 +7153,7 @@ It shall be a place for the spreading of nets in the midst of the sea: for I hav
 [https://torahapp.org/share/book/Ezekiel/r/26:6](https://torahapp.org/share/book/Ezekiel/r/26:6)
 
 
-וּבְנוֹתֶ֙יהָ֙ אֲשֶׁ֣ר בַּשָּׂדֶ֔ה בַּחֶ֖רֶב תֵּהָרַ֑גְנָה וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהֹוָֽה׃{פ}
+וּבְנוֹתֶ֙יהָ֙ אֲשֶׁ֣ר בַּשָּׂדֶ֔ה בַּחֶ֖רֶב תֵּהָרַ֑גְנָה וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 And her daughters who are in the field shall be slain by the sword; and they shall know that I am the Lord.
@@ -7241,7 +7241,7 @@ And I will cause the noise of thy songs to cease; and the sound of thy lyres sha
 [https://torahapp.org/share/book/Ezekiel/r/26:14](https://torahapp.org/share/book/Ezekiel/r/26:14)
 
 
-וּנְתַתִּ֞יךְ לִצְחִ֣יחַ סֶ֗לַע מִשְׁטַ֤ח חֲרָמִים֙ תִּֽהְיֶ֔ה לֹ֥א תִבָּנֶ֖ה ע֑וֹד כִּ֣י אֲנִ֤י יְהֹוָה֙ דִּבַּ֔רְתִּי נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{ס}
+וּנְתַתִּ֞יךְ לִצְחִ֣יחַ סֶ֗לַע מִשְׁטַ֤ח חֲרָמִים֙ תִּֽהְיֶ֔ה לֹ֥א תִבָּנֶ֖ה ע֑וֹד כִּ֣י אֲנִ֤י יְהֹוָה֙ דִּבַּ֔רְתִּי נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {ס}
 
 
 And I will make thee like a bare rock: thou shalt be a place to spread nets upon; thou shalt be built no more: for I the Lord have spoken it, says the Lord God.
@@ -7252,7 +7252,7 @@ And I will make thee like a bare rock: thou shalt be a place to spread nets upon
 [https://torahapp.org/share/book/Ezekiel/r/26:15](https://torahapp.org/share/book/Ezekiel/r/26:15)
 
 
-כֹּ֥ה אָמַ֛ר אֲדֹנָ֥י יֱהֹוִ֖ה לְצ֑וֹר הֲלֹ֣א**׀** מִקּ֣וֹל מַפַּלְתֵּ֗ךְ בֶּאֱנֹ֨ק חָלָ֜ל בֵּהָ֤רֵֽג הֶ֙רֶג֙ בְּתוֹכֵ֔ךְ יִרְעֲשׁ֖וּ הָאִיִּֽים׃
+כֹּ֥ה אָמַ֛ר אֲדֹנָ֥י יֱהֹוִ֖ה לְצ֑וֹר הֲלֹ֣א **׀** מִקּ֣וֹל מַפַּלְתֵּ֗ךְ בֶּאֱנֹ֨ק חָלָ֜ל בֵּהָ֤רֵֽג הֶ֙רֶג֙ בְּתוֹכֵ֔ךְ יִרְעֲשׁ֖וּ הָאִיִּֽים׃
 
 
 Thus says the Lord God to Żor; Shall not the islands shake at the sound of thy fall, when the wounded cry, when the slaughter is made in the midst of thee?
@@ -7263,7 +7263,7 @@ Thus says the Lord God to Żor; Shall not the islands shake at the sound of thy 
 [https://torahapp.org/share/book/Ezekiel/r/26:16](https://torahapp.org/share/book/Ezekiel/r/26:16)
 
 
-וְֽיָרְד֞וּ מֵעַ֣ל כִּסְאוֹתָ֗ם כֹּ֚ל נְשִׂיאֵ֣י הַיָּ֔ם וְהֵסִ֙ירוּ֙ אֶת־מְעִ֣ילֵיהֶ֔ם וְאֶת־בִּגְדֵ֥י רִקְמָתָ֖ם יִפְשֹׁ֑טוּ חֲרָד֤וֹת׀יִלְבָּ֙שׁוּ֙ עַל־הָאָ֣רֶץ יֵשֵׁ֔בוּ וְחָֽרְדוּ֙ לִרְגָעִ֔ים וְשָׁמְמ֖וּ עָלָֽיִךְ׃
+וְֽיָרְד֞וּ מֵעַ֣ל כִּסְאוֹתָ֗ם כֹּ֚ל נְשִׂיאֵ֣י הַיָּ֔ם וְהֵסִ֙ירוּ֙ אֶת־מְעִ֣ילֵיהֶ֔ם וְאֶת־בִּגְדֵ֥י רִקְמָתָ֖ם יִפְשֹׁ֑טוּ חֲרָד֤וֹת ׀ יִלְבָּ֙שׁוּ֙ עַל־הָאָ֣רֶץ יֵשֵׁ֔בוּ וְחָֽרְדוּ֙ לִרְגָעִ֔ים וְשָׁמְמ֖וּ עָלָֽיִךְ׃
 
 
 Then all the princes of the sea shall come down from their thrones, and lay away their robes, and strip off their embroidered garments. They shall clothe themselves with trembling; they shall sit upon the ground, and shall tremble every moment, and be appalled at thee.
@@ -7285,7 +7285,7 @@ And they shall take up a lamentation for thee, and say to thee, How art thou des
 [https://torahapp.org/share/book/Ezekiel/r/26:18](https://torahapp.org/share/book/Ezekiel/r/26:18)
 
 
-עַתָּה֙ יֶחְרְד֣וּ הָאִיִּ֔ן י֖וֹם מַפַּלְתֵּ֑ךְ וְנִבְהֲל֛וּ הָאִיִּ֥ים אֲשֶׁר־בַּיָּ֖ם מִצֵּאתֵֽךְ׃{ס}
+עַתָּה֙ יֶחְרְד֣וּ הָאִיִּ֔ן י֖וֹם מַפַּלְתֵּ֑ךְ וְנִבְהֲל֛וּ הָאִיִּ֥ים אֲשֶׁר־בַּיָּ֖ם מִצֵּאתֵֽךְ׃ {ס}
 
 
 Now shall the islands tremble in the day of thy fall; yea, the islands that are in the sea shall be alarmed at thy departure.
@@ -7318,7 +7318,7 @@ when I shall bring thee down with them that descend into the pit, to the people 
 [https://torahapp.org/share/book/Ezekiel/r/26:21](https://torahapp.org/share/book/Ezekiel/r/26:21)
 
 
-בַּלָּה֥וֹת אֶתְּנֵ֖ךְ וְאֵינֵ֑ךְ וּֽתְבֻקְשִׁ֗י וְלֹא־תִמָּֽצְאִ֥י עוֹד֙ לְעוֹלָ֔ם נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+בַּלָּה֥וֹת אֶתְּנֵ֖ךְ וְאֵינֵ֑ךְ וּֽתְבֻקְשִׁ֗י וְלֹא־תִמָּֽצְאִ֥י עוֹד֙ לְעוֹלָ֔ם נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 I will make thee a terror, and thou shalt be no more; though thou be sought for, yet shalt thou never be found again, says the Lord God.
@@ -7354,7 +7354,7 @@ Now, thou son of man, take up a lamentation for Żor;
 [https://torahapp.org/share/book/Ezekiel/r/27:3](https://torahapp.org/share/book/Ezekiel/r/27:3)
 
 
-וְאָמַרְתָּ֣ לְצ֗וֹר (הישבתי) [הַיֹּשֶׁ֙בֶת֙] עַל־מְבוֹאֹ֣ת יָ֔ם רֹכֶ֙לֶת֙ הָֽעַמִּ֔ים אֶל־אִיִּ֖ים רַבִּ֑ים{ס}כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יֱהֹוִ֔ה צ֕וֹר אַ֣תְּ אָמַ֔רְתְּ אֲנִ֖י כְּלִ֥ילַת יֹֽפִי׃
+וְאָמַרְתָּ֣ לְצ֗וֹר (הישבתי) [הַיֹּשֶׁ֙בֶת֙] עַל־מְבוֹאֹ֣ת יָ֔ם רֹכֶ֙לֶת֙ הָֽעַמִּ֔ים אֶל־אִיִּ֖ים רַבִּ֑ים {ס} כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יֱהֹוִ֔ה צ֕וֹר אַ֣תְּ אָמַ֔רְתְּ אֲנִ֖י כְּלִ֥ילַת יֹֽפִי׃
 
 
 and say to Żor, O thou that dwellest at the entry of the sea, that art a merchant of the peoples to many islands, Thus says the Lord God; O Żor, thou hast said, I am of perfect beauty.
@@ -7717,7 +7717,7 @@ All the inhabitants of the islands are appalled at thee, and their kings are hor
 [https://torahapp.org/share/book/Ezekiel/r/27:36](https://torahapp.org/share/book/Ezekiel/r/27:36)
 
 
-סֹֽחֲרִים֙ בָּֽעַמִּ֔ים שָׁרְק֖וּ עָלָ֑יִךְ בַּלָּה֣וֹת הָיִ֔ית וְאֵינֵ֖ךְ עַד־עוֹלָֽם׃{פ}
+סֹֽחֲרִים֙ בָּֽעַמִּ֔ים שָׁרְק֖וּ עָלָ֑יִךְ בַּלָּה֣וֹת הָיִ֔ית וְאֵינֵ֖ךְ עַד־עוֹלָֽם׃ {פ}
 
 
 The merchants among the people hiss at thee; thou art become a terror, and never shalt be any more.
@@ -7742,7 +7742,7 @@ The word of the Lord came again to me, saying,
 [https://torahapp.org/share/book/Ezekiel/r/28:2](https://torahapp.org/share/book/Ezekiel/r/28:2)
 
 
-בֶּן־אָדָ֡ם אֱמֹר֩ לִנְגִ֨יד צֹ֜ר כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה יַ֣עַן גָּבַ֤הּ לִבְּךָ֙ וַתֹּ֙אמֶר֙ אֵ֣ל אָ֔נִי מוֹשַׁ֧ב אֱלֹהִ֛ים יָשַׁ֖בְתִּי בְּלֵ֣ב יַמִּ֑ים וְאַתָּ֤ה אָדָם֙ וְֽלֹא־אֵ֔ל וַתִּתֵּ֥ן לִבְּךָ֖ כְּלֵ֥ב אֱלֹהִֽים׃
+בֶּן־אָדָ֡ם אֱמֹר֩ לִנְגִ֨יד צֹ֜ר כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה יַ֣עַן גָּבַ֤הּ לִבְּךָ֙ וַתֹּ֙אמֶר֙ אֵ֣ל אָ֔נִי מוֹשַׁ֧ב אֱלֹהִ֛ים יָשַׁ֖בְתִּי בְּלֵ֣ב יַמִּ֑ים וְאַתָּ֤ה אָדָם֙ וְֽלֹא־אֵ֔ל וַתִּתֵּ֥ן לִבְּךָ֖ כְּלֵ֥ב אֱלֹהִֽים׃
 
 
 Son of man, say to the prince of Żor, Thus says the Lord God; Because thy heart is lifted up, and thou hast said, I am a God, I sit in the seat of God, in the heart of the seas; yet thou art a man, and not God, though thou hast set thy heart as the heart of God:
@@ -7775,7 +7775,7 @@ with thy wisdom and with thy understanding thou hast acquired riches, and hast g
 [https://torahapp.org/share/book/Ezekiel/r/28:5](https://torahapp.org/share/book/Ezekiel/r/28:5)
 
 
-בְּרֹ֧ב חׇכְמָתְךָ֛ בִּרְכֻלָּתְךָ֖ הִרְבִּ֣יתָ חֵילֶ֑ךָ וַיִּגְבַּ֥הּ לְבָבְךָ֖ בְּחֵילֶֽךָ׃{ס}
+בְּרֹ֧ב חׇכְמָתְךָ֛ בִּרְכֻלָּתְךָ֖ הִרְבִּ֣יתָ חֵילֶ֑ךָ וַיִּגְבַּ֥הּ לְבָבְךָ֖ בְּחֵילֶֽךָ׃ {ס}
 
 
 by thy great wisdom and by thy trading thou hast increased thy riches, and thy heart is lifted up because of thy riches:
@@ -7830,7 +7830,7 @@ Wilt thou yet say before him that slays thee, I am God? but thou art a man, and 
 [https://torahapp.org/share/book/Ezekiel/r/28:10](https://torahapp.org/share/book/Ezekiel/r/28:10)
 
 
-מוֹתֵ֧י עֲרֵלִ֛ים תָּמ֖וּת בְּיַד־זָרִ֑ים כִּ֚י אֲנִ֣י דִבַּ֔רְתִּי נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+מוֹתֵ֧י עֲרֵלִ֛ים תָּמ֖וּת בְּיַד־זָרִ֑ים כִּ֚י אֲנִ֣י דִבַּ֔רְתִּי נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 Thou shalt die the deaths of the uncircumcised by the hand of strangers: for I have spoken it, says the Lord God.
@@ -7929,7 +7929,7 @@ Thou hast defiled thy sanctuaries by the multitude of thy iniquities, by the ini
 [https://torahapp.org/share/book/Ezekiel/r/28:19](https://torahapp.org/share/book/Ezekiel/r/28:19)
 
 
-כׇּל־יֽוֹדְעֶ֙יךָ֙ בָּֽעַמִּ֔ים שָׁמְמ֖וּ עָלֶ֑יךָ בַּלָּה֣וֹת הָיִ֔יתָ וְאֵינְךָ֖ עַד־עוֹלָֽם׃{פ}
+כׇּל־יֽוֹדְעֶ֙יךָ֙ בָּֽעַמִּ֔ים שָׁמְמ֖וּ עָלֶ֑יךָ בַּלָּה֣וֹת הָיִ֔יתָ וְאֵינְךָ֖ עַד־עוֹלָֽם׃ {פ}
 
 
 All they that know thee among the peoples shall be appalled at thee: thou art become a terror, and thou shalt exist no more for ever.
@@ -7984,7 +7984,7 @@ For I will send into her pestilence, and blood into her streets; and the wounded
 [https://torahapp.org/share/book/Ezekiel/r/28:24](https://torahapp.org/share/book/Ezekiel/r/28:24)
 
 
-וְלֹא־יִהְיֶ֨ה ע֜וֹד לְבֵ֣ית יִשְׂרָאֵ֗ל סִלּ֤וֹן מַמְאִיר֙ וְק֣וֹץ מַכְאִ֔ב מִכֹּל֙ סְבִ֣יבֹתָ֔ם הַשָּׁאטִ֖ים אוֹתָ֑ם וְיָ֣דְע֔וּ כִּ֥י אֲנִ֖י אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+וְלֹא־יִהְיֶ֨ה ע֜וֹד לְבֵ֣ית יִשְׂרָאֵ֗ל סִלּ֤וֹן מַמְאִיר֙ וְק֣וֹץ מַכְאִ֔ב מִכֹּל֙ סְבִ֣יבֹתָ֔ם הַשָּׁאטִ֖ים אוֹתָ֑ם וְיָ֣דְע֔וּ כִּ֥י אֲנִ֖י אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 And there shall be no more a pricking brier to the house of Yisra᾽el, nor a thorn to give pain, among all those that are round about that disdain them; and they shall know that I am the Lord.
@@ -7995,7 +7995,7 @@ And there shall be no more a pricking brier to the house of Yisra᾽el, nor a th
 [https://torahapp.org/share/book/Ezekiel/r/28:25](https://torahapp.org/share/book/Ezekiel/r/28:25)
 
 
-כֹּה־אָמַר֮ אֲדֹנָ֣י יֱהֹוִה֒ בְּקַבְּצִ֣י**׀** אֶת־בֵּ֣ית יִשְׂרָאֵ֗ל מִן־הָֽעַמִּים֙ אֲשֶׁ֣ר נָפֹ֣צוּ בָ֔ם וְנִקְדַּ֥שְׁתִּי בָ֖ם לְעֵינֵ֣י הַגּוֹיִ֑ם וְיָֽשְׁבוּ֙ עַל־אַדְמָתָ֔ם אֲשֶׁ֥ר נָתַ֖תִּי לְעַבְדִּ֥י לְיַעֲקֹֽב׃
+כֹּה־אָמַר֮ אֲדֹנָ֣י יֱהֹוִה֒ בְּקַבְּצִ֣י **׀** אֶת־בֵּ֣ית יִשְׂרָאֵ֗ל מִן־הָֽעַמִּים֙ אֲשֶׁ֣ר נָפֹ֣צוּ בָ֔ם וְנִקְדַּ֥שְׁתִּי בָ֖ם לְעֵינֵ֣י הַגּוֹיִ֑ם וְיָֽשְׁבוּ֙ עַל־אַדְמָתָ֔ם אֲשֶׁ֥ר נָתַ֖תִּי לְעַבְדִּ֥י לְיַעֲקֹֽב׃
 
 
 Thus says the Lord God; When I shall have gathered the house of Yisra᾽el from the peoples among whom they are scattered, and shall be sanctified in them in the sight of the nations, then shall they dwell in their land that I have given to my servant Ya῾aqov.
@@ -8006,7 +8006,7 @@ Thus says the Lord God; When I shall have gathered the house of Yisra᾽el from 
 [https://torahapp.org/share/book/Ezekiel/r/28:26](https://torahapp.org/share/book/Ezekiel/r/28:26)
 
 
-וְיָשְׁב֣וּ עָלֶ֘יהָ֮ לָבֶ֒טַח֒ וּבָנ֤וּ בָתִּים֙ וְנָטְע֣וּ כְרָמִ֔ים וְיָשְׁב֖וּ לָבֶ֑טַח בַּעֲשׂוֹתִ֣י שְׁפָטִ֗ים בְּכֹ֨ל הַשָּׁאטִ֤ים אֹתָם֙ מִסְּבִ֣יבוֹתָ֔ם וְיָ֣דְע֔וּ כִּ֛י אֲנִ֥י יְהֹוָ֖ה אֱלֹהֵיהֶֽם׃{פ}
+וְיָשְׁב֣וּ עָלֶ֘יהָ֮ לָבֶ֒טַח֒ וּבָנ֤וּ בָתִּים֙ וְנָטְע֣וּ כְרָמִ֔ים וְיָשְׁב֖וּ לָבֶ֑טַח בַּעֲשׂוֹתִ֣י שְׁפָטִ֗ים בְּכֹ֨ל הַשָּׁאטִ֤ים אֹתָם֙ מִסְּבִ֣יבוֹתָ֔ם וְיָ֣דְע֔וּ כִּ֛י אֲנִ֥י יְהֹוָ֖ה אֱלֹהֵיהֶֽם׃ {פ}
 
 
 And they shall dwell safely there, and shall build houses, and plant vineyards, and they shall dwell in security, when I have executed judgments upon all those that disdain them round about them; and they shall know that I am the Lord their God.
@@ -8042,7 +8042,7 @@ Son of man, set thy face against Par῾o king of Miżrayim, and prophesy against
 [https://torahapp.org/share/book/Ezekiel/r/29:3](https://torahapp.org/share/book/Ezekiel/r/29:3)
 
 
-דַּבֵּ֨ר וְאָמַרְתָּ֜ כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה הִנְנִ֤י עָלֶ֙יךָ֙ פַּרְעֹ֣ה מֶלֶךְ־מִצְרַ֔יִם הַתַּנִּים֙ הַגָּד֔וֹל הָרֹבֵ֖ץ בְּת֣וֹךְ יְאֹרָ֑יו אֲשֶׁ֥ר אָמַ֛ר לִ֥י יְאֹרִ֖י וַאֲנִ֥י עֲשִׂיתִֽנִי׃
+דַּבֵּ֨ר וְאָמַרְתָּ֜ כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה הִנְנִ֤י עָלֶ֙יךָ֙ פַּרְעֹ֣ה מֶלֶךְ־מִצְרַ֔יִם הַתַּנִּים֙ הַגָּד֔וֹל הָרֹבֵ֖ץ בְּת֣וֹךְ יְאֹרָ֑יו אֲשֶׁ֥ר אָמַ֛ר לִ֥י יְאֹרִ֖י וַאֲנִ֥י עֲשִׂיתִֽנִי׃
 
 
 speak, and say, Thus says the Lord God; Behold, I am against thee, Par῾o king of Miżrayim, the great crocodile that couches in the midst of his streams, who has said, My River is my own, and I have made it for myself.
@@ -8086,7 +8086,7 @@ And all the inhabitants of Miżrayim shall know that I am the Lord, because they
 [https://torahapp.org/share/book/Ezekiel/r/29:7](https://torahapp.org/share/book/Ezekiel/r/29:7)
 
 
-בְּתׇפְשָׂ֨ם בְּךָ֤ (בכפך) [בַכַּף֙] תֵּר֔וֹץ וּבָקַעְתָּ֥ לָהֶ֖ם כׇּל־כָּתֵ֑ף וּבְהִֽשָּׁעֲנָ֤ם עָלֶ֙יךָ֙ תִּשָּׁבֵ֔ר וְהַעֲמַדְתָּ֥ לָהֶ֖ם כׇּל־מׇתְנָֽיִם׃{ס}
+בְּתׇפְשָׂ֨ם בְּךָ֤ (בכפך) [בַכַּף֙] תֵּר֔וֹץ וּבָקַעְתָּ֥ לָהֶ֖ם כׇּל־כָּתֵ֑ף וּבְהִֽשָּׁעֲנָ֤ם עָלֶ֙יךָ֙ תִּשָּׁבֵ֔ר וְהַעֲמַדְתָּ֥ לָהֶ֖ם כׇּל־מׇתְנָֽיִם׃ {ס}
 
 
 When they took hold of thee by the hand, thou didst break, and tore all their shoulder: and when they leaned upon thee, thou didst break, and didst make all their loins to be at a stand.
@@ -8141,7 +8141,7 @@ No foot of man shall pass through it, nor foot of beast shall pass through it, n
 [https://torahapp.org/share/book/Ezekiel/r/29:12](https://torahapp.org/share/book/Ezekiel/r/29:12)
 
 
-וְנָתַתִּ֣י אֶת־אֶ֩רֶץ֩ מִצְרַ֨יִם שְׁמָמָ֜ה בְּת֣וֹךְ**׀** אֲרָצ֣וֹת נְשַׁמּ֗וֹת וְעָרֶ֙יהָ֙ בְּת֨וֹךְ עָרִ֤ים מׇֽחֳרָבוֹת֙ תִּהְיֶ֣יןָ שְׁמָמָ֔ה אַרְבָּעִ֖ים שָׁנָ֑ה וַהֲפִצֹתִ֤י אֶת־מִצְרַ֙יִם֙ בַּגּוֹיִ֔ם וְזֵרִיתִ֖ים בָּאֲרָצֽוֹת׃{ס}
+וְנָתַתִּ֣י אֶת־אֶ֩רֶץ֩ מִצְרַ֨יִם שְׁמָמָ֜ה בְּת֣וֹךְ **׀** אֲרָצ֣וֹת נְשַׁמּ֗וֹת וְעָרֶ֙יהָ֙ בְּת֨וֹךְ עָרִ֤ים מׇֽחֳרָבוֹת֙ תִּהְיֶ֣יןָ שְׁמָמָ֔ה אַרְבָּעִ֖ים שָׁנָ֑ה וַהֲפִצֹתִ֤י אֶת־מִצְרַ֙יִם֙ בַּגּוֹיִ֔ם וְזֵרִיתִ֖ים בָּאֲרָצֽוֹת׃ {ס}
 
 
 And I will make the land of Miżrayim desolate in the midst of waste lands, and her cities shall be desolate among ruined cities for forty years: and I will scatter Miżrayim among the nations, and will disperse them through the lands.
@@ -8185,7 +8185,7 @@ It shall be the most abject of the kingdoms; and it shall not exalt itself any m
 [https://torahapp.org/share/book/Ezekiel/r/29:16](https://torahapp.org/share/book/Ezekiel/r/29:16)
 
 
-וְלֹ֣א יִֽהְיֶה־עוֹד֩ לְבֵ֨ית יִשְׂרָאֵ֤ל לְמִבְטָח֙ מַזְכִּ֣יר עָוֺ֔ן בִּפְנוֹתָ֖ם אַחֲרֵיהֶ֑ם וְיָ֣דְע֔וּ כִּ֥י אֲנִ֖י אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+וְלֹ֣א יִֽהְיֶה־עוֹד֩ לְבֵ֨ית יִשְׂרָאֵ֤ל לְמִבְטָח֙ מַזְכִּ֣יר עָוֺ֔ן בִּפְנוֹתָ֖ם אַחֲרֵיהֶ֑ם וְיָ֣דְע֔וּ כִּ֥י אֲנִ֖י אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 And it shall be no more a safe standby for the house of Yisra᾽el, bringing their iniquity to remembrance, when they shall turn after them: but they shall know that I am the Lord God.
@@ -8207,7 +8207,7 @@ And it came to pass in the twenty seventh year, in the first month, on the first
 [https://torahapp.org/share/book/Ezekiel/r/29:18](https://torahapp.org/share/book/Ezekiel/r/29:18)
 
 
-בֶּן־אָדָ֗ם נְבוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־בָּ֠בֶ֠ל הֶעֱבִ֨יד אֶת־חֵיל֜וֹ עֲבֹדָ֤ה גְדוֹלָה֙ אֶל־צֹ֔ר כׇּל־רֹ֣אשׁ מֻקְרָ֔ח וְכׇל־כָּתֵ֖ף מְרוּטָ֑ה וְ֠שָׂכָ֠ר לֹא־הָ֨יָה ל֤וֹ וּלְחֵילוֹ֙ מִצֹּ֔ר עַל־הָעֲבֹדָ֖ה אֲשֶׁר־עָבַ֥ד עָלֶֽיהָ׃{ס}
+בֶּן־אָדָ֗ם נְבוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־בָּ֠בֶ֠ל הֶעֱבִ֨יד אֶת־חֵיל֜וֹ עֲבֹדָ֤ה גְדוֹלָה֙ אֶל־צֹ֔ר כׇּל־רֹ֣אשׁ מֻקְרָ֔ח וְכׇל־כָּתֵ֖ף מְרוּטָ֑ה וְ֠שָׂכָ֠ר לֹא־הָ֨יָה ל֤וֹ וּלְחֵילוֹ֙ מִצֹּ֔ר עַל־הָעֲבֹדָ֖ה אֲשֶׁר־עָבַ֥ד עָלֶֽיהָ׃ {ס}
 
 
 Son of man, Nevukhadreżżar king of Bavel made his army labour hard against Żor: every head was made bald, and every shoulder was peeled: yet he had no wages, nor his army, for Żor, for the labour that he performed against it:
@@ -8240,7 +8240,7 @@ I have given him the land of Miżrayim for his labour with which he served again
 [https://torahapp.org/share/book/Ezekiel/r/29:21](https://torahapp.org/share/book/Ezekiel/r/29:21)
 
 
-בַּיּ֣וֹם הַה֗וּא אַצְמִ֤יחַ קֶ֙רֶן֙ לְבֵ֣ית יִשְׂרָאֵ֔ל וּלְךָ֛ אֶתֵּ֥ן פִּתְחֽוֹן־פֶּ֖ה בְּתוֹכָ֑ם וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהֹוָֽה׃{פ}
+בַּיּ֣וֹם הַה֗וּא אַצְמִ֤יחַ קֶ֙רֶן֙ לְבֵ֣ית יִשְׂרָאֵ֔ל וּלְךָ֛ אֶתֵּ֥ן פִּתְחֽוֹן־פֶּ֖ה בְּתוֹכָ֑ם וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 On that day will I cause the horn of the house of Yisra᾽el to put out shoots, and I will open thy mouth in the midst of them; and they shall know that I am the Lord.
@@ -8298,7 +8298,7 @@ And the sword shall come upon Miżrayim, and anguish shall be in Kush, when the 
 [https://torahapp.org/share/book/Ezekiel/r/30:5](https://torahapp.org/share/book/Ezekiel/r/30:5)
 
 
-כּ֣וּשׁ וּפ֤וּט וְלוּד֙ וְכׇל־הָעֶ֣רֶב וְכ֔וּב וּבְנֵ֖י אֶ֣רֶץ הַבְּרִ֑ית אִתָּ֖ם בַּחֶ֥רֶב יִפֹּֽלוּ׃{פ}
+כּ֣וּשׁ וּפ֤וּט וְלוּד֙ וְכׇל־הָעֶ֣רֶב וְכ֔וּב וּבְנֵ֖י אֶ֣רֶץ הַבְּרִ֑ית אִתָּ֖ם בַּחֶ֥רֶב יִפֹּֽלוּ׃ {פ}
 
 
 Kush, and Put, and Lud, and all ῾Erev, and Kuv, and the men of the land that is in league (with them,) shall fall with them by the sword.
@@ -8342,7 +8342,7 @@ And they shall know that I am the Lord, when I have set a fire in Miżrayim, and
 [https://torahapp.org/share/book/Ezekiel/r/30:9](https://torahapp.org/share/book/Ezekiel/r/30:9)
 
 
-בַּיּ֣וֹם הַה֗וּא יֵצְא֨וּ מַלְאָכִ֤ים מִלְּפָנַי֙ בַּצִּ֔ים לְהַחֲרִ֖יד אֶת־כּ֣וּשׁ בֶּ֑טַח וְהָיְתָ֨ה חַלְחָלָ֤ה בָהֶם֙ בְּי֣וֹם מִצְרַ֔יִם כִּ֥י הִנֵּ֖ה בָּאָֽה׃{ס}
+בַּיּ֣וֹם הַה֗וּא יֵצְא֨וּ מַלְאָכִ֤ים מִלְּפָנַי֙ בַּצִּ֔ים לְהַחֲרִ֖יד אֶת־כּ֣וּשׁ בֶּ֑טַח וְהָיְתָ֨ה חַלְחָלָ֤ה בָהֶם֙ בְּי֣וֹם מִצְרַ֔יִם כִּ֥י הִנֵּ֖ה בָּאָֽה׃ {ס}
 
 
 On that day shall messengers go from me in ships to terrify the confident men of Kush, and anguish shall come upon them, as in the day of Miżrayim: for, lo, it comes.
@@ -8375,7 +8375,7 @@ He and his people with him, the terrible of the nations, shall be brought to des
 [https://torahapp.org/share/book/Ezekiel/r/30:12](https://torahapp.org/share/book/Ezekiel/r/30:12)
 
 
-וְנָתַתִּ֤י יְאֹרִים֙ חׇֽרָבָ֔ה וּמָכַרְתִּ֥י אֶת־הָאָ֖רֶץ בְּיַד־רָעִ֑ים וַהֲשִׁמֹּתִ֞י אֶ֤רֶץ וּמְלֹאָהּ֙ בְּיַד־זָרִ֔ים אֲנִ֥י יְהֹוָ֖ה דִּבַּֽרְתִּי׃{ס}
+וְנָתַתִּ֤י יְאֹרִים֙ חׇֽרָבָ֔ה וּמָכַרְתִּ֥י אֶת־הָאָ֖רֶץ בְּיַד־רָעִ֑ים וַהֲשִׁמֹּתִ֞י אֶ֤רֶץ וּמְלֹאָהּ֙ בְּיַד־זָרִ֔ים אֲנִ֥י יְהֹוָ֖ה דִּבַּֽרְתִּי׃ {ס}
 
 
 And I will make the streams dry, and sell the land into the hand of the wicked: and I will make the land desolate, and all that is in it, by the hand of strangers: I the Lord have spoken it.
@@ -8452,7 +8452,7 @@ At Teĥafneĥes also the day shall be darkened, when I shall break there the yok
 [https://torahapp.org/share/book/Ezekiel/r/30:19](https://torahapp.org/share/book/Ezekiel/r/30:19)
 
 
-וְעָשִׂ֥יתִי שְׁפָטִ֖ים בְּמִצְרָ֑יִם וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהֹוָֽה׃{פ}
+וְעָשִׂ֥יתִי שְׁפָטִ֖ים בְּמִצְרָ֑יִם וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 Thus will I execute judgments in Miżrayim: and they shall know that I am the Lord.
@@ -8474,7 +8474,7 @@ And it came to pass in the eleventh year, in the first month, on the seventh day
 [https://torahapp.org/share/book/Ezekiel/r/30:21](https://torahapp.org/share/book/Ezekiel/r/30:21)
 
 
-בֶּן־אָדָ֕ם אֶת־זְר֛וֹעַ פַּרְעֹ֥ה מֶלֶךְ־מִצְרַ֖יִם שָׁבָ֑רְתִּי וְהִנֵּ֣ה לֹֽא־חֻ֠בְּשָׁ֠ה לָתֵ֨ת רְפֻא֜וֹת לָשׂ֥וּם חִתּ֛וּל לְחׇבְשָׁ֥הּ לְחׇזְקָ֖הּ לִתְפֹּ֥שׂ בֶּחָֽרֶב׃{ס}
+בֶּן־אָדָ֕ם אֶת־זְר֛וֹעַ פַּרְעֹ֥ה מֶלֶךְ־מִצְרַ֖יִם שָׁבָ֑רְתִּי וְהִנֵּ֣ה לֹֽא־חֻ֠בְּשָׁ֠ה לָתֵ֨ת רְפֻא֜וֹת לָשׂ֥וּם חִתּ֛וּל לְחׇבְשָׁ֥הּ לְחׇזְקָ֖הּ לִתְפֹּ֥שׂ בֶּחָֽרֶב׃ {ס}
 
 
 Son of man, I have broken the arm of Par῾o king of Miżrayim; and, lo, it has not been bound up to be healed, to put a dressing to bind it, to make it strong to hold the sword.
@@ -8485,7 +8485,7 @@ Son of man, I have broken the arm of Par῾o king of Miżrayim; and, lo, it has 
 [https://torahapp.org/share/book/Ezekiel/r/30:22](https://torahapp.org/share/book/Ezekiel/r/30:22)
 
 
-לָכֵ֞ן כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה הִנְנִי֙ אֶל־פַּרְעֹ֣ה מֶלֶךְ־מִצְרַ֔יִם וְשָֽׁבַרְתִּי֙ אֶת־זְרֹ֣עֹתָ֔יו אֶת־הַחֲזָקָ֖ה וְאֶת־הַנִּשְׁבָּ֑רֶת וְהִפַּלְתִּ֥י אֶת־הַחֶ֖רֶב מִיָּדֽוֹ׃
+לָכֵ֞ן כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה הִנְנִי֙ אֶל־פַּרְעֹ֣ה מֶלֶךְ־מִצְרַ֔יִם וְשָֽׁבַרְתִּי֙ אֶת־זְרֹ֣עֹתָ֔יו אֶת־הַחֲזָקָ֖ה וְאֶת־הַנִּשְׁבָּ֑רֶת וְהִפַּלְתִּ֥י אֶת־הַחֶ֖רֶב מִיָּדֽוֹ׃
 
 
 Therefore thus says the Lord God; Behold, I am against Par῾o king of Miżrayim and will break his arms, the strong, and that which was broken; and I will cause the sword to fall out of his hand.
@@ -8529,7 +8529,7 @@ Thus I will strengthen the arms of the king of Bavel, and the arms of Par῾o sh
 [https://torahapp.org/share/book/Ezekiel/r/30:26](https://torahapp.org/share/book/Ezekiel/r/30:26)
 
 
-וַהֲפִצוֹתִ֤י אֶת־מִצְרַ֙יִם֙ בַּגּוֹיִ֔ם וְזֵרִיתִ֥י אוֹתָ֖ם בָּאֲרָצ֑וֹת וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהֹוָֽה׃{פ}
+וַהֲפִצוֹתִ֤י אֶת־מִצְרַ֙יִם֙ בַּגּוֹיִ֔ם וְזֵרִיתִ֥י אוֹתָ֖ם בָּאֲרָצ֑וֹת וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 And I will scatter Miżrayim among the nations, and disperse them among the countries; and they shall know that I am the Lord.
@@ -8631,7 +8631,7 @@ The cedars in the garden of God could not obscure it: the cypress trees were not
 [https://torahapp.org/share/book/Ezekiel/r/31:9](https://torahapp.org/share/book/Ezekiel/r/31:9)
 
 
-יָפֶ֣ה עֲשִׂיתִ֔יו בְּרֹ֖ב דָּלִיּוֹתָ֑יו וַיְקַנְאֻ֙הוּ֙ כׇּל־עֲצֵי־עֵ֔דֶן אֲשֶׁ֖ר בְּגַ֥ן הָאֱלֹהִֽים׃{פ}
+יָפֶ֣ה עֲשִׂיתִ֔יו בְּרֹ֖ב דָּלִיּוֹתָ֑יו וַיְקַנְאֻ֙הוּ֙ כׇּל־עֲצֵי־עֵ֔דֶן אֲשֶׁ֖ר בְּגַ֥ן הָאֱלֹהִֽים׃ {פ}
 
 
 I have made it fair by the multitude of its branches: so that all the trees of ῾Eden, that were in the garden of God, envied him.
@@ -8686,7 +8686,7 @@ Upon his ruin shall dwell all the birds of the sky, and all the beasts of the fi
 [https://torahapp.org/share/book/Ezekiel/r/31:14](https://torahapp.org/share/book/Ezekiel/r/31:14)
 
 
-לְמַ֡עַן אֲשֶׁר֩ לֹא־יִגְבְּה֨וּ בְקוֹמָתָ֜ם כׇּל־עֲצֵי־מַ֗יִם וְלֹֽא־יִתְּנ֤וּ אֶת־צַמַּרְתָּם֙ אֶל־בֵּ֣ין עֲבֹתִ֔ים וְלֹֽא־יַעַמְד֧וּ אֵלֵיהֶ֛ם בְּגׇבְהָ֖ם כׇּל־שֹׁ֣תֵי מָ֑יִם כִּֽי־כֻלָּם֩ נִתְּנ֨וּ לַמָּ֜וֶת אֶל־אֶ֣רֶץ תַּחְתִּ֗ית בְּת֛וֹךְ בְּנֵ֥י אָדָ֖ם אֶל־י֥וֹרְדֵי בֽוֹר׃{פ}
+לְמַ֡עַן אֲשֶׁר֩ לֹא־יִגְבְּה֨וּ בְקוֹמָתָ֜ם כׇּל־עֲצֵי־מַ֗יִם וְלֹֽא־יִתְּנ֤וּ אֶת־צַמַּרְתָּם֙ אֶל־בֵּ֣ין עֲבֹתִ֔ים וְלֹֽא־יַעַמְד֧וּ אֵלֵיהֶ֛ם בְּגׇבְהָ֖ם כׇּל־שֹׁ֣תֵי מָ֑יִם כִּֽי־כֻלָּם֩ נִתְּנ֨וּ לַמָּ֜וֶת אֶל־אֶ֣רֶץ תַּחְתִּ֗ית בְּת֛וֹךְ בְּנֵ֥י אָדָ֖ם אֶל־י֥וֹרְדֵי בֽוֹר׃ {פ}
 
 
 so that none of all the trees by the waters exalt themselves in their height, nor shoot up their top among the thick boughs, and that their trunks do not tower on high, all that drink water: for they are all delivered to death, to the nether parts of the earth, in the midst of the children of men, with them that go down to the pit.
@@ -8730,7 +8730,7 @@ They also went down into She᾽ol with him, to them that are slain with the swor
 [https://torahapp.org/share/book/Ezekiel/r/31:18](https://torahapp.org/share/book/Ezekiel/r/31:18)
 
 
-אֶל־מִ֨י דָמִ֥יתָ כָּ֛כָה בְּכָב֥וֹד וּבְגֹ֖דֶל בַּעֲצֵי־עֵ֑דֶן וְהוּרַדְתָּ֨ אֶת־עֲצֵי־עֵ֜דֶן אֶל־אֶ֣רֶץ תַּחְתִּ֗ית בְּת֨וֹךְ עֲרֵלִ֤ים תִּשְׁכַּב֙ אֶת־חַלְלֵי־חֶ֔רֶב ה֤וּא פַרְעֹה֙ וְכׇל־הֲמוֹנֹ֔ה נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+אֶל־מִ֨י דָמִ֥יתָ כָּ֛כָה בְּכָב֥וֹד וּבְגֹ֖דֶל בַּעֲצֵי־עֵ֑דֶן וְהוּרַדְתָּ֨ אֶת־עֲצֵי־עֵ֜דֶן אֶל־אֶ֣רֶץ תַּחְתִּ֗ית בְּת֨וֹךְ עֲרֵלִ֤ים תִּשְׁכַּב֙ אֶת־חַלְלֵי־חֶ֔רֶב ה֤וּא פַרְעֹה֙ וְכׇל־הֲמוֹנֹ֔ה נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 To whom art thou thus like in glory and in greatness among the trees of ῾Eden? yet shalt thou be brought down with the trees of ῾Eden to the nether parts of the earth: thou shalt lie in the midst of the uncircumcised, with them that are slain by the sword. This is Par῾o and all his multitude, says the Lord God.
@@ -8755,7 +8755,7 @@ And it came to pass in the twelfth year, in the twelfth month, on the first day 
 [https://torahapp.org/share/book/Ezekiel/r/32:2](https://torahapp.org/share/book/Ezekiel/r/32:2)
 
 
-בֶּן־אָדָ֗ם שָׂ֤א קִינָה֙ עַל־פַּרְעֹ֣ה מֶלֶךְ־מִצְרַ֔יִם וְאָמַרְתָּ֣ אֵלָ֔יו כְּפִ֥יר גּוֹיִ֖ם נִדְמֵ֑יתָ וְאַתָּה֙ כַּתַּנִּ֣ים בַּיַּמִּ֔ים וַתָּ֣גַח בְּנַהֲרוֹתֶ֗יךָ וַתִּדְלַח־מַ֙יִם֙ בְּרַגְלֶ֔יךָ וַתִּרְפֹּ֖ס נַהֲרוֹתָֽם׃{ס}
+בֶּן־אָדָ֗ם שָׂ֤א קִינָה֙ עַל־פַּרְעֹ֣ה מֶלֶךְ־מִצְרַ֔יִם וְאָמַרְתָּ֣ אֵלָ֔יו כְּפִ֥יר גּוֹיִ֖ם נִדְמֵ֑יתָ וְאַתָּה֙ כַּתַּנִּ֣ים בַּיַּמִּ֔ים וַתָּ֣גַח בְּנַהֲרוֹתֶ֗יךָ וַתִּדְלַח־מַ֙יִם֙ בְּרַגְלֶ֔יךָ וַתִּרְפֹּ֖ס נַהֲרוֹתָֽם׃ {ס}
 
 
 Son of man, take up a lamentation for Par῾o king of Miżrayim, and say to him, Thou didst liken thyself to a young lion among the nations; but thou art rather a crocodile in the seas, and thou dost thrust forward in thy streams, churning the water with thy feet, and fouling their channels.
@@ -8843,7 +8843,7 @@ I will also vex the hearts of many peoples, when I shall bring thy destruction a
 [https://torahapp.org/share/book/Ezekiel/r/32:10](https://torahapp.org/share/book/Ezekiel/r/32:10)
 
 
-וַהֲשִׁמּוֹתִ֨י עָלֶ֜יךָ עַמִּ֣ים רַבִּ֗ים וּמַלְכֵיהֶם֙ יִשְׂעֲר֤וּ עָלֶ֙יךָ֙ שַׂ֔עַר בְּעוֹפְפִ֥י חַרְבִּ֖י עַל־פְּנֵיהֶ֑ם וְחָרְד֤וּ לִרְגָעִים֙ אִ֣ישׁ לְנַפְשׁ֔וֹ בְּי֖וֹם מַפַּלְתֶּֽךָ׃{פ}
+וַהֲשִׁמּוֹתִ֨י עָלֶ֜יךָ עַמִּ֣ים רַבִּ֗ים וּמַלְכֵיהֶם֙ יִשְׂעֲר֤וּ עָלֶ֙יךָ֙ שַׂ֔עַר בְּעוֹפְפִ֥י חַרְבִּ֖י עַל־פְּנֵיהֶ֑ם וְחָרְד֤וּ לִרְגָעִים֙ אִ֣ישׁ לְנַפְשׁ֔וֹ בְּי֖וֹם מַפַּלְתֶּֽךָ׃ {פ}
 
 
 Yea, I will make many peoples appalled at thee, and their kings shall be horribly afraid for thee, when I shall brandish my sword before them; and they shall tremble at every moment, every man for his own life, in the day of thy fall.
@@ -8909,7 +8909,7 @@ When I shall make the land of Miżrayim desolate and waste: the country shall be
 [https://torahapp.org/share/book/Ezekiel/r/32:16](https://torahapp.org/share/book/Ezekiel/r/32:16)
 
 
-קִינָ֥ה הִיא֙ וְק֣וֹנְנ֔וּהָ בְּנ֥וֹת הַגּוֹיִ֖ם תְּקוֹנֵ֣נָּה אוֹתָ֑הּ עַל־מִצְרַ֤יִם וְעַל־כׇּל־הֲמוֹנָהּ֙ תְּקוֹנֵ֣נָּה אוֹתָ֔הּ נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+קִינָ֥ה הִיא֙ וְק֣וֹנְנ֔וּהָ בְּנ֥וֹת הַגּוֹיִ֖ם תְּקוֹנֵ֣נָּה אוֹתָ֑הּ עַל־מִצְרַ֤יִם וְעַל־כׇּל־הֲמוֹנָהּ֙ תְּקוֹנֵ֣נָּה אוֹתָ֔הּ נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 It is a lamentation, and they shall make lament with it: the daughters of the nations shall keen it: they shall keen it over Miżrayim, and over all her multitude, says the Lord God.
@@ -8997,7 +8997,7 @@ whose graves are set in the sides of the pit, and her company is round about her
 [https://torahapp.org/share/book/Ezekiel/r/32:24](https://torahapp.org/share/book/Ezekiel/r/32:24)
 
 
-שָׁ֤ם עֵילָם֙ וְכׇל־הֲמוֹנָ֔הּ סְבִיב֖וֹת קְבֻרָתָ֑הּ כֻּלָּ֣ם חֲלָלִים֩ הַנֹּפְלִ֨ים בַּחֶ֜רֶב אֲֽשֶׁר־יָרְד֥וּ עֲרֵלִ֣ים**׀** אֶל־אֶ֣רֶץ תַּחְתִּיּ֗וֹת אֲשֶׁ֨ר נָתְנ֤וּ חִתִּיתָם֙ בְּאֶ֣רֶץ חַיִּ֔ים וַיִּשְׂא֥וּ כְלִמָּתָ֖ם אֶת־י֥וֹרְדֵי בֽוֹר׃
+שָׁ֤ם עֵילָם֙ וְכׇל־הֲמוֹנָ֔הּ סְבִיב֖וֹת קְבֻרָתָ֑הּ כֻּלָּ֣ם חֲלָלִים֩ הַנֹּפְלִ֨ים בַּחֶ֜רֶב אֲֽשֶׁר־יָרְד֥וּ עֲרֵלִ֣ים **׀** אֶל־אֶ֣רֶץ תַּחְתִּיּ֗וֹת אֲשֶׁ֨ר נָתְנ֤וּ חִתִּיתָם֙ בְּאֶ֣רֶץ חַיִּ֔ים וַיִּשְׂא֥וּ כְלִמָּתָ֖ם אֶת־י֥וֹרְדֵי בֽוֹר׃
 
 
 There is ῾Elam and all her multitude round about her grave, all of them slain, fallen by the sword, who are gone down uncircumcised into the nether parts of the earth, who struck terror into the land of the living; yet have they borne their shame with them that go down to the pit.
@@ -9085,7 +9085,7 @@ Par῾o shall see them, and shall be comforted over all his multitude, namely Pa
 [https://torahapp.org/share/book/Ezekiel/r/32:32](https://torahapp.org/share/book/Ezekiel/r/32:32)
 
 
-כִּֽי־נָתַ֥תִּי אֶת־[חִתִּיתִ֖י] (חתיתו) בְּאֶ֣רֶץ חַיִּ֑ים וְהֻשְׁכַּב֩ בְּת֨וֹךְ עֲרֵלִ֜ים אֶת־חַלְלֵי־חֶ֗רֶב פַּרְעֹה֙ וְכׇל־הֲמוֹנֹ֔ה נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+כִּֽי־נָתַ֥תִּי אֶת־[חִתִּיתִ֖י] (חתיתו) בְּאֶ֣רֶץ חַיִּ֑ים וְהֻשְׁכַּב֩ בְּת֨וֹךְ עֲרֵלִ֜ים אֶת־חַלְלֵי־חֶ֗רֶב פַּרְעֹה֙ וְכׇל־הֲמוֹנֹ֔ה נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 For I have struck my terror into the land of the living: and he shall be laid in the midst of the uncircumcised with them that are slain with the sword, Par῾o and all his multitude, says the Lord God.
@@ -9154,7 +9154,7 @@ He heard the sound of the shofar, and took no warning; his blood shall be upon h
 [https://torahapp.org/share/book/Ezekiel/r/33:6](https://torahapp.org/share/book/Ezekiel/r/33:6)
 
 
-וְ֠הַצֹּפֶ֠ה כִּי־יִרְאֶ֨ה אֶת־הַחֶ֜רֶב בָּאָ֗ה וְלֹֽא־תָקַ֤ע בַּשּׁוֹפָר֙ וְהָעָ֣ם לֹֽא־נִזְהָ֔ר וַתָּב֣וֹא חֶ֔רֶב וַתִּקַּ֥ח מֵהֶ֖ם נָ֑פֶשׁ ה֚וּא בַּעֲוֺנ֣וֹ נִלְקָ֔ח וְדָמ֖וֹ מִיַּֽד־הַצֹּפֶ֥ה אֶדְרֹֽשׁ׃{פ}
+וְ֠הַצֹּפֶ֠ה כִּי־יִרְאֶ֨ה אֶת־הַחֶ֜רֶב בָּאָ֗ה וְלֹֽא־תָקַ֤ע בַּשּׁוֹפָר֙ וְהָעָ֣ם לֹֽא־נִזְהָ֔ר וַתָּב֣וֹא חֶ֔רֶב וַתִּקַּ֥ח מֵהֶ֖ם נָ֑פֶשׁ ה֚וּא בַּעֲוֺנ֣וֹ נִלְקָ֔ח וְדָמ֖וֹ מִיַּֽד־הַצֹּפֶ֥ה אֶדְרֹֽשׁ׃ {פ}
 
 
 But if the watchman sees the sword comes, and does not blow the shofar, and the people are not warned; if the sword comes, and takes any person from among them, he is taken away in his iniquity; but his blood will I require at the watchman’s hand.
@@ -9187,7 +9187,7 @@ When I say to the wicked, O wicked man, thou shalt surely die; if thou dost not 
 [https://torahapp.org/share/book/Ezekiel/r/33:9](https://torahapp.org/share/book/Ezekiel/r/33:9)
 
 
-וְ֠אַתָּ֠ה כִּי־הִזְהַ֨רְתָּ רָשָׁ֤ע מִדַּרְכּוֹ֙ לָשׁ֣וּב מִמֶּ֔נָּה וְלֹא־שָׁ֖ב מִדַּרְכּ֑וֹ ה֚וּא בַּעֲוֺנ֣וֹ יָמ֔וּת וְאַתָּ֖ה נַפְשְׁךָ֥ הִצַּֽלְתָּ׃{פ}
+וְ֠אַתָּ֠ה כִּי־הִזְהַ֨רְתָּ רָשָׁ֤ע מִדַּרְכּוֹ֙ לָשׁ֣וּב מִמֶּ֔נָּה וְלֹא־שָׁ֖ב מִדַּרְכּ֑וֹ ה֚וּא בַּעֲוֺנ֣וֹ יָמ֔וּת וְאַתָּ֖ה נַפְשְׁךָ֥ הִצַּֽלְתָּ׃ {פ}
 
 
 But if thou warn the wicked of his way to turn from it; if he do not turn from his way, he shall die in his iniquity; but thou hast saved thy life.
@@ -9209,7 +9209,7 @@ Therefore, O thou son of man, speak to the house of Yisra᾽el; Thus you speak, 
 [https://torahapp.org/share/book/Ezekiel/r/33:11](https://torahapp.org/share/book/Ezekiel/r/33:11)
 
 
-אֱמֹ֨ר אֲלֵיהֶ֜ם חַי־אָ֣נִי**׀** נְאֻ֣ם**׀** אֲדֹנָ֣י יֱהֹוִ֗ה אִם־אֶחְפֹּץ֙ בְּמ֣וֹת הָרָשָׁ֔ע כִּ֣י אִם־בְּשׁ֥וּב רָשָׁ֛ע מִדַּרְכּ֖וֹ וְחָיָ֑ה שׁ֣וּבוּ שׁ֜וּבוּ מִדַּרְכֵיכֶ֧ם הָרָעִ֛ים וְלָ֥מָּה תָמ֖וּתוּ בֵּ֥ית יִשְׂרָאֵֽל׃{פ}
+אֱמֹ֨ר אֲלֵיהֶ֜ם חַי־אָ֣נִי **׀** נְאֻ֣ם **׀** אֲדֹנָ֣י יֱהֹוִ֗ה אִם־אֶחְפֹּץ֙ בְּמ֣וֹת הָרָשָׁ֔ע כִּ֣י אִם־בְּשׁ֥וּב רָשָׁ֛ע מִדַּרְכּ֖וֹ וְחָיָ֑ה שׁ֣וּבוּ שׁ֜וּבוּ מִדַּרְכֵיכֶ֧ם הָרָעִ֛ים וְלָ֥מָּה תָמ֖וּתוּ בֵּ֥ית יִשְׂרָאֵֽל׃ {פ}
 
 
 Say to them, As I live, says the Lord God, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live: turn, turn from your evil ways: for why will you die, O house of Yisra᾽el?
@@ -9308,7 +9308,7 @@ But if the wicked man turn from his wickedness, and do that which is lawful and 
 [https://torahapp.org/share/book/Ezekiel/r/33:20](https://torahapp.org/share/book/Ezekiel/r/33:20)
 
 
-וַאֲמַרְתֶּ֕ם לֹ֥א יִתָּכֵ֖ן דֶּ֣רֶךְ אֲדֹנָ֑י אִ֧ישׁ כִּדְרָכָ֛יו אֶשְׁפּ֥וֹט אֶתְכֶ֖ם בֵּ֥ית יִשְׂרָאֵֽל׃{פ}
+וַאֲמַרְתֶּ֕ם לֹ֥א יִתָּכֵ֖ן דֶּ֣רֶךְ אֲדֹנָ֑י אִ֧ישׁ כִּדְרָכָ֛יו אֶשְׁפּ֥וֹט אֶתְכֶ֖ם בֵּ֥ית יִשְׂרָאֵֽל׃ {פ}
 
 
 Yet you say, The way of the Lord is unfair. O house of Yisra᾽el, I will judge you every man after his ways.
@@ -9330,7 +9330,7 @@ And it came to pass in the twelfth year of our exile, in the tenth month, on the
 [https://torahapp.org/share/book/Ezekiel/r/33:22](https://torahapp.org/share/book/Ezekiel/r/33:22)
 
 
-וְיַד־יְהֹוָה֩ הָיְתָ֨ה אֵלַ֜י בָּעֶ֗רֶב לִפְנֵי֙ בּ֣וֹא הַפָּלִ֔יט וַיִּפְתַּ֣ח אֶת־פִּ֔י עַד־בּ֥וֹא אֵלַ֖י בַּבֹּ֑קֶר וַיִּפָּ֣תַח פִּ֔י וְלֹ֥א נֶאֱלַ֖מְתִּי עֽוֹד׃{פ}
+וְיַד־יְהֹוָה֩ הָיְתָ֨ה אֵלַ֜י בָּעֶ֗רֶב לִפְנֵי֙ בּ֣וֹא הַפָּלִ֔יט וַיִּפְתַּ֣ח אֶת־פִּ֔י עַד־בּ֥וֹא אֵלַ֖י בַּבֹּ֑קֶר וַיִּפָּ֣תַח פִּ֔י וְלֹ֥א נֶאֱלַ֖מְתִּי עֽוֹד׃ {פ}
 
 
 Now the hand of the Lord was upon me in the evening, before the fugitive came; and had opened my mouth, by the time he came to me in the morning; and my mouth was opened, and I was no longer dumb.
@@ -9352,7 +9352,7 @@ Then the word of the Lord came to me, saying,
 [https://torahapp.org/share/book/Ezekiel/r/33:24](https://torahapp.org/share/book/Ezekiel/r/33:24)
 
 
-בֶּן־אָדָ֗ם יֹ֠שְׁבֵ֠י הֶחֳרָב֨וֹת הָאֵ֜לֶּה עַל־אַדְמַ֤ת יִשְׂרָאֵל֙ אֹמְרִ֣ים לֵאמֹ֔ר אֶחָד֙ הָיָ֣ה אַבְרָהָ֔ם וַיִּירַ֖שׁ אֶת־הָאָ֑רֶץ וַאֲנַ֣חְנוּ רַבִּ֔ים לָ֛נוּ נִתְּנָ֥ה הָאָ֖רֶץ לְמוֹרָשָֽׁה׃{ס}
+בֶּן־אָדָ֗ם יֹ֠שְׁבֵ֠י הֶחֳרָב֨וֹת הָאֵ֜לֶּה עַל־אַדְמַ֤ת יִשְׂרָאֵל֙ אֹמְרִ֣ים לֵאמֹ֔ר אֶחָד֙ הָיָ֣ה אַבְרָהָ֔ם וַיִּירַ֖שׁ אֶת־הָאָ֑רֶץ וַאֲנַ֣חְנוּ רַבִּ֔ים לָ֛נוּ נִתְּנָ֥ה הָאָ֖רֶץ לְמוֹרָשָֽׁה׃ {ס}
 
 
 Son of man, they that inhabit those waste places of the land of Yisra᾽el speak, saying, Avraham was one man, and yet he inherited the land: but we are many; the land is given us for inheritance.
@@ -9363,7 +9363,7 @@ Son of man, they that inhabit those waste places of the land of Yisra᾽el speak
 [https://torahapp.org/share/book/Ezekiel/r/33:25](https://torahapp.org/share/book/Ezekiel/r/33:25)
 
 
-לָכֵן֩ אֱמֹ֨ר אֲלֵהֶ֜ם כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה עַל־הַדָּ֧ם׀תֹּאכֵ֛לוּ וְעֵינֵכֶ֛ם תִּשְׂא֥וּ אֶל־גִּלּוּלֵיכֶ֖ם וְדָ֣ם תִּשְׁפֹּ֑כוּ וְהָאָ֖רֶץ תִּירָֽשׁוּ׃
+לָכֵן֩ אֱמֹ֨ר אֲלֵהֶ֜ם כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה עַל־הַדָּ֧ם ׀ תֹּאכֵ֛לוּ וְעֵינֵכֶ֛ם תִּשְׂא֥וּ אֶל־גִּלּוּלֵיכֶ֖ם וְדָ֣ם תִּשְׁפֹּ֑כוּ וְהָאָ֖רֶץ תִּירָֽשׁוּ׃
 
 
 Therefore say to them, Thus says the Lord God; You eat with the blood, and lift up your eyes toward your idols, and shed blood: and shall you possess the land?
@@ -9374,7 +9374,7 @@ Therefore say to them, Thus says the Lord God; You eat with the blood, and lift 
 [https://torahapp.org/share/book/Ezekiel/r/33:26](https://torahapp.org/share/book/Ezekiel/r/33:26)
 
 
-עֲמַדְתֶּ֤ם עַֽל־חַרְבְּכֶם֙ עֲשִׂיתֶ֣ן תּוֹעֵבָ֔ה וְאִ֛ישׁ אֶת־אֵ֥שֶׁת רֵעֵ֖הוּ טִמֵּאתֶ֑ם וְהָאָ֖רֶץ תִּירָֽשׁוּ׃{ס}
+עֲמַדְתֶּ֤ם עַֽל־חַרְבְּכֶם֙ עֲשִׂיתֶ֣ן תּוֹעֵבָ֔ה וְאִ֛ישׁ אֶת־אֵ֥שֶׁת רֵעֵ֖הוּ טִמֵּאתֶ֑ם וְהָאָ֖רֶץ תִּירָֽשׁוּ׃ {ס}
 
 
 You stand upon your sword, you carry out disgusting deeds, and you defile every man his neighbour’s wife: and shall you possess the land?
@@ -9407,7 +9407,7 @@ For I will make the land most desolate, and the pride of her strength shall ceas
 [https://torahapp.org/share/book/Ezekiel/r/33:29](https://torahapp.org/share/book/Ezekiel/r/33:29)
 
 
-וְיָדְע֖וּ כִּֽי־אֲנִ֣י יְהֹוָ֑ה בְּתִתִּ֤י אֶת־הָאָ֙רֶץ֙ שְׁמָמָ֣ה וּמְשַׁמָּ֔ה עַ֥ל כׇּל־תּוֹעֲבֹתָ֖ם אֲשֶׁ֥ר עָשֽׂוּ׃{פ}
+וְיָדְע֖וּ כִּֽי־אֲנִ֣י יְהֹוָ֑ה בְּתִתִּ֤י אֶת־הָאָ֙רֶץ֙ שְׁמָמָ֣ה וּמְשַׁמָּ֔ה עַ֥ל כׇּל־תּוֹעֲבֹתָ֖ם אֲשֶׁ֥ר עָשֽׂוּ׃ {פ}
 
 
 Then shall they know that I am the Lord, when I have made the land a total blight because of their disgusting deeds which they have committed.
@@ -9451,7 +9451,7 @@ And, lo, thou art to them like a song for flutes by one who has a pleasant voice
 [https://torahapp.org/share/book/Ezekiel/r/33:33](https://torahapp.org/share/book/Ezekiel/r/33:33)
 
 
-וּבְבֹאָ֑הּ הִנֵּ֣ה בָאָ֔ה וְיָ֣דְע֔וּ כִּ֥י נָבִ֖יא הָיָ֥ה בְתוֹכָֽם׃{פ}
+וּבְבֹאָ֑הּ הִנֵּ֣ה בָאָ֔ה וְיָ֣דְע֔וּ כִּ֥י נָבִ֖יא הָיָ֥ה בְתוֹכָֽם׃ {פ}
 
 
 But when it comes to pass, (see, it is coming,) then they shall know that a prophet has been among them.
@@ -9476,7 +9476,7 @@ And the word of the Lord came to me, saying,
 [https://torahapp.org/share/book/Ezekiel/r/34:2](https://torahapp.org/share/book/Ezekiel/r/34:2)
 
 
-בֶּן־אָדָ֕ם הִנָּבֵ֖א עַל־רוֹעֵ֣י יִשְׂרָאֵ֑ל הִנָּבֵ֣א וְאָמַרְתָּ֩ אֲלֵיהֶ֨ם לָרֹעִ֜ים כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה ה֤וֹי רֹעֵֽי־יִשְׂרָאֵל֙ אֲשֶׁ֤ר הָיוּ֙ רֹעִ֣ים אוֹתָ֔ם הֲל֣וֹא הַצֹּ֔אן יִרְע֖וּ הָרֹעִֽים׃
+בֶּן־אָדָ֕ם הִנָּבֵ֖א עַל־רוֹעֵ֣י יִשְׂרָאֵ֑ל הִנָּבֵ֣א וְאָמַרְתָּ֩ אֲלֵיהֶ֨ם לָרֹעִ֜ים כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה ה֤וֹי רֹעֵֽי־יִשְׂרָאֵל֙ אֲשֶׁ֤ר הָיוּ֙ רֹעִ֣ים אוֹתָ֔ם הֲל֣וֹא הַצֹּ֔אן יִרְע֖וּ הָרֹעִֽים׃
 
 
 Son of man, prophesy against the shepherds of Yisra᾽el, prophesy, and say to them, to the shepherds, Thus says the Lord God; Woe to the shepherds of Yisra᾽el that have fed themselves! should not the shepherds feed the flocks?
@@ -9542,7 +9542,7 @@ Therefore, shepherds, hear the word of the Lord;
 [https://torahapp.org/share/book/Ezekiel/r/34:8](https://torahapp.org/share/book/Ezekiel/r/34:8)
 
 
-חַי־אָ֜נִי נְאֻ֣ם**׀** אֲדֹנָ֣י יֱהֹוִ֗ה אִם־לֹ֣א יַ֣עַן הֱיֽוֹת־צֹאנִ֣י׀לָבַ֡ז וַתִּהְיֶ֩ינָה֩ צֹאנִ֨י לְאׇכְלָ֜ה לְכׇל־חַיַּ֤ת הַשָּׂדֶה֙ מֵאֵ֣ין רֹעֶ֔ה וְלֹא־דָרְשׁ֥וּ רֹעַ֖י אֶת־צֹאנִ֑י וַיִּרְע֤וּ הָרֹעִים֙ אוֹתָ֔ם וְאֶת־צֹאנִ֖י לֹ֥א רָעֽוּ׃
+חַי־אָ֜נִי נְאֻ֣ם **׀** אֲדֹנָ֣י יֱהֹוִ֗ה אִם־לֹ֣א יַ֣עַן הֱיֽוֹת־צֹאנִ֣י ׀ לָבַ֡ז וַתִּהְיֶ֩ינָה֩ צֹאנִ֨י לְאׇכְלָ֜ה לְכׇל־חַיַּ֤ת הַשָּׂדֶה֙ מֵאֵ֣ין רֹעֶ֔ה וְלֹא־דָרְשׁ֥וּ רֹעַ֖י אֶת־צֹאנִ֑י וַיִּרְע֤וּ הָרֹעִים֙ אוֹתָ֔ם וְאֶת־צֹאנִ֖י לֹ֥א רָעֽוּ׃
 
 
 As I live, says the Lord God, surely since my flock has become a prey, and my sheep have become food for every beast of the field, because there was no shepherd, nor did my shepherds search for my flock, but the shepherds fed themselves, and fed not my flock;
@@ -9564,7 +9564,7 @@ therefore, O shepherds, hear the word of the Lord;
 [https://torahapp.org/share/book/Ezekiel/r/34:10](https://torahapp.org/share/book/Ezekiel/r/34:10)
 
 
-כֹּה־אָמַ֞ר אֲדֹנָ֣י יֱהֹוִ֗ה הִנְנִ֨י אֶֽל־הָרֹעִ֜ים וְֽדָרַשְׁתִּ֧י אֶת־צֹאנִ֣י מִיָּדָ֗ם וְהִשְׁבַּתִּים֙ מֵרְע֣וֹת צֹ֔אן וְלֹא־יִרְע֥וּ ע֛וֹד הָרֹעִ֖ים אוֹתָ֑ם וְהִצַּלְתִּ֤י צֹאנִי֙ מִפִּיהֶ֔ם וְלֹא־תִֽהְיֶ֥יןָ לָהֶ֖ם לְאׇכְלָֽה׃{ס}
+כֹּה־אָמַ֞ר אֲדֹנָ֣י יֱהֹוִ֗ה הִנְנִ֨י אֶֽל־הָרֹעִ֜ים וְֽדָרַשְׁתִּ֧י אֶת־צֹאנִ֣י מִיָּדָ֗ם וְהִשְׁבַּתִּים֙ מֵרְע֣וֹת צֹ֔אן וְלֹא־יִרְע֥וּ ע֛וֹד הָרֹעִ֖ים אוֹתָ֑ם וְהִצַּלְתִּ֤י צֹאנִי֙ מִפִּיהֶ֔ם וְלֹא־תִֽהְיֶ֥יןָ לָהֶ֖ם לְאׇכְלָֽה׃ {ס}
 
 
 thus says the Lord God; Behold, I am against the shepherds; and I will require my flock at their hand, and I will put an end to their feeding the sheep; nor shall the shepherds feed themselves any more; for I will deliver my flock from their mouth, that they may not be food for them.
@@ -9663,7 +9663,7 @@ Is it so small a thing to you that you have eaten up the good pasture, but you m
 [https://torahapp.org/share/book/Ezekiel/r/34:19](https://torahapp.org/share/book/Ezekiel/r/34:19)
 
 
-וְצֹאנִ֑י מִרְמַ֤ס רַגְלֵיכֶם֙ תִּרְעֶ֔ינָה וּמִרְפַּ֥שׂ רַגְלֵיכֶ֖ם תִּשְׁתֶּֽינָה׃{פ}
+וְצֹאנִ֑י מִרְמַ֤ס רַגְלֵיכֶם֙ תִּרְעֶ֔ינָה וּמִרְפַּ֥שׂ רַגְלֵיכֶ֖ם תִּשְׁתֶּֽינָה׃ {פ}
 
 
 And as for my sheep they eat that which you have trodden with your feet; and they drink that which you have fouled with your feet.
@@ -9795,7 +9795,7 @@ Thus shall they know that I the Lord their God am with them, and that they, the 
 [https://torahapp.org/share/book/Ezekiel/r/34:31](https://torahapp.org/share/book/Ezekiel/r/34:31)
 
 
-וְאַתֵּ֥ן צֹאנִ֛י צֹ֥אן מַרְעִיתִ֖י אָדָ֣ם אַתֶּ֑ם אֲנִי֙ אֱלֹ֣הֵיכֶ֔ם נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+וְאַתֵּ֥ן צֹאנִ֛י צֹ֥אן מַרְעִיתִ֖י אָדָ֣ם אַתֶּ֑ם אֲנִי֙ אֱלֹ֣הֵיכֶ֔ם נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 But you my flock, the flock of my pasture, are men, and I am your God, says the Lord God.
@@ -9908,7 +9908,7 @@ I will make thee perpetual desolations, and thy cities shall not have a restorat
 [https://torahapp.org/share/book/Ezekiel/r/35:10](https://torahapp.org/share/book/Ezekiel/r/35:10)
 
 
-יַ֣עַן אֲ֠מׇרְךָ֠ אֶת־שְׁנֵ֨י הַגּוֹיִ֜ם וְאֶת־שְׁתֵּ֧י הָאֲרָצ֛וֹת לִ֥י תִהְיֶ֖ינָה וִֽירַשְׁנ֑וּהָ וַיהֹוָ֖ה שָׁ֥ם הָיָֽה׃{ס}
+יַ֣עַן אֲ֠מׇרְךָ֠ אֶת־שְׁנֵ֨י הַגּוֹיִ֜ם וְאֶת־שְׁתֵּ֧י הָאֲרָצ֛וֹת לִ֥י תִהְיֶ֖ינָה וִֽירַשְׁנ֑וּהָ וַיהֹוָ֖ה שָׁ֥ם הָיָֽה׃ {ס}
 
 
 Because thou hast said, These two nations and these two countries shall be mine, and we will possess it; though the Lord was there:
@@ -9930,7 +9930,7 @@ therefore, as I live, says the Lord God, I will do according to thy anger, and a
 [https://torahapp.org/share/book/Ezekiel/r/35:12](https://torahapp.org/share/book/Ezekiel/r/35:12)
 
 
-וְֽיָדַעְתָּ֮ כִּ֣י אֲנִ֣י יְהֹוָה֒ שָׁמַ֣עְתִּי**׀** אֶת־כׇּל־נָאָֽצוֹתֶ֗יךָ אֲשֶׁ֥ר אָמַ֛רְתָּ עַל־הָרֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֣ר׀[שָׁמֵ֑מוּ] (שממה) לָ֥נוּ נִתְּנ֖וּ לְאׇכְלָֽה׃
+וְֽיָדַעְתָּ֮ כִּ֣י אֲנִ֣י יְהֹוָה֒ שָׁמַ֣עְתִּי **׀** אֶת־כׇּל־נָאָֽצוֹתֶ֗יךָ אֲשֶׁ֥ר אָמַ֛רְתָּ עַל־הָרֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֣ר ׀ [שָׁמֵ֑מוּ] (שממה) לָ֥נוּ נִתְּנ֖וּ לְאׇכְלָֽה׃
 
 
 And thou shalt know that I am the Lord, and that I have heard all thy blasphemies which thou hast spoken against the mountains of Yisra᾽el saying, They are laid desolate, they are given us to consume.
@@ -9941,7 +9941,7 @@ And thou shalt know that I am the Lord, and that I have heard all thy blasphemie
 [https://torahapp.org/share/book/Ezekiel/r/35:13](https://torahapp.org/share/book/Ezekiel/r/35:13)
 
 
-וַתַּגְדִּ֤ילוּ עָלַי֙ בְּפִיכֶ֔ם וְהַעְתַּרְתֶּ֥ם עָלַ֖י דִּבְרֵיכֶ֑ם אֲנִ֖י שָׁמָֽעְתִּי׃{ס}
+וַתַּגְדִּ֤ילוּ עָלַי֙ בְּפִיכֶ֔ם וְהַעְתַּרְתֶּ֥ם עָלַ֖י דִּבְרֵיכֶ֑ם אֲנִ֖י שָׁמָֽעְתִּי׃ {ס}
 
 
 Thus with your mouth you have boasted against me, and have multiplied your words against me: I have heard them.
@@ -9963,7 +9963,7 @@ Thus says the Lord God; When the whole earth rejoices, I will make thee desolate
 [https://torahapp.org/share/book/Ezekiel/r/35:15](https://torahapp.org/share/book/Ezekiel/r/35:15)
 
 
-כְּשִׂמְחָ֨תְךָ֜ לְנַחֲלַ֧ת בֵּֽית־יִשְׂרָאֵ֛ל עַ֥ל אֲשֶׁר־שָׁמֵ֖מָה כֵּ֣ן אֶעֱשֶׂה־לָּ֑ךְ שְׁמָמָ֨ה תִהְיֶ֤ה הַר־שֵׂעִיר֙ וְכׇל־אֱד֣וֹם כֻּלָּ֔הּ וְיָדְע֖וּ כִּי־אֲנִ֥י יְהֹוָֽה׃{פ}
+כְּשִׂמְחָ֨תְךָ֜ לְנַחֲלַ֧ת בֵּֽית־יִשְׂרָאֵ֛ל עַ֥ל אֲשֶׁר־שָׁמֵ֖מָה כֵּ֣ן אֶעֱשֶׂה־לָּ֑ךְ שְׁמָמָ֨ה תִהְיֶ֤ה הַר־שֵׂעִיר֙ וְכׇל־אֱד֣וֹם כֻּלָּ֔הּ וְיָדְע֖וּ כִּי־אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 As thou didst rejoice at the inheritance of the house of Yisra᾽el because it was desolate, so will I do to thee: thou shalt be desolate, O mount Se῾ir, and all Edom, all of it: and they shall know that I am the Lord.
@@ -10021,7 +10021,7 @@ therefore, you mountains of Yisra᾽el, hear the word of the Lord God; Thus says
 [https://torahapp.org/share/book/Ezekiel/r/36:5](https://torahapp.org/share/book/Ezekiel/r/36:5)
 
 
-לָכֵ֗ן כֹּה־אָמַר֮ אֲדֹנָ֣י יֱהֹוִה֒ אִם־לֹ֠א בְּאֵ֨שׁ קִנְאָתִ֥י דִבַּ֛רְתִּי עַל־שְׁאֵרִ֥ית הַגּוֹיִ֖ם וְעַל־אֱד֣וֹם כֻּלָּ֑א אֲשֶׁ֣ר נָתְנֽוּ־אֶת־אַרְצִ֣י׀לָ֠הֶ֠ם לְמ֨וֹרָשָׁ֜ה בְּשִׂמְחַ֤ת כׇּל־לֵבָב֙ בִּשְׁאָ֣ט נֶ֔פֶשׁ לְמַ֥עַן מִגְרָשָׁ֖הּ לָבַֽז׃
+לָכֵ֗ן כֹּה־אָמַר֮ אֲדֹנָ֣י יֱהֹוִה֒ אִם־לֹ֠א בְּאֵ֨שׁ קִנְאָתִ֥י דִבַּ֛רְתִּי עַל־שְׁאֵרִ֥ית הַגּוֹיִ֖ם וְעַל־אֱד֣וֹם כֻּלָּ֑א אֲשֶׁ֣ר נָתְנֽוּ־אֶת־אַרְצִ֣י ׀ לָ֠הֶ֠ם לְמ֨וֹרָשָׁ֜ה בְּשִׂמְחַ֤ת כׇּל־לֵבָב֙ בִּשְׁאָ֣ט נֶ֔פֶשׁ לְמַ֥עַן מִגְרָשָׁ֖הּ לָבַֽז׃
 
 
 therefore thus says the Lord God; Surely in the fire of my jealousy have I spoken against the residue of the nations, and against all Edom, who have appointed my land to themselves for a possession with the joy of all their heart, with disdainful minds, to cast it out for a prey.
@@ -10032,7 +10032,7 @@ therefore thus says the Lord God; Surely in the fire of my jealousy have I spoke
 [https://torahapp.org/share/book/Ezekiel/r/36:6](https://torahapp.org/share/book/Ezekiel/r/36:6)
 
 
-לָכֵ֕ן הִנָּבֵ֖א עַל־אַדְמַ֣ת יִשְׂרָאֵ֑ל וְאָמַרְתָּ֡ לֶהָרִ֣ים וְ֠לַגְּבָע֠וֹת לָאֲפִיקִ֨ים וְלַגֵּאָי֜וֹת כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה הִנְנִ֨י בְקִנְאָתִ֤י וּבַֽחֲמָתִי֙ דִּבַּ֔רְתִּי יַ֛עַן כְּלִמַּ֥ת גּוֹיִ֖ם נְשָׂאתֶֽם׃
+לָכֵ֕ן הִנָּבֵ֖א עַל־אַדְמַ֣ת יִשְׂרָאֵ֑ל וְאָמַרְתָּ֡ לֶהָרִ֣ים וְ֠לַגְּבָע֠וֹת לָאֲפִיקִ֨ים וְלַגֵּאָי֜וֹת כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה הִנְנִ֨י בְקִנְאָתִ֤י וּבַֽחֲמָתִי֙ דִּבַּ֔רְתִּי יַ֛עַן כְּלִמַּ֥ת גּוֹיִ֖ם נְשָׂאתֶֽם׃
 
 
 Prophesy therefore concerning the land of Yisra᾽el, and say to the mountains, and to the hills, to the water courses, and to the valleys saying, Thus says the Lord God; Behold, I have spoken in my jealousy and in my fury, because you have suffered the insult of the nations:
@@ -10098,7 +10098,7 @@ and I will multiply upon you man and beast; and they shall increase and bring fr
 [https://torahapp.org/share/book/Ezekiel/r/36:12](https://torahapp.org/share/book/Ezekiel/r/36:12)
 
 
-וְהוֹלַכְתִּי֩ עֲלֵיכֶ֨ם אָדָ֜ם אֶת־עַמִּ֤י יִשְׂרָאֵל֙ וִירֵשׁ֔וּךָ וְהָיִ֥יתָ לָהֶ֖ם לְנַחֲלָ֑ה וְלֹא־תוֹסִ֥ף ע֖וֹד לְשַׁכְּלָֽם׃{ס}
+וְהוֹלַכְתִּי֩ עֲלֵיכֶ֨ם אָדָ֜ם אֶת־עַמִּ֤י יִשְׂרָאֵל֙ וִירֵשׁ֔וּךָ וְהָיִ֥יתָ לָהֶ֖ם לְנַחֲלָ֑ה וְלֹא־תוֹסִ֥ף ע֖וֹד לְשַׁכְּלָֽם׃ {ס}
 
 
 And I will cause men to walk upon you, my people Yisra᾽el; and they shall possess thee, and thou shalt be their inheritance, and thou shalt no longer bereave them of children.
@@ -10131,7 +10131,7 @@ therefore thou shalt devour men no longer, nor any more bereave thy nations, say
 [https://torahapp.org/share/book/Ezekiel/r/36:15](https://torahapp.org/share/book/Ezekiel/r/36:15)
 
 
-וְלֹא־אַשְׁמִ֨יעַ אֵלַ֤יִךְ עוֹד֙ כְּלִמַּ֣ת הַגּוֹיִ֔ם וְחֶרְפַּ֥ת עַמִּ֖ים לֹ֣א תִשְׂאִי־ע֑וֹד (וגויך) [וְגוֹיַ֙יִךְ֙] לֹא־תַכְשִׁ֣לִי ע֔וֹד נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+וְלֹא־אַשְׁמִ֨יעַ אֵלַ֤יִךְ עוֹד֙ כְּלִמַּ֣ת הַגּוֹיִ֔ם וְחֶרְפַּ֥ת עַמִּ֖ים לֹ֣א תִשְׂאִי־ע֑וֹד (וגויך) [וְגוֹיַ֙יִךְ֙] לֹא־תַכְשִׁ֣לִי ע֔וֹד נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 Neither will I allow the insult of the nations to be heard any more against thee, nor shalt thou bear the reproach of peoples, any longer, nor shalt thou cause thy nations to stumble any more, says the Lord God.
@@ -10197,7 +10197,7 @@ And when they came to the nations, into which they came, they profaned my holy n
 [https://torahapp.org/share/book/Ezekiel/r/36:21](https://torahapp.org/share/book/Ezekiel/r/36:21)
 
 
-וָאֶחְמֹ֖ל עַל־שֵׁ֣ם קׇדְשִׁ֑י אֲשֶׁ֤ר חִלְּלֻ֙הוּ֙ בֵּ֣ית יִשְׂרָאֵ֔ל בַּגּוֹיִ֖ם אֲשֶׁר־בָּ֥אוּ שָֽׁמָּה׃{פ}
+וָאֶחְמֹ֖ל עַל־שֵׁ֣ם קׇדְשִׁ֑י אֲשֶׁ֤ר חִלְּלֻ֙הוּ֙ בֵּ֣ית יִשְׂרָאֵ֔ל בַּגּוֹיִ֖ם אֲשֶׁר־בָּ֥אוּ שָֽׁמָּה׃ {פ}
 
 
 But I had concern for my holy name, which the house of Yisra᾽el had profaned among the nations, into which they came.
@@ -10318,7 +10318,7 @@ Then shall you remember your evil ways, and your doings that were not good, and 
 [https://torahapp.org/share/book/Ezekiel/r/36:32](https://torahapp.org/share/book/Ezekiel/r/36:32)
 
 
-לֹ֧א לְמַעַנְכֶ֣ם אֲנִֽי־עֹשֶׂ֗ה נְאֻם֙ אֲדֹנָ֣י יֱהֹוִ֔ה יִוָּדַ֖ע לָכֶ֑ם בּ֧וֹשׁוּ וְהִכָּֽלְמ֛וּ מִדַּרְכֵיכֶ֖ם בֵּ֥ית יִשְׂרָאֵֽל׃{ס}
+לֹ֧א לְמַעַנְכֶ֣ם אֲנִֽי־עֹשֶׂ֗ה נְאֻם֙ אֲדֹנָ֣י יֱהֹוִ֔ה יִוָּדַ֖ע לָכֶ֑ם בּ֧וֹשׁוּ וְהִכָּֽלְמ֛וּ מִדַּרְכֵיכֶ֖ם בֵּ֥ית יִשְׂרָאֵֽל׃ {ס}
 
 
 Not for your sakes shall I do this, says the Lord God; let that be known to you. Be ashamed and confounded for your ways, O house of Yisra᾽el.
@@ -10362,7 +10362,7 @@ And they shall say, This land that was blighted is become like the garden of ῾
 [https://torahapp.org/share/book/Ezekiel/r/36:36](https://torahapp.org/share/book/Ezekiel/r/36:36)
 
 
-וְיָדְע֣וּ הַגּוֹיִ֗ם אֲשֶׁ֣ר יִֽשָּׁאֲרוּ֮ סְבִיבֽוֹתֵיכֶם֒ כִּ֣י**׀** אֲנִ֣י יְהֹוָ֗ה בָּנִ֙יתִי֙ הַנֶּ֣הֱרָס֔וֹת נָטַ֖עְתִּי הַנְּשַׁמָּ֑ה אֲנִ֥י יְהֹוָ֖ה דִּבַּ֥רְתִּי וְעָשִֽׂיתִי׃{ס}
+וְיָדְע֣וּ הַגּוֹיִ֗ם אֲשֶׁ֣ר יִֽשָּׁאֲרוּ֮ סְבִיבֽוֹתֵיכֶם֒ כִּ֣י **׀** אֲנִ֣י יְהֹוָ֗ה בָּנִ֙יתִי֙ הַנֶּ֣הֱרָס֔וֹת נָטַ֖עְתִּי הַנְּשַׁמָּ֑ה אֲנִ֥י יְהֹוָ֖ה דִּבַּ֥רְתִּי וְעָשִֽׂיתִי׃ {ס}
 
 
 Then the nations that are left round about you shall know that I the Lord have rebuilt the ruined places, and have replanted that which was blighted: I the Lord have spoken it, and I will do it.
@@ -10384,7 +10384,7 @@ Thus says the Lord God; moreover, this request I will grant to the house of Yisr
 [https://torahapp.org/share/book/Ezekiel/r/36:38](https://torahapp.org/share/book/Ezekiel/r/36:38)
 
 
-כְּצֹ֣אן קׇדָשִׁ֗ים כְּצֹ֤אן יְרוּשָׁלַ֙͏ִם֙ בְּמ֣וֹעֲדֶ֔יהָ כֵּ֤ן תִּֽהְיֶ֙ינָה֙ הֶעָרִ֣ים הֶחֳרֵב֔וֹת מְלֵא֖וֹת צֹ֣אן אָדָ֑ם וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהֹוָֽה׃{פ}
+כְּצֹ֣אן קׇדָשִׁ֗ים כְּצֹ֤אן יְרוּשָׁלַ֙͏ִם֙ בְּמ֣וֹעֲדֶ֔יהָ כֵּ֤ן תִּֽהְיֶ֙ינָה֙ הֶעָרִ֣ים הֶחֳרֵב֔וֹת מְלֵא֖וֹת צֹ֣אן אָדָ֑ם וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהֹוָֽה׃ {פ}
 
 
 Like the flock of sacrifices, like the flock of Yerushalayim in her appointed times; so shall the waste cities be filled with flocks of men: and they shall know that I am the Lord.
@@ -10409,7 +10409,7 @@ The hand of the Lord was upon me, and carried me out in the spirit of the Lord, 
 [https://torahapp.org/share/book/Ezekiel/r/37:2](https://torahapp.org/share/book/Ezekiel/r/37:2)
 
 
-וְהֶעֱבִירַ֥נִי עֲלֵיהֶ֖ם סָבִ֣יב׀סָבִ֑יב וְהִנֵּ֨ה רַבּ֤וֹת מְאֹד֙ עַל־פְּנֵ֣י הַבִּקְעָ֔ה וְהִנֵּ֖ה יְבֵשׁ֥וֹת מְאֹֽד׃
+וְהֶעֱבִירַ֥נִי עֲלֵיהֶ֖ם סָבִ֣יב ׀ סָבִ֑יב וְהִנֵּ֨ה רַבּ֤וֹת מְאֹד֙ עַל־פְּנֵ֣י הַבִּקְעָ֔ה וְהִנֵּ֖ה יְבֵשׁ֥וֹת מְאֹֽד׃
 
 
 and he caused me to pass by them round about: and, behold, there were very many in the open valley; and, lo, they were very dry.
@@ -10486,7 +10486,7 @@ And as I beheld, lo, the sinews and the flesh came up on them, and the skin cove
 [https://torahapp.org/share/book/Ezekiel/r/37:9](https://torahapp.org/share/book/Ezekiel/r/37:9)
 
 
-וַיֹּ֣אמֶר אֵלַ֔י הִנָּבֵ֖א אֶל־הָר֑וּחַ הִנָּבֵ֣א בֶן־אָ֠דָ֠ם וְאָמַרְתָּ֨ אֶל־הָר֜וּחַ{ס}כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה מֵאַרְבַּ֤ע רוּחוֹת֙ בֹּ֣אִי הָר֔וּחַ וּפְחִ֛י בַּהֲרוּגִ֥ים הָאֵ֖לֶּה וְיִֽחְיֽוּ׃
+וַיֹּ֣אמֶר אֵלַ֔י הִנָּבֵ֖א אֶל־הָר֑וּחַ הִנָּבֵ֣א בֶן־אָ֠דָ֠ם וְאָמַרְתָּ֨ אֶל־הָר֜וּחַ {ס} כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה מֵאַרְבַּ֤ע רוּחוֹת֙ בֹּ֣אִי הָר֔וּחַ וּפְחִ֛י בַּהֲרוּגִ֥ים הָאֵ֖לֶּה וְיִֽחְיֽוּ׃
 
 
 Then he said to me, Prophesy to the breath, prophesy, son of man, and say to the breath, Thus says the Lord God; Come from the four winds, O breath, and breathe upon these slain, that they may live.
@@ -10541,7 +10541,7 @@ And you shall know that I am the Lord, when I have opened your graves, O my peop
 [https://torahapp.org/share/book/Ezekiel/r/37:14](https://torahapp.org/share/book/Ezekiel/r/37:14)
 
 
-וְנָתַתִּ֨י רוּחִ֤י בָכֶם֙ וִחְיִיתֶ֔ם וְהִנַּחְתִּ֥י אֶתְכֶ֖ם עַל־אַדְמַתְכֶ֑ם וִידַעְתֶּ֞ם כִּֽי־אֲנִ֧י יְהֹוָ֛ה דִּבַּ֥רְתִּי וְעָשִׂ֖יתִי נְאֻם־יְהֹוָֽה׃{פ}
+וְנָתַתִּ֨י רוּחִ֤י בָכֶם֙ וִחְיִיתֶ֔ם וְהִנַּחְתִּ֥י אֶתְכֶ֖ם עַל־אַדְמַתְכֶ֑ם וִידַעְתֶּ֞ם כִּֽי־אֲנִ֧י יְהֹוָ֛ה דִּבַּ֥רְתִּי וְעָשִׂ֖יתִי נְאֻם־יְהֹוָֽה׃ {פ}
 
 
 and I shall put my spirit in you, and you shall live, and I shall place you in your own land: then you shall know that I the Lord have spoken, and performed it, says the Lord.
@@ -10695,7 +10695,7 @@ And my tabernacle shall be with them: and I will be their God, and they shall be
 [https://torahapp.org/share/book/Ezekiel/r/37:28](https://torahapp.org/share/book/Ezekiel/r/37:28)
 
 
-וְיָֽדְעוּ֙ הַגּוֹיִ֔ם כִּ֚י אֲנִ֣י יְהֹוָ֔ה מְקַדֵּ֖שׁ אֶת־יִשְׂרָאֵ֑ל בִּהְי֧וֹת מִקְדָּשִׁ֛י בְּתוֹכָ֖ם לְעוֹלָֽם׃{פ}
+וְיָֽדְעוּ֙ הַגּוֹיִ֔ם כִּ֚י אֲנִ֣י יְהֹוָ֔ה מְקַדֵּ֖שׁ אֶת־יִשְׂרָאֵ֑ל בִּהְי֧וֹת מִקְדָּשִׁ֛י בְּתוֹכָ֖ם לְעוֹלָֽם׃ {פ}
 
 
 Then the nations shall know that I the Lord do sanctify Yisra᾽el, when my sanctuary shall be in the midst of them for evermore.
@@ -10786,7 +10786,7 @@ Be thou prepared, and prepare for thyself, thou, and all thy company that are as
 [https://torahapp.org/share/book/Ezekiel/r/38:8](https://torahapp.org/share/book/Ezekiel/r/38:8)
 
 
-מִיָּמִ֣ים רַבִּים֮ תִּפָּקֵד֒ בְּאַחֲרִ֨ית הַשָּׁנִ֜ים תָּב֣וֹא**׀** אֶל־אֶ֣רֶץ**׀** מְשׁוֹבֶ֣בֶת מֵחֶ֗רֶב מְקֻבֶּ֙צֶת֙ מֵעַמִּ֣ים רַבִּ֔ים עַ֚ל הָרֵ֣י יִשְׂרָאֵ֔ל אֲשֶׁר־הָי֥וּ לְחׇרְבָּ֖ה תָּמִ֑יד וְהִיא֙ מֵעַמִּ֣ים הוּצָ֔אָה וְיָשְׁב֥וּ לָבֶ֖טַח כֻּלָּֽם׃
+מִיָּמִ֣ים רַבִּים֮ תִּפָּקֵד֒ בְּאַחֲרִ֨ית הַשָּׁנִ֜ים תָּב֣וֹא **׀** אֶל־אֶ֣רֶץ **׀** מְשׁוֹבֶ֣בֶת מֵחֶ֗רֶב מְקֻבֶּ֙צֶת֙ מֵעַמִּ֣ים רַבִּ֔ים עַ֚ל הָרֵ֣י יִשְׂרָאֵ֔ל אֲשֶׁר־הָי֥וּ לְחׇרְבָּ֖ה תָּמִ֑יד וְהִיא֙ מֵעַמִּ֣ים הוּצָ֔אָה וְיָשְׁב֥וּ לָבֶ֖טַח כֻּלָּֽם׃
 
 
 After many days thou shalt be called upon: in the latter years thou shalt come against the land that is brought back from the sword, and is gathered out of many peoples against the mountains of Yisra᾽el, which have been a continual waste: but it is brought out of the nations, and they dwell safely all of them.
@@ -10797,7 +10797,7 @@ After many days thou shalt be called upon: in the latter years thou shalt come a
 [https://torahapp.org/share/book/Ezekiel/r/38:9](https://torahapp.org/share/book/Ezekiel/r/38:9)
 
 
-וְעָלִ֙יתָ֙ כַּשֹּׁאָ֣ה תָב֔וֹא כֶּעָנָ֛ן לְכַסּ֥וֹת הָאָ֖רֶץ תִּֽהְיֶ֑ה אַתָּה֙ וְכׇל־אֲגַפֶּ֔יךָ וְעַמִּ֥ים רַבִּ֖ים אוֹתָֽךְ׃{ס}
+וְעָלִ֙יתָ֙ כַּשֹּׁאָ֣ה תָב֔וֹא כֶּעָנָ֛ן לְכַסּ֥וֹת הָאָ֖רֶץ תִּֽהְיֶ֑ה אַתָּה֙ וְכׇל־אֲגַפֶּ֔יךָ וְעַמִּ֥ים רַבִּ֖ים אוֹתָֽךְ׃ {ס}
 
 
 Thou shalt ascend and come like a storm, thou shalt be like a cloud to cover the land, thou, and all thy bands, and many peoples with thee.
@@ -10808,7 +10808,7 @@ Thou shalt ascend and come like a storm, thou shalt be like a cloud to cover the
 [https://torahapp.org/share/book/Ezekiel/r/38:10](https://torahapp.org/share/book/Ezekiel/r/38:10)
 
 
-כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יֱהֹוִ֑ה וְהָיָ֣ה**׀** בַּיּ֣וֹם הַה֗וּא יַעֲל֤וּ דְבָרִים֙ עַל־לְבָבֶ֔ךָ וְחָשַׁבְתָּ֖ מַחֲשֶׁ֥בֶת רָעָֽה׃
+כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יֱהֹוִ֑ה וְהָיָ֣ה **׀** בַּיּ֣וֹם הַה֗וּא יַעֲל֤וּ דְבָרִים֙ עַל־לְבָבֶ֔ךָ וְחָשַׁבְתָּ֖ מַחֲשֶׁ֥בֶת רָעָֽה׃
 
 
 Thus says the Lord God; It shall come to pass on that day, that things shall come into thy mind, and thou shalt think an evil scheme:
@@ -10841,7 +10841,7 @@ to take a spoil, and to take a prey; to turn thy hand against the waste places t
 [https://torahapp.org/share/book/Ezekiel/r/38:13](https://torahapp.org/share/book/Ezekiel/r/38:13)
 
 
-שְׁבָ֡א וּ֠דְדָ֠ן וְסֹחֲרֵ֨י תַרְשִׁ֤ישׁ וְכׇל־כְּפִירֶ֙יהָ֙ יֹאמְר֣וּ לְךָ֔ הֲלִשְׁלֹ֤ל שָׁלָל֙ אַתָּ֣ה בָ֔א הֲלָבֹ֥ז בַּ֖ז הִקְהַ֣לְתָּ קְהָלֶ֑ךָ לָשֵׂ֣את**׀** כֶּ֣סֶף וְזָהָ֗ב לָקַ֙חַת֙ מִקְנֶ֣ה וְקִנְיָ֔ן לִשְׁלֹ֖ל שָׁלָ֥ל גָּדֽוֹל׃{ס}
+שְׁבָ֡א וּ֠דְדָ֠ן וְסֹחֲרֵ֨י תַרְשִׁ֤ישׁ וְכׇל־כְּפִירֶ֙יהָ֙ יֹאמְר֣וּ לְךָ֔ הֲלִשְׁלֹ֤ל שָׁלָל֙ אַתָּ֣ה בָ֔א הֲלָבֹ֥ז בַּ֖ז הִקְהַ֣לְתָּ קְהָלֶ֑ךָ לָשֵׂ֣את **׀** כֶּ֣סֶף וְזָהָ֗ב לָקַ֙חַת֙ מִקְנֶ֣ה וְקִנְיָ֔ן לִשְׁלֹ֖ל שָׁלָ֥ל גָּדֽוֹל׃ {ס}
 
 
 Sheva, and Dedan, and the merchants of Tarshish, with all its young lions, shall say to thee. Art thou come to take a spoil? hast thou gathered thy company to take a prey? to carry away silver and gold, to take away cattle and goods, to take a great spoil?
@@ -10852,7 +10852,7 @@ Sheva, and Dedan, and the merchants of Tarshish, with all its young lions, shall
 [https://torahapp.org/share/book/Ezekiel/r/38:14](https://torahapp.org/share/book/Ezekiel/r/38:14)
 
 
-לָכֵן֙ הִנָּבֵ֣א בֶן־אָדָ֔ם וְאָמַרְתָּ֣ לְג֔וֹג כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יֱהֹוִ֑ה הֲל֣וֹא**׀** בַּיּ֣וֹם הַה֗וּא בְּשֶׁ֨בֶת עַמִּ֧י יִשְׂרָאֵ֛ל לָבֶ֖טַח תֵּדָֽע׃
+לָכֵן֙ הִנָּבֵ֣א בֶן־אָדָ֔ם וְאָמַרְתָּ֣ לְג֔וֹג כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יֱהֹוִ֑ה הֲל֣וֹא **׀** בַּיּ֣וֹם הַה֗וּא בְּשֶׁ֨בֶת עַמִּ֧י יִשְׂרָאֵ֛ל לָבֶ֖טַח תֵּדָֽע׃
 
 
 Therefore, son of man, prophesy and say to Gog, Thus says the Lord God; In that day when my people of Yisra᾽el dwell safely, shalt thou not know it?
@@ -10874,7 +10874,7 @@ And thou shalt come from thy place out of the far sides of the north, thou, and 
 [https://torahapp.org/share/book/Ezekiel/r/38:16](https://torahapp.org/share/book/Ezekiel/r/38:16)
 
 
-וְעָלִ֙יתָ֙ עַל־עַמִּ֣י יִשְׂרָאֵ֔ל כֶּעָנָ֖ן לְכַסּ֣וֹת הָאָ֑רֶץ בְּאַחֲרִ֨ית הַיָּמִ֜ים תִּהְיֶ֗ה וַהֲבִאוֹתִ֙יךָ֙ עַל־אַרְצִ֔י לְמַ֩עַן֩ דַּ֨עַת הַגּוֹיִ֜ם אֹתִ֗י בְּהִקָּדְשִׁ֥י בְךָ֛ לְעֵינֵיהֶ֖ם גּֽוֹג׃{ס}
+וְעָלִ֙יתָ֙ עַל־עַמִּ֣י יִשְׂרָאֵ֔ל כֶּעָנָ֖ן לְכַסּ֣וֹת הָאָ֑רֶץ בְּאַחֲרִ֨ית הַיָּמִ֜ים תִּהְיֶ֗ה וַהֲבִאוֹתִ֙יךָ֙ עַל־אַרְצִ֔י לְמַ֩עַן֩ דַּ֨עַת הַגּוֹיִ֜ם אֹתִ֗י בְּהִקָּדְשִׁ֥י בְךָ֛ לְעֵינֵיהֶ֖ם גּֽוֹג׃ {ס}
 
 
 and thou shalt come up against my people of Yisra᾽el, like a cloud to cover the land; it shall be in the latter days, and I will bring thee against my land, that the nations may know me, when I shall be sanctified by thee, O Gog, before their eyes.
@@ -10885,7 +10885,7 @@ and thou shalt come up against my people of Yisra᾽el, like a cloud to cover th
 [https://torahapp.org/share/book/Ezekiel/r/38:17](https://torahapp.org/share/book/Ezekiel/r/38:17)
 
 
-כֹּה־אָמַ֞ר אֲדֹנָ֣י יֱהֹוִ֗ה הַאַתָּה־ה֨וּא אֲשֶׁר־דִּבַּ֜רְתִּי בְּיָמִ֣ים קַדְמוֹנִ֗ים בְּיַד֙ עֲבָדַי֙ נְבִיאֵ֣י יִשְׂרָאֵ֔ל הַֽנִּבְּאִ֛ים בַּיָּמִ֥ים הָהֵ֖ם שָׁנִ֑ים לְהָבִ֥יא אֹתְךָ֖ עֲלֵיהֶֽם׃{ס}
+כֹּה־אָמַ֞ר אֲדֹנָ֣י יֱהֹוִ֗ה הַאַתָּה־ה֨וּא אֲשֶׁר־דִּבַּ֜רְתִּי בְּיָמִ֣ים קַדְמוֹנִ֗ים בְּיַד֙ עֲבָדַי֙ נְבִיאֵ֣י יִשְׂרָאֵ֔ל הַֽנִּבְּאִ֛ים בַּיָּמִ֥ים הָהֵ֖ם שָׁנִ֑ים לְהָבִ֥יא אֹתְךָ֖ עֲלֵיהֶֽם׃ {ס}
 
 
 Thus says the Lord God; Art thou he of whom I have spoken in old time by my servants the prophets of Yisra᾽el, who prophesied in those days for many years that I would bring thee against them?
@@ -10896,7 +10896,7 @@ Thus says the Lord God; Art thou he of whom I have spoken in old time by my serv
 [https://torahapp.org/share/book/Ezekiel/r/38:18](https://torahapp.org/share/book/Ezekiel/r/38:18)
 
 
-וְהָיָ֣ה**׀** בַּיּ֣וֹם הַה֗וּא בְּי֨וֹם בּ֥וֹא גוֹג֙ עַל־אַדְמַ֣ת יִשְׂרָאֵ֔ל נְאֻ֖ם אֲדֹנָ֣י יֱהֹוִ֑ה תַּעֲלֶ֥ה חֲמָתִ֖י בְּאַפִּֽי׃
+וְהָיָ֣ה **׀** בַּיּ֣וֹם הַה֗וּא בְּי֨וֹם בּ֥וֹא גוֹג֙ עַל־אַדְמַ֣ת יִשְׂרָאֵ֔ל נְאֻ֖ם אֲדֹנָ֣י יֱהֹוִ֑ה תַּעֲלֶ֥ה חֲמָתִ֖י בְּאַפִּֽי׃
 
 
 And it shall come to pass on that day, when Gog shall come against the land of Yisra᾽el, says the Lord God, that my fury shall glare out.
@@ -10907,7 +10907,7 @@ And it shall come to pass on that day, when Gog shall come against the land of Y
 [https://torahapp.org/share/book/Ezekiel/r/38:19](https://torahapp.org/share/book/Ezekiel/r/38:19)
 
 
-וּבְקִנְאָתִ֥י בְאֵשׁ־עֶבְרָתִ֖י דִּבַּ֑רְתִּי אִם־לֹ֣א**׀** בַּיּ֣וֹם הַה֗וּא יִֽהְיֶה֙ רַ֣עַשׁ גָּד֔וֹל עַ֖ל אַדְמַ֥ת יִשְׂרָאֵֽל׃
+וּבְקִנְאָתִ֥י בְאֵשׁ־עֶבְרָתִ֖י דִּבַּ֑רְתִּי אִם־לֹ֣א **׀** בַּיּ֣וֹם הַה֗וּא יִֽהְיֶה֙ רַ֣עַשׁ גָּד֔וֹל עַ֖ל אַדְמַ֥ת יִשְׂרָאֵֽל׃
 
 
 For in my jealousy and in the fire of my anger have I spoken saying, Surely in that day there shall be a great shaking in the land of Yisra᾽el;
@@ -10951,7 +10951,7 @@ And I will contend with him by pestilence and by blood; and I will rain down upo
 [https://torahapp.org/share/book/Ezekiel/r/38:23](https://torahapp.org/share/book/Ezekiel/r/38:23)
 
 
-וְהִתְגַּדִּלְתִּי֙ וְהִתְקַדִּשְׁתִּ֔י וְנ֣וֹדַעְתִּ֔י לְעֵינֵ֖י גּוֹיִ֣ם רַבִּ֑ים וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהֹוָֽה׃{ס}
+וְהִתְגַּדִּלְתִּי֙ וְהִתְקַדִּשְׁתִּ֔י וְנ֣וֹדַעְתִּ֔י לְעֵינֵ֖י גּוֹיִ֣ם רַבִּ֑ים וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהֹוָֽה׃ {ס}
 
 
 Thus will I magnify myself and sanctify myself; and I will make myself known in the eyes of many nations, and they shall know that I am the Lord.
@@ -11053,7 +11053,7 @@ Behold, it comes, and it is accomplished, says the Lord God; this is the day of 
 [https://torahapp.org/share/book/Ezekiel/r/39:9](https://torahapp.org/share/book/Ezekiel/r/39:9)
 
 
-וְֽיָצְא֞וּ יֹשְׁבֵ֣י**׀** עָרֵ֣י יִשְׂרָאֵ֗ל וּבִעֲר֡וּ וְ֠הִשִּׂ֠יקוּ בְּנֶ֨שֶׁק וּמָגֵ֤ן וְצִנָּה֙ בְּקֶ֣שֶׁת וּבְחִצִּ֔ים וּבְמַקֵּ֥ל יָ֖ד וּבְרֹ֑מַח וּבִעֲר֥וּ בָהֶ֛ם אֵ֖שׁ שֶׁ֥בַע שָׁנִֽים׃
+וְֽיָצְא֞וּ יֹשְׁבֵ֣י **׀** עָרֵ֣י יִשְׂרָאֵ֗ל וּבִעֲר֡וּ וְ֠הִשִּׂ֠יקוּ בְּנֶ֨שֶׁק וּמָגֵ֤ן וְצִנָּה֙ בְּקֶ֣שֶׁת וּבְחִצִּ֔ים וּבְמַקֵּ֥ל יָ֖ד וּבְרֹ֑מַח וּבִעֲר֥וּ בָהֶ֛ם אֵ֖שׁ שֶׁ֥בַע שָׁנִֽים׃
 
 
 And they that dwell in the cities of Yisra᾽el shall go forth, and shall set fire to the weapons, and burn them, both shield and buckler, bow and arrows, and the staves, and the spears, and they shall make fires with them for seven years.
@@ -11064,7 +11064,7 @@ And they that dwell in the cities of Yisra᾽el shall go forth, and shall set fi
 [https://torahapp.org/share/book/Ezekiel/r/39:10](https://torahapp.org/share/book/Ezekiel/r/39:10)
 
 
-וְלֹא־יִשְׂא֨וּ עֵצִ֜ים מִן־הַשָּׂדֶ֗ה וְלֹ֤א יַחְטְבוּ֙ מִן־הַיְּעָרִ֔ים כִּ֥י בַנֶּ֖שֶׁק יְבַעֲרוּ־אֵ֑שׁ וְשָׁלְל֣וּ אֶת־שֹׁלְלֵיהֶ֗ם וּבָֽזְזוּ֙ אֶת־בֹּ֣זְזֵיהֶ֔ם נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{ס}
+וְלֹא־יִשְׂא֨וּ עֵצִ֜ים מִן־הַשָּׂדֶ֗ה וְלֹ֤א יַחְטְבוּ֙ מִן־הַיְּעָרִ֔ים כִּ֥י בַנֶּ֖שֶׁק יְבַעֲרוּ־אֵ֑שׁ וְשָׁלְל֣וּ אֶת־שֹׁלְלֵיהֶ֗ם וּבָֽזְזוּ֙ אֶת־בֹּ֣זְזֵיהֶ֔ם נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {ס}
 
 
 So that they shall take no wood out of the field, nor cut down any out of the forests; for they shall make fire with the weapons: and they shall spoil those that spoiled them, and rob those that robbed them, says the Lord God.
@@ -11075,7 +11075,7 @@ So that they shall take no wood out of the field, nor cut down any out of the fo
 [https://torahapp.org/share/book/Ezekiel/r/39:11](https://torahapp.org/share/book/Ezekiel/r/39:11)
 
 
-וְהָיָ֣ה בַיּ֣וֹם הַה֡וּא אֶתֵּ֣ן לְגוֹג֩׀מְקֽוֹם־שָׁ֨ם קֶ֜בֶר בְּיִשְׂרָאֵ֗ל גֵּ֤י הָעֹֽבְרִים֙ קִדְמַ֣ת הַיָּ֔ם וְחֹסֶ֥מֶת הִ֖יא אֶת־הָעֹֽבְרִ֑ים וְקָ֣בְרוּ שָׁ֗ם אֶת־גּוֹג֙ וְאֶת־כׇּל־הֲמוֹנֹ֔ה וְקָ֣רְא֔וּ גֵּ֖יא הֲמ֥וֹן גּֽוֹג׃
+וְהָיָ֣ה בַיּ֣וֹם הַה֡וּא אֶתֵּ֣ן לְגוֹג֩ ׀ מְקֽוֹם־שָׁ֨ם קֶ֜בֶר בְּיִשְׂרָאֵ֗ל גֵּ֤י הָעֹֽבְרִים֙ קִדְמַ֣ת הַיָּ֔ם וְחֹסֶ֥מֶת הִ֖יא אֶת־הָעֹֽבְרִ֑ים וְקָ֣בְרוּ שָׁ֗ם אֶת־גּוֹג֙ וְאֶת־כׇּל־הֲמוֹנֹ֔ה וְקָ֣רְא֔וּ גֵּ֖יא הֲמ֥וֹן גּֽוֹג׃
 
 
 And it shall come to pass on that day, that I will give to Gog a place for burial in Yisra᾽el, the valley of those who travel to the east of the sea: and it shall block the path of the travellers: and there shall they bury Gog and all his multitude: and they shall call it The Valley of Hamon-gog (the Multitude of Gog).
@@ -11130,7 +11130,7 @@ And the rangers that pass through the land, when any sees a human bone, then sha
 [https://torahapp.org/share/book/Ezekiel/r/39:16](https://torahapp.org/share/book/Ezekiel/r/39:16)
 
 
-וְגַ֥ם שֶׁם־עִ֛יר הֲמוֹנָ֖הֿ וְטִהֲר֥וּ הָאָֽרֶץ׃{פ}
+וְגַ֥ם שֶׁם־עִ֛יר הֲמוֹנָ֖הֿ וְטִהֲר֥וּ הָאָֽרֶץ׃ {פ}
 
 
 And also the name of the city shall be Hamona. Thus shall they cleanse the land.
@@ -11141,7 +11141,7 @@ And also the name of the city shall be Hamona. Thus shall they cleanse the land.
 [https://torahapp.org/share/book/Ezekiel/r/39:17](https://torahapp.org/share/book/Ezekiel/r/39:17)
 
 
-וְאַתָּ֨ה בֶן־אָדָ֜ם כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה אֱמֹר֩ לְצִפּ֨וֹר כׇּל־כָּנָ֜ף וּלְכֹ֣ל**׀** חַיַּ֣ת הַשָּׂדֶ֗ה הִקָּבְצ֤וּ וָבֹ֙אוּ֙ הֵאָסְפ֣וּ מִסָּבִ֔יב עַל־זִבְחִ֗י אֲשֶׁ֨ר אֲנִ֜י זֹבֵ֤חַ לָכֶם֙ זֶ֣בַח גָּד֔וֹל עַ֖ל הָרֵ֣י יִשְׂרָאֵ֑ל וַאֲכַלְתֶּ֥ם בָּשָׂ֖ר וּשְׁתִ֥יתֶם דָּֽם׃
+וְאַתָּ֨ה בֶן־אָדָ֜ם כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה אֱמֹר֩ לְצִפּ֨וֹר כׇּל־כָּנָ֜ף וּלְכֹ֣ל **׀** חַיַּ֣ת הַשָּׂדֶ֗ה הִקָּבְצ֤וּ וָבֹ֙אוּ֙ הֵאָסְפ֣וּ מִסָּבִ֔יב עַל־זִבְחִ֗י אֲשֶׁ֨ר אֲנִ֜י זֹבֵ֤חַ לָכֶם֙ זֶ֣בַח גָּד֔וֹל עַ֖ל הָרֵ֣י יִשְׂרָאֵ֑ל וַאֲכַלְתֶּ֥ם בָּשָׂ֖ר וּשְׁתִ֥יתֶם דָּֽם׃
 
 
 And, thou son of man, thus says the Lord God; Speak to every feathered bird, and to every beast of the field, Assemble yourselves, and come; gather yourselves on every side to my festive meal that I prepare for you, a great feast upon the mountains of Yisra᾽el, that you may eat meat, and drink blood.
@@ -11218,7 +11218,7 @@ And the nations shall know that the house of Yisra᾽el went into exile for thei
 [https://torahapp.org/share/book/Ezekiel/r/39:24](https://torahapp.org/share/book/Ezekiel/r/39:24)
 
 
-כְּטֻמְאָתָ֥ם וּכְפִשְׁעֵיהֶ֖ם עָשִׂ֣יתִי אֹתָ֑ם וָאַסְתִּ֥ר פָּנַ֖י מֵהֶֽם׃{ס}
+כְּטֻמְאָתָ֥ם וּכְפִשְׁעֵיהֶ֖ם עָשִׂ֣יתִי אֹתָ֑ם וָאַסְתִּ֥ר פָּנַ֖י מֵהֶֽם׃ {ס}
 
 
 According to their uncleanness and according to their transgressions have I done to them, and I hid my face from them.
@@ -11273,7 +11273,7 @@ then shall they know that I am the Lord their God, who caused them to be led int
 [https://torahapp.org/share/book/Ezekiel/r/39:29](https://torahapp.org/share/book/Ezekiel/r/39:29)
 
 
-וְלֹא־אַסְתִּ֥יר ע֛וֹד פָּנַ֖י מֵהֶ֑ם אֲשֶׁ֨ר שָׁפַ֤כְתִּי אֶת־רוּחִי֙ עַל־בֵּ֣ית יִשְׂרָאֵ֔ל נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+וְלֹא־אַסְתִּ֥יר ע֛וֹד פָּנַ֖י מֵהֶ֑ם אֲשֶׁ֨ר שָׁפַ֤כְתִּי אֶת־רוּחִי֙ עַל־בֵּ֣ית יִשְׂרָאֵ֔ל נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 Nor will I hide my face any more from them: for I have poured out my spirit upon the house of Yisra᾽el, says the Lord God.
@@ -11287,7 +11287,7 @@ Nor will I hide my face any more from them: for I have poured out my spirit upon
 [https://torahapp.org/share/book/Ezekiel/r/40:1](https://torahapp.org/share/book/Ezekiel/r/40:1)
 
 
-בְּעֶשְׂרִ֣ים וְחָמֵ֣שׁ שָׁנָ֣ה לְ֠גָלוּתֵ֠נוּ בְּרֹ֨אשׁ הַשָּׁנָ֜ה בֶּעָשׂ֣וֹר לַחֹ֗דֶשׁ בְּאַרְבַּ֤ע עֶשְׂרֵה֙ שָׁנָ֔ה אַחַ֕ר אֲשֶׁ֥ר הֻכְּתָ֖ה הָעִ֑יר בְּעֶ֣צֶם**׀** הַיּ֣וֹם הַזֶּ֗ה הָיְתָ֤ה עָלַי֙ יַד־יְהֹוָ֔ה וַיָּבֵ֥א אֹתִ֖י שָֽׁמָּה׃
+בְּעֶשְׂרִ֣ים וְחָמֵ֣שׁ שָׁנָ֣ה לְ֠גָלוּתֵ֠נוּ בְּרֹ֨אשׁ הַשָּׁנָ֜ה בֶּעָשׂ֣וֹר לַחֹ֗דֶשׁ בְּאַרְבַּ֤ע עֶשְׂרֵה֙ שָׁנָ֔ה אַחַ֕ר אֲשֶׁ֥ר הֻכְּתָ֖ה הָעִ֑יר בְּעֶ֣צֶם **׀** הַיּ֣וֹם הַזֶּ֗ה הָיְתָ֤ה עָלַי֙ יַד־יְהֹוָ֔ה וַיָּבֵ֥א אֹתִ֖י שָֽׁמָּה׃
 
 
 In the twenty-fifth year of our exile, in the beginning of the year, on the tenth day of the month, in the fourteenth year after the city was smitten, on that very day the hand of the Lord was upon me, and brought me there.
@@ -11331,7 +11331,7 @@ And the man said to me, Son of man, behold with thy eyes, and hear with thy ears
 [https://torahapp.org/share/book/Ezekiel/r/40:5](https://torahapp.org/share/book/Ezekiel/r/40:5)
 
 
-וְהִנֵּ֥ה חוֹמָ֛ה מִח֥וּץ לַבַּ֖יִת סָבִ֣יב׀סָבִ֑יב וּבְיַ֨ד הָאִ֜ישׁ קְנֵ֣ה הַמִּדָּ֗ה שֵׁשׁ־אַמּ֤וֹת בָּֽאַמָּה֙ וָטֹ֔פַח וַיָּ֜מׇד אֶת־רֹ֤חַב הַבִּנְיָן֙ קָנֶ֣ה אֶחָ֔ד וְקוֹמָ֖ה קָנֶ֥ה אֶחָֽד׃
+וְהִנֵּ֥ה חוֹמָ֛ה מִח֥וּץ לַבַּ֖יִת סָבִ֣יב ׀ סָבִ֑יב וּבְיַ֨ד הָאִ֜ישׁ קְנֵ֣ה הַמִּדָּ֗ה שֵׁשׁ־אַמּ֤וֹת בָּֽאַמָּה֙ וָטֹ֔פַח וַיָּ֜מׇד אֶת־רֹ֤חַב הַבִּנְיָן֙ קָנֶ֣ה אֶחָ֔ד וְקוֹמָ֖ה קָנֶ֥ה אֶחָֽד׃
 
 
 And behold a wall on the outside of the house round about, and in the man’s hand a measuring reed of six cubits long, of a cubit and a hand breadth each: so he measured the breadth of the building, one reed; and the height, one reed.
@@ -11342,7 +11342,7 @@ And behold a wall on the outside of the house round about, and in the man’s ha
 [https://torahapp.org/share/book/Ezekiel/r/40:6](https://torahapp.org/share/book/Ezekiel/r/40:6)
 
 
-וַיָּב֗וֹא אֶל־שַׁ֙עַר֙ אֲשֶׁ֤ר פָּנָיו֙ דֶּ֣רֶךְ הַקָּדִ֔ימָה וַיַּ֖עַל בְּמַעֲלוֹתָ֑ו וַיָּ֣מׇד**׀** אֶת־סַ֣ף הַשַּׁ֗עַר קָנֶ֤ה אֶחָד֙ רֹ֔חַב וְאֵת֙ סַ֣ף אֶחָ֔ד קָנֶ֥ה אֶחָ֖ד רֹֽחַב׃
+וַיָּב֗וֹא אֶל־שַׁ֙עַר֙ אֲשֶׁ֤ר פָּנָיו֙ דֶּ֣רֶךְ הַקָּדִ֔ימָה וַיַּ֖עַל בְּמַעֲלוֹתָ֑ו וַיָּ֣מׇד **׀** אֶת־סַ֣ף הַשַּׁ֗עַר קָנֶ֤ה אֶחָד֙ רֹ֔חַב וְאֵת֙ סַ֣ף אֶחָ֔ד קָנֶ֥ה אֶחָ֖ד רֹֽחַב׃
 
 
 Then he came to the gate which looks toward the east, and went up by its stairs, and measured the threshold of the gate, which was one reed broad; and the other threshold of the gate, which was one reed broad.
@@ -11430,7 +11430,7 @@ And he measured the gate from the roof of one little chamber to the roof of anot
 [https://torahapp.org/share/book/Ezekiel/r/40:14](https://torahapp.org/share/book/Ezekiel/r/40:14)
 
 
-וַיַּ֥עַשׂ אֶת־אֵילִ֖ים שִׁשִּׁ֣ים אַמָּ֑ה וְאֶל־אֵיל֙ הֶחָצֵ֔ר הַשַּׁ֖עַר סָבִ֥יב׀סָבִֽיב׃
+וַיַּ֥עַשׂ אֶת־אֵילִ֖ים שִׁשִּׁ֣ים אַמָּ֑ה וְאֶל־אֵיל֙ הֶחָצֵ֔ר הַשַּׁ֖עַר סָבִ֥יב ׀ סָבִֽיב׃
 
 
 And he made his measure of the posts, sixty cubits; also for the posts of the courts, round about the gate.
@@ -11452,7 +11452,7 @@ And from the forefront of the gate of the entrance to the front of the inner por
 [https://torahapp.org/share/book/Ezekiel/r/40:16](https://torahapp.org/share/book/Ezekiel/r/40:16)
 
 
-וְחַלּוֹנ֣וֹת אֲטֻמ֣וֹת אֶֽל־הַתָּאִ֡ים וְאֶל֩ אֵלֵיהֵ֨מָה לִפְנִ֤ימָה לַשַּׁ֙עַר֙ סָבִ֣יב׀סָבִ֔יב וְכֵ֖ן לָאֵֽלַמּ֑וֹת וְחַלּוֹנ֞וֹת סָבִ֤יב׀סָבִיב֙ לִפְנִ֔ימָה וְאֶל־אַ֖יִל תִּמֹרִֽים׃
+וְחַלּוֹנ֣וֹת אֲטֻמ֣וֹת אֶֽל־הַתָּאִ֡ים וְאֶל֩ אֵלֵיהֵ֨מָה לִפְנִ֤ימָה לַשַּׁ֙עַר֙ סָבִ֣יב ׀ סָבִ֔יב וְכֵ֖ן לָאֵֽלַמּ֑וֹת וְחַלּוֹנ֞וֹת סָבִ֤יב ׀ סָבִיב֙ לִפְנִ֔ימָה וְאֶל־אַ֖יִל תִּמֹרִֽים׃
 
 
 And there were narrow windows to the little chambers, and to their posts within the gate round about, and likewise to the porches; and windows were round about inward: and upon each post were palm trees.
@@ -11463,7 +11463,7 @@ And there were narrow windows to the little chambers, and to their posts within 
 [https://torahapp.org/share/book/Ezekiel/r/40:17](https://torahapp.org/share/book/Ezekiel/r/40:17)
 
 
-וַיְבִיאֵ֗נִי אֶל־הֶחָצֵר֙ הַחִ֣יצוֹנָ֔ה וְהִנֵּ֤ה לְשָׁכוֹת֙ וְרִֽצְפָ֔ה עָשׂ֥וּי לֶחָצֵ֖ר סָבִ֣יב׀סָבִ֑יב שְׁלֹשִׁ֥ים לְשָׁכ֖וֹת אֶל־הָרִֽצְפָֽה׃
+וַיְבִיאֵ֗נִי אֶל־הֶחָצֵר֙ הַחִ֣יצוֹנָ֔ה וְהִנֵּ֤ה לְשָׁכוֹת֙ וְרִֽצְפָ֔ה עָשׂ֥וּי לֶחָצֵ֖ר סָבִ֣יב ׀ סָבִ֑יב שְׁלֹשִׁ֥ים לְשָׁכ֖וֹת אֶל־הָרִֽצְפָֽה׃
 
 
 Then he brought me into the outer court, and, lo, there were chambers, and a pavement made for the court round about: thirty chambers were upon the pavement.
@@ -11551,7 +11551,7 @@ After that he brought me towards the south, and behold a gate towards the south:
 [https://torahapp.org/share/book/Ezekiel/r/40:25](https://torahapp.org/share/book/Ezekiel/r/40:25)
 
 
-וְחַלּוֹנִ֨ים ל֤וֹ וּלְאֵֽילַמָּו֙ סָבִ֣יב׀סָבִ֔יב כְּהַחַלֹּנ֖וֹת הָאֵ֑לֶּה חֲמִשִּׁ֤ים אַמָּה֙ אֹ֔רֶךְ וְרֹ֕חַב חָמֵ֥שׁ וְעֶשְׂרִ֖ים אַמָּֽה׃
+וְחַלּוֹנִ֨ים ל֤וֹ וּלְאֵֽילַמָּו֙ סָבִ֣יב ׀ סָבִ֔יב כְּהַחַלֹּנ֖וֹת הָאֵ֑לֶּה חֲמִשִּׁ֤ים אַמָּה֙ אֹ֔רֶךְ וְרֹ֕חַב חָמֵ֥שׁ וְעֶשְׂרִ֖ים אַמָּֽה׃
 
 
 And there were windows in it and in its porch round about, like those windows: the length was fifty cubits, and the breadth twenty five cubits.
@@ -11595,7 +11595,7 @@ And he brought me to the inner court by the south gate: and he measured the sout
 [https://torahapp.org/share/book/Ezekiel/r/40:29](https://torahapp.org/share/book/Ezekiel/r/40:29)
 
 
-וְתָאָ֞ו וְאֵילָ֤ו וְאֵֽלַמָּו֙ כַּמִּדּ֣וֹת הָאֵ֔לֶּה וְחַלּוֹנ֥וֹת ל֛וֹ וּלְאֵלַמָּ֖ו סָבִ֣יב׀סָבִ֑יב חֲמִשִּׁ֤ים אַמָּה֙ אֹ֔רֶךְ וְרֹ֕חַב עֶשְׂרִ֥ים וְחָמֵ֖שׁ אַמּֽוֹת׃
+וְתָאָ֞ו וְאֵילָ֤ו וְאֵֽלַמָּו֙ כַּמִּדּ֣וֹת הָאֵ֔לֶּה וְחַלּוֹנ֥וֹת ל֛וֹ וּלְאֵלַמָּ֖ו סָבִ֣יב ׀ סָבִ֑יב חֲמִשִּׁ֤ים אַמָּה֙ אֹ֔רֶךְ וְרֹ֕חַב עֶשְׂרִ֥ים וְחָמֵ֖שׁ אַמּֽוֹת׃
 
 
 and its little chambers, and its posts, and its porch, according to these measurers: and there were windows in it and in its porch round about: it was fifty cubits long, and twenty five cubits broad.
@@ -11606,7 +11606,7 @@ and its little chambers, and its posts, and its porch, according to these measur
 [https://torahapp.org/share/book/Ezekiel/r/40:30](https://torahapp.org/share/book/Ezekiel/r/40:30)
 
 
-וְאֵלַמּ֖וֹת סָבִ֣יב׀סָבִ֑יב אֹ֗רֶךְ חָמֵ֤שׁ וְעֶשְׂרִים֙ אַמָּ֔ה וְרֹ֖חַב חָמֵ֥שׁ אַמּֽוֹת׃
+וְאֵלַמּ֖וֹת סָבִ֣יב ׀ סָבִ֑יב אֹ֗רֶךְ חָמֵ֤שׁ וְעֶשְׂרִים֙ אַמָּ֔ה וְרֹ֖חַב חָמֵ֥שׁ אַמּֽוֹת׃
 
 
 And there were porches round about, twenty five cubits long, and five cubits broad.
@@ -11639,7 +11639,7 @@ And he brought me into the inner court towards the east: and he measured the gat
 [https://torahapp.org/share/book/Ezekiel/r/40:33](https://torahapp.org/share/book/Ezekiel/r/40:33)
 
 
-וְתָאָ֞ו וְאֵלָ֤ו וְאֵֽלַמָּו֙ כַּמִּדּ֣וֹת הָאֵ֔לֶּה וְחַלּוֹנ֥וֹת ל֛וֹ וּלְאֵלַמָּ֖ו סָבִ֣יב׀סָבִ֑יב אֹ֚רֶךְ חֲמִשִּׁ֣ים אַמָּ֔ה וְרֹ֕חַב חָמֵ֥שׁ וְעֶשְׂרִ֖ים אַמָּֽה׃
+וְתָאָ֞ו וְאֵלָ֤ו וְאֵֽלַמָּו֙ כַּמִּדּ֣וֹת הָאֵ֔לֶּה וְחַלּוֹנ֥וֹת ל֛וֹ וּלְאֵלַמָּ֖ו סָבִ֣יב ׀ סָבִ֑יב אֹ֚רֶךְ חֲמִשִּׁ֣ים אַמָּ֔ה וְרֹ֕חַב חָמֵ֥שׁ וְעֶשְׂרִ֖ים אַמָּֽה׃
 
 
 And its little chambers, and its posts, and its porch were according to these measures: and it had windows in it and also in its porch round about: it was fifty cubits long, and twenty five cubits broad.
@@ -11672,7 +11672,7 @@ And he brought me to the north gate, and measured it according to these measures
 [https://torahapp.org/share/book/Ezekiel/r/40:36](https://torahapp.org/share/book/Ezekiel/r/40:36)
 
 
-תָּאָו֙ אֵלָ֣ו וְאֵלַמָּ֔ו וְחַלּוֹנ֥וֹת ל֖וֹ סָבִ֣יב׀סָבִ֑יב אֹ֚רֶךְ חֲמִשִּׁ֣ים אַמָּ֔ה וְרֹ֕חַב חָמֵ֥שׁ וְעֶשְׂרִ֖ים אַמָּֽה׃
+תָּאָו֙ אֵלָ֣ו וְאֵלַמָּ֔ו וְחַלּוֹנ֥וֹת ל֖וֹ סָבִ֣יב ׀ סָבִ֑יב אֹ֚רֶךְ חֲמִשִּׁ֣ים אַמָּ֔ה וְרֹ֕חַב חָמֵ֥שׁ וְעֶשְׂרִ֖ים אַמָּֽה׃
 
 
 its little chambers, its posts, and its porch, and it had windows round about: the length was fifty cubits, and the breadth twenty five cubits.
@@ -11749,7 +11749,7 @@ And there were four tables of hewn stone for the burnt offering, of a cubit and 
 [https://torahapp.org/share/book/Ezekiel/r/40:43](https://torahapp.org/share/book/Ezekiel/r/40:43)
 
 
-וְהַֽשְׁפַתַּ֗יִם טֹ֧פַח אֶחָ֛ד מוּכָנִ֥ים בַּבַּ֖יִת סָבִ֣יב׀סָבִ֑יב וְאֶל־הַשֻּׁלְחָנ֖וֹת בְּשַׂ֥ר הַקׇּרְבָֽן׃
+וְהַֽשְׁפַתַּ֗יִם טֹ֧פַח אֶחָ֛ד מוּכָנִ֥ים בַּבַּ֖יִת סָבִ֣יב ׀ סָבִ֑יב וְאֶל־הַשֻּׁלְחָנ֖וֹת בְּשַׂ֥ר הַקׇּרְבָֽן׃
 
 
 And the hooks, of one hand breadth, were fastened within round about: and upon the tables was to be the meat of the offering.
@@ -11793,7 +11793,7 @@ And the chamber which faces the direction of the north is for the priests, the k
 [https://torahapp.org/share/book/Ezekiel/r/40:47](https://torahapp.org/share/book/Ezekiel/r/40:47)
 
 
-וַיָּ֨מׇד אֶת־הֶחָצֵ֜ר אֹ֣רֶךְ**׀** מֵאָ֣ה אַמָּ֗ה וְרֹ֛חַב מֵאָ֥ה אַמָּ֖ה מְרֻבָּ֑עַת וְהַמִּזְבֵּ֖חַ לִפְנֵ֥י הַבָּֽיִת׃
+וַיָּ֨מׇד אֶת־הֶחָצֵ֜ר אֹ֣רֶךְ **׀** מֵאָ֣ה אַמָּ֗ה וְרֹ֛חַב מֵאָ֥ה אַמָּ֖ה מְרֻבָּ֑עַת וְהַמִּזְבֵּ֖חַ לִפְנֵ֥י הַבָּֽיִת׃
 
 
 So he measured the court, a hundred cubits long, and a hundred cubits broad, foursquare; and the altar was in front of the house.
@@ -11873,7 +11873,7 @@ So he measured its length, twenty cubits; and the breadth, twenty cubits, accord
 [https://torahapp.org/share/book/Ezekiel/r/41:5](https://torahapp.org/share/book/Ezekiel/r/41:5)
 
 
-וַיָּ֥מׇד קִֽיר־הַבַּ֖יִת שֵׁ֣שׁ אַמּ֑וֹת וְרֹ֣חַב הַצֵּלָע֩ אַרְבַּ֨ע אַמּ֜וֹת סָבִ֧יב׀סָבִ֛יב לַבַּ֖יִת סָבִֽיב׃
+וַיָּ֥מׇד קִֽיר־הַבַּ֖יִת שֵׁ֣שׁ אַמּ֑וֹת וְרֹ֣חַב הַצֵּלָע֩ אַרְבַּ֨ע אַמּ֜וֹת סָבִ֧יב ׀ סָבִ֛יב לַבַּ֖יִת סָבִֽיב׃
 
 
 Then he measured the wall of the house, six cubits; and the breadth of every side chamber, four cubits, round about the house on every side.
@@ -11884,7 +11884,7 @@ Then he measured the wall of the house, six cubits; and the breadth of every sid
 [https://torahapp.org/share/book/Ezekiel/r/41:6](https://torahapp.org/share/book/Ezekiel/r/41:6)
 
 
-וְהַצְּלָעוֹת֩ צֵלָ֨ע אֶל־צֵלָ֜ע שָׁל֧וֹשׁ וּשְׁלֹשִׁ֣ים פְּעָמִ֗ים וּ֠בָא֠וֹת בַּקִּ֨יר אֲשֶׁר־לַבַּ֧יִת לַצְּלָע֛וֹת סָבִ֥יב׀סָבִ֖יב לִהְי֣וֹת אֲחוּזִ֑ים וְלֹֽא־יִהְי֥וּ אֲחוּזִ֖ים בְּקִ֥יר הַבָּֽיִת׃
+וְהַצְּלָעוֹת֩ צֵלָ֨ע אֶל־צֵלָ֜ע שָׁל֧וֹשׁ וּשְׁלֹשִׁ֣ים פְּעָמִ֗ים וּ֠בָא֠וֹת בַּקִּ֨יר אֲשֶׁר־לַבַּ֧יִת לַצְּלָע֛וֹת סָבִ֥יב ׀ סָבִ֖יב לִהְי֣וֹת אֲחוּזִ֑ים וְלֹֽא־יִהְי֥וּ אֲחוּזִ֖ים בְּקִ֥יר הַבָּֽיִת׃
 
 
 And the side chambers were one over another thirty three times; and there were recesses in the wall of the house for the side chambers round about, that they might have hold, so that they were not fastened into the wall of the house.
@@ -11895,7 +11895,7 @@ And the side chambers were one over another thirty three times; and there were r
 [https://torahapp.org/share/book/Ezekiel/r/41:7](https://torahapp.org/share/book/Ezekiel/r/41:7)
 
 
-וְֽרָחֲבָ֡ה וְֽנָסְבָה֩ לְמַ֨עְלָה לְמַ֜עְלָה לַצְּלָע֗וֹת כִּ֣י מֽוּסַב־הַ֠בַּ֠יִת לְמַ֨עְלָה לְמַ֜עְלָה סָבִ֤יב׀סָבִיב֙ לַבַּ֔יִת עַל־כֵּ֥ן רֹחַב־לַבַּ֖יִת לְמָ֑עְלָה וְכֵ֧ן הַתַּחְתּוֹנָ֛ה יַעֲלֶ֥ה עַל־הָעֶלְיוֹנָ֖ה לַתִּיכוֹנָֽה׃
+וְֽרָחֲבָ֡ה וְֽנָסְבָה֩ לְמַ֨עְלָה לְמַ֜עְלָה לַצְּלָע֗וֹת כִּ֣י מֽוּסַב־הַ֠בַּ֠יִת לְמַ֨עְלָה לְמַ֜עְלָה סָבִ֤יב ׀ סָבִיב֙ לַבַּ֔יִת עַל־כֵּ֥ן רֹחַב־לַבַּ֖יִת לְמָ֑עְלָה וְכֵ֧ן הַתַּחְתּוֹנָ֛ה יַעֲלֶ֥ה עַל־הָעֶלְיוֹנָ֖ה לַתִּיכוֹנָֽה׃
 
 
 And the side chambers were broader as one circled higher and higher: for the winding about of the house went still upward round about the house: therefore the breadth let in to the house continued upward; and thus one ascended from the lowest level to the topmost level by the middle.
@@ -11906,7 +11906,7 @@ And the side chambers were broader as one circled higher and higher: for the win
 [https://torahapp.org/share/book/Ezekiel/r/41:8](https://torahapp.org/share/book/Ezekiel/r/41:8)
 
 
-וְרָאִ֧יתִי לַבַּ֛יִת גֹּ֖בַהּ סָבִ֣יב׀סָבִ֑יב (מיסדות) [מוּסְד֤וֹת] הַצְּלָעוֹת֙ מְל֣וֹ הַקָּנֶ֔ה שֵׁ֥שׁ אַמּ֖וֹת אַצִּֽילָה׃
+וְרָאִ֧יתִי לַבַּ֛יִת גֹּ֖בַהּ סָבִ֣יב ׀ סָבִ֑יב (מיסדות) [מוּסְד֤וֹת] הַצְּלָעוֹת֙ מְל֣וֹ הַקָּנֶ֔ה שֵׁ֥שׁ אַמּ֖וֹת אַצִּֽילָה׃
 
 
 I saw also that the house had a platform round about: the foundations of the side chambers were a full reed of six long cubits.
@@ -11928,7 +11928,7 @@ The thickness of the wall, which was for the side chamber on the outside, was fi
 [https://torahapp.org/share/book/Ezekiel/r/41:10](https://torahapp.org/share/book/Ezekiel/r/41:10)
 
 
-וּבֵ֨ין הַלְּשָׁכ֜וֹת רֹ֣חַב עֶשְׂרִ֥ים אַמָּ֛ה סָבִ֥יב לַבַּ֖יִת סָבִ֥יב׀סָבִֽיב׃
+וּבֵ֨ין הַלְּשָׁכ֜וֹת רֹ֣חַב עֶשְׂרִ֥ים אַמָּ֛ה סָבִ֥יב לַבַּ֖יִת סָבִ֥יב ׀ סָבִֽיב׃
 
 
 And between the chambers was a breadth of twenty cubits round about the house on every side.
@@ -11939,7 +11939,7 @@ And between the chambers was a breadth of twenty cubits round about the house on
 [https://torahapp.org/share/book/Ezekiel/r/41:11](https://torahapp.org/share/book/Ezekiel/r/41:11)
 
 
-וּפֶ֤תַח הַצֵּלָע֙ לַמֻּנָּ֔ח פֶּ֤תַח אֶחָד֙ דֶּ֣רֶךְ הַצָּפ֔וֹן וּפֶ֥תַח אֶחָ֖ד לַדָּר֑וֹם וְרֹ֙חַב֙ מְק֣וֹם הַמֻּנָּ֔ח חָמֵ֥שׁ אַמּ֖וֹת סָבִ֥יב׀סָבִֽיב׃
+וּפֶ֤תַח הַצֵּלָע֙ לַמֻּנָּ֔ח פֶּ֤תַח אֶחָד֙ דֶּ֣רֶךְ הַצָּפ֔וֹן וּפֶ֥תַח אֶחָ֖ד לַדָּר֑וֹם וְרֹ֙חַב֙ מְק֣וֹם הַמֻּנָּ֔ח חָמֵ֥שׁ אַמּ֖וֹת סָבִ֥יב ׀ סָבִֽיב׃
 
 
 And the doors of the side chambers were towards the place that was left, one door towards the north, and another door towards the south: and the breadth of the place that was left was five cubits round about.
@@ -11950,7 +11950,7 @@ And the doors of the side chambers were towards the place that was left, one doo
 [https://torahapp.org/share/book/Ezekiel/r/41:12](https://torahapp.org/share/book/Ezekiel/r/41:12)
 
 
-וְהַבִּנְיָ֡ן אֲשֶׁר֩ אֶל־פְּנֵ֨י הַגִּזְרָ֜ה פְּאַ֣ת דֶּֽרֶךְ־הַיָּ֗ם רֹ֚חַב שִׁבְעִ֣ים אַמָּ֔ה וְקִ֧יר הַבִּנְיָ֛ן חָמֵשׁ־אַמּ֥וֹת רֹ֖חַב סָבִ֣יב׀סָבִ֑יב וְאׇרְכּ֖וֹ תִּשְׁעִ֥ים אַמָּֽה׃
+וְהַבִּנְיָ֡ן אֲשֶׁר֩ אֶל־פְּנֵ֨י הַגִּזְרָ֜ה פְּאַ֣ת דֶּֽרֶךְ־הַיָּ֗ם רֹ֚חַב שִׁבְעִ֣ים אַמָּ֔ה וְקִ֧יר הַבִּנְיָ֛ן חָמֵשׁ־אַמּ֥וֹת רֹ֖חַב סָבִ֣יב ׀ סָבִ֑יב וְאׇרְכּ֖וֹ תִּשְׁעִ֥ים אַמָּֽה׃
 
 
 Now the building that was before the main wing on the side towards the west was seventy cubits broad; and the wall of the building was five cubits thick round about, and its length was ninety cubits.
@@ -11994,7 +11994,7 @@ And he measured the length of the building in front of the main wing which was b
 [https://torahapp.org/share/book/Ezekiel/r/41:16](https://torahapp.org/share/book/Ezekiel/r/41:16)
 
 
-הַסִּפִּ֡ים וְהַחַלּוֹנִ֣ים הָ֠אֲטֻמ֠וֹת וְהָאַתִּיקִ֤ים׀סָבִיב֙ לִשְׁלׇשְׁתָּ֔ם נֶ֧גֶד הַסַּ֛ף שְׂחִ֥יף עֵ֖ץ סָבִ֣יב׀סָבִ֑יב וְהָאָ֙רֶץ֙ עַד־הַֽחַלּוֹנ֔וֹת וְהַחַלֹּנ֖וֹת מְכֻסּֽוֹת׃
+הַסִּפִּ֡ים וְהַחַלּוֹנִ֣ים הָ֠אֲטֻמ֠וֹת וְהָאַתִּיקִ֤ים ׀ סָבִיב֙ לִשְׁלׇשְׁתָּ֔ם נֶ֧גֶד הַסַּ֛ף שְׂחִ֥יף עֵ֖ץ סָבִ֣יב ׀ סָבִ֑יב וְהָאָ֙רֶץ֙ עַד־הַֽחַלּוֹנ֔וֹת וְהַחַלֹּנ֖וֹת מְכֻסּֽוֹת׃
 
 
 the thresholds, and the narrow windows, and the galleries were round about those three: opposite the threshold there was a wooden panelling all round, so the space from the ground up to the windows, and the windows were covered;
@@ -12005,7 +12005,7 @@ the thresholds, and the narrow windows, and the galleries were round about those
 [https://torahapp.org/share/book/Ezekiel/r/41:17](https://torahapp.org/share/book/Ezekiel/r/41:17)
 
 
-עַל־מֵעַ֣ל הַפֶּ֡תַח וְעַד־הַבַּ֩יִת֩ הַפְּנִימִ֨י וְלַח֜וּץ וְאֶל־כׇּל־הַקִּ֨יר סָבִ֧יב׀סָבִ֛יב בַּפְּנִימִ֥י וּבַחִיצ֖וֹן מִדּֽוֹת׃
+עַל־מֵעַ֣ל הַפֶּ֡תַח וְעַד־הַבַּ֩יִת֩ הַפְּנִימִ֨י וְלַח֜וּץ וְאֶל־כׇּל־הַקִּ֨יר סָבִ֧יב ׀ סָבִ֛יב בַּפְּנִימִ֥י וּבַחִיצ֖וֹן מִדּֽוֹת׃
 
 
 likewise to the space above the door even to the inner house, and outside, and on all the wall round about inside and outside by measure.
@@ -12027,7 +12027,7 @@ And it was made with keruvim and palm trees, so that a palm tree was between one
 [https://torahapp.org/share/book/Ezekiel/r/41:19](https://torahapp.org/share/book/Ezekiel/r/41:19)
 
 
-וּפְנֵ֨י אָדָ֤ם אֶל־הַתִּֽמֹרָה֙ מִפּ֔וֹ וּפְנֵי־כְפִ֥יר אֶל־הַתִּמֹרָ֖ה מִפּ֑וֹ עָשׂ֥וּי אֶל־כׇּל־הַבַּ֖יִת סָבִ֥יב׀סָבִֽיב׃
+וּפְנֵ֨י אָדָ֤ם אֶל־הַתִּֽמֹרָה֙ מִפּ֔וֹ וּפְנֵי־כְפִ֥יר אֶל־הַתִּמֹרָ֖ה מִפּ֑וֹ עָשׂ֥וּי אֶל־כׇּל־הַבַּ֖יִת סָבִ֥יב ׀ סָבִֽיב׃
 
 
 so that the face of a man was towards the palm tree on the one side, and the face of a young lion towards the palm tree on the other side: thus was it made through all the house round about.
@@ -12217,7 +12217,7 @@ And from under these chambers was the entry on the east side, as one goes into t
 [https://torahapp.org/share/book/Ezekiel/r/42:10](https://torahapp.org/share/book/Ezekiel/r/42:10)
 
 
-בְּרֹ֣חַב**׀** גֶּ֣דֶר הֶחָצֵ֗ר דֶּ֧רֶךְ הַקָּדִ֛ים אֶל־פְּנֵ֧י הַגִּזְרָ֛ה וְאֶל־פְּנֵ֥י הַבִּנְיָ֖ן לְשָׁכֽוֹת׃
+בְּרֹ֣חַב **׀** גֶּ֣דֶר הֶחָצֵ֗ר דֶּ֧רֶךְ הַקָּדִ֛ים אֶל־פְּנֵ֧י הַגִּזְרָ֛ה וְאֶל־פְּנֵ֥י הַבִּנְיָ֖ן לְשָׁכֽוֹת׃
 
 
 Chambers were set in the thickness of the wall of the court towards the east, over against the main wing, and over against the building, with a way before them;
@@ -12250,7 +12250,7 @@ and as their doors, so were also the doors of the chambers that were towards the
 [https://torahapp.org/share/book/Ezekiel/r/42:13](https://torahapp.org/share/book/Ezekiel/r/42:13)
 
 
-וַיֹּ֣אמֶר אֵלַ֗י לִֽשְׁכ֨וֹת הַצָּפ֜וֹן לִֽשְׁכ֣וֹת הַדָּרוֹם֮ אֲשֶׁ֣ר אֶל־פְּנֵ֣י הַגִּזְרָה֒ הֵ֣נָּה**׀** לִֽשְׁכ֣וֹת הַקֹּ֗דֶשׁ אֲשֶׁ֨ר יֹאכְלוּ־שָׁ֧ם הַכֹּהֲנִ֛ים אֲשֶׁר־קְרוֹבִ֥ים לַיהֹוָ֖ה קׇדְשֵׁ֣י הַקֳּדָשִׁ֑ים שָׁ֞ם יַנִּ֣יחוּ**׀** קׇדְשֵׁ֣י הַקֳּדָשִׁ֗ים וְהַמִּנְחָה֙ וְהַחַטָּ֣את וְהָאָשָׁ֔ם כִּ֥י הַמָּק֖וֹם קָדֹֽשׁ׃
+וַיֹּ֣אמֶר אֵלַ֗י לִֽשְׁכ֨וֹת הַצָּפ֜וֹן לִֽשְׁכ֣וֹת הַדָּרוֹם֮ אֲשֶׁ֣ר אֶל־פְּנֵ֣י הַגִּזְרָה֒ הֵ֣נָּה **׀** לִֽשְׁכ֣וֹת הַקֹּ֗דֶשׁ אֲשֶׁ֨ר יֹאכְלוּ־שָׁ֧ם הַכֹּהֲנִ֛ים אֲשֶׁר־קְרוֹבִ֥ים לַיהֹוָ֖ה קׇדְשֵׁ֣י הַקֳּדָשִׁ֑ים שָׁ֞ם יַנִּ֣יחוּ **׀** קׇדְשֵׁ֣י הַקֳּדָשִׁ֗ים וְהַמִּנְחָה֙ וְהַחַטָּ֣את וְהָאָשָׁ֔ם כִּ֥י הַמָּק֖וֹם קָדֹֽשׁ׃
 
 
 Then he said to me, The north chambers and the south chambers, which are before the main wing, they are holy chambers, where the priests that approach to the Lord shall eat the most holy things: there shall they lay the most holy things, and the meal offering, and the sin offering, and the guilt offering; for the place is holy.
@@ -12272,7 +12272,7 @@ When the priests enter there, then shall they not go out of the holy place into 
 [https://torahapp.org/share/book/Ezekiel/r/42:15](https://torahapp.org/share/book/Ezekiel/r/42:15)
 
 
-וְכִלָּ֗ה אֶת־מִדּוֹת֙ הַבַּ֣יִת הַפְּנִימִ֔י וְהוֹצִיאַ֙נִי֙ דֶּ֣רֶךְ הַשַּׁ֔עַר אֲשֶׁ֥ר פָּנָ֖יו דֶּ֣רֶךְ הַקָּדִ֑ים וּמְדָד֖וֹ סָבִ֥יב׀סָבִֽיב׃
+וְכִלָּ֗ה אֶת־מִדּוֹת֙ הַבַּ֣יִת הַפְּנִימִ֔י וְהוֹצִיאַ֙נִי֙ דֶּ֣רֶךְ הַשַּׁ֔עַר אֲשֶׁ֥ר פָּנָ֖יו דֶּ֣רֶךְ הַקָּדִ֑ים וּמְדָד֖וֹ סָבִ֥יב ׀ סָבִֽיב׃
 
 
 Now when he had made an end of measuring the inner house, he brought me out towards the gate whose prospect is towards the east, and measured it round about.
@@ -12327,7 +12327,7 @@ He turned about to the west side, and measured five hundred reeds with the measu
 [https://torahapp.org/share/book/Ezekiel/r/42:20](https://torahapp.org/share/book/Ezekiel/r/42:20)
 
 
-לְאַרְבַּ֨ע רוּח֜וֹת מְדָד֗וֹ ח֤וֹמָה לוֹ֙ סָבִ֣יב׀סָבִ֔יב אֹ֚רֶךְ חֲמֵ֣שׁ מֵא֔וֹת וְרֹ֖חַב חֲמֵ֣שׁ מֵא֑וֹת לְהַבְדִּ֕יל בֵּ֥ין הַקֹּ֖דֶשׁ לְחֹֽל׃
+לְאַרְבַּ֨ע רוּח֜וֹת מְדָד֗וֹ ח֤וֹמָה לוֹ֙ סָבִ֣יב ׀ סָבִ֔יב אֹ֚רֶךְ חֲמֵ֣שׁ מֵא֔וֹת וְרֹ֖חַב חֲמֵ֣שׁ מֵא֑וֹת לְהַבְדִּ֕יל בֵּ֥ין הַקֹּ֖דֶשׁ לְחֹֽל׃
 
 
 He measured it by the four sides: it had a wall round about, five hundred reeds long, and five hundred broad, to make a separation between the holy and the common.
@@ -12418,7 +12418,7 @@ And he said to me, Son of man, behold the place of my throne, and the place of t
 [https://torahapp.org/share/book/Ezekiel/r/43:8](https://torahapp.org/share/book/Ezekiel/r/43:8)
 
 
-בְּתִתָּ֨ם סִפָּ֜ם אֶת־סִפִּ֗י וּמְזֽוּזָתָם֙ אֵ֣צֶל מְזוּזָתִ֔י וְהַקִּ֖יר בֵּינִ֣י וּבֵינֵיהֶ֑ם וְטִמְּא֣וּ**׀** אֶת־שֵׁ֣ם קׇדְשִׁ֗י בְּתֽוֹעֲבוֹתָם֙ אֲשֶׁ֣ר עָשׂ֔וּ וָאֲכַ֥ל אֹתָ֖ם בְּאַפִּֽי׃
+בְּתִתָּ֨ם סִפָּ֜ם אֶת־סִפִּ֗י וּמְזֽוּזָתָם֙ אֵ֣צֶל מְזוּזָתִ֔י וְהַקִּ֖יר בֵּינִ֣י וּבֵינֵיהֶ֑ם וְטִמְּא֣וּ **׀** אֶת־שֵׁ֣ם קׇדְשִׁ֗י בְּתֽוֹעֲבוֹתָם֙ אֲשֶׁ֣ר עָשׂ֔וּ וָאֲכַ֥ל אֹתָ֖ם בְּאַפִּֽי׃
 
 
 In their setting of their threshold by my thresholds, and their doorpost by my posts, and only the wall between me and them, they have defiled my holy name by their disgusting deeds which they have committed: and so I have consumed them in my anger.
@@ -12429,7 +12429,7 @@ In their setting of their threshold by my thresholds, and their doorpost by my p
 [https://torahapp.org/share/book/Ezekiel/r/43:9](https://torahapp.org/share/book/Ezekiel/r/43:9)
 
 
-עַתָּ֞ה יְרַחֲק֧וּ אֶת־זְנוּתָ֛ם וּפִגְרֵ֥י מַלְכֵיהֶ֖ם מִמֶּ֑נִּי וְשָׁכַנְתִּ֥י בְתוֹכָ֖ם לְעוֹלָֽם׃{ס}
+עַתָּ֞ה יְרַחֲק֧וּ אֶת־זְנוּתָ֛ם וּפִגְרֵ֥י מַלְכֵיהֶ֖ם מִמֶּ֑נִּי וְשָׁכַנְתִּ֥י בְתוֹכָ֖ם לְעוֹלָֽם׃ {ס}
 
 
 Now let them put away their harlotry, and the carcasses of their kings, far from me, and I will dwell in the midst of them for ever.
@@ -12462,7 +12462,7 @@ And if they are ashamed of all that they have done, make known to them the form 
 [https://torahapp.org/share/book/Ezekiel/r/43:12](https://torahapp.org/share/book/Ezekiel/r/43:12)
 
 
-זֹ֖את תּוֹרַ֣ת הַבָּ֑יִת עַל־רֹ֣אשׁ הָ֠הָ֠ר כׇּל־גְּבֻל֞וֹ סָבִ֤יב׀סָבִיב֙ קֹ֣דֶשׁ קׇדָשִׁ֔ים הִנֵּה־זֹ֖את תּוֹרַ֥ת הַבָּֽיִת׃
+זֹ֖את תּוֹרַ֣ת הַבָּ֑יִת עַל־רֹ֣אשׁ הָ֠הָ֠ר כׇּל־גְּבֻל֞וֹ סָבִ֤יב ׀ סָבִיב֙ קֹ֣דֶשׁ קׇדָשִׁ֔ים הִנֵּה־זֹ֖את תּוֹרַ֥ת הַבָּֽיִת׃
 
 
 This is the Tora of the house; Upon the top of the mountain its whole limit round about shall be most holy. Behold, this is the Tora of the house.
@@ -12627,7 +12627,7 @@ Seven days shall they make atonement for the altar and cleanse it; and they shal
 [https://torahapp.org/share/book/Ezekiel/r/43:27](https://torahapp.org/share/book/Ezekiel/r/43:27)
 
 
-וִֽיכַלּ֖וּ אֶת־הַיָּמִ֑ים{ס}וְהָיָה֩ בַיּ֨וֹם הַשְּׁמִינִ֜י וָהָ֗לְאָה יַעֲשׂ֨וּ הַכֹּהֲנִ֤ים עַל־הַמִּזְבֵּ֙חַ֙ אֶת־עוֹלֽוֹתֵיכֶם֙ וְאֶת־שַׁלְמֵיכֶ֔ם וְרָצִ֣אתִי אֶתְכֶ֔ם נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{ס}
+וִֽיכַלּ֖וּ אֶת־הַיָּמִ֑ים {ס} וְהָיָה֩ בַיּ֨וֹם הַשְּׁמִינִ֜י וָהָ֗לְאָה יַעֲשׂ֨וּ הַכֹּהֲנִ֤ים עַל־הַמִּזְבֵּ֙חַ֙ אֶת־עוֹלֽוֹתֵיכֶם֙ וְאֶת־שַׁלְמֵיכֶ֔ם וְרָצִ֣אתִי אֶתְכֶ֔ם נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {ס}
 
 
 And when these days are expired, it shall be, that upon the eighth day, and onwards, the priests shall make your burnt offerings upon the altar, and your peace offerings; and I will accept you, says the Lord God.
@@ -12718,7 +12718,7 @@ in that you have brought into my sanctuary strangers, uncircumcised in heart, an
 [https://torahapp.org/share/book/Ezekiel/r/44:8](https://torahapp.org/share/book/Ezekiel/r/44:8)
 
 
-וְלֹ֥א שְׁמַרְתֶּ֖ם מִשְׁמֶ֣רֶת קׇדָשָׁ֑י וַתְּשִׂימ֗וּן לְשֹׁמְרֵ֧י מִשְׁמַרְתִּ֛י בְּמִקְדָּשִׁ֖י לָכֶֽם׃{ס}
+וְלֹ֥א שְׁמַרְתֶּ֖ם מִשְׁמֶ֣רֶת קׇדָשָׁ֑י וַתְּשִׂימ֗וּן לְשֹׁמְרֵ֧י מִשְׁמַרְתִּ֛י בְּמִקְדָּשִׁ֖י לָכֶֽם׃ {ס}
 
 
 and you have not kept the charge of my holy things: but you have set keepers of my charge in my sanctuary to please yourselves.
@@ -12784,7 +12784,7 @@ And they shall not come near to me, to do the office of a priest to me, nor to c
 [https://torahapp.org/share/book/Ezekiel/r/44:14](https://torahapp.org/share/book/Ezekiel/r/44:14)
 
 
-וְנָתַתִּ֣י אוֹתָ֔ם שֹׁמְרֵ֖י מִשְׁמֶ֣רֶת הַבָּ֑יִת לְכֹל֙ עֲבֹ֣דָת֔וֹ וּלְכֹ֛ל אֲשֶׁ֥ר יֵעָשֶׂ֖ה בּֽוֹ׃{פ}
+וְנָתַתִּ֣י אוֹתָ֔ם שֹׁמְרֵ֖י מִשְׁמֶ֣רֶת הַבָּ֑יִת לְכֹל֙ עֲבֹ֣דָת֔וֹ וּלְכֹ֛ל אֲשֶׁ֥ר יֵעָשֶׂ֖ה בּֽוֹ׃ {פ}
 
 
 And I will make them keepers of the charge of the house, for all its service, and for all that shall be done in it.
@@ -12971,7 +12971,7 @@ And the first of all the firstfruits of all things, and every heave offering of 
 [https://torahapp.org/share/book/Ezekiel/r/44:31](https://torahapp.org/share/book/Ezekiel/r/44:31)
 
 
-כׇּל־נְבֵלָה֙ וּטְרֵפָ֔ה מִן־הָע֖וֹף וּמִן־הַבְּהֵמָ֑ה לֹ֥א יֹאכְל֖וּ הַכֹּהֲנִֽים׃{פ}
+כׇּל־נְבֵלָה֙ וּטְרֵפָ֔ה מִן־הָע֖וֹף וּמִן־הַבְּהֵמָ֑ה לֹ֥א יֹאכְל֖וּ הַכֹּהֲנִֽים׃ {פ}
 
 
 The priests shall not eat of anything that dies of itself, or is torn, whether it be bird or beast.
@@ -12985,7 +12985,7 @@ The priests shall not eat of anything that dies of itself, or is torn, whether i
 [https://torahapp.org/share/book/Ezekiel/r/45:1](https://torahapp.org/share/book/Ezekiel/r/45:1)
 
 
-וּבְהַפִּֽילְכֶ֨ם אֶת־הָאָ֜רֶץ בְּנַחֲלָ֗ה תָּרִ֩ימוּ֩ תְרוּמָ֨ה לַיהֹוָ֥ה׀קֹ֘דֶשׁ֮ מִן־הָאָ֒רֶץ֒ אֹ֗רֶךְ חֲמִשָּׁ֨ה וְעֶשְׂרִ֥ים אֶ֙לֶף֙ אֹ֔רֶךְ וְרֹ֖חַב עֲשָׂ֣רָה אָ֑לֶף קֹדֶשׁ־ה֥וּא בְכׇל־גְּבוּלָ֖הּ סָבִֽיב׃
+וּבְהַפִּֽילְכֶ֨ם אֶת־הָאָ֜רֶץ בְּנַחֲלָ֗ה תָּרִ֩ימוּ֩ תְרוּמָ֨ה לַיהֹוָ֥ה ׀ קֹ֘דֶשׁ֮ מִן־הָאָ֒רֶץ֒ אֹ֗רֶךְ חֲמִשָּׁ֨ה וְעֶשְׂרִ֥ים אֶ֙לֶף֙ אֹ֔רֶךְ וְרֹ֖חַב עֲשָׂ֣רָה אָ֑לֶף קֹדֶשׁ־ה֥וּא בְכׇל־גְּבוּלָ֖הּ סָבִֽיב׃
 
 
 And when you divide by lot the land for inheritance, you shall designate a portion to the Lord, a holy area of the land: the length shall be the length of twenty five thousand reeds, and the breadth shall be ten thousand. This shall be holy in all its border round about.
@@ -13062,7 +13062,7 @@ And the prince’s portion shall be on either side of the designated holy area, 
 [https://torahapp.org/share/book/Ezekiel/r/45:8](https://torahapp.org/share/book/Ezekiel/r/45:8)
 
 
-לָאָ֛רֶץ יִֽהְיֶה־לּ֥וֹ לַאֲחֻזָּ֖ה בְּיִשְׂרָאֵ֑ל וְלֹא־יוֹנ֨וּ ע֤וֹד נְשִׂיאַי֙ אֶת־עַמִּ֔י וְהָאָ֛רֶץ יִתְּנ֥וּ לְבֵֽית־יִשְׂרָאֵ֖ל לְשִׁבְטֵיהֶֽם׃{פ}
+לָאָ֛רֶץ יִֽהְיֶה־לּ֥וֹ לַאֲחֻזָּ֖ה בְּיִשְׂרָאֵ֑ל וְלֹא־יוֹנ֨וּ ע֤וֹד נְשִׂיאַי֙ אֶת־עַמִּ֔י וְהָאָ֛רֶץ יִתְּנ֥וּ לְבֵֽית־יִשְׂרָאֵ֖ל לְשִׁבְטֵיהֶֽם׃ {פ}
 
 
 It shall be his possession of the land in Yisra᾽el: and my princes shall no more oppress my people; but they shall give to the house of Yisra᾽el the rest of the land according to their tribes.
@@ -13139,7 +13139,7 @@ concerning the ordinance of oil, the bat of oil, you shall offer the tenth part 
 [https://torahapp.org/share/book/Ezekiel/r/45:15](https://torahapp.org/share/book/Ezekiel/r/45:15)
 
 
-וְשֶׂה־אַחַ֨ת מִן־הַצֹּ֤אן מִן־הַמָּאתַ֙יִם֙ מִמַּשְׁקֵ֣ה יִשְׂרָאֵ֔ל לְמִנְחָ֖ה וּלְעוֹלָ֣ה וְלִשְׁלָמִ֑ים לְכַפֵּ֣ר עֲלֵיהֶ֔ם נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+וְשֶׂה־אַחַ֨ת מִן־הַצֹּ֤אן מִן־הַמָּאתַ֙יִם֙ מִמַּשְׁקֵ֣ה יִשְׂרָאֵ֔ל לְמִנְחָ֖ה וּלְעוֹלָ֣ה וְלִשְׁלָמִ֑ים לְכַפֵּ֣ר עֲלֵיהֶ֔ם נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 and one lamb out of the flock, out of two hundred, out of the well watered pastures of Yisra᾽el; for a meal offering, and for a burnt offering, and for peace offerings, to atone for them, says the Lord God.
@@ -13161,7 +13161,7 @@ All the people of the land shall give this offering for the prince in Yisra᾽el
 [https://torahapp.org/share/book/Ezekiel/r/45:17](https://torahapp.org/share/book/Ezekiel/r/45:17)
 
 
-וְעַֽל־הַנָּשִׂ֣יא יִֽהְיֶ֗ה הָעוֹל֣וֹת וְהַמִּנְחָה֮ וְהַנֵּ֒סֶךְ֒ בַּחַגִּ֤ים וּבֶחֳדָשִׁים֙ וּבַשַּׁבָּת֔וֹת בְּכׇֽל־מוֹעֲדֵ֖י בֵּ֣ית יִשְׂרָאֵ֑ל הֽוּא־יַעֲשֶׂ֞ה אֶת־הַחַטָּ֣את וְאֶת־הַמִּנְחָ֗ה וְאֶת־הָעוֹלָה֙ וְאֶת־הַשְּׁלָמִ֔ים לְכַפֵּ֖ר בְּעַ֥ד בֵּֽית־יִשְׂרָאֵֽל׃{ס}
+וְעַֽל־הַנָּשִׂ֣יא יִֽהְיֶ֗ה הָעוֹל֣וֹת וְהַמִּנְחָה֮ וְהַנֵּ֒סֶךְ֒ בַּחַגִּ֤ים וּבֶחֳדָשִׁים֙ וּבַשַּׁבָּת֔וֹת בְּכׇֽל־מוֹעֲדֵ֖י בֵּ֣ית יִשְׂרָאֵ֑ל הֽוּא־יַעֲשֶׂ֞ה אֶת־הַחַטָּ֣את וְאֶת־הַמִּנְחָ֗ה וְאֶת־הָעוֹלָה֙ וְאֶת־הַשְּׁלָמִ֔ים לְכַפֵּ֖ר בְּעַ֥ד בֵּֽית־יִשְׂרָאֵֽל׃ {ס}
 
 
 And it shall be the prince’s part to give burnt offerings, and meal offerings, and drink offerings, on the feasts, and on the new moons, and on the sabbaths, at all appointed times of the house of Yisra᾽el: he shall prepare the sin offering, and the meal offering, and the burnt offering, and the peace offerings, to make atonement for the house of Yisra᾽el.
@@ -13249,7 +13249,7 @@ And he shall prepare a meal offering of an efa for a bullock, and an efa for a r
 [https://torahapp.org/share/book/Ezekiel/r/45:25](https://torahapp.org/share/book/Ezekiel/r/45:25)
 
 
-בַּשְּׁבִיעִ֡י בַּחֲמִשָּׁה֩ עָשָׂ֨ר י֤וֹם לַחֹ֙דֶשׁ֙ בֶּחָ֔ג יַעֲשֶׂ֥ה כָאֵ֖לֶּה שִׁבְעַ֣ת הַיָּמִ֑ים כַּֽחַטָּאת֙ כָּעֹלָ֔ה וְכַמִּנְחָ֖ה וְכַשָּֽׁמֶן׃{ס}
+בַּשְּׁבִיעִ֡י בַּחֲמִשָּׁה֩ עָשָׂ֨ר י֤וֹם לַחֹ֙דֶשׁ֙ בֶּחָ֔ג יַעֲשֶׂ֥ה כָאֵ֖לֶּה שִׁבְעַ֣ת הַיָּמִ֑ים כַּֽחַטָּאת֙ כָּעֹלָ֔ה וְכַמִּנְחָ֖ה וְכַשָּֽׁמֶן׃ {ס}
 
 
 In the seventh month, on the fifteenth day of the month, in the feast, shall he do the like the seven days; both as to the sin offering, as to the burnt offering, and as to the meal offering, and as to the oil.
@@ -13307,7 +13307,7 @@ And the burnt offering that the prince shall offer to the Lord on the sabbath da
 [https://torahapp.org/share/book/Ezekiel/r/46:5](https://torahapp.org/share/book/Ezekiel/r/46:5)
 
 
-וּמִנְחָה֙ אֵיפָ֣ה לָאַ֔יִל וְלַכְּבָשִׂ֥ים מִנְחָ֖ה מַתַּ֣ת יָד֑וֹ וְשֶׁ֖מֶן הִ֥ין לָאֵיפָֽה׃{ס}
+וּמִנְחָה֙ אֵיפָ֣ה לָאַ֔יִל וְלַכְּבָשִׂ֥ים מִנְחָ֖ה מַתַּ֣ת יָד֑וֹ וְשֶׁ֖מֶן הִ֥ין לָאֵיפָֽה׃ {ס}
 
 
 And the meal offering shall be an efa for a ram, and the meal offering for the lambs as he shall be able to give, and a hin of oil to every efa.
@@ -13373,7 +13373,7 @@ And the prince shall be in the midst of them; when they go in, he shall go in; a
 [https://torahapp.org/share/book/Ezekiel/r/46:11](https://torahapp.org/share/book/Ezekiel/r/46:11)
 
 
-וּבַחַגִּ֣ים וּבַמּוֹעֲדִ֗ים תִּהְיֶ֤ה הַמִּנְחָה֙ אֵיפָ֤ה לַפָּר֙ וְאֵיפָ֣ה לָאַ֔יִל וְלַכְּבָשִׂ֖ים מַתַּ֣ת יָד֑וֹ וְשֶׁ֖מֶן הִ֥ין לָאֵיפָֽה׃{פ}
+וּבַחַגִּ֣ים וּבַמּוֹעֲדִ֗ים תִּהְיֶ֤ה הַמִּנְחָה֙ אֵיפָ֤ה לַפָּר֙ וְאֵיפָ֣ה לָאַ֔יִל וְלַכְּבָשִׂ֖ים מַתַּ֣ת יָד֑וֹ וְשֶׁ֖מֶן הִ֥ין לָאֵיפָֽה׃ {פ}
 
 
 And on the feasts and on the appointed seasons the meal offering shall be an efa for a bullock, and an efa for a ram, and for the lambs as he is able to give, and a hin of oil with every efa.
@@ -13417,7 +13417,7 @@ And thou shalt prepare a meal offering for it every morning, the sixth part of a
 [https://torahapp.org/share/book/Ezekiel/r/46:15](https://torahapp.org/share/book/Ezekiel/r/46:15)
 
 
-(ועשו) [יַעֲשׂ֨וּ] אֶת־הַכֶּ֧בֶשׂ וְאֶת־הַמִּנְחָ֛ה וְאֶת־הַשֶּׁ֖מֶן בַּבֹּ֣קֶר בַּבֹּ֑קֶר עוֹלַ֖ת תָּמִֽיד׃{ס}
+(ועשו) [יַעֲשׂ֨וּ] אֶת־הַכֶּ֧בֶשׂ וְאֶת־הַמִּנְחָ֛ה וְאֶת־הַשֶּׁ֖מֶן בַּבֹּ֣קֶר בַּבֹּ֑קֶר עוֹלַ֖ת תָּמִֽיד׃ {ס}
 
 
 Thus shall they prepare the lamb, and the meal offering, and the oil, every morning for a continual burnt offering.
@@ -13428,7 +13428,7 @@ Thus shall they prepare the lamb, and the meal offering, and the oil, every morn
 [https://torahapp.org/share/book/Ezekiel/r/46:16](https://torahapp.org/share/book/Ezekiel/r/46:16)
 
 
-כֹּה־אָמַ֞ר אֲדֹנָ֣י יֱהֹוִ֗ה כִּֽי־יִתֵּ֨ן הַנָּשִׂ֤יא מַתָּנָה֙ לְאִ֣ישׁ מִבָּנָ֔יו נַחֲלָת֥וֹ הִ֖יא לְבָנָ֣יו תִּֽהְיֶ֑ה אֲחֻזָּתָ֥ם הִ֖יא בְּנַחֲלָֽה׃{ס}
+כֹּה־אָמַ֞ר אֲדֹנָ֣י יֱהֹוִ֗ה כִּֽי־יִתֵּ֨ן הַנָּשִׂ֤יא מַתָּנָה֙ לְאִ֣ישׁ מִבָּנָ֔יו נַחֲלָת֥וֹ הִ֖יא לְבָנָ֣יו תִּֽהְיֶ֑ה אֲחֻזָּתָ֥ם הִ֖יא בְּנַחֲלָֽה׃ {ס}
 
 
 Thus says the Lord God; if the prince give a gift to any of his sons, it shall be his inheritance, it shall be his sons’; it shall be their possession by inheritance.
@@ -13618,7 +13618,7 @@ Then he said to me, These waters issue out towards the eastern region, and go do
 [https://torahapp.org/share/book/Ezekiel/r/47:9](https://torahapp.org/share/book/Ezekiel/r/47:9)
 
 
-וְהָיָ֣ה כׇל־נֶ֣פֶשׁ חַיָּ֣ה׀אֲֽשֶׁר־יִשְׁרֹ֡ץ אֶ֣ל כׇּל־אֲשֶׁר֩ יָב֨וֹא שָׁ֤ם נַחֲלַ֙יִם֙ יִֽחְיֶ֔ה וְהָיָ֥ה הַדָּגָ֖ה רַבָּ֣ה מְאֹ֑ד כִּי֩ בָ֨אוּ שָׁ֜מָּה הַמַּ֣יִם הָאֵ֗לֶּה וְיֵרָֽפְאוּ֙ וָחָ֔י כֹּ֛ל אֲשֶׁר־יָ֥בוֹא שָׁ֖מָּה הַנָּֽחַל׃
+וְהָיָ֣ה כׇל־נֶ֣פֶשׁ חַיָּ֣ה ׀ אֲֽשֶׁר־יִשְׁרֹ֡ץ אֶ֣ל כׇּל־אֲשֶׁר֩ יָב֨וֹא שָׁ֤ם נַחֲלַ֙יִם֙ יִֽחְיֶ֔ה וְהָיָ֥ה הַדָּגָ֖ה רַבָּ֣ה מְאֹ֑ד כִּי֩ בָ֨אוּ שָׁ֜מָּה הַמַּ֣יִם הָאֵ֗לֶּה וְיֵרָֽפְאוּ֙ וָחָ֔י כֹּ֛ל אֲשֶׁר־יָ֥בוֹא שָׁ֖מָּה הַנָּֽחַל׃
 
 
 And it shall come to pass, that every living thing, with which it swarms, wherever the streams shall come, shall live: and there shall be a very great multitude of fish, because these waters shall come thither: so that everything shall be healed, and shall live where that stream comes.
@@ -13651,7 +13651,7 @@ But its miry places and its marshes shall not be healed; they shall be given for
 [https://torahapp.org/share/book/Ezekiel/r/47:12](https://torahapp.org/share/book/Ezekiel/r/47:12)
 
 
-וְעַל־הַנַּ֣חַל יַעֲלֶ֣ה עַל־שְׂפָת֣וֹ מִזֶּ֣ה׀וּמִזֶּ֣ה׀כׇּל־עֵֽץ־מַ֠אֲכָ֠ל לֹא־יִבּ֨וֹל עָלֵ֜הוּ וְלֹֽא־יִתֹּ֣ם פִּרְי֗וֹ לׇחֳדָשָׁיו֙ יְבַכֵּ֔ר כִּ֣י מֵימָ֔יו מִן־הַמִּקְדָּ֖שׁ הֵ֣מָּה יוֹצְאִ֑ים (והיו) [וְהָיָ֤ה] פִרְיוֹ֙ לְמַאֲכָ֔ל וְעָלֵ֖הוּ לִתְרוּפָֽה׃{פ}
+וְעַל־הַנַּ֣חַל יַעֲלֶ֣ה עַל־שְׂפָת֣וֹ מִזֶּ֣ה ׀ וּמִזֶּ֣ה ׀ כׇּל־עֵֽץ־מַ֠אֲכָ֠ל לֹא־יִבּ֨וֹל עָלֵ֜הוּ וְלֹֽא־יִתֹּ֣ם פִּרְי֗וֹ לׇחֳדָשָׁיו֙ יְבַכֵּ֔ר כִּ֣י מֵימָ֔יו מִן־הַמִּקְדָּ֖שׁ הֵ֣מָּה יוֹצְאִ֑ים (והיו) [וְהָיָ֤ה] פִרְיוֹ֙ לְמַאֲכָ֔ל וְעָלֵ֖הוּ לִתְרוּפָֽה׃ {פ}
 
 
 And by the stream upon its bank, on this side and on that side, shall grow all trees for food, whose leaf shall not wither, neither shall its fruit fail: it shall bring forth new fruit every month, because their waters have issued out of the sanctuary: and its fruit shall be for food, and its leaf for medicine.
@@ -13695,7 +13695,7 @@ And this shall be the border of the land towards the north side, from the great 
 [https://torahapp.org/share/book/Ezekiel/r/47:16](https://torahapp.org/share/book/Ezekiel/r/47:16)
 
 
-חֲמָ֤ת׀בֵּר֙וֹתָה֙ סִבְרַ֔יִם אֲשֶׁר֙ בֵּין־גְּב֣וּל דַּמֶּ֔שֶׂק וּבֵ֖ין גְּב֣וּל חֲמָ֑ת חָצֵר֙ הַתִּיכ֔וֹן אֲשֶׁ֖ר אֶל־גְּב֥וּל חַוְרָֽן׃
+חֲמָ֤ת ׀ בֵּר֙וֹתָה֙ סִבְרַ֔יִם אֲשֶׁר֙ בֵּין־גְּב֣וּל דַּמֶּ֔שֶׂק וּבֵ֖ין גְּב֣וּל חֲמָ֑ת חָצֵר֙ הַתִּיכ֔וֹן אֲשֶׁ֖ר אֶל־גְּב֥וּל חַוְרָֽן׃
 
 
 Ḥamat, Berota, Sivrayim, which is between the border of Dammeseq and the border of Ḥamat; the middle Ḥażer, which is by the border of Ḥavran.
@@ -13706,7 +13706,7 @@ And this shall be the border of the land towards the north side, from the great 
 [https://torahapp.org/share/book/Ezekiel/r/47:17](https://torahapp.org/share/book/Ezekiel/r/47:17)
 
 
-וְהָיָ֨ה גְב֜וּל מִן־הַיָּ֗ם חֲצַ֤ר עֵינוֹן֙ גְּב֣וּל דַּמֶּ֔שֶׂק וְצָפ֥וֹן׀צָפ֖וֹנָה וּגְב֣וּל חֲמָ֑ת וְאֵ֖ת פְּאַ֥ת צָפֽוֹן׃
+וְהָיָ֨ה גְב֜וּל מִן־הַיָּ֗ם חֲצַ֤ר עֵינוֹן֙ גְּב֣וּל דַּמֶּ֔שֶׂק וְצָפ֥וֹן ׀ צָפ֖וֹנָה וּגְב֣וּל חֲמָ֑ת וְאֵ֖ת פְּאַ֥ת צָפֽוֹן׃
 
 
 And the border from the sea shall be Ḥażar-῾enon, the border of Dammeseq, and the north northward, and the border of Ḥamat. That is the north side.
@@ -13772,7 +13772,7 @@ And it shall come to pass, that you shall divide it by lot for an inheritance to
 [https://torahapp.org/share/book/Ezekiel/r/47:23](https://torahapp.org/share/book/Ezekiel/r/47:23)
 
 
-וְהָיָ֣ה בַשֵּׁ֔בֶט אֲשֶׁר־גָּ֥ר הַגֵּ֖ר אִתּ֑וֹ שָׁ֚ם תִּתְּנ֣וּ נַחֲלָת֔וֹ נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+וְהָיָ֣ה בַשֵּׁ֔בֶט אֲשֶׁר־גָּ֥ר הַגֵּ֖ר אִתּ֑וֹ שָׁ֚ם תִּתְּנ֣וּ נַחֲלָת֔וֹ נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 And it shall come to pass, that in whatever tribe the stranger may sojourn, there shall you give him his inheritance, says the Lord God.
@@ -13786,7 +13786,7 @@ And it shall come to pass, that in whatever tribe the stranger may sojourn, ther
 [https://torahapp.org/share/book/Ezekiel/r/48:1](https://torahapp.org/share/book/Ezekiel/r/48:1)
 
 
-וְאֵ֖לֶּה שְׁמ֣וֹת הַשְּׁבָטִ֑ים מִקְצֵ֣ה צָפ֡וֹנָה אֶל־יַ֣ד דֶּֽרֶךְ־חֶתְלֹ֣ן׀לְֽבוֹא־חֲמָ֡ת חֲצַ֣ר עֵינָן֩ גְּב֨וּל דַּמֶּ֤שֶׂק צָפ֙וֹנָה֙ אֶל־יַ֣ד חֲמָ֔ת וְהָיוּ־ל֧וֹ פְאַת־קָדִ֛ים הַיָּ֖ם דָּ֥ן אֶחָֽד׃
+וְאֵ֖לֶּה שְׁמ֣וֹת הַשְּׁבָטִ֑ים מִקְצֵ֣ה צָפ֡וֹנָה אֶל־יַ֣ד דֶּֽרֶךְ־חֶתְלֹ֣ן ׀ לְֽבוֹא־חֲמָ֡ת חֲצַ֣ר עֵינָן֩ גְּב֨וּל דַּמֶּ֤שֶׂק צָפ֙וֹנָה֙ אֶל־יַ֣ד חֲמָ֔ת וְהָיוּ־ל֧וֹ פְאַת־קָדִ֛ים הַיָּ֖ם דָּ֥ן אֶחָֽד׃
 
 
 Now these are the names of the tribes. From the north end beside the way to Ḥetlon, as one goes to Ḥamat, Ḥażar-῾enan, the border of Dammeseq northward beside Ḥamat; for these are his sides east and west; a portion for Dan.
@@ -13797,7 +13797,7 @@ Now these are the names of the tribes. From the north end beside the way to Ḥe
 [https://torahapp.org/share/book/Ezekiel/r/48:2](https://torahapp.org/share/book/Ezekiel/r/48:2)
 
 
-וְעַ֣ל**׀** גְּב֣וּל דָּ֗ן מִפְּאַ֥ת קָדִ֛ים עַד־פְּאַת־יָ֖מָּה אָשֵׁ֥ר אֶחָֽד׃
+וְעַ֣ל **׀** גְּב֣וּל דָּ֗ן מִפְּאַ֥ת קָדִ֛ים עַד־פְּאַת־יָ֖מָּה אָשֵׁ֥ר אֶחָֽד׃
 
 
 And by the border of Dan, from the east side to the west side a portion for Asher.
@@ -13808,7 +13808,7 @@ And by the border of Dan, from the east side to the west side a portion for Ashe
 [https://torahapp.org/share/book/Ezekiel/r/48:3](https://torahapp.org/share/book/Ezekiel/r/48:3)
 
 
-וְעַ֣ל**׀** גְּב֣וּל אָשֵׁ֗ר מִפְּאַ֥ת קָדִ֛ימָה וְעַד־פְּאַת־יָ֖מָּה נַפְתָּלִ֥י אֶחָֽד׃
+וְעַ֣ל **׀** גְּב֣וּל אָשֵׁ֗ר מִפְּאַ֥ת קָדִ֛ימָה וְעַד־פְּאַת־יָ֖מָּה נַפְתָּלִ֥י אֶחָֽד׃
 
 
 And by the border of Asher, from the east side to the west side, a portion for Naftali.
@@ -13819,7 +13819,7 @@ And by the border of Asher, from the east side to the west side, a portion for N
 [https://torahapp.org/share/book/Ezekiel/r/48:4](https://torahapp.org/share/book/Ezekiel/r/48:4)
 
 
-וְעַ֣ל**׀** גְּב֣וּל נַפְתָּלִ֗י מִפְּאַ֥ת קָדִ֛מָה עַד־פְּאַת־יָ֖מָּה מְנַשֶּׁ֥ה אֶחָֽד׃
+וְעַ֣ל **׀** גְּב֣וּל נַפְתָּלִ֗י מִפְּאַ֥ת קָדִ֛מָה עַד־פְּאַת־יָ֖מָּה מְנַשֶּׁ֥ה אֶחָֽד׃
 
 
 And by the border of Naftali, from the east side to the west side, a portion for Menashshe.
@@ -13830,7 +13830,7 @@ And by the border of Naftali, from the east side to the west side, a portion for
 [https://torahapp.org/share/book/Ezekiel/r/48:5](https://torahapp.org/share/book/Ezekiel/r/48:5)
 
 
-וְעַ֣ל**׀** גְּב֣וּל מְנַשֶּׁ֗ה מִפְּאַ֥ת קָדִ֛מָה עַד־פְּאַת־יָ֖מָּה אֶפְרַ֥יִם אֶחָֽד׃
+וְעַ֣ל **׀** גְּב֣וּל מְנַשֶּׁ֗ה מִפְּאַ֥ת קָדִ֛מָה עַד־פְּאַת־יָ֖מָּה אֶפְרַ֥יִם אֶחָֽד׃
 
 
 And by the border of Menashshe, from the east side to the west side, a portion for Efrayim.
@@ -13841,7 +13841,7 @@ And by the border of Menashshe, from the east side to the west side, a portion f
 [https://torahapp.org/share/book/Ezekiel/r/48:6](https://torahapp.org/share/book/Ezekiel/r/48:6)
 
 
-וְעַ֣ל**׀** גְּב֣וּל אֶפְרַ֗יִם מִפְּאַ֥ת קָדִ֛ים וְעַד־פְּאַת־יָ֖מָּה רְאוּבֵ֥ן אֶחָֽד׃
+וְעַ֣ל **׀** גְּב֣וּל אֶפְרַ֗יִם מִפְּאַ֥ת קָדִ֛ים וְעַד־פְּאַת־יָ֖מָּה רְאוּבֵ֥ן אֶחָֽד׃
 
 
 And by the border of Efrayim, from the east side to the west side a portion for Re᾽uven.
@@ -13852,7 +13852,7 @@ And by the border of Efrayim, from the east side to the west side a portion for 
 [https://torahapp.org/share/book/Ezekiel/r/48:7](https://torahapp.org/share/book/Ezekiel/r/48:7)
 
 
-וְעַ֣ל**׀** גְּב֣וּל רְאוּבֵ֗ן מִפְּאַ֥ת קָדִ֛ים עַד־פְּאַת־יָ֖מָּה יְהוּדָ֥ה אֶחָֽד׃
+וְעַ֣ל **׀** גְּב֣וּל רְאוּבֵ֗ן מִפְּאַ֥ת קָדִ֛ים עַד־פְּאַת־יָ֖מָּה יְהוּדָ֥ה אֶחָֽד׃
 
 
 And by the border of Re᾽uven, from the east side to the west side, a portion for Yehuda.
@@ -13973,7 +13973,7 @@ And the city shall have open lands, to the north two hundred and fifty, and to t
 [https://torahapp.org/share/book/Ezekiel/r/48:18](https://torahapp.org/share/book/Ezekiel/r/48:18)
 
 
-וְהַנּוֹתָ֨ר בָּאֹ֜רֶךְ לְעֻמַּ֣ת**׀** תְּרוּמַ֣ת הַקֹּ֗דֶשׁ עֲשֶׂ֨רֶת אֲלָפִ֤ים קָדִ֙ימָה֙ וַעֲשֶׂ֤רֶת אֲלָפִים֙ יָ֔מָּה וְהָיָ֕ה לְעֻמַּ֖ת תְּרוּמַ֣ת הַקֹּ֑דֶשׁ וְהָיְתָ֤ה תְבֽוּאָתֹה֙ לְלֶ֔חֶם לְעֹבְדֵ֖י הָעִֽיר׃
+וְהַנּוֹתָ֨ר בָּאֹ֜רֶךְ לְעֻמַּ֣ת **׀** תְּרוּמַ֣ת הַקֹּ֗דֶשׁ עֲשֶׂ֨רֶת אֲלָפִ֤ים קָדִ֙ימָה֙ וַעֲשֶׂ֤רֶת אֲלָפִים֙ יָ֔מָּה וְהָיָ֕ה לְעֻמַּ֖ת תְּרוּמַ֣ת הַקֹּ֑דֶשׁ וְהָיְתָ֤ה תְבֽוּאָתֹה֙ לְלֶ֔חֶם לְעֹבְדֵ֖י הָעִֽיר׃
 
 
 And the residue in the length corresponding to the designated holy portion shall be ten thousand eastward, and ten thousand westward: and it shall be alongside the designated holy portion; and its produce shall be for food for those that work in the city.
@@ -14006,7 +14006,7 @@ And the designated portion shall be twenty five thousand by twenty five thousand
 [https://torahapp.org/share/book/Ezekiel/r/48:21](https://torahapp.org/share/book/Ezekiel/r/48:21)
 
 
-וְהַנּוֹתָ֣ר לַנָּשִׂ֣יא מִזֶּ֣ה׀וּמִזֶּ֣ה׀לִתְרֽוּמַת־הַקֹּ֣דֶשׁ וְלַאֲחֻזַּ֪ת הָעִ֟יר אֶל־פְּנֵ֣י חֲמִשָּׁה֩ וְעֶשְׂרִ֨ים אֶ֥לֶף׀תְּרוּמָה֮ עַד־גְּב֣וּל קָדִ֒ימָה֒ וְיָ֗מָּה עַל־פְּ֠נֵ֠י חֲמִשָּׁ֨ה וְעֶשְׂרִ֥ים אֶ֙לֶף֙ עַל־גְּב֣וּל יָ֔מָּה לְעֻמַּ֥ת חֲלָקִ֖ים לַנָּשִׂ֑יא וְהָֽיְתָה֙ תְּרוּמַ֣ת הַקֹּ֔דֶשׁ וּמִקְדַּ֥שׁ הַבַּ֖יִת בְּתוֹכֹֽה׃
+וְהַנּוֹתָ֣ר לַנָּשִׂ֣יא מִזֶּ֣ה ׀ וּמִזֶּ֣ה ׀ לִתְרֽוּמַת־הַקֹּ֣דֶשׁ וְלַאֲחֻזַּ֪ת הָעִ֟יר אֶל־פְּנֵ֣י חֲמִשָּׁה֩ וְעֶשְׂרִ֨ים אֶ֥לֶף ׀ תְּרוּמָה֮ עַד־גְּב֣וּל קָדִ֒ימָה֒ וְיָ֗מָּה עַל־פְּ֠נֵ֠י חֲמִשָּׁ֨ה וְעֶשְׂרִ֥ים אֶ֙לֶף֙ עַל־גְּב֣וּל יָ֔מָּה לְעֻמַּ֥ת חֲלָקִ֖ים לַנָּשִׂ֑יא וְהָֽיְתָה֙ תְּרוּמַ֣ת הַקֹּ֔דֶשׁ וּמִקְדַּ֥שׁ הַבַּ֖יִת בְּתוֹכֹֽה׃
 
 
 And the residue shall be for the prince, on the one side and on the other of the holy portion, and of the possession of the city; in front of the twenty five thousand of the designated area to the east border, and westward in front of the twenty five thousand to the west border: corresponding to the portions of the tribes shall be the area for the prince: and the holy area set apart, and the sanctuary of the house shall be in the midst of it.
@@ -14017,7 +14017,7 @@ And the residue shall be for the prince, on the one side and on the other of the
 [https://torahapp.org/share/book/Ezekiel/r/48:22](https://torahapp.org/share/book/Ezekiel/r/48:22)
 
 
-וּמֵאֲחֻזַּ֤ת הַלְוִיִּם֙ וּמֵאֲחֻזַּ֣ת הָעִ֔יר בְּת֛וֹךְ אֲשֶׁ֥ר לַנָּשִׂ֖יא יִהְיֶ֑ה בֵּ֣ין**׀** גְּב֣וּל יְהוּדָ֗ה וּבֵין֙ גְּב֣וּל בִּנְיָמִ֔ן לַנָּשִׂ֖יא יִהְיֶֽה׃
+וּמֵאֲחֻזַּ֤ת הַלְוִיִּם֙ וּמֵאֲחֻזַּ֣ת הָעִ֔יר בְּת֛וֹךְ אֲשֶׁ֥ר לַנָּשִׂ֖יא יִהְיֶ֑ה בֵּ֣ין **׀** גְּב֣וּל יְהוּדָ֗ה וּבֵין֙ גְּב֣וּל בִּנְיָמִ֔ן לַנָּשִׂ֖יא יִהְיֶֽה׃
 
 
 Thus the possession of the Levites, and the possession of the city, shall be in the midst of that which is the prince’s; between the border of Yehuda and the border of Binyamin, shall be the portion of the prince.
@@ -14039,7 +14039,7 @@ As for the rest of the tribes from the east side to the west side, Binyamin shal
 [https://torahapp.org/share/book/Ezekiel/r/48:24](https://torahapp.org/share/book/Ezekiel/r/48:24)
 
 
-וְעַ֣ל**׀** גְּב֣וּל בִּנְיָמִ֗ן מִפְּאַ֥ת קָדִ֛ימָה עַד־פְּאַת־יָ֖מָּה שִׁמְע֥וֹן אֶחָֽד׃
+וְעַ֣ל **׀** גְּב֣וּל בִּנְיָמִ֗ן מִפְּאַ֥ת קָדִ֛ימָה עַד־פְּאַת־יָ֖מָּה שִׁמְע֥וֹן אֶחָֽד׃
 
 
 And by the border of Binyamin; from the east side to the west side, Shim῾on shall have a portion.
@@ -14050,7 +14050,7 @@ And by the border of Binyamin; from the east side to the west side, Shim῾on sh
 [https://torahapp.org/share/book/Ezekiel/r/48:25](https://torahapp.org/share/book/Ezekiel/r/48:25)
 
 
-וְעַ֣ל**׀** גְּב֣וּל שִׁמְע֗וֹן מִפְּאַ֥ת קָדִ֛ימָה עַד־פְּאַת־יָ֖מָּה יִשָּׂשכָ֥ר אֶחָֽד׃
+וְעַ֣ל **׀** גְּב֣וּל שִׁמְע֗וֹן מִפְּאַ֥ת קָדִ֛ימָה עַד־פְּאַת־יָ֖מָּה יִשָּׂשכָ֥ר אֶחָֽד׃
 
 
 And by the border of Shim῾on. from the east side to the west side, Yissakhar shall have a portion.
@@ -14061,7 +14061,7 @@ And by the border of Shim῾on. from the east side to the west side, Yissakhar s
 [https://torahapp.org/share/book/Ezekiel/r/48:26](https://torahapp.org/share/book/Ezekiel/r/48:26)
 
 
-וְעַ֣ל**׀** גְּב֣וּל יִשָּׂשכָ֗ר מִפְּאַ֥ת קָדִ֛ימָה עַד־פְּאַת־יָ֖מָּה זְבוּלֻ֥ן אֶחָֽד׃
+וְעַ֣ל **׀** גְּב֣וּל יִשָּׂשכָ֗ר מִפְּאַ֥ת קָדִ֛ימָה עַד־פְּאַת־יָ֖מָּה זְבוּלֻ֥ן אֶחָֽד׃
 
 
 And by the border of Yissakhar, from the east side to the west side, Zevulun shall have a portion.
@@ -14072,7 +14072,7 @@ And by the border of Yissakhar, from the east side to the west side, Zevulun sha
 [https://torahapp.org/share/book/Ezekiel/r/48:27](https://torahapp.org/share/book/Ezekiel/r/48:27)
 
 
-וְעַ֣ל**׀** גְּב֣וּל זְבוּלֻ֗ן מִפְּאַ֥ת קָדִ֛מָה עַד־פְּאַת־יָ֖מָּה גָּ֥ד אֶחָֽד׃
+וְעַ֣ל **׀** גְּב֣וּל זְבוּלֻ֗ן מִפְּאַ֥ת קָדִ֛מָה עַד־פְּאַת־יָ֖מָּה גָּ֥ד אֶחָֽד׃
 
 
 And by the border of Zevulun, from the east side to the west side. Gad shall have one portion.
@@ -14094,7 +14094,7 @@ And by the border of Gad, at the Negev side southward, the border shall be from 
 [https://torahapp.org/share/book/Ezekiel/r/48:29](https://torahapp.org/share/book/Ezekiel/r/48:29)
 
 
-זֹ֥את הָאָ֛רֶץ אֲשֶׁר־תַּפִּ֥ילוּ מִֽנַּחֲלָ֖ה לְשִׁבְטֵ֣י יִשְׂרָאֵ֑ל וְאֵ֙לֶּה֙ מַחְלְקוֹתָ֔ם נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃{ס}
+זֹ֥את הָאָ֛רֶץ אֲשֶׁר־תַּפִּ֥ילוּ מִֽנַּחֲלָ֖ה לְשִׁבְטֵ֣י יִשְׂרָאֵ֑ל וְאֵ֙לֶּה֙ מַחְלְקוֹתָ֔ם נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃ {ס}
 
 
 This is the land which you shall divide by lot to the tribes of Yisra᾽el for inheritance, and these are their portions, says the Lord God.
@@ -14160,7 +14160,7 @@ At the west side there is a measure of four thousand five hundred, with their th
 [https://torahapp.org/share/book/Ezekiel/r/48:35](https://torahapp.org/share/book/Ezekiel/r/48:35)
 
 
-סָבִ֕יב שְׁמֹנָ֥ה עָשָׂ֖ר אָ֑לֶף וְשֵׁם־הָעִ֥יר מִיּ֖וֹם יְהֹוָ֥ה׀שָֽׁמָּה׃
+סָבִ֕יב שְׁמֹנָ֥ה עָשָׂ֖ר אָ֑לֶף וְשֵׁם־הָעִ֥יר מִיּ֖וֹם יְהֹוָ֥ה ׀ שָֽׁמָּה׃
 
 
 It shall be round about eighteen thousand measures: and the name of the city from that day shall be, The Lord is there.

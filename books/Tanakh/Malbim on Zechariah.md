@@ -951,7 +951,7 @@ Verse 12. **For thus says Hashem.** He informed them that, nevertheless, the glo
 [https://torahapp.org/share/book/Malbim%20on%20Zechariah/r/6:2:1](https://torahapp.org/share/book/Malbim%20on%20Zechariah/r/6:2:1)
 
 
-**במרכבה** **הראשונה סוסים אדומים**, מלכות יון שיצאה בראשונה היו מוכנים לשפך דם רב, כמו שראה במראה הראשונה איש רוכב על סוס אדום, **ובמרכבה השנית סוסים שחורים** שהוא מלכות רומי שאחר מלכות יון, שהם ג"כ מוכנים לשפוך דם, וזה נכלל במראה שחור כמ"ש חז"ל (פרק אלו טרפות) שהשחור אדום הוא אלא שלקה, ונוסף לזה מראה השחרות מורה על גלות האפל והחשוך והלילה הארוכה שיהיה לישראל בגלות רומי, שתי המרכבות האלה יצאו מצד אחד הצפוני:
+**במרכבה הראשונה סוסים אדומים**, מלכות יון שיצאה בראשונה היו מוכנים לשפך דם רב, כמו שראה במראה הראשונה איש רוכב על סוס אדום, **ובמרכבה השנית סוסים שחורים** שהוא מלכות רומי שאחר מלכות יון, שהם ג"כ מוכנים לשפוך דם, וזה נכלל במראה שחור כמ"ש חז"ל (פרק אלו טרפות) שהשחור אדום הוא אלא שלקה, ונוסף לזה מראה השחרות מורה על גלות האפל והחשוך והלילה הארוכה שיהיה לישראל בגלות רומי, שתי המרכבות האלה יצאו מצד אחד הצפוני:
 
 
 **In the first chariot were red horses.** The Greek Empire, which arose first, was prepared to shed much blood, just as he had seen in the first vision a man riding upon a red horse. **And in the second chariot were black horses.** This represents the Roman Empire, which followed the Greek Empire and was likewise prepared to shed blood. This is included in the color black, as our Sages said (in the chapter *Elu Terefot*), “Black is actually red that has been stricken.” In addition, the color black signifies the dark and gloomy exile and the long night that Israel would endure under Roman rule. These two chariots emerged from the same northern side.

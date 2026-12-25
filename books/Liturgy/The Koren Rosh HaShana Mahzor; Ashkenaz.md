@@ -12489,7 +12489,7 @@ who has not made me a slave.
 
 
 בָּרוּךְ אַתָּה יהוה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם
-** שֶׁלֹּא עָשַֽׂנִי אִשָּׁה. / ** שֶׁעָשַֽׂנִי כִּרְצוֹנוֹ.
+ שֶׁלֹּא עָשַֽׂנִי אִשָּׁה. / שֶׁעָשַֽׂנִי כִּרְצוֹנוֹ.
 
 
 Blessed are You, LORD our God, King of the Universe,
@@ -21501,8 +21501,8 @@ through Your servant Moses, by Your own word, as it is said:
 *בשבת:*
 
 
-*On
-Shabbat:*
+*On*
+*Shabbat:*
 
 
 ###### The Koren Rosh HaShana Mahzor; Ashkenaz, First Day, Musaf 31
@@ -24431,8 +24431,8 @@ through Your servant Moses, by Your own word, as it is said:
 *בשבת:*
 
 
-*On
-Shabbat:*
+*On*
+*Shabbat:*
 
 
 ###### The Koren Rosh HaShana Mahzor; Ashkenaz, First Day, Leader's Repetition for Musaf 156
@@ -27486,8 +27486,8 @@ and the fruit of the vine.
 [https://torahapp.org/share/book/The%20Koren%20Rosh%20HaShana%20Mahzor%3B%20Ashkenaz/s/First%20Day,_Kiddush%20and%20Al%20HaMihya/r/34](https://torahapp.org/share/book/The%20Koren%20Rosh%20HaShana%20Mahzor%3B%20Ashkenaz/s/First%20Day,_Kiddush%20and%20Al%20HaMihya/r/34)
 
 
-**If the wine is from*ארץ ישראל*, then substitute*גַפְנָהּ*for*הַגָּֽפֶן*.
-**If the fruit is from*ארץ ישראל*, then substitute*פֵּרוֹתֶֽיהָ*for*הַפֵּרוֹת.
+**If the wine is from* ארץ ישראל*, then substitute* גַפְנָהּ *for* הַגָּֽפֶן*.*
+***If the fruit is from* ארץ ישראל*, then substitute* פֵּרוֹתֶֽיהָ *for* הַפֵּרוֹת.
 
 
 ###### The Koren Rosh HaShana Mahzor; Ashkenaz, First Day, Kiddush and Al HaMihya 35
@@ -38167,8 +38167,8 @@ and the fruit of the vine.
 [https://torahapp.org/share/book/The%20Koren%20Rosh%20HaShana%20Mahzor%3B%20Ashkenaz/s/Second%20Day,_Kiddush%20and%20Al%20HaMihya/r/30](https://torahapp.org/share/book/The%20Koren%20Rosh%20HaShana%20Mahzor%3B%20Ashkenaz/s/Second%20Day,_Kiddush%20and%20Al%20HaMihya/r/30)
 
 
-**If the wine is from*ארץ ישראל*, then substitute*גַפְנָהּ*for*הַגָּֽפֶן*.
-**If the fruit is from*ארץ ישראל*, then substitute*פֵּרוֹתֶֽיהָ*for*הַפֵּרוֹת.
+**If the wine is from* ארץ ישראל*, then substitute* גַפְנָהּ *for* הַגָּֽפֶן*.*
+***If the fruit is from* ארץ ישראל*, then substitute* פֵּרוֹתֶֽיהָ *for* הַפֵּרוֹת.
 
 
 ###### The Koren Rosh HaShana Mahzor; Ashkenaz, Second Day, Kiddush and Al HaMihya 31

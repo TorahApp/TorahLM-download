@@ -3196,7 +3196,7 @@ Version (En): Sefaria Community Translation (Segments: 9)
 [https://torahapp.org/share/book/Binyan%20Yehoshua%20on%20Avot%20D%27Rabbi%20Natan/r/5:1:2](https://torahapp.org/share/book/Binyan%20Yehoshua%20on%20Avot%20D%27Rabbi%20Natan/r/5:1:2)
 
 
-**סוכו.**מקום. שהיה אדון למקום הנקרא סוכו ר״ב ותי״ט:
+**סוכו.** מקום. שהיה אדון למקום הנקרא סוכו ר״ב ותי״ט:
 
 
 ###### Binyan Yehoshua on Avot D'Rabbi Natan 5:1:3
@@ -10875,7 +10875,7 @@ Version (En): Sefaria Community Translation (Segments: 9)
 [https://torahapp.org/share/book/Binyan%20Yehoshua%20on%20Avot%20D%27Rabbi%20Natan/r/30:1:1](https://torahapp.org/share/book/Binyan%20Yehoshua%20on%20Avot%20D%27Rabbi%20Natan/r/30:1:1)
 
 
-**רבי נתן בי״א.** בפ״א פ״ד מ״ט איתא רבי יונתן אומר וגם הגרסא בהיפך בתחלה כל המקיים וכו׳ ואח״כ כל המבטל וכו׳ ע״ש:
+**רבי נתן בי״א.** 	 בפ״א פ״ד מ״ט איתא רבי יונתן אומר וגם הגרסא בהיפך בתחלה כל המקיים וכו׳ ואח״כ כל המבטל וכו׳ ע״ש:
 
 
 ###### Binyan Yehoshua on Avot D'Rabbi Natan 30:1:2

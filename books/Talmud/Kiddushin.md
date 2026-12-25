@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English (Segments: 2402, License: CC-BY
 **הָאִשָּׁה נִקְנֵית** בְּשָׁלֹשׁ דְּרָכִים, וְקוֹנָה אֶת עַצְמָהּ בִּשְׁתֵּי דְרָכִים. נִקְנֵית בְּכֶסֶף, בִּשְׁטָר, וּבְבִיאָה. בְּכֶסֶף: בֵּית שַׁמַּאי אוֹמְרִים בְּדִינָר וּבְשָׁוֶה דִּינָר, וּבֵית הִלֵּל אוֹמְרִים: בִּפְרוּטָה וּבְשָׁוֶה פְּרוּטָה. וְכַמָּה הִיא פְּרוּטָה – אֶחָד מִשְּׁמֹנָה בָּאִיסָּר הָאִיטַלְקִי.
 
 
-**MISHNA:** **A woman is acquired** by, i.e., becomes betrothed to, a man to be his wife **in three ways, and she acquires herself,** i.e., she terminates her marriage, **in two ways.** The mishna elaborates: **She is acquired through money, through a document, and through sexual intercourse.** With regard to a betrothal **through money,** there is a dispute between *tanna’im*: **Beit Shammai say** that she can be acquired **with one dinar or with** anything that is **worth one dinar. And Beit Hillel say:** She can be acquired **with one *peruta*,** a small copper coin, **or with** anything that is **worth one *peruta*.** The mishna further clarifies: **And how much is** the value of **one *peruta*,** by the fixed value of silver? The mishna explains that it is **one-eighth of the Italian *issar*,** which is a small silver coin.
+**MISHNA: A woman is acquired** by, i.e., becomes betrothed to, a man to be his wife **in three ways, and she acquires herself,** i.e., she terminates her marriage, **in two ways.** The mishna elaborates: **She is acquired through money, through a document, and through sexual intercourse.** With regard to a betrothal **through money,** there is a dispute between *tanna’im*: **Beit Shammai say** that she can be acquired **with one dinar or with** anything that is **worth one dinar. And Beit Hillel say:** She can be acquired **with one *peruta*,** a small copper coin, **or with** anything that is **worth one *peruta*.** The mishna further clarifies: **And how much is** the value of **one *peruta*,** by the fixed value of silver? The mishna explains that it is **one-eighth of the Italian *issar*,** which is a small silver coin.
 
 
 ###### Kiddushin 2a:2
@@ -4163,7 +4163,7 @@ The Gemara asks: **But this** term **“shoe,” does it come** to teach **this?
 **מַתְנִי׳** עֶבֶד עִבְרִי נִקְנֶה בְּכֶסֶף וּבִשְׁטָר, וְקוֹנֶה עַצְמוֹ בְּשָׁנִים, וּבַיּוֹבֵל, וּבְגִרְעוֹן כֶּסֶף. יְתֵירָה עָלָיו אָמָה הָעִבְרִיָּה שֶׁקּוֹנָה אֶת עַצְמָהּ בְּסִימָנִין. הַנִּרְצָע, נִקְנֶה בִּרְצִיעָה, וְקוֹנֶה אֶת עַצְמוֹ בַּיּוֹבֵל, וּבְמִיתַת הָאָדוֹן.
 
 
-**MISHNA:** **A Hebrew slave** can be **acquired** by his master **through money or through a document, and** he can **acquire himself,** i.e., he is emancipated, **through years,** i.e., when he completes his six years of labor, **or through the** advent of the **Jubilee** Year, **or through the deduction of money.** The slave can redeem himself during the six years by paying for his remaining years of slavery. **A Hebrew maidservant** has one mode of emancipation **more than him, as she acquires herself through signs** indicating puberty. A slave **who is pierced** after serving six years is **acquired** as a slave for a longer period **through piercing** his ear with an awl, **and** he **acquires himself through the** advent of the **Jubilee** Year **or through** the **death of the master.**
+**MISHNA: A Hebrew slave** can be **acquired** by his master **through money or through a document, and** he can **acquire himself,** i.e., he is emancipated, **through years,** i.e., when he completes his six years of labor, **or through the** advent of the **Jubilee** Year, **or through the deduction of money.** The slave can redeem himself during the six years by paying for his remaining years of slavery. **A Hebrew maidservant** has one mode of emancipation **more than him, as she acquires herself through signs** indicating puberty. A slave **who is pierced** after serving six years is **acquired** as a slave for a longer period **through piercing** his ear with an awl, **and** he **acquires himself through the** advent of the **Jubilee** Year **or through** the **death of the master.**
 
 
 ###### Kiddushin 14b:3
@@ -7401,7 +7401,7 @@ The *baraita* adds: Since the verse states **“door,” I** would **derive** th
 **מַתְנִי׳** עֶבֶד כְּנַעֲנִי נִקְנֶה בְּכֶסֶף וּבִשְׁטָר וּבַחֲזָקָה, וְקוֹנֶה אֶת עַצְמוֹ בְּכֶסֶף עַל יְדֵי אֲחֵרִים, וּבִשְׁטָר עַל יְדֵי עַצְמוֹ, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: בְּכֶסֶף עַל יְדֵי עַצְמוֹ וּבִשְׁטָר עַל יְדֵי אֲחֵרִים, וּבִלְבַד שֶׁיְּהֵא הַכֶּסֶף מִשֶּׁל אֲחֵרִים.
 
 
-**MISHNA:** **A Canaanite slave is acquired by** means of **money, by** means of **a document, or by** means of the master **taking possession** of him. **And he can acquire himself,** i.e., his freedom, **by** means of **money** given **by others,** i.e., other people can give money to his master, **and by** means of **a bill** of manumission if he accepts it **by himself.** This is **the statement of Rabbi Meir. And the Rabbis say:** The slave can be freed **by** means of **money** given **by himself, and by** means of **a bill** of manumission if it is accepted **by others, provided that the money** he gives **belongs to others,** not to him. This is because the slave cannot possess property, as anything owned by a slave is considered his master’s.
+**MISHNA: A Canaanite slave is acquired by** means of **money, by** means of **a document, or by** means of the master **taking possession** of him. **And he can acquire himself,** i.e., his freedom, **by** means of **money** given **by others,** i.e., other people can give money to his master, **and by** means of **a bill** of manumission if he accepts it **by himself.** This is **the statement of Rabbi Meir. And the Rabbis say:** The slave can be freed **by** means of **money** given **by himself, and by** means of **a bill** of manumission if it is accepted **by others, provided that the money** he gives **belongs to others,** not to him. This is because the slave cannot possess property, as anything owned by a slave is considered his master’s.
 
 
 ###### Kiddushin 22b:7
@@ -8420,7 +8420,7 @@ The Gemara asks: Could Rabbi Yehuda possibly mean that these blemishes apply onl
 **מַתְנִי׳** בְּהֵמָה גַּסָּה נִקְנֵית בִּמְסִירָה, וְהַדַּקָּה בְּהַגְבָּהָה, דִּבְרֵי רַבִּי מֵאִיר וְרַבִּי אֱלִיעֶזֶר. וַחֲכָמִים אוֹמְרִים: בְּהֵמָה דַּקָּה נִקְנֵית בִּמְשִׁיכָה.
 
 
-**MISHNA:** **A large domesticated animal is acquired by passing,** when its current owner transfers it to a buyer by giving him the reins or the bit. **And a small** domesticated animal is acquired **by lifting.** This is **the statement of Rabbi Meir and Rabbi Eliezer. And the Rabbis say: A small domesticated animal can be acquired by pulling** also, and there is no need to lift it.
+**MISHNA: A large domesticated animal is acquired by passing,** when its current owner transfers it to a buyer by giving him the reins or the bit. **And a small** domesticated animal is acquired **by lifting.** This is **the statement of Rabbi Meir and Rabbi Eliezer. And the Rabbis say: A small domesticated animal can be acquired by pulling** also, and there is no need to lift it.
 
 
 ###### Kiddushin 25b:4
@@ -8431,7 +8431,7 @@ The Gemara asks: Could Rabbi Yehuda possibly mean that these blemishes apply onl
 **גְּמָ׳** דָּרֵשׁ רַב בְּקִימְחוֹנְיָא: בְּהֵמָה גַּסָּה נִקְנֵית בִּמְשִׁיכָה. אַשְׁכְּחִינְהוּ שְׁמוּאֵל לְתַלְמִידֵי דְּרַב, אֲמַר לְהוּ: מִי אָמַר רַב בְּהֵמָה גַּסָּה נִקְנֵית בִּמְשִׁיכָה? וְהָאֲנַן בִּמְסִירָה תְּנַן! וְרַב נָמֵי בִּמְסִירָה אָמַר, הֲדַר בֵּיהּ מֵהַהִיא? הוּא דְּאָמַר כִּי הַאי תַּנָּא, דְּתַנְיָא: וַחֲכָמִים אוֹמְרִים: זוֹ וְזוֹ נִקְנֵית בִּמְשִׁיכָה. רַבִּי שִׁמְעוֹן אוֹמֵר: זוֹ וְזוֹ בְּהַגְבָּהָה.
 
 
-**GEMARA:** **Rav taught in** the town of **Kimḥonya: A large domesticated animal is acquired by pulling. Shmuel found Rav’s students** and **said to them: Did Rav** actually **say that a large domesticated animal is acquired by pulling? But didn’t we learn** in the mishna that it is acquired **by passing? And** several times I **also** heard **Rav say** that it is acquired **by passing.** Did **he retract that** ruling? Rav’s students replied: In fact, Rav retracted that ruling and **he states** his opinion **in accordance with** the opinion of **that *tanna*,** i.e., the Rabbis, **as it is taught** in a *baraita*: **And the Rabbis say: Both** small and large domesticated animals **are acquired by pulling. Rabbi Shimon says: Both** are acquired **by lifting.**
+**GEMARA: Rav taught in** the town of **Kimḥonya: A large domesticated animal is acquired by pulling. Shmuel found Rav’s students** and **said to them: Did Rav** actually **say that a large domesticated animal is acquired by pulling? But didn’t we learn** in the mishna that it is acquired **by passing? And** several times I **also** heard **Rav say** that it is acquired **by passing.** Did **he retract that** ruling? Rav’s students replied: In fact, Rav retracted that ruling and **he states** his opinion **in accordance with** the opinion of **that *tanna*,** i.e., the Rabbis, **as it is taught** in a *baraita*: **And the Rabbis say: Both** small and large domesticated animals **are acquired by pulling. Rabbi Shimon says: Both** are acquired **by lifting.**
 
 
 ###### Kiddushin 25b:5
@@ -8478,7 +8478,7 @@ The Gemara asks: Could Rabbi Yehuda possibly mean that these blemishes apply onl
 **מַתְנִי׳** נְכָסִים שֶׁיֵּשׁ לָהֶם אַחְרָיוּת – נִקְנִין בְּכֶסֶף וּבִשְׁטָר וּבַחֲזָקָה. שֶׁאֵין לָהֶם אַחְרָיוּת – אֵין נִקְנִין אֶלָּא בִּמְשִׁיכָה. נְכָסִים שֶׁאֵין לָהֶם אַחְרָיוּת נִקְנִין עִם נְכָסִים שֶׁיֵּשׁ לָהֶם אַחְרָיוּת בְּכֶסֶף וּבִשְׁטָר וּבַחֲזָקָה,
 
 
-**MISHNA:** **Property that serves as a guarantee,** i.e., land or other items that are fixed in the earth, **can be acquired by** means of giving **money, by** means of giving **a document, or by** means of taking **possession** of it. Property **that does not serve as a guarantee,** i.e., movable property, **can be acquired only by pulling. Property that does not serve as a guarantee can be acquired** along **with property that serves as a guarantee by** means of giving **money, by** means of giving **a document, or by** means of taking **possession** of them. The movable property is transferred to the buyer’s possession when it is purchased together with the land, by means of an act of acquisition performed on the land.
+**MISHNA: Property that serves as a guarantee,** i.e., land or other items that are fixed in the earth, **can be acquired by** means of giving **money, by** means of giving **a document, or by** means of taking **possession** of it. Property **that does not serve as a guarantee,** i.e., movable property, **can be acquired only by pulling. Property that does not serve as a guarantee can be acquired** along **with property that serves as a guarantee by** means of giving **money, by** means of giving **a document, or by** means of taking **possession** of them. The movable property is transferred to the buyer’s possession when it is purchased together with the land, by means of an act of acquisition performed on the land.
 
 
 ###### Kiddushin 26a:3
@@ -9219,7 +9219,7 @@ The Gemara asks: **And** how is the mishna explained **according to** the opinio
 **מַתְנִי׳** רְשׁוּת הַגָּבוֹהַּ בְּכֶסֶף, וּרְשׁוּת הַהֶדְיוֹט בַּחֲזָקָה. אֲמִירָתוֹ לְגָבוֹהַּ – כִּמְסִירָתוֹ לְהֶדְיוֹט.
 
 
-**MISHNA:** **The authority of the Temple** treasury effects acquisition **by** means of **money** to the seller. **And the authority,** i.e., the mode of acquisition, **of a commoner** [***hedyot***] **is by possession.** Furthermore, **one’s declaration to the Most High,** i.e., when one consecrates an item through speech, **is equivalent to transferring** an item **to a common person,** and the item is acquired by the Temple treasury through his mere speech.
+**MISHNA: The authority of the Temple** treasury effects acquisition **by** means of **money** to the seller. **And the authority,** i.e., the mode of acquisition, **of a commoner** [***hedyot***] **is by possession.** Furthermore, **one’s declaration to the Most High,** i.e., when one consecrates an item through speech, **is equivalent to transferring** an item **to a common person,** and the item is acquired by the Temple treasury through his mere speech.
 
 
 ###### Kiddushin 28b:10
@@ -9230,7 +9230,7 @@ The Gemara asks: **And** how is the mishna explained **according to** the opinio
 **גְּמָ׳** תָּנוּ רַבָּנַן: כֵּיצַד רְשׁוּת הַגָּבוֹהַּ בְּכֶסֶף? גִּיזְבָּר שֶׁנָּתַן מָעוֹת בִּבְהֵמָה, אֲפִילּוּ בְּהֵמָה בְּסוֹף הָעוֹלָם – קָנָה. וּבַהֶדְיוֹט – לֹא קָנָה עַד שֶׁיִּמְשׁוֹךְ.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* (*Tosefta* 1:6): **How does the authority of the Temple** treasury effect acquisition **by** means of **money?** With regard to the Temple **treasurer who gives coins for an animal, even** if the **animal is at the** other **end of the world, he acquires it** immediately. **And with regard to a commoner, he does not acquire** the animal **until he pulls** it.
+**GEMARA: The Sages taught** in a *baraita* (*Tosefta* 1:6): **How does the authority of the Temple** treasury effect acquisition **by** means of **money?** With regard to the Temple **treasurer who gives coins for an animal, even** if the **animal is at the** other **end of the world, he acquires it** immediately. **And with regard to a commoner, he does not acquire** the animal **until he pulls** it.
 
 
 ###### Kiddushin 28b:11
@@ -12094,7 +12094,7 @@ The Gemara asks: **We found** a source for the meal-offering of **a *sota*; from
 **מַתְנִי׳** כׇּל מִצְוָה שֶׁהִיא תְּלוּיָה בָּאָרֶץ – אֵינָהּ נוֹהֶגֶת אֶלָּא בָּאָרֶץ, וְשֶׁאֵינָהּ תְּלוּיָה בָּאָרֶץ – נוֹהֶגֶת בֵּין בָּאָרֶץ בֵּין בְּחוּצָה לָאָרֶץ,
 
 
-**MISHNA:** **Any mitzva that is dependent on the land [*aretz*] applies only in Eretz** Yisrael, **and** any mitzva **that is not dependent on the land applies both in Eretz** Yisrael **and outside of Eretz** Yisrael.
+**MISHNA: Any mitzva that is dependent on the land [*aretz*] applies only in Eretz** Yisrael, **and** any mitzva **that is not dependent on the land applies both in Eretz** Yisrael **and outside of Eretz** Yisrael.
 
 
 
@@ -12871,7 +12871,7 @@ and he was careful to plant **four** different species **along the four sides of
 **מַתְנִי׳** כׇּל הָעוֹשֶׂה מִצְוָה אַחַת – מְטִיבִין לוֹ, וּמַאֲרִיכִין לוֹ יָמָיו, וְנוֹחֵל אֶת הָאָרֶץ. וְכֹל שֶׁאֵינוֹ עוֹשֶׂה מִצְוָה אַחַת – אֵין מְטִיבִין לוֹ, וְאֵין מַאֲרִיכִין לוֹ יָמָיו, וְאֵינוֹ נוֹחֵל אֶת הָאָרֶץ.
 
 
-**MISHNA:** **Anyone who performs one mitzva has goodness bestowed upon him, his life is lengthened, and he inherits the land,** i.e., life in the World-to-Come. **And anyone who does not perform one mitzva does not have goodness bestowed upon him, his life is not lengthened, and he does not inherit the land** of the World-to-Come.
+**MISHNA: Anyone who performs one mitzva has goodness bestowed upon him, his life is lengthened, and he inherits the land,** i.e., life in the World-to-Come. **And anyone who does not perform one mitzva does not have goodness bestowed upon him, his life is not lengthened, and he does not inherit the land** of the World-to-Come.
 
 
 ###### Kiddushin 39b:3
@@ -12882,7 +12882,7 @@ and he was careful to plant **four** different species **along the four sides of
 **גְּמָ׳** וּרְמִינְהִי: אֵלּוּ דְּבָרִים שֶׁאָדָם אוֹכֵל פֵּירוֹתֵיהֶן בָּעוֹלָם הַזֶּה וְהַקֶּרֶן קַיֶּימֶת לוֹ לָעוֹלָם הַבָּא, אֵלּוּ הֵן: כִּבּוּד אָב וָאֵם, וּגְמִילוּת חֲסָדִים, וְהַכְנָסַת אוֹרְחִים, וַהֲבָאַת שָׁלוֹם בֵּין אָדָם לַחֲבֵירוֹ, וְתַלְמוּד תּוֹרָה כְּנֶגֶד כּוּלָּם.
 
 
-**GEMARA:** **And** the Gemara **raises a contradiction** from a mishna (*Pe’a* 1:1): **These** are the **matters that a person** engages in and **enjoys their profits in this world, and the principal** reward **remains for him for the World-to-Come,** and **they are: Honoring one’s father and mother, acts of loving kindness, hospitality** toward **guests, and bringing peace between one person and another; and Torah study is equal to all of them.** This indicates that one is rewarded in this world only for fulfilling these mitzvot, but not for fulfilling all mitzvot.
+**GEMARA: And** the Gemara **raises a contradiction** from a mishna (*Pe’a* 1:1): **These** are the **matters that a person** engages in and **enjoys their profits in this world, and the principal** reward **remains for him for the World-to-Come,** and **they are: Honoring one’s father and mother, acts of loving kindness, hospitality** toward **guests, and bringing peace between one person and another; and Torah study is equal to all of them.** This indicates that one is rewarded in this world only for fulfilling these mitzvot, but not for fulfilling all mitzvot.
 
 
 ###### Kiddushin 39b:4
@@ -13317,7 +13317,7 @@ The Gemara asks: **But** an individual who performed mitzvot all of his life and
 **מַתְנִי׳** כֹּל שֶׁיֶּשְׁנוֹ בַּמִּקְרָא וּבַמִּשְׁנָה וּבְדֶרֶךְ אֶרֶץ – לֹא בִּמְהֵרָה הוּא חוֹטֵא, שֶׁנֶּאֱמַר: ״וְהַחוּט הַמְשֻׁלָּשׁ לֹא בִמְהֵרָה יִנָּתֵק״. וְכֹל שֶׁאֵינוֹ לֹא בַּמִּקְרָא וְלֹא בַּמִּשְׁנָה וְלֹא בְּדֶרֶךְ אֶרֶץ – אֵינוֹ מִן הַיִּישּׁוּב.
 
 
-**MISHNA:** **Anyone who is engaged in** the study of **Bible, and in** the study of **Mishna, and in** the **desired mode of behavior,** i.e., he performs labor and generally acts in an appropriate manner, **will not be quick to sin, as it is stated: “And a threefold cord is not quickly broken”** (Ecclesiastes 4:12). One who is involved in all three of these activities will not sin easily. **And anyone who does not engage in** the study of **Bible, nor** the study of **Mishna, nor** the **desired mode of behavior, is not part of society,** i.e., he is not considered a civilized person at all.
+**MISHNA: Anyone who is engaged in** the study of **Bible, and in** the study of **Mishna, and in** the **desired mode of behavior,** i.e., he performs labor and generally acts in an appropriate manner, **will not be quick to sin, as it is stated: “And a threefold cord is not quickly broken”** (Ecclesiastes 4:12). One who is involved in all three of these activities will not sin easily. **And anyone who does not engage in** the study of **Bible, nor** the study of **Mishna, nor** the **desired mode of behavior, is not part of society,** i.e., he is not considered a civilized person at all.
 
 
 ###### Kiddushin 40b:6
@@ -13328,7 +13328,7 @@ The Gemara asks: **But** an individual who performed mitzvot all of his life and
 **גְּמָ׳** אָמַר רַבִּי אֶלְעָזָר בְּרַבִּי צָדוֹק: לְמָה צַדִּיקִים נִמְשָׁלִים בָּעוֹלָם הַזֶּה – לְאִילָן שֶׁכּוּלּוֹ עוֹמֵד בִּמְקוֹם טׇהֳרָה, וְנוֹפוֹ נוֹטֶה לִמְקוֹם טוּמְאָה. נִקְצַץ נוֹפוֹ – כּוּלּוֹ עוֹמֵד בִּמְקוֹם טׇהֳרָה. כָּךְ הַקָּדוֹשׁ בָּרוּךְ הוּא מֵבִיא יִסּוּרִים עַל צַדִּיקִים בָּעוֹלָם הַזֶּה, כְּדֵי שֶׁיִּירְשׁוּ הָעוֹלָם הַבָּא, שֶׁנֶּאֱמַר: ״וְהָיָה רֵאשִׁיתְךָ מִצְעָר וְאַחֲרִיתְךָ יִשְׂגֶּה מְאֹד״.
 
 
-**GEMARA:** **Rabbi Elazar, son of Rabbi Tzadok, says: To what are the righteous in this world compared? To a tree that is standing entirely in a pure place and its branches hang over an impure place.** If **its branches are cut, it will stand entirely in a pure place. So too, the Holy One, Blessed be He, brings afflictions upon the righteous in this world** to cleanse them of their few sins. He makes them suffer **so that they will inherit the World-to-Come** entirely, **as it is stated: “And your beginning was in pain, your end shall greatly increase”** (Job 8:7).
+**GEMARA: Rabbi Elazar, son of Rabbi Tzadok, says: To what are the righteous in this world compared? To a tree that is standing entirely in a pure place and its branches hang over an impure place.** If **its branches are cut, it will stand entirely in a pure place. So too, the Holy One, Blessed be He, brings afflictions upon the righteous in this world** to cleanse them of their few sins. He makes them suffer **so that they will inherit the World-to-Come** entirely, **as it is stated: “And your beginning was in pain, your end shall greatly increase”** (Job 8:7).
 
 
 ###### Kiddushin 40b:7
@@ -13449,7 +13449,7 @@ Similarly, **bar Kappara taught: An angry person**
 **הָאִישׁ מְקַדֵּשׁ** בּוֹ וּבִשְׁלוּחוֹ. הָאִשָּׁה מִתְקַדֶּשֶׁת בָּהּ וּבִשְׁלוּחָהּ. הָאִישׁ מְקַדֵּשׁ אֶת בִּתּוֹ כְּשֶׁהִיא נַעֲרָה, בּוֹ וּבִשְׁלוּחוֹ.
 
 
-**MISHNA:** **A man can betroth** a woman **by himself or by** means of **his agent.** Similarly, **a woman can become betrothed by herself or by** means of **her agent. A man can betroth his daughter** to a man **when she is a young woman,** either **by himself or by** means of **his agent.**
+**MISHNA: A man can betroth** a woman **by himself or by** means of **his agent.** Similarly, **a woman can become betrothed by herself or by** means of **her agent. A man can betroth his daughter** to a man **when she is a young woman,** either **by himself or by** means of **his agent.**
 
 
 ###### Kiddushin 41a:4
@@ -14909,7 +14909,7 @@ Rather, **the statement of** the **student seems** reasonable. Although Rav Yirm
 **גְּמָ׳** מַאן תְּנָא ״הִתְקַדְּשִׁי״ ״הִתְקַדְּשִׁי״? אָמַר רַבָּה: רַבִּי שִׁמְעוֹן הִיא, דְּאָמַר עַד שֶׁיֹּאמַר שְׁבוּעָה לְכׇל אֶחָד וְאֶחָד.
 
 
-**GEMARA:** **Who** is the *tanna* who **taught** that it is only if he says: **Be betrothed to me, be betrothed to me,** in connection with each date that each act of betrothal is considered distinct? **Rabba says: It is** the opinion of **Rabbi Shimon, who said** in the context of the laws of deposit oaths: He is never liable to bring more than one offering **unless he will state** an expression of **an oath to each and every one.**
+**GEMARA: Who** is the *tanna* who **taught** that it is only if he says: **Be betrothed to me, be betrothed to me,** in connection with each date that each act of betrothal is considered distinct? **Rabba says: It is** the opinion of **Rabbi Shimon, who said** in the context of the laws of deposit oaths: He is never liable to bring more than one offering **unless he will state** an expression of **an oath to each and every one.**
 
 
 ###### Kiddushin 46a:7
@@ -15705,7 +15705,7 @@ The Gemara clarifies the dispute: The difference **between the first *tanna* and
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״הִתְקַדְּשִׁי לִי בְּכוֹס זֶה״, תָּנֵי חֲדָא: בּוֹ וּבַמֶּה שֶׁבְּתוֹכוֹ, וְתַנְיָא אִידַּךְ: בּוֹ וְלֹא בַּמֶּה שֶׁבְּתוֹכוֹ. וְתַנְיָא אִידַּךְ: בַּמֶּה שֶׁבְּתוֹכוֹ וְלֹא בּוֹ. וְלָא קַשְׁיָא: הָא – בְּמַיָּא, הָא – בְּחַמְרָא, הָא – בְּצִיהֲרָא.
 
 
-**GEMARA:** **The Sages taught:** With regard to one who says to a woman: **Be betrothed to me with this cup,** without further specification, it **is taught** in **one** *baraita* (*Tosefta* 2:3) that the betrothal is effected **with** the cup **and** also **with its contents. And** it **is taught** in **another** *baraita* that the betrothal is effected **with** the cup **but not with its contents. And** it **is taught** in yet **another** *baraita* that the betrothal is effected **with its contents but not with it.** The Gemara comments: **And** this is **not difficult:** The *baraitot* do not contradict one another since **this** one is stated **with regard to** a cup of **water, this** one is stated **with regard to** a cup of **wine,** and **this** one is stated **with regard to** a cup of **oil.**
+**GEMARA: The Sages taught:** With regard to one who says to a woman: **Be betrothed to me with this cup,** without further specification, it **is taught** in **one** *baraita* (*Tosefta* 2:3) that the betrothal is effected **with** the cup **and** also **with its contents. And** it **is taught** in **another** *baraita* that the betrothal is effected **with** the cup **but not with its contents. And** it **is taught** in yet **another** *baraita* that the betrothal is effected **with its contents but not with it.** The Gemara comments: **And** this is **not difficult:** The *baraitot* do not contradict one another since **this** one is stated **with regard to** a cup of **water, this** one is stated **with regard to** a cup of **wine,** and **this** one is stated **with regard to** a cup of **oil.**
 
 
 ###### Kiddushin 48b:9
@@ -16300,7 +16300,7 @@ Similarly, if he betrothed her **on the condition that there are no blemishes up
 **גְּמָ׳** וּצְרִיכָא, דְּאִי אַשְׁמְעִינַן שָׁוֶה פְּרוּטָה, אַיְּידֵי דְּקָא נָפֵיק מָמוֹנָא מִינֵּיהּ – טָעֵי, אֲבָל פָּחוֹת מִשָּׁוֶה פְּרוּטָה, אֵימָא יוֹדֵעַ שֶׁאֵין קִידּוּשִׁין תּוֹפְסִין בְּפָחוֹת מִשָּׁוֶה פְּרוּטָה וְכִי קָא מְשַׁדַּר סִבְלוֹנוֹת – אַדַּעְתָּא דְּקִידּוּשִׁין קָא מְשַׁדַּר.
 
 
-**GEMARA:** **And** it is **necessary** for all these cases to be stated in the mishna, despite their apparent similarity. **As, had** the *tanna* **taught us** only the case of one who betroths two women with an item **worth one *peruta*,** we would have said: **Since** enough **of his money** for betrothal **goes out,** i.e., is spent, **he errs** and thinks that he can betroth two women with one *peruta*, and the gifts he later sends are not for the sake of betrothal. **But** if he betrothed a woman with an item **worth less than one *peruta*,** you might **say: He knows that betrothal does not take effect with** an item **worth less than one *peruta*, and when he** later **sends gifts he sends** them **with the intention of betrothal,** and she should consequently become betrothed with them. The mishna therefore teaches us that she is not betrothed even in that case.
+**GEMARA: And** it is **necessary** for all these cases to be stated in the mishna, despite their apparent similarity. **As, had** the *tanna* **taught us** only the case of one who betroths two women with an item **worth one *peruta*,** we would have said: **Since** enough **of his money** for betrothal **goes out,** i.e., is spent, **he errs** and thinks that he can betroth two women with one *peruta*, and the gifts he later sends are not for the sake of betrothal. **But** if he betrothed a woman with an item **worth less than one *peruta*,** you might **say: He knows that betrothal does not take effect with** an item **worth less than one *peruta*, and when he** later **sends gifts he sends** them **with the intention of betrothal,** and she should consequently become betrothed with them. The mishna therefore teaches us that she is not betrothed even in that case.
 
 
 ###### Kiddushin 50b:3
@@ -17173,7 +17173,7 @@ The *baraita* continues: One **might** have thought that they **may not receive 
 ״אִישׁ״ אִישׁ חוֹלֵק, אֲפִילּוּ בַּעַל מוּם, וְאֵין הַקָּטָן חוֹלֵק וַאֲפִילּוּ תָּם. סְתָם סִפְרָא מַנִּי? רַבִּי יְהוּדָה, וְהוּא קָאָמַר דְּלֵית בַּהּ דִּין חֲלוּקָהּ כְּלָל. שְׁמַע מִינַּהּ.
 
 
-The *baraita* expounds this verse further: It states: **“One** as well as another [***ish*** *ke’aḥiv*],” which teaches that with regard to priests, **a man [*ish*]** who is an adult **receives a share even** if he is **blemished, but** a priest who is **a minor may not receive a share even** if he is **unblemished.** This *baraita* is found in the *Sifra*, a collection of halakhic *midrashim* on the book of Leviticus. And **who is** the *tanna* to whom **unattributed** statements in the ***Sifra*** are assigned? It is **Rabbi Yehuda, and** here **he says that no law of receiving a share** applies **to it at all,** which means that priests cannot exchange one portion of any type of offering for another portion, so they cannot use it to betroth a woman. **Conclude from it** that Rabbi Yehuda retracted his opinion and subscribes to the opinion that a priest does not own the portion of the offerings he receives.
+The *baraita* expounds this verse further: It states: **“One** as well as another [***ish** ke’aḥiv*],” which teaches that with regard to priests, **a man [*ish*]** who is an adult **receives a share even** if he is **blemished, but** a priest who is **a minor may not receive a share even** if he is **unblemished.** This *baraita* is found in the *Sifra*, a collection of halakhic *midrashim* on the book of Leviticus. And **who is** the *tanna* to whom **unattributed** statements in the ***Sifra*** are assigned? It is **Rabbi Yehuda, and** here **he says that no law of receiving a share** applies **to it at all,** which means that priests cannot exchange one portion of any type of offering for another portion, so they cannot use it to betroth a woman. **Conclude from it** that Rabbi Yehuda retracted his opinion and subscribes to the opinion that a priest does not own the portion of the offerings he receives.
 
 
 ###### Kiddushin 53a:9
@@ -18578,7 +18578,7 @@ The Gemara asks: **This works out well according to the one who says** that any 
 **גְּמָ׳** אָמַר עוּלָּא: טוֹבַת הֲנָאָה אֵינָהּ מָמוֹן. אֵיתִיבֵיהּ רַבִּי אַבָּא לְעוּלָּא: הַמְקַדֵּשׁ בִּתְרוּמוֹת, וּבְמַעַשְׂרוֹת, וּבַמַּתָּנוֹת בְּמֵי חַטָּאת, וּבְאֵפֶר פָּרָה – הֲרֵי זוֹ מְקוּדֶּשֶׁת, וַאֲפִילּוּ יִשְׂרָאֵל.
 
 
-**GEMARA:** **Ulla says:** The **benefit of discretion,** i.e., the benefit accrued from the option of giving *teruma* and tithes to whichever priest or Levite one chooses, **does not have monetary** value. **Rabbi Abba raised an objection to Ulla** from the mishna: With regard to **one who betroths** a woman **with *terumot*, or with tithes, or with gifts, with the water of purification, or with the ashes** of the red **heifer, she is betrothed, and** this is so **even if** the man betrothing her is **an Israelite.** This indicates that although an Israelite cannot consume the priestly gifts, he may nevertheless betroth a woman with them, since he possesses the option to give them to the priest or Levite of his choice. That benefit has monetary value, and it is that value that he uses to betroth a woman, who can then give them to whichever priest or Levite she chooses.
+**GEMARA: Ulla says:** The **benefit of discretion,** i.e., the benefit accrued from the option of giving *teruma* and tithes to whichever priest or Levite one chooses, **does not have monetary** value. **Rabbi Abba raised an objection to Ulla** from the mishna: With regard to **one who betroths** a woman **with *terumot*, or with tithes, or with gifts, with the water of purification, or with the ashes** of the red **heifer, she is betrothed, and** this is so **even if** the man betrothing her is **an Israelite.** This indicates that although an Israelite cannot consume the priestly gifts, he may nevertheless betroth a woman with them, since he possesses the option to give them to the priest or Levite of his choice. That benefit has monetary value, and it is that value that he uses to betroth a woman, who can then give them to whichever priest or Levite she chooses.
 
 
 ###### Kiddushin 58a:15
@@ -19324,7 +19324,7 @@ If he said to her that the betrothal is: **On the condition that I have two hund
 **גְּמָ׳** אִיתְּמַר, רַב הוּנָא אָמַר: ״וְהוּא יִתֵּן״. רַב יְהוּדָה אָמַר: ״לִכְשֶׁיִּתֵּן״. רַב הוּנָא אָמַר: ״וְהוּא יִתֵּן״ תְּנָאָה הָוֵי, מְקַיֵּים תְּנָאָה וְאָזֵיל. רַב יְהוּדָה אָמַר: ״לִכְשֶׁיִּתֵּן״ לְכִי יָהֵיב הָווּ קִידּוּשֵׁי, הַשְׁתָּא מִיהָא לָא הָווּ קִידּוּשֵׁי.
 
 
-**GEMARA:** **It was stated** that the *amora’im* disagreed with regard to the text of this mishna: **Rav Huna says** that it reads: **And he shall give,** i.e., it is a valid betrothal from the outset, and the man is obligated to give her the promised amount. **Rav Yehuda says** that the correct version of the mishna is: **When he gives,** meaning that the betrothal takes effect only when he actually gives her the money. The Gemara elaborates: **Rav Huna says** that the phrase: **And he shall give,** indicates that this **is a condition** stipulated by the man, which means that the woman is immediately betrothed and he merely **proceeds to fulfill the condition. Rav Yehuda says** that the mishna reads: **When he gives,** which indicates that **when he will give** the money it **will be a betrothal,** but for **now at least** it **is not a betrothal.**
+**GEMARA: It was stated** that the *amora’im* disagreed with regard to the text of this mishna: **Rav Huna says** that it reads: **And he shall give,** i.e., it is a valid betrothal from the outset, and the man is obligated to give her the promised amount. **Rav Yehuda says** that the correct version of the mishna is: **When he gives,** meaning that the betrothal takes effect only when he actually gives her the money. The Gemara elaborates: **Rav Huna says** that the phrase: **And he shall give,** indicates that this **is a condition** stipulated by the man, which means that the woman is immediately betrothed and he merely **proceeds to fulfill the condition. Rav Yehuda says** that the mishna reads: **When he gives,** which indicates that **when he will give** the money it **will be a betrothal,** but for **now at least** it **is not a betrothal.**
 
 
 ###### Kiddushin 60a:15
@@ -19693,7 +19693,7 @@ Having discussed the *halakhot* of a field with regard to consecration and sales
 **מַתְנִי׳** רַבִּי מֵאִיר אוֹמֵר: כׇּל תְּנַאי שֶׁאֵינוֹ כִּתְנַאי בְּנֵי גָּד וּבְנֵי רְאוּבֵן – אֵינוֹ תְּנַאי. שֶׁנֶּאֱמַר: ״וַיֹּאמֶר אֲלֵהֶם אִם יַעַבְרוּ בְנֵי גָד וּבְנֵי רְאוּבֵן״. וּכְתִיב: ״וְאִם לֹא יַעַבְרוּ חֲלוּצִים״.
 
 
-**MISHNA:** **Rabbi Meir says: Any condition that is not** doubled, i.e., which does not specify both the result of fulfilling the condition and the result of the condition remaining unfulfilled, **like the condition** Moses stipulated with **the children of Gad and the children of Reuben** who sought to settle on the eastern side of the Jordan, **is not** a valid **condition** and is not taken into account at all. **As it is stated: “And** Moses **said to them, if the children of Gad and the children of Reuben pass over** the Jordan with you, every man armed for battle before the Lord, and the land shall be subdued before you, then you shall give them the land of Gilead for a possession” (Numbers 32:29). **And it is written** afterward: **“But if they will not pass over armed** with you, they shall receive a possession among you in the land of Canaan” (Numbers 32:30).
+**MISHNA: Rabbi Meir says: Any condition that is not** doubled, i.e., which does not specify both the result of fulfilling the condition and the result of the condition remaining unfulfilled, **like the condition** Moses stipulated with **the children of Gad and the children of Reuben** who sought to settle on the eastern side of the Jordan, **is not** a valid **condition** and is not taken into account at all. **As it is stated: “And** Moses **said to them, if the children of Gad and the children of Reuben pass over** the Jordan with you, every man armed for battle before the Lord, and the land shall be subdued before you, then you shall give them the land of Gilead for a possession” (Numbers 32:29). **And it is written** afterward: **“But if they will not pass over armed** with you, they shall receive a possession among you in the land of Canaan” (Numbers 32:30).
 
 
 ###### Kiddushin 61a:10
@@ -19715,7 +19715,7 @@ Having discussed the *halakhot* of a field with regard to consecration and sales
 **גְּמָ׳** שַׁפִּיר קָאָמַר לֵיהּ רַבִּי חֲנִינָא בֶּן גַּמְלִיאֵל לְרַבִּי מֵאִיר! אָמַר לָךְ רַבִּי מֵאִיר: אִי סָלְקָא דַעְתָּךְ לָאו לִתְנַאי כָּפוּל הוּא דַּאֲתָא, לִכְתּוֹב: ״וְאִם לֹא יַעַבְרוּ וְנֹאחֲזוּ בְתֹכְכֶם״, ״בְּאֶרֶץ כְּנָעַן״
 
 
-**GEMARA:** **Rabbi Ḥanina ben Gamliel is saying well,** i.e., presenting a reasonable objection, **to Rabbi Meir.** He apparently refuted Rabbi Meir’s opinion entirely. How would Rabbi Meir respond? The Gemara answers: **Rabbi Meir** could have **said to you: If it enters your mind** that the verse **does not come** to teach the requirement of **a compound condition** to stipulate both positive and negative outcomes, **let it** merely **write: But if they will not pass over they shall receive a possession among you,** which would indicate that they have a portion in the land. The verse actually proceeds to state: **“In the land of Canaan.”**
+**GEMARA: Rabbi Ḥanina ben Gamliel is saying well,** i.e., presenting a reasonable objection, **to Rabbi Meir.** He apparently refuted Rabbi Meir’s opinion entirely. How would Rabbi Meir respond? The Gemara answers: **Rabbi Meir** could have **said to you: If it enters your mind** that the verse **does not come** to teach the requirement of **a compound condition** to stipulate both positive and negative outcomes, **let it** merely **write: But if they will not pass over they shall receive a possession among you,** which would indicate that they have a portion in the land. The verse actually proceeds to state: **“In the land of Canaan.”**
 
 
 
@@ -20007,7 +20007,7 @@ With regard to **one who says to a woman: You are hereby betrothed to me after I
 **גְּמָ׳** תְּנַן הָתָם: אֵין תּוֹרְמִין מִן הַתָּלוּשׁ עַל הַמְחוּבָּר. וְאִם תָּרַם – אֵין תְּרוּמָתוֹ תְּרוּמָה.
 
 
-**GEMARA:** **We learned** in a mishna **there** (*Terumot* 1:5): **One may not separate *teruma* from** produce that has been **detached** from the ground **for,** i.e., to render permitted, produce that is **attached** to the ground. Produce still attached to the ground is not included in the obligation of *teruma*. **And if he separated *teruma*** in this manner, **his *teruma* is not *teruma*,** even after the produce has been detached from the ground.
+**GEMARA: We learned** in a mishna **there** (*Terumot* 1:5): **One may not separate *teruma* from** produce that has been **detached** from the ground **for,** i.e., to render permitted, produce that is **attached** to the ground. Produce still attached to the ground is not included in the obligation of *teruma*. **And if he separated *teruma*** in this manner, **his *teruma* is not *teruma*,** even after the produce has been detached from the ground.
 
 
 ###### Kiddushin 62a:12
@@ -20255,7 +20255,7 @@ The Gemara asks: **And let us also count Rabbi Akiva, as it is taught** in a mis
 **גְּמָ׳** אָמַר רֵישׁ לָקִישׁ: וְהוּא שֶׁנָּתַן לָהּ שָׁוֶה פְּרוּטָה. וּבְשָׂכָר לָא? וְהָתַנְיָא: בִּשְׂכַר שֶׁהִרְכַּבְתִּיךְ עַל הַחֲמוֹר שֶׁהוֹשַׁבְתִּיךְ בְּקָרוֹן אוֹ בִּסְפִינָה – אֵינָהּ מְקוּדֶּשֶׁת.
 
 
-**GEMARA:** **Reish Lakish says: And this** *halakha* applies only **if he gave her** an item **worth one *peruta*** at the time of the betrothal. She is not betrothed via his recommendation to the authorities or via the work itself, as these are merely conditions appended to the betrothal. The Gemara asks: **And** is she **not** betrothed **by the** monetary **value** of his recommendation or action? **But isn’t it taught** in a *baraita* that if one says to a woman: You are hereby betrothed to me **by** the monetary **value** you received **when I had you ride on a donkey,** or: By the monetary value you received **when I had you sit on a wagon [*karon*], or:** By the monetary value you received when I had you ride **in a boat, she is not betrothed,** as she has already done the action and therefore owes him this debt, and one cannot betroth a woman with a loan.
+**GEMARA: Reish Lakish says: And this** *halakha* applies only **if he gave her** an item **worth one *peruta*** at the time of the betrothal. She is not betrothed via his recommendation to the authorities or via the work itself, as these are merely conditions appended to the betrothal. The Gemara asks: **And** is she **not** betrothed **by the** monetary **value** of his recommendation or action? **But isn’t it taught** in a *baraita* that if one says to a woman: You are hereby betrothed to me **by** the monetary **value** you received **when I had you ride on a donkey,** or: By the monetary value you received **when I had you sit on a wagon [*karon*], or:** By the monetary value you received when I had you ride **in a boat, she is not betrothed,** as she has already done the action and therefore owes him this debt, and one cannot betroth a woman with a loan.
 
 
 ###### Kiddushin 63a:9
@@ -20332,7 +20332,7 @@ The Gemara replies: **Rava said** that **the mishna was difficult for** Reish La
 **גְּמָ׳** מַאי ״עַל מְנָת שֶׁיִּרְצֶה אַבָּא״? אִילֵּימָא עַד דְּאָמַר אַבָּא ״אִין״, אֵימָא מְצִיעֲתָא: מֵת הָאָב – הֲרֵי זוֹ מְקוּדֶּשֶׁת, וְהָא לָא אֲמַר ״אִין״! אֶלָּא:
 
 
-**GEMARA:** **What** is the meaning of: **On the condition that** my **father will want** this betrothal? **If we say** it means they are not married **until** his **father says yes,** indicating his agreement, then **say the middle clause** of the mishna: If **the father dies, she is betrothed. But** how can she be betrothed? After all, **he did not say yes,** and the condition was not fulfilled. **Rather,**
+**GEMARA: What** is the meaning of: **On the condition that** my **father will want** this betrothal? **If we say** it means they are not married **until** his **father says yes,** indicating his agreement, then **say the middle clause** of the mishna: If **the father dies, she is betrothed. But** how can she be betrothed? After all, **he did not say yes,** and the condition was not fulfilled. **Rather,**
 
 
 
@@ -20390,7 +20390,7 @@ The Gemara asks: Wouldn’t this mean that **the first clause** of the mishna de
 **גְּמָ׳** אָמַר רַב: – נֶאֱמָן לִיתֵּן גֵּט, וְאֵין נֶאֱמָן לִכְנוֹס. נֶאֱמָן לִיתֵּן גֵּט, אֵין אָדָם חוֹטֵא וְלֹא לוֹ. וְאֵין נֶאֱמָן לִכְנוֹס? אֵימָא יִצְרוֹ תּוֹקְפוֹ.
 
 
-**GEMARA:** **Rav says:** When the mishna states that the claim of one who says that he betrothed this girl is deemed credible, it means that he is **deemed credible** to the extent that he **may give** her **a bill of divorce, but** he is **not deemed credible to marry** her. He is **deemed credible to give** her **a bill of divorce,** as there is a presumption that **a person sins only for his own** benefit. No one is suspected of sinning when he does not stand to gain from it. Since he is not allowed to marry her himself, we do not say that he lied without purpose. **But he is not deemed credible to marry** her, as we **say** that **his inclination** might have **overcome him,** leading him to falsely claim that he is the one who betrothed her.
+**GEMARA: Rav says:** When the mishna states that the claim of one who says that he betrothed this girl is deemed credible, it means that he is **deemed credible** to the extent that he **may give** her **a bill of divorce, but** he is **not deemed credible to marry** her. He is **deemed credible to give** her **a bill of divorce,** as there is a presumption that **a person sins only for his own** benefit. No one is suspected of sinning when he does not stand to gain from it. Since he is not allowed to marry her himself, we do not say that he lied without purpose. **But he is not deemed credible to marry** her, as we **say** that **his inclination** might have **overcome him,** leading him to falsely claim that he is the one who betrothed her.
 
 
 ###### Kiddushin 63b:6
@@ -20657,7 +20657,7 @@ Rav Ashi explains the ruling of the mishna: **The Merciful One deems the father 
 **גְּמָ׳** אַלְמָא נֶאֱמָן לְהַתִּיר וְאֵין נֶאֱמָן לֶאֱסוֹר. נֵימָא מַתְנִיתִין דְּלָא כְּרַבִּי נָתָן,
 
 
-**GEMARA:** **Apparently,** one can infer from the mishna that a husband **is deemed credible to render** his wife **permitted but he is not deemed credible to render** her **forbidden.** The Gemara suggests: Shall **we say** that **the mishna is not in accordance with** the opinion of **Rabbi Natan?**
+**GEMARA: Apparently,** one can infer from the mishna that a husband **is deemed credible to render** his wife **permitted but he is not deemed credible to render** her **forbidden.** The Gemara suggests: Shall **we say** that **the mishna is not in accordance with** the opinion of **Rabbi Natan?**
 
 
 ###### Kiddushin 64a:15
@@ -22260,7 +22260,7 @@ The Gemara expresses surprise at this ruling: **What is the** biblical **derivat
 **מַתְנִי׳** רַבִּי טַרְפוֹן אוֹמֵר: יְכוֹלִין מַמְזֵרִין לִיטָּהֵר. כֵּיצַד? מַמְזֵר שֶׁנָּשָׂא שִׁפְחָה, הַוָּלָד – עֶבֶד, שִׁיחְרְרוֹ – נִמְצָא הַבֵּן בֶּן חוֹרִין. רַבִּי אֱלִיעֶזֶר אוֹמֵר: הֲרֵי זֶה עֶבֶד מַמְזֵר.
 
 
-**MISHNA:** **Rabbi Tarfon says: *Mamzerim* can be purified,** so that their offspring will not be *mamzerim*. **How so?** With regard to **a *mamzer* who married** a Canaanite **maidservant,** their **offspring is a slave.** If his master subsequently **emancipates him,** that **son is found** to be **a freeman,** rather than a *mamzer*. **Rabbi Eliezer says:** This method is not effective, as **this** son **is a *mamzer* slave.**
+**MISHNA: Rabbi Tarfon says: *Mamzerim* can be purified,** so that their offspring will not be *mamzerim*. **How so?** With regard to **a *mamzer* who married** a Canaanite **maidservant,** their **offspring is a slave.** If his master subsequently **emancipates him,** that **son is found** to be **a freeman,** rather than a *mamzer*. **Rabbi Eliezer says:** This method is not effective, as **this** son **is a *mamzer* slave.**
 
 
 ###### Kiddushin 69a:4
@@ -22271,7 +22271,7 @@ The Gemara expresses surprise at this ruling: **What is the** biblical **derivat
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: רַבִּי טַרְפוֹן לְכַתְּחִילָּה קָאָמַר, אוֹ דִיעֲבַד קָאָמַר? תָּא שְׁמַע: אָמְרוּ לוֹ לְרַבִּי טַרְפוֹן: טִיהַרְתָּ אֶת הַזְּכָרִים, וְלֹא טִיהַרְתָּ אֶת הַנְּקֵיבוֹת.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: Did **Rabbi Tarfon state** his *halakha **ab initio*****,** i.e., a *mamzer* is permitted to marry a maidservant, **or** did **he state** it only **after the fact,** but he does not permit a *mamzer* to marry a maidservant *ab initio*? The Gemara answers: **Come** and **hear** proof from a *baraita*: The other Sages **said to Rabbi Tarfon: You have** thereby **purified the male** offspring of a *mamzer*, **but you have not purified the female** children of *mamzerim*, as your solution does not apply to them.
+**GEMARA: A dilemma was raised before** the Sages: Did **Rabbi Tarfon state** his *halakha **ab initio*****,** i.e., a *mamzer* is permitted to marry a maidservant, **or** did **he state** it only **after the fact,** but he does not permit a *mamzer* to marry a maidservant *ab initio*? The Gemara answers: **Come** and **hear** proof from a *baraita*: The other Sages **said to Rabbi Tarfon: You have** thereby **purified the male** offspring of a *mamzer*, **but you have not purified the female** children of *mamzerim*, as your solution does not apply to them.
 
 
 ###### Kiddushin 69a:5
@@ -24069,7 +24069,7 @@ The Gemara answers: The statement **of Abba Shaul** is **preferable** and is mor
 **מַתְנִי׳** כׇּל הָאֲסוּרִין לָבֹא בַּקָּהָל – מוּתָּרִים לָבֹא זֶה בָּזֶה. רַבִּי יְהוּדָה אוֹסֵר.
 
 
-**MISHNA:** **All those** for **whom it is prohibited to enter into the congregation,** i.e., to marry a Jew of unflawed lineage, **are permitted to marry** into **each other’s** families. **Rabbi Yehuda prohibits** them from marrying anyone other than those who share their specific flaw.
+**MISHNA: All those** for **whom it is prohibited to enter into the congregation,** i.e., to marry a Jew of unflawed lineage, **are permitted to marry** into **each other’s** families. **Rabbi Yehuda prohibits** them from marrying anyone other than those who share their specific flaw.
 
 
 ###### Kiddushin 74a:11
@@ -24091,7 +24091,7 @@ The Gemara answers: The statement **of Abba Shaul** is **preferable** and is mor
 **גְּמָ׳** מַאי כׇּל הָאֲסוּרִין לָבֹא בַּקָּהָל? אִילֵימָא מַמְזֵירֵי וּנְתִינֵי שְׁתוּקֵי וַאֲסוּפֵי – הָא תְּנָא לֵיהּ רֵישָׁא, מַמְזֵירֵי וּנְתִינֵי שְׁתוּקֵי וַאֲסוּפֵי מוּתָּרִים לָבֹא זֶה בָּזֶה!
 
 
-**GEMARA:** **What** is the meaning of: **All those** for **whom it is prohibited to enter into the congregation? If we say *mamzerim* and Gibeonites, *shetukim*, and foundlings, wasn’t it** already **taught in the first clause** of the first mishna of the chapter that with regard to ***mamzerim* and Gibeonites, *shetukim*, and foundlings,** it is **permitted** for men and women in these categories **to marry** into **each other’s** families?
+**GEMARA: What** is the meaning of: **All those** for **whom it is prohibited to enter into the congregation? If we say *mamzerim* and Gibeonites, *shetukim*, and foundlings, wasn’t it** already **taught in the first clause** of the first mishna of the chapter that with regard to ***mamzerim* and Gibeonites, *shetukim*, and foundlings,** it is **permitted** for men and women in these categories **to marry** into **each other’s** families?
 
 
 ###### Kiddushin 74a:13
@@ -24730,7 +24730,7 @@ With regard to these investigations, **one need not investigate from the altar a
 **גְּמָ׳** מַאי שְׁנָא בִּנְשֵׁי בָּדְקִינַן וּמַאי שְׁנָא בְּגַבְרֵי דְּלָא בָּדְקִינַן? נְשֵׁי דְּכִי מִינְּצוּ בַּהֲדֵי הֲדָדֵי – בַּעֲרָיוֹת הוּא דְּמִינְּצוּ, וְאִם אִיתָא דְּאִיכָּא מִילְּתָא – לָא אִית לַיהּ קָלָא, גַּבְרֵי דְּכִי מִינְּצוּ בַּהֲדֵי הֲדָדֵי – בְּיוּחֲסִין הוּא דְּמִינְּצֵי, אִם אִיתָא דְּאִיכָּא מִילְּתָא – אִית לַיהּ קָלָא.
 
 
-**GEMARA:** **What is different about women** that **we investigate** their lineage, **and what is different about men** that **we do not investigate** their lineage? Why shouldn’t we also examine the lineage of a bride’s male ancestors for any possible flaw, as we do her female ancestors? The Gemara answers: **When women quarrel with each other, it is through** accusations of engaging in **forbidden sexual intercourse,** i.e., licentiousness, **that they quarrel. And if it is so that there is a matter** of a flaw with regard to the lineage of the woman in question, **it** would **not** generate **publicity.** By contrast, **when men quarrel with each other, it is through** accusations of flawed **lineage that they quarrel.** Therefore, **if it is so that there is a matter** of a flaw with regard to her father’s lineage, **it** would generate **publicity,** even if no investigation is conducted.
+**GEMARA: What is different about women** that **we investigate** their lineage, **and what is different about men** that **we do not investigate** their lineage? Why shouldn’t we also examine the lineage of a bride’s male ancestors for any possible flaw, as we do her female ancestors? The Gemara answers: **When women quarrel with each other, it is through** accusations of engaging in **forbidden sexual intercourse,** i.e., licentiousness, **that they quarrel. And if it is so that there is a matter** of a flaw with regard to the lineage of the woman in question, **it** would **not** generate **publicity.** By contrast, **when men quarrel with each other, it is through** accusations of flawed **lineage that they quarrel.** Therefore, **if it is so that there is a matter** of a flaw with regard to her father’s lineage, **it** would generate **publicity,** even if no investigation is conducted.
 
 
 ###### Kiddushin 76a:11
@@ -24956,7 +24956,7 @@ The Gemara again questions the statement that all of the soldiers in David’s a
 **מַתְנִי׳** בַּת חָלָל זָכָר – פְּסוּלָה מִן הַכְּהוּנָּה לְעוֹלָם. יִשְׂרָאֵל שֶׁנָּשָׂא חֲלָלָה – בִּתּוֹ כְּשֵׁירָה לַכְּהוּנָּה. חָלָל שֶׁנָּשָׂא בַּת יִשְׂרָאֵל – בִּתּוֹ פְּסוּלָה לַכְּהוּנָּה. רַבִּי יְהוּדָה אוֹמֵר: בַּת גֵּר זָכָר כְּבַת חָלָל זָכָר.
 
 
-**MISHNA:** **The daughter of a male *ḥalal* is unfit to** marry into **the priesthood forever.** In other words, all daughters of male descendants of a *ḥalal* are prohibited from marrying priests, as they have the status of *ḥalalot*. If there was **an Israelite who married a *ḥalala*, his daughter is fit to** marry into **the priesthood,** whereas if there was **a *ḥalal* who married a Jewish woman, his daughter is unfit to** marry into **the priesthood. Rabbi Yehuda says: The daughter of a male convert is like the daughter of a male *ḥalal*,** and she is also prohibited from marrying into the priesthood.
+**MISHNA: The daughter of a male *ḥalal* is unfit to** marry into **the priesthood forever.** In other words, all daughters of male descendants of a *ḥalal* are prohibited from marrying priests, as they have the status of *ḥalalot*. If there was **an Israelite who married a *ḥalala*, his daughter is fit to** marry into **the priesthood,** whereas if there was **a *ḥalal* who married a Jewish woman, his daughter is unfit to** marry into **the priesthood. Rabbi Yehuda says: The daughter of a male convert is like the daughter of a male *ḥalal*,** and she is also prohibited from marrying into the priesthood.
 
 
 ###### Kiddushin 77a:2
@@ -24978,7 +24978,7 @@ The Gemara again questions the statement that all of the soldiers in David’s a
 **גְּמָ׳** מַאי לְעוֹלָם? מַהוּ דְּתֵימָא: מִידֵּי דַּהֲוָה אַמִּצְרִי וַאֲדוֹמִי, מָה לְהַלָּן לְאַחַר שְׁלֹשָׁה דּוֹרוֹת, אַף כָּאן נָמֵי לְאַחַר שְׁלֹשָׁה דּוֹרוֹת, קָא מַשְׁמַע לַן.
 
 
-**GEMARA:** **What** is the meaning of the statement that the daughter of a *ḥalal* is unfit **forever?** The Gemara explains: It is necessary **lest you say** that the *halakha* should be **just as it is in** the case of **an Egyptian** convert **and an Edomite** convert, and that **just as there,** with regard to an Egyptian and an Edomite, their descendants are permitted to enter into the congregation **after three generations, so too here,** the daughter of a descendant of a *ḥalal* should **also** be allowed to marry into the priesthood **after three generations.** The mishna therefore **teaches us** that this prohibition is permanent.
+**GEMARA: What** is the meaning of the statement that the daughter of a *ḥalal* is unfit **forever?** The Gemara explains: It is necessary **lest you say** that the *halakha* should be **just as it is in** the case of **an Egyptian** convert **and an Edomite** convert, and that **just as there,** with regard to an Egyptian and an Edomite, their descendants are permitted to enter into the congregation **after three generations, so too here,** the daughter of a descendant of a *ḥalal* should **also** be allowed to marry into the priesthood **after three generations.** The mishna therefore **teaches us** that this prohibition is permanent.
 
 
 ###### Kiddushin 77a:4
@@ -25680,7 +25680,7 @@ Since the Gemara quoted the verse in Ezekiel, it proceeds to discuss it further.
 **מַתְנִי׳** הָאוֹמֵר ״בְּנִי זֶה מַמְזֵר״ – אֵינוֹ נֶאֱמָן. וַאֲפִילּוּ שְׁנֵיהֶם מוֹדִים עַל הָעוּבָּר שֶׁבְּמֵעֶיהָ מַמְזֵר הוּא – אֵינָם נֶאֱמָנִים. רַבִּי יְהוּדָה אוֹמֵר: נֶאֱמָנִים.
 
 
-**MISHNA:** **One who says: This son of mine** is **a *mamzer*,** e.g., if he claims that the son was born to one forbidden to him by a prohibition that carries the punishment of *karet*, **he is not deemed credible** to render him a *mamzer*. **And even** if **both of them,** the father and the mother, **admit that a fetus in her womb is a *mamzer*, they are not deemed credible. Rabbi Yehuda says: They are deemed credible.**
+**MISHNA: One who says: This son of mine** is **a *mamzer*,** e.g., if he claims that the son was born to one forbidden to him by a prohibition that carries the punishment of *karet*, **he is not deemed credible** to render him a *mamzer*. **And even** if **both of them,** the father and the mother, **admit that a fetus in her womb is a *mamzer*, they are not deemed credible. Rabbi Yehuda says: They are deemed credible.**
 
 
 ###### Kiddushin 78b:8
@@ -25691,7 +25691,7 @@ Since the Gemara quoted the verse in Ezekiel, it proceeds to discuss it further.
 **גְּמָ׳** מַאי ״וַאֲפִילּוּ שְׁנֵיהֶם״? לָא מִיבַּעְיָא קָאָמַר: לָא מִיבַּעְיָא אִיהוּ, דְּלָא קִים לֵיהּ, אֶלָּא אֲפִילּוּ אִיהִי דְּקִים לַהּ – לָא מְהֵימְנָא. וְלָא מִיבַּעְיָא הֵיכָא דְּאִית לֵיהּ חֲזָקָה דְכַשְׁרוּת, דְּלָא מְהֵימְנִי, אֶלָּא אֲפִילּוּ עוּבָּר נָמֵי, דְּלֵית לֵיהּ חֲזָקָה דְכַשְׁרוּת לָא מְהֵימְנִי.
 
 
-**GEMARA:** **What is** the added novelty indicated by the phrase: **And even** if **both of them?** What is taught there that is not stated in the clause that taught that a father is not deemed credible to state that his son is a *mamzer*? The Gemara answers: The *tanna* **is speaking** utilizing the style of: **It is not necessary. It is not necessary** to state this *halakha* with regard to **his** claim, **when it is not clear to him,** i.e., a father can never be sure that a child is his. **Rather,** the *halakha* is the same **even** with regard to **her, when it is clear** to her who the father is, and yet **she is** nevertheless **not deemed credible. And** additionally, **it is not necessary** to state **when** the child **has a presumption of unflawed** lineage, as he was assumed to be of unflawed lineage before his parents came to testify, **that they are not deemed credible. Rather, even** in the case of **a fetus, who does not have a presumption of unflawed** lineage, as he has no status with regard to lineage until he is born, the parents **are** likewise **not deemed credible.**
+**GEMARA: What is** the added novelty indicated by the phrase: **And even** if **both of them?** What is taught there that is not stated in the clause that taught that a father is not deemed credible to state that his son is a *mamzer*? The Gemara answers: The *tanna* **is speaking** utilizing the style of: **It is not necessary. It is not necessary** to state this *halakha* with regard to **his** claim, **when it is not clear to him,** i.e., a father can never be sure that a child is his. **Rather,** the *halakha* is the same **even** with regard to **her, when it is clear** to her who the father is, and yet **she is** nevertheless **not deemed credible. And** additionally, **it is not necessary** to state **when** the child **has a presumption of unflawed** lineage, as he was assumed to be of unflawed lineage before his parents came to testify, **that they are not deemed credible. Rather, even** in the case of **a fetus, who does not have a presumption of unflawed** lineage, as he has no status with regard to lineage until he is born, the parents **are** likewise **not deemed credible.**
 
 
 ###### Kiddushin 78b:9
@@ -25793,7 +25793,7 @@ The Gemara asks: **And according to Rabbi Meir, who says** that **a person can t
 **גְּמָ׳** וּצְרִיכָא, דְּאִי אַשְׁמְעִינַן גַּבֵּי דִידֵיהּ, מִשּׁוּם דְּגַבְרָא קִים לֵיהּ בְּיוּחֲסִין, אֲבָל אִיתְּתָא דְּלָא קִים לַהּ בְּיוּחֲסִין, אֵימָא לָא נִיהְווֹ קִידּוּשֶׁיהָ קִידּוּשִׁין.
 
 
-**GEMARA:** **And** it is **necessary** to state this *halakha* with regard to one who betroths his daughter as well as with regard to a woman who betroths herself. **As had** the mishna **taught us** this *halakha* only **with regard to** the father **himself,** one might say **that** it is **because a man is expert with regard to lineage,** and his decision to betroth his daughter on his own after having appointed an agent must have been due to the superior lineage of the man that he found willing to marry her. **But** with regard to **a woman, who is not expert with regard to lineage,** one might **say her betrothal should not be** considered a valid **betrothal,** as she still intends for her agent to be able to accept betrothal for her from a man with superior lineage.
+**GEMARA: And** it is **necessary** to state this *halakha* with regard to one who betroths his daughter as well as with regard to a woman who betroths herself. **As had** the mishna **taught us** this *halakha* only **with regard to** the father **himself,** one might say **that** it is **because a man is expert with regard to lineage,** and his decision to betroth his daughter on his own after having appointed an agent must have been due to the superior lineage of the man that he found willing to marry her. **But** with regard to **a woman, who is not expert with regard to lineage,** one might **say her betrothal should not be** considered a valid **betrothal,** as she still intends for her agent to be able to accept betrothal for her from a man with superior lineage.
 
 
 ###### Kiddushin 79a:4
@@ -26104,7 +26104,7 @@ If he left when he was unmarried and said upon his return: **I married a woman o
 **גְּמָ׳** אָמַר רַבָּה בַּר רַב הוּנָא: וְכוּלָּן בִּכְרוּכִים אַחֲרֶיהָ.
 
 
-**GEMARA:** **Rabba bar Rav Huna says: And all of** the statements that he is not required to bring proof with regard to the lineage of the children are said **in** a case where **they cling to her** and treat the woman like their mother.
+**GEMARA: Rabba bar Rav Huna says: And all of** the statements that he is not required to bring proof with regard to the lineage of the children are said **in** a case where **they cling to her** and treat the woman like their mother.
 
 
 ###### Kiddushin 79b:13
@@ -26297,7 +26297,7 @@ The case of **a child** is **that which we said** concerning a child holding som
 **מַתְנִי׳** לֹא יִתְיַיחֵד אָדָם עִם שְׁתֵּי נָשִׁים, אֲבָל אִשָּׁה אַחַת מִתְיַיחֶדֶת עִם שְׁנֵי אֲנָשִׁים. רַבִּי שִׁמְעוֹן אוֹמֵר: אַף אִישׁ אֶחָד מִתְיַיחֵד עִם שְׁתֵּי נָשִׁים בִּזְמַן שֶׁאִשְׁתּוֹ עִמּוֹ, וְיָשֵׁן עִמָּהֶם בְּפוּנְדְּקִי, מִפְּנֵי שֶׁאִשְׁתּוֹ מְשַׁמַּרְתּוֹ. מִתְיַיחֵד אָדָם עִם אִמּוֹ וְעִם בִּתּוֹ וְיָשֵׁן עִמָּהֶם בְּקֵירוּב בָּשָׂר. וְאִם הִגְדִּילוּ – זוֹ יְשֵׁנָה בִּכְסוּתָהּ וְזֶה יָשֵׁן בִּכְסוּתוֹ.
 
 
-**MISHNA:** **A man may not be secluded with two women** lest he sin with them, **but one woman may be secluded with two men. Rabbi Shimon says: Even one man may be secluded with two women when his wife is with him, and** in that situation he may even **sleep in** the same **inn** with two women, **because his wife guards him** from sinning with them. They further said that **a man may be secluded with his mother, and with his daughter, and sleep alongside them with bodily contact** without clothes, since there is no concern that they will engage in sexual intercourse. **And when they,** the son or daughter, **have grown up, this one sleeps in her garment and that one sleeps in his garment,** but they may share a bed.
+**MISHNA: A man may not be secluded with two women** lest he sin with them, **but one woman may be secluded with two men. Rabbi Shimon says: Even one man may be secluded with two women when his wife is with him, and** in that situation he may even **sleep in** the same **inn** with two women, **because his wife guards him** from sinning with them. They further said that **a man may be secluded with his mother, and with his daughter, and sleep alongside them with bodily contact** without clothes, since there is no concern that they will engage in sexual intercourse. **And when they,** the son or daughter, **have grown up, this one sleeps in her garment and that one sleeps in his garment,** but they may share a bed.
 
 
 ###### Kiddushin 80b:5
@@ -26308,7 +26308,7 @@ The case of **a child** is **that which we said** concerning a child holding som
 **גְּמָ׳** מַאי טַעְמָא? תְּנָא דְּבֵי אֵלִיָּהוּ: הוֹאִיל וְנָשִׁים דַּעְתָּן קַלּוֹת עֲלֵיהֶן.
 
 
-**GEMARA:** **What is the reason** that a man may not be secluded with two women, but a woman may be secluded with two men? **The school of Eliyahu taught: Since women are of light mind** they are more easily seduced.
+**GEMARA: What is the reason** that a man may not be secluded with two women, but a woman may be secluded with two men? **The school of Eliyahu taught: Since women are of light mind** they are more easily seduced.
 
 
 ###### Kiddushin 80b:6
@@ -26768,7 +26768,7 @@ The Gemara relates: **Rav Aḥa bar Abba arrived at the house of Rav Ḥisda, hi
 **מַתְנִי׳** לֹא יְלַמֵּד אָדָם רַוּוֹק סוֹפְרִים. וְלֹא תְּלַמֵּד אִשָּׁה סוֹפְרִים. רַבִּי אֶלְעָזָר אוֹמֵר: אַף מִי שֶׁאֵין לוֹ אִשָּׁה לֹא יְלַמֵּד סוֹפְרִים. רַבִּי יְהוּדָה אוֹמֵר: לֹא יִרְעֶה רַוּוֹק בְּהֵמָה, וְלֹא יִישְׁנוּ שְׁנֵי רַוּוֹקִין בְּטַלִּית אַחַת, וַחֲכָמִים מַתִּירִים.
 
 
-**MISHNA:** **A bachelor may not act as a teacher of children, nor may a woman act as a teacher of children. Rabbi Elazar says: Even one who does not have a wife may not act as a teacher of children. Rabbi Yehuda says: A bachelor may not herd cattle, nor may two bachelors sleep with one covering,** lest they transgress the prohibition against homosexual intercourse, **but the Rabbis permit** it.
+**MISHNA: A bachelor may not act as a teacher of children, nor may a woman act as a teacher of children. Rabbi Elazar says: Even one who does not have a wife may not act as a teacher of children. Rabbi Yehuda says: A bachelor may not herd cattle, nor may two bachelors sleep with one covering,** lest they transgress the prohibition against homosexual intercourse, **but the Rabbis permit** it.
 
 
 ###### Kiddushin 82a:3
@@ -26779,7 +26779,7 @@ The Gemara relates: **Rav Aḥa bar Abba arrived at the house of Rav Ḥisda, hi
 **גְּמָ׳** מַאי טַעְמָא? אִילֵּימָא מִשּׁוּם יָנוֹקֵי, וְהָתַנְיָא: אָמְרוּ לוֹ לְרַבִּי יְהוּדָה: לֹא נֶחְשְׁדוּ יִשְׂרָאֵל עַל מִשְׁכַּב זְכוּר וְלֹא עַל הַבְּהֵמָה! אֶלָּא: רַוּוֹק – מִשּׁוּם אִמָּהָתָא דְיָנוֹקֵי. אִשָּׁה – מִשּׁוּם אֲבָהָתָא דְיָנוֹקֵי.
 
 
-**GEMARA:** **What is the reason** that a bachelor may not teach children? **If we say** it is **due to the children** themselves, that it is suspected that he may engage in homosexual intercourse with them, **but isn’t it taught** in a *baraita* (*Tosefta* 5:10): **They said to Rabbi Yehuda: Jews are not suspected of** engaging in **homosexual intercourse nor of** engaging in intercourse with **an animal. Rather,** the reason is as follows: **A bachelor** may not be a teacher of children **due to the mothers of the children,** who come to the school from time to time, with whom he might sin. Similarly, **a woman** may not serve as a teacher to children **because** she may come to be secluded with **the fathers of the children.**
+**GEMARA: What is the reason** that a bachelor may not teach children? **If we say** it is **due to the children** themselves, that it is suspected that he may engage in homosexual intercourse with them, **but isn’t it taught** in a *baraita* (*Tosefta* 5:10): **They said to Rabbi Yehuda: Jews are not suspected of** engaging in **homosexual intercourse nor of** engaging in intercourse with **an animal. Rather,** the reason is as follows: **A bachelor** may not be a teacher of children **due to the mothers of the children,** who come to the school from time to time, with whom he might sin. Similarly, **a woman** may not serve as a teacher to children **because** she may come to be secluded with **the fathers of the children.**
 
 
 ###### Kiddushin 82a:4
@@ -26812,7 +26812,7 @@ The mishna teaches that **Rabbi Yehuda says:** A bachelor **may not herd** cattl
 **מַתְנִי׳** כֹּל שֶׁעֲסָקָיו עִם הַנָּשִׁים לֹא יִתְיַחֵד עִם הַנָּשִׁים, וְלֹא יְלַמֵּד אָדָם אֶת בְּנוֹ אוּמָּנוּת הַנָּשִׁים. רַבִּי מֵאִיר אוֹמֵר: לְעוֹלָם יְלַמֵּד אָדָם אֶת בְּנוֹ אוּמָּנוּת נְקִיָּה וְקַלָּה, וְיִתְפַּלֵּל לְמִי שֶׁהָעוֹשֶׁר וְהַנְּכָסִים שֶׁלּוֹ. שֶׁאֵין אוּמָּנוּת שֶׁאֵין בָּהּ עֲנִיּוּת וַעֲשִׁירוּת, שֶׁלֹּא עֲנִיּוּת מִן הָאוּמָּנוּת, וְלֹא עֲשִׁירוּת מִן הָאוּמָּנוּת, אֶלָּא הַכֹּל לְפִי זְכוּתוֹ.
 
 
-**MISHNA:** **Anyone who has professional dealings** primarily **with women may not be secluded with women.** There is more of a concern that such a man might sin due to his familiarity with the women. **And a person may not teach his son a trade** that necessitates frequent interaction with **women,** for the same reason. With regard to teaching one’s son a trade, **Rabbi Meir says: A person should always teach his son a clean and easy trade and pray** for success **to the One to Whom wealth and property belong, as** ultimately **there is no trade that does not include** both **poverty and wealth,** since a person can become rich from any profession. **Poverty does not** come **from a** particular **trade, nor does wealth** come **from a** particular **trade,** but **rather, all is in accordance with** a person’s **merit.** Therefore, one should choose a clean and easy trade, and pray to God for success.
+**MISHNA: Anyone who has professional dealings** primarily **with women may not be secluded with women.** There is more of a concern that such a man might sin due to his familiarity with the women. **And a person may not teach his son a trade** that necessitates frequent interaction with **women,** for the same reason. With regard to teaching one’s son a trade, **Rabbi Meir says: A person should always teach his son a clean and easy trade and pray** for success **to the One to Whom wealth and property belong, as** ultimately **there is no trade that does not include** both **poverty and wealth,** since a person can become rich from any profession. **Poverty does not** come **from a** particular **trade, nor does wealth** come **from a** particular **trade,** but **rather, all is in accordance with** a person’s **merit.** Therefore, one should choose a clean and easy trade, and pray to God for success.
 
 
 ###### Kiddushin 82a:7
@@ -26867,7 +26867,7 @@ The mishna explains: **With regard to his youth, what does it say** about a Tora
 **גְּמָ׳** תָּנוּ רַבָּנַן: כׇּל שֶׁעֲסָקָיו עִם הַנָּשִׁים – סוֹרוֹ רַע, כְּגוֹן הַצּוֹרְפִים, וְהַסָּרֵיקִים, וְהַנָּקוֹרוֹת, וְהָרוֹכְלִין, וְהַגַּרְדִּיִּים, וְהַסַּפָּרִים וְהַכּוֹבְסִים, וְהַגָּרָע, וְהַבַּלָּן, וְהַבּוּרְסְקִי – אֵין מַעֲמִידִים מֵהֶם לֹא מֶלֶךְ וְלֹא כֹּהֵן גָּדוֹל. מַאי טַעְמָא? לָא מִשּׁוּם דִּפְסִילִי, אֶלָּא מִשּׁוּם דְּזִיל אוּמָּנוּתַיְהוּ.
 
 
-**GEMARA:** **The Sages taught:** With regard to **anyone who has professional dealings** primarily **with women, his practice** and company are **bad,** and it is best to keep away from him. This category includes, **for example, the smiths, and the carders, and the fixers of hand mills** of women, **and the peddlers** of jewelry and perfume to women, **and the weavers [*gardiyyim*], and the barbers, and the launderers, and the bloodletter, and the bathhouse attendant [*ballan*], and the tanner [*burseki*]. One may not appoint from** among those who have these professions **neither a king nor a High Priest. What is the reason** for this? It is **not because they are disqualified,** since there is nothing wrong with these jobs, **but because their trades are demeaning,** and they would not be respected when appointed to a position of authority.
+**GEMARA: The Sages taught:** With regard to **anyone who has professional dealings** primarily **with women, his practice** and company are **bad,** and it is best to keep away from him. This category includes, **for example, the smiths, and the carders, and the fixers of hand mills** of women, **and the peddlers** of jewelry and perfume to women, **and the weavers [*gardiyyim*], and the barbers, and the launderers, and the bloodletter, and the bathhouse attendant [*ballan*], and the tanner [*burseki*]. One may not appoint from** among those who have these professions **neither a king nor a High Priest. What is the reason** for this? It is **not because they are disqualified,** since there is nothing wrong with these jobs, **but because their trades are demeaning,** and they would not be respected when appointed to a position of authority.
 
 
 ###### Kiddushin 82a:12

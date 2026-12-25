@@ -1,3 +1,424 @@
+# Mekorei HaRambam LeRashash on Mishneh Torah, Festival Offering
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות חגיגה
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Festival%20Offering](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Festival%20Offering)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Korbanot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 1, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Halakhah 5
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Festival Offering 1:5:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Festival%20Offering/r/1:5:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Festival%20Offering/r/1:5:1)
+
+
+**ועליו נאמר נוגי ממועד אספתי.** הכ"מ לא הראה מקורו. ונ"פ דמקורו הוא מברכות (דף כ"ח) כדמתרגם ר"י כו' וע"ש בתוס'. ועמש"כ במגילה (דף ה'):
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות ביכורים ושאר מתנות כהונה שבגבולין
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Zeraim
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 5, License: Public Domain)
+
+
+## Chapter 2
+
+
+### Halakhah 1
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 2:1:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/2:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/2:1:1)
+
+
+**בכ"מ,** דל"פ ת"ק אלא מדרבנן אבל מדאורייתא מודה דאינו חייב כצ"ל. ועי' במהרי"ק שם סי' קכ"ב:
+
+
+
+## Chapter 3
+
+
+### Halakhah 5
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 3:5:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/3:5:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/3:5:1)
+
+
+**וכהן טהור שאכל בכורים טמאים לוקה.** הכ"מ לא הראנו מקורו והוא מפורש ביבמות (דף ע"ג:):
+
+
+
+## Chapter 4
+
+
+### Halakhah 3
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 4:3:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/4:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/4:3:1)
+
+
+**ולאברהם היתה השבועה תחילה כו'.** עכ"מ מש"כ בכוונתו ועי' שאגת אריה (סי' מ"ט) שכתב כוונה אחרת יותר נאותה בדברי רבינו:
+
+
+
+## Chapter 6
+
+
+### Halakhah 12
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 6:12:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/6:12:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/6:12:1)
+
+
+**בכ"מ,** דאפילו לריו"ח כיון דמשם ר' יהושע (כצ"ל) כו'. אפשר דראא"ב בתרייתא היא וש"ד למימר הכי כו' תמוה דהרי רבינו פסק לקמן בפ"ח מהל' טומאת אוכלין הט"ז כר"ע:
+
+
+
+## Chapter 11
+
+
+### Halakhah 13
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 11:13:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/11:13:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/11:13:1)
+
+
+**אין ידוע כו' המע"ה.** וכתב ע"ז הכ"מ פשוט הוא. אבל גמרא מפורשת היא בחולין (דף קל"ד:):
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות מעשר שני ונטע רבעי
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Zeraim
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 9, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Halakhah 5
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 1:5:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/1:5:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/1:5:1)
+
+
+**בכ"מ,** משנה כו' וכר"ג כו'. תמוה דהא ר"ג סובר דלשביעית אזלינן בתר חנטה ורבינו כתב אחר לקיטתו אף לשביעית והוא כסתם מתניתין דסוכה (דף ל"ט) וכרבותינו דאושא. ועיין לקמן פ"ד מהל' שמיטה הי"ב ובכ"מ שם:
+
+
+
+### Halakhah 6
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 1:6:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/1:6:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/1:6:1)
+
+
+**בכ"מ,** ורבינו סובר דכיון דסמיך להא דר' יוסי (כצ"ל) כו'. דבריו מגומגמין דהרי כוונת הראב"ד הוא להשיג על רבינו במה שתפס החבל בשני ראשין כר"י ור"ל דאזלי בתר חנטה לשביעית וכרבותינו דאושא דאזלי אחר לקיטה כמש"כ לעיל בסמוך ועיין לקמן בהלכות שמיטה ובכ"מ שם:
+
+
+
+## Chapter 2
+
+
+### Halakhah 6
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 2:6:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/2:6:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/2:6:1)
+
+
+**שנאמר לא תוכל לאכול בשעריך וכו' לפני ה' אלהיך תאכלנו כיון כו'** כצ"ל:
+
+
+
+## Chapter 3
+
+
+### Halakhah 18
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 3:18:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/3:18:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/3:18:1)
+
+
+**אבל אומר לו הא לך יין שאין לי שמן כו'.** ק"ל דהא זה מתנה גמורה ולעיל בסמוך כתב לפיכך אינו נקנה במתנה ועמש"כ בפסחים (דף ז'):
+
+
+
+## Chapter 4
+
+
+### Halakhah 2
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 4:2:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/4:2:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/4:2:1)
+
+
+**בכ"מ,** י"ל דדהבא שאני דע"כ לא שרי רבינו לחלל אלא על פירות שהם אוכל. אולי צ"ל שהם מינן וכדלעיל:
+
+
+
+### Halakhah 3
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 4:3:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/4:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/4:3:1)
+
+
+**בכ"מ,** הפודה כו' של דמאי כו' שם במשנה כו'. כוונתו ע"כ ללמוד בה"ה הפדייה מההפרשה או מק"ו. אבל יש לבע"ד לחלוק עמ"ש בס"ד ביומא (דף פ"ג:). אמנם שם בירושלמי איתא מפורש מחללין דמאי במרחץ שאינו טעון ברכה. ולטעמיה לא היה צריך להביא מהירושלמי כי כן מבואר גם בבבלי שבת (דף כ"ג):
+
+
+
+### Halakhah 5
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 4:5:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/4:5:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/4:5:1)
+
+
+(מדפוס וויניציאה)
+ **אין מחללין כו' או הראשונות נחושת והשניות כסף.** נ"ל דזה ט"ס דבהדיא שנינו (מע"ש פ"ב עדיות פ"א והובאה בגמרא ר"פ הזהב) הפורט סלע ממעות מע"ש בש"א כו' ע"ש:
+
+
+
+## Chapter 9
+
+
+### Halakhah 10
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 9:10:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/9:10:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/9:10:1)
+
+
+**מה** שתמה הכ"מ על הר"ן שכתב דפלוגתא היא דלפי האמת לאו פלוגתא היא כו'. במחכת"ה אמת שכ"ה לפי גירסת הראב"ד ופירושו בירושלמי. אבל לפי הגירסא שהביא הר"ן (וכ"ה גירסת הרז"ה) ופירושו בו פליג ר' זעירא על ר"א בר ממל ע"ש. ומש"כ עוד בהלכה י"ב על הראב"ד שכבר אפשר כו' או אחרי כן, תמוה דאחרי כן לא משכחת לה כיון דנטעו קודם ט"ו בשבט ואם תנכה ימי קליטה תשלם בט"ו שבט עכ"פ ולא אחריו וכן דברי הש"ך ביו"ד סי' רצ"ד ס"ק י' מה שהקשה עלה מע"מ לכאורה תמוהים בזה. וכן שם בס"ק שאחריו ע"ש:
+
+
+
+## Chapter 10
+
+
+### Halakhah 19
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 10:19:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/10:19:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/10:19:1)
+
+
+**בכ"מ,** תוספתא כו' ורבינו גירסא אחרת כו'. במחכת"ה אישתמיטתיה שהתוספתא הלזו הובאה בגמ' בבלי שלהי ב"מ ומסיים אחר דברי ת"ק דברי ר"מ רי"א מן הגזע פטור ומן השרשין חייב ולפ"ז שפיר פסק הרמב"ם כר"י נגד ר"מ. שוב מצאתי בנו"ב מ"ת חלק יו"ד סי' קפ"ה שעמד בו הגרי"פ והוא ישבו בדוחק ע"ש:
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Tithes
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות מעשרות
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Tithes](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Tithes)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Zeraim
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 2, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Halakhah 4
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Tithes 1:4:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Tithes/r/1:4:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Tithes/r/1:4:1)
+
+
+**אין מוציאין המעשר מיד הכהנים שנאמר כו'.** דברי הכ"מ בזה אינם מוכרחים אבל דין זה מפורש בספרי פ' קרח סי' קכ"א. ומה שהקשה על רבינו מהברייתא דכ"ד שהוא בקדושה כגון תרומה כו' מוציאין אותן מידם. תמוה מאד דהתם מיירי מלוי לכהן כפירש"י:
+
+
+
+## Chapter 7
+
+
+### Halakhah 4
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Tithes 7:4:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Tithes/r/7:4:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Tithes/r/7:4:1)
+
+
+**בכ"מ,** וא"י למה השמיט רבינו תרומה. ול"נ משום דנקיט מפריש עליהן דהוא לישנא דלכתחילה לכן קאמר מעשרות דשרי להפרישן שלא מן המוקף כדלעיל פ"א ה"ו. אבל תרומה אסור לכתחילה שלא מן המוקף ולענין דיעבד כבר כתב לה בספ"ה מהל' תרומות כמש"כ המל"מ:
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות תרומות
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Zeraim
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 7, License: Public Domain)
+
+
+## Chapter 2
+
+
+### Halakhah 1
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings 2:1:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/2:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/2:1:1)
+
+
+**בכ"מ,** וגם בפ"ב דעירובין כו' מוכח דתאנה חייבת מה"ת. צ"ל בפ"ג וכוונתו לשם (דף ל"ב) ודלא כתוס' שם ד"ה תאנים (נו"ב מ"ק חלק אה"ע סי' ב' וע"ש):
+
+
+
+### Halakhah 9
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings 2:9:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/2:9:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/2:9:1)
+
+
+**במל"מ** בסופו, הא ל"ק משום דאפשר דשאני לקט מפאה כו'. תמוה דהא במתני' דפ"ד שהובאה בהשולח תנן לקט נמי:
+
+
+
+## Chapter 7
+
+
+### Halakhah 1
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings 7:1:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/7:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/7:1:1)
+
+
+**וטמא שאכל תרומה כו' אינו לוקה כו'.** במל"מ נסתפק בנטמאה טומאה דרבנן אם פוטרת את הטמא ממיתה (וט"ס שם כרת). ול"נ כיון דהטעם הוא משום דאין איסור חל על איסור כמבואר בסוגיא דפ' כה"ב (דף קי"ג:) ואיסור תורה ודאי חייל על איסור דרבנן ועמש"כ בס"ד בהל' סנהדרין פי"ט ה"ב:
+
+
+
+## Chapter 11
+
+
+### Halakhah 7
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings 11:7:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/11:7:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/11:7:1)
+
+
+**אבל סכין את הקטן כו'.** וכתב ע"ז הכ"מ בעיא דאיפשיטא ותימא דאדרבה ר"ז רצה שם לפשוט לאיסורא ודחוהו שם בכמה גווני. וכ"כ התוס' בר"פ שם דלא איפשיטא האיבעיא. אבל רבינו סמך בפסק זה על הירושלמי שהביאו התוס' שם דפשיטא ליה דערלות שלא בזמנה לא הוי ערלות וכדרכו בכ"מ בכיוצא בזה. אח"ז מצאתי כן בש"ק. ודע דהירושלמי הזה איתא ג"כ בפ' ר"א דמילה הלכה ה':
+
+
+
+### Halakhah 8
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings 11:8:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/11:8:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/11:8:1)
+
+
+**במל"מ** בסופו, נראה דמסקנתו דל"א סברת כבר הוא מחולל אלא בנתחלל בהיתר. ואישתמיטתיה הת"י ביומא (דף פ"א) ד"ה זר שכתב בשם ר"ח כהן דה"ה נתחללה באיסור. וכן הביאו בשמו התוס' במנחות (דף ס"ט) ד"ה דבלע וכ"מ בת"י בכתובות (דף נ':) ויש לדחות זה דכיון דהלעיסה אינה איסור הוי ליה כנתחללה בהיתר:
+
+
+
+## Chapter 12
+
+
+### Halakhah 1
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings 12:1:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/12:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/12:1:1)
+
+
+**במל"מ,** מתוך דברי התוס' בפ' כל הפסולין (דף ל"ג:) כו' כצ"ל:
+
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings 12:1:2
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/12:1:2](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/12:1:2)
+
+
+**אף** שפסק כריו"ח בפי"ח מהל' פהמ"ק. ר"ל שם הי"ב שפסק דהמטמא אה"ק אינו לוקה. וא"כ ע"כ הא דאפקיה קרא בלשון נגיעה היינו לענין תרומה כריו"ח ומתורץ תמיהת התוס' שם מהא דיבמות דמייתי להך ברייתא אנגיעת תרומה. ומאי דקאמר הכא ת"כ דר"ל היינו למאי דיליף אכילת קדש מהאי קרא:
+
+
+
+---
+
 # Mekorei HaRambam LeRashash on Mishneh Torah, Gifts to the Poor
 
 מקורי הרמב"ם לרש"ש על משנה תורה, הלכות מתנות עניים
@@ -33,11 +454,257 @@ Version (He): Friedberg Edition (Segments: 1, License: Public Domain)
 
 ---
 
-# Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Intercourse
+# Mekorei HaRambam LeRashash on Mishneh Torah, Diverse Species
 
-מקורי הרמב"ם לרש"ש על משנה תורה, הלכות איסורי ביאה
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות כלאים
 
-Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Intercourse](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Intercourse)
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Diverse%20Species](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Diverse%20Species)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Zeraim
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 1, License: Public Domain)
+
+
+## Chapter 7
+
+
+### Halakhah 13
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Diverse Species 7:13:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Diverse%20Species/r/7:13:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Diverse%20Species/r/7:13:1)
+
+
+**בכ"מ,** הא שלש כנגד שלש שלש כו'. כצ"ל ור"ל שיהיו שלש שורות של שלש שלש. ומש"כ וא"י למה השמיטו רבינו. ול"נ דגירסת רבינו היה איזה כרם קטן שתים כנגד שלש הא שלש כנגד שלש יש לו מחול. וכבר כתב לעיל ה"ז דשתים כנגד שתים ואחת יוצא זנב ה"ז נקרא כרם קטן. וברה"פ כתב דשתי שורות הרי אלו כרם (ור"ל כרם גדול) וכמה יהיה בכל שורה שלש גפנים או יותר:
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Appraisals and Devoted Property
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות ערכים וחרמין
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Appraisals%20and%20Devoted%20Property](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Appraisals%20and%20Devoted%20Property)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Haflaah
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 1, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Halakhah 13
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Appraisals and Devoted Property 1:13:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Appraisals%20and%20Devoted%20Property/r/1:13:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Appraisals%20and%20Devoted%20Property/r/1:13:1)
+
+
+**במל"מ,** דאי בב"ד של כותים גמ"ד לא הוה כלום כו'. לכאורה בפיה"מ להרמב"ם בערכין שם משמע כהכ"מ שכתב אבל היוצא ליהרג במצות המלך כו' שלפעמים חוזר המלך בטוב לבו כו'. אבל מדין המלך אין סתירה דכיון דיש לו רשות להרוג כמו שביאר רבינו בפ"ג מהלכות מלכים ה"ח הוה דינו כדין ב"ד של ישראל:
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Nazariteship
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות נזירות
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Haflaah
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 4, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Halakhah 17
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Nazariteship 1:17:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship/r/1:17:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship/r/1:17:1)
+
+
+**במל"מ,** יש להסתפק כו'. לפי המתבאר בתוס' ב"ב (קמ"א) ד"ה אלא ע"ש היטב לרשב"ג ודאי לא הוה נזיר, ולרבנן פלוגתא דאביי ורבא לאביי אינו נזיר ולרבא הוי נזיר. ותימה על המחבר שנעלמו ממנו דבריהם:
+
+
+
+## Chapter 3
+
+
+### Halakhah 10
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Nazariteship 3:10:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship/r/3:10:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship/r/3:10:1)
+
+
+**מי שנזר שני נזירות בין כו' בין כו'.** וכתב ע"ז הכ"מ כ"מ בירושלמי כו'. ותימה שלא ציין לש"ס דילן נדרים (דף י"ז י"ח) ע"ש. וכן מה שהראה על מש"כ רבינו ואפילו הביא כפרתו כו' ג"כ לירושלמי, כ"ה ג"כ בש"ס דילן להדיא בשבועות (דף כ"ח):
+
+
+
+## Chapter 5
+
+
+### Halakhah 14
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Nazariteship 5:14:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship/r/5:14:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship/r/5:14:1)
+
+
+**ואם עשה כן אינו לוקה.** וכתב הכ"מ משום דא"מ להשיר וקי"ל כר"ש דבר שאינו מתכוין מותר ותימא דהא כאן הוה פסיק רישא דאף ר"ש מודה. אבל נ"פ דלהכי אינו לוקה דלא עדיפי מהעביר סם על ראשו דפסק לעיל הי"ב דאינו לוקה:
+
+
+
+## Chapter 6
+
+
+### Halakhah 17
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Nazariteship 6:17:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship/r/6:17:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship/r/6:17:1)
+
+
+**בכ"מ,** ואפשר שטעמו כו' וסיים כך כתבו התוס'. התוס' לא כתבו כן אלא בקושיתם אבל לתירוצם מחלקי בין תגלחת לזריקה ולרבנן דתגלחת לא מעכבא אף בנזיר קודם זריקה יזרוק. והא שכתבו דלגבי עושה פסח מיירי הוא לאוקמי אפילו כר"א. אבל לרבנן אין חילוק בין נזיר לפסח כיון דתגלחת לא מעכבא. וכן מתבאר בדבריהם בפסחים:
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Ritual Slaughter
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות שחיטה
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Kedushah
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 6, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Halakhah 1
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Ritual Slaughter 1:1:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/1:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/1:1:1)
+
+
+**בכ"מ** ד"ה ויש. ורבינו ז"ל תפס חומרא כו' משום דהוי ספיקא דאורייתא ולחומרא. זהו חידוש גדול לא שמענו מעולם דליבעי בעוף ב' סימנים לכתחילה מדאורייתא. ועוד דא"כ אפי' דיעבד ליפסול בשחיטת סימן אחד. ועי' פמ"ג יו"ד ר"ס כ"א במ"ז:
+
+
+
+## Chapter 2
+
+
+### Halakhah 1
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Ritual Slaughter 2:1:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/2:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/2:1:1)
+
+
+**בלח"מ,** דבגמרא אשכח לר"י דס"ל דחולין שנב"ע לאו דאורייתא כו'. תמוה דהא בסוף הסוגיא (כ"ג ב') אמרינן מאי בינייהו א"ב חשנב"ע חזקיה סבר כו' אותו למעוטי חשנב"ע וע"ש בפירש"י. הרי דלחזקיה סבר ר"י דהוי דאורייתא ואיך אפשר לומר דהגמרא אשכחא להדיא לר"י דס"ל לאו דאורייתא. ואדרבה התוס' הביאו שם (כ"ב) מהתו"כ דס"ל דהוי דאורייתא:
+
+
+
+### Halakhah 3
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Ritual Slaughter 2:3:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/2:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/2:3:1)
+
+
+**במל"מ** בסופו. ודברי מרן אילו קשים להולמן כו' דאף לפי שיטת הרב כו'. דבריו אלו אינם מובנים לכאורה. ואולי יכוון דלשיטת הרב כ"מ לעיל ברפ"ה מהל' אישות בדעת הרמב"ם דדוקא בחמץ דאורייתא בשעות דרבנן או חמץ דרבנן בשעות דאורייתא אינה מקודשת. ולפ"ז בחשנב"ע אי לא הוי אלא מדרבנן ה"נ דמקודשת כדמוכח בתוס' קדושין (נ"ח). וא"כ אין סתירה למש"כ הרמב"ם בהל' אישות דהא כתב שם כגון חמץ כו' וכפי' הכ"מ ואתא לאפוקי באמת חשנב"ע:
+
+
+
+## Chapter 13
+
+
+### Halakhah 5
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Ritual Slaughter 13:5:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/13:5:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/13:5:1)
+
+
+**בכ"מ,** ופסק כר"י דגדול מר"ה. תמוה דעי' תוס' מנחות (ל"ו) ד"ה אמר רבה ובכורות (י"ד) ד"ה רב אשי והרא"ש בפ' הגוזל קמא סימן יו"ד כתבו דהל' כר"ה נגד ר"י דהוה רבינו והא דפסקינן הכא כר"י עי' בר"ן שנתן טעם בזה:
+
+
+
+### Halakhah 20
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Ritual Slaughter 13:20:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/13:20:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/13:20:1)
+
+
+**בלח"מ,** ופסק רבינו כוותיה (כשמואל נגד רב) דהילכתא כוותיה באיסורי. תמוה דאדרבה קיי"ל כרב באיסורי בכורות (מ"ט ב'). אלא דהכא פסקינן כוותיה משום דר"י קאי כוותיה וכמש"כ הכ"מ: (כבר נתקן ע"י המגיהים)
+
+
+
+## Chapter 14
+
+
+### Halakhah 3
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Ritual Slaughter 14:3:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/14:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/14:3:1)
+
+
+**בכ"מ,** בתוספתא כו'. וכ"ה בגמרא חולין (קל"ט) ולזה כיון המ"ע:
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות מאכלות אסורות
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods)
 
 חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
 
@@ -52,1237 +719,93 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 Version (He): Friedberg Edition (Segments: 7, License: Public Domain)
 
 
-## Chapter 1
+## Chapter 10
+
+
+### Halakhah 20
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods 10:20:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/10:20:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/10:20:1)
+
+
+**ואפי' לא נשאר בו אלא מ"ע כו' ואין בו מיתה כו'.** וקלסי' איש ריבו הראב"ד ז"ל. אבל הר"ן בנדרים (פ"ד ב') כתב שיש בו חיוב מיתה. והתוס' ביבמות (פ"ו) ד"ה אי נסתפקו בזה. אולם במדרש איכה בפסוק גלתה יהודה מעוני איתא ר"ב ור"ה בשם רב האוכל טבל של מ"ע חייב מיתה. וכ"ה בירושלמי פ"ד דדמאי הביאו הר"ש שם מ"ג:
+
+
+
+## Chapter 14
+
+
+### Halakhah 3
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods 14:3:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/14:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/14:3:1)
+
+
+**בכ"מ** ועי' בדברי המגיה. ולנ"פ דהרמב"ם פסק כר"פ שם דאמר בשל בין שנים דכ"ע ל"פ כו' ופסק כר"י. דמשמע לי' דר"פ ל"פ אסתמא דגמרא אלא פרושי קמפרש מדל"ק ר"פ אמר. ובכ"מ נסתרסו הדברים ועל דין הראשון צ"ל לדברי הכל ועל דין הב' פלוגתא דר"י ור"ל כו':
+
+
+
+## Chapter 15
+
+
+### Halakhah 6
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods 15:6:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/15:6:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/15:6:1)
+
+
+**וחוץ מטבל שהרי אפשר לתקנו.** ועי' בכ"מ ולח"מ שהביאו טעם זה מהירושלמי ואישתמיטתייהו במחכת"ה דטע"ז איתא ג"כ בגמרא דילן בנדרים (ל"ח):
+
 
 
 ### Halakhah 12
 
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Intercourse 1:12:1
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods 15:12:1
 
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Intercourse/r/1:12:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Intercourse/r/1:12:1)
-
-
-**ואפי' שחט בה שני סימנים כו' הבא עליה חייב.** עיין במ"מ ובהמגיה. הנה שם בסוף הדף אמר אביי להדיא הרובעה חייב דהא אינה מטמאה טומאת נבלה. וזהו אפי' לחזקיה דהא מודה דא"מ ט"נ כדאיתא שם לעיל ע"ש:
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/15:12:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/15:12:1)
 
 
-
-## Chapter 2
-
-
-### Halakhah 6
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Intercourse 2:6:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Intercourse/r/2:6:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Intercourse/r/2:6:1)
+**בכ"מ,** ונ"ל שטעמו מההיא דפ' משילין כו' ופרקה ר"א משום דהוי דשיל"מ כו'. תמוה דאזיל בתר איפכא דאדרבה משם מוכח דאפי' במבשא"מ אסור בדשיל"מ וכמ"ש לעיל בשם הרשב"א:
 
 
-**בלח"מ** משא"כ באנס אשה וילדה בת ואח"כ נשא האנוסה דאין איסור אשה ובתה חל על איסור בתו דקדים. תימא דהרי זה איסור כולל דנאסר בשאר בנותיה מאיש אחר. ואפילו בשאין לה בנות זולתה ותאמר דלא אמרינן איסור כולל אלא שיהיו מצויין בעולם אותן שתהא נכללת בהן וכמש"כ הרמב"ם בפ"ד מהל' שגגות ה"ג לענין איסור מוסיף. מ"מ כיון דאנן קיי"ל דגם באיסור כולל לא בעינן שיהיו שמות שוין דלא כרבי יוסי ביבמות (ל"ב) ע"ש בתד"ה איסור כולל א"כ כיון דנאסר בשאר קרובות האנוסה נכלל בהן גם בתו. ועמש"כ בכריתות (י"ד ב') בס"ד:
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods 15:12:2
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/15:12:2](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/15:12:2)
+
+
+**יש** לדחות ולומר דלא מיקרי דשיל"מ כו'. תמוה דהרי גם בגמרא דילן בנדרים (נ"ט) מסקינן דהוי דשיל"מ. וברור דהראב"ד כיון למשנה זו דנדרים וכמש"כ הר"ן שם:
+ **מה** שהביא השעה"מ בה"ו ראיה דרש"י ס"ל דלר"י מב"מ במשהו אפי' באיסור דרבנן מהא דכתב בחולין (קט"ז ב') בענין חלב הקיבה דלא הוה אלא דרבנן משום דהוה חלב שחוטה. דברי שגגה הן כמו שהשבתי עליו בהגהותי שם דרשנו משם:
 
 
 
-### Halakhah 11
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Intercourse 2:11:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Intercourse/r/2:11:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Intercourse/r/2:11:1)
+## Chapter 16
 
 
-**במל"מ** ,אך מדברי רש"י משמע קצת דאף באנוסה גזרו כו' והוה אונס ומפתה על הנשואה. מזה אין כ"כ ראיה דבפעם ראשון נאנסה. אבל מרש"י שם ד"ה לאחר מיתה שכתב שמתה האנוסה מוכח להדיא דאף באנוסה אסור בחייה:
+### Halakhah 29
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods 16:29:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/16:29:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/16:29:1)
 
 
-
-## Chapter 10
-
-
-### Halakhah 6
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Intercourse 10:6:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Intercourse/r/10:6:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Intercourse/r/10:6:1)
-
-
-**בכ"מ,** ושמא י"ל שרבינו סובר שאינו נקרא ראש אלא כו' כצ"ל. וכ"ה בב"י סי' קצ"ד ביו"ד. ועמש"כ בבכורות (מ"ו ב') ובנדה (כ"ח):
-
-
-
-## Chapter 13
-
-
-### Halakhah 2
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Intercourse 13:2:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Intercourse/r/13:2:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Intercourse/r/13:2:1)
-
-
-**מילה כו' שנאמר וכל ערל ל"י בו.** בכריתות (ט') מביא הש"ס קראי אחריני. וכן מש"כ לקמן וטבילה כו' שנאמר וקדשתם כו' וכבסו שמלותם. בגמרא יבמות (מ"ו ב') דחי ראיה זו ומסיק משום דגמירי דאין הזאה בלא טבילה ע"ש וכן בכריתות שם (וכבר הקדימני בזה הב"ח ביור"ד ר"ס רס"ח):
+**נתערב סתם יינם ביין ה"ז אסור בכל שהוא בשתיה כו'.** הלכה זו נתעלמה מבעל מג"א בס' המצות מצות ל"ת קצ"ד שכתב שלא הביא הרמב"ם בחבורו הגדול שסתם יינם במשהו:
 
 
 
 ## Chapter 17
 
 
-### Halakhah 15
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Intercourse 17:15:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Intercourse/r/17:15:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Intercourse/r/17:15:1)
-
-
-**במל"מ** ד"ה וא"ת הב' בסופו. דהא דקאמר החיו לכם היינו לאחר שיגדילו דהא דקי"ל דגר קטן כו' הוא תק"ח כו'. נעלם מכ"ת התוס' בר"פ בן סורר ד"ה קטן בסופו שהביאו באמת ראיה מזה דגר קטן הוא מה"ת. וכן אישתמיט תוס' זה מהנו"ב בספרו דורש לציון דרוש ז':
-
-
-
-### Halakhah 17
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Intercourse 17:17:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Intercourse/r/17:17:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Intercourse/r/17:17:1)
-
-
-**הרמב"ם** כתב דכהן הדיוט שקדש אלמנה קטנה ואח"כ נתמנה לכ"ג ובגרה תחתיו דלא יכניסנה. ואנכי שדיתי בו נרגא בהגהותי למגילה ג' ב' דנראה דשרי מטעם הואיל דאישתרי איסורא דאלמנה אישתרי נמי איסורא דבוגרת:
-
-
-
----
-
-# Mekorei HaRambam LeRashash on Mishneh Torah, Marriage
-
-מקורי הרמב"ם לרש"ש על משנה תורה, הלכות אישות
-
-Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage)
-
-חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
-
-Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
-
-Sections: Chapter-Halakhah-Comment
-
-Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Nashim
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Friedberg Edition (Segments: 19, License: Public Domain)
-
-
-## Chapter 1
-
-
-### Halakhah 1
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 1:1:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/1:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/1:1:1)
-
-
-**במ"מ,** דלעכו"ם ביחוד בעלמא הויא אשתו. לא נמצא בשום מקום דתהיה כאשתו ע"י יחוד לחוד רק בעבד בהל' מלכים פ"ט ה"ח. אבל עכו"ם אינו קונה אלא בביאה וכדאיתא שם ה"ז וכדמסיים בעצמו וכיון שבא עליה כו', ואולי ביחוד דקאמר ר"ל בלא עדים:
-
-
-
-### Halakhah 2
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 1:2:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/1:2:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/1:2:1)
-
-
-**ובכסף מד"ס.** עיין במ"מ ובכ"מ. ועיין לשון הרמב"ם בפי' לכלים פי"ז מי"ב. ומה שהביא הכ"מ קצת ראיה לרבינו מגיטין (מ"ב ב') דקרי הש"ס לדבר הנלמד מכלל ופרט וכלל מדרש חכמים ולהכי צריך גט שיחרור. לי יש ראיה גדולה מזו מסוטה (ט"ז) ארנב"י כי קא חשיב הלכה עוקבת מקרא הא עוקבת מדרבנן היא. אע"ג דדריש לה מכלל ופרט וכלל קרי לה מדרבנן:
-
-
-
-### Halakhah 8
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 1:8:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/1:8:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/1:8:1)
-
-
-**במל"מ** מש"כ דמדברי התוס' בפ' י"מ (פ"ה ב') שכתב דאיכא השתא תרי לאוי. משמע דבספק סוטה איכא לאו כבר תמהתי עליו שם בהגהותי דפשוט דכוונתם על לאו דגרושה וזונה:
-
-
-
-## Chapter 2
-
-
-### Halakhah 3
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 2:3:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/2:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/2:3:1)
-
-
-**עי'** שעה"מ בד"ה ולעיקר דנראה מדבריו דהך בת ג' שנים כו' היא ברייתא. ואישתמיטתיה דמשנה היא בנדה (מ"ד ב'):
-
-
-
-### Halakhah 11
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 2:11:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/2:11:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/2:11:1)
-
-
-**השגת** הראב"ד המתחלת עד שיהיה בן כו'. מצויין בטעות וצ"ל על הלכה י"ב אהא שכתב הרמב"ם אע"פ שנולד לו א' מסימני סריס. ע"ז כתב ולא (ר"ל דלא הוי סריס) אפילו נולדו בו השאר כו' וכ"נ מהמ"מ. (כבר נתקן ע"י המגיהים)
-
-
-
-### Halakhah 16
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 2:16:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/2:16:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/2:16:1)
-
-
-**במל"מ,** ועוד דמנ"ל כו' פי' חדש לא הוזכר כו'. ול"נ דאין זה חדש דכבר רמזו רש"י ז"ל ד"ה להחמיר דבאינה מאמנת פרט לנו השיעור הקטן דהיינו נקרצות. ולענין חליצה סתם ופי' עד דאיכא שיעורא רבא דכולהו. וע"כ אי דס"ל דאידי ואידי חד שיעורא היא או דספוקי ליה ועכ"פ יהיה ראיה להגהת מהרש"ל שהביא המחבר לעיל. ומהר"ן שפירא בגליון האלפס ס"פ ב"ש שהגיה בפירש"י שיעורא קטנה דכולהו ע"ש ל"ד כלל שהרי כתב דמשנקרצות לא ממאנת. אלמא דזהו השיעור הקטן שבכולם:
-
-
-
-### Halakhah 17
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 2:17:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/2:17:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/2:17:1)
-
-
-**ב"ש אלו צריכות שיהיה במקום הערוה כו'.** עיין מ"מ וכ"מ. ועיין בהגר"א ז"ל בא"ע סי' קנ"ה ס"ז ס"ב. ול"נ עוד ראיה להרמב"ם מדקרי להו בכ"ד סימן התחתון ואי מהניא אפי' בקשרי אצבעות דיד לא הויא תחתון נגד סימני הדדין:
-
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 2:17:2
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/2:17:2](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/2:17:2)
-
-
-**בלח"מ,** ומ"מ מש"כ ונראה כן מן הגמרא ל"י מנ"ל. ול"נ דמדלא קאמר הש"ס קמ"ל דאפי' ב' שערות בלתי גומא כלל. ש"מ דמסתבר לי' דל"פ אדר' חלבו דמצריך גומות:
-
-
-
-### Halakhah 18
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 2:18:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/2:18:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/2:18:1)
-
-
-**במל"מ** ד"ה וראיתי להטור נראה דאף לשיטת ר"ת אם הביאה שתי שערות ביומא דמישלם שנת י"ב אינה נחשבת לגדולה עדיין אלא משחשיכה מהני אותן שערות עצמן. וכן מבואר בדבריו לקמן פ"ד ה"ז. ותמוה דבכה"פ שהובא דברי ר"ת מוכח דמיד באותו יום נחשבת לגדולה. ועי' ב"ש סי' קנ"ה סק"כ ובהגהותי למס' נדה (מ"ו ב') כתבתי סמוכין לדבריו ע"ש:
-
-
-
-### Halakhah 19
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 2:19:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/2:19:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/2:19:1)
-
-
-**במל"מ,** אבל בקטנה שנסתפקו בשנותיה והביאה סימנין כו' לא עלה ע"ד הרב לומר שדנין אותה כגדולה כו'. נפלאתי הלא דעת ר"י בתוס' קדושין ס"ד ד"ה בני מבואר דמקום סימנין א"צ עדות שנים. ואף דמהרא"ש שם משמע דדוקא בצירוף עדות האב מהני. מהתוס' לא משמע הכי ע"ש:
-
-
-
-### Halakhah 21
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 2:21:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/2:21:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/2:21:1)
-
-
-**ד"ה** שוב הב', מה שהקשה לשיטת האומרים דבכולהו בעינן מעל"ע דשעות מסוגיא דיבמות ולא מצא מקום ליישבה כו'. לכאורה לפי גי' התוס' שם והיא ג"כ גי' הרז"ה והרשב"א אין משם קושיא כלל. וראיית המגיה שם אינה כלום דכמו דבבודקין כל י"ב נכלל בסופה גם יום הא' דשנת י"ג כן נדע דהתחלתה אינה אלא אחר יום א' מראשיתה כי הוא עדיין משנת י"א:
-
-
-
-## Chapter 3
-
-
-### Halakhah 3
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 3:3:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/3:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/3:3:1)
-
-
-**במ"מ,** וכ"מ הסוגיא שבפ"ק דגיטין. כוונתו למאי דאיתא שם (יו"ד) מילתא דאיתא בקדושין לא קתני וע"ש בפירש"י וכ"כ הר"ן להדיא בריש קידושין ועי' חו"מ סי' ל"ב סק"ז ובהגר"א שם: ולהמגיה בד' ברדיטשוב אישתמיטתיה כ"ז:
-
-
-
-### Halakhah 22
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 3:22:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/3:22:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/3:22:1)
-
-
-**בלח"מ,** אבל הרמב"ם לא כתבו כו'. לפלא איך נעלם מעיניהם דברי הרמב"ם בפ"א מהל' טוען ה"ה שכתב בהדיא דמלקין אותו והוא מהגמרא דשבועות (מ"א) לרב אשי וגם מוכח מזה דלית הלכתא כנהרדעי:
-
-
-
-## Chapter 4
-
-
-### Halakhah 1
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 4:1:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/4:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/4:1:1)
-
-
-**אבל האיש שאנסוהו כו' ה"ז מקודשת.** עי' במ"מ. ועמש"כ בגמרא שם דבר נכון בדעת הרמב"ם בס"ד:
-
-
-
-### Halakhah 10
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 4:10:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/4:10:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/4:10:1)
-
-
-**בלח"מ,** ואי רי"ע אמר דבעי גט היינו מדרבנן ואע"ג כו' וכדהקשו שם התוס' כו' אפשר לומר כו'. אישתמיטתיה דברי הנ"י בריש יבמות שכתב להדיא בשם ר"ת דא"צ גט אלא מדרבנן ואין זה אלא אליבא דרבא דאמר דטעמא דאיילונית הוא דכיון דלא רמיא ליבום הויא כצרת ערוה שלא במקום מצוה ואפי' בהכיר בה נמי ע"ש:
-
-
-
-## Chapter 7
-
-
-### Halakhah 12
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 7:12:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/7:12:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/7:12:1)
-
-
-**בכ"מ,** כגון שקדשוה שני אחים בשיור ומתו כצ"ל:
-
-
-
-## Chapter 9
-
-
 ### Halakhah 6
 
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 9:6:1
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods 17:6:1
 
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/9:6:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/9:6:1)
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/17:6:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/17:6:1)
 
 
-**בהה"מ,** ושמעתי כו' שאדם יכול לקדש קרובתו לאחר כו' שאל"כ יאמרו מותר בקרובות השליח. וכ"ה הלשון בר"ן בפ' האיש מקדש ובהעתקת הב"י דבריו בסוף סי' ל"ו. ונ"ל דהשמטת סופר יש בכולם וצ"ל בקרובות. קרובות השליח:
-
-
-
-### Halakhah 31
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 9:31:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/9:31:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/9:31:1)
-
-
-**בהה"מ,** שם אוקמה רב פפא בעד אחד כו'. הגהת המגיה בגמרא לא מחוורת כלל. דלא יתכן שיאמר אביי בשם ר"פ תלמידו. אבל נעלם מאתו גי' הרי"ף והרא"ש וע"ש בר"ן:
-
-
-
-## Chapter 10
-
-
-### Halakhah 2
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 10:2:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/10:2:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Marriage/r/10:2:1)
-
-
-**השעה"מ** בקונטרס חופת חתנים סעיף ה' ד"ה ועוד אודיע דקדק מדברי התוס' דר"פ נושאין שאין בת אשתו אסורה אלא א"כ נשא אמה אבל בקידושין לבד לא נאסרה בתה. ותימא דהא בקדושין (סוף ד"נ) אמר רבא בטעמא דמתניתין דהמקדש אשה ובתה כאחת א"מ משום דכל שאינו בזאח"ז אפי' בב"א אינו הרי לך להדיא דאף אם קדש אשה שוב אין תופסין קידושין בבתה. ויש לדחות דכיון דהאם א"מ מטעם דכל שאינו בזאח"ז כו' (עיין מהרש"א שם בר"פ נושאין בתוס' שם) לכן גם הבת א"מ משום דהוה קני את וחמור. אולם לרבא שם דס"ל קדושין שאין מסורין לביאה לה"ק מוקמינן למתניתין באומר אחת מאשה ובתה וא"מ מטעם קדושין שאמ"ל (ע"ש בהסוגיא) קשה דמ"מ הבת ה"ל להיות מקודשת דהיא הויא מסורה לביאה לדעת השעה"מ. ועוד ראיה מנזיר (י"ב) האומר לשלוחו צא וקדש לי אשה סתם אסור בכה"נ כו' א"ר ומודה ר"י כו' ולא אם. ולדברי השעה"מ אפי' יש לה אם נמי. ומה שדקדק מלשון התוס' אין הכרע. כי מה דנקטו בקושיתם נכנסה לחופה הוא לרבותא וכש"כ אירוסין גרידא. (ולשונם בריש יבמות (ג') ד"ה בתו ג"כ ל"ד) ומה שדייק מתירוצם שכתבו כיון דכתב שאר בקרא וע"י הנישואין באה השארות. דמשמע דבקדושין גרידא דלא שייך שארות לא דהא קיי"ל אשתו ארוסה אינו יורשה ולא מטמא לה מטעמא דשארו כתיב וארוסה לאו שארו היא כו'. כבר הוכחתי בהגהותי למס' ב"מ (י"ח) בראיות ברורות בס"ד דלא ממעט לה משארו לחוד אלא משום דכתיב ג"כ גבי' הקרוב ע"ש:
-
-
-
----
-
-# Maaseh Rokeach on Immersion Pools
-
-מעשה רקח על הלכות מקואות
-
-Link: [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools)
-
-חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
-
-Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
-
-Sections: Chapter-Halacha-Comment
-
-Location: Halakhah/Mishneh Torah/Commentary/Maaseh Rokeach/Sefer Taharah
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Friedberg Edition (Segments: 81, License: Public Domain)
-
-
-## Chapter 1
-
-
-### Halacha 2
-
-###### Maaseh Rokeach on Immersion Pools 1:2:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:2:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:2:1)
-
-
-**וזה שנאמר בזב וכו'.** וביאורו לקמן הל' י' והוא מהתורת כהנים:
-
-
-
-### Halacha 3
-
-###### Maaseh Rokeach on Immersion Pools 1:3:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:3:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:3:1)
-
-
-**אפילו חיברו בקרקע ואפילו קבעו במסמר.** קצת קשה דהכא משמע דקבעו במסמרין ובנאו בקרקע לא ביטלו מתורת כלי ולעיל בפ' כ"ו דהלכות כלים פסק דאם קבעו במסמרין ובנה עליו טהור הן אמת דהתם בראוי למדרס קאמר דעדיין לא נחתא ליה טומאה משא"כ הכא שכבר נטמא ובא לטהרו ע"י קביעות ובנין דלא מהני אלא דכפ"ז אם כבר נטמא במדרס אפילו קבעו במסמרין ובנין לא מהני כי הכא וקשה קצת דקי"ל מעשה מבטל מיד מעשה כמ"ש רבינו שם פ"א הל' י' ותו דמאי שנא מסדין ועשאו וילון דטהור כמ"ש פכ"ג הל' י' שם ויש ליישב דשאני כלי חרס דגזרת הכתוב היא דאין בו אלא שבירה ועיין מ"ש פ"ח דמעשה הקרבנות הל' י"ד:
-
-
-
-### Halacha 4
-
-###### Maaseh Rokeach on Immersion Pools 1:4:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:4:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:4:1)
-
-
-**שאין מתטהר במקוה אלא הכלים האמורין בתורה.** הרשב"א ז"ל בתשובה סימן תקמ"ז נשאל על כלי חרס המצופין באבר אם דינן ככלי חרס או ככלי מתכת עיי"ש ולדעת רבינו נראה פשוט שהרי לא הוזכרו בתורה והרי הם ככלי חרס שכתב דינן לעיל הל' ג':
-
-
-
-### Halacha 5
-
-###### Maaseh Rokeach on Immersion Pools 1:5:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:5:1)
-
-
-**הזב אין לו טהרה וכו'.** לקמן פ"ט הל' ח' ביאר רבינו פרטי דין זה וכאן דרך אגב ראיתי להמל"מ ז"ל שהביא שבשו"ת הגאונים סימן ר"ו כתוב נדה שטבלה בים לא עלתה לה טבילה מפני שהוא כמקוה שאינו מים חיים שבוש הוא ע"כ ותמיהני עליו איך ייחס שבוש להגאונים זלה"ה וממקום שבא הרי הרב ב"י יו"ד ריש סי' ר"א הביא שכן פי' רש"י פרק ב' דבכורות גבי אבוה דשמואל עביד לבנתיה מקואות לחד לישנא דזבה טעונה מים חיים והגם דשאר המפרשים דחו פי' זה מ"מ כיון שהם גאונים ופי' רש"י אף אי איהו גופיה לא ס"ל הכי לא יתכן לכתוב עליהם שהוא שבוש ח"ו והרואה יראה שעיקר הדין לא נפק"מ אלא מהתוספתא ואין לנו אלא משנה ולא גמרא בזה ואין ספק דהנך גאונים ופי' שהביא רש"י ז"ל יש להם ראיות מספיקות לדעתם ז"ל אלא דלפסק הלכה אחרי רבים כתיב:
-
-
-
-### Halacha 8
-
-###### Maaseh Rokeach on Immersion Pools 1:8:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:8:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:8:1)
-
-
-**או ירדה להקר.** כתב מרן ז"ל פשוט הוא דהוי כאילו אמר ואצ"ל אם ירדה להקר ע"כ ומ"מ עדיין יש לדקדק דלמאי אצטריך ליה לרבינו הך ואצ"ל כלל דהן אמת דבגמרא דחולין דף ל"א אמר רב פפא לר' נתן שנפלה מן הגשר לרבנן שירדה להקר וא"כ אפשר דלישנא דרבנן נקט אף דאפסיקה התם הלכתא כר"נ אלא דמ"מ קשה דרבינו סיים דלתרומה וקדשים אינה טהורה עד שתטבול בכוונה דמשמע דאף בטבלה להקר אינו מועיל לתרומה וקדשים ואמאי הרי טבלה ונתכוונה וי"ל דתרומה וקדשים אפילו נתכוונה לטבילה גמורה אינו מועיל עד שתתכוין לאותו דבר כמ"ש רבינו פי"ג דשאר אבות הטומאות הל' ב' עיי"ש:
-
-
-
-### Halacha 11
-
-###### Maaseh Rokeach on Immersion Pools 1:11:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:11:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:11:1)
-
-
-**אשה אינה טובלת בנמל וכו'.** מבואר הדבר דרבינו לא הוה גריס בפ' התינוקת דף ס"ז אע"ג דהשתא ליכא אימר ברדיוני נפל וכמ"ש התוס' שם ד"ה אשה לא תטבול בנמל וכו' וידוע דמרן ז"ל האריך לבאר דעת רבינו דס"ל דגזרת מרחצאות ליתא ועיין בשו"ת זרע אברהם ז"ל יו"ד סי' כ' דף פ"ז ע"ג שעמד בדברי מרן ז"ל הללו:
-
-
-
-### Halacha 12
-
-###### Maaseh Rokeach on Immersion Pools 1:12:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:12:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:12:1)
-
-
-**דבר מדבריהם.** צ"ל דבר מדברים ועיין במג"ע:
-
-
-
-## Chapter 2
-
-
-### Halacha 1
-
-###### Maaseh Rokeach on Immersion Pools 2:1:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:1:1)
-
-
-**וגלד שחוץ למכה.** בדפוס מגדל עוז כתוב וגלד שעל גבי המכה ונראה דגירסתינו עיקר שהרי לקמן הל' י"ד פסק דגלד שהעלתה המכה אינו חוצץ וכן בהל' כ':
-
-
-###### Maaseh Rokeach on Immersion Pools 2:1:2
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:1:2)
-
-
-**ושאר כל הטיט כשהוא לח אינו חוצץ.** הכי תנן פ"ט דמקואות אלא דקשיא לי מההיא דנדה דף ס"ז אמר שמואל בר יצחק אשה לא תטבול בנמל אע"ג דהשתא ליכא אימר ברדיוני נפל ופי' רש"י בנמל פורט"ו מקום שהספינות נקבעות שמעלות טיט וחוצץ ברדיוני נפל הטיט מעליה וכו' ע"כ והרי שם אינו אלא טיט לח ולמה הוא חוצץ אם לא שנאמר דאותו טיט הוא עב דהו"ל כטיט היון ששנינו שם דחוצץ:
-
-
-
-### Halacha 8
-
-###### Maaseh Rokeach on Immersion Pools 2:8:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:8:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:8:1)
-
-
-**וכן מי שבלע וכו'.** פרטי דיני טומאה בלועה ביארם רבינו פי"ד דהלכות כלים עיי"ש:
-
-
-
-### Halacha 9
-
-###### Maaseh Rokeach on Immersion Pools 2:9:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:9:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:9:1)
-
-
-**ראשם מודבק.** בדפוס מג"ע וראשן מודבק:
-
-
-
-### Halacha 10
-
-###### Maaseh Rokeach on Immersion Pools 2:10:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:10:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:10:1)
-
-
-**לא יטבול וכו'.** כתב מרן ז"ל דאם טבל אינו חוצץ תוספתא פ"ח ע"כ והתוס' יו"ט ז"ל הביא תוספתא דמשמע מינה בהיפך ואולי גירסת מרן ז"ל אינה כן ובאמת דהוה מצי למידק דאם טבל אינו חוצץ מדלא כללה בהנך דרישא וכמ"ש הרב ז"ל:
-
-
-
-### Halacha 12
-
-###### Maaseh Rokeach on Immersion Pools 2:12:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:12:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:12:1)
-
-
-**המפשלת בנה לאחוריה וכו'.** דין זה הובא בדברי התוס' ז"ל בנדה דף ס"ז אלא דקשיא לי אמאי לא עלתה לה טבילה כיון דהוי מידי דרבנן דמדאורייתא בעינן רובו ומקפיד עליו כמ"ש לעיל ספ"א ותו דהוי ספק ספיקא (דהא) [דדלמא] הטיט לח ואינו חוצץ כמ"ש רבינו לעיל הל' א':
-
-
-
-### Halacha 14
-
-###### Maaseh Rokeach on Immersion Pools 2:14:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:14:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:14:1)
-
-
-**ואלו שאין חוצצין וכו'.** במשנה פרק ט' דמקואות קתני בהדייהו שרף הלח ורבינו השמיטו כאן נראה שהוא מפרשה דלאו בכל שרף קאמר אלא בשרף התות וכיוצא בה כמ"ש לעיל הל' ב' והכי עדיף טפי כי היכי דלא ליפלוג אתוספתא, אך מאי דקשיא לי מכשות של קטן שהעתיקה כאן לענין חציצה ולשון המשנה שם כשות של קטן לא טמא ולא מטמא ואין לזה עסק לענין חציצה וכמו שהעיד רבינו עצמו שם והתוס' יו"ט כתב שם דגירסא אחרת היתה לו לרבינו ותמהתי על מרן ז"ל איך לא העיר בזה:
-
-
-
-### Halacha 16
-
-###### Maaseh Rokeach on Immersion Pools 2:16:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:16:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:16:1)
-
-
-**ואם אפשר לה לחוף וכו' ה"ז משובח.** לכאורה הדברים מגומגמין חדא דנראה כסותר דברי עצמו דמזה משמע דמן הדין לא בעינן תכף לחפיפה טבילה ושוב כתב ובשעת הדחק או החולי וכו' דמשמע דבדליכא חולי או דוחק בעינן סמוך מן הדין ותו דבנדה דף ס"ח אמרו והלכתא אשה חופפת ביום וטובלת בלילה והלכתא אשה לא תחוף אלא בלילה קשיא הלכתא אהלכתא לא קשיא הא דאפשר הא דלא אפשר ע"כ משמע דבדאפשר מן הדין צריכה לסמוך החפיפה לטבילה ואיך כתב רבינו דה"ז משובח דמשמע דאינו מן הדין וי"ל משום דלעיל מינה אפליגו רב הונא ורב חסדא ורב יימר אי אמרינן שכן ודרש מרימר הלכתא כר"ח וכדמתרץ רב יימר ואף דרבינו לא פסק כדרשת מרימר וכמ"ש מרן ז"ל מ"מ חש ליה דמדברי כולן יש ללמוד דמן הדין אינו מוכרח שתהא החפיפה סמוך אלא שאם עשתה כן ה"ז משובח גם ידוע דרבינו פסק כלישנא בתרא דרבא שם דף ס"ו ואמרינן התם דללישנא בתרא לא בעינן סמוך.
-
-
-###### Maaseh Rokeach on Immersion Pools 2:16:2
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:16:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:16:2)
-
-
-**ובמה** שלא התיר רבינו אלא מערב שבת למוצאי שבת בס' ידי אליהו ז"ל האריך בזה ורצה להבין בדברי רבינו דהוא הדין ביו"ט אחר השבת עיי"ש דאינו מוכרח כלל:
-
-
-
-### Halacha 18
-
-###### Maaseh Rokeach on Immersion Pools 2:18:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:18:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:18:1)
-
-
-**ואפילו בחמי חמין.** טעות סופר הוא וצ"ל בחמי חמה וכן כתוב בדפוס מגדל עוז וכן הגירסא בגמרא ופי' רש"י. ומ"ש בספרי רבינו
-
-
-###### Maaseh Rokeach on Immersion Pools 2:18:2
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:18:2)
-
-
-**אבל הצונין** צ"ל הצוננים וכן הוא בדפוס מג"ע ומ"ש מרן בשם מהרי"ק ז"ל הוא בשורש קנ"ט:
-
-
-
-### Halacha 20
-
-###### Maaseh Rokeach on Immersion Pools 2:20:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:20:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:20:1)
-
-
-**כגלד שע"ג המכה.** לעיל הל' י"ד כתב רבינו דגלד שהעלת המכה אינו חוצץ ולכך נראה דיש להגיה כאן שחוץ למכה וכמ"ש מרן ז"ל ועיין מה שכתבתי בריש פרקין:
-
-
-
-### Halacha 23
-
-###### Maaseh Rokeach on Immersion Pools 2:23:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:23:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:23:1)
-
-
-**מי שטבל וכו'.** לאו דוקא באיש קאמר דהוא הדין והוא הטעם באשה וכמ"ש רבינו לעיל הל' י"ז:
-
-
-
-## Chapter 3
-
-
-### Halacha 1
-
-###### Maaseh Rokeach on Immersion Pools 3:1:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:1:1)
-
-
-**ואלו חוצצין וכו'.** בפירוש המשנה ביאר רבינו פרק ט' דמקואות דבקצת נוסחאות יש המור והוא המוסק ובקצת כתוב חומר והוא עפר דבק דומה לזפת ע"כ אלא שיש לדקדק דכאן בחיבורו כתוב המר ולקמיה העתיק המור והקומוס וכו' ואם שניהם שוין בפעולתן למה כאן כתב שחוצצין בכלים סתמא ולקמיה לא כתב דחוצץ אלא בפרטי כלים ולזה י"ל שהוא העתיק המשנה והתוספתא וכאן כתב דרך כלל ולקמיה דרך פרט ובמשנה קתני הזפת והמור בכלי זכוכית ורבינו השמיטו מפני שרצה לזווג דין המשנה עם התוספתא:
-
-
-
-### Halacha 4
-
-###### Maaseh Rokeach on Immersion Pools 3:4:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:4:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:4:1)
-
-
-**היו הזפת או המר וכיוצא בהם על בגד תלמידי חכמים.** כן משמעות לשון המשנה אמנם מהסוגיא דשבת דף קי"ד משמע דהוא הדין רבב ורבד ובפ"ה דהלכות דעות העתיק רבינו כתם או שמנונית ולכוונה זו כתב רבינו וכיוצא בהם וכתב הטעם משום הקפדה וכו':
-
-
-
-### Halacha 5
-
-###### Maaseh Rokeach on Immersion Pools 3:5:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:5:1)
-
-
-**ושל ספסלי אילנות.** לשון המשנה שם מפסלי אילנות ופי' הר"ש והרא"ש ז"ל מפסלי אילנות שנוטל הפיסולת וכו' וכ"כ בדפוס מגדל עוז:
-
-
-
-### Halacha 7
-
-###### Maaseh Rokeach on Immersion Pools 3:7:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:7:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:7:1)
-
-
-**היה הטבח וכו' ה"ז ספק.** אף דבבעיא דלא איפשיטא הו"ל לפסוק הדין להדיא אי מדאורייתא לחומרא ואי מדרבנן לקולא מ"מ מצינו לרבינו בכמה מקומות שכותב כן וכל אחד יחוש לעצמו:
-
-
-
-### Halacha 15
-
-###### Maaseh Rokeach on Immersion Pools 3:15:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:15:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:15:1)
-
-
-**קלמרין וכו'.** פי' בלעז קאלא"מרו שמשימין בתוכו הדיו וכדי שלא ישפך עוקמין את פיו מבפנים כמ"ש רבינו ושאר מפרשין ז"ל רפ"י דמקואות אלא דקצת קשה מאי שנא מצלוחית שפיה שוקע שכתב רבינו בסמוך שבנטייתה על צידה סגי והכא בעינן שיקבנה מצידה דוקא אם לא שנאמר דהקלמרין יש בו עקמומיות כמ"ש רבינו ולכך לא סגי בנטיתה על צידה ובהכי תתורץ קושיית התוס' ז"ל שהקשו דלמה לא יועיל בקלמרין שיטנו על צידו עיי"ש:
-
-
-
-### Halacha 16
-
-###### Maaseh Rokeach on Immersion Pools 3:16:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:16:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:16:1)
-
-
-**בהמה שהיה השיר וכו'.** אף דתכשיטי בהמה לאו בר קבולי טומאה נינהו כמ"ש רבינו פ"ח דכלים הל' ז' כבר תירצו בגמרא דהכא טעמא הואיל ואדם מושך בהם את הבהמה ושם הקשו והאיכא חציצה ותירץ רבי אמי בשריתכן ובמתניתא תנא במחוללין ורבינו לא ביאר זה דמפרש מחוללין דהיינו רפויין:
-
-
-
-### Halacha 18
-
-###### Maaseh Rokeach on Immersion Pools 3:18:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:18:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:18:1)
-
-
-**היה בו מי חטאת.** פי' שקדשם באפר כמ"ש בפירוש המשנה דאגב חשיבותייהו לא בטלי אלא ברובא:
-
-
-
-### Halacha 22
-
-###### Maaseh Rokeach on Immersion Pools 3:22:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:22:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:22:1)
-
-
-**הקשרים שבפתחי החלוק.** בדפוס מג"ע כתוב שבפתחי החבק ומ"ש בספרי רבינו
-
-
-###### Maaseh Rokeach on Immersion Pools 3:22:2
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:22:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:22:2)
-
-
-**ושנץ של סנדל** כתוב שם שנצין:
-
-
-
-### Halacha 25
-
-###### Maaseh Rokeach on Immersion Pools 3:25:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:25:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:25:1)
-
-
-**כל ידות הכלים וכו'.** אף דבית הסתרים אין צריך שיבואו בהם המים כדילפינן מידיו לא שטף במים מה ידיו בגלוי אף כל שבגלוי לאפוקי בית הסתרים ודי להם שיהיו ראוין לביאת מים כמ"ש רבינו לעיל פ"א הל' י' והכא כשמטביל מקצת היד הויא חציצה דהרי אין ראוי לביאת מים במקום חיבורן אפ"ה שפיר דמי משום דבקפידה תלי רחמנא ובכלים לא קפדי אינשי וכ"כ [הרע"ב] ז"ל:
-
-
-
-### Halacha 26
-
-###### Maaseh Rokeach on Immersion Pools 3:26:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:26:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:26:1)
-
-
-**אע"פ שפי הכלי צר ביותר.** פי' שהכלי שהכלים בתוכו פיו צר ביותר וכמ"ש בפירוש המשנה וצ"ל שהוא עשוי פרקים דאל"כ איך יכנסו הכלים בתוכו כיון שפיו צר כל כך ועוד צ"ל שאין הפה שוקע לתוכו דאם הוא שוקע הרי נתבאר לעיל הל' י"ד שאינו טהור עד שיטנו על צדו:
-
-
-
-## Chapter 4
-
-
-### Halacha 2
-
-###### Maaseh Rokeach on Immersion Pools 4:2:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:2:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:2:1)
-
-
-**אע"פ שפיסול מים שאובין מדברי סופרים למדוהו בהיקש וכו'.** אף דבהקש על הרוב הוא דבר תורה שהרי קי"ל אין משיבין על ההיקש ולפעמים אתי היקש ומפיק מק"ו מ"מ רבינו ס"ל דזה אינו אלא אסמכתא בעלמא ולעולם מדרבנן גמור הוא ועיין עוד לרבינו בפירוש המשנה פ"ב משנה ז' אך קשה קצת דכמה גזרות גזרו בזה כמ"ש לקמיה ואם הוא מדרבנן למה הוצרכו להחמיר כ"כ וגזרה לגזרה ויש ליישב ועיין להרב ב"י יו"ד סי' ר"א ועיין מ"ש לקמן פ"ה הל' ד':
-
-
-
-### Halacha 4
-
-###### Maaseh Rokeach on Immersion Pools 4:4:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:4:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:4:1)
-
-
-**המניח כלים תחת הצינור וכו'.** שקבעו ואח"כ חקקו קאמר וכמ"ש ז"ל בפירוש המשנה וכ"כ המפרשים ז"ל וכאן העתיק לשון המשנה וסמך על מ"ש לקמן פ"ו הל' ו' ועיין מ"ש מרן ז"ל בישוב דעת רבינו וגם בפירוש המשנה די"ח דברים פסק רבינו כר' מאיר להדיא שהרי מנה אוכלין וכלים בחדא כמסקנא דהתם ואף דבפ"ד דאיסורי ביאה פסק דחז"ל גזרו על הכותים בין זכרים בין נקבות שיהיו כזבים לכל דבריהם והך מיתוקמא מי"ח דבר לר' יוסי כדאיתא התם מ"מ אין כאן גמגום דהדין אמת לכו"ע:
-
-
-
-### Halacha 5
-
-###### Maaseh Rokeach on Immersion Pools 4:5:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:5:1)
-
-
-**וכן המסדר את הקנקנים בתוך המקוה כדי לחסמן.** הוצרך לבאר כדי לחסמן דאל"כ הו"ל כממלא שהרי נתכוון שיתמלאו ודומיא דמניח קנקנים בראש הגג דבעינן שהניחם כדי לנגבן וכמ"ש בדין הקודם:
-
-
-
-### Halacha 6
-
-###### Maaseh Rokeach on Immersion Pools 4:6:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:6:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:6:1)
-
-
-**שאם היה במקוה פחות מארבעים סאה.** בדפוס מגדל עוז מוסיף ונפלו לתוכן שלשה לוגין והשלימו לארבעים סאה הכל פסול. ונוסחתנו נראית שהרי מכמה משניות מוכח דלא בעינן שיהיו שלשה לוגין עיין בדברי רבינו לקמן פ"ה:
-
-
-
-### Halacha 7
-
-###### Maaseh Rokeach on Immersion Pools 4:7:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:7:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:7:1)
-
-
-**מקוה שיש בו ארבעים סאה וכו'.** על מ"ש מרן לתמיהת הרא"ש ז"ל על דברי רבינו היה נראה עוד שאם שאב בכד לא הוציא מהמים הכשרים משא"כ בנותן סאה ונוטל סאה שנתערבו המים שהוציא הסאה בהכרח הוא מוציא מהכשרים ולכך לא נכשיר אלא עד רובו וההיא דמקוה נמי הו"ל ע"י המשכה ולקמן פסק רבינו דשאובה שהמשיכוה כולה כשרה:
-
-
-
-### Halacha 9
-
-###### Maaseh Rokeach on Immersion Pools 4:9:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:9:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:9:1)
-
-
-**הורו מקצת הגאונים וכו'.** עיין לרבינו בפירוש המשנה שהפליג בדבר זה ומ"מ מדברי הרא"ש ז"ל שם נראה שתופס כדברי הגאונים ועיין עוד להרב ב"י יו"ד סי' ר"א וכבר מרן ז"ל ביאר דעת רבינו בטוב טעם ודעת עוד ראיתי בס' לחם חמודות דף ש"ח שכתב דרך אחר על דברי רבינו עיי"ש:
-
-
-
-## Chapter 5
-
-
-### Halacha 1
-
-###### Maaseh Rokeach on Immersion Pools 5:1:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:1:1)
-
-
-**כיון שנפלו ג' לוגין.** בדפוס מגדל עוז כתוב כיון שנפלו ג' לוגין שאובין לתוך ארבעים סאה או לפחות מארבעים סאה נפסל הכל ונעשה שאוב ע"כ ולפי גירסא זו יש לגמגם בזה שפירש מרן ז"ל עיין עליו ועוד דברפ"י מבואר יוצא מדברי רבינו דביש בו ארבעים סאה תו לא מיפסל בג' לוגין וכן נראה ממ"ש לקמן הל' ד' ולכך נראה דנוסחתינו עיקר ע"פ פי' מרן ז"ל וכ"כ להדיא בפירוש המשנה פ"ב מ"ה:
-
-
-
-### Halacha 2
-
-###### Maaseh Rokeach on Immersion Pools 5:2:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:2:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:2:1)
-
-
-**והסוחט כסותו והגביהה.** פי' שבעוד שהוא מגביהה סחטה דכל עוד שהיא בתוך המים אין שייך בה סחיטה והו"ל כאילו כתב והמגביה כסותו וסחטה ולא דמי לכר וכסת שכתב לקמיה דמגביהם דרך שוליהם דהתם לא נשאבו המים כלל ולא עשה בהם שום מעשה:
-
-
-
-### Halacha 4
-
-###### Maaseh Rokeach on Immersion Pools 5:4:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:4:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:4:1)
-
-
-**אם ידוע שנפל לתוכו וכו'.** כתב מרן ז"ל בשם הרא"ש ז"ל דמשמע דדוקא בידוע אבל בספק פסול ע"כ ודבריו תמוהים חדא דגם מדברי רבינו משמע כן דמדכתב ואם לאו פסול משמעותו דאינו ידוע דהיינו ספק ועוד הקשה התוס' יו"ט ז"ל דאדרבה הרא"ש דקדק כן להוכיח דכולו שאוב הוי מדאורייתא כסברת רשב"ם בפרק מרובה ששם דקדק כן מדלא קתני אם ידוע שלא נפלו לתוכו מ' סאה עד שלא הגיעו לגומא וכו' ורבינו ס"ל דכולו שאוב אינו אלא מדברי סופרים גמור כמ"ש לעיל פ"ד הל' ב' וכבר עמדתי על זה לענ"ד שם אמנם עכשיו נראה לומר דדעת רבינו דאף שהוא מד"ס מ"מ כיון דדרשוהו חז"ל בתורת כהנים בהיקשא אהני לן לפסוק בספיקו לחומרא כפי הענין שנראה לחז"ל ובזה יתיישבו ג"כ דברי מרן ז"ל. ועיי"ש בדברי הרא"ש ז"ל שהביא כמה ראיות למר כדאית ליה ולמר כדאית ליה:
-
-
-
-### Halacha 5
-
-###### Maaseh Rokeach on Immersion Pools 5:5:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:5:1)
-
-
-**שני מקואות וכו'.** כתב מרן ז"ל שם רפ"ג ודלא כרבי יהושע אלא כר' יוסי וכחכמים ע"כ נראה דכתב כן מפני שבתוספתא שהביא הר"ש ז"ל מוכח דאתיא כרבי יהושע עיי"ש. ומ"ש בספרי רבינו
-
-
-###### Maaseh Rokeach on Immersion Pools 5:5:2
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:5:2)
-
-
-**אבל מקוה** בדפוס מגדל עוז כתוב שיש בו מ' סאה ועיין מ"ש בפ"ד הל' ו' ומתבאר עוד בדברי רבינו ספ"ו ובדברי מרן שם סוף ד"ה שתי בריכות וכו':
-
-
-
-### Halacha 6
-
-###### Maaseh Rokeach on Immersion Pools 5:6:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:6:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:6:1)
-
-
-**בור שהוא מלא מים וכו'.** עמ"ש מרן ז"ל דרבינו נראה שפוסק כרבנן דלית להו אפי' גוד אחית וכו' עיין להתוס' יו"ט ז"ל שהסביר דברי רבינו דאפילו גוד אסיק אית ליה ויש לחלק בין אדם לכלים עיי"ש. ומ"ש בספרי רבינו
-
-
-###### Maaseh Rokeach on Immersion Pools 5:6:2
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:6:2)
-
-
-**כיצד מקוה** בדפוס מגדל עוז כיצד נמחק:
-
-
-
-### Halacha 9
-
-###### Maaseh Rokeach on Immersion Pools 5:9:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:9:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:9:1)
-
-
-**אלא פירות.** טעות סופר הוא וצ"ל אלא פחות. ומ"ש בספרי רבינו
-
-
-###### Maaseh Rokeach on Immersion Pools 5:9:2
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:9:2)
-
-
-**שהשלימו** בדפוס מגדל עוז כתוב להשלימו:
-
-
-
-## Chapter 6
-
-
-### Halacha 2
-
-###### Maaseh Rokeach on Immersion Pools 6:2:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:2:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:2:1)
-
-
-**בין שהיו של מתכת או של חרס.** אף דלענין שאר טומאות לא קפדינן בהכי דאף שאינו עשוי לקבלה מתטמא וכמ"ש רבינו פ"י וי"א דהלכות כלים מ"מ לענין מקוה בעינן שיהא עשוי לקבלה דמקוה מים כתיב:
-
-
-
-### Halacha 3
-
-###### Maaseh Rokeach on Immersion Pools 6:3:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:3:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:3:1)
-
-
-**השוקת שבסלע וכו' אבל כלי שחיברו וכו'.** לא ידעתי למה לא העתיק כלשון המשנה היתה כלי וחברה וכו' דקאי אשוקת גופה דהיינו שחקקה ולבסוף קבעה וכבר יישב מרן ז"ל דברי רבינו דמפרש המשנה כפשטה לההיא דפ"ק דיבמות דף ט"ו ודין עירוב מקואות הביאו רבינו לקמן פ"ח:
-
-
-
-### Halacha 4
-
-###### Maaseh Rokeach on Immersion Pools 6:4:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:4:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:4:1)
-
-
-**ונקבו נקב ומטהרו.** טעות סופר הוא וצ"ל המטהרו וכן הוא במג"ע וכן העתיק מרן ז"ל. ומ"ש בספרי רבינו
-
-
-###### Maaseh Rokeach on Immersion Pools 6:4:2
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:4:2)
-
-
-**מן הסרדין** כתוב שם מן הצדדין וכבר מרן ז"ל יישב כל דברי רבינו עיי"ש:
-
-
-
-### Halacha 5
-
-###### Maaseh Rokeach on Immersion Pools 6:5:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:5:1)
-
-
-**אם היה לטבלה דופן וכו'.** לא הוצרך לבאר בתנאי שהדופן יקיף מד' רוחותיו מפני שכבר הקדים בתחילת הפרק דכלי העשוי לקבלה פוסל את המקוה:
-
-
-
-### Halacha 6
-
-###### Maaseh Rokeach on Immersion Pools 6:6:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:6:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:6:1)
-
-
-**והוא שקבעו אחר שחקק בו.** בדפוס מגדל עוז כתוב ואפי' קבעו אחר שחקק בו ועיין מ"ש בפ"ד הל' ד':
-
-
-
-### Halacha 7
-
-###### Maaseh Rokeach on Immersion Pools 6:7:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:7:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:7:1)
-
-
-**הספוג והדלי וכו'.** מרן ז"ל הביא פי' הר"ש והרא"ש ז"ל ולא ביאר דעת רבינו כמאן נראה משום דדבר פשוט הוא שמפרש כפי' הרא"ש ז"ל שהרי סתם:
-
-
-
-### Halacha 8
-
-###### Maaseh Rokeach on Immersion Pools 6:8:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:8:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:8:1)
-
-
-**השידה והתיבה וכו'.** פ"ו דמקואות ועיין מ"ש מרן ז"ל לעיל ד"ה ומ"ש אח"כ וכו':
-
-
-
-### Halacha 10
-
-###### Maaseh Rokeach on Immersion Pools 6:10:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:10:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:10:1)
-
-
-**וככר של תרומה שנפל לשם נטמא במים וכו'.** איני יודע לשער איך נטמאת זאת התרומה במים השאובין וכי מים שאובין הם טמאים מצד עצמן וחז"ל לא גזרו אלא לבא ראשו ורובו במים שאובין שיטמא את התרומה אם נגע בה וכמ"ש רבינו פ"ט דשאר אבות הטומאות אבל שהמים עצמן יטמאו את התרומה לא מצינו ואם כוונת רבינו כדברי רש"י ז"ל דאחר שטבל הטמא טימא את המים אין זה לענין ככר של תרומה והיותר קשה דהך דככר של תרומה מתניא התם במכות דף ד' באידך ברייתא אחבית של יין והטעם מפני שאין שום משקה מטהר במקוה אלא דע"י השקה בעלמא יתטהרו וכמ"ש רבינו פ"ב דטומאת אוכלין הל' כ"א וכ"ב והן הן דברי התוס' ז"ל שם דבמים לא יתכן דהא תנן מטבילין כלי ע"ג מימיו לטהרו ופסקו רבינו פ"ד דהלכות יו"ט הל' י"ז וגם המל"מ ז"ל הניח דברי רבינו בצ"ע, והיותר תמוה על מרן ז"ל שהביא הברייתא הראשונה ופי' רש"י ז"ל ולא נרגש מכל זה וגם דככר של תרומה לא איתנהי בהך ברייתא דמים:
-
-
-
-### Halacha 11
-
-###### Maaseh Rokeach on Immersion Pools 6:11:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:11:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:11:1)
-
-
-**מים שאובין וכו'.** אף שבכמה מקומות פסק רבינו דכל מים בין טמאים בין שאובין מתטהרים בהשקה מ"מ היינו דוקא שיגדילו ויעלו הטהורים על זולתן כמ"ש לקמן הל' י"ד ונערמו המים מכולן ונתערבו מלמעלה וכו' דהיינו עירוב גמור:
-
-
-
-### Halacha 14
-
-###### Maaseh Rokeach on Immersion Pools 6:14:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:14:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:14:1)
-
-
-**ואין המים השאובים וכו'.** מכאן ג"כ ראיה דמ"ש בדפוס מגדל עוז לעיל רפ"ה והל' ה' הוא טעות סופר וכ"כ מרן ז"ל להדיא לעיל ד"ה שתי בריכות וכו':
-
-
-
-## Chapter 7
-
-
-### Halacha 3
-
-###### Maaseh Rokeach on Immersion Pools 7:3:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:3:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:3:1)
-
-
-**וטיט הנדיק.** בדפוס מג"ע וטיט הנרוק ברי"ש ופי' הטור יו"ד סי' ר"א טיט שראוי להריקו אמנם רש"י ז"ל בזבחים דף כ"ב פי' נדוק דק שראוי להריקו מכלי אל כלי:
-
-
-
-### Halacha 4
-
-###### Maaseh Rokeach on Immersion Pools 7:4:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:4:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:4:1)
-
-
-@04והשכר}
-
-
-###### Maaseh Rokeach on Immersion Pools 7:4:2
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:4:2)
-
-
-**.**מרן ז"ל לא הזכיר מקומו והוא בפ"ג דעירובין דף כ"ט הביאו התוס' יו"ט ז"ל פ"ז א"ר זירא אמר שמואל שכר מערב בו ופוסל את המקוה בג' לוגין ופסקו רבינו פ"א דעירובין הל' י"א. ומ"ש בספרי רבינו
-
-
-###### Maaseh Rokeach on Immersion Pools 7:4:3
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:4:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:4:3)
-
-
-**ג' לוגין מהן.** בדפוס מג"ע מהן נמחק:
-
-
-
-### Halacha 7
-
-###### Maaseh Rokeach on Immersion Pools 7:7:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:7:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:7:1)
-
-
-**מקוה שהדיח בו כלי זתים.** כ"כ גם בדפוס מג"ע אמנם גירסתינו במשנה פ"ז סלי זתים:
-
-
-
-### Halacha 9
-
-###### Maaseh Rokeach on Immersion Pools 7:9:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:9:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:9:1)
-
-
-**ואם היה במקוה מ' סאה וכו'.** עיין מ"ש פ"ה הל' א' וה' ופ"ו הל' י"ד, ומ"ש
-
-
-###### Maaseh Rokeach on Immersion Pools 7:9:2
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:9:2)
-
-
-**אפילו חבית של יין** עיין מ"ש בפ"ו הל' י':
-
-
-
-### Halacha 10
-
-###### Maaseh Rokeach on Immersion Pools 7:10:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:10:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:10:1)
-
-
-**ג' לוגין מים שאובים וכו'.** אף דבחולין דף כ"ו תני לה ג' לוגין חסר קרטוב מ"מ במכות דף ד' מסיק כרב יוסף דלא תני חסר קרטוב וכן הוא סתם מתני' בפ"ז דמקואות וקצת תימה על מרן ז"ל שהזכיר מההיא דחולין דהתם חסר קרטוב וטפי הו"ל להזכיר ההיא דמכות כמבואר. וידוע דקרטוב הוא דינר וכמ"ש רבינו בפירוש המשנה:
-
-
-
-### Halacha 11
-
-###### Maaseh Rokeach on Immersion Pools 7:11:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:11:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:11:1)
-
-
-**ג' לוגין חסר דינר וכו'.** הא דלא תני ונפל לתוכן דינר יין כי רישא כבר כתבו ז"ל במכות דף ד' מפני שדרך היין לשנות מראה המים משא"כ החלב:
-
-
-
-## Chapter 8
-
-
-### Halacha 1
-
-###### Maaseh Rokeach on Immersion Pools 8:1:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:1:1)
-
-
-**ומקום פרסות רגלי בהמה וכו'.** פי' להטביל בו הכלים הטמאים וכ"כ רבינו:
-
-
-
-### Halacha 2
-
-###### Maaseh Rokeach on Immersion Pools 8:2:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:2:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:2:1)
-
-
-**סדרי המערה.** גירסת המשנה חורי המערה ובב"י יו"ד סי' ר"א הביא מחלוקת:
-
-
-
-### Halacha 5
-
-###### Maaseh Rokeach on Immersion Pools 8:5:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:5:1)
-
-
-**שנסדק לשנים.** בדפוס מגדל עוז לשתי וכן הוא במשנה וכן העתיק מרן ז"ל:
-
-
-
-### Halacha 6
-
-###### Maaseh Rokeach on Immersion Pools 8:6:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:6:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:6:1)
-
-
-**ואפילו מדבריהם וכו'.** טעות סופר הניכר הוא וצ"ל ואפילו מדברים שהם מברייתו של מים ודלא כרבן שמעון בן גמליאל שם במשנה אלא כת"ק אלא שיש להקשות דהא קי"ל כל מקום ששנה רשב"ג במשנתנו הלכה כמותו ומרן ז"ל בפ"ט [דטומאת מת ה"ה] כתב דרבינו ס"ל דהוא הדין בברייתא הן אמת שמצאנו לאחד גדול מדבר שזה הדבר דוקא היכא דמסתבר טעמיה בש"ס ודעת רבינו לא אתבריר ועיין מ"ש לקמן הל' י"א:
-
-
-###### Maaseh Rokeach on Immersion Pools 8:6:2
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:6:2)
-
-
-**וכל שעיקרו מן התורה וכו'.** בלשון זה נתחבטו בו גאוני עולם דמשמע מדבריהם אינו כדין תורה
-
-
-###### Maaseh Rokeach on Immersion Pools 8:6:3
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:6:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:6:3)
-
-
-וספיקו להקל והכא דוקא הוא להחמיר מפני שעיקרו מן התורה והא מצינו לרבינו בהיפך ועוד בדברי מרן ז"ל פ"א דהלכות אישות גבי קידושין ומהרשד"ם ז"ל יו"ד סי' קל"א וכן הפר"ח יו"ד ז"ל סי' כ"ט וגם הוא הביא דברי הרשב"א והרשב"ץ שעמדו בזה. ואחרי דבריהם ז"ל אין להאריך זולת מה שנראה לענ"ד בכוונת רבינו דכיון שכל הספיקות אינן אלא מדבריהם דכל ספיקא רחמנא שריא מעתה הם אמרו דבדבר שהוא מפורש בתורה אזלינן בספיקו להחמיר ודבר שהוא הלכה למשה מסיני אף שהוא כשל תורה מ"מ כיון שאינו מפורש בפסוק נמסר הדבר לחכמים שפעמים הולכים בספיקו להקל ופעמים להחמיר דהם אמרו והם אמרו והן הן דברי רבינו כאן וספ"ט דטומאת מת ויתיישבו גם בזה דברי הרב המגיד ומרן ז"ל בפ"א דהל' אישות אף שלא ביארו דבר זה מ"מ כדי לכוין דברי רבינו ודבריהם הקדושים ניתן ליאמר וגם רוב הסוגיאות יתיישבו בזה ועיין עוד בס' צרור החיים ז"ל שפלפל הרבה בענין זה והנראה לענ"ד כתבתי כדי שלא להניח דבריהם הנחמדים בסתירה וצ"ע והאמת יורה דרכו:
-
-
-
-### Halacha 8
-
-###### Maaseh Rokeach on Immersion Pools 8:8:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:8:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:8:1)
-
-
-**ג' גומות וכו'.** על מ"ש מרן ז"ל מהסוגיא דפ' אין דורשין דמחלוקתן בגוד אחית וכו' עיין מה שכתבתי לעיל פ"ה הל' ו' בשם התוס' יו"ט ז"ל:
-
-
-
-### Halacha 11
-
-###### Maaseh Rokeach on Immersion Pools 8:11:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:11:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:11:1)
-
-
-**כל שתחילת ברייתו מן המים וכו'.** ברייתא דרבן שמעון בן גמליאל בזבחים דף כ"ב אלא שיש לתמוה דלעיל הל' ו' פסק רבינו דכל שתחילת ברייתו מן המים אינו ממעט וסותר מ"ש כאן בפרק א' ששם פסק דלא כרשב"ג וכמ"ש שם וראיתי להרב ב"י יו"ד סי' ר"א ד"ה תנן פ"ו דמקואות וכו' תירץ דהך ברייתא דרשב"ג מודה בה ת"ק דמתני' ופסק כת"ק עיי"ש והתוס' יו"ט ז"ל חלק עליו ולא תירץ לדברי רבינו כלום אך לא נרגש דגם הב"י גופיה פסק לשני דינים אלו בשו"ע סעיף ל"ג ונ"ב ותמהתי על המפרשים ז"ל איך לא נתעוררו על זה:
-
-
-###### Maaseh Rokeach on Immersion Pools 8:11:2
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:11:2)
-
-
-**ומטבילין בעינו של דג.** שם בזבחים ופירש"י שנימוק שומן עינו בחורו ע"כ וקצת קשה דמשמע דלטבול בתוך שומן עינו קאמר דאל"כ הו"ל למיכתב שנתרוקן העין ונתמלא מים כשירים וזו לא שמענו שיהא שומן הדג חשוב כמים אך ראיתי להלבוש ז"ל שם שכתב בפירוש דשומן עינו של דג חשוב כמים ומטבילין בתוכו:
-
-
-
-### Halacha 12
-
-###### Maaseh Rokeach on Immersion Pools 8:12:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:12:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:12:1)
-
-
-**ומעלה אותה דרך שוליה.** וכן פסק לעיל פ"ה הל' ג' ועיין מ"ש שם ועמ"ש מרן ז"ל דברי הריב"ש ז"ל נראין הדברים וקרובים אל השכל:
-
-
-
-## Chapter 9
-
-
-### Halacha 1
-
-###### Maaseh Rokeach on Immersion Pools 9:1:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:1:1)
-
-
-**אע"פ שהן שאובין.** נראה שפירושו דאע"פ שנשאבו בידים דאל"כ הרי סתם בורות שחין ומערות אינן אלא מי גשמים כשרים ומ"מ מן הדין שכתב אח"כ במי תמצית נראין הדברים כפשוטן:
-
-
-
-### Halacha 2
-
-###### Maaseh Rokeach on Immersion Pools 9:2:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:2:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:2:1)
-
-
-**ומטביל בהם את המים שנטמאו.** הכי משמע בתוספתא שהביא הר"ש ז"ל פ"א והוא דבר חידוש דתהני השקה במקוה שאין בו ארבעים סאה:
-
-
-
-### Halacha 5
-
-###### Maaseh Rokeach on Immersion Pools 9:5:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:5:1)
-
-
-**חוץ מן הזב הזכר וכו'.** פשוט הוא משום דכתיב ביה במים חיים וכמ"ש רבינו לעיל פ"א הל' ה':
-
-
-
-### Halacha 6
-
-###### Maaseh Rokeach on Immersion Pools 9:6:1
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:6:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:6:1)
-
-
-**שהמעיין אין למימיו שיעור וכו'.** הר"ש והגהות הרא"ש ז"ל כתבו דאף דמעיין מטהר בכל שהוא מ"מ בעינן שהנטבל יעלה כל גופו במים מדכתיב את כל בשרו ורבינו לא ביאר הדבר ונראה דלא פליג ההא:
-
-
-###### Maaseh Rokeach on Immersion Pools 9:6:2
-
-[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:6:2)
-
-
-(ע"כ מה שנמצא כתוב מחלק שלישי וחבל על דאבדין ולא משתכחין.)
+**וכן כלים חרשים א"צ להטביל,** כצ"ל ברי"ש:
 
 
 
@@ -3008,7 +2531,7 @@ Version (He): Friedberg Edition (Segments: 168, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Other%20Sources%20of%20Defilement/r/19:2:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Other%20Sources%20of%20Defilement/r/19:2:1)
 
 
-**טהרות.**בדפוס מגדל עוז כתוב וטהרות שעשו טמאות. ומ"ש בספרי רבינו
+**טהרות.** בדפוס מגדל עוז כתוב וטהרות שעשו טמאות. ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on Other Sources of Defilement 19:2:2
@@ -3016,7 +2539,7 @@ Version (He): Friedberg Edition (Segments: 168, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Other%20Sources%20of%20Defilement/r/19:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Other%20Sources%20of%20Defilement/r/19:2:2)
 
 
-**שהרי ודאי אחת מהם טמאה**בדפוס מג"ע כתוב טמא ועיין להמל"מ ז"ל שהאריך בביאור אלו החלוקות:
+**שהרי ודאי אחת מהם טמאה** בדפוס מג"ע כתוב טמא ועיין להמל"מ ז"ל שהאריך בביאור אלו החלוקות:
 
 
 
@@ -3139,7 +2662,7 @@ Version (He): Friedberg Edition (Segments: 109, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Those%20Who%20Defile%20Bed%20or%20Seat/r/1:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Those%20Who%20Defile%20Bed%20or%20Seat/r/1:4:2)
 
 
-**.**פ"ב דזבים בין משוחררין בין שאינן משוחררין ורבינו כתב עבדים סתמא אולי נמשך אחר לשון התוספתא דקתני עבדים משוחררים אך הר"ש והרא"ש ז"ל פירשו דמשום ריבויא הוא דנקט משוחררים והוא הדין לשאינן משוחררים כדין המשנה עיי"ש ומ"מ רבינו היה לו לבאר:
+**.** פ"ב דזבים בין משוחררין בין שאינן משוחררין ורבינו כתב עבדים סתמא אולי נמשך אחר לשון התוספתא דקתני עבדים משוחררים אך הר"ש והרא"ש ז"ל פירשו דמשום ריבויא הוא דנקט משוחררים והוא הדין לשאינן משוחררים כדין המשנה עיי"ש ומ"מ רבינו היה לו לבאר:
 
 
 
@@ -3191,7 +2714,7 @@ Version (He): Friedberg Edition (Segments: 109, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Those%20Who%20Defile%20Bed%20or%20Seat/r/1:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Those%20Who%20Defile%20Bed%20or%20Seat/r/1:11:2)
 
 
-**.**טעות סופר הוא וצ"ל הזיעה וכן הוא בדפוס מגדל עוז:
+**.** טעות סופר הוא וצ"ל הזיעה וכן הוא בדפוס מגדל עוז:
 
 
 
@@ -6039,7 +5562,7 @@ Version (He): Friedberg Edition (Segments: 102, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Red%20Heifer/r/8:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Red%20Heifer/r/8:1:2)
 
 
-**ועמד**לא קאי להרג נחש ועקרב וכו' דאל"כ לא היה לו לרבינו לאפסוקי בהרג וכו' בין הנך לנטל אוכלין להצניען וכו' ע"כ הרואה יראה שדבריו מגומגמים הרבה דמאי קאמר אכן נראה דכוונתו מפני שרבינו לא סידר החלוקות של המשנה כמו שהם שנוים דהא דהרג והנוטל אוכלין להצניעם מיתנו אחר הורה הוראה והראה לאחרים את הדרך ורבינו הפסיקו בחלצה בפניו או מיאנה שהם דברי התוספתא ומדהפסיק בהני וסידר הרג ונטל אוכלין באחרונה משמע דס"ל דהרג הוו מלאכה (דהא נטל אוכלין פשיטא לן דהויא מלאכה וכמ"ש אח"ז מרן גופיה) ומכח דיוק זה הוא שהכריח דרבינו ס"ל דהרג הויא מלאכה והכי נמי משמע דהא במתני' לא תני ועמד ובתוספתא תני ליה משום דהנך דבתוספתא אין באחד מהם מלאכה משא"כ בהנך דמתני' ואמטו להכי תני ר' יהודה במתני' זה הכלל כל דבר שהוא משום מלאכה וכו' דמשמע דהנך דתני אית בהו דהוו מלאכה ולהכי לא תני עמד מעתה רבינו שהקדים עמד מוכרח דלא קאי דהני תרתי בתרייתא ע"פ האמור. ומבואר יוצא דכל זה כשאינו לצורך המילוי דאם הוא לצורך המילוי אפילו מלאכה גמורה שריא כמ"ש רבינו במעכבין אותו וכו':
+**ועמד** לא קאי להרג נחש ועקרב וכו' דאל"כ לא היה לו לרבינו לאפסוקי בהרג וכו' בין הנך לנטל אוכלין להצניען וכו' ע"כ הרואה יראה שדבריו מגומגמים הרבה דמאי קאמר אכן נראה דכוונתו מפני שרבינו לא סידר החלוקות של המשנה כמו שהם שנוים דהא דהרג והנוטל אוכלין להצניעם מיתנו אחר הורה הוראה והראה לאחרים את הדרך ורבינו הפסיקו בחלצה בפניו או מיאנה שהם דברי התוספתא ומדהפסיק בהני וסידר הרג ונטל אוכלין באחרונה משמע דס"ל דהרג הוו מלאכה (דהא נטל אוכלין פשיטא לן דהויא מלאכה וכמ"ש אח"ז מרן גופיה) ומכח דיוק זה הוא שהכריח דרבינו ס"ל דהרג הויא מלאכה והכי נמי משמע דהא במתני' לא תני ועמד ובתוספתא תני ליה משום דהנך דבתוספתא אין באחד מהם מלאכה משא"כ בהנך דמתני' ואמטו להכי תני ר' יהודה במתני' זה הכלל כל דבר שהוא משום מלאכה וכו' דמשמע דהנך דתני אית בהו דהוו מלאכה ולהכי לא תני עמד מעתה רבינו שהקדים עמד מוכרח דלא קאי דהני תרתי בתרייתא ע"פ האמור. ומבואר יוצא דכל זה כשאינו לצורך המילוי דאם הוא לצורך המילוי אפילו מלאכה גמורה שריא כמ"ש רבינו במעכבין אותו וכו':
 
 
 ###### Maaseh Rokeach on Red Heifer 8:1:3
@@ -6195,7 +5718,7 @@ Version (He): Friedberg Edition (Segments: 102, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Red%20Heifer/r/10:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Red%20Heifer/r/10:5:2)
 
 
-**אם שקל דברים אחרים**היינו ששקל בגופן עיי"ש ועם כל זה עדיין יקשה דכל הך שקלא וטריא אינה אלא למ"ד היזק שאינו ניכר שמיה היזק וסליק בתיובתא התם וכיון שכן כל הנך אוקמתות לא קיימי ומינה דברייתא דהעושה מלאכה במי חטאת וכו' אתיא כפשטא ותו דרבינו גופיה פוסק כמ"ד היזק שאינו ניכר לא שמיה היזק כמסקנא דמילתא התם כמ"ש רפ"ז דחובל ומזיק ותו דהתם פסק
+**אם שקל דברים אחרים** היינו ששקל בגופן עיי"ש ועם כל זה עדיין יקשה דכל הך שקלא וטריא אינה אלא למ"ד היזק שאינו ניכר שמיה היזק וסליק בתיובתא התם וכיון שכן כל הנך אוקמתות לא קיימי ומינה דברייתא דהעושה מלאכה במי חטאת וכו' אתיא כפשטא ותו דרבינו גופיה פוסק כמ"ד היזק שאינו ניכר לא שמיה היזק כמסקנא דמילתא התם כמ"ש רפ"ז דחובל ומזיק ותו דהתם פסק
 
 
 ###### Maaseh Rokeach on Red Heifer 10:5:3
@@ -7005,7 +6528,7 @@ Version (He): Friedberg Edition (Segments: 211, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20by%20a%20Corpse/r/4:13:7](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20by%20a%20Corpse/r/4:13:7)
 
 
-**ועל**מ"ש רבינו
+**ועל** מ"ש רבינו
 
 
 ###### Maaseh Rokeach on Defilement by a Corpse 4:13:8
@@ -8766,6 +8289,304 @@ Version (He): Friedberg Edition (Segments: 211, License: Public Domain)
 
 ---
 
+# Maaseh Rokeach on Substitution
+
+מעשה רקח על הלכות תמורה
+
+Link: [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halacha-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Maaseh Rokeach/Sefer Korbanot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 26, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Halacha 1
+
+###### Maaseh Rokeach on Substitution 1:1:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:1:1)
+
+
+**כל המימר וכו'.** ואפילו בבת אחת לוקה על כל אחת ואחת כמ"ש לקמן הל' י"ד:
+
+
+###### Maaseh Rokeach on Substitution 1:1:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:1:2)
+
+
+**מפי השמועה למדו וכו'.** לא מצאתי פסוק בגמרא שיורה על זה ואדרבה דבר זה במחלוקת שנויה שם בגמרא דתמורה ואפשר שכוונתו ז"ל על הנשבע וכו' דילפי לה בגמרא מקרא דוהפלא ה' וכו' וכתיב ארבעים יכנו וכיון דגלי קרא בהני דלקי מכלל דאידך דלית בהו מעשה לא לקי וכן נראה מדברי המבי"ט ז"ל בקרית ספר:
+
+
+###### Maaseh Rokeach on Substitution 1:1:3
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:1:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:1:3)
+
+
+**חוץ מנשבע ומימר וכו'.** כ"כ ז"ל פ"ח דהל' סנהדרין ועיין מה שהקשה מרן ז"ל דאמאי לא חש לדר' יוחנן דאמר לתנא לא תתני מימר ע"כ נראה דרבינו מפני שראה שם ובכמה מקומות בתלמוד שאמרו סתמא ואף ר' יוחנן גופיה כדאיתא במכות דף ט"ז ובשבועות דף כ"א ומכל שכן דהא דבדיבורו עביד מעשה טעם חלוש הוא דעושה מחולין קדשים כמ"ש רש"י ז"ל דהרואה יראה שאין זה דרך מעשה ולכך רבינו דחה חדא מקמי תרתי מכל שכן שהדין אמת בין יש בו מעשה בין אין בו ועוד מדפריך התם ארב כללא הוא והרי מימר דלאו שאין בו מעשה ולקי וכו' ודחיק הא מני ר' יהודה היא ואם איתא דמימר בדיבורו עביד מעשה לימא ליה הכי אלא משמע דסתם תלמודא סבר דמימר אין בו מעשה אכן מאי דאיכא למידק דרבינו פי"ג דשכירות הל' ב' פסק דחסמה בקול לוקה והיינו ודאי משום דע"י דיבורו עושה מעשה וכמ"ש התוס' פ' ארבע מיתות (סנהדרין דף ס"ה) דהגבהת צוארה שמונעה מלאכול חשיב מעשה וכיון שכן קשה תרתי חדא ממימר וחדא דהו"ל לפטור חסמה בקול על פי מ"ש כאן וי"ל דשאני חסמה דבעיקרה איכא מעשה גמור וכן מצאתי להראב"ד ז"ל בשיטה מקובצת והם דברי הרב המגיד ז"ל שם ולפיכך חשיב קול דידה במעשה כל דהוא משא"כ מימר דכל עצמו אין בו מעשה כלל וכבר ידוע דעיקר דין זה לא נפקא לן אלא מדין חוסם דכתיב לא תחסום שור בדישו וסמיך ליה ארבעים יכנו וכדאיתא במכות שם וכמ"ש התוס' בב"מ דף י' ע"ב. וע"פ האמור יתורץ קצת למ"ש הרה"מ ז"ל שם על דברי רבינו ודע דלההיא דמקיים בכלאים דלוקה כתבו התוס' במכות דף ד' דצ"ל דאיירי שבנה גדר סביב הכלאים:
+
+
+###### Maaseh Rokeach on Substitution 1:1:4
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:1:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:1:4)
+
+
+**ואפילו המיר בשבת לוקה ארבעים.** לא ידעתי מאי אפילו ומה רבותא אשמועינן דמהיכא תיסק אדעתין דליפטר הרי איסור מקדיש אינו אלא מדרבנן כדתנן פרק משילין ופסקו רבינו פכ"ג דהל שבת הל' י"ד ובפ' שואל אמרינן מקדיש אדם פסחו בשבת וחגיגתו ביו"ט וכמ"ש שם ואף שיש כח ביד חז"ל לתקן בשב ואל תעשה הכא הוי קום עשה ועבר אדאורייתא להדיא א"כ מהיכא תיתי שיפטר:
+
+
+
+### Halacha 2
+
+###### Maaseh Rokeach on Substitution 1:2:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:2:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:2:1)
+
+
+**אחד המימר וכו'.** מבואר הדבר דרבינו פסק כריש לקיש ור' יוחנן ואף דחזקיה רביה דר' יוחנן מ"מ בהא הא איכא ר"ל בהדיה ולדידהו הך שוגג דמרבי קרא אינו אלא בקרוב למזיד כגון נתכוון לעולה ואמר שלמים ולכך דימה שהוא מותר אינו לוקה שהרי הוא שוגג גמור והשתא האיך דכסבור לומר שחור ואמר לבן הוי בכלל מתכוין לומר תמורת עולה ואמר שלמים וההיא דתצא זו ותכנס זו הוי בכלל דימה שהוא מותר וכמ"ש רש"י ז"ל שהיה סבור שתצא לחולין כבעל מום ולא להמיר נתכוון. ובזה תתורץ תמיהת מרן דלמה השמיט רבינו ההיא דתצא זו ותכנס זו גם מ"ש להשגת הראב"ד ז"ל באכנס לבית זה ואמיר דאין פירושו מוכרח ע"כ יש לתמוה עליו שהרי דברי רבינו הם על פי פירש"י ז"ל והתוס' ז"ל הקשו עליו דלמה לו לומר אכנס בבית זה ופי' ז"ל דהכוונה כשאכנס בבית זה תהיה תמורה וכו' והן הן דברי הראב"ד ז"ל אלא שתפס השגתו על תיבת שכח וכו' וע"ע להרב לח"מ ז"ל שהאריך בזה ודבריו מגומגמים הרבה עיין עליו. ולפי האמור יתורץ מ"ש בגמרא היכי דמי שוגג כמזיד דלכאורה אין לו מובן דמי לא ידע היכי דמי שוגג אך הכוונה דכיון דתני במתני' דלא עשה שוגג כמזיד במוקדשים משמע דהך שוגג דתמורה לאו שוגג גמור הוא דאל"כ למאי אצטריך למתני דבמוקדשים פטור פשיטא. ודע דהרב ברכת הזבח ז"ל הביא גירסא אחרת בגמרא דלישנא אחרינא קאי אדברי חזקיה ואחריו דברי ר"ל ור"י וזו היא גירסת הראב"ד ז"ל ורבינו גריס כגירסתנו. ומ"ש בספרי רבינו ואמיר מדעתו ט"ס הוא וצ"ל מדעתי:
+
+
+
+### Halacha 6
+
+###### Maaseh Rokeach on Substitution 1:6:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:6:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:6:1)
+
+
+**אין קדשי כותים עושין תמורה וכו'.** פלוגתא דר' שמעון ור' יוסי בפ"ק דתמורה וזבחים דף מ"ה ורבינו פסק כאן כר"ש וכן פסק סוף פי"ח דפסולי המוקדשין אמנם בסוף מעשה הקרבנות פסק בשוחט קדשי גוים בחוץ שחייב והיינו כר' יוסי ומרן ז"ל שם כתב בשם יש מי שאומר דר"י לא קאי אלא אשוחט בחוץ והשיג עליו התוס' יו"ט ז"ל מהברייתא דמסיים רואה אני בכולן להחמיר ולא הוזכר שם שוחט בחוץ והרב ברכת הזבח ז"ל כתב עליו דאינו דבמתני' סתם רבי כר"ש בפיגול נותר וטמא אף דלפי האמת ר"י פליג אכולהו כדאיתא בברייתא עיי"ש וכן נראה באמת מכח פסקי רבינו וא"צ למ"ש הרב לח"מ ז"ל עיי"ש:
+
+
+###### Maaseh Rokeach on Substitution 1:6:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:6:2)
+
+
+**הקדיש הכותי בהמה וכו'.** בעיית רמי בר חמא שם ומבעיא ליה מי בעינן מתחילה ועד סוף דתיקו ברשות מאן דעביד תמורה או לא ע"כ ולא דמי למ"ש דבתר מתכפר אזלינן דהתם תחילתו וסופו ביד ישראל ומעתה לא הבנתי דברי הרב לח"מ ז"ל שתמה על רבינו דלעיל פסק דבתר מתכפר אזלינן ולא ידעתי מהו דהא בגמרא חילקו להדיא בין זה לההיא ויותר תמהתי איך לא ראה דברי מרן ז"ל שכתב בעיא דלא אפשיטא:
+
+
+
+### Halacha 8
+
+###### Maaseh Rokeach on Substitution 1:8:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:8:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:8:1)
+
+
+**קטן שהגיע וכו'.** מרן ז"ל תמה על רבינו דלמה פסק שהוא ספק מאחר שדרכו לפסוק כאם תמצי לומר ע"כ. ואני תמיה עליו איך לא הזכיר דברי רש"י ז"ל שכתב שם דהך את"ל רבותא אתא לאשמועינן ולא משום דאיתיה הכי ע"כ וזהו דעתו של רבינו ולכך פסק שהוא ספק וכן נראה מדברי המבי"ט ז"ל בקרית ספר:
+
+
+
+### Halacha 9
+
+###### Maaseh Rokeach on Substitution 1:9:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:9:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:9:1)
+
+
+**שאע"פ שהוא זוכה בו מחיים וכו'.** ולעיל פ"א דהלכות בכורות הל' י"ז פסק דכיון שהוא עומד לקרבן אין לכהן בו זכות כדי למכרו ע"כ ודייק בדבריו כדי למכרו כלומר דאע"פ שזוכה בו מחיים כמ"ש כאן מ"מ לגבי מכירה אינו זוכה שהרי הוא עומד לקרבן וכבר ראיתי מי שנתקשה בזה ולענ"ד פשוט הוא:
+
+
+
+### Halacha 16
+
+###### Maaseh Rokeach on Substitution 1:16:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:16:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:16:1)
+
+
+**כיצד האומר רגלה של בהמה זו וכו'.** בפט"ו דמעשה הקרבנות הל' ב' פסק רבינו גבי מקדיש דאף דלא פשטא קדושה בכל בהמה באותו אבר מיהא קידש ותמכר למי שנתחייב עולה אבל אם אמר כן בדבר שהנשמה תלויה בו כגון לבה או ראשה אז פשטא הקדושה בכולה וכאן לא ביאר רבינו אלא יד או רגל ואין לומר דה"ה שהרי כאן גבי תמורה אין לנו אפילו קדושת אבר משא"כ במקדיש ומ"מ מדכתב רבינו או רגל משמע דראש ולב עושה תמורה ועיין להרב לח"מ ז"ל שדבריו מגומגמים הרבה:
+
+
+
+### Halacha 17
+
+###### Maaseh Rokeach on Substitution 1:17:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:17:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/1:17:1)
+
+
+**המימר בכלאים וכו'.** הקשה הרב לח"מ ז"ל דכיון דרבינו פסק דאלו אין בהם קדושה כמ"ש פ"ג דאיסורי מזבח מאחר דאין קדושין איך מקדישין ובשלמא גבי טרפה ויוצא דופן משכחת לה במקדיש בהמה ואח"כ נטרפה אבל טומטום ואנדרוגינוס לא משכחת לה [אלא] בולד וכבר פסק לעיל דאין ולד עושה תמורה וכו' עיי"ש ותירץ דרבינו לישנא דמתני' נקט עיי"ש. ולענ"ד נראה דאין זה קושיא בפסקיו של רבינו שהרי באומר ידה או רגלה אף דבפט"ו דמעשה הקרבנות פסק דאינו קדושה אפ"ה איצטריך לאשמועינן גם גבי תמורה כמ"ש בדין הקודם ה"נ לא שנא ולכוונה זו נראה שדקדק רבינו לכתוב ולפיכך אינו לוקה משום דהוה סלקא דעתא דכיון דסוף כל סוף המיר בהמה בבהמה ועבר אמימרא דרחמנא אף דלא תפיס קדושה לילקי מ"מ קמ"ל דלא:
+
+
+
+## Chapter 2
+
+
+### Halacha 1
+
+###### Maaseh Rokeach on Substitution 2:1:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/2:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/2:1:1)
+
+
+**הרי זו תחת זו וכו'.** בגמרא אמר אביי דתחת לישנא דאתפוסי ולישנא דאחולי וגבי תמורה עבדינן לישנא דאתפוסי ע"כ וקשה דאמאי לא חייש לחולין בעזרה ורש"י ז"ל נרגש מזה וכתב דלא מסרו הכתוב אלא לחכמים וכו' עיי"ש:
+
+
+
+### Halacha 3
+
+###### Maaseh Rokeach on Substitution 2:3:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/2:3:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/2:3:1)
+
+
+**היו לפניו ג' בהמות וכו'.** וא"ת למה השמיט רבינו בעיית אביי היו לפניו שתי בהמות של קדש בעלות מום ושתי בהמות של חולין תמימות ואמר אלו תחת אלו וכו'. וי"ל עם מ"ש רש"י והתוס' ז"ל דה"ה דבחד בהמה קדש בעלת מום וחד תמימה דחולין הוה מצי למבעי ואיידי דאיכא בסמוך בעיות דמיירו דוקא בשתי בהמות נקט נמי הכא כן ע"כ ורבינו שהקדים דהנחת היד גורם החיוב והפיטור מינה נשמע דבלא הנחת יד פשיטא דלא שביק היתירא ואכיל איסורא. ומ"ש רבינו וכן אם אמר עשר בהמות וכו' בגירסתנו אין שם אלא ארבע ואולי דרבינו הוה גריס עשרה אך מה שהוסיף ז"ל שאע"פ שהוחזק זה במלקיות וכו' הוא מגומגם דכיון דבעיין לא אפשיטא וסלקא בתיקו אף דאין מלקין על הספק כמ"ש מרן ז"ל היה לו לכתוב הדין סתם דהא כיון דסלקא בתיקו לא בריר לן טעם זה אם הוא אמת:
+
+
+###### Maaseh Rokeach on Substitution 2:3:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/2:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/2:3:2)
+
+
+**שתי בהמות וכו'.** בעיא זו היא שניה בתלמוד ובאו הבעיות האחרות באת"ל ורבינו הביאה באחרונה והוא מגומגם דהא במכל שכן מהראשונות נפקא וכן הקשה הרב לח"מ ז"ל וראיתי להמבי"ט ז"ל בקרית ספר שכתב דנקט להך בתרא משום דלא הויא כהנהו גווני דלעיל וכו' ע"כ ועם כל זה הו"ל לאקדומה להנך וק"ל:
+
+
+
+### Halacha 4
+
+###### Maaseh Rokeach on Substitution 2:4:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/2:4:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/2:4:1)
+
+
+**האומר ה"ז וכו'.** אף דרבינו סתם הדברים בהכרח צ"ל דביש לו עולה ושלמים במקום ידוע קאמר וסמך על מ"ש בראש הפרק וכן פי' רש"י ז"ל בגמרא ועיין מ"ש בריש פט"ו דמעשה הקרבנות וסוף פ"ז דמעשר:
+
+
+
+## Chapter 3
+
+
+### Halacha 1
+
+###### Maaseh Rokeach on Substitution 3:1:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/3:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/3:1:1)
+
+
+**תמורת הפסח וכו'.** עיין מ"ש מרן ז"ל דפסק כר' זירא ולא ידעתי למה דלכאורה משמע דהלכתא כרבה ע"כ והקשה עליו הרב לח"מ ז"ל דרבינו פ"ד דקרבן פסח גבי מי שאבד פסחו וכו' כתב שם מרן גופיה דפסק כרבה עיי"ש ונמצאו דברי רבינו ודברי מרן ז"ל סתרי אהדדי וצ"ע ע"כ והיא קושיא גדולה ועצומה. אך לענ"ד דהאמת נראה דרבינו פסק כרבה וכמו שהכריח שם מרן ז"ל דהיינו לענין פסח שאבד ונמצא אחר שהפריש אחר וכן תמורתו ששוה לו שזהו מחלוקתו של רבה ור"ז וכאן רבינו קעסיק בענין תמורת הפסח עצמו לבדו דנראה דלכו"ע בעיקר הפסח יש בו שינוי לענין התמורה בין קודם זמנו לזמנו הראוי דהיינו אחר חצות ואגב שלימדנו להועיל בדין זה כל הקרבנות דשייך בהו תמורה ודלא שייך הוצרך להשמיענו דין תמורת הפסח עצמו ולא איירי הכא לענין אבוד דמתני' דזה כבר ביארו עם כל פרטיו בהלכות קרבן פסח ותדע דטעם רבה אינו אלא משום דנראה ונדחה וזה לא שייך אלא באבד והפריש אחר ונמצא הראשון דשייך נראה ונדחה וכמ"ש רש"י ז"ל משא"כ באין כאן אלא פסח אחד דודאי אין שייך חילוק דקודם שחיטה לאחר שחיטה ודו"ק כי נראה נכון ואמתי:
+
+
+
+### Halacha 3
+
+###### Maaseh Rokeach on Substitution 3:3:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/3:3:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/3:3:1)
+
+
+**בהמה שהקדישה וכו'.** עיין מ"ש הראב"ד ומרן ז"ל שגירסא אחרת היתה לו לרבינו והרב לח"מ ז"ל הכריח דגם כגירסתנו אתי שפיר ובאמת שכן נראה מדברי המבי"ט ז"ל בקרית ספר. ודע דבס' צרור החיים ז"ל פט"ו דמעשה הקרבנות הקשה על רבינו שפסק בכמה מקומות שאין בעלי חיים נדחין ואיך פסק דין זה דתמורתה כמוה עיי"ש ונראה שלא ראה דברי התוספות בפסחים דף צ"ו ע"ב ד"ה קודם שחיטת וכו' שמתוך דבריהם אין כאן שום קושיא עיין עליהם:
+
+
+
+### Halacha 6
+
+###### Maaseh Rokeach on Substitution 3:6:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/3:6:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/3:6:1)
+
+
+**עולה שנתערבה בשלמים וכו'.** עיין מ"ש הראב"ד ומרן ז"ל מהתוספתא פ"ג עיקר דין התוספתא הביאו רבינו פ"ו דפסולי המוקדשין הל' ה' והל' ו' וז' ודברי מהר"י קורקוס ז"ל בכוונת רבינו נראין נכונים וברורים וכן מצאתי להרב לח"מ ז"ל ולזה נוטין דברי המבי"ט ז"ל בקרית ספר עיי"ש:
+
+
+
+### Halacha 7
+
+###### Maaseh Rokeach on Substitution 3:7:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/3:7:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/3:7:1)
+
+
+**שלמים שנתערבו וכו' ויפדה.** כתב הרב לח"מ ז"ל הך ויפדה דאיכא בקצת ספרי רבינו ט"ס הוא דכיון שהוא ספק תמורת בכור אין לו פדיון כמ"ש רבינו ז"ל בפרק זה אלא צ"ל עד שיפול בו מום ויאכל וכו' ע"כ ובאמת שגם המבי"ט בקרית ספר לא הזכיר פדיון זה אך מכיון שהוא ג"כ ספק תמורת שלמים שהרי נתערבו בבכור ובמעשר נראה דצריך פדיון מספק השלמים דהרי תמורתן כיוצא בהם כמ"ש רבינו בראש הפרק גם בדפוס מגדל עוז כתוב כגירסתנו:
+
+
+
+## Chapter 4
+
+
+### Halacha 3
+
+###### Maaseh Rokeach on Substitution 4:3:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/4:3:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/4:3:1)
+
+
+**השוחט את החטאת ומצא בה בן ארבעה חי.** כתב מרן ז"ל דכך היא הגירסא הנכונה ע"כ וכן גירסת הברייתא שלפנינו פ"ק דתמורה אמנם בהמבי"ט ז"ל דפוס מגדל עוז איתא מצא בה בן שמונה חי וכבר ביאר רבינו פ"א דמעשה הקרבנות דיש חטאת שבאה מבהמה דקה (שעיבורה לחמש חדשים) ויש מבהמה גסה (שעיבורה לט' חדשים) ועיין מ"ש מרן ז"ל דהו"ל לפסוק כר' שמעון בן גמליאל דכל מקום ששנה במשנתנו הלכה כמותו ע"כ כבר הרב לח"מ ז"ל הליץ בעד רבינו גם מלשון הגמרא פרק כיצד מערימים שאמרו קסבר רשב"ג וכו' משמע דהוא ניהו דסבר הכי ואנן לא קיי"ל כוותיה:
+
+
+###### Maaseh Rokeach on Substitution 4:3:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/4:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/4:3:2)
+
+
+**שילדי הקדשים במעי אימן הם קדושין.** ואין בהם שינוי אלא לענין החלב שאין מקטירין חלבו אלא חלב אמו לבד ובהא אפילו כלו חדשיו ונמצא חי כמ"ש רבינו סוף פ"א דמעשה הקרבנות עיי"ש:
+
+
+
+### Halacha 4
+
+###### Maaseh Rokeach on Substitution 4:4:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/4:4:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/4:4:1)
+
+
+**ולד תמורת האשם וכו'.** הטעם מבואר דאין אשם בא בנדר ונדבה כמ"ש רבינו פי"ד דמעשה הקרבנות הל' ח':
+
+
+###### Maaseh Rokeach on Substitution 4:4:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/4:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/4:4:2)
+
+
+**ואם ילדה זכר וכו'.** עיין מ"ש מרן ז"ל לית לן למדחיא לדרב נחמן ורבה בר אבוה מהלכתא לשווינהו טועים ע"כ. איני יודע מה טעות יש כאן דהרי ר' יהושע בן לוי אליבא דר' שמעון קאמר ורבנן פליגי עליה כמ"ש התוס' ז"ל שם לכך היה נראה יותר כתירוץ שני דגירסא אחרת היתה לו לרבינו אף שאין נראה כן מדברי המבי"ט ז"ל בקרית ספר ולענין דברי מהר"י קורקוס ז"ל להשגת הראב"ד ז"ל עיין להרב לח"מ ז"ל:
+
+
+
+### Halacha 8
+
+###### Maaseh Rokeach on Substitution 4:8:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/4:8:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/4:8:1)
+
+
+**ולדות הקדשים וכו'.** מרן ז"ל לא ציין מהיכן נפקא ליה והם דברי שמואל מברייתא בתמורה דף י"ז ועיין להמבי"ט ז"ל בקרית ספר והרב לח"מ ז"ל:
+
+
+
+### Halacha 10
+
+###### Maaseh Rokeach on Substitution 4:10:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/4:10:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/4:10:1)
+
+
+**קדשים שהפילו וכו'.** בשלהי תמורה ופרק בהמה המקשה דקתני התם משא"כ במקודשים:
+
+
+
+### Halacha 11
+
+###### Maaseh Rokeach on Substitution 4:11:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/4:11:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Substitution/r/4:11:1)
+
+
+**כיצד אם הקדיש וכו'.** עיין מ"ש הראב"ד ז"ל ומרן הקדוש הליץ בעד רבינו מלשון רבינו אין ללמוד דס"ל דמשנין אפילו בבדק הבית מקל לחמור שהרי לומדן מקדשי מזבח ובקדשי מזבח כו"ע מודין דאפילו למקל לחמור והא ראיה שסיים שאין לוקין על לאו זה ובעיקר הלאו אין חילוק ומאי דנקט מהיכל למזבח לא נחית לדיוק זה:
+
+
+
+---
+
 # Maaseh Rokeach on Offerings for Those with Incomplete Atonement
 
 מעשה רקח על הלכות מחוסרי כפרה
@@ -8833,7 +8654,7 @@ Version (He): Friedberg Edition (Segments: 33, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Those%20with%20Incomplete%20Atonement/r/1:5:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Those%20with%20Incomplete%20Atonement/r/1:5:3)
 
 
-**שהרי אדם קרבן**צ"ל שהרי אדם מביא קרבן:
+**שהרי אדם קרבן** צ"ל שהרי אדם מביא קרבן:
 
 
 
@@ -8990,7 +8811,7 @@ Version (He): Friedberg Edition (Segments: 33, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Those%20with%20Incomplete%20Atonement/r/3:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Those%20with%20Incomplete%20Atonement/r/3:4:2)
 
 
-**שאין ראיות אלו מותרים**צ"ל סותרים בסמ"ך וכ"כ בדפוס מגדל עוז וקרית ספר ז"ל:
+**שאין ראיות אלו מותרים** צ"ל סותרים בסמ"ך וכ"כ בדפוס מגדל עוז וקרית ספר ז"ל:
 
 
 
@@ -9086,7 +8907,7 @@ Version (He): Friedberg Edition (Segments: 33, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Those%20with%20Incomplete%20Atonement/r/5:1:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Those%20with%20Incomplete%20Atonement/r/5:1:3)
 
 
-**שוב**ראיתי להשיירי [כנה"ג] ז"ל שלא ערבו לו דברי התוס' יו"ט וכתב קרוב לדברינו עיי"ש אלא שנדחק קצת בביאור הסוגיא לאין צורך אחרי המחילה הראויה ובס' דינא דחיי ז"ל עשין צ"ח דף קט"ז עמד על דברי רבינו במ"ש בהל' סנהדרין ולכשנגיע שם בעזר ה' נחכים. שוב מצאתי לסדר אליהו רבא למהר"י אלפנדרי ז"ל דף ק"י שעמד בדברי השיירי הנ"ל שבאמת לא היה צריך להאריך בביאור הסוגיא כנ"ל כי הדבר מבואר מעצמו ובטורח החיפוש מצאתי בשו"ת חות יאיר ז"ל סי' קס"ז שעמד על דברי התוס' יו"ט ז"ל ודחה דבריו ויישב דברי רבינו על נכון אך למ"ש שם על דברי התוס' והר"ש ז"ל דבשלמא גבי עדים יש לחלק משום דכתיב בקרא יד העדים משא"כ גבי בהן לא נזכר ולא נרמז דבעי בהן הראשון עיי"ש ולכאורה קשה דהכתיב נמי הימנית בה"א כמו יד העדים ואי משום דהה"א לא קיימא אבוהן כנזכר מ"מ הא איכא סלקא דעתין והיה לו לבאר אכן האמת הוא דכוונתו מבוארת שלא נזכר ולא נרמז בדברי התלמוד ולא במדרש עיי"ש:
+**שוב** ראיתי להשיירי [כנה"ג] ז"ל שלא ערבו לו דברי התוס' יו"ט וכתב קרוב לדברינו עיי"ש אלא שנדחק קצת בביאור הסוגיא לאין צורך אחרי המחילה הראויה ובס' דינא דחיי ז"ל עשין צ"ח דף קט"ז עמד על דברי רבינו במ"ש בהל' סנהדרין ולכשנגיע שם בעזר ה' נחכים. שוב מצאתי לסדר אליהו רבא למהר"י אלפנדרי ז"ל דף ק"י שעמד בדברי השיירי הנ"ל שבאמת לא היה צריך להאריך בביאור הסוגיא כנ"ל כי הדבר מבואר מעצמו ובטורח החיפוש מצאתי בשו"ת חות יאיר ז"ל סי' קס"ז שעמד על דברי התוס' יו"ט ז"ל ודחה דבריו ויישב דברי רבינו על נכון אך למ"ש שם על דברי התוס' והר"ש ז"ל דבשלמא גבי עדים יש לחלק משום דכתיב בקרא יד העדים משא"כ גבי בהן לא נזכר ולא נרמז דבעי בהן הראשון עיי"ש ולכאורה קשה דהכתיב נמי הימנית בה"א כמו יד העדים ואי משום דהה"א לא קיימא אבוהן כנזכר מ"מ הא איכא סלקא דעתין והיה לו לבאר אכן האמת הוא דכוונתו מבוארת שלא נזכר ולא נרמז בדברי התלמוד ולא במדרש עיי"ש:
 
 
 
@@ -9269,7 +9090,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/2:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/2:7:2)
 
 
-**בנתכוון להגביה את התלוש וכו'**ומרן ז"ל כתב דלאו לדיוקא נקטיה וכו' ע"כ נראה דכוונתו דאין לדייק דדוקא נתכוון להגביה הא אם נתכוון לחתוך יתחייב וכו' דזה כבר ביארו פ"ז והכא לא נחית רבינו לדיוק זה אלא כלפי דין העריות והמאכלות שלא נתכוון לא לבעילה ולא לאכילה אפילו דהיתר לכך נקט נתכוון להגביה וחתך דהוי בנושא שוה לבעילה וזה לחיוב וזה לפיטור והרב כנה"ג הקשה על מרן ז"ל. ולענ"ד נראה דזו היא כוונת מרן ז"ל ואין כאן גמגום ואף מה שדייק שם ממ"ש רבינו בלא כוונה לחתיכתו וכו' על פי האמור יתיישב דבכי הא בבעילות ומאכלות חייב כמ"ש רבינו להדיא בלא כוונה לבעילה בלא כוונה לשם אכילה גם מ"ש הרב שם דכוונת רבינו הכא בחתך אותו הדבר עצמו שהיה סבור שהוא תלוש ונמצא מחובר ועוד שם שסיבב לשון רבינו לכוונה אחרת ולעולם דפוסק כאביי מלבד שדבריו מגומגמים ודחוקים מ"מ אם איתא לרבינו היה לו לפרש וכבר העיד ז"ל על עצמו שכפי דבריו דברי רבינו בהל' שבת סותרין אותו ודברי מרן ז"ל על פי האמור שרירין וקיימין:
+**בנתכוון להגביה את התלוש וכו'** ומרן ז"ל כתב דלאו לדיוקא נקטיה וכו' ע"כ נראה דכוונתו דאין לדייק דדוקא נתכוון להגביה הא אם נתכוון לחתוך יתחייב וכו' דזה כבר ביארו פ"ז והכא לא נחית רבינו לדיוק זה אלא כלפי דין העריות והמאכלות שלא נתכוון לא לבעילה ולא לאכילה אפילו דהיתר לכך נקט נתכוון להגביה וחתך דהוי בנושא שוה לבעילה וזה לחיוב וזה לפיטור והרב כנה"ג הקשה על מרן ז"ל. ולענ"ד נראה דזו היא כוונת מרן ז"ל ואין כאן גמגום ואף מה שדייק שם ממ"ש רבינו בלא כוונה לחתיכתו וכו' על פי האמור יתיישב דבכי הא בבעילות ומאכלות חייב כמ"ש רבינו להדיא בלא כוונה לבעילה בלא כוונה לשם אכילה גם מ"ש הרב שם דכוונת רבינו הכא בחתך אותו הדבר עצמו שהיה סבור שהוא תלוש ונמצא מחובר ועוד שם שסיבב לשון רבינו לכוונה אחרת ולעולם דפוסק כאביי מלבד שדבריו מגומגמים ודחוקים מ"מ אם איתא לרבינו היה לו לפרש וכבר העיד ז"ל על עצמו שכפי דבריו דברי רבינו בהל' שבת סותרין אותו ודברי מרן ז"ל על פי האמור שרירין וקיימין:
 
 
 
@@ -9406,7 +9227,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/3:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/3:7:2)
 
 
-**ובהכי**ניחא למה שהקשה הר"ח אבולעפיה ז"ל פרשת ויקרא ובס' מקראי קודש למ"ש הש"ך והפר"ח יו"ד סי' ב' בשם הב"ח דלהכעיס הוי פיסולו מדרבנן וחלקו עליו דהוי מן התורה ולדבריהם איך יקבלו ממנו קרבן כלל מאי שנא ממומר לע"ז ולחלל שבת וכו' וצ"ע ע"כ. ועם האמור יתורץ קצת דהבאת הקרבן מורה על תחילת חרטתו ואין לך דבר שעומד בפני התשובה ועבודה זרה ושבת שאני דהוי כופר בכל התורה כולה ובעינן תשובה גמורה. ומה שהקשה הרב שם שדברי מרן סותרין זה את זה ממ"ש פ"ג דהלכות תשובה הרואה יראה דגם דברי רבינו נראין כן וכבר האריך הרב לח"מ ז"ל שם:
+**ובהכי** ניחא למה שהקשה הר"ח אבולעפיה ז"ל פרשת ויקרא ובס' מקראי קודש למ"ש הש"ך והפר"ח יו"ד סי' ב' בשם הב"ח דלהכעיס הוי פיסולו מדרבנן וחלקו עליו דהוי מן התורה ולדבריהם איך יקבלו ממנו קרבן כלל מאי שנא ממומר לע"ז ולחלל שבת וכו' וצ"ע ע"כ. ועם האמור יתורץ קצת דהבאת הקרבן מורה על תחילת חרטתו ואין לך דבר שעומד בפני התשובה ועבודה זרה ושבת שאני דהוי כופר בכל התורה כולה ובעינן תשובה גמורה. ומה שהקשה הרב שם שדברי מרן סותרין זה את זה ממ"ש פ"ג דהלכות תשובה הרואה יראה דגם דברי רבינו נראין כן וכבר האריך הרב לח"מ ז"ל שם:
 
 
 
@@ -9480,7 +9301,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/4:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/4:2:2)
 
 
-**ומשום אשת איש**בדפוס מגדל עוז כתוב ומשום אשת אח ונראה שהוא ט"ס:
+**ומשום אשת איש** בדפוס מגדל עוז כתוב ומשום אשת אח ונראה שהוא ט"ס:
 
 
 
@@ -9549,7 +9370,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/6:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/6:1:2)
 
 
-**כמו שביארנו בהל' מאכלות אסורות**הוא בפי"ד הל' ח':
+**כמו שביארנו בהל' מאכלות אסורות** הוא בפי"ד הל' ח':
 
 
 
@@ -9637,7 +9458,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/7:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/7:2:2)
 
 
-**על דם**צ"ל על כל דם וכן הוא במגדל עוז:
+**על דם** צ"ל על כל דם וכן הוא במגדל עוז:
 
 
 
@@ -9807,7 +9628,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/9:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/9:3:2)
 
 
-**אכן**לענ"ד נראה דג' תירוצים יש לקושיא זו חדא משום הנך חלוקות דקתני מתני' אחד ער ואחד ישן דער נמי פטור ואם חידושא דמתני' לחיובא היינו צריכים לומר דישן נמי חייב וזה לא מסתבר ותירוץ זו הזכירו הרב לח"מ ז"ל ועוד נראה דדחיקא ליה מילתא לאוקומי מתני' בבן תשע שנים ואילך כיון דמתני' סתמא קא תני ותו דידוע דכחא דהתירא עדיף דהשתא אשמועינן רבותא טפי דאפילו גדול נמי פטור. אלא דאכתי קשה לי לדעת רבינו דהתו"כ לא פליג אגמרא דידן מעתה כי קתני התם מה בין שפחה לבין כל העריות וכו' ליתני נמי הא דהא ודאי בכל העריות הקטן אפילו יותר מבן תשע פטור גמור כמ"ש רבינו פ"א דאיסורי ביאה הל' י"ז והכא חייב אם לא שנאמר דנכלל במאי דקתני התם ובשפחה לא השווה האיש לאשה במכות וכו' ויותר נראה לומר דכיון שהוא פרט אחד לבד לא חש למתניה:
+**אכן** לענ"ד נראה דג' תירוצים יש לקושיא זו חדא משום הנך חלוקות דקתני מתני' אחד ער ואחד ישן דער נמי פטור ואם חידושא דמתני' לחיובא היינו צריכים לומר דישן נמי חייב וזה לא מסתבר ותירוץ זו הזכירו הרב לח"מ ז"ל ועוד נראה דדחיקא ליה מילתא לאוקומי מתני' בבן תשע שנים ואילך כיון דמתני' סתמא קא תני ותו דידוע דכחא דהתירא עדיף דהשתא אשמועינן רבותא טפי דאפילו גדול נמי פטור. אלא דאכתי קשה לי לדעת רבינו דהתו"כ לא פליג אגמרא דידן מעתה כי קתני התם מה בין שפחה לבין כל העריות וכו' ליתני נמי הא דהא ודאי בכל העריות הקטן אפילו יותר מבן תשע פטור גמור כמ"ש רבינו פ"א דאיסורי ביאה הל' י"ז והכא חייב אם לא שנאמר דנכלל במאי דקתני התם ובשפחה לא השווה האיש לאשה במכות וכו' ויותר נראה לומר דכיון שהוא פרט אחד לבד לא חש למתניה:
 
 
 
@@ -9848,7 +9669,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/9:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/9:7:2)
 
 
-**כבר ביארנו בהל' שבועות.**הוא בפ"ז ופ"ח ועיין מ"ש פ' ה':
+**כבר ביארנו בהל' שבועות.** הוא בפ"ז ופ"ח ועיין מ"ש פ' ה':
 
 
 
@@ -9936,7 +9757,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/10:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/10:7:2)
 
 
-**ולפי**חומר הנושא אענה גם אני הצעיר חלקי וזה על פי מ"ש רבינו פ"ג דהל' מלכים הל' ז' וז"ל כבר ביארנו שמלכי בית דוד דנין ודנין אותם ומעידים עליהם אבל מלכי ישראל גזרו חכמים שלא ידון ולא דנין אותו ולא מעיד ולא מעידים עליו מפני שלבו גס בהן ויבוא תקלה והפסד על הדת ע"כ וכ"כ פי"א דהלכות עדות עיי"ש מוכח דס"ל דמדין תורה אין המלך חלוק משאר העם אלא דחז"ל גזרו בדבר ומפני שמצאו בכתוב לבית דוד וגם המעשה של שמעון בן שטח לא היה במלכי בית דוד לכך לא רצו לגזור בהם כלל ומדחזינן דאפליגו תנאים במתני' דהוריות דקתני הנשיא והמשיח חייבים דברי ר' שמעון וכו' מכלל דאיכא תנא דס"ל שהנשיא פטור נראה דאיכא דס"ל דאינו מעיד מן התורה ואיכא דס"ל דאינו אלא מדברי סופרים מעתה כי פריך בשלהי כריתות מה לנשיא שאינו בשמיעת קול אינו אלא אליבא דתנא דפטר ליה מכל שכן דמשמע התם דרבי זעירא הוא דקאמר הכי ולא סתם תלמודא ודריש שום תשים עליך מלך שתהא אימתו עליך לאפוקי עדות שאינו מעיד מדין תורה ואידך תנא ס"ל דזו אסמכתא בעלמא היא ולעולם הנשיא שוה לשאר בני אדם מדין תורה וזו היא דעת רבינו שפסק כאן שהמלך חייב בשמיעת קול מן התורה אמנם מאחר שחז"ל גזרו מפני מעשה שהיה אמטו להכי פסק בהל' שבועות שהמלך פטור מכח תקנתם הו"ל אינו ראוי וסמך על מ"ש בהל' מלכים זה נראה לענ"ד להדיא דברי רבינו וכן נראה קצת שהבין הקרית ספר ז"ל ולענין השגת הראב"ד ז"ל ומה שהקשה עליו מרן ז"ל כבר תירץ התוס' יו"ט ז"ל דחיליה הוא מסתם מתני' דפרקא בתרא דפרה משנה ד':
+**ולפי** חומר הנושא אענה גם אני הצעיר חלקי וזה על פי מ"ש רבינו פ"ג דהל' מלכים הל' ז' וז"ל כבר ביארנו שמלכי בית דוד דנין ודנין אותם ומעידים עליהם אבל מלכי ישראל גזרו חכמים שלא ידון ולא דנין אותו ולא מעיד ולא מעידים עליו מפני שלבו גס בהן ויבוא תקלה והפסד על הדת ע"כ וכ"כ פי"א דהלכות עדות עיי"ש מוכח דס"ל דמדין תורה אין המלך חלוק משאר העם אלא דחז"ל גזרו בדבר ומפני שמצאו בכתוב לבית דוד וגם המעשה של שמעון בן שטח לא היה במלכי בית דוד לכך לא רצו לגזור בהם כלל ומדחזינן דאפליגו תנאים במתני' דהוריות דקתני הנשיא והמשיח חייבים דברי ר' שמעון וכו' מכלל דאיכא תנא דס"ל שהנשיא פטור נראה דאיכא דס"ל דאינו מעיד מן התורה ואיכא דס"ל דאינו אלא מדברי סופרים מעתה כי פריך בשלהי כריתות מה לנשיא שאינו בשמיעת קול אינו אלא אליבא דתנא דפטר ליה מכל שכן דמשמע התם דרבי זעירא הוא דקאמר הכי ולא סתם תלמודא ודריש שום תשים עליך מלך שתהא אימתו עליך לאפוקי עדות שאינו מעיד מדין תורה ואידך תנא ס"ל דזו אסמכתא בעלמא היא ולעולם הנשיא שוה לשאר בני אדם מדין תורה וזו היא דעת רבינו שפסק כאן שהמלך חייב בשמיעת קול מן התורה אמנם מאחר שחז"ל גזרו מפני מעשה שהיה אמטו להכי פסק בהל' שבועות שהמלך פטור מכח תקנתם הו"ל אינו ראוי וסמך על מ"ש בהל' מלכים זה נראה לענ"ד להדיא דברי רבינו וכן נראה קצת שהבין הקרית ספר ז"ל ולענין השגת הראב"ד ז"ל ומה שהקשה עליו מרן ז"ל כבר תירץ התוס' יו"ט ז"ל דחיליה הוא מסתם מתני' דפרקא בתרא דפרה משנה ד':
 
 
 
@@ -9988,7 +9809,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/11:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/11:2:2)
 
 
-**אע"פ וכו'**כתוב שם ה"ז חייב קרבן אע"פ וכו'. ומ"ש
+**אע"פ וכו'** כתוב שם ה"ז חייב קרבן אע"פ וכו'. ומ"ש
 
 
 ###### Maaseh Rokeach on Offerings for Unintentional Transgressions 11:2:3
@@ -9996,7 +9817,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/11:2:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/11:2:3)
 
 
-**ואח"כ נודע לו שבכעדשה**כתוב שם ואח"כ נודע לו שנגע בכעדשה. ומ"ש בספרי רבינו
+**ואח"כ נודע לו שבכעדשה** כתוב שם ואח"כ נודע לו שנגע בכעדשה. ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on Offerings for Unintentional Transgressions 11:2:4
@@ -10004,7 +9825,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/11:2:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/11:2:4)
 
 
-**ואינו נאכלת בפנים**כתוב שם ואינה נאכלת מפני שהמביא וכו' ונכון. ועל מ"ש רבינו
+**ואינו נאכלת בפנים** כתוב שם ואינה נאכלת מפני שהמביא וכו' ונכון. ועל מ"ש רבינו
 
 
 ###### Maaseh Rokeach on Offerings for Unintentional Transgressions 11:2:5
@@ -10012,7 +9833,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/11:2:5](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/11:2:5)
 
 
-**יראה לי וכו'**עיין מה שכתבתי בפרק ט"ו הל' ה' בס"ד:
+**יראה לי וכו'** עיין מה שכתבתי בפרק ט"ו הל' ה' בס"ד:
 
 
 
@@ -10053,7 +9874,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/11:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/11:8:2)
 
 
-**אם הביאוהו שנים לידי מיתה וכו'**אף דרבינו פסק כרבנן דר' מאיר כאן בחלוקה ראשונה וכן בריש פ"ט מ"מ לא נמנע מלכתוב טעם זה כאן להיות הדין אמת:
+**אם הביאוהו שנים לידי מיתה וכו'** אף דרבינו פסק כרבנן דר' מאיר כאן בחלוקה ראשונה וכן בריש פ"ט מ"מ לא נמנע מלכתוב טעם זה כאן להיות הדין אמת:
 
 
 
@@ -10086,7 +9907,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/12:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/12:1:2)
 
 
-**שנאמר ויעמוד יהושפט בקהל יהודה.**בגמרא דחו ראייה זו דדילמא שאני ירושלים דהוה נמי בנימין ויליף לה מקרא דהנני מפרך והרביתיך ונתתיך לקהל עמים ונראה דרבינו נקט הך קרא משום דמבואר טפי ועוד ידוע דרכו של רבינו שלא להקפיד בדרשות היכא דלא נפקא ליה מידי לענין דינא והרב באר שבע ז"ל הוסיף מדרשא דוהתיצבו שם עמך בדומים לך שהביא רבינו ריש פ"ב דהל' סנהדרין אף ששם דף ד' דחו ראייה זו וילפי מונשאו אתך:
+**שנאמר ויעמוד יהושפט בקהל יהודה.** בגמרא דחו ראייה זו דדילמא שאני ירושלים דהוה נמי בנימין ויליף לה מקרא דהנני מפרך והרביתיך ונתתיך לקהל עמים ונראה דרבינו נקט הך קרא משום דמבואר טפי ועוד ידוע דרכו של רבינו שלא להקפיד בדרשות היכא דלא נפקא ליה מידי לענין דינא והרב באר שבע ז"ל הוסיף מדרשא דוהתיצבו שם עמך בדומים לך שהביא רבינו ריש פ"ב דהל' סנהדרין אף ששם דף ד' דחו ראייה זו וילפי מונשאו אתך:
 
 
 
@@ -10283,7 +10104,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/15:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Offerings%20for%20Unintentional%20Transgressions/r/15:7:2)
 
 
-**ומאי**דאפשר להליץ בעד רבינו מההיא דפ"ג דהוריות דף י' דמייתי לנשיא דנצטרע דאידחי ליה מנשיאותיה מקרא דוישב בבית החפשית וכו' ופסקו רבינו לקמן דהרי הוא כהדיוט ואילו גבי כהן גדול אמרו שם דף י"ב ר' עקיבא אומר אין לי אלא שעבר מחמת קריו מחמת מומין מנין ת"ל והוא ופירש"י עבר מחמת מומו דאינו חוזר לעבודתו מפני המום וכו' הרי דכהן גדול חמיר מנשיא ומעולם לא אשכחן ביה שכשנפסל ולא נתחלל שתפסל הכהונה גדולה שלו ואתי נמי פשטא דמתני' התם דקתני סתמא כהן משיח שעבר ממשיחותו ואח"כ חטא ולא קתני שאירע בו פיסול כדקתני בברייתא לאשמועינן דעבר מ"מ אפילו מחמת מום או זקנה ומפני שכבר הקדים רבינו הדין בהל' עבודת יוה"כ לא חש לשנטעה ולפיכך הזכיר כאן הטעם דאין בין וכו' וכדבריו ממש מצאתי להרע"ב ז"ל עיי"ש דלפי האמור יתיישבו דברי רבינו:
+**ומאי** דאפשר להליץ בעד רבינו מההיא דפ"ג דהוריות דף י' דמייתי לנשיא דנצטרע דאידחי ליה מנשיאותיה מקרא דוישב בבית החפשית וכו' ופסקו רבינו לקמן דהרי הוא כהדיוט ואילו גבי כהן גדול אמרו שם דף י"ב ר' עקיבא אומר אין לי אלא שעבר מחמת קריו מחמת מומין מנין ת"ל והוא ופירש"י עבר מחמת מומו דאינו חוזר לעבודתו מפני המום וכו' הרי דכהן גדול חמיר מנשיא ומעולם לא אשכחן ביה שכשנפסל ולא נתחלל שתפסל הכהונה גדולה שלו ואתי נמי פשטא דמתני' התם דקתני סתמא כהן משיח שעבר ממשיחותו ואח"כ חטא ולא קתני שאירע בו פיסול כדקתני בברייתא לאשמועינן דעבר מ"מ אפילו מחמת מום או זקנה ומפני שכבר הקדים רבינו הדין בהל' עבודת יוה"כ לא חש לשנטעה ולפיכך הזכיר כאן הטעם דאין בין וכו' וכדבריו ממש מצאתי להרע"ב ז"ל עיי"ש דלפי האמור יתיישבו דברי רבינו:
 
 
 
@@ -10348,7 +10169,7 @@ Version (He): Friedberg Edition (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Firstlings/r/1:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Firstlings/r/1:5:2)
 
 
-**ואח"כ**מצאתי להרב ישמעאל בן חכמון שכתב בפירושו למסכת יו"ט וז"ל טעות גדולה אירע בזה לבאים אחריו ז"ל עד שכתבו בהלכותיו שמצות הבכור נוהגת בארץ ובחו"ל לפי שראו שבפירוש המשנה פסק שבכור חו"ל אינו נאכל אלא במומו הטעו אותם ספרים שכתוב בהם שאינה נוהגת אלא בארץ ואין זה דעתו ז"ל אלא חזר בו ממה שכתב בפירוש המשנה שכיון שהוקש למעשר דגן שהוא מעשר שני ומעשר דגן של חו"ל אין בו קדושה כלל מנין תחול קדושה על הבכור בחו"ל ועוד הרי בפירוש כתב בסוף ספר המצוות שחיברו אחר פירוש המשנה שאין מצות בכור בהמה נוהג בחו"ל עיי"ש מצות [עשה] ע"ט ודבריו ז"ל קב ונקי ואין אדם יכול לדייק בהם להוציא דבר מידי פשוטו ולומר שכוונתו ז"ל בסה"מ שחיברו אחר פי' המשנה, בענין הבאה והקרבה אבל בענין הקדושה בקדושתו עומד ואפילו בחו"ל ואינו נאכל אלא במומו שזה מן הנמנע הוא בדבריו מפני שלא בא לפרש אלא לסתום והטוען ואומר שנראה ונדחה הוא לפיכך אינו קרב אדרבה דחוי הוא מעיקרו כיון שלא נולד בארץ ודחוי מעיקרו לא הוי דחוי כדאיתא בפרק לולב וערבה ועוד ממה שכתב רבינו בכור שיצא לחו"ל ונפל בו מום מובהק ה"ז יותר על פי ג' בני אדם מכלל שאין דין בכור בהמה טהורה נוהג בחו"ל שאילו היה נוהג בחו"ל לא הוצרך לכתוב בכור שיצא לחו"ל אלא בכור של חו"ל בחו"ל ואין לומר שקדושת בכור היא קדושת הגוף ונוהגת אפילו בחו"ל שהרי במס' חלה שנינו בן אנטיגנוס העלה בכורות מבבל ולא קבלו ממנו מכלל שבכור חו"ל חול הוא ולמה לא קיבלו ממנו להאכל בתורת בכור ואם נאמר יכולין היו לקבל ממנו לאכילה אינו מן הדין שאין לך בכור שהוא בכור לאכילה ולא בכור להקרבה כי אם בכור בעל מום ואם נאמר שזה כבעל מום הוא, כיון שבא מחו"ל יאכלו במומו ולמה נמתין עד שיפול בו מום אין לך מום גדול ממום הפוסלו להקרבה לעולם שאין לך ממנו שעת הכושר ואם נאמר שבחו"ל הוא שעומד בקדושתו בלבד וכי יתכן שיהיו קדושים בחו"ל ובכניסתן לארץ תסתלק קדושתם ואדרבה מצינו בפירות חו"ל שנכנסו לארץ שחייבים בחלה ובמעשרות וכשיצאו לשם ר' עקיבא פוטר והלכה כמותו ועוד כיון שאין הכהן זוכה בבכור בהמה טהורה בחו"ל מה קדושה יש בו וממה שלא מנו הבכור בכלל עשרה דברים שהכהנים זוכין בהם בגבולין בפרק הזרוע ובפרק הגוזל קמא נראה שאין הכהן זוכה בבכור בהמה טמאה בחו"ל ועל זה לא כתב רבינו דינים לבכור חו"ל שכיון שאמר חולין לא הוצרך לדבר אחר בו ואותם המעשיות הנאמרים בתלמוד בארץ ישראל היו מה שנאמר במס' יו"ט רבי יהודה נשיאה הו"ל ההוא בוכרא שדריה לקמיה דרבי אמי ביו"ט בא"י היה שאין נשיא אלא בא"י וריש גלותא בבבל כדאמרינן בפ"ק דסנהדרין לא יסור שבט וכו' אלו ראשי גליות שבבבל וכו' ובפסחים בפרק אלו דברים הושיבוהו בראש ומינוהו נשיא עליהם ובפ"ק דשבת אמרו גמליאל ושמעון נהגו נשיאותן בפני הבית מאה שנה ואע"פ שכתוב שדריה לקמיה דרב אמי וקי"ל דכל רב מבבל י"ל שרב אמי עלה מבבל לא"י ואע"פ שנראה מסוף המעשה שבבבל היה י"ל שר' ירמיה ראה המעשה בא"י וירד וספר להם מה שהיה ועל זה שאמרו לו שהלכה כר' שמעון אמר מאן דהוא אזכה ואסק להתם ואגמרה לשמעתא מפומא דמרא. ולקמן אמרינן התם אמי ורדינאה חזי בוכרא דבי נשיאה הוה ור' אמי מדייני א"י הוה כדאמרינן בסוף פ"ק דסנהדרין דייני א"י רבי אמי ור' אסי ומעשה דרב מרי בר רחל שהובא בפ"ק דבכורות שהיה לו בהמות טהורות והיה מקנה אזניהם לגוים בא"י הוה. ואע"ג דאמרינן בפרק (החולק רב אשי אשכחיה) [החולץ רבא אכשריה] לרב מרי בר רחל וכו' ומינהו (רב) עם השוטרין בבבל מ"מ משקלא וטריא דתלמודא דאתמרא התם עלה דההיא דרב מרי בר רחל דאמרינן והא אמר רב יהודה מותר לאדם להטיל מום בבכור וכו' התם וכו' ש"מ שודאי בא"י היה המעשה שהרי בכור חו"ל אין לו עסק בקרבן כלל אפילו כשהמקדש קיים נמצא שכל המעשיות אינן כי אם בבכור הארץ בלבד או בבכור שיצא מארץ ישראל לחו"ל. והא דאמרינן בפ"ק דסנהדרין רבה בר חנה הוה נחית לבבל וכו' עד יתיר בכורות אל יתיר אין לומר על בבל הוא אומר לרבי שיתן לו רשות שיתיר שם בכורות דהא אסיקנא דלא מהניא רשותא אלא בעיירות של א"י העומדות על הגבולין בלבד ועליהם בקש רבי חייא שיתן לבן אחותו רשות לדון דרך הליכתו לבבל אבל בחו"ל אין רשות הנשיא מועלת אלא רשות ראש הגולה ועוד ראיה שכל דבר הנוהג בארץ ובחו"ל בפירוש שונין אותו במשנה או מבארים אותו בתלמוד כדתנן בבכורות מעשר בהמה נוהג בארץ ובחו"ל וכן בדיני זרוע והלחיים וראשית הגז ושלוח הקן בפירוש נמנו בשחיטת חולין שנוהגין בארץ ובחו"ל וכן כל ענין שנוהג בארץ ובחו"ל נשנה במשנה או נאמר בתלמוד כל שכן בחיבור רבינו ז"ל שכוונתו לבאר ולפתוח כל סתום, והוצרכנו להאריך ממה שעלה בידינו מדברי רבינו ומתלמוד שאין לך דין בכור בהמה טהורה בחו"ל כדי לסלק הטעות מכל וכל שאסור לקרות לחול קודש כמו שאסור לקרות לקודש חול עכ"ד. וע"ע להרב לח"מ ז"ל שפלפל בראיית הפסוק שהזכיר רבינו ולענ"ד נראה ידוע דרכו דרבינו שאינו חושש על זה ומביא הפסוק שישר בעיניו ושם הקשה ג"כ על רש"י בפי' החומש וכבר ידוע דבפי' החומש דרכו לפרש דרך הפשט:
+**ואח"כ** מצאתי להרב ישמעאל בן חכמון שכתב בפירושו למסכת יו"ט וז"ל טעות גדולה אירע בזה לבאים אחריו ז"ל עד שכתבו בהלכותיו שמצות הבכור נוהגת בארץ ובחו"ל לפי שראו שבפירוש המשנה פסק שבכור חו"ל אינו נאכל אלא במומו הטעו אותם ספרים שכתוב בהם שאינה נוהגת אלא בארץ ואין זה דעתו ז"ל אלא חזר בו ממה שכתב בפירוש המשנה שכיון שהוקש למעשר דגן שהוא מעשר שני ומעשר דגן של חו"ל אין בו קדושה כלל מנין תחול קדושה על הבכור בחו"ל ועוד הרי בפירוש כתב בסוף ספר המצוות שחיברו אחר פירוש המשנה שאין מצות בכור בהמה נוהג בחו"ל עיי"ש מצות [עשה] ע"ט ודבריו ז"ל קב ונקי ואין אדם יכול לדייק בהם להוציא דבר מידי פשוטו ולומר שכוונתו ז"ל בסה"מ שחיברו אחר פי' המשנה, בענין הבאה והקרבה אבל בענין הקדושה בקדושתו עומד ואפילו בחו"ל ואינו נאכל אלא במומו שזה מן הנמנע הוא בדבריו מפני שלא בא לפרש אלא לסתום והטוען ואומר שנראה ונדחה הוא לפיכך אינו קרב אדרבה דחוי הוא מעיקרו כיון שלא נולד בארץ ודחוי מעיקרו לא הוי דחוי כדאיתא בפרק לולב וערבה ועוד ממה שכתב רבינו בכור שיצא לחו"ל ונפל בו מום מובהק ה"ז יותר על פי ג' בני אדם מכלל שאין דין בכור בהמה טהורה נוהג בחו"ל שאילו היה נוהג בחו"ל לא הוצרך לכתוב בכור שיצא לחו"ל אלא בכור של חו"ל בחו"ל ואין לומר שקדושת בכור היא קדושת הגוף ונוהגת אפילו בחו"ל שהרי במס' חלה שנינו בן אנטיגנוס העלה בכורות מבבל ולא קבלו ממנו מכלל שבכור חו"ל חול הוא ולמה לא קיבלו ממנו להאכל בתורת בכור ואם נאמר יכולין היו לקבל ממנו לאכילה אינו מן הדין שאין לך בכור שהוא בכור לאכילה ולא בכור להקרבה כי אם בכור בעל מום ואם נאמר שזה כבעל מום הוא, כיון שבא מחו"ל יאכלו במומו ולמה נמתין עד שיפול בו מום אין לך מום גדול ממום הפוסלו להקרבה לעולם שאין לך ממנו שעת הכושר ואם נאמר שבחו"ל הוא שעומד בקדושתו בלבד וכי יתכן שיהיו קדושים בחו"ל ובכניסתן לארץ תסתלק קדושתם ואדרבה מצינו בפירות חו"ל שנכנסו לארץ שחייבים בחלה ובמעשרות וכשיצאו לשם ר' עקיבא פוטר והלכה כמותו ועוד כיון שאין הכהן זוכה בבכור בהמה טהורה בחו"ל מה קדושה יש בו וממה שלא מנו הבכור בכלל עשרה דברים שהכהנים זוכין בהם בגבולין בפרק הזרוע ובפרק הגוזל קמא נראה שאין הכהן זוכה בבכור בהמה טמאה בחו"ל ועל זה לא כתב רבינו דינים לבכור חו"ל שכיון שאמר חולין לא הוצרך לדבר אחר בו ואותם המעשיות הנאמרים בתלמוד בארץ ישראל היו מה שנאמר במס' יו"ט רבי יהודה נשיאה הו"ל ההוא בוכרא שדריה לקמיה דרבי אמי ביו"ט בא"י היה שאין נשיא אלא בא"י וריש גלותא בבבל כדאמרינן בפ"ק דסנהדרין לא יסור שבט וכו' אלו ראשי גליות שבבבל וכו' ובפסחים בפרק אלו דברים הושיבוהו בראש ומינוהו נשיא עליהם ובפ"ק דשבת אמרו גמליאל ושמעון נהגו נשיאותן בפני הבית מאה שנה ואע"פ שכתוב שדריה לקמיה דרב אמי וקי"ל דכל רב מבבל י"ל שרב אמי עלה מבבל לא"י ואע"פ שנראה מסוף המעשה שבבבל היה י"ל שר' ירמיה ראה המעשה בא"י וירד וספר להם מה שהיה ועל זה שאמרו לו שהלכה כר' שמעון אמר מאן דהוא אזכה ואסק להתם ואגמרה לשמעתא מפומא דמרא. ולקמן אמרינן התם אמי ורדינאה חזי בוכרא דבי נשיאה הוה ור' אמי מדייני א"י הוה כדאמרינן בסוף פ"ק דסנהדרין דייני א"י רבי אמי ור' אסי ומעשה דרב מרי בר רחל שהובא בפ"ק דבכורות שהיה לו בהמות טהורות והיה מקנה אזניהם לגוים בא"י הוה. ואע"ג דאמרינן בפרק (החולק רב אשי אשכחיה) [החולץ רבא אכשריה] לרב מרי בר רחל וכו' ומינהו (רב) עם השוטרין בבבל מ"מ משקלא וטריא דתלמודא דאתמרא התם עלה דההיא דרב מרי בר רחל דאמרינן והא אמר רב יהודה מותר לאדם להטיל מום בבכור וכו' התם וכו' ש"מ שודאי בא"י היה המעשה שהרי בכור חו"ל אין לו עסק בקרבן כלל אפילו כשהמקדש קיים נמצא שכל המעשיות אינן כי אם בבכור הארץ בלבד או בבכור שיצא מארץ ישראל לחו"ל. והא דאמרינן בפ"ק דסנהדרין רבה בר חנה הוה נחית לבבל וכו' עד יתיר בכורות אל יתיר אין לומר על בבל הוא אומר לרבי שיתן לו רשות שיתיר שם בכורות דהא אסיקנא דלא מהניא רשותא אלא בעיירות של א"י העומדות על הגבולין בלבד ועליהם בקש רבי חייא שיתן לבן אחותו רשות לדון דרך הליכתו לבבל אבל בחו"ל אין רשות הנשיא מועלת אלא רשות ראש הגולה ועוד ראיה שכל דבר הנוהג בארץ ובחו"ל בפירוש שונין אותו במשנה או מבארים אותו בתלמוד כדתנן בבכורות מעשר בהמה נוהג בארץ ובחו"ל וכן בדיני זרוע והלחיים וראשית הגז ושלוח הקן בפירוש נמנו בשחיטת חולין שנוהגין בארץ ובחו"ל וכן כל ענין שנוהג בארץ ובחו"ל נשנה במשנה או נאמר בתלמוד כל שכן בחיבור רבינו ז"ל שכוונתו לבאר ולפתוח כל סתום, והוצרכנו להאריך ממה שעלה בידינו מדברי רבינו ומתלמוד שאין לך דין בכור בהמה טהורה בחו"ל כדי לסלק הטעות מכל וכל שאסור לקרות לחול קודש כמו שאסור לקרות לקודש חול עכ"ד. וע"ע להרב לח"מ ז"ל שפלפל בראיית הפסוק שהזכיר רבינו ולענ"ד נראה ידוע דרכו דרבינו שאינו חושש על זה ומביא הפסוק שישר בעיניו ושם הקשה ג"כ על רש"י בפי' החומש וכבר ידוע דבפי' החומש דרכו לפרש דרך הפשט:
 
 
 
@@ -10623,7 +10444,7 @@ Version (He): Friedberg Edition (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Firstlings/r/4:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Firstlings/r/4:13:2)
 
 
-**ואין לנפלי בהמה פטירת רחם וכו'**עיין להרב לח"מ ז"ל:
+**ואין לנפלי בהמה פטירת רחם וכו'** עיין להרב לח"מ ז"ל:
 
 
 
@@ -10763,7 +10584,7 @@ Version (He): Friedberg Edition (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Firstlings/r/6:5:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Firstlings/r/6:5:3)
 
 
-**ומכח**כל האמור נראה לפרש דדין זה המציאו רבינו מדעתו על פי השורש השני שבספר המצוות כנ"ל ולכוונה זו כתב ויראה לי והוא נמשך דגם מטעם זה אינו לוקה ולפיכך שכתב אעיקר דבריו קאי שכתב שהמכר מפי השמועה ומ"ש עוד כמוכר חרמי כהנים ויפת תואר לא קאי אלא איראה לי שלא קנה לוקח שכ"כ להדיא פ"ח דהל' מלכים הל' ו' ולא אדין המלקות דהא ודאי אין לדמותן דזה לאו מבואר בתורה וזה מג"ש וכ"כ להדיא בספר המצוות לאוין רס"ג דהמוכר יפת תואר לוקה אף דהמל"מ ז"ל הקשה כן על רבינו והניחו בצ"ע ודברי אלה עיקרן מהפר"ח ז"ל עיין עליו אף שהוא ז"ל לא עמד בו עיין עליו. ומ"ש שם דנראה דרבינו חזר בו ממ"ש בספר המצוות מדלא מנה מלקות זה בילקו זרים פי"ט דהל' סנהדרין אינו מוכרח דכמה מלקיות השמיט שם דין לויים שלקחו מהביזה שכתב סוף שט"ז ומרובה בגדים פ"י דכלי המקדש ומקטיר בהמה טמאה פ"ה דאיסורי מזבח וכו' ובהכי יתורץ ההיא דמוכר ארץ ישראל לצמיתות ר"ה שי"ו ומוכר אמה העבריה בפ"ד דהל' עבדים שכתב רבינו שאין מעשיו מועילין ולא הזכיר המלקות ודין היפת תואר כנ"ל דכיון דעבר אמימרא דרחמנא פשיטא דלקי שוב ראיתי להמל"מ ז"ל פ"ח דמלוה ולוה ה"ה מי שהיה לו וכו' שכתב בשם מהר"ש יפה ז"ל שהכריח דהלכה כאביי וכו' וממ"ש רבינו סוף פ"ג מהל' גירושין עיי"ש ואין בידי זה הרב דלענ"ד אין הכרח משם על פי האמור ותו דאי פסק כאביי אמאי פסק בכל הני דלא מהני:
+**ומכח** כל האמור נראה לפרש דדין זה המציאו רבינו מדעתו על פי השורש השני שבספר המצוות כנ"ל ולכוונה זו כתב ויראה לי והוא נמשך דגם מטעם זה אינו לוקה ולפיכך שכתב אעיקר דבריו קאי שכתב שהמכר מפי השמועה ומ"ש עוד כמוכר חרמי כהנים ויפת תואר לא קאי אלא איראה לי שלא קנה לוקח שכ"כ להדיא פ"ח דהל' מלכים הל' ו' ולא אדין המלקות דהא ודאי אין לדמותן דזה לאו מבואר בתורה וזה מג"ש וכ"כ להדיא בספר המצוות לאוין רס"ג דהמוכר יפת תואר לוקה אף דהמל"מ ז"ל הקשה כן על רבינו והניחו בצ"ע ודברי אלה עיקרן מהפר"ח ז"ל עיין עליו אף שהוא ז"ל לא עמד בו עיין עליו. ומ"ש שם דנראה דרבינו חזר בו ממ"ש בספר המצוות מדלא מנה מלקות זה בילקו זרים פי"ט דהל' סנהדרין אינו מוכרח דכמה מלקיות השמיט שם דין לויים שלקחו מהביזה שכתב סוף שט"ז ומרובה בגדים פ"י דכלי המקדש ומקטיר בהמה טמאה פ"ה דאיסורי מזבח וכו' ובהכי יתורץ ההיא דמוכר ארץ ישראל לצמיתות ר"ה שי"ו ומוכר אמה העבריה בפ"ד דהל' עבדים שכתב רבינו שאין מעשיו מועילין ולא הזכיר המלקות ודין היפת תואר כנ"ל דכיון דעבר אמימרא דרחמנא פשיטא דלקי שוב ראיתי להמל"מ ז"ל פ"ח דמלוה ולוה ה"ה מי שהיה לו וכו' שכתב בשם מהר"ש יפה ז"ל שהכריח דהלכה כאביי וכו' וממ"ש רבינו סוף פ"ג מהל' גירושין עיי"ש ואין בידי זה הרב דלענ"ד אין הכרח משם על פי האמור ותו דאי פסק כאביי אמאי פסק בכל הני דלא מהני:
 
 
 
@@ -10854,7 +10675,7 @@ Version (He): Friedberg Edition (Segments: 51, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Firstlings/r/8:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Firstlings/r/8:4:2)
 
 
-**ומאי**דאפשר בזה הוא דהדבר מבואר דאם קראן אחד עשר דהיינו לעשירי ואחד עשר דומה ממש לקרא תשיעי לתשיעי ועשירי והיינו מה שהקשה בגמ' הא תו למה לי היינו הך וכו' וכיון שכן רבינו שביאר בקראן אחד עשר דהעשירי וחולין מעורבין זה בזה ממילא נשמע דהוא הדין והוא הטעם בקראן תשיעי ולכך מתחילה השוה בין קראן תשיעי לקראן עשירי לענין האכילה דחל עליהן קדושה לענין שאינן נאכלין אלא במומן ולא חש לשנטעה בדין גיזה ועבודה מפני שסמך למה שביאר אחרי זה בקראן עשירי דמעשר ושלמים מעורבין זה בזה דאז ודאי דלוקין עליהם ובדבר זה הוא חולק על פי' רש"י דס"ל דשניהם קרבין שלמים ורבינו ס"ל דכיון דבעי ליתן המתנות לכהן לא מפסדינן ליה בהכי וכדאמרן גבי שליח לתקוני שדרתיך וכו' ולכך גזר בכולן שיאכלו במומן ודו"ק כי נראה לענ"ד נכון:
+**ומאי** דאפשר בזה הוא דהדבר מבואר דאם קראן אחד עשר דהיינו לעשירי ואחד עשר דומה ממש לקרא תשיעי לתשיעי ועשירי והיינו מה שהקשה בגמ' הא תו למה לי היינו הך וכו' וכיון שכן רבינו שביאר בקראן אחד עשר דהעשירי וחולין מעורבין זה בזה ממילא נשמע דהוא הדין והוא הטעם בקראן תשיעי ולכך מתחילה השוה בין קראן תשיעי לקראן עשירי לענין האכילה דחל עליהן קדושה לענין שאינן נאכלין אלא במומן ולא חש לשנטעה בדין גיזה ועבודה מפני שסמך למה שביאר אחרי זה בקראן עשירי דמעשר ושלמים מעורבין זה בזה דאז ודאי דלוקין עליהם ובדבר זה הוא חולק על פי' רש"י דס"ל דשניהם קרבין שלמים ורבינו ס"ל דכיון דבעי ליתן המתנות לכהן לא מפסדינן ליה בהכי וכדאמרן גבי שליח לתקוני שדרתיך וכו' ולכך גזר בכולן שיאכלו במומן ודו"ק כי נראה לענ"ד נכון:
 
 
 
@@ -10935,7 +10756,7 @@ Version (He): Friedberg Edition (Segments: 31, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Festival%20Offering/r/1:1:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Festival%20Offering/r/1:1:4)
 
 
-**ולדידי**אני הצעיר בהרמנותיה דמרן הקדוש והטהור נראה לענ"ד פשוט דרבינו לא פסק כאביי, אלא כסוגיא דקידושין וכר' זירא דפ"ק דר"ה דאשה חייבת בשמחה כאיש וכ"כ בפירוש המשנה וכן נראה במ"ש לקמן פ"ב הל' ד' וז"ל כל שחייב בראיה חייב בחגיגה וכו' וכולם חייבים בשמחה חוץ מחרש שוטה וקטן וערל וטמא מפני שאינן אוכלים בקדשים וכו' ע"כ ומינה לנשים שאוכלים בקדשים הרי חיובם כאיש ממש וכ"כ הפר"ח ז"ל ובהכי ניחא שלא הזכיר רבינו שום חילוק באשה כלל וזו נראית דעת הסמ"ג ז"ל שהרי בעשין רכ"ז כתב והשמחה נוהגת באנשים ובנשים משא"כ בראיה וחגיגה גם בלאוין של"א לענין דלא תאחר לא חילק בין איש לאשה עיי"ש:
+**ולדידי** אני הצעיר בהרמנותיה דמרן הקדוש והטהור נראה לענ"ד פשוט דרבינו לא פסק כאביי, אלא כסוגיא דקידושין וכר' זירא דפ"ק דר"ה דאשה חייבת בשמחה כאיש וכ"כ בפירוש המשנה וכן נראה במ"ש לקמן פ"ב הל' ד' וז"ל כל שחייב בראיה חייב בחגיגה וכו' וכולם חייבים בשמחה חוץ מחרש שוטה וקטן וערל וטמא מפני שאינן אוכלים בקדשים וכו' ע"כ ומינה לנשים שאוכלים בקדשים הרי חיובם כאיש ממש וכ"כ הפר"ח ז"ל ובהכי ניחא שלא הזכיר רבינו שום חילוק באשה כלל וזו נראית דעת הסמ"ג ז"ל שהרי בעשין רכ"ז כתב והשמחה נוהגת באנשים ובנשים משא"כ בראיה וחגיגה גם בלאוין של"א לענין דלא תאחר לא חילק בין איש לאשה עיי"ש:
 
 
 
@@ -10954,7 +10775,7 @@ Version (He): Friedberg Edition (Segments: 31, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Festival%20Offering/r/1:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Festival%20Offering/r/1:3:2)
 
 
-**אם היו בידו קרבנות הראיה יביאם**לא ידעתי למה תלה שלמי שמחה בקרבנות הראיה ואם נאמר דקאי אשלמי שמחה היה לו לומר אם היו בידו קרבנות יביאם מאי הראיה ויותר נראה דאכולהו קאי שדינן שוה שלא יביא שוה כסף וכו':
+**אם היו בידו קרבנות הראיה יביאם** לא ידעתי למה תלה שלמי שמחה בקרבנות הראיה ואם נאמר דקאי אשלמי שמחה היה לו לומר אם היו בידו קרבנות יביאם מאי הראיה ויותר נראה דאכולהו קאי שדינן שוה שלא יביא שוה כסף וכו':
 
 
 
@@ -11107,7 +10928,7 @@ Version (He): Friedberg Edition (Segments: 31, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Festival%20Offering/r/2:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Festival%20Offering/r/2:10:2)
 
 
-**אלא יוצא בה**בדפוס מגדל עוז כתוב אבל יוצא בה:
+**אלא יוצא בה** בדפוס מגדל עוז כתוב אבל יוצא בה:
 
 
 
@@ -11195,7 +11016,7 @@ Version (He): Friedberg Edition (Segments: 31, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Festival%20Offering/r/3:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Festival%20Offering/r/3:6:2)
 
 
-**ומי שאינו יכול לשמוע**מדלא כתב מי שאינו שומע ש"מ שאינו חרש אלא שעתה אינו יכול לשמוע כגון שכואבים אזניו וכיוצא ועיין להרב לח"מ והפר"ח ז"ל:
+**ומי שאינו יכול לשמוע** מדלא כתב מי שאינו שומע ש"מ שאינו חרש אלא שעתה אינו יכול לשמוע כגון שכואבים אזניו וכיוצא ועיין להרב לח"מ והפר"ח ז"ל:
 
 
 
@@ -11214,7 +11035,7 @@ Version (He): Friedberg Edition (Segments: 31, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Festival%20Offering/r/3:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Festival%20Offering/r/3:7:2)
 
 
-**עוד**הקשה השיירי ז"ל משם הרב אחיו ז"ל לתירוץ ב' של מרן שכתב ולא עוד אלא שאפשר שר' יצחק לא לחלוק על רבי בא אתא אלא להוסיף וכו' דא"כ תתחזק יותר השגת הראב"ד דכיון דר"י מוסיף כך היה לו לפסוק וכו' עיי"ש. לענ"ד נראה דאין כאן קושיא דאף אם תמצי לומר דר' יצחק מודה מי האומר דרבי בא מודה לר"י וכיון דרבינו סבר כרבי בא דהטעם מפני התקיעות ולא מפני הבימה דהא ע"י פרקין היתה כמ"ש בהל' ד' וכמ"ש התוס' מעתה אין מקום לטעם הבימה אפילו כשחל להיות בשבת וכן כתב בס' צרור החיים ז"ל והוא האמת. ובס' כתב יד קדמון משם רבינו טודרוס הלוי מצאתי כתוב וז"ל להשגת הראב"ד א"א ואפילו יו"ט וכו' השגה זו איני מכיר דהא רבי חייא בר בא קאמר בירושלמי דמגילה מפני התקיעה וכדברי רבינו עכ"ל. וצ"ל דלא היתה בגירסתו של הראב"ד כן א"נ כפי' דברי מרן ז"ל ומה שהוסיף רבינו מפני התחינות הוא על פי מ"ש פ"ל דהלכות שבת הל' י"ב:
+**עוד** הקשה השיירי ז"ל משם הרב אחיו ז"ל לתירוץ ב' של מרן שכתב ולא עוד אלא שאפשר שר' יצחק לא לחלוק על רבי בא אתא אלא להוסיף וכו' דא"כ תתחזק יותר השגת הראב"ד דכיון דר"י מוסיף כך היה לו לפסוק וכו' עיי"ש. לענ"ד נראה דאין כאן קושיא דאף אם תמצי לומר דר' יצחק מודה מי האומר דרבי בא מודה לר"י וכיון דרבינו סבר כרבי בא דהטעם מפני התקיעות ולא מפני הבימה דהא ע"י פרקין היתה כמ"ש בהל' ד' וכמ"ש התוס' מעתה אין מקום לטעם הבימה אפילו כשחל להיות בשבת וכן כתב בס' צרור החיים ז"ל והוא האמת. ובס' כתב יד קדמון משם רבינו טודרוס הלוי מצאתי כתוב וז"ל להשגת הראב"ד א"א ואפילו יו"ט וכו' השגה זו איני מכיר דהא רבי חייא בר בא קאמר בירושלמי דמגילה מפני התקיעה וכדברי רבינו עכ"ל. וצ"ל דלא היתה בגירסתו של הראב"ד כן א"נ כפי' דברי מרן ז"ל ומה שהוסיף רבינו מפני התחינות הוא על פי מ"ש פ"ל דהלכות שבת הל' י"ב:
 
 
 
@@ -11268,7 +11089,7 @@ Version (He): Friedberg Edition (Segments: 90, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/1:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/1:3:2)
 
 
-**לא היו מקריבין את הפסח בבמת יחיד**בנוסח אחר מוסיף אלא בבמת צבור. ומ"ש
+**לא היו מקריבין את הפסח בבמת יחיד** בנוסח אחר מוסיף אלא בבמת צבור. ומ"ש
 
 
 ###### Maaseh Rokeach on Paschal Offering 1:3:3
@@ -11276,7 +11097,7 @@ Version (He): Friedberg Edition (Segments: 90, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/1:3:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/1:3:3)
 
 
-**לוקה**בנוסח אחר מוסיף כאילו הקריבן בשוק:
+**לוקה** בנוסח אחר מוסיף כאילו הקריבן בשוק:
 
 
 
@@ -11317,7 +11138,7 @@ Version (He): Friedberg Edition (Segments: 90, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/1:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/1:6:2)
 
 
-**ואחר כך**ט"ס הוא וצ"ל ואחר ששופכין. ומ"ש
+**ואחר כך** ט"ס הוא וצ"ל ואחר ששופכין. ומ"ש
 
 
 ###### Maaseh Rokeach on Paschal Offering 1:6:3
@@ -11677,7 +11498,7 @@ Version (He): Friedberg Edition (Segments: 90, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/5:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/5:2:2)
 
 
-**אבל מי שהיה טמא וכו'**ומרן ז"ל הביא דבריו שבפירוש המשנה שלא נאמר בו לשון כרת וכו' כוונתו שלא נאמר הכרת בפירוש דהא לא נפקא לן אלא מקרא דחטאו ישא ובג"ש דאילו חיוב כרת פשיטא דחייב כמ"ש בראש הפרק לפיכך חייבין עליו כרת. ובעיקר דבריו קשה טובא דבין לר' נחמן בין לרב ששת אלו חייבין דקתני מתני' קאי אמזיד מיהא ובגמרא קא מתמה שוגג ונאנס בני כרת נינהו עיי"ש ואין לנו בקושיא זאת אלא דברי הרב לח"מ ז"ל והרב ברכת הזבח ז"ל שכתבו דכל הך שקלא וטריא אינה אלא לר' נתן ור' חנינא אבל לרבי דקיי"ל כוותיה דשגג בראשון והזיד בשני חייב המשנה מתפרשת כפשטה עיין עליהם ובס' דינא דחיי ז"ל דף ט"ו האריך להקשות על רבינו דבגמרא אוקמוה כמאן דאמר מגדף היינו מברך את ה' ורבינו בפירוש המשנה ובפט"ו דסנהדרין פסק דמגדף היינו עובד ע"ז ולא מצא לו מענה ועם כי הדבר צריך ביאור נראה לענ"ד דמההיא דסנהדרין אין הכרח כלל עיין עליו:
+**אבל מי שהיה טמא וכו'** ומרן ז"ל הביא דבריו שבפירוש המשנה שלא נאמר בו לשון כרת וכו' כוונתו שלא נאמר הכרת בפירוש דהא לא נפקא לן אלא מקרא דחטאו ישא ובג"ש דאילו חיוב כרת פשיטא דחייב כמ"ש בראש הפרק לפיכך חייבין עליו כרת. ובעיקר דבריו קשה טובא דבין לר' נחמן בין לרב ששת אלו חייבין דקתני מתני' קאי אמזיד מיהא ובגמרא קא מתמה שוגג ונאנס בני כרת נינהו עיי"ש ואין לנו בקושיא זאת אלא דברי הרב לח"מ ז"ל והרב ברכת הזבח ז"ל שכתבו דכל הך שקלא וטריא אינה אלא לר' נתן ור' חנינא אבל לרבי דקיי"ל כוותיה דשגג בראשון והזיד בשני חייב המשנה מתפרשת כפשטה עיין עליהם ובס' דינא דחיי ז"ל דף ט"ו האריך להקשות על רבינו דבגמרא אוקמוה כמאן דאמר מגדף היינו מברך את ה' ורבינו בפירוש המשנה ובפט"ו דסנהדרין פסק דמגדף היינו עובד ע"ז ולא מצא לו מענה ועם כי הדבר צריך ביאור נראה לענ"ד דמההיא דסנהדרין אין הכרח כלל עיין עליו:
 
 
 
@@ -11762,7 +11583,7 @@ Version (He): Friedberg Edition (Segments: 90, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/6:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/6:2:2)
 
 
-**מפי השמועה למדו וכו'**בדפוס מגדל עוז כתוב מפי השמועה למדו שאותו י"ד שביעי שלהן היה ומ"ש מרן לנוסח השגת הראב"ד אבל סברת עצמו היא, כאן העתיק המבי"ט ז"ל בקרית ספר. והר"ח אבולעפיה ז"ל דף ע"ו הקשה על מ"ש מרן ז"ל סוף פ"ב דהל' ביאת מקדש דטמא מת אפילו טבל אין משלח קרבנותיו כמ"ש בהל' קרבן פסח ע"כ, דליתא דטמא שרץ יוכיח דאין שוחטין עליו קרבן פסח ומשלחין קרבנותיהם וטמא מת שטבל למה יגרע ושמשא ממילא ערבא וקרבן פסח גזירת הכתוב וצ"ע עכ"ל. ואיני רואה קושיא דמרן לא נחית אלא לדברי רבינו שכתב עד שיטהר משמע דאפי' טבל ואם תקשה גם לרבינו, רבינו ס"ל דגזירת הכתוב היא בטומאת מת ולא לענין פסח בלבד:
+**מפי השמועה למדו וכו'** בדפוס מגדל עוז כתוב מפי השמועה למדו שאותו י"ד שביעי שלהן היה ומ"ש מרן לנוסח השגת הראב"ד אבל סברת עצמו היא, כאן העתיק המבי"ט ז"ל בקרית ספר. והר"ח אבולעפיה ז"ל דף ע"ו הקשה על מ"ש מרן ז"ל סוף פ"ב דהל' ביאת מקדש דטמא מת אפילו טבל אין משלח קרבנותיו כמ"ש בהל' קרבן פסח ע"כ, דליתא דטמא שרץ יוכיח דאין שוחטין עליו קרבן פסח ומשלחין קרבנותיהם וטמא מת שטבל למה יגרע ושמשא ממילא ערבא וקרבן פסח גזירת הכתוב וצ"ע עכ"ל. ואיני רואה קושיא דמרן לא נחית אלא לדברי רבינו שכתב עד שיטהר משמע דאפי' טבל ואם תקשה גם לרבינו, רבינו ס"ל דגזירת הכתוב היא בטומאת מת ולא לענין פסח בלבד:
 
 
 
@@ -11858,7 +11679,7 @@ Version (He): Friedberg Edition (Segments: 90, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/6:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/6:13:2)
 
 
-**אבל אם נטמא בששי וכו'**ומרן ז"ל להשגת הראב"ד ז"ל כתב דמלתא פסיקתא נקט, אפשר עוד דבא להשמיענו דאף אם שחטו וזרקו עליו קודם הזאה וטבילה אף שטומאת התהום עיקרה על הספק אי נמי שספק אם נטמא בטומאת התהום קודם ההזאה או אחריה הרי הוא כנטמא בששי ולכך דייק רבינו לכתוב עד שיהיה טהור ודאי:
+**אבל אם נטמא בששי וכו'** ומרן ז"ל להשגת הראב"ד ז"ל כתב דמלתא פסיקתא נקט, אפשר עוד דבא להשמיענו דאף אם שחטו וזרקו עליו קודם הזאה וטבילה אף שטומאת התהום עיקרה על הספק אי נמי שספק אם נטמא בטומאת התהום קודם ההזאה או אחריה הרי הוא כנטמא בששי ולכך דייק רבינו לכתוב עד שיהיה טהור ודאי:
 
 
 
@@ -11910,7 +11731,7 @@ Version (He): Friedberg Edition (Segments: 90, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/7:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/7:8:2)
 
 
-**והנה**ראיתי להרמ"ז ז"ל בפירוש המשנה שכתב דכוונת רבינו במ"ש כאן ולכיוצא בהן מטמא מגע טומאות שהכוונה בטומאות מן המת כגון גולל ודופק ורביעית דם ורובע עצמות וכו' שפטורין בביאת מקדש כמ"ש פ"ג דביאת מקדש עיי"ש ובס' בית דוד נר"ו תמה עליו דאיך השוה למרן והרב לח"מ ז"ל כטועים והקשה עליו דא"כ כשכתב הני דטומאה יוצאה מגופן הו"ל לאשמועינן אינך נמי שאינן מחמת מת ואין טומאה יוצאה מגופן עיי"ש ואי מהא לא איריא דרבינו לאו כי רוכלא הוא ואשמועינן הנהו דטומאה יוצאה מגופן לרבותא דאפילו הני אם אכלו פטורין ואי קשיא הא קשיא דבפ"ז דנזירות הל' ו' כשמנה רבינו הטומאות שאין הנזיר מגלח עליהם כתב שהם מטמאין במגע ובמשא ובאהל ואם כוונת רבינו כאן לאלה הטומאות דוקא למה כתב מטמא מגע טומאות היה לו לומר מגע ומשא ואהל אי נמי טומאות סתם כיון דלא איירי אלא בהנך דמת דוקא ותו דאכתי דברי מרן ז"ל סתרי אהדדי.
+**והנה** ראיתי להרמ"ז ז"ל בפירוש המשנה שכתב דכוונת רבינו במ"ש כאן ולכיוצא בהן מטמא מגע טומאות שהכוונה בטומאות מן המת כגון גולל ודופק ורביעית דם ורובע עצמות וכו' שפטורין בביאת מקדש כמ"ש פ"ג דביאת מקדש עיי"ש ובס' בית דוד נר"ו תמה עליו דאיך השוה למרן והרב לח"מ ז"ל כטועים והקשה עליו דא"כ כשכתב הני דטומאה יוצאה מגופן הו"ל לאשמועינן אינך נמי שאינן מחמת מת ואין טומאה יוצאה מגופן עיי"ש ואי מהא לא איריא דרבינו לאו כי רוכלא הוא ואשמועינן הנהו דטומאה יוצאה מגופן לרבותא דאפילו הני אם אכלו פטורין ואי קשיא הא קשיא דבפ"ז דנזירות הל' ו' כשמנה רבינו הטומאות שאין הנזיר מגלח עליהם כתב שהם מטמאין במגע ובמשא ובאהל ואם כוונת רבינו כאן לאלה הטומאות דוקא למה כתב מטמא מגע טומאות היה לו לומר מגע ומשא ואהל אי נמי טומאות סתם כיון דלא איירי אלא בהנך דמת דוקא ותו דאכתי דברי מרן ז"ל סתרי אהדדי.
 
 
 ###### Maaseh Rokeach on Paschal Offering 7:8:3
@@ -11918,7 +11739,7 @@ Version (He): Friedberg Edition (Segments: 90, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/7:8:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/7:8:3)
 
 
-**לכך**יותר נראה ליישב דברי רבינו ומרן ז"ל דלא ליסתרו אהדדי וטפי עדיף והוא שבענין האכילה נמשך רבינו על הסוגייא דבכורות דמחלק בין טומאה יוצאה מגופו לאין יוצאה משא"כ לענין העבודה וההכנסה לעזרה דלא נפקא לן זה אלא מדברי ר' אליעזר ומיניה נשמע לת"ק וכי היכי דר"א פטר בכולן גם ת"ק נימא דמחייב בכולן דבענין זה לא חילקו בין טומאה יוצאה מגופן לאין יוצאה ומכל שכן דמתפיס לחומרא באיסור כרת עדיף והיכא דאתמר אתמר וכו' שבענין האכילה יש להקל שהרי מתחילתו לא בא אלא לאכילה כדתנן במתניתין וכמ"ש רבינו כאן והוא דבר בלתי אפשרי שהרי אריה הוא דרביע עליה לאכול משא"כ העבודה וכניסה לעזרה יכול הוא לימנות על הפסח ולא יכנס ולא יעבוד שהרי לא היה נכנס בכל פסח אלא איש אחד בעד כל בני החבורה כמ"ש רבינו לעיל ומשלחין אותו ביד אחד לשחוט עליהן ואין זה פלא שהרי טמא שרץ וכיוצא אף שעדיין לא העריב שמשן שוחטין עליהם ואוכלים ואילו לענין עבודה וכניסה לעזרה חייבים מיתה כמ"ש רבינו שם הל' ד' ופ"ג הל' י"ד אף דשמשא ממילא ערבא א"כ השכל מקבל דבר זה ונכון הוא וכן נראה שהבין המבי"ט ז"ל בקרית ספר עיין עליו:
+**לכך** יותר נראה ליישב דברי רבינו ומרן ז"ל דלא ליסתרו אהדדי וטפי עדיף והוא שבענין האכילה נמשך רבינו על הסוגייא דבכורות דמחלק בין טומאה יוצאה מגופו לאין יוצאה משא"כ לענין העבודה וההכנסה לעזרה דלא נפקא לן זה אלא מדברי ר' אליעזר ומיניה נשמע לת"ק וכי היכי דר"א פטר בכולן גם ת"ק נימא דמחייב בכולן דבענין זה לא חילקו בין טומאה יוצאה מגופן לאין יוצאה ומכל שכן דמתפיס לחומרא באיסור כרת עדיף והיכא דאתמר אתמר וכו' שבענין האכילה יש להקל שהרי מתחילתו לא בא אלא לאכילה כדתנן במתניתין וכמ"ש רבינו כאן והוא דבר בלתי אפשרי שהרי אריה הוא דרביע עליה לאכול משא"כ העבודה וכניסה לעזרה יכול הוא לימנות על הפסח ולא יכנס ולא יעבוד שהרי לא היה נכנס בכל פסח אלא איש אחד בעד כל בני החבורה כמ"ש רבינו לעיל ומשלחין אותו ביד אחד לשחוט עליהן ואין זה פלא שהרי טמא שרץ וכיוצא אף שעדיין לא העריב שמשן שוחטין עליהם ואוכלים ואילו לענין עבודה וכניסה לעזרה חייבים מיתה כמ"ש רבינו שם הל' ד' ופ"ג הל' י"ד אף דשמשא ממילא ערבא א"כ השכל מקבל דבר זה ונכון הוא וכן נראה שהבין המבי"ט ז"ל בקרית ספר עיין עליו:
 
 
 
@@ -12143,7 +11964,7 @@ Version (He): Friedberg Edition (Segments: 90, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/10:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/10:11:2)
 
 
-**וכן בשני שנאמר וכו'**בדפוס מגדל עוז נמחק כל זה:
+**וכן בשני שנאמר וכו'** בדפוס מגדל עוז נמחק כל זה:
 
 
 
@@ -12189,7 +12010,7 @@ Version (He): Friedberg Edition (Segments: 90, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/10:15:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Paschal%20Offering/r/10:15:4)
 
 
-**שכלל זה שנתפרשו במצרים**בדפוס מגדל עוז כתוב כלל זה שנאמר בפסח מצרים:
+**שכלל זה שנתפרשו במצרים** בדפוס מגדל עוז כתוב כלל זה שנאמר בפסח מצרים:
 
 
 
@@ -12284,7 +12105,7 @@ Version (He): Friedberg Edition (Segments: 67, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/1:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/1:10:2)
 
 
-**חוץ מן הבכור והמעשר**בדפוס מגדל עוז אין שם מן המעשר וכן בקרית ספר ז"ל:
+**חוץ מן הבכור והמעשר** בדפוס מגדל עוז אין שם מן המעשר וכן בקרית ספר ז"ל:
 
 
 
@@ -12303,7 +12124,7 @@ Version (He): Friedberg Edition (Segments: 67, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/1:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/1:13:2)
 
 
-**לפיכך אין לוקין עליה**וכן יש לתמוה על המבי"ט בקרית ספר ז"ל ובעיית הגמרא שם דף י"א היא סתם וודאי דהכוונה על הקדש מזבח וצ"ע:
+**לפיכך אין לוקין עליה** וכן יש לתמוה על המבי"ט בקרית ספר ז"ל ובעיית הגמרא שם דף י"א היא סתם וודאי דהכוונה על הקדש מזבח וצ"ע:
 
 
 
@@ -12325,7 +12146,7 @@ Version (He): Friedberg Edition (Segments: 67, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/2:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/2:1:2)
 
 
-**הוציא אמוריהן לחוץ וכו'**עיין מ"ש פ"א דפסולי המוקדשין הל' ל"ב ועיין להתוס' יו"ט פ"ק דמעילה והמל"מ הביא משם התוס' ז"ל דמעילה הוא דליכא אבל איסור מן התורה איכא ובאמת דהכי מוכח מהגמ' שם שאמרו מעילה הוא דליכא הא איסורה איכא:
+**הוציא אמוריהן לחוץ וכו'** עיין מ"ש פ"א דפסולי המוקדשין הל' ל"ב ועיין להתוס' יו"ט פ"ק דמעילה והמל"מ הביא משם התוס' ז"ל דמעילה הוא דליכא אבל איסור מן התורה איכא ובאמת דהכי מוכח מהגמ' שם שאמרו מעילה הוא דליכא הא איסורה איכא:
 
 
 
@@ -12440,7 +12261,7 @@ Version (He): Friedberg Edition (Segments: 67, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/3:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/3:3:2)
 
 
-**וכן אם יצא הדם וכו'**כ"כ בספ"א דפסולי המוקדשין ועיין מ"ש בפסקא הקודמת:
+**וכן אם יצא הדם וכו'** כ"כ בספ"א דפסולי המוקדשין ועיין מ"ש בפסקא הקודמת:
 
 
 
@@ -12503,7 +12324,7 @@ Version (He): Friedberg Edition (Segments: 67, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/3:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/3:12:2)
 
 
-**ועמ"ש**רבינו
+**ועמ"ש** רבינו
 
 
 ###### Maaseh Rokeach on Trespass 3:12:3
@@ -12511,7 +12332,7 @@ Version (He): Friedberg Edition (Segments: 67, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/3:12:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/3:12:3)
 
 
-**ויש לאדם להתנדב וכו'**הוא מגומגם דאמאי צריך להקדיש החלב כדי שינק הולד אף אם הולד הוא הקדש יכול לינק מבהמה של חולין דמה איסור יש בדבר ואפשר שזה היא כוונת הראב"ד ז"ל בהשגתו אף שדבריו אין מורין כוונה זו ומ"מ מ"ש מרן ז"ל בתירוץ ראשון נראה יותר לפי אמיתות הדין דלתירוץ שני אכתי תקשה למאי אצטריך כלל ודברי רבינו כפי' הרי"ף שהביא התוס' יו"ט ז"ל דילדו אחר שהוקדשו ודלא כהתוס' ורש"י שפי' שילדו קודם שהוקדשו דלדידהו מאי נפק"מ באחרים מתנדבים כן דקתני מתני' ולא בעליהן יחשבו בזה ואין שייך בהם דין וראיתי להרב קרית ספר שכתב בדעת רבינו שנולד קודם שיתקדש וכו' ולא ידעתי איך יתכן:
+**ויש לאדם להתנדב וכו'** הוא מגומגם דאמאי צריך להקדיש החלב כדי שינק הולד אף אם הולד הוא הקדש יכול לינק מבהמה של חולין דמה איסור יש בדבר ואפשר שזה היא כוונת הראב"ד ז"ל בהשגתו אף שדבריו אין מורין כוונה זו ומ"מ מ"ש מרן ז"ל בתירוץ ראשון נראה יותר לפי אמיתות הדין דלתירוץ שני אכתי תקשה למאי אצטריך כלל ודברי רבינו כפי' הרי"ף שהביא התוס' יו"ט ז"ל דילדו אחר שהוקדשו ודלא כהתוס' ורש"י שפי' שילדו קודם שהוקדשו דלדידהו מאי נפק"מ באחרים מתנדבים כן דקתני מתני' ולא בעליהן יחשבו בזה ואין שייך בהם דין וראיתי להרב קרית ספר שכתב בדעת רבינו שנולד קודם שיתקדש וכו' ולא ידעתי איך יתכן:
 
 
 
@@ -12640,7 +12461,7 @@ Version (He): Friedberg Edition (Segments: 67, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/5:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/5:7:2)
 
 
-**שאין נהנים בו**ע"כ ויש לתמוה על תמיהתו דכפי דברי רבי אבהו אמר ר' יוחנן שהביא הוא עצמו הרי יש ללמוד דאף דאייתי מעלמא לא נהנים ומכל שכן לפי דברי רבי יעקב ורב אשי וכמ"ש התוס' שם דקתני לאיסורה גבי הקדש וכו' וכן מצאתי להרב קרית ספר ז"ל וכבר קדמני התוס' יו"ט ז"ל בזה וס' בתי כהונה ז"ל גם בס' ברכת הזבח תמה על מרן ז"ל מכח דברי התוס' עיי"ש:
+**שאין נהנים בו** ע"כ ויש לתמוה על תמיהתו דכפי דברי רבי אבהו אמר ר' יוחנן שהביא הוא עצמו הרי יש ללמוד דאף דאייתי מעלמא לא נהנים ומכל שכן לפי דברי רבי יעקב ורב אשי וכמ"ש התוס' שם דקתני לאיסורה גבי הקדש וכו' וכן מצאתי להרב קרית ספר ז"ל וכבר קדמני התוס' יו"ט ז"ל בזה וס' בתי כהונה ז"ל גם בס' ברכת הזבח תמה על מרן ז"ל מכח דברי התוס' עיי"ש:
 
 
 
@@ -12692,7 +12513,7 @@ Version (He): Friedberg Edition (Segments: 67, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/5:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/5:14:2)
 
 
-**גם**מה שנסתפק המל"מ ז"ל בכלי שרת שניקבו או נשברו אם יהיה בהם דין מעילה וכו' לפי מ"ש התוס' בע"ז דף ל"ד ד"ה שאינו יוצא וכו' דחזרת כבשונות הו"ל בכלי אחר דפנים חדשות באו לכאן היה נראה דכ"ש כלי מתכות דצריך התכה אמנם האמת יורה דרכו דכיון שרבינו כתב פ"א דכלי המקדש דאין קדושתן מסתלקת מהן לעולם מעתה הדבר פשוט שמועלין בהם:
+**גם** מה שנסתפק המל"מ ז"ל בכלי שרת שניקבו או נשברו אם יהיה בהם דין מעילה וכו' לפי מ"ש התוס' בע"ז דף ל"ד ד"ה שאינו יוצא וכו' דחזרת כבשונות הו"ל בכלי אחר דפנים חדשות באו לכאן היה נראה דכ"ש כלי מתכות דצריך התכה אמנם האמת יורה דרכו דכיון שרבינו כתב פ"א דכלי המקדש דאין קדושתן מסתלקת מהן לעולם מעתה הדבר פשוט שמועלין בהם:
 
 
 
@@ -12747,7 +12568,7 @@ Version (He): Friedberg Edition (Segments: 67, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/6:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/6:7:2)
 
 
-**ואם נתנה לזה הגזבר וכו'**הלשון הוא מגומגם דלפי מ"ש בפירוש המשנה הכוונה היא שאחד נטלה מן ההקדש דנמצא שחסיר ההקדש ונתנה לגזבר וכן נראה מדברי מרן ז"ל וכיון שכן נראה דצ"ל ואם נתנה זה להגזבר וכו':
+**ואם נתנה לזה הגזבר וכו'** הלשון הוא מגומגם דלפי מ"ש בפירוש המשנה הכוונה היא שאחד נטלה מן ההקדש דנמצא שחסיר ההקדש ונתנה לגזבר וכן נראה מדברי מרן ז"ל וכיון שכן נראה דצ"ל ואם נתנה זה להגזבר וכו':
 
 
 
@@ -12799,7 +12620,7 @@ Version (He): Friedberg Edition (Segments: 67, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/7:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/7:1:2)
 
 
-**תן לי מאותו בשר**תיבת לי היא מיותרת:
+**תן לי מאותו בשר** תיבת לי היא מיותרת:
 
 
 ###### Maaseh Rokeach on Trespass 7:1:3
@@ -12848,7 +12669,7 @@ Version (He): Friedberg Edition (Segments: 67, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/7:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/7:7:2)
 
 
-**אלא**שראיתי לרבינו בפכ"א דהלכות מכירה הל' י"ט שכתב האומר לחבירו בית מביתי ושור משוורי אני מוכר לך נותן לו הקטן שבהם וכו' ולכאורה קשה טובא דמשוורי במ"ם משמע דגדול ובינוני קאמר כמ"ש כאן ובמעשה הקרבנות ואוקמתת הגמרא ג"כ היא (כ)בביתי ובשוורי בבי"ת ולא במ"ם עד שראיתי בס' ידי אליהו ז"ל בדף ק"ט שהגיה בפשיטות בדברי רבינו שצ"ל בבי"ת ובשוורי בבי"ת עיי"ש ואחרי המחילה לא כן אנכי עמדי דבגמרא אוקמוה לברייתא דבית בביתי הכי מכח דשאני לוקח דידו על התחתונה וקאמר השתא דאתית להכי אפילו תימא עלייה דגריעא יד בעל השטר על התחתונה א"כ מטעם זה גם בית מביתי במ"ם דבקדש יש בכללו גדול ובינוני נימא הכי מכח דידו על התחתונה ואין זה פלא לומר שזה דעתו של רבינו כיון שאין שום ביאור בשטר וידו על התחתונה ועוד אני אומר שהדברים ק"ו ומה בבית דבעלמא הגדול דוקא קאמר אפ"ה גבי לוקח אין לו אלא הקטן במ"ם דבעלמא לאו דוקא גדול לא כ"ש גבי לוקח ודו"ק כי נראה לענ"ד נכון:
+**אלא** שראיתי לרבינו בפכ"א דהלכות מכירה הל' י"ט שכתב האומר לחבירו בית מביתי ושור משוורי אני מוכר לך נותן לו הקטן שבהם וכו' ולכאורה קשה טובא דמשוורי במ"ם משמע דגדול ובינוני קאמר כמ"ש כאן ובמעשה הקרבנות ואוקמתת הגמרא ג"כ היא (כ)בביתי ובשוורי בבי"ת ולא במ"ם עד שראיתי בס' ידי אליהו ז"ל בדף ק"ט שהגיה בפשיטות בדברי רבינו שצ"ל בבי"ת ובשוורי בבי"ת עיי"ש ואחרי המחילה לא כן אנכי עמדי דבגמרא אוקמוה לברייתא דבית בביתי הכי מכח דשאני לוקח דידו על התחתונה וקאמר השתא דאתית להכי אפילו תימא עלייה דגריעא יד בעל השטר על התחתונה א"כ מטעם זה גם בית מביתי במ"ם דבקדש יש בכללו גדול ובינוני נימא הכי מכח דידו על התחתונה ואין זה פלא לומר שזה דעתו של רבינו כיון שאין שום ביאור בשטר וידו על התחתונה ועוד אני אומר שהדברים ק"ו ומה בבית דבעלמא הגדול דוקא קאמר אפ"ה גבי לוקח אין לו אלא הקטן במ"ם דבעלמא לאו דוקא גדול לא כ"ש גבי לוקח ודו"ק כי נראה לענ"ד נכון:
 
 
 
@@ -12881,7 +12702,7 @@ Version (He): Friedberg Edition (Segments: 67, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/8:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/8:5:2)
 
 
-**מכאן**עד תשלום הלשון הם דברי תלמידו הרב מאורו"ת **נתן אדאדי**זלל"ה. מ"ש מו"ר נשמתו עדן הם קושיות עצומות ואני אומר דאפשר דרבינו קשיתיה לשון המשנה דקתני דהיתירה אצבע שלא יבואו לידי מעילה ואם פירש יתירה עליה אצבע דוקא הרי עינינו הרואות דבמדידת מדת הבנין אין מקפידין אפילו על אצבעיים בין אמה לאמה ובפרט אם כדי ליטול שכרה דאין מקפידין אפילו באצבעיים בין אמה לאמה ואכתי יבאו לידי מעילה בזה התיקון ומכח זה פירש רבינו זלה"ה דהא דקתני היתירה עליה אצבע היינו בכל טפח וטפח דהיינו אמת משה שהיא בת ששה טפחים זה שנוטלין בה בת שבעה טפחים ואם לחשבון אותה אמה בגודלים דהיינו בת ד' גודלים יהיה אם אנו נותנין להם בעשרים גודלים שהם ה"א וכשאנו נוטלין מהם צריך ליטול באמה בת כ"ה גודלים ואם אותה אמה בת אצבעות דהיינו בת ה"א ושליש כמ"ש רש"י במנחות דף צ"ח וכשנוטלין מהם באמה בת שש אצבעות ושליש א"כ יהיה כשנותנין להם בבת אצבעות ונוטלין מהם בבת אצבעות יהיה לעשרים אצבעות יתר א' ומחצה וכשקצרים על חשבון הגודלים יגיע לעשרים כ"ד ומשהו ואותו משהו לא חייש ליה רבינו משום שהוא כל דהו ולפ"ז מה שאמרו יתירה על של משה ר"ל כטפח דהיינו של משה טפחה בת ה"א או ארבעה גודלים וזה טפחה שש אצבעות או ה' גודלים נמצא יתירה עליה אצבע בכל טפח אבל באורך שניהם שוים אבל בת ה' טפחים שנוטלים בה הם גדולים על ה' טפחים דשל משה בטפח וזה שכתב רבינו נוטלין מהם בבת ששה ר"ל דנקראת במנין הבנין כשנוטלים מהם בת ה' טפחים מה שכבר הם נתנו להם זהו נראה לענ"ד ודו"ק ואע"ג דאמר רב הונא בבכורות דף ל"ט אצבע שאמרו באותן ב' אמות דשושן הבירה הם בגודלים בדוקא ורבינו פסק כרבה שחולק עליה כמ"ש בהלכות ציצית עיי"ש:
+**מכאן** עד תשלום הלשון הם דברי תלמידו הרב מאורו"ת **נתן אדאדי** זלל"ה. מ"ש מו"ר נשמתו עדן הם קושיות עצומות ואני אומר דאפשר דרבינו קשיתיה לשון המשנה דקתני דהיתירה אצבע שלא יבואו לידי מעילה ואם פירש יתירה עליה אצבע דוקא הרי עינינו הרואות דבמדידת מדת הבנין אין מקפידין אפילו על אצבעיים בין אמה לאמה ובפרט אם כדי ליטול שכרה דאין מקפידין אפילו באצבעיים בין אמה לאמה ואכתי יבאו לידי מעילה בזה התיקון ומכח זה פירש רבינו זלה"ה דהא דקתני היתירה עליה אצבע היינו בכל טפח וטפח דהיינו אמת משה שהיא בת ששה טפחים זה שנוטלין בה בת שבעה טפחים ואם לחשבון אותה אמה בגודלים דהיינו בת ד' גודלים יהיה אם אנו נותנין להם בעשרים גודלים שהם ה"א וכשאנו נוטלין מהם צריך ליטול באמה בת כ"ה גודלים ואם אותה אמה בת אצבעות דהיינו בת ה"א ושליש כמ"ש רש"י במנחות דף צ"ח וכשנוטלין מהם באמה בת שש אצבעות ושליש א"כ יהיה כשנותנין להם בבת אצבעות ונוטלין מהם בבת אצבעות יהיה לעשרים אצבעות יתר א' ומחצה וכשקצרים על חשבון הגודלים יגיע לעשרים כ"ד ומשהו ואותו משהו לא חייש ליה רבינו משום שהוא כל דהו ולפ"ז מה שאמרו יתירה על של משה ר"ל כטפח דהיינו של משה טפחה בת ה"א או ארבעה גודלים וזה טפחה שש אצבעות או ה' גודלים נמצא יתירה עליה אצבע בכל טפח אבל באורך שניהם שוים אבל בת ה' טפחים שנוטלים בה הם גדולים על ה' טפחים דשל משה בטפח וזה שכתב רבינו נוטלין מהם בבת ששה ר"ל דנקראת במנין הבנין כשנוטלים מהם בת ה' טפחים מה שכבר הם נתנו להם זהו נראה לענ"ד ודו"ק ואע"ג דאמר רב הונא בבכורות דף ל"ט אצבע שאמרו באותן ב' אמות דשושן הבירה הם בגודלים בדוקא ורבינו פסק כרבה שחולק עליה כמ"ש בהלכות ציצית עיי"ש:
 
 
 
@@ -12900,7 +12721,7 @@ Version (He): Friedberg Edition (Segments: 67, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/8:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Trespass/r/8:6:2)
 
 
-**אבל לא יתנו מלח המקדש בחולין שלהן**דאי באוכלין חוץ לעזרה מילתא דפשיטא היא והרי יוצא ממה שהקדים ומ"ש עוד שם דמאותה סוגיא יש ללמוד דבאוכל קדשים קלים חוץ לעזרה לא הותר איני רואה פשיטות זה עיי"ש בגמרא:
+**אבל לא יתנו מלח המקדש בחולין שלהן** דאי באוכלין חוץ לעזרה מילתא דפשיטא היא והרי יוצא ממה שהקדים ומ"ש עוד שם דמאותה סוגיא יש ללמוד דבאוכל קדשים קלים חוץ לעזרה לא הותר איני רואה פשיטות זה עיי"ש בגמרא:
 
 
 
@@ -12954,7 +12775,7 @@ Version (He): Friedberg Edition (Segments: 57, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/1:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/1:2:2)
 
 
-**וכן שאר העבודות וכו'**אפשר דגם הם לעיכובא קאמר ומשטח לשון רבינו נראה דמדאורייתא קאמר:
+**וכן שאר העבודות וכו'** אפשר דגם הם לעיכובא קאמר ומשטח לשון רבינו נראה דמדאורייתא קאמר:
 
 
 
@@ -13082,7 +12903,7 @@ Version (He): Friedberg Edition (Segments: 57, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/2:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/2:3:2)
 
 
-**יפרוש ממנה בטבילה זו לשמה**משמע דאינו נטהר עד שיטבול לשם טהרת אותה טומאה אך מ"מ למה לא פי' כן גם בסתם כהן העובד בכל יום בפ"ה דביאת מקדש הל' ד' וצ"ל דמכ"ג נפקא וסמך וכו'.
+**יפרוש ממנה בטבילה זו לשמה** משמע דאינו נטהר עד שיטבול לשם טהרת אותה טומאה אך מ"מ למה לא פי' כן גם בסתם כהן העובד בכל יום בפ"ה דביאת מקדש הל' ד' וצ"ל דמכ"ג נפקא וסמך וכו'.
 
 
 ###### Maaseh Rokeach on Service on the Day of Atonement 2:3:3
@@ -13090,7 +12911,7 @@ Version (He): Friedberg Edition (Segments: 57, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/2:3:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/2:3:3)
 
 
-**אך**אכתי קשה דלפי מ"ש בהל' ביאת מקדש אינו רשאי ליכנס לעזרה עד שיטבול וכיון שכן איך כתב כאן שהוא רשאי לטבול אותה בחול כאילו הבחירה בידו וזה אינו וכן הקשה בספר עצמות יוסף ז"ל ותירץ דמצינו לשון רשאי בדברי רבינו שהוא חיוב בפ"ו דת"ת עיי"ש ולענ"ד נראה עוד דנקט רבינו לשון רשאי כלפי מה שהקדים דשאר טבילות הוו מן התורה מקרא דורחץ את בשרו כתב בזו לשון רשאי ר"ל מדין תורה וסמך על מ"ש בהל' ביאת מקדש:
+**אך** אכתי קשה דלפי מ"ש בהל' ביאת מקדש אינו רשאי ליכנס לעזרה עד שיטבול וכיון שכן איך כתב כאן שהוא רשאי לטבול אותה בחול כאילו הבחירה בידו וזה אינו וכן הקשה בספר עצמות יוסף ז"ל ותירץ דמצינו לשון רשאי בדברי רבינו שהוא חיוב בפ"ו דת"ת עיי"ש ולענ"ד נראה עוד דנקט רבינו לשון רשאי כלפי מה שהקדים דשאר טבילות הוו מן התורה מקרא דורחץ את בשרו כתב בזו לשון רשאי ר"ל מדין תורה וסמך על מ"ש בהל' ביאת מקדש:
 
 
 
@@ -13109,7 +12930,7 @@ Version (He): Friedberg Edition (Segments: 57, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/2:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/2:4:2)
 
 
-**ולקושיא**עצמית שהקשו המפרשים ז"ל לדברי הרב המגיד בהל' שבת שכתב שרבינו פסק כרב ביבי דקאמר בשלא הגיע לצירוף דא"כ למה לא פי' רבינו דאלה החתיכות של ברזל לא היו מחמין אותם הרבה עד שיגיעו לצירוף ואדרבה מדכתב שאין שבות במקדש זהו טעמו של אביי וכדי להליץ בעד הרב המגיד ז"ל נראה לענ"ד עם מ"ש התוס' שם דצירוף לא שייך אלא בכלים משא"כ בעששיות והשתא כוונת רב ביבי היא זו דעששיות עדיין לא הגיעו לצירוף עד שיעשו כלים ואין כאן צירוף דאורייתא ואם תאמר מדרבנן מיהא לגזור כבר ידוע דאין שבות במקדש אף שבאמת עדיין הוא מגומגם פסקיו של רבינו עיין עליו.
+**ולקושיא** עצמית שהקשו המפרשים ז"ל לדברי הרב המגיד בהל' שבת שכתב שרבינו פסק כרב ביבי דקאמר בשלא הגיע לצירוף דא"כ למה לא פי' רבינו דאלה החתיכות של ברזל לא היו מחמין אותם הרבה עד שיגיעו לצירוף ואדרבה מדכתב שאין שבות במקדש זהו טעמו של אביי וכדי להליץ בעד הרב המגיד ז"ל נראה לענ"ד עם מ"ש התוס' שם דצירוף לא שייך אלא בכלים משא"כ בעששיות והשתא כוונת רב ביבי היא זו דעששיות עדיין לא הגיעו לצירוף עד שיעשו כלים ואין כאן צירוף דאורייתא ואם תאמר מדרבנן מיהא לגזור כבר ידוע דאין שבות במקדש אף שבאמת עדיין הוא מגומגם פסקיו של רבינו עיין עליו.
 
 
 ###### Maaseh Rokeach on Service on the Day of Atonement 2:4:3
@@ -13117,7 +12938,7 @@ Version (He): Friedberg Edition (Segments: 57, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/2:4:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/2:4:3)
 
 
-**ודע**שנתעוררו המפרשים ז"ל בטבילה ראשונה שהיתה בחיל כמ"ש רבינו לעיל אם היו מטילין העששיות או לא דהשבות לא הותר אלא בבית המקדש אבל חוץ לא והן אמת שזאת הטבילה היתה על שער המים שבפתח העזרה וקי"ל גגין ועליות לא נתקדשו אך לענין זה נראה פשוט דלא חשו חז"ל והתירו דלא גרע מסתם חולה דהותר לו שבות דרבנן בשבת ולכוונה זו אפשר שהעתיק רבינו חולה במקום אסטניס האמור במשנה כנז"ל אך מה שצ"ע הוא הטלת החמין שהזכיר רבינו אם יש בו משום שבות או לא והרדב"ז ז"ל בראשונות סי' רצ"ה צידד בזה ולא יכול להחליט הדבר לדעת רבינו עיין עליו אך האמת נראה שיותר מתחמם המקוה בעששיות מהמים חמין מבערב ובפרט אם היו צריכים לחממו חמשה פעמים ואפילו את"ל שאין איסור במים החמין מ"מ העששיות עדיפי והכל לפי הענין:
+**ודע** שנתעוררו המפרשים ז"ל בטבילה ראשונה שהיתה בחיל כמ"ש רבינו לעיל אם היו מטילין העששיות או לא דהשבות לא הותר אלא בבית המקדש אבל חוץ לא והן אמת שזאת הטבילה היתה על שער המים שבפתח העזרה וקי"ל גגין ועליות לא נתקדשו אך לענין זה נראה פשוט דלא חשו חז"ל והתירו דלא גרע מסתם חולה דהותר לו שבות דרבנן בשבת ולכוונה זו אפשר שהעתיק רבינו חולה במקום אסטניס האמור במשנה כנז"ל אך מה שצ"ע הוא הטלת החמין שהזכיר רבינו אם יש בו משום שבות או לא והרדב"ז ז"ל בראשונות סי' רצ"ה צידד בזה ולא יכול להחליט הדבר לדעת רבינו עיין עליו אך האמת נראה שיותר מתחמם המקוה בעששיות מהמים חמין מבערב ובפרט אם היו צריכים לחממו חמשה פעמים ואפילו את"ל שאין איסור במים החמין מ"מ העששיות עדיפי והכל לפי הענין:
 
 
 
@@ -13232,7 +13053,7 @@ Version (He): Friedberg Edition (Segments: 57, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/3:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/3:5:2)
 
 
-**יחזור ומזה מדם השעיר ועל הפרוכת**בדפוס מגדל עוז כתוב על הכפורת:
+**יחזור ומזה מדם השעיר ועל הפרוכת** בדפוס מגדל עוז כתוב על הכפורת:
 
 
 
@@ -13259,7 +13080,7 @@ Version (He): Friedberg Edition (Segments: 57, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/3:7:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/3:7:3)
 
 
-**אך**ראיתי להמבי"ט ז"ל בקרית ספר שכתב וז"ל ואם כשל כחו בדרך וצריך לאכול אוכל כיון דכתיב ושלח ביד איש עתי המדברה אם כשל כחו ולא יוכל לשלחו מעכב כפרתן של ישראל הילכך דחי ענוי יום הכיפורים דקדק ז"ל לשון כשלון כח שהזכיר רבינו אך הילפותא שעשה לא הוזכרה בדברי חז"ל והוא דבר תמוה להמציא מדעתינו שום דרשא שלא הוזכרה בשום מקום ובפרט להקל ומכל שכן דתקשה עליה קושית הפר"ח להדיא ואי משום דלא יוכל לשלחו הא לא איריא דהרי דעת חכמים בגמרא דאם חלה משלחו ביד אחר ואין כאן עכוב כפרה לישראל ותו דבגמ' ילפי דאפילו בשבת ואפילו בטומאה מהך קרא ואם איתא לילפו הא נמי דלא הוזהר על הענוי. וראיתי להסמ"ג ז"ל (לאוין כ"ט) [עשין ר"ט] שהביא ההיא דאינו דומה מי שיש לו פת בסלו האמור בירושלמי וההיא דמעולם לא הוצרך אדם לכך האמור בתלמודא דידן ולפי דברי הפר"ח אינו כן עיין עליו דיותר טוב ליישב דלא נפלוג אגמרא דידן אירושלמי ומ"ש בספרי רבינו
+**אך** ראיתי להמבי"ט ז"ל בקרית ספר שכתב וז"ל ואם כשל כחו בדרך וצריך לאכול אוכל כיון דכתיב ושלח ביד איש עתי המדברה אם כשל כחו ולא יוכל לשלחו מעכב כפרתן של ישראל הילכך דחי ענוי יום הכיפורים דקדק ז"ל לשון כשלון כח שהזכיר רבינו אך הילפותא שעשה לא הוזכרה בדברי חז"ל והוא דבר תמוה להמציא מדעתינו שום דרשא שלא הוזכרה בשום מקום ובפרט להקל ומכל שכן דתקשה עליה קושית הפר"ח להדיא ואי משום דלא יוכל לשלחו הא לא איריא דהרי דעת חכמים בגמרא דאם חלה משלחו ביד אחר ואין כאן עכוב כפרה לישראל ותו דבגמ' ילפי דאפילו בשבת ואפילו בטומאה מהך קרא ואם איתא לילפו הא נמי דלא הוזהר על הענוי. וראיתי להסמ"ג ז"ל (לאוין כ"ט) [עשין ר"ט] שהביא ההיא דאינו דומה מי שיש לו פת בסלו האמור בירושלמי וההיא דמעולם לא הוצרך אדם לכך האמור בתלמודא דידן ולפי דברי הפר"ח אינו כן עיין עליו דיותר טוב ליישב דלא נפלוג אגמרא דידן אירושלמי ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on Service on the Day of Atonement 3:7:4
@@ -13267,7 +13088,7 @@ Version (He): Friedberg Edition (Segments: 57, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/3:7:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/3:7:4)
 
 
-**ומקטירן**בהגהות כתב יד להרמ"ע מפאנו ז"ל כתוב שצ"ל להקטירן:
+**ומקטירן** בהגהות כתב יד להרמ"ע מפאנו ז"ל כתוב שצ"ל להקטירן:
 
 
 
@@ -13308,7 +13129,7 @@ Version (He): Friedberg Edition (Segments: 57, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/4:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/4:1:2)
 
 
-**ורש"י**פי' דאיכא חולשא דכ"ג שהרי עליו לבדו הוא מוטל וצריך להשכים יותר הפשט דבריו לא יקשה עלינו שהרי אפשר לפרשם כמו שפי' ר"י בתוס' דכיון שעליו לבדו מוטל כל עבודת היום צריך להשכים יותר לתרומת המזבח כדי שתכף שיאיר המזרח יוכל להתחיל בעבודתו וימצא מנוח בין עבודה לעבודה כיון שעדיין יש שהות ביום. תדע שכן הוא דעתו של רש"י ז"ל שהרי לא כתבו בו בתוס' ובקונטרס פי' וכו' כמנהג לכתוב כשהם חלוקין על פירושו. גם בתחילת דבריהם כשאמרו משמע דאפילו תרומת הדשן וכו' אינה כשרה אלא בו לא כתבו שכן נראה מפירוש רש"י ז"ל אלמא דתוס' נמי מפרשי למלתיה דרש"י כמו שפירשנו וכ"כ הרמב"ן ז"ל בס' המלחמות וז"ל ואל ישבש עליך דעתך מ"ש בפ"ק ביום הכיפורים דאיכא חולשא דכ"ג עבדינן מחצות שכן פירושו מתוך שהעבודות המוטלות על כ"ג מרובות תורמין מחצות כדי שלא יאיר פני מזרח ונהיה עדיין צריכין לתרום המזבח ונמצא טרחו של כ"ג מתרבה שהעבודות יהיו תכופות עליו לפיכך תורמין קודם לכאן ולכשיאיר מזרח מיד טריד כ"ג לבית הטבילה ולא יהיה היום קצר והמלאכה מרובה וכו'.
+**ורש"י** פי' דאיכא חולשא דכ"ג שהרי עליו לבדו הוא מוטל וצריך להשכים יותר הפשט דבריו לא יקשה עלינו שהרי אפשר לפרשם כמו שפי' ר"י בתוס' דכיון שעליו לבדו מוטל כל עבודת היום צריך להשכים יותר לתרומת המזבח כדי שתכף שיאיר המזרח יוכל להתחיל בעבודתו וימצא מנוח בין עבודה לעבודה כיון שעדיין יש שהות ביום. תדע שכן הוא דעתו של רש"י ז"ל שהרי לא כתבו בו בתוס' ובקונטרס פי' וכו' כמנהג לכתוב כשהם חלוקין על פירושו. גם בתחילת דבריהם כשאמרו משמע דאפילו תרומת הדשן וכו' אינה כשרה אלא בו לא כתבו שכן נראה מפירוש רש"י ז"ל אלמא דתוס' נמי מפרשי למלתיה דרש"י כמו שפירשנו וכ"כ הרמב"ן ז"ל בס' המלחמות וז"ל ואל ישבש עליך דעתך מ"ש בפ"ק ביום הכיפורים דאיכא חולשא דכ"ג עבדינן מחצות שכן פירושו מתוך שהעבודות המוטלות על כ"ג מרובות תורמין מחצות כדי שלא יאיר פני מזרח ונהיה עדיין צריכין לתרום המזבח ונמצא טרחו של כ"ג מתרבה שהעבודות יהיו תכופות עליו לפיכך תורמין קודם לכאן ולכשיאיר מזרח מיד טריד כ"ג לבית הטבילה ולא יהיה היום קצר והמלאכה מרובה וכו'.
 
 
 ###### Maaseh Rokeach on Service on the Day of Atonement 4:1:3
@@ -13316,7 +13137,7 @@ Version (He): Friedberg Edition (Segments: 57, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/4:1:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/4:1:3)
 
 
-**וכתב**הרמב"ן ז"ל שם שדישון המנורה ג"כ כשר בכל כהן היינו דישון חמש נרות והטבת נרות של שחר שצריכה כ"ג הוא שנותן שמן אחר ופתילות אחרות וכן אם כבה נר מערבי שמדליקו וכו' וזה לפי שדישון המנורה אינה עבודה אלא מכשירי עבודה כדישון המזבח וכו' אלא שרש"י ז"ל מפרש דהטבה זו של שחר היינו דישון וכו' ע"כ אלמא לרש"י צריכה כ"ג וכן הוא דעת הסמ"ג שכתב בסדר עבודת היום ואח"כ נכנס להיכל ומטיב חמש נרות ומקטיר קטורת וכו' עכ"ל ועיין עוד להפר"ח ז"ל:
+**וכתב** הרמב"ן ז"ל שם שדישון המנורה ג"כ כשר בכל כהן היינו דישון חמש נרות והטבת נרות של שחר שצריכה כ"ג הוא שנותן שמן אחר ופתילות אחרות וכן אם כבה נר מערבי שמדליקו וכו' וזה לפי שדישון המנורה אינה עבודה אלא מכשירי עבודה כדישון המזבח וכו' אלא שרש"י ז"ל מפרש דהטבה זו של שחר היינו דישון וכו' ע"כ אלמא לרש"י צריכה כ"ג וכן הוא דעת הסמ"ג שכתב בסדר עבודת היום ואח"כ נכנס להיכל ומטיב חמש נרות ומקטיר קטורת וכו' עכ"ל ועיין עוד להפר"ח ז"ל:
 
 
 ###### Maaseh Rokeach on Service on the Day of Atonement 4:1:4
@@ -13356,7 +13177,7 @@ Version (He): Friedberg Edition (Segments: 57, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/4:1:8](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/4:1:8)
 
 
-**ולא יהיו עוברי דרכים**כן הוא לשון הגמרא ופירש"י ז"ל עוברי דרכים מתפללים שלא ירדו ולא ידעתי מאין בא להם הוספה זו דהא ודאי נראה שאינו אמת שהרי הכהן גדול היה מתפלל סתם דמשמע שמעולם לא תכנס וכעת צל"ע:
+**ולא יהיו עוברי דרכים** כן הוא לשון הגמרא ופירש"י ז"ל עוברי דרכים מתפללים שלא ירדו ולא ידעתי מאין בא להם הוספה זו דהא ודאי נראה שאינו אמת שהרי הכהן גדול היה מתפלל סתם דמשמע שמעולם לא תכנס וכעת צל"ע:
 
 
 
@@ -13375,7 +13196,7 @@ Version (He): Friedberg Edition (Segments: 57, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/4:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/4:2:2)
 
 
-**ועומד**שכתב רבינו הכוונה כדי שישים אל לבו לבא דרך אלכסון ולא בשוה מהטעם האמור ולפי האמור אם הוא אמת הנה מקום לתרץ השגת הרשב"א ז"ל שאיך כתב רבינו בין המזבח והמנורה הלא לא היו מכוונים כמ"ש פ"ג דבית הבחירה עיי"ש אך כוונת רבינו שבאותו צד שבין המזבח והמנורה היה בא באלכסון כאמור כלומר באותו האויר ובזה יתיישבו רוב דברי רבינו ככולם ממה שהקשו עליו הגאונים הגם דלההיא דחוץ מן האחרונה וכו' עדיין צריך ישוב דמ"ש וכו' והאמת עד לעצמו דמלשון רבינו בפ"ה דמעשה הקרבנות הל' י"ד מוכח שיותר נראה לומר שהיה בא מצד הדרום ופוגע תחילה בקרן מערבית דרומי ושוב בא לו לקרן דרומית מזרחי ומשם מתחיל להזות בקרן צפונית מזרחי ושוב בקרן צפונית מערבי ושוב מערבית דרומי והכל שלא בהולכה אלא מגביה ידו ומזה ונמצא ששום אחת לא היתה לפניו כי אם זו בקרן דרומית מזרחי ולשון בין המזבח למנורה הכוונה באותו אויר וכמ"ש הפר"ח ז"ל ודע שבסדר הנחת מזבח הזהב ראיתי בס' חנוכת הבית שסידר ציור הבית וכל כליה וסדר הארון שהוא נוטה יותר לדרום מן הצפון שהרי לא כיון אמצעו נגד פתח ההיכל ממש אלא משוך קצת ולא ידעתי מנין לו שהרי בגמ' אמרו להדיא באמצע הוה קאי ורבינו ג"כ העתיק מכוון בין הצפון לדרום:
+**ועומד** שכתב רבינו הכוונה כדי שישים אל לבו לבא דרך אלכסון ולא בשוה מהטעם האמור ולפי האמור אם הוא אמת הנה מקום לתרץ השגת הרשב"א ז"ל שאיך כתב רבינו בין המזבח והמנורה הלא לא היו מכוונים כמ"ש פ"ג דבית הבחירה עיי"ש אך כוונת רבינו שבאותו צד שבין המזבח והמנורה היה בא באלכסון כאמור כלומר באותו האויר ובזה יתיישבו רוב דברי רבינו ככולם ממה שהקשו עליו הגאונים הגם דלההיא דחוץ מן האחרונה וכו' עדיין צריך ישוב דמ"ש וכו' והאמת עד לעצמו דמלשון רבינו בפ"ה דמעשה הקרבנות הל' י"ד מוכח שיותר נראה לומר שהיה בא מצד הדרום ופוגע תחילה בקרן מערבית דרומי ושוב בא לו לקרן דרומית מזרחי ומשם מתחיל להזות בקרן צפונית מזרחי ושוב בקרן צפונית מערבי ושוב מערבית דרומי והכל שלא בהולכה אלא מגביה ידו ומזה ונמצא ששום אחת לא היתה לפניו כי אם זו בקרן דרומית מזרחי ולשון בין המזבח למנורה הכוונה באותו אויר וכמ"ש הפר"ח ז"ל ודע שבסדר הנחת מזבח הזהב ראיתי בס' חנוכת הבית שסידר ציור הבית וכל כליה וסדר הארון שהוא נוטה יותר לדרום מן הצפון שהרי לא כיון אמצעו נגד פתח ההיכל ממש אלא משוך קצת ולא ידעתי מנין לו שהרי בגמ' אמרו להדיא באמצע הוה קאי ורבינו ג"כ העתיק מכוון בין הצפון לדרום:
 
 
 
@@ -13408,7 +13229,7 @@ Version (He): Friedberg Edition (Segments: 57, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/5:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/5:8:2)
 
 
-**ויקטיר קטורת וכו'**וידוע דאחר החפינה תבא ההקטרה ודו"ק:
+**ויקטיר קטורת וכו'** וידוע דאחר החפינה תבא ההקטרה ודו"ק:
 
 
 
@@ -13427,7 +13248,7 @@ Version (He): Friedberg Edition (Segments: 57, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/5:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Service%20on%20the%20Day%20of%20Atonement/r/5:11:2)
 
 
-**נמצא מכל מקום שנתן מדם הפר ואחריו מדם השעיר**א"כ מוכרח דבעי ראשון ושני וראשון וכמ"ש בגמרא. שוב ראיתי בדפוס מגדל עוז שנכפלה חלוקה זו של ונותן מן השני שני פעמים וא"כ ודאי שהוא טעות סופר. אך ראיתי להרדב"ז ז"ל שנדפס מחדש בחלק שני סי' רכ"א שנשאל על לשון זה והוא השיב וקיים גירסתינו ושרבינו ס"ל דבעי ארבעה מתנות כדי שתהא מתנה מבוררת ע"פ דברי רבא התם עיין עליו:
+**נמצא מכל מקום שנתן מדם הפר ואחריו מדם השעיר** א"כ מוכרח דבעי ראשון ושני וראשון וכמ"ש בגמרא. שוב ראיתי בדפוס מגדל עוז שנכפלה חלוקה זו של ונותן מן השני שני פעמים וא"כ ודאי שהוא טעות סופר. אך ראיתי להרדב"ז ז"ל שנדפס מחדש בחלק שני סי' רכ"א שנשאל על לשון זה והוא השיב וקיים גירסתינו ושרבינו ס"ל דבעי ארבעה מתנות כדי שתהא מתנה מבוררת ע"פ דברי רבא התם עיין עליו:
 
 
 
@@ -13558,7 +13379,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/1:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/1:6:2)
 
 
-**אלא להחמיר**כגון ששחט ע"מ לזרוק דמו אחר שתשקע החמה הויא מחשבתו מחשבה והזבח פיגול ע"כ נראה דזה הפי' לא קאי אדעת רבינו שהרי רבינו ביארו להדיא דאפילו משכה הקטן והביאה לצפון לא מהני ותו דבפי"ד הל' ב' פסק רבינו לענין פיגול דאין המחשבה מועלת אלא ממי שהוא ראוי לעבודה עיי"ש וכיון שכן הקטן שאינו ראוי לעבודה אין בו כח לפגל. אכן אכתי אפשר דאתי גם לדעת רבינו וזה ע"פ מ"ש התוס' דעד כאן לא אמרו דאפילו מחשבתו ניכרת וכו' אלא בדבר שיש להסתפק בו כגון הא דמשכה מדרום לצפון דאפשר שלא נתכוון למעשה העולה אלא שלא נתקן לו אותו מקום ולכך שינה אבל בידוע בודאי כגון הא דמחשבה לאחר שתשקע החמה פשיטא דמהני וההיא דפי"ד נמי ידוע דהקטן פסול לעבודה אך לשחיטה שכשרה בזרים ובטמאים אפשר שגם הקטן מפגל אלא דאעיקרא דדינא קשיא דבקטן בעינן מחשבתו ניכרת מתוך מעשיו ובמחשבה זו דע"מ לזרוק דמו לאחר שתשקע החמה אין כאן מעשה וכן הקשה הרב לח"מ הביאו המל"מ ז"ל שם:
+**אלא להחמיר** כגון ששחט ע"מ לזרוק דמו אחר שתשקע החמה הויא מחשבתו מחשבה והזבח פיגול ע"כ נראה דזה הפי' לא קאי אדעת רבינו שהרי רבינו ביארו להדיא דאפילו משכה הקטן והביאה לצפון לא מהני ותו דבפי"ד הל' ב' פסק רבינו לענין פיגול דאין המחשבה מועלת אלא ממי שהוא ראוי לעבודה עיי"ש וכיון שכן הקטן שאינו ראוי לעבודה אין בו כח לפגל. אכן אכתי אפשר דאתי גם לדעת רבינו וזה ע"פ מ"ש התוס' דעד כאן לא אמרו דאפילו מחשבתו ניכרת וכו' אלא בדבר שיש להסתפק בו כגון הא דמשכה מדרום לצפון דאפשר שלא נתכוון למעשה העולה אלא שלא נתקן לו אותו מקום ולכך שינה אבל בידוע בודאי כגון הא דמחשבה לאחר שתשקע החמה פשיטא דמהני וההיא דפי"ד נמי ידוע דהקטן פסול לעבודה אך לשחיטה שכשרה בזרים ובטמאים אפשר שגם הקטן מפגל אלא דאעיקרא דדינא קשיא דבקטן בעינן מחשבתו ניכרת מתוך מעשיו ובמחשבה זו דע"מ לזרוק דמו לאחר שתשקע החמה אין כאן מעשה וכן הקשה הרב לח"מ הביאו המל"מ ז"ל שם:
 
 
 
@@ -13681,7 +13502,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/1:36:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/1:36:2)
 
 
-**עוד**הקשה מרן ז"ל מדתנן הציץ מרצה על טומאת הדם ומשמע מדאורייתא טמא הדם מדקתני הציץ מרצה וצ"ע ע"כ והרב לח"מ ז"ל תמה עליו דמי אלימא מברייתא דעל מה הציץ מרצה על וכו' (דאיתא התם בפסחים) שתירצו שם מדרבנן ואע"ג דהזכירו שם הרצאת הציץ ע"כ. ולענ"ד נראה דאין צורך לזה שהדברים מבוארים מעצמן ממ"ש רבינו בפירוש המשנה שם וז"ל ואח"כ נודע שהוא טמא ר"ל הדם שנטמא ועוד יתבאר זה בסוף עדיות כי דם קדשים אינו נטמא וכי זה הדבר כלו הנמצא בטומאת הדם היא משנה ראשונה וכו' ע"כ וכ"כ בסוף עדיות להדיא דהך מתני' נשנית קודם עדותו של ר' יוסי בן יועזר וכו' ופשוט וכן פסק להדיא בסוף פ"י דטומאת אוכלין דכל משקה בית המטבחים אינו מקבל טומאה כלל עיי"ש:
+**עוד** הקשה מרן ז"ל מדתנן הציץ מרצה על טומאת הדם ומשמע מדאורייתא טמא הדם מדקתני הציץ מרצה וצ"ע ע"כ והרב לח"מ ז"ל תמה עליו דמי אלימא מברייתא דעל מה הציץ מרצה על וכו' (דאיתא התם בפסחים) שתירצו שם מדרבנן ואע"ג דהזכירו שם הרצאת הציץ ע"כ. ולענ"ד נראה דאין צורך לזה שהדברים מבוארים מעצמן ממ"ש רבינו בפירוש המשנה שם וז"ל ואח"כ נודע שהוא טמא ר"ל הדם שנטמא ועוד יתבאר זה בסוף עדיות כי דם קדשים אינו נטמא וכי זה הדבר כלו הנמצא בטומאת הדם היא משנה ראשונה וכו' ע"כ וכ"כ בסוף עדיות להדיא דהך מתני' נשנית קודם עדותו של ר' יוסי בן יועזר וכו' ופשוט וכן פסק להדיא בסוף פ"י דטומאת אוכלין דכל משקה בית המטבחים אינו מקבל טומאה כלל עיי"ש:
 
 
 
@@ -13717,7 +13538,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/2:8:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/2:8:1)
 
 
-**שינה מתן וכו'. נתן הדם מן הקרן ולפנים וכו'.**מרן ז"ל לא ציין מהיכן הוליד דינים אלו ונראה דמלשון המשנה דייק להו דקתני בר"פ בית שמאי כל הניתנין על מזבח הפנימי שאם חיסר אחד מן המתנות כאילו לא כיפר לפיכך נתן כולן כתקונן ואחת שלא כתקונה פסולה אך עדיין חסר לנו דרבינו השוה חטאות החיצוניות לפנימיות ומהקרן ולפנים השוה שאר קדשים לחטאות:
+**שינה מתן וכו'. נתן הדם מן הקרן ולפנים וכו'.** מרן ז"ל לא ציין מהיכן הוליד דינים אלו ונראה דמלשון המשנה דייק להו דקתני בר"פ בית שמאי כל הניתנין על מזבח הפנימי שאם חיסר אחד מן המתנות כאילו לא כיפר לפיכך נתן כולן כתקונן ואחת שלא כתקונה פסולה אך עדיין חסר לנו דרבינו השוה חטאות החיצוניות לפנימיות ומהקרן ולפנים השוה שאר קדשים לחטאות:
 
 
 
@@ -13758,7 +13579,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/2:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/2:14:2)
 
 
-**וכן אם גמר הזיות שבקדש הקדשים והוציאן להיכל והזה מקצת הזיות והוציאן חוץ להיכל וכו'**דחלוקא זו נלמדת בק"ו מאינך דלעיל שהרי אפי' שלא הוציא אלא מקודש הקדשים להיכל וחזר והכניסו לקודש הקדשים נקראת יציאה ונפסל הזבח אף שבאמת היה צריך להזות בקה"ק וגם בהיכל כמ"ש רבינו פ"ד דעבודת יום הכיפורים הל' ב' ואפ"ה נקראת יציאה מכ"ש וק"ו אם הוציאו חוץ להיכל דודאי הגמור דהו"ל יציאה גמורה וגם מצד הגמרא דעד כאן לא נסתפק רבא אלא בהזה מדמן על הפרוכת והוציאו למזבח והכניסן מהו הכא ודאי חד מקום הוא או יציאה קרינן ביה תיקו הרי שלא נסתפק אלא בהוצאה למזבח דהיינו מזבח הזהב דכתיב ביה ויצא אל המזבח אשר לפני ה' ואף דחד מקום הוא נסתפק משום דכתיב ביה לשון יציאה אבל מן ההיכל ולחוץ אין כאן שום ספק וכן הקשה הרב לח"מ ז"ל גם למהר"י קורקוס שהביא מרן ז"ל דיליף לה מפרק טבול יום וכו' וביותר אני תמיה דאיך מפרש מהר"י קורקוס ז"ל דברי הגמרא הנזכרים ועוד שהדין המוזכר בגמ' לא הזכירו רבינו דמדקרי ליה יציאה אף דחד מקום הוא סלקא בתיקו גם על מרן והראב"ד ז"ל יש לתמוה איך לא נתעוררו בכל זה:
+**וכן אם גמר הזיות שבקדש הקדשים והוציאן להיכל והזה מקצת הזיות והוציאן חוץ להיכל וכו'** דחלוקא זו נלמדת בק"ו מאינך דלעיל שהרי אפי' שלא הוציא אלא מקודש הקדשים להיכל וחזר והכניסו לקודש הקדשים נקראת יציאה ונפסל הזבח אף שבאמת היה צריך להזות בקה"ק וגם בהיכל כמ"ש רבינו פ"ד דעבודת יום הכיפורים הל' ב' ואפ"ה נקראת יציאה מכ"ש וק"ו אם הוציאו חוץ להיכל דודאי הגמור דהו"ל יציאה גמורה וגם מצד הגמרא דעד כאן לא נסתפק רבא אלא בהזה מדמן על הפרוכת והוציאו למזבח והכניסן מהו הכא ודאי חד מקום הוא או יציאה קרינן ביה תיקו הרי שלא נסתפק אלא בהוצאה למזבח דהיינו מזבח הזהב דכתיב ביה ויצא אל המזבח אשר לפני ה' ואף דחד מקום הוא נסתפק משום דכתיב ביה לשון יציאה אבל מן ההיכל ולחוץ אין כאן שום ספק וכן הקשה הרב לח"מ ז"ל גם למהר"י קורקוס שהביא מרן ז"ל דיליף לה מפרק טבול יום וכו' וביותר אני תמיה דאיך מפרש מהר"י קורקוס ז"ל דברי הגמרא הנזכרים ועוד שהדין המוזכר בגמ' לא הזכירו רבינו דמדקרי ליה יציאה אף דחד מקום הוא סלקא בתיקו גם על מרן והראב"ד ז"ל יש לתמוה איך לא נתעוררו בכל זה:
 
 
 
@@ -13810,7 +13631,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/2:23:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/2:23:2)
 
 
-**וכל הזבחים פסולים**פשוט הוא וכו' ע"כ כתב הרב לח"מ ז"ל דאינו פשוט כל כך דאין ראוי לפסול כל הזבחים מספק כיון שקרבו כל הכוסות חוץ מאחד [וכו'] וכיון שכן אין ראוי להביא זבח אחר על הספק וכו' עיי"ש והנה בהרב קרית ספר ז"ל מצאתי שכתב דם קדשים שנתערב בדם פסולין ישפך הכל לאמה מדאורייתא אי הוי דם פסולין רובא ע"כ נראה שהבין בדברי רבינו דמדאורייתא קאמר כיון דאיכא רובא ולא משום גזרה כדברי מרן ז"ל. והאמת נראה דמ"ש מרן ז"ל מאחר שלא נזרק הדם לא הותרו וכו' הוא מגומגם הרבה דכיון דקרבו כל הכוסות חוץ מאחד איך שייך לומר דעדיין לא נזרק הדם הרי נזרק באמת וידוע דמסקנא דהש"ס לפי גירסתינו כרב פפא דלכו"ע גוזרין גזרה במקדש והם דברי מרן ז"ל ושאר דבריו הם דברי רש"י ז"ל שם יהי רצון שנזכה לביאת מורה צדק אמן כן יהי רצון:
+**וכל הזבחים פסולים** פשוט הוא וכו' ע"כ כתב הרב לח"מ ז"ל דאינו פשוט כל כך דאין ראוי לפסול כל הזבחים מספק כיון שקרבו כל הכוסות חוץ מאחד [וכו'] וכיון שכן אין ראוי להביא זבח אחר על הספק וכו' עיי"ש והנה בהרב קרית ספר ז"ל מצאתי שכתב דם קדשים שנתערב בדם פסולין ישפך הכל לאמה מדאורייתא אי הוי דם פסולין רובא ע"כ נראה שהבין בדברי רבינו דמדאורייתא קאמר כיון דאיכא רובא ולא משום גזרה כדברי מרן ז"ל. והאמת נראה דמ"ש מרן ז"ל מאחר שלא נזרק הדם לא הותרו וכו' הוא מגומגם הרבה דכיון דקרבו כל הכוסות חוץ מאחד איך שייך לומר דעדיין לא נזרק הדם הרי נזרק באמת וידוע דמסקנא דהש"ס לפי גירסתינו כרב פפא דלכו"ע גוזרין גזרה במקדש והם דברי מרן ז"ל ושאר דבריו הם דברי רש"י ז"ל שם יהי רצון שנזכה לביאת מורה צדק אמן כן יהי רצון:
 
 
 
@@ -13843,7 +13664,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/3:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/3:2:2)
 
 
-**וניתנו לכהנים**בנוסח אחר כתב יד ונותנו לבעלים:
+**וניתנו לכהנים** בנוסח אחר כתב יד ונותנו לבעלים:
 
 
 
@@ -13862,7 +13683,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/3:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/3:7:2)
 
 
-**או שלן**בנוסח אחר כתב יד בין שלן:
+**או שלן** בנוסח אחר כתב יד בין שלן:
 
 
 
@@ -13881,7 +13702,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/3:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/3:9:2)
 
 
-**ובפי'**משלה בהם האור לא ביאר רבינו בכמה ורש"י ז"ל פי' כל דהו משום דנעשו לחמו של אש ובפי"ח הל' כ"א פסק רבינו גבי פיגול ונותר וטמא שהעלן לראש המזבח משמשלה האור ברובן פקע איסורן משמע דהכא לא בעינן רובן גם בפי"ב דמעשה הקרבנות פסק ומאמתי יותרו השירים באכילה משיוצת האור ברוב הקומץ משמע דהכא לא בעינן רוב מהטעם שכתב רש"י ז"ל והמל"מ ז"ל האריך ולענ"ד הם הם דברים פשוטים עיין עליו:
+**ובפי'** משלה בהם האור לא ביאר רבינו בכמה ורש"י ז"ל פי' כל דהו משום דנעשו לחמו של אש ובפי"ח הל' כ"א פסק רבינו גבי פיגול ונותר וטמא שהעלן לראש המזבח משמשלה האור ברובן פקע איסורן משמע דהכא לא בעינן רובן גם בפי"ב דמעשה הקרבנות פסק ומאמתי יותרו השירים באכילה משיוצת האור ברוב הקומץ משמע דהכא לא בעינן רוב מהטעם שכתב רש"י ז"ל והמל"מ ז"ל האריך ולענ"ד הם הם דברים פשוטים עיין עליו:
 
 
 
@@ -14018,7 +13839,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/4:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/4:1:2)
 
 
-**ואין כל ישראל מתים**בדפוס מגדל עוז נמחק גם בתמורה שציין מרן ז"ל אין שם לשון זה:
+**ואין כל ישראל מתים** בדפוס מגדל עוז נמחק גם בתמורה שציין מרן ז"ל אין שם לשון זה:
 
 
 
@@ -14059,7 +13880,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/4:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/4:6:2)
 
 
-**הרי היא וולדה כשתי חטאות שנתפרשו לאחריות**ע"כ והם דברי רבי יוחנן בגמרא להוכיח דאם שיירו משוייר וכמ"ש רש"י ז"ל שזה מורה שזאת היא כוונתו ויש לו סיוע אמיתי ממאי דשקלו וטרו בגמרא במלתיה דר"י וקאמר א"ל ר"י דכו"ע שיירו משוייר וכו'. וגם לדרך הרבנים הנ"ל ז"ל אפשר דרבינו אינו מפרש כפי' רש"י אלא דר"י מייתי הך דמפריש שתי חטאות וכו' להשוואת הדין דרצה בה מתכפר וכו' ודו"ק:
+**הרי היא וולדה כשתי חטאות שנתפרשו לאחריות** ע"כ והם דברי רבי יוחנן בגמרא להוכיח דאם שיירו משוייר וכמ"ש רש"י ז"ל שזה מורה שזאת היא כוונתו ויש לו סיוע אמיתי ממאי דשקלו וטרו בגמרא במלתיה דר"י וקאמר א"ל ר"י דכו"ע שיירו משוייר וכו'. וגם לדרך הרבנים הנ"ל ז"ל אפשר דרבינו אינו מפרש כפי' רש"י אלא דר"י מייתי הך דמפריש שתי חטאות וכו' להשוואת הדין דרצה בה מתכפר וכו' ודו"ק:
 
 
 
@@ -14119,7 +13940,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/4:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/4:15:2)
 
 
-**ומ"ש**רבינו
+**ומ"ש** רבינו
 
 
 ###### Maaseh Rokeach on Sacrifices Rendered Unfit 4:15:3
@@ -14127,7 +13948,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/4:15:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/4:15:3)
 
 
-**ולמה לא יקרב בעצמו עולה לכתחילה.**מדלא כתב ולמה לא יקרב עולה לכתחילה אלא הוסיף תיבת בעצמו לאורויי דכוונתו דאף שעדיין לא ניתק אלא שכבר נתכפרו בעליו למה לא יקרב זה האשם בעצמו כלומר מצד עצמו ואמאי בעינן ניתק וכו' והיינו דברי הגמרא בפסחים דף ע"ד דקאמר אי הכי כי לא ניתק נמי ומשני גזרה וכו' ובזה אין צריך למ"ש הרב לח"מ ז"ל דרבינו היתה לו גירסא אחרת בגמרא:
+**ולמה לא יקרב בעצמו עולה לכתחילה.** מדלא כתב ולמה לא יקרב עולה לכתחילה אלא הוסיף תיבת בעצמו לאורויי דכוונתו דאף שעדיין לא ניתק אלא שכבר נתכפרו בעליו למה לא יקרב זה האשם בעצמו כלומר מצד עצמו ואמאי בעינן ניתק וכו' והיינו דברי הגמרא בפסחים דף ע"ד דקאמר אי הכי כי לא ניתק נמי ומשני גזרה וכו' ובזה אין צריך למ"ש הרב לח"מ ז"ל דרבינו היתה לו גירסא אחרת בגמרא:
 
 
 
@@ -14179,7 +14000,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/4:22:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/4:22:2)
 
 
-**אשם תלוי בא מן הקטנים.**בנוסח אחר כתב יד קדמון ודפוס מגדל עוז כתוב אשם תלוי בפירוש שהוא מן הגדולים. וגירסת מרן ז"ל כגירסתינו:
+**אשם תלוי בא מן הקטנים.** בנוסח אחר כתב יד קדמון ודפוס מגדל עוז כתוב אשם תלוי בפירוש שהוא מן הגדולים. וגירסת מרן ז"ל כגירסתינו:
 
 
 
@@ -14388,7 +14209,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/6:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/6:18:2)
 
 
-**אמנם**הקושיא השניה שהקשה הרב לח"מ היא חזקה ובריאה דסוגיא ערוכה היא שם בהתודה דף פ' דאי אפשר להתנות שלמים בתודה משום דממעט בזמן אכילתן וכן הקשה בשו"ת צבי אשכנזי ז"ל סי' כ"ב ולא תירץ כלום אמנם לענ"ד נראה אפשר דרבינו נמשך אחר הברייתא דתורת כהנים דקתני התם תורת זבח השלמים אם על תודה מלמד שהתודה נשחטת לשם תודה ולשם שלמים יכול אף שלמים יהיו נשחטים לשם שלמים ולשם תודה ת"ל זאת תורת זבח השלמים אם על תודה מה שלמים טעונים סמיכה ונסכין וחזה ושוק אף תודה כן ע"כ וכיון דמתניא סתמא משמע דהלכתא היא ומלבד די"ל דכך היא גזרת הכתוב שיביא גם הלחם דהא עליה קאי עוד נראה לתת טעם דכיון דעיקרה היא לשם תודה אף אם שחטה לשם שלמים אין דינה ליאכל אלא ליום ולילה כדין התודה דבדעתו תלה רחמנא ואין זה בכלל מביאין קדשים לבית הפיסול ותדע דהא בעיא לחם עכ"פ וגם אינו מנגד לההיא דפרק התודה משום דהתם הם שני בהמות מופרדות ולהכי קפדינן בהו משא"כ כשאין לנו אלא בהמה אחת שהיתה תודה ורוצה להחזירה שלמים שהתורה התרתו אין זה ממעט בזמן אכילתן.
+**אמנם** הקושיא השניה שהקשה הרב לח"מ היא חזקה ובריאה דסוגיא ערוכה היא שם בהתודה דף פ' דאי אפשר להתנות שלמים בתודה משום דממעט בזמן אכילתן וכן הקשה בשו"ת צבי אשכנזי ז"ל סי' כ"ב ולא תירץ כלום אמנם לענ"ד נראה אפשר דרבינו נמשך אחר הברייתא דתורת כהנים דקתני התם תורת זבח השלמים אם על תודה מלמד שהתודה נשחטת לשם תודה ולשם שלמים יכול אף שלמים יהיו נשחטים לשם שלמים ולשם תודה ת"ל זאת תורת זבח השלמים אם על תודה מה שלמים טעונים סמיכה ונסכין וחזה ושוק אף תודה כן ע"כ וכיון דמתניא סתמא משמע דהלכתא היא ומלבד די"ל דכך היא גזרת הכתוב שיביא גם הלחם דהא עליה קאי עוד נראה לתת טעם דכיון דעיקרה היא לשם תודה אף אם שחטה לשם שלמים אין דינה ליאכל אלא ליום ולילה כדין התודה דבדעתו תלה רחמנא ואין זה בכלל מביאין קדשים לבית הפיסול ותדע דהא בעיא לחם עכ"פ וגם אינו מנגד לההיא דפרק התודה משום דהתם הם שני בהמות מופרדות ולהכי קפדינן בהו משא"כ כשאין לנו אלא בהמה אחת שהיתה תודה ורוצה להחזירה שלמים שהתורה התרתו אין זה ממעט בזמן אכילתן.
 
 
 ###### Maaseh Rokeach on Sacrifices Rendered Unfit 6:18:3
@@ -14396,7 +14217,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/6:18:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/6:18:3)
 
 
-**והשתא**נידוק דברי רבינו שכתב
+**והשתא** נידוק דברי רבינו שכתב
 
 
 ###### Maaseh Rokeach on Sacrifices Rendered Unfit 6:18:4
@@ -14404,7 +14225,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/6:18:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/6:18:4)
 
 
-**שמא תודה היה**ולא כתב שיתנה אם היא תודה וכ"כ בנקבה בת שתים וכו' דהכוונה שמא תודה היתה מעיקרא ויכול להתנות בה לשלמים כדברי הברייתא דתו"כ וזה הוא דיוק עצמי להציל את רבינו מקושיא זאת ותתורץ עוד קושיא אחרת שהקשה הרב צבי ז"ל הנ"ל דלמה לא הזכיר התנאי שצריך להתנות שמא אינו תודה אלא שלמים מה יהא על הלחם ע"כ דמלבד דרבינו דרכו להעתיק דברי הגמרא ובגמרא לא הוזכר זה זאת ועוד דרבינו מפרשה ע"פ התו"כ תו ליכא קושיא דאם היתה תודה יכול להתנות עליה בשלמים ואם היתה שלמים הלחם יאכל לכהנים מ"מ ומכל שכן שהוא דבר שאין לו תקנה אחרת ויש לדמותו לקדשים שנתערבו אחר שחיטה שיאכלו כחמור שבהם כיון שאין להם תקנה אחרת ועוד שאין זה בבהמה עצמה שהרי הוממה שוב זכיתי ומצאתי לרבינו פט"ו הל' י"ג שפסק דין הברייתא דתו"כ שהזכרנו דתודה ששחטה לשם שלמים עלתה לבעלים וכו' ומטי לה מרן ז"ל בפ"ק דזבחים עיי"ש תהלה להשי"ת:
+**שמא תודה היה** ולא כתב שיתנה אם היא תודה וכ"כ בנקבה בת שתים וכו' דהכוונה שמא תודה היתה מעיקרא ויכול להתנות בה לשלמים כדברי הברייתא דתו"כ וזה הוא דיוק עצמי להציל את רבינו מקושיא זאת ותתורץ עוד קושיא אחרת שהקשה הרב צבי ז"ל הנ"ל דלמה לא הזכיר התנאי שצריך להתנות שמא אינו תודה אלא שלמים מה יהא על הלחם ע"כ דמלבד דרבינו דרכו להעתיק דברי הגמרא ובגמרא לא הוזכר זה זאת ועוד דרבינו מפרשה ע"פ התו"כ תו ליכא קושיא דאם היתה תודה יכול להתנות עליה בשלמים ואם היתה שלמים הלחם יאכל לכהנים מ"מ ומכל שכן שהוא דבר שאין לו תקנה אחרת ויש לדמותו לקדשים שנתערבו אחר שחיטה שיאכלו כחמור שבהם כיון שאין להם תקנה אחרת ועוד שאין זה בבהמה עצמה שהרי הוממה שוב זכיתי ומצאתי לרבינו פט"ו הל' י"ג שפסק דין הברייתא דתו"כ שהזכרנו דתודה ששחטה לשם שלמים עלתה לבעלים וכו' ומטי לה מרן ז"ל בפ"ק דזבחים עיי"ש תהלה להשי"ת:
 
 
 
@@ -14525,7 +14346,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/8:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/8:8:2)
 
 
-**ודע**שראיתי להראב"ד ז"ל שנדפס מחדש בשיטתו למסכת קנים שהבין דברי הגמרא כפשטן דאף לאוקמתא דר"ח בעינן התנו דוקא וגם פי' דע"כ לא אמרו כן אלא לענין ההקרבה שתהיה כשרה אבל בעלי הקרבן עדיין לא יצאו ידי חובתן וכו' עיי"ש וזהו חידוש גדול והיה לו להשיג על רבינו בשתיהם לפי שיטתו כדרכו בכמה מקומות. ולענ"ד הצעיר אם איתא הו"ל למיתני איזה שירצה הכהן דאז הוה משמע דקאי להכשר הקרבן ומדקתני לאיזה משמע דקאי לבעל הקרבן שיצא בו ידי חובתו:
+**ודע** שראיתי להראב"ד ז"ל שנדפס מחדש בשיטתו למסכת קנים שהבין דברי הגמרא כפשטן דאף לאוקמתא דר"ח בעינן התנו דוקא וגם פי' דע"כ לא אמרו כן אלא לענין ההקרבה שתהיה כשרה אבל בעלי הקרבן עדיין לא יצאו ידי חובתן וכו' עיי"ש וזהו חידוש גדול והיה לו להשיג על רבינו בשתיהם לפי שיטתו כדרכו בכמה מקומות. ולענ"ד הצעיר אם איתא הו"ל למיתני איזה שירצה הכהן דאז הוה משמע דקאי להכשר הקרבן ומדקתני לאיזה משמע דקאי לבעל הקרבן שיצא בו ידי חובתו:
 
 
 
@@ -14544,7 +14365,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/8:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/8:9:2)
 
 
-**שתיהם**שכתב רבינו מגומגם דמשמע שתים מהם וא"כ הו"ל חציין ובתר הכי כתב
+**שתיהם** שכתב רבינו מגומגם דמשמע שתים מהם וא"כ הו"ל חציין ובתר הכי כתב
 
 
 ###### Maaseh Rokeach on Sacrifices Rendered Unfit 8:9:3
@@ -14552,7 +14373,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/8:9:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/8:9:3)
 
 
-**דחציין פסול שאני אומר וכו'**ולשון המשנה עשה כולן למעלה וצ"ל דלשון שתיהם שכתב ז"ל קאי אסוגי הקרבנות ולשון המבי"ט בקרית ספר כלשון המשנה:
+**דחציין פסול שאני אומר וכו'** ולשון המשנה עשה כולן למעלה וצ"ל דלשון שתיהם שכתב ז"ל קאי אסוגי הקרבנות ולשון המבי"ט בקרית ספר כלשון המשנה:
 
 
 
@@ -14621,7 +14442,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/10:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/10:1:2)
 
 
-**ולא נמלך.**פי' שלא שאל לאשה אלא היה סבור ששניהם לחובתה שידוע שהשנים חטאת ושנים עולה ועיין מ"ש ברפ"ח. אך אכתי קשה קצת דמשמע דאם נמלך ישתנה הדין וזה אינו דאף שידע דשנים לנדרה ושנים לחובתה וטעה וכו' ע"כ צריכה להביא פרידה אחת מפני הג' עולות שהם למעלה והוא לא עשה אלא שנים אכן כוונת ולא נמלך היינו לומר שזה גרם לו שטעה:
+**ולא נמלך.** פי' שלא שאל לאשה אלא היה סבור ששניהם לחובתה שידוע שהשנים חטאת ושנים עולה ועיין מ"ש ברפ"ח. אך אכתי קשה קצת דמשמע דאם נמלך ישתנה הדין וזה אינו דאף שידע דשנים לנדרה ושנים לחובתה וטעה וכו' ע"כ צריכה להביא פרידה אחת מפני הג' עולות שהם למעלה והוא לא עשה אלא שנים אכן כוונת ולא נמלך היינו לומר שזה גרם לו שטעה:
 
 
 
@@ -14698,7 +14519,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/11:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/11:7:2)
 
 
-**והנה**לקושיא ראשונה נראה לדייק דמאי פריך רב יוסף וכי תעלה על דעתך שזר קרב ע"ג המזבח דמאי קושיא דאה"נ דאינו קרב והכא במאי עסקינן בשעבר וקרב ונפק"מ להכשר הקרבן ואפשר דזו כחו מפני שהבין דאף לכתחלה קאמר אמנם האמת יורה דרכו דבפ"ק דמנחות אמרו ואי תנא מלח דלא איקבע בהדי מנחה מעיקרא שאינו מולח אלא הקומץ בלבד וכו' ע"כ הרי מבואר דהמליחה במנחה אינה אלא בקומץ דהיינו אחר שקמץ וכמ"ש רש"י שם ובדוחק היה אפשר דמליחה זו שהזכיר רבינו היא במנחת זכרי כהונה שהיו מולחים את סלתה כמ"ש סוף פ"ה דמעשה הקרבנות.
+**והנה** לקושיא ראשונה נראה לדייק דמאי פריך רב יוסף וכי תעלה על דעתך שזר קרב ע"ג המזבח דמאי קושיא דאה"נ דאינו קרב והכא במאי עסקינן בשעבר וקרב ונפק"מ להכשר הקרבן ואפשר דזו כחו מפני שהבין דאף לכתחלה קאמר אמנם האמת יורה דרכו דבפ"ק דמנחות אמרו ואי תנא מלח דלא איקבע בהדי מנחה מעיקרא שאינו מולח אלא הקומץ בלבד וכו' ע"כ הרי מבואר דהמליחה במנחה אינה אלא בקומץ דהיינו אחר שקמץ וכמ"ש רש"י שם ובדוחק היה אפשר דמליחה זו שהזכיר רבינו היא במנחת זכרי כהונה שהיו מולחים את סלתה כמ"ש סוף פ"ה דמעשה הקרבנות.
 
 
 ###### Maaseh Rokeach on Sacrifices Rendered Unfit 11:7:3
@@ -14706,7 +14527,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/11:7:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/11:7:3)
 
 
-**אך**יותר נראה לומר עם מאי דתנן בשלהי זבחים ופסקו רבינו פ"ט דביאת מקדש דהיוצק הבולל המולח וכו' אין חייבים עליהם משום זרות וכו' ומ"ש שם רבינו אע"פ שנפסלו לא קאי אלא אדסמיך כמו שכתבתי שם דבאינך הם פטורים לגמרי והמנחה כשרה ואף שהיא אחר הקמיצה מ"מ להיות המליחה סמוך לה ולצרכה לא נפסל הקרבן מחמתה דוקמץ הכהן כתיב ולא כתיב ומלח וזה יועיל לשלא נאמר דהמליחה היא בכלל מקמיצה ואילך וכו' ודוחק גם לדברי הקרית ספר ז"ל אפשר דקודם קמיצה שכתב לאו דוקא וכלפי הכשר הזר הוא שכתב כן ומכ"ש דאגב הפתיתה נקט לה. ומה שהקשה הרב ז"ל עוד מההגשה דבעיא כהונה וכו' י"ל דאף דבעיא כהונה אין זרות פסולה וההגשה בקרנות המזבח אינו פוסל תדע דכיון דעכ"פ היא קודם הקמיצה הרי כללא כייל לן מקמיצה ואילך דוקא ומ"ש מדברי רבינו שכתב פ"ט דביאת מקדש שכל העבודות האלו אם עשאן זר נפסלו כבר כתבתי דהך פיסולא לא קאי אלא אדסמיך והוא מוכרח:
+**אך** יותר נראה לומר עם מאי דתנן בשלהי זבחים ופסקו רבינו פ"ט דביאת מקדש דהיוצק הבולל המולח וכו' אין חייבים עליהם משום זרות וכו' ומ"ש שם רבינו אע"פ שנפסלו לא קאי אלא אדסמיך כמו שכתבתי שם דבאינך הם פטורים לגמרי והמנחה כשרה ואף שהיא אחר הקמיצה מ"מ להיות המליחה סמוך לה ולצרכה לא נפסל הקרבן מחמתה דוקמץ הכהן כתיב ולא כתיב ומלח וזה יועיל לשלא נאמר דהמליחה היא בכלל מקמיצה ואילך וכו' ודוחק גם לדברי הקרית ספר ז"ל אפשר דקודם קמיצה שכתב לאו דוקא וכלפי הכשר הזר הוא שכתב כן ומכ"ש דאגב הפתיתה נקט לה. ומה שהקשה הרב ז"ל עוד מההגשה דבעיא כהונה וכו' י"ל דאף דבעיא כהונה אין זרות פסולה וההגשה בקרנות המזבח אינו פוסל תדע דכיון דעכ"פ היא קודם הקמיצה הרי כללא כייל לן מקמיצה ואילך דוקא ומ"ש מדברי רבינו שכתב פ"ט דביאת מקדש שכל העבודות האלו אם עשאן זר נפסלו כבר כתבתי דהך פיסולא לא קאי אלא אדסמיך והוא מוכרח:
 
 
 
@@ -14780,7 +14601,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/11:27:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/11:27:2)
 
 
-**ותלמידי**החריף רבי נתן נר"ו דקדק מלשון הגמ' דקאמר עשרון שחלקו והניחו בכיסא דמשמע שמתחילה חלקו ואח"כ הניחו חלקיו בכלי ולא ידע הכהן אם היא מנחה אחת או שתי מנחות ואמטו להכי לא תלינן בדעת הכהן ונשאר לנו הספק אם הכלי מצרף או לא משא"כ באידך דאבוד שמתחילה נתנם בכלי ושם חלקן דהכי משמע מלישנא דרבא דקאמר עשרון שחלקו ואבד אחד מהם דמשמע שתחילת חלוקו היה בכלי שרת ושוב נאבד האחד והפריש אחר תחתיו ושוב נמצא האבוד והחזירו לכלי כיון שהכהן ידע בכל זה ודאי שהוא מכוין לקמוץ מהעשרון דוקא כיון שהוא יודע וראה המעשה ודייק דברי רבינו נמי שכתב לעיל חלק העשרון בכלי אחד וכו' וכאן כתב סתם עשרון שחלקו לאשמועינן הדיוק הנ"ל דלעיל איירי בחלקו תחילה ושוב הניחו בכלי דאז אין תלוי בדעת הכהן שהרי לא ידע אם היא מנחה אחת או שתים ואפשר שהוא סבור שהחלק האחד הוא שיעור עשרון:
+**ותלמידי** החריף רבי נתן נר"ו דקדק מלשון הגמ' דקאמר עשרון שחלקו והניחו בכיסא דמשמע שמתחילה חלקו ואח"כ הניחו חלקיו בכלי ולא ידע הכהן אם היא מנחה אחת או שתי מנחות ואמטו להכי לא תלינן בדעת הכהן ונשאר לנו הספק אם הכלי מצרף או לא משא"כ באידך דאבוד שמתחילה נתנם בכלי ושם חלקן דהכי משמע מלישנא דרבא דקאמר עשרון שחלקו ואבד אחד מהם דמשמע שתחילת חלוקו היה בכלי שרת ושוב נאבד האחד והפריש אחר תחתיו ושוב נמצא האבוד והחזירו לכלי כיון שהכהן ידע בכל זה ודאי שהוא מכוין לקמוץ מהעשרון דוקא כיון שהוא יודע וראה המעשה ודייק דברי רבינו נמי שכתב לעיל חלק העשרון בכלי אחד וכו' וכאן כתב סתם עשרון שחלקו לאשמועינן הדיוק הנ"ל דלעיל איירי בחלקו תחילה ושוב הניחו בכלי דאז אין תלוי בדעת הכהן שהרי לא ידע אם היא מנחה אחת או שתים ואפשר שהוא סבור שהחלק האחד הוא שיעור עשרון:
 
 
 
@@ -14813,7 +14634,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:6:2)
 
 
-**שאין הנסכים וכו' אם היה שם זבח אחר וכו'**גם ממ"ש
+**שאין הנסכים וכו' אם היה שם זבח אחר וכו'** גם ממ"ש
 
 
 ###### Maaseh Rokeach on Sacrifices Rendered Unfit 12:6:3
@@ -14821,7 +14642,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:6:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:6:3)
 
 
-**נפסל מקבלה ואילך וכו'**נראה דהיינו כר' אלעזר בר' שמעון דכל העומד ליזרק כזרוק דמי ומרן ז"ל תירץ דמקבלה ואילך הם שאר עבודות וכו' ובפירוש המשנה העתיק רבינו זריקה עיין עליו וכבר עמד על זה התוס' יו"ט ז"ל וכעת לא ידענא מאי נימא ביה והמל"מ ז"ל ציין להרב ברכת הזבח עיין עליו יהי רצון שיבנה בית המקדש במהרה בימינו אמן כן יהי רצון.
+**נפסל מקבלה ואילך וכו'** נראה דהיינו כר' אלעזר בר' שמעון דכל העומד ליזרק כזרוק דמי ומרן ז"ל תירץ דמקבלה ואילך הם שאר עבודות וכו' ובפירוש המשנה העתיק רבינו זריקה עיין עליו וכבר עמד על זה התוס' יו"ט ז"ל וכעת לא ידענא מאי נימא ביה והמל"מ ז"ל ציין להרב ברכת הזבח עיין עליו יהי רצון שיבנה בית המקדש במהרה בימינו אמן כן יהי רצון.
 
 
 ###### Maaseh Rokeach on Sacrifices Rendered Unfit 12:6:4
@@ -14829,7 +14650,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:6:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:6:4)
 
 
-**ומ"ש**רבינו
+**ומ"ש** רבינו
 
 
 ###### Maaseh Rokeach on Sacrifices Rendered Unfit 12:6:5
@@ -14837,7 +14658,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:6:5](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:6:5)
 
 
-**קדשו הנסכים ליקרב.**פי' עם זה הקרבן דאילו מצד עצמן ידוע שנתקדשו מחמת שהונחו בכלי שרת כמ"ש רבינו פ"ב דמעשה הקרבנות הל' י"ב:
+**קדשו הנסכים ליקרב.** פי' עם זה הקרבן דאילו מצד עצמן ידוע שנתקדשו מחמת שהונחו בכלי שרת כמ"ש רבינו פ"ב דמעשה הקרבנות הל' י"ב:
 
 
 
@@ -14856,7 +14677,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:13:2)
 
 
-**אלא תרעה עד שיפול בה מום**דזה לא הוזכר בגמרא וכיון דרבינו נחית לזה היה לו לבאר התיקון ומ"ש מרן ז"ל דכיון דלא אמר הרי זו אין כאן חיוב ע"כ אף אם נאמר דהאמת כן הוא מ"מ לא גרע ממוצא בהמה קרוב לירושלים שאנו מטילין על מוצאיה שיוציא ידי חובת ספק בהמה זו ע"י המתנה עד שיפול בה מום ויביא שתי בהמות ויתנה על (הספה) [הספק] כמ"ש רבינו לעיל פ"ו הל' י"ח וזו נראית כוונת הראב"ד ממה שסיים עד אלא תרעה כלומר דבזו הוא שהשיג על רבינו אמנם האמת יורה דרכו שכיון שכבר הקדים רבינו לעיל דין זה והתנאים המצטרכין לא חש לבארו כאן דכל שכן הוא כמבואר שוב ראיתי להרב צבי אשכנזי ז"ל סי' כ"ד שעמד בזה עיין עליו:
+**אלא תרעה עד שיפול בה מום** דזה לא הוזכר בגמרא וכיון דרבינו נחית לזה היה לו לבאר התיקון ומ"ש מרן ז"ל דכיון דלא אמר הרי זו אין כאן חיוב ע"כ אף אם נאמר דהאמת כן הוא מ"מ לא גרע ממוצא בהמה קרוב לירושלים שאנו מטילין על מוצאיה שיוציא ידי חובת ספק בהמה זו ע"י המתנה עד שיפול בה מום ויביא שתי בהמות ויתנה על (הספה) [הספק] כמ"ש רבינו לעיל פ"ו הל' י"ח וזו נראית כוונת הראב"ד ממה שסיים עד אלא תרעה כלומר דבזו הוא שהשיג על רבינו אמנם האמת יורה דרכו שכיון שכבר הקדים רבינו לעיל דין זה והתנאים המצטרכין לא חש לבארו כאן דכל שכן הוא כמבואר שוב ראיתי להרב צבי אשכנזי ז"ל סי' כ"ד שעמד בזה עיין עליו:
 
 
 
@@ -14875,7 +14696,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:14:2)
 
 
-**דנפרס לחמה**דכתב ז"ל היינו כל הלחם ולפ"ז הכל דין אחד הוא ודלא כפי' רש"י בפ' התכלת עיי"ש. ומ"ש בספרי רבינו
+**דנפרס לחמה** דכתב ז"ל היינו כל הלחם ולפ"ז הכל דין אחד הוא ודלא כפי' רש"י בפ' התכלת עיי"ש. ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on Sacrifices Rendered Unfit 12:14:3
@@ -14883,7 +14704,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:14:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:14:3)
 
 
-**וזרק הבשר**טעות סופר הוא וצ"ל יזרק והבשר יאכל וכן הוא בנוסח אחר:
+**וזרק הבשר** טעות סופר הוא וצ"ל יזרק והבשר יאכל וכן הוא בנוסח אחר:
 
 
 
@@ -14902,7 +14723,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:15:2)
 
 
-**ומאי**דנראה לענ"ד אמת ויציב דבהאי הלכתא כר"י מכח ההיא דפ' התכלת (מנחות דף מ"ח) אברייתא דשחט שני כבשים על ארבע חלות מושך שתים מהם ומניפן והשאר נאכלין בפדיון וכו' לימא תהוי תיובתיה דר"י מהא דאתמר תודה שנשחטה על שמונים חלות חזקיה אמר קדשו ארבעים מתוך שמונים ור"י אמר לא קדשו מ' מתוך פ' ומתרץ ולאו מי אתמר עלה אמר ר' זירא הכל מודים היכא דאמר לקדשו מ' מתוך פ' דקדשה ה"נ דאמר לקדשו ב' מתוך ד' וכו' ע"כ והשתא מדשקיל וטרי תלמודא אליבא דר"י וקאמר לימא תהוי תיובתא דר"י משמע דהלכתא כוותיה ומכח סוגיא זו פסק רבינו כוותיה וגם פסק כר"ז ולא כאינך אמוראי בתראי מכח הך סוגיא וסוגיא זו לא הזכירה מרן ולא הרב קרית ספר ז"ל דזו חיליה דרבינו ז"ל.
+**ומאי** דנראה לענ"ד אמת ויציב דבהאי הלכתא כר"י מכח ההיא דפ' התכלת (מנחות דף מ"ח) אברייתא דשחט שני כבשים על ארבע חלות מושך שתים מהם ומניפן והשאר נאכלין בפדיון וכו' לימא תהוי תיובתיה דר"י מהא דאתמר תודה שנשחטה על שמונים חלות חזקיה אמר קדשו ארבעים מתוך שמונים ור"י אמר לא קדשו מ' מתוך פ' ומתרץ ולאו מי אתמר עלה אמר ר' זירא הכל מודים היכא דאמר לקדשו מ' מתוך פ' דקדשה ה"נ דאמר לקדשו ב' מתוך ד' וכו' ע"כ והשתא מדשקיל וטרי תלמודא אליבא דר"י וקאמר לימא תהוי תיובתא דר"י משמע דהלכתא כוותיה ומכח סוגיא זו פסק רבינו כוותיה וגם פסק כר"ז ולא כאינך אמוראי בתראי מכח הך סוגיא וסוגיא זו לא הזכירה מרן ולא הרב קרית ספר ז"ל דזו חיליה דרבינו ז"ל.
 
 
 ###### Maaseh Rokeach on Sacrifices Rendered Unfit 12:15:3
@@ -14910,7 +14731,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:15:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/12:15:3)
 
 
-**גם**ראיתי להרשב"א ז"ל פ"ק דחולין דף כ"ג שדעתו לפסוק כחזקיה וסיים ומיהו אותם ארבעים לא נתפרש מה יעשה בהם ע"כ. ואחרי המחילה הראויה מכבוד רבנותו זלה"ה מהך סוגיא מבואר יוצא דאף לחזקיה יפדו ויצאו לחולין שהרי אפילו בדאמר יקדשו מ' מתוך פ' שבהדיא לא קידש אלא מ' אפ"ה יפדו המ' הנשארים משום דחל קדושה עלייהו בקידש כל הפ' מעתה כ"ש סתמא דחל הקדושה על כולם ויפדו וכו' ותדע דרבינו פסק כהך סוגיא שהרי בפ"ט דתמידין ומוספין הל' י"ב פסק כהאיך ברייתא וכאוקמתא דר"ז עיי"ש וזה מבואר לענ"ד. ודע דר"ז קאמר התם דבאומר אל יקדשו מ' אלא אם כן יקדשו פ' דהכל מודים דלא קדשו ורבינו לא הזכירו משום דנפיק במכל שכן מהמקדיש סתם:
+**גם** ראיתי להרשב"א ז"ל פ"ק דחולין דף כ"ג שדעתו לפסוק כחזקיה וסיים ומיהו אותם ארבעים לא נתפרש מה יעשה בהם ע"כ. ואחרי המחילה הראויה מכבוד רבנותו זלה"ה מהך סוגיא מבואר יוצא דאף לחזקיה יפדו ויצאו לחולין שהרי אפילו בדאמר יקדשו מ' מתוך פ' שבהדיא לא קידש אלא מ' אפ"ה יפדו המ' הנשארים משום דחל קדושה עלייהו בקידש כל הפ' מעתה כ"ש סתמא דחל הקדושה על כולם ויפדו וכו' ותדע דרבינו פסק כהך סוגיא שהרי בפ"ט דתמידין ומוספין הל' י"ב פסק כהאיך ברייתא וכאוקמתא דר"ז עיי"ש וזה מבואר לענ"ד. ודע דר"ז קאמר התם דבאומר אל יקדשו מ' אלא אם כן יקדשו פ' דהכל מודים דלא קדשו ורבינו לא הזכירו משום דנפיק במכל שכן מהמקדיש סתם:
 
 
 
@@ -15020,7 +14841,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/14:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/14:2:2)
 
 
-**בהם**זה טעות סופר הוא וצ"ל כהן זה וכן הוא בנוסח אחר כתב יד וכן העתיק מרן ז"ל:
+**בהם** זה טעות סופר הוא וצ"ל כהן זה וכן הוא בנוסח אחר כתב יד וכן העתיק מרן ז"ל:
 
 
 
@@ -15039,7 +14860,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/14:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/14:3:2)
 
 
-**וכן המחשב במנחת קנאות והלבונה עליה**הכוונה שנתן עליה לבונה דהא קרא כתיב לא ישים עליה שמן ולא יתן עליה לבונה ואם עבר ונתן עליה לבונה וחשב קודם שילקטנה אין המחשבה מפגלת וכמ"ש רבינו להדיא פט"ז הל' י' וציין שם מרן ז"ל ברייתא במנחות דף נ"ט וכאן נראה ששכחה גם מ"ש כלפי השגת הראב"ד ז"ל דחדא ועוד קאמר רבינו הוא קשה לשמוע כמבואר ובעיקר הבנתו בדברי הראב"ד עיין להרב ברכת הזבח בזבחים דף כ"ו והרב קרבן אהרן דף כ"ט:
+**וכן המחשב במנחת קנאות והלבונה עליה** הכוונה שנתן עליה לבונה דהא קרא כתיב לא ישים עליה שמן ולא יתן עליה לבונה ואם עבר ונתן עליה לבונה וחשב קודם שילקטנה אין המחשבה מפגלת וכמ"ש רבינו להדיא פט"ז הל' י' וציין שם מרן ז"ל ברייתא במנחות דף נ"ט וכאן נראה ששכחה גם מ"ש כלפי השגת הראב"ד ז"ל דחדא ועוד קאמר רבינו הוא קשה לשמוע כמבואר ובעיקר הבנתו בדברי הראב"ד עיין להרב ברכת הזבח בזבחים דף כ"ו והרב קרבן אהרן דף כ"ט:
 
 
 
@@ -15058,7 +14879,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/14:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/14:7:2)
 
 
-**והחרטום.**בגמ' חילקו בין עליון לתחתון וס"ל לרבינו דלענין טומאה שיש חילוק ופסקו פ"ג דטומאת אוכלין הל' ב' גם באלל שהזכיר כאן חילק שם:
+**והחרטום.** בגמ' חילקו בין עליון לתחתון וס"ל לרבינו דלענין טומאה שיש חילוק ופסקו פ"ג דטומאת אוכלין הל' ב' גם באלל שהזכיר כאן חילק שם:
 
 
 
@@ -15088,7 +14909,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/14:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/14:9:2)
 
 
-**הזבח פיגול.**בנוסח אחר כתב יד כתוב ה"ז פסול ואינו פיגול והשאר נמחק:
+**הזבח פיגול.** בנוסח אחר כתב יד כתוב ה"ז פסול ואינו פיגול והשאר נמחק:
 
 
 
@@ -15129,7 +14950,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/15:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/15:1:2)
 
 
-**וכן עולת העוף וכו'**עיין מ"ש בזה פי"ג הל' ה'):
+**וכן עולת העוף וכו'** עיין מ"ש בזה פי"ג הל' ה'):
 
 
 
@@ -15203,7 +15024,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/15:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/15:14:2)
 
 
-**ולענין**מ"ש מרן ז"ל דרבינו הוה גריס בגמ' תרוויהו והוי כיהיב תרי טעמי וכו' ע"כ אינו נראה דבגמרא לענין חטאת היא ורבינו כאן בעולה קאי וחד טעמא יהיב לחטאת וחד לעולה ולא מצי למיהב טעמא בחטאת שאין אדם שלא עבר מצות עשה דמה בכך עולה מכפרת על מ"ע וחטאת ששחטה לשם עולה כשרה כמ"ש בהל' א' וכן הקשה בס' מקראי קודש דף קל"ג עיי"ש:
+**ולענין** מ"ש מרן ז"ל דרבינו הוה גריס בגמ' תרוויהו והוי כיהיב תרי טעמי וכו' ע"כ אינו נראה דבגמרא לענין חטאת היא ורבינו כאן בעולה קאי וחד טעמא יהיב לחטאת וחד לעולה ולא מצי למיהב טעמא בחטאת שאין אדם שלא עבר מצות עשה דמה בכך עולה מכפרת על מ"ע וחטאת ששחטה לשם עולה כשרה כמ"ש בהל' א' וכן הקשה בס' מקראי קודש דף קל"ג עיי"ש:
 
 
 
@@ -15291,7 +15112,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/16:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/16:6:2)
 
 
-**וחשב המזבח זה**בדפוס מג"ע כתוב וחשב בזבח זה:
+**וחשב המזבח זה** בדפוס מג"ע כתוב וחשב בזבח זה:
 
 
 
@@ -15379,7 +15200,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/17:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/17:13:2)
 
 
-**או אחת מחלות התודה**והמל"מ ז"ל נסתפק בזה עיין עליו ודין חלות התודה כבר ביארו רבינו פרק י"ב הל' י"ד:
+**או אחת מחלות התודה** והמל"מ ז"ל נסתפק בזה עיין עליו ודין חלות התודה כבר ביארו רבינו פרק י"ב הל' י"ד:
 
 
 
@@ -15420,7 +15241,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/17:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/17:18:2)
 
 
-**קדוש ואינו קדוש**בדפוס מגדל עוז ואינו קדוש נמחק ונראה דלזו נתכוון מרן ז"ל למוחקה:
+**קדוש ואינו קדוש** בדפוס מגדל עוז ואינו קדוש נמחק ונראה דלזו נתכוון מרן ז"ל למוחקה:
 
 
 
@@ -15445,7 +15266,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/18:7:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/18:7:1)
 
 
-**אינו חייב כרת.**בדפוס מגדל עוז אין שם תיבת אינו ויש להגיהו. ומ"ש רבינו
+**אינו חייב כרת.** בדפוס מגדל עוז אין שם תיבת אינו ויש להגיהו. ומ"ש רבינו
 
 
 ###### Maaseh Rokeach on Sacrifices Rendered Unfit 18:7:2
@@ -15453,7 +15274,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/18:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/18:7:2)
 
 
-**והאימורים מתירין את הבשר לאדם**לשון זה קשה להבין דאם הם מתירין הרי כבר הקדים רבינו דאין חייב על המתירין דומיא דקומץ ולבונה ואפילו במתירין לאדם כמ"ש בראש הדין ודומיא דהכי במתיר ועוד דסמוך ונראה כתב האוכל כזית מבשרו או מאימוריו והרב קרית ספר ז"ל לא הזכיר דבר זה עיין עליו ומ"מ יש ליישב ודו"ק:
+**והאימורים מתירין את הבשר לאדם** לשון זה קשה להבין דאם הם מתירין הרי כבר הקדים רבינו דאין חייב על המתירין דומיא דקומץ ולבונה ואפילו במתירין לאדם כמ"ש בראש הדין ודומיא דהכי במתיר ועוד דסמוך ונראה כתב האוכל כזית מבשרו או מאימוריו והרב קרית ספר ז"ל לא הזכיר דבר זה עיין עליו ומ"מ יש ליישב ודו"ק:
 
 
 
@@ -15510,7 +15331,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/18:12:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/18:12:3)
 
 
-**ולקושיא**ראשונה יש ליישב בחדא מתרתי שהרי דברי רבינו ג"כ סתרי אהדדי וצ"ל דמ"ש שם וכן העצים והלבונה כוונתו לכשנטמאו בטומאה דרבנן וכמ"ש כאן דאז הוי מעלה וסמך על מ"ש כאן ואף אם נפרש שם בכל מין טומאה המעלה לא תפול אלא בטומאה דרבנן והאי כדיניה והאי כדיניה אי נמי י"ל דמדכתב סתם שם משמע דאף קודם שנתקדשו בכלי קאמר וכאן לא חייב רבינו אלא בשנתקדשו. ולקושיא ב' כבר נלמד ממ"ש רבינו בסוף פרקין דאין בה משום טומאת הגוף דמשמע דטומאת עצמן יש בהם. ולקושיא ג' י"ל דמ"ש בגמרא דלאו בני אכילה נינהו עיקרו על העצים ואף על הלבונה דאין דרך לאכלה כשאר מאכלים אבל אה"נ דבת אכילה [היא] ומשום דאין דרך לאוכלה אצטריך קרא לריבויא וכיון שכן לא שייך כאן בטלה דעתו כיון דילפי לה חז"ל מריבויא דקרא. ובקידוש דעצים נחלקו רש"י והתוס' ז"ל דלרש"י ז"ל הקידוש הוא בכלי שרת ממש דהיינו שחתה אותם במחתה וכו' ולהתוס' היינו דמשכי להו בגיזרין:
+**ולקושיא** ראשונה יש ליישב בחדא מתרתי שהרי דברי רבינו ג"כ סתרי אהדדי וצ"ל דמ"ש שם וכן העצים והלבונה כוונתו לכשנטמאו בטומאה דרבנן וכמ"ש כאן דאז הוי מעלה וסמך על מ"ש כאן ואף אם נפרש שם בכל מין טומאה המעלה לא תפול אלא בטומאה דרבנן והאי כדיניה והאי כדיניה אי נמי י"ל דמדכתב סתם שם משמע דאף קודם שנתקדשו בכלי קאמר וכאן לא חייב רבינו אלא בשנתקדשו. ולקושיא ב' כבר נלמד ממ"ש רבינו בסוף פרקין דאין בה משום טומאת הגוף דמשמע דטומאת עצמן יש בהם. ולקושיא ג' י"ל דמ"ש בגמרא דלאו בני אכילה נינהו עיקרו על העצים ואף על הלבונה דאין דרך לאכלה כשאר מאכלים אבל אה"נ דבת אכילה [היא] ומשום דאין דרך לאוכלה אצטריך קרא לריבויא וכיון שכן לא שייך כאן בטלה דעתו כיון דילפי לה חז"ל מריבויא דקרא. ובקידוש דעצים נחלקו רש"י והתוס' ז"ל דלרש"י ז"ל הקידוש הוא בכלי שרת ממש דהיינו שחתה אותם במחתה וכו' ולהתוס' היינו דמשכי להו בגיזרין:
 
 
 
@@ -15628,7 +15449,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/19:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/19:9:2)
 
 
-**ומ"ש**רבינו
+**ומ"ש** רבינו
 
 
 ###### Maaseh Rokeach on Sacrifices Rendered Unfit 19:9:3
@@ -15636,7 +15457,7 @@ Version (He): Friedberg Edition (Segments: 205, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/19:9:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrifices%20Rendered%20Unfit/r/19:9:3)
 
 
-**אבל אם נעשה במחשבת שינוי השם וכו'.**עיין רפט"ו:
+**אבל אם נעשה במחשבת שינוי השם וכו'.** עיין רפט"ו:
 
 
 
@@ -15723,7 +15544,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/1:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/1:3:2)
 
 
-**חוץ מקרבן פסח לבדו וכו'**דבברייתא פרק תמיד נשחט אמרו הטעם שראוי לאחר פסח מפני שנאמר בפסח בערב ובין הערבים משא"כ בתמיד שלא נאמר בו אלא בין הערבים ואף שיש לחלק בין לכתחילה לדיעבד מ"מ אם איתא כדברי רבינו היה להם לתקן שיקריבו פסחיהם בין קודם תמיד בין אחריו וכו' עיי"ש שהאריך. ולענ"ד יש לישב לקושיא ראשונה שהדבר פשוט שאגב שרצה להשמיענו דאחר תמיד של בין הערבים אין להקריב שום קרבן השמיענו ג"כ שקודם תמיד של שחר הדין כן וקאי נמי למ"ש לעיל שזמן התמיד משיאיר היום ואז שוחטים אותו. ולקושיא שנית כיון דמן הדין התמיד הוא אחר חצות וזמן הק"פ ג"כ הוא אחר חצות ומאסמכתא דקראי הקדימו תמיד לפסח ומה שאיחרוהו לתמיד היינו מפני נדרים ונדבות כדאיתא התם ותמיד שהוא תדיר דין הוא שיקדים לכך תקנו בזה האופן וכדאיתא ג"כ פ"ק דזבחים דף י"ב עיי"ש:
+**חוץ מקרבן פסח לבדו וכו'** דבברייתא פרק תמיד נשחט אמרו הטעם שראוי לאחר פסח מפני שנאמר בפסח בערב ובין הערבים משא"כ בתמיד שלא נאמר בו אלא בין הערבים ואף שיש לחלק בין לכתחילה לדיעבד מ"מ אם איתא כדברי רבינו היה להם לתקן שיקריבו פסחיהם בין קודם תמיד בין אחריו וכו' עיי"ש שהאריך. ולענ"ד יש לישב לקושיא ראשונה שהדבר פשוט שאגב שרצה להשמיענו דאחר תמיד של בין הערבים אין להקריב שום קרבן השמיענו ג"כ שקודם תמיד של שחר הדין כן וקאי נמי למ"ש לעיל שזמן התמיד משיאיר היום ואז שוחטים אותו. ולקושיא שנית כיון דמן הדין התמיד הוא אחר חצות וזמן הק"פ ג"כ הוא אחר חצות ומאסמכתא דקראי הקדימו תמיד לפסח ומה שאיחרוהו לתמיד היינו מפני נדרים ונדבות כדאיתא התם ותמיד שהוא תדיר דין הוא שיקדים לכך תקנו בזה האופן וכדאיתא ג"כ פ"ק דזבחים דף י"ב עיי"ש:
 
 
 
@@ -15778,7 +15599,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/2:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/2:2:2)
 
 
-**וכן מצוה וכו' שנא' ובער וגו'**אלא ודאי דכוונתו כך היא בתחילה למערכה גדולה הביא מובער אלא שרצה לסיים הפסוק אבל כוונתו מתיבת ובער דסמיך ליה מערכה גדולה דכתיב לעיל מיניה והאש על המזבח תוקד בו ולדין שני גזירי עצים למד מתיבת עצים ואגבן הזכיר ג"כ הפסוק שלם וכוונתו דאחר ובער שהיא מערכה גדולה עליה עצים שהם השני גזירין ושוב הביא לגזירין של בין הערבים מקרא דוערכו עצים שהוא נלמד באם אינו ענין כמ"ש בגמרא ונמצאו דברי רבינו מכוונים וכן מצאתי להדיא להרב קרית ספר ז"ל עיין עליו.
+**וכן מצוה וכו' שנא' ובער וגו'** אלא ודאי דכוונתו כך היא בתחילה למערכה גדולה הביא מובער אלא שרצה לסיים הפסוק אבל כוונתו מתיבת ובער דסמיך ליה מערכה גדולה דכתיב לעיל מיניה והאש על המזבח תוקד בו ולדין שני גזירי עצים למד מתיבת עצים ואגבן הזכיר ג"כ הפסוק שלם וכוונתו דאחר ובער שהיא מערכה גדולה עליה עצים שהם השני גזירין ושוב הביא לגזירין של בין הערבים מקרא דוערכו עצים שהוא נלמד באם אינו ענין כמ"ש בגמרא ונמצאו דברי רבינו מכוונים וכן מצאתי להדיא להרב קרית ספר ז"ל עיין עליו.
 
 
 ###### Maaseh Rokeach on Daily Offerings and Additional Offerings 2:2:3
@@ -15786,7 +15607,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/2:2:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/2:2:3)
 
 
-**ובס'**עבודת ישראל ז"ל דף נ"ד הקשה על רבינו דמדבריו משמע דאותו כהן שהיה מסדר השני גזירי עצים הוא בעצמו היה מעלה אותם וכן משמע ג"כ ממ"ש פ"ד הל' ה' ורפ"ו ומפשטא דמתניתין פ"ב דתמיד משמע שהכהנים היו מעלין אותם דקתני החלו עולין בגזרין וכו' וכן בברייתא פ"ב דיומא גם תמה על מרן ז"ל שציין מפ"ב דתמיד דאדרבא שם וכו' עיי"ש והניחו בצ"ע ואיני רואה קושיא דרבינו מפרש ההיא מתני' דתמיד על סידור המערכה גדולה דוקא וכמ"ש התוס' יו"ט שם אבל השני גזירין לא היה מערכן אלא אותו שהיה מסדרן וכן תתפרש הברייתא לדעת רבינו ומה שהביא מפסוק דובער וגו' כבר ביארנוהו שבח להשי"ת:
+**ובס'** עבודת ישראל ז"ל דף נ"ד הקשה על רבינו דמדבריו משמע דאותו כהן שהיה מסדר השני גזירי עצים הוא בעצמו היה מעלה אותם וכן משמע ג"כ ממ"ש פ"ד הל' ה' ורפ"ו ומפשטא דמתניתין פ"ב דתמיד משמע שהכהנים היו מעלין אותם דקתני החלו עולין בגזרין וכו' וכן בברייתא פ"ב דיומא גם תמה על מרן ז"ל שציין מפ"ב דתמיד דאדרבא שם וכו' עיי"ש והניחו בצ"ע ואיני רואה קושיא דרבינו מפרש ההיא מתני' דתמיד על סידור המערכה גדולה דוקא וכמ"ש התוס' יו"ט שם אבל השני גזירין לא היה מערכן אלא אותו שהיה מסדרן וכן תתפרש הברייתא לדעת רבינו ומה שהביא מפסוק דובער וגו' כבר ביארנוהו שבח להשי"ת:
 
 
 
@@ -15827,7 +15648,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/2:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/2:10:2)
 
 
-**שנאמר ופשט וכו' והרים**והכתוב אומר והוציא וגם לזו תיקן מרן ז"ל דלפי שיטתו הו"ל כאילו כתיב והרים את הדשן גם מ"ש ז"ל דלא הוצרך לכתוב גבי הוצאת הדשן שיהיו בגדיו פחותים דמהרמת הדשן הוא נלמד וכ"ש נמי הוא והך כ"ש תברתו בצדו דכיון דרבינו פסק לקמן דלאו עבודה היא מעתה קרוב לשמוע דפשוט הבגדים הוי מקדש לחול הן אמת שהתוס' כתבו שם דאף למ"ד דלאו עבודה היא מ"מ צריך ארבעה בגדי כהונה מכח הקישה אבל רבינו שסתם ולא ביאר ההיקש ודאי שיש לטעות שהרי מצינו להרמב"ן בפירוש התורה שכתב דיש אומרים ביומא דהוצאה לא בעיא בגדי כהונה ובשו"ת הרדב"ז ז"ל שנדפס מחדש ראיתי בסי' קי"א שהשיב לשואלו על לשון זה ע"פ שיטת התוס' דגם בהוצאה צריכה בגדי כהונה עיי"ש והרואה יראה שאין די בא"ר גם המל"מ ז"ל האריך הרבה בלשון זה עיין עליו ואין דעתי נוחה עד יבא מורה צדק. גם הסמ"ג עשין קצ"ב הזכיר חילוף הבגדים בהוצאה ולא הזכירם בהרמה ואין לומר דכ"ש הוא דבהוצאה שייכי טפי מהרמה שהרי הוא מתבזה ומתלכלך משא"כ בהרמה וכמ"ש רש"י ז"ל בדף י"ב ולזה יש ליישב. ומ"ש בספרי רבינו
+**שנאמר ופשט וכו' והרים** והכתוב אומר והוציא וגם לזו תיקן מרן ז"ל דלפי שיטתו הו"ל כאילו כתיב והרים את הדשן גם מ"ש ז"ל דלא הוצרך לכתוב גבי הוצאת הדשן שיהיו בגדיו פחותים דמהרמת הדשן הוא נלמד וכ"ש נמי הוא והך כ"ש תברתו בצדו דכיון דרבינו פסק לקמן דלאו עבודה היא מעתה קרוב לשמוע דפשוט הבגדים הוי מקדש לחול הן אמת שהתוס' כתבו שם דאף למ"ד דלאו עבודה היא מ"מ צריך ארבעה בגדי כהונה מכח הקישה אבל רבינו שסתם ולא ביאר ההיקש ודאי שיש לטעות שהרי מצינו להרמב"ן בפירוש התורה שכתב דיש אומרים ביומא דהוצאה לא בעיא בגדי כהונה ובשו"ת הרדב"ז ז"ל שנדפס מחדש ראיתי בסי' קי"א שהשיב לשואלו על לשון זה ע"פ שיטת התוס' דגם בהוצאה צריכה בגדי כהונה עיי"ש והרואה יראה שאין די בא"ר גם המל"מ ז"ל האריך הרבה בלשון זה עיין עליו ואין דעתי נוחה עד יבא מורה צדק. גם הסמ"ג עשין קצ"ב הזכיר חילוף הבגדים בהוצאה ולא הזכירם בהרמה ואין לומר דכ"ש הוא דבהוצאה שייכי טפי מהרמה שהרי הוא מתבזה ומתלכלך משא"כ בהרמה וכמ"ש רש"י ז"ל בדף י"ב ולזה יש ליישב. ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on Daily Offerings and Additional Offerings 2:10:3
@@ -15835,7 +15656,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/2:10:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/2:10:3)
 
 
-**פחותים מן הכלים**בדפוס מגדל עוז מן הבגדים:
+**פחותים מן הכלים** בדפוס מגדל עוז מן הבגדים:
 
 
 
@@ -15865,7 +15686,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/2:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/2:12:2)
 
 
-**שנתאכלו**בנוסח אחר כתב יד נמחק:
+**שנתאכלו** בנוסח אחר כתב יד נמחק:
 
 
 
@@ -15906,7 +15727,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/2:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/2:15:2)
 
 
-**שנאמר**בכתב יד נמחק. ומ"ש
+**שנאמר** בכתב יד נמחק. ומ"ש
 
 
 ###### Maaseh Rokeach on Daily Offerings and Additional Offerings 2:15:3
@@ -15914,7 +15735,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/2:15:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/2:15:3)
 
 
-**אסור**בכתב יד ואפילו:
+**אסור** בכתב יד ואפילו:
 
 
 
@@ -15980,7 +15801,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/3:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/3:12:2)
 
 
-**והדלקת הנרות הוא הטבתן**ראיתי להמבי"ט ז"ל בקרית ספר שהעתיק נר שכבה מדשנו ומדליקו וזהו הטבתן ע"כ משמע דמפרש דהטבה היינו דישון והדלקה ואין נראה כן מדברי רבינו כאן אלא דהטבה היא ההדלקה והדישון הוא העריכה כמ"ש לעיל מיערוך אותו אהרן ותו דלעיל מינה כתב והטבת נרות היינו דשונן מן האפר והוי היפך מ"ש כאן דההדלקה היא ההטבה לכך נראה דשם הטבה כולל שניהם אלא שעיקר פירוש תיבת הטבה היינו תיקונה וזה שייך יותר בדישון ומפני שגם ההדלקה הוי תיקון לכך נתייחסה גם היא בתיבה זו ואפשר שכן הבין בדברי רבינו ואם נאמר כן יתורץ למ"ש רבינו פ"ט דביאת מקדש הל' ז' דהדלקה כשרה בזרים וכו' ועיין מ"ש שם.
+**והדלקת הנרות הוא הטבתן** ראיתי להמבי"ט ז"ל בקרית ספר שהעתיק נר שכבה מדשנו ומדליקו וזהו הטבתן ע"כ משמע דמפרש דהטבה היינו דישון והדלקה ואין נראה כן מדברי רבינו כאן אלא דהטבה היא ההדלקה והדישון הוא העריכה כמ"ש לעיל מיערוך אותו אהרן ותו דלעיל מינה כתב והטבת נרות היינו דשונן מן האפר והוי היפך מ"ש כאן דההדלקה היא ההטבה לכך נראה דשם הטבה כולל שניהם אלא שעיקר פירוש תיבת הטבה היינו תיקונה וזה שייך יותר בדישון ומפני שגם ההדלקה הוי תיקון לכך נתייחסה גם היא בתיבה זו ואפשר שכן הבין בדברי רבינו ואם נאמר כן יתורץ למ"ש רבינו פ"ט דביאת מקדש הל' ז' דהדלקה כשרה בזרים וכו' ועיין מ"ש שם.
 
 
 ###### Maaseh Rokeach on Daily Offerings and Additional Offerings 3:12:3
@@ -15988,7 +15809,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/3:12:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/3:12:3)
 
 
-**ובעיקר**דינו של רבינו דס"ל דגם בבקר היה מדליק הנרות שכבו מלבד מ"ש ז"ל השכל מחייב ג"כ דהרי הקפידה תורה להטבה בבקר וכמ"ש ביומא דף כ"ג ואם אינו מדליק מה היא קפידה זו הרי היה יכול לדשנן בערב בשעת הדלקת כולם:
+**ובעיקר** דינו של רבינו דס"ל דגם בבקר היה מדליק הנרות שכבו מלבד מ"ש ז"ל השכל מחייב ג"כ דהרי הקפידה תורה להטבה בבקר וכמ"ש ביומא דף כ"ג ואם אינו מדליק מה היא קפידה זו הרי היה יכול לדשנן בערב בשעת הדלקת כולם:
 
 
 
@@ -16018,7 +15839,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/3:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/3:14:2)
 
 
-**בנר אחד**בנוסח אחר כתב יד בנר אחר ברי"ש:
+**בנר אחד** בנוסח אחר כתב יד בנר אחר ברי"ש:
 
 
 
@@ -16161,7 +15982,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/5:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/5:4:2)
 
 
-**וטפחו של זה בתוך טפחו של זה**בנוסח אחר כתב יד בצד טפחו של זה:
+**וטפחו של זה בתוך טפחו של זה** בנוסח אחר כתב יד בצד טפחו של זה:
 
 
 
@@ -16180,7 +16001,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/5:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/5:7:2)
 
 
-**אך**מה שיש לדקדק דאיך פסק ז"ל דאפייתו בפנים ואינו דוחה שבת לקמן הל' י' הא כיון שנתקדש בתנור שהוא כלי שרת אפסל בלינה כמ"ש בגמרא דרב אשי בדותא היא וכתבו שם התוס' תברא מי ששנה זו לא שנה זו א"כ איך פסק רבינו לשתיהם וכן הקשה הרב לח"מ ז"ל ולזה צ"ל דס"ל דתנור אינו מקדש כמ"ש מדבריו בפי"ב דמעשה הקרבנות וכן מצאתי בס' ברכת הזבח ז"ל דף כ"ז דאיכא מאן דאמר הכי בגמרא עיי"ש ובהכרח צ"ל לדעת רבינו דפיסול לינה אינו אלא בכלי שרת גמור כגון מרחשת שכתב פ"ג הל' י"ח אבל תנור לא ואפשר שגם לזה נתכוון רבינו במ"ש בפירוש המשנה דלא אתבריר דלמה לא יהא מותר לאפות אלא בעזרה כלומר דמכיון דלא דחי שבת מעתה למה קפדינן אפנים דוקא. והמבי"ט ז"ל בקרית ספר דקדק למ"ש דאם חל יום הכיפורים בשבת החלות מתחלקות לערב דמדלא אמר למחר משמע דמשום פיסול לינה עיי"ש ואם זה דיוק אמיתי צ"ל כנ"ל דאין התנור גורם פיסול לינה. אך אכתי קשה קצת דהא קי"ל אין לך דבר שנעשה מצותו ומועלין בו וה"נ כיון שנעשה מצותו דהרי סידרו על השלחן ואיך יפסל בלינה ודו"ק שוב מצאתי נוסח אחר כתב יד קדמון שכתוב בדברי רבינו לישתן ועריכתן ואפייתן בפנים ואם זה גירסא אמיתית יתיישב יותר:
+**אך** מה שיש לדקדק דאיך פסק ז"ל דאפייתו בפנים ואינו דוחה שבת לקמן הל' י' הא כיון שנתקדש בתנור שהוא כלי שרת אפסל בלינה כמ"ש בגמרא דרב אשי בדותא היא וכתבו שם התוס' תברא מי ששנה זו לא שנה זו א"כ איך פסק רבינו לשתיהם וכן הקשה הרב לח"מ ז"ל ולזה צ"ל דס"ל דתנור אינו מקדש כמ"ש מדבריו בפי"ב דמעשה הקרבנות וכן מצאתי בס' ברכת הזבח ז"ל דף כ"ז דאיכא מאן דאמר הכי בגמרא עיי"ש ובהכרח צ"ל לדעת רבינו דפיסול לינה אינו אלא בכלי שרת גמור כגון מרחשת שכתב פ"ג הל' י"ח אבל תנור לא ואפשר שגם לזה נתכוון רבינו במ"ש בפירוש המשנה דלא אתבריר דלמה לא יהא מותר לאפות אלא בעזרה כלומר דמכיון דלא דחי שבת מעתה למה קפדינן אפנים דוקא. והמבי"ט ז"ל בקרית ספר דקדק למ"ש דאם חל יום הכיפורים בשבת החלות מתחלקות לערב דמדלא אמר למחר משמע דמשום פיסול לינה עיי"ש ואם זה דיוק אמיתי צ"ל כנ"ל דאין התנור גורם פיסול לינה. אך אכתי קשה קצת דהא קי"ל אין לך דבר שנעשה מצותו ומועלין בו וה"נ כיון שנעשה מצותו דהרי סידרו על השלחן ואיך יפסל בלינה ודו"ק שוב מצאתי נוסח אחר כתב יד קדמון שכתוב בדברי רבינו לישתן ועריכתן ואפייתן בפנים ואם זה גירסא אמיתית יתיישב יותר:
 
 
 
@@ -16265,7 +16086,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/6:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/6:1:2)
 
 
-**ומבלשין את כל העזרה**ובס' שתי ידות דף נ"ח כתב בפשיטות שזה הממונה הוא אותו שהזכיר בסוף הלכות בית הבחירה. אך יש לגמגם בזה חדא משינוי עזרה לבית המוקד ותו דרבינו כתב כאן ויבואו ויעמדו בלשכת הגזית ויפייסו וכו' והתם משמע דבבית המוקד היו מפייסין לכך נראה בדעת רבינו דלעולם בבית המוקד היה מקיש אלא דמשום דחציו היה בנוי בקדש וכמ"ש התוס' יו"ט פ"ק דתמיד קרי ליה רבינו עזרה אף שהפייסות לא היו אלא בלשכת הגזית כמ"ש להדיא פ"ב דיומא דף כ"ה ובסוף הל' בית הבחירה לא כתב רבינו דין הפייסות מפני שסמך למ"ש כאן וידוע דלשכת הגזית חציה פתוח לקדש וחציה פתוח לחול כמ"ש שם ביומא והפייסות צריכין מקום קדוש משום דבבית אלהים נהלך ברגש ולזה נתכוון רבינו עוד עלה בדעתי לומר דהאי ויקיש על העזרה הכוונה שיקשקש בהשמעת קשקוש בשביל העזרה כדי לבלוש אותה וקרוב לזה מצאתי בס' עבודת ישראל דף נ"ב עיי"ש שהאריך ומ"מ מ"ש בתחילה נראה יותר ועיין עוד להרב לח"מ והמל"מ ז"ל:
+**ומבלשין את כל העזרה** ובס' שתי ידות דף נ"ח כתב בפשיטות שזה הממונה הוא אותו שהזכיר בסוף הלכות בית הבחירה. אך יש לגמגם בזה חדא משינוי עזרה לבית המוקד ותו דרבינו כתב כאן ויבואו ויעמדו בלשכת הגזית ויפייסו וכו' והתם משמע דבבית המוקד היו מפייסין לכך נראה בדעת רבינו דלעולם בבית המוקד היה מקיש אלא דמשום דחציו היה בנוי בקדש וכמ"ש התוס' יו"ט פ"ק דתמיד קרי ליה רבינו עזרה אף שהפייסות לא היו אלא בלשכת הגזית כמ"ש להדיא פ"ב דיומא דף כ"ה ובסוף הל' בית הבחירה לא כתב רבינו דין הפייסות מפני שסמך למ"ש כאן וידוע דלשכת הגזית חציה פתוח לקדש וחציה פתוח לחול כמ"ש שם ביומא והפייסות צריכין מקום קדוש משום דבבית אלהים נהלך ברגש ולזה נתכוון רבינו עוד עלה בדעתי לומר דהאי ויקיש על העזרה הכוונה שיקשקש בהשמעת קשקוש בשביל העזרה כדי לבלוש אותה וקרוב לזה מצאתי בס' עבודת ישראל דף נ"ב עיי"ש שהאריך ומ"מ מ"ש בתחילה נראה יותר ועיין עוד להרב לח"מ והמל"מ ז"ל:
 
 
 ###### Maaseh Rokeach on Daily Offerings and Additional Offerings 6:1:3
@@ -16292,7 +16113,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/6:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/6:5:2)
 
 
-**היתה משמשת בהן**טעות סופר הוא וצ"ל כהן ונמשך לאחריה וכמ"ש במשנה:
+**היתה משמשת בהן** טעות סופר הוא וצ"ל כהן ונמשך לאחריה וכמ"ש במשנה:
 
 
 ###### Maaseh Rokeach on Daily Offerings and Additional Offerings 6:5:3
@@ -16407,7 +16228,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/7:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/7:12:2)
 
 
-**ומקטיר השאר**תיבת השאר אין לה מובן שלא היה מקטיר אלא הקומץ וכן מצאתי בכתב יד קדמון השאר נמחק:
+**ומקטיר השאר** תיבת השאר אין לה מובן שלא היה מקטיר אלא הקומץ וכן מצאתי בכתב יד קדמון השאר נמחק:
 
 
 
@@ -16426,7 +16247,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/7:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/7:13:2)
 
 
-**ודין**איסור החדש עד הקרבת העומר כבר ביארו רבינו פ"י דמאכלות אסורות הל' ב' וכבר נתעוררו בזה הרב לח"מ והתוס' יו"ט פ"א דחלה והרב ברכת הזבח ז"ל ובס' קול בן לוי ביקש להליץ בעד מרן ז"ל עיין עליו ומה שאני תמיה יותר דאיך לא ראה מרן הקדוש דברי רבינו והרע"ב שם שפירשו כן עיין עליהם:
+**ודין** איסור החדש עד הקרבת העומר כבר ביארו רבינו פ"י דמאכלות אסורות הל' ב' וכבר נתעוררו בזה הרב לח"מ והתוס' יו"ט פ"א דחלה והרב ברכת הזבח ז"ל ובס' קול בן לוי ביקש להליץ בעד מרן ז"ל עיין עליו ומה שאני תמיה יותר דאיך לא ראה מרן הקדוש דברי רבינו והרע"ב שם שפירשו כן עיין עליהם:
 
 
 
@@ -16643,7 +16464,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/8:20:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/8:20:2)
 
 
-**הרי הדבר שקול וכו'**היינו משום שזה תדיר וזה מקודש ואיזה מהם שירצה יקדים וכמ"ש לקמן פ"ט הל' ב':
+**הרי הדבר שקול וכו'** היינו משום שזה תדיר וזה מקודש ואיזה מהם שירצה יקדים וכמ"ש לקמן פ"ט הל' ב':
 
 
 
@@ -16789,7 +16610,7 @@ Version (He): Friedberg Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/10:12:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Daily%20Offerings%20and%20Additional%20Offerings/r/10:12:1)
 
 
-**כבר ביארנו וכו'.**עיין לרבינו בפירוש המשנה פרק החליל:
+**כבר ביארנו וכו'.** עיין לרבינו בפירוש המשנה פרק החליל:
 
 
 
@@ -16928,7 +16749,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/1:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/1:15:2)
 
 
-**ואין להם עולה מן העז**בדפוס מגדל עוז ואין להם עולה מן העוף. ומ"ש בספרי רבינו
+**ואין להם עולה מן העז** בדפוס מגדל עוז ואין להם עולה מן העוף. ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on Sacrificial Procedure 1:15:3
@@ -16936,7 +16757,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/1:15:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/1:15:3)
 
 
-**שהיא עז ונאכלת**בנוסח אחר כתב יד שהוא שעיר:
+**שהיא עז ונאכלת** בנוסח אחר כתב יד שהוא שעיר:
 
 
 
@@ -17093,7 +16914,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/3:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/3:2:2)
 
 
-**ולפי**דעתי נראה מעיקרא קושיא ליתא דמאי דמרבינן מאיש איש לכל נדריהם ולכל נדבותם היינו בהקדיש סתם ועליה קאי קרא דבבקר לאפוקי עופות וזה הוא הדין שכתב רבינו בהלכות ערכין הקדיש נכסיו סתם וכו' ולקח בהם זכרים וכו' ואם זה נוהג בישראל מכל שכן וק"ו בעכו"ם שאם הקדיש סתם והיו בהם עופות פשיטא ודאי שימכרו וילקח בהם בהמות לעולות דוקא אבל אם פי' ההקדש דהיינו שאמר הרי עוף זה עולה ודאי שיקרב עולה כיון דמשתריא לגביה דהא מפרש ביה קרא אשר יקריבו לה' לעולה דמרבינן ליה לעכו"ם גם בפ"ק דחולין דף י"ג דרשינן איש איש לרבות הנכרים שנודרין נדרים ונדבות כישראל הרי שהושוו בזה לישראל לכל דבר והמיעוט של בבקר לא אתא אלא למקדיש סתם כדכתיב ברישיה דקרא וכן מצאתי בהרב קרית ספר ז"ל שכתב להדיא אשר יקריבו לה' לעולה אין לי אלא עולה בלבד (שהיא דרשת ר' עקיבא בגמ') פרט לכל שאר הקרבנות ועולת עוף הויא בכלל עולה דהא לא ממעטינן אלא שאר קרבנות וכו' ע"כ ובהל' ערכין הביא שם הדין האמור אלא ודאי נראין הדברים כמ"ש ומינה נמי לאידך שהקשה לדברי מרן שהביא מקרא דאשר יקריבו לה' לעולה אף דמרן ז"ל לא הביא אלא דברי (ר"מ) [ר"ע] ומ"מ כוונתו כנז"ל דבמקדש בפירוש עוף זה יהיה עולה נפיק שפיר מהך קרא דהא עולה הוא אלא שאין מקריב עמה נסכין כמ"ש לקמן הל' ה' וק"ל:
+**ולפי** דעתי נראה מעיקרא קושיא ליתא דמאי דמרבינן מאיש איש לכל נדריהם ולכל נדבותם היינו בהקדיש סתם ועליה קאי קרא דבבקר לאפוקי עופות וזה הוא הדין שכתב רבינו בהלכות ערכין הקדיש נכסיו סתם וכו' ולקח בהם זכרים וכו' ואם זה נוהג בישראל מכל שכן וק"ו בעכו"ם שאם הקדיש סתם והיו בהם עופות פשיטא ודאי שימכרו וילקח בהם בהמות לעולות דוקא אבל אם פי' ההקדש דהיינו שאמר הרי עוף זה עולה ודאי שיקרב עולה כיון דמשתריא לגביה דהא מפרש ביה קרא אשר יקריבו לה' לעולה דמרבינן ליה לעכו"ם גם בפ"ק דחולין דף י"ג דרשינן איש איש לרבות הנכרים שנודרין נדרים ונדבות כישראל הרי שהושוו בזה לישראל לכל דבר והמיעוט של בבקר לא אתא אלא למקדיש סתם כדכתיב ברישיה דקרא וכן מצאתי בהרב קרית ספר ז"ל שכתב להדיא אשר יקריבו לה' לעולה אין לי אלא עולה בלבד (שהיא דרשת ר' עקיבא בגמ') פרט לכל שאר הקרבנות ועולת עוף הויא בכלל עולה דהא לא ממעטינן אלא שאר קרבנות וכו' ע"כ ובהל' ערכין הביא שם הדין האמור אלא ודאי נראין הדברים כמ"ש ומינה נמי לאידך שהקשה לדברי מרן שהביא מקרא דאשר יקריבו לה' לעולה אף דמרן ז"ל לא הביא אלא דברי (ר"מ) [ר"ע] ומ"מ כוונתו כנז"ל דבמקדש בפירוש עוף זה יהיה עולה נפיק שפיר מהך קרא דהא עולה הוא אלא שאין מקריב עמה נסכין כמ"ש לקמן הל' ה' וק"ל:
 
 
 
@@ -17112,7 +16933,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/3:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/3:4:2)
 
 
-**ולענ"ד**נראה כדי שלא יסתור רבינו דברי עצמו ולא תקשי על מרן ז"ל נראה לענ"ד דהן הכי נמי דלהכעיס לעבירה אחת הוי מומר לכל התורה כולה והרי הוא כעכו"ם וכמ"ש להדיא בהלכות גזלה ואבדה והכא מילתא פסיקתא קתני דלאותה עבירה ודאי דאין מקבלין בין להכעיס בין לתיאבון משא"כ בשאר עבירות דנפקי מדיוק דבריו לא קאי אלא אלתיאבון שהזכיר דבההיא הה"נ דבשאר עבירות מקבלין אבל להכעיס ודאי דאין מקבלין כלל שהרי הוא כמחלל שבת ועובד ע"ז וכמ"ש בפ"י בהלכות גזלה וסמך אמה שכתב שם ומה שלא כללו כאן בהדי מחלל שבת וע"ז י"ל משום דהני תרתי חמירי טפי ואפילו לתיאבון הרי הוא כופר בכל התורה כולה ובהכי יתיישבו כל הקושיות וק"ל:
+**ולענ"ד** נראה כדי שלא יסתור רבינו דברי עצמו ולא תקשי על מרן ז"ל נראה לענ"ד דהן הכי נמי דלהכעיס לעבירה אחת הוי מומר לכל התורה כולה והרי הוא כעכו"ם וכמ"ש להדיא בהלכות גזלה ואבדה והכא מילתא פסיקתא קתני דלאותה עבירה ודאי דאין מקבלין בין להכעיס בין לתיאבון משא"כ בשאר עבירות דנפקי מדיוק דבריו לא קאי אלא אלתיאבון שהזכיר דבההיא הה"נ דבשאר עבירות מקבלין אבל להכעיס ודאי דאין מקבלין כלל שהרי הוא כמחלל שבת ועובד ע"ז וכמ"ש בפ"י בהלכות גזלה וסמך אמה שכתב שם ומה שלא כללו כאן בהדי מחלל שבת וע"ז י"ל משום דהני תרתי חמירי טפי ואפילו לתיאבון הרי הוא כופר בכל התורה כולה ובהכי יתיישבו כל הקושיות וק"ל:
 
 
 
@@ -17153,7 +16974,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/3:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/3:10:2)
 
 
-**אך**אמיתות הדבר נראה כדברי הרב לח"מ דמדקתני סמיכה וסמיכת זקנים משמע בהדיא דתרתי קתני ואשמועינן אגב ארחיה דבהני תרתי הדין הוא בשלשה גם בירושלמי דסנהדרין וסוטה איתא אמר רבי נראין דברי ר"ש בסמיכה ודברי ר"י בעריפה ע"כ ועל זה הירושלמי סמך רבינו לפסקיו ואינו מנגד לש"ס דילן כיון שהזכירו התוספתא דסמיכה וסמיכת זקנים אמנם דברי מרן ז"ל כאן ושם קשין וכבר הקשו עליו קושיות אחרות עיין להתוס' יו"ט והרב באר שבע והרב דינא דחיי ז"ל:
+**אך** אמיתות הדבר נראה כדברי הרב לח"מ דמדקתני סמיכה וסמיכת זקנים משמע בהדיא דתרתי קתני ואשמועינן אגב ארחיה דבהני תרתי הדין הוא בשלשה גם בירושלמי דסנהדרין וסוטה איתא אמר רבי נראין דברי ר"ש בסמיכה ודברי ר"י בעריפה ע"כ ועל זה הירושלמי סמך רבינו לפסקיו ואינו מנגד לש"ס דילן כיון שהזכירו התוספתא דסמיכה וסמיכת זקנים אמנם דברי מרן ז"ל כאן ושם קשין וכבר הקשו עליו קושיות אחרות עיין להתוס' יו"ט והרב באר שבע והרב דינא דחיי ז"ל:
 
 
 
@@ -17296,7 +17117,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/5:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/5:6:2)
 
 
-**על שתי**בדפוס מגדל עוז וכתיבת יד של שתי ומ"ש
+**על שתי** בדפוס מגדל עוז וכתיבת יד של שתי ומ"ש
 
 
 ###### Maaseh Rokeach on Sacrificial Procedure 5:6:3
@@ -17312,7 +17133,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/5:6:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/5:6:4)
 
 
-**ובעיקר**הדין כתב הכנסת הגדולה ז"ל בשם הרב דמשק אליעזר בשם הר"י ן' פלאט דמברכין על מצוה זו עיי"ש ולענ"ד נראה דיש לגמגם באלו הברכות דלא מצינו להם כלל מוחלט:
+**ובעיקר** הדין כתב הכנסת הגדולה ז"ל בשם הרב דמשק אליעזר בשם הר"י ן' פלאט דמברכין על מצוה זו עיי"ש ולענ"ד נראה דיש לגמגם באלו הברכות דלא מצינו להם כלל מוחלט:
 
 
 
@@ -17342,7 +17163,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/5:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/5:9:2)
 
 
-**וצריך שיהיה וכו' לא שיספג וכו'**עיין להמל"מ ז"ל שיישב דברי רבינו בלא דוחק כלל אף דאעיקרא דמילתא דברי רבינו הם כלשון הברייתא:
+**וצריך שיהיה וכו' לא שיספג וכו'** עיין להמל"מ ז"ל שיישב דברי רבינו בלא דוחק כלל אף דאעיקרא דמילתא דברי רבינו הם כלשון הברייתא:
 
 
 
@@ -17372,7 +17193,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/5:17:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/5:17:2)
 
 
-**ומנין שאינן טעונין אלא מתנה אחת שהרי נאמר בבכור ואת דמם תזרוק על המזבח וכו'**הרי שהתחיל בשפיכה וסיים בזריקה וכ"כ פ"ו דבכורות הל' ד' עיי"ש וידוע דזריקה מרחוק ושפיכה מקרוב גם בפ"ב דקרבן פסח הל' ו' כתב שחטו למולין וזרק הדם לשם מולין וערלים פסול שהזריקה חמורה שהיא עיקר הקרבן וכו' משמע דפסח בזריקה וכ"כ שם ברפ"ד בשר הפסח שנטמא ונודע לו מקודם זריקה וכו' וכאן כתב שפיכה גם שם פ"א הל' ו' כתב להדיא דם הפסח טעון שפיכה כנגד היסוד וכ"כ שם ספ"ג דם הפסח בשפיכה ושלמים בזריקה ונמצא רבינו סותר דברי עצמו גם ברפ"ב דפסולי המוקדשין כתב דמתנה אחת עיקר ושאר ארבע מתנות למצוה שנאמר ודם זבחיך ישפך שפיכת הדם על המזבח הוא העיקר הרי דלזריקה קרי שפיכה ושוב כתב וכל הניתנין בזריקה שנתנן בשפיכה יצא שנאמר ודם זבחיך ישפך ע"כ ואתמהא דכלפי לייא הוא דתחילה הוכיח מהך קרא לזריקה ושוב הוכיח ממנו (לזריקה) [לשפיכה] ומרן ז"ל שם עמד על דברי רבינו והרבה יותר יש לעמוד מצד הסוגייאות.
+**ומנין שאינן טעונין אלא מתנה אחת שהרי נאמר בבכור ואת דמם תזרוק על המזבח וכו'** הרי שהתחיל בשפיכה וסיים בזריקה וכ"כ פ"ו דבכורות הל' ד' עיי"ש וידוע דזריקה מרחוק ושפיכה מקרוב גם בפ"ב דקרבן פסח הל' ו' כתב שחטו למולין וזרק הדם לשם מולין וערלים פסול שהזריקה חמורה שהיא עיקר הקרבן וכו' משמע דפסח בזריקה וכ"כ שם ברפ"ד בשר הפסח שנטמא ונודע לו מקודם זריקה וכו' וכאן כתב שפיכה גם שם פ"א הל' ו' כתב להדיא דם הפסח טעון שפיכה כנגד היסוד וכ"כ שם ספ"ג דם הפסח בשפיכה ושלמים בזריקה ונמצא רבינו סותר דברי עצמו גם ברפ"ב דפסולי המוקדשין כתב דמתנה אחת עיקר ושאר ארבע מתנות למצוה שנאמר ודם זבחיך ישפך שפיכת הדם על המזבח הוא העיקר הרי דלזריקה קרי שפיכה ושוב כתב וכל הניתנין בזריקה שנתנן בשפיכה יצא שנאמר ודם זבחיך ישפך ע"כ ואתמהא דכלפי לייא הוא דתחילה הוכיח מהך קרא לזריקה ושוב הוכיח ממנו (לזריקה) [לשפיכה] ומרן ז"ל שם עמד על דברי רבינו והרבה יותר יש לעמוד מצד הסוגייאות.
 
 
 ###### Maaseh Rokeach on Sacrificial Procedure 5:17:3
@@ -17380,7 +17201,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/5:17:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/5:17:3)
 
 
-**אך**מאי דנראה לענ"ד פשוט בכוונת רבינו מכח פסקיו (אלא) [אלו] דס"ל דשפיכה וזריקה חדא הוא דהרי אחר שזרק בהכרח יפול ליסוד שכל קפידת הפסוק היא על היסוד אלא דבפסח לחודיה קבלו חז"ל שהוא בשפיכה דוקא כמ"ש בפסחים דף פ"ט ודף קכ"א וזהו מ"ש פ"א דקרבן פסח וספ"ג דדם הפסח בשפיכה ולגלות לנו כוונתו דשפיכה וזריקה חדא היא לענין הכשר הקרבן כתב בפרקין אבכור ומעשר ופסח דטעונין מתנה אחת בשפיכה כנגד היסוד דהיינו עיקר הכשר הקרבן ולכך נתחכם להביא הפסוק דאת דמם תזרוק להורות דהיינו שפיכה היינו זריקה ולא נחית הכא אלא ללמדנו דטעונין מתנה אחת לבד מפני שכבר ביאר פרטי המתנות במקומם דבבכורות פ"ו ביאר זריקת דם הבכור ובק"פ דין הפסח אך הן הכי נמי דבהכשר הקרבן קפדינן דהניתנין בשפיכה אם נתנן בזריקה לא יצא משא"כ הניתנין בזריקה אם נתנן בשפיכה יצא כמ"ש ספ"ג דקרבן פסח ופ"ב דפסולי המוקדשין הל' ב' וה"ט מריבויא דודם זבחיך ישפך דמהתם הוא דילפינן דזריקה בכלל שפיכה גם מכמה משניות שסתם רבינו הקדוש גבי פסח לשון זריקה כגון ההיא דשחטו למולין וזרק דמו לערלים ובין ההיא דפסח שנטמא ונודע לו קודם זריקה וכיוצא וא"א לומר דלאו הלכתא נינהו דהא קי"ל כר"ע מחבירו והוא ס"ל בשלהי פסחים דלא זו פוטרת זו ולא זו פוטרת זו ופסק רבינו כוותיה פ"ח דחמץ ומצה הל' ז' דס"ל דפסח בשפיכה לכתחילה גם מתני' דפרק בית שמאי אתיא כר"ע לבית הלל כמ"ש שם בגמרא סבר לה כר"ע וכו' ובפרק האשה דף פ"ט אמרו והא שלמים בזריקה ופסח בשפיכה ומתרץ מאי נפק"מ והתניא מנין לניתנין בזריקה שנתנן בשפיכה שיצא וכו' אלמא דשני הדרשות אמת ועיין התוס' שם ומכח הך סוגיא סתמית פסק לה הכי ומייתי לה מהפסוק דודם זבחיך ישפך.
+**אך** מאי דנראה לענ"ד פשוט בכוונת רבינו מכח פסקיו (אלא) [אלו] דס"ל דשפיכה וזריקה חדא הוא דהרי אחר שזרק בהכרח יפול ליסוד שכל קפידת הפסוק היא על היסוד אלא דבפסח לחודיה קבלו חז"ל שהוא בשפיכה דוקא כמ"ש בפסחים דף פ"ט ודף קכ"א וזהו מ"ש פ"א דקרבן פסח וספ"ג דדם הפסח בשפיכה ולגלות לנו כוונתו דשפיכה וזריקה חדא היא לענין הכשר הקרבן כתב בפרקין אבכור ומעשר ופסח דטעונין מתנה אחת בשפיכה כנגד היסוד דהיינו עיקר הכשר הקרבן ולכך נתחכם להביא הפסוק דאת דמם תזרוק להורות דהיינו שפיכה היינו זריקה ולא נחית הכא אלא ללמדנו דטעונין מתנה אחת לבד מפני שכבר ביאר פרטי המתנות במקומם דבבכורות פ"ו ביאר זריקת דם הבכור ובק"פ דין הפסח אך הן הכי נמי דבהכשר הקרבן קפדינן דהניתנין בשפיכה אם נתנן בזריקה לא יצא משא"כ הניתנין בזריקה אם נתנן בשפיכה יצא כמ"ש ספ"ג דקרבן פסח ופ"ב דפסולי המוקדשין הל' ב' וה"ט מריבויא דודם זבחיך ישפך דמהתם הוא דילפינן דזריקה בכלל שפיכה גם מכמה משניות שסתם רבינו הקדוש גבי פסח לשון זריקה כגון ההיא דשחטו למולין וזרק דמו לערלים ובין ההיא דפסח שנטמא ונודע לו קודם זריקה וכיוצא וא"א לומר דלאו הלכתא נינהו דהא קי"ל כר"ע מחבירו והוא ס"ל בשלהי פסחים דלא זו פוטרת זו ולא זו פוטרת זו ופסק רבינו כוותיה פ"ח דחמץ ומצה הל' ז' דס"ל דפסח בשפיכה לכתחילה גם מתני' דפרק בית שמאי אתיא כר"ע לבית הלל כמ"ש שם בגמרא סבר לה כר"ע וכו' ובפרק האשה דף פ"ט אמרו והא שלמים בזריקה ופסח בשפיכה ומתרץ מאי נפק"מ והתניא מנין לניתנין בזריקה שנתנן בשפיכה שיצא וכו' אלמא דשני הדרשות אמת ועיין התוס' שם ומכח הך סוגיא סתמית פסק לה הכי ומייתי לה מהפסוק דודם זבחיך ישפך.
 
 
 ###### Maaseh Rokeach on Sacrificial Procedure 5:17:4
@@ -17388,7 +17209,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/5:17:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/5:17:4)
 
 
-**וא"ת**איך אפשר שלש דרשות מחד קרא חדא לניתנין על מזבח החיצון שנתנן מתנה אחת כיפר כמ"ש בריש פרק בית שמאי ופסקו רבינו (רפי"ו) [רפ"ב] דפסולי המוקדשין ועוד דרשו לניתנין בזריקה שנתנן בשפיכה יצא ועוד דרשו לפסח שהוא בשפיכה וי"ל דשפיר מדרשו כולהו תלת דמדכתיב ודם זבחיך ישפך דשפיכה אחת במשמע דרשו שאם נתן מתנה אחת כיפר ומדכתיב ישפך ולא כתיב יזרק שהיא בכל הקרבנות דרשו לנתנין בזריקה שאם נתנן בשפיכה יצא ומדסיים הפסוק ודם זבחיך ישפך על מזבח ה' אלהיך והבשר תאכל איזהו קרבן שאוכלים כל הבשר אין לנו אלא פסח כידוע ועליה קאי ישפך אלמא פסח בשפיכה דוקא הכלל העולה דכוונת רבינו מבוארת ואין כאן שום סתירה ולענין הסוגייאות כבר עמדו עליהם התוס' ז"ל ריש פרק בית שמאי ושלהי פסחים ויבאו פסקי רבינו על נכון בקל העיון. שוב ראיתי להרב חיים אבועלפיה ז"ל בס' מקראי קודש שעמד גם הוא ע"ז וקצת דבריו מעין מ"ש עיי"ש:
+**וא"ת** איך אפשר שלש דרשות מחד קרא חדא לניתנין על מזבח החיצון שנתנן מתנה אחת כיפר כמ"ש בריש פרק בית שמאי ופסקו רבינו (רפי"ו) [רפ"ב] דפסולי המוקדשין ועוד דרשו לניתנין בזריקה שנתנן בשפיכה יצא ועוד דרשו לפסח שהוא בשפיכה וי"ל דשפיר מדרשו כולהו תלת דמדכתיב ודם זבחיך ישפך דשפיכה אחת במשמע דרשו שאם נתן מתנה אחת כיפר ומדכתיב ישפך ולא כתיב יזרק שהיא בכל הקרבנות דרשו לנתנין בזריקה שאם נתנן בשפיכה יצא ומדסיים הפסוק ודם זבחיך ישפך על מזבח ה' אלהיך והבשר תאכל איזהו קרבן שאוכלים כל הבשר אין לנו אלא פסח כידוע ועליה קאי ישפך אלמא פסח בשפיכה דוקא הכלל העולה דכוונת רבינו מבוארת ואין כאן שום סתירה ולענין הסוגייאות כבר עמדו עליהם התוס' ז"ל ריש פרק בית שמאי ושלהי פסחים ויבאו פסקי רבינו על נכון בקל העיון. שוב ראיתי להרב חיים אבועלפיה ז"ל בס' מקראי קודש שעמד גם הוא ע"ז וקצת דבריו מעין מ"ש עיי"ש:
 
 
 
@@ -17426,7 +17247,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/5:21:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/5:21:3)
 
 
-**לכך**נראה דאין כאן קושיא כלל ודברי מרן שרירין וקיימין דהא דהקשו בגמרא אטו גר לאו איש הוא ותירצו במת שאין לו יורשין דהיינו עולה שאין לה בעלים וכמ"ש רש"י ז"ל היינו לר' יוסי בר יהודה דעולת איש אתא לאפוקי גר שמת ואין לו יורשין דאין עורה לכהנים ורבינו עסיק ופסק כר' יהודה דלא מיעט עולת איש אלא עולת הקדש והיינו מהברייתא דקתני התם אין לי אלא עולת איש עולת גרים נשים ועבדים מנין ת"ל עור העולה ריבה וכו' ועלה הוא דהרגיש מרן ז"ל דנוסחת רבינו עיקר דקתני בה כותים דהוי רבותא דלגירסתו קשה דגר הרי הוא בכלל איש וא"ת דסוף סוף כיון דלפי האמת אף בגר שמת ואין לו יורשין עורותיהם לכהנים לפי פסקו של רבינו כרבי יהודה מעתה גם גרים דקתני בברייתא משמעותו אפילו גר שמת ואין לו יורשין דהוי רבותא טפי ולמה מחקה מרן ז"ל י"ל דכיון דברייתא קתני סתמא אף את"ל דמשמעותא אפילו שמת יותר מסתבר כותי מגר דכותי ודאי דאין לו יורשים מקרי דאין אבות לגוי והוי רבותא דאפ"ה עורותיהם לכהנים דאילו גר סתמא הרי הוא איש גמור ויותר שייכות יש לו עם ישראל טפי מגוי גמור וזה לא הוי רבותא וזה קשה עוד למה שסיים הרב לדברי רבינו דכ"ש גר דהא האי טעמא גופא הרי סיוע לדברי מרן ז"ל ודו"ק ודע דבדפוס חדש מצאתי בדברי הברייתא כתוב נוסח אחר כותים כדברי מרן ז"ל:
+**לכך** נראה דאין כאן קושיא כלל ודברי מרן שרירין וקיימין דהא דהקשו בגמרא אטו גר לאו איש הוא ותירצו במת שאין לו יורשין דהיינו עולה שאין לה בעלים וכמ"ש רש"י ז"ל היינו לר' יוסי בר יהודה דעולת איש אתא לאפוקי גר שמת ואין לו יורשין דאין עורה לכהנים ורבינו עסיק ופסק כר' יהודה דלא מיעט עולת איש אלא עולת הקדש והיינו מהברייתא דקתני התם אין לי אלא עולת איש עולת גרים נשים ועבדים מנין ת"ל עור העולה ריבה וכו' ועלה הוא דהרגיש מרן ז"ל דנוסחת רבינו עיקר דקתני בה כותים דהוי רבותא דלגירסתו קשה דגר הרי הוא בכלל איש וא"ת דסוף סוף כיון דלפי האמת אף בגר שמת ואין לו יורשין עורותיהם לכהנים לפי פסקו של רבינו כרבי יהודה מעתה גם גרים דקתני בברייתא משמעותו אפילו גר שמת ואין לו יורשין דהוי רבותא טפי ולמה מחקה מרן ז"ל י"ל דכיון דברייתא קתני סתמא אף את"ל דמשמעותא אפילו שמת יותר מסתבר כותי מגר דכותי ודאי דאין לו יורשים מקרי דאין אבות לגוי והוי רבותא דאפ"ה עורותיהם לכהנים דאילו גר סתמא הרי הוא איש גמור ויותר שייכות יש לו עם ישראל טפי מגוי גמור וזה לא הוי רבותא וזה קשה עוד למה שסיים הרב לדברי רבינו דכ"ש גר דהא האי טעמא גופא הרי סיוע לדברי מרן ז"ל ודו"ק ודע דבדפוס חדש מצאתי בדברי הברייתא כתוב נוסח אחר כותים כדברי מרן ז"ל:
 
 
 
@@ -17448,7 +17269,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/6:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/6:2:2)
 
 
-**ולענ"ד**נראה הדבר ברור דלעולם רבינו פסק כרבי אלא דבהא דגיד הנשה לא פסק כוותיה מכח דברי רב הונא דקאמר גיד הנשה של עולה חולצו לתפוח מדכתיב ממשקה ישראל מן המותר לישראל וכו' ותניא כוותיה התם להדיא ואין זה פלא בפסק הדין דלעולם בעיקר המחלוקת פסק כרבי אמנם בהא נייד מדברי רבי מכח הא דרב הונא כאמור וגם ראיתי בס' לחם יהודה ז"ל שכתב כן אך במ"ש שם דדברי רב הונא הם אליבא דכו"ע אין נראה כלל וא"צ ראיה לזה שהדברים פשוטין הרבה:
+**ולענ"ד** נראה הדבר ברור דלעולם רבינו פסק כרבי אלא דבהא דגיד הנשה לא פסק כוותיה מכח דברי רב הונא דקאמר גיד הנשה של עולה חולצו לתפוח מדכתיב ממשקה ישראל מן המותר לישראל וכו' ותניא כוותיה התם להדיא ואין זה פלא בפסק הדין דלעולם בעיקר המחלוקת פסק כרבי אמנם בהא נייד מדברי רבי מכח הא דרב הונא כאמור וגם ראיתי בס' לחם יהודה ז"ל שכתב כן אך במ"ש שם דדברי רב הונא הם אליבא דכו"ע אין נראה כלל וא"צ ראיה לזה שהדברים פשוטין הרבה:
 
 
 
@@ -17533,7 +17354,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/7:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/7:3:2)
 
 
-**ולענ"ד**נראה דבההיא דטבול יום דף ק"ד לרבינו קשיתיה בההיא דרבי ירמיה בר אבא דמפרש בעיית ר' אלעזר אליבא דמ"ד עדיין לא הגיע זמנו לצאת וכו' דמשמע דלאידך תנא אין כאן בעייא דזה אינו שהרי בפרק כל התדיר (זבחים דף פ"ט) מסיק דבאמורין נמי פליגי ר"י ור"ל ונמצא דאין מחלוקתן תלוי בסופן לצאת או אין סופן לצאת שהרי האמורין אין סופן לצאת ודאי ואפ"ה ר"י מכשיר אם לא שנאמר דרבי ירמיה בר אבא ס"ל כדקס"ד מעיקרא דבבשר דוקא פליגי דאז מוכרח דטעמם משום סופה לצאת אמנם אנן בדידן כיון דחזינן לר"א ור"ע דאיפליגו באימורים כדאיתא התם מעתה נאמר בשופי דר"י ור"ל איפליגו ג"כ באימורים ומאי דנקט בשר להודיעך כחו דר"ל ולפ"ז תבא הבעיא גם לר"י והוא קרוב לדברי מהר"י קורקוס ז"ל אלא שלא תפול על דברינו קושיית הרב לח"מ ז"ל שהקשה דלדברי רבינו זריקה שמועלת לשרפה היינו דוקא ביצאו חוץ למחיצתן דאין סופן לצאת ע"פ דברי מרן ז"ל שם אלא דרבינו מפרש דהבעיא שייכא גם לר"י מכח האימורים דמינה מוכח דאין טעם פלוגתייהו מפני שסופן לצאת (אלא מפני שהזריקה עושה אותן ק"ק כמ"ש רש"י) ולפי האמור דבריו כאן הם לענין האימורים כדברי לוי ממש אכן לענין הבשר של פרים הנשרפים בסוף פ"ה פסק להחמיר מכח בעיית ר' ירמיה בר אבא דידוע דפרים הנשרפים בשרן חובה לצאת ואין זה בכלל מחלוקת ר"י ור"ל דאינהו בקדשים קלים אמרי ואין חובן לצאת כוותיהו:
+**ולענ"ד** נראה דבההיא דטבול יום דף ק"ד לרבינו קשיתיה בההיא דרבי ירמיה בר אבא דמפרש בעיית ר' אלעזר אליבא דמ"ד עדיין לא הגיע זמנו לצאת וכו' דמשמע דלאידך תנא אין כאן בעייא דזה אינו שהרי בפרק כל התדיר (זבחים דף פ"ט) מסיק דבאמורין נמי פליגי ר"י ור"ל ונמצא דאין מחלוקתן תלוי בסופן לצאת או אין סופן לצאת שהרי האמורין אין סופן לצאת ודאי ואפ"ה ר"י מכשיר אם לא שנאמר דרבי ירמיה בר אבא ס"ל כדקס"ד מעיקרא דבבשר דוקא פליגי דאז מוכרח דטעמם משום סופה לצאת אמנם אנן בדידן כיון דחזינן לר"א ור"ע דאיפליגו באימורים כדאיתא התם מעתה נאמר בשופי דר"י ור"ל איפליגו ג"כ באימורים ומאי דנקט בשר להודיעך כחו דר"ל ולפ"ז תבא הבעיא גם לר"י והוא קרוב לדברי מהר"י קורקוס ז"ל אלא שלא תפול על דברינו קושיית הרב לח"מ ז"ל שהקשה דלדברי רבינו זריקה שמועלת לשרפה היינו דוקא ביצאו חוץ למחיצתן דאין סופן לצאת ע"פ דברי מרן ז"ל שם אלא דרבינו מפרש דהבעיא שייכא גם לר"י מכח האימורים דמינה מוכח דאין טעם פלוגתייהו מפני שסופן לצאת (אלא מפני שהזריקה עושה אותן ק"ק כמ"ש רש"י) ולפי האמור דבריו כאן הם לענין האימורים כדברי לוי ממש אכן לענין הבשר של פרים הנשרפים בסוף פ"ה פסק להחמיר מכח בעיית ר' ירמיה בר אבא דידוע דפרים הנשרפים בשרן חובה לצאת ואין זה בכלל מחלוקת ר"י ור"ל דאינהו בקדשים קלים אמרי ואין חובן לצאת כוותיהו:
 
 
 
@@ -17571,7 +17392,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/7:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/7:6:2)
 
 
-**על יסוד המזבח**טעות סופר הוא וצ"ל אל יסוד והרב לח"מ ז"ל נראה שלא היה לפניו הכ"מ עיין עליו:
+**על יסוד המזבח** טעות סופר הוא וצ"ל אל יסוד והרב לח"מ ז"ל נראה שלא היה לפניו הכ"מ עיין עליו:
 
 
 
@@ -17678,7 +17499,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/8:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/8:10:2)
 
 
-**ואין**לגמגם ממ"ש רבינו בהלכות איסורי ביאה ואיזהו לעיסת גריסין הוא שילעוס הגריסין עד שיתערב עם הפול רוק הרבה בפיו ע"כ דזה נוטה לדברי ר"ל וכמ"ש הרב לח"מ וס' ברכת הזבח ז"ל דאין כאן גמגום שהרי תנן התם דף ס"ב מי גריסין לעיסת גריסין של פול חלוקת נפש ופי' רש"י שנחלק האוכל מן הקליפה ורבינו בפירוש המשנה כתב ופי' אמרו לעיסת גריסין של פול וחלוקת נפש שילעוס הפולין וימזוג עם לעיסתן רוק הרבה מפיו ע"כ דמשמע דר"ל שצריכין לעיסה רבה שעל ידי זה ממילא יתרבה הרוק והיינו כוונת הבלא דפומא שאמרו בגמרא לדעת רבינו ולענין הבנת הסוגיא דפרק דם החטאת הנ"ל מלבד מ"ש התוס' שם דיש לפרש קושיית הגמרא או אמתני' או אר"ל או הרב נחמן גופיה ובקל יש ליישב עוד ראיתי להרדב"ז ז"ל שנדפס מחדש בדף ע"ח שיישב הסוגיא בדרך שקלא וטריא בעלמא עיין עליו והנראה לענ"ד בראשונה נכון:
+**ואין** לגמגם ממ"ש רבינו בהלכות איסורי ביאה ואיזהו לעיסת גריסין הוא שילעוס הגריסין עד שיתערב עם הפול רוק הרבה בפיו ע"כ דזה נוטה לדברי ר"ל וכמ"ש הרב לח"מ וס' ברכת הזבח ז"ל דאין כאן גמגום שהרי תנן התם דף ס"ב מי גריסין לעיסת גריסין של פול חלוקת נפש ופי' רש"י שנחלק האוכל מן הקליפה ורבינו בפירוש המשנה כתב ופי' אמרו לעיסת גריסין של פול וחלוקת נפש שילעוס הפולין וימזוג עם לעיסתן רוק הרבה מפיו ע"כ דמשמע דר"ל שצריכין לעיסה רבה שעל ידי זה ממילא יתרבה הרוק והיינו כוונת הבלא דפומא שאמרו בגמרא לדעת רבינו ולענין הבנת הסוגיא דפרק דם החטאת הנ"ל מלבד מ"ש התוס' שם דיש לפרש קושיית הגמרא או אמתני' או אר"ל או הרב נחמן גופיה ובקל יש ליישב עוד ראיתי להרדב"ז ז"ל שנדפס מחדש בדף ע"ח שיישב הסוגיא בדרך שקלא וטריא בעלמא עיין עליו והנראה לענ"ד בראשונה נכון:
 
 
 
@@ -17697,7 +17518,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/8:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/8:14:2)
 
 
-**ולענ"ד**נראה דהדבר מבואר דרבינו קשיתיה בגמ' בדרש דדריש אותה להיה לה שעת הכושר דלא בעי כבוס דהא האי קרא גבי אכילה כתיב כל זכר בכהנים יאכל אותה ומה ענין הכיבוס לזה אף שבעל כרחך צ"ל דדריש לה באם אינו ענין ומכח זה הדוחק ביאר ז"ל דהת"ק דקתני מדמה ולא מדם פסולה הוא סברא שלישית ולא כמ"ש רש"י דר' עקיבא ור"ש לפרושי מלתיה דת"ק אתו אלא דת"ק ס"ל דמדמה אתי למעט שניהם והיינו טעמא נמי דלא פסק כר"ע דאף דהלכתא כוותיה מחבירו הכא איתא ת"ק ור"ש וסתם מתני' לפלוגי עליה וע"פ האמור לא פליג הך סתמא ההאיך דלקמן דבין קדשי קדשים בין קדשים קלים בעו מריקה ושטיפה דכיון דממעטינן מדמה שניהם לענין כבוס מעתה אייתר לן אותה למעוטי תרומה דלא בעי מריקה ושטיפה עיין מ"ש פט"ו דהל' תרומות הל' י"ט וכעין זה מצאתי להרב לח"מ ז"ל שבח לי"ת. ומה שלא השיב רבינו לחכמי לוניל ז"ל מדרשא דאותה כמ"ש מרן ז"ל שם י"ל משום דהוא הצריך שטיפה עכ"פ שהוא בצונן כמ"ש לעיל הל' י"ב:
+**ולענ"ד** נראה דהדבר מבואר דרבינו קשיתיה בגמ' בדרש דדריש אותה להיה לה שעת הכושר דלא בעי כבוס דהא האי קרא גבי אכילה כתיב כל זכר בכהנים יאכל אותה ומה ענין הכיבוס לזה אף שבעל כרחך צ"ל דדריש לה באם אינו ענין ומכח זה הדוחק ביאר ז"ל דהת"ק דקתני מדמה ולא מדם פסולה הוא סברא שלישית ולא כמ"ש רש"י דר' עקיבא ור"ש לפרושי מלתיה דת"ק אתו אלא דת"ק ס"ל דמדמה אתי למעט שניהם והיינו טעמא נמי דלא פסק כר"ע דאף דהלכתא כוותיה מחבירו הכא איתא ת"ק ור"ש וסתם מתני' לפלוגי עליה וע"פ האמור לא פליג הך סתמא ההאיך דלקמן דבין קדשי קדשים בין קדשים קלים בעו מריקה ושטיפה דכיון דממעטינן מדמה שניהם לענין כבוס מעתה אייתר לן אותה למעוטי תרומה דלא בעי מריקה ושטיפה עיין מ"ש פט"ו דהל' תרומות הל' י"ט וכעין זה מצאתי להרב לח"מ ז"ל שבח לי"ת. ומה שלא השיב רבינו לחכמי לוניל ז"ל מדרשא דאותה כמ"ש מרן ז"ל שם י"ל משום דהוא הצריך שטיפה עכ"פ שהוא בצונן כמ"ש לעיל הל' י"ב:
 
 
 ###### Maaseh Rokeach on Sacrificial Procedure 8:14:3
@@ -17713,7 +17534,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/8:14:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/8:14:4)
 
 
-**והנה**התוס' ז"ל בפסחים דף ל' ד"ה התורה העידה וכו' הקשו דהיכי ילפינן מיניה דילמא גזרת הכתוב הוא דאפילו תלאו באויר התנור בעא רבא אי קפיד רחמנא אבישול בלא בילוע ותירצו דבכלי נחשת מועיל שטיפה ומריקה אפי' בבישול ובילוע א"כ מה שהקפיד בכלי חרס אבישול בלא בילוע היינו לפי שעשאו כבישול ובילוע ולר"ת וכו' וכ"כ שם בזבחים עיין עליהם וכל זה אינו מעלה ארוכה לדברי רבינו כמבואר.
+**והנה** התוס' ז"ל בפסחים דף ל' ד"ה התורה העידה וכו' הקשו דהיכי ילפינן מיניה דילמא גזרת הכתוב הוא דאפילו תלאו באויר התנור בעא רבא אי קפיד רחמנא אבישול בלא בילוע ותירצו דבכלי נחשת מועיל שטיפה ומריקה אפי' בבישול ובילוע א"כ מה שהקפיד בכלי חרס אבישול בלא בילוע היינו לפי שעשאו כבישול ובילוע ולר"ת וכו' וכ"כ שם בזבחים עיין עליהם וכל זה אינו מעלה ארוכה לדברי רבינו כמבואר.
 
 
 ###### Maaseh Rokeach on Sacrificial Procedure 8:14:5
@@ -17721,7 +17542,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/8:14:5](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/8:14:5)
 
 
-**ומאי**דנראה לענ"ד עם מ"ש בשלהי ע"ז מה ענין קדשים אצל גיעולי גוים הכא היתירא בלע התם איסורא בלע אמר רבא סוף סוף כי קא פליט איסורא קא פליט ומסיק דבעידנא דקא פליט ליתיה לאיסורא (במיניה) [בעיניה] ע"כ נמצא (דבע"פ) [דבע"כ] כי בלע היתירה בלע וכיון דחזינן דהקפידה תורה בחטאת להצריכו שבירה דוקא ש"מ דכיון דסופו לבא לידי מותר אם לא דבלוע בו מכאן למדו חז"ל דאינו יוצא מידי דופיו משא"כ בשאר קדשים דהשתא דהיתירא בלע לא הקפידה תורה על השבירה עד שיבא לידי נותר דאז ודאי הרי הוא כשאר איסורין דדינן בשבירה ולכך כל עוד שלא נעשה נותר שחוזרין ומבשלים בו די לו במריקה ושטיפה משא"כ בחטאת ומ"מ ממנה אנו למידין עכ"פ ובהכי ניחא למ"ש רבינו בתחילת דין זה בבישול בלא בילוע דהרי הדבר ספק ומרן ז"ל הצריך עיון שלא פסק להחמיר עיין עליו. ולפי דרכינו מובן דאם היה פוסק להחמיר היה נראה דהויא גזרת הכתוב וזה אינו דעכ"פ אנו צריכין ללמוד ממנה לשאר איסורין לכך כתב דהדבר ספק מהטעם האמור דאף דהשתא איסורא בלע נידון על שם סופו ומשום חומרא דחטאת ודו"ק. ועם האמור תתורץ הקושיא שהקשה עוד הרב הנ"ל על הרד"ך בית י"ח שתמה על הרא"ם ועל הסמ"ג ז"ל דלמה לא תמה על רבינו ג"כ ולפי האמור אין כאן קושיא שרבינו מודה ואזיל דאף בשאר קדשים אם נותר בעי שבירה כשאר איסורין כנ"ל ודו"ק:
+**ומאי** דנראה לענ"ד עם מ"ש בשלהי ע"ז מה ענין קדשים אצל גיעולי גוים הכא היתירא בלע התם איסורא בלע אמר רבא סוף סוף כי קא פליט איסורא קא פליט ומסיק דבעידנא דקא פליט ליתיה לאיסורא (במיניה) [בעיניה] ע"כ נמצא (דבע"פ) [דבע"כ] כי בלע היתירה בלע וכיון דחזינן דהקפידה תורה בחטאת להצריכו שבירה דוקא ש"מ דכיון דסופו לבא לידי מותר אם לא דבלוע בו מכאן למדו חז"ל דאינו יוצא מידי דופיו משא"כ בשאר קדשים דהשתא דהיתירא בלע לא הקפידה תורה על השבירה עד שיבא לידי נותר דאז ודאי הרי הוא כשאר איסורין דדינן בשבירה ולכך כל עוד שלא נעשה נותר שחוזרין ומבשלים בו די לו במריקה ושטיפה משא"כ בחטאת ומ"מ ממנה אנו למידין עכ"פ ובהכי ניחא למ"ש רבינו בתחילת דין זה בבישול בלא בילוע דהרי הדבר ספק ומרן ז"ל הצריך עיון שלא פסק להחמיר עיין עליו. ולפי דרכינו מובן דאם היה פוסק להחמיר היה נראה דהויא גזרת הכתוב וזה אינו דעכ"פ אנו צריכין ללמוד ממנה לשאר איסורין לכך כתב דהדבר ספק מהטעם האמור דאף דהשתא איסורא בלע נידון על שם סופו ומשום חומרא דחטאת ודו"ק. ועם האמור תתורץ הקושיא שהקשה עוד הרב הנ"ל על הרד"ך בית י"ח שתמה על הרא"ם ועל הסמ"ג ז"ל דלמה לא תמה על רבינו ג"כ ולפי האמור אין כאן קושיא שרבינו מודה ואזיל דאף בשאר קדשים אם נותר בעי שבירה כשאר איסורין כנ"ל ודו"ק:
 
 
 
@@ -17809,7 +17630,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/9:23:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/9:23:2)
 
 
-**עשרה רקיקין משוחין בשמן וכו'.**כן הוא לשון הפסוק פרשת נשא אך לא נתבאר לישת אלו הרקיקין באיזה משקה היו והדבר מוכרח מעצמו דלישתן היה במים ואחר אפייתן מושחין אותם בשמן אלא שיש לדקדק דבריש פ"ח דנזירות כתב רבינו ומושח העשרים ברביעית שמן ע"כ והוא היפך מ"ש כאן והיפך הפסוק דמן הפסוק נראה דאלו החלות הם בלולות בשמן בעת לישתן ובהכרח צ"ל דהתם לא נחית אלא לאשמועינן דבעי רביעית דוקא ולא כשאר לחמי תודה דבחצי לוג סגי כמ"ש רבינו לעיל הל' ד' ומשוחין שכתב שם הכוונה שאלו כן צריכין זה השיעור וגם הלתיתה ענין משיחה הם ועיין להרב לח"מ ז"ל:
+**עשרה רקיקין משוחין בשמן וכו'.** כן הוא לשון הפסוק פרשת נשא אך לא נתבאר לישת אלו הרקיקין באיזה משקה היו והדבר מוכרח מעצמו דלישתן היה במים ואחר אפייתן מושחין אותם בשמן אלא שיש לדקדק דבריש פ"ח דנזירות כתב רבינו ומושח העשרים ברביעית שמן ע"כ והוא היפך מ"ש כאן והיפך הפסוק דמן הפסוק נראה דאלו החלות הם בלולות בשמן בעת לישתן ובהכרח צ"ל דהתם לא נחית אלא לאשמועינן דבעי רביעית דוקא ולא כשאר לחמי תודה דבחצי לוג סגי כמ"ש רבינו לעיל הל' ד' ומשוחין שכתב שם הכוונה שאלו כן צריכין זה השיעור וגם הלתיתה ענין משיחה הם ועיין להרב לח"מ ז"ל:
 
 
 
@@ -17933,7 +17754,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/11:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/11:1:2)
 
 
-**והנה**לקושיא ראשונה נראה לענ"ד פשוט דכיון שרבינו בהל' ג' כתב בדין האמורים שהם כליל ככל העולה וכו' כל שהוא כליל למזבח אכילתו בלא תעשה ולוקין עליו הרי ביאר שני המלקיות ותדע עוד דבפי"ט דהל' סנהדרין כשמנה ילקו זרים מנה כל מה שהוא כליל למזבח שהכל בכלל ולא מנה העולה בפרטות. גם לקושיא שניה נראה דאין כאן תחילת קושיא שהרי לקמן הל' ו' כתב בשר קדשי קדשים וקדשים קלים שיצאו חוץ לחומתן שלוקה משום ובשר בשדה טריפה ולעיל מינה הביא מפסוק דלא תוכל לאכול בשעריך הרי מבואר שהזכיר ז"ל השני מלקיות ומעתה אתי שפיר דבסוף הפרק הוצרך להזכיר השני מלקיות דזר שאכל קדש ואיסור הנבלה מפני שלא קדם לו ענין שיוצא ממנו דין השני מלקיות כי הנך דלעיל:
+**והנה** לקושיא ראשונה נראה לענ"ד פשוט דכיון שרבינו בהל' ג' כתב בדין האמורים שהם כליל ככל העולה וכו' כל שהוא כליל למזבח אכילתו בלא תעשה ולוקין עליו הרי ביאר שני המלקיות ותדע עוד דבפי"ט דהל' סנהדרין כשמנה ילקו זרים מנה כל מה שהוא כליל למזבח שהכל בכלל ולא מנה העולה בפרטות. גם לקושיא שניה נראה דאין כאן תחילת קושיא שהרי לקמן הל' ו' כתב בשר קדשי קדשים וקדשים קלים שיצאו חוץ לחומתן שלוקה משום ובשר בשדה טריפה ולעיל מינה הביא מפסוק דלא תוכל לאכול בשעריך הרי מבואר שהזכיר ז"ל השני מלקיות ומעתה אתי שפיר דבסוף הפרק הוצרך להזכיר השני מלקיות דזר שאכל קדש ואיסור הנבלה מפני שלא קדם לו ענין שיוצא ממנו דין השני מלקיות כי הנך דלעיל:
 
 
 
@@ -17952,7 +17773,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/11:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/11:3:2)
 
 
-**ולענין**מ"ש הרב לח"מ ז"ל דרבינו פסק כאן כר' יוסי הגלילי דדריש קרא דוכל חטאת לחטאות הנשרפות ובפ"ב דפסולי המוקדשין פסק כרבנן דדרשי האי קרא לחטאות החיצונות ותירץ דגם רבנן מודו בחטאות הנשרפות וכו' ע"כ הדבר מבואר בתורת כהנים הביאו בספר צרור החיים ז"ל דמריבויא דבאש תשרף דרשו הכי דמכיון שכתב לא תאכל ידענא שפיר שתשרף אלא ודאי שבא לתת לא תעשה גם בחטאות הנשרפות אלא שלר"ע לא ידעינן דעתיה בהאי רבויא:
+**ולענין** מ"ש הרב לח"מ ז"ל דרבינו פסק כאן כר' יוסי הגלילי דדריש קרא דוכל חטאת לחטאות הנשרפות ובפ"ב דפסולי המוקדשין פסק כרבנן דדרשי האי קרא לחטאות החיצונות ותירץ דגם רבנן מודו בחטאות הנשרפות וכו' ע"כ הדבר מבואר בתורת כהנים הביאו בספר צרור החיים ז"ל דמריבויא דבאש תשרף דרשו הכי דמכיון שכתב לא תאכל ידענא שפיר שתשרף אלא ודאי שבא לתת לא תעשה גם בחטאות הנשרפות אלא שלר"ע לא ידעינן דעתיה בהאי רבויא:
 
 
 
@@ -17971,7 +17792,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/11:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/11:6:2)
 
 
-**דאע"פ שחזר למקומו וכו'**ולעולם דלקי תרתי משום ובשר בשדה וכו' ומשום לא תוכל לאכול בשעריך ויש לתמוה על הרב לח"מ ז"ל בזה וכמ"ש הל' א':
+**דאע"פ שחזר למקומו וכו'** ולעולם דלקי תרתי משום ובשר בשדה וכו' ומשום לא תוכל לאכול בשעריך ויש לתמוה על הרב לח"מ ז"ל בזה וכמ"ש הל' א':
 
 
 
@@ -18059,7 +17880,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/12:22:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/12:22:2)
 
 
-**את החטאת ואת האשם**בדפוס מגדל עוז נמחק:
+**את החטאת ואת האשם** בדפוס מגדל עוז נמחק:
 
 
 
@@ -18092,7 +17913,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/13:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/13:2:2)
 
 
-**ובולל בשמן וחולטה ברותחין ולש וכו'**אם הדברים כסדרן איני יודע איך תבא הלישה אחר הרתיחה וממ"ש ז"ל לעיל נראה דהחליטה היא אחר הלישה עיי"ש:
+**ובולל בשמן וחולטה ברותחין ולש וכו'** אם הדברים כסדרן איני יודע איך תבא הלישה אחר הרתיחה וממ"ש ז"ל לעיל נראה דהחליטה היא אחר הלישה עיי"ש:
 
 
 
@@ -18166,7 +17987,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/13:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/13:12:2)
 
 
-**ואם היתה מנחת הסלת וכו'**קשה דבברייתא פ"ב דסוטה דף י"ד והוא לשון התוספתא ממש פ"ק דמנחות אין שם פרט זה אלא בכל המנחות סתם קאמר ואולי דכוונת רבינו במנחת הסולת שכתב לאפוקי מאפה וכמ"ש אח"כ ואם היתה מן המנחות הנאפות וכו' ומנחת הסלת שכתב כלל בה מנחת מחבת ומרחשת שסידר דינה לעיל הל' ו' ז' ובא להשמיענו דבמנחת מאפה אינו נותנה בכלי שרת עד אחר שפתתה כן נראה לענ"ד בכוונת רבינו:
+**ואם היתה מנחת הסלת וכו'** קשה דבברייתא פ"ב דסוטה דף י"ד והוא לשון התוספתא ממש פ"ק דמנחות אין שם פרט זה אלא בכל המנחות סתם קאמר ואולי דכוונת רבינו במנחת הסולת שכתב לאפוקי מאפה וכמ"ש אח"כ ואם היתה מן המנחות הנאפות וכו' ומנחת הסלת שכתב כלל בה מנחת מחבת ומרחשת שסידר דינה לעיל הל' ו' ז' ובא להשמיענו דבמנחת מאפה אינו נותנה בכלי שרת עד אחר שפתתה כן נראה לענ"ד בכוונת רבינו:
 
 
 
@@ -18185,7 +18006,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/13:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/13:13:2)
 
 
-**לכן**נראה לענ"ד הקצרה דרב פפא אינו חולק על הברייתא דודאי דבר זה רחוק הוא לומר שס"ל דהוו משבשתות בלי ראיה ואדרבה הקשה מאחת מהם לרבא משמע דמתנו בי ר' חייא ור' אושעיא אלא דר"פ מפרש להו הכי דלעולם כדקמצי אינשי ולא הויא עבודה קשה ומ"ש זו קמיצה היה יכול לדחות רבא (דהק') [דה"ק] דעיקר הקומץ בקמיצה לאפוקי זרת דמצד קטנותו אינו נחשב וכלומר דמהקמיצה מתחיל הקומץ שאמרה תורה והיינו כדקמצי אינשי וזהו פירוש ר"פ אף שרבא לא תירץ כן וזה אינו מעלה ולא מוריד לסברת ר"פ ולפ"ז הוי ממש כאידך ברייתא דהא כיצד חופה ג' אצבעותיו על פס ידו וכו' משום דעיקר הקמיצה כדקמצי אינשי הכי היא וההיא ברייתא דמחבת ומרחשת דהוי עבודה קשה לר"פ פליגא אברייתא דזו קמיצה דלא חילקה במנחות כלל אלא כדקמצי אנשי ואתי שפיר שלא הקשה בגמ' על ר"פ מהשני ברייתות הנזכרות לעיל מינה אף דאביי ורבא לא הבינו כן והשתא זו היא כוונת רבינו שפסק כדברי ר"פ והיינו נמי כדברי הברייתא דחופה שלש אצבעותיו וידוע דרבינו אינו פוסק שהיא עבודה קשה כמ"ש בפירוש המשנה.
+**לכן** נראה לענ"ד הקצרה דרב פפא אינו חולק על הברייתא דודאי דבר זה רחוק הוא לומר שס"ל דהוו משבשתות בלי ראיה ואדרבה הקשה מאחת מהם לרבא משמע דמתנו בי ר' חייא ור' אושעיא אלא דר"פ מפרש להו הכי דלעולם כדקמצי אינשי ולא הויא עבודה קשה ומ"ש זו קמיצה היה יכול לדחות רבא (דהק') [דה"ק] דעיקר הקומץ בקמיצה לאפוקי זרת דמצד קטנותו אינו נחשב וכלומר דמהקמיצה מתחיל הקומץ שאמרה תורה והיינו כדקמצי אינשי וזהו פירוש ר"פ אף שרבא לא תירץ כן וזה אינו מעלה ולא מוריד לסברת ר"פ ולפ"ז הוי ממש כאידך ברייתא דהא כיצד חופה ג' אצבעותיו על פס ידו וכו' משום דעיקר הקמיצה כדקמצי אינשי הכי היא וההיא ברייתא דמחבת ומרחשת דהוי עבודה קשה לר"פ פליגא אברייתא דזו קמיצה דלא חילקה במנחות כלל אלא כדקמצי אנשי ואתי שפיר שלא הקשה בגמ' על ר"פ מהשני ברייתות הנזכרות לעיל מינה אף דאביי ורבא לא הבינו כן והשתא זו היא כוונת רבינו שפסק כדברי ר"פ והיינו נמי כדברי הברייתא דחופה שלש אצבעותיו וידוע דרבינו אינו פוסק שהיא עבודה קשה כמ"ש בפירוש המשנה.
 
 
 ###### Maaseh Rokeach on Sacrificial Procedure 13:13:3
@@ -18193,7 +18014,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/13:13:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/13:13:3)
 
 
-**ומצאתי**הון לי בדברי הרב קרית ספר ז"ל שכתב הא כיצד חופה ג' אצבעותיו על פס ידו וקומץ ומשו"ה אם קמץ בראשי אצבעותיו או מן הצדדים והקטיר הורצה משום דהוי ספק וכו' ע"כ הרי להדיא שגם הוא הבין בדברי רבינו דחופה בג' אצבעותיו והיינו נמי כדקמצי אנשי שהזכיר רבינו גם מצאתי ברייתא מפורשת כדברי ביומא ר"פ הוציאו לו דקתני אי בקומצו יכול אפילו בראשי אצבעותיו ת"ל מלא קומצו כדקמצי אנשי הא כיצד חופה שלש אצבעותיו על פס ידו וכו' הרי שהדבר מבואר שבח להשי"ת ומה שלא פסק רבינו כר"פ בההיא דחפינה הדבר מבואר משום דסתם מתני' ותוספתא ביומא דף מ"ט מורים דלאו היינו כדחפני אנשי וגם ר"פ לפי שיטתו כאן יצטרך לדחוק עצמו לפרשה לפי שיטתו מכל שכן דר"פ גופיה נראה דחזר בו מהא דחפינה כדאיתא התם דף י"ט שתי לשכות שהיו במקדש וכו' דכיון דהיו צריכין לימוד ודאי דעבודה קשה היא אך האמת עד לעצמו ואין לדיין וכו' ומשו"ה לא פסק כוותיה בחפינה ודו"ק.
+**ומצאתי** הון לי בדברי הרב קרית ספר ז"ל שכתב הא כיצד חופה ג' אצבעותיו על פס ידו וקומץ ומשו"ה אם קמץ בראשי אצבעותיו או מן הצדדים והקטיר הורצה משום דהוי ספק וכו' ע"כ הרי להדיא שגם הוא הבין בדברי רבינו דחופה בג' אצבעותיו והיינו נמי כדקמצי אנשי שהזכיר רבינו גם מצאתי ברייתא מפורשת כדברי ביומא ר"פ הוציאו לו דקתני אי בקומצו יכול אפילו בראשי אצבעותיו ת"ל מלא קומצו כדקמצי אנשי הא כיצד חופה שלש אצבעותיו על פס ידו וכו' הרי שהדבר מבואר שבח להשי"ת ומה שלא פסק רבינו כר"פ בההיא דחפינה הדבר מבואר משום דסתם מתני' ותוספתא ביומא דף מ"ט מורים דלאו היינו כדחפני אנשי וגם ר"פ לפי שיטתו כאן יצטרך לדחוק עצמו לפרשה לפי שיטתו מכל שכן דר"פ גופיה נראה דחזר בו מהא דחפינה כדאיתא התם דף י"ט שתי לשכות שהיו במקדש וכו' דכיון דהיו צריכין לימוד ודאי דעבודה קשה היא אך האמת עד לעצמו ואין לדיין וכו' ומשו"ה לא פסק כוותיה בחפינה ודו"ק.
 
 
 ###### Maaseh Rokeach on Sacrificial Procedure 13:13:4
@@ -18201,7 +18022,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/13:13:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/13:13:4)
 
 
-**ולמ"ש**מרן ז"ל למה השמיט רבינו ההיא דממטה למעלה נ"ל דס"ל שהוא בכלל השנים שהזכיר אי נמי דלא הוה גריס לה תדע דבפי"א דפסולי המוקדשין הל' כ"ה הזכיר השני בעיות האחרות:
+**ולמ"ש** מרן ז"ל למה השמיט רבינו ההיא דממטה למעלה נ"ל דס"ל שהוא בכלל השנים שהזכיר אי נמי דלא הוה גריס לה תדע דבפי"א דפסולי המוקדשין הל' כ"ה הזכיר השני בעיות האחרות:
 
 
 
@@ -18256,7 +18077,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/14:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/14:6:2)
 
 
-**אמר הרי עלי עולה על מנת שלא אתחייב באחריותה אינו חייב באחריותה**קשה קצת דכיון שהתורה חייבתו באחריותה והוא מתנה עליה הו"ל מתנה על מ"ש בתורה וי"ל דכיון שהוא לא נתחייב בדבר זה מעולם ומנדבת לבו אמר כן לא מקרי מתנה על מ"ש בתורה ואפשר שזו היא כוונת התוס' פ"ק דר"ה דף ו' שכתבו דאין זה מתנה על מ"ש בתורה:
+**אמר הרי עלי עולה על מנת שלא אתחייב באחריותה אינו חייב באחריותה** קשה קצת דכיון שהתורה חייבתו באחריותה והוא מתנה עליה הו"ל מתנה על מ"ש בתורה וי"ל דכיון שהוא לא נתחייב בדבר זה מעולם ומנדבת לבו אמר כן לא מקרי מתנה על מ"ש בתורה ואפשר שזו היא כוונת התוס' פ"ק דר"ה דף ו' שכתבו דאין זה מתנה על מ"ש בתורה:
 
 
 
@@ -18330,7 +18151,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/15:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/15:1:2)
 
 
-**ולענ"ד**נראה דהוה אפשר עוד דעדיפא מינה משני ליה דאף לפי שיטתו שלא רצה לחלק בין הקדש לעדים זוממין יש לחלק בין כדי דיבור לכדי דיבור אמנם לפי האמת ודאי שיש חילוק וכמ"ש רבינו בפירוש המשנה דבששה דברים לא אמרינן תוך כדי דיבור כדיבור דמי והיינו טעמא כמ"ש התוס' מצד חומרתם עיין עליהם ובהא היא דפליגו רש"י והתוס' כנ"ל:
+**ולענ"ד** נראה דהוה אפשר עוד דעדיפא מינה משני ליה דאף לפי שיטתו שלא רצה לחלק בין הקדש לעדים זוממין יש לחלק בין כדי דיבור לכדי דיבור אמנם לפי האמת ודאי שיש חילוק וכמ"ש רבינו בפירוש המשנה דבששה דברים לא אמרינן תוך כדי דיבור כדיבור דמי והיינו טעמא כמ"ש התוס' מצד חומרתם עיין עליהם ובהא היא דפליגו רש"י והתוס' כנ"ל:
 
 
 
@@ -18390,7 +18211,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/15:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/15:7:2)
 
 
-**ובעיקר**דברי מרן שהליץ בעד רבינו דרבא לא חש להך תיובתא דאביי ראיתי בשו"ת זרע אברהם ז"ל דף קכ"ט שהקשה עליו דרבינו אינו אמורא להוסיף על דברי הגמרא וכו' והוא ז"ל הביא סיוע לדברי רבינו מהירושלמי פרק האומר ודברי ר' יוחנן בגמרא דידן עיי"ש ומ"מ המעיין יראה שצדקו דברי מרן ז"ל גם בספ"ד דהלכות מעילה פסק רבינו כדברי עולא עיי"ש:
+**ובעיקר** דברי מרן שהליץ בעד רבינו דרבא לא חש להך תיובתא דאביי ראיתי בשו"ת זרע אברהם ז"ל דף קכ"ט שהקשה עליו דרבינו אינו אמורא להוסיף על דברי הגמרא וכו' והוא ז"ל הביא סיוע לדברי רבינו מהירושלמי פרק האומר ודברי ר' יוחנן בגמרא דידן עיי"ש ומ"מ המעיין יראה שצדקו דברי מרן ז"ל גם בספ"ד דהלכות מעילה פסק רבינו כדברי עולא עיי"ש:
 
 
 
@@ -18409,7 +18230,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/15:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/15:8:2)
 
 
-**לצרכי עולה**בנוסח אחר כתב יד לצרכי שלמים ונראה דנוסחא מוטעית היא:
+**לצרכי עולה** בנוסח אחר כתב יד לצרכי שלמים ונראה דנוסחא מוטעית היא:
 
 
 
@@ -18464,7 +18285,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/16:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/16:7:2)
 
 
-**והמל"מ**ז"ל נסתפק במי שקנה אתרוג בדמים יקרים מפני חשיבותו ונגנב ונפסד אי חייב לשלומי דמיו או שיתן לו אתרוג אחר שראוי לצאת בו ודעתו נוטה שחייב לתת הדמים וכו' דלא כמהר"ם מינץ שהביא ראיה מזאת הסוגיא עיי"ש. ולענ"ד נראה דשאני גבי הקדש דוגנב מבית האיש כתיב ולא מבית הקדש כמ"ש רש"י שם משא"כ גבי אתרוג דאף שקנאו למצוה מ"מ סוף כל סוף לא הקדישו ואם הוא רוצה לאכלו קודם קיום המצוה הרשות בידו משא"כ גבי עולה דהקדש גמור היא ואם נהנה מעל ביה:
+**והמל"מ** ז"ל נסתפק במי שקנה אתרוג בדמים יקרים מפני חשיבותו ונגנב ונפסד אי חייב לשלומי דמיו או שיתן לו אתרוג אחר שראוי לצאת בו ודעתו נוטה שחייב לתת הדמים וכו' דלא כמהר"ם מינץ שהביא ראיה מזאת הסוגיא עיי"ש. ולענ"ד נראה דשאני גבי הקדש דוגנב מבית האיש כתיב ולא מבית הקדש כמ"ש רש"י שם משא"כ גבי אתרוג דאף שקנאו למצוה מ"מ סוף כל סוף לא הקדישו ואם הוא רוצה לאכלו קודם קיום המצוה הרשות בידו משא"כ גבי עולה דהקדש גמור היא ואם נהנה מעל ביה:
 
 
 
@@ -18681,7 +18502,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/18:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/18:11:2)
 
 
-**שוב**ראיתי בס' צרור החיים ז"ל שעמד על דברי הרב לח"מ ז"ל והקשה עוד לגירסא זו של מרן ז"ל מההיא ברייתא דיומא דף ס"ג דדרשה להדיא דלה' להוציא שעיר המשתלח דפטור וכן בתמורה דף ו' עיי"ש ואיך תתיישב גירסת רבינו דלה' אתי לרבות הא ודאי הסוגיאות פליגי אהדדי וסיים דודאי צ"ע טובא עיין עליו. ולענ"ד נראה אף שלכאורה הדבר תמוה מ"מ אחר העיון קצת אין כאן קושיא וזה דלפי מאי דתנן בזבחים וכן שעיר המשתלח שהקריבן בחוץ פטור שנאמר ואל פתח אהל מועד לא הביאו וכו' אתו אינך ברייתות כהך מתני' לפטור המקריב שעיר המשתלח בחוץ והיינו לאחר וידוי כמסקנא דרבי מני והא דדריש מלה' להוציא שעיר המשתלח ובהך ברייתא דזבחים דריש לרבות כפי גירסת רבינו אין זה פלא ע"פ דברי רבא התם ביומא דקאמר התם מעניינא דקרא והכא מעניינא דקרא התם ואל פתח לרבות לה' להוציא הכא דאשה להוציא לה' לרבות ע"כ ולפי החילוק של רבי מני כי דרשינן התם לה' להוציא היינו אחר הוידוי דאז ודאי אינו ראוי ללפני ה' כלל וכי דרשינן בהא דזבחים לה' לרבות דהיינו קודם הוידוי וטעמא מפני שדרשנו ואל פתח אהל מועד להוציא וקרוב לזה מצאתי להרב קרית ספר ז"ל פרשת אחרי מות עיין עליו:
+**שוב** ראיתי בס' צרור החיים ז"ל שעמד על דברי הרב לח"מ ז"ל והקשה עוד לגירסא זו של מרן ז"ל מההיא ברייתא דיומא דף ס"ג דדרשה להדיא דלה' להוציא שעיר המשתלח דפטור וכן בתמורה דף ו' עיי"ש ואיך תתיישב גירסת רבינו דלה' אתי לרבות הא ודאי הסוגיאות פליגי אהדדי וסיים דודאי צ"ע טובא עיין עליו. ולענ"ד נראה אף שלכאורה הדבר תמוה מ"מ אחר העיון קצת אין כאן קושיא וזה דלפי מאי דתנן בזבחים וכן שעיר המשתלח שהקריבן בחוץ פטור שנאמר ואל פתח אהל מועד לא הביאו וכו' אתו אינך ברייתות כהך מתני' לפטור המקריב שעיר המשתלח בחוץ והיינו לאחר וידוי כמסקנא דרבי מני והא דדריש מלה' להוציא שעיר המשתלח ובהך ברייתא דזבחים דריש לרבות כפי גירסת רבינו אין זה פלא ע"פ דברי רבא התם ביומא דקאמר התם מעניינא דקרא והכא מעניינא דקרא התם ואל פתח לרבות לה' להוציא הכא דאשה להוציא לה' לרבות ע"כ ולפי החילוק של רבי מני כי דרשינן התם לה' להוציא היינו אחר הוידוי דאז ודאי אינו ראוי ללפני ה' כלל וכי דרשינן בהא דזבחים לה' לרבות דהיינו קודם הוידוי וטעמא מפני שדרשנו ואל פתח אהל מועד להוציא וקרוב לזה מצאתי להרב קרית ספר ז"ל פרשת אחרי מות עיין עליו:
 
 
 
@@ -18700,7 +18521,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/18:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/18:14:2)
 
 
-**ומאימתי העמידוה ברשותו וכו'**שהרי בהדיא אמרו למאי נפק"מ לגיזותיה ולוולדותיה ואיך כתב דנפק"מ לחייבו עליה כרת ועוד דלענין כרת מה לי משעת גנבה או משעת הקדישה וכו' וצ"ע ע"כ. ולענ"ד נראה דחדא מתרצת חברתה דזהו כוונת אלמאי נפק"מ דבעי תלמודא כלומר דאי לענין הכרת מה צורך להעמידה בידו משעת גנבה כיון שהקפידה אינה חלה אלא מחמת ההקדש ולכך פריך למאי נפק"מ ומתרץ ליה דאה"נ דלענין הכרת לא הוצרכו להעמידה ברשותו אלא משעת הקדש ואילך אך לענין גיזותיה וולדותיה מי נימא כיון דאינו משלם תשלומי כפל ולא תשלומי ארבעה וחמשה מחמת ההקדש כמ"ש רש"י לעיל גם לענין הוולדות נימא הכי ולא יתחייב בהם ומתרץ רבא גופיה דהא לא ס"ד שלא יהא חוטא נשכר ודי לן משעת הקדש גם לענין זה ודין וולדות כבר ביארו רבינו פ"ב דהל' גניבה ועיין מ"ש פ"ה דאיסורי מזבח הל' ז' ופ"ה דהל' אישות הל' ז':
+**ומאימתי העמידוה ברשותו וכו'** שהרי בהדיא אמרו למאי נפק"מ לגיזותיה ולוולדותיה ואיך כתב דנפק"מ לחייבו עליה כרת ועוד דלענין כרת מה לי משעת גנבה או משעת הקדישה וכו' וצ"ע ע"כ. ולענ"ד נראה דחדא מתרצת חברתה דזהו כוונת אלמאי נפק"מ דבעי תלמודא כלומר דאי לענין הכרת מה צורך להעמידה בידו משעת גנבה כיון שהקפידה אינה חלה אלא מחמת ההקדש ולכך פריך למאי נפק"מ ומתרץ ליה דאה"נ דלענין הכרת לא הוצרכו להעמידה ברשותו אלא משעת הקדש ואילך אך לענין גיזותיה וולדותיה מי נימא כיון דאינו משלם תשלומי כפל ולא תשלומי ארבעה וחמשה מחמת ההקדש כמ"ש רש"י לעיל גם לענין הוולדות נימא הכי ולא יתחייב בהם ומתרץ רבא גופיה דהא לא ס"ד שלא יהא חוטא נשכר ודי לן משעת הקדש גם לענין זה ודין וולדות כבר ביארו רבינו פ"ב דהל' גניבה ועיין מ"ש פ"ה דאיסורי מזבח הל' ז' ופ"ה דהל' אישות הל' ז':
 
 
 
@@ -18821,7 +18642,7 @@ Version (He): Friedberg Edition (Segments: 193, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/19:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sacrificial%20Procedure/r/19:11:2)
 
 
-**העלה אבר חסר וכו'**בנוסח אחר כתב יד קדמון נמחק כל זה:
+**העלה אבר חסר וכו'** בנוסח אחר כתב יד קדמון נמחק כל זה:
 
 
 
@@ -18908,7 +18729,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/1:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/1:2:2)
 
 
-**אפילו הקדישו לדמי**עיין מ"ש מרן ז"ל שהנוסחא האמיתית בדברי רבינו אפי' הקדישו לדמי נסכין נ"ב וכן מצאתי הנוסחא בדפוס מגדל עוז:
+**אפילו הקדישו לדמי** עיין מ"ש מרן ז"ל שהנוסחא האמיתית בדברי רבינו אפי' הקדישו לדמי נסכין נ"ב וכן מצאתי הנוסחא בדפוס מגדל עוז:
 
 
 
@@ -18938,7 +18759,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/1:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/1:7:2)
 
 
-**ואמנם**אף אני הצעיר אענה חלקי והוא דרבינו מפרש דרבא ס"ל דכיון דלמיתה אזלא דהרי נועל בפניה ה"ה לשויא גיסטרא דמה לי הא מה לי הא אלא דחשש מפני הרואים וכו' אכן להטיל בה מום גמור בלא מיתה ס"ל דעבר על כל מום לא יהיה בו ודאי וזו היא כוונתו שתירץ ה"מ בזמן שבית המקדש קיים דחזי להקרבה כלומר אז ודאי דלשויה גיסטרא מודינא דאסיר דהא לקרבן קיימא אבל זו דלא חזיא להקרבה כלל אלא למיתה ומן הדין היה מותר להמיתה להדיא אלא מפני שנראה כמטיל מום בקדשים לכך נאסר אך המקשן לא הבין כוונת רבא אלא הבין דרבא ס"ל דאין לחוש להטלת מום כלל ולכך הקשה לו וליהוי כמטיל מום בבעל מום ורבא רצה להשיב לו לפי כוונתו דהכא לא לדמי חזי ולא לגופיה חזי אך לפי האמת דברי רבא מבוארים דגיסטרא אסר מפני שנראה אבל מום גמור פשיטא ודאי דקעבר הלאו דכל מום לא יהיה בו וזהו דינו של רבינו שהזכיר מום סתם ולא ביאר גיסטרא משום דגיסטרא שריא מן הדין כיון דלמיתה קיימא משא"כ מום גמור ובזה ניחא נמי לדברי מרן ז"ל כמבואר:
+**ואמנם** אף אני הצעיר אענה חלקי והוא דרבינו מפרש דרבא ס"ל דכיון דלמיתה אזלא דהרי נועל בפניה ה"ה לשויא גיסטרא דמה לי הא מה לי הא אלא דחשש מפני הרואים וכו' אכן להטיל בה מום גמור בלא מיתה ס"ל דעבר על כל מום לא יהיה בו ודאי וזו היא כוונתו שתירץ ה"מ בזמן שבית המקדש קיים דחזי להקרבה כלומר אז ודאי דלשויה גיסטרא מודינא דאסיר דהא לקרבן קיימא אבל זו דלא חזיא להקרבה כלל אלא למיתה ומן הדין היה מותר להמיתה להדיא אלא מפני שנראה כמטיל מום בקדשים לכך נאסר אך המקשן לא הבין כוונת רבא אלא הבין דרבא ס"ל דאין לחוש להטלת מום כלל ולכך הקשה לו וליהוי כמטיל מום בבעל מום ורבא רצה להשיב לו לפי כוונתו דהכא לא לדמי חזי ולא לגופיה חזי אך לפי האמת דברי רבא מבוארים דגיסטרא אסר מפני שנראה אבל מום גמור פשיטא ודאי דקעבר הלאו דכל מום לא יהיה בו וזהו דינו של רבינו שהזכיר מום סתם ולא ביאר גיסטרא משום דגיסטרא שריא מן הדין כיון דלמיתה קיימא משא"כ מום גמור ובזה ניחא נמי לדברי מרן ז"ל כמבואר:
 
 
 
@@ -18957,7 +18778,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/1:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/1:10:2)
 
 
-**מדבר בבעלי מומין שנפדו**בנוסח אחר כתב יד שיפדו ביו"ד:
+**מדבר בבעלי מומין שנפדו** בנוסח אחר כתב יד שיפדו ביו"ד:
 
 
 
@@ -19050,7 +18871,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/2:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/2:11:2)
 
 
-**שאין חסרון שבפנים מום**בדפוס מגדל עוז שאין חסרון שבפנים חסרון:
+**שאין חסרון שבפנים מום** בדפוס מגדל עוז שאין חסרון שבפנים חסרון:
 
 
 
@@ -19157,7 +18978,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/3:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/3:6:2)
 
 
-**וכן בהמה ועוף וכו'**משנה ר"פ התערובות ואיתא נמי התם בתמורה:
+**וכן בהמה ועוף וכו'** משנה ר"פ התערובות ואיתא נמי התם בתמורה:
 
 
 
@@ -19198,7 +19019,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/3:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/3:11:2)
 
 
-**המקדיש מחוסר זמן וכו'**עיין מ"ש בפסקא הקודמת:
+**המקדיש מחוסר זמן וכו'** עיין מ"ש בפסקא הקודמת:
 
 
 
@@ -19220,7 +19041,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/3:13:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/3:13:1)
 
 
-ומ"ש **שהרי הוולד מצוי עמה וכו'**בס' עצמות יוסף ז"ל דף ק"ו עמד בדעת רבינו היכא אמרינן עובר ירך אמו עיין עליו ובמקומו נכתוב בע"ה.
+ומ"ש **שהרי הוולד מצוי עמה וכו'** בס' עצמות יוסף ז"ל דף ק"ו עמד בדעת רבינו היכא אמרינן עובר ירך אמו עיין עליו ובמקומו נכתוב בע"ה.
 
 
 ###### Maaseh Rokeach on Things Forbidden on the Altar 3:13:2
@@ -19228,7 +19049,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/3:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/3:13:2)
 
 
-ומ"ש בספרי רבינו **ואח"כ נתעברה.**בדפוס מגדל עוז נמחק:
+ומ"ש בספרי רבינו **ואח"כ נתעברה.** בדפוס מגדל עוז נמחק:
 
 
 
@@ -19247,7 +19068,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/3:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/3:14:2)
 
 
-**וכן בהמה שפטמה וכו'**(נראו) [נראה] דאם לא האכילה מעולם אלא זה הו"ל גדולתה באיסור ואסירי וכ"כ התוס' שם:
+**וכן בהמה שפטמה וכו'** (נראו) [נראה] דאם לא האכילה מעולם אלא זה הו"ל גדולתה באיסור ואסירי וכ"כ התוס' שם:
 
 
 
@@ -19266,7 +19087,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/3:25:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/3:25:2)
 
 
-**שהרי הוולד מצוי עמה וכו'**בס' עצמות יוסף ז"ל דף ק"ו עמד בדעת רבינו היכא אמרינן עובר ירך אמו עיין עליו ובמקומו נכתוב בע"ה. ומ"ש בספרי רבינו
+**שהרי הוולד מצוי עמה וכו'** בס' עצמות יוסף ז"ל דף ק"ו עמד בדעת רבינו היכא אמרינן עובר ירך אמו עיין עליו ובמקומו נכתוב בע"ה. ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on Things Forbidden on the Altar 3:25:3
@@ -19274,7 +19095,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/3:25:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/3:25:3)
 
 
-**ואח"כ נתעברה.**בדפוס מגדל עוז נמחק:
+**ואח"כ נתעברה.** בדפוס מגדל עוז נמחק:
 
 
 
@@ -19296,7 +19117,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/4:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/4:3:2)
 
 
-**בין כותי עבד**בדפוס מגדל עוז בין כותי בין עבד ולענין כוונת ראב"ד עיין להרב לח"מ ז"ל:
+**בין כותי עבד** בדפוס מגדל עוז בין כותי בין עבד ולענין כוונת ראב"ד עיין להרב לח"מ ז"ל:
 
 
 
@@ -19326,7 +19147,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/4:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/4:7:2)
 
 
-**והנה**הרב לח"מ ז"ל הקשה דלמה לא ביאר רבינו דאם הביא הורצה כמ"ש בהל' י"ב בקדמה והקדישתו וכן בספ"ו חטים שלקטן מגללי הבקר וזרען דכולהו הוו בעיי דלא אפשיטא ע"כ. ומאי דאפשר דגבי חטים כיון שאין הדבר אלא מטעם מיאוס כיון שנזרעו ונשתנו אהני לן בדיעבד מיהא וההיא דאתנן נמי שאני דמספקא לן אי חל עליה שם אתנן מעיקרא כמ"ש שם רבינו משא"כ גבי מעיין וכו' דהאיסור חל ודאי אלא שנסתפקנו אי למיא דקמיה קסגיד וכו' וק"ל:
+**והנה** הרב לח"מ ז"ל הקשה דלמה לא ביאר רבינו דאם הביא הורצה כמ"ש בהל' י"ב בקדמה והקדישתו וכן בספ"ו חטים שלקטן מגללי הבקר וזרען דכולהו הוו בעיי דלא אפשיטא ע"כ. ומאי דאפשר דגבי חטים כיון שאין הדבר אלא מטעם מיאוס כיון שנזרעו ונשתנו אהני לן בדיעבד מיהא וההיא דאתנן נמי שאני דמספקא לן אי חל עליה שם אתנן מעיקרא כמ"ש שם רבינו משא"כ גבי מעיין וכו' דהאיסור חל ודאי אלא שנסתפקנו אי למיא דקמיה קסגיד וכו' וק"ל:
 
 
 ###### Maaseh Rokeach on Things Forbidden on the Altar 4:7:3
@@ -19361,7 +19182,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/4:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/4:10:2)
 
 
-**והוא הדין באומר לזונה הא לך דבר זה והבעלי לפלוני הישראלי ה"ז אתנן**קשיא לי דפשיטא ובמכל שכן אתיא מעבד שאינו חייב בכל המצות כמו הישראלי וי"ל דהו"א שאני התם שהוא עבדו קמ"ל ראיתי להמל"מ ז"ל שכתב שלא ידע כוונת מרן דהא עבד זה חייב הוא בכל המצות וכי משום דנמכר פקע קדושתו וצ"ע עכ"ל והיא קושיא עצמית דודאי עבד עברי חייב בכל המצות. אכן י"ל דכוונת מרן על הא גופא היא שדבר זה של שפחה כנענית נאסר לכל ישראל ולעבד עברי הותר מגזרת הכתוב גם אם הוא כהן דמותר לו שפחה כנענית כמ"ש רבינו פ"ג דהל' עבדים הל' ד' כל ימי עבדותו ובשאר כהנים אפילו דרך זנות לוקה כמ"ש פי"ב דאיסורי ביאה הל' ג' א"כ במצוה זו גרע מכל ישראל וזהו שסיים מרן ז"ל כמו הישראלי דאל"כ הוא מיותר. אכן ראיתי להרב חיים אבועלפיה ז"ל בס' מקראי קודש דף קל"ג ובעץ החיים בלשונות דף א' שהקשה דרבינו פי"ב דאיסור ביאה כתב שאיסור השפחה מדברי סופרים וא"כ היכי הוי אתנן הא בעינן שתהיה ערוה או מחייבי לאוין כמ"ש הל' ח' גם על מרן ז"ל דאי משום שהותרה לו השפחה הרי לכל העולם הותרה מדין תורה גם על הריטב"א פ"ק דקידושין שכתב דמותר בשפחה להדיא אף שאין לו אשה ובנים דא"כ היכי הוי אתנן גם בקידושין דף כ"א אמרו דחידוש הוא היתר השפחה לעבד עברי משמע דלשאר ישראל נאסרה מן התורה ועל הכל צ"ע.
+**והוא הדין באומר לזונה הא לך דבר זה והבעלי לפלוני הישראלי ה"ז אתנן** קשיא לי דפשיטא ובמכל שכן אתיא מעבד שאינו חייב בכל המצות כמו הישראלי וי"ל דהו"א שאני התם שהוא עבדו קמ"ל ראיתי להמל"מ ז"ל שכתב שלא ידע כוונת מרן דהא עבד זה חייב הוא בכל המצות וכי משום דנמכר פקע קדושתו וצ"ע עכ"ל והיא קושיא עצמית דודאי עבד עברי חייב בכל המצות. אכן י"ל דכוונת מרן על הא גופא היא שדבר זה של שפחה כנענית נאסר לכל ישראל ולעבד עברי הותר מגזרת הכתוב גם אם הוא כהן דמותר לו שפחה כנענית כמ"ש רבינו פ"ג דהל' עבדים הל' ד' כל ימי עבדותו ובשאר כהנים אפילו דרך זנות לוקה כמ"ש פי"ב דאיסורי ביאה הל' ג' א"כ במצוה זו גרע מכל ישראל וזהו שסיים מרן ז"ל כמו הישראלי דאל"כ הוא מיותר. אכן ראיתי להרב חיים אבועלפיה ז"ל בס' מקראי קודש דף קל"ג ובעץ החיים בלשונות דף א' שהקשה דרבינו פי"ב דאיסור ביאה כתב שאיסור השפחה מדברי סופרים וא"כ היכי הוי אתנן הא בעינן שתהיה ערוה או מחייבי לאוין כמ"ש הל' ח' גם על מרן ז"ל דאי משום שהותרה לו השפחה הרי לכל העולם הותרה מדין תורה גם על הריטב"א פ"ק דקידושין שכתב דמותר בשפחה להדיא אף שאין לו אשה ובנים דא"כ היכי הוי אתנן גם בקידושין דף כ"א אמרו דחידוש הוא היתר השפחה לעבד עברי משמע דלשאר ישראל נאסרה מן התורה ועל הכל צ"ע.
 
 
 ###### Maaseh Rokeach on Things Forbidden on the Altar 4:10:3
@@ -19369,7 +19190,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/4:10:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/4:10:3)
 
 
-**ובאמת**דהוו קושיות גדולות וחזקות ועל כרחנו צריכין אנו לומר דגם לדעת רבינו איסור השפחה הוא מה"ת וזהו מ"ש פי"ב דאיסורי ביאה הל' י"ג הרי אונקלוס המתרגם כלל בעילת עבד ושפחה בכלל לא יהיה קדש ולא תהיה קדשה ע"כ. ואי לא ס"ל כוותיה לאיזה ענין הזכירו אלא ודאי דגם רבינו ס"ל דהוי בלאו אלא [דלא] לקי עליה כמו שהקדים שם דלאונקלוס לקי לרבינו אף דבכלל לא תהיה קדשה הוא לא לקי אלא בפנויה ישראלית כמ"ש פ"א דאישות הל' ד' ולא תקשה מלשון רבינו שכתב שם אל יהיה עון זה קל בעינך וכו' דמשמע דאין בו איסור תורה שהרי כלשון זה כתב לעיל מינה גבי גויה ואפ"ה ס"ל דהוי בלאו כמ"ש בפרקין הל' ח' אחד זונה כותית וכו' אמנם השפחה שיצאה מכלל גויה ע"י הטבילה ולכלל ישראלית לא באה אהני לה לפוטרה מן המלקות אבל לעולם דבכלל הלאו דלא תהיה קדשה היא וכדעת הרב המגיד ז"ל שם ומעתה מ"ש רבינו שם שהרי מפורש בתורה שהאדון נותן שפחה כנענית לעבדו וכו' הם דברי הגמרא ממש שאמרו חידוש הוא כלומר מכיון שלזה דוקא התירה מכלל דלכו"ע אסורה ולפ"ז שפיר הוי אתנן אם אין לו אשה ובנים כמבואר ונמצאו דברי רבינו ומרן ז"ל מכוונין ולדברי הריטב"א ז"ל י"ל דביש לו אשה ובנים קאמר אלא שלא מכרוהו בי"ד והוא עצמו נמכר כמ"ש בדף ט"ו בגמרא שהמוכר עצמו מותר בשפחה כנענית אלא שאינו כופיהו בכך רבו ונסתייע מבעיית הש"ס מאי טעמא מוכר עצמו אינו נרצע וכו' עיי"ש. אבל לעולם דאם אין לו אשה ובנים גם הריטב"א מודה ואזיל דבכלל חייבי לאוין הוא:
+**ובאמת** דהוו קושיות גדולות וחזקות ועל כרחנו צריכין אנו לומר דגם לדעת רבינו איסור השפחה הוא מה"ת וזהו מ"ש פי"ב דאיסורי ביאה הל' י"ג הרי אונקלוס המתרגם כלל בעילת עבד ושפחה בכלל לא יהיה קדש ולא תהיה קדשה ע"כ. ואי לא ס"ל כוותיה לאיזה ענין הזכירו אלא ודאי דגם רבינו ס"ל דהוי בלאו אלא [דלא] לקי עליה כמו שהקדים שם דלאונקלוס לקי לרבינו אף דבכלל לא תהיה קדשה הוא לא לקי אלא בפנויה ישראלית כמ"ש פ"א דאישות הל' ד' ולא תקשה מלשון רבינו שכתב שם אל יהיה עון זה קל בעינך וכו' דמשמע דאין בו איסור תורה שהרי כלשון זה כתב לעיל מינה גבי גויה ואפ"ה ס"ל דהוי בלאו כמ"ש בפרקין הל' ח' אחד זונה כותית וכו' אמנם השפחה שיצאה מכלל גויה ע"י הטבילה ולכלל ישראלית לא באה אהני לה לפוטרה מן המלקות אבל לעולם דבכלל הלאו דלא תהיה קדשה היא וכדעת הרב המגיד ז"ל שם ומעתה מ"ש רבינו שם שהרי מפורש בתורה שהאדון נותן שפחה כנענית לעבדו וכו' הם דברי הגמרא ממש שאמרו חידוש הוא כלומר מכיון שלזה דוקא התירה מכלל דלכו"ע אסורה ולפ"ז שפיר הוי אתנן אם אין לו אשה ובנים כמבואר ונמצאו דברי רבינו ומרן ז"ל מכוונין ולדברי הריטב"א ז"ל י"ל דביש לו אשה ובנים קאמר אלא שלא מכרוהו בי"ד והוא עצמו נמכר כמ"ש בדף ט"ו בגמרא שהמוכר עצמו מותר בשפחה כנענית אלא שאינו כופיהו בכך רבו ונסתייע מבעיית הש"ס מאי טעמא מוכר עצמו אינו נרצע וכו' עיי"ש. אבל לעולם דאם אין לו אשה ובנים גם הריטב"א מודה ואזיל דבכלל חייבי לאוין הוא:
 
 
 
@@ -19399,7 +19220,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/4:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/4:13:2)
 
 
-**ומאי**דנראה לענ"ד דמדין זה לא קשיא דהך דכתב מרן שהביאה במקום כסף נימא לדוגמא בעלמא נקטיה דהא דמאו קנה מיד עמיתך דבר הניתן מיד ליד דהיינו הכסף והכא אין כאן כסף ולא נתינה בדרך הקנאה אלא שחז"ל גזרו ואמרו דאם הוא בחצרה הוי אתנן דודאי חצירו של אדם קונה לו משא"כ כשאמר לה בטלה סתם וכו' דאמדינן דעתיה דמתנה בעלמא הוא דיהיב לה ולא מחמת ביאה ולא קשיא ההיא דמעילה עם ההיא דתרומות ולענ"ד נראה דידוע דהמועל בזדון הוא במלקות ובשוגג הוא בקרבן כמ"ש רבינו שם בפ"א וכיון דזה שאמרו ז"ל דדבר תורה מעות קונות או משיכה קונה הוי מחלוקת ר"י ור"ל ראה רבינו להקל בדבר דידוע דמלקות במקום מיתה עומד והקרבן ג"כ יש לחוש לחולין בעזרה מכל שכן דחז"ל מתנין לעקור דבר מה"ת בשב ואל תעשה ולכך הצריך משיכה דוקא ובזה תתורץ קושית מרן ז"ל שם משא"כ לענין אכילת תרומה לבהמה לוקמא אדין תורה משום דהוי בקום עשה ואין בה שום נזק אם יאכילנה חולין ולכך אסר תדע שסיים שם שאם מכר ישראל לכהן אע"פ שנתן הדמים לא תאכל בתרומה עד שימשוך ודו"ק כי נכון הוא:
+**ומאי** דנראה לענ"ד דמדין זה לא קשיא דהך דכתב מרן שהביאה במקום כסף נימא לדוגמא בעלמא נקטיה דהא דמאו קנה מיד עמיתך דבר הניתן מיד ליד דהיינו הכסף והכא אין כאן כסף ולא נתינה בדרך הקנאה אלא שחז"ל גזרו ואמרו דאם הוא בחצרה הוי אתנן דודאי חצירו של אדם קונה לו משא"כ כשאמר לה בטלה סתם וכו' דאמדינן דעתיה דמתנה בעלמא הוא דיהיב לה ולא מחמת ביאה ולא קשיא ההיא דמעילה עם ההיא דתרומות ולענ"ד נראה דידוע דהמועל בזדון הוא במלקות ובשוגג הוא בקרבן כמ"ש רבינו שם בפ"א וכיון דזה שאמרו ז"ל דדבר תורה מעות קונות או משיכה קונה הוי מחלוקת ר"י ור"ל ראה רבינו להקל בדבר דידוע דמלקות במקום מיתה עומד והקרבן ג"כ יש לחוש לחולין בעזרה מכל שכן דחז"ל מתנין לעקור דבר מה"ת בשב ואל תעשה ולכך הצריך משיכה דוקא ובזה תתורץ קושית מרן ז"ל שם משא"כ לענין אכילת תרומה לבהמה לוקמא אדין תורה משום דהוי בקום עשה ואין בה שום נזק אם יאכילנה חולין ולכך אסר תדע שסיים שם שאם מכר ישראל לכהן אע"פ שנתן הדמים לא תאכל בתרומה עד שימשוך ודו"ק כי נכון הוא:
 
 
 
@@ -19462,7 +19283,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/5:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/5:1:2)
 
 
-**ומ"ש**רבינו
+**ומ"ש** רבינו
 
 
 ###### Maaseh Rokeach on Things Forbidden on the Altar 5:1:3
@@ -19470,7 +19291,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/5:1:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/5:1:3)
 
 
-**ואסורן בכל שהן.**לפי מ"ש לקמן ואין הקטרה פחותה מכזית י"ל דע"י תערובת קאמר וכן מצאתי להרב ברכת הזבח ז"ל אמנם מרן ז"ל הבין דכל שהן דוקא קאמר בלא תערובת ונדחק לפרש דרבא לא פליג אאביי והוא קשה לשמוע דמלישנא דגמרא דקאמר במאי קמפלגי משמע דפליגי ודאי וכן הקשה הרב לח"מ ז"ל ומאי דאפשר בעד מרן ז"ל דמתחילה הוא סבר תלמודא דפליגי וכדמתרץ ליה דאביי סבר יש קומץ פחות משני זיתים ורבא סבר אין קומץ פחות משני זיתים הכוונה דבהא לחוד הוא דפליגי אבל לעולם דשניהם מודים דכל לרבויי חצי זית ומ"מ מ"ש נראה יותר ופסק כרבא דדריש קומץ וחצי קומץ דהיינו שני זיתים וזית ומרבה מכי כל הערוב אפילו בכל שהן. שוב ראיתי להרב קרית ספר ז"ל שנראה שהבין כדברי מרן ז"ל עיין עליו:
+**ואסורן בכל שהן.** לפי מ"ש לקמן ואין הקטרה פחותה מכזית י"ל דע"י תערובת קאמר וכן מצאתי להרב ברכת הזבח ז"ל אמנם מרן ז"ל הבין דכל שהן דוקא קאמר בלא תערובת ונדחק לפרש דרבא לא פליג אאביי והוא קשה לשמוע דמלישנא דגמרא דקאמר במאי קמפלגי משמע דפליגי ודאי וכן הקשה הרב לח"מ ז"ל ומאי דאפשר בעד מרן ז"ל דמתחילה הוא סבר תלמודא דפליגי וכדמתרץ ליה דאביי סבר יש קומץ פחות משני זיתים ורבא סבר אין קומץ פחות משני זיתים הכוונה דבהא לחוד הוא דפליגי אבל לעולם דשניהם מודים דכל לרבויי חצי זית ומ"מ מ"ש נראה יותר ופסק כרבא דדריש קומץ וחצי קומץ דהיינו שני זיתים וזית ומרבה מכי כל הערוב אפילו בכל שהן. שוב ראיתי להרב קרית ספר ז"ל שנראה שהבין כדברי מרן ז"ל עיין עליו:
 
 
 
@@ -19511,7 +19332,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/5:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/5:7:2)
 
 
-**וכן העולה**נראה דיש להגיה וכ"ש העולה וכגירסת מרן ז"ל:
+**וכן העולה** נראה דיש להגיה וכ"ש העולה וכגירסת מרן ז"ל:
 
 
 
@@ -19645,7 +19466,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/6:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/6:9:2)
 
 
-**ולא נתנה בו**בנוסח אחר ולא נשתנה בו:
+**ולא נתנה בו** בנוסח אחר ולא נשתנה בו:
 
 
 
@@ -19700,7 +19521,7 @@ Version (He): Friedberg Edition (Segments: 85, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/7:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Things%20Forbidden%20on%20the%20Altar/r/7:3:2)
 
 
-**של תאנה של חדשים**צ"ל של חרשים ברי"ש וכמ"ש מרן ז"ל ועיין להרב לח"מ והמל"מ ז"ל מה שפלפלו בסוגיא דתמיד ואין להאריך:
+**של תאנה של חדשים** צ"ל של חרשים ברי"ש וכמ"ש מרן ז"ל ועיין להרב לח"מ והמל"מ ז"ל מה שפלפלו בסוגיא דתמיד ואין להאריך:
 
 
 
@@ -19806,7 +19627,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/1:1:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/1:1:3)
 
 
-**או שתה רביעית והפסיק בה**הך הפסיק נראה לענ"ד פשוט דאינו כשאר איסורין כדי אכילת פרס דהתם הטעם כדי לצרף השיעור ברם הכא הטעם דדרך שכרות אסרה תורה ואם הפסיק כל שהוא אין זה דרך שכרות ובס' צרור החיים הביא שמהר"י אלפנדרי ז"ל נסתפק בזה עיי"ש אך אם נאמר דרבינו פסק כר' אליעזר וכמ"ש בגמרא וכן נראה האמת הדבר פשוט כמ"ש שהם דברי ר"א:
+**או שתה רביעית והפסיק בה** הך הפסיק נראה לענ"ד פשוט דאינו כשאר איסורין כדי אכילת פרס דהתם הטעם כדי לצרף השיעור ברם הכא הטעם דדרך שכרות אסרה תורה ואם הפסיק כל שהוא אין זה דרך שכרות ובס' צרור החיים הביא שמהר"י אלפנדרי ז"ל נסתפק בזה עיי"ש אך אם נאמר דרבינו פסק כר' אליעזר וכמ"ש בגמרא וכן נראה האמת הדבר פשוט כמ"ש שהם דברי ר"א:
 
 
 
@@ -19847,7 +19668,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/1:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/1:5:2)
 
 
-**אלא ישהה לפי השכרות וכו'**ופסק כסוגיא דכריתות כמ"ש מרן ז"ל לעיל ועיין עוד בס' לחם יהודה ז"ל ולמ"ש מרן לדיוקי דברי רבינו ממ"ש לעיל ותירץ וכו' כ"כ ג"כ הרדב"ז שנדפס מחדש סי' ק':
+**אלא ישהה לפי השכרות וכו'** ופסק כסוגיא דכריתות כמ"ש מרן ז"ל לעיל ועיין עוד בס' לחם יהודה ז"ל ולמ"ש מרן לדיוקי דברי רבינו ממ"ש לעיל ותירץ וכו' כ"כ ג"כ הרדב"ז שנדפס מחדש סי' ק':
 
 
 
@@ -19866,7 +19687,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/1:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/1:7:2)
 
 
-**בספר**מקראי קודש דף קל"ג ובס' עץ החיים בלשונות להרב חיים אבולעפיה ז"ל דף ב' הקשה וז"ל וליתא דבפרק כהן גדול הקשו ויין שלא בזמן ביאה שרי והתניא רבי אומר מכלל דרבנן אסרי ואם איתא מרבי גופיה הו"ל למפרך מוכח דרבי פליג כמ"ש הר"א וצ"ע עכ"ל. ולענ"ד נראה דכיון דרבינו אינו מפרש כפי' רש"י אין כאן קושיא דעיקר דברי הברייתא בזמן הבית איירי ובמכיר מודה רבי לת"ק כמ"ש מרן ז"ל אלא דפליג אאין מכיר כגון בזמן הזה דודאי אין גם אחד מכיר וההא הוא דמייתי ההיא דרבי דפרק כהן גדול דאף דמודה הוא במכיר היינו דוקא בזמן הבית וכו' אמנם בזה"ז כיון דליכא מכיר אין לחלק בדבר כלל:
+**בספר** מקראי קודש דף קל"ג ובס' עץ החיים בלשונות להרב חיים אבולעפיה ז"ל דף ב' הקשה וז"ל וליתא דבפרק כהן גדול הקשו ויין שלא בזמן ביאה שרי והתניא רבי אומר מכלל דרבנן אסרי ואם איתא מרבי גופיה הו"ל למפרך מוכח דרבי פליג כמ"ש הר"א וצ"ע עכ"ל. ולענ"ד נראה דכיון דרבינו אינו מפרש כפי' רש"י אין כאן קושיא דעיקר דברי הברייתא בזמן הבית איירי ובמכיר מודה רבי לת"ק כמ"ש מרן ז"ל אלא דפליג אאין מכיר כגון בזמן הזה דודאי אין גם אחד מכיר וההא הוא דמייתי ההיא דרבי דפרק כהן גדול דאף דמודה הוא במכיר היינו דוקא בזמן הבית וכו' אמנם בזה"ז כיון דליכא מכיר אין לחלק בדבר כלל:
 
 
 
@@ -19943,7 +19764,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/2:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/2:2:2)
 
 
-**הן**אמת דבפ' הקומץ רבה (מנחות דף כ"ז) דרשו להך קרא באנפא אחריתי דרבי יהודה אית ליה דאי כתב רחמנא אל הקדש הייתי אומר מאי קדש מבית לפרכת אבל היכל לאו נמי ליכא ורבנן אמרי ליה הא לא מצית אמרת דהיכל כולו נקרא קדש דכתיב והבדילה הפרכת לכם בין הקדש ובין קה"ק ע"כ. ומזה הקשה המל"מ ז"ל לשיטת רבינו דהיכי שבק רבנן ועבד כר' יהודה והרב חיים אבועלפיה ז"ל בלשונות דף אל"ף תירץ דכוונת רבנן אילו הוה כתיב אל הקדש וגם אל פני הכפרת דאז הוי כמו והבדילה הפרכת וכו' משא"כ לרבינו דמיירי אילו לא הוה כתוב אלא אל הקדש דאז הו"א תפסת מועט וכו' וכדברי מרן ז"ל ע"כ. ולפי דרכנו שכתבנו שרבינו נמשך אחר התו"כ אין כאן שום קושיא מלבד דכבר ידוע דרכו של רבינו בדרשת הפסוקים שאינו חושש היכא דאין נפקותא לענין דינא כי הכא שהרי בין לפי התו"כ בין לפי גמרא דידן לקודש הקדשים הוא במיתה ושאר הבית הוא באזהרה ועיין עוד בס' עבודת ישראל שהאריך הרבה בזה:
+**הן** אמת דבפ' הקומץ רבה (מנחות דף כ"ז) דרשו להך קרא באנפא אחריתי דרבי יהודה אית ליה דאי כתב רחמנא אל הקדש הייתי אומר מאי קדש מבית לפרכת אבל היכל לאו נמי ליכא ורבנן אמרי ליה הא לא מצית אמרת דהיכל כולו נקרא קדש דכתיב והבדילה הפרכת לכם בין הקדש ובין קה"ק ע"כ. ומזה הקשה המל"מ ז"ל לשיטת רבינו דהיכי שבק רבנן ועבד כר' יהודה והרב חיים אבועלפיה ז"ל בלשונות דף אל"ף תירץ דכוונת רבנן אילו הוה כתיב אל הקדש וגם אל פני הכפרת דאז הוי כמו והבדילה הפרכת וכו' משא"כ לרבינו דמיירי אילו לא הוה כתוב אלא אל הקדש דאז הו"א תפסת מועט וכו' וכדברי מרן ז"ל ע"כ. ולפי דרכנו שכתבנו שרבינו נמשך אחר התו"כ אין כאן שום קושיא מלבד דכבר ידוע דרכו של רבינו בדרשת הפסוקים שאינו חושש היכא דאין נפקותא לענין דינא כי הכא שהרי בין לפי התו"כ בין לפי גמרא דידן לקודש הקדשים הוא במיתה ושאר הבית הוא באזהרה ועיין עוד בס' עבודת ישראל שהאריך הרבה בזה:
 
 
 
@@ -20058,7 +19879,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/3:9:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/3:9:3)
 
 
-**עוד**הקשה הרב חיים אבועלפיה ז"ל בס' עץ החיים דף פ"ה דטבול יום שנכנס לעזרת ישראל בכרת כמ"ש לקמן הל' י"ד כל הטעון ביאת מים וכו' ואילו לאכילת קדשים כתב שגם טבול יום אינו חייב אלא מלקות ואיך השוה מרן דין קדש למקדש דגם ט"י שנכנס למקדש הוא במלקות וליתא גם מתני' דבין לפני ביאתו חייב מפרשה לכרת ולא למלקות לבד גם בפ"ד הל' ד' כתב מרן דהיינו יכולין לפרש הא דתנן ואם בא למקדש בין לפני ביאתו וכו' חייב היינו מלקות ולא כרת ולרבינו שחייבו כרת קשיא ע"כ ומלבד שדבריו סותרין זה את זה תו קשה דאיך אפשר שהראב"ד מפרש חייב מלקות ולא כרת אף שעדיין הוא טבול יום והלא איהו ס"ל דמחוסר כפורים בכרת וכ"ש טבול יום וצ"ע עכ"ל ובדף י"ז הקשה עוד הקושיא האחרונה דאיך יתכן דגם בט"י פטור מכרת והלא הראב"ד גם במחוסר כפורים חייבו כרת וצ"ע עכ"ל. וקושיא זו תירוצה נקל אחרי המחילה הראויה דעיקר דברי מרן אינן אלא כלפי דברי הש"ס ס"פ הנשרפין שחייבו מיתה לט"י ששימש דהלא המשנה דפי"א דפרה מוכחא דחייב כרת שהם דברי הראב"ד ולזה תירץ דאי מהא לא איריא דהגמרא היינו יכולין לתרץ דחייב דקתני במשנה היינו מלקות אבל לרבינו שחייב כרת קשה כלומר דלדידיה פליגי מתני' אברייתא ובדעת הראב"ד לא נגע ולא פגע כלל אלא דהשגתו השגה והוא מוקים לה בבמה אי נמי וכו' נמצא דהראב"ד מודה ואזיל דחייב כרת לפי האמת ואין כאן שום קושי.
+**עוד** הקשה הרב חיים אבועלפיה ז"ל בס' עץ החיים דף פ"ה דטבול יום שנכנס לעזרת ישראל בכרת כמ"ש לקמן הל' י"ד כל הטעון ביאת מים וכו' ואילו לאכילת קדשים כתב שגם טבול יום אינו חייב אלא מלקות ואיך השוה מרן דין קדש למקדש דגם ט"י שנכנס למקדש הוא במלקות וליתא גם מתני' דבין לפני ביאתו חייב מפרשה לכרת ולא למלקות לבד גם בפ"ד הל' ד' כתב מרן דהיינו יכולין לפרש הא דתנן ואם בא למקדש בין לפני ביאתו וכו' חייב היינו מלקות ולא כרת ולרבינו שחייבו כרת קשיא ע"כ ומלבד שדבריו סותרין זה את זה תו קשה דאיך אפשר שהראב"ד מפרש חייב מלקות ולא כרת אף שעדיין הוא טבול יום והלא איהו ס"ל דמחוסר כפורים בכרת וכ"ש טבול יום וצ"ע עכ"ל ובדף י"ז הקשה עוד הקושיא האחרונה דאיך יתכן דגם בט"י פטור מכרת והלא הראב"ד גם במחוסר כפורים חייבו כרת וצ"ע עכ"ל. וקושיא זו תירוצה נקל אחרי המחילה הראויה דעיקר דברי מרן אינן אלא כלפי דברי הש"ס ס"פ הנשרפין שחייבו מיתה לט"י ששימש דהלא המשנה דפי"א דפרה מוכחא דחייב כרת שהם דברי הראב"ד ולזה תירץ דאי מהא לא איריא דהגמרא היינו יכולין לתרץ דחייב דקתני במשנה היינו מלקות אבל לרבינו שחייב כרת קשה כלומר דלדידיה פליגי מתני' אברייתא ובדעת הראב"ד לא נגע ולא פגע כלל אלא דהשגתו השגה והוא מוקים לה בבמה אי נמי וכו' נמצא דהראב"ד מודה ואזיל דחייב כרת לפי האמת ואין כאן שום קושי.
 
 
 ###### Maaseh Rokeach on Admission into the Sanctuary 3:9:4
@@ -20066,7 +19887,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/3:9:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/3:9:4)
 
 
-**מעתה**נבוא לשאר הקושיות שהקשינו דלקושיא ראשונה דנכנס למד מאוכל י"ל דאין כאן לימוד אלא דמדכתיב וטומאתו עליו שמענו דלחייבו כרת בעינן כל טומאתו לאפוקי מחוסר כפורים לאפוקי טבול יום דאף דלאכילת קדשים פטור מן הכרת לגבי ביאת מקדש חייב כמ"ש רבינו לקמן ולאידך קושיא שכתב מרן ז"ל (בפי"א) [בפי"ח] דפסולי המוקדשין ומשמע לרבינו דהיינו דוקא למלקות וכו' י"ל דכוונת מרן ז"ל דכי קתני מתני' אם בא אל המקדש וכו' יש בכלל זה אוכל קדשים וכי קתני חייב הכוונה להאי כדיניה ולהאי כדיניה דלגבי אוכל הוי מלקות ולגבי ביאת מקדש חייב כרת זה אפשר לפי חומר הנושא וכן תירצו תלמידי יצ"ו והרב קרית ספר ז"ל הביא ראיה לחיוב המלקות מדדרשינן פרק ג' מינין טמא יהיה לרבות טבול יום עיי"ש:
+**מעתה** נבוא לשאר הקושיות שהקשינו דלקושיא ראשונה דנכנס למד מאוכל י"ל דאין כאן לימוד אלא דמדכתיב וטומאתו עליו שמענו דלחייבו כרת בעינן כל טומאתו לאפוקי מחוסר כפורים לאפוקי טבול יום דאף דלאכילת קדשים פטור מן הכרת לגבי ביאת מקדש חייב כמ"ש רבינו לקמן ולאידך קושיא שכתב מרן ז"ל (בפי"א) [בפי"ח] דפסולי המוקדשין ומשמע לרבינו דהיינו דוקא למלקות וכו' י"ל דכוונת מרן ז"ל דכי קתני מתני' אם בא אל המקדש וכו' יש בכלל זה אוכל קדשים וכי קתני חייב הכוונה להאי כדיניה ולהאי כדיניה דלגבי אוכל הוי מלקות ולגבי ביאת מקדש חייב כרת זה אפשר לפי חומר הנושא וכן תירצו תלמידי יצ"ו והרב קרית ספר ז"ל הביא ראיה לחיוב המלקות מדדרשינן פרק ג' מינין טמא יהיה לרבות טבול יום עיי"ש:
 
 
 
@@ -20107,7 +19928,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/3:16:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/3:16:2)
 
 
-**אבל הזורק וכו' פטור**דמשמע דמכניס כלי חייב וצ"ל דחידוש דזורק לא קאי אלא אכלים שנגעו במת דבכי הא אם הכניס פשיטא דחייב:
+**אבל הזורק וכו' פטור** דמשמע דמכניס כלי חייב וצ"ל דחידוש דזורק לא קאי אלא אכלים שנגעו במת דבכי הא אם הכניס פשיטא דחייב:
 
 
 
@@ -20126,7 +19947,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/3:17:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/3:17:2)
 
 
-**אם הכניסו וכו'**הכוונה ע"י זריקה ובהכי ניחא קצת ודו"ק:
+**אם הכניסו וכו'** הכוונה ע"י זריקה ובהכי ניחא קצת ודו"ק:
 
 
 
@@ -20192,7 +20013,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/4:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/4:2:2)
 
 
-**אכן**קשה קצת מה נשתנה טמא שעבד משתוי כדי רביעית שפסק רבינו רפ"א דעבודתו פסולה וחייב מיתה בידי שמים ולמה לא הותר לכהנים לדונו כטמא שעבד וכן קשה מאונן ובעל מום שעבודתן פסולה וחללה כמ"ש רבינו פ"ב הל' ו' ז' וכן מחוסר ומרובה בגדים פ"י דכלי המקדש הל' ה' וכן כהן שלא קדש ידיו ורגליו ברפ"ה עיי"ש:
+**אכן** קשה קצת מה נשתנה טמא שעבד משתוי כדי רביעית שפסק רבינו רפ"א דעבודתו פסולה וחייב מיתה בידי שמים ולמה לא הותר לכהנים לדונו כטמא שעבד וכן קשה מאונן ובעל מום שעבודתן פסולה וחללה כמ"ש רבינו פ"ב הל' ו' ז' וכן מחוסר ומרובה בגדים פ"י דכלי המקדש הל' ה' וכן כהן שלא קדש ידיו ורגליו ברפ"ה עיי"ש:
 
 
 
@@ -20365,7 +20186,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/5:17:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/5:17:2)
 
 
-**ואם היה דבר חוצץ וכו'**עיין מ"ש פי"ט דמעשה הקרבנות הל' ה':
+**ואם היה דבר חוצץ וכו'** עיין מ"ש פי"ט דמעשה הקרבנות הל' ה':
 
 
 
@@ -20461,7 +20282,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/6:9:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/6:9:3)
 
 
-**עד שיקבל עליו בבי"ד**בדפוס מגדל עוז עד שיקבל עליו בנדר ונוסחא נכונה היא:
+**עד שיקבל עליו בבי"ד** בדפוס מגדל עוז עד שיקבל עליו בנדר ונוסחא נכונה היא:
 
 
 
@@ -20505,7 +20326,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/7:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/7:3:2)
 
 
-**אפילו הגדי**נראה דטעות סופר הוא וצ"ל כאזן הגדי:
+**אפילו הגדי** נראה דטעות סופר הוא וצ"ל כאזן הגדי:
 
 
 
@@ -20750,7 +20571,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/9:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/9:7:2)
 
 
-**אכן**מ"ש הרח"א ז"ל שם לרבינו דבפרק במה מדליקין אסיקנא דהדלקה עושה מצוה והדלקה במקומה בעינן ומדמו נר חנוכה למנורה ולמה יוכשר בהדליקה הזר בחוץ וצ"ע עכ"ל וזו קושיא עצמית ואין לדחות בה דכי בעי הדלקה עושה מצוה אנר חנוכה דוקא הוא דבעי שהרי רש"י ז"ל פירש שם כדאשכחן במנורה משמע דגם בזו שוה נ"ח למנורה ומ"מ כבר כתבתי הנראה לענ"ד בהלכות חנוכה פ"ד הל' ט'.
+**אכן** מ"ש הרח"א ז"ל שם לרבינו דבפרק במה מדליקין אסיקנא דהדלקה עושה מצוה והדלקה במקומה בעינן ומדמו נר חנוכה למנורה ולמה יוכשר בהדליקה הזר בחוץ וצ"ע עכ"ל וזו קושיא עצמית ואין לדחות בה דכי בעי הדלקה עושה מצוה אנר חנוכה דוקא הוא דבעי שהרי רש"י ז"ל פירש שם כדאשכחן במנורה משמע דגם בזו שוה נ"ח למנורה ומ"מ כבר כתבתי הנראה לענ"ד בהלכות חנוכה פ"ד הל' ט'.
 
 
 ###### Maaseh Rokeach on Admission into the Sanctuary 9:7:3
@@ -20758,7 +20579,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/9:7:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Admission%20into%20the%20Sanctuary/r/9:7:3)
 
 
-**ותו**קשה במ"ש רבינו דאם הטיב הכהן את הנרות והוציאן לחוץ מותר לזר להדליקן דאיך יתכן דבר זה הרי אמרו בפרק במה מדליקין והא הכא כיון דקביעי נרות לא סגיא דלא משקיל ואדלוקי וקשה למ"ד דבקונסא אסור משום ביזוי מצוה או משום אכחושי מצוה ומתרץ רב פפא בפתילות ארוכות ופרק ג' דבית הבחירה הל' ו' כתב רבינו דלא נאמר נרותיה זהב טהור מפני שהנרות קבועין במנורה והם מכלל הככר וכ"כ שם הל' ז' ובפ"ג דתמידין ומוספין הל' י"ד כתב דמושך הפתילה עד שמדליקה ומחזירה לפי שהנרות קבועים במנורה ואינו יכול להדליק בנר אחר משום בזיון ע"כ וכיון שכן איך יתכן להוציא הנרות לחוץ ולהדליקן אלא שראיתי לרש"י ז"ל פ"ב דיומא דף כ"ד ד"ה שסידר וכו' שכתב וז"ל בבקר היו מסלקין את הנרות של זהב מן המנורה לקנח אפרו יפה וחוזרין וקובעין אותם בה וכו' ע"כ משמע דשל פרקין היו עד שהיו מסירין אותם וחוזרין וקובעים אותם בה אלא דקשה ממ"ש בפ' במה מדליקין והא הכא כיון דקביעי לא סגיא דלא משקל ואדלוקי וכבר הזכירו התוס' שם מאן דאמר הכי עיין עליהם ולדברי רבינו צ"ע כעת:
+**ותו** קשה במ"ש רבינו דאם הטיב הכהן את הנרות והוציאן לחוץ מותר לזר להדליקן דאיך יתכן דבר זה הרי אמרו בפרק במה מדליקין והא הכא כיון דקביעי נרות לא סגיא דלא משקיל ואדלוקי וקשה למ"ד דבקונסא אסור משום ביזוי מצוה או משום אכחושי מצוה ומתרץ רב פפא בפתילות ארוכות ופרק ג' דבית הבחירה הל' ו' כתב רבינו דלא נאמר נרותיה זהב טהור מפני שהנרות קבועין במנורה והם מכלל הככר וכ"כ שם הל' ז' ובפ"ג דתמידין ומוספין הל' י"ד כתב דמושך הפתילה עד שמדליקה ומחזירה לפי שהנרות קבועים במנורה ואינו יכול להדליק בנר אחר משום בזיון ע"כ וכיון שכן איך יתכן להוציא הנרות לחוץ ולהדליקן אלא שראיתי לרש"י ז"ל פ"ב דיומא דף כ"ד ד"ה שסידר וכו' שכתב וז"ל בבקר היו מסלקין את הנרות של זהב מן המנורה לקנח אפרו יפה וחוזרין וקובעין אותם בה וכו' ע"כ משמע דשל פרקין היו עד שהיו מסירין אותם וחוזרין וקובעים אותם בה אלא דקשה ממ"ש בפ' במה מדליקין והא הכא כיון דקביעי לא סגיא דלא משקל ואדלוקי וכבר הזכירו התוס' שם מאן דאמר הכי עיין עליהם ולדברי רבינו צ"ע כעת:
 
 
 ###### Maaseh Rokeach on Admission into the Sanctuary 9:7:4
@@ -20894,7 +20715,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/1:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/1:3:2)
 
 
-**ומתגמרין בו**כצ"ל וכן הוא בדפוס מגדל עוז:
+**ומתגמרין בו** כצ"ל וכן הוא בדפוס מגדל עוז:
 
 
 
@@ -20924,7 +20745,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/1:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/1:7:2)
 
 
-**ומ"ש**בספרי רבינו
+**ומ"ש** בספרי רבינו
 
 
 ###### Maaseh Rokeach on Vessels of the Sanctuary and Those who Serve Therein 1:7:3
@@ -20932,7 +20753,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/1:7:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/1:7:3)
 
 
-**שנאמר וכו'**בדפוס מגדל עוז נמחק ונראה לענ"ד שיש להגיהו שהרי בהכרח דגזרת הכתוב היא שהרי ממלך אנו למדין לכהן גדול וכל המינויין כמ"ש פ"ד הל' כ' ובן מלך אין מושחין כמ"ש הל' י"א ובנוסח אחר כתב יד כתוב שנאמר והכהן הגדול מאחיו וכו':
+**שנאמר וכו'** בדפוס מגדל עוז נמחק ונראה לענ"ד שיש להגיהו שהרי בהכרח דגזרת הכתוב היא שהרי ממלך אנו למדין לכהן גדול וכל המינויין כמ"ש פ"ד הל' כ' ובן מלך אין מושחין כמ"ש הל' י"א ובנוסח אחר כתב יד כתוב שנאמר והכהן הגדול מאחיו וכו':
 
 
 
@@ -20962,7 +20783,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/1:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/1:10:2)
 
 
-**ובקוצר**השגתי נראה לענ"ד דרך אחר והוא קרוב לדברי מרן הקדוש ויתורצו כל הקושיות והוא דמוכרח לומר דרבינו הבין דכי יליף ר"י לנתינה שהיא בכזית היינו לומר דסיכה יליף מנתינה וכדברי ר' מאיר אלא דר"מ יליף נתינה מסיכה דהוי בכל שהו ור"י יליף סיכה מנתינה ומאי דקא יליף ר"מ נתינה מסיכה ולא אמר סתמא דסיכה בכל שהו לא בא אלא לאפוקי מדרשת ר"י וכי קאמר תלמודא אבל סיכה לממשח מלכים וכהנים דברי הכל בכ"ש הכוונה למשיחה שצותה תורה למשוח המלכים והכהנים דלא בעינן כזית דאף דר"י מפרש להך סיכה בכזית מ"מ היינו דוקא לענין חיוב הזר דביה איירי קרא אבל עיקר המשיחה דהיינו סיכה מודה ואזיל דלא בעינן כזית אלא בכ"ש כלומר דאין לו שיעור כלל והטעם דבעינן כמין נזר וכא"ף יונית ובזו לא נאמר שיעור הכזית כלל ובזה נתיישבו כל דברי רבינו ואפשר ג"כ להעמיס פי' זה בדברי מרן ז"ל ולא תקשי עליה דיציבא בארעא וגיורא בשמי שמיא וכמ"ש בס' באר שבע ז"ל:
+**ובקוצר** השגתי נראה לענ"ד דרך אחר והוא קרוב לדברי מרן הקדוש ויתורצו כל הקושיות והוא דמוכרח לומר דרבינו הבין דכי יליף ר"י לנתינה שהיא בכזית היינו לומר דסיכה יליף מנתינה וכדברי ר' מאיר אלא דר"מ יליף נתינה מסיכה דהוי בכל שהו ור"י יליף סיכה מנתינה ומאי דקא יליף ר"מ נתינה מסיכה ולא אמר סתמא דסיכה בכל שהו לא בא אלא לאפוקי מדרשת ר"י וכי קאמר תלמודא אבל סיכה לממשח מלכים וכהנים דברי הכל בכ"ש הכוונה למשיחה שצותה תורה למשוח המלכים והכהנים דלא בעינן כזית דאף דר"י מפרש להך סיכה בכזית מ"מ היינו דוקא לענין חיוב הזר דביה איירי קרא אבל עיקר המשיחה דהיינו סיכה מודה ואזיל דלא בעינן כזית אלא בכ"ש כלומר דאין לו שיעור כלל והטעם דבעינן כמין נזר וכא"ף יונית ובזו לא נאמר שיעור הכזית כלל ובזה נתיישבו כל דברי רבינו ואפשר ג"כ להעמיס פי' זה בדברי מרן ז"ל ולא תקשי עליה דיציבא בארעא וגיורא בשמי שמיא וכמ"ש בס' באר שבע ז"ל:
 
 
 
@@ -21000,7 +20821,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/1:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/1:13:2)
 
 
-**ועושה אותם כלי אחד**בנוסח אחר כתב יד כלי אחר ברי"ש:
+**ועושה אותם כלי אחד** בנוסח אחר כתב יד כלי אחר ברי"ש:
 
 
 
@@ -21052,7 +20873,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/2:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/2:1:2)
 
 
-**ואשר**אני אחזה לי לענ"ד ולתקן כל דברי רבינו כאן ובסה"מ דלעולם שאין למנות ההקדמות אלא עיקר המצוה וטעמא אלימתא היא דאגע עצמך שעשה השמן או הקטרת ולא משח הכהנים והמלכים או לא הקטיר הקטרת איך נאמר שקיים המצוה הא למה הדבר דומה למצות פריה ורביה דאם נשא אשה ולא הוליד אין כאן קיום מצוה כלל וזהו טעמו של רבינו בסה"מ שמנה הקטרת הקטרת ושיהיה שמן המשחה מוכן למשוח כלומר שזהו תחילת קיום המצוה ולכך כאן הזכיר המ"ע בעשיית שמן המשחה להיותו תחילת המצוה אף שגמר קיומה ועצמותה אינו אלא תכליתה ולכך לא הזכיר מ"ע במשיחת המלך והכהן גדול בהל' ז' וכאן בדין עשיית הקטרת רמז לנו ג"כ עיקר המ"ע אך גמרו ותכליתו הזכירו בפי' ברפ"ג דתמידין ומוספין וגם שם בהקדמתו וכן נראה מדברי המבי"ט בקרית ספר ז"ל שבפרק א' כתב מצוה סתם וכאן לא הזכיר לשון מצוה כלל אלא הזכיר הפסוק וכו' ומפני שאין נפקותא בדבר לא דקדק רבינו בסדר הפסוקים כדבר האמור ובזה נמצאו כל דברי רבינו מכוונים:
+**ואשר** אני אחזה לי לענ"ד ולתקן כל דברי רבינו כאן ובסה"מ דלעולם שאין למנות ההקדמות אלא עיקר המצוה וטעמא אלימתא היא דאגע עצמך שעשה השמן או הקטרת ולא משח הכהנים והמלכים או לא הקטיר הקטרת איך נאמר שקיים המצוה הא למה הדבר דומה למצות פריה ורביה דאם נשא אשה ולא הוליד אין כאן קיום מצוה כלל וזהו טעמו של רבינו בסה"מ שמנה הקטרת הקטרת ושיהיה שמן המשחה מוכן למשוח כלומר שזהו תחילת קיום המצוה ולכך כאן הזכיר המ"ע בעשיית שמן המשחה להיותו תחילת המצוה אף שגמר קיומה ועצמותה אינו אלא תכליתה ולכך לא הזכיר מ"ע במשיחת המלך והכהן גדול בהל' ז' וכאן בדין עשיית הקטרת רמז לנו ג"כ עיקר המ"ע אך גמרו ותכליתו הזכירו בפי' ברפ"ג דתמידין ומוספין וגם שם בהקדמתו וכן נראה מדברי המבי"ט בקרית ספר ז"ל שבפרק א' כתב מצוה סתם וכאן לא הזכיר לשון מצוה כלל אלא הזכיר הפסוק וכו' ומפני שאין נפקותא בדבר לא דקדק רבינו בסדר הפסוקים כדבר האמור ובזה נמצאו כל דברי רבינו מכוונים:
 
 
 
@@ -21085,7 +20906,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/2:6:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/2:6:1)
 
 
-**וכל מעשיה בקדש וכו'.** כתב מרן ז"ל פ"ק דכריתות קדש היא קדש תהיה לכם כל מעשיה לא יהיו אלא בקדש וכו' וטעמא מדכתיב תרי זימני קדש ע"כ. כתב המל"מ ז"ל פסוק זה לא נאמר בקטרת כי אם בשמן המשחה ונראה דטעות סופר הוא וצ"ל פסוק אחר דקדש הנאמר בקטרת אך מדברי מרן נראה דגריס פסוק זה דכתיב ביה תרי קדש ע"כ ועל עליו ז"ל יש לתמוה דהיכי נחה דעתו בט"ס לחוד ואכתי קשה טובא דלמה לא דרשו כן בשמן המשחה גופיה דביה כתיב קדש תרי זימני ואילו בפרק ראשון לא הזכיר רבינו דין זה כלל ותלמידי הנבון כה"ר **משה לחמיש**תירץ דהן הכי נמי דמשה רבינו ע"ה עשאו בקדש אלא דכיון שלא נעשה כי אם אותו לא חשו חז"ל להזכירו משום דמאי דהוה הוה ונכון:
+**וכל מעשיה בקדש וכו'.** כתב מרן ז"ל פ"ק דכריתות קדש היא קדש תהיה לכם כל מעשיה לא יהיו אלא בקדש וכו' וטעמא מדכתיב תרי זימני קדש ע"כ. כתב המל"מ ז"ל פסוק זה לא נאמר בקטרת כי אם בשמן המשחה ונראה דטעות סופר הוא וצ"ל פסוק אחר דקדש הנאמר בקטרת אך מדברי מרן נראה דגריס פסוק זה דכתיב ביה תרי קדש ע"כ ועל עליו ז"ל יש לתמוה דהיכי נחה דעתו בט"ס לחוד ואכתי קשה טובא דלמה לא דרשו כן בשמן המשחה גופיה דביה כתיב קדש תרי זימני ואילו בפרק ראשון לא הזכיר רבינו דין זה כלל ותלמידי הנבון כה"ר **משה לחמיש** תירץ דהן הכי נמי דמשה רבינו ע"ה עשאו בקדש אלא דכיון שלא נעשה כי אם אותו לא חשו חז"ל להזכירו משום דמאי דהוה הוה ונכון:
 
 
 ###### Maaseh Rokeach on Vessels of the Sanctuary and Those who Serve Therein 2:6:2
@@ -21145,7 +20966,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/2:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/2:11:2)
 
 
-**והנה**ראיתי בס' צרור החיים ז"ל שהביא משם מהר"י אלפנדרי ז"ל שנסתפק למה לא פי' רבינו השיעור אי הוא בכל שהוא או בכזית והביא כמה ראיות לדבר עיי"ש. ותמהתי על שניהם ז"ל דמדברי רבינו רפ"ה דאיסורי מזבח מבואר דשיעורו בכזית שהרי כתב שם הל' ב' וז"ל נפל מהם כל שהוא בקטרת נפסלה ואם הקטיר ממנה בהיכל לוקה ואין הקטרה פחותה מכזית ע"כ ובין אם נפרש דמ"ש תחילה ואם הקטיר ממנה בהיכל לוקה דהיינו בכזית דוקא כמו שסיים בין אם נפרש דבכל שהוא קאמר מרבוייא דכל עכ"פ שמעינן מדבריו דבסתם הקטרה לא מחייב אלא בכזית ופשוט:
+**והנה** ראיתי בס' צרור החיים ז"ל שהביא משם מהר"י אלפנדרי ז"ל שנסתפק למה לא פי' רבינו השיעור אי הוא בכל שהוא או בכזית והביא כמה ראיות לדבר עיי"ש. ותמהתי על שניהם ז"ל דמדברי רבינו רפ"ה דאיסורי מזבח מבואר דשיעורו בכזית שהרי כתב שם הל' ב' וז"ל נפל מהם כל שהוא בקטרת נפסלה ואם הקטיר ממנה בהיכל לוקה ואין הקטרה פחותה מכזית ע"כ ובין אם נפרש דמ"ש תחילה ואם הקטיר ממנה בהיכל לוקה דהיינו בכזית דוקא כמו שסיים בין אם נפרש דבכל שהוא קאמר מרבוייא דכל עכ"פ שמעינן מדבריו דבסתם הקטרה לא מחייב אלא בכזית ופשוט:
 
 
 
@@ -21164,7 +20985,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/2:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/2:12:2)
 
 
-**ונראה**פשוט משום דקרא כתיב שכשראה עוזה ששמטו הבקר והארון היה מתנודד אחז בו שלא יפול ח"ו וזה גרם דוד ע"י שנשאו בעגלה ואף שעוזה חטא מ"מ זכותו של דוד היה לו לעמוד בזה אלא ודאי שלא נענש אלא על ידו ופשוט הוא:
+**ונראה** פשוט משום דקרא כתיב שכשראה עוזה ששמטו הבקר והארון היה מתנודד אחז בו שלא יפול ח"ו וזה גרם דוד ע"י שנשאו בעגלה ואף שעוזה חטא מ"מ זכותו של דוד היה לו לעמוד בזה אלא ודאי שלא נענש אלא על ידו ופשוט הוא:
 
 
 
@@ -21208,7 +21029,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/3:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/3:3:2)
 
 
-**שאין עולה על הדוכן**נוסח אחר כתב יד קדמון שאין משיאין לכהונה וכו':
+**שאין עולה על הדוכן** נוסח אחר כתב יד קדמון שאין משיאין לכהונה וכו':
 
 
 ###### Maaseh Rokeach on Vessels of the Sanctuary and Those who Serve Therein 3:3:3
@@ -21257,7 +21078,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/3:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/3:7:2)
 
 
-**שאינו נכנס לעזרה לעבודה עד שילמוד ה' שנים וכו' עד שלשים**וכבר תירץ מרן הקדוש ג' תירוצים. ולענ"ד נראה עוד ע"פ מ"ש רבינו בריש פרקין דמצות עשה על הלוים בין רצו בין שלא רצו עיי"ש. והכא אשמועינן דזה המ"ע לא חייל עליו לגמרי עד שילמוד ה' שנים ויגיע לשלשים אמנם התחלת חיובו ודאי דמשנעשה איש הוא וכן זכיתי ומצאתי להרדב"ז שנדפס מחדש ח"ב סי' צ"ח. אלא דקשה טובא דמרן ז"ל כתב דדין זה הוציאו מדתנן פ"ב דערכין אין קטן נכנס לעזרה לעבודה אלא בשעה שהלוים עומדים בשיר וכו' ע"כ משמע דקטן כפשוטו קאמר דהיינו שלא הביא שתי שערות דאי בהביא שתי שערות הא לא הותר אלא בשעה שהלוים עומדים בשיר ורבינו התיר סתמא אלא ודאי דבלא הביא שתי שערות קאמר ובפ"ה הל' ט"ו הביא רבינו דין זה גבי כהן וז"ל כשיגדל הכהן ונעשה איש הרי הוא כשר לעבודה וכו' ואינו נכנס לעזרה לעבוד תחילה אלא בשעה שהלוים אומרים שירה ע"כ וכבר השיגו הראב"ד ז"ל דהך דינא איתיה במשנה לענין לוי ורבינו העתיקו לענין כהן ומרן ז"ל תירץ דרבינו מפרשה ג"כ לענין לוי והוא הדין לכהן דמאי שנא וצ"ל לדעת רבינו דקטן דתנן היינו שהביא שתי שערות דאילו פחות מכאן פסול הוא לעבודה ע"כ והוא היפך מ"ש כאן דקטן הוא כפשוטו ותו אי לענין לוי מתניא איך העתיק רבינו הדין בכהן ולא הזכיר הלוי כלל ותלי תניא בדלא תניא. וי"ל עם מ"ש מרן ז"ל שם דמדתנן לעבודה משמע דמיירי בכהן דאילו בלוי שאומר בשיר אינה עבודה אלא עבודת עבודה ע"כ נמצא דבהך מתני' פתיך ותני כהן בהדי לוי מפני שדינן שוה בזה ולכך רבינו לא נזהר בדבריו לבאר הדין גבי לוי ודי לו במה שביארו גבי כהן וכן עיקר הדין דקטן כפשוטו הזכירו כאן וילמד שם מכאן והמשנה דקתני קטן הכי מפרשה לדעתו ז"ל ותו דמרן ז"ל כתב שם לשון דוצ"ל כלומר דאף דסתם קטן היינו שלא הביא שתי שערות וכמ"ש הוא עצמו כאן מ"מ הכא צ"ל דרבינו מפרש דקטן בשנים קאמר אף שכבר הביא שתי שערות וכאילו מתני' לצדדים קתני מכח דיוק דעבודה דקתני ועיין עוד להפר"ח והרב לחם יהודה ז"ל:
+**שאינו נכנס לעזרה לעבודה עד שילמוד ה' שנים וכו' עד שלשים** וכבר תירץ מרן הקדוש ג' תירוצים. ולענ"ד נראה עוד ע"פ מ"ש רבינו בריש פרקין דמצות עשה על הלוים בין רצו בין שלא רצו עיי"ש. והכא אשמועינן דזה המ"ע לא חייל עליו לגמרי עד שילמוד ה' שנים ויגיע לשלשים אמנם התחלת חיובו ודאי דמשנעשה איש הוא וכן זכיתי ומצאתי להרדב"ז שנדפס מחדש ח"ב סי' צ"ח. אלא דקשה טובא דמרן ז"ל כתב דדין זה הוציאו מדתנן פ"ב דערכין אין קטן נכנס לעזרה לעבודה אלא בשעה שהלוים עומדים בשיר וכו' ע"כ משמע דקטן כפשוטו קאמר דהיינו שלא הביא שתי שערות דאי בהביא שתי שערות הא לא הותר אלא בשעה שהלוים עומדים בשיר ורבינו התיר סתמא אלא ודאי דבלא הביא שתי שערות קאמר ובפ"ה הל' ט"ו הביא רבינו דין זה גבי כהן וז"ל כשיגדל הכהן ונעשה איש הרי הוא כשר לעבודה וכו' ואינו נכנס לעזרה לעבוד תחילה אלא בשעה שהלוים אומרים שירה ע"כ וכבר השיגו הראב"ד ז"ל דהך דינא איתיה במשנה לענין לוי ורבינו העתיקו לענין כהן ומרן ז"ל תירץ דרבינו מפרשה ג"כ לענין לוי והוא הדין לכהן דמאי שנא וצ"ל לדעת רבינו דקטן דתנן היינו שהביא שתי שערות דאילו פחות מכאן פסול הוא לעבודה ע"כ והוא היפך מ"ש כאן דקטן הוא כפשוטו ותו אי לענין לוי מתניא איך העתיק רבינו הדין בכהן ולא הזכיר הלוי כלל ותלי תניא בדלא תניא. וי"ל עם מ"ש מרן ז"ל שם דמדתנן לעבודה משמע דמיירי בכהן דאילו בלוי שאומר בשיר אינה עבודה אלא עבודת עבודה ע"כ נמצא דבהך מתני' פתיך ותני כהן בהדי לוי מפני שדינן שוה בזה ולכך רבינו לא נזהר בדבריו לבאר הדין גבי לוי ודי לו במה שביארו גבי כהן וכן עיקר הדין דקטן כפשוטו הזכירו כאן וילמד שם מכאן והמשנה דקתני קטן הכי מפרשה לדעתו ז"ל ותו דמרן ז"ל כתב שם לשון דוצ"ל כלומר דאף דסתם קטן היינו שלא הביא שתי שערות וכמ"ש הוא עצמו כאן מ"מ הכא צ"ל דרבינו מפרש דקטן בשנים קאמר אף שכבר הביא שתי שערות וכאילו מתני' לצדדים קתני מכח דיוק דעבודה דקתני ועיין עוד להפר"ח והרב לחם יהודה ז"ל:
 
 
 
@@ -21287,7 +21108,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/3:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/3:11:2)
 
 
-**לכך**נראה לענ"ד להסביר דברי רבינו עם דברי הגמרא עם כי לשונו בקיצור ולא ביאר וזהו שכשכתב רבינו
+**לכך** נראה לענ"ד להסביר דברי רבינו עם דברי הגמרא עם כי לשונו בקיצור ולא ביאר וזהו שכשכתב רבינו
 
 
 ###### Maaseh Rokeach on Vessels of the Sanctuary and Those who Serve Therein 3:11:3
@@ -21295,7 +21116,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/3:11:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/3:11:3)
 
 
-**וכן הלוים עצמן מוזהרין שלא יעשה אחד מלאכת חבירו וכו'.**היינו כפשוטו שאין כאן אלא אזהרה ולכך יליף לה מאיש איש על עבודתו ומסייע שהזכיר אינו אלא כלפי האיסור ומ"ש עוד
+**וכן הלוים עצמן מוזהרין שלא יעשה אחד מלאכת חבירו וכו'.** היינו כפשוטו שאין כאן אלא אזהרה ולכך יליף לה מאיש איש על עבודתו ומסייע שהזכיר אינו אלא כלפי האיסור ומ"ש עוד
 
 
 ###### Maaseh Rokeach on Vessels of the Sanctuary and Those who Serve Therein 3:11:4
@@ -21303,7 +21124,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/3:11:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/3:11:4)
 
 
-**לוים שעבדו עבודת הכהנים או שסייע לוי במלאכה שאינה מלאכתו וכו'.**היינו שסייע בעבודת הכהנים שהרי אינה מלאכתו כלל ולא חש לשנטעה שהרי כבר הקדים דבמלאכת חבירו אין בו אלא אזהרה א"כ איך יתכן שיהא המסייע במיתה אלא ודאי דבמלאכת הכהנים דוקא קאמר וכמו שהקדים מדכתיב אל כלי הקדש ואל המזבח לא יקרבו דאפילו קריבה בעלמא הרי הם במיתה נמצא שפסק כמסקנא דתלמודא דמשורר ששיער אינו אלא באזהרה ומינה דמסייע בעלמא אין בו אלא איסור מדרבנן אלא שרבינו כללו בהנך לענין האיסור הוא הנראה לענ"ד דמוטב לסבול דוחק הלשון מדוחק הענין:
+**לוים שעבדו עבודת הכהנים או שסייע לוי במלאכה שאינה מלאכתו וכו'.** היינו שסייע בעבודת הכהנים שהרי אינה מלאכתו כלל ולא חש לשנטעה שהרי כבר הקדים דבמלאכת חבירו אין בו אלא אזהרה א"כ איך יתכן שיהא המסייע במיתה אלא ודאי דבמלאכת הכהנים דוקא קאמר וכמו שהקדים מדכתיב אל כלי הקדש ואל המזבח לא יקרבו דאפילו קריבה בעלמא הרי הם במיתה נמצא שפסק כמסקנא דתלמודא דמשורר ששיער אינו אלא באזהרה ומינה דמסייע בעלמא אין בו אלא איסור מדרבנן אלא שרבינו כללו בהנך לענין האיסור הוא הנראה לענ"ד דמוטב לסבול דוחק הלשון מדוחק הענין:
 
 
 
@@ -21377,7 +21198,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/4:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/4:7:2)
 
 
-**ואכילתו**בדפוס מגדל עוז נמחק:
+**ואכילתו** בדפוס מגדל עוז נמחק:
 
 
 
@@ -21462,7 +21283,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/4:19:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/4:19:2)
 
 
-**ומזה**קשה ג"כ להרב באר שבע ז"ל בשלהי הוריות שנראה שהבין מזאת הסוגיא דאין המשיחה דוחה יום הכיפורים וכבר הוכרחנו דהך סוגיא בבית שני דוקא היא וכ"מ מפורש בפי' רש"י בנזיר דף מ"ז שכתב וז"ל ומשוח שעבר כלומר קודם שנגנז שמן המשחה אירע קרי בכהן גדול ומינו אחר תחתיו ומשחוהו וכו' ע"כ. וכ"כ התוס' שם ועוד נתעצם הרב באר שבע להקשות דאיך יתכן בעולם כהן משוח ומרובה בגדים בהשואה אחת ובזמן אחד דאם אירע במשוח פיסול ומכח זה מינו המרובה בגדים א"כ הו"ל למימר כהן משוח שעבר קודם למרובה בגדים ומדקאמר סתם משמע דבשוין איירי וזה לא יתכן והנה התוס' שם כתבו דמשוח ומרובה בגדים משכחת לה בדור אחד כגון שנמשח לכהן גדול ושוב נגנז שמן המשחה ואירע קרי למשוח ביום הכיפורים ומינו אחר תחתיו מרובה בגדים אלא שהקשו ע"ז דא"כ הו"ל למימר משוח חזי לעבודה וכו' ע"כ והיינו משום דבסופא דאאיך קתני משוח שעבר ומרובה בגדים וכו' מכלל דרישא בדחזי קאמר אמנם בברייתא דידן דאין שם חלוקא זו שפיר מצינן לפרושה הכי דהמשוח נפסל מחמת קריו או שאר הטומאות ומינו אחר בשמונה בגדים כגון שאירע הפיסול קודם תמיד של שחר והרי שניהם בדור אחד.
+**ומזה** קשה ג"כ להרב באר שבע ז"ל בשלהי הוריות שנראה שהבין מזאת הסוגיא דאין המשיחה דוחה יום הכיפורים וכבר הוכרחנו דהך סוגיא בבית שני דוקא היא וכ"מ מפורש בפי' רש"י בנזיר דף מ"ז שכתב וז"ל ומשוח שעבר כלומר קודם שנגנז שמן המשחה אירע קרי בכהן גדול ומינו אחר תחתיו ומשחוהו וכו' ע"כ. וכ"כ התוס' שם ועוד נתעצם הרב באר שבע להקשות דאיך יתכן בעולם כהן משוח ומרובה בגדים בהשואה אחת ובזמן אחד דאם אירע במשוח פיסול ומכח זה מינו המרובה בגדים א"כ הו"ל למימר כהן משוח שעבר קודם למרובה בגדים ומדקאמר סתם משמע דבשוין איירי וזה לא יתכן והנה התוס' שם כתבו דמשוח ומרובה בגדים משכחת לה בדור אחד כגון שנמשח לכהן גדול ושוב נגנז שמן המשחה ואירע קרי למשוח ביום הכיפורים ומינו אחר תחתיו מרובה בגדים אלא שהקשו ע"ז דא"כ הו"ל למימר משוח חזי לעבודה וכו' ע"כ והיינו משום דבסופא דאאיך קתני משוח שעבר ומרובה בגדים וכו' מכלל דרישא בדחזי קאמר אמנם בברייתא דידן דאין שם חלוקא זו שפיר מצינן לפרושה הכי דהמשוח נפסל מחמת קריו או שאר הטומאות ומינו אחר בשמונה בגדים כגון שאירע הפיסול קודם תמיד של שחר והרי שניהם בדור אחד.
 
 
 ###### Maaseh Rokeach on Vessels of the Sanctuary and Those who Serve Therein 4:19:3
@@ -21470,7 +21291,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/4:19:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/4:19:3)
 
 
-**ואין**להקשות ממ"ש רבינו אח"ז
+**ואין** להקשות ממ"ש רבינו אח"ז
 
 
 ###### Maaseh Rokeach on Vessels of the Sanctuary and Those who Serve Therein 4:19:4
@@ -21478,7 +21299,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/4:19:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/4:19:4)
 
 
-**דמרובה בגדים העומד לשרת קודם למשוח שעבר מחמת קרי**די"ל דההיא בשעדיין לא נטהר המשוח ולכך המרובה בגדים עדיין הוא משרת והוא קודם ורישא איירי בחזר לכשרותו דאז קודם למרובה בגדים:
+**דמרובה בגדים העומד לשרת קודם למשוח שעבר מחמת קרי** די"ל דההיא בשעדיין לא נטהר המשוח ולכך המרובה בגדים עדיין הוא משרת והוא קודם ורישא איירי בחזר לכשרותו דאז קודם למרובה בגדים:
 
 
 ###### Maaseh Rokeach on Vessels of the Sanctuary and Those who Serve Therein 4:19:5
@@ -21505,7 +21326,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/4:20:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/4:20:2)
 
 
-**אע"פ וכו'**כלומר שהיראה הוא העיקר כמ"ש פ"א דהל' מלכים עיי"ש:
+**אע"פ וכו'** כלומר שהיראה הוא העיקר כמ"ש פ"א דהל' מלכים עיי"ש:
 
 
 
@@ -21601,7 +21422,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/5:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/5:11:2)
 
 
-**אך**מ"ש שם על דברי רבינו שכתב
+**אך** מ"ש שם על דברי רבינו שכתב
 
 
 ###### Maaseh Rokeach on Vessels of the Sanctuary and Those who Serve Therein 5:11:3
@@ -21609,7 +21430,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/5:11:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/5:11:3)
 
 
-**וכיון שישמע הסגן וכו'**דבמתני' תני הממונה ואינו סגן דהסגן היה הולך לימין הכהן גדול לעולם עיי"ש, לענ"ד לא קשיא מידי וגם רש"י ז"ל והרע"ב בכל מקום דתנן ממונה מפרשי סגן וכ"כ רבינו להדיא פ"ד הל' ט"ז דהסגן נקרא ממונה ויהיה עומד לימין כהן גדול תמיד עיי"ש וכיון שכן אותו שכתב רבינו לעיל אחד בימינו הוא הסגן אלא שכשנכנס הכהן גדול לבדו ממתין לו עד שיצא ומגביה לו את הפרכת. ומה שהקשה עוד שם מהירושלמי דתני חמשה דברים שהיה הסגן משמש ולא תני הא הא לא מכרעא לדעת רבינו ודעימיה די"ל דשמוש קל כזה להגביה הפרכת לא חשיב ולהכי לא חשיב ליה ולמ"ש הרמ"ע ז"ל לדברי מרן שכתב שלפי דברי רבינו גם שם היה פרכת ודאי שנראה תמוה הרבה שהרי רבינו פסקה לההיא די"ג פרוכות פ"ז הל' י"ז ויותר יש לתמוה על התוס' יו"ט ז"ל פ"ז דתמיד שכתב על דברי מרן ז"ל דזה לא שמענו בשום מקום שגם על ההיכל היה פרכת ע"כ. וכבר הושג מהאחרונים ז"ל. ועוד ראיתי שם להתוס' יו"ט שהקשה דלמה מגביה לו הפרכת בצאתו ואינו מגביה לו בבואו אל הקדש ותירץ דהפרכת היה מוגבה ועומד כל היום ע"י קשרים ויתידות וכו' אלא שכשנכנס הכהן גדול היו מסירין הקשרים והיתדות וכו' ע"כ. ואילו היה מביא ראיה לדברים אלו החרשנו אך מצד הסברא אינו נראה אלא שבהכנסו להיכל הוא בעצמו היה מגביהו כדי ליכנס וזהו כבודו לחבב המצוה על דרך ונקלותי עוד מזאת משא"כ ביציאתו שכבר כלתה מצותו אינו דרך כבוד שהוא בעצמו יגביהו אלא הסגן שעומד לימינו תמיד וזה כפתור ופרח:
+**וכיון שישמע הסגן וכו'** דבמתני' תני הממונה ואינו סגן דהסגן היה הולך לימין הכהן גדול לעולם עיי"ש, לענ"ד לא קשיא מידי וגם רש"י ז"ל והרע"ב בכל מקום דתנן ממונה מפרשי סגן וכ"כ רבינו להדיא פ"ד הל' ט"ז דהסגן נקרא ממונה ויהיה עומד לימין כהן גדול תמיד עיי"ש וכיון שכן אותו שכתב רבינו לעיל אחד בימינו הוא הסגן אלא שכשנכנס הכהן גדול לבדו ממתין לו עד שיצא ומגביה לו את הפרכת. ומה שהקשה עוד שם מהירושלמי דתני חמשה דברים שהיה הסגן משמש ולא תני הא הא לא מכרעא לדעת רבינו ודעימיה די"ל דשמוש קל כזה להגביה הפרכת לא חשיב ולהכי לא חשיב ליה ולמ"ש הרמ"ע ז"ל לדברי מרן שכתב שלפי דברי רבינו גם שם היה פרכת ודאי שנראה תמוה הרבה שהרי רבינו פסקה לההיא די"ג פרוכות פ"ז הל' י"ז ויותר יש לתמוה על התוס' יו"ט ז"ל פ"ז דתמיד שכתב על דברי מרן ז"ל דזה לא שמענו בשום מקום שגם על ההיכל היה פרכת ע"כ. וכבר הושג מהאחרונים ז"ל. ועוד ראיתי שם להתוס' יו"ט שהקשה דלמה מגביה לו הפרכת בצאתו ואינו מגביה לו בבואו אל הקדש ותירץ דהפרכת היה מוגבה ועומד כל היום ע"י קשרים ויתידות וכו' אלא שכשנכנס הכהן גדול היו מסירין הקשרים והיתדות וכו' ע"כ. ואילו היה מביא ראיה לדברים אלו החרשנו אך מצד הסברא אינו נראה אלא שבהכנסו להיכל הוא בעצמו היה מגביהו כדי ליכנס וזהו כבודו לחבב המצוה על דרך ונקלותי עוד מזאת משא"כ ביציאתו שכבר כלתה מצותו אינו דרך כבוד שהוא בעצמו יגביהו אלא הסגן שעומד לימינו תמיד וזה כפתור ופרח:
 
 
 
@@ -21686,7 +21507,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/6:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/6:9:2)
 
 
-**ודבר זה מנהג**אפשר דקאי ההא דאלו העולות שהיו מביאין לא היו מתקנת חז"ל דמן הדין א"צ שום קרבן אלא מנהג יפה שנהגו בו ישראל. וניחא נמי לקושיית המל"מ ז"ל שהקשה דרבינו פ"ח דשביתת יו"ט כתב דבערב פסח אחר חצות אסור מן הדין בעשיית מלאכה מפני שיש בו שחיטת הפסח וקרבן חגיגה ואיך כתב כאן דאיסור עשיית מלאכה הוא מנהג ותירץ דאפשר דשאני קרבן פסח וחגיגה שהוא כולל לכל ישראל אבל יחיד המביא קרבן לא אסרו אלא שישראל נהגו כן עיי"ש. ומלשון הירושלמי שהוציא רבינו אותו דין אין נראה כן שהרי אמרו הטעם שאינו בדין שתהא עסיק במלאכה וקרבנך קרב כמ"ש הרב המגיד ז"ל שם ולפי טעם זה (מי) [מה] לי שיהא קרבן כולל או פרטי ולכך אם נפרש דדבר זה מנהג שכתב רבינו דקאי אבל מה שכתב לעיל אתי שפיר דעיקר איסור מלאכה הוא מפני המנהג שנהגו להביא הקרבנות וכו' ולפ"ז מן הדין אסורים מטעם הקרבן.
+**ודבר זה מנהג** אפשר דקאי ההא דאלו העולות שהיו מביאין לא היו מתקנת חז"ל דמן הדין א"צ שום קרבן אלא מנהג יפה שנהגו בו ישראל. וניחא נמי לקושיית המל"מ ז"ל שהקשה דרבינו פ"ח דשביתת יו"ט כתב דבערב פסח אחר חצות אסור מן הדין בעשיית מלאכה מפני שיש בו שחיטת הפסח וקרבן חגיגה ואיך כתב כאן דאיסור עשיית מלאכה הוא מנהג ותירץ דאפשר דשאני קרבן פסח וחגיגה שהוא כולל לכל ישראל אבל יחיד המביא קרבן לא אסרו אלא שישראל נהגו כן עיי"ש. ומלשון הירושלמי שהוציא רבינו אותו דין אין נראה כן שהרי אמרו הטעם שאינו בדין שתהא עסיק במלאכה וקרבנך קרב כמ"ש הרב המגיד ז"ל שם ולפי טעם זה (מי) [מה] לי שיהא קרבן כולל או פרטי ולכך אם נפרש דדבר זה מנהג שכתב רבינו דקאי אבל מה שכתב לעיל אתי שפיר דעיקר איסור מלאכה הוא מפני המנהג שנהגו להביא הקרבנות וכו' ולפ"ז מן הדין אסורים מטעם הקרבן.
 
 
 ###### Maaseh Rokeach on Vessels of the Sanctuary and Those who Serve Therein 6:9:3
@@ -21694,7 +21515,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/6:9:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/6:9:3)
 
 
-**עוד**הקשה המל"מ ז"ל מהסוגיא שהביא מרן ז"ל פעם אחת חל ט' באב להיות בשבת ודחינהו לאחר השבת והתענינו בו ולא השלמנו מפני שיום טוב שלנו היה ע"כ ואי אמרת שאיסור התענית אינו אלא מנהג איך יתכן שנדחה תענית שהוא תקנת חכמים מפני המנהג וכו' ע"כ. ומלבד מ"ש לעיל דמנהג זה שכתב רבינו קאי לעיקר הדין דהיינו להבאת העולות ומינה נמשך איסור התענית מן הדין עוד נראה לומר דמהא לא קשה דבשלמא אם היה ט"ב בו ביום ולא השלימו אז היתה קושיתו בעצם משא"כ בדחוי שהרי ט"ב חל להיות בשבת ודחהוהו ליו"ד באב שהיה היו"ט שלהם אף שמחמת מנהג הוא אלים כוחיה לגבי ט"ב הנדחה:
+**עוד** הקשה המל"מ ז"ל מהסוגיא שהביא מרן ז"ל פעם אחת חל ט' באב להיות בשבת ודחינהו לאחר השבת והתענינו בו ולא השלמנו מפני שיום טוב שלנו היה ע"כ ואי אמרת שאיסור התענית אינו אלא מנהג איך יתכן שנדחה תענית שהוא תקנת חכמים מפני המנהג וכו' ע"כ. ומלבד מ"ש לעיל דמנהג זה שכתב רבינו קאי לעיקר הדין דהיינו להבאת העולות ומינה נמשך איסור התענית מן הדין עוד נראה לומר דמהא לא קשה דבשלמא אם היה ט"ב בו ביום ולא השלימו אז היתה קושיתו בעצם משא"כ בדחוי שהרי ט"ב חל להיות בשבת ודחהוהו ליו"ד באב שהיה היו"ט שלהם אף שמחמת מנהג הוא אלים כוחיה לגבי ט"ב הנדחה:
 
 
 
@@ -21845,7 +21666,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/7:20:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/7:20:2)
 
 
-**דמתחת ידו נעשה הכל ולשכה היתה לו במקדש**משמע שבלשכה ההיא היה מניח הבגדי כהונה דהיינו מ"ש לקמן וכיון שמתחת ידו נעשה הכל הרי הכל בכלל:
+**דמתחת ידו נעשה הכל ולשכה היתה לו במקדש** משמע שבלשכה ההיא היה מניח הבגדי כהונה דהיינו מ"ש לקמן וכיון שמתחת ידו נעשה הכל הרי הכל בכלל:
 
 
 
@@ -21878,7 +21699,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/8:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/8:2:2)
 
 
-**לפיכך נקראת מגבעת**בנוסח אחר כתב יד מוסיף נקראת מצנפת:
+**לפיכך נקראת מגבעת** בנוסח אחר כתב יד מוסיף נקראת מצנפת:
 
 
 
@@ -21916,7 +21737,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/8:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/8:4:2)
 
 
-**ומושלשין**טעות סופר הוא וצ"ל משולשלין וכן הוא בשאר נוסחאות:
+**ומושלשין** טעות סופר הוא וצ"ל משולשלין וכן הוא בשאר נוסחאות:
 
 
 
@@ -21979,7 +21800,7 @@ Version (He): Friedberg Edition (Segments: 129, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/8:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels%20of%20the%20Sanctuary%20and%20Those%20who%20Serve%20Therein/r/8:14:2)
 
 
-**ומקום שנאמר בד אם היה חוט אחד לבדו כשר**נראה שהוא מפרש מ"ש שם הא למצוה הא לעכוב דחוטן כפול ו' הוא למצוה ואם לא עשה אלא חוט אחד סגי הא לעכוב דהיינו בוץ ועיין בכל זה להמל"מ ז"ל:
+**ומקום שנאמר בד אם היה חוט אחד לבדו כשר** נראה שהוא מפרש מ"ש שם הא למצוה הא לעכוב דחוטן כפול ו' הוא למצוה ואם לא עשה אלא חוט אחד סגי הא לעכוב דהיינו בוץ ועיין בכל זה להמל"מ ז"ל:
 
 
 
@@ -22245,7 +22066,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/1:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/1:9:2)
 
 
-**ותדע**עוד דבבנין הבית של שלמה ע"ה כתיב במלכים א' ו' ויבן את קירות הבית מביתה בצלעות ארזים מקרקע הבית עד קירות הספן צפה עץ [מבית] ויצף את קרקע הבית בצלעות ברושים ופירש"י שם ויצף שלמה את הבית מפנימה זהב סגור וא"א לטוח זהב ע"ג האבנים כי אם בעצים ובמסמרות ע"כ הרי מבואר יוצא מדברי כולם דבנין עצים לא נאסר שכל הקפידה אינה אלא על הבליטה דומיא דעץ נטוע היוצא מן הארץ וכיון שכן לשכת העץ ג"כ אפילו שהיתה בנויה מעץ אין כאן שום חשש ואדרבה זו היא שבנה שלמה ומה שנראה שהראב"ד ז"ל לא היה גורס בדברי רבינו תיבת בולט שהרי העתיק ואין בונים בו עץ כלל ולכך מצא מקום להשיג על רבינו זה הנראה לענ"ד ברור עם כל בני ישיבתי ותלמידי שיחיו:
+**ותדע** עוד דבבנין הבית של שלמה ע"ה כתיב במלכים א' ו' ויבן את קירות הבית מביתה בצלעות ארזים מקרקע הבית עד קירות הספן צפה עץ [מבית] ויצף את קרקע הבית בצלעות ברושים ופירש"י שם ויצף שלמה את הבית מפנימה זהב סגור וא"א לטוח זהב ע"ג האבנים כי אם בעצים ובמסמרות ע"כ הרי מבואר יוצא מדברי כולם דבנין עצים לא נאסר שכל הקפידה אינה אלא על הבליטה דומיא דעץ נטוע היוצא מן הארץ וכיון שכן לשכת העץ ג"כ אפילו שהיתה בנויה מעץ אין כאן שום חשש ואדרבה זו היא שבנה שלמה ומה שנראה שהראב"ד ז"ל לא היה גורס בדברי רבינו תיבת בולט שהרי העתיק ואין בונים בו עץ כלל ולכך מצא מקום להשיג על רבינו זה הנראה לענ"ד ברור עם כל בני ישיבתי ותלמידי שיחיו:
 
 
 
@@ -22396,7 +22217,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/2:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/2:9:2)
 
 
-**כששה טפחים מסוף הסובב ולמטה**בנ"א כת"י נמחק כל זה ועיקר הדין בפ"ג דמדות ופרק איזהו מקומן בעי תלמודא מנא הני מילי ומתרץ רב אחא בר קטינא שנאמר והיתה הרשת עד חצי המזבח וכו' ע"כ. אך קשה קצת דמאי איריא דבעי קרא בהך מילתא טפי מכמה דברים שהיו שם ואולי י"ל דבעי לה בהא משום דלא היה צורך לזה החוט דאי משום דמים העליונים וכו' דבר קל הוא לכוין בדבר זה לכך מייתי מקרא דקפיד בזה. אך אכתי קשה דפ"ב דבכורות פריך תלמודא לרבנן דס"ל בידי אדם א"א לצמצם מהך מתני' דחוט של סקרא וכו' ואי אמרת אי אפשר לצמצם בידי אדם זימנין דקיהיב עליונים למטה ותחתונים למעלה ומשני דמרווח בה פורתא ע"כ ורבינו שלא הצריך דמרווח בה פורתא נראה דפסק כר' יוסי הגלילי דס"ל התם אפשר לצמצם בידי שמים וכ"ש בידי אדם אך אין הדבר כן שהרי ברפ"ה דהל' בכורות פסק כחכמים וכן בפ"ט דהל' רוצח אם לא שנאמר דהעתיק לשון המשנה דמדות:
+**כששה טפחים מסוף הסובב ולמטה** בנ"א כת"י נמחק כל זה ועיקר הדין בפ"ג דמדות ופרק איזהו מקומן בעי תלמודא מנא הני מילי ומתרץ רב אחא בר קטינא שנאמר והיתה הרשת עד חצי המזבח וכו' ע"כ. אך קשה קצת דמאי איריא דבעי קרא בהך מילתא טפי מכמה דברים שהיו שם ואולי י"ל דבעי לה בהא משום דלא היה צורך לזה החוט דאי משום דמים העליונים וכו' דבר קל הוא לכוין בדבר זה לכך מייתי מקרא דקפיד בזה. אך אכתי קשה דפ"ב דבכורות פריך תלמודא לרבנן דס"ל בידי אדם א"א לצמצם מהך מתני' דחוט של סקרא וכו' ואי אמרת אי אפשר לצמצם בידי אדם זימנין דקיהיב עליונים למטה ותחתונים למעלה ומשני דמרווח בה פורתא ע"כ ורבינו שלא הצריך דמרווח בה פורתא נראה דפסק כר' יוסי הגלילי דס"ל התם אפשר לצמצם בידי שמים וכ"ש בידי אדם אך אין הדבר כן שהרי ברפ"ה דהל' בכורות פסק כחכמים וכן בפ"ט דהל' רוצח אם לא שנאמר דהעתיק לשון המשנה דמדות:
 
 
 
@@ -22426,7 +22247,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/2:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/2:13:2)
 
 
-**למזבח**בנ"א כת"י נמחק והנה מרן ז"ל הזכיר המכילתא דקתני אין לי אלא עליה ירידה מנין ת"ל אשר לא תגלה ערותך עליו ע"כ. ולכאורה קשה טובא דלעיל בפ"א הל' י"ז לא חייב רבינו מלקות אלא על העליה וכבר כתבתי שם דרבינו לא פסק כת"ק אלא כר' ישמעאל וס"ל דפליג את"ק ולא מחייב דרך ירידה כלל וכן מתבאר ממ"ש בספר המצוות לאוין פ' ומה שלא ביאר דין פסיעה גסה משום דמילתא דפשיטא מכ"ש דבדין המלקות קא עסיק ובפסיעה גסה לכו"ע אין בה מלקות ומה שהזכיר מרן זאת המכילתא אינו אלא מפני הכבש וכו' תדע עוד דבפ"א כתב פשוט הוא וכמ"ש שם:
+**למזבח** בנ"א כת"י נמחק והנה מרן ז"ל הזכיר המכילתא דקתני אין לי אלא עליה ירידה מנין ת"ל אשר לא תגלה ערותך עליו ע"כ. ולכאורה קשה טובא דלעיל בפ"א הל' י"ז לא חייב רבינו מלקות אלא על העליה וכבר כתבתי שם דרבינו לא פסק כת"ק אלא כר' ישמעאל וס"ל דפליג את"ק ולא מחייב דרך ירידה כלל וכן מתבאר ממ"ש בספר המצוות לאוין פ' ומה שלא ביאר דין פסיעה גסה משום דמילתא דפשיטא מכ"ש דבדין המלקות קא עסיק ובפסיעה גסה לכו"ע אין בה מלקות ומה שהזכיר מרן זאת המכילתא אינו אלא מפני הכבש וכו' תדע עוד דבפ"א כתב פשוט הוא וכמ"ש שם:
 
 
 
@@ -22544,7 +22365,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/3:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/3:10:2)
 
 
-**וטפח חלק וכו' עד גובה המנורה**בנוסח אחר כתב יד נמחק כל זה:
+**וטפח חלק וכו' עד גובה המנורה** בנוסח אחר כתב יד נמחק כל זה:
 
 
 
@@ -22563,7 +22384,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/3:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/3:11:2)
 
 
-**שעליה הכהן עומד ומטיב את הנרות.**שוב ראיתי להרב באר שבע דף כ"ז שעמד בזה והניחו בצ"ע ע"פ דברי רבינו בפירוש המשנה ולענ"ד יש לישב כנ"ל עיי"ש:
+**שעליה הכהן עומד ומטיב את הנרות.** שוב ראיתי להרב באר שבע דף כ"ז שעמד בזה והניחו בצ"ע ע"פ דברי רבינו בפירוש המשנה ולענ"ד יש לישב כנ"ל עיי"ש:
 
 
 
@@ -22582,7 +22403,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/3:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/3:12:2)
 
 
-**ועמ"ש**מרן ז"ל דפסק כר' מאיר אפשר שטעמו מפני ששנינו שם במשנה דאבא שאול ס"ל כוותיה ע"כ. עוד נראה לומר משום דר' יוסי בר אבין מייתי התם בדף צ"ח סייעתא מדברי ר"מ משמע דהלכה כמותו:
+**ועמ"ש** מרן ז"ל דפסק כר' מאיר אפשר שטעמו מפני ששנינו שם במשנה דאבא שאול ס"ל כוותיה ע"כ. עוד נראה לומר משום דר' יוסי בר אבין מייתי התם בדף צ"ח סייעתא מדברי ר"מ משמע דהלכה כמותו:
 
 
 
@@ -22601,7 +22422,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/3:17:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/3:17:2)
 
 
-**ועל**מ"ש רבינו
+**ועל** מ"ש רבינו
 
 
 ###### Maaseh Rokeach on The Chosen Temple 3:17:3
@@ -22609,7 +22430,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/3:17:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/3:17:3)
 
 
-**ושלשתן היו מונחים וכו'**מצאתי להרמ"ע ז"ל בכתב יד שכתב וז"ל תימה דהא בפי"א דמנחות אמרינן תני חדא מחצי הבית ולפנים היו מונחים ותני חדא משליש הבית ולפנים לא קשיא מר קחשיב בית קדשי הקדשים בהדי היכל ומר לא קחשיב בית קדשי הקדשים בהדי היכל פי' רש"י מאן דתני משליש חשיב כל הששים אמה של דביר ושל היכל ומאן דתני מחצי לא חשיב אלא היכל לחודיה והיו יושבים וכו' אמה של היכל שלצד הדביר ע"כ וי"ל דלהיכל ולדביר קורא היכל וכמ"ש בפ"ד ההיכל שבנו בני הגולה וכו' ונכלל בו הבית כולו עכ"ד:
+**ושלשתן היו מונחים וכו'** מצאתי להרמ"ע ז"ל בכתב יד שכתב וז"ל תימה דהא בפי"א דמנחות אמרינן תני חדא מחצי הבית ולפנים היו מונחים ותני חדא משליש הבית ולפנים לא קשיא מר קחשיב בית קדשי הקדשים בהדי היכל ומר לא קחשיב בית קדשי הקדשים בהדי היכל פי' רש"י מאן דתני משליש חשיב כל הששים אמה של דביר ושל היכל ומאן דתני מחצי לא חשיב אלא היכל לחודיה והיו יושבים וכו' אמה של היכל שלצד הדביר ע"כ וי"ל דלהיכל ולדביר קורא היכל וכמ"ש בפ"ד ההיכל שבנו בני הגולה וכו' ונכלל בו הבית כולו עכ"ד:
 
 
 
@@ -22653,7 +22474,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/4:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/4:2:2)
 
 
-**אלא**שעדיין חל עלינו חובת ביאור הסוגיא הנ"ל שאמרו ורבנן אמרי לך הני מילי במשכן אבל במקדש שני וכו' דמשמע דבמקדש ראשון לא הוה פרכת כלל אמנם התירוץ הוא מבואר דכלפי אמה טרקסין הוא דאמרו כן דעליה קאי קרא דוהבדילה הפרכת וכו' וכ"מ בס' עבודת ישראל ז"ל דף קנ"א וכן תתפרש ההיא דדף נ"ב דפריך במאי עסקינן אילימא במקדש ראשון מי הוה פרכת וכו' ע"כ משא"כ פרכת שכנגד הפתח לא הוה אלא לצניעות בעלמא לא מקרי פרוכת גמור דקאמר קרא דוהבדילה הפרוכת וכו' והן הן דברי רבינו בפ"ה דכלי המקדש הל' י"א דאמה שכתב רבינו ומגביה לו את הפרוכת כתב מרן ז"ל שלפ"ז צ"ל שגם שם היה פרוכת ע"כ והוא תמוה כמבואר ולמ"ש התוס' יו"ט פ"ז דתמיד על דברי מרן עיין בס' בית דוד נר"ו שצדקו דבריו:
+**אלא** שעדיין חל עלינו חובת ביאור הסוגיא הנ"ל שאמרו ורבנן אמרי לך הני מילי במשכן אבל במקדש שני וכו' דמשמע דבמקדש ראשון לא הוה פרכת כלל אמנם התירוץ הוא מבואר דכלפי אמה טרקסין הוא דאמרו כן דעליה קאי קרא דוהבדילה הפרכת וכו' וכ"מ בס' עבודת ישראל ז"ל דף קנ"א וכן תתפרש ההיא דדף נ"ב דפריך במאי עסקינן אילימא במקדש ראשון מי הוה פרכת וכו' ע"כ משא"כ פרכת שכנגד הפתח לא הוה אלא לצניעות בעלמא לא מקרי פרוכת גמור דקאמר קרא דוהבדילה הפרוכת וכו' והן הן דברי רבינו בפ"ה דכלי המקדש הל' י"א דאמה שכתב רבינו ומגביה לו את הפרוכת כתב מרן ז"ל שלפ"ז צ"ל שגם שם היה פרוכת ע"כ והוא תמוה כמבואר ולמ"ש התוס' יו"ט פ"ז דתמיד על דברי מרן עיין בס' בית דוד נר"ו שצדקו דבריו:
 
 
 
@@ -22787,7 +22608,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/5:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/5:9:2)
 
 
-**ובית גדול היה וכו' בין העזרה והחיל**לפי מ"ש בהל' ג' צ"ל דבאותו מקום היה רחב שסובל זה הבית ועיין בס' חנוכת הבית ז"ל:
+**ובית גדול היה וכו' בין העזרה והחיל** לפי מ"ש בהל' ג' צ"ל דבאותו מקום היה רחב שסובל זה הבית ועיין בס' חנוכת הבית ז"ל:
 
 
 
@@ -22875,7 +22696,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/6:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/6:9:2)
 
 
-**ורבינו**השמיט ההיא דתנן לשכות בנויות לקדש ולחול ופתוחות לקדש ולחול מכנגד הקדש ולקדש תוכן וגגותיהם קדש מכנגד החול ולחול חול והרב חיים אבועלפיה ז"ל פרשת צו דף י"ט הניחו בצ"ע ואפשר דמשום דמילתא דפשיטא היא לא הזכירה:
+**ורבינו** השמיט ההיא דתנן לשכות בנויות לקדש ולחול ופתוחות לקדש ולחול מכנגד הקדש ולקדש תוכן וגגותיהם קדש מכנגד החול ולחול חול והרב חיים אבועלפיה ז"ל פרשת צו דף י"ט הניחו בצ"ע ואפשר דמשום דמילתא דפשיטא היא לא הזכירה:
 
 
 
@@ -22916,7 +22737,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/6:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/6:15:2)
 
 
-**ולענין**השגת הראב"ד ודברי מרן ז"ל שהניח בצ"ע ההיא דאם אין מקדש ירקב ע"כ התוס' יו"ט ז"ל פ"ח דעדיות כתב דההיא מדרבנן היא ובס' קרבן חגיגה דף נ"ה כתב דההיא מטעם טומאה היא דאין לנו אפר פרה ליטהר ע"כ. ולענ"ד נראה כיון שרבינו ביאר שם דבזמן הזה קאמר הרי בזמן הזה אין לנו מזבח בעוונותינו הרבים שהוא העיקר וכן נראה מדברי המל"מ והרב בן חביב בס' כפות תמרים דף כ"א ולפ"ז יפלו הקושיות שהקשה התוס' יו"ט דאמאי לא מייתי תלמודא בשבועות מההיא דמעשר שני דירקב וכו' ועיין עוד להרמ"ז ז"ל והרב לחם יהודה ושו"ת כנסת יחזקאל סי' קט"ו ולההיא דהקשה מרן ז"ל דאטו מי עדיפא חזקה בלא כיבוש מחזקה עם כיבוש ע"כ כבר תירצה התוס' יו"ט ז"ל שם עיין עליו:
+**ולענין** השגת הראב"ד ודברי מרן ז"ל שהניח בצ"ע ההיא דאם אין מקדש ירקב ע"כ התוס' יו"ט ז"ל פ"ח דעדיות כתב דההיא מדרבנן היא ובס' קרבן חגיגה דף נ"ה כתב דההיא מטעם טומאה היא דאין לנו אפר פרה ליטהר ע"כ. ולענ"ד נראה כיון שרבינו ביאר שם דבזמן הזה קאמר הרי בזמן הזה אין לנו מזבח בעוונותינו הרבים שהוא העיקר וכן נראה מדברי המל"מ והרב בן חביב בס' כפות תמרים דף כ"א ולפ"ז יפלו הקושיות שהקשה התוס' יו"ט דאמאי לא מייתי תלמודא בשבועות מההיא דמעשר שני דירקב וכו' ועיין עוד להרמ"ז ז"ל והרב לחם יהודה ושו"ת כנסת יחזקאל סי' קט"ו ולההיא דהקשה מרן ז"ל דאטו מי עדיפא חזקה בלא כיבוש מחזקה עם כיבוש ע"כ כבר תירצה התוס' יו"ט ז"ל שם עיין עליו:
 
 
 
@@ -23034,7 +22855,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/7:16:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/7:16:2)
 
 
-**בועל נדה**ברייתא בפסחים פ' אלו דברים ששנינו שם בועל נדה כטמא מת והעלו שם דלמחנותם קאמר כמ"ש מרן ז"ל שם:
+**בועל נדה** ברייתא בפסחים פ' אלו דברים ששנינו שם בועל נדה כטמא מת והעלו שם דלמחנותם קאמר כמ"ש מרן ז"ל שם:
 
 
 
@@ -23075,7 +22896,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/7:19:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/7:19:2)
 
 
-**ולכפרה**אינו במשנה וגם בנוסח אחר כתב יד נמחק:
+**ולכפרה** אינו במשנה וגם בנוסח אחר כתב יד נמחק:
 
 
 
@@ -23138,7 +22959,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/8:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/8:2:2)
 
 
-**אינו דומה פלטרין וכו'**משמע דגם ביום קאמר כי כן דרכם של פלטין של מלכים ושרים ועוד שהפסוק לא חילק בין יום ללילה ובס' שתי ידות דף נ"ז כתב דמ"ש רבינו מצותה כל הלילה הכוונה דאצ"ל ביום גם הסמ"ג ז"ל כתב סתם והמל"מ ז"ל הביא דברי המפרש למס' תמיד שכתב דמצוה זו בין ביום בין בלילה היא וכתב עליו שדבריו תמוהים ע"כ ואם כוונתו להקשות עליו דמאין הוציא דבר זה קשה דהלא הפסוק כתוב סתם ולא חילק וגם פלטין של מלך יוכיח:
+**אינו דומה פלטרין וכו'** משמע דגם ביום קאמר כי כן דרכם של פלטין של מלכים ושרים ועוד שהפסוק לא חילק בין יום ללילה ובס' שתי ידות דף נ"ז כתב דמ"ש רבינו מצותה כל הלילה הכוונה דאצ"ל ביום גם הסמ"ג ז"ל כתב סתם והמל"מ ז"ל הביא דברי המפרש למס' תמיד שכתב דמצוה זו בין ביום בין בלילה היא וכתב עליו שדבריו תמוהים ע"כ ואם כוונתו להקשות עליו דמאין הוציא דבר זה קשה דהלא הפסוק כתוב סתם ולא חילק וגם פלטין של מלך יוכיח:
 
 
 
@@ -23179,7 +23000,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/8:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/8:6:2)
 
 
-**כדרך כל שומרי חצרות המלכים וכו'**שכן המנהג באמת.
+**כדרך כל שומרי חצרות המלכים וכו'** שכן המנהג באמת.
 
 
 ###### Maaseh Rokeach on The Chosen Temple 8:6:3
@@ -23195,7 +23016,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/8:6:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/8:6:4)
 
 
-**כנגד ראשיהם**קשה טובא לשיטתו שפסק פ"י דכלאים הל' י"ג דקשים הותרו בישיבה וביומא דף ס"ט אמר רב אשי שאני בגדי כהונה דקשין הם ואי משום הנאה הרי פסק שם בסוף הפרק לא אסר אלא האבנט ובפ"ח דכלי המקדש פסק להדיא דבגדי כהונה מותר ליהנות בהן ולא אסר האבנט אלא בלבישה ועיין מ"ש בזה בהכ"מ שם:
+**כנגד ראשיהם** קשה טובא לשיטתו שפסק פ"י דכלאים הל' י"ג דקשים הותרו בישיבה וביומא דף ס"ט אמר רב אשי שאני בגדי כהונה דקשין הם ואי משום הנאה הרי פסק שם בסוף הפרק לא אסר אלא האבנט ובפ"ח דכלי המקדש פסק להדיא דבגדי כהונה מותר ליהנות בהן ולא אסר האבנט אלא בלבישה ועיין מ"ש בזה בהכ"מ שם:
 
 
 
@@ -23225,7 +23046,7 @@ Version (He): Friedberg Edition (Segments: 98, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/8:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20The%20Chosen%20Temple/r/8:12:2)
 
 
-**אלא בודקין בנרות הדלוקין שם מערב שבת**אך קשה ממ"ש פ"ב דעבודת יום הכיפורים הל' ד' היה כהן גדול זקן או חולה מלבנין עששיות של ברזל באש מבערב ולמחר מטילים אותם במים כדי שתפיג צינתן שאין שבות במקדש או מערבין מים חמין במי המקוה עד שתפיג צינתן ע"כ ואם איתא כדברי מרן דהיכא דאפשר בלא"ה אין דוחין השבות למה מטילין העששיות דיש בהם שבות כדאיתא התם בגמ' כיון דאפשר בהטלת המים חמין שאין בהם שום איסור וכן הקשה המל"מ ז"ל ולא תירץ כלום עיי"ש גם הפר"ח ז"ל הקשה על רבינו שם והניחו בצ"ע. ולענ"ד נראה דשאני התם דהוי צורך עבודה שהרי הטבילות של כהן גדול צורך גמור הם ועוד נראה דהכל לפי חולשת הכהן גדול דאם די לו בהטלת חמין אה"נ ואם לאו מטילין העששיות ועוד דמסתברא שהעששיות היו מועלין יותר שהרי חמש טבילות היה טובל והמים חמין שמטילין בבקר יצטננו עד לערב משא"כ העששיות שבכל טבילה היו יכולין להטיל:
+**אלא בודקין בנרות הדלוקין שם מערב שבת** אך קשה ממ"ש פ"ב דעבודת יום הכיפורים הל' ד' היה כהן גדול זקן או חולה מלבנין עששיות של ברזל באש מבערב ולמחר מטילים אותם במים כדי שתפיג צינתן שאין שבות במקדש או מערבין מים חמין במי המקוה עד שתפיג צינתן ע"כ ואם איתא כדברי מרן דהיכא דאפשר בלא"ה אין דוחין השבות למה מטילין העששיות דיש בהם שבות כדאיתא התם בגמ' כיון דאפשר בהטלת המים חמין שאין בהם שום איסור וכן הקשה המל"מ ז"ל ולא תירץ כלום עיי"ש גם הפר"ח ז"ל הקשה על רבינו שם והניחו בצ"ע. ולענ"ד נראה דשאני התם דהוי צורך עבודה שהרי הטבילות של כהן גדול צורך גמור הם ועוד נראה דהכל לפי חולשת הכהן גדול דאם די לו בהטלת חמין אה"נ ואם לאו מטילין העששיות ועוד דמסתברא שהעששיות היו מועלין יותר שהרי חמש טבילות היה טובל והמים חמין שמטילין בבקר יצטננו עד לערב משא"כ העששיות שבכל טבילה היו יכולין להטיל:
 
 
 
@@ -23386,7 +23207,7 @@ Version (He): Friedberg Edition (Segments: 113, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/2:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/2:1:2)
 
 
-**משיקשות המתיק**נ"א לשון המשנה משיקשור המתוק דהיינו הזבל שהוא ממתיק הפרי ואפשר שטעות סופר הוא בדברי רבינו וצ"ל משיקשור המתוק:
+**משיקשות המתיק** נ"א לשון המשנה משיקשור המתוק דהיינו הזבל שהוא ממתיק הפרי ואפשר שטעות סופר הוא בדברי רבינו וצ"ל משיקשור המתוק:
 
 
 
@@ -23595,7 +23416,7 @@ Version (He): Friedberg Edition (Segments: 113, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/4:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/4:18:2)
 
 
-**אלא גוזל בעלין**בנוסח אחר כתב יד אלא גוזז בזיי"ן וכן עיקר:
+**אלא גוזל בעלין** בנוסח אחר כתב יד אלא גוזז בזיי"ן וכן עיקר:
 
 
 
@@ -23636,7 +23457,7 @@ Version (He): Friedberg Edition (Segments: 113, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/4:29:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/4:29:2)
 
 
-**ובשו"ת**מהריט"ץ ז"ל סי' מ"ז נשאל אם מותר לישראל לתת לגוי שוורים וחטים לחרוש ולזרוע בשביעית בקרקעו של גוי והשיב להתיר בכמה ראיות ומדברי רבינו אף שלא הזכיר דין זה עיין עליו. ובס' צרור החיים ז"ל דף ק"ה ראיתי שתמה עליו בהיתר זה ומטי לה משם המבי"ט ז"ל ועם כי אין בידי כעת הס' הזה מתוך דבריו נראה שבא לחלוק גם על מרן ז"ל כמבואר ועיקר ראייתו מההיא דפ"ק דבכורות דף י"א א"ר חנינא הלוקח טבלים ממורחים מן הגוי מעשרן והם שלו דמרחינהו מאי אילימא דמרחינהו גוי דגנך אמר רחמנא ולא דגן גוי אלא דמרחינהו ישראל ברשות גוי מעשרן דאין קנין לגוי בא"י להפקיע מיד מעשרות והן שלו דא"ל קאתינא מכח גברא דלא מצית אשתעית דינא בהדיה ע"כ והתם בקרקע גוי עסקינן וכיון דלענין מעשר אין קנין ה"נ לענין שביעית וכו' ע"כ.
+**ובשו"ת** מהריט"ץ ז"ל סי' מ"ז נשאל אם מותר לישראל לתת לגוי שוורים וחטים לחרוש ולזרוע בשביעית בקרקעו של גוי והשיב להתיר בכמה ראיות ומדברי רבינו אף שלא הזכיר דין זה עיין עליו. ובס' צרור החיים ז"ל דף ק"ה ראיתי שתמה עליו בהיתר זה ומטי לה משם המבי"ט ז"ל ועם כי אין בידי כעת הס' הזה מתוך דבריו נראה שבא לחלוק גם על מרן ז"ל כמבואר ועיקר ראייתו מההיא דפ"ק דבכורות דף י"א א"ר חנינא הלוקח טבלים ממורחים מן הגוי מעשרן והם שלו דמרחינהו מאי אילימא דמרחינהו גוי דגנך אמר רחמנא ולא דגן גוי אלא דמרחינהו ישראל ברשות גוי מעשרן דאין קנין לגוי בא"י להפקיע מיד מעשרות והן שלו דא"ל קאתינא מכח גברא דלא מצית אשתעית דינא בהדיה ע"כ והתם בקרקע גוי עסקינן וכיון דלענין מעשר אין קנין ה"נ לענין שביעית וכו' ע"כ.
 
 
 ###### Maaseh Rokeach on Sabbatical Year and the Jubilee 4:29:3
@@ -23644,7 +23465,7 @@ Version (He): Friedberg Edition (Segments: 113, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/4:29:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/4:29:3)
 
 
-**ולענ"ד**גם מהא לא איריא מכמה טעמי חדא דמתוך הסוגיא משמע דהך טעמא דאין קנין לרווחא דמילתא נקט לה ולאו דוקא תדע דכי פריך אילימא דמרחינהו גוי דגנך אמר רחמנא וכו' ואי טעמא דאין קנין סברא אלימתא היא אף דכתיב דגנך בעי עשורי כיון שאין קניינו קנין להפקיע מצות מעשר אלא ודאי דלרווחא דמילתא נקט האי טעמא ולאו דוקא וכן נראה מתוך דברי התוס' שם שכתבו דניחא ליה לשנויי דהכא ככו"ע וכו' ותו דהרי התוס' עצמן שם ד"ה דמרחינהו ישראל וכו' כתבו דהכוונה דמרחינהו ישראל מרשות גוי אחר שלקחן ישראל וכו' ע"כ והן הן דברי מרן ז"ל פ"א דתרומות הל' י"א עיי"ש וכן נראין אמיתותן של דברים אחרי מחילה הראויה מהמבי"ט ובנו זלה"ה שהזכיר הרב שם וצדקו דברי מהריט"ץ ז"ל ועיין עוד בשו"ת נחפה בכסף ז"ל יו"ד סי' ד' שהאריך בזה וגם הוא הסכים לפסק מהריט"ץ ז"ל והשי"ת יזכנו לבנין הבית ולקיים כל המצות כמשפטן כן יהי רצון אמן.
+**ולענ"ד** גם מהא לא איריא מכמה טעמי חדא דמתוך הסוגיא משמע דהך טעמא דאין קנין לרווחא דמילתא נקט לה ולאו דוקא תדע דכי פריך אילימא דמרחינהו גוי דגנך אמר רחמנא וכו' ואי טעמא דאין קנין סברא אלימתא היא אף דכתיב דגנך בעי עשורי כיון שאין קניינו קנין להפקיע מצות מעשר אלא ודאי דלרווחא דמילתא נקט האי טעמא ולאו דוקא וכן נראה מתוך דברי התוס' שם שכתבו דניחא ליה לשנויי דהכא ככו"ע וכו' ותו דהרי התוס' עצמן שם ד"ה דמרחינהו ישראל וכו' כתבו דהכוונה דמרחינהו ישראל מרשות גוי אחר שלקחן ישראל וכו' ע"כ והן הן דברי מרן ז"ל פ"א דתרומות הל' י"א עיי"ש וכן נראין אמיתותן של דברים אחרי מחילה הראויה מהמבי"ט ובנו זלה"ה שהזכיר הרב שם וצדקו דברי מהריט"ץ ז"ל ועיין עוד בשו"ת נחפה בכסף ז"ל יו"ד סי' ד' שהאריך בזה וגם הוא הסכים לפסק מהריט"ץ ז"ל והשי"ת יזכנו לבנין הבית ולקיים כל המצות כמשפטן כן יהי רצון אמן.
 
 
 ###### Maaseh Rokeach on Sabbatical Year and the Jubilee 4:29:4
@@ -23652,7 +23473,7 @@ Version (He): Friedberg Edition (Segments: 113, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/4:29:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/4:29:4)
 
 
-**ומ"ש**מרן ז"ל על דברי הרב כפתור ופרח ז"ל דלא דק דבהדיא כתב רבינו פ"ט ופ"ו דשמיטת קרקע בזמן שאין היובל נוהג אינו אלא מדבריהם ע"כ הוא תמוה כמבואר למעיין בדברי הרב כפתור ופרח והיותר תמוה דהוא היפך דברי רבינו בהל' כ"ד וכ"ה וכמ"ש מרן גופיה שם וגם ברפ"ט כתב מרן ז"ל להדיא דשמיטת קרקע אף בזמן הזה נוהגת מן התורה ע"כ:
+**ומ"ש** מרן ז"ל על דברי הרב כפתור ופרח ז"ל דלא דק דבהדיא כתב רבינו פ"ט ופ"ו דשמיטת קרקע בזמן שאין היובל נוהג אינו אלא מדבריהם ע"כ הוא תמוה כמבואר למעיין בדברי הרב כפתור ופרח והיותר תמוה דהוא היפך דברי רבינו בהל' כ"ד וכ"ה וכמ"ש מרן גופיה שם וגם ברפ"ט כתב מרן ז"ל להדיא דשמיטת קרקע אף בזמן הזה נוהגת מן התורה ע"כ:
 
 
 
@@ -23834,7 +23655,7 @@ Version (He): Friedberg Edition (Segments: 113, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/7:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/7:3:2)
 
 
-**ומאי**דנראה לענ"ד בדעת רבינו דודאי הותר הצביעה בפירות שביעית היא ברייתא מפורשת בתורת כהנים והובאה גם בירושלמי פ"ח מעתה כי היכי דלא תקשי מהך ברייתא צ"ל דאיירי בצבע אחר הביעור דכיון שדין הביעור לדעת רבינו הוא לאבדו מן העולם אם עבר וצבע בו דין הוא שיאבד ג"כ הבגד ומשום דמילתא דפשיטא היא לא חש לבארו דכיון שצבע בדבר שדינו ליאבד זכרו מן העולם מהיכא תיתי שלא יאבד ומה שדחי בגמרא מתהיה לרווחא דמילתא אמרו כן כדי שלא להוכיח מינה אי חזותא מילתא היא. תו תנן פ"ז הצבע צובע לעצמו ולא יצבע בשכר שאין עושין סחורה בפירות שביעית ופי' הרע"ב דצביעה בשכר היינו סחורה ע"כ. הרי מבואר גם ממשנתינו דהצביעה הותרה בשביעית וכיון שכן היכי קתני בהך ברייתא דידלק אלא על כרחך נראה כמ"ש דאחר הביעור קאמרה ועוד י"ל דאף קודם הביעור קאמר אלא דכשיגיע הביעור צריך הוא לשורפו ויש מי שתירץ עוד דהוא הדין בקליפי פירות שאינן אוכל אדם ודו"ק:
+**ומאי** דנראה לענ"ד בדעת רבינו דודאי הותר הצביעה בפירות שביעית היא ברייתא מפורשת בתורת כהנים והובאה גם בירושלמי פ"ח מעתה כי היכי דלא תקשי מהך ברייתא צ"ל דאיירי בצבע אחר הביעור דכיון שדין הביעור לדעת רבינו הוא לאבדו מן העולם אם עבר וצבע בו דין הוא שיאבד ג"כ הבגד ומשום דמילתא דפשיטא היא לא חש לבארו דכיון שצבע בדבר שדינו ליאבד זכרו מן העולם מהיכא תיתי שלא יאבד ומה שדחי בגמרא מתהיה לרווחא דמילתא אמרו כן כדי שלא להוכיח מינה אי חזותא מילתא היא. תו תנן פ"ז הצבע צובע לעצמו ולא יצבע בשכר שאין עושין סחורה בפירות שביעית ופי' הרע"ב דצביעה בשכר היינו סחורה ע"כ. הרי מבואר גם ממשנתינו דהצביעה הותרה בשביעית וכיון שכן היכי קתני בהך ברייתא דידלק אלא על כרחך נראה כמ"ש דאחר הביעור קאמרה ועוד י"ל דאף קודם הביעור קאמר אלא דכשיגיע הביעור צריך הוא לשורפו ויש מי שתירץ עוד דהוא הדין בקליפי פירות שאינן אוכל אדם ודו"ק:
 
 
 
@@ -23958,7 +23779,7 @@ Version (He): Friedberg Edition (Segments: 113, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/9:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/9:4:2)
 
 
-**ומשתשקע החמה וכו'**אף דבכל התורה קי"ל מקצת היום ככולו הכא שאני דקפיד קרא אסוף שמטה ותחילת יובל כדאיתא בערכין דף כ"ח:
+**ומשתשקע החמה וכו'** אף דבכל התורה קי"ל מקצת היום ככולו הכא שאני דקפיד קרא אסוף שמטה ותחילת יובל כדאיתא בערכין דף כ"ח:
 
 
 
@@ -24037,7 +23858,7 @@ Version (He): Friedberg Edition (Segments: 113, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/9:16:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/9:16:3)
 
 
-**ואחרי**המחילה הראויה תשובתה בצדה מכמה אנפי חדא דאיך לא הזכיר דברי התוס' שם דר"ת כתב פרוזבול כי הוה אומר דלא בעינן אלא בי"ד חשוב שבדור ואשכחן נמי שהיו מקילין רבנן דבי רב אשי דמסרי מלייהו אהדדי וכו' ע"כ ומינה יש להבין דס"ל כרבי דשביעית בזמן הזה דרבנן ולכך היו מקילין וכו' ותדע דהרי רבינו גופיה דפסק כרבי פסק לקמיה דאין כותבין פרוזבול אלא חכמים גדולים ביותר שהם ראוים להפקיע ממון בני אדם ע"כ. וגם לדברי התוס' ז"ל שם ד"ה מי איכא מידי וכו' שכתבו דרבא לא בעי לשנויי הפקר בי"ד הפקר כדמשני בתר הכי משום דקשיא להו דלא היה לו להלל לעקור שביעית שהיא דאורייתא וכו' והרי שמואל יוכיח אלא ודאי דגם להתוס' צ"ל דשמואל ס"ל דמדרבנן היא ומכ"ש דבדרך דילמא הוא דקאמר תלמודא ודו"ק כי עלו דברי מרן ישרים וכנים לענ"ד:
+**ואחרי** המחילה הראויה תשובתה בצדה מכמה אנפי חדא דאיך לא הזכיר דברי התוס' שם דר"ת כתב פרוזבול כי הוה אומר דלא בעינן אלא בי"ד חשוב שבדור ואשכחן נמי שהיו מקילין רבנן דבי רב אשי דמסרי מלייהו אהדדי וכו' ע"כ ומינה יש להבין דס"ל כרבי דשביעית בזמן הזה דרבנן ולכך היו מקילין וכו' ותדע דהרי רבינו גופיה דפסק כרבי פסק לקמיה דאין כותבין פרוזבול אלא חכמים גדולים ביותר שהם ראוים להפקיע ממון בני אדם ע"כ. וגם לדברי התוס' ז"ל שם ד"ה מי איכא מידי וכו' שכתבו דרבא לא בעי לשנויי הפקר בי"ד הפקר כדמשני בתר הכי משום דקשיא להו דלא היה לו להלל לעקור שביעית שהיא דאורייתא וכו' והרי שמואל יוכיח אלא ודאי דגם להתוס' צ"ל דשמואל ס"ל דמדרבנן היא ומכ"ש דבדרך דילמא הוא דקאמר תלמודא ודו"ק כי עלו דברי מרן ישרים וכנים לענ"ד:
 
 
 
@@ -24155,7 +23976,7 @@ Version (He): Friedberg Edition (Segments: 113, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/10:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/10:9:2)
 
 
-**חוץ משביעית וכו'**כתב מרן ז"ל דשביעית בארץ אף בזמן הזה מן התורה (וכ"כ) [כמו שכתבתי] בריש פ"ט ע"כ וכ"כ גם בפ"ד הל' (כ"ד) [כ"ה] ויש לתמוה דשם הל' כ"ט כשבא לחלוק על הרב כפתור ופרח ז"ל כתב עליו דלא דק דבהדיא כתב רבינו בפ"ט ופ"ו דשמטת קרקע בזמן שאין היובל נוהג אינו אלא מדבריהם ע"כ והם דברים תמוהים הרבה ולענ"ד נראה איזה טעות סופר יש בלי ספק:
+**חוץ משביעית וכו'** כתב מרן ז"ל דשביעית בארץ אף בזמן הזה מן התורה (וכ"כ) [כמו שכתבתי] בריש פ"ט ע"כ וכ"כ גם בפ"ד הל' (כ"ד) [כ"ה] ויש לתמוה דשם הל' כ"ט כשבא לחלוק על הרב כפתור ופרח ז"ל כתב עליו דלא דק דבהדיא כתב רבינו בפ"ט ופ"ו דשמטת קרקע בזמן שאין היובל נוהג אינו אלא מדבריהם ע"כ והם דברים תמוהים הרבה ולענ"ד נראה איזה טעות סופר יש בלי ספק:
 
 
 
@@ -24174,7 +23995,7 @@ Version (He): Friedberg Edition (Segments: 113, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/10:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/10:10:2)
 
 
-**ודקדק**רבינו לכתוב מ"ע לתקוע מפני שמצות היובל היא התקיעה דהא כל יחיד ויחיד חייב לתקוע משא"כ בתקיעות דר"ה שמצותן בשמיעה כמ"ש רבינו רפ"א דהל' שופר ואף דשוה יובל לר"ה לתקיעות לא אמרו כן אלא לענין סדר התקיעות דבעו פשוטה לפניה ופשוטה לאחריה וכן נראה מדברי רבינו בספר המצוות (קל"ט) [קל"ז] וק"ע עיי"ש. וראיתי להכנסת הגדולה או"ח סי' תקפ"ה שהביא משם הרדב"ז שביובל היו מברכין לתקוע בשופר עיי"ש:
+**ודקדק** רבינו לכתוב מ"ע לתקוע מפני שמצות היובל היא התקיעה דהא כל יחיד ויחיד חייב לתקוע משא"כ בתקיעות דר"ה שמצותן בשמיעה כמ"ש רבינו רפ"א דהל' שופר ואף דשוה יובל לר"ה לתקיעות לא אמרו כן אלא לענין סדר התקיעות דבעו פשוטה לפניה ופשוטה לאחריה וכן נראה מדברי רבינו בספר המצוות (קל"ט) [קל"ז] וק"ע עיי"ש. וראיתי להכנסת הגדולה או"ח סי' תקפ"ה שהביא משם הרדב"ז שביובל היו מברכין לתקוע בשופר עיי"ש:
 
 
 
@@ -24405,7 +24226,7 @@ Version (He): Friedberg Edition (Segments: 113, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/13:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/13:5:2)
 
 
-**וכן בשאר ערי ישראל**וידוע דערי ישראל לא מקרי אלא א"י שהם עריהם אמיתיים ומבואר דפסק כת"ק דמדקאמר תלמודא דכו"ע מיהא בהלוים לא משנינן משמע דבערי ישראל איפליגו.
+**וכן בשאר ערי ישראל** וידוע דערי ישראל לא מקרי אלא א"י שהם עריהם אמיתיים ומבואר דפסק כת"ק דמדקאמר תלמודא דכו"ע מיהא בהלוים לא משנינן משמע דבערי ישראל איפליגו.
 
 
 ###### Maaseh Rokeach on Sabbatical Year and the Jubilee 13:5:3
@@ -24413,7 +24234,7 @@ Version (He): Friedberg Edition (Segments: 113, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/13:5:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/13:5:3)
 
 
-**וראיתי**להמל"מ ז"ל שהקשה על רבינו מהסוגיא דפרק לא יחפור (בבא בתרא דף כ"ד) אמתניתין דמרחיקין את האילן מן העיר כ"ה אמה דקאמר ולרבנן נמי הני מילי זרעים אבל אילנות עבדינן והכא משום נוי העיר לא ע"כ ובפ"י מהלכות שכנים פסקא רבינו להך מתני' והיה לו לרבינו לחלק בין זרעים לאילנות והניחו בצ"ע.
+**וראיתי** להמל"מ ז"ל שהקשה על רבינו מהסוגיא דפרק לא יחפור (בבא בתרא דף כ"ד) אמתניתין דמרחיקין את האילן מן העיר כ"ה אמה דקאמר ולרבנן נמי הני מילי זרעים אבל אילנות עבדינן והכא משום נוי העיר לא ע"כ ובפ"י מהלכות שכנים פסקא רבינו להך מתני' והיה לו לרבינו לחלק בין זרעים לאילנות והניחו בצ"ע.
 
 
 ###### Maaseh Rokeach on Sabbatical Year and the Jubilee 13:5:4
@@ -24421,7 +24242,7 @@ Version (He): Friedberg Edition (Segments: 113, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/13:5:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/13:5:4)
 
 
-**ולענ"ד**נראה הדבר פשוט מתרי טעמי חדא דמכיון שפסק בהלכות שכנים דמרחיקין האילן מן העיר כ"ה אמה מינה אנו למדין דלהלן מהכ"ה אמה שרי ומינה נמי דשדה שכתב כאן היינו זרעים דוקא דאילו אילנות שרי להדיא ותו דכבר הכרחנו לעיל פי"ב הל' י"א דסתם שדה לדעת רבינו אינו אלא מהזרעים דהא הדין דאילן שעיקרו בתוך החומה וכו' כללו במ"ש כל שהוא לפנים מן החומה כגון הגנות וכו' כמ"ש לעיל גם לקמיה כתב ולא יטע חורבתו גינה ולא הזכיר שדה וכיון שכן לא חש רבינו לבאר והעתיק לשון המשנה כמבואר ומ"ש שם מההיא דלא יחפור דהוי היפך משנתינו כבר נתעורר בה הרמ"ז ז"ל והביא תוספתא מכוונת לההיא דפרק לא יחפור וכתב דהוו תרי תנאי דפליגי בסברת ר' אלעזר ע"כ אף דאינו מכוון כל כך ויותר היה נראה לומר דטעות סופר הוא שנפל בדברי המשנה אמנם מה שהקשה להתוס' יו"ט היא קושיא קיימת עיי"ש ועיין עוד בס' בית דוד נר"ו ובס' הון עשיר ז"ל:
+**ולענ"ד** נראה הדבר פשוט מתרי טעמי חדא דמכיון שפסק בהלכות שכנים דמרחיקין האילן מן העיר כ"ה אמה מינה אנו למדין דלהלן מהכ"ה אמה שרי ומינה נמי דשדה שכתב כאן היינו זרעים דוקא דאילו אילנות שרי להדיא ותו דכבר הכרחנו לעיל פי"ב הל' י"א דסתם שדה לדעת רבינו אינו אלא מהזרעים דהא הדין דאילן שעיקרו בתוך החומה וכו' כללו במ"ש כל שהוא לפנים מן החומה כגון הגנות וכו' כמ"ש לעיל גם לקמיה כתב ולא יטע חורבתו גינה ולא הזכיר שדה וכיון שכן לא חש רבינו לבאר והעתיק לשון המשנה כמבואר ומ"ש שם מההיא דלא יחפור דהוי היפך משנתינו כבר נתעורר בה הרמ"ז ז"ל והביא תוספתא מכוונת לההיא דפרק לא יחפור וכתב דהוו תרי תנאי דפליגי בסברת ר' אלעזר ע"כ אף דאינו מכוון כל כך ויותר היה נראה לומר דטעות סופר הוא שנפל בדברי המשנה אמנם מה שהקשה להתוס' יו"ט היא קושיא קיימת עיי"ש ועיין עוד בס' בית דוד נר"ו ובס' הון עשיר ז"ל:
 
 
 
@@ -24462,7 +24283,7 @@ Version (He): Friedberg Edition (Segments: 113, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/13:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sabbatical%20Year%20and%20the%20Jubilee/r/13:13:2)
 
 
-**ויזכה לו בעולם הזה דבר המספיק לו וכו'**משמע דממילא יזמין לו הטוב וי"ל בחדא מתרתי או דהכא איירי ביש לו דבר מועט ויתברך בה או דהכא איירי במסגף עצמו כדי לעסוק בתורה דומיא למ"ש שם בפסוק אדם כי ימות באהל וכו' וסוף הכבוד לבוא והמוחש לא יוכחש:
+**ויזכה לו בעולם הזה דבר המספיק לו וכו'** משמע דממילא יזמין לו הטוב וי"ל בחדא מתרתי או דהכא איירי ביש לו דבר מועט ויתברך בה או דהכא איירי במסגף עצמו כדי לעסוק בתורה דומיא למ"ש שם בפסוק אדם כי ימות באהל וכו' וסוף הכבוד לבוא והמוחש לא יוכחש:
 
 
 
@@ -24541,7 +24362,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/1:15:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/1:15:1)
 
 
-**עם חזה ושוק.**נראה שפת יתר שכבר הקדים והן חזה ושוק וכו'. ומצאתי בנוסח אחר כתב יד שכתוב שם וז"ל והן חזה ושוק והמורם מכל זבח השלמים עם הלחם המורם עמהם אם היתה תודה עם הזרוע המורם מן איל הנזיר עם הלחם המורם עמה עם חזה ושוק הואיל וכו':
+**עם חזה ושוק.** נראה שפת יתר שכבר הקדים והן חזה ושוק וכו'. ומצאתי בנוסח אחר כתב יד שכתוב שם וז"ל והן חזה ושוק והמורם מכל זבח השלמים עם הלחם המורם עמהם אם היתה תודה עם הזרוע המורם מן איל הנזיר עם הלחם המורם עמה עם חזה ושוק הואיל וכו':
 
 
 
@@ -24755,7 +24576,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/3:12:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/3:12:3)
 
 
-**טעונין קרבן שלמים**בנוסח אחר כתב יד מוסיף ושיר וכן משמע ממ"ש לקמיה ואימתי קורין בשיר עליהן וכו':
+**טעונין קרבן שלמים** בנוסח אחר כתב יד מוסיף ושיר וכן משמע ממ"ש לקמיה ואימתי קורין בשיר עליהן וכו':
 
 
 
@@ -24774,7 +24595,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/3:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/3:14:2)
 
 
-**כל פונות שאתה פונה מן המקדש כשתבא לו**והזכירו בבכורים שאפילו בכורים שאין הקרבן מעכבן ונמצא דעיקר ביאתו אינה אלא על הקרבן וכ"ש בהבאת קרבן ואצ"ל ברגלים דכתיב בהו שמחה ונכון:
+**כל פונות שאתה פונה מן המקדש כשתבא לו** והזכירו בבכורים שאפילו בכורים שאין הקרבן מעכבן ונמצא דעיקר ביאתו אינה אלא על הקרבן וכ"ש בהבאת קרבן ואצ"ל ברגלים דכתיב בהו שמחה ונכון:
 
 
 
@@ -24807,7 +24628,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/4:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/4:3:2)
 
 
-**וכן הכהנים וכו' מפני שיש להם ערי מגרש**קשה טובא דמשמע דאם לא כן לא היו קורים ואמאי וכי גריעי מגרים וי"ל דה"פ מלבד הטעם האמור עוד י"ל טעם אחר ולשון נקיה נקט שלא להשוותן לגרים אלא שהם זוכין משלהם ודו"ק:
+**וכן הכהנים וכו' מפני שיש להם ערי מגרש** קשה טובא דמשמע דאם לא כן לא היו קורים ואמאי וכי גריעי מגרים וי"ל דה"פ מלבד הטעם האמור עוד י"ל טעם אחר ולשון נקיה נקט שלא להשוותן לגרים אלא שהם זוכין משלהם ודו"ק:
 
 
 
@@ -24845,7 +24666,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/4:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/4:5:2)
 
 
-**מפריש מביא וקורא**בנוסח אחר כתב יד מפריש נמחק:
+**מפריש מביא וקורא** בנוסח אחר כתב יד מפריש נמחק:
 
 
 
@@ -24938,7 +24759,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/4:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/4:15:2)
 
 
-**כדבר שאין לו מתירים**בנוסח אחר כתב יד כדבר שיש לו מתירים ועיין בסוף פ"ו דמעשר שני הל' י"ד וגירסא זו אתיא שפיר למ"ש מרן ז"ל סוף פ"ו דהלכות נדרים דתרומה אפשר דהוי כדבר שיש לו מתירין ועיין מ"ש שם:
+**כדבר שאין לו מתירים** בנוסח אחר כתב יד כדבר שיש לו מתירים ועיין בסוף פ"ו דמעשר שני הל' י"ד וגירסא זו אתיא שפיר למ"ש מרן ז"ל סוף פ"ו דהלכות נדרים דתרומה אפשר דהוי כדבר שיש לו מתירין ועיין מ"ש שם:
 
 
 
@@ -25004,7 +24825,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/5:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/5:12:2)
 
 
-**וראיתי**להרב ב"ח ז"ל שם שכתב בדעת רבינו כפי הבנת הטור דההיא דשמואל צ"ל דדוקא לזר מותר שוה בשוה אבל לערבו לאכול בטומאתו חמיר טפי דלא שרי אלא ברוב ע"כ ובש"ך שם הקשה עליו דיציבא בארעא וכו'. אך י"ל דודאי טומאה חמירא דאפי' הישראל שלא הוזהר עליה אסור לו לגרום טומאה לקדשים ודו"ק גם הפר"ח יו"ד סי' צ"ט ס"ק י"ז קיים דברי מרן ז"ל עיין עליו ועיין עוד בס' לחם יהודה.
+**וראיתי** להרב ב"ח ז"ל שם שכתב בדעת רבינו כפי הבנת הטור דההיא דשמואל צ"ל דדוקא לזר מותר שוה בשוה אבל לערבו לאכול בטומאתו חמיר טפי דלא שרי אלא ברוב ע"כ ובש"ך שם הקשה עליו דיציבא בארעא וכו'. אך י"ל דודאי טומאה חמירא דאפי' הישראל שלא הוזהר עליה אסור לו לגרום טומאה לקדשים ודו"ק גם הפר"ח יו"ד סי' צ"ט ס"ק י"ז קיים דברי מרן ז"ל עיין עליו ועיין עוד בס' לחם יהודה.
 
 
 ###### Maaseh Rokeach on First Fruits and other Gifts to Priests Outside the Sanctuary 5:12:3
@@ -25012,7 +24833,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/5:12:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/5:12:3)
 
 
-**ומ"ש**בספרי רבינו
+**ומ"ש** בספרי רבינו
 
 
 ###### Maaseh Rokeach on First Fruits and other Gifts to Priests Outside the Sanctuary 5:12:4
@@ -25020,7 +24841,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/5:12:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/5:12:4)
 
 
-**ואח"כ יפריש**בנוסח אחר כתב יד נמחקו אלו התיבות ומוסיף שם ואין בו משום כהן המסייע במתנותיו שהוא אסור ואם רצה לאכול תחילה ואח"כ יפריש החלה בחו"ל מותר וכבר הזכירה מרן ז"ל:
+**ואח"כ יפריש** בנוסח אחר כתב יד נמחקו אלו התיבות ומוסיף שם ואין בו משום כהן המסייע במתנותיו שהוא אסור ואם רצה לאכול תחילה ואח"כ יפריש החלה בחו"ל מותר וכבר הזכירה מרן ז"ל:
 
 
 
@@ -25138,7 +24959,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/6:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/6:12:2)
 
 
-**ומ"ש**רבינו
+**ומ"ש** רבינו
 
 
 ###### Maaseh Rokeach on First Fruits and other Gifts to Priests Outside the Sanctuary 6:12:3
@@ -25146,7 +24967,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/6:12:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/6:12:3)
 
 
-**ואח"כ הרתיחן באש מלמטה**וכתב מרן ז"ל כלומר אין צ"ל אם האש מהלך מן הצד וכו' כלומר משום שדרך העולם שהתנורים כולם האש הוא מן הצד בשעת אפיית הפת. ובעיר **טראבלס**יע"א כל התנורים שלהם האש הוא מלמטה:
+**ואח"כ הרתיחן באש מלמטה** וכתב מרן ז"ל כלומר אין צ"ל אם האש מהלך מן הצד וכו' כלומר משום שדרך העולם שהתנורים כולם האש הוא מן הצד בשעת אפיית הפת. ובעיר **טראבלס** יע"א כל התנורים שלהם האש הוא מלמטה:
 
 
 
@@ -25259,7 +25080,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/8:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/8:1:2)
 
 
-**ובעיקר**הדין תנן בפ"ב והקמח אם יש בו כשיעור חייבת בחלה ואסורה לזרים דברי ר' יהושע אמרו לו מעשה וקפשה זקן זר אמר להם אף הוא תיקן לעצמו וקלקל לאחרים ופירשו בירושלמי שתיקן לעצמו שאכלה וקלקל לאחרים שסבורים שהיא מותרת ומן הדין היא אסורה ורבינו לא הזכיר הא דאסורה לזרים ומרן ז"ל כתב דרבינו פוסק כרבנן דפליגי אר' יהושע ע"כ ולענ"ד נראה מנליה דרבנן פליגי הלא מאחר שר"י השיב להם ושתקו יש ללמוד שחזרו והודו לדבריו והנה ראיתי בב"י סי' שכ"ז שעל מ"ש הטור כדברי מרן וכתב עליו שאינו מדוקדק שאין הדבר כן שהרי בפירוש המשנה פסק כר' יהושע ומה שלא הזכיר איסור הזרים מפני שהוא מפרש דקאי אחלה גופה כדין כל שאר חלה ע"כ והוא דבר תמוה איך חלק על הטור ושכח מה שכתב הוא עצמו כאן והרב ב"ח ז"ל שם קיים דברי מרן כאן מסברא דנפשיה ולענ"ד נראה דדבריו שבב"י נראין מהטעם האמור:
+**ובעיקר** הדין תנן בפ"ב והקמח אם יש בו כשיעור חייבת בחלה ואסורה לזרים דברי ר' יהושע אמרו לו מעשה וקפשה זקן זר אמר להם אף הוא תיקן לעצמו וקלקל לאחרים ופירשו בירושלמי שתיקן לעצמו שאכלה וקלקל לאחרים שסבורים שהיא מותרת ומן הדין היא אסורה ורבינו לא הזכיר הא דאסורה לזרים ומרן ז"ל כתב דרבינו פוסק כרבנן דפליגי אר' יהושע ע"כ ולענ"ד נראה מנליה דרבנן פליגי הלא מאחר שר"י השיב להם ושתקו יש ללמוד שחזרו והודו לדבריו והנה ראיתי בב"י סי' שכ"ז שעל מ"ש הטור כדברי מרן וכתב עליו שאינו מדוקדק שאין הדבר כן שהרי בפירוש המשנה פסק כר' יהושע ומה שלא הזכיר איסור הזרים מפני שהוא מפרש דקאי אחלה גופה כדין כל שאר חלה ע"כ והוא דבר תמוה איך חלק על הטור ושכח מה שכתב הוא עצמו כאן והרב ב"ח ז"ל שם קיים דברי מרן כאן מסברא דנפשיה ולענ"ד נראה דדבריו שבב"י נראין מהטעם האמור:
 
 
 
@@ -25308,7 +25129,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/8:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/8:6:2)
 
 
-**או זכה בה**בנוסח אחר כתב יד כתוב וזכה בה ועיין בדברי רבינו פ"ב דהלכות נדרים הל' י"ז:
+**או זכה בה** בנוסח אחר כתב יד כתוב וזכה בה ועיין בדברי רבינו פ"ב דהלכות נדרים הל' י"ז:
 
 
 
@@ -25489,7 +25310,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/9:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/9:15:2)
 
 
-**לקחם ממנו במשקל וכו'**ולא חילק בין שקלן לוקח לשקלן טבח כתב מרן ז"ל דפסק כאיכא דמתני לה באנפי נפשה דלדידיה אין חילוק וכפשטה דמתני' ע"כ. וראיתי להפר"ח שם ס"ק מ"ז דמכח שהוקשה לו דהיכי פסק דנותנן לכהן ואיהו גופיה פסק שהמתנות נגזלות תו קשה דאמאי מנכה לטבח והרי לעיל פסק דאם עבר או מכרן אינו חייב לשלם וצ"ל דהכא מיירי בשקלן הלוקח לעצמו וכדאיתא בגמרא והרב סמך על המבין והשתא ניחא שלא היה בדעתו של טבח למוכרן אלא שהלוקח שקלן מעצמו בגזלנותא ולפיכך מנכה והא דנגזלות היינו בשקנאן מן הגזלן אבל גזלן גופיה מחייב ליתנן לכהן היכא דאיתנהו בעינייהו והכ"מ לא דק בזה ע"כ.
+**לקחם ממנו במשקל וכו'** ולא חילק בין שקלן לוקח לשקלן טבח כתב מרן ז"ל דפסק כאיכא דמתני לה באנפי נפשה דלדידיה אין חילוק וכפשטה דמתני' ע"כ. וראיתי להפר"ח שם ס"ק מ"ז דמכח שהוקשה לו דהיכי פסק דנותנן לכהן ואיהו גופיה פסק שהמתנות נגזלות תו קשה דאמאי מנכה לטבח והרי לעיל פסק דאם עבר או מכרן אינו חייב לשלם וצ"ל דהכא מיירי בשקלן הלוקח לעצמו וכדאיתא בגמרא והרב סמך על המבין והשתא ניחא שלא היה בדעתו של טבח למוכרן אלא שהלוקח שקלן מעצמו בגזלנותא ולפיכך מנכה והא דנגזלות היינו בשקנאן מן הגזלן אבל גזלן גופיה מחייב ליתנן לכהן היכא דאיתנהו בעינייהו והכ"מ לא דק בזה ע"כ.
 
 
 ###### Maaseh Rokeach on First Fruits and other Gifts to Priests Outside the Sanctuary 9:15:3
@@ -25497,7 +25318,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/9:15:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/9:15:3)
 
 
-**ולענ"ד**קשיא לי בגוה טובא חדא דוחק גמור הוא לומר דהרב ב"י ורבינו איירו בשקל הלוקח דוקא דאדרבה מדסתמו משמע דאין לחלק בהכי בין שקל לוקח לשקל מוכר ותו במ"ש שהלוקח שקלן בגזלנות שלא מדעת המוכר ולפיכך מנכה הוא קשה דמאי דאפליגו רב ורב אסי אינו לענין הניכוי דודאי כיון שמכר הבני מעיים כולם יש לו לנכות חלק שקל הקיבה דאין לו לגבות דמיה אלא משום דקי"ל כרבא דאמר הדין עם הטבח כלומר דדינו של כהן לתבוע מתנותיו מן הטבח לזה באו לחלק דאף דהמכר היה במשקל כיון שהלוקח הוא ששקל דינו של כהן עמו.
+**ולענ"ד** קשיא לי בגוה טובא חדא דוחק גמור הוא לומר דהרב ב"י ורבינו איירו בשקל הלוקח דוקא דאדרבה מדסתמו משמע דאין לחלק בהכי בין שקל לוקח לשקל מוכר ותו במ"ש שהלוקח שקלן בגזלנות שלא מדעת המוכר ולפיכך מנכה הוא קשה דמאי דאפליגו רב ורב אסי אינו לענין הניכוי דודאי כיון שמכר הבני מעיים כולם יש לו לנכות חלק שקל הקיבה דאין לו לגבות דמיה אלא משום דקי"ל כרבא דאמר הדין עם הטבח כלומר דדינו של כהן לתבוע מתנותיו מן הטבח לזה באו לחלק דאף דהמכר היה במשקל כיון שהלוקח הוא ששקל דינו של כהן עמו.
 
 
 ###### Maaseh Rokeach on First Fruits and other Gifts to Priests Outside the Sanctuary 9:15:4
@@ -25505,7 +25326,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/9:15:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/9:15:4)
 
 
-**ועיקר**קושיותיו של הפר"ח בקל יתורצו דגמרא ערוכה היא שם דף קל"א דפריך עלה דהך מתני' גופה דאמאי חייב ליתנן כלל ליהוי כמזיק מתנות כהונה או שאכלן (לרבינו ודעמיה מכרן דומיא דאכלן) ומתרץ שאני התם דאיתנהו בעינייהו ע"כ. הרי דהכא שעדיין הם בעין אין לומר בהם שיהא פטור מליתנן והשכל ג"כ מחייבו דאם איתא לא שבקת מתנות לשום כהן ורב חסדא שמית לכהנא דלא יהיב מתנתא כדאיתא התם דף קל"ב וכ"ש אם יתבטלו המתנות לגמרי אלא ודאי דאם הן בעין לעולם חייב ליתנן ואם אינן בעין אף דעבר אמימרא דרחמנא לענין תשלומין אינו חייב בדיני אדם כמ"ש ז"ל וכמ"ש הר"ן ז"ל עיין עליו. נמצא דדברי מרן הקדוש שרירין וקיימין דודאי רבינו אינו מחלק בין שקלן לוקח לשקלן מוכר דבכל גווני נותנן לכהן ומנכה דמיהן מן הטבח וכהאיכא דאמרי דמסכים לפשטא דמתניתין וטעמא דמילתא כתב רש"ל ז"ל דנהי דמתנות כהונה ממון שאין לו תובעים הוא כי איתנהו בעינייהו מחייב משום מצוה כי ליתנהו בעינייהו אין כאן מצוה ולא דין ממון ע"כ:
+**ועיקר** קושיותיו של הפר"ח בקל יתורצו דגמרא ערוכה היא שם דף קל"א דפריך עלה דהך מתני' גופה דאמאי חייב ליתנן כלל ליהוי כמזיק מתנות כהונה או שאכלן (לרבינו ודעמיה מכרן דומיא דאכלן) ומתרץ שאני התם דאיתנהו בעינייהו ע"כ. הרי דהכא שעדיין הם בעין אין לומר בהם שיהא פטור מליתנן והשכל ג"כ מחייבו דאם איתא לא שבקת מתנות לשום כהן ורב חסדא שמית לכהנא דלא יהיב מתנתא כדאיתא התם דף קל"ב וכ"ש אם יתבטלו המתנות לגמרי אלא ודאי דאם הן בעין לעולם חייב ליתנן ואם אינן בעין אף דעבר אמימרא דרחמנא לענין תשלומין אינו חייב בדיני אדם כמ"ש ז"ל וכמ"ש הר"ן ז"ל עיין עליו. נמצא דדברי מרן הקדוש שרירין וקיימין דודאי רבינו אינו מחלק בין שקלן לוקח לשקלן מוכר דבכל גווני נותנן לכהן ומנכה דמיהן מן הטבח וכהאיכא דאמרי דמסכים לפשטא דמתניתין וטעמא דמילתא כתב רש"ל ז"ל דנהי דמתנות כהונה ממון שאין לו תובעים הוא כי איתנהו בעינייהו מחייב משום מצוה כי ליתנהו בעינייהו אין כאן מצוה ולא דין ממון ע"כ:
 
 
 
@@ -25557,7 +25378,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/9:21:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/9:21:2)
 
 
-**וממ"ש ויהיה הכהן שזיכה לו חבירו אבל אם היה הכהן שמשו של ישראל זה או שכירו או לקיטו אינו מזכה לו.**מדכתב אינו מזכה לו ולא כתב אינו מזכה סתמא משמע דדוקא לאדונו הוא דאינו מזכה אבל לאחר שהוא מכירו שפיר דמי וכיון שכן על כרחך שרבינו מפרש עובדא דרבא דא"ל לשמעיה דשמעיה דרבא הוה והיינו דקאמר ליה רב יוסף לרב ספרא כי אמרי אנא באחר שמעא בעל כרחיה מזכי ורש"י ז"ל מפני שהבין דשמעיה דבעה"ב הוה הוצרך לידחק בהא דבעל כרחיה מזכי לאדם חשוב שהוא בא בביתו של בעה"ב עיי"ש והרב (לחם חמודות) [דברי חמודות] ז"ל אות ט"ו זווג סברת רבינו עם רש"י והטור ז"ל בזה דשמשו של בעה"ב הוה ואינו כן אחרי המחילה וכבר הושג מהכנסת הגדולה עיי"ש שהאריך בזה:
+**וממ"ש ויהיה הכהן שזיכה לו חבירו אבל אם היה הכהן שמשו של ישראל זה או שכירו או לקיטו אינו מזכה לו.** מדכתב אינו מזכה לו ולא כתב אינו מזכה סתמא משמע דדוקא לאדונו הוא דאינו מזכה אבל לאחר שהוא מכירו שפיר דמי וכיון שכן על כרחך שרבינו מפרש עובדא דרבא דא"ל לשמעיה דשמעיה דרבא הוה והיינו דקאמר ליה רב יוסף לרב ספרא כי אמרי אנא באחר שמעא בעל כרחיה מזכי ורש"י ז"ל מפני שהבין דשמעיה דבעה"ב הוה הוצרך לידחק בהא דבעל כרחיה מזכי לאדם חשוב שהוא בא בביתו של בעה"ב עיי"ש והרב (לחם חמודות) [דברי חמודות] ז"ל אות ט"ו זווג סברת רבינו עם רש"י והטור ז"ל בזה דשמשו של בעה"ב הוה ואינו כן אחרי המחילה וכבר הושג מהכנסת הגדולה עיי"ש שהאריך בזה:
 
 
 
@@ -25576,7 +25397,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/9:22:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/9:22:2)
 
 
-**ואם היה כהן צנוע ואין מכירין אותו וכו'**משמע דעד השתא במכירין אותו איירי ובזה יתורצו קושיות הרב ב"ח ז"ל עיין עליו והרב כנסת הגדולה שם בהגהת הטור אות כ"ז פלפל הרבה בדברי רבינו והפוסקים ז"ל עיין עליו:
+**ואם היה כהן צנוע ואין מכירין אותו וכו'** משמע דעד השתא במכירין אותו איירי ובזה יתורצו קושיות הרב ב"ח ז"ל עיין עליו והרב כנסת הגדולה שם בהגהת הטור אות כ"ז פלפל הרבה בדברי רבינו והפוסקים ז"ל עיין עליו:
 
 
 ###### Maaseh Rokeach on First Fruits and other Gifts to Priests Outside the Sanctuary 9:22:3
@@ -25606,7 +25427,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/10:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/10:2:2)
 
 
-**ולהרב**דמשק אליעזר ז"ל ראיתי שכתב דלית הלכתא כרבא מכח דר"מ בשם רבי ינאי קאמר לה ור' ינאי רביה דרבי יוחנן והלכה כמותו לגבי רבא אי נמי דרבינו גריס רבה בה"א וכו' עיי"ש. ולענ"ד יותר נראה דרבינו לענין הדין ס"ל כרבא דכיון דדריש מדסמיך קרא דנתינה לגיזה כבר פסק רבינו דרשא זו פ"א דהל' גירושין לענין גט ופ"ד דע"ז לענין עיר הנידחת ופ"ו דהל' עבדים לענין גט שחרור אלא דמשום דאין זו פשטא דמתני' לאוקומי קדשים דקתני במקדיש גיזה לבדה לכך נקט במקדיש בהמה סתם וכן מתבאר מדברי הרב קרית ספר ז"ל עיי"ש וזו נראית כוונת מרן ז"ל שכתב דלא חש להביא אוקמתא דרבא דכיון דאייתי תרי גווני דאצטריך קרא סגי.
+**ולהרב** דמשק אליעזר ז"ל ראיתי שכתב דלית הלכתא כרבא מכח דר"מ בשם רבי ינאי קאמר לה ור' ינאי רביה דרבי יוחנן והלכה כמותו לגבי רבא אי נמי דרבינו גריס רבה בה"א וכו' עיי"ש. ולענ"ד יותר נראה דרבינו לענין הדין ס"ל כרבא דכיון דדריש מדסמיך קרא דנתינה לגיזה כבר פסק רבינו דרשא זו פ"א דהל' גירושין לענין גט ופ"ד דע"ז לענין עיר הנידחת ופ"ו דהל' עבדים לענין גט שחרור אלא דמשום דאין זו פשטא דמתני' לאוקומי קדשים דקתני במקדיש גיזה לבדה לכך נקט במקדיש בהמה סתם וכן מתבאר מדברי הרב קרית ספר ז"ל עיי"ש וזו נראית כוונת מרן ז"ל שכתב דלא חש להביא אוקמתא דרבא דכיון דאייתי תרי גווני דאצטריך קרא סגי.
 
 
 ###### Maaseh Rokeach on First Fruits and other Gifts to Priests Outside the Sanctuary 10:2:3
@@ -25614,7 +25435,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/10:2:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/10:2:3)
 
 
-**ובס'**צרור החיים ז"ל ראיתי שפלפל הרבה על דברי רבינו והקשה עליו כמה קושיות ורובם ככולם אינן כדאין למעיין בדבר ואין להאריך. לבד ראה זו שהקשה המפרש ז"ל דהו"ל לרבינו לבאר חוץ מגיזתה וכחושותה י"ל דמדכתב סתמא או הקדיש בהמה וכו' אפשר דכוונתו לבדק הבית כנז"ל דקדשי מזבח הרי הם אסורים בגיזה עכ"פ ודו"ק:
+**ובס'** צרור החיים ז"ל ראיתי שפלפל הרבה על דברי רבינו והקשה עליו כמה קושיות ורובם ככולם אינן כדאין למעיין בדבר ואין להאריך. לבד ראה זו שהקשה המפרש ז"ל דהו"ל לרבינו לבאר חוץ מגיזתה וכחושותה י"ל דמדכתב סתמא או הקדיש בהמה וכו' אפשר דכוונתו לבדק הבית כנז"ל דקדשי מזבח הרי הם אסורים בגיזה עכ"פ ודו"ק:
 
 
 
@@ -25633,7 +25454,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/10:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/10:4:2)
 
 
-**הראוי לבגדים**בגמ' אוקמוה בדבר הראוי לשירות דהיינו בגדי כהונה שהיה בהם תכלת שהוא הצמר ומטעם זה ממעטינן נוצה של עזים דאף דראוי הוא ללבישת בגדים נאים וכמ"ש רש"י ז"ל מ"מ כיון שאינו ראוי לבגדי כהונה לא מחייב ורבינו שכתב הראוי לבגדים סתם הוא מגומגם שהרי נוצה של עזים נמי ראוי לבגדים ומהר"י קורקוס הביאו מרן ז"ל הכריח הדבר מעצמו דאם איתא אף נוצה של עזים לחייב. ולענ"ד נראה שרבינו דייק בדבריו שבזאת נקט לשון בגדים ובכולהו אינך דלקמיה נקט לשון לבישה לאשמועינן דבבגדי כהונה קאמר ולא חש לבאר משום דלאמיתות הדבר לכל מין לבישה מצי לעשותן וזה הוא דיוק נכון הרבה והקרית ספר תפס כן במושלם עיין עליו:
+**הראוי לבגדים** בגמ' אוקמוה בדבר הראוי לשירות דהיינו בגדי כהונה שהיה בהם תכלת שהוא הצמר ומטעם זה ממעטינן נוצה של עזים דאף דראוי הוא ללבישת בגדים נאים וכמ"ש רש"י ז"ל מ"מ כיון שאינו ראוי לבגדי כהונה לא מחייב ורבינו שכתב הראוי לבגדים סתם הוא מגומגם שהרי נוצה של עזים נמי ראוי לבגדים ומהר"י קורקוס הביאו מרן ז"ל הכריח הדבר מעצמו דאם איתא אף נוצה של עזים לחייב. ולענ"ד נראה שרבינו דייק בדבריו שבזאת נקט לשון בגדים ובכולהו אינך דלקמיה נקט לשון לבישה לאשמועינן דבבגדי כהונה קאמר ולא חש לבאר משום דלאמיתות הדבר לכל מין לבישה מצי לעשותן וזה הוא דיוק נכון הרבה והקרית ספר תפס כן במושלם עיין עליו:
 
 
 
@@ -25652,7 +25473,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/10:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/10:5:2)
 
 
-**שמן לחמו ויינו**טעות סופר הוא וצ"ל שהן לחמו ויינו וכן הוא בנוסח אחר:
+**שמן לחמו ויינו** טעות סופר הוא וצ"ל שהן לחמו ויינו וכן הוא בנוסח אחר:
 
 
 
@@ -25671,7 +25492,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/10:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/10:7:2)
 
 
-**ובדין**הכוי מבואר הדבר שפסק כת"ק דתוספתא אלא דיש לעיין דבפ"ט הל' ה' [פסק] דכוי אע"פ שהוא ספק מפרישין ממנו כל המתנות והכריח שם מרן דס"ל דהוי בריה בפני עצמו וכיון שכן יהיה צמרו כשר לתכלת דהא ראשית הגז איתקש לבגדי כהונה וזו לא שמענו דבשלמא לענין מתנות כהונה אזלינן לחומרא לחייבו בהם אבל לבגדי כהונה אין לנו להקל ואולי דכך הוא האמת דכיון שהוא ספק אזלינן ביה להחמיר ומכ"ש שרבינו ס"ל שדין ראשית הגז שוה לדין המתנות כמ"ש בסוף הפרק והראב"ד ז"ל נראה שפוסק ג"כ כת"ק אלא שבא לחלק בדבר ועיין להרב דמשק אליעזר ז"ל שם ועיין עוד לרש"ל ז"ל:
+**ובדין** הכוי מבואר הדבר שפסק כת"ק דתוספתא אלא דיש לעיין דבפ"ט הל' ה' [פסק] דכוי אע"פ שהוא ספק מפרישין ממנו כל המתנות והכריח שם מרן דס"ל דהוי בריה בפני עצמו וכיון שכן יהיה צמרו כשר לתכלת דהא ראשית הגז איתקש לבגדי כהונה וזו לא שמענו דבשלמא לענין מתנות כהונה אזלינן לחומרא לחייבו בהם אבל לבגדי כהונה אין לנו להקל ואולי דכך הוא האמת דכיון שהוא ספק אזלינן ביה להחמיר ומכ"ש שרבינו ס"ל שדין ראשית הגז שוה לדין המתנות כמ"ש בסוף הפרק והראב"ד ז"ל נראה שפוסק ג"כ כת"ק אלא שבא לחלק בדבר ועיין להרב דמשק אליעזר ז"ל שם ועיין עוד לרש"ל ז"ל:
 
 
 
@@ -25734,7 +25555,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/10:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/10:14:2)
 
 
-**והוא שיהיה בחלק כל אחד מהן כשיעור וכו'.**נראה שהוא מדין חלה וכו' וצ"ע ע"כ. ולענ"ד יש להכריחו על נכון מפלוגתא דר' אלעאי ורבנן דר"א פטר דשותפות מדכתיב צאנך ומשמע דאף שיש בחלק כל אחד מהם כשיעור אפילו הכי פטור דצאנך משמע דכולה שלך ומינה לרבנן דמחייבי היינו ביש כשיעור בכל אחד מהם דאם אין כשיעור אפילו רבנן מודו וזהו פסקו של רבינו ונכון:
+**והוא שיהיה בחלק כל אחד מהן כשיעור וכו'.** נראה שהוא מדין חלה וכו' וצ"ע ע"כ. ולענ"ד יש להכריחו על נכון מפלוגתא דר' אלעאי ורבנן דר"א פטר דשותפות מדכתיב צאנך ומשמע דאף שיש בחלק כל אחד מהם כשיעור אפילו הכי פטור דצאנך משמע דכולה שלך ומינה לרבנן דמחייבי היינו ביש כשיעור בכל אחד מהם דאם אין כשיעור אפילו רבנן מודו וזהו פסקו של רבינו ונכון:
 
 
 
@@ -25753,7 +25574,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/10:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/10:15:2)
 
 
-**ומזה על זה**בנוסח אחר כתב יד כתוב וממין גיזה זה על מין גיזה אחר:
+**ומזה על זה** בנוסח אחר כתב יד כתוב וממין גיזה זה על מין גיזה אחר:
 
 
 
@@ -25852,7 +25673,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/11:17:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/11:17:2)
 
 
-**ומ"ש**בספרי רבינו
+**ומ"ש** בספרי רבינו
 
 
 ###### Maaseh Rokeach on First Fruits and other Gifts to Priests Outside the Sanctuary 11:17:3
@@ -25860,7 +25681,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/11:17:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/11:17:3)
 
 
-**יחזיר לו הפדיון**בנוסח אחר כתב יד מוסיף מת אחר שלשים יום חייב בפדיון ואם לא נתן יתן:
+**יחזיר לו הפדיון** בנוסח אחר כתב יד מוסיף מת אחר שלשים יום חייב בפדיון ואם לא נתן יתן:
 
 
 
@@ -25871,7 +25692,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/11:18:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/11:18:1)
 
 
-**מי שפדה בנו וכו'.**עיין מ"ש מרן ז"ל שרבינו והרא"ש ז"ל לא היו גורסין פסק ההלכה להדיא כשמואל בש"ס וכן פסק הטור ז"ל סי' ש"ה אלא שראיתי להב"י שעל מ"ש הטור נתן המעות לכהן בתוך שלשים יום על מנת שיחול לאחר ל' יום פדוי כתב עליו שם מוסכם אליבא דכו"ע ע"כ וכוונתו ודאי בלא נתאכלו המעות. אך למה שסיים הטור אפי' אין המעות בעין שכתב עליו דהוי פלוגתא דרב ושמואל ואפסיקא הלכתא בגמ' כשמואל דאמר הכי ע"כ הוא תמוה חדא דאם אין המעות בעין לאחר שלשים יום לשמואל אין הבן פדוי והטור כתב שהוא פדוי ועוד דמבואר יוצא מתוך דברי הרא"ש שם שלא היה גורס והלכתא כוותיה דשמואל והטור אם היתה גירסתו בהיפך היה לו להזכירה ומלבד זה כיון שפסק כדברי רבינו ע"כ שלא היה גורס והלכתא וכו'. גם על הרב ב"ח ז"ל יש לתמוה שכתב על דברי הטור דאפסיקא הלכתא כשמואל דבנו פדוי מידי דהוי אקדושי אשה וכו' ע"כ וקשה דכלפי לייא הוא שהרי שמואל חילק בין קדושי אשה לפדיון מטעם דאין בידו לפדות עכשיו וכבר ראיתי להט"ז ז"ל שנרגש מזה עיי"ש שאם נדחוק עצמינו בגירסאות אי אפשר ליישב הדבר:
+**מי שפדה בנו וכו'.** עיין מ"ש מרן ז"ל שרבינו והרא"ש ז"ל לא היו גורסין פסק ההלכה להדיא כשמואל בש"ס וכן פסק הטור ז"ל סי' ש"ה אלא שראיתי להב"י שעל מ"ש הטור נתן המעות לכהן בתוך שלשים יום על מנת שיחול לאחר ל' יום פדוי כתב עליו שם מוסכם אליבא דכו"ע ע"כ וכוונתו ודאי בלא נתאכלו המעות. אך למה שסיים הטור אפי' אין המעות בעין שכתב עליו דהוי פלוגתא דרב ושמואל ואפסיקא הלכתא בגמ' כשמואל דאמר הכי ע"כ הוא תמוה חדא דאם אין המעות בעין לאחר שלשים יום לשמואל אין הבן פדוי והטור כתב שהוא פדוי ועוד דמבואר יוצא מתוך דברי הרא"ש שם שלא היה גורס והלכתא כוותיה דשמואל והטור אם היתה גירסתו בהיפך היה לו להזכירה ומלבד זה כיון שפסק כדברי רבינו ע"כ שלא היה גורס והלכתא וכו'. גם על הרב ב"ח ז"ל יש לתמוה שכתב על דברי הטור דאפסיקא הלכתא כשמואל דבנו פדוי מידי דהוי אקדושי אשה וכו' ע"כ וקשה דכלפי לייא הוא שהרי שמואל חילק בין קדושי אשה לפדיון מטעם דאין בידו לפדות עכשיו וכבר ראיתי להט"ז ז"ל שנרגש מזה עיי"ש שאם נדחוק עצמינו בגירסאות אי אפשר ליישב הדבר:
 
 
 
@@ -25948,7 +25769,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/12:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/12:4:2)
 
 
-**שוב**ראיתי שם בגמ' דף י' ע"ב דאמרו בפי' רישא בהנאת דמיו סיפא בהנאת גופו וצריכא וכו' אלא שרש"י פי' שם הנאת דמיו אם השכירה לאחרים ע"כ. ואולי שיש חילוק בין שכירות למכר בענין זה. ודע שבפירוש המשנה לרבינו משמע דס"ל כר"ש דאין הפטר חמור נאסר בהנאה אלא אחר שנערף ולכאורה דחיקא מילתא טובא שיפסוק היפך משמעות הש"ס שהרי אסיקו לר"ש בקושיא ואמרו בשלמא לר' יהודה וכו' ועוד שהוא היפך מ"ש בחיבורו על כן נראה יותר לפרש דלאו דוקא אחר שנערף קאמר ומכ"ש דבפירוש המשנה לא נחית לפסק הלכה על כן לא דקדק כל כך בלשון. ומ"ש בספרי רבינו
+**שוב** ראיתי שם בגמ' דף י' ע"ב דאמרו בפי' רישא בהנאת דמיו סיפא בהנאת גופו וצריכא וכו' אלא שרש"י פי' שם הנאת דמיו אם השכירה לאחרים ע"כ. ואולי שיש חילוק בין שכירות למכר בענין זה. ודע שבפירוש המשנה לרבינו משמע דס"ל כר"ש דאין הפטר חמור נאסר בהנאה אלא אחר שנערף ולכאורה דחיקא מילתא טובא שיפסוק היפך משמעות הש"ס שהרי אסיקו לר"ש בקושיא ואמרו בשלמא לר' יהודה וכו' ועוד שהוא היפך מ"ש בחיבורו על כן נראה יותר לפרש דלאו דוקא אחר שנערף קאמר ומכ"ש דבפירוש המשנה לא נחית לפסק הלכה על כן לא דקדק כל כך בלשון. ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on First Fruits and other Gifts to Priests Outside the Sanctuary 12:4:3
@@ -25956,7 +25777,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/12:4:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/12:4:3)
 
 
-**או ישרפנו ויקבר**טעות סופר הוא וצ"ל או יערפנו ויקבר וכן משמע מלשון הטור. ומ"ש
+**או ישרפנו ויקבר** טעות סופר הוא וצ"ל או יערפנו ויקבר וכן משמע מלשון הטור. ומ"ש
 
 
 ###### Maaseh Rokeach on First Fruits and other Gifts to Priests Outside the Sanctuary 12:4:4
@@ -25964,7 +25785,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/12:4:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/12:4:4)
 
 
-**אלא אם כן פדה הבן לפניו**בנוסח אחר כתב יד כתוב אלא אם כן פדה הכהן לפניו וגירסא נכונה היא:
+**אלא אם כן פדה הבן לפניו** בנוסח אחר כתב יד כתוב אלא אם כן פדה הכהן לפניו וגירסא נכונה היא:
 
 
 
@@ -26016,7 +25837,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/12:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/12:15:2)
 
 
-**ועל**מ"ש רבינו
+**ועל** מ"ש רבינו
 
 
 ###### Maaseh Rokeach on First Fruits and other Gifts to Priests Outside the Sanctuary 12:15:3
@@ -26024,7 +25845,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/12:15:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/12:15:3)
 
 
-**היה לו בו או באמו אבר אחד וכו'**ידוע מ"ש הטור יו"ד סי' ש"כ דמאי איריא אבר אחד הא אפילו כל שהוא פוטר ומרן ז"ל הליץ בעד רבינו דבעינן אבר שלם דוקא ומשכחת לה באבר שלם ולא יהיה בעל מום כגון יתר כמין אצבע בידיו או ברגליו ואין בו עצם ע"כ. ולענ"ד הוא דוחק גדול חדא דרבינו כתב כגון ידו או רגלו דמשמע דוקא ולפי' מרן ז"ל היה לו לכתוב כגון בידו או ברגלו ותו דרבינו מילתא פסיקתא קתני ולפי' מרן לא איירי אלא במציאות דיתר כמין אצבע וכו' ותו דמציאות זה הו"ל תלתולי בשר כדקי"ל בענין טרפיות ואין לו שם אבר על כן היה נראה דכוונת רבינו אפילו בחלק קל מהאבר וידויק ממ"ש
+**היה לו בו או באמו אבר אחד וכו'** ידוע מ"ש הטור יו"ד סי' ש"כ דמאי איריא אבר אחד הא אפילו כל שהוא פוטר ומרן ז"ל הליץ בעד רבינו דבעינן אבר שלם דוקא ומשכחת לה באבר שלם ולא יהיה בעל מום כגון יתר כמין אצבע בידיו או ברגליו ואין בו עצם ע"כ. ולענ"ד הוא דוחק גדול חדא דרבינו כתב כגון ידו או רגלו דמשמע דוקא ולפי' מרן ז"ל היה לו לכתוב כגון בידו או ברגלו ותו דרבינו מילתא פסיקתא קתני ולפי' מרן לא איירי אלא במציאות דיתר כמין אצבע וכו' ותו דמציאות זה הו"ל תלתולי בשר כדקי"ל בענין טרפיות ואין לו שם אבר על כן היה נראה דכוונת רבינו אפילו בחלק קל מהאבר וידויק ממ"ש
 
 
 ###### Maaseh Rokeach on First Fruits and other Gifts to Priests Outside the Sanctuary 12:15:4
@@ -26032,7 +25853,7 @@ Version (He): Friedberg Edition (Segments: 152, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/12:15:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/12:15:4)
 
 
-**ואם כשיחתך חלק הכותי וכו'**דמשמע החלק שיש לו עם הישראל באבר ומ"ש מתחילה היה לו בו או באמו אבר אחד הכוונה שהיה לו שותפות עם הישראל באבר אחד וכו' ובהכי תתורץ קושיית הטור אך אכתי יש לגמגם דמנא לן דאם חסר מהאבר כל שהוא דלא הוי בעל מום עיין לרבינו פ"ב (דה"מ) [דאיסורי מזבח] ופ"ב דבכורות:
+**ואם כשיחתך חלק הכותי וכו'** דמשמע החלק שיש לו עם הישראל באבר ומ"ש מתחילה היה לו בו או באמו אבר אחד הכוונה שהיה לו שותפות עם הישראל באבר אחד וכו' ובהכי תתורץ קושיית הטור אך אכתי יש לגמגם דמנא לן דאם חסר מהאבר כל שהוא דלא הוי בעל מום עיין לרבינו פ"ב (דה"מ) [דאיסורי מזבח] ופ"ב דבכורות:
 
 
 
@@ -26133,7 +25954,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/1:13:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/1:13:1)
 
 
-**למעשר.**בנוסח אחר כתב יד מוסיף הרי זה אוכל מהם אע"פ ע"כ. ואיני יודע לישבה:
+**למעשר.** בנוסח אחר כתב יד מוסיף הרי זה אוכל מהם אע"פ ע"כ. ואיני יודע לישבה:
 
 
 
@@ -26188,7 +26009,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/2:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/2:6:2)
 
 
-**מכין אותו מכת מרדות**היינו משום דעבר אעשה (דוצררת) [דוצרת] הכסף כמ"ש התוס' ז"ל:
+**מכין אותו מכת מרדות** היינו משום דעבר אעשה (דוצררת) [דוצרת] הכסף כמ"ש התוס' ז"ל:
 
 
 
@@ -26218,7 +26039,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/2:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/2:9:2)
 
 
-**עבר והוציאן וכו'**ציין המל"מ ז"ל בחולין דף ס"ח. ומ"ש בספרי רבינו
+**עבר והוציאן וכו'** ציין המל"מ ז"ל בחולין דף ס"ח. ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on Second Tithes and Fourth Year's Fruit 2:9:3
@@ -26226,7 +26047,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/2:9:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/2:9:3)
 
 
-**אבל מעות מעשר עני**טעות סופר ברור הוא וצ"ל מעשר שני:
+**אבל מעות מעשר עני** טעות סופר ברור הוא וצ"ל מעשר שני:
 
 
 
@@ -26284,7 +26105,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/3:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/3:1:1)
 
 
-**בין שהמעשר טמא והוא טהור בין שהמעשר טהור וכו'.**מדכתיב בטמא ולא כתיב טמא. שמעינן דבין זה ובין זה קאמר וכדאיתא ביבמות דף ע"ג ובספר המצוות לאוין ק"נ כתב רבינו וז"ל והאוכלן בטומאת עצמו לוקה וכו' ע"כ וצ"ל דלאו דוקא קאמר אי נמי דתיבת עצמו היא מיותרת וטעות סופר תדע עוד דלעיל מינה הביא הדרשא דבין שאני טמא והוא טהור בין שאני טהור והוא טמא:
+**בין שהמעשר טמא והוא טהור בין שהמעשר טהור וכו'.** מדכתיב בטמא ולא כתיב טמא. שמעינן דבין זה ובין זה קאמר וכדאיתא ביבמות דף ע"ג ובספר המצוות לאוין ק"נ כתב רבינו וז"ל והאוכלן בטומאת עצמו לוקה וכו' ע"כ וצ"ל דלאו דוקא קאמר אי נמי דתיבת עצמו היא מיותרת וטעות סופר תדע עוד דלעיל מינה הביא הדרשא דבין שאני טמא והוא טהור בין שאני טהור והוא טמא:
 
 
 
@@ -26314,7 +26135,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/3:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/3:4:2)
 
 
-**שהתרומה קרויה קדש וכו'**אין ללמוד מזה לשאר דיניהם שהרי אם התרומה היא טמאה האוכלה אינו לוקה וכן הטמא שטבל צריך שיעריב שמשו כמ"ש רבינו פ"ז דתרומה הל' ב' ג' עיי"ש משא"כ במעשר שני כנז"ל גם דין האונן נוהג במעשר ואינו נוהג בתרומה ואין להקשות דרבינו פי"ט דהל' סנהדרין מנה ערל שאכל בשר קדש או תרומה ולא הזכיר מעשר שני משום דבכלל תרומות הוא:
+**שהתרומה קרויה קדש וכו'** אין ללמוד מזה לשאר דיניהם שהרי אם התרומה היא טמאה האוכלה אינו לוקה וכן הטמא שטבל צריך שיעריב שמשו כמ"ש רבינו פ"ז דתרומה הל' ב' ג' עיי"ש משא"כ במעשר שני כנז"ל גם דין האונן נוהג במעשר ואינו נוהג בתרומה ואין להקשות דרבינו פי"ט דהל' סנהדרין מנה ערל שאכל בשר קדש או תרומה ולא הזכיר מעשר שני משום דבכלל תרומות הוא:
 
 
 
@@ -26355,7 +26176,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/3:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/3:8:2)
 
 
-**אין מפקידין וכו'**והשגת הראב"ד ז"ל עיין להמל"מ ז"ל:
+**אין מפקידין וכו'** והשגת הראב"ד ז"ל עיין להמל"מ ז"ל:
 
 
 
@@ -26553,7 +26374,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/5:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/5:4:2)
 
 
-**ומ"ש**בספרי רבינו
+**ומ"ש** בספרי רבינו
 
 
 ###### Maaseh Rokeach on Second Tithes and Fourth Year's Fruit 5:4:3
@@ -26561,7 +26382,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/5:4:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/5:4:3)
 
 
-**וכל מעשר שהוא אינו וכו'**בנוסח אחר כתב יד וכל מעשר שאינו הוא ופדיונו משלו אינו מוסיף וכו':
+**וכל מעשר שהוא אינו וכו'** בנוסח אחר כתב יד וכל מעשר שאינו הוא ופדיונו משלו אינו מוסיף וכו':
 
 
 
@@ -26591,7 +26412,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/5:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/5:11:2)
 
 
-**לפיכך אם פדהו וכו'**הוא ע"פ מ"ש בהל' ב' שאין האשה בדין החומש:
+**לפיכך אם פדהו וכו'** הוא ע"פ מ"ש בהל' ב' שאין האשה בדין החומש:
 
 
 
@@ -26621,7 +26442,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/5:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/5:13:2)
 
 
-**דאם צרפן לעצמו**הוא מגומגם דמשמע דאם צרפן לאחרים מוסיף חומש אמאי כיון דאין דרך פדיה בכך ויש לישב:
+**דאם צרפן לעצמו** הוא מגומגם דמשמע דאם צרפן לאחרים מוסיף חומש אמאי כיון דאין דרך פדיה בכך ויש לישב:
 
 
 
@@ -26657,7 +26478,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/6:7:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/6:7:1)
 
 
-**האומר לבנו.**בנוסח אחר כתב יד לבניו. ומ"ש מפניהם בנ"א כת"י בפניהם:
+**האומר לבנו.** בנוסח אחר כתב יד לבניו. ומ"ש מפניהם בנ"א כת"י בפניהם:
 
 
 
@@ -26720,7 +26541,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/6:16:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/6:16:2)
 
 
-**אכן**מה שיש לעמוד הרבה בדברי רבינו דבסוף פ"ו דהלכות בית הבחירה פסק דאוכלין קדשים קלים ומעשר שני בכל ירושלים אע"פ שאין שם חומות שהקדושה ראשונה קדשה לשעתה וקדשה לעתיד לבוא וכו' וזה סותר למ"ש כאן להדיא ובס' צרור החיים ז"ל הביא משם התוס' משאנ"ץ ז"ל שהקשו בגמרא אהא דנפול מחיצות ואם תאמר והא אמרינן בשבועות דאוכלין קדשים קלים ומעשר שני אע"פ שאין חומה דקדושה ראשונה קדשה לשעתה ולע"ל וכן משמע בפרק אלו הן הלוקין דלמ"ד קדשה לע"ל מעלה אדם בזמן הזה מעשר שני ואוכלו בירושלים ותירץ ויש לומר דהכא כמ"ד דלא קדשה לעתיד לבא ע"כ. וסיים בתוס' הנ"ל אע"ג דכל זמן שבית המקדש קיים דמסתבר דכל הקדושות קיימות אפילו למ"ד לא קדשה כמו למ"ד קדשה לאחר החורבן יש לפרש דנפול מחיצות כגון דחרב הבית אלא ההיא דחלק קשה טפי דמסיק לה גבי מעשר של עיר הנדחת ואי דחרב הבית הא אין דנין דיני נפשות אם לא נגמר מקמי הכי ע"כ הרי שנסתפקו התוס' עצמם הא דנפול מחיצות היינו בעוד הבית קיים או כשנחרב דוקא והשתא ניחזי אנן דכוונת רבינו בהלכות בית הבחירה היינו כשהיה בית המקדש קיים או אף שנחרב דממ"ש אע"פ שאין שם חומות אין הכרח דהרי כתב שם אע"פ שהיא חריבה ואינה מוקפת במחיצה וכן נראה מפשטא דלישנא שכתב בפ"ב דמעשר שני אבל אינו נאכל אלא בפני הבית וכו' אלא דקשה קצת דלישנא דרבא (בזבחים ד"ס ו)בסנהדרין (דקי"ב) [דף קי"ג] מחיצה לאכול דאורייתא ואין חולק עליו נראה דהאכילה תלויה במחיצה דוקא ורבינו תלי מילתא בבית אם לא שנאמר דהמחיצות עצמן תלוים בבית דאם אין בית מחיצות אינן מעלין ולא מורידין דאין כאן לפני ה' ולכך נקט רבינו בית מעתה ע"כ בהא דרבא דקאמר מחיצה לקלוט מדרבנן ע"כ פסק רבינו כוותיה ומפרש דאחר שנחרב הבית קאמר דכיון שאין שם בית כלל ונפלו מחיצות פשיטא ודאי שאין לו שום היתר ומ"ש בהלכות בית הבחירה היינו שעדיין המזבח במקומו דאז אף שנפלו המחיצות וחרב הבית אפ"ה אוכלים בו קדשים קלים ומעשר שני אף (שמע"ש) [שממ"ש] שם אע"פ ששוממים בקדושתן הם עומדים משמע דלגמרי קאמר כגון בזמן הזה בעוונותינו הרבים:
+**אכן** מה שיש לעמוד הרבה בדברי רבינו דבסוף פ"ו דהלכות בית הבחירה פסק דאוכלין קדשים קלים ומעשר שני בכל ירושלים אע"פ שאין שם חומות שהקדושה ראשונה קדשה לשעתה וקדשה לעתיד לבוא וכו' וזה סותר למ"ש כאן להדיא ובס' צרור החיים ז"ל הביא משם התוס' משאנ"ץ ז"ל שהקשו בגמרא אהא דנפול מחיצות ואם תאמר והא אמרינן בשבועות דאוכלין קדשים קלים ומעשר שני אע"פ שאין חומה דקדושה ראשונה קדשה לשעתה ולע"ל וכן משמע בפרק אלו הן הלוקין דלמ"ד קדשה לע"ל מעלה אדם בזמן הזה מעשר שני ואוכלו בירושלים ותירץ ויש לומר דהכא כמ"ד דלא קדשה לעתיד לבא ע"כ. וסיים בתוס' הנ"ל אע"ג דכל זמן שבית המקדש קיים דמסתבר דכל הקדושות קיימות אפילו למ"ד לא קדשה כמו למ"ד קדשה לאחר החורבן יש לפרש דנפול מחיצות כגון דחרב הבית אלא ההיא דחלק קשה טפי דמסיק לה גבי מעשר של עיר הנדחת ואי דחרב הבית הא אין דנין דיני נפשות אם לא נגמר מקמי הכי ע"כ הרי שנסתפקו התוס' עצמם הא דנפול מחיצות היינו בעוד הבית קיים או כשנחרב דוקא והשתא ניחזי אנן דכוונת רבינו בהלכות בית הבחירה היינו כשהיה בית המקדש קיים או אף שנחרב דממ"ש אע"פ שאין שם חומות אין הכרח דהרי כתב שם אע"פ שהיא חריבה ואינה מוקפת במחיצה וכן נראה מפשטא דלישנא שכתב בפ"ב דמעשר שני אבל אינו נאכל אלא בפני הבית וכו' אלא דקשה קצת דלישנא דרבא (בזבחים ד"ס ו)בסנהדרין (דקי"ב) [דף קי"ג] מחיצה לאכול דאורייתא ואין חולק עליו נראה דהאכילה תלויה במחיצה דוקא ורבינו תלי מילתא בבית אם לא שנאמר דהמחיצות עצמן תלוים בבית דאם אין בית מחיצות אינן מעלין ולא מורידין דאין כאן לפני ה' ולכך נקט רבינו בית מעתה ע"כ בהא דרבא דקאמר מחיצה לקלוט מדרבנן ע"כ פסק רבינו כוותיה ומפרש דאחר שנחרב הבית קאמר דכיון שאין שם בית כלל ונפלו מחיצות פשיטא ודאי שאין לו שום היתר ומ"ש בהלכות בית הבחירה היינו שעדיין המזבח במקומו דאז אף שנפלו המחיצות וחרב הבית אפ"ה אוכלים בו קדשים קלים ומעשר שני אף (שמע"ש) [שממ"ש] שם אע"פ ששוממים בקדושתן הם עומדים משמע דלגמרי קאמר כגון בזמן הזה בעוונותינו הרבים:
 
 
 
@@ -26764,7 +26585,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/7:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/7:6:2)
 
 
-**ביין ובשכר**טעות סופר וצ"ל כיין וכשכר בכא"ף:
+**ביין ובשכר** טעות סופר וצ"ל כיין וכשכר בכא"ף:
 
 
 
@@ -26860,7 +26681,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/8:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/8:7:2)
 
 
-**וראיתי**לאחד קדוש מדבר בשיטה שנדפסה מחדש ואת שמו לא הוגד שכתב וז"ל ונתן הכסף וקם לו וכו' מיהו משעת נתינת הכסף אפילו לר"מ קנה ואע"ג דממון גבוה שאני הכא דדרך חילול מזבין ליה ניהליה שיתחלל על מעות שיתן לו אבל קדושתיה לא מצי למקניה ואי יהיב ליה בהמה טמאה ועבדים דלא אפשר להתחלל עליהם לא קני וכו' עכ"ל. וכוונתו מבוארת דעל כרחיך לא אמרו בגמ' דלא כר"מ אלא בשהוקר קודם נתינת הכסף אבל אם הוקר אח"כ אפילו לר"מ קנה ולא מצי בעל המעות לחשב שתים על המעשר כיון דהשתא שוה שתים והשתא רבינו דנקט דהפירות הם חולין והסלע הוא ממעשר פשיטא ודאי דכיון דמשך קנה הפירות ומן הדין אינו חייב ליתן אלא סלע אך הו"א דבעל המעשר יחשוב שתים של המעות כיון דבאמת הם שוים שתים לזה הביא רבינו קרא דונתן הכסף וקם דכי היכי דגבי מוכר קנה הלוקח בנתינת הכסף לגמרי הכי נמי לגבי לוקח וכיון שכן בהכרח שהשכר למעשר כמו שסיים רבינו ובזה אין צריך למה שנדחק מרן ז"ל וגם הסוגיא לא הויא תיובתיה דרבינו דהסוגיא איירי בפירות מעשר שאין קנייתן אלא בכסף ורבינו איירי בסלע של מעשר והפירות חולין וניחא ג"כ מה שכתב הראב"ד ז"ל:
+**וראיתי** לאחד קדוש מדבר בשיטה שנדפסה מחדש ואת שמו לא הוגד שכתב וז"ל ונתן הכסף וקם לו וכו' מיהו משעת נתינת הכסף אפילו לר"מ קנה ואע"ג דממון גבוה שאני הכא דדרך חילול מזבין ליה ניהליה שיתחלל על מעות שיתן לו אבל קדושתיה לא מצי למקניה ואי יהיב ליה בהמה טמאה ועבדים דלא אפשר להתחלל עליהם לא קני וכו' עכ"ל. וכוונתו מבוארת דעל כרחיך לא אמרו בגמ' דלא כר"מ אלא בשהוקר קודם נתינת הכסף אבל אם הוקר אח"כ אפילו לר"מ קנה ולא מצי בעל המעות לחשב שתים על המעשר כיון דהשתא שוה שתים והשתא רבינו דנקט דהפירות הם חולין והסלע הוא ממעשר פשיטא ודאי דכיון דמשך קנה הפירות ומן הדין אינו חייב ליתן אלא סלע אך הו"א דבעל המעשר יחשוב שתים של המעות כיון דבאמת הם שוים שתים לזה הביא רבינו קרא דונתן הכסף וקם דכי היכי דגבי מוכר קנה הלוקח בנתינת הכסף לגמרי הכי נמי לגבי לוקח וכיון שכן בהכרח שהשכר למעשר כמו שסיים רבינו ובזה אין צריך למה שנדחק מרן ז"ל וגם הסוגיא לא הויא תיובתיה דרבינו דהסוגיא איירי בפירות מעשר שאין קנייתן אלא בכסף ורבינו איירי בסלע של מעשר והפירות חולין וניחא ג"כ מה שכתב הראב"ד ז"ל:
 
 
 
@@ -26953,7 +26774,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/9:2:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/9:2:4)
 
 
-**אכן**מאי דקשה טובא דבסוף פרקין התיר רבינו הסמדר דמשמע דהבוסר אסור וכאן התירו וכן הקשה הרב עצמות יוסף ז"ל ועיין עליו. תו קשה דבפ' כיצד מברכין דף (ל"ח) [ל"ו] ובפרק מקום שנהגו דף (נ"ה) [נ"ג] אמרו דבוסר וגרוע ופול כולן שיעורן שוה והם פרי לכו"ע ומזה יש להקשות עוד לרבינו (דבפ"כ) [דבפ"ה] דהל' שמיטה ויובל הל' י"ח פסק דהגפנים משיגרעו ושאר כל האילנות משיוציאו בוסר ע"כ וקשה דבוסר היינו גדולות כמ"ש בגמרא ומתני' קתני משיוציאו סתמא דמשמע אפילו סמדר ורבנן לא פליגי אדרבי יוסי בשאר אילנות כדאיתא בגמרא.
+**אכן** מאי דקשה טובא דבסוף פרקין התיר רבינו הסמדר דמשמע דהבוסר אסור וכאן התירו וכן הקשה הרב עצמות יוסף ז"ל ועיין עליו. תו קשה דבפ' כיצד מברכין דף (ל"ח) [ל"ו] ובפרק מקום שנהגו דף (נ"ה) [נ"ג] אמרו דבוסר וגרוע ופול כולן שיעורן שוה והם פרי לכו"ע ומזה יש להקשות עוד לרבינו (דבפ"כ) [דבפ"ה] דהל' שמיטה ויובל הל' י"ח פסק דהגפנים משיגרעו ושאר כל האילנות משיוציאו בוסר ע"כ וקשה דבוסר היינו גדולות כמ"ש בגמרא ומתני' קתני משיוציאו סתמא דמשמע אפילו סמדר ורבנן לא פליגי אדרבי יוסי בשאר אילנות כדאיתא בגמרא.
 
 
 ###### Maaseh Rokeach on Second Tithes and Fourth Year's Fruit 9:2:5
@@ -26961,7 +26782,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/9:2:5](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/9:2:5)
 
 
-**אשר**מכח זה היה נראה דרבינו קרי לשאר אילנות בוסר דהיינו סמדר לר"י דהכוונה משיתחיל הפרי ליגדל קצת אלא דבענבים שם בוסר היינו שכבר גדל להדיא עד שאינו חסר גדלות אלא בישול והכא בשאר אילנות איירי דהבוסר שלהם היינו כסמדר בענבים והכי מסתברא שהרי בנטע רבעי קאי ואזיל ואתי שפיר נמי ההיא דסוף פרקין דלא התיר אלא סמדר. אי נמי י"ל דרבינו נטה להחמיר ולכך לא התיר לקמן אלא סמדר וכאן לענין מתנה התיר גם הבוסר מהטעם הנ"ל ומ"ש בהל' שמיטה ויובל מכיון שכתב לכשיוציאו ידוע דתחילת חנטתו קאמר וקרוב לזה כתב התוס' יו"ט ז"ל אף שלא הזכיר ההיא דשמיטה ויובל עיין עליו:
+**אשר** מכח זה היה נראה דרבינו קרי לשאר אילנות בוסר דהיינו סמדר לר"י דהכוונה משיתחיל הפרי ליגדל קצת אלא דבענבים שם בוסר היינו שכבר גדל להדיא עד שאינו חסר גדלות אלא בישול והכא בשאר אילנות איירי דהבוסר שלהם היינו כסמדר בענבים והכי מסתברא שהרי בנטע רבעי קאי ואזיל ואתי שפיר נמי ההיא דסוף פרקין דלא התיר אלא סמדר. אי נמי י"ל דרבינו נטה להחמיר ולכך לא התיר לקמן אלא סמדר וכאן לענין מתנה התיר גם הבוסר מהטעם הנ"ל ומ"ש בהל' שמיטה ויובל מכיון שכתב לכשיוציאו ידוע דתחילת חנטתו קאמר וקרוב לזה כתב התוס' יו"ט ז"ל אף שלא הזכיר ההיא דשמיטה ויובל עיין עליו:
 
 
 
@@ -27049,7 +26870,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/10:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/10:2:2)
 
 
-**והנראה**מדברי רבינו דהכל הולך אחר המחשבה ולהחמיר והם דברי הירושלמי שם ומסיק נמי התם ערלה תלוי בדעתו וכיון דהתורה האמינתו וסמכה על דעתו אין לחלק בדבר וכן נראה שהבין מרן בחיבורו אלא שבב"י נמשך כלפי דברי הטור עיין עליו והכי מסתברא דודאי אין אדם נוטע תאנה וגפן לקורות ע"מ שיתקיים כן. שוב ראיתי להר"א ליב ז"ל בפירוש הירושלמי שפי' דהך במשנה סדר נטיעתן היינו לרשב"ג דלרבנן לא בעי הוכחא כלומר דהכל נמשך אחר דעת הנוטע וכיון שרבינו פסק כרבנן לא הוצרך לבאר ודי לו במ"ש דאזלינן אחר מחשבתו ותאנה וגפן דבר ידוע הוא שאין אדם נוטען לדברים אלו:
+**והנראה** מדברי רבינו דהכל הולך אחר המחשבה ולהחמיר והם דברי הירושלמי שם ומסיק נמי התם ערלה תלוי בדעתו וכיון דהתורה האמינתו וסמכה על דעתו אין לחלק בדבר וכן נראה שהבין מרן בחיבורו אלא שבב"י נמשך כלפי דברי הטור עיין עליו והכי מסתברא דודאי אין אדם נוטע תאנה וגפן לקורות ע"מ שיתקיים כן. שוב ראיתי להר"א ליב ז"ל בפירוש הירושלמי שפי' דהך במשנה סדר נטיעתן היינו לרשב"ג דלרבנן לא בעי הוכחא כלומר דהכל נמשך אחר דעת הנוטע וכיון שרבינו פסק כרבנן לא הוצרך לבאר ודי לו במ"ש דאזלינן אחר מחשבתו ותאנה וגפן דבר ידוע הוא שאין אדם נוטען לדברים אלו:
 
 
 
@@ -27101,7 +26922,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/10:17:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/10:17:2)
 
 
-**מפני שצמח**תיבת מפני היא מיותרת ויש למוחקה וכן הגיה מרן ז"ל ופשוט:
+**מפני שצמח** תיבת מפני היא מיותרת ויש למוחקה וכן הגיה מרן ז"ל ופשוט:
 
 
 
@@ -27189,7 +27010,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/11:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/11:15:2)
 
 
-**שהביאו לבית הבחירה**לאו דוקא דהרי פסק לעיל הל' ד' דהוידוי נוהג גם שלא בפני הבית:
+**שהביאו לבית הבחירה** לאו דוקא דהרי פסק לעיל הל' ד' דהוידוי נוהג גם שלא בפני הבית:
 
 
 
@@ -27208,7 +27029,7 @@ Version (He): Friedberg Edition (Segments: 105, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/11:17:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/11:17:2)
 
 
-**אך**קשה לי תרתי חדא דנראה היפך תלמודא דידן שהרי סוף פ"ב דמכות דף י"ט אמר רב אשי כיון דאיכא בכורי הגר דבעי למימר אשר נשבעת לאבותינו ולא מצי אמר לא פסיקא ליה ע"כ וידוע דרב אשי הוא בתרא ומארי דתלמודא ותו דבתוספתא פ"ק [דביכורים] קתני להדיא ר' יהודה אומר אומר כל הגרים כולן מביאין ולא קורין בני קיני חותן משה מביאין וקורין שנא' והיה כי תלך עמנו והיה הטוב וגו' ע"כ הרי דר' יהודה גופיה ס"ל דסתם גרים מביאין ולא קורין עד שזכיתי ומצאתי להתוס' בפ' הספינה דף פ"א שנרגשו מזה והסכימו דההיא דר' יהודה דהירושלמי אינה אלא על בני קני חותן משה ובהכי מסכים עם התוספתא וגמרא דידן וכן מצאתי להרמב"ן ז"ל שם אמנם לרבינו קשה טובא והן אמת דפשט הירושלמי מוכח דסתמא קאמר מ"מ כדי להסכימו עם התוספתא וגמרא דידן ולא ליפלוג ר' יהודה מדידיה אדידיה לא היה לו לפסוק כן ומלבד זה הרי רבינו הקדוש סתם בשתי מקומות דהגר מביא ואינו קורא ואם נאמר דר' יהודה לא אמר אלא על בני קני חותן משה ואתי שפיר סתמיות המשניות דאפשר דגם הם יודו לר' יהודה בבני קיני ולא פליגי הגמרא דידן כלל וכעת צל"ע וכבר ראיתי בשו"ת שי למורא סי' נ"ד ושו"ת שער אפרים ז"ל סי' י"ד שחילקו בין הא דמעשר לההיא דבכורים עיין עליהם גם בס' לחם יהודה ז"ל עמד בדברי רבינו וחילק גם הוא בין בכורים למעשר אך לא נתעורר גם הוא למה שכתבנו וצ"ע ומאי דנראה בדעת רבינו דכיון דבירושלמי יהיב טעמא דר' יהודה מהכתוב דכי אב המון דטעם זה כולל לכל הגרים ואמרו שם שעשו מעשה כר' יהודה אמטו להכי נמשך רבינו אחריו ופסק כן וצ"ע:
+**אך** קשה לי תרתי חדא דנראה היפך תלמודא דידן שהרי סוף פ"ב דמכות דף י"ט אמר רב אשי כיון דאיכא בכורי הגר דבעי למימר אשר נשבעת לאבותינו ולא מצי אמר לא פסיקא ליה ע"כ וידוע דרב אשי הוא בתרא ומארי דתלמודא ותו דבתוספתא פ"ק [דביכורים] קתני להדיא ר' יהודה אומר אומר כל הגרים כולן מביאין ולא קורין בני קיני חותן משה מביאין וקורין שנא' והיה כי תלך עמנו והיה הטוב וגו' ע"כ הרי דר' יהודה גופיה ס"ל דסתם גרים מביאין ולא קורין עד שזכיתי ומצאתי להתוס' בפ' הספינה דף פ"א שנרגשו מזה והסכימו דההיא דר' יהודה דהירושלמי אינה אלא על בני קני חותן משה ובהכי מסכים עם התוספתא וגמרא דידן וכן מצאתי להרמב"ן ז"ל שם אמנם לרבינו קשה טובא והן אמת דפשט הירושלמי מוכח דסתמא קאמר מ"מ כדי להסכימו עם התוספתא וגמרא דידן ולא ליפלוג ר' יהודה מדידיה אדידיה לא היה לו לפסוק כן ומלבד זה הרי רבינו הקדוש סתם בשתי מקומות דהגר מביא ואינו קורא ואם נאמר דר' יהודה לא אמר אלא על בני קני חותן משה ואתי שפיר סתמיות המשניות דאפשר דגם הם יודו לר' יהודה בבני קיני ולא פליגי הגמרא דידן כלל וכעת צל"ע וכבר ראיתי בשו"ת שי למורא סי' נ"ד ושו"ת שער אפרים ז"ל סי' י"ד שחילקו בין הא דמעשר לההיא דבכורים עיין עליהם גם בס' לחם יהודה ז"ל עמד בדברי רבינו וחילק גם הוא בין בכורים למעשר אך לא נתעורר גם הוא למה שכתבנו וצ"ע ומאי דנראה בדעת רבינו דכיון דבירושלמי יהיב טעמא דר' יהודה מהכתוב דכי אב המון דטעם זה כולל לכל הגרים ואמרו שם שעשו מעשה כר' יהודה אמטו להכי נמשך רבינו אחריו ופסק כן וצ"ע:
 
 
 
@@ -27339,7 +27160,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/1:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/1:15:2)
 
 
-**אבל צריך מזה**בנוסח אחר כתב יד אבל צריך להפריש מזה:
+**אבל צריך מזה** בנוסח אחר כתב יד אבל צריך להפריש מזה:
 
 
 
@@ -27358,7 +27179,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/1:16:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/1:16:2)
 
 
-**ומה**שאין מברכין על הפרשת מתנות דזרוע לחיים וקיבה עיין להכנסת הגדולה יו"ד סי' ס"א ויתבאר בהלכות בכורים בע"ה:
+**ומה** שאין מברכין על הפרשת מתנות דזרוע לחיים וקיבה עיין להכנסת הגדולה יו"ד סי' ס"א ויתבאר בהלכות בכורים בע"ה:
 
 
 
@@ -27540,7 +27361,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/4:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/4:10:2)
 
 
-**והחנות קובעת כבית**בנוסח אחר כתב יד כבית נמחק:
+**והחנות קובעת כבית** בנוסח אחר כתב יד כבית נמחק:
 
 
 
@@ -27570,7 +27391,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/4:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/4:15:2)
 
 
-**אבל אם עלה לראש התאנה וכו'**מסיים בירושלמי ובלבד שלא יורידם לארץ ואפשר שלכוונה זו סיים רבינו שאין אויר חצר קובע:
+**אבל אם עלה לראש התאנה וכו'** מסיים בירושלמי ובלבד שלא יורידם לארץ ואפשר שלכוונה זו סיים רבינו שאין אויר חצר קובע:
 
 
 
@@ -27603,7 +27424,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/5:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/5:1:2)
 
 
-**ומאימתי יקבעו משיתן את הדמים אע"פ שלא משך**הנה רבינו בריש פ"ב פסק דהלוקח אחר שנגמרה מלאכתן אין חיובו אלא מדבריהם אבל אם נגמרו ביד הלוקח חייב לעשר מן התורה והשתא במאי איירי הכא אי בנגמרו ביד לוקח דהיינו שכשלקחן עדיין לא נגמרו אם כן איך כתב דמשנתן הדמים נקבעו הא כל עוד שלא נגמרו אין שייך בהם שום קביעות כמ"ש בריש פ"ג ואי בנגמרו ביד מוכר דנמצא דאין חיוב הלוקח אלא מדבריהם איך כתב רבינו דנקבעו מדבריהם דזה הוי כמו גזרה לגזרה והר"ש והרע"ב ז"ל נחלקו בפירושא דמתני' עיין להתוס' יו"ט שם ולדעת רבינו ז"ל י"ל דלעולם שנגמרה מלאכתן ביד מוכר ועם כל זה חילקו ז"ל בהם בין קבע לעראי דכל דתקון וכו' וכן מתבאר מדברי רבינו פ"ג הל' ד' עיי"ש:
+**ומאימתי יקבעו משיתן את הדמים אע"פ שלא משך** הנה רבינו בריש פ"ב פסק דהלוקח אחר שנגמרה מלאכתן אין חיובו אלא מדבריהם אבל אם נגמרו ביד הלוקח חייב לעשר מן התורה והשתא במאי איירי הכא אי בנגמרו ביד לוקח דהיינו שכשלקחן עדיין לא נגמרו אם כן איך כתב דמשנתן הדמים נקבעו הא כל עוד שלא נגמרו אין שייך בהם שום קביעות כמ"ש בריש פ"ג ואי בנגמרו ביד מוכר דנמצא דאין חיוב הלוקח אלא מדבריהם איך כתב רבינו דנקבעו מדבריהם דזה הוי כמו גזרה לגזרה והר"ש והרע"ב ז"ל נחלקו בפירושא דמתני' עיין להתוס' יו"ט שם ולדעת רבינו ז"ל י"ל דלעולם שנגמרה מלאכתן ביד מוכר ועם כל זה חילקו ז"ל בהם בין קבע לעראי דכל דתקון וכו' וכן מתבאר מדברי רבינו פ"ג הל' ד' עיי"ש:
 
 
 
@@ -27644,7 +27465,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/5:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/5:9:2)
 
 
-**בין בתלושין וכו'**נתבאר בפ' הפועלים. ומ"ש בספרי רבינו
+**בין בתלושין וכו'** נתבאר בפ' הפועלים. ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on Tithes 5:9:3
@@ -27652,7 +27473,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/5:9:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/5:9:3)
 
 
-**כגון שהתנה עמהם הפועל**אין הלשון מכוון ונראה שהוא טעות סופר וצ"ל כגון שהתנה עם הפועל אי נמי שהתנה עמו הפועל. ומ"ש
+**כגון שהתנה עמהם הפועל** אין הלשון מכוון ונראה שהוא טעות סופר וצ"ל כגון שהתנה עם הפועל אי נמי שהתנה עמו הפועל. ומ"ש
 
 
 ###### Maaseh Rokeach on Tithes 5:9:4
@@ -27660,7 +27481,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/5:9:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/5:9:4)
 
 
-**או שיאכל בנו בשכרו**רש"י ז"ל פי' בשכר פעולת האב והתו' הקשו עליו ופירשו דהיינו תחתיו ע"כ. אך פשט הלשון נראה כדברי רש"י וכן משמע שמפרש רבינו:
+**או שיאכל בנו בשכרו** רש"י ז"ל פי' בשכר פעולת האב והתו' הקשו עליו ופירשו דהיינו תחתיו ע"כ. אך פשט הלשון נראה כדברי רש"י וכן משמע שמפרש רבינו:
 
 
 
@@ -27701,7 +27522,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/5:23:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/5:23:2)
 
 
-**ואם הניחן לאחר השבת ה"ז גומרן**מהירושלמי ובבלי סוף פרק המביא יין ותירץ דרבינו גריס איפכא לא כשאמר ר' אליעזר יגמור ימתין למוצאי שבת ויגמור אלא בשבת עצמה יגמור ומינה נשמע לרבי יהושע וכו' ע"כ. והדברים תמוהים דא"כ לא מתרץ תלמודא מידי למ"ש לו דאדמוקים לדר"א דשבת קבעה אף בדבר שלא נגמרה מלאכתו פריך ליה ממתני' דהיה אוכל באשכול ונכנס מגינה לחצר ר' אליעזר אומר יגמור ר' יהושע אומר לא יגמור חשכה בלילי שבת ר' אליעזר אומר יגמור ר' יהושע אומר לא יגמור ומתרץ התם כדקתני טעמא ר' נתן אומר לא כשאמר ר"א יגמור בשבת יגמור אלא ממתין למוצאי שבת ויגמור ע"כ. ואי גרסינן איפכא אכתי קושית התלמוד במקומה עומדת. הן אמת שקושיא זו תפול על דברי רבינו בפירוש המשנה שנראה מדבריו להדיא שהיה גורס בדר"א גבי שבת לא יגמור שהרי כתב דמאמר ר"י יגמור ר"ל שיניחנו עד מוצאי שבת וישלים אכילתו וכו' ומינה דבדר"א היה גורס לא יגמור וכן היא הגירסא שם אמנם הר"ש לא היה גורס כן אלא כגירסתינו דבשניהם ר"א אומר יגמור ור"י אומר לא יגמור ולגירסת רבינו שם אין מקום לסוגיא דפרק המביא דלא פריך מידי.
+**ואם הניחן לאחר השבת ה"ז גומרן** מהירושלמי ובבלי סוף פרק המביא יין ותירץ דרבינו גריס איפכא לא כשאמר ר' אליעזר יגמור ימתין למוצאי שבת ויגמור אלא בשבת עצמה יגמור ומינה נשמע לרבי יהושע וכו' ע"כ. והדברים תמוהים דא"כ לא מתרץ תלמודא מידי למ"ש לו דאדמוקים לדר"א דשבת קבעה אף בדבר שלא נגמרה מלאכתו פריך ליה ממתני' דהיה אוכל באשכול ונכנס מגינה לחצר ר' אליעזר אומר יגמור ר' יהושע אומר לא יגמור חשכה בלילי שבת ר' אליעזר אומר יגמור ר' יהושע אומר לא יגמור ומתרץ התם כדקתני טעמא ר' נתן אומר לא כשאמר ר"א יגמור בשבת יגמור אלא ממתין למוצאי שבת ויגמור ע"כ. ואי גרסינן איפכא אכתי קושית התלמוד במקומה עומדת. הן אמת שקושיא זו תפול על דברי רבינו בפירוש המשנה שנראה מדבריו להדיא שהיה גורס בדר"א גבי שבת לא יגמור שהרי כתב דמאמר ר"י יגמור ר"ל שיניחנו עד מוצאי שבת וישלים אכילתו וכו' ומינה דבדר"א היה גורס לא יגמור וכן היא הגירסא שם אמנם הר"ש לא היה גורס כן אלא כגירסתינו דבשניהם ר"א אומר יגמור ור"י אומר לא יגמור ולגירסת רבינו שם אין מקום לסוגיא דפרק המביא דלא פריך מידי.
 
 
 ###### Maaseh Rokeach on Tithes 5:23:3
@@ -27709,7 +27530,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/5:23:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/5:23:3)
 
 
-**אשר**על כן נראה לענ"ד דהכי פירושא דגמרא לדעת רבינו כפי דברי מרן ז"ל דכיון דחזינן לר' נתן דמחלק בדר' אליעזר בין חצר לשבת דבחצר בעינן שיצא ממנו כדי שיותר לו לגמרי ובשבת אינו כן אלא דאף בשבת מותר לגמרו מוכרחים אנו לומר שיש לחלק ביניהם דבחצר כיון דאפשר לו לצאת מן החצר לגינה לא שרינן ליה לאכול במקום שקובע משא"כ בשבת שאין לו בית מנוס התירה לו להדיא לגמור. אי נמי י"ל דבחצר הוא גרם לעצמו ע"י מעשה שעשה לצאת מהגינה ולהכניס לחצר משא"כ בשבת שהתחיל לאכול ולפי תומו חשכה עליו לכך התירו לו לגמור כיון שהתחיל בהיתר אך לדברי רבינו בפירוש המשנה עדיין קשה טובא ועיין בהמל"מ ומהרי"ח ז"ל פלפל הרבה בלשון זה וכתב כמה דרכים בדברי רבינו וחלק על מרן ז"ל ורוב דבריו בגמרא הביאם הים של שלמה ז"ל שם והנראה לענ"ד כתבתי:
+**אשר** על כן נראה לענ"ד דהכי פירושא דגמרא לדעת רבינו כפי דברי מרן ז"ל דכיון דחזינן לר' נתן דמחלק בדר' אליעזר בין חצר לשבת דבחצר בעינן שיצא ממנו כדי שיותר לו לגמרי ובשבת אינו כן אלא דאף בשבת מותר לגמרו מוכרחים אנו לומר שיש לחלק ביניהם דבחצר כיון דאפשר לו לצאת מן החצר לגינה לא שרינן ליה לאכול במקום שקובע משא"כ בשבת שאין לו בית מנוס התירה לו להדיא לגמור. אי נמי י"ל דבחצר הוא גרם לעצמו ע"י מעשה שעשה לצאת מהגינה ולהכניס לחצר משא"כ בשבת שהתחיל לאכול ולפי תומו חשכה עליו לכך התירו לו לגמור כיון שהתחיל בהיתר אך לדברי רבינו בפירוש המשנה עדיין קשה טובא ועיין בהמל"מ ומהרי"ח ז"ל פלפל הרבה בלשון זה וכתב כמה דרכים בדברי רבינו וחלק על מרן ז"ל ורוב דבריו בגמרא הביאם הים של שלמה ז"ל שם והנראה לענ"ד כתבתי:
 
 
 
@@ -27786,7 +27607,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/6:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/6:10:2)
 
 
-**אמנם**רבינו שהוסיף בהל' בכורים או מכרן משמע דאף דקמשתרשי ליה פטור ונראה היפך סתם תלמודא דהא ודאי אין לך משתרשי ליה כמו מכרן שהרי נהנה בדמיהם ותו קשה דכיון דדברי ר"ח הם המזיק מתנות כהונה או שאכלן דהיינו באופן דלא משתרשי ליה מעתה למה הוסיף או שמכרן עד שמצאתי להר"ן ז"ל שחלק על התוס' מכח מתני' דהתם לא הספיק ליתנו עד שצבעו פטור משום דקנייה בשינוי והו"ל כמזיק מתנות כהונה או שאכלן והתם ודאי הא משתרשי ליה אלא הכי תרצתא דמילתא שכל שנתכוון ליקח מתנות כהונה לעצמו וכו' אינו משלם אע"ג שמשתרשי ליה שהרי הפקיע מצותו וחיוב ממון אין כאן לפי שאין לו תובעים אבל אנסו בית המלך את גרנו בחובו כיון שלא הפקיע מצותו ומשתרשי ליה עדיין מצותו עליו דמה לי הן מה לי דמיהן ע"כ. וקיים דבריו רש"ל ז"ל שם מעתה הנה מקום לדברי רבינו דכיון שהוא הפקיע מצותו בין ע"י אכילה בין ע"י מכירה והו"ל ממון שאין לו תובעים אף דמשתרש ליה הוא פטור וכדברי הר"ן ז"ל וכן מצאתי להרב תורת חיים ז"ל:
+**אמנם** רבינו שהוסיף בהל' בכורים או מכרן משמע דאף דקמשתרשי ליה פטור ונראה היפך סתם תלמודא דהא ודאי אין לך משתרשי ליה כמו מכרן שהרי נהנה בדמיהם ותו קשה דכיון דדברי ר"ח הם המזיק מתנות כהונה או שאכלן דהיינו באופן דלא משתרשי ליה מעתה למה הוסיף או שמכרן עד שמצאתי להר"ן ז"ל שחלק על התוס' מכח מתני' דהתם לא הספיק ליתנו עד שצבעו פטור משום דקנייה בשינוי והו"ל כמזיק מתנות כהונה או שאכלן והתם ודאי הא משתרשי ליה אלא הכי תרצתא דמילתא שכל שנתכוון ליקח מתנות כהונה לעצמו וכו' אינו משלם אע"ג שמשתרשי ליה שהרי הפקיע מצותו וחיוב ממון אין כאן לפי שאין לו תובעים אבל אנסו בית המלך את גרנו בחובו כיון שלא הפקיע מצותו ומשתרשי ליה עדיין מצותו עליו דמה לי הן מה לי דמיהן ע"כ. וקיים דבריו רש"ל ז"ל שם מעתה הנה מקום לדברי רבינו דכיון שהוא הפקיע מצותו בין ע"י אכילה בין ע"י מכירה והו"ל ממון שאין לו תובעים אף דמשתרש ליה הוא פטור וכדברי הר"ן ז"ל וכן מצאתי להרב תורת חיים ז"ל:
 
 
 
@@ -27860,7 +27681,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/7:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/7:1:2)
 
 
-**אך**יש להקשות ממ"ש רבינו פי"ב דנזקי ממון הל' ז' בור של שני שותפין ועבר הראשון ולא כסהו השני ולא כסהו הראשון חייב עד שימסור דליו לשני משמסר דליו לשני לדלות ממנו נפטר הראשון ונתחייב השני לכסות ע"כ. ומתבאר בגמרא בב"ק דף נ"א דזה אתי כר' אליעזר בן יעקב דס"ל דבדאורייתא יש ברירה ורבינו שפוסק דאין ברירה הו"ל לפסוק כרבנן דכיון שהניחו משתמש פטור כדאיתא התם. תו קשה על רבינו דבפ"ד דאיסורי מזבח הל' י"ז פסק דשני שותפין שחלקו זה לקח עשרה טלאים וזה לקח תשעה וכלב אחד שעם הכלב מותרים אבל העשרה שכנגדו אם יש אחד מהם דמיו כדמי הכלב או יותר על דמי הכלב מוציאו מן העשרה כנגד הכלב ויהיה מחירו ושארן מותרים ואם כל אחד ואחד מהם דמיו פחותים מדמי הכלב הרי העשרה כולם אסורים ע"כ וזה ודאי כמ"ד יש ברירה דהכי הקשו בגמרא דבכורות פרק מעשר בהמה (בכורות דף נ"ז) ואי אמרת יש ברירה ליברור חד מנייהו לבהדי כלב ולישקול והנך לישתרי א"ר אשי אי דשוו כולהו להדדי ה"נ הכי במאי עסקינן דלא שוו וכו' ע"כ וזו היא כוונת מ"ש בשלהי תמורה וכמ"ש התוס' שם.
+**אך** יש להקשות ממ"ש רבינו פי"ב דנזקי ממון הל' ז' בור של שני שותפין ועבר הראשון ולא כסהו השני ולא כסהו הראשון חייב עד שימסור דליו לשני משמסר דליו לשני לדלות ממנו נפטר הראשון ונתחייב השני לכסות ע"כ. ומתבאר בגמרא בב"ק דף נ"א דזה אתי כר' אליעזר בן יעקב דס"ל דבדאורייתא יש ברירה ורבינו שפוסק דאין ברירה הו"ל לפסוק כרבנן דכיון שהניחו משתמש פטור כדאיתא התם. תו קשה על רבינו דבפ"ד דאיסורי מזבח הל' י"ז פסק דשני שותפין שחלקו זה לקח עשרה טלאים וזה לקח תשעה וכלב אחד שעם הכלב מותרים אבל העשרה שכנגדו אם יש אחד מהם דמיו כדמי הכלב או יותר על דמי הכלב מוציאו מן העשרה כנגד הכלב ויהיה מחירו ושארן מותרים ואם כל אחד ואחד מהם דמיו פחותים מדמי הכלב הרי העשרה כולם אסורים ע"כ וזה ודאי כמ"ד יש ברירה דהכי הקשו בגמרא דבכורות פרק מעשר בהמה (בכורות דף נ"ז) ואי אמרת יש ברירה ליברור חד מנייהו לבהדי כלב ולישקול והנך לישתרי א"ר אשי אי דשוו כולהו להדדי ה"נ הכי במאי עסקינן דלא שוו וכו' ע"כ וזו היא כוונת מ"ש בשלהי תמורה וכמ"ש התוס' שם.
 
 
 ###### Maaseh Rokeach on Tithes 7:1:3
@@ -27868,7 +27689,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/7:1:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/7:1:3)
 
 
-**והנה**ראיתי למהרש"ל ז"ל בים של שלמה פ"ה דבב"ק אמתני' דבור וכו' שהעמיק הרחיב בזה השורש עם הפוסקים ז"ל ועמד בקושיא זו על רבינו והניחה בצ"ע וכתב עליו שהיא שגגה שיצאה מלפני השליט עיי"ש. גם בס' דינא דחיי ז"ל עשין פ"ב דף ק' עמד גם בקושיא זו אף שלא הזכיר דברי מהרש"ל כלל ונדחק בה דקושיית הש"ס היא אפילו למ"ד אין ברירה וכו' והכא משום דהוו גופין מוחלקין וכו' ע"כ.
+**והנה** ראיתי למהרש"ל ז"ל בים של שלמה פ"ה דבב"ק אמתני' דבור וכו' שהעמיק הרחיב בזה השורש עם הפוסקים ז"ל ועמד בקושיא זו על רבינו והניחה בצ"ע וכתב עליו שהיא שגגה שיצאה מלפני השליט עיי"ש. גם בס' דינא דחיי ז"ל עשין פ"ב דף ק' עמד גם בקושיא זו אף שלא הזכיר דברי מהרש"ל כלל ונדחק בה דקושיית הש"ס היא אפילו למ"ד אין ברירה וכו' והכא משום דהוו גופין מוחלקין וכו' ע"כ.
 
 
 ###### Maaseh Rokeach on Tithes 7:1:4
@@ -27876,7 +27697,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/7:1:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/7:1:4)
 
 
-**ואני**הצעיר עם כי אין בביתי לחם ולא שמלה נראה לענ"ד דהדברים פשוטים ונכונים ותמיהני על הרבנים הנ"ל איך לא השגיחו בדברי התוס' שם בשלהי תמורה שכתבו בשם מוהרמ"ד ז"ל כלל גדול בדין זה דודאי כל דבר שהוברר האיסור מתחילה ואח"כ נתערב בהיתר לא סמכינן אברירה כיון שתערובתו היה באיסור אבל הני תערובתו בהיתר כי האיסור לא היה מבורר קודם תערובתו ולאחר התערובת נולד האיסור אז סמכינן אברירה ע"כ. הרי דלא שייך ברירה אלא כשהאיסור קודם התערובת משא"כ כאן שע"י התערובת נולד האיסור. ועם כי יש לטעות בדברי התוס' הנ"ל מדלא הקשו על ר"ת דסלקי מיניה דגם הוא אזיל בשיטתו של רבינו דבדאורייתא אין ברירה אלא הקשו סתמא מ"מ האמת עד לעצמו דזו היא שיטת רבינו זלה"ה וכן זכיתי ומצאתי שנראה שכן הבין התוס' יו"ט ז"ל ונוסף גם הוא הרב חיים אבועלפיה ז"ל בס' עץ החיים פרשת כי תצא דף קכ"ה ולאידך קושיא כבר תירץ הרב דינא דחיי ז"ל בדברי הר"ן ז"ל בריש פ' השותפין בשם הרמב"ן ז"ל והיא מעין דברי הר"ן שהזכרנו לעיל שכתב לקמיה עיי"ש ושבח להשי"ת שזכינו להעלות כל דברי רבינו על שלחן מלכים ע"פ האמת והצדק:
+**ואני** הצעיר עם כי אין בביתי לחם ולא שמלה נראה לענ"ד דהדברים פשוטים ונכונים ותמיהני על הרבנים הנ"ל איך לא השגיחו בדברי התוס' שם בשלהי תמורה שכתבו בשם מוהרמ"ד ז"ל כלל גדול בדין זה דודאי כל דבר שהוברר האיסור מתחילה ואח"כ נתערב בהיתר לא סמכינן אברירה כיון שתערובתו היה באיסור אבל הני תערובתו בהיתר כי האיסור לא היה מבורר קודם תערובתו ולאחר התערובת נולד האיסור אז סמכינן אברירה ע"כ. הרי דלא שייך ברירה אלא כשהאיסור קודם התערובת משא"כ כאן שע"י התערובת נולד האיסור. ועם כי יש לטעות בדברי התוס' הנ"ל מדלא הקשו על ר"ת דסלקי מיניה דגם הוא אזיל בשיטתו של רבינו דבדאורייתא אין ברירה אלא הקשו סתמא מ"מ האמת עד לעצמו דזו היא שיטת רבינו זלה"ה וכן זכיתי ומצאתי שנראה שכן הבין התוס' יו"ט ז"ל ונוסף גם הוא הרב חיים אבועלפיה ז"ל בס' עץ החיים פרשת כי תצא דף קכ"ה ולאידך קושיא כבר תירץ הרב דינא דחיי ז"ל בדברי הר"ן ז"ל בריש פ' השותפין בשם הרמב"ן ז"ל והיא מעין דברי הר"ן שהזכרנו לעיל שכתב לקמיה עיי"ש ושבח להשי"ת שזכינו להעלות כל דברי רבינו על שלחן מלכים ע"פ האמת והצדק:
 
 
 
@@ -27917,7 +27738,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/7:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/7:5:2)
 
 
-**והן**אמת שכן נראה מדברי התוס' ז"ל שם ובב"מ ובבכורות שלא הזכירו אלא אינך האמנם רש"י ז"ל שם הזכיר שם באותו מקום אינך דפרק הנזיקין דמציאת חרש שוטה וקטן ומצודות ועני המנקף וכו' אשר לפי דבריו צדקו דברי מרן ז"ל אלא שקיצר בדבריו מפני שסמך על המעיין כמבואר גם החילוק שיש בין אינך תרתי לאינך כולהו נראה שהוא מבואר דלא אמרינן עשו את שאינו זוכה כזוכה אלא במציאות דבעידנא דזכי הא זכי נמי האיך דהיינו שיש שייכות וטעם לזכיה זו משא"כ כשקדם זה לזה לא אמרינן הכי דגבי בכור בעידנא דיהב ליה להכהן הספק בההיא שעתא גופיה זכי האיך באחר דהיינו חליפין כמ"ש רש"י והתוס' וכן גבי פועל בעידנא דזכי האב בחלק השדה בההיא שעתא אנו מזכין לבן בלקט שכחה ופאה (ועוד משום דעניים גופייהו ניחא להו בהכי כמ"ש התוס' ז"ל בבכורות) משא"כ במלוה מעות דבעידנא דהלוום אכתי לא מצי זכי הכהן ולא העני בחלקו דהיא גופא התקנה שתיקנו לתועלת הכהנים והעניים להחיותן בזמן שאין המתנות מצויות בהא לא אמרינן שעשו את שאינו זוכה כזוכה דאין כאן כי אם תקנה גרידא והיינו טעמא דבהנהו דבפ' הניזקין דלא פסקינן כר"י משום דאין הדבר תלוי באחר כלל כי אם באדם לבדו וכעין תירוץ זה של מרן ז"ל תירץ הפר"ח יו"ד סי' ס"א ס"ק ל"א וספר לחם יהודה וספר בתי כהונה ז"ל אלא שהעמיק הרחיב בדבר אמנם במה שאנו מסבירים החילוק הנ"ל בהטעם האמור יתיישב הכל דכיון דשמואל לא פסק כוותיה דרב אלא בההיא דפועל אין לו לפסוק אלא דומיא דידיה ומכ"ש דאינך דפרק הניזקין אמרו עליהם בפ' כל הגט דיחידאה היא ומינה אנו למדין דודאי לית הלכתא כוותיה דר"י בהנהו ועם האמור ניחא לן מ"ש הרב בתי כהונה על רבינו דהיכי פסק דלא כר"י הא קי"ל בפ' מי שהוציאוהו (עירובין דף מ"ו) דהלכה כר"י אפילו מחביריו עיי"ש ואין זה קושיא דכיון שבגמרא העידו דיחידאה הוא דהיינו בההיא דפ' הניזקין כנ"ל מעתה נפל הכלל בזו דהכי קים להו לסתם תלמודא דבהנהו אין הלכה כר"י וכההיא דאמר רבא בפ' כל פסולי המוקדשין אין הלכה כר"י ופריך פשיטא ומתרץ משום דסד"א ר"י נימוקו עמו קמ"ל:
+**והן** אמת שכן נראה מדברי התוס' ז"ל שם ובב"מ ובבכורות שלא הזכירו אלא אינך האמנם רש"י ז"ל שם הזכיר שם באותו מקום אינך דפרק הנזיקין דמציאת חרש שוטה וקטן ומצודות ועני המנקף וכו' אשר לפי דבריו צדקו דברי מרן ז"ל אלא שקיצר בדבריו מפני שסמך על המעיין כמבואר גם החילוק שיש בין אינך תרתי לאינך כולהו נראה שהוא מבואר דלא אמרינן עשו את שאינו זוכה כזוכה אלא במציאות דבעידנא דזכי הא זכי נמי האיך דהיינו שיש שייכות וטעם לזכיה זו משא"כ כשקדם זה לזה לא אמרינן הכי דגבי בכור בעידנא דיהב ליה להכהן הספק בההיא שעתא גופיה זכי האיך באחר דהיינו חליפין כמ"ש רש"י והתוס' וכן גבי פועל בעידנא דזכי האב בחלק השדה בההיא שעתא אנו מזכין לבן בלקט שכחה ופאה (ועוד משום דעניים גופייהו ניחא להו בהכי כמ"ש התוס' ז"ל בבכורות) משא"כ במלוה מעות דבעידנא דהלוום אכתי לא מצי זכי הכהן ולא העני בחלקו דהיא גופא התקנה שתיקנו לתועלת הכהנים והעניים להחיותן בזמן שאין המתנות מצויות בהא לא אמרינן שעשו את שאינו זוכה כזוכה דאין כאן כי אם תקנה גרידא והיינו טעמא דבהנהו דבפ' הניזקין דלא פסקינן כר"י משום דאין הדבר תלוי באחר כלל כי אם באדם לבדו וכעין תירוץ זה של מרן ז"ל תירץ הפר"ח יו"ד סי' ס"א ס"ק ל"א וספר לחם יהודה וספר בתי כהונה ז"ל אלא שהעמיק הרחיב בדבר אמנם במה שאנו מסבירים החילוק הנ"ל בהטעם האמור יתיישב הכל דכיון דשמואל לא פסק כוותיה דרב אלא בההיא דפועל אין לו לפסוק אלא דומיא דידיה ומכ"ש דאינך דפרק הניזקין אמרו עליהם בפ' כל הגט דיחידאה היא ומינה אנו למדין דודאי לית הלכתא כוותיה דר"י בהנהו ועם האמור ניחא לן מ"ש הרב בתי כהונה על רבינו דהיכי פסק דלא כר"י הא קי"ל בפ' מי שהוציאוהו (עירובין דף מ"ו) דהלכה כר"י אפילו מחביריו עיי"ש ואין זה קושיא דכיון שבגמרא העידו דיחידאה הוא דהיינו בההיא דפ' הניזקין כנ"ל מעתה נפל הכלל בזו דהכי קים להו לסתם תלמודא דבהנהו אין הלכה כר"י וכההיא דאמר רבא בפ' כל פסולי המוקדשין אין הלכה כר"י ופריך פשיטא ומתרץ משום דסד"א ר"י נימוקו עמו קמ"ל:
 
 
 
@@ -27980,7 +27801,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/7:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/7:11:2)
 
 
-**עוד**אפשר לומר עם מ"ש התוס' בב"מ דף ק"ב ד"ה ובא מעשה וכו' דלר' יוסי דפליג אר' מאיר וס"ל תפוס לשון אחרון היינו במפרש ואינו סותר דבריו הראשונים כגון הרי עלי מנחה מן השעורים אי נמי הריני נזיר מן הגרוגרות אבל בסותר דבריו הראשונים כגון ההיא דמשכיר בי"ב זהב לשנה מדינר זהב לחדש אז מספקא לן בדר"י אי תפוס לשון ראשון אי לשון אחרון לשמואל ובאינן סותרין כגון ההיא דתמורה אז תפוס לשון שניהם וכו' ע"כ. וכ"כ בב"ב דף ק"ה וכיון שכן בהא דמעשרות לר"י לא דמיא לההיא דתמורה דהתם יכול לקיים דברי שניהם דאף שאמר תחילה ה"ז תמורת עולה שייך עלה נמי תמורת שלמים לדמיה כדאיתא התם משא"כ בהא דמעשרות דתיכף שאמר מעושרות זו בזו הרי נפטרה מן המעשרות וכשאמר אח"כ ושל זו בזו א"א דהו"ל מן הפטור על החיוב ולכך על כרחין לומר תפוס לשון ראשון אף לר"י ולא דמיא לההיא די"ב דינרים לשנה ודו"ק ועם כי ידעתי שהכל הוא דחוק מ"מ הסברא מסייעתו דאי ר"י פליג עלא דהך מתני' לא הו"ל לרבינו הקדוש למתנייה סתמא ובפרט דהלכה כר"י דאפי' נגד רבים דנימוקו עמו כנ"ל גם ידוע דהרע"ב ז"ל פירש הך מתני' משום דאין מפרישין מן הפטור על החיוב וגם הר"ש ז"ל פי' כן ושוב הביא הירושלמי הנ"ל נראה דס"ל דהא והא איתא וק"ל:
+**עוד** אפשר לומר עם מ"ש התוס' בב"מ דף ק"ב ד"ה ובא מעשה וכו' דלר' יוסי דפליג אר' מאיר וס"ל תפוס לשון אחרון היינו במפרש ואינו סותר דבריו הראשונים כגון הרי עלי מנחה מן השעורים אי נמי הריני נזיר מן הגרוגרות אבל בסותר דבריו הראשונים כגון ההיא דמשכיר בי"ב זהב לשנה מדינר זהב לחדש אז מספקא לן בדר"י אי תפוס לשון ראשון אי לשון אחרון לשמואל ובאינן סותרין כגון ההיא דתמורה אז תפוס לשון שניהם וכו' ע"כ. וכ"כ בב"ב דף ק"ה וכיון שכן בהא דמעשרות לר"י לא דמיא לההיא דתמורה דהתם יכול לקיים דברי שניהם דאף שאמר תחילה ה"ז תמורת עולה שייך עלה נמי תמורת שלמים לדמיה כדאיתא התם משא"כ בהא דמעשרות דתיכף שאמר מעושרות זו בזו הרי נפטרה מן המעשרות וכשאמר אח"כ ושל זו בזו א"א דהו"ל מן הפטור על החיוב ולכך על כרחין לומר תפוס לשון ראשון אף לר"י ולא דמיא לההיא די"ב דינרים לשנה ודו"ק ועם כי ידעתי שהכל הוא דחוק מ"מ הסברא מסייעתו דאי ר"י פליג עלא דהך מתני' לא הו"ל לרבינו הקדוש למתנייה סתמא ובפרט דהלכה כר"י דאפי' נגד רבים דנימוקו עמו כנ"ל גם ידוע דהרע"ב ז"ל פירש הך מתני' משום דאין מפרישין מן הפטור על החיוב וגם הר"ש ז"ל פי' כן ושוב הביא הירושלמי הנ"ל נראה דס"ל דהא והא איתא וק"ל:
 
 
 
@@ -28126,7 +27947,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/10:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/10:2:2)
 
 
-**אפילו נכנס**בנ"א כת"י אפילו כינסם באותו היום:
+**אפילו נכנס** בנ"א כת"י אפילו כינסם באותו היום:
 
 
 
@@ -28178,7 +27999,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/10:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/10:11:2)
 
 
-**וצ"ל**דרבינו לא חילק בין לנין לאינן לנין משום דפסק כר' יוסי דבעניים ע"ה איירי מתני' ולכך סתם ולדידיה אין חילוק בין לנין לאינן לנין ותדע עוד דבעירובין שם תנן ארבעה דברים פטרו במחנה ופטורים מן הדמאי ובגמרא מייתי סייעתא מהך מתני' דמאכילין את העניים דמאי ואת האכסניא דמאי ומדלא חילקו שום חילוק בגמרא משמע דבין לנין בין אינן לנין קאמר וכן פסק רבינו פ"ו דהלכות מלכים הל' י"ג גם מההיא גופיה יש להוכיח דאכסניא דקתני הם ישראלים ובהכי ניחא קצת לדברי רבינו:
+**וצ"ל** דרבינו לא חילק בין לנין לאינן לנין משום דפסק כר' יוסי דבעניים ע"ה איירי מתני' ולכך סתם ולדידיה אין חילוק בין לנין לאינן לנין ותדע עוד דבעירובין שם תנן ארבעה דברים פטרו במחנה ופטורים מן הדמאי ובגמרא מייתי סייעתא מהך מתני' דמאכילין את העניים דמאי ואת האכסניא דמאי ומדלא חילקו שום חילוק בגמרא משמע דבין לנין בין אינן לנין קאמר וכן פסק רבינו פ"ו דהלכות מלכים הל' י"ג גם מההיא גופיה יש להוכיח דאכסניא דקתני הם ישראלים ובהכי ניחא קצת לדברי רבינו:
 
 
 
@@ -28233,7 +28054,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/11:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/11:12:2)
 
 
-**ומ"ש**בספרי רבינו
+**ומ"ש** בספרי רבינו
 
 
 ###### Maaseh Rokeach on Tithes 11:12:3
@@ -28241,7 +28062,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/11:12:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/11:12:3)
 
 
-**להחליף של זה**בנוסח אחר כתב יד מוסיף לזה. ומ"ש
+**להחליף של זה** בנוסח אחר כתב יד מוסיף לזה. ומ"ש
 
 
 ###### Maaseh Rokeach on Tithes 11:12:4
@@ -28249,7 +28070,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/11:12:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/11:12:4)
 
 
-**חושש משום מעשרות**בנ"א כת"י מוסיף לפיכך מעשר מה שיטול ממנה. ומ"ש
+**חושש משום מעשרות** בנ"א כת"י מוסיף לפיכך מעשר מה שיטול ממנה. ומ"ש
 
 
 ###### Maaseh Rokeach on Tithes 11:12:5
@@ -28257,7 +28078,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/11:12:5](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/11:12:5)
 
 
-**אסור**בנ"א כ"י מוסיף הכלי.
+**אסור** בנ"א כ"י מוסיף הכלי.
 
 
 ###### Maaseh Rokeach on Tithes 11:12:6
@@ -28265,7 +28086,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/11:12:6](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/11:12:6)
 
 
-**ויש**עוד לדקדק בדברי רבינו שכתב
+**ויש** עוד לדקדק בדברי רבינו שכתב
 
 
 ###### Maaseh Rokeach on Tithes 11:12:7
@@ -28273,7 +28094,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/11:12:7](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/11:12:7)
 
 
-**שמא השאור מספיחי שביעית הוא**דידוע דספיחי שביעית אין איסורן אלא מדרבנן כמ"ש רבינו [בהל' מאכלות אסורות] פי"ד הל' י"ז וכיון שכן הו"ל כעין גזרה לגזרה אכן י"ל דאפשר דהוו מדאורייתא כמו שמשמע מדברי רבינו רפ"ד דשמטה ויובל:
+**שמא השאור מספיחי שביעית הוא** דידוע דספיחי שביעית אין איסורן אלא מדרבנן כמ"ש רבינו [בהל' מאכלות אסורות] פי"ד הל' י"ז וכיון שכן הו"ל כעין גזרה לגזרה אכן י"ל דאפשר דהוו מדאורייתא כמו שמשמע מדברי רבינו רפ"ד דשמטה ויובל:
 
 
 
@@ -28328,7 +28149,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/12:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/12:3:2)
 
 
-**עד שיעשה**בנוסח אחר כתב יד עד שיעשר ופשוט:
+**עד שיעשה** בנוסח אחר כתב יד עד שיעשר ופשוט:
 
 
 
@@ -28358,7 +28179,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/12:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/12:10:2)
 
 
-**שמא עשו קנוניא ביניהן**בנוסח אחר כתב יד מוסיף ויהא השכר ביניהן:
+**שמא עשו קנוניא ביניהן** בנוסח אחר כתב יד מוסיף ויהא השכר ביניהן:
 
 
 
@@ -28369,7 +28190,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/12:11:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/12:11:1)
 
 
-**המוכר פירות בסוריא.**עיין לרבינו פ"א דתרומות הל' ג'. ומ"ש בספרי רבינו
+**המוכר פירות בסוריא.** עיין לרבינו פ"א דתרומות הל' ג'. ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on Tithes 12:11:2
@@ -28377,7 +28198,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/12:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/12:11:2)
 
 
-**משלי הן חייב לעשר**בנוסח אחר כתב יד מוסיף מעושרין הן נאמן שהפה שאסר הוא הפה שהתיר:
+**משלי הן חייב לעשר** בנוסח אחר כתב יד מוסיף מעושרין הן נאמן שהפה שאסר הוא הפה שהתיר:
 
 
 
@@ -28446,7 +28267,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/13:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/13:1:1)
 
 
-**והדימין.**טעות סופר וצ"ל והרימין ברי"ש
+**והדימין.** טעות סופר וצ"ל והרימין ברי"ש
 
 
 ###### Maaseh Rokeach on Tithes 13:1:2
@@ -28454,7 +28275,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/13:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/13:1:2)
 
 
-**והכוסבר**עיין להתוס' יו"ט פ"ק דדמאי ויש ליישב:
+**והכוסבר** עיין להתוס' יו"ט פ"ק דדמאי ויש ליישב:
 
 
 
@@ -28517,7 +28338,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/13:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/13:14:2)
 
 
-**וכיון שאמר לו עם הארץ וכו'**קשה קצת דמה צורך ומה מועיל אמירתו של ע"ה ואולי דעשאוהו כשכח לעשרן ונכנס עליו השבת שהתירו מפני כבוד השבת ע"י עילה כמ"ש בירושלמי אף שלמ"ש חייב לעשר כמ"ש רבינו פי"ב:
+**וכיון שאמר לו עם הארץ וכו'** קשה קצת דמה צורך ומה מועיל אמירתו של ע"ה ואולי דעשאוהו כשכח לעשרן ונכנס עליו השבת שהתירו מפני כבוד השבת ע"י עילה כמ"ש בירושלמי אף שלמ"ש חייב לעשר כמ"ש רבינו פי"ב:
 
 
 
@@ -28539,7 +28360,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/13:18:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/13:18:1)
 
 
-**אלנתים.**בנוסח אחר כתב יד אלונטית. ומ"ש
+**אלנתים.** בנוסח אחר כתב יד אלונטית. ומ"ש
 
 
 ###### Maaseh Rokeach on Tithes 13:18:2
@@ -28547,7 +28368,7 @@ Version (He): Friedberg Edition (Segments: 128, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/13:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Tithes/r/13:18:2)
 
 
-**אינן בטלים**בנ"א כ"י אינן ניטלין:
+**אינן בטלים** בנ"א כ"י אינן ניטלין:
 
 
 
@@ -28626,7 +28447,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/1:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/1:1:2)
 
 
-**וחכמים הראשונים התקינו וכו'**כבר כתבתי בזה הל' ה' דמתנות עניים:
+**וחכמים הראשונים התקינו וכו'** כבר כתבתי בזה הל' ה' דמתנות עניים:
 
 
 
@@ -28719,7 +28540,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/1:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/1:11:2)
 
 
-**ועל**מ"ש מרן ז"ל על דברי הארחות חיים דיש לגמגם דהא אין שליחות לגוי הפר"ח ז"ל כתב עליו דנהי דמן התורה אין שליחות אבל מדרבנן יש שליחות לחומרא ע"כ ואיני יודע למה כתב כן על מרן ז"ל כאילו נעלם ממנו דבר זה ואדרבה עיקר גמגומו על דברי הארחות חיים זה הוא דמשמעות דבריו דמה"ת קאמר ולזה גמגם עליו וק"ל. ודברי הפר"ח ז"ל שם מגומגמים שכפל הדברים בסוף הפסקא האחרת ובסתם עיין עליו. אך מה שתפס על מרן ז"ל בההיא שכתב דרב פפא ורבינא פליגי עליה דרבא ולית להו גזרה דבעלי כיסין והלכה כוותייהו דבתראי נינהו ע"כ דהרי רבינו כתב להדיא זאת הגזרה דבעלי כיסין בפ"ד הל' ט"ו אלא שאינו מפרשה כדברי רש"י ז"ל עיין עליו ודא ודאי עקא גם בסוף פי"א דהלכות מעשר נראה מדברי מרן ז"ל להדיא דרבינו לא פסק כרבא דגזר משום בעלי כיסין והוא תמוה ומכ"ש לפי מ"ש מרן ז"ל לקמיה על ענין מנהג ארץ ישראל ע"פ דעת רבינו עיין עליו.
+**ועל** מ"ש מרן ז"ל על דברי הארחות חיים דיש לגמגם דהא אין שליחות לגוי הפר"ח ז"ל כתב עליו דנהי דמן התורה אין שליחות אבל מדרבנן יש שליחות לחומרא ע"כ ואיני יודע למה כתב כן על מרן ז"ל כאילו נעלם ממנו דבר זה ואדרבה עיקר גמגומו על דברי הארחות חיים זה הוא דמשמעות דבריו דמה"ת קאמר ולזה גמגם עליו וק"ל. ודברי הפר"ח ז"ל שם מגומגמים שכפל הדברים בסוף הפסקא האחרת ובסתם עיין עליו. אך מה שתפס על מרן ז"ל בההיא שכתב דרב פפא ורבינא פליגי עליה דרבא ולית להו גזרה דבעלי כיסין והלכה כוותייהו דבתראי נינהו ע"כ דהרי רבינו כתב להדיא זאת הגזרה דבעלי כיסין בפ"ד הל' ט"ו אלא שאינו מפרשה כדברי רש"י ז"ל עיין עליו ודא ודאי עקא גם בסוף פי"א דהלכות מעשר נראה מדברי מרן ז"ל להדיא דרבינו לא פסק כרבא דגזר משום בעלי כיסין והוא תמוה ומכ"ש לפי מ"ש מרן ז"ל לקמיה על ענין מנהג ארץ ישראל ע"פ דעת רבינו עיין עליו.
 
 
 ###### Maaseh Rokeach on Heave Offerings 1:11:3
@@ -28727,7 +28548,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/1:11:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/1:11:3)
 
 
-**ולפי**האמור זה שכתב רבינו דאם מירחן הכותי פטורין מכלום היינו מן התורה אבל מדבריהם כל מין תבואה הבאה ליד ישראל חייבת כמ"ש שם שלא יהיה זה הממון של ישראל ויתלה אותו בכותי כדי לפוטרו ואף דרבינו לא כתב כן אלא במציאות שהפריש הכותי התרומה משלו מ"מ צ"ל דאף בבאה מידו הדין כן דאי לאו הא לא קיימא הא וכן נראה מדברי מרן ז"ל שם.
+**ולפי** האמור זה שכתב רבינו דאם מירחן הכותי פטורין מכלום היינו מן התורה אבל מדבריהם כל מין תבואה הבאה ליד ישראל חייבת כמ"ש שם שלא יהיה זה הממון של ישראל ויתלה אותו בכותי כדי לפוטרו ואף דרבינו לא כתב כן אלא במציאות שהפריש הכותי התרומה משלו מ"מ צ"ל דאף בבאה מידו הדין כן דאי לאו הא לא קיימא הא וכן נראה מדברי מרן ז"ל שם.
 
 
 ###### Maaseh Rokeach on Heave Offerings 1:11:4
@@ -28735,7 +28556,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/1:11:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/1:11:4)
 
 
-**ושוב**ראיתי לרשד"ם יו"ד סי' קצ"ב שתפס דמ"ש רבינו פ"ד בגזירת בעלי כיסין אינו אלא בגוי שהפריש תרומותיו כפשט הלשון אבל אם לא הפריש אין במשמע לשון רבינו לשום גזרה וכיון שכן כל פירותיהם אין צריך שום הפרשה אפילו מדרבנן עיי"ש ובשו"ת הרב בצלאל ז"ל סי' א' ב' העמיק הרחיב בזה הרבה וכיון שכן חזרנו לדברי מרן ז"ל אך הקושיא הראשונה שנעלם ממנו דברי רבינו פ"ד עדיין לא עלתה לה ארוכה ומרפא:
+**ושוב** ראיתי לרשד"ם יו"ד סי' קצ"ב שתפס דמ"ש רבינו פ"ד בגזירת בעלי כיסין אינו אלא בגוי שהפריש תרומותיו כפשט הלשון אבל אם לא הפריש אין במשמע לשון רבינו לשום גזרה וכיון שכן כל פירותיהם אין צריך שום הפרשה אפילו מדרבנן עיי"ש ובשו"ת הרב בצלאל ז"ל סי' א' ב' העמיק הרחיב בזה הרבה וכיון שכן חזרנו לדברי מרן ז"ל אך הקושיא הראשונה שנעלם ממנו דברי רבינו פ"ד עדיין לא עלתה לה ארוכה ומרפא:
 
 
 
@@ -28754,7 +28575,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/1:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/1:12:2)
 
 
-**וראיתי**להפר"ח ז"ל שכתב שדין זה של רבינו הוציאו מהתוספתא דמייתי בירושלמי שדה שהביאה שליש בפני הכותי ולקחו ממנו ישראל ר' עקיבא אומר התוספת פטור וחכמים מחייבים ופסק כחכמים וכו' ע"כ. וגם לדבריו קשה דאם איתא למה לו לרבינו להרבות דברים היה לו להעתיק הדין כמו שהוא בתוספתא כדרכו הטוב אלא מדנחית לפרש ולפרט משמע דמהך מתני' דהביא מרן ז"ל הוא דנפק"ל בצירוף זאת הברייתא שהביאה ג"כ מרן ז"ל לאלומי פסקו כרבי לכן נראה יותר כדברי מרן ז"ל.
+**וראיתי** להפר"ח ז"ל שכתב שדין זה של רבינו הוציאו מהתוספתא דמייתי בירושלמי שדה שהביאה שליש בפני הכותי ולקחו ממנו ישראל ר' עקיבא אומר התוספת פטור וחכמים מחייבים ופסק כחכמים וכו' ע"כ. וגם לדבריו קשה דאם איתא למה לו לרבינו להרבות דברים היה לו להעתיק הדין כמו שהוא בתוספתא כדרכו הטוב אלא מדנחית לפרש ולפרט משמע דמהך מתני' דהביא מרן ז"ל הוא דנפק"ל בצירוף זאת הברייתא שהביאה ג"כ מרן ז"ל לאלומי פסקו כרבי לכן נראה יותר כדברי מרן ז"ל.
 
 
 ###### Maaseh Rokeach on Heave Offerings 1:12:3
@@ -28762,7 +28583,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/1:12:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/1:12:3)
 
 
-**ומה**שחילק בין הגיעו לעונת המעשרות ללא הגיעו משום דבא"י קאי ודברי רשב"ג הם בסוריא דוקא אבל בא"י אפילו לא קנה אלא הפירות יש לחלק בין באו ללא באו. שוב ראיתי בב"י יו"ד סוף סי' של"א שכתב דרבינו פוסק כת"ק דעד כאן לא פליג רבי אלא בסוריא אבל בא"י מודה ליה עיי"ש ואתי שפיר דלא פליג אמה שכתב בפירוש המשנה דהלכה כסתם דהיינו הת"ק:
+**ומה** שחילק בין הגיעו לעונת המעשרות ללא הגיעו משום דבא"י קאי ודברי רשב"ג הם בסוריא דוקא אבל בא"י אפילו לא קנה אלא הפירות יש לחלק בין באו ללא באו. שוב ראיתי בב"י יו"ד סוף סי' של"א שכתב דרבינו פוסק כת"ק דעד כאן לא פליג רבי אלא בסוריא אבל בא"י מודה ליה עיי"ש ואתי שפיר דלא פליג אמה שכתב בפירוש המשנה דהלכה כסתם דהיינו הת"ק:
 
 
 
@@ -28814,7 +28635,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/1:22:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/1:22:2)
 
 
-**חייבים בחלה**הוא הדין תרומה וכו' דכי הדדי נינהו וכמ"ש מרן ז"ל בסוף פרקין עיי"ש ועיין פ"כ דאיסורי ביאה הל' ג' ודין המעשר שוה לתרומה כמ"ש רבינו בסוף פרק זה:
+**חייבים בחלה** הוא הדין תרומה וכו' דכי הדדי נינהו וכמ"ש מרן ז"ל בסוף פרקין עיי"ש ועיין פ"כ דאיסורי ביאה הל' ג' ודין המעשר שוה לתרומה כמ"ש רבינו בסוף פרק זה:
 
 
 
@@ -28982,7 +28803,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/3:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/3:4:2)
 
 
-**עוד**תמה המל"מ במ"ש מרן דמה לנו ולקפידתו וכו' שדין זה לא נאמר אלא גבי מעשר שיש לו שיעור אבל בתרומה דליכא שיעור ליכא קלקול אלא כשהוא מקפיד וכו' ע"כ. וזה אינו דמהיכן נפקא לן האי מילתא דבמקפיד איכא קלקול ובשאינו מקפיד ליכא כיון שלא נזכר זה בגמ' לא בבבלי ולא בירושלמי ובמ"ש מרן על דברי הר"ש אבל עדיין יקשה דאיכא למיחש שמא יוסיף בתרומה ונמצא תרומתו מקולקלת ע"כ כתב עליו הפר"ח דאין זה כלום שיכול להרבות בתרומה כמה דבעי כיון שיש כאן שיירי חולין ע"כ והיא משנה ערוכה והזכירה רבינו בדין הבא ולענ"ד נראה דאעיקרא דדינא הוא דמקשה אמאי וכו' ועוד עיין לקמן בדין הבא:
+**עוד** תמה המל"מ במ"ש מרן דמה לנו ולקפידתו וכו' שדין זה לא נאמר אלא גבי מעשר שיש לו שיעור אבל בתרומה דליכא שיעור ליכא קלקול אלא כשהוא מקפיד וכו' ע"כ. וזה אינו דמהיכן נפקא לן האי מילתא דבמקפיד איכא קלקול ובשאינו מקפיד ליכא כיון שלא נזכר זה בגמ' לא בבבלי ולא בירושלמי ובמ"ש מרן על דברי הר"ש אבל עדיין יקשה דאיכא למיחש שמא יוסיף בתרומה ונמצא תרומתו מקולקלת ע"כ כתב עליו הפר"ח דאין זה כלום שיכול להרבות בתרומה כמה דבעי כיון שיש כאן שיירי חולין ע"כ והיא משנה ערוכה והזכירה רבינו בדין הבא ולענ"ד נראה דאעיקרא דדינא הוא דמקשה אמאי וכו' ועוד עיין לקמן בדין הבא:
 
 
 
@@ -29023,7 +28844,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/3:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/3:13:2)
 
 
-**קודם שיפריש תרומה גדולה**בנוסח אחר כתב יד מוסיף שנתן ללוי חייב הלוי להפריש ממנו תרומה גדולה ותרומת מעשר וכו':
+**קודם שיפריש תרומה גדולה** בנוסח אחר כתב יד מוסיף שנתן ללוי חייב הלוי להפריש ממנו תרומה גדולה ותרומת מעשר וכו':
 
 
 
@@ -29042,7 +28863,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/3:16:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/3:16:2)
 
 
-**ומ"ש**בספרי רבינו הטהורה בנוסח אחר כתב יד וטהורה:
+**ומ"ש** בספרי רבינו הטהורה בנוסח אחר כתב יד וטהורה:
 
 
 
@@ -29254,7 +29075,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/5:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/5:5:1)
 
 
-**משיברור.**נוסח אחר כתב יד משיכבור כבר מקצת תורמין מן הכבור על שאינו כבור. ומ"ש
+**משיברור.** נוסח אחר כתב יד משיכבור כבר מקצת תורמין מן הכבור על שאינו כבור. ומ"ש
 
 
 ###### Maaseh Rokeach on Heave Offerings 5:5:2
@@ -29262,7 +29083,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/5:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/5:5:2)
 
 
-**המכניס שבלים וכו'**מפני שהמלילות נקבעים למעשר כמ"ש פ"ג דמעשר הל' ה' וסתם שבלין של חטים דוקא:
+**המכניס שבלים וכו'** מפני שהמלילות נקבעים למעשר כמ"ש פ"ג דמעשר הל' ה' וסתם שבלין של חטים דוקא:
 
 
 
@@ -29355,7 +29176,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/5:17:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/5:17:1)
 
 
-**התורם מן הדמאי על הדמאי וכו'.**ולא דמי לתורם מעציץ שאינו נקוב על שאינו נקוב דתרומתו תרומה ואין צריך דבר אחר משום דהתם שניהם שוין מדרבנן משא"כ בדמאי דאפשר דאחד מהם הוא טבול מדאורייתא ועיין לרבינו בפירוש המשנה:
+**התורם מן הדמאי על הדמאי וכו'.** ולא דמי לתורם מעציץ שאינו נקוב על שאינו נקוב דתרומתו תרומה ואין צריך דבר אחר משום דהתם שניהם שוין מדרבנן משא"כ בדמאי דאפשר דאחד מהם הוא טבול מדאורייתא ועיין לרבינו בפירוש המשנה:
 
 
 
@@ -29374,7 +29195,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/5:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/5:18:2)
 
 
-**ואם תרם אינה תרומה**פי' אפילו תרומת הזתים והענבים עצמן וכמ"ש רבינו שם. ומ"ש בספרי רבינו
+**ואם תרם אינה תרומה** פי' אפילו תרומת הזתים והענבים עצמן וכמ"ש רבינו שם. ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on Heave Offerings 5:18:3
@@ -29382,7 +29203,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/5:18:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/5:18:3)
 
 
-**לפי חשבון**בנוסח אחר כתב יד אלא לפי חשבון ועיין למרן ז"ל:
+**לפי חשבון** בנוסח אחר כתב יד אלא לפי חשבון ועיין למרן ז"ל:
 
 
 
@@ -29415,7 +29236,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/5:25:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/5:25:1)
 
 
-**בג' פרקים וכו'.**עיין מ"ש מרן ז"ל דרבינו השמיט הקדים שלאחר התקופה ע"כ היינו טעמא מפני שהוא מפרש תקופת ניסן וכמ"ש בפ"ד דקידוש החודש וכ"כ התוס' יו"ט ועיין עוד בס' לחם יהודה ז"ל. ומ"ש בספרי רבינו
+**בג' פרקים וכו'.** עיין מ"ש מרן ז"ל דרבינו השמיט הקדים שלאחר התקופה ע"כ היינו טעמא מפני שהוא מפרש תקופת ניסן וכמ"ש בפ"ד דקידוש החודש וכ"כ התוס' יו"ט ועיין עוד בס' לחם יהודה ז"ל. ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on Heave Offerings 5:25:2
@@ -29423,7 +29244,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/5:25:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/5:25:2)
 
 
-**בן מ' יום**בנוסח אחר כתב יד בן נמחק וכמ"ש מרן ז"ל:
+**בן מ' יום** בנוסח אחר כתב יד בן נמחק וכמ"ש מרן ז"ל:
 
 
 
@@ -29456,7 +29277,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/6:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/6:1:2)
 
 
-**ואשת כהן שמת**בגמרא אמרו אשת כהן שמרדה וכן מצאתי בנוסח אחר כתב יד ואשת כהן שמת לא יתכן אלא ביש לה זרע וכמ"ש לקמיה הל' ח':
+**ואשת כהן שמת** בגמרא אמרו אשת כהן שמרדה וכן מצאתי בנוסח אחר כתב יד ואשת כהן שמת לא יתכן אלא ביש לה זרע וכמ"ש לקמיה הל' ח':
 
 
 
@@ -29511,7 +29332,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/6:17:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/6:17:1)
 
 
-**מפני בנה שמישראל.**בנוסח אחר כתב יד נמחק:
+**מפני בנה שמישראל.** בנוסח אחר כתב יד נמחק:
 
 
 
@@ -29599,7 +29420,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/7:16:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/7:16:2)
 
 
-**אין זכר פוסל**בנוסח אחר כתב יד מוסיף לאכול:
+**אין זכר פוסל** בנוסח אחר כתב יד מוסיף לאכול:
 
 
 
@@ -29684,7 +29505,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/8:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/8:4:2)
 
 
-**ובשביל העובר**שכתב רבינו כאן הוא נתינת טעם ולעיל הל' ב' הוא נמשך וק"ל:
+**ובשביל העובר** שכתב רבינו כאן הוא נתינת טעם ולעיל הל' ב' הוא נמשך וק"ל:
 
 
 
@@ -29714,7 +29535,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/8:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/8:6:2)
 
 
-**אבל מן הנישואין וכו'**מסתברא דאף דביאה גרועה מהניא מן הנישואין מ"מ כוונת ביאה בעינן לאפוקי ישן או שיכור או אם נתכוון לדבר אחר והטיח ביבמתו דאף שהיא ביאה גמורה הו"ל כמאן דליתא כמ"ש רבינו שם:
+**אבל מן הנישואין וכו'** מסתברא דאף דביאה גרועה מהניא מן הנישואין מ"מ כוונת ביאה בעינן לאפוקי ישן או שיכור או אם נתכוון לדבר אחר והטיח ביבמתו דאף שהיא ביאה גמורה הו"ל כמאן דליתא כמ"ש רבינו שם:
 
 
 
@@ -29744,7 +29565,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/8:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/8:15:2)
 
 
-**וכל אשת כהן וכו'**כתב מרן ז"ל כלומר אפילו אשה שלא קדם לה קינוי וסתירה ע"כ. ולפ"ז טמאה אני לך אי נמי לבעלי הוא דקאמרה וק"ל:
+**וכל אשת כהן וכו'** כתב מרן ז"ל כלומר אפילו אשה שלא קדם לה קינוי וסתירה ע"כ. ולפ"ז טמאה אני לך אי נמי לבעלי הוא דקאמרה וק"ל:
 
 
 
@@ -29777,7 +29598,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/9:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/9:1:2)
 
 
-**האשה שעשתה שליח וכו'**דכיון דאפשר שמצא הבעל חוץ לעיר ונתן לו הגט דין הוא שתאסר מיד:
+**האשה שעשתה שליח וכו'** דכיון דאפשר שמצא הבעל חוץ לעיר ונתן לו הגט דין הוא שתאסר מיד:
 
 
 ###### Maaseh Rokeach on Heave Offerings 9:1:3
@@ -29812,7 +29633,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/9:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/9:2:2)
 
 
-**ומרן**ז"ל היה גורס בדברי רבינו
+**ומרן** ז"ל היה גורס בדברי רבינו
 
 
 ###### Maaseh Rokeach on Heave Offerings 9:2:3
@@ -29820,7 +29641,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/9:2:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/9:2:3)
 
 
-**ולא תאכל אשתו**אם היא בת ישראל לכהן ומכח זה הקשה עליו דהיה לו לכתוב דין בת כהן לישראל אמנם בגירסתינו ולא תאכל אשתו סתם וקאי אלעיל וק"ל:
+**ולא תאכל אשתו** אם היא בת ישראל לכהן ומכח זה הקשה עליו דהיה לו לכתוב דין בת כהן לישראל אמנם בגירסתינו ולא תאכל אשתו סתם וקאי אלעיל וק"ל:
 
 
 
@@ -29897,7 +29718,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/10:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/10:2:2)
 
 
-**שגם השתיה בכזית**הטעם הוא מפני שלא מצינו בה אלא לשון אכילה לכך שיערו שגם השתיה בכזית משא"כ בשאר איסורין דכתיב בהו שתיה דשיעורה ברביעית ועיין בשו"ת זרע אברהם ז"ל דף ה':
+**שגם השתיה בכזית** הטעם הוא מפני שלא מצינו בה אלא לשון אכילה לכך שיערו שגם השתיה בכזית משא"כ בשאר איסורין דכתיב בהו שתיה דשיעורה ברביעית ועיין בשו"ת זרע אברהם ז"ל דף ה':
 
 
 
@@ -29927,7 +29748,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/10:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/10:4:2)
 
 
-**ועל**מ"ש רבינו
+**ועל** מ"ש רבינו
 
 
 ###### Maaseh Rokeach on Heave Offerings 10:4:3
@@ -29935,7 +29756,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/10:4:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/10:4:3)
 
 
-**ומן הדין היה וכו' אבל אמרו חכמים וכו'**מרן ז"ל ציין בפרק הזהב ע"כ. ושם נאמר דמתני' ר' מאיר היא דס"ל עשו חז"ל חיזוק לדבריהם כשל תורה ולכאורה אין זה טעמו של רבינו עד שמכח זה והכרח אחר השיג התוס' יו"ט ז"ל על מרן ז"ל וכתב דרבינו נמשך בזה אחר הירושלמי דפ"ק דדמאי דאמר כן ר' זעירא להדיא עיי"ש אך עדיין יקשה דאיך הניח רבינו הגמרא בבלית ופסק כהירושלמי לכן נראה יותר לומר דכוונת מ"ש בזו עשו חיזוק וכו' היינו טעמא כדי שלא יזלזלו דהיינו דברי רבינו וכ"מ להסמ"ג ז"ל (עשין) [לאוין] רנ"ח שאחר שהעתיק כדברי רבינו סיים כדאיתא בפ' הזהב וזה סיוע אמיתי לדברי מרן הקדוש.
+**ומן הדין היה וכו' אבל אמרו חכמים וכו'** מרן ז"ל ציין בפרק הזהב ע"כ. ושם נאמר דמתני' ר' מאיר היא דס"ל עשו חז"ל חיזוק לדבריהם כשל תורה ולכאורה אין זה טעמו של רבינו עד שמכח זה והכרח אחר השיג התוס' יו"ט ז"ל על מרן ז"ל וכתב דרבינו נמשך בזה אחר הירושלמי דפ"ק דדמאי דאמר כן ר' זעירא להדיא עיי"ש אך עדיין יקשה דאיך הניח רבינו הגמרא בבלית ופסק כהירושלמי לכן נראה יותר לומר דכוונת מ"ש בזו עשו חיזוק וכו' היינו טעמא כדי שלא יזלזלו דהיינו דברי רבינו וכ"מ להסמ"ג ז"ל (עשין) [לאוין] רנ"ח שאחר שהעתיק כדברי רבינו סיים כדאיתא בפ' הזהב וזה סיוע אמיתי לדברי מרן הקדוש.
 
 
 ###### Maaseh Rokeach on Heave Offerings 10:4:4
@@ -29943,7 +29764,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/10:4:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/10:4:4)
 
 
-**ומ"ש**התוס' יו"ט דרבינו השמיט דמאי בהל' מאכלות אסורות ליתא דלא נקרא השמטה וכמ"ש בסוף פט"ו עיי"ש:
+**ומ"ש** התוס' יו"ט דרבינו השמיט דמאי בהל' מאכלות אסורות ליתא דלא נקרא השמטה וכמ"ש בסוף פט"ו עיי"ש:
 
 
 
@@ -29962,7 +29783,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/10:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/10:5:2)
 
 
-**זתים ורמונים**בנ"א כת"י כתוב התותים והרמונים והיא נוסחא אמיתית וכן אמרו בגמ' והוא מוכרח:
+**זתים ורמונים** בנ"א כת"י כתוב התותים והרמונים והיא נוסחא אמיתית וכן אמרו בגמ' והוא מוכרח:
 
 
 
@@ -29992,7 +29813,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/10:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/10:7:2)
 
 
-**או גמע את החומץ**עיין מה שכתבתי לענ"ד פ"ב דשביתת עשור:
+**או גמע את החומץ** עיין מה שכתבתי לענ"ד פ"ב דשביתת עשור:
 
 
 
@@ -30022,7 +29843,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/10:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/10:10:2)
 
 
-**נפשו של אדם חותה ממנו**לשון הירושלמי חתה ממנו ופירשו ז"ל לשון קצה שהקו"ף מתחלפת בחי"ת בא"ל ב"ם והצד"י בתי"ו בא"ף ב"ע זה נוכל לומר בכוונת דבריו שנפשו של אדם קץ מדבר האסור:
+**נפשו של אדם חותה ממנו** לשון הירושלמי חתה ממנו ופירשו ז"ל לשון קצה שהקו"ף מתחלפת בחי"ת בא"ל ב"ם והצד"י בתי"ו בא"ף ב"ע זה נוכל לומר בכוונת דבריו שנפשו של אדם קץ מדבר האסור:
 
 
 
@@ -30102,7 +29923,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/11:3:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/11:3:1)
 
 
-**אבל נותנים את היין.**בנוסח אחר כתב יד יין ושמן וכו':
+**אבל נותנים את היין.** בנוסח אחר כתב יד יין ושמן וכו':
 
 
 
@@ -30121,7 +29942,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/11:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/11:6:2)
 
 
-**ע"ג טבלא של שיש**לרבותא נקטיה דהוא הדין מינין אחרים:
+**ע"ג טבלא של שיש** לרבותא נקטיה דהוא הדין מינין אחרים:
 
 
 
@@ -30151,7 +29972,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/11:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/11:8:2)
 
 
-**ולענ"ד**נראה לתרץ הכל בטוב טעם וזה שלא נעלם מעיני רבינו דטעם היתר מעגיל הוא מפני שכבר נתחלל כמ"ש דהיינו שנתבטל כמ"ש רש"י ז"ל והיה להם לחז"ל להחמיר ולאוסרו לכתחילה מיהא חומרא דתרומה שהיא במיתה ולמה התירו לישראל להתעגל ומדלא החמירו שמע מינה שיש להקל בטעם כל דהו אח"כ הביא ראיה לדין משנתינו דלא נחוש לשכר במשיחת יד הישראל בשמן דאין דרך בני אדם להקפיד בזה ונגיעה בשמן של תרומה מעולם לא נאסרה ונמצא הירושלמי חולק עם גמרא דידן ומ"ש רבינו אם הקל בתרומה החמורה עניינו וכו' הכוונה בפירוש דברי הירושלמי שדין זה נפק מדין הברייתא כלומר כשם שהקילו במעגיל כך יש להקל במושח וע"פ זה הנה מקום לדברי רבינו כאן בחיבורו שלא הוצרך להזכיר דין המשיחה דמכיון (כאן חסר) וגם לא הוזכר להדיא בשום מקום לכן הזכיר דין המעגיל וממנו גם כן נלמוד לדין המשיחה וביארו ג"כ במקומו הראוי במ"ש שהוא מהמשנה וגם שם נתן הטעם ללמדנו דאין להקפיד בזה ולפי האמור נתיישבו כל דברי רבינו. ועיין מ"ש מרן ז"ל ואם נפשך לקיים הגירסא וכו' ע"כ ולשון התוספתא ג"כ אין הזר נמנע (מלשמשינו) [מלמשחינו]:
+**ולענ"ד** נראה לתרץ הכל בטוב טעם וזה שלא נעלם מעיני רבינו דטעם היתר מעגיל הוא מפני שכבר נתחלל כמ"ש דהיינו שנתבטל כמ"ש רש"י ז"ל והיה להם לחז"ל להחמיר ולאוסרו לכתחילה מיהא חומרא דתרומה שהיא במיתה ולמה התירו לישראל להתעגל ומדלא החמירו שמע מינה שיש להקל בטעם כל דהו אח"כ הביא ראיה לדין משנתינו דלא נחוש לשכר במשיחת יד הישראל בשמן דאין דרך בני אדם להקפיד בזה ונגיעה בשמן של תרומה מעולם לא נאסרה ונמצא הירושלמי חולק עם גמרא דידן ומ"ש רבינו אם הקל בתרומה החמורה עניינו וכו' הכוונה בפירוש דברי הירושלמי שדין זה נפק מדין הברייתא כלומר כשם שהקילו במעגיל כך יש להקל במושח וע"פ זה הנה מקום לדברי רבינו כאן בחיבורו שלא הוצרך להזכיר דין המשיחה דמכיון (כאן חסר) וגם לא הוזכר להדיא בשום מקום לכן הזכיר דין המעגיל וממנו גם כן נלמוד לדין המשיחה וביארו ג"כ במקומו הראוי במ"ש שהוא מהמשנה וגם שם נתן הטעם ללמדנו דאין להקפיד בזה ולפי האמור נתיישבו כל דברי רבינו. ועיין מ"ש מרן ז"ל ואם נפשך לקיים הגירסא וכו' ע"כ ולשון התוספתא ג"כ אין הזר נמנע (מלשמשינו) [מלמשחינו]:
 
 
 
@@ -30233,7 +30054,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/11:19:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/11:19:2)
 
 
-**מותר לכהן וכו'**לא ידעתי למה נקט כהן (כאן חסר מחמת שבלה) כבתי כנסיות ובתי מדרשות ומבואות האפלין שהם צורך רבים ומצוה:
+**מותר לכהן וכו'** לא ידעתי למה נקט כהן (כאן חסר מחמת שבלה) כבתי כנסיות ובתי מדרשות ומבואות האפלין שהם צורך רבים ומצוה:
 
 
 
@@ -30274,7 +30095,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/12:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/12:1:2)
 
 
-**כמו שביארנו**הוא בפ' ז' הל' ח' ומרן ז"ל לא ציין מקומו אפשר מפני ששם לא נתבאר דין הנגיעה אלא האכילה אך דבר פשוט הוא:
+**כמו שביארנו** הוא בפ' ז' הל' ח' ומרן ז"ל לא ציין מקומו אפשר מפני ששם לא נתבאר דין הנגיעה אלא האכילה אך דבר פשוט הוא:
 
 
 
@@ -30315,7 +30136,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/12:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/12:8:2)
 
 
-**ובלבד שלא יהיו מוכשרים**דאכולהו קאי בין אכהן בין אישראל וכו' עיי"ש. ועם כל זה לא ידעתי איך תתורץ השגת הראב"ד ז"ל דאי בלא הוכשרו כי תסיטם אשתו נדה מאי הוה והנה הדבר ידוע דכל הך שקלא וטריא דהש"ס אינה אלא אליבא דרבא דאוקמא למתני' בטומאה וטהרה ואנן בדידן קי"ל כאביי דטעמא הוי משום דרוב עמי הארץ מעשרין הם וכן פסק רבינו פ"ח דבכורים הל' י"ג ופ"ח דשמיטה ויובל הל' ז' וכ"כ להדיא בפירוש המשנה וכיון שכן יאות לנו לומר כמ"ש הרדב"ז ז"ל שנדפס מחדש סי' קע"ה דלאביי דקי"ל כוותיה הא דמפקידין תרומה אצל ישראל ע"ה ולא אצל כהן ע"ה אתיא כפשטא אלא דקשיא ליה בישראל [עם הארץ] כי קושיא דתלמודא בכהן ומתרץ כתירוצא דתלמודא וכו' ולא גריס אלא ותרווייהו צריכי מוקף צמיד פתיל ולא הוכשרו מפני שיש לחוש שמא יגע בהם בידו לחה ויוכשרו ויטמאו ובהכי ניחא דהא דשקיל וטרי תלמודא בדברי רבא אינו אלא כי היכי דנילף לדידן לאביי אלא דאכתי יש לגמגם בהא דשמא תסיטם אשתו נדה שהיא השגת הראב"ד ז"ל ואפשר דכוונת רבינו במ"ש גזרה וכו' דהכוונה דאם הם מוכשרים אפילו בתיקון דצמיד פתיל לא מהני גזרה שמא תסיטם וכו':
+**ובלבד שלא יהיו מוכשרים** דאכולהו קאי בין אכהן בין אישראל וכו' עיי"ש. ועם כל זה לא ידעתי איך תתורץ השגת הראב"ד ז"ל דאי בלא הוכשרו כי תסיטם אשתו נדה מאי הוה והנה הדבר ידוע דכל הך שקלא וטריא דהש"ס אינה אלא אליבא דרבא דאוקמא למתני' בטומאה וטהרה ואנן בדידן קי"ל כאביי דטעמא הוי משום דרוב עמי הארץ מעשרין הם וכן פסק רבינו פ"ח דבכורים הל' י"ג ופ"ח דשמיטה ויובל הל' ז' וכ"כ להדיא בפירוש המשנה וכיון שכן יאות לנו לומר כמ"ש הרדב"ז ז"ל שנדפס מחדש סי' קע"ה דלאביי דקי"ל כוותיה הא דמפקידין תרומה אצל ישראל ע"ה ולא אצל כהן ע"ה אתיא כפשטא אלא דקשיא ליה בישראל [עם הארץ] כי קושיא דתלמודא בכהן ומתרץ כתירוצא דתלמודא וכו' ולא גריס אלא ותרווייהו צריכי מוקף צמיד פתיל ולא הוכשרו מפני שיש לחוש שמא יגע בהם בידו לחה ויוכשרו ויטמאו ובהכי ניחא דהא דשקיל וטרי תלמודא בדברי רבא אינו אלא כי היכי דנילף לדידן לאביי אלא דאכתי יש לגמגם בהא דשמא תסיטם אשתו נדה שהיא השגת הראב"ד ז"ל ואפשר דכוונת רבינו במ"ש גזרה וכו' דהכוונה דאם הם מוכשרים אפילו בתיקון דצמיד פתיל לא מהני גזרה שמא תסיטם וכו':
 
 
 
@@ -30400,7 +30221,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/12:22:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/12:22:2)
 
 
-**והעבד שמא וכו'**בגמ' אין שם טעם זה (כאן חסר) לאסוקי מתרומה ליוחסין ורבינו בפ"כ דהל' איסורי ביאה הל' ד' פסק דאין מעלין ליוחסין (כאן חסר) כדברי רבינו ששם בהל' י"א פסק דאם העיד העד על זה שחלק תרומה על הגורן מחזיקין אותו בכהונה על פיו והיינו בתרומה דרבנן ובהכי מתרצא קושית התוס' יו"ט ז"ל ועיין להפר"ח שהאריך בזה והוא פשוט אך למ"ש שם להליץ על רבינו שהשמיט ההיא דיוצא מבית הספר עיי"ש הביאו רבינו בפי"ד דהל' עדות:
+**והעבד שמא וכו'** בגמ' אין שם טעם זה (כאן חסר) לאסוקי מתרומה ליוחסין ורבינו בפ"כ דהל' איסורי ביאה הל' ד' פסק דאין מעלין ליוחסין (כאן חסר) כדברי רבינו ששם בהל' י"א פסק דאם העיד העד על זה שחלק תרומה על הגורן מחזיקין אותו בכהונה על פיו והיינו בתרומה דרבנן ובהכי מתרצא קושית התוס' יו"ט ז"ל ועיין להפר"ח שהאריך בזה והוא פשוט אך למ"ש שם להליץ על רבינו שהשמיט ההיא דיוצא מבית הספר עיי"ש הביאו רבינו בפי"ד דהל' עדות:
 
 
 
@@ -30455,7 +30276,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/13:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/13:6:2)
 
 
-**אמנם**הרע"ב והר"ש ז"ל נמשכו אחר דברי הירושלמי שהרי כתבו דבשלא נודע לו נפילת ראשונה עד שנפלה שניה מודה ר"ש דכמאן דנפלו בבת אחת דמי כי פליג היכא דנודע לו בנתים וכו' ע"כ וידוע דהראב"ד ז"ל חלק על רבינו דהיכי פסק כר"א בר"ש דהוי יחידאה וכו' אלא דלכאורה דבריו קשים לשמוע דאם הוא מפרש דר"א בר"ש לא אתא לפרושי דברי ת"ק אלא דברי ר"ש זה לא יתכן דאיך יאמר דר"ש המתיר בשלא נודע איירי דמשמע אבל אם נודע מודה לת"ק וכלפי לייא הוא ואי ס"ל להראב"ד ז"ל דסברא שלישית היא היה לו לומר ר"א בר"ש אומר דאז הוה משמע דפליג אלא דלזה י"ל ע"פ הכלל דבמה לחלוק ואימתי לפרש ואיך שיהיה מבואר מהאמור דהירושלמי פליג אתוספתא בהכרח וכיון שכן יש לתמוה על מרן ז"ל שהזכיר שניהם על דברי רבינו ולא עוד אלא שתמה על רבינו דלמה לא פירש דר"א בר"ש לפרושי מילתא דר"ש הוא ולא לרבנן וכדמשמע בירושלמי (ומ"ש שם דהא כ"ש טעות סופר הוא וצ"ל דהא ר"א בר"ש) ע"כ ותמיהא מילתא דאיך הוה אפשר לפרש דר"א בר"ש אתא לפרושי דברי ר"ש דודאי אין לו משמעות כנז"ל והוא מבואר הרבה. והנה ראיתי להר"ש ז"ל שסיים על זאת התוספתא וחכמים אומרים הרמתה מקדשתה ע"כ משמע קצת שכך היתה גירסתו בתוספתא וכדי שלא נקשה דחכמים היינו ת"ק צ"ל כמ"ש דר' אלעזר בר' שמעון לפרושי מלתייהו דת"ק אתא וגם זה לא יתכן דא"כ הו"ל היפך הירושלמי להדיא והוא הזכיר שם הירושלמי עיין עליו.
+**אמנם** הרע"ב והר"ש ז"ל נמשכו אחר דברי הירושלמי שהרי כתבו דבשלא נודע לו נפילת ראשונה עד שנפלה שניה מודה ר"ש דכמאן דנפלו בבת אחת דמי כי פליג היכא דנודע לו בנתים וכו' ע"כ וידוע דהראב"ד ז"ל חלק על רבינו דהיכי פסק כר"א בר"ש דהוי יחידאה וכו' אלא דלכאורה דבריו קשים לשמוע דאם הוא מפרש דר"א בר"ש לא אתא לפרושי דברי ת"ק אלא דברי ר"ש זה לא יתכן דאיך יאמר דר"ש המתיר בשלא נודע איירי דמשמע אבל אם נודע מודה לת"ק וכלפי לייא הוא ואי ס"ל להראב"ד ז"ל דסברא שלישית היא היה לו לומר ר"א בר"ש אומר דאז הוה משמע דפליג אלא דלזה י"ל ע"פ הכלל דבמה לחלוק ואימתי לפרש ואיך שיהיה מבואר מהאמור דהירושלמי פליג אתוספתא בהכרח וכיון שכן יש לתמוה על מרן ז"ל שהזכיר שניהם על דברי רבינו ולא עוד אלא שתמה על רבינו דלמה לא פירש דר"א בר"ש לפרושי מילתא דר"ש הוא ולא לרבנן וכדמשמע בירושלמי (ומ"ש שם דהא כ"ש טעות סופר הוא וצ"ל דהא ר"א בר"ש) ע"כ ותמיהא מילתא דאיך הוה אפשר לפרש דר"א בר"ש אתא לפרושי דברי ר"ש דודאי אין לו משמעות כנז"ל והוא מבואר הרבה. והנה ראיתי להר"ש ז"ל שסיים על זאת התוספתא וחכמים אומרים הרמתה מקדשתה ע"כ משמע קצת שכך היתה גירסתו בתוספתא וכדי שלא נקשה דחכמים היינו ת"ק צ"ל כמ"ש דר' אלעזר בר' שמעון לפרושי מלתייהו דת"ק אתא וגם זה לא יתכן דא"כ הו"ל היפך הירושלמי להדיא והוא הזכיר שם הירושלמי עיין עליו.
 
 
 ###### Maaseh Rokeach on Heave Offerings 13:6:3
@@ -30463,7 +30284,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/13:6:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/13:6:3)
 
 
-**ואיך**שיהיה עלה בידינו דרבינו פוסק כהתוספתא דר"א בר"ש לפרושי מילתא דת"ק אתא ופסק כת"ק דהוו רבים לגבי דר"ש מכוון למ"ש בפירוש המשנה וראיתי להפר"ח ביו"ד סימן צ"ט ס"ק כ"א שכתב שהירושלמי מוכיח כדברי הראב"ד ז"ל וזה קשה דא"כ ר"א בר"ש שהיא סברא שלישית לדעת הראב"ד היינו ר"ש לפי פי' הירושלמי דקאמר דר"ש אזיל בתר ידיעה ותו קשה למה שכתב שם דרבינו פוסק כאן כר"ש דמלבד השגת הראב"ד קשה תו דהוי היפך מ"ש בפירוש המשנה שכתב שם להדיא דאין הלכה כר"ש וממה שכתבנו תבין דהמחוור בכוונת רבינו כמו שכתבנו שבח להשי"ת:
+**ואיך** שיהיה עלה בידינו דרבינו פוסק כהתוספתא דר"א בר"ש לפרושי מילתא דת"ק אתא ופסק כת"ק דהוו רבים לגבי דר"ש מכוון למ"ש בפירוש המשנה וראיתי להפר"ח ביו"ד סימן צ"ט ס"ק כ"א שכתב שהירושלמי מוכיח כדברי הראב"ד ז"ל וזה קשה דא"כ ר"א בר"ש שהיא סברא שלישית לדעת הראב"ד היינו ר"ש לפי פי' הירושלמי דקאמר דר"ש אזיל בתר ידיעה ותו קשה למה שכתב שם דרבינו פוסק כאן כר"ש דמלבד השגת הראב"ד קשה תו דהוי היפך מ"ש בפירוש המשנה שכתב שם להדיא דאין הלכה כר"ש וממה שכתבנו תבין דהמחוור בכוונת רבינו כמו שכתבנו שבח להשי"ת:
 
 
 
@@ -30482,7 +30303,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/13:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/13:10:2)
 
 
-**שאין מבטלין איסור תורה וכו'**ומכאן יש ללמוד שאין לדמות שאר איסורין לדיני תרומה דאם איתא מאי קמ"ל ר"י ועיין להפר"ח יו"ד סי' צ"ט ס"ק כ"א:
+**שאין מבטלין איסור תורה וכו'** ומכאן יש ללמוד שאין לדמות שאר איסורין לדיני תרומה דאם איתא מאי קמ"ל ר"י ועיין להפר"ח יו"ד סי' צ"ט ס"ק כ"א:
 
 
 
@@ -30694,7 +30515,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/15:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/15:7:2)
 
 
-**ונמצא טעם התבשיל בבצל וכו'**משום דאפשר שהבצל הוא גדול או שיש מין תבשיל שלא יקלוט הבצל טעמו:
+**ונמצא טעם התבשיל בבצל וכו'** משום דאפשר שהבצל הוא גדול או שיש מין תבשיל שלא יקלוט הבצל טעמו:
 
 
 
@@ -30738,7 +30559,7 @@ Version (He): Friedberg Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/15:21:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Heave%20Offerings/r/15:21:1)
 
 
-**לפיכך דין ארבעתם וכו' ודין תרומת מעשר של דמאי בכל אלו הדרכים כתרומת מעשר של ודאי**כתב מרן ז"ל במשנה רפ"ב דערלה והתוס' יו"ט ז"ל כתב שם דהא דמחמרינן בתרומת מעשר של דמאי כתב הר"ש ז"ל בשם הירושלמי דר' מאיר היא דמחמיר בדבריהם כדברי תורה וכו' ומשו"ה הרמב"ם בחבורו פט"ו דמאכלות אסורות השמיט של דמאי ע"כ ובפ"ד דבבא מציעא האריך להכריח דבר זה וחלק על מרן ז"ל שציין בפ"י מההיא דפרק הזהב ע"כ. וכבר כתבתי שם דהדין עם מרן ז"ל דאין לו לרבינו להניח הבבלי ולתפוס הירושלמי ועוד ידוע דרכו של רבינו דהיכא דאין נפקותא לענין דינא נקט הטעם שנראה לו יותר אף שאינו פוסק כאותו תנא ומ"ש דמשו"ה השמיט רבינו פט"ו דמאכלות אסורות דתרומת מעשר ההיא דת"מ של דמאי אחר המחילה זה אינו דכיון דביאר הדין להדיא בפרקין וכפלו בפ"י כמ"ש שם איך יתכן ששם יכתוב בהיפך אלא האמת ברור כשמש ששם כתב סתם משום דלא נחית התם אלא להודיענו השיעורין שנתנו חז"ל לאיסורין ולכך כתב תרומה ותרומת מעשר שכולל בו בין של ודאי בין של דמאי ולא חש לבאר מפני שכבר ביארו במקומו באלו השני פרקים ואלו היה מדקדק התוס' יו"ט ז"ל הדברים והיה מזכיר דברי רבינו כאן לא היה כותב מ"ש. גם הרמ"ז ז"ל וס' בית דוד נר"ו שתירצו קושית התוס' יו"ט ז"ל לא ראו דברי רבינו אלה:
+**לפיכך דין ארבעתם וכו' ודין תרומת מעשר של דמאי בכל אלו הדרכים כתרומת מעשר של ודאי** כתב מרן ז"ל במשנה רפ"ב דערלה והתוס' יו"ט ז"ל כתב שם דהא דמחמרינן בתרומת מעשר של דמאי כתב הר"ש ז"ל בשם הירושלמי דר' מאיר היא דמחמיר בדבריהם כדברי תורה וכו' ומשו"ה הרמב"ם בחבורו פט"ו דמאכלות אסורות השמיט של דמאי ע"כ ובפ"ד דבבא מציעא האריך להכריח דבר זה וחלק על מרן ז"ל שציין בפ"י מההיא דפרק הזהב ע"כ. וכבר כתבתי שם דהדין עם מרן ז"ל דאין לו לרבינו להניח הבבלי ולתפוס הירושלמי ועוד ידוע דרכו של רבינו דהיכא דאין נפקותא לענין דינא נקט הטעם שנראה לו יותר אף שאינו פוסק כאותו תנא ומ"ש דמשו"ה השמיט רבינו פט"ו דמאכלות אסורות דתרומת מעשר ההיא דת"מ של דמאי אחר המחילה זה אינו דכיון דביאר הדין להדיא בפרקין וכפלו בפ"י כמ"ש שם איך יתכן ששם יכתוב בהיפך אלא האמת ברור כשמש ששם כתב סתם משום דלא נחית התם אלא להודיענו השיעורין שנתנו חז"ל לאיסורין ולכך כתב תרומה ותרומת מעשר שכולל בו בין של ודאי בין של דמאי ולא חש לבאר מפני שכבר ביארו במקומו באלו השני פרקים ואלו היה מדקדק התוס' יו"ט ז"ל הדברים והיה מזכיר דברי רבינו כאן לא היה כותב מ"ש. גם הרמ"ז ז"ל וס' בית דוד נר"ו שתירצו קושית התוס' יו"ט ז"ל לא ראו דברי רבינו אלה:
 
 
 
@@ -30792,7 +30613,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/1:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/1:2:2)
 
 
-**לוקח מעט וכו'**היינו אחר שיעשר כמ"ש בפ"ב הל' י"א עיי"ש:
+**לוקח מעט וכו'** היינו אחר שיעשר כמ"ש בפ"ב הל' י"א עיי"ש:
 
 
 
@@ -30871,7 +30692,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/1:14:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/1:14:3)
 
 
-**והפר"ח**ז"ל הוסיף להקשות מדאמרינן בפ' החולץ (יבמות דף מ"ז) דאפילו בארץ מקבלין גרים דסד"א משום טיבותא דא"י קא מגיירי והשתא נמי דליכא טיבותא איכא שכחה ופאה ולקט ומעשר עני אלמא דבחו"ל ליכא לקט ושכחה עכ"ל. וקושיא זו אף שלא תירץ בה הרב כלום מ"מ תירוצה קל מאד דהתם מדין תורה קאמר דאדפריך ואלא הא כתיב בארץ ההוא מבעי ליה דאפילו בארץ מקבלין גרים דסד"א וכו' והין הכי נמי דמדין תורה אין מתנות עניים נוהגין אלא בארץ דוקא ותדע עוד דאל"כ תקשי ליה מעובדא דלוי דלקט וכו' כנז"ל אלא ודאי דמדין תורה קאמר התם ולא נחית התם למה שתקנו חז"ל ודע שהרב קרית ספר ז"ל כתב וז"ל כל המתנות האלו אינן נוהגות מן התורה אלא בארץ וכו' ומדברי סופרים הוו נמי בחו"ל ע"כ וקצת קשה דאיך החליט הדבר דמד"ס כולן נוהגין בחו"ל דהרי לא מצינו מבואר בגמרא אלא לקט ופאה כנ"ל וצ"ל דכלפי היראה לי שכתב רבינו הוא שכתב כן גם בסמ"ג לאוין רפ"ח ייחס דבר זה לרבינו דוקא מפני שלא מצא בגמ' אלא ההיא דפרק ראשית הגז עיין עליו:
+**והפר"ח** ז"ל הוסיף להקשות מדאמרינן בפ' החולץ (יבמות דף מ"ז) דאפילו בארץ מקבלין גרים דסד"א משום טיבותא דא"י קא מגיירי והשתא נמי דליכא טיבותא איכא שכחה ופאה ולקט ומעשר עני אלמא דבחו"ל ליכא לקט ושכחה עכ"ל. וקושיא זו אף שלא תירץ בה הרב כלום מ"מ תירוצה קל מאד דהתם מדין תורה קאמר דאדפריך ואלא הא כתיב בארץ ההוא מבעי ליה דאפילו בארץ מקבלין גרים דסד"א וכו' והין הכי נמי דמדין תורה אין מתנות עניים נוהגין אלא בארץ דוקא ותדע עוד דאל"כ תקשי ליה מעובדא דלוי דלקט וכו' כנז"ל אלא ודאי דמדין תורה קאמר התם ולא נחית התם למה שתקנו חז"ל ודע שהרב קרית ספר ז"ל כתב וז"ל כל המתנות האלו אינן נוהגות מן התורה אלא בארץ וכו' ומדברי סופרים הוו נמי בחו"ל ע"כ וקצת קשה דאיך החליט הדבר דמד"ס כולן נוהגין בחו"ל דהרי לא מצינו מבואר בגמרא אלא לקט ופאה כנ"ל וצ"ל דכלפי היראה לי שכתב רבינו הוא שכתב כן גם בסמ"ג לאוין רפ"ח ייחס דבר זה לרבינו דוקא מפני שלא מצא בגמ' אלא ההיא דפרק ראשית הגז עיין עליו:
 
 
 
@@ -30959,7 +30780,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/2:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/2:11:2)
 
 
-**ועדיין לא זרע.**בשאר נוסחאות וכתב יד ועדיין לא זרה ופשוט הוא:
+**ועדיין לא זרע.** בשאר נוסחאות וכתב יד ועדיין לא זרה ופשוט הוא:
 
 
 
@@ -30989,7 +30810,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/2:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/2:18:2)
 
 
-**ובמ"ש**מרן ז"ל דמפרש רבינו דכולה ר' מאיר היא ע"כ הפר"ח ז"ל חלק עליו אמנם הרדב"ז ז"ל שם הזכיר השני תירוצים ותירוץ מרן הביאו באחרונה ואין בידינו להכריע:
+**ובמ"ש** מרן ז"ל דמפרש רבינו דכולה ר' מאיר היא ע"כ הפר"ח ז"ל חלק עליו אמנם הרדב"ז ז"ל שם הזכיר השני תירוצים ותירוץ מרן הביאו באחרונה ואין בידינו להכריע:
 
 
 
@@ -31088,7 +30909,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/3:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/3:18:2)
 
 
-**שכיון שהתחיל לקצור וכו'**קשה קצת דלעיל פ"ב הל' ה' פסק דאם קצר חצי השדה ומכר חציה הלוקח נותן פאה לכל וצ"ל דהכא היינו טעמא מפני ששייר:
+**שכיון שהתחיל לקצור וכו'** קשה קצת דלעיל פ"ב הל' ה' פסק דאם קצר חצי השדה ומכר חציה הלוקח נותן פאה לכל וצ"ל דהכא היינו טעמא מפני ששייר:
 
 
 
@@ -31143,7 +30964,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/4:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/4:4:2)
 
 
-**והשבולים שבקש וכו'**תוספתא סוף פרק שני השבולין שבקשין ושבשדות הרי אלו של בעה"ב אמר ר"ע בזה נהגו בעלי בתים עין יפה ע"כ ורבינו העתיק עיקר הדין:
+**והשבולים שבקש וכו'** תוספתא סוף פרק שני השבולין שבקשין ושבשדות הרי אלו של בעה"ב אמר ר"ע בזה נהגו בעלי בתים עין יפה ע"כ ורבינו העתיק עיקר הדין:
 
 
 
@@ -31184,7 +31005,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/4:17:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/4:17:2)
 
 
-**ואם ספק לעניים**היינו כמ"ש בהל' ו' מדכתיב תעזוב יתירה:
+**ואם ספק לעניים** היינו כמ"ש בהל' ו' מדכתיב תעזוב יתירה:
 
 
 
@@ -31269,7 +31090,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:3:2)
 
 
-**סמוך לנפה**וכן בדברי מרן ז"ל טעות סופר הניכר הוא וצ"ל לגפה והוא גדר של אבנים כמ"ש (ה"המ) [הכ"מ] ז"ל:
+**סמוך לנפה** וכן בדברי מרן ז"ל טעות סופר הניכר הוא וצ"ל לגפה והוא גדר של אבנים כמ"ש (ה"המ) [הכ"מ] ז"ל:
 
 
 
@@ -31354,7 +31175,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:12:2)
 
 
-**וכשיפנה ממקום שהוא גמר מלאכה לגורן אין לו שכחה**נראה דטענת סופר הוא וצ"ל יש לו שכחה שהרי אחר כך כתב בהיפך והפר"ח ז"ל הגיה למקום שאינו גמר מלאכה עיין עליו:
+**וכשיפנה ממקום שהוא גמר מלאכה לגורן אין לו שכחה** נראה דטענת סופר הוא וצ"ל יש לו שכחה שהרי אחר כך כתב בהיפך והפר"ח ז"ל הגיה למקום שאינו גמר מלאכה עיין עליו:
 
 
 
@@ -31373,7 +31194,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:18:2)
 
 
-**אע"פ שיש בשניהם סאתים**בנוסח אחר כתב יד מוסיף הואיל ואין בכל אחד מהם סאתים:
+**אע"פ שיש בשניהם סאתים** בנוסח אחר כתב יד מוסיף הואיל ואין בכל אחד מהם סאתים:
 
 
 
@@ -31392,7 +31213,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:23:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:23:2)
 
 
-**או הבשני**צ"ל הבישני כלשון המשנה וכן העתיק ז"ל שם ועיין למהראנ"ח ז"ל בדרשותיו ריש פרשת מסעי דף ע"ה שנתן טעם לשבח לסדור החלוקות ששנה רבינו מלשון המשנה:
+**או הבשני** צ"ל הבישני כלשון המשנה וכן העתיק ז"ל שם ועיין למהראנ"ח ז"ל בדרשותיו ריש פרשת מסעי דף ע"ה שנתן טעם לשבח לסדור החלוקות ששנה רבינו מלשון המשנה:
 
 
 
@@ -31411,7 +31232,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:26:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:26:2)
 
 
-**בכרם וכו'**היינו הרוגליות שכתוב במשנה וכ"כ רבינו שם. ומ"ש
+**בכרם וכו'** היינו הרוגליות שכתוב במשנה וכ"כ רבינו שם. ומ"ש
 
 
 ###### Maaseh Rokeach on Gifts to the Poor 5:26:3
@@ -31419,7 +31240,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:26:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:26:3)
 
 
-**מן הגפן ומן הגפנים**כתב מרן ז"ל דטעות סופר הוא כלומר מ"ש ומן הגפנים שהרי אין כן לשון המשנה ושוב כתב לקיים הגירסא מפני שאינו ניכר השכחה עד שיבצור גפן אחר וכו' ע"כ והפר"ח ז"ל כתב משום דקי"ל דשני גפנים הוי שכחה וכשעבר מהם ושכח אותם הוי שכחה וכו' ע"כ ואף דרבינו כתב בלשון יחיד שהרי כתב וישכח אותה ולפי דברי הפר"ח היה לו לכתוב אותם כיון דקאי אשני גפנים צ"ל דאשכחה קאי לפירושו ז"ל:
+**מן הגפן ומן הגפנים** כתב מרן ז"ל דטעות סופר הוא כלומר מ"ש ומן הגפנים שהרי אין כן לשון המשנה ושוב כתב לקיים הגירסא מפני שאינו ניכר השכחה עד שיבצור גפן אחר וכו' ע"כ והפר"ח ז"ל כתב משום דקי"ל דשני גפנים הוי שכחה וכשעבר מהם ושכח אותם הוי שכחה וכו' ע"כ ואף דרבינו כתב בלשון יחיד שהרי כתב וישכח אותה ולפי דברי הפר"ח היה לו לכתוב אותם כיון דקאי אשני גפנים צ"ל דאשכחה קאי לפירושו ז"ל:
 
 
 
@@ -31485,7 +31306,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/6:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/6:8:2)
 
 
-**מן החרובין שלשה קבין**בכ"י נמחק ונ"ל שיש להגיהו שהרי איתיה בירושלמי ומ"ש
+**מן החרובין שלשה קבין** בכ"י נמחק ונ"ל שיש להגיהו שהרי איתיה בירושלמי ומ"ש
 
 
 ###### Maaseh Rokeach on Gifts to the Poor 6:8:3
@@ -31526,7 +31347,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/6:15:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/6:15:1)
 
 
-**המקבל שדה וכו'.**וכ"ש האריס שהרי יש לו חלק בגוף השדה והרי הוא כבעה"ב וכמ"ש רבינו פ"ד הל' י"א ומינה שמ"ש שם ואפילו שכרו וכו' היינו בכל השדה דומיא דאריס וכו' והפר"ח ז"ל תמה על דברי רבינו ואין כאן תמיהה עיין עליו כי הוא פשוט:
+**המקבל שדה וכו'.** וכ"ש האריס שהרי יש לו חלק בגוף השדה והרי הוא כבעה"ב וכמ"ש רבינו פ"ד הל' י"א ומינה שמ"ש שם ואפילו שכרו וכו' היינו בכל השדה דומיא דאריס וכו' והפר"ח ז"ל תמה על דברי רבינו ואין כאן תמיהה עיין עליו כי הוא פשוט:
 
 
 
@@ -31738,7 +31559,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/9:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/9:15:2)
 
 
-**וליהנות מן הצדקה**דלא נימא דוקא לקט שכחה ופאה דהפקירא נינהו אלא דכיון שהותר הותר לכל:
+**וליהנות מן הצדקה** דלא נימא דוקא לקט שכחה ופאה דהפקירא נינהו אלא דכיון שהותר הותר לכל:
 
 
 
@@ -31785,7 +31606,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/10:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/10:5:1)
 
 
-**אני.**בנוסח אחר כתב יד (כי) [כתוב] אנכי וכן הוא בפסוק:
+**אני.** בנוסח אחר כתב יד (כי) [כתוב] אנכי וכן הוא בפסוק:
 
 
 
@@ -31899,7 +31720,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/1:3:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/1:3:3)
 
 
-**וראיתי**להסמ"ג ז"ל לאוין רע"ט שכתב וז"ל עוד יש חילוק בין כלאי זרעים לכלאי אילנות דבכלאי זרעים מותר לומר לגוי לזורעם ובכלאי אילנות אסור ע"כ. מפשט דבריו נראה דלא הבין דברי רבינו כפי' הר"י קורקוס ז"ל כמבואר אלא שאני תמיה על סידור דבריו שתפס במושלם דבר זה כאילו הוא דבר פשוט והלא עדיין אנו צריכים למודעי מהיכן נ"ל לרבינו דין זה עד שהראב"ד והטור השיגו עליו כנ"ל. ואחר החיפוש מצאתי להרב קרית ספר ז"ל שכתב וז"ל ומותר לומר לגוי לזרוע לו כלאי זרעים דאין האיסור אלא למי שזרע שדהו כלאים דלא נאמר הארץ לא תזרע כלאים דמהכא נפקא דמותר לזרוע שעורים בצד שדה חבירו הזרועה חיטים עכ"ל. ודין זה הזכירו רבינו בפ"ג הל' ט"ז ועיקרו בברייתא דתורת כהנים וכיון שכן הנה מקום גם לדברי הסמ"ג ז"ל ונתיישבו כל דברי רבינו דלעולם הוא פוסק לחומרא באיסור אמירה לגוי ובהא הוא שפסקה לקולא בפשיטות מהטעם הנ"ל עם כי יש מקום לישא וליתן בדברי הרב ק"ס האלה מ"מ דבריו מכוונים למעיין היטב וכ"כ מרן ז"ל בהל' ו' עיין עליו ועיין עוד להרב זרע אברהם ז"ל או"ח דף י"ד ובשו"ת נחפה בכסף דף ל"ד ומ"ש נראה לענ"ד נכון אף שלא הוזכר במפרשים ז"ל וכבר יש לנו שני עדים נאמנים בדבר ורב גוברייהו ז"ל ועיין עוד מ"ש בהל' ו':
+**וראיתי** להסמ"ג ז"ל לאוין רע"ט שכתב וז"ל עוד יש חילוק בין כלאי זרעים לכלאי אילנות דבכלאי זרעים מותר לומר לגוי לזורעם ובכלאי אילנות אסור ע"כ. מפשט דבריו נראה דלא הבין דברי רבינו כפי' הר"י קורקוס ז"ל כמבואר אלא שאני תמיה על סידור דבריו שתפס במושלם דבר זה כאילו הוא דבר פשוט והלא עדיין אנו צריכים למודעי מהיכן נ"ל לרבינו דין זה עד שהראב"ד והטור השיגו עליו כנ"ל. ואחר החיפוש מצאתי להרב קרית ספר ז"ל שכתב וז"ל ומותר לומר לגוי לזרוע לו כלאי זרעים דאין האיסור אלא למי שזרע שדהו כלאים דלא נאמר הארץ לא תזרע כלאים דמהכא נפקא דמותר לזרוע שעורים בצד שדה חבירו הזרועה חיטים עכ"ל. ודין זה הזכירו רבינו בפ"ג הל' ט"ז ועיקרו בברייתא דתורת כהנים וכיון שכן הנה מקום גם לדברי הסמ"ג ז"ל ונתיישבו כל דברי רבינו דלעולם הוא פוסק לחומרא באיסור אמירה לגוי ובהא הוא שפסקה לקולא בפשיטות מהטעם הנ"ל עם כי יש מקום לישא וליתן בדברי הרב ק"ס האלה מ"מ דבריו מכוונים למעיין היטב וכ"כ מרן ז"ל בהל' ו' עיין עליו ועיין עוד להרב זרע אברהם ז"ל או"ח דף י"ד ובשו"ת נחפה בכסף דף ל"ד ומ"ש נראה לענ"ד נכון אף שלא הוזכר במפרשים ז"ל וכבר יש לנו שני עדים נאמנים בדבר ורב גוברייהו ז"ל ועיין עוד מ"ש בהל' ו':
 
 
 ###### Maaseh Rokeach on Diverse Species 1:3:4
@@ -31959,7 +31780,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/2:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/2:1:2)
 
 
-**הן**אמת דידוע דשיעורין חציצין ומחיצין הלכה למשה מסיני כדאיתא בעירובין גם הרב קרית ספר ז"ל כתב וז"ל ושיעור זה הלכה למשה מסיני וכיון דהוי הל"מ ודאי דילקי עליו מדין תורה והנה רבינו כתב לקמן הל' ו' במה דברים אמורים בשלא נתכוון לערב ובשלא נתכוון לזרוע השני מינין שנתערבו אבל אם נתכוון וכו' אפילו חטה אחת בתוך כרי של שעורים אסור לזורעה ע"כ והוא מהירושלמי ופירוש לא נתכוון שכתב רבינו ר"ל שתחילת העירוב היה שלא לדעתו והוא אינו חפץ כי אם במין האחד בלבד כמ"ש מרן ז"ל שם וכיון שכן לענין המלקות כיון שיש בו שיעור אחד מכ"ג לוקה עכ"פ אפילו לא נתכוון ואם נתכוון אפילו שאין שם אלא חטה אחת אסור אלא דללקות בעינן תערובת שיעור אחד מכ"ג כאשר קבלו חז"ל וענין הכלאים שאסרה תורה אינו אלא לפי מראית העין שאם נראה במראית העין אסור ולוקין עליו וזה נראה שיש ללמדו מדברי רבינו פ"ג הל' ה' שכתב שלא הלכו בכלאים אלא אחר מראית העין ובפרקין הל' ז' כתב דאם אחר שזרע ראה כלאים אם היה אחד מכ"ד הרי זה ילקט וכו' מפני מראית העין ע"כ. ונראה דכוונתו ז"ל דכיון דעיקר איסורו מפני מראית העין וקבלו חז"ל דשיעורו ללקות הוא אחד מכ"ג מעתה גם בציר משיעור זה יש להחמיר ולאסור שמא יאמרו וכו' וזה דוקא אחר שצמח ונראה לעין אבל בשעת העירוב אם הוא פחות מאחד בכ"ג מותר לזורעו אף לכתחילה וכל זה מתבאר היטב מתוך דברי רבינו גם בפירוש המשנה פ"ג דכלאים כתב רבינו וז"ל שמור אלו העיקרין והוא שכלאים אין האזהרה בו אלא למראית העין עיי"ש והביאו מרן ז"ל ספ"ד.
+**הן** אמת דידוע דשיעורין חציצין ומחיצין הלכה למשה מסיני כדאיתא בעירובין גם הרב קרית ספר ז"ל כתב וז"ל ושיעור זה הלכה למשה מסיני וכיון דהוי הל"מ ודאי דילקי עליו מדין תורה והנה רבינו כתב לקמן הל' ו' במה דברים אמורים בשלא נתכוון לערב ובשלא נתכוון לזרוע השני מינין שנתערבו אבל אם נתכוון וכו' אפילו חטה אחת בתוך כרי של שעורים אסור לזורעה ע"כ והוא מהירושלמי ופירוש לא נתכוון שכתב רבינו ר"ל שתחילת העירוב היה שלא לדעתו והוא אינו חפץ כי אם במין האחד בלבד כמ"ש מרן ז"ל שם וכיון שכן לענין המלקות כיון שיש בו שיעור אחד מכ"ג לוקה עכ"פ אפילו לא נתכוון ואם נתכוון אפילו שאין שם אלא חטה אחת אסור אלא דללקות בעינן תערובת שיעור אחד מכ"ג כאשר קבלו חז"ל וענין הכלאים שאסרה תורה אינו אלא לפי מראית העין שאם נראה במראית העין אסור ולוקין עליו וזה נראה שיש ללמדו מדברי רבינו פ"ג הל' ה' שכתב שלא הלכו בכלאים אלא אחר מראית העין ובפרקין הל' ז' כתב דאם אחר שזרע ראה כלאים אם היה אחד מכ"ד הרי זה ילקט וכו' מפני מראית העין ע"כ. ונראה דכוונתו ז"ל דכיון דעיקר איסורו מפני מראית העין וקבלו חז"ל דשיעורו ללקות הוא אחד מכ"ג מעתה גם בציר משיעור זה יש להחמיר ולאסור שמא יאמרו וכו' וזה דוקא אחר שצמח ונראה לעין אבל בשעת העירוב אם הוא פחות מאחד בכ"ג מותר לזורעו אף לכתחילה וכל זה מתבאר היטב מתוך דברי רבינו גם בפירוש המשנה פ"ג דכלאים כתב רבינו וז"ל שמור אלו העיקרין והוא שכלאים אין האזהרה בו אלא למראית העין עיי"ש והביאו מרן ז"ל ספ"ד.
 
 
 ###### Maaseh Rokeach on Diverse Species 2:1:3
@@ -31967,7 +31788,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/2:1:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/2:1:3)
 
 
-**מעתה**הנה מקום לדברי מרן ז"ל שהכריח דמאחר שטעם איסור כלאים אינו אלא מפני מראית העין אזלינן בתר המיקל ע"כ דאין כוונתו שהוא מדרבנן דא"כ היכי כתב רבינו עלה דההיא מתניתין דלוקה אלא כוונתו דכיון דמסרה תורה דבר זה למראית העין מעתה אין איסורו מוחלט וברור כשאר איסורין ומועיל לנו לילך בו להקל אף שהוא מה"ת מהטעם האמור ולשון הירושלמי דקתני תמן את מרבה לבטל איסור תורה ברם הכא את מרבה לבטל מפני מראית העין ע"כ הכי פירושו לדעת רבינו והסמ"ג שאין זה דומה לשאר איסורי תורה שנאסרו בהחלט אלא איסור זה שאני דאין איסורו מוחלט שהרי לא אסרה תורה אלא מראית העין אף שכל אחד בפני עצמו מותר גם שם כלאים הכי משמע שיהיו קרובים זה לזה ונראים כמעורבים למראית העין וכ"כ הרב קרית ספר בפ"ג עיין עליו.
+**מעתה** הנה מקום לדברי מרן ז"ל שהכריח דמאחר שטעם איסור כלאים אינו אלא מפני מראית העין אזלינן בתר המיקל ע"כ דאין כוונתו שהוא מדרבנן דא"כ היכי כתב רבינו עלה דההיא מתניתין דלוקה אלא כוונתו דכיון דמסרה תורה דבר זה למראית העין מעתה אין איסורו מוחלט וברור כשאר איסורין ומועיל לנו לילך בו להקל אף שהוא מה"ת מהטעם האמור ולשון הירושלמי דקתני תמן את מרבה לבטל איסור תורה ברם הכא את מרבה לבטל מפני מראית העין ע"כ הכי פירושו לדעת רבינו והסמ"ג שאין זה דומה לשאר איסורי תורה שנאסרו בהחלט אלא איסור זה שאני דאין איסורו מוחלט שהרי לא אסרה תורה אלא מראית העין אף שכל אחד בפני עצמו מותר גם שם כלאים הכי משמע שיהיו קרובים זה לזה ונראים כמעורבים למראית העין וכ"כ הרב קרית ספר בפ"ג עיין עליו.
 
 
 ###### Maaseh Rokeach on Diverse Species 2:1:4
@@ -31975,7 +31796,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/2:1:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/2:1:4)
 
 
-**ולפ"ז**חל עלינו חובת ביאו"ר להסוגיא דפרק המוכר הנ"ל דכיון דרבינו והסמ"ג ז"ל הבינו הירושלמי הנ"ל כן מעתה נאמר שאינן מפרשין הסוגיא ההיא כפירוש רשב"ם ז"ל אלא מפרשי לה כפירוש שפירשנו בירושלמי לדעתם ז"ל דכי קאמר משום חומרא דכלאים הכוונה דחמיר מכל שאר האיסורין שהרי אין בו איסור מצד עצמו דכל אחד לבדו שרי ומה שהקפידה תורה אינו אלא למראית העין ושיערה בו תורה באחד מכ"ד ומה שהקשו אי הכי אמאי ימעט הכוונה לומר השתא דמדמית מקח וממכר לכלאים דברובע סגי הרי במקח וממכר מחיל ובטיל ולפי דבריך אמאי ימעט ולזה תירץ לו דכיון דהחמירה בו תורה אין ללמוד הימנו והיינו כאמור ונמצאו דברי רבינו והסמ"ג מכוונים.
+**ולפ"ז** חל עלינו חובת ביאו"ר להסוגיא דפרק המוכר הנ"ל דכיון דרבינו והסמ"ג ז"ל הבינו הירושלמי הנ"ל כן מעתה נאמר שאינן מפרשין הסוגיא ההיא כפירוש רשב"ם ז"ל אלא מפרשי לה כפירוש שפירשנו בירושלמי לדעתם ז"ל דכי קאמר משום חומרא דכלאים הכוונה דחמיר מכל שאר האיסורין שהרי אין בו איסור מצד עצמו דכל אחד לבדו שרי ומה שהקפידה תורה אינו אלא למראית העין ושיערה בו תורה באחד מכ"ד ומה שהקשו אי הכי אמאי ימעט הכוונה לומר השתא דמדמית מקח וממכר לכלאים דברובע סגי הרי במקח וממכר מחיל ובטיל ולפי דבריך אמאי ימעט ולזה תירץ לו דכיון דהחמירה בו תורה אין ללמוד הימנו והיינו כאמור ונמצאו דברי רבינו והסמ"ג מכוונים.
 
 
 ###### Maaseh Rokeach on Diverse Species 2:1:5
@@ -31983,7 +31804,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/2:1:5](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/2:1:5)
 
 
-**אך**ראיתי בס' צרור החיים ז"ל שהאריך הרבה בענין זה ותירץ להקושיות הנ"ל בהיפך מהמדובר והוא שהתורה לא אסרה אלא כשרוצה לזרוע כלאים וליהנות ממנו ואז אחד בכ"ג אם זרע בכוונה לוקה ופחות מזה השיעור בכוונה אפילו חטה אחת אסור מן התורה וכו' אבל אם זרע שלא בכוונה וכו' שאין כוונתו ליהנות מן האיסור אז ודאי דלא אסרתו תורה אלא שחכמים אסרו מפני מראית העין והם אמרו דפחות מרובע מתבטל בסאה ומותר לזרוע כשאין מתכוין וכו' נמצא לפי הירושלמי ודברי רבינו דהך מתניתין מיירי בשלא נתכוון לערב וכו' וע"ז אמרו בתלמודא דידן פרק המוכר לפי המסקנא דמשום חומרא דכלאים מדרבנן ימעט וכו' עכת"ד. וקשה טובא על פי' זה ולא יתכן בעולם לפי דברי רבינו והירושלמי חדא דדין המלקות לא למדו רבינו אלא מזאת המשנה דקתני בה שיעור האיסור ושיעורין הלכה למשה מסיני ועלה קאמר בירושלמי דמתניתין איירי במכנס כלומר שלא בכוונה וכמ"ש מרן ז"ל שלא היה חפץ במין האחר כלל וכיון שכן הדבר מבואר דזאת המשנה שממנה הוליד רבינו המלקות לא איירי אלא בלא כוונה דבכוונה אפילו חטה אחת אסור כמ"ש בירושלמי ועוד דכיון דרבינו כתב במה דברים אמורים בשלא נתכוון וכו' הרי מבואר כשמש דהמלקות שכתב תחילה איירי בלא נתכוון דהא ודאי עליה קאי שהרי הזכיר דאפילו חטה אחת וכו' אלא מ"ש נראה לענ"ד עיקר:
+**אך** ראיתי בס' צרור החיים ז"ל שהאריך הרבה בענין זה ותירץ להקושיות הנ"ל בהיפך מהמדובר והוא שהתורה לא אסרה אלא כשרוצה לזרוע כלאים וליהנות ממנו ואז אחד בכ"ג אם זרע בכוונה לוקה ופחות מזה השיעור בכוונה אפילו חטה אחת אסור מן התורה וכו' אבל אם זרע שלא בכוונה וכו' שאין כוונתו ליהנות מן האיסור אז ודאי דלא אסרתו תורה אלא שחכמים אסרו מפני מראית העין והם אמרו דפחות מרובע מתבטל בסאה ומותר לזרוע כשאין מתכוין וכו' נמצא לפי הירושלמי ודברי רבינו דהך מתניתין מיירי בשלא נתכוון לערב וכו' וע"ז אמרו בתלמודא דידן פרק המוכר לפי המסקנא דמשום חומרא דכלאים מדרבנן ימעט וכו' עכת"ד. וקשה טובא על פי' זה ולא יתכן בעולם לפי דברי רבינו והירושלמי חדא דדין המלקות לא למדו רבינו אלא מזאת המשנה דקתני בה שיעור האיסור ושיעורין הלכה למשה מסיני ועלה קאמר בירושלמי דמתניתין איירי במכנס כלומר שלא בכוונה וכמ"ש מרן ז"ל שלא היה חפץ במין האחר כלל וכיון שכן הדבר מבואר דזאת המשנה שממנה הוליד רבינו המלקות לא איירי אלא בלא כוונה דבכוונה אפילו חטה אחת אסור כמ"ש בירושלמי ועוד דכיון דרבינו כתב במה דברים אמורים בשלא נתכוון וכו' הרי מבואר כשמש דהמלקות שכתב תחילה איירי בלא נתכוון דהא ודאי עליה קאי שהרי הזכיר דאפילו חטה אחת וכו' אלא מ"ש נראה לענ"ד עיקר:
 
 
 
@@ -32019,7 +31840,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/3:4:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/3:4:1)
 
 
-ומ"ש **חזרת עם העוזרד.**בנ"א כת"י **התפוח עם העוזרד**.
+ומ"ש **חזרת עם העוזרד.** בנ"א כת"י **התפוח עם העוזרד**.
 
 
 ###### Maaseh Rokeach on Diverse Species 3:4:2
@@ -32027,7 +31848,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/3:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/3:4:2)
 
 
-ומ"ש **עם הרימון.**בנ"א כת"י **עם הרימין** וכן לשון המשנה פ"ק:
+ומ"ש **עם הרימון.** בנ"א כת"י **עם הרימין** וכן לשון המשנה פ"ק:
 
 
 
@@ -32046,7 +31867,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/3:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/3:9:2)
 
 
-**בשדה אחד**בנ"א כת"י בשדה אחר ברי"ש וכן משמע ממ"ש בהל' י"א:
+**בשדה אחד** בנ"א כת"י בשדה אחר ברי"ש וכן משמע ממ"ש בהל' י"א:
 
 
 
@@ -32109,7 +31930,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/3:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/3:18:2)
 
 
-**ובס'**צרור החיים ז"ל ראיתי בסוף לשונו שהקשה על המפרש וכו' ועל דברי רבינו ממתניתין דפרק לא יחפור דקתני מרחיקין את המשרה מן הירק ואם איתא דחרדל וחריע מזיקין לירקות אמאי לא קתני נמי התם הכי שמרחיקים נמי את החרדל וחריע מן הירק וכו' ורבינו ז"ל פ"י מהל' שכנים פסקה לההיא מתניתין דפרק לא יחפור וכתב דמרחיקין את המשרה מן הירק ולא כתב בחרדל וחריע מן הירק ולא מידי ע"כ ואם באנו להקשות קושיא זו תקשה אמתני' גופה דפ' לא יחפור דהא במתניתין דכלאים קתני אין סומכין לשדה תבואה חרדל וחריע ואמאי לא תני לה באידך מתני' אלא ודאי דחדא מנייהו נקט וכמו שנתבאר מדברי התוס' יו"ט ז"ל שם דלא תני התם חרדל אלא לרבותא עיי"ש:
+**ובס'** צרור החיים ז"ל ראיתי בסוף לשונו שהקשה על המפרש וכו' ועל דברי רבינו ממתניתין דפרק לא יחפור דקתני מרחיקין את המשרה מן הירק ואם איתא דחרדל וחריע מזיקין לירקות אמאי לא קתני נמי התם הכי שמרחיקים נמי את החרדל וחריע מן הירק וכו' ורבינו ז"ל פ"י מהל' שכנים פסקה לההיא מתניתין דפרק לא יחפור וכתב דמרחיקין את המשרה מן הירק ולא כתב בחרדל וחריע מן הירק ולא מידי ע"כ ואם באנו להקשות קושיא זו תקשה אמתני' גופה דפ' לא יחפור דהא במתניתין דכלאים קתני אין סומכין לשדה תבואה חרדל וחריע ואמאי לא תני לה באידך מתני' אלא ודאי דחדא מנייהו נקט וכמו שנתבאר מדברי התוס' יו"ט ז"ל שם דלא תני התם חרדל אלא לרבותא עיי"ש:
 
 
 
@@ -32164,7 +31985,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/4:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/4:12:2)
 
 
-**אפילו שמונה עשר**בכ"י אין שם אפילו:
+**אפילו שמונה עשר** בכ"י אין שם אפילו:
 
 
 
@@ -32219,7 +32040,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/5:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/5:7:2)
 
 
-**לכך**נראה לומר דרבינו פסק כרבי יאשיה לענין המלקות בלבד משום דנהוג עלמא כוותיה ויש לנו להקל במלקות דבמקום מיתה עומד משא"כ לענין האיסור פסק כרבנן דס"ל חטה וחרצן שעורה וחרצן לחוד כדאיתא בחולין דף פ"ב ולכך אסר בהחלט הזריעה והפירות והיינו סתם ברייתא דפרק כל גגות שציין מרן ז"ל לדינו של רבינו דכיון דקתני זריעה סתמא משמע בחד מינא לחוד והיא סברת רבנן דפליגי ארבי יאשיה. וראה רבינו ג"כ לחוש לסברת רבנן מכח כמה משניות וברייתות דסתמן כרבנן לאסור אפילו במין אחד כמ"ש התוס' ז"ל וזו אין צריך לפנים דכיון דנהוג עלמא כרבי יאשיה משמע דמצד הדין לית הלכתא כוותיה ובהכי ניחא הכל זולת דברי הר"ן ז"ל שהביא מרן ז"ל בפ"א שם שכתב דלענין איסור הפירות בחד מינא נמי אסור אפי' לדעת רבי יאשיה וכו' ע"כ דהא ודאי מההיך סוגיא דפרק מעשר בהמה משמע להדיא דלרבי יאשיה הוא מותר גמור גם למרן ז"ל שתמה שם דלמה השמיט רבינו הא והניחו בצ"ע ולא זכר מ"ש רבינו בפרקין וזה צריך ישוב גדול:
+**לכך** נראה לומר דרבינו פסק כרבי יאשיה לענין המלקות בלבד משום דנהוג עלמא כוותיה ויש לנו להקל במלקות דבמקום מיתה עומד משא"כ לענין האיסור פסק כרבנן דס"ל חטה וחרצן שעורה וחרצן לחוד כדאיתא בחולין דף פ"ב ולכך אסר בהחלט הזריעה והפירות והיינו סתם ברייתא דפרק כל גגות שציין מרן ז"ל לדינו של רבינו דכיון דקתני זריעה סתמא משמע בחד מינא לחוד והיא סברת רבנן דפליגי ארבי יאשיה. וראה רבינו ג"כ לחוש לסברת רבנן מכח כמה משניות וברייתות דסתמן כרבנן לאסור אפילו במין אחד כמ"ש התוס' ז"ל וזו אין צריך לפנים דכיון דנהוג עלמא כרבי יאשיה משמע דמצד הדין לית הלכתא כוותיה ובהכי ניחא הכל זולת דברי הר"ן ז"ל שהביא מרן ז"ל בפ"א שם שכתב דלענין איסור הפירות בחד מינא נמי אסור אפי' לדעת רבי יאשיה וכו' ע"כ דהא ודאי מההיך סוגיא דפרק מעשר בהמה משמע להדיא דלרבי יאשיה הוא מותר גמור גם למרן ז"ל שתמה שם דלמה השמיט רבינו הא והניחו בצ"ע ולא זכר מ"ש רבינו בפרקין וזה צריך ישוב גדול:
 
 
 
@@ -32340,7 +32161,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/6:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/6:6:2)
 
 
-**ואח"כ יחזור וכו'**דבר פשוט הוא וכ"כ בפי' המשנה:
+**ואח"כ יחזור וכו'** דבר פשוט הוא וכ"כ בפי' המשנה:
 
 
 
@@ -32359,7 +32180,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/6:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/6:7:2)
 
 
-**בתוך הדלעת שיבשה**אף שבמשנה אמרו דלעת סתם משום דאם היא לחה קצת תיפוק לי משום הדלעת עצמה אך מ"ש
+**בתוך הדלעת שיבשה** אף שבמשנה אמרו דלעת סתם משום דאם היא לחה קצת תיפוק לי משום הדלעת עצמה אך מ"ש
 
 
 ###### Maaseh Rokeach on Diverse Species 6:7:3
@@ -32367,7 +32188,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/6:7:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/6:7:3)
 
 
-**ונעשית כסילון**לא ידעתי מאי אריא. והנה בעיקר הדין הרע"ב ז"ל פירש וז"ל המבריך את הגפן בארץ ועוברת ההברכה חוץ לששה טפחים דבתוך ששה טפחים אפילו יש עפר על גבה ג' טפחים אסור משום עבודת גפן יחידית ע"כ וכ"כ המפרש על הירושלמי וכן נראה מדברי רבינו בפי' המשנה וכאן סתם רבינו משום דס"ל שזה לא נאמר אלא כשעיקר הגפן נראה וכמ"ש בהל' ח' ועיין מ"ש בריש פרק שביעי:
+**ונעשית כסילון** לא ידעתי מאי אריא. והנה בעיקר הדין הרע"ב ז"ל פירש וז"ל המבריך את הגפן בארץ ועוברת ההברכה חוץ לששה טפחים דבתוך ששה טפחים אפילו יש עפר על גבה ג' טפחים אסור משום עבודת גפן יחידית ע"כ וכ"כ המפרש על הירושלמי וכן נראה מדברי רבינו בפי' המשנה וכאן סתם רבינו משום דס"ל שזה לא נאמר אלא כשעיקר הגפן נראה וכמ"ש בהל' ח' ועיין מ"ש בריש פרק שביעי:
 
 
 
@@ -32397,7 +32218,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/6:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/6:12:2)
 
 
-**אילן שאינו עושה פירות כגון וכו'**משמע דאם עושה שום פרי אפילו סרק מהני להתיר ויש חולקין עיין להתוס' יו"ט ז"ל:
+**אילן שאינו עושה פירות כגון וכו'** משמע דאם עושה שום פרי אפילו סרק מהני להתיר ויש חולקין עיין להתוס' יו"ט ז"ל:
 
 
 
@@ -32493,7 +32314,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/7:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/7:18:2)
 
 
-**ואם השוה וכו'**בנוסח אחר כתב יד לפיכך אם השוה וכו':
+**ואם השוה וכו'** בנוסח אחר כתב יד לפיכך אם השוה וכו':
 
 
 
@@ -32548,7 +32369,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/8:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/8:7:2)
 
 
-**אם יש בה מלא בוצר וכו'**בירושלמי ריש פ"ו הביאו משנה זו ואמר רבי יונה אמה בוצר ואמה סלו אמה בוצר ואמה סלו ע"כ פי' שמכל צד יהיה בו אמה לבוצר ואמה לסלו:
+**אם יש בה מלא בוצר וכו'** בירושלמי ריש פ"ו הביאו משנה זו ואמר רבי יונה אמה בוצר ואמה סלו אמה בוצר ואמה סלו ע"כ פי' שמכל צד יהיה בו אמה לבוצר ואמה לסלו:
 
 
 
@@ -32567,7 +32388,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/8:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/8:8:2)
 
 
-**או בכולם**טעות סופר הניכר הוא וצ"ל או בסולם וכ"כ הר"ש ז"ל והרע"ב ז"ל:
+**או בכולם** טעות סופר הניכר הוא וצ"ל או בסולם וכ"כ הר"ש ז"ל והרע"ב ז"ל:
 
 
 
@@ -32586,7 +32407,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/8:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/8:9:2)
 
 
-**ואע"פ שהזרע מכוון וכו'**פי' להלן מן העריס שהוא עשוי בקרן זוית של הכתלים ומתבאר עוד מתוך פירושו להמשנה עיין עליו:
+**ואע"פ שהזרע מכוון וכו'** פי' להלן מן העריס שהוא עשוי בקרן זוית של הכתלים ומתבאר עוד מתוך פירושו להמשנה עיין עליו:
 
 
 
@@ -32605,7 +32426,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/8:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/8:13:2)
 
 
-**ואם אמר לתינוק וכו'**היינו מדאמרינן בפ' תולין גבי כשותא בכרמא דרב משרשיא יהיב פרוטה לתינוק גוי וזרע ליה וכו' וצ"ל דהוה זורע שני מיני זרעים וחרצן במפולת יד וכו' ע"כ מכאן קשה קצת למ"ש בב"י יו"ד סי' רצ"ה גבי מ"ש הטור דאסור להניח לגוי להרכיב בשלו שכ"כ הרמב"ם וכ"כ הרא"ש מדאמרינן בפ' תולין דאפילו כשותא בכרמא אסור להניח לגוי לזרוע בכרמו ע"כ ולפי דברי מרן כאן דהא דכשותא בכרמא הוי חטה ושעורה וחרצן במפולת יד דהוי דאורייתא לישראל מאי אפילו דקאמר הן אמת שהן דברי הרא"ש ז"ל אבל מ"מ לא הו"ל לפתוכי דברי הרמב"ם בזה כיון שאין הראיה שוה. אכן בהכרח צ"ל דלא נחית התם הרב ב"י אלא לאשמועינן הדין וסברות הגדולים ז"ל אמנם אי קשיא מ"ש בפ"א עיי"ש.
+**ואם אמר לתינוק וכו'** היינו מדאמרינן בפ' תולין גבי כשותא בכרמא דרב משרשיא יהיב פרוטה לתינוק גוי וזרע ליה וכו' וצ"ל דהוה זורע שני מיני זרעים וחרצן במפולת יד וכו' ע"כ מכאן קשה קצת למ"ש בב"י יו"ד סי' רצ"ה גבי מ"ש הטור דאסור להניח לגוי להרכיב בשלו שכ"כ הרמב"ם וכ"כ הרא"ש מדאמרינן בפ' תולין דאפילו כשותא בכרמא אסור להניח לגוי לזרוע בכרמו ע"כ ולפי דברי מרן כאן דהא דכשותא בכרמא הוי חטה ושעורה וחרצן במפולת יד דהוי דאורייתא לישראל מאי אפילו דקאמר הן אמת שהן דברי הרא"ש ז"ל אבל מ"מ לא הו"ל לפתוכי דברי הרמב"ם בזה כיון שאין הראיה שוה. אכן בהכרח צ"ל דלא נחית התם הרב ב"י אלא לאשמועינן הדין וסברות הגדולים ז"ל אמנם אי קשיא מ"ש בפ"א עיי"ש.
 
 
 ###### Maaseh Rokeach on Diverse Species 8:13:3
@@ -32613,7 +32434,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/8:13:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/8:13:3)
 
 
-**ומ"ש**מרן עוד וקשיא לן מאחר שאסור באכילה למה ליה לרב משרשיא למזרעיה וכו' ע"כ אף לפי מ"ש לעיל דהא דרב משרשיא הוה חטה ושעורה וחרצן במפולת יד דהוי דאורייתא אתי שפיר ודו"ק ומ"ש מרן ז"ל בסוף דבריו דס"ל לרבינו דרבי יאשיה מודה דאף באין שם ג' מינין אסור ע"כ קשה מהסוגיא דבכורות דף נ"ד דמשמע התם דלרבי יאשיה חטה וחרצן או שעורה וחרצן לא נאסרו כלל וכבר כתבתי בזה לעיל פ"ה הל' ז':
+**ומ"ש** מרן עוד וקשיא לן מאחר שאסור באכילה למה ליה לרב משרשיא למזרעיה וכו' ע"כ אף לפי מ"ש לעיל דהא דרב משרשיא הוה חטה ושעורה וחרצן במפולת יד דהוי דאורייתא אתי שפיר ודו"ק ומ"ש מרן ז"ל בסוף דבריו דס"ל לרבינו דרבי יאשיה מודה דאף באין שם ג' מינין אסור ע"כ קשה מהסוגיא דבכורות דף נ"ד דמשמע התם דלרבי יאשיה חטה וחרצן או שעורה וחרצן לא נאסרו כלל וכבר כתבתי בזה לעיל פ"ה הל' ז':
 
 
 
@@ -32665,7 +32486,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/9:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/9:6:2)
 
 
-**ובהכי**ניחא טפי למ"ש הש"ך ז"ל ביו"ד סי' רצ"ז על מ"ש השו"ע דאם היו אמותיהם מין אחד מותר ופי' ז"ל דכשאביהן מין אחד דוקא קאמר וכו' דמלבד דהוי היפך מה שהבין הרא"ש ומרן ז"ל דמדקפיד אאמהות שמע מינה דאין להקפיד על אבותם ולא עוד אלא שנתקשה שם על מ"ש מרן ב"י בשו"ע דאם היו אמותיהם שני מינין אסור להרכיבן זה על זה אע"פ שאבותיהם מין אחד והקשה ז"ל דאיפכא הו"ל למימר אע"פ שאבותיהם שני מינין וכו' ונדחק בדבר הרבה עיין עליו. אמנם לפי דרכנו תפול קושיא זו אף על דברי מרן גופיה אך כפי מה שהבין דברי רבינו הדין עמו ודו"ק:
+**ובהכי** ניחא טפי למ"ש הש"ך ז"ל ביו"ד סי' רצ"ז על מ"ש השו"ע דאם היו אמותיהם מין אחד מותר ופי' ז"ל דכשאביהן מין אחד דוקא קאמר וכו' דמלבד דהוי היפך מה שהבין הרא"ש ומרן ז"ל דמדקפיד אאמהות שמע מינה דאין להקפיד על אבותם ולא עוד אלא שנתקשה שם על מ"ש מרן ב"י בשו"ע דאם היו אמותיהם שני מינין אסור להרכיבן זה על זה אע"פ שאבותיהם מין אחד והקשה ז"ל דאיפכא הו"ל למימר אע"פ שאבותיהם שני מינין וכו' ונדחק בדבר הרבה עיין עליו. אמנם לפי דרכנו תפול קושיא זו אף על דברי מרן גופיה אך כפי מה שהבין דברי רבינו הדין עמו ודו"ק:
 
 
 ###### Maaseh Rokeach on Diverse Species 9:6:3
@@ -32714,7 +32535,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/9:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/9:11:2)
 
 
-**שוב**ראיתי להמל"מ ז"ל שנתקשה בדברי מרן אלו ופי' דעת רבינו דקודם פדיון קאמר דלוקה אכן אחר שנפדה אין בו אלא איסור בעלמא כמ"ש פ"א דהלכות מעילה דאסור להרביע בבכור או בפסולי המוקדשין עיי"ש. ולענ"ד איני רואה הכרח חותך לזה דאם קודם שנפדה קאמר רבינו היכי קרי ליה הכא חול ואי משום שהומם מ"מ הקדושה שבו לא פקעה בהכי מכ"ש דאפי' אחר שנפדה אסר רבינו הגיזה והעבודה שם ומשמע דמדאורייתא קאמר שהרי כתב שם אבל המקדיש בעלת מום קבוע למזבח אינה אסורה בגיזה ועבודה אלא מדבריהם מכלל דעד השתא מדין תורה קאמר והרב כתב שם דמאי דאסור בגיזה ועבודה לא חשיב קדושה ולא זכיתי להבינו שאם אינה חשובה קדושה למה מועל בה מדין תורה. לכך יותר נראה לענ"ד לומר דודאי אחר שנפדית קאמר רבינו דלוקה דאז הוי כקדש וחול מעורבין זה בזה אמנם קודם שנפדית הרי היא בקדושתה הראשונה אלא שמקודם היתה ראויה למזבח ואחר שהוממה היא לבדק הבית וקדושתה לענין גיזה ועבודה וכו' הרי היא כמו שהיתה. וההיא שכתב רבינו דאסור להרביע בבכור ובפסולי המוקדשין איירי או בכולל בין קודם פדיון בין אחריו ומלבד איסור הכלאים ניתוסף בו איסור עבודה בקדשים לענין מעילה או איירי בקודם שנפדו דוקא דאין שייך בו כלאים כאמור אלא משום עבודה בקדשים ומאי דנקט לשון איסור הוא מפני שהעתיק דברי הברייתא דמועד קטן דף י"ב דקתני אין מרביעין בבכור ולא בפסולי המוקדשין ע"כ ולעולם שהכל לפי דינו ומרן ז"ל שם לא זכר מזאת הברייתא והבין שרבינו הוציא אותו דין מההיא דמכות שהיא דינו של רבינו כאן ומכח זה הקשה על רבינו דלמה לא כתב שלוקה ולחלוקא דבכור לא ציין מהיכן הוציאה רבינו והדבר ברור כשמש עד שראיתי להמל"מ שם שכתב כן אלא שהאריך ללא צורך כמבואר.
+**שוב** ראיתי להמל"מ ז"ל שנתקשה בדברי מרן אלו ופי' דעת רבינו דקודם פדיון קאמר דלוקה אכן אחר שנפדה אין בו אלא איסור בעלמא כמ"ש פ"א דהלכות מעילה דאסור להרביע בבכור או בפסולי המוקדשין עיי"ש. ולענ"ד איני רואה הכרח חותך לזה דאם קודם שנפדה קאמר רבינו היכי קרי ליה הכא חול ואי משום שהומם מ"מ הקדושה שבו לא פקעה בהכי מכ"ש דאפי' אחר שנפדה אסר רבינו הגיזה והעבודה שם ומשמע דמדאורייתא קאמר שהרי כתב שם אבל המקדיש בעלת מום קבוע למזבח אינה אסורה בגיזה ועבודה אלא מדבריהם מכלל דעד השתא מדין תורה קאמר והרב כתב שם דמאי דאסור בגיזה ועבודה לא חשיב קדושה ולא זכיתי להבינו שאם אינה חשובה קדושה למה מועל בה מדין תורה. לכך יותר נראה לענ"ד לומר דודאי אחר שנפדית קאמר רבינו דלוקה דאז הוי כקדש וחול מעורבין זה בזה אמנם קודם שנפדית הרי היא בקדושתה הראשונה אלא שמקודם היתה ראויה למזבח ואחר שהוממה היא לבדק הבית וקדושתה לענין גיזה ועבודה וכו' הרי היא כמו שהיתה. וההיא שכתב רבינו דאסור להרביע בבכור ובפסולי המוקדשין איירי או בכולל בין קודם פדיון בין אחריו ומלבד איסור הכלאים ניתוסף בו איסור עבודה בקדשים לענין מעילה או איירי בקודם שנפדו דוקא דאין שייך בו כלאים כאמור אלא משום עבודה בקדשים ומאי דנקט לשון איסור הוא מפני שהעתיק דברי הברייתא דמועד קטן דף י"ב דקתני אין מרביעין בבכור ולא בפסולי המוקדשין ע"כ ולעולם שהכל לפי דינו ומרן ז"ל שם לא זכר מזאת הברייתא והבין שרבינו הוציא אותו דין מההיא דמכות שהיא דינו של רבינו כאן ומכח זה הקשה על רבינו דלמה לא כתב שלוקה ולחלוקא דבכור לא ציין מהיכן הוציאה רבינו והדבר ברור כשמש עד שראיתי להמל"מ שם שכתב כן אלא שהאריך ללא צורך כמבואר.
 
 
 ###### Maaseh Rokeach on Diverse Species 9:11:3
@@ -32722,7 +32543,7 @@ Version (He): Friedberg Edition (Segments: 95, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/9:11:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Diverse%20Species/r/9:11:3)
 
 
-**גם**ראיתי להמל"מ ז"ל כאן שנתקשה בדברי הראב"ד ז"ל דלמה לא השיג על רבינו בעיקר הדין שכתב לעיל הל' ז' דדין כלאים אינו נוהג אלא בטהורה והניחו בצ"ע עיי"ש. ולענ"ד י"ל דלעולם גם בעיקר הדין הוא חולק על רבינו אלא דלעיל לא ראה מקום להשיגו מפני שרבינו יצק יסודתו בפסוק שאמר בפי' שור וחמור והמשנה דכלאים כבר ביארה ז"ל לפי דעתו כנ"ל משא"כ בהא דפסולי המוקדשין דאין לנו שום ביאור לומר דטעם הדבר הוא מפני היותה כטמאה כאן מצא מקום להשיג מכ"ש דממילא יפול כל הדין לדעת הראב"ד ז"ל וכן זכיתי ומצאתי להרדב"ז ז"ל שנדפס מחדש בסי' רפ"ט שכתב בפשיטות שהראב"ד השיג על רבינו בעיקר הדין עיי"ש. ואנו לא מצאנו כי אם זאת ההשגה ודו"ק:
+**גם** ראיתי להמל"מ ז"ל כאן שנתקשה בדברי הראב"ד ז"ל דלמה לא השיג על רבינו בעיקר הדין שכתב לעיל הל' ז' דדין כלאים אינו נוהג אלא בטהורה והניחו בצ"ע עיי"ש. ולענ"ד י"ל דלעולם גם בעיקר הדין הוא חולק על רבינו אלא דלעיל לא ראה מקום להשיגו מפני שרבינו יצק יסודתו בפסוק שאמר בפי' שור וחמור והמשנה דכלאים כבר ביארה ז"ל לפי דעתו כנ"ל משא"כ בהא דפסולי המוקדשין דאין לנו שום ביאור לומר דטעם הדבר הוא מפני היותה כטמאה כאן מצא מקום להשיג מכ"ש דממילא יפול כל הדין לדעת הראב"ד ז"ל וכן זכיתי ומצאתי להרדב"ז ז"ל שנדפס מחדש בסי' רפ"ט שכתב בפשיטות שהראב"ד השיג על רבינו בעיקר הדין עיי"ש. ואנו לא מצאנו כי אם זאת ההשגה ודו"ק:
 
 
 
@@ -32894,7 +32715,7 @@ Version (He): Friedberg Edition (Segments: 40, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Appraisals%20and%20Devoted%20Property/r/1:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Appraisals%20and%20Devoted%20Property/r/1:3:2)
 
 
-**ויותר**נראה לומר דטעמו של רבינו משום דבעיקר מחלוקת ר"מ ורבנן חזינן לרב דאייתי דברי ר"מ כדאיתא בסוגיין דערכין אלא דבאיזה מקומות משמע דס"ל כחכמים וכמ"ש התוס' ז"ל ד"ה הא מני וכו' והשתא אם נאמר כפשט הסוגיא דחכמים ס"ל במקדיש עבדו שיתן דמיו ובמקדיש עצמו ולא כלום הו"ל ג' מחלוקות וזו לא שמענו ותו איכא למידק דכי קאמר תלמודא הא מני ר"מ היא אמאי לא דחי ליה דרב תנא הוא ופליג כדדחי לעיל אמתני' דמקדיש נכסיו וכו' אלא ודאי דהך דקאמר הא מני ר"מ היא לרווחא דמלתא קאמר ליה ודרך שקלא וטריא לא לפי האמת דלפי האמת גם כרבנן אתיא ומאי דקאמר אלא איהו לדמי קאי הכוונה לענין מכר וכמ"ש רש"י ז"ל אמנם לענין דמים בעלמא ליתן שיוויו הה"נ דהא הקדש בכדי לא פקע וזה הקדיש עצמו ואף דלענין ערכין אינו כן התם משום דהוי פרט מיוחד משא"כ מקדיש לגבוה להדיא דאמדינן דעתיה דודאי לשם שמים נתכוון ואמטו להכי פסק רבינו התם שיתן את דמיו מכ"ש דקרוב לשמוע דלכ"ע הוא ונכון:
+**ויותר** נראה לומר דטעמו של רבינו משום דבעיקר מחלוקת ר"מ ורבנן חזינן לרב דאייתי דברי ר"מ כדאיתא בסוגיין דערכין אלא דבאיזה מקומות משמע דס"ל כחכמים וכמ"ש התוס' ז"ל ד"ה הא מני וכו' והשתא אם נאמר כפשט הסוגיא דחכמים ס"ל במקדיש עבדו שיתן דמיו ובמקדיש עצמו ולא כלום הו"ל ג' מחלוקות וזו לא שמענו ותו איכא למידק דכי קאמר תלמודא הא מני ר"מ היא אמאי לא דחי ליה דרב תנא הוא ופליג כדדחי לעיל אמתני' דמקדיש נכסיו וכו' אלא ודאי דהך דקאמר הא מני ר"מ היא לרווחא דמלתא קאמר ליה ודרך שקלא וטריא לא לפי האמת דלפי האמת גם כרבנן אתיא ומאי דקאמר אלא איהו לדמי קאי הכוונה לענין מכר וכמ"ש רש"י ז"ל אמנם לענין דמים בעלמא ליתן שיוויו הה"נ דהא הקדש בכדי לא פקע וזה הקדיש עצמו ואף דלענין ערכין אינו כן התם משום דהוי פרט מיוחד משא"כ מקדיש לגבוה להדיא דאמדינן דעתיה דודאי לשם שמים נתכוון ואמטו להכי פסק רבינו התם שיתן את דמיו מכ"ש דקרוב לשמוע דלכ"ע הוא ונכון:
 
 
 
@@ -32924,7 +32745,7 @@ Version (He): Friedberg Edition (Segments: 40, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Appraisals%20and%20Devoted%20Property/r/1:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Appraisals%20and%20Devoted%20Property/r/1:6:2)
 
 
-**ולענ"ד**יתורץ זה במ"ש רבינו פרק ח' דמתנות עניים הל' ח' כותי שהתנדב לבד"ה אין מקבלין ממנו לכתחילה ואם לקחו ממנו אין מחזירין לו וכו' ע"כ והוא פי' למ"ש בגמרא דרמו מתניתא אהדדיה ותירצו הא בתוך הא בסוף ומפרש רבינו הא לכתחילה הא דיעבד ועוד אמרו שם דדבר המסויים אין מקבלין מהם דבר שאינו מסויים מקבלין מהם וכו' ע"כ ופסקו רבינו שם במתנות עניים ולפ"ז רבינו ס"ל דעיקר קרא דלא לכם ולנו דהוי לעיכובא לגמרי אתא לדבר המסויים כמ"ש במת"ע להדיא ובדבר שאינו מסויים מחלקינן בין לכתחילה לדיעבד מכח רומיא דמתניתא ועל כרחך מלא לכם ולנו נפקא וזהו מה שחילק שם בגוי המתנדב לבד"ה בין לכתחילה לדיעבד והביא בסוף פסוק דלא לכם ולנו דעיקרו לדבר המסויים ומינה ילפינן לדבר שאינו מסויים לכתחילה מיהא אמנם בדיעבד ואינו דבר מסויים מקבלין ונופלין לבד"ה כפשטא דברייתא ושייך שפיר בהו מעילה וזהו מ"ש בהל' מעילה דקדשי גוים לבד"ה מועלין בהם וכל זה הוא כשהתנדב הגוי לבד"ה להדיא אבל אם הוא דרך נדר בעלמא כגון שאמר דמי עלי או דמי פלוני עלי אף דאפילו לכתחילה מקבלין כיון שלא הזכיר לבד"ה מ"מ יעשו הבי"ד מה שיראה להם ולא יפלו ללשכת בד"ה כיון שנתמעטו מקרא דלא לכם ולנו והיינו מ"ש לקמן הל' י"א והוא ממתניתין דושוין שנודרין ונידרין ונמצאו דברי רבינו מכוונין.
+**ולענ"ד** יתורץ זה במ"ש רבינו פרק ח' דמתנות עניים הל' ח' כותי שהתנדב לבד"ה אין מקבלין ממנו לכתחילה ואם לקחו ממנו אין מחזירין לו וכו' ע"כ והוא פי' למ"ש בגמרא דרמו מתניתא אהדדיה ותירצו הא בתוך הא בסוף ומפרש רבינו הא לכתחילה הא דיעבד ועוד אמרו שם דדבר המסויים אין מקבלין מהם דבר שאינו מסויים מקבלין מהם וכו' ע"כ ופסקו רבינו שם במתנות עניים ולפ"ז רבינו ס"ל דעיקר קרא דלא לכם ולנו דהוי לעיכובא לגמרי אתא לדבר המסויים כמ"ש במת"ע להדיא ובדבר שאינו מסויים מחלקינן בין לכתחילה לדיעבד מכח רומיא דמתניתא ועל כרחך מלא לכם ולנו נפקא וזהו מה שחילק שם בגוי המתנדב לבד"ה בין לכתחילה לדיעבד והביא בסוף פסוק דלא לכם ולנו דעיקרו לדבר המסויים ומינה ילפינן לדבר שאינו מסויים לכתחילה מיהא אמנם בדיעבד ואינו דבר מסויים מקבלין ונופלין לבד"ה כפשטא דברייתא ושייך שפיר בהו מעילה וזהו מ"ש בהל' מעילה דקדשי גוים לבד"ה מועלין בהם וכל זה הוא כשהתנדב הגוי לבד"ה להדיא אבל אם הוא דרך נדר בעלמא כגון שאמר דמי עלי או דמי פלוני עלי אף דאפילו לכתחילה מקבלין כיון שלא הזכיר לבד"ה מ"מ יעשו הבי"ד מה שיראה להם ולא יפלו ללשכת בד"ה כיון שנתמעטו מקרא דלא לכם ולנו והיינו מ"ש לקמן הל' י"א והוא ממתניתין דושוין שנודרין ונידרין ונמצאו דברי רבינו מכוונין.
 
 
 ###### Maaseh Rokeach on Appraisals and Devoted Property 1:6:3
@@ -32932,7 +32753,7 @@ Version (He): Friedberg Edition (Segments: 40, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Appraisals%20and%20Devoted%20Property/r/1:6:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Appraisals%20and%20Devoted%20Property/r/1:6:3)
 
 
-**עוד**ראיתי להקרית ספר שכתב דדרשא דלא לכם ולנו הויא מדרבנן דמדאורייתא מועלים בהם דהא ילפינן חטא חטא מתרומה וכו' עיין עליו ולפי דבריו ק"ק דכיון דמדאורייתא חל עלייהו קדושה ומועלין בהם איך יכולין הבי"ד להוציאן לחולין דבמאי פקעא קדושתן ויש ליישב עוד ראיתי להר"ח אבולעפיה [בס' עץ החיים] ז"ל פרשת בחקותי דף ס"ג שתמה על מ"ש מרן ז"ל דרבינו פסק כר' מאיר משום דאמר רבא מסתברא ממה שהקשה התוס' דהיכי תנן זה וזה מודים שנודרין ונידרין והא כתיב לא לכם ולנו וכו' ורבינו פסק דהאומר דמי עלי יוציאוהו הבי"ד וכו' דאימא הכי גם לר' יהודה דיוציאוהו וכו' ומה הכרח הביא רבא מקרא דלא לכם ולנו וכו' והניח דברי מרן בצ"ע. ולענ"ד גברא קחזינא וכו' דאף לסברת ר"י לא יתכן זה דבשלמא בנדרים דלא כתיבי ואין הדבר קצוב מצו חז"ל לשנות בהם כפי הדין משא"כ בערכין האמורין בתורה ודמן קצובין ודינם שוה שיפלו לבד"ה אין להשוות זה לנדרים ולומר שיוציאוהו לדברים אחרים אלא כדינן ודין המלך שהוזכר שם רבינו מפרשה מפני אימת מלכות וכו':
+**עוד** ראיתי להקרית ספר שכתב דדרשא דלא לכם ולנו הויא מדרבנן דמדאורייתא מועלים בהם דהא ילפינן חטא חטא מתרומה וכו' עיין עליו ולפי דבריו ק"ק דכיון דמדאורייתא חל עלייהו קדושה ומועלין בהם איך יכולין הבי"ד להוציאן לחולין דבמאי פקעא קדושתן ויש ליישב עוד ראיתי להר"ח אבולעפיה [בס' עץ החיים] ז"ל פרשת בחקותי דף ס"ג שתמה על מ"ש מרן ז"ל דרבינו פסק כר' מאיר משום דאמר רבא מסתברא ממה שהקשה התוס' דהיכי תנן זה וזה מודים שנודרין ונידרין והא כתיב לא לכם ולנו וכו' ורבינו פסק דהאומר דמי עלי יוציאוהו הבי"ד וכו' דאימא הכי גם לר' יהודה דיוציאוהו וכו' ומה הכרח הביא רבא מקרא דלא לכם ולנו וכו' והניח דברי מרן בצ"ע. ולענ"ד גברא קחזינא וכו' דאף לסברת ר"י לא יתכן זה דבשלמא בנדרים דלא כתיבי ואין הדבר קצוב מצו חז"ל לשנות בהם כפי הדין משא"כ בערכין האמורין בתורה ודמן קצובין ודינם שוה שיפלו לבד"ה אין להשוות זה לנדרים ולומר שיוציאוהו לדברים אחרים אלא כדינן ודין המלך שהוזכר שם רבינו מפרשה מפני אימת מלכות וכו':
 
 
 
@@ -33275,7 +33096,7 @@ Version (He): Friedberg Edition (Segments: 40, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Appraisals%20and%20Devoted%20Property/r/8:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Appraisals%20and%20Devoted%20Property/r/8:12:2)
 
 
-**כל**זה הוצרכתי לכתוב מפני שראיתי בס' לחם יהודה נר"ו בהל' נדרים שהבין שכוונת מרן לציין על עיקר דברי רבינו במ"ש אע"פ שההקדשות וכו' מההיא דריש חולין ותמה עליו דמההיא הויא תיובתיה שהרי שם ר' יהודה חילק בין הרי זו להרי עלי ורבינו הזכיר ערכין דהוי הרי עלי גם הקשה על רבינו דאיך פסק כן גם תמה על הרב לח"מ ז"ל שזיווג דין זה של רבינו עם מ"ש בסוף נדרים והקשה עליו כמה קושיות עיין עליו וסוף דבריו הניח הכל בצ"ע. ורבינו זלה"ה לא כן ידמה ולבב מרן ז"ל לא כן יחשוב שהרי בפ"א דנדרים כשהזכיר רבינו נדרי כשרים דלא אמר כלום כתב שאין הכשרים נודרין בדרך איסור וכעס כלומר אלא דרך ישוב הדעת וכוונת הלב לשם שמים כההיא דשמעון הצדיק וכו' וגם למה שהבין הרב לחם יהודה נר"ו הרי התוס' כתבו שם דההיא סוגיא אתיא כלישנא בתרא דריש נדרים דבנדבה פליגי וכו' ורבינו לא פסק כלישנא בתרא שהרי לא הזכיר תקלה וההיא דחסידים הראשונים וכו' שהיא סברת ר"י שם אלא הזכיר ההיא דשמעון הצדיק שהרי כתב וכן מי שהיה מתגאה ביופיו וכלל עמה כל הנהו וההיא דשמעון הצדיק הויא נדר גמור כמבואר מסתמא גם הערכין הויא דכוותיה במי שמכיר עצמו שהוא כילי וכיוצא ואין כאן שום קושי לא על רבינו ולא על מרן ז"ל ולא על הרב לח"מ ז"ל כי כל הישר הולך תהלה להשי"ת:
+**כל** זה הוצרכתי לכתוב מפני שראיתי בס' לחם יהודה נר"ו בהל' נדרים שהבין שכוונת מרן לציין על עיקר דברי רבינו במ"ש אע"פ שההקדשות וכו' מההיא דריש חולין ותמה עליו דמההיא הויא תיובתיה שהרי שם ר' יהודה חילק בין הרי זו להרי עלי ורבינו הזכיר ערכין דהוי הרי עלי גם הקשה על רבינו דאיך פסק כן גם תמה על הרב לח"מ ז"ל שזיווג דין זה של רבינו עם מ"ש בסוף נדרים והקשה עליו כמה קושיות עיין עליו וסוף דבריו הניח הכל בצ"ע. ורבינו זלה"ה לא כן ידמה ולבב מרן ז"ל לא כן יחשוב שהרי בפ"א דנדרים כשהזכיר רבינו נדרי כשרים דלא אמר כלום כתב שאין הכשרים נודרין בדרך איסור וכעס כלומר אלא דרך ישוב הדעת וכוונת הלב לשם שמים כההיא דשמעון הצדיק וכו' וגם למה שהבין הרב לחם יהודה נר"ו הרי התוס' כתבו שם דההיא סוגיא אתיא כלישנא בתרא דריש נדרים דבנדבה פליגי וכו' ורבינו לא פסק כלישנא בתרא שהרי לא הזכיר תקלה וההיא דחסידים הראשונים וכו' שהיא סברת ר"י שם אלא הזכיר ההיא דשמעון הצדיק שהרי כתב וכן מי שהיה מתגאה ביופיו וכלל עמה כל הנהו וההיא דשמעון הצדיק הויא נדר גמור כמבואר מסתמא גם הערכין הויא דכוותיה במי שמכיר עצמו שהוא כילי וכיוצא ואין כאן שום קושי לא על רבינו ולא על מרן ז"ל ולא על הרב לח"מ ז"ל כי כל הישר הולך תהלה להשי"ת:
 
 
 
@@ -33674,7 +33495,7 @@ Version (He): Friedberg Edition (Segments: 145, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/2:21:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/2:21:2)
 
 
-**מעתה**בשופי נוכל לומר שכן היא דעת רבינו ג"כ וסרה מעליו תלונת הראב"ד ז"ל ע"פ דברי התוס' הנ"ל וא"צ לידחק כמ"ש מרן ז"ל וכן מצאתי להתוס' יו"ט ז"ל וכן משמעות דברי הסמ"ג ז"ל עשין רמ"ו וכו' שסיים כמו שהורו ב"ה להילני המלכה וכו' דמשמע דאכולא מלתא קאי עיין עליו. מעתה מ"ש רבינו לפיכך מי שנדר בזה"ז בח"ל וכו' עיקר הדין הוא דאתא לאשמועינן דעכ"פ כופין. אך אימתי תהיה הכפיה כבר הקדים ואמר כמנין הימים שנזר דזה מורה שאחר שמנה כופין וכן משמע ממה שכתב אח"ז וכל זמן שהוא בחו"ל וכו'. שוב אחר זמן האיר ה' את עיני ומצאתי לרבינו בפי' המשנה ספ"ד דעדויות שכתב וז"ל פרק מי שהיה נזיר וכו' מי שנזר והוא בבית הקברות וכו' ובתרא תנינן מי שנזר נזירות מרובה וכו' וחד טעמא נינהו משום דארץ העמים כבית הקברות דמיא וכו' ומיהא בהא פליגי ב"ש סברי כי קנסינן ליה בטומאת ארץ העמים לסתור את נזירותו ה"מ וכו' וב"ה סברי בכל נזירות קנסינן ליה מיהו ההוא דנזר בבית הקברות מדינא דאורייתא נמי לא סליק ליה מידי שהרי הוא צריך לנהוג נזירותו בטהרה עכ"ל ובזה סרה תלונת מרן ז"ל ע"ד רבינו שבפי' המשנה שהרי מצינו כאן כוונתו מבוארת:
+**מעתה** בשופי נוכל לומר שכן היא דעת רבינו ג"כ וסרה מעליו תלונת הראב"ד ז"ל ע"פ דברי התוס' הנ"ל וא"צ לידחק כמ"ש מרן ז"ל וכן מצאתי להתוס' יו"ט ז"ל וכן משמעות דברי הסמ"ג ז"ל עשין רמ"ו וכו' שסיים כמו שהורו ב"ה להילני המלכה וכו' דמשמע דאכולא מלתא קאי עיין עליו. מעתה מ"ש רבינו לפיכך מי שנדר בזה"ז בח"ל וכו' עיקר הדין הוא דאתא לאשמועינן דעכ"פ כופין. אך אימתי תהיה הכפיה כבר הקדים ואמר כמנין הימים שנזר דזה מורה שאחר שמנה כופין וכן משמע ממה שכתב אח"ז וכל זמן שהוא בחו"ל וכו'. שוב אחר זמן האיר ה' את עיני ומצאתי לרבינו בפי' המשנה ספ"ד דעדויות שכתב וז"ל פרק מי שהיה נזיר וכו' מי שנזר והוא בבית הקברות וכו' ובתרא תנינן מי שנזר נזירות מרובה וכו' וחד טעמא נינהו משום דארץ העמים כבית הקברות דמיא וכו' ומיהא בהא פליגי ב"ש סברי כי קנסינן ליה בטומאת ארץ העמים לסתור את נזירותו ה"מ וכו' וב"ה סברי בכל נזירות קנסינן ליה מיהו ההוא דנזר בבית הקברות מדינא דאורייתא נמי לא סליק ליה מידי שהרי הוא צריך לנהוג נזירותו בטהרה עכ"ל ובזה סרה תלונת מרן ז"ל ע"ד רבינו שבפי' המשנה שהרי מצינו כאן כוונתו מבוארת:
 
 
 
@@ -33762,7 +33583,7 @@ Version (He): Friedberg Edition (Segments: 145, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/3:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/3:12:2)
 
 
-**ובשו"ת**זרע אברהם יו"ד סי' ל"א ראיתי שהכריח שמפי הקבלה הכוונה שהם דברי הנביאים כדאמרינן בתענית ובקבלה הוא אומר וקרעו לבבכם ואל בגדיכם וכו' ושזו היא כוונת רבינו שכתב כאן ודבר זה הלכה מפי הקבלה ובכן סרה תלונת מרן מעל רבינו וכו' ותו שדברי מרן ז"ל סתומים ומגומגמים דמה יענה למ"ש רבינו לקמיה גבי נזיר שמשון ודבר זה הלכה מפי הקבלה הרי מקרא מלא כתיב כי נזיר אלהים וכו' וקרי ליה מן הקבלה וכו' ע"כ. ובאמת גברא חזינא וכו' דסבר דמ"ש רבינו גבי נזיר שמשון דדבר זה מפי הקבלה הכוונה על עיקר נזירות שמשון ובזה נתאמץ להקשות על מרן ז"ל כאילו לא ראה דבר זה שהוא סמוך ונראה. ואחרי המחילה הראויה כוונת רבינו מבוארת ע"פ מ"ש בש"ס ומנא לן דמטמא למתים אילימא מדכתיב וכו' ומסיק אלא גמרא גמירי לה ע"כ וזהו מ"ש רבינו ודבר זה הלכה מפי הקבלה דשמשון אף דהיה נזיר גמור מ"מ היה מותר לו להטמא למתים משום דבאמת אין לנו ראיה ברורה משום פסוק וזה פשוט. גם בראש פרקין כתב רבינו דהנוזר פחות משלשים יום ה"ז נזיר שלשים יום שאין נזירות פחות משלשים יום ודבר זה הלכה מפי הקבלה היינו משום דבגמ' מייתו לה מקדוש יהיה דבגימטריא שלשים וגם בפי' המשנה שם אחר שהביא זאת האסמכתא כתב וזה ענין מקובל ע"כ כלומר מקובל ממשה רבינו ע"ה הרי דכל דבר שאינו מפורש בפסוק קרי ליה רבינו מפי הקבלה אלא דחז"ל אסמכוהו אקרא ודו"ק:
+**ובשו"ת** זרע אברהם יו"ד סי' ל"א ראיתי שהכריח שמפי הקבלה הכוונה שהם דברי הנביאים כדאמרינן בתענית ובקבלה הוא אומר וקרעו לבבכם ואל בגדיכם וכו' ושזו היא כוונת רבינו שכתב כאן ודבר זה הלכה מפי הקבלה ובכן סרה תלונת מרן מעל רבינו וכו' ותו שדברי מרן ז"ל סתומים ומגומגמים דמה יענה למ"ש רבינו לקמיה גבי נזיר שמשון ודבר זה הלכה מפי הקבלה הרי מקרא מלא כתיב כי נזיר אלהים וכו' וקרי ליה מן הקבלה וכו' ע"כ. ובאמת גברא חזינא וכו' דסבר דמ"ש רבינו גבי נזיר שמשון דדבר זה מפי הקבלה הכוונה על עיקר נזירות שמשון ובזה נתאמץ להקשות על מרן ז"ל כאילו לא ראה דבר זה שהוא סמוך ונראה. ואחרי המחילה הראויה כוונת רבינו מבוארת ע"פ מ"ש בש"ס ומנא לן דמטמא למתים אילימא מדכתיב וכו' ומסיק אלא גמרא גמירי לה ע"כ וזהו מ"ש רבינו ודבר זה הלכה מפי הקבלה דשמשון אף דהיה נזיר גמור מ"מ היה מותר לו להטמא למתים משום דבאמת אין לנו ראיה ברורה משום פסוק וזה פשוט. גם בראש פרקין כתב רבינו דהנוזר פחות משלשים יום ה"ז נזיר שלשים יום שאין נזירות פחות משלשים יום ודבר זה הלכה מפי הקבלה היינו משום דבגמ' מייתו לה מקדוש יהיה דבגימטריא שלשים וגם בפי' המשנה שם אחר שהביא זאת האסמכתא כתב וזה ענין מקובל ע"כ כלומר מקובל ממשה רבינו ע"ה הרי דכל דבר שאינו מפורש בפסוק קרי ליה רבינו מפי הקבלה אלא דחז"ל אסמכוהו אקרא ודו"ק:
 
 
 ###### Maaseh Rokeach on Nazariteship 3:12:3
@@ -33830,7 +33651,7 @@ Version (He): Friedberg Edition (Segments: 145, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/3:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/3:18:2)
 
 
-**ולענ"ד**גם על מ"ש רבינו בפירוש המשנה יש להקשות מהסוגיא ומתוך זה יתורץ הכל בע"ה והוא שרבינו כתב שם וז"ל לפי ששער ראשו והחול חלקים נפרדין והנה הוא כאלו נדר בכך וכך אלף נזירות אשר לא ישלים זמנו בהם אבל הם נחלקים לפיכך וכו' ואין הלכה כרבי ע"כ. ושוב כתב בההיא דהריני נזיר כמנין ימות החמה וכו' דרבי חולק על זה הסתם וכו' והלכה כרבי יהודה ע"כ. והקושי מבואר דאם פסק כרבי יהודה איך כתב בחלוקא ראשונה דאין הלכה כרבי הרי בגמ' אמרו להדיא דרבי יהודה כרבי ס"ל לכך נראה בחדא מתרי אנפי ושניהם בקנה אחד. האחד דהא דמתרץ רבי יוחנן דרבי יהודה ס"ל כרבי אינו אלא להפיס דעת המקשן שחזר והקשה לו אמאי לא חזי לקופה כאילו מלאה קישואין ודלועין וכו' שזאת הקושיא כבר הקשה אותה בתחילה בלשון זה עצמו ועל קושיא זו הוא שבא רבי יוחנן ותירץ דהתם לא נחית לנזירות והכא נחית לנזירות מוכרח שר"י נרגש בקושיא זו אלא שכוונתו דכיון דנחית נחית והכי דייקי דברי רש"י ז"ל שכתב וכיון דנחית לנזירות במאי ליסלקיה הכא אית לן למימר דנזירות כמנין גרעיני חרדל קבל עליה ולעולם כל ימיו אסור ביין ע"כ. הרי דרבי יהודה גופיה כשתירץ לו דעתו היא דכיון דנחית נחית מעתה כשראה שחזר והקשה לו הוצרך להשיב לו ולדחותו לפי דעתו דר"י כרבי ס"ל ונמצא לפ"ז דמתני' כפשטה וצדק מרן ז"ל שלא ציין אלא מהמשנה. ועוד י"ל דכי מתרץ ליה דר"י כרבי ס"ל אין כוונתו לעיקר הדין דהיינו בהריני נזיר כשער ראשי וכו' אלא לענין דנזירות אריכתא קביל עליה והכי דייקי קצת דברי רש"י ז"ל עיין עליו ולעולם דיש חילוק בין כשער ראשי למלא חבית דהחילוק הוא מבואר כשמש דמלא חבית לא הזכיר דבר שיחול עליו מנין הנזירות משא"כ בשער שכל רואיהם יעידו שהם חלקים מופרדים וזהו טעמו של רבינו בפי' המשנה ודייק טפי דברי הש"ס דמסיק סבר ליה כוותיה בחדא נזירות קביל עילויה דבהאי מלתא דנזירות אריכתא הוא דקביל עילויה בהא הוא דסבר רבי יהודה כרבי וכיון שכן צדקו דברי רבינו בפירוש המשנה דאף דאין הלכה כרבי אלא כת"ק דהריני נזיר כשער ראשי ה"ז נזיר עולם ומגלח כל שלשים יום משום דכיון שהשערות והחול הם חלקים נפרדים הו"ל כמנין דס"ל לר' יהודה דנזיריות הוא דקביל עליה וקרוב לזה מצאתי בשו"ת זרע אברהם ז"ל י"ד סי' ל"א ולפי האמור יומתק שינוי סידור הדינים בדברי רבינו דמתחילה רצה להשמיענו דין מלא חבית ומלא קופה דנזירות אריכתא קביל עליה ובזה הוא דסבר רבי יהודה כרבי ולפ"ז נמשך דין השער והחול דהו"ל במנין מהטעם האמור ולכל הפירושים פסק כסתם מתניתין וכר"י ונכון לענ"ד:
+**ולענ"ד** גם על מ"ש רבינו בפירוש המשנה יש להקשות מהסוגיא ומתוך זה יתורץ הכל בע"ה והוא שרבינו כתב שם וז"ל לפי ששער ראשו והחול חלקים נפרדין והנה הוא כאלו נדר בכך וכך אלף נזירות אשר לא ישלים זמנו בהם אבל הם נחלקים לפיכך וכו' ואין הלכה כרבי ע"כ. ושוב כתב בההיא דהריני נזיר כמנין ימות החמה וכו' דרבי חולק על זה הסתם וכו' והלכה כרבי יהודה ע"כ. והקושי מבואר דאם פסק כרבי יהודה איך כתב בחלוקא ראשונה דאין הלכה כרבי הרי בגמ' אמרו להדיא דרבי יהודה כרבי ס"ל לכך נראה בחדא מתרי אנפי ושניהם בקנה אחד. האחד דהא דמתרץ רבי יוחנן דרבי יהודה ס"ל כרבי אינו אלא להפיס דעת המקשן שחזר והקשה לו אמאי לא חזי לקופה כאילו מלאה קישואין ודלועין וכו' שזאת הקושיא כבר הקשה אותה בתחילה בלשון זה עצמו ועל קושיא זו הוא שבא רבי יוחנן ותירץ דהתם לא נחית לנזירות והכא נחית לנזירות מוכרח שר"י נרגש בקושיא זו אלא שכוונתו דכיון דנחית נחית והכי דייקי דברי רש"י ז"ל שכתב וכיון דנחית לנזירות במאי ליסלקיה הכא אית לן למימר דנזירות כמנין גרעיני חרדל קבל עליה ולעולם כל ימיו אסור ביין ע"כ. הרי דרבי יהודה גופיה כשתירץ לו דעתו היא דכיון דנחית נחית מעתה כשראה שחזר והקשה לו הוצרך להשיב לו ולדחותו לפי דעתו דר"י כרבי ס"ל ונמצא לפ"ז דמתני' כפשטה וצדק מרן ז"ל שלא ציין אלא מהמשנה. ועוד י"ל דכי מתרץ ליה דר"י כרבי ס"ל אין כוונתו לעיקר הדין דהיינו בהריני נזיר כשער ראשי וכו' אלא לענין דנזירות אריכתא קביל עליה והכי דייקי קצת דברי רש"י ז"ל עיין עליו ולעולם דיש חילוק בין כשער ראשי למלא חבית דהחילוק הוא מבואר כשמש דמלא חבית לא הזכיר דבר שיחול עליו מנין הנזירות משא"כ בשער שכל רואיהם יעידו שהם חלקים מופרדים וזהו טעמו של רבינו בפי' המשנה ודייק טפי דברי הש"ס דמסיק סבר ליה כוותיה בחדא נזירות קביל עילויה דבהאי מלתא דנזירות אריכתא הוא דקביל עילויה בהא הוא דסבר רבי יהודה כרבי וכיון שכן צדקו דברי רבינו בפירוש המשנה דאף דאין הלכה כרבי אלא כת"ק דהריני נזיר כשער ראשי ה"ז נזיר עולם ומגלח כל שלשים יום משום דכיון שהשערות והחול הם חלקים נפרדים הו"ל כמנין דס"ל לר' יהודה דנזיריות הוא דקביל עליה וקרוב לזה מצאתי בשו"ת זרע אברהם ז"ל י"ד סי' ל"א ולפי האמור יומתק שינוי סידור הדינים בדברי רבינו דמתחילה רצה להשמיענו דין מלא חבית ומלא קופה דנזירות אריכתא קביל עליה ובזה הוא דסבר רבי יהודה כרבי ולפ"ז נמשך דין השער והחול דהו"ל במנין מהטעם האמור ולכל הפירושים פסק כסתם מתניתין וכר"י ונכון לענ"ד:
 
 
 
@@ -33885,7 +33706,7 @@ Version (He): Friedberg Edition (Segments: 145, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/4:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/4:9:2)
 
 
-**ולדידי**אני הצעיר אחרי בקשת המחילה הראויה לא נעלם כל זה מעיני כבודו של מרן ז"ל ולא רצה לפרש בעיא זו כשאר בעיות משום דאם נפרש דהספק הוא דילמא יחול הנזירות של עשרים יום לחודייהו וכו' א"כ יצטרך לגלח ולהביא קרבנותיו בסוף עשרים ודבר זה לא אמרה אדם מעולם בשום אופן דהלכה רווחת בישראל דאין נזירות פחות משלשים יום ואי משום דהכא משום דלא אפשר ואין דנין אפשר משאי אפשר דבר זה רחוק מן השכל וכי משום דלא אפשר יקריב חולין לעזרה ויגלח ויעבור על דברי תורה בקום עשה ומפני זה לא רצה מרן ז"ל לפרש כוונת רבינו כן מפני שדקדק בדבריו שכתב אינו מגלח לנזירות זו שנדר באחרונה כלומר דהוה ס"ד שיגלח. ואם נפרש שהכוונה היא דהוה ס"ד שיגלח לסוף עשרים ס"ד זה לא יעלה על לב איש מעולם לשיצטרך רבינו לבארו כדי שלא נטעה ולכך בחר לו מרן ז"ל לפרש דהס"ד הוה דכיון דחל עליו הנזירות של אלו העשרים יום הוה ס"ד שישלים נזירותו ואף אם יכנס בתוך הימים של נזירות שמשון אין בכך כלום דסוף כל סוף נזירות שמשון אינו מפורש בתורה שאינו אלא מדברי קבלה משא"כ נזיר סתם דמקרא מלא כתיב וכיון שחל הנזירות של תורה באלו העשרים יום ומפורש בתורה ע"פ דברי חז"ל דאין נזירות פחות משלשים יום וכמ"ש רבינו בריש פ"ג שפיר היה עולה על הדעת לומר כן ומכח זה הוכרח מרן ז"ל לפרש בעיא זו באופן זה לדעת רבינו. ולמה שהקשה הרב עוד על מ"ש מרן בספק נזירות שמשון להחמיר משום דליתיה בשאלה וכו' כבר הרב לח"מ ז"ל הביא סמוכות לדברי מרן ז"ל אף שהרב כתב שלא נתחוורו לו דבריו עיין עליו:
+**ולדידי** אני הצעיר אחרי בקשת המחילה הראויה לא נעלם כל זה מעיני כבודו של מרן ז"ל ולא רצה לפרש בעיא זו כשאר בעיות משום דאם נפרש דהספק הוא דילמא יחול הנזירות של עשרים יום לחודייהו וכו' א"כ יצטרך לגלח ולהביא קרבנותיו בסוף עשרים ודבר זה לא אמרה אדם מעולם בשום אופן דהלכה רווחת בישראל דאין נזירות פחות משלשים יום ואי משום דהכא משום דלא אפשר ואין דנין אפשר משאי אפשר דבר זה רחוק מן השכל וכי משום דלא אפשר יקריב חולין לעזרה ויגלח ויעבור על דברי תורה בקום עשה ומפני זה לא רצה מרן ז"ל לפרש כוונת רבינו כן מפני שדקדק בדבריו שכתב אינו מגלח לנזירות זו שנדר באחרונה כלומר דהוה ס"ד שיגלח. ואם נפרש שהכוונה היא דהוה ס"ד שיגלח לסוף עשרים ס"ד זה לא יעלה על לב איש מעולם לשיצטרך רבינו לבארו כדי שלא נטעה ולכך בחר לו מרן ז"ל לפרש דהס"ד הוה דכיון דחל עליו הנזירות של אלו העשרים יום הוה ס"ד שישלים נזירותו ואף אם יכנס בתוך הימים של נזירות שמשון אין בכך כלום דסוף כל סוף נזירות שמשון אינו מפורש בתורה שאינו אלא מדברי קבלה משא"כ נזיר סתם דמקרא מלא כתיב וכיון שחל הנזירות של תורה באלו העשרים יום ומפורש בתורה ע"פ דברי חז"ל דאין נזירות פחות משלשים יום וכמ"ש רבינו בריש פ"ג שפיר היה עולה על הדעת לומר כן ומכח זה הוכרח מרן ז"ל לפרש בעיא זו באופן זה לדעת רבינו. ולמה שהקשה הרב עוד על מ"ש מרן בספק נזירות שמשון להחמיר משום דליתיה בשאלה וכו' כבר הרב לח"מ ז"ל הביא סמוכות לדברי מרן ז"ל אף שהרב כתב שלא נתחוורו לו דבריו עיין עליו:
 
 
 
@@ -33915,7 +33736,7 @@ Version (He): Friedberg Edition (Segments: 145, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/4:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/4:11:2)
 
 
-**אמנם**ראיתי בס' אהבת עולם ז"ל דף מ"ו שהקשה על דעת מרן ז"ל וכתב הוא דכוונת מה שאמרו האי תנא ספוקי מספקא ליה וכו' ולחומרא הכוונה כפי מאי דס"ד דבחול נדר ואהא קאמר דלגבי שבתות הבאים יש לדון לחומרא ודייקי דברי רבינו וכו' ע"כ. והוא מגומגם דהא כל השקלא וטריא אינה אלא על היתר השבתות וי"ט ועיקרן של דברים על השבת ויו"ט שבו נדר דאמאי הוא מותר הא יש לחוש שמא יבא בן דוד בו ומכח זה היה רוצה להכריח דיש תחומין ועוד דלדבריו היכי קאמר בתר הכי אימת נדר אי לימא בחול היכי אתיא שבת ומפקעא ליה וכו' ומאי קושיא כיון שכבר הקדים דמשמע דמספקא ליה אזיל לחומרא ועוד דמה תיקן הרב ז"ל לעיקר קושיין סוף כל סוף אחר המסקנא השבת שבו נדר הוא משום ודאי שאין בן דוד בא בו מטעם דמובטח להם לישראל. גם לדרך שני שכתב הרב שם דאין בכלל זה ספק נזירות להקל כיון שתלוי בדבר אחר הוא מגומגם דכיון דאיסור תחומין אינו אלא מדרבנן איך נלך בספק נזירות שהוא תלוי בו להחמיר והרי דין הנזיר הוא מדאורייתא ואיך יצדק שימשך מאיסור דרבנן דספיקו להקל חומרא כאיסור דאורייתא במקום דקי"ל דספיקו להקל.
+**אמנם** ראיתי בס' אהבת עולם ז"ל דף מ"ו שהקשה על דעת מרן ז"ל וכתב הוא דכוונת מה שאמרו האי תנא ספוקי מספקא ליה וכו' ולחומרא הכוונה כפי מאי דס"ד דבחול נדר ואהא קאמר דלגבי שבתות הבאים יש לדון לחומרא ודייקי דברי רבינו וכו' ע"כ. והוא מגומגם דהא כל השקלא וטריא אינה אלא על היתר השבתות וי"ט ועיקרן של דברים על השבת ויו"ט שבו נדר דאמאי הוא מותר הא יש לחוש שמא יבא בן דוד בו ומכח זה היה רוצה להכריח דיש תחומין ועוד דלדבריו היכי קאמר בתר הכי אימת נדר אי לימא בחול היכי אתיא שבת ומפקעא ליה וכו' ומאי קושיא כיון שכבר הקדים דמשמע דמספקא ליה אזיל לחומרא ועוד דמה תיקן הרב ז"ל לעיקר קושיין סוף כל סוף אחר המסקנא השבת שבו נדר הוא משום ודאי שאין בן דוד בא בו מטעם דמובטח להם לישראל. גם לדרך שני שכתב הרב שם דאין בכלל זה ספק נזירות להקל כיון שתלוי בדבר אחר הוא מגומגם דכיון דאיסור תחומין אינו אלא מדרבנן איך נלך בספק נזירות שהוא תלוי בו להחמיר והרי דין הנזיר הוא מדאורייתא ואיך יצדק שימשך מאיסור דרבנן דספיקו להקל חומרא כאיסור דאורייתא במקום דקי"ל דספיקו להקל.
 
 
 ###### Maaseh Rokeach on Nazariteship 4:11:3
@@ -33923,7 +33744,7 @@ Version (He): Friedberg Edition (Segments: 145, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/4:11:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/4:11:3)
 
 
-**הן**אמת דדברי הרב ז"ל נראין ע"פי דברי רש"י שהביא הרב ז"ל שכתב דאמאי דפריך דקאי אימת אילימא דקאי בחול כיון דחל עליה נזירות היכי אתיא שבת ומפקעא ליה פי' ז"ל כיון דחל עליה נזירות בע"ש ומספקא ליה דילמא אתי משיח לבי"ד הגדול היכי משתרי לשתות למחר בשבת ליחוש דילמא אתי לבי"ד מאתמול דקאי בשבת וכו' והיינו דקתני מותר לשתות בשבתות וי"ט אותו שבת או אותו יו"ט שנדר אבל מכאן ואילך אסור ואפילו בשבת דילמא אתא אתמול בן דוד וחל עליה נזירות ע"כ. ועם כי דבריו מגומגמים דמי הכריחו לפרש כן מ"מ הרי מבואר יוצא מדבריו דלמסקנא דמלתא כל השבתות כולן הן בספק אלא שבשבת שהוא נדר אזלינן בספיקו להקל משום דכל ספק נזירות להקל משא"כ השבתות הבאות שכבר חל עליו הנזירות יש לנו להחמיר והיינו דקאמר בסמיך ליה האי תנא ספוקי מספקא ליה ולחומרא וכיון שכן בהכרח צ"ל שחזר בו ממ"ש תחילה כבר מובטח להם לישראל וכו' דאינו כן דאפשר לבי"ד הגדול אתא ובן דוד יכול לבא בשבת אם אין תחומין:
+**הן** אמת דדברי הרב ז"ל נראין ע"פי דברי רש"י שהביא הרב ז"ל שכתב דאמאי דפריך דקאי אימת אילימא דקאי בחול כיון דחל עליה נזירות היכי אתיא שבת ומפקעא ליה פי' ז"ל כיון דחל עליה נזירות בע"ש ומספקא ליה דילמא אתי משיח לבי"ד הגדול היכי משתרי לשתות למחר בשבת ליחוש דילמא אתי לבי"ד מאתמול דקאי בשבת וכו' והיינו דקתני מותר לשתות בשבתות וי"ט אותו שבת או אותו יו"ט שנדר אבל מכאן ואילך אסור ואפילו בשבת דילמא אתא אתמול בן דוד וחל עליה נזירות ע"כ. ועם כי דבריו מגומגמים דמי הכריחו לפרש כן מ"מ הרי מבואר יוצא מדבריו דלמסקנא דמלתא כל השבתות כולן הן בספק אלא שבשבת שהוא נדר אזלינן בספיקו להקל משום דכל ספק נזירות להקל משא"כ השבתות הבאות שכבר חל עליו הנזירות יש לנו להחמיר והיינו דקאמר בסמיך ליה האי תנא ספוקי מספקא ליה ולחומרא וכיון שכן בהכרח צ"ל שחזר בו ממ"ש תחילה כבר מובטח להם לישראל וכו' דאינו כן דאפשר לבי"ד הגדול אתא ובן דוד יכול לבא בשבת אם אין תחומין:
 
 
 
@@ -34077,7 +33898,7 @@ Version (He): Friedberg Edition (Segments: 145, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/5:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/5:14:2)
 
 
-**והנה**מרן ז"ל יהיב טעמא לדברי רבינו שפסק לקולא משום מאי דקי"ל ספק נזירות להקל והקשה הרב לח"מ ז"ל דעד כאן לא אמרינן הכי אלא בספק אם חל עליו הנזירות כגון גבי כרי וכו' אבל כשחל עליו הנזירות אלא שנסתפקנו באיזה דבר אזלינן בספיקו להחמיר ע"כ והיא קושיא עצומית. אכן נראה לענ"ד דכוונת מרן הוא בהצטרפות דהוי מלתא דרבנן וכאילו כתב דמלתא דרבנן אף דנחית לנזירות אזלינן בספיקו להקל וסמך למ"ש אחרי זה דקי"ל כר' שמעון וכו' ודקדק לכתוב ואפילו באדמה המשרת להורות לנו המשך כוונתו.
+**והנה** מרן ז"ל יהיב טעמא לדברי רבינו שפסק לקולא משום מאי דקי"ל ספק נזירות להקל והקשה הרב לח"מ ז"ל דעד כאן לא אמרינן הכי אלא בספק אם חל עליו הנזירות כגון גבי כרי וכו' אבל כשחל עליו הנזירות אלא שנסתפקנו באיזה דבר אזלינן בספיקו להחמיר ע"כ והיא קושיא עצומית. אכן נראה לענ"ד דכוונת מרן הוא בהצטרפות דהוי מלתא דרבנן וכאילו כתב דמלתא דרבנן אף דנחית לנזירות אזלינן בספיקו להקל וסמך למ"ש אחרי זה דקי"ל כר' שמעון וכו' ודקדק לכתוב ואפילו באדמה המשרת להורות לנו המשך כוונתו.
 
 
 ###### Maaseh Rokeach on Nazariteship 5:14:3
@@ -34085,7 +33906,7 @@ Version (He): Friedberg Edition (Segments: 145, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/5:14:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/5:14:3)
 
 
-**עוד**כתב מרן ז"ל ואפילו באדמה המשרת כתב רבינו דאינו לוקה משום דאינו מתכוין להשיר וקי"ל כר' שמעון דבר שאינו מתכוין מותר ע"כ. ותמיהא מלתא טובא דמדכתב רבינו מפני שמשיר את השער ודאי משמע דהוי פסיק רישיה ובפסיק רישיה מודה ר"ש וכיון שכן איך כתב מרן דטעמא דאינו לוקה מפני שאינו מתכוין וכר"ש. ומאי דנראה לענ"ד דמרן ז"ל קיצר במובן וסמך על המעיין וכוונתו כך היא דמדכתב רבינו אינו לוקה ולא סיים אלא ביטל מ"ע וכו' כמ"ש גבי העביר על ראשו סם וכו' צ"ל דהיינו טעמא משום דהעביר על ראשו סם פסיקא לן מלתא דלהעביר השער מתכוין ובהכרח ביטל המ"ע משא"כ בחופף באדמה דאף דבטבעה להשיר השער ה"ד כשחופף כדרך כל הארץ בכח לחוף ראשו ושעריו בנקיות אבל אם הוא לא חף ראשו אלא בקל שאינו רוצה להשיר את השער אף שהשיר הו"ל שלא במתכוין והוא פטור ולזה נתכוון רבינו לכתוב סתמא אינו לוקה ולא סיים דביטל מ"ע משום דלא פסיקא ליה מלתא והן הן דברי מרן ז"ל:
+**עוד** כתב מרן ז"ל ואפילו באדמה המשרת כתב רבינו דאינו לוקה משום דאינו מתכוין להשיר וקי"ל כר' שמעון דבר שאינו מתכוין מותר ע"כ. ותמיהא מלתא טובא דמדכתב רבינו מפני שמשיר את השער ודאי משמע דהוי פסיק רישיה ובפסיק רישיה מודה ר"ש וכיון שכן איך כתב מרן דטעמא דאינו לוקה מפני שאינו מתכוין וכר"ש. ומאי דנראה לענ"ד דמרן ז"ל קיצר במובן וסמך על המעיין וכוונתו כך היא דמדכתב רבינו אינו לוקה ולא סיים אלא ביטל מ"ע וכו' כמ"ש גבי העביר על ראשו סם וכו' צ"ל דהיינו טעמא משום דהעביר על ראשו סם פסיקא לן מלתא דלהעביר השער מתכוין ובהכרח ביטל המ"ע משא"כ בחופף באדמה דאף דבטבעה להשיר השער ה"ד כשחופף כדרך כל הארץ בכח לחוף ראשו ושעריו בנקיות אבל אם הוא לא חף ראשו אלא בקל שאינו רוצה להשיר את השער אף שהשיר הו"ל שלא במתכוין והוא פטור ולזה נתכוון רבינו לכתוב סתמא אינו לוקה ולא סיים דביטל מ"ע משום דלא פסיקא ליה מלתא והן הן דברי מרן ז"ל:
 
 
 
@@ -34195,7 +34016,7 @@ Version (He): Friedberg Edition (Segments: 145, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/6:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/6:8:2)
 
 
-**שוב**ראיתי לרבינו פ"ג דהל' אבל הל' ו' שכתב דכהן גדול שנכנס לאהל המת בשידה תיבה ומגדל ובא חבירו ופרע עליו גג השידה חייב וכתב שם מרן ז"ל מההיא דפרק שלשה מינין כרב פפא וכו' דהיינו מי שהיה נזיר ונכנס לאהל המת דאף שהוא בשידה תיבה ומגדל מ"מ כיון שכבר היה נזיר הוי עלול לקבל עליו כל טומאה ולקי עלה וכן פסק רבינו פ"ה הל' ח"י ושם ביאר מרן ז"ל דהמלקות אתי ע"י שסייע לפרוע המעזיבה א"נ שהתרו בו אל תכנס פן יפרעו עליך ורבינו פוסק דהתראת ספק שמה התראה והן הן דברי רבינו לעיל שכתב ופרע גג התיבה מעליו מדעתו ומפני ששם לא הזכיר רבינו מדעתו הוצרך מרן ז"ל לפרש ונמצאו פסקי רבינו מכוונים לחלק בין כשהוא עלול לקבל טומאה א"נ שנדר במקום טומאה שתחילתו באיסור לכשאינו עלול ונדר בהיתר ונכון אלא שדברי מרן גופיה סתרי אהדדי שהרי כאן כתב דעל השהייה לחודא לקי וראיתי להרב קרית ספר דברים מגומגמים שכתב וכן נזר בביה"ק חל עליו ולוקה על שהייתו דלא הוי כלאו שאין בו מעשה דהא לאו שיש בו מעשה הוא כיון שאינו יוצא משם כשנדר בנזיר ואם התרו בו שלא יזיר שם אינו מגלח שערו כשיצא משם דאין בו תגלחת טומאה וכו' ע"כ נתן טעם לשבח בדברי רבינו דהשהייה הויא מעשה ושוב כתב ואם התרו בו שלא יזיר אינו מגלח דמשמע דאם לא התרו בו יגלח וכלפי לייא הוא וכמ"ש מרן ז"ל ואם נדחוק עצמינו דכוונתו היא דאפי' אם התרו בו אין בו תגלחת טומאה וכמו שסיים אכתי קשה דאמאי לא השמיענו עיקר הדין דהיינו לא תנזור דלא בעי שהייה כלל:
+**שוב** ראיתי לרבינו פ"ג דהל' אבל הל' ו' שכתב דכהן גדול שנכנס לאהל המת בשידה תיבה ומגדל ובא חבירו ופרע עליו גג השידה חייב וכתב שם מרן ז"ל מההיא דפרק שלשה מינין כרב פפא וכו' דהיינו מי שהיה נזיר ונכנס לאהל המת דאף שהוא בשידה תיבה ומגדל מ"מ כיון שכבר היה נזיר הוי עלול לקבל עליו כל טומאה ולקי עלה וכן פסק רבינו פ"ה הל' ח"י ושם ביאר מרן ז"ל דהמלקות אתי ע"י שסייע לפרוע המעזיבה א"נ שהתרו בו אל תכנס פן יפרעו עליך ורבינו פוסק דהתראת ספק שמה התראה והן הן דברי רבינו לעיל שכתב ופרע גג התיבה מעליו מדעתו ומפני ששם לא הזכיר רבינו מדעתו הוצרך מרן ז"ל לפרש ונמצאו פסקי רבינו מכוונים לחלק בין כשהוא עלול לקבל טומאה א"נ שנדר במקום טומאה שתחילתו באיסור לכשאינו עלול ונדר בהיתר ונכון אלא שדברי מרן גופיה סתרי אהדדי שהרי כאן כתב דעל השהייה לחודא לקי וראיתי להרב קרית ספר דברים מגומגמים שכתב וכן נזר בביה"ק חל עליו ולוקה על שהייתו דלא הוי כלאו שאין בו מעשה דהא לאו שיש בו מעשה הוא כיון שאינו יוצא משם כשנדר בנזיר ואם התרו בו שלא יזיר שם אינו מגלח שערו כשיצא משם דאין בו תגלחת טומאה וכו' ע"כ נתן טעם לשבח בדברי רבינו דהשהייה הויא מעשה ושוב כתב ואם התרו בו שלא יזיר אינו מגלח דמשמע דאם לא התרו בו יגלח וכלפי לייא הוא וכמ"ש מרן ז"ל ואם נדחוק עצמינו דכוונתו היא דאפי' אם התרו בו אין בו תגלחת טומאה וכמו שסיים אכתי קשה דאמאי לא השמיענו עיקר הדין דהיינו לא תנזור דלא בעי שהייה כלל:
 
 
 
@@ -34590,7 +34411,7 @@ Version (He): Friedberg Edition (Segments: 145, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/9:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/9:5:2)
 
 
-**ומ"ש**בספרי רבינו
+**ומ"ש** בספרי רבינו
 
 
 ###### Maaseh Rokeach on Nazariteship 9:5:3
@@ -34699,7 +34520,7 @@ Version (He): Friedberg Edition (Segments: 145, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/9:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/9:18:2)
 
 
-**ולענ"ד**נראה לפרש הסוגיא לדעת רבינו כפי מה שמורין דבריו ז"ל ויפלו כל הקושיות. תחילה נקדים הערה אחת דהך טומאת התהום דגמרא גמירו לה גבי נזיר ופסח היא (אפילו) בספק אם נטמא כמ"ש מדברי רבינו בפ"ו דק"פ דהרי חילק שם בין מהלך ברגליו לטעין משא או רוכב דאז הוי ודאי ואי הך טומאה הויא ברה"ר לא צריך הלכתא דבכל התורה כולה ספק טומאה ברשות הרבים טהור וכדתנן פ"ו דטהרות ופסקה רבינו פט"ו וי"ח דשאר אבות הטומאות אלא ודאי דברה"י היא וכמ"ש ג"כ התוס' בנזיר דף ס"ג עיין עליהם. וכיון שכן יבואו פסקי רבינו על נכון דכאן פסק דאם המת שמושכב לרחבו של דרך הוא גלוי הנזיר ועושה פסח הם טהורים דכיון דהוי ברה"ר אפילו שהוא טומאה ידועה ומפורסמת כיון דאפשר דלא נגע ספיקו טהור דהא אינו טמא עד שיאמר בריא לי שנגעתי בו כמ"ש רבינו שם להדיא ובהלכות ק"פ פסק שאם מציאות זה הוא בטומאת התהום דהיינו שהוא ברה"י כאמור אז מכח הלכתא הוא טהור ואינו טמא אלא לתרומה משא"כ אם היא טומאה ידועה בין נזיר בין עושה פסח בין לתרומה שלשתן טמאים אף אם ספק כיון שהוא ברה"י וע"פ מ"ש בפרקין שהיא טומאה ידועה וברה"ר פסק ג"כ בפי"ח דשאר אבות הטומאות דלענין תרומה לבד הוא טמא מפני שכיון שחזקתו שנגע כמ"ש שם להדיא אמטו להכי טמא לתרומה משא"כ בעלמא דכיון דאפשר שלא נגע אף שהוא באפשר רחוק סוף כל סוף מידי ספק לא יצאנו ואנן בעינן שיאמר בריא לי (שלא נגעתי) [שנגעתי] שם כמ"ש וגם שם היה לו לחלק בין מהלך ברגליו לרוכב וטעין אלא שי"ל שסמך וכדברי מרן ז"ל אלא שע"פ האמור טפי היה לו לומר שסמך למ"ש כאן בהלכות נזירות כיון שדינן שוה דבר"ה קאמר מעתה הנה מקום לדברי הברייתא בנזיר דף ס"ב ובפסחים דף פ"א דכשאמרו במד"א במהלך ברגליו ארישא קאי וכדברי מרן ז"ל וכשאמרו במד"א בטומאת התהום אבל בטומאה ידועה שלשתם טמאים הדבר פשוט לפי דרכו של רבינו דארישא דברייתא קאי דמאי דהקילו בנזיר ועושה פסח אף שהיא טומאה ברה"י היינו דוקא בטומאת התהום דהלכתא גמירי לה אבל בטומאה ידועה דלא גמירי בה הלכתא שלשתם טמאים מידי דהוה אכל התורה כולה ונקט שלשתן משום דבהו קא עסיק ואתי.
+**ולענ"ד** נראה לפרש הסוגיא לדעת רבינו כפי מה שמורין דבריו ז"ל ויפלו כל הקושיות. תחילה נקדים הערה אחת דהך טומאת התהום דגמרא גמירו לה גבי נזיר ופסח היא (אפילו) בספק אם נטמא כמ"ש מדברי רבינו בפ"ו דק"פ דהרי חילק שם בין מהלך ברגליו לטעין משא או רוכב דאז הוי ודאי ואי הך טומאה הויא ברה"ר לא צריך הלכתא דבכל התורה כולה ספק טומאה ברשות הרבים טהור וכדתנן פ"ו דטהרות ופסקה רבינו פט"ו וי"ח דשאר אבות הטומאות אלא ודאי דברה"י היא וכמ"ש ג"כ התוס' בנזיר דף ס"ג עיין עליהם. וכיון שכן יבואו פסקי רבינו על נכון דכאן פסק דאם המת שמושכב לרחבו של דרך הוא גלוי הנזיר ועושה פסח הם טהורים דכיון דהוי ברה"ר אפילו שהוא טומאה ידועה ומפורסמת כיון דאפשר דלא נגע ספיקו טהור דהא אינו טמא עד שיאמר בריא לי שנגעתי בו כמ"ש רבינו שם להדיא ובהלכות ק"פ פסק שאם מציאות זה הוא בטומאת התהום דהיינו שהוא ברה"י כאמור אז מכח הלכתא הוא טהור ואינו טמא אלא לתרומה משא"כ אם היא טומאה ידועה בין נזיר בין עושה פסח בין לתרומה שלשתן טמאים אף אם ספק כיון שהוא ברה"י וע"פ מ"ש בפרקין שהיא טומאה ידועה וברה"ר פסק ג"כ בפי"ח דשאר אבות הטומאות דלענין תרומה לבד הוא טמא מפני שכיון שחזקתו שנגע כמ"ש שם להדיא אמטו להכי טמא לתרומה משא"כ בעלמא דכיון דאפשר שלא נגע אף שהוא באפשר רחוק סוף כל סוף מידי ספק לא יצאנו ואנן בעינן שיאמר בריא לי (שלא נגעתי) [שנגעתי] שם כמ"ש וגם שם היה לו לחלק בין מהלך ברגליו לרוכב וטעין אלא שי"ל שסמך וכדברי מרן ז"ל אלא שע"פ האמור טפי היה לו לומר שסמך למ"ש כאן בהלכות נזירות כיון שדינן שוה דבר"ה קאמר מעתה הנה מקום לדברי הברייתא בנזיר דף ס"ב ובפסחים דף פ"א דכשאמרו במד"א במהלך ברגליו ארישא קאי וכדברי מרן ז"ל וכשאמרו במד"א בטומאת התהום אבל בטומאה ידועה שלשתם טמאים הדבר פשוט לפי דרכו של רבינו דארישא דברייתא קאי דמאי דהקילו בנזיר ועושה פסח אף שהיא טומאה ברה"י היינו דוקא בטומאת התהום דהלכתא גמירי לה אבל בטומאה ידועה דלא גמירי בה הלכתא שלשתם טמאים מידי דהוה אכל התורה כולה ונקט שלשתן משום דבהו קא עסיק ואתי.
 
 
 ###### Maaseh Rokeach on Nazariteship 9:18:3
@@ -34707,7 +34528,7 @@ Version (He): Friedberg Edition (Segments: 145, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/9:18:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/9:18:3)
 
 
-**ולפי**האמור יתבאר דמ"ש רבינו פ"ד דביאת מקדש הל' ו' דכהן שנטמא בטומאת התהום הציץ מרצה ואם בטומאה ידועה כל קרבנותיו פסולין ע"כ וכתב שם מרן ז"ל דכולהו ילפי מפסח עיין עליו הך טומאה ידועה היינו או ודאי או ספק טומאה ברה"י דאילו ספק טומאה ברה"ר הוא טהור גמור כמ"ש בפרקין בדין זה גם בפ"ז דהל' ק"פ הל' ו' פסק דיחיד שנטמא בספק רה"י ידחה לפסח שני ואם נטמאו צבור יעשה בטומאה ע"כ והיינו ע"פ האמור ממ"ש ועיין עוד בפי"ד דשאר אבות הטומאות הל' י' וכן פסק שם פט"ו הל' ח'. ואין לטעות במ"ש רבינו פ"ב דהלכות שגגות הל' ב' וז"ל יראה לי שאלו החייבים קרבן מספק אינן מביאין קרבן שמא יכניסו חולין לעזרה ע"כ דהתם לא קאמר הכי אלא כשעיקר הטומאה היא בספק כמ"ש שם אבל בספק טומאה ברה"י דגמירי לה מסוטה פשיטא ודאי שהוא טמא גמור ומביא קרבן:
+**ולפי** האמור יתבאר דמ"ש רבינו פ"ד דביאת מקדש הל' ו' דכהן שנטמא בטומאת התהום הציץ מרצה ואם בטומאה ידועה כל קרבנותיו פסולין ע"כ וכתב שם מרן ז"ל דכולהו ילפי מפסח עיין עליו הך טומאה ידועה היינו או ודאי או ספק טומאה ברה"י דאילו ספק טומאה ברה"ר הוא טהור גמור כמ"ש בפרקין בדין זה גם בפ"ז דהל' ק"פ הל' ו' פסק דיחיד שנטמא בספק רה"י ידחה לפסח שני ואם נטמאו צבור יעשה בטומאה ע"כ והיינו ע"פ האמור ממ"ש ועיין עוד בפי"ד דשאר אבות הטומאות הל' י' וכן פסק שם פט"ו הל' ח'. ואין לטעות במ"ש רבינו פ"ב דהלכות שגגות הל' ב' וז"ל יראה לי שאלו החייבים קרבן מספק אינן מביאין קרבן שמא יכניסו חולין לעזרה ע"כ דהתם לא קאמר הכי אלא כשעיקר הטומאה היא בספק כמ"ש שם אבל בספק טומאה ברה"י דגמירי לה מסוטה פשיטא ודאי שהוא טמא גמור ומביא קרבן:
 
 
 
@@ -34740,7 +34561,7 @@ Version (He): Friedberg Edition (Segments: 145, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/10:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/10:2:2)
 
 
-**אכן**תורה היא ואביעה דעתי הקצרה הנה בסוף תמורה תני מתניתין אלו הן הנקברין וכו' שער נזיר ופטר חמור ובגמ' רמי ליה טבי לרב נחמן תנן שער נזיר יקבר ורמינהי האורג מלא הסיט מצמר בכור בבגד ידלק הבגד משער נזיר ופטר חמור בשק ידלק השק א"ל כאן בנזיר טמא כאן בנזיר טהור א"ל שנית נזיר אנזיר פטר חמור אפטר חמור קשיא אשתיק ולא אמר ליה ולא מידי א"ל מידי שמיע לך בהא א"ל הכי אמר רב ששת כאן בשק כאן בשער איתמר נמי א"ר יוסי ב"ר חנינא כאן בשק כאן בשער ר"א אמר כאן בנזיר טהור כאן בנזיר טמא א"ל ליבטיל שק ברובא א"ר פפא בציפורתא ציפורתא לישלפינהו א"ר ירמיה הא מני ר' יהודה היא וכו' ע"כ. והדקדוקים מבוארים חדא דאמאי הביאו הא דר"א באחרונה הו"ל לאתויי אחר דברי ר"נ ולימא וכן אמר ר"א ועוד כיון דלתירוץ זה אכתי קשה פטר חמור אפט"ח מאי אהני לן ותו דהך קושיא דליבטיל ברובא הו"ל לאקשויי לעיל כשתירץ לו ר"נ כאן בנזיר טהור וכו'.
+**אכן** תורה היא ואביעה דעתי הקצרה הנה בסוף תמורה תני מתניתין אלו הן הנקברין וכו' שער נזיר ופטר חמור ובגמ' רמי ליה טבי לרב נחמן תנן שער נזיר יקבר ורמינהי האורג מלא הסיט מצמר בכור בבגד ידלק הבגד משער נזיר ופטר חמור בשק ידלק השק א"ל כאן בנזיר טמא כאן בנזיר טהור א"ל שנית נזיר אנזיר פטר חמור אפטר חמור קשיא אשתיק ולא אמר ליה ולא מידי א"ל מידי שמיע לך בהא א"ל הכי אמר רב ששת כאן בשק כאן בשער איתמר נמי א"ר יוסי ב"ר חנינא כאן בשק כאן בשער ר"א אמר כאן בנזיר טהור כאן בנזיר טמא א"ל ליבטיל שק ברובא א"ר פפא בציפורתא ציפורתא לישלפינהו א"ר ירמיה הא מני ר' יהודה היא וכו' ע"כ. והדקדוקים מבוארים חדא דאמאי הביאו הא דר"א באחרונה הו"ל לאתויי אחר דברי ר"נ ולימא וכן אמר ר"א ועוד כיון דלתירוץ זה אכתי קשה פטר חמור אפט"ח מאי אהני לן ותו דהך קושיא דליבטיל ברובא הו"ל לאקשויי לעיל כשתירץ לו ר"נ כאן בנזיר טהור וכו'.
 
 
 ###### Maaseh Rokeach on Nazariteship 10:2:3
@@ -34748,7 +34569,7 @@ Version (He): Friedberg Edition (Segments: 145, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/10:2:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Nazariteship/r/10:2:3)
 
 
-**לכך**מפרש רבינו דכשמתרץ כאן בשק כאן בשער לא פליג אחילוק דכאן בנזיר טהור וכו' ודלא כפי' רש"י ז"ל אלא דשני התירוצין אמת וכאן בשק כאן בשער הוא פשוט שכן הוא האמת וכיון שגילה לנו ששני התירוצין אמת הביא באחרונה הא דר"א משום דאין להקשות עוד מפטר חמור כמבואר ומאי דפריך ליבטיל ברובא ס"ל דאינה קושיא דכיון דאשכחן גבי כלאים דאפילו בכ"ש מקדש ה"נ דכוותה וגם רש"י ז"ל לפי דרכו נרגש מזה עיין עליו וכן נראה מדברי רבינו בפי' המשנה פ"ג דערלה שכתב ושק נקרא בגד הארוג מן השער ולא נאמר בזו תעלה שלא נתן בהם הכתוב שיעור בשום פנים ע"כ. ועוד מצינו גבי קדשים שמקדשין בכל שהן כדתנן בסוף הך מתני' דפ"ג דערלה ולא אמרינן דליבטלו ברובא וידוע דשער נזיר אקרי קדוש דכתיב קדוש יהיה וכמ"ש בנדה פרק האשה ופטר חמור ג"כ לילף משער נזיר או מקדשים וכיון שחז"ל נתנו בו שיעור אין להקשות ליבטיל ברובא ועוד דמוקים לה כר"י ודחיקא מילתא טפי לאוקומי סתם מתני' דפ"ג דערלה דלא כהלכתא אלא דכפי זה יקשה על מרן ז"ל פ"ו שהביא דברי רש"י ז"ל שפי' כאן בשק כאן בשיער דל"ש נזיר טהור או טמא עיי"ש אלא דצ"ל דבהא אף לפי דברי רש"י ניחא לרבינו דאי אפשר לאוקומי מתני' דקתני יקבר בנזיר טהור דהא קרא כתיב ונתן על האש וכו' ובודאי דבנזיר טמא דוקא איירי מתני':
+**לכך** מפרש רבינו דכשמתרץ כאן בשק כאן בשער לא פליג אחילוק דכאן בנזיר טהור וכו' ודלא כפי' רש"י ז"ל אלא דשני התירוצין אמת וכאן בשק כאן בשער הוא פשוט שכן הוא האמת וכיון שגילה לנו ששני התירוצין אמת הביא באחרונה הא דר"א משום דאין להקשות עוד מפטר חמור כמבואר ומאי דפריך ליבטיל ברובא ס"ל דאינה קושיא דכיון דאשכחן גבי כלאים דאפילו בכ"ש מקדש ה"נ דכוותה וגם רש"י ז"ל לפי דרכו נרגש מזה עיין עליו וכן נראה מדברי רבינו בפי' המשנה פ"ג דערלה שכתב ושק נקרא בגד הארוג מן השער ולא נאמר בזו תעלה שלא נתן בהם הכתוב שיעור בשום פנים ע"כ. ועוד מצינו גבי קדשים שמקדשין בכל שהן כדתנן בסוף הך מתני' דפ"ג דערלה ולא אמרינן דליבטלו ברובא וידוע דשער נזיר אקרי קדוש דכתיב קדוש יהיה וכמ"ש בנדה פרק האשה ופטר חמור ג"כ לילף משער נזיר או מקדשים וכיון שחז"ל נתנו בו שיעור אין להקשות ליבטיל ברובא ועוד דמוקים לה כר"י ודחיקא מילתא טפי לאוקומי סתם מתני' דפ"ג דערלה דלא כהלכתא אלא דכפי זה יקשה על מרן ז"ל פ"ו שהביא דברי רש"י ז"ל שפי' כאן בשק כאן בשיער דל"ש נזיר טהור או טמא עיי"ש אלא דצ"ל דבהא אף לפי דברי רש"י ניחא לרבינו דאי אפשר לאוקומי מתני' דקתני יקבר בנזיר טהור דהא קרא כתיב ונתן על האש וכו' ובודאי דבנזיר טמא דוקא איירי מתני':
 
 
 ###### Maaseh Rokeach on Nazariteship 10:2:4
@@ -35031,7 +34852,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/1:25:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/1:25:2)
 
 
-**תו**איכא למידק בדברי רבינו שכתב וכן האומר הרי עלי כנדבות כשרים שמנדבותם נזיר וקרבן הרי זה חייב דמשמע דאינו חייב אלא אחת ומ"ש מנדרי רשעים שחייבים ע"כ אחת ואחת ואם נאמר דהכי נמי חייב ע"כ אחת ואחת קאמר מדכתב וכן וכו' אכתי אם איתא ה"ז חייב הוא שפת יתר א"נ ליערבינהו ולתנינהו כמו שעשה בדין הבא וכו' והנה אמתני' דכנדרי רשעים נדר בנזיר ובקרבן ובשבועה פריך תלמודא ודילמא ה"ק כנדרי רשעים לא נדרנא אמר שמואל באומר כנדרי רשעים הריני עלי והימנו הריני בנזירות עלי בקרבן הימנו בשבועה הריני נזירות דילמא הריני בתענית קאמר אמר שמואל בשהיה נזיר עובר לפניו וכו' ותחלה יש להבין דאמאי לא מתרץ שמואל כי פריך תלמודא ודילמא וכו' דה"ק שמנדריהם נזיר וקרבן ושבועה כדברי רבינו ותו דמאי דוחקיה לאוקומי בנזיר עובר לפניו וי"ל דהא מילתא דפשיטא היא דאין לך מפרש גדול מזה ושמואל ריבותא אשמועינן דאפילו בלשון שאינו מבורר כ"כ אפ"ה הוי נדר וגם בנזיר עובר לפניו הוי ריבותא דאף שהוא לא ביאר דבריו בהעברת הנזיר מהני וצ"ל דהטעם שחייב ע"כ אחת ואחת אף שכולם דרך נדר משום שחלוקין הם בדיניהם ובענייניהם כמבואר והא דנקט רבינו שמנדריהם נזיר וקרבן ושבועה מה שלא הוזכר בגמ' נראה דרבינו בדרך לא זו אף זו קאמר וכן עשה בפרק י"ד דמעה"ק הל' (י"ח) [י"א] שהעתיק שמנדריהם נזיר וקרבן ושבועה והשמיט ההיא דהריני עלי והימנו מפני שסמך למ"ש כאן ומרן ז"ל שם כתב דרבינו סבור שהמשנה כוללת שנים האחד שאומר שנדריהם נזיר וקרבן ושבועה והשני שלא אמר אלא כנדרי רשעים בלבד ע"כ ודבריו מגומגמים דמדכתב תיבת בלבד משמע דממ"ש הכי קאמר וזה אינו דרבינו לא הזכיר מעולם זה וצ"ל דתיבת בלבד הוא לאפוקי שלא פירש שמנדריהם נזיר קרבן ושבועה אבל לעולם דצריך שיאמר לפחות הריני עלי והימנו וכאן כתב מרן ז"ל שהדין הראשון הוא הצעה למ"ש אח"כ עיין עליו. מעתה מ"ש רבינו כנדבות כשרים שמתנדבים נזיר וקרבן לא בא אלא לאשמועינן מה הם נדבות הכשרים ולאפוקי השבועה ולכך כתב סתם ה"ז חייב משום דלא נחית אלא לאשמועינן רבותא ולא חש לדקדוק הלשון:
+**תו** איכא למידק בדברי רבינו שכתב וכן האומר הרי עלי כנדבות כשרים שמנדבותם נזיר וקרבן הרי זה חייב דמשמע דאינו חייב אלא אחת ומ"ש מנדרי רשעים שחייבים ע"כ אחת ואחת ואם נאמר דהכי נמי חייב ע"כ אחת ואחת קאמר מדכתב וכן וכו' אכתי אם איתא ה"ז חייב הוא שפת יתר א"נ ליערבינהו ולתנינהו כמו שעשה בדין הבא וכו' והנה אמתני' דכנדרי רשעים נדר בנזיר ובקרבן ובשבועה פריך תלמודא ודילמא ה"ק כנדרי רשעים לא נדרנא אמר שמואל באומר כנדרי רשעים הריני עלי והימנו הריני בנזירות עלי בקרבן הימנו בשבועה הריני נזירות דילמא הריני בתענית קאמר אמר שמואל בשהיה נזיר עובר לפניו וכו' ותחלה יש להבין דאמאי לא מתרץ שמואל כי פריך תלמודא ודילמא וכו' דה"ק שמנדריהם נזיר וקרבן ושבועה כדברי רבינו ותו דמאי דוחקיה לאוקומי בנזיר עובר לפניו וי"ל דהא מילתא דפשיטא היא דאין לך מפרש גדול מזה ושמואל ריבותא אשמועינן דאפילו בלשון שאינו מבורר כ"כ אפ"ה הוי נדר וגם בנזיר עובר לפניו הוי ריבותא דאף שהוא לא ביאר דבריו בהעברת הנזיר מהני וצ"ל דהטעם שחייב ע"כ אחת ואחת אף שכולם דרך נדר משום שחלוקין הם בדיניהם ובענייניהם כמבואר והא דנקט רבינו שמנדריהם נזיר וקרבן ושבועה מה שלא הוזכר בגמ' נראה דרבינו בדרך לא זו אף זו קאמר וכן עשה בפרק י"ד דמעה"ק הל' (י"ח) [י"א] שהעתיק שמנדריהם נזיר וקרבן ושבועה והשמיט ההיא דהריני עלי והימנו מפני שסמך למ"ש כאן ומרן ז"ל שם כתב דרבינו סבור שהמשנה כוללת שנים האחד שאומר שנדריהם נזיר וקרבן ושבועה והשני שלא אמר אלא כנדרי רשעים בלבד ע"כ ודבריו מגומגמים דמדכתב תיבת בלבד משמע דממ"ש הכי קאמר וזה אינו דרבינו לא הזכיר מעולם זה וצ"ל דתיבת בלבד הוא לאפוקי שלא פירש שמנדריהם נזיר קרבן ושבועה אבל לעולם דצריך שיאמר לפחות הריני עלי והימנו וכאן כתב מרן ז"ל שהדין הראשון הוא הצעה למ"ש אח"כ עיין עליו. מעתה מ"ש רבינו כנדבות כשרים שמתנדבים נזיר וקרבן לא בא אלא לאשמועינן מה הם נדבות הכשרים ולאפוקי השבועה ולכך כתב סתם ה"ז חייב משום דלא נחית אלא לאשמועינן רבותא ולא חש לדקדוק הלשון:
 
 
 
@@ -35072,7 +34893,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/1:29:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/1:29:2)
 
 
-**ורבינו**שכתב בבתרייתא שעליו להשכים ועוד הוסיף שזה כמו נדר הוא ואע"פ שלא הוציאו בלשון נדר משמע שהוא מפרש כפי' הר"ן ז"ל דמציעתא ע"י שבועה איירי כנ"ל ולעיל בהלכות שבועות כתב רבינו להדיא דאע"פ דמושבע עליה מהר סיני שרי להשבע כדי לזרוזי נפשיה ודקדק לכתוב כן לאשמועינן דבנשבע לשנות פרק זה בהכרח חל עליה דאפילו בדבר שמושבע ועומד חלה עליו השבועה מכ"ש וק"ו בדבר שאינו מושבע דפשיטא דחל ולכך לא חש להזכירו אכן על הרב ב"י ז"ל קשה טובא דבסימן ר"ג הזכיר הדין הראשון של רב גידל א"ר ובסימן רי"ג הזכיר הדין השני והשמיט השלישי שהוא זה שהזכיר רבינו דעכ"פ היה לו להזכירו לאשמועינן לפחות דעליו להשכים דהא ודאי אם חבירו קבל דבריו ואמר ליה הן וכיוצא לא גרע ממושבע מפי אחרים דהו"ל כמוציא שבועה מפיו כמ"ש רבינו בהל' שבועות פרק שני הל' א' ולקמן רפ"ב ואם שתק נראה ודאי שאין לו שום חיוב וההיא דיחזקאל ששתק ואפ"ה הלך לא מכרעא דעכ"פ היה חייב לקיים צווייו יתברך והחידוש שהשמיענו רב גידל א"ר אינו אלא דעכ"פ על האומר להשכים וכיון שכן כוונת הרב"י צ"ע כעת למה השמיט חלוקא זו:
+**ורבינו** שכתב בבתרייתא שעליו להשכים ועוד הוסיף שזה כמו נדר הוא ואע"פ שלא הוציאו בלשון נדר משמע שהוא מפרש כפי' הר"ן ז"ל דמציעתא ע"י שבועה איירי כנ"ל ולעיל בהלכות שבועות כתב רבינו להדיא דאע"פ דמושבע עליה מהר סיני שרי להשבע כדי לזרוזי נפשיה ודקדק לכתוב כן לאשמועינן דבנשבע לשנות פרק זה בהכרח חל עליה דאפילו בדבר שמושבע ועומד חלה עליו השבועה מכ"ש וק"ו בדבר שאינו מושבע דפשיטא דחל ולכך לא חש להזכירו אכן על הרב ב"י ז"ל קשה טובא דבסימן ר"ג הזכיר הדין הראשון של רב גידל א"ר ובסימן רי"ג הזכיר הדין השני והשמיט השלישי שהוא זה שהזכיר רבינו דעכ"פ היה לו להזכירו לאשמועינן לפחות דעליו להשכים דהא ודאי אם חבירו קבל דבריו ואמר ליה הן וכיוצא לא גרע ממושבע מפי אחרים דהו"ל כמוציא שבועה מפיו כמ"ש רבינו בהל' שבועות פרק שני הל' א' ולקמן רפ"ב ואם שתק נראה ודאי שאין לו שום חיוב וההיא דיחזקאל ששתק ואפ"ה הלך לא מכרעא דעכ"פ היה חייב לקיים צווייו יתברך והחידוש שהשמיענו רב גידל א"ר אינו אלא דעכ"פ על האומר להשכים וכיון שכן כוונת הרב"י צ"ע כעת למה השמיט חלוקא זו:
 
 
 
@@ -35124,7 +34945,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/2:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/2:4:2)
 
 
-**ודע**דבס' כת"י קדמון מצאתי כתוב וז"ל ויש מי שמורה להחמיר וכתב עליו הראב"ד ז"ל בהשגות יפה הורה זה וכו' אין דבריו נכונים בעיני כלל דמה לנו אם שהה יותר מכדי דיבור ולא קיים אחר זכירת תנאו מאחר שנתבטל הנדר לדעת אביי בשעה שנדר מאחר שלא זכר התנאי ואיך נאמר שיחזור הנדר להיות נדר אחר שנתבטל ואע"פ שגם מ"ש הרמב"ם ז"ל בשם אחרים אינו מיושב מ"מ יותר הוא נכון ממ"ש הראב"ד ז"ל כי דוקא כשזכר התנאי אחר שנדר תוך כדי דיבור אז הנדר בטל מאחר שקיימו תוך כ"ד דה"ל כאילו אמר בשעת הנדר ע"ד הראשון אני עושה אבל אם זכרו אחר כ"ד קיום שקיים התנאי אינו מועיל ומ"מ גם בזה יש להשיב הקושיא שהקשיתי להראב"ד ז"ל ועוד כתב הרב ז"ל דעת רבא דאמר דאביי ורבא לא פליגי בעיקר הדין אלא באוקמתא דמתני' כנראה לרבא דוחק לאוקומי מתני' בשבשתא ע"כ משיטה לנדרים לא נודע שם מחברה עכ"ל בכ"י ומכלל הדברים נתבאר לנו שדעת זה הרב כדעת הרדב"ז ז"ל בביאור דעת רבינו והוא הנראה נכון אחרי נשיקת עפרות זהב ממרן הקדוש ז"ל ולזה נוטה גם דברי הפרי חדש בסוף לשונו עיין עליו וע"ע להרב לח"מ ז"ל:
+**ודע** דבס' כת"י קדמון מצאתי כתוב וז"ל ויש מי שמורה להחמיר וכתב עליו הראב"ד ז"ל בהשגות יפה הורה זה וכו' אין דבריו נכונים בעיני כלל דמה לנו אם שהה יותר מכדי דיבור ולא קיים אחר זכירת תנאו מאחר שנתבטל הנדר לדעת אביי בשעה שנדר מאחר שלא זכר התנאי ואיך נאמר שיחזור הנדר להיות נדר אחר שנתבטל ואע"פ שגם מ"ש הרמב"ם ז"ל בשם אחרים אינו מיושב מ"מ יותר הוא נכון ממ"ש הראב"ד ז"ל כי דוקא כשזכר התנאי אחר שנדר תוך כדי דיבור אז הנדר בטל מאחר שקיימו תוך כ"ד דה"ל כאילו אמר בשעת הנדר ע"ד הראשון אני עושה אבל אם זכרו אחר כ"ד קיום שקיים התנאי אינו מועיל ומ"מ גם בזה יש להשיב הקושיא שהקשיתי להראב"ד ז"ל ועוד כתב הרב ז"ל דעת רבא דאמר דאביי ורבא לא פליגי בעיקר הדין אלא באוקמתא דמתני' כנראה לרבא דוחק לאוקומי מתני' בשבשתא ע"כ משיטה לנדרים לא נודע שם מחברה עכ"ל בכ"י ומכלל הדברים נתבאר לנו שדעת זה הרב כדעת הרדב"ז ז"ל בביאור דעת רבינו והוא הנראה נכון אחרי נשיקת עפרות זהב ממרן הקדוש ז"ל ולזה נוטה גם דברי הפרי חדש בסוף לשונו עיין עליו וע"ע להרב לח"מ ז"ל:
 
 
 
@@ -35143,7 +34964,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/2:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/2:7:2)
 
 
-**אמנם**ראיתי להרב ב"י ז"ל שם דברים מגומגמים הרבה שאחר שהביא לדברי הרא"ש ז"ל שבפסקיו כתב שהטור נראה שדבריו כפי' אחרון של הרא"ש אבל דברי הרמב"ם בפ"ב כפי' ראשון ע"כ וזו לכאורה היא תמיהא עצומה שהרי דברי רבינו מבוארים ואף שנדחוק עצמינו לפרש כוונת היש מפרשים באופן שיבואו דברי רבינו כמותן אין בידינו לומר כן מכל קושיות הרא"ש שהקשה עליהם דמה הוצרך לשנות ופירושן להקל דמשמע שבפי' נדר כן ותדע עוד דבקושיא שניה שהקשה על אלו הי"מ כתב כיון שביאר איך נדר לא שייך קולא וחומרא ככל היוצא מפיו יעשה ע"כ הרי שהבין בהי"מ שהוציא מפיו להדיא ענין הנדר וזה לא הזכיר רבינו כלל ועוד כיון שהתוס' להדיא בפי' ראשון דכוונת ופירושן להקל היינו שפירשו בשעת הנדר וכו' והקשו על פי' זה וכו' ואם נאמר דכוונת הי"מ ראשון שהביא הרא"ש אינו כן נמצא מחלוקת אחר חדש ולמה לא נזווג כל הנביאים פה אחד ולא לעשות מחלוקת בין הטור ורבינו ועוד שיהא רבינו חלוק מפי' רש"י והר"ן והתוס' והרא"ש ז"ל אחרי המחילה הראויה מכבוד רבנותו וכבר ראיתי להרש"ך ח"א סי' א' והש"ך שם שעמדו בזה:
+**אמנם** ראיתי להרב ב"י ז"ל שם דברים מגומגמים הרבה שאחר שהביא לדברי הרא"ש ז"ל שבפסקיו כתב שהטור נראה שדבריו כפי' אחרון של הרא"ש אבל דברי הרמב"ם בפ"ב כפי' ראשון ע"כ וזו לכאורה היא תמיהא עצומה שהרי דברי רבינו מבוארים ואף שנדחוק עצמינו לפרש כוונת היש מפרשים באופן שיבואו דברי רבינו כמותן אין בידינו לומר כן מכל קושיות הרא"ש שהקשה עליהם דמה הוצרך לשנות ופירושן להקל דמשמע שבפי' נדר כן ותדע עוד דבקושיא שניה שהקשה על אלו הי"מ כתב כיון שביאר איך נדר לא שייך קולא וחומרא ככל היוצא מפיו יעשה ע"כ הרי שהבין בהי"מ שהוציא מפיו להדיא ענין הנדר וזה לא הזכיר רבינו כלל ועוד כיון שהתוס' להדיא בפי' ראשון דכוונת ופירושן להקל היינו שפירשו בשעת הנדר וכו' והקשו על פי' זה וכו' ואם נאמר דכוונת הי"מ ראשון שהביא הרא"ש אינו כן נמצא מחלוקת אחר חדש ולמה לא נזווג כל הנביאים פה אחד ולא לעשות מחלוקת בין הטור ורבינו ועוד שיהא רבינו חלוק מפי' רש"י והר"ן והתוס' והרא"ש ז"ל אחרי המחילה הראויה מכבוד רבנותו וכבר ראיתי להרש"ך ח"א סי' א' והש"ך שם שעמדו בזה:
 
 
 ###### Maaseh Rokeach on Vows 2:7:3
@@ -35189,7 +35010,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/2:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/2:13:2)
 
 
-**ותחילה**יש להקדים דקדוק קל בדברי רבינו ז"ל שכתב ואם היה ע"ה צריך שאלה לחכם ומראין בעיניו שאשתו אסורה ושאלו הפירות אסורין וכו' דלמה הוצרך לביאור זה היה לו לכתוב ואם היה ע"ה צריך שאלה ותו לא ומכיון שהוא צריך שאלה ממילא ידעינן שאשתו ואותם הפירות אסורים וכו' עד שיתירו לו ואם נאמר דריהטא דלישניה נקט ואתי שכתב בדין הקודם ואם היה ע"ה מראין בעיניו שזה נדר ושהוא אסור וכו' אכתי לימא סתמא כי התם ומראין בעיניו שזה נדר ושהוא אסור ולמאי אצטריך לפרש שאשתו אסורה ושאותן הפירות אסורין הלא דבר הוא.
+**ותחילה** יש להקדים דקדוק קל בדברי רבינו ז"ל שכתב ואם היה ע"ה צריך שאלה לחכם ומראין בעיניו שאשתו אסורה ושאלו הפירות אסורין וכו' דלמה הוצרך לביאור זה היה לו לכתוב ואם היה ע"ה צריך שאלה ותו לא ומכיון שהוא צריך שאלה ממילא ידעינן שאשתו ואותם הפירות אסורים וכו' עד שיתירו לו ואם נאמר דריהטא דלישניה נקט ואתי שכתב בדין הקודם ואם היה ע"ה מראין בעיניו שזה נדר ושהוא אסור וכו' אכתי לימא סתמא כי התם ומראין בעיניו שזה נדר ושהוא אסור ולמאי אצטריך לפרש שאשתו אסורה ושאותן הפירות אסורין הלא דבר הוא.
 
 
 ###### Maaseh Rokeach on Vows 2:13:3
@@ -35197,7 +35018,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/2:13:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/2:13:3)
 
 
-**תו**איכא למידק בדברי רבינו למה בפ' ראשון דהלכות אלו שהזכיר דין המשנה חולין שאוכל לך וכו' ה"ז מותר וכן דיני הקרבן לא אוכל לך וכו' והיכל לא אוכל לך וכו' נדרי כשרים וכו' ולא הזכיר בשום אחד מהם שצריך שאלה ואדרבה בדין הנודר בתורה הל' כ"ז ביאר שם דאין צריך שאלה אלא א"כ היה ע"ה דמשמע להדיא דהנך דלעיל א"צ שאלה כלל גם שם הל' ל' הביא דין המשנה דהאומר לאשתו הרי את עלי כאמא וכו' ה"ז כאומר על הפירות הרי אלו כבשר חזיר כשם שהוא מותר לאוכלן כמ"ש כך מותר באשתו וכו' ע"כ וגם לשון זה יש לי בו דקדוק עצמי דלמה להו להשוות דין האומר לאשתו לאומר על הפירות הרי אלו כבשר חזיר ומי לא ידע בכל אלה בין בשר חזיר בין הנך דמנה שם איסורן שוה דהו"ל דבר האסור ועוד דלמה לא די לו להעתיק דברי המשנה. אשר מכל זה מוכח דכוונתו להשוות אלו השני חלוקות דוקא שדינן שוה לענין זה ולהורות לנו שבאלו השנים וכיוצא בהם לבד הוא שנאמר דין זה.
+**תו** איכא למידק בדברי רבינו למה בפ' ראשון דהלכות אלו שהזכיר דין המשנה חולין שאוכל לך וכו' ה"ז מותר וכן דיני הקרבן לא אוכל לך וכו' והיכל לא אוכל לך וכו' נדרי כשרים וכו' ולא הזכיר בשום אחד מהם שצריך שאלה ואדרבה בדין הנודר בתורה הל' כ"ז ביאר שם דאין צריך שאלה אלא א"כ היה ע"ה דמשמע להדיא דהנך דלעיל א"צ שאלה כלל גם שם הל' ל' הביא דין המשנה דהאומר לאשתו הרי את עלי כאמא וכו' ה"ז כאומר על הפירות הרי אלו כבשר חזיר כשם שהוא מותר לאוכלן כמ"ש כך מותר באשתו וכו' ע"כ וגם לשון זה יש לי בו דקדוק עצמי דלמה להו להשוות דין האומר לאשתו לאומר על הפירות הרי אלו כבשר חזיר ומי לא ידע בכל אלה בין בשר חזיר בין הנך דמנה שם איסורן שוה דהו"ל דבר האסור ועוד דלמה לא די לו להעתיק דברי המשנה. אשר מכל זה מוכח דכוונתו להשוות אלו השני חלוקות דוקא שדינן שוה לענין זה ולהורות לנו שבאלו השנים וכיוצא בהם לבד הוא שנאמר דין זה.
 
 
 ###### Maaseh Rokeach on Vows 2:13:4
@@ -35205,7 +35026,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/2:13:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/2:13:4)
 
 
-**ונראה**דהוקשה לו לרבינו דלמה נחלק ר"מ עם חכמים בהך מתניתין דנדר בחרם וכו' קונם אשתי וכו' ולא נחלק בהא דהאומר לאשתו הרי את עלי כאימא וכו' ועוד הוקשה לו על רבי' הקדוש זלה"ה שסידר המשניות דלמה הפסיק בין הך דהרי את עלי כאימא להך דקונם אשתי וכו' בכמה משניות שאין ענינם שוה כמבואר והיה לו לסמוך הך דהרי את עלי כאימא להא דקונם אשתי נהנית לי ששניהם שקולים לאסור אשתו עליו אלא ודאי דנתכוון רבינו הקדוש לסדר משנת הרי את עלי כאימא דבעיא התרה כדי להשמיענו דרישא דחולין שאוכל לך לא בעי התרה וכמבואר בסוגיא והיינו טעמא משום דחשו חז"ל לשלא יטעו ע"ה ויבאו להקל בנדרים ולכך בדבר שיש לחוש בו לקולת נדרים גזרו אף שאינו אלא בדבר האסור וידוע שדרך בני אדם (הפרוצין) להקפיד על נשותיהן בכל פעם ומכח זה חשו חז"ל לאוסרה עליו כדי שלא ירגיל עצמו בכך וכן נמי באומר פירות אלו עלי כדבר האסור דכיון שהם לפניו ונודר שלא לאוכלם אם אנו מתירין לו לאוכלם להדיא בלא שום התרה יבא להקל בדבר ודומה לאיסור הנאת אשתו דאין מאכילין לאדם דבר האסור לו מה שאין כן בשאר נדרים שאינו מתפיס במה שהוא לפניו ממש כגון חולין שאוכל לך וכיוצא שאין ענין הנדר דבר מסוים וידוע לא חשו חז"ל כלל כיון שהנדר בדבר האסור ואין ענין לאוסרו כלל ולכך דקדק רבינו לכתוב כאן ומראין בעיניו דאשתו אסורה ואותן הפירות אסורין כלומר שבאלו דוקא קאמר מפני שהם לפניו ובהם נדר וזה נ"ל לרבינו מדיוקא דמתני' דקתני ואלו מותרין חולין שאוכל לך כבשר חזיר וכו' דמשמע דבזה האופן דוקא הוא דמותרין להדיא בלא שום שאלה ומדלא קתני נמי דאפילו במתפיס בפירות שלפניו מותר משמע דפירות שלפניו הו"ל כהרי את עלי כאימא דקתני בתר הכי דצריך שאלה וזה מדוייק הרבה בסידור המשניות.
+**ונראה** דהוקשה לו לרבינו דלמה נחלק ר"מ עם חכמים בהך מתניתין דנדר בחרם וכו' קונם אשתי וכו' ולא נחלק בהא דהאומר לאשתו הרי את עלי כאימא וכו' ועוד הוקשה לו על רבי' הקדוש זלה"ה שסידר המשניות דלמה הפסיק בין הך דהרי את עלי כאימא להך דקונם אשתי וכו' בכמה משניות שאין ענינם שוה כמבואר והיה לו לסמוך הך דהרי את עלי כאימא להא דקונם אשתי נהנית לי ששניהם שקולים לאסור אשתו עליו אלא ודאי דנתכוון רבינו הקדוש לסדר משנת הרי את עלי כאימא דבעיא התרה כדי להשמיענו דרישא דחולין שאוכל לך לא בעי התרה וכמבואר בסוגיא והיינו טעמא משום דחשו חז"ל לשלא יטעו ע"ה ויבאו להקל בנדרים ולכך בדבר שיש לחוש בו לקולת נדרים גזרו אף שאינו אלא בדבר האסור וידוע שדרך בני אדם (הפרוצין) להקפיד על נשותיהן בכל פעם ומכח זה חשו חז"ל לאוסרה עליו כדי שלא ירגיל עצמו בכך וכן נמי באומר פירות אלו עלי כדבר האסור דכיון שהם לפניו ונודר שלא לאוכלם אם אנו מתירין לו לאוכלם להדיא בלא שום התרה יבא להקל בדבר ודומה לאיסור הנאת אשתו דאין מאכילין לאדם דבר האסור לו מה שאין כן בשאר נדרים שאינו מתפיס במה שהוא לפניו ממש כגון חולין שאוכל לך וכיוצא שאין ענין הנדר דבר מסוים וידוע לא חשו חז"ל כלל כיון שהנדר בדבר האסור ואין ענין לאוסרו כלל ולכך דקדק רבינו לכתוב כאן ומראין בעיניו דאשתו אסורה ואותן הפירות אסורין כלומר שבאלו דוקא קאמר מפני שהם לפניו ובהם נדר וזה נ"ל לרבינו מדיוקא דמתני' דקתני ואלו מותרין חולין שאוכל לך כבשר חזיר וכו' דמשמע דבזה האופן דוקא הוא דמותרין להדיא בלא שום שאלה ומדלא קתני נמי דאפילו במתפיס בפירות שלפניו מותר משמע דפירות שלפניו הו"ל כהרי את עלי כאימא דקתני בתר הכי דצריך שאלה וזה מדוייק הרבה בסידור המשניות.
 
 
 ###### Maaseh Rokeach on Vows 2:13:5
@@ -35213,7 +35034,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/2:13:5](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/2:13:5)
 
 
-**וגם**אחר זאת המשנה סידר רבינו הקדוש ההיא דקרבן לא אוכל לך וכו' ואח"כ ההיא דקונם אשתי נהנית לי דמשמע בהא ממש דרישא נמי בלא שום שאלה קאמר וא"ש נמי דר"מ לא פליג בההיא דהרי את עלי כאימא וכו' משום דמודה הוא לחכמים דאין מחמירין עליהם מכיון דאין שם דרך שחוק והתול משא"כ בהא דקונם אשתי דאומר לא נדרתי אלא באשתי הראשונה שגירשתי שהוא דרך שחוק והערמה החמיר בדבר וכו' ומכיון דחזינן דכו"ע מודים בההיא דהרי את עלי כאימא משמע דכל הדומה לה דינן שוה לאסור לע"ה ולהצריכו שאלה ובזה ניחא שעיקר דין זאת המשנה הזכירו רבינו בפ"א הל' ח' וכאן בפרק זה ביאר שיש חילוק בין כשיש לפניו ונודר מהם לכשאינן לפניו. ותדע עוד דאם דעת רבינו להצריך שאלה כדבר האסור מאי אריא דנקט בשר חזיר לימא להדיא או הנודר בדבר האסור א"נ כדרכו דרך הקדש לכתוב הכלל ולומר כל מקום שאמרנו שהנודר בדבר האסור מותר היינו דוקא מן התורה אבל מדרבנן ובעם הארץ צריך שאלה כדי שלא יקלו ראש בנדרים גם היה לו להזכיר שאר החילוקים שנשנו באותה משנה נבילות וטריפות וכו' ועוד היה לו להעתיק כלשון המשנה באומר לחבירו חולין שאוכל לך וכו' אלא ודאי נראה שלא נתכוון רבינו לאותה משנה כלל והוא הנראה לענ"ד בכוונת רבינו ולא נאמר שנעלם ממנו סוגיא ערוכה סמוך ונראה לדין זה שהזכיר או שנדחוק לפרש בסוגיא פירוש אחר דחוק ולאין צורך לענ"ד:
+**וגם** אחר זאת המשנה סידר רבינו הקדוש ההיא דקרבן לא אוכל לך וכו' ואח"כ ההיא דקונם אשתי נהנית לי דמשמע בהא ממש דרישא נמי בלא שום שאלה קאמר וא"ש נמי דר"מ לא פליג בההיא דהרי את עלי כאימא וכו' משום דמודה הוא לחכמים דאין מחמירין עליהם מכיון דאין שם דרך שחוק והתול משא"כ בהא דקונם אשתי דאומר לא נדרתי אלא באשתי הראשונה שגירשתי שהוא דרך שחוק והערמה החמיר בדבר וכו' ומכיון דחזינן דכו"ע מודים בההיא דהרי את עלי כאימא משמע דכל הדומה לה דינן שוה לאסור לע"ה ולהצריכו שאלה ובזה ניחא שעיקר דין זאת המשנה הזכירו רבינו בפ"א הל' ח' וכאן בפרק זה ביאר שיש חילוק בין כשיש לפניו ונודר מהם לכשאינן לפניו. ותדע עוד דאם דעת רבינו להצריך שאלה כדבר האסור מאי אריא דנקט בשר חזיר לימא להדיא או הנודר בדבר האסור א"נ כדרכו דרך הקדש לכתוב הכלל ולומר כל מקום שאמרנו שהנודר בדבר האסור מותר היינו דוקא מן התורה אבל מדרבנן ובעם הארץ צריך שאלה כדי שלא יקלו ראש בנדרים גם היה לו להזכיר שאר החילוקים שנשנו באותה משנה נבילות וטריפות וכו' ועוד היה לו להעתיק כלשון המשנה באומר לחבירו חולין שאוכל לך וכו' אלא ודאי נראה שלא נתכוון רבינו לאותה משנה כלל והוא הנראה לענ"ד בכוונת רבינו ולא נאמר שנעלם ממנו סוגיא ערוכה סמוך ונראה לדין זה שהזכיר או שנדחוק לפרש בסוגיא פירוש אחר דחוק ולאין צורך לענ"ד:
 
 
 
@@ -35469,7 +35290,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/5:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/5:6:2)
 
 
-**והראב"ד**ז"ל פירש דאמדיר קאי כלומר שהאב המדיר יכול הוא ליתן לבנו של הנידר וכן פורע לו חובו והא דקתני ונותן לאחיו שיטפא הוא ומשום דקתני במתני' הכי בהגוזל את אביו דלעיל מינה תנא נמי הכי בהאי מתני'. אבל ראיתי להרמב"ם ז"ל שפי' אנידר וכתב וצריך שיאמר להם אלו הנכסים שאסר אבא עלי ופירשה על דרך דהגוזל את אביו ונשבע לו ומת דלעיל מינה דאמרינן עלה דההיא בגמ' וצריך שיאמר זה גזל אבא ומפני שהוקשה לו הענין כמו שכתבתי מצא לו הרב ז"ל טענה לסמוך עליה ואמר שגם (שגם) זו דוקא באומר אלו הנכסים שאסר עלי אבא כלומר דכיון דאמר להם כך אין זה אלא מודיעו שהוא מגביה לו מציאה וכן בפירעון חובו כיון שגילה כן לבעל חובו וקבלם הלה ה"ז כמלוה שאמר ללוה הגבה מציאה זו ותנה לי והפטר אבל בנותן סתם או פורע סתם אסור ואלו עשה כן מעל כך נ"ל לישב דברי הרב ז"ל מחידושי נדרים להרשב"א ז"ל ואפשר דלהכי צריך לתנאו בההוא דשמיט כיפי כי היכי דלא ליצטריך להודיעו אלא נותן לו סתם.
+**והראב"ד** ז"ל פירש דאמדיר קאי כלומר שהאב המדיר יכול הוא ליתן לבנו של הנידר וכן פורע לו חובו והא דקתני ונותן לאחיו שיטפא הוא ומשום דקתני במתני' הכי בהגוזל את אביו דלעיל מינה תנא נמי הכי בהאי מתני'. אבל ראיתי להרמב"ם ז"ל שפי' אנידר וכתב וצריך שיאמר להם אלו הנכסים שאסר אבא עלי ופירשה על דרך דהגוזל את אביו ונשבע לו ומת דלעיל מינה דאמרינן עלה דההיא בגמ' וצריך שיאמר זה גזל אבא ומפני שהוקשה לו הענין כמו שכתבתי מצא לו הרב ז"ל טענה לסמוך עליה ואמר שגם (שגם) זו דוקא באומר אלו הנכסים שאסר עלי אבא כלומר דכיון דאמר להם כך אין זה אלא מודיעו שהוא מגביה לו מציאה וכן בפירעון חובו כיון שגילה כן לבעל חובו וקבלם הלה ה"ז כמלוה שאמר ללוה הגבה מציאה זו ותנה לי והפטר אבל בנותן סתם או פורע סתם אסור ואלו עשה כן מעל כך נ"ל לישב דברי הרב ז"ל מחידושי נדרים להרשב"א ז"ל ואפשר דלהכי צריך לתנאו בההוא דשמיט כיפי כי היכי דלא ליצטריך להודיעו אלא נותן לו סתם.
 
 
 ###### Maaseh Rokeach on Vows 5:6:3
@@ -35477,7 +35298,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/5:6:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/5:6:3)
 
 
-**וזה**לשון ה"ר מנחם המאירי ז"ל בחידושיו לקמא פרק הגוזל בקיצור אם מת ירשנו בהיתר הנאת נכסים שאם יורשו בלא היתר הנאת נכסים מאי למימרא כל שלא חלק נכסיו על פיו לאחרים ירשוהו מאליו בחיי ובמותי אם מת לא ירשנו כלומר לא ירשנו לענין שיהא מותר בהנאתם שאע"פ שממילא יורש הוא אחר שלא חלק נכסיו ע"פ מ"מ הרי הוא כיורש באיסורי הנאה וזוכה הוא בה מן הדין אלא שנאסר בהנאתה ואם רצה לצאת ידי חובתו בנקיות גמור יפקיע עצמו מן הירושה ויניחנה לבניו של אביו שהם אחיו או לאחי אביו אם אין לאביו בן אלא הוא ואם אינו רוצה בכך או שאין לו בכדי לוותר כ"כ במה שזכה מן הדין הקילו שיהיה לוה כנגד ירושתו ומלוה בא ונפרע מירושתו בע"כ ומ"מ רוב המפרשים מסכימים שאין הוא בעצמו פורעו שא"כ הוא נהנה מן הנכסים כדאמרינן במודר הנאה מחבירו וכו' ומתוך כך הם גורסים בכאן והם באים ונפרעים כלומר בע"כ ואף למי שגורס ממנו ר"ל מאותם הנכסים ולא על ידו דוקא ומ"מ לדעתי אף הוא פורע חובו מהם שמאחר שבידם לבא ולהפרע הרי הם כנפרעים מאליהם ולא דמי למודר הנאה מחבירו שבזו אפשר שאין לו וכשהוא פורע בעבורו הוא נהנה אבל כאן הואיל ונפרעים בע"כ אין הנאה מתוספת כשהוא פורעם ומ"מ אינו נותנם שהמתנה טובת הנאה היא וכשאמרו יתן לבניו או לאחיו אין כאן מתנה של טובת הנאה אלא שהוא מפקיע עצמו מן הירושה וממילא נשארו הם יורשין. והעירני בזה שראיתי להרשב"א ז"ל שהקשה עליו מההיא דנדרים בההוא דהו"ל ברא דשמיט כיפי וכו' שהוא ז"ל הקשה מה צורך לומר כן אף אם היו שותקים זוכה היה הבן בחלק ירושתו ליתנה לבנו ואני אומר שאילו שתקו היה אסור שמ"מ מוטל עליו לזונו אם מתורת הדין בקטנים ואם מתורת מנהג בגדולים ואף אם יפקיע ירושתו ונשארת לבן הבן מאליה מ"מ באמצעות הבן היא באה לו ולזה הוצרך לפרש שאם יהיה תלמיד יהיה זוכה בהם או שמא חששו שמרוב כעסו יחלקם לאחרים מעתה פורע הוא חובו מנכסים אלו אלא שאף בזה כתבו גדולי המחברים והוא הרמב"ם ז"ל שצריך להודיע ולומר לו אלו הנכסים שנאסרו עלי אלא שזכיתי בהם מן הדין עכ"ל וע"ע למרן והרב לח"מ ז"ל שמתוך האמור יתיישבו כל דברי רבינו:
+**וזה** לשון ה"ר מנחם המאירי ז"ל בחידושיו לקמא פרק הגוזל בקיצור אם מת ירשנו בהיתר הנאת נכסים שאם יורשו בלא היתר הנאת נכסים מאי למימרא כל שלא חלק נכסיו על פיו לאחרים ירשוהו מאליו בחיי ובמותי אם מת לא ירשנו כלומר לא ירשנו לענין שיהא מותר בהנאתם שאע"פ שממילא יורש הוא אחר שלא חלק נכסיו ע"פ מ"מ הרי הוא כיורש באיסורי הנאה וזוכה הוא בה מן הדין אלא שנאסר בהנאתה ואם רצה לצאת ידי חובתו בנקיות גמור יפקיע עצמו מן הירושה ויניחנה לבניו של אביו שהם אחיו או לאחי אביו אם אין לאביו בן אלא הוא ואם אינו רוצה בכך או שאין לו בכדי לוותר כ"כ במה שזכה מן הדין הקילו שיהיה לוה כנגד ירושתו ומלוה בא ונפרע מירושתו בע"כ ומ"מ רוב המפרשים מסכימים שאין הוא בעצמו פורעו שא"כ הוא נהנה מן הנכסים כדאמרינן במודר הנאה מחבירו וכו' ומתוך כך הם גורסים בכאן והם באים ונפרעים כלומר בע"כ ואף למי שגורס ממנו ר"ל מאותם הנכסים ולא על ידו דוקא ומ"מ לדעתי אף הוא פורע חובו מהם שמאחר שבידם לבא ולהפרע הרי הם כנפרעים מאליהם ולא דמי למודר הנאה מחבירו שבזו אפשר שאין לו וכשהוא פורע בעבורו הוא נהנה אבל כאן הואיל ונפרעים בע"כ אין הנאה מתוספת כשהוא פורעם ומ"מ אינו נותנם שהמתנה טובת הנאה היא וכשאמרו יתן לבניו או לאחיו אין כאן מתנה של טובת הנאה אלא שהוא מפקיע עצמו מן הירושה וממילא נשארו הם יורשין. והעירני בזה שראיתי להרשב"א ז"ל שהקשה עליו מההיא דנדרים בההוא דהו"ל ברא דשמיט כיפי וכו' שהוא ז"ל הקשה מה צורך לומר כן אף אם היו שותקים זוכה היה הבן בחלק ירושתו ליתנה לבנו ואני אומר שאילו שתקו היה אסור שמ"מ מוטל עליו לזונו אם מתורת הדין בקטנים ואם מתורת מנהג בגדולים ואף אם יפקיע ירושתו ונשארת לבן הבן מאליה מ"מ באמצעות הבן היא באה לו ולזה הוצרך לפרש שאם יהיה תלמיד יהיה זוכה בהם או שמא חששו שמרוב כעסו יחלקם לאחרים מעתה פורע הוא חובו מנכסים אלו אלא שאף בזה כתבו גדולי המחברים והוא הרמב"ם ז"ל שצריך להודיע ולומר לו אלו הנכסים שנאסרו עלי אלא שזכיתי בהם מן הדין עכ"ל וע"ע למרן והרב לח"מ ז"ל שמתוך האמור יתיישבו כל דברי רבינו:
 
 
 
@@ -35650,7 +35471,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/7:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/7:4:2)
 
 
-**ובס'**כת"י קדמון מצאתי כתוב וז"ל רבינו פסק כר"א ופסק נמי למתניתין דביהכנ"ס ונראה כמזכי שטרא לבי תרי ולפי דעתי הדין עמו כי ודאי לא היו פוסקים האמוראים כר"א אם ההיא דביהכנ"ס אתיא אליבא דרבנן לבד ודלא כר"א כי הו"ל מחלוקת ואח"כ סתם דהלכה כסתם ואע"ג דכל הכללים האמורים בתלמוד לא נאמרו אלא היכא שנשאר הדבר בסתם אבל כשגילו דעתם האמוראים ופסקו הפך הכלל המסור אלינו אין לחוש על הכלל מ"מ אין סברא לומר שיפסקו נגד שני כללים המסורים לנו חדא דיחיד ורבים הלכה כרבים ועוד מחלוקת ואח"כ סתם ועוד כי בגמ' לא אשכחן דקאמר שיהיה דומה ממש למחלוקת ר"א ורבנן אלא הקשינו לזעירי על מאי דקאמר באם אין בה דין חלוקא ד"ה מותר דהא ביהכנ"ס כמי שיש בה דין חלוקא דמי ואסרי רבנן ואם אוסרין בההיא אמאי לא אסרי ה"נ אבל לפי האמת אין דינן שוה ונראה שלדעת הרב שאני ביהכנ"ס דליכא למימר בה יש ברירה שהרי לא יסלק אדם עצמו לעולם מביהכנ"ס משא"כ בחצר שסופו להיות לאחד מהם כיון שאין בה דין חלוקא הרב ר' מאיר המעילי בשיטתו לנדרים ומשיטה משם בעל ההשלמה לנדרים עכ"ל:
+**ובס'** כת"י קדמון מצאתי כתוב וז"ל רבינו פסק כר"א ופסק נמי למתניתין דביהכנ"ס ונראה כמזכי שטרא לבי תרי ולפי דעתי הדין עמו כי ודאי לא היו פוסקים האמוראים כר"א אם ההיא דביהכנ"ס אתיא אליבא דרבנן לבד ודלא כר"א כי הו"ל מחלוקת ואח"כ סתם דהלכה כסתם ואע"ג דכל הכללים האמורים בתלמוד לא נאמרו אלא היכא שנשאר הדבר בסתם אבל כשגילו דעתם האמוראים ופסקו הפך הכלל המסור אלינו אין לחוש על הכלל מ"מ אין סברא לומר שיפסקו נגד שני כללים המסורים לנו חדא דיחיד ורבים הלכה כרבים ועוד מחלוקת ואח"כ סתם ועוד כי בגמ' לא אשכחן דקאמר שיהיה דומה ממש למחלוקת ר"א ורבנן אלא הקשינו לזעירי על מאי דקאמר באם אין בה דין חלוקא ד"ה מותר דהא ביהכנ"ס כמי שיש בה דין חלוקא דמי ואסרי רבנן ואם אוסרין בההיא אמאי לא אסרי ה"נ אבל לפי האמת אין דינן שוה ונראה שלדעת הרב שאני ביהכנ"ס דליכא למימר בה יש ברירה שהרי לא יסלק אדם עצמו לעולם מביהכנ"ס משא"כ בחצר שסופו להיות לאחד מהם כיון שאין בה דין חלוקא הרב ר' מאיר המעילי בשיטתו לנדרים ומשיטה משם בעל ההשלמה לנדרים עכ"ל:
 
 
 
@@ -35757,7 +35578,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/7:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/7:15:2)
 
 
-**ובס'**כת"י קדמון אחר שהביא דברי הרשב"א הנ"ל (שכבר נדפסו בשיטתו לנדרים) כתב וז"ל הריטב"א ז"ל נתן טעם לדברי רבינו וז"ל משום דהוכיח סופו על תחילתו שלא גמר ליתן מתחילה ואומדנא דמוכח הוא מחמת סעודה וכאילו פירש דמי והיינו דאמרינן בגמ' ואם הוכיח סופו על תחילתו אסור ודוקא באומר לו כן דרך תנאי וקפידא אבל בבא ואומר לו דרך פיוס הא ודאי אין כאן הוכחה לאיסורא ואדרבה הוכיח סופו על תחילתו שגמר בלב שלם ואפילו היה בטוח בתחילה שיקבל פיוסו ובזה אין לתמוה על דבריו ז"ל כמו שתמה עליו רבינו נר"ו ואע"ג דמאי דקתני מתני' ואינן לפניך וכו' בשעת מתנה משמע אנן הכי קאמרינן דמתני' לאו דוקא אלא מעשה שהיה כך היה אבל כשאמרו חכמים כל מתנה שאם הקדישה דעתם לכלול בזה אפילו באומר ויבא אבא ושיאמר כן לאחר מתנה כנ"ל ע"כ וכיון דאסיקנא דהוי תנאי גמור ומהני אם לא מטעם שסעודתו מוכחת שמענו שהאומר לחבירו שדי נתונה לך ואתה תעשה לי או לפלוני כך וכך כיון שיש לו הנאה או לאחרים מכח תנאו תנאי גמור הוי והא דאמרינן בפ"ב דיום טוב דההוא דאמר להו ד' מאה זוזי לפלניא ולנסיב ברתי וכו' דמשמע שאין לשון ויעשה כך לשון תנאי הא תירצה הריטב"א ז"ל בשם רבו הרא"ה ז"ל דשאני התם שאין ההנאה אלא למקבל המתנה וכאילו נותן לו שתי מתנות עד דלימא איפכא לנסוב ברתי וכו' והבו ליה דמשמע הבו ליה בנדוניא ע"כ מנימוקי יוסף לנדרים עכ"ל. והרואה יראה שהלשון מגומגם שמתחילה נראה שבא להליץ על רבינו ושוב כתב ודוקא באומר כן דרך תנאי וקפידא אבל באומר לו דרך פיוס הא ודאי אין כאן הוכחה לאיסורא וכו' ע"כ. ורבינו כתב וחזר וא"ל רצונך שיבא פלוני ופלוני הלשון זה מורה דבדרך פיוס הוא דקאמר ליה וכ"כ בפי' המשנה עיי"ש ואפ"ה אסור ומלבד זה הלשון מצד עצמו הוא מגומגם דנראה סותר למ"ש תחילה:
+**ובס'** כת"י קדמון אחר שהביא דברי הרשב"א הנ"ל (שכבר נדפסו בשיטתו לנדרים) כתב וז"ל הריטב"א ז"ל נתן טעם לדברי רבינו וז"ל משום דהוכיח סופו על תחילתו שלא גמר ליתן מתחילה ואומדנא דמוכח הוא מחמת סעודה וכאילו פירש דמי והיינו דאמרינן בגמ' ואם הוכיח סופו על תחילתו אסור ודוקא באומר לו כן דרך תנאי וקפידא אבל בבא ואומר לו דרך פיוס הא ודאי אין כאן הוכחה לאיסורא ואדרבה הוכיח סופו על תחילתו שגמר בלב שלם ואפילו היה בטוח בתחילה שיקבל פיוסו ובזה אין לתמוה על דבריו ז"ל כמו שתמה עליו רבינו נר"ו ואע"ג דמאי דקתני מתני' ואינן לפניך וכו' בשעת מתנה משמע אנן הכי קאמרינן דמתני' לאו דוקא אלא מעשה שהיה כך היה אבל כשאמרו חכמים כל מתנה שאם הקדישה דעתם לכלול בזה אפילו באומר ויבא אבא ושיאמר כן לאחר מתנה כנ"ל ע"כ וכיון דאסיקנא דהוי תנאי גמור ומהני אם לא מטעם שסעודתו מוכחת שמענו שהאומר לחבירו שדי נתונה לך ואתה תעשה לי או לפלוני כך וכך כיון שיש לו הנאה או לאחרים מכח תנאו תנאי גמור הוי והא דאמרינן בפ"ב דיום טוב דההוא דאמר להו ד' מאה זוזי לפלניא ולנסיב ברתי וכו' דמשמע שאין לשון ויעשה כך לשון תנאי הא תירצה הריטב"א ז"ל בשם רבו הרא"ה ז"ל דשאני התם שאין ההנאה אלא למקבל המתנה וכאילו נותן לו שתי מתנות עד דלימא איפכא לנסוב ברתי וכו' והבו ליה דמשמע הבו ליה בנדוניא ע"כ מנימוקי יוסף לנדרים עכ"ל. והרואה יראה שהלשון מגומגם שמתחילה נראה שבא להליץ על רבינו ושוב כתב ודוקא באומר כן דרך תנאי וקפידא אבל באומר לו דרך פיוס הא ודאי אין כאן הוכחה לאיסורא וכו' ע"כ. ורבינו כתב וחזר וא"ל רצונך שיבא פלוני ופלוני הלשון זה מורה דבדרך פיוס הוא דקאמר ליה וכ"כ בפי' המשנה עיי"ש ואפ"ה אסור ומלבד זה הלשון מצד עצמו הוא מגומגם דנראה סותר למ"ש תחילה:
 
 
 
@@ -35787,7 +35608,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/7:17:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/7:17:2)
 
 
-**עוד**ראיתי להריב"ש ז"ל סי' רט"ו דברים מגומגמים שכתב דס"ל לרבינו דשמואל נמי כר"מ ס"ל אלא דכי אמר לה מה שתרצה עשה בהם אינו נותנם לה שתזכה בהם היא מעכשיו אלא כשתרצה לעשות בהם איזה דבר וכו' ע"כ. וקשה דמי דחקו לפרש דשמואל כר"מ ס"ל הא כיון שהוא מפרש דמה שתרצה תעשה היינו נמי מיחד מעתה אף דשמואל ס"ל כרבנן א"ש דשמואל לא פליג אדרב לפירושא דמתניתין אלא לענין דינא הוא דפליג וכמ"ש הר"ן ז"ל שם ועוד דכיון דהר"ן ז"ל פי' להדיא דשמואל כרבנן למה הניח דברי רבו הר"ן ז"ל בזה ועוד דסוגיין לא מוכחא הכי שהרי אמר מתקיף לה רב זירא כמאן אזלא הא שמעתתא דרב כר"מ וכו' משמע דלשמואל לא אתיא כר"מ ועיין להרב לחם רב סי' י"ב ושם הקשה ע"ד מרן ז"ל שכתב פ"א בהלכות עירובין דרבינו לא הצריך בית לאשה (בחצר) [כי חצר] מפני שהוא פוסק כרבנן ע"ש דהא ודאי ליתא דרבינו ע"כ פסק כר"מ וכו' ע"ש. ולעד"ן אין בדבריו כדאי לחלוק על מרן ז"ל בזה דהרי הוא הביא דברי הר"ן ז"ל בפרקין ע"ד רבינו ומשמע ודאי דרבינו פסק כשמואל וכמ"ש להדיא הר"ן ז"ל וכמ"ש ג"כ הרה"מ בהלכות זכיה ומתנה ושמואל לא אתי כר"מ מכח מאי דמותיב ר"ז כמאן אזלא וכו' כנז' וכיון שכן משמע דאינו פוסק כר"מ ועלו דברי מרן כהוגן ומ"מ עדין צ"ע ועיין לשיירי כנה"ג או"ח סי' שס"ו:
+**עוד** ראיתי להריב"ש ז"ל סי' רט"ו דברים מגומגמים שכתב דס"ל לרבינו דשמואל נמי כר"מ ס"ל אלא דכי אמר לה מה שתרצה עשה בהם אינו נותנם לה שתזכה בהם היא מעכשיו אלא כשתרצה לעשות בהם איזה דבר וכו' ע"כ. וקשה דמי דחקו לפרש דשמואל כר"מ ס"ל הא כיון שהוא מפרש דמה שתרצה תעשה היינו נמי מיחד מעתה אף דשמואל ס"ל כרבנן א"ש דשמואל לא פליג אדרב לפירושא דמתניתין אלא לענין דינא הוא דפליג וכמ"ש הר"ן ז"ל שם ועוד דכיון דהר"ן ז"ל פי' להדיא דשמואל כרבנן למה הניח דברי רבו הר"ן ז"ל בזה ועוד דסוגיין לא מוכחא הכי שהרי אמר מתקיף לה רב זירא כמאן אזלא הא שמעתתא דרב כר"מ וכו' משמע דלשמואל לא אתיא כר"מ ועיין להרב לחם רב סי' י"ב ושם הקשה ע"ד מרן ז"ל שכתב פ"א בהלכות עירובין דרבינו לא הצריך בית לאשה (בחצר) [כי חצר] מפני שהוא פוסק כרבנן ע"ש דהא ודאי ליתא דרבינו ע"כ פסק כר"מ וכו' ע"ש. ולעד"ן אין בדבריו כדאי לחלוק על מרן ז"ל בזה דהרי הוא הביא דברי הר"ן ז"ל בפרקין ע"ד רבינו ומשמע ודאי דרבינו פסק כשמואל וכמ"ש להדיא הר"ן ז"ל וכמ"ש ג"כ הרה"מ בהלכות זכיה ומתנה ושמואל לא אתי כר"מ מכח מאי דמותיב ר"ז כמאן אזלא וכו' כנז' וכיון שכן משמע דאינו פוסק כר"מ ועלו דברי מרן כהוגן ומ"מ עדין צ"ע ועיין לשיירי כנה"ג או"ח סי' שס"ו:
 
 
 
@@ -36388,7 +36209,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/12:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/12:10:2)
 
 
-**אלא**שמצינו לרבינו פט"ו דמעשה הקרבנות הל' ח' שכתב היתה לו בהמה מעוברת ואמר אם תלד זכר הרי הוא עולה וכו' דבריו קיימים דמשמע דאם לא היתה מעוברת אין דבריו קיימים ואמאי הרי הקדיש קדושת הגוף ואפילו בדבר שלא בא לעולם חייל וכן הקשה הרב לח"מ ז"ל עיין עליו ובהכרח צ"ל דלאו דוקא קאמר דה"ה גם אם לא היתה מעוברת אלא שדרכו של רבינו להעתיק לשון המשנה וסמך אמ"ש במקומות אחרים תדע עוד דאפילו במעוברת לא הוי הולד דבר שבא לעולם כמ"ש רבינו בפ' כ"ב דהלכות מכירה דאפילו עובר הרי הוא כמי שלא בא לעולם והמזכה לעובר לא קנה. אך קצת קשה ממ"ש רבינו פ"ג הל' י' דהאומר לחבירו קרבן שאיני עושה עמך הו"ל דבר שאין בו ממש ואין כאן נדר אבל אם אמר יאסרו ידי לעושיהם אז חל הנדר ע"ש. מעתה כשנדרה שלא יהנה במעשה ידיה למה יחול הנדר הא הו"ל אין בו ממש ואם נאמר דכיון שהזכירה הידים הו"ל דבר שיש בו ממש א"כ אדכתב שם יקדשו ידי למעשיהם לישמועינן רבותא אפילו באומר שלא יהנה במעשה ידיו ולזה י"ל דאה"נ ואגב הנך דתני התם נקט גם בזו הכי כל זה כתבתי לישוב פשט דברי רבינו אמנם דברי מרן ז"ל באותם המקומות קשים לכאורה וכשנגיע שם נחכים אם יגזור ה' בחיים ועיין בס' צרור החיים ובני חיי ז"ל באה"ע סי' פ"א:
+**אלא** שמצינו לרבינו פט"ו דמעשה הקרבנות הל' ח' שכתב היתה לו בהמה מעוברת ואמר אם תלד זכר הרי הוא עולה וכו' דבריו קיימים דמשמע דאם לא היתה מעוברת אין דבריו קיימים ואמאי הרי הקדיש קדושת הגוף ואפילו בדבר שלא בא לעולם חייל וכן הקשה הרב לח"מ ז"ל עיין עליו ובהכרח צ"ל דלאו דוקא קאמר דה"ה גם אם לא היתה מעוברת אלא שדרכו של רבינו להעתיק לשון המשנה וסמך אמ"ש במקומות אחרים תדע עוד דאפילו במעוברת לא הוי הולד דבר שבא לעולם כמ"ש רבינו בפ' כ"ב דהלכות מכירה דאפילו עובר הרי הוא כמי שלא בא לעולם והמזכה לעובר לא קנה. אך קצת קשה ממ"ש רבינו פ"ג הל' י' דהאומר לחבירו קרבן שאיני עושה עמך הו"ל דבר שאין בו ממש ואין כאן נדר אבל אם אמר יאסרו ידי לעושיהם אז חל הנדר ע"ש. מעתה כשנדרה שלא יהנה במעשה ידיה למה יחול הנדר הא הו"ל אין בו ממש ואם נאמר דכיון שהזכירה הידים הו"ל דבר שיש בו ממש א"כ אדכתב שם יקדשו ידי למעשיהם לישמועינן רבותא אפילו באומר שלא יהנה במעשה ידיו ולזה י"ל דאה"נ ואגב הנך דתני התם נקט גם בזו הכי כל זה כתבתי לישוב פשט דברי רבינו אמנם דברי מרן ז"ל באותם המקומות קשים לכאורה וכשנגיע שם נחכים אם יגזור ה' בחיים ועיין בס' צרור החיים ובני חיי ז"ל באה"ע סי' פ"א:
 
 
 
@@ -36525,7 +36346,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/13:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/13:2:2)
 
 
-**עוד**הלום כתב מרן ז"ל אבל דעת הרא"ש בפסקיו סוף פרק נערה מאורסה דחכם עוקר הנדר מעיקרו לגמרי והבעל אינו מפר אלא מכאן ולהבא הילכך אם עברה על נדרה ואח"כ הפר לה בעלה לוקה משא"כ בחכם וכך הם דברי תשובות להרמב"ן וכו' ע"כ. ולכאורה הם דברים תמוהים הרבה שיחס זה להרא"ש והרמב"ן ז"ל כאילו רבינו אינו סבור כן והרי לעיל סוף פי"ב הל' י"ט פסקו רבינו להדיא עיין עליו ואין לידחק ולומר דהך והילכך קאי אדברי רבינו דמלבד שאין המשך הלשון מורה כן כלל הרי סיים וכך הם דברי הרמב"ן ז"ל והוא בסי' רס"ב ושם מבואר כדברי הרא"ש ז"ל דחכם עוקר הנדר מעיקרו ובעל מיגז גייז ע"ש.
+**עוד** הלום כתב מרן ז"ל אבל דעת הרא"ש בפסקיו סוף פרק נערה מאורסה דחכם עוקר הנדר מעיקרו לגמרי והבעל אינו מפר אלא מכאן ולהבא הילכך אם עברה על נדרה ואח"כ הפר לה בעלה לוקה משא"כ בחכם וכך הם דברי תשובות להרמב"ן וכו' ע"כ. ולכאורה הם דברים תמוהים הרבה שיחס זה להרא"ש והרמב"ן ז"ל כאילו רבינו אינו סבור כן והרי לעיל סוף פי"ב הל' י"ט פסקו רבינו להדיא עיין עליו ואין לידחק ולומר דהך והילכך קאי אדברי רבינו דמלבד שאין המשך הלשון מורה כן כלל הרי סיים וכך הם דברי הרמב"ן ז"ל והוא בסי' רס"ב ושם מבואר כדברי הרא"ש ז"ל דחכם עוקר הנדר מעיקרו ובעל מיגז גייז ע"ש.
 
 
 ###### Maaseh Rokeach on Vows 13:2:3
@@ -36533,7 +36354,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/13:2:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/13:2:3)
 
 
-**ואפשר**ליישב דברי מרן ז"ל דלעולם קאי גם אדברי רבינו כלומר דגם רבינו מודה לזה ע"פ מ"ש לעיל מינה והשתא א"ש דברי רבינו עם פשיטותא דפשטינן דבעל מיגז גייז שעפ"י זה נמשך הדין שאם עברה על נדרה ואח"כ הפר לה בעלה לוקה אלא דמאי דק"ק במ"ש מדברי הרמב"ן ז"ל שהרי שאלת השואל שם נראה שהיא על דברי רבינו שפסק פרק ו' דהלכות שבועות הל' ה' והחכם או גדול השלשה אומר לו שרוי לך או מחול לך וכו' אי הוא לשון מחילה או מלשון לא יחל וכו' ולזה השיב וכו' שהם כדברי הרא"ש וכיון דלמרן ז"ל הרא"ש חולק על רבינו הו"ל להרגיש שהרמב"ן פי' לדברי רבינו כסברת הרא"ש ז"ל ועיין בס' מטה יוסף סי' ט' שפלפל בזה ולא ערבו לי דבריו עיין עליו אך אמתותן של דברים נראין לכל המעיין שדברי הרמב"ן ז"ל הם כדברי מרן הקדוש בביאור דעת רבינו וכיון שכן מתיבת הילכך עד סוף לשונו היינו לומר דלכו"ע יצא לנו שהדין כך בין לפירושו בדברי רבינו בין לפי' הרא"ש ז"ל וסיים שכך הם דברי הרמב"ן כלומר כמו שפי' הוא עצמו בדברי רבינו ודו"ק שנראה אמת ויציב:
+**ואפשר** ליישב דברי מרן ז"ל דלעולם קאי גם אדברי רבינו כלומר דגם רבינו מודה לזה ע"פ מ"ש לעיל מינה והשתא א"ש דברי רבינו עם פשיטותא דפשטינן דבעל מיגז גייז שעפ"י זה נמשך הדין שאם עברה על נדרה ואח"כ הפר לה בעלה לוקה אלא דמאי דק"ק במ"ש מדברי הרמב"ן ז"ל שהרי שאלת השואל שם נראה שהיא על דברי רבינו שפסק פרק ו' דהלכות שבועות הל' ה' והחכם או גדול השלשה אומר לו שרוי לך או מחול לך וכו' אי הוא לשון מחילה או מלשון לא יחל וכו' ולזה השיב וכו' שהם כדברי הרא"ש וכיון דלמרן ז"ל הרא"ש חולק על רבינו הו"ל להרגיש שהרמב"ן פי' לדברי רבינו כסברת הרא"ש ז"ל ועיין בס' מטה יוסף סי' ט' שפלפל בזה ולא ערבו לי דבריו עיין עליו אך אמתותן של דברים נראין לכל המעיין שדברי הרמב"ן ז"ל הם כדברי מרן הקדוש בביאור דעת רבינו וכיון שכן מתיבת הילכך עד סוף לשונו היינו לומר דלכו"ע יצא לנו שהדין כך בין לפירושו בדברי רבינו בין לפי' הרא"ש ז"ל וסיים שכך הם דברי הרמב"ן כלומר כמו שפי' הוא עצמו בדברי רבינו ודו"ק שנראה אמת ויציב:
 
 
 
@@ -36615,7 +36436,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/13:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/13:14:2)
 
 
-**ומעתה**טוב לנו להזכיר דברי הרבנים בקיצור הנה הרב לח"מ ז"ל ראש המדברים על דברי רבינו כתב להאי דאם הפר לה שלו בטל צ"ל ברישא ע"כ. ולפי מ"ש אני הצעיר אין צריך לזה דרבינו אריש סדריה נקיט ואתי ואין חשש לשנטעה בדבריו כמבואר. והתוס' יו"ט ז"ל הוסיף והגיה בדברי רבינו מפר שלה ושלו קיים ע"כ. ולענ"ד א"צ להגיה זו דכיון שכתב רבינו ה"ז יפר מוכרח דאדידה קאי דאדידיה לא אפשר דהרי לא תלה עצמו בה גם א"צ להגהה אחרת שהיא הגהת הרב לח"מ כנ"ל והרב ב"ח ז"ל כתב דמ"ש רבינו ואם הפיר לה הכוונה ע"פ חכם וכו' וא"צ לזה כפי מ"ש ובס' בית דוד נר"ו כתב דגירסא אחרת היתה לו לרבינו במשנה ושיטה אחרת בפי' הסוגיא ונסתייע ממ"ש רבינו בפי' המשנה עיין עליו וא"צ לזה הלחץ דהדברים מבוארים ופירושו במשנה מסכים למ"ש בחיבורו כמבואר.
+**ומעתה** טוב לנו להזכיר דברי הרבנים בקיצור הנה הרב לח"מ ז"ל ראש המדברים על דברי רבינו כתב להאי דאם הפר לה שלו בטל צ"ל ברישא ע"כ. ולפי מ"ש אני הצעיר אין צריך לזה דרבינו אריש סדריה נקיט ואתי ואין חשש לשנטעה בדבריו כמבואר. והתוס' יו"ט ז"ל הוסיף והגיה בדברי רבינו מפר שלה ושלו קיים ע"כ. ולענ"ד א"צ להגיה זו דכיון שכתב רבינו ה"ז יפר מוכרח דאדידה קאי דאדידיה לא אפשר דהרי לא תלה עצמו בה גם א"צ להגהה אחרת שהיא הגהת הרב לח"מ כנ"ל והרב ב"ח ז"ל כתב דמ"ש רבינו ואם הפיר לה הכוונה ע"פ חכם וכו' וא"צ לזה כפי מ"ש ובס' בית דוד נר"ו כתב דגירסא אחרת היתה לו לרבינו במשנה ושיטה אחרת בפי' הסוגיא ונסתייע ממ"ש רבינו בפי' המשנה עיין עליו וא"צ לזה הלחץ דהדברים מבוארים ופירושו במשנה מסכים למ"ש בחיבורו כמבואר.
 
 
 ###### Maaseh Rokeach on Vows 13:14:3
@@ -36623,7 +36444,7 @@ Version (He): Friedberg Edition (Segments: 175, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/13:14:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vows/r/13:14:3)
 
 
-**ובס'**קרית ספר ז"ל כתב דברים מגומגמים לענ"ד וז"ל הריני נזיר ואת וכו' הריני נזיר ומה תאמר את ואמרה אמן ה"ז יפר ואם הפר שלו בטל כמו תלה נזרו בנזרה ומתניתין דקתני מפר שלה ושלו קיים נראה דה"פ עכ"ל. והרואה יראה שהדברים אין להם קשר דאחר שסיים בדברי רבינו כתב ומתני' דקתני וכו' וכלפי לייא דאי קאי למה שסיים דתלה נדרו בנדרה היכי שייך לומר עלה מתני' דמפר שלה ושלו קיים הא כיון דתלה נדרו בנדרה כשהפר לה הרי הותר גם הוא והך ומתני' וכו' מקומו הראוי היה אחר שכתב ה"ז יפר כלומר דמפר את שלה ושלו קיים כיון שלא נתלה עצמו בה וגופא דמתני' היא משנה שאינה צריכה דכיון דלא תלה נדרו בנדרה מהיכא תיתי דשלו יהיה קיים אלא לדיוקא אתא בשלא אמרה אמן כמ"ש מדברי התוס' שם וכיון שרבינו פסק סתם דה"ז יפר ממילא משמע דשלה דוקא קאמר. והמל"מ ז"ל כתב דהרב קרית ספר נרגש בדברי רבינו ולא זכיתי להבין איזה הרגש נרגש ומה תיקן עיין עליו ושם הקשה להגהת הרב לח"מ ז"ל דמנ"ל לרבינו דאם הפר שלו בטל אימא כיון שאינו יכול להפר אין בהפרתו כלום ע"כ. וכבר כתבנו דמאי דאינו יכול להפר הוא מטעם דנמצא מפר את שלו אמנם סוף כל סוף כיון שהתורה התירה לו להפר נדרי אשתו הוא עושה את שלו ומה לנו אם ע"י זה הותר גם עצמו הרי הוא לא התיר אלא לאשתו ודו"ק. ושו"ת משאת משה ז"ל סי' י"ד כתב דרבינו היה גורס במשנה מפר את שלה ושלו בטל כגירסת הירושלמי וכו' ולא גרסינן כשנוייא דאביי דקתלי נדרו בנדרה וכו' ודברי רבינו כפשטן דהך אם הפר לה שלו בטל וכו' אסיפה קאי עיין עליו שהדבר דחוק מצד עצמו ואין להשיב ועיין עוד להכנסת הגדולה יו"ד סימן רל"ד בהגהת הב"י שהביא משם הרב המאירי ז"ל הדברים כתקונם מכוונים אל האמת כמ"ש. וזו כחי בע"ה בדבר זה מדחזינא למרן ז"ל והב"י שהזכיר כל דברי רבינו וציין מהמשנה והגמרא שנראה ברור שהבין דברי רבינו כסדרן וא"צ להגיה שום דבר כי כל הישר הולך:
+**ובס'** קרית ספר ז"ל כתב דברים מגומגמים לענ"ד וז"ל הריני נזיר ואת וכו' הריני נזיר ומה תאמר את ואמרה אמן ה"ז יפר ואם הפר שלו בטל כמו תלה נזרו בנזרה ומתניתין דקתני מפר שלה ושלו קיים נראה דה"פ עכ"ל. והרואה יראה שהדברים אין להם קשר דאחר שסיים בדברי רבינו כתב ומתני' דקתני וכו' וכלפי לייא דאי קאי למה שסיים דתלה נדרו בנדרה היכי שייך לומר עלה מתני' דמפר שלה ושלו קיים הא כיון דתלה נדרו בנדרה כשהפר לה הרי הותר גם הוא והך ומתני' וכו' מקומו הראוי היה אחר שכתב ה"ז יפר כלומר דמפר את שלה ושלו קיים כיון שלא נתלה עצמו בה וגופא דמתני' היא משנה שאינה צריכה דכיון דלא תלה נדרו בנדרה מהיכא תיתי דשלו יהיה קיים אלא לדיוקא אתא בשלא אמרה אמן כמ"ש מדברי התוס' שם וכיון שרבינו פסק סתם דה"ז יפר ממילא משמע דשלה דוקא קאמר. והמל"מ ז"ל כתב דהרב קרית ספר נרגש בדברי רבינו ולא זכיתי להבין איזה הרגש נרגש ומה תיקן עיין עליו ושם הקשה להגהת הרב לח"מ ז"ל דמנ"ל לרבינו דאם הפר שלו בטל אימא כיון שאינו יכול להפר אין בהפרתו כלום ע"כ. וכבר כתבנו דמאי דאינו יכול להפר הוא מטעם דנמצא מפר את שלו אמנם סוף כל סוף כיון שהתורה התירה לו להפר נדרי אשתו הוא עושה את שלו ומה לנו אם ע"י זה הותר גם עצמו הרי הוא לא התיר אלא לאשתו ודו"ק. ושו"ת משאת משה ז"ל סי' י"ד כתב דרבינו היה גורס במשנה מפר את שלה ושלו בטל כגירסת הירושלמי וכו' ולא גרסינן כשנוייא דאביי דקתלי נדרו בנדרה וכו' ודברי רבינו כפשטן דהך אם הפר לה שלו בטל וכו' אסיפה קאי עיין עליו שהדבר דחוק מצד עצמו ואין להשיב ועיין עוד להכנסת הגדולה יו"ד סימן רל"ד בהגהת הב"י שהביא משם הרב המאירי ז"ל הדברים כתקונם מכוונים אל האמת כמ"ש. וזו כחי בע"ה בדבר זה מדחזינא למרן ז"ל והב"י שהזכיר כל דברי רבינו וציין מהמשנה והגמרא שנראה ברור שהבין דברי רבינו כסדרן וא"צ להגיה שום דבר כי כל הישר הולך:
 
 
 
@@ -36867,7 +36688,7 @@ Version (He): Friedberg Edition (Segments: 118, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/3:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/3:5:2)
 
 
-**אכן**מאי דקשה טובא על רבינו למה השמיט ההיא דאם לא ראיתי נחש כקורת בית הבד דקתני במתני' דנדרים דף כ"ד ובשבועות דף כ"ט ובגמרא מפרש דבגבו טרוף קאמר ובפי' המשנה כתב רבינו וז"ל ואמרו כקורת בית הבד ר"ל כתבניתה וכצורתה והוא תבנית שאינו מצוי בנחשים כמותה אבל בגודל הגוף מצוי ואין בו שבועת שוא וכו' ע"כ וכיון שכן היה לו לכתוב הדין ולפרש דאם נתכוון לגודל הגוף אינו שבועת שוא דהא הוה בשני דשבור מלכא כדאיתא בגמ'. ובפ"ה הל' כ"א העתיק דין גמל פורח באויר האמור במשנה דשבועות והשמיט חלוקא דנחש כקורת בית הבד ויותר תמהתי על מרן הקדוש שלא נרגש מזה לא בפרקין ולא שם בפ"ה גם במפרשים ופוסקים ז"ל לא ראיתי מי שנתעורר בזה ולא ידעתי מהו אם לא שנאמר דלא הזכירו משום דמילתא דפשיטא הוא דאם נתכוון לגודל הרי אפשר ששבועתו אמת ואם נתכוון לגבו טרוף הוי שקר וכזב ונלמד במכ"ש מראה גמל פורח באויר שכתב בפ"ה וכבר ידוע מ"ש הר"ן ז"ל שם דהך חלוקא דקורת בית הבד השנויה במשנה אינה משום הבאי וכו' ובזה תתורץ תמיהת התוס' במתניתין דשבועות עיין עליהם:
+**אכן** מאי דקשה טובא על רבינו למה השמיט ההיא דאם לא ראיתי נחש כקורת בית הבד דקתני במתני' דנדרים דף כ"ד ובשבועות דף כ"ט ובגמרא מפרש דבגבו טרוף קאמר ובפי' המשנה כתב רבינו וז"ל ואמרו כקורת בית הבד ר"ל כתבניתה וכצורתה והוא תבנית שאינו מצוי בנחשים כמותה אבל בגודל הגוף מצוי ואין בו שבועת שוא וכו' ע"כ וכיון שכן היה לו לכתוב הדין ולפרש דאם נתכוון לגודל הגוף אינו שבועת שוא דהא הוה בשני דשבור מלכא כדאיתא בגמ'. ובפ"ה הל' כ"א העתיק דין גמל פורח באויר האמור במשנה דשבועות והשמיט חלוקא דנחש כקורת בית הבד ויותר תמהתי על מרן הקדוש שלא נרגש מזה לא בפרקין ולא שם בפ"ה גם במפרשים ופוסקים ז"ל לא ראיתי מי שנתעורר בזה ולא ידעתי מהו אם לא שנאמר דלא הזכירו משום דמילתא דפשיטא הוא דאם נתכוון לגודל הרי אפשר ששבועתו אמת ואם נתכוון לגבו טרוף הוי שקר וכזב ונלמד במכ"ש מראה גמל פורח באויר שכתב בפ"ה וכבר ידוע מ"ש הר"ן ז"ל שם דהך חלוקא דקורת בית הבד השנויה במשנה אינה משום הבאי וכו' ובזה תתורץ תמיהת התוס' במתניתין דשבועות עיין עליהם:
 
 
 
@@ -36993,7 +36814,7 @@ Version (He): Friedberg Edition (Segments: 118, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/4:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/4:10:2)
 
 
-**ולענ"ד**נראה בחדא מתרי אנפי חדא דא"א ליה לתלמודא לאוקומי בדרב הונא הכי דהא בעינן דכוותה גבי נדרים וכיון דרב הונא גבי נדרים בעי שיאמר היום ולמחר דוקא אי גבי שבועות מוקמינן בשלא אוכל היום ובשלא אוכל ככר זו שאנו באים לחייבו משום אכילת היום בכי הא ליכא לאוקומא גבי נדרים דהא ר"ה קאמר להדיא דאם אמר הריני נזיר הריני נזיר לא חייל ועוד נראה לענ"ד ע"פ מה שכתב הר"ן ז"ל דכי מוקים לה רב הונא בשלא אוכל תאנים ושוב נשבע שלא יאכל תאנים וענבים הכוונה שנשבע על תאנים עם ענבים וכי היכי דשבועה שניה לא חלה על התאנים מפני שכבר הוא מושבע עליהם ה"נ לא חלה על הענבים עיין עליו. נמצא דאדרבה המיגו אינו מועיל כלום לומר דמגו דחל על הענבים חל נמי על התאנים אלא אמרינן דכיון שנשבע על הדבר פעם אחת שוב לא תחול עליה השבועה שניה כלל אף שנתוסף האיסור במגו וכיון שכן בהכרח הוא פליג עם רבא ואף אם נוקים מלתא דרב הונא בשבועה שלא אוכל היום שבועה שלא אוכל ככר זה דאינו חל אכתי בההיא דתאנים וענבים פליג עם רבא דהא המיגו אינו מעלה ולא מוריד. וגם בזו י"ל דלא הוה מצי לאוקומא הכי משום דדכוותה גבי נזירות לא אתי שבדיבור היוצא בראשון יתחייב שתי נזירות כאמור ועוד י"ל דכיון דלית הלכתא כרב הונא בהא לא חש תלמודא לאלומי למלתיה:
+**ולענ"ד** נראה בחדא מתרי אנפי חדא דא"א ליה לתלמודא לאוקומי בדרב הונא הכי דהא בעינן דכוותה גבי נדרים וכיון דרב הונא גבי נדרים בעי שיאמר היום ולמחר דוקא אי גבי שבועות מוקמינן בשלא אוכל היום ובשלא אוכל ככר זו שאנו באים לחייבו משום אכילת היום בכי הא ליכא לאוקומא גבי נדרים דהא ר"ה קאמר להדיא דאם אמר הריני נזיר הריני נזיר לא חייל ועוד נראה לענ"ד ע"פ מה שכתב הר"ן ז"ל דכי מוקים לה רב הונא בשלא אוכל תאנים ושוב נשבע שלא יאכל תאנים וענבים הכוונה שנשבע על תאנים עם ענבים וכי היכי דשבועה שניה לא חלה על התאנים מפני שכבר הוא מושבע עליהם ה"נ לא חלה על הענבים עיין עליו. נמצא דאדרבה המיגו אינו מועיל כלום לומר דמגו דחל על הענבים חל נמי על התאנים אלא אמרינן דכיון שנשבע על הדבר פעם אחת שוב לא תחול עליה השבועה שניה כלל אף שנתוסף האיסור במגו וכיון שכן בהכרח הוא פליג עם רבא ואף אם נוקים מלתא דרב הונא בשבועה שלא אוכל היום שבועה שלא אוכל ככר זה דאינו חל אכתי בההיא דתאנים וענבים פליג עם רבא דהא המיגו אינו מעלה ולא מוריד. וגם בזו י"ל דלא הוה מצי לאוקומא הכי משום דדכוותה גבי נזירות לא אתי שבדיבור היוצא בראשון יתחייב שתי נזירות כאמור ועוד י"ל דכיון דלית הלכתא כרב הונא בהא לא חש תלמודא לאלומי למלתיה:
 
 
 
@@ -37111,7 +36932,7 @@ Version (He): Friedberg Edition (Segments: 118, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/5:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/5:8:2)
 
 
-**ולענ"ד**נראה דיש ללמוד דחצי שיעור אינו מושבע אפילו בהן מההיא בעיא דרב אשי דף כ"ב שם שאמר שבועה שלא אוכל חרצן בכמה כיון דכזית איסורא דאורייתא הוא וכי קא משתבע אהתירא קא משתבע ודעתיה אמשהו או דילמא וכו' ע"כ. וכתבו שם התוס' ז"ל דאפילו לר"י דאמר חצי שיעור אסור מה"ת אתיא בעיא דרב אשי דמסתמא כר"י סבירא ליה דקי"ל כוותיה וה"ט דכיון דליכא אלא איסורא בעלמא לא חשיב ליה מושבע ועומד ע"כ. וכיון דרב אשי בהכרח ס"ל כר"י דקי"ל כוותיה מעתה עיקר בעייתו צ"ל דהוא אקושטא דדינא וקרי לפחות מכזית התירא כלפי גוף השבועה דחלה עליו שבועה זו וכיון דקרי ליה בהך לישנא דהתירא א"א לומר שיהא מושבע מהר סיני על חצי שיעור כלל ומכח זה הוא שנמשך לו לרבינו ההן מהלאו וכדברי מרן ז"ל וההיא סוגיא דלא משכחת הן כלאו מתפרשת על שיעור שלם דוקא וכדברי רש"י שהזכרנו.
+**ולענ"ד** נראה דיש ללמוד דחצי שיעור אינו מושבע אפילו בהן מההיא בעיא דרב אשי דף כ"ב שם שאמר שבועה שלא אוכל חרצן בכמה כיון דכזית איסורא דאורייתא הוא וכי קא משתבע אהתירא קא משתבע ודעתיה אמשהו או דילמא וכו' ע"כ. וכתבו שם התוס' ז"ל דאפילו לר"י דאמר חצי שיעור אסור מה"ת אתיא בעיא דרב אשי דמסתמא כר"י סבירא ליה דקי"ל כוותיה וה"ט דכיון דליכא אלא איסורא בעלמא לא חשיב ליה מושבע ועומד ע"כ. וכיון דרב אשי בהכרח ס"ל כר"י דקי"ל כוותיה מעתה עיקר בעייתו צ"ל דהוא אקושטא דדינא וקרי לפחות מכזית התירא כלפי גוף השבועה דחלה עליו שבועה זו וכיון דקרי ליה בהך לישנא דהתירא א"א לומר שיהא מושבע מהר סיני על חצי שיעור כלל ומכח זה הוא שנמשך לו לרבינו ההן מהלאו וכדברי מרן ז"ל וההיא סוגיא דלא משכחת הן כלאו מתפרשת על שיעור שלם דוקא וכדברי רש"י שהזכרנו.
 
 
 ###### Maaseh Rokeach on Oaths 5:8:3
@@ -37119,7 +36940,7 @@ Version (He): Friedberg Edition (Segments: 118, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/5:8:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/5:8:3)
 
 
-**אלא**שאני תמיה מדברי מהרשד"ם ז"ל יו"ד סי' פ"ו שכתב וז"ל אבל מה שהוא מדרש חכמים שאינו מפורש בתורה שבועה חלה עליו וכן נראה מתוס' דהיכא דליכא לא לאו ולא עשה אפילו באיסור תורה שבועה חל עליו לתירוץ קמא דתוס' בשבועות דף כ"ב ובדיבור דמוקי לה כדברי וכו' מקיים תירוץ זה וכו' ע"כ. והדבר תמוה דאדרבה בדיבור דמוקים דחו התירוץ ההוא לגמרי מכח הסוגיא וחס לן לומר דלא ראה הרב סוף דבריהם ז"ל ואיך שיהיה אין ספק דרבינו לא ס"ל כדברי התוס' ז"ל בזה אלא פשיטא ליה דמה שאינו מפורש בתורה אינו מושבע עליו כלל והשבועה חלה וכמ"ש הרדב"ז ז"ל שנדפס מחדש סי' קס"ו.
+**אלא** שאני תמיה מדברי מהרשד"ם ז"ל יו"ד סי' פ"ו שכתב וז"ל אבל מה שהוא מדרש חכמים שאינו מפורש בתורה שבועה חלה עליו וכן נראה מתוס' דהיכא דליכא לא לאו ולא עשה אפילו באיסור תורה שבועה חל עליו לתירוץ קמא דתוס' בשבועות דף כ"ב ובדיבור דמוקי לה כדברי וכו' מקיים תירוץ זה וכו' ע"כ. והדבר תמוה דאדרבה בדיבור דמוקים דחו התירוץ ההוא לגמרי מכח הסוגיא וחס לן לומר דלא ראה הרב סוף דבריהם ז"ל ואיך שיהיה אין ספק דרבינו לא ס"ל כדברי התוס' ז"ל בזה אלא פשיטא ליה דמה שאינו מפורש בתורה אינו מושבע עליו כלל והשבועה חלה וכמ"ש הרדב"ז ז"ל שנדפס מחדש סי' קס"ו.
 
 
 ###### Maaseh Rokeach on Oaths 5:8:4
@@ -37127,7 +36948,7 @@ Version (He): Friedberg Edition (Segments: 118, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/5:8:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/5:8:4)
 
 
-**אלא**שיש לתמוה על רבינו דבפ"א הל' ז' כתב שאם נשבע שיתענה בשבתות ובי"ט הוי נשבע לבטל את המצוה וכו' והא התם אינו מפורש בתורה חיוב אכילה כלל ואיך נאמר דהוי נשבע לבטל את המצוה ומאי שנא מחצי שיעור שאף שאיסורו מה"ת מ"מ כיון שאינו מפורש אין נקרא מושבע ועומד וכן הקשה בס' לחם יהודה נר"ו עיין עליו ואין לומר דהתם המצוה היא בקום עשה והכא בשב וא"ת דהדברים ק"ו אם בשב וא"ת חלה השבועה ואמרינן ליה קום אכול לקיים שבועתך מכ"ש בשב וא"ת דאמרינן ליה שב וא"ת לקיים שבועתך לכן נראה דרבינו סבור דאכילת שבת היא מדאורייתא ומפורשת בה שהרי כתב בפ"ל דהל' שבת דד' דברים נאמרו בשבת שנים מה"ת ושנים מד"ס והן מפורשים מדברי הנביאים שבתורה זכור ושמור ושנתפרשו ע"י הנביאים כבוד ועונג וכו' ובהל' ז' כתב איזהו עונג זה שאמרו חז"ל שצריך לתקן תבשיל שמן ביותר ומשקה מבושם וכו' ע"כ וכיון דעונג הוא אכילה ושתיה ומפורש בדברי קבלה דהרי הן כדברי תורה הרי הוא מדאורייתא גמור ומ"ש בריש הפרק אינו אלא כלפי מ"ש בתורה ממש דהיינו זכור ושמור וע"ז דייק לכתוב והן מפורשין ע"י הנביאים וכו' ושנתפרשו ע"י הנביאים וכו' הוסיף זה ללמדנו דהרי הם מן התורה ג"כ אלא דכלפי מ"ש בתורה להדיא קרי להו ד"ס וכיוצא בזה מצינו לרבינו פ"א דהל' אישות שכתב בביאה ובשטר מה"ת ובכסף מד"ס וידוע דגם הכסף מה"ת גמור אלא דמפני שאינו מפורש בתורה קרי ליה ד"ס משא"כ חצי שיעור דאינו מפורש בתורה כידוע ולכך לא מקרי מושבע מהר סיני. ועוד הביא הרשב"א ז"ל סי' תרי"ד דבברכות אמרו אלא מעתה שבתות ויו"ט דעל כרחיה אכיל הכי נמי אלמא דבשבת צריך לאכול פת מדאורייתא וכו' גם במגילת תענית אמרו מי שנשבע להתענות בשבת ה"ז שבועת שוא ע"כ ועמ"ש עוד פ"ג דהל' נדרים הל' ט' בס"ד ודע דהרדב"ז ז"ל שנדפס מחדש סי' קס"ו כתב על דין זה ומיהו אם אפשר ע"י פתח וחרטה מתירין לו ופותחים לו פתח ומסתברא דאע"ג דקי"ל אין פותחין בנולד הכא פותחין בנולד ומתירין לו כדי שלא יעבור על איסור תורה עכ"ל. ולא זכיתי להבין מאי נולד שייך בדין זה ואולי דכוונתו על מאי דתנן אין פותחין בכבוד המקום ונולד דנקט לאו דוקא:
+**אלא** שיש לתמוה על רבינו דבפ"א הל' ז' כתב שאם נשבע שיתענה בשבתות ובי"ט הוי נשבע לבטל את המצוה וכו' והא התם אינו מפורש בתורה חיוב אכילה כלל ואיך נאמר דהוי נשבע לבטל את המצוה ומאי שנא מחצי שיעור שאף שאיסורו מה"ת מ"מ כיון שאינו מפורש אין נקרא מושבע ועומד וכן הקשה בס' לחם יהודה נר"ו עיין עליו ואין לומר דהתם המצוה היא בקום עשה והכא בשב וא"ת דהדברים ק"ו אם בשב וא"ת חלה השבועה ואמרינן ליה קום אכול לקיים שבועתך מכ"ש בשב וא"ת דאמרינן ליה שב וא"ת לקיים שבועתך לכן נראה דרבינו סבור דאכילת שבת היא מדאורייתא ומפורשת בה שהרי כתב בפ"ל דהל' שבת דד' דברים נאמרו בשבת שנים מה"ת ושנים מד"ס והן מפורשים מדברי הנביאים שבתורה זכור ושמור ושנתפרשו ע"י הנביאים כבוד ועונג וכו' ובהל' ז' כתב איזהו עונג זה שאמרו חז"ל שצריך לתקן תבשיל שמן ביותר ומשקה מבושם וכו' ע"כ וכיון דעונג הוא אכילה ושתיה ומפורש בדברי קבלה דהרי הן כדברי תורה הרי הוא מדאורייתא גמור ומ"ש בריש הפרק אינו אלא כלפי מ"ש בתורה ממש דהיינו זכור ושמור וע"ז דייק לכתוב והן מפורשין ע"י הנביאים וכו' ושנתפרשו ע"י הנביאים וכו' הוסיף זה ללמדנו דהרי הם מן התורה ג"כ אלא דכלפי מ"ש בתורה להדיא קרי להו ד"ס וכיוצא בזה מצינו לרבינו פ"א דהל' אישות שכתב בביאה ובשטר מה"ת ובכסף מד"ס וידוע דגם הכסף מה"ת גמור אלא דמפני שאינו מפורש בתורה קרי ליה ד"ס משא"כ חצי שיעור דאינו מפורש בתורה כידוע ולכך לא מקרי מושבע מהר סיני. ועוד הביא הרשב"א ז"ל סי' תרי"ד דבברכות אמרו אלא מעתה שבתות ויו"ט דעל כרחיה אכיל הכי נמי אלמא דבשבת צריך לאכול פת מדאורייתא וכו' גם במגילת תענית אמרו מי שנשבע להתענות בשבת ה"ז שבועת שוא ע"כ ועמ"ש עוד פ"ג דהל' נדרים הל' ט' בס"ד ודע דהרדב"ז ז"ל שנדפס מחדש סי' קס"ו כתב על דין זה ומיהו אם אפשר ע"י פתח וחרטה מתירין לו ופותחים לו פתח ומסתברא דאע"ג דקי"ל אין פותחין בנולד הכא פותחין בנולד ומתירין לו כדי שלא יעבור על איסור תורה עכ"ל. ולא זכיתי להבין מאי נולד שייך בדין זה ואולי דכוונתו על מאי דתנן אין פותחין בכבוד המקום ונולד דנקט לאו דוקא:
 
 
 
@@ -37365,7 +37186,7 @@ Version (He): Friedberg Edition (Segments: 118, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/6:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/6:12:2)
 
 
-**אכן**מאי דקשיא לי מהירושלמי שהביא הר"ן והרא"ש ז"ל בפסקיו דפריך ועוני לאו נולד הוא א"ר זעירא העניות מצויה ותהות לאו נולד הוא א"ר אילא התהות מצויה ע"כ. הרי דבין עניות ובין חרטה שוין דמצויין ושכיחי מעתה מי דחקו לרבינו ולרש"י ז"ל לפרש בתלמודא דידן דירדו מנכסיהם היינו קודם הנדר דאם נאמר אחר הנדר הו"ל נולד דכיון דבירושלמי מפורש דעניות מצויה הוא הוה מצי לאוקומי הא דירדו מנכסיהן אחר הנדר ואפ"ה פותחין בו כיון דמצוי הוא ומי דחקין לפרש פי' שיחלוק תלמודא דידן על הירושלמי מכ"ש דקשה תו דאם איתא מי דחקן לרבנן לאוקומי דמתו היינו שירדו מנכסיהם לוקמי במיתה ממש כר' אליעזר ולימרו דמתו קודם הנדר ואי משום דרשת ר' שמעון בר יוחאי הא ל"ק כלל חדא דרשב"י תנא הוא ועוד דאם איתא מאי קאמר בגמרא ורבנן מ"ט קסברי הנהו מי מייתי וכו' דמשמע דאי מוקמינן לקרא כפשוטו קשה לרבנן וזה אינו דאכתי לימא דמתו קודם הנדר ועוד דגם לר"א אפילו אי מוקמינן לקרא בירדו מנכסיהן אתי שפיר דפותחין בנולד כיון דלדידיה אחר הנדר דוקא הוא שירדו מנכסיהן. ובהיותי נבוך בקושיא זו מצאתי לרבינו בפי' המשניות פ"ה דנזיר דף ל"ב לשון קשה כסלע וכבר הזכרתיו בשיטתי בע"ה ויתבאר עוד בפ"ב דהל' נזיר הל' ב'.
+**אכן** מאי דקשיא לי מהירושלמי שהביא הר"ן והרא"ש ז"ל בפסקיו דפריך ועוני לאו נולד הוא א"ר זעירא העניות מצויה ותהות לאו נולד הוא א"ר אילא התהות מצויה ע"כ. הרי דבין עניות ובין חרטה שוין דמצויין ושכיחי מעתה מי דחקו לרבינו ולרש"י ז"ל לפרש בתלמודא דידן דירדו מנכסיהם היינו קודם הנדר דאם נאמר אחר הנדר הו"ל נולד דכיון דבירושלמי מפורש דעניות מצויה הוא הוה מצי לאוקומי הא דירדו מנכסיהן אחר הנדר ואפ"ה פותחין בו כיון דמצוי הוא ומי דחקין לפרש פי' שיחלוק תלמודא דידן על הירושלמי מכ"ש דקשה תו דאם איתא מי דחקן לרבנן לאוקומי דמתו היינו שירדו מנכסיהם לוקמי במיתה ממש כר' אליעזר ולימרו דמתו קודם הנדר ואי משום דרשת ר' שמעון בר יוחאי הא ל"ק כלל חדא דרשב"י תנא הוא ועוד דאם איתא מאי קאמר בגמרא ורבנן מ"ט קסברי הנהו מי מייתי וכו' דמשמע דאי מוקמינן לקרא כפשוטו קשה לרבנן וזה אינו דאכתי לימא דמתו קודם הנדר ועוד דגם לר"א אפילו אי מוקמינן לקרא בירדו מנכסיהן אתי שפיר דפותחין בנולד כיון דלדידיה אחר הנדר דוקא הוא שירדו מנכסיהן. ובהיותי נבוך בקושיא זו מצאתי לרבינו בפי' המשניות פ"ה דנזיר דף ל"ב לשון קשה כסלע וכבר הזכרתיו בשיטתי בע"ה ויתבאר עוד בפ"ב דהל' נזיר הל' ב'.
 
 
 ###### Maaseh Rokeach on Oaths 6:12:3
@@ -37373,7 +37194,7 @@ Version (He): Friedberg Edition (Segments: 118, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/6:12:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/6:12:3)
 
 
-**ומ"ש**רבינו
+**ומ"ש** רבינו
 
 
 ###### Maaseh Rokeach on Oaths 6:12:4
@@ -37818,7 +37639,7 @@ Version (He): Friedberg Edition (Segments: 118, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/11:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/11:14:2)
 
 
-**ששבועת הדיינים היא שבועת הפקדון**היינו מ"ש בהל' ה' ובסוף פרקין ומאלו הדברים למד התוס' יו"ט ז"ל בר"פ שבועת הדיינין לתרץ תמיהת התוס' שתמהו אמאי לא תני שבועת הדיינין נוהגת באנשים ובנשים וכו' ע"כ ובין לדברי התוס' ובין לדברי התוס' יו"ט קשה מלישנא דמתניתין דקתני נוהגת ברחוקים ובקרובים בכשרים ובפסולין ודו"ק:
+**ששבועת הדיינים היא שבועת הפקדון** היינו מ"ש בהל' ה' ובסוף פרקין ומאלו הדברים למד התוס' יו"ט ז"ל בר"פ שבועת הדיינין לתרץ תמיהת התוס' שתמהו אמאי לא תני שבועת הדיינין נוהגת באנשים ובנשים וכו' ע"כ ובין לדברי התוס' ובין לדברי התוס' יו"ט קשה מלישנא דמתניתין דקתני נוהגת ברחוקים ובקרובים בכשרים ובפסולין ודו"ק:
 
 
 
@@ -37848,7 +37669,7 @@ Version (He): Friedberg Edition (Segments: 118, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/11:20:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/11:20:2)
 
 
-**ולעיקר**הקושיא נראה דרבינו ס"ל דאפשיטא מדמייתי תלמודא ת"ש לא אם אמרת בנזיר טמא שכן לוקה תאמר בשבועת הפקדון שאינו לוקה וכו' מלקא הוא דלא לקי אבל קרבן מייתי תיובתא דרבא תיובתא ע"כ משמע דמסקנא דמילתא הכי הוי דמילקא לא לקי אבל קרבן מייתי והכי מסתברא ודאי כי היכי דלא להוי חמיר זדון בלא עדים מזדון ע"י עדים והתראה נמצא פסקן של רבינו ישרים ונכוחים:
+**ולעיקר** הקושיא נראה דרבינו ס"ל דאפשיטא מדמייתי תלמודא ת"ש לא אם אמרת בנזיר טמא שכן לוקה תאמר בשבועת הפקדון שאינו לוקה וכו' מלקא הוא דלא לקי אבל קרבן מייתי תיובתא דרבא תיובתא ע"כ משמע דמסקנא דמילתא הכי הוי דמילקא לא לקי אבל קרבן מייתי והכי מסתברא ודאי כי היכי דלא להוי חמיר זדון בלא עדים מזדון ע"י עדים והתראה נמצא פסקן של רבינו ישרים ונכוחים:
 
 
 
@@ -37914,7 +37735,7 @@ Version (He): Friedberg Edition (Segments: 118, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/12:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/12:6:2)
 
 
-**אכן**דברי הגמרא קשים להולמם לפי פסק זה דהתם דף ס"ב ת"ר למה רבו כופו לנזירות אבל לא לנדרים ולערכין מ"ש גבי נזיר דאמר רחמנא לאסור אסר על נפשו במי שנפשו קנויה לו יצא עבד שאין נפשו קנויה לו אי הכי אפילו גבי נדרים נמי א"ר ששת הב"ע כגון שהיה אשכול של ענבים מונח לפניו גבי נדרים דכי מתסר בהאי לא מתסר באחרינא לא מצי כפי ליה גבי נזירות דכי מתסר בהאי אתסר בכולהו מצי כפי ליה ופריך עליה וכו' ומסיק אלא אמר אביי למה רבו צריך לכפותו לנזירות וא"צ לכפותו לנדרים וא"צ לכפותו לשבועה מ"ט דאמר קרא להרע או להיטיב מה הטבה רשות אף הרעה רשות יצא להרע לאחרים שאין הרשות בידו ע"כ. ופירש"י אלא אמר אביי הכי קתני למה רבו צריך לכפותו לנזירות וכו' לפי שאמרה תורה ואמרת אליהם לרבות את העבדים אבל לענין נדרים וערכים אינו צריך להפר וערך אין לו שאין גופו קנוי לו וכן בנדרים נמי אפילו בלא כפיה מותר לשתות ביין וכו' דאמר קרא להרע או להיטיב וכו' ה"נ כיון דקא מכחיש כי לא אכיל ולא שתי ואיכא הפסד לרבו לא חיילה עליה שבועה ע"כ. נמצא דמעיקרא הוה בעי תלמודא לאוכוחי מקרא דלאסור דאתי לענין נזיר דהוי ענוי נפש ופריך ליה דגבי נדרים נמי נימא הכי ור"ש נמי מודה דבהכי מיירי קרא אלא דמוקים ליה באופן דגבי נדרים לא הוי ענוי נפש וגבי נזיר הוי ענוי נפש ואביי יליף לה מלהרע או להיטיב וקרא דלאסור אסר לדידיה אתי לענין נזיר באם אינו ענין לנדרים דהא גבי נדרים א"צ למחות וכמ"ש התוס' ז"ל וכיון שכן לכו"ע הני קראי כולהו לא איירו אלא בענוי נפש דוקא ואיך כתב רבינו דמקרא דלאסור אסר ילפינן לכל מין שבועה זה נראה הפך לשיטת תלמודא להדיא.
+**אכן** דברי הגמרא קשים להולמם לפי פסק זה דהתם דף ס"ב ת"ר למה רבו כופו לנזירות אבל לא לנדרים ולערכין מ"ש גבי נזיר דאמר רחמנא לאסור אסר על נפשו במי שנפשו קנויה לו יצא עבד שאין נפשו קנויה לו אי הכי אפילו גבי נדרים נמי א"ר ששת הב"ע כגון שהיה אשכול של ענבים מונח לפניו גבי נדרים דכי מתסר בהאי לא מתסר באחרינא לא מצי כפי ליה גבי נזירות דכי מתסר בהאי אתסר בכולהו מצי כפי ליה ופריך עליה וכו' ומסיק אלא אמר אביי למה רבו צריך לכפותו לנזירות וא"צ לכפותו לנדרים וא"צ לכפותו לשבועה מ"ט דאמר קרא להרע או להיטיב מה הטבה רשות אף הרעה רשות יצא להרע לאחרים שאין הרשות בידו ע"כ. ופירש"י אלא אמר אביי הכי קתני למה רבו צריך לכפותו לנזירות וכו' לפי שאמרה תורה ואמרת אליהם לרבות את העבדים אבל לענין נדרים וערכים אינו צריך להפר וערך אין לו שאין גופו קנוי לו וכן בנדרים נמי אפילו בלא כפיה מותר לשתות ביין וכו' דאמר קרא להרע או להיטיב וכו' ה"נ כיון דקא מכחיש כי לא אכיל ולא שתי ואיכא הפסד לרבו לא חיילה עליה שבועה ע"כ. נמצא דמעיקרא הוה בעי תלמודא לאוכוחי מקרא דלאסור דאתי לענין נזיר דהוי ענוי נפש ופריך ליה דגבי נדרים נמי נימא הכי ור"ש נמי מודה דבהכי מיירי קרא אלא דמוקים ליה באופן דגבי נדרים לא הוי ענוי נפש וגבי נזיר הוי ענוי נפש ואביי יליף לה מלהרע או להיטיב וקרא דלאסור אסר לדידיה אתי לענין נזיר באם אינו ענין לנדרים דהא גבי נדרים א"צ למחות וכמ"ש התוס' ז"ל וכיון שכן לכו"ע הני קראי כולהו לא איירו אלא בענוי נפש דוקא ואיך כתב רבינו דמקרא דלאסור אסר ילפינן לכל מין שבועה זה נראה הפך לשיטת תלמודא להדיא.
 
 
 ###### Maaseh Rokeach on Oaths 12:6:3
@@ -37922,7 +37743,7 @@ Version (He): Friedberg Edition (Segments: 118, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/12:6:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Oaths/r/12:6:3)
 
 
-**ותמהתי**על מרן ז"ל שציין דינו של רבינו מהא דפרקא בתרא דנזיר כאילו הוא דבר פשוט וכלפי ליא הוא הן אמת דלעיל בראש הפרק אמרו ואמרת אליהם לרבות את העבדים ופריך למ"ל קרא הא אמרת כל מצוה שהאשה חייבת בה עבד חייב בה אמר רבא שאני הכא דאמר קרא לאסור איסר על נפשו במי שנפשו קנויה לו יצא עבד שאין נפשו קנויה לו אימא גבי נזיר נמי לא קמ"ל ע"כ. נמצא דאצטריך קרא ואמרת אליהם לרבות העבדים לנזירות דאל"כ הייתי פוטרם מכח קרא דלאסור אסר ואילו בסוגיין משמע דפיטורא דנזירות העבד נפק"ל מקרא דלאסור איסר ונראה הפך סוגיא דהתם ולזה י"ל דהתם קאי לעיקר הדין שהנזירות חל על העבדים מקרא דואמרת אליהם והכא לא קאי אלא לכפיית האדון דאף דאיכא רבוייא דואמרת אליהם מ"מ הרשות ביד רבו לכופו וזה לא נפקא ליה אלא מקרא דלאסור איסר איך שיהיה סוגיין דהכא ודהתם הוייא תיובתיה דרבינו דמנ"ל דשבועות הרי הן כלא היו גבי עבד מקרא דלאסור אסר כיון דבגמרא משמע דהך קרא אתא לאורויי לן בין בנדר בין בשבועה בין בנזירות בהשואה אחת ולא נחית קרא אלא לדבר שיש בו ענוי נפש כדקאמר רב ששת. ורבינו בשבועות כתב הדין בכולל ובנדרים חילק כמ"ש פ"ב דהל' נדרים כנ"ל ואי כדברי אביי דהוייא מסקנא דמילתא הא איהו נמי אענוי נפש קאי ונפק"ל מקרא דלהרע או להיטיב ואף לענין שבועות כמבואר. שוב ראיתי להרע"ב ז"ל שהעתיק כדברי רבינו שבפירוש המשנה והתוס' יו"ט ז"ל כתב עליו דגירסא אחרת היה לו בגמ' עיי"ש וגם נתן טעם לחילוק נדרים מבשבועות דבשבועות מתסר נפשיה אחפצא ונדרים מתסר חפצא אנפשיה והוא חילוק נכון ואמיתי אלא שאני תמיה עליו למה לא זכר שגם הוא מפרש כן:
+**ותמהתי** על מרן ז"ל שציין דינו של רבינו מהא דפרקא בתרא דנזיר כאילו הוא דבר פשוט וכלפי ליא הוא הן אמת דלעיל בראש הפרק אמרו ואמרת אליהם לרבות את העבדים ופריך למ"ל קרא הא אמרת כל מצוה שהאשה חייבת בה עבד חייב בה אמר רבא שאני הכא דאמר קרא לאסור איסר על נפשו במי שנפשו קנויה לו יצא עבד שאין נפשו קנויה לו אימא גבי נזיר נמי לא קמ"ל ע"כ. נמצא דאצטריך קרא ואמרת אליהם לרבות העבדים לנזירות דאל"כ הייתי פוטרם מכח קרא דלאסור אסר ואילו בסוגיין משמע דפיטורא דנזירות העבד נפק"ל מקרא דלאסור איסר ונראה הפך סוגיא דהתם ולזה י"ל דהתם קאי לעיקר הדין שהנזירות חל על העבדים מקרא דואמרת אליהם והכא לא קאי אלא לכפיית האדון דאף דאיכא רבוייא דואמרת אליהם מ"מ הרשות ביד רבו לכופו וזה לא נפקא ליה אלא מקרא דלאסור איסר איך שיהיה סוגיין דהכא ודהתם הוייא תיובתיה דרבינו דמנ"ל דשבועות הרי הן כלא היו גבי עבד מקרא דלאסור אסר כיון דבגמרא משמע דהך קרא אתא לאורויי לן בין בנדר בין בשבועה בין בנזירות בהשואה אחת ולא נחית קרא אלא לדבר שיש בו ענוי נפש כדקאמר רב ששת. ורבינו בשבועות כתב הדין בכולל ובנדרים חילק כמ"ש פ"ב דהל' נדרים כנ"ל ואי כדברי אביי דהוייא מסקנא דמילתא הא איהו נמי אענוי נפש קאי ונפק"ל מקרא דלהרע או להיטיב ואף לענין שבועות כמבואר. שוב ראיתי להרע"ב ז"ל שהעתיק כדברי רבינו שבפירוש המשנה והתוס' יו"ט ז"ל כתב עליו דגירסא אחרת היה לו בגמ' עיי"ש וגם נתן טעם לחילוק נדרים מבשבועות דבשבועות מתסר נפשיה אחפצא ונדרים מתסר חפצא אנפשיה והוא חילוק נכון ואמיתי אלא שאני תמיה עליו למה לא זכר שגם הוא מפרש כן:
 
 
 
@@ -38187,7 +38008,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/1:26:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/1:26:2)
 
 
-**ומאי**דלא הזכיר רבינו ההיא דרבינא דממסמס לה בפרתא שהכוונה שמאבדין הבשר ג"כ הדבר מבואר שחשש לאיסור בל תשחית וזלזול אוכלין וס"ל דכולהו שאר אמוראי דהתם לא ס"ל הך מלתא דכיון שכבר אנו מענישין אותו בנידוי והעברה והכרזת כל מה ששחט למה לנו להפסיד האוכלין בלי שום תועלת וזלזולם. ועוד דאם היה אומר שהבשר אסור בהנאה הרי מצינו דוגמתו אך הביזוי הזה ללכלך הבשר עם הפרש זו לא שמענו ולכך רבינו לא הביאה וגם לא הביא רבינו ההיא דתלו ביה טפלי משום דמעשה הוא דקחשיב תלמודא וקמ"ל דהיכא דאפשר לרחם על הבריות יש לנו לעשותו וזה הדבר פשוט הרבה.
+**ומאי** דלא הזכיר רבינו ההיא דרבינא דממסמס לה בפרתא שהכוונה שמאבדין הבשר ג"כ הדבר מבואר שחשש לאיסור בל תשחית וזלזול אוכלין וס"ל דכולהו שאר אמוראי דהתם לא ס"ל הך מלתא דכיון שכבר אנו מענישין אותו בנידוי והעברה והכרזת כל מה ששחט למה לנו להפסיד האוכלין בלי שום תועלת וזלזולם. ועוד דאם היה אומר שהבשר אסור בהנאה הרי מצינו דוגמתו אך הביזוי הזה ללכלך הבשר עם הפרש זו לא שמענו ולכך רבינו לא הביאה וגם לא הביא רבינו ההיא דתלו ביה טפלי משום דמעשה הוא דקחשיב תלמודא וקמ"ל דהיכא דאפשר לרחם על הבריות יש לנו לעשותו וזה הדבר פשוט הרבה.
 
 
 
@@ -38272,7 +38093,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/2:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/2:3:2)
 
 
-**מעתה**אפנה על ימין לדברי מרן הקדוש דלכאורה מרפסן איגרי במ"ש ומאחר שכתב כאן שחולין שנשחטו בעזרה אסורין בהנאה א"כ אם קדש בהם אינה מקודשת ומדמשמע מדבריו כאן דלא מתסר אלא מדרבנן אם קדש בהם אינה מקודשת וכו' על כרחך דממ"ש תחילה דרבינו אתי דלא כמאן משמע דאם קדש בהם מקודשת לדעת רבינו כיון דלא מתסר אלא מדרבנן וכיון שכן היכי כתב אח"כ ומאחר שכתב כאן וכו' אינה מקודשת הרי לפי הנחתו בתחילת דבריו למאי דמשמע מדברי רבינו אם קדש בהם הויא מקודשת ותו דמאי זה שסיים ומדמשמע מדבריו כאן דלא מתסר אלא מדרבנן אם קדש בהם אינה מקודשת כלפי לייא הוא דהרי לפי הנחתו דאי לא מתסר אלא מדרבנן אם קדש הויא מקודשת. ולזה נ"ל פשוט שט"ס הוא וצ"ל מקודשת גם במ"ש ז"ל דרבינו לא חילק בפ"ה דהל' אישות בין שאר איסורי הנאה לחולין שנשחטו בעזרה דמשמע דר"ל דאם איתא כמ"ש כאן דחולין שנשחטו בעזרה דרבנן הו"ל לחלק שם בהכי ולומר דאם קדש בהם מקודשת וגם זה קשה טובא דהוא עצמו הכריח שם דדעת רבינו דאם קדש באיסורין דרבנן שאין בהם שום צד דאורייתא הרי זו מקודשת. מעתה אמאי הו"ל לחלק בחולין בעזרה. ומאי דנראה לענ"ד ליישב דברי מרן אלו משום דלא פסיקא ליה מלתא בדעת רבינו ומצדד הוא דקא מצדד בהכי ומשו"ה לא דקדק כל כך בלשונו (או שאיזה ט"ס נפל בדבריו) ומדויק ג"כ מ"ש וי"ל דלעולם אימא לך וכו' כלומר מצינן לפרושי הכי אך לא בהחלט גמור ודו"ק.
+**מעתה** אפנה על ימין לדברי מרן הקדוש דלכאורה מרפסן איגרי במ"ש ומאחר שכתב כאן שחולין שנשחטו בעזרה אסורין בהנאה א"כ אם קדש בהם אינה מקודשת ומדמשמע מדבריו כאן דלא מתסר אלא מדרבנן אם קדש בהם אינה מקודשת וכו' על כרחך דממ"ש תחילה דרבינו אתי דלא כמאן משמע דאם קדש בהם מקודשת לדעת רבינו כיון דלא מתסר אלא מדרבנן וכיון שכן היכי כתב אח"כ ומאחר שכתב כאן וכו' אינה מקודשת הרי לפי הנחתו בתחילת דבריו למאי דמשמע מדברי רבינו אם קדש בהם הויא מקודשת ותו דמאי זה שסיים ומדמשמע מדבריו כאן דלא מתסר אלא מדרבנן אם קדש בהם אינה מקודשת כלפי לייא הוא דהרי לפי הנחתו דאי לא מתסר אלא מדרבנן אם קדש הויא מקודשת. ולזה נ"ל פשוט שט"ס הוא וצ"ל מקודשת גם במ"ש ז"ל דרבינו לא חילק בפ"ה דהל' אישות בין שאר איסורי הנאה לחולין שנשחטו בעזרה דמשמע דר"ל דאם איתא כמ"ש כאן דחולין שנשחטו בעזרה דרבנן הו"ל לחלק שם בהכי ולומר דאם קדש בהם מקודשת וגם זה קשה טובא דהוא עצמו הכריח שם דדעת רבינו דאם קדש באיסורין דרבנן שאין בהם שום צד דאורייתא הרי זו מקודשת. מעתה אמאי הו"ל לחלק בחולין בעזרה. ומאי דנראה לענ"ד ליישב דברי מרן אלו משום דלא פסיקא ליה מלתא בדעת רבינו ומצדד הוא דקא מצדד בהכי ומשו"ה לא דקדק כל כך בלשונו (או שאיזה ט"ס נפל בדבריו) ומדויק ג"כ מ"ש וי"ל דלעולם אימא לך וכו' כלומר מצינן לפרושי הכי אך לא בהחלט גמור ודו"ק.
 
 
 
@@ -38302,7 +38123,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/2:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/2:6:2)
 
 
-**לכך**נראה דרבינו קשיתיה בדברי הברייתא דקאמרה ובשוק לא יעשה כן משום שנאמר ובחוקותיהם לא תלכו דקשיא רישא אסיפא דמדקתני ברישא אין שוחטין לגומא כל עיקר דהיינו בין בבית בין בשוק משמע דהקפידה היא בתוך הגומא דוקא והכי משמע נמי מדקיהיב היתרא למי שרוצה לנקר חצירו דהתקנה היא לעשות מקום חוץ לגומא והדם שותת ויורד לגומא כלומר דבהכי ליכא קפידא ובסיפא תני דאפי' בדרך זה יש בו משום ובחוקותיהם לא תלכו וצריך בדיקה אחריו ותו דאם איתא כפשטא דברייתא דבחוץ לגומא צריך בדיקה משמע דאם שחט בתוך הגומא להדיא אפי' בדיקה א"צ ושחיטתו פסולה להדיא דדיינינן ליה למין גמור וזה פלא דכיון שהוא בחזקת כשרות איך יתכן לפוסלו להדיא ולהוציאו מכלל ישראל בלי שנבדוק אחריו דשמא עשה כן לאיזה סיבה ולא נתכוון לחטוא מכ"ש להפקיע חזקתו ומכח זה הבין רבינו דמ"ש בסיפא ובשוק לא יעשה כן וכו' היינו בתוך הגומא דוקא וארישא קאי דקתני אין שוחטין לגומא כל עיקר ומה שהוצרך לשנותו פעם אחרת ולא סגי ליה במ"ש ברישא היינו משום דבעי לאשמועינן טעמא דמלתא ודין הבדיקה ומדקתני והרוצה לנקר חצירו כיצד הוא עושה וכו' מינה נפיק לן איסורא דבשוק אפי' בכי האי אסור דבשוק אין שייך ניקור ואיכא למגזר טפי ובהכי נתיישבו דברי רבינו והנמשכין אחריו.
+**לכך** נראה דרבינו קשיתיה בדברי הברייתא דקאמרה ובשוק לא יעשה כן משום שנאמר ובחוקותיהם לא תלכו דקשיא רישא אסיפא דמדקתני ברישא אין שוחטין לגומא כל עיקר דהיינו בין בבית בין בשוק משמע דהקפידה היא בתוך הגומא דוקא והכי משמע נמי מדקיהיב היתרא למי שרוצה לנקר חצירו דהתקנה היא לעשות מקום חוץ לגומא והדם שותת ויורד לגומא כלומר דבהכי ליכא קפידא ובסיפא תני דאפי' בדרך זה יש בו משום ובחוקותיהם לא תלכו וצריך בדיקה אחריו ותו דאם איתא כפשטא דברייתא דבחוץ לגומא צריך בדיקה משמע דאם שחט בתוך הגומא להדיא אפי' בדיקה א"צ ושחיטתו פסולה להדיא דדיינינן ליה למין גמור וזה פלא דכיון שהוא בחזקת כשרות איך יתכן לפוסלו להדיא ולהוציאו מכלל ישראל בלי שנבדוק אחריו דשמא עשה כן לאיזה סיבה ולא נתכוון לחטוא מכ"ש להפקיע חזקתו ומכח זה הבין רבינו דמ"ש בסיפא ובשוק לא יעשה כן וכו' היינו בתוך הגומא דוקא וארישא קאי דקתני אין שוחטין לגומא כל עיקר ומה שהוצרך לשנותו פעם אחרת ולא סגי ליה במ"ש ברישא היינו משום דבעי לאשמועינן טעמא דמלתא ודין הבדיקה ומדקתני והרוצה לנקר חצירו כיצד הוא עושה וכו' מינה נפיק לן איסורא דבשוק אפי' בכי האי אסור דבשוק אין שייך ניקור ואיכא למגזר טפי ובהכי נתיישבו דברי רבינו והנמשכין אחריו.
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 2:6:3
@@ -38310,7 +38131,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/2:6:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/2:6:3)
 
 
-**אכן**ראיתי להרב ברוך אנג'יל ז"ל בשיטתו למס' חולין שם שרצה להבין הברייתא כפשטה ומכח זה נתעצם הרבה בדברי רבינו והטור והרב ב"י איך לא שתו לבם לדבר זה והניח בצ"ע. ולענ"ד נראה פשוט טפי מביעתא בכותחא ודוק. שוב ראיתי להרב כנה"ג יו"ד סימן י"ב בהגהת הטור אות ג' שנראה בדברי רבינו דאפי' בשחט חוץ לגומא צריך בדיקה אחריו שהרי כתב וז"ל ולענ"ד נראה דאף אם שחט וכו' אלא שלכתחילה א"צ בדיקה אלא בשוחט בשוק וירד לגומא לדעת הרמב"ם או אפילו בשוחט תוך הגומא תוך הבית או חצירו לדעת רבינו בעל הטור ע"כ וזה תימא דא"כ הו"ל לרבינו לבארו וכמ"ש בפתח דברינו ומכ"ש שהרב ב"י לא הבין כן וגם בשו"ע כתב סברת רבינו וז"ל וי"א שאם שחט בגומא בשוק אסור לאכול משחיטתו עד שיבדקו אחריו וכו' ע"כ ודבר זה תימה.
+**אכן** ראיתי להרב ברוך אנג'יל ז"ל בשיטתו למס' חולין שם שרצה להבין הברייתא כפשטה ומכח זה נתעצם הרבה בדברי רבינו והטור והרב ב"י איך לא שתו לבם לדבר זה והניח בצ"ע. ולענ"ד נראה פשוט טפי מביעתא בכותחא ודוק. שוב ראיתי להרב כנה"ג יו"ד סימן י"ב בהגהת הטור אות ג' שנראה בדברי רבינו דאפי' בשחט חוץ לגומא צריך בדיקה אחריו שהרי כתב וז"ל ולענ"ד נראה דאף אם שחט וכו' אלא שלכתחילה א"צ בדיקה אלא בשוחט בשוק וירד לגומא לדעת הרמב"ם או אפילו בשוחט תוך הגומא תוך הבית או חצירו לדעת רבינו בעל הטור ע"כ וזה תימא דא"כ הו"ל לרבינו לבארו וכמ"ש בפתח דברינו ומכ"ש שהרב ב"י לא הבין כן וגם בשו"ע כתב סברת רבינו וז"ל וי"א שאם שחט בגומא בשוק אסור לאכול משחיטתו עד שיבדקו אחריו וכו' ע"כ ודבר זה תימה.
 
 
 
@@ -38359,7 +38180,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/2:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/2:9:2)
 
 
-**אך**אנן מה נענה לדברי מרן הקדוש ופשטן של דברי רבינו לכך נראה להצדיק דבריהם ע"פ האמת והצדק וזה משום דבסוגיין מייתי תלמודא עובדא דרבא הוה בדיק להו גירא לר' יונה בר תחליפא ושחט בה עופא בהדי דפרח ופריך ודילמא עביד חלדה ומתרץ חזינן גדפי דמיפרמי ופריך והא בעי כיסוי וכו' ע"כ. ומדלא פריך נמי הא בעינן הולכה והובאה כי קושיין דר' נתן שמע מינה דלא ס"ל לתלמודא הך מלתא לפי האמת ומאי דמותיב לה התם מצינן לדחויי דלא הקשה כן אלא לגלות דעת התרצן וכו' והתרצן נתחכם ותירץ לו לפי דרכו איך שיהיה סוגיא בדוכתא עדיפא ומעשה רב וגם בדף ל"א מייתי להא דר"נ ולא פריך עלה מידי משמע דניחא ליה ותו איכא לאוכוחי הכי מלישנא דמתני' גופה דקתני היה שוחט והתיז את הראש בבת אחת וכו' ואם איתא דחתיכת סימנין בלחוד קאמר אמאי נקט בלישניה התזת הראש לימא היה שוחט וחתך הסימנין בבת אחת וכו' וכי תימא דאי הוה קתני הכי הוה אמינא דאם היה שוחט והתיז את הראש ממש אפילו היה בסכין מלא שני צוארין פסולה משום דרסה הא ליתא דמכיון דקתני ברישא התיז את הראש בבת אחת פסולה משמע דדוקא דרך התזה הוא דהויא פסולה אבל בדרך שחיטה לא אלא ודאי דס"ל למתני' וגמרא דדוקא בשחתך כל הראש הוא דבעינן מלא שני צוארין אבל לחתיכת הסימנין לא בעינן אלא מלא צואר אחד ותו לא ובהכי צדקו דברי רבינו והרמב"ן ז"ל ומרן הקדוש ודו"ק כי נכון הוא שבח להשי"ת ועיין מ"ש עוד בדין י"א.
+**אך** אנן מה נענה לדברי מרן הקדוש ופשטן של דברי רבינו לכך נראה להצדיק דבריהם ע"פ האמת והצדק וזה משום דבסוגיין מייתי תלמודא עובדא דרבא הוה בדיק להו גירא לר' יונה בר תחליפא ושחט בה עופא בהדי דפרח ופריך ודילמא עביד חלדה ומתרץ חזינן גדפי דמיפרמי ופריך והא בעי כיסוי וכו' ע"כ. ומדלא פריך נמי הא בעינן הולכה והובאה כי קושיין דר' נתן שמע מינה דלא ס"ל לתלמודא הך מלתא לפי האמת ומאי דמותיב לה התם מצינן לדחויי דלא הקשה כן אלא לגלות דעת התרצן וכו' והתרצן נתחכם ותירץ לו לפי דרכו איך שיהיה סוגיא בדוכתא עדיפא ומעשה רב וגם בדף ל"א מייתי להא דר"נ ולא פריך עלה מידי משמע דניחא ליה ותו איכא לאוכוחי הכי מלישנא דמתני' גופה דקתני היה שוחט והתיז את הראש בבת אחת וכו' ואם איתא דחתיכת סימנין בלחוד קאמר אמאי נקט בלישניה התזת הראש לימא היה שוחט וחתך הסימנין בבת אחת וכו' וכי תימא דאי הוה קתני הכי הוה אמינא דאם היה שוחט והתיז את הראש ממש אפילו היה בסכין מלא שני צוארין פסולה משום דרסה הא ליתא דמכיון דקתני ברישא התיז את הראש בבת אחת פסולה משמע דדוקא דרך התזה הוא דהויא פסולה אבל בדרך שחיטה לא אלא ודאי דס"ל למתני' וגמרא דדוקא בשחתך כל הראש הוא דבעינן מלא שני צוארין אבל לחתיכת הסימנין לא בעינן אלא מלא צואר אחד ותו לא ובהכי צדקו דברי רבינו והרמב"ן ז"ל ומרן הקדוש ודו"ק כי נכון הוא שבח להשי"ת ועיין מ"ש עוד בדין י"א.
 
 
 
@@ -38592,7 +38413,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/3:19:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/3:19:2)
 
 
-**וגדולה**מזו כתב מרן ז"ל פ"א דין ו' וז"ל ומ"ש רבינו שחיטתו פסולה משמע דנבילה הויא שהרי כתב פ"ג כ"מ שאמרנו בשחיטה פסולה נבילה ואם אכל ממנה כזית לוקה משום אוכל נבילה וקשה דתרבץ הושט וכרס שנקבו לא הויא אלא טריפה ולא נבילה וי"ל דמשו"ה לא אמר רבינו פ"ג הרי זו נבילה ומטמא במשא אלא אם אכל ממנה כזית לוקה אבל לענין נבילה לא נחת ומשום דרוב הנזכרות באלו הדינים הוו נבילות נקט לשון נבילה עכ"ל. הרי דאף דהויא טריפה רבינו נקט לשון נבילה משום דהרוב שהזכיר באלו הפסקים הוו נבילות ונגרר אחר הרוב ולא חש לשנטעי להשוות כולם לנבילה ממש כיון שאין כאן מקומו והוצרך מרן להוסיף ומשום דרוב הנזכרות באלו הפרקין וכו' כלפי מ"ש דרבינו לא אמר הרי זו נבילה ומטמאה במשא אלא אם אכל ממנה כזית לוקה ומפני שהרגיש שרבינו הוסיף משום נבילה כמ"ש מרן גופיה לכך הוסיף ומשום דרוב הנזכרות וכו' כלומר דאף שכתב דלוקה משום נבילה אין קפידא דלא קאי אלא הרוב וכו' משא"כ אם היה רבינו כותב ה"ז נבילה ומטמאה במשא היינו צריכין לומר דדוקא קאמר מדהוסיף דין הטמאה זו נראית כוונת מרן זלה"ה ע"פ האמת והיושר.
+**וגדולה** מזו כתב מרן ז"ל פ"א דין ו' וז"ל ומ"ש רבינו שחיטתו פסולה משמע דנבילה הויא שהרי כתב פ"ג כ"מ שאמרנו בשחיטה פסולה נבילה ואם אכל ממנה כזית לוקה משום אוכל נבילה וקשה דתרבץ הושט וכרס שנקבו לא הויא אלא טריפה ולא נבילה וי"ל דמשו"ה לא אמר רבינו פ"ג הרי זו נבילה ומטמא במשא אלא אם אכל ממנה כזית לוקה אבל לענין נבילה לא נחת ומשום דרוב הנזכרות באלו הדינים הוו נבילות נקט לשון נבילה עכ"ל. הרי דאף דהויא טריפה רבינו נקט לשון נבילה משום דהרוב שהזכיר באלו הפסקים הוו נבילות ונגרר אחר הרוב ולא חש לשנטעי להשוות כולם לנבילה ממש כיון שאין כאן מקומו והוצרך מרן להוסיף ומשום דרוב הנזכרות באלו הפרקין וכו' כלפי מ"ש דרבינו לא אמר הרי זו נבילה ומטמאה במשא אלא אם אכל ממנה כזית לוקה ומפני שהרגיש שרבינו הוסיף משום נבילה כמ"ש מרן גופיה לכך הוסיף ומשום דרוב הנזכרות וכו' כלומר דאף שכתב דלוקה משום נבילה אין קפידא דלא קאי אלא הרוב וכו' משא"כ אם היה רבינו כותב ה"ז נבילה ומטמאה במשא היינו צריכין לומר דדוקא קאמר מדהוסיף דין הטמאה זו נראית כוונת מרן זלה"ה ע"פ האמת והיושר.
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 3:19:3
@@ -38600,7 +38421,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/3:19:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/3:19:3)
 
 
-**אמנם**הפר"ח יו"ד סי' כ' השיג עליו ממ"ש רבינו דהרי זה לוקה משום נבילה דמשמע דדוקא קאמר עיי"ש ולפי דרכינו הדברים ברורים ונכונים עוד נתאמץ להקשות עליו מפני שהבין דמ"ש באלו הששה דהרי זו נבילה מחיים דר"ל דמטמאו גם במשא מחיים וקשה עליו ממתני' דפרק העור והרוטב דקתני דאף אם שחטו השני סימנין אינה מטמאה משום נבילה עד שתמות וכן בפ' השוחט שחט בה שנים או רוב שנים ועדין היא מפרכסת הרי היא כחיה לכל דבריה וכו' וכתב דרבינו חזר בו דבפ"ב דשאר אבות הטומאות כתב אלו הדינים על אמיתותן וכו' ע"כ ומימי לא שמעתי כיוצא בזה שרבינו יחזור בו ביד גופיה ועוד דא"כ בכל הסתירות שנמצא בדברי רבינו נאמר דחזר בו ועוד דאיך יצוייר בשכל שנעלמו ממנו כל הבקיאות שהביא שם זה לא ניתן ליאמר. גם מ"ש שלשון הרב אינו מדוקדק ולצדדים קתני וכו' לענ"ד נראה הוא מדוקדק על נכון דכיון להשמיענו דאין השחיטה מועלת בהם לאפוקי אינך שהזכיר לעיל דיש מהם שהם נבילה ואין השחיטה מועלת בהם ויש בהם שאף שקראם בשם נבילה אינן אלא טריפה ולעולם שהשחיטה מועלת בהם לטהרם מידי נבילה ונ"ל דלכך נתכוון רבינו לכתוב לשון פיסול ולכתוב הכלל דכל מקום וכו' דמשום דבאמת יש בהם הרבה שא"א בעולם לומר בהן שהם נבלות והרי בשוחט לשם הרים וגבעות ונתכוון לרפואה בעלמא ושוחט לשם קדשים וכו' אינן אלא טריפות ורבינו כתב בהם שהם פסולות ורבי ישבב אמר בגמרא כל ששחיטתה כראוי ודבר אחר גרם לה ליפסל טריפה והודה לו רבי עקיבא ולפ"ז עלו כהוגן דברי רבינו ומרן ז"ל כאמור ומבואר.
+**אמנם** הפר"ח יו"ד סי' כ' השיג עליו ממ"ש רבינו דהרי זה לוקה משום נבילה דמשמע דדוקא קאמר עיי"ש ולפי דרכינו הדברים ברורים ונכונים עוד נתאמץ להקשות עליו מפני שהבין דמ"ש באלו הששה דהרי זו נבילה מחיים דר"ל דמטמאו גם במשא מחיים וקשה עליו ממתני' דפרק העור והרוטב דקתני דאף אם שחטו השני סימנין אינה מטמאה משום נבילה עד שתמות וכן בפ' השוחט שחט בה שנים או רוב שנים ועדין היא מפרכסת הרי היא כחיה לכל דבריה וכו' וכתב דרבינו חזר בו דבפ"ב דשאר אבות הטומאות כתב אלו הדינים על אמיתותן וכו' ע"כ ומימי לא שמעתי כיוצא בזה שרבינו יחזור בו ביד גופיה ועוד דא"כ בכל הסתירות שנמצא בדברי רבינו נאמר דחזר בו ועוד דאיך יצוייר בשכל שנעלמו ממנו כל הבקיאות שהביא שם זה לא ניתן ליאמר. גם מ"ש שלשון הרב אינו מדוקדק ולצדדים קתני וכו' לענ"ד נראה הוא מדוקדק על נכון דכיון להשמיענו דאין השחיטה מועלת בהם לאפוקי אינך שהזכיר לעיל דיש מהם שהם נבילה ואין השחיטה מועלת בהם ויש בהם שאף שקראם בשם נבילה אינן אלא טריפה ולעולם שהשחיטה מועלת בהם לטהרם מידי נבילה ונ"ל דלכך נתכוון רבינו לכתוב לשון פיסול ולכתוב הכלל דכל מקום וכו' דמשום דבאמת יש בהם הרבה שא"א בעולם לומר בהן שהם נבלות והרי בשוחט לשם הרים וגבעות ונתכוון לרפואה בעלמא ושוחט לשם קדשים וכו' אינן אלא טריפות ורבינו כתב בהם שהם פסולות ורבי ישבב אמר בגמרא כל ששחיטתה כראוי ודבר אחר גרם לה ליפסל טריפה והודה לו רבי עקיבא ולפ"ז עלו כהוגן דברי רבינו ומרן ז"ל כאמור ומבואר.
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 3:19:4
@@ -38608,7 +38429,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/3:19:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/3:19:4)
 
 
-**אכן**דברי מרן לקמן בפרקין דין כ"ג גבי נפסקה הגרגרת וכו' הם קצת מגומגמים שהקשה על רבינו דלמה לא מנה בע' טרפיות נפסק רוב הקנה שלא במקום שחיטה למעלה ועוד שהרי כתב בפרק זה גבי הגרמה שאם לא שייר בחיטי פסולה דהיינו נבילה וצ"ע עכ"ל. ופשטיות שטח דבריו מורה שהבין דכל מקום שאמר רבינו פסולה הכוונה נבילה ממש ומלבד דא"א לומר כן בדברי רבינו כמו שהוכחנו לעיל עוד סותר דברי עצמו ממ"ש פ"א כנ"ל אלא האמת יורה דרכו שלא הוסיף מרן זה הועוד אלא לעשותו סניף לקושיא ראשונה שהקשה וכוונתו שלא ביאר רבינו דין טריפות זה לא בע' טרפיות ולא גבי דין הגרמה דאף דבאמת מצינו בכמה מקומות דהויא טריפה ורבינו נקוט בלישניה לשון פסולה דהיינו נבילה תשובה תולה דמשום דרוב הנזכרות באלו הפרקין הוו נבילה נקט לשון זה בכולם כאמור ובגרגרת שנפסקה שלא במקום שחיטה לא ביאר בשני מקומות כלום ובזה נסתלקו כל הקושיות והתמיהות של הרב פר"ח ז"ל שם עיין עליו.
+**אכן** דברי מרן לקמן בפרקין דין כ"ג גבי נפסקה הגרגרת וכו' הם קצת מגומגמים שהקשה על רבינו דלמה לא מנה בע' טרפיות נפסק רוב הקנה שלא במקום שחיטה למעלה ועוד שהרי כתב בפרק זה גבי הגרמה שאם לא שייר בחיטי פסולה דהיינו נבילה וצ"ע עכ"ל. ופשטיות שטח דבריו מורה שהבין דכל מקום שאמר רבינו פסולה הכוונה נבילה ממש ומלבד דא"א לומר כן בדברי רבינו כמו שהוכחנו לעיל עוד סותר דברי עצמו ממ"ש פ"א כנ"ל אלא האמת יורה דרכו שלא הוסיף מרן זה הועוד אלא לעשותו סניף לקושיא ראשונה שהקשה וכוונתו שלא ביאר רבינו דין טריפות זה לא בע' טרפיות ולא גבי דין הגרמה דאף דבאמת מצינו בכמה מקומות דהויא טריפה ורבינו נקוט בלישניה לשון פסולה דהיינו נבילה תשובה תולה דמשום דרוב הנזכרות באלו הפרקין הוו נבילה נקט לשון זה בכולם כאמור ובגרגרת שנפסקה שלא במקום שחיטה לא ביאר בשני מקומות כלום ובזה נסתלקו כל הקושיות והתמיהות של הרב פר"ח ז"ל שם עיין עליו.
 
 
 
@@ -38627,7 +38448,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/3:23:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/3:23:2)
 
 
-**ולולי**דמסתפינא אמינא דדברי רבינו דייקי דס"ל דפיסול זה בכלל הגרמה הוא וכי היכי דלא מנה בע' טרפיות הה' דברים המפסידים השחיטה מפני היותם נבילות ולא טריפות ה"נ לא מנה נפסק הקנה למעלה שלא במקום הראוי לשחיטה דכיון דאינו ראוי לשחיטה הו"ל כמחתך בשר בעלמא ומה לי שחיטה ומה לי נקיבה או חיתוך ומדוייק טפי שבפ"א כשהזכיר שחיטת תרבץ הושט לא הזכיר להדיא דין שחיטת הקנה למעלה מחיטי נראה מפני שנתכוון להפרידם דבושט הויא טריפה ובקנה הויא נבילה וזהו הטעם שלא מנה בע' טרפיות אלא ניקב תרבץ הושט ופסוקת הגרגרת למטה דדינו כריאה דנקיבתה במשהו ומעתה מ"ש כאן במקום הראוי לשחיטה לא בא לאפוקי למעלה אלא בא לאפוקי למטה דנקיבתה כל שהוא ואינו ברוב ואף שמדברי הגמרא מוכח קצת דהויא טריפה מ"מ אינו מבואר כלל דלא מצינו להדיא בגמרא דין זה דניקב רוב הקנה למעלה במקום שאינו ראוי לשחיטה בשום מקום וגם אין דרכו של רבינו לכתוב אלא הדינים המפורשים בגמרא מ"מ גם לפי דבריו קצת קשה דכיון דהזכיר רבינו שלא במקום הראוי לשחיטה בושט היה לו להזכיר ג"כ בקנה אי ס"ל דדינן שוה אלא נראה כמ"ש. ומאי דקאמר רבי ישבב כל שנפסלה בשחיטתה נבילה וכל ששחיטתה כראוי ודבר אחר גורם לה ליפסל וכו' ובכלל ההגרמה וכיון שאינו מקום שחיטה היינו שחט היינו חתך כנ"ל דודאי אין שום סברא לומר שיועיל בה שחיטה זהו הנראה לענ"ד לקיים דברי רבינו והמעיין יבחר.
+**ולולי** דמסתפינא אמינא דדברי רבינו דייקי דס"ל דפיסול זה בכלל הגרמה הוא וכי היכי דלא מנה בע' טרפיות הה' דברים המפסידים השחיטה מפני היותם נבילות ולא טריפות ה"נ לא מנה נפסק הקנה למעלה שלא במקום הראוי לשחיטה דכיון דאינו ראוי לשחיטה הו"ל כמחתך בשר בעלמא ומה לי שחיטה ומה לי נקיבה או חיתוך ומדוייק טפי שבפ"א כשהזכיר שחיטת תרבץ הושט לא הזכיר להדיא דין שחיטת הקנה למעלה מחיטי נראה מפני שנתכוון להפרידם דבושט הויא טריפה ובקנה הויא נבילה וזהו הטעם שלא מנה בע' טרפיות אלא ניקב תרבץ הושט ופסוקת הגרגרת למטה דדינו כריאה דנקיבתה במשהו ומעתה מ"ש כאן במקום הראוי לשחיטה לא בא לאפוקי למעלה אלא בא לאפוקי למטה דנקיבתה כל שהוא ואינו ברוב ואף שמדברי הגמרא מוכח קצת דהויא טריפה מ"מ אינו מבואר כלל דלא מצינו להדיא בגמרא דין זה דניקב רוב הקנה למעלה במקום שאינו ראוי לשחיטה בשום מקום וגם אין דרכו של רבינו לכתוב אלא הדינים המפורשים בגמרא מ"מ גם לפי דבריו קצת קשה דכיון דהזכיר רבינו שלא במקום הראוי לשחיטה בושט היה לו להזכיר ג"כ בקנה אי ס"ל דדינן שוה אלא נראה כמ"ש. ומאי דקאמר רבי ישבב כל שנפסלה בשחיטתה נבילה וכל ששחיטתה כראוי ודבר אחר גורם לה ליפסל וכו' ובכלל ההגרמה וכיון שאינו מקום שחיטה היינו שחט היינו חתך כנ"ל דודאי אין שום סברא לומר שיועיל בה שחיטה זהו הנראה לענ"ד לקיים דברי רבינו והמעיין יבחר.
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 3:23:3
@@ -38701,7 +38522,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/4:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/4:5:2)
 
 
-**וסברא**זאת נראה שהיא סברת הרב צדה לדרך שהביא הכנה"ג יו"ד סי' א' שכתב דקטן דאינו יודע לאמן ידיו שחיטתו פסולה ואם היה אחר עומד עליהם כשרה ואין עושין כן לכתחילה ע"כ אלא דא"כ קשה לשון הברייתא דפ' לולב הגזול הנ"ל דאמאי נקט קטן היודע לשחוט כיון שסופנו לרבות אפילו קטן שאינו יודע והוה מצינן לדחוק נפשין ולתרצה אך האמת נראה שדעת הרב צדה לדרך כדעת הר"ן שהזכרנו שמחלק בין יודע לאינו יודע בדאינו יודע בדיעבד דוקא כשר וביודע כשר אפילו לכתחילה כיון שאחרים עומדים ע"ג אמנם אכתי פש גבן לבאר דברי רבינו דין חש"ו וכו' בפ"ב ובפרקין ותו ששם הזכיר מי שאחזתו רוח רעה וכאן השמיטו והנה כחוזר על הראשונים על מה שכתב מרן ז"ל דרבינו ס"ל דבאינו יודע לאמן ידיו אפילו אחרים עומדים ע"ג ואפילו בדיעבד שחיטתו פסולה יש לדקדק מדקבעי רבינו שצריך לידע הל' שחיטה א"כ היה לו להקדים מי שאינו ידוע אצלינו וכו' ואח"כ הו"ל למימר דין חש"ו וכו' אלא שנתכוון כנ"ל דכבר הקדים דישראל היודע הל' שחיטה לא ישחוט בינו לבין עצמו וכו' ואם זה החש"ו וכו' אינן יודעים תיפוק לי דאפילו גדול לא ישחוט אלא ודאי דביודעים קמיירי ואפ"ה בינן לבין עצמן אם שחטו שחיטתן פסולה ומינה דבאינו יודע אפילו בדיעבד ואפי' אחרים עומדים ע"ג שחיטתו פסולה ולפי דלחידוש זה הוא שהוצרך לכפול זה הדין לא חש להזכיר ההיא דאחזתו רוח רעה דלאו כי רוכלא הוא וכבר ביארו לעיל בפ"ב ובהכי יתורצו דברי רבינו כולם נכוחים למבין.
+**וסברא** זאת נראה שהיא סברת הרב צדה לדרך שהביא הכנה"ג יו"ד סי' א' שכתב דקטן דאינו יודע לאמן ידיו שחיטתו פסולה ואם היה אחר עומד עליהם כשרה ואין עושין כן לכתחילה ע"כ אלא דא"כ קשה לשון הברייתא דפ' לולב הגזול הנ"ל דאמאי נקט קטן היודע לשחוט כיון שסופנו לרבות אפילו קטן שאינו יודע והוה מצינן לדחוק נפשין ולתרצה אך האמת נראה שדעת הרב צדה לדרך כדעת הר"ן שהזכרנו שמחלק בין יודע לאינו יודע בדאינו יודע בדיעבד דוקא כשר וביודע כשר אפילו לכתחילה כיון שאחרים עומדים ע"ג אמנם אכתי פש גבן לבאר דברי רבינו דין חש"ו וכו' בפ"ב ובפרקין ותו ששם הזכיר מי שאחזתו רוח רעה וכאן השמיטו והנה כחוזר על הראשונים על מה שכתב מרן ז"ל דרבינו ס"ל דבאינו יודע לאמן ידיו אפילו אחרים עומדים ע"ג ואפילו בדיעבד שחיטתו פסולה יש לדקדק מדקבעי רבינו שצריך לידע הל' שחיטה א"כ היה לו להקדים מי שאינו ידוע אצלינו וכו' ואח"כ הו"ל למימר דין חש"ו וכו' אלא שנתכוון כנ"ל דכבר הקדים דישראל היודע הל' שחיטה לא ישחוט בינו לבין עצמו וכו' ואם זה החש"ו וכו' אינן יודעים תיפוק לי דאפילו גדול לא ישחוט אלא ודאי דביודעים קמיירי ואפ"ה בינן לבין עצמן אם שחטו שחיטתן פסולה ומינה דבאינו יודע אפילו בדיעבד ואפי' אחרים עומדים ע"ג שחיטתו פסולה ולפי דלחידוש זה הוא שהוצרך לכפול זה הדין לא חש להזכיר ההיא דאחזתו רוח רעה דלאו כי רוכלא הוא וכבר ביארו לעיל בפ"ב ובהכי יתורצו דברי רבינו כולם נכוחים למבין.
 
 
 
@@ -38731,7 +38552,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/4:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/4:7:2)
 
 
-**והשתא**קשיא מאי קמבעיא ליה לרב דימי הא ברייתא מפורשת מייתי לה מקמי הכי והתוס' ז"ל כתבו אברייתא דמעיקרא תנא מצא תרנגולת שחוטה בשוק דאיכא למימר בעליה שחטוה והדר אמר דאפילו אמר לשלוחו ומצאה השליח שהיא שחוטה וכו' ע"כ ודוחק לומר דברייתא לא שמיעא ליה ואולי נוכל לומר דשפיר ידע הברייתא אך עיקר בעייתו לענין תרומה דמאי שנא גבי שחיטה דאמרינן חזקת שליח עושה שליחותו ומאי שנא גבי תרומה דלא אמרינן הכי ומכיון דפשיטא ליה מלתא שמע מינה דהלכתא היא ולכך ציין מרן ז"ל מהא דרב דימי אף שהוא דוחק לפי מסקנא דגמרא דלא אמרינן חזקת שליח עושה שליחותו והכא משום דרוב מצויין אצל שחיטה מומחין הם.
+**והשתא** קשיא מאי קמבעיא ליה לרב דימי הא ברייתא מפורשת מייתי לה מקמי הכי והתוס' ז"ל כתבו אברייתא דמעיקרא תנא מצא תרנגולת שחוטה בשוק דאיכא למימר בעליה שחטוה והדר אמר דאפילו אמר לשלוחו ומצאה השליח שהיא שחוטה וכו' ע"כ ודוחק לומר דברייתא לא שמיעא ליה ואולי נוכל לומר דשפיר ידע הברייתא אך עיקר בעייתו לענין תרומה דמאי שנא גבי שחיטה דאמרינן חזקת שליח עושה שליחותו ומאי שנא גבי תרומה דלא אמרינן הכי ומכיון דפשיטא ליה מלתא שמע מינה דהלכתא היא ולכך ציין מרן ז"ל מהא דרב דימי אף שהוא דוחק לפי מסקנא דגמרא דלא אמרינן חזקת שליח עושה שליחותו והכא משום דרוב מצויין אצל שחיטה מומחין הם.
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 4:7:3
@@ -38739,7 +38560,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/4:7:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/4:7:3)
 
 
-**ואין**להקשות ממ"ש רבינו פט"ו דהל' אישות דהאומר לשליח צא וקדש לי אשה ומת השליח הרי זה אסור בכל אשה שיש לה קורבה וכו' וכן בהל' ערובין גבי צא וערב עלי פסק דחזקת שליח עושה שליחותו הא לא קשיא משום דבגיטין דף ס"ד אמרו כי אמרינן חזקת שליח עושה שליחותו ה"מ לחומרא אבל לקולא לא ופסקה רבינו פ"ד דהל' תרומות דאין אומרין חזקת שליח עושה שליחותו להקל אלא להחמיר ע"כ ודייקי דברי רש"י נמי במכילתין שכתב במסקנא דאין חזקת שליח עושה שליחותו דספק עושה ספק אינו עושה עיי"ש והיינו ע"פ האמור אלא דאכתי קשה למה השמיט רבינו בעיא דר' נחמן אמר רב דמסיק דבעי דידע דלא גמיר וכגון דשחט קמן חד סימן שפיר וכו' ואין לומר דכיון דפסק לעיל דין ב' דאפילו שחט בפנינו ד' וה' פעמים שחיטה כשרה והרי זו ששחט בינו לבין עצמו שחיטה הגונה אפ"ה אסור לאכול ממנה א"כ מכ"ש בשלא שחט לפנינו אלא סימן אחד דהא ליתא דהתם שחט בינו לבין עצמו השחיטה כולה ולהכי היא פסולה אבל הכא מקצת השחיטה שחט לפנינו שחיטה הגונה ואי לאו טעמא דדילמא אתרומי וכו' הוה אמרינן אף דלא ידע ואולי דרבינו לא חש להזכירו מפני שהמציאות הוא זר מצד עצמו ודי לנו במה שהזכיר דינו בסתם דמשמע לן דאין להקל.
+**ואין** להקשות ממ"ש רבינו פט"ו דהל' אישות דהאומר לשליח צא וקדש לי אשה ומת השליח הרי זה אסור בכל אשה שיש לה קורבה וכו' וכן בהל' ערובין גבי צא וערב עלי פסק דחזקת שליח עושה שליחותו הא לא קשיא משום דבגיטין דף ס"ד אמרו כי אמרינן חזקת שליח עושה שליחותו ה"מ לחומרא אבל לקולא לא ופסקה רבינו פ"ד דהל' תרומות דאין אומרין חזקת שליח עושה שליחותו להקל אלא להחמיר ע"כ ודייקי דברי רש"י נמי במכילתין שכתב במסקנא דאין חזקת שליח עושה שליחותו דספק עושה ספק אינו עושה עיי"ש והיינו ע"פ האמור אלא דאכתי קשה למה השמיט רבינו בעיא דר' נחמן אמר רב דמסיק דבעי דידע דלא גמיר וכגון דשחט קמן חד סימן שפיר וכו' ואין לומר דכיון דפסק לעיל דין ב' דאפילו שחט בפנינו ד' וה' פעמים שחיטה כשרה והרי זו ששחט בינו לבין עצמו שחיטה הגונה אפ"ה אסור לאכול ממנה א"כ מכ"ש בשלא שחט לפנינו אלא סימן אחד דהא ליתא דהתם שחט בינו לבין עצמו השחיטה כולה ולהכי היא פסולה אבל הכא מקצת השחיטה שחט לפנינו שחיטה הגונה ואי לאו טעמא דדילמא אתרומי וכו' הוה אמרינן אף דלא ידע ואולי דרבינו לא חש להזכירו מפני שהמציאות הוא זר מצד עצמו ודי לנו במה שהזכיר דינו בסתם דמשמע לן דאין להקל.
 
 
 
@@ -38758,7 +38579,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/4:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/4:8:2)
 
 
-**ומאי**דנראה לענ"ד אני הצעיר דרבינו מכח הך סוגיא דחולין ס"ל דההיא דאלו מציאות רבי אמי הוא דקאמר הכי דהתירו לו גם משום שחיטה וסתמא דתלמודא ס"ל דההיתר לא היה אלא משום מציאה כהנך עובדי דמייתי התם וזה מכח שקבעו כסוגיא בדוכתה מסקנא דר' נחמן בר יצחק דמפרש דברי רבי דפלוגתייהו דרבי יהודה ורבי חנינא בנו של רבי יוסי הגלילי באשפה שבבית דמשמע דבשוק וכ"ש אשפה אסור לכו"ע וק"ל אכן איכא לומר הא דכתב רבינו לעיל מינה באומר לשלוחו וכו' והלך ומצא שחוט שהוא מותר ותיבת והלך וכו' מורה דאפילו בשוק קאמר וקשה (כאן בלוי) וי"ל דהתם שאני דכיון שהוא אמר לשלוחו לשחוט הדברים מוכיחין שזו היא משא"כ במצא שחוט סתם יש להחמיר וק"ל.
+**ומאי** דנראה לענ"ד אני הצעיר דרבינו מכח הך סוגיא דחולין ס"ל דההיא דאלו מציאות רבי אמי הוא דקאמר הכי דהתירו לו גם משום שחיטה וסתמא דתלמודא ס"ל דההיתר לא היה אלא משום מציאה כהנך עובדי דמייתי התם וזה מכח שקבעו כסוגיא בדוכתה מסקנא דר' נחמן בר יצחק דמפרש דברי רבי דפלוגתייהו דרבי יהודה ורבי חנינא בנו של רבי יוסי הגלילי באשפה שבבית דמשמע דבשוק וכ"ש אשפה אסור לכו"ע וק"ל אכן איכא לומר הא דכתב רבינו לעיל מינה באומר לשלוחו וכו' והלך ומצא שחוט שהוא מותר ותיבת והלך וכו' מורה דאפילו בשוק קאמר וקשה (כאן בלוי) וי"ל דהתם שאני דכיון שהוא אמר לשלוחו לשחוט הדברים מוכיחין שזו היא משא"כ במצא שחוט סתם יש להחמיר וק"ל.
 
 
 
@@ -39030,7 +38851,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/6:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/6:10:2)
 
 
-**ומ"ש**רבינו
+**ומ"ש** רבינו
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 6:10:3
@@ -39117,7 +38938,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/6:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/6:15:2)
 
 
-**והאמת**הוא שרבו הפירושים בסוגיא זו עיין עליהם אך אנו צריכין להבינה ע"פ פסקו של רבינו ז"ל והנה מדקאמר ר' שמואל לא שנו אלא שלא הפך בהם ולא קאמר ל"ש אלא שלא הפכן משמע דלא נגע בהם להחזירן קאמר ואשמועינן אגב אורחיה דא"א לחזרתן ע"י אדם ולהכי מייתי לה מקרא דהוא עשך ויכוננך כלומר דדבר זה לא יתכן אלא בידו יתברך ועוד דאם הפך בהם דקאמר היינו שהפכן ממש מאי איריא בידי אדם אפי' נתהפכו מעצמן אין להם תקנה כל עוד שאינן כברייתן הראשונה שבראם השי"ת כדמוכח מקרא דהוא עשך ויכוננך וכיון שכן נמצינו למדין שחזרתן ביד אינו מועיל בשום ענין והכי מוכח מההוא עובדא דמייתי מההוא ארמאה וכו' שלא מצא תקומה בדבר זה כי אם ע"י שיחזרו מאליהן דודאי התלמוד לא הביא זה המעשה אלא כדי שנלמוד ממנו ולהכריח דברי ר' שמואל דע"י אדם א"א בעולם וכל זה כשלא נתהפכו אלא שראינו שיצאו לחוץ אבל אם נתהפכו ביציאתן לחוץ לא שמענו אם מועיל חזרתן מאליהן אם לאו אך קרוב הדבר לומר דכיון שגדל כחן וכח הגוף להחזירן למקומם פשיטא שחזרו לקדמותן דאל"כ לא היה באפשרות שיחזרו מאליהן וזה דרך טבע ומבואר.
+**והאמת** הוא שרבו הפירושים בסוגיא זו עיין עליהם אך אנו צריכין להבינה ע"פ פסקו של רבינו ז"ל והנה מדקאמר ר' שמואל לא שנו אלא שלא הפך בהם ולא קאמר ל"ש אלא שלא הפכן משמע דלא נגע בהם להחזירן קאמר ואשמועינן אגב אורחיה דא"א לחזרתן ע"י אדם ולהכי מייתי לה מקרא דהוא עשך ויכוננך כלומר דדבר זה לא יתכן אלא בידו יתברך ועוד דאם הפך בהם דקאמר היינו שהפכן ממש מאי איריא בידי אדם אפי' נתהפכו מעצמן אין להם תקנה כל עוד שאינן כברייתן הראשונה שבראם השי"ת כדמוכח מקרא דהוא עשך ויכוננך וכיון שכן נמצינו למדין שחזרתן ביד אינו מועיל בשום ענין והכי מוכח מההוא עובדא דמייתי מההוא ארמאה וכו' שלא מצא תקומה בדבר זה כי אם ע"י שיחזרו מאליהן דודאי התלמוד לא הביא זה המעשה אלא כדי שנלמוד ממנו ולהכריח דברי ר' שמואל דע"י אדם א"א בעולם וכל זה כשלא נתהפכו אלא שראינו שיצאו לחוץ אבל אם נתהפכו ביציאתן לחוץ לא שמענו אם מועיל חזרתן מאליהן אם לאו אך קרוב הדבר לומר דכיון שגדל כחן וכח הגוף להחזירן למקומם פשיטא שחזרו לקדמותן דאל"כ לא היה באפשרות שיחזרו מאליהן וזה דרך טבע ומבואר.
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 6:15:3
@@ -39125,7 +38946,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/6:15:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/6:15:3)
 
 
-**ומן**האמור יתבאר דאם יתכן שנהפכו קודם יציאתן אין כח בידינו להתירן בשום פנים דמאן מוכח שחזרו לקדמותן ולפי האמור מבואר יוצא דכשיצאו לחוץ וקודם שיחזרו למקומן שחטה ועדיין הם בחוץ פשיטא שהיא טריפה דהיתר המשנה ודברי רבינו אינו אלא לאשמועינן דיציאתן לחוץ אינו מטריף אבל הן הכי נמי שצריך להמתין שיחזרו למקומן מיהא דאין השכל סובל שנתכשר כמות שהיא כיון שברור כשמש שבעודה כך א"א לה לחיות דאיך יסבב המאכל ועלו כהוגן דברי רבינו למדקדק בהם על נכון ע"פ הש"ס וכל זה לשיטת רבינו אבל שאר הפוסקים ז"ל יש להם שיטות אחרות ועיין להרשד"ם הל' טרפיות סי' מ"ו והרב ב"י והכנה"ג יו"ד סי' מ"ו.
+**ומן** האמור יתבאר דאם יתכן שנהפכו קודם יציאתן אין כח בידינו להתירן בשום פנים דמאן מוכח שחזרו לקדמותן ולפי האמור מבואר יוצא דכשיצאו לחוץ וקודם שיחזרו למקומן שחטה ועדיין הם בחוץ פשיטא שהיא טריפה דהיתר המשנה ודברי רבינו אינו אלא לאשמועינן דיציאתן לחוץ אינו מטריף אבל הן הכי נמי שצריך להמתין שיחזרו למקומן מיהא דאין השכל סובל שנתכשר כמות שהיא כיון שברור כשמש שבעודה כך א"א לה לחיות דאיך יסבב המאכל ועלו כהוגן דברי רבינו למדקדק בהם על נכון ע"פ הש"ס וכל זה לשיטת רבינו אבל שאר הפוסקים ז"ל יש להם שיטות אחרות ועיין להרשד"ם הל' טרפיות סי' מ"ו והרב ב"י והכנה"ג יו"ד סי' מ"ו.
 
 
 
@@ -39235,7 +39056,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/7:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/7:5:2)
 
 
-**אך**לקמן דין י' כתב דריאה שנמצאו בה אבעבועות אם הם מלאים רוח או מים זכים וכו' הרי זו מותרת וכו' והיינו בעיא דרבה בר בר חנה שם העלתה ריאה צמחים מהו ופשט ליה שמואל להיתרא וכמ"ש מרן שם וא"כ משמע דצמחים לחוד לא בעיא הריאה בדיקה ואילו בפ' י"א דין ה' כתב דריאה שהעלתה צמחין או שנמצאו סירכות כמו חוטין תלויין ממנה ולדופן וכו' חוששין לה שמא ניקבה וצריכה בדיקה וכו' ע"כ מדכתב או שנמצאו וכו' משמע דבין בצמחין לבדן בין בסירכות וכו' צריכה בדיקה גם שם דין י"ד כתב בא כותי או ישראל והוציא הריאה קודם שתבדק והרי היא קיימת נופחין אותה ואע"פ שאין אנו יודעין אם היו שם צמחין או לא היו וכו' ע"כ הרי דהצמחין לבדן מצריכין בדיקה והסוגיא הנזכרת מוכחת להדיא שאין צריך שום בדיקה אלא הרי היא כשרה להדיא ומכח זה נדחק מרן ז"ל בדברי רבינו וכתב דלעולם הצמחין לבדן אין צריך שום בדיקה ומ"ש בדין י' לפיכך ריאה וכו' ממנה תיבת ממנה קאי נמי אהעלתה צמחין וכו' גם חלק מרן ז"ל על הריב"ש ז"ל שהבין דברי רבינו כפשטן בבבא י"ד בא כותי או ישראל וכו' דאי אפשר לפרש כן בשום פנים שאם צמחין שאינן סמוכין לדופן קאמר איך כתב רבינו שאין אנו יודעין אם היו שם צמחין הרי דבר הנראה הוא וכו'.
+**אך** לקמן דין י' כתב דריאה שנמצאו בה אבעבועות אם הם מלאים רוח או מים זכים וכו' הרי זו מותרת וכו' והיינו בעיא דרבה בר בר חנה שם העלתה ריאה צמחים מהו ופשט ליה שמואל להיתרא וכמ"ש מרן שם וא"כ משמע דצמחים לחוד לא בעיא הריאה בדיקה ואילו בפ' י"א דין ה' כתב דריאה שהעלתה צמחין או שנמצאו סירכות כמו חוטין תלויין ממנה ולדופן וכו' חוששין לה שמא ניקבה וצריכה בדיקה וכו' ע"כ מדכתב או שנמצאו וכו' משמע דבין בצמחין לבדן בין בסירכות וכו' צריכה בדיקה גם שם דין י"ד כתב בא כותי או ישראל והוציא הריאה קודם שתבדק והרי היא קיימת נופחין אותה ואע"פ שאין אנו יודעין אם היו שם צמחין או לא היו וכו' ע"כ הרי דהצמחין לבדן מצריכין בדיקה והסוגיא הנזכרת מוכחת להדיא שאין צריך שום בדיקה אלא הרי היא כשרה להדיא ומכח זה נדחק מרן ז"ל בדברי רבינו וכתב דלעולם הצמחין לבדן אין צריך שום בדיקה ומ"ש בדין י' לפיכך ריאה וכו' ממנה תיבת ממנה קאי נמי אהעלתה צמחין וכו' גם חלק מרן ז"ל על הריב"ש ז"ל שהבין דברי רבינו כפשטן בבבא י"ד בא כותי או ישראל וכו' דאי אפשר לפרש כן בשום פנים שאם צמחין שאינן סמוכין לדופן קאמר איך כתב רבינו שאין אנו יודעין אם היו שם צמחין הרי דבר הנראה הוא וכו'.
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 7:5:3
@@ -39243,7 +39064,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/7:5:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/7:5:3)
 
 
-**ולענ"ד**נראה אחרי המחילה הראויה ע"פ דברי הריב"ש ז"ל דודאי פשטן של דברי רבינו מוכיחין דצמחין אפילו לבדן צריכין בדיקה וזה מדקדוק לשונו הצח והישר שבכולן כתב לשון צמחין ובדין י' כתב לשון אבעבועות דלפי' מרן ז"ל יקשה גם זה דלמה שינה אלא ודאי אמיתותן של דברים נראה דרבינו ס"ל דצמחין היינו כפשוטן שהם כעין אבעבועות היוצאין מגוף הריאה מלשון צמח האדמה ותחילתן קטנים מאד עד שע"י משמוש היד הם נבלעים עד שאינן נראין ואז צריכין בדיקה אולי נקבו הריאה אמנם כשגדלו ונעשו אבעבועות אז ע"י בדיקת מה שבתוכן נדע אם נקבו הריאה אם לא נקבו שאם נמצאו מלאים רוח או מים זכים וכו' ודאי לא נקבו והיא מותרת ואם הם מים סרוחין או עכורין ודאי נקבו וא"צ שום בדיקה אלא שבמים זכין או רוח הצריך ז"ל לבדוק הסמפונות דדעתו ז"ל דאפשר שבתחילת צמיחתן נקבו איזה סימפון ורבינו ז"ל היה רופא בקי וידע שדרך אלו האבעבועות הנולדים בקטנים במין האנושי עד שיתמלא כל גופן מהם בהיותן קטנים הם מסוכנים הרבה עד שעושין כמה רפואות כדי שיגדלו להרחיקם מן הסכנה ודן ז"ל דה"ה בצמחי הריאה בבהמה ולכך כשבא לכתוב דין הצמחין בתחילת הוייתן כתב לשון צמחין כנזכר ודימה אותה לסירכא הסמוכה לדופן דודאי צריכה בדיקה כמ"ש פי"א דין ה' ובדין י"ד כתב אע"פ שאין אנו יודעים אם היו שם צמחין או לא היו כלומר דאפשר שהיו אחת או שתים קטנים הרבה עד שמכח משמוש היד של מי שהוציא הריאה נבלעו או נפסדו והלכו להם והייתי אומר דאדרבה לרוב קטנותם היו צריכין בדיקה ביותר כנ"ל קמ"ל דמה שנופחין אותה אינו מפני חשש זה דאינו מצוי כל כך אך נופחין אותה מפני שלא נבדקה כלל ויש לחוש לאיזה סירכא או נקב וכיוצא כיון שהיא לפנינו.
+**ולענ"ד** נראה אחרי המחילה הראויה ע"פ דברי הריב"ש ז"ל דודאי פשטן של דברי רבינו מוכיחין דצמחין אפילו לבדן צריכין בדיקה וזה מדקדוק לשונו הצח והישר שבכולן כתב לשון צמחין ובדין י' כתב לשון אבעבועות דלפי' מרן ז"ל יקשה גם זה דלמה שינה אלא ודאי אמיתותן של דברים נראה דרבינו ס"ל דצמחין היינו כפשוטן שהם כעין אבעבועות היוצאין מגוף הריאה מלשון צמח האדמה ותחילתן קטנים מאד עד שע"י משמוש היד הם נבלעים עד שאינן נראין ואז צריכין בדיקה אולי נקבו הריאה אמנם כשגדלו ונעשו אבעבועות אז ע"י בדיקת מה שבתוכן נדע אם נקבו הריאה אם לא נקבו שאם נמצאו מלאים רוח או מים זכים וכו' ודאי לא נקבו והיא מותרת ואם הם מים סרוחין או עכורין ודאי נקבו וא"צ שום בדיקה אלא שבמים זכין או רוח הצריך ז"ל לבדוק הסמפונות דדעתו ז"ל דאפשר שבתחילת צמיחתן נקבו איזה סימפון ורבינו ז"ל היה רופא בקי וידע שדרך אלו האבעבועות הנולדים בקטנים במין האנושי עד שיתמלא כל גופן מהם בהיותן קטנים הם מסוכנים הרבה עד שעושין כמה רפואות כדי שיגדלו להרחיקם מן הסכנה ודן ז"ל דה"ה בצמחי הריאה בבהמה ולכך כשבא לכתוב דין הצמחין בתחילת הוייתן כתב לשון צמחין כנזכר ודימה אותה לסירכא הסמוכה לדופן דודאי צריכה בדיקה כמ"ש פי"א דין ה' ובדין י"ד כתב אע"פ שאין אנו יודעים אם היו שם צמחין או לא היו כלומר דאפשר שהיו אחת או שתים קטנים הרבה עד שמכח משמוש היד של מי שהוציא הריאה נבלעו או נפסדו והלכו להם והייתי אומר דאדרבה לרוב קטנותם היו צריכין בדיקה ביותר כנ"ל קמ"ל דמה שנופחין אותה אינו מפני חשש זה דאינו מצוי כל כך אך נופחין אותה מפני שלא נבדקה כלל ויש לחוש לאיזה סירכא או נקב וכיוצא כיון שהיא לפנינו.
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 7:5:4
@@ -39251,7 +39072,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/7:5:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/7:5:4)
 
 
-**ומכח**הנ"ל הוא מפרש הגמרא כך דכשאמרו בגמ' דר' נחמן בריה דרב יוסף בדיק לה בפשורי היינו אהעלתה צמחין דקתני לעיל מר יהודה משמיה דאבימי דקאמר אחד זה ואחד זה חוששין לה והיכי עבדינן דקאמר לא קאי אלא אסמוכה לדופן ולא אהעלתה צמחין לחוד והיינו צמחין קטנים וכי בעי התם רבה בר בר חנה משמואל העלתה צמחין מאי היינו צמחין גדולים דהיינו אבעבועות תדע דמייתי עלה הא דרב מתנא מליא מוגלא טריפה מים זכין כשרה וידוע דמוגלא או מים בהכרח צריך שיהיו גדולים קצת תו מייתי התם דר' נחמן חזא הנך דקיימי כנדי כנדי ורבי אמי חזא הנך דקיימי טינרי טינרי ופירש"י כנדי צמחין גדולים כבדים בריאה טינרי צמחין גדולים מכנדי וכו' ע"כ הרי ריהטא דסוגיא מוכחא ואזלא דבצמחין גדולים הוא דלא קפדינן וכשרה אבל בקטנים יש לחוש כנ"ל ומה שלא הזכיר רבינו בדין ריאה הסמוכה לדופן מ"ש בגמרא מייתינן סכינא דחליש פומיה וכו' נראה מפני שנתקשה קושית הרא"ש ז"ל דמה מועיל זה הלא אם נמצאת מכה בדופן אף שהריאה נקובה מכשרינן לה ואי לא נמצאת מכה בדופן עכ"פ היא טריפה ע"כ אך ממ"ש רבינו בידוע שנקב זה בריאה היה משמע דאם אין שם נקב כשרה ויש ליישב.
+**ומכח** הנ"ל הוא מפרש הגמרא כך דכשאמרו בגמ' דר' נחמן בריה דרב יוסף בדיק לה בפשורי היינו אהעלתה צמחין דקתני לעיל מר יהודה משמיה דאבימי דקאמר אחד זה ואחד זה חוששין לה והיכי עבדינן דקאמר לא קאי אלא אסמוכה לדופן ולא אהעלתה צמחין לחוד והיינו צמחין קטנים וכי בעי התם רבה בר בר חנה משמואל העלתה צמחין מאי היינו צמחין גדולים דהיינו אבעבועות תדע דמייתי עלה הא דרב מתנא מליא מוגלא טריפה מים זכין כשרה וידוע דמוגלא או מים בהכרח צריך שיהיו גדולים קצת תו מייתי התם דר' נחמן חזא הנך דקיימי כנדי כנדי ורבי אמי חזא הנך דקיימי טינרי טינרי ופירש"י כנדי צמחין גדולים כבדים בריאה טינרי צמחין גדולים מכנדי וכו' ע"כ הרי ריהטא דסוגיא מוכחא ואזלא דבצמחין גדולים הוא דלא קפדינן וכשרה אבל בקטנים יש לחוש כנ"ל ומה שלא הזכיר רבינו בדין ריאה הסמוכה לדופן מ"ש בגמרא מייתינן סכינא דחליש פומיה וכו' נראה מפני שנתקשה קושית הרא"ש ז"ל דמה מועיל זה הלא אם נמצאת מכה בדופן אף שהריאה נקובה מכשרינן לה ואי לא נמצאת מכה בדופן עכ"פ היא טריפה ע"כ אך ממ"ש רבינו בידוע שנקב זה בריאה היה משמע דאם אין שם נקב כשרה ויש ליישב.
 
 
 
@@ -39270,7 +39091,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/7:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/7:6:2)
 
 
-**ומ"ש**רבינו
+**ומ"ש** רבינו
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 7:6:3
@@ -39368,7 +39189,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/7:15:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/7:15:3)
 
 
-**לכן**נראה דכוונת רבינו להסמיך דברי ההלכה למשה מסיני שהיא שינוי מראה הריאה כמו שמנאה פ"י אות ל"ז ופי' חז"ל בגמרא המראות שפוסלין בה ולכך הקדים שהשינוי מראה פוסל האבר להחשיבו כנקוב נקט האבר כלפי הריאה שגם היא אבר מאברי הבהמה ולזה נתכוון בהכרח ממ"ש דהרי הוא כנקוב דזה אין שייך לענין טומאה ודאי אלא לענין טרפות ושוב כתב שאותו הבשר שנשתנו מראיו למראה זה כמת הוא חשוב כלומר ולכך אנו מטריפין הבהמה והביא ראיה לזה מדין הטומאה דכי היכי דהתם שינוי המראה ההוא מחשיבו כמת לענין טומאה כמו כן יש לחשוב אלו המראות שאמרו חז"ל כאלו ניקב וכמת חשוב ואף שאינו ראיה גמורה כמבואר הוא כעין דוגמא לדברי חז"ל.
+**לכן** נראה דכוונת רבינו להסמיך דברי ההלכה למשה מסיני שהיא שינוי מראה הריאה כמו שמנאה פ"י אות ל"ז ופי' חז"ל בגמרא המראות שפוסלין בה ולכך הקדים שהשינוי מראה פוסל האבר להחשיבו כנקוב נקט האבר כלפי הריאה שגם היא אבר מאברי הבהמה ולזה נתכוון בהכרח ממ"ש דהרי הוא כנקוב דזה אין שייך לענין טומאה ודאי אלא לענין טרפות ושוב כתב שאותו הבשר שנשתנו מראיו למראה זה כמת הוא חשוב כלומר ולכך אנו מטריפין הבהמה והביא ראיה לזה מדין הטומאה דכי היכי דהתם שינוי המראה ההוא מחשיבו כמת לענין טומאה כמו כן יש לחשוב אלו המראות שאמרו חז"ל כאלו ניקב וכמת חשוב ואף שאינו ראיה גמורה כמבואר הוא כעין דוגמא לדברי חז"ל.
 
 
 
@@ -39439,7 +39260,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/7:20:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/7:20:2)
 
 
-**לכן**אכתוב הנראה לענ"ד כפי דעתי הקצרה על פי דברי האור זרוע שהביא רש"ל בפ' אלו טרפות בשם הגאונים שכתב דהו"ל כאילו ניטל כולו אך הרשב"א והר"ן ז"ל הקשו דאם איתא מאי הקשו בגמרא ולא יהא אלא ניטלה ואם איתא שהוא מתפשט בכל הו"ל למימר ניטלה הכבד ולא נשתייר ממנה כלום דטריפה וכו' ע"כ וי"ל דכוונת הבעיין דהוריקה הכבד כנגד בני מעים ולא ידענו שנפל לאור אלא שנמצא הכבד כך והכי קמבעיא ליה דהן אמת דשינוי מראה בכבד אינו פוסל אך בהיותו כנגד בני מעים יש לחוש שנחלה הכבד ואפשר שיתפשט אותו חולי גם במעים שכנגדו דנקיבתן במשהו ואף שזאת הבעיא הוקבעה אחר המשנה דאיירי בנפלה לאור מ"מ הוקבעה מפני תירוצו של רבא דקאמר דתלינן שבודאי נפלה לאור אך אכתי קשה טובא דאם איתא הו"ל לרבא לתרץ בידוע שנחמר הכבד כיון דבאמת כשנשרף מקצתו הו"ל כאילו ניטל כולו וכן הקשה הרב לח"מ ז"ל והיא קושיא עצומה אך מצינן לדחויי דכיון דזו כחו של רבינו מהברייתא דקתני באלו אמרו בלב וקרקבן וכבד ומדקא מדמי להו אהדדיה שמע מינה שדינן שוה וחשבינן כאילו ניטלו כולן דהא בכבד על כרחך לומר כן מעתה י"ל דרבא כלפי בעיית רב יוסף נתכוון ללמדו חדוש גדול דלא לבד מצד הכבד יש לפסול דזה פשיטא כידוע מהברייתא דלקמיה אלא אף מצד הבני מעים יש לחוש ולהטריף דאף שלא מצינו בהם שום ריעותא מ"מ כיון שהם אצל הכבד חיישינן שניקבו בודאי וכיון שנקיבתן במשהו יש להחמיר אפי' שלא ראינו בהם שום ריעותא ועוד יתבאר כוונת רבינו בדין הבא כמ"ש בס"ד.
+**לכן** אכתוב הנראה לענ"ד כפי דעתי הקצרה על פי דברי האור זרוע שהביא רש"ל בפ' אלו טרפות בשם הגאונים שכתב דהו"ל כאילו ניטל כולו אך הרשב"א והר"ן ז"ל הקשו דאם איתא מאי הקשו בגמרא ולא יהא אלא ניטלה ואם איתא שהוא מתפשט בכל הו"ל למימר ניטלה הכבד ולא נשתייר ממנה כלום דטריפה וכו' ע"כ וי"ל דכוונת הבעיין דהוריקה הכבד כנגד בני מעים ולא ידענו שנפל לאור אלא שנמצא הכבד כך והכי קמבעיא ליה דהן אמת דשינוי מראה בכבד אינו פוסל אך בהיותו כנגד בני מעים יש לחוש שנחלה הכבד ואפשר שיתפשט אותו חולי גם במעים שכנגדו דנקיבתן במשהו ואף שזאת הבעיא הוקבעה אחר המשנה דאיירי בנפלה לאור מ"מ הוקבעה מפני תירוצו של רבא דקאמר דתלינן שבודאי נפלה לאור אך אכתי קשה טובא דאם איתא הו"ל לרבא לתרץ בידוע שנחמר הכבד כיון דבאמת כשנשרף מקצתו הו"ל כאילו ניטל כולו וכן הקשה הרב לח"מ ז"ל והיא קושיא עצומה אך מצינן לדחויי דכיון דזו כחו של רבינו מהברייתא דקתני באלו אמרו בלב וקרקבן וכבד ומדקא מדמי להו אהדדיה שמע מינה שדינן שוה וחשבינן כאילו ניטלו כולן דהא בכבד על כרחך לומר כן מעתה י"ל דרבא כלפי בעיית רב יוסף נתכוון ללמדו חדוש גדול דלא לבד מצד הכבד יש לפסול דזה פשיטא כידוע מהברייתא דלקמיה אלא אף מצד הבני מעים יש לחוש ולהטריף דאף שלא מצינו בהם שום ריעותא מ"מ כיון שהם אצל הכבד חיישינן שניקבו בודאי וכיון שנקיבתן במשהו יש להחמיר אפי' שלא ראינו בהם שום ריעותא ועוד יתבאר כוונת רבינו בדין הבא כמ"ש בס"ד.
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 7:20:3
@@ -39447,7 +39268,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/7:20:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/7:20:3)
 
 
-**והנה**רבינו סתם וכתב
+**והנה** רבינו סתם וכתב
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 7:20:4
@@ -39504,7 +39325,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/8:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/8:3:2)
 
 
-**ולפ"ז**יש לתמוה על הפר"ח שם שכתב דמדברי רבינו והשו"ע מוכח בהדיא דמיירי אף בבהמה שנמצאת לה וורדה דהשתא הו"ל כד' בימין ואחד בשמאל דהא לדידהו הורד משלמת וכו' ואעפ"כ מקרי חליף וטריפה ע"כ. והרואה יראה דתלי תניא בדלא תניא דהוא ז"ל דחה דברי התורת חיים שכתב דחליף לא מקרי אלא בשנים וכו' כמ"ש השו"ע ורבינו להטריף בחסר אחד מן השמאל כלומר ויש ג' בימין והוורדא עמהם דהו"ל חליף וזה אינו דהטרפות בזו אינו מצד חליף להפיל דברי התו"ח אלא מצד חסר והא ראיה שרבינו קבע אלו השנים בחסר מנין האונות וכו' וכשבא לבאר דין חליף כתב שלש מן השמאל ושתים מן הימין כלומר שיש חליף בשתיהם ומזה יש להבין דהוורדא אינה משלמת אלא לצד ימין כשנחסר בה לא כשחסר מן השמאל שתהא משלמת הוורדא שבימין ואם באנו לדייק בדברי רבינו הרי כתב שאם חסר מנין האונות ונמצאת אחת מן השמאל וכו' טריפה ואם איתא כדברי הפר"ח דהוורדא של ימין משלמת גם לצד שמאל היכי קארי לה רבינו חסר הרי לא חסר בה כלום דאחד מן השמאל וד' מן הימין עם הוורדא הרי חמש ודוק.
+**ולפ"ז** יש לתמוה על הפר"ח שם שכתב דמדברי רבינו והשו"ע מוכח בהדיא דמיירי אף בבהמה שנמצאת לה וורדה דהשתא הו"ל כד' בימין ואחד בשמאל דהא לדידהו הורד משלמת וכו' ואעפ"כ מקרי חליף וטריפה ע"כ. והרואה יראה דתלי תניא בדלא תניא דהוא ז"ל דחה דברי התורת חיים שכתב דחליף לא מקרי אלא בשנים וכו' כמ"ש השו"ע ורבינו להטריף בחסר אחד מן השמאל כלומר ויש ג' בימין והוורדא עמהם דהו"ל חליף וזה אינו דהטרפות בזו אינו מצד חליף להפיל דברי התו"ח אלא מצד חסר והא ראיה שרבינו קבע אלו השנים בחסר מנין האונות וכו' וכשבא לבאר דין חליף כתב שלש מן השמאל ושתים מן הימין כלומר שיש חליף בשתיהם ומזה יש להבין דהוורדא אינה משלמת אלא לצד ימין כשנחסר בה לא כשחסר מן השמאל שתהא משלמת הוורדא שבימין ואם באנו לדייק בדברי רבינו הרי כתב שאם חסר מנין האונות ונמצאת אחת מן השמאל וכו' טריפה ואם איתא כדברי הפר"ח דהוורדא של ימין משלמת גם לצד שמאל היכי קארי לה רבינו חסר הרי לא חסר בה כלום דאחד מן השמאל וד' מן הימין עם הוורדא הרי חמש ודוק.
 
 
 
@@ -39553,7 +39374,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/8:7:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/8:7:3)
 
 
-**ולענ"ד**נראה דלעולם לא מפסיל חסרון אלא א"כ הוא כעלה של הדס והכי משמע מדסיים בדין חסר גוף הריאה הרי זה כמי שחסר מנין האונות וכו' דה"ל למימר ה"ז טריפה ומאי נפקא מינה אם הוא כחסר מנין האונות אלא ודאי שכוונתו לומר דלא מפסיל החסרון אלא א"כ הוא כדין חסרון האונות וכי היכי דהתם שיעורו כעלה של הדס בין להטריף בין להכשיר ה"נ החסרון בגוף הריאה אינו פוסל אלא בעלה של הדס והיינו טעמא שלא נתן שיעור לחסרון בכמה גם לעיל סיים אבל בפחות מזה אינה אוזן ומותרת והוא מיותר כולו ולפחות הו"ל למימר אבל פחות מזה מותר אלא ודאי שבא להורות שאין היתרון והחסרון פוסל אלא משום שנראה כאוזן חסרה או יתירה אמנם ביבש שדינו כחסר כיון שהגיע היבשות לנפרך בצפורן דהיינו מחמת חולי אפי' כל שהוא שמיה חסרון מפני שסופו להתפשט ולהתגדל והכי מוכח מלישנא דגמרא התם דבשאינה נפרכת בצפורן היינו טעמא דכשרה משום דהדרא בריא מכלל דבנפרך בצפורן לא הדרא בריא אלא מתנולת והולכת כיון ששלט בה החולי ובהכי ניחא טפי שלא יחלוק רבינו על הפוסקים שהביא הרב ב"י סי' ל"ו להכשיר סתם חסרון בריאה ופסק כן בשו"ע ואם נאמר שרבינו אינו מטריף החסרון אלא בכעלה של הדס ניחא אמנם אם נאמר שאפילו בכל שהוא מטריף נמצא חולק עם אותם הפוסקים מן הקצה אל הקצה ודו"ק כי נראה לענ"ד נכון.
+**ולענ"ד** נראה דלעולם לא מפסיל חסרון אלא א"כ הוא כעלה של הדס והכי משמע מדסיים בדין חסר גוף הריאה הרי זה כמי שחסר מנין האונות וכו' דה"ל למימר ה"ז טריפה ומאי נפקא מינה אם הוא כחסר מנין האונות אלא ודאי שכוונתו לומר דלא מפסיל החסרון אלא א"כ הוא כדין חסרון האונות וכי היכי דהתם שיעורו כעלה של הדס בין להטריף בין להכשיר ה"נ החסרון בגוף הריאה אינו פוסל אלא בעלה של הדס והיינו טעמא שלא נתן שיעור לחסרון בכמה גם לעיל סיים אבל בפחות מזה אינה אוזן ומותרת והוא מיותר כולו ולפחות הו"ל למימר אבל פחות מזה מותר אלא ודאי שבא להורות שאין היתרון והחסרון פוסל אלא משום שנראה כאוזן חסרה או יתירה אמנם ביבש שדינו כחסר כיון שהגיע היבשות לנפרך בצפורן דהיינו מחמת חולי אפי' כל שהוא שמיה חסרון מפני שסופו להתפשט ולהתגדל והכי מוכח מלישנא דגמרא התם דבשאינה נפרכת בצפורן היינו טעמא דכשרה משום דהדרא בריא מכלל דבנפרך בצפורן לא הדרא בריא אלא מתנולת והולכת כיון ששלט בה החולי ובהכי ניחא טפי שלא יחלוק רבינו על הפוסקים שהביא הרב ב"י סי' ל"ו להכשיר סתם חסרון בריאה ופסק כן בשו"ע ואם נאמר שרבינו אינו מטריף החסרון אלא בכעלה של הדס ניחא אמנם אם נאמר שאפילו בכל שהוא מטריף נמצא חולק עם אותם הפוסקים מן הקצה אל הקצה ודו"ק כי נראה לענ"ד נכון.
 
 
 
@@ -39660,7 +39481,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/8:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/8:18:2)
 
 
-**והנה**אם נאמר דרובו ככולו מעתה אפילו אפסיק רוב העב ורוב אחד מן הקטנים טריפה ואתי נמי כמר בר רב אשי אך אם נאמר כן נמצא דרבנאי אמר שמואל פליג מן הקצה אל הקצה דאיהו קמכשר אפילו לא נשתייר אלא כחוט הסרבל ומשמע אפילו באחד או שנים מהם כדמוכח מלישנא קמא דקאמר מאי רובו רוב אחד מהם וכו' טעמא דאיכא תרי הא ליכא תרי לא ופליגא דרבנאי וכו' משמע דאפילו בחד או ב' מכשיר רבנאי וכו' ומר בר רב אשי מטריף אפילו בחד שלם לגמרי ותרי מיעוטי אלא דלזה י"ל דרבנאי אמר שמואל לא קמכשר אלא בנשתייר כחוט הסרבל בשלשתם דוקא אבל אם לא נשתייר אלא בשנים וכ"ש באחד לבדו מודה ואזיל דטריפה והכי דייקי דברי שמואל דקאמר מכדי תלתא הוו הא איכא תלתא דכל חד וחד מסייע ליה לרבנאי וכו' משמע דבשלשתן דוקא קאמר והנה מבואר הדבר דלרבנאי וכו' לא אמרינן בהא רובו ככולו וא"כ אפשר דלמר בר רב אשי נמי נאמר כן אלא דהוא מטריף כשנפסקו שנים לגמרי דהיינו אלימא וחד מקטני אי נמי כשנפסקו רובן מכל השלשה דהן אמת דלא אמרינן בהא רובו ככולו מ"מ בעינן שאחד מהם אפילו הקטן יהיה שלם כדי להחזיק החיות אמנם כשנפסקו רוב השלשה אין הסברא להכשיר ולפ"ז רבנאי א"ש לא פליג אלא בהא ואתי שפיר שאינו מן הקצה אל הקצה ואם באנו לדייק בדברי רבינו שכתב והרי לא ניטל כל הצומת אלא מיעוטה דנראה שפת יתר שכבר הקדים שהרי האחד העבה גדול משניהם אלא נראה שבא להודיענו שהקפידה אינה אלא כשניטל לגמרי הרוב בנין או רוב מנין ולפ"ז אם נשתייר מיעוט האלימא ומיעוט חד מקטיני כשר דהרי לא ניטל לגמרי לא רוב מנין ולא רוב בנין אך אם אירע דבר זה בשלשתן גרוע טפי ויש להטריף והיינו שסיים נחתך רובו של כל אחד ואחד וכו' ולפ"ז עלה בידינו דלא קשיא דברי רבינו דיוקא אדיוקא.
+**והנה** אם נאמר דרובו ככולו מעתה אפילו אפסיק רוב העב ורוב אחד מן הקטנים טריפה ואתי נמי כמר בר רב אשי אך אם נאמר כן נמצא דרבנאי אמר שמואל פליג מן הקצה אל הקצה דאיהו קמכשר אפילו לא נשתייר אלא כחוט הסרבל ומשמע אפילו באחד או שנים מהם כדמוכח מלישנא קמא דקאמר מאי רובו רוב אחד מהם וכו' טעמא דאיכא תרי הא ליכא תרי לא ופליגא דרבנאי וכו' משמע דאפילו בחד או ב' מכשיר רבנאי וכו' ומר בר רב אשי מטריף אפילו בחד שלם לגמרי ותרי מיעוטי אלא דלזה י"ל דרבנאי אמר שמואל לא קמכשר אלא בנשתייר כחוט הסרבל בשלשתם דוקא אבל אם לא נשתייר אלא בשנים וכ"ש באחד לבדו מודה ואזיל דטריפה והכי דייקי דברי שמואל דקאמר מכדי תלתא הוו הא איכא תלתא דכל חד וחד מסייע ליה לרבנאי וכו' משמע דבשלשתן דוקא קאמר והנה מבואר הדבר דלרבנאי וכו' לא אמרינן בהא רובו ככולו וא"כ אפשר דלמר בר רב אשי נמי נאמר כן אלא דהוא מטריף כשנפסקו שנים לגמרי דהיינו אלימא וחד מקטני אי נמי כשנפסקו רובן מכל השלשה דהן אמת דלא אמרינן בהא רובו ככולו מ"מ בעינן שאחד מהם אפילו הקטן יהיה שלם כדי להחזיק החיות אמנם כשנפסקו רוב השלשה אין הסברא להכשיר ולפ"ז רבנאי א"ש לא פליג אלא בהא ואתי שפיר שאינו מן הקצה אל הקצה ואם באנו לדייק בדברי רבינו שכתב והרי לא ניטל כל הצומת אלא מיעוטה דנראה שפת יתר שכבר הקדים שהרי האחד העבה גדול משניהם אלא נראה שבא להודיענו שהקפידה אינה אלא כשניטל לגמרי הרוב בנין או רוב מנין ולפ"ז אם נשתייר מיעוט האלימא ומיעוט חד מקטיני כשר דהרי לא ניטל לגמרי לא רוב מנין ולא רוב בנין אך אם אירע דבר זה בשלשתן גרוע טפי ויש להטריף והיינו שסיים נחתך רובו של כל אחד ואחד וכו' ולפ"ז עלה בידינו דלא קשיא דברי רבינו דיוקא אדיוקא.
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 8:18:3
@@ -39668,7 +39489,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/8:18:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/8:18:3)
 
 
-**והרב**לח"מ ז"ל פי' דמ"ש נחתך רובו של כל אחד וכו' ר"ל השיעור שבהם תטרף דהיינו אלימא וחד מקטיני וכתב שהוא כדברי הרא"ש אך הרואה דברי הרא"ש ז"ל יראה שדבריו מגומגמים הרבה להבין כן ועיין עוד להפר"ח ז"ל שם ואולי שזהו הצ"ע שכתב הרב לח"מ ז"ל ומינה דאין נראה לפרש כן בדברי רבינו כנ"ל וכן נראה שהבין הטור ז"ל אמנם הרב ב"ח ז"ל נטה לפרש דברי רבינו להחמיר דאפי' נחתך האלימא כולו ומיעוט מקטיני טריפה מדלא הכשיר אלא בשנפסק העבה ונשארו השנים וכן להפך וכו' ולפי דבריו ז"ל הכי הו"ל לרבינו לכתוב נחתך העב לבדו וכו' שהרי נשארו השנים שלמים דאז הוה משמע דשלמים דוקא בעינן ומלבד כל זה כיון שראינו שבעיקר דין הגמרא פסק רבינו לקולא מנא לן להחמיר ואם היתה כוונת רבינו להחמיר באיזה צד היה לו לבאר כדי שלא נטעי ואין לומר דכיון דזה הו"ל בדאורייתא הסברא נותנת להחמיר ומה גם במ"ש הרא"ש בפ' אלו טרפות דכשהדיוקין סתרי אהדדי נקטינן להחמיר כיון שהוא בשל תורה עיי"ש דהכא שאני כיון שאין לזה הכרח בדברי הגמרא ורבינו היה רופא מובהק אפשר שידע ברוב חכמתו שאין כדאי להטריף אלא בנפסק הרוב של שלשתן ומכ"ש בהדיוק שדייקנו לעיל בדבריו ז"ל.
+**והרב** לח"מ ז"ל פי' דמ"ש נחתך רובו של כל אחד וכו' ר"ל השיעור שבהם תטרף דהיינו אלימא וחד מקטיני וכתב שהוא כדברי הרא"ש אך הרואה דברי הרא"ש ז"ל יראה שדבריו מגומגמים הרבה להבין כן ועיין עוד להפר"ח ז"ל שם ואולי שזהו הצ"ע שכתב הרב לח"מ ז"ל ומינה דאין נראה לפרש כן בדברי רבינו כנ"ל וכן נראה שהבין הטור ז"ל אמנם הרב ב"ח ז"ל נטה לפרש דברי רבינו להחמיר דאפי' נחתך האלימא כולו ומיעוט מקטיני טריפה מדלא הכשיר אלא בשנפסק העבה ונשארו השנים וכן להפך וכו' ולפי דבריו ז"ל הכי הו"ל לרבינו לכתוב נחתך העב לבדו וכו' שהרי נשארו השנים שלמים דאז הוה משמע דשלמים דוקא בעינן ומלבד כל זה כיון שראינו שבעיקר דין הגמרא פסק רבינו לקולא מנא לן להחמיר ואם היתה כוונת רבינו להחמיר באיזה צד היה לו לבאר כדי שלא נטעי ואין לומר דכיון דזה הו"ל בדאורייתא הסברא נותנת להחמיר ומה גם במ"ש הרא"ש בפ' אלו טרפות דכשהדיוקין סתרי אהדדי נקטינן להחמיר כיון שהוא בשל תורה עיי"ש דהכא שאני כיון שאין לזה הכרח בדברי הגמרא ורבינו היה רופא מובהק אפשר שידע ברוב חכמתו שאין כדאי להטריף אלא בנפסק הרוב של שלשתן ומכ"ש בהדיוק שדייקנו לעיל בדבריו ז"ל.
 
 
 
@@ -39717,7 +39538,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/8:22:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/8:22:3)
 
 
-**ועוד**אפשר דרך אחר והוא ע"פ פשטן של דברים שאף שאלו הבעיות סלקו בתיקו ומן הראוי היה להחמיר בשל תורה מ"מ כיון דאעיקרא דדינא רבינו הקדוש סתם במשנה ראשונה דבכל שהוא שישתייר סגי ובמשנה אחרת באותו פרק סתם דבעי כזית ולעיל דף מ"ג אפליגו אמוראי בדר' יוחנן אי הלכתא כמשנה ראשונה או כמשנה אחרונה משום דליכא לאלומי למילתא כמ"ש רש"י שם וכיון שכן אף דבסוגיין סלקו הנך בעיות בתיקו כיון דאעיקרא דמילתא השכל נוטה להקל כנ"ל הרי נפל הכלל ולכך הוצרך רבינו לכתוב ויראה לי וכו' משום דסוגיא בדוכתה עדיפא ודוק. ודע שהרב לח"מ ז"ל האריך לדייק המקומות שכתב רבינו לשון ויראה לי וכו' מפני שלא היה לפניו מרן ז"ל ולכך אין להאריך כי כל אחד על מקומו יבא בשלום.
+**ועוד** אפשר דרך אחר והוא ע"פ פשטן של דברים שאף שאלו הבעיות סלקו בתיקו ומן הראוי היה להחמיר בשל תורה מ"מ כיון דאעיקרא דדינא רבינו הקדוש סתם במשנה ראשונה דבכל שהוא שישתייר סגי ובמשנה אחרת באותו פרק סתם דבעי כזית ולעיל דף מ"ג אפליגו אמוראי בדר' יוחנן אי הלכתא כמשנה ראשונה או כמשנה אחרונה משום דליכא לאלומי למילתא כמ"ש רש"י שם וכיון שכן אף דבסוגיין סלקו הנך בעיות בתיקו כיון דאעיקרא דמילתא השכל נוטה להקל כנ"ל הרי נפל הכלל ולכך הוצרך רבינו לכתוב ויראה לי וכו' משום דסוגיא בדוכתה עדיפא ודוק. ודע שהרב לח"מ ז"ל האריך לדייק המקומות שכתב רבינו לשון ויראה לי וכו' מפני שלא היה לפניו מרן ז"ל ולכך אין להאריך כי כל אחד על מקומו יבא בשלום.
 
 
 
@@ -39824,7 +39645,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/9:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/9:5:2)
 
 
-**גם**בפי' המשנה כתב רבינו וז"ל וכרס הפנימי ידוע רוב החיצונה ר"ל רוב הכרס החיצונה והוא מה שתחת העור כשנקרע יצא הכרס ושיעור קריעה זו כמו שאמרנו כל שנקרע בה טפח ולא הוי רובה זו היא ששנינו ובקטנה רובה עכ"ל. מ"ש שכרס הפנימי ידוע הוא קשה מאד שהרי בגמרא אפליגו כמה אמוראי מאי ניהו כרס הפנימי ואיך כתב שהוא ידוע ואולי י"ל דכוונתו על כל הכרס כדברי ר' יוסי בר חנינא שלדבריו המשנה כפשטה ולזה נתכוון לומר שהוא ידוע ומזה יש קצת הלצה למרן ז"ל בפ"ו שכתב משנה בריש פ' אלו טרפות אכן מ"ש רבינו רוב החיצונה ר"ל וכו' לכאורה נראה דהיינו כרבה בר רב הונא אך יותר טוב להסכימו עם מ"ש בידו החזקה דכיון שהקדים שהכרס הפנימי ידוע א"כ אין להסתפק בו דהיינו הכרס כולו ומעתה מ"ש רוב הכרס החיצונה והוא מה שתחת העור וכו' ר"ל הבשר החופה וכו' ושיעור קריעה זו וכו' היינו דברי רבי יהודה כנ"ל אך מ"ש טפח ולא הוי רובה זו היא ששנינו ובקטנה רובה הוא מגומגם הרבה חדא דהיכי מייתי לטפח ולא הוי רובה ממה ששנינו ובקטנה רובה ועוד דבגמרא אמרו טפח ולא הוי רובה זו היא ששנינו ובגדולה טפח אלא נראה שחיסור לשון יש בדבריו אף שבשאר נוסחאות שראיתי כתוב כך ואיך שיהיה הנראה מפשט דברי רבינו בין בפי' המשנה בין בידו החזקה דפוסק כר"י ב"ח אלא שמפרש שיעור בשר החופה כרבה בר רב הונא משום דבנהרדעא פסקי כוותיה וזו נראית דעת מרן הקדוש כאן ובב"י שהזכיר דברי ר"י ב"ח ודברי רבה בר ר' הונא ועפ"ז סרו כמעט תלונות הרב ב"ח והפר"ח על דברי הרב ב"י עיין עליו גם בכנה"ג פלפל למ"ד דרבינו פוסק כרבה בר"ה והביאו רש"ל פ' אלו טרפות (חולין דף ס') עיין עליו דכדי שלא להשוותן טועים ח"ו י"ל על פי הנ"ל והכל מתוקן למודה על האמת.
+**גם** בפי' המשנה כתב רבינו וז"ל וכרס הפנימי ידוע רוב החיצונה ר"ל רוב הכרס החיצונה והוא מה שתחת העור כשנקרע יצא הכרס ושיעור קריעה זו כמו שאמרנו כל שנקרע בה טפח ולא הוי רובה זו היא ששנינו ובקטנה רובה עכ"ל. מ"ש שכרס הפנימי ידוע הוא קשה מאד שהרי בגמרא אפליגו כמה אמוראי מאי ניהו כרס הפנימי ואיך כתב שהוא ידוע ואולי י"ל דכוונתו על כל הכרס כדברי ר' יוסי בר חנינא שלדבריו המשנה כפשטה ולזה נתכוון לומר שהוא ידוע ומזה יש קצת הלצה למרן ז"ל בפ"ו שכתב משנה בריש פ' אלו טרפות אכן מ"ש רבינו רוב החיצונה ר"ל וכו' לכאורה נראה דהיינו כרבה בר רב הונא אך יותר טוב להסכימו עם מ"ש בידו החזקה דכיון שהקדים שהכרס הפנימי ידוע א"כ אין להסתפק בו דהיינו הכרס כולו ומעתה מ"ש רוב הכרס החיצונה והוא מה שתחת העור וכו' ר"ל הבשר החופה וכו' ושיעור קריעה זו וכו' היינו דברי רבי יהודה כנ"ל אך מ"ש טפח ולא הוי רובה זו היא ששנינו ובקטנה רובה הוא מגומגם הרבה חדא דהיכי מייתי לטפח ולא הוי רובה ממה ששנינו ובקטנה רובה ועוד דבגמרא אמרו טפח ולא הוי רובה זו היא ששנינו ובגדולה טפח אלא נראה שחיסור לשון יש בדבריו אף שבשאר נוסחאות שראיתי כתוב כך ואיך שיהיה הנראה מפשט דברי רבינו בין בפי' המשנה בין בידו החזקה דפוסק כר"י ב"ח אלא שמפרש שיעור בשר החופה כרבה בר רב הונא משום דבנהרדעא פסקי כוותיה וזו נראית דעת מרן הקדוש כאן ובב"י שהזכיר דברי ר"י ב"ח ודברי רבה בר ר' הונא ועפ"ז סרו כמעט תלונות הרב ב"ח והפר"ח על דברי הרב ב"י עיין עליו גם בכנה"ג פלפל למ"ד דרבינו פוסק כרבה בר"ה והביאו רש"ל פ' אלו טרפות (חולין דף ס') עיין עליו דכדי שלא להשוותן טועים ח"ו י"ל על פי הנ"ל והכל מתוקן למודה על האמת.
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 9:5:3
@@ -39873,7 +39694,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/9:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/9:8:2)
 
 
-**ותמהני**על פה קדוש איך כתב כן דכלפי לייא הוא מדדקדק רבינו לכתוב מקום גבוה שגובהו י' טפחים ולא כתב מקום גבוה י' טפחים בא לומר דבעינן שהמקום גורם שמצד עצמו יהיה י' טפחים ואם היה כותב ממקום גבוה י' טפחים היינו יכולים להעמיס דלא נתן שיעור לגובה המקום אלא לגובה הנפילה ובכללה רגלי הבהמה אבל עכשיו שכתב מקום גבוה שגובהו י' טפחים בהכרח צ"ל שבא לשלול דלא נפרש דגובה רגלי הבהמה בכלל אלא גובה המקום דוקא וכיון שכן הדרא קושיין לדוכתה ולכך נראה לומר דרבינו תפס שיעור הגובה מההיא דבב"ק אך לא רצה לפסוק כר' נחמן משום דדחיקא ליה מילתא לאוקומי מתניתין באיגנדר לבור כיון דסתמא קתני ומשמע בכל ענין גם בפי"ב מהלכות נזקי ממון העתיק המשנה כפשטה עיי"ש א"כ איתבריר לן דלא פירש המשנה כהך אוקמתא וכיון שכן גם בהא דמשחינן מרגלי הבהמה לא פסק כמותו דהא בהא תליא ומכוון למ"ש רבינו בפי' המשנה עיי"ש וכן דעת הסמ"ג והכלבו והוסיף עוד הרב כנה"ג שכן דעת רש"ל והרב ב"ח וס' צדה לדרך ויאיר נתיב עיין עליהם ועם כי מצינו להרב ב"י שאף שפסק בשלחנו הטהור ביו"ד סי' נ"ח כר"נ דמשערינן עם גובה הרגלים ובחו"מ סי' ת"י סתם כפשט המשנה וי"ל בזה דכיון דבלישנא קמא התם אוקימו להא דר"נ כפשטה דיש חבטה בפחות מעשרה ומתני' משום הבלא מעתה בדיני ממונות ראה לפסוק לקולא דהמוציא מחבירו עליו הראיה עם כל זה דברי רבינו מבוארין ומוכרחין כנ"ל.
+**ותמהני** על פה קדוש איך כתב כן דכלפי לייא הוא מדדקדק רבינו לכתוב מקום גבוה שגובהו י' טפחים ולא כתב מקום גבוה י' טפחים בא לומר דבעינן שהמקום גורם שמצד עצמו יהיה י' טפחים ואם היה כותב ממקום גבוה י' טפחים היינו יכולים להעמיס דלא נתן שיעור לגובה המקום אלא לגובה הנפילה ובכללה רגלי הבהמה אבל עכשיו שכתב מקום גבוה שגובהו י' טפחים בהכרח צ"ל שבא לשלול דלא נפרש דגובה רגלי הבהמה בכלל אלא גובה המקום דוקא וכיון שכן הדרא קושיין לדוכתה ולכך נראה לומר דרבינו תפס שיעור הגובה מההיא דבב"ק אך לא רצה לפסוק כר' נחמן משום דדחיקא ליה מילתא לאוקומי מתניתין באיגנדר לבור כיון דסתמא קתני ומשמע בכל ענין גם בפי"ב מהלכות נזקי ממון העתיק המשנה כפשטה עיי"ש א"כ איתבריר לן דלא פירש המשנה כהך אוקמתא וכיון שכן גם בהא דמשחינן מרגלי הבהמה לא פסק כמותו דהא בהא תליא ומכוון למ"ש רבינו בפי' המשנה עיי"ש וכן דעת הסמ"ג והכלבו והוסיף עוד הרב כנה"ג שכן דעת רש"ל והרב ב"ח וס' צדה לדרך ויאיר נתיב עיין עליהם ועם כי מצינו להרב ב"י שאף שפסק בשלחנו הטהור ביו"ד סי' נ"ח כר"נ דמשערינן עם גובה הרגלים ובחו"מ סי' ת"י סתם כפשט המשנה וי"ל בזה דכיון דבלישנא קמא התם אוקימו להא דר"נ כפשטה דיש חבטה בפחות מעשרה ומתני' משום הבלא מעתה בדיני ממונות ראה לפסוק לקולא דהמוציא מחבירו עליו הראיה עם כל זה דברי רבינו מבוארין ומוכרחין כנ"ל.
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 9:8:3
@@ -40004,7 +39825,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/9:19:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/9:19:2)
 
 
-**ולענ"ד**נראה דאין כאן קושי דודאי דברי רבינו מוכחי אנפשייהו דבנפולה גמורה דוקא הוא דאמרינן דאם שחטה קודם שהייה שהיא טריפה מפני שאין אנו יודעים איזה אבר נתרסק ואם באנו לבדוק כולה מכפא דמוחא עד אטמא אפשר שלא נוכל לכוין או שעדין לא אגלאי בהתתיה והיינו עובדא דר"נ בב"ק והוא מ"ש בדין זה נפלה מן הגג וכו' ובדין י"ז שכתב כל מקום שאמרנו וכו' איירי בשאר רעותות שלא ע"י נפילה וכמו שהבינו הרשב"א והר"ן ז"ל. מעתה מ"ש בדין ח' וכן אם הכה אותה באבן וכו' היינו כי הני דדין י"ז דחששא בעלמא קאמר דהא ודאי לא נפלה ומה שדימה אותה לנפולה שכתב וכן וכו' בהכרח צ"ל דלענין ריסוק האבר קאמר שכל כך מתרסקת בהכאה כמו בנפולה מעתה מה כל החרדה הזאת על מרן ז"ל הלא מה שנפרש בדברי רבינו נפרש בדבריו דמה שדימה ההכאה לנפולה אינו אלא לענין הריסוק אבל לענין השהייה כבר ביארו רבינו במקומו דלא ראי זה כראי זה משום דבהכאה וכיוצא קרוב הדבר לכוין ולבדוק אותו מקום שהוכתה בו ולכך לא בעי שהייה ואף שרבינו כתב בדין י"ז שצריכה בדיקה מקדקד הראש עד הירך היינו משום שלא ידענו המקום שהוזקה אבל אי בריר לן המקום שהוזקה בו מהיכא תיתי לבדוק כל הבהמה זה השכל מנגדך ודאי ודו"ק.
+**ולענ"ד** נראה דאין כאן קושי דודאי דברי רבינו מוכחי אנפשייהו דבנפולה גמורה דוקא הוא דאמרינן דאם שחטה קודם שהייה שהיא טריפה מפני שאין אנו יודעים איזה אבר נתרסק ואם באנו לבדוק כולה מכפא דמוחא עד אטמא אפשר שלא נוכל לכוין או שעדין לא אגלאי בהתתיה והיינו עובדא דר"נ בב"ק והוא מ"ש בדין זה נפלה מן הגג וכו' ובדין י"ז שכתב כל מקום שאמרנו וכו' איירי בשאר רעותות שלא ע"י נפילה וכמו שהבינו הרשב"א והר"ן ז"ל. מעתה מ"ש בדין ח' וכן אם הכה אותה באבן וכו' היינו כי הני דדין י"ז דחששא בעלמא קאמר דהא ודאי לא נפלה ומה שדימה אותה לנפולה שכתב וכן וכו' בהכרח צ"ל דלענין ריסוק האבר קאמר שכל כך מתרסקת בהכאה כמו בנפולה מעתה מה כל החרדה הזאת על מרן ז"ל הלא מה שנפרש בדברי רבינו נפרש בדבריו דמה שדימה ההכאה לנפולה אינו אלא לענין הריסוק אבל לענין השהייה כבר ביארו רבינו במקומו דלא ראי זה כראי זה משום דבהכאה וכיוצא קרוב הדבר לכוין ולבדוק אותו מקום שהוכתה בו ולכך לא בעי שהייה ואף שרבינו כתב בדין י"ז שצריכה בדיקה מקדקד הראש עד הירך היינו משום שלא ידענו המקום שהוזקה אבל אי בריר לן המקום שהוזקה בו מהיכא תיתי לבדוק כל הבהמה זה השכל מנגדך ודאי ודו"ק.
 
 
 
@@ -40166,7 +39987,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/11:1:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/11:1:3)
 
 
-**וכמדומה**שהפר"ח לא ראה דברי רש"ל סי' פ' במקומו שכתב וז"ל והא דקאמר ותלד נראה בעיני דדוקא תלוי בלידה וכן בגמ' לא הזכירו אלא לידה וכ"כ הרי"ף לקמן בנקבה אם ילדה תוך י"ב חדש וכו' משמע דבעיבור לא תלי מידי ומה שהזכירו הרב הלכות גדולות עיבור בא להשמיענו שצריכה להתעבר אחר שנטרפה וכו' וכ"כ הרמב"ם להדיא בנקבה עד שתלד והיינו טעמא שאפשר שתתעבר עיבור שלא תבא לידי לידה וכו' ע"כ הרי שהוכיח כן מדברי הרי"ף ורבינו ז"ל ולישנא דגמרא מסייעתן ותיקן דברי ה"ג ז"ל שלא הזכיר אלא עיבור מעתה ההיא דאי הדרא וטענה שריין הכוונה מבוארת שהוא ע"י הלידה דמהיכן נדע שטענה אלא ע"י הלידה ונקט הך לישנא משום דאף שעדין לא הטילה כל הביצים אלא אחד לבדו שרייא והיינו טענה דקאמר ודוחק גמור הוא לומר דאיירי בשחטה ומצאה מעוברת דבשופטני עסקינן ששחטוה ותאסר לגמרי. גם דברי הר"ן שהביא הרב ז"ל נמשכין ע"פ דרך זה שכתב שם בהא דאי הדרה וטענה וכו' שאין הטריפה מתעברת ולא טוענת ביצים ע"כ והיינו ע"פ האמור וכן כתב הש"ך שם והכנה"ג בשם הדמשק אליעזר דף קנ"ג ע"ד הרי כל הנביאים מתנבאין בסיגנון אחד דעד שתלד קאמר וכדברי רבינו להדיא וק"ל.
+**וכמדומה** שהפר"ח לא ראה דברי רש"ל סי' פ' במקומו שכתב וז"ל והא דקאמר ותלד נראה בעיני דדוקא תלוי בלידה וכן בגמ' לא הזכירו אלא לידה וכ"כ הרי"ף לקמן בנקבה אם ילדה תוך י"ב חדש וכו' משמע דבעיבור לא תלי מידי ומה שהזכירו הרב הלכות גדולות עיבור בא להשמיענו שצריכה להתעבר אחר שנטרפה וכו' וכ"כ הרמב"ם להדיא בנקבה עד שתלד והיינו טעמא שאפשר שתתעבר עיבור שלא תבא לידי לידה וכו' ע"כ הרי שהוכיח כן מדברי הרי"ף ורבינו ז"ל ולישנא דגמרא מסייעתן ותיקן דברי ה"ג ז"ל שלא הזכיר אלא עיבור מעתה ההיא דאי הדרא וטענה שריין הכוונה מבוארת שהוא ע"י הלידה דמהיכן נדע שטענה אלא ע"י הלידה ונקט הך לישנא משום דאף שעדין לא הטילה כל הביצים אלא אחד לבדו שרייא והיינו טענה דקאמר ודוחק גמור הוא לומר דאיירי בשחטה ומצאה מעוברת דבשופטני עסקינן ששחטוה ותאסר לגמרי. גם דברי הר"ן שהביא הרב ז"ל נמשכין ע"פ דרך זה שכתב שם בהא דאי הדרה וטענה וכו' שאין הטריפה מתעברת ולא טוענת ביצים ע"כ והיינו ע"פ האמור וכן כתב הש"ך שם והכנה"ג בשם הדמשק אליעזר דף קנ"ג ע"ד הרי כל הנביאים מתנבאין בסיגנון אחד דעד שתלד קאמר וכדברי רבינו להדיא וק"ל.
 
 
 
@@ -40317,7 +40138,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/12:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/12:9:2)
 
 
-**ואף**שאיני כדאי מ"מ לפי חומר שלא להניחו חלק נראה לענ"ד דיש לדייק בלשון הרב ז"ל תחילה בסימן ב' בסוף דבריו הזכיר דין הכלאים שכתב וז"ל ומאחר דהלכה כחנניא שאותו בא לרבות זכרים וכו' ואו שה דכתיב בא לרבות כל הבא מן השה והעז שהכל מין בהמה שמע מינה דס"ל נמי כר' יונתן דתניא אביו ואמו וכו' ע"כ ומאחר שביאר דנוהג אותו ואת בנו גם בכלאים למה לא ביארו בפתח דבריו וביאר דין מקלל אביו ואמו וכו' ונראה דכיון דכלאים זה שאנו מרבין מאו אינו אלא במין בהמה דהיינו הבא מן השה והעז שהכל מין בהמה לא רצה להזכירו בפתח דבריו מפני שדעתו ז"ל לחלק בין כלאים הבא מבהמה וחיה לבא מבהמה ובהמה וזה מבואר בדבריו שם סימן ה' שכתב בפתח דבריו דין אותו ואת בנו נוהג בכלאים הבא מן העז ומן הרחל וצבי הבא על התיישה וילדה צבי ושוחט התיישה ובנה ביום אחד לוקה וצביה ובנה תיש מותר לכתחילה ע"כ הרי להדיא שחילק בין מין בהמה למין חיה והיינו כדאמרן דרבוייא דקרא לא בא אלא למין בהמה. ועל פי זה י"ל דמ"ש תחילה דנוהג בזכרים היינו במין בהמה וכמו שהוכיח בביאורו מקרא דאותו ואת בנו ונכלל בו הבא מן השה וכו' ומאחר שהקדים בדין ב' לא הוצרך לבאר בדין ג' דודאי הוא פוסק כחנניא לענין דרשה דנוהג בזכרים ובנקבות אך לענין דחוששין ובכלאים הבא מחיה ובהמה אינו פוסק כמותו אלא כר' יהודה שאינו נוהג וכמו דביאר להדיא בדין ה' זה נראה לענ"ד בדוחק.
+**ואף** שאיני כדאי מ"מ לפי חומר שלא להניחו חלק נראה לענ"ד דיש לדייק בלשון הרב ז"ל תחילה בסימן ב' בסוף דבריו הזכיר דין הכלאים שכתב וז"ל ומאחר דהלכה כחנניא שאותו בא לרבות זכרים וכו' ואו שה דכתיב בא לרבות כל הבא מן השה והעז שהכל מין בהמה שמע מינה דס"ל נמי כר' יונתן דתניא אביו ואמו וכו' ע"כ ומאחר שביאר דנוהג אותו ואת בנו גם בכלאים למה לא ביארו בפתח דבריו וביאר דין מקלל אביו ואמו וכו' ונראה דכיון דכלאים זה שאנו מרבין מאו אינו אלא במין בהמה דהיינו הבא מן השה והעז שהכל מין בהמה לא רצה להזכירו בפתח דבריו מפני שדעתו ז"ל לחלק בין כלאים הבא מבהמה וחיה לבא מבהמה ובהמה וזה מבואר בדבריו שם סימן ה' שכתב בפתח דבריו דין אותו ואת בנו נוהג בכלאים הבא מן העז ומן הרחל וצבי הבא על התיישה וילדה צבי ושוחט התיישה ובנה ביום אחד לוקה וצביה ובנה תיש מותר לכתחילה ע"כ הרי להדיא שחילק בין מין בהמה למין חיה והיינו כדאמרן דרבוייא דקרא לא בא אלא למין בהמה. ועל פי זה י"ל דמ"ש תחילה דנוהג בזכרים היינו במין בהמה וכמו שהוכיח בביאורו מקרא דאותו ואת בנו ונכלל בו הבא מן השה וכו' ומאחר שהקדים בדין ב' לא הוצרך לבאר בדין ג' דודאי הוא פוסק כחנניא לענין דרשה דנוהג בזכרים ובנקבות אך לענין דחוששין ובכלאים הבא מחיה ובהמה אינו פוסק כמותו אלא כר' יהודה שאינו נוהג וכמו דביאר להדיא בדין ה' זה נראה לענ"ד בדוחק.
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 12:9:3
@@ -40325,7 +40146,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/12:9:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/12:9:3)
 
 
-**מעתה**עת לעמוד על דברי רבינו שמתחילה כתב דאם היתה בת הצביה הזאת נקבה וילדה בן ושחט הבן ואמו לוקה והיינו ודאי מצד זקנו שהיה עז א"כ משמע שחוששין לזרע האב ואח"כ כתב דספק יש בדבר אם נוהג בזכרים ולזה היה נראה לענ"ד פשוט דלעולם חוששין לזרע האב אמנם בעיקר חיוב כששוחט האב עם הבן מספקא לן משום דכתיב בנו שכרוך אחריו וכן מצאתי להרב ב"ח ז"ל. ומה שהקשה עליו הש"ך שם דא"א לחלק כן כדמוכח להדיא בסוגיא ריש פרק אותו ואת בנו וכו' ע"כ איני רואה סתירה לדברי הרב ב"ח ז"ל מאותה סוגיא ואדרבה שם שהקשו אפלוגתא דר' חסדא ורבנן לענין כלאים וליפלוג בחוששין לזרע האב בפלוגתא דחנניא ורבנן אי פליגי בההיא הו"א בהא אפילו רבנן מודו דשה ואפילו מקצת שה לא אמרינן הרי דאין לתלות פלוגתא דחנניא ורבנן להא דחוששין להדיא דיש מקום לחלק ביניהם טובא [ומה שהקשה] הש"ך ז"ל שם מלשון רבינו (פי"ד) [פרק י"ג דין ד] לענין כסוי הדם ופ"ט דבכורים ופ"ט דכלאים כבר עמד עליהם הרב לח"מ ז"ל והמובן מדבריו כדברי הרב ב"ח דרבינו פוסק כמ"ד דודאי חוששין לזרע האב ויישב ג"כ ההיא דכלאים אכן קשיא לי טובא במ"ש דמ"ש רבינו כל הנולדים מב' מינין אסור להרכיבן זה עם זה שהכוונה כשאביהם שוה ואמותיהם אינן שוות שכן כתב וז"ל ולכך כתב רבינו ואם היו אמותיהם משני מינין אסור להרכיבן כלומר הכוונה דמלתא דהאב הוא אחד דהכי נראה שהאמהות לבד אינן (כן צ"ל) שוות ע"כ וזה אי אפשר שהרי רבינו כתב שם כיצד פרד שאמו חמור מותר להרכיבו על פרדה שאמה חמור ואסור להרכיבו על החמור אבל פרד שאמו סוס אסור להרכיבו על פרדה שאמה חמור וכו' ע"כ ואם כוונתו שאביהן שוה הרי לא יקרא בשם פרד כלל דפרד אינו בא אלא מן הסוס והחמור דוקא תו קשיא לי דאם רבינו פוסק דחוששין לזרע האב למה הביא ההיא דר' אבא שכתב שם לפיכך הרוצה למשוך בשתי פרדות בודק בסימנין וכו' שהם דברי רבי אבא והרי בגמרא אמרו אלמא קסבר אין חוששין לזרע האב.
+**מעתה** עת לעמוד על דברי רבינו שמתחילה כתב דאם היתה בת הצביה הזאת נקבה וילדה בן ושחט הבן ואמו לוקה והיינו ודאי מצד זקנו שהיה עז א"כ משמע שחוששין לזרע האב ואח"כ כתב דספק יש בדבר אם נוהג בזכרים ולזה היה נראה לענ"ד פשוט דלעולם חוששין לזרע האב אמנם בעיקר חיוב כששוחט האב עם הבן מספקא לן משום דכתיב בנו שכרוך אחריו וכן מצאתי להרב ב"ח ז"ל. ומה שהקשה עליו הש"ך שם דא"א לחלק כן כדמוכח להדיא בסוגיא ריש פרק אותו ואת בנו וכו' ע"כ איני רואה סתירה לדברי הרב ב"ח ז"ל מאותה סוגיא ואדרבה שם שהקשו אפלוגתא דר' חסדא ורבנן לענין כלאים וליפלוג בחוששין לזרע האב בפלוגתא דחנניא ורבנן אי פליגי בההיא הו"א בהא אפילו רבנן מודו דשה ואפילו מקצת שה לא אמרינן הרי דאין לתלות פלוגתא דחנניא ורבנן להא דחוששין להדיא דיש מקום לחלק ביניהם טובא [ומה שהקשה] הש"ך ז"ל שם מלשון רבינו (פי"ד) [פרק י"ג דין ד] לענין כסוי הדם ופ"ט דבכורים ופ"ט דכלאים כבר עמד עליהם הרב לח"מ ז"ל והמובן מדבריו כדברי הרב ב"ח דרבינו פוסק כמ"ד דודאי חוששין לזרע האב ויישב ג"כ ההיא דכלאים אכן קשיא לי טובא במ"ש דמ"ש רבינו כל הנולדים מב' מינין אסור להרכיבן זה עם זה שהכוונה כשאביהם שוה ואמותיהם אינן שוות שכן כתב וז"ל ולכך כתב רבינו ואם היו אמותיהם משני מינין אסור להרכיבן כלומר הכוונה דמלתא דהאב הוא אחד דהכי נראה שהאמהות לבד אינן (כן צ"ל) שוות ע"כ וזה אי אפשר שהרי רבינו כתב שם כיצד פרד שאמו חמור מותר להרכיבו על פרדה שאמה חמור ואסור להרכיבו על החמור אבל פרד שאמו סוס אסור להרכיבו על פרדה שאמה חמור וכו' ע"כ ואם כוונתו שאביהן שוה הרי לא יקרא בשם פרד כלל דפרד אינו בא אלא מן הסוס והחמור דוקא תו קשיא לי דאם רבינו פוסק דחוששין לזרע האב למה הביא ההיא דר' אבא שכתב שם לפיכך הרוצה למשוך בשתי פרדות בודק בסימנין וכו' שהם דברי רבי אבא והרי בגמרא אמרו אלמא קסבר אין חוששין לזרע האב.
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 12:9:4
@@ -40333,7 +40154,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/12:9:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/12:9:4)
 
 
-**גם**ראיתי להרב כנה"ג שם שחלק על הרב לח"מ ז"ל אך למ"ש לההיא דבנו כרוך אחריו דמהגמרא מוכח דהא בהא תליא וכו' עוד דרבינו פוסק כרבנן דרבי אליעזר דנוהג בכלאים ובכוי ובפלוגתא דחנניא היה ראוי לפסוק כחכמים וכו' אך מאחר שר' אבא עשה מעשה בפרדות ואמרו בגמ' שמע מינה דס"ל אין חוששין לזרע האב ודלא כחנניא דחוששין מעתה בהכרח לחוש לזכרים שיהא אסור לכתחילה מיהא לשחוט האב והבן ומכ"ש לפי דברי הרשב"א שם בסוגיא שכתב דר' אבא לחומרא הוא דס"ל אין חוששין וסוף דבר לא מצא הרב ז"ל יישוב לדברי רבינו כי אם בהגהה בדבריו שבמקום היתה בת הצביה הזאת וכו' הגיה היתה בת הצבי הזה וכו'. וקשיא לי עלה תלת. חדא דא"כ היה לו לרבינו לסדר דין שבא על העז לדין זה ולא להפסיק בעז הבא על הצבי ועוד שדין זה לא הוזכר בגמרא אלא דין תיש הבא על הצבייה וילדה בת וכו' ולמה לו לרבינו להזכיר דין שלא נאמר בגמ' ולהניח וכו' ועוד דאף לפי הגהתו כי היכי דהזכיר בן בת הצבייה למלקות היה לו להזכיר בן בת התיש לאיסור אי נמי דלימא בן בן התייש לאיסור דהוי חידושא טפי וכ"ש בן בן הצבי למלקות (גם בס' לחם חמודות הגיה בדברי רבינו עיי"ש) האמנם למה שתמה השלטי גבורים שרבינו סותר דברי עצמו שבפי' המשנה שבאותו ואת בנו פסק דאין חוששין ובפ' על אלו מומין פירש דאו"ב אין ראוי לקרבן בהכרח צ"ל דס"ל דספיקא הוא ובאותו ואת בנו לענין מלקות איירי וכמ"ש הרב ז"ל והוא הנכון.
+**גם** ראיתי להרב כנה"ג שם שחלק על הרב לח"מ ז"ל אך למ"ש לההיא דבנו כרוך אחריו דמהגמרא מוכח דהא בהא תליא וכו' עוד דרבינו פוסק כרבנן דרבי אליעזר דנוהג בכלאים ובכוי ובפלוגתא דחנניא היה ראוי לפסוק כחכמים וכו' אך מאחר שר' אבא עשה מעשה בפרדות ואמרו בגמ' שמע מינה דס"ל אין חוששין לזרע האב ודלא כחנניא דחוששין מעתה בהכרח לחוש לזכרים שיהא אסור לכתחילה מיהא לשחוט האב והבן ומכ"ש לפי דברי הרשב"א שם בסוגיא שכתב דר' אבא לחומרא הוא דס"ל אין חוששין וסוף דבר לא מצא הרב ז"ל יישוב לדברי רבינו כי אם בהגהה בדבריו שבמקום היתה בת הצביה הזאת וכו' הגיה היתה בת הצבי הזה וכו'. וקשיא לי עלה תלת. חדא דא"כ היה לו לרבינו לסדר דין שבא על העז לדין זה ולא להפסיק בעז הבא על הצבי ועוד שדין זה לא הוזכר בגמרא אלא דין תיש הבא על הצבייה וילדה בת וכו' ולמה לו לרבינו להזכיר דין שלא נאמר בגמ' ולהניח וכו' ועוד דאף לפי הגהתו כי היכי דהזכיר בן בת הצבייה למלקות היה לו להזכיר בן בת התיש לאיסור אי נמי דלימא בן בן התייש לאיסור דהוי חידושא טפי וכ"ש בן בן הצבי למלקות (גם בס' לחם חמודות הגיה בדברי רבינו עיי"ש) האמנם למה שתמה השלטי גבורים שרבינו סותר דברי עצמו שבפי' המשנה שבאותו ואת בנו פסק דאין חוששין ובפ' על אלו מומין פירש דאו"ב אין ראוי לקרבן בהכרח צ"ל דס"ל דספיקא הוא ובאותו ואת בנו לענין מלקות איירי וכמ"ש הרב ז"ל והוא הנכון.
 
 
 
@@ -40440,7 +40261,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/13:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/13:3:2)
 
 
-**ולכאורה**דברי פי קדוש ז"ל תמוהים דמשמע שהשוה שלוח הקן להשבת גזלה וחזרת הרבית דהוו מצוה הבאה ע"י עבירה ואין הדבר כן דהתם א"א לקיים העשה אם לא יעבור הלאו אבל בשלוח הקן יכול לקיים המצוה של השילוח בלי עבירת הלאו כלל וא"כ כשקיים המצוה למה לא יברך ואם הרב דייק לה מדכתיב תחילה לא תקח האם והדר כתיב שלח תשלח דומיא ללאו ועשה דגזל וכו' א"כ בואו ונאמר דלא חייבה תורה לשלח את האם אלא א"כ לקחה תחילה שכבר עבר הלאו וא"כ בטלת מצות שלוח הקן ואם נאמר דכוונת הרשב"א ז"ל דאם אחז האם בידו אפילו שנתכוון לשלחה כבר עבר הלאו ואין לו תיקון אלא ע"י קיום העשה א"כ תקשי תרתי חדא דבגמרא אמרו כיצד משלחה רב הונא אמר ברגליה רב יהודה אמר בכנפיה הרי דר"י דקי"ל כוותיה צריך הוא לאחזה בכנפיה כדי לקיים המצוה ותו דא"כ אם לא אחזה בידו כלל אלא ששלחה ע"י דחיה בידים וכיוצא הרי קיים המצוה ואין כאן מצוה באה בעבירה כלל ולמה לא יברך ומאי דאפשר בכוונת הרשב"א ז"ל דשייך במצוה זו מצוה הבאה בעבירה בשעה שהוא לוקח אותה כדי לשלחה זה המעשה של הלקיחה אף שהוא מוכרח כדי לקיים המצוה מ"מ הוא מעשה שכיוצא בו דהיינו שנתכוון להחזיק בה הרי היא עבירה ומשום דשייך בה עבירה לכך כתב כן ובס' בני חיי יו"ד סימן רכ"ב כתב דכוונת הרשב"א בשלקחה ואח"כ שלחה והאריך בדבר עיי"ש וגם זה דוחק.
+**ולכאורה** דברי פי קדוש ז"ל תמוהים דמשמע שהשוה שלוח הקן להשבת גזלה וחזרת הרבית דהוו מצוה הבאה ע"י עבירה ואין הדבר כן דהתם א"א לקיים העשה אם לא יעבור הלאו אבל בשלוח הקן יכול לקיים המצוה של השילוח בלי עבירת הלאו כלל וא"כ כשקיים המצוה למה לא יברך ואם הרב דייק לה מדכתיב תחילה לא תקח האם והדר כתיב שלח תשלח דומיא ללאו ועשה דגזל וכו' א"כ בואו ונאמר דלא חייבה תורה לשלח את האם אלא א"כ לקחה תחילה שכבר עבר הלאו וא"כ בטלת מצות שלוח הקן ואם נאמר דכוונת הרשב"א ז"ל דאם אחז האם בידו אפילו שנתכוון לשלחה כבר עבר הלאו ואין לו תיקון אלא ע"י קיום העשה א"כ תקשי תרתי חדא דבגמרא אמרו כיצד משלחה רב הונא אמר ברגליה רב יהודה אמר בכנפיה הרי דר"י דקי"ל כוותיה צריך הוא לאחזה בכנפיה כדי לקיים המצוה ותו דא"כ אם לא אחזה בידו כלל אלא ששלחה ע"י דחיה בידים וכיוצא הרי קיים המצוה ואין כאן מצוה באה בעבירה כלל ולמה לא יברך ומאי דאפשר בכוונת הרשב"א ז"ל דשייך במצוה זו מצוה הבאה בעבירה בשעה שהוא לוקח אותה כדי לשלחה זה המעשה של הלקיחה אף שהוא מוכרח כדי לקיים המצוה מ"מ הוא מעשה שכיוצא בו דהיינו שנתכוון להחזיק בה הרי היא עבירה ומשום דשייך בה עבירה לכך כתב כן ובס' בני חיי יו"ד סימן רכ"ב כתב דכוונת הרשב"א בשלקחה ואח"כ שלחה והאריך בדבר עיי"ש וגם זה דוחק.
 
 
 
@@ -40552,7 +40373,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/13:17:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/13:17:3)
 
 
-**ומ"ש**או
+**ומ"ש** או
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 13:17:4
@@ -40694,7 +40515,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/14:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/14:8:2)
 
 
-**וממ"ש**בדין י'
+**וממ"ש** בדין י'
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 14:8:3
@@ -40710,7 +40531,7 @@ Version (He): Friedberg Edition (Segments: 271, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/14:8:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Ritual%20Slaughter/r/14:8:4)
 
 
-**לכך**נראה פשוט שרבינו לא חש לשנטעה כנ"ל אלא שרצה לקצר בדבריו כמ"ש בשוחט לע"ז ונוחר ומעקר כנזכר גם קדשים בפנים מכיון שכתב למעלה דכסוי הדם אינו נוהג במוקדשין א"כ בין בחוץ בין בפנים קאמר מכ"ש שהקדים כאן דאינו חייב בכסוי אלא דם שחיטה הראוי לאכילה וא"כ קדשים בחוץ פשיטא ודאי שאין ראוי לאכילה כיון שהם קדש ושחטן חוץ למקומן ודו"ק.
+**לכך** נראה פשוט שרבינו לא חש לשנטעה כנ"ל אלא שרצה לקצר בדבריו כמ"ש בשוחט לע"ז ונוחר ומעקר כנזכר גם קדשים בפנים מכיון שכתב למעלה דכסוי הדם אינו נוהג במוקדשין א"כ בין בחוץ בין בפנים קאמר מכ"ש שהקדים כאן דאינו חייב בכסוי אלא דם שחיטה הראוי לאכילה וא"כ קדשים בחוץ פשיטא ודאי שאין ראוי לאכילה כיון שהם קדש ושחטן חוץ למקומן ודו"ק.
 
 
 ###### Maaseh Rokeach on Ritual Slaughter 14:8:5
@@ -40813,7 +40634,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/1:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/1:1:2)
 
 
-**לכך**נראה דודאי אין כוונתו כאן להזכיר הפסוקים העיקרים שמורים על המ"ע שכבר הזכירם בספר המצוות שלו אלא כאן די לו להזכיר הרמז שבא בפסוק דרך כלל שנבדיל בסימני הבע"ח כולם וכן הוא האמת דפסוק דלהבדיל וכו' קאי לכל האמור בפרשה לעיל מניה ולכוונה זו הקדים המאוחר שהרי פסוק דוהבדלתם הוא בסוף פרשת קדושים ופסוק דלהבדיל הוא בפרשת שמיני קודם לו הרבה להורות לנו שאין כוונתו לעיקר העשה אלא לגלויי מילתא בעלמא ודוק כי נראה לענ"ד מוכרח ונכון והמדקדק מדברי הרב המגיד ז"ל יראה שכן הבין גם הוא בפשיטות ועל פי זה תתורץ גם קושית הרב ב"י יו"ד סי' ע"ט בדברי רבינו ועיין בדרישה שם ועיין עוד להכנה"ג בהגהת הב"י אות ד'.
+**לכך** נראה דודאי אין כוונתו כאן להזכיר הפסוקים העיקרים שמורים על המ"ע שכבר הזכירם בספר המצוות שלו אלא כאן די לו להזכיר הרמז שבא בפסוק דרך כלל שנבדיל בסימני הבע"ח כולם וכן הוא האמת דפסוק דלהבדיל וכו' קאי לכל האמור בפרשה לעיל מניה ולכוונה זו הקדים המאוחר שהרי פסוק דוהבדלתם הוא בסוף פרשת קדושים ופסוק דלהבדיל הוא בפרשת שמיני קודם לו הרבה להורות לנו שאין כוונתו לעיקר העשה אלא לגלויי מילתא בעלמא ודוק כי נראה לענ"ד מוכרח ונכון והמדקדק מדברי הרב המגיד ז"ל יראה שכן הבין גם הוא בפשיטות ועל פי זה תתורץ גם קושית הרב ב"י יו"ד סי' ע"ט בדברי רבינו ועיין בדרישה שם ועיין עוד להכנה"ג בהגהת הב"י אות ד'.
 
 
 
@@ -40843,7 +40664,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/1:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/1:4:2)
 
 
-**ואחרי**המחילה הראויה דינו של הרב בעל הלבוש קיים ומבואר מההיא דאמרינן התם אמר רבה בר בר חנה אמר ר' יוחנן ראה חזיר שכרוך אחר רחל פטורה מן הבכורה ואסור באכילה עד יבא מורה צדק וכו' מספקא ליה אי סבר ר' שמעון בן גמליאל יולדת מרחמת או אינה מרחמת ופירש"י יולדת מרחמת האי אסור באכילה ולענין בכורה מפטר משום דאי הוה דידה שפיר ואי לאו דידה הו"ל אחרינא ובאכילה אסור דאיכא למימר ולד אחרינא הו"ל ומת ורחמתיה להאי או אינה מרחמת ומותר באכילה דודאי דידה הוא עכ"ל. הרי מבואר דהספק בטמא שכרוך אחר טהור אינו משום שהוא טמא כלומר דחיישינן ליה מצד עצמו אלא הספק נולד לנו מצד אמו אם רחמא דלאו דידה או לאו וכיון שכן כך לי טמא שכרוך אחר הטהור כטהור שכרוך אחר הטמא דחד טעמא הוא דלעולם מספקינן ביה אי מרחמא דלאו דידה או לאו שספק זה נופל בין בטמא שכרוך אחר הטהור או איפכא וא"א בעולם לבא בסלקא דעתך שיהיה מותר באכילה כיון דאפשר דלא מרחמא אלא דידה ואז בנה הוא ודאי ותו דטפי יש לדון בטהורה שכרוך אחר טמאה דודאי בנה הוא מטמאה אחר טהורה דמסתברא דטפי מרחמא טהורה מטמאה ובפרק מפנין (שבת דף קכ"ח) אמרינן דטמאה לא מרחקה ואי מרחקה תו לא מקרבא משא"כ בטהורה דאף דמרחקה הדר מקרבא כדאיתא התם וא"כ טפי מחייב השכל בטהורה שכרוך אחר טמאה דודאי בנה הוא דהא אין דרכה לרחם מטמאה שכרוך אחר הטהורה דדרכה לרחם ואפשר דלאו בנה הוא ואף דהתם בבנה דוקא קאמר מ"מ דוק מינה ואוקי באתרין.
+**ואחרי** המחילה הראויה דינו של הרב בעל הלבוש קיים ומבואר מההיא דאמרינן התם אמר רבה בר בר חנה אמר ר' יוחנן ראה חזיר שכרוך אחר רחל פטורה מן הבכורה ואסור באכילה עד יבא מורה צדק וכו' מספקא ליה אי סבר ר' שמעון בן גמליאל יולדת מרחמת או אינה מרחמת ופירש"י יולדת מרחמת האי אסור באכילה ולענין בכורה מפטר משום דאי הוה דידה שפיר ואי לאו דידה הו"ל אחרינא ובאכילה אסור דאיכא למימר ולד אחרינא הו"ל ומת ורחמתיה להאי או אינה מרחמת ומותר באכילה דודאי דידה הוא עכ"ל. הרי מבואר דהספק בטמא שכרוך אחר טהור אינו משום שהוא טמא כלומר דחיישינן ליה מצד עצמו אלא הספק נולד לנו מצד אמו אם רחמא דלאו דידה או לאו וכיון שכן כך לי טמא שכרוך אחר הטהור כטהור שכרוך אחר הטמא דחד טעמא הוא דלעולם מספקינן ביה אי מרחמא דלאו דידה או לאו שספק זה נופל בין בטמא שכרוך אחר הטהור או איפכא וא"א בעולם לבא בסלקא דעתך שיהיה מותר באכילה כיון דאפשר דלא מרחמא אלא דידה ואז בנה הוא ודאי ותו דטפי יש לדון בטהורה שכרוך אחר טמאה דודאי בנה הוא מטמאה אחר טהורה דמסתברא דטפי מרחמא טהורה מטמאה ובפרק מפנין (שבת דף קכ"ח) אמרינן דטמאה לא מרחקה ואי מרחקה תו לא מקרבא משא"כ בטהורה דאף דמרחקה הדר מקרבא כדאיתא התם וא"כ טפי מחייב השכל בטהורה שכרוך אחר טמאה דודאי בנה הוא דהא אין דרכה לרחם מטמאה שכרוך אחר הטהורה דדרכה לרחם ואפשר דלאו בנה הוא ואף דהתם בבנה דוקא קאמר מ"מ דוק מינה ואוקי באתרין.
 
 
 
@@ -40862,7 +40683,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/1:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/1:5:2)
 
 
-**והנה**פשטן של דברים דר' נחמן קאי לדברי ר' ששת ור' פפא דחד קאמר שמצאו בבית הרעי וחד אמר שמצאו בבית הבליעה ולאפוקי בית הרחם ואתא ר"נ למימר דגם בבית הרחם כשמצאו שלם דהיינו גדול אי הוה עוברו לא הוה משתהי ברחם כולי האי ורב אשי השמיענו חדוש אחר דהגם שאינו שלם כיון דרוב דגים במינן הוא דמשריצין אמרינן דבלעו ולהכי אף שנמצא בבית הרחם שרי וזה מדוייק טפי מדברי רש"י ג"כ שפירש בדרב אשי שנמצא בתוכו וכו' ופשיטא שאין כוונתו אלא בבית הרחם דבית הבליעה ובית הרעי כו"ע מודו בה דכמונח בקופסא דמי ותו מדכתב רש"י ז"ל דזה השריץ מין אחר הרי דבמקום השרצה קאמר דהיינו בית הרחם וא"ת אם איתא דבלעו מהיכן בא לבית הרחם י"ל או עפ"י מה שאמרו ז"ל דאוכל ממה שאמו אוכלת וכו' דמשמע שדרך איזה נקב הוא שניזון דרך הבני מעים וא"כ גבי דג נמי אפשר שאחר שבלעו יצא מהבני מעים ובא לו לבית הרחם או אפשר שנקב הבני מעים ויצא לו ובא לבית הרחם ע"י איזה מכה שהיתה באותו מקום אי נמי י"ל שלא בלעו דרך פיו אלא בית הרחם עצמו מבחוץ נכנס ובא לו ואין זה פלא דבדגים גדולים יתכן בשופי או נאמר שסוד ה' ליראיו והם ז"ל היו יודעים שאפשר לדג הבולע לבא בליעתו לבית הרחם ומדוייק טפי לפ"ז לשון התורת כהנים שהביא הרא"ש ז"ל דתניא גבי דגים תאכלו לרבות הטהור שבמעי הטמא יכול אף הטמא שבמעי הטהור ת"ל אותם וכו' ואי אמרת בשלמא דהנמצא דרך בית הרחם קאמר ומטעמא דרב אשי תינח דאצטריך קרא לרבויי וכו' אלא א"א דבבית הרעי או בית הבליעה קאמר למאי אצטריך רבויא דקרא הרי כיון שנמצא במקומות אלו תו ליכא למיחש למידי וכמונח בקופסא דמי ולמאי אצטריך רבויא.
+**והנה** פשטן של דברים דר' נחמן קאי לדברי ר' ששת ור' פפא דחד קאמר שמצאו בבית הרעי וחד אמר שמצאו בבית הבליעה ולאפוקי בית הרחם ואתא ר"נ למימר דגם בבית הרחם כשמצאו שלם דהיינו גדול אי הוה עוברו לא הוה משתהי ברחם כולי האי ורב אשי השמיענו חדוש אחר דהגם שאינו שלם כיון דרוב דגים במינן הוא דמשריצין אמרינן דבלעו ולהכי אף שנמצא בבית הרחם שרי וזה מדוייק טפי מדברי רש"י ג"כ שפירש בדרב אשי שנמצא בתוכו וכו' ופשיטא שאין כוונתו אלא בבית הרחם דבית הבליעה ובית הרעי כו"ע מודו בה דכמונח בקופסא דמי ותו מדכתב רש"י ז"ל דזה השריץ מין אחר הרי דבמקום השרצה קאמר דהיינו בית הרחם וא"ת אם איתא דבלעו מהיכן בא לבית הרחם י"ל או עפ"י מה שאמרו ז"ל דאוכל ממה שאמו אוכלת וכו' דמשמע שדרך איזה נקב הוא שניזון דרך הבני מעים וא"כ גבי דג נמי אפשר שאחר שבלעו יצא מהבני מעים ובא לו לבית הרחם או אפשר שנקב הבני מעים ויצא לו ובא לבית הרחם ע"י איזה מכה שהיתה באותו מקום אי נמי י"ל שלא בלעו דרך פיו אלא בית הרחם עצמו מבחוץ נכנס ובא לו ואין זה פלא דבדגים גדולים יתכן בשופי או נאמר שסוד ה' ליראיו והם ז"ל היו יודעים שאפשר לדג הבולע לבא בליעתו לבית הרחם ומדוייק טפי לפ"ז לשון התורת כהנים שהביא הרא"ש ז"ל דתניא גבי דגים תאכלו לרבות הטהור שבמעי הטמא יכול אף הטמא שבמעי הטהור ת"ל אותם וכו' ואי אמרת בשלמא דהנמצא דרך בית הרחם קאמר ומטעמא דרב אשי תינח דאצטריך קרא לרבויי וכו' אלא א"א דבבית הרעי או בית הבליעה קאמר למאי אצטריך רבויא דקרא הרי כיון שנמצא במקומות אלו תו ליכא למיחש למידי וכמונח בקופסא דמי ולמאי אצטריך רבויא.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 1:5:3
@@ -40870,7 +40691,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/1:5:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/1:5:3)
 
 
-**ואין**להקשות אם איתא תקשה למתניתין למ"ד דוקא בנמצא דרך הרעי או דרך בית הבליעה מאי קמ"ל די"ל דאצטריך לאשמועינן דדוקא בכי הא הוא דשרי דבאמת קושיא זו איתא בעינה לרב ששת ורב פפא דמוקמינן למתניתין בראינו שבלעו ואי אשתכח בבית הרעי או בבית הבליעה מהיכא תיסק אדעתין לאוסרו הלא כיון שראינו להדיא שבלעו ושם נמצא הרי הוא כמונח בקופסא אלא ודאי דלא אתא אלא לאפוקי נמצא במקום אחר אלא דלרב ששת דאסר מי רגלים של חמור י"ל עוד דאתא לאשמועינן [דלא] דמי דהתם מתמצים המים מהגוף וכו' וכמ"ש התוס' והרא"ש ז"ל ואיך שיהיה פשטן של דברים מוכיחים דבנמצא אף בבית הרחם קאמר ומטעמא דרב אשי ולהכי סתם רבינו וכתב שנמצא במעי וכו' ולא חילק במקומות כלל.
+**ואין** להקשות אם איתא תקשה למתניתין למ"ד דוקא בנמצא דרך הרעי או דרך בית הבליעה מאי קמ"ל די"ל דאצטריך לאשמועינן דדוקא בכי הא הוא דשרי דבאמת קושיא זו איתא בעינה לרב ששת ורב פפא דמוקמינן למתניתין בראינו שבלעו ואי אשתכח בבית הרעי או בבית הבליעה מהיכא תיסק אדעתין לאוסרו הלא כיון שראינו להדיא שבלעו ושם נמצא הרי הוא כמונח בקופסא אלא ודאי דלא אתא אלא לאפוקי נמצא במקום אחר אלא דלרב ששת דאסר מי רגלים של חמור י"ל עוד דאתא לאשמועינן [דלא] דמי דהתם מתמצים המים מהגוף וכו' וכמ"ש התוס' והרא"ש ז"ל ואיך שיהיה פשטן של דברים מוכיחים דבנמצא אף בבית הרחם קאמר ומטעמא דרב אשי ולהכי סתם רבינו וכתב שנמצא במעי וכו' ולא חילק במקומות כלל.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 1:5:4
@@ -40878,7 +40699,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/1:5:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/1:5:4)
 
 
-**אלא**שראיתי להרא"ש ז"ל שם שסיים וז"ל ואסיקנא אמר ר' אשי אימור רוב דגים במינן משריצין וכו' ומכאן מתירים הרינג'ש הנמצאים במעי דג גדול הנקרא בלוצ"ה אע"ג דלא חזינן דבלע וגם אין ידוע אם נמצא דרך בית הרעי או בית הבליעה ע"כ. ודבריו מגומגמים דמשמע שאם נמצא דרך בית הרעי או בית הבליעה אסור שכן הוא משפט הלשון דהגם דאין ידוע אם נמצא בדרך זה והוא מותר או נמצא בדרך זה והוא אסור אכן י"ל דכוונתו כלפי מ"ש תחילה דהלכתא כרב אשי וכו' ולא חיישינן לדר' ששת ור' פפא דבעו שנמצאו בבית הרעי או בבית הבליעה ולכך מתירים זה הדג דהגם דאין ידוע וכו' וכלומר דאפשר נמי שנמצאו במקום אחר כגון בבית הרחם ואפ"ה מותרים ונקט הך לישנא להוכיח דלית הלכתא כהנהו אמוראי וע"פ דבריו נמשך הטור בנו ביו"ד סוף סימן פ"ג שכתב וז"ל דג טמא שבלע דג טהור בין שנמצא במעיו בין שיוצא לחוץ מותר אפילו לא ראינו שבלעו ובכל ענין שנמצא בו בין נמצא דרך בית הרעי בין נמצא דרך בית הבליעה וכו' ע"כ אלא ששינה דברי אביו ז"ל וגם כפל לשונו ללא צורך לכאורה וראיתי להפוסקים ז"ל שנחלקו בכוונתו. דהפרישה ז"ל כתב דס"ל להטור דאף לרב אשי לא שרי ביוצא דרך הרחם אלא כשראינו שבלעו (וזה היפך דברי רש"י ז"ל) אבל לא ראינו שבלעו בבית הריעי ובבית הבליעה מותר אבל בבית הרחם אסור דחיישינן למיעוט וכו' ע"כ וגם לפי דבריו עדין דברי הטור מגומגמים הרבה והרב כנה"ג שם ביאר דברי הטור דלרב אשי אפילו לא בלע בפנינו ונמצא בבית הרחם טהור וכ"ש בנמצא דרך בית הריעי או בית הבליעה וכו' עיי"ש וגם הוא לא יישב הדברים וכבר נרגש הוא עצמו בדבר עיי"ש.
+**אלא** שראיתי להרא"ש ז"ל שם שסיים וז"ל ואסיקנא אמר ר' אשי אימור רוב דגים במינן משריצין וכו' ומכאן מתירים הרינג'ש הנמצאים במעי דג גדול הנקרא בלוצ"ה אע"ג דלא חזינן דבלע וגם אין ידוע אם נמצא דרך בית הרעי או בית הבליעה ע"כ. ודבריו מגומגמים דמשמע שאם נמצא דרך בית הרעי או בית הבליעה אסור שכן הוא משפט הלשון דהגם דאין ידוע אם נמצא בדרך זה והוא מותר או נמצא בדרך זה והוא אסור אכן י"ל דכוונתו כלפי מ"ש תחילה דהלכתא כרב אשי וכו' ולא חיישינן לדר' ששת ור' פפא דבעו שנמצאו בבית הרעי או בבית הבליעה ולכך מתירים זה הדג דהגם דאין ידוע וכו' וכלומר דאפשר נמי שנמצאו במקום אחר כגון בבית הרחם ואפ"ה מותרים ונקט הך לישנא להוכיח דלית הלכתא כהנהו אמוראי וע"פ דבריו נמשך הטור בנו ביו"ד סוף סימן פ"ג שכתב וז"ל דג טמא שבלע דג טהור בין שנמצא במעיו בין שיוצא לחוץ מותר אפילו לא ראינו שבלעו ובכל ענין שנמצא בו בין נמצא דרך בית הרעי בין נמצא דרך בית הבליעה וכו' ע"כ אלא ששינה דברי אביו ז"ל וגם כפל לשונו ללא צורך לכאורה וראיתי להפוסקים ז"ל שנחלקו בכוונתו. דהפרישה ז"ל כתב דס"ל להטור דאף לרב אשי לא שרי ביוצא דרך הרחם אלא כשראינו שבלעו (וזה היפך דברי רש"י ז"ל) אבל לא ראינו שבלעו בבית הריעי ובבית הבליעה מותר אבל בבית הרחם אסור דחיישינן למיעוט וכו' ע"כ וגם לפי דבריו עדין דברי הטור מגומגמים הרבה והרב כנה"ג שם ביאר דברי הטור דלרב אשי אפילו לא בלע בפנינו ונמצא בבית הרחם טהור וכ"ש בנמצא דרך בית הריעי או בית הבליעה וכו' עיי"ש וגם הוא לא יישב הדברים וכבר נרגש הוא עצמו בדבר עיי"ש.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 1:5:5
@@ -40886,7 +40707,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/1:5:5](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/1:5:5)
 
 
-**והרב**ב"י בשלחנו הטהור פסק דבין נמצא דרך בית הרעי בין דרך בית הבליעה שרי נמשך אחר דברי הטור ז"ל והט"ז שם נראה קצת מדבריו שהבין דאם נמצא בבית הרחם אסור דחיישינן למיעוטא ואם זאת היתה כוונתו קשה טובא חדא דהוא ז"ל הביא שם דברי רש"י ונסתייע מדבריו ולרש"י מבואר דלרב אשי אף אם נמצא בבית הריעי שרי דאחרי רבים אמרה תורה ואין לנו לחוש להמיעוט כיון דאפשר שבלעו אף רש"י ז"ל כתב שנמצא בתוכו וכו' וזה השריץ מין אחר וכו' דזה מורה דבבית הרחם קאמר כנ"ל ותו דאם איתא הו"ל להרב ב"י לכתוב בקיצור דאם נמצא בבית הרחם אסור דמינה נלמוד דבכל שאר המקומות מותר אמנם הש"ך ז"ל פירש שם דכוונת הרב ב"י דבין בבית הרחם בין בבית הבליעה בין בדרך הריעי קאמר דשרי וכו' ע"כ וכתב עליו הפר"ח ז"ל דטעות הוא דכד ניים ושכיב אמרה דאי בלעו מי הביאו לבית הרחם ושמעתתא כולה לא איירי אלא כשאין ידוע היכן היה וכו' ע"כ. וכבר כתבנו דרך מבוא הבליעה לבית הרחם כנ"ל וחס לן לשווייה הרש"ך והפרישה והרב כנה"ג והרב ב"ח ז"ל טועים בדבר זה גם מ"ש הפר"ח דכולא שמעתתא לא איירי אלא כשאין ידוע היכן היה תמהתי על המראה דלישנא דנמצא בתוכו שכתב רש"י מנגדו ודאי וכיון שהם ז"ל נמשכו אחר פירוש רש"י איך יקראו טועים חלילה וחס מלבד דלישנא דנמצא בבית הריעי ובבית הבליעה דקאמרו רב ששת ורב פפא בתוכו דוקא משמע והיכי כתב הרב דכולא שמעתתא לא איירי אלא כשאין ידוע היכן היה סוף דבר הדברים מוכיחים כמ"ש ולזה נוטים להדיא דברי רבינו כנ"ל.
+**והרב** ב"י בשלחנו הטהור פסק דבין נמצא דרך בית הרעי בין דרך בית הבליעה שרי נמשך אחר דברי הטור ז"ל והט"ז שם נראה קצת מדבריו שהבין דאם נמצא בבית הרחם אסור דחיישינן למיעוטא ואם זאת היתה כוונתו קשה טובא חדא דהוא ז"ל הביא שם דברי רש"י ונסתייע מדבריו ולרש"י מבואר דלרב אשי אף אם נמצא בבית הריעי שרי דאחרי רבים אמרה תורה ואין לנו לחוש להמיעוט כיון דאפשר שבלעו אף רש"י ז"ל כתב שנמצא בתוכו וכו' וזה השריץ מין אחר וכו' דזה מורה דבבית הרחם קאמר כנ"ל ותו דאם איתא הו"ל להרב ב"י לכתוב בקיצור דאם נמצא בבית הרחם אסור דמינה נלמוד דבכל שאר המקומות מותר אמנם הש"ך ז"ל פירש שם דכוונת הרב ב"י דבין בבית הרחם בין בבית הבליעה בין בדרך הריעי קאמר דשרי וכו' ע"כ וכתב עליו הפר"ח ז"ל דטעות הוא דכד ניים ושכיב אמרה דאי בלעו מי הביאו לבית הרחם ושמעתתא כולה לא איירי אלא כשאין ידוע היכן היה וכו' ע"כ. וכבר כתבנו דרך מבוא הבליעה לבית הרחם כנ"ל וחס לן לשווייה הרש"ך והפרישה והרב כנה"ג והרב ב"ח ז"ל טועים בדבר זה גם מ"ש הפר"ח דכולא שמעתתא לא איירי אלא כשאין ידוע היכן היה תמהתי על המראה דלישנא דנמצא בתוכו שכתב רש"י מנגדו ודאי וכיון שהם ז"ל נמשכו אחר פירוש רש"י איך יקראו טועים חלילה וחס מלבד דלישנא דנמצא בבית הריעי ובבית הבליעה דקאמרו רב ששת ורב פפא בתוכו דוקא משמע והיכי כתב הרב דכולא שמעתתא לא איירי אלא כשאין ידוע היכן היה סוף דבר הדברים מוכיחים כמ"ש ולזה נוטים להדיא דברי רבינו כנ"ל.
 
 
 
@@ -40938,7 +40759,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/1:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/1:14:2)
 
 
-**מעתה**יש לנו לדקדק למה השמיט רבינו דין הסנונית דאפליגו בה ר' אליעזר ורבנן ונראה דרבינו ס"ל כאמימר דאמר דלרבנן כולהו שרו אלא דבמאי דפסק כר"א ליתא אלא כמר זוטרא דפסק כרבנן והכי מסתברא דרבנן רבים נינהו ועוד דר"א שמותי הוא כמבואר ומלבד זה כיון דרב יהודה קאמר התם דסנונית לבנה שנחלקו בה ר"א ורבנן כשר לטהרת מצורע משמע להדיא דפסק כרבנן והכי מסתברא וכן נראה פסקו של הרי"ף ז"ל ועיין למרן ומהר"ם בן חביב סימן ק"ה דבמ"ש נראה לענ"ד נכון בקיצור ודע דתניא התם דף ס"ג ת"ר עורב זה עורב את כל עורב להביא עורב העמקי למינו להביא עורב הבא בראשי יונים וכו' ופי' שם עורב העמקי חיוורא וכן הוא אומר ומראהו עמוק מן העור והבא בראש יונים דדמי רישיה לדיונה ע"כ ורבינו השמיטו משום דס"ל דנכלל בשם עורב כיון ששמו עורב דומיא דעיזי דבאלה ועיזי דכרכוי שלא הזכירם לעיל דין ח' משום דכיון ששמו עז נכלל במין עז וכמ"ש שם.
+**מעתה** יש לנו לדקדק למה השמיט רבינו דין הסנונית דאפליגו בה ר' אליעזר ורבנן ונראה דרבינו ס"ל כאמימר דאמר דלרבנן כולהו שרו אלא דבמאי דפסק כר"א ליתא אלא כמר זוטרא דפסק כרבנן והכי מסתברא דרבנן רבים נינהו ועוד דר"א שמותי הוא כמבואר ומלבד זה כיון דרב יהודה קאמר התם דסנונית לבנה שנחלקו בה ר"א ורבנן כשר לטהרת מצורע משמע להדיא דפסק כרבנן והכי מסתברא וכן נראה פסקו של הרי"ף ז"ל ועיין למרן ומהר"ם בן חביב סימן ק"ה דבמ"ש נראה לענ"ד נכון בקיצור ודע דתניא התם דף ס"ג ת"ר עורב זה עורב את כל עורב להביא עורב העמקי למינו להביא עורב הבא בראשי יונים וכו' ופי' שם עורב העמקי חיוורא וכן הוא אומר ומראהו עמוק מן העור והבא בראש יונים דדמי רישיה לדיונה ע"כ ורבינו השמיטו משום דס"ל דנכלל בשם עורב כיון ששמו עורב דומיא דעיזי דבאלה ועיזי דכרכוי שלא הזכירם לעיל דין ח' משום דכיון ששמו עז נכלל במין עז וכמ"ש שם.
 
 
 
@@ -41023,7 +40844,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:1:2)
 
 
-**וראיתי**להרב גופי הלכות שתירץ דשאני הכא דבכלל גמל וחזיר בהמה טמאה דהא אין בה שום סימן טהרה ע"כ ולתירוץ זה קשה דא"כ אמאי אצטריך העשה כלל ואפי' גוף הק"ו כיון דבכלל מאתים מנה עוד תירץ הרב ז"ל דשאני הכא דהעשה הוא בלשון מיותר דאותה תאכלו משא"כ ההיא דבאש ישרף דאצטריך לגופיה וגם זה דוחק דמה לי ועוד דהרב המגיד ז"ל סתמא קאמר והנה עיקר התירוץ הראשון היא דעת הרמב"ן ז"ל פרשת שמיני שחלק על הספרי דמשמע מיניה דבהא מזהירין מן הדין (ומשמע דמכח העשה קאמר) וכתב עליו שהוא היפך הדין דקי"ל אין מזהירין מן הדין אלא עיקר הטעם הוא דכי אסר רחמנא גמל וחזיר ושפן וארנבת דיש בם חד סימן טומאה יש בכללם שאר בהמות טמאות ע"כ ולדידיה קשה דא"כ יתורא דאותה תאכלו למאי אצטריך אם לא שנאמר דליתן עשה על הלא תעשה קאמר ודו"ק. והנה רבינו בספר המצוות לאוין קע"ב הביא לשון הספרי כולו ושוב כתב דאין זה ק"ו לענין דאין מזהירין מן הדין דזה הק"ו אינו אלא גילוי מילתא בעלמא כמ"ש גבי בתו מאנוסתו וכו' ע"כ. והכוונה מבוארת במ"ש דבכלל חזיר וגמל וכו' יש ג"כ כל שאר בהמות טמאות ומכאן אתה למד שלא הבין הספרי כמ"ש הרה"מ ז"ל דהוי מפני העשה וכו' אלא משום גילוי מילתא בעלמא ולהרה"מ י"ל שכיון שבידו החזקה הביא הספרי סתם משמע דמפני העשה בעלמא קאמר והכי מסתברא טפי שלא תקשה יתורא דאותה תאכלו כנ"ל.
+**וראיתי** להרב גופי הלכות שתירץ דשאני הכא דבכלל גמל וחזיר בהמה טמאה דהא אין בה שום סימן טהרה ע"כ ולתירוץ זה קשה דא"כ אמאי אצטריך העשה כלל ואפי' גוף הק"ו כיון דבכלל מאתים מנה עוד תירץ הרב ז"ל דשאני הכא דהעשה הוא בלשון מיותר דאותה תאכלו משא"כ ההיא דבאש ישרף דאצטריך לגופיה וגם זה דוחק דמה לי ועוד דהרב המגיד ז"ל סתמא קאמר והנה עיקר התירוץ הראשון היא דעת הרמב"ן ז"ל פרשת שמיני שחלק על הספרי דמשמע מיניה דבהא מזהירין מן הדין (ומשמע דמכח העשה קאמר) וכתב עליו שהוא היפך הדין דקי"ל אין מזהירין מן הדין אלא עיקר הטעם הוא דכי אסר רחמנא גמל וחזיר ושפן וארנבת דיש בם חד סימן טומאה יש בכללם שאר בהמות טמאות ע"כ ולדידיה קשה דא"כ יתורא דאותה תאכלו למאי אצטריך אם לא שנאמר דליתן עשה על הלא תעשה קאמר ודו"ק. והנה רבינו בספר המצוות לאוין קע"ב הביא לשון הספרי כולו ושוב כתב דאין זה ק"ו לענין דאין מזהירין מן הדין דזה הק"ו אינו אלא גילוי מילתא בעלמא כמ"ש גבי בתו מאנוסתו וכו' ע"כ. והכוונה מבוארת במ"ש דבכלל חזיר וגמל וכו' יש ג"כ כל שאר בהמות טמאות ומכאן אתה למד שלא הבין הספרי כמ"ש הרה"מ ז"ל דהוי מפני העשה וכו' אלא משום גילוי מילתא בעלמא ולהרה"מ י"ל שכיון שבידו החזקה הביא הספרי סתם משמע דמפני העשה בעלמא קאמר והכי מסתברא טפי שלא תקשה יתורא דאותה תאכלו כנ"ל.
 
 
 
@@ -41053,7 +40874,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:5:2)
 
 
-**ובס'**לחם יהודה נר"ו תירץ דה"ה נמי דגם בחגב עובר בעשה אלא לפי שאין הלאו מפורש בחגב דהוא בכלל שרץ העוף לכך לא הזכיר בו העשה וסמך על מ"ש בפתיחת ההלכות ע"כ וגם עם כל זה הלחץ אכתי קשה דלמה הזכיר רבינו בדין הקודם הא למדת שכל האוכל דג טמא או בהמה וחיה או עוף טמא ביטל מצות עשה ועבר על לא תעשה ושוב הזכיר דין החגב וכיון דגם החגב בכללם הו"ל להזכיר זה הלשון אחר כולן ולומר הא למדת וכו' וצ"ע טובא. גם מה שעלה בדעת הרב לחם יהודה לחלוק על הרב המגיד שכתב בריש פ"א שדין הבדיקה שכתב רבינו התכלית הוא על האכילה וכו' וכתב עליו שכפי הנראה מדברי רבינו בספר המצוות עשין קמ"ט וקנ"ב הוא שעל הבדיקה לחודה קאמר וכו' ע"כ קשה דאיך לא ראה מ"ש שם בעשין קנ"א העשה של הבדיקה בחגבים מפסוק דאת אלה מהם תאכלו הרי דבאכילה קאמר וכדברי הרה"מ ממש גם בס' [ר' דוד] עראמה ז"ל ראיתי שכתב דמדכתב רבינו הרי הוא בכלל שרץ העוף נתכוון להעשה כי סמך על מ"ש אצל העוף ומינה לכל כללות וכו' ע"כ וגם זה דוחק גמור כמבואר.
+**ובס'** לחם יהודה נר"ו תירץ דה"ה נמי דגם בחגב עובר בעשה אלא לפי שאין הלאו מפורש בחגב דהוא בכלל שרץ העוף לכך לא הזכיר בו העשה וסמך על מ"ש בפתיחת ההלכות ע"כ וגם עם כל זה הלחץ אכתי קשה דלמה הזכיר רבינו בדין הקודם הא למדת שכל האוכל דג טמא או בהמה וחיה או עוף טמא ביטל מצות עשה ועבר על לא תעשה ושוב הזכיר דין החגב וכיון דגם החגב בכללם הו"ל להזכיר זה הלשון אחר כולן ולומר הא למדת וכו' וצ"ע טובא. גם מה שעלה בדעת הרב לחם יהודה לחלוק על הרב המגיד שכתב בריש פ"א שדין הבדיקה שכתב רבינו התכלית הוא על האכילה וכו' וכתב עליו שכפי הנראה מדברי רבינו בספר המצוות עשין קמ"ט וקנ"ב הוא שעל הבדיקה לחודה קאמר וכו' ע"כ קשה דאיך לא ראה מ"ש שם בעשין קנ"א העשה של הבדיקה בחגבים מפסוק דאת אלה מהם תאכלו הרי דבאכילה קאמר וכדברי הרה"מ ממש גם בס' [ר' דוד] עראמה ז"ל ראיתי שכתב דמדכתב רבינו הרי הוא בכלל שרץ העוף נתכוון להעשה כי סמך על מ"ש אצל העוף ומינה לכל כללות וכו' ע"כ וגם זה דוחק גמור כמבואר.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 2:5:3
@@ -41061,7 +40882,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:5:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:5:3)
 
 
-**והנה**בספרי הובא בילקוט פרשת ראה איתא כל עוף טהור תאכלו מצות עשה כל שרץ העוף טמא הוא לכם מצות לא תעשה ר' שמעון אומר כל עוף טהור תאכלו אלו חגבים טהורים כל שרץ העוף טמא הוא לכם אלו חגבים טמאים ע"כ ואיכא למידק דבמאי פליגי דהא קרא דכל עוף טהור כתיב אחר קרא דכל שרץ העוף א"כ ודאי דעליה קאי ותו דבעוף טמא הא כתיב לעיל כל צפור טהורה תאכלו דדרשינן מיניה העשה לעוף טמא א"כ בהכרח קרא דכל עוף טהור לחגבים הוא דאתא אלא ודאי צ"ל דלת"ק כל עוף טהור קאי אכל מין שרץ עוף טמא דעובר בעשה ור"ש פליג וס"ל דלא קאי אלא אחגבים דוקא דאיתנהו ג"כ בשרץ העוף וקראי לא קיימי אלא אחגבים דוקא ונראה דהכרח ר"ש מדכתיב בפרשת שמיני אך את זה תאכלו מכל שרץ העוף ההולך על ארבע וכו' את אלה מהם תאכלו את הארבה למינו וכו' הרי דקרי לארבה לחוד ר"ל למין זה שרץ העוף אבל בשאר שרץ העוף שאינו מין חגב כגון זבובים ויתושים וכיוצא לדעת ר"ש אין כאן העשה אלא לאו גרידא שכתוב בשמיני כל שרץ העוף ההולך על ארבע שקץ הוא לכם ובהא הוא דפליג את"ק דאל"כ במאי פליגי ומדברי הרב המגיד נראה שרבינו פוסק כר"ש שהרי כתב חגב טמא הרי הוא וכו' בספרי כל שרץ העוף אלו חגבים טמאים ע"כ.
+**והנה** בספרי הובא בילקוט פרשת ראה איתא כל עוף טהור תאכלו מצות עשה כל שרץ העוף טמא הוא לכם מצות לא תעשה ר' שמעון אומר כל עוף טהור תאכלו אלו חגבים טהורים כל שרץ העוף טמא הוא לכם אלו חגבים טמאים ע"כ ואיכא למידק דבמאי פליגי דהא קרא דכל עוף טהור כתיב אחר קרא דכל שרץ העוף א"כ ודאי דעליה קאי ותו דבעוף טמא הא כתיב לעיל כל צפור טהורה תאכלו דדרשינן מיניה העשה לעוף טמא א"כ בהכרח קרא דכל עוף טהור לחגבים הוא דאתא אלא ודאי צ"ל דלת"ק כל עוף טהור קאי אכל מין שרץ עוף טמא דעובר בעשה ור"ש פליג וס"ל דלא קאי אלא אחגבים דוקא דאיתנהו ג"כ בשרץ העוף וקראי לא קיימי אלא אחגבים דוקא ונראה דהכרח ר"ש מדכתיב בפרשת שמיני אך את זה תאכלו מכל שרץ העוף ההולך על ארבע וכו' את אלה מהם תאכלו את הארבה למינו וכו' הרי דקרי לארבה לחוד ר"ל למין זה שרץ העוף אבל בשאר שרץ העוף שאינו מין חגב כגון זבובים ויתושים וכיוצא לדעת ר"ש אין כאן העשה אלא לאו גרידא שכתוב בשמיני כל שרץ העוף ההולך על ארבע שקץ הוא לכם ובהא הוא דפליג את"ק דאל"כ במאי פליגי ומדברי הרב המגיד נראה שרבינו פוסק כר"ש שהרי כתב חגב טמא הרי הוא וכו' בספרי כל שרץ העוף אלו חגבים טמאים ע"כ.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 2:5:4
@@ -41069,7 +40890,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:5:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:5:4)
 
 
-**ומ"ש**הרב המגיד עוד ואיזהו שרץ העוף וכו' (מלתא לחודה ותופס דברי רבינו שסיים ואיזהו שרץ העוף וכו') (כלומר דאף דהך קרא דכל שרץ העוף) הכתוב בפרשת ראה לא קאי אלא אחגבים מ"מ גם שאר שרצי העוף כגון זבובים ויתושים וכו' נאסרו ודאי דעיקר שרץ העוף נינהו ונאסרו להדיא בפרשת שמיני בשני פסוקים כל שרץ העוף ההולך על ארבע שקץ הוא לכם וכתיב קרא אחרינא התם וכל שרץ העוף אשר לו ארבע רגלים שקץ הוא לכם ולכך לא פי' מידי הרה"מ כי פשוט הוא מעתה רבינו שפסק כר' שמעון משום דקרא מסייע ליה מדכתב כל עוף טהור תאכלו אחר פסוק וכל שרץ העוף וכו' ולא כתב כל שרץ עוף טהור תאכלו שזה מורה דלא קאי אלא אחגבים כלומר ולא לכל שרץ העוף כגון זבובים וכו' ולא רצה להזכיר העשה אפילו בחגבים כי היכי דלא נטעי דגם בשאר שרץ העוף דינא הכי כיון שבפרק זה בדין זה הוכרח להזכיר דין החגבים עם שאר שרץ העוף נזהר בדבריו כדי שלא נטעה וסמך למ"ש בריש פ"א ששם רמז העשה שיש בחגבים לחודייהו ואין לטעות כאמור גם לא רצה לבאר דבחגבים דוקא יש העשה משום דאולי הלכה כת"ק דגם בשאר שרץ העוף יש עשה ולכך כתב הדין בסתם וזו היא כוונתו ויתיישבו ג"כ דברי הרה"מ שכתב בפ"א כנ"ל והרה"מ ז"ל בדין זה שציין מההיא דספרי דכל שרץ העוף היינו חגבים טמאים כלומר שמשם נלמוד כוונת רבינו שלא רצה להזכיר העשה אפילו בחגבים משום שאר שרץ העוף דלא פסיקא ליה.
+**ומ"ש** הרב המגיד עוד ואיזהו שרץ העוף וכו' (מלתא לחודה ותופס דברי רבינו שסיים ואיזהו שרץ העוף וכו') (כלומר דאף דהך קרא דכל שרץ העוף) הכתוב בפרשת ראה לא קאי אלא אחגבים מ"מ גם שאר שרצי העוף כגון זבובים ויתושים וכו' נאסרו ודאי דעיקר שרץ העוף נינהו ונאסרו להדיא בפרשת שמיני בשני פסוקים כל שרץ העוף ההולך על ארבע שקץ הוא לכם וכתיב קרא אחרינא התם וכל שרץ העוף אשר לו ארבע רגלים שקץ הוא לכם ולכך לא פי' מידי הרה"מ כי פשוט הוא מעתה רבינו שפסק כר' שמעון משום דקרא מסייע ליה מדכתב כל עוף טהור תאכלו אחר פסוק וכל שרץ העוף וכו' ולא כתב כל שרץ עוף טהור תאכלו שזה מורה דלא קאי אלא אחגבים כלומר ולא לכל שרץ העוף כגון זבובים וכו' ולא רצה להזכיר העשה אפילו בחגבים כי היכי דלא נטעי דגם בשאר שרץ העוף דינא הכי כיון שבפרק זה בדין זה הוכרח להזכיר דין החגבים עם שאר שרץ העוף נזהר בדבריו כדי שלא נטעה וסמך למ"ש בריש פ"א ששם רמז העשה שיש בחגבים לחודייהו ואין לטעות כאמור גם לא רצה לבאר דבחגבים דוקא יש העשה משום דאולי הלכה כת"ק דגם בשאר שרץ העוף יש עשה ולכך כתב הדין בסתם וזו היא כוונתו ויתיישבו ג"כ דברי הרה"מ שכתב בפ"א כנ"ל והרה"מ ז"ל בדין זה שציין מההיא דספרי דכל שרץ העוף היינו חגבים טמאים כלומר שמשם נלמוד כוונת רבינו שלא רצה להזכיר העשה אפילו בחגבים משום שאר שרץ העוף דלא פסיקא ליה.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 2:5:5
@@ -41077,7 +40898,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:5:5](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:5:5)
 
 
-**ומה**מאד מדוייק לפ"ז דברי קדוש מדבר בספר המצוות שבעשין קנ"א הזכיר העשה בחגבים מפסוק הכתוב בשמיני את אלה מהם תאכלו את הארבה וכו' ובלאוין קע"ה הזכיר הלאו בשרץ העוף מפסוק כל שרץ העוף ולא פרט חגבים כלל אלא ודאי הוא הדבר אשר דברנו כי בהלאו הכלל בכלל אך בעשה אין כאן אלא חגבים דוקא כדעת ר' שמעון בספרי כאמור ומבואר ודו"ק היטב כי הוא כפתור ופרח וכוונת רבינו האמיתית ואין בו נפתל ועיקש שבח להשי"ת. גם הלום ראיתי להסמ"ג שהעתיק כדברי רבינו ומתוך דיוק דבריו מפורש יוצא ע"פ האמור שכוונתו כפי מה שכתבנו דוקא דבעשין נ"ט כתב ארבע מצות עשה יש במאכלות לבדוק בסימני וכו' לבדוק בסימני חגבים וכו' כדברי רבינו בריש פ"א ובלאוין קכ"ז העתיק כל דברי רבינו שבפרק זה והזכיר העשה בבהמה חיה ועוף ודגים וגבי חגבים ג"כ כתב כדברי רבינו ולא הזכיר העשה בהם אך סיים וכבר ביארנו בספר מצות עשה סימני בהמה וחיה ועופות ודגים וחגבים ע"כ. וקשה דלמה אצטריך לאדכורי לן דבר זה הלא כבר ביאר בכולן שם העשה שבהם מלבד הלאו אלא ודאי כמו שכתבנו שלא רצה להזכיר העשה אפילו בחגבים דלא ניטעי דה"ה בשאר שרץ העוף ולכך אחר שכתב הלאו גרידא רמז שכבר הזכיר העשה בבהמה חיה ועוף ודגים וחגבים כלומר דמשם נלמוד דבחגבים ג"כ איכא עשה אלא שכאן לא הזכירו משום לתא דשרץ העוף ודו"ק כי מבואר הוא אמת ויציב.
+**ומה** מאד מדוייק לפ"ז דברי קדוש מדבר בספר המצוות שבעשין קנ"א הזכיר העשה בחגבים מפסוק הכתוב בשמיני את אלה מהם תאכלו את הארבה וכו' ובלאוין קע"ה הזכיר הלאו בשרץ העוף מפסוק כל שרץ העוף ולא פרט חגבים כלל אלא ודאי הוא הדבר אשר דברנו כי בהלאו הכלל בכלל אך בעשה אין כאן אלא חגבים דוקא כדעת ר' שמעון בספרי כאמור ומבואר ודו"ק היטב כי הוא כפתור ופרח וכוונת רבינו האמיתית ואין בו נפתל ועיקש שבח להשי"ת. גם הלום ראיתי להסמ"ג שהעתיק כדברי רבינו ומתוך דיוק דבריו מפורש יוצא ע"פ האמור שכוונתו כפי מה שכתבנו דוקא דבעשין נ"ט כתב ארבע מצות עשה יש במאכלות לבדוק בסימני וכו' לבדוק בסימני חגבים וכו' כדברי רבינו בריש פ"א ובלאוין קכ"ז העתיק כל דברי רבינו שבפרק זה והזכיר העשה בבהמה חיה ועוף ודגים וגבי חגבים ג"כ כתב כדברי רבינו ולא הזכיר העשה בהם אך סיים וכבר ביארנו בספר מצות עשה סימני בהמה וחיה ועופות ודגים וחגבים ע"כ. וקשה דלמה אצטריך לאדכורי לן דבר זה הלא כבר ביאר בכולן שם העשה שבהם מלבד הלאו אלא ודאי כמו שכתבנו שלא רצה להזכיר העשה אפילו בחגבים דלא ניטעי דה"ה בשאר שרץ העוף ולכך אחר שכתב הלאו גרידא רמז שכבר הזכיר העשה בבהמה חיה ועוף ודגים וחגבים כלומר דמשם נלמוד דבחגבים ג"כ איכא עשה אלא שכאן לא הזכירו משום לתא דשרץ העוף ודו"ק כי מבואר הוא אמת ויציב.
 
 
 
@@ -41107,7 +40928,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:9:2)
 
 
-**והנה**ראיתי לרבינו בפי' המשנה והרע"ב והתוס' יו"ט ז"ל שלא הזכירו זה החילוק של כאן בכולו כאן במקצתו כלל אלא פירשו המשנה כצורתה עפ"י דברי רב חנין וזה מורה ודאי דס"ל בפשיטות דזה החילוק ליתיה כלל ואין לנו שום פתח כי אם לומר דס"ל דהך דרשה דהטמאים לאו הלכתא היא אלא כסתם מתניתין דלא הזכירה אלא שרץ ושרץ ודם השרץ שמצטרף לבשרו והכי מסתברא שהרי בתורת כהנים פרשת שמיני כשדרשו זאת הדרשה אמרו להביא שרץ ושרץ שרץ ודם דם בדם וכו' וזה הוי היפך סתם תלמודא דס"ל דאם פירש הדם אין שיעורו בכעדשה אלא בכזית כמ"ש רבינו בדין שאח"ז והתו"כ קתני דם ודם וציין הרב המגיד מההיא דכריתות וכו' וזה ניתן ליאמר ע"פ דברי הרה"מ שאחר שציין דינו של רבינו מההיא דמעילה ובגמרא אמר ר' חנין וכו' כתב ודם שפירש מהם יתבאר בסמוך וכו' ע"כ וקשה דלמאי אצטריך לזה הלא במקומו שהוא אח"ז ציין שהוא מההיא דכריתות וכו' אלא ודאי נראה שכוונתו להשמיענו דמכח זה אידחי הך דהטמאים וכו' ולא נקטינן מהך דרשה אלא מאי דהוי הלכתא דהיינו שרץ ושרץ לחוד דמקרא קמא דוזה לכם הטמא דרשינן שרץ ודם כדאיתא בכריתות ומהך קרא דרשינן שרץ ושרץ ותו לא אי נמי י"ל דהך תיבה דהטמאים כבר נדרשה לדרשות אחרות בחולין דף קכ"ב ת"ר הטמאים לרבות עורותיהם כבשרן וכו' ועוד דרשו שם הטמאים לאסור צירן ורוטבן (עיין להתוס' שם ד"ה למיניהו וכו') ועוד שם דף קכ"ו ת"ר הטמאים לרבות ביצת השרץ וקולית השרץ וכו' זה נראה לענ"ד בכוונת רבינו והנמשכים אחריו ודו"ק.
+**והנה** ראיתי לרבינו בפי' המשנה והרע"ב והתוס' יו"ט ז"ל שלא הזכירו זה החילוק של כאן בכולו כאן במקצתו כלל אלא פירשו המשנה כצורתה עפ"י דברי רב חנין וזה מורה ודאי דס"ל בפשיטות דזה החילוק ליתיה כלל ואין לנו שום פתח כי אם לומר דס"ל דהך דרשה דהטמאים לאו הלכתא היא אלא כסתם מתניתין דלא הזכירה אלא שרץ ושרץ ודם השרץ שמצטרף לבשרו והכי מסתברא שהרי בתורת כהנים פרשת שמיני כשדרשו זאת הדרשה אמרו להביא שרץ ושרץ שרץ ודם דם בדם וכו' וזה הוי היפך סתם תלמודא דס"ל דאם פירש הדם אין שיעורו בכעדשה אלא בכזית כמ"ש רבינו בדין שאח"ז והתו"כ קתני דם ודם וציין הרב המגיד מההיא דכריתות וכו' וזה ניתן ליאמר ע"פ דברי הרה"מ שאחר שציין דינו של רבינו מההיא דמעילה ובגמרא אמר ר' חנין וכו' כתב ודם שפירש מהם יתבאר בסמוך וכו' ע"כ וקשה דלמאי אצטריך לזה הלא במקומו שהוא אח"ז ציין שהוא מההיא דכריתות וכו' אלא ודאי נראה שכוונתו להשמיענו דמכח זה אידחי הך דהטמאים וכו' ולא נקטינן מהך דרשה אלא מאי דהוי הלכתא דהיינו שרץ ושרץ לחוד דמקרא קמא דוזה לכם הטמא דרשינן שרץ ודם כדאיתא בכריתות ומהך קרא דרשינן שרץ ושרץ ותו לא אי נמי י"ל דהך תיבה דהטמאים כבר נדרשה לדרשות אחרות בחולין דף קכ"ב ת"ר הטמאים לרבות עורותיהם כבשרן וכו' ועוד דרשו שם הטמאים לאסור צירן ורוטבן (עיין להתוס' שם ד"ה למיניהו וכו') ועוד שם דף קכ"ו ת"ר הטמאים לרבות ביצת השרץ וקולית השרץ וכו' זה נראה לענ"ד בכוונת רבינו והנמשכים אחריו ודו"ק.
 
 
 
@@ -41148,7 +40969,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:14:2)
 
 
-**אכן**ראיתי לרבינו בספר המצוות דברים מגומגמים הרבה שכתב בלאוין קע"ח וז"ל הזהירנו מלאכול תולעים המתיילדים בפירות ובזרעים ומעת שילכו ויצאו על שטח אותם הזרעים והפירות וכו' אינו מותר לאכלם ומי שאכלם לוקה משום השרץ השורץ על הארץ וכו' ע"כ ובלאוין קע"ט כתב כשיקרה שיתייליד בעל חיים בזרע מן הזרעים או בפרי מהפירות ואח"כ יצא לאויר ואע"פ שהוא לא נגע בשטח הארץ הנה אם אכל אחד חייב מלקות אחת וכו' ואם פירש על הארץ והלך בה חייב על אכילתו אחת משום השורץ על הארץ ואחת משום שקץ הוא לא יאכל וכו' ע"כ ואם פסק כשמואל מאי אריא דנקט שהלך התולעת על שטח הפרי וכו' הרי לשמואל אפי' בלא הלך על שטח הפרי אלא שריחש בתוכו סגי לחיובי עליה משום שורץ על הארץ ומכ"ש לפי מה שפסק בידו החזקה דאפי' לא ריחש כלל כיון שנבראת בארץ לוקין עליה כדלקמן ואם פסק שם דלא כשמואל מנ"ל לחלק בין כשהלכו על שטח הפרי או הזרעים לכשהלכו על הארץ הרי על כרחין על הארץ דוקא בעינן תדע דמבעיא לן התם פירשה לאויר העולם ולגג תמרה ומתמרה לתמרה מהו וסלקה בתיקו ולפי שיטתין דלא קי"ל כשמואל פשיטא דהך בעיא אינה אלא כשהתליעו במחובר דבתלוש לא איירי תלמודא כלל ואף אי נימא דהך בעיא קיימא בין אתלוש בין אמחובר הרי סלקא בתיקו ואיך כתב דאם הלכה על שטח הפרי חייב מלקות ואם רבינו יפרש כפי' רש"י דבתלוש הוא דקמבעיא ליה ולדברי הכל איך כתב סתם הו"ל לפרש להדיא דלא יתחייב זה המלקות אלא במחובר דוקא דאילו בתלוש בעינן שילכו על הארץ ממש ויש ליישב בדוחק ועיין מה שהשיג עוד הרמב"ן בסה"מ דף מ"ב עיי"ש ומ"ש בעל מגילת אסתר שם.
+**אכן** ראיתי לרבינו בספר המצוות דברים מגומגמים הרבה שכתב בלאוין קע"ח וז"ל הזהירנו מלאכול תולעים המתיילדים בפירות ובזרעים ומעת שילכו ויצאו על שטח אותם הזרעים והפירות וכו' אינו מותר לאכלם ומי שאכלם לוקה משום השרץ השורץ על הארץ וכו' ע"כ ובלאוין קע"ט כתב כשיקרה שיתייליד בעל חיים בזרע מן הזרעים או בפרי מהפירות ואח"כ יצא לאויר ואע"פ שהוא לא נגע בשטח הארץ הנה אם אכל אחד חייב מלקות אחת וכו' ואם פירש על הארץ והלך בה חייב על אכילתו אחת משום השורץ על הארץ ואחת משום שקץ הוא לא יאכל וכו' ע"כ ואם פסק כשמואל מאי אריא דנקט שהלך התולעת על שטח הפרי וכו' הרי לשמואל אפי' בלא הלך על שטח הפרי אלא שריחש בתוכו סגי לחיובי עליה משום שורץ על הארץ ומכ"ש לפי מה שפסק בידו החזקה דאפי' לא ריחש כלל כיון שנבראת בארץ לוקין עליה כדלקמן ואם פסק שם דלא כשמואל מנ"ל לחלק בין כשהלכו על שטח הפרי או הזרעים לכשהלכו על הארץ הרי על כרחין על הארץ דוקא בעינן תדע דמבעיא לן התם פירשה לאויר העולם ולגג תמרה ומתמרה לתמרה מהו וסלקה בתיקו ולפי שיטתין דלא קי"ל כשמואל פשיטא דהך בעיא אינה אלא כשהתליעו במחובר דבתלוש לא איירי תלמודא כלל ואף אי נימא דהך בעיא קיימא בין אתלוש בין אמחובר הרי סלקא בתיקו ואיך כתב דאם הלכה על שטח הפרי חייב מלקות ואם רבינו יפרש כפי' רש"י דבתלוש הוא דקמבעיא ליה ולדברי הכל איך כתב סתם הו"ל לפרש להדיא דלא יתחייב זה המלקות אלא במחובר דוקא דאילו בתלוש בעינן שילכו על הארץ ממש ויש ליישב בדוחק ועיין מה שהשיג עוד הרמב"ן בסה"מ דף מ"ב עיי"ש ומ"ש בעל מגילת אסתר שם.
 
 
 
@@ -41186,7 +41007,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:18:2)
 
 
-**וראיתי**להפר"ח יו"ד סי' פ"ד ס"ק ז' שתירץ דצ"ל דס"ל לרבינו דסתם מתניתין לעולם דריש רבויי ומיעוטי ולא אית ליה שום מיעוט למעט עבדים וקרקעות על פי דברי התוס' ז"ל וכו' ואין זה במשמעות הסוגיא ע"כ וכוונתו דאף דבגמרא אמרו מתניתין דלא כרבי וכו' דמשמע דכי דרשינן רבויי ומיעוטי אין מציאות למתני' זה אינו אלא הכי פירושו דרבי תני להדיא בכל פודין בכור אדם חוץ מן השטרות וכו' ומדתני חוץ שמע מינה דדוקא קאמר וא"כ לרבי אי אפשר לומר דאיכא איזה מיעוט אחר לעבדים וקרקעות דהא חוץ מן השטרות קתני אכן אנן בדידן מצינן למימר הכי וכרבנן ולא מטעמייהו ומ"ש עוד שאין זה במשמעות הסוגיא הכוונה דאם איתא אמאי רבי נייד מסתם מתני' דממעט עבדים וקרקעות ואמאי לא דריש כללי ופרטי כדרכו בכל מקום ואף אי דריש רבוי ומיעוט לימא דלעבדים וקרקעות אית לן מיעוטא אחריתי זו כוונת הפר"ח לאפוקי מי שהשיג עליו בזה.
+**וראיתי** להפר"ח יו"ד סי' פ"ד ס"ק ז' שתירץ דצ"ל דס"ל לרבינו דסתם מתניתין לעולם דריש רבויי ומיעוטי ולא אית ליה שום מיעוט למעט עבדים וקרקעות על פי דברי התוס' ז"ל וכו' ואין זה במשמעות הסוגיא ע"כ וכוונתו דאף דבגמרא אמרו מתניתין דלא כרבי וכו' דמשמע דכי דרשינן רבויי ומיעוטי אין מציאות למתני' זה אינו אלא הכי פירושו דרבי תני להדיא בכל פודין בכור אדם חוץ מן השטרות וכו' ומדתני חוץ שמע מינה דדוקא קאמר וא"כ לרבי אי אפשר לומר דאיכא איזה מיעוט אחר לעבדים וקרקעות דהא חוץ מן השטרות קתני אכן אנן בדידן מצינן למימר הכי וכרבנן ולא מטעמייהו ומ"ש עוד שאין זה במשמעות הסוגיא הכוונה דאם איתא אמאי רבי נייד מסתם מתני' דממעט עבדים וקרקעות ואמאי לא דריש כללי ופרטי כדרכו בכל מקום ואף אי דריש רבוי ומיעוט לימא דלעבדים וקרקעות אית לן מיעוטא אחריתי זו כוונת הפר"ח לאפוקי מי שהשיג עליו בזה.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 2:18:3
@@ -41194,7 +41015,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:18:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/2:18:3)
 
 
-**אכן**האמת הוא לענ"ד נראה דרבינו פסק שם כסתם מתני' וכרבנן וכאן הוצרך לפסוק כתנא דבי ר' ישמעאל משום דסתם תלמודא מייתי ליה סייעתא מדתני מתתיה וכו' כדאיתא התם. ועוד נראה דרבינו לא פסיקא ליה מלתא דאי דרשינן רבויי ומיעוטי או כללי ופרטי ולהכי פסק התם כסתם מתני' והכא פסק לחומרא באיסורא דאורייתא ולולי זה הייתי אומר ג"כ דרבינו פסק הכא נמי כאידך תנא דפליג אתנא דבי ר"י וכמו שמדייק ממ"ש הואיל ואינן נובעים כנ"ל והוה מתרצא הך קושיא ג"כ אכן להיות הדבר נוגע באיסורא דאורייתא איני מחליט הדבר מפני שהרב ב"י שם הביא דברי הרב המגיד בסתם ובשלחנו הטהור פסק כהרא"ש ז"ל לקולא ולא הזכיר סברת רבינו אפילו בלשון י"א מוכח דלא פסיקא ליה מלתא בהבנת לשון רבינו ודו"ק.
+**אכן** האמת הוא לענ"ד נראה דרבינו פסק שם כסתם מתני' וכרבנן וכאן הוצרך לפסוק כתנא דבי ר' ישמעאל משום דסתם תלמודא מייתי ליה סייעתא מדתני מתתיה וכו' כדאיתא התם. ועוד נראה דרבינו לא פסיקא ליה מלתא דאי דרשינן רבויי ומיעוטי או כללי ופרטי ולהכי פסק התם כסתם מתני' והכא פסק לחומרא באיסורא דאורייתא ולולי זה הייתי אומר ג"כ דרבינו פסק הכא נמי כאידך תנא דפליג אתנא דבי ר"י וכמו שמדייק ממ"ש הואיל ואינן נובעים כנ"ל והוה מתרצא הך קושיא ג"כ אכן להיות הדבר נוגע באיסורא דאורייתא איני מחליט הדבר מפני שהרב ב"י שם הביא דברי הרב המגיד בסתם ובשלחנו הטהור פסק כהרא"ש ז"ל לקולא ולא הזכיר סברת רבינו אפילו בלשון י"א מוכח דלא פסיקא ליה מלתא בהבנת לשון רבינו ודו"ק.
 
 
 
@@ -41367,7 +41188,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/3:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/3:15:2)
 
 
-**ואני**אומר שזה הדבר לא יתכן בעולם ואין ספק שאותם התוגרמים שקר העידו והחמאה לא היתה כי אם מחלב של בהמה טהורה ואשר פיהם דבר שוא כתיב ולהשביח מקחו ומתנתו הוא עושה להראות לו שכבדוהו בדבר גדול כאשר הוא מבואר בזמנינו שהחלב של גמלא הוא מושבח ומוטעם מאד בעיני כל השותים אותו אבל לעמוד הן הכי נמי שאינו עומד כלל שלא חילק חז"ל בדבר כלל. ותדע דבפרק אין מעמידין (עבודה זרה דף ל"ה) איפליגו אמוראי באיסור טעם הגבינה ר' חנינא אמר לפי שא"א לה בלא צחצוחי דחלבא ושמואל אמר מפני שמעמידין אותה בעור קיבת נבלה ורב מלכיא משמיה דרב אדא בר אהבה אמר מפני שמחלקין פניה בשומן של חזיר רב חסדא אמר מפני שמעמידין אותה בחומץ רב נחמן בר יצחק אמר מפני שמעמידין אותה בשרף הערלה ע"כ ואם איתא למה לא יהבו הך טעמא מפני שמעמידין אותה בחלב נאקה או חלב דבר אחר שהרי הוא מעמיד ואדרבה מדיהבי טעמא ר"ח מפני שא"א לה בלא צחצוחי חלב אם איתא דחלב נאקה עומד תפוק ליה משום זה שהוא טעם יותר נכון וחזק הרבה מצחצוחי חלב דקאמר ותו דקאמר בתר הכי בגמרא חלב למאי ניחוש לה אי משום איערובי ניקום דאמר מר חלב טהור עומד חלב טמא אינו עומד ומתרץ אי דקבעי לגבינה הכי נמי הכא במאי עסקינן דקבעי ליה לכמכא ופריך ונישקול מניה קלי וניקום ומתרץ כיון דבטהור נמי איכא נסיובי דלא קיימי ליכא למיקם עלה דמילתא ואבע"א אם תימצי לומר דקא בעי לה לגבינה אימא דקאי ביני אטני ע"כ ואם איתא שיש מין בהמה טמאה שהוא עומד הרי נופלת כל הך שקלא וטריא דמאי פריך ומאי מתרץ. וכבר ידוע מ"ש הרשב"א בתשובה סי' צ"ח שהאריך הרבה בתוכחת מגולה על מי שמעיד היפך הכללים שיצאו מפי רבותינו הקדושים הביא דבריו בספר חמודות פרק אלו טריפות דף קע"ב יעו"ש שהאריך הרבה. שוב ראיתי בספר פרי תואר סי' קט"ו ס"ק ח' שכתב ששמע מפי מגידי אמת דבזמנים הללו חדשים מקרוב באו ומערבים חלב גמל עם חלב טהור והוא עומד ועוד הוסיף טעם לעושין כן משום שבתערובת עושים חמאה הרבה יותר מן הראוי אילו היה החלב בפני עצמו ודעתו נטתה לזה עי"ש אכן עכ"פ הסוגיא הנ"ל הויא תיובתיה ואין כח בידינו לומר שחז"ל לא ידעו סגולה זאת אלא שכדי לחוש לחומרא אינו מחליט הדבר וטוב לפני האלהים ימלט ממנה.
+**ואני** אומר שזה הדבר לא יתכן בעולם ואין ספק שאותם התוגרמים שקר העידו והחמאה לא היתה כי אם מחלב של בהמה טהורה ואשר פיהם דבר שוא כתיב ולהשביח מקחו ומתנתו הוא עושה להראות לו שכבדוהו בדבר גדול כאשר הוא מבואר בזמנינו שהחלב של גמלא הוא מושבח ומוטעם מאד בעיני כל השותים אותו אבל לעמוד הן הכי נמי שאינו עומד כלל שלא חילק חז"ל בדבר כלל. ותדע דבפרק אין מעמידין (עבודה זרה דף ל"ה) איפליגו אמוראי באיסור טעם הגבינה ר' חנינא אמר לפי שא"א לה בלא צחצוחי דחלבא ושמואל אמר מפני שמעמידין אותה בעור קיבת נבלה ורב מלכיא משמיה דרב אדא בר אהבה אמר מפני שמחלקין פניה בשומן של חזיר רב חסדא אמר מפני שמעמידין אותה בחומץ רב נחמן בר יצחק אמר מפני שמעמידין אותה בשרף הערלה ע"כ ואם איתא למה לא יהבו הך טעמא מפני שמעמידין אותה בחלב נאקה או חלב דבר אחר שהרי הוא מעמיד ואדרבה מדיהבי טעמא ר"ח מפני שא"א לה בלא צחצוחי חלב אם איתא דחלב נאקה עומד תפוק ליה משום זה שהוא טעם יותר נכון וחזק הרבה מצחצוחי חלב דקאמר ותו דקאמר בתר הכי בגמרא חלב למאי ניחוש לה אי משום איערובי ניקום דאמר מר חלב טהור עומד חלב טמא אינו עומד ומתרץ אי דקבעי לגבינה הכי נמי הכא במאי עסקינן דקבעי ליה לכמכא ופריך ונישקול מניה קלי וניקום ומתרץ כיון דבטהור נמי איכא נסיובי דלא קיימי ליכא למיקם עלה דמילתא ואבע"א אם תימצי לומר דקא בעי לה לגבינה אימא דקאי ביני אטני ע"כ ואם איתא שיש מין בהמה טמאה שהוא עומד הרי נופלת כל הך שקלא וטריא דמאי פריך ומאי מתרץ. וכבר ידוע מ"ש הרשב"א בתשובה סי' צ"ח שהאריך הרבה בתוכחת מגולה על מי שמעיד היפך הכללים שיצאו מפי רבותינו הקדושים הביא דבריו בספר חמודות פרק אלו טריפות דף קע"ב יעו"ש שהאריך הרבה. שוב ראיתי בספר פרי תואר סי' קט"ו ס"ק ח' שכתב ששמע מפי מגידי אמת דבזמנים הללו חדשים מקרוב באו ומערבים חלב גמל עם חלב טהור והוא עומד ועוד הוסיף טעם לעושין כן משום שבתערובת עושים חמאה הרבה יותר מן הראוי אילו היה החלב בפני עצמו ודעתו נטתה לזה עי"ש אכן עכ"פ הסוגיא הנ"ל הויא תיובתיה ואין כח בידינו לומר שחז"ל לא ידעו סגולה זאת אלא שכדי לחוש לחומרא אינו מחליט הדבר וטוב לפני האלהים ימלט ממנה.
 
 
 
@@ -41408,7 +41229,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/3:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/3:18:2)
 
 
-**אלא**דקשה על רבינו טובא מהסוגיא שם דמוקי לברייתא בביצים טרופות בקערה ופריך וכה"ג מי זבנינן מנייהו והא תניא אין מוכרין ביצה טרופה לנכרי אלא א"כ טרופה בקערה לפיכך אין לוקחים מהם ביצים טרופות בקערה ע"כ ואי ברייתא איירי בישראל שאינו מוחזק כפי שיטת רבינו מאי פריך וכן מצאתי שהקשה הר"ן ז"ל פרק אין מעמידין וכתב שקושיא זו לא תתורץ אלא בדוחק והאמת אתו שבאמת קושיא עצמית היא ומבוארת לעין והרב לח"מ ז"ל נדחק הרבה בתירוצה עיין עליו גם הכנה"ג ז"ל סי' פ"ו תירץ באופן אחר עיין עליו ולענ"ד נראה דאם רבינו היה גורס להדיא בברייתא לוקחים ביצים מישראל אתי שפיר כפשוטו דעיקר הקושיא דפריך וליבדוק בסימנים הכוונה דמאי אריא מישראל אפי' מגוי לזבון כיון דאית לן הסימנים ולא מפיו אנו חיין ואם כן כי משני ליה בטרופות בקערה כלומר דלית בהו סימן ולהכי דוקא מישראל זבנינן אבל לא מגוי פריך ליה בעצם וכהאי גוונא מי זבנינן מנייהו דאצטריך הברייתא לאשמועינן דמישראל דוקא וכו' ואם רבינו לא היה גריס מישראל כי פריך וליבדוק בסימנים ה"ק למאי אצטריך האי ברייתא כלל וכי מתרץ ליה בטרופות בקערה דרוצה לומר דלית בהו סימן פריך דמדמתרץ הכי שמע מינה דמגופא דברייתא לא אתא אלא לאפוקי מגוי דאין לסמוך עליו כיון דהם טרופות דאם החידוש הוא דמישראל דוקא כשאומר מעוף פלוני וכו' הרי העיקר חסר מהברייתא דהו"ל למתני לוקחים ביצים מ"מ ובלבד שיאמר מעוף פלוני וכו' ומדלא תני הכי ש"מ דעיקר החידוש אינו אלא דמישראל דוקא הוא דלוקחים ולא מגוי ולהכי קמתמה עליה וכה"ג שהם טרופות בקערה מי ס"ד דזבנינן מנייהו דתיתי הך ברייתא כולה לאשמועינן הך מלתא ודוק כי גם זה נכון.
+**אלא** דקשה על רבינו טובא מהסוגיא שם דמוקי לברייתא בביצים טרופות בקערה ופריך וכה"ג מי זבנינן מנייהו והא תניא אין מוכרין ביצה טרופה לנכרי אלא א"כ טרופה בקערה לפיכך אין לוקחים מהם ביצים טרופות בקערה ע"כ ואי ברייתא איירי בישראל שאינו מוחזק כפי שיטת רבינו מאי פריך וכן מצאתי שהקשה הר"ן ז"ל פרק אין מעמידין וכתב שקושיא זו לא תתורץ אלא בדוחק והאמת אתו שבאמת קושיא עצמית היא ומבוארת לעין והרב לח"מ ז"ל נדחק הרבה בתירוצה עיין עליו גם הכנה"ג ז"ל סי' פ"ו תירץ באופן אחר עיין עליו ולענ"ד נראה דאם רבינו היה גורס להדיא בברייתא לוקחים ביצים מישראל אתי שפיר כפשוטו דעיקר הקושיא דפריך וליבדוק בסימנים הכוונה דמאי אריא מישראל אפי' מגוי לזבון כיון דאית לן הסימנים ולא מפיו אנו חיין ואם כן כי משני ליה בטרופות בקערה כלומר דלית בהו סימן ולהכי דוקא מישראל זבנינן אבל לא מגוי פריך ליה בעצם וכהאי גוונא מי זבנינן מנייהו דאצטריך הברייתא לאשמועינן דמישראל דוקא וכו' ואם רבינו לא היה גריס מישראל כי פריך וליבדוק בסימנים ה"ק למאי אצטריך האי ברייתא כלל וכי מתרץ ליה בטרופות בקערה דרוצה לומר דלית בהו סימן פריך דמדמתרץ הכי שמע מינה דמגופא דברייתא לא אתא אלא לאפוקי מגוי דאין לסמוך עליו כיון דהם טרופות דאם החידוש הוא דמישראל דוקא כשאומר מעוף פלוני וכו' הרי העיקר חסר מהברייתא דהו"ל למתני לוקחים ביצים מ"מ ובלבד שיאמר מעוף פלוני וכו' ומדלא תני הכי ש"מ דעיקר החידוש אינו אלא דמישראל דוקא הוא דלוקחים ולא מגוי ולהכי קמתמה עליה וכה"ג שהם טרופות בקערה מי ס"ד דזבנינן מנייהו דתיתי הך ברייתא כולה לאשמועינן הך מלתא ודוק כי גם זה נכון.
 
 
 
@@ -41471,7 +41292,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/3:23:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/3:23:2)
 
 
-**אלא**דאכתי אפשר להקשות במ"ש רבינו לפיכך אין לוקחים דגים מרוצצים וכו' דרבינו בסוף פ"א הזכיר סימני דגים ולא הזכיר ראש ושדרה כלל ואף לפי דברי מרן ז"ל דבטביעות עין קאמר אכתי בשדרה אין שייך כל כך טביעות עין אך לזה י"ל דמכירו ג"כ בשדרתו שדג זה יש לו שדרה זו. ולהרש"ך יו"ד שם ראיתי שכתב דדוקא הכא שהוא מלוח מקלינן בראש ושדרה אף שאין בו קשקשת דאימור ע"י מליחתו נפלו קשקשין אבל בדג שלם בעינן סנפיר וקשקשת על כל פנים וכן כתבו הדרישה ופרישה והרב ב"ח ויש לכוין דבריהם ע"פ האמור ג"כ (ורש"י) [ורא"ש] שם חילק דבקונה מגוי כהאי גוונא הו"ל כמו דיעבד וסגי בסימן ראש ושדרה לדעת הטור ז"ל עיין עליו ודע דהתוס' ז"ל שם כתבו דציר דגים טמאים דאורייתא מדרשא דהטמאים לרבות צירן ורוטבן ע"כ ודבריהם קשה להולמן דהך דרשא הובאה פ"ק דבכורות דף ו' ובפ' כל הבשר (חולין דף קי"ב) ופסוק זה כתוב גבי שרצים ומינה ילפי התוס' ז"ל לדגים ועוד דשם כתבו בהיפך דציר דגים אינו אלא מדרבנן וכן הכריחו ג"כ בחולין דף צ"ט ע"כ עי"ש. והנראה לענ"ד דכוונת התוס' בדרך אם נאמר כלומר אם נאמר דדרשא דהטמאים נוכל ללמוד גם לדגים וכוונתם להקשות על ר' יהודה אמר עולא דמחלק בין גופן לצירן ותירצו דדרשת הטמאים היא ודאי דאורייתא ואף אם נימא הכי גבי דגים מ"מ יש לחלק בין ציר לדג גופיה וכעין זה כתב הרב כנה"ג בהגהות ב"י שם.
+**אלא** דאכתי אפשר להקשות במ"ש רבינו לפיכך אין לוקחים דגים מרוצצים וכו' דרבינו בסוף פ"א הזכיר סימני דגים ולא הזכיר ראש ושדרה כלל ואף לפי דברי מרן ז"ל דבטביעות עין קאמר אכתי בשדרה אין שייך כל כך טביעות עין אך לזה י"ל דמכירו ג"כ בשדרתו שדג זה יש לו שדרה זו. ולהרש"ך יו"ד שם ראיתי שכתב דדוקא הכא שהוא מלוח מקלינן בראש ושדרה אף שאין בו קשקשת דאימור ע"י מליחתו נפלו קשקשין אבל בדג שלם בעינן סנפיר וקשקשת על כל פנים וכן כתבו הדרישה ופרישה והרב ב"ח ויש לכוין דבריהם ע"פ האמור ג"כ (ורש"י) [ורא"ש] שם חילק דבקונה מגוי כהאי גוונא הו"ל כמו דיעבד וסגי בסימן ראש ושדרה לדעת הטור ז"ל עיין עליו ודע דהתוס' ז"ל שם כתבו דציר דגים טמאים דאורייתא מדרשא דהטמאים לרבות צירן ורוטבן ע"כ ודבריהם קשה להולמן דהך דרשא הובאה פ"ק דבכורות דף ו' ובפ' כל הבשר (חולין דף קי"ב) ופסוק זה כתוב גבי שרצים ומינה ילפי התוס' ז"ל לדגים ועוד דשם כתבו בהיפך דציר דגים אינו אלא מדרבנן וכן הכריחו ג"כ בחולין דף צ"ט ע"כ עי"ש. והנראה לענ"ד דכוונת התוס' בדרך אם נאמר כלומר אם נאמר דדרשא דהטמאים נוכל ללמוד גם לדגים וכוונתם להקשות על ר' יהודה אמר עולא דמחלק בין גופן לצירן ותירצו דדרשת הטמאים היא ודאי דאורייתא ואף אם נימא הכי גבי דגים מ"מ יש לחלק בין ציר לדג גופיה וכעין זה כתב הרב כנה"ג בהגהות ב"י שם.
 
 
 
@@ -41493,7 +41314,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/4:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/4:2:2)
 
 
-**ואחרי**המחילה הראויה מעיקרא קושיא ליתא ואין ספק שכל יקר ראתה עינו של הרב המגיד דעיקר ראייתו מדמסיק דנבילה דכתיב בקרא על כרחך בנבילת טהורה איירי וכו' דמשמע דנבילה סתמא לא אקרי אלא של בהמה טהורה וסמך עצמו למ"ש אחרי זה דאין אומרים באיסורי מאכלות איסור חל על איסור וכו' וכן מצאתי להרב קרית ספר עיין עליו ואף לפי דעת הרב לח"מ דראייתו ממ"ש טהר מכל נבילה בטמאה וכו' אף דאוקמוה בנבילת עוף מ"מ כדיליף וטהר מכלל חלב וכו' על כרחך היינו בבהמה טמאה דבבהמה ודאי משתעי קרא ולא בעוף א"כ לפי הבנתו יצא צדיק לו נאמר להרה"מ ז"ל ואמטו להכי מרן ז"ל לא הקשה עליו כלל אלא הביא לו כמין סמוכות ותדע דעל כרחך לומר כן דכשאמרו בברייתא טהר מכלל נבילה על כרחך בעוף קאמר דבענין אחר לא מצינו בכל התורה כולה שטהרה תורה נבילת טמאה אלא בעוף דוקא וכדתנן בריש מסכת טהרות ופסקו רבינו פ"ג דשאר אבות הטומאה מעתה בהכרח שהרה"מ הבין ג"כ דבעוף הוא דוקא דקאמר ותו דבתורת כהנים גופיה מייתי לה להאי דרשא דעוף טמא בפרשת אמור על פסוק נבילה וטרפה לא יאכל לטמאה בה וכו' והרב קרבן אהרן ג"כ (בשפ"י) [כשפי'] טהר מכלל נבילה כתב דבעוף הוא דקאמר כדמפרש לקמן וכיון דבתו"כ גופיה מפרש לה מה מקום נשאר להקשות על הרה"מ ז"ל.
+**ואחרי** המחילה הראויה מעיקרא קושיא ליתא ואין ספק שכל יקר ראתה עינו של הרב המגיד דעיקר ראייתו מדמסיק דנבילה דכתיב בקרא על כרחך בנבילת טהורה איירי וכו' דמשמע דנבילה סתמא לא אקרי אלא של בהמה טהורה וסמך עצמו למ"ש אחרי זה דאין אומרים באיסורי מאכלות איסור חל על איסור וכו' וכן מצאתי להרב קרית ספר עיין עליו ואף לפי דעת הרב לח"מ דראייתו ממ"ש טהר מכל נבילה בטמאה וכו' אף דאוקמוה בנבילת עוף מ"מ כדיליף וטהר מכלל חלב וכו' על כרחך היינו בבהמה טמאה דבבהמה ודאי משתעי קרא ולא בעוף א"כ לפי הבנתו יצא צדיק לו נאמר להרה"מ ז"ל ואמטו להכי מרן ז"ל לא הקשה עליו כלל אלא הביא לו כמין סמוכות ותדע דעל כרחך לומר כן דכשאמרו בברייתא טהר מכלל נבילה על כרחך בעוף קאמר דבענין אחר לא מצינו בכל התורה כולה שטהרה תורה נבילת טמאה אלא בעוף דוקא וכדתנן בריש מסכת טהרות ופסקו רבינו פ"ג דשאר אבות הטומאה מעתה בהכרח שהרה"מ הבין ג"כ דבעוף הוא דוקא דקאמר ותו דבתורת כהנים גופיה מייתי לה להאי דרשא דעוף טמא בפרשת אמור על פסוק נבילה וטרפה לא יאכל לטמאה בה וכו' והרב קרבן אהרן ג"כ (בשפ"י) [כשפי'] טהר מכלל נבילה כתב דבעוף הוא דקאמר כדמפרש לקמן וכיון דבתו"כ גופיה מפרש לה מה מקום נשאר להקשות על הרה"מ ז"ל.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 4:2:3
@@ -41501,7 +41322,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/4:2:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/4:2:3)
 
 
-**אך**עדיין נשאר לנו לדקדק ממ"ש רבינו פ"א דשאר אבות הטומאה דין ב' וז"ל אחד בהמה וחיה בין המותרים באכילה בין האסורין אם מתו כולן בשרן מטמא בכזית וכו' ע"כ וטומאה זו היא משום נבילה שהיא אב הטומאה ומטמא במגע ובמשא כמ"ש שם בריש הפרק הרי דגם לטמאה חייל עלה שם דנבילה א"כ תקשה על הרב המגיד דמייתי סייעתא לרבינו דמיירי באכילה וקאמר דלא חל על הטמאה דין נבלה מדין טומאה דחייל עלה שם דנבילה וגם על רבינו יש להקשות מנ"ל לחלק בין טומאה לאכילה אך לזה י"ל דטעמא דמלתא משום דבאיסורי מאכלות קי"ל דאין איסור חל על איסור כמבואר פי"ז דאיסורי ביאה וזו היא עיקר ראייתו של הרה"מ משא"כ בטומאה ותו דבטומאה לא שייך בה טומאה אלא משום נבלה דהא בחייה אינה מטמאה כלל משא"כ באכילה דבין בחייה בין במיתתה נאסרה משום אוכל בשר טמא וזה יספיק ג"כ להרה"מ ז"ל.
+**אך** עדיין נשאר לנו לדקדק ממ"ש רבינו פ"א דשאר אבות הטומאה דין ב' וז"ל אחד בהמה וחיה בין המותרים באכילה בין האסורין אם מתו כולן בשרן מטמא בכזית וכו' ע"כ וטומאה זו היא משום נבילה שהיא אב הטומאה ומטמא במגע ובמשא כמ"ש שם בריש הפרק הרי דגם לטמאה חייל עלה שם דנבילה א"כ תקשה על הרב המגיד דמייתי סייעתא לרבינו דמיירי באכילה וקאמר דלא חל על הטמאה דין נבלה מדין טומאה דחייל עלה שם דנבילה וגם על רבינו יש להקשות מנ"ל לחלק בין טומאה לאכילה אך לזה י"ל דטעמא דמלתא משום דבאיסורי מאכלות קי"ל דאין איסור חל על איסור כמבואר פי"ז דאיסורי ביאה וזו היא עיקר ראייתו של הרה"מ משא"כ בטומאה ותו דבטומאה לא שייך בה טומאה אלא משום נבלה דהא בחייה אינה מטמאה כלל משא"כ באכילה דבין בחייה בין במיתתה נאסרה משום אוכל בשר טמא וזה יספיק ג"כ להרה"מ ז"ל.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 4:2:4
@@ -41509,7 +41330,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/4:2:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/4:2:4)
 
 
-**ואגב**ראיתי לרבינו שם שכתב פ"ג דין ד' דאם תחב לו חבירו כזית נבלה בבית בליעתו שהוא טמא משום נושא ובדין י"ד פסק שם דנבילת העוף הטמא אינה מטמאה בבית הבליעה ע"כ וכיון דמשום נושא מטמא אמאי לא תטמא נבילת העוף ג"כ. וי"ל דשאני נבילת העוף דאין לה שום טומאה דדוקא נבילת בהמה הוא דטימא רחמנא אבל עוף טהור לגמרי אלא א"כ חשב עליו לאכילה דע"י מחשבה מכשירה לאוכלין ומטמאה והן הכי נמי דבבית הבליעה בין נבלת עוף טהור בין שאר נבילות בין טמאים בין טהורים מטמא אלא דבעוף טהור אינו מטמא לא במגע ולא במשא רק בבית הבליעה ומאי דקרי לה רבינו טומאה חמורה שם בדין ב' אף שבבית הבליעה היינו משום משא היא גופה קרי לה חמורה דאף דבעלמא מי שמטמא במשא מטמא בבית הבליעה עוף טהור חמור דמטמא בבית הבליעה אף שאינו מטמא במשא.
+**ואגב** ראיתי לרבינו שם שכתב פ"ג דין ד' דאם תחב לו חבירו כזית נבלה בבית בליעתו שהוא טמא משום נושא ובדין י"ד פסק שם דנבילת העוף הטמא אינה מטמאה בבית הבליעה ע"כ וכיון דמשום נושא מטמא אמאי לא תטמא נבילת העוף ג"כ. וי"ל דשאני נבילת העוף דאין לה שום טומאה דדוקא נבילת בהמה הוא דטימא רחמנא אבל עוף טהור לגמרי אלא א"כ חשב עליו לאכילה דע"י מחשבה מכשירה לאוכלין ומטמאה והן הכי נמי דבבית הבליעה בין נבלת עוף טהור בין שאר נבילות בין טמאים בין טהורים מטמא אלא דבעוף טהור אינו מטמא לא במגע ולא במשא רק בבית הבליעה ומאי דקרי לה רבינו טומאה חמורה שם בדין ב' אף שבבית הבליעה היינו משום משא היא גופה קרי לה חמורה דאף דבעלמא מי שמטמא במשא מטמא בבית הבליעה עוף טהור חמור דמטמא בבית הבליעה אף שאינו מטמא במשא.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 4:2:5
@@ -41517,7 +41338,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/4:2:5](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/4:2:5)
 
 
-**ולמה**שהקשה הרב המגיד מהסוגיא דאלו הן הלוקין דף ט"ז רסק נמלות והביא אחת והשלימה לכזית וכו' נלע"ד דרבינו אינו מפרש כפי' התוס' שכתבו ואיתא כמ"ד איסור חל על איסור דלא נאמר כן אלא בשכבר הוא מתחייב משום דבר אחר אבל הכא ע"י הנמלה השלימה מתחייב על הכזית שלם והו"ל איסור מוסיף או בת אחת וכן מצאתי להרמ"ע מפאנו סי' קכ"ג.
+**ולמה** שהקשה הרב המגיד מהסוגיא דאלו הן הלוקין דף ט"ז רסק נמלות והביא אחת והשלימה לכזית וכו' נלע"ד דרבינו אינו מפרש כפי' התוס' שכתבו ואיתא כמ"ד איסור חל על איסור דלא נאמר כן אלא בשכבר הוא מתחייב משום דבר אחר אבל הכא ע"י הנמלה השלימה מתחייב על הכזית שלם והו"ל איסור מוסיף או בת אחת וכן מצאתי להרמ"ע מפאנו סי' קכ"ג.
 
 
 
@@ -41536,7 +41357,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/4:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/4:3:2)
 
 
-**כי**על כל אלה הוכרח רבינו לפרש דהך מימרא דרב לאו לענין אבר מן החי איירי כפירוש רש"י אלא לענין נבילה קאמר וקושית התלמוד הכי מתפרשא דודאי אכילה כתיבה באבר מן החי לא תאכל הנפש עם הבשר וגם נבילה ג"כ כתיב לא תאכלו כל נבילה ומדקאמר רב שאם אכל צפור טהורה בחייה בכל שהוא משמע ליה דמשום דהוי בריה מחייב עלה משום נבילה אף דלית בה אלא כל שהוא בשר אבל אם מתה בעינן כזית בשר שלם ובהכי ניחא דרישא וסיפא דוקא קאמר וא"כ תקשה לרב דמאי שנא גבי אבר מן החי דמחייב בצירוף גידין ועצמות וגבי נבילה בעי כזית בשר דוקא הא לשון אכילה הוא דכתיבה בתרוויהו. ומתרץ ליה דה"נ הכזית דקאמר הכוונה ע"י צירוף ונקט לשון משהו משום ליתא דלישנא דר' נחמן כדקאמר לעיל ומינה דלישנא דכל שהוא דתפס בחייה הוי נמי ע"י צירוף ואין לתמוה איך מחייב בחייה משום נבילה דדוגמתה איתא בפרק אלו הן הלוקין גבי רסק ט' נמלות ואחד חי דמחייב משום נבילה ופירש"י משום דכשבלעה היא מתה ואף דנבילה דהתם לאו דוקא וכמו שכתבתי בסוף פ"ב עיי"ש נקוט מיהא דבשעת בליעתה מתה וכו' ודו"ק ומכאן אתה למד שמ"ש רבינו לקמן דין י"ח דהעצמות והגידין אין מצטרפין עם הבשר הכוונה כשאין הבשר מאותו אבר דאם הוא מהאבר עצמו פשיטא שיצטרף דומיא דהכא וכן פסק רבינו להדיא פ"ה דין ג' גבי אבר מן החי שהיא המימרא דרב כנ"ל.
+**כי** על כל אלה הוכרח רבינו לפרש דהך מימרא דרב לאו לענין אבר מן החי איירי כפירוש רש"י אלא לענין נבילה קאמר וקושית התלמוד הכי מתפרשא דודאי אכילה כתיבה באבר מן החי לא תאכל הנפש עם הבשר וגם נבילה ג"כ כתיב לא תאכלו כל נבילה ומדקאמר רב שאם אכל צפור טהורה בחייה בכל שהוא משמע ליה דמשום דהוי בריה מחייב עלה משום נבילה אף דלית בה אלא כל שהוא בשר אבל אם מתה בעינן כזית בשר שלם ובהכי ניחא דרישא וסיפא דוקא קאמר וא"כ תקשה לרב דמאי שנא גבי אבר מן החי דמחייב בצירוף גידין ועצמות וגבי נבילה בעי כזית בשר דוקא הא לשון אכילה הוא דכתיבה בתרוויהו. ומתרץ ליה דה"נ הכזית דקאמר הכוונה ע"י צירוף ונקט לשון משהו משום ליתא דלישנא דר' נחמן כדקאמר לעיל ומינה דלישנא דכל שהוא דתפס בחייה הוי נמי ע"י צירוף ואין לתמוה איך מחייב בחייה משום נבילה דדוגמתה איתא בפרק אלו הן הלוקין גבי רסק ט' נמלות ואחד חי דמחייב משום נבילה ופירש"י משום דכשבלעה היא מתה ואף דנבילה דהתם לאו דוקא וכמו שכתבתי בסוף פ"ב עיי"ש נקוט מיהא דבשעת בליעתה מתה וכו' ודו"ק ומכאן אתה למד שמ"ש רבינו לקמן דין י"ח דהעצמות והגידין אין מצטרפין עם הבשר הכוונה כשאין הבשר מאותו אבר דאם הוא מהאבר עצמו פשיטא שיצטרף דומיא דהכא וכן פסק רבינו להדיא פ"ה דין ג' גבי אבר מן החי שהיא המימרא דרב כנ"ל.
 
 
 
@@ -41676,7 +41497,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/5:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/5:5:2)
 
 
-**אכן**מאי דקשיא על רבינו הא דקשיא דנראה דפליג מניה וביה דממ"ש ברישא ונטרפה בנטילתו משמע דאם היתה טריפה מקדם אינו חייב משום אמ"ה אלא משום טריפה שהרי אין שני האיסורין באים כאחד וממ"ש אח"כ דאם תלש חלב מן הטריפה דחייב שלש משמע דאף אם כבר היתה טריפה מ"מ חייב נמי משום אמ"ה והוי דבר והפכו סמוך ונראה ותו דמ"ש וכן התולש חלב מן החי ואכלו לוקה משום אמ"ה ומשום חלב קשה דבזה אין השני איסורין באים כאחד דודאי איסור חלב קדים וכבר ראיתי להרלב"ח סי' פ"ב והרב לח"מ במהדורא קמא ומהדורא בתרא דף קל"א והפר"ח יו"ד סי' ס"ב שעמדו בזה.
+**אכן** מאי דקשיא על רבינו הא דקשיא דנראה דפליג מניה וביה דממ"ש ברישא ונטרפה בנטילתו משמע דאם היתה טריפה מקדם אינו חייב משום אמ"ה אלא משום טריפה שהרי אין שני האיסורין באים כאחד וממ"ש אח"כ דאם תלש חלב מן הטריפה דחייב שלש משמע דאף אם כבר היתה טריפה מ"מ חייב נמי משום אמ"ה והוי דבר והפכו סמוך ונראה ותו דמ"ש וכן התולש חלב מן החי ואכלו לוקה משום אמ"ה ומשום חלב קשה דבזה אין השני איסורין באים כאחד דודאי איסור חלב קדים וכבר ראיתי להרלב"ח סי' פ"ב והרב לח"מ במהדורא קמא ומהדורא בתרא דף קל"א והפר"ח יו"ד סי' ס"ב שעמדו בזה.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 5:5:3
@@ -41684,7 +41505,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/5:5:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/5:5:3)
 
 
-**אך**לענ"ד נראה לקרב מה שרחקו ז"ל וזה דהרב המגיד ז"ל כתב בתלש אבר מן החי ונטרפה בנטילתו וכו' דהוי אוקמתא דרבא בפלוגתא דר' יוחנן וריש לקיש וכן הוא דבפ' גיד הנשה (חולין דף ק"ג) רבא אמר כגון שתלש ממנה אבר ונטרפה בו מר סבר (דהיינו ר"י) בהמה בחייה לאו לאברים עומדת איסור אבר ואיסור טריפה בהדי הדדי קאתו וכו' תו מייתי תלמודא פלוגתא דר"י ור"ל באכל חלב מן החי מן הטריפה דר"י מחייב שלש ור"ל שנים ושקיל וטרי בהא ומתרץ דכו"ע ס"ל דבהמה בחייה לאברים עומדת ובכגון שנטרפה לאחר מכאן ובמתה איסור טריפה אי חל אאיסור אבר קא מפלגי מר סבר (דהיינו ר"י) אתי וחייל מידי דהוה אחלב דאמר מר התורה אמרה יבא איסור נבלה יחול על איסור חלב ויבא איסור טריפה יחול על איסור חלב וכו' ע"כ והנה הדבר מבואר דלרבא דאוקים ברישא בתלש האבר ונטרפה בנטילתו בהכרח גם בהך דאכל חלב מן הטריפה מוקים לה נמי בנטרפה בעת שתלש החלב וכמ"ש התוס' ז"ל ד"ה דאיסור חלב וכו' ומגו דאתי איסור טריפה וחייל אאיסור אבר דבהדי הדדי קאתו חייל נמי אחלב מכח מימרת רבא גופיה (כדאיתא בזבחים דף ע') התורה אמרה יבא איסור נבילה ויחול על איסור חלב ויבא איסור טריפה ויחול על איסור חלב ואין לומר בזה איסור חל על איסור כיון שהתורה הקפידה להדיא וכלומר דאף דבעלמא אין איסור חל על איסור הכא חל.
+**אך** לענ"ד נראה לקרב מה שרחקו ז"ל וזה דהרב המגיד ז"ל כתב בתלש אבר מן החי ונטרפה בנטילתו וכו' דהוי אוקמתא דרבא בפלוגתא דר' יוחנן וריש לקיש וכן הוא דבפ' גיד הנשה (חולין דף ק"ג) רבא אמר כגון שתלש ממנה אבר ונטרפה בו מר סבר (דהיינו ר"י) בהמה בחייה לאו לאברים עומדת איסור אבר ואיסור טריפה בהדי הדדי קאתו וכו' תו מייתי תלמודא פלוגתא דר"י ור"ל באכל חלב מן החי מן הטריפה דר"י מחייב שלש ור"ל שנים ושקיל וטרי בהא ומתרץ דכו"ע ס"ל דבהמה בחייה לאברים עומדת ובכגון שנטרפה לאחר מכאן ובמתה איסור טריפה אי חל אאיסור אבר קא מפלגי מר סבר (דהיינו ר"י) אתי וחייל מידי דהוה אחלב דאמר מר התורה אמרה יבא איסור נבלה יחול על איסור חלב ויבא איסור טריפה יחול על איסור חלב וכו' ע"כ והנה הדבר מבואר דלרבא דאוקים ברישא בתלש האבר ונטרפה בנטילתו בהכרח גם בהך דאכל חלב מן הטריפה מוקים לה נמי בנטרפה בעת שתלש החלב וכמ"ש התוס' ז"ל ד"ה דאיסור חלב וכו' ומגו דאתי איסור טריפה וחייל אאיסור אבר דבהדי הדדי קאתו חייל נמי אחלב מכח מימרת רבא גופיה (כדאיתא בזבחים דף ע') התורה אמרה יבא איסור נבילה ויחול על איסור חלב ויבא איסור טריפה ויחול על איסור חלב ואין לומר בזה איסור חל על איסור כיון שהתורה הקפידה להדיא וכלומר דאף דבעלמא אין איסור חל על איסור הכא חל.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 5:5:4
@@ -41692,7 +41513,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/5:5:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/5:5:4)
 
 
-**מעתה**רבינו שהקדים בדבריו דנטרפה בנטילתו וכו' ופירש שהרי שני האיסורין באים כאחד יצא לנו דכל מ"ש אחרי זה הוא מזה הטעם ולזה נתכוון בתיבת וכן שהוסיף לומר דזה כעין זה ומשום שלא נאמרה אוקמתא זו בגמ' להדיא בתלש חלב וכו' דהיינו בנטרפה בנטילתו לא חש לבאר וכתב סתם תלש חלב מן הטריפה וכו' דהכוונה שנטרפה בנטילתו דאין לטעות בזה כיון שכבר הקדים דלחייבו יותר ממלקות אחד בעינן שהשנים או שלשה איסורין יבואו כאחד ונמצא דפסק כרבא שהוא בתרא בכל החלוקות ובהמה בחייה לאו לאיברים עומדת וכו' ואף אם נראה לפרש דברי רבינו כפשטן דבתלש חלב מן הטריפה הוי כפשוטו אפילו שהיתה טריפה מקדם ומן הטעם האמור יבא איסור טריפה ויחול על איסור חלב וכו' ואין להכריח מכאן דגם ברישא בתלש אבר מן החי אפילו שהיתה טריפה מקדם קאמר דהא חלב שאני כמבואר.
+**מעתה** רבינו שהקדים בדבריו דנטרפה בנטילתו וכו' ופירש שהרי שני האיסורין באים כאחד יצא לנו דכל מ"ש אחרי זה הוא מזה הטעם ולזה נתכוון בתיבת וכן שהוסיף לומר דזה כעין זה ומשום שלא נאמרה אוקמתא זו בגמ' להדיא בתלש חלב וכו' דהיינו בנטרפה בנטילתו לא חש לבאר וכתב סתם תלש חלב מן הטריפה וכו' דהכוונה שנטרפה בנטילתו דאין לטעות בזה כיון שכבר הקדים דלחייבו יותר ממלקות אחד בעינן שהשנים או שלשה איסורין יבואו כאחד ונמצא דפסק כרבא שהוא בתרא בכל החלוקות ובהמה בחייה לאו לאיברים עומדת וכו' ואף אם נראה לפרש דברי רבינו כפשטן דבתלש חלב מן הטריפה הוי כפשוטו אפילו שהיתה טריפה מקדם ומן הטעם האמור יבא איסור טריפה ויחול על איסור חלב וכו' ואין להכריח מכאן דגם ברישא בתלש אבר מן החי אפילו שהיתה טריפה מקדם קאמר דהא חלב שאני כמבואר.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 5:5:5
@@ -41700,7 +41521,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/5:5:5](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/5:5:5)
 
 
-**גם**הרב פר"ח ז"ל הוסיף להקשות על רבינו דכיון דפסק פי"ז דהל' איסורי ביאה כמ"ד איסור חל על איסור באיסור מוסיף ואבר מן החי איסור מוסיף מקרי כיון שעד עכשיו היה מותר לבני נח ועכשיו ניתוסף בו איסור שאסור לבני נח וכו"ע ולפי תירוצו של הפר"ח ז"ל עולה דהן הכי נמי עיין עליו. ולענ"ד נראה דאם איתא הו"ל לרבינו להשמיענו דין זה בפירוש כי חידוש גדול הוא ולא לכתוב ונטרפה בנטילתו דמדיוק דבריו משמע בהיפך לכך נראה ודאי דלדעת רבינו אין זה איסור מוסיף ובעינן דנטרפה בנטילתו דוקא כמבואר כדי שיבואו השני איסורין כאחד ולא אמרינן איסור מוסיף אלא במה שאיסורו נוהג בישראל דוקא כהנהו שכתב רבינו פי"ז דהל' איסורי ביאה ופ"ז גבי כה"ג וכהן הדיוט וכיוצא אבל באיסורי בני נח אין לנו עסק בהם שיקרא בשביל זה איסור מוסיף ואם איתא הו"ל לרבינו להזכירו להדיא ודו"ק כי נלע"ד פשוט. גם מה שהקשה הרב שם בסוף דבריו מדברי התוס' ד"ה שאין בו כזית וכו' זה לפי שיטתו בדברי רבינו אבל לפי מה שכתבנו דרבינו פוסק להדיא כמ"ד בהמה בחייה לאו לאברים עומדת אין כאן קושי ודו"ק.
+**גם** הרב פר"ח ז"ל הוסיף להקשות על רבינו דכיון דפסק פי"ז דהל' איסורי ביאה כמ"ד איסור חל על איסור באיסור מוסיף ואבר מן החי איסור מוסיף מקרי כיון שעד עכשיו היה מותר לבני נח ועכשיו ניתוסף בו איסור שאסור לבני נח וכו"ע ולפי תירוצו של הפר"ח ז"ל עולה דהן הכי נמי עיין עליו. ולענ"ד נראה דאם איתא הו"ל לרבינו להשמיענו דין זה בפירוש כי חידוש גדול הוא ולא לכתוב ונטרפה בנטילתו דמדיוק דבריו משמע בהיפך לכך נראה ודאי דלדעת רבינו אין זה איסור מוסיף ובעינן דנטרפה בנטילתו דוקא כמבואר כדי שיבואו השני איסורין כאחד ולא אמרינן איסור מוסיף אלא במה שאיסורו נוהג בישראל דוקא כהנהו שכתב רבינו פי"ז דהל' איסורי ביאה ופ"ז גבי כה"ג וכהן הדיוט וכיוצא אבל באיסורי בני נח אין לנו עסק בהם שיקרא בשביל זה איסור מוסיף ואם איתא הו"ל לרבינו להזכירו להדיא ודו"ק כי נלע"ד פשוט. גם מה שהקשה הרב שם בסוף דבריו מדברי התוס' ד"ה שאין בו כזית וכו' זה לפי שיטתו בדברי רבינו אבל לפי מה שכתבנו דרבינו פוסק להדיא כמ"ד בהמה בחייה לאו לאברים עומדת אין כאן קושי ודו"ק.
 
 
 
@@ -41741,7 +41562,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/5:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/5:8:2)
 
 
-**ודע**שראיתי להכנה"ג שם בהגהת הטור סימן כ' שנתקשה בדברי רבינו שלא הזכיר ההיא דניטל שליש התחתון סמוך לעצם ונשארו שני שלישים ועוד דאיך פסק שעור לבדו מציל ולא חש למ"ש בגמ' דילמא דקנה משכא שהכוונה שנשאר העור ע"ג העצם והוא מחזיק בשלו והנה המדקדק בדברי רבינו נלע"ד שיתיישבו דבריו על נכון דזה שלא כתב לאיסור להדיא כשאר מקומות אלא כתב בכל אלו מורין לאיסור שכוונה על צד החומרא ואם כן אף דקנה משכא דעתו ז"ל שיש להחמיר כיון דבגמרא לא נאמר אלא בלשון דילמא וכשכתב או שנגרר הבשר מלמעלה וכו' הכוונה דבכל גווני יש להחמיר וס"ל דניטל שליש לאו דוקא מכ"ש למסקנא דמלתא דסמכינן להרפואה שאם יתרפא באיזה אופן שיהיה חוזר לכשרותו ולהכי סתם הדברים וחש להחמיר בכל גווני ועיין להכנה"ג שם בהגהת הרב ב"י סי' ס"ט וכל זה אם נאמר דרבינו גריס כנוסחאות שלפנינו דאם נאמר כמ"ש הרב המגיד ז"ל דאולי היה לרבינו גירסא אחרת וכו' ואין מקום לשום קושי ועיין עוד להרלב"ח סי' פ"ג.
+**ודע** שראיתי להכנה"ג שם בהגהת הטור סימן כ' שנתקשה בדברי רבינו שלא הזכיר ההיא דניטל שליש התחתון סמוך לעצם ונשארו שני שלישים ועוד דאיך פסק שעור לבדו מציל ולא חש למ"ש בגמ' דילמא דקנה משכא שהכוונה שנשאר העור ע"ג העצם והוא מחזיק בשלו והנה המדקדק בדברי רבינו נלע"ד שיתיישבו דבריו על נכון דזה שלא כתב לאיסור להדיא כשאר מקומות אלא כתב בכל אלו מורין לאיסור שכוונה על צד החומרא ואם כן אף דקנה משכא דעתו ז"ל שיש להחמיר כיון דבגמרא לא נאמר אלא בלשון דילמא וכשכתב או שנגרר הבשר מלמעלה וכו' הכוונה דבכל גווני יש להחמיר וס"ל דניטל שליש לאו דוקא מכ"ש למסקנא דמלתא דסמכינן להרפואה שאם יתרפא באיזה אופן שיהיה חוזר לכשרותו ולהכי סתם הדברים וחש להחמיר בכל גווני ועיין להכנה"ג שם בהגהת הרב ב"י סי' ס"ט וכל זה אם נאמר דרבינו גריס כנוסחאות שלפנינו דאם נאמר כמ"ש הרב המגיד ז"ל דאולי היה לרבינו גירסא אחרת וכו' ואין מקום לשום קושי ועיין עוד להרלב"ח סי' פ"ג.
 
 
 
@@ -41760,7 +41581,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/5:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/5:9:2)
 
 
-**מעתה**חל עלינו חובת ביאו"ר להציל רבינו מקושיית מרן ז"ל והנה המדקדק בדברי רבינו שכתב ואח"כ נשחט או נולד נראה שכוונתו שאחר קצת זמן נולד מדלא כתב ונשחט או נולד וכן דקדק בלשונו לקמן שכתב בלשון זה והשכל מחייבו שאם הוציא האבר בשעת לידה והחזירו ובאותו העת נולד כולו אין זה הוצאה לענין שיאסר האבר דזו לידה גמורה מקרי כיון דאורחיה בהכי ולא חש רבינו שנטעה בזה דהא אי אפשר לעובר שיצא כולו בבת אחת ופשיטא שמ"ש או נולד הכוונה שאח"כ נתחדש לו שעת הלידה לא שבעת שהוציא האבר נולד זו נראית כוונת רבינו האמתית ועפ"ז נמשך הלשון ג"כ שכתב לקמן ואח"כ נולד שהחלב אסור דאח"כ נולד ר"ל שנתחדש לו אח"כ שעת הלידה מה שלא היה בעת הוצאת האבר ועפ"ז קושיית מרן מתורצת דפשיטא דאין מציאות רוב הבהמות דקודם שעת לידה יוצאים האיברים אלא מיעוטא דמיעוטא וזהו עיקר דין המשנה דבהמה המקשה לילד והוציא העובר ידו והחזירה דנאסר האבר אף שילדתו אח"כ כדמוכח בגמרא להדיא והיינו טעמא מפני שלא היה בשעת לידה דקשתה לילד אבל לא הגיעה השעה האמתית דאם הגיעה אף שיצא האבר והחזירו הרי הוא כילוד כנ"ל דאי אפשר להולד להוולד כולו כאחד ונמצאו דברי הכלבו ז"ל שהביא מרן בב"י יו"ד סי' י"ד קיימין וכן מצאתי להרב דמשק אליעזר דף קפ"ו עיי"ש והכנה"ג יו"ד שם דחה דבריו ולא מצאתי דחייה גמורה בדבריו דעכ"פ מ"ש כטריפה וכו' הוא בכולל דמה טריפה אין לה שום היתר בעולם אף זה האבר שיצא אין לו שום היתר בין שנשחטה אמו בין שילדתו אח"כ כיון שלא היה בשעת לידה עיי"ש. וכן נראית דעת הטור שם ואין צריך לידחק בדברי הרב ב"י שם וכן הבין בס' פרי תואר ז"ל עיי"ש ולענ"ד נראה דעת רבינו האמתית זו היא והמעיין יבחר.
+**מעתה** חל עלינו חובת ביאו"ר להציל רבינו מקושיית מרן ז"ל והנה המדקדק בדברי רבינו שכתב ואח"כ נשחט או נולד נראה שכוונתו שאחר קצת זמן נולד מדלא כתב ונשחט או נולד וכן דקדק בלשונו לקמן שכתב בלשון זה והשכל מחייבו שאם הוציא האבר בשעת לידה והחזירו ובאותו העת נולד כולו אין זה הוצאה לענין שיאסר האבר דזו לידה גמורה מקרי כיון דאורחיה בהכי ולא חש רבינו שנטעה בזה דהא אי אפשר לעובר שיצא כולו בבת אחת ופשיטא שמ"ש או נולד הכוונה שאח"כ נתחדש לו שעת הלידה לא שבעת שהוציא האבר נולד זו נראית כוונת רבינו האמתית ועפ"ז נמשך הלשון ג"כ שכתב לקמן ואח"כ נולד שהחלב אסור דאח"כ נולד ר"ל שנתחדש לו אח"כ שעת הלידה מה שלא היה בעת הוצאת האבר ועפ"ז קושיית מרן מתורצת דפשיטא דאין מציאות רוב הבהמות דקודם שעת לידה יוצאים האיברים אלא מיעוטא דמיעוטא וזהו עיקר דין המשנה דבהמה המקשה לילד והוציא העובר ידו והחזירה דנאסר האבר אף שילדתו אח"כ כדמוכח בגמרא להדיא והיינו טעמא מפני שלא היה בשעת לידה דקשתה לילד אבל לא הגיעה השעה האמתית דאם הגיעה אף שיצא האבר והחזירו הרי הוא כילוד כנ"ל דאי אפשר להולד להוולד כולו כאחד ונמצאו דברי הכלבו ז"ל שהביא מרן בב"י יו"ד סי' י"ד קיימין וכן מצאתי להרב דמשק אליעזר דף קפ"ו עיי"ש והכנה"ג יו"ד שם דחה דבריו ולא מצאתי דחייה גמורה בדבריו דעכ"פ מ"ש כטריפה וכו' הוא בכולל דמה טריפה אין לה שום היתר בעולם אף זה האבר שיצא אין לו שום היתר בין שנשחטה אמו בין שילדתו אח"כ כיון שלא היה בשעת לידה עיי"ש. וכן נראית דעת הטור שם ואין צריך לידחק בדברי הרב ב"י שם וכן הבין בס' פרי תואר ז"ל עיי"ש ולענ"ד נראה דעת רבינו האמתית זו היא והמעיין יבחר.
 
 
 
@@ -41804,7 +41625,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/8:16:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/8:16:2)
 
 
-**והנראה**לענ"ד יותר פשוט דכוונת התלמוד דהוה אמינא דכי אף אי נימא דאסור משום אבר מן החי מ"מ מזה הפסוק יש ללמוד דשרי לסחורה כי היכי דשרי רחמנא להדיא החלב דכתיב ביה יעשה לכל מלאכה אבל שאר איסורין באיסורייהו קיימי אף לסחורה וכן מצאתי להכנה"ג שם והיה עולה בדעתי תירוץ אחר ומצאתיו ג"כ בהפר"ח שם דההיא בדנזדמנו לו קאמר כלומר דומיא דצייד וכו' אך הוא דחוק הרבה שהרי מייתי שם נמי מקרא דודי חלב עזים ללחמך ללחם ביתך ודאי דילמא וכו' ובאותו פסוק הוא דוחק גמור לומר דאיירי בנזדמנו לו דהא דרך תוכחה ומוסר קאמר ועיין פרטי דינין זה לשו"ת שי למורא.
+**והנראה** לענ"ד יותר פשוט דכוונת התלמוד דהוה אמינא דכי אף אי נימא דאסור משום אבר מן החי מ"מ מזה הפסוק יש ללמוד דשרי לסחורה כי היכי דשרי רחמנא להדיא החלב דכתיב ביה יעשה לכל מלאכה אבל שאר איסורין באיסורייהו קיימי אף לסחורה וכן מצאתי להכנה"ג שם והיה עולה בדעתי תירוץ אחר ומצאתיו ג"כ בהפר"ח שם דההיא בדנזדמנו לו קאמר כלומר דומיא דצייד וכו' אך הוא דחוק הרבה שהרי מייתי שם נמי מקרא דודי חלב עזים ללחמך ללחם ביתך ודאי דילמא וכו' ובאותו פסוק הוא דוחק גמור לומר דאיירי בנזדמנו לו דהא דרך תוכחה ומוסר קאמר ועיין פרטי דינין זה לשו"ת שי למורא.
 
 
 
@@ -41848,7 +41669,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:2:2)
 
 
-**אך**מה שיש להקשות ממ"ש בפי"ח דפסולי המוקדשין דין ג' וז"ל כל קרבן שנאמר שהוא פסול בין שנפסל במחשבה בין במעשה וכו' כל האוכל ממנו כזית במזיד לוקה שנאמר לא תאכל כל תועבה מפי השמועה למדו שאין הכתוב מזהיר אלא על פסולי המוקדשין ע"כ. ומדדקדק לכתוב שאין הכתוב מזהיר וכו' משמע דדוקא קאמר וזה הוציאו רבינו מהספרי ג"כ פרשת ראה דאיתא התם ר' אליעזר אומר מנין לצורם אוזן בכור ואוכל ממנו שהוא בלא תעשה ת"ל לא תאכל כל תועבה אחרים אומרים בפסולי המוקדשין הכתוב מדבר נאמר כאן תועבה ונאמר להלן לא תזבח לה' אלהיך שור ושה וכו' מה תועבה האמורה להלן בפסולי המוקדשין הכתוב מדבר אף תועבה האמורה כאן בפסולי המוקדשין הכתוב מדבר ומדיליף לה בגזירה שוה משמע דדוקא קאמר ולא אתא לדרשא דכל שתעבתי לך. תדע עוד דרבינו פסק פ"ב דבכורות דין ז' דהמטיל מום בבכור הואיל ועשה עבירה קונסין אותו ואינו נשחט על מום זה וכו' הרי דאין בו שום איסור מדאורייתא ולא ס"ל כר"א דקתני בספרי דיש בו בל"ת מלא תאכל כל תועבה ואם איתא לדברי מרן דדרשינן האי קרא לכל שתעבתי למה לא יאסור מטיל מום בבכור אכילתו לפחות וכבר ראיתי להכנה"ג יו"ד סי' פ"ז שהאריך הרבה בכוונת רבינו ונתקשה קושיות אחרות על לשון זה של מרן ז"ל והניחו בצ"ע ולא הזכיר קושיין כלל ועיין להרא"ם פרשת ראה ודינא דחיי דף קל"א.
+**אך** מה שיש להקשות ממ"ש בפי"ח דפסולי המוקדשין דין ג' וז"ל כל קרבן שנאמר שהוא פסול בין שנפסל במחשבה בין במעשה וכו' כל האוכל ממנו כזית במזיד לוקה שנאמר לא תאכל כל תועבה מפי השמועה למדו שאין הכתוב מזהיר אלא על פסולי המוקדשין ע"כ. ומדדקדק לכתוב שאין הכתוב מזהיר וכו' משמע דדוקא קאמר וזה הוציאו רבינו מהספרי ג"כ פרשת ראה דאיתא התם ר' אליעזר אומר מנין לצורם אוזן בכור ואוכל ממנו שהוא בלא תעשה ת"ל לא תאכל כל תועבה אחרים אומרים בפסולי המוקדשין הכתוב מדבר נאמר כאן תועבה ונאמר להלן לא תזבח לה' אלהיך שור ושה וכו' מה תועבה האמורה להלן בפסולי המוקדשין הכתוב מדבר אף תועבה האמורה כאן בפסולי המוקדשין הכתוב מדבר ומדיליף לה בגזירה שוה משמע דדוקא קאמר ולא אתא לדרשא דכל שתעבתי לך. תדע עוד דרבינו פסק פ"ב דבכורות דין ז' דהמטיל מום בבכור הואיל ועשה עבירה קונסין אותו ואינו נשחט על מום זה וכו' הרי דאין בו שום איסור מדאורייתא ולא ס"ל כר"א דקתני בספרי דיש בו בל"ת מלא תאכל כל תועבה ואם איתא לדברי מרן דדרשינן האי קרא לכל שתעבתי למה לא יאסור מטיל מום בבכור אכילתו לפחות וכבר ראיתי להכנה"ג יו"ד סי' פ"ז שהאריך הרבה בכוונת רבינו ונתקשה קושיות אחרות על לשון זה של מרן ז"ל והניחו בצ"ע ולא הזכיר קושיין כלל ועיין להרא"ם פרשת ראה ודינא דחיי דף קל"א.
 
 
 
@@ -41897,7 +41718,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:5:2)
 
 
-**ומ"ש**רבינו
+**ומ"ש** רבינו
 
 
 ###### Maaseh Rokeach on Forbidden Foods 9:5:3
@@ -41924,7 +41745,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:6:2)
 
 
-**ודע**דבגמרא דף קי"ג בעא מניה רב אחדבוי בר אמי מרב המבשל בחלב הגדיה שלא הניקה מהו אמר ליה מדאצטריך לשמואל למימר בחלב אמו ולא בחלב זכר זכר הוא דלא אתי לכלל אם אבל האי כיון דבא לכלל אם אסור ע"כ ורבינו השמיטה גם הרי"ף והרא"ש לא הזכירוהו ונלע"ד דכיון שכתבו דין חלב זכר שאין לוקין עליו משום דלא אתי לכלל אם מכלל דגדיה שלא הניקה דאתיא לכלל אם פשיטא שהוא חייב אכן אכתי קצת קשה למה לא הזכירוהו להדיא לענין המלקות שהוא חידוש עכ"פ ונראה שדייקו ז"ל מלשון הגמ' דקאמר אסור ולא קאמר חייב משמע קצת דאיסורא דאורייתא בעלמא קאמר אבל לענין מלקות אפשר דבעינן אם כפשטיה דקרא ולכך סמכו עצמן על מאי דכתבו חלב זכר פטור דמשמעותו דאיסורא איכא עכ"פ מעתה מכ"ש וק"ו גדיה שלא הניקה ולכך לא חשו לבארו ועיין להרב דמשק אליעזר דף שצ"ו.
+**ודע** דבגמרא דף קי"ג בעא מניה רב אחדבוי בר אמי מרב המבשל בחלב הגדיה שלא הניקה מהו אמר ליה מדאצטריך לשמואל למימר בחלב אמו ולא בחלב זכר זכר הוא דלא אתי לכלל אם אבל האי כיון דבא לכלל אם אסור ע"כ ורבינו השמיטה גם הרי"ף והרא"ש לא הזכירוהו ונלע"ד דכיון שכתבו דין חלב זכר שאין לוקין עליו משום דלא אתי לכלל אם מכלל דגדיה שלא הניקה דאתיא לכלל אם פשיטא שהוא חייב אכן אכתי קצת קשה למה לא הזכירוהו להדיא לענין המלקות שהוא חידוש עכ"פ ונראה שדייקו ז"ל מלשון הגמ' דקאמר אסור ולא קאמר חייב משמע קצת דאיסורא דאורייתא בעלמא קאמר אבל לענין מלקות אפשר דבעינן אם כפשטיה דקרא ולכך סמכו עצמן על מאי דכתבו חלב זכר פטור דמשמעותו דאיסורא איכא עכ"פ מעתה מכ"ש וק"ו גדיה שלא הניקה ולכך לא חשו לבארו ועיין להרב דמשק אליעזר דף שצ"ו.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 9:6:3
@@ -41940,7 +41761,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:6:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:6:4)
 
 
-**אך**הרב ב"ח בקונטרס אחרון כתב וז"ל ולפענ"ד נראה דלא דמי לביצת נבילה שנגמרה ומונח בנבילה כמונח בכד אבל החלב שנבלע בגומות דינו כנבילה עצמה כאבר מאיבריה וראיה מדכתב הרמב"ם פ"ד מהלכות מאכלות אסורות קיבת הנבילה מותרת מפני שהוא כשאר טנופת שבגוף אלמא דאי לא הוי טנופת דינו כנבילה ואע"ג דאיכא למימר דאפילו לא הוי טנופת אינה אסורה אלא מדרבנן מ"מ אין זה אלא בקיבתה של נבילה שינקה מן הכשרה אבל חלב נבילה גופה חשוב כגופה ולוקה עליה משום נבילה עכ"ל. והמדייק בדברי רבינו בריש פ"ג נראה שחלב הנבילה הוא מותר מדין תורה כמו הביצה שכתב וז"ל כל מאכל היוצא מן המינים האסורים (דמשמע שהם אסורין מעיקרן ולהכי נקט לשון מן המינים) וכו' כגון חלב בהמה וחיה טמאים וביצי עוף ודג טמאים אסור באכילה מן התורה וכו' ע"כ הרי שהשוה החלב לביצה לענין הטמאים ומינה נמי לטהורים דכיון שהביצה מותרת ה"ה לחלב ועוד דשם בדין י"ב וי"ג הביא דין החלב וגבינות הגוים שהחלב טמא אינו עומד ואם איתא אמאי לא חש לחלב הנבילה דהגם שהוא דבר קצת רחוק מ"מ הרי הוא עומד. גם בדין הקיבה פ"ד דין י"ט הו"ל לרבינו לחלק בין הקרוש להצלול אם איתא דבצלול לוקה ואיך שיהיה אם איתא דיש חיוב מלקות בחלב הנבילה הו"ל לרבינו לבארו להדיא ודו"ק.
+**אך** הרב ב"ח בקונטרס אחרון כתב וז"ל ולפענ"ד נראה דלא דמי לביצת נבילה שנגמרה ומונח בנבילה כמונח בכד אבל החלב שנבלע בגומות דינו כנבילה עצמה כאבר מאיבריה וראיה מדכתב הרמב"ם פ"ד מהלכות מאכלות אסורות קיבת הנבילה מותרת מפני שהוא כשאר טנופת שבגוף אלמא דאי לא הוי טנופת דינו כנבילה ואע"ג דאיכא למימר דאפילו לא הוי טנופת אינה אסורה אלא מדרבנן מ"מ אין זה אלא בקיבתה של נבילה שינקה מן הכשרה אבל חלב נבילה גופה חשוב כגופה ולוקה עליה משום נבילה עכ"ל. והמדייק בדברי רבינו בריש פ"ג נראה שחלב הנבילה הוא מותר מדין תורה כמו הביצה שכתב וז"ל כל מאכל היוצא מן המינים האסורים (דמשמע שהם אסורין מעיקרן ולהכי נקט לשון מן המינים) וכו' כגון חלב בהמה וחיה טמאים וביצי עוף ודג טמאים אסור באכילה מן התורה וכו' ע"כ הרי שהשוה החלב לביצה לענין הטמאים ומינה נמי לטהורים דכיון שהביצה מותרת ה"ה לחלב ועוד דשם בדין י"ב וי"ג הביא דין החלב וגבינות הגוים שהחלב טמא אינו עומד ואם איתא אמאי לא חש לחלב הנבילה דהגם שהוא דבר קצת רחוק מ"מ הרי הוא עומד. גם בדין הקיבה פ"ד דין י"ט הו"ל לרבינו לחלק בין הקרוש להצלול אם איתא דבצלול לוקה ואיך שיהיה אם איתא דיש חיוב מלקות בחלב הנבילה הו"ל לרבינו לבארו להדיא ודו"ק.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 9:6:5
@@ -41986,7 +41807,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:8:2)
 
 
-**והרב**ב"י כתב דכיון דהרמב"ם והרא"ש מסכימין כדברי הרב רבינו אפרים (שהביאו התוס' ז"ל דף ק') הכי נקטינן וכ"ש שהרשב"א והרה"מ והרמב"ן בתשובות מסכימין וכו' ואע"ג דהר"ן לא ס"ל כוותיה מ"מ הרי כתב דבשאר איסורין לא אמרינן חתיכה עצמה נעשית נבילה אלא מדרבנן וכיון דפלוגתא בדרבנן הוא נקטינן לקולא כנ"ל עכ"ל. ולכאורה קשה טובא במ"ש וכיון דפלוגתא בדרבנן היא וכו' דכיון שהזכיר הרמב"ם והרא"ש והרשב"א והרמב"ן שפסקו להקל הו"ל הר"ן יחיד לגבייהו וכיון דהוו רובא דמנכר אף את"ל דהוה איסורא דאורייתא כרובא הו"ל למפסק אכן י"ל בחדא מתרתי או דקאי למ"ש שם לעיל מינה בשם הסמ"ג בד"ה ופסק רבינו אפרים וכו' דאין לעשות מעשה להקל כדברי רבינו אפרים כי כל רבותינו הקדמונים חולקים עליו ובסמ"ק כתב דאין השיטה מוכחת כדברי רבינו אפרים וכו' ע"כ. מעתה הרי כמה רבנים חלקו על רבינו אפרים ומשו"ה כתב דכיון דפלוגתא בדרבנן הוא נקטינן לקולא.
+**והרב** ב"י כתב דכיון דהרמב"ם והרא"ש מסכימין כדברי הרב רבינו אפרים (שהביאו התוס' ז"ל דף ק') הכי נקטינן וכ"ש שהרשב"א והרה"מ והרמב"ן בתשובות מסכימין וכו' ואע"ג דהר"ן לא ס"ל כוותיה מ"מ הרי כתב דבשאר איסורין לא אמרינן חתיכה עצמה נעשית נבילה אלא מדרבנן וכיון דפלוגתא בדרבנן הוא נקטינן לקולא כנ"ל עכ"ל. ולכאורה קשה טובא במ"ש וכיון דפלוגתא בדרבנן היא וכו' דכיון שהזכיר הרמב"ם והרא"ש והרשב"א והרמב"ן שפסקו להקל הו"ל הר"ן יחיד לגבייהו וכיון דהוו רובא דמנכר אף את"ל דהוה איסורא דאורייתא כרובא הו"ל למפסק אכן י"ל בחדא מתרתי או דקאי למ"ש שם לעיל מינה בשם הסמ"ג בד"ה ופסק רבינו אפרים וכו' דאין לעשות מעשה להקל כדברי רבינו אפרים כי כל רבותינו הקדמונים חולקים עליו ובסמ"ק כתב דאין השיטה מוכחת כדברי רבינו אפרים וכו' ע"כ. מעתה הרי כמה רבנים חלקו על רבינו אפרים ומשו"ה כתב דכיון דפלוגתא בדרבנן הוא נקטינן לקולא.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 9:8:3
@@ -41994,7 +41815,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:8:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:8:3)
 
 
-**אי**נמי י"ל משום דהר"ן ז"ל הזכיר הירושלמי דמסכת ערלה פ"ב דאיתא התם גריסין של תרומה שנפלו עם עדשין של חולין ויש בהם נותן טעם ריבה עליהן עדשין של חולין מותר עד כמה מרבה דרבי ורבי ישמעאל ב"ר יוסי על דעתיה דרבי דו אמר עד שירבה על כולהון על דעתיה דר"י ב"ר יוסי דו אמר עד שירבו על הנופלין ופירש מהר"י ליב ז"ל ריבה עליהן בשוגג מן העדשין עד שאין טעם הגריסין נרגשין מותר עד שירבה על כולהון אפילו על העדשים דלכתחילה נעשו העדשים חתיכה דאיסורא לפיכך צריך לבטל גם העדשין על הנופלין והן הגריסין שאין העדשים נעשין חתיכה דאיסורא ע"כ הרי דרבי דהלכה כמותו מחבירו ס"ל דחתיכה נעשית נבילה גם בשאר איסורין שמכח זה הירושלמי כתב הפר"ח שם ס"ק י"ד דמכל הפוסקים כרבינו אפרים נעלם זה הירושלמי וכו' דהדיעה מכרעת שאין להרהר אחריה וכו' עיי"ש.
+**אי** נמי י"ל משום דהר"ן ז"ל הזכיר הירושלמי דמסכת ערלה פ"ב דאיתא התם גריסין של תרומה שנפלו עם עדשין של חולין ויש בהם נותן טעם ריבה עליהן עדשין של חולין מותר עד כמה מרבה דרבי ורבי ישמעאל ב"ר יוסי על דעתיה דרבי דו אמר עד שירבה על כולהון על דעתיה דר"י ב"ר יוסי דו אמר עד שירבו על הנופלין ופירש מהר"י ליב ז"ל ריבה עליהן בשוגג מן העדשין עד שאין טעם הגריסין נרגשין מותר עד שירבה על כולהון אפילו על העדשים דלכתחילה נעשו העדשים חתיכה דאיסורא לפיכך צריך לבטל גם העדשין על הנופלין והן הגריסין שאין העדשים נעשין חתיכה דאיסורא ע"כ הרי דרבי דהלכה כמותו מחבירו ס"ל דחתיכה נעשית נבילה גם בשאר איסורין שמכח זה הירושלמי כתב הפר"ח שם ס"ק י"ד דמכל הפוסקים כרבינו אפרים נעלם זה הירושלמי וכו' דהדיעה מכרעת שאין להרהר אחריה וכו' עיי"ש.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 9:8:4
@@ -42002,7 +41823,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:8:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:8:4)
 
 
-**ואני**הצעיר אומר דחס לן לומר כן דודאי כל יקר ראתה עינם וגם הרב דמשק אליעזר הביא זה הירושלמי ואפ"ה כתב בדף שמ"ג דהלכתא כרבינו אפרים שהרמב"ם תלמיד תלמידו פסק כמותו וכו' עיי"ש והיינו טעמא דאלה הפוסקים זלה"ה שלא הזכירו זה הירושלמי משום דס"ל דפליג אגמרא דידן וא"כ זה הוא כוונתו דהרב ב"י ג"כ שכתב דכיון דהוי דרבנן נקטינן להקל כדבר האמור גם מהרש"ך ח"ב סי' ל"ה תמה על מי שרצה לפסוק דלא כרבינו אפרים ז"ל עיין עליו והביאו הרב כנה"ג סי' צ"ב בהגהת הטור אות מ' ושם ג"כ תמה על הרב ב"י שכתב דבשאר איסורין לא הוי אלא מדרבנן דהרי מדברי מהר"י קולון שורש קנ"ב נראה דלמאן דאסר גם בשאר איסורין ס"ל דהוי דאורייתא עיין שם.
+**ואני** הצעיר אומר דחס לן לומר כן דודאי כל יקר ראתה עינם וגם הרב דמשק אליעזר הביא זה הירושלמי ואפ"ה כתב בדף שמ"ג דהלכתא כרבינו אפרים שהרמב"ם תלמיד תלמידו פסק כמותו וכו' עיי"ש והיינו טעמא דאלה הפוסקים זלה"ה שלא הזכירו זה הירושלמי משום דס"ל דפליג אגמרא דידן וא"כ זה הוא כוונתו דהרב ב"י ג"כ שכתב דכיון דהוי דרבנן נקטינן להקל כדבר האמור גם מהרש"ך ח"ב סי' ל"ה תמה על מי שרצה לפסוק דלא כרבינו אפרים ז"ל עיין עליו והביאו הרב כנה"ג סי' צ"ב בהגהת הטור אות מ' ושם ג"כ תמה על הרב ב"י שכתב דבשאר איסורין לא הוי אלא מדרבנן דהרי מדברי מהר"י קולון שורש קנ"ב נראה דלמאן דאסר גם בשאר איסורין ס"ל דהוי דאורייתא עיין שם.
 
 
 
@@ -42062,7 +41883,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:13:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:13:3)
 
 
-**גם**מ"ש הרב ב"י שם דנפק"ל לרבינו מההיא דההוא כזיתא דתרבא וכו' וכתבו רבינו בכחל וה"ה בשאר איסורין ע"כ אין נראה כן מדברי רבינו וכבר הושג גם בזה עיין עליו מכ"ש דכחל לא הוי אלא מדרבנן ומשונה משאר איסורין שהוא מן המנין ואיך נלמוד שאר איסורין ממנו בסתם אכן מאי דנראה לענ"ד בדעת רבינו שהוא כפי' רש"י ממש אלא שבעוצם חכמתו רצה להשמיענו שני דינים בכלל אחד דידוע דדברי הגמ' ופי' רש"י קיימי אקדירה ראשונה דמשערינן כמו שבא לפנינו אחר שנתבשל אבל אם נפל אח"כ לקדירה שניה יש להסתפק שנשער כשעת נפילתו אחר שנתבשל בקדירה ראשונה דהא כבר שיערנו בו כך בפעם ראשונה ואף אם נצטמק יותר עכשיו אפשר שאין לשער אלא כמו בראשונה דהיינו כמה שקל דרך משל אם אחר שנתבשל בראשונה שקל ליטרא ועכשיו שנפל בקדירה שניה שוקל חצי ליטרא היה אפשר לומר שנשער בליטרא כמו ששיערנו בראשונה והיינו בשעה שנפל לכך כלל רבינו השני דינים במתק לשונו והאי אין משערין אלא כמות שהוא בעת שנתבשל לא כמות שהיה בשעה שנפל קאי לקדירה שניה שסיים ומינה אנו למדין גם לקדירה ראשונה דהדין ג"כ כך דמשערין כשעה שנתבשל ג"כ ולא חש לשנטעה ונאמר דבקדירה ראשונה שהיה בו האיסור נחמיר ונשער גם במאי דנפיק מניה דמכיון שלא ביאר סתמו כפירושו דדין קדירה ראשונה כדין קדירה שניה מכ"ש שכבר הקדים שמשערין בו בששים כבראשונה כלומר דשניהם שוין והמדקדק בדברי הרב המגיד יראה דלא פסיקא ליה מלתא בדעת רבינו מפני שהבין כפשטן של דברים דאקדירה ראשונה קאי ולכך כתב ומ"ש רבינו ואין משערין וכו' נראה שהוא פירוש וכו' ומדכתב לשון נראה הורה לנו שנסתפק קצת בדבר וכן סיים ויפרש רבינו או אף וכו' ולמה לא כתב ומפרש רבינו כדרכו בשאר מקומות אלא ודאי נראה שכתב כן מפני שנסתפק בדבר. אכן לפי דרכינו הכל מיושב ומתוקן כדבר האמור והמעיין יבחר כי תורה היא וכו'.
+**גם** מ"ש הרב ב"י שם דנפק"ל לרבינו מההיא דההוא כזיתא דתרבא וכו' וכתבו רבינו בכחל וה"ה בשאר איסורין ע"כ אין נראה כן מדברי רבינו וכבר הושג גם בזה עיין עליו מכ"ש דכחל לא הוי אלא מדרבנן ומשונה משאר איסורין שהוא מן המנין ואיך נלמוד שאר איסורין ממנו בסתם אכן מאי דנראה לענ"ד בדעת רבינו שהוא כפי' רש"י ממש אלא שבעוצם חכמתו רצה להשמיענו שני דינים בכלל אחד דידוע דדברי הגמ' ופי' רש"י קיימי אקדירה ראשונה דמשערינן כמו שבא לפנינו אחר שנתבשל אבל אם נפל אח"כ לקדירה שניה יש להסתפק שנשער כשעת נפילתו אחר שנתבשל בקדירה ראשונה דהא כבר שיערנו בו כך בפעם ראשונה ואף אם נצטמק יותר עכשיו אפשר שאין לשער אלא כמו בראשונה דהיינו כמה שקל דרך משל אם אחר שנתבשל בראשונה שקל ליטרא ועכשיו שנפל בקדירה שניה שוקל חצי ליטרא היה אפשר לומר שנשער בליטרא כמו ששיערנו בראשונה והיינו בשעה שנפל לכך כלל רבינו השני דינים במתק לשונו והאי אין משערין אלא כמות שהוא בעת שנתבשל לא כמות שהיה בשעה שנפל קאי לקדירה שניה שסיים ומינה אנו למדין גם לקדירה ראשונה דהדין ג"כ כך דמשערין כשעה שנתבשל ג"כ ולא חש לשנטעה ונאמר דבקדירה ראשונה שהיה בו האיסור נחמיר ונשער גם במאי דנפיק מניה דמכיון שלא ביאר סתמו כפירושו דדין קדירה ראשונה כדין קדירה שניה מכ"ש שכבר הקדים שמשערין בו בששים כבראשונה כלומר דשניהם שוין והמדקדק בדברי הרב המגיד יראה דלא פסיקא ליה מלתא בדעת רבינו מפני שהבין כפשטן של דברים דאקדירה ראשונה קאי ולכך כתב ומ"ש רבינו ואין משערין וכו' נראה שהוא פירוש וכו' ומדכתב לשון נראה הורה לנו שנסתפק קצת בדבר וכן סיים ויפרש רבינו או אף וכו' ולמה לא כתב ומפרש רבינו כדרכו בשאר מקומות אלא ודאי נראה שכתב כן מפני שנסתפק בדבר. אכן לפי דרכינו הכל מיושב ומתוקן כדבר האמור והמעיין יבחר כי תורה היא וכו'.
 
 
 
@@ -42169,7 +41990,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:26:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/9:26:2)
 
 
-**ואגב**ראיתי להזכיר קושיא עצומה ששמעתי מקשים על הזהר הקדוש שבפרשת משפטים בפסוק לא תבשל גדי וכו' כתב וז"ל אשכחן דכל מאן דאכיל האי מיכלא דאתחבר כחדא או בשעתא חדא או בסעודתא חדא וכו' משמע דבסעודה אחת אפילו שימשוך בה כל היום אסור לאכול שניהם ובפרשת פינחס דף רמ"ו כתב שביעאה מים אחרונים וכו' אמצעיים בין גבינה לבשר וכו' הרי דהתיר לאכול שניהם בסעודה אחת דהא אמצעיים לא שייכי אלא בסעודה אחת ולענ"ד נראה דברי הזהר הם עפ"י הדין ולחלק כמו שחילקו הפוסקים ז"ל בין כשהגבינה רכה לכשהיא קשה דכשהיא קשה הרי היא כמו בשר ואף אם אכל גבינה קשה תחילה אסור לאכול אחריה בשר אפילו על ידי קינוח והדחה והם דברי הזהר פרשת משפטים אבל כשהגבינה רכה שרי לאכול אחריה בשר ע"י קינוח והדחה והיינו מים אמצעיים שכתוב בפרשת פינחס ודו"ק.
+**ואגב** ראיתי להזכיר קושיא עצומה ששמעתי מקשים על הזהר הקדוש שבפרשת משפטים בפסוק לא תבשל גדי וכו' כתב וז"ל אשכחן דכל מאן דאכיל האי מיכלא דאתחבר כחדא או בשעתא חדא או בסעודתא חדא וכו' משמע דבסעודה אחת אפילו שימשוך בה כל היום אסור לאכול שניהם ובפרשת פינחס דף רמ"ו כתב שביעאה מים אחרונים וכו' אמצעיים בין גבינה לבשר וכו' הרי דהתיר לאכול שניהם בסעודה אחת דהא אמצעיים לא שייכי אלא בסעודה אחת ולענ"ד נראה דברי הזהר הם עפ"י הדין ולחלק כמו שחילקו הפוסקים ז"ל בין כשהגבינה רכה לכשהיא קשה דכשהיא קשה הרי היא כמו בשר ואף אם אכל גבינה קשה תחילה אסור לאכול אחריה בשר אפילו על ידי קינוח והדחה והם דברי הזהר פרשת משפטים אבל כשהגבינה רכה שרי לאכול אחריה בשר ע"י קינוח והדחה והיינו מים אמצעיים שכתוב בפרשת פינחס ודו"ק.
 
 
 
@@ -42210,7 +42031,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/10:2:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/10:2:3)
 
 
-**והתוס'**ז"ל כתבו בד"ה בשיטת ר' יהודה אמרה וכו' מדוחק קושיא אחרת תירץ כן ר' נחמן דבסוף לולב הגזול דפריך התם מחצות היום ולהלן תשתרי וכו' ע"כ וכוונתן מבוארת דהרגישו דמי דחקו לר"נ ליכנס בזה הלחץ דר' יוחנן בן זכאי שהיה קודם לר' יהודה בשיטת ר' יהודה אמר להאי מילתא ודר"י טעה בדברי ריב"ז ועוד דוחק אחר עצום ורב דמדאורייתא אסור ומאי התקין דרש והתקין לזה כתבו ז"ל דמכח קושיא אחרת דאיתא פ' לולב הגזול הוכרח ר"נ לידחק בדבר זה ולתרץ נמי בעד ר' יוחנן וריש לקיש דס"ל בדברי הת"ק דלמצוה בעלמא הוא דלא אכלינן חדש עד אחר הקרבת העומר ומכיון שכן יש לנו שני דעות בסוגייא בביאור המשנה רב ושמואל ור' יוחנן וריש לקיש ע"פ פי' ר"נ וכן דעת הרב קרבן אהרן ז"ל ומ"ש שם ולדעתיה דר' יוחנן מה שהתקין ריב"ז הוא על דעתו דרבי יהודה וכו' ר"ל ע"פ פי' ר"נ כן הוא דאמר ריב"ז בשיטת רבי יהודה אמרה ונמצא דלרבי יוחנן כן הוא דעתו של ריב"ז אך רבי יוחנן גופיה ס"ל כת"ק לפי דעתו דאפילו בזמן שביהמ"ק קיים האיר מזרח מתיר ואינו מפרש דברי הת"ק כדברי ריב"ז.
+**והתוס'** ז"ל כתבו בד"ה בשיטת ר' יהודה אמרה וכו' מדוחק קושיא אחרת תירץ כן ר' נחמן דבסוף לולב הגזול דפריך התם מחצות היום ולהלן תשתרי וכו' ע"כ וכוונתן מבוארת דהרגישו דמי דחקו לר"נ ליכנס בזה הלחץ דר' יוחנן בן זכאי שהיה קודם לר' יהודה בשיטת ר' יהודה אמר להאי מילתא ודר"י טעה בדברי ריב"ז ועוד דוחק אחר עצום ורב דמדאורייתא אסור ומאי התקין דרש והתקין לזה כתבו ז"ל דמכח קושיא אחרת דאיתא פ' לולב הגזול הוכרח ר"נ לידחק בדבר זה ולתרץ נמי בעד ר' יוחנן וריש לקיש דס"ל בדברי הת"ק דלמצוה בעלמא הוא דלא אכלינן חדש עד אחר הקרבת העומר ומכיון שכן יש לנו שני דעות בסוגייא בביאור המשנה רב ושמואל ור' יוחנן וריש לקיש ע"פ פי' ר"נ וכן דעת הרב קרבן אהרן ז"ל ומ"ש שם ולדעתיה דר' יוחנן מה שהתקין ריב"ז הוא על דעתו דרבי יהודה וכו' ר"ל ע"פ פי' ר"נ כן הוא דאמר ריב"ז בשיטת רבי יהודה אמרה ונמצא דלרבי יוחנן כן הוא דעתו של ריב"ז אך רבי יוחנן גופיה ס"ל כת"ק לפי דעתו דאפילו בזמן שביהמ"ק קיים האיר מזרח מתיר ואינו מפרש דברי הת"ק כדברי ריב"ז.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 10:2:4
@@ -42218,7 +42039,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/10:2:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/10:2:4)
 
 
-**והרב**ידי אליהו כתב עליו וז"ל ומי גבר חכם יוכל להלום דברים אלו שר' יוחנן סבר יום הנף אסור מן התורה דעד עצם הוא עד ועד בכלל וזה דבר לא היה ולא נברא דבהדיא אמר רבי יוחנן דאפילו בזמן שביהמ"ק קיים האיר מזרח מתיר וכו' ע"כ הבין ז"ל בדברי הרב קרבן אהרן שמ"ש ולדעתיה דרבי יוחנן וכו' הכוונה שכן פוסק רבי יוחנן ולכך הקשה עליו דדבר זה לא היה ולא נברא אך אינו כן דכוונת הרב קרבן אהרן הוא כדבר האמור דלרבי יוחנן ריב"ז הכי ס"ל לא שר"י גופיה ס"ל הכי ומה שדחה הרב ידי אליהו פי' זה מכח הגהת רש"ל שהגיה ר' נחמן בר יצחק אמר במקום אמר ר"נ ב"י וכלומר דר"נ ב"י לא בא לתרץ בעד ר' יוחנן הרי תשובתו בצדו שכבר העיד שהרב חידושי הלכות חלק על רש"ל בהגהה זאת וסוף כל סוף גברא אגברא קרמית כיון שגירסת הרב קרבן אהרן היתה כן והרב חידושי הלכות ז"ל מסייעו מה מקום נשאר להקשות עליו מכ"ש וק"ו שהתוס' ז"ל מסייעין אותם ז"ל שכתבו דמדוחק קושיא אחרת תירץ ר"נ כן וכו' כלומר מלבד קושיא זו שמקשה תלמודא על רבי יוחנן. ומן האמור נתבאר דמה שהקשה עוד בס' ידי אליהו ז"ל במ"ש הרב קרבן אהרן ז"ל דעל דעתו דרבי יהודה התקין וכפי דעתו אמר שיהא יום הנף כולו אסור דלא ידע מאי קאמר אם רצה לומר דלדידיה לא ס"ל ותקין משום דחש לסברת רבי יהודה מי איכא מידי דאיהו סבר יום הנף מותר ותיקון איסור על דעת אחר ועוד דר' יוחנן בן זכאי קדם לר' יהודה וכו' ע"כ וכל זה גרם לו מפני שפי' דברי הרב קרבן אהרן דעל דעתיה דר"י דקאמר ר"ל שכן פסק הוא ההלכה ואינו כן אלא כוונתו מבוארת דלריב"ז הוא דקאמר הכי כלומר דלרבי יוחנן דעתו הוא דריב"ז נתכוון לדרבי יהודה כמ"ש להדיא בגמ' דריב"ז בשיטת ר' יהודה אמרה והרב קרבן אהרן ז"ל בא לבאר כוונת הגמרא בקיצור.
+**והרב** ידי אליהו כתב עליו וז"ל ומי גבר חכם יוכל להלום דברים אלו שר' יוחנן סבר יום הנף אסור מן התורה דעד עצם הוא עד ועד בכלל וזה דבר לא היה ולא נברא דבהדיא אמר רבי יוחנן דאפילו בזמן שביהמ"ק קיים האיר מזרח מתיר וכו' ע"כ הבין ז"ל בדברי הרב קרבן אהרן שמ"ש ולדעתיה דרבי יוחנן וכו' הכוונה שכן פוסק רבי יוחנן ולכך הקשה עליו דדבר זה לא היה ולא נברא אך אינו כן דכוונת הרב קרבן אהרן הוא כדבר האמור דלרבי יוחנן ריב"ז הכי ס"ל לא שר"י גופיה ס"ל הכי ומה שדחה הרב ידי אליהו פי' זה מכח הגהת רש"ל שהגיה ר' נחמן בר יצחק אמר במקום אמר ר"נ ב"י וכלומר דר"נ ב"י לא בא לתרץ בעד ר' יוחנן הרי תשובתו בצדו שכבר העיד שהרב חידושי הלכות חלק על רש"ל בהגהה זאת וסוף כל סוף גברא אגברא קרמית כיון שגירסת הרב קרבן אהרן היתה כן והרב חידושי הלכות ז"ל מסייעו מה מקום נשאר להקשות עליו מכ"ש וק"ו שהתוס' ז"ל מסייעין אותם ז"ל שכתבו דמדוחק קושיא אחרת תירץ ר"נ כן וכו' כלומר מלבד קושיא זו שמקשה תלמודא על רבי יוחנן. ומן האמור נתבאר דמה שהקשה עוד בס' ידי אליהו ז"ל במ"ש הרב קרבן אהרן ז"ל דעל דעתו דרבי יהודה התקין וכפי דעתו אמר שיהא יום הנף כולו אסור דלא ידע מאי קאמר אם רצה לומר דלדידיה לא ס"ל ותקין משום דחש לסברת רבי יהודה מי איכא מידי דאיהו סבר יום הנף מותר ותיקון איסור על דעת אחר ועוד דר' יוחנן בן זכאי קדם לר' יהודה וכו' ע"כ וכל זה גרם לו מפני שפי' דברי הרב קרבן אהרן דעל דעתיה דר"י דקאמר ר"ל שכן פסק הוא ההלכה ואינו כן אלא כוונתו מבוארת דלריב"ז הוא דקאמר הכי כלומר דלרבי יוחנן דעתו הוא דריב"ז נתכוון לדרבי יהודה כמ"ש להדיא בגמ' דריב"ז בשיטת ר' יהודה אמרה והרב קרבן אהרן ז"ל בא לבאר כוונת הגמרא בקיצור.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 10:2:5
@@ -42226,7 +42047,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/10:2:5](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/10:2:5)
 
 
-**גם**מה שנתעצם בס' הנ"ל למ"ש הרב קרבן אהרן ז"ל דלרב ושמואל למצוה אמרה תורה שבזמן שבית המקדש קיים ימתינו עד שיקרב העומר וכתב עליו דלא ידע אנה פנה דעת הגאון וכו' ע"כ זה גרם לו מפני שנתכוון להשיג עליו שאילו היה מפרש דבריו ע"פ האמת והיושר היה רואה שאין כאן תפיסה עליו דלמצוה דקאמר אין הכוונה כדברי רבי יוחנן וריש לקיש דביאור למצוה דקאמרי ר"ל דלא עבר הלאו וביארו הרב קרבן אהרן להדיא כשבא לפרש דבריהם לעיל אבל בדר"י ור"ל פשיטא ודאי דחיוב גמור הוא ומצוה דקאמר הרב כוונתו מצותו יתברך שהזהירנו מלאכול חדש בזמן שביהמ"ק קיים עד הקרבת העומר דוקא ולא חש לשנטעה בדבר כיון שהוא מבואר כשמש כדבר האמור ולא כמו שכתב עליו בס' ידי אליהו וז"ל ומה נעשה להרב הקדוש הזה דאגב ריהטיה ולרגל גודל מלאכתו לא עיין כל הצורך בסוגיא זו עכ"ל. באמת התפלל על חבירו והוא צריך לאותו דבר שאחרי המחילה הוא ניהו דלא שם לבו להצדיק הרב קרבן אהרן ע"פ הצדק כדבר האמור ומה שנראה לענ"ד מתוך דברי הרב קרבן אהרן ז"ל דלא היה לפניו הגמ' בשעה שכתב מ"ש אלא עיין כל הצורך בה וכתב הביאור בחכמתו הרמה ואמטו להכי מצא מקום הרב ידי אליהו לחלוק עליו אך האמת יורה דרכו כמבואר גם גמגם שם בדברי התוס' שהזכרנו והם ברורים כשמש אך אין להאשימו מפני שנמשך אחר עיונו ולפי דרכו נקיט ואזיל. שוב מצאתי להרמ"ך בכת"י שכתב עיין עליו הרי מבואר שגם הוא הבין דר' נחמן בר יצחק בא לתרץ בעד ר"י ור"ל כדברי התוס' ולעיקר השגתו הדבר מבואר דפסק כרבינא דבתרא טובא הוא כמ"ש מרן הקדוש וק"ל.
+**גם** מה שנתעצם בס' הנ"ל למ"ש הרב קרבן אהרן ז"ל דלרב ושמואל למצוה אמרה תורה שבזמן שבית המקדש קיים ימתינו עד שיקרב העומר וכתב עליו דלא ידע אנה פנה דעת הגאון וכו' ע"כ זה גרם לו מפני שנתכוון להשיג עליו שאילו היה מפרש דבריו ע"פ האמת והיושר היה רואה שאין כאן תפיסה עליו דלמצוה דקאמר אין הכוונה כדברי רבי יוחנן וריש לקיש דביאור למצוה דקאמרי ר"ל דלא עבר הלאו וביארו הרב קרבן אהרן להדיא כשבא לפרש דבריהם לעיל אבל בדר"י ור"ל פשיטא ודאי דחיוב גמור הוא ומצוה דקאמר הרב כוונתו מצותו יתברך שהזהירנו מלאכול חדש בזמן שביהמ"ק קיים עד הקרבת העומר דוקא ולא חש לשנטעה בדבר כיון שהוא מבואר כשמש כדבר האמור ולא כמו שכתב עליו בס' ידי אליהו וז"ל ומה נעשה להרב הקדוש הזה דאגב ריהטיה ולרגל גודל מלאכתו לא עיין כל הצורך בסוגיא זו עכ"ל. באמת התפלל על חבירו והוא צריך לאותו דבר שאחרי המחילה הוא ניהו דלא שם לבו להצדיק הרב קרבן אהרן ע"פ הצדק כדבר האמור ומה שנראה לענ"ד מתוך דברי הרב קרבן אהרן ז"ל דלא היה לפניו הגמ' בשעה שכתב מ"ש אלא עיין כל הצורך בה וכתב הביאור בחכמתו הרמה ואמטו להכי מצא מקום הרב ידי אליהו לחלוק עליו אך האמת יורה דרכו כמבואר גם גמגם שם בדברי התוס' שהזכרנו והם ברורים כשמש אך אין להאשימו מפני שנמשך אחר עיונו ולפי דרכו נקיט ואזיל. שוב מצאתי להרמ"ך בכת"י שכתב עיין עליו הרי מבואר שגם הוא הבין דר' נחמן בר יצחק בא לתרץ בעד ר"י ור"ל כדברי התוס' ולעיקר השגתו הדבר מבואר דפסק כרבינא דבתרא טובא הוא כמ"ש מרן הקדוש וק"ל.
 
 
 
@@ -42245,7 +42066,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/10:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/10:6:2)
 
 
-**אלא**שאם נפרש דברי הטור והר"ן דאפילו בחד מינא קאמר וכן דעת התוס' בבכורות דף נ"ד יקשה עליו קושיא חזקה דמנא ליה לחלק בין זריעה לאכילה והנה דבדין זה לא חייב על הזריעה וגבי אכילה כתב אחרי זה והאוכל כזית מכלאי הכרם וכו' לוקה מן התורה ומנ"ל לחלק בהכי והרב לח"מ הניחו בצ"ע עיי"ש והרב ב"ח יו"ד סי' רצ"ז תירץ דהאי והאוכל קאי לעיקר הדין שכתב בריש פ"ה דהל' כלאים דהיינו בתרי מיני חיטה ושעורה וחרצן במפולת יד ולא קאי למה שסיים כאן עיי"ש וקשה טובא דא"כ הו"ל לרבינו לכתוב האוכל מכלאי הכרם וכו' דהוה משמע דהוי דין בפני עצמו השתא שכתב והאוכל בוי"ו הנוספת משמע דקאי אמה שסיים סוף דבר דברי רבינו סתומים וכן כתבו הרבה מן המפרשים עיין עליהם וצל"ע עד יבא מורה צדק.
+**אלא** שאם נפרש דברי הטור והר"ן דאפילו בחד מינא קאמר וכן דעת התוס' בבכורות דף נ"ד יקשה עליו קושיא חזקה דמנא ליה לחלק בין זריעה לאכילה והנה דבדין זה לא חייב על הזריעה וגבי אכילה כתב אחרי זה והאוכל כזית מכלאי הכרם וכו' לוקה מן התורה ומנ"ל לחלק בהכי והרב לח"מ הניחו בצ"ע עיי"ש והרב ב"ח יו"ד סי' רצ"ז תירץ דהאי והאוכל קאי לעיקר הדין שכתב בריש פ"ה דהל' כלאים דהיינו בתרי מיני חיטה ושעורה וחרצן במפולת יד ולא קאי למה שסיים כאן עיי"ש וקשה טובא דא"כ הו"ל לרבינו לכתוב האוכל מכלאי הכרם וכו' דהוה משמע דהוי דין בפני עצמו השתא שכתב והאוכל בוי"ו הנוספת משמע דקאי אמה שסיים סוף דבר דברי רבינו סתומים וכן כתבו הרבה מן המפרשים עיין עליהם וצל"ע עד יבא מורה צדק.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 10:6:3
@@ -42415,7 +42236,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/11:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/11:9:2)
 
 
-**והנה**ראיתי לרבינו פ"ו דאיסורי מזבח שלא פסל היינות אפילו בדיעבד אלא המתוק והמעושן והמבושל ומתוק ומעושן פשיטא שהם ראוים לשתיה וכפי מ"ש כאן דבעינן שיהא ראוי להתנסך ע"ג המזבח משמע דאלו אין שייך בהם ניסוך גוי וזה לא יתכן כלל מכ"ש ממה שסיים אבל יין מזוג ושהתחיל להחמיץ וכו' ויותר תמהתי על רבינו שלא הזכיר שם אותם היינות שפסלו באותה ברייתא בלי חולק כי אם יין שנתגלה ומרן הקדוש ציין שם פרק המוכר פירות ע"כ. ותימה טובא דאיך לא נרגש ממה שלא הזכיר רבינו שאר היינות השנויים שם בהדי מגולה גם הרב לח"מ שם נרגש מזה והצריכו עיון עיין עליו ובפרקין הקשה מיין מזוג ותירץ דס"ל לרבינו דמזוג הוא כשר למזבח מדאמרו שם אי למעוטי מזוג עלויי עלייה דקאי גם למזבח וכו' עיי"ש. ופירוש זה הוא רחוק מאוד דאיך יחלוק האמורא על סתם ברייתא דלא מצינו חולק על זה ועוד דמה יושיענו להמזוג כיון דאיכא הנך יינות דסתמן כפירושן שהם ראוין לשתיה וודאי דשייך בהו ניסוך אף שהם פסולין לגבי מזבח.
+**והנה** ראיתי לרבינו פ"ו דאיסורי מזבח שלא פסל היינות אפילו בדיעבד אלא המתוק והמעושן והמבושל ומתוק ומעושן פשיטא שהם ראוים לשתיה וכפי מ"ש כאן דבעינן שיהא ראוי להתנסך ע"ג המזבח משמע דאלו אין שייך בהם ניסוך גוי וזה לא יתכן כלל מכ"ש ממה שסיים אבל יין מזוג ושהתחיל להחמיץ וכו' ויותר תמהתי על רבינו שלא הזכיר שם אותם היינות שפסלו באותה ברייתא בלי חולק כי אם יין שנתגלה ומרן הקדוש ציין שם פרק המוכר פירות ע"כ. ותימה טובא דאיך לא נרגש ממה שלא הזכיר רבינו שאר היינות השנויים שם בהדי מגולה גם הרב לח"מ שם נרגש מזה והצריכו עיון עיין עליו ובפרקין הקשה מיין מזוג ותירץ דס"ל לרבינו דמזוג הוא כשר למזבח מדאמרו שם אי למעוטי מזוג עלויי עלייה דקאי גם למזבח וכו' עיי"ש. ופירוש זה הוא רחוק מאוד דאיך יחלוק האמורא על סתם ברייתא דלא מצינו חולק על זה ועוד דמה יושיענו להמזוג כיון דאיכא הנך יינות דסתמן כפירושן שהם ראוין לשתיה וודאי דשייך בהו ניסוך אף שהם פסולין לגבי מזבח.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 11:9:3
@@ -42423,7 +42244,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/11:9:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/11:9:3)
 
 
-**לכך**נראה דרבינו לא יליף לה מההיא דהמוכר פירות אחרי המחילה הראויה ממרן הקדוש ז"ל אלא יליף לה מדתנן פרק לולב וערבה (סוכה דף מ"ח) דקתני התם נשפכה או נתגלתה היה ממלא מן הכיור שהיין והמים המגולין פסולין לגבי מזבח ומשם יצא לרבינו שהיין שנתגלה הוא פסול וכן דין היין המתוק והמעושן והמבושל ממתניתין דכל קרבנות הציבור דף פ"ו כמו שציין מרן ז"ל ומדלא קתני התם אלא הנך שמע מינה דלא פסילי אפילו בדיעבד אלא אלו הארבעה ומדלא מייתי על הך מתניתין הפסולין האחרים דמייתי בברייתא פ' המוכר פירות שמע מינה דלאו הלכתא היא דאם איתא הו"ל לאתויי הך ברייתא אמתניתין לאשמועינן דמלבד אלו שנשנו במשנה איכא תו הני וכו' דסוגייא בדוכתא עדיפא ולא העתיק אלא המשניות כצורתן ונמצאו דברי רבינו דאיסורי מזבח שרירין וקיימין.
+**לכך** נראה דרבינו לא יליף לה מההיא דהמוכר פירות אחרי המחילה הראויה ממרן הקדוש ז"ל אלא יליף לה מדתנן פרק לולב וערבה (סוכה דף מ"ח) דקתני התם נשפכה או נתגלתה היה ממלא מן הכיור שהיין והמים המגולין פסולין לגבי מזבח ומשם יצא לרבינו שהיין שנתגלה הוא פסול וכן דין היין המתוק והמעושן והמבושל ממתניתין דכל קרבנות הציבור דף פ"ו כמו שציין מרן ז"ל ומדלא קתני התם אלא הנך שמע מינה דלא פסילי אפילו בדיעבד אלא אלו הארבעה ומדלא מייתי על הך מתניתין הפסולין האחרים דמייתי בברייתא פ' המוכר פירות שמע מינה דלאו הלכתא היא דאם איתא הו"ל לאתויי הך ברייתא אמתניתין לאשמועינן דמלבד אלו שנשנו במשנה איכא תו הני וכו' דסוגייא בדוכתא עדיפא ולא העתיק אלא המשניות כצורתן ונמצאו דברי רבינו דאיסורי מזבח שרירין וקיימין.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 11:9:4
@@ -42431,7 +42252,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/11:9:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/11:9:4)
 
 
-**אכן**מ"ש כאן צריך ביאור דמתחילה הקדים דאין מתנסך לע"ז אלא יין שראוי להקריב ע"ג המזבח וכו' וסיים להתיר המבושל לחוד ולמה לא הזכיר גם המתוק והמעושן וממה שהוסיף ביין מזוג ושהתחיל להחמיץ ואפשר שישתה מדתלה באפשר שישתה מעתה גם המתוק והמעושן אפשר שישתה וה"ה התוסס ויין של שמרים לכך נראה דרבינו סדר דבריו ע"פ הגמרא והזכיר המבושל להשמיענו ההיתר דאפילו עם הגוי בכוס אחד יכול לשתותו כדאיתא בפרק אין מעמידין גבי שמואל ואבלט וכן המזוג ושהתחיל להחמיץ אמרו שם אמתני' א"ר אשי הא אתא לאשמועינן חומץ שלנו ביד גוי א"צ חותם בתוך חותם אי משום אנסוכי לא מנסכי ואי משום אחלופי כיון דאיכא חותם לא טרח ומזייף ובגמרא איתא התם במסקנא אמר רבא הלכתא יין מזוג יש בו משום גילוי ויש בו משום יין נסך יין מבושל אין בו משום גילוי ואין בו משום יין נסך ע"כ ועל שאר יינות לא רצה להזכיר מפני שלא נתברר לו דינם מהגמרא אך הודיענו דעתו הרמה שכשאינו מתנסך על גבי המזבח אין בו משום מגע גוי וכמ"ש לפניו דהורו גאוני המערב שאם נתערב ביין ישראל מעט דבש או מעט שאור הואיל ואינו ראוי למזבח הרי הוא כמבושל. ואני הצעיר שמעתי שבעיר מצרים יע"א נוהגים התר זה ואם הם פוסקים כרבינו בשאר הדינים יפה כוונתי כיון דרבינו מארי דאתרא אף שרוב הגאונים חלקו עליו ודחו סברא זו בשתי ידים עיין עליהם.
+**אכן** מ"ש כאן צריך ביאור דמתחילה הקדים דאין מתנסך לע"ז אלא יין שראוי להקריב ע"ג המזבח וכו' וסיים להתיר המבושל לחוד ולמה לא הזכיר גם המתוק והמעושן וממה שהוסיף ביין מזוג ושהתחיל להחמיץ ואפשר שישתה מדתלה באפשר שישתה מעתה גם המתוק והמעושן אפשר שישתה וה"ה התוסס ויין של שמרים לכך נראה דרבינו סדר דבריו ע"פ הגמרא והזכיר המבושל להשמיענו ההיתר דאפילו עם הגוי בכוס אחד יכול לשתותו כדאיתא בפרק אין מעמידין גבי שמואל ואבלט וכן המזוג ושהתחיל להחמיץ אמרו שם אמתני' א"ר אשי הא אתא לאשמועינן חומץ שלנו ביד גוי א"צ חותם בתוך חותם אי משום אנסוכי לא מנסכי ואי משום אחלופי כיון דאיכא חותם לא טרח ומזייף ובגמרא איתא התם במסקנא אמר רבא הלכתא יין מזוג יש בו משום גילוי ויש בו משום יין נסך יין מבושל אין בו משום גילוי ואין בו משום יין נסך ע"כ ועל שאר יינות לא רצה להזכיר מפני שלא נתברר לו דינם מהגמרא אך הודיענו דעתו הרמה שכשאינו מתנסך על גבי המזבח אין בו משום מגע גוי וכמ"ש לפניו דהורו גאוני המערב שאם נתערב ביין ישראל מעט דבש או מעט שאור הואיל ואינו ראוי למזבח הרי הוא כמבושל. ואני הצעיר שמעתי שבעיר מצרים יע"א נוהגים התר זה ואם הם פוסקים כרבינו בשאר הדינים יפה כוונתי כיון דרבינו מארי דאתרא אף שרוב הגאונים חלקו עליו ודחו סברא זו בשתי ידים עיין עליהם.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 11:9:5
@@ -42513,7 +42334,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/11:16:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/11:16:2)
 
 
-**ועל**מ"ש רבינו
+**ועל** מ"ש רבינו
 
 
 ###### Maaseh Rokeach on Forbidden Foods 11:16:3
@@ -42631,7 +42452,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/12:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/12:1:2)
 
 
-**אלא**שדברי מרן ז"ל יש לגמגם שמתחילה כתב שדברי רבינו כדברי רש"י ז"ל ורש"י ז"ל כתב ואח"כ יוציאנה ותהא מותרת בהנאה משמע להדיא דבשתיה לעולם הוא אסור מפני הנגיעה משמע שהבין בדברי רבינו דבנגע ולא שכשך אסור בשתיה מיהא ואח"כ כתב דלכאורה נראה מדברי רבינו דלא נאסר היין כלל ואף בשתיה מותר כלפי לייא הוא. ועוד מהיכן הוליד הך לכאורה הרי רבינו הקדים שנגיעת היין היא אוסרת וכיון שכן על כרחך שמ"ש אחרי זה דלא נאסר היין היינו בהנאה לחוד כדי שלא יסתור רבינו דברי עצמו. וי"ל דכוונת מרן ז"ל דממ"ש דלא נאסר היין הן הכי נמי דמצינן לפרושי כדברי רש"י דלא נאסר בהנאה כי אם בשתיה אמנם מלשון אבל שכתב משמע שבא להתירו אף בשתיה ואמטו להכי נסתפק בדבר וצדד בדברי רבינו עד שעלה בהסכמה וכו'. ומ"ש שהתוס' והר"ן חולקים לא מצאתי שיחלוקו בזה אלא בטעם הדבר עיין עליהם גם מ"ש דמשמע ליה דשכשוך אינו נענוע כל דהוא וכו'. הוא מגומגם דמכיון שהשוה דברי רש"י לדברי רבינו הרי מבואר יוצא מתוך דברי רש"י דנענוע כל שהוא הוי שכשוך לאוסרו אף בהנאה שהרי כתב דכל זמן שידו תחובה ביין אם יוציאנה אי אפשר לשמור שלא ישכשך ואע"פ שאנו אוחזים את ידו ע"כ וכן דקדק הר"ן ז"ל עיין עליו גם ראיתי להדרכי משה יו"ד סי' קכ"ד סעיף ט' שכתב דיש להבין בדברי רבינו דאף שכשוך כל דהו אוסר בהנאה עיין עליו.
+**אלא** שדברי מרן ז"ל יש לגמגם שמתחילה כתב שדברי רבינו כדברי רש"י ז"ל ורש"י ז"ל כתב ואח"כ יוציאנה ותהא מותרת בהנאה משמע להדיא דבשתיה לעולם הוא אסור מפני הנגיעה משמע שהבין בדברי רבינו דבנגע ולא שכשך אסור בשתיה מיהא ואח"כ כתב דלכאורה נראה מדברי רבינו דלא נאסר היין כלל ואף בשתיה מותר כלפי לייא הוא. ועוד מהיכן הוליד הך לכאורה הרי רבינו הקדים שנגיעת היין היא אוסרת וכיון שכן על כרחך שמ"ש אחרי זה דלא נאסר היין היינו בהנאה לחוד כדי שלא יסתור רבינו דברי עצמו. וי"ל דכוונת מרן ז"ל דממ"ש דלא נאסר היין הן הכי נמי דמצינן לפרושי כדברי רש"י דלא נאסר בהנאה כי אם בשתיה אמנם מלשון אבל שכתב משמע שבא להתירו אף בשתיה ואמטו להכי נסתפק בדבר וצדד בדברי רבינו עד שעלה בהסכמה וכו'. ומ"ש שהתוס' והר"ן חולקים לא מצאתי שיחלוקו בזה אלא בטעם הדבר עיין עליהם גם מ"ש דמשמע ליה דשכשוך אינו נענוע כל דהוא וכו'. הוא מגומגם דמכיון שהשוה דברי רש"י לדברי רבינו הרי מבואר יוצא מתוך דברי רש"י דנענוע כל שהוא הוי שכשוך לאוסרו אף בהנאה שהרי כתב דכל זמן שידו תחובה ביין אם יוציאנה אי אפשר לשמור שלא ישכשך ואע"פ שאנו אוחזים את ידו ע"כ וכן דקדק הר"ן ז"ל עיין עליו גם ראיתי להדרכי משה יו"ד סי' קכ"ד סעיף ט' שכתב דיש להבין בדברי רבינו דאף שכשוך כל דהו אוסר בהנאה עיין עליו.
 
 
 
@@ -42763,7 +42584,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/13:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/13:10:2)
 
 
-**גם**בפ' ערבי פסחים (פסחים דף ק"ז) אמרו בעא מיניה רב הונא מרב חסדא מהו לקדושי אשיכרא אמר השתא ומה פירזומא ותאני ואסוני דבעאי מיניה מרב ורב מרבי חייא ורבי חייא מרבי ולא פשט ליה שיכרא מבעייא ופירש"י ורשב"ם פירזומא שכר שעורים שכר תאנים ואסוני שעושין שכר מפרי סנה כגון תותין והללו חשובים יותר מסתם שכר שלהם של תמרים ע"כ. ובפ"ק דכתובות אמרינן מכי רמו שערי באסינתא ופירש"י עריבות ששורין בהם שעורים לעשותו שכר והתוס' ז"ל כתבו פ"ק דע"ז דלא מצינו בכל התלמוד שהיו עושים שכר כי אם מתמרים או מכשות עיין עליהם נקוט מיהא בידך דשם שכר לא נאמר כי אם על העשוי מאלו המינים שאין בעיקרן שום איסור אפילו מדרבנן וא"כ מאיזה טעם אסר רבינו השכר שלנו להפקידו ביד גוי כי אם על ידי חותם דאין לומר שמא יערב בו יין להכשיל את הישראל דהא כבר הסכימו כל הפוסקים דאין לחוש לזה ומה שחששו אינו אלא בעושה להנאת עצמו ובשכר אף אם יחליפהו משרא שרי והיה עולה בדעתי שכוונת רבינו כאן הוא על היין שרוף שנוהגים בזמן הזה דהיינו אגוא"ה ארדינטי שהזכיר הרב ב"י ביו"ד סי' קכ"ג שהוא עשוי משמרי היין או מצימוקין על ידי זיעה וכן מורה לשונו שהזכיר תחילה יין מבושל וזה ג"כ הוא מעין זה וכן נראה מלשון מרן ז"ל כנ"ל. אך הוא דוחק דאין דרכו של רבינו אלא לכתוב מה שנאמר בגמרא ואיך יכתוב מה שלא נמצא בזמן התלמוד ואף בשם שכר לא נמצא לא בגמרא ולא בפוסקים ואם נאמר דהן הכי נמי דבסתם שכר איירי אלא דיש לחוש לתערובת יין או שהיה נהוג בזמנו של רבינו לערב בו יין מ"מ היה לו לפרש ולא לסתום ואולי משום שהיה פשוט אצלו ודו"ק. ומ"ש רבינו אבל היין וכו' הרמ"ך ז"ל בכת"י השיג עליו וז"ל ועיין להתוס' ז"ל שהאריכו בזה ופתח פתוח לפני רבינו זלה"ה.
+**גם** בפ' ערבי פסחים (פסחים דף ק"ז) אמרו בעא מיניה רב הונא מרב חסדא מהו לקדושי אשיכרא אמר השתא ומה פירזומא ותאני ואסוני דבעאי מיניה מרב ורב מרבי חייא ורבי חייא מרבי ולא פשט ליה שיכרא מבעייא ופירש"י ורשב"ם פירזומא שכר שעורים שכר תאנים ואסוני שעושין שכר מפרי סנה כגון תותין והללו חשובים יותר מסתם שכר שלהם של תמרים ע"כ. ובפ"ק דכתובות אמרינן מכי רמו שערי באסינתא ופירש"י עריבות ששורין בהם שעורים לעשותו שכר והתוס' ז"ל כתבו פ"ק דע"ז דלא מצינו בכל התלמוד שהיו עושים שכר כי אם מתמרים או מכשות עיין עליהם נקוט מיהא בידך דשם שכר לא נאמר כי אם על העשוי מאלו המינים שאין בעיקרן שום איסור אפילו מדרבנן וא"כ מאיזה טעם אסר רבינו השכר שלנו להפקידו ביד גוי כי אם על ידי חותם דאין לומר שמא יערב בו יין להכשיל את הישראל דהא כבר הסכימו כל הפוסקים דאין לחוש לזה ומה שחששו אינו אלא בעושה להנאת עצמו ובשכר אף אם יחליפהו משרא שרי והיה עולה בדעתי שכוונת רבינו כאן הוא על היין שרוף שנוהגים בזמן הזה דהיינו אגוא"ה ארדינטי שהזכיר הרב ב"י ביו"ד סי' קכ"ג שהוא עשוי משמרי היין או מצימוקין על ידי זיעה וכן מורה לשונו שהזכיר תחילה יין מבושל וזה ג"כ הוא מעין זה וכן נראה מלשון מרן ז"ל כנ"ל. אך הוא דוחק דאין דרכו של רבינו אלא לכתוב מה שנאמר בגמרא ואיך יכתוב מה שלא נמצא בזמן התלמוד ואף בשם שכר לא נמצא לא בגמרא ולא בפוסקים ואם נאמר דהן הכי נמי דבסתם שכר איירי אלא דיש לחוש לתערובת יין או שהיה נהוג בזמנו של רבינו לערב בו יין מ"מ היה לו לפרש ולא לסתום ואולי משום שהיה פשוט אצלו ודו"ק. ומ"ש רבינו אבל היין וכו' הרמ"ך ז"ל בכת"י השיג עליו וז"ל ועיין להתוס' ז"ל שהאריכו בזה ופתח פתוח לפני רבינו זלה"ה.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 13:10:3
@@ -42831,7 +42652,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/13:14:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/13:14:3)
 
 
-**אך**קשה דמדכתב רבינו בחבית של יין נסך משמע שהריח אפילו של תקרובת ע"ז מותר להריח בו שהרי כתב לעיל פי"א דין א' ב' שיין נסך הוא תקרובת ע"ז וכזבח שקרב לה ממש ולכך איסורו בכל שהוא והרי מצינו לרבינו בפ"ט דהלכות ברכות שפסק דריח של ע"ז אסור להריח בו עיי"ש. ואין לחלק בין לכתחילה לדיעבד דהרי כאן התיר לכתחילה ואפשר דרבינו מחלק בין ריח שעיקרו להריח דזו היא הנאתו ליין שאין עיקרו להריח אלא לשתותו ועוד דסתם מריח ביין אין כוונתו ליהנות מן הריח אלא לבדוק היין אם הוא טוב וחזק או אם התחיל להחמיץ אלא דקשה לזה מדין פת שאפאה בתנור כנ"ל דאף שאין הבשר והדגים עיקרן להריח אפ"ה אסור אם לא שנאמר דהתם שאני שהוא ע"י אכילה שאוכל שטועם האיסור הנמשך מן הריח וכן נראה מדברי רבינו פט"ו דהל' תרומות דין י"ד שכתב וז"ל תנור שהסיקו בכמון של תרומה ואפה בו את הפת הפת מותרת שאין בה טעם כמון אלא ריחו והריח אין בו איסור ע"כ. הרי דהתיר משום דאין שם טעם אלא ריח משא"כ בבשר ודגים צלוים דידוע שנרגש הטעם ממש מכח הריח.
+**אך** קשה דמדכתב רבינו בחבית של יין נסך משמע שהריח אפילו של תקרובת ע"ז מותר להריח בו שהרי כתב לעיל פי"א דין א' ב' שיין נסך הוא תקרובת ע"ז וכזבח שקרב לה ממש ולכך איסורו בכל שהוא והרי מצינו לרבינו בפ"ט דהלכות ברכות שפסק דריח של ע"ז אסור להריח בו עיי"ש. ואין לחלק בין לכתחילה לדיעבד דהרי כאן התיר לכתחילה ואפשר דרבינו מחלק בין ריח שעיקרו להריח דזו היא הנאתו ליין שאין עיקרו להריח אלא לשתותו ועוד דסתם מריח ביין אין כוונתו ליהנות מן הריח אלא לבדוק היין אם הוא טוב וחזק או אם התחיל להחמיץ אלא דקשה לזה מדין פת שאפאה בתנור כנ"ל דאף שאין הבשר והדגים עיקרן להריח אפ"ה אסור אם לא שנאמר דהתם שאני שהוא ע"י אכילה שאוכל שטועם האיסור הנמשך מן הריח וכן נראה מדברי רבינו פט"ו דהל' תרומות דין י"ד שכתב וז"ל תנור שהסיקו בכמון של תרומה ואפה בו את הפת הפת מותרת שאין בה טעם כמון אלא ריחו והריח אין בו איסור ע"כ. הרי דהתיר משום דאין שם טעם אלא ריח משא"כ בבשר ודגים צלוים דידוע שנרגש הטעם ממש מכח הריח.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 13:14:4
@@ -42839,7 +42660,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/13:14:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/13:14:4)
 
 
-**אכן**ראיתי עוד לרבינו פט"ו דין ל"ג שפסק דאם צלה בשר שחוטה עם בשר נבילה או בהמה טמאה בתנור אחד מותר אפילו היתה האסורה שמנה הרבה והכשרה רזה שהריח אינו אוסר ואין אוסר אלא טעמו של איסור ע"כ. וזה נראה היפך ממה שכתבנו. אכן עדין פתח פתוח לפנינו להבין כוונת רבינו ממה שסיים דאין אוסר אלא טעמו של איסור דהוי שפת יתר ואין כאן מקומו ומי לא ידע דטעם האיסור אוסר אלא רמז לנו כוונתו הישרה דבשלמא גבי פת שאפאה עם בשר כיון דהוו שני מינים נרגש טעם האיסור בפת משא"כ בשר שחוטה עם בשר נבילה דהכל מין אחד ואין נרגש טעם הנבילה אינו אוסר כלל וזהו שסיים דאינו אוסר אלא טעמו של איסור ודוק כי נכון הוא ועיין להר"ן ז"ל שם.
+**אכן** ראיתי עוד לרבינו פט"ו דין ל"ג שפסק דאם צלה בשר שחוטה עם בשר נבילה או בהמה טמאה בתנור אחד מותר אפילו היתה האסורה שמנה הרבה והכשרה רזה שהריח אינו אוסר ואין אוסר אלא טעמו של איסור ע"כ. וזה נראה היפך ממה שכתבנו. אכן עדין פתח פתוח לפנינו להבין כוונת רבינו ממה שסיים דאין אוסר אלא טעמו של איסור דהוי שפת יתר ואין כאן מקומו ומי לא ידע דטעם האיסור אוסר אלא רמז לנו כוונתו הישרה דבשלמא גבי פת שאפאה עם בשר כיון דהוו שני מינים נרגש טעם האיסור בפת משא"כ בשר שחוטה עם בשר נבילה דהכל מין אחד ואין נרגש טעם הנבילה אינו אוסר כלל וזהו שסיים דאינו אוסר אלא טעמו של איסור ודוק כי נכון הוא ועיין להר"ן ז"ל שם.
 
 
 
@@ -43012,7 +42833,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/14:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/14:7:2)
 
 
-**והרב**משנה למלך ז"ל בפרקין ופ"א דהל' איסורי ביאה לא ראה המשנה דכריתות ולא דברי הריטב"א ז"ל שהרי דייק מהגמרא דקידושין הנ"ל שמכח דיוק יש ללמוד דין חדש דבגופין מחולקין אף שלא התרו בו חייב על כל אחת ואחת וכו' ע"כ. ומה צורך לדיוק מה שהוא גמרא ומשנה ערוכה כנ"ל. אכן נראה דהר"ב מל"מ ז"ל נמשך אחרי דברי התוספות דזבחים דהביאו ההיא דפרק עשרה יוחסין ולא הזכירו ההיא דכריתות ונראה פשוט דהתם לענין חטאות ואנן בעינן לאתויי למניין מלקות ולכך מייתו מההיא דקדושין וק"ל. ודעת רבינו נראה כדברי התוס' שהזכיר הרב שם דאף בדברים שאינם בעלי חיים אמרינן גופין מחולקין לחייב על כל אחת ואחת בהתראה אחת והיינו מדדימו ההיא דבא על חמש אלמנות וכו' לאוכל כזית פיגול וכזית נותר וכו' עיי"ש.
+**והרב** משנה למלך ז"ל בפרקין ופ"א דהל' איסורי ביאה לא ראה המשנה דכריתות ולא דברי הריטב"א ז"ל שהרי דייק מהגמרא דקידושין הנ"ל שמכח דיוק יש ללמוד דין חדש דבגופין מחולקין אף שלא התרו בו חייב על כל אחת ואחת וכו' ע"כ. ומה צורך לדיוק מה שהוא גמרא ומשנה ערוכה כנ"ל. אכן נראה דהר"ב מל"מ ז"ל נמשך אחרי דברי התוספות דזבחים דהביאו ההיא דפרק עשרה יוחסין ולא הזכירו ההיא דכריתות ונראה פשוט דהתם לענין חטאות ואנן בעינן לאתויי למניין מלקות ולכך מייתו מההיא דקדושין וק"ל. ודעת רבינו נראה כדברי התוס' שהזכיר הרב שם דאף בדברים שאינם בעלי חיים אמרינן גופין מחולקין לחייב על כל אחת ואחת בהתראה אחת והיינו מדדימו ההיא דבא על חמש אלמנות וכו' לאוכל כזית פיגול וכזית נותר וכו' עיי"ש.
 
 
 
@@ -43064,7 +42885,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/14:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/14:14:2)
 
 
-**אלא**דתו איכא למידק אמאי לא העתיק רבינו דלוחשין לה באזנה תחילה כדאיתא התם בגמרא ואף דהתם לענין יוה"כ קאי מסתברא דמעשה שהיה כך היה והן הכי נמי דה"ה בשאר איסורים דהא מעשים בכל יום שמתאוית האשה מעוברת מדבר איסור ולוחשין לה באזנה שדבר זה אסור ופעמים שהוא נח מתאוותו וצ"ל דפשיטא דהוא הדין בנדון דידן וסמך אמ"ש פ"ב דשביתת עשור ותדע דהתם כתב בסתם דיאכילוה מעט מעט וכאן ביאר הדברים יותר אף שהברייתא גבי יוה"כ מתנייא ודקדק רבינו לכתוב עד שתשיב דעתה כלשון המשנה משום דאין דרך קבוע למלאות תאוותה ופעמים שתאכל חתיכה אחת או פירות יותר מאחת ולא נתמלאה תאוותה ותפיל כאשר שמענו מעשים אמתיים שלפעמים היא מעוברת משנים ושלש וולדות ואם לא תאכל כל מה שהיא תאווה ממש תכף ומיד תפיל ודע דרש"י ז"ל פ"ה דאבות גבי עשרה נסים נעשו לאבותינו בבית המקדש וכו' לא הפילה אשה מריח בשר הקדש. פי' מתאות בשר הקדש אי נמי מריח אברים של המערכה שאילו הריחה ובאת לטעום אין שומעין לה להאכילה בשר קודש ע"כ. והביאו התוס' יו"ט שם ולכאורה הוא תמוה דאיך נאמר דנעלם מעיני כבודו של רש"י ז"ל זאת הברייתא מפורשת בלי חולק דקתני עוברה שהריחה בשר קודש וכו' ועוד הלוא כלל פשוט הוא בכל התלמוד שאין לך דבר עומד בפני פקוח נפש ובדוחק היינו יכולין לומר דכיון דהברייתא הזאת לא התירה להאכילה הבשר להדיא אלא תחילה תוחבין לה כוש ברוטב ושוב משקין אותה מן הרוטב וכו' זהו מ"ש אין שומעין לה להאכילה בשר קדש כלומר תכף ומיד אלא כדינו. אי נמי י"ל דרש"י גופיה הרגיש בקושיא זאת דאיך שייך למתני נס בדבר זה הלא מן הדין יכולין להטעימה בשר הקדש כדאמרן ומה צורך לנס לכך הוכרח לפרש דאף דמצד הדין הוא מותר גמור מ"מ לא היו שומעין לה שלא לזלזל בקדשים וזה היה כחו של נס ודוק כי זה נכון ועיין בס' שמות בארץ שם שהביא תירוצים אחרים.
+**אלא** דתו איכא למידק אמאי לא העתיק רבינו דלוחשין לה באזנה תחילה כדאיתא התם בגמרא ואף דהתם לענין יוה"כ קאי מסתברא דמעשה שהיה כך היה והן הכי נמי דה"ה בשאר איסורים דהא מעשים בכל יום שמתאוית האשה מעוברת מדבר איסור ולוחשין לה באזנה שדבר זה אסור ופעמים שהוא נח מתאוותו וצ"ל דפשיטא דהוא הדין בנדון דידן וסמך אמ"ש פ"ב דשביתת עשור ותדע דהתם כתב בסתם דיאכילוה מעט מעט וכאן ביאר הדברים יותר אף שהברייתא גבי יוה"כ מתנייא ודקדק רבינו לכתוב עד שתשיב דעתה כלשון המשנה משום דאין דרך קבוע למלאות תאוותה ופעמים שתאכל חתיכה אחת או פירות יותר מאחת ולא נתמלאה תאוותה ותפיל כאשר שמענו מעשים אמתיים שלפעמים היא מעוברת משנים ושלש וולדות ואם לא תאכל כל מה שהיא תאווה ממש תכף ומיד תפיל ודע דרש"י ז"ל פ"ה דאבות גבי עשרה נסים נעשו לאבותינו בבית המקדש וכו' לא הפילה אשה מריח בשר הקדש. פי' מתאות בשר הקדש אי נמי מריח אברים של המערכה שאילו הריחה ובאת לטעום אין שומעין לה להאכילה בשר קודש ע"כ. והביאו התוס' יו"ט שם ולכאורה הוא תמוה דאיך נאמר דנעלם מעיני כבודו של רש"י ז"ל זאת הברייתא מפורשת בלי חולק דקתני עוברה שהריחה בשר קודש וכו' ועוד הלוא כלל פשוט הוא בכל התלמוד שאין לך דבר עומד בפני פקוח נפש ובדוחק היינו יכולין לומר דכיון דהברייתא הזאת לא התירה להאכילה הבשר להדיא אלא תחילה תוחבין לה כוש ברוטב ושוב משקין אותה מן הרוטב וכו' זהו מ"ש אין שומעין לה להאכילה בשר קדש כלומר תכף ומיד אלא כדינו. אי נמי י"ל דרש"י גופיה הרגיש בקושיא זאת דאיך שייך למתני נס בדבר זה הלא מן הדין יכולין להטעימה בשר הקדש כדאמרן ומה צורך לנס לכך הוכרח לפרש דאף דמצד הדין הוא מותר גמור מ"מ לא היו שומעין לה שלא לזלזל בקדשים וזה היה כחו של נס ודוק כי זה נכון ועיין בס' שמות בארץ שם שהביא תירוצים אחרים.
 
 
 
@@ -43163,7 +42984,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/15:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/15:4:2)
 
 
-**ומאי**דנראה לענ"ד פשוט דהן הכי נמי מאי דאמרו חד בתרי מלתא פסיקתא נקטו ומשום דביבש א"א לאוקומי כי אם חד בתרי דאי בציר מתרי שלמים כגון שאחד מן ההיתר הוא חסר הרי הוא ניכר וכיון דבדבר שאינו ניכר אנן קיימינן בהכרח חד בתרי בעי ומינה דאי הוו תרי דאיסור ותלתא דהיתר משרא שרו כדאשכחן בדיני נפשות דכי טפי חד היינו רבים אך לפ"ז נפק"מ לכשהאיסור נימוח שאם יתרבה ההיתר אפילו דליכא על חד תרי שרי ורבינו כתב להדיא אם היה חלב האליה כשנים בחלב הכליות דמשמע דבעי דוקא שנים אף דבזה ג"כ יש לדחות דנקט האי לישנא משום דבר יבש דבעי למימר אחרי זה ודייק לשונו שכתב בשנים כלומר קרוב לשנים ולא כתב שנים לאורויי דבנימוח לאו דוקא קאמר ושוב מצאתי להרב מנחת כהן ז"ל בס' התערובות ח"א פרק א' שעמד בחקירה זאת והסכים לדברינו שבח להשי"ת אך עם כל זה אין דעתי נוחה עדיין דא"כ לכתוב קרא אחרי רוב מאי אחרי רבים דמשמע דלעולם בעינן אחד שלם יותר והרב כתב שם דבלח בלח אפילו כל שהוא יותר רוב מקרי ודוק. וזכורני שהמפרשים ז"ל כתבו דאף דמן התורה חד בתרי בטיל לא יאכלם כולם איש אחד דא"כ עכ"פ אכל האיסור אלא יאכלום בשנים או בשלשה כדי שכל אחד יכול לומר אני אכלתי ההיתר אך זה אינו אלא מדרבנן לא מדאורייתא ודו"ק.
+**ומאי** דנראה לענ"ד פשוט דהן הכי נמי מאי דאמרו חד בתרי מלתא פסיקתא נקטו ומשום דביבש א"א לאוקומי כי אם חד בתרי דאי בציר מתרי שלמים כגון שאחד מן ההיתר הוא חסר הרי הוא ניכר וכיון דבדבר שאינו ניכר אנן קיימינן בהכרח חד בתרי בעי ומינה דאי הוו תרי דאיסור ותלתא דהיתר משרא שרו כדאשכחן בדיני נפשות דכי טפי חד היינו רבים אך לפ"ז נפק"מ לכשהאיסור נימוח שאם יתרבה ההיתר אפילו דליכא על חד תרי שרי ורבינו כתב להדיא אם היה חלב האליה כשנים בחלב הכליות דמשמע דבעי דוקא שנים אף דבזה ג"כ יש לדחות דנקט האי לישנא משום דבר יבש דבעי למימר אחרי זה ודייק לשונו שכתב בשנים כלומר קרוב לשנים ולא כתב שנים לאורויי דבנימוח לאו דוקא קאמר ושוב מצאתי להרב מנחת כהן ז"ל בס' התערובות ח"א פרק א' שעמד בחקירה זאת והסכים לדברינו שבח להשי"ת אך עם כל זה אין דעתי נוחה עדיין דא"כ לכתוב קרא אחרי רוב מאי אחרי רבים דמשמע דלעולם בעינן אחד שלם יותר והרב כתב שם דבלח בלח אפילו כל שהוא יותר רוב מקרי ודוק. וזכורני שהמפרשים ז"ל כתבו דאף דמן התורה חד בתרי בטיל לא יאכלם כולם איש אחד דא"כ עכ"פ אכל האיסור אלא יאכלום בשנים או בשלשה כדי שכל אחד יכול לומר אני אכלתי ההיתר אך זה אינו אלא מדרבנן לא מדאורייתא ודו"ק.
 
 
 
@@ -43204,7 +43025,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/15:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/15:9:2)
 
 
-**שוב**זכיתי ומצאתי כדברי בס' עץ החיים להר"ח אבולעפיה בסוף הסימן דף ו' ע"ג והוסיף קושיא אחרת עצומה דר"י ור"ל ס"ל דחמץ אפי' בזמנו אינו אלא בנותן טעם בין במינו בין שלא במינו כדאיתא בפסחים דף כ"ט מעתה אין אנו יכולין להוציאו מן הכלל והניח הכל בצ"ע עיי"ש. וקושיא זו תפול ג"כ בדברי מרן ז"ל במ"ש לעיל גבי פירות שביעית שכתב שבא רבינו לתרץ קושיא דלמה לא הוציאו ר' יוחנן וריש לקיש שביעית מכלל כל האיסורין שבתורה כמו שהוציאו טבל ויין נסך וכו' ע"כ. וקשה טובא דכיון דאינהו לא ס"ל טעמא דדבר שיש לו מתירין כדמוכח ממ"ש בפרק כל שעה דאפי' חמץ יש לו ביטול בנותן טעם מעתה מה שהוציאו כאן טבל ויין נסך בהכרח יין נסך משום חומרא דע"ז וטבל משום דכהיתרו כך איסורו דוקא א"כ מה ענין שביעית עם אלו. ואנכי הרואה שקושיא זאת תפול ג"כ על דברי התוס' שם בע"ז שכתבו דהני תרי טעמי דכהיתרו כך איסורו וטעם דבר שיש לו מתירין אצטריכו תרוויהו דוקא כמו שכתבתי דבריהם לעיל דין ו' גבי טבל וכו' דמשמע דר' יוחנן וריש לקיש ס"ל טעמא דדבר שיש לו מתירין וזה אינו דחמץ בפסח דבר שיש לו מתירין הוא ואפ"ה ס"ל דבנותן טעם לחוד הוא שיעורו וכשאינו נותן טעם דיתכן אפי' פחות מששים בטל. הן אמת דכפ"ז תקשה טובא על ר"י ור"ל דהוו אמוראי מהברייתא דר' שמעון בנדרים דף נ"ח שהזכרתי לעיל דין ו' דפשטא דברייתא משמע דטעם חומר איסור טבל ומעשר שני והקדש וחדש משום דיש להם מתירין דאל"כ לאיזו נפקותא הזכיר הכלל דכל דבר שיש לו מתירין.
+**שוב** זכיתי ומצאתי כדברי בס' עץ החיים להר"ח אבולעפיה בסוף הסימן דף ו' ע"ג והוסיף קושיא אחרת עצומה דר"י ור"ל ס"ל דחמץ אפי' בזמנו אינו אלא בנותן טעם בין במינו בין שלא במינו כדאיתא בפסחים דף כ"ט מעתה אין אנו יכולין להוציאו מן הכלל והניח הכל בצ"ע עיי"ש. וקושיא זו תפול ג"כ בדברי מרן ז"ל במ"ש לעיל גבי פירות שביעית שכתב שבא רבינו לתרץ קושיא דלמה לא הוציאו ר' יוחנן וריש לקיש שביעית מכלל כל האיסורין שבתורה כמו שהוציאו טבל ויין נסך וכו' ע"כ. וקשה טובא דכיון דאינהו לא ס"ל טעמא דדבר שיש לו מתירין כדמוכח ממ"ש בפרק כל שעה דאפי' חמץ יש לו ביטול בנותן טעם מעתה מה שהוציאו כאן טבל ויין נסך בהכרח יין נסך משום חומרא דע"ז וטבל משום דכהיתרו כך איסורו דוקא א"כ מה ענין שביעית עם אלו. ואנכי הרואה שקושיא זאת תפול ג"כ על דברי התוס' שם בע"ז שכתבו דהני תרי טעמי דכהיתרו כך איסורו וטעם דבר שיש לו מתירין אצטריכו תרוויהו דוקא כמו שכתבתי דבריהם לעיל דין ו' גבי טבל וכו' דמשמע דר' יוחנן וריש לקיש ס"ל טעמא דדבר שיש לו מתירין וזה אינו דחמץ בפסח דבר שיש לו מתירין הוא ואפ"ה ס"ל דבנותן טעם לחוד הוא שיעורו וכשאינו נותן טעם דיתכן אפי' פחות מששים בטל. הן אמת דכפ"ז תקשה טובא על ר"י ור"ל דהוו אמוראי מהברייתא דר' שמעון בנדרים דף נ"ח שהזכרתי לעיל דין ו' דפשטא דברייתא משמע דטעם חומר איסור טבל ומעשר שני והקדש וחדש משום דיש להם מתירין דאל"כ לאיזו נפקותא הזכיר הכלל דכל דבר שיש לו מתירין.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 15:9:3
@@ -43212,7 +43033,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/15:9:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/15:9:3)
 
 
-**והנה**לדעת התוס' נוכל לתרץ ולומר דחמץ בפסח הוי דבר שאין לו מתירין דדבר שיש לו מתירין דאמרינן כוונתו שנשאר בהתירו לעולם כגון טבל ומע"ש והקדש וחדש דמביא ר' שמעון בברייתא משא"כ חמץ דלשנה הבאה יחזור לאיסורו וזה לא מקרי דבר שיש לו מתירין לאסור תערובתו בכל שהוא אלא הרי הוא כשאר איסורין בנותן טעם ומצאתי סברא זאת לר"ת בעצמו הביאה המרדכי פ' כל שעה משם הרא"ש מפלוזא משם ר"ת ור' חיים דדבר החוזר לאיסורו מאיליו כגון חמץ שחוזר לשנה הבאה לאיסורו לא שייך לומר בו דבר שיש לו מתירין עיין להרב ב"י יו"ד סי' ק"ב ותירוץ זה היה מספיק גם לדברי מרן שכתב לעיל גבי פירות שביעית דרבינו בא לתרץ וכו' כלומר דגם ר' יוחנן וריש לקיש ס"ל טעמא דדבר שיש לו מתירין וא"כ הו"ל להוציא פירות שביעית אך ללשון זה שכתב גבי חמץ אכתי לא עלתה לנו ארוכה וצ"ע. גם יש לגמגם על מרן ז"ל מצד אחר דכיון דכתב כאן דלא אמרו ר"י ור"ל אלא באיסורי תורה שאין להם מתירין מעתה איך הרגיש לעיל גבי פירות שביעית דהוצרך רבינו להפרידם ולתת להם טעם אחר מכח דקשיתיה בדר"י ור"ל דלמה לא הוציאו פירות שביעית וכיון דאינהו איירו בדבר שאין להם מתירין איך יוציאו פירות שביעית ונמצא מרן סותר את עצמו סמוך ונראה.
+**והנה** לדעת התוס' נוכל לתרץ ולומר דחמץ בפסח הוי דבר שאין לו מתירין דדבר שיש לו מתירין דאמרינן כוונתו שנשאר בהתירו לעולם כגון טבל ומע"ש והקדש וחדש דמביא ר' שמעון בברייתא משא"כ חמץ דלשנה הבאה יחזור לאיסורו וזה לא מקרי דבר שיש לו מתירין לאסור תערובתו בכל שהוא אלא הרי הוא כשאר איסורין בנותן טעם ומצאתי סברא זאת לר"ת בעצמו הביאה המרדכי פ' כל שעה משם הרא"ש מפלוזא משם ר"ת ור' חיים דדבר החוזר לאיסורו מאיליו כגון חמץ שחוזר לשנה הבאה לאיסורו לא שייך לומר בו דבר שיש לו מתירין עיין להרב ב"י יו"ד סי' ק"ב ותירוץ זה היה מספיק גם לדברי מרן שכתב לעיל גבי פירות שביעית דרבינו בא לתרץ וכו' כלומר דגם ר' יוחנן וריש לקיש ס"ל טעמא דדבר שיש לו מתירין וא"כ הו"ל להוציא פירות שביעית אך ללשון זה שכתב גבי חמץ אכתי לא עלתה לנו ארוכה וצ"ע. גם יש לגמגם על מרן ז"ל מצד אחר דכיון דכתב כאן דלא אמרו ר"י ור"ל אלא באיסורי תורה שאין להם מתירין מעתה איך הרגיש לעיל גבי פירות שביעית דהוצרך רבינו להפרידם ולתת להם טעם אחר מכח דקשיתיה בדר"י ור"ל דלמה לא הוציאו פירות שביעית וכיון דאינהו איירו בדבר שאין להם מתירין איך יוציאו פירות שביעית ונמצא מרן סותר את עצמו סמוך ונראה.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 15:9:4
@@ -43362,7 +43183,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/15:25:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/15:25:2)
 
 
-**אך**את זו ראיתי להטור סי' שצ"ט וז"ל וכתב הרמב"ם דוקא למבטל עצמו אם הוא שלו קנסינן לאוסרו עליו או למי שכיוון לבטלו בשבילו וכו' וכתב עליו הרב ב"י דאין זה מלשון הרמב"ם וגם כאן תמה מרן גופיה בזה ותירץ שלא כתב הטור כן בשם הרמב"ם אלא לפי שמצא להרשב"א שכתב וז"ל וכי אסרינן ליה במבטלו לכתחילה דוקא למי שעבר וביטל וכן למי שנתבטל בעבורו כדי שלא יהנו לו מעשיו הרעים אבל לשאר כל אדם מותר דקנסא בלחוד הוא דקנסינן וכ"כ הרמב"ם וכו' ע"כ. והן אמת דלהחמיר טפי עדיף ולו אנו שומעים אך אם באנו לדייק אין לנו שום הכרעה להעמיס בדברי רבינו שדעתו לאסור אף למי שנתבטל בשבילו דכיון שמן הדין הוא מותר גמור שהרי נתבטל לגמרי ובדיעבד די לנו לקנוס על העובר עצמו אבל למי שנעשה בשבילו זו חומרא גדולה היא ואפילו גבי שבת דחמיר לא מצינו חומרא זאת שהרי רבינו בפ"ו דהל' שבת פסק דהמבשל בשבת אסור לו למבשל עצמו לבד ולא אסר למי שנעשה בשבילו דאין שליח לדבר עבירה גם בהל' יו"ט החמיר במערים טפי ממזיד וכ"ש שוגג אי נמי דיעבד דהוי קרוב לשוגג ומעתה מ"ש הטור ז"ל אין כוונתו על הרמב"ם אלא שהטור עצמו סבור כן ומ"ש או למי שכוין לבטלו בשבילו אין כוונתו שכ"כ הרמב"ם ולא שכן דעתו אלא דעת הטור עצמו היא זאת וכן מוכח המשך לשונו דאל"כ הכי הו"ל למכתב דוקא למבטל עצמו אם הוא שלו או למי שכוין לבטלו בשבילו קנסינן לאוסרו עליו מדהפסיק בקנס בין אם הוא שלו למי שכוין וכו' שמע מינה דלאו משם הרמב"ם קאמר לה וא"כ לא היה לו למרן לתמוה על הטור בזה.
+**אך** את זו ראיתי להטור סי' שצ"ט וז"ל וכתב הרמב"ם דוקא למבטל עצמו אם הוא שלו קנסינן לאוסרו עליו או למי שכיוון לבטלו בשבילו וכו' וכתב עליו הרב ב"י דאין זה מלשון הרמב"ם וגם כאן תמה מרן גופיה בזה ותירץ שלא כתב הטור כן בשם הרמב"ם אלא לפי שמצא להרשב"א שכתב וז"ל וכי אסרינן ליה במבטלו לכתחילה דוקא למי שעבר וביטל וכן למי שנתבטל בעבורו כדי שלא יהנו לו מעשיו הרעים אבל לשאר כל אדם מותר דקנסא בלחוד הוא דקנסינן וכ"כ הרמב"ם וכו' ע"כ. והן אמת דלהחמיר טפי עדיף ולו אנו שומעים אך אם באנו לדייק אין לנו שום הכרעה להעמיס בדברי רבינו שדעתו לאסור אף למי שנתבטל בשבילו דכיון שמן הדין הוא מותר גמור שהרי נתבטל לגמרי ובדיעבד די לנו לקנוס על העובר עצמו אבל למי שנעשה בשבילו זו חומרא גדולה היא ואפילו גבי שבת דחמיר לא מצינו חומרא זאת שהרי רבינו בפ"ו דהל' שבת פסק דהמבשל בשבת אסור לו למבשל עצמו לבד ולא אסר למי שנעשה בשבילו דאין שליח לדבר עבירה גם בהל' יו"ט החמיר במערים טפי ממזיד וכ"ש שוגג אי נמי דיעבד דהוי קרוב לשוגג ומעתה מ"ש הטור ז"ל אין כוונתו על הרמב"ם אלא שהטור עצמו סבור כן ומ"ש או למי שכוין לבטלו בשבילו אין כוונתו שכ"כ הרמב"ם ולא שכן דעתו אלא דעת הטור עצמו היא זאת וכן מוכח המשך לשונו דאל"כ הכי הו"ל למכתב דוקא למבטל עצמו אם הוא שלו או למי שכוין לבטלו בשבילו קנסינן לאוסרו עליו מדהפסיק בקנס בין אם הוא שלו למי שכוין וכו' שמע מינה דלאו משם הרמב"ם קאמר לה וא"כ לא היה לו למרן לתמוה על הטור בזה.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 15:25:3
@@ -43370,7 +43191,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/15:25:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/15:25:3)
 
 
-**גם**בדברי הרשב"א ז"ל שמהם כתב מרן שלמד הטור ז"ל אין הכרע ויש לפרשם בסגנון דברי הטור כנזכר דמ"ש וכ"כ הרמב"ם לא קאי אלא כלפי הקנס אמנם הרשב"א גופיה דאזיל בתר אהנו מעשיו הרבה להחמיר גם למי שנעשה בשבילו וכו' והוא לענ"ד נראה פשוט ותו מדסיים רבינו ויראה לי שכיון שהוא קנס אין אוסרין תערובת זו אלא על זה העובר שביטל האיסור אבל לאחרים הכל מותר המשך לשון זה מורה שלא בא להחמיר אלא להקל. ותו מדכתב לשון זה העובר מורה באצבע דלזה העובר בידים הוא דקאמר משא"כ למי שנתבטל בשבילו דהוא לא עבר כלל כנזכר ולא נתכוון רבינו מכ"ש וק"ו למ"ש הרב ב"י שם דלזה שעבר וביטל מותר ולמי שנתבטל בשבילו שרי עיי"ש זה נראה היפך דברי רבינו להדיא מדיוק הלשון כדבר האמור.
+**גם** בדברי הרשב"א ז"ל שמהם כתב מרן שלמד הטור ז"ל אין הכרע ויש לפרשם בסגנון דברי הטור כנזכר דמ"ש וכ"כ הרמב"ם לא קאי אלא כלפי הקנס אמנם הרשב"א גופיה דאזיל בתר אהנו מעשיו הרבה להחמיר גם למי שנעשה בשבילו וכו' והוא לענ"ד נראה פשוט ותו מדסיים רבינו ויראה לי שכיון שהוא קנס אין אוסרין תערובת זו אלא על זה העובר שביטל האיסור אבל לאחרים הכל מותר המשך לשון זה מורה שלא בא להחמיר אלא להקל. ותו מדכתב לשון זה העובר מורה באצבע דלזה העובר בידים הוא דקאמר משא"כ למי שנתבטל בשבילו דהוא לא עבר כלל כנזכר ולא נתכוון רבינו מכ"ש וק"ו למ"ש הרב ב"י שם דלזה שעבר וביטל מותר ולמי שנתבטל בשבילו שרי עיי"ש זה נראה היפך דברי רבינו להדיא מדיוק הלשון כדבר האמור.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 15:25:4
@@ -43378,7 +43199,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/15:25:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/15:25:4)
 
 
-**ודע**דרבינו סוף פט"ז דהל' איסורי ביאה פסק דאסור לומר לגוי לסרס וכו' ואם הערים בדבר קונסין אותו ומוכרה לישראל אחר ואפי' לבנו גדול מותר למוכרה אבל לבנו קטן אינו מוכרה לו ולא נותנה לו ע"כ ומכאן היה נראה דכי קנסו למבטל האיסור הו"ה לבני ביתו אסור וכ"כ הפר"ח י"ד שם ס"ק י"ג. אמנם לענ"ד נראה דאינו הכרח חדא דאם הוא מערים וידוע דהוא חמור מן המזיד ואפי' שם לבנו גדול שרי ותו מדדייק רבינו לכתוב כאן ולא קנסו לזה העובר לשון זה משמע דלו דוקא קאמר ודו"ק. ועוד הרי הוכיח הפר"ח שם ס"ק י"א דמדברי רבינו בפ"ו דחובל ומזיק מוכח באם אנסוהו לערב משרא שרי וא"כ זה שלא ידע בביטול אין לך אונס גדול מזה עיי"ש. ועוד יש ללמוד מדברינו אלה דלא אמרו קנס זה אלא בודאי אסור אבל בספק אין שייך קנס ושרי דמלתא דלא שייכא היא וכדברי התורת הבית סי' קע"א עיין עליו וכמה כללים בענין זה עיין להכנה"ג שם.
+**ודע** דרבינו סוף פט"ז דהל' איסורי ביאה פסק דאסור לומר לגוי לסרס וכו' ואם הערים בדבר קונסין אותו ומוכרה לישראל אחר ואפי' לבנו גדול מותר למוכרה אבל לבנו קטן אינו מוכרה לו ולא נותנה לו ע"כ ומכאן היה נראה דכי קנסו למבטל האיסור הו"ה לבני ביתו אסור וכ"כ הפר"ח י"ד שם ס"ק י"ג. אמנם לענ"ד נראה דאינו הכרח חדא דאם הוא מערים וידוע דהוא חמור מן המזיד ואפי' שם לבנו גדול שרי ותו מדדייק רבינו לכתוב כאן ולא קנסו לזה העובר לשון זה משמע דלו דוקא קאמר ודו"ק. ועוד הרי הוכיח הפר"ח שם ס"ק י"א דמדברי רבינו בפ"ו דחובל ומזיק מוכח באם אנסוהו לערב משרא שרי וא"כ זה שלא ידע בביטול אין לך אונס גדול מזה עיי"ש. ועוד יש ללמוד מדברינו אלה דלא אמרו קנס זה אלא בודאי אסור אבל בספק אין שייך קנס ושרי דמלתא דלא שייכא היא וכדברי התורת הבית סי' קע"א עיין עליו וכמה כללים בענין זה עיין להכנה"ג שם.
 
 
 
@@ -43408,7 +43229,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/15:28:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/15:28:2)
 
 
-**ועל**מ"ש רבינו
+**ועל** מ"ש רבינו
 
 
 ###### Maaseh Rokeach on Forbidden Foods 15:28:3
@@ -43498,7 +43319,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/15:34:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/15:34:2)
 
 
-**ומ"ש**רבינו
+**ומ"ש** רבינו
 
 
 ###### Maaseh Rokeach on Forbidden Foods 15:34:3
@@ -43528,7 +43349,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/16:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/16:1:2)
 
 
-**ואיך**שיהיה מפשטא דמתני' למדנו דמחמץ ומתבל אינו נוהג להחמיר בכל שהוא אלא במינו אבל שלא במינו בנותן טעם לחוד וכמבואר מדברי רבינו שהזכרנו והוא מסכים למ"ש בפרקין כמבואר לכל מבין אלא דקשה לזה למ"ש רבינו במשנה דמחמץ ומתבל כגון תפוח של ערלה שריסקו ונתנו לתוך העיסה וכו' דכיון דמחמץ ומתבל אינו נוהג אלא במינו דוקא אמאי פירש בתפוח שנתנו לתוך העיסה שהוא מין בשאינו מינו. וצריך לומר דשאור בעיסה הוה ליה כמין במינו וכמ"ש התוס' בביצה דף ל"ט [ד"ה] משום דהוי וכו' דכיון דהעיסה אינה נילושה אלא ע"י מים והקדרה נתקנה בשביל התבלין א"כ כשמערב זה בזה הוי כאילו מין אחד ע"כ וה"נ גבי שאור כיון שאין העיסה נתקנת אלא בשביל השאור הו"ל מין במינו וה"ה גבי תבלין ודברי רבינו אלה הם משנה ערוכה פרק י' דתרומות ופסקה רבינו פט"ו דהלכות תרומות דין ד' וז"ל כבר ביארנו בהל' איסורי מאכלות שהמחמץ והמתבל אוסר בכל שהוא לפיכך אם ריסק תפוח של תרומה ונתנו לתוך העיסה והחמיצה כל העיסה מדומעת ואסורה לזרים ביצה שנתבלה בתבלין של תרומה אפילו חלמון שלה אסור מפני שהוא בולע ע"כ. הרי שכדי להשמיענו דהשאור שבעיסה הו"ל מין במינו הקדים וכתב כבר ביארנו וכו' כלומר מ"ש בפרקין דדוקא מין במינו הוא דאוסר בכל שהוא מחמץ ומתבל וכיון שכן מה שאמרו בתפוח בעיסה ותבלין בביצה היינו משום דכיון דאין העיסה נתקנת אלא על ידי השאור והביצה גם כן על ידי התבלין דהיאכל תפל מבלי מלח הו"ל מין במינו.
+**ואיך** שיהיה מפשטא דמתני' למדנו דמחמץ ומתבל אינו נוהג להחמיר בכל שהוא אלא במינו אבל שלא במינו בנותן טעם לחוד וכמבואר מדברי רבינו שהזכרנו והוא מסכים למ"ש בפרקין כמבואר לכל מבין אלא דקשה לזה למ"ש רבינו במשנה דמחמץ ומתבל כגון תפוח של ערלה שריסקו ונתנו לתוך העיסה וכו' דכיון דמחמץ ומתבל אינו נוהג אלא במינו דוקא אמאי פירש בתפוח שנתנו לתוך העיסה שהוא מין בשאינו מינו. וצריך לומר דשאור בעיסה הוה ליה כמין במינו וכמ"ש התוס' בביצה דף ל"ט [ד"ה] משום דהוי וכו' דכיון דהעיסה אינה נילושה אלא ע"י מים והקדרה נתקנה בשביל התבלין א"כ כשמערב זה בזה הוי כאילו מין אחד ע"כ וה"נ גבי שאור כיון שאין העיסה נתקנת אלא בשביל השאור הו"ל מין במינו וה"ה גבי תבלין ודברי רבינו אלה הם משנה ערוכה פרק י' דתרומות ופסקה רבינו פט"ו דהלכות תרומות דין ד' וז"ל כבר ביארנו בהל' איסורי מאכלות שהמחמץ והמתבל אוסר בכל שהוא לפיכך אם ריסק תפוח של תרומה ונתנו לתוך העיסה והחמיצה כל העיסה מדומעת ואסורה לזרים ביצה שנתבלה בתבלין של תרומה אפילו חלמון שלה אסור מפני שהוא בולע ע"כ. הרי שכדי להשמיענו דהשאור שבעיסה הו"ל מין במינו הקדים וכתב כבר ביארנו וכו' כלומר מ"ש בפרקין דדוקא מין במינו הוא דאוסר בכל שהוא מחמץ ומתבל וכיון שכן מה שאמרו בתפוח בעיסה ותבלין בביצה היינו משום דכיון דאין העיסה נתקנת אלא על ידי השאור והביצה גם כן על ידי התבלין דהיאכל תפל מבלי מלח הו"ל מין במינו.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 16:1:3
@@ -43536,7 +43357,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/16:1:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/16:1:3)
 
 
-**ודבר**זה הוא מוכח מצד עצמו שהרי במשנה זאת דערלה סתם רבינו הקדוש דמחמץ ומתבל אינו נוהג אלא מין במינו והוא עצמו סתם בפ"י דמסכת תרומות ההיא דתפוח שריסקו וההיא דביצה שנתבלה בתבלין של תרומה וא"כ רבינו הקדוש ג"כ סותר דברי עצמו אלא ודאי מבואר כמ"ש אלא דכפ"ז יקשה מדברי התוס' יו"ט שהזכרנו גבי מתניתין דגריסין שנתבשלו עם עדשים וכו' שכתב דה"ה שאור של חטים בעיסה של שעורים דא"כ היכי סתם רבינו הקדוש ההיא דתפוח שריסקו ונתנו לתוך העיסה פ"י דתרומות וההיא דביצה וכו' שם בסוף הפרק והו"ל למימר כגון שאור של חטים או שעורים לעיסת אורז וכדתנן פ"ג דחלה הנוטל שאור מעיסת חטים ונותן לתוך עיסת אורז אם יש בה טעם דגן חייבת בחלה וכו' ולא אמרינן דשאור החטים יתבטל בתוך העיסה ויעשה מין במינו ותהא פטורה מן החלה כדאמרינן גבי תפוח של תרומה שריסקו לתוך עיסת חיטים וכו' והיינו טעמא דכיון דאין דרך להחמיץ עיסת אורז דאין השאור פועל בעצמותו בעיסת ה' המינין א"א שיקרא מין במינו אלא מין בשאינו מינו משא"כ בה' המינין כמבואר.
+**ודבר** זה הוא מוכח מצד עצמו שהרי במשנה זאת דערלה סתם רבינו הקדוש דמחמץ ומתבל אינו נוהג אלא מין במינו והוא עצמו סתם בפ"י דמסכת תרומות ההיא דתפוח שריסקו וההיא דביצה שנתבלה בתבלין של תרומה וא"כ רבינו הקדוש ג"כ סותר דברי עצמו אלא ודאי מבואר כמ"ש אלא דכפ"ז יקשה מדברי התוס' יו"ט שהזכרנו גבי מתניתין דגריסין שנתבשלו עם עדשים וכו' שכתב דה"ה שאור של חטים בעיסה של שעורים דא"כ היכי סתם רבינו הקדוש ההיא דתפוח שריסקו ונתנו לתוך העיסה פ"י דתרומות וההיא דביצה וכו' שם בסוף הפרק והו"ל למימר כגון שאור של חטים או שעורים לעיסת אורז וכדתנן פ"ג דחלה הנוטל שאור מעיסת חטים ונותן לתוך עיסת אורז אם יש בה טעם דגן חייבת בחלה וכו' ולא אמרינן דשאור החטים יתבטל בתוך העיסה ויעשה מין במינו ותהא פטורה מן החלה כדאמרינן גבי תפוח של תרומה שריסקו לתוך עיסת חיטים וכו' והיינו טעמא דכיון דאין דרך להחמיץ עיסת אורז דאין השאור פועל בעצמותו בעיסת ה' המינין א"א שיקרא מין במינו אלא מין בשאינו מינו משא"כ בה' המינין כמבואר.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 16:1:4
@@ -43544,7 +43365,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/16:1:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/16:1:4)
 
 
-**וכל**זה אינו אלא במחמץ ומתבל אבל במעמיד חמיר טפי מהני ונוהג אפילו במין בשאינו מינו בכל שהוא והיינו טעמא כמ"ש רבינו פט"ז דין כ"ו דהמעמיד גבינה בשרף פגי ערלה וכו' אע"פ שהוא מין בשא"מ אסור בכל שהוא שהרי דבר האיסור הוא הניכר והוא שעשה אותה גבינה ע"כ מבואר כוונתו דאינו דומה למחמץ ומתבל דלא אסרינן אלא במינו דוקא דהתם אין השאור והתבלין משנין מהותם דאף בלא שאור במים לבד היא עיסה א"כ אין השאור ניכר בעיסה בפני עצמו משא"כ המעמיד שהאיסור ניכר ועומד שהרי מתחילה היה חלב דהיינו משקה ומי המעמיד נקפה ועושה גבינה וניכר לכל שהוא אוכל ולכך דין הוא שנחמיר בו אפילו שלא במינו (אלא דעדיין יקשה לנו כפי מ"ש לעיל דכל דבר שצריך לעיסה נקרא מינו וכההיא דתפוח של תרומה שריסקו בעיסת חולין וכו' מעתה היכי קרי רבינו שרף פגי ערלה וקיבת תקרובת ע"ז וחומץ יין נסך מין שלא במינו. ולזה י"ל בענין אחר ותתורץ קושית התוס' יו"ט שהקשינו דלא מקרי מין במינו אלא כשהשאור הוא מים דכיון דא"א לעיסה בלא מים הו"ל מין אחד גם כשהשאור הוא מים דהיינו מי התפוח הרי בטל הוא לגבי העיסה לגמרי והו"ל מין במינו וכדמוכח התם בירושלמי עיי"ש ולעולם דשאור של חטים בעיסת שעורים הו"ל מין בשא"מ וכדברי התוס' יו"ט ז"ל כנ"ל) והנה כבר ידוע דמחמץ ומתבל דאסורין בכל שהוא אינו אלא מדבריהם כמ"ש רבינו בפרקין דין ט' אבל במעמיד לא ביאר לנו לקמן אי הוי מדבריהם או מן התורה וא"כ דין הוא שיהא חמור איסור תורה מאיסור של דבריהם.
+**וכל** זה אינו אלא במחמץ ומתבל אבל במעמיד חמיר טפי מהני ונוהג אפילו במין בשאינו מינו בכל שהוא והיינו טעמא כמ"ש רבינו פט"ז דין כ"ו דהמעמיד גבינה בשרף פגי ערלה וכו' אע"פ שהוא מין בשא"מ אסור בכל שהוא שהרי דבר האיסור הוא הניכר והוא שעשה אותה גבינה ע"כ מבואר כוונתו דאינו דומה למחמץ ומתבל דלא אסרינן אלא במינו דוקא דהתם אין השאור והתבלין משנין מהותם דאף בלא שאור במים לבד היא עיסה א"כ אין השאור ניכר בעיסה בפני עצמו משא"כ המעמיד שהאיסור ניכר ועומד שהרי מתחילה היה חלב דהיינו משקה ומי המעמיד נקפה ועושה גבינה וניכר לכל שהוא אוכל ולכך דין הוא שנחמיר בו אפילו שלא במינו (אלא דעדיין יקשה לנו כפי מ"ש לעיל דכל דבר שצריך לעיסה נקרא מינו וכההיא דתפוח של תרומה שריסקו בעיסת חולין וכו' מעתה היכי קרי רבינו שרף פגי ערלה וקיבת תקרובת ע"ז וחומץ יין נסך מין שלא במינו. ולזה י"ל בענין אחר ותתורץ קושית התוס' יו"ט שהקשינו דלא מקרי מין במינו אלא כשהשאור הוא מים דכיון דא"א לעיסה בלא מים הו"ל מין אחד גם כשהשאור הוא מים דהיינו מי התפוח הרי בטל הוא לגבי העיסה לגמרי והו"ל מין במינו וכדמוכח התם בירושלמי עיי"ש ולעולם דשאור של חטים בעיסת שעורים הו"ל מין בשא"מ וכדברי התוס' יו"ט ז"ל כנ"ל) והנה כבר ידוע דמחמץ ומתבל דאסורין בכל שהוא אינו אלא מדבריהם כמ"ש רבינו בפרקין דין ט' אבל במעמיד לא ביאר לנו לקמן אי הוי מדבריהם או מן התורה וא"כ דין הוא שיהא חמור איסור תורה מאיסור של דבריהם.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 16:1:5
@@ -43552,7 +43373,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/16:1:5](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/16:1:5)
 
 
-**וכל**זה דלא כהפר"ח יו"ד סי' פ"ח ס"ק ז' שאחר שפלפל הרבה בדבר זה העלה דלדעת רבינו בהכרח גם במחמץ ומתבל אוסר בכל שהוא אף שלא במינו ונסתייע מההיא דתפוח של תרומה שריסקו וכו' ומההוא דמעמיד בשרף פגי ערלה וכתב דמ"ש רבינו בפרקין מינו לרבותא נקטיה וכל שכן שלא במינו שהרי נרגש בו טעם האיסור וכדקי"ל בעלמא דמין במינו חד בתרי סגי כיון דליכא למיקם אטעמא ובשלא במינו כל זמן שנותן טעם אסור מן התורה דהיינו כזית כדי אכילת פרס כמ"ש רבינו פט"ו וכו' עיי"ש. ולענ"ד נראה דאין זה הכרח כלל חדא דהא חכמינו ז"ל לא החמירו בספק אלא במינו דוקא לדעת רבינו ושלא במינו אוקמוה כעין עיקר דיניה בנותן טעם כמ"ש רבינו שם ואם איתא אמאי לא החמירו יותר בשאינו מינו ממינו לאוסרו בששים או בנותן טעם אם יתכן אפילו ביותר מס' דהא מחמץ ומתבל אינם אלא מדבריהם כמ"ש רבינו לקמן דין ט'. ועוד דא"כ היכי כתב רבינו וכן תבלין וכו' והן ממין החולין ואם איתא דכל שכן בשאינו מינו למאי אצטריך לחזור ולומר והן ממין החולין דמוכח דדרך קפידא קאמר הרי כתב לעיל שנתערב במינו המותר וכו' דמינה מוכח דמ"ש לקמיה במין במינו קאמר ולדברי הרב פר"ח ז"ל הכי הו"ל למימר אפילו שהם ממין המותר כלומר דכל שכן בשאינו מינו. ועוד הרי מצינו הדבר בהפכו דגבי מעמיד כתב רבינו לאסור בכל שהוא אע"פ שהוא מין בשאינו מינו ומאי אע"פ אדרבה יותר ראוי להחמיר בשא"מ ממין במינו לפי דברי הפר"ח ז"ל ודיוק זה מצאתי ג"כ להר"ח אבולעפיה ז"ל פ' שלח לך שבח להשי"ת ושם הוסיף ג"כ לההיא דהחמיצה שהכריח הפר"ח וכתב ז"ל דהחמיצה היינו שנתן טעם עיי"ש. וכן נראה שע"י שהחמיצה העיסה נתפשט הטעם בכולה היטב והכי מוכח נמי ממ"ש דין י"ד גבי תבלין וכו' שכתב אם היה טעמן שוה וכו' כלומר דאל"כ הו"ל מין בשא"מ ודו"ק כי נראה לענ"ד נכון ותורה היא וכו'.
+**וכל** זה דלא כהפר"ח יו"ד סי' פ"ח ס"ק ז' שאחר שפלפל הרבה בדבר זה העלה דלדעת רבינו בהכרח גם במחמץ ומתבל אוסר בכל שהוא אף שלא במינו ונסתייע מההיא דתפוח של תרומה שריסקו וכו' ומההוא דמעמיד בשרף פגי ערלה וכתב דמ"ש רבינו בפרקין מינו לרבותא נקטיה וכל שכן שלא במינו שהרי נרגש בו טעם האיסור וכדקי"ל בעלמא דמין במינו חד בתרי סגי כיון דליכא למיקם אטעמא ובשלא במינו כל זמן שנותן טעם אסור מן התורה דהיינו כזית כדי אכילת פרס כמ"ש רבינו פט"ו וכו' עיי"ש. ולענ"ד נראה דאין זה הכרח כלל חדא דהא חכמינו ז"ל לא החמירו בספק אלא במינו דוקא לדעת רבינו ושלא במינו אוקמוה כעין עיקר דיניה בנותן טעם כמ"ש רבינו שם ואם איתא אמאי לא החמירו יותר בשאינו מינו ממינו לאוסרו בששים או בנותן טעם אם יתכן אפילו ביותר מס' דהא מחמץ ומתבל אינם אלא מדבריהם כמ"ש רבינו לקמן דין ט'. ועוד דא"כ היכי כתב רבינו וכן תבלין וכו' והן ממין החולין ואם איתא דכל שכן בשאינו מינו למאי אצטריך לחזור ולומר והן ממין החולין דמוכח דדרך קפידא קאמר הרי כתב לעיל שנתערב במינו המותר וכו' דמינה מוכח דמ"ש לקמיה במין במינו קאמר ולדברי הרב פר"ח ז"ל הכי הו"ל למימר אפילו שהם ממין המותר כלומר דכל שכן בשאינו מינו. ועוד הרי מצינו הדבר בהפכו דגבי מעמיד כתב רבינו לאסור בכל שהוא אע"פ שהוא מין בשאינו מינו ומאי אע"פ אדרבה יותר ראוי להחמיר בשא"מ ממין במינו לפי דברי הפר"ח ז"ל ודיוק זה מצאתי ג"כ להר"ח אבולעפיה ז"ל פ' שלח לך שבח להשי"ת ושם הוסיף ג"כ לההיא דהחמיצה שהכריח הפר"ח וכתב ז"ל דהחמיצה היינו שנתן טעם עיי"ש. וכן נראה שע"י שהחמיצה העיסה נתפשט הטעם בכולה היטב והכי מוכח נמי ממ"ש דין י"ד גבי תבלין וכו' שכתב אם היה טעמן שוה וכו' כלומר דאל"כ הו"ל מין בשא"מ ודו"ק כי נראה לענ"ד נכון ותורה היא וכו'.
 
 
 
@@ -43571,7 +43392,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/16:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/16:3:2)
 
 
-**ולדברי**רבינו י"ל דמ"ש דאין הלכה כר' עקיבא כוונתו רצויה כלפי לישנא דמתניתין דפליגי עליה רבים וודאי דלפ"ז אין הלכה כמותו דקי"ל מחבירו ולא מחביריו ולכך נתכוון שלא כתב הלכה כמאן כלומר דלפום הך מתני' אין לנו כי אם דאין הלכה כר"ע מחביריו אמנם כדחזינן תו באידך מתניתין דסתם לן תנא כוותיה וכמ"ש ג"כ בגמרא מעתה על כרחך לפסוק כמותו וזו כזו של רבינו בידו החזקה ג"כ לפסוק כמותו משום דחזינן בפרק גיד הנשה (חולין דף צ"ו) שסתם רבינו הקדוש ג"כ דגיד הנשה דהיינו משום בריה כמ"ש שם בגמרא וחתיכה של נבילה ודג טמא כולן אוסרין בכל שהוא. מעתה בהכרח לומר שרבינו הקדוש ס"ל דכי קאמר ר"ע שבעה אינו אלא כלפי דברי חכמים וכלומר לדידכו דלא קפדיתו אלא לזרע הארץ מנו ג"כ ככרות של בעה"ב דלדידי כל דבר חשוב כעין ככרות של בעה"ב ובריה אף שאינו מזרע הארץ לא בטיל והן הן דברי רבינו ז"ל שפסק כן מכח הסתמיות של מס' ערלה ופ' גיד הנשה וריש פרק כל הזבחים עיי"ש ודברי מרן כ"מ כאן לא נתחוורו אצלי עיין עליו ומכ"ש דבתחילה כתב דרבינו פסק כר"ע ושוב כתב וסובר רבינו דאע"ג דנקטו בדוקא הנך ששה דברים היינו משום וכו' ע"כ דנראה דפוסק כחכמים וזה סותר למ"ש תחילה ותו דכיון דלישנא דחכמים אינו אוסר אלא ששה דברים בלבד בלשון שלילה גמור איך אפשר להעמיס כל הנך דנקט רבינו וכבר מרן גופיה נראה מתוך ריסי עיניו שנרגש בדוחקיו ולענ"ד נראה כמ"ש והוא הנכון. ודע דהרמ"ך בכת"י נראה מדבריו שהיה גורס ששה דברים בדברי רבינו ולדבריו קשה תו מהנך דמנה רבינו ודו"ק.
+**ולדברי** רבינו י"ל דמ"ש דאין הלכה כר' עקיבא כוונתו רצויה כלפי לישנא דמתניתין דפליגי עליה רבים וודאי דלפ"ז אין הלכה כמותו דקי"ל מחבירו ולא מחביריו ולכך נתכוון שלא כתב הלכה כמאן כלומר דלפום הך מתני' אין לנו כי אם דאין הלכה כר"ע מחביריו אמנם כדחזינן תו באידך מתניתין דסתם לן תנא כוותיה וכמ"ש ג"כ בגמרא מעתה על כרחך לפסוק כמותו וזו כזו של רבינו בידו החזקה ג"כ לפסוק כמותו משום דחזינן בפרק גיד הנשה (חולין דף צ"ו) שסתם רבינו הקדוש ג"כ דגיד הנשה דהיינו משום בריה כמ"ש שם בגמרא וחתיכה של נבילה ודג טמא כולן אוסרין בכל שהוא. מעתה בהכרח לומר שרבינו הקדוש ס"ל דכי קאמר ר"ע שבעה אינו אלא כלפי דברי חכמים וכלומר לדידכו דלא קפדיתו אלא לזרע הארץ מנו ג"כ ככרות של בעה"ב דלדידי כל דבר חשוב כעין ככרות של בעה"ב ובריה אף שאינו מזרע הארץ לא בטיל והן הן דברי רבינו ז"ל שפסק כן מכח הסתמיות של מס' ערלה ופ' גיד הנשה וריש פרק כל הזבחים עיי"ש ודברי מרן כ"מ כאן לא נתחוורו אצלי עיין עליו ומכ"ש דבתחילה כתב דרבינו פסק כר"ע ושוב כתב וסובר רבינו דאע"ג דנקטו בדוקא הנך ששה דברים היינו משום וכו' ע"כ דנראה דפוסק כחכמים וזה סותר למ"ש תחילה ותו דכיון דלישנא דחכמים אינו אוסר אלא ששה דברים בלבד בלשון שלילה גמור איך אפשר להעמיס כל הנך דנקט רבינו וכבר מרן גופיה נראה מתוך ריסי עיניו שנרגש בדוחקיו ולענ"ד נראה כמ"ש והוא הנכון. ודע דהרמ"ך בכת"י נראה מדבריו שהיה גורס ששה דברים בדברי רבינו ולדבריו קשה תו מהנך דמנה רבינו ודו"ק.
 
 
 
@@ -43713,7 +43534,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/17:18:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/17:18:4)
 
 
-**ובהא**דעולין על שלחן מלכים צ"ע דאי בעי דוקא מלכים או לאו דוקא אלא כל שדרך לעלות על שלחן שרים הוא הדין והוא הטעם והנה מצאתי להרב כנה"ג שם שכתב משם הרב המקובל האלהי מהר"י לוריא זצוק"ל שהיה אוסר בתורמוסין של גוים משום בשול גוים מפני שלפעמים הם עולין על שלחן שרים וכו' ע"כ שמעינן מינה תרתי חדא דמלכים לאו דוקא ותו דהדבר תלוי במקומות כדברי רבינו והגהות אשר"י כנ"ל דהא תורמוסים ידוע שהוא מאכל גרוע ומכ"ש בשלחן מלכים או אפילו בשלחן שרים ודוק. אחר שכתבתי כל זה מצאתי להרב בני חיי שם שרצה להבין דברי ההגהות אשר"י הנ"ל כפשוטן דקפדי נמי איחיד משום דעיקר הגזרה שמא יסעוד אצלו וכו'. ואחרי המחילה עדין במקומי אני עומד ודברי רבינו יוכיחו מכ"ש דהוי גזרה דרבנן ולפי דעתו הוי קרוב לגזרה לגזרה ותו דאם כן בואו נאסור מליחת הדגים דודאי ממשיך טפי שדרך לכל העולם למשוך אחר דגים מלוחים עם היין ומים שרופים וק"ל.
+**ובהא** דעולין על שלחן מלכים צ"ע דאי בעי דוקא מלכים או לאו דוקא אלא כל שדרך לעלות על שלחן שרים הוא הדין והוא הטעם והנה מצאתי להרב כנה"ג שם שכתב משם הרב המקובל האלהי מהר"י לוריא זצוק"ל שהיה אוסר בתורמוסין של גוים משום בשול גוים מפני שלפעמים הם עולין על שלחן שרים וכו' ע"כ שמעינן מינה תרתי חדא דמלכים לאו דוקא ותו דהדבר תלוי במקומות כדברי רבינו והגהות אשר"י כנ"ל דהא תורמוסים ידוע שהוא מאכל גרוע ומכ"ש בשלחן מלכים או אפילו בשלחן שרים ודוק. אחר שכתבתי כל זה מצאתי להרב בני חיי שם שרצה להבין דברי ההגהות אשר"י הנ"ל כפשוטן דקפדי נמי איחיד משום דעיקר הגזרה שמא יסעוד אצלו וכו'. ואחרי המחילה עדין במקומי אני עומד ודברי רבינו יוכיחו מכ"ש דהוי גזרה דרבנן ולפי דעתו הוי קרוב לגזרה לגזרה ותו דאם כן בואו נאסור מליחת הדגים דודאי ממשיך טפי שדרך לכל העולם למשוך אחר דגים מלוחים עם היין ומים שרופים וק"ל.
 
 
 ###### Maaseh Rokeach on Forbidden Foods 17:18:5
@@ -43721,7 +43542,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/17:18:5](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/17:18:5)
 
 
-**ולמ"ש**רבינו
+**ולמ"ש** רבינו
 
 
 ###### Maaseh Rokeach on Forbidden Foods 17:18:6
@@ -43759,7 +43580,7 @@ Version (He): Friedberg Edition (Segments: 294, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/17:29:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Foods/r/17:29:2)
 
 
-**ומ"ש**רבינו**וכלי זכוכית של ספרין וכו'** בגמרא קרו ליה קרנא דאומנא ויש עושין אותו מקרן ויש מזכוכית ולא ידעתי למה הזכיר רבינו זכוכית ולא אמר סתם כלישנא דגמ' דמשמע דאם הוא של קרן או של מתכת שרי והא לא מסתבר כלל הן אמת דבשל מתכת אפשר דע"י הגעלה או ליבון שרי אבל של קרן או מין אחר פשיטא דאסור וי"ל דבזמן רבינו לא היו נוהגים להקיז כי אם בכלי זכוכית אי נמי דאשמועינן חידושא דאפילו בכלי זכוכית שיכול לרחצן ולנקותם היטב שנראין כחדשים אפ"ה אסור וכ"ש כלי קרן או מתכת ומיהו ע"י ליבון נראה ודאי דשרי דפנים חדשות באו לכאן ועיין להתוס' פ' אין מעמידין (עבודה זרה דף ל"ו.)
+**ומ"ש** רבינו**וכלי זכוכית של ספרין וכו'** בגמרא קרו ליה קרנא דאומנא ויש עושין אותו מקרן ויש מזכוכית ולא ידעתי למה הזכיר רבינו זכוכית ולא אמר סתם כלישנא דגמ' דמשמע דאם הוא של קרן או של מתכת שרי והא לא מסתבר כלל הן אמת דבשל מתכת אפשר דע"י הגעלה או ליבון שרי אבל של קרן או מין אחר פשיטא דאסור וי"ל דבזמן רבינו לא היו נוהגים להקיז כי אם בכלי זכוכית אי נמי דאשמועינן חידושא דאפילו בכלי זכוכית שיכול לרחצן ולנקותם היטב שנראין כחדשים אפ"ה אסור וכ"ש כלי קרן או מתכת ומיהו ע"י ליבון נראה ודאי דשרי דפנים חדשות באו לכאן ועיין להתוס' פ' אין מעמידין (עבודה זרה דף ל"ו.)
 
 
 
@@ -43898,7 +43719,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/1:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/1:12:2)
 
 
-**עוד**כתב הרב המגיד ז"ל ופשוט הוא שכל זה אינו אלא לענין קרבן אבל לענין חיוב מלקות או חיוב מיתה אין חיוב בלא מזיד והתראה כנ"ל וא"כ מה שנמצא כאן בספרי רבינו וכן בחייבי לאוין ובשניות הוא ט"ס שהרי חייבי לאוין שוגגין פטורים הם מכלום וכו' וכ"כ בהשגות חייבי לאוין לא ידעתי למה קרבן אין כאן ע"כ ודבר פשוט הוא ע"כ. ומרן ז"ל קיים גירסת רבינו וביאר כוונתו כלפי שמים וכו' עיין עליו ולא זכיתי להבין דבר זה שהרי רבינו פסק פט"ז דהל' סנהדרין דין ד' ופ"ז מהל' ממרין דין י"ב דהתראת ספק שמה התראה וכיון שכן למה לא יתכן שהתרו בו העדים ואמרו לו אל תתעסק בזה שמא תבא על הערוה ותתחייב ואי משום שניות גם אם התרו בו מסתברא שפיר שיתחייב מכת מרדות גם להשגת הראב"ד בנוסחתינו כתוב חייב וכו' כנראה שהשיג על מ"ש רבינו חייב סתם דנראה דעל המיתה או המלקות קאמר לחוד ולזה השיג דלמה קרבן אין כאן וכיון שכן אין הכוונה כמו שהבין הרב מפני שגירסתו היתה על תיבת חייבי לאוין וכו' ותו קשה לפי' הרה"מ ז"ל שכוונת רבינו אינו אלא לענין קרבן וכו' דא"כ למה הוצרך רבינו לכפול דין זה הרי כבר ביארו להדיא שם בהלכות שגגות ודו"ק.
+**עוד** כתב הרב המגיד ז"ל ופשוט הוא שכל זה אינו אלא לענין קרבן אבל לענין חיוב מלקות או חיוב מיתה אין חיוב בלא מזיד והתראה כנ"ל וא"כ מה שנמצא כאן בספרי רבינו וכן בחייבי לאוין ובשניות הוא ט"ס שהרי חייבי לאוין שוגגין פטורים הם מכלום וכו' וכ"כ בהשגות חייבי לאוין לא ידעתי למה קרבן אין כאן ע"כ ודבר פשוט הוא ע"כ. ומרן ז"ל קיים גירסת רבינו וביאר כוונתו כלפי שמים וכו' עיין עליו ולא זכיתי להבין דבר זה שהרי רבינו פסק פט"ז דהל' סנהדרין דין ד' ופ"ז מהל' ממרין דין י"ב דהתראת ספק שמה התראה וכיון שכן למה לא יתכן שהתרו בו העדים ואמרו לו אל תתעסק בזה שמא תבא על הערוה ותתחייב ואי משום שניות גם אם התרו בו מסתברא שפיר שיתחייב מכת מרדות גם להשגת הראב"ד בנוסחתינו כתוב חייב וכו' כנראה שהשיג על מ"ש רבינו חייב סתם דנראה דעל המיתה או המלקות קאמר לחוד ולזה השיג דלמה קרבן אין כאן וכיון שכן אין הכוונה כמו שהבין הרב מפני שגירסתו היתה על תיבת חייבי לאוין וכו' ותו קשה לפי' הרה"מ ז"ל שכוונת רבינו אינו אלא לענין קרבן וכו' דא"כ למה הוצרך רבינו לכפול דין זה הרי כבר ביארו להדיא שם בהלכות שגגות ודו"ק.
 
 
 
@@ -44106,7 +43927,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/3:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/3:2:2)
 
 
-**ואין**לומר דהך עניינא דאם מאן ימאן בנערה איירי ובתולה דקאמר קרא (דהיינו דפרשת משפטים דכתיב וכי יפתה איש בתולה אשר לא אורסה) היא נערה דוקא אבל קטנה ממש הן הכי נמי שישתנה הדין שהרי בפ' הבא על יבמתו (יבמות דף ס"א) קאמר רב פפא האי (היא) [תנא הוא] דתניא בתולה יכול קטנה ת"ל אשה וכו' דמשמע דאי לא הוה כתיב אשה הו"א דבתולה היינו קטנה כפשוטו ואף דאיכא תנא התם דפליג עלה וס"ל דאין בתולה אלא נערה מ"מ מצינו לרבינו שפסק כאידך תנא כמ"ש פי"ז מאלו ההלכות דין י"ג עיי"ש ומעתה לדעתו ז"ל קרא דכי ימצא איש בתולה אשר לא אורשה וכו' מתוקם אף בקטנה גמורה וכיון דתלי קרא במיאון דאביה או היא מוכרח דאין פיתויה אונס אלא רצון ומפני שעדין לא יצאת מרשות אביה להיותה קטנה יתכן העיכוב למר כדאית ליה ולמר כדא"ל ואין לדחות כל זה מדכתב בתולה אשר לא אורשה דמשמע דבת אירוסין היא וזה א"א בקטנה דהא זה יתכן בשופי בקטנה גמורה שקדשה אביה וכו' גם בפ"א דנערה בתולה דין ח' פסק רבינו דקטנה מבת ג' שנים עד שתבגור יש לה קנס דפסק כחכמים בברייתא פ' אלו נערות (כתובות דף מ') ושם אמרו על אונס ששותה בעציצו אימא דאף במפתה מכיון דגמרי מהדדי ומתרץ מהר ימהרנה לו לאשה לו מדעתו ע"כ ואם איתא הרי פיתוי הקטנה אונס הוא ואמאי לא נימא ששותה בעציצו ולמה אמרו סתם כיון דבקטנה יש לומר כן והכי מוכח מכמה סוגיות התם דלא חילקו ביניהם כלל שמע מינה דס"ל דפיתוי קטנה לאו אונס הוא אלא פיתוי כדבעלמא זה נראה לענ"ד בדעת רבינו אף שאיני כדאי.
+**ואין** לומר דהך עניינא דאם מאן ימאן בנערה איירי ובתולה דקאמר קרא (דהיינו דפרשת משפטים דכתיב וכי יפתה איש בתולה אשר לא אורסה) היא נערה דוקא אבל קטנה ממש הן הכי נמי שישתנה הדין שהרי בפ' הבא על יבמתו (יבמות דף ס"א) קאמר רב פפא האי (היא) [תנא הוא] דתניא בתולה יכול קטנה ת"ל אשה וכו' דמשמע דאי לא הוה כתיב אשה הו"א דבתולה היינו קטנה כפשוטו ואף דאיכא תנא התם דפליג עלה וס"ל דאין בתולה אלא נערה מ"מ מצינו לרבינו שפסק כאידך תנא כמ"ש פי"ז מאלו ההלכות דין י"ג עיי"ש ומעתה לדעתו ז"ל קרא דכי ימצא איש בתולה אשר לא אורשה וכו' מתוקם אף בקטנה גמורה וכיון דתלי קרא במיאון דאביה או היא מוכרח דאין פיתויה אונס אלא רצון ומפני שעדין לא יצאת מרשות אביה להיותה קטנה יתכן העיכוב למר כדאית ליה ולמר כדא"ל ואין לדחות כל זה מדכתב בתולה אשר לא אורשה דמשמע דבת אירוסין היא וזה א"א בקטנה דהא זה יתכן בשופי בקטנה גמורה שקדשה אביה וכו' גם בפ"א דנערה בתולה דין ח' פסק רבינו דקטנה מבת ג' שנים עד שתבגור יש לה קנס דפסק כחכמים בברייתא פ' אלו נערות (כתובות דף מ') ושם אמרו על אונס ששותה בעציצו אימא דאף במפתה מכיון דגמרי מהדדי ומתרץ מהר ימהרנה לו לאשה לו מדעתו ע"כ ואם איתא הרי פיתוי הקטנה אונס הוא ואמאי לא נימא ששותה בעציצו ולמה אמרו סתם כיון דבקטנה יש לומר כן והכי מוכח מכמה סוגיות התם דלא חילקו ביניהם כלל שמע מינה דס"ל דפיתוי קטנה לאו אונס הוא אלא פיתוי כדבעלמא זה נראה לענ"ד בדעת רבינו אף שאיני כדאי.
 
 
 
@@ -44125,7 +43946,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/3:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/3:3:2)
 
 
-**עוד**אפשר לומר דבכוונה מכוונת לא רצה רבינו להזכיר תיבת איש מכח ההיא דפ' הנשרפין (סנהדרין דף ע"ו) דתני אבוה דר' אבין לפי שלא למדנו לבתו מאנוסתו הוצרך הכתוב לומר ובת איש כהן וכו' ופי' רש"י דמתיבת איש דריש לה. ותמהו התוס' ז"ל דמדבעי קרא משמע דלית ליה גזירה שוה דהנה הנה זמה זמה ותימה א"כ בתו ובת בתו מנ"ל ותו דהאי איש איצטריך להך דרשא דאע"פ שאינה כהנת וכו' ע"כ. ומכח זה רבינו מפרש דאביי ורבא דאית להו ק"ו וג"ש מודו דמהך קרא נמי נפיק אלא דעדיפא להו ק"ו וג"ש ותדע דאביי ורבא גופייהו קא מתרצו למלתיה דאבוה דר' אבין כדאיתא התם וכיון שכן אפשר דרבינו אינו מפרש כפירוש רש"י דמתיבת איש נפקא לן לשנישאת לנתין וממזר וכו' אלא מדכתיב ובת כהן מ"מ וכמשמעות הירושלמי פ"ז דתרומות דדריש לה הכי ולכך לא רצה רבינו להזכיר תיבת איש משום דהך איש דרשינן ליה להאיך דבתו מאנוסתו וכו' ודו"ק.
+**עוד** אפשר לומר דבכוונה מכוונת לא רצה רבינו להזכיר תיבת איש מכח ההיא דפ' הנשרפין (סנהדרין דף ע"ו) דתני אבוה דר' אבין לפי שלא למדנו לבתו מאנוסתו הוצרך הכתוב לומר ובת איש כהן וכו' ופי' רש"י דמתיבת איש דריש לה. ותמהו התוס' ז"ל דמדבעי קרא משמע דלית ליה גזירה שוה דהנה הנה זמה זמה ותימה א"כ בתו ובת בתו מנ"ל ותו דהאי איש איצטריך להך דרשא דאע"פ שאינה כהנת וכו' ע"כ. ומכח זה רבינו מפרש דאביי ורבא דאית להו ק"ו וג"ש מודו דמהך קרא נמי נפיק אלא דעדיפא להו ק"ו וג"ש ותדע דאביי ורבא גופייהו קא מתרצו למלתיה דאבוה דר' אבין כדאיתא התם וכיון שכן אפשר דרבינו אינו מפרש כפירוש רש"י דמתיבת איש נפקא לן לשנישאת לנתין וממזר וכו' אלא מדכתיב ובת כהן מ"מ וכמשמעות הירושלמי פ"ז דתרומות דדריש לה הכי ולכך לא רצה רבינו להזכיר תיבת איש משום דהך איש דרשינן ליה להאיך דבתו מאנוסתו וכו' ודו"ק.
 
 
 
@@ -44188,7 +44009,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/3:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/3:11:2)
 
 
-**ואיך**שיהיה רבינו ס"ל דלידתה בקדושה נסקלת על פתח שער העיר ההיא והיינו מדכתיב אל שעריך כמ"ש בגמרא שהוא השער שעבר בו וכמ"ש רבינו פט"ו דהל' סנהדרין ובעיר שרובה גוים סוקלין אותה על שער בי"ד שהוא במקום שעריך שאמרה תורה כמ"ש התוס' שם ונמצאו ד' מקומות לסקילת נערה מאורסה פתח בית אביה ופתח העיר ופתח בי"ד ובית הסקילה אך בית הסקילה בין לבאו עדים אחר שבגרה וכו' בין באין לה אב וכו' לא ידעתי למה דמן הראוי היה נראה שתיסקל בשער העיר או בפתח בי"ד כיון שהקפידה בה תורה מהות הסקילה ודוק. ובדין היה לה אב ולא היה לו בית צריך עיון אם היה שוכר בית כדרך כל הארץ מהו אי בעינן שתהא שלו לגמרי או דילמא שכירות ליומא מכר הוא כמ"ש בגמ' גם אם בית אביה אין בו ד' אמות מהו ומדברי התוס' בפ"ק דסוכה דף ג' מוכח דאם אין בו ד' אמות אין נקרא בית עיי"ש.
+**ואיך** שיהיה רבינו ס"ל דלידתה בקדושה נסקלת על פתח שער העיר ההיא והיינו מדכתיב אל שעריך כמ"ש בגמרא שהוא השער שעבר בו וכמ"ש רבינו פט"ו דהל' סנהדרין ובעיר שרובה גוים סוקלין אותה על שער בי"ד שהוא במקום שעריך שאמרה תורה כמ"ש התוס' שם ונמצאו ד' מקומות לסקילת נערה מאורסה פתח בית אביה ופתח העיר ופתח בי"ד ובית הסקילה אך בית הסקילה בין לבאו עדים אחר שבגרה וכו' בין באין לה אב וכו' לא ידעתי למה דמן הראוי היה נראה שתיסקל בשער העיר או בפתח בי"ד כיון שהקפידה בה תורה מהות הסקילה ודוק. ובדין היה לה אב ולא היה לו בית צריך עיון אם היה שוכר בית כדרך כל הארץ מהו אי בעינן שתהא שלו לגמרי או דילמא שכירות ליומא מכר הוא כמ"ש בגמ' גם אם בית אביה אין בו ד' אמות מהו ומדברי התוס' בפ"ק דסוכה דף ג' מוכח דאם אין בו ד' אמות אין נקרא בית עיי"ש.
 
 
 
@@ -44251,7 +44072,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/3:17:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/3:17:2)
 
 
-**והנה**מצאתי סיוע אחר לדברי רבינו מהברייתא דתורת כהנים והזכירוה התוס' ז"ל וז"ל איש פרט לקטן או יכול שאני מוציא בן ט' שנים ויום אחד תלמוד לומר ואיש ע"כ. ותמיהא מלתא דכיון דאין אני מוציא הקטן בן ט' שנים ויום אחד מהוי"ו דואיש נמצא דמה שפירש הכתוב מתיבת איש היינו פחות מזה הזמן וכיון שאין ביאתו ביאה כלל אצטריך קרא למעוטי אתמהה. אכן דעת רבינו אתיא שפיר שכתב בפ"ט דהל' שגגות דאין הקטן חייב להביא קרבן אלא כשיגדיל ויהיה בן דעת ונמצא דה"ק דהן אמת דמתיבת איש ממעטינן כל מין קטן אך יכול לומר שאני מוציא קטן בן ט"ש וכו' כלומר לפוטרו לגמרי אף כשיגדיל ת"ל ואיש כלומר לרבות כשיגדיל יתחייב להביא ונמצא שהדרשא היא אמתית שכל עוד שהוא קטן פחות מי"ג ויום אחד הוא פטור לגמרי אף שביאתו ביאה אלא כשיגדיל יחול עליו חיוב קרבן כשעבר בן ט"ש ויום אחד וק"ל.
+**והנה** מצאתי סיוע אחר לדברי רבינו מהברייתא דתורת כהנים והזכירוה התוס' ז"ל וז"ל איש פרט לקטן או יכול שאני מוציא בן ט' שנים ויום אחד תלמוד לומר ואיש ע"כ. ותמיהא מלתא דכיון דאין אני מוציא הקטן בן ט' שנים ויום אחד מהוי"ו דואיש נמצא דמה שפירש הכתוב מתיבת איש היינו פחות מזה הזמן וכיון שאין ביאתו ביאה כלל אצטריך קרא למעוטי אתמהה. אכן דעת רבינו אתיא שפיר שכתב בפ"ט דהל' שגגות דאין הקטן חייב להביא קרבן אלא כשיגדיל ויהיה בן דעת ונמצא דה"ק דהן אמת דמתיבת איש ממעטינן כל מין קטן אך יכול לומר שאני מוציא קטן בן ט"ש וכו' כלומר לפוטרו לגמרי אף כשיגדיל ת"ל ואיש כלומר לרבות כשיגדיל יתחייב להביא ונמצא שהדרשא היא אמתית שכל עוד שהוא קטן פחות מי"ג ויום אחד הוא פטור לגמרי אף שביאתו ביאה אלא כשיגדיל יחול עליו חיוב קרבן כשעבר בן ט"ש ויום אחד וק"ל.
 
 
 ###### Maaseh Rokeach on Forbidden Intercourse 3:17:3
@@ -44259,7 +44080,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/3:17:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/3:17:3)
 
 
-**ודע**שגם בפ"ט דהל' שגגות השיג הראב"ד ז"ל על דברי רבינו ומרן ז"ל הבין שכוונת הראב"ד להשיג מפני שהבין בדברי רבינו דלענין מלקות של האיש קאמר והקשה עליו אפי' בגדול אין כאן מלקות באיש לעולם אלא קרבן. אחרי מחילה הראויה לא ידעתי מי הכריחו לפרש כן כוונת הראב"ד ז"ל וגם לא זכר שגם כאן השיגו ובשניהם לדבר אחד נתכוון. ושוב ראיתי להרב לח"מ ז"ל שנתעורר בזה שם ע"כ ושם הקשה למ"ש הרב המגיד כאן שחייב רבינו קרבן לקטן מפני שסובר שהכל תלוי בה ע"כ דא"כ הי"ל לחייב קרבן לישן הבא עליה כשהיא ערה כיון שהיא חייבת והכל תלוי בה וכו' ע"כ ואין מזה תפיסה על הרה"מ ז"ל דישן שאני ושאני דהרי הוא כמת דשינה אחד מששים במיתה ואין שייך לחייבו כלל וכלל.
+**ודע** שגם בפ"ט דהל' שגגות השיג הראב"ד ז"ל על דברי רבינו ומרן ז"ל הבין שכוונת הראב"ד להשיג מפני שהבין בדברי רבינו דלענין מלקות של האיש קאמר והקשה עליו אפי' בגדול אין כאן מלקות באיש לעולם אלא קרבן. אחרי מחילה הראויה לא ידעתי מי הכריחו לפרש כן כוונת הראב"ד ז"ל וגם לא זכר שגם כאן השיגו ובשניהם לדבר אחד נתכוון. ושוב ראיתי להרב לח"מ ז"ל שנתעורר בזה שם ע"כ ושם הקשה למ"ש הרב המגיד כאן שחייב רבינו קרבן לקטן מפני שסובר שהכל תלוי בה ע"כ דא"כ הי"ל לחייב קרבן לישן הבא עליה כשהיא ערה כיון שהיא חייבת והכל תלוי בה וכו' ע"כ ואין מזה תפיסה על הרה"מ ז"ל דישן שאני ושאני דהרי הוא כמת דשינה אחד מששים במיתה ואין שייך לחייבו כלל וכלל.
 
 
 
@@ -44421,7 +44242,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/4:17:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/4:17:2)
 
 
-**ורבינו**פסק להדיא כב"ה שהרי כתב שאין צריך לבדוק שני העדים שלהם על כל ביאה וביאה אלא מקנח וכו' ולמחר יבדקו העדים גם לא הזכיר דברי ר' זירא דלדידיה צריך בדיקה לאור הנר קודם שיבעול שנית ורבינו לא הזכיר זה כלל וכיון שכן יש לתמוה על מרן ז"ל שתפס במשלם שרבינו פוסק כרבי זירא ודלא כרבא ומ"ש בעל נפש לא מחמת חסידות קאמר אלא שורת הדין ע"כ. ולא זכיתי להבין דבריו כלל דבין יפרש דברי ר"ז כפשטן דבכל ביאה וביאה קאמר דצריך בדיקה קודם שיבעול שנית בין אם יפרש כדברי התוס' שהבדיקה אינה אלא בביאה שניה מ"מ בדיקה בעי לכל הפירושים והיא לאור הנר דוקא דאם הוא למחר אין שייך לשון בדיקה בין בעילה לבעילה ורבינו לא נמצא אפי' רמז בדבריו שפסק כר"ז כדבר האמור גם ממ"ש רבינו מקנח הוא בעד שלו והיא בעד שלה אחר כל ביאה וביאה של כל הלילה ולמחר יבדקו ע"כ הא ודאי דלא כר"ז היא דלדידיה או צריך עד לכל ביאה וביאה או בדיקה לאור הנר כדברי ב"ש ומדברי רבינו משמע דבעד אחד סגי לכולם ומכ"ש לפי מ"ש התוס' שם דגם ר"ז ידע דלענין טהרות מתנייא וכו'. תו קשה לי ממאי דמקשה ר' אילא ארב בבדקה בעד ואבד אסורה לשמש עד שתבדוק ומתקיף ליה אילו איתא מי לא משמשה ואע"ג דלא ידעה השתא נמי תשמש ואמר ליה רבא זו מוכיחה קיים וזו אין מוכיחה קיים ע"כ. ואם איתא דהא דר"ז שורת הדין קאמר ולא ממידת חסידות היכי קאמר ר' אילא אילו איתא מי לא משמשה וכו' ומי הגיד לו פשיטות זה הרי ר"ז אסר לשמש אלא ע"י בדיקה אפילו דאיתא אשר על כן צל"ע .
+**ורבינו** פסק להדיא כב"ה שהרי כתב שאין צריך לבדוק שני העדים שלהם על כל ביאה וביאה אלא מקנח וכו' ולמחר יבדקו העדים גם לא הזכיר דברי ר' זירא דלדידיה צריך בדיקה לאור הנר קודם שיבעול שנית ורבינו לא הזכיר זה כלל וכיון שכן יש לתמוה על מרן ז"ל שתפס במשלם שרבינו פוסק כרבי זירא ודלא כרבא ומ"ש בעל נפש לא מחמת חסידות קאמר אלא שורת הדין ע"כ. ולא זכיתי להבין דבריו כלל דבין יפרש דברי ר"ז כפשטן דבכל ביאה וביאה קאמר דצריך בדיקה קודם שיבעול שנית בין אם יפרש כדברי התוס' שהבדיקה אינה אלא בביאה שניה מ"מ בדיקה בעי לכל הפירושים והיא לאור הנר דוקא דאם הוא למחר אין שייך לשון בדיקה בין בעילה לבעילה ורבינו לא נמצא אפי' רמז בדבריו שפסק כר"ז כדבר האמור גם ממ"ש רבינו מקנח הוא בעד שלו והיא בעד שלה אחר כל ביאה וביאה של כל הלילה ולמחר יבדקו ע"כ הא ודאי דלא כר"ז היא דלדידיה או צריך עד לכל ביאה וביאה או בדיקה לאור הנר כדברי ב"ש ומדברי רבינו משמע דבעד אחד סגי לכולם ומכ"ש לפי מ"ש התוס' שם דגם ר"ז ידע דלענין טהרות מתנייא וכו'. תו קשה לי ממאי דמקשה ר' אילא ארב בבדקה בעד ואבד אסורה לשמש עד שתבדוק ומתקיף ליה אילו איתא מי לא משמשה ואע"ג דלא ידעה השתא נמי תשמש ואמר ליה רבא זו מוכיחה קיים וזו אין מוכיחה קיים ע"כ. ואם איתא דהא דר"ז שורת הדין קאמר ולא ממידת חסידות היכי קאמר ר' אילא אילו איתא מי לא משמשה וכו' ומי הגיד לו פשיטות זה הרי ר"ז אסר לשמש אלא ע"י בדיקה אפילו דאיתא אשר על כן צל"ע .
 
 
 
@@ -44732,7 +44553,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/8:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/8:3:2)
 
 
-**ומאי**דנראה לומר דרבינו דייק לה מדקתני במתני' בהדי וסתות דגופא שופעת ובגמ' הקשו הא שפעה ואזלא ותירץ עולא בריה דרב עילאי בשופעת דם טמא מתוך דם טהור ע"כ. ואי וסתות דגופא לחודייהו אמאי פריך ועריב הא דשופעת בהדי אינך הא הוא כסתם וסת וכמו שהקשו בגמ' ואף שתירצו דשפעה דם טמא מתוך דם טהור מ"מ הא לא הוי מצד מקרי גופה כי הנך אלא כי אורחא הוא דהוי שהרי ה' דמים מנו חז"ל וכו'. אך שעדיין קשה מההיא דרב הונא בר חייא אמר שמואל הרי אמרו לימים שנים לוסתות אחד דמשמע דשני מיני וסתות הן וי"ל שרבינו מרוב בקיאותו בחכמת הרפואה ידע שכן הוא האמת לדעתו ז"ל אף ששאר הגאונים לא הבינו כן כמ"ש הרב המגיד ז"ל. אכן איכא למידק דאמאי לא הזכיר ההיא דרבה בר עולא ראשה ואבריה כבדין עליה ורותתת וגוסה דגם הם וסת דגופא. וי"ל דסמך למ"ש כאן וכיוצא במאורעות אלו תדע דכובד הראש הזכירו בהל' משכב ומושב כנ"ל. אכן אכתי קשה דאמאי לא הזכיר ההיא דאביי דאכלה שום או בצלים או כסכסה פלפלין וראתה דקבעה לה וסת וי"ל.
+**ומאי** דנראה לומר דרבינו דייק לה מדקתני במתני' בהדי וסתות דגופא שופעת ובגמ' הקשו הא שפעה ואזלא ותירץ עולא בריה דרב עילאי בשופעת דם טמא מתוך דם טהור ע"כ. ואי וסתות דגופא לחודייהו אמאי פריך ועריב הא דשופעת בהדי אינך הא הוא כסתם וסת וכמו שהקשו בגמ' ואף שתירצו דשפעה דם טמא מתוך דם טהור מ"מ הא לא הוי מצד מקרי גופה כי הנך אלא כי אורחא הוא דהוי שהרי ה' דמים מנו חז"ל וכו'. אך שעדיין קשה מההיא דרב הונא בר חייא אמר שמואל הרי אמרו לימים שנים לוסתות אחד דמשמע דשני מיני וסתות הן וי"ל שרבינו מרוב בקיאותו בחכמת הרפואה ידע שכן הוא האמת לדעתו ז"ל אף ששאר הגאונים לא הבינו כן כמ"ש הרב המגיד ז"ל. אכן איכא למידק דאמאי לא הזכיר ההיא דרבה בר עולא ראשה ואבריה כבדין עליה ורותתת וגוסה דגם הם וסת דגופא. וי"ל דסמך למ"ש כאן וכיוצא במאורעות אלו תדע דכובד הראש הזכירו בהל' משכב ומושב כנ"ל. אכן אכתי קשה דאמאי לא הזכיר ההיא דאביי דאכלה שום או בצלים או כסכסה פלפלין וראתה דקבעה לה וסת וי"ל.
 
 
 
@@ -45166,7 +44987,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/12:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/12:1:2)
 
 
-**אלא**דקשה טובא פסקו של רבינו פ"ג דמלוה ולוה דפסק דאלמנה בין שהיא עניה בין שהיא עשירה אין ממשכנין אותה ומוכח בפרק המקבל (בבא מציעא דף קט"ו) דאתיא דלא כר' שמעון דדריש טעמא דקרא וכבר עמדו בסוד דברי רבינו בספר עצמות יוסף ז"ל דף ק"ה והרב לח"מ ז"ל שם והתוס' יו"ט שם עיין עליהם. ולענ"ד נראה עם מ"ש רבינו בפירוש המשנה וז"ל ואסור לחבול בגד אלמנה משום חשד כשתתערב אצל הממשכן אותה בשביל המשכון שלה או שאירע ביניהם קלקול ולפיכך השוה בזה עניה לעשירה יעו"ש. הורה לנו דעתו דגם רבנן טעמא רבתי איכא במילתא דקפיד רחמנא אאלמנה דוקא ולא חלק בין עניה לעשירה אלא דאכתי קשה דאם איתא אמאי תירצו בפ' המקבל ופ' כהן גדול דגם לר' יהודה איכא טעמא דקרא וכן הקשה הרב לח"מ ז"ל אלא דלענ"ד נראה עדיפא מינה קאמר דאף אם נאמר דלא דריש את אפ"ה אתי שפיר. ותדע דהך קושיא קיימא לעולם על דברי רבינו שבפירוש המשנה ואנן בדידן נימא דזו היא דעתו של רבינו גם בחבורו ותדע עוד דבפ"ג דהל' מלכים דין ו' פסק דאף אם לא היתה לו אלא אשה אחת לא יהיה מצוי אצלה תמיד וכו' דעל הסרת לבו הקפידה תורה שנאמר ולא יסור לבבו והן הם דברי ר"ש בפ' כהן גדול (סנהדרין דף כ"א) דדריש אפילו אחת ומסירה את לבו לא ישאנה אלא דרבינו מפרשה דאסור לו לקיימה אם רצונו להיות מצוי אצלה תמיד והרב עצמות יוסף נתקשה בלשון זה ולענ"ד נראה פשוט הוא דמ"ש רבינו דעד י"ח מותר ליקח גם ר"ש מודה לדין זה כמבואר. ובפ"א דהלכות יבום דין ה' כתבתי באופן אחר יעו"ש והמעיין יבחר. אכן אכתי קשה למ"ש רבינו כאן וכן מפורש על ידי עזרא וכו' דאם איתא אמאי לא מייתי לה בגמ' מהך דעזרא לסיועי לרשב"י ולאותובי לרבנן ויש לומר דעזרא לא קאי אלא למה שאמרה תורה כדמוכחי קראי התם ומה שנפרש בפסוק דכי יסיר וכו' נפרש גם בדברי עזרא אלא דרבינו נסתייע מדברי עזרא לפי האמת דקראי מוכחי טפי דבכל האומות קאמר מכ"ש לפי מה שכתבנו דמהסוגייא דקדושין משמע דגם לרבנן בכל האומות קא מזהר רחמנא וק"ל.
+**אלא** דקשה טובא פסקו של רבינו פ"ג דמלוה ולוה דפסק דאלמנה בין שהיא עניה בין שהיא עשירה אין ממשכנין אותה ומוכח בפרק המקבל (בבא מציעא דף קט"ו) דאתיא דלא כר' שמעון דדריש טעמא דקרא וכבר עמדו בסוד דברי רבינו בספר עצמות יוסף ז"ל דף ק"ה והרב לח"מ ז"ל שם והתוס' יו"ט שם עיין עליהם. ולענ"ד נראה עם מ"ש רבינו בפירוש המשנה וז"ל ואסור לחבול בגד אלמנה משום חשד כשתתערב אצל הממשכן אותה בשביל המשכון שלה או שאירע ביניהם קלקול ולפיכך השוה בזה עניה לעשירה יעו"ש. הורה לנו דעתו דגם רבנן טעמא רבתי איכא במילתא דקפיד רחמנא אאלמנה דוקא ולא חלק בין עניה לעשירה אלא דאכתי קשה דאם איתא אמאי תירצו בפ' המקבל ופ' כהן גדול דגם לר' יהודה איכא טעמא דקרא וכן הקשה הרב לח"מ ז"ל אלא דלענ"ד נראה עדיפא מינה קאמר דאף אם נאמר דלא דריש את אפ"ה אתי שפיר. ותדע דהך קושיא קיימא לעולם על דברי רבינו שבפירוש המשנה ואנן בדידן נימא דזו היא דעתו של רבינו גם בחבורו ותדע עוד דבפ"ג דהל' מלכים דין ו' פסק דאף אם לא היתה לו אלא אשה אחת לא יהיה מצוי אצלה תמיד וכו' דעל הסרת לבו הקפידה תורה שנאמר ולא יסור לבבו והן הם דברי ר"ש בפ' כהן גדול (סנהדרין דף כ"א) דדריש אפילו אחת ומסירה את לבו לא ישאנה אלא דרבינו מפרשה דאסור לו לקיימה אם רצונו להיות מצוי אצלה תמיד והרב עצמות יוסף נתקשה בלשון זה ולענ"ד נראה פשוט הוא דמ"ש רבינו דעד י"ח מותר ליקח גם ר"ש מודה לדין זה כמבואר. ובפ"א דהלכות יבום דין ה' כתבתי באופן אחר יעו"ש והמעיין יבחר. אכן אכתי קשה למ"ש רבינו כאן וכן מפורש על ידי עזרא וכו' דאם איתא אמאי לא מייתי לה בגמ' מהך דעזרא לסיועי לרשב"י ולאותובי לרבנן ויש לומר דעזרא לא קאי אלא למה שאמרה תורה כדמוכחי קראי התם ומה שנפרש בפסוק דכי יסיר וכו' נפרש גם בדברי עזרא אלא דרבינו נסתייע מדברי עזרא לפי האמת דקראי מוכחי טפי דבכל האומות קאמר מכ"ש לפי מה שכתבנו דמהסוגייא דקדושין משמע דגם לרבנן בכל האומות קא מזהר רחמנא וק"ל.
 
 
 
@@ -45270,7 +45091,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/12:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/12:11:2)
 
 
-**וראיתי**למהרשד"ם ז"ל יו"ד סי' קצ"ו שתירץ לקושיא זו דשאני לן בין איש לאשה כיון דעבד או גוי הבא על בת ישראל יש בו איסור מן התורה שלא יהיה קדש משא"כ בבא על השפחה שאין בו שום איסור תדע שהרי לא מצינו שהתירה תורה לאמה העבריה שרבה ימסור אותה לעבד כנעני כמו שמצינו שהתיר לעבד עברי למסור לו שפחה כנענית וכו' ע"כ. ואף שאיני כדאי מ"מ תורה היא דאיך תתיר התורה לאמה שימסור לה רבה עבד כנעני הלא אביה לא מכרה לו על מנת שיפגום אותה אלא מכרה לו לשימוש ולעבדות הבית ולא לפוגמה ותדע שחס רחמנא על כבודה וגזר שייעדנה לו או לבנו ואם לא יעדה וכו' ולעולם לא משום איסור שהרי היא לא חטאה כלל ופגם ודרך גנאי הוא שישראלית תבעל לעבד כנעני ואפילו בהשרת בתולים בעלמא שאין דומה בתולה לבעולה משא"כ הוא שאין נפגם בכך וגם שחטאתו גרם לו שמכרוהו בי"ד איך שיהיה דעת רבינו האמור שאין בשפחה איסור כלל מן התורה וכבר תפס במושלם הרדב"ז ז"ל סי' קפ"ח אמנם הרב תורת חסד סי' מ"ט והרב קרית ספר בדעת רבינו ס"ל דאסור מן התורה ודקדקו כן מדברי הרב המגיד ז"ל שכתב דלא גרע מאיסור של דבריהם ועיין להרב בתי כהונה ז"ל בלשונות הרמב"ם. שוב ראיתי להמל"מ פ"ג מהלכות עבדים שהקשה למהרשד"ם מהך דפ"ק דקדושין ולענ"ד מלשונו נראה שלא ראה לשון רבינו שבכאן (כאן חסר וחבל על דאבדין).
+**וראיתי** למהרשד"ם ז"ל יו"ד סי' קצ"ו שתירץ לקושיא זו דשאני לן בין איש לאשה כיון דעבד או גוי הבא על בת ישראל יש בו איסור מן התורה שלא יהיה קדש משא"כ בבא על השפחה שאין בו שום איסור תדע שהרי לא מצינו שהתירה תורה לאמה העבריה שרבה ימסור אותה לעבד כנעני כמו שמצינו שהתיר לעבד עברי למסור לו שפחה כנענית וכו' ע"כ. ואף שאיני כדאי מ"מ תורה היא דאיך תתיר התורה לאמה שימסור לה רבה עבד כנעני הלא אביה לא מכרה לו על מנת שיפגום אותה אלא מכרה לו לשימוש ולעבדות הבית ולא לפוגמה ותדע שחס רחמנא על כבודה וגזר שייעדנה לו או לבנו ואם לא יעדה וכו' ולעולם לא משום איסור שהרי היא לא חטאה כלל ופגם ודרך גנאי הוא שישראלית תבעל לעבד כנעני ואפילו בהשרת בתולים בעלמא שאין דומה בתולה לבעולה משא"כ הוא שאין נפגם בכך וגם שחטאתו גרם לו שמכרוהו בי"ד איך שיהיה דעת רבינו האמור שאין בשפחה איסור כלל מן התורה וכבר תפס במושלם הרדב"ז ז"ל סי' קפ"ח אמנם הרב תורת חסד סי' מ"ט והרב קרית ספר בדעת רבינו ס"ל דאסור מן התורה ודקדקו כן מדברי הרב המגיד ז"ל שכתב דלא גרע מאיסור של דבריהם ועיין להרב בתי כהונה ז"ל בלשונות הרמב"ם. שוב ראיתי להמל"מ פ"ג מהלכות עבדים שהקשה למהרשד"ם מהך דפ"ק דקדושין ולענ"ד מלשונו נראה שלא ראה לשון רבינו שבכאן (כאן חסר וחבל על דאבדין).
 
 
 ###### Maaseh Rokeach on Forbidden Intercourse 12:11:3
@@ -45462,7 +45283,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/13:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/13:8:2)
 
 
-**אך**הרב המגיד ז"ל לא הבין כן שהרי הקשה על רבינו דכיון דקי"ל כותי ועבד הבא על בת ישראל הולד כשר וכו' אפי' יהיה כדבריו הולד כשר הוא ותירץ דנפק"מ לדידן בגר וגיורת שהיו מוחזקים בישראלים ואמרו שנתגיירו בינן לבין עצמם וכו' עכ"ל והיא קושית התוס' והם ז"ל הוצרכו לדחק דקסבר ר' יהודה דנכרי ועבד הבא על בת ישראל הולד ממזר וכו' וכן דעת הרמב"ן ז"ל אמנם הר"א ז"ל הובא בשיטת הרשב"א ז"ל השיב כדברי הרה"מ ז"ל ומבואר הדבר שאם דקדוק הרה"מ הוא על דברי רבינו לא קיימי דבריו אלא למחלוקת גיורת ואגב נקט רבינו גם ישראלית ומהרש"ך ח"א דף ל"ה כתב בזה דרך חריפות והמל"מ כתב עליו שהם דברים שאין כדאי לשומעם עיי"ש ופליטת קולמוס של אלו הדברים גרם מפני שתקע עצמו לפרש דרבינו ס"ל דיש מי שכתב שהביא הרה"מ פט"ו דנכרי ועבד הבא על בת ישראל והוליד בת הרי אותה הבת פסולה לכהונה והרה"מ ז"ל לשיטתיה דהכא אזל ולכך לא ייחס סברא זו לרבינו אך המל"מ ז"ל מכח קושיא זו הבין בפשיטות מכח דין זה שזו היא דעת רבינו האמתית ולענ"ד נראה לשון בנים קצת קשה ודו"ק ומ"מ כן נראה קצת ממ"ש רבינו בפ' י"ט דין י"ב דגר או משוחרר שנשא בת ישראל בתו כשרה לכהונה דמשמע הא גוי או עבד היא פסולה ומ"מ אין בידינו להכריע. שוב מצאתי להכנה"ג שכתב מעין דברי המל"מ ז"ל אלא שנתקשה בתיבת בנים דנקט דהו"ל למימר בנות עיין עליו.
+**אך** הרב המגיד ז"ל לא הבין כן שהרי הקשה על רבינו דכיון דקי"ל כותי ועבד הבא על בת ישראל הולד כשר וכו' אפי' יהיה כדבריו הולד כשר הוא ותירץ דנפק"מ לדידן בגר וגיורת שהיו מוחזקים בישראלים ואמרו שנתגיירו בינן לבין עצמם וכו' עכ"ל והיא קושית התוס' והם ז"ל הוצרכו לדחק דקסבר ר' יהודה דנכרי ועבד הבא על בת ישראל הולד ממזר וכו' וכן דעת הרמב"ן ז"ל אמנם הר"א ז"ל הובא בשיטת הרשב"א ז"ל השיב כדברי הרה"מ ז"ל ומבואר הדבר שאם דקדוק הרה"מ הוא על דברי רבינו לא קיימי דבריו אלא למחלוקת גיורת ואגב נקט רבינו גם ישראלית ומהרש"ך ח"א דף ל"ה כתב בזה דרך חריפות והמל"מ כתב עליו שהם דברים שאין כדאי לשומעם עיי"ש ופליטת קולמוס של אלו הדברים גרם מפני שתקע עצמו לפרש דרבינו ס"ל דיש מי שכתב שהביא הרה"מ פט"ו דנכרי ועבד הבא על בת ישראל והוליד בת הרי אותה הבת פסולה לכהונה והרה"מ ז"ל לשיטתיה דהכא אזל ולכך לא ייחס סברא זו לרבינו אך המל"מ ז"ל מכח קושיא זו הבין בפשיטות מכח דין זה שזו היא דעת רבינו האמתית ולענ"ד נראה לשון בנים קצת קשה ודו"ק ומ"מ כן נראה קצת ממ"ש רבינו בפ' י"ט דין י"ב דגר או משוחרר שנשא בת ישראל בתו כשרה לכהונה דמשמע הא גוי או עבד היא פסולה ומ"מ אין בידינו להכריע. שוב מצאתי להכנה"ג שכתב מעין דברי המל"מ ז"ל אלא שנתקשה בתיבת בנים דנקט דהו"ל למימר בנות עיין עליו.
 
 
 
@@ -45525,7 +45346,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/13:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/13:14:2)
 
 
-**אלא**דאכתי קשה קושיית הגמרא דפריך עלה והא מצרית ראשונה היא וכי תימא הנך אזלי לעלמא והני אחריני נינהו והא תניא אמר ר' יהודה מנימין גר מצרי וכו' ומוקים לה ר' פפא דמתוך אהבה יתירה שאהבה העלה עליו הכתוב כאילו נתחתן בה ופי' רש"י דלזנות היה מתכוין ולדברי הרב המגיד ז"ל איך תתורץ קושיא והא מצרית ראשונה היא ואם נאמר דס"ל דלא הוזהרו אלא על ערב רב דעלו עמהם דאילו להמצרים עצמן כבר טבעו בים כמ"ש רש"י על וכ"ת הנך אזלי לעלמא והני אחריני נינהו וקשה מנימין גר מצרי וכו' אנו יכולין לתרץ כמ"ש בתוספתא שהזכירו התוס' שם שאמר ליה ר' עקיבא מנימין טעית שכבר עלה סנחריב ובלבל כל העולם עם כל זה לא הונח לנו שהרי רבינו הזכיר בפ' הקודם איסור כל האומות ובכללם המצרים וסיים שכבר עלה סנחריב ובלבל כל האומות ואלו המצרים שבארץ מצרים עתה אנשים אחרים וכו' ע"כ הרי שקודם שעלה סנחריב היו המצריים באיסורן עומדים וכיון שכן מה ראיה מייתי הרה"מ מבת פרעה כיון שיש בה איסור אחר נוסף שרבינו לא נרגש בו ואין לומר דבבת פרעה לחוד הוא דסליק בקושיא והוצרך ר"פ לאוקומא בזנות אבל שאר נשים ה"ה נמי שגיירם ונשאם בשופי וכיון שכן צדקו דברי הרה"מ ז"ל. זה אי אפשר חדא דרב פפא אקרא קאי דאיירי בכל הנשים שנשא כדכתיב בהם דבק שלמה לאהבה ואכולהו מוקים דבדרך זנות הוה ועוד דסתם תלמודא מהדר לאוקומי דלא עשה איסור דאם לא כן כי פריך ליה מלא קבלו גרים לא בימי דוד ולא בימי שלמה לימא ליה דלא חש שלמה להך תקנתא וכיון שכן אם נאמר שלא גיירם אלא בא עליהם בגיותם ניחא אבל אם נאמר שגיירם יקשה כדבר האמור.
+**אלא** דאכתי קשה קושיית הגמרא דפריך עלה והא מצרית ראשונה היא וכי תימא הנך אזלי לעלמא והני אחריני נינהו והא תניא אמר ר' יהודה מנימין גר מצרי וכו' ומוקים לה ר' פפא דמתוך אהבה יתירה שאהבה העלה עליו הכתוב כאילו נתחתן בה ופי' רש"י דלזנות היה מתכוין ולדברי הרב המגיד ז"ל איך תתורץ קושיא והא מצרית ראשונה היא ואם נאמר דס"ל דלא הוזהרו אלא על ערב רב דעלו עמהם דאילו להמצרים עצמן כבר טבעו בים כמ"ש רש"י על וכ"ת הנך אזלי לעלמא והני אחריני נינהו וקשה מנימין גר מצרי וכו' אנו יכולין לתרץ כמ"ש בתוספתא שהזכירו התוס' שם שאמר ליה ר' עקיבא מנימין טעית שכבר עלה סנחריב ובלבל כל העולם עם כל זה לא הונח לנו שהרי רבינו הזכיר בפ' הקודם איסור כל האומות ובכללם המצרים וסיים שכבר עלה סנחריב ובלבל כל האומות ואלו המצרים שבארץ מצרים עתה אנשים אחרים וכו' ע"כ הרי שקודם שעלה סנחריב היו המצריים באיסורן עומדים וכיון שכן מה ראיה מייתי הרה"מ מבת פרעה כיון שיש בה איסור אחר נוסף שרבינו לא נרגש בו ואין לומר דבבת פרעה לחוד הוא דסליק בקושיא והוצרך ר"פ לאוקומא בזנות אבל שאר נשים ה"ה נמי שגיירם ונשאם בשופי וכיון שכן צדקו דברי הרה"מ ז"ל. זה אי אפשר חדא דרב פפא אקרא קאי דאיירי בכל הנשים שנשא כדכתיב בהם דבק שלמה לאהבה ואכולהו מוקים דבדרך זנות הוה ועוד דסתם תלמודא מהדר לאוקומי דלא עשה איסור דאם לא כן כי פריך ליה מלא קבלו גרים לא בימי דוד ולא בימי שלמה לימא ליה דלא חש שלמה להך תקנתא וכיון שכן אם נאמר שלא גיירם אלא בא עליהם בגיותם ניחא אבל אם נאמר שגיירם יקשה כדבר האמור.
 
 
 ###### Maaseh Rokeach on Forbidden Intercourse 13:14:3
@@ -45533,7 +45354,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/13:14:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/13:14:3)
 
 
-**לכן**נראה בהורמנותיה דהרב המגיד ז"ל דרבינו הוציא זה מהירושלמי בסנהדרין פ' כהן גדול אמר ולא ירבה לו נשים וכתיב והמלך שלמה אהב נשים נכריות ר' שמעון בר יוחאי אומר אהב ממש לזנות ר' חנניא בן אחי ר' יהושע אומר על שם לא תתחתן בם ר' יוסי אומר למושכן לדברי תורה ולקרבן תחת כנפי השכינה ר' (אליעזר) ליעזר אומר על שם גם אותו החטיאו הנשים הנכריות אשכח תימר רשב"י וחנניה ור' ליעזר חדא ור' יוסי פליג על תלתהון ע"כ נמצא דלדעת הג' תנאים לשם עבירה נתכוון ולא גיירם ולדעת ר"י לשם שמים נתכוון וגיירן וכן פי' הרב יפה מראה ז"ל שם ומכיון שאמרו בירושלמי אשכח תימר וכו' משמע שבא לומר דאף שהשלשה פליגי עליה מ"מ הלכה כר"י ומשם למד רבינו דינו אלא דבבת פרעה לבד נצטרך לומר כדברי רב פפא במכילתין דלשם זנות נתכוון מפני שלא היה יכול להשיאה וכן מצאתי בהרמ"ך ז"ל כת"י וז"ל וקרוב לשמוע ודאי שהירושלמי דקאמר הוא זה שכתבנו.
+**לכן** נראה בהורמנותיה דהרב המגיד ז"ל דרבינו הוציא זה מהירושלמי בסנהדרין פ' כהן גדול אמר ולא ירבה לו נשים וכתיב והמלך שלמה אהב נשים נכריות ר' שמעון בר יוחאי אומר אהב ממש לזנות ר' חנניא בן אחי ר' יהושע אומר על שם לא תתחתן בם ר' יוסי אומר למושכן לדברי תורה ולקרבן תחת כנפי השכינה ר' (אליעזר) ליעזר אומר על שם גם אותו החטיאו הנשים הנכריות אשכח תימר רשב"י וחנניה ור' ליעזר חדא ור' יוסי פליג על תלתהון ע"כ נמצא דלדעת הג' תנאים לשם עבירה נתכוון ולא גיירם ולדעת ר"י לשם שמים נתכוון וגיירן וכן פי' הרב יפה מראה ז"ל שם ומכיון שאמרו בירושלמי אשכח תימר וכו' משמע שבא לומר דאף שהשלשה פליגי עליה מ"מ הלכה כר"י ומשם למד רבינו דינו אלא דבבת פרעה לבד נצטרך לומר כדברי רב פפא במכילתין דלשם זנות נתכוון מפני שלא היה יכול להשיאה וכן מצאתי בהרמ"ך ז"ל כת"י וז"ל וקרוב לשמוע ודאי שהירושלמי דקאמר הוא זה שכתבנו.
 
 
 
@@ -45860,7 +45681,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/15:32:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/15:32:2)
 
 
-**אלא**דדברי רבינו מגומגמים דממ"ש מפני שלא הוחזק משמע שלא הוחזק בכשרות דהיינו כנ"ל דאיקבע איסורא וכל אחד הוי ספק ממזר וממה שסיים בקרא עליה ערער דהרי הבן בחזקת כשר משמע שחזר לכשרותו הראשונה והוי סותר דברי עצמו ועוד דמה שסיים ז"ל ואין לו יחוס קשה דכיון דהוא בחזקת כשרות אמאי אין לו יחוס ועוד יש לעורר דאם רבינו ס"ל כפירוש רש"י שאלו הד' נשים היו בבית אחת למה לא ביארו והרב ב"י אה"ע סי' ד' העתיק כדברי רש"י ז"ל לכן נראה דכוונת רבינו בנשים שאין לנו בהם שום חזקה לא לפיסול ולא להכשר וילדו ובאתה החיה והעידה על זה הבן שהוא כהן או לוי או נתין או ממזר שאנו מאמינים אותה מפני שלא הוחזק אצלינו. אמנם כשבא המערער ואמר שזה כשר הוא ולא ממזר יש לנו להחזיקו בכשרות דכח המערער עדיף בכי הא ולכך סיים דמ"מ אין לו יחוס כיון שיצא עליו שם רע מ"מ ושומר נפשו ירחק ממנו אלא דאעיקרא דמילתא סתם ערעור לא נאמר להכשיר אלא לפסול וכ"כ רש"י ז"ל לפי דרכו שהחיה אומרת שהוא כשר והעד אומר שהוא ממזר או נתין אי נמי שאינו כהן או לוי ומ"מ דברי רבינו מבוארין מעצמן דהכא שאני. אך ראיתי להרב ב"י אה"ע סי' ד' סעיף ל"ה בשו"ע שכתב נשים שילדו בבית אחת והעתיק כדברי רבינו ממש וכיון שכן חזרנו להנ"ל דכיון דהוי קבוע והוחזק הממזר ביניהם איך יהיה זה הבן בחזקת כשרות וכן ראיתי שהקשה שם הרב חלקת מחוקק ז"ל עיין עליו וצריכין אנו לידחק ולומר דכיון שזה המערער מעיד שהוא כשר גמור אף שהחיה מנגדתו האמינוהו חז"ל כבי תרי להחזיקו בכשרות מטעם דעיקרו לא היה לנו בו חזקת פסול גמור אלא חשש פן זה הוא הממזר ומכח זה סמכו ז"ל על דברי המערער כדברי הש"ס ומ"מ סיים שאין לו יחס כדבר האמור ושומר נפשו ירחק ממנו ועיין להמל"מ ז"ל דין י"א שכתב כמ"ש אך לא נרגש שעדין קשה הרבה כמ"ש.
+**אלא** דדברי רבינו מגומגמים דממ"ש מפני שלא הוחזק משמע שלא הוחזק בכשרות דהיינו כנ"ל דאיקבע איסורא וכל אחד הוי ספק ממזר וממה שסיים בקרא עליה ערער דהרי הבן בחזקת כשר משמע שחזר לכשרותו הראשונה והוי סותר דברי עצמו ועוד דמה שסיים ז"ל ואין לו יחוס קשה דכיון דהוא בחזקת כשרות אמאי אין לו יחוס ועוד יש לעורר דאם רבינו ס"ל כפירוש רש"י שאלו הד' נשים היו בבית אחת למה לא ביארו והרב ב"י אה"ע סי' ד' העתיק כדברי רש"י ז"ל לכן נראה דכוונת רבינו בנשים שאין לנו בהם שום חזקה לא לפיסול ולא להכשר וילדו ובאתה החיה והעידה על זה הבן שהוא כהן או לוי או נתין או ממזר שאנו מאמינים אותה מפני שלא הוחזק אצלינו. אמנם כשבא המערער ואמר שזה כשר הוא ולא ממזר יש לנו להחזיקו בכשרות דכח המערער עדיף בכי הא ולכך סיים דמ"מ אין לו יחוס כיון שיצא עליו שם רע מ"מ ושומר נפשו ירחק ממנו אלא דאעיקרא דמילתא סתם ערעור לא נאמר להכשיר אלא לפסול וכ"כ רש"י ז"ל לפי דרכו שהחיה אומרת שהוא כשר והעד אומר שהוא ממזר או נתין אי נמי שאינו כהן או לוי ומ"מ דברי רבינו מבוארין מעצמן דהכא שאני. אך ראיתי להרב ב"י אה"ע סי' ד' סעיף ל"ה בשו"ע שכתב נשים שילדו בבית אחת והעתיק כדברי רבינו ממש וכיון שכן חזרנו להנ"ל דכיון דהוי קבוע והוחזק הממזר ביניהם איך יהיה זה הבן בחזקת כשרות וכן ראיתי שהקשה שם הרב חלקת מחוקק ז"ל עיין עליו וצריכין אנו לידחק ולומר דכיון שזה המערער מעיד שהוא כשר גמור אף שהחיה מנגדתו האמינוהו חז"ל כבי תרי להחזיקו בכשרות מטעם דעיקרו לא היה לנו בו חזקת פסול גמור אלא חשש פן זה הוא הממזר ומכח זה סמכו ז"ל על דברי המערער כדברי הש"ס ומ"מ סיים שאין לו יחס כדבר האמור ושומר נפשו ירחק ממנו ועיין להמל"מ ז"ל דין י"א שכתב כמ"ש אך לא נרגש שעדין קשה הרבה כמ"ש.
 
 
 
@@ -45882,7 +45703,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/16:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/16:1:2)
 
 
-**והרב**בית שמואל ז"ל הקשה עליו מדברי הרה"מ ז"ל שכתב דאין להתיר אלא מה שמנו חכמים וכו' כנראה שהבין שהרב בעל חלקת מחוקק כוונתו להתיר הגרושה וחללה להדיא להפצוע דכא ואף דפשט הדברים כן נראין מ"מ אם איתא עדיפא מינה הו"ל להקשות עליו דאיך יותר בגרושה וחללה שהם ישראליות גמורות והתורה אסרתן עליו מצד שאינו בר הולדה ומקרא מלא הוא וחז"ל לא התירו לו אלא גיורת ומשוחררת דאינן בכלל קהל ישראל דקהל גרים לא איקרו קהל ומה שהוצרך רבינו לאסור לו הממזרת אף שישראלית גמורה היא היינו משום דכיון שהיא אסורה לבא בקהל הו"א דלענין זה אין נקרא קהל ה' כיון שהיא עצמה אסורה בהם. ואחד מתלמידי יצ"ו פי' דאין כוונת הרב חלקת מחוקק ז"ל לסתם גרושה וחללה דהא מילתא דפשיטא היא שהם אסורות לו אלא כוונתו לגיורת ומשוחררת שנשאו ונתגרשו או נתחללו דכיון שהגיורת ומשוחררת הותרו לו מצד עצמן אף דשייך איסור זונה שהיא דאורייתא ה"ה אם נתגרשה או נתחללה דכיון דטעמא משום שאינו בקדושתו מעתה מה לי זונה ומה לי גרושה וחללה כיון דבחד קרא כתיבי ואף שעדיין קצת קשה דאם איתא הו"ל לתפוס דבורו בגיורת ומשוחררת וכו' מ"מ יותר הגון הוא כדי להליץ בעד הרב ז"ל ולענין דברי הרה"מ שכתב דאם איתא דממזרת שריא לישמועינן מתני' רבותא טפי שהוא מותר בממזרת וכ"ש גיורת ומשוחררת וכו' וקשה דהא כי בעו לאוכוחי מדיוקא דמתניתין לנתינה אסיקו דמהא ליכא למשמע מינה מידי משום דקשה דיוקא אדיוקא א"כ גם בממזרת ליכא למידק מידי ועוד דאיכא מ"ש הראב"ד ז"ל דממזר לאו קהל הוא כלל וכן הקשה מהרש"ך ז"ל דף קס"ז הביאו הכנה"ג ז"ל והניחו בצ"ע ולענ"ד נראה דהרה"מ ז"ל לא נתכוון בזה אלא כלפי השגת הראב"ד ז"ל שכתב דמדלא קתני במתניתין ממזרת אלמא אסור בממזרת וכו' ולדידיה הוא שכתב כן לאלומי דברי רבינו ועוד י"ל דהא דממזרת לא אתיא מדיוקא אלא מפשטא דמתני' שהרי לא התיר אלא גיורת ומשוחררת משום דלא אקרו קהל משא"כ הממזר ואינו דומה לנתינים דכיון שהם גרים לא אקרו קהל כלל לפסק ההלכה ועיין עוד להרב מגדל עוז ז"ל.
+**והרב** בית שמואל ז"ל הקשה עליו מדברי הרה"מ ז"ל שכתב דאין להתיר אלא מה שמנו חכמים וכו' כנראה שהבין שהרב בעל חלקת מחוקק כוונתו להתיר הגרושה וחללה להדיא להפצוע דכא ואף דפשט הדברים כן נראין מ"מ אם איתא עדיפא מינה הו"ל להקשות עליו דאיך יותר בגרושה וחללה שהם ישראליות גמורות והתורה אסרתן עליו מצד שאינו בר הולדה ומקרא מלא הוא וחז"ל לא התירו לו אלא גיורת ומשוחררת דאינן בכלל קהל ישראל דקהל גרים לא איקרו קהל ומה שהוצרך רבינו לאסור לו הממזרת אף שישראלית גמורה היא היינו משום דכיון שהיא אסורה לבא בקהל הו"א דלענין זה אין נקרא קהל ה' כיון שהיא עצמה אסורה בהם. ואחד מתלמידי יצ"ו פי' דאין כוונת הרב חלקת מחוקק ז"ל לסתם גרושה וחללה דהא מילתא דפשיטא היא שהם אסורות לו אלא כוונתו לגיורת ומשוחררת שנשאו ונתגרשו או נתחללו דכיון שהגיורת ומשוחררת הותרו לו מצד עצמן אף דשייך איסור זונה שהיא דאורייתא ה"ה אם נתגרשה או נתחללה דכיון דטעמא משום שאינו בקדושתו מעתה מה לי זונה ומה לי גרושה וחללה כיון דבחד קרא כתיבי ואף שעדיין קצת קשה דאם איתא הו"ל לתפוס דבורו בגיורת ומשוחררת וכו' מ"מ יותר הגון הוא כדי להליץ בעד הרב ז"ל ולענין דברי הרה"מ שכתב דאם איתא דממזרת שריא לישמועינן מתני' רבותא טפי שהוא מותר בממזרת וכ"ש גיורת ומשוחררת וכו' וקשה דהא כי בעו לאוכוחי מדיוקא דמתניתין לנתינה אסיקו דמהא ליכא למשמע מינה מידי משום דקשה דיוקא אדיוקא א"כ גם בממזרת ליכא למידק מידי ועוד דאיכא מ"ש הראב"ד ז"ל דממזר לאו קהל הוא כלל וכן הקשה מהרש"ך ז"ל דף קס"ז הביאו הכנה"ג ז"ל והניחו בצ"ע ולענ"ד נראה דהרה"מ ז"ל לא נתכוון בזה אלא כלפי השגת הראב"ד ז"ל שכתב דמדלא קתני במתניתין ממזרת אלמא אסור בממזרת וכו' ולדידיה הוא שכתב כן לאלומי דברי רבינו ועוד י"ל דהא דממזרת לא אתיא מדיוקא אלא מפשטא דמתני' שהרי לא התיר אלא גיורת ומשוחררת משום דלא אקרו קהל משא"כ הממזר ואינו דומה לנתינים דכיון שהם גרים לא אקרו קהל כלל לפסק ההלכה ועיין עוד להרב מגדל עוז ז"ל.
 
 
 
@@ -45923,7 +45744,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/16:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/16:10:2)
 
 
-**תו**קשיא לי דכפי זה לר' יהודה אי קרא לא איירי אלא לענין הקרבה מעתה אין איסור הסירוס אלא במה שראוי להקרבה ואדם וחיה ובהמה טמאה מנ"ל וצ"ל דר' יהודה ס"ל דקרא דובארצכם לא תעשו בא לאסור העשיה בכל המינין מבע"ח כמ"ש שם אלא דבהך קרא דכי משחתם בהם תיבת בהם שהיא מיותרת באה למעט הנקבות דה"ק בהם דקא מעבדי מעוך וכתות דהיינו הזכרים לא תעשו ולא הנקבות ומדכתיב לא ירצו לכם דריש שהם פסולות לקרבן וכ"כ הרב גדליה ז"ל שם והנקבות הואיל ואינם בכלל מעוך וכתות כמו הזכרים לכך אין בהם זה הלאו דליכא למימר שאין שייך בהם סירוס כלל כיון שהוא מבפנים דא"כ היכי מרבינן העופות הרי אין סירוסן אלא מבפנים ועוד דבשבת דף קי"א אמרו דהא דשרי לסרס היינו באשה משמע דגם באשה שייך סירוס אלא שאין כאן איסור משום דלא מפקדי אפריה ורביה ולהכי פריך תו התם ולר' יוחנן בן ברוקא דעל שניהם נאמר פרו ורבו מאי איכא למימר ומתרץ בזקנה או עקרה ובבהמות חיות ועופות דאין שייך טעמא דפו"ר הטעם הוא משום דאינן בכלל מעוך וכתות כמו הזכרים כאמור ומעתה מ"ש התוס' שם ד"ה והתניא וכו' דבאשה אין שייך סירוס וכו' אין הכוונה בגוף המעשה דהא ודאי נראה דשייך שפיר בהכנסת ידו למעיה וכו' אלא כוונתן לענין מצות פו"ר דאתתא לא מפקדא דאל"כ תקשה להו מהת"ק הנ"ל דת"ק ס"ל דהנקבות בסירוס ואף דר"י פליג עליה וס"ל דאין הנקבות בסירוס אינו מצד המציאות דאיך נאמר דפליגי במציאות אלא מחלוקתן בדרשת הפסוקים כנ"ל.
+**תו** קשיא לי דכפי זה לר' יהודה אי קרא לא איירי אלא לענין הקרבה מעתה אין איסור הסירוס אלא במה שראוי להקרבה ואדם וחיה ובהמה טמאה מנ"ל וצ"ל דר' יהודה ס"ל דקרא דובארצכם לא תעשו בא לאסור העשיה בכל המינין מבע"ח כמ"ש שם אלא דבהך קרא דכי משחתם בהם תיבת בהם שהיא מיותרת באה למעט הנקבות דה"ק בהם דקא מעבדי מעוך וכתות דהיינו הזכרים לא תעשו ולא הנקבות ומדכתיב לא ירצו לכם דריש שהם פסולות לקרבן וכ"כ הרב גדליה ז"ל שם והנקבות הואיל ואינם בכלל מעוך וכתות כמו הזכרים לכך אין בהם זה הלאו דליכא למימר שאין שייך בהם סירוס כלל כיון שהוא מבפנים דא"כ היכי מרבינן העופות הרי אין סירוסן אלא מבפנים ועוד דבשבת דף קי"א אמרו דהא דשרי לסרס היינו באשה משמע דגם באשה שייך סירוס אלא שאין כאן איסור משום דלא מפקדי אפריה ורביה ולהכי פריך תו התם ולר' יוחנן בן ברוקא דעל שניהם נאמר פרו ורבו מאי איכא למימר ומתרץ בזקנה או עקרה ובבהמות חיות ועופות דאין שייך טעמא דפו"ר הטעם הוא משום דאינן בכלל מעוך וכתות כמו הזכרים כאמור ומעתה מ"ש התוס' שם ד"ה והתניא וכו' דבאשה אין שייך סירוס וכו' אין הכוונה בגוף המעשה דהא ודאי נראה דשייך שפיר בהכנסת ידו למעיה וכו' אלא כוונתן לענין מצות פו"ר דאתתא לא מפקדא דאל"כ תקשה להו מהת"ק הנ"ל דת"ק ס"ל דהנקבות בסירוס ואף דר"י פליג עליה וס"ל דאין הנקבות בסירוס אינו מצד המציאות דאיך נאמר דפליגי במציאות אלא מחלוקתן בדרשת הפסוקים כנ"ל.
 
 
 ###### Maaseh Rokeach on Forbidden Intercourse 16:10:3
@@ -45931,7 +45752,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/16:10:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/16:10:3)
 
 
-**ורבינו**כתב לקמן דאשה מותרת לשתות עקרין וכו' וכאן כתב דהמסרס את הנקבה פטור דמשמע אבל אסור וכמ"ש הרב המגיד ז"ל. והחילוק נראה לענ"ד מבואר דכאן דכתב לשון מסרס איירי בידים כגון שהכניס ידו למעי האשה ונתק איברי ההולדה וכיוצא ולקמן איירי באינו עושה בידים אלא ע"י השקאת העקרין וכו' והכי דייקי דברי רבינו שסיים דאינו לוקה עד שיסרס בידו ואכולהו קאי והכי מוכחי דברי הרה"מ ז"ל שכתב המשקה עקרין וכו' מהסוגיא של שם מתבאר כל זה דכל היכא דלא נגע באיברים ממש לא מחייב וכו' ע"כ. וזה נראה לענ"ד פשוט אכן ראיתי להרב ב"ח ז"ל אה"ע סי' ה' שמכח שהבין דברי התוס' הנ"ל כפשוטן דבאשה אין שייך סירוס כלל פירש דברי רבינו דמ"ש המסרס את הנקבה פטור היינו נמי ע"י שתיית עקרין שלא לצורך ומה שהתיר לקמן לשתות עקרין היינו לצורך דהיינו שהיא מצטערת בלידה ופקוח נפש ונסתייע מההוא דהבא על יבמתו דדביתהו דר' חייא שתתה מכח צער לידה וכו' והרואה יראה שאין זה פשטן של דברי רבינו כלל וכל דבריו אינן מוכרחים אלא דכיון שהוא לחומרא ראוי לחוש לדבריו ז"ל ובפרט אם היא אשת איש דקרוב הדבר שהיא עוברת על לפני עור לא תתן מכשול שמונעת בעלה מלהוליד. שוב מצאתי להסמ"ג לאוין ק"כ שתפס במושלם דמחלוקת ת"ק ור' יהודה לענין הקרבה אבל לענין סירוס לכו"ע אין כאן סירוס וכיון שכן רבינו דפסק כר"י לא הוצרך שום ביאור דאף לענין הקרבה שפיר דמי אלא דלפ"ז סיום לשון התורת כהנים או קאי לת"ק או קאי לזכרים וכו' ודוק.
+**ורבינו** כתב לקמן דאשה מותרת לשתות עקרין וכו' וכאן כתב דהמסרס את הנקבה פטור דמשמע אבל אסור וכמ"ש הרב המגיד ז"ל. והחילוק נראה לענ"ד מבואר דכאן דכתב לשון מסרס איירי בידים כגון שהכניס ידו למעי האשה ונתק איברי ההולדה וכיוצא ולקמן איירי באינו עושה בידים אלא ע"י השקאת העקרין וכו' והכי דייקי דברי רבינו שסיים דאינו לוקה עד שיסרס בידו ואכולהו קאי והכי מוכחי דברי הרה"מ ז"ל שכתב המשקה עקרין וכו' מהסוגיא של שם מתבאר כל זה דכל היכא דלא נגע באיברים ממש לא מחייב וכו' ע"כ. וזה נראה לענ"ד פשוט אכן ראיתי להרב ב"ח ז"ל אה"ע סי' ה' שמכח שהבין דברי התוס' הנ"ל כפשוטן דבאשה אין שייך סירוס כלל פירש דברי רבינו דמ"ש המסרס את הנקבה פטור היינו נמי ע"י שתיית עקרין שלא לצורך ומה שהתיר לקמן לשתות עקרין היינו לצורך דהיינו שהיא מצטערת בלידה ופקוח נפש ונסתייע מההוא דהבא על יבמתו דדביתהו דר' חייא שתתה מכח צער לידה וכו' והרואה יראה שאין זה פשטן של דברי רבינו כלל וכל דבריו אינן מוכרחים אלא דכיון שהוא לחומרא ראוי לחוש לדבריו ז"ל ובפרט אם היא אשת איש דקרוב הדבר שהיא עוברת על לפני עור לא תתן מכשול שמונעת בעלה מלהוליד. שוב מצאתי להסמ"ג לאוין ק"כ שתפס במושלם דמחלוקת ת"ק ור' יהודה לענין הקרבה אבל לענין סירוס לכו"ע אין כאן סירוס וכיון שכן רבינו דפסק כר"י לא הוצרך שום ביאור דאף לענין הקרבה שפיר דמי אלא דלפ"ז סיום לשון התורת כהנים או קאי לת"ק או קאי לזכרים וכו' ודוק.
 
 
 
@@ -45950,7 +45771,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/16:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/16:13:2)
 
 
-**והנה**התוס' ז"ל נראה דשיטה אחרת להם שפי' ד"ה דגנבין להו דבשאלתות דרב אחאי מפרש שהיו קושרין דינר בכיס של בהמה בחזקה והגנב גונב הדינר ותולש הכיס ומסרסו ע"כ ולפ"ז הויא הערמה גמורה כפשט דברי הגמרא הגם דלשון גנבין להו הוא קצת דחוק וכמ"ש התוס' ובההיא דהנהו תרי חסידי פי' ז"ל דשלא מדעתן היו מסרסין ומ"מ היו מחליפין שמא לא יאמינו העולם שהיה שלא מדעתם וכו' נמצא דלפירוש השאלתות אתי שפיר הא דקאמר אבוה דשמואל הערמה אתעביד בהו וכו' שהיה יודע שכך היו עושים כדי שיסרסו אותם מה שאין כן לפירוש רש"י דקשה מנ"ל לאבוה דשמואל דהערמה אתעביד בהו דילמא המעשה היה כההיא דתרי חסידי שסרסו אותם שלא לדעתן לגמרי ואיך שיהיה נראה דרש"י והא דהשאלתות פליגי אהדדי דלרש"י אפי' בסתם דיינינן ליה בהערמה ולהשאלתות בעינן שתהיה הערמה ניכרת וודאית וזו נראית דעת רבינו שכתב דאם לקחה מעצמו מותר ואם הערים ישראל בדבר קונסין אותו דמשמע שידענו ודאי דהערים אבל מן הסתם אין לקנוס דהיינו ההיא דהנהו תרי חסידי ואף שהם היו מחליפים כיון שאינו מעיקר הדין אלא דרך חסידות לא חש רבינו להזכירה והטור אה"ע סי' ה' כתב דאם הערים ישראל בדבר או אפי' לא הערים והגוי מכירו ומכוין לטובת ישראל אסור וקונסין אותו וכו' נראה שנמשך אחר פירוש רש"י ז"ל אלא דקשה מנין הוציא הא דאפי' לא הערים וכו' אי מההיא דאבוה דשמואל הא קאמר להדיא הערמה אתעביד בהו דמשמע הערמה ודאית ואי מההיא דהנהו תרי חסידי וס"ל דמעיקר הדין עשו להחליפן א"כ היה לו לומר דה"ה חילוף הוי כמו מכירה לענין זה.
+**והנה** התוס' ז"ל נראה דשיטה אחרת להם שפי' ד"ה דגנבין להו דבשאלתות דרב אחאי מפרש שהיו קושרין דינר בכיס של בהמה בחזקה והגנב גונב הדינר ותולש הכיס ומסרסו ע"כ ולפ"ז הויא הערמה גמורה כפשט דברי הגמרא הגם דלשון גנבין להו הוא קצת דחוק וכמ"ש התוס' ובההיא דהנהו תרי חסידי פי' ז"ל דשלא מדעתן היו מסרסין ומ"מ היו מחליפין שמא לא יאמינו העולם שהיה שלא מדעתם וכו' נמצא דלפירוש השאלתות אתי שפיר הא דקאמר אבוה דשמואל הערמה אתעביד בהו וכו' שהיה יודע שכך היו עושים כדי שיסרסו אותם מה שאין כן לפירוש רש"י דקשה מנ"ל לאבוה דשמואל דהערמה אתעביד בהו דילמא המעשה היה כההיא דתרי חסידי שסרסו אותם שלא לדעתן לגמרי ואיך שיהיה נראה דרש"י והא דהשאלתות פליגי אהדדי דלרש"י אפי' בסתם דיינינן ליה בהערמה ולהשאלתות בעינן שתהיה הערמה ניכרת וודאית וזו נראית דעת רבינו שכתב דאם לקחה מעצמו מותר ואם הערים ישראל בדבר קונסין אותו דמשמע שידענו ודאי דהערים אבל מן הסתם אין לקנוס דהיינו ההיא דהנהו תרי חסידי ואף שהם היו מחליפים כיון שאינו מעיקר הדין אלא דרך חסידות לא חש רבינו להזכירה והטור אה"ע סי' ה' כתב דאם הערים ישראל בדבר או אפי' לא הערים והגוי מכירו ומכוין לטובת ישראל אסור וקונסין אותו וכו' נראה שנמשך אחר פירוש רש"י ז"ל אלא דקשה מנין הוציא הא דאפי' לא הערים וכו' אי מההיא דאבוה דשמואל הא קאמר להדיא הערמה אתעביד בהו דמשמע הערמה ודאית ואי מההיא דהנהו תרי חסידי וס"ל דמעיקר הדין עשו להחליפן א"כ היה לו לומר דה"ה חילוף הוי כמו מכירה לענין זה.
 
 
 ###### Maaseh Rokeach on Forbidden Intercourse 16:13:3
@@ -45958,7 +45779,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/16:13:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/16:13:3)
 
 
-**ויותר**תמהתי מהרב ב"י ז"ל שם שהביא ע"ד הטור דברי התוס' בהנהו תרי חסידי דמשמע שהיו עושים לפנים משורת הדין מצד חסידותן וכו' וכלפי לייא הוא גם הסמ"ג לאוין ק"כ פסק דאם לקחה הגוי מעצמו וסירס אותה מותר ואמר שם שמרימר ומר זוטרא היו מחמירין על עצמם והיו מחליפין זה לזה וכו' ע"כ ובשאלתות פרשת אמור מצאתי וז"ל ואפי' הערמה נמי אסור היכי דמי כגון דתלן זוזא דכי חזו ליה גוים שקלין ליה ואזלי קא מסרסי ליה אסור והיכא דסרסוה גוים אמור רבנן האי הערמה הוא דאתעביד ביה וקנסוה רבנן דלא ליעביד עיבידתא אלא ליזדבן איזדבוני דשלחו ליה לאבוה דשמואל הני תורי דגנבי ארמאי וכו' ע"כ ופירושן נוטה לפירוש רש"י ז"ל דהיכא דסרסום גוים מסתמא ודאי הערמה היא ובזה ניחא לדברי הטור ז"ל ויתורץ ג"כ קושית התוספות על השאלתות שהקשה דלשון גנבין (ומנגחין) [ומגנחין] לא משמע כן דודאי זה הפירוש שפי' השאלתות שתולין הזוז לא פי' אותו ע"ד הא דאבוה דשמואל וכו' אלא כתבו שזו היא ההערמה שהיו עושין בזמנם אבל בהא דאבוה דשמואל לא היתה הערמה מפורסמת אלא שהגוים היו לוקחים אותם מעצמם וכו' ודו"ק כי נראה לענ"ד נכון ואמת. וברבינו ירוחם נתיב כ' ראיתי דבריו מגומגמים שכתב וז"ל ואם יעשה הערמה ובא גוי וגנבו וסרסו והחזירו לו קנסוהו רבנן וכו' ואע"ג דישראל אינו עושה מעשה הערמה והגוי עושה מעצמו כיון שכוונת הגוי לטובת ישראל אסור וצריך למוכרו או להחליפו וכו' ע"כ והרואה יראה דקשה מיניה וביה דמתחילה כתב ואם יעשה הערמה וכו' ושוב כתב ואע"ג דהישראל אינו עושה מעשה הערמה וכו' ואולי דמ"ש תחילה ואם יעשה הערמה היו"ד היא בציר"י ור"ל שנעשית הערמה דהיינו כמ"ש מפירוש רש"י ז"ל שההערמה היא מפני שהגוי מכירו ולכך סיים דאע"ג דהישראל אינו עושה מעשה ההערמה כלומר אלא ההערמה נעשית מאליה. ולמדנו עוד מדברי רבינו דחילוף הרי הוא כמכירה והנהו תרי חסידי ע"פ הדין עשו ולא ממידת חסידות.
+**ויותר** תמהתי מהרב ב"י ז"ל שם שהביא ע"ד הטור דברי התוס' בהנהו תרי חסידי דמשמע שהיו עושים לפנים משורת הדין מצד חסידותן וכו' וכלפי לייא הוא גם הסמ"ג לאוין ק"כ פסק דאם לקחה הגוי מעצמו וסירס אותה מותר ואמר שם שמרימר ומר זוטרא היו מחמירין על עצמם והיו מחליפין זה לזה וכו' ע"כ ובשאלתות פרשת אמור מצאתי וז"ל ואפי' הערמה נמי אסור היכי דמי כגון דתלן זוזא דכי חזו ליה גוים שקלין ליה ואזלי קא מסרסי ליה אסור והיכא דסרסוה גוים אמור רבנן האי הערמה הוא דאתעביד ביה וקנסוה רבנן דלא ליעביד עיבידתא אלא ליזדבן איזדבוני דשלחו ליה לאבוה דשמואל הני תורי דגנבי ארמאי וכו' ע"כ ופירושן נוטה לפירוש רש"י ז"ל דהיכא דסרסום גוים מסתמא ודאי הערמה היא ובזה ניחא לדברי הטור ז"ל ויתורץ ג"כ קושית התוספות על השאלתות שהקשה דלשון גנבין (ומנגחין) [ומגנחין] לא משמע כן דודאי זה הפירוש שפי' השאלתות שתולין הזוז לא פי' אותו ע"ד הא דאבוה דשמואל וכו' אלא כתבו שזו היא ההערמה שהיו עושין בזמנם אבל בהא דאבוה דשמואל לא היתה הערמה מפורסמת אלא שהגוים היו לוקחים אותם מעצמם וכו' ודו"ק כי נראה לענ"ד נכון ואמת. וברבינו ירוחם נתיב כ' ראיתי דבריו מגומגמים שכתב וז"ל ואם יעשה הערמה ובא גוי וגנבו וסרסו והחזירו לו קנסוהו רבנן וכו' ואע"ג דישראל אינו עושה מעשה הערמה והגוי עושה מעצמו כיון שכוונת הגוי לטובת ישראל אסור וצריך למוכרו או להחליפו וכו' ע"כ והרואה יראה דקשה מיניה וביה דמתחילה כתב ואם יעשה הערמה וכו' ושוב כתב ואע"ג דהישראל אינו עושה מעשה הערמה וכו' ואולי דמ"ש תחילה ואם יעשה הערמה היו"ד היא בציר"י ור"ל שנעשית הערמה דהיינו כמ"ש מפירוש רש"י ז"ל שההערמה היא מפני שהגוי מכירו ולכך סיים דאע"ג דהישראל אינו עושה מעשה ההערמה כלומר אלא ההערמה נעשית מאליה. ולמדנו עוד מדברי רבינו דחילוף הרי הוא כמכירה והנהו תרי חסידי ע"פ הדין עשו ולא ממידת חסידות.
 
 
 
@@ -45991,7 +45812,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/17:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/17:15:2)
 
 
-**וגם**מה שרצה להבין המל"מ דמ"ש רבינו בפי"ט דין ג' וכה"ג שבא עליהן וכו' או שנשא בעולה משמעותו בין בעולת עצמו בין בעולת זולתו ואחרי המחילה תמהתי איך העלים עיני כבודו מדברי הרב המגיד שם שכתב על אותו דין הוא מחלוקת תנאים שם בגמ' ונפסקה הלכה שם שאף על פי שאין בנושא הבעולה אלא עשה וכו' ע"כ וזו היא החלוקה השניה שהוזכרה בברייתא דהיינו אנוסת חבירו ומפותת חבירו דנחלקו בה ר' אליעזר בן יעקב וחכמים וקאמר ר' הונא דהלכה כראב"י ורב אשי אמר שם דביש חלל מחייבי עשה קמיפלגי וכו' ומכח זה פסק רבינו שם דהו"ל חלל גם שם בדין ד' כתב רבינו דכה"ג שבעל בעולה בלא נשואין לא חללה וכתב שם הרה"מ וכן אמרו בפרק הבא על יבמתו בגמרא לא ישא אדם אנוסת חבירו ומפותת חבירו ואם נשא הולד חלל ומשמע דוקא נשואין ופשוט הוא שהבעולה שהזכיר רבינו היא שאינה אלמנה ולא גרושה אלא שנבעלה בזנות לאדם אחר ע"כ הרי הדבר מבואר שהבעולה שהזכיר רבינו שם היא שנבעלה לאדם אחר דוקא וכן מתבאר הבעולה כאן ושבח להשי"ת.
+**וגם** מה שרצה להבין המל"מ דמ"ש רבינו בפי"ט דין ג' וכה"ג שבא עליהן וכו' או שנשא בעולה משמעותו בין בעולת עצמו בין בעולת זולתו ואחרי המחילה תמהתי איך העלים עיני כבודו מדברי הרב המגיד שם שכתב על אותו דין הוא מחלוקת תנאים שם בגמ' ונפסקה הלכה שם שאף על פי שאין בנושא הבעולה אלא עשה וכו' ע"כ וזו היא החלוקה השניה שהוזכרה בברייתא דהיינו אנוסת חבירו ומפותת חבירו דנחלקו בה ר' אליעזר בן יעקב וחכמים וקאמר ר' הונא דהלכה כראב"י ורב אשי אמר שם דביש חלל מחייבי עשה קמיפלגי וכו' ומכח זה פסק רבינו שם דהו"ל חלל גם שם בדין ד' כתב רבינו דכה"ג שבעל בעולה בלא נשואין לא חללה וכתב שם הרה"מ וכן אמרו בפרק הבא על יבמתו בגמרא לא ישא אדם אנוסת חבירו ומפותת חבירו ואם נשא הולד חלל ומשמע דוקא נשואין ופשוט הוא שהבעולה שהזכיר רבינו היא שאינה אלמנה ולא גרושה אלא שנבעלה בזנות לאדם אחר ע"כ הרי הדבר מבואר שהבעולה שהזכיר רבינו שם היא שנבעלה לאדם אחר דוקא וכן מתבאר הבעולה כאן ושבח להשי"ת.
 
 
 
@@ -46139,7 +45960,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/19:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/19:3:2)
 
 
-**הן**אמת דבסוגיא עצמה איכא למקשי דכיון דטעמא דר' אלעזר משום הלאו דולא יחלל היכי קאמר רב אשי ביש חלל מחייבי עשה קמיפלגי הא לא הוי אלא מפני הלאו דולא יחלל גם התוס' ז"ל תמהו בדבר זה וכתבו דולא יחלל לאו הוא כדאמרינן בקדושין בעל לוקה משום ולא יחלל ע"כ אלא דקשיא ליה בגוייהו דאמאי אצטריכו לאתויי דלקי אלאו זה דהא אף אם לא ילקה כיון דהוי לאו בעלמא סגי לן דהא אי לא הוה לאו זה לא היה עושה ר' אליעזר בן יעקב הולד חלל ואולי דלאלומי מילתא הוא דהביאו זה האמנם אעיקרא דמילתא י"ל דכיון דכוונת רב אשי אינה אלא אבעולה לכה"ג נקט חייבי עשה משום דדרך התלמוד לייחס הבעולה לכה"ג בחייבי עשה כדאיתא בכמה דוכתי ומהם פ' כיצד דף כ' גבי אלמנה לכה"ג וכו' בשלמא מן הנשואין עשה ולא תעשה ואין עשה דוחה לא תעשה ועשה וכו' ובפ' אלו נערות (כתובות דף ל') איכא בייניהו בעולה לכה"ג ומאי שנא דהו"ל עשה שאינו שוה בכל וכו'.
+**הן** אמת דבסוגיא עצמה איכא למקשי דכיון דטעמא דר' אלעזר משום הלאו דולא יחלל היכי קאמר רב אשי ביש חלל מחייבי עשה קמיפלגי הא לא הוי אלא מפני הלאו דולא יחלל גם התוס' ז"ל תמהו בדבר זה וכתבו דולא יחלל לאו הוא כדאמרינן בקדושין בעל לוקה משום ולא יחלל ע"כ אלא דקשיא ליה בגוייהו דאמאי אצטריכו לאתויי דלקי אלאו זה דהא אף אם לא ילקה כיון דהוי לאו בעלמא סגי לן דהא אי לא הוה לאו זה לא היה עושה ר' אליעזר בן יעקב הולד חלל ואולי דלאלומי מילתא הוא דהביאו זה האמנם אעיקרא דמילתא י"ל דכיון דכוונת רב אשי אינה אלא אבעולה לכה"ג נקט חייבי עשה משום דדרך התלמוד לייחס הבעולה לכה"ג בחייבי עשה כדאיתא בכמה דוכתי ומהם פ' כיצד דף כ' גבי אלמנה לכה"ג וכו' בשלמא מן הנשואין עשה ולא תעשה ואין עשה דוחה לא תעשה ועשה וכו' ובפ' אלו נערות (כתובות דף ל') איכא בייניהו בעולה לכה"ג ומאי שנא דהו"ל עשה שאינו שוה בכל וכו'.
 
 
 ###### Maaseh Rokeach on Forbidden Intercourse 19:3:3
@@ -46147,7 +45968,7 @@ Version (He): Friedberg Edition (Segments: 235, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/19:3:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Forbidden%20Intercourse/r/19:3:3)
 
 
-**ועל**פי האמור אפשר ליישב דברי הרב המגיד במ"ש שאע"פ שאין בנושא הבעולה אלא עשה כלומר שעיקר האיסור הוא בעשה ואעפ"כ הולד חלל מפני הלאו דלא יחלל ומ"ש רבינו או שנשא בעולה וכו' נראה שכוונתו שנבעלה מאחר דאם נבעלה מעצמו אין לנו שיהא הולד חלל ומה שסיים רבינו ואם הוליד ממנה בן בין מזה בין מאחר הכוונה למ"ש לעיל איזו היא חללה וכו' כיצד וכו' והשתא מסיים דאם הוליד ממנה בן בין זה שעשאה חללה בין אחר דהיינו כהן אחר שבא עליה אחר שנתחללה הולד חלל דכיון שהיא חללה ועומדת פשיטא ודאי ששום כהן שבא עליה הולד חלל וכיון שכן הדבר פשוט דבעולה זו שהזכיר רבינו היא שנבעלה לאדם אחר דוקא ומתבאר מדברי הרה"מ ז"ל שכתב על זה הוא מחלוקת תנאים שם בגמרא ונפסקה הלכה שם וכו' ע"כ והיינו המחלוקת הנזכר דאפליגו ר' אליעזר בן יעקב ורבנן באנוסת חבירו ומפותת חבירו ופסק ר' הונא שם הלכה כראב"י דמשנתו קב ונקי ואחרי המחילה הראויה מהמל"מ ז"ל שרצה להבין דבעולה שכתב רבינו כאן הוא שם כולל בין לבעולת עצמו בין לבעולת זולתו וכבר הארכתי בזה בפרק י"ז דין ט"ו.
+**ועל** פי האמור אפשר ליישב דברי הרב המגיד במ"ש שאע"פ שאין בנושא הבעולה אלא עשה כלומר שעיקר האיסור הוא בעשה ואעפ"כ הולד חלל מפני הלאו דלא יחלל ומ"ש רבינו או שנשא בעולה וכו' נראה שכוונתו שנבעלה מאחר דאם נבעלה מעצמו אין לנו שיהא הולד חלל ומה שסיים רבינו ואם הוליד ממנה בן בין מזה בין מאחר הכוונה למ"ש לעיל איזו היא חללה וכו' כיצד וכו' והשתא מסיים דאם הוליד ממנה בן בין זה שעשאה חללה בין אחר דהיינו כהן אחר שבא עליה אחר שנתחללה הולד חלל דכיון שהיא חללה ועומדת פשיטא ודאי ששום כהן שבא עליה הולד חלל וכיון שכן הדבר פשוט דבעולה זו שהזכיר רבינו היא שנבעלה לאדם אחר דוקא ומתבאר מדברי הרה"מ ז"ל שכתב על זה הוא מחלוקת תנאים שם בגמרא ונפסקה הלכה שם וכו' ע"כ והיינו המחלוקת הנזכר דאפליגו ר' אליעזר בן יעקב ורבנן באנוסת חבירו ומפותת חבירו ופסק ר' הונא שם הלכה כראב"י דמשנתו קב ונקי ואחרי המחילה הראויה מהמל"מ ז"ל שרצה להבין דבעולה שכתב רבינו כאן הוא שם כולל בין לבעולת עצמו בין לבעולת זולתו וכבר הארכתי בזה בפרק י"ז דין ט"ו.
 
 
 ###### Maaseh Rokeach on Forbidden Intercourse 19:3:4
@@ -48819,7 +48640,7 @@ Version (He): Friedberg Edition (Segments: 297, License: Public Domain)
 
 
 **הרחיק וכו' כדי שיהיו נקראין עמו וכו'.** זה השיעור דכדי שיהיו נקראין עמו לא הוזכר בגמרא אך בתוספתא דשלהי גיטין איתא דאיפליגו התם ר' ורשב"א ור' דוסתאי ופסק כרבי דשיעור הכשרות כדי שיהיו נקראין עמו דמשמע דטפי מהכי הוי הרחקה ופסול ולפ"ז אין לנו לחוש אם השני שיטין בכתב יד העדים או הסופר כיון שאין השיעור תלוי אלא באין נקראין עם גוף הגט ומזה יש לגמגם על הה"מ שכתב דלא פי' רבינו אם בכתב יד העדים או לא וכו' דכיון שרבינו פסק כר' דהתוספתא כמ"ש הוא עצמו שם מה מקום י"ל דלא פי' וכו' פשיטא ודאי דאין לו לפרש ועדיפא מינה הול"ל על רבינו שכאן פסק כר' ובפרק כ"ז דמלוה ולוה פסק כר' דוסתאי דהתוספתא דשיעור השני שיטין כמלא חתימת השני עדים ואם נאמר ששם פסק כרבי דוסתאי משום דסוגיין דס"פ גט פשוט אזלא כוותיה וכדברי חזקיה דהתם דליכא מאן דפליג עליה אם כן למה פסק כאן כר' הפך הסוגייא דהתם. גם לשון ונראה שכתב הה"מ הוא מגומגם שהרי ברור כשמש שרבינו פסק כר' ותמהתי על המפרשים שלא נתעוררו בזה ולעיקר קושיין אפשר דרבינו גבי גט חשש להחמיר דבליכא עדי מסירה אלא עדי חתימה קפדינן טפי לריחוק החתימות משא"כ בשאר שטרות וכו' וקשה לי על הרב"י א"ה סי' ק"ל שכתב דהטור והרמב"ם שלא ביארו גבי גט דבעינן כדי חתימת העדים משום דסמכו למ"ש בהלכות מלוה הטור סימן מ"ה ורבינו בפ' כ"ז ובשלמא הטור ניחא שהרי לא הזכיר הא דכדי שיהיו נקראין עמו אבל רבינו שכתבו בפירוש א"א להולמו ואם נאמר דהרב"י לא הוה גריס ליה בדברי רבינו איך יתכן לומר שלא ראה דברי הה"מ וכעת צל"ע:
- **שוב**נתישבתי בדבר ונראה שכוונת הה"מ מפני שדייק בדברי רבינו שכתב וכמה ירחיק את העדים מן הכתב פחות מכדי שני שיטין וכו' ובתוספתא התם אין הלשון כן וז"ל הרחיק את העדים מן הכתב מלא שני שיטין פסול פחות מכאן כשר כמה ירחיק העדים מן הכתב ויהיה כשר כדי שיהיו נקראין עמו דברי ר' ר"ש אומר מלא שיטה אחת ר' דוסתאי בר ר' ינאי אומר מלא חתימת שני העדים ומשמע דלכתחילה קאמר ר' דבעינן שיחתמו באופן שיהיו נקראים עם השטר ור"ש ס"ל דלכתחילה לא ירחיקו יותר משיטה אחת ור"ד בר"י ס"ל דמשערינן כמלא חתימת שני העדים כלומר שלכתחילה יש להם לחתום בפחות מכדי שיעור זה ורבינו לא כתב כלשון התוס' ומלבד זה כתב וכמה ירחיק וכו' פחות משני שיטין דזה לא אמר ר' ולכך כתב הה"מ לשון ונר' כלומר דאף דזה הלשון אינו דברי ר' שלא תלה הדבר בפחות משני שיטין מ"מ מכיון שכתב כדי שיהיו נקראין עמו נראה שפסק כר'. אמנם לענין שיעור הפיסול דכמה צריכין אנו שיעור ברור כדי לפוסלו אפילו בדיעבד וזה הזכירו רבינו בסוף הלכות מלוה ולוה שהזכיר שם הפיסול שהרי כתב עדים שהיו מרוחקים מן הכתב שני שיטין פסול פחות מכאן כשר שני שיטין שאמרו מכדי כתב יד העדים ולא בכתב יד ידי סופר שכל המזייף וכו' הרי הזכיר שם שיעור הפיסול זו נראית כוונת הה"מ ונמשך אחריו הרב"י כנז"ל אך עדין ק' דנראה שלא ראו ז"ל דברי הירושלמי דפ' המגרש שמשם למדו רבינו דאיתא התם כמה יהיו העדים רחוקים מן הכתב כדי שיהיו נקראים עמו דבר"ר רשב"א אומר מלא שיטה ר"ד בר"י אומר מלא חתימת ידי העדים באיזה כתבי משערינן ר' ייסא בר ר' שבתאי מלא חתימת וכו' ע"כ הרי שפסק כר' על נכון ופסק גם כן כרבי ייסא וכו' בהלכות מלוה וצדקו דברי הרב"י ז"ל אף שלא ביארו ודו"ק:
+ **שוב** נתישבתי בדבר ונראה שכוונת הה"מ מפני שדייק בדברי רבינו שכתב וכמה ירחיק את העדים מן הכתב פחות מכדי שני שיטין וכו' ובתוספתא התם אין הלשון כן וז"ל הרחיק את העדים מן הכתב מלא שני שיטין פסול פחות מכאן כשר כמה ירחיק העדים מן הכתב ויהיה כשר כדי שיהיו נקראין עמו דברי ר' ר"ש אומר מלא שיטה אחת ר' דוסתאי בר ר' ינאי אומר מלא חתימת שני העדים ומשמע דלכתחילה קאמר ר' דבעינן שיחתמו באופן שיהיו נקראים עם השטר ור"ש ס"ל דלכתחילה לא ירחיקו יותר משיטה אחת ור"ד בר"י ס"ל דמשערינן כמלא חתימת שני העדים כלומר שלכתחילה יש להם לחתום בפחות מכדי שיעור זה ורבינו לא כתב כלשון התוס' ומלבד זה כתב וכמה ירחיק וכו' פחות משני שיטין דזה לא אמר ר' ולכך כתב הה"מ לשון ונר' כלומר דאף דזה הלשון אינו דברי ר' שלא תלה הדבר בפחות משני שיטין מ"מ מכיון שכתב כדי שיהיו נקראין עמו נראה שפסק כר'. אמנם לענין שיעור הפיסול דכמה צריכין אנו שיעור ברור כדי לפוסלו אפילו בדיעבד וזה הזכירו רבינו בסוף הלכות מלוה ולוה שהזכיר שם הפיסול שהרי כתב עדים שהיו מרוחקים מן הכתב שני שיטין פסול פחות מכאן כשר שני שיטין שאמרו מכדי כתב יד העדים ולא בכתב יד ידי סופר שכל המזייף וכו' הרי הזכיר שם שיעור הפיסול זו נראית כוונת הה"מ ונמשך אחריו הרב"י כנז"ל אך עדין ק' דנראה שלא ראו ז"ל דברי הירושלמי דפ' המגרש שמשם למדו רבינו דאיתא התם כמה יהיו העדים רחוקים מן הכתב כדי שיהיו נקראים עמו דבר"ר רשב"א אומר מלא שיטה ר"ד בר"י אומר מלא חתימת ידי העדים באיזה כתבי משערינן ר' ייסא בר ר' שבתאי מלא חתימת וכו' ע"כ הרי שפסק כר' על נכון ופסק גם כן כרבי ייסא וכו' בהלכות מלוה וצדקו דברי הרב"י ז"ל אף שלא ביארו ודו"ק:
 
 
 
@@ -49438,7 +49259,7 @@ Version (He): Friedberg Edition (Segments: 297, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Divorce/r/4:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Divorce/r/4:5:1)
 
 
-**היה הגט חקוק על הטבלה וכו'.**בעיא דרמי בר חמא שם דף ך' ומסקנא כדברי רבינו והוא גורס אעפ"י שיוצא מתחת ידה וכגירסת הרא"ש ז"ל ומדברי הגמרא נראה שהיא צריכה להקנות הטבלה לבעל תחילה אלא שנחלקו הפוסקים ז"ל אם צריכה להקנותו בפי' או דילמא רבנן אקנינהו ניהליה דומיא דכלי הכתיבה דאמרינן התם דרבנן אקנויי אקנינהו לבעל דהפקר ב"ד הפקר. ורבינו שסתם נראה שכן הוא דעתו וכ"כ מהרש"ך ז"ל אמנם הפר"ח סי' קכ"ד כתב עליו דאינו מוכרח ואני הצעיר לא ידעתי למה אינו מוכרח הרי סתמיות דברי רבינו מוכחי אנפשייהו וגם בפרק הקודם דין ט"ו כתב דין האשה כותבת את גיטה ולא ביאר ע"מ שתקנה לבעל תחילה וכו' גם מ"ש הפר"ח שם דאי לא אקני ליה אינה מגורשת והכי נקטינן דמשמע דאם נישאת תצא והבנים ממזרים אין נראה כלל ופוק חזי מאי עמא דבר דאפילו במצות לולב דקפיד קרא ולקחתם לכם משלכם לא נמצא מי שיתן לחבירו הלולב ויאמר לו בפי' הרי הוא לך במתנה וכן במצות ציצית וכיוצא וכיון שכן מה נשתנה גט מכל הני ואדרבה בגט לא בא מבואר בפסוק שיהא שלו כמו שאר מצות דכתיב בהו לכם ואפ"ה לא נהגו לומר כן בפי' ואם הלכה רופפת בידך פוק חזי מאי עמא דבר:
+**היה הגט חקוק על הטבלה וכו'.** בעיא דרמי בר חמא שם דף ך' ומסקנא כדברי רבינו והוא גורס אעפ"י שיוצא מתחת ידה וכגירסת הרא"ש ז"ל ומדברי הגמרא נראה שהיא צריכה להקנות הטבלה לבעל תחילה אלא שנחלקו הפוסקים ז"ל אם צריכה להקנותו בפי' או דילמא רבנן אקנינהו ניהליה דומיא דכלי הכתיבה דאמרינן התם דרבנן אקנויי אקנינהו לבעל דהפקר ב"ד הפקר. ורבינו שסתם נראה שכן הוא דעתו וכ"כ מהרש"ך ז"ל אמנם הפר"ח סי' קכ"ד כתב עליו דאינו מוכרח ואני הצעיר לא ידעתי למה אינו מוכרח הרי סתמיות דברי רבינו מוכחי אנפשייהו וגם בפרק הקודם דין ט"ו כתב דין האשה כותבת את גיטה ולא ביאר ע"מ שתקנה לבעל תחילה וכו' גם מ"ש הפר"ח שם דאי לא אקני ליה אינה מגורשת והכי נקטינן דמשמע דאם נישאת תצא והבנים ממזרים אין נראה כלל ופוק חזי מאי עמא דבר דאפילו במצות לולב דקפיד קרא ולקחתם לכם משלכם לא נמצא מי שיתן לחבירו הלולב ויאמר לו בפי' הרי הוא לך במתנה וכן במצות ציצית וכיוצא וכיון שכן מה נשתנה גט מכל הני ואדרבה בגט לא בא מבואר בפסוק שיהא שלו כמו שאר מצות דכתיב בהו לכם ואפ"ה לא נהגו לומר כן בפי' ואם הלכה רופפת בידך פוק חזי מאי עמא דבר:
 
 
 
@@ -49450,7 +49271,7 @@ Version (He): Friedberg Edition (Segments: 297, License: Public Domain)
 
 
 **חקק הגט וכו'.** דף ך' ת"ר וכתב ולא חקק למימרא דחקיקה לאו כתיבה היא ורמינהי עבד שיצא בכתב שע"ג טבלה ופנקס יצא לחירות אבל לא בכתב שע"ג כיפה ואנדופתרי אמר עולא אר"א ל"ק הא דחק תוכות הא דחק יריכות וחק תוכות לא ורמינהי לא היה כותבו שוקע אלא בולט כדינרי זהב והא דינרי זהב תוכות הן כדינרי זהב דבולט ולא כדינרי זהב דאלו התם תוכות הכא יריכות א"ל רבינא לרב אשי רושמא מחרץ חריץ או כוופי מכניף א"ל מחרץ חריץ איתיביה לא היה כותבו שוקע וכו' ואי ס"ד מחרץ חריץ הא בעינן מכתב וליכא כדינרי זהב דבולט ולא כדינרי זהב דהתם מגואי והכא מבראי ע"כ ורבינו הזכיר החילוק של חק תוכות לחק יריכות וגם כשהכתב בולט מבחוץ כמעשה הציץ אך לא ביאר הא דכיפה ואנדופתרי ופי' רש"י כיפה כעין כובע של צמר וכו' אנדופתרי תכשיט וכו' ואם רקמו עליהן אותיות הגט אינו כתב לפי שאינו כתוב וקבוע אלא מוטל על הבגד וב' ראשיו תחובין ע"כ ומדפירש דהוא מוטל על הבגד וכו' משמע דהיינו הרקימה ע"י מחט שנוהגי' בזמנינו וגם בהלכות עבדים לא מצאתיו כדברי רבינו והנה נמצא לרבינו בתשו' הובאה ברי"ו נ"ב ח"ב וז"ל מעשה במי שריקם בטליתו פרשת ויאמר וכתב השם ג' יודי"ן והוכיחו גדול העיר ולא קבל ממנו כתב הרמב"ם ע"ז וז"ל בתשובה מעשה זה חטא הוא ואינו נכון כלל משני טעמים הא' שאין לכתוב מן התורה פסוקים וכו' ואולי תאמר ה"מ שכותב על הספר בדיו אבל לחרותו בעצים או בזהב או לרקם בבגדים מותר דע כי אין חילוק בין כתיבה לחריתה כדאיתא בגיטין וכו' ע"כ. ולכאורה דבריו תמוהין שרצה להשוות רקימה לכתיבה ומטי לה מהך סוגיא הלא נראה שהוא בהיפך דרקימה היינו אנדופתרי ואינה כתיבה כלל ובס' בני חיי י"ד סי' רפ"א כתב שכן הק' על רבינו מהרימ"ט א"ח סימן ג' והניחו בצ"ע והוא ז"ל תירץ דרבי' ס"ל דאנדופתרי שהוא ע"י מחט לא מקרי רקימה ודלא כפי' רש"י אלא רקימה הוי כעין מה שעושים ע"י צביעה וכמ"ש העיטור והערוך ז"ל ע"כ אלא שנתקשה שם מדברי רי"ו ששם הביא תשובת רבינו ובהלכות גיטין וכ"ד א"ב הביא אנדופתרי כפי' רש"י דהיינו רקימה ומכח זה לא יכול להליץ בעד רבינו ע"ע. ולעד"ן איני רואה שום קושי על רבינו שהרי דעת שפתיו ברור מיללו בפ"ח דכלי המקדש דף ט"ו שכתב וז"ל כ"מ שנאמר בתורה מעשה רוקם הוא שתהיינה הצורות הנעשות באריגה נראות מצד א' בפני הארוג וכו' ע"כ נראה מדבריו אלה דרקימה אינה אלא בדרך אריגה אבל ע"י מחט אין שמה רקימה אלא אנדופתרי וכיוצא והכי דייקי דברי רבינו שכתב שתהיינה הצורות הנעשות באריגה ולא אמר הנרקמות על האריגה אלא הנעשות באריגה משמע דר"ל שהם נעשות בשעה שאורגים הבגד ע"י אומנות ואף דבגמרא שם לא משמע הכי כבר כתבו ז"ל דאפשר דגירסא אחרת היתה לו לרבינו ולפי האמור רבינו לא חש להזכיר כאן דאנדופתרי לא שמה כתיבה דמלתא דפשיטא היא דדוקא רקימה על ידי אריגה היא ששמה רקימה והוי שפיר כתיבה ולפ"ז צ"ל דגם אותו מעשה שנשאל לרבינו והשיב דהיינו רקימה היינו כתיבה היינו על ידי אריגה דוקא ומה שהביא ראיה מגיטין לא קאי אלא אחריתה ולפ"ז תשובה מוצאת גם לרי"ו דבהלכות ס"ת הביא דברי רבינו דקאי ארקימה בדרך אריגה ובהלכות גיטין הביא אנדורפתרי שהוא ע"י מחט דאין זה כתב כלל ועם כי רואה אני שכח הדוחה אלים כמבואר מ"מ כדי להליץ בעד רבינו נראה לע"ד שניתן ליאמר והמעיין יבחר. ובענין הדפוס אי מקרי כתיבה או לא הדבר פשוט דלא הוי אלא חק יריכות ומקרי כתב לענין גיטין וכך כתבו כל האחרונים זלה"ה אמנם לענין סת"ם לא מקרי כתב משום דבעינן כתיבה תמה וכמ"ש ז"ל ומה שלא הזכיר רבינו בהלכות עבדים דחק תוכות פוסל בגט שחרור וכדמשמע מהברייתא הנ"ל דמלתא דפשיטא היא דכיון שכתב שם דאיתקש לגט אשה לענין כתיבה מינה דחק תוכות לאו כתיבה היא ובספר ל"י נר"ו הניחו בצ"ע ונראה לענ"ד פשוט:
- **מעתה**עת לדבר במעשה הציץ דרבינו פ"ט דהלכות כלי המקדש כתב תחילה דעושה טס של זהב וכו' וכתוב עליו שני שטין קדש לה' וכו' דמשמע דכותב ממש קאמר ושוב כתב חופר את האותיות מאחריו והוא מדובק על השעוה עד שפולט וכו' ע"כ ומכיון שביאר אופן עשייתו שהוא ע"י חפירה מצד פנים ופולט מצד חוץ נראה דכוונת מ"ש לעיל וכותב עליו שני שטין לאו כתיבה ממש קאמר בדיו וכיוצא אלא על חפירה שכתב אח"ז קאמר והכי מסתברא שהרי בצווי מעשה הציץ לא נזכר כתיבה כלל אלא ועשית ציץ זהב טהור ופתחת עליו פתוחי חותם קדש לה' אלא דבעשיית הציץ כתוב ויעשו את ציץ נזר הקדש זהב טהור ויכתבו עליו מכתב פ"ח וכו' נראה שבא להורות שזה הפתוחי חותם נקרא כתיבה האמנם מרן ז"ל כתב שם וז"ל צריך לכתוב בו אותיות משום דכתיב ויכתבו עליו מכתב וצריך שיחפור מאחריו משום דכתיב ופתחת עליו פ"ח עכ"ל נראה שהבין בדברי רבינו דבעינן תרתי כתיבה וחריתה וא"כ יקשה דכיון שסופו לחפור הך כתיבה למאי מהני כיון שהאותיות היו בולטות על ידי חפירה ועוד כיון שכתב רבינו שהיה מדובק על השעוה מעתה כשיחפור בדוחק עד שיהא פולט בהכרח תפסל הכתיבה ועוד תמיהא גדולה דהיאך יכול לכוין שתבא החפירה מכוונת ממש לכתיבה שתחתיה וזה דבר פלא לענ"ד ועוד דבגמרא לא הוזכר זה ומלבד כל זה סוגיא דידן היא הפך זה להדיא שהרי הקשה איתיביה לא היה כתבו שוקע אלא בולט כדינרי זהב ואי ס"ד מחרץ חריץ הא בעינן מכתב וליכא וכו' ואם נפרש דכוונת מר"ן דבעינן כתיבה וגם חפירה מאי פריך תלמודא הא בעינן מכתב הול"ל הא בעינן פ"ח ומכ"ש אי הוה פריך מפיתוחי חותם לא הוה פריך מידי דמי הגיד לו דבפיתוחי חותם בעינן כתיבה וגם רש"י ז"ל פירשו הא בעינן מכתב פ"ח כלומר דפיתוחי חותם קרי רחמנא כתיבה ובהכי ניחא הפסוקים דאתא לאשמועי' דפ"ח הוי כתיבה תמה והיינו דקאמר ויכתבו עליו והדר מפרש דהך כתיבה היינו מכתב פ"ח וגם דברי רבינו שם הכי מוכחי שהרי כתב בדין ז' וז"ל ומפתח על האבנים שמות השבטים כתולדותם ונמצא כותב על האודם ראובן וכו' הרי להדיא דלחפירה קרי לה כתיבה ואולי יש לכוין דברי מרן ז"ל עפ"י כוונה זו דמוטב לסבול דוחק הלשון מדוחק הענין:
+ **מעתה** עת לדבר במעשה הציץ דרבינו פ"ט דהלכות כלי המקדש כתב תחילה דעושה טס של זהב וכו' וכתוב עליו שני שטין קדש לה' וכו' דמשמע דכותב ממש קאמר ושוב כתב חופר את האותיות מאחריו והוא מדובק על השעוה עד שפולט וכו' ע"כ ומכיון שביאר אופן עשייתו שהוא ע"י חפירה מצד פנים ופולט מצד חוץ נראה דכוונת מ"ש לעיל וכותב עליו שני שטין לאו כתיבה ממש קאמר בדיו וכיוצא אלא על חפירה שכתב אח"ז קאמר והכי מסתברא שהרי בצווי מעשה הציץ לא נזכר כתיבה כלל אלא ועשית ציץ זהב טהור ופתחת עליו פתוחי חותם קדש לה' אלא דבעשיית הציץ כתוב ויעשו את ציץ נזר הקדש זהב טהור ויכתבו עליו מכתב פ"ח וכו' נראה שבא להורות שזה הפתוחי חותם נקרא כתיבה האמנם מרן ז"ל כתב שם וז"ל צריך לכתוב בו אותיות משום דכתיב ויכתבו עליו מכתב וצריך שיחפור מאחריו משום דכתיב ופתחת עליו פ"ח עכ"ל נראה שהבין בדברי רבינו דבעינן תרתי כתיבה וחריתה וא"כ יקשה דכיון שסופו לחפור הך כתיבה למאי מהני כיון שהאותיות היו בולטות על ידי חפירה ועוד כיון שכתב רבינו שהיה מדובק על השעוה מעתה כשיחפור בדוחק עד שיהא פולט בהכרח תפסל הכתיבה ועוד תמיהא גדולה דהיאך יכול לכוין שתבא החפירה מכוונת ממש לכתיבה שתחתיה וזה דבר פלא לענ"ד ועוד דבגמרא לא הוזכר זה ומלבד כל זה סוגיא דידן היא הפך זה להדיא שהרי הקשה איתיביה לא היה כתבו שוקע אלא בולט כדינרי זהב ואי ס"ד מחרץ חריץ הא בעינן מכתב וליכא וכו' ואם נפרש דכוונת מר"ן דבעינן כתיבה וגם חפירה מאי פריך תלמודא הא בעינן מכתב הול"ל הא בעינן פ"ח ומכ"ש אי הוה פריך מפיתוחי חותם לא הוה פריך מידי דמי הגיד לו דבפיתוחי חותם בעינן כתיבה וגם רש"י ז"ל פירשו הא בעינן מכתב פ"ח כלומר דפיתוחי חותם קרי רחמנא כתיבה ובהכי ניחא הפסוקים דאתא לאשמועי' דפ"ח הוי כתיבה תמה והיינו דקאמר ויכתבו עליו והדר מפרש דהך כתיבה היינו מכתב פ"ח וגם דברי רבינו שם הכי מוכחי שהרי כתב בדין ז' וז"ל ומפתח על האבנים שמות השבטים כתולדותם ונמצא כותב על האודם ראובן וכו' הרי להדיא דלחפירה קרי לה כתיבה ואולי יש לכוין דברי מרן ז"ל עפ"י כוונה זו דמוטב לסבול דוחק הלשון מדוחק הענין:
 
 
 
@@ -50008,7 +49829,7 @@ Version (He): Friedberg Edition (Segments: 297, License: Public Domain)
 
 
 **אם הניחו גוסס וכו'.** עיין להרל"מ פ"א דנזירות ולהרב לחם יהודה נר"ו ואין כאן מקום להאריך:
- **מ"ש**רבינו @04וכן עיר שהקיפה החיל. הק' הרל"מ ז"ל דכיון דרבינו ביאר כאן כל החילוקים וגם בפ"ט דהל' תרומות למה לא עשה כן גבי חטאת בפ"ד דפ"המ ע"כ. והמש"ל ז"ל תירץ דסמך אמ"ש בהל' תרומות ובהל' גירושין ע"ש וק"ק דאם איתא בהל' גירושין הול"ל דוקא ולמאי אצטריך בהל' תרומות ובס' לחם יהודה נר"ו תירץ דשאני תרומה דמבוארת בהדיא במשנה וגם דין גיטין מוכחות התם מהש"ס מהך קומנטריסין של גוים אבל בחטאת לא נזכר כלום וכו' ע"כ עכ"ז אכתי ק' דהרי גוסס לא הוזכר שם ורבינו הזכירו שם א"כ ליכתוב גבי חטאת ג"כ לכ"נ משום דבגמרא דרמי לה אביי מגט לתרומה תירץ לו גט לא אפשר תרומה אפשר ופי' רש"י תרומה אפשר להיות ניזונת בחולין ע"כ ואם לא היה רבינו מפרש החילוקים גבי תרומה הייתי אומר דכיון דאפשר לה בחולין מעתה אפילו חולה סתם וכן סתם זקן אלא יוצא לידון לא תאכל בתרומה כיון דאפשר לה בחולין להכי אצטריך גבי תרומה כי היכי דלא נטעי דהרי גם במסקנא לא קאי הכי ולעולם דבשאר סמך עצמו למ"ש כאן ובהלכות תרומות כנלע"ד ודו"ק:
+ **מ"ש** רבינו @04וכן עיר שהקיפה החיל. הק' הרל"מ ז"ל דכיון דרבינו ביאר כאן כל החילוקים וגם בפ"ט דהל' תרומות למה לא עשה כן גבי חטאת בפ"ד דפ"המ ע"כ. והמש"ל ז"ל תירץ דסמך אמ"ש בהל' תרומות ובהל' גירושין ע"ש וק"ק דאם איתא בהל' גירושין הול"ל דוקא ולמאי אצטריך בהל' תרומות ובס' לחם יהודה נר"ו תירץ דשאני תרומה דמבוארת בהדיא במשנה וגם דין גיטין מוכחות התם מהש"ס מהך קומנטריסין של גוים אבל בחטאת לא נזכר כלום וכו' ע"כ עכ"ז אכתי ק' דהרי גוסס לא הוזכר שם ורבינו הזכירו שם א"כ ליכתוב גבי חטאת ג"כ לכ"נ משום דבגמרא דרמי לה אביי מגט לתרומה תירץ לו גט לא אפשר תרומה אפשר ופי' רש"י תרומה אפשר להיות ניזונת בחולין ע"כ ואם לא היה רבינו מפרש החילוקים גבי תרומה הייתי אומר דכיון דאפשר לה בחולין מעתה אפילו חולה סתם וכן סתם זקן אלא יוצא לידון לא תאכל בתרומה כיון דאפשר לה בחולין להכי אצטריך גבי תרומה כי היכי דלא נטעי דהרי גם במסקנא לא קאי הכי ולעולם דבשאר סמך עצמו למ"ש כאן ובהלכות תרומות כנלע"ד ודו"ק:
 
 
 
@@ -50497,8 +50318,8 @@ Version (He): Friedberg Edition (Segments: 297, License: Public Domain)
 
 
 **כיצד וכו' עד הואיל וכו'.** הרמ"ך ז"ל השיג על רבינו עיי"ש וכבר הרב המגיד ז"ל יישב דברי רבינו בטוב טעם ודעת אלא דאכתי איכא למידק דרבינו כתב כאן שצידי רה"ר אינן כרה"ר והיינו שאינו אומר מעכשיו כמבואר בדברי רבינו אבל באומר מעכשיו כפי מ"ש בפ"ז מהלכות אישות נראה שהיא ספק מגורשת משום דמספקא לן אי תנאה הוי אי חזרה הוי כמ"ש הרה"מ אך אם הניחתו ברה"ר נראה כפ"ז שאינה מגורשת כלל בין אמר מעכשיו בין לא אמר מעכשיו אלא דבאמר מעכשיו אפשר דאפילו הניחתו ברה"ר הויא ספק מגורשת משום דאי אמרינן תנאה הוי הרי מגורשת למפרע דאין הדבר תלוי בקיום הגט אלא בהשלמת הזמן והנה בפ"ב דהל' מכירה כתב רבינו דבמעכשיו קנה ואפילו עומדת באגם וכתב שם הרה"מ ז"ל דאגם לאו דוקא דהוא הדין רה"ר ונקט אגם משום דהוי מקומה שדרך הפרות לרעות באגם ולכאורה קשה טובא דבפ' הכותב (כתובות דף פ"ו) דימו דין הגט למשיכת הפרה ואם בפרה לאו דוקא אגם קשה תרתי חדא שכאן כתב רבינו דצידי רה"ר לאו כרה"ר ועוד דבאותה סוגיא בלישנא בתרא אמרו דרה"ר לחוד וצידי רה"ר לחוד וכבר השיגו שם מרן ז"ל אך נראה לענ"ד בעד הרה"מ שהוא ז"ל ציין דינו של רבינו שם מההיא דהאשה שנפלו דף פ"ב שהם דברי רבי יוחנן ועלה כתב דלאו דוקא אגם כפשטא דמלתא משום דלא קי"ל כר' יוחנן דס"ל שיורא הוי כמ"ש התוספות אלא כרב דס"ל דספיקא הוי כמ"ש הרה"מ פ"ז דהל' אישות אך גבי ממון לא אמרינן הכי אלא תנאה הוי ולכך אגם לאו דוקא ומרן ז"ל כתב שם דר"י ס"ל דספיקא הוי ולפי שיטתו השיג על הרה"מ ז"ל ומעין זה מצאתי בהמל"מ שם ותתורץ ג"כ תמיהת הרש"ך ח"ב סי' קפ"ו עיי"ש.
-**והקושיא**האחרת והיא קושית מרן ז"ל על הרב המגיד במה שנתן טעם מדימוי הגט לפרה דבגט בכתב היא מתגרשת והכתב עדיין הוא קיים וכו' דהא גם בגט אינה מתגרשת אלא בנתינה וכו' ולאחר שלושים יום כבר כלתה נתינתו כשם שאתה אומר בפרה לאחר שלשים יום כבר כלתה משיכתו ע"כ ולענ"ד י"ל בזה ממ"ש התוס' דף פ"ב ד"ה הא דאמר וכו' שכתבו דלא דמי לאומר לאשה הרי את מקודשת לי לאחר שלשים יום (ובא) [ולא בא] אחר וקדשה וכו' דמקודשת אע"פ שנתאכלו המעות אף שלא אמר מעכשיו וכו' דבכסף ודאי לא בעינן מעכשיו שאם לא תתקדש לו חייבת לשלם והוי כאילו הכסף בעין לאחר שלשים יום וכו' ע"כ דון מינה דבגט נמי דהוקש לקידושין לא תלי במשיכה בשעה שהיא מתגרשת בו אלא כיון שכתבו לשמה ונתנו לה סגי בהכי ואף דבשעה שגירשה אין כאן הגט הוי כאלו הוא בעין מהטעם האמור. ועיין עוד להרב לח"מ שם ובספר מכתב מאליהו בשער ח' סי' ל"א שהאריכו בזה אך במ"ש יתיישבו הדברים אלו.
-**גם**למ"ש שם על מרן ז"ל במ"ש דפשטינן לה מדר' נחמן וכו' עד מטעמא שכתב הרב המגיד וכו' ע"כ. והקשה עליו דהרה"מ לא כתב כן אלא בדלא אמר מעכשיו דאז אמרינן דכלתה משיכתו ואין זה ענין לדברי מרן דאיירי בדאמר מעכשיו וכו' ולפי האמור אין כאן קושיא דמרן ז"ל לשיטתו אזיל דס"ל דההיא דמשוך פרה זו וכו' באגם דוקא קאמר כמ"ש בהל' מכירה שהשיג על הרה"מ שפירש על דברי רבינו דלאו דוקא אגם אלא הוא הדין רה"ר וא"כ כוונת מרן במ"ש מטעמא דכתב הרה"מ ר"ל לפי שיטתו וכו' ודו"ק:
+**והקושיא** האחרת והיא קושית מרן ז"ל על הרב המגיד במה שנתן טעם מדימוי הגט לפרה דבגט בכתב היא מתגרשת והכתב עדיין הוא קיים וכו' דהא גם בגט אינה מתגרשת אלא בנתינה וכו' ולאחר שלושים יום כבר כלתה נתינתו כשם שאתה אומר בפרה לאחר שלשים יום כבר כלתה משיכתו ע"כ ולענ"ד י"ל בזה ממ"ש התוס' דף פ"ב ד"ה הא דאמר וכו' שכתבו דלא דמי לאומר לאשה הרי את מקודשת לי לאחר שלשים יום (ובא) [ולא בא] אחר וקדשה וכו' דמקודשת אע"פ שנתאכלו המעות אף שלא אמר מעכשיו וכו' דבכסף ודאי לא בעינן מעכשיו שאם לא תתקדש לו חייבת לשלם והוי כאילו הכסף בעין לאחר שלשים יום וכו' ע"כ דון מינה דבגט נמי דהוקש לקידושין לא תלי במשיכה בשעה שהיא מתגרשת בו אלא כיון שכתבו לשמה ונתנו לה סגי בהכי ואף דבשעה שגירשה אין כאן הגט הוי כאלו הוא בעין מהטעם האמור. ועיין עוד להרב לח"מ שם ובספר מכתב מאליהו בשער ח' סי' ל"א שהאריכו בזה אך במ"ש יתיישבו הדברים אלו.
+**גם** למ"ש שם על מרן ז"ל במ"ש דפשטינן לה מדר' נחמן וכו' עד מטעמא שכתב הרב המגיד וכו' ע"כ. והקשה עליו דהרה"מ לא כתב כן אלא בדלא אמר מעכשיו דאז אמרינן דכלתה משיכתו ואין זה ענין לדברי מרן דאיירי בדאמר מעכשיו וכו' ולפי האמור אין כאן קושיא דמרן ז"ל לשיטתו אזיל דס"ל דההיא דמשוך פרה זו וכו' באגם דוקא קאמר כמ"ש בהל' מכירה שהשיג על הרה"מ שפירש על דברי רבינו דלאו דוקא אגם אלא הוא הדין רה"ר וא"כ כוונת מרן במ"ש מטעמא דכתב הרה"מ ר"ל לפי שיטתו וכו' ודו"ק:
 
 
 
@@ -51669,7 +51490,7 @@ Version (He): Friedberg Edition (Segments: 297, License: Public Domain)
 
 
 **ע"א אומר וכו' או שטבע בים הגדול ומת.** האי ומת נראה מיותר שכבר הקדים ראיתיו שמת וכו' ואם נאמר דהך חלוקה שטבע בים הגדול לא קאי אראיתיו שכתב ברישא אלא ה"ק טבע בים הגדול ומת שאלה דברי העד ממש אתי שפיר ואף שרבינו פסק לעיל דין ט"ו דבאומר ראיתיו שמת שואלים אותו היאך ראית וכו' והכא לא פסק כן משום דהכא שאני שאם אומר קברתיו תו לא בעי מידי ואם אינו אומר קברתיו יש לחוש דקאמר בדדמי כלומר שראה לו שודאי מת ואפשר שאינו כן אך לפ"ז תקשה למ"ש רבינו לעיל דין ב' דכשיש מלחמה בעולם אפילו אמרה מת וקברתיו אינה נאמנת והכא מהימנינן לעד שאומר קברתיו ואם נאמר דעד כשר עדיף מהאשה עצמה יש לגמגם שהרי בפ"י בדין ט"ו פסק רבינו דהטעם דנאמנת האשה בעדותה שמת בעלה היינו משום דחזקה שאינה מקלקלת עצמה וכו' נראה שיותר יש להאמין לאשה עצמה מהעד שמעיד לה דמתוך חומר וכו' ועוד דכיון דבאים אנו לדון שאפשר שמעידין בדדמי הלא מבואר וידוע שיותר בקיאות והכרה יש להאשה עם בעלה מאיש אחר ואם בעדות האשה לא מהני קברתיו במלחמה משום דאפשר דאמרה בדדמי נראה דמכ"ש בעד אחר ואם נאמר עפ"י מ"ש רבינו בדין ג' דאם אמרה יש מלחמה במקום פ' ומת במלחמה לא תנשא וכו' ומשמע דאם אמרה קברתיו תנשא וה"נ נימא דאיירי בכי הא. גם זה אין נראה חדא דרש"י ז"ל פי' בהא מלחמה בעולם ועוד דרבינו שסתם משמע דבכל מלחמה קאמר שוב מצאתי להרב"ח שהביא משם התוס' ז"ל דיותר יש להאמין לעד מהאשה עצמה משום דהאשה לרוב חשקה לינשא חושבת שזה בעלה ואמרה בדדמי ע"ש:
- **מעתה**עת לעמוד בדברי מרן ז"ל שהזכיר לשון ה"ה ז"ל במ"ש ומתבאר מדברי רבינו שמים שאל"ס שא"א לעמוד על בוריו של דבר לעולם אינו מעיד העד עד שישהא כדי שתצא נפשו ולא חיישינן דאמר בדדמי וז"ש רבינו או שטבע בים הגדול וכן עיקר ע"כ ותימה על גירסא זו וכו' וכתב שראה מי שהגיה שמשל"ס שאפשר לעמוד על בוריו של דבר וגם ההגהה זו לא ניחא ליה ז"ל דא"כ מאי ומתבאר מדבריו הרי בפ"י כתבו לעיל דין (י"ו) ואם נפל למים מקובצין וכו' ועוד דאי במשל"ס קאמר היכי מסיים וז"ש רבינו או שטבע בים הגדול לכך גירסא דידן עיקר וה"ק שמשאל"ס אינו מעיד ואומר מת אא"כ שהה כדי שת"נ ומש"ה אע"ג דלא אמר קברתיו אם נשאת לא תצא וז"ש רבינו או שטבע בים הגדול או שמת וכו' ומייתי ראיה מדכתב שטבע בים הגדול ומת דמשמע שהוא יודע שמת והיינו לפחות ע"י ששהא כדי שת"נ לכך אע"ג דל"א קברתיו אם נשאת לא תצא ובסמוך אכתוב דממקום אחר משמע כן מדברי רבינו עכ"ל. והרואה יראה שגם לגירסא זו עדיין יקשה מכמה אנפי חדא שאם לענין שאם נשאת לא תצא קאמר מאי האי דקאמר ה"ה ולא חיישינן דאמר בדדמי הרי לענין זה הך טעמא אינו מעלה ולא מוריד שטעה בדדמי נאמר בגמרא לענין אם תנשא לכתחילה אבל אם נשאת אין אנו צריכין לטעם זה כמבואר גם מ"ש וז"ש רבינו וכו' שהכוונה היא דמת שכתב ז"ל היינו לפחות ע"י ששהא וכו' א"כ איך כתב רבינו שאם אמר קברתיו נאמן הרי לא ראה אלא שהא ועוד שה"ה לא הזכיר מלת מת כלל ולזה יש לישב דמ"ש ולא חיישינן דאמר בדדמי הכוונה דלא נימא יתכן שראה הטביעה לבדה וסבור הוא שמת ודאי ובא לב"ד והעיד דאז לא מיבעיא דלא תנשא אלא אפילו נשאת דין הוא שתצא דהא לא הוי אלא ספק שקול דכמה וכמה ב"א ניצולים אם מפני שידוע לשוט ואם דאפשר שנתלה בדף או דבר אחר וניצול או שראוהו אחרים ונכנסו לתוך הים והצילוהו כאשר מעשים בכל יום לזה הוצרך לכתוב דלא חיישינן לזה אלא מסתמא אמרינן שלא אמרו בדדמי אלא ששהו כדי שת"נ ובאו להעיד ולאידך קושיא י"ל שכוונת ה"ה לפי פירוש זה דהעד שאומר מת יש במשמעותו שני פנים או שאומר שהוא יודע ודאי שמת כגון שראה אותו מושלך ביבשה ולזה אם אמר קברתיו נאמן או אפשר שכוונת העד היינו ששהא כדי שת"נ דמהני לן לשאם נשאת לא תצא וזהו מ"ש מרן והיינו לפחות כלומר מלת מת או מת ודאי קאמר או לא וכו' כנלע"ד ליישב דברי מרן הקדוש ז"ל וסהדי במרומים שנצטערתי הרבה מהדברים שפלט קולמוסו של הרב אליהו רבא דף ל"ב על מרן ז"ל בזה והחזיק במעוז הגירסא ששלל מרן ז"ל ע"ע ולעד"ן להצדיק עוד דברי מרן ז"ל כי יותר טוב לסבול זה הדוחק קל מצד הלשון מלומר הדרך אחר אשר שלל מרן ז"ל ולפחות נאמר שאם איתא פי' זה הי"ל לה"ה להזכירו למעלה בדין נפל למים מקובצין וכו' גם כשכתב וז"ש רבינו או שטבע בים הגדול הו"ל לומר וכו' כיון דמדיוקא הוא דקאמר לה גם בב"י סימן י"ז הזכיר הגירסא בה"ה סתם במשאל"ס וביאר אותה בפשיטות כמ"ש כאן ע"ע אשר מבואר יוצא דלא כתבם תלמיד טועה חלילה אלא מר ניהו זצוק"ל:
+ **מעתה** עת לעמוד בדברי מרן ז"ל שהזכיר לשון ה"ה ז"ל במ"ש ומתבאר מדברי רבינו שמים שאל"ס שא"א לעמוד על בוריו של דבר לעולם אינו מעיד העד עד שישהא כדי שתצא נפשו ולא חיישינן דאמר בדדמי וז"ש רבינו או שטבע בים הגדול וכן עיקר ע"כ ותימה על גירסא זו וכו' וכתב שראה מי שהגיה שמשל"ס שאפשר לעמוד על בוריו של דבר וגם ההגהה זו לא ניחא ליה ז"ל דא"כ מאי ומתבאר מדבריו הרי בפ"י כתבו לעיל דין (י"ו) ואם נפל למים מקובצין וכו' ועוד דאי במשל"ס קאמר היכי מסיים וז"ש רבינו או שטבע בים הגדול לכך גירסא דידן עיקר וה"ק שמשאל"ס אינו מעיד ואומר מת אא"כ שהה כדי שת"נ ומש"ה אע"ג דלא אמר קברתיו אם נשאת לא תצא וז"ש רבינו או שטבע בים הגדול או שמת וכו' ומייתי ראיה מדכתב שטבע בים הגדול ומת דמשמע שהוא יודע שמת והיינו לפחות ע"י ששהא כדי שת"נ לכך אע"ג דל"א קברתיו אם נשאת לא תצא ובסמוך אכתוב דממקום אחר משמע כן מדברי רבינו עכ"ל. והרואה יראה שגם לגירסא זו עדיין יקשה מכמה אנפי חדא שאם לענין שאם נשאת לא תצא קאמר מאי האי דקאמר ה"ה ולא חיישינן דאמר בדדמי הרי לענין זה הך טעמא אינו מעלה ולא מוריד שטעה בדדמי נאמר בגמרא לענין אם תנשא לכתחילה אבל אם נשאת אין אנו צריכין לטעם זה כמבואר גם מ"ש וז"ש רבינו וכו' שהכוונה היא דמת שכתב ז"ל היינו לפחות ע"י ששהא וכו' א"כ איך כתב רבינו שאם אמר קברתיו נאמן הרי לא ראה אלא שהא ועוד שה"ה לא הזכיר מלת מת כלל ולזה יש לישב דמ"ש ולא חיישינן דאמר בדדמי הכוונה דלא נימא יתכן שראה הטביעה לבדה וסבור הוא שמת ודאי ובא לב"ד והעיד דאז לא מיבעיא דלא תנשא אלא אפילו נשאת דין הוא שתצא דהא לא הוי אלא ספק שקול דכמה וכמה ב"א ניצולים אם מפני שידוע לשוט ואם דאפשר שנתלה בדף או דבר אחר וניצול או שראוהו אחרים ונכנסו לתוך הים והצילוהו כאשר מעשים בכל יום לזה הוצרך לכתוב דלא חיישינן לזה אלא מסתמא אמרינן שלא אמרו בדדמי אלא ששהו כדי שת"נ ובאו להעיד ולאידך קושיא י"ל שכוונת ה"ה לפי פירוש זה דהעד שאומר מת יש במשמעותו שני פנים או שאומר שהוא יודע ודאי שמת כגון שראה אותו מושלך ביבשה ולזה אם אמר קברתיו נאמן או אפשר שכוונת העד היינו ששהא כדי שת"נ דמהני לן לשאם נשאת לא תצא וזהו מ"ש מרן והיינו לפחות כלומר מלת מת או מת ודאי קאמר או לא וכו' כנלע"ד ליישב דברי מרן הקדוש ז"ל וסהדי במרומים שנצטערתי הרבה מהדברים שפלט קולמוסו של הרב אליהו רבא דף ל"ב על מרן ז"ל בזה והחזיק במעוז הגירסא ששלל מרן ז"ל ע"ע ולעד"ן להצדיק עוד דברי מרן ז"ל כי יותר טוב לסבול זה הדוחק קל מצד הלשון מלומר הדרך אחר אשר שלל מרן ז"ל ולפחות נאמר שאם איתא פי' זה הי"ל לה"ה להזכירו למעלה בדין נפל למים מקובצין וכו' גם כשכתב וז"ש רבינו או שטבע בים הגדול הו"ל לומר וכו' כיון דמדיוקא הוא דקאמר לה גם בב"י סימן י"ז הזכיר הגירסא בה"ה סתם במשאל"ס וביאר אותה בפשיטות כמ"ש כאן ע"ע אשר מבואר יוצא דלא כתבם תלמיד טועה חלילה אלא מר ניהו זצוק"ל:
 
 
 
@@ -51763,7 +51584,7 @@ Version (He): Friedberg Edition (Segments: 297, License: Public Domain)
 
 
 **ישראל שאמר וכו'.** עיקר הדין דבעינן שיכיר שמו ושם עירו הוא מהתוספתא פרקא בתרא ורבינו הוסיף מדיליה כך וכך צורתו כך וכך סימניו דהיינו מ"ש בדין כ"א דאין סומכין על הסימנין דהיינו סימנין חשובין אבל אם העיד על סימנין מובהקין ביותר סומכין עליהם כמ"ש ה"ה ומרן ז"ל שם וכאן רמזו ג"כ רבינו במ"ש כך וכך צורתו כך וכך סימניו דסימנו דומיא דצורתו דידוע דצורתו אינן סימנין מובהקין כלל:
- **ועל**מ"ש רבינו @04עד שיעיד וכו' ויזכיר שמו ושם עירו. ראיתי להרב"ח ז"ל סימן י"ז שהקשה דמשמע מדברי רבינו דשם עירו בעינן דוקא אבל שם אביו לא סגי ולקמן בדין כ"ח פסק ז"ל מצאו כתוב בשטר מת איש פ' בן פ' וכו' ה"ז תנשא אשתו הרי דאף שלא הוזכר שם עירו אלא שם אביו מהני ותירץ דההיא דמצאו כתוב לאו דוקא ולא נחית אלא לאשמועינן דבכי האי נמי מהני והה"נ דבעי ג"כ שם עירו ע"ע. ולענ"ד החלושה כבר כתבתי למעלה דדברי רבינו מוכחי אנפשייהו דבחדא לטיבותא לא סגי אלא בעינן שמו ושם עירו ואין ה"נ דבשם אביו נמי סגי במקום שם עירו וכבר ראיתי להפוסקים ז"ל מערכה מול מערכה שנחלקו בהבנת דברי רבינו עיין בהכנה"ג אות ר"ד ור"ה בהגהת הטור סימן כ"ח:
+ **ועל** מ"ש רבינו @04עד שיעיד וכו' ויזכיר שמו ושם עירו. ראיתי להרב"ח ז"ל סימן י"ז שהקשה דמשמע מדברי רבינו דשם עירו בעינן דוקא אבל שם אביו לא סגי ולקמן בדין כ"ח פסק ז"ל מצאו כתוב בשטר מת איש פ' בן פ' וכו' ה"ז תנשא אשתו הרי דאף שלא הוזכר שם עירו אלא שם אביו מהני ותירץ דההיא דמצאו כתוב לאו דוקא ולא נחית אלא לאשמועינן דבכי האי נמי מהני והה"נ דבעי ג"כ שם עירו ע"ע. ולענ"ד החלושה כבר כתבתי למעלה דדברי רבינו מוכחי אנפשייהו דבחדא לטיבותא לא סגי אלא בעינן שמו ושם עירו ואין ה"נ דבשם אביו נמי סגי במקום שם עירו וכבר ראיתי להפוסקים ז"ל מערכה מול מערכה שנחלקו בהבנת דברי רבינו עיין בהכנה"ג אות ר"ד ור"ה בהגהת הטור סימן כ"ח:
 
 
 

@@ -35,7 +35,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/2](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/2)
 
 
-מטרתו של**התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
+מטרתו של **התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 3
@@ -1771,7 +1771,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/219](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/219)
 
 
-בר אילן ל-לא מסביב ל'סידרא' (מ' עסיס)
+בר אילן ל-לא > מסביב ל'סידרא' (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 220
@@ -1779,7 +1779,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/220](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/220)
 
 
-ההיסטוריה של ארץ ישראל ה החברה היהודית (א' אופנהיימר)
+ההיסטוריה של ארץ ישראל ה > החברה היהודית (א' אופנהיימר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 221
@@ -1787,7 +1787,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/221](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/221)
 
 
-חינוך והיסטוריה חינוך קטנים בתקופת התלמוד - מסורת ומציאות (י' גפני)
+חינוך והיסטוריה > חינוך קטנים בתקופת התלמוד - מסורת ומציאות (י' גפני)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 222
@@ -1795,7 +1795,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/222](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/222)
 
 
-לשוננו יג - ד הסך והסכום (ז' בן-חיים)
+לשוננו יג - ד > הסך והסכום (ז' בן-חיים)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 223
@@ -1803,7 +1803,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/223](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/223)
 
 
-לשוננו מא לטיב ניב לשון המשנה: 'כיצד' כמילת הגבלה (א' גולדברג)
+לשוננו מא > לטיב ניב לשון המשנה: 'כיצד' כמילת הגבלה (א' גולדברג)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 224
@@ -1811,7 +1811,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/224](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/224)
 
 
-לשוננו ע סכום וקעום (מ' פלורנטין)
+לשוננו ע > סכום וקעום (מ' פלורנטין)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 225
@@ -1819,7 +1819,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/225](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/225)
 
 
-מחקרי ירושלים במחשבת ישראל 1, ד ההתייחסות הערכית למלאכה בספרות חז"ל (מ' איילי)
+מחקרי ירושלים במחשבת ישראל 1, ד > ההתייחסות הערכית למלאכה בספרות חז"ל (מ' איילי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 226
@@ -1827,7 +1827,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/226](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/226)
 
 
-מחקרי ירושלים במחשבת ישראל ג דורשין במעשה בראשית (ב' ליפשיץ)
+מחקרי ירושלים במחשבת ישראל ג > דורשין במעשה בראשית (ב' ליפשיץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 227
@@ -1835,7 +1835,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/227](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/227)
 
 
-מחקרי תלמוד ג 'אתא ר' פלוני' (ל' מוסקוביץ)
+מחקרי תלמוד ג > 'אתא ר' פלוני' (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 228
@@ -1843,7 +1843,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/228](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/228)
 
 
-מחקרים בתלמוד ובמדרש קווים לתולדות התפתחותה של מידת כלל ופרט בתקופת התנאים (מ' כהנא)
+מחקרים בתלמוד ובמדרש > קווים לתולדות התפתחותה של מידת כלל ופרט בתקופת התנאים (מ' כהנא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 229
@@ -1851,7 +1851,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/229](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/229)
 
 
-מנחת ספיר נטילת ידיים בספרות התנאית: מהיטהרות להתקדשות (י' פורסטנברג)
+מנחת ספיר > נטילת ידיים בספרות התנאית: מהיטהרות להתקדשות (י' פורסטנברג)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 230
@@ -1859,7 +1859,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/230](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/230)
 
 
-סידרא ט על ראשית הפיוט: בירורים מדרשיים ותלמודיים (מ' ביאליק לרנר)
+סידרא ט > על ראשית הפיוט: בירורים מדרשיים ותלמודיים (מ' ביאליק לרנר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 231
@@ -1867,7 +1867,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/231](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/231)
 
 
-סידרא י הערות וביאורים בירושלמי (ל' מוסקוביץ)
+סידרא י > הערות וביאורים בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 232
@@ -1875,7 +1875,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/232](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/232)
 
 
-סידרא כ בירורי ירושלמי (ל' מוסקוביץ)
+סידרא כ > בירורי ירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 233
@@ -1883,7 +1883,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/233](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/233)
 
 
-סידרא כב עיון משווה במדרשי קהלת - לטיבו של קהלת זוטא (ר' קיפרווסר)
+סידרא כב > עיון משווה במדרשי קהלת - לטיבו של קהלת זוטא (ר' קיפרווסר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 234
@@ -1891,7 +1891,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/234](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/234)
 
 
-סידרא כד-כה ויקרא רבה ובראשית רבה: עיון מחודש בקטעים מקבילים (ח' מיליקובסקי)
+סידרא כד-כה > ויקרא רבה ובראשית רבה: עיון מחודש בקטעים מקבילים (ח' מיליקובסקי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 235
@@ -1899,7 +1899,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/235](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/235)
 
 
-סיני קלד השילוח כנקודת ציון בדיני ראייה (י' אדלר)
+סיני קלד > השילוח כנקודת ציון בדיני ראייה (י' אדלר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 236
@@ -1907,7 +1907,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/236](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/236)
 
 
-ספר זיכרון לנ"ה טור-סיני הדים (ד' שפרבר)
+ספר זיכרון לנ"ה טור-סיני > הדים (ד' שפרבר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 237
@@ -1915,7 +1915,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/237](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/237)
 
 
-ספר זכרון להרב יצחק נסים ב פשוט, פשוש (ח"ז דימיטרובסקי)
+ספר זכרון להרב יצחק נסים ב > פשוט, פשוש (ח"ז דימיטרובסקי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 238
@@ -1923,7 +1923,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/238](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/238)
 
 
-קתדרה יז כך היה וכך יהיה - יהודי ארץ ישראל ויהדות העולם בתקופת המשנה והתלמוד (ש' ליברמן)
+קתדרה יז > כך היה וכך יהיה - יהודי ארץ ישראל ויהדות העולם בתקופת המשנה והתלמוד (ש' ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 239
@@ -1931,7 +1931,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/239](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/239)
 
 
-תרביץ כח המחלוקת הראשונה (פרק בתולדות ההלכה) (א"א הלוי)
+תרביץ כח > המחלוקת הראשונה (פרק בתולדות ההלכה) (א"א הלוי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 240
@@ -1939,7 +1939,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/240](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/240)
 
 
-תרביץ לו שימושי המילים היווניות בייה, ביה, בי במדרשים (י' וארטסקי)
+תרביץ לו > שימושי המילים היווניות בייה, ביה, בי במדרשים (י' וארטסקי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 241
@@ -1947,7 +1947,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/241](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/241)
 
 
-תרביץ לז ללשון המשנה (ח' ילון)
+תרביץ לז > ללשון המשנה (ח' ילון)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 242
@@ -1955,7 +1955,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/242](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/242)
 
 
-תרביץ מו קטע של ירושלמי סנהדרין (מ' עסיס)
+תרביץ מו > קטע של ירושלמי סנהדרין (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 243
@@ -1963,7 +1963,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/243](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/243)
 
 
-תרביץ נה מהדורת המכילתא דרבי ישמעאל לשמות בראי קטעי הגניזה (מ' כהנא)
+תרביץ נה > מהדורת המכילתא דרבי ישמעאל לשמות בראי קטעי הגניזה (מ' כהנא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 244
@@ -1971,7 +1971,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/244](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/244)
 
 
-תרביץ נו מובאות מהמכילתא לדברים פרשות עקב והאזינו (מ' כהנא)
+תרביץ נו > מובאות מהמכילתא לדברים פרשות עקב והאזינו (מ' כהנא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 245
@@ -1979,7 +1979,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/245](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/245)
 
 
-תרביץ נט חקר תולדות ההלכה ומגילות מדבר יהודה (י' זוסמן)
+תרביץ נט > חקר תולדות ההלכה ומגילות מדבר יהודה (י' זוסמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 246
@@ -1987,7 +1987,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/246](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/246)
 
 
-תרביץ ס סוגיות מקבילות ומסורת נוסח הירושלמי (ל' מוסקוביץ)
+תרביץ ס > סוגיות מקבילות ומסורת נוסח הירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 247
@@ -1995,7 +1995,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/247](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/247)
 
 
-תרביץ סו כפלי גרסה בירושלמי (ל' מוסקוביץ)
+תרביץ סו > כפלי גרסה בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 248
@@ -2003,7 +2003,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/248](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/248)
 
 
-תרביץ עא 'סתור סורגיא מן עזרתא': כ"ג במרחשוון במגילת תענית (ע' ליבנר)
+תרביץ עא > 'סתור סורגיא מן עזרתא': כ"ג במרחשוון במגילת תענית (ע' ליבנר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 249
@@ -2011,7 +2011,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/249](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/249)
 
 
-תרביץ עז בעקבות הדף החדש של הביאור למגילת תענית (ו' נעם)
+תרביץ עז > בעקבות הדף החדש של הביאור למגילת תענית (ו' נעם)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 250
@@ -2019,7 +2019,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/250](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/250)
 
 
-תרביץ עח 'הן האדם היה כאחד ממנו': פולמוס, השתקה וריסון עצמי (ע' שרמר)
+תרביץ עח > 'הן האדם היה כאחד ממנו': פולמוס, השתקה וריסון עצמי (ע' שרמר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 251
@@ -2027,7 +2027,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/251](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/251)
 
 
-תרביץ פא הברייתא של ארבעת הבנים (י' תבורי)
+תרביץ פא > הברייתא של ארבעת הבנים (י' תבורי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 252
@@ -2035,7 +2035,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/252](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/252)
 
 
-תרביץ פא עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (מ' עסיס)
+תרביץ פא > עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 253
@@ -2075,7 +2075,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/257](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/257)
 
 
-**יהושע**ב"ר משה**בוך**
+**יהושע** ב"ר משה **בוך**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 258
@@ -4131,7 +4131,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 בבראשית רבה א,ה (ראה לעיל) קטע זה ('למלך שבנה פלטין...') בא לאחר קטע שהובא בירושלמי לעיל ('המתכבד בקלון חבירו...'), ויש לגרוס בירושלמי כמו בבראשית רבה.
 
 
-משל **לפרדיסו של מלך ועלייה בנויה על גביו** – על גבי הפרדס, כדי לשמור עליו**. עליו להציץ** – יש לשומר היושב בעלייה להציץ מן העלייה לתוך הפרדס לשמור עליו**, אבל לא ליגע** (נראה שצריך לומר על פי התוספתא: '**ליזון**' (זג, וןע)) – אין לו לזון את עיניו (להשביע את ראייתו, ליהנות מראייתו) מן הפרדס בהצצה זו (בלשון חכמים יש 'לָזוּן עיניים מ-' בבניין פָּעַל כלשון התוספתא ויש באותו מובן גם 'לִיזּוֹן מ-' בבניין נפעל (בלי 'עיניים') כלשון הירושלמי לפי הגהתנו)**.**
+משל **לפרדיסו של מלך ועלייה בנויה על גביו** – על גבי הפרדס, כדי לשמור עליו**. עליו להציץ** – יש לשומר היושב בעלייה להציץ מן העלייה לתוך הפרדס לשמור עליו**, אבל לא ליגע** (נראה שצריך לומר על פי התוספתא: '**ליזון**' (ז>ג, ון>ע)) – אין לו לזון את עיניו (להשביע את ראייתו, ליהנות מראייתו) מן הפרדס בהצצה זו (בלשון חכמים יש 'לָזוּן עיניים מ-' בבניין פָּעַל כלשון התוספתא ויש באותו מובן גם 'לִיזּוֹן מ-' בבניין נפעל (בלי 'עיניים') כלשון הירושלמי לפי הגהתנו)**.**
 
 מקומו של משל הפרדס בירושלמי לעיל לאחר המעשה בארבעה שנכנסו לפרדס, כמו שהוא בתוספתא. שלושה מהארבעה שנכנסו לפרדס הציצו וזנו את עיניהם מן המראה, ולפיכך אירע להם מה שאירע.
 
@@ -5106,7 +5106,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 
 מציעים שאלה: **גופה של** ה**תרומה, מהו שי**י**עשה כזב אצל הקודש?** – האם עשו חכמים גם את אוכל התרומה עצמו כזב לעניין קודש לטמא במשא ובהיסט, כמו שעשו את בגדיו של אוכל התרומה מדרס לעניין קודש?
 
-ופושטים את השאלה ממקור תנאי: **נישמעינה מן הדא:** – נשמע (נלמד) אותה מזאת (הברייתא): **החותך שפופרת** (קנה חלול) **של** ה**קודש** – שמתקין ועושה אותה כלי כדי להשתמש בה לקודש**, החותכה והמטבילה - טעון טבילה** – האדם שחותך או מטביל את השפופרת טעון טבילה במקווה של ארבעים סאה מים אחרי שהוא חותך או מטביל אותה, מפני שנטמא ממנה (השפופרת טעונה טבילה כדין כלים הנגמרים בטהרה שצריכים טבילה לקודש, מפני שמחמירים בקודשים וחוששים שמא נטמאו ולא נתן דעתו עליהם (משנה חגיגה ג,ב). בירושלמי להלן ג,ב מובאת ברייתא זו בקשר לדין המשנה שכלים הנגמרים בטהרה צריכים טבילה לקודש, ומזה מוכח שהחותכה והמטבילה טעון טבילה אחרי שהוא חותך או מטביל אותה ולא לפני כן**.** - ויש להציע קושיה: **ניחא** – (הדבר) נוח, **חותכה** – הדין של מקרה זה מובן (החותך אותה טעון טבילה, כי אי אפשר שלא ייגע בה וייטמא ממנה כשהוא חותך אותה)**.** אבל **מטבילה** – הדין של מקרה זה אינו מובן, **- ויכרכינה בסיב ויטבילה!** – מדוע אמרו שהמטביל אותה טעון טבילה? והרי יכול הוא לכרוך אותה בסיב שאינו מקבל טומאה וחוצץ בינו ובינה, כדי שלא ייגע בה וייטמא ממנה כשהוא מטביל אותה! (אין סיב חוצץ בטבילה) - ויש לתרץ את הקושיה בהצעת אוקימתא: **אלא** (בירושלמי להלן ג,ב: '**אמר רבי אילא:**' (רבי אלעאי, אמורא ארץ ישראלי בדור השלישי), וכך צריך לומר כאן במקום 'אלא', וכן הגיה בגליונות הרש"ל. השיבוש נוצר כך: א' ר' לא אלא) **תיפתר** – תתפרש (הברייתא) (לאור נדירותו של הסגנון 'אלא תיפתר' מתעורר החשד שמא יסודו בטעות ("הטרמינולוגיה של הירושלמי", עמוד 609, הערה 291))**, בשחתכה על מנת להטבילה** – המטביל את השפופרת טעון טבילה אחרי שהוא מטביל אותה, ואינו יכול לכרוך אותה בסיב ולהטבילה, במקרה שהחותך חתכה על מנת להטבילה, שכיוון שכך, לא נזהר בטהרתה כשחתכה ויש לחשוש שנטמאה טומאה חמורה שמטמאת אדם אף שלא במגע, ולכן המטביל אינו יכול לכרוך אותה בסיב ולהטבילה, שאין הסיב מועיל אלא שלא ייטמא במגע. - הרי שלגבי קודש עשו כלי שנגמר בטהרה כמשכבו ומושבו של הזב שמטמאים אדם במשא ובהיסט. וכמו שכלי אף שהוא טהור לתרומה מטמא את האדם לקודש במשא ובהיסט, הוא הדין שאדם אף שהוא טהור לתרומה מטמא את הקודש במשא ובהיסט. הרי שעשו את גופו של אוכל תרומה כזב לגבי קודש. כך יש לפשוט את השאלה על גופו של אוכל תרומה לעניין קודש**.**
+ופושטים את השאלה ממקור תנאי: **נישמעינה מן הדא:** – נשמע (נלמד) אותה מזאת (הברייתא): **החותך שפופרת** (קנה חלול) **של** ה**קודש** – שמתקין ועושה אותה כלי כדי להשתמש בה לקודש**, החותכה והמטבילה - טעון טבילה** – האדם שחותך או מטביל את השפופרת טעון טבילה במקווה של ארבעים סאה מים אחרי שהוא חותך או מטביל אותה, מפני שנטמא ממנה (השפופרת טעונה טבילה כדין כלים הנגמרים בטהרה שצריכים טבילה לקודש, מפני שמחמירים בקודשים וחוששים שמא נטמאו ולא נתן דעתו עליהם (משנה חגיגה ג,ב). בירושלמי להלן ג,ב מובאת ברייתא זו בקשר לדין המשנה שכלים הנגמרים בטהרה צריכים טבילה לקודש, ומזה מוכח שהחותכה והמטבילה טעון טבילה אחרי שהוא חותך או מטביל אותה ולא לפני כן**.** - ויש להציע קושיה: **ניחא** – (הדבר) נוח, **חותכה** – הדין של מקרה זה מובן (החותך אותה טעון טבילה, כי אי אפשר שלא ייגע בה וייטמא ממנה כשהוא חותך אותה)**.** אבל **מטבילה** – הדין של מקרה זה אינו מובן, **- ויכרכינה בסיב ויטבילה!** – מדוע אמרו שהמטביל אותה טעון טבילה? והרי יכול הוא לכרוך אותה בסיב שאינו מקבל טומאה וחוצץ בינו ובינה, כדי שלא ייגע בה וייטמא ממנה כשהוא מטביל אותה! (אין סיב חוצץ בטבילה) - ויש לתרץ את הקושיה בהצעת אוקימתא: **אלא** (בירושלמי להלן ג,ב: '**אמר רבי אילא:**' (רבי אלעאי, אמורא ארץ ישראלי בדור השלישי), וכך צריך לומר כאן במקום 'אלא', וכן הגיה בגליונות הרש"ל. השיבוש נוצר כך: א' ר' לא > אלא) **תיפתר** – תתפרש (הברייתא) (לאור נדירותו של הסגנון 'אלא תיפתר' מתעורר החשד שמא יסודו בטעות ("הטרמינולוגיה של הירושלמי", עמוד 609, הערה 291))**, בשחתכה על מנת להטבילה** – המטביל את השפופרת טעון טבילה אחרי שהוא מטביל אותה, ואינו יכול לכרוך אותה בסיב ולהטבילה, במקרה שהחותך חתכה על מנת להטבילה, שכיוון שכך, לא נזהר בטהרתה כשחתכה ויש לחשוש שנטמאה טומאה חמורה שמטמאת אדם אף שלא במגע, ולכן המטביל אינו יכול לכרוך אותה בסיב ולהטבילה, שאין הסיב מועיל אלא שלא ייטמא במגע. - הרי שלגבי קודש עשו כלי שנגמר בטהרה כמשכבו ומושבו של הזב שמטמאים אדם במשא ובהיסט. וכמו שכלי אף שהוא טהור לתרומה מטמא את האדם לקודש במשא ובהיסט, הוא הדין שאדם אף שהוא טהור לתרומה מטמא את הקודש במשא ובהיסט. הרי שעשו את גופו של אוכל תרומה כזב לגבי קודש. כך יש לפשוט את השאלה על גופו של אוכל תרומה לעניין קודש**.**
 • • •
 בגדי קודש מדרס לחטאת (ראה במשנתנו).
 
@@ -5338,7 +5338,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 דברי רבי זעורה בירושלמי הם כדברי התוספתא. התוספתא מפרשת מה שאמר רבי מאיר במשנה כלים, שיש הבדל בין בית הצביעה לאחוריים לידיים הטמאות, ורבי זעורה מפרש את משנתנו על פי דברי רבי מאיר במשנה כלים.
 
 הלשון 'אי אפשר לומר... אי אפשר לומר... אמור מעתה...' נמצא בכמה מקומות בספרות התנאית (ראה למשל משנה ערכין ח,ז ותוספתא כלים (בבא מציעא) ה,ב ואהלות יג,ט).
-המילה 'אבל' בגרסה שלפנינו 'אבל איפשר לומר' היא אשגרה מהלשונות 'אי אפשר... אבל אפשר...' ו-'אפשר... אבל אי אפשר...' שנמצאים בכמה מקומות בספרות התנאית (ראה למשל משנה זבחים א,ד ונידה ו,א) אך משמעם שונה ממשמע הלשון כאן. ואפשר שהמילה 'אבל' בגרסה שלפנינו נוצרה בדרך של שיבוש כך: איפשר אי אפשר א' אפשר אבל איפשר.
+המילה 'אבל' בגרסה שלפנינו 'אבל איפשר לומר' היא אשגרה מהלשונות 'אי אפשר... אבל אפשר...' ו-'אפשר... אבל אי אפשר...' שנמצאים בכמה מקומות בספרות התנאית (ראה למשל משנה זבחים א,ד ונידה ו,א) אך משמעם שונה ממשמע הלשון כאן. ואפשר שהמילה 'אבל' בגרסה שלפנינו נוצרה בדרך של שיבוש כך: איפשר > אי אפשר > א' אפשר > אבל איפשר.
 
 'כן אנן קיימין' מתפרש כמו 'אמור מעתה' בלשון התנאים. ירושלמי חגיגה: 'כן אנן קיימין', לעומת המקבילה החלקית אך קרובה בתוספתא כלים: 'אמור מעתה' ("הטרמינולוגיה של הירושלמי", עמוד 297, הערה 333).
 

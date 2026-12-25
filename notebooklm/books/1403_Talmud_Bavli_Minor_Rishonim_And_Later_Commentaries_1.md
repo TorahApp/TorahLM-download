@@ -4393,7 +4393,7 @@ Chapter Thirteen deals with the prohibited labors of weaving and sewing, as well
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Shabbat,_Introduction%20to%20Shabbat/r/32](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Shabbat,_Introduction%20to%20Shabbat/r/32)
 
 
-סיום הדיון במלאכה זו**בפרק ארבעה עשר ״שמונה שרצים״** ובו דנים גם בכמה דברים שנאסרו מדברי חכמים משום גזירה ומשום שבות.
+סיום הדיון במלאכה זו **בפרק ארבעה עשר ״שמונה שרצים״** ובו דנים גם בכמה דברים שנאסרו מדברי חכמים משום גזירה ומשום שבות.
 
 
 Chapter Fourteen concludes the discussion of the creative labor of hunting and discusses additional actions prohibited by rabbinic decree.
@@ -4437,7 +4437,7 @@ Chapter Seventeen contains the primary analysis of the various categories of set
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Shabbat,_Introduction%20to%20Shabbat/r/36](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Shabbat,_Introduction%20to%20Shabbat/r/36)
 
 
-מתוך הדיון בדיני מוקצה באים לברר**בפרק שמונה עשר ״מפנין״** מה הם הדברים הנראים כמלאכה ובכל זאת הותרו מפני הצורך — אם משום צורך האורחים או צער בעלי־חיים או רפואת אדם.
+מתוך הדיון בדיני מוקצה באים לברר **בפרק שמונה עשר ״מפנין״** מה הם הדברים הנראים כמלאכה ובכל זאת הותרו מפני הצורך — אם משום צורך האורחים או צער בעלי־חיים או רפואת אדם.
 
 
 Chapter Eighteen deals with an issue that emerges from the analysis of the principle of set-aside. It elucidates actions that superficially resemble prohibited labors but are nonetheless permitted due to necessity engendered by the arrival of guests, the suffering of living creatures, or considerations of human health.
@@ -34572,7 +34572,7 @@ Chapter Four addresses oaths of testimony, specifically, how they are administer
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Shevuot,_Introduction%20to%20Shevuot/r/22](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Shevuot,_Introduction%20to%20Shevuot/r/22)
 
 
-**פרק חמישי**״שבועת הפקדון״ — מפרט את דיני שבועת הפקדון, חיובה וכפרתה.
+**פרק חמישי** ״שבועת הפקדון״ — מפרט את דיני שבועת הפקדון, חיובה וכפרתה.
 
 
 Chapter Five focuses on the oath of a deposit.
@@ -35945,7 +35945,7 @@ Chapter One discusses the prohibitions against economic interactions with gentil
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Avodah%20Zarah,_Introduction%20to%20Avodah%20Zarah/r/14](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Avodah%20Zarah,_Introduction%20to%20Avodah%20Zarah/r/14)
 
 
-**פרק שני**״אין מעמידין״ — דן באיסורים שונים ביחס אל הגוים, ובעיקר בשימוש במאכליהם, אלו מהם אסורים לחלוטין ואלו מותרים בהנאה ולא באכילה, ואלו המותרים לגמרי.
+**פרק שני** ״אין מעמידין״ — דן באיסורים שונים ביחס אל הגוים, ובעיקר בשימוש במאכליהם, אלו מהם אסורים לחלוטין ואלו מותרים בהנאה ולא באכילה, ואלו המותרים לגמרי.
 
 
 Chapter Two focuses on various types of interactions with gentiles, particularly in terms of using their food. It delineates which foods are forbidden entirely, which are foods that one may not consume but may derive benefit from, and which foods are completely permitted.
@@ -35956,7 +35956,7 @@ Chapter Two focuses on various types of interactions with gentiles, particularly
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Avodah%20Zarah,_Introduction%20to%20Avodah%20Zarah/r/15](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Avodah%20Zarah,_Introduction%20to%20Avodah%20Zarah/r/15)
 
 
-**פרק שלישי**״כל הצלמים״ — דן בפסילים ובצורות, בחפצים ובבתים הקשורים לעבודה זרה. אלו מהם אסורים איסור גמור בכל הנאה, ואלו מותרים בהנאה, וכיצד ניתן לבטל עבודה זרה.
+**פרק שלישי** ״כל הצלמים״ — דן בפסילים ובצורות, בחפצים ובבתים הקשורים לעבודה זרה. אלו מהם אסורים איסור גמור בכל הנאה, ואלו מותרים בהנאה, וכיצד ניתן לבטל עבודה זרה.
 
 
 In Chapter Three the tractate discusses the halakhot of idols, images, and related objects, as well as houses of worship and the degree to which they are prohibited or permitted. It also describes the methods of nullifying idol worship.
@@ -35967,7 +35967,7 @@ In Chapter Three the tractate discusses the halakhot of idols, images, and relat
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Avodah%20Zarah,_Introduction%20to%20Avodah%20Zarah/r/16](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Avodah%20Zarah,_Introduction%20to%20Avodah%20Zarah/r/16)
 
 
-**פרק רביעי**״רבי ישמעאל״ — ממשיך לדון בפרטי דיני עבודות זרות שונות וכדרכי ביטולן, וכן יש בו תחילת ביאור ודיון בדיני יין נסך.
+**פרק רביעי** ״רבי ישמעאל״ — ממשיך לדון בפרטי דיני עבודות זרות שונות וכדרכי ביטולן, וכן יש בו תחילת ביאור ודיון בדיני יין נסך.
 
 
 Chapter Four continues the analysis of various forms of idols and the methods of their nullification. It also begins the discussion on wine that was poured as a libation for idol worship.
@@ -35978,7 +35978,7 @@ Chapter Four continues the analysis of various forms of idols and the methods of
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Avodah%20Zarah,_Introduction%20to%20Avodah%20Zarah/r/17](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Avodah%20Zarah,_Introduction%20to%20Avodah%20Zarah/r/17)
 
 
-**פרק חמישי**״השוכר את הפועל״ — ממשיך לדון בדיני יין נסך, מתי אסור הוא לגמרי בכל הנאה, ומה הוא היין שיש לחשוש בו משום נסך. ומכאן לבירור כיצד מכשירים כלים לשימוש ישראל, בין אלה שנאסרו מחמת יין נסך, ובין אלה שנאסרו מחמת בישולי הגוים.
+**פרק חמישי** ״השוכר את הפועל״ — ממשיך לדון בדיני יין נסך, מתי אסור הוא לגמרי בכל הנאה, ומה הוא היין שיש לחשוש בו משום נסך. ומכאן לבירור כיצד מכשירים כלים לשימוש ישראל, בין אלה שנאסרו מחמת יין נסך, ובין אלה שנאסרו מחמת בישולי הגוים.
 
 
 Chapter Five continues with the topic of wine that was poured as a libation for idol worship. This chapter clarifies when it is entirely prohibited to derive benefit from the wine and when there is only a concern for the possibility that one may pour it as a libation. This leads into a discussion of how forbidden utensils may be rendered fit for use by a Jew. This issue involves both utensils that are forbidden because of their absorption of wine that was poured as a libation for idol worship, and those forbidden due to food cooked by gentiles.
@@ -37038,7 +37038,7 @@ Chapter One discusses the matter of the bull brought as a communal sin-offering.
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Horayot,_Introduction%20to%20Horayot/r/14](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Horayot,_Introduction%20to%20Horayot/r/14)
 
 
-**פרק שני**״הורה כהן משיח״ — מבאר את דיני השגגה של הכהן המשיח ושל מלך ישראל (״נשיא״). ואף משלים את הגדרת השעה שחייבים עליה קרבן.
+**פרק שני** ״הורה כהן משיח״ — מבאר את דיני השגגה של הכהן המשיח ושל מלך ישראל (״נשיא״). ואף משלים את הגדרת השעה שחייבים עליה קרבן.
 
 
 Chapter Two addresses the halakhot of unwitting transgressions performed by an anointed priest or the Nasi, i.e., the king. The discussion of the definition of an unwitting transgression for which one is liable to bring an offering continues in this chapter as well.
@@ -37049,7 +37049,7 @@ Chapter Two addresses the halakhot of unwitting transgressions performed by an a
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Horayot,_Introduction%20to%20Horayot/r/15](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Horayot,_Introduction%20to%20Horayot/r/15)
 
 
-**פרק שלישי**״כהן משיח״ — עוסק בהגדרה מי הוא הכהן הקרוי ״כהן משיח״ ומי הוא הקרוי ״נשיא״, ומתי חייבים אלה בקרבנות המיוחדים. ומכאן מתרחב ומגדיר הבדלים בהלכה לגבי מעלה וקדימה של אנשים שונים בעם ישראל בכללו.
+**פרק שלישי** ״כהן משיח״ — עוסק בהגדרה מי הוא הכהן הקרוי ״כהן משיח״ ומי הוא הקרוי ״נשיא״, ומתי חייבים אלה בקרבנות המיוחדים. ומכאן מתרחב ומגדיר הבדלים בהלכה לגבי מעלה וקדימה של אנשים שונים בעם ישראל בכללו.
 
 
 In Chapter Three the Gemara examines the following issues: Who is the priest known as the anointed priest, and to whom does the Torah refer with the term Nasi? In what circumstances are these two individuals liable to bring their unique offerings? The discussion expands to include the halakhic differences with regard to the status and precedence of various members of the Jewish people.

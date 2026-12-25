@@ -81,7 +81,7 @@ Your fathers, where are they? and the prophets, do they live for ever?
 [https://torahapp.org/share/book/Zechariah/r/1:6](https://torahapp.org/share/book/Zechariah/r/1:6)
 
 
-אַ֣ךְ**׀** דְּבָרַ֣י וְחֻקַּ֗י אֲשֶׁ֤ר צִוִּ֙יתִי֙ אֶת־עֲבָדַ֣י הַנְּבִיאִ֔ים הֲל֥וֹא הִשִּׂ֖יגוּ אֲבֹתֵיכֶ֑ם וַיָּשׁ֣וּבוּ וַיֹּאמְר֗וּ כַּאֲשֶׁ֨ר זָמַ֜ם יְהֹוָ֤ה צְבָאוֹת֙ לַעֲשׂ֣וֹת לָ֔נוּ כִּדְרָכֵ֙ינוּ֙ וּכְמַ֣עֲלָלֵ֔ינוּ כֵּ֖ן עָשָׂ֥ה אִתָּֽנוּ׃{פ}
+אַ֣ךְ **׀** דְּבָרַ֣י וְחֻקַּ֗י אֲשֶׁ֤ר צִוִּ֙יתִי֙ אֶת־עֲבָדַ֣י הַנְּבִיאִ֔ים הֲל֥וֹא הִשִּׂ֖יגוּ אֲבֹתֵיכֶ֑ם וַיָּשׁ֣וּבוּ וַיֹּאמְר֗וּ כַּאֲשֶׁ֨ר זָמַ֜ם יְהֹוָ֤ה צְבָאוֹת֙ לַעֲשׂ֣וֹת לָ֔נוּ כִּדְרָכֵ֙ינוּ֙ וּכְמַ֣עֲלָלֵ֔ינוּ כֵּ֖ן עָשָׂ֥ה אִתָּֽנוּ׃ {פ}
 
 
 But my words and my statutes, which I commanded my servants the prophets, did they not overtake your fathers? so that they repented and said, As the Lord of hosts intended to do to us, according to our ways, and according to our doings, so has he dealt with us.
@@ -103,7 +103,7 @@ On the twenty fourth day of the eleventh month, which is the month Shevat, in th
 [https://torahapp.org/share/book/Zechariah/r/1:8](https://torahapp.org/share/book/Zechariah/r/1:8)
 
 
-רָאִ֣יתִי**׀** הַלַּ֗יְלָה וְהִנֵּה־אִישׁ֙ רֹכֵב֙ עַל־ס֣וּס אָדֹ֔ם וְה֣וּא עֹמֵ֔ד בֵּ֥ין הַהֲדַסִּ֖ים אֲשֶׁ֣ר בַּמְּצֻלָ֑ה וְאַחֲרָיו֙ סוּסִ֣ים אֲדֻמִּ֔ים שְׂרֻקִּ֖ים וּלְבָנִֽים׃
+רָאִ֣יתִי **׀** הַלַּ֗יְלָה וְהִנֵּה־אִישׁ֙ רֹכֵב֙ עַל־ס֣וּס אָדֹ֔ם וְה֣וּא עֹמֵ֔ד בֵּ֥ין הַהֲדַסִּ֖ים אֲשֶׁ֣ר בַּמְּצֻלָ֑ה וְאַחֲרָיו֙ סוּסִ֣ים אֲדֻמִּ֔ים שְׂרֻקִּ֖ים וּלְבָנִֽים׃
 
 
 saying, I saw in the night, and behold a man riding upon a red horse, and he stood among the myrtle bushes that were in the glen; and behind him were there red horses, sorrel, and white.
@@ -202,7 +202,7 @@ Therefore thus says the Lord; I have returned to Yerushalayim with mercies: my h
 [https://torahapp.org/share/book/Zechariah/r/1:17](https://torahapp.org/share/book/Zechariah/r/1:17)
 
 
-ע֣וֹד**׀** קְרָ֣א לֵאמֹ֗ר כֹּ֤ה אָמַר֙ יְהֹוָ֣ה צְבָא֔וֹת ע֛וֹד תְּפוּצֶ֥נָה עָרַ֖י מִטּ֑וֹב וְנִחַ֨ם יְהֹוָ֥ה עוֹד֙ אֶת־צִיּ֔וֹן וּבָחַ֥ר ע֖וֹד בִּירוּשָׁלָֽ͏ִם׃{פ}
+ע֣וֹד **׀** קְרָ֣א לֵאמֹ֗ר כֹּ֤ה אָמַר֙ יְהֹוָ֣ה צְבָא֔וֹת ע֛וֹד תְּפוּצֶ֥נָה עָרַ֖י מִטּ֑וֹב וְנִחַ֨ם יְהֹוָ֥ה עוֹד֙ אֶת־צִיּ֔וֹן וּבָחַ֥ר ע֖וֹד בִּירוּשָׁלָֽ͏ִם׃ {פ}
 
 
 Proclaim further, saying, Thus says the Lord of hosts; My cities shall again overflow with prosperity; and the Lord shall yet comfort Żiyyon, and shall yet choose Yerushalayim.
@@ -227,7 +227,7 @@ Then I lifted up my eyes, and saw, and behold four horns.
 [https://torahapp.org/share/book/Zechariah/r/2:2](https://torahapp.org/share/book/Zechariah/r/2:2)
 
 
-וָאֹמַ֗ר אֶל־הַמַּלְאָ֛ךְ הַדֹּבֵ֥ר בִּ֖י מָה־אֵ֑לֶּה וַיֹּ֣אמֶר אֵלַ֔י אֵ֤לֶּה הַקְּרָנוֹת֙ אֲשֶׁ֣ר זֵר֣וּ אֶת־יְהוּדָ֔ה אֶת־יִשְׂרָאֵ֖ל וִירוּשָׁלָֽ͏ִם׃{פ}
+וָאֹמַ֗ר אֶל־הַמַּלְאָ֛ךְ הַדֹּבֵ֥ר בִּ֖י מָה־אֵ֑לֶּה וַיֹּ֣אמֶר אֵלַ֔י אֵ֤לֶּה הַקְּרָנוֹת֙ אֲשֶׁ֣ר זֵר֣וּ אֶת־יְהוּדָ֔ה אֶת־יִשְׂרָאֵ֖ל וִירוּשָׁלָֽ͏ִם׃ {פ}
 
 
 And I said to the angel that talked with me, What are these? And he answered me, These are the horns which have scattered Yehuda, Yisra᾽el, and Yerushalayim.
@@ -249,7 +249,7 @@ And the Lord showed me four craftsmen.
 [https://torahapp.org/share/book/Zechariah/r/2:4](https://torahapp.org/share/book/Zechariah/r/2:4)
 
 
-וָאֹמַ֕ר מָ֛ה אֵ֥לֶּה בָאִ֖ים לַֽעֲשׂ֑וֹת וַיֹּ֣אמֶר לֵאמֹ֗ר אֵ֣לֶּה הַקְּרָנ֞וֹת אֲשֶׁר־זֵ֣רוּ אֶת־יְהוּדָ֗ה כְּפִי־אִישׁ֙ לֹא־נָשָׂ֣א רֹאשׁ֔וֹ וַיָּבֹ֤אוּ אֵ֙לֶּה֙ לְהַחֲרִ֣יד אֹתָ֔ם לְיַדּ֞וֹת אֶת־קַרְנ֣וֹת הַגּוֹיִ֗ם הַנֹּשְׂאִ֥ים קֶ֛רֶן אֶל־אֶ֥רֶץ יְהוּדָ֖ה לְזָרוֹתָֽהּ׃{ס}
+וָאֹמַ֕ר מָ֛ה אֵ֥לֶּה בָאִ֖ים לַֽעֲשׂ֑וֹת וַיֹּ֣אמֶר לֵאמֹ֗ר אֵ֣לֶּה הַקְּרָנ֞וֹת אֲשֶׁר־זֵ֣רוּ אֶת־יְהוּדָ֗ה כְּפִי־אִישׁ֙ לֹא־נָשָׂ֣א רֹאשׁ֔וֹ וַיָּבֹ֤אוּ אֵ֙לֶּה֙ לְהַחֲרִ֣יד אֹתָ֔ם לְיַדּ֞וֹת אֶת־קַרְנ֣וֹת הַגּוֹיִ֗ם הַנֹּשְׂאִ֥ים קֶ֛רֶן אֶל־אֶ֥רֶץ יְהוּדָ֖ה לְזָרוֹתָֽהּ׃ {ס}
 
 
 Then said I, What are they coming to do? And he spoke, saying, Those were the horns which scattered Yehuda, so that no man could lift up his head: but these are come to terrify them, to cast out the horns of the nations, which lifted up their horn over the land of Yehuda to scatter it.
@@ -304,7 +304,7 @@ and he said to him, Run, speak to this young man, saying, Yerushalayim shall be 
 [https://torahapp.org/share/book/Zechariah/r/2:9](https://torahapp.org/share/book/Zechariah/r/2:9)
 
 
-וַאֲנִ֤י אֶֽהְיֶה־לָּהּ֙ נְאֻם־יְהֹוָ֔ה ח֥וֹמַת אֵ֖שׁ סָבִ֑יב וּלְכָב֖וֹד אֶהְיֶ֥ה בְתוֹכָֽהּ׃{פ}
+וַאֲנִ֤י אֶֽהְיֶה־לָּהּ֙ נְאֻם־יְהֹוָ֔ה ח֥וֹמַת אֵ֖שׁ סָבִ֑יב וּלְכָב֖וֹד אֶהְיֶ֥ה בְתוֹכָֽהּ׃ {פ}
 
 
 for I, says the Lord, will be to her a wall of fire round about, and will be the glory in the midst of her.
@@ -326,7 +326,7 @@ Ho, ho, flee then from the land of the north, says the Lord: for I have spread y
 [https://torahapp.org/share/book/Zechariah/r/2:11](https://torahapp.org/share/book/Zechariah/r/2:11)
 
 
-ה֥וֹי צִיּ֖וֹן הִמָּלְטִ֑י יוֹשֶׁ֖בֶת בַּת־בָּבֶֽל׃{פ}
+ה֥וֹי צִיּ֖וֹן הִמָּלְטִ֑י יוֹשֶׁ֖בֶת בַּת־בָּבֶֽל׃ {פ}
 
 
 Escape, O Żiyyon, that dwellest with the daughter of Bavel.
@@ -348,7 +348,7 @@ For thus says the Lord of hosts – (because of his honour he sent me to the nat
 [https://torahapp.org/share/book/Zechariah/r/2:13](https://torahapp.org/share/book/Zechariah/r/2:13)
 
 
-כִּ֠י הִנְנִ֨י מֵנִ֤יף אֶת־יָדִי֙ עֲלֵיהֶ֔ם וְהָי֥וּ שָׁלָ֖ל לְעַבְדֵיהֶ֑ם וִֽידַעְתֶּ֕ם כִּֽי־יְהֹוָ֥ה צְבָא֖וֹת שְׁלָחָֽנִי׃{ס}
+כִּ֠י הִנְנִ֨י מֵנִ֤יף אֶת־יָדִי֙ עֲלֵיהֶ֔ם וְהָי֥וּ שָׁלָ֖ל לְעַבְדֵיהֶ֑ם וִֽידַעְתֶּ֕ם כִּֽי־יְהֹוָ֥ה צְבָא֖וֹת שְׁלָחָֽנִי׃ {ס}
 
 
 For behold, I will shake my hand over them, and they shall be a spoil to those who served them. And you shall know that the Lord of hosts has sent me.
@@ -392,7 +392,7 @@ And the Lord shall inherit Yehuda as his portion in the holy land, and shall cho
 [https://torahapp.org/share/book/Zechariah/r/2:17](https://torahapp.org/share/book/Zechariah/r/2:17)
 
 
-הַ֥ס כׇּל־בָּשָׂ֖ר מִפְּנֵ֣י יְהֹוָ֑ה כִּ֥י נֵע֖וֹר מִמְּע֥וֹן קׇדְשֽׁוֹ׃{פ}
+הַ֥ס כׇּל־בָּשָׂ֖ר מִפְּנֵ֣י יְהֹוָ֑ה כִּ֥י נֵע֖וֹר מִמְּע֥וֹן קׇדְשֽׁוֹ׃ {פ}
 
 
 Be silent, all flesh, before the Lord: for he has roused himself out of his holy habitation.
@@ -483,7 +483,7 @@ Thus says the Lord of hosts; If thou wilt walk in my ways, and if thou wilt keep
 [https://torahapp.org/share/book/Zechariah/r/3:8](https://torahapp.org/share/book/Zechariah/r/3:8)
 
 
-שְֽׁמַֽע־נָ֞א יְהוֹשֻׁ֣עַ**׀** הַכֹּהֵ֣ן הַגָּד֗וֹל אַתָּה֙ וְרֵעֶ֙יךָ֙ הַיֹּשְׁבִ֣ים לְפָנֶ֔יךָ כִּֽי־אַנְשֵׁ֥י מוֹפֵ֖ת הֵ֑מָּה כִּֽי־הִנְנִ֥י מֵבִ֛יא אֶת־עַבְדִּ֖י צֶֽמַח׃
+שְֽׁמַֽע־נָ֞א יְהוֹשֻׁ֣עַ **׀** הַכֹּהֵ֣ן הַגָּד֗וֹל אַתָּה֙ וְרֵעֶ֙יךָ֙ הַיֹּשְׁבִ֣ים לְפָנֶ֔יךָ כִּֽי־אַנְשֵׁ֥י מוֹפֵ֖ת הֵ֑מָּה כִּֽי־הִנְנִ֥י מֵבִ֛יא אֶת־עַבְדִּ֖י צֶֽמַח׃
 
 
 Hear now, O Yehoshua the high priest, thou, and thy fellows who sit before thee: for they are men of good omen: for, behold, I will bring my servant Żemaĥ.
@@ -494,7 +494,7 @@ Hear now, O Yehoshua the high priest, thou, and thy fellows who sit before thee:
 [https://torahapp.org/share/book/Zechariah/r/3:9](https://torahapp.org/share/book/Zechariah/r/3:9)
 
 
-כִּ֣י**׀** הִנֵּ֣ה הָאֶ֗בֶן אֲשֶׁ֤ר נָתַ֙תִּי֙ לִפְנֵ֣י יְהוֹשֻׁ֔עַ עַל־אֶ֥בֶן אַחַ֖ת שִׁבְעָ֣ה עֵינָ֑יִם הִנְנִ֧י מְפַתֵּ֣חַ פִּתֻּחָ֗הּ נְאֻם֙ יְהֹוָ֣ה צְבָא֔וֹת וּמַשְׁתִּ֛י אֶת־עֲוֺ֥ן הָאָֽרֶץ־הַהִ֖יא בְּי֥וֹם אֶחָֽד׃
+כִּ֣י **׀** הִנֵּ֣ה הָאֶ֗בֶן אֲשֶׁ֤ר נָתַ֙תִּי֙ לִפְנֵ֣י יְהוֹשֻׁ֔עַ עַל־אֶ֥בֶן אַחַ֖ת שִׁבְעָ֣ה עֵינָ֑יִם הִנְנִ֧י מְפַתֵּ֣חַ פִּתֻּחָ֗הּ נְאֻם֙ יְהֹוָ֣ה צְבָא֔וֹת וּמַשְׁתִּ֛י אֶת־עֲוֺ֥ן הָאָֽרֶץ־הַהִ֖יא בְּי֥וֹם אֶחָֽד׃
 
 
 For behold the stone that I have laid before Yehoshua; upon one stone are seven facets: behold, I will engrave its inscription, says the Lord of hosts, and I will remove the iniquity of that land in one day.
@@ -530,7 +530,7 @@ And the angel that talked with me came back, and waked me, as a man that is wake
 [https://torahapp.org/share/book/Zechariah/r/4:2](https://torahapp.org/share/book/Zechariah/r/4:2)
 
 
-וַיֹּ֣אמֶר אֵלַ֔י מָ֥ה אַתָּ֖ה רֹאֶ֑ה (ויאמר) [וָאֹמַ֡ר] רָאִ֣יתִי׀וְהִנֵּ֣ה מְנוֹרַת֩ זָהָ֨ב כֻּלָּ֜הּ וְגֻלָּ֣הּ עַל־רֹאשָׁ֗הּ וְשִׁבְעָ֤ה נֵרֹתֶ֙יהָ֙ עָלֶ֔יהָ שִׁבְעָ֤ה וְשִׁבְעָה֙ מֽוּצָק֔וֹת לַנֵּר֖וֹת אֲשֶׁ֥ר עַל־רֹאשָֽׁהּ׃
+וַיֹּ֣אמֶר אֵלַ֔י מָ֥ה אַתָּ֖ה רֹאֶ֑ה (ויאמר) [וָאֹמַ֡ר] רָאִ֣יתִי ׀ וְהִנֵּ֣ה מְנוֹרַת֩ זָהָ֨ב כֻּלָּ֜הּ וְגֻלָּ֣הּ עַל־רֹאשָׁ֗הּ וְשִׁבְעָ֤ה נֵרֹתֶ֙יהָ֙ עָלֶ֔יהָ שִׁבְעָ֤ה וְשִׁבְעָה֙ מֽוּצָק֔וֹת לַנֵּר֖וֹת אֲשֶׁ֥ר עַל־רֹאשָֽׁהּ׃
 
 
 And he said to me, What seest thou? And I said, I have looked, and behold a candlestick all of gold, with a bowl upon the top of it, and seven lamps to it, and seven pipes to the seven lamps, which were upon the top of it:
@@ -585,7 +585,7 @@ Then he answered and spoke to me, saying, This is the word of the Lord to Zerubb
 [https://torahapp.org/share/book/Zechariah/r/4:7](https://torahapp.org/share/book/Zechariah/r/4:7)
 
 
-מִֽי־אַתָּ֧ה הַֽר־הַגָּד֛וֹל לִפְנֵ֥י זְרֻבָּבֶ֖ל לְמִישֹׁ֑ר וְהוֹצִיא֙ אֶת־הָאֶ֣בֶן הָרֹאשָׁ֔הֿ תְּשֻׁא֕וֹת חֵ֥ן חֵ֖ן לָֽהּ׃{פ}
+מִֽי־אַתָּ֧ה הַֽר־הַגָּד֛וֹל לִפְנֵ֥י זְרֻבָּבֶ֖ל לְמִישֹׁ֑ר וְהוֹצִיא֙ אֶת־הָאֶ֣בֶן הָרֹאשָׁ֔הֿ תְּשֻׁא֕וֹת חֵ֥ן חֵ֖ן לָֽהּ׃ {פ}
 
 
 Who art thou, O great mountain? before Zerubbavel become a plain! and he shall produce the headstone of it, amid shoutings of, Grace, grace to it.
@@ -753,7 +753,7 @@ And behold, the leaden cover was lifted; and there was a woman sitting in the mi
 [https://torahapp.org/share/book/Zechariah/r/5:8](https://torahapp.org/share/book/Zechariah/r/5:8)
 
 
-וַיֹּ֙אמֶר֙ זֹ֣את הָרִשְׁעָ֔ה וַיַּשְׁלֵ֥ךְ אֹתָ֖הּ אֶל־תּ֣וֹךְ הָֽאֵיפָ֑ה וַיַּשְׁלֵ֛ךְ אֶת־אֶ֥בֶן הָעוֹפֶ֖רֶת אֶל־פִּֽיהָ׃{ס}
+וַיֹּ֙אמֶר֙ זֹ֣את הָרִשְׁעָ֔ה וַיַּשְׁלֵ֥ךְ אֹתָ֖הּ אֶל־תּ֣וֹךְ הָֽאֵיפָ֑ה וַיַּשְׁלֵ֛ךְ אֶת־אֶ֥בֶן הָעוֹפֶ֖רֶת אֶל־פִּֽיהָ׃ {ס}
 
 
 And he said, This is Wickedness. And he cast her into the midst of the efa measure; and he cast the lead cover over the mouth of it.
@@ -786,7 +786,7 @@ Then I said to the angel that talked with me, Where are they taking the efa?
 [https://torahapp.org/share/book/Zechariah/r/5:11](https://torahapp.org/share/book/Zechariah/r/5:11)
 
 
-וַיֹּ֣אמֶר אֵלַ֔י לִבְנֽוֹת־לָ֥הֿ בַ֖יִת בְּאֶ֣רֶץ שִׁנְעָ֑ר וְהוּכַ֛ן וְהֻנִּ֥יחָה שָּׁ֖ם עַל־מְכֻנָתָֽהּ׃{פ}
+וַיֹּ֣אמֶר אֵלַ֔י לִבְנֽוֹת־לָ֥הֿ בַ֖יִת בְּאֶ֣רֶץ שִׁנְעָ֑ר וְהוּכַ֛ן וְהֻנִּ֥יחָה שָּׁ֖ם עַל־מְכֻנָתָֽהּ׃ {פ}
 
 
 And he said to me, To build with it a house in the land of Shin῾ar: and when it is prepared, they will set it down there upon its base.
@@ -877,7 +877,7 @@ And the bay horses went out, and sought to go that they might walk to and fro th
 [https://torahapp.org/share/book/Zechariah/r/6:8](https://torahapp.org/share/book/Zechariah/r/6:8)
 
 
-וַיַּזְעֵ֣ק אֹתִ֔י וַיְדַבֵּ֥ר אֵלַ֖י לֵאמֹ֑ר רְאֵ֗ה הַיּֽוֹצְאִים֙ אֶל־אֶ֣רֶץ צָפ֔וֹן הֵנִ֥יחוּ אֶת־רוּחִ֖י בְּאֶ֥רֶץ צָפֽוֹן׃{פ}
+וַיַּזְעֵ֣ק אֹתִ֔י וַיְדַבֵּ֥ר אֵלַ֖י לֵאמֹ֑ר רְאֵ֗ה הַיּֽוֹצְאִים֙ אֶל־אֶ֣רֶץ צָפ֔וֹן הֵנִ֥יחוּ אֶת־רוּחִ֖י בְּאֶ֥רֶץ צָפֽוֹן׃ {פ}
 
 
 Then he cried upon me, and spoke to me, saying, Behold, these that go towards the north country have relieved my spirit in the north country.
@@ -954,7 +954,7 @@ But the crowns shall remain for a memorial to Helem, and to Toviyya, and to Yeda
 [https://torahapp.org/share/book/Zechariah/r/6:15](https://torahapp.org/share/book/Zechariah/r/6:15)
 
 
-וּרְחוֹקִ֣ים**׀** יָבֹ֗אוּ וּבָנוּ֙ בְּהֵיכַ֣ל יְהֹוָ֔ה וִידַעְתֶּ֕ם כִּֽי־יְהֹוָ֥ה צְבָא֖וֹת שְׁלָחַ֣נִי אֲלֵיכֶ֑ם וְהָיָה֙ אִם־שָׁמ֣וֹעַ תִּשְׁמְע֔וּן בְּק֖וֹל יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃{פ}
+וּרְחוֹקִ֣ים **׀** יָבֹ֗אוּ וּבָנוּ֙ בְּהֵיכַ֣ל יְהֹוָ֔ה וִידַעְתֶּ֕ם כִּֽי־יְהֹוָ֥ה צְבָא֖וֹת שְׁלָחַ֣נִי אֲלֵיכֶ֑ם וְהָיָה֙ אִם־שָׁמ֣וֹעַ תִּשְׁמְע֔וּן בְּק֖וֹל יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃ {פ}
 
 
 And they that are far off shall come and build in the temple of the Lord, and you shall know that the Lord of Hosts has sent me to you. And this shall come to pass, if you diligently obey the voice of the 
@@ -991,7 +991,7 @@ when Bet-el, Shar᾽eżer, and Regem-melekh, and his men had sent to entreat the
 [https://torahapp.org/share/book/Zechariah/r/7:3](https://torahapp.org/share/book/Zechariah/r/7:3)
 
 
-לֵאמֹ֗ר אֶל־הַכֹּֽהֲנִים֙ אֲשֶׁר֙ לְבֵית־יְהֹוָ֣ה צְבָא֔וֹת וְאֶל־הַנְּבִיאִ֖ים לֵאמֹ֑ר הַֽאֶבְכֶּה֙ בַּחֹ֣דֶשׁ הַחֲמִשִׁ֔י הִנָּזֵ֕ר כַּאֲשֶׁ֣ר עָשִׂ֔יתִי זֶ֖ה כַּמֶּ֥ה שָׁנִֽים׃{ס}
+לֵאמֹ֗ר אֶל־הַכֹּֽהֲנִים֙ אֲשֶׁר֙ לְבֵית־יְהֹוָ֣ה צְבָא֔וֹת וְאֶל־הַנְּבִיאִ֖ים לֵאמֹ֑ר הַֽאֶבְכֶּה֙ בַּחֹ֣דֶשׁ הַחֲמִשִׁ֔י הִנָּזֵ֕ר כַּאֲשֶׁ֣ר עָשִׂ֔יתִי זֶ֖ה כַּמֶּ֥ה שָׁנִֽים׃ {ס}
 
 
 and to speak to the priests who were in the house of the Lord of hosts, and to the prophets, saying, Should I weep in the fifth month, separating myself, as I have done these so many years?
@@ -1035,7 +1035,7 @@ And when you did eat, and when you did drink, did you not eat for yourselves, an
 [https://torahapp.org/share/book/Zechariah/r/7:7](https://torahapp.org/share/book/Zechariah/r/7:7)
 
 
-הֲל֣וֹא אֶת־הַדְּבָרִ֗ים אֲשֶׁ֨ר קָרָ֤א יְהֹוָה֙ בְּיַד֙ הַנְּבִיאִ֣ים הָרִֽאשֹׁנִ֔ים בִּהְי֤וֹת יְרוּשָׁלַ֙͏ִם֙ יֹשֶׁ֣בֶת וּשְׁלֵוָ֔ה וְעָרֶ֖יהָ סְבִיבֹתֶ֑יהָ וְהַנֶּ֥גֶב וְהַשְּׁפֵלָ֖ה יֹשֵֽׁב׃{פ}
+הֲל֣וֹא אֶת־הַדְּבָרִ֗ים אֲשֶׁ֨ר קָרָ֤א יְהֹוָה֙ בְּיַד֙ הַנְּבִיאִ֣ים הָרִֽאשֹׁנִ֔ים בִּהְי֤וֹת יְרוּשָׁלַ֙͏ִם֙ יֹשֶׁ֣בֶת וּשְׁלֵוָ֔ה וְעָרֶ֖יהָ סְבִיבֹתֶ֑יהָ וְהַנֶּ֥גֶב וְהַשְּׁפֵלָ֖ה יֹשֵֽׁב׃ {פ}
 
 
 Should you not hear the words which the Lord has proclaimed by the former prophets, when Yerushalayim was inhabited and in prosperity, and its cities round about her, when the Negev and the coastal plain were inhabited?
@@ -1113,7 +1113,7 @@ And so, when he cried, and they would not hear, the Lord of hosts said: So shall
 [https://torahapp.org/share/book/Zechariah/r/7:14](https://torahapp.org/share/book/Zechariah/r/7:14)
 
 
-וְאֵ֣סָעֲרֵ֗ם עַ֤ל כׇּל־הַגּוֹיִם֙ אֲשֶׁ֣ר לֹֽא־יְדָע֔וּם וְהָאָ֙רֶץ֙ נָשַׁ֣מָּה אַֽחֲרֵיהֶ֔ם מֵֽעֹבֵ֖ר וּמִשָּׁ֑ב וַיָּשִׂ֥ימוּ אֶֽרֶץ־חֶמְדָּ֖ה לְשַׁמָּֽה׃{פ}
+וְאֵ֣סָעֲרֵ֗ם עַ֤ל כׇּל־הַגּוֹיִם֙ אֲשֶׁ֣ר לֹֽא־יְדָע֔וּם וְהָאָ֙רֶץ֙ נָשַׁ֣מָּה אַֽחֲרֵיהֶ֔ם מֵֽעֹבֵ֖ר וּמִשָּׁ֑ב וַיָּשִׂ֥ימוּ אֶֽרֶץ־חֶמְדָּ֖ה לְשַׁמָּֽה׃ {פ}
 
 
 but I will scatter them with a storm wind among all the nations whom they know not; and the land shall be desolate after them, so that no man shall pass by or return. Thus they made the pleasant land a desolation.
@@ -1172,7 +1172,7 @@ Thus says the Lord of hosts; Old men and old women shall yet again dwell in the 
 [https://torahapp.org/share/book/Zechariah/r/8:5](https://torahapp.org/share/book/Zechariah/r/8:5)
 
 
-וּרְחֹב֤וֹת הָעִיר֙ יִמָּ֣לְא֔וּ יְלָדִ֖ים וִֽילָד֑וֹת מְשַׂחֲקִ֖ים בִּרְחֹֽבֹתֶֽיהָ׃{פ}
+וּרְחֹב֤וֹת הָעִיר֙ יִמָּ֣לְא֔וּ יְלָדִ֖ים וִֽילָד֑וֹת מְשַׂחֲקִ֖ים בִּרְחֹֽבֹתֶֽיהָ׃ {פ}
 
 
 And the streets of the city shall be full of boys and girls playing in its streets.
@@ -1183,7 +1183,7 @@ And the streets of the city shall be full of boys and girls playing in its stree
 [https://torahapp.org/share/book/Zechariah/r/8:6](https://torahapp.org/share/book/Zechariah/r/8:6)
 
 
-כֹּ֤ה אָמַר֙ יְהֹוָ֣ה צְבָא֔וֹת כִּ֣י יִפָּלֵ֗א בְּעֵינֵי֙ שְׁאֵרִית֙ הָעָ֣ם הַזֶּ֔ה בַּיָּמִ֖ים הָהֵ֑ם גַּם־בְּעֵינַי֙ יִפָּלֵ֔א נְאֻ֖ם יְהֹוָ֥ה צְבָאֽוֹת׃{פ}
+כֹּ֤ה אָמַר֙ יְהֹוָ֣ה צְבָא֔וֹת כִּ֣י יִפָּלֵ֗א בְּעֵינֵי֙ שְׁאֵרִית֙ הָעָ֣ם הַזֶּ֔ה בַּיָּמִ֖ים הָהֵ֑ם גַּם־בְּעֵינַי֙ יִפָּלֵ֔א נְאֻ֖ם יְהֹוָ֥ה צְבָאֽוֹת׃ {פ}
 
 
 Thus says the Lord of hosts; If it be marvellous in the eyes of the remnant of this people in these days, it will also be marvellous in my eyes, says the 
@@ -1206,7 +1206,7 @@ Thus says the Lord of hosts; Behold, I will save my people from the east country
 [https://torahapp.org/share/book/Zechariah/r/8:8](https://torahapp.org/share/book/Zechariah/r/8:8)
 
 
-וְהֵבֵאתִ֣י אֹתָ֔ם וְשָׁכְנ֖וּ בְּת֣וֹךְ יְרוּשָׁלָ֑͏ִם וְהָיוּ־לִ֣י לְעָ֗ם וַֽאֲנִי֙ אֶהְיֶ֤ה לָהֶם֙ לֵֽאלֹהִ֔ים בֶּאֱמֶ֖ת וּבִצְדָקָֽה׃{פ}
+וְהֵבֵאתִ֣י אֹתָ֔ם וְשָׁכְנ֖וּ בְּת֣וֹךְ יְרוּשָׁלָ֑͏ִם וְהָיוּ־לִ֣י לְעָ֗ם וַֽאֲנִי֙ אֶהְיֶ֤ה לָהֶם֙ לֵֽאלֹהִ֔ים בֶּאֱמֶ֖ת וּבִצְדָקָֽה׃ {פ}
 
 
 and I will bring them in, and they will dwell in the midst of Yerushalayim: and they will be my people, and I will be their God, in truth and in righteousness.
@@ -1262,7 +1262,7 @@ For there shall be the seed of peace; the vine shall give her fruit, and the gro
 [https://torahapp.org/share/book/Zechariah/r/8:13](https://torahapp.org/share/book/Zechariah/r/8:13)
 
 
-וְהָיָ֡ה כַּאֲשֶׁר֩ הֱיִיתֶ֨ם קְלָלָ֜ה בַּגּוֹיִ֗ם בֵּ֤ית יְהוּדָה֙ וּבֵ֣ית יִשְׂרָאֵ֔ל כֵּ֚ן אוֹשִׁ֣יעַ אֶתְכֶ֔ם וִהְיִיתֶ֖ם בְּרָכָ֑ה אַל־תִּירָ֖אוּ תֶּחֱזַ֥קְנָה יְדֵיכֶֽם׃{ס}
+וְהָיָ֡ה כַּאֲשֶׁר֩ הֱיִיתֶ֨ם קְלָלָ֜ה בַּגּוֹיִ֗ם בֵּ֤ית יְהוּדָה֙ וּבֵ֣ית יִשְׂרָאֵ֔ל כֵּ֚ן אוֹשִׁ֣יעַ אֶתְכֶ֔ם וִהְיִיתֶ֖ם בְּרָכָ֑ה אַל־תִּירָ֖אוּ תֶּחֱזַ֥קְנָה יְדֵיכֶֽם׃ {ס}
 
 
 And it shall come to pass, that as you were a curse among the nations, O house of Yehuda, and house of Yisra᾽el; so will I save you, and you shall be a blessing: fear not, but let your hands be strong.
@@ -1306,7 +1306,7 @@ These are the things that you shall do; Speak every man the truth to his neighbo
 [https://torahapp.org/share/book/Zechariah/r/8:17](https://torahapp.org/share/book/Zechariah/r/8:17)
 
 
-וְאִ֣ישׁ**׀** אֶת־רָעַ֣ת רֵעֵ֗הוּ אַֽל־תַּחְשְׁבוּ֙ בִּלְבַבְכֶ֔ם וּשְׁבֻ֥עַת שֶׁ֖קֶר אַֽל־תֶּאֱהָ֑בוּ כִּ֧י אֶת־כׇּל־אֵ֛לֶּה אֲשֶׁ֥ר שָׂנֵ֖אתִי נְאֻם־יְהֹוָֽה׃{פ}
+וְאִ֣ישׁ **׀** אֶת־רָעַ֣ת רֵעֵ֗הוּ אַֽל־תַּחְשְׁבוּ֙ בִּלְבַבְכֶ֔ם וּשְׁבֻ֥עַת שֶׁ֖קֶר אַֽל־תֶּאֱהָ֑בוּ כִּ֧י אֶת־כׇּל־אֵ֛לֶּה אֲשֶׁ֥ר שָׂנֵ֖אתִי נְאֻם־יְהֹוָֽה׃ {פ}
 
 
 and let none of you devise evil in your hearts against his neighbour; and love no false oath: for all these are things that I hate, says the Lord.
@@ -1328,7 +1328,7 @@ And the word of the Lord of hosts came to me, saying,
 [https://torahapp.org/share/book/Zechariah/r/8:19](https://torahapp.org/share/book/Zechariah/r/8:19)
 
 
-כֹּֽה־אָמַ֞ר יְהֹוָ֣ה צְבָא֗וֹת צ֣וֹם הָרְבִיעִ֡י וְצ֣וֹם הַחֲמִישִׁי֩ וְצ֨וֹם הַשְּׁבִיעִ֜י וְצ֣וֹם הָעֲשִׂירִ֗י יִהְיֶ֤ה לְבֵית־יְהוּדָה֙ לְשָׂשׂ֣וֹן וּלְשִׂמְחָ֔ה וּֽלְמֹעֲדִ֖ים טוֹבִ֑ים וְהָאֱמֶ֥ת וְהַשָּׁל֖וֹם אֱהָֽבוּ׃{פ}
+כֹּֽה־אָמַ֞ר יְהֹוָ֣ה צְבָא֗וֹת צ֣וֹם הָרְבִיעִ֡י וְצ֣וֹם הַחֲמִישִׁי֩ וְצ֨וֹם הַשְּׁבִיעִ֜י וְצ֣וֹם הָעֲשִׂירִ֗י יִהְיֶ֤ה לְבֵית־יְהוּדָה֙ לְשָׂשׂ֣וֹן וּלְשִׂמְחָ֔ה וּֽלְמֹעֲדִ֖ים טוֹבִ֑ים וְהָאֱמֶ֥ת וְהַשָּׁל֖וֹם אֱהָֽבוּ׃ {פ}
 
 
 Thus says the Lord of hosts; The fast of the fourth month, and the fast of the fifth, and the fast of the seventh, and the fast of the tenth, shall become times of joy and gladness, and cheerful feasts to the house of Yehuda; therefore love the truth and peace.
@@ -1361,7 +1361,7 @@ and the inhabitants of one city shall go to another, saying, Let us go speedily 
 [https://torahapp.org/share/book/Zechariah/r/8:22](https://torahapp.org/share/book/Zechariah/r/8:22)
 
 
-וּבָ֨אוּ עַמִּ֤ים רַבִּים֙ וְגוֹיִ֣ם עֲצוּמִ֔ים לְבַקֵּ֛שׁ אֶת־יְהֹוָ֥ה צְבָא֖וֹת בִּירוּשָׁלָ֑͏ִם וּלְחַלּ֖וֹת אֶת־פְּנֵ֥י יְהֹוָֽה׃{ס}
+וּבָ֨אוּ עַמִּ֤ים רַבִּים֙ וְגוֹיִ֣ם עֲצוּמִ֔ים לְבַקֵּ֛שׁ אֶת־יְהֹוָ֥ה צְבָא֖וֹת בִּירוּשָׁלָ֑͏ִם וּלְחַלּ֖וֹת אֶת־פְּנֵ֥י יְהֹוָֽה׃ {ס}
 
 
 And many peoples and strong nations shall come to seek the Lord of hosts in Yerushalayim, and to pray before the Lord.
@@ -1372,7 +1372,7 @@ And many peoples and strong nations shall come to seek the Lord of hosts in Yeru
 [https://torahapp.org/share/book/Zechariah/r/8:23](https://torahapp.org/share/book/Zechariah/r/8:23)
 
 
-כֹּֽה־אָמַר֮ יְהֹוָ֣ה צְבָאוֹת֒ בַּיָּמִ֣ים הָהֵ֔מָּה אֲשֶׁ֤ר יַחֲזִ֙יקוּ֙ עֲשָׂרָ֣ה אֲנָשִׁ֔ים מִכֹּ֖ל לְשֹׁנ֣וֹת הַגּוֹיִ֑ם וְֽהֶחֱזִ֡יקוּ בִּכְנַף֩ אִ֨ישׁ יְהוּדִ֜י לֵאמֹ֗ר נֵֽלְכָה֙ עִמָּכֶ֔ם כִּ֥י שָׁמַ֖עְנוּ אֱלֹהִ֥ים עִמָּכֶֽם׃{פ}
+כֹּֽה־אָמַר֮ יְהֹוָ֣ה צְבָאוֹת֒ בַּיָּמִ֣ים הָהֵ֔מָּה אֲשֶׁ֤ר יַחֲזִ֙יקוּ֙ עֲשָׂרָ֣ה אֲנָשִׁ֔ים מִכֹּ֖ל לְשֹׁנ֣וֹת הַגּוֹיִ֑ם וְֽהֶחֱזִ֡יקוּ בִּכְנַף֩ אִ֨ישׁ יְהוּדִ֜י לֵאמֹ֗ר נֵֽלְכָה֙ עִמָּכֶ֔ם כִּ֥י שָׁמַ֖עְנוּ אֱלֹהִ֥ים עִמָּכֶֽם׃ {פ}
 
 
 Thus says the Lord of hosts; In those days it shall come to pass, that ten men out of all the languages of the nations shall take hold, and shall seize the skirt of him that is a Jew, saying, We will go with you: for we have heard that 
@@ -1464,7 +1464,7 @@ And I will take away his blood out of his mouth, and his detestable things from 
 [https://torahapp.org/share/book/Zechariah/r/9:8](https://torahapp.org/share/book/Zechariah/r/9:8)
 
 
-וְחָנִ֨יתִי לְבֵיתִ֤י מִצָּבָה֙ מֵעֹבֵ֣ר וּמִשָּׁ֔ב וְלֹֽא־יַעֲבֹ֧ר עֲלֵיהֶ֛ם ע֖וֹד נֹגֵ֑שׂ כִּ֥י עַתָּ֖ה רָאִ֥יתִי בְעֵינָֽי׃{ס}
+וְחָנִ֨יתִי לְבֵיתִ֤י מִצָּבָה֙ מֵעֹבֵ֣ר וּמִשָּׁ֔ב וְלֹֽא־יַעֲבֹ֧ר עֲלֵיהֶ֛ם ע֖וֹד נֹגֵ֑שׂ כִּ֥י עַתָּ֖ה רָאִ֥יתִי בְעֵינָֽי׃ {ס}
 
 
 And I will encamp about my house against any army, against any that pass by, and return: and no oppressor shall pass through them any more: for now have I seen with my eyes.
@@ -1588,7 +1588,7 @@ Ask rain of the Lord in the time of the latter rain, of the Lord who makes light
 [https://torahapp.org/share/book/Zechariah/r/10:2](https://torahapp.org/share/book/Zechariah/r/10:2)
 
 
-כִּ֧י הַתְּרָפִ֣ים דִּבְּרוּ־אָ֗וֶן וְהַקּֽוֹסְמִים֙ חָ֣זוּ שֶׁ֔קֶר וַֽחֲלֹמוֹת֙ הַשָּׁ֣וְא יְדַבֵּ֔רוּ הֶ֖בֶל יְנַחֵמ֑וּן עַל־כֵּן֙ נָסְע֣וּ כְמוֹ־צֹ֔אן יַעֲנ֖וּ כִּי־אֵ֥ין רֹעֶֽה׃{פ}
+כִּ֧י הַתְּרָפִ֣ים דִּבְּרוּ־אָ֗וֶן וְהַקּֽוֹסְמִים֙ חָ֣זוּ שֶׁ֔קֶר וַֽחֲלֹמוֹת֙ הַשָּׁ֣וְא יְדַבֵּ֔רוּ הֶ֖בֶל יְנַחֵמ֑וּן עַל־כֵּן֙ נָסְע֣וּ כְמוֹ־צֹ֔אן יַעֲנ֖וּ כִּי־אֵ֥ין רֹעֶֽה׃ {פ}
 
 
 For the terafim have spoken vanity, and the diviners have seen a lie, and the dreams tell falsehood; they comfort in vain: therefore they went their way as a flock, they were afflicted, because there was no shepherd.
@@ -1632,7 +1632,7 @@ And they shall be like mighty men, who tread down their enemies in the mire of t
 [https://torahapp.org/share/book/Zechariah/r/10:6](https://torahapp.org/share/book/Zechariah/r/10:6)
 
 
-וְגִבַּרְתִּ֣י**׀** אֶת־בֵּ֣ית יְהוּדָ֗ה וְאֶת־בֵּ֤ית יוֹסֵף֙ אוֹשִׁ֔יעַ וְהֽוֹשְׁבוֹתִים֙ כִּ֣י רִֽחַמְתִּ֔ים וְהָי֖וּ כַּאֲשֶׁ֣ר לֹֽא־זְנַחְתִּ֑ים כִּ֗י אֲנִ֛י יְהֹוָ֥ה אֱלֹהֵיהֶ֖ם וְאֶעֱנֵֽם׃
+וְגִבַּרְתִּ֣י **׀** אֶת־בֵּ֣ית יְהוּדָ֗ה וְאֶת־בֵּ֤ית יוֹסֵף֙ אוֹשִׁ֔יעַ וְהֽוֹשְׁבוֹתִים֙ כִּ֣י רִֽחַמְתִּ֔ים וְהָי֖וּ כַּאֲשֶׁ֣ר לֹֽא־זְנַחְתִּ֑ים כִּ֗י אֲנִ֛י יְהֹוָ֥ה אֱלֹהֵיהֶ֖ם וְאֶעֱנֵֽם׃
 
 
 And I will strengthen the house of Yehuda, and I will save the house of Yosef, and I will bring them back again for I have had mercy upon them: and they shall be as though I had not cast them off: for I am the Lord their God, and will hear them.
@@ -1698,7 +1698,7 @@ And he shall pass through the sea with affliction, and shall smite the waves in 
 [https://torahapp.org/share/book/Zechariah/r/10:12](https://torahapp.org/share/book/Zechariah/r/10:12)
 
 
-וְגִבַּרְתִּים֙ בַּיהֹוָ֔ה וּבִשְׁמ֖וֹ יִתְהַלָּ֑כוּ נְאֻ֖ם יְהֹוָֽה׃{פ}
+וְגִבַּרְתִּים֙ בַּיהֹוָ֔ה וּבִשְׁמ֖וֹ יִתְהַלָּ֑כוּ נְאֻ֖ם יְהֹוָֽה׃ {פ}
 
 
 And I will strengthen them in the Lord; and they shall walk up and down in his name, says the Lord.
@@ -1734,7 +1734,7 @@ Wail, O cypress tree; for the cedar is fallen; because the mighty are spoiled: w
 [https://torahapp.org/share/book/Zechariah/r/11:3](https://torahapp.org/share/book/Zechariah/r/11:3)
 
 
-ק֚וֹל יִֽלְלַ֣ת הָרֹעִ֔ים כִּ֥י שֻׁדְּדָ֖ה אַדַּרְתָּ֑ם ק֚וֹל שַׁאֲגַ֣ת כְּפִירִ֔ים כִּ֥י שֻׁדַּ֖ד גְּא֥וֹן הַיַּרְדֵּֽן׃{פ}
+ק֚וֹל יִֽלְלַ֣ת הָרֹעִ֔ים כִּ֥י שֻׁדְּדָ֖ה אַדַּרְתָּ֑ם ק֚וֹל שַׁאֲגַ֣ת כְּפִירִ֔ים כִּ֥י שֻׁדַּ֖ד גְּא֥וֹן הַיַּרְדֵּֽן׃ {פ}
 
 
 There is a voice of the wailing of the shepherds; for their glory is spoiled: a voice of the roaring of young lions; for the wild country of the Yarden is plundered.
@@ -1822,7 +1822,7 @@ And I took my rod, Grace, and snapped it, that I might break my covenant which I
 [https://torahapp.org/share/book/Zechariah/r/11:11](https://torahapp.org/share/book/Zechariah/r/11:11)
 
 
-וַתֻּפַ֖ר בַּיּ֣וֹם הַה֑וּא וַיֵּדְע֨וּ כֵ֜ן עֲנִיֵּ֤י הַצֹּאן֙ הַשֹּׁמְרִ֣ים אֹתִ֔י כִּ֥י דְבַר־יְהֹוָ֖ה הֽוּא׃{ס}
+וַתֻּפַ֖ר בַּיּ֣וֹם הַה֑וּא וַיֵּדְע֨וּ כֵ֜ן עֲנִיֵּ֤י הַצֹּאן֙ הַשֹּׁמְרִ֣ים אֹתִ֔י כִּ֥י דְבַר־יְהֹוָ֖ה הֽוּא׃ {ס}
 
 
 And it was broken on that day: and so the poorest of the flock who paid heed to me knew that it was the word of the Lord.
@@ -1833,7 +1833,7 @@ And it was broken on that day: and so the poorest of the flock who paid heed to 
 [https://torahapp.org/share/book/Zechariah/r/11:12](https://torahapp.org/share/book/Zechariah/r/11:12)
 
 
-וָאֹמַ֣ר אֲלֵיהֶ֗ם אִם־ט֧וֹב בְּעֵינֵיכֶ֛ם הָב֥וּ שְׂכָרִ֖י וְאִם־לֹ֣א׀חֲדָ֑לוּ וַיִּשְׁקְל֥וּ אֶת־שְׂכָרִ֖י שְׁלֹשִׁ֥ים כָּֽסֶף׃
+וָאֹמַ֣ר אֲלֵיהֶ֗ם אִם־ט֧וֹב בְּעֵינֵיכֶ֛ם הָב֥וּ שְׂכָרִ֖י וְאִם־לֹ֣א ׀ חֲדָ֑לוּ וַיִּשְׁקְל֥וּ אֶת־שְׂכָרִ֖י שְׁלֹשִׁ֥ים כָּֽסֶף׃
 
 
 And I said to them, If you think good, give me my hire; and if not, forbear. So they weighed for my hire thirty pieces of silver.
@@ -1856,7 +1856,7 @@ And the Lord said to me, Cast it into the treasury: the goodly price that I was 
 [https://torahapp.org/share/book/Zechariah/r/11:14](https://torahapp.org/share/book/Zechariah/r/11:14)
 
 
-וָֽאֶגְדַּע֙ אֶת־מַקְלִ֣י הַשֵּׁנִ֔י אֵ֖ת הַחֹֽבְלִ֑ים לְהָפֵר֙ אֶת־הָאַֽחֲוָ֔ה בֵּ֥ין יְהוּדָ֖ה וּבֵ֥ין יִשְׂרָאֵֽל׃{פ}
+וָֽאֶגְדַּע֙ אֶת־מַקְלִ֣י הַשֵּׁנִ֔י אֵ֖ת הַחֹֽבְלִ֑ים לְהָפֵר֙ אֶת־הָאַֽחֲוָ֔ה בֵּ֥ין יְהוּדָ֖ה וּבֵ֥ין יִשְׂרָאֵֽל׃ {פ}
 
 
 Then I snapped my other staff, Severity, that I might break the brotherhood between Yehuda and Yisra᾽el.
@@ -1889,7 +1889,7 @@ For, lo, I will raise up a shepherd in the land, who shall not take care of thos
 [https://torahapp.org/share/book/Zechariah/r/11:17](https://torahapp.org/share/book/Zechariah/r/11:17)
 
 
-ה֣וֹי רֹעִ֤י הָאֱלִיל֙ עֹזְבִ֣י הַצֹּ֔אן חֶ֥רֶב עַל־זְרוֹע֖וֹ וְעַל־עֵ֣ין יְמִינ֑וֹ זְרֹעוֹ֙ יָב֣וֹשׁ תִּיבָ֔שׁ וְעֵ֥ין יְמִינ֖וֹ כָּהֹ֥ה תִכְהֶֽה׃{פ}
+ה֣וֹי רֹעִ֤י הָאֱלִיל֙ עֹזְבִ֣י הַצֹּ֔אן חֶ֥רֶב עַל־זְרוֹע֖וֹ וְעַל־עֵ֣ין יְמִינ֑וֹ זְרֹעוֹ֙ יָב֣וֹשׁ תִּיבָ֔שׁ וְעֵ֥ין יְמִינ֖וֹ כָּהֹ֥ה תִכְהֶֽה׃ {פ}
 
 
 Woe to my worthless shepherd who forsakes the flock! the sword shall be upon his arm, and upon his right eye: his arm shall be dried up, and his right eye shall be darkened.
@@ -2002,7 +2002,7 @@ And it shall come to pass on that day, that I will seek to destroy all the natio
 [https://torahapp.org/share/book/Zechariah/r/12:10](https://torahapp.org/share/book/Zechariah/r/12:10)
 
 
-וְשָׁפַכְתִּי֩ עַל־בֵּ֨ית דָּוִ֜יד וְעַ֣ל**׀** יוֹשֵׁ֣ב יְרוּשָׁלַ֗͏ִם ר֤וּחַ חֵן֙ וְתַ֣חֲנוּנִ֔ים וְהִבִּ֥יטוּ אֵלַ֖י אֵ֣ת אֲשֶׁר־דָּקָ֑רוּ וְסָפְד֣וּ עָלָ֗יו כְּמִסְפֵּד֙ עַל־הַיָּחִ֔יד וְהָמֵ֥ר עָלָ֖יו כְּהָמֵ֥ר עַֽל־הַבְּכֽוֹר׃
+וְשָׁפַכְתִּי֩ עַל־בֵּ֨ית דָּוִ֜יד וְעַ֣ל **׀** יוֹשֵׁ֣ב יְרוּשָׁלַ֗͏ִם ר֤וּחַ חֵן֙ וְתַ֣חֲנוּנִ֔ים וְהִבִּ֥יטוּ אֵלַ֖י אֵ֣ת אֲשֶׁר־דָּקָ֑רוּ וְסָפְד֣וּ עָלָ֗יו כְּמִסְפֵּד֙ עַל־הַיָּחִ֔יד וְהָמֵ֥ר עָלָ֖יו כְּהָמֵ֥ר עַֽל־הַבְּכֽוֹר׃
 
 
 But I will pour upon the house of David, and upon the inhabitants of Yerushalayim, the spirit of grace and of supplication: and they shall look towards me, regarding those whom the nations have thrust through. And they shall mourn for him (that is slain) as one mourns for an only son, and shall be in bitterness over him, as one that is in bitterness for a firstborn.
@@ -2071,7 +2071,7 @@ On that day there shall be a fountain opened to the house of David and to the in
 [https://torahapp.org/share/book/Zechariah/r/13:2](https://torahapp.org/share/book/Zechariah/r/13:2)
 
 
-וְהָיָה֩ בַיּ֨וֹם הַה֜וּא נְאֻ֣ם**׀** יְהֹוָ֣ה צְבָא֗וֹת אַכְרִ֞ית אֶת־שְׁמ֤וֹת הָעֲצַבִּים֙ מִן־הָאָ֔רֶץ וְלֹ֥א יִזָּכְר֖וּ ע֑וֹד וְגַ֧ם אֶת־הַנְּבִיאִ֛ים וְאֶת־ר֥וּחַ הַטֻּמְאָ֖ה אַעֲבִ֥יר מִן־הָאָֽרֶץ׃
+וְהָיָה֩ בַיּ֨וֹם הַה֜וּא נְאֻ֣ם **׀** יְהֹוָ֣ה צְבָא֗וֹת אַכְרִ֞ית אֶת־שְׁמ֤וֹת הָעֲצַבִּים֙ מִן־הָאָ֔רֶץ וְלֹ֥א יִזָּכְר֖וּ ע֑וֹד וְגַ֧ם אֶת־הַנְּבִיאִ֛ים וְאֶת־ר֥וּחַ הַטֻּמְאָ֖ה אַעֲבִ֥יר מִן־הָאָֽרֶץ׃
 
 
 And it shall come to pass on that day, says the Lord of hosts, that I will cut off the names of the idols out of the land, and they shall no more be remembered: and also I will cause the prophets and the unclean spirit to pass out of the land.
@@ -2093,7 +2093,7 @@ And it shall come to pass, that when any shall yet prophesy, then his father and
 [https://torahapp.org/share/book/Zechariah/r/13:4](https://torahapp.org/share/book/Zechariah/r/13:4)
 
 
-וְהָיָ֣ה**׀** בַּיּ֣וֹם הַה֗וּא יֵבֹ֧שׁוּ הַנְּבִיאִ֛ים אִ֥ישׁ מֵחֶזְיֹנ֖וֹ בְּהִנָּֽבְאֹת֑וֹ וְלֹ֧א יִלְבְּשׁ֛וּ אַדֶּ֥רֶת שֵׂעָ֖ר לְמַ֥עַן כַּחֵֽשׁ׃
+וְהָיָ֣ה **׀** בַּיּ֣וֹם הַה֗וּא יֵבֹ֧שׁוּ הַנְּבִיאִ֛ים אִ֥ישׁ מֵחֶזְיֹנ֖וֹ בְּהִנָּֽבְאֹת֑וֹ וְלֹ֧א יִלְבְּשׁ֛וּ אַדֶּ֥רֶת שֵׂעָ֖ר לְמַ֥עַן כַּחֵֽשׁ׃
 
 
 And it shall come to pass on that day, that the prophets shall be ashamed every one of his vision, when he has prophesied; and they shall not put on the hairy mantle to deceive:
@@ -2115,7 +2115,7 @@ but he shall say, I am no prophet, I am a tiller of the ground; for a man taught
 [https://torahapp.org/share/book/Zechariah/r/13:6](https://torahapp.org/share/book/Zechariah/r/13:6)
 
 
-וְאָמַ֣ר אֵלָ֔יו מָ֧ה הַמַּכּ֛וֹת הָאֵ֖לֶּה בֵּ֣ין יָדֶ֑יךָ וְאָמַ֕ר אֲשֶׁ֥ר הֻכֵּ֖יתִי בֵּ֥ית מְאַהֲבָֽי׃{פ}
+וְאָמַ֣ר אֵלָ֔יו מָ֧ה הַמַּכּ֛וֹת הָאֵ֖לֶּה בֵּ֣ין יָדֶ֑יךָ וְאָמַ֕ר אֲשֶׁ֥ר הֻכֵּ֖יתִי בֵּ֥ית מְאַהֲבָֽי׃ {פ}
 
 
 And one shall say to him, What are these wounds between thy hands? Then he shall answer, Those with which I was wounded in the house of my friends.
@@ -2148,7 +2148,7 @@ And it shall come to pass, that in all the land, says the Lord, two parts in it 
 [https://torahapp.org/share/book/Zechariah/r/13:9](https://torahapp.org/share/book/Zechariah/r/13:9)
 
 
-וְהֵבֵאתִ֤י אֶת־הַשְּׁלִשִׁית֙ בָּאֵ֔שׁ וּצְרַפְתִּים֙ כִּצְרֹ֣ף אֶת־הַכֶּ֔סֶף וּבְחַנְתִּ֖ים כִּבְחֹ֣ן אֶת־הַזָּהָ֑ב ה֣וּא**׀** יִקְרָ֣א בִשְׁמִ֗י וַֽאֲנִי֙ אֶעֱנֶ֣ה אֹת֔וֹ אָמַ֙רְתִּי֙ עַמִּ֣י ה֔וּא וְה֥וּא יֹאמַ֖ר יְהֹוָ֥ה אֱלֹהָֽי׃{פ}
+וְהֵבֵאתִ֤י אֶת־הַשְּׁלִשִׁית֙ בָּאֵ֔שׁ וּצְרַפְתִּים֙ כִּצְרֹ֣ף אֶת־הַכֶּ֔סֶף וּבְחַנְתִּ֖ים כִּבְחֹ֣ן אֶת־הַזָּהָ֑ב ה֣וּא **׀** יִקְרָ֣א בִשְׁמִ֗י וַֽאֲנִי֙ אֶעֱנֶ֣ה אֹת֔וֹ אָמַ֙רְתִּי֙ עַמִּ֣י ה֔וּא וְה֥וּא יֹאמַ֖ר יְהֹוָ֥ה אֱלֹהָֽי׃ {פ}
 
 
 And I will bring the third part through the fire, and will refine them as silver is refined, and will try them as gold is tried: they shall call on my name, and I will hear them: I will say, It is my people: and they shall say, The Lord is my God.
@@ -2173,7 +2173,7 @@ Behold, the day of the Lord comes, when thy spoil shall be divided in the midst 
 [https://torahapp.org/share/book/Zechariah/r/14:2](https://torahapp.org/share/book/Zechariah/r/14:2)
 
 
-וְאָסַפְתִּ֨י אֶת־כׇּל־הַגּוֹיִ֥ם׀אֶֽל־יְרוּשָׁלַ֘͏ִם֮ לַמִּלְחָמָה֒ וְנִלְכְּדָ֣ה הָעִ֗יר וְנָשַׁ֙סּוּ֙ הַבָּ֣תִּ֔ים וְהַנָּשִׁ֖ים (תשגלנה) [תִּשָּׁכַ֑בְנָה] וְיָצָ֞א חֲצִ֤י הָעִיר֙ בַּגּוֹלָ֔ה וְיֶ֣תֶר הָעָ֔ם לֹ֥א יִכָּרֵ֖ת מִן־הָעִֽיר׃
+וְאָסַפְתִּ֨י אֶת־כׇּל־הַגּוֹיִ֥ם ׀ אֶֽל־יְרוּשָׁלַ֘͏ִם֮ לַמִּלְחָמָה֒ וְנִלְכְּדָ֣ה הָעִ֗יר וְנָשַׁ֙סּוּ֙ הַבָּ֣תִּ֔ים וְהַנָּשִׁ֖ים (תשגלנה) [תִּשָּׁכַ֑בְנָה] וְיָצָ֞א חֲצִ֤י הָעִיר֙ בַּגּוֹלָ֔ה וְיֶ֣תֶר הָעָ֔ם לֹ֥א יִכָּרֵ֖ת מִן־הָעִֽיר׃
 
 
 For I will gather all the nations against Yerushalayim to battle; and the city shall be taken, and the houses rifled, and the women ravished; and half of the city shall go into exile, and the residue of the people shall not be cut off from the city.
@@ -2239,7 +2239,7 @@ but it shall be one particular day which shall be known as the Lord’s, neither
 [https://torahapp.org/share/book/Zechariah/r/14:8](https://torahapp.org/share/book/Zechariah/r/14:8)
 
 
-וְהָיָ֣ה**׀** בַּיּ֣וֹם הַה֗וּא יֵצְא֤וּ מַֽיִם־חַיִּים֙ מִיר֣וּשָׁלַ֔͏ִם חֶצְיָ֗ם אֶל־הַיָּם֙ הַקַּדְמוֹנִ֔י וְחֶצְיָ֖ם אֶל־הַיָּ֣ם הָאַחֲר֑וֹן בַּקַּ֥יִץ וּבָחֹ֖רֶף יִֽהְיֶֽה׃
+וְהָיָ֣ה **׀** בַּיּ֣וֹם הַה֗וּא יֵצְא֤וּ מַֽיִם־חַיִּים֙ מִיר֣וּשָׁלַ֔͏ִם חֶצְיָ֗ם אֶל־הַיָּם֙ הַקַּדְמוֹנִ֔י וְחֶצְיָ֖ם אֶל־הַיָּ֣ם הָאַחֲר֑וֹן בַּקַּ֥יִץ וּבָחֹ֖רֶף יִֽהְיֶֽה׃
 
 
 And on that day, living waters shall go out from Yerushalayim; half of them towards the eastern sea, and half of them toward the western sea: in summer and in winter shall it be.
@@ -2272,7 +2272,7 @@ All the land shall be changed like the ῾Arava from Geva to Rimmon south of Yer
 [https://torahapp.org/share/book/Zechariah/r/14:11](https://torahapp.org/share/book/Zechariah/r/14:11)
 
 
-וְיָ֣שְׁבוּ בָ֔הּ וְחֵ֖רֶם לֹ֣א יִֽהְיֶה־ע֑וֹד וְיָשְׁבָ֥ה יְרוּשָׁלַ֖͏ִם לָבֶֽטַח׃{ס}
+וְיָ֣שְׁבוּ בָ֔הּ וְחֵ֖רֶם לֹ֣א יִֽהְיֶה־ע֑וֹד וְיָשְׁבָ֥ה יְרוּשָׁלַ֖͏ִם לָבֶֽטַח׃ {ס}
 
 
 And men shall dwell in it, and there shall be no more utter destruction; but Yerushalayim shall dwell secure.
@@ -2283,7 +2283,7 @@ And men shall dwell in it, and there shall be no more utter destruction; but Yer
 [https://torahapp.org/share/book/Zechariah/r/14:12](https://torahapp.org/share/book/Zechariah/r/14:12)
 
 
-וְזֹ֣את**׀** תִּהְיֶ֣ה הַמַּגֵּפָ֗ה אֲשֶׁ֨ר יִגֹּ֤ף יְהֹוָה֙ אֶת־כׇּל־הָ֣עַמִּ֔ים אֲשֶׁ֥ר צָבְא֖וּ עַל־יְרוּשָׁלָ֑͏ִם הָמֵ֣ק**׀** בְּשָׂר֗וֹ וְהוּא֙ עֹמֵ֣ד עַל־רַגְלָ֔יו וְעֵינָיו֙ תִּמַּ֣קְנָה בְחֹֽרֵיהֶ֔ן וּלְשׁוֹנ֖וֹ תִּמַּ֥ק בְּפִיהֶֽם׃
+וְזֹ֣את **׀** תִּהְיֶ֣ה הַמַּגֵּפָ֗ה אֲשֶׁ֨ר יִגֹּ֤ף יְהֹוָה֙ אֶת־כׇּל־הָ֣עַמִּ֔ים אֲשֶׁ֥ר צָבְא֖וּ עַל־יְרוּשָׁלָ֑͏ִם הָמֵ֣ק **׀** בְּשָׂר֗וֹ וְהוּא֙ עֹמֵ֣ד עַל־רַגְלָ֔יו וְעֵינָיו֙ תִּמַּ֣קְנָה בְחֹֽרֵיהֶ֔ן וּלְשׁוֹנ֖וֹ תִּמַּ֥ק בְּפִיהֶֽם׃
 
 
 And this shall be the plague with which the Lord will smite all the peoples that have fought against Yerushalayim; their flesh shall consume away while they stand upon their feet, and their eyes shall consume away in their sockets, and their tongue shall consume away in their mouth.

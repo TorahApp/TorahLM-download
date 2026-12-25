@@ -1857,7 +1857,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 234, License: Public Doma
 [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Mikvaot/r/9:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Mikvaot/r/9:5:1)
 
 
-**והמור**. [בערוך פי' מור מסתכ"י *)] ונ"א וחמר. ושתיהן בפי' הרמב"ם. ומפרש וחמר שהוא עפר דבק דומה לזפת:
+**והמור** . [בערוך פי' מור מסתכ"י *)] ונ"א וחמר. ושתיהן בפי' הרמב"ם. ומפרש וחמר שהוא עפר דבק דומה לזפת:
 
 
 ###### Tosafot Yom Tov on Mishnah Mikvaot 9:5:2

@@ -712,7 +712,7 @@ The Gemara explains: **And Rabbi Shimon** does not interpret the verse in this m
 **מַתְנִי׳** מָה בֵּין נְזִיר עוֹלָם לְנָזִיר שִׁמְשׁוֹן? נְזִיר עוֹלָם, הִכְבִּיד שְׂעָרוֹ — מֵיקֵל בְּתַעַר, וּמֵבִיא שָׁלֹשׁ בְּהֵמוֹת. וְאִם נִטְמָא — מֵבִיא קׇרְבַּן טוּמְאָה.
 
 
-**MISHNA:** **What is** the difference **between a permanent nazirite and a nazirite** like **Samson,** both of whom remain nazirites forever? In the case of **a permanent nazirite,** if **his hair grows** too **heavy** for him, **he lightens** it by cutting some hair **with a razor, and he** then **brings three animals** as a sin-offering, a burnt-offering, and a peace-offering, like one who completes his term of naziriteship. **And if he becomes ritually impure, he brings** the **offering** for **impurity** brought by a regular nazirite who became impure.
+**MISHNA: What is** the difference **between a permanent nazirite and a nazirite** like **Samson,** both of whom remain nazirites forever? In the case of **a permanent nazirite,** if **his hair grows** too **heavy** for him, **he lightens** it by cutting some hair **with a razor, and he** then **brings three animals** as a sin-offering, a burnt-offering, and a peace-offering, like one who completes his term of naziriteship. **And if he becomes ritually impure, he brings** the **offering** for **impurity** brought by a regular nazirite who became impure.
 
 
 ###### Nazir 4a:14
@@ -1657,7 +1657,7 @@ The discussion above stemmed from the difficulty with the mishna’s case where 
 **גְּמָ׳** אָמַר רַב: לֹא שָׁנוּ אֶלָּא דְּאָמַר ״שְׁלֹשִׁים וְאֶחָד יוֹם״, אֲבָל אָמַר ״שְׁלֹשִׁים [יוֹם] וְיוֹם אֶחָד״ — נָזִיר שְׁתַּיִם.
 
 
-**GEMARA:** **Rav said: They taught** that he is a nazirite for thirty-one days **only when he said: Thirty-one days. But** if **he said: Thirty days and one day,** he is **a nazirite** for **two** terms of naziriteship, since the thirty days are considered one term of naziriteship, and the additional day is the start of an additional term.
+**GEMARA: Rav said: They taught** that he is a nazirite for thirty-one days **only when he said: Thirty-one days. But** if **he said: Thirty days and one day,** he is **a nazirite** for **two** terms of naziriteship, since the thirty days are considered one term of naziriteship, and the additional day is the start of an additional term.
 
 
 ###### Nazir 7b:4
@@ -2470,7 +2470,7 @@ The Gemara continues its explanation: The dispute between the Rabbis and Rabbi S
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: שָׁמַע חֲבֵירוֹ וְאָמַר ״וַאֲנִי״, מַהוּ? ״וַאֲנִי״ — אַכּוּלֵּיהּ דִּיבּוּרָא מַשְׁמַע, אוֹ דִלְמָא אַפַּלְגֵיהּ דְּדִיבּוּרָא מַשְׁמַע. אִם תִּמְצֵי לוֹמַר אַפַּלְגֵיהּ דְּדִיבּוּרָא מַשְׁמַע: אַרֵישָׁא, אוֹ אַסֵּיפָא?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages. If one said: I am hereby a nazirite and it is incumbent upon me to shave a nazirite as well, and **another heard and said** only: **And I, what is** the *halakha*? Do we say that: **And I, indicates** acceptance **of the entire statement** of the first one, which would mean he is both a nazirite and must shave a nazirite, **or perhaps it indicates** acceptance **of** only **half the statement** of the first speaker? **If you say it indicates** acceptance **of** only **half the statement,** does it indicate acceptance **of the first clause,** i.e., I am hereby a nazirite, **or the last clause,** i.e., it is incumbent upon me to shave a nazirite?
+**GEMARA: A dilemma was raised before** the Sages. If one said: I am hereby a nazirite and it is incumbent upon me to shave a nazirite as well, and **another heard and said** only: **And I, what is** the *halakha*? Do we say that: **And I, indicates** acceptance **of the entire statement** of the first one, which would mean he is both a nazirite and must shave a nazirite, **or perhaps it indicates** acceptance **of** only **half the statement** of the first speaker? **If you say it indicates** acceptance **of** only **half the statement,** does it indicate acceptance **of the first clause,** i.e., I am hereby a nazirite, **or the last clause,** i.e., it is incumbent upon me to shave a nazirite?
 
 
 ###### Nazir 11b:9
@@ -3107,7 +3107,7 @@ The Gemara answers: **Here,** with regard to impurity, **it is different, as the
 **גְּמָ׳** אָמַר רַב: יוֹם שִׁבְעִים עוֹלֶה לְכָאן וּלְכָאן. תְּנַן: נוֹלַד לוֹ עַד שִׁבְעִים — לֹא הִפְסִיד כְּלוּם. וְאִי סָלְקָא דַּעְתָּךְ עוֹלָה לְכָאן וּלְכָאן, אִיתְּגוֹרֵי מִיתְּגַר! אֶלָּא בְּדִין הוּא דְּלָא לִיתְנֵי ״עַד שִׁבְעִים״, וּמִשּׁוּם דְּקָתָנֵי סֵיפָא ״אַחַר שִׁבְעִים סוֹתֵר שִׁבְעִים״, קָתָנֵי רֵישָׁא ״שִׁבְעִים״.
 
 
-**GEMARA:** **Rav said: The seventieth day** itself **counts for here and for there,** as the last of the seventy days of his term of naziriteship as well as the first day of the naziriteship for his son. The Gemara questions Rav’s statement. **We learned** in the mishna: If a son is **born to him up to seventy, he has not lost anything.** This seems to include the seventieth day as well. **And if it enters your mind** that it **counts for here and for there,** not only has he not lost anything, but he even **gains** a day, so why would the mishna state: He has not lost anything? The Gemara answers: **Rather, by right** the mishna should **not** have **taught: Up to seventy** he has not lost anything, since if the son is born on the seventieth day he actually gains, as stated above, **but due to** the fact **that it is taught** in **the last clause** of the mishna: **After seventy it negates seventy,** in which case he does lose, the *tanna* therefore **teaches the first clause** with the contrasting expression: Up to **seventy** he has not lost anything.
+**GEMARA: Rav said: The seventieth day** itself **counts for here and for there,** as the last of the seventy days of his term of naziriteship as well as the first day of the naziriteship for his son. The Gemara questions Rav’s statement. **We learned** in the mishna: If a son is **born to him up to seventy, he has not lost anything.** This seems to include the seventieth day as well. **And if it enters your mind** that it **counts for here and for there,** not only has he not lost anything, but he even **gains** a day, so why would the mishna state: He has not lost anything? The Gemara answers: **Rather, by right** the mishna should **not** have **taught: Up to seventy** he has not lost anything, since if the son is born on the seventieth day he actually gains, as stated above, **but due to** the fact **that it is taught** in **the last clause** of the mishna: **After seventy it negates seventy,** in which case he does lose, the *tanna* therefore **teaches the first clause** with the contrasting expression: Up to **seventy** he has not lost anything.
 
 
 ###### Nazir 15a:4
@@ -3319,7 +3319,7 @@ The Gemara poses a question with regard to Rabbi Yosei’s statement: **And** as
 **מִי שֶׁאָמַר** ״הֲרֵינִי נָזִיר״ — מְגַלֵּחַ יוֹם שְׁלֹשִׁים וְאֶחָד, וְאִם גִּילַּח לְיוֹם שְׁלֹשִׁים — יָצָא. ״הֲרֵינִי נָזִיר שְׁלֹשִׁים יוֹם״ — אִם גִּילַּח לְיוֹם שְׁלֹשִׁים לֹא יָצָא.
 
 
-**MISHNA:** **One who said: I am hereby a nazirite,** without specifying how long his term of naziriteship would last, **shaves** his hair on the **thirty-first day** after the start of his naziriteship, as an unspecified term of naziriteship lasts thirty days. **And if he shaved on the thirtieth day, he has fulfilled** his obligation. If he explicitly said: **I am hereby a nazirite** for **thirty days,** then, **if he shaved on the thirtieth day, he has not fulfilled** his obligation. Since the naziriteship would have been for thirty days even without him stating: For thirty days, this addition is understood to indicate that he will observe naziriteship for a full thirty days.
+**MISHNA: One who said: I am hereby a nazirite,** without specifying how long his term of naziriteship would last, **shaves** his hair on the **thirty-first day** after the start of his naziriteship, as an unspecified term of naziriteship lasts thirty days. **And if he shaved on the thirtieth day, he has fulfilled** his obligation. If he explicitly said: **I am hereby a nazirite** for **thirty days,** then, **if he shaved on the thirtieth day, he has not fulfilled** his obligation. Since the naziriteship would have been for thirty days even without him stating: For thirty days, this addition is understood to indicate that he will observe naziriteship for a full thirty days.
 
 
 ###### Nazir 16a:5
@@ -3399,7 +3399,7 @@ The mishna also taught that if one said: **I am hereby a nazirite** for **one hu
 **מַתְנִי׳** מִי שֶׁנָּזַר וְהוּא בְּבֵית הַקְּבָרוֹת, אֲפִילּוּ הָיָה שָׁם שְׁלֹשִׁים יוֹם — אֵין עוֹלִין לוֹ מִן הַמִּנְיָן, וְאֵינוֹ מֵבִיא קׇרְבַּן טוּמְאָה. יָצָא וְנִכְנַס — עוֹלִין לוֹ מִן הַמִּנְיָן, וּמֵבִיא קׇרְבַּן טוּמְאָה.
 
 
-**MISHNA:** **One who took a vow of naziriteship while in a cemetery, even if he was there** for a full **thirty days** without leaving, those days he spent in the cemetery **do not count** as part **of his tally,** since his naziriteship has not yet gone into effect. **And he** therefore **does not bring** the three **offerings of impurity,** brought by a nazirite when rendered ritually impure by contact with a corpse, despite having been in a cemetery. If **he left** the cemetery **and entered** it again, those days **do count** as part **of his tally,** meaning the naziriteship takes effect, **and he does bring the offerings of impurity** for reentering the cemetery.
+**MISHNA: One who took a vow of naziriteship while in a cemetery, even if he was there** for a full **thirty days** without leaving, those days he spent in the cemetery **do not count** as part **of his tally,** since his naziriteship has not yet gone into effect. **And he** therefore **does not bring** the three **offerings of impurity,** brought by a nazirite when rendered ritually impure by contact with a corpse, despite having been in a cemetery. If **he left** the cemetery **and entered** it again, those days **do count** as part **of his tally,** meaning the naziriteship takes effect, **and he does bring the offerings of impurity** for reentering the cemetery.
 
 
 ###### Nazir 16b:4
@@ -3421,7 +3421,7 @@ The mishna also taught that if one said: **I am hereby a nazirite** for **one hu
 **גְּמָ׳** אִיתְּמַר, מִי שֶׁנָּזַר וְהוּא בְּבֵית הַקְּבָרוֹת, רַבִּי יוֹחָנָן אָמַר: נְזִירוּת חָלָה עָלָיו, וְרֵישׁ לָקִישׁ אָמַר: אֵין נְזִירוּת חָלָה עָלָיו. רַבִּי יוֹחָנָן אָמַר נְזִירוּת חָלָה עָלָיו, סָבַר: מִיתְּלָא תַּלְיָא וְקָיְימָא, כֵּיוָן דְּמַשְׁכְּחָא טׇהֳרָה, חָיְילָא. וְרֵישׁ לָקִישׁ אָמַר: אֵין נְזִירוּת חָלָה עָלָיו. אִי הָדַר וְאָמַר — חָיְילָא עֲלֵיהּ, וְאִי לָא — לָא.
 
 
-**GEMARA:** **It was stated** that the *amora’im* disagree with regard to **one who vowed to be a nazirite** while **in a cemetery. Rabbi Yoḥanan said: Naziriteship takes effect for him, and Reish Lakish said: Naziriteship does not take effect for him.** The Gemara clarifies their respective opinions: **Rabbi Yoḥanan,** who **said naziriteship takes effect for him, holds** that from the moment he accepts naziriteship upon himself it is **pending,** so that **when** it **is found** that he is in a state of **ritual purity** it **takes** immediate **effect.** The vow registers from when he states it, but it cannot take effect in practice as long as he stands in a ritually impure location. **And Reish Lakish said** that **naziriteship does not take effect for him** at all. Consequently, **if** he **again said** after leaving the cemetery that he accepts a vow of naziriteship, **it takes effect for him; but if** he does **not** repeat his vow, he is **not** a nazirite.
+**GEMARA: It was stated** that the *amora’im* disagree with regard to **one who vowed to be a nazirite** while **in a cemetery. Rabbi Yoḥanan said: Naziriteship takes effect for him, and Reish Lakish said: Naziriteship does not take effect for him.** The Gemara clarifies their respective opinions: **Rabbi Yoḥanan,** who **said naziriteship takes effect for him, holds** that from the moment he accepts naziriteship upon himself it is **pending,** so that **when** it **is found** that he is in a state of **ritual purity** it **takes** immediate **effect.** The vow registers from when he states it, but it cannot take effect in practice as long as he stands in a ritually impure location. **And Reish Lakish said** that **naziriteship does not take effect for him** at all. Consequently, **if** he **again said** after leaving the cemetery that he accepts a vow of naziriteship, **it takes effect for him; but if** he does **not** repeat his vow, he is **not** a nazirite.
 
 
 ###### Nazir 16b:6
@@ -4088,7 +4088,7 @@ The Gemara comments: **And it was necessary** for the verse **to write “days�
 **מַתְנִי׳** מִי שֶׁנָּזַר נְזִירוּת הַרְבֵּה, וְהִשְׁלִים אֶת נְזִירוּתוֹ, וְאַחַר כָּךְ בָּא לָאָרֶץ, בֵּית שַׁמַּאי אוֹמְרִים: נָזִיר שְׁלֹשִׁים יוֹם, וּבֵית הִילֵּל אוֹמְרִים: נָזִיר בַּתְּחִלָּה.
 
 
-**MISHNA:** **One who vowed many** days of **naziriteship** while outside Eretz Yisrael, **and completed his naziriteship, and afterward came to Eretz** Yisrael, in order to bring the offerings at the end of his naziriteship, **Beit Shammai say:** He must be **a nazirite** for **thirty days,** so that he has observed a term of naziriteship in ritual purity in Eretz Yisrael, **and Beit Hillel say:** He is **a nazirite from the beginning,** that is, he must observe his entire naziriteship again.
+**MISHNA: One who vowed many** days of **naziriteship** while outside Eretz Yisrael, **and completed his naziriteship, and afterward came to Eretz** Yisrael, in order to bring the offerings at the end of his naziriteship, **Beit Shammai say:** He must be **a nazirite** for **thirty days,** so that he has observed a term of naziriteship in ritual purity in Eretz Yisrael, **and Beit Hillel say:** He is **a nazirite from the beginning,** that is, he must observe his entire naziriteship again.
 
 
 ###### Nazir 19b:8
@@ -4110,7 +4110,7 @@ The mishna cites a related story: **An incident** occurred **with regard to Quee
 **גְּמָ׳** קָתָנֵי רֵישָׁא: בֵּית שַׁמַּאי אוֹמְרִים: נָזִיר שְׁלֹשִׁים יוֹם, וּבֵית הִלֵּל אוֹמְרִים: נָזִיר בַּתְּחִלָּה. לֵימָא בְּהָא קָמִיפַּלְגִי, דְּבֵית שַׁמַּאי סָבְרִי: אֶרֶץ הָעַמִּים מִשּׁוּם גּוּשָׁהּ גָּזְרוּ עָלֶיהָ,
 
 
-**GEMARA:** **The first clause** of the mishna **teaches** that **Beit Shammai say:** He must be **a nazirite** for **thirty days, and Beit Hillel say:** He is **a nazirite from the beginning.** The Gemara suggests a possible explanation of their dispute: **Let us say that they disagree about this,** that **Beit Shammai hold** that when the Sages declared that the **land of the nations** outside of Eretz Yisrael is impure, **they decreed** so **with regard to its earth.** In other words, they decreed that only the earth of the land of the nations is impure, but its airspace remains pure. If so, it is not a severe level of ritual impurity, and one who observed a vow of naziriteship outside of Eretz Yisrael is not considered to be impure to the extent that he would be required to start his naziriteship afresh once entering Eretz Yisrael,
+**GEMARA: The first clause** of the mishna **teaches** that **Beit Shammai say:** He must be **a nazirite** for **thirty days, and Beit Hillel say:** He is **a nazirite from the beginning.** The Gemara suggests a possible explanation of their dispute: **Let us say that they disagree about this,** that **Beit Shammai hold** that when the Sages declared that the **land of the nations** outside of Eretz Yisrael is impure, **they decreed** so **with regard to its earth.** In other words, they decreed that only the earth of the land of the nations is impure, but its airspace remains pure. If so, it is not a severe level of ritual impurity, and one who observed a vow of naziriteship outside of Eretz Yisrael is not considered to be impure to the extent that he would be required to start his naziriteship afresh once entering Eretz Yisrael,
 
 
 
@@ -4245,7 +4245,7 @@ If one said: **I am hereby a nazirite, and his wife heard** him **and said: And 
 **גְּמָ׳** יָתֵיב רֵישׁ לָקִישׁ קַמֵּיהּ דְּרַבִּי יְהוּדָה נְשִׂיאָה וְיָתֵיב וְקָאָמַר: וְהוּא שֶׁהִתְפִּיסוּ כּוּלָּן בְּתוֹךְ כְּדֵי דִיבּוּר. וְכַמָּה תּוֹךְ כְּדֵי דִיבּוּר — כְּדֵי שְׁאֵלַת שָׁלוֹם, וְכַמָּה כְּדֵי שְׁאֵלַת שָׁלוֹם — כְּדֵי שֶׁאוֹמֵר שָׁלוֹם תַּלְמִיד לָרַב.
 
 
-**GEMARA:** **Reish Lakish sat before Rabbi Yehuda Nesia, and he sat and said** in explanation of the mishna: **And this** *halakha*, that they are all nazirites, applies only **when they all** took a vow by **associating** themselves with the previous vow **within the time required for speaking** a short phrase. The Gemara asks: **And how much** time is included in the measure of: **Within the time required for speaking** a short phrase? The Gemara answers: It is the time necessary **for greeting** someone. The Gemara asks: **And how much is** the time necessary **for greeting** someone? The Gemara answers that it is the time necessary **for a student to say: Peace** upon you, my teacher, **to** his **rabbi.**
+**GEMARA: Reish Lakish sat before Rabbi Yehuda Nesia, and he sat and said** in explanation of the mishna: **And this** *halakha*, that they are all nazirites, applies only **when they all** took a vow by **associating** themselves with the previous vow **within the time required for speaking** a short phrase. The Gemara asks: **And how much** time is included in the measure of: **Within the time required for speaking** a short phrase? The Gemara answers: It is the time necessary **for greeting** someone. The Gemara asks: **And how much is** the time necessary **for greeting** someone? The Gemara answers that it is the time necessary **for a student to say: Peace** upon you, my teacher, **to** his **rabbi.**
 
 
 ###### Nazir 20b:6
@@ -4733,7 +4733,7 @@ The Gemara rejects this argument: **No; actually,** it is possible that one **as
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״אִישָׁהּ הֲפֵרָם וַה׳ יִסְלַח לָהּ״ — בְּאִשָּׁה שֶׁהֵפֵר לָהּ בַּעְלָהּ וְהִיא לֹא יָדְעָה הַכָּתוּב מְדַבֵּר, שֶׁהִיא צְרִיכָה כַּפָּרָה וּסְלִיחָה.
 
 
-**GEMARA:** **The Sages taught** with regard to a verse in the section discussing vows: **“Her husband has nullified them, and the Lord will forgive her”** (Numbers 30:13), that **the verse is speaking of a woman whose husband nullified her** vow **and she did not know** that he had done so. It teaches **that** if she performs the actions prohibited by the vow **she requires atonement and forgiveness.**
+**GEMARA: The Sages taught** with regard to a verse in the section discussing vows: **“Her husband has nullified them, and the Lord will forgive her”** (Numbers 30:13), that **the verse is speaking of a woman whose husband nullified her** vow **and she did not know** that he had done so. It teaches **that** if she performs the actions prohibited by the vow **she requires atonement and forgiveness.**
 
 
 ###### Nazir 23a:4
@@ -5987,7 +5987,7 @@ The Gemara analyzes these opinions: **And the first *tanna*** could have **said 
 **מַתְנִי׳** הָאִישׁ מַדִּיר אֶת בְּנוֹ בְּנָזִיר, וְאֵין הָאִשָּׁה מַדֶּרֶת אֶת בְּנָהּ בְּנָזִיר. כֵּיצַד? גִּילַּח, אוֹ שֶׁגִּילְּחוּהוּ קְרוֹבָיו. מִיחָה, אוֹ שֶׁמִּיחוּ קְרוֹבָיו.
 
 
-**MISHNA:** **A man can vow** that **his** minor **son should be a nazirite,** i.e., a father can declare his son a nazirite, **but a woman cannot vow** that **her son should be a nazirite. How so;** what are the details of this naziriteship? If the son **shaved** his hair, thereby demonstrating his rejection of the vow imposed by his father; **or** if **his relatives shaved him;** or if the son **objected** by saying that he has no desire for this naziriteship; **or if his relatives objected** on his behalf, the naziriteship is canceled.
+**MISHNA: A man can vow** that **his** minor **son should be a nazirite,** i.e., a father can declare his son a nazirite, **but a woman cannot vow** that **her son should be a nazirite. How so;** what are the details of this naziriteship? If the son **shaved** his hair, thereby demonstrating his rejection of the vow imposed by his father; **or** if **his relatives shaved him;** or if the son **objected** by saying that he has no desire for this naziriteship; **or if his relatives objected** on his behalf, the naziriteship is canceled.
 
 
 ###### Nazir 28b:9
@@ -6381,7 +6381,7 @@ The Gemara clarifies: **This works out well according to** the opinion of **Rabb
 **מַתְנִי׳** הָאִישׁ מְגַלֵּחַ עַל נְזִירוּת אָבִיו, וְאֵין הָאִשָּׁה מְגַלַּחַת עַל נְזִירוּת אָבִיהָ. כֵּיצַד? מִי שֶׁהָיָה אָבִיו נָזִיר, וְהִפְרִישׁ מָעוֹת סְתוּמִים עַל נְזִירוּתוֹ וָמֵת, וְאָמַר: ״הֲרֵינִי נָזִיר עַל מְנָת שֶׁאֲגַלֵּחַ עַל מְעוֹת אַבָּא״.
 
 
-**MISHNA:** **A man can shave,** i.e., bring the offerings at the close of his term of naziriteship, **by** using offerings originally designated for **his father’s naziriteship, but a woman cannot shave by** means of the offerings for **her father’s naziriteship. How so;** how is this *halakha* applied? It applies to **one whose father was a nazirite and separated unallocated money for his naziriteship,** i.e., he did not state which coins were for which of his offerings, **and he died** before buying the animals, **and** the son **said** after his father’s death: **I am hereby a nazirite on the condition that I will shave by** means of **the money** that my **father** set aside.
+**MISHNA: A man can shave,** i.e., bring the offerings at the close of his term of naziriteship, **by** using offerings originally designated for **his father’s naziriteship, but a woman cannot shave by** means of the offerings for **her father’s naziriteship. How so;** how is this *halakha* applied? It applies to **one whose father was a nazirite and separated unallocated money for his naziriteship,** i.e., he did not state which coins were for which of his offerings, **and he died** before buying the animals, **and** the son **said** after his father’s death: **I am hereby a nazirite on the condition that I will shave by** means of **the money** that my **father** set aside.
 
 
 ###### Nazir 30a:6
@@ -6535,7 +6535,7 @@ The Gemara raises another dilemma: If **his father** was **a permanent nazirite 
 **בֵּית שַׁמַּאי** אוֹמְרִים: הֶקְדֵּשׁ טָעוּת — הֶקְדֵּשׁ,
 
 
-**MISHNA:** **Beit Shammai say: Consecration** that one performs in **error** nevertheless renders property **consecrated,**
+**MISHNA: Beit Shammai say: Consecration** that one performs in **error** nevertheless renders property **consecrated,**
 
 
 
@@ -7200,7 +7200,7 @@ The mishna continues: A fifth person added: **I am hereby a nazirite if this is 
 **שְׁלֹשָׁה מִינִין** אֲסוּרִין בַּנָּזִיר: הַטּוּמְאָה, וְהַתִּגְלַחַת, וְהַיּוֹצֵא מִן הַגֶּפֶן. וְכׇל הַיּוֹצֵא מִן הַגֶּפֶן מִצְטָרְפִין זֶה עִם זֶה. וְאֵין חַיָּיב עַד שֶׁיֹּאכַל מִן הָעֲנָבִים כַּזַּיִת.
 
 
-**MISHNA:** **Three types** of actions **are prohibited for a nazirite: The** contraction of **ritual impurity** from a corpse, **and the shaving** of one’s hair, **and** eating or drinking any substances **that emerge from the vine.** The mishna adds: **And all** products **that emerge from the vine combine with one another** to the amount that renders a nazirite liable to receive lashes. **And he is liable only if he eats an olive-bulk of the grapes.**
+**MISHNA: Three types** of actions **are prohibited for a nazirite: The** contraction of **ritual impurity** from a corpse, **and the shaving** of one’s hair, **and** eating or drinking any substances **that emerge from the vine.** The mishna adds: **And all** products **that emerge from the vine combine with one another** to the amount that renders a nazirite liable to receive lashes. **And he is liable only if he eats an olive-bulk of the grapes.**
 
 
 
@@ -8363,7 +8363,7 @@ Rav Pappa himself **raised** his **objection to** Abaye’s opinion based on the
 **מַתְנִי׳** סְתַם נְזִירוּת — שְׁלֹשִׁים יוֹם. גִּילַּח אוֹ שֶׁגִּילְּחוּהוּ לִסְטִים — סוֹתֵר שְׁלֹשִׁים יוֹם. נָזִיר שֶׁגִּילַּח בֵּין בְּזוּג בֵּין בְּתַעַר, אוֹ שֶׁסִּיפְסֵף כׇּל שֶׁהוּא — חַיָּיב.
 
 
-**MISHNA:** **A naziriteship** of **unspecified** length lasts for **thirty days.** If a nazirite **shaved** his hair during that period, **or if he was shaved by bandits [*listim*]** against his will, this **negates thirty days** of his naziriteship, which he must count afresh. With regard to **a nazirite who shaved** his hair, **whether** he did so **with scissors or with a razor, or** if he **pulled out [*sifsef* ] any amount,** he **is liable.**
+**MISHNA: A naziriteship** of **unspecified** length lasts for **thirty days.** If a nazirite **shaved** his hair during that period, **or if he was shaved by bandits [*listim*]** against his will, this **negates thirty days** of his naziriteship, which he must count afresh. With regard to **a nazirite who shaved** his hair, **whether** he did so **with scissors or with a razor, or** if he **pulled out [*sifsef* ] any amount,** he **is liable.**
 
 
 ###### Nazir 39a:4
@@ -8374,7 +8374,7 @@ Rav Pappa himself **raised** his **objection to** Abaye’s opinion based on the
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: הַאי מַזְיָא מִלְּתַחַת רָבֵי אוֹ מִלְּעֵיל? לְמַאי נָפְקָא מִינַּהּ? לְנָזִיר שֶׁגִּילְּחוּהוּ לִיסְטִים וְשִׁיְּירוּ בּוֹ כְּדֵי לָכוֹף רֹאשׁוֹ לְעִיקָּרוֹ.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: Does **this hair** that grows on the body **grow from the bottom or from the top?** Which part of the hair is new? The Gemara explains: **What** is the **difference** between these possibilities? The Gemara answers: It is relevant for the case **of a nazirite who was shaved by bandits** or shaved himself, **but** his head was not entirely shaved. Rather, **they left** part **of it,** so that the hair is long **enough to bend its end to its root.**
+**GEMARA: A dilemma was raised before** the Sages: Does **this hair** that grows on the body **grow from the bottom or from the top?** Which part of the hair is new? The Gemara explains: **What** is the **difference** between these possibilities? The Gemara answers: It is relevant for the case **of a nazirite who was shaved by bandits** or shaved himself, **but** his head was not entirely shaved. Rather, **they left** part **of it,** so that the hair is long **enough to bend its end to its root.**
 
 
 ###### Nazir 39a:5
@@ -8986,7 +8986,7 @@ Similarly, **Rava raised a dilemma:** With regard to **a nazirite who shaved and
 **מַתְנִי׳** נָזִיר חוֹפֵף וּמְפַסְפֵּס, אֲבָל לֹא סוֹרֵק.
 
 
-**MISHNA:** **A nazirite may shampoo [*ḥofef* ]** his head **and separate [*mefaspes*]** his hairs manually, without concern that hairs might fall out. **However, he may not comb** his hair.
+**MISHNA: A nazirite may shampoo [*ḥofef* ]** his head **and separate [*mefaspes*]** his hairs manually, without concern that hairs might fall out. **However, he may not comb** his hair.
 
 
 ###### Nazir 42a:9
@@ -9019,7 +9019,7 @@ This leads to a surprising conclusion, that **the first clause** represents the 
 **מַתְנִי׳** רַבִּי יִשְׁמָעֵאל אוֹמֵר: לֹא יָחוֹף בַּאֲדָמָה, מִפְּנֵי שֶׁמַּשֶּׁרֶת אֶת הַשֵּׂעָר.
 
 
-**MISHNA:** **Rabbi Yishmael says:** A nazirite **may not shampoo** his hair **with earth because** this **causes the hair to fall out.**
+**MISHNA: Rabbi Yishmael says:** A nazirite **may not shampoo** his hair **with earth because** this **causes the hair to fall out.**
 
 
 ###### Nazir 42a:12
@@ -9030,7 +9030,7 @@ This leads to a surprising conclusion, that **the first clause** represents the 
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: ״מִפְּנֵי שֶׁהִיא מַשֶּׁרֶת אֶת הַשֵּׂעָר״ תְּנַן, אוֹ דִּלְמָא: ״מִפְּנֵי הַמַּשֶּׁרֶת״ תְּנַן? לְמַאי נָפְקָא מִינַּהּ?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: What is the precise wording of the mishna? Do **we learn: Because it removes hair,** i.e., earth in general removes hair, **or do we perhaps learn: Because of that which removes** hair. In other words, although some types of earth do not remove hair, it is prohibited to use these as well, due to those types that do remove hair. The Gemara inquires: **What** is the **difference** of this textual question?
+**GEMARA: A dilemma was raised before** the Sages: What is the precise wording of the mishna? Do **we learn: Because it removes hair,** i.e., earth in general removes hair, **or do we perhaps learn: Because of that which removes** hair. In other words, although some types of earth do not remove hair, it is prohibited to use these as well, due to those types that do remove hair. The Gemara inquires: **What** is the **difference** of this textual question?
 
 
 ###### Nazir 42a:13
@@ -9052,7 +9052,7 @@ The Gemara explains: There is a difference in a case **where there is** a type o
 **מַתְנִי׳** נָזִיר שֶׁהָיָה שׁוֹתֶה יַיִן כׇּל הַיּוֹם — אֵינוֹ חַיָּיב אֶלָּא אַחַת. אָמְרוּ לוֹ: ״אַל תִּשְׁתֶּה״ ״אַל תִּשְׁתֶּה״, וְהוּא שׁוֹתֶה — חַיָּיב עַל כׇּל אַחַת וְאַחַת. הָיָה מְגַלֵּחַ כׇּל הַיּוֹם — אֵינוֹ חַיָּיב אֶלָּא אַחַת. אָמְרוּ לוֹ: ״אַל תְּגַלֵּחַ״ ״אַל תְּגַלֵּחַ״, וְהוּא מְגַלֵּחַ — חַיָּיב עַל כׇּל אַחַת וְאַחַת. הָיָה מִטַּמֵּא לְמֵתִים כׇּל הַיּוֹם — אֵינוֹ חַיָּיב אֶלָּא אַחַת. אָמְרוּ לוֹ: ״אַל תִּטַּמֵּא״ ״אַל תִּטַּמֵּא״, וְהוּא מִטַּמֵּא — חַיָּיב עַל כׇּל אַחַת וְאַחַת.
 
 
-**MISHNA:** **A nazirite who was drinking wine all day is liable** to receive **only one** set of lashes. If people **said to him** during the course of the day: **Do not drink, do not drink, and** nevertheless **he** continues to **drink, he is liable for each and every** time he was warned. If a nazirite **kept shaving all day, he is liable** to receive **only one** set of lashes. If **they said to him: Do not shave, do not shave, and he shaves, he is liable for each and every** time he was warned. If he **became ritually impure from a corpse** many times **all day, he is liable** to receive **only one** set of lashes. If **they said to him: Do not become impure, do not become impure, and he** continues to **become impure, he is liable for each and every** time he was warned.
+**MISHNA: A nazirite who was drinking wine all day is liable** to receive **only one** set of lashes. If people **said to him** during the course of the day: **Do not drink, do not drink, and** nevertheless **he** continues to **drink, he is liable for each and every** time he was warned. If a nazirite **kept shaving all day, he is liable** to receive **only one** set of lashes. If **they said to him: Do not shave, do not shave, and he shaves, he is liable for each and every** time he was warned. If he **became ritually impure from a corpse** many times **all day, he is liable** to receive **only one** set of lashes. If **they said to him: Do not become impure, do not become impure, and he** continues to **become impure, he is liable for each and every** time he was warned.
 
 
 
@@ -9427,7 +9427,7 @@ The Gemara answers: **That** *baraita* **also** represents the opinion of **Rabb
 **מַתְנִי׳** שְׁלֹשָׁה מִינִין אֲסוּרִין בַּנָּזִיר: הַטּוּמְאָה, וְהַתִּגְלַחַת, וְהַיּוֹצֵא מִן הַגֶּפֶן. חוֹמֶר בַּטּוּמְאָה וּבַתִּגְלַחַת מִבַּיּוֹצֵא מִן הַגֶּפֶן, שֶׁהַטּוּמְאָה וְהַתִּגְלַחַת — סוֹתְרִין, וְהַיּוֹצֵא מִן הַגֶּפֶן — אֵינוֹ סוֹתֵר.
 
 
-**MISHNA:** **Three types** of actions **are prohibited for a nazirite:** Contracting **ritual impurity** imparted by a corpse, **and shaving** his hair, **and** eating or drinking any substances **that emerge from the vine.** There is a greater **stricture with regard to** the prohibitions of **impurity and shaving than** that of substances **that emerge from the vine, as impurity and shaving negate** his naziriteship, i.e., he must add thirty days to his term of naziriteship or start it afresh. **But** if he eats or drinks **that** which **emerges from the vine,** this **does not negate** his naziriteship.
+**MISHNA: Three types** of actions **are prohibited for a nazirite:** Contracting **ritual impurity** imparted by a corpse, **and shaving** his hair, **and** eating or drinking any substances **that emerge from the vine.** There is a greater **stricture with regard to** the prohibitions of **impurity and shaving than** that of substances **that emerge from the vine, as impurity and shaving negate** his naziriteship, i.e., he must add thirty days to his term of naziriteship or start it afresh. **But** if he eats or drinks **that** which **emerges from the vine,** this **does not negate** his naziriteship.
 
 
 ###### Nazir 44a:5
@@ -9989,7 +9989,7 @@ The Gemara questions this statement from a different perspective: **And** one ca
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״וְאַחַר יִשְׁתֶּה הַנָּזִיר יַיִן״ — אַחַר הַמַּעֲשִׂים כּוּלָּן, דִּבְרֵי רַבִּי אֱלִיעֶזֶר. וַחֲכָמִים אוֹמְרִים: אַחַר מַעֲשֶׂה יְחִידִי.
 
 
-**GEMARA:** **The Sages taught:** It states at the end of the passage dealing with naziriteship: **“And after that the nazirite may drink wine”** (Numbers 6:20), which means **after all the actions,** i.e., after he has sacrificed all the offerings and shaved, thereby completing the entire ritual of a nazirite. This is **the statement of Rabbi Eliezer. And the Rabbis say: After a single action.** He may drink wine after sacrificing one offering, even if he has yet to shave, as shaving is not indispensable for being permitted to drink wine.
+**GEMARA: The Sages taught:** It states at the end of the passage dealing with naziriteship: **“And after that the nazirite may drink wine”** (Numbers 6:20), which means **after all the actions,** i.e., after he has sacrificed all the offerings and shaved, thereby completing the entire ritual of a nazirite. This is **the statement of Rabbi Eliezer. And the Rabbis say: After a single action.** He may drink wine after sacrificing one offering, even if he has yet to shave, as shaving is not indispensable for being permitted to drink wine.
 
 
 ###### Nazir 46a:3
@@ -10168,7 +10168,7 @@ Conversely, **according to** the opinion of **Beit Shammai he has a remedy,** as
 **גְּמָ׳** אָמַר רַב אַדָּא בַּר אַהֲבָה: זֹאת אוֹמֶרֶת, קָסָבַר רַבִּי שִׁמְעוֹן: נָזִיר שֶׁגִּילַּח עַל שַׁלְמֵי נְדָבָה יָצָא. מַאי טַעְמָא? דְּאָמַר קְרָא: ״וְנָתַן עַל הָאֵשׁ אֲשֶׁר תַּחַת זֶבַח הַשְּׁלָמִים״, וְלֹא כָּתַב ״עַל שְׁלָמָיו״.
 
 
-**GEMARA:** **Rav Adda bar Ahava said: That is to say** that **Rabbi Shimon maintains** that **a nazirite who shaved** based **upon voluntary peace-offerings has fulfilled** his obligation. A peace-offering that was sacrificed not for its own sake does not count toward the fulfillment of one’s obligation but is considered a voluntary gift-offering. It is clear from the mishna that Rabbi Shimon maintains that shaving based upon any valid offering, even a peace-offering of this type, is effective. **What is the reason** for this? It is **as the verse states: “And put it on the fire which is under the sacrifice of the peace-offering”** (Numbers 6:18), **and it is not written: On his peace-offering.** This indicates that he fulfills his obligation with any type of peace-offering.
+**GEMARA: Rav Adda bar Ahava said: That is to say** that **Rabbi Shimon maintains** that **a nazirite who shaved** based **upon voluntary peace-offerings has fulfilled** his obligation. A peace-offering that was sacrificed not for its own sake does not count toward the fulfillment of one’s obligation but is considered a voluntary gift-offering. It is clear from the mishna that Rabbi Shimon maintains that shaving based upon any valid offering, even a peace-offering of this type, is effective. **What is the reason** for this? It is **as the verse states: “And put it on the fire which is under the sacrifice of the peace-offering”** (Numbers 6:18), **and it is not written: On his peace-offering.** This indicates that he fulfills his obligation with any type of peace-offering.
 
 
 
@@ -10234,7 +10234,7 @@ The Gemara cites the rest of the mishna, which also indicates that the *tanna’
 **כֹּהֵן גָּדוֹל** וְנָזִיר אֵין מִיטַּמְּאִין לִקְרוֹבֵיהֶן, אֲבָל מִיטַּמְּאִין לְמֵת מִצְוָה. הָיוּ מְהַלְּכִין בַּדֶּרֶךְ וּמָצְאוּ מֵת מִצְוָה — רַבִּי אֱלִיעֶזֶר אוֹמֵר: יִטַּמֵּא כֹּהֵן גָּדוֹל, וְאַל יִטַּמֵּא נָזִיר. וַחֲכָמִים אוֹמְרִים: יִטַּמֵּא נָזִיר, וְאַל יִטַּמֵּא כֹּהֵן הֶדְיוֹט.
 
 
-**MISHNA:** **A High Priest and a nazirite may not become ritually impure** even **to** bury **their** deceased **relatives. However, they become impure to** bury **a corpse with no one to bury it [*met mitzva*].** If one of them comes across the corpse of a Jew, and there is nobody else available to bury it, he must bury the body. If a High Priest and a nazirite **were walking along the way and they found a *met mitzva*,** and one of them can tend to the burial by himself, **Rabbi Eliezer says: Let** the **High Priest become impure, and** do **not let** the **nazirite become impure. And the Rabbis say: Let** the **nazirite become impure, and** do **not let** even **a common priest become impure.**
+**MISHNA: A High Priest and a nazirite may not become ritually impure** even **to** bury **their** deceased **relatives. However, they become impure to** bury **a corpse with no one to bury it [*met mitzva*].** If one of them comes across the corpse of a Jew, and there is nobody else available to bury it, he must bury the body. If a High Priest and a nazirite **were walking along the way and they found a *met mitzva*,** and one of them can tend to the burial by himself, **Rabbi Eliezer says: Let** the **High Priest become impure, and** do **not let** the **nazirite become impure. And the Rabbis say: Let** the **nazirite become impure, and** do **not let** even **a common priest become impure.**
 
 
 ###### Nazir 47a:7
@@ -10722,7 +10722,7 @@ The Gemara asks: According to the derivation of Rabbi Akiva, **why do I** need t
 **מַתְנִי׳** עַל אֵלּוּ טוּמְאוֹת הַנָּזִיר מְגַלֵּחַ: עַל הַמֵּת, וְעַל כְּזַיִת מִן הַמֵּת, וְעַל כְּזַיִת נֶצֶל, וְעַל מְלֹא תַּרְווֹד רָקָב. עַל הַשִּׁדְרָה, וְעַל הַגּוּלְגּוֹלֶת, וְעַל אֵבֶר מִן הַמֵּת, וְעַל אֵבֶר מִן הַחַי שֶׁיֵּשׁ עָלָיו בָּשָׂר כָּרָאוּי, וְעַל חֲצִי קַב עֲצָמוֹת, וְעַל חֲצִי לוֹג דָּם.
 
 
-**MISHNA:** **A nazirite shaves for** having become impure from **these** following sources of **ritual impurity: For** having become impure with impurity imparted by **a corpse; and for** impurity imparted by **an olive-bulk of a corpse; and for** impurity imparted by **an olive-bulk of fluid [*netzel*]** from a corpse; **and for** impurity imparted by **a full ladle [*tarvad*] of dust** from a corpse; and **for** impurity imparted by **the spine; and for** impurity imparted by **the skull; and for** impurity imparted by **a limb from a corpse or for** impurity imparted by **a limb** severed **from a living** person, **upon** either of **which there is a fitting** quantity of **flesh; and for** impurity imparted by **a half-*kav* of bones** from a corpse; **and for** impurity imparted by **a half-*log*** of **blood.**
+**MISHNA: A nazirite shaves for** having become impure from **these** following sources of **ritual impurity: For** having become impure with impurity imparted by **a corpse; and for** impurity imparted by **an olive-bulk of a corpse; and for** impurity imparted by **an olive-bulk of fluid [*netzel*]** from a corpse; **and for** impurity imparted by **a full ladle [*tarvad*] of dust** from a corpse; and **for** impurity imparted by **the spine; and for** impurity imparted by **the skull; and for** impurity imparted by **a limb from a corpse or for** impurity imparted by **a limb** severed **from a living** person, **upon** either of **which there is a fitting** quantity of **flesh; and for** impurity imparted by **a half-*kav* of bones** from a corpse; **and for** impurity imparted by **a half-*log*** of **blood.**
 
 
 ###### Nazir 49b:3
@@ -10755,7 +10755,7 @@ The Gemara asks: According to the derivation of Rabbi Akiva, **why do I** need t
 **גְּמָ׳** תָּנוּ רַבָּנַן: אַחַר פְּטִירָתוֹ שֶׁל רַבִּי מֵאִיר אָמַר לָהֶן רַבִּי יְהוּדָה לְתַלְמִידָיו: אַל יִכָּנְסוּ תַּלְמִידֵי רַבִּי מֵאִיר לְכָאן, מִפְּנֵי שֶׁקַּנְתְּרָנִין הֵן, וְלֹא לִלְמוֹד תּוֹרָה הֵן בָּאִין, אֶלָּא לְקַפְּחֵנִי בַּהֲלָכוֹת הֵן בָּאִין. דָּחַק סוֹמְכוֹס וְנִכְנַס.
 
 
-**GEMARA:** **The Sages taught: After Rabbi Meir’s death, Rabbi Yehuda said to his students: Do not let the students of Rabbi Meir enter here,** into the house of study, **because they are vexatious and they do not come to study Torah, but they come to overwhelm me with** their ***halakhot*.** Nevertheless, **Sumakhos,** a student of Rabbi Meir, **forced his way and entered** the house of study.
+**GEMARA: The Sages taught: After Rabbi Meir’s death, Rabbi Yehuda said to his students: Do not let the students of Rabbi Meir enter here,** into the house of study, **because they are vexatious and they do not come to study Torah, but they come to overwhelm me with** their ***halakhot*.** Nevertheless, **Sumakhos,** a student of Rabbi Meir, **forced his way and entered** the house of study.
 
 
 ###### Nazir 49b:6
@@ -12194,7 +12194,7 @@ With regard to the issue at hand, **in any event** the *baraita* **teaches: No, 
 **מַתְנִי׳** אָמַר רַבִּי אֱלִיעֶזֶר מִשּׁוּם רַבִּי יְהוֹשֻׁעַ: כׇּל טוּמְאָה מִן הַמֵּת שֶׁנָּזִיר מְגַלֵּחַ עָלֶיהָ — חַיָּיבִין עָלֶיהָ עַל בִּיאַת מִקְדָּשׁ. וְכׇל טוּמְאָה מִן הַמֵּת שֶׁאֵין הַנָּזִיר מְגַלֵּחַ עָלֶיהָ — אֵין חַיָּיבִין עָלֶיהָ עַל בִּיאַת מִקְדָּשׁ.
 
 
-**MISHNA:** **Rabbi Eliezer said in the name of Rabbi Yehoshua:** With regard to **any ritual impurity from a corpse for which a nazirite must shave, one is liable due to** the prohibition of **entering the Temple** after contracting that impurity. If someone who became impure from one of those sources of impurity enters the Temple, he violates the prohibition against an impure individual entering the sacred space. **And** with regard to **any impurity from a corpse for which a nazirite does not shave, one is** likewise **not liable due to** the prohibition of **entering the Temple** after contracting it.
+**MISHNA: Rabbi Eliezer said in the name of Rabbi Yehoshua:** With regard to **any ritual impurity from a corpse for which a nazirite must shave, one is liable due to** the prohibition of **entering the Temple** after contracting that impurity. If someone who became impure from one of those sources of impurity enters the Temple, he violates the prohibition against an impure individual entering the sacred space. **And** with regard to **any impurity from a corpse for which a nazirite does not shave, one is** likewise **not liable due to** the prohibition of **entering the Temple** after contracting it.
 
 
 ###### Nazir 56b:8
@@ -12296,7 +12296,7 @@ Rabbi Eliezer **said to me: What is this, Akiva? One cannot argue by means of an
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: עֶצֶם כִּשְׂעוֹרָה — הֲלָכָה, וּרְבִיעִית דָּם — קַל וָחוֹמֶר, וְאֵין דָּנִין קַל וָחוֹמֶר מֵהֲלָכָה.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages with regard to the *halakha* transmitted to Moses from Sinai mentioned in the mishna: Is the *halakha* that a nazirite must shave for **a bone that is a barley-grain**-**bulk a *halakha*** transmitted to Moses from Sinai, **and** it was the status of **a quarter-***log* **of blood** that Rabbi Akiva sought to derive as **an *a fortiori*** inference, **and** with regard to this claim they said: **One does not derive an *a fortiori*** inference **from a *halakha*** transmitted to Moses from Sinai?
+**GEMARA: A dilemma was raised before** the Sages with regard to the *halakha* transmitted to Moses from Sinai mentioned in the mishna: Is the *halakha* that a nazirite must shave for **a bone that is a barley-grain**-**bulk a *halakha*** transmitted to Moses from Sinai, **and** it was the status of **a quarter-***log* **of blood** that Rabbi Akiva sought to derive as **an *a fortiori*** inference, **and** with regard to this claim they said: **One does not derive an *a fortiori*** inference **from a *halakha*** transmitted to Moses from Sinai?
 
 
 ###### Nazir 57a:2
@@ -13227,7 +13227,7 @@ The Gemara asks: **What** is the **difference** whether he shaves for one reason
 **הַגּוֹיִם אֵין לָהֶם** נְזִירוּת. נָשִׁים וַעֲבָדִים יֵשׁ לָהֶן נְזִירוּת. חוֹמֶר בַּנָּשִׁים מִבָּעֲבָדִים, שֶׁהוּא כּוֹפֶה אֶת עַבְדּוֹ, וְאֵינוֹ כּוֹפֶה אֶת אִשְׁתּוֹ.
 
 
-**MISHNA:** **Gentiles do not have naziriteship,** i.e., the *halakhot* of naziriteship do not apply to gentiles. They are not subject to the prohibitions of a nazirite, nor does one accept their offerings at the end of naziriteship. However, **women and** Canaanite **slaves do have naziriteship.** The mishna adds: There is a greater **stringency in** the case of **women than in** the case of **slaves, as** a master **may force his slave** to drink wine, shave his hair, or become ritually impure from a corpse, despite the slave’s vow of naziriteship, **but** a husband **cannot force his wife** to transgress her naziriteship.
+**MISHNA: Gentiles do not have naziriteship,** i.e., the *halakhot* of naziriteship do not apply to gentiles. They are not subject to the prohibitions of a nazirite, nor does one accept their offerings at the end of naziriteship. However, **women and** Canaanite **slaves do have naziriteship.** The mishna adds: There is a greater **stringency in** the case of **women than in** the case of **slaves, as** a master **may force his slave** to drink wine, shave his hair, or become ritually impure from a corpse, despite the slave’s vow of naziriteship, **but** a husband **cannot force his wife** to transgress her naziriteship.
 
 
 ###### Nazir 61a:7
@@ -13577,7 +13577,7 @@ The Gemara answers: This verse serves **to include** the case of one who vowed b
 **גְּמָ׳** תָּנוּ רַבָּנַן: לְמָה רַבּוֹ כּוֹפוֹ? לִנְזִירוּת, אֲבָל לֹא לִנְדָרִים וְלַעֲרָכִין.
 
 
-**GEMARA:** **The Sages taught** (*Tosefta* 6:4): With regard **to what** matter can **his master force** a slave? **With regard to naziriteship. However,** he **cannot** force his slave in the case **of** other **vows and valuations.** This *baraita* is apparently saying that a master cannot prevent his slave from fulfilling the terms of a vow.
+**GEMARA: The Sages taught** (*Tosefta* 6:4): With regard **to what** matter can **his master force** a slave? **With regard to naziriteship. However,** he **cannot** force his slave in the case **of** other **vows and valuations.** This *baraita* is apparently saying that a master cannot prevent his slave from fulfilling the terms of a vow.
 
 
 ###### Nazir 62b:3
@@ -14194,7 +14194,7 @@ Therefore, to counteract this possibility, **the verse states: “And when the d
 **מַתְנִי׳** הַמּוֹצֵא מֵת בַּתְּחִילָּה, מוּשְׁכָּב כְּדַרְכּוֹ — נוֹטְלוֹ וְאֶת תְּפוּסָתוֹ.
 
 
-**MISHNA:** **One who finds a corpse for the first** time, i.e., he discovers a single corpse in a place that was not previously established as a cemetery, if the corpse is **lying in** the **usual manner** of Jewish burial, **he removes it** from there **and** also **its surrounding** earth. It is assumed that this corpse was buried there alone. There is no concern that this area is a cemetery and therefore the corpse may not be moved, nor does one take into account the possibility that another corpse may be buried in the vicinity.
+**MISHNA: One who finds a corpse for the first** time, i.e., he discovers a single corpse in a place that was not previously established as a cemetery, if the corpse is **lying in** the **usual manner** of Jewish burial, **he removes it** from there **and** also **its surrounding** earth. It is assumed that this corpse was buried there alone. There is no concern that this area is a cemetery and therefore the corpse may not be moved, nor does one take into account the possibility that another corpse may be buried in the vicinity.
 
 
 ###### Nazir 64b:12
@@ -14230,7 +14230,7 @@ One must therefore **examine from that** spot **outward** for **twenty cubits.**
 **גְּמָ׳** אָמַר רַב יְהוּדָה: מָצָא — פְּרָט לְמָצוּי. מֵת — פְּרָט לְהָרוּג. מוּשְׁכָּב — פְּרָט לְיוֹשֵׁב. כְּדַרְכּוֹ — פְּרָט לְשֶׁרֹאשׁוֹ מוּנָּח בֵּין יַרְכוֹתָיו.
 
 
-**GEMARA:** **Rav Yehuda said** the following inferences from the mishna: The phrase: He **found, excludes** a corpse **that** already had **been found.** If it was known that there was one corpse buried in a certain place, the discovery of two previously unknown corpses does not raise the concern that perhaps it is a forgotten graveyard. Similarly, the term **corpse [*met*] excludes a killed [*harug*]** person. Even if there were three corpses found, if there are signs that these people were killed, the area is not assumed to be a graveyard, as they may have been buried where they were found killed. Likewise, the term **lying excludes a sitting** person, as Jews were not generally buried in a seated position. The phrase: **In** the usual **manner, excludes** one **whose head was placed between his thighs,** as that is not the way Jews are buried.
+**GEMARA: Rav Yehuda said** the following inferences from the mishna: The phrase: He **found, excludes** a corpse **that** already had **been found.** If it was known that there was one corpse buried in a certain place, the discovery of two previously unknown corpses does not raise the concern that perhaps it is a forgotten graveyard. Similarly, the term **corpse [*met*] excludes a killed [*harug*]** person. Even if there were three corpses found, if there are signs that these people were killed, the area is not assumed to be a graveyard, as they may have been buried where they were found killed. Likewise, the term **lying excludes a sitting** person, as Jews were not generally buried in a seated position. The phrase: **In** the usual **manner, excludes** one **whose head was placed between his thighs,** as that is not the way Jews are buried.
 
 
 ###### Nazir 65a:3
@@ -14376,7 +14376,7 @@ The Gemara asks another question: If one **examined twenty cubits** from the loc
 **מַתְנִי׳** כׇּל סְפֵק נְגָעִים בַּתְּחִילָּה, טָהוֹר — עַד שֶׁלֹּא נִזְקַק לְטוּמְאָה. מִשֶּׁנִּזְקַק לְטוּמְאָה — סְפֵקוֹ טָמֵא.
 
 
-**MISHNA:** **Any** case of **uncertainty** with regard to **leprous sores** is **initially** deemed **pure until it is established that** it is a case **of ritual impurity. Once** it **has been determined** to be a case **of impurity, uncertainty** concerning **it is** deemed **impure.**
+**MISHNA: Any** case of **uncertainty** with regard to **leprous sores** is **initially** deemed **pure until it is established that** it is a case **of ritual impurity. Once** it **has been determined** to be a case **of impurity, uncertainty** concerning **it is** deemed **impure.**
 
 
 ###### Nazir 65b:5
@@ -14610,7 +14610,7 @@ The Gemara asks: **But** according to **the one who says** that this *halakha* i
 **גְּמָ׳** אֲמַר לֵיהּ רַב לְחִיָּיא בְּרֵיהּ:
 
 
-**GEMARA:** **Rav said to his son Ḥiyya:**
+**GEMARA: Rav said to his son Ḥiyya:**
 
 
 

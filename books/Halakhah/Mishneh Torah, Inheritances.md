@@ -544,7 +544,7 @@ If a person had to pass through customs and identified an individual as his son,
 הָעֲבָדִים וְהַשְּׁפָחוֹת אֵין קוֹרִין לָהֶן אַבָּא פְּלוֹנִי וְאִמָּא פְּלוֹנִית שֶׁלֹּא יָבוֹא מִן הַדָּבָר תַּקָּלָה וְנִמְצָא זֶה הַבֵּן נִפְגָּם. לְפִיכָךְ אִם הָיוּ הָעֲבָדִים וְהַשְּׁפָחוֹת חֲשׁוּבִין בְּיוֹתֵר וְיֵשׁ לָהֶן קוֹל וְכָל הַקָּהָל מַכִּירִין אוֹתָן וְאֶת בְּנֵי וְעַבְדֵי אֲדוֹנֵיהֶם כְּגוֹן עַבְדֵי הַנָּשִׂיא הֲרֵי אֵלּוּ מֻתָּר לִקְרוֹת לָהֶן אַבָּא וְאִמָּא:
 
 
-A person should not call a servant Papa Joe or a maidservant Mama Sarah lest this lead to an undesirable outcome and a blemish be placed on his lineage. Therefore, if there were servants or maidservants who were very distinguished personages, their reputations are well known, and everyone in the community recognizes them and the children and servants of their master - e.g., the servants of the *nasi* *-* it is permitted for the children of that household to refer to the servants in the above manner.
+A person should not call a servant Papa Joe or a maidservant Mama Sarah lest this lead to an undesirable outcome and a blemish be placed on his lineage. Therefore, if there were servants or maidservants who were very distinguished personages, their reputations are well known, and everyone in the community recognizes them and the children and servants of their master - e.g., the servants of the *nasi -* it is permitted for the children of that household to refer to the servants in the above manner.
 
 
 ###### Mishneh Torah, Inheritances 4:6

@@ -1013,7 +1013,7 @@ A mistaken chalitzah is [nonetheless] valid. [If] he removed his shoe for her, [
 [https://torahapp.org/share/book/Tosefta%20Yevamot/r/12:12](https://torahapp.org/share/book/Tosefta%20Yevamot/r/12:12)
 
 
-בראשונה היו כותבין שטר חליצה קרבת לקדמנא ושרת סיניה מרגליה דימינא ורקת קדמנא רוק דמתחזיה ואמרת (דברים כ״ה:ט׳) ככה יעשה וגו' ר' שמעון אומר משום ר' עקיבה חליצה מעכבת ואין רקיקה מעכבת רשב"א אומר הואיל ולא רצה לה להקים לאחיו שם בישראל יבא ויטול לו השם תחת השם (שם) ונקרא שמו בישראל וגו'.
+בראשונה היו כותבין שטר חליצה קרבת לקדמנא ושרת סיניה מרגליה דימינא ורקת קדמנא רוק דמתחזיה ואמרת (דברים כ״ה:ט׳) ככה יעשה וגו' ר' שמעון אומר משום ר' עקיבה חליצה מעכבת ואין רקיקה מעכבת רשב"א אומר הואיל ולא רצה (לה) להקים לאחיו שם בישראל יבא ויטול לו השם תחת השם (שם) ונקרא שמו בישראל וגו'.
 
 
 Originally they would write the bill of chalitzah [as follows]: "[So-and-so] came forward before [the court] and she removed the shoe from his right foot, [and] she spat before him, and she said (Deut. 25:9), 'Such should befall, etc.'" Rabbi Shimon says in the name of Rabbi Akiva, [the failure] to remove the shoe prevents [the chalitzah from taking effect], but [the failure] to spit does not prevent. Rabbi Shimon ben Elazar says, since [the brother] did not desire to establish a name for his brother in Israel, he comes and take a [new] name in exchange for his name, [as it says,] "And his name in Israel shall be called, etc."
@@ -1303,7 +1303,7 @@ footnotes:
 They may not testify about him (i.e., the husband's death) unless they can recount his name and the name of his father, [or] his name and the name of his town, but if someone said, "He came out from such-and-such a town," an investigation is held in that town. If no one but him came out from there, his wife may remarry. It so happened that there were two people who were fleeing after [being attacked by] ravaging troops¹, and one of them suspended himself from [the branch of] an olive tree and broke it off, and chased after the ravaging troops [with it] and returned"². His fellow said to him, "May your strength be true (*yishar kokhacha*), lion!" He said to him, "How did you know that is how I'm known, that I am a 'lion'? That is what I am called in my town: Yochanan ben Yonatan, the Lion of K'far Shikhra!" After three days he fell ill and died, and they let his wife remarry [on account of that testimony].
 
 footnotes:
-¹ גייס  not עובד כוכבים ("idolaters") (Lieberman, MSS Vienna  Erfurt); it appears that גייס ("ravaging troops") may have been mistaken by copyists for גוים ("non-Jews"), which later was changed to עובד כוכבים ("idolaters") in the printed versions due to censorship
+¹ גייס  not עובד כוכבים ("idolaters") (Lieberman, MSS Vienna & Erfurt); it appears that גייס ("ravaging troops") may have been mistaken by copyists for גוים ("non-Jews"), which later was changed to עובד כוכבים ("idolaters") in the printed versions due to censorship
 ² ורדף את הגייס וחזר (Lieberman, and see previous note)
 
 
@@ -1319,6 +1319,6 @@ We do not cross-examine the witnesses of women (i.e., those testifying about the
 [In connection with the incident recounted in Yevamot 16:7,] Rabbi Akiva said, "When she (i.e., a priest's wife) shall give [such evidence] as did the inn's proprietress, she will be believed [to the same extent]."
 
 footnotes:
-¹ גייס, not  עובדי כוכבים ("idolaters") (see Lieberman, MSS Vienna  Erfurt) (and see notes to Tosefta Yevamot 14:11)
+¹ גייס, not  עובדי כוכבים ("idolaters") (see Lieberman, MSS Vienna & Erfurt) (and see notes to Tosefta Yevamot 14:11)
 ² Note: The printed text from this point is difficult, and divergent texts exist in both MS Vienna and MS Erfurt, as well as the GR"A's emendations, Lieberman, and the two Talmudim. The subsequent translation follows MS Erfurt.
 

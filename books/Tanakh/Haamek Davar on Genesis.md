@@ -163,7 +163,7 @@ This requires examination. Why did Bilaam characterize our forefathers specifica
 והענין דנתבאר בשירת האזינו עה״פ הצור תמים פעלו וגו' צדיק וישר הוא. דשבח ישר הוא נאמר להצדיק דין הקב״ה בחרבן בית שני שהיה דור עקש ופתלתל. ופירשנו שהיו צדיקים וחסידים ועמלי תורה. אך לא היו ישרים בהליכות עולמים. ע״כ מפני שנאת חנם שבלבם זא״ז חשדו את מי שראו שנוהג שלא כדעתם ביראת ה׳ שהוא צדוקי ואפיקורס. ובאו עי״ז לידי ש״ד בדרך הפלגה ולכל הרעות שבעולם עד שחרב הבית. וע״ז היה צדוק הדין. שהקב״ה ישר הוא ואינו סובל צדיקים כאלו אלא באופן שהולכים בדרך הישר גם בהליכות עולם ולא בעקמימות אע״ג שהוא לש״ש דזה גורם חרבן הבריאה והריסות ישוב הארץ.
 
 
-[The meaning of] *yashar*is as described in the Song of *Ha’azenu*:
+[The meaning of] *yashar* is as described in the Song of *Ha’azenu*:
 The Rock - perfect is His work, for all His paths are justice; a faithful God without injustice - righteous and *yashar* is He.⁵
 By praising [God as] *yashar,* [the Torah] acknowledges the Holy One blessed be He’s judgment to be weighed against a generation [such as those who would] live during the destruction of the Second Temple, who are described as a *perverse and twisted generation*.⁶ We explained [ad loc], though they were righteous and pious, toiling in Torah study, they were not upright in their societal behavior.⁷ And so due to the baseless hatred for one another residing within their hearts, they suspected anyone who was not religious in accordance with their viewpoint to be a Sadducee⁸ or heretic. [This deficiency in the Torah scholars’ character] led to rampant murder⁹ along with a transgression of all the other evils in the world, causing the Temple’s destruction. [This is how the Torah presents] the acknowledgment of God’s justice [here]: the Holy One blessed be He is *yashar,* being intolerant of those types of [distorted] righteous individuals. [He is only accepting] of those who act in a way that is socially *yashar* – unlike those who act in a perverse manner, even when their actions are performed for the sake of Heaven. As such [a deficiency] can lead to the destruction of [God’s] creation and the ruin of civilization.
 
@@ -299,7 +299,7 @@ footnotes:
 **וחשך על פני תהום.** זה יסוד האש שהיה בתוך האדמה כמו שעוד היום יש הרבה יסודות אש. ואם תקיאם תרעש הארץ:
 
 
-**And darkness was upon the depths:**This is the element of fire that was within the ground, as even today there are many elements of fire [in the ground;] and if [the ground] releases them, the earth quakes.
+**And darkness was upon the depths:** This is the element of fire that was within the ground, as even today there are many elements of fire [in the ground;] and if [the ground] releases them, the earth quakes.
 
 
 ###### Haamek Davar on Genesis 1:2:4
@@ -668,7 +668,7 @@ footnotes:
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/1:18:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/1:18:1)
 
 
-**ולהבדיל בין האור ובין החשך.**הוסיף בזה המקרא שלבד שבאו להבדיל בין היום ובין הלילה עוד באו להבדיל בין האור ובין החשך. דבאמת אפי׳ אם היו שני המאורות שוים באורם. מ״מ היו משונים בתואר האור. והיה ניכר ומובדל בין היום ובין הלילה. אבל עוד באו להבדיל בין האור ובין החשך. דאור השמש חזק כ״כ עד שאפי׳ ביום המעונן ואור השמש מכוסה בעבים. מ״מ היום אור. וביומא דעיבא כולא שמשא. משא״כ אור הלבנה אם העבים מכסים את האור הרי החשך. וכ״ז הוא באור המאורות. אבל בג׳ ימים הראשונים שהיה האור הראשון משמש. בא אותו ההבדל בין היום ובין הלילה. להבדיל בין האור ובין החשך. דבהעדר האור בא הלילה והחשך יחד:
+**ולהבדיל בין האור ובין החשך.** הוסיף בזה המקרא שלבד שבאו להבדיל בין היום ובין הלילה עוד באו להבדיל בין האור ובין החשך. דבאמת אפי׳ אם היו שני המאורות שוים באורם. מ״מ היו משונים בתואר האור. והיה ניכר ומובדל בין היום ובין הלילה. אבל עוד באו להבדיל בין האור ובין החשך. דאור השמש חזק כ״כ עד שאפי׳ ביום המעונן ואור השמש מכוסה בעבים. מ״מ היום אור. וביומא דעיבא כולא שמשא. משא״כ אור הלבנה אם העבים מכסים את האור הרי החשך. וכ״ז הוא באור המאורות. אבל בג׳ ימים הראשונים שהיה האור הראשון משמש. בא אותו ההבדל בין היום ובין הלילה. להבדיל בין האור ובין החשך. דבהעדר האור בא הלילה והחשך יחד:
 
 
 **And to separate between the light and the darkness:** By this, the verse adds that besides their coming to separate between the day and the night, they also came to separate between the light and the darkness. Since, in truth, even if the luminaries were equal in their light, nonetheless, they would still be different in their appearance; and day would be divided and distinguishable from night. But rather, they also came to separate between the light and the darkness; since the light of the sun is so strong, that even on a cloudy day [when] the light of the sun is [altogether] covered with clouds, nonetheless the day is light - 'and on a cloudy day, it is all sunny.' Which is not the case with the light of the moon - if the clouds cover the light, behold it becomes dark. And all of this is with regards to the light of the luminaries, but on the first three days, within which the first light was in use, the same separation that came between the night and the day separated between the light and the darkness; that in the absence of light came the night and darkness together.
@@ -843,7 +843,7 @@ footnotes:
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/1:28:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/1:28:2)
 
 
-**ובכל חיה.**משא״כ בדגה ובעוף יש הרבה שאין האדם מגיע להם כמ״ש משא״כ חיה הכל בכלל רדיה:
+**ובכל חיה.** משא״כ בדגה ובעוף יש הרבה שאין האדם מגיע להם כמ״ש משא״כ חיה הכל בכלל רדיה:
 
 
 **"And over all the beasts:"** Which is not the case with the fish and the birds; there are many that man [is not able to] reach, as I have written, which [in turn] is not the case [with] beasts; all of them are in the category of [human] dominion.
@@ -2018,7 +2018,7 @@ Because there was no man to engage in avoda (work/service) meaning prayer.
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/4:4:3](https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/4:4:3)
 
 
-**ואל מנחתו.**קבלה ברצון בהורדת אש כדאי׳ בב״ר מכ״ז הראה הקב״ה לדעת שרצונו וכבודו ית׳ להרבות ישוב העולם ולבקש חשבונות רבים. וכמאמר קהלת גם את העולם נתן בלבם וגו׳ ופי׳ ברבה את תאות העולם נתן בלבם שיהא האדם מבקש לבנות בית וכדומה (ויבואר עוד דבר ה׳ ע״ז):
+**ואל מנחתו.** קבלה ברצון בהורדת אש כדאי׳ בב״ר מכ״ז הראה הקב״ה לדעת שרצונו וכבודו ית׳ להרבות ישוב העולם ולבקש חשבונות רבים. וכמאמר קהלת גם את העולם נתן בלבם וגו׳ ופי׳ ברבה את תאות העולם נתן בלבם שיהא האדם מבקש לבנות בית וכדומה (ויבואר עוד דבר ה׳ ע״ז):
 
 
 
@@ -3557,7 +3557,7 @@ Before G-d. Matters between them and heaven. These are idol worship and illicit 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/8:9:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/8:9:1)
 
 
-**אל התבה.** פי׳ הכתוב שלא שבה אליו ממש אלא אל התבה סמוך לתבה. והיינו משום שלא הי׳ מה בפיה להשיב כמו שהיתה מלומדת. כסבורה שלא יניח אדוניה להשיבה ריקם. ע״כ עמדה בצדי התיבה ולא שבה למקומ׳ עד **וישלח ידו ויקחה אליו.**חמל עליה ואחזה ביד להחימה עד שתנוח מעייפותה. ובא ללמדך שכך ראוי לנהוג עם שליח כושל שלא הביא דבר תשובה מסיבה שאינו חייב בה שמ״מ ראוי לחמול עליו כמו שמנהג לעשות עם שליח שהחזיר שליחות לבעלים [ועי׳ ב״ק קט״ז] ואח״כ **אל התבה** היתה בתבה כמו שהיתה קודם שליחותה:
+**אל התבה.** פי׳ הכתוב שלא שבה אליו ממש אלא אל התבה סמוך לתבה. והיינו משום שלא הי׳ מה בפיה להשיב כמו שהיתה מלומדת. כסבורה שלא יניח אדוניה להשיבה ריקם. ע״כ עמדה בצדי התיבה ולא שבה למקומ׳ עד **וישלח ידו ויקחה אליו.** חמל עליה ואחזה ביד להחימה עד שתנוח מעייפותה. ובא ללמדך שכך ראוי לנהוג עם שליח כושל שלא הביא דבר תשובה מסיבה שאינו חייב בה שמ״מ ראוי לחמול עליו כמו שמנהג לעשות עם שליח שהחזיר שליחות לבעלים [ועי׳ ב״ק קט״ז] ואח״כ **אל התבה** היתה בתבה כמו שהיתה קודם שליחותה:
 
 
 
@@ -10028,7 +10028,7 @@ And he prostrated towards the earth for God - Not just bending the knees, rather
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/26:4:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/26:4:1)
 
 
-**והרביתי וגו׳.**זה הכתוב הוא טעם על הבטחה של **ואברכך.** ומתחלה יש להבין עיקר זה הכתוב שהוא מיותר אחר שהקדים והקמתי את השבועה אשר נשבעתי לאברהם אביך כבר נכלל בזה ברכת ה׳ לאברהם שיהיו ככוכבי השמים. ויותר קשה מה שאמר ה׳ עוד. ונתתי לזרעך את כל הארצות האל. והרי בזה המאמר אמר לו כי לך ולזרעך אתן וגו׳ אלא ע״כ יש הבטחה אחרת בזה שאמר ככוכבי השמים. והנה גם שם גבי א״א ביארנו שאינו הבטחה לרבוי שהרי ע״ז כבר הובטח שיהיה זרעו כעפר הארץ. אלא שיהיו גדולי המעלה ככוכבי השמים המאירים לרבים. ושם היתה הכונה לענין חכמה כמבואר בענין. והוסיף כאן להבטיח ליצחק אשר בניו יאירו בשפע ברכה ועושר ככוכבי השמים. והיינו מה שסיים ונתתי לזרעך את כל הארצות האל. היינו כח ושפע של כל הארצות. במה שתהיה ברכה מיוחדת בתבואת ישראל:
+**והרביתי וגו׳.** זה הכתוב הוא טעם על הבטחה של **ואברכך.** ומתחלה יש להבין עיקר זה הכתוב שהוא מיותר אחר שהקדים והקמתי את השבועה אשר נשבעתי לאברהם אביך כבר נכלל בזה ברכת ה׳ לאברהם שיהיו ככוכבי השמים. ויותר קשה מה שאמר ה׳ עוד. ונתתי לזרעך את כל הארצות האל. והרי בזה המאמר אמר לו כי לך ולזרעך אתן וגו׳ אלא ע״כ יש הבטחה אחרת בזה שאמר ככוכבי השמים. והנה גם שם גבי א״א ביארנו שאינו הבטחה לרבוי שהרי ע״ז כבר הובטח שיהיה זרעו כעפר הארץ. אלא שיהיו גדולי המעלה ככוכבי השמים המאירים לרבים. ושם היתה הכונה לענין חכמה כמבואר בענין. והוסיף כאן להבטיח ליצחק אשר בניו יאירו בשפע ברכה ועושר ככוכבי השמים. והיינו מה שסיים ונתתי לזרעך את כל הארצות האל. היינו כח ושפע של כל הארצות. במה שתהיה ברכה מיוחדת בתבואת ישראל:
 
 
 ###### Haamek Davar on Genesis 26:4:2
@@ -12817,7 +12817,7 @@ And it is appropriate to know that, although Yaakov performed intensive actions,
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/31:16:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/31:16:2)
 
 
-**ועתה כל אשר אמר אליך אלהים.**לענין הצעה השניה אין לך לשום נגד עיניך פחד עשו ופחד הנדר אלא כל אשר אמר אלהים עשה. כי דבר אלהים אין להשיב:
+**ועתה כל אשר אמר אליך אלהים.** לענין הצעה השניה אין לך לשום נגד עיניך פחד עשו ופחד הנדר אלא כל אשר אמר אלהים עשה. כי דבר אלהים אין להשיב:
 
 
 
@@ -14280,7 +14280,7 @@ Mother together with children - if we are going to explain that he was worried t
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/33:18:4](https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/33:18:4)
 
 
-**חלקת השדה.**מקום חלק בלי הרים וגבעות ועוד היום ידוע זה המקום המצוין בא״י שהיא ארץ הרים ובקעות:
+**חלקת השדה.** מקום חלק בלי הרים וגבעות ועוד היום ידוע זה המקום המצוין בא״י שהיא ארץ הרים ובקעות:
 
 
 
@@ -15302,7 +15302,7 @@ Mother together with children - if we are going to explain that he was worried t
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/36:24:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/36:24:1)
 
 
-**ואיה.**הוא״ו נוספת כפרש״י. והטעם ע״ז הוא סיבת ענה דבל״ס ענה אחד הוא. ואהליבמה יוכיח. ולא כרמב״ן. שכ׳ שכן דרך לכתוב כמו ואת דינה בתו דא״כ הי׳ לכתוב ואהליבמה בתו אלא בא הכתוב להודיע שהיא אהליבמה בת ענה שנזכרה לעיל בת ענה בת צבעון. ולפי הפשט לא הי׳ לצבעון בן ולקח לו את ענה אחיו לבן ואח״כ נולד לו איה מש״ה כתיב איה קודם שהוא בנו העיקר אבל ענה הי׳ גדול וקודם לו. מש״ה כתיב ואיה ללמד שהוא שני לענה:
+**ואיה.** הוא״ו נוספת כפרש״י. והטעם ע״ז הוא סיבת ענה דבל״ס ענה אחד הוא. ואהליבמה יוכיח. ולא כרמב״ן. שכ׳ שכן דרך לכתוב כמו ואת דינה בתו דא״כ הי׳ לכתוב ואהליבמה בתו אלא בא הכתוב להודיע שהיא אהליבמה בת ענה שנזכרה לעיל בת ענה בת צבעון. ולפי הפשט לא הי׳ לצבעון בן ולקח לו את ענה אחיו לבן ואח״כ נולד לו איה מש״ה כתיב איה קודם שהוא בנו העיקר אבל ענה הי׳ גדול וקודם לו. מש״ה כתיב ואיה ללמד שהוא שני לענה:
 
 
 
@@ -15425,7 +15425,7 @@ Mother together with children - if we are going to explain that he was worried t
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/37:7:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/37:7:2)
 
 
-**והנה תסבינה אלמתיכם.**והנה בפ״ע כמראה שלא ברגע אחד ראה זה אחר זה אלא אחר שראה אלמתו קמה ונצבה איזה משך ראה עוד אשר תסבינה וגו׳. וענין תסבינה ולא השתחואה לחוד מראה שמשתדלים בעצמם למצוא חן בעיניו ולהשתחוות לו וע׳ מש״כ להלן מ״ג כ״ו שנתקיים הפתרון גם בזה:
+**והנה תסבינה אלמתיכם.** והנה בפ״ע כמראה שלא ברגע אחד ראה זה אחר זה אלא אחר שראה אלמתו קמה ונצבה איזה משך ראה עוד אשר תסבינה וגו׳. וענין תסבינה ולא השתחואה לחוד מראה שמשתדלים בעצמם למצוא חן בעיניו ולהשתחוות לו וע׳ מש״כ להלן מ״ג כ״ו שנתקיים הפתרון גם בזה:
 
 
 
@@ -16417,7 +16417,7 @@ The Ishmaelites.
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/39:6:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/39:6:1)
 
 
-**ויעזב כל אשר לו.**נכסי עצמו משא״כ כל יש לו היינו נכסי המלך לא היה יכול לעזוב בלי לדעת חשבון מאומה שהרי יחייב ראשו למלך אם לא ידע מה לענות מש״ה לא כתיב כאן יש לו:
+**ויעזב כל אשר לו.** נכסי עצמו משא״כ כל יש לו היינו נכסי המלך לא היה יכול לעזוב בלי לדעת חשבון מאומה שהרי יחייב ראשו למלך אם לא ידע מה לענות מש״ה לא כתיב כאן יש לו:
 
 
 ###### Haamek Davar on Genesis 39:6:2
@@ -16901,7 +16901,7 @@ The Ishmaelites.
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/40:11:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/40:11:1)
 
 
-**ואקח את הענבים.**לעיני פרעה. הייתי עוסק במעשה היין עד שנתתי לו לשתות והפתרון יבואר:
+**ואקח את הענבים.** לעיני פרעה. הייתי עוסק במעשה היין עד שנתתי לו לשתות והפתרון יבואר:
 
 
 
@@ -17365,7 +17365,7 @@ I have told my sorcerers, but nobody can explain it to me - All this seems unnec
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/41:26:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/41:26:1)
 
 
-**שבע שנים הנה.**ולא אמר שבע שני השבע. לזה לבד אינו כדאי שיהי׳ דבר אלהים ביחוד לפרעה. שהרי אין בזה אלא הצלחת המדינה ועשרה ולא הי׳ מתקבל על לב פרעה ברגע זו ולא הי׳ נוח לשמוע עוד. מש״ה לא גלה דבר עד בוא לגלות דבר הרעב. כי הוא נוגע לקיום העולם שלא תכלה הארץ:
+**שבע שנים הנה.** ולא אמר שבע שני השבע. לזה לבד אינו כדאי שיהי׳ דבר אלהים ביחוד לפרעה. שהרי אין בזה אלא הצלחת המדינה ועשרה ולא הי׳ מתקבל על לב פרעה ברגע זו ולא הי׳ נוח לשמוע עוד. מש״ה לא גלה דבר עד בוא לגלות דבר הרעב. כי הוא נוגע לקיום העולם שלא תכלה הארץ:
 
 
 ###### Haamek Davar on Genesis 41:26:2
@@ -17651,7 +17651,7 @@ I have told my sorcerers, but nobody can explain it to me - All this seems unnec
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/41:48:3](https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/41:48:3)
 
 
-**אכל שדה העיר אשר סביבותיה נתן בתוכה.**ולא הוליך למרחוק. משום דמאכל כזה מתקלקל ונאכל רק כשהוא חי וע׳ מ״ש בס׳ במדבר ל״ה ז׳. ובזה נשאר הדגן שנקרא בר בשלימות:
+**אכל שדה העיר אשר סביבותיה נתן בתוכה.** ולא הוליך למרחוק. משום דמאכל כזה מתקלקל ונאכל רק כשהוא חי וע׳ מ״ש בס׳ במדבר ל״ה ז׳. ובזה נשאר הדגן שנקרא בר בשלימות:
 
 
 
@@ -18531,7 +18531,7 @@ I have told my sorcerers, but nobody can explain it to me - All this seems unnec
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/43:16:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/43:16:1)
 
 
-**וטבוח טבח.**באשר נצרך לסעודת י״א אנשים חשובים הלא נצרך לטבוח ביחוד בשבילם:
+**וטבוח טבח.** באשר נצרך לסעודת י״א אנשים חשובים הלא נצרך לטבוח ביחוד בשבילם:
 
 
 ###### Haamek Davar on Genesis 43:16:2
@@ -18577,7 +18577,7 @@ I have told my sorcerers, but nobody can explain it to me - All this seems unnec
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/43:18:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Genesis/r/43:18:1)
 
 
-**להתגולל עלינו.**כת״א לאתרברבא. וכמו שאדם המתגולל על חבירו הרי נשען בע״כ על התחתון כי המנהיג שררה על חבירו מיקרי נשען על שירותו והמנהיג שררה שלא ע״פ יושר אלא בעלילה מיקרי מתגולל והרי זה לשון שאינו נקי כדרך הכתוב. באכילה שלא כראוי לכתוב בלשון נשיכה כלשון המקרא במיכה ג׳ ונשכו בשיניהם וקראו שלום:
+**להתגולל עלינו.** כת״א לאתרברבא. וכמו שאדם המתגולל על חבירו הרי נשען בע״כ על התחתון כי המנהיג שררה על חבירו מיקרי נשען על שירותו והמנהיג שררה שלא ע״פ יושר אלא בעלילה מיקרי מתגולל והרי זה לשון שאינו נקי כדרך הכתוב. באכילה שלא כראוי לכתוב בלשון נשיכה כלשון המקרא במיכה ג׳ ונשכו בשיניהם וקראו שלום:
 
 
 ###### Haamek Davar on Genesis 43:18:2

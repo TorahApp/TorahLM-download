@@ -3013,7 +3013,7 @@ Version (He): Vilna Edition (Segments: 472, License: Public Domain)
 [https://torahapp.org/share/book/Chokhmat%20Shlomo%20on%20Ketubot/r/70a:2](https://torahapp.org/share/book/Chokhmat%20Shlomo%20on%20Ketubot/r/70a:2)
 
 
-**תוס'**בד"ה ה"נ כו'. וי"ל דאם כן אפילו שמואל כו'. נמחק אפילו ונ"ב בס"א אינו וכן נראה עיקר דלרב לא קשה מידי דהא מיד כשהתנה נאסרה בתשמיש המטה בסתם ודו"ק:
+**תוס'** בד"ה ה"נ כו'. וי"ל דאם כן אפילו שמואל כו'. נמחק אפילו ונ"ב בס"א אינו וכן נראה עיקר דלרב לא קשה מידי דהא מיד כשהתנה נאסרה בתשמיש המטה בסתם ודו"ק:
 
 
 

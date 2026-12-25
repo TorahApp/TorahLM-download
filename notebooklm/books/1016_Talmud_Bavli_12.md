@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English (Segments: 3025, License: CC-BY
 **בְּתוּלָה נִשֵּׂאת** לַיּוֹם הָרְבִיעִי וְאַלְמָנָה לַיּוֹם הַחֲמִישִׁי. שֶׁפַּעֲמַיִם בְּשַׁבָּת בָּתֵּי דִינִין יוֹשְׁבִין בָּעֲיָירוֹת: בַּיּוֹם הַשֵּׁנִי וּבַיּוֹם הַחֲמִישִׁי, שֶׁאִם הָיָה לוֹ טַעֲנַת בְּתוּלִים, הָיָה מַשְׁכִּים לְבֵית דִּין.
 
 
-**MISHNA:** **A virgin is married on Wednesday and a widow on Thursday.** The reason for the former is **that twice a week courts convene in the towns, on Monday and Thursday,** so **that if** the husband **had a claim concerning** the bride’s **virginity** when consummating the marriage on Wednesday night, **he would go early** the next day **to court** and make his claim.
+**MISHNA: A virgin is married on Wednesday and a widow on Thursday.** The reason for the former is **that twice a week courts convene in the towns, on Monday and Thursday,** so **that if** the husband **had a claim concerning** the bride’s **virginity** when consummating the marriage on Wednesday night, **he would go early** the next day **to court** and make his claim.
 
 
 ###### Ketubot 2a:2
@@ -40,7 +40,7 @@ Version (En): William Davidson Edition - English (Segments: 3025, License: CC-BY
 **גְּמָ׳** אָמַר רַב יוֹסֵף אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: מִפְּנֵי מָה אָמְרוּ בְּתוּלָה נִשֵּׂאת לַיּוֹם הָרְבִיעִי? לְפִי שֶׁשָּׁנִינוּ: הִגִּיעַ זְמַן וְלֹא נִישְּׂאוּ — אוֹכְלוֹת מִשֶּׁלּוֹ, וְאוֹכְלוֹת בִּתְרוּמָה.
 
 
-**GEMARA:** **Rav Yosef said** that **Rav Yehuda said** that **Shmuel said: Due to what** reason **did they say that a virgin is married on Wednesday?** It is **because we learned** in a mishna elsewhere (57a): **If the time** that the groom designated for the wedding **arrived,** and the wedding was postponed, **and they were not married,** the brides are entitled to **eat from his** food **and,** if he is a priest, **eat *teruma*.**
+**GEMARA: Rav Yosef said** that **Rav Yehuda said** that **Shmuel said: Due to what** reason **did they say that a virgin is married on Wednesday?** It is **because we learned** in a mishna elsewhere (57a): **If the time** that the groom designated for the wedding **arrived,** and the wedding was postponed, **and they were not married,** the brides are entitled to **eat from his** food **and,** if he is a priest, **eat *teruma*.**
 
 
 ###### Ketubot 2a:3
@@ -2401,7 +2401,7 @@ The Gemara relates: **A certain** man **who came before Rabbi** Yehuda HaNasi **
 **גְּמָ׳** מַאי ״אַלְמָנָה״? אָמַר רַב חָנָא בַּגְדָּתָאָה: ״אַלְמָנָה״ — עַל שֵׁם מָנֶה. אַלְמָנָה מִן הָאֵירוּסִין, מַאי אִיכָּא לְמֵימַר! אַיְּידֵי דְּהָא קָרֵי לַהּ אַלְמָנָה, הָא נָמֵי קָרֵי לַהּ אַלְמָנָה.
 
 
-**GEMARA:** **What is** the relationship between the term ***almana*** and its meaning, widow? **Rav Ḥana of Baghdad said:** A widow is called **an *almana* after** the ***maneh*,** one hundred dinars, which is the sum of her marriage contract. The Gemara asks: With regard to **a widow from betrothal,** whose marriage contract is two hundred dinars and not a *maneh*, **what is there to say?** The Gemara answers: **Since they called this** widow from marriage ***almana*, this** widow from betrothal **they also called *almana*.**
+**GEMARA: What is** the relationship between the term ***almana*** and its meaning, widow? **Rav Ḥana of Baghdad said:** A widow is called **an *almana* after** the ***maneh*,** one hundred dinars, which is the sum of her marriage contract. The Gemara asks: With regard to **a widow from betrothal,** whose marriage contract is two hundred dinars and not a *maneh*, **what is there to say?** The Gemara answers: **Since they called this** widow from marriage ***almana*, this** widow from betrothal **they also called *almana*.**
 
 
 ###### Ketubot 10b:10
@@ -2503,7 +2503,7 @@ Apropos the term door [*dasha*], the Gemara cites statements referring to its et
 **גְּמָ׳** אָמַר רַב הוּנָא: גֵּר קָטָן — מַטְבִּילִין אוֹתוֹ עַל דַּעַת בֵּית דִּין.
 
 
-**GEMARA:** **Rav Huna said:** With regard to **a convert** who is **a minor, one immerses him** in a ritual bath **with the consent of the court.** As a minor lacks the capacity to make halakhic decisions, the court is authorized to make those decisions in his stead.
+**GEMARA: Rav Huna said:** With regard to **a convert** who is **a minor, one immerses him** in a ritual bath **with the consent of the court.** As a minor lacks the capacity to make halakhic decisions, the court is authorized to make those decisions in his stead.
 
 
 ###### Ketubot 11a:4
@@ -2682,7 +2682,7 @@ And similarly, with regard to **a female convert, or a captive woman, or a maids
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר רַב: קָטָן הַבָּא עַל הַגְּדוֹלָה — עֲשָׂאָהּ מוּכַּת עֵץ. כִּי אַמְרִיתַהּ קַמֵּיהּ דִּשְׁמוּאֵל, אָמַר: אֵין מוּכַּת עֵץ בְּבָשָׂר.
 
 
-**GEMARA:** **Rav Yehuda said** that **Rav said: A minor boy who engaged in intercourse with an adult woman renders her** as one whose hymen was **ruptured by wood,** as the act is not considered full-fledged intercourse. Rav Yehuda continues: **When I said** this statement **before Shmuel,** he **said** to me: A woman does **not** achieve the status of one whose hymen was **ruptured by wood** by means of **flesh,** i.e., intercourse.
+**GEMARA: Rav Yehuda said** that **Rav said: A minor boy who engaged in intercourse with an adult woman renders her** as one whose hymen was **ruptured by wood,** as the act is not considered full-fledged intercourse. Rav Yehuda continues: **When I said** this statement **before Shmuel,** he **said** to me: A woman does **not** achieve the status of one whose hymen was **ruptured by wood** by means of **flesh,** i.e., intercourse.
 
 
 ###### Ketubot 11b:4
@@ -3073,7 +3073,7 @@ The Gemara rejects that inference. The *baraita* **is stated** employing the sty
 **גְּמָ׳** אִתְּמַר: ״מָנֶה לִי בְּיָדְךָ״, וְהַלָּה אוֹמֵר: אֵינִי יוֹדֵעַ — רַב יְהוּדָה וְרַב הוּנָא אָמְרִי: חַיָּיב, וְרַב נַחְמָן וְרַבִּי יוֹחָנָן אָמְרִי: פָּטוּר. רַב הוּנָא וְרַב יְהוּדָה אָמְרִי חַיָּיב — בָּרִי וְשֶׁמָּא בָּרִי עָדִיף. רַב נַחְמָן וְרַבִּי יוֹחָנָן אָמְרִי פָּטוּר — אוֹקִי מָמוֹנָא בְּחֶזְקַת מָרֵיהּ.
 
 
-**GEMARA:** **It was stated:** With regard to one who approaches another and says: **I have one hundred dinars in your possession, and the other says: I don’t know, Rav Yehuda and Rav Huna say:** The respondent is **obligated** to pay, because he did not deny the claim, **and Rav Naḥman and Rabbi Yoḥanan say:** He is **exempt** from payment. The Gemara elaborates. **Rav Huna and Rav Yehuda say** that the respondent is **obligated** to pay based on the principle: When there is a **certain** claim, e.g., that of the claimant, **and an uncertain** claim, e.g., that of the respondent, the **certain** claim **prevails. Rav Naḥman and Rabbi Yoḥanan say:** The respondent is **exempt** based on the principle: **Establish the money in the possession of its owner,** and the burden of proof rests upon the claimant. Since the claimant does not support his claim with proof, the money remains in the possession of the respondent.
+**GEMARA: It was stated:** With regard to one who approaches another and says: **I have one hundred dinars in your possession, and the other says: I don’t know, Rav Yehuda and Rav Huna say:** The respondent is **obligated** to pay, because he did not deny the claim, **and Rav Naḥman and Rabbi Yoḥanan say:** He is **exempt** from payment. The Gemara elaborates. **Rav Huna and Rav Yehuda say** that the respondent is **obligated** to pay based on the principle: When there is a **certain** claim, e.g., that of the claimant, **and an uncertain** claim, e.g., that of the respondent, the **certain** claim **prevails. Rav Naḥman and Rabbi Yoḥanan say:** The respondent is **exempt** based on the principle: **Establish the money in the possession of its owner,** and the burden of proof rests upon the claimant. Since the claimant does not support his claim with proof, the money remains in the possession of the respondent.
 
 
 ###### Ketubot 12b:7
@@ -3778,7 +3778,7 @@ The Gemara explains: The contradiction between the *baraitot* is **not difficult
 **מַתְנִי׳** אָמַר רַבִּי יוֹסֵי: מַעֲשֶׂה בְּתִינוֹקֶת שֶׁיָּרְדָה לְמַלּאוֹת מַיִם מִן הָעַיִן, וְנֶאֱנָסָה. אָמַר רַבִּי יוֹחָנָן בֶּן נוּרִי: אִם רוֹב אַנְשֵׁי הָעִיר מַשִּׂיאִין לִכְהוּנָּה, הֲרֵי זוֹ תִּינָּשֵׂא לִכְהוּנָּה.
 
 
-**MISHNA:** **Rabbi Yosei said:** There was **an incident involving a young girl who descended to fill** her jug with **water from the spring, and she was raped,** and the identity of the rapist was unknown. **Rabbi Yoḥanan ben Nuri said: If the majority of the people of the city marry** their daughters **to** members of the **priesthood, this young girl may be married to** a member of the priesthood.
+**MISHNA: Rabbi Yosei said:** There was **an incident involving a young girl who descended to fill** her jug with **water from the spring, and she was raped,** and the identity of the rapist was unknown. **Rabbi Yoḥanan ben Nuri said: If the majority of the people of the city marry** their daughters **to** members of the **priesthood, this young girl may be married to** a member of the priesthood.
 
 
 ###### Ketubot 14b:13
@@ -3789,7 +3789,7 @@ The Gemara explains: The contradiction between the *baraitot* is **not difficult
 **גְּמָ׳** אֲמַר לֵיהּ רָבָא לְרַב נַחְמָן: רַבִּי יוֹחָנָן בֶּן נוּרִי דְּאָמַר כְּמַאן? אִי כְּרַבָּן גַּמְלִיאֵל — אֲפִילּוּ בְּרוֹב פְּסוּלִין נָמֵי מַכְשַׁר. אִי כְּרַבִּי יְהוֹשֻׁעַ — אֲפִילּוּ בְּרוֹב כְּשֵׁרִים נָמֵי פָּסֵיל! אֲמַר לֵיהּ, הָכִי אָמַר רַב יְהוּדָה אָמַר רַב:
 
 
-**GEMARA:** **Rava said to Rav Naḥman: In accordance with whose** opinion is it **that Rabbi Yoḥanan ben Nuri stated** his opinion? **If** it is **in accordance with** the opinion of **Rabban Gamliel, even in** a case where **the majority** of the people **are** of **flawed lineage as well, he deems** her **fit** to marry into the priesthood. **If** it is **in accordance with** the opinion of **Rabbi Yehoshua, even in** a case where **the majority** of the people **are** of **unflawed lineage, he deems** her **unfit** to marry into the priesthood. Rav Naḥman **said to** Rava that **this** is what **Rav Yehuda said** that **Rav said:**
+**GEMARA: Rava said to Rav Naḥman: In accordance with whose** opinion is it **that Rabbi Yoḥanan ben Nuri stated** his opinion? **If** it is **in accordance with** the opinion of **Rabban Gamliel, even in** a case where **the majority** of the people **are** of **flawed lineage as well, he deems** her **fit** to marry into the priesthood. **If** it is **in accordance with** the opinion of **Rabbi Yehoshua, even in** a case where **the majority** of the people **are** of **unflawed lineage, he deems** her **unfit** to marry into the priesthood. Rav Naḥman **said to** Rava that **this** is what **Rav Yehuda said** that **Rav said:**
 
 
 
@@ -5734,7 +5734,7 @@ The Gemara answers: It is clear that the document was ratified by the requisite 
 **גְּמָ׳** אָמַר רַב אַסִּי: מִנַּיִן לְהַפֶּה שֶׁאָסַר הוּא הַפֶּה שֶׁהִתִּיר מִן הַתּוֹרָה? שֶׁנֶּאֱמַר: ״אֶת בִּתִּי נָתַתִּי לָאִישׁ הַזֶּה לְאִשָּׁה״. ״לָאִישׁ״ — אָסְרָה, ״הַזֶּה״ — הִתִּירָה.
 
 
-**GEMARA:** **Rav Asi said: From where in the Torah** is the principle: **The mouth that prohibited is the mouth that permitted,** derived? It is derived **as it is stated: “I gave my daughter to this man [*la’ish hazeh*] as a wife”** (Deuteronomy 22:16). When the father said that he married her off **“to the man [*la’ish*]”** without revealing his identity, **he rendered her forbidden** to all men. When he then says **“this [*hazeh*],”** thereby identifying the man to whom he married her off, **he renders her permitted** to her husband.
+**GEMARA: Rav Asi said: From where in the Torah** is the principle: **The mouth that prohibited is the mouth that permitted,** derived? It is derived **as it is stated: “I gave my daughter to this man [*la’ish hazeh*] as a wife”** (Deuteronomy 22:16). When the father said that he married her off **“to the man [*la’ish*]”** without revealing his identity, **he rendered her forbidden** to all men. When he then says **“this [*hazeh*],”** thereby identifying the man to whom he married her off, **he renders her permitted** to her husband.
 
 
 ###### Ketubot 22a:7
@@ -6139,7 +6139,7 @@ The Gemara asks: **But didn’t Shmuel’s father say: Once** the court **permit
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״אֲנִי טְמֵאָה וַחֲבֶרְתִּי טְהוֹרָה״ — נֶאֱמֶנֶת. ״אֲנִי טְהוֹרָה וַחֲבֶרְתִּי טְמֵאָה״ — אֵינָהּ נֶאֱמֶנֶת. ״אֲנִי וַחֲבֶרְתִּי טְמֵאָה״ — נֶאֱמֶנֶת עַל עַצְמָהּ, וְאֵינָהּ נֶאֱמֶנֶת עַל חֲבֶרְתָּהּ. ״אֲנִי וַחֲבֶרְתִּי טְהוֹרָה״ — נֶאֱמֶנֶת עַל חֲבֶרְתָּהּ, וְאֵינָהּ נֶאֱמֶנֶת עַל עַצְמָהּ.
 
 
-**GEMARA:** **The Sages taught** in the *Tosefta* (2:2): If one of the women says: **I am tainted and my counterpart is pure, she is deemed credible** on both counts. If she says: **I am pure and my counterpart is tainted, she is not deemed credible** with regard to herself nor with regard to her counterpart. If she says: **I and my counterpart are** both **tainted, she is deemed credible with regard to herself but she is not deemed credible with regard to her counterpart.** If she says: **I and my counterpart are** both **pure, she is deemed credible with regard to her counterpart but she is not deemed credible with regard to herself.**
+**GEMARA: The Sages taught** in the *Tosefta* (2:2): If one of the women says: **I am tainted and my counterpart is pure, she is deemed credible** on both counts. If she says: **I am pure and my counterpart is tainted, she is not deemed credible** with regard to herself nor with regard to her counterpart. If she says: **I and my counterpart are** both **tainted, she is deemed credible with regard to herself but she is not deemed credible with regard to her counterpart.** If she says: **I and my counterpart are** both **pure, she is deemed credible with regard to her counterpart but she is not deemed credible with regard to herself.**
 
 
 ###### Ketubot 23b:3
@@ -6260,7 +6260,7 @@ The Gemara answers: **Lest you say** that **when is she deemed credible** to per
 **מַתְנִי׳** וְכֵן שְׁנֵי אֲנָשִׁים, זֶה אוֹמֵר ״כֹּהֵן אֲנִי״, וְזֶה אוֹמֵר ״כֹּהֵן אֲנִי״ — אֵינָן נֶאֱמָנִין. וּבִזְמַן שֶׁהֵן מְעִידִין זֶה אֶת זֶה — הֲרֵי אֵלּוּ נֶאֱמָנִין. רַבִּי יְהוּדָה אוֹמֵר: אֵין מַעֲלִין לִכְהוּנָּה עַל פִּי עֵד אֶחָד. אָמַר רַבִּי אֶלְעָזָר: אֵימָתַי — בִּמְקוֹם שֶׁיֵּשׁ עוֹרְרִין. אֲבָל בִּמְקוֹם שֶׁאֵין עוֹרְרִין — מַעֲלִין לִכְהוּנָּה עַל פִּי עֵד אֶחָד. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר מִשּׁוּם רַבִּי שִׁמְעוֹן בֶּן הַסְּגָן: מַעֲלִין לִכְהוּנָּה עַל פִּי עֵד אֶחָד.
 
 
-**MISHNA:** **And likewise,** with regard to **two men** whose lineage is unknown, and **this** man **says: I am a priest, and that** man **says: I am a priest, they are not deemed credible. And when this** man **testifies about that** man that he is a priest and vice versa, **they are deemed credible. Rabbi Yehuda says: One does not elevate** a man **to priesthood on the basis of one witness.** Two witnesses are required for that purpose. **Rabbi Elazar says: When** is that the ruling? In a case **where there are challengers** to his claim that he is a priest. **However,** in a case **where there are no challengers, one elevates** a man **to priesthood on the basis of one witness. Rabban Shimon ben Gamliel says in the name of Rabbi Shimon, son of the deputy** High Priest: **One elevates** a man **to priesthood on the basis of one witness.**
+**MISHNA: And likewise,** with regard to **two men** whose lineage is unknown, and **this** man **says: I am a priest, and that** man **says: I am a priest, they are not deemed credible. And when this** man **testifies about that** man that he is a priest and vice versa, **they are deemed credible. Rabbi Yehuda says: One does not elevate** a man **to priesthood on the basis of one witness.** Two witnesses are required for that purpose. **Rabbi Elazar says: When** is that the ruling? In a case **where there are challengers** to his claim that he is a priest. **However,** in a case **where there are no challengers, one elevates** a man **to priesthood on the basis of one witness. Rabban Shimon ben Gamliel says in the name of Rabbi Shimon, son of the deputy** High Priest: **One elevates** a man **to priesthood on the basis of one witness.**
 
 
 ###### Ketubot 23b:14
@@ -7004,7 +7004,7 @@ The Gemara asks: It **is obvious** that receiving *teruma* in court does not est
 **גְּמָ׳** אָמַר רַב שְׁמוּאֵל בַּר רַב יִצְחָק אָמַר רַב: לֹא שָׁנוּ אֶלָּא שֶׁיַּד יִשְׂרָאֵל תַּקִּיפָה עַל אוּמּוֹת הָעוֹלָם, אֲבָל יַד אוּמּוֹת הָעוֹלָם תַּקִּיפָה עַל עַצְמָן, אֲפִילּוּ עַל יְדֵי מָמוֹן — אֲסוּרָה לְבַעְלָהּ.
 
 
-**GEMARA:** **Rav Shmuel bar Rav Yitzḥak said** that **Rav said: They taught** this mishna **only** in a case **where the authority of the Jewish people is dominant over the nations of the world,** and the gentiles are law-abiding citizens. **However, when the authority of the nations of the world is dominant over themselves,** a euphemism for dominance over the Jewish people, **even** a woman who was imprisoned **due to a monetary** offense **is forbidden to her husband,** as there is nothing preventing her jailers from violating her.
+**GEMARA: Rav Shmuel bar Rav Yitzḥak said** that **Rav said: They taught** this mishna **only** in a case **where the authority of the Jewish people is dominant over the nations of the world,** and the gentiles are law-abiding citizens. **However, when the authority of the nations of the world is dominant over themselves,** a euphemism for dominance over the Jewish people, **even** a woman who was imprisoned **due to a monetary** offense **is forbidden to her husband,** as there is nothing preventing her jailers from violating her.
 
 
 ###### Ketubot 26b:8
@@ -7417,7 +7417,7 @@ The Gemara says: There is no proof that Rav Pappa’s opinion is contingent upon
 **מַתְנִי׳** אָמַר רַבִּי זְכַרְיָה בֶּן הַקַּצָּב: הַמָּעוֹן הַזֶּה! לֹא זָזָה יָדָהּ מִתּוֹךְ יָדִי מִשָּׁעָה שֶׁנִּכְנְסוּ גּוֹיִם לִירוּשָׁלַיִם וְעַד שֶׁיָּצְאוּ. אָמְרוּ לוֹ: אֵין אָדָם מֵעִיד עַל עַצְמוֹ.
 
 
-**MISHNA:** **Rabbi Zekharya ben HaKatzav said:** I swear by **this abode** of the Divine Presence that my wife’s **hand did not move from my hand from the time that the gentiles entered Jerusalem until they left,** and I know for a fact that she was not defiled. The Sages **said to him: A person cannot testify about himself.** The legal status of one’s wife is like his own status in this regard. Therefore, your testimony is not accepted, and your wife is forbidden to you.
+**MISHNA: Rabbi Zekharya ben HaKatzav said:** I swear by **this abode** of the Divine Presence that my wife’s **hand did not move from my hand from the time that the gentiles entered Jerusalem until they left,** and I know for a fact that she was not defiled. The Sages **said to him: A person cannot testify about himself.** The legal status of one’s wife is like his own status in this regard. Therefore, your testimony is not accepted, and your wife is forbidden to you.
 
 
 ###### Ketubot 27b:18
@@ -7541,7 +7541,7 @@ The Gemara relates: There was an incident concerning **this** divorced, **betrot
 **מַתְנִי׳** וְאֵלּוּ נֶאֱמָנִין לְהָעִיד בְּגוֹדְלָן מַה שֶּׁרָאוּ בְּקוֹטְנָן. נֶאֱמָן אָדָם לוֹמַר: ״זֶה כְּתַב יָדוֹ שֶׁל אַבָּא״, וְ״זֶה כְּתַב יָדוֹ שֶׁל רַבִּי״, וְ״זֶה כְּתַב יָדוֹ שֶׁל אָחִי״.
 
 
-**MISHNA:** **And these are deemed credible to testify in their majority** with regard to **what they saw in their minority. A person is deemed credible to say: This is my father’s handwriting, and** to say: **This is my teacher’s handwriting; and** to say: **This is my brother’s handwriting,** even though he never saw their handwriting after reaching majority.
+**MISHNA: And these are deemed credible to testify in their majority** with regard to **what they saw in their minority. A person is deemed credible to say: This is my father’s handwriting, and** to say: **This is my teacher’s handwriting; and** to say: **This is my brother’s handwriting,** even though he never saw their handwriting after reaching majority.
 
 
 ###### Ketubot 28a:9
@@ -7574,7 +7574,7 @@ The Gemara relates: There was an incident concerning **this** divorced, **betrot
 **גְּמָ׳** אָמַר רַב הוּנָא בְּרֵיהּ דְּרַב יְהוֹשֻׁעַ: וְהוּא שֶׁיֵּשׁ גָּדוֹל עִמּוֹ.
 
 
-**GEMARA:** **Rav Huna, son of Rav Yehoshua, said: And** the mishna said that one is deemed credible to testify about handwriting he saw as a minor only **when there is** a witness who saw the handwriting as an **adult** testifying **with him.**
+**GEMARA: Rav Huna, son of Rav Yehoshua, said: And** the mishna said that one is deemed credible to testify about handwriting he saw as a minor only **when there is** a witness who saw the handwriting as an **adult** testifying **with him.**
 
 
 ###### Ketubot 28a:12
@@ -7797,7 +7797,7 @@ The Gemara asks about a term employed in the *baraita*: **What is** the meaning 
 **אֵלּוּ נְעָרוֹת** שֶׁיֵּשׁ לָהֶן קְנָס: הַבָּא עַל הַמַּמְזֶרֶת וְעַל הַנְּתִינָה וְעַל הַכּוּתִית, הַבָּא עַל הַגִּיּוֹרֶת וְעַל הַשְּׁבוּיָה וְעַל הַשִּׁפְחָה שֶׁנִּפְדּוּ וְשֶׁנִּתְגַּיְּירוּ וְשֶׁנִּשְׁתַּחְרְרוּ, פְּחוּתוֹת מִבְּנוֹת שָׁלֹשׁ שָׁנִים וְיוֹם אֶחָד.
 
 
-**MISHNA:** **These** are the cases of **young women for whom there is a fine** paid **to their** fathers by one who rapes them: **One who engages in intercourse with a *mamzeret*, or with a Gibeonite woman [*netina*],** who are given [*netunim*] to the service of the people and the altar (see Joshua 9:27), **or with a Samaritan woman [*kutit*].** In addition, the same applies to **one who engages in intercourse with a female convert, or with a captive woman, or with a maidservant,** provided **that** the captives **were ransomed,** or **that** the converts **converted, or that** the maidservants **were liberated** when they were **less than three years and one day old,** as only in that case do they maintain the presumptive status of a virgin.
+**MISHNA: These** are the cases of **young women for whom there is a fine** paid **to their** fathers by one who rapes them: **One who engages in intercourse with a *mamzeret*, or with a Gibeonite woman [*netina*],** who are given [*netunim*] to the service of the people and the altar (see Joshua 9:27), **or with a Samaritan woman [*kutit*].** In addition, the same applies to **one who engages in intercourse with a female convert, or with a captive woman, or with a maidservant,** provided **that** the captives **were ransomed,** or **that** the converts **converted, or that** the maidservants **were liberated** when they were **less than three years and one day old,** as only in that case do they maintain the presumptive status of a virgin.
 
 
 ###### Ketubot 29a:2
@@ -9385,7 +9385,7 @@ The *baraita* continues: **Sumakhos says in the name of Rabbi Meir: A blind** wo
 **מַתְנִי׳** וְאֵלּוּ שֶׁאֵין לָהֶן קְנָס: הַבָּא עַל הַגִּיּוֹרֶת וְעַל הַשְּׁבוּיָה וְעַל הַשִּׁפְחָה שֶׁנִּפְדּוּ וְשֶׁנִּתְגַּיְּירוּ וְשֶׁנִּשְׁתַּחְרְרוּ, יְתֵירוֹת עַל בְּנוֹת שָׁלֹשׁ שָׁנִים וְיוֹם אֶחָד. רַבִּי יְהוּדָה אוֹמֵר: שְׁבוּיָה שֶׁנִּפְדֵּית — הֲרֵי הִיא בִּקְדוּשָּׁתָהּ, אַף עַל פִּי שֶׁגְּדוֹלָה.
 
 
-**MISHNA:** **And these** are the cases of young women **who do not** have **a fine** paid to their fathers when they are raped or seduced: **One who has intercourse with a convert or with a captive** woman **or with a** gentile **maidservant, who were redeemed, converted, or emancipated** when they were **more than three years and one day** old, as presumably they are no longer virgins. **Rabbi Yehuda says: A captive** woman **who was redeemed** remains **in her** state of **sanctity even though** she is **an adult,** as it cannot be stated that she certainly engaged in intercourse.
+**MISHNA: And these** are the cases of young women **who do not** have **a fine** paid to their fathers when they are raped or seduced: **One who has intercourse with a convert or with a captive** woman **or with a** gentile **maidservant, who were redeemed, converted, or emancipated** when they were **more than three years and one day** old, as presumably they are no longer virgins. **Rabbi Yehuda says: A captive** woman **who was redeemed** remains **in her** state of **sanctity even though** she is **an adult,** as it cannot be stated that she certainly engaged in intercourse.
 
 
 ###### Ketubot 36b:7
@@ -9407,7 +9407,7 @@ The mishna resumes its list of the cases of young women who are not entitled to 
 **גְּמָ׳** אָמַר רַבִּי יוֹחָנָן: רַבִּי יְהוּדָה וְרַבִּי דּוֹסָא אָמְרוּ דָּבָר אֶחָד. רַבִּי יְהוּדָה — הָא דַּאֲמַרַן. רַבִּי דּוֹסָא, דְּתַנְיָא: שְׁבוּיָה — אוֹכֶלֶת בִּתְרוּמָה, דִּבְרֵי רַבִּי דּוֹסָא. אָמַר רַבִּי דּוֹסָא: וְכִי מָה עָשָׂה לָהּ עַרְבִי הַלָּז? וְכִי מִפְּנֵי שֶׁמִּיעֵךְ לָהּ בֵּין דַּדֶּיהָ, פְּסָלָהּ מִן הַכְּהוּנָּה?
 
 
-**GEMARA:** **Rabbi Yoḥanan said: Rabbi Yehuda and Rabbi Dosa said one** and the same **thing** with regard to a captive woman. The statement of **Rabbi Yehuda** is **that** which **we said** in the mishna. The statement of **Rabbi Dosa** is **as it is taught** in a *baraita*: **A captive** daughter or wife of a priest, who was redeemed, **partakes of *teruma*;** this is **the statement of Rabbi Dosa.** In explanation, **Rabbi Dosa said: And what did this Arab** who took her captive **do to her? And due to** the fact **that he** lasciviously **squeezed between her breasts,** did he **render her unfit** to marry into **the priesthood?** Although he may have taken liberties with her, there is no concern that he had relations with her.
+**GEMARA: Rabbi Yoḥanan said: Rabbi Yehuda and Rabbi Dosa said one** and the same **thing** with regard to a captive woman. The statement of **Rabbi Yehuda** is **that** which **we said** in the mishna. The statement of **Rabbi Dosa** is **as it is taught** in a *baraita*: **A captive** daughter or wife of a priest, who was redeemed, **partakes of *teruma*;** this is **the statement of Rabbi Dosa.** In explanation, **Rabbi Dosa said: And what did this Arab** who took her captive **do to her? And due to** the fact **that he** lasciviously **squeezed between her breasts,** did he **render her unfit** to marry into **the priesthood?** Although he may have taken liberties with her, there is no concern that he had relations with her.
 
 
 ###### Ketubot 36b:9
@@ -9845,7 +9845,7 @@ The Gemara asks: **And didn’t you incidentally learn** the following conclusio
 **גְּמָ׳** מַאי טַעְמָא דְּרַבִּי יוֹסֵי הַגְּלִילִי — אָמַר קְרָא: ״אֲשֶׁר לֹא אוֹרָשָׂה״, הָא אוֹרָסָה — אֵין לָהּ קְנָס. וְרַבִּי עֲקִיבָא? ״אֲשֶׁר לֹא אוֹרָשָׂה״ — לְאָבִיהָ, הָא אוֹרְסָה — לְעַצְמָהּ.
 
 
-**GEMARA:** **What is the rationale** for the opinion of **Rabbi Yosei HaGelili?** It is as **the verse states:** “If a man finds a young woman who is a virgin **who was not betrothed”** (Deuteronomy 22:28), from which it may be inferred: If **she was betrothed she does not have** a **fine** for rape. The Gemara asks: **And** how does **Rabbi Akiva** explain this verse? The Gemara answers that the verse states: If it is a young woman **who was not betrothed,** the fine is paid **to her father,** from which it may be inferred: If **she was betrothed,** the fine is paid **to** the betrothed woman **herself.**
+**GEMARA: What is the rationale** for the opinion of **Rabbi Yosei HaGelili?** It is as **the verse states:** “If a man finds a young woman who is a virgin **who was not betrothed”** (Deuteronomy 22:28), from which it may be inferred: If **she was betrothed she does not have** a **fine** for rape. The Gemara asks: **And** how does **Rabbi Akiva** explain this verse? The Gemara answers that the verse states: If it is a young woman **who was not betrothed,** the fine is paid **to her father,** from which it may be inferred: If **she was betrothed,** the fine is paid **to** the betrothed woman **herself.**
 
 
 ###### Ketubot 38a:8
@@ -10082,7 +10082,7 @@ Abaye retorted: **How can** these cases be **compared? There,** in the case of m
 **מַתְנִי׳** הַמְפַתֶּה נוֹתֵן שְׁלֹשָׁה דְּבָרִים, וְהָאוֹנֵס אַרְבָּעָה. הַמְפַתֶּה נוֹתֵן בּוֹשֶׁת וּפְגָם וּקְנָס, מוֹסִיף עָלָיו אוֹנֵס שֶׁנּוֹתֵן אֶת הַצַּעַר. מָה בֵּין אוֹנֵס לִמְפַתֶּה: הָאוֹנֵס נוֹתֵן אֶת הַצַּעַר, וְהַמְפַתֶּה אֵינוֹ נוֹתֵן אֶת הַצַּעַר. הָאוֹנֵס נוֹתֵן מִיָּד, וְהַמְפַתֶּה לִכְשֶׁיּוֹצִיא. הָאוֹנֵס שׁוֹתֶה בַּעֲצִיצוֹ, וְהַמְפַתֶּה, אִם רָצָה לְהוֹצִיא — מוֹצִיא.
 
 
-**MISHNA:** **The seducer gives** the father of his victim **three things, and the rapist** gives the father **four.** The mishna specifies: **The seducer gives** the father payments for **humiliation, degradation, and** the **fine. A rapist adds** an addition to **his** payments, **as he** also **gives** payment for the **pain. What** are the differences **between** the *halakha* of **a rapist and** that of **a seducer? The rapist gives** payment for **the pain, and the seducer does not give** payment for **the pain. The rapist gives** payment **immediately, and the seducer** does not pay those payments immediately but only **when he releases** her. **The rapist drinks from his vessel [*atzitzo*],** i.e., marries the woman he raped, perforce, **and the seducer, if he wishes to release** her, **he releases** her.
+**MISHNA: The seducer gives** the father of his victim **three things, and the rapist** gives the father **four.** The mishna specifies: **The seducer gives** the father payments for **humiliation, degradation, and** the **fine. A rapist adds** an addition to **his** payments, **as he** also **gives** payment for the **pain. What** are the differences **between** the *halakha* of **a rapist and** that of **a seducer? The rapist gives** payment for **the pain, and the seducer does not give** payment for **the pain. The rapist gives** payment **immediately, and the seducer** does not pay those payments immediately but only **when he releases** her. **The rapist drinks from his vessel [*atzitzo*],** i.e., marries the woman he raped, perforce, **and the seducer, if he wishes to release** her, **he releases** her.
 
 
 ###### Ketubot 39a:8
@@ -10286,7 +10286,7 @@ The mishna continues: **A rapist drinks from his vessel,** and the seducer is no
 **גְּמָ׳** אָמַר רַבָּה בַּר בַּר חָנָה אָמַר רַבִּי יוֹחָנָן: רַבִּי אֶלְעָזָר בְּשִׁיטַת רַבִּי עֲקִיבָא רַבּוֹ אֲמָרָהּ, דְּאָמַר: יֵשׁ לָהּ קְנָס וּקְנָסָהּ לְעַצְמָהּ. מִמַּאי — מִדְּקָתָנֵי: יְתוֹמָה, רַבִּי אֶלְעָזָר אוֹמֵר: הָאוֹנֵס חַיָּיב, וְהַמְפַתֶּה פָּטוּר.
 
 
-**GEMARA:** **Rabba bar bar Ḥana said** that **Rabbi Yoḥanan said: Rabbi Elazar stated** his opinion **in accordance** with the opinion of **Rabbi Akiva, his teacher, as** with regard to a young woman who was betrothed and divorced and then raped, Rabbi Akiva **said** in an earlier mishna: **She is entitled to** a **fine** for rape **and her fine** is paid **to her.** Rabbi Yosei HaGelili says: She is not entitled to a fine for rape. **And from where** do we know that Rabbi Elazar’s opinion corresponds to the opinion of his teacher? **From** the fact **that** the mishna **teaches** with regard to **an orphan** that **Rabbi Elazar says: One who rapes** her **is obligated** to pay the fine **and one who seduces** her **is exempt** from payment.
+**GEMARA: Rabba bar bar Ḥana said** that **Rabbi Yoḥanan said: Rabbi Elazar stated** his opinion **in accordance** with the opinion of **Rabbi Akiva, his teacher, as** with regard to a young woman who was betrothed and divorced and then raped, Rabbi Akiva **said** in an earlier mishna: **She is entitled to** a **fine** for rape **and her fine** is paid **to her.** Rabbi Yosei HaGelili says: She is not entitled to a fine for rape. **And from where** do we know that Rabbi Elazar’s opinion corresponds to the opinion of his teacher? **From** the fact **that** the mishna **teaches** with regard to **an orphan** that **Rabbi Elazar says: One who rapes** her **is obligated** to pay the fine **and one who seduces** her **is exempt** from payment.
 
 
 ###### Ketubot 40a:6
@@ -10319,7 +10319,7 @@ The Gemara asks: **An orphan?** That is **obvious,** as she has no father and is
 **מַתְנִי׳** אֵיזֶהוּ בּוֹשֶׁת? הַכֹּל לְפִי הַמְבַיֵּישׁ וְהַמִּתְבַּיֵּישׁ. פְּגָם — רוֹאִין אוֹתָהּ כְּאִילּוּ הִיא שִׁפְחָה נִמְכֶּרֶת בַּשּׁוּק, כַּמָּה הָיְתָה יָפָה, וְכַמָּה הִיא יָפָה. קְנָס — שָׁוֶה בְּכׇל אָדָם, וְכֹל שֶׁיֵּשׁ לוֹ קִצְבָה מִן הַתּוֹרָה — שָׁוֶה בְּכׇל אָדָם.
 
 
-**MISHNA:** **What is humiliation?** How is the payment for humiliation during rape or seduction assessed? It is **all based on the one who humiliated and the one who was humiliated.** The price will vary depending on the lineage of the family of the rape victim and the nature of the attacker. How is her **degradation** assessed? **One considers her as though she were a maidservant sold in the marketplace,** and assesses **how much she was worth** beforehand **and how much she is** currently **worth,** after the rape or seduction. The sum of the **fine is equal for all people, and** the principle is: **Any** payment **that has a fixed** sum **by Torah law is equal for all people,** regardless of the lineage and the physical state of the attacker or the victim.
+**MISHNA: What is humiliation?** How is the payment for humiliation during rape or seduction assessed? It is **all based on the one who humiliated and the one who was humiliated.** The price will vary depending on the lineage of the family of the rape victim and the nature of the attacker. How is her **degradation** assessed? **One considers her as though she were a maidservant sold in the marketplace,** and assesses **how much she was worth** beforehand **and how much she is** currently **worth,** after the rape or seduction. The sum of the **fine is equal for all people, and** the principle is: **Any** payment **that has a fixed** sum **by Torah law is equal for all people,** regardless of the lineage and the physical state of the attacker or the victim.
 
 
 ###### Ketubot 40a:9
@@ -10432,7 +10432,7 @@ The Gemara asks: With regard to **a non-virgin maidservant to serve him;** if he
 **מַתְנִי׳** כׇּל מָקוֹם שֶׁיֵּשׁ מֶכֶר — אֵין קְנָס. וְכׇל מָקוֹם שֶׁיֵּשׁ קְנָס — אֵין מֶכֶר. קְטַנָּה — יֵשׁ לָהּ מֶכֶר, וְאֵין לָהּ קְנָס. נַעֲרָה — יֵשׁ לָהּ קְנָס, וְאֵין לָהּ מֶכֶר. הַבּוֹגֶרֶת — אֵין לָהּ לֹא מֶכֶר וְלֹא קְנָס.
 
 
-**MISHNA:** **Any place where there is sale** by a father of his minor daughter as a Hebrew maidservant, **there is no fine** if she is raped. **And any place where there is a fine,** when a young woman is raped; **there is no sale** by the father. The Gemara specifies: **A minor is subject to sale** by her father, **and she is not entitled to a fine** if she is raped. **A young woman is entitled to a fine** if she is raped **and is not subject to sale. A grown woman is neither subject to sale nor entitled to a fine.**
+**MISHNA: Any place where there is sale** by a father of his minor daughter as a Hebrew maidservant, **there is no fine** if she is raped. **And any place where there is a fine,** when a young woman is raped; **there is no sale** by the father. The Gemara specifies: **A minor is subject to sale** by her father, **and she is not entitled to a fine** if she is raped. **A young woman is entitled to a fine** if she is raped **and is not subject to sale. A grown woman is neither subject to sale nor entitled to a fine.**
 
 
 ###### Ketubot 40b:10
@@ -10443,7 +10443,7 @@ The Gemara asks: With regard to **a non-virgin maidservant to serve him;** if he
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר רַב: זוֹ דִּבְרֵי רַבִּי מֵאִיר, אֲבָל חֲכָמִים אוֹמְרִים: יֵשׁ לָהּ קְנָס בִּמְקוֹם מֶכֶר. דְּתַנְיָא: קְטַנָּה מִבַּת יוֹם אֶחָד וְעַד שֶׁתָּבִיא שְׁתֵּי שְׂעָרוֹת — יֵשׁ לָהּ מֶכֶר וְאֵין לָהּ קְנָס. מִשֶּׁתָּבִיא שְׁתֵּי שְׂעָרוֹת עַד שֶׁתִּיבְגַּר — יֵשׁ לָהּ קְנָס וְאֵין לָהּ מֶכֶר, דִּבְרֵי רַבִּי מֵאִיר. שֶׁהָיָה רַבִּי מֵאִיר אוֹמֵר: כׇּל מָקוֹם שֶׁיֵּשׁ מֶכֶר — אֵין קְנָס, וְכׇל מָקוֹם שֶׁיֵּשׁ קְנָס — אֵין מֶכֶר. וַחֲכָמִים אוֹמְרִים: קְטַנָּה מִבַּת שָׁלֹשׁ שָׁנִים וְיוֹם אֶחָד וְעַד שֶׁתִּיבְגַּר — יֵשׁ לָהּ קְנָס.
 
 
-**GEMARA:** **Rav Yehuda said** that **Rav said: This** *halakha* in the mishna is **the statement of Rabbi Meir, but the Rabbis say: She is entitled to a fine** even **where** there is **a sale, as it is taught** in a *baraita*: **A minor** girl, **from one day old until she grows two** pubic **hairs, is subject to sale and is not entitled to a fine. From when she grows two** pubic **hairs** and becomes a young woman **until she matures** into a grown woman, **she is entitled to a fine and she is not subject to sale;** this is **the statement of Rabbi Meir, as Rabbi Meir would state** the principle: **Any place where there is a sale there is no fine, and any place where there is a fine there is no sale. And the Rabbis say: A minor** girl **from the age of three years and one day until she matures** into a grown woman **is entitled to a fine.**
+**GEMARA: Rav Yehuda said** that **Rav said: This** *halakha* in the mishna is **the statement of Rabbi Meir, but the Rabbis say: She is entitled to a fine** even **where** there is **a sale, as it is taught** in a *baraita*: **A minor** girl, **from one day old until she grows two** pubic **hairs, is subject to sale and is not entitled to a fine. From when she grows two** pubic **hairs** and becomes a young woman **until she matures** into a grown woman, **she is entitled to a fine and she is not subject to sale;** this is **the statement of Rabbi Meir, as Rabbi Meir would state** the principle: **Any place where there is a sale there is no fine, and any place where there is a fine there is no sale. And the Rabbis say: A minor** girl **from the age of three years and one day until she matures** into a grown woman **is entitled to a fine.**
 
 
 ###### Ketubot 40b:11
@@ -10490,7 +10490,7 @@ The Gemara relates: **Rav Pappa, son** of **Rav Ḥanan, from** a place called *
 **מַתְנִי׳** הָאוֹמֵר: ״פִּתִּיתִי אֶת בִּתּוֹ שֶׁל פְּלוֹנִי״ — מְשַׁלֵּם בּוֹשֶׁת וּפְגָם עַל פִּי עַצְמוֹ, וְאֵין מְשַׁלֵּם קְנָס. הָאוֹמֵר: ״גָּנַבְתִּי״ — מְשַׁלֵּם אֶת הַקֶּרֶן עַל פִּי עַצְמוֹ, וְאֵין מְשַׁלֵּם תַּשְׁלוּמֵי כֶפֶל וְתַשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה. ״הֵמִית שׁוֹרִי אֶת פְּלוֹנִי״, אוֹ ״שׁוֹרוֹ שֶׁל פְּלוֹנִי״ — הֲרֵי זֶה מְשַׁלֵּם עַל פִּי עַצְמוֹ. ״הֵמִית שׁוֹרִי עַבְדּוֹ שֶׁל פְּלוֹנִי״ — אֵין מְשַׁלֵּם עַל פִּי עַצְמוֹ. זֶה הַכְּלָל: כׇּל הַמְשַׁלֵּם יָתֵר עַל מַה שֶּׁהִזִּיק — אֵינוֹ מְשַׁלֵּם עַל פִּי עַצְמוֹ.
 
 
-**MISHNA:** **One who says: I seduced the daughter of so-and-so, pays** compensation for **humiliation and degradation** based **on his own** admission, **but does not pay** the **fine.** Similarly, **one who says: I stole, pays the principal,** the value of the stolen goods, **based on his own** admission, **but does not pay** the **double payment and** the **payment four and five** times the principal for the slaughter or sale of the sheep or ox that he stole. Likewise if he confessed: **My ox killed so-and-so, or:** My ox killed **an ox** belonging to **so-and-so, this** owner **pays** based **on his own** admission. However, if he said: **My ox killed a slave** belonging to **so-and-so, he does not pay** based **on his own** admission as that payment is a fine. **This is the principle: Anyone who pays more than what he damaged,** the payments are fines and therefore **he does not pay** based **on his own** admission. He pays only based on the testimony of others.
+**MISHNA: One who says: I seduced the daughter of so-and-so, pays** compensation for **humiliation and degradation** based **on his own** admission, **but does not pay** the **fine.** Similarly, **one who says: I stole, pays the principal,** the value of the stolen goods, **based on his own** admission, **but does not pay** the **double payment and** the **payment four and five** times the principal for the slaughter or sale of the sheep or ox that he stole. Likewise if he confessed: **My ox killed so-and-so, or:** My ox killed **an ox** belonging to **so-and-so, this** owner **pays** based **on his own** admission. However, if he said: **My ox killed a slave** belonging to **so-and-so, he does not pay** based **on his own** admission as that payment is a fine. **This is the principle: Anyone who pays more than what he damaged,** the payments are fines and therefore **he does not pay** based **on his own** admission. He pays only based on the testimony of others.
 
 
 ###### Ketubot 41a:2
@@ -11239,7 +11239,7 @@ We are dealing with a case **when he injured her in her face,** and therefore he
 **מַתְנִי׳** הַמְאָרֵס אֶת בִּתּוֹ וְגֵרְשָׁהּ, אֵירְסָהּ וְנִתְאַרְמְלָה — כְּתוּבָּתָהּ שֶׁלּוֹ. הִשִּׂיאָהּ וְגֵרְשָׁהּ, הִשִּׂיאָהּ וְנִתְאַרְמְלָה — כְּתוּבָּתָהּ שֶׁלָּהּ. רַבִּי יְהוּדָה אוֹמֵר: הָרִאשׁוֹנָה שֶׁל אָב. אָמְרוּ לוֹ: אִם מִשֶּׁהִשִּׂיאָהּ, אֵין לְאָבִיהָ רְשׁוּת בָּהּ.
 
 
-**MISHNA:** **One who betroths his** minor **daughter** to a man, **and** the man subsequently **divorces her,** and her father then **betroths her** to another, **and she is widowed,** the payment specified in **her marriage contract,** even from her second husband, **is his,** i.e., it belongs to the father. However, if her father **married her** off **and** her husband **divorced her,** and her father then **married her** to another man **and she was widowed,** even the payment specified in **her marriage contract** from her first marriage **is hers. Rabbi Yehuda says** that the payment specified in **the first** marriage contract belongs **to** the **father. They said to him: If** it **was after he married her** off, even the first time, **her father no** longer **has authority over her.**
+**MISHNA: One who betroths his** minor **daughter** to a man, **and** the man subsequently **divorces her,** and her father then **betroths her** to another, **and she is widowed,** the payment specified in **her marriage contract,** even from her second husband, **is his,** i.e., it belongs to the father. However, if her father **married her** off **and** her husband **divorced her,** and her father then **married her** to another man **and she was widowed,** even the payment specified in **her marriage contract** from her first marriage **is hers. Rabbi Yehuda says** that the payment specified in **the first** marriage contract belongs **to** the **father. They said to him: If** it **was after he married her** off, even the first time, **her father no** longer **has authority over her.**
 
 
 ###### Ketubot 43b:4
@@ -12181,7 +12181,7 @@ The Gemara asks: In **accordance with whose** opinion is this ruling of Rabbi Yo
 **מַתְנִי׳** הָאָב זַכַּאי בְּבִתּוֹ בְּקִידּוּשֶׁיהָ בְּכֶסֶף, בִּשְׁטָר, וּבְבִיאָה. זַכַּאי בִּמְצִיאָתָהּ, וּבְמַעֲשֵׂה יָדֶיהָ, וּבַהֲפָרַת נְדָרֶיהָ, וּמְקַבֵּל אֶת גִּיטָּהּ. וְאֵינוֹ אוֹכֵל פֵּירוֹת בְּחַיֶּיהָ.
 
 
-**MISHNA:** **A father has authority** over **his daughter** with regard to **her betrothal through money, through** a marriage **document, or through intercourse.** Likewise, a father **is entitled to items she** has **found, and to her earnings, and to** effect **the nullification of her vows,** i.e., a father may nullify his daughter’s vows. **And he accepts her bill of divorce** on her behalf if she is divorced from betrothal before she becomes a grown woman. **And** although he inherits her property when she dies, e.g., property she inherited from her mother’s family, **he does not consume the produce** of her property **during her lifetime.**
+**MISHNA: A father has authority** over **his daughter** with regard to **her betrothal through money, through** a marriage **document, or through intercourse.** Likewise, a father **is entitled to items she** has **found, and to her earnings, and to** effect **the nullification of her vows,** i.e., a father may nullify his daughter’s vows. **And he accepts her bill of divorce** on her behalf if she is divorced from betrothal before she becomes a grown woman. **And** although he inherits her property when she dies, e.g., property she inherited from her mother’s family, **he does not consume the produce** of her property **during her lifetime.**
 
 
 ###### Ketubot 46b:3
@@ -12955,7 +12955,7 @@ This is **as** the *tanna* of **the school of Rabbi Yishmael taught: “But the 
 **מַתְנִי׳** הָאָב אֵינוֹ חַיָּיב בִּמְזוֹנוֹת בִּתּוֹ. זֶה מִדְרָשׁ דָּרַשׁ רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה לִפְנֵי חֲכָמִים בַּכֶּרֶם בְּיַבְנֶה: הַבָּנִים יִירְשׁוּ וְהַבָּנוֹת יִזּוֹנוּ. מָה הַבָּנִים אֵינָן יוֹרְשִׁין אֶלָּא לְאַחַר מִיתַת הָאָב — אַף הַבָּנוֹת אֵין נִיזּוֹנוֹת אֶלָּא לְאַחַר מִיתַת אֲבִיהֶן.
 
 
-**MISHNA:** **A father is not obligated to** provide **his daughter’s sustenance. This exposition was expounded** by **Rabbi Elazar ben Azarya before the Sages in the vineyard of Yavne:** Since the Sages instituted that after the father’s death, **the sons inherit** the sum of money specified in their mother’s marriage contract, **and the daughters are sustained** from their father’s estate, these the two *halakhot* are equated: **Just as the sons inherit only after the father’s death,** not during his lifetime, **so too, the daughters are sustained** from his property **only after their father’s death.**
+**MISHNA: A father is not obligated to** provide **his daughter’s sustenance. This exposition was expounded** by **Rabbi Elazar ben Azarya before the Sages in the vineyard of Yavne:** Since the Sages instituted that after the father’s death, **the sons inherit** the sum of money specified in their mother’s marriage contract, **and the daughters are sustained** from their father’s estate, these the two *halakhot* are equated: **Just as the sons inherit only after the father’s death,** not during his lifetime, **so too, the daughters are sustained** from his property **only after their father’s death.**
 
 
 ###### Ketubot 49a:7
@@ -14109,7 +14109,7 @@ Similarly, if he omitted from the marriage contract the clause: **You will sit i
 **גְּמָ׳** אָמַר רַבִּי יוֹחָנָן מִשּׁוּם רַבִּי שִׁמְעוֹן בֶּן יוֹחַאי: מִפְּנֵי מָה הִתְקִינוּ כְּתוּבַּת בְּנִין דִּכְרִין — כְּדֵי שֶׁיִּקְפּוֹץ אָדָם וְיִכְתּוֹב לְבִתּוֹ כִּבְנוֹ.
 
 
-**GEMARA:** **Rabbi Yoḥanan said in the name of Rabbi Shimon ben Yoḥai: For what reason did** the Sages **enact the marriage document concerning male children?** It was enacted **so that a man will** be willing to **take the initiative and write** an agreement to give **his daughter** a dowry **as** large as the portion of his possessions that **his son** will receive as an inheritance. The marriage document concerning male children ensures that even if one’s daughter dies and her husband inherits her possessions, the dowry will eventually be inherited by her sons when her husband dies. Since the father of the bride knows that his grandchildren will inherit the dowry, he will give a larger dowry.
+**GEMARA: Rabbi Yoḥanan said in the name of Rabbi Shimon ben Yoḥai: For what reason did** the Sages **enact the marriage document concerning male children?** It was enacted **so that a man will** be willing to **take the initiative and write** an agreement to give **his daughter** a dowry **as** large as the portion of his possessions that **his son** will receive as an inheritance. The marriage document concerning male children ensures that even if one’s daughter dies and her husband inherits her possessions, the dowry will eventually be inherited by her sons when her husband dies. Since the father of the bride knows that his grandchildren will inherit the dowry, he will give a larger dowry.
 
 
 ###### Ketubot 52b:10
@@ -14855,7 +14855,7 @@ After their father died, **they came before Reish Lakish** for his ruling, and h
 **אַף עַל פִּי** שֶׁאָמְרוּ בְּתוּלָה גּוֹבָה מָאתַיִם וְאַלְמָנָה מָנֶה, אִם רָצָה לְהוֹסִיף אֲפִילּוּ מֵאָה מָנֶה — יוֹסִיף. נִתְאַרְמְלָה אוֹ נִתְגָּרְשָׁה, בֵּין מִן הָאֵרוּסִין בֵּין מִן הַנִּשּׂוּאִין — גּוֹבָה אֶת הַכֹּל. רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה אוֹמֵר: מִן הַנִּשּׂוּאִין — גּוֹבָה אֶת הַכֹּל, מִן הָאֵירוּסִין — בְּתוּלָה גּוֹבָה מָאתַיִם וְאַלְמָנָה מָנֶה, שֶׁלֹּא כָּתַב לָהּ אֶלָּא עַל מְנָת לְכוֹנְסָהּ.
 
 
-**MISHNA:** **Although they said** as a principle that **a virgin collects two hundred** dinars as payment for her marriage contract **and** that **a widow** collects **one hundred dinars, if** the husband **wishes to add even** an additional **ten thousand** dinars, **he may add** it. If **she is** then **widowed or divorced, whether from betrothal** or **whether from marriage, she collects the entire** amount, including the additional sum. **Rabbi Elazar ben Azarya says:** If she is widowed or divorced **from marriage, she collects the total** amount, but if she is widowed or divorced **from betrothal, a virgin collects two hundred** dinars **and a widow one hundred** dinars. This is **because he wrote** the additional amount **for her** in the marriage contract **only in order to marry her.**
+**MISHNA: Although they said** as a principle that **a virgin collects two hundred** dinars as payment for her marriage contract **and** that **a widow** collects **one hundred dinars, if** the husband **wishes to add even** an additional **ten thousand** dinars, **he may add** it. If **she is** then **widowed or divorced, whether from betrothal** or **whether from marriage, she collects the entire** amount, including the additional sum. **Rabbi Elazar ben Azarya says:** If she is widowed or divorced **from marriage, she collects the total** amount, but if she is widowed or divorced **from betrothal, a virgin collects two hundred** dinars **and a widow one hundred** dinars. This is **because he wrote** the additional amount **for her** in the marriage contract **only in order to marry her.**
 
 
 ###### Ketubot 54b:7
@@ -15902,7 +15902,7 @@ The Gemara answers: The practical difference **between them is** with regard to 
 **מַתְנִי׳** הַמַּקְדִּישׁ מַעֲשֵׂה יְדֵי אִשְׁתּוֹ — הֲרֵי זוֹ עוֹשָׂה וְאוֹכֶלֶת. הַמּוֹתָר, רַבִּי מֵאִיר אוֹמֵר: הֶקְדֵּשׁ, רַבִּי יוֹחָנָן הַסַּנְדְּלָר אוֹמֵר: חוּלִּין.
 
 
-**MISHNA:** **If one consecrates his wife’s earnings,** meaning anything she produces, such as thread that she spins from wool, which, according to the Sages’ ordinance, belongs to her husband, **she may work and sustain** herself from her earnings, as the consecration is ineffective. However, there is a dispute with regard to **the surplus,** meaning any earnings she produces in excess of the amount she is required to produce for her husband. **Rabbi Meir says:** The surplus is **consecrated** property, and **Rabbi Yoḥanan the Cobbler says:** The surplus is also **non-sacred.**
+**MISHNA: If one consecrates his wife’s earnings,** meaning anything she produces, such as thread that she spins from wool, which, according to the Sages’ ordinance, belongs to her husband, **she may work and sustain** herself from her earnings, as the consecration is ineffective. However, there is a dispute with regard to **the surplus,** meaning any earnings she produces in excess of the amount she is required to produce for her husband. **Rabbi Meir says:** The surplus is **consecrated** property, and **Rabbi Yoḥanan the Cobbler says:** The surplus is also **non-sacred.**
 
 
 ###### Ketubot 58b:4
@@ -15913,7 +15913,7 @@ The Gemara answers: The practical difference **between them is** with regard to 
 **גְּמָ׳** אָמַר רַב הוּנָא אָמַר רַב: יְכוֹלָה אִשָּׁה לוֹמַר לְבַעְלָהּ ״אֵינִי נִיזּוֹנֶת וְאֵינִי עוֹשָׂה״. קָסָבַר: כִּי תַּקִּינוּ רַבָּנַן מְזוֹנֵי — עִיקָּר, וּמַעֲשֵׂה יָדֶיהָ מִשּׁוּם אֵיבָה. וְכִי אָמְרָה ״אֵינִי נִיזּוֹנֶת וְאֵינִי עוֹשָׂה״ — הָרְשׁוּת בְּיָדָהּ.
 
 
-**GEMARA:** **Rav Huna said** that **Rav said: A woman may say to her husband: I will not be sustained** by you and, in turn, **I will not work,** i.e., you will not keep my earnings. **He holds** that **when the Sages instituted** the various obligations and rights of a husband and wife, the husband’s obligation to provide for the wife’s **sustenance** was **the primary** one, **and** they then decreed that **her earnings** belong to him in return, **due to** concern about **animosity.** If he would be obligated to provide for her sustenance but she would be allowed to work and keep her earnings, he would resent her. Since her right to sustenance is the primary one, **if she says: I will not be sustained** by you and, in turn, **I will not work,** i.e., you will not keep my earnings, **she has permission to** do so. As the arrangement was established for her benefit, she may cancel it if it is not suitable for her.
+**GEMARA: Rav Huna said** that **Rav said: A woman may say to her husband: I will not be sustained** by you and, in turn, **I will not work,** i.e., you will not keep my earnings. **He holds** that **when the Sages instituted** the various obligations and rights of a husband and wife, the husband’s obligation to provide for the wife’s **sustenance** was **the primary** one, **and** they then decreed that **her earnings** belong to him in return, **due to** concern about **animosity.** If he would be obligated to provide for her sustenance but she would be allowed to work and keep her earnings, he would resent her. Since her right to sustenance is the primary one, **if she says: I will not be sustained** by you and, in turn, **I will not work,** i.e., you will not keep my earnings, **she has permission to** do so. As the arrangement was established for her benefit, she may cancel it if it is not suitable for her.
 
 
 ###### Ketubot 58b:5
@@ -16293,7 +16293,7 @@ The Gemara asks: If it is so, that a *konam* can remove the lien on property, **
 **מַתְנִי׳** וְאֵלּוּ מְלָאכוֹת שֶׁהָאִשָּׁה עוֹשָׂה לְבַעְלָהּ: טוֹחֶנֶת, וְאוֹפָה, וּמְכַבֶּסֶת, מְבַשֶּׁלֶת, וּמְנִיקָה אֶת בְּנָהּ, מַצַּעַת לוֹ הַמִּטָּה, וְעוֹשָׂה בַּצֶּמֶר. הִכְנִיסָה לוֹ שִׁפְחָה אַחַת — לֹא טוֹחֶנֶת וְלֹא אוֹפָה וְלֹא מְכַבֶּסֶת. שְׁתַּיִם — אֵין מְבַשֶּׁלֶת, וְאֵין מְנִיקָה אֶת בְּנָהּ. שָׁלֹשׁ — אֵין מַצַּעַת לוֹ הַמִּטָּה, וְאֵין עוֹשָׂה בַּצֶּמֶר. אַרְבַּע — יוֹשֶׁבֶת בְּקָתֶדְרָא.
 
 
-**MISHNA:** **And these are tasks that a wife** must **perform for her husband: She grinds** wheat into flour, **and bakes, and washes clothes, cooks, and nurses her child, makes** her husband’s **bed, and makes** thread **from wool** by spinning it. **If she brought him one maidservant,** i.e., brought the maidservant with her into the marriage, the maidservant will perform some of these tasks. Consequently, the wife **does not** need to **grind, and does not** need to **bake, and does not** need to **wash clothes.** If she brought him **two** maidservants, **she does not** need to **cook and does not** need to **nurse her child** if she does not want to, but instead may give the child to a wet nurse. If she brought him **three** maidservants, **she does not** need to **make his bed and does not** need to **make** thread **from wool.** If she brought him **four** maidservants, **she may sit in a chair [*katedra*]** like a queen and not do anything, as her maidservants do all of her work for her.
+**MISHNA: And these are tasks that a wife** must **perform for her husband: She grinds** wheat into flour, **and bakes, and washes clothes, cooks, and nurses her child, makes** her husband’s **bed, and makes** thread **from wool** by spinning it. **If she brought him one maidservant,** i.e., brought the maidservant with her into the marriage, the maidservant will perform some of these tasks. Consequently, the wife **does not** need to **grind, and does not** need to **bake, and does not** need to **wash clothes.** If she brought him **two** maidservants, **she does not** need to **cook and does not** need to **nurse her child** if she does not want to, but instead may give the child to a wet nurse. If she brought him **three** maidservants, **she does not** need to **make his bed and does not** need to **make** thread **from wool.** If she brought him **four** maidservants, **she may sit in a chair [*katedra*]** like a queen and not do anything, as her maidservants do all of her work for her.
 
 
 ###### Ketubot 59b:7
@@ -17775,7 +17775,7 @@ In addition to the above, **he** must **give her** another **silver *ma’a*** c
 **גְּמָ׳** מַנִּי מַתְנִיתִין, לָא רַבִּי יוֹחָנָן בֶּן בְּרוֹקָא, וְלָא רַבִּי שִׁמְעוֹן. דִּתְנַן: וְכַמָּה שִׁיעוּרוֹ — מְזוֹן שְׁתֵּי סְעוּדוֹת לְכׇל אֶחָד וְאֶחָד. מְזוֹנוֹ לַחוֹל וְלֹא לַשַּׁבָּת, דִּבְרֵי רַבִּי מֵאִיר. רַבִּי יְהוּדָה אוֹמֵר: לַשַּׁבָּת וְלֹא לַחוֹל. וְזֶה וָזֶה מִתְכַּוְּונִין לְהָקֵל.
 
 
-**GEMARA:** **Whose** opinion is expressed in **the mishna?** It is **not Rabbi Yoḥanan ben Beroka and** it is **not Rabbi Shimon, as we learned** in a mishna (*Eiruvin* 82b): **What is the measure** for a joining of Shabbat boundaries [*eiruv*]? It consists of a quantity of **food** sufficient for **two meals for each and every one** of those included in the *eiruv*. The *tanna’im* disagree with regard to the definition of these two meals: It is referring to **one’s food** that he eats **on a weekday and not on Shabbat;** this is **the statement of Rabbi Meir. Rabbi Yehuda says:** It is referring to the amount he eats **on Shabbat and not on a weekday. And** both **this** Sage, Rabbi Meir, **and that** Sage, Rabbi Yehuda, **intend to be lenient,** as Rabbi Meir maintains that people eat more food on Shabbat, whereas Rabbi Yehuda believes that they consume more on a weekday.
+**GEMARA: Whose** opinion is expressed in **the mishna?** It is **not Rabbi Yoḥanan ben Beroka and** it is **not Rabbi Shimon, as we learned** in a mishna (*Eiruvin* 82b): **What is the measure** for a joining of Shabbat boundaries [*eiruv*]? It consists of a quantity of **food** sufficient for **two meals for each and every one** of those included in the *eiruv*. The *tanna’im* disagree with regard to the definition of these two meals: It is referring to **one’s food** that he eats **on a weekday and not on Shabbat;** this is **the statement of Rabbi Meir. Rabbi Yehuda says:** It is referring to the amount he eats **on Shabbat and not on a weekday. And** both **this** Sage, Rabbi Meir, **and that** Sage, Rabbi Yehuda, **intend to be lenient,** as Rabbi Meir maintains that people eat more food on Shabbat, whereas Rabbi Yehuda believes that they consume more on a weekday.
 
 
 ###### Ketubot 64b:8
@@ -18667,7 +18667,7 @@ Similarly, **Rav Pappi said:** With regard to **those robes in Bei Mikhsei, a wo
 **גְּמָ׳** אָמַר אַבָּיֵי: חֲמִשִּׁים זוּזֵי פְּשִׁיטֵי. מִמַּאי — מִדְּקָתָנֵי סֵיפָא: אִם יֵשׁ בַּכִּיס — מְפַרְנְסִין אוֹתָהּ לְפִי כְּבוֹדָהּ, וְאָמְרִינַן מַאי כִּיס? אָמַר רַחֲבָה: אַרְנְקִי שֶׁל צְדָקָה. וְאִי סָלְקָא דַּעְתִּין חֲמִשִּׁים זוּזֵי מַמָּשׁ, אִם יֵשׁ בַּכִּיס כַּמָּה יָהֲבִינַן לַהּ? אֶלָּא שְׁמַע מִינַּהּ חֲמִשִּׁים זוּזֵי פְּשִׁיטֵי.
 
 
-**GEMARA:** **Abaye said:** The **fifty dinars** mentioned in the mishna is referring to fifty **provincial** dinars, each of which is worth one-eighth the amount of a standard dinar. **From where** do I know that this is so? **From** the fact **that the latter clause teaches: If there are** sufficient resources **in the** charity **fund,** the charities **provide** more **for her,** furnishing a dowry and her other needs **according to her dignity. And we say: What is** this **fund? Raḥava said:** The **charity fund. And if it enters our minds** to say that the mishna is referring to **fifty actual,** i.e., standard, **dinars, if there are** sufficient resources **in the fund, how many** standard dinars **do we give him?** Fifty standard dinars is already a sizable sum to distribute as charity. **Rather, conclude from this** comment that the mishna is referring to **fifty provincial dinars.**
+**GEMARA: Abaye said:** The **fifty dinars** mentioned in the mishna is referring to fifty **provincial** dinars, each of which is worth one-eighth the amount of a standard dinar. **From where** do I know that this is so? **From** the fact **that the latter clause teaches: If there are** sufficient resources **in the** charity **fund,** the charities **provide** more **for her,** furnishing a dowry and her other needs **according to her dignity. And we say: What is** this **fund? Raḥava said:** The **charity fund. And if it enters our minds** to say that the mishna is referring to **fifty actual,** i.e., standard, **dinars, if there are** sufficient resources **in the fund, how many** standard dinars **do we give him?** Fifty standard dinars is already a sizable sum to distribute as charity. **Rather, conclude from this** comment that the mishna is referring to **fifty provincial dinars.**
 
 
 ###### Ketubot 67a:13
@@ -18981,7 +18981,7 @@ The Gemara offers an alternative resolution to the contradiction concerning the 
 **גְּמָ׳** אָמַר שְׁמוּאֵל: לְפַרְנָסָה — שָׁמִין בָּאָב. מֵתִיבִי: הַבָּנוֹת נִיזּוֹנוֹת וּמִתְפַּרְנְסוֹת מִנִּכְסֵי אֲבִיהֶן. כֵּיצַד? אֵין אוֹמְרִים אִילּוּ אָבִיהָ קַיָּים, כָּךְ וְכָךְ הָיָה נוֹתֵן לָהּ. אֶלָּא שָׁמִין אֶת הַנְּכָסִים וְנוֹתְנִין לַהּ. מַאי לָאו: פַּרְנָסַת הַבַּעַל? אָמַר רַב נַחְמָן בַּר יִצְחָק: לֹא, בְּפַרְנָסַת עַצְמָהּ.
 
 
-**GEMARA:** **Shmuel said:** With respect **to** her **support** in the form of the dowry, the court **evaluates** what she should be given **based on** the circumstances of **the father** and gives her the amount that he would have given. The Gemara **raises an objection:** We have learned: **The daughters are sustained and supported from the property of their father. How so? We do not** speculate on the basis of his social standing and his previous experience and **say: If her father were** still **alive, he would give her such and such** amount. **Rather,** the court **appraises the** total worth of the **property and gives her** a portion of it, without a subjective estimate based on the father. The Gemara analyzes this *baraita*: **What, is it not** that the word support is referring to **support** for **the husband,** which is the dowry? The Gemara responds: **Rav Naḥman bar Yitzḥak said: No,** it is referring **to her own support** and the food she receives. That allowance is calculated without considering the father’s practices, but the question of the dowry is still unresolved.
+**GEMARA: Shmuel said:** With respect **to** her **support** in the form of the dowry, the court **evaluates** what she should be given **based on** the circumstances of **the father** and gives her the amount that he would have given. The Gemara **raises an objection:** We have learned: **The daughters are sustained and supported from the property of their father. How so? We do not** speculate on the basis of his social standing and his previous experience and **say: If her father were** still **alive, he would give her such and such** amount. **Rather,** the court **appraises the** total worth of the **property and gives her** a portion of it, without a subjective estimate based on the father. The Gemara analyzes this *baraita*: **What, is it not** that the word support is referring to **support** for **the husband,** which is the dowry? The Gemara responds: **Rav Naḥman bar Yitzḥak said: No,** it is referring **to her own support** and the food she receives. That allowance is calculated without considering the father’s practices, but the question of the dowry is still unresolved.
 
 
 ###### Ketubot 68a:10
@@ -19496,7 +19496,7 @@ The Gemara reports the conclusion of the earlier discussion: Rava said: **The *h
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַמַּשְׁלִישׁ מָעוֹת לַחֲתָנוֹ לִיקַּח מֵהֶן שָׂדֶה לְבִתּוֹ, וְהִיא אוֹמֶרֶת: יִנָּתְנוּ לְבַעְלִי, מִן הַנִּשּׂוּאִין — הָרְשׁוּת בְּיָדָהּ, מִן הָאֵירוּסִין — יַעֲשֶׂה הַשָּׁלִישׁ מַה שֶּׁהוּשְׁלַשׁ בְּיָדוֹ, דִּבְרֵי רַבִּי מֵאִיר. רַבִּי יוֹסֵי אוֹמֵר: הַגְּדוֹלָה, בֵּין מִן הַנִּשּׂוּאִין וּבֵין מִן הָאֵירוּסִין — הָרְשׁוּת בְּיָדָהּ. קְטַנָּה, בֵּין מִן הַנִּשּׂוּאִין בֵּין מִן הָאֵירוּסִין — יַעֲשֶׂה הַשָּׁלִישׁ מַה שֶּׁהוּשְׁלַשׁ בְּיָדוֹ.
 
 
-**GEMARA:** **The Sages taught** in the *Tosefta* (6:9): In the case of **one who transfers money** by means of a third party **for his son-in-law, in order to purchase with it a field for his daughter, and she says: Let** the money **be given** directly **to my husband** to invest as he sees fit, whether or not the court heeds her depends upon the circumstances. If she makes her appeal **from** the beginning of **the marriage** and onward, **she has** the **authority** to dictate the terms. If she makes her appeal **from** the time of **the betrothal** until the marriage, **the third party should execute** the agency **that was entrusted in his power;** this is **the statement of Rabbi Meir. Rabbi Yosei says:** With respect to **the adult woman, whether** the statement is **from the marriage or from the betrothal, she has authority.** In the case of **a minor girl, whether from** the time of **the marriage or from the betrothal, the third party should execute** the agency **that was entrusted in his power.**
+**GEMARA: The Sages taught** in the *Tosefta* (6:9): In the case of **one who transfers money** by means of a third party **for his son-in-law, in order to purchase with it a field for his daughter, and she says: Let** the money **be given** directly **to my husband** to invest as he sees fit, whether or not the court heeds her depends upon the circumstances. If she makes her appeal **from** the beginning of **the marriage** and onward, **she has** the **authority** to dictate the terms. If she makes her appeal **from** the time of **the betrothal** until the marriage, **the third party should execute** the agency **that was entrusted in his power;** this is **the statement of Rabbi Meir. Rabbi Yosei says:** With respect to **the adult woman, whether** the statement is **from the marriage or from the betrothal, she has authority.** In the case of **a minor girl, whether from** the time of **the marriage or from the betrothal, the third party should execute** the agency **that was entrusted in his power.**
 
 
 ###### Ketubot 69b:7
@@ -20333,7 +20333,7 @@ The Gemara notes: **That** opinion **is also taught** in a *baraita*: **One who 
 **מַתְנִי׳** וְאֵלּוּ יוֹצְאוֹת שֶׁלֹּא בִּכְתוּבָּה — הָעוֹבֶרֶת עַל דָּת מֹשֶׁה וִיהוּדִית. וְאֵיזוֹ הִיא דָּת מֹשֶׁה? מַאֲכִילָתוֹ שֶׁאֵינוֹ מְעוּשָּׂר, וּמְשַׁמַּשְׁתּוֹ נִדָּה, וְלֹא קוֹצָה לָהּ חַלָּה, וְנוֹדֶרֶת וְאֵינָהּ מְקַיֶּימֶת.
 
 
-**MISHNA:** **And these** are examples of women who may be **divorced without** payment of their **marriage contract:** A woman **who violates** the **precepts of Moses,** i.e., *halakha*, **or** the precepts of **Jewish** women, i.e., custom. The Mishna explains: **And who is** categorized as a woman who violates the **precepts of Moses?** This includes cases such as when **she feeds him** food **that has not been tithed, or she engages in sexual intercourse with him** while she has the legal status of **a menstruating woman, or she does not separate a portion of dough to be given to a priest [*ḥalla*], or she vows and does not fulfill** her vows.
+**MISHNA: And these** are examples of women who may be **divorced without** payment of their **marriage contract:** A woman **who violates** the **precepts of Moses,** i.e., *halakha*, **or** the precepts of **Jewish** women, i.e., custom. The Mishna explains: **And who is** categorized as a woman who violates the **precepts of Moses?** This includes cases such as when **she feeds him** food **that has not been tithed, or she engages in sexual intercourse with him** while she has the legal status of **a menstruating woman, or she does not separate a portion of dough to be given to a priest [*ḥalla*], or she vows and does not fulfill** her vows.
 
 
 ###### Ketubot 72a:10
@@ -21595,7 +21595,7 @@ The Gemara answers: This *baraita* is referring to a case **where the butcher ha
 **גְּמָ׳** רַב יְהוּדָה תָּנֵי נוֹלְדוּ. חִיָּיא בַּר רַב תָּנֵי הָיוּ. מַאן דְּאָמַר נוֹלְדוּ, כׇּל שֶׁכֵּן הָיוּ — (דְּקָסָבְרָה) [דְּהָא סְבַרָה] וְקַבִּילָה. מַאן דְּאָמַר הָיוּ, אֲבָל נוֹלְדוּ — לֹא.
 
 
-**GEMARA:** **Rav Yehuda teaches** the mishna in accordance with the version quoted above: The man **developed** blemishes after marrying his wife. Conversely, **Ḥiyya bar Rav teaches:** The man **had** blemishes prior to the marriage. The Gemara clarifies the difference between the two opinions: **The one who says** that the man who **developed** blemishes after marriage does not have to divorce his wife says that the same *halakha* applies **all the more so** to one who **had** blemishes beforehand, **as she was aware** of them **and accepted** them. However, **the one who says** that the mishna is referring to one who **had** blemishes prior to his marriage would say that only in that case he is not compelled to divorce her, **but** if **they developed** after the marriage this is **not** the *halakha*, as she did not marry him under such conditions.
+**GEMARA: Rav Yehuda teaches** the mishna in accordance with the version quoted above: The man **developed** blemishes after marrying his wife. Conversely, **Ḥiyya bar Rav teaches:** The man **had** blemishes prior to the marriage. The Gemara clarifies the difference between the two opinions: **The one who says** that the man who **developed** blemishes after marriage does not have to divorce his wife says that the same *halakha* applies **all the more so** to one who **had** blemishes beforehand, **as she was aware** of them **and accepted** them. However, **the one who says** that the mishna is referring to one who **had** blemishes prior to his marriage would say that only in that case he is not compelled to divorce her, **but** if **they developed** after the marriage this is **not** the *halakha*, as she did not marry him under such conditions.
 
 
 ###### Ketubot 77a:4
@@ -21650,7 +21650,7 @@ The Gemara poses a question: **And did Rabbi Yoḥanan** actually **say so,** th
 **מַתְנִי׳** וְאֵלּוּ שֶׁכּוֹפִין אוֹתוֹ לְהוֹצִיא: מוּכֵּה שְׁחִין, וּבַעַל פּוֹלִיפּוּס, וְהַמְקַמֵּץ, וְהַמְצָרֵף נְחוֹשֶׁת, וְהַבּוּרְסִי. בֵּין שֶׁהָיוּ עַד שֶׁלֹּא נִישְּׂאוּ, וּבֵין מִשֶּׁנִּישְּׂאוּ נוֹלְדוּ. וְעַל כּוּלָּן אָמַר רַבִּי מֵאִיר: אַף עַל פִּי שֶׁהִתְנָה עִמָּהּ, יְכוֹלָה הִיא שֶׁתֹּאמַר: ״סְבוּרָה הָיִיתִי שֶׁאֲנִי יְכוֹלָה לְקַבֵּל, וְעַכְשָׁיו אֵינִי יְכוֹלָה לְקַבֵּל״.
 
 
-**MISHNA:** **And these** are the defects **for which** the court **forces him to divorce** her: One **afflicted with boils; or one who has a polyp; or one who** works as **a gatherer, or one who** works as **a melder of copper, or one who** works as **a tanner** of hides, all of whose work involves handling foul-smelling materials. **Whether** he **had** these defects **before they** got **married, or whether they developed after they** got **married,** the court forces them to divorce. **And with regard to all of these, Rabbi Meir said: Even though he stipulated with her** ahead of time that he suffers from this particular ailment or this is his line of work, **she can** nevertheless demand a divorce and **say: I thought I could accept** this issue **but now** I realize **I cannot accept** it.
+**MISHNA: And these** are the defects **for which** the court **forces him to divorce** her: One **afflicted with boils; or one who has a polyp; or one who** works as **a gatherer, or one who** works as **a melder of copper, or one who** works as **a tanner** of hides, all of whose work involves handling foul-smelling materials. **Whether** he **had** these defects **before they** got **married, or whether they developed after they** got **married,** the court forces them to divorce. **And with regard to all of these, Rabbi Meir said: Even though he stipulated with her** ahead of time that he suffers from this particular ailment or this is his line of work, **she can** nevertheless demand a divorce and **say: I thought I could accept** this issue **but now** I realize **I cannot accept** it.
 
 
 ###### Ketubot 77a:9
@@ -22432,7 +22432,7 @@ The Gemara comments: **In accordance with whose** opinion is this ruling? It is 
 **גְּמָ׳** אָמַר רַב כָּהֲנָא אָמַר רַב: מַחְלוֹקֶת שֶׁנָּפְלוּ בְּשָׂדֶה שֶׁלָּהּ, אֲבָל בְּשָׂדֶה שֶׁאֵינָהּ שֶׁלָּהּ — דִּבְרֵי הַכֹּל תִּמְכּוֹר, מִשּׁוּם דְּקָא כָלְיָא קַרְנָא.
 
 
-**GEMARA:** **Rav Kahana said** that **Rav said:** This **dispute** concerning olive trees and grapevines is referring to a case **when they were bequeathed** to her **in her field,** as they are assets of her paternal family, and therefore Rabbi Yehuda rules that she need not sell them. **But** if she received them **in a field that is not hers, everyone agrees** that **she must sell** them **because** the **principal** will be **consumed.** Since these trees will not yield much produce, they will eventually be uprooted, and transitory property is not included in the category of assets of her paternal family.
+**GEMARA: Rav Kahana said** that **Rav said:** This **dispute** concerning olive trees and grapevines is referring to a case **when they were bequeathed** to her **in her field,** as they are assets of her paternal family, and therefore Rabbi Yehuda rules that she need not sell them. **But** if she received them **in a field that is not hers, everyone agrees** that **she must sell** them **because** the **principal** will be **consumed.** Since these trees will not yield much produce, they will eventually be uprooted, and transitory property is not included in the category of assets of her paternal family.
 
 
 ###### Ketubot 79b:13
@@ -22768,7 +22768,7 @@ If the *yavam* **divorced her** after performing levirate marriage, **she has on
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: שׁוֹמֶרֶת יָבָם שֶׁמֵּתָה, מִי קוֹבְרָהּ? יוֹרְשֵׁי הַבַּעַל קָבְרִי לַהּ דְּקָא יָרְתִי כְּתוּבָּה, אוֹ דִלְמָא יוֹרְשֵׁי הָאָב קָבְרִי לַהּ, דְּקָא יָרְתִי נְכָסִים הַנִּכְנָסִין וְהַיּוֹצְאִין עִמָּהּ? אָמַר רַב עַמְרָם: תָּא שְׁמַע, דְּתַנְיָא: שׁוֹמֶרֶת יָבָם שֶׁמֵּתָה —
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: In the case of **a widow awaiting her *yavam* who dies, who buries her?** Who is obligated to bear the expenses of her burial? Must the **husband’s heirs bury her, as they inherit the marriage contract, or perhaps** her **father’s heirs** are obligated to **bury her, as they inherit** the **property that comes and goes with her? Rav Amram said: Come** and **hear** a solution. **As it is taught** in a *baraita*: In the case of **a widow waiting for her *yavam* who dies,**
+**GEMARA: A dilemma was raised before** the Sages: In the case of **a widow awaiting her *yavam* who dies, who buries her?** Who is obligated to bear the expenses of her burial? Must the **husband’s heirs bury her, as they inherit the marriage contract, or perhaps** her **father’s heirs** are obligated to **bury her, as they inherit** the **property that comes and goes with her? Rav Amram said: Come** and **hear** a solution. **As it is taught** in a *baraita*: In the case of **a widow waiting for her *yavam* who dies,**
 
 
 
@@ -23374,7 +23374,7 @@ Therefore, the Sages **instituted** an ordinance **that they would place it in h
 **הַכּוֹתֵב לְאִשְׁתּוֹ**: ״דִּין וּדְבָרִים אֵין לִי בִּנְכָסַיִךְ״ — הֲרֵי זֶה אוֹכֵל פֵּרוֹת בְּחַיֶּיהָ, וְאִם מֵתָה יוֹרְשָׁהּ. אִם כֵּן, לָמָּה כָּתַב לָהּ ״דִּין וּדְבָרִים אֵין לִי בִּנְכָסַיִךְ״? שֶׁאִם מָכְרָה וְנָתְנָה — קַיָּים.
 
 
-**MISHNA:** **One who writes for his wife** in a document the declaration: **I have no legal** dealings **or involvement with your property,** thereby relinquishing his rights to her possessions, **may** nevertheless **consume the produce** of her property **in her lifetime. And if she dies** before him, **he inherits** from **her. If** this is **so,** if he still retains his rights, **why** would he **write for her: I have no legal** dealings **or involvement with your property?** The result of this declaration is **that if she sold or gave** away her property, the transaction is **binding,** and he cannot claim it.
+**MISHNA: One who writes for his wife** in a document the declaration: **I have no legal** dealings **or involvement with your property,** thereby relinquishing his rights to her possessions, **may** nevertheless **consume the produce** of her property **in her lifetime. And if she dies** before him, **he inherits** from **her. If** this is **so,** if he still retains his rights, **why** would he **write for her: I have no legal** dealings **or involvement with your property?** The result of this declaration is **that if she sold or gave** away her property, the transaction is **binding,** and he cannot claim it.
 
 
 ###### Ketubot 83a:2
@@ -23407,7 +23407,7 @@ If **he writes for her: I have no legal** dealings **or involvement with your pr
 **גְּמָ׳** תָּנֵי רַבִּי חִיָּיא: ״הָאוֹמֵר לְאִשְׁתּוֹ״.
 
 
-**GEMARA:** **Rabbi Ḥiyya taught** in a *baraita*: **One who says to his wife;** he did not teach: One who writes for his wife, as the mishna stated. This indicates that this condition can be stated verbally and does not need to be written in a contract.
+**GEMARA: Rabbi Ḥiyya taught** in a *baraita*: **One who says to his wife;** he did not teach: One who writes for his wife, as the mishna stated. This indicates that this condition can be stated verbally and does not need to be written in a contract.
 
 
 ###### Ketubot 83a:5
@@ -24484,7 +24484,7 @@ Rami bar Ḥama responded: **On the contrary, she is divorced,** in accordance w
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: רַבִּי אֱלִיעֶזֶר עַל יְדֵי גִלְגּוּל קָאָמַר — אוֹ לְכַתְּחִלָּה קָאָמַר?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: When **Rabbi Eliezer** says that a husband can administer an oath to her with regard to any item, is **he saying** that this is **by means of extension** of an oath, i.e., once he administers an oath to her in her capacity as his storekeeper he can extend the oath to cover other matters, **or,** is **he saying** that he can administer an oath to her ***ab initio*?**
+**GEMARA: A dilemma was raised before** the Sages: When **Rabbi Eliezer** says that a husband can administer an oath to her with regard to any item, is **he saying** that this is **by means of extension** of an oath, i.e., once he administers an oath to her in her capacity as his storekeeper he can extend the oath to cover other matters, **or,** is **he saying** that he can administer an oath to her ***ab initio*?**
 
 
 ###### Ketubot 86b:8
@@ -24787,7 +24787,7 @@ If **one witness testifies that** her marriage contract **is paid, how so?** If 
 **גְּמָ׳** סָבַר רָמֵי בַּר חָמָא לְמֵימַר שְׁבוּעָה דְּאוֹרָיְיתָא — דְּקָא טָעֵין מָאתַיִם וְקָא מוֹדֵה לֵיהּ בְּמֵאָה, הָוְיָא לֵיהּ הוֹדָאָה בְּמִקְצָת הַטַּעֲנָה, וְכׇל הַמּוֹדֶה בְּמִקְצָת הַטַּעֲנָה — יִשָּׁבַע.
 
 
-**GEMARA:** **Rami bar Ḥama thought to say** that the oath of a woman who vitiates her marriage contract is **an oath** required **by Torah** law, which is the oath of one who makes a partial admission, **as** the husband **claims** that he paid her **two hundred and she concedes to him with regard to one hundred. This is a partial admission of the claim, and** the principle is that **whoever admits to part of a claim must take an oath** according to Torah law to receive the remaining amount.
+**GEMARA: Rami bar Ḥama thought to say** that the oath of a woman who vitiates her marriage contract is **an oath** required **by Torah** law, which is the oath of one who makes a partial admission, **as** the husband **claims** that he paid her **two hundred and she concedes to him with regard to one hundred. This is a partial admission of the claim, and** the principle is that **whoever admits to part of a claim must take an oath** according to Torah law to receive the remaining amount.
 
 
 ###### Ketubot 87b:3
@@ -25236,7 +25236,7 @@ If she produced **a marriage contract, and it** was **unaccompanied by a bill of
 **גְּמָ׳** שְׁמַע מִינַּהּ כּוֹתְבִין שׁוֹבָר. דְּאִי אֵין כּוֹתְבִין שׁוֹבָר, לֵיחוּשׁ דִּלְמָא מַפְּקָא לַהּ לִכְתוּבְּתַהּ, וְגָבְיָא בַּהּ.
 
 
-**GEMARA:** **Conclude from** the mishna that when one repays a debt, the creditor **writes a receipt** and gives it to the debtor as proof of payment, **as, if one does not write a receipt,** then in the case in the mishna where she receives payment of her marriage contract by producing her bill of divorce, **let us be concerned lest she produce her marriage contract** in a different court **and collect** payment **with it** a second time. In the absence of a receipt, the husband cannot prove that the debt was paid.
+**GEMARA: Conclude from** the mishna that when one repays a debt, the creditor **writes a receipt** and gives it to the debtor as proof of payment, **as, if one does not write a receipt,** then in the case in the mishna where she receives payment of her marriage contract by producing her bill of divorce, **let us be concerned lest she produce her marriage contract** in a different court **and collect** payment **with it** a second time. In the absence of a receipt, the husband cannot prove that the debt was paid.
 
 
 ###### Ketubot 89a:5
@@ -25583,7 +25583,7 @@ The Gemara answers: **Was it not stated with regard to** the *halakha* Rav Naḥ
 **גְּמָ׳** אָמַר רַב הוּנָא: לֹא שָׁנוּ אֶלָּא מָנֶה מָאתַיִם, אֲבָל תּוֹסֶפֶת — אֵין לָהּ. וְרַב יְהוּדָה אָמַר: אֲפִילּוּ תּוֹסֶפֶת יֵשׁ לָהּ.
 
 
-**GEMARA:** **Rav Huna said: They taught** that the wife of a minor or convert receives payment **only** with regard to the main sum of **one hundred dinars** or **two hundred** dinars. **However, she does not have** the right to receive the **additional** sum that he wrote in her marriage contract, because this document is not legally binding, as it was written by a minor. She receives the main sum only as a result of an ordinance instituted by the Sages. **And Rav Yehuda said: She has even** the **additional** sum.
+**GEMARA: Rav Huna said: They taught** that the wife of a minor or convert receives payment **only** with regard to the main sum of **one hundred dinars** or **two hundred** dinars. **However, she does not have** the right to receive the **additional** sum that he wrote in her marriage contract, because this document is not legally binding, as it was written by a minor. She receives the main sum only as a result of an ordinance instituted by the Sages. **And Rav Yehuda said: She has even** the **additional** sum.
 
 
 ###### Ketubot 90a:4
@@ -25657,7 +25657,7 @@ If **he married a first** woman **and she** subsequently **died,** and he then *
 **גְּמָ׳** מִדְּקָתָנֵי ״הָרִאשׁוֹנָה קוֹדֶמֶת לַשְּׁנִיָּה״, וְלָא קָתָנֵי ״הָרִאשׁוֹנָה יֵשׁ לָהּ וְהַשְּׁנִיָּה אֵין לָהּ״, מִכְּלָל דְּאִי קָדְמָה שְׁנִיָּה וְתָפְסָה — לָא מַפְּקִינַן מִינַּהּ,
 
 
-**GEMARA:** **From** the fact **that it teaches: The first** woman he married **precedes the second** in collecting the payment of her marriage contract, **and it does not teach** simply that **the first** woman **has** the right to receive payment of her marriage contract **and the second does not have** that right, the mishna thereby teaches **by inference that if the second preceded** the first **and seized** property in payment of her marriage contract, **we do not expropriate it from her,** because her rights to the property are not completely canceled.
+**GEMARA: From** the fact **that it teaches: The first** woman he married **precedes the second** in collecting the payment of her marriage contract, **and it does not teach** simply that **the first** woman **has** the right to receive payment of her marriage contract **and the second does not have** that right, the mishna thereby teaches **by inference that if the second preceded** the first **and seized** property in payment of her marriage contract, **we do not expropriate it from her,** because her rights to the property are not completely canceled.
 
 
 ###### Ketubot 90a:11
@@ -26136,7 +26136,7 @@ If **there was potential** inheritance **there,** meaning that there was no surp
 **גְּמָ׳** תָּנוּ רַבָּנַן: לָזוֹ אֶלֶף וְלָזוֹ חֲמֵשׁ מֵאוֹת, אִם יֵשׁ שָׁם מוֹתַר דִּינָר — אֵלּוּ נוֹטְלִין כְּתוּבַּת אִמָּן וְאֵלּוּ נוֹטְלִין כְּתוּבַּת אִמָּן. וְאִם לָאו — יַחְלְקוּ בְּשָׁוֶה.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: If **this** wife had a marriage contract valued at **one thousand** dinars and **that** wife had a marriage contract valued at **five hundred** dinars, **if there is a surplus of one dinar,** then **these** sons **collect their mother’s marriage contract and those** sons **collect their mother’s marriage contract. And if not, they divide** the inheritance **equally.**
+**GEMARA: The Sages taught** in a *baraita*: If **this** wife had a marriage contract valued at **one thousand** dinars and **that** wife had a marriage contract valued at **five hundred** dinars, **if there is a surplus of one dinar,** then **these** sons **collect their mother’s marriage contract and those** sons **collect their mother’s marriage contract. And if not, they divide** the inheritance **equally.**
 
 
 ###### Ketubot 91a:19
@@ -27524,7 +27524,7 @@ Rav Ashi **said to him: There,** in the case where the husband acquires exclusiv
 **אַלְמָנָה נִיזּוֹנֶת** מִנִּכְסֵי יְתוֹמִים — מַעֲשֵׂה יָדֶיהָ שֶׁלָּהֶן, וְאֵין חַיָּיבִין בִּקְבוּרָתָהּ. יוֹרְשֶׁיהָ יוֹרְשֵׁי כְתוּבָּתָהּ חַיָּיבִין בִּקְבוּרָתָהּ.
 
 
-**MISHNA:** **A widow is sustained from the property of orphans. Her earnings belong to them, and they are not obligated** to see **to her burial. Her heirs,** who **inherit her marriage contract, are obligated** to see **to her burial.**
+**MISHNA: A widow is sustained from the property of orphans. Her earnings belong to them, and they are not obligated** to see **to her burial. Her heirs,** who **inherit her marriage contract, are obligated** to see **to her burial.**
 
 
 ###### Ketubot 95b:16
@@ -27535,7 +27535,7 @@ Rav Ashi **said to him: There,** in the case where the husband acquires exclusiv
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: ״נִיזּוֹנֶת״ תְּנַן אוֹ ״הַנִּיזּוֹנֶת״ תְּנַן? נִיזּוֹנֶת תְּנַן, וּכְאַנְשֵׁי גָלִיל, וְלָא סַגִּי דְּלָא יָהֲבִי לַהּ,
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: Did **we learn** in the mishna: A widow **is sustained, or** did **we learn** in the mishna: A widow **who is sustained?** There is a difference between the two versions. If **we learned** in the mishna: A widow **is sustained,** that means that every widow is sustained by her husband’s heirs. **And** the mishna is **in accordance with** the custom of **the people of Galilee,** who write a clause in the marriage contract stipulating that it is the widow’s right to remain in her husband’s house after his death and to be supported from his estate as long as she does not remarry. **And it is impossible** for the heirs **not to give her** sustenance.
+**GEMARA: A dilemma was raised before** the Sages: Did **we learn** in the mishna: A widow **is sustained, or** did **we learn** in the mishna: A widow **who is sustained?** There is a difference between the two versions. If **we learned** in the mishna: A widow **is sustained,** that means that every widow is sustained by her husband’s heirs. **And** the mishna is **in accordance with** the custom of **the people of Galilee,** who write a clause in the marriage contract stipulating that it is the widow’s right to remain in her husband’s house after his death and to be supported from his estate as long as she does not remarry. **And it is impossible** for the heirs **not to give her** sustenance.
 
 
 ###### Ketubot 95b:17
@@ -27984,7 +27984,7 @@ The Gemara concludes: **And the *halakha* is** that if one **sold** properties f
 **מַתְנִי׳** אַלְמָנָה, בֵּין מִן הָאֵירוּסִין בֵּין מִן הַנִּשּׂוּאִין — מוֹכֶרֶת שֶׁלֹּא בְּבֵית דִּין.
 
 
-**MISHNA:** **A widow, whether** widowed **from betrothal or from marriage, sells** her husband’s property **when not in court.**
+**MISHNA: A widow, whether** widowed **from betrothal or from marriage, sells** her husband’s property **when not in court.**
 
 
 ###### Ketubot 97a:17
@@ -28813,7 +28813,7 @@ The Gemara answers: **Rav Sheisha, son of Rav Idi, said:** This is stated **with
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: שָׁלִיחַ, כְּמַאן?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: **An agent** who mistakenly sold land for less than its value is **like whom?** Is he comparable to a judge, whose sale is effective if he did not err by more than one-sixth of the market price, or is he comparable to a widow, whose sale is void if she sold for anything less than the market price?
+**GEMARA: A dilemma was raised before** the Sages: **An agent** who mistakenly sold land for less than its value is **like whom?** Is he comparable to a judge, whose sale is effective if he did not err by more than one-sixth of the market price, or is he comparable to a widow, whose sale is void if she sold for anything less than the market price?
 
 
 
@@ -29237,7 +29237,7 @@ In the case of **a widow** who married **a High Priest;** or **a divorcée or a 
 **גְּמָ׳** רַב תָּנֵי: קְטַנָּה — יוֹצְאָה בְּגֵט אֵין לָהּ כְּתוּבָּה. וְכׇל שֶׁכֵּן מְמָאֶנֶת.
 
 
-**GEMARA:** **Rav taught** that **a minor girl** who was married off by her mother or by her brother and who **is divorced with a bill of divorce is not entitled to** her **marriage contract.** According to Torah law, this marriage never took effect, and it was never established that in this situation she would receive a marriage contract. **And all the more so, one who refuses** to continue living with her husband and annuls the marriage herself is not entitled to payment of a marriage contract.
+**GEMARA: Rav taught** that **a minor girl** who was married off by her mother or by her brother and who **is divorced with a bill of divorce is not entitled to** her **marriage contract.** According to Torah law, this marriage never took effect, and it was never established that in this situation she would receive a marriage contract. **And all the more so, one who refuses** to continue living with her husband and annuls the marriage herself is not entitled to payment of a marriage contract.
 
 
 ###### Ketubot 100b:24
@@ -29625,7 +29625,7 @@ The Gemara explains: **Rav Huna was misled by** the language of **the mishna** a
 **הַנּוֹשֵׂא אֶת הָאִשָּׁה** וּפָסְקָה עִמּוֹ כְּדֵי שֶׁיָּזוּן אֶת בִּתָּהּ חָמֵשׁ שָׁנִים — חַיָּיב לְזוּנָהּ חָמֵשׁ שָׁנִים.
 
 
-**MISHNA:** **One who marries a woman, and she stipulated with him that he would sustain her daughter** from another man for **five years, is obligated to sustain her** daughter for **five years.**
+**MISHNA: One who marries a woman, and she stipulated with him that he would sustain her daughter** from another man for **five years, is obligated to sustain her** daughter for **five years.**
 
 
 ###### Ketubot 101b:14
@@ -29680,7 +29680,7 @@ If the daughter **was married** during this period, her **husband provides her**
 **גְּמָ׳** אִתְּמַר: הָאוֹמֵר לַחֲבֵירוֹ ״חַיָּיב אֲנִי לְךָ מָנֶה״. רַבִּי יוֹחָנָן אָמַר: חַיָּיב, וְרֵישׁ לָקִישׁ אָמַר: פָּטוּר.
 
 
-**GEMARA:** **It was stated** with regard to **one who says to another: I am obligated to** pay **you one hundred dinars,** that **Rabbi Yoḥanan said:** He is **obligated** to pay, **and Reish Lakish said:** He is **exempt.**
+**GEMARA: It was stated** with regard to **one who says to another: I am obligated to** pay **you one hundred dinars,** that **Rabbi Yoḥanan said:** He is **obligated** to pay, **and Reish Lakish said:** He is **exempt.**
 
 
 ###### Ketubot 101b:19
@@ -30173,7 +30173,7 @@ However, if **she said: I do not want to move from my father’s house,** and yo
 **גְּמָ׳** תָּנוּ רַבָּנַן: מִשְׁתַּמֶּשֶׁת בַּמָּדוֹר כְּדֶרֶךְ שֶׁמִּשְׁתַּמֶּשֶׁת בְּחַיֵּי בַעְלָהּ. בַּעֲבָדִים וּשְׁפָחוֹת כְּדֶרֶךְ שֶׁמִּשְׁתַּמֶּשֶׁת בְּחַיֵּי בַעְלָהּ. בְּכָרִים וּכְסָתוֹת כְּדֶרֶךְ שֶׁמִּשְׁתַּמֶּשֶׁת בְּחַיֵּי בַעְלָהּ. בִּכְלֵי כֶסֶף וּבִכְלֵי זָהָב כְּדֶרֶךְ שֶׁמִּשְׁתַּמֶּשֶׁת בְּחַיֵּי בַעְלָהּ. שֶׁכָּךְ כָּתַב לָהּ: ״וְאַתְּ תְּהֵא יָתְבַתְּ בְּבֵיתִי וּמִיתַּזְנָא מִנִּכְסַי כֹּל יְמֵי מֵגַר אַרְמְלוּתִיךְ בְּבֵיתִי״.
 
 
-**GEMARA:** **The Sages taught:** A widow that remains in her husband’s house **uses the living quarters in the** same **manner that she** would **use** them **in her husband’s lifetime.** She uses **the slaves and the maidservants in the** same **manner that she** would **use** them **in her husband’s lifetime, the pillows and the sheets in the** same **manner that she** would **use** them **in her husband’s lifetime,** and **the silver utensils and gold utensils in the** same **manner that she** would **use** them **in her husband’s lifetime.** She maintains all the rights she had during her husband’s lifetime **because this** is what **he wrote to her** in the text of the marriage contract: **And you will reside in my house and be sustained from my property all the days that you live in my house as a widow.**
+**GEMARA: The Sages taught:** A widow that remains in her husband’s house **uses the living quarters in the** same **manner that she** would **use** them **in her husband’s lifetime.** She uses **the slaves and the maidservants in the** same **manner that she** would **use** them **in her husband’s lifetime, the pillows and the sheets in the** same **manner that she** would **use** them **in her husband’s lifetime,** and **the silver utensils and gold utensils in the** same **manner that she** would **use** them **in her husband’s lifetime.** She maintains all the rights she had during her husband’s lifetime **because this** is what **he wrote to her** in the text of the marriage contract: **And you will reside in my house and be sustained from my property all the days that you live in my house as a widow.**
 
 
 ###### Ketubot 103a:12
@@ -30813,7 +30813,7 @@ The Gemara asks: Why does it say: “They rest in their beds,” in the plural? 
 **מַתְנִי׳** כׇּל זְמַן שֶׁהִיא בְּבֵית אָבִיהָ, גּוֹבָה כְּתוּבָּתָהּ לְעוֹלָם. כׇּל זְמַן שֶׁהִיא בְּבֵית בַּעְלָהּ, גּוֹבָה כְּתוּבָּתָהּ עַד עֶשְׂרִים וְחָמֵשׁ שָׁנִים. שֶׁיֵּשׁ בְּעֶשְׂרִים וְחָמֵשׁ שָׁנִים שֶׁתַּעֲשֶׂה טוֹבָה כְּנֶגֶד כְּתוּבָּתָהּ, דִּבְרֵי רַבִּי מֵאִיר שֶׁאָמַר מִשּׁוּם רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל.
 
 
-**MISHNA:** **As long as** a widow **is** living **in the house of her father** and is being supported by her husband’s heirs, **she may always collect** payment of **her marriage contract,** even after many years. **As long as she is** living **in the house of her husband, she may collect** payment of **her marriage contract until twenty-five years** later, at which point she may no longer collect the payment. This is **because there is** enough time **in twenty-five years for her to do favors** and give to others, thereby spending the resources of the orphans, until what she has spent **equals** the value of **her marriage contract.** This is **the statement of Rabbi Meir, who said** it **in the name of Rabban Shimon ben Gamliel.**
+**MISHNA: As long as** a widow **is** living **in the house of her father** and is being supported by her husband’s heirs, **she may always collect** payment of **her marriage contract,** even after many years. **As long as she is** living **in the house of her husband, she may collect** payment of **her marriage contract until twenty-five years** later, at which point she may no longer collect the payment. This is **because there is** enough time **in twenty-five years for her to do favors** and give to others, thereby spending the resources of the orphans, until what she has spent **equals** the value of **her marriage contract.** This is **the statement of Rabbi Meir, who said** it **in the name of Rabban Shimon ben Gamliel.**
 
 
 ###### Ketubot 104a:10
@@ -31165,7 +31165,7 @@ Rava continues: **But that is not so. Sometimes** the widow **will go and improv
 **שְׁנֵי דַּיָּינֵי גְּזֵירוֹת** הָיוּ בִּירוּשָׁלַיִם, אַדְמוֹן וְחָנָן בֶּן אֲבִישָׁלוֹם. חָנָן אוֹמֵר שְׁנֵי דְּבָרִים, אַדְמוֹן אוֹמֵר שִׁבְעָה. מִי שֶׁהָלַךְ לִמְדִינַת הַיָּם וְאִשְׁתּוֹ תּוֹבַעַת מְזוֹנוֹת, חָנָן אוֹמֵר:
 
 
-**MISHNA:** **There were two** prominent **judges** who issued **decrees in Jerusalem, Admon and Ḥanan ben Avishalom. Ḥanan states two matters** about which the Sages disagreed; **Admon states seven.** The mishna elaborates: With regard to the case of **one who went overseas and his wife is demanding sustenance,** claiming that her husband left her without funds and she is seeking a ruling that would provide for her from her husband’s property, **Ḥanan says:**
+**MISHNA: There were two** prominent **judges** who issued **decrees in Jerusalem, Admon and Ḥanan ben Avishalom. Ḥanan states two matters** about which the Sages disagreed; **Admon states seven.** The mishna elaborates: With regard to the case of **one who went overseas and his wife is demanding sustenance,** claiming that her husband left her without funds and she is seeking a ruling that would provide for her from her husband’s property, **Ḥanan says:**
 
 
 
@@ -32206,7 +32206,7 @@ Conversely, **green** ones **are forbidden,** as they absorb from the substances
 **גְּמָ׳** תְּנַן הָתָם: הַמּוּדָּר הֲנָאָה מֵחֲבֵירוֹ —
 
 
-**GEMARA:** **We learned** in a mishna **there** (*Nedarim* 33a): With regard to **one** who is **prohibited by a vow** from **deriving benefit from another,**
+**GEMARA: We learned** in a mishna **there** (*Nedarim* 33a): With regard to **one** who is **prohibited by a vow** from **deriving benefit from another,**
 
 
 
@@ -32300,7 +32300,7 @@ The Gemara analyzes these opinions: **Granted, Rava did not say** his statement 
 **מַתְנִי׳** אַדְמוֹן אוֹמֵר, שִׁבְעָה: מִי שֶׁמֵּת וְהִנִּיחַ בָּנִים וּבָנוֹת, בִּזְמַן שֶׁהַנְּכָסִים מְרוּבִּין — הַבָּנִים יוֹרְשִׁים, וְהַבָּנוֹת נִזּוֹנוֹת. וּבִנְכָסִים מוּעָטִים — הַבָּנוֹת יִזּוֹנוּ, וְהַבָּנִים — יְחַזְּרוּ עַל הַפְּתָחִים. אַדְמוֹן אוֹמֵר: בִּשְׁבִיל שֶׁאֲנִי זָכָר הִפְסַדְתִּי?! אָמַר רַבָּן גַּמְלִיאֵל: רוֹאֶה אֲנִי אֶת דִּבְרֵי אַדְמוֹן.
 
 
-**MISHNA:** **Admon states** a dissenting opinion to that of the Rabbis in **seven** cases. The mishna elaborates: With regard to **one who died and left** behind both **sons and daughters, when the estate is large the sons inherit** the property **and the daughters are provided with sustenance** from it. **And with regard to a small estate,** which is insufficient to provide for both the sons and the daughters, **the daughters are provided with sustenance and the sons** have neither inheritance nor sustenance, and therefore, if they have no other means with which to support themselves, they must **go round** begging **at the doors. Admon says: Because I am a male,** will **I lose out? Rabban Gamliel said: I see** as correct **the statement of Admon.**
+**MISHNA: Admon states** a dissenting opinion to that of the Rabbis in **seven** cases. The mishna elaborates: With regard to **one who died and left** behind both **sons and daughters, when the estate is large the sons inherit** the property **and the daughters are provided with sustenance** from it. **And with regard to a small estate,** which is insufficient to provide for both the sons and the daughters, **the daughters are provided with sustenance and the sons** have neither inheritance nor sustenance, and therefore, if they have no other means with which to support themselves, they must **go round** begging **at the doors. Admon says: Because I am a male,** will **I lose out? Rabban Gamliel said: I see** as correct **the statement of Admon.**
 
 
 ###### Ketubot 108b:3
@@ -32468,7 +32468,7 @@ the betrothed woman can be left to **sit** unwed in her father’s house **until
 **גְּמָ׳** מַתְנִיתִין דְּלָא כִּי הַאי תַּנָּא, דְּתַנְיָא: אָמַר רַבִּי יוֹסֵי בְּרַבִּי יְהוּדָה: לֹא נֶחְלְקוּ אַדְמוֹן וַחֲכָמִים עַל הַפּוֹסֵק מָעוֹת לַחֲתָנוֹ וּפָשַׁט לוֹ אֶת הָרֶגֶל, שֶׁיְּכוֹלָה הִיא שֶׁתֹּאמַר: ״אַבָּא פָּסַק עָלַי, מָה אֲנִי יְכוֹלָה לַעֲשׂוֹת״.
 
 
-**GEMARA:** **The mishna is not in accordance with** the opinion of **this *tanna*, as it is taught** in the *Tosefta* (13:1) that **Rabbi Yosei, son of Rabbi Yehuda, said: Admon and the Rabbis did not disagree with regard to one who** promises and **apportions money for his son-in-law** as a dowry **and** subsequently **went bankrupt, that** the betrothed woman **can say:** My **father apportioned** money **for me; what can I do?**
+**GEMARA: The mishna is not in accordance with** the opinion of **this *tanna*, as it is taught** in the *Tosefta* (13:1) that **Rabbi Yosei, son of Rabbi Yehuda, said: Admon and the Rabbis did not disagree with regard to one who** promises and **apportions money for his son-in-law** as a dowry **and** subsequently **went bankrupt, that** the betrothed woman **can say:** My **father apportioned** money **for me; what can I do?**
 
 
 ###### Ketubot 109a:3
@@ -32600,7 +32600,7 @@ The Gemara explains the above statement. In other words, **anywhere** it is reco
 **גְּמָ׳** אָמַר אַבָּיֵי: לֹא שָׁנוּ אֶלָּא עֵד, אֲבָל דַּיָּין — לֹא אִיבֵּד אֶת זְכוּתוֹ. דְּתָנֵי רַבִּי חִיָּיא: אֵין הָעֵדִים חוֹתְמִין עַל הַשְּׁטָר אֶלָּא אִם כֵּן קְרָאוּהוּ.
 
 
-**GEMARA:** **Abaye said: They taught** this dispute **only** with regard to **a witness** who signed on a bill of sale. **However, a judge** who was contesting the ownership of a field and at the same time sat on a court that certified the bill of sale for that very tract of land **has not lost his right.** This is **as Rabbi Ḥiyya taught: Witnesses do not sign a document unless they have read it,** which means that a witness cannot reasonably claim that he is certifying only part of document; it is assumed that he read and is aware of everything it contains.
+**GEMARA: Abaye said: They taught** this dispute **only** with regard to **a witness** who signed on a bill of sale. **However, a judge** who was contesting the ownership of a field and at the same time sat on a court that certified the bill of sale for that very tract of land **has not lost his right.** This is **as Rabbi Ḥiyya taught: Witnesses do not sign a document unless they have read it,** which means that a witness cannot reasonably claim that he is certifying only part of document; it is assumed that he read and is aware of everything it contains.
 
 
 
@@ -32815,7 +32815,7 @@ The Gemara relates a similar story: There was **a certain** man **who said to** 
 **גְּמָ׳** אִתְּמַר: שְׁנַיִם שֶׁהוֹצִיאוּ שְׁטַר חוֹב זֶה עַל זֶה. רַב נַחְמָן אָמַר: זֶה גּוֹבֶה וְזֶה גּוֹבֶה. רַב שֵׁשֶׁת אָמַר: הַפּוֹכֵי מַטְרָתָא לָמָּה לִי. אֶלָּא זֶה עוֹמֵד בְּשֶׁלּוֹ וְזֶה עוֹמֵד בְּשֶׁלּוֹ.
 
 
-**GEMARA:** **It was stated** that *amora’im* disputed the case of **two** people **who** each **produced a promissory note against the other** for the same value. **Rav Naḥman said: This one collects** his debt **and that one collects** his debt. **Rav Sheshet said: Why do I** need **to shift** donkey **packs [*matrata*]** from one side to the other? **Rather,** as each will retain the same sum, let **this one stand with his** money **and** let **that one stand with his** money.
+**GEMARA: It was stated** that *amora’im* disputed the case of **two** people **who** each **produced a promissory note against the other** for the same value. **Rav Naḥman said: This one collects** his debt **and that one collects** his debt. **Rav Sheshet said: Why do I** need **to shift** donkey **packs [*matrata*]** from one side to the other? **Rather,** as each will retain the same sum, let **this one stand with his** money **and** let **that one stand with his** money.
 
 
 ###### Ketubot 110a:6
@@ -33071,7 +33071,7 @@ Since the Gemara quoted from *Sefer Ben Sira*, it cites the rest of the passage 
 **מַתְנִי׳** הַכֹּל מַעֲלִין לְאֶרֶץ יִשְׂרָאֵל, וְאֵין הַכֹּל מוֹצִיאִין. הַכֹּל מַעֲלִין לִירוּשָׁלַיִם, וְאֵין הַכֹּל מוֹצִיאִין. אֶחָד הָאֲנָשִׁים וְאֶחָד הַנָּשִׁים.
 
 
-**MISHNA:** **All** may force their family **to ascend to Eretz Yisrael,** i.e., one may compel his family and household to immigrate to Eretz Yisrael, **but all may not remove** others from Eretz Yisrael, as one may not coerce one’s family to leave. Likewise, **all** may force their family **to ascend to Jerusalem, and all may not,** i.e., no one may, **remove** them from Jerusalem. **Both men and women** may force the other spouse to immigrate to Eretz Yisrael or to move to Jerusalem.
+**MISHNA: All** may force their family **to ascend to Eretz Yisrael,** i.e., one may compel his family and household to immigrate to Eretz Yisrael, **but all may not remove** others from Eretz Yisrael, as one may not coerce one’s family to leave. Likewise, **all** may force their family **to ascend to Jerusalem, and all may not,** i.e., no one may, **remove** them from Jerusalem. **Both men and women** may force the other spouse to immigrate to Eretz Yisrael or to move to Jerusalem.
 
 
 ###### Ketubot 110b:8
@@ -33960,7 +33960,7 @@ The following **year, Rabbi Ḥiyya happened** to come **to that** same place, a
 אֲמַר לֵיהּ הָהוּא בַּר אֱמוֹרָאָה לְבַר אַרְעָא דְיִשְׂרָאֵל: הַאי [תָּאלְתָּא] דְּקָיְימָא אַגּוּדָּא דְיַרְדְּנָא כַּמָּה גָּדְרִיתוּ מִינַּהּ? אֲמַר לֵיהּ: שִׁיתִּין כּוֹרֵי. אֲמַר לֵיהּ: אַכַּתִּי לָא עָיְילִיתוּ בָּהּ אַחְרֵיבְתּוּהָ, אֲנַן מְאָה וְעֶשְׂרִים כּוֹרֵי הֲוָה גָּזְרִינַן מִינַּהּ. אֲמַר לֵיהּ: אֲנָא נָמֵי מֵחַד גִּיסָא קָאָמֵינָא לָךְ.
 
 
-**A certain Amorite** once **said to** a resident **of Eretz Yisrael: That palm tree which stands on the banks of the Jordan, how many** dates **are you able to pick from it? He said to him: Sixty *kor*.** The Amorite **said to him: You have not yet** fully **entered** Eretz Yisrael and yet **you have** already succeeded in **destroying it. We would pick off that** tree **120*kor*.** The resident **said to him: I too am speaking to you** about only **one side** of the tree, as I have not yet picked the fruit off the other side.
+**A certain Amorite** once **said to** a resident **of Eretz Yisrael: That palm tree which stands on the banks of the Jordan, how many** dates **are you able to pick from it? He said to him: Sixty *kor*.** The Amorite **said to him: You have not yet** fully **entered** Eretz Yisrael and yet **you have** already succeeded in **destroying it. We would pick off that** tree **120 *kor*.** The resident **said to him: I too am speaking to you** about only **one side** of the tree, as I have not yet picked the fruit off the other side.
 
 
 ###### Ketubot 112a:13
@@ -34107,7 +34107,7 @@ Version (En): William Davidson Edition - English; Sefaria Community Translation 
 מַתְנִי׳ **כֵּיצַד הָעֵדִים** נַעֲשִׂים זוֹמְמִין? ״מְעִידִין אָנוּ בְּאִישׁ פְּלוֹנִי שֶׁהוּא בֶּן גְּרוּשָׁה אוֹ בֶּן חֲלוּצָה״, אֵין אוֹמְרִים: יֵעָשֶׂה זֶה בֶּן גְּרוּשָׁה אוֹ בֶּן חֲלוּצָה תַּחְתָּיו, אֶלָּא לוֹקֶה אַרְבָּעִים.
 
 
-**MISHNA:** **How are witnesses rendered conspiring** witnesses? This applies in a case where two witnesses came before the court and said: **We testify with regard to so-and-so,** who is a priest, **that he is the son of a divorced woman or the son of a *ḥalutza*,** a *yevama* who performed the rite of *ḥalitza* to free herself from the levirate bond. Those testimonies render him a *ḥalal* (see Leviticus 21:6–7), one disqualified from the priesthood due to flawed lineage. If a second set of witnesses testifies in court and renders the first set conspiring witnesses, **one does not say** with regard to each of the conspiring witnesses: **This** witness **shall be rendered the son of a divorced woman or the son of a *ḥalutza* in his stead. Rather, he receives forty lashes** as punishment for his false testimony.
+**MISHNA: How are witnesses rendered conspiring** witnesses? This applies in a case where two witnesses came before the court and said: **We testify with regard to so-and-so,** who is a priest, **that he is the son of a divorced woman or the son of a *ḥalutza*,** a *yevama* who performed the rite of *ḥalitza* to free herself from the levirate bond. Those testimonies render him a *ḥalal* (see Leviticus 21:6–7), one disqualified from the priesthood due to flawed lineage. If a second set of witnesses testifies in court and renders the first set conspiring witnesses, **one does not say** with regard to each of the conspiring witnesses: **This** witness **shall be rendered the son of a divorced woman or the son of a *ḥalutza* in his stead. Rather, he receives forty lashes** as punishment for his false testimony.
 
 
 ###### Makkot 2a:2
@@ -34520,7 +34520,7 @@ Rather, the court **estimates how much** money **a person** would be **willing t
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: הַמַּלְוֶה אֶת חֲבֵירוֹ לְעֶשֶׂר שָׁנִים – שְׁבִיעִית מְשַׁמַּטְתּוֹ.
 
 
-**GEMARA:** **Rav Yehuda says** that **Shmuel says:** In the case of **one who lends** money to **another for** a period of **ten years, the Sabbatical** Year **abrogates** the debt (see Deuteronomy 15:1–11) and absolves the borrower of the obligation to repay it.
+**GEMARA: Rav Yehuda says** that **Shmuel says:** In the case of **one who lends** money to **another for** a period of **ten years, the Sabbatical** Year **abrogates** the debt (see Deuteronomy 15:1–11) and absolves the borrower of the obligation to repay it.
 
 
 
@@ -35038,7 +35038,7 @@ The Gemara asks: **And** concerning **the Rabbis,** what do they derive from tha
 **מַתְנִי׳** אֵין הָעֵדִים נַעֲשִׂים זוֹמְמִין עַד שֶׁיָּזֵימּוּ אֶת עַצְמָן.
 
 
-**MISHNA:** **Witnesses are not rendered conspiring** witnesses **until** the witnesses who come to render them conspiring **impeach** the witnesses **themselves** and not merely their testimony.
+**MISHNA: Witnesses are not rendered conspiring** witnesses **until** the witnesses who come to render them conspiring **impeach** the witnesses **themselves** and not merely their testimony.
 
 
 ###### Makkot 5a:6
@@ -35294,7 +35294,7 @@ The Gemara rejects this suggestion: **Reish Lakish** could **say to you: I state
 **מַתְנִי׳** אֵין הָעֵדִים זוֹמְמִין נֶהֱרָגִין עַד שֶׁיִּגָּמֵר הַדִּין. שֶׁהֲרֵי הַצַּדּוּקִין אוֹמְרִים: עַד שֶׁיֵּהָרֵג, שֶׁנֶּאֱמַר ״נֶפֶשׁ תַּחַת נָפֶשׁ״.
 
 
-**MISHNA:** **The conspiring witnesses are executed only** if they are rendered conspiring witnesses after **the verdict** of the accused **is concluded.** This is in contrast to the opinion of the Sadducees, **as the Sadducees say:** Conspiring witnesses are executed **only** if they are rendered conspiring witnesses after the accused **is killed** on the basis of their testimony, **as it is stated: “A life for a life”** (Exodus 21:23; see Deuteronomy 19:21).
+**MISHNA: The conspiring witnesses are executed only** if they are rendered conspiring witnesses after **the verdict** of the accused **is concluded.** This is in contrast to the opinion of the Sadducees, **as the Sadducees say:** Conspiring witnesses are executed **only** if they are rendered conspiring witnesses after the accused **is killed** on the basis of their testimony, **as it is stated: “A life for a life”** (Exodus 21:23; see Deuteronomy 19:21).
 
 
 ###### Makkot 5b:9
@@ -35630,7 +35630,7 @@ With regard to the dispute in the mishna, **it was stated** that there is an amo
 **גְּמָ׳** אָמַר רַב זוּטְרָא בַּר טוֹבִיָּא אָמַר רַב: מִנַּיִן לְעֵדוּת מְיוּחֶדֶת שֶׁהִיא פְּסוּלָה? שֶׁנֶּאֱמַר: ״לֹא יוּמַת עַל פִּי עֵד אֶחָד״. מַאי אֶחָד? אִילֵּימָא עֵד אֶחָד מַמָּשׁ – מֵרֵישָׁא שָׁמְעִינַן לָהּ, ״עַל פִּי שְׁנַיִם עֵדִים״! אֶלָּא מַאי ״אֶחָד״? אֶחָד אֶחָד.
 
 
-**GEMARA:** **Rav Zutra bar Tuvya says** that **Rav says: From where** is it derived with regard **to disjointed testimony,** in which each of the witnesses saw the incident independent of the other, **that it is not valid?** It is derived from a verse, **as it is stated: “He shall not die at the mouth of one witness”** (Deuteronomy 17:6). The exposition is as follows: **What** is the meaning of **“one** witness”? **If we say** that it means **one witness literally, we learn it from the first** portion of the verse: **“At the mouth of two witnesses,”** indicating that the testimony of fewer than two witnesses is not valid. **Rather, what** is the meaning of **“one** witness”? It means that the accused is not executed based on the testimony of people who witnessed an incident with **one** witness here and **one** witness elsewhere.
+**GEMARA: Rav Zutra bar Tuvya says** that **Rav says: From where** is it derived with regard **to disjointed testimony,** in which each of the witnesses saw the incident independent of the other, **that it is not valid?** It is derived from a verse, **as it is stated: “He shall not die at the mouth of one witness”** (Deuteronomy 17:6). The exposition is as follows: **What** is the meaning of **“one** witness”? **If we say** that it means **one witness literally, we learn it from the first** portion of the verse: **“At the mouth of two witnesses,”** indicating that the testimony of fewer than two witnesses is not valid. **Rather, what** is the meaning of **“one** witness”? It means that the accused is not executed based on the testimony of people who witnessed an incident with **one** witness here and **one** witness elsewhere.
 
 
 ###### Makkot 6b:4
@@ -35861,7 +35861,7 @@ The Gemara asks: **With regard to one who engages in intercourse with a forbidde
 [https://torahapp.org/share/book/Makkot/r/7a:13](https://torahapp.org/share/book/Makkot/r/7a:13)
 
 
-**הֲדַרַן עֲלָךְ כֵּיצַד הָעֵדִים **
+**הֲדַרַן עֲלָךְ כֵּיצַד הָעֵדִים**
 
 
 We will return to you, "How are witnesses"
@@ -35875,7 +35875,7 @@ We will return to you, "How are witnesses"
 מַתְנִי׳ **אֵלּוּ** הֵן הַגּוֹלִין: הַהוֹרֵג נֶפֶשׁ בִּשְׁגָגָה, הָיָה מְעַגֵּל בַּמַּעְגֵּילָה וְנָפְלָה עָלָיו וַהֲרָגַתּוּ, הָיָה מְשַׁלְשֵׁל בֶּחָבִית וְנָפְלָה עָלָיו וַהֲרָגַתּוּ, הָיָה יוֹרֵד בַּסּוּלָּם וְנָפַל עָלָיו (וַהֲרָגַתּוּ) [וַהֲרָגוֹ] – הֲרֵי זֶה גּוֹלֶה. אֲבָל אִם הָיָה מוֹשֵׁךְ בַּמַּעְגֵּילָה וְנָפְלָה עָלָיו וַהֲרָגַתּוּ, הָיָה דּוֹלֶה בֶּחָבִית וְנִפְסַק הַחֶבֶל וְנָפְלָה עָלָיו וַהֲרָגַתּוּ
 
 
-**MISHNA:** **These are** the people **who are exiled:** Anyone **who kills a person unintentionally.** Whether one is liable to be exiled depends on the particular circumstances of the case: If **one was rolling a roller** to smooth the covering of mortar that he applied to seal his roof **and** the roller **fell upon** a person **and killed him,** or if **one was lowering a barrel** from the roof **and it fell on** a person **and killed him,** or if he **was descending a ladder and he fell on** a person **and killed him,** in all of these cases, **he is exiled. But if one was pulling a roller** toward him **and it fell** from his hands **upon** a person **and killed him,** or if **one was lifting a barrel and the rope was severed and it fell upon** a person **and killed him,**
+**MISHNA: These are** the people **who are exiled:** Anyone **who kills a person unintentionally.** Whether one is liable to be exiled depends on the particular circumstances of the case: If **one was rolling a roller** to smooth the covering of mortar that he applied to seal his roof **and** the roller **fell upon** a person **and killed him,** or if **one was lowering a barrel** from the roof **and it fell on** a person **and killed him,** or if he **was descending a ladder and he fell on** a person **and killed him,** in all of these cases, **he is exiled. But if one was pulling a roller** toward him **and it fell** from his hands **upon** a person **and killed him,** or if **one was lifting a barrel and the rope was severed and it fell upon** a person **and killed him,**
 
 
 
@@ -36076,7 +36076,7 @@ The Gemara rejects that parallel: **No,** that is not the point of contention, *
 **גְּמָ׳** תַּנְיָא, אָמַר לָהֶם רַבִּי לַחֲכָמִים: וְכִי נֶאֱמַר ״וְנָשַׁל הַבַּרְזֶל מֵעֵצוֹ״? וַהֲלֹא לֹא נֶאֱמַר אֶלָּא ״מִן הָעֵץ״! וְעוֹד, נֶאֱמַר ״עֵץ״ לְמַטָּה וְנֶאֱמַר ״עֵץ״ לְמַעְלָה, מָה ״עֵץ״ הָאָמוּר לְמַעְלָה מִן הָעֵץ הַמִּתְבַּקֵּעַ, אַף ״עֵץ״ הָאָמוּר לְמַטָּה מִן הָעֵץ הַמִּתְבַּקֵּעַ.
 
 
-**GEMARA:** **It is taught** in a *baraita* that **Rabbi** Yehuda HaNasi **said to the Rabbis: Is it stated** in the verse: **And the blade displaces from its wood** handle? **But isn’t it stated:** “And the blade displaces **from the wood”** (Deuteronomy 19:5), indicating that it is a wood chip from the tree that causes the death of the person? **And furthermore: *Etz* is stated below:** “And the blade displaces from the *etz*,” **and *etz* is stated above,** earlier in the same verse: “And his hand wields the ax to cut down the *etz*.” **Just as** the term ***etz* stated above** is referring to wood **from the tree that is being split, so too,** the term ***etz* stated below** is referring to wood **from the tree that is being split,** not to the wood of the ax handle.
+**GEMARA: It is taught** in a *baraita* that **Rabbi** Yehuda HaNasi **said to the Rabbis: Is it stated** in the verse: **And the blade displaces from its wood** handle? **But isn’t it stated:** “And the blade displaces **from the wood”** (Deuteronomy 19:5), indicating that it is a wood chip from the tree that causes the death of the person? **And furthermore: *Etz* is stated below:** “And the blade displaces from the *etz*,” **and *etz* is stated above,** earlier in the same verse: “And his hand wields the ax to cut down the *etz*.” **Just as** the term ***etz* stated above** is referring to wood **from the tree that is being split, so too,** the term ***etz* stated below** is referring to wood **from the tree that is being split,** not to the wood of the ax handle.
 
 
 ###### Makkot 7b:19
@@ -36145,7 +36145,7 @@ The Gemara asks: **But according to Rabbi** Yehuda HaNasi, **how can you find** 
 **מַתְנִי׳** הַזּוֹרֵק אֶבֶן לִרְשׁוּת הָרַבִּים וְהָרַג – הֲרֵי זֶה גּוֹלֶה. רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב אוֹמֵר: אִם מִכְּשֶׁיָּצָאתָה הָאֶבֶן מִיָּדוֹ הוֹצִיא הַלָּה אֶת רֹאשׁוֹ וְקִבְּלָהּ – הֲרֵי זֶה פָּטוּר.
 
 
-**MISHNA:** **One who threw a stone into the public domain and killed** a person **is exiled. Rabbi Eliezer ben Ya’akov says: If after the stone left his hand the other** person **placed his head out** into the public domain **and received** a blow from the stone, **he is exempt,** as when he cast the stone into the public domain there was no one there.
+**MISHNA: One who threw a stone into the public domain and killed** a person **is exiled. Rabbi Eliezer ben Ya’akov says: If after the stone left his hand the other** person **placed his head out** into the public domain **and received** a blow from the stone, **he is exempt,** as when he cast the stone into the public domain there was no one there.
 
 
 ###### Makkot 8a:5
@@ -36379,7 +36379,7 @@ The Gemara challenges: **He requires that** verse for a different derivation, **
 **מַתְנִי׳** הָאָב גּוֹלֶה עַל יְדֵי הַבֵּן, וְהַבֵּן גּוֹלֶה עַל יְדֵי הָאָב. הַכֹּל גּוֹלִין עַל יְדֵי יִשְׂרָאֵל, וְיִשְׂרָאֵל גּוֹלִין עַל יְדֵיהֶן, חוּץ מִגֵּר תּוֹשָׁב. וְגֵר תּוֹשָׁב אֵינוֹ גּוֹלֶה אֶלָּא עַל יְדֵי גֵּר תּוֹשָׁב.
 
 
-**MISHNA:** **The father is exiled** to a city of refuge **due to** his unintentional murder of his **son. And the son is exiled due to** his unintentional murder of his **father. Everyone is exiled due to** their unintentional murder of **a Jew, and a Jew is exiled due to** his unintentional murder of any of **them, except for** the unintentional murder of **a gentile who resides in Eretz Yisrael and observes the seven Noahide mitzvot [*ger toshav*]. And a *ger toshav* is exiled only due to** his unintentional murder of **a *ger toshav*.**
+**MISHNA: The father is exiled** to a city of refuge **due to** his unintentional murder of his **son. And the son is exiled due to** his unintentional murder of his **father. Everyone is exiled due to** their unintentional murder of **a Jew, and a Jew is exiled due to** his unintentional murder of any of **them, except for** the unintentional murder of **a gentile who resides in Eretz Yisrael and observes the seven Noahide mitzvot [*ger toshav*]. And a *ger toshav* is exiled only due to** his unintentional murder of **a *ger toshav*.**
 
 
 ###### Makkot 8b:9
@@ -36660,7 +36660,7 @@ The Gemara comments: **From here** it is derived **that a descendant of Noah,** 
 **מַתְנִי׳** הַסּוֹמֵא אֵינוֹ גּוֹלֶה, דִּבְרֵי רַבִּי יְהוּדָה. רַבִּי מֵאִיר אוֹמֵר: גּוֹלֶה. הַשּׂוֹנֵא אֵינוֹ גּוֹלֶה. רַבִּי יוֹסֵי אוֹמֵר: הַשּׂוֹנֵא נֶהֱרָג, מִפְּנֵי שֶׁהוּא כְּמוּעָד. רַבִּי שִׁמְעוֹן אוֹמֵר: יֵשׁ שׂוֹנֵא גּוֹלֶה וְיֵשׁ שׂוֹנֵא שֶׁאֵינוֹ גּוֹלֶה. זֶה הַכְּלָל: כֹּל שֶׁהוּא יָכוֹל לוֹמַר לְדַעַת הָרַג – אֵינוֹ גּוֹלֶה, וְשֶׁלֹּא לְדַעַת הָרַג – הֲרֵי זֶה גּוֹלֶה.
 
 
-**MISHNA:** **A blind person** who unintentionally murdered another **is not exiled;** this is **the statement of Rabbi Yehuda. Rabbi Meir says:** He is **exiled. The enemy** of the victim **is not exiled,** as presumably it was not a completely unintentional act. **Rabbi Yosei says:** Not only is **an enemy** not exiled, but he **is executed** by the court, **because** his halakhic status is **like** that of one who is **forewarned** by witnesses not to perform the action, as presumably he performed the action intentionally. **Rabbi Shimon says: There is an enemy who is exiled and there is an enemy who is not exiled. This is the principle:** In **any** case **where** an observer **could say he killed knowingly,** where circumstances lead to the assumption that it was an intentional act, the enemy **is not exiled,** even if he claims that he acted unintentionally. **And** if it is clear that **he killed unknowingly,** as circumstances indicate that he acted unintentionally, **he is exiled,** even though the victim is his enemy.
+**MISHNA: A blind person** who unintentionally murdered another **is not exiled;** this is **the statement of Rabbi Yehuda. Rabbi Meir says:** He is **exiled. The enemy** of the victim **is not exiled,** as presumably it was not a completely unintentional act. **Rabbi Yosei says:** Not only is **an enemy** not exiled, but he **is executed** by the court, **because** his halakhic status is **like** that of one who is **forewarned** by witnesses not to perform the action, as presumably he performed the action intentionally. **Rabbi Shimon says: There is an enemy who is exiled and there is an enemy who is not exiled. This is the principle:** In **any** case **where** an observer **could say he killed knowingly,** where circumstances lead to the assumption that it was an intentional act, the enemy **is not exiled,** even if he claims that he acted unintentionally. **And** if it is clear that **he killed unknowingly,** as circumstances indicate that he acted unintentionally, **he is exiled,** even though the victim is his enemy.
 
 
 ###### Makkot 9b:5
@@ -36770,7 +36770,7 @@ The apparent contradiction between a case where the object **was displaced** acc
 **מַתְנִי׳** לְהֵיכָן גּוֹלִין? לְעָרֵי מִקְלָט, לְשָׁלֹשׁ שֶׁבְּעֵבֶר הַיַּרְדֵּן וּלְשָׁלֹשׁ שֶׁבְּאֶרֶץ כְּנַעַן. שֶׁנֶּאֱמַר: ״אֵת שְׁלֹשׁ הֶעָרִים תִּתְּנוּ מֵעֵבֶר לַיַּרְדֵּן וְאֵת שְׁלֹשׁ הֶעָרִים תִּתְּנוּ בְּאֶרֶץ כְּנָעַן וְגוֹ׳״. עַד שֶׁלֹּא נִבְחֲרוּ שָׁלֹשׁ שֶׁבְּאֶרֶץ יִשְׂרָאֵל לֹא הָיוּ שָׁלֹשׁ שֶׁבְּעֵבֶר הַיַּרְדֵּן קוֹלְטוֹת, שֶׁנֶּאֱמַר: ״שֵׁשׁ עָרֵי מִקְלָט תִּהְיֶינָה״ – עַד שֶׁיִּהְיוּ שֶׁשְׁתָּן קוֹלְטוֹת כְּאַחַת.
 
 
-**MISHNA:** **To where are** the unintentional murderers **exiled?** They are exiled **to cities of refuge, to three** cities **that** were **in** the east **bank of the Jordan and to three cities that** were **in the land of Canaan,** i.e., Eretz Yisrael, **as it is stated: “Three cities shall you give beyond the Jordan and three cities shall you give in the land of Canaan;** they shall be cities of refuge” (Numbers 35:14). The mishna comments: **Until** the **three** cities of refuge **that** were **in Eretz Yisrael were selected,** an unintentional murderer **would not be admitted** to the **three that** were **in** the east **bank of the Jordan,** even though the latter three were already selected by Moses (see Deuteronomy 4:41), **as it is stated: “Six cities of refuge shall they be”** (Numbers 35:13), from which it is derived that they do not become cities of refuge **until** all **six of them admit** unintentional murderers **as one.**
+**MISHNA: To where are** the unintentional murderers **exiled?** They are exiled **to cities of refuge, to three** cities **that** were **in** the east **bank of the Jordan and to three cities that** were **in the land of Canaan,** i.e., Eretz Yisrael, **as it is stated: “Three cities shall you give beyond the Jordan and three cities shall you give in the land of Canaan;** they shall be cities of refuge” (Numbers 35:14). The mishna comments: **Until** the **three** cities of refuge **that** were **in Eretz Yisrael were selected,** an unintentional murderer **would not be admitted** to the **three that** were **in** the east **bank of the Jordan,** even though the latter three were already selected by Moses (see Deuteronomy 4:41), **as it is stated: “Six cities of refuge shall they be”** (Numbers 35:13), from which it is derived that they do not become cities of refuge **until** all **six of them admit** unintentional murderers **as one.**
 
 
 ###### Makkot 9b:15
@@ -36814,7 +36814,7 @@ The mishna continues: **And roads were aligned for them from this** city, i.e., 
 **גְּמָ׳** תָּנוּ רַבָּנַן: שָׁלֹשׁ עָרִים הִבְדִּיל מֹשֶׁה בְּעֵבֶר הַיַּרְדֵּן וּכְנֶגְדָּן הִבְדִּיל יְהוֹשֻׁעַ בְּאֶרֶץ כְּנַעַן, וּמְכֻוּוֹנוֹת הָיוּ כְּמִין שְׁתֵּי שׁוּרוֹת שֶׁבַּכֶּרֶם: חֶבְרוֹן בְּהַר יְהוּדָה כְּנֶגֶד בֶּצֶר בַּמִּדְבָּר, שְׁכֶם בְּהַר אֶפְרַיִם כְּנֶגֶד רָמוֹת בַּגִּלְעָד, קֶדֶשׁ בְּהַר נַפְתָּלִי כְּנֶגֶד גּוֹלָן בַּבָּשָׁן. ״וְשִׁלַּשְׁתָּ״ – שֶׁיְּהוּ מְשׁוּלָּשִׁין, שֶׁיְּהֵא מִדָּרוֹם לְחֶבְרוֹן כְּמֵחֶבְרוֹן לִשְׁכֶם, וּמֵחֶבְרוֹן לִשְׁכֶם כְּמִשְּׁכֶם לְקֶדֶשׁ, וּמִשְּׁכֶם לְקֶדֶשׁ כְּמִקֶּדֶשׁ לַצָּפוֹן.
 
 
-**GEMARA:** **The Sages taught: Moses designated three cities** of refuge **in the** east **bank of the Jordan, and corresponding to them, Joshua designated** three cities of refuge **in the land of Canaan. And the cities were aligned like two rows** of vines **in a vineyard:** In Eretz Yisrael there was **Hebron in Mount Judea, corresponding to Bezer in the wilderness; Shechem in Mount Ephraim, corresponding to Ramoth in the Gilead;** and **Kadesh in Mount Naphtali, corresponding to Golan in the Bashan.** From the term **“And you shall divide [*veshilashta*]”** (Deuteronomy 19:3), it is derived **that** the three cities in Eretz Yisrael will serve as **three [*meshulashin*]** lines of demarcation dividing the length of the land into four equal parts, in a manner **that** the distance **from the southern** border of Eretz Yisrael **to Hebron,** the southernmost city of refuge, **will be like** the distance **from Hebron to Shechem, and** the distance **from Hebron to Shechem** will be **like** the distance **from Shechem to Kadesh, and** the distance **from Shechem to Kadesh** will be **like** the distance **from Kadesh to the northern** border.
+**GEMARA: The Sages taught: Moses designated three cities** of refuge **in the** east **bank of the Jordan, and corresponding to them, Joshua designated** three cities of refuge **in the land of Canaan. And the cities were aligned like two rows** of vines **in a vineyard:** In Eretz Yisrael there was **Hebron in Mount Judea, corresponding to Bezer in the wilderness; Shechem in Mount Ephraim, corresponding to Ramoth in the Gilead;** and **Kadesh in Mount Naphtali, corresponding to Golan in the Bashan.** From the term **“And you shall divide [*veshilashta*]”** (Deuteronomy 19:3), it is derived **that** the three cities in Eretz Yisrael will serve as **three [*meshulashin*]** lines of demarcation dividing the length of the land into four equal parts, in a manner **that** the distance **from the southern** border of Eretz Yisrael **to Hebron,** the southernmost city of refuge, **will be like** the distance **from Hebron to Shechem, and** the distance **from Hebron to Shechem** will be **like** the distance **from Shechem to Kadesh, and** the distance **from Shechem to Kadesh** will be **like** the distance **from Kadesh to the northern** border.
 
 
 ###### Makkot 9b:19
@@ -37940,7 +37940,7 @@ The Gemara rejects that understanding. **And** how can **you understand** it in 
 **גְּמָ׳** וּרְמִינְהִי: אִילָן שֶׁהוּא עוֹמֵד בְּתוֹךְ הַפָּנִים וְנוֹטֶה לַחוּץ, אוֹ עוֹמֵד בַּחוּץ וְנוֹטֶה לִפְנִים, מִכְּנֶגֶד הַחוֹמָה וְלִפְנִים – כְּלִפְנִים, מִכְּנֶגֶד הַחוֹמָה וְלַחוּץ – כְּלַחוּץ!
 
 
-**GEMARA:** **And** the Gemara **raises a contradiction** from a mishna (*Ma’aser Sheni* 3:7) taught with regard to second tithe. Second-tithe produce must be consumed within Jerusalem or redeemed outside of Jerusalem: With regard to **a tree that stands within** Jerusalem, **and** whose boughs **extend outside** the city wall, **or** a tree that **stands outside** the city wall **and** whose boughs **extend inside** the wall, the principle is: The halakhic status of any part of the tree that is **above the wall and inward** is that of an area **within** the wall and the halakhic status of any part of the tree that is **above the wall and outward** is that of an area **outside** the wall. Apparently, the trunk does not follow the boughs and the boughs do not follow the trunk. The status of each part of the tree is determined by its position relative to the wall.
+**GEMARA: And** the Gemara **raises a contradiction** from a mishna (*Ma’aser Sheni* 3:7) taught with regard to second tithe. Second-tithe produce must be consumed within Jerusalem or redeemed outside of Jerusalem: With regard to **a tree that stands within** Jerusalem, **and** whose boughs **extend outside** the city wall, **or** a tree that **stands outside** the city wall **and** whose boughs **extend inside** the wall, the principle is: The halakhic status of any part of the tree that is **above the wall and inward** is that of an area **within** the wall and the halakhic status of any part of the tree that is **above the wall and outward** is that of an area **outside** the wall. Apparently, the trunk does not follow the boughs and the boughs do not follow the trunk. The status of each part of the tree is determined by its position relative to the wall.
 
 
 ###### Makkot 12a:21
@@ -38075,7 +38075,7 @@ The Gemara rejects that explanation. **Say that you heard Rabbi Yehuda** express
 **מַתְנִי׳** כַּיּוֹצֵא בּוֹ, רוֹצֵחַ שֶׁגָּלָה לָעִיר מִקְלָטוֹ וְרָצוּ אַנְשֵׁי הָעִיר לְכַבְּדוֹ, יֹאמַר לָהֶם ״רוֹצֵחַ אֲנִי״, אָמְרוּ לוֹ: ״אַף עַל פִּי כֵן״ – יְקַבֵּל מֵהֶן, שֶׁנֶּאֱמַר: ״וְזֶה דְּבַר הָרוֹצֵחַ״.
 
 
-**MISHNA:** **Similarly,** in the case of **a murderer who was exiled to a city of refuge and the people of the city sought to honor him** due to his prominence, **he shall say to them: I am a murderer.** If the residents of the city **say to him:** We are aware of your status and **nevertheless,** we wish to honor you, **he may accept** the honor **from them, as it is stated: “And this is the matter [*devar*] of the murderer”** (Deuteronomy 19:4), from which it is derived that the murderer is required to say [*ledabber*] to them that he is a murderer. He is not required to tell them any more than that.
+**MISHNA: Similarly,** in the case of **a murderer who was exiled to a city of refuge and the people of the city sought to honor him** due to his prominence, **he shall say to them: I am a murderer.** If the residents of the city **say to him:** We are aware of your status and **nevertheless,** we wish to honor you, **he may accept** the honor **from them, as it is stated: “And this is the matter [*devar*] of the murderer”** (Deuteronomy 19:4), from which it is derived that the murderer is required to say [*ledabber*] to them that he is a murderer. He is not required to tell them any more than that.
 
 
 
@@ -38100,7 +38100,7 @@ The unintentional murderers **would pay a fee to the Levites** as rent for their
 **גְּמָ׳** אָמַר רַב כָּהֲנָא: מַחֲלוֹקֶת בְּשֵׁשׁ, דְּמָר סָבַר ״לָכֶם״ – לִקְלִיטָה. וּמָר סָבַר: ״לָכֶם״ – לְכׇל צׇרְכֵיכֶם. אֲבָל בְּאַרְבָּעִים וּשְׁתַּיִם – דִּבְרֵי הַכֹּל הָיוּ מַעֲלִין לָהֶם שָׂכָר.
 
 
-**GEMARA:** **Rav Kahana said:** This **dispute** between Rabbi Yehuda and Rabbi Meir is with regard to payment of rent to the Levite landlords **in** the **six** cities of refuge designated in the Torah and in the book of Joshua, **as** one **Sage,** Rabbi Yehuda, **holds** that in the verse: “They shall be cities of refuge for you” (Numbers 35:11), the term **“for you”** means that the cities shall be for you only **for providing refuge,** and therefore they must pay rent to the Levites. **And** one **Sage,** Rabbi Meir, **holds** that the term **“for you”** means **for all your needs;** therefore, they are not required to pay rent. **But with regard to the forty-two** additional Levite cities, which also served as cities of refuge, **everyone agrees** that the unintentional murderers **would pay rent to** the Levite landlords.
+**GEMARA: Rav Kahana said:** This **dispute** between Rabbi Yehuda and Rabbi Meir is with regard to payment of rent to the Levite landlords **in** the **six** cities of refuge designated in the Torah and in the book of Joshua, **as** one **Sage,** Rabbi Yehuda, **holds** that in the verse: “They shall be cities of refuge for you” (Numbers 35:11), the term **“for you”** means that the cities shall be for you only **for providing refuge,** and therefore they must pay rent to the Levites. **And** one **Sage,** Rabbi Meir, **holds** that the term **“for you”** means **for all your needs;** therefore, they are not required to pay rent. **But with regard to the forty-two** additional Levite cities, which also served as cities of refuge, **everyone agrees** that the unintentional murderers **would pay rent to** the Levite landlords.
 
 
 ###### Makkot 13a:3
@@ -38152,7 +38152,7 @@ The Gemara asks: **What** is the meaning of: **And likewise,** the same is true 
 [https://torahapp.org/share/book/Makkot/r/13a:7](https://torahapp.org/share/book/Makkot/r/13a:7)
 
 
-**הֲדַרַן עֲלָךְ אֵלּוּ הֵן הַגּוֹלִין **
+**הֲדַרַן עֲלָךְ אֵלּוּ הֵן הַגּוֹלִין**
 
 
 We shall return to you, Chapter "Aielu hein haGolen"
@@ -40364,7 +40364,7 @@ The Gemara asks: **And** does **Rabbi Yosei hold** that the status of **gifts th
 **מַתְנִי׳** הַקּוֹרֵחַ קׇרְחָה בְּרֹאשׁוֹ וְהַמַּקִּיף פְּאַת רֹאשׁוֹ, וְהַמַּשְׁחִית פְּאַת זְקָנוֹ, וְהַשּׂוֹרֵט שְׂרִיטָה אַחַת עַל הַמֵּת – חַיָּיב. שָׂרַט שְׂרִיטָה אַחַת עַל חֲמִשָּׁה מֵתִים, אוֹ חָמֵשׁ שְׂרִיטוֹת עַל מֵת אֶחָד – חַיָּיב עַל כׇּל אַחַת וְאַחַת.
 
 
-**MISHNA:** **One who creates a bald spot upon his head, and one who rounds the edge of his head** by shaving the hair adjacent to the ear, **and one who mars the edge of his beard, and one who cuts one incision** in a display of mourning **over the dead,** are all **liable** to receive lashes. If **he cut one incision over five dead** people, **or five incisions over one dead** person, he is **liable** to receive lashes **for each and every one.**
+**MISHNA: One who creates a bald spot upon his head, and one who rounds the edge of his head** by shaving the hair adjacent to the ear, **and one who mars the edge of his beard, and one who cuts one incision** in a display of mourning **over the dead,** are all **liable** to receive lashes. If **he cut one incision over five dead** people, **or five incisions over one dead** person, he is **liable** to receive lashes **for each and every one.**
 
 
 ###### Makkot 20a:10
@@ -40397,7 +40397,7 @@ The Gemara asks: **And** does **Rabbi Yosei hold** that the status of **gifts th
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״לֹא יִקְרְחוּ״, יָכוֹל אֲפִילּוּ קָרַח אַרְבַּע וְחָמֵשׁ קְרִיחוֹת לֹא יְהֵא חַיָּיב אֶלָּא אַחַת? תַּלְמוּד לוֹמַר ״קׇרְחָה״ – לְחַיֵּיב עַל כׇּל קׇרְחָה וְקׇרְחָה. ״בְּרֹאשָׁם״ מָה תַּלְמוּד לוֹמַר? לְפִי שֶׁנֶּאֱמַר ״לֹא תִתְגֹּדְדוּ וְלֹא תָשִׂימוּ קׇרְחָה בֵּין עֵינֵיכֶם לָמֵת״, יָכוֹל לֹא יְהֵא חַיָּיב אֶלָּא עַל בֵּין הָעֵינַיִם בִּלְבַד, מִנַּיִן לְרַבּוֹת כָּל הָרֹאשׁ? תַּלְמוּד לוֹמַר ״בְּרֹאשָׁם״ – לְרַבּוֹת כׇּל הָרֹאשׁ.
 
 
-**GEMARA:** **The Sages taught:** From the verse concerning priests: **“They shall not create** a bald spot upon their heads” (Leviticus 21:5), one **might** have thought that **even** if **he created four or five bald spots** in one action, **he will be liable to** receive **only one** set of lashes. Therefore, **the verse states: “Bald spot,”** in the singular, **to** render one **liable** to receive lashes **for each and every bald** spot. The verse continues: **“Upon their heads”; what** is the meaning when **the verse states** that term? **Since it is stated: “You shall neither lacerate yourselves, nor place a bald spot between your eyes for the dead”** (Deuteronomy 14:1), one **might** have thought **that one would be liable only for** placing a bald spot **between the eyes. From where** is it derived **that** the prohibition **includes** placing a bald spot on **the entire head? The verse states: “Upon their heads,” to include the entire head.**
+**GEMARA: The Sages taught:** From the verse concerning priests: **“They shall not create** a bald spot upon their heads” (Leviticus 21:5), one **might** have thought that **even** if **he created four or five bald spots** in one action, **he will be liable to** receive **only one** set of lashes. Therefore, **the verse states: “Bald spot,”** in the singular, **to** render one **liable** to receive lashes **for each and every bald** spot. The verse continues: **“Upon their heads”; what** is the meaning when **the verse states** that term? **Since it is stated: “You shall neither lacerate yourselves, nor place a bald spot between your eyes for the dead”** (Deuteronomy 14:1), one **might** have thought **that one would be liable only for** placing a bald spot **between the eyes. From where** is it derived **that** the prohibition **includes** placing a bald spot on **the entire head? The verse states: “Upon their heads,” to include the entire head.**
 
 
 ###### Makkot 20a:13
@@ -40678,7 +40678,7 @@ The Gemara answers: **Actually, he derives** the *halakha* by means of **a verba
 **מַתְנִי׳** הַכּוֹתֵב כְּתוֹבֶת קַעֲקַע. כָּתַב וְלֹא קִעֲקַע, קִעֲקַע וְלֹא כָּתַב – אֵינוֹ חַיָּיב, עַד שֶׁיִּכְתּוֹב וִיקַעְקַע (בְּיָדוֹ) [בִּדְיוֹ] וּבִכְחוֹל וּבְכׇל דָּבָר שֶׁהוּא רוֹשֵׁם. רַבִּי שִׁמְעוֹן בֶּן יְהוּדָה מִשּׁוּם רַבִּי שִׁמְעוֹן אוֹמֵר: אֵינוֹ חַיָּיב עַד שֶׁיִּכְתּוֹב שָׁם אֶת הַשֵּׁם, שֶׁנֶּאֱמַר: ״וּכְתֹבֶת קַעֲקַע לֹא תִתְּנוּ בָּכֶם אֲנִי ה׳״.
 
 
-**MISHNA:** **One who imprints a tattoo,** by inserting a dye into recesses carved in the skin, is also liable to receive lashes. If **one imprinted** on the skin with a dye **but did not carve** the skin, or if **one carved** the skin **but did not imprint** the tattoo by adding a dye, **he is not liable;** he is not liable **until he imprints and carves** the skin, **with ink, or with kohl [*keḥol*], or with any substance that marks. Rabbi Shimon ben Yehuda says in the name of Rabbi Shimon: He is liable only if he writes the name there, as it is stated: “And a tattoo inscription you shall not place upon you, I am the Lord”** (Leviticus 19:28).
+**MISHNA: One who imprints a tattoo,** by inserting a dye into recesses carved in the skin, is also liable to receive lashes. If **one imprinted** on the skin with a dye **but did not carve** the skin, or if **one carved** the skin **but did not imprint** the tattoo by adding a dye, **he is not liable;** he is not liable **until he imprints and carves** the skin, **with ink, or with kohl [*keḥol*], or with any substance that marks. Rabbi Shimon ben Yehuda says in the name of Rabbi Shimon: He is liable only if he writes the name there, as it is stated: “And a tattoo inscription you shall not place upon you, I am the Lord”** (Leviticus 19:28).
 
 
 ###### Makkot 21a:11
@@ -40689,7 +40689,7 @@ The Gemara answers: **Actually, he derives** the *halakha* by means of **a verba
 **גְּמָ׳** אֲמַר לֵיהּ רַב אַחָא בְּרֵיהּ דְּרָבָא לְרַב אָשֵׁי: עַד דְּיִכְתּוֹב ״אֲנִי ה׳״ מַמָּשׁ? אֲמַר לֵיהּ: לָא. כִּדְתָנֵי בַּר קַפָּרָא: אֵינוֹ חַיָּיב עַד שֶׁיִּכְתּוֹב שֵׁם עֲבוֹדָה זָרָה, שֶׁנֶּאֱמַר: ״וּכְתוֹבֶת קַעֲקַע לֹא תִתְּנוּ בָּכֶם אֲנִי ה׳״ – אֲנִי ה׳, וְלֹא אַחֵר.
 
 
-**GEMARA:** **Rav Aḥa, son of Rava, said to Rav Ashi:** Is Rabbi Shimon saying that one is liable only **if he actually inscribes** the words **“I am the Lord”** in his skin? Rav Ashi **said to him: No,** he is saying **as bar Kappara teaches: One is liable only if he inscribes a name of** an object of **idol worship, as it is stated: “And a tattoo inscription you shall not place upon you, I am the Lord,”** which means: Do not place an idolatrous name on your skin, as **I am the Lord, and no** one **else.**
+**GEMARA: Rav Aḥa, son of Rava, said to Rav Ashi:** Is Rabbi Shimon saying that one is liable only **if he actually inscribes** the words **“I am the Lord”** in his skin? Rav Ashi **said to him: No,** he is saying **as bar Kappara teaches: One is liable only if he inscribes a name of** an object of **idol worship, as it is stated: “And a tattoo inscription you shall not place upon you, I am the Lord,”** which means: Do not place an idolatrous name on your skin, as **I am the Lord, and no** one **else.**
 
 
 ###### Makkot 21a:12
@@ -40733,7 +40733,7 @@ The Gemara addresses the matter of placing burnt ashes on a wound. The Gemara re
 **מַתְנִי׳** נָזִיר שֶׁהָיָה שׁוֹתֶה יַיִן כׇּל הַיּוֹם – אֵין חַיָּיב אֶלָּא אַחַת. אָמְרוּ לוֹ ״אַל תִּשְׁתֶּה״, ״אַל תִּשְׁתֶּה״, וְהוּא שׁוֹתֶה – חַיָּיב עַל כׇּל אַחַת וְאַחַת. הָיָה מִטַּמֵּא לְמֵתִים כׇּל הַיּוֹם – אֵינוֹ חַיָּיב אֶלָּא אַחַת, אָמְרוּ לוֹ ״אַל תִּטַּמֵּא״, ״אַל תִּטַּמֵּא״, וְהוּא מִטַּמֵּא – חַיָּיב עַל כׇּל אַחַת וְאַחַת. הָיָה מְגַלֵּחַ כׇּל הַיּוֹם – אֵינוֹ חַיָּיב אֶלָּא אַחַת, אָמְרוּ לוֹ ״אַל תְּגַלֵּחַ״, ״אַל תְּגַלֵּחַ״, וְהוּא מְגַלֵּחַ – חַיָּיב עַל כׇּל אַחַת וְאַחַת.
 
 
-**MISHNA:** **A nazirite who was drinking wine all day is liable** to receive **only one** set of lashes. If onlookers **said to him: Do not drink, do not drink,** forewarning him several times, **and he drinks** after each forewarning, he is **liable** to receive lashes **for each and every** drink. If the nazirite **was rendering himself impure** through exposure **to corpses all day, he is liable** to receive **only one** set of lashes. If **they said to him: Do not render yourself impure, do not render yourself impure, and he renders himself impure** after each forewarning, he is **liable for each and every** incident. If the nazirite **was shaving** his hair **all day, he is liable** to receive **only one** set of lashes. If **they said to him: Do not shave, do not shave, and** after each forewarning **he shaves,** he is **liable for each and every** time he shaves.
+**MISHNA: A nazirite who was drinking wine all day is liable** to receive **only one** set of lashes. If onlookers **said to him: Do not drink, do not drink,** forewarning him several times, **and he drinks** after each forewarning, he is **liable** to receive lashes **for each and every** drink. If the nazirite **was rendering himself impure** through exposure **to corpses all day, he is liable** to receive **only one** set of lashes. If **they said to him: Do not render yourself impure, do not render yourself impure, and he renders himself impure** after each forewarning, he is **liable for each and every** incident. If the nazirite **was shaving** his hair **all day, he is liable** to receive **only one** set of lashes. If **they said to him: Do not shave, do not shave, and** after each forewarning **he shaves,** he is **liable for each and every** time he shaves.
 
 
 ###### Makkot 21a:16
@@ -40780,7 +40780,7 @@ Apropos the case where one receives several sets of lashes for performing a sing
 **גְּמָ׳** אָמַר רַב בִּיבִי אָמַר רַבִּי יוֹסֵי: ״פּוֹשֵׁט וְלוֹבֵשׁ״ – לוֹבֵשׁ מַמָּשׁ, אוֹ אֲפִילּוּ מַכְנִיס וּמוֹצִיא בֵּית יָד אוּנְקְלֵי שֶׁלּוֹ? מַחְוֵי רַב אַחָא בְּרֵיהּ דְּרַב אִיקָא: עַיּוֹלֵי וְאַפּוֹקֵי. רַב אָשֵׁי אוֹמֵר: אֲפִילּוּ לֹא שָׁהָה אֶלָּא כְּדֵי לִפְשׁוֹט וְלִלְבּוֹשׁ – חַיָּיב.
 
 
-**GEMARA:** **Rav Beivai says** that **Rabbi Yosei says** that when the mishna teaches with regard to wearing a garment of diverse kinds of wool and linen: And **he removes** it **and dons** it after each forewarning, does it mean that one is liable for each forewarning only if he **actually** removes and **dons** it, **or** perhaps one is liable **even** if **he inserts and removes** his arm from **the sleeve of his garment [*unkali*];** perhaps this is also considered removing and donning the garment? The Gemara relates: **Rav Aḥa, son of Rav Ika, gestured:** One is liable only for actually **inserting** his body in the garment entirely **and** then **removing** it. **Rav Ashi says:** The reference in the mishna is not to actually removing and donning the garment; rather, **even if he only waited** an interval **equivalent** to the period required **to remove and to don** the garment, he is **liable** to receive lashes for each and every forewarning.
+**GEMARA: Rav Beivai says** that **Rabbi Yosei says** that when the mishna teaches with regard to wearing a garment of diverse kinds of wool and linen: And **he removes** it **and dons** it after each forewarning, does it mean that one is liable for each forewarning only if he **actually** removes and **dons** it, **or** perhaps one is liable **even** if **he inserts and removes** his arm from **the sleeve of his garment [*unkali*];** perhaps this is also considered removing and donning the garment? The Gemara relates: **Rav Aḥa, son of Rav Ika, gestured:** One is liable only for actually **inserting** his body in the garment entirely **and** then **removing** it. **Rav Ashi says:** The reference in the mishna is not to actually removing and donning the garment; rather, **even if he only waited** an interval **equivalent** to the period required **to remove and to don** the garment, he is **liable** to receive lashes for each and every forewarning.
 
 
 ###### Makkot 21b:4
@@ -41149,7 +41149,7 @@ The mishna teaches: **One assesses** the number of lashes that the one being pun
 **מַתְנִי׳** כֵּיצַד מַלְקִין אוֹתוֹ? כּוֹפֶה שְׁתֵּי יָדָיו עַל הָעַמּוּד הֵילָךְ וְהֵילָךְ, וְחַזַּן הַכְּנֶסֶת אוֹחֵז בִּבְגָדָיו, אִם נִקְרְעוּ – נִקְרְעוּ, וְאִם נִפְרְמוּ – נִפְרְמוּ, עַד שֶׁהוּא מְגַלֶּה אֶת לִבּוֹ. וְהָאֶבֶן נְתוּנָה מֵאַחֲרָיו. חַזַּן הַכְּנֶסֶת עוֹמֵד עָלָיו וּרְצוּעָה בְּיָדוֹ, שֶׁל עֵגֶל, כְּפוּלָה אֶחָד לִשְׁנַיִם וּשְׁנַיִם לְאַרְבָּעָה, וּשְׁתֵּי רְצוּעוֹת שֶׁל חֲמוֹר עוֹלוֹת וְיוֹרְדוֹת בָּהּ. יָדָהּ טֶפַח וּרְחָבָה טֶפַח, וְרֹאשָׁהּ מַגַּעַת עַל פִּי כְרֵיסוֹ.
 
 
-**MISHNA:** **How do they flog him? He ties** the **two hands** of the person being flogged **on this** side **and that** side **of a post, and the attendant of the congregation takes hold of his garments** to remove them. **If they were ripped** in the process, **they were ripped, and if they were unraveled, they were unraveled,** and he continues **until he bares his chest. And the stone** upon which the attendant stands when flogging **is situated behind** the person being flogged. **The attendant of the congregation stands on it with a strap in his hand.** It is a strap **of calf** hide, and is **doubled, one into two, and two into four, and two straps of donkey** hide **go up and down** the doubled strap of calf hide. The length of **its handle** is **one handbreadth,** and the **width** of the straps is **one handbreadth, and** the strap must be long enough so that **its end reaches the top of his abdomen,** i.e., his navel, when he is flogged from behind.
+**MISHNA: How do they flog him? He ties** the **two hands** of the person being flogged **on this** side **and that** side **of a post, and the attendant of the congregation takes hold of his garments** to remove them. **If they were ripped** in the process, **they were ripped, and if they were unraveled, they were unraveled,** and he continues **until he bares his chest. And the stone** upon which the attendant stands when flogging **is situated behind** the person being flogged. **The attendant of the congregation stands on it with a strap in his hand.** It is a strap **of calf** hide, and is **doubled, one into two, and two into four, and two straps of donkey** hide **go up and down** the doubled strap of calf hide. The length of **its handle** is **one handbreadth,** and the **width** of the straps is **one handbreadth, and** the strap must be long enough so that **its end reaches the top of his abdomen,** i.e., his navel, when he is flogged from behind.
 
 
 ###### Makkot 22b:11
@@ -41394,7 +41394,7 @@ The Gemara asks with regard to the opinion attributed to Rabbi Yehuda: **But isn
 **מַתְנִי׳** כׇּל חַיָּיבֵי כָרֵיתוֹת שֶׁלָּקוּ – נִפְטְרוּ יְדֵי כְּרִיתָתָם, שֶׁנֶּאֱמַר: ״וְנִקְלָה אָחִיךָ לְעֵינֶיךָ״ – כְּשֶׁלָּקָה הֲרֵי הוּא כְּאָחִיךָ, דִּבְרֵי רַבִּי חֲנַנְיָה בֶּן גַּמְלִיאֵל.
 
 
-**MISHNA:** **All those liable** to receive ***karet* who were flogged are exempted from their** punishment of ***karet*, as it is stated: “And your brother shall be debased before your eyes”** (Deuteronomy 25:3), indicating: **Once he is flogged he is as your brother,** as his sin has been atoned and he is no longer excised from the Jewish people; this is **the statement of Rabbi Ḥananya ben Gamliel.**
+**MISHNA: All those liable** to receive ***karet* who were flogged are exempted from their** punishment of ***karet*, as it is stated: “And your brother shall be debased before your eyes”** (Deuteronomy 25:3), indicating: **Once he is flogged he is as your brother,** as his sin has been atoned and he is no longer excised from the Jewish people; this is **the statement of Rabbi Ḥananya ben Gamliel.**
 
 
 ###### Makkot 23a:20
@@ -41452,7 +41452,7 @@ The Gemara asks with regard to the opinion attributed to Rabbi Yehuda: **But isn
 **גְּמָ׳** אָמַר רַבִּי יוֹחָנָן: חֲלוּקִין עָלָיו חֲבֵרָיו עַל רַבִּי חֲנַנְיָה בֶּן גַּמְלִיאֵל. אָמַר רַב אַדָּא בַּר אַהֲבָה: אָמְרִי בֵּי רַב, תְּנֵינַן: אֵין בֵּין שַׁבָּת לְיוֹם הַכִּפּוּרִים אֶלָּא שֶׁזֶּה זְדוֹנוֹ בִּידֵי אָדָם וְזֶה זְדוֹנוֹ בְּהִכָּרֵת. וְאִם אִיתָא, אִידֵּי וְאִידֵּי בִּידֵי אָדָם הוּא.
 
 
-**GEMARA:** **Rabbi Yoḥanan says: Rabbi Ḥananya ben Gamliel’s colleagues are in disagreement with him** and hold that lashes do not exempt the sinner from *karet*. **Rav Adda bar Ahava said** that this is so, as **they say** in **the school of Rav** that **we learned** in a mishna (*Megilla* 7b): **The difference between Shabbat and Yom Kippur** with regard to the labor prohibited on those days **is only that** in **this** case, Shabbat, **its intentional** desecration is punishable **by human hands,** as he is stoned by a court based on the testimony of witnesses who forewarned the transgressor, **and** in **that** case, Yom Kippur, **its intentional** desecration is punishable at the hand of God, **with *karet*. And if** the statement of Rabbi Ḥananya ben Gamliel **is so,** in both **this** case, Shabbat, **and that** case, Yom Kippur, the punishment would be **by human hands.** Apparently, the *tanna* of the mishna, the Rabbis, disagrees with Rabbi Ḥananya ben Gamliel.
+**GEMARA: Rabbi Yoḥanan says: Rabbi Ḥananya ben Gamliel’s colleagues are in disagreement with him** and hold that lashes do not exempt the sinner from *karet*. **Rav Adda bar Ahava said** that this is so, as **they say** in **the school of Rav** that **we learned** in a mishna (*Megilla* 7b): **The difference between Shabbat and Yom Kippur** with regard to the labor prohibited on those days **is only that** in **this** case, Shabbat, **its intentional** desecration is punishable **by human hands,** as he is stoned by a court based on the testimony of witnesses who forewarned the transgressor, **and** in **that** case, Yom Kippur, **its intentional** desecration is punishable at the hand of God, **with *karet*. And if** the statement of Rabbi Ḥananya ben Gamliel **is so,** in both **this** case, Shabbat, **and that** case, Yom Kippur, the punishment would be **by human hands.** Apparently, the *tanna* of the mishna, the Rabbis, disagrees with Rabbi Ḥananya ben Gamliel.
 
 
 ###### Makkot 23b:5
@@ -42027,7 +42027,7 @@ Rabbi Akiva **said to them: That is why I am laughing, as it is written,** when 
 [https://torahapp.org/share/book/Makkot/r/24b:5](https://torahapp.org/share/book/Makkot/r/24b:5)
 
 
-**הֲדַרַן עֲלָךְ אֵלּוּ הֵן הַלּוֹקִין וּסְלִיקָא לַהּ מַסֶּכֶת מַכּוֹת **
+**הֲדַרַן עֲלָךְ אֵלּוּ הֵן הַלּוֹקִין וּסְלִיקָא לַהּ מַסֶּכֶת מַכּוֹת**
 
 
 We will return to you and we have acquired Tractate Makkos.

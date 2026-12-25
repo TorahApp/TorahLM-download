@@ -54147,4958 +54147,4936 @@ Version (En): Sefaria Community Translation (Segments: 2)
 
 ---
 
-# Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat
+# Netiv Chayim on Shulchan Arukh, Orach Chayim
 
-הגהות אמרי ברוך על שלחן ערוך חושן משפט
+נתיב חיים על שלחן ערוך אורח חיים
 
-Link: [https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat)
+Link: [https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim)
 
 ספר ההלכה המקובל והמרכזי ביותר בעולם היהודי. נכתב במאה ה-16.
 
 Most widely-accepted code of Jewish law, compiled in the 16th century by Rav Yosef Karo.
 
-Sections: Pararaph
+Sections: Siman-Pararaph
 
-Location: Halakhah/Shulchan Arukh/Commentary/Hagahot Imrei Barukh
+Location: Halakhah/Shulchan Arukh/Commentary
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 551, License: Public Domain)
+Version (He): Maginei Eretz: Shulchan Aruch Orach Chayim, Lemberg, 1893 (Segments: 525)
 
 
 ## Siman 1
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 1:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 1:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/1:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/1:1)
-
-
-**(ש"ך סקי"ד) אבל לא משום כפל כו'.**נ"ב יעוין טוש"ע אה"ע סי' קע"ז וצ"ע ובאמת היש"ש משיג על דברי הטור שם:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/1:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/1:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 1:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/1:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/1:2)
+(במ"א ס"ק ד') ובגמרא דילן נ"ב ברכות דף ג':
 
 
-**(ש"ך סקט"ז) ואפי' לא באו עדים.**נ"ב והיינו דוקא כשתפס שלא בעדים דיכולים לומר דל הודאתיה של הנתבע וכן מבואר בדבריו לקמן ס"ס של"ט וכן ביאר דעתו באריכות ביו"ד סי' רס"ז סקנ"ב:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 1:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/1:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/1:2)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 1:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/1:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/1:3)
+(מ"א. סק"ח.) נשאלתי למה כתב הטור. נ"ב ולי הקטן שמעון הירש נ"ל ע"פ מ"ש קודם לזה דאחר עולה ושלמים ומנחה יאמר פ' נסכים כי אין זבח בלא נסכים אבל חטאת ואשם אין טעון נסכים ואם יאמר עולה אחר חטאת יאמר אח"כ פ' נסכים א"כ פ' נסכים קאי נמי אחטאת ואשם שאמר קודם וכ"כ הט"ז בסק"ז גבי ונשלמה פרים ע"ש ואי לא יאמר אח"כ פ' נסכים אין זבח בלא נסכים מש"ה יאמר עולה קודם לחטאת:
 
 
-**(נתיבות המשפט סק"ה) הוכיח הש"ך בעצמו כו'.**נ"ב לק"מ דהכל מיירי הש"ך כשתפס שלא בעדים וכיון דאית לי' תנו להתופס הוי כאלו הביא עדים. וכן מבואר ממ"ש הש"ך סי' שצט וכן מבואר מדברי הרמב"ן בס' הזכות סי' כ"ז ובקצה"ח כ' כו' הרשות בידינו לדון כו' נ"ב צ"ע דבאמת אין לנו רשות לדון אף בתפס רק עיקר דינינו שיחזור המותר בתפיסתו על מה שעלה תביעות נזקי וכמבואר בהרא"ש פ"ק דב"ק דין כ' והובא בטור סי' זה. אמנם על המצאת הקצה"ח יש לעיין לפמ"ש הרא"ש דלכך מועיל תפיסה דעביד אינש דינא לנפשיה ובכה"ג (היינו משום שאינו יכול להוציא בב"ד שאינם מומחין) א"כ י"ל דמועיל המגו שלו אף שהודיע תפיסתו לפני ב"ד שאינה מומחים דכיון דעביד אינש דינא לנפשי' הוי כאילו הוא הדיין בדבר לא דמי להראה לפני עדים שלא בב"ד ואח"כ בא לב"ד שבסי' ע"ב סי"ח. דכאן אין הב"ד פוסקים לו כלל רק תפיסתו מזכהו שאין הב"ד נזקקים להוציא ממנו וממילא עביד דינא לנפשיה זוכה בה משעת התפיסה:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 1:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/1:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/1:3)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 1:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/1:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/1:4)
+(שם ס"ק י"א) והטור כ' ואחר אשם יאמר יה"ר. נ"ב ע' בנידה דף ע' מפני שמביא קדשים לבית הפסול וע' פרש"י וזה אינו אלא כשהביא הקרבנות בפועל ונתותרו. אבל באמירה בלחוד חכמים ג"כ מודים שיכול להתנות על אשם בתנאי אם לאו יהיה נדבה. ובזה מיושבים דברי הטו' וכמה גדולים שנבוכו בקושיא זו שאשם אינו בא בנדבה. ומה שמשמע מדברי תוספות בקדושין דף נ"ה ד"ה ודילמא דלא יוכל להתנות. אין מזה השגה דמה שכתבו תוס' שנסכי נדבה לאישים אין זה אלא דפריך הכי אברייתא לשמואל דס"ל הכי בזבחי' דף צ"א אבל לדינא קיי"ל דלא כשמואל שנסכי נדבה נמי לספלים וכ"כ הרמב"ם פט"ז מהל' מעש' הקרבנות הל' י"ד ע"ש. אך' דברי הרמב"ם פ"ו מהל' פסולי המוקדשין הל' י"ח לפ"ז תמוהים שכתב מצא זכר בן שתי שנים אין תקנה שמא אשם הוא ועדיין לא כפרו בעליו. הלא יכול להביא בתנאי כמו שהקשו תוס' וצ"ע:
 
 
-**(סמ"ע ס"ק כ"א) בפסקי מהרי"א סי' כ"ו.**נ"ב יעוין בשו"ת מהר"י מינץ סי' ט"ו בד"ה ומ"ש האיך יצא י"ח כו' יעו"ש שלדעתו שם אין לקנוס מי שאינו רוצה לישבע שבועת היסת:
+
+## Siman 2
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 2:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/2:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/2:1)
+
+
+(במ"א סק"ב) ע' בע"א דף י"ב כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 2:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/2:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/2:2)
+
+
+(סק"ז.) איתא בשבת דף קכט כצ"ל:
 
 
 
 ## Siman 3
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 3:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 3:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/3:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/3:1)
-
-
-**(ש"ך ס"ק ה') ובה' לא קי"ל כוותיה הוא דוחק גדול.**נ"ב דבריו אלו ליתנייהו בתוס' רק מפני שהיה ק' להם מה בכך דסברי כשמואל הא ר"ן סובר גם כן כשמואל ועכ"ז סובר דקיום שטרות דוקא בשלשה לזה הוצרך לפרש דמה שאמר בגמרא דלמא כשמואל ס"ל הכוונה שהם לא נחתו לחולק בין דין לקיום אבל באמת יכול להיות דשמואל בעצמו אף שסובר שנים שדנו דיניהם דין מ"מ מודה דקיום שטרות צריך להיות בשלשה אף בדיעבד כמשמעות דברי ר"נ והחילוק שבין דין ולקיום שטרות בארו התוספת בעצמם בפרק חז"ה דקיום שטרות בשנים דומה לשני עדים ששמעו מפי עדים שלמעלה כו' ועד מפי עד ופסול כו' יעו"ש ובהג"מ פ"ו מהלכות עדות מביא דברי התוס' הנ"ל ושכן כ' גם הרשב"א וגדולה מזו נשמע ממ"ש באס"ז בכתובות דף כ"ב בשם שיטה ישינה אחרי שהוכיח דבדבר שאינו מו"מ סגי בשנים כ' בזה"ל וקיום שטרות אע"פ שאינו צריך מו"מ טעמא אחרינא הוא שלא יהיה כעד מפי עד יעו"ש גם בהג"מ הנ"ל לא כ' דהוי עד מפי עד אלא בכף הדמיון כעד מפי עד ונראה שכן כוונת התוס' דבשנים המקיימי' בשטר דומה לב' עדי' כי אבל שלש' ניכר שהוא ב"ד והכונה שתקנת חכמים הוא שאף למ"ד דשנים שדנו דיניהם דין מהצורך לקיום שטרות שלשה כיון שנראה כעד מפי עד ומה"ט אין מועיל קיום שטרות ביחיד מומחה וכמ"ש הריטב"א בשם הרא"ה לקמן בש"ך סי' מ"ו ס"ק ח' דגזירת חכמים הוא דקיום שטרות בג' שלא יהיה כעד מפי עד ויעוין באס"ז לב"ב פ' חז"ה ד"ה קיום שמסביר סברת התוספת וכתב בזה הלשון אפילו לשמואל כו' ה"מ בדבר שיש מו"מ דמוכחא מלתא דדינא קעביד. אבל בקיום דסהדותא בעלמא הוא דקמסהדי לא מחזי דדינא נינהו בפחות מג' ומחזי דעד מפי עד כו' עליות הר"י ז"ל. בדבור הסמוך שאח"ז איתא בשם עליות הר"י ז"ל דהלכ' כשמואל ז"ל וכן היה דעת הר"ת ועל כן מחק הר"ת גי' דלמא כשמואל ס"ל והר"י מיישב הגירסא יעי"ש והשוה לדיעה אחת ר"ת ור"י דהלכה כשמואל:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/3:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/3:1)
 
 
-
-## Siman 5
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 5:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/5:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/5:1)
+(במ"א סק"ב) איתא בסנהדרין נ"ב דף יט:
 
 
-**(ש"ך ס"ק ג') אבל אח"כ קובעין**נ"ב כן הוא ביש"ש ב"ק פרק הגוזל סימן י"ז ובשו"ת שבית יעקב סי' קנ"ט מביא בשם גדולי תרומה דבכל החודש אין מזמינין ועכ"ז מסיים בשבות יעקב דבמקום שנוהגין להזמין אחר הרגל מיד יש לקיים המנהג:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 3:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/3:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/3:2)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 5:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/5:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/5:2)
+(סק"ג) ילך ד"א וישב או יעמוד וישב כצ"ל ונ"ב כן הוא בשבת דף פב:
 
 
-**(סמ"ע סק"ו) וצ"ל דהתם מיירי בענין כו'.**נ"ב יעוין מה שמתרץ במג"א סימן תקל"ט סק"ה:
+
+## Siman 6
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 6:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/6:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/6:1)
+
+
+(בש"ע סעיף ג') בברכת הגשמים. נ"ב עיין רכ"א:
+
+
+
+## Siman 8
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 8:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/8:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/8:1)
+
+
+(מ"א ס"ק י"ד) אם סח ביניהם כמ"ש סי' ר"ו סעיף ג' כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 8:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/8:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/8:2)
+
+
+(שם.) שא"צ וכמ"ש נ"ב סי' רט"ו:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 8:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/8:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/8:3)
+
+
+(ס"ק י"ח.) צ"ע דכתב. נ"ב הרב"י ס"ק י"ט:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 8:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/8:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/8:4)
+
+
+(מ"א ס"ק י"ט) וב"ח כתב דמהר"ח. נ"ב זהו י"א שני:
 
 
 
 ## Siman 9
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 9:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 9:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/9:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/9:1)
-
-
-**(מחבר ס"ק ד') שיושב ומגדיל שכר.**נ"ב ברמב"ם איתא שיושב ומגדיל מעלתו כדי להרבות שכר:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/9:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/9:1)
 
 
-
-## Siman 11
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 11:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/11:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/11:1)
+(מ"א ס"ק ה') ולא גדילי' נ"ב צמר ופשתים:
 
 
-**(ש"ך סק"א וגדולה מזה פסק הרא"ש כו') ואין דבריו כו'.**נ"ב יעוין מ"ק דף ט"ז את ופלניא כו' ובחדושי ריטב" א שם משמע דא"צ להודיע טענתו ויעוין באורים סי' י"ג ס"ק א':
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 9:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/9:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/9:2)
+
+
+(שם) וע' בהרא"ש בשם בעל העיטור כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 9:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/9:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/9:3)
+
+
+(מ"א ס"ק ז'.) של פשתן כתב הרא"ש אפילו כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 9:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/9:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/9:4)
+
+
+(שם) דלא דמי לתקנת ריב"ז. נ"ב ביצה דף ה':
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 9:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/9:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/9:5)
+
+
+(שם) כ"כ וכו' ועוד בנידון כצ"ל
 
 
 
-## Siman 12
+## Siman 10
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 12:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 10:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/12:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/12:1)
-
-
-**(רמ"א סעיף ב') וי"ח (")**נ"ב יעוין לקמן סי' רנ"ט סעיף ה' ובש"ך שם:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/10:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/10:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 12:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/12:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/12:2)
+(במ"א ס"ק א') (סמ"ב) והמ"מ פי"ט דשבת חולק וגם בכ"מ פ"ג מהל' ציצית כתב כנ"ל:
 
 
-**(ש"ך ס"ק י"ז) ודבריו תמוהי' דהא כו'**נ"ב יעוין בכנה"ג בכללי מגו סי' פ"ב אות י"ז דמחלק בכמה גווני אימת שטר העומד לגבות כגבוי דמי יעו"ש. ובש"ך לקמן סי' ק"ח סקי"ט ויעוין בשו"ת שער אפרים סי' ע' ובב"ש אה"ע סי' ט' סק"ד ובשו"ת מהרי"ק סי' צ"ב המצוין שם בב"ש. ובש"ג ב"מ פ' המקבל בסוגיא יתומי' אמרו אנו השבחנו:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 10:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/10:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/10:2)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 12:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/12:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/12:3)
+(מ"א ס"ק י"ב) ואע"ג דנשתנה. נ"ב כבר הקדימו מהר"מ שם בחדושיו:
 
 
-**(סמ"ע סקכ"א) אפילו מחילה גמורה כו'**נ"ב יעוין באה"ע סי' ק"ה בחמ"ת ס"ק י"ד ובב"ש ובס' הפלאה:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 10:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/10:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/10:3)
+
+
+(בט"ז ס"ק ז') שהרי הוא לא עשה עבירה. נ"ב משמע באם הוא עצמו השתחו' לפשתן אסור לניצתו. ואשתמיטי' תוס' בסוכה דף נ' בד"ה מצו' והרא"ש שם סי' ט"ו דלא חשוב מצוה הבאה בעבירה כיון דלא נפיק בהזמן עבירה שנעשית ע"ש:
 
 
 
 ## Siman 14
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 14:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 14:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/14:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/14:1)
-
-
-**(מחבר ס"ה) ויש מי שאומר שאם כו'.**נ"ב תשו' הרשב"א סי' תתק"ס:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/14:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/14:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 14:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/14:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/14:2)
+(ט"ז ס"ק א) אפי' לר"ת דדוקא אתליה בבגד הוא קפיד נ"ב זה לית' מדמייתי הרא"ש בגיטין פ"ד סי' מ"ו ראיה לסתו' דברי ר"ת מהאי דב"ב דף ע"ד ע"ש ולדבריו אינו ראיה דהתם טויה. אלא וודאי לר"ת מהקיש' דלבישה אינו כעשיה כל העשיה אסורה הטוי' ועשייתן בבגד:
 
 
-**(רמ"א בהגה ס"ה) וי"ח וס"ל דאם כו'.**נ"ב בשו"ת ושב הכהן סי' צ"ט כ' דליכא ראיה שהרא"ש חולק עם הרשב"א דהרשב"א מיירי בנידון הוצאות שהיה במשפט העכאות והרא"ש מיירי מהוצאות שהוציא בערכאות שיהי' מוכרח לילך עמו לדין ישראל:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 14:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/14:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/14:2)
 
 
-
-## Siman 15
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 15:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/15:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/15:1)
-
-
-**(סי' ט"ו ש"ך סק"א ) והב"ח לא כ"כ כו'.**נ"ב גם בשו"ת כנסת יחזקאל סי' צד מחליט דדין צורבא מדרבנן נוהג גם כעת ויעו"ש מה שמסיים מדין מנהג לחלק בין דבעינן תופס:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 15:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/15:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/15:2)
-
-
-**(רמ"א ס"ק ג') כל מה שאפשר (ריב"ש סי' רס"ו)**נ"ב בחדושי הר"ן לסנהדרין דף ל"ב כ' בזה"ל וכ' הר"ר ז"ל אין הכוונה שנצריך כל דיני דו"ח כו' אלא שאם הדיין חושש בענין זה צד רמאות שהוא ידרוש ויחקור אותו צד רמאות שחושש בו כו' יעו"ש הרי דלא כדברי מהר"ר בצלאל אשכנזי שחולק בתשובתו סי' ה' אדברי ריב"ש. ויעוין עוד בחדושי הר"ן הנ"ל דף מ"ם ע"א במ"ש שם מ"מ נ"מ לד"מ היכא דהוי הדין מרומה וצ"ע:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 15:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/15:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/15:3)
-
-
-**(מחבר סעי' ה' ומשרבו בתי דינין כו')**נ"ב יעוין שו"ת עה"ג סי' צ"א:
-
-
-
-## Siman 16
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 16:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/16:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/16:1)
-
-
-**(סמ"ע ס"ק ח') כן מוכח כו' בכמה מקומות.**נ"ב וכ"כ בסי' כ"ו ס"ק י"ג:
-
-
-
-## Siman 17
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 17:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/17:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/17:1)
-
-
-**(סמ"ע ס"ק ה') אבל בדיעבד בשניהם כו'.**נ"ב יעוין תוספת זבחים דף ט"ז ע"א ד"ה מה ליושב:
+(ט"ז שם ס"ק ה') וכן קשה ממ"ש הרא"ש פ"ק דקדושין נ"ב וכן הקשה המ"א בסי' תרנ"ח ס"ק ג' ע"ש. ולי נראה דלק"מ דודאי הוה כמתנה ע"מ להחזיר דאינו מקפיד על הזמן דהא לא קבע זמן זהו שייך למימר בטלית או בטבעת שאולה אבל באתרוג אם לא אמר לי ולא קבע זמן אזי רשאי להחזיר לו אף לאחר החג. ואנן סהדי דלא נתן לו אדעתא דהכי מ"ה אמרי' גבי אתרוג דלא נתן לו במתנה וכ"כ רמ"א בחה"מ סי' רמ"א אם לא קצב זמן להחזיר יכול המקבל להחזיר לו כשירצה. ואם הוא דבר שצריך לנותן כגון אתרוג ואמר ע"מ שתחזירנו לי בודאי נותנו שיחזירנו לו בעוד שצריך לו וצריך להחזיר לו מיד ואם אמר על מנת שתחזירהו ולא אמר לי יכול להחזיר כשירצה ומ"ה בכה"ג שאמדי' דעתיה שנתן לו המתנה על מנת להחזיר ולא אמר לי ולא קבע זמן שיכול להחזיר כשירצה ובהא ודאי לא אמרינן אנן סהדי כששאל לו שהיה בדעתו ליתן לו ודו"ק:
 
 
 
 ## Siman 22
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 22:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 22:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/22:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/22:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/22:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/22:1)
 
 
-**סי' כ"ב ש"ך ס"ק י"ז ובסימני כו' איני נשבע הודה לבע"ד כו'.**נ"ב צ"ע לפי"ז אם מועיל להנתבע אח"ז בירור בעדים ויעוין סי' קל"ח רמ"א סעיף ו':
+(במ"א ס"ק א'.) ועיין בב"ח שכ' קצתעזה כצ"ל:
 
 
 
-## Siman 23
+## Siman 25
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 23:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 25:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/23:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/23:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/25:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/25:1)
 
 
-**(סי' כ"ג מחבר ס"א) ואפי' אם יש שני עדים.**נ"ב יעוין בשו"ת הרא"ש כלל נ"ו דין ו' שנראה שם שהעדים לא היו בעת הטענות רק בגמר דין ויש לו' שלכך האמין יותר להדיינים ומטעמו שכתב שם בזה"ל ואין זה כשני כתות המכחישי' זא"ז דהתם השני כתות שמעו הענין זאת אומרת כך שמענו או ראינו וזאת אומרת כך שמענו או ראינו אבל כאן שהדיינים שמעו דברי הבעל דין ודקדקו בדבריהם לידע היכן הדין נוטה יותר הם יודעים וזוכרים אמיתת הפס"ד מן העדים בשמיעה אחת שמעו ותלינן בהו טעותא כו' עכ"ל ובלשון השאלה כתב שם בזה"ל והיה שם בשעת גמר דין שני עדים ואח"כ יצא הדבר כתוב וחתום כולי בענין א' כו' ושני הברורים בענין אחר או' עכ"ל. וצ"ע לדינא היכא שהעדים היו גם בעת הטענות ואומרים שרמו על נפשם לשמוע הכל מראש ועד סוף ויש ביניהם ובין הדיינים הכחשה ואם נאמר שגם בכה"ג מאמינים יותר להדיינים כי היה עליהם לדקדק בדברי הבע"ד א"כ נימא בכל ב' כתות עדים המכחישים זה את זה היכא שאחד מהכתות הוזמנו לעדות זה והכת השניה לא הוזמנו רק במקרה עמדו וראו יהיו המזומנים נאמנים יותר ונתבטל דברי הכת שמודים שלא הוזמנו ולא היה לדקדק ולירמי אנפשם מה שראו או שמעו אז וראיתי להב"ח שנחית לדקדק במה שהערותי בסוף דבורי ומחלק בין הנושאים בסברא שיש לפקפק עליה:
+(במ"א ס"ק ג'.) בביתו דוקא כצ"ל נ"ב שייך לסעיף ב' בש"ע ויניח תפילין **ג** בביתו:
 
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 25:2
 
-## Siman 26
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/25:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/25:2)
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 26:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/26:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/26:1)
+(מ"א ס"ק ד') ושם יתעטף כצ"ל נ"ב שייך בש"ע ס"ב לבהכ"נ **ד** ושם יתעטף:
 
 
-**(רמ"א ס"א) רק שכופהו כו'.**נ"ב ע' בשו"ת תולדות אדם שהוא תשו' הרשב"א סי' פ"ד וע' בשו"ת מאירת עינים וע' בשו"ת מהר"ם מלובלין סי' ק"כ וכו':
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 25:3
 
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/25:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/25:3)
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 26:2
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/26:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/26:2)
+(ס"ק ה') להתעטף כצ"ל נ"ב שייך להג"ה שם והעולם נהגו. **ה** להתעטף:
 
 
-**(ט"ז ס"ק ג') בד"ה ע"ש שאין ב"ד כו'. ובנדר פשיטא דכייפי' כו'.**נ"ב אישתמיטתיה דברי רבינו האי גאון ז"ל ודבריו מבוארים בבעל המאור במלחמות בפ"ד דמס' ב"ק:
 
+## Siman 27
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 27:1
 
-## Siman 28
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/27:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/27:1)
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 28:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/28:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/28:1)
-
-
-**סי' כ"ח (סמ"ע סק"א) שלא לגלות הדבר.**נ"ב עי' בי"ד סי' רכ"ח סל"ג ובט"ז שם ובסי' רל"ט ס"ז:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 28:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/28:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/28:2)
-
-
-**(סמ"ע ס"ק ט') דע"א מביא לידי ש"ד.**נ"ב יעויין דבריו בסק"ה ומשמעות דבריו דאף בע"א שאינו אלא לחייב שבועה אם כבש עדותו עובר באם לא יגיד. אבל בכ"מ ריש הלכות עדות משיג בכה"ג ליכא ואם לא יגיד רק כשיש עוד עד בדבר ויעוין לקמן סי' צ"ב ס"ו ברמ"א ובתומים שם סק"ז:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 28:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/28:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/28:3)
-
-
-**(בש"ך סעיף קטן ב') הגה וכ"כ ריב"ש כו'.**נ"ב יעויין במל"מ פרק י"א מה' מלוה ולוה דין ז' ובפ' כ"א בתשובתו ובשו"ת חות יאיר סי' מ"ד ושו"ת שבות יעקב ח"א סי' קמ"ו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 28:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/28:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/28:4)
-
-
-**(ס"ק ג') הגה כו' ומה שהביא ראיה כו'.**נ"ב המעיין במבי"ט יראה דלא הביא מזה ראיה רק לדחות דברי החכם שכתב דליכא חיוב שבועה על העדים רק באומרים שבועה שאין אנו יודעים או עינין אמן ואח"כ הוסיף להביא בשם מהר"י בי רב בשם הרמב"ן דאף בשתקו חייבי' וכ"כ בחדושי רשב"א לשבועות דף ל"א ע"א בשם הרמב"ן וגם בחידושיו לב"ק דף נ"ו ע"ו ע"א ד"ה פשיטא מבואר כן לכאורה אבל א"כ הי' סתירה למ"ש בחידושיו הנ"ל לשבועות דשם חולק על הרמב"ן:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 28:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/28:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/28:5)
-
-
-**(נה"מ סק"ב) דהא בלא"ה קשה כו'.**נ"ב קושי' זו ותירוצו מבואר בכריתות בתו' ישנים:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 28:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/28:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/28:6)
-
-
-**(סמ"ע ס"ק כ"ח) והרי זה חומרא דאתא כו'.**נ"ב צ"ע היכא שיכול לכתוב הרי יכול לשלוח עדותו בכתב שמועיל בעדות אשה להתירה כדאיתא בא"ע סי' י"ז סעי"א:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 28:7
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/28:7](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/28:7)
-
-
-**(סמ"ע ס"ק ל"ג) שני אנשים לפני כו'.**נ"ב בפ' שופטים לשון הקרא ועמדו שני אנשים לפני ד' אבל סיפא דקרא שם לפני הכהנים והשופטים וגו':
-
-
-
-## Siman 29
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 29:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/29:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/29:1)
-
-
-**(מחבר ס"א) וכן בכל טעות שהעדי' כו'.**יעוין טור נ"ב אה"ע ס"ס קנ"ב ובב"ש שם בש"ע ס"ק י"ג:
-
-
-
-## Siman 30
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 30:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/30:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/30:1)
-
-
-**(נה"מ סק"א) והוזמו נפסלין למפרע.**נ"ב צריך עיון ולפי המבואר בתוס' ב"ב דף ע"א ע"א ד"ה שהעידו בב"א כו' אף כשהוזמו עדים אינם נפסלין למפרע רק מכלות כדי דיבור לעדות ובתכ"ד כיון שאז בידם לחזור מעדותם לא מפסלי וכ"ש דלא מפסלי העדים רק מאחר גמר דו"ח דהא קודם דו"ח עדיין בידם לחזו מעדותן כדאית' בתוספת' עד שלא נחקר' עדותן. דכמדומ' שליסוד התחלו' ספיקתו מתנגד דברי הר"ן בתשו' סי' ל"ד יעוין שם:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 30:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/30:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/30:2)
-
-
-**(נה"מ ס"ק ג') ולענד"נ הטעם כו' כמבואר בחדושי הר"ן.**נ"ב יעוין בנ"י. אבל מדברי חדושי הר"ן שגבי מנה ומאתים לא אמרינן דטעה רק לכך מחייבין מנה משום דבכלל מאתים מנה הרי ליכא הכחשה במנה אחת שמחייבין וההכחשה שעל מנה שניה אינה מבטלת את העדות שעל מנה א' שאין בה הכחשה כלל ויעו"ש מה שמאריך להסביר לחלק בין הכחשת העדים במנה שני' שאינה מבטלת חיוב מנה אחת ובין הכחשת בע"ד והעד כשהתובע מודה שלא הלוה רק מנה אף מנה אינו נוטל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 30:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/30:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/30:3)
-
-
-**(נה"מ ס"ק ג') בלא"ה קשה להבין כמ"ש הסמ"ע כו'.**נ"ב יעו' בר"ן לאלפסי בשבועות ריש פרק כל הנשבעין ובבעה"ת שער ח' ח"א דין ב':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 30:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/30:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/30:4)
-
-
-**(נה"מ ס"ק ד') והטעם כתבו כיון דקידושין לא נגמר כו'.**נ"ב בר"ן ס"פ מי שאחזו המובא בב"י בסי' זה איתא בזה"ל לגבי אישות דשייך כדיני נפשות בבת אחת בעינן להו עכ"ל. וע' בב"ש סי' קל"ג סק"א דמסיק בצ"ע למה הוצרך הר"ן לטעם זה דכדיני נפשות דמיא ת"ל דביחוד החשש הוא משום קידושין משום הכי בעינן שיהיו העדים ביחד. ויש להוסיף על דבריו כיון דקידושין בע"א לאו כלום הוא אף שהיחוד הראשון היה לשם קידושין נשארה פנויה כיון שלא הי' אלא בפני ע"א ולאו שמיה קידושין ולא חזי לאצטרופי שיהיה שם קידושין מחמת שנתייחדה אחר כך עוד בפני ע"א. ועוד דהרי יחוד הראשון שהיה רק בפני ע"א לא היה ראוי לביאה לשם קידושין ממילא אין ביחוד כזה שם לתא דקידושין. ובירושלמי פ' מי שאחזו הלכה ד' איתא בזה"ל א' בשחרית ואחד בין הערבים כו' ואמרו אין זה ייחוד עכ"ל. ונראה שכוונתו כמו שכתבתי. ומ"מ יש לכאורה נפקותא בטעמו של הר"ן במקדש לפני ע"א שחרית בכסף או בשטר שלא יחולו הקידושין אלא לאחר שלשים יום ושוב קדשה גם בערב לפני ע"א ולטעם הר"ן גם בזה לא הוי קידושין משא"כ לפי ב' טעמים שכתבתי. ובפרט דהירו' מיירי שם לענין גט ישן והיינו שלא אמר להדיא שמייחד לשם קידושין רק מצד חזקה דאין אדם עושה בעילתו בעילת זנות אנו דנין שהיתה בעילתו לשם קידושין. והיכא דלא היה שחרית רק ע"א כשנתייחד לסתם לא שייך חזקה דא"א עבב"ז דהא אף כשמתכוין לשם קידושין גם כן בעילת זנות הוא כיון שאין היחוד אלא בפני ע"א גם בחדושי הרשב"א למסכת קידושין דף פ' ע"ב ד"ה אלא מתני' בשראוה שנבעלה מבואר כדברי הב"י ע"ש. שוב מצאתי בשו"ת השא"ר הנדפס בספר שו"ת בית אפרים חלק אה"ע סי' מ"ב שמפלפל הרבה בדברי הר"ן הנ"ל:
-
-
-
-## Siman 31
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 31:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/31:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/31:1)
-
-
-**ש"ך ס"ק א' וכתב הר"ן וז"ל וכו'.**נ"ב יעוין בב"ש אה"ע סימן קנ"ב ס"ק ט' שמחליט שמשמעות לשון הרמב"ם שאף בהכחשה גמורה תצא:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 31:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/31:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/31:2)
-
-
-**(סמ"ע ס"ק ב') לישבע נגדו ש"ד כו'.**נ"ב וע' בפני יהושע חלק ד' מסכת מכות דף ו' על תוספת ד"ה אמר ר' יוסי כו'. ודע דלפי חד תרוצא בתוס' סנהדרין ל"א ע"א ד"ה שב"ש דלא אמרינן נמצא א' מהם פסול עדותו בטלה רק היכא שהפסול ידוע וא"כ גם הכא ל"ש לפסול ב' עדים מחמת נמצא ויש לחייב שבועה ע"פ א' מהם שהוא ודאי כשר וגם לדעת הרשב"א צ"ע היכא שאותן השנים לא העידו ביחד תוך כדי דיבור:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 31:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/31:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/31:3)
-
-
-**(נה"מ סק"א) בסה"ד וגם קושית הש"ך כו' אינו מעיד שראה כו'.**נ"ב לשון הרמב"ם פרק י"ב מהלכות גירושין הל' ה' ובא ע"א ואמר א"א היתה ונתגרש' כו' גם לשון הר"ן במ"ש במגו דאי בעי שתיק מעיקרא ולא יעיד שהיתה א"א כו' עכ"ל. נראה דהוא מפרש כדברי הרמב"ם הנ"ל שהעד אומר אשת איש היתה ונתגרשה. ובלא"ה קשה וכי בשביל שתלינן דאומר בדדמי על גירושין יבוטל הנשמע מדבריו שהיתה א"א. דע דצ"ע לכאורה למה לא הקשה הר"ן בפשיטות דהאיך מצטרפין דברי העד שהעיד שנתגרשה שיהיה כעד שהיתה א"א והוי כב' עדים עם השני. הא בממ"נ אין לאוסרה על פי עדותו של זה שאומר שנתגרשה דממ"נ אם עדותו שנתגרשה הוא אמת הרי נתגרשה ואם משקר במה שמעיד שנתגרשה הרי הוא עד שקר ואינו נאמן על עדותו שהעיד שהית' א"א כיון שהיה כל עדותו תוך כדי דיבור. דאי לאחר כ"ד לא היה מקשה הר"ן שיהיה נאמן במגו דאי בעי היה שתיק מעיקרא. וקושיא זו קשה גם בדין הנזכר בר"ן היכא שאין כתב יד העדים יוצא ממקום אחר. והב' עדי' אומרים כ"י הוא זה ואחד אומר שכ"י הוא אבל פרוע שכמה פוסקים סוברים דלא מאמינים דברי העד במה שאמר פרוע ואמאי נימא ממ"נ אם משקר בעדות הפרעון גם על' קיום חתימתו לא ליהימן:
+(במ"א ס"ק ב') וצ"ע למה כתבו אבל לא בחצי עצם סמוך לשחי לכן כצ"ל:
 
 
 
 ## Siman 32
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 32:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 32:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/32:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/32:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/32:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/32:1)
 
 
-**(ש"ך ס"ק ג') הגה כו' לכאורה נראה ראיה.**נ"ב י"ל דשאני גבי נחש שלא היה על הנחש שם משלח לומר שלוחו של אדם כמותו בדיני שמים וכי הסתת הנחש היה לכוון שתאכל חוה להנאת עצמו והנחש היה כיועץ בדבר וחילוק כזה נשמע ממ"ש המג"א בסי' ש"ז ס"ק כ"ט:
+(במ"א ס"ק כ"ז) כתב הב"ח באה"ע ואם כל אורך נ"ב ולא משמע כן מהרא"ש פ"ב דגיטין סי' י"ט וז"ל ואם יש אותיות דבוקות יכול להסיר הדיו שביניהם אבל אם נפלה טיפת דיו וכו' מדלא מחלק בין האותיות דבוקות במקצת לדבוקות כל גובה האותיות משמע אפילו בכה"ג יכול להבדילם. ואם לענין גיטין כך כ"ש בתפילין ובמזוזות שצריכין גניזה כ"ש שיש להכשיר ודו"ק:
 
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 32:2
 
-## Siman 33
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/32:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/32:2)
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 33:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/33:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/33:1)
+(ס"ק ל"ה) דאז צריך לגרר' נ"ב טעו' המדפיסים הוא וצריך לציין על פני האלף בפנים בגג שתחתי' שאז נעשה כל האות בפיסול לכן צריך לגרור כל האו' שנעשה בפסול כמ"ש סי"ח אבל כשנגע רגל האלף בגג שאינו נעש' בפיסול רק היו"ד התחתונ' א"צ לגרר יות' כ"א היו"ד התחתונה שהיא נעשה לחוד בפיסול:
 
 
-**(ש"ך סק"א) ותמיהני על הה"מ שכ' כו'.**נ"ב צ"ע לפי מה שמקיים הש"ך בעצמו הגי' ברמב"ם שדין כסף דין תורה א"כ כ"כ מהראוי שפסולי קרובי האם ג"כ יהיו נקראים פסולי ד"ת. ולשון הרמב"ם בפ"ג מהלכות עדות מורה להיפך כי זה לשונו. אין פסולין מד"ת אלא הקרובים ממשפחת אם. גם ממ"ש תחלה מפי השמועה כו' וכן מסיים אח"כ אבל שארי הקרובי' כו' כולן פסולין מדבריהם נראה להדיא שסובר שקרובי האם אינם בכלל פסולי תורה שבעל פה כ"א מדרבנן לכך כתב מדבריהם ובהלכות אישות כ' שקדושי כסף מדברי סופרים. ויעוין ל' הרמב"ם בעצמו בפי' המשנה בכלים בפ' י"ז משנה י"ב ובתוי"ט פרק ז' דאהלות משנה ט' ובפרק בתרא דסנהדרין משנה ג' חומר בדברי סופרים ובשארי מקומות שמציין:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 32:3
 
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/32:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/32:3)
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 33:2
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/33:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/33:2)
-
-
-**(ש"ך סק"ט) שבודאי יאמר כדבריו הראשונים שלא יהא כשקרן.**נ"ב צ"ע דהא יכול להשמיט א"ע שלא יעיד שקר כעין מגו דאי בעי שתקי דאמרי' גבי עדים. גם הלא יכול לומר שעתה אינו זוכר עוד להעיד בדבר זה. גם י"ל דלא שייך קם דינא אלא היכא שהפסק ההיא על אותו דבר שנפסק ראוי לפסוק גם עתה אלא שמצד אחר בא התובע לתבוע דרך ממ"נ משא"כ בעדים שנפסק אז שפסולים מחמת שהם קרובים. וחוזר הדין להכשירם עתה כי נתרחקו ויצאו מפסול הקורבה ואף בעת שנפסק שלא יקבל עדותן היה ידוע שורת הדין דכשיתרחקו יהיו כשרים לעדות זו וקם דינא זה שנפסלו אז גם יקום הדין שעתה יהיו כשרים. וה"ז כעין הדין דכ"ז שמביא ראיה סותר עדותו שהדין הראשון היה לפי שלא היה לו עדים ועתה חזר הדין מצד הראיה. משא"כ בספק דיבם ביבמות דף ל"ז ע"ב שאותו הספק שנדון תחלה לזכות בני יבם רוצים לסתור עתה בלי ראיה חדשה רק מצד התחדשות תביעה דרך ממ"נ ועד"ז דינו של תה"ד לגבי מציעה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 33:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/33:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/33:3)
-
-
-**(סמ"ע ס"ק כ"ג) הטעם דדוקא בפסול קרובה.**נ"ב יעוין חדושי רמב"ן לב"ב דף מ"ג:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 33:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/33:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/33:4)
-
-
-**(נה"מ סק"א) ולפענ"ד לק"מ כו' דהגדתן לאו כלום כו'.**נ"ב לפי דבריו צ"ע היכא שיש לאדם תביעה אחת לשני ב"א ותבע לאחד ונגבה העדים בפניו לב"ד אם יכול התובע לתבוע מהשני עפ"י עדים אלו י"ל דמחמת שאין נאמנין לגבי עדותם הראשונה א"א לחייב את השני דהא לא העידו בפניו ולקבל עדותן שנית בפניו ג"כ לא מהני דכיון דכבר העידו עדות גמור שהיה נגד הראשון צריכין לחזק בדבריהם הראשונים ולית להו לאשתמוטי שלא דקדקו תחלה לומר אמת כיון שהיה שלא בפני הבע"ד. דהא עדותן היה בפני א' מבעלי הדברים. ולגבי אותו הבע"ד עדותן מתקיימת ויש להאריך בזה היכא שבא בע"ח לגבות מלקוחות ונתקבל עדות מעדים לזכות הבע"ח והמוכר לא הי' באותו מעמד ובידו לומר שהוא רוצה לאשתעי' דינא בהדיה בע"ח כדאי' במס' ב"מ דף י"ד ע"א וכיון שהוא ג"כ בע"ד אין לפסוק עליו מחמת העדאת עדים שהיה שלא בפניו ולחזור ולהעיד ג"כ אינם נאמנים דעבידי לאחזוקי דבריהם הראשונים והראוי שיהיה שורת הדין שלא לגבות מלקוחות כיון שא"א לחייב את המוכר. וא"כ מיושב קושית התוס' שם ב"מ ד"ה דינא הוא ויעוין מס' כתובות דף צ"ד ע"א הנהו תרי אחי כו' ובאס"ז שם מה שכתבו שם תלמידי ר' יונה בשם הרמ"ה בזה"ל וכ"ת אלא למאי נ"מ. נ"מ לסהדי דאסהידו באנפי ראשון וליתנייה לאסהודי באנפי שני דברים אלו מורים דאף היכא דלא מצי לאשתמוטי על עדות שהעידו כבר בפני בע"ד א' ונתקיים עדותן. (אף כשיאמרו שקר העדנו שהמה יתחייבו לשלם להראשון בהודאת פיהם שהפסידו בעדות כשר) ועכ"ז מקבלים עדותן נגד השני בפניו ולכאורה י"ל דאין העדים נוגעים מחמת שכבר העידו דהא בידם להשתמר מלהעיד שנית שאין הב"ד מזמינים עדים להעיד. ועד"ז המגו דאי בעי שתקי גם אפשר להם לומר שעתה אינם זוכרים עוד להעיד: ומ"ש העיטור דעבידי לאחזוקי דבריהם אפשר דז"א אלא הוכח שלא נאמנו תחלה בעדותן ונפסק היפך ממה שהעידו בכה"ג מגמתן לחזק דבריהם מוציאים עצמם להעיד שנית כדי לקיים דבריהם שנתבטל תחלה. משא"כ כשהעידו בפני א' מבעל הדברים שנתקבל עדותן בזה אינם נוגעים לחזור ולהעיד בשקר ודבריהם הראשונים אינם צריכין חיזוק שכבר נתקבל ועדותן מקויימת נגד מי שהעידו בפניו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 33:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/33:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/33:5)
-
-
-**(רמ"א סעי' ט"ז) קרובי נרצח יכולים להעיד כו'.**נ"ב צ"ע דבירושלמי סנהד' פרק זה בורר הלכה ט' ובמס' שבועות אי' בזה הל' תני ר' ישמעאל ושפטו העדה כו' שלא יהיו העדה לא קרובי המכה ולא קרובי המוכה. אמר ר' יוסי כו' נמצאת אומר ב"ד גואלי הדם מכאן שלא יהיו הדיינים קרובי הנידונים ומיניה שלא יהיו העדים קרובי הנידונים אמרה תורה הרוג ע"פ עדים הרוג על פי דיינים מה הדיינים אינם קרובי הנידונים אף העדים לא יהי' כו' ע"כ. אמנם י"ל דז"א אלא אליבא דר"י אבל לר"ע דיליף דקרובים פסולים להעיד מפסוק לא יומתו אבות על בנים לא שמעינין לפסול קרובי הנרצח:
-
-
-
-## Siman 34
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:1)
-
-
-**(רמ"א סק"ב) פסול מדרבנן.**נ"ב ואם עדיין לא הכריזו יעוין שו"ת מהר"יט חלק אה"ע סי' מ"ג דבמל"מ פרק ד' מהלכות מלוה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:2)
-
-
-**(רמ"א סק"ד) המגביה ידו על חבירו.**נ"ב יעוין שו"ת ב"י סי"ב ובתשו' מהרי"ט חלק אה"ע סי' מ"ג ולקמן סי' ת"כ וביש"ש למס' ב"ק פ"ח סי' ס"ח. ובתשו' מבי"ט מ"א סי' רצ"א וכאן בב"ח סעיף י"ב ומדברי המרדכי שמביא הב"ח נראה שסובר שחובל בחבירו נקרא רשע דחמס לפ"ז י"ל דאף בהכאה שיש בו שוה פרוט' פסול לעדות מדאורייתא ומיושב קושית מהרי"ט הנ"ל בתשובה יעו"ש וגם במזיק לחבירו פוסל המרדכי משום רשע דחמס ואף כשהיה בדעתו בשעה שהזיק שישלם יעו"ש. ויעוין בחדושי הר"ן לסנהד' דף נ"ח בד"ה כותי שהכה את ישראל חייב מיתה כתב בזה"ל משמע דמדין גזל אייתינן לה דמה לי חבל בגופו ומה לי חבל בממונו כו' יעו"ש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:3)
-
-
-**(רמ"א ס"ה) מי שבאו עדים כו'.**נ"ב יעוין תשו' מיוחסת סי' ק"ט ובבעה"ת שער כ"א חלק ב' דין ג':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:4)
-
-
-**(ש"ך סק"ז) זה קאי לסברא הראשונה.**נ"ב כוונתו דלשון הרמ"א שכ' שעבר על שבועתו מורה שמיירי שעבר על שבועות ביטוי שנשבע אלהבא דאי שנשבע על לשעבר הול"ל שבאו עדים ושנשבע לשקר:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:5)
-
-
-**(ש"ך סק"ח) דבכה"ג מיירי מהרש"ל.**נ"ב י"ל דרק גבי עדים שייך טענות שכחה שעבר זמן שיש לתלות בו שכחה כי אינו מחויב שיהי' רמי' עליה למדכר ואם ישבע שאינו יודע להעיד באמת ישבע משא"כ בקבלות שבועה עליו למדכר תמיד שלא יכשל לעבור בשכחה על שבועתו יעוין סמ"ע ס"ק ל':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:6)
-
-
-**(נה"מ סק"ב) עש"ך כו'.**ולכאורה אין הבנה כו'. נ"ב יעוין מ"ש בגליון הש"ך בכוונת דברי הש"ך:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:7
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:7](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:7)
-
-
-**(בט"ז סק"ז) רבים מקשים על תמיהת הטור כו'.**נ"ב הנה אבאר קושית הט"ז ומה שנ"ל ליישב. כי ז"ל הטור בסי' הנ"ל סט"ו כ' הרמב"ם אע"ג שהחזירו הגנב והגזלן הממון שגנבו וגזלו. ששילם עד הזומם הממון שהוזם עלי' פסולין. ואיני יודע למה לא יכשירו אחר שהחזירו הממון ואפשר שר"ל אעפ"י ששלמו כיון דבכפיות ב"ד שילמו פסולין עד שישיבו מעצמם. וע"ז מקשה הט"ז הנ"ל על הטור שסותר א"ע דלקמן סעיף מ"ב ב' בזה"ל כ' הרמב"ם ב' שהעידו באחד שהוא פסול באחת מן אלו עבירות ובאו שנים והעידו שחזר בו ועשה תשו' או שלקה ה"ז כשירים. אבל שארי פסולי עדות שהם מחמת ממון שחמסו או שגזלו אעפ"י ששלמו צריכין תשו' ע"כ ולא השיג הטור ע"ז כמו שמשיג בסעיף ט"ז. ונ"ל ליישב בפשיטות דבלא"ה לכאורה קשה על הטור מה זה שכ' שאינו יודע למה לא יכשירו הא לפי המבואר ברמב"ם פ"י מהלכות עדות נראה אחרי שאמרה תורה אל תשת ידך עם רשע וכו' פסלינן לעדים כל מי שעשה דבר שקרא התורה עליה רשע. ולכך העובר על חייבי מלקות פסול שנקרא רשע כדכתיב והיה אם בן הכות הרשע ואצ"ל מחייבי מיתות ב"ד שנא' אשר הוא רשע למות ובב"ק דף ס' ע"ב אי' על פסוק (שמואל ב כ״ג:ט״ו) ויתאוה דוד ויאמר מי ישקני מים וגו' רבנן ואיתימא רבה בר מרי גדושין דשעורים דישראל הוי וגדושים דעדשים דפלשתים וקא מבעיא להו מהו ליטול גדושים של שעורים דישראל ליתן לפני בהמתו ע"מ לשלם גדושים של עדשים דפלשתים שלחו ליה חבול ישיב רשע גזילה ישלם. אעפ"י שגזילה משלם רשע הוא. אבל אתה מלך כו' הרי מבואר דאף המשלם גזילה רשע מקרי ודילמא להכי פוסל הרמב"ם לעדות הגוזל ומשלם כ"ז שלא עשה תשו'. גם אין מדוקדק ל' הטור במ"ש ואעפ"י ששילמו כיון כו' הא לפי פשטות דבריו עיקר תירוצו דהרמב"ם מיירי היכא ששילם ע"י כפי' הו"ל להטור לומר ואפשר שר"ל ששילם ע"י כפיה. לכן נ"ל דכוונה אחרת יש בדברי הטור דלכאורה טעמא בעי למה באמת נקרא רשע הגוזל ומשלם הא בכל ל"ת הניתק לעשה כשמקיים העשה מינתק הלאו. וגדולה מזו אי' בתוס' פסחים דף כ"ט ע"ב בסד"ה רב אשי כו' דהמשהה חמץ ודעתי' לבערו אינו עובר עליו כיון שניתק לאו דב"י לעשה דהשבתה. ואף שבגזילה אפשר נשאר עליו חטא שציער את חבירו מ"מ מה"ת יקרא רשע. ובפרט בגוונא שנשאל במעשה דעדשים שלפי המשמעות לא ידעו בעליהן בעת לקיחה דאם הי' הבעה"ב בעת הלקיחה הי' אפשר לומר להם שיתן להם מחירם גדושין של עדשים. והיכא שאין הבעלים יודעים ליכא לתא דצער. ואף שיש לדחות זה מ"מ בלא"ה נראה יותר שהנכון כאשר אבאר. ואקדים ל' הרמב"ם ריש הלכות גזילה בזה"ל כל הגוזל את חברו ש"פ עובר בל"ת שנא' לא תגזול. ואין לוקין על לאו זה שהרי הכתוב ניתקו לעשה שאם גזל חייב להחזיר שנא' והשיב את הגזילה אשר גזל וזהו מ"ע ואפי' שרף הגזילה אינו לוקה שהרי הוא חייב לשלם דמי וכל לאו שניתק לתשלומין אין לוקין עליו ע"כ. הנה תפס הרמב"ם ב' טעמים על הטור המלקות בגזילה. א' משום דניתק לעשה. ב' משום דניתן לתשלומין ולכאורה יפלא למה הוצרך להאריך ולבאר ב' טעמים. אבל הדבר פשוט שנתכוין לדברי הגמ' מס' מכות דף ט"ז. תנן התם הנוטל אם על הבנים כו' וחכ"א משלם ואינו לוקה. זה הכלל כל מל"ת שיש בה קום ועשה אין חייבים עליו. אמר ר"י אין לנו אלא זאת ועוד אחרת כו' ותו ליכא והא איכא גזל דרחמנא אמרה לא תגזול והשיב את הגזילה כו' ומשכחת לה בקיימו ולא קיימו וביטלו ולא ביטלו. התם כיון דחייב בתשלומין אין לוקה ומשלם. יעו"ש בתוס' ד"ה התם כו' ואי' בחידושי הריטב"א בזה"ל כיון דחייב בתשלומין כו' פי' הר"מ הלוי ז"ל כיון דגברא בר תשלומין הוא אפי' ביטלו אינו לוקה שאין אדם לוקה ומשלם. ונצטרך לפרש דבריו כו' יעו"ש. ולדעתי נראה דהרמב"ם והרמ"ה נתתו לחד סברא דלניתק לאו דגזילה א"א רק כשמחזיר גוף הגזילה כעין שגזל כדכתיב והשיב וגו' אשר גזל. אבל כשנאבד או נשרף הגזילה נתבטל העשה דוהשיב וא"א עוד לנתק הלאו דגזילה. רק כיון שמ"מ חייב הגזלן בתשלומין כפי שווי' של הגזילה אין עליו עוד חיוב מלקות משום דאין אדם לוקה ומשלם. וכשמחזיר גוף הגזילה א"א לפוטרו משום דאין אדם לוקה ומשלם דאין זה בגדר תשלומין מה שמחזיר לבעליו אשר לקח ממנו ולא קנאו וכמבואר כן בסוגיא דסנהדרין דף ע"ב. אמר רב הבא במחתרת ונטל כלים ויצא פטור מ"ט בדמים קננהו. אמר רבה מסתברא מילתא דרב בששיבר דליתנהו. אבל נטל לא. ואי' ברש"י ד"ה אבל נטל לא דכיון דקיימין הן כל היכא דאיתנהו דמרייהו נינהו ואין זה חייב בתשלומין דפקדון בעלמא נינהו גביה עכ"ל. לכן כשמחזיר גוף הגזילה צריכין לטעם פטור המלקות משום דניתק לעשה. ומדויק כן בדברי הרמב"ם שבחזרת הגזילה כ' טעם פטור ממלקות משום דניתק לעשה וכשנשרף הגזילה שמחוייב בתשלומים אף שאין בזה ניתק לעשה דוהשיב מ"מ פטור ממלקות משום דאין לוקה ומשלם. ולכך מדייק הרמב"ם בדבריו זהו מ"ע. ר"ל דהמ"ע הוא על החזרת הדבר שגזל בעינו. ומיד שאינו מחזיר גוף הגזילה אף שמשלם דמים לא נפטר מעונש איסור לאו דגזילה. והנו ברעתו. ולכך נקרא רשע. וזה שמדייק בגמ' אעפ"י שגזילו משלם וכמעשה דגדישים רשע מיקרי אבל כשמחזיר הגזילה אינו רשע. ואף כשהחזיר ע"י כפיה כיון דנתקיים ההשבה ניתק הלאו וכאלו לא עבר על הלאו. ומעתה אין עוד סתירה בדברי הטור דהטור נחית מיד לזה דהרמב"ם מיירי כשהחזיר ע"י כפי' דאל"כ כשהחזיר מרצונו הרי הוא בעל תשו' גמור ומה יעשה עוד. רק שהי' קשה להטור דאף כשמחזיר ע"י כפי' כיון דניתק בזה הלאו לא קרא עוד בשם רשע. ואמאי יהי' פסול לעדות. ולזה אמר איני יודע למה לא יכשירו אחר שהחזיר הממון דלשון החזרה נופל כשנותן אותו דבר שגזל. וברמב"ם אי' אע"ג שהחזירו. ולזה תירץ הטור ואפשר שר"ל אעפ"י ששילמו. הכוונה דאפשר הרמב"ם לא דק בלשונו ולא מיירי בהחזרת דבר הגזול. רק שלא השיב הגזילה עצמה כ"א שילם תמירתו במעותיו. ובשילם לא נתנתק הלאו ועדיין הוא רשע כדדרש רז"ל אעפ"י שגזילו משלם. ופסול כשאינו משלם מרצונו שזה הוא עצם התשו' רק ע"י כפי' ב"ד. לכן מסיים הטור בטעם הדבר כיון דבכפיי' ב"ד כו'. אבל בהחזירו אף כשהי' בכפיות ב"ד מתכשר. א"כ כל דברי הטור סובבים רק על ל' הרמב"ם שכ' בדין הנ"ל אע"ג שהחזירו. אבל בסעיף מ"ב שהעתיק הטור ל' הרמב"ם שכ' במקום אחר בהל' עדות ושם הלשון אעפ"י ששילמו. לא העיר הטור לגמגם על דבריו. דהטור בעצמו מודה לזה דהיכא שלא החזירו עדיין רק שלמו עדיין פסולים אם לא כשעשו תשו'. וממילא כשמשלם מעצמו הרי זה משובח וכן מדייק הרמב"ם בריש הלכות גניבה וכ' בזה"ל אסור לגנוב כו' או לגנוב ע"מ להחזיר או ע"מ לשלם הכל אסור שלא ירגיל עצמו בכך עכ"ל. הרי ששם חזרה לתשלומין אינם בסוג אחד ודו"ק:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:8
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:8](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:8)
-
-
-**(מחבר) (סק"ט) ואם אמרו בזמנו כתבנוהו והוזמו כו'.**נ"ב יעוין בט"ז לקמן סי' מ"ג סעיף י"ח:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:9
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:9](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:9)
-
-
-**(רמ"א סי"ח) ואינן צריכין הכרזה אלא הדין.**נ"ב יעוין בכנה"ג על הטור אות נ':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:10
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:10](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:10)
-
-
-**(רמ"א סכ"ב) מומר שחזר בו כו'.**נ"ב יעוין י"ד סי' קכ"ח ס"ח:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:11
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:11](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:11)
-
-
-**(מחבר סכ"ג) קודם שהכריזו כו'.**נ"ב יעוין במל"מ פ"ד מה' מלוה ולוה דין וי"ו ויעוין שו"ת מהרי"ט חלק אה"ע סי' מ"ג. ולענין לפסול משבועה דרבנן אי בעי הכרזה יעוין חידושי הר"ן בסנה' דף כ"ה ד"ה כיון דחזי. ומדברי התוס' ב"מ דף ה' ע"ב סד"ה בלא דמי נראה דלא בעינן הכרזה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:12
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:12](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:12)
-
-
-**(נה"מ ס"ק י"ד) דהשטר כשר בסתם.**נ"ב אכתי משכחת שנכתב בשטר שבזמנו נכתב ולא אחרוהו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:13
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:13](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:13)
-
-
-**(שם) דלא פלגי דבורא להרשב"א.**נ"ב לא ירדתי לסוף דעתו דהא בגוונא דלא פלגינן דבורא כיון שאין אדם משים עצמו רשע בטל גם עדותו על אחר:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:14
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:14](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:14)
-
-
-**(רמ"א סכ"ה) מלעדות אשה כו'.**נ"ב יעוין אה"ע סי' מ"ב ובח"מ שם ס"ק ט"ו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:15
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:15](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:15)
-
-
-**(סמ"ע סק"ם) וכ"כ המחבר בסי' מ"ו סל"ז.**נ"ב יעו"ש בטור סעיף ל"ד שכ' בזה"ל. כיון שהעדות מתבטל ע"י שעושין עצמן רשעים אין להאמינם:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:16
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:16](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:16)
-
-
-**(רמ"א סכ"ו) מרדכי פ' זה בורר.**נ"ב תוספת ב"ב דף נ"ד ע"א ד"ה הוי משואי"ל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:17
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:17](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:17)
-
-
-**(ש"ך סקכ"ח) וראיתי בריב"ש כו'.**נ"ב יעוין בריב"ש בדברי השואל שכ' בזה"ל ואעפי"כ לא חשיב ליה נוגע בעדות כיון דאינו בא עתה לתובעו וע"ז תשובת הריב"ש. אם כן י"ל דהרי"ש מודה דהיכא שי"ל דבא המעיד גם לתובעו דחשדינן אותו לנוגע ופוסלין עדותו ומפרש דברי הגמ' לדידי אוזיף בריביתא שלא בא לבית דין דרך תביעה רק להעיד לפסול המלוה נגד אחר ובכה"ג מועיל עדותו אף כשאומר שלקח ממנו רבית לגבי בני העיר י"ל דכיון שהס"ת שייך לכל בני העיר והממונים בעיר תובעים בעד כל העיר הוי כולם כתובעים מסתמא לכך צריכין דסלקו תרי מינייהו בפירוש ולהעיד. משא"כ כשאחד עומד עם חבירו בדין ורוצה לפוסלו ומביא עד שאינו בא דרך תביעה רק להעיד ע"ז לפוסלו מחמת שלקח ממנו רבית:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:18
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:18](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:18)
-
-
-**(ש"ך ס"ק הנ"ל) דהא ס"ס סילוק מיהו בעינן.**נ"ב יעוין באס"ז לב"ב דף מ"ג שהקשה קושיא זו דל"ל סילוק:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:19
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:19](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:19)
-
-
-**(שם) מתחלתו בפסלות קרינא ביה כו'.**נ"ב יעוין בחדושי הריטב"א מסכת מכות בסוגיא דאילעא קריבי' דערבא הוי:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:20
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:20](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:20)
-
-
-**(ש"ך כ"ח) לסוף הגה"ה (ד"ה וראיתי)**ויותר נכון לומר דלענין מה שיאמר בתורת עדות שפלוני לוה ממני ברבית ליכא נגיעה אף בבא לתבוע דרך טענה לבד ולא הי' אומר שהוא מעיד ע"ז ויש סמוכין לדברי אלה מדברי התוס' בקידושין דף מ"ג ע"ב ד"ה השתא וא"ת מ"מ למה לא יהיה נאמנים העדים לאחר שנשבעו לומר פרענוהו שהרי שוב אינם נוגעים בעדות כו' ע"כ נ' שכוונת התוס' שישבעו תחלה לאמת טענתם מה שאומרים שנותנים ואחר השבועה שכבר נפטרו בשבועתן מהלוה יביאו ויעידו על המלוה בת"ע להסיר את הלוה מתביעתו וקשה הא כיון שכבר נשבעו שפרעו להמלוה המה נוגעים בעדותן אח"כ א" כיון שאינן מחויבים לבוא שוב להב"ד להעיד לא מחשב נוגעים אם יעידו מדעת' דנפשי'. הן אמת שאפשר לדחוק בכוונת התוס' על דרך אחר אבל האמת יורה כמ"ש ולא הוצרכו הריב"ש לכל פלפלו רק דלא נימא שבטל העדות מצד מה שאמר לדידי אוזיף ולזה ביאר הריב"ש דלא אמרינן עדות שבטלה מעצמו בטל' כולה היכא דמקצת שנתבטל אין שם עדות רק בע"ד ונוגע בדבר הוא:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:21
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:21](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:21)
-
-
-**(נה"מ ס"ק י"ז) דהא בשותפין סילוק דוקא בעינן כו' ותמיה לי כו'.**נ"ב באס"ז לב"ב דף מ"ג מבוארת קושית הש"ך הנ"ל. כמדומה בשם חידושי הרשב"א ז"ל בזה"ל. ועוד למה אמרו כאן לסתלקו כו' דאפי' בלא סילוק נקבל עדותן ונדון לאחרים ולא להם כו' יעו"ש שגם בקושיא זו מדחה תירוץ הראב"ד במ"ש דלכך לא הוי כאן תחלתו בפסלות משום דלגבי עצמו לא הוי בגדר עד. והרי נתכוין הש"ך לדברי קדמון ולא כדברי המחבר הזה שמדחה קושיא זו כלאחר יד ובדברים שאינם מחוורים דהא הב"ד יכולים לדון באומר תנו מנה לעניי העיר שכל בני העיר יזכו בחלקיהם ושני המעידים לא יזכו בחלקיהם וישארו להתובעים יורשי המלוה וגם בקושית הגמ' ולסלקו כו' י"ל דהכוונה שימחלו חלקם נגד הנתבעים ולכאורה ע"כ צ"ל דלאחרים אינם יכולים ליתן חלקם כיון דלגבי עצמן הן פסולין לעדות זה כ"כ אין זכות להבא לזה בכחם ומלבד זה מוכיח בקצה"ח בפי' זה יעו"ש בדבריו. אמנם מדברי הרשב"א בד"ה והתניא לא משמע כן. ובחדושי רשב"א שבספר אס"ז נראה שנחית לפרש בתרי אנפין שהסילוק יהיה נגד הנתבעים או נגד השותפין בתביעה זו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:22
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:22](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:22)
-
-
-**(רמ"א סכ"ח) ב' עדים כו'.**נ"ב יעוין שו"ת משאת בנימין סי' נ"א:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:23
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:23](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:23)
-
-
-**(בט"ז ס"ק יד) בד"ה ע"ש כתב הרמב"ם כו' הב"ח הקשה כו'.**נ"ב הוא קושית תוס' והרא"ש והר"ן דשארי קדמונים וכעין תירוץ הב"ח מבואר בהרא"ש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:24
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:24](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:24)
-
-
-**(בט"ז) הנ"ל בספק ע"כ ממהרר"י.**נ"ב באס"ז לכתובות דף כ"ב מביא כדבריו אלו בשם תלמידי רבינו יונה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 34:25
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:25](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/34:25)
-
-
-**(ש"ך ס"ק ל"ג) נראה דכל כו'.**נ"ב יעוין מה שכ' בעצמו לקמן סי' ל"ה ס"ק ז':
-
-
-
-## Siman 35
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 35:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/35:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/35:1)
-
-
-**(מחבר ס"ק א') הי' נבון וחכם כו'.**נ"ב יעוין בתשו' מבי"ט סי' רפ"ז בסופו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 35:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/35:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/35:2)
-
-
-**(ש"ך ס"ק א') משמע דר"ל כו'.**נ"ב יעוין רש"י נדה דף מ"ד ע"ב ד"ה ערב שכ' בזה"ל ולרבנן עד למחר דמיקלע יום ראשון ברביעי ע"כ. ויעוין במל"מ בפרק ב' מהלכות אישות הלכה כ"א:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 35:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/35:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/35:3)
-
-
-**(ש"ך הנ"ל) בתחלת ר"ה של כו'.**נ"ב יעוין מג"א בסי' נ"ג ס"ק י"ג ובספר המקח שער ג' אות ה':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 35:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/35:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/35:4)
-
-
-**(מחבר) הנ"ל הוא בחזקת גדול.**נ"ב בב"י על אה"ע סי' מ"ג מביא דהרשב"א והר"ש דוראן חולקים ע"ז. ויעוין באה"ע סי' ל"ז סעיף ו'. בחמ"ח ובב"ש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 35:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/35:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/35:5)
-
-
-**(סמ"ע ז') והיינו שיהי' בן ל"ו כו'.**נ"ב לא ביאר אם די בשלשים יום בשנת הל"ו. ויעוין מס' יומא דף ל"ח כיון שעברו שנותיו ובפי' רש"י שם ובטורי אבן מס' חגיגה דף ה' ד"ה דילמא:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 35:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/35:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/35:6)
-
-
-**(ש"ך ס"ק ד') הגה כו' כתב של אחרים כו'.**נ"ב אף שהי' רגיל עמם בקטנותו. כצ"ל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 35:7
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/35:7](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/35:7)
-
-
-**(סמ"ע ס"ק י"א) ומחולקין בדעתו המ"מ כו'.**נ"ב כוונתו שמחולקין אם דעת הרמב"ם שצריך א' להיות עד גמור שהי' גדול בעת כניסת' לחופה או סובר שאף בשנים מעידים על מה שראו בקטנותם מועיל ובא"ע סי' צ"ו סעיף ט"ו ממ"ש שם אפי' אם אחד הי' קטן מבואר שהכריע להלכה כמבואר ברא"ש ור"ן. ובחנם השיג התומי' כאן על הסמ"ע. אמנם על הב"ח התמי' קיימת שכ' בפירוש שלדעת הרמב"ם די רק א' שיעיד שראה בקטנותו שיצא' בהינומא:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 35:8
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/35:8](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/35:8)
-
-
-**(ש"ך ס"ק ז') בסה"ד. יראה דלא תלי מידי.**נ"ב יעוין מ"ש סי' ל"ד ס"ק ל"ג:
-
-
-
-## Siman 36
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 36:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/36:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/36:1)
-
-
-**(נה"מ ס"ק י') דה"ה עכו"ם וקטן אין מבטלין עדות הכשרים.**נ"ב צ"ע לפ"ד הראב"ד וכמה מהקדמונים שלמדו מדין נמצא קרוב או פסול דכשם שבע"ד אינו פוסל את העדים בזמן נמצא אחד מהם קרוב או פסול דיקום דבר במקיימי דבר ובע"ד אין לו שם עד כלל. כמו כן כשהיא תחלתו בע"ד ואחר כך סילק א"ע לא מיקרי תחלתו בפסלות דבתחלתו שהיה בע"ד. לא היה עליו שם עד כלל. לפי"ז כמו כן נימא כיון דעכו"ם וקטן אינם כלל בגדר שם עדים ולא אמרינן בהו נמצא פסול לפסול על ידם עדות הכשרים כ"כ לא יהיה שייך בהם דין תחלתו בפסלות כשראה עכו"ם עדותו בעודו עכו"ם וחזר ונתגייר כמו כן בקטן שהגדיל. ובש"ך סימן ל"ה ס"ק זיין מבואר דבעכו"ם הטעם שם משום דבעי' תחלתו וסופו בכשרות יעו"ש וכן בקטן. ויעוין לעיל בחידושים סימן ל"ה ס"ק י"ד. וכן מפורש בחידושי הריטב"א לכתובות דף כ"ח ע"א ד"ה מתניתין אלו נאמנין. ובחידושיו למסכת קידושין דף מ"ג ד"ה והנכון. תופס סברת הראב"ד. ודע דלפ"ד התומי' והמחבר דלגבי אשה וקטן לא שייך למיפסל מחמתן עדות כשרים י"ל דה"ה עבד דפסול לעדות אתיא במה הצד מהאשה וקטן כדאית' במסכת ב"ק דף פ"ח. ויש לכאורה להביא ראיה לדין זה ממה דאיתא במסכת גיטין דף ע"ג לא תתייחד עמו אלא בפני עדים ואפילו על פי עבד ושפחה חוץ משפחתה מפני שלבה גס בה ע"כ. ומפרש רש"י שמא יבוא עליה דאיכא למ"ד חיישינן שמא בעל לשם קדושין וצריכה גט שני ע"כ. וכתבו בתוספת וקשה לר"י כו' דאם כן אמאי תלי טעמא בגמרא משום חששא דקידושין כוונת המבואר בחדושי הרשב"א דמייתינן עלה בגמרא ברייתא דראוהו שנתייחדה עמו באפילה כו' כדמפרש בה טעמא משום חשש קידושין דלכאורה משמע דמתני' נמי משום האי חששא הוא עי"כ עיי"ש. וקשה לפי"ז לדעת הרמ"ה המובא בחידושי הריטב"א למס' קידושין דף מ"ג דבעידי קידושין. היכא שיש באותו מעמד קרובים פסולי' עדות כולם בטלים מדין נמצא א' מהם קרוב או פסול ע"כ בכה"ג צריך המקדש לומר להעדים הכשרים אתם עידי יעו"ש. ואם כן מה חשש קידושין יש הכא ביחוד שנתייחדה עמו הא אף אם בעל באותו יחוד ונתכוין לשם קידושין לאו שמיה קידושין דהא לא אמר אתם עדי ונתבטל עדות הכשרים מצד עבד ושפחה שהם יודעים ג"כ להעיד והם פסולין להעיד אם כן אף אם היה שם יחוד לפני עבד ושפחה לא היה מקום לחשש קידושין וא"כ אף בשפחתה דלבה גס בה מיקרי יחוד אין לחוש לקידושין דעכ"פ ראו גם פסול הקידושין ובפרט לפי המובא שם בחדושי רשב"א בשם הירושלמי דמתניתין מיירי שעידי יחוד ראו בעצמן שעבד ושפחה שם יעו"ש וכיון שידעו הכשרים שיש פסול עמהן נתבטלה עדותן. א"ו כדעת התומים דאשה מיקרי לענין זה עד פסול וכמו שהוספתי דה"ה עבד אבל יש להאריך בזה דלפמ"ש התוספת שם דטעם חשש קידושין נאמר אליבא דר"י יש לומר דהרמ"ה סובר דעידי קידושין הוי רק עדות דיני ממונות. ור' יוסי לשיטתיה שסובר דדין נמצא א' מהן קרוב או פסול כו' אינו אלא בעדות דיני נפשות בלבד:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 36:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/36:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/36:2)
-
-
-**(נה"מ הנ"ל) והנה דברי הרשב"א והנ"י תמוהין כו'.**נ"ב יעוין בחידושי הריטב"א ליבמות שמתרץ תחלה כתירוץ הרשב"א והנ"י ואח"ז כ' בזה"ל שפירש מנא ידעו דהרי אין דבר שבערוה כו' שאפילו הם מודים ויהיו נאמנים אלינו אין זה כלום כו'. וה"ז כאומר גרשתי את אשתי בלא עדים שאינו כלום ונכון הוא עכ"ל. ולשיטת הרשב"א אפשר לומר שסובר דחליצ' לא מיקרי דבר שבערוה יעוין ברמב"ם פרק ט"ז מהלכות סנהדרין הלכה וא"ו שכתב אבל האיסור עצמו בע"א יוחזק כיצד אמר ע"א כו' גרושה או זונה אשה זו כו' יעו"ש אבל בתוס' רי"ד לקידושין דף ס"ו מבואר דבמעיד על אשה שנשבית או שהיתה גרושה ורצה לפוסלה הוי דבר שבערוה ומסיים כדמוכח בשמעתין ויעוין בספר שב שמעתתא שמעתתא ו' פרק ט"ו. (ובמרדכי פ' מצות חליצה) ויעוין בתוספות גיטין דף ב' ע"ב סוף ד"ה מידי דהוי:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 36:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/36:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/36:3)
-
-
-**(נה"מ הנ"ל) בד"ה לכן נ"ל דבגט כו'. ומתרץ שפיר דקיי"ל בגירושין.**נ"ב צ"ע לפי"ז מה שמסיים הנ"י בזה"ל וכי אמרינן לעיל שמא חלצה סנדל לאחד מהם בפני עדים קאמרינן. עכ"ל תיפוק ליה דאם באמת חלצה חליצה המועלת הוי חליצה אף בינו לבינה:
-
-
-
-## Siman 37
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 37:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/37:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/37:1)
-
-
-**(סמ"ע סק"ה) כדאמרי' כו' באחין שחלקו כו'**נ"ב בט"ז סי' קע"ה סעי' ד' חילק ומחליט דבשותפין שחלקו כשיוצא חלק של א' מהן אין לו על חבירו. ולדידי צ"ע כיון שיוציא מחמת שהיתה גזולה הרי היה בודאי חלוקה בטעות. והא דהוצרכו באחים שחלקו לטעם דברא כרעא דאבוה הוא לענין גביות בע"ת שגבה מא' מהן:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 37:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/37:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/37:2)
-
-
-**(נה"מ סק"ג) כיון דאחין שחלקו כלקיחות דמי כו'**נ"ב צ"ע קודם שחלקו אם בא בע"ח אין לו לגבו' רק חצי שהוא לחלקו של הלוה. ואם הגביה בב"ד חולקים השדה ושייך חצי לשותף שאינו חייב וחצי השני נוטל הבע"ח של שותף השני. ואם חלקו השותפים מעצמן נימא שיהיה לבע"ח זכות לגבות גם החלק שביד השותף שאינו חייב לו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 37:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/37:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/37:3)
-
-
-**(ש"ך ס"ק י) באמת בתשו' ריטב"א ליתא כו'.**נ"ב וי"ל דרש"י מפרש בכמה מקומות בטה"נ דבר מועט וי"ל דבאמת משום דבר מועט לא חשדי' שמעיד שקר וכ"נ מל' הסמ"ע לקמן ס"ק כ"ט בשם הטור אבל אם טה"נ ממון הוי העד הקרוב להגזבר כמו עד הקרוב לבע"ד ממש דלענין שם בע"ד אין לחלק בין דבר מועט למרובה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 37:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/37:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/37:4)
-
-
-**(מחבר סעיף י') אעפ"י שאם יתעשר כו'.**נ"ב יעוין בירוש' ספ"ב דיבמות וכולן שהי' להן נשים כו' שאין אדם מצוי לחטוא לאחר זמן ומפרש בק"ע בזה"ל שאין אדם כו' עכשיו בשביל ספק הנאתו שיוכל לבוא לאחר זמן:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 37:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/37:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/37:5)
-
-
-**(רמ"א סעי' י"ב) אי ליכא עדים נאמן כו'.**נ"ב צ"ע לפי שיטת הריטב"א במס' כתובות בסוגיא דבקרא:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 37:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/37:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/37:6)
-
-
-**(סמ"ע ס"ק כ"ד) אלא שצ"ע כו'.**נ"ב על קושי' הסמ"ע י"ל כמה גווני ע"ד משל אציע אופן א' בעיר שכופין העשירים שיתנו לצרכי עניים וממיל' אינם יכולין להעיד בעדות שאמר פלוני תנו מנה לעניי העיר אבל אותן שאינם עשירי' ואינם מהעניים המקבלי' יכולין להעיד אף כי אם יתעשרו ירויחו בעדותן כי אז יהי' עליהם חיוב סיוע לצרכי עניים ויופחת מחיובם מצד ריוח אשר לעניים במנה או סך רב שהוא לצרכם בעדות זו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 37:7
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/37:7](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/37:7)
-
-
-**(ש"ך ס"ק כ"ט) גם בנ"י פ' חז"ה.**נ"ב מובא לקמן סי' שכ"א סעיף ה' ובתוספת ב"ק דף ס"ו ע"א ד"ה מעיקרא ובפנ"י לב"ק דף ע"ו ד"ה וקדשי מזבח:
-
-
-
-## Siman 38
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 38:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/38:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/38:1)
-
-
-**(ש"ך ס"ק ב') בסה"ד ולפע"ד אין דבריו מוכרחים כו'.**נ"ב יעוין שו"ת מהרי"ט חלק אה"ע סי' ל"ז:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 38:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/38:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/38:2)
-
-
-**(נה"מ ס"ק ב') ולכך חייב לשלם ע"י הזמה.**נ"ב צ"ע דא"כ אמאי אמר רב לפי חלקו הא הפסיד הכל כיון דעקר עדותו וא"א עוד לגבות כלל עפ"י עד השני. אבל לפי הפי' הפשוט שמחייבין אותו על שהעיד שקר הוי הוא עם העד השני לחיוב שזוממין לחיוב ודינו כשנים שהזיקו שאין כל א' משלם רק חצי':
-
-
-
-## Siman 39
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 39:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:1)
-
-
-**(ש"ך ס"ק ב') גובה מן המשועבדים וכו'.**נ"ב בחדושי רשב"ם לב"ק דף ק"ד ע"ב ומובא בספר אס"ז אי' דר"ש פוסק להלכה כמ"ד שיעבודא לאו דאורייתא. אבל הוא מסיק דאנן פסקינן כמ"ד ש"ד ולחד תרוצא שם כתב דר"ג שהי' תלמיד דרב ושמואל קאי בשיט' רבותיו וסובר שיעבודא לאו דאוריית' יעו"ש עוד שם באס"ז מ"ש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 39:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:2)
-
-
-**(ש"ך ס"ק וי"ו) ואפי' לסברא האחרונה כו'.**נ"ב צ"ע שמתוך דברי הרמב"ן שמובא בר"ן וביותר מתוך דברי הרמב"ן שמובא באס"ז בכתובות בסוגי' דכותב אדם עדותו מבואר שנאמן לומר פרעתי אף בלי בירור כלל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 39:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:3)
-
-
-**(שם) ועוד ראי' מדכתב המחבר כו'.**נ"ב לק"מ וכמ"ש בט"ז דהתם מיקרי תוך זמנו. כלומר היכא שמעורר תביעתו בב"ד תוך זמנו יכול לגבות לזמנו מהלקוחות שקנו אחר זמן הקנין ויעוין לשון הרא"ש פ"ב דכתובות דין י"ז במ"ש דאין לחוש לפרעון כו' דאם איתא דפרע איבעי' לי' לאודועי לסהדי שלא יחתמו כו יעו"ש. גם מלשון זה נרא' שלא כדברי הש"ך הנ"ל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 39:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:4)
-
-
-**(ש"ך ס"ק כ"א) דהודא' בב"ד מיד כו'.**נ"ב צ"ע כיון שחושש שבאמת לא היה התובע האמיתי בפני הב"ד לתובעו רק איש אחר שבא בערמה הוי כאלו לא היה תביעה ולא הוי להודאת הלוה דין הודאה בפני ב"ד שצריך להיות ע"י תביעת התובע שוב מצאתי כן בתומים ויש להוסיף עוד כיון שמודה בפני הב"ד שחייב להאיש שעומד עמו לפני הב"ד ובהודאה לנוכח אף שאמר לפלוני זה שמעון ובאמת אין שמו שמעון אין זכיה בהודאה זו למי ששמו שמעון והב"ד לא נזדקקו רק להעומד בפניהם:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 39:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:5)
-
-
-**(מחבר סעי' ח') אבל אם הודה בקרקעות כו'.**נ"ב יש לעיין היכא שהקרקע הוא באמת של המוד' רק באודיית' זאת מקנה הקרקע להשני אם יכולים לכתוב כשלא אמר כתבו דבמתנת קרקע אף דקיבל קנין יכול למחות כמבואר בתשובת הרשב"א מובא לעיל בסמ"ע ס"ק י"ד:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 39:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:6)
-
-
-**(מחבר סעיף י"א) וי"א שהסופרי' שבזה"ז כו'.**נ"ב יעוין מ"ש הב"י בסימן ל"ה מחודש א' בשם תשובת הרשב"א. ויעוין שו"ת הריב"ש סי' שע"א מ"ש הב"י בסי' זה בשם הרשב"א מחודש כ"א והובא גם בד"מ:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 39:7
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:7](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:7)
-
-
-**(נה"מ ס"ק י"ב) דהוי כמשקרי בעיקר כו'.**נ"ב ז"א דהא ליכא שקר במה שכתבו שהודה בפניהם:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 39:8
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:8](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:8)
-
-
-**(נה"מ ס"ק י"ג) וכשאמר תנו נגמר עדותן כו'.**נ"ב דבריו אלו לא נחוורין לענ"ד לשיטת הסוברי' דלכך לא הוי עדות שבשטר מפי כתבם כיון דנכתב מדעת הלוה הוי כשלוחים ממנו לזה וכאלו כתב בעצמו גם דברי הר"ן שם הם אליבא דר"א שסובר עידי מסירה כרתי. אבל למ"ד עידי חתימ' כרתי החתימה עושה השטר:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 39:9
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:9](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:9)
-
-
-**(ש"ך ל"ט) וגם זה דוחק דמלוה יהא עדיף כו'.**נ"ב אין כאן דוחק דמכירת קרקע הוי חזרה נגד מכירה הקדומה אבל לא נגד שעבוד הקדום דהא שניהם יכולי' להתקיי' שתהא משועבדת לראובן על חוב ומכירה לשמעון כ"ז שלא יטרפנו ראובן על חובו וכיון דליכא חזרה ואחר מכירת הקרקע ממטי' השטר ליד המלוה אמרי' עדיו בחתומיו זכין לו למפרע:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 39:10
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:10](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:10)
-
-
-**(ש"ך מ"ט) וכן כשנודע כו' כגון שלא יהי' כו'.**נ"ב יעוין סי' קכ"ו ס"י. ובסי' ע"ג סעיף יו"ד:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 39:11
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:11](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/39:11)
-
-
-**(ש"ך הנ"ל) אע"ג דמחייב השואל לכ"ע כו'.**נ"ב לפעד"נ די"ל דבקורדם השעבוד הוא תמורת הזכות שיש להשואל שבידו להשתמש בו ומעת שחוזר המשאיל שפוסק זכות שלו פוסק גם השעבוד אצל בכותב שט"ח שנשתעבדו נכסי הלוה והמעות לא היה כלל עדיין בידו אם נימא שאין המלוה צריך ליתן לו המעות הרי לא היה לו כלום תמורת שיעבוד נכסים שהקנה להמלוה אבל בקורדם אף שהמשאיל חוזר מ"מ קודם חזרה היה מוסר לרצון השואל להתחיל להשתמש והיה זוכה עוד בקורדם כל משך זמן השאלה ועכ"פ מחמת שבידו להשתמש היה עליו שם שואל בכל משך הזמן עד שחזר המשאיל ותמורת אותו הזכות היה משעבד נכסיו. ויעוין באס"ז לב"מ דף צ"ט ד"ה אמר רב הונא:
-
-
-
-## Siman 41
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 41:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/41:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/41:1)
-
-
-**(סמ"ע ס"ק כ"ג) וכתבתי לשונו לקמן בסי' רנ"ג.**נ"ב יעו"ש בש"ך:
-
-
-
-## Siman 42
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 42:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/42:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/42:1)
-
-
-**(נה"מ ס"ק א') דשטר קנין גמור הוא.**נ"ב צ"ע דמה בכך דהעדים מעידים אח"כ בע"פ. מ"מ אין על השטר שם שטר דכיון דיכול להזדייף הוא הרי הוא כחת"י בעלמא ולא הוחל עליו שם שטר וממילא מהראוי שלא יועיל בו מסירה שלא בפני עדי' וכקושי' הב"ח על הסמ"ע:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 42:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/42:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/42:2)
-
-
-**(רמ"א ס"ק ט') ויש אומרים היינו דוקא כו'.**נ"ב צ"ע בהר"ן לאלפסי פרק ד' ממס' גיטין בסוגיא דהכותב נכסיו לשני עבדיו שמפ' הרמב"ן דלכך אינו מועיל כותב חצי' חצי' דיד בעהש"ט על התחתונה ויכול האדון לומר שנתכוון ליתן לו שטר שויי' חצי כל נכסיו אבל עצמות של העבד אינו משוחרר כלומ' שיגיע חצי שוויה של העבד נתן לו מנכסיו ולפיכך לא עשה ולא כלום. וקשה דהא בכה"ג שנתבטל השטר מכל וכל אין אומרים יד בעהש"ט על התחתונה וא"ל דשאני התם דאפשר שטעה האדון וסבר שיועיל מתנתו לעבדיו על שיעור שווין של כל נכסיו האף שיושאר גוף העבד בעבודתו לו. ז"א דהא גם לעבד השני כתב שטר על חצי כל נכסיו ושני השטרות מסר בב"א א"כ היכי מצי למימר דטעה כנ"ל הא לא יהיה בידו ליתן לכל עבד שיעורו מתנתו מנכסיו עד"מ שווין של נכסיו לבד העבדים עולה ב' מאות זהובים ושוין של שני העבדים הוא ג"כ ב' מאות זהובים ובכללן עולה שווין של נכסי הנותן ד' מאות זהובים דהא גם העבדים בכלל נכסי. אלא לפי דעת הרמב"ן ביד האדון לסלק לכל דבר שיעור חצי שוויה משאר נכסים כמו דשביד הנותן חצי נכסים לחבירו לומר להמקבל טול אתה חלקך בכחוש שבנכסים ועכ"פ צ"ל דדעת הנותן לפי טענתו שמועיל שטר מתנה לעבדו וכצ"ל שיתן לכל עבד מנכסיו שיעור המתנה שנתן לכל אחד והוא מן הנמנע דהא בכל נכסיו מלבד עבדיו ליכא כשיעור המגיע לשני עבדיו ואם עד"מ שווין של הנכסים ב' מאות ושווין של ב' העבדים רק מאה ועולה מתנת נכסים של כ"א סך ק"נ זהובים ואם היה כוונתו שישאר עבד בעבדותו ויצטרך לפי מחשבתו ליתן לעבד אחד מנכסיו שיעור שווים של ק"ן זהובים וממילא אין מציאות לסלק גם להשני כשיעור המתנה כ"א במותר נכסיו העולים חמשים ובשחרור גופה ושיהי' גם העבד הראשון קנה לשני יהי' ע"פ כוונת הנותן שאחד מעבדיו יהיה משוחרר כולו קיצורן של דברים כיון שהנכסים שייכים במתנה לעבדים לפי מחשבתו של האדון מה עלה על דעתו מקום מוצא ליתן להעבדים גם מה שיגיע כל אחד מהן חצי הם שווין שניהם:
-
-
-
-## Siman 43
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 43:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/43:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/43:1)
-
-
-**(ש"ך סק"ב) מדאמרי' בפ"ק דמציע' כו'.**נ"ב אישתמטי' דברי חדושי רשב"א שם ד"ה ומ"ש משט"ח המובא באס"ז. גם צ"ע לפ"ד הש"ך דאינו גובה רק מזמן שראו העדים הגט בידה א"צ לפסול לגמרי מדין מוקדם דהא קודם שנפל ממנה הגט דלא איתרעי דאם היתה באה לגבות היתה יכולה שתגבה מזמן הכתוב ולא היה ביד הלקוחות לומר לה אייתי ראיה כפי שיטת התוס' והפוסקים שחולקי' על רש"י ולשיטת רש"י אין כאן תועלת בזמן ואף בלא ריעותא צריכא לראיה וע' בתומים:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 43:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/43:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/43:2)
-
-
-**(נה"מ ס"ק א') ובתומים הקשה כו'.**נ"ב יעוין באס"ז לב"מ דף י"ט בדברי הריטב"א בד"ה דאמרינן אייתי ראיה ומ"ש משט"ח כו' כיון שאינן מוכח מתוכו כו' אינו גובה כו' יעו"ש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 43:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/43:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/43:3)
-
-
-**(ש"ך ס"ק י"ט) דברי הרב צל"ע כו'.**נ"ב יעוין ב"ש אה"ע סימן קנ"ב ס"ח י"ג:
-
-
-
-## Siman 44
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 44:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/44:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/44:1)
-
-
-**(ש"ך ס"ק ט"ו) וכשתעיין בתשוב' רמב"ן שם תראה שטעמו כו'.**נ"ב צע"ג לענ"ד כל המעיין בתשו' הרמב"ן יראה ויבין שדברי הש"ך תמוהים ונפלאים:
+(מ"א ס"ק ס"ו.) ול"נ טעם אחר נ"ב לדבריו דוקא שזורים וטוים אסורים אבל כשהם שלמים מותר אבל לדבריהם אפילו שלמים אסורים:
 
 
 
 ## Siman 46
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 46:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/46:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/46:1)
 
 
-**(סמ"ע סק"א) אלא ממני נפל ומצאו זה כו'.**נ"ב יעויין לקמן ריש סי' נ' ובסי' ס"ט בסמ"ע ס"ק י"ב ובש"ך ס"ק ט"ז:
+(במ"א סק"א) קודם בואו לבהכ"נ יאמר בבית ה' וכו' ובכניסתו יאמר ואני ברוב כצ"ל:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:2
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 46:2
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:2)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/46:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/46:2)
 
 
-**(נה"מ ס"ק א') בסה"ד. לא שייך חזקה כו'.**נ"ב יעוין באס"ז לכתובות דף י"ט מ"ש בשם הרמב"ן על קושית התוספות דליהמני במגו דאי בעי מחיל דהוי מגו במקום חזקה דכל מה שת"י הוא שלו וכן הוא בתשובת רשב"א המובא בש"ך סי' מ"ז ובסי' צ"ט ס"ק וי"ו. והש"ך מפקפק שם בסברא זו כיון שאין השטר גופו ממון וכמו כן מדחה דבריהם בסי' מ"ז ס"ק וא"ו. ויעוין תו' יבמות קט"ז ע"א ד"ה אותיות נקנות:
+(שם ס"ק ח') וא"כ ביה"כ שחסר ט"ל ברכות כמו בשבת וגם סעודה א' נ"ב קשה לי דהא ביה"כ חסר ב' סעודו' דהא סעודה המפסקת שייך לעי"כ כמ"ש הוא בעצמו ומי שמפסיק תעניתו מבע"י חסר עוד ח' ברכות מסעודה א'. וסעודת מוצאי יה"כ שייך ליומא דבתרי' וצ"ע:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:3
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 46:3
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:3)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/46:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/46:3)
 
 
-**(סמ"ע ס"ק ב') וא"כ ה"ל כמגו במקום עדים כו'.**נ"ב יעוין לשון העיטור המובא בבעה"ת שער י"ג ח"ב דין ג' שלא כ' טעם זה אלא בדכתב בשטר מהימנא לי כבי תרי ואח"ז כ' שאפי' לא כ' כן ג"כ לא מהימן במגו כיון דטענה דידי' סותר' הודאה דידיה כו' ועוד דבשטר כזה מיזהר זהיר בי' ולא פרע עד דמהדר לי' שטרא. ובעה"ת חולק עליו מטעם דכ"ז שלא נתקיים השטר הוי כחספא בעלמא. וא"כ אמאי קא סמכת אלוה איהו אמר דפרוע הפה שאסר כו'. ובגד"ת העיר בזה. על הב"י:
+(שם ס"ק ט') מיהו בסנהדרין. נ"ב מיהו לא שבקינן מאי דמספקינן לן דלפי' ט"ז משמע אף שבירך שעשני ישראל צריך עוד לברך שלא עשני אשה ועבד אמנם אם בירך שלא עשני אשה שוב לא יברך עכו"ם ועבד כמ"ש המ"א דספק ברכות להקל ודלא כבאר היטב:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:4
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 46:4
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:4)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/46:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/46:4)
 
 
-**(סמ"ע ס"ק ז) והיינו דוקא כו'.**נ"ב יעוין בב"ש אה"ע סימן קמ"א ס"ק ל"ח:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:5)
-
-
-**(ש"ך ס"ק ו') כתב בסמ"ע ס"ק ו' כו'.**נ"ב באס"ז לב"ב ד' מ' בד"ה קיום שטרות בג' כתבו בשם עליות דרבינו יונה אף היכא דהן עצמן מכירין חתימת העדים אפ"ה בעינן תלתא חדא דלא פליגי רבנן. ועוד כו' דהא מפיהם ולא מפי כתבם בעינן יעו"ש. וטעם השני אינו לשיטת הריב"ש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:6)
-
-
-**(ש"ך סק"ט) וכ"כ הרשב"א בחידושיו פ"ק דגיטין כו'.**נ"ב וכן מוכח מדבריו בחידושי קידושין דף ס"ה ע"א ד"ה אמר רב ויעוין בלח"מ פ"ז מה' גירושין דין ב' שמקשה כקושית הש"ך על דברי הרמב"ם שם שמבואר מדבריו כדברי רבינו אביגדור ויעוין בב"ש אה"ע סי' תקמ"א ס"ק ע' שמוכיח מדברי הרמב"ם הנ"ל וממ"ש בפי"ב מה"ג ד"ג מדברי הטוש"ע אה"ע סי' קנ"ב סעיף י"ד שסוברים כדעת הרא"ש בהגהות מרדכי:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:7
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:7](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:7)
-
-
-**(ש"ך הנ"ל בסה"ד) והיינו הך דירושלמי דשלהי יבמות.**נ"ב יעוין אה"ע סי' מ"ז בב"ש ס"ק כ"ז וכ"ט:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:8
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:8](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:8)
-
-
-**(ש"ך ס"ק יוד) מטעמא שכ' הרשב"א בתשובה כו'.**נ"ב ובחידושיו לב"ד דף קי"ב ע"ב ויעוי"ש באס"ז בשם הרמ"ה דהיכ' שהעדים בעצמן מעידים על כתב ידן דאמרינן על מנה שבשטר הן מעידין צ"ל בפני ב"ד:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:9
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:9](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:9)
-
-
-**(נה"מ ה') ולא נודעו העדים כלל.**נ"ב הב"ש שם מביא עוד ראיה מדברי הרמב"ם פרק י"ב מהלכות גירושין דין ג' ומדברי הטוש"ע אה"ע סימן קנ"ב ס"י ושם לא נרמז דמיירי בלא נודעו העדים כלל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:10
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:10](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:10)
-
-
-**(נה"מ סק"ו) אף דמ"מ יתחייב שבועה כו'.**נ"ב קשה להבין מה"ת לא יחוש הא לא יהיה בידו לפטור א"ע כ"א בשבועת שקר. אמנם באמת לא ברירא לי היכא שהלוה טוען מזויף על שטר שליכא עליו כלל קיום וטוען שאינו חייב כלל להתובע על שטר זה אם צריך לישבע בפירוש שהשטר מזויף די"ל דכיון דשטרא שאינו מקוים כחספא בעלמא הוא אין עליו חיוב שבועה רק שאינו חייב כלל להתובע:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:11
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:11](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:11)
-
-
-**(נה"מ ס"ק ז') אלמא דדבר התלוי בטביעת עין.**נ"ב משם ליכא למשמע רק דבדבר שא"צ לעדות כי דבר הנראה הוא וידוע לכל לא שייך הכחשה בב' עדים משא"כ בכה"ג שלצורך הקיום צריכין לגבות עדות ומה לי תרי ומה לי ארבעה. כיון דשם עדות עליהם לא עדיפי מב' עדים שמכחישים אותם דתרי עדים כמאה עדים וכן מורה לשון מהרי"ק בשורש קע"א המובא בש"ך לקמן בסי' זה ס"ק ס"ז דעיקר הסברא היכא שא"צ לעדות הוא גילוי מילתא וידוע לכל ולא מדחינן מפני תרי המכחישים:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:12
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:12](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:12)
-
-
-**(ש"ך ס"ק מ"ז) בסה"ד והוא פשוט.**נ"ב יעויין במרדכי ובהג"א ר"פ האשה שנתארמלה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:13
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:13](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:13)
-
-
-**(ש"ך ק"ב) וצ"ל לדעת הרא"ש.**נ"ב דע דבכל דברי הרא"ש בזה לא נזכר כלל דמיירי מפסול גזלנותא ואפשר גם הרא"ש היה מפרש כהתוספות בב"ק דמיירי מפסול קורבה וממילא מ"ש התוספות בכתובות שלא מיירי כשאומרים עדיין פסולים כו' קאי אפסולי קורבה שבזה יש חילוק בין כשאומרים שהיו קרובי' ועכשיו המה כשרי' ובין כשאומרי' שעדיין הם קרובים וע"ז חולק הרא"ש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:14
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:14](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:14)
-
-
-**(נה"מ כ"ד) האומר תנאי לא מהימן.**נ"ב לפ"ד לא א"ש ל' הטור שכ' והאי דקאמר תנאי הו"ל חד ואין דבריו של אחד במקום שנים:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:15
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:15](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:15)
-
-
-**(סמ"ע ס"ק ק"ד) צ"ע הא פסק המחבר כו'.**נ"ב הכא אומרי' העדים שהתנאי הי' שיעשה המלוה איזה דבר ואם לא יעשה אין התחלות חיוב על הלוה ושם בסימן פ"ב מבואר שהחיוב הי' ברור רק שהי' תנאי שאם הלוה יעשה מה שקיבל ע"ע לעשות יחשב לי קיום התנאי כפרעון החוב ומה לי אם העידו העדים על פרעון או על תנאי שחשוב כפרעון ואין זה בכלל חוזר ומגיד משא"כ כשהחיוב שבשטר הי' מוטל עד שיקיים המלוה כפי התנאי ובלעדי קיומו לא הי' חיוב. שוב מצאתי בתומים שנחית לחלק כנ"ל אבל לא הסביר להטעם באר היטב כמ"ש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:16
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:16](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:16)
-
-
-**(סמ"ע ק"ד) לסוף הג"ה (ד"ה צ"ע)**והוא מדחה חילוק מסתימת ל' הש"ע בסי' כ"ט אבל באמת פשוט לו' דשאני התם שבעת עדותם תחלה בע"פ בב"ד לא הזכירו מהתנאי שלפ"ד עתה כבר ידעו אז מהתנאי ולמה כבשו מהלעיד אז בפני ב"ד כל מה שידעו מלהעיד בענין זה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 46:17
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:17](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:17)
-
-
-**(נה"מ כ"ו) בד"ה ולפ"ז בתנאי כו'.**נ"ב י"ל דשאני תנאי כיון שאפשר לכתוב התנאי בגוף שטר הלואה וכן ראוי כדי שלא יהיה ביד המלוה שטר סתם בלא תנאי ע"כ אין להעדים לכתוב התנאי בשטר מיוחד ולא ניתן לכתוב כה"ג:
+(שם) דמותר לומר פסוקים. כ"ב כגון שמע ובשכמל"ו ובעת ההיא:
 
 
 
 ## Siman 47
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 47:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 47:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/47:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/47:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/47:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/47:1)
 
 
-**(נה"מ ב') ממילא אין רוצה לישבע שחייב לו.**נ"ב לא ברירא לי שיהי' מהצורך לבאר בשבועתו שחייב לו על שטר זה דלכאור' די כשנשבע שלא נפרע:
+(מ"א סק"ה) מפסיק באמצע הברכה לדברי האומרים שהוא ברכה בפני עצמה אעפ"י שאמרו עם ו' אין בכך כלום עכ"ל ב"י כצ"ל:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 47:2
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/47:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/47:2)
+## Siman 51
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 51:1
 
-**(ש"ך ד') אינו כלום והשטר בתקפו כו'.**נ"ב יעוין לקמן בסי' צ"ב ש"ך ס"ק י"ד:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/51:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/51:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 47:3
+(בש"ע ס"ב.) עונה אחריו אמן. נ"ב ולא הוי הפסק בין הברכה לדבר דשאני הכא דפסי' דזמר' נינהו ואמן שבח הוא וכעין זמרה ולא הוי הפסק ב"י:
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/47:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/47:3)
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 51:2
 
-**(נה"מ סק"ב) דאלת"ה בע"א כו'.**נ"ב הכא אם עדותו שקר הוא מעיד לעצמו שיושאר החוב שלו ולא יגבהו הבע"ח שלו ובכה"ג הוי כספק אם הוא עד או בע"ד דאם אומר שקר אין עליו שם עד משקר רק בע"ד:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/51:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/51:2)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 47:4
+(במ"א סק"א) בגליון הרי"ד נ"ב צ"ע בפנים:
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/47:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/47:4)
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 51:3
 
-**(נה"מ סק"ג) חזקת ממון להאומר כו'.**נ"ב צ"ע מה לי חזקה של האומר או של הלוה שיש לו חזקה ומסייע ליה המגו של המחזיק השטר שאומר שנפרע:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/51:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/51:3)
 
 
+(מ"א סק"א) לו' אמת ויציב דאמירת י"מ הוא דאורייתא כנ"ל:
 
-## Siman 48
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 48:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 51:4
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/48:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/48:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/51:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/51:4)
 
 
-**(ש"ך ב') והוא פשוט ודלא כנראה כו'.**נ"ב יעוין תשוב' מיוחסת סי' כ"ב:
+(במ"א סק"ג) וא"כ דבר ברור שהירוש' מבעי' ליה. נ"ב זה ליתא דאם כדבריו אמאי לא פשיט רב ירמיה מהך ברייתא דהתם דאם יושב במגדל מסתמא גבוה יו"ד ודומה לבית וקושייתו דה"ל למבעי' כשלבש בטלית או חלוק זה אינו דבכה"ג יכול לחבק גופו בזרועותיו דדיינין לי כהפסק' ודו"ק:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 48:2
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 51:5
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/48:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/48:2)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/51:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/51:5)
 
 
-**(נה"מ ב') דבריו כהוגן.**נ"ב ולפמ"ש התו' במס' גיטין דף ד' ע"א ד"ה מודה ר"א כו' גם בכה"ג יש לפסול דאתי למסמך בעיקר החוב לחייב את הלוה כשיכפור ע"י חתימת העדים בשטר זה שמעידין עליו שלוה והרי החוב שהי' עדותן עליו בשטר זה כבר נפרע ואף שלוה אח"כ מ"מ חתימתן של אותן העדי' לא הי' על הלוא' שני' רק שמחדש נעשו אח"כ עדים בהלוא' שני' והי' לפניהם מסיר' השטר והב"ד שיפסקו עפ"י חתימ' העדים שלא כדת יעשו כי בחתימתן על שטר זה אין עליהם שם עדים על הלוא' שניה:
-
-
-
-## Siman 49
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 49:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/49:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/49:1)
-
-
-**(נה"מ א) ועוד דאם המלו' הי' רוצ'.**נ"ב י"ל היכא שמוסר השובר ליד הלו' של השני ירא הלו' לפטור א"ע בו מיב"ש השני כי ירא שזיופו יהי' עומד להתברר ע"י עידי השובר שיודעי' שיב"ש אחר מסרו לו אבל היכא שמערי' בערמ' לאיש אחר ואח"כ ימסור ליד הלוה של היב"ש השני שפיר יש לחוש כשיתבע יב"ש אחר יאמר הלו' שמידו של זה יב"ש בא לידו השובר הזה ולא יהי' נתפס כזייפן אף כשיעידו העדי' שיב"ש הראשון מסר לפניה' שובר זה לאיש אחר כי הלוה של יב"ש השני יטעון שא"י מאומה מזיוף זה ויתלה הזיוף במלוה שלו שהטעוהו בשובר זה שבא לידו מיב"ש הראשון והי' זה לקנוניא בין יב"ש המלוה שלו בין יב"ש הראשון כדי להטעותו שיפרע על סמך שובר זה וכיון שמסר לו המלוה שלו השובר פרע לו החוב ואף אם לא יאמינו דבריו לפטור א"ע מתביעת יב"ש השני עכ"פ לא יהי' נתפס לשקרן וזייפן משא"כ כשהעדים רואים מסירת השובר לידו מיד יב"ש הראשון דבכה"ג אם יאמר ששובר זה בא לידו ממלוה שלו יב"ש השני כחשו על פיו יענו כי יעידו העדים אשר בעיניהם ראו כנ"ל שקיבל השובר מיב"ש אחר:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 49:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/49:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/49:2)
-
-
-**(נה"מ כ"א) בסה"ד ונראה טעמו כו'.**אין זה נכון להעלות בל' הש"ך והש"ך בעצמו ביאר להדיא בספרו תקפו כהן טעמו בזה דמצד ממ"נ הבא מתרי גברי אין לגבות מנכסים ושפיר הקשה עליו בתומים:
-
-
-
-## Siman 50
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 50:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/50:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/50:1)
-
-
-**(ש"ך סק"ז) נשאר בידו כח למחול השטר.**נ"ב אבל בממרנות שלנו אינם יכולים למחול:
-
-
-
-## Siman 54
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 54:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/54:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/54:1)
-
-
-**(ש"ך סק"ד) דאל"כ הא דאמרי' כו'.**נ"ב י"ל דהתם אינו שוה אלא להמפקיד אבל לא להנפקד אבל לגבי שטר שנותן המלוה שובר כשכבר נתן השובר ומוציא אח"כ השטר יכול לומר להלוה שרוצה סך מה בעד השטר שבידו וזה מדויק במ"ש המ"מ אפי' אחר שכ' שובר יתן לו הלוה יותר מפרוטה כו' וא"כ הוי כמו לגבי המלוה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 54:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/54:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/54:2)
-
-
-**(רמ"א ס"ג) וכ"ש אם שטרו בידו.**נ"ב צ"ע בתוס' ב"מ דף י"ז ע"ב סד"ה שלא אמר כלום שוב ראיתי שהפ"י התעורר ע"ז:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 54:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/54:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/54:3)
-
-
-**(ש"ך סק"ה) תשו' רשב"א שם.**נ"ב ברשב"א מבואר בזה"ל וא"צ כו' ליד הב"ד שלא נתכוין זה מתחלה שיפרענו וישאר השטר ביד המלוה כו' יעו"ש. וצ"ע על הש"ך דמציין דינו של הרשב"א כאן דמיירי דהמלוה רוצה להחזיר השטר אחר הפרעון בכה"ג אפשר יכולין לכוף שישלם הלוה המעות ליד ב"ד עד שיחזיר המלו' השטר בו ביום וק"ל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 54:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/54:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/54:4)
-
-
-**(נה"מ ב') כיון שהוא ש"פ.**נ"ב כיון שלהמלוה אינו ש"פ כיון שנותן שובר ואין על דעתו לעשות עול ללוה לתבוע ממנו כשיאבד שוברו לא שייך שמא עיניו נתן בו ואפש' הוצאת כתיבת השובר עולה יותר מאשר יהי' לו להשיג מהלוה בעד השטר אחרי שיתן שובר ללוה:
-
-
-
-## Siman 55
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 55:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/55:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/55:1)
-
-
-**(רמ"א ס"א) השליש פטור כו'.**נ"ב בתשו' רשב"א במעש' שנפרע מקצת חוב והושלש שטר והחזיר השליש השטר להמלו' כו' יע"ש וי"ל דדוקא בכה"ג פטור השליש דהחזרתו להמלוה לא היה על דעתו שיתבע המלוה ויגבה יותר ממה שמגיע לו ע"פ אותו שטר וא"כ ל"ק ע"ז מדין עדים שחתמו שקר:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 55:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/55:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/55:2)
-
-
-**(נה"מ ב') ומזיקין אותו תיכף.**נ"ב אין בזה כדי נ"ט למה חייבין העדים לשלם הכל גם מניעות מכירת נכסים אינו רק גרמא:
-
-
-
-## Siman 56
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 56:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/56:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/56:1)
-
-
-**(ש"ך ס"ק ה') אבל באמת דין זה תמוה בעיני.**נ"ב יעוין בחדושי אס"ז לב"מ דף ל"ז ד"ה שנים שהפקידו אצל א' כו' ותירץ הרמב"ן כו' פי' לפירושו כו' גם יעוין לקמן סי' רכ"ב בש"ך סק"ב:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 56:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/56:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/56:2)
-
-
-**(ש"ך הנ"ל) ד"ה ולמדנו מתשובת כו' ואפילו נתנו כבר כו')**נ"ב צ"ע די"ל דשאני במעשה שבתשו' הרא"ש ששם הלוה הוא כטוען א"י אם מחלת לי דהוי כא"י אם פרעתיך ע"כ מחויב לשלם אבל כשמקבל אדם כלים מהמביאו ואומר לו שפלוני שלח לו במתנה כשז' בא ומכחיש הוי האיש שהשיג מהמבי' כטוען איני יודע אם ??נראה שחסר??
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 56:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/56:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/56:3)
-
-
-**(נה"מ י"ח) יש לו מגו דשליש אני כו'.**נ"ב י"ל דמי שנתמנה לשליש כשר לעדות בזה והיה בידו להעיד שהשליח הזה לא היה שליש דהא הביא לידו המשכון או השטר דרך שליחות ואם הי' מקבל ממנו היה הוא השליש וכשיטעון השליח שהוא נעשה מתחלה שליש בזה יהיה מוכחש ויצטרך לישבע להכחיש את העד ע"כ לא הוי מגו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 56:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/56:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/56:4)
-
-
-**(נה"מ הנ"ל) על תנאי כך וכך כו'.**נ"ב צ"ע כיון שיודע השליש שקיים הלוה התנאי הרי השטר כפרוע ובידו שלא להחזיר ליד המלוה כ"א למסור להלוה וכמו כן היכא שהיה על המלוה לקיים דבר וכשלא יקיים יהיה השטר בטל וידוע שעבר המלוה על התנאי כדאיתא בסמ"ע:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 56:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/56:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/56:5)
-
-
-**(נה"מ הנ"ל) היו כמונח ברשות ראובן.**נ"ב צ"ע כיון שלפ"ד הנפקד אינו של המפקיד ובגזל אתיא לידיה מה"ת יהיה כמונח ברשות המפקיד שהוא הגזלן ואדרבא על הנפקד למסור ליד הנגזל כדי לקיים מצות השבה כיון שיודע בעצמו שהגזלן בעצמו לא ישיב ולדעתי דין זה אתיא בק"ו מדין שכתב הרא"ש בפשיטות בתשובה כלל ס"ח שמובא בב"י סוף סי' רנ"ה:
-
-
-
-## Siman 58
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 58:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/58:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/58:1)
-
-
-**(ש"ך ס"ק ד') מתשובת הרמב"ן שבבעה"ת.**נ"ב שער י"ט ח"א ד"ג:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 58:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/58:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/58:2)
-
-
-**(ש"ך סק"ז) ונלפע"ד דה"ק כו'.**נ"ב יעוין מ"ש המרדכי ר"פ הגוזל בתרא דף ק"א בד"ה נשאל רבינו מאיר על ראובן שהפקיד כו' למה שנסתפקתי משום דכיון ששמעון חייב באחריות כו' יכול לומר של שמעון אני תופס כו':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 58:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/58:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/58:3)
-
-
-**(נה"מ ס"ק ד') לכשתגנב ותשלימני תהי' פרתי קנויה לך.**נ"ב כאן לא נגנב רק השליח הוי כמאבד בידים. וכן מורה לשון הרא"ש בתשו' כי פשע בו והשליכו לאיבוד כו' יעו"ש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 58:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/58:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/58:4)
-
-
-**(ש"ך ס"ק כ"ג) י"ל דהיינו דוקא בעלמא כו'.**נ"ב יעוין מ"ש לקמן סי' רצ"ו ס"ק ג' בשם בעל המאור ומ"ש שם הש"ך ולא אמרי' משואיל"מ הוא ג"כ בבעה"מ שם:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 58:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/58:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/58:5)
-
-
-**(נה"מ ס"ק י"ד) ולפ"ז ל"ק כו' דשם מיירי בלא עדים.**נ"ב יעוין בתשו' הרא"ש שמפורש להדיא שהיה הפרעון בעדים אבל בלא"ה אין מקום לקושי' הרא"ש דהא טעמא של מהרי"ק הוא משום אומדנא יעו"ש ובמעש' דהרא"ש לא הי' כלל אומדנא דהתובע בהרשאת בתו טען אמת שהגיע לידי מעזבון חמיו סך מסוים אמנם היה לו חוב לגבות מעזבונו ועשה חשבון כולל עם האפטרופס ונותן לו מהממון שהגיע לידו כפי שיעור חובו המותר רע"ו זהובים נחשב לפרעון על חוב אשתו ובכה"ג אין כלל מקום אומדנא לומר כיון שהסך רע"ו זהובים נחשב על אשתו כמו כן גם שאר הסך הי' על זה ולא על החוב של בעלה:
-
-
-
-## Siman 59
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 59:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/59:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/59:1)
-
-
-**(נ"ט נה"מ ס"ק ב') והב"ד פסקו להחזיר השטר כו'.**נ"ב לכאורה מה שפוסק בעה"ת שאם הלוה תובע מהמלוה שיחזיר לו שטרו צריך להחזיר צ"ע דהא לענין חיוב החזרת השטר אף דהלוה טוען ברי והמלוה שמא הרי השמא של המלוה היא כא"י אם נתחייבתי דאם לא נפרע אין עליו חיוב החזרת השטר ואין לומר דהוי בכלל אל תשכן באהלך עולה כיון שא"א לגבות בהאי שטרא דשמא יפול קמי יתמי ויגבו בשטר זה דא"כ אף כשאין הלוה מתעורר לתבוע החזרת השטר מחייב בהחזר' כמ"ש הש"ך לקמן סי' ס"א ס"ק ט"ז ולמה לא יהי' כאן על הב"ד לומר להמלוה שלא ישכן באהלו עולה ויחזיר ואפשר דהטעם דהוי כזה נהנה וזה לא חסר דכופין על מדת סדום וכיון שכן אף כשכבר פסקו הבית דין שיחזיר את השטר אינו כקם דינא להאמין בהחלט דברי הלוה דהא באמת אי אפשר להאמין ברי של הלוה להוציא מהמלוה אף שטוען שמא אלא כיון שעכ"פ אין לו לגבות בהאי שטרא עליו להחזיר מפאת טעם הראשון או השני הנ"ל וא"כ אין לדמות כה"ג לדינו של מהרש"ל בטוען א"י אם פרעתי ונתחייב בב"ד לשלם הן אמת דלשיטת הפוסקים דהשטר שביד המלוה אינו אלא כמשכון ביד המלוה ועיקר שייך ללוה אף קודם פרעון החוב לא צריכין להטעמים הנ"ל כי דמי ממש לדין המוזכר בסי' ע"ב סעיף י"ד גבי משכון כשהמלוה טוען א"י צריך להחזיר המשכון דאין אדם מוציא מאחר בטענת ספק והוא מתשובת הרשב"א סי' אלף מ"א ובסי' תתקע"ז הוסיף עוד בזה"ל וכן הדין גבי שטר שצריך להחזיר לו שטרו והרשב"א לשיטתי' שכ' להדיא בחדושיו לכתובות דף פ"ה דגופו של שטר של הלוה הוא ואינו אלא משכון ביד המלוה כו' יעו"ש שדבריו נראים כסותרים זא"ז כמדומה לי שהחידושים לכתובות אף שמיוחסים להרשב"א אינם כן כ"א להרמב"ן אמנם לפ"ד המחבר הזה והקצה"ח בסי' ס"ו דהשטר ביד המלוה הוי כמתנה ע"מ להחזיר כשפרע לו הלוה החוב י"ל כדברי הראשונים באם המלוה מסופק אם כבר נפרע אין לחייבו בשורת הדין להחזיר השטר. אמנם יסודו של הקצה"ח מחמת דבעי' שטר מקנה ובחידושי הרשב"א או רמב"ן הנ"ל מזכיר מזה ועכ"ז כ' דאין השטר אלא משכון. ויעוין מ"ש המחבר מזה לקמן סי' ס"ו ס"ק ל"א. ומ"ש הקצה"ח בכוונת הרשב"א הנ"ל הוא זר ודוחק דהרי מדברי הרשב"א בסי' תתקע"ז נראה שמדמה הרשב"א דין נייר השטר למשכון:
-
-
-
-## Siman 60
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 60:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/60:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/60:1)
-
-
-**(מחבר ס"ק א') דלא שייך בשטרות תקנת השוק דלא שכיח.**נ"ב יעוין לעיל סימן נ' בש"ך ס"ק ז' דבממרנות שכיח טובא שקונין זה מזה ושייך בהו תקנת השוק:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 60:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/60:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/60:2)
-
-
-**(ש"ך ח') בסה"ד כ"ש לענין בע"ח מאוחר שקדם וגבה.**נ"ב צ"ע מה דעתו באם לא הגבהו הלוה רק הבע"ח בעצמו קדם ותפס:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 60:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/60:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/60:3)
-
-
-**(נה"מ ס"ק יא) מטעם זה כתב הבעה"ת בשער מ"ז.**נ"ב ליתא שם בבעה"ת ועיקר כוונת הבעה"ת להוכיח דהמעות אינו פקדון רק מלוה דלאפקינהו יהבינהו ניהלו ודמי מקח נינהו היכא דחזר הגזלן ולקח מבעלים הראשונים ויעו"ש שכ' בסוף דבריו והיכא דאמר ללוקח תא שקול זוזך כו' אית לי לקבולי כו' יעו"ש שנרא' לכאורה שזה סתירה למ"ש תחלה ועכ"פ אין כוונת הבעה"ת שיהיה שם מכירה וקנין מגוף הקרקע מצד הקניה מהגזלן:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 60:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/60:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/60:4)
-
-
-**(נה"מ ס"ק י"ד) דהכא מיירי שאין המטבע.**נ"ב כך ל' הש"ך מה שא"כ הכא שאין המטבע בעין עכ"ל ולכאורה תמוה מאד מאי פסיקא להש"ך לומר בפשיטות דהכא אין המטבע בעין. וכך הו"ל לומר להש"ך דהכא מיירי שאין המטבע בעין ע"כ נ"ל דכוונת הש"ך דבהקנאת מאה זהובים אף אם היה המטבעות בעין ונקנו להמקבל מתנה מ"מ כיון שכתוב בשטר. משעבדת לו כל נכסי לגבותם מהם נראה שהמקבל מתנה השאיר הק' זהובים ביד הנותן להוציאם ועליו יהיה לשלם בעת שיתבע בעהש"ט ולזה שעבד לו הנכסים על גביי' חוב זה. וא"כ אף כשנמצא עתה ביד הנותן מאה זהובים אין לנו לדון לחייב הנותן ליתן לו אותן מאה זהובים דהא מה שהקנה לו כבר זקפה עליו במלוה ובידו לסלקו אף בשוה כסף וכיון שאין לדון על גוף המטבע הנמצא עתה לא אמרינן כאן נמצא לענין קיום התחלות ההקנא' משא"כ לקמן סי' קי"ב ור"נ שהדין על הנכסים עצמם שנמצאים כעת ואי אמרינן כאן נמצא כו' המה עצמן שייכים להמקבל מתנה ואף אם הש"ך לא נתכוון לזה יש לענ"ד מקום לו' סברא זו לחלק בין הך דהכא להך דבסימן קי"ב ור"נ וקצת און לדברי ממ"ש מהרי"ל בתשו' סי' קי"ב בדיני חזקה בד"ה ועוד צ"ע אם מהני חזקה דהך חתיכה לאידך כו' יעו"ש. ובלא"ה אם נשאר המאה זהובים ת"י המקבל להוציאם בהוצאה ודאי תו לא שייך לו' כאן נמצא כאן היה דהא המאה זהובים שנקנו אף שהיו אז בעין מ"מ נשאר ברשות המקבל להוציאם ולשלם אחרים תחתיהם:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 60:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/60:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/60:5)
-
-
-**(נה"מ ס"ק י"ט) בחידושים. דמ"מ נאמן במגו.**נ"ב צ"ע דאם יטענו נאנסו היה מחויב שבוע' וכשטוען שלא היה לו אז המעות אם אין בעהש"ט מכחישו בברי א"צ לישבע וליכא אלא חרם סתם:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 60:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/60:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/60:6)
-
-
-**(מחבר סעיף ט) שטר שהי' כתוב כו'.**נ"ב בתשובת הרא"ש מבואר שהשאל' הי' שראובן טען תחלה כיון שכתוב על שמו שלו הם ועוד אמר שהקהל נתנו שטר זה לגבות ממנו מעות שהיה לו אצל קהל. והשיב הרא"ש על ראשון ראשון ועל אחרון אחרון בטענתו הראשונ' דשלו הם אינו נאמן כיון שכתוב בשטר שהוא מחכירות הקהל וגם המנהג לכתוב חכירות הקהל על שם היחיד ע"כ לאו כל כמיני' לומר כל המעות שלו הם. וטענתו השני' שהקהל נתנו שטר זה לגבות ממנו מעות שהי' לו אצל הקהל. זו אינה טענה כי הי' צריך כתיב' ומסיר' כו' יעו"ש ובש"ע כאן לא מיירי רק מטענ' השני' שאו' ששלו הם מחמת שהקהל נתנו לו שטר זה על המעות שהי' לו אצל הקהל ולכך לא הוצרך המחבר להזכיר הטעם הראשון שברא"ש דהא הוא עצמו מודה שהשטר היה שייך להקהל רק שנתנו לו שטר זה שיגבה לעצמו המעות על חובו. וצע"ג על הסמ"ע והש"ך שהקשו אמאי אינו נאמן לומר שהמעות שלו הם ושלא להשביע כתב השטר על שם הקהל למה העלימו עיניהם מלשון הש"ע שמורה להדיא שהוא בעצמו מודה שהשטר הי' של הקהל רק שנתנו לו על חובו ואין רמז בש"ע מטענ' הראשונה המוזכר בתשובת הרא"ש שטען תחלה ששלו הם ולסתור טענה זו הוצרך הרא"ש לדבריו הראשונים שם כיון שמנהג הקהל הוא כו':
-
-
-
-## Siman 61
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 61:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/61:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/61:1)
-
-
-**(נה"מ ס"ק ג') ולכאורה אין לו הבנה.**נ"ב קושיות מהרי"ט נכונים לפי דעת הרא"ש שמביא ראיה משאול והיה האיש אשר יכנו הרי שדעת הרא"ש דאף היכא שהשעבוד אינו אלא לאחד מהני:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 61:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/61:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/61:2)
-
-
-**(נה"מ ס"ק ה') ושם אפי' בע"פ מיירי.** נ"ב וצ"ע דהא מה שמועיל שיעבוד בע"פ הוא כשקיבל מעות ומשעבד עצמו בע"פ להיות משועבד להמלוה ולכל דאתי מחמתי'. ובכה"ג חל השיעבוד מחמת המעות שקיבל ע"ת שיהי' לבעל המעות ולכל מאן דאתי מחמתי' משועבד ודין זה שכ' כאן בש"ע שכ' בשטר שנתחייב לכל מי שמוציאו משכחת אף היכא שלא קיבל כלל מעות משום אדם ונתחייב בדבר שאינו חייב כיון שהחיוב זה נעשה ע"י שטר לבד צריכים לומר דהראשון שזוכה בשטר זה נעש' שלוחו של כל המוציאו. ומדברי תשוב' הרא"ש שכתב על דין זה בזה"ל ואע"פ שהעדים שזכו בשטר זה בשביל זה המוציא כו' לא הכירוהו כו' אעפי"כ מועיל הקנין והזכות שזכו בשבילו כדאמרי' בגיטין כו' נעשה כאומר משתעבדנ' לך ולכל מאן דאתי מחמתך עכ"ל. מבואר להדיא שלא כדברי המחבר כאן. ונשמע עוד מדבריו שם דאף היכא שהלוה קבל מעות והמלו' לא רצה להלות לו עד שישעבד עצמו לכל מוציא שטר עכ"ז לולא דאמרינן דעבחז"ל לכל המוציאו לא היה זכות להמוציא:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 61:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/61:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/61:3)
-
-
-**(נה"מ ו') דאמר ארי ארביעת.** נ"ב צ"ע דאם עבר הזמ"פ מה"ת לא יהיה ביד המלוה למכור השט"ח לעצמו וא"כ יחשב לאיסור הנכתב בשטר בין יהודים בין עכו"ם דדעת המלוה שיהיה בידו למסרו לעכו"ם בלי הרשאה כאשר יעבור הזמ"פ והלוה לא ירצה לשלם:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 61:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/61:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/61:4)
-
-
-**(ש"ך ס"ק י"ג) וגדול' מזו נראה.**נ"ב כן מבואר בתשובת ריב"ש בסי' ר"י שהובא בסעי' ב' גבי טופס. וכיון שמבואר בכתב ביאור ומה שהודה הוי רק טופס. ובאמת מדברי המחבר בסעיף זה ומדברי תשובת הרא"ש משמע בהדיא דהוי עדות מעלי' נגד טענות להד"מ. ומאד נפלאים דברי הש"ך בפירושו על דברי הרא"ש במה שמסיים ולענין זה הוי עדות מעלי'. וכבר עמדו ע"ז האחרונים ולענ"ד פשוט עפ"י המבואר בחידושי הר"ן פ' ז"ב דלכך בהוד' בקרקעות כותבין העדים אע"פ שלא אמר כתבו ולא חשוב מפי כתבם משום דאמדינין לדעתי' דמודה דניחא לי' שנכתב כיון שאין לו פסידא וגרעון בזה לזאת הוי כאלו צוה לכתוב א"כ גם כאן כיון דהעדים יודעי' שהודה הוי לענין זה כאלו אמרו כתבו נגד טענות להד"מ אבל לענין גביה משתעבדי בודאי לא ניחא לי' אף בשעת הודאתו והוי מפי כתבם דנגד זה צריך לומר כתבו ומדויק דברי המחבר הלקוחי' מתשובת הרא"ש כיון שלא כתבו העדים רק זכרנו. ר"ל וכתיבה זו הי' ניחא לבעל דבר בעת ההודא' והוי כאומר כתבו. ולזה מדויק בתשובת הרא"ש ואין קפידא יש בכתיבה זו כו' ולא כונו בכתיב' אלא לזכרון דברים כו' ולענין זה הוי עדות מעלי' לקיים מה שהוד' בפניהם עכ"ל עיקר יסודו של הרא"ש כיון שלא הי' להמודה להקפיד על הכתיב' זו עשו העדים כדת במה שכתבו אף שלא אמר כתבו דהוי כמוד' בקרקעות דכותבין דמועיל אף שמכחיש אח"כ כסברת הר:
-
-
-
-## Siman 62
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 62:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/62:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/62:1)
-
-
-**(ש"ך ס"ק ואו) והניח בקושיא ולא דק.**נ"ב יעוין בא"ע סימן פ"ה בב"ש ס"ק למ"ד:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 62:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/62:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/62:2)
-
-
-**(ש"ך ס"ק י') אפילו אם יש לה מגו.**נ"ב יעוין סימן ק"ח סעיף ח':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 62:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/62:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/62:3)
-
-
-**(ש"ך ס"ק כא) בעושר לאחר מותו.**נ"ב איני מבין וכי מיירי בירו' שהאריס הגיד קודם מותו שאיני שלו זכי בשביל ששתק כמו כן יש ריעותא במה ששתק בעל האריס קודם מותו ולא הודיע לבניו שהפקיד ביד אחר על ידי אריסו ליטרא זהב:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 62:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/62:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/62:4)
-
-
-**(ש"ך ס"ק ב') היה בחזק' כשרות.**נ"ב אבל לולא סברא זו היה לחוש שמא תחלה זייף בעצמו חתימת עדי' וקיומא ואחר כך השתדל לפתות אנשי' שיחתמו שטרו שזה טוב יותר משטר שעצמו החתימה מזויף:
-
-
-
-## Siman 63
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 63:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/63:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/63:1)
-
-
-**(נה"מ ס"ק א') אבל הסמ"ע.**נ"ב אף לדסמ"ע אינו מועיל כ"א כשאחרים מעידים שראו שחתמו שטר זה כמ"ש להדיא בס"ק ו' ובפרישה וכן הוא להדיא בב"ח:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 63:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/63:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/63:2)
-
-
-**(ש"ך ס"ק ה) בסה"ד. שדעתו היה אכל אדם.**נ"ב צ"ע מל' הרא"ש שמסיים ותלינן שזייף שטר אי לא ידענא הי ניהו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 63:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/63:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/63:3)
-
-
-**(נה"מ ס"ק ב') אבל בדאיכא סהדי על חזקת.**נ"ב לפענ"ד נראה דל"ד דהא כל חוב עומד לפרעון ולא שייך חזקה שבודאי עדיין השטר הראשון ביד המלוה:
-
-
-
-## Siman 64
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 64:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/64:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/64:1)
-
-
-**(נה"מ ס"ק ב') בסה"ד וכיון ששיעבד לו מטלטלי.**נ"ב תמה אני הא אותן מטלטלין שגבו היורשים לא מחשבו כאלו היה ביד אביהם. דאין רמז דבר שהיה לאביהם על הלוה שיעבוד מטלטלין אג"ק והוי כמאן דזבין יתמי אותן המטלטלין. כן מבואר להמעיין בפרק כ"ש דף ל"א ע"א ובתוספת שם ד"ה משעבד כ' וכמ"ש הש"ך סי' פ"ה ס"ק כ"ג ויעו"ש בביאור המחבר הזה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 64:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/64:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/64:2)
-
-
-**(נה"מ ס"ק ג') ותפיסה לא מיקרי רק כשתבעו.**נ"ב הא דלא מיקרי תפיסה רק כשתובעו אינו רק נגד מי שמסר לו השטר בפקדון דכ"ז שאינו תובע חזרת פקדונו הוי כמונח ברשותו בכ"מ שהוא ואין על הנפקד שם תופס דידו ורשותו כידו ורשותו של המפקיד. אבל כשתובעו והלה סירב מלהחזיר מאז אינו כאלו עודנו מונח ברשות המפקיד לכך שמיה תפיס' וביותר מקרי תפיסה גבי לוה דלוה. דהא אותו לא הפקידו כלל ושם פקדון מחמת הלו' הראשון שהפקידו ג"כ כאלו אינו מעת תבע והלה סירב מליתן לו:
-
-
-
-## Siman 65
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 65:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/65:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/65:1)
-
-
-**(ש"ך ס"ק ג') ודמי למ"ש בעה"ת.**נ"ב י"ל דשאני הכא דהוי כמעיד בפי' שאין לגבות בשטר זה כיון שהי' בידו ואיני יודע באיזה אופן ובשגיא' מסרו ליד זה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 65:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/65:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/65:2)
-
-
-**(נה"מ סקט"ו) וא"כ שטר ההוא כחרס.**נ"ב המחבר השמיט כמה דברים וז"ל הריטב"א לבטל שליחותן ובין כך היה השטר חתום ביד הסופר ונמצא אותו שטר בטל כחרס הוי כנמחל שיעבודו ועכשיו הוא רוצה ללות באותו שטר שנמחל שיעבודו כו' יעו"ש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 65:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/65:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/65:3)
-
-
-**(נה"מ הנ"ל) ואינו שוה כסף.**נ"ב אכתי חיוב על העדים לשמרו שלא יאבד פן יבוא ליד מי שנזכר בו למלוה ויגבה בו שלא כדין וה"ז מכלל דיותר יש לאדם ליזהר שלא יגיע לאחר היזק בפשיעות שמירתו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 65:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/65:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/65:4)
-
-
-**(נה"מ סקי"ט) אייתי ראיה.**נ"ב א"צ לזה. ובפשיטות י"ל כיון שיצא הקול שהוחזר ללוה לא יהיה בידו במלוה לגבות בו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 65:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/65:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/65:5)
-
-
-**(נה"מ ס"ק כ"א) ונראה כוונתו.**נ"ב יעויין בדו"פ אה"ע סימן ק"י שלדעתו שם גם בשובר הנמצא על שטר הכתובה אף כשאין מחזירין להבעל אין לגבות ממנו חוב של הכתובה דהיא טוען פרעתי והיה לי שובר זה שנמצא אבל בחמ"ח וב"ס שם כתבו כיון דאיתרע בנפילה נשאר השטר כתובה בחזקתו לגבות מהבעל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 65:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/65:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/65:6)
-
-
-**(נה"מ ס"ק כה) הקשה כו'.**נ"ב ע' בתשובת הראב"ד שנחית לסברא זו ומדמה הוחזק בעדים להוחזק בב"ד:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 65:7
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/65:7](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/65:7)
-
-
-**(נה"מ הנ"ל) קודם שנרא' פסולו.**נ"ב יעוין ברמב"ם שכתב בזה"ל וגובין להם והרי הם בחזקתן ואין חוששין להם ע"כ. י"ל שסברתו שהיכא שבא השטר ליד המלוה מזכין אותו מצד חזקה קמייתא ולא מבטלינין השטר משום ספק פרעון. ולגבי גט ליכא כלל חזקה ואדרבה עד מסירת הגט היו הנכסים בחזקת הבעל:
-
-
-
-## Siman 66
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:1)
-
-
-**(ש"ך ס"ק א') דברי התוספות והר"ן והנ"י.**נ"ב בר"ן ובנ"י מבואר כדברי הש"ך. אבל בתוספת בשלשה מקומות שמציין הש"ך אין הכרע לדברי הע"ש והש"ך וי"ל דלפי האמת שמתנת שכ"מ הוא מדרבנן אינו יורש גמור רק כיורש בכ"ף הדמיון וכמ"ש הסמ"ק לקמן בסימן רנ"ג ס"ק מ"ד ורק מטעם דלא תטרוף דעת השכ"מ אלמוהו רבנן למתנתו שלא יהיה בכח היורש דאוריית' למחול:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:2)
-
-
-**(ש"ך הנ"ל) עשאוה כמתנה דאורייתא.**נ"ב לפ"ד הש"ך הי' לו להר"ן לומר עשאו כירושה דאוריית' גם כמאן דמטי לידיה דמי א"ו שכוונת הרי"ף דלפי האמת אינו יורש ממש רק כדי שלא תטרוף דעתו עליו עשאוהו כמתנה דאורייתא ושלא תקשה דהא ליכא שום גוונא שיהיה מתנה דאורייתא בשמת לכך הסביר ועשאוהו כאלו כבר הגיע המעות לידו דמקבל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:3)
-
-
-**(ש"ך ב') כתב הריטב"א כו'.**נ"ב יעוין בר"ן לנדרים דף כ"ט ע"ב ד"ה הכא שאני יעו"ש: (ש"ך ה') (")
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:4)
-
-
-**(ש"ך ב') דא"כ פשיטא שיש כו'.**נ"ב צ"ע דהא בדבר שאין הדעת טועה כה"ג ליכא דין אונאה וכן כתב בזה בביאור הריטב"א בחידושיו לקידושין דף מ"ז בזה"ל דמדין אונאה ליכא דהא היה יותר מכדי הדעת טועה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:5)
-
-
-**(נה"מ ס"ק ה') או שטעו וסברו.**נ"ב ז"א לפ"ד הריטב"א שמובא באס"ז לב"מ דף מ"ו מ"ש בד"ה מכאן היה נ' כו' בשם מורו ע"ש רבו הרמב"ן וכבר כתבתי בזה על הגליון בס' קצה"ח:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:6)
-
-
-**(נה"מ ס"ק ט"ו) ובזה נסתלק תמיהות הש"ך.**נ"ב לא אדע כוונתו דהא בתשו' הרא"ש כלל ע"ה סי' נ"ג מבואר להדיא שהשיעבוד שהי' ללו' על נכסי אחר שנשתעבד להמלו' שלו כיון ששעבד לו נכסיו ושטרות בכלל נכסי. והתם מיירי שכבר פרע הלוה השני החוב להאש' שקנתה השט"ח בכתיבה ומסירה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:7
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:7](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:7)
-
-
-**(ש"ך ס"ק ל"ו) ובזה נלפע"ד דל"ק מה שהקש' כו'.**נ"ב צ"ע דאמאי מחזירין השובר דהא אם יהיה ביד בעל השובר והלקוחות יבואו לגבות ממנה תפטור האש' א"ע בסיוע השובר שביד הבעל בטענות' שכבר נפרע' קודם שמכרה להם הכתובה וצ"ל שסובר הש"ך דיש קול למציאות השובר ושהוחזר ע"פ הודאת האשה יעוין ב"מ דף י"ט ע"א אייתי ראי' כו':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:8
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:8](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:8)
-
-
-**(ש"ך הנ"ל) וכן נרא' להדיא מדברי הנ"י. נ"ב לדעתי אין שום ראי' מלשון הנ"י:**
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:9
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:9](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:9)
-
-
-**(נה"מ ס"ק כג) הוי כמחל לו. השיעבוד ממילא.**נ"ב מדברי התוספת לא נשמע רק שהפקיעו השיעבוד במלו' ע"פ. אבל במלו' בשטר כיון דא"ל קלא וליכא פסידא דלקוחות קם דינא דשיעבודא דאורייתא. וכן מבואר מדברי התוספת מס' גיטין דף כ' ע"ב ד"ה וכותב ובחדושי הרמב"ן והרשב"א והר"ן שם. וצ"ע בל' רשב"ם בב"ב דף קע"ב ע"א ד"ה פסק דהשיעבוד היא מצד ההלוא' והשטר אינו אלא שטר ראי' ולשיטת הסוברים דמלוה ע"פ מוקדם קודם מגבי' מבנ"ח לשטר מאוחר גם במלו' ע"פ נשאר השיעבודא דאורייתא על בנ"ח. גם מדברי התוספת שם בב"מ ד"ה אין נשבעין נשמע דנשאר שד"א על בנ"ח ולכך הוצרכו לומר דדינו של ר' יוחנן בכופר ממון שיש עליו עדים מיירי דל"ל בנ"ח ממילא נראה דאף דהפקיעו השיעבוד לגבי הלקוחות אין מקום להפקעה זו רק במלוה ע"פ אבל היכא דאיכא קלא מצד השטר נשא' השיעבוד דאורייתא ומצד המלוה ולא מחמת השטר ולהסוברים דאף אי שד"א אין השיעבוד מה"ת רק על נכסים שיש להלוה בשעת הלואה ולא על דאקני משכחת שיהי' שטר הלוא' גם מדאוריי' שטר קנין כגון שהלוא' הי' בניסן וקנ' קרקעות באייר ובסיון נתן שטר חוב להמלו' שע"י השטר נשתעבדו הנכסים שקנ' אחר ההלוא' עד זמן כתיב' השטר:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:10
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:10](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:10)
-
-
-**(נה"מ ס"ק כ"ז) דהא ע"י פרעון בע"כ.**נ"ב אין לדבריו שחר דמה"ת יהי' ביד הלו' לכופו על קבלת הראשון היכא שמכר השטר ואומר לו שיפרע להלוקח:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:11
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:11](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:11)
-
-
-**(סמ"ע ס"ק נה) ואינו דומה למת הלו'.**נ"ב יעוין ל' הריטב"א לקידושין דף מ"ו ד"ה ואב"א:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:12
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:12](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:12)
-
-
-**(ש"ך ס"ק פא) בס' הזכו' דא"י למחול.**נ"ב יעוין מ"ש הרמב"ן בחידושיו במס' יבמות על דף מ"ה ע"ב בד"ה וקדם וטבל כו':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:13
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:13](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:13)
-
-
-**(נה"מ ס"ק לג) דהוא משום דאין העדים זוממין כו'.**נ"ב לא ידעתי הבין דהא מפורש בבריי' ואם מתה ירשנה בעלה והוי מצי להקשות בפשיטות אי ליתא לתקנות אושא אמאי ירשנה בעלה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:14
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:14](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:14)
-
-
-**(נה"מ הנ"ל) והנתבע מכחישין אהדדי.**נ"ב צ"ע דא"כ למה אמר אביי דאי ס"ד דבעל הוי לימרו לה עדים מאי אפסידך כו' הבעל הוי שקיל מינך ע"כ דהרי דכשבא הבעל להוציא ממנה שורת הדין דנילך בתר הודאה דידי' שאינה אשתו שאין לו זכות בטוה"נ שלה אשר לא הי' לעולם בידו א"ו י"ל י"ל דכיון קתני בבריי' והרי היא יושבת תחתיו ומשמשתו דמיירי שאף לפי דברי הבעל שגירשה חזר ונשאה וקודם הנשואין שנים סלקה מנכסי נצ"ב גם העדים מעידים כן אחרי שנזומו ומחייבין אותם לפי האומד כמבואר בבריי' וכיון שאף לפי טענתו של הבעל היא עתה אשתו יכול ליורשה גם היה יכול לשקול ממנה הטוה"נ אם היה הדין דטוה"נ של האשה להבעל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:15
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:15](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:15)
-
-
-**(מחבר סקל"א) לוקח שט"ח.**נ"ב צ"ע לי היכא שהלוקח קנה במעמד ג' ואח"כ חזר ומכרה למלוה שלא במעמ"ש אם יכול למחול לדעת הפוסקים דנקנה במעמ"ש הוי כאלו זקפה הלוה המלוה עליו להקונה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:16
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:16](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:16)
-
-
-**(ש"ך ס"ק ק"י) שמשמע כן כדבריהם בש"ס ספ"ק כו'.**נ"ב יעוין באס"ז במס' כתובות דף י"ט בד"ה וז"ל להרב רבינו יהוסף הלוי כו' דלפי דבריו שם אין לדינו של הרשב"א שם שום סתיר' מסוגי' דמצא שובר דשם אין חזק' לפנינו לסתור המגו מיחש הוא דחיישי' שמא מכרה כתובתה והשטר יוצא מת"י הלקוחות. גם לפי הסברא דכשמודה המלוה שהשטר אמנה אינו נאמן בחב לאחרים אף דיכול למחול מ"מ לא מאמינין לי' במיגו משום דעולה הי' והוא כמו אאמע"ר וא"ש דברי הרשב"א דכשאומר המוכר שקיבל הפרעון משוי נפשי' רשיעא דאם נפרע קודם שמכר השטר למה מכר ואי לאחר מכירה למה קיבל דמי הפרעון על החוב שמכר לאחר אבל במצא שובר מחזירין שבאמת לא מכרה הכתובה לאחר דאם מכרה ובאה לעשות קנוניא ובאה הלא טוב היה יותר לפניה שתמחול עתה משתאמר שנפרע כבר ומכרה דבר שאין לה. אמנם בחדושי רשב"א שמובא באס"ז לכתובות מבואר שנחית לומר שהיכא שמצא שובר דוקא שאין הלקוחות לפנינו כו' ומסיים ע"ז ולא משמע הכי התם ע"כ. וא"כ דבריו שבתשו' סותרים דבריו בחדושיו הנ"ל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:17
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:17](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:17)
-
-
-**(סמ"ע ס"ק פד) דיכול הלוקח לו' הי' עוש'.**נ"ב דיכול המקבל לו' הייתי עושה לך הכל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:18
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:18](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:18)
-
-
-**(ש"ך ס"ק קכד) כ' ה"ה כו'.**נ"ב מובא בש"ע לקמן סי' ש"ז:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:19
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:19](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:19)
-
-
-**(ש"ך הנ"ל) ולא שבקת חיי לכל מפקידין.**נ"ב יעוין ל' הרא"ש סוף מס' שבועות:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:20
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:20](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:20)
-
-
-**(ש"ך הנ"ל) עיקר השבועה הוא שאינו ברשותו.**נ"ב צ"ע דהא אין כאן טענת ברי להתובע והשומר טוען ברי ומה"ת להשביע בטענת ספק. אמנם לפ"ד הר"ן בס"פ כל הנשבעין ומחדושי רשב"א לקידושין דף ח' י"ל דרק לענין חיוב אחריות שעל השומר ליכא טענת ברי כיון שאין חיובו של השומר כ"א משעת אונסין ואבידה אבל לענין הטענה דילמא עודנו ברשותו של השומר אף שאין הטענה ברי מ"מ הוי כברי שכיון שברי שהפקיד אצלו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:21
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:21](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:21)
-
-
-**(ש"ך ס"ק קכ"ו) מ"מ י"ל דמשמע לש"ס.**נ"ב ובאס"ז לב"מ כתב בשם הריטב"א בזה"ל ונ"ל שזו אין ראיה כלל כיון דקתני הכי נותן לו שכר שבת לפיכך אחריות שבת עליו מכלל דבאחריות שגורם להם שכרם מיירי דהיינו גניבה ואבידה כו' עכ"ל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 66:22
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:22](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/66:22)
-
-
-**(ש"ך ס"ק קכ"ח) ולפע"ד לא ירדו כו'.**נ"ב צע"ג דכוונת הד"מ שהקנין חל על חיוב תשלומין כשלא ישבע ובכה"ג לא הוי קנין דברים וממילא כשרוצה לפטור א"ע מתשלומין צריך הוא לישבע:
-
-
-
-## Siman 67
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 67:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/67:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/67:1)
-
-
-**(ט"ז ס"ק לז) מוציאין טר כו' דאין כאן שייכות משכון דמעיקרא כו'.**נ"ב צ"ע דהסמ"ע מדייק בדבריו דה"ל השטר משכון בידו בעד דמי הנייר אבל לא עלה על דעתו שיהי' משכון על החוב שבשטר:
-
-
-
-## Siman 69
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 69:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:1)
-
-
-**(ש"ך סקי"ב) דהב"י כתב שיש לתמוה.**נ"ב יעוין בסמ"ג סוף שורש ב' אות ו' שמוכיח מל' הרמב"ם ר"פ ו' מה' עדות שכ' בזה"ל כבר בארנו שקיום שטרות מדבריהם כדי שלא תנעול דלת בפני לווין כו' שכוונתו שמה שמקיימין העדים שבשטר ומאמינים בו בזולת שיבאו העדים לפנינו בפיהם הוא מדרבנן יעו"ש. ואפשר שדעת הסמ"ג שגם כת"י הלוה ג"כ אינו מועיל מדאורייתא דהודאות בע"ד ילפי' מאשר יאמר כי הוא זה או שסובר דמה שמקיימין מב' שטרות אינו מועיל רק מדרבנן וזה כוונתו ממ"ש דקיום שטרות דרבנן וכעין כוונת הרמב"ם הנ"ל ויעוין באס"ז לב"מ דף יג ד"ה שטר שאין בו אחריות נכסים שמביא בשם הקדמונים שמחליטים בפשטות דכ"י הלוה לא שייך מפי כתבם דלא ממעטינן מפי כתב רק בעדים אבל מהבע"ד לעצמו מועיל אף בכתב:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 69:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:2)
-
-
-**(ש"ך ס"ק י"ד) ומה שהקשה הרשב"א.**נ"ב נלע"ד פשוט שהרשב"א סובר דבפקדון כ"ז שהוא בעין אינו שעבוד על נכסי הנפקד וכן נשמע מדבריו בתשובה סי' רי"א מ"ש ואם הודאה במטלטלין של פקדון ולכאור' יש להוסיף עוד דבשטר פקדון ליכא כלל שעבוד נכסים אף מעת שנאבד הפקדון בפשיעות השומר דאין עידי פקדון מפקו קלא על מסירות הפקדון גם י"ל שלא ניחא להמפקיד לפרסם מפקדנותו ביד אחר:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 69:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:3)
-
-
-**(ש"ך הנ"ל) להכי אינו גובה ממשעבדי כיון דיכול לטעון כו'.**נ"ב צ"ע דאם כן אינו מובן דברי הגמ' במסכת שבועות דף מ"ה ע"ב שבועות שומרים דחייב רחמנא המ"ל כו' דאפקיד ליה בשטרא מכלל כו' המפקיד כו' בשטר צריך להחזיר בעדים. ומפרשים שם בתוספת אם רוצה לפטור בלא שבועה וקשה כיון דעכ"פ פטור בשבועה אם כן תו ליכא שעבוד קרקעות ולא שייך הסברא דשטרך בידך מאי בעי אם כן מהראוי שיהיה נאמן מדאוריית' טענת החזרתי בלא שבוע' כלל וא"כ איכא בטענות נאנסו מגו דהחזרתי ונשאר הקושיא ש"ש דחייב רחמנא המ"ל. וביות' צ"ע דנראה פשוט שכוונת הרשב"א דאף לא מטעם טענות החזרתי ליכ' שעבודא בשטר פקדון כיון דכ"ז שהפקדון קיים ליכא חיוב ממון על הנפקד ואף כשהפקדון נאבד אין החיוב אלא משעת אביד' ולא משעת קבלת הפקדון לרשותו. וכן מצאתי משמעות מל' המהרי"ט בתשובותיו סי' כ"א בחלק יו"ד. שוב מצאתי בתשובה המיוחדת סימן ע"ו שבתחל' כתב הראי' שמובא בש"ך ואח"ז כתב עוד דאף לדידן דק"ל דמצי למימר החזרתי אינו אלא דוקא משום דאי בעי אמר נאנסו ובשבוע' חמורה ואם איתא דכל שטר שאינו גוב' ממשעבדי מאיזה צד שיהי' יכול לטעון פרעתי ולא מצי אידך למימר לי' שטרך בידי מאי בעי ה"נ כי אמר החזרתי יהי' נאמן כו' ע"כ יעו"ש הרי להדיא שהרשב"א נחית לדברי הראשונים. ויעוין באס"ז לב"ב דף ע' ע"א ד"ה ולימא ליה שמביא בשם הר"ן שס"ד דרב עמרם דמה שהשיב לו רב חסדא נאמן דהיינו אפילו בלא שבועה משום דלא אמרי' שטרך בידי מאי בעי אלא בשטר שאין אדם יכול להשמיט ממנו בטענת נאנסו ושאינו גובה מלקוחות אין אדם מקפיד עליו. ורב עמרם מקשה עליה אמאי ולימא לי' שטרך בידי מאי בעי שאעפ"כ אין אדם עשוי להניח שטרו ביד אחרים ולפיכך פי' לו רב חסדא דמשום מגו הוא דקאמר ומאי' מהימן מהימן בשבועה ע"כ הרי להדיא דמוכח מדצריך שבועה דאף בשטר שאינן יכולים לגבות מלקוחות שאין אדם עשוי להניח שטר ביד אחרים ואינו נאמן לו' פרעתי רק בפקדון דאית ליה מגו דנאנסו וכיון דמשום מגו אתיא ליה צריך הוא לישבע וכמו באם היה טוען נאנסו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 69:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:4)
-
-
-**(ש"ך הנ"ל) במגו דנאנסו.**נ"ב בת' הריב"ש סי' תע"ח מביא ראיה לחלק בין כ"י לשטר גמור בעדים אף דאי אפשר לגבות בו ממשעבדי מ"מ כיון דשם שטרו עליו מצי א"ל שטרד בידי מאי בעי ויעוין במל"מ פי"א מהלכות מלוה שכתב דלפ"ד הריב"ש בטלה ראיות הרשב"א משטר כיס והריב"ש בעצמו סי' תנ"ד מביא ראי' ההיא בשם רשב"א וסייעתו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 69:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:5)
-
-
-**(נה"מ ס"ק ו') ולשון שהרי שכ'.**נ"ב יעוין תוס' כתובות דף כ"א ע"א ד"ה הוציא שכתבו ולא מצי אמר שטרך בידי מאי בעי אלא בשטר שיש בו עדים דגובה מנכסים משועבדים ע"כ. ודע שקושית התומים מב"מ אינו מובן דמשם ליכא ראיה דבשטר בעדים שאין בו אחריות נכסים לא מצי לטעון פרעתי דאף שנאמן לו' פרעתי מ"מ כיון שאין חייב מודה וטוען מזויף ומשום שנפל איתרע לא סמכינן על הקיום אין להחזיר דלמא יתבע ממנו כשתשכח הנפילה והנתבע יטעון להד"מ ומזויף ולא יהיה נאמן ואף דבידו לפטור א"ע בטענת פרעון מ"מ אם יטעון כפי האמת יפסיד והוא הטעם דלא לחתום אינש אמגלתא דדלמא יכתוב עליו שטר כ"י וכשיטען להד"מ יחויב לשלם ומ"ע התוספת שם בב"מ ד"ה הא. ומיהו מלוה עצמו אינו מוכרח ויעוין שם בפנ"י. עכ"פ אין להקשות משם על האלפסי:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 69:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:6)
-
-
-**(נה"מ ס"ק ז') ומאוד תמיה לי.**נ"ב הרשב"א בעצמו כתב דלנפילה לא חיישינן כדאיתא ס"פ ג"פ עכ"ל. הרי שלא נחית להטעם של המחבר דאמרינן מסתמא מיד נמסר:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 69:7
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:7](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:7)
-
-
-**(נה"מ הנ"ל) דאמרינן חזקה תיכף כשנכתב נמסר.**נ"ב זה ל' התו' אבל בכל גיטין אמרינן ביום שנכתב ונחתם נמסר עכ"ל אם כן שפיר יש לחוש לנפילה ויכול לו' שהיה על דעתו למסרו ביום הכתיבה אבל נאבד ממנו באותו יום אחר הכתיבה וע"כ לא בא למסירה. גם בת' מהר"מ מלובלין ליתא בדברי המחבר ולאביי שסובר חוששין לנפילה שאינו דחד אי חושש כן אף היכא דליכא שום ריעותא יש עיון ניחוש כן בכל השטרות הבאים ולמה לא יהיה ביד הלוה לטעון כנ"ל. ויש לישב על פי דברי התוספת ביבמות דף קט"ז ע"א ד"ה אותיות נקנית מל' הרמב"ם פי"ב מהלכות גירושין דין ג' שעל דינו שם שאין הבעל נאמן לו' ממנו נפל כתב בזה"ל שהרי הודה שכתבו לה והרי היא יוצא מתחת ידה כו' עכ"ל נרא' שיש לחלק בענין חשש נפילה בין היכא שכתיבת השטר היה למסור לזה ובין היכא שנכתב לויתי ממך שיכול לו' שלא היה דעתו עליו ולא עמד להמסר לו. וי"ל שגם הש"ך נחית לזה רק שסברתו כאן במעשה דרשב"א שלא היה רק כתיבת חשבון דאפשר שלא נכתב כלל אדעתא שימסר להשני לכך היכא שיש לו מגו נאמן לומר ממני נפל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 69:8
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:8](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:8)
-
-
-**(ש"ך סקכ"ב) צל"ע בדין זה.**נ"ב יש ליישב ע"פ דברי התוספת בב"ב דף ע' ע"א ד"ה או דלמא:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 69:9
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:9](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:9)
-
-
-**(ט"ז סק"ב) נשאלתי כו' והותנה עמו בינו לבינו.**נ"ב יעוין סי' ע' בסמ"ע ס"ק י"א ובש"ך סק"ח וסקי"א:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 69:10
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:10](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/69:10)
-
-
-**(סמ"ע סקכ"א) דלא עדיף חיוב שבועה זו.**נ"ב יעוין במאור מס' ב"ב בפ' המוכר את הבית בשטר כיס היוצא על היתומים שמדחה דעת הי"א שסברו דלכך לא טענינן עבור היתומים נאנסו דלו יהי' דנאנסו הוי בכלל איל"מ כיון שלא נשבע ומת וכיון דמוכח ממש מכל הפוסקים שלא הסכימו לדעת הנ"ל אם כן אף כשנתחייב אביהם שבועה דאוריי' היורשים פטורים ואם כן לא דקדק יפה הסמ"ע במה שמדמה לכ"י דשם אינו רק חיוב היסת:
-
-
-
-## Siman 70
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 70:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/70:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/70:1)
-
-
-**(ש"ך סקט"ז) וא"כ הפוכי מטרתא ל"ל אלא ודאי כו'.**נ"ב לפי המבואר לעיל בסי' ל"ג סעיף י"ב בהגהת רמ"א אם נפסק הדין כו' יע"ש בש"ך סק"ט י"ל גם הכא אף לשיטת הסוברים דאחר פרעון יכול לתובעו ע"פ אותן העדים דהוי כמעמד פרעון הראשון בהלואה מ"מ ז"א אלא היכא שהלו' אינו מביא כלל אותן עדים קודם הפרעון ומיד שמכחיש לו המלוה פרעון משלם לו בעדים או בב"ד ואחר כך תבעו על פי העדים במעמד פרעון הראשון להיות כהלוא' ועכ"ז ביאר דברי הגמ' אי פקח הוא אבל אם כבר העידו העדים קודם הפרעון ולא מתקבל עדותו מחמת התנאי שהי' דהוי כאלו פוסלן הלוה בהדיא שלא יהיו נאמנים תו לא מקבלין עדותן אף אחר הפרעון ואמרינן דעבידו לאחזיקו דבריהן הראשונים וע"כ לא שייך הפיכא מטרתא בכה"ג. וגם כוונת המ"מ חדא דמנ"ל לומר שבכל התנאי אל תפרעני אלא בפני פו"פ הוא פוסל העדים וכשם דאמרינן בכל דוכתא דיד בעל השט"ח על התחתונה וה"ה בתנאי השטר או בע"פ כ"כ נימא הכא דלמא לא היה הכוונה על פסול העדים ורק שלא יהי' ביד הלו' לומר פרעתי בפני עדים והלכו להם או מתו וכמו שמפרשים כן לדעת ר"ת והרמב"ם לישנא דגמרא דכי היכא לידמייהו. ומטעם זה נטה הר"ן לדעת ר"ת והרמב"ם ולא כאשר"י וסייעתו ולסברת האלפסי דאמרינן דמסתמא נתכוון המלו' בתנאי זה שיהיו העדים פסולים מה"ת לא נאמר דמסתמא פוסלין אף על נתינת המעות לידו דבאפס פסול זה לא יאמן דבריו נגד העדים אם ישקרו להעיד שקיבל מעות ובאמת לא קיבל ובכה"ג יצטרך להודות ולהציל את עצמו בטענת שקר לומר קבלתי וסטראי הוא והוא יודע בעצמו שלא קיבל מעות מהלוה ולא הי' לו חוב אחר עליו ויעוין במלחמו' שהוצרך להמציא טעם למה לא נאמר שבכלל התנאי הי' גם לפסול עדים שיעידו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 70:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/70:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/70:2)
-
-
-**(שם) אבל כשטוען להד"מ ובאו עדים שפרעו בפניהם כו'.**נ"ב המעיין היטב בחדושי הר"י במג"ש יראה מבואר מדבריו שאף אם העדים מעידים אחר הפרעון דהמלו' אומר דלית גבי מהנך זוזי נאמן הרי דלא מצריך שיטעון המלו' סטראי
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 70:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/70:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/70:3)
-
-
-**(מחבר ס"ד) ואם אמר פרעתיך בפני פלוני ופלוני.**נ"ב צ"ע היכא שמתו העדי' והוא טוען שפרעו אבל לא בפניהם אם נאמן במגו לשטת הרא"ש שמובא בסמ"ע ס"ק י"ג דלכך אינו נאמן במגו דפרעתי בפני פ' ופ' ומתו משום דיאמרו הרוצה לשקר כו'. וכאן לא שייך סברא זו דהכא הי' מוטל עליו לשלם בפני אותן עדים מה"ת יהי' נראה כשקרן אם הי' טוען שעשה כפי התנאי ממילא אף שאומר שפרעו שלא בפניהם יש להאמינו במגו. ואפשר לומר כיון דבעוד שלא מתו לא הי' נאמן במגו אם כן ריעי טענתו במה שפרעו שלא בפניהם דאם היה המלוה תובע בעוד שהיו העדים קיימים הי' מחויב לשלם ובזה הטעם אינו נאמן גם במגו דפרעו אחר מיתת פלוני ופלוני:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 70:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/70:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/70:4)
-
-
-**(ט"ז ס"ד) שהרי אמר כו' נרא' פשוט כו'.**נ"ב צע"ג דהא בש"ע מיירי שהוא טוען שהפרעון הי' בעוד היו העדים קיימים והי' אז אפשר לו לקיים התנאי וי"ל עוד דאף עתה שכבר מתו ויכול לפטור א"ע בטענות פרעון אחרי שמתו העדים ונתבטל התנאי מ"מ אין להאמינו במגו כשמודה מעצמו שהי' הפרעון קודם שמתו דהוו מגו נגד חזקה כדברי המ"מ ואף לדעת הרא"ש שמובא בסמ"ע ס"ק י"ג שלא נחית לסברת המ"מ י"ל דהכא מודה הרא"ש דריע טענתו של זה שפרע שלא בפני העדים כי בעוד היו קיימים לא הי' לו מגו וכשהי' נתבע מהמלוה היה צריך לשלם שנית:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 70:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/70:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/70:5)
-
-
-**(ש"ך ס"ק כ"א) ואינם יכולין ליתן לו כתוב שפרעו כו'.**נ"ב אינו מובן דהא המלוה יכול לומר שיכתבו או יתן בעצמו בכ"י שובר ונתעורר ע"ז באחרונים ולפענ"ד דיכול לו' דאין עלי חיוב לשמור השובר ואף דבפקדון כותבין שובר ז"א אלא היכא שנאבד השטר ולא בכה"ג שידח' הפרעון עד שישובו פ' ופ' ודמי למ"ש בסי' נ"ד סעיף ג' אמנם לפ"ז צ"ל דנאמן שפרע בפני ב"ד פלוני אף שאין לו מהם כ' ראיה על הפרעון והטעם שבתנאי אל תפרעני אלא בפני פלוני ופלוני לא נשלל רק טענת פרעון בפני שארי עדים ולא כשטוען שפרע בב"ד ופורטם בשמם אמנם אם כן קשה למה כתב המחבר וכותבין לו שפרע בפניהם:
-
-
-
-## Siman 71
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 71:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/71:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/71:1)
-
-
-**(נה"מ ס"ק ט') והוא תמוה מאד.**נ"ב לק"מ די"ל כמ"ש בתומים דנתרצה שיהיה המעות מתנה כשיכפו' וישבע על שקר וע"ד דברי רב בב"ק דף ק"ו ע"א כפר בפקדון ואחר כך באו עדים יעו"ש אבל בדין הטלת חרם המוזכר סעיף ד' אי אפשר לומר כן דהא מטיל עליו החרם שיהיה באיסור זה עד דמהדר וכ"ז דלא מהדר החרם עליו הרי ליכא מתנה כלל:
-
-
-
-## Siman 72
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 72:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:1)
-
-
-**(ש"ך סק"ט) בד"ה וגם הך דפ' השולח כו' וא"כ במשכון נקנה לו מיד שנכנס שביעית.**נ"ב צ"ע דאם הז"פ הגיע קודם התחלות שביעית לא הי' צריך הש"ך לאריכות דבריו דבזמן הפרעון בודאי יכול לגבות ע"פ ב"ד המשכון שבידו את החוב וממילא עביד דינא לנפשיה לקנות המשכון על חובו וכסברת הש"ך ואם אין הזמ"פ אלא בשביעית עצמה מה"ת יהי' ביד המלוה לעשות קנין במשכון שלא מדעת הלוה ואי משום שירא שיפסיד חובו מחמת שמיטה הלא דכעין זה כ' הש"ך בסי' ע"ג ס"ק ל"ד דבכה"ג ל"ד לדין מבזבז נכסיו ואף במבזבז רוב הדיעות שאין ביד המלוה ולא ביד הב"ד לכוף את הלוה קודם זמ"פ אף לנתינות משכון ובפרט שיהיה קנויה להמלוה במשכון:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 72:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:2)
-
-
-**(סמ"ע ס"ק יט) היתה נאמנת בשבועה.**נ"ב יעוין באה"ע סוף סי' ע"ג בחמ"ח וב"ש גם בסימן צ' בב"ש ס"ק מ"ט. וצ"ל דסובר הסמ"ע דלא שייך כאן דין תקנות השוק כיון דידוע שהם בגדי אשתו וידה שולט בהם ללוקחה בלתי ידיעתו ויעוין באה"ע סימן פ"ו ס"ב ברמ"א ובחמ"ח וב"ש שם:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 72:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:3)
-
-
-**(נה"מ ס"ק י"ט) וראיה לזה מב"מ.**נ"ב כבר העיר ע"ז בתומים סי' ס"ה ס"ק ס"ד. ומתרץ כדברי המחבר כאן. ולע"ד צ"ע מה שמחליט באפטרופס שמחויב להיות בחנם:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 72:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:4)
-
-
-**(נה"מ ס"ק כ"ד) דאין לך ערב גדול מזה.**נ"ב אין דבריו מחוורים דמאי ערבות יש כאן. ומה ששאל שמעון הסייף לראובן היה בעול' שלא מדעת העכו"ם:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 72:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:5)
-
-
-**(ש"ך ס"ק נא) וכן יש להקשות דברי הרשב"א.**נ"ב יעוין במל"מ פ"ה מה' שאלה ופקדון הלכה ואו: (")
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 72:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:6)
-
-
-**(ש"ך הנ"ל) וז"ל כתב הרנב"ר ז"ל.**נ"ב צ"ע דהא הר"ן לאלפסי בעצמו כ' בסוגיא דמשואיל"מ בשבועות דף מ"ד וז"ל והל' אומר הנו"ן אני זוכר ועל השאר איני יודע דבכה"ג יורשים פטורים דלא עבידי למרמי אנפשייהו כולי האי:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 72:7
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:7](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:7)
-
-
-**(ש"ך ס"ק סא) ואם כן מוכח מזה דמשואיל"מ כו'.**נ"ב מדברי הרמב"ן שם במלחמות מבואר שאם היה שורת הדין שעד המסייע פוטר משבועה גם בכה"ג שלולא העד היה חייב לשל' עכ"ז היה נפטר ע"פ העד רק שדע' הרמב"ן דכ"מ אין עד המסייע פוטר ע"כ אליבא דפסקינן דעד המסייע פוטר אין להכריע דודאי כסברת הרא"ש דאפשר לומר כדעת הרמב"ן שאין לחלק בין היכא שלא היה מחויב אלא לישבע ובין היכא שהיה משואיל"מ. ואי משום קושית הרא"ש משומר שמסר לשומר הלא כבר האריך בפלפול' חריפת' שלק"מ. לפי שיטת התוס' במסכת קידושין דף מ"ג דעד הצריך שבועה אינו עד:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 72:8
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:8](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:8)
-
-
-**(ש"ך ס"ק ס"ח) וראוהו גם כן עתה בידו דל"ל מגו.**נ"ב יעוין מל"מ פי"ג מהלכות מלוה דין ג' שמפרש שם בכה"ג אין המלוה נאמן ליטול בשבועה והא דכתב הרמב"ם שאם יש עדים שחפץ זה משכון בידו מיירי דאינן מעידים אלא שראו מסירת המשכון אבל לא ראו עתה בידו דאיכא למלוה מגו דהחזרתי. והרמב"ם לשיטתיה שסובר כשטוען החזרתי צריך לשבע בנק"ח וע"כ ליכא כלל בכה"ג מגו לענין השבועה. לזה לא הוצרך הרמב"ם לדבריו מה שאמר מגו לאפטורי משבועה לא אמרינן אלא בגוונ' דליכא עדים כלל דאיכ' מגו גם לענין השבועה דהא אם היה טוען לקוח לא היה צריך לישבע כלל וכדברי המל"מ דעת המחבר כאן ולקמן סעיף כ"ג. אמנם ל' הרמב"ם שכתב עדים שחפץ זה משכון בידו נראה שנכון כפי' הש"ך. דלפ"ד המל"מ דמיירי שלא ראו בידו לא יתכן ל' זה ואך למותר מ"ש משכון בידו דהיכ' שיש להתובע מגו דהחזרתי נאמן אף אם העדים אינם יודעים שבא לידו בתורת משכון:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 72:9
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:9](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:9)
-
-
-**(רמ"א סעיף י"ח) אלא שראו קודם לכן כו'.**נ"ב יעוין לקמן סי' קצ"ג ס"ג ושם ציינתי שמדברי חדושי רשב"א שמובא באס"ס לב"ב דף מ"ו ברמאי דפומבדיתא נשמע דלא כדברי הרא"ש בתשובה סי' ק"ו שמוכיח שם דינו המובא בשמו לקמן סי' קל"ג מסוגיא הנ"ל. ולפ"ד הרשב"א כשטוען שתים קצצת לי קודם שהראה לפני עדים ואפקה והראה מהימן במגו. ושאני רמאי דפומבדיתא כיון שכפרו לגמרי תחלה תו לא היו נאמנין אחר כך בטענת שתים קצצת לי:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 72:10
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:10](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:10)
-
-
-**(נה"מ ס"ק לז) אין בזה ש"ד.**נ"ב צ"ע דהא כשנשבע המלוה היס' ופטור מפלגא הפחת מחויב הלוה לשלם החוב להמלוה והדר שב טענת הלוה נגד המלוה נדון פחת משכונו כשאר טענו' המפקיד על השומר:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 72:11
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:11](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/72:11)
-
-
-**(נה"מ ס"ק מ"ו) הוי ספק פרעון קודם לספק הלואה.**נ"ב כאן ליכא ספק פרעון מקודם הלואה דהא אם נאבד המשכון קודם הלואה מחויב לו לשלם חובו וכיון שנתחייב בודאי החוב הוי הוא כא"י אם יש לו כנגד זה אצלו וגם המלוה לא הוי כטוען א"י על הפרעון לפי סברת הקצה"ח בדין זה. בזה וזה גובה. ומטעם זה חולק הצה"ח גם בסימן ע"ה על דברי הש"ך. ונלע"ד דאף אם נודה שם לדברי הש"ך. י"ל דז"א רק בגוונא דשם כיון שהספק היה קודם ההלואה אם כן יש סברא שאף התביעה נצמח מדבר אחר מ"מ אם באמת היה הפקדון שנאבד שוה יותר לא חל מעולם שום חיוב על הלוה מצד ההלואה שהשיג אחר כך דהא כבר היה לו אצל המלוה תביעות ממון בעד פקדונו העולה לפי סך הממון שקיבל ממנו. אבל היכא שהספק נצמח אחר ההלואה הוי כטוען המלוה ברי לי שהחוב שיש לי אצלך לא נפרעתי דמצד הספק ואבידת המשכון לא מתבטל' החוב שהלויתי לך שחל כבר בברי עליך:
-
-
-
-## Siman 73
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 73:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/73:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/73:1)
-
-
-**(ש"ך סק"י) יראה לי כו'.**נ"ב צ"ע לדינא אם המלוה בעצמו טוען שנקבע זמן יותר משלשים יום אם נאמן המלוה דאף דאית ליה מגו תליא במחלוקת הפוסקים בדין מגו להוציא ומשמע מל' הרמב"ם שהכחשה שהלוה טוען שזמן קבע לו והמלוה מכחישו שלא קבע לו זמן. וזהו שמסיים הרמב"ם ישבע שלא קבע לו זמן וזה סותר למ"ש המחבר בלשונו אף שהיה סוף הזמן. וכדברי הנ"ל בכוונת הרמב"ם מבואר גם מדבריו בדין ה' ו' יעו"ש שמשמעותן דאף בשטר שהיכא שהמלוה בעצמו מודה שקבע זמן והכחש' בכמות ימי הזמן ישבע הלוה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 73:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/73:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/73:2)
-
-
-**(ש"ך ס"ק יא) כיון דנשבע בכולל.**נ"ב צ"ע ע"פ דברי הר"ן בתשובותיו ס"ס ע"ד שמשמעות כוונתו המובא בהגהות רמ"א בי"ד (סי' רלח ס"ו) שאין שבועה השניה חלה בכולל להפקיע מכות חבירו. ויעויין בט"ז יו"ד סי' רל"ד ס"ק נ"ט. ובחדושי רשב"א לנזיר דף טז בד"ה דאמר רבי ובת' ריב"ש סי' קנט:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 73:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/73:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/73:3)
-
-
-**(סמ"ע סקי"ט) בסה"ד עד שיתבענו המלוה.**נ"ב יעוין מ"ש בש"ג בשם ריא"ז בפרק הגוזל ומאכיל באלפסי דפוס וויען דף מ"ח דין א'. ויעויין ת' הרשב"א סימן תר"ע סימן אל"ף י"ח מתשובה הנ"ל נשמע שדעת הרשב"א שא"צ לתובעו. ועוד דכת' הרא"ש בכלל ח' סימן ז' בהשאלה איתא בזה"ל ונשבע שיפרע לו או לכל מי שמוציאו השטר כו' ע"כ. וי"ל דוקא בכה"ג צריך שיהיה עליו תביע' דהא חיוב הוא רק לשלם למי שיוציא השטר. ובזה מדויק דברי הרא"ש בת' שכתב בזה"ל וניהו שלא עבר על' שבועה כיון שבא תבעו אדם כו'. והכונ' דכ"ז שלא נתבע מבעל השטר לא הוצרך להחזיר בעד תמורת שטר כי לא נתחייב רק שישלם למי שיוציא השטר:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 73:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/73:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/73:4)
-
-
-**(מחבר ס"י) ואין לי קרקע.**נ"ב יעוין סימן קי"א סי"ג ובאה"ע סי' צ"א ס"ד:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 73:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/73:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/73:5)
-
-
-**(ש"ך ל"ד) אינו מבזבז.**נ"ב דע דמדברי הרא"ש פ"ק דגיטין דין מ"ט מבואר שדעתו דאף באינו מבזבז מכל מקום אם נראה שלא יבא לידי גביה בזמן פרעון יכולים לתפוס:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 73:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/73:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/73:6)
-
-
-**(שם) אין לך בו אלא חדושו.**נ"ב ועיין בש"ך לעיל סק"ז ובסי' ק"ה סעיף א' בהגה בט"ז שם וכתב רשב"א סימן אלף קי"א ויעוין לקמן סי' ק"ה סעיף ד' וצ"ע:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 73:7
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/73:7](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/73:7)
-
-
-**(ש"ך ס"ק ל"ט) דאמרינן ד"ד בכל דבר.**נ"ב יעוין ל' רשב"א שמובא בב"י סוף סי' נ"ו שמחלק בין דין שדנין מצד משפט ערכאות ובין דין שדנין מצד המלכות על דבר זה. ויעוין גם ל' המ"מ פרק כ"ו מהלכות מלוה. וביש"ש לב"ק פ"ז דין י"ד ובפרק י"ד דין י"ח וכ"א ובסמ"ע סוף סי' שמ"ט מביא ת' הרשב"א הנ"ל:
-
-
-
-## Siman 74
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 74:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/74:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/74:1)
-
-
-**(מחבר ס"א) שאין לו כו'.**נ"ב עיין בבעה"ת שער ל' סוף חלק א' שכתב הטעם בזה שהרי אם הי' בישוב היינו מסדרין לו כו' יעו"ש ואם כן צ"ע בתבע' במדבר בחוב שכירות או שכירות בהמתו שלפ"ד כבעה"ת אין בו דין סידור. ועיין לקמן סי' ל"ז סעיף כ"ט ובש"ך כאן ס"ק ג':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 74:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/74:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/74:2)
-
-
-**(נה"מ א') דמטעם סידור כו'.**נ"ב כן כתב הבעה"ת בשם הרמב"ן יעו"ש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 74:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/74:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/74:3)
-
-
-**(ט"ז ס"א) דהא אפשר להמתין.**נ"ב יש לומר דזה עצמו מיקרי הפסד שיצטרך להוציא הוצאות בעיכובו כאן ולכן אינו מחויב לקבל הפרעון תוך זמנו ובסי' ק' הטעם כיון שהדין שצריכין ליתן זמן להלוה אין ביד המלוה למנוע נתינת הזמן מחמת שצריך לילך לדרכו ויעוין בת' הרא"ש סי' כ' דין ג' שלא כתב כלל שאומרים לו עשה שליח והטור הוא שהוסיף דברים אלו ועיקר טעמו של הרא"ש כמו שכתבתי:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 74:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/74:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/74:4)
-
-
-**(סמ"ע ס"ק ז') ומה"ט נמי כתב כו'.**נ"ב יעוין לקמן סי' קע"ו סעיף כ"ג ובתוספת ב"מ דף ק"ה ע"א ד"ה הני. שוב ראיתי בתומים שהעיר ע"ז שדברי הש"ג המה נגד דין הנ"ל ובקצה"ח מתרץ דמחויב שמירה א"י לחזור. אמנם ממ"ש הש"ג דניכר לעינים הוא הפסידו. נראה דכוונתו שהעיסקא אינו יכול לחזור. ויעוין בא"ע סי' נ"ח ב"ש ס"ק ל"ד. ולפענ"ד נ' שמדויק ל' הש"ג שכתב דניכר לעינים הוא הפסידו וכתב עוד שם בזה"ל שאם יחזיר' לו בתוך הזמן יעמדו שביתין אצלו ולא ירויחו לו המעות כלום ויפסיד הריוח שהיה מגיע לו מהם עד סוף הזמן דבכה"ג כו' יע"ש נ' דהוי כדבר האבוד דבכה"ג גם פועל אינו יכול לחזור (ויעוין לקמן סימן של"ג ס"ה):
-
-
-
-## Siman 75
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:1)
-
-
-**(ש"ך ס"ק א') לא**יאמר לאחד בא אני ואתה כו'. נ"ב צ"ע דבכה"ג שקורא משקר יעוין מסכת שבועות דף ל"א ע"א דמסיק שם בגמרא דא"ל ודאי חד סהדא אית לי ותא אתה קום התם ולא תימא ולא מידי:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:2)
-
-
-**(ש"ך ס"ק א') לא**יאמר לאחד בא אני ואתה בו'. נ"ב צ"ע דבכה"ג שקורא משקר יעוין מסכת שבועות דף ל"א ע"א דמסיק שם בגמרא דא"ל ודאי חד ההדא אית לי ותא אתה קום התם ולא תימא ולא מידי:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:3)
-
-
-**(רמ"א א') שיש**רמאות בדבר יפסיד. נ"ב יעוין לעיל סימן ט"ו ס"ה משרבו בתי דינין כו' יעו"ש וצ"ע:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:4)
-
-
-**(סמ"ע ו') דחזק'**הוא בסתם בני אדם. נ"ב זה הוא שיטת רש"י אבל דעת התו' דכופר הכל פטור משבועה אף היכא דליכא העזה יעוין בתוס' ב"מ דף ג' ובמסכת ב"ק דף קיז ובכתובות דף י"ח ע"א ובמסכת גיטין דף נ"א ע"א ולשיטת רש"י צ"ע היכא שתובע אדם לחבירו כלים וקרקעות והנתבע כופר בכל ועדים מעידים על הקרקעות כדברי התובע אף דליכא לחייבו ש"ד מטעם שלא תהא הודאת פיו גדול' מהעדא' עדים דהא כה"ג גם בהודא' פיו על הקרקעות ליכא חיוב שבוע' על כפירת הכלים מ"מ כיון דחזינן ע"פ עדי' שכפר בקרקעות ואין שם מעיז גדול מזה מה"ת יופטר משבוע' על הכלים דאף דהוי ככופר הכל על הכלים הרי כופר הכל אינו פטור אלא מטעם דאין אדם מעיז והרי חזינן דהוא מעיז ומעיז דהא כפר בקרקעות אשר נתברר שקרו על פי עדים. וכן מבואר מדברי הנ"י בסוגיא דר"ח קמיית' דהיכא שהוכחש במקצת ע"י עדים תו לא שייך בו חזקה דאין אדם מעיז:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:5)
-
-
-**(מחבר ד) הוחזק**כפרן. נ"ב וכן מבואר מדברי התוס' ב"מ דף ה' ע"א ד"ה אם איתא כו'. ובאס"ז בדף ד' ע"א ד"ה מה להצד כו'. אי' בשם הרמ"ה. דסובר דאם עדים מעידים על נ' דפקדון ובגוונא שמוחזק כפרן ע"ז זה הוי כליכא חיוב שבועה גביה דבכה"ג דמוחזק כפרן ליכא למילף מפיו ולא אמרי' ביה מחושאיל"מ והרא"ש חולק עליו בפירוש הגמ' ומדברי הריטב"א שמובא שם נרא' שסובר בדברי תוס' הנ"ל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:6)
-
-
-**(נה"מ ג') ומתרץ דא"כ למה כו'. נ"ב יעו"ש באס"ז ובריטב"א שעיקר סברתם כיון שטוען על אחד נאנסו למה כפר השני הי' לו גם על השני לטעון נאנסו והי' טוען אחת על שניהם ולמה משנה טענותיו:**
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:7
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:7](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:7)
-
-
-**(נה"מ הנ"ל) וגם**ביד הגנב לא הי' כו'. נ"ב שינה מלשון הריטב"א שם:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:8
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:8](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:8)
-
-
-**(ש"ך י"ט) ועתה**נתחייב במקצת מחושאיל"מ. נ"ב צ"ע דהא הרשב"א סובר דבכה"ג לא אמרי' מחשואיל"מ בפוטר את עצמו בטענות פרעון והש"ך בעצמו לקמן בס"ק ל"ח מביא דברי הרשב"א שבתשוב' המובא בב"י ומוזכר גם בסמ"ע לקמן סימן ע"ט ס"ק כ':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:9
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:9](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:9)
-
-
-**(מחבר ט') ואיני**יודע אם החזרתי לך. נ"ב יעוין במל"מ פ"ד מה' שאלה דין ד':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:10
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:10](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:10)
-
-
-**(ש"ך כ"ו) מפקינן**מניה. נ"ב יעוין באח"ז לב"מ דף צ"ז ע"ב ד"ה ביום:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:11
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:11](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:11)
-
-
-**(נה"מ ה) כמו**שאר נולד ספק בשטר. נ"ב אינו מובן הא הספק בשטר' רק על הזכות שאחר חלות החייב על פי שטר כתוב' שמגיע לה משעת אירוסין או מצד תנאי ב"ד למ"ד דארוס' יש לה כתוב' אף בדלא כ' לה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:12
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:12](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:12)
-
-
-**(ש"ך ל"א) וראיה**ממי שטענו חטים כו'. נ"ב לכאור' יש מקום לו' שאני טענו חטים שמיירי בטענו בב"ד ומדלא תבעו בב"ד גם השעורים הוי כודאי מחילה. אבל הך דהכ' מסתמא מיירי שלא בב"ד שהרי השני לא נתעורר לתבוע ממנו בכה"ג אם לא השיב בודאי אינו חייב לי איכא למימר דלא דק בחשבונו ואח"כ נזכר אבל ביאורים ס"ק כ"ט נראה שהבין שגם הכא מיירי בב"ד וצ"ע:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:13
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:13](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:13)
-
-
-**(סמ"ע כ"ח) דכיון**שא"ל אני ח"ל. נ"ב צ"ע דא"כ בכי טענו חטים והודה לו בשעורי' יהי' ביד התובע לו' לא זכרתי מן השעורים ע"כ לא תבעתי עליה ועתה מתוך דבריך שמתי על לבי ונזכרתי שמגיע לי גם השעורים ואף אם גם עתה אינו עולה בזכרונו יהי' בידו לתבוע השעורי' עפ"י הודאת הנתבע שהרי זה לא אמר מעולם ובודאי אין מגיע לו בעד השעורי' ואפשר מחמת שהיה מסופק בדבר ע"כ לא תבע:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:14
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:14](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:14)
-
-
-**(ש"ך ל"ד) ואע"ג**דאי"ל מגו. נ"ב כלו' דאם הי' מכחיש בבריאת העד הוי פטור משבוע' דלהכחיש למ"ד דאמרי' מגו לאפטורי משבוע' וליכא מציאות בכה"ג לחייב ש"ד ואמאי אמרי' מחושאי ל"מ:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:15
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:15](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:15)
-
-
-**(ש"ך מ"ם) וכ"ה**להדיא בחדושי הרמב"ן. נ"ב מ"ש הש"ך שהרמב"ן ור"ן כתבו ממש כתרוצו של הריב"ם צ"ע דלפי לשון התוספת בב"ב בשם ריב"ם עיקר סברתו כיון שחייבו התורה לישבע אם אינו נשבע צריך דוקא לשלם דאף מגו אינו מועיל והא דנאמן לומר החזרתי במגו דנאנסו אף דעל נאנסו איכא חיוב שבועה מתרץ באס"ז לב"ב בשם הרא"ש והר"י דשם לא נקיט מחויב שבועה כו' דאין התחלות חלות השבועה רק כשטוען שאבד ובאונס משא"כ כשאינו טוען אבל כרמב"ן והר"ן מתרצים באופן אחר ויסודם דעד אחד הוי כשנים ולדידהו רק היכא שיש ע"א הדין כן מה שאין כן בהחזרתי במגו דנאנסו. ואם הי' רא"ש והר"ן מפרשים תרוצו של הריב"ם בתו' כסברת הרמב"ן והר"ן משום דע"א כשאין נשבעים להכחישו הוא כשנים לא היו צריכים לסברתם הנ"ל דלכך אמרי' המגו בהחזרתי משום דכ"ז שלא טען נאנסו עדיין לא נתחייב שבועה והו"ל לומר בפשיטות דבכ"מ אמרינן מגו אף שיש חיוב בשבועה ושאני בנסכא משום דע"א הוא כשנים א"ו שהיו מפרשים כונת הריב"ם שסובר דכל היכא ששייך לומר משואי"ל אותו שבועה אינו מועיל מגו ואין לחלק בין אם החיוב שבועה בא על ידי ע"א או שלא עפ"י עדים על כן הי' קשה להם דאם כן אמאי מאמינין בהחזרתי במגו דנאנסו והוצרכו לסברתם שאני התם דכ"ז שלא טען נאנסו ליכא חיוב שבועה הרי מבורר כמו שכתבתי שאין להשוות תרוצו של הריב"ם עם התירוץ שמובא ברמב"ם ור"ן. אמנם להאמור בחדושי רשב"א באס"ז לב"ב בסוגיא דנסכא דר"א ע"ש הריב"ם יש לפרש כדברי הרמב"ם והר"ן. (וגם דברי הסמ"ע והדרישה מורים שהוא לא הי' מפרש דברי ריב"ם כאשר פרשו דבריו הרא"ש והר"י הנ"ל) ומדברי חדושי הרשב"א שמובא באס"ז למסכת כתובות דף פ"ה במ"ש וא"ת וכו' ולא הוא כו' וכן דעת הריב"ם גבי סהדי דנסכא דר"א עכ"ל. נראה מבואר שהוא הי' מפרש תרוצו של הריב"ם כפי התירוץ המוזכר בחדושי הרמב"ן והר"ן הנ"ל דע"א כשאין נשבעין נגדו הוא כשניה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:16
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:16](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:16)
-
-
-**(ש"ך מ"ג) ונלע"ד**לתרץ כו'. נ"ב צ"ע כיון דליכא מגו ממילא לאו כל כמיניה לומר דידי חטפתי:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:17
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:17](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:17)
-
-
-**(נה"מ ט) וקשה**דאם כן בשטר בשני עדים כו'. נ"ב קושיא זו כבר העיר הפנ"י והפלא' ובפרטן מדברי הגמרא בכתובות ספ"ב על מתניתין אלו נאמנין להעיד בגודלן כו' ואי בגמרא והוא שיש גדול עמו הרי שאין קיום מועיל בע"א ובלא"ה א"א לומר שעלה על דעת הש"ך שיהא מועיל הקיום השטר בע"א וע"כ נ"ל דרק בממרנות שהוא תח"י הלו' דעת הש"ך שמועיל קיום ע"א ואין נאמן הלו' לומר פרעתי במגו דמזוייף שאינו יכול להעיז נגד העד שמכיר שהוא כ"י ומשקר בוודאי במה שאמר שהוא מזויף אבל בשטר בב' עדים יכול הלו' לטעון יודע אני בודאי שלא לויתי מזה כלום. וע"כ מוכרח לדעת ששטר זה הוא מזויף ולדברי ע"א שאומר שמכיר שזה חתימת העדים אינו מחויב להאמן לשלם עי"ז החוב שלא נתחייבתי מעולם ואין בטענ' כזו העזה נגד העד דהא אינו מכחישו בברי רק שאינו מאמינו ועיקר הברי שלו שיודע שלא לוה וע"כ עשה התובע זיוף בשטר או שזייף חתימתו או שעלת' למצוא עדים שקרני' אבל מקיום השטר בב' עדים יצטרך לשלם אף שיודע בעצמו שאינו חייב לו אבל כל זמן שאין הקיו' רק ע"י ע"א אינו מחויב להמצי' א"ע לפרוע מה שיודע בברי שאינו חייב ובטענ' כזו אינו כמעיז נגד העד:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:18
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:18](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:18)
-
-
-**(ש"ך ס"ק נ"ב) אין**כאן ש"ד כלל. כ"ב צ"ע דברש"י מסכת ב"מ דף נ"ח ע"א ד"ה אלא חמשים א"י בזה"ל ה"ל מוד' במקצ" ומחיוב שבועה על השאר ואינו יכול לישבע דאמר איני יודע ע"כ:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:19
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:19](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:19)
-
-
-**(ש"ך ס"ק נ"ד) ועמ"ש**לעיל סימן ע"ב נ"ב יש להסביר יותר דהחיוב בא"י אם פרעתיך הוא משום דמוקמינן בחזקת חיוב וגבי היורש לא היה עליו מעולם חזקת חיוב דאם פרע אביו מה היה לחול צד חיוב על היורש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:20
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:20](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:20)
-
-
-**(ש"ך ס"ק נ"ו) וזה**הוא מציאו' רחוק. נ"ב מפור' כן להדיא בחדושי הרשב"א וחדושי הריטב"א למסכת שבועו' כדברי הר"ן:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:21
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:21](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:21)
-
-
-**(ש"ך) הנ"ל**וגם משמע דס"ל דבהא אין היורש חייב ש"ד. נ"ב בחדושי הריטב"א כתב בשם מורו הרא"ה דהיורש חייב ש"ד שאינו יודע:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:22
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:22](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:22)
-
-
-**(ש"ך ס"ק נ"ח) מיהו**יש לדקדק עליו דיהא נאמן במגו. נ"ב יש לדחות דאין זה מגו דירא שמא רמי אנפשיה ומידכר ויתבענו בברי ויצטרך לישבע היסת ואי הוינין פטרינין לי' משבועות היסת בטענות פרעון הוי הפטור אף לאחר שנזכר התובע דהא ע"י תשובת הנתבע שפרע נזכר התובע שלו' לו ושב להיות טענת ברי ואם היה משיב שלא לוה והתובע הי' בא אחר כך בטענה שנזכר ויודע בודאי שלו' לו בודאי היה מחויב לישבע היסת ואין לומר שאם התובע אומר שנזכר שלוה לו אז מחויב הנתבע לישבע היסת ולא יפטור הנתבע מלישבע היסת רק כשאין התובע אומר שנזכר דבכה"ג יפטור הנתבע במגו. ז"א דהא יש להתובע גם כן מגו שיכול לומר נזכרתי ודע דבאלפסי פרק כל הנשבעין כ' בעסק חד גברא דא"ל לחברי' אית לי חד סהדי דאתית לביתאי ופתחי' לי דלאו באנפאי ושקלי מיני חד טעונא דכותנא ואמר לי' אין פתחית שקלית ודידי שקלית ואתה אמרת לי שקול זה בחשבונא דאית לך גבאי פסק דה"ל משואיל"מ. ודברי האלפסי הנ"ל הוכיחו הרא"ש והר"ן והרשב"א והריטב"א בפרק שבועת הדיינים דסובר האלפסי דמשביעין בטענת ספק על פי עד. ולכאורה ק' דהא לפ"ד המבי"ט הוי בכה"ג בטענת ברי ממש כיון שהנתבע בעצמו מודה שלקח טעונא ומה שאומר שהיה מויירצון התובע מוכחש בברי מאת התובע ואין לומר שאם היה הדין שאין נשבעין בטענת ספק על פי עד היה הנתבע פטור מש"ד בגוונא דלעיל במגו שלא היה מודה שלקח הטעונא ובכה"ג לא היה להתובע נגדו טענות ברי. ז"א אלא למאן דסובר מגו לאפטורי משבוע' מנא ליה שהרי"ף סובר כן. ועוד לפי התוספת בסוגיא דנסכא דלא אמרינן מגו שיצטרך לישבע מה שהעד יודע שמשקר י"ל דגם הכא ליכא מגו כלל דהא עכ"פ יש חיוב שבועת היסת היכא דאיכא ברי על פי עד העומד לפנינו (ויעוין לקמן סעיף כ"ג) ואם כן י"ל דלכך הוצרך להודות על החטיפה ולענין שהיה ברשות כדי שלא יצטרך לישבע היסת בדבר שהעד יודע בשקרו וכיון דליכא מגו אף שדחיות המגו אינו בא רק מחמת תקנת חכמים בשבוע' היסת מ"מ הדר דינא כאלו ליכא כלל מגו וקם בחיוב שבועה דאוריית' ע"פ העד וברי של התובע מצד הודאת הנתבע ואמרינן גם בהא מחשואיל"מ. ויעוין בחדושי הרמב"ן לב"ב דף ל"ג ד"ה סבור שכתב בזה"ל ולדברי תלמידי רבינו ז"ל שאומרי' אין חיוב שבוע' בע"א אלא בטוען ברי כו' ע"כ משמע קצת דלא הוי מספקא לי' שהאלפסי חולק עם תלמידיו בזה וא"ש לפמש"כ דהראי' מדברי האלפסי הנ"ל אינה מכרעת ובפרט שא' מתלמידי הרי"ף הוא הר"י במג"ש שפסק ואין משביעין על ספק ע"פ עד והוא סובר דלא אמרינן מגו לאפטורי משבועה כמ"ש בחידושי בסוגיא דקציצ' ובחדושי הרשב"א שם איתא שהר"י במג"ש הביא ראי' לדבריו מחויב שבועה נגד עד שאין פוטרין אף היכא דאית ליה מגו דהרשב"א מדחה ראייתו מעד אחד כסברת הריב"ש שבתוספת בבא בתרא בסוגיא דנסכא:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:23
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:23](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:23)
-
-
-**(ש"ך ס"ק ס"ה) כ"כ**בת' מהר"ר כו'. נ"ב יעוין מל"מ פרק ד.' מהלכות שאלה ופקדון דין א':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:24
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:24](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:24)
-
-
-**ש"ך ס"ק פ"ב שהמעש'**שם היה באחד שתבע את חבירו כו'. נ"ב לא הבנתי מה רגלים לדבר יש באותו מעשה ובכוונת ר"ב נרא' שמחלק בין היכא שהתובע ה"ל למידע אם היה חייב לו ובכה"ג אם מוד' בעצמו שאינו יודע רק ששמע מפי אמר אין להשביעו דאי כן היא כדברי האחר היה התובע בעצמו יודע ג"כ. אבל בהך מעשה שאמרו לו אחרים שגזלתו בא לידו שלא בפניו לא ה"ל למידע דראוי לו שיסתפק:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:25
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:25](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:25)
-
-
-**(ש"ך הנ"ל) ומייתי**ראיה מהא דאמרינן בפרק המפקיד. נ"ב ל' זה אינו מדוקדק דהא דין זה מפורש בדברי הגמרא במסכת קידושין דף מ"ג והשתא דתקנו רבנן ש"ה. והתה"ד מסביר דטעם שהוא כעין דין משביעין אותו שבועה שאינו ברשותו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 75:26
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:26](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/75:26)
-
-
-**(ש"ך ס"ק פ"ח) שטען**מתחלה איני יודע. נ"ב צ"ע דבכה"ג אם נמצא השטר אחר כך מבורר להלוה בעצמו שחייב לשלם ואם כן מה"ת יהי' צריך המלוה לבטל השטר להפסיד ממונו אף אחר שידע הלו' בעצמו שחייב לו ופשטות לשון הטוש"ע מודה דמיירי רק שהלו' טוען בברי שאינו חייב שאין להכריחו לישבע היסת עד שיבטל המלו' את השטר דאמרינן למלוה או קבל שבועתו ויפטור בו ממך או המתין עד שתמצא שטרך. אבל כשהלוה בעצמו טוען א"י ביד המלוה לומר אני מקבל שבועתו שא"י ואם יזכור הלוה בעצמו אחר כך שלו' ממנו בודאי יהיה מחויב לי לשלם כמו כן אם אברר לו חיובו ע"פ השטר כשאמצאנו דלא גרע מאלו נזכר בעצמו:
-
-
-
-## Siman 77
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 77:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/77:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/77:1)
-
-
-**(סמ"ע ס"ק י"ג) מכל**אחד החצי הלא כבר נתבאר. נ"ב הקושיא שם לדעת הטור שפוסק כהרא"ש דיכולין לגבות הכל מאיזה שירצה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 77:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/77:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/77:2)
-
-
-**(ש"ך ס"ק יב) שהרי**כופר ה"ל כאין לו כו'. נ"ב לכאורה נר' דמ"מ אין צריך לשלם עד שיתבע המלוה את הב' וישביענו היסת ובפרט היכא שביד המלוה להשביע את השני ש"ד כגון להכחיש את העד וכדומה דסתם בני אדם אין נשבעין לשקר ויצטרך להודות ולשלם ואם לא יודה וגם לא ירצה לישבע נחתינין לנכסיו וא"כ מיושב קושית הב"ח שמביא הש"ך בס"ק י"ג דשפיר נ"מ במאי דהוי נוגע דאי לא היה נחשב לנוגע והיה אפשר לחייב בעדותו של זה את הב' ש"ד לא היה ביד המלוה לגבות כולה מזה עד שיעמיד את השני לדין וחייבו שבועה דאורייתא:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 77:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/77:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/77:3)
-
-
-**(ש"ך ס"ק י"ט) לתקוני**שדרתיך ולא לעוותי. נ"ב בודאי אין כח ביד שותף אחד להפסיד בידים ממון שותפו' רק היכא שמואל מחמת טעם הנראה לעינים שנגרר בזה טוב' להשותפות או שמתפשר עם לוה אלם או עני מקבל מקצת הוי כמו שמוכר שותף א' מסחור' השותפת או שט"ח השייך לשותפו' ויעוין בסימן קע"ו בסעיף י"א בהרמ"א ובסעי' מ"ב:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 77:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/77:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/77:4)
-
-
-**(מחבר) ס"ק י) חיייבת**לפרוע החצי. נ"ב ואם טוענת שכל המעו' לקח הבעל יעוין ת' שבו"י סי' קנ"ה מה דיני' נגד היורשים:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 77:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/77:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/77:5)
-
-
-**(ש"ך ס"ק ל) ואם**לא כן נהי כו'. נ"ב מעש' בא לפני באחד שהשיא בת אשתו ולוה הוא לאשתו איז' סך לצורך השלמת הספק' נדוני' בת האש' ומת' ופסקתי שמנת מכתובת' חצי החוב דליכא אומדנא דהבעל קיבל ע"ע כולו מאחר שהי' לצורך קצת האש' ואפשר לא קיבל ע"ע רק חצי:
-
-
-
-## Siman 78
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 78:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/78:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/78:1)
-
-
-**(ש"ך ס"ק ז) שלא**הייתי נאמן כו'. נ"ב י"ל דאמרי' לפי שעלה בדעתך שתהי' נאמן על הפרעון השני אם יכחישך לחנם פרעת לו דהיית נאמן בטענתך הראשונ' דפרעתי חוך הזמן במגו דפרעתי עכשיו אמנם לפי הנרא' מדברי הסמ"ע עיקר הטעם כיון דחזק' מעיד שטען בתחל' שקר בב"ד הוי הוחזק כפרן דאינו נאמן לעולם לפטור מאותה תביעה בלא ראיה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 78:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/78:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/78:2)
-
-
-**(ש"ך ס"ק י"ב) אלא**ודאי ה"פ לפי דר"ל כו'. נ"ב מדברי ר"ח וריב"ש ורבינו יונה ותוספתא והרא"ש המובא באס"ז לב"ב מבואר כדברי המחבר:
-
-
-
-## Siman 79
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 79:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/79:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/79:1)
-
-
-**(מחבר ס"ק ג') מי**שהודה כו'. נ"ב יעוין מה שכתבתי לקמן בגליון הש"ך בסי' פ"א ס"ק סמ"ך.
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 79:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/79:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/79:2)
-
-
-**(רמ"א) הנ"ל**בסה אינו נאמן. נ"ב צ"ע אם אין ביד הלוה לומר אישת בע לי היסת דלא פרעתיך ובסברא יש לחייב את המלוה שבועה בכה"ג כיון דלא הוחזק הלוה כפרן שבתחלה הודה שלוה ועתה בא בטענה נזכרתי רק שאין יכול לפטור א"ע בזה מטעם שכתב הסמ"ע די"ל דמשום ששמע מעדים חוזר בו עכ"ז מה"ת להחזיק שבודאי משקר ושהעדים טועים הן. ואם הדין שבכה"ג צריך המלוה לישבע הוי א"ש מ"ש הרמב"ם גבי האומר לא לויתי אין משביעין אותו היסת הואיל והוחזק כפרן לממון זה כלומר דאף אם הלוה טוען נזכרתי שפרעתי אין משביעין את המלוה' היסת כיון שהלוה הוחזק כפרן מה שטען תחלה לא לויתי אמנם ל' הרמב"ם מורה שהלוה עומד בטענתו הראשונה ואינו טוען כלל עתה שפרע וע"כ השיג הראב"ד עליו ותירוץ הש"ך בס"ח ג' אינו מכוון יפה לכי משמעות ל' הרמב"ם ואני תרצתי באופן אחר דברי הרמב"ם ורשמתי במה שכתבתי בגליון התומים:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 79:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/79:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/79:3)
-
-
-**(ש"ך ס"ק ט"ו) דין**זה צ"ע בעיני כו'. נ"ב יעוין לקמן סימן קמ"ט ובסמ"ע שם ס"ק ח' ויעוין חדושי רשב"א למסכת קידושין דף ס"ה ע"א ד"ה אמר רב:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 79:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/79:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/79:4)
-
-
-**(סמ"ע ס"ק טו) והוציא**עליו כתב ידו כו'. נ"ב צ"ע להך שיטה בסי' ס"ט דנאמנים בטענות פרוע נגד כתב יד א"כ יכול לטעון גם טענות אמנ' במגו דפרוע ואמאי מוחזק כפרן במה שטען להד"מ אולי באמת לא לוה והכת"י לאמנ' דלא חש לזה כיון דנאמן לטעון אמנה. ויעוין באו"ת סי' מ"ו ס"ק א'. ויעוין לקמן סימן קכ"ו סעיף י"ב בהג"ה דנאמנים נגד כת"י לומר טעיתי ויעיין בסי' פ"א בש"ך ס"ק מ"ג ויעי' לעיל בש"ך ס"ק י"א ובסימן פ"ב בסמ"ע ס"ק נ"ג:
+(ס"ק ה') כיון שעיניו חוץ למים נ"ב הכוונה דרמ"א מדייק דה"ה לענין לבו רואה את הערוה וכן כתב בד"מ ע"ש:
 
 
 
 ## Siman 81
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 81:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 81:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/81:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/81:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/81:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/81:1)
 
 
-**(ש"ך ס"ק ט' וגם דוקא אשה כו'**נ"ב צ"ע דבמרדכי בשם ראבי" איתא בזה"ל והשיב כיון שלוותה בפניו ושתק הוי כאילו הודה שיש הז' זקוקים בידו שאין לו חלק בהם ואך שבא לידו בין במציא' בין שמעיסתה קמצה הודה ששלו הם כו' ע"כ. וביותר צ"ע דברי הט"ז באה"ע סוף סי' ק"ו שמעתיק דברי המרדכי הנ"ל ומפרש שהטעם שמועיל השמירה בזה הוא מפני שדבר ברור הוא שהוא חייב כגון כתובה דעומדת לפרוע עכ"פ אחר שתשבע כו' יעו"ש:
+(במ"א ס"ק א') מסתמא גם הוא יכול לאכול אבל אם ידוע דאין יכול לאכול כגון דחליש כצ"ל:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 81:2
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/81:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/81:2)
+## Siman 90
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 90:1
 
-**(ש"ך ס"ק ס') הב"י**והד"מ קצרו בכאן כו'. נ"ב לפ"ד הד"מ בת' שבמרדכי דין תקכ"ד הא דאינו נאמן לומר טעיתי במגו דלהד"מ אינו מטעם דטעות טענה גרוע הוא ואנן סהדי דמשקר אלא משום דכל הודאת בעל דין כעדים וכשם שאין בע"ד נאמן לומר שעדים שהעידו טעו אף היכא שיש לו מגו כך אינו נאמן על הודאת עצמו שהיה בטעות אף דאי"ל מגו דהוי כמגו במקום עדים. אמנם כ"ז הוא משום דמחזקינן בסתמא שאין דרך בני אדם לטעות בהודאתם אבל אם הי' מקום לומר שדרכי ב"א להודות בטעות לא היה שייך לבטל המגו משום דהוי כמגו במקום עדים דהא העדים עצמם היו ג"כ נאמנים. ואפי' בלא מגו לו' טעינו בדבר שדרכו לטעות כמבואר בהלכות עדות ומקורו בר"ן רפ"ק דר"ה יעו"ש. ולפ"ז י"ל דהרי"ף הכריח דטעיתי לאו טענ' הוא דאם לא כן בכל השטרות נמי לטעון טעיתי וכיון דלאו טענה הוי כל סתם הודא' כמאה עדים בדבר שאין דרכי ב"א לטעות ממילא קם הדין שאף מגו אינו מועיל לבטל הודאתו שהוא כעדים דמגו נגד עדים לא מהני. וצ"ע על הרמ"א שכאן מורה לשונו כדברי מהר"מ הנ"ל במ"ש דהודאת פיו הוי עליו כעדים. ובסי' קכ"ו סעיף י"ג נראה שלא נחית לטעם הנ"ל דהוי כאנן סהדי דלא טעי. ויעוין לעיל סי' ע"ט ס"ג שתופס להלכה בש"ע כדעת הרמב"ם במודה בבית דין שהוא חייב ואחר כך טוען שנזכר שפרע והרי עדים שהוא נאמן ובבעה"ת שער י"א מביא שהר"י במג"ש סובר דאינו נאמן לו' נזכרתי ואחרי שמביא דברי הרמב"ם וכ' ומסתבר כוותיה חזר וכתב בזה"ל ונוכל להעמיד דברי הר' יוסף הלוי ז"ל דל"ד לההיא דגיטין כו' (מעשה דגנאי) אבל טענו חבירו בבית דין לויתיך מנה וא"ל חבירו הן ואחר כך הביא עדים שפרע חייב שהרי אין לו עדים על הודאתו שעשה עכשיו שהוא בטעות וכיון דפרעיה מידכר דכירי אינשי כו' יעו"ש. היוצא מדברי בעה"ת דבפרעון אינו רגיל להיות שכיח מהלוה כמו שאמרו בסוגיא דפוגמ' דפרע דייק וממילא הוי מילתא דרמיא עליה ואין עשוים לשכוח ואם כן לדעת מהר"ם דכל הודאת פה דינו כעדים שאינו חוזר ומגיד אף באמתלא שאין רגיל להיוח וכנ"ל מהראוי שלא יועיל להלו' לבטל הודא' בטענו' נזכרתי שפרעתי אף שיש עדים על הפרעון ולמה תפסינין בזה להלכה כדעת הרמב"ם ולא אמרי' דכשם שאין ביד עדים לחזור מעדותן כשאומרים נזכרנו עתה מה שהי' שכוח מאתנו אז כשהעדנו כן שורת הדין בהודעת בע"ד שהוא לדעת מהר"ם כדין הגדת עדים:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/90:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/90:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 81:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/81:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/81:3)
-
-
-**(סמ"ע ס"ק נ"ד) וגם**יגולה הדבר כו'. נ"ב לכאור' יש נ"מ בין שני הטעמים באם בן שהוא יחיד לאביו הודה בחוב לאביו כשהי' שכ"מ:
-
-
-
-## Siman 82
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 82:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/82:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/82:1)
-
-
-**(ש"ך ס"ק א) הכל**דברי שגגה הם. נ"ב בער אני ולא אדע הלא הגד"ת בעצמו א' כת' מדברי רבא נשמע למ"ד מודה בשטר שכתבו א"צ לקיימו הלוה נאמן לומר אמנ' היה דברינו אבל למ"ד צריך לקיימו כשם שהלוה נאמן לומר פרעתי כמו כן נאמן בטענות אמנה והתחלו' פלפולו על הב"י היא שלא היל"ל דמימר' היא בפ"ב דכתובות דלוה שאמר שטר אמנה הוא נאמן הלא לא בפירוש איתמר כהך מימר' כ"א מכללו נשמע ואחר זה מקשה הגד"ת דלדינא י"ל דאף למ"ד מודה בשטר שכתבו צריך לקיימו מ"מ אינו נאמן בטענות אמנה כמו העדים כדברי רב כהנא כו' מ"ט כיון דאעולה לא חתמו וכן לר"ן עדים שאמרו אמנה היה דברינו אינו נאמן אף דר"ן סובר דמודה בשטר שכתבו צריך לקיימו יעו"ש בתוס' ד"ה אימא וכו' וא"ת ודלמא ר"ה מיירי במודעה ואמנה דאפי' ר"ן מודה כו' מזה הוכיח הגד"ת דלר"ן דין עדים ולוה שוים כשם שעדים אינם נאמנים לומר אמנה כן גם הלוה אינו נאמן כן תורף דברי הגד"ת ומ"ש הגד"ת שלשון הר"ן הם דברים מגומגמים כונתו דלא הוי לר"ן לומר למסקנ' דש"ס אלא דמרבא מוכח כן משא"כ למסקנ' דאוקמת' דרב אשי ודברי ר"ן:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 82:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/82:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/82:2)
-
-
-**(ש"ך סק"ב) העדים**רשעים אפ"ה נאמן. נ"ב יעוין תוס' כתובות דף י"ט ע"א ד"ה אימא הל' כו':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 82:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/82:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/82:3)
-
-
-**(ש"ך סק"ג) דא"א**מגו במקום חזקה אפי' נגד חזקת ממון. נ"ב ל' זה מגומגם והכי הל"ל דא"א מגו במקום חזקה אף דאיכ' חזקת ממון בהדי מגו וכן מוכח מסי' ע"ט אבל מה שציין עוד מסי' צ"ט אינו מובן דהתם הוי מגו נגד חזקה שכל מה שתחת יד אדם הוא שלו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 82:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/82:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/82:4)
-
-
-**(מחבר סעי' ו) היה**המלוה ת"ח. נ"ב יעוין בס' כנ"י סי' צ"ה ומסיים שם בזה"ל ותיתי לי שמימי לא פסקתי לת"ח בכופר הכל שבועה כ"א קבלה בחרם וכן המנהג בכל מדינות פולין ברב ויושב בשבועת היסת לפסוק קבלות חרם בצינעא בכבוד לפני שלוחי דבי דינא כו' ובפרט היום לא נפישי רחימי לת"ח ורבני ארץ ונותנים עיניהם בממון שלהם ורוצים למשלפי גלימא מנהון ויודעים שהת"ח לא יזלזלו א"ע ובע"כ שלא בטובתן בהכרחם לפשר ע"כ לשבור זרוע ידים ומוטל על כל ב"ד לקיים עשה דכבוד התורה את ה' אלקיך תירא כו' יעו"ש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 82:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/82:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/82:5)
-
-
-**(ש"ך ס"ק כ"ח) אינו נרא' בעיני כ"ב יעוין בגליון כללי מגו אות ט"ו:**
-
-
-
-## Siman 83
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 83:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/83:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/83:1)
-
-
-**(ש"ך סק"ב) דבכה"ג**לא הו' כזכי. נ"ב צ"ע דגם כה"ג אם אין לו מגו דהחזרתי אינו נאמן שזה המשלח חייב לו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 83:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/83:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/83:2)
-
-
-**(ש"ך סק"ז) וכ"ה**בחדושי הרמב"ן פ' חזקת הבתים להדיא. נ"ב אמנם מדברי הרמב"ן שמבואר באס"ז ריש ב"מ בד"ה והאומר חצי שלי אי' בזה"ל והדין שאמרו שאין אמרי' מגו לאפוקי ממונא אפשר הוא. אבל יש לי לדקדק עליו ובפ' ח"ה מתבאר בס"ד עכ"ל. ונשמע עוד שם מדברי הרמב"ן דאף אי אמרי' מגו להוציא מ"מ יש גוונא דלא אמרי' עד"מ כשא' טוען לחבירו שמגיע לו ממנו חוב ממון והלה כופר וביד הנתבע יש כלים עשוין להשאיל ולהשכיר שקנאם מהתובע וביד התובע הי' לטעון על אותן הכלים שהשאילם לא היה נאמן להוציא בטענ' זו הכלים ממנו עכ"ז אינו נאמן על תביעת חובו במגו שהי' יכול לטעון שקר שלא מכר לו אותן הכלים ומגו להוציא כזו וכדומה לזה בודאי לא אמרי' זה תורף כוונת הרמב"ן יעו"ש:
-
-
-
-## Siman 84
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 84:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/84:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/84:1)
-
-
-**(ש"ך סק"ד) ועוד**נראה לכאורה ראיה כו'. נ"ב יעוין בפרישה סי' נ"ג שע"פ דבריו שם אין מקום לראי' זו:
-
-
-
-## Siman 85
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 85:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/85:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/85:1)
-
-
-**(ש"ך סק"ג) בסה"ד**על דבר אחר בזה לא הימני'. נ"ב לא הי' צריך לזה לפמ"ש בכללי מגו אות ה' דלא אמרינן מגו דהוי מצי להכחיש עדים פסולים. וצ"ע קצת לפי מה דאיתא בסי' ע"ה ס"א דנאמנות עדיף ממגו א"כ הכא שאין מועיל נאמנות מכ"ש שלא יועיל מגו וי"ל מה דנאמנות טוב יותר ממגו הוא משום דכל תנא שבממון קיים כיון דהימני' כבי תרי מכ"ש דהימניה כנגד מגו וכיון דהימני' הימני' משא"כ הכא דכל הריעות' הוא למה מכרת לזה הלא יהי' לזה עליך פתחון פה לומר אלו הייתי חייב לך כו' והוי כאנן סהדי שאין אדם עושה כן שיהי' עליו פתחון פה שפיר נכון לומר דהיכא דהו"ל מגו ישפוט כל השומע שהאמת כדבריו ולא יחול עליו שום פתחון פה דהמגו משוו לאומדנא דמוכח שהאמ' כדבריו אמנם א"כ נכון לומר דהכא אינו מועיל אלא מגו טוב דמג' גרוע לא הוי אומדנ' דמוכח לבטל פתחון פה. ולפ"ז אף אם הי' מועיל דאי בעי היה מעיז להכחיש הקרובי' מ"מ הכא אין מועיל מנו כזה דעכ"פ מגו גרוע הוא ובלא זה אף אם היה הדין שיהי' נאמן לומר שהשטר מכר נחתם בשקר ויאומן נגד עידי השטר מצד הנאמנות שנותן לו הלוה עכ"ז כיון דבאמת העדים כשרים רק שהלוה פסלם נגד עצמם במה שהאמין את המלו' כבי תרי א"כ הוי שפיר פתחון פה נגד המלו' ואנן סהדי שבודאי נפרע השטר וכדברי הלו' כן הוא שכבר פרע השטר:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 85:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/85:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/85:2)
-
-
-**(סמ"ע סק"ה) בסה"ד.**ש"מ דגמיר והקנה לי'. נ"ב צ"ע דהא בתלי דזבין אף בידוע שלא היה צד מציאות למסור מודע' ועדים ראו והכירו בנאנסו אעפ"כ זביני' זבינא דאמרינן דאגב אונסי' גמר והקנ' אבל הכא לא נתכוין זה המוכר שלא יהי' זביני' זבינא אלא באמת גמר ומקנה כי ידע שיהי' בידו לשוב ולטרוף השדה בגביות חובו ממנו כל עיקר מודעא בזה אינו לבטל רק שלא יהי' פתחון פה לזה לומר אילו הייתי חייב לך ובזה דעת רבנן דאדמון שיכול לומר כיון דחברא חברי' אית להו ע"כ מנעתי א"ע מלמסור מודע' והייתי בטוח שתקובל אמתלא זו ממני בב"ד שלא להאמין את שכנגדי על שטר שבידי עליו כי אין על דעתי לבטל מכירתו לו כ"א לגבות חובי מאותו השדה (יעוין בט"ז ובהגהות ח"צ ואם ישלם לי החוב אני מרוצ' שתשאר השדה קנויי' לו אף שאין אדם מוכר לרצונו שדהו שלא בשעת דחקו מ"מ בכה"ג שהציל א"ע להגיע פרעון חובו על ידי מכירה זו גמר והקנ' לרצונו או אגב אונסו שהיה צריך להיות בטוח שיגיע לפרעון חובו. ויש להסביר יותר דבכל מכירה באונס כיון דיש סברא לומר דלמא גמר והקנה ע"כ אף אם טוען שלא גמר והקנ' הוי כדברים שבלב ולא מתבטל מעשה המכיר' על ידי מה שה' בלבו שאינו גמר ומקנ' ונשאר מעשה המכיר' בתקפו אבל כאן אין אנו דנין על בטול המכיר' דהא באמת המכירה נשאר קיימ' וביד הלוקח לשל' החוב שבשטר במעו' להחזיק בקנייתו ואין אנו באנו לדין בכללא אלא מחמת ריעותא בתביעת החוב שבשטר שהלו' טוען אלו הייתי חייב לך כו' ודי בזה מה שנותן הלה אמתלא שלכך מכר השד' כדי שיהיה בטוח על חובו. ואדמון סובר שלא הוי אמתלא משום דה"ל למסור מודעא שעוש' מפני כן ורבנן סברי שיוכל לומר כן כיון דחברא חברא אית ליה היה ירא להודיעו לעדים מה שמכר מכר והוא יגיע לפרעון חובו עכ"פ או במעות או בגבי' מאותו שדה וכן הוא לשון המשנ' מפני שהוא יכול למשכנו ומטעם זה אינו יכול לבטל המכיר' כיון שלא מסר מודעא וכן מבואר להדיא ברמב"ן המובא בש"ך לקמן בסק"ז בזה"ל דמחל לו השד' ומכירתו קיימת אף ע"פ שאותה מכירה היתה כדי למשכנ' עלי' הואיל ולא מסר מודעא:
-
-
-
-## Siman 86
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 86:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/86:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/86:1)
-
-
-**(ש"ך סק"ה) תדע**דאל"כ קשה למה כתב הרשב"א. נ"ב צ"ע דהרשב"א לא כתב שם גבי פקדון דהגבי' הוא מטעם שעבודא דר"נ וא"צ לזה רק כיון שהפקדון בכל מקום שהוא הוי כאילו הוא ביד הלו' ויכול המלו' לגבו' ממנו ואין ביד הלוה לסלקו בקרקע היכא דאי"ל זוזי או מטלטלין:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 86:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/86:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/86:2)
-
-
-**(ש"ך הנ"ל) ואם**איתא הול"ל דהיינו דוקא כו'. נ"ב צ"ע דהא דברי הרשב"א שם על דברי גמרא היכ' דל"ל נכסי מאי איכא למימר משום דאמרינן ליה כי היכא דאשתעבדנא לך כו' מזה הוכיח הרשב"א דאף בלא תבעו בב"ד ביד הלוה לשלם מעצמו מדרבי נתן:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 86:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/86:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/86:3)
-
-
-**(נה"מ ג') ונרא'**ליישב כל הקושי' כו'. נ"ב יעוין בק"א מחדושי רשב"א לקידושין שהאריך דאין נכסי יהודה משועבדים לראובן מדין שיעבוד ולבסוף הניח בצ"ע מסוגיא דפסחים דף ל"א דמפרש טעמא דר"נ משום דר' נתן כי היכא דמשעבדת ליה משעבדת לב"ח דאבוהון ויעוין מ"ש בתשובתו בספר תולדות אדם סי' שפ"ט ובחדושיו לקדושין דף ט"ו כתב דדינו של ר' נתן הוא משום דה"ל כעין הפוכי מטרתא כו' יעו"ש (ולפ"ז אין לדמותו לערב) דהא כאן יש דמי הלוה ביד השני וכשגובה הלוה ראשון מן השני בע"ח שלו גוב' ממנו אם כן מעת' מוציאין מהשני ונותנין לבע"ח דהפוכא מטרתא ולולא שגילה הכתוב ונתן לאשר אשם לו הוי מצי השני לומר לאו בעל דברים דידי את ומ"ש הרשב"א שם דאם יש נכסים ללוה ראשון אין מוציאין דיכול לומר הנחתי לך כו' ואין מוציאין מנכסים משועבדים יש להסביר דבכהאי גוונא לא שייך הפוכי מטרתא דאף אם יגבה הראשון מן השני אינו ברי שיהיה גבייתו לבעל חובו דהא יש בידו לסלקו בנכסים שיש לו בלא"ה והמעיין היטב מ"ש הרשב"א במקומות שציינתי יראה שאינ' מכוונים למ"ש המחבר כאן וסבר' המחבר שהלוה השני אינו אלא כערב מובא באס"ז לב"ק בשם גדולי המפרשי' ויעו"ש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 86:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/86:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/86:4)
-
-
-**(נה"מ הנ"ל) ועוד**דאם היה כו'. נ"ב יעוין באס"ז לב"ק דף מ' ע"ב מ"ש בזה בשם חכמי הדור ובכתוב' דף פ"ה ע"א משנה והיה לו פקדון כו' ובפנ"י שם ד"ה מי שמת ובאלפסי:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 86:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/86:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/86:5)
-
-
-**(ש"ך י"א) ולפענ"ד**לק"מ מהתם כו'. נ"ב כן מתרץ הרשב"א בחידושיו לכתובות דף י"ט ומובא באס"ז יעי"ש ויעוין לקמן סימן ק"א בש"ך ס"ק ג' והמעיין בצדק דברי הריטב"א הנ"ל וביותר דברי הר"ן יראה שגם הם נתכוונו בתרוצם כמו שמתרץ הש"ך. ובהתחלות הקושיא שמקש' הר"ן סבר כיון דאמרה תור' שיעבודא דר' נתן משועבד מיד הבעל להנחבל וכל המאתים של הכתובה שהוא חייב לאשתו על ספק שאינם נחשבים כמו חוב ודאי רק לסך מאה שייכים בשיעבוד דר"נ להנחבל בעד המא' דמי החבלה ותו לא תוכל האש' למחול וסבר הר"נ שמה שאמרו שם בגמרא ותזבון לכתובת' כו' היינו שיוחלט להנחבל כל המאתים בעד חוב מאה מדין שיעבודא דר"נ ולכך הי' קשה ליה למה אמרו כל לגבי בעל' בודאי מחל' גם הלשון בקושית הגמר' דאי מחלה כו' ק' דהא שיעבודא דר"כ א"י למחול וע"ז מתרץ הר"ן דהתם הכוונ' שיוחלט לו דרך מכיר' ולא מצד שיעבודא דר"נ כי הבעל אין מחויב עתה לשלם שיהי' שייך לו' שיעבודא דר"נ דמוציאין מזה ונותנין לזה ולזה מדויק מאד ל' הר"ן שכ' בזה"ל דהתם לאו מדר"נ אתינא עלה כו' אלא דאמרי' דתזבנה לכתובה לההיא דחבלה ביה ולמאי דפרכינן מהדרינן דכל לגבי בעל' מחלה כו' עכ"ל הרי מבואר מדבריו אלו שס"ד בקושייתו דכוונת הגמרא התם שנחליט לו הכתוב' מדין שיעבודא דר"נ והמעיין בחדושי הרשב"א למסכת ב"ק שם בד"ה ומכאן משמע מבואר דאם היה שייך דין גביה בב"ד מטעם שיעבודא דר"נ ואם היה הב"ד מחליטין כתובה של מאתים בעד מאה שמגיע לנחבל מצד שאינו שוה יותר כעת בטוה"נ רק מאה היה שורת הדין שלא יהיה ביד האש' למחול דגביות ב"ד דאורייתא אמנם באמת קודם זמ"פ לא שייך שיעבודא דר"נ ע"כ אי אפשר להחליט הכתוב' להנחבל דרך גביות ב"ד כ"א דרך מכירה אכן ביד' למחול הרי מבואר כמ"ש לעיל בביאור דברי הר"ן
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 86:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/86:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/86:6)
-
-
-**(נה"מ ה') שמא**לותה אחר גירושין כו'. נ"ב יעוין במהרש"ל שמתרץ דבכתובה לא שייך שיעבודא דר"נ משום דלא ניתן לגבות ולא חל שיעבוד מחיים יעו"ש ובאינה תחתיו שייך בודאי שיעבודא דר"נ גם בכתובה דהא כבר ניתנ' לגבות ע"כ צ"ל דמהרש"ל לא אמר תרוצו רק לפי שיטת רש"י שם בב"מ שמפר' שמיירי בעודה תחתיו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 86:7
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/86:7](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/86:7)
-
-
-**(ש"ך י"ז) ועוד**דלא אתי שבועה דרבנן ומבטל שיעבודא דאורייתא. נ"ב צע"ג דהיכא דמית לוה לא הוי שיעבודא דר"נ רק כשגבו היתומים קרקע מהלוה של אביהם אבל גבו מטלטלין דינם ככל מטלטלי דיתמי דליכא בכה"ג שיעבודא דר"נ כמבואר להדיא בפרק כ"ש דף ל"א ע"א ובתוס' שם ד"ה משתעבדנא ומה שגובים עתה גם מטלטלי דיתמי הוא רק לתקנות הגאונים דמטלטלין דיתמי משתעבדי לבע"ח ע"כ ביד ראובן המלוה הראשון לגבות מטלטלין מלוי שהוא לוה משמעון אבל אין בזה משום לתא דאוריית' מצד שיעבודא דר"נ:
-
-
-
-## Siman 87
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 87:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:1)
-
-
-**(ש"ך א') וגבי**חפץ היה מוחזק כפרן. נ"ב גם בתביעת חפץ משכחת לדעת המחבר כגון שתבעו חפץ פלוני השאלתי או הפקדתי בידך והלה מודה רק שטוען שאח"כ קנה ממנו אותו החפץ והי' נאמן בטענ' זו במגו שלא היה מודה שבא לידו דרך שאלה ופקדון או במגו דהחזרתי וכשבאו עדים ומעידים שבא לידו דרך שאלה או פקדון וגם מעידים שראו אותו החפץ עתה בידו ואין לו שום מגו אינו נאמן בטענתו אשר יאמר שקנה אותו החפץ מיד המשאיל או המפקיד ושייך בזה דינו של ר"ח קמייתא שע"י העדים הוא מחויב להחזיר אותו חפץ להתובע אבל לא הוחזק כפרן על טענתו שטען שקנה חח"כ אותו חפץ ויכול להיות שהאמת אתו רק שאין אנו מאמינין לו כי אין לו מגו ואף שבכה"ג צריך התובע לישבע היסת שלא מכר לו החפץ עכ"ז ל"ד לדין נ' דחבלה דשם אינו זוכה ליטול כ"א ע"י השבועה משא"כ הכא דהשבועה אינו להיות נוטל מחמתה רק היסת בעלמא להכחיש טענות השני ככל כופר הכל שכן דעת המחבר בסי' קל"ג ס"ה לפ"ד הש"ך שם שנוטל התובע בלא שבועה כלל רק שאחר כך יכול הנתבע להשביעו היסת עד"ז הוא גם בנסכ' דר"א שאחר שמחזיר הנסכ' מדין מחשואיל"מ יכול להשביעו היס' שהנסכ' לא היה של החוטף ואפ"ה יש קרבן שבוע' העדות במשביע ע"א מנסכ' ולא מיקרי גול"מ מחמת השבועת היסת וכל עיקר יסוד הר"ן גבי נו"ן דחבלה דלא מיקרי מב"מ הוא משום דאינו אלא גול"מ מצד מי יימר דמשתבע כדאי' בפ' שבועת העדות דף ל"ב כן תורף דבריו שם ומינה דהיכא דליכא אלא שבועת היסת דלא מיקרי גורם לענין שה"ע כמו כן הכא שדינו כדין נסכא לפ"ד הש"ך לקמן סי' קל"ג ס"ק ח' דלדעת המחבר צ"ל תחלה החזרה ואח"כ הוא שיכול להשביעו היסת אבל אינו יכול לעכב החזרה עד שישבע היסת ואף לפי משמעות דברי הסמ"ע והטור שם דאינו מחזיר רק אחר שישבע היסת יש ג"כ סברא לומר דלא מיקרי מחמת זה רק כגורם דלא נשמע דהיכא דשייך מי יימר דמשתבעת דלא הוי אלא כגורם רק היכא שאינו זוכה ליטול רק מחמת השבוע' משא"כ כשאין חיוב השבועה רק היסת ועכוב החזרה עד שישבע ההיסת אינו רק דרך עיקול שלא ישמוט א"ע אח"כ מלישבע וע"כ דעת המחבר שם דכנגד היורשים א"צ שבועה כיון דליכא טענת ברי א"א להשביעו אחרי שהחזיר החפץ ליד התובע ואף לדעת הרמ"א שם דגם נגד היורשים צריך לישבע דמשמע שסובר דחיוב שבוע' חל קודם החזרת החפץ י"ל דז"א אלא היכא שאינו ידוע שבא ליד אביהם בתורת שאלה אבל בגוונא שכתבתי כשיש עדים שבא החפץ בתחל' ליד המחזיק בתור' שאלה או פקדון וגם עתה ראוהו בידו רק שהנתבע טוען שאחר שבא לידו בשאלה או פקדון קנה החפץ מבעליו צריך להחזיר לו בלא שבועה כלל רק שלאחר החזרה יכול להשביעו היסת דע"י העדאות עדים כנ"ל הוי חפץ בכ"מ שהוא בחזקת בעליו המשאיל או המפקיד וכאלו לא יצא מרשותו ליד השואל או הנפקד והוי בידו ורשותו ממש וליכא ח"ש לצורך קבלת החפץ בהחזרה רק אחר החזרה יכול להשביעו כאשר כן הדין גבי נסכא ואף אם בידו לעכב החזרה דרך עיקול על קיום שבועת היסת לא נחשב עי"ז לגורם וכנ"ל אלא כחיוב ממון גמור ויש חיוב שד"א מדר"ח קמייתא ואף שזה עומד בטענתו שקנה הפקדון מ"מ כיון שהדין נותן שיהיה הפקדון של התובע מחמת העדאות שני העדים שמעידים שבא ליד זה בתורת פקדון ושראו בידו מיקרי פסק ב"ד זה כהעדאות עדים דר"ח קמייתא כן מבואר למבין מתוך דברי הש"ך בסימן ע"ה ס"ק י"ט ממה שמביא ראיה שם מדברי הגמ' ותנא תונא כו' כיון דתפס אנן סהדי כו' וה"ה התם ג"כ זה עומד בטענתו שמה שתפס חבירו הוא שלו שחטף מידו עכ"ז כיון שהדין להחזיק ביד התופס הוי כהעדאות עדים לענין ח"ש דאורייתא כמב"מ כ"כ הכא שורת הדין להחזיק הפקדון בכל מקום שהוא בחזקת המפקיד:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 87:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:2)
-
-
-**(ש"ך ד) הוא**הרשב"א והרא"ה כו'. נ"ב יעוין בתשובה המיוחסת סי' פ"ד מ"ש ואם אין לו עדים כו' ובא הלוה במעותיו בידו כו' יעו"ש מזה מבואר שדעתו דמשכון לא מיקרי הילך:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 87:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:3)
-
-
-**(נה"מ ס"ק א) או** שעומדים בשוק. נ"ב לכאורה יש ראיה לזה מדברי הראב"ד שמובא באס"ז לב"מ ד"ה והראב"ד ז"ל כו' אלא דליכא הכא תובע ונתבע שיהא נתבע יותר מוחזק מהתובע וליכא הכא שבוע' דאורייתא כו' ע"כ יעו"ש. ויעוין בתוס' ב"מ דף ב' ע"ב י"ה ולחזי זוזי כו' ואידך ישבע שד"א:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 87:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:4)
-
-
-**(ש"ך סקי"ב) וכן**כ' בחדושי ריטב"א כו'. נ"ב וכן מביא באס"ז בשם הרשב"א שמבואר כדברי הר"ן:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 87:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:5)
-
-
-**(ש"ך ס"ק ט"ו) ואף**על גב דדברי הר"ן לא נתבררו אצלי במ"ש כו'. נ"ב אפשר לומר לכאורה דע"א המחייב שבועה לא מיקרי נאמן דהא ביד הנתבע להכחישו בשבועה רק כשאינו רוצה לישבע אז צריך לשלם ע"כ אין לו גבי ע"א כיון שהאמינו התורה כו' אלא היכא שכבר נעשה מעשה שהוצרך הבע"ד לשלם מחמת עדותו של עד דבכה"ג קם העד לממון כב' עדים (ויעוין לשון הר"ן בסוגי' דנסכ' בפ' כל הנשבעין) אמנם הר"ן לא נחית לדברי אלה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 87:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:6)
-
-
-**(ש"ך הנ"ל) דאין**חילוק בין באו כו'. נ"ב יעיין ש"ך יו"ד סי' קכ"ז ס"ק י"ד:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 87:7
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:7](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:7)
-
-
-**(רמ"א סעיף ו) ויש**לו עד המסייע פטור משבועה. נ"ב דע דלפי המבואר מדברי התוס' מס' כתובות וקידושין דף מ"ג ע"ב דבע"א אמרינן מגו יש לכאורה לדקדק אמאי לא אמרי' הכא דהוי מגו דאם העד משקר במה שמעיד לזה היה יכול לשקר גם בטענה אחרת והיה פוטר בעדותו את הנתבע מכל מה שהיה רוצה לטעון לפטור א"ע משבועה בעדותו. אמנם במעשה של המרדכי פ' חז"ה (דין תקכ"ז) שמביא הרמ"א בא הנתבע לפטור א"ע בטענה שאבי זקנה של סרח הבאה לתבוע ממנו הנחלה של א"ז נתן אותו הנחלה במתנה לאמי וע"ז היה לו ע"א והמגו הוא דאי בעי אמר הנתבע ממך סרח זבינתי ואכלתי שני חזקה כן תורף המעשה שם והרי זה מגו דהעזה. אמנם גם מגו דהעזה אמרי' לאפטורי מממונא והפשוט לומר דרק גבי בע"ד אמרינן מגו דהעזה אבל לא לגבי עד דשמא אינו רוצה להעיז בעדות שקר מה שיודע בו חבירו שמשקר ונוח לו יותר לשקר מה שאינו יודע חבירו בשקרו ע"כ לא היה שייך אותו המגו רק גבי בע"ד ולא גבי העד וא"ש מה שפסק הר"ן דבכה"ג צריך הנתבע לישבע ואין עד המסייע יכול לפטרו דהא צריכים להאמין את הנתבע מטעם מגו דאי בעי היה טוען מינך זבינתיה ואם היה טוען כן והעד לא היה מעיז להעיד ע"ז היה מחויב הנתבע לישבע וא"ש ומיושב בזה קושית הש"ך בס"ק כ"א על דברי הרא"ש ורבינו יונה דהתם יש לבע"ד הנפקד ולהעד המסייע מגו שהיה יכול לטעון נאנסו וגם העד היה מעיד לו בטענה זו דאם משקר להעיד בטענת החזרה שהוא העזה מה"ת לא היה משקר להעיד שהיה בעת שנאנסו הפקדון ביד הנפקד על שקר כזה היה נוח לו יותר להעיד שלא היה צורך לו להעיז בעדות שיודע בו המפקיד שמשקר ואף דנאנסו לא שכיח ומיקרי טענה גרוע מ"מ מובן שהגריעותא הוא רק לגבי בעל דבר שאין מאמינים על דבר דלא שכיח משא"כ לגבי עד מה"ת יפקפקו מלהאמין לו אשר יאמר שראה שהיה אונס וק"ל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 87:8
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:8](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:8)
-
-
-**(סמ"ע י"ח) שלא**הי' דעתך לישבע אפילו היסת. נ"ב יש לפקפק ע"ז דהא יכול לומר כי הייתי מוחזק בדעתי שכנגדי לא ישבע לשקר ע"כ הפכתי עליו השבועה והייתי נפטר משבועה ומתשלומין:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 87:9
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:9](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:9)
-
-
-**(ש"ך י"ט) מלבד**בחשוד דאל"כ כל מי שיש לו ע"א כו'. נ"ב ליתא כן בת' מיימוני והוכחתי שם דכשעד מעיד נגד חשוד דאי הוי אמרי' מחשואיל"מ הרי שם עד לממון והתורה אמרה לא יקום ע"א באיש לכל עון ולכל חטאת רק לשבועה יקום ונשמע מדבריו שדעתו בעד מעיד נגד חשוד פטור החשוד מדאוריית' ויש ליישב בזה קו' הר"ן והרשב"א בר"פ כל הנשבעין: מה שמקשים אחר שהעלו לפי תירוצם שם דלא חשיב האי במתני' בין הנשבעין ונוטלין כי אם אותן שע"פ דין לא היה להם ניטול כלום דא"כ אמאי חשיב במתני' חשוד שכנגדו נשבע ונוטל הא בחשוד שורת הדין מדאוריית' שיטול שכנגדו בלא שבועה ולפי דעת הר"ם א"ש דמשכחת בחשוד שחייב שבועה נגד עד דמדינ' דאוריית' ל"ש כלל משאיל"מ דא"כ הוי העד קם לממון רק שמתקנת חכמים עשאוהו כאלו חייב שבועה ואינו יכול לישבע ע"כ שכנגדו נשבע ונוטל אמנם לפי תירוץ זה יקשה גבי שניהם חשודים אי אמרי' דחזרה שבועה למקומ' דהיינו למחוייב לה ומתוך שאיל"מ הא מדאוריית' לא צריך כלל לישבע כה"ג דלא להוי העד קם לממון:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 87:10
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:10](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:10)
-
-
-**(ש"ך סקל"א) דגם**קודם ר"ן היה שבועת היסת בקצת ענינים. נ"ב כ"כ הת"ח בחדושיו למס' שבועות דף מ"ח בשיטת רש"י. אבל מדברי מרדכי נראה דלא נחית לסברת הת"ח:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 87:11
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:11](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:11)
-
-
-**(ש"ך ס"ק ל"ה) שהרי כבר העיד לחייב שבועה כו'. נ"ב וכ"כ בסי' צ"ב סק"ט:**
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 87:12
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:12](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:12)
-
-
-**(רמ"א סט"ו)**וי"א דנוהגין להשביע שבועת הדיינים כו'. נ"ב יעוין בי"ד סי' רל"ז סעיף ו':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 87:13
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:13](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:13)
-
-
-**(ט"ז סכ"ה) ק"ל**מפ"ק דקדושין כו'. נ"ב נראה לי דשאני התם דכל ישראל מוחזקים שאין בהם עבדים. משא"כ לענין גזל ועריות כשאין חזקה בדרך כלל כבר אמרו חז"ל רובן בגזל ומיעוטן בעריות:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 87:14
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:14](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:14)
-
-
-**ט"ז אבל**אם היה מוחזק בכשרות. נ"ב יעוין בש"ך י' ריש סי' א':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 87:15
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:15](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:15)
-
-
-**(ש"ך ס"ג) הרי**תובעו ממון כו'. נ"ב י"ל כיון דבהסיס? לא נחתינן לנכסי והיינו משום שהנתבע פטור בהכחשתו רק משמתינין ליה לקיים דברי חכמים שהטילו עליו שבועה וכיון שטוען שקיים בדברי חכמים ועומד בטענתו שאין חייב להתובע לא מענשינן ליה משא"כ בשבועה דאורייתא:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 87:16
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:16](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:16)
-
-
-**(ש"ך ס"ח) דאין**הלוה נאמן לומר מחלת לי כו'. נ"ב י"ל דשאני התם דטענת מחילה טענה גרוע הוא מה"ת ימחול לו לכך אין להאמין בלי מגו אבל גבי שבועה לא הוי טענ' גרוע דהנתבע אומר כיון דראה התובע שמוכן הנתבע לישבע וידע התובע בעצמו ששקר טען לא רצה להשביע הנתבע חנם ומחל לו:
-
-
-
-## Siman 88
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 88:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/88:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/88:1)
-
-
-**(ט"ז) # סל"ח**בד"ה בטור כו' יש לי תימא רבה בזה. נ"ב יעוין בבעה"ת שער ז' ח"ב דין י"ד שמביא דברי הרמב"ן שמוכיח דינו מדין זה דהמוציא שט"ח על חבירו:
-
-
-
-## Siman 95
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 95:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/95:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/95:1)
-
-
-**(ש"ך ח') דתלוש ולבסוף חברו. נ"ב יעוין במג"א סימן תרל"ז ס"ק ז':**
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 95:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/95:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/95:2)
-
-
-**(ש"ך סקי"ח) ונראה**שגם הראב"ד מפרש כן. נ"ב לא היה למראות עיניו חס"ז לב"מ שמביא שם לשון הראב"ד:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 95:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/95:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/95:3)
-
-
-**(ש"ך הנ"ל) אבל**היכא דאפשר לתקן מסתברא כו'. נ"ב יעוין באס"ז שמביא בשם רבינו יונה ראיה ממסכת ב"ק דף מ"ה גבי הכניס שורו לחצר בעה"ב דמוכח דאף דיכול למלאות החפירות אין על המזיק כ"א דין ממון:
-
-
-
-## Siman 97
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 97:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/97:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/97:1)
-
-
-**(ש"ך סק"ה) שלא**בשעת הלואתו חייב אף באונסין. נ"ב יעויין בחדושי הריטב"א למכות דף ט"ז ד"ה כיון שרוצה להוכיח שם לשיטת הרמ"ה דבחבל משכון שלא ברשותו משלם כשעת החבלה היכא דאיתבר ממילא:
-
-
-
-## Siman 99
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 99:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/99:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/99:1)
-
-
-**(ש"ך ו) דהשטר**הוא תחת ידו כו'. נ"ב יעוין יבמות דף קס"ז ע"א תוס' ד"ה אותיות נקנות כו' ומ"ש לעיל בסי' מ"ז סק"ו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 99:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/99:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/99:2)
-
-
-**(ש"ך ז) אבל**לענין פלגא מלוה כו'. נ"ב יעוין ביו"ד סי' קע"ז וכבר העיר ע"ז בס' בית מאיר סי' צ':
-
-
-
-## Siman 103
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 103:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/103:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/103:1)
-
-
-**(ט"ז בד"ה בהגה) ונפל**לא' כו' אלא לענין החולקין כו'. נ"ב צע"ג מגמרא דבכורות דף מ"ח בחלקו עד שלא נתנו שפוטר ר"מ משום אחין שחלקו לקוחות הן ומלוה על פה אינו גובה מלקוחות והתומים העיר בזה:
-
-
-
-## Siman 104
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 104:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/104:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/104:1)
-
-
-**(ש"ך סק"ג) ע"ל סימן ק"ז. נ"ב הסמ"ע הקש' קושיא זו לקמן:**
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 104:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/104:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/104:2)
-
-
-**(מחבר סעיף ב') בכתב**שלטון העיר כו'. נ"ב בחדושי ריטב"א לכתובות ומובא באס"ז דף ק' איתא בזה"ל ושמעינן מההיא דב"ד שמכרו בהכרזה ואפילו הי' המכריז אומר שמי שלא יראה זכותו יפסיד אין בכך כלום אבל יש מקצת מקומות שהתנו בני העיר בהכרזות והסכמתם הסכמ' לענין בני העיר והנלוים עליהם ובלבד לגדולים אבל לקטנים ואותם שאינם מבני העיר אין בהם כח להתנות מפי רבינו ז"ל עכ"ל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 104:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/104:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/104:3)
-
-
-**(ש"ך כ"א) כדאי'**בתוס' בפ' מי שמת כו". נ"ב יעויין בכתובות דף ל"ח ע"ב תוס' ד"ה יש בגר בקבר מ"ש דנ"מ אם היא חייבת לאחרים אבל לפי סברת הרא"ה והריטב"א בחדושיהם שם דאמרי' דאיגלאי מלתא למפרע שיהיה שלו י"ל דלא מקרי ראוי ואכתי יש לעיין דליהוי ראוי משום דקנס כל כמה שלא יהיה עמידה בדין החיוב מתלי תלי דלמא יודה ויפטור שוב ראיתי שבספר הפלאה העיר שם בקצת מדברי הש"ך:
-
-
-
-## Siman 105
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 105:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/105:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/105:1)
-
-
-**(מחבר ס"ד) או**שהעני וירד מנכסיו. נ"ב יעוין לעיל סי' ע"ג ס"י בש"ך שם סקל"ד:
-
-
-
-## Siman 107
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 107:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/107:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/107:1)
-
-
-**(בסמ"ע סק"ב) והרמב"ן**בתשו' סי' כ"ה כו'. נ"ב יעוין שו"ת הרמב"ן סימן פ"ח:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 107:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/107:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/107:2)
-
-
-**(סמ"ע סקט"ו) עיין**בטור שכתב שנראה כז' יעוין במלחמות פ"ק דב"ק על הסוגיא בדף ט' כספים הרי הן כקרקע:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 107:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/107:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/107:3)
-
-
-**(מחבר ס"ז) יכולין**לומר לבע"ח קח מכל א' כו'. נ"ב יעוין בתומים סי' קל"ב סק"ב מה שהעיר בזה יעו"ש:
+(במ"א סק"ל) וצ"ע דא"כ מאי פריך. נ"ב עיין בסימן רמ"ח בשו"ת תמצא ישוב נכון:
 
 
 
 ## Siman 108
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 108:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 108:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/108:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/108:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/108:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/108:1)
 
 
-**(ש"ך סק"ח) וכן**נלע"ד עיקר דאל"כ כו'. נ"ב קושיא זו ב' גם הרמב"ן במלחמות. אבל לכאורה אינו מובן כיון דסוף סוף היה הנפקד נאמן לומר החזרתי אם כן יכול להיות שהחזיר ולא חש ליקח השטר כיון שידע שיהיה נאמן במגו דנאנסו ואם כן אמאי לא נטעון עבור היתומים שאביהם החזיר. שוב ראיתי בתומים שהעיר ע"ז לדחות דברי הש"ך ולא שת לבו שגם הרמב"ן כתב כדברי הש"ך ונראה לכאורה לישב דברי הרמב"ן שהיה קשה לו קושית הסמ"ע בסימן זה סקי"ז דאמאי נאמן במנו דנאנסו הא נאנסו לא שכיח ומגו דל"ש לא אמרינן ומה שמתרץ הסמ"ע כיון דבטענת החזרתי איכא העזה נוח לו יותר לטעון טענת נאנסו שאין בה העזה יש לדחות לפ"ד הרשב"א בחדושיו לשבועות ד' מ"ה בשם רבינו יונה ובשו"ת תולדות אדם להרשב"א סימן רע"ג דכל הכפירות ממון של חבירו הוי העזה אף היכא שאין חבירו מכיר בשקרו ועל כן מועיל מגו גבי שדה זו של אביך היתה דהוי כמגו ממעיז למעיז וצ"ל דלהחזיר הפקדון בלא לקיחת שטר הפקדון גם כן טענה גרוע הוא דלא שכיח שיעשה כן הנפקד ובפרט דאף שיהיה נאמן במגו דנאנסו מ"מ עכ"פ יהיה מחויב לישבע כעין דאורייתא רק כיון שטוען בעצמו שהחזיר וצריך לישבע צריך להימניה כיון דאית ליה מגו וכיון שטענה זו הוא טענה דל"ש הוי מגו מעליא ואי בעי הוי אמר נאנסו דמלא שכיח ללא שכיח אמרינן מגו אמנם אם כן שצריכין לומר דהחזרה ג"כ לא שכיח הוא קשה דכשם שאין טוענין ליורשים טענת נאנסו כיון דל"ש הוא כל כך לא יטען עבור היורשים טענות החזרתי:
+(בש"ע סעיף ג') דוקא בזמן תפלה נ"ב כלומר אם לא התפלל ערבית ונשכח ממנו עד אחר שהתפלל אפי' התפלל מנחה גדולה ויש עדיין זמן תפלת מנחה לכל העולם. וכמו כן אם התפלל מעריב בתחלת הלילה אע"ג דתפלת ערבית כל הלילה אין יכול להשלים כיון דלא נזכר לו בשעת תפלת חובה הסמוך לה כן מוכח מדבר חידושי רשב"א ריש פ' ת"ה והובא בב"י. ומ"ש מ"א ס"ק ט' אותו מעשה נמי איירי שהזכיר בשעת תפלתו תפלת ערב שלא התפלל מנחה:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 108:2
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 108:2
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/108:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/108:2)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/108:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/108:2)
 
 
-**(מחבר ס"ח) ויש**מי שאומר כו'. נ"ב יעויין סי' רנ"ח סעיף ח' ולעיל סימן נ"ו ס"ז בת' הרא"ש כלל נ"ו דין ח' שפוסק באשה שמודית שקרעה שטרות כי יודעה שפרועים הם מחויבת לשלם ובמל"מ פרק ו' מהלכות זכיה דין ח' הוציא מדברי הרא"ש לחלק בין פקדון למלוה אבל המעיין בת' הרא"ש יראה שכוונתו דכיון שלא הופקדו השטרות בידה אין להאמינה ע"כ אף שאין עדים שראו השטרות אחר מות בעלה אביהן של היורשים מאחר שהיא מודה שקרעתן אחרי מות אביהן חייבת לפרוע מדין מזיק יעו"ש וצריכין לחלק בין זה לדין האמור לקמן סימן רצ"ה ס"ח דהיכא שהיה יכול ליטלם נאמן ויעוין ל' הנ"י שמובא בפרישה סימן רנ"ה בסעיף כ"ג ויעוין עוד בת' הרא"ש כלל י"ד דין ה':
+(מ"א ס"ק י"א) שסבור דשכחה נ"ב מדסתם בש"ע וכ' בין כך ובין כך עברה לו השעה. משמע בין שנשכח ממנו בין אונס. וכה"ג איתא ברמ"א ביו"ד סי' רל"ב סי"ג ע"ז כתב שסבור דשכחה מקרי אונס ויותר נ"ל דקאי אאידך חלוקה וכן מי שהיה טריד בצורך ממונו וכו' ועי"כ הפסיד מלהתפלל משמע ע"י טרדתו נשכח ממנו:
 
 
 
-## Siman 110
+## Siman 114
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 110:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 114:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/110:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/110:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/114:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/114:1)
 
 
-**(ש"ך סקט"ו) אבל**בתוספת דפרק הגוזל כו'. נ"ב יעוין בחדושי רמב"ן לב"ב דף ל"ג ע"א שמפר' ברבא בר שרשום לקוח בידי לא מצי אמרת כו' משום הך דינא כיון דאית להיתומים חזקת אבהתי על יד הקול לא מזדקקין לגבות עידי חזקה ויעויין בהגהות הרא"ש לב"ק בסוגיא דטרוקי גלי. ובתוס' ב"ב סוגי' הנ"ל דף ל"ב נפיק עליה קלא:
+(במ"א ס"ק ב') שיכריז הש"ץ כלומר שיאמר הש"ץ בקול רם נ"ב צ"ע דהרא"ש פ"א דתענית סימן ב' מקשה בשם הירו' ויזכור בשחרית ומתרץ דאסור להפסיק בין גאולה לתפלה ע"ש ולדברי מ"א הדרא קושיא לדוכתא ואפשר טעות נפל בדפוס וכצ"ל במ"א שיכריז הש"ץ בקול רם משיב הרוח קודם התפלה. גם בט"ז סק"ד נדחק במה מחולק הרמ"א עם המחבר, ופשוט מדקאמר בירוש' עד שיזכיר הש"ץ פירש המחבר ש"ץ ממש שמזכיר קודם תפלת מוסף בלחש וכן הוא במהרי"ל בשם ר"ח. והרמ"א סמך מנהגו על המרדכי דש"ץ לאו דוק' אלא השמש מכריז:
 
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 114:2
 
-## Siman 111
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/114:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/114:2)
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 111:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/111:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/111:1)
+(במ"א סקי"ג) משא"כ הכא אם הורגל נ"ב א"כ בהא אפילו ר"י מוד' וצ"ע בגמרא ב"ב דף כ"ח ע"ב דפריך ולר"מ דאמר ריחק וכו' ולדבריו לר"י נמי מצי למפרך:
 
 
-**(מחבר ס"ג) התנאי**קיים ולא יגבה בע"ח. נ"ב יעוין שו"ת מהרי"ט חלק א' סימן מ"ה וצ"ע:
 
+## Siman 117
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 111:2
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 117:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/111:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/111:2)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/117:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/117:1)
 
 
-**(מחבר ס"ד) מי**שנתן קרקע לבנו כו'. נ"ב המעיין בת' הרא"ש כלל ע"ז ישכיל בדבריו יבין שסברתו דע"י התנאי שהתנ' אביו שלא יחול שום שעבוד הוי שיור זכות לאביו באותה קרקע דכיון דאם הבן יבטל התנאי תשוב לו הקרקע ושיור זה יורש הבן במיתת אביו ויכול הבע"ח לתבוע בתחנ' כפי שיעור שוי של זכות זה שירש וכיון שחל שיעבודו עכ"פ על מקצת נתבטל התנאי ולכן גובה מכל הקרקע דהא אביו התנ' שלא יחול שום שיעבוד ועתה יש עכ"פ שעבוד על השיור ששייר לעצמו מכח התנאי ונפל לירושת הבן ובזה יש לתרץ מ"ש הרא"ש דכתב ליה דאקני דאי לא היה כותב ליה דאקני היה יכול הבן ליתנו במתנ' או למכור זכות השיור שיורש מאביו ולא היה עוד פ"פ להבע"ח לבטל כח המתנ':
+(במ"א ס"ק ב') אלא משום שלא יעשה אגודות. נ"ב ול"נ הא דכתב הירוש' הטעם משום אגודות קאי אשמיני עצרת. דאף אם לא הזכיר הגשם לפי הירושלמי שאומר בימות החמה מוריד הטל ואם אמר טל במקו' גשם יצא אבל בהפסקה בפסח י"ל בלא"ה אם מקצתן יזכירו אין תפילתם כהוגן וצריך לחזור ולהתפלל. והא דלא חשו לאגודות בשאלה שמתחילין בערבית משום דהתם א"א כי אף גם שמתחילין בשחרית לא פלטינן מזה דלא אתו כולם לבה"כ משא"כ בי"ט זמן קהילה לכל ודברי מ"א אין להם שחר:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 111:3
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/111:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/111:3)
+## Siman 124
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 124:1
 
-**(שם) ואין**לו בן אחר ומת האב כו'. נ"ב יעוין ת' הרמב"ן סי' ק"ו המובא ברמ"א באה"ע סימן פ"ה סעיף י"א:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/124:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/124:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 111:4
+(בט"ז ס"ק ה') ומ"מ בזה לא יסמוך. נ"ב זה ליתא דהא התוספות הביא הך חילוק ואח"כ כתבו דברי הר"ם וכו' עוד דל' וכן כל דבר משמע לאפוקי הר"מ כמ"ש בתו' שם וכ"כ בל"ח ע"ש:
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/111:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/111:4)
 
 
-**סמ"ע סק"ט) הבן**שלוה ממנו שהרי כו'. נ"ב יש לעיין כיון שבע"ח גובה דבר זה מאותה הקרקע ממילא מתבטלת המתנ' מכח התנאי וחייב הבן להחזיר לירושת הבנים גם כל הפירות שאכל מאותה הקרקע מיום המתנ' ואילך ונעשו האחים בע"ח על התביע' חלקם בפי' מחלק קרקע שנוטל (שנופל) לירושת אחיהם:
+## Siman 128
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 128:1
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 111:5
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/128:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/128:1)
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/111:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/111:5)
 
+(בט"ז סקכ"ז) ותימא לי אמאי נ"ב שגה ברואה ש"ס ערוך בתענית דף ז"ך ותו' במנחות דף כ"ט ודברי הרא"ש במגילה סי' ל"ה וילקוט פ' שופטים וירושלמי מסכתא תענית פ"ד הלכה א':
 
-**(מחבר סי"א) ויש**לו קרקע בעיר אחרת כו'. נ"ב ועיין ב"מ דף י"ד ע"ב תוס' ד"ה תריץ נמי בבע"ח:
 
 
+## Siman 135
 
-## Siman 112
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 135:1
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 112:1
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/135:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/135:1)
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/112:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/112:1)
 
+(במ"א בהתחלה) משה תיקן לישראל שיהיו קורין בתורה בשבתות בי"ט בר"ח ובח"ה עזרא תיקן לישראל שיהיו קורין ג' כצ"ל וכן הוא בהרא"ש במסכתא מגילה סימן כ"ב ע"ש:
 
-**(רמ"א ס"א) דאף**אם כתב לו דאקני. נ"ב בחדושי רשב"א לקידושין דף ס"ג מבואר דבמקנה דבר שלא בא לעולם במעכשיו אין יכול לחזור:
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 135:2
 
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/135:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/135:2)
 
-## Siman 116
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 116:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/116:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/116:1)
-
-
-**(ש"ך סק"ג) ולמה**לישלם כו' וכ"כ ה"ה כו'. נ"ב כן מפורש בנ"י בע"מ בסוגיא דשבח דאם בע"ח טורף א"צ המוכר להחזיר ללוקח רק כפי שוויא כעת ובאם נגזל טורף צריך המוכר להחזיר כל מה שלקח מהלוקח אף שהוזל הקרקע ויעויין קידושין דף כ"ו ע"א ברש"י בסוף ד"ה רב אשי אמר ובכתובות דף מ"ד ע"א ברש"י ד"ה דינא דבע"ח ויעוין באס"ז לכתובות דף צ"ב בד"ה דז"ל הרמב"ן:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 116:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/116:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/116:2)
-
-
-**(ש"ך סק"ה) אבל**הבעה"ת ריש שער מ"ז כתב כו'. נ"ב בחדושי רשב"א לקדושין דף כ"ז מביא כן בשם הראב"ד וחולק עליו ול' הראב"ד בזה מובא באס"ז לב"ב דף ע"ז. ויעוין בתוס' ב"מ דף י"ד ע"א ד"ה שיעבוד שכתבו בזה"ל וה"ט כדפרישית דכיון דיש לו שטר מקח והרי מקח בטל שגזיל' היתה דה"ל שטר הלואה דאמרינן ביה אחריות ס"ס הוא ע"כ וקשה דאף בלא שטר יגב' ממשעבדי דהא דלא גבינן במלוה על פה בעדים ממשעבדי הוא מטעם דמאן דיזיף בצינעא יזיף וזה לא שייך בגוונא דלעיל שהיה במכירה רק מחמת שהנגזל טורפו נעשה למפרע הלוא' והוי קול מצד המכירה אמנם אם נאמר שדעת התוס' בבעה"ת א"ש שוב ראיתי שבתומים סי' ע' סק"י איתא כעין דברי הנ"ל ועל סגנון אחר אבל יש לדחות דדברי התו' בב"מ הוא על מימרא דשמואל אמליך וכתוב שופרא ושבחא ופירי דלכך לא צריך לכתו' שעבוד דמיירי לענין כשיטרוף הנגזל ושבה דמי המקח למפרע הלואה דהרי שמואל סובר שיעבודא לאו דוקא דלשיטתיה גם במלוה שיש לו קול אם אין עליו שט"ח ליכא גביה משעבדי וכמבואר מדברי התוס' ב"ק דף י"ד ע"ב בד"ה ש"מ לוה ומכר כו'. ודע שיש סתירה בתוספת למסכת סנהדרין דף כ"ט ע"ב ד"ה הודה בפני ב' מקשים למה חוזר בשטר כיון שאינו חוזר בשדה מה נ"מ בשטר דהא אי שטר מתנה היא ליכא שיעבוד ואי שטר מכר הוא ומשום משעבדי הא אמרינן בחז"ה המוכר שדהו בעדים גובה מנכסים משועבדים כי' משמע מדבריהם דכל מוכר שדהו בעדים דאף כשלא היה בע"פ שעבוד בפי' ג"כ גובה מנכסים משועבדים דלא כדעת הרשב"א והבעה"ת ובמס' כתובות דף כ"ה ע"א תוספת ד"ה כתבו איתא בזה"ל ופי' ר"י בר מרדכי בשם ריב"א דוקא בשטר מכר חוזר שאינו רוצה שיהיה עליו שיעבוד בשטר דשטר מכר טריף ממשעבדי כו' ע"כ הרי משמע דבמכר בעדים שלא בשטר ליכא שיעבוד וצ"ל דהא דמוכר שדהו בעדים גובה מנכסים משועבדים מפרש הריב"ם כפי' הרשב"ם הנ"ל דשיעבדו בפי'. גם צ"ע בדברי הרא"ש בסנהדרין שכתב כדברי התוספת שם ומשמע מדבריו דאף בלא שעבוד בפי' בע"פ יש שעבוד במוכר שדהו בעדים אף בלא שטר וצ"ע לפמ"ש הש"ך בסי' ל"ט בדעת הרא"ש דשיעבודא ל"ד ואם כן משום קלא לחודא בלא שטר אמאי יהיה שעבוד וכנ"ל בשם התוספת בבא קמא:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 116:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/116:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/116:3)
-
-
-**(שם) ובלא"ה**לק"מ כו'. נ"ב דאם אינו מקבל אחריות אין התחלות חיוב:
-
-
-
-## Siman 123
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 123:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/123:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/123:1)
-
-
-**(ש"ך סקי"ח) היה**מוציא החוב כו'. נ"ב צ"ע דמסתמא חוב העכו"ם ספק הוא אם בא לידי גביה. אבל הכוונה דאומדין כמה שוה ליתן בעד ספק זה וכמבואר כאן חייב לשלם מה שהיה שוה בעד מעות מוכנים:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 123:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/123:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/123:2)
-
-
-**(מחבר סעיף י"ג) אבל**לא את עבדו שאין קנין לעבד כו'. נ"ב בתוי"ט פ"ד דמסכת שבועות משנה י"ב מוכיח דאין יכולים להרשות לעבדים מדקתני שם שלח ביד עבדו. אבל יש לדחות ראייתו די"ל דמתני' רבותא אשמעיכן דאף בעבדו לא אמרינן שלוחו כמותו לענין זה דהא דעבד עדיף משליח כמו בשאלה בבעלים דלא אמרינן שלוחו כמותו בעליו ממש בעינן ועבד חשוב כמו בעליו כדאיתא במסכת ב"מ דף צ"ו ע"א ומיירי שם בלא הרשא' אבל בהרשאה יש לומר דשוה עבד לאחר:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 123:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/123:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/123:3)
-
-
-**(ש"ך סק"ל) דחליפין**מועיל לעכו"ם. נ"ב יעוין שו"ת שער אפרים סימן ע"ט:
-
-
-
-## Siman 125
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 125:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/125:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/125:1)
-
-
-**(סמ"ע כ"ה) ואני**כתבתי. נ"ב בת' הרשב"א סימן תקס"ג מחליט דלא אמרינן אמיר' לגבוה כמסיר' להדיוט בהקדש עניים ומובא בב"י בבד"ה ביו"ד סי' רנ"ח:
-
-
-
-## Siman 126
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 126:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/126:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/126:1)
-
-
-**(ש"ך סקצ"ט) וכדאיתא**להדיא בש"ס כו'. נ"ב הריטב"א בחדושיו שם בשם הרא"ה חולק שם אדברי תוספת ומסיק דנכרי יכול לזכות לישראל על ידי ישראל:
-
-
-
-## Siman 129
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 129:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/129:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/129:1)
-
-
-**(ש"ך סק"כ) והב"ח**כתב כו'. נ"ב מבואר באריכות בשו"ת גאוני בתראי סי' ד' ושם גם הסמ"ע:
+(בט"ז סק"ג) ול"נ דר"ע ור"נ ס"ל כיון. נ"ב דברי תימא הן דאף שהם ממונים ות"ח וממנים במקומות אחרים משא"כ ת"ח בעירם. כמו כן יש ת"ח כר"ה שכל החכמים באותו דור כפופים ליה מצד חכמתו איכא למימר דסגי בחכמתו לחוד:
 
 
 
 ## Siman 138
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 138:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 138:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/138:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/138:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/138:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/138:1)
 
 
-**(ש"ך ח') בסה"ד**דהודאות בעל דין כמאה עדים. נ"ב יעוין באס"ז על סוגיא זו שם מבואר דעת הר"ן בפי' הסוגיא דאף אם נפשוט דשתק ולבסוף צווח אין מוציאין אינו מחמת דדיינינן ליה בהודאה ודאי רק דספק הודאה מהני ג"כ בשנים אוחזין כיון דגם החזקה של כל אחד בעת שאוחזין שניהם אינו חזקה אלימתא ולכך כשיש אח"כ ת"י אחד מהן מועיל לו ראיה של ספק הודא' לבטל זכות השני שהיה לו מחמת שהיה בתחלה אוחז וע"ז סובב האבעיא בגמרא אי האחיזה הוי כחזק' ודאי ולא מהני נגדה ספק הודאה או דהאחיזה הוי רק ספק ומהני נגדם ספק הודאה שיש בשתק ולבסוף צווח יעו"ש ולדעה זו נכונים דברי הב"ח דשפיר מועיל עדים אבל בשתק מתחלה ועד סוף דהוי הודאה ודאי' מבטלת כל העדות שבעולם ועפי' הנ"ל יש ליישב מה שהקשה בדרישה סי' זה בד"ה כתב הרמב"ם שאם חזר הא' כו' על המ"מ שרוצה לומר לחד תירוצא דהאיבעיא הנ"ל מופשטת דהוי כהודאה. א"כ אמאי פסק הרמב"ם דאם חזר ותקף יחלוקו. דהא הוי תקיפה דלאחר הודאה יע"ש אבל לסברת הר"ן הדין אמת דאף אם נפשטה האיבעיא לא אתינן עלה רק מחמת ספק הודאה ומועיל אח"כ ראיה וג"כ תקיפה לשיטת הרמב"ם:
+(מ"א סק"ב.) ועוד הנני יוסף להפליא. נ"ב ונראה דלק"מ דלא ס"ל הת"ה הך סברא ידוע כמו שהקשה המ"א גופי' דא"כ ה"ל לתקן שישיירו בר"ח ב' פסוקי' סמוך לפ' והוי ידוע לעולם אלא תי' ב' של תוס' וגם יש להם לחשוב וכו' וכ"ת הא צריכין לו' הסברא ידועה דאלת"ה ק' מפ' ויחל ומוהקרבתם י"ל דלדידן ל"ק דפ' ויחל הם ד' פסוקים אחר הפרשה והקרבתם ג' פסוקים כמ"ש המהרי"ל והמהרש"א:
+
+
+
+## Siman 139
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 139:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/139:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/139:1)
+
+
+(בט"ז סק"ג) ונ"ל דאף בימי המשנה היה הראשון מברך לפניה אם יקרא ב' כצ"ל:
 
 
 
 ## Siman 140
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 140:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 140:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/140:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/140:1)
-
-
-**(ש"ך ס"ק ט"ז) והטור**חולק ע"ז. נ"ב יעוין בב"י ובהרבה ספרי האחרונים שתמהו על הטור למה אינם נאמנים הא אית להו מגו דאי בעי אמרו לא דרנו אבל המעיין בריב"ש סי' של"ג יראה מבואר שהיה מפרש הא דבקרא במסכת כתובות דף פ"ד שאם היה הבקר' אמר שתפסה הבע"ח ממנו היה מחייב לא היה הבקרא מחויב לשלם להיתומים דהבע"ח בדין תפס על חובו ועכ"ז לא מחשיב הבקרא בע"ד נגד הבע"ח שלאחר מיתה תפס אף דאית ליה להבקרא מגו המסלקת ממנו חשש נגיעה דהא אם לא היה אומר שהתפיסה היה לאחר מיתה לא היה עליו שום תביעה מהיתומים מ"מ כיון דלפי דבריו היתה התפיסה לאחר מיתה נעשה בע"ד ואין בע"ד עד אף היכא דאי"ל מגו כמו פסול קרוב שאין קרוב נעשה עד אף במגו כצ"ל בכוונת הריב"ש וכן מורה ל' הר"ן שם בכתובות ונשמע כן גם מחדושי הריטב"א בסוגיא דאבימי שם. והוא ע"ד שמובא בסמ"ע לעיל בסי' ל"ז בשם הע"ש לענין פסול נוגע יעו"ש גם בש"ך ועכ"פ נשמע שדעת הריב"ש הנ"ל וסייעתו דהיכא שהעד נעשה בע"ד ע"פ עדותו כלומר שאם לא יאומן עדותו יהיה עליו חיוב אין עליו שם עד אף שיש לו מגו דאם הי' שותק מעדותו לא היה נעשה בע"ד. ומעתה י"ל שזה טעמו של הטור. ומה שמסיים הטור כאן מגו יש לומר שסובר הטור דהיכא שמעיד לחבירו ויש מגו להעדים בגוונא שאף אם לא יאומן בעדותו מכל מקום יהיה העד פטור מחמת המגו נכון שלא יהיה עליו שם בע"ד לענין קיים עדותו לגבות חבירו דבכה"ג העד פוטר א"ע בהמגו אשר לו לעצמו וסר ממנו בזה שם בע"ד ועדותו לזכות חבירו מתקיימת כדין כל עדים כשאין פסק הדיינים בין הבע"ד נוגע להם. משא"כ הכא דמיד שמעידין שדרו באותו בית שמעתה גם המה תלוים בדין הדיינים ואם יצא המחזיק חייב בדין גם עליהם יהיה חיוב תשלו' שכר הדירה והרי הם למשפט זה בהאמנת עדותן לזכות המחזיק או לא בע"ד גמורים כמו המחזיק עצמו אם יחזיק המערער גם המה יצטרכו לשלם שכר דירה ולא יהיה בידם לטעון ברי לנו שהבית של המחזיק כי ידוע לנו שדרנו בבית ג' שנים ויועיל להם טענה זו לפטור א"ע במגו שהי' בידם לשתוק ולא היה נודע שדרו שם ואין זו מגו דיל"ל כיון שבאו להעיד וסברו שיועיל עדותם להמחזיק ע"כ לא אסיקו אדעתם שיהיה מקום פ"פ תביעה נגדם על שכר דירה ודמי לדין מגו למפרע דלא מהני וכתבו בתוספת ב"ב ד' למ"ד ע"א ד"ה לאו קמודית כו' מוכח גבי ההוא דדר רק בקשתא בעליתא כו' דלא הוי מסיק אדעתיה שיהיה זקוק לטענה זו כו' ע"כ. ועד"ז גם הכא י"ל כיון שסברו שמועיל עדותן לא אסקו אדעתם להעלים ההגדה שדרו שם ומזוקקים ל' הטור יעו"ש:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/140:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/140:1)
 
 
-
-## Siman 145
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 145:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/145:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/145:1)
-
-
-**[ש"ך ס"ק ב'] ולפי"ז**אם טוען אכלתי רק שני שנים כז'. נ"ב י"ל דבטוען שאכל ג' שנים ליכא רגו דאפשר שמפני שרוצה בגופה של קרקע וצריך לאמתלא למה אין לו שטר זביני ע"כ בא בטענה זו שכבר אכל שלש שנים ולכך לא נזהר עוד בשמירת השטר. אבל כשהוא בעצמו אומר שלא אכל רק שני שנים שבדברים אלו אינו כמחזיק טענתו ותביעתו על גופה של קרקע שאין זה לו לאמתלא על אבידות השטר והוי כמילי דכדי שפיר יש לפוטרו על הפירות במגו שלא הי' אומר שאכל שני שנים. וע"כ צ"ל כן כשיטות המאו' שדבריו כאן כדברי הש"ע ולקמן בסי' קמ"ו סל"ח כתב שלכך אין מועיל מגו שם כיון שהעדים מכחישים אותו והוא מדברי הרא"ש בפ' חז"ה דין י"ט נשמעיניה דהיכא דאין עדים מכחישים מועיל מגו על הפירות אף היכא דהדרא ארעא. אבל בסמ"ע בסי' קמ"ו תפס לשון הרמב"ם וצ"ע על הש"ך:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 145:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/145:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/145:2)
-
-
-**[שם ס"ק הנ"ל וכן משמע בתוס' כו']. נ"ב**כוונתו על דברי התוס' במס' ב"ב דף קל"ג ע"א ד"ה לסוף אודי ליה לפי גירסת ר"ח שנראה לר"י עיקר כו' יעו"ש. אבל שם ע"ב בד"ה ואי טעין כו' וא"ת כו' במגו דאי בעי אמר לפירות ירדתי כו' יש סתירה לדין זה של הגהות הרא"ש:
+(במ"א סק"ב) שהתחיל. נ"ב עיין בספרי ק"ן במגילה סי' י"ט מ"ש שם:
 
 
 
-## Siman 146
+## Siman 144
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 146:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 144:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/146:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/146:1)
-
-
-**[מחבר ס"ק א'] ודי**בפני שנים ואפי' כו'. נ"ב צ"ע היכא שאין עידי המחאה לפנינו להעיד רק עדים אחריה מעידים שעידי המחאה אמרו לפניהם. ויעוין מ"ש הרא"ש בשם רבינו יונה בסוגיא דרבא בר שרשום במס' ב"ב דף ל"ג:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/144:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/144:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 146:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/146:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/146:2)
-
-
-**(רמ"א י') מן**האשה ומכרה בפרסום. נ"ב בב"י מביא דברי הרשב"א בזה"ל אלא שי"ל דכל שהיה שמעון במקום שידע במה שמכרה האם לראובן אחיו ושהכריזו בבהכ"נ שמכרה לאחיו הבתים שלה זהו ראיה בחזקה לא היה שמעון שותק ומכחו אוכל שני חזקה מחמת מכירה זו. וכ"ש אם יש תקנה ביניהם ככל מי שלא יוציא זכותו תוך זמן ההכרזה שיהיה זכותו מופקע כו'. ויעוין בכנה"ג ס"ק כ"ו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 146:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/146:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/146:3)
-
-
-**(מחבר ס"ק כ"ד) @33יכול לחזור ולטעון בב"ד. ויש מי שאומר. כו". נ"ב. יעוין לעיל סימן ע"ט ס"ט ובע"זו ותומים שם.**
+(במ"א סק"ו) במקדש היו כל ישראל. נ"ב וקשה לדבריו אמאי הביאו הרי"ף והרא"ש האי שקלא וטרי' דפ' בא לו הא הוי הלכתא למשיחא והתי' הישר מה שהביא הגהות מרדכי בפ"ק דגיטין דהוי דבר שא"א והיינו טעמא דבקריאת ס"ת בזמן התלמוד שהעולה קורא בעצמו א"כ פשיטא דהוי דבר שא"א לקרות בע"פ כי מי יודע מי יעלה מפטיר ועכשיו שישראל מפוזרין ומופרדין זעיר שם זעיר שם מי יעמוד להם בכל כפר וכפר חזנים לומדים שיכלו לו' פרשה בע"פ. לכן אנן סהדי שמחלו הציבור על כבודם לקיים קריאת המועדים בזמנם ישראל אדוקים במצות ותו מ"ש המ"א על הב"ח סק"א שטעה בין אך בעשור לבעשור בחודש חלילה למשוייה לטועה. אך חסר שם בב"ח סק"א תיבה אחת וכצ"ל מיהו מה שמדלגין כשיעור מאחרי אך בעשור ע"ש:
 
 
 
-## Siman 150
+## Siman 151
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 150:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 151:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/150:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/150:1)
-
-
-**(ש"ך ס"ק ג') לאו**דוקא קרקע דזיל בתר טעמא כו'. נ"ב לפי הטעם שכתב הסמ"ע משום דהוי מגו להוציא שפיר יש לחלק דאף דפסקינן כרבה בארעא י"ל דהתם לא הוי להוציא אף דחזקת מרא קמיה עדיפא מטע' שכתב שם הרא"ש בחז"ה דין י"ג בזה"ל דכיון דאמר שטרא מעליא הוא זכה בקרקע כו' ואע"ג דבתר הכי כו' אמרינן מגו להעמיד הקרקע בידו כו' עכ"ל ויעוין שו"ת מהרי"ט חלק חו"מ סימן פ"ב שמפרש דברי רבינו יונה כפי' הסמ"ע ויעוין באס"ז לב"ב דף ל"ג שכתב לשון רבינו יונה באריכות ותורף סברתו דמטלטלין נתפסים בתורת משכון ולכך התופסן יכול לטעון עד כדי דמיהן ומעכבן למשכון במגו שהיה יכול לעכבן בטענת לקוח ושפיר הוי כמגו באותו ממון מה שא"כ בקרקע שהיא בחזקת בעלים ואין בה תפיסה בדרך משכון ע"כ הוי מגו מממון לממון:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/151:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/151:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 150:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/150:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/150:2)
-
-
-**(ש"ך ס"ק הנ"ל) והרמב"ן**והרא"ש כו'. נ"ב הרמב"ן סובר בהדיא דאמרינן מגו להוציא:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 150:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/150:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/150:3)
-
-
-**(ש"ך ס"ק הנ"ל) ומדברי**שני התירוצים של הרמב"ן כו'. נ"ב שדעת הגאונים מפרשינן שהיה כונת רבה ב"ש להסתיר הענין עד שיאכל שיעור חובו ואז יודיע יתומים שהקרקע שלהם היא וכיון שלא יתבע מהיתומים קודם גמר גביות חובו לא היה עליו עוד חיוב שבועה כיון שכבר גבה ואינו בכלל הבא ליפרע:
+(במ"א סקט"ו) דכיון שנחרבו קודם. נ"ב וקשה דמ"מ ניחוש שמא יבנה קודם ביאת הגואל כדאמר עלו בו עשבים לא יתלוש מפני עגמת ונפש ויתנו לב לבנותה ול"נ דלא קאמר אלא שיקבע בא"י דהיינו הקרקע ולא יהיה בהם קדוש' בה"כ רק קדושת א"י ודי בזה כדיליף מתבור וכרמל ודי לבא מן הדין להיות כנדון ונכון דלא כמהרש"א בחי' אגדות ע"ש:
 
 
 
 ## Siman 153
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 153:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 153:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/153:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/153:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/153:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/153:1)
 
 
-**(מחבר סעיף י"א) וכן כל כיוצא בהן ויש מתירין כו'.**נ"ב יעויין בב"ח ובאמצע פלפולו זה לשונו ומיהו כבר כתבתי בסמוך דווקא שאין לו היזק בזה שאין יכול להשתמש כלל אלא שאין נוח לו להשתתמש כבבתחלה דאלו יש לו היזק ממש ודאי מודה גם הרמ"ה והרשב"ם דאינו יכול להגבי' ולכן דקדק רבינו וכ' בסמוך שהטיפים תכופים זע"ז מאד שאין נוח להשתמש תחתיהן כו'. כחוומר דם לא היה יכול לשמש כלל פשיטא דמעכב על ידו כו' עכ"ל יעו"ש:
+(במ"א ס"ק א') צ"ע אי מותר נ"ב ועיין במהרש"א חידושי אגדות ברכות דף ח' דמשמע שם אי בה"מ קבוע ליחיד שמשם יוצא הוראה בזמן הזה שכינה שרוי שם ואוהב שערים המצויינים ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 153:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/153:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/153:2)
+
+
+(ט"ז סק"ד) ולהכי כתב ב"י כאן ויש מתירין נ"ב לא עיין בכ"מ פי"א מה"ת וז"ל הוא סובר דוקא ס"ת שאין לה מעלה יתירה אבל היכא דאיכא לעילוי מעלינן דוקא ע"כ ותו דלא אישתמיט בשום דוכתא בב"י שהזכיר דעת הרמב"ם דבשויון מותר. ואיך כ' יש מתירין בקצר מה שלא הביא בארוך וביותר קשה דדברי המ"א צ"ל מ"ש הב"י דלהרמב"ם אין מוכרין בהכ"נ אפי' לקדושה חמורה היינו כשאין להם בה"כ אחרת. זה אין לו שחר דאם כדבריו לא הקשה הב"י מידי אהרמב"ם ממתני' דמתני' איירי שיש להם בה"כ אחרת אלא זו שבנו וגמרו מ"ה אסור למכור אפי' לפדיון שבוים. ואם תקשי לך ממ"ש הרמב"ם בפי"א מה' תפלה בני הכפר שרצו למכור בה"כ שלהם כדי לבנות בדמיה אחרת משמע שהוא סובר דבשוויין מותר י"ל דהתם איירי שאותה בהכ"נ אחרת עלוי הוא בבנין ובשיעור:
 
 
 
 ## Siman 154
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 154:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 154:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/154:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/154:1)
-
-
-**[סמ"ע ס"ק מ"ח] ול"ד**למ"ש מור"ם לפני זה. נ"ב י"ל בפשיטות דהתם היה לבעל חלון בודאי כבר חזקה גמורה בזכות בחלון שלא יהיה ביד בעל החצר לסתמו בע"כ ע"כ מספק משארין אותו על חזקת זכות ואמרי' שהסתימה לא עקרה זכות ותלינין שלא נעשית ע"י בעל החצר ונתרצה בעל החלון דאם אין אומרי' כן מבטלינין זכות חזקתו גמורה שהיה לבעל החלון מקודם אבל כאן אף לפ"ד הבעל החלון גם בעוד היה החלון פתוח לחצר הנכרי היה כח תמידי להנכרי בעל החצר לסתמו בכל עת שירצה. ואי אמרי' עתה שמא סתמו הנכרי לא עקרינין כלל בזה חזקת זכותו דהא מעולם לא הוחזק הישראל בחלון בחזקת זכות דהכא שלא היה ביד הנכרי לסתמו ובסבר' זו הסכימו עמי דיינים במותב ב"ד בדין א' שהוחזק בחלון פתוח על גגו על השני שיש מחלוקת הפוסקים כדאי' לעיל סעיף ט"ז שאין לבעל החלון דין מוחזק דלדעת הפוסקים שאין חזקה לחלון הפתוח של הגג לא יהי' לזה מעולם זכות חזקה. והא הספיקא דמחלוקת בזה כספק על חזקה עצמה אם הוחזק או לא ולבעל החצר יש חזקה דמעיקרא שהיה לו ודאי קודם שנעשה החלון ואין ספק מוציא מידי ודאי:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/154:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/154:1)
 
 
-
-## Siman 157
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 157:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/157:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/157:1)
-
-
-**(ש"ך ס"ק ד') והגהות**מיימוני כתבו כו'. נ"ב יעוין בפיר' הברטנור' ותוי"ט משנ' א' בפרק השותפין:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 157:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/157:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/157:2)
-
-
-**(מחב' ד') שנוהגי'**השותפים לבנות. נ"ב יעוין בתוי"ט ד"ה הכל כמנהג המדינה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 157:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/157:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/157:3)
-
-
-**(רמ"א סעיף י"ב) זכה**בחצי הכותל כו'. נ"ב במ"מ משמע דהזכות בחצי הכותל הוא בעת שפורע חצי הוצאות. ובנ"י משמע דמיד דגלי דעתי' שיפרע זכה בחצי הכותל וצ"ע ויעוין שם במל"מ בהסברת דברי המ"מ:
+(במ"א ס"ק י"ד ובט"ז ס"ק י') נ"ב ע' בספרי ק"ן במגילה סי' מ"ב מ"ש שם:
 
 
 
-## Siman 162
+## Siman 158
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 162:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 158:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/162:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/162:1)
-
-
-**[רמ"א ס"ז] ובני**הכנסת באים כו'. נ"ב בתשובות צ"צ סימן צ"ד מאריך בדין זה ומסיק דהיכ' שאין יכולי' למצא כלל מקומות לשכור אפי' ביוקר מפני שכולם מושכרים הם וא"א להם בענין אחר ודחי דיכולים להוסיף ספסלים דכיון דיכולין אפי' לכוף לבנו' בהכ"נ כו' יעו"ש ובתשו' מ"ש סימן ד':
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/158:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/158:1)
 
 
-
-## Siman 163
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 163:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/163:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/163:1)
+(במ"א ס"ק ב') וכ"כ הרמב"ם ריש פ"ו. נ"ב ומלשון הרמב"ם שכתב הפת בה"א הידיעה משמע דוקא אותו הפת שמברכין עליו המוציא. ונ"ל שלא לברך וכן מוכח בגמרא דמשני הא בנהמא הא בפירא וקשה הדיוקא אהדדי אלא ש"מ שיטול ידיו ולא יברך:
 
 
-**[רמ"א ס"א] יש**להושיב כל בעלי בתים. נ"ב בתשו' מיימוני השייכי' לס' קנין סי' נ"ד:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 158:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/158:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/158:2)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 163:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/163:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/163:2)
+(שם ס"ק ד') וכ"כ הל"ח נ"ב פ' כל הבשר ס"ק ע"א:
 
 
-**(רמ"א ס"ג) קהל שהלוו לשר. נ"ב יעוין שו"ת ח"צ סימן קמ"ד:**
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 158:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/158:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/158:3)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 163:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/163:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/163:3)
-
-
-**[סמ"ע ל"ד] וה"ה**שאר המתעסקים בצרכיב"ה. נ"ב יעוין בתשו' תשב"ץ ח"ג סי' קנ"ג שפוטר ממס לחזן העיר ומלמד תינוקות הנצרך לעיר וגם הר"ד אם יש יותר מכ"ה תנוקות:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 163:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/163:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/163:4)
-
-
-**[ש"ך ס"ק י"ח] המלך**או שר שמטיל. נ"ב יעוין סי' שפ"ח סוף סעיף ב':
+(שם ס"ק ח') כדי נסבה. נ"ב הקשה בבאר היטב הא יכול למצוא כשמטבל ראש ירק בדם. ולק"מ דהרמ"א למד הדין מגמרא דפסחים דף קט"ו והטעם שמא ישקע כולו בתוכו ע"ש זה ניחא בשאר משקין אבל בדם אסור לאכול כשמטבל ראש ירק דילמא אתי לשקועי כולו:
 
 
 
-## Siman 164
+## Siman 160
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 164:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 160:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/164:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/164:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/160:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/160:1)
 
 
-**(סמ"ע י"ט) הרי**מפורש בדבריו אפי'. נ"ב לשון הרשב"א סי' תתקל"א זה תלוי במנהג המדינה שכ"מ שמנהג שלא להקפיד השותפין בזה מותר:
+(במ"א ס"ק ב') וכן משמע ברא"ש פ' כל הבשר סי' ט"ו דמקשה דמאי פריך הגמ' אחזותא מתני' היא ולא קא משני דקשאיל אי פסול כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 160:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/160:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/160:2)
+
+
+(מ"א ס"ק י"ט) עשה שלשה מחלוקת נ"ב ולי לק"מ דהחלוקה ג' אוסר ביין ולא שרי כ"א במי פירות:
+
+
+
+## Siman 165
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 165:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/165:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/165:1)
+
+
+(במ"א ס"ק א') אשר יצר הפסק בין נטילה לברכה ואם יברך תחילה ענ"י יהיה אשר יצר הפסק בין נטילה להמוציא כצ"ל.
 
 
 
 ## Siman 166
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 166:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 166:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/166:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/166:1)
-
-
-**(מחבר ס"א) ופינה**אותם וחזר זה. נ"ב בש"מ על ב"מ דף קי"ז מביא דעת הרמ"ך ורבינו יהונתן כיון שהתחיל לפנותן אף שלא גמר הכל קנה כו' יע"ש:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/166:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/166:1)
 
 
-
-## Siman 175
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 175:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/175:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/175:1)
+(מ"א סק"ג) וק"ל דבזבחים נ"ב עיין בצאן קדשים שמיישב קושי' זו:
 
 
-**(מחבר סעיף מ"ד) ואם לא הביא ראי' ישבע הלוקח היסת.**נ"ב יעוין באס"ז ?ס' כתובות דף מ"ד ע"א בד"ה פשיטא ראשון בדבר כו' ז"ל שם ואף דכיון דמצרנות אינו אלא משום הישר והטוב אין לנו עליו כלום אלא בדבר מבורר בעדים או בשטר וכאן שאין שם ראיה אין להשביעו ולא להחרים בפניו שאין זה הישר והטוב וכן היה אומר מורי רבינו בשם הרמב"ן ז"ל אבל מדברי הרמב"ם יראה שמשביעין אותו כולי יעו"ש:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 166:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/166:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/166:2)
 
 
-
-## Siman 176
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 176:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/176:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/176:1)
+(שם) וצ"ע בי"ד סי' י"ט שפסק. נ"ב וי"ל דשם איירי שרואה אותו מקום שבירך והוי כמו מפינה לפינה עיין לקמן סי' רע"ג סעיף א' ואגודה נמי איירי בכה"ג:
 
 
-**מחבר ס"ז ויש מי שאומר שאם נגנבו.**נ"ב יעוין בשו"ת מהרי"ל סי' קצ"ב בדברי השואל מהרא"י ז"ל:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 166:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/166:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/166:3)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 176:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/176:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/176:2)
-
-
-**מחבר ס' כ"ג יכול לחזור בו כדין פועל.**נ"ב יעוין בסי' ע"ד בסמ"ע סק"ז:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 176:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/176:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/176:3)
-
-
-**ש"ך כ"ה וגם בשו"ת הרא"ש כלל.**נ"ב מובא בא"ע סי' צ"ח ס"א ויע"ש בחמ"ח ובב"ש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 176:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/176:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/176:4)
-
-
-**סמ"ע נ"ח. וה"ה בשנים שקבלו עסקא.**נ"ב יעוין בש"ע א"ע סי' ל"א ס"ק ל"ד:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 176:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/176:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/176:5)
-
-
-**ש"ך מ"ב וכן עיקר דאשה כאיש דמי.**נ"ב יעוין א"ע סי' פ"ה ב"ש ס"ק ז:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 176:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/176:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/176:6)
-
-
-**מחבר סעיף מ' בני כרך שקנו.**נ"ב יעיון מג"א בסי' קצ"ד ס"ק כ"ג:
+(שם) והוי הפסק אפי' ממקום למקום כצ"ל:
 
 
 
-## Siman 177
+## Siman 167
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 177:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 167:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/177:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/177:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/167:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/167:1)
 
 
-**סמ"ע א' אבל לטעם הרמב"ם הנ"ל לא שייך האי דינא.**נ"ב בתוי"ט פ"ט דב"ב משנה ד' מסיק עליו:
+(בט"ז סק"ד) וק' לי מפ"ג שאכלו וכו' נ"ב לק"מ דהרא"ש דקדק מדבריו שצריך לאשמועינן טעמא והלכתא אבל חדא לא:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 167:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/167:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/167:2)
+
+
+(במ"א ס"ק כ"ח) מ"ש הרא"ש. נ"ב פ' כיצד מברכין סי' ל"ג:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 167:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/167:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/167:3)
+
+
+(שם ס"ק ל') ואסור לחכם להקדימו. נ"ב דרך חוק ומשפט כהונה כדאיתא לקמן סי' ר"א ע"ש:
+
+
+
+## Siman 168
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 168:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/168:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/168:1)
+
+
+(במ"א סק"ב) יבצע ב"ה על שתיהן נ"ב ר"ל החתיכות:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 168:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/168:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/168:2)
+
+
+(מ"א ס"ק ל') אע"פ ששרוי' הרבה וא"כ יצטרך לברך המוציא וב"ה כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 168:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/168:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/168:3)
+
+
+(ש"ע סי"ג) ואפי' נתחייבה בחלה. נ"ב כמו שפי' הט"ז ס"ק ט"ז ודלא כמ"א כמו שאכתוב במ"א סק"ב:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 168:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/168:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/168:4)
+
+
+(מ"א סקל"ב) ולע"ד שזה אינו וכו' נ"ב וק' א"כ היאך ממעט חלוט משום דהוי מצה עשירה תיפוק ליה דלא מקרי לחם לענין מוציא ע"כ נ"ל דלר"ש ודאי מברך המוציא בנמלך והיינו טעמא כמו שתאמר לר"ת כיון דעשה עיסה עבה כמו שרגילין לעשות מהן לחם אף שטיגנה או בישל מ"מ הוי לחם מאחר שיש להם תוריתא דנהמא ע"כ לחם הוא אף קצת ב"א אופין לחם זה בתנור ויש מהם שמבשלים או מטגנין אותו מ"מ לחם גמור הוא. ור"ש תופס על ר"ת דע"כ הבשול מבטל מתורת לחם מההיא דרקיק מבושל אמנם כשהיה דעתו לאפות ונמלך לבשלה בזה מודה הר"ש דאמרינן שזה על דעת ראשונה הוא עושה שרוצה לאכול אחר בישול בתורת לחם הואיל ויש בו תוריתא דנהמא והוי לחם גמור משא"כ ברקיק מבושל כוונתו ע"י בישול לבטלה מתורת לחם ולעשות כמו תבשיל וגבי חביצא כמו כן ודברי הטור נכונים כמ"ש הב"ח. גם מ"ש לפרש דברי הב"י הוא דוחק וכמו שפירשתי יבוא על נכון. ובר מן דין אף לשיטתו דברי ב"י שרירן דהא ר' ירוחם דמחלק בין חלה להמוציא מ"מ הביא שם ב"י בשמו בלחם העשוי לכותח כעבין מברך המוציא כיון דעשה בצורת גלוסקאו' ע"ש ודוק:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 168:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/168:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/168:5)
+
+
+(סקמ"א) ול"נ דהדין עם הטור דהא הרא"ש כצ"ל:
+
+
+
+## Siman 169
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 169:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/169:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/169:1)
+
+
+(במ"א סק"א) ונ"ל דבענין המאכל לא מהני תנאי נ"ב עי' בהרא"ש בקידושין פ"ק סי' י"ז שכת' להדיא דמהני תנאי אפי' במידי דצערא מדמייתי ראי' מב"מ דפ"ג ע"ש:
+
+
+
+## Siman 178
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 178:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/178:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/178:1)
+
+
+(במ"א ס"ק ג') ול"נ כפשטה דאתא כו'. נ"ב וק' א"כ אמאי לא אשמעינן הך רבותא בברייתא דעקירה דאתי' כר"י ולאשמועינן כחא דהיתרא דאפילו בדברים שאינן טעונין ברכה במקום מהני הניח מקצת חבירים ומרן הגאון הביא ראיה מברייתא דיומא דף ל' שהביאו תוס' דיבר עם חבירו והפליג נוטל ומפ' תוספות ד"ה דמברך המוציא וק' הא התם איירי בהניח מקצת חבירי' כדקתני מחזיר טפיח על האורחים א"כ אמאי נוטל ידיו ומברך דהא בהניח מקצת חבירים לכ"ע א"צ לברך אלא ע"כ איירי התם בדברים שאינן טעונין ברכה במקומן כדאוקי רב חסדא בלשתות ולא מהנו הניח מקצת עכ"ל בספר אשל אברהם ולא אוכל להבין דאל"כ אמאי תני בברייתא מחזיר טפיח על האורחין ולא תני מחזיר טפיח על המסובין אלא להכי דייק התנא ונקט אורחים שבאו אח"כ ובתחלה אכל לבד ואם היו מסובין אחרים עמו לא צריך נט"י ולא ברכה בתחלה כיון דהניח שם מקצת חבירים ואדרבא לפי זה יש ראיה דמהני הניח אפי' בדברים שאין טעונין ברכה במקומן דהא ר"ח מוקי הברייתא בישבו לשתות:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 178:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/178:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/178:2)
+
+
+(מ"א ס"ק ז') וכ"מ בגמ' דקאמר כו' נ"ב דבריו תמוהין היכי הוי הניח מקצת כיון דלא קבעו האורחים במסיבה דאלת"ה מה יענה לשיטת הרמב"ם דחשיב יין מדברים הטעונים ברכה במקומן ומהני הניח אפילו כשאוכלים במקום אחר ולי נראה לקיים דבריו ולא מטעמיה דכל שאתה פוטרו מלברך משום הניח אינו כ"א אחר שחזרו למקומן וכן הוא להדיא ברש"י וברמב"ם בדברים הטעונין ברכה במקומן פירוש והולך למקום אחר לסעוד. ע"ד קביעות הראשונה הלך לברך ברכה א' על שתיהן לקיבעא קמא הדר כלו' ע"ד סעודה הראשונה אוכל עכשיו לסיים סעודתו משמע פי' קובע גמר סעודה במקום אחר ובהניח מקצת פי' אין צריך לברך ברכה שלאחריה הואיל ועתידין לחזור ומן הסברא הוא כיון דמטעם הניח צריך לחזור למקום קביעת החבירים ודוק:
+
+
+
+## Siman 179
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 179:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/179:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/179:1)
+
+
+(במ"א ס"ק א') ועיין סימן קס"ה מ"ש הרא"ש דאסור וגם כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 179:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/179:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/179:2)
+
+
+(מ"א ס"ק ב') והתם כשנטל ידיו מיירי נ"ב וק' לדבריו ה"ל להרא"ש להוסיף בק"ו כ"ש שנטל הכוס לברך ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 179:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/179:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/179:3)
+
+
+(שם) נט"י ועמ"ש שם ס"ב כצ"ל:
 
 
 
 ## Siman 182
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 182:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 182:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/182:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/182:1)
-
-
-**)רמ"א ס"א בכל דבר שלוחו של אדם כמותו חוץ כו'.**נ"ב יעוין סי' שפ"ח סעי' ט"ו ובסי' שמ"ח סעיף ח':
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/182:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/182:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 182:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/182:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/182:2)
+(במ"א סק"א) וע"ק דאמרינן בפסחים וכו' נ"ב אין ראייתו מוכרחת דלפי מאי דמשני חביבה מצו' בשעתה והיין מצוה מן המובחר כדכתיב זכרהו על היין דאלת"ה עדיין תיקשי לישבקיה עד למחר לכבוד יום ויקדש אריפתא:
 
 
-**(נה"מ א') אלא מקר' אחרינא.**נ"ב צ"ע דהא במעיל' הילפות' בג"ש דחטא חטא מתרומה:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 182:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/182:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/182:2)
 
 
-
-## Siman 183
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 183:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/183:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/183:1)
-
-
-**ש"ך ו' עי' בשו"ת ר"מ אלשיך.**נ"ב יעוין בדברי הרשב"א המובא בב"י מ"ש ובדברי הרי"ף כו' יעו"ש:
+(במ"א סק"ה) ואפשר דבב"מ סמיך על טעם אחר כצ"ל. נ"ב זה ליתא דהא באוקמתא דרב אסי ודאיסי כ' הרא"ש שם כמו כן דהלכה כחכמים ובהני שינוי לא שייך טעם אחר ונרא' מדנקט וחכ"א ביהודא וכו' אחר כמה משניות והפסיק בהפלוגתא משום דתני לה סתם מתני' מקום שנהגו גבי הלכת' פסיקתא דכל הנך מתני' מקום שנהגו להדליק ואינך הלכתא פסיקתא נינהו כדמשני בב"ק דף ק"ב וזה שדייק הרא"ש דסתם מתני' דריש פרקין עדיף מדברי חכמים יאכל במקומו' אחרי' קי"ל דהלכה כחכמים:
 
 
 
-## Siman 185
+## Siman 188
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 185:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 188:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/185:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/185:1)
-
-
-**מחבר ס"ב אין שליח יכול לקיים לעצמו.**נ"ב בחידושי הריטב"א והובא באס"ז לכתובות דף צ"ח הניח דין זה בצ"ע לשיטת הגאוני' שמפרשים שם דברי הגמ' מאן שם לך ר"ל שמא לא דקדקת יפה ויע"ש בר"ן שמפרש טעם דין הנ"ל שאין המכר אלא הוצאת דבר מרשות לרשות כו' וזה לא יצא מרשותו שהרי במקום הבעלים הוא עומד (ועיין שו"ת הריב"ש סי' שנ"ו) ודע שבשו"ת מהרי"ט סימן צ"ג אי' בזה"ל ובר מן דין צ"ע שאף לעצמו לא היינו מבטלין המכר בשביל דלא היה מי שיזכה לו בהא כהאי דיוחנן חקוקאה בפ"ק דפסחים דף י"ג ע"א יהיב טעמא משום והייתם נקיים מיי' ומישראל משמע דאי לאו מטעם חשד היה המכר קיים אע"פ שאין מי שיזכה לו כו' יע"ש ולכאור' י"ל בפשיטו' דאף לדעת הפוסקים דאין השליח יכול לקנותו לעצמו מ"מ בוודאי אינו בכלל שולח יד בשל אחרים כשלוקח לעצמו באותן דמים שהרשה המשלח רק שאין לו באותו מקח דין זכות כ"ז שישנו בעולם כיון דלא היה דין קניה בהוצאה מרשות לרשות ולזה מדייק רש"י בד' הנ"ל ד"ה ונשקליה לנפשיה בזה"ל ויאכלנו ויתן דמיו לבעליו ל"ל לטרוח ולילך בשוק אחר שנותן לו רשות למכור עכ"ד דתיבת ויאכלנו הוא לכאור' אך למותר דהא עיקר קושי' הגמ' למה ימכור לישראל אחר לשקול לנפשיה. וממילא מובן שבודאי יעשה בהחמץ באופן שלא יעבור בב"י כמו שיעשה הישראל אחר שנקנה. ולפי הנ"ל מיושב דרש"י לשיטתו בפי' מאן שם לך דהשליח אינו קונה לעצמו ולכך צ"ל דקושיא הגמ' הנ"ל ונשקלי לנפשיה כיון דעכ"פ אינו בכלל עושה עול כשלקחו לעצמו באותן מקח מותר לו לאכלו שלא מדעת בעלים ושישל' דמים להבעלים ויעוין לקמן סי' שנ"ט ס"ב דדעת הרא"ש שמותר ליקח דבר העומד למכור שלא בידיעת הבעלים כשנותן דבר יפה ממנו מיד ומזכה לו ע"י אחר מטעם דזכין לאדם כו' וע"ש בש"ך י' ובודאי גם הרא"ש מודה היכא דצווח מיד כשנודע לו שחפץ בשלו המקח בטל וחוזר לבעלים כמו בכל עניני זכות דיכול למחות בתחילת ידיעתו (ויעויין ב"ב דף י"ג וקל"ח ובש"ע סי קע"א ס"י ובחי' רשב"א לקידושין דכ"ג ד"ה ולענין פסק הלכה) אעפ"כ קודם שידוע לנו דעת הבעלים רשות ללוקח ליקח דבר העומד למכור ולעשו' בו כאדם העושה בשלו מכ"ש בחמץ בשעה ה' שמההכרח למכרו מאי קפידא יש לבעל החמץ אם הנפקד אכלו ומשלם דמיו:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/188:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/188:1)
 
 
-
-## Siman 189
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 189:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/189:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/189:1)
-
-
-**ט"ז ס"א דהא כתב רשב"ם בפ' הספינה.**נ"ב יעוין בהר"ש פ"ק דפסחים דין ד' ולקמן בח"מ סי' שי"ג ס"ג ובמ"א סי' רמ"ו ס"ק י"ח גם יעוין לקמן סי' ר"ס ס"ד ובש"ך שם ס"ק י"ג וס"ק י"ד:
+(בהג"ה ס"ז) ואולי יש לחלק נ"ב ועוד יש לחלק דגזרינן משום י"ט והתם מן הדין צריך לחזור לראש בהמ"ז וק"ל:
 
 
 
 ## Siman 190
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 190:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 190:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/190:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/190:1)
-
-
-**סמ"ע א' איירי דוקא בשנתן לו הש"פ.**נ"ב יעוין בק"ע על ירושלמי קדושין דף י' ע"ב בתוס' ד"ה חוץ:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/190:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/190:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 190:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/190:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/190:2)
-
-
-**רמ"א ס' ד' והוא שאותו פלוני חפץ בזה.**נ"ב צ"ע דתיפוק ליה דזכין לאדם כו' ושאני קידושין דלא הוי זכי כמ"ש בזה הרשב"א לקדושין דף ז' ד"ה הילך מנה יעוין סימן קצ"ה דבמכירת שיהי' על הלוקח ליתן דמי המקח י"ל דילמא לא ניחא ליה לקנות ומקור דין זה בשו"ת מהרי"י סי' ד' וסברתו שם דלא סמכה דעתו דמוכר ויעוין בטור לקמן סי' רל"ח בדין כותבין שטר למוכר כו':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 190:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/190:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/190:3)
-
-
-**מחבר ס"ו וכן י"א שה"ה.**נ"ב יעוין ב"ב דנ"א ע"א תוס' ד"ה אע"פ ובחי' הרמב"ן שם:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 190:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/190:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/190:4)
-
-
-**מחבר הנ"ל והוא שיהי' אדם חשוב שהמוכר.**נ"ב יעוין א"ע סי' כ"ז סעיף ח'. ובב"ש שם ס"ק כ"ד ובמג"א סי' רנ"ג סק"ח ובא"ר שם. ובר"ן פ"ק דקידושין ד"ה תן מנה:
-
-
-
-## Siman 191
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 191:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/191:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/191:1)
-
-
-**מחבר סעי' א' כיון שהגיע השטר לידו קנה.**נ"ב בס' בית מאיר באה"ע סי' קל"ג הניח דין זה בצ"ע ויעוין בב"ח כאן המובא בש"ך לעיל סי' מ"ב ס"ק ב' שמפרש דמיירי כאן בכתב בכ"י דהוי כמו עדים. ומדברי הסמ"ע בס"ק א' נראה דלא מיירי בכתב בכ"י דאם מיירי בכ"י הרי אינו יכול להזדייף. וכ' הב"ח שהסמ"ע היה מפרש דמיירי שיש ע"ח רק שלא היה ע"מ וא"כ סרה מכל וכל השגת המקנה והב"מ הנ"ל ויעוין בתומי' סי' ס"ח ס"ק ח' שמפרש שמה שכתבו התוס' בגיטין דף י' ע"ב ד"ה חספא וכן כשר בהודאת נותן שהוא כמאה עדים ע"כ מיירי בחתם עליו בע"ד:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 191:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/191:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/191:2)
-
-
-**מחבר ס' ג' שטרי דידן שטרי קנין הם.**נ"ב יעוין לעיל סי' ס' סעיף ו' ובתומים שם ס"ק ט"ו:
-
-
-
-## Siman 194
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 194:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/194:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/194:1)
-
-
-**ש"ך א' ונראה מדבריו דישראל מעכו"ם לכ"ע קונה מטלטלין.**נ"ב יעוין מ"ש ע"ז בשו"ת שערי אפרים סי' ע"ט:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 194:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/194:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/194:2)
-
-
-**(נה"מ ח') כיון שהוא ספיקא דדינא.**נ"ב לפ"ד הרמ"א בתשובתו סי' פ"ז לא הוי ספיקא דדינא אלא הלכה כר"ת דאין מעות קונות:
+(במ"א ס"ק ד') ויש רוצין לומר כ"כ הט"ז סי' ר"י ס"ק א' ע"ש:
 
 
 
 ## Siman 195
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 195:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 195:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/195:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/195:1)
-
-
-**רמ"א ס"ג אבל במקח שאפשר שאינו חפץ.**נ"ב יעוין סי' רל"ה סכ"ג ובטור סי' רל"ב דעת הר"י הלוי בדין כותבין שטר למוכר יעוין שם ובש"ע סי' ה' ס"ג:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/195:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/195:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 195:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/195:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/195:2)
-
-
-**רמ"א ס"ד דסתם קנין ע"מ להחזיר הכלי הוא הרא"ש והר"ן בנדרים.**נ"ב המעיין שם יראה דלדעת הר"ן אין בי שום קנין להמקנה ולדעת הרא"ש היא במתנה והקנה ע"מ להחזיר לו. ויעוין בתוס' קידושין דף ו' ע"ב ובדף כ"ו מבואר שסוברי' דהלכה כרב ששת דאי בעי מקנה ופסיק לי' לסודרא. והרשב"א בחידושיו שם חולק ע"ז ומ"מ כתב שיש להמקנה קנין לשעה בהסודר ודעת הר"ן בנדרים מבואר דליכא שום קנין אף לשעה ובתו' רי"ד לקדושין דף ג' ובדף ו' או' שבחליפין ?אג"ס יש להמקנה קנין גמור ודמי למפסקי':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 195:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/195:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/195:3)
-
-
-**מחבר ס"ז בשאר דרכי קניה.**נ"ב יעיין תוס' לקדושין דף נ"ז ע"א ד"ה ומקומו ויעוין באס"ז לב"ק דף ס"ו ע"א שמביא בשם חידושי הריטב"א סיפא דא"ל מדעתי'. וצע"ג מ"ש שם עוד בעובדא דההיא שכ"מ דמדבריו שם מבואר שאף בגט אחרי המסירה ליד האשה בעוד עסוקין באותו ענין מועיל הטלת תנאי. ויעוין באה"ע סי' ל"ח ובט"ז שם ס"ק ב' המובא גם בב"ש ס"ק ב':
+(במ"א סק"ב) ולסברת הב"י צ"ל כיון כצ"ל:
 
 
 
-## Siman 198
+## Siman 196
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 198:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 196:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/198:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/198:1)
-
-
-**סמ"ע סק"ט כיון שהם עדיין בידו.**נ"ב סברא זו לא שייכא היכא שהפירו' ברשות אחר ומדברי הרמב"ן בחידושיו למס' גיטין דף למ"ד ע"ב ד"ה כור מעשר מבואר דאף היכא שהפירות בצד אחר אין כסף קונה וכן אף שהוא ברשות הלוקח ומדכתב שם דבריו על דברי רש"י שכ' בזה"ל דאימת קני' האי לוי דליקני' ניהליה בקבלת מעות כו' נראה דאזיל לשיטת המ"ד דד"ת מעות קונות ורק משום גזירה שמא יאמרו נשרפו חיטך בעליה אין מעות קונות וא"כ צ"ע למה לא יקנה הכסף כשהפירו' ברשו' הלוקח בחצר שאינה משתמרת דהא מה בנך שאינה משתמרת הא לא צריך חצר בכסף לחוד קונה היכא דלא שייך שיאמר נשרפו חיטך בעליה ויעוין בתו' הר"י במג"ש במסכת שבועו' דף מ"ח ע"א ד"ה ועוד דכד מעיינ' בה כו'. מדבריו שם נלמד ב' דינים אחד דמעות אינו קונה אף בגוונא שהלוקח משך המטלטלין ברה"ר והוא מצוי אצלם שם. ב' כ"ז שאין המוכר מחזיר המעית לאו כל כמיני' להמוכר למיהדר ביה אלא עד דמיהדר ליה דיליה ומקבל עליו מי שפרע והיוצא מזה דהיכא שיש הכחשה שהלוקח טוען שכבר נתן המעות להמוכר והמוכר טוען שלא קיבל עדיין המעות הוי כהכחשה גוף הקנין שלפי טעות הלוקח שכבר נתן המעות קונה בגוף המטלטלין דהא אין המוכר מחזיר לו מעות דהא כופר בהם ובכה"ג נשאר קנין מעות ולא תקנו חז"ל שלא יהיה קנין במעות רק היכא שהמוכר מחזיר המעות:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/196:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/196:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 198:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/198:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/198:2)
+(מ"א סק"א) דמברכין עליו ב"ה ע"כ וכן יש להורות כצ"ל:
 
 
-**ש"ך ו' דמכאן נראה דחצר דאין לאדם בו.**נ"ב יעוין חי' ריטב"א לב"מ המובא בא"ז בדף ט' ע"ב בד"ה וז"ל הריטב"א אלא ימשוך בהמה כו' יעו"ש:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 196:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/196:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/196:2)
 
 
-
-## Siman 200
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 200:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/200:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/200:1)
-
-
-**רמ"א א' וי"א דד"א של אדם.**נ"ב יעוין סי' רמ"ג וסי' רמ"ח:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 200:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/200:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/200:2)
-
-
-**(נה"מ ח') בד"ה ולפי זה קשה כו'.**נ"ב לק"מ כי ברש"י שם מפורש להדיא בזה"ל שנתן כליו באויר וקבל גלגלים לתוכו עכ"ל. הרי דוקא כשהכלי באויר וליכא מציאת זכות להמשכי' רק מצד אויר חצירו בכה"ג הוי אויר.
+(שם) ועוד דבסי' תרמ"ט מסתפק הב"י בשם הר"ן אם יש לברך וא"כ בבה"מ נקטי' לחומרא דדאורייתא היא כצ"ל ועמ"ש ה"ה בפ"ו דמצה וכו' כצ"ל ונ"ב ואיני מבין דא"כ במצה גזולה נמי יוצא בדיעבד דהא קנאה בשינוי וראיה מסי' תרמ"ט לאו כלום היא דהתם קנאה בשינוי מבלי סיוע מצוה משא"כ בנדון זה השינוי הוא בא ע"י סיוע מצוה והוי מצוה הבאה בעבירה ולכ"ע אין מברך וק"ל:
 
 
 
 ## Siman 201
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 201:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 201:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/201:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/201:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/201:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/201:1)
 
 
-**(ש"ך א') בב"ח פסק דדוקא קנין מטלטלין כו'.**נ"ב יעוין שו"ת ב"י סי' צ' דמחליט כהב"ח ונראה פשוט דלענין התחייבות שאדם מתחייב א"ע נגד חבירו אין הת"כ שקורין האנד שלאק מחזק ההתחייבות דאינו אלא מנהגא בין התגרים כשגומרין זה לקנות וזה למכור. והסכימו עמי הב"ד ובמעשה שבא לידי כנ"ל חזרתי לעיין בדבר ומצאתי שלכאורה נראה מדברי הרמ"א סי' קכ"ט ס"ה. ובפרט מדברי הסמ"ע שם ס"ט ט"ו ובמקום שנהגו לקנות מועיל אף לחייב א"ע בחיוב ערבות ויעו"ש בש"ך:
+(במ"א ס"ק ד') וצריך עיון דבגיטין אמרינן בהדיא דדאוריי' היא נ"ב ולי לק"מ דהא דפרי' דרכי שלום דאורייתא היא קאי לאינך אמוראי דנפקא מקר' אחרינא ותדע דאי למ"ד וקדשתו מאי פריך הא איצטריך דרכי שלום ללוי שקורא אחר כהן ולהקדימו לישראל ועוד מאי משני דאורייתא ומפני דרכי שלום הא תינח לאינך מ"ד דאית לן למימר תורה אמרה כן להקדימו כהן ללוי ולוי לישראל מפני דרכי שלום אבל למ"ד וקדשתו לכל דבר היאך שייך לומר כן להקדישו מפני דרכי שלום ועיין בירושלמי דמייתי פלוגתא דאמוראי בזה אי הוא מדאורייתא או לא ותלמודא דידן ס"ל כמ"ד דמדאורייתא היא ולכך פריך שפיר לכולהו אינך אמוראי ודו"ק:
 
 
 
 ## Siman 202
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 202:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 202:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/202:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/202:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/202:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/202:1)
 
 
-**(ש"ך ב') ולא ידעתי למה יגרע שאלה משכירות.**נ"ב יעוין בר"ש בפ"ה דמע"ש סוף הדבור בפירושו למשנה ט':
+(מ"א ס"ק י"א.) צ"ע דהא בגמרא נ"ב ונ"ל משום דמספקא להרמ"א כמאן אי כדעת רבינו יוסף או כבה"ג מ"ה מספק מברך שהכל ועיין בטור:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 202:2
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/202:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/202:2)
+## Siman 204
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 204:1
 
-**(ש"ך ג') משא"כ הכא דחצירו ומתנתו כו'.**נ"ב ועיין במרדכי ב"מ דין רמ"א וצ"ע ויעוין לקמן סי' ר"ג ש"ך ס"ק א' כ"כ גם בסי' קצ"ח ס"ק זיין ובתשובת מהרי"ט סי' ס"ה מבואר דגם כה"ג קנה ויעוין לשון חדושי ריטב"א לקידושין דף כ"ו ד"ה החמישי ותורף כוונתו שם דקני קרקע ומטלטלין שיקנה שניהם יחד א"א כ"א בתורת אגב אבל שיהיה קניות הקרקע תחלה ואח"ז המטלטלין מדין קניות חצר שפיר דמי וכן משמעות דברי תוס' רי"ד בדף הנ"ל:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/204:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/204:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 202:3
+(מ"א ס"ק ט"ז) ודאי בטל וכו' ואינו מדוקדק מ"ש הט"ז בי"ד כצ"ל:
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/202:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/202:3)
 
 
-**(ש"ך ו' וגם נתן דמי העבד כו'.**נ"ב באס"ז לב"ק דף י"א ד"ה אלא מתני' ידענא מוכח דבעומד בתוכה דחשוב כמחובר לאותו קרקע לא בעינן נתן דמי העבד אבל בד"ה הא אמר מפורש להיפך:
+## Siman 208
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 208:1
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 202:4
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/208:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/208:1)
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/202:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/202:4)
 
+(מ"א ס"ק ו'.) א"כ ראוי לברך על הלביבות תחלה ואחר כך על המים כצ"ל:
 
-**סמ"ע כ"ב כדין המטלטלין שנקנה אג"ק.**נ"ב בחדושי רשב"א לקידושין דף כ"ו מבואר דבעציץ לא בעינן אגב וגבי שטר כיון שהחזיק בקרקע קנה שטר מסופק אי בעיון אגב ובתוס' גיטין דף כ"ב משמע דיש סברא להיפך ובשטר לא בעינן אגב ובעציץ י"ל דבעינן אגב ועי"ש בר"ן וכאן בדו"פ:
 
 
+## Siman 212
 
-## Siman 203
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 212:1
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 203:1
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/212:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/212:1)
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/203:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/203:1)
 
+(במ"א ס"ק ב') ובלא"ה צריך לברך עכ"ל כאן שייך מ"ש סוף הס"ק ואם לא היה דעתו עליו מברך שהכל על הפת כמ"ש בהגה ושם נמחק:
 
-**(ש"ך א') מ"מ לענין חליפין דאג"ק.**נ"ב כן מבואר מדברי הרמב"ם הלכות מעשר שני פ' י"א דין י"א:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 203:2
+## Siman 216
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/203:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/203:2)
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 216:1
 
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/216:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/216:1)
 
-**ש"ך הנ"ל בשכירות לחודא לא קנה.**נ"ב יעיין לקמן סי' שי"ג:
 
+(במ"א סק"ח) שעושין ממנו זפת צ"ל דזפת ריחו רע בסוטה ד' י"ח בל"א קורין לו מאסטיק:
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 203:3
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/203:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/203:3)
 
+## Siman 219
 
-**ש"ך הנ"ל הרי להדיא דמפרש דעובדא דר"ג כו'.**נ"ב נ"ל ליישב בפשיטות דבעל העיטור בעצמו מודה שהשוכר יכול לזכות דין חצר במצר שמושכר לו מאחר מציאה או שאר דבר הפקר שבא לתוך חצר המושכר לו ובפרט אם המשכיר אומר שהוא אינו רוצה לגבות באותו מציאה או הפקר ונוח לו שיזכה השוכר ודמי לשני שותפין בחצר א' שבא מציאה לרשותם ונתרצה א' מהשותפין שחבירו יזכה בו לעצמו לבד אבל אם המשכיר רוצה להקנות משלו להשוכר א"א לו לזכותו להשוכר מדין החצר שהשכירו לו רק בדרך אג"ק דאף שיש קניה מדין חצר שיהיה כאלו יצא מרשות המקנה ובא לרשות הקונה הלא אותו חצר שייך גם להמשכיר בקנין הגוף ובמה יצא מרשותו הדבר שרוצה להקנות להשוכר הלא עדיין מונח ברשותו כמו שהיא גם ברשות השוכר ודמי ג"כ לחצר השותפין שאין אחד מהשותפין יכול להקנות לשותפו מדין חצר מטלטלין שלו המונחים באותו חצר השותפין ומעתה א"ש לדינא החליט בעל העיטור במאמר קנין דט"ה אינה ממון. ובמעשה דר"ג היה הקנין מדין מצר וכדברי ר"פ דעת אחרת מקנה אותו שאני (ואף דטה"נ א"מ מיקרי דעת אחרת וכמו שמבואר מדברי המרדכי) וכיון שאינה ממון לא זכה רבי יהושע ור"ע בזה משל ר' גמליאל רק מהפקר ושפיר זכו בחצר השכירה להם וכנ"ל. ובפרט שר"ג לא היה יכול כלל לגבות בזה נוסף לזה נתרצה מעצמו שיזכו ר"י ור"ע מדין זכיות הפקר אבל הסוגיא דקידושין שסוברים שמעשה דר"ג היה הזכיה מדין אגב ע"כ צ"ל שאותה סוגיא הולכת אליבא דמ"ד טוה"נ ממון דאי אינו ממון ליכא קנין אגב גביה וכיון דטוה"נ ממון היה המעשר של ר"ג והוי כאלו באו לזכות בזה מן ר' גמליאל דבר שהוא שלו לכך לא יכלו לקנות מטעם חצר דאף שהיה להם זכות בחצר מכח שכירות הלא לר"ג ג"כ זכות בחצר בקנין הגוף שהוא שלו והוא המשכיר ע"כ לא היה יכול להקנות להם דבר שהוא שלו רק מדין אגב ומוכיח שם בסוגיא שפיר שדה במכר ומטלטלין במתנה נקנו באגב דל"ל דבאמת אגב לא קנה בכה"ג והקנין לא היה באגב רק מדין חצר ז"א שלשיטות הסוגיא שם דטו"ה ממון לא הי' אפשר שתהא להשוכר קניה ע"י חצר בדבר שהוא של המשכיר ואיך קנו וזכו במעשר שהי' של ר"ג או באג"ק הקונה להם:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 219:1
 
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/219:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/219:1)
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 203:4
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/203:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/203:4)
+(במ"א ס"ק א') על עסקי נפשות נ"ב (שאלה) בא' דאזל לקרייתא והעליל עליו שר הכפר עד שתפשו בכבלי ברזל וכשיצא אם חייב לברך ברכת הגומל או לא דאיכא למימר דהא דחייבו חכמים כשיוצא מבית האסורים היינו כשנתפס על עסקי נפשות ובנדון דידן עיקר העלילה היה עבור ממון (תשובה) שחייב לברך. איבעית אימא קרא דגבי הולכי מדברות נאמר נפשם בהם תתעטף. ובחולה שנתרפא יגיעו עד שערי מות וביורדי הים נפשם ברעה תתמוגג ואילו בחבוש בבית האסורים אינו מזכיר חשש נפשות כי אם יושבי חשך וצלמות אסירי עני וברזל סתמא משמע או שהגיע עליהם שהמה יושבי חושך וצלמות או אסירי עני וברזל כשיצא מאותו שתים רעות יודו לה' חסדו הן שהיו חבושין מ' ממון או מ' נפשות. ואיבעית אימא סברא דהא כתב הרא"ש בפ"ק דב"ב סי' כ"ב כל מה שמחדשין אומות העולם גזירות ופורעניות על ישראל אפי' מענין אותן ביסורין ומניעת מאכל ומשתה גובין הכל לפי ממון דעיקר כוונתם על הממון עכ"ל אשתכח השתא לא לברך כלל בשום פעם אפילו כשנתפס על עסקי נפשות דעיקר כוונתם על הממון ולא נעלם ממנו מ"ש הרב בעל מ"א סימן רי"ט דוקא כשנתפס על עסקי נפשות. * יען ראיתי איש בעל קרניים עומד כנגדו. הא' הר"ן בפרק הרואה שכתב ז"ל נשאל מרב האי גאון למה לא אמר כסדר שכתובים במזמור והשיב שרצה למנות תחילה אותם שהמה מסוכנים יותר שיורדי הים והולכי מדברות הם מסוכנים יותר מהחולה שרוב החולים לרפואה וחבוש רוב פעמים הוא חבוש בעבור ממון ואין סכנתו כל כך עכ"ל הרי שס"ל להדיא שחייב לברך ברכת הודאה אף כשנחבש עבור ממון גם בש"ס ובפוסקים קדמאי ובתראי לא חילקו כך זולת הרב בעל מ"א נשאר לבדו ואלמלא ראה דברי הר"ן לא היה ממלא לבו לחלוק עליו ע"כ נ"ל לפסוק הלכה שמחויב לברך ברכת הודאה אף כשנתפס בשביל עלילות ממון וכן עמא דבר הנלע"ד כתבתי:
 
 
-**(סמ"ע י"ט) משא"כ בדבר שלא בא לעולם דלא שייך בו כו'.**נ"ב לכאורה יש ראיה לזה מהא דאיתא בגיטין דף מ"ג ע"א דבעי למיפשט שם דהמוכר עבדו לקנס לא קנה דהוי דשלב"ל מברייתא דיליד בית ואס"ד עבד שרבו מוכרו ליקנס מכור מי איכא עבדא דלא מזדבנא לקנסא כו' יע"ש וקשה הא אף אם אינו מכור מטעם דהוא דשלבל"ע מ"מ משכחת שימכרנו לקנס בב"א עם מכירות חפץ מה שהוא ש"פ ויחול הקנין גם על מכירות הקנס שהוא דשלב"ל מגו דחל הקנין אדבר שבא לעולם:
 
+## Siman 220
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 203:5
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 220:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/203:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/203:5)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/220:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/220:1)
 
 
-**(סמ"ע הנ"ל) ועיין בכתבי מהרא"י.**נ"ב גם בשו"ת מהר"ם פאדוי סי' נ"ב השיג עליו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 203:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/203:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/203:6)
-
-
-**(סמ"ע הנ"ל) ועיין בריטב"א כו' דהקשה.**נ"ב הוא קושי' תוס' בב"ב דף קי"ג ד"ה ?ר"כ:
-
-
-
-## Siman 222
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 222:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/222:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/222:1)
-
-
-**(ש"ך ב') כיון שיכול שכנגדו כו'.**נ"ב יעוין באס"ז לב"מ דף ל"ז ע"ב ד"ה שנים שהפקידו אצל אחד כו' ותירץ רמב"ן כו' פירוש לפירושו כו' ולעיל בסי' נ"ו בש"ך סק"ה ובאס"ז הנ"ל מ"ש בד"ה ושקלינן בשם הראב"ד שכ' בסוף דבריו דלמא מדכר האיך ויהיב ליה למאן דאית ליה ומשתבע ביה ע"ש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 222:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/222:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/222:2)
-
-
-**(סמ"ע יוד) ואפשר דשאני הכא דזה בא להוציא.**נ"ב צ"ע דהא מפורש בגמ' שטעם זה ?דין דמהימן דהואיל שהמוכר מודה שאינו שלו מצי אמר ליה להמוכר לאו את מודה דלאו דידך הוא זיל לעלמא ואם הוא יביא א' ויכחישני בסהדי כו' יע"ש ויעוין בק"פ על ירוש' מסכת יבמות פ"ב הלכה יו"ד ד"ה אין למידין:
-
-
-
-## Siman 223
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 223:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/223:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/223:1)
-
-
-**(סמ"ע ג') דהרי אינו נותן לו פרה כמו כו'.**נ"ב צ"ע הא לפ"ד הנתבע הילך הוא ואיך אפשר לחייבו שבועה מחמת שהתובע טוען שאין זה הילך ויעוין לעיל סי' פ"ז ס"ב אמנם לפמ"ש הב"י על הטור באות ה' נראה דסובר דאם לפי דברי התובע אין הודאת הנתבע הילך מחויב שד"א ומתרץ שם מה שמקשה לפי זה למה הוצרך הטור בסי' הנ"ל שיהיה עדות או הודאתו שנפחת מדמיו דלולא זאת היה די שישבע הנתבע שלא נפחת והוי הילך אבל בסמ"ע ובב"ח בסי' הנ"ל מפורש דאם אינו מודה שנפחת שנשבע היסת שלא נפחת ופטור משד"א ודברי הב"י צ"ע:
-
-
-
-## Siman 226
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 226:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/226:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/226:1)
-
-
-**(רמ"א ס"א אבל אם נתן לו במתנה כו').**נ"ב יעוין בפ' חז"ה דף מ"ג ד"ה מפני שמעיזה:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 226:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/226:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/226:2)
-
-
-**(מחבר ה') לפיכך יבטל המקחו ויחזור המוכר כו'.**נ"ב יעוין בפי' רש"י בדין זה אינו אלא כשעדיין לא נתן המעות:
-
-
-
-## Siman 227
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 227:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:1)
-
-
-**מחבר ס"ו יש להסתפק אם מותר להונות.**נ"ב ברמב"ן עה"ת פ' בהר מפ' דעתו דבפחות משתות יש איסור גם מבואר שם דגם בקרקע יש לאו דלא תונו ואימעטי רק לענין תשלומין שתות וביטול מקח ביותר משתות:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 227:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:2)
-
-
-**מחבר ס"ז ואם יברר שהיה לו אונס.**נ"ב יעוין ב"מ דף מ"ט תוס' ד"ה בכדי שיראה כו' וצ"ע:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 227:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:3)
-
-
-**(מחבר ס' כ"ז) כך וכך אני משתכר בו.**נ"ב יעוין בתוס' ב"מ דף נ"א ד"ה הנושא ונותן מ"ש ויותר מעט אבל ברמב"ם ריש פרק י"ד מהלכות מכירה מפורש ואף שלקח בסלע ומוכר ביוד:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 227:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:4)
-
-
-**ש"ך ט"ו ומ"מ צריך להתיישב למעשה.**נ"ב להך דיעה שמוכר לעיל בסעיף ד' דאף המאנה יכול לחזור א"כ הוי כלא נזכר כלל ולא היה כח להלוקח למכור כלל שלא היה שלו וכאלו עדיין כולו בחזקת המוכר הראשון:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 227:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:5)
-
-
-**ש"ך י"ז וה"ב איתא בירושלמי עד פלגא.**נ"ב בבאר היטב כ' בזה"ל וכ' בספר בני חייא וז"ל והנכון דז"א אלא דוקא באונאת דמים אבל באונאת מדה או משקל או מנין וכדומה לעולם יש לו אונאה מהרש"ך ח"א סי' קל"ח וע"ש בסי' י"ט וסימן קכ"ו עכ"ל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 227:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:6)
-
-
-**ש"ך הנ"ל דהמ"ל דהך דירושלמי ל"ד.**נ"ב בשעה"מ פ"ג מהלכות מכירה הלכה ח' משיג על הש"ך דאשתמיטי' דברי תוס' בכתובות ד' צ"ה ד"ה אלמנה יעו"ש מ"ש בשם הרמב"ן במלחמות בפ' הזהב:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 227:7
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:7](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:7)
-
-
-**סמ"ע ס"ק נון יותר מפלגא. תימא כו'.**נ"ב זה יעוין בתוי"ט פי"א מכתובת משנה ה':
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 227:8
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:8](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:8)
-
-
-**סמ"ע נ"ז דשכירות ליומא ממכר הוא.**נ"ב ואף דמדאורייתא שכירות ליומא לאו ממכר מ"מ לענין אונא' בשכירות מטלטלין ע"כ צריכין לרבוי' דקרא א"כ ממילא ליכא בשכירות קרקע אונאה יעוין בתוס' ב"מ דף נ"ו ע"ב ד"ה והאי כליו ובדברי המ"מ בהלכות מכירה בי"ג דין י"ד:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 227:9
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:9](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/227:9)
-
-
-**סמ"ע ס"ג ובאיבעיא שניה קמבעיא ליה בטענו כו'.**נ"ב צע"ג דבזה הוי מודה במקצת גמור במטלטלין וכבר העירו על זה הקדמוני' באס"ז לב"מ דף נ"ו על פרש"י שם בד"ה נשבעין עליהם ומפאת קושיא זו נדו מפירוש רש"י ומפרשים בגוונא אחרינא יע"ש:
-
-
-
-## Siman 230
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 230:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/230:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/230:1)
-
-
-**נה"מ א' רק בקידושין שלא היה לו שום טובה.**נ"ב באס"ז שם כ' בשם חידושי הרשב"א בנשואין ודאי לא היה הבעל שומע לה להיות בעילת זנות למפרע:
+(במ"א ס"ק א') ואם מטיבין ב' נ"ב פי' שאין כאן רק שני אנשים המה יטיבו לו וכשבא השלישי יטיב לו ג"כ אע"ג דאמרי' באפי תלתא. לא צריך להיותם יחד:
 
 
 
 ## Siman 232
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 232:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 232:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/232:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/232:1)
-
-
-**מחבר ס"ה ויקיים המקח הדין עם ראובן.**נ"ב יעוין לעיל סי' ר"ל ובסמ"ע ס"ק י"ד ובמל"מ בפרק ט"ו מהלכות מכירה דין ג' ובב"ש אה"ע סי' קי"ז ס"ק י"ד ונראה דפשוט שדין זה אינו רק כשהיה הלוקח יכול לבחון ממנו בשעת המקח וכיון שלא חש לבחון גלי דעתו שאין אצלו קפידא במום וזה"ל מדויק יכול להבחינו לאלתר ובזה נדחין דברי המל"מ יעו"ש גם צ"ע דהא בסעיף ז' מבואר דאף היא שהמוכר אומר בפירוש ע"מ כו' הרי זה חוזר עד שיפרש המום:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/232:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/232:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 232:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/232:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/232:2)
-
-
-**ש"ך י"ג והלה משיבו.**נ"ב צ"ע דשם הוי כטענו ודאי דהוי הנתבע לידע משא"כ כאן יעוין תשובת הרדב"ז ח"ג סי' רצ"ב:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 232:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/232:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/232:3)
-
-
-**ש"ך ט"ו אבל אם טוען א"י אם הם שלי כו'.**נ"ב יעוין בתשובת פ"מ ח"א סי' ס' דחה סבר' האומר דהוי כאומר א"י אם פרעתיך וא' מראיותיו מדין טבעת שנמכר בחזקת זהב המוזכר כאן בדברי הרמ"א שאם אינו מאמינו נשבע ונפטר ויעוין מ"ש על הגליון ט"ו הנ"ל ודחיתי הראיה הנ"ל:
+(במ"א סק"א) תימא אמאי קרו ליה מנחה נ"ב עיין בהרמב"ן פ' בא על פסוק והיה לכם למשמרת ובשו"ת אמונת שמואל:
 
 
 
-## Siman 233
+## Siman 242
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 233:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 242:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/233:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/233:1)
-
-
-**ש"ך א' צ"ע דמ"ש כו'.**נ"ב י"ל דשאני גבי כסף שאין שינוי בעצמות הכסף שבנסכא רק שיש אצלו סיג נחושת וכדומה וכשמנכין זה מן המשקל הרי הכסף שבתוך אותו הנסכא כמזוקק ומה לי אם ליטרא א' כסף מזוקק או ב' ליטרות שחציו כסף וחציו נחושת ואין מקום תביעה רק נידון הוצאת הזיקוק ויעוין לעיל סי' רל"ב ס"ח:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/242:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/242:1)
 
 
-
-## Siman 237
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 237:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/237:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/237:1)
+(מ"א ס"ק ב') לוין ברבית נ"ב פי' מן עכו"ם דבלא מצוה אסור כדאי' בי"ד אבל מישראל אסור משום לפני עור.
 
 
-**רמ"א ס"א בין אם המוכר עכו"ם או ישראל.**נ"ב יעוין בחרמו' מהר"ם מרוטנבורג סי' תקנ"ה בדף קי"ג ע"א:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 242:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/242:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/242:2)
 
 
-
-## Siman 238
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 238:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/238:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/238:1)
+(שם) בירושלמי. נ"ב מ"ק פ"ב:
 
 
-**מחבר ס"ג יש מי שאומר כו'.**נ"ב יעוין בתשובת מהרי"ל סי' ד' שמובאים דבריו בקיצור בסי' קצ"ה סעיף ג' ברמ"א:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 242:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/242:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/242:3)
+
+
+(ס"ק ד') וי"ל דר"ח היה נ"ב לפענ"ד דבריו אלו שלא בדקדוק חדא דהטור סימן תר"ב כת' וז"ל לפי שבר"ה לא היה צריך לאכול בטהרה שחייב אדם לטהר עצמו ברגל ולא נשאר עדיין אלא ז' ימים גם בד"מ שם סי' תר"ב כ' בעצמו שאין ראייה מזה אלא לי"ט אלא שסמך המנהג לשבת מהא דתיקן עזרא שתהא משכמת ואופה בע"ש ע"ש ונראה דט"ס יש בדבריו וכצ"ל בד"מ מביא סמך לזה בסי' תר"ב בשם המרדכי ע"ש שסבר חולין בטהרה ר"ל פת ישראל דהא א"א לאכול חולין בטהרה בימי ר"ח דהא כולם טמאי מתים נינהו אמנם הטור ס"ל שהי' להם אפר פרה כמ"ש האר"י בש"ע שבימי האמוראים היו משתמשים בשמות שהיה להם אפר פרה לטהר ע"ש:
 
 
 
-## Siman 241
+## Siman 243
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 241:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 243:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/241:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/241:1)
-
-
-**ש"ך ד' עד דמכר ליה שטרא.**נ"ב הגירסא שלפנינו עד דמחל לי' שטרא:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/243:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/243:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 241:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/241:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/241:2)
+(במ"א ס"ק ב') ודוקא כשנותן לעכו"ם חלק בפירות ובמרחץ אסור מדינא נ"ב ההמשך דוקא כשנותן לעכו"ם חלק בפירות למחצה ולשליש ולרביע אבל כשנותן במעות למחצה ולשליש אסור משום מראית העין גום אם שכר הגוי לעבוד בו כל השנה ושיטול היהודי כל התבואה משדה ג"כ אסו' משום מראית העין אבל לא מדינא דעכו"ם אדעתי' דנפשיה עביד כדמסיים אף אם לא יזבול ויחרוש ויקצור השדה בשבת יכול לעשות בחול ועלה קאמר ובמרחץ בכה"ג אסו' אפי' מדינא לעבוד בו וכו' ונ"מ אי שכרו בדיעבד מותר או אסו' ובבאר היטב לא דק שכת' על רחיים ומרחץ וה"ה משמע דאינן אסורים אלא מפני מראית העין וק"ל:
 
 
-**מחבר ס"ג המוחל לחבירו מה שיטול.**נ"ב יעוין ברמב"ם פ"ה מהלכות מכירה דין י"א ובהגהו' מל"מ פ"ג מהלכות זכי' ומתנה דין ב' העיר בזה ויעו"ש במל"מ ועיין לעיל סי' ר"ט סוף סעיף ד' ובתשו' מהרי"ט דף מ"ו סוף שאלה כ' ובפ"ט לב"מ ד' לו תו' בד"ה אפקרי':
+
+## Siman 244
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 244:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/244:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/244:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 241:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/241:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/241:3)
+(מ"א סקי"ב) ומיהו י"ל שהעכו"ם וכו' נ"ב ולפ"ז מיושב גם קושיא ראשונה במטלטלין איירי שלטובת ישראל עושה משא"כ כאן לטובת עצמן ועיין בספרי דף נ"ו ע"ג ע"ש:
 
 
-**סמ"ע י"ו וטעות הוא דמ"ש שם כו'.**נ"ב י"ל שכוונתו שלא תקשה למה כ' כאן המחבר דיש חולקים ולעיל בסי' ר"ט לא הזכיר וי"ח ע"כ כ' הסמ"ע דשם גרע משום דגם מינו אינו ידוע ולפענ"ד צ"ע לדינא דיש לומר דהאי דינא שבסי' ר"ט באומר כל מה שבבית זה אני מוכר לך אינו בכלל מוכר דבר שאינו מסוים דהא עכ"פ פי' לו שכל מה שבבית יהיה מכור לו. ומה שאין הקנין בכה"ג אינו מטעם דהוי כמוכר דבר שאינו מסוים אלא משום כיון שאין הלוקח יודע אם תבן או זהב לא סמכא דעתו של הלוקח דהוי כמשחק בקוביא טעם זה מפו' לעיל בטוש"ע והוא מדברי הרמב"ם וע"כ אף שהטור חולק כאן על דעת הרמב"ם בדין מקנה לחבירו דבר שאינו מסוים מ"מ בסי' ר"ט תפס להלכה כדברי הרמב"ם ומטעם הנ"ל. וראיה לזה שבמ"מ פ"ג מהלכות זכיה כ' שהרמב"ם הוציא דין זה מסוגיא דפ"ק דגיטין דף ח' ע"ב ועל הדין שכ' הרמב"ם בפ' כ"א מהלכות מכירה האומר כל מה שבבית זה אני מוכר לך כתב המ"מ בזה"ל דבר טעם הם אבל לא מצאתי דבר זה בגמרא שיוכל ללמוד ממנו כן עכ"ל. ואי הוי ה"ל להמ"מ דבכה"ג מקרי מוכר דבר שאינו מסוים ועוד מגרע גרע כיון שאינו מינו ידוע. הרי יש יסוד נכון לשיטת הרמב"ם לדין זה דאתי לי' מפ"ק דגיטין כנ"ל שאין קנין בדבר שאינו מסוים. א"ו כמ"ש דלא מיקני דבר שאינו מסוים אלא מטעם דהוי כמשחק בקוביא וגרע עוד מצד אחד ממשחק בקוביא דשם שניהם נכנסים בספק או לריוח או להפסד אבל כאן המוכר והלוקח אינו יודע ע"כ תפס הטור דין זה להלכה אף דחולק בדין משחק בקוביא. ואי כדברי הנ"ל הוא כן י"ל דרק מכירה. בכה"ג לא קנה אבל במתנה שאומר הנותן כל מה שבבית זה אני נותן לך לא קנה המקבל מתנה וא"ש מה שלא הזכיר ברמב"ם ובטוש"ע הך דינא דכל מה שבבית זה כו' רק בהלכות מכירה ולא בהלכות מתנה:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 244:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/244:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/244:2)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 241:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/241:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/241:4)
+(במ"א ס"ק י"ז) דשבות במקום מצוה וכמ"ש כצ"ל:
 
 
-**סמ"ע י"ז נראה דהיינו דוקא בזה דנדר כו'.**נ"ב יעוין ביו"ד סי' רנ"ח בש"ך ס"ק כ"א:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 244:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/244:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/244:3)
+
+
+(ס"ק י"ח) פי' אעפ"י שקצץ. פי' בענין שהוא יכול ליהנו' ממנו כגון שקצץ עמו על המנעלים או בגד כמ"ש רמ"א בהג"ה לקמן סי' רנ"ב:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 244:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/244:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/244:4)
+
+
+(שם) וכ"כ הג"א ספ"ק דשבת נ"ב המתחלת אבל אם הדליק כו':
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 244:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/244:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/244:5)
+
+
+(שם) דבשלמא כששוכר העכו"ם בקיבולת או השכיר לעכו"ם על חדש או חצי הוא נוטל כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 244:6
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/244:6](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/244:6)
+
+
+(במ"א ס"ק י"ח) לכל יום בפ"ע ועוד נ"ל דאין שייך כאן כצ"ל:
+
+
+
+## Siman 245
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 245:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:1)
+
+
+(במ"א ס"ק א') ואף ע"פ שאין חלק ישראל מתרבה נ"ב וא"כ אפי' לא התנו יהיה מותר:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 245:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:2)
+
+
+(שם) רק שהעכו"ם או ישראל מסיקין בתנור כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 245:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:3)
+
+
+(שם) ולא חיישינן שיאמרו בתנו' ישראל הוא עושה כיון שיש לעכו"ם חלק בו דאל"כ אפי' התנו אסור כנ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 245:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:4)
+
+
+(סק"ב) כמ"ש הראב"ד נ"ב ק' לפי שיטת הראב"ד קושית תוס' ד"ה ואם באו לחשבון במ"ע ע"ש וצ"ע:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 245:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:5)
+
+
+(במ"א ס"ק ג') בלא אמיר' ישראל נ"ב פי' לרי"ו אם קבלו סתם אע"ג דאמר אחר כך טול אתה וכו' מותר ולרש"י אפ"ה אסור וק"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 245:6
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:6](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:6)
+
+
+(שם) ולי נראה דאדרבא נ"ב פירוש שהרב"י כת' דהרא"ש לא מזכיר דין זה ע"ז כותב דאדרבא וק"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 245:7
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:7](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:7)
+
+
+(שם) דלא כמ"ש הרב"י דהתוס' חזרו מדבריהם נ"ב ולפ"ז הרא"ש והג"א נמי איירי בכה"ג שאמר לעכו"ם טול אתה בשבת ע"מ שתסיק לי בחול אבל לומר לעכו"ם טול אתה ב' וג' ימים ואני ב' וג' ימים שרי וק"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 245:8
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:8](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:8)
+
+
+(סק"ו.) בההוא מעשה שכתבתי לעיל בשם התו' כצ"ל נ"ב שילהי פ"ק דע"ז ד"ה לא יאמר וכו' ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 245:9
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:9](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/245:9)
+
+
+(שם) אבל לעיל איירי שאם לא היה כצ"ל:
+
+
+
+## Siman 246
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 246:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/246:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/246:1)
+
+
+(מ"א סק"ו) ר"ה גמורה אסו' נ"ב דאמירה לעכו"ם שבות אפי' במילי דרבנן:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 246:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/246:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/246:2)
+
+
+(במ"א ס"ק י"ב) וביש"ש פ"ה דביצה סי' ג' חולק ע"ז ומביא הרא"ש שכתב בשם כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 246:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/246:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/246:3)
+
+
+(שם) משום שביתת בהמתו נ"ב והא דאמר בגמ' בבלי משום שמא יחתוך זמורה אפי' במקום דלא שייך שביתת בהמתו כמ"ש סימן ש"ה סק"ה ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 246:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/246:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/246:4)
+
+
+(שם) והב"ח שלא נחית לחלק בזה כצ"ל ונ"ב בסי' זה מביא ב"ח ראיה מש"ל לענין שבת ולדברי מ"א אין ראיה וק"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 246:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/246:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/246:5)
+
+
+(שם) כמ"ש הרא"ש פ' מי שהוציאו בשם רשב"ם נ"ב דבריו תמוהי' דהרשב"ם כ"כ דאמאי שיושב בקרון שפסק כר"מ דפטור בכלאים היושב בקרון אבל ברכוב שמנהיג ברגליו ואזל' מחמתי' הרשב"ם ג"כ מודה דאסור לצאת חוץ לחתום דרכוב כמהלך דמי כמו שהאריך המ"א סי' רס"ו מי שרוכב על הכלאים כ"ע מודו דלוקה ודו"ק:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 246:6
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/246:6](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/246:6)
+
+
+(במ"א ס"ק י"ג) דמ"מ הוא נוטל נ"ב פי' ואם לא התנה אע"ג דשביתת בהמה לית ביה ע"ז אמר מ"מ הוא נוטל וכו':
+
+
+
+## Siman 247
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 247:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/247:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/247:1)
+
+
+(במ"א סק"א) ה"ה בכל מלאכות ער כצ"ל. נ"ב זה שייך אחר ה"ה בכל וכו':
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 247:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/247:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/247:2)
+
+
+(במ"א ס"ק ו') וכבר כתב רמ"א נ"ב דמזה מוכח דהמחבר בסעיף א' איירי בלא קצץ כלל וע"ז כתב הרב ויש מתירין:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 247:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/247:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/247:3)
+
+
+(ס"ק ח') אפילו אינו כותן לו שכר ובע"ש דאל"כ מאי בא לאשמועינן לבוש וצ"ע דהא כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 247:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/247:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/247:4)
+
+
+(שם) אלא משום דגזרי' שמא כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 247:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/247:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/247:5)
+
+
+(ס"ק ט') בד' וה' מותר כיון די"א נ"ב כוונתו דלפי פי' ב"י בסי' זה ובסי' רמ"ד לדעת הרמב"ם זה מקרי קציצה ע"ש:
 
 
 
 ## Siman 248
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 248:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 248:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/248:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/248:1)
-
-
-**(רמ"א ס"א) ואם עשה הצוואה במקום כו'.**נ"ב ז"ל הריב"ש וגם בסהדותם היה להם לדון בדיני הגוים כי כן נהגו מעולם קהל מירווקא מרצונם וא"כ איך ילך ויסע ממקומו כו' וילך לארץ מרחקים שדיינו לו בדיני ישראל כו' יעו"ש ולשון זה יש לכאור' סתירה למ"ש הסמ"ע בסוף סימן שמ"ט ומה שמקשה לדברי הרמ"א כאן סותרים למ"ש שם י"ל דלפי דברי הריב"ש אינו אלא היכי שהקהל קבלו מנהג זה מרצונם יעוין בכנה"ג סימן כ"ו ויעוין מ"ש בתשב"ץ ח"א סימן ס"א שחולק על הריב"ש ומדבריו שם בסתירת דברי ריב"ש נראה שטעמו של הריב"ש הוא כמו שכתבתי ולא מטעם שכ' הסמ"ע בסימן שמ"ט וכן מבואר מדברי מהרי"ט חלק חו"מ סי"ו שכוונת הריב"ש כנ"ל אבל הוא חלק עליו והסכים לדברי התשב"ץ יעו"ש:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/248:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/248:1)
 
 
-
-## Siman 250
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 250:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/250:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/250:1)
+(רמ"א סעיף ב') אבל אין איסו' וכו' נ"ב וקשה לעיל בסעיף א' כ' אבל קודם ג' ימים שרי אפילו בספינה שמושכין ע"י בהמות משמע הא תוך ג' ימים וכ"ש בשבת אסור והיאך פסק כאן דשרי וצ"ע ועיין בספרי דף נ"ד ע"ג ע"ש:
 
 
-**(מחבר ג)** ואם הקדיש כל נכסיו ב"ב יעוין לעיל סי' ק"צ סי"ג:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 248:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/248:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/248:2)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 250:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/250:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/250:2)
+(מ"א ס"ק ז') אלא שכ' מדברי ר"י לא משמע כן כצ"ל:
 
 
-**(ש"ך ד') בתשובת מהרי"ט סימן צ"ט.**נ"ב ובחלק חו"מ סי' קכ"ד:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 248:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/248:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/248:3)
+
+
+(שם) כתבו אח"כ נ"ב והוא בשבת דף ק' ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 248:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/248:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/248:4)
+
+
+(ס"ק ט') ולא דק דהם וכו' נ"ב שלא כדין השיג עליו דהרא"ש אוסר אפילו בספינה כמו שהוכחתי בספרי דכ"ג ע"ד ע"ש גם מ"ש דספינה ה"ל צידי צדדין לא דמי דצדי צדדין לא משמשי כלום בבהמה אבל בהמות המושכות בספינה עובר משום שביתת בהמתו וא"ל דמותר משום דספינה והבהמות שייך לעכו"ם א"כ יושב בקרון ג"כ תשתרי בכה"ג אע"כ צ"ל כמ"ש בהגהות מרדכי דף רכ"ה דהוי כמו קבולת בבית ישראל מפני שישראל יש לו מקום בקרון או בספינה ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 248:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/248:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/248:5)
+
+
+(שם ס"ק י"א) מאחר שקנה שביתה ה"ל כביתו נ"ב נשאלתי מבני הרב החריף מהור"ר טיאה בהיותו אב"ד דק"ק אוטין והגליל וכעת הוא אב"ד במדינות באדין וטורלך וז"ל ואגב אעורר בשאלות שתים קטנים הם לנגד אאמ"ו הגאון נר"ו והוא כי בסיבוב הגליל זה מצאתי ראיתי בעיר קמיק מעבר לנהר מולדא ואיזה יהודים דרים משפת הנהר מזה ומזה ובצירופם יש להם מנין והולכי' הדרים שם וקונים שבית' בע"ש בספינה ולמחר עוברים בספינה ואני שיט כד לילך שם למנין ואומרים שכן הורה להם הרב המנוח מהור"ר ליב וורמיז זלה"ה שישב מקדם על כסא הרבנות הזה ושאלו אותי הדין זה שאחוה להם דעתי הנה בענין שביתה לא ידעתי טעם כלל כיון שהוא בתוך התחום שביתה זו לא מעלה ולא מוריד כי עיקר טעם שביתה הוא ששם הוא דר והיינו דוקא אי רוצה להפליג חוץ לתחום כמבוא' בכל הפוסקי' בסי' רמ"ח ע"ש אבל אי קיימי בתוך התחום מה לי להועיל שביתה זו:
+יען בעיקר הדין אי רשאי לעבור בספינה לדבר מצוה ראיתי בסי' תרי"ג ס"ו דהטור כ' בשם בה"ג דלדבר מצוה דווקא לעבור עד צוארו מותר אבל לעבור בספינה אסור והקשה הטור תימא אם התירו לו רחיצה גמורה דהא אסמכי' אקרא כ"ש שיטה דקילא עכ"ל וכבר דחו הב"י ומהר"א מפרא"ג והב"ח והט"ז ומ"א דברי הטור והב"ח הוסיף דאפילו הטור לא מלאו לבו לחלוק על ה"ג כי דבריהם דברי קבלה וכ"פ בש"ע ומיהו בסי' של"ט הביא המ"א תירוץ ר"י הלוי דאם ברי הזיקא מותר לעבור בספינה גם שם חולק המ"א ואוסר וא"כ בודאי אסור לעבור בספינה בשבת ואין לנו אפילו קצת היתר וכבר נשרף ממני תשובת הגאון מוה"ר זיסקינד מלובלין כמדומה לי ששם מפלפל בענין פליא בריק אי מותר לעבור בשבת ע"ש אם ישנו תחת ידו. אמנם דיש לנו לספק בזה אם הספינה בלא"ה עוברת מפני אינו יהודים שרוצים לעבור מעבורת המים אי מותר ישראל ליכנס שם באגב לעבור כיון דהמלאכה לא נעשית בשביל ישראל ובאמת כבר נתפשט המנהג להפליג בספינה אפילו בשבת כאשר ראיתי במדינת אשכנז בווערדטהיים וכדומה א"כ גם בנדון זה שרי דהוי כמו נר שהודלק בשביל נכרי דמותר לישראל להנות ואעפ"י שיש לומר דלילך למנין לא הוי דבר מצוה דהא במהרי"ל נסתפק אי מותר לערב ע"ת כדי לילך למנין כמ"ש המ"א בסי' תט"ו הלא כבר השיג עליו המ"א ושדי ביה נרגא בסי' צ' דהוי דבר מצוה דמוכח בגמרא דהוי דבר מצוה של דבריהם דהא ר"א שחרר עבדו והשלימו לעשרה ופריך הלא עובר בעשה דלעולם בהם תעבודו ומשני לדבר מצוה שאני ופריך הא מצוה הבאה בעבירה היא מצוה דרבים שאני והנה הר"ן בפ' השולח כתב דלעולם בהם תעבודו לאו מצות עשה גמור הוא או י"ל כיון דהטעם משום מתנת חנם א"כ כשמשחררו משום מצוה ליכא ביה משום מתנת חנם והקשה מ"א א"כ מאי פריך מצוה הבאה בעבירה היא דלדבריו ליכא עבירה כלל והניח בצ"ע ולענ"ד לק"מ דהר"ן מפרש דזהו בעצמו כוונת הגמרא מצוה דרבים שאני ר"ל כיון דאינו משחררו בשביל טובת עבד רק משום מצוה שיהיה יו"ד דיו"ד מקרי עדה מפני זה מותר לשחררו ובזה מיושב הבה"ג שהקשו תו' שם בברכות מהאי גמרא ע"ש ובזה ניחא נמי דברי הרמב"ם בפ"ט מהל' עבדים שלא כ' דוקא מצוה דרבים ומה שתירץ הל"מ שם הוא דחוק דהא מסיים הרמב"ם וכן כל כיוצא בזה אבל לדברינו מיושבים דה"ג והרמב"ם רוח אחרת עמם דמפרשים כהר"ן ודוק. ונחזור לנדון דידן דאם נראה שהא"י אינו עושה בשביל גוים אחרים דראי לעבור עם כל זה לא מלאני לבי להתיר עד שיסכים עמי אבינו ורבינו הגאון נר"ו ועוד עובדא בא לידי בחתן שפרס' כלתו נדה איזה ימים קודם חופה ובא זמן טבילתה אחרי כלות ימי משתה ושאלתי כי המנהג לעשות סעודה בליל טבילתה ולברך שבע ברכות ואמרו שכן הורה להם הרב ז"ל הנ"ל ולפעד"נ דין זה ליתא לא מבעיא לדידן דלא קיי"ל כהרמב"ם דאפילו חופת נדה קונה או אפילו להרמב"ם אם הודיע לחתן שהוא נדה דוודאי מהני חופה א"כ אין לברך ז' ברכות אלא אפילו להרמב"ם דח"נ אינו קונה בלא הודיעו נמי אין לברך אם כבר כלו הז' ימי משתה כמ"ש הרמ"א בא"ה סי' ס"א בשם המרדכי דאם יודע שהקדושין היו בטעות אין צריך לברך שנית ז' ברכות וסגי בברכות ראשונות ובעיני דבר זה פשוט הוא אך באשר ששמעתי שמנהג זה בכל מקום לא ידעתי מבטן מי יצאה הוראה זו ניהו דיש סמך לעשות סעודה לבעילות מצוה כמ"ש מהרש"ל בכתובות דף ד' ע"ב בתו' ד"ה מהו וכו' מכאן יש לדקדק דהיו עושין סעוד' לבעילת מצו' אפילו היכי דכבר היתה הנשואין ומסיים ובחיבורי שדיתי בה נרגא עכ"ל אבל לענין ברכות אין רמז ועיין בהגהת הרא"ש פ' אע"פ סי' ו' וז"ל בס' המקצעות פסק הואיל ונכנסה לחופה ופרסה נדה ודאי פסקה לה חיבת ביאה ומ"מ תקנו רבותינו הגאונים כיון דפסקי שבעה נקיים וטובלת מכניסין אותם ומברכין ברכת חתנים וה"ל חיבת ביאה וחיבת חופה בהדדי עכ"ל והנה הפוסקים לא הזכירו הגה זו משום דהגה זו ס"ל כהרמב"ם ופליגא אמרדכי ורמ"א הנ"ל. א"כ דמיירי דזמן הטבילה הוא בתוך ימי משתה אבל לדידן דלא קיי"ל כהרמב"ם ובפרט בהודיע אין לברך יען דמסופקני באלמנה שפרסה נדה דאינה ניקנת אלא בביאה אי מברכין ז' ברכות וגם בזה יש לדחוק דלא עדיפא מקידושי טעות ובנתיים הוריתי שלא לברך כי ספק ברכות להקל ולדברו הוחלתי:
+תשובת אאמ"ו והרב זצ"ל:
+דע אהובי בני. דהר"י בעל תוס' אוסר הליכה בספינה משום גזרת שט וזהו שייך אפילו תוך התחום ולזה צריך קנין שביתה דהוי כביתו כ"כ מ"א סי' רמ"ה ס"ק י"א וכ"כ בשו"ת של הגאון מוהר"ר זיסקינד מלובלין סי' א' אך שם נותן עוד טעם לשבח דגזרת שט שמא יעשה חבית של שייטין וכיון שקונה שביתה יש לו היכר שלא יעש' חבית של שייטין גם בשו"ת שב יעקב סי' ט"ז מסיק להלכה דמותר לילך בספינה לצורך מצוה להתפלל באם שקנה שביתה דוקא אפילו בתוך התתום ע"ש באריכות ונראה לי נפקותא בין שני הטעמים דאם נימא דהוי כביתו צריך שישב כל בין השמשות אבל לטעם הכיר' אפילו יצא משם בבין השמשות סגי והחלוקה זו לא הזכירו הפוסקים א"כ לצאת לכל הדיעות צריך שישב שם בבהש"מ ומה שתרצת על קושיות מ"א סי' צ' ס"ק כ"ט על הר"ן. דזה באמת משני התרצן ומחדש לו סברת הר"ן. ישר וראוי לאומרו. יען מה שצדדת למצא היתר אם הספינה בלא"ה עוברת בשביל גוים הוי כמו נכרי שהדליק נר דמותר להנות בו ישראל בזה האריך בס' שו"ת שב יעקב אמנם לפי מה שמסיק לעיל דצריך לקנות שביתה מבע"י א"כ בוודאי הליכת הספינה בשביל ישראל ג"כ וא"כ היתר זה בנדון דידן לא מעלה ולא מוריד ומסקנא דמלתא אם קונים שביתה מותרים לילך לזכות רבים להתפלל בעשרה וכבר נהגו שם ובכמה מקומות באשכנז ע"פ הורים ומורים. ובדבר חופת נדה ראיתי דבריך טובים ואם חכם בני ישמח לבי גם אני מסכים שלא לברך וכל המברך מברך ברכה לבטלה ואביא ראיה לדבריך מה שהביא בס' בית שמואל סי' ס"ב ס"ק י"ד במי שהלך תיכף אחר החופה ולא היו מברכי' ז' ברכות בסעודה כלל ושהו בדרך עד אחר ז' לדעת ב"י אין מברכין ולדעת ט"ז מברכין וכל זה אם עדיין לא היו מברכין אבל כשכבר ברכו ז' ברכות בסעודה ליכא מאן דפליג אפילו לא בעל איירי שם ע"כ אין לברך אפי' תוך ז' וספק ברכות להקל. ובענין השאלה אם שני ב"א מיוחד כ"א חדרו ואין להם חצר אם צריכין לערב עיין סי' ש"ע מה שהביא ב"י בשם הסמ"ק דמשמע שם דצריכין לערב כי ז"ל שם וכן נהגו בבירה גדולה שמשכירים ב"א הרבה בכל א' וא' בחדר לבד ואין להם כ"א פתח א' לר"ה אפ"ה נהגו לערב עכ"ל שם:
+תשובה מבני הרב מהר"ט נר"י:
+דברי ספקות שנפלו לי בדברי אאמ"ו הגאון נר"ו בענין שהשיב שמותר לעבור בספינה בשבת כדי לילך למנין דהיינו בקנין שביתה ראיתי דבריך הנחמדים שמחליט שאף בתוך התחום צריך קנין שביתה לפי שיטת ר"י שאוסר משום שט שכ"כ בתשו' מהר"ז מלובלין ותשובת שב יעקב וכן המנהג להתיר לילך בספינה למנין בשבת עכ"ל הנני הולך בעקבות אבותי ורבותי ולהיות מן המתירים. יען תור' היא וללמוד אני צריך באשר שתשו' הללו אין בידי לעיין בהם כי לא ידעתי אנה מצאו דבר זה דלשיעת ר"י יהי' מהני קנין שביתה הלא הר"י בעצמו בפרק מי שהוציאוהו חולק דלא מהני קנין שביתה לשיטתו וכ"כ מהרש"א שם וכ"מ בכל דברי הגאונים שהביא הב"י באורך וכ"כ הב"ח בהדיא וכ"מ מדברי הרא"ש ומ"ש אאמו"ר דכ"כ המ"א רסי' רמ"ח סקי"א גם מזה אין הכרע דנ"ל דאותן שנהגו בקנין שביתה ס"ל כדעת ה"ג וכן מוכח בהדיא בר"ן וריב"ש מקור הדין נובע מהא דס"ל דקנין שביתה הוא משום חוץ לתחום. ובלי ספק שבעלי תשוב' הללו האריכו למעניתם בזה ונפשי אותה לדעת. ומ"ש בשם הגאון מהרז"ל דקנין שביתה הוא משום היכר. וכת' אאמו"ה דנפ"מ דלא צריך להיות שם כל בין השמשות. ואפשר דזה דעת הלבוש וחילוק נאה הוא וראוי למי שאמרו יען יש עוד נפ"מ אם הניח עירוב תחומין בספינ' דלטעם דשביתה משום ביתו מהני ולהטעם היכר לא מהני ואולי החמירו בזה דצריך דוקא ברגליו ומעתה אם רבים רוצים לעבור בשבת בספינ' כולם כאחד צריכין לקנות שביתה בין השמשות ולא יכולים לעשות ע"י שליח. אמנם ראיתי דאאמו"ה רוצה לדחות מה שצדדתי להתיר אם הספינה בלא"ה עוברת בשביל נכרים וניכר מתוך מעש' הספן שאעפ"י שלא יעברו היהודים אפ"ה הי' מעביר הספינ'. כי מחויב בעל מעבורת לעבור עם הספינ' כל פעם שימצא בנחל איזה אנשים לעבור והוי כמו נכרי שהדליק נר בשביל ישראל ודחה אאמו"ה היתר זה נ"ל דאם נאמר דצריך שביתה בספינה א"כ ודאי הליכת הספינה ג"כ בשביל ישראל שקנו שביתה א"כ היתר זה לא מעלה ולא מוריד עכ"ל ולא ידעתי למה דחה סברא זו בשתי ידים. כי מה בא קנין שביתה לדין זה הלא המעשה ניכר ונראה שלא מעברין הספינה בשביל ישראל רק בשביל נכרים ושוב מצאתי ראיתי בתשו' חות יאיר סי' קי"ב וז"ל ואפשר אם הי' הספינה הולכת בבוקר ביום השבת בלא"ה הי' ג"כ היתר טפי עכ"ל. ושמחתי שכוונתי לדעת הגדול ומעתה אפי' לא קנו שביתה יש למצא היתר לשיטת ר"י. וגם עדיין שאלתי שטוח' אבי ורבי פרוש דבריך אם התשובות הללו מתירין אפי' ליחיד לעבור בספינה אצל עשרה כי מצוה להתפלל בעשרה. עם היות שמהרי"ל וגם בתשו' ח"י הנ"ל ס"ל דלילך למנין ולהתפלל בעשרה לא מקרי דבר מצוה ע"ש יש לי להביא ראיה דהוי דבר מצוה דהא אמרינן בגיטין דף ל"ו דנדר על דעת רבים אין מתירין אא"כ לדבר מצוה וכת' הגהות מיימוני בפ"ג מה"ל תפילה בשם תשו' ר"י מי שנשבע שלא יכנס לבית חבירו ויש בית הכנסת בבית מקרי דבר מצוה ומתירין לו שיבא חבירו להתפלל ברבים אפי' אין שם מנין וכ"כ הסמ"ק ומהרי"ק והרמ"א בסי' רכ"ח ס"ק כ"א ע"ש ואולי יש לחלק בדבר דשאני נדרים הואיל והעולם מחשבין בהכ"נ למצות אמרינן מסתמא ניחא להו לרבים בהתרה ודוחק. על כל פנים עדיין לא ברירא לי האי דינא על מכונו עד עת בא דברי קדשו ויתד היא שלא תמוט. ומה שבדיק לן אאמ"ו על המ"א בסי' רצ"ג סק"ד דלדבריו קשה מאי פריך בשבת דף ק"נ אע"ג דלא הבדיל עכ"ל ולכאורה אמינא דדוקא גבי דבר מצוה מותר להבדיל קודם בה"ש. אבל בדף ק"נ מיירי לשמור פירות ולא הוי דבר מצוה. אמנם בסי' ש"א ס"ה מוכח דשימור פירות נמי הוי קצת מצוה אך אמנם יורה דרכו דלק"מ דהא דמותר להבדיל לאחר פלג המנחה הוא למ"ד דמותר להתפלל של מוצאי שבת בשבת כמ"ש הטור. והנה בברכות ריש פרק תפלת השחר פליגי אמוראי בזה והקשה הגמרא למ"ד דאסור להתפלל של מוצאי שבת בשבת היאך פליגי אמתניתין ודו"ק. ומה שרוצ' להביא ראיה מסי' ש"ע דצריכין לערב י"ל דיש להם חצר אחורי הבתים. דברי בנו ותלמידו הקטן ידידיה המכונה טיאה וויי"ל:
+תשובת אאמ"ו הרב זצ"ל
+אשר שאלת אם מותר לעבור בספינה בשבא כדי לצרף מנין להתפלל בי' כבר השבתיך שנוהגין היתר כאשר חרות על הלוחות שלי שו"ת שב יעקב סי' ט"ז ושו"ת מהגאון מהור"ר זיסקינד מלובלין סי' א' בתנאי שיקנו שביתה. ובאת עוד בדבריך והארכת למעניתך אהובי בני אמרתי שדי בדברי הראשונים וכתבתי בדרך קצרה כי מאהבת הקיצור אני. אמנם אצבעותיך למלחמה של תורה ואמת שדבריך מרגישים ורעושים בשו"ת הללו. אשר על כן יצאתי להשכילך בינה:
+טרם כל אשר אמרת שאין הכרע מדברי מ"א שסובר דעת ר"י משום שט לדעת רמ"א עיין סי' של"ט במ"א ס"ק י"ג שמפרש להדי' דק"ש משום שט (וכוונתו דאלת"ה ה"ל לרמ"א להגי' שם על המחבר) אך עם כל זה יש לתמוה הכל על הרמ"א מנ"ל דק"ש מהני משום שט כי מקור מוצא הדין מהלכות גדולות דקנין שביתה מהני אימא דה"ג חולק על הר"י ולא ס"ל הטעם משום שט רק משום לצאת חוץ לתחום וכדברים האלה מדקדק בשו"ת שב יעקב על הרמ"א לפי' מ"א. אפס מצאתי מרגניתא בשו"ת מהור"ז מלובלין ואעתיק בקיצור וזהו כי בסי' תרי"ג הביא הטור בשם ה"ג במעבר לשוט אסור כך גי' הטור ומדלא קאמר לשוט אסור אלא ש"מ הא דקאמר מעבר לשוט אפילו להעביר בספינה אסור והיינו מטעם שט וא"כ האיך התיר בה"ג ע"י ק"ש לעבור בספינה ש"מ דס"ל לבעל ה"ג דמהני אפילו לטעם שט דהוי בביתו אי משום היכר. ועל העמוד הגדול הזה סמך רמ"א ומ"א ושפתים יושק. אך ע"ז יש לבע"ד לחלק מהך דבה"ג בסי' תרי"ג אין ראיה דהתם איירי כשישראל עצמו משוטט בספינה אבל בספינת גוי מנ"ל דס"ל שאסור משום שט:
+ויש לדחות דא"כ הל"ל מעבר לשוט ע"י עצמו אסור. אבל ע"י גוי שרי ודו"ק. והנה בשו"ת שב יעקב בסופו כת' וז"ל ועוד נ"ל להיכיח דאפילו לר"י דאיסר משום שט יש חילוק בין דבר מצוה דהא לפי' ר"י הא דאין מפליגין איירי אפילו בתוך התחום ומ"מ תני עלה בד"א לדבר הרשות אבל לדבר מצוה שפיר דמי אע"ג דרבי סבר דצריך להתנות ע"מ שישבות וכו' י"ל הא דצריך להתנות משום הוצאת חוץ לתחום אבל הטפם דשט דקולא לא הוה צריך להתנות ע"כ. ודבר זה אין מקובל דהא ברייתא אין מפליגין מפרש ר"י משום שט ואפילו בתוך החתום ועלה קתני ופוסק עמו ע"מ שישבות. ועוד לדבריו הך דחולין קשיא דהא לשמור פירות ג"כ מצוה ע"כ על היתר הזה אין לנו לסמוך. עוד שם דעתו להתיר לעבור בספינה כי מלאכתו להעביר נכרים ונר לא' נר למאה. ואם תקשה לך מהא דחולין שהוצרך להערים י"ל דהוא סבר כאביי בשבת דף קכ"ב דלא ס"ל הך סברא נר לא' נר למאה אבל אנן קי"ל כרבא וע"פ זה מיושב על כל הפוסקים הך דחולין אך ר"י מייתי ראיה מהך דחולין דאזיל לשיטתי' דפי' שם דאביי נמי ס"ל הך סברא דנר לא' נר למאה אלא שסבר אביי דבפני ר"ג שהוא נשיא הנכרי עשה לכבודו ע"ש בתוספות עכ"ד בקיצור. ותמהני עליה דהא שם בסוגיא מכח הך צריכתא במתני' נר ועשבים ומהך עובדא דשמואל מוכח דלכ"ע ס"ל נר לא' נר למאה וע"כ צריך לומר כפי' ר"י א"כ אמאי צריך להערים הך צורבא מדרבנן ש"מ דלא שייך סברא זו. ועיין א"ח סימן רע"ו ס"ד ושכ"ה ס"ד וכיון שזכינו לדין ע"כ צריך לומר דכ"ע ס"ל הך איסורא דשט מהך דחולין. אך הברייתא דאין מפליגין לא ניחא להו לפ' כפי' הר"י ככולי קושי' הרי"ף על פי' ר"ח. ועוד שלשה ימים ל"ל. ומה צדקו דברי הרא"ש שפי' בפ"ק דשבת כפי' הרי"ף ובפ' מי שהוציאוהו פסק כדעת ר"י ולכאור' הר"י בעצמו מפרש הברייתא כפי' הרי"ף או ר"ח. אך שכת' לפסק דתוך התחום נמי אסור וכ"מ לשון התוס' בפ"ק דשבת. לולי שראיתי בחידושי רשב"א ור"ן שהביאו בשם ר"י שהוא מפ' הברייתא דאין מפליגין מטעם שט עם כל זה אני אומר שכן הוא פי' ר"י אבל בעלי תוס' איכא למימר שאינם מסכימים לפי' הברייתא כך מש"ה לא הביא דברי ר"י כי אם לפסק הלכה ואחריהם נמשך הרא"ש. ומעתה בעל ה"ג כמו כן מפ' הברייתא כפי' ר"ח או כפי' הרי"ף. אבל לדינא צ"ל דס"ל כפסק הר"י משום שט מהך דחולין ומתיר ע"י ק"ש לכנוס בספינה. וע"כ צריכין לפ' כך דברי בה"ג כדי שלא יהי' דברי בה"ג סתרי אהדדי וכן פי' ב"י על אופן זה ולא כהב"ח ועם הנחת הדברים האלה צדקו דברי הרמ"א ומ"א. ועוד אני אומר שהר"י ג"כ ס"ל דק"ש מהני והיינו בתוך התחום ואיני חולק על הרשב"ם דהתיר ע"י ק"ש אפי' חוץ לחתום וכן הלשון התוס' ורא"ש מוכיח דדי בהיכר בעלמא:
+ועוד דהר"י אין חולק על ההיתר הזה שעושין קידוש בספינה והולכין אח"כ לביתם מבע"י אבל אם קונין שבית' ויושב שם כל בין השמשות איכא למימר דהר"י נמי' מודה דמהני וכ"פ שם בהגהות הרא"ש מכל אלה נראה דיש להתיר לעבור לדבר מצוה. וכן שמעתי יש קהלה בממשלת הנובר ששמה ווערן בורג ומעבר לנהר דרים איזה ב"ב והוא מדינה אחרת ועוברים בספינה להתפלל שם בבה"כ. והגיד לי הב"ח נכד של גאון אב"ד מפראג זה איזה ימים שאביו נתקבל לשם לרב מדינה. ובתחילת ביאתו לשם היה מוחה על ידם ולא שמעו אליו כי אמרו שהתיר להם הראש הישיבה וכדי שלא יהיה כשתי תורות זה אוסר וזה מתיר ע"כ הניח להם מנהגן. וכבר כתבתי לך להך טעמא דהוי כביתו צריך לשהות בספינה כל בין השמשות. ולטעם משום היכר בק"ש בעלמא סגי גם בפת יוכל לקנות שביתה דהוי ג"כ היכר. אמנם על ידי פת לא מצינו בשום פוסק על כן אין להתיר בכה"ג הבו דלא לוסיף עלה כנלע"ד. ומה שתרצת על מ"א בשבת דף ק"נ דהקשה הש"ס למ"ד דתפלת מנחה עד הערב זה אינו דהרי"ף הביא כל שקלא וטריא ואנן קי"ל להלכתא דעביד כמר עביד. על כן נראה כמו שמגיהין בטור ע"ש הרא"ש מפראג שהביא הב"ח ע"ש ס"ג ודווקא לצורך מצוה רבה כגון להכנסת כלה או לקבורת מת מצוה אבל לשמור פירות לא וכ"ה בהגהות מרדכי וכן ברבינו יונה ולשון הרא"ש נמי משמע הכי דוק ותשכח. וראי' שהבאתי מסי' ש"ע דצריכין לערב במקומי אני עומד. ומה שדחית דיש להס רחב' אחורי בתים כמו כן יש להם פרוזדור ביחד ויותר משתמשין בפרוזדור ממה שמשתמשין ברחבה ומוקצה אחורי הבתים ואפילו בלא חצר אם דרים ביחד ויש להם חדר ביחד צריכין עירוב וגם גוי צריך להשכיר ממנו. ויותר מזה ראיתי בה"ג פ"ק דשבת וז"ל פסק ומאן דאיתא בספינה בשבתא לא צריך למזבן רשותא מן מארא דספינה דכיון דבאגרא יתיב לא צריך למזבן מני' משמע הא בלא"ה צריך למזבן מיני' וה"ה אם יש לכל א' חדר לבד ומשתמשים בפרוזדור יחד איסרים ג"כ זה על זה:
+
+
+
+## Siman 249
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 249:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/249:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/249:1)
+
+
+(במ"א סק"ג) ובחה"מ אסור נ"ב לאלומי קושייתו ממתני' כת' כן דלא תימא דמשנה קאי בחה"מ דפסח שהולך בע"פ כדי לעשו' הסעודה בח"ה ע"ז כת' דבח"ה אסור:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 249:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/249:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/249:2)
+
+
+(שם) דבסי' תקמ"ו כת' דמותר לישא ערב הרגל נ"ב וגם לעשות הסעודה מדלא כת' שם שאסור לעשות סעודה ערב הרגל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 249:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/249:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/249:3)
+
+
+(במ"א סק"ו) וכ"כ בתשובה כצ"ל:
+
+
+
+## Siman 251
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 251:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/251:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/251:1)
+
+
+(במג"א סק"א) וכ"מ בגמרא נ"ב ולי נראה דאין ראיה דאיכ' למימר שהיו נושאים ונותנים עד מנחה גדולה ולי נראה להביא ראיה מב"מ דרב אשי שלח לרבינא בהדי פניא דמעל' שבתא לישדר לי מר עשרה זוזי דאיתרמי לי קטינא דארעא למזבן ע"ש וק"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 251:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/251:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/251:2)
+
+
+(שם) לבטל העיר וחניותיה נ"ב זה. לשיטת הטור דלא מפרש מעיר ממלאכ':
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 251:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/251:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/251:3)
+
+
+(ס"ק ד') להבטיל העיר ממלאכה וחניותי'. נ"ב בש"ס שלפנינו אינו ממלאכה אלא דעיקר קושייתו מדקתני העיר וחניותיה משמע העיר ממלאכה כדפרש"י ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 251:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/251:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/251:4)
+
+
+(שם) ומ"מ קושיא ראשונה. נ"ב ר"ל דעל קושיא ראשונה יש לתרץ דהטור מדינא קאמר אבל אינו רואה סימן ברכה ממנחה גדולה ולמעלה אבל השתא לפי מה שתירץ הירושלמי קושי' ראשונה במקומה עומדת וק"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 251:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/251:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/251:5)
+
+
+(שם) לכן נ"ל כמ"ד מנחה קטנה. וקשה לדבריו קושית מהרש"ל בפסחים דף נ' דמאי פריך הגמרא מאי אריא ע"פ ע"ש נמי ונראה ליישב דפסחים דף ק"ז איבעיא להו סמוך למ"ג תנן א"ד סמוך למ"ק תנן ע"ש ע"ז דייק הכא מאי אריא ע"פ אלא ש"מ הא דקתני מן המנחה ולמעלה היינו מנחה קטנה ותפשוט בעיא דלקמן ע"ז משני לעולם אימא לך מנחה גדולה אלא דהתם סמוך למנחה שרי והכא אפי' סמוך למנחה אסור כל זה למדתי דלא תפשט האיבעיא אבל לפי האמת אמרי' הא דקתני מן המנחה ולמעלה היינו מנחה קטנה ומ"ש הט"ז בזה הוא דוחק ע"ש:
+אמנם בעיקר הדין אין הכרע בראיותיו דאיכ' למימר דתקיעה שניה לבטל העיר ממלאכה היינו מדינא אבל אינו רואה סימן ברכה ממנחה גדולה ולמעלה. והאי דירושלמי היינו טעמא משום דהתנה עמו לעשות עמו כפועל דאוריי' ותקיעה שנייה אינו אלא מדרבנן להרחק' וא"ת מ"מ קשה לאיזה צורך הביאו הטור והפוסקים הך דירושלמי הלא הפועל אסור מדינא לעשות מלאכה מן תקיעה שניה. י"ל דנ"מ דמנכה לו אותן מעות מתקיעה שנייה עד סמוך לשקיעת החמה דהא התנה עמו לעשות כפועל דאורייתא וכל תנאי שבממון קיים ודוק:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 251:6
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/251:6](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/251:6)
+
+
+(במ"א סק"ה) מיירי לצורך המועד אמנם נראה כל מלאכה כצ"ל:
+
+
+
+## Siman 252
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 252:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/252:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/252:1)
+
+
+(במג"א סק"ד.) פשיטא דאסור כאן מסיים סק"ד ואח"כ מתחיל
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 252:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/252:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/252:2)
+
+
+(שם סק"ה) להחמיר ואפשר דבעכו"ם אלם יש להקל כשיחד לו ומ"מ יש להחמיר. ועיין סי' רמ"ו ס"ג דקיימ"ל כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 252:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/252:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/252:3)
+
+
+(ס"ק י') בשבת ולי נראה דדווקא בדבר כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 252:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/252:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/252:4)
+
+
+(שם) מדינא אסור. נ"ב וא"כ נכון להחמיר שלא ללבוש הני חלוקים שידועים שהם של ישראל אם כובסם הנכרי בשבת בפרהסיא:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 252:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/252:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/252:5)
+
+
+(שם) והאמת יורה כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 252:6
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/252:6](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/252:6)
+
+
+(ס"ק י"ג.) ונ"ל דאם היה המנעול נ"ב וה"ה כלי פשתן שנתן הנכרי תחת המכבש בשבת שרי דהא יכול ללבשו בלא זה וק"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 252:7
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/252:7](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/252:7)
+
+
+(ס"ק כ'.) וקשה דמ"מ קשה לימא גבי. נ"ב שגג בזה דא"א לאוקמי כב"ש ומטעם גזירה. דא"כ מוגמר וגפרית מ"ט שרי ורב יוסף דמוקי לה כב"ש דלא ס"ל הטעם במתני' משום גזירה כ"א משום שביתת כלים וגפרית ומוגמר דמונח אארעא אבל לדינא כוון הרב לאמיתו דברחיים של מים לית ביה חיוב חטאת וכן הוכחתי בחדושי להרמב"ם. אמנם מ"ש שכ"כ הסמ"ג וסמ"ק בהדיא לא ראיתי ולא מצאתי דין זה להדיא אלא ממ"ש הסמ"ג והרמב"ם בפ"ח אב ותולד' הטחינה אינו כ"א שעוש' מלאכה בידים. ולא הזכירו כלום מטחינת רחים של מים. ומ"ש תו ועיין בתוס' כו' עד ונאפה הוא הג"ה ותיבת וכ"מ בפ"ח ברמב"ם הוא ראיה לדבריו דברחים של מים לית ביה חיוב חטאת ואותן ראיות בהג"ה לא נהירא לי דגבי מצודה כיון דבשעת פרישתו נכנס הוי כאילו צד אותו בידים. ומדהדביק פת בתנור נמי לא קשה מידי דאפילו תולדה דבישול שהי' במשכן לא הי' באופן אחר שנתבשלו הסממנין ממילא ע"י האש אבל טחינה מה שהי' אותה אב מלאכה אצל משכן כתישת הסממנין במכתשת לא הי' אלא בידים. א"כ מנ"ל לחייבינהו חטאת ברחיים של מים כיון דאתי' ממילא ועיין בכל זה הדק היטיב:
 
 
 
 ## Siman 253
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 253:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 253:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/253:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/253:1)
-
-
-**רמ"א סט"ז דאם אמר ליתן להשיא' כו'.**נ"ב יעוין בד"מ סי' נ"ג שמביא ראיה לדין זה מדברי תשובת הרא"ש שמובא לק' ס"ס רפ"ג וביו"ד סי' רנ"ג סעיף ז' ומביא המחבר גם דעת הרשב"א החולק על הרא"ש רמ"א ס"כ ואפי' יש לו משכון או שטר כו'. נ"ב יעוין מג"א סוף סי' תמ"א גם יעוין בי"ד סי' קס"ח סעי' י"ח ושם בב"י על הטור:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/253:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/253:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 253:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/253:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/253:2)
+(במ"א סק"ו) ולסברא השני'. נ"ב ולי נראה דאף לסברא א' מתיר הרמ"א בכה"ג אפילו בשבת ועפ"ז יתורץ קושית הט"ז בסק"ט ע"ש:
 
 
-**(מחבר סכ"ז) טומטום ואנדרוגינוס.**נ"ב ועיין בתוי"ט במס' ב"ב בפ"ק משנה ב':
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 253:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/253:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/253:2)
+
+
+(מג"א ס"ק ל"ה) ויש מתירין וכו' כ' בית יוסף נהגו להתיר וכו' כמ"ש פ"ב וכו' וז"ל ד"מ ונראה דבדבר כצ"ל
 
 
 
-## Siman 255
+## Siman 254
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 255:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 254:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/255:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/255:1)
-
-
-**ש"ך ה' וכן מצאתי ברמב"ם גופיה שכ' להדיא.**נ"ב יעוין במל"מ פי' ט"ו מהלכות מעשה קרבנות:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/254:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/254:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 255:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/255:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/255:2)
+(ברמ"א סעיף א'.) ויש מחמירין ואוסרין. נ"ב אף ע"ג דלענין טוח בטיט יש קולא. מ"מ דבצלי דאנן קיימי' ביה הוא מחמיר ומה שהקשה ט"ז ע"ש לק"מ דלפי מה שפסק רמ"א בסי' רנ"ג דכמב"ד מותר לשהות א"כ השתא אין לו לרב לכתוב אלא לחומרא ולא לקולא דאפי' לטעם חירוך ג"כ מותר כשהגיע למב"ד ודו"ק:
 
 
-**(נה"מ ב') בד"ה ועוד הביא נראה דסותר התירץ.**נ"ב הש"ך כתב בעצמו דהיכא דהקנה להקדש בחליפין או שאר קנינים ליתא בשאל' א"כ א"צ לאוקמא שיהיה מסירות הנכסים ליד הגזבר אלא הקנה בקנין כל נכסיו להקדש ועתה אומר שיש פלוני אצלי מנה פקדון:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 254:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/254:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/254:2)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 255:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/255:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/255:3)
+(במג"א ס"ק ג') משמע דאם הוא בקדירה ובשיל ולא בשיל לא מהני טוח בטיט דהא לא יתקשה ועיין בהג"ה וס"ה בהג"ה וססי' רנ"ד כצ"ל:
 
 
-**(נה"מ הנ"ל בד"ה ועוד נראה לפענ"ד תמוהין דברי הסמ"ע).**נ"ב כדברי הסמ"ע מבוא' להדיא בשאלות ותשו' מהר"ם מרויטנבורג סי' תתקצ"ח שמובא בקיצור במרדכי ב"ב:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 254:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/254:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/254:3)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 255:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/255:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/255:4)
+(במג"א ס"ק י"א.) דיש מתירין לכתחיל'. נ"ב היינו הפוסקים כרב אשי דברחא ולא שריק שרי:
 
 
-**(נה"מ הנ"ל בד"ה ולפמ"ש נתיישבו כו').**נ"ב המעיין בס' המלחמות ירא' דכוונת הי"מ שמביא שם דמיירי בש"מ שהקדיש לאחר מיתה ולא מעכשיו כו' כלו' דבכה"ג אף מלוה ע"פ גובה ואין ההקדש זוכה במיתתו של הש"מ רק במה שנשאר אחר פרעון מה שחב לאחרים אחד בשטר ואחד בעל פה ולפי הנחה זו הוצרכו הי"מ לפרש פי' אחר בדברי הגמרא אין אדם עושה קנוניא על הקדש כמבואר שם במלחמות:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 254:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/254:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/254:4)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 255:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/255:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/255:5)
+(ס"ק י"ב) וכ"כ באגודה דחבושין חיין כצ"ל:
 
 
-**מחבר ס"ח אם הם טמונים במקום כו'.**נ"ב יעוין לעיל סוף סימן נ"ו וק"ח ס"ח:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 254:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/254:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/254:5)
+
+
+(ס"ק כ"ב) הקשה בספר. נ"ב ועיין בר"ן שאומר שרדיית הפת לא אסרו חכמים משום שבות אלא משום עובדא דחול הוא מ"ה איכא למימר לא העמידו דבריהם ועיין לקמן במ"א סי' ש"ו ס"ק י"ז ע"ש:
 
 
 
 ## Siman 257
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 257:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 257:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/257:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/257:1)
-
-
-**(רמ"א ס"א) המקדיש קרקע.**נ"ב יעוין בש"ע אה"ע סי' צ' ס"ק מ"ם:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/257:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/257:1)
 
 
-
-## Siman 258
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 258:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/258:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/258:1)
-
-
-**ש"ך ב') אמנם הש"ס פ' מי שאחזו.**נ"ב יעוין באה"ע סי' קמ"ד בב"ש ס"ק ד' שהעיר ג"כ בקושי' זו ולכאורה נפלאה מאד הדברים דהא הרמ"ה כ' להדי' דמיירי בשטר לאחר למ"ד יום ובכה"ג בודאי מהצורך להזכיר זמנו של שטר למען דעת מאימתי התחלות למ"ד יום ואימתי כלות' משא"כ מאם לא באתי מכאן עד י"ב חודש דמיירי שהגט נכתב בסתם והתנאי אומר בע"פ כמבואר במס' גיטין דף ע"ב יע"ש הן אמת שיש סברא לומר שגם בכותב למ"ד יום אמרי' שזמנו של שטר מוכיח עליו מדלא כתב בהדי' זמנו של יום שלאחר שלשים ולא הי' צריך לכתוב זמן הכתיבה רק זמן חלות הקנאה זה נשמע מרש"י במס' כתובות דף ב' ע"ב ד"ה דליכא. אבל הרמ"ה סובר כיון דעכ"פ הוצרך להודיע אימתי יהא זמן הקנאה ע"כ כתב זמנו של כתיבת השטר שיהיה מבורר עי"ז אימת יהיה הלמ"ד יום ומדברי ר"י לא נשמע דמשמע רק היכא דזמן כתיבות השטר ליכא שום תועלת היינו כגוונא שבכל כתנאי בע"פ כנ"ל משא"כ הכא דעכ"פ היה צורך להודיע הזמן ומה נ"מ אם מודיע בפירוש ע"י הזכרת יום הקנאה או ע"י זמן של כתיבות השטר שעי"ז מבורר מתי היה יום הקניי':
+(במ"א ס"ק ב'.) וצ"ע למה כת' נ"ב ולק"מ דאיתא לעיל סימן רנ"ד סעיף ט' דלמוצאי שבת אסורים בכדי שיעשו וכ' הרשב"א והרמב"ן הטעם כיון שהוא מניחן כדי ללוש בהם למ"ש גזרינן שמא יחת' גחלים בשבת כדי שיהיו מוכנים ללוש בהם למוצאי שבת מיד ע"ש. משא"כ בפת דממילא נגמר ולא גזרינן שמא יחתה שיהיה מוכן למ"ש ודו"ק:
 
 
 
 ## Siman 259
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 259:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 259:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/259:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/259:1)
-
-
-**(סמ"ע ואו) וגם שם ובפריש' כתבתי טעם.**נ"ב יעיין מ"ש בפרישה ליו"ד סי' קכ"ט ס"ח ל"ב ול"ג ובמה"ב דף קמ"ז ע"ב המובא בש"ך סי' הנ"ל ס"ק ב"ז ובחדושי רמב"ן לב"ב דף כ"ה ד"ה אבל ענבי גם יעוין לט"ז יו"ד סי' הנ"ל ס"ק י"ז ובסי' רצ"ד ס"ק י"ד:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/259:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/259:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 259:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/259:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/259:2)
-
-
-**(רמ"א ס"ה) ואם הוא עני ובעל אבידה עשיר.**נ"ב במרדכי אי' בזה"ל נעשה כצוח כו'. נראה לראבי' הא דלא כייפינן התם לעשות לפנים משורת הדין אפשר שהמוצא היה עני ובעל אבידה היה עשיר ע"כ. ובספר אס"ז מתרץ בשם רבינו יהונתן בזה"ל נעשה כצווח כו' למי שאינו כ"כ אדם חשוב דלא מחייבין ליה לעשות לפנים משורת הדין ע"כ ויעו"ש במה שמביא בשם הריטב"א דהא דאמר שמואל חייב במידת חסידות קאמר ומשמע דסובר דלא כייפינן ויעוין לעיל סי' י"ב סעיף ב':
+(במג"א סקי"ב) אסור לכרוך. נ"ב אבל אם מגול' למעלה שרי:
 
 
 
 ## Siman 261
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 261:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 261:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/261:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/261:1)
-
-
-**רמ"א ס"ד וי"א דאבידה מדעת הוי הפקר.**נ"ב יעוין שו"ת חו"י סי' ו' ובהשמטות:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/261:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/261:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 261:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/261:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/261:2)
+(במ"א ס"ק ב'.) וכ"מ ססי' ר"ס נ"ב ואם אין לו לחם לבן אחר נ"ל דמותר:
 
 
-**ש"ך ג' אלא דאבידה מדעת בכל דוכתי.**נ"ב צע"ג מגמ' ב"ב דף פ"ז ע"ב שבר צלוחית אבדה מדעת ובתוס' ד"ה אלא שבר כו' ויעוין ב"ב דף כ"ה ע"ב תו' ד"ה אם נטל כו':
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 261:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/261:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/261:2)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 261:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/261:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/261:3)
+(ס"ק ו') אבל לעשר ולהטביל הוא עצמו לא כצ"ל:
 
 
-**ש"ך הנ"ל בכמה דוכתי הילכך עיקר כהטור.**נ"ב הב"ח בעצמו נתעורר על זה בסי' רע"ג ולפ"ד שם מודה הרמב"ם דהיכא שמחשבתו ניכרת מתוך מעשיו שהפקירו כמו במכנשת' דבי דרי הוי הפקר רק גבי בהמה אין מחשבתו ניכרת כ"כ יע"ש ויעוי' בפ' אלו מציאות דף כ"ג ע"ב אי' בפתוח אבידה מדעת היא יע"ש פרש"י וא"ל דלשיטות הרמב"ם לא שייך באבידה מדעת דין יאוש ולכך לא מחלק הרמב"ם בזרק כיסו בר"ה בין עיר שרובה נכרים וכן בהניח פרתו אף שהולכת בין הכרמים ושדות עכו"ם ומקשה הגמ' שפיר ויעוין בחידושי ריטב"א ב"מ:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 261:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/261:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/261:3)
+
+
+(ס"ק י') בקירוב כי היתרון הוא חלק כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 261:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/261:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/261:4)
+
+
+(שם) מתחילת השקיעה לכתחלה יש להחמיר כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 261:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/261:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/261:5)
+
+
+(ס"ק י"א) ולא דק נ"ב ועיין לקמן בט"ז סי' ת"ר ג"כ שגג בזה. ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 261:6
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/261:6](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/261:6)
+
+
+(שם) שהביא ראיה מה' שופר כצ"ל:
+
+
+
+## Siman 263
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 263:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/263:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/263:1)
+
+
+(במג"א ס"ק י"א) שכחה מלברך או להדליק עד שחשיכ' כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 263:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/263:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/263:2)
+
+
+(במ"א ס"ק כ"ו.) ואין להקל. ג"כ נגד מהרמ"ט ואינך רבוותא:
 
 
 
 ## Siman 264
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 264:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 264:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/264:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/264:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/264:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/264:1)
 
 
-**רמ"א ס"ד בסה"ת אלא צריך ליתן לו שכרו.**נ"ב יעו"ש מה שכ' בשם הרשב"א וראייתו מהירושלמי פ' א"נ חד בר נש כו' הב לי אגר ביתי ויעוין לקמן סי' שמ"ג סעיף י' ויעוין בב"ק דף קט"ו ולקמן ס"ה ולעיל בסי' רמ"ו וצ"ע ויעוין בחדושי הריטב"א ובאס"ז לב"מ דף ל"א ע"ב:
+(מ"א ס"ק א') שמא יטה. נ"ב וקשה א"כ לדבריו שמעי' תשמיש עראי דאסור מהא דרב פתילות ושמנים שאמרו אין מדליקין וכו' קא סבר אסור להשתמש ואי בתשמי' עראי שייך נמי שמא יטה א"כ מאי מהני דאסור להשתמש לאורה מ"מ תשמיש עראי מותר להשתמש בנר חנוכה כמו שהוכיח הרא"ש בפ"ב דשבת סי' ו' ע"ש ניחוש שמא יטה אלא ע"כ צ"ל דבתשמיש עראי לא חיישי' לשמא יטה:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 264:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/264:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/264:2)
+
+
+(ס"ק ב') במקום אחר נר כשר. נ"ב וקשה מהא דאמר רב הונא פתילות ושמנים שאמרו חכמים אין מדליקין בהן בשבת אין מדליקין בהן בחנוכה בין בחול בין בשבת אמר רבא מ"ט קא סבר כבתה זקוק לה ומותר להשתמש לאורה וחיישי' שמא יטה דלדבריו אמאי ניחוש שמא יטה הלא יש לו נר שבת מדבר המותר בשלמא לפי' תוס' ניחא כיון דעומד נ"ח על פתח החצר חיישי' שמא יטה אבל לפרש"י דהרא"ש דס"ל דא"צ להניחו על פתח החצר ודאי קשה. אע"כ לא ס"ל הך דינא רק כשעומד בחדר א':
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 264:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/264:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/264:3)
+
+
+(במ"א ס"ק ט') עססי' רס"ג ס"ט.
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 264:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/264:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/264:4)
+
+
+(בט"ז ס"ק ד') וא"ל הא גם. נ"ב נעלם ממנו מ"ש הרא"ש בפ' במה מדליקין סימן ב' ע"ש:
+
+
+
+## Siman 265
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 265:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/265:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/265:1)
+
+
+(במ"א ס"ק א'.) סוף כירה נ"ב דף מ"ז ע"ב:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 265:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/265:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/265:2)
+
+
+(שם) למיחש ח"ו לדליקה. נ"ב אין להבין דהא בשעוה מיירי:
+
+
+
+## Siman 266
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 266:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/266:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/266:1)
+
+
+(במ"א ס"ק ז') וצ"ע הלא מצינו נ"ב וכן מצאתי ברדב"ז סי' פ"א דברוכב שייך איסור תחומין מטעם שכתב מ"א ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 266:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/266:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/266:2)
+
+
+(במ"א ס"ק י"ד) הפסד מרובה ועמ"ש סי' רס"ה ולבטל כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 266:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/266:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/266:3)
+
+
+(שם) ואפי' ביטול כלי מהיכנו והכל שרי במקום ה"מ כצ"ל. נ"ב ועיין בספרי דף י"ח ע"א שהעליתי שרבו האוסרין על המתירין ולא קיילי"ן כהך דינא ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 266:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/266:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/266:4)
+
+
+(ש"ע ס"ז) אבל אם לא באה נ"ב ובני הבחו' כה' שמעון הראה לדעת ממסכת ע"ז דף ע' דאיתא להדיא מפו' מציאה דלא אתי' לידו נמי מותר לטלטל פחות פחות מד"א וכן איתא ברמב"ם וכל גדולי ישראל חולקים עליו וזה ודאי שע"ז בנה יסודו. ובאמת הגי' שלפנינו המוציא לשון הוצאה ששכח כיסי בשבת בחוץ וזה הפי' כמה כיסין דמשתכחן וכו' אבל הרמב"ם אפשר שגרס המוצא ודו"ק:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 266:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/266:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/266:5)
+
+
+(ברמ"א סעיף י"ב.) אסור להביאו נ"ב ולדידן שאין לנו ר"ה יכול לילך לביתו:
 
 
 
 ## Siman 268
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 268:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 268:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/268:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/268:1)
-
-
-**ש"ך ב דבי חצירו נמי שייך יאוש של"מ.**נ"ב יעוין באס"ו לב"מ דך כ"ג ד"ה משום יאוש בעלים כו' וא"ת וליזכי ביה מריה דמעצרתא דהא חצירו של אדם כו' הריטב"א עכ"ל. הרי דעת של הריטב"א שמריה דמעצרתא הי' יכול לזכות כו' אם היה חצר המשתמרת וצ"ל שסובר שאין התחלות קנית החצר אלא מעת שנתייאש והוה בהתיר' אתי לידי':
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/268:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/268:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 268:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/268:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/268:2)
+(במ"א ס"ק ט') לא מצאתי מחלוקת. נ"ב ר"ל דבב"י הביא בשם שיבולי לקט דבמוסף חוזר ולמה הביא בשם יש מי שאומר הלא לא מצינו מחלוקת בזה:
 
 
-**רמ"א ס"ג ואין חצירו קונה לו.**נ"ב יעוין תוס' ב"ב דכ"ד ע"א ד"ה אדעתא:
+
+## Siman 269
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 269:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/269:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/269:1)
+
+
+(במ"א ס"ק א') וכ"ש דמותר להאכילן נ"ב לפי מ"ש תוס' בפסחים דף י"ח ד"ה שה לבית וכו' יש ליישב דה"נ הוא חינוך מצוה ע"ש ומ"א בעצמו הביא בסי' שמ"ג תוס' זה ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 269:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/269:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/269:2)
+
+
+(סק"ב) שכבר נתקנה. נ"ב וכ"כ הר"ן בפ' ערבי פסחים:
+
+
+
+## Siman 271
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 271:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/271:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/271:1)
+
+
+(במ"א סק"ב) ואשתמיטתיה דברי תוס'. נ"ב ולי נראה דהתוספות קאי שאשה אין יכולה להוציא נשים אבל להוציא אנשים בלא"ה אין יכולים דהוי כאין מחויב בדבר שהם אין מחויבים רק לשמוע וכל שאין מחוייב בדבר אין מוציא רבים י"ח ועיין בספרי דף ע"ט ע"ב מה שתרצתי על קושיית הב"ת ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 271:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/271:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/271:2)
+
+
+(סק"ג) ומ"מ אפשר. נ"ב עשאו זכר לקידוש לילה ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 271:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/271:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/271:3)
+
+
+(ס"ק כ"ב.) יום הששי כ' כנה"ג ועוד וכו' וחושבין במחשבה זכור וכו' וע"ש בס"ה כצ"ל ונ"ב דסברי רבותי חשבינן לב':
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 271:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/271:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/271:4)
+
+
+(ס"ק כ"ד) אבל בתוס' בפסחים נ"ב אמת שכן הוא בתוס' שם אמנם לא כתבו כן אלא לתרוצי סוגיא האיך קאמר ש"מ טעמו פגמו אבל בתר דמסיק רב אשי טעמו פגמו וכוס של ברכה צריך שיעור חדא מילתא היא. לדידיה איכא למימר דלא צריך לטעום כוס של חובה מכוס שיש בו רביעית דלרב אשי איירי הברייתא שאין לו יותר אלא כוס מצוצמצם א"כ קושית תוס' בלא"ה לק"מ. וזהו הנרא' בכוונת תוס' שם ד"ה משום כו' אלא מהא ליכא למשמע מניה קאמר עכ"ל. וקשה לדבריהם א"כ לאיזה צורך סידר רב אשי דבריו בגמרא למאי נפקי מיני' הלא לדינא סבר כוותיה דטעמו פגמו אלא צ"ל דסברי תוס' דיש נ"מ בדיחוי ר"א דאי אמרי' כס"ד ש"מ טעמו פגמו ע"כ צ"ל דכוס של ברכה צריך לטעום מכוס שיש בו רביעית. אבל לפי דיחוי של רב אשי איכא למימר דלא צריך לטעום מכוס שיש בו רביעית. וכמו כן צ"ל בדיבור שאחר זה ד"ה קפיד ותימא וכו' מיהו ראוי רשב"ם לסמוך עליו בשעת הדחק עכ"ל דבריהם מבוארי' על סגנון זה דר"ל איכא לקיים פי' רשב"ם אליבא דר' אשי שאין בו אלא רביעית מצומצם כמו שפי' הרא"ש אבל בתחל' באמת ס"ד דכוס פגום לא יקדש עליו כלל אפי' בדיעבד ודו"ק:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 271:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/271:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/271:5)
+
+
+(שם) טועם מכוס ראשון ואח"כ מוסיף עליו מכוס שנית. נ"ב לענ"ד אין זו דרך מוציאתו מידי עבירה כי איך יוכל לכוין בפיו לשתות מכוס לא פחות ולא יות' ממלא לוגמיו דאם שתה פחות אינו יוצא ידי קידוש ואם שתה מעט יותר הלא אין לו אלא שיעור כוס א' וכבר הוא ממוזג שאין יכול לתקנו במים וא"כ הוי מעוו' שאין יכול לתקן ותדע דאם כדבריו עדיין קושית התוס' במ"ע היכא מוכח טעמו פגמו אכתי תקשי למאי דס"ד דיש בו יותר מרביעית ה"ל לשפוך מכוס של ברכה לכוס אחר וישת' מכוס שיש בו רביעית ואח"כ יוסיף עליו ויכשרנו מכוס שני אבל מ"ש הרא"ש פ"ח ס"ב בברכות והך דירו' יש לדחות וכו' ע"ז אופן יוכל לשער דהא מה שחסר מוזגו במים אבל בש"ע איירי שכבר מזוג וא"א להוסיף במים ודו"ק:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 271:6
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/271:6](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/271:6)
+
+
+(מ"א ס"ק ל"ב) ויטעום ממנו וא"צ לחזור ולקדש דכיון כצ"ל:
+
+
+
+## Siman 273
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 273:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/273:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/273:1)
+
+
+(ט"ז סק"ב) רבה לאביי קודם הקידוש שיטעמו נ"ב ול"נ דע"כ רבה אמר לתלמידיו קודם הקידוש שיתכוונו לצאת בקידוש שלו ולכווני בדעת' שיטעמו מידי כדי שיהיה קידוש במקום סעודה שהיה חושש לתקנתם דילמא אדאזילתי וכו' דליכא למימר כדברי הט"ז דאמר רבה לתלמידיו אחר הקידוש דהא ע"כ התלמידים כוונו תחל' לצאת בקידוש דרבה דהא קי"ל דבעינן דעת שומע ומשמיע אלא שבדעת' היה לאכול בביתם דס"ל כרב ואח"כ אמר להם רבה דהלכה כשמואל דבעינן קידוש במקום סעודה ובזה יצאו כיון דנמלכו ואכלו כאן במקום קידוש א"כ קשה ל"ל לרבה לומר דלמא אדאזליתו וכו' הא המה כיוונו בתחלה לצאת בקידוש רבה יהיה מאיזה טעם שיהיה א"כ הכי הל"ל טעימו מידי דבקידוש דהכא לא נפקיתו דאין קידוש אלא במקום סעוד'. אע"כ דרבה אמר כן קודם הקידוש ודו"ק:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 273:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/273:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/273:2)
+
+
+(ברמ"א סעיף ג') ואם היה בדעתו שלא לאכול שם כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 273:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/273:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/273:3)
+
+
+(מ"א סק"ה) עד שידליקו הנר. נ"ב להביא נר דולק:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 273:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/273:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/273:4)
+
+
+(מ"א סק"ו) כ"ה בהדיא בב"י. נ"ב ובט"ז מביא ראיה לדין זה ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 273:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/273:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/273:5)
+
+
+(במג"א סקי"ד) אא"כ נתכוין. נ"ב פי' הש"ץ:
+
+
+
+## Siman 275
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 275:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/275:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/275:1)
+
+
+(ערה בט"ז סק"ו) מ"מ אין לישב בסמוך נ"ב תי' זה ליתא ואם נדמה למדורה דהכא א"כ אפי' ברחוב יהא אסור כמו דאמרינן אפי' גבוה שתי קומות איברא דהקושיא מעיקרא ליתא כי לא גזרי' אלא לקרות אצל מדורה דשמא מחמת טרדות הקריאה אישתלי שהיום שבת משא"כ כשיושב אצל המדורה או משתמש אצלו כיון שיושב ובטל מהיכי תיתי שישכח שהיום שבת וק"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 275:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/275:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/275:2)
+
+
+(במ"א סק"ג) ואע"ג דאיכא למיחש. נ"ב ובשבת דף ס"ז ע"ב ד"ה מפני כתבו התוס' י"ל אע"ג דבאותו הכיבוי אין בו חיוב חטאת לר"ש דהוי משא"צ לגופה החמירו אטו כיבוי דחיוב חטאת ואע"ג דהוי גזירה לגזירה קים להו לרבנן דהכא שייך למגזר טפי עכ"ל וכן לא יקוב שפופרת של ביצה וימלאנה שמן ויתן ע"פ הנר דחיישינן שמא יסתפק מניה הוי מכבה אע"ג דהוי גזירה לגזירה א"כ ה"נ יש לגזור ויש לחלק דהתם היינו טעמא דיכול ליתן כלי תחת הנר מבע"י וגם בנר יוכל להדליק נר מבלי שפופרת מ"ה גזרינן בהו משא"כ אם אתה תיגזור אפי' בנר של שעוה תורה מה תהא עלי' עכ"פ די לנו להקל ולחלק לענין ללמוד אצל נר של שעוה אבל שאר דברים אסורים להשתמש כמ"ש המ"א:
+
+
+
+## Siman 276
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 276:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/276:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/276:1)
+
+
+(במ"א ס"ק ד') אדעת' דישראל קעביד. נ"ב עיין סי' רנ"ב ס"ק ט':
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 276:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/276:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/276:2)
+
+
+(ס"ק י"א) וצ"ע על רש"י. נ"ב כבר הקדימו מהרש"א בח"ה:
+
+
+
+## Siman 277
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 277:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/277:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/277:1)
+
+
+(מ"א ס"ק א') נ"ל דט"ס. נ"ב ואני אומר שאין ט"ס כי אין הכוונה מה שהרוח מנשב ממילא כי אם כוונת רש"י אותו הרוח שהוא עושה ע"י ופתיחת ונעילת הדלת. ועפ"ז מתורץ כל הקושית שהקשו תוס' על פירש"י וכן מוכח מרא"ש פ' כ"כ סי' ט' ע"ש
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 277:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/277:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/277:2)
+
+
+(שם) וכ"מ בגמרא נ"ב ולי אין ראיה משם דדיוקא דתלמודא שם מדקתני ר"ש כבתה מותר לטלטלה משמע כל שלא כבתה כגון נר שכבה והולך פליג אדר"א בר"ש אע"ג דאין בו שמן וכן הוא להדיא בש"ס שם דף מ"ד ע"א ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 277:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/277:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/277:3)
+
+
+(ס"ק ד') וב"ח כתב נ"ב עיין ט"ז ישוב לזה ולא מקרי דבר שאין מתכוון כיון דפותח ונועל כדרכו מקרי פסיק רישיה ע"ש.
+
+
+
+## Siman 278
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 278:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/278:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/278:1)
+
+
+(בש"ע סעיף א') לטלטלו להסתפק ממנו כצ"ל:
+
+
+
+## Siman 279
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 279:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/279:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/279:1)
+
+
+(במ"א ס"ק ב') סי' תקי"ד ס"ג נ"ב במ"א סק"ו.
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 279:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/279:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/279:2)
+
+
+(בט"ז סק"א) ט"ס צ"ל הדולק בשבת. נ"ב שגה ברואה דברי הרא"ש בפ' כירה סי' ך' וז"ל אעפ"י שכבה אסור לטלטלו לפי שמוקצה מ' איסור הוא. ולפי דבריו קשה דברי הרא"ש אהדדי. ועוד הלשון בחולין מוכיח כיון דדחי בידים ואי בנר הדולק איירי הטעם משום שמא יכבה או בסיס לדב' האיסור כמבואר בסוף פ' כירה. ועוד שהביא ראיה מדברי הרי"ף שלהי שבת ושם ברי"ף פסק להדיא כר"י במוקצה מ' איסור. אבל האמת יורה דרכו שט"ס הוא שהיה בראשי תיבות דל"ל. היינו דלית לן מוקצה אלא בנר שהדליקו עליו בשבת וטעה המדפיס וכ' דלית ליה:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 279:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/279:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/279:3)
+
+
+(מ"א ס"ק ד') כיון דאיתקצאי. נ"ב כלומר דאקצי' מדעתו ב"ה לטלטל אפילו ע"י ככר ותינוק ועיין בט"ז סי' שי"א ס"ק ה':
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 279:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/279:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/279:4)
+
+
+(ס"ק ו') ומ"מ צ"ע נ"ב אין זה צריך לפנים דעכ"פ לענין שאר מוקצה מחמרי' בי"ט טפי מבשבת וה"ה לענין תנאי אע"ג שמחמיר בי"ט בשבת מקלינן:
 
 
 
 ## Siman 281
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 281:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 281:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/281:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/281:1)
-
-
-**מחבר סעיף ד' בד"א בפשוטי'.**נ"ב יעוין ברמב"ן פ' תצא:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/281:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/281:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 281:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/281:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/281:2)
-
-
-**רמ"א ס"ז מיהו נ"ל מה שנוהגין.**נ"ב יעוין בא"ע סי' ק"ח:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 281:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/281:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/281:3)
-
-
-**רמ"א וכן המנהג כתב לבתו כו'.**נ"ב וע' בח"ע סי' קי"ג ס"ב:
+(במ"א ס"ק ב') בפ' המוספין כת'. נ"ב ואפשר לומר דבשחרית לאחר פ' התמיד מוסיפין וביום השבת מ"ה צריך איחור:
 
 
 
-## Siman 283
+## Siman 282
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 283:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 282:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/283:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/283:1)
-
-
-**(ש"ך ב') ומשמע מדבריו להדיא.**נ"ב בדבריו כן הוא במרדכי. אבל בשו"ת אמונת שמואל סעיף י"ז אי' דאף למאי דקי"ל במסור דאסור לאבד ממונו היינו משום יכין רשע וגו' ובמומר לא שייך זה יעו"ש וצ"ע במ' ע"ז דף כ"ו ע"ב בתוס' ד"ה אני שונה כו' ובהשגות הראב"ד בפ"ב מהלכות עכו"ם דין ה' מבואר דעתו לחלק שאם המומר נשא גוי' ואין לו זרע כשר אז מותר לאבד ממונו ובא"ל לא גרע בזה ממסור כו' ונראה מדבריו שם דאף החזיק לעצמו אסור ויעוין במרדכי פרק איזהו נשך ותשוב' זאת דרש"י מובאה בתשובת מהר"מ מרוטינבורג סי' ת"פ ויש שם שינוי לשון מכפי המבואר במרדכי וז"ל שם דאיתמר ממון מסור חד אמר מותר לאבדו וכו'. ובמין כ"ע מודים דגופו הפקר וכל שכן ממונו כו'.
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/282:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/282:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 283:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/283:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/283:2)
-
-
-**מחבר ס"ג ואחר כך שמעה שהמירה כו'.**נ"ב יעוין לעיל סי' רנ"ג סעיף ט"ז ובד"מ על אה"ע סי' נ"ג ויעוין בטוש"ע יו"ד סימן קנ"ט ובאחרונים שם:
+(במ"א בהתחלה) ביום השב' שחרית נ"ב ואיני יודע למה העתיק דווקא בשבת שחרית והילך לשון הזוהר דפוס מנטובה דף ר"ו סדירא לסדרא עמא קדישא ביומא דא ובשאר יומין דס"ת בעי לסדרא ולתקנא בחד כורסייא וכו' אר"ש כד מפקין ס"ת וכו' ע"ש:
 
 
 
-## Siman 284
+## Siman 288
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 284:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 288:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/284:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/284:1)
-
-
-**ש"ך א'** וחולק ג"כ אסברת ריב"ש. גם בתשו' תשב"ץ ח"א סי' נ"ח יעו"ש:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/288:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/288:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 284:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/284:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/284:2)
-
-
-**מחבר ס"ד מי שטבע במים שאל"ס.**נ"ב יעוין בתשובת אלפסי שמובא בטור אות ק' ומובא בב"י על טור יו"ד סי' שע"ה ויעוין ביש"ש יבמות פ' ט"ז דין י"ב:
+(במ"א ס"ק יד) ולברך המקש' נ"ב מ"מ נראה לברך המקשה לילד מטעמי' דר' דוסתאי פ"ז דב"ק דף פג ע"א ע"ש:
 
 
 
 ## Siman 291
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 291:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 291:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/291:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/291:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/291:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/291:1)
 
 
-**מחבר סי"ח ואנשים רמאים שמחפשים אחריהם.**נ"ב מדברי תוס' ב"מ דמ"ג ד"ה מאי ארי' במה שכתבו וי"ל כו' דכספים אין להם שמירה כו'. נראה לכאורה שחולקים אדין זה ויש נדחות ע"פ דברי חדושי ריטב"א לב"מ והובא באס"ז על דף מ"ז בד"ה וז"ל הריטב"א ובד"ה גזירה שמפרש דברי הגמ' שמא יאמרו לו נשרפו חיטך בעליה כו' דלאו אונס ממש אלא כעין אונס דהיינו גניבה ואבידה וממילא היכא שאין שכיח גנבים ורמאים שמחפשים אף בלא הטמנה בקרקע הוי בכספים כשמירה מגניבה ואבידה וכן משמעו' לשונו שמבי' האס"ז בדבור הקדוש שכתב בזה"ל ומיהו לגבי מעות בשמירת ש"ח סגי להו ולא שכיחא בהן גניבה ואבידה ולא אונס כל שנעלו בפניו כראוי או שנתנה תחת הקרקע בזמן שהגנבים מצוין כו' עכ"ל א"כ א"ש דברי התוס' וכוונתם כדברי הריטב"א דבמעות לא שייך החשש נשרפו דהא אין הכוונה על שריפה באונס רק אגניבה ואבידה ולזה די בכספים שמירת ש"ח כשמניחים במקום המשתמר וכי שכיחי גנבים מחויב להטמינם בקרקע ויעוין תוס' גיטין ד' נ"ב ע"ב ד"ה דאתי למימר כו' ודבריהם שם מבוארים כנ"ל:
+(במ"א ס"ק ג) אבל אם נ"ב לפ"ד הדין בהיפוך וט"ס יש:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 291:2
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/291:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/291:2)
+## Siman 297
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 297:1
 
-**ש"ך ל"ה ובכה"ג אפי' הי' המעות של בן כו'.**נ"ב צ"ע למה לא יהיה כבעליו עמו במלאכתו שהבן מחויב לעשות כרצונו של אביו ואמו יעוין סי' שמ"ו סעיף י"ב וי"ג ומ"ש התוספות בדף י"ב בד"ה כל המפקיד נכון למאי דלא סליק עדיין בגמ' שם דלא ידעה האם שאינו של המפקיד:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/297:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/297:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 291:3
+(מ"א ר"ס) אבל א"ל דכוונתו נ"ב לא ידעתי היכי ס"ד לומר הכי הא בהדיא כתב לשם במ"ש ע"ב וצ"ע:
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/291:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/291:3)
 
 
-**(ש"ך מ"ד) וגדולה מזו כ' בתה"ד.**נ"ב יעוין במל"מ פ"ד מהל' שאלה ופקדון הלכה א' ולקמן סי' ש"ג סעיף ג' ויעוין תוס' רי"ד לקידושין ד' ס"ה:
+## Siman 299
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 299:1
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 291:4
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/299:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/299:1)
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/291:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/291:4)
 
-
-**ש"ך הנ"ל והע"ש שהעתיק כו'. לא כוון יפה.**נ"ב ולקמן דהא בס"ג מחייב משום מחשואיל"מ:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 291:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/291:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/291:5)
-
-
-**ש"ך הנ"ל הו"ל כאומר איני יודע אם החזרתי.**נ"ב וכן מבואר ביש"ש ב"ק פרק הגוזל בתרא סי' ג' כיון דמחויב הי' להשיב הפקדון הוי לענין חיוב השבה כא"י אם פרעתיך:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 291:6
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/291:6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/291:6)
-
-
-**(ש"ך מ"ו) ואם הביא השומר השני ראי' כו'.**נ"ב בחדושי הר"ן לאלפסי ורשב"א לקידושין דף כ"ח ע"א ובד' י"ג בד"ה ופי' ?ר' אחאי:
-
-
-
-## Siman 292
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 292:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/292:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/292:1)
-
-
-**(מחבר ס"א) דהוי כגזלן.**נ"ב צ"ע אם היה שוה בשעת שליחות יד דינר ובשעה שנאנס הי' שוה ב' דינרין אם נפטר בדינר א' כדין גזלן שאינו משלם אלא כשעת הגזילה ולכאור' י"ל דדין זה תלוי במחלוקת שלפי דעת הרמב"ן והריטב"א המובא באס"ז לב"מ ד' מ"ג ד"ה הא דאמרי' כו' דמה שאין הגזלן מחויב לשלם בשעת אונסים כמו שואל הוא משום דתיכף מעת הגזילה נפיק מרשות הבעלי' להקדש ולמכירה כדאמרי' גזל ולא נתייאשו הבעלים שניה' אינם יכולים כו' וזה לפי שאינו ברשותו ודין זה אינו אלא בגוזל שלא להחזיר ולא בשואל שלא מדעת וכיון דלא נפקא מרשות הבעלים כלל כי בידם להקדיש ולמכור יש לחייב את השואל באונסים כפי שוויו כשעת האונס אם הוקר אחר השתמשות שלא מדעת ואם הוזל חייב לשלם כשעת השתמשות מדין גזלן ואפי' נאבד המעות קודם כו' דיכול לומר. נ"ב עיין בשבועות דף מ"א ע"ב ברש"י ד"ה הוי פקדון בידי ואינו עליהן אלא ש"ח כו' וע"ש:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 292:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/292:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/292:2)
-
-
-**(ש"ך טו) ורש"ל ביש"ש פ"ק כו') פסק.**נ"ב איתא שם בהגוזל קמא ויעי' שו"ת מ"ב סי' כ"ח ובמל"מ פ"ד מהלכות מלוה דין י"א:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 292:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/292:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/292:3)
-
-
-**רמ"א ס' י' וכיוצא בו דבר שאינו מסוים.**נ"ב יעוין שו"ת תשב"ץ ח"ב סי' רע"ב מ"ש בסוף דיבור והדרך השני כו' ובשם הרמב"ן ובנ"י בר"פ הבית והעליה ובתוי"ט ובשו"ת הר"ן סי' י':
-
-
-
-## Siman 294
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 294:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/294:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/294:1)
-
-
-**ש"ך ו' ובזה ניחא דל"ק מה שהקשה הב"ח על הרמב"ם.**נ"ב שיש לעיין דאפשר לומר דבכה"ג שהלוה טוען דהמשכון שלו היה שוה ג' דינרין ולפ"ד המלוה לא היה שוה רק שקל יכול הלוה לומר מתוך דבריך אלו הרי יש לי טענת ברי כנגדן שהגלימא שנשרפה בעדים לא היתה שלי דהא גלימא שלי היתה שוה ג' דינרין ואתה אומר שהגלימא שנשרפה לפני עדים לא היתה שוה רק שקל והרמ"ה מיירי היכא שהנפקד טוען שמא כמבואר בטור עוד צע"ג לפ"ד הרמ"ה דא"כ כל שומר שנותן עיניו על הפקדון יכול לעשות בערמה לגרום שיהי' נאבד כלי כעין כלי הפקדון בפני עדים ועל הפסד הכלי שיתן לאיבוד לא יחוש כי יחזיק כנגדו הפקדון שנותן בו עיניו וע"כ נוח לו בהפסד הכלי שמאבד:
-אמנם דברי הרמ"ה מורים שלא אמר דינא רק היכא שידוע בודאי שנאבד באונס שלא בגרם פשיעות הנפקד דבכה"ג ליכא למחשדי' יש ליישב קושי' הב"ח תירוצו של רבא שיש עדים שנשרפה ע"כ מיירי בפשיעה לשיטת הפוסקים דמלוה על המשכון אינו חייב באונסים וכיון שפשע יש לחוש שמא מחמת שנתן עיניו על המשכון גרם שריפות גלימא שלו שלא היה שוה רק דבר מועט והיה נוח לו בהפסד זה למען ישאר לו המשכון שעינו עליו וכמ"ש הרמב"ם בפ' שבועות הדיינים המשנה המלוה על המשכון דאפי' אמר לבעל המשכון חשוב לי ביותר ממה שאתה טוען שהיה שוה לפי שתאמר שמא עיניו נתן בו:
-
-
-
-## Siman 295
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 295:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/295:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/295:1)
-
-
-**מחבר ס"ב ושאירעו כך וכך ושאינו ברשותו.**נ"ב ברמב"ם פ"ו מהלכות שאלה ופקדון דין א' הגיה לפנינו ושאירע כך וכך והרי ברשותו ויעוין בפני משה סו' מס' שבועות:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 295:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/295:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/295:2)
-
-
-**(ש"ך ד) בסה"ד אע"פ כן מקני לי' כפילא.**נ"ב כן מפורש שם בדברי ר' יוסי אבל הת"ק סובר דבכה"ג לא מקני' ליה כפילא:
-
-
-
-## Siman 296
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 296:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/296:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/296:1)
-
-
-**ש"ך ג' ולא אמרי' מתוך שאיל"מ.**נ"ב דברים אלו הם ג"כ מבעל המאור ויעוין ש"ך לעיל סי' נ"א ס"ק כ"ג ודע שמ"ש הש"ך בסוף הדבור וכן לענין חשוד שנראה לכאורה כשהוא חשוד ואי"ל על טענת החזרה מפטר בלא שבועה צ"ע דא"כ ליכא מגו היכא שהיה הדין שאם היה טוען נאנסו וחבירו מכחישו שיהי' חבירו נשבע ונוטל עיין לעיל סי' צ"ב ס"ת אבל מקור הדברים בבעל המאור בשיטות הסובר דהיכא שמת הנפקד דלענין טענות נאנסו היה הדין נגד היתומים כדין משואיל"מ ע"כ לא טוענין עבור היתומים טענות נאנסו רק טענות החזרה ובזה לא שייך משואיל"מ כיון שאינה שבועת התורה רק כדי שיהא מגו צריך הנפקד לישבע כשטוען החזרתי בכה"ג המגו בתקפה דאמרינן אלו היה אביהן קיים היה טוען החזרתי והיה נאמן במגו דהיה נשבע על טענת החזרתי ואף דכיון שמת חזרה השבועה על טענת החזרה מ"מ ליכא לחייב היתומים כדין משואיל"מ כיון ששבועה זו לא הוטל' על אביהם מדאורייתא דמד"ת ליכא שבועה רק בטענת נאנסו ולא בטענת החזרתי רק לצורך קיים המגו אנו מטילין עליו שישבע דבאפס שבועה ליכא מגו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 296:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/296:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/296:2)
-
-
-**מחבר ס"ח הודה השומר שפשע וטען תנאי היה.**נ"ב תיבות אלו ליתנייהו בלשון הרמב"ם דהא לפ"ד שטען שהיה לו תנאי שלא יצטרך לשמרו כדרך השומרים הרי לא פשע כלל:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 296:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/296:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/296:3)
-
-
-**ש"ך ט' שהיה תנאי בינינו מצד גלגול והוא כו'.**נ"ב דברים אלו ליתא בב"ח שלפנינו וכוונתו בפשיטות דאף בלא גלגול יש עליו שבועה דאורייתא כיון דשם שומר עליו:
+(במ"א ס"ק ט"ו) ומיהו נהגו. נ"ב ובירושלמי הל"א פ' מקום שנהגו אמר ע"ז שאין מנהג ע"ש
 
 
 
 ## Siman 301
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 301:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 301:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/301:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/301:1)
-
-
-**מחבר ס"א וכל אלו חוץ מן הקדשות פטורי'.**נ"ב יעוין בש"ך לעיל סי' ס"ו ס"ק קכ"ג:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 301:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/301:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/301:2)
+(ש"ע סעיף ה) ואם יצא נ"ב רש"י לדעת המ"מ והרשב"א בחידושו:
 
 
-**ש"ך ד' ולא ירדתי לסוף דעתו.**נ"ב יעוין תומים סי' ס"ו ס"ק ע' ולפענ"ד פשוט דבמעשה דהרא"ש ל"ד כלל לשומר שמס' לשומר כי השטר לא הי' ביד הסופר דרך שמירה ופקדון רק הי' עליו למסרו להקונה ותלה מסיר' זו ליד הקונה לו מסרו לאביו של הקונה ולכך הי' פושע וע"כ אם היה הבן משליט את חביו בנכסיו והיה האב אומר להסופר שבא בשליחות הבן לא היה על הסופר שם פושע על המסירה וכאשר ביאר שם הרא"ש שמדמי בכה"ג לדין שומר שמסר לשומר דכשם דשם לא הוי פשיעה כשמסרו למי שרגיל כן הכא אבל מצד עצמות הענינים אינם שווים כנ"ל:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 301:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:2)
+
+
+(במ"א ס"ק כ"ד.) ולא מישתמיט כצ"ל. ונ"ב והא דאמר במהרה וממילא היינו חליצה בידים בלא התרת קשר:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 301:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:3)
+
+
+(במ"א ס"ק ל"א.) ודלא כמ"ש הב"ח. נ"ב ולי נראה דהטור איירי בספוג שאינו מדובקין למכה אם לא ע"י כריכת המשיחה בהא מודה הרמב"ם דשרי אבל הרמב"ם איירי בענין שהמוך והספוג בלא"ה מדובקים על המכה ומש"ה אין החוט והמשיחה. חשובין אצלו:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 301:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:4)
+
+
+(במ"א ס"ק מ"ה.) ומ"ש סי' ש"ג נ"ב קאי להקשות הא דאמר מהרי"ל אך לא יוציא' חוץ לעירוב משמע אפי' כשרוצה לתלותה בצואר בתו אף ע"ג דנקבו ולהוי כמו יחדה לכך:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 301:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:5)
+
+
+(במ"א ס"ק נ"א.) כמ"ש הרא"ש פ' המביא סי' מ"ה דאי' בעירובין כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 301:6
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:6](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:6)
+
+
+(במ"א ס"ק נ"ג) דאי אין. נ"ב עיין בספרי דף ל"א ע"ד מה שהשגתי עליו:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 301:7
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:7](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:7)
+
+
+(במ"א ס"ק נ"ד) ורש"א. נ"ב דף צ"ו ע"ב ד"ה לא ס"ד ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 301:8
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:8](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:8)
+
+
+(במ"א ס"ק נ"ו.) ומ"מ ק'. נ"ב לק"מ דאדרבא פריך שפיר דאמר מילתא אפי' באיסור דרבנן כמ"ש רש"י שם אך אנן לא פסקינן כ"א במילי דאורייתא:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 301:9
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:9](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:9)
+
+
+(במ"א ס"ק נ"ט.) היינו בכרמלית. נ"ב דאי בר"ה אסור לכתחילה לרחוץ גזירה שמא יוציא ד' אמות:
+
+
+
+## Siman 302
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 302:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/302:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/302:1)
+
+
+(מ"א ס"ק ו') ובס' ב"ש. נ"ב בקונטרס באר מים חיים סי' ה' ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 302:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/302:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/302:2)
+
+
+(במ"א ס"ק י"ח) ומ"מ יש להחמיר נ"ב ולענ"ד הא דאסור בש"ע דווקא בגלדא אבל לא בכנתא ובטיט לח שרי לכל הדיעות:
 
 
 
 ## Siman 303
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 303:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 303:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/303:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/303:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/303:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/303:1)
 
 
-**מחבר ס"ח והיה לו לשכור ולא שכר הרי הוא פושע.**נ"ב כל סעיף זה הוא ל' הרמב"ם פ"ג מהלכות שכירות דין ו' יעו"ש ובהשגות ובמ"מ:
+(מ"א ס"ק ג') דחיישינן שתרפם נ"ב ואז יכול' להוציא החוט לטבילה ואתא לאתויי ד"א:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 303:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/303:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/303:2)
+
+
+(ט"ז ס"ק ח') משמע מדבריהם. נ"ב לא עיין כל צרכו ועיין בספרי דף ח"י ע"ג באריכות ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 303:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/303:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/303:3)
+
+
+(במ"א ס"ק ט"ו) וא"כ שלא נ"ב והא דלא קשיא ליה אס"ד אמאי צריך שינטל חודה ועוקצה הא אפילו באחת מהן אפילו בטילטול אסור די"ל חודה או עוקצה קאמר כמו חלץ ועשה מאמר וק"ל:
+
+
+
+## Siman 305
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 305:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/305:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/305:1)
+
+
+(במ"א ס"ק י') להנהיג' אבל בתוס'. נ"ב נ"ל דה"ג להנהיגה חדא דבתים:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 305:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/305:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/305:2)
+
+
+(ס"ק י"ב) משמע דאי ליכא נ"ב ולא ראה דברי מהרש"ל דאין ממירין אלא ס"ד דאפילו אין מהלקטין. גם רמ"א בתשו' חוזר בי להתיר ע"י ישראל וכן בהגה' בסי' שכ"ז סעיף ט' שכת' דין תרנגולים ואווזין כדין עגלים ולא מחלק בין אווזים שדרכן לאכול בחול ע"י המראה:
 
 
 
 ## Siman 306
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 306:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 306:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/306:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/306:1)
-
-
-**ש"ך י' הת"ה סי' קפ"ו ולפע"ד דינו.**נ"ב יעוין בת"ש סימן ד' ס"ק יז:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/306:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/306:1)
 
 
-
-## Siman 307
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 307:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/307:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/307:1)
+(מ"א ס"ק י"א) דיש להמקדיש חלק. נ"ב עיין בחגיגה דף ח' בתוס' ד"ה משום וכו' ע"ש:
 
 
-**ש"ך ב' והכי אי' בש"ס עיין בירושלמי.**נ"ב הייינו למאן דסובר דמטעם אין רצוני שיהיה פקדוני ביד אחר דין פושע יש לו ומחייב בתשלומין אבל לפסק הלכה אף דאסור להשאיל שלא מדעת הבעלים אינו נחשב משום זה פושע לענין חיוב תשלומין ושפיר יכולים לומר דמיירי אף בשעבר והשאיל שלא מדעת בעלים וכן מבואר להדיא בחדושי ריטב"א הובא באס"ז בסוגיא דהשוכר פרה כו' וכן מבואר ברא"ש בסוגיא דשומר שמסר לשומר ויע"ש מ"ש בשם האלפסי וכן הוא בפי' המשניות להרמב"ם:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 306:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/306:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/306:2)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 307:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/307:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/307:2)
+(מ"א סקי"ב) דכלל' כייל נ"ב קשה דהל"ל דהא לא קתני איפכא כל שרשאי להחשיך זכאי באמירתו:
 
 
-**ש"ך ד' והיה אם השאילו השוכר להמשכיר.**נ"ב יעוין באס"ז בד"ה ולימא ליה משכיר לשוכר מ"ש שם בשם הרשב"א ור"ן מדבריהם נראה דלדידן דפסקינן כר' יוסי ליכא שום נפקותא בשקלי וטרי' של ר' זירא ורב אחא ורב אשי:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 306:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/306:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/306:3)
+
+
+(שם) קאי אסוף התחום. נ"ב ר"ל כמו דקתני בסעיף זה יכול להחשיך על התחום כדי למהר לילך לשם לשמרם שאפי' היום היה יכול לשומרם. או מחשיך על התחום להביא בהמה דהא היום יכול לקרות לה כדי שתבוא כדלעיל סי' ש"ו ס"ג ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 306:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/306:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/306:4)
+
+
+(שם) גם מ"ש בשם תוס' נ"ב מ"ש בזה דבריו תמוהים:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 306:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/306:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/306:5)
+
+
+(במ"א ס"ק י"ז) דגזרינן שמא. נ"ב כ"כ רי"ו אבל ק' הלא המחבר לא ס"ל להך סברא דהא נותן טעם דשמא יקר' בשטרי הדיוטות ונראה דהמחבר נמי ס"ל הטעם שמא ימחוק אך בשני' לא גזרינן כדאמרינן לעיל סי' רע"ה מש"ה נותן טעם שמא יקר' בשטרי הדיוטות דשייך אפילו בשני':
+
+
+
+## Siman 308
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 308:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:1)
+
+
+(במ"א ס"ק ל"ז) שרי. ונ"ב עמ"ש לקמן סי' תקי"ח:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 308:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:2)
+
+
+(סק"מ) וא"כ בעצים שלנו. נ"ב צ"ע שייחס דעת המ"מ לדעת הש"ע וזה א"א לומר דהא בסימן שי"א סעיף ח' כ' סתם קש שעל המטה מוקצה להסקה מ"מ מנענע בגופו ואם הניח עליו כר או כסת שמנענעו אפילו בידו ומהני יושב וכ"ש מחשבה אפי' סתמ' מוקצה להסקה. ועל המ"מ לק"מ שהוא כתב כן בהבנת הרמב"ם ובספרו לא נזכר מזה שסתם קש מוקצה להסקה ואיכא לומר שעומד להסקה ולשכיבה וכמו כן לא נאסרו אלא מפני מחשבתו שקוצצן להסקה ומפני כך מחשבת שכיבה מוציא' מידי מחשבת הסקה כמו חריות אבל הש"ע שהעתיק לשון הטור א"א לומר כך. ע"כ נראה דהטור ס"ל דבהך דנדבך לא סגי במחשבה שהו' כמו מניח אבן ע"פ חבית כיון דבפ' נוטל מדמה התלמודא זה לזה. וא"ת מ"ש חריות מהך דנדבך. י"ל כמ"ש תוס' פ' כל הכלים ד"ה ואזדי לטעמייהו דנדבך יותר ראוים הם לישיבה מאבנים ע"ש. ואל כוונה זו כוון הש"ע פה ודוק:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 308:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:3)
+
+
+(במ"א ס"ק מ"א) פליגי בהדיא בגמ' דף קכ"ה. נ"ב ואפשר ליישב שכוון לר"י בן שאול שאמר סואר של קורות הוי:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 308:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:4)
+
+
+(שם) הרא"ש מיירי ג"כ. נ"ב וא"כ קשה מי הי"א שכתב רמ"א:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 308:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:5)
+
+
+(שם) אבל מותר לישב עליה' נ"ב ומעתה אין חילוק בון אבנים כבדי' או קטנים א"כ דברי המרדכי צ"ע אבל מ"מ צדקו דברי רמ"א דיש אומרים דדין אבנים כדין חריות שהר"ן והרא"ש דמתירין באבנים לישב עליהם והשתא ליכא לאוקמ' בישיבה שאין מזיזן וק"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 308:6
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:6](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:6)
+
+
+(ס"ק מ"ו) צ"ע ליישבם. נ"ב א"צ ישוב דהך י"א הוא הר"ן בשם ר"י אבל דיעה ראשונה הוא סברת תוספ' ע"ש דף נ' דאוסר אפי' טלטול:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 308:7
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:7](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:7)
+
+
+(ס"ק מ"ז) אפילו לחין שרי. נ"ב דהא הך דכ"כ בלחין איירי ורש"י מוקי לה בבהמה דקה משמע הא גסה אפי' לחין שרי:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 308:8
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:8](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:8)
+
+
+(סקנ"א) ומשמע מזה. צ"ל דאל"כ לא הוקשה מידי דהכא איירי שיש שם פת והא דקאמר לא אמרו וכו' היינו להניח עכשיו ומה שהקשה מפסקיו יש לחלק בין פת שלם ובין פרוסות דלא חשיבי ולא בטיל גביה:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 308:9
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:9](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:9)
+
+
+(ס"ק נ"ו) במין דרכיך. נ"ב וליתא דא"כ אמאי מחלק בש"ע בין בשר לדג ה"ל למפלג בדידיה בשר תפל מותר לטלטלי במין דרכיך אבל בשר בהמה אסור לטלטלו. אלא ש"מ דס"ל לש"ע אפי' בשר בהמה חזי לאומצא. וכן פסק בסי"ד סי' ס"ז כדעת הרא"ש בענין נשברה המפרקת ע"ש. ומס' יראים אין ראיה שהוא ס"ל כפירוש רש"י:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 308:10
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:10](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:10)
+
+
+(ט"ז ס"ק ך') דמ"מ לא מחזקי'. נ"ב וקשה לשיטתו דלרב חסדא דס"ל כרבי יהודה בעינן דמחזיקין לאותו דבר א"כ מ"ט דרב חסדא דמתיר לטלטל בשר תפל. ועיין בספרי דף י"ג ע"ג שישבתי לדברי רי"ף והרמב"ם בטוב טעם ודעת ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 308:11
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:11](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:11)
+
+
+(מ"א ס"ק נ"ט) להוציאו ולהחזירו נ"ב צ"ע משמע אפילו בלא מים ובס"ק ה"א כ' בשם מהרש"ל ומהרי"ו דאיירי כשנתן בו מים וצריך הכלי לפנות עליו א"כ דבריו סותרים זה את זה גם ביש"ש ורי"ו לא נזכר מזה רק שצריך הכלי להוציא הרעי או מי רגלים ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 308:12
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:12](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:12)
+
+
+(ס"ק ס') דבעודו בידו. נ"ב ולי נראה דכי עושין גרף לכתחילה דוקא במוקצה פי' אבל לא בגרף:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 308:13
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:13](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:13)
+
+
+(מ"א ס"ק ס"א) הלא לא אמרו ככר. נ"ב ולי נראה דהיינו טעמא דכשאין בו מים אסור לטלטלו דמאיס הוא ולאו כלי הוא דאפילו לכסות בו מנא אינו ראוי וכ"כ הב"ח משא"כ כשיש בו מים ואיירי במים זכים דראוי לשתית בהמה וכמ"ש הרשב"א. וכיון דאית ביה מים זכים כלי הוא ליתן מים בו לבהמתו ודו"ק:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 308:14
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:14](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/308:14)
+
+
+(ס"ק ס"ו) ואם היה עליו ב"ה אסור. אפי' אין עודן עליו כצ"ל נ"ב ראייתם מהא דלקמן סי' ש"י סק"ז דבהא לא קיי"ל כר"ש דס"ל דלא אמרינן מגו דאיתקצי לב"ה איתקצי לכולי יומא ע"ש בב"י והנה לכאורה אין משם ראיה דשאני הכא דבידו להפריח התרנגולים כמ"ש תוס' בכירה דף ע"ג ד"ה בעודן י"ל דסברא זו אינו אלא דלא הוי מבטל מהיכנו אבל מכל מקום יש איסור מוקצה בעודן עליו בה"ש דאל"כ הבריית' דקתני בעודן עליו בה"ש שאסור לטלטלו אמאן תרמייה אפילו לר"י נמי נימא דלא הוי מוקצה כר"ש כיון דבידו להפריחם:
+
+
+
+## Siman 309
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 309:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/309:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/309:1)
+
+
+(ט"ז ס"ק א') ואם כן תימא נ"ב ואני תמה על תמיהתו הלא ש"ע לפניו עם המפה שפסק בסי' רע"ט בהג"ה סעיף ז' במה שמטלטלין הנר ע"י עכו"ם אין בו חשש איסור והוי כאלו התנה עליו מתחלה ע"כ לא היה בסיס לדבר האסור שאינו בודל ממנה כל בין השמשות לטלטל על ידי עכו"ם ע"ש:
+
+
+
+## Siman 310
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 310:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/310:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/310:1)
+
+
+(במ"א ס"ק ה'.) ומ"ש בהג"א שם היינו דעת אחרת דכ"ע מודו בזה אם יחדה דה"ל כלי כנ"ל. ונ"ב ר"ל לדעת הרי"ף עכ"פ אינו מותר כ"א נצורך גופו ומקומו. אבל לדעת ר"ח דדמי' לסיכי זירי ומזורי אפילו לצורך מקומו אסור:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 310:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/310:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/310:2)
+
+
+(בהג"ה סעיף ז'.) דהכיס בטל אצלו ואם שכח בו מעות כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 310:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/310:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/310:3)
+
+
+(ט"ז ס"ק ה') ותימא הוא מ"ש זה. נ"ב ולי נראה דלא דמי אהדדי וההפרש דבכלי שמלאכתו לאיסו' אם נותן בו ככר או תינוק נראה שמטלטל הכלי עכשיו משום דבר היתר. משא"כ נר שהדליקו בו באותו שבת. נמצא דבין השמשות אין בידו לטלטל בשעה שהוא דולק ע"י ככר דאית ביה שמן ונר שצריך לאותו שעה לנר והוא חשיב טפי מככר מ"ה לא הוי בסיס לדבר האיסור והיתר ומכאן אתה למד דארנקי לא חשבינן ע"י ככר לבסיס לדבר היתר ואיסור דדינרא שבארנקי חשיבי טפי מככר. וה"נ בנר שדולק בין השמשות וכיון דאיתקצאי לבין השמשות איתקצאי לכולי יומא וכ"כ המ"א בסי' רע"ט ע"ש:
 
 
 
 ## Siman 311
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 311:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 311:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/311:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/311:1)
-
-
-**ש"ך א' שהקפדה גדולה כו'.**נ"ב יעוין לעיל סי' עד ובמג"א סי' לב ס"ק ב':
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/311:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/311:1)
 
 
-
-## Siman 313
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 313:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/313:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/313:1)
+(מ"א סקכ"א.) אבל בדף נ' בתוס' משמע. נ"ב לא ידעתי שום משמעות ואם כוונתו דאל"כ לא מקשי תוס' מידי על גירס' הערוך כקושי' מהרש"א י"ל התם אם כל גוף הפרי טמון בארץ מ"מ העלין מגולין והגומא כבר חפר ועומד משא"כ אם כולי טמון אסור לתחוב בכוש וכמו כן מה שמביא ראיה מהירושלמי עיינתי ולא מצאתי שם כ"א כשהעלין מגולין ודו"ק:
 
 
-**ס"ג סמ"ע ב'** דעל השוכר מוטל לטפל בו ג"כ יעוין לעיל סי' ר"ג בש"ך ס"ק א' ובשו"ת מהרי"ט חלק חו"מ סי' פ"ג ובמג"א סי' רמו ס"ק ח' ובט"ז חו"מ סי' קפט ולעיל סי' ר"ס ס"ד:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 311:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/311:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/311:2)
+
+
+(ס"ק כב) לא קאי אלא אמעשר נ"ב וקשה דחדושי רשב"א כת' להדיא דאם נתכוין לזריעה אסו' ולשיטתו תקשה עליו מש"ס ערוך דף מ"ה חיטין שזרעו בקרקע מהו ללקוט ולאכול ועוד קשה דאם במתכוין לזריעה לשביעית ולמעשר חוששין דקתני הטומן משמע דווקא אם נתכוון להטמנה לחוד ולא לזריעה ואם בשבת נוטלין אפילו במתכוון לזריעה. א"כ ה"ל למתני בהדיא ונוטלין בשבת אפילו נתכוון לזריעה כמו שדייק תוס' ד"ה מקצת עליו מגולין ע"ש אולם דברי ב"י שרירין וקיימין דוקא לפת וצנונות אם נתכוון לזריעה אין נוטלין דרגילות הוא שמתוספין מן לחלוחית קרקע וא"כ נתגדלו ע"י כוונ' זריעה משא"כ בחטין עם שנתכוונו לזריעה ודו"ק:
 
 
 
-## Siman 333
+## Siman 314
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 333:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 314:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/333:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/333:1)
-
-
-**רמ"א ס"ג ומה"ט אסור כפועל אפי' מלמדו.**נ"ב זה דעת מהר"ם והוא אזיל לשטתו שסובר דגם בפועל ומלמד לא נמחל השעבוד באומר לו לך מעמדי דדמי בזה לדין עבד עברי וכאשר ביאר באריכות תשובתו המציין לקמן בש"ך ס"ק מ"ז והמעיין בגוף התשובה יראה שדעתו היה שיש עכ"פ גם בפועל קצת קנין הגוף כשעבוד להמלאכה והרי בזה לא פסקינן כוותיה כמבו' מדברי הרמ"א בהג"ה ס"ח ובש"ך שם ולשיטות התוס' בקידושין דף יז ע"א ובב"מ דף י' ע"ח י"ל כיון דפועל יכול לחזור ואינו גופו קנו אין איסור אף כשמשכיר עצמו לזמן ארוך רק דאפשר לומר עוד דבמלמד וסופר דמיקרי דבר האבוד ואינם יכולים לחזור יש לאסור יותר מבפועל וברי"ף משמע להיפך שכ' אסור לפועל אפי' מלמד כו' ויעוין ת' ר"מ שבמרדכי הנ"ל ועל מקצת מדברי הנ"ל העיר כבר הרא"ש שמובא בש"ך ס"ק י"ז:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 333:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/333:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/333:2)
+(בהג"ה סעיף א') שאינה מחזקת. צ"ב וקשה דלפי התי' בתוס' דאיירי במוסתקי לא צריכין לחלק בין כלי גדול לקטן והרמ"א ארכי' אתרי רכשי הנך תרי תירוצי אהדדי. וצ"ל דהרמ"א ס"ל דאפי' לתי' שני דאיירי במוסתקי מצד הסברא מחלקינן בין כלי גדול דה"ל כאוהל אלא שנייד מתי' ראשון מה דמעייל קופינא וכו' ודו"ק:
 
 
-**ש"ך מ"ז אם אומר לו לך משום דגופו קנוי.**נ"ב מדברי תשו' מהר"ם שבתי מיימוני להל' קנין סל"א ובהג"מ ב"מ פ' האומנין מבואר דמהר"ם סבר דילפי' פועל בק"ו מע"ע שגופו קנוי וכו' א"כ ע"כ דעתו שפועל אין גופו קנוי להאדון וצ"ל שדעתו דש"ע כל גופו קנייה להאדון אבל פועל אינו קנוי רק דגופו נשתעבד לעשות המלאכה שקבל עליו לעשות ובעה"ב לענין זה הוי כקנין בגופו ויעוין חידושי ריטב"א לקדושין דף יג:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 314:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:2)
+
+
+(מ"א סק"א) והר"ן פליג נ"ב כוונתו דלפירוש רש"י דהוי מקלקל אינו בנין גמור מותר אך קשה דא"כ תקשי לך לפירש"י הך דמעייל קופנא ונ"ל ג"כ מטעם צורך שבת מש"ה מקלקל מותר לכתחלה:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 314:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:3)
+
+
+(מ"א ס"ק ה') דהתיובתא קאי אשמואל. נ"ב דלא כב"י דמפרש לת"ק דס"ל דלא קאי תיובתא אלא ארב הונא ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 314:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:4)
+
+
+(שם) דעושה פתח לחביות. כ"ב ואיני מבין דבריו דהא אינו עשוי להכניס ולהוציא ואפשר דוגמא קאמר ובחבית גדולה וחייב משום בונה:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 314:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:5)
+
+
+(שם) כדאי' בדף ע"ג. נ"ב אין שם אך ע"ש בתוס' בד"ה טפי שם מצאתי ראיתי וז"ל במידי דלא איכפת ליה לא מודה ר"ש בפסוק רישא ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 314:6
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:6](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:6)
+
+
+(שם ד"ה) מפני שמזיז וכו' צ"ע. נ"ב ויש לתרץ אף על גב דמקלקל פטור אבל אסור אלא דעמודי' ולפת אינו מכוון ומקלקל הוא אבל בטומן צריך לגומא ומכוין לתת הביצה בתוכה שם:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 314:7
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:7](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:7)
+
+
+(שם) במרא וקרדום ע"ש נ"ב וכ"כ תוספות בפסחים דף כ"ה:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 314:8
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:8](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:8)
+
+
+(שם) ד"ה לא צרכא ע"ש. נ"ב וכ"כ תוס' בשבת דף פ"ו ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 314:9
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:9](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:9)
+
+
+(במ"א ס"ק ה) יש להתיר. נ"ב וכ"כ סי' רע"ז ס"ק ז':
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 314:10
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:10](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:10)
+
+
+(ס"ק ו') העשוי כבר אבל אין עושין כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 314:11
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:11](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/314:11)
+
+
+(ט"ז סק"ד) ונ"ל דודאי עיקר נ"ב דבריו תמוהים דהא אכתי קשה גבי מטה אמאי צריך ד' מחיצות הלא צריך לאויר שתחתיה לסנדלין כמו שהבי' הוא בעצמו בשם הרשב"א ונראה דגבי מטה כיון דמחיצות כבר עשויות בחול צריך ד' מחיצות הואיל ודומה לבנין חייב כיון שיש ד' מחיצות ועכשיו עושה אוהל על גביהן וביעא וחבית' אף ע"ג דאין להם אלא ב' מחיצות מ"מ הוא עושה בשבת הגג וב' מחיצות ומתכוון לאויר תחתיה משא"כ אם יש לכ"א ב' מחיצות והמה עשויים כבר מבע"י בזה א"א לגזור אטו בנין גמור דהוי גזירה לגזירה דאף אם עושה בשבת אוהל כזה אינו חייב כיון דבשעת מעשה אינו מתכוון לאויר תחתיה:
 
 
 
-## Siman 348
+## Siman 315
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 348:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 315:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/348:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/348:1)
-
-
-**ש"ך ו' בסה"ד וכ"כ התוס' רי"ד בקידושין.**נ"ב ז"א דהתוס' רי"ד לא כתבו רק לענין מעילה שהשגגה הולכת אחר המזיד דומיא דחייבי חטאת שכל שחייב על המזיד כרת חייב על השוגג חטאת וה"נ מי שחייב על המזיד או לאו או מיתה כו' הוא יתחייב על השוגג קרבן מעילה יעו"ש ושם מבואר להדיא שבזה דעת התוס' רי"ד כדעת התוס' דבשארי מקומות היכא דלא שייך סברא הנ"ל אמרי' דאם השליח שגג יש שלד"ע:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/315:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/315:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 348:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/348:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/348:2)
+(במ"א ס"ק י"א) שלא יבא לשמר אבל כצ"ל. ונ"ב לכאורה האריך בחנ' כי בהרמב"ם לא נזכר עשיית האוהל כי אם שמא יבוא לשמור והש"ע תפס לשון הטור שהוא כפי רש"י ותוס' וכד בכותל מ"מ מותר דיש לחלק באיסורי דרבנן. וצ"ל דאינו בא אלא לפרש הרמב"ם אמאי נייד מטעם אוהל. ע"ז נתן טעם משום דאין אוהל בלא מחיצות ע"פ מ"ש ס"ק כ"א ע"ש אבל הטו' סבר דהכא אחמריהו. אבל מ"מ קשה אין תולין המשמרת ביו"ט כ' הרמב"ם הטעם שלא יעשה כעובדא דחול. אף על פי דלא שייך בי"ט דילמא אתי לשמר. אך זה לישב בדוחק כיון דאביי בדף קל"ז נקיט חומרא דמתני' דמשמרת לא יעשה ואם עשה פטור אבל אסו' והרמב"ם פ"ק דהלכות שבת כ' כל היכ' שאמרו פטור אבל אסור הוא הרחק' למלאכה דאורייתא ולכך הוצרך לו' גבי שבת דילמא אתי לשמר ודוחק ותו קשה לשיט' הרמב"ם מאי פריך בגמרא דף קל"ז לר"א השתא אסופי על אהל עראי אסו' לכתחילה מבעי'. הא הכא לאו אוהל הוא וטעמא דרבנן משום שימור אבל ר"א סבר דמות' לשמר. ועל כל זה נתתי לבי לפר' דעת הרמב"ם דאיירי שלא היה כלי תחת המשמרת ואינו דומה לכירה ומ"מ לא הוי אוהל ע"פ מה שמצאתי בהרשב"א בחידושיו דאין חשיב אוהל אלא כשצריך לחלל תחתיו ע"ש וצ"ל כיון שהיה בדעתו ליתן שם כלי לשמר חשיב אוהל. ולפי"ז בשבת שאסו' לשמר אין דעתו ליתן שם כלי. מ"ה לא הוי אוהל. ואינו אסור אלא משום עובדא דחול שמא עשוי לשמר משא"כ בי"ט לרבנן ולר"א בשבת שנותנין לתלויה א"כ דעתו ליתן כלי תחתיו דהא מות' לשמר בשכבר תלוי לר"א בשבת ולרבנן בי"ט א"כ הוי אוהל עראי והשתא מיושב הכל ודו"ק:
 
 
-**נה"מ ד' כיון שמעל המשלח נפיק לחולין כו'.**נ"ב ז"א דגם בכה"ג דלא נפיק לחולין ליכא חיוב מעילה על השליח:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 315:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/315:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/315:2)
+
+
+(בט"ז ס"ק י"א) אבל הנלע"ד עיקר דלא אסרו חכמים וכו'. נ"ב אישתמיטתיה גמרא ערוכה בשבת דף מ"ח התם לא קפיד עליה ופרש"י אם שרוי במים שהרי לכך עשוי. גם שם בפרש"י מ"ש מפרוונקא בגד העשוי לפרוס על הגיגית שפורסין אותו בשבת ע"כ להלכה שאין שייך אוהל בכיסוי כלים:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 315:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/315:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/315:3)
+
+
+(מ"א ס"ק כ"א.) ומ"מ נ"ל דמות' לזורקן במים וכ"מ בגמרא נ"ב רצונו מדאמר רבא שדיא לקנא דמיא וחלילה לנו מעשות כדבר הזה דמ"ש אם הורג פרעוש בידים או הורגן ע"י מים ורבא דשדי לקנא דמיא בחול איירי לשיטת הרי"ף כמו רבה מקטע להו דאיירי בחול וצ"ע:
 
 
 
-## Siman 350
+## Siman 317
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 350:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 317:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/350:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/350:1)
-
-
-**ש"ך א' ועוד דהיכן מצינו לרבא כו'.**נ"ב יעו' ב"מ דף יא ע"ב אמר רבא כו' אלא טוה"נ אינה ממון לקנו' ממנו בחליפין:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/317:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/317:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 350:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/350:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/350:2)
+(ט"ז ס"ק ב'.) קשה דא"כ הוי בכלל פא"א. נ"ב וכן יש להקשות על התרתן בשבת ולק"מ דאי' לן למימר דרבנן קשרו מנעליה' בשבת ע"י עניבה עד מוצאי שבת. ועל התרתן ס"ל לבעל התרומות דאין חיוב חטאת על התרת קשר כ"א כשמתי' ע"מ לקשור כמעשה משכן וכמו שפסק הרא"ש וכיון דאינו אלא איסורא דרבנן במקו' צערא לא גזרו כמ"ש הרמ"א סעיף א' אבל רש"י נייד מס' התרומות לפרושו בפ' כלל גדול דס"ל דמתיר חייב אפי' שלא ע"מ לקשור. עיין בתוספות דף ע"ג ד"ס הקושר וכו' ע"ש:
 
 
-**נה"מ א' בד"ה ועוד נראה דחשוב שינוי לקנות בכך.**נ"ב יעוין סי' ש"ס ס"ו לשון הרמ"א בשם הטור ואין נקרא שינוי אא"כ נשתנה שם הגזילה מכח השינוי וכן הוא דעת התוס' ר"פ הגוזל ודע דמדברי הרמ"ה שמובא באס"ז דף צ"ו מבואר דבשינוי מעשה גדול לא צריכין שיהי' עמו שינוי השם:
+
+## Siman 318
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 318:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/318:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/318:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 350:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/350:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/350:3)
+(בהג"ה סעיף א'.) או שעשה. נ"ב בטור כ' כן אליבא דר" מ דלא תימא דלא שרי ר"מ בשוגג בו ביום אלא במבשל דראוי לכוס. כ"ז לר"מ אבל לר"י קשה מהיכי תיתי לחלק בין מבשל לשאר מלאכות א"כ צ"ע על הרמ"א דהוי משנה שאינה צריכה:
 
 
-**נה"מ הנ"ל והיזק ניכר אי שינוי.**נ"ב אי נקיבת הושט מקרי הזיק ניכר אף לדידן דסברי מעשה שבת מותר ליהוי שינוי דהא אין ביד הבעלי' לגמור השחיטה בשבת ויש שהיי' עד מוצאי שבת:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 318:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/318:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/318:2)
+
+
+(מ"א ס"ק י) ול"נ דהרא"ש כתב אליב' דר"י נ"ב מי שיעיין היטב להבין קושית הב"ח לא יתכן תי' של מ"א דהא מסיים דהלכה כרבא קאי להחזיק קושי' ראשונה לאסור הטמנת ביצה אפילו מבע"י ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 318:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/318:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/318:3)
+
+
+(מ"א ס"ק לו.) ואפי' לר"י דמחייב ב"ב וביומא דף לד משמע דחייב לר"י ע"ש וצ"ע:
+
+
+
+## Siman 319
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 319:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/319:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/319:1)
+
+
+(ט"ז ס"ק א) ואגב אזכיר מה שקשה לי. נ"ב ולי לק"מ כיון דאם בירר ביד לאוצר חייב חטאת א"כ בו ביום ודאי ג"כ חייב חטאת כדפריך ר"ח לעולא וכי מותר לאפות בו ביום וכי מותר לבשל בו ביום ולפירש"י הא דמשני הא בקינון ותמחוי הא בנפה וכברה והיינו הך ברייתא פשיטא דקשה וכי מותר לאפות ודו"ק:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 319:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/319:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/319:2)
+
+
+(ש"ע סעיף ח') אסור ליתן בה שמרים. נ"ב קשה דבש"ס מסיק אם שימר חייב חטאת וצ"ע:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 319:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/319:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/319:3)
+
+
+(ט"ז סקי"א) דגם בסודר יש בו משום אוהל נ"ב ול"נ דבסודר לא שייך עשיית אוהל מדאמר רב שימי בשבת קל"ט ובלבד שלא יעשה גומא ולא קאמר ובלבד שלא יכסה כל הכלי כמו פרוונקא אפומא דכובא ש"מ דלא שייך אוהל בסודר על הכלי ופרוונק' שאני דרחב ביותר כמ"ש תוס'. א"נ כמ"ש הראב"ד והרשב"א דמחזי כמשמרת מ"ה צריך שינוי שלא יעשה גומא כעובדא דחול אבל משום איסור אוהל לא קפדינן בסודר. וכפיפה מצרית דקאמר ובלבד שלא יגביה מן הקרקע טפח היינו משום שינוי ולא מטעם אוהל וכמ"ש בש"ע סעיף יב. וכ"מ בהרא"ש בפ' המביא סי' יא דאוהל בלא מחיצות לא הוי אוהל וא"כ קשה מפרוונקא ונ"ל דשאני פרוונקא שהוא רחב ביותר וליכא למימר כיון דיש מחיצות לכובא הוי אוהל דא"כ תקשה לך אמאי מתיר להחזיר קדירה ע"ג כירה פ' כירה סי' ד' אצ"ל כיון דמחיצות מע"ש שרי ע"כ להלכה דלא שייך אוהל בכיסוי כלים:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 319:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/319:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/319:4)
+
+
+(שם מ"א ס"ק א') יהיו מחולקים במציאוח. נ"ב פי' דהתרצן ס"ל דשל בית מנשיא לאו דוקא דאינשי טובא נמי הוי סחטי ליה בחול אלא דנקט חד מינייהו:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 319:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/319:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/319:5)
+
+
+(שם) ולכן בשאר פירו' נ"ב ר"ל ומעתה יש לקיים דברי ב"י ואם נודע להו שבשום מקום סוחטין וכו' וזהו שסיים וא"כ הני אגסים וכו' אבל הרמ"א צ"ל דס"ל דהמקשן והתרצן מחולקים ופסק כחכמים דדוקא אותו מקום:
+
+
+
+## Siman 320
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 320:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/320:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/320:1)
+
+
+(מ"א ס"ק כ') הרא"ש פי"ד דשבת סי' ט' כצ"ל. ונ"ב עיין שם בספרי מה שהשגתי על המ"א וישבתי דברי הרא"ש בטוב טעם ע"ש:
+
+
+
+## Siman 321
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 321:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/321:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/321:1)
+
+
+(מ"א ס"ק י'.) לא שייך בו טחינה. נ"ב איכא למימר הא דהתירו תוס' לטחון אוכלין היינו משום דאין צריך טחינה:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 321:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/321:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/321:2)
+
+
+(שם) ותו דיש ליגע. נ"ב הרמ"א ס"ל דהשתא חזר בעל ת"ה מסברא קמייתא אלא דבכל מקום אין טחינה באוכלין ואינו אסור אלא מטע' שיווי אוכלין בקשי' או משום אוכלים ברכים וע"ז השיג הרמ"א בקשין:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 321:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/321:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/321:3)
+
+
+(מ"א סקי"ז) מעט מעט אסור נ"ב לאו דוקא אפי' אם הוא כגרוגרת חייב ומ"מ לא גזרי' במעט מעט בקלוי כיון דמשני:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 321:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/321:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/321:4)
+
+
+(שם סקכ"א) ואם נתן המשקה נ"ב דלא כט"ז ס"ק י"ב:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 321:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/321:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/321:5)
+
+
+(ש"ע סעיף י"ד) פירוש נתינת מים וכו' נמחק הפי'. ונ"ב טעות הוא דהא לקמן סי' כ"ד תני אין גובלין מורסן ונתינת מים מותר אלא הכא קרי גיבול מה שמתערב ולש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 321:6
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/321:6](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/321:6)
+
+
+(ט"ז סקי"ב.) פ"ק דשבת דף י"ח תניא וכו' דהא שם בפרק מי שהחשיך אמרו כצ"ל ע"ל סי' שכ"ד סק"ד מ"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 321:7
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/321:7](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/321:7)
+
+
+(מ"א סקכ"ד) ולכן כ' הרמ"א נ"ב ובזה תי' כל מה שהקשה הט"ז סקי"ג. ודברי מ"א מוכרחי' ונכונים למעיינים:
+
+
+
+## Siman 322
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 322:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/322:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/322:1)
+
+
+(מ"א סק"ז) ואפי' להשוותם אסור כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 322:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/322:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/322:2)
+
+
+(מ"א ס"ק ט') בכל ענין אסור נ"ב אפילו ליכא למיעבד מאתמול ודבר מצוה אסור דהא איכא לחם הפנים בשבת אפ"ה אסור בשבת מדקתני על החלשים בי"ט אבל בשבת אסור ועוד דאיתא בסוכה דף כ"ח הילך חמץ והילך מצה בשבת בתוך החג משמע בלי גורל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 322:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/322:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/322:3)
+
+
+(שם) דהא הרבה פוסקים. נ"ב ולא ידעתי למה לא מביא ראיה אכל שבתות השנה:
+
+
+
+## Siman 323
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 323:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/323:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/323:1)
+
+
+(ט"ז סק"ב) וא"כ תימא רבה על רמ"א. נ"ב ואני אבוא אחריו למלאות דבריו דאי כדברי הרמ"א מאי הא קשיא להו לתו' פירש"י פשיטא דאסור ואמאי פליג רשב"א הא תנינן לעיל במתני' אומר אדם לחבירו מלא לי כלי זה אבל לא יזכירו לו שם מדה התם איירי בשאין מדתו ידוע וכאן מדתו ידוע ומש"ה פליג הרשב"א וכמו שהביא המ"א חילוק זה בשם ד"מ וע"ק אמאי צריך תוס' להגיה בת"ק סכום מנין ה"ל להגיה גי' רש"י סכום מדה ודוקא סכום מדה אסור אבל שם מדה כיון דמקחו ידוע מותר להזכיר. אלא ש"מ דראב"י לא מחלק בכך אלא לענין שם דמים ולא בשם מדה. עם כל זאת ראוי להחמיר שלא להזכיר בשבת וי"ט שם מדה אלא מלא לי כלי זה אבל מה שהשיג הט"ז בזה דה"ל לתוס' להניח גי' רש"י שם מדה וכפי סבר' ראב"י אין בו השגה כלל דהא לשיטתו כפי הגהת מהד"מ איכא למימר דלא ס"ל תוס' הך סברת ראב"י אפי' לעניו שם דמים אבל מאן דאית ליה הך סברא אית לן למימר נמי לענין מדה אבל לשיטת מהרש"א ס"ל לתוס' סברת ראב"ד מוכח שפיר דלא ס"ל לתוספות הך דינא דהרמ"א ודוק:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 323:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/323:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/323:2)
+
+
+(ט"ז סק"ה) תמהתי ע"ז דהא. נ"ב ולק"מ די"ט ושבת חד גזיר' היא כמ"ש תוס' ד"ה י"ט וכו' ביצה דף י"ח מאי אית לך למימר דלא נגזור בור בחצירו אטו בור בר"ה ע"ז מייתי הרא"ש ראיה אלימתא הלא כמו כן מצינו בלולב ושופר ולא נאמר דבשבת חייב בתקיעת שופר כשיש לו שופר בביתו או לולב אע"כ דגזרי' אטו ר"ה:
+
+
+
+## Siman 324
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 324:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/324:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/324:1)
+
+
+(ט"ז ס"ק ד) ודברי רמ"א הוא קשה מאוד כו' נ"ב ול"נ דהת"ה נמי פסק כר"י אלא בשיווי אוכל כי האי לחתוך דק דק דהוא טרחא יתירה בהא מלתא ר"י מודה דאסור וא"ת א"כ מאי פריך בשבת דף קנ"ה לר"ה תנן אין מרסקין וכו' אלמא לא טרחינן באוכלין אימא בכה"ג מודה ר"ה כיון דהוי טירחא יתיר' לאסור לטרוח באוכלי י"ל דמותיב ליה ממתני' מדסיפא דמתני' דאוסר מטעם מטריח באוכלין ש"מ דטעמא דרישא נמי משום מטרח באוכלין וזה כוונת רש"י ד"ה אין מרסקין סיפא דמתני' היא וחד טעמא וכן משמע בס' מגיני שלמה לישב קושית תוס' על פירש"י ד"ה ר"י' בטעם זה ע"ש וזה שהגיה רמ"א בסי' שכ"א ושכ"ד שחושש לסברת ת"ה כיון דהוי טרח' יתירא ודלא כט"ז שכתב שדברי רמ"א תימה וחסרון כי דבריו ישרים ועתיקין:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 324:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/324:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/324:2)
+
+
+(מ"א ס"ק ד'.) נאכלין ע"י הדחה. נ"ב וקשה לדבריו א"כ הני סופלי לחייותא אמאי לא שרינן לרככן או לשוחקן כי הלא הם ראוים ע"י הדחק:
+
+
+
+## Siman 325
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 325:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/325:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/325:1)
+
+
+(מ"א ס"ק כד.) וראייתו מהרא"ש נ"ב. ונראה דע"כ ר"ת מתרץ הקושיא מנר דאין הנידון דומה לראיה דהכא כיון דמטפס ויורד יכול לשתות מים מאותו בור ששאב הנכרי בשבילו משא"כ שנא' כיון דיכול לראות בנר אחד מותר להשתמש לאור נר זה דבכה"ג ר"ת נמי מודה דאסור ומעתה נסתלקה ראיית הע"ש:
+
+
+
+## Siman 328
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 328:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/328:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/328:1)
+
+
+(מג"א ס"ק ט'.) וגם בתשו' עד סתם יינם מסובב. ונ"ב מה שמסובב כאן הוא ט"ס כי לא נזכר כלל מזה בתשובה. ומ"ש סי' קכ"ה ט"ס וצ"ל קנ"ה כי שם משמע שאסור וע"ז מתרץ דאפשר הכא בלא ניסוך כמ"ש הב"י:
+
+
+
+## Siman 330
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 330:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/330:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/330:1)
+
+
+(מ"א ס"ק ט'.) אין מחללין אבל על פי חברותיה שאומרים צריכה כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 330:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/330:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/330:2)
+
+
+(מ"א ס"ק י"ז.) אמפיס מורסה אבל לתוך הקדירה או לתוך הכלי אסו' כצ"ל:
+
+
+
+## Siman 331
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 331:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/331:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/331:1)
+
+
+(מ"א ס"ק ה'.) כוונתו דקיי"לן. נ"ב וצ"ע דאם כוונתו כפירושו אין שייך זה נתינת טעם דמאחר שטלטל בהיתר אף כי טלטל באיסור בעוד המוקצה בידו מטלטלו לאיזו מקום שירצה ע"כ נראה דה"פ דמאחר שטלטול הכלי בהיתר לצורך מצות מילה שדוחה שבת מחזירו כדתנן בעירובין דף מ"ה כל היוצאין להציל נתנו להם רשות לחלל שבת חוזרין למקומן הראשון והא דאמרינן התם שהיו מניחין כלי זיינן בבית הסמוך לחומה היינו טעמא דלפעמים יש רה"ר וחייב חטאת. משא"כ באיסור מוקצה כל עת שיש בידו מותר להחזירו לאיזה מקום שירצה אולם אם הניח פעם א' בבה"כ במקום משומר אז אין רשאי לטלטלו וכן הסכים רמ"א בי"ד סימן רס"ו וט"ז וש"ך ומהרש"ל בתשו' ובפ' אין צדין סימן ט"ז וכן עמא דבר:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 331:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/331:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/331:2)
+
+
+(שם) בשם הרמב"ן. נ"ב ע"ש במ"א יען ראיתי שהביא ב"י שם בשם הרמב"ן טעם שלא יגנבו גבי כלי צרכי קבורה מהאי טעם איזמל ג"כ מותר:
+
+
+
+## Siman 332
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 332:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/332:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/332:1)
+
+
+(ט"ז ס"ק א') ותמה ב"י עליו. נ"ב ונראה דטעם טור כיון דאיכא הפסד ממון אזלי' בספיקו לקולא:
+
+
+
+## Siman 334
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 334:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/334:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/334:1)
+
+
+(מ"א ס"ק כ"ז) גוף הישראל נהנה ממנו נ"ב וכ"נ דאם ליקט והאכיל לבהמת ישראל דשרי כיון דאינו גופו נהנה רק הבהמה ע"ש וצ"ע דא"כ קשה מהך בבא דמילא מים להשקות בהמתו וכו' אם בשביל ישראל אם אין הגוף נהנה ממנו ע"כ נראה דהטעם דהנכרי יודע שלא יפסיד ועוש' להנאת עצמו כדפירש"י דף ק' ע"א ד"ה נכרי משא"כ בנר או ששאב מים בשביל ישראל אין מגיע לו הנאה מזה כמו בעשבים או כבית דליקה מש"ה אסור:
+
+
+
+## Siman 336
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 336:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/336:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/336:1)
+
+
+(שם מ"א סק"ב) תרכ"ח ס"ג דמשמע נ"ב נעלם ממנו דברי תוספת בשבת דף קנ"ד ע"ש:
+
+
+
+## Siman 338
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 338:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/338:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/338:1)
+
+
+(מ"א ס"ק י"א) ויש"ש פסק נ"ב ולא נראה דהא מוכח להדיא דאפילו בשבת מכסין פירות וכדי יין משום הפסד ממון דהא לר"י מתני' איירי בפירות ראויין וגם לעולא מיירי מתני' נמי בפירות ראויין דהא קאמר ואפילו באוירא דליבנא. וברייתא קתני פורסין מחצלת ע"ג לבנים בשבת אף על גב דאוקי תלמודא דאייתיר מבנינא דחזי למזגא עלייהו מ"מ לא עדיפא מפירות הראויין ול"ג כדי יין ויותר מזה קתני בברייתא לעיל דף ג' אחד ביצה שנולדה בשבת וכו' אבל כופה עליה כלי מפני הפסד ממון וה"ה דמכסין אפילו פירות טבלים ואף דמוקי ר"י בצריך למקומן אבל לעולא לא מוקמינן בצריך למקומו כמו שפרש"י שם ע"כ אין לזוז מפסק הש"ע:
+
+
+
+## Siman 339
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 339:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/339:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/339:1)
+
+
+(מ"א ס"ק ו') משום מקח וממכר. נ"ב עיין לעיל סימן ש"ו סקי"א:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 339:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/339:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/339:2)
+
+
+(ס"ק ז') דינו כמבשל בשבת. נ"ב צ"ע דבפ"ג מהל' שבת שם לא נשמע דאפילו במזיד אסור לאחרים בשבת אף כי למ"ש:
+
+
+
+## Siman 340
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 340:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/340:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/340:1)
+
+
+(מ"א בהתחלה) בשם הריב"ש ונ"ל דתאמר כצ"ל ונ"ב ר"ל לדעת הריב"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 340:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/340:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/340:2)
+
+
+(שם) סי' קצ"ז אך צ"ע אם יש להתיר בניקור ועבי"ד ססי' ש"ן דא"א ליטול יפה בשינים או בידים גם בכלי וכו' עד עכ"ל. וכאן שייך לכן מוטב וכו' ועסי' רע"ח כצ"ל:
+
+
+
+## Siman 342
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 342:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/342:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/342:1)
+
+
+(מ"א סק"א) צ"ע אם במ"ש ב"ה נ"ב ולי נראה מדקתני במתני' ספק חשיכה ספק אינה חשיכה. הכפל אתי להורות ב"ה של מוצאי שבת:
+
+
+
+## Siman 343
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 343:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/343:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/343:1)
+
+
+(מ"א ס"ק ב') וצ"ע דבלא"ה מותר דטהרה בלועה אינה מטמאה כצ"ל ונ"ב וצ"ע אמאי לא הקשה ממשנה ב' פ"ג דמס' פרה שמביאין נשים מעוברת מאי מהני דילמא נכנסו לאוהל מת אלא דטהרה בלועה לא מטמאה אך האמת יורה דרכו דהרוקח איירי באשה שקרבו ימיה ללדת ורוצה ליל' שם. אפ"ה מוותר מטעם ס"ס וזה לא הוי טהרה בלועה:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 343:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/343:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/343:2)
+
+
+(ס"ק ג') דאם היין חזק שאינו נפסד עי"כ כצ"ל:
+
+
+
+## Siman 345
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 345:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/345:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/345:1)
+
+
+(מ"א ס"ק ב') היינו לפי הס"ד. נ"ב זה אינו דלפי האמת ג"כ קשה אמאי קאמר ר' חייא זרק למעלה מעשרה והלכה ונחה בחור כל שהוא גבוה אפילו למטה מעשרה נמי אלא ש"מ שלמטה מעשרה לא הוי חורי רה"י וכ"כ תו' דצ"ח ד"ה ומשתמש דבחורי כותל משתמש עד עשרה התחתונים ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 345:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/345:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/345:2)
+
+
+(ש"ע סעיף ט"ז) גג הבולט נ"ב עיין במ"א סי' שע"ד ס"ק ח':
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 345:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/345:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/345:3)
+
+
+(מ"א ס"ק י"ג) ג"ט עכ"ל תוס' ורא"ש משמע כצ"ל:
+
+
+
+## Siman 347
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 347:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/347:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/347:1)
+
+
+(מ"א ס"ק ה') ואם נטל פירות. נ"ב עדיפא מיניה ה"ל לכתוב אפילו שמן ע"ג יין פטור וגם אם נטל פרי מכלי הצף על פני המים דהא קי"ל כרבנן:
 
 
 
 ## Siman 351
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 351:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 351:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/351:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/351:1)
-
-
-**נה"מ סק"א אמר ר"ש בן יהודה דשינוי אינה קונה.**נ"ב משום ר' שמעון יעו"ש דמסקנת רבא דילמא לא קאמר רשב"י אלא בצבע הואיל ויכול להעבירו ותו לא מצינו להקשות למ"ד מעשה שבת דרבנן מ"ט דר"ש דדלמא איהו סובר כרבא דלר"ש מועיל שינוי גמור וגם לאביי לרבנן אליבא דר"ש שינוי קונה וחכמים אליבא דר"ש וליישב קושי' המחבר אפשר דלא הוי היזק ניכר משום התחלו' השחיטה דכיון שעדיין לא הוכשרה הבהמה עי"ז אינו בכלל איסור משום מעשה שבת והגמר יכול להיות ע"י חש"ו שאין במעשיהם שם חילול שבת ועדיף ממעשה שבת בשוגג שמותר אף לריה"ג:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/351:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/351:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 351:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/351:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/351:2)
+(מ"א ס"ק ה') הכא שאני כיון. נ"ב כל זה ניחא לפרש"י בפ' כל הגגות כיון שהגג בולט חוץ למחיצה לר"ה ואינו מנכר מחיצות הוי כגג כרמלית. אבל לפי' תוס' דף פ"ט ד"ה במחיצות אף שאינו מחיצות ניכרת הגג בפני עצמו הוי רה"י רק דחשבינן כרמלית דנפרץ במלואו לכרמלית לאותה בליטה הבולטת לר"ה ע"ש ש"מ דלא חשבינן הבליט' לאחורי רה"י אף שהגג מתוח עליה. ולפי' תו' צ"ל דהכא בצינור איירי כשהחלון פתוח עליה וא"כ צ"ע הלא מ"א דלקמן סימן שע"ד ס"ק ה' הסכים עם פי' תוספות ע"ש וצ"ע:
 
 
-**ש"ך א' צ"ע מנ"ל הא.**נ"ב יעוין בדו"פ שכ' כן בדעת רבינו ישעיה אבל בדברי הרמב"ן במלחמות מבואר דגם בגנב בשבת כשאבדו אח"כ שכבר נגמר החילול שבת חייב לשלם ויעוין בחדושי הר"ן:
+
+## Siman 352
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 352:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/352:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/352:1)
+
+
+(ט"ז ס"ק ב'.) היה לו לטור וש"ע. נ"ב נעלם ממנו מ"ש הריטב"א בעירובין דף צ"ח וז"ל קא מטלטל מר"ה לרה"י דרך רה"י. יש לפי' ר"ה ממש כיון דמסגי ביה רבים. אי נמי בקרן זויות הסמוכה לר"ה דהוי כרמלית וקמטלטל מרה"י לרה"י דרך כרמלית וקשה אפילו במופלגת ל"ל גבוה י' דהא כיון דאגודו בידו כי מייתי לה אפילו שבות ליכא כדאיתא בסוף פרקין עכ"ל כוונתו למאי דמשני אביי לקמן בדף ק"ג דכיון דאגודו בידו אפילו שבות ליכא היינו בכרמלית וכפי' הסוגיא לא מחלק אביי בין כתבי קודש לשאר חפצים ולזה קושייתו להך פי' דהך מקום ד' הוי ככרמלית ואפי' לפי' ראשון דהוי ר"ה ממש נמי מוכח לאביי דאפילו שבות ליכא אפילו בשאר חפצים דאלת"ה עדיין תקשי לאביי דסבר דלא התירו שבות גבי כתבי קודש אמאי קתני בקורא על הגג ותוך עשרה לר"ה מותר לגליל הא קא מוציא מאויר ר"ה לרה"י אלא ש"מ כיון דאגודו בידו אפי' שבות ליכא העולה דהריטב"א ס"ל מאויר ר"ה לרה"י כשאגודו בידו אפילו שבות ליכא אפילו בשאר חפצים ועתה הוכיח שכן דעת הרא"ש והטור דלא כתבו דהחלון גבי בור שהוא למעלה מי' והיינו טעמא דאפילו כי מייתי דרך אויר ר"ה לרה"י באשר שאגדו בידו אפילו שבות ליכא דאלת"ה שהמתני' ע"כ איירי דדוקא בחלון גבוה עשר' קשה הא דהוכיח הרא"ש פ' עושין פסין סימן ב' דאשפה רחוק ד' דומיא דרישא הא ע"כ חלון דאשפה אינו גובה י' דאי גובה י' מאי פריך הכא שמא תנטל האשפה מאי בכך הא זורק מרה"י לרה"י דרך מקום פטור ולא אתי לידי חיוב חטאת. ש"מ בגובה עשרה רישא וסיפא לא איירי כהדדי וא"כ ברחוק ד' אמות נמי לא אמרינן דומיא אלא ש"מ דחלון ע"ג בור אפילו אין גבוה עשרה דלא כמ"א ס"ק ד' שהאריך להוכיח דאויר ר"ה לרה"י אפילו אגודו בידו אסור ועיין במה שאכתוב בסמוך:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 352:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/352:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/352:2)
+
+
+(מ"א ס"ק ד') וכ"מ בהג"ה ס"א ומ"ש הב"ח כצ"ל. ונ"ב מדאמר בהג"ה אפילו לא נפל משמע הא באויר שרי:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 352:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/352:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/352:3)
+
+
+(שם) דאל"כ א"א למלאות. נ"ב אין מוכרע דאיכא לאוקמי ששואב ע"י גלגל למעלה ותופס בידו שניה להביא אצלו וראיתי בחי' רשב"א בשבת דף ה' שכ' להדיא דאפילו בשאר חפצים בכרמלית כשאגודו בידו אפי' שבות ליכא אפי' כשר"ה עוברת לפניה א"כ מ"ש ה"ה פט"ו מהל' שבת וכ"כ הרשב"א קאי אמ"ש בתחלה דמחלק בין ד"א לפחות מד' כמ"ש הרמב"ם ע"ש. והב"י והמ"א לא ראו דברי הרשב"א גלל כן לא נשאו להקל נגדם יען לפי מה שביארתי באריכות שתוס' והרשב"א והרא"ש וריטב"א טור והגהות אשרי כולם ס"ל אפילו דרך אויר ר"ה כשאגידו בידו אפילו שבות ליכא בשאר חפצים. הרי ה"ה יחיד בדבר א"כ מה שפסק הרמ"א דדוקא בכתבי קודש אבל בשאר חפצים אפילו לא נפל אלא בכרמלית אסור דין זה ליתא דהא הוי גזירה לגזירה:
 
 
 
 ## Siman 353
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 353:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 353:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/353:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/353:1)
-
-
-**סמ"ע ג' בטור מסיק וכו' בזה.**נ"ב והרבינו ירוחם במשרים נתיב ל"א כתב להדיא דביאוש לחודא קונה הגזלן מדרבנן. ויעוין מ"ש בחלק לאדם נתיב כ"א ח"א דף קמ"ז:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/353:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/353:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 353:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/353:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/353:2)
+(מ"א ס"ק א') צ"ע הא אין יכולין נ"ב ולק"מ דאיירי שהיה כמין גשר בחד צד מבית זה לבית זה שיכולין לטלטל מזה לזה:
 
 
-**ש"ך ד' אא"כ שידוע שנתייאש קודם לכן.**נ"ב יעוין אה"ע סי' כח בחמ"ח ס"ק א' ובאס"ז לב"מ דף כב ע"ב בד"ה וז"ל הראב"ד ודע דראיות הש"ך מדברי הגמרא אלא גנב מי קא חזי ליה דמייאש יש לדחות די"ל דלעולם מהני אף אי קדם שינוי רשות ליאוש ומ"מ א"ש קושיות הגמרא אלא גנב כו' דהא בברייתא סתמא קתני נטל מזה ונתן לזה מה שנתן נתן ואי נודע לבעליו רק אמר שבא כבר ליד המקבל מהגנב או נודע לו שגנבתו בא ליד איש ההוא אינו מייאש כלל ואף דסתם גניבה הוי יאוש ז"א אלא אם אינו יודע מי גנב ואין ברשותו משא"כ הכא שיכול להעמיד בדין את המקבל ומאי פסקא לומר דמיירי שנודע לו תחלה שגנב ממנו ואח"כ נודע לו שגנבתו ביד אחר:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 353:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/353:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/353:2)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 353:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/353:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/353:3)
-
-
-**נה"מ ב' כשנתוודע אח"כ להנגזל.**נ"ב צ"ע די"ל דאף בסתם גניבה הוי יאוש בעלים ממילא נודע לבעלים שגנב אלא אחר שנתן הגנב הגניבה לאחר וכשנודע להבעלים שגניבתו הוא ביד אחר מה"ת יהיו בחזקת יאוש אם יש לו עדים שהחפץ הוא שלו בידו להוציאו מיד זה שהגניבה תחת ידו ומקשה הגמ' שפיר:
+(שם) א"כ אפילו למטה מי' הוי רה"י דהוי חורי רה"י כמו שכ' סימן שמ"ה ס"ד ואי מיירי כצ"ל. ונ"ב ועיין לעיל סימן שמ"ה מה שהקשתי ואם כן אין מקום לקושייתו הכא דכיון דהרס היסוד נפל הבנין ע"ש:
 
 
 
-## Siman 354
+## Siman 355
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 354:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 355:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/354:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/354:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/355:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/355:1)
 
 
-**סמ"ע ז' דידוע שנאבד שלא בפשיעה.**נ"ב יעוין באחרונים ובאס"ז לב"ק דף מ"ה בד"ה וז"ל הראב"ד ובד"ה וריב"א פי' כו' יעו"ש שנראה מדברי ריב"א דגם גזלן חייב מטעם שהיה לו להציל וברא"ש פרק מרובה גבי איתבר ממילא מפורש להיפך מדברי הסמ"ע ויעוין ביש"ש ב"ק פ"ד סי' ל' ובאס"ז לב"מ ד' מ"ג בד"ה הא דאמר איתבר כו':
+(מ"א ס"ק ט') דכשנפסקו בשבת מותרין צ"ע. נ"ב ולק"מ דאין זה אלא בספינות קטנות אבל בספינות גדולות אין דרכן לנוד גם שהמה גבוהות עשרה שמטלטלין דרך מקום פטור ומדלא מפליג הברייתא בין ספינות גדולות לקטנות ש"מ דנפסק בחול מש"ה לא אמרינן כיון שהותרה הותרה:
+
+
+
+## Siman 357
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 357:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/357:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/357:1)
+
+
+(מ"א ס"ק ט') וא"ת הרי בי"ד נ"ב ולק"מ דציר עב הוא משא"כ מיא דקלישו ראויים לבלוע. אבל אי קשיא הא קשיא לי מה שפסק הרמ"א סעיף מ"ו שם בשם רוקח דרצפת אבנים לא מבלעי. ויש לחלק בין רצפת אבנים חלקים קטנים כמו שמרוצף רחובות וחצירות ויש הרבה עפר בין אבן לאבן לבלוע ובין רצפת אבנים רחבים כמו שמרוצף חדרים והעליות ועכ"ז מתורץ ג"כ קושית המ"א:
 
 
 
 ## Siman 358
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 358:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 358:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/358:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/358:1)
-
-
-**(ש"ך א') ואלו היה יודע שהוא אצלי כו'.**נ"ב צ"ע הא לרבא מחזיקנין היאוש שלא מדעת מעת שנאבד קודם שהגיע ליד המוצא ועיקר דינו של הש"ך ז"ל יש לו מקום לפי סברת הר"ן המובא באס"ז שם בסוגיא דאלו מציאות דף כ"ב בד"ה אמימר ורב אשי אכיל כו' הקשה הרמב"ן כו' שמביא שם הרשב"א תי' דדמי למאי דאמרי' בתוס' דפ' בתרא דב"ק הבן שהיה אוכל משל אביו וכל עבד שאוכל משלו רבו קונה ונותן פרוסה לבנו ולעבדו של אוהבו ואינו חושש משום גזילה משל בעה"ב שכך נהגו ומשום האי טעמא נמי אמרי' בהגוזל בתרא שהגבאי צדקה מקבלים צדקה מן הנשים בדרך מועט עכ"ל הר"ן:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/358:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/358:1)
 
 
-
-## Siman 359
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 359:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/359:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/359:1)
-
-
-**(ש"ך ד') ודוקא שידוע שזכות הוא לו.**נ"ב יעויין במג"א סי' קנ"ג ס"ק ט"ז:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 359:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/359:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/359:2)
-
-
-**(ש"ך הנ"ל) בדבר העומד למכור כו'.**נ"ב יעוין פסחים י"ב מעשה באדם א' וברש"י ד"ה המתן ובד"ה חמישית:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 359:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/359:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/359:3)
-
-
-**(סמ"ע ב') הוא איסור דאורייתא כמו שאסור כו' .**נ"ב יעוין בפנ"י לקידושין דף מ"ו ד"ה והא מלוה הוא שכתוב בזה"ל ואפשר דאפי' גזל פחות מש"פ עכשיו וחזר וגזל בפחות מש"פ נמי לא ניתן להשבון דקמא קמא מחיל ליה כו' יעו"ש א"כ א"ל דבגזל לא שייך הטעם דחזי לאצטרופי ובלא"ה צריך עיון דמדברי הר"ן לאלפסי בכתובות פ"ד ע"ד הגמ' רמ"ו בעי רב חמא שוכרן בפחות מש"פ מהו נראה דליכא איסור דאורייתא מחמת לאו דגזל בפחות מש"פ וכתב שם דברבית פחות מש"פ אסור מדרבנן דלא גרע מרבית דברים ויעוין בסוגיא הנ"ל בתוס' בד"ה אתיא שומה כו' ובטי"ד סי' קס"א:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 359:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/359:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/359:4)
-
-
-**(סמ"ע ח') בתה"ד. נראה פשוט דלכ"ע אסור.**נ"ב יעוין פ"ו דדמאי משנה ח' בפי' המשניות להרמב"ם:
+(מ"א ס"ק ד'.) ונ"ל שגם התוס' לא כתבו נ"ב וליתא דאם כן לר' יהודה נמי נימא הכי דהא לא בעי אלא בור שיח ומערה ור' יהודה לא התיר אלא במוקף לדירה כדקתני בריש פרק אבל שומירה ובית דירה לא מהני. גם לדברי מ"א לא ה"ל לר"י לסתום דבר אלא לפרש וכן מצאתי אגודה בפי' דלדעת תוס' לא מהני שומירה ובית דירה ע"ש:
 
 
 
 ## Siman 360
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 360:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 360:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/360:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/360:1)
-
-
-**(ש"ך ד') שכתבו סתמא דשפוי מועיל .**נ"ב יעוין באס"ז לב"ק דף צ"ו מ"ש בזה בשם הרמ"ה ומה שכתב שם עוד בדף צ"ו ע"ב בד"ה נסכא:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/360:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/360:1)
 
 
-
-## Siman 361
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 361:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/361:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/361:1)
-
-
-**(רמ"א ס"ה) דאם מכרו באחריות כו' .**נ"ב יעוין תוס' פ' חז"ה דף מ"ד ע"א דוקא מכר ובש"ך לעיל סי' ל"ז ס"ק למ"ד ובתוס' מס' ב"ק דף ס"ח ע"א ד"ה מעיקרא ובפנ"י לב"ק דף ע"ו ד"ה בקדשי המזבח ויעויין גם בתוס' ב"ק דף ס"ו ע"ב בד"ה ש"מ:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 361:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/361:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/361:2)
-
-
-**(נה"מ א') בד"ה ולפי"ז א"ש כו' שיקנה לחובתו דידיה.**נ"ב לא ירדתי לסוף דעתו בהקנין מחמת הגזילה אינו אלא לחיוב אונסין וזה הוא לחובתו של הגזלן אבל הקניה בשיווי הוא קנין גמור שיהיה של הגזלן ומקשה הגמ' כיון דאמר רחמנא לא תעביד והוא עבר וגזל אמאי מהני השינוי שיקנה הגזילה וקושיא זו שייכא גם לענין שינוי הבא מאליה מה"ת תועיל להשינוי שיהיה הגזילה קנויה לו דהא השינוי בעצמותה בלא גזילה לאו כלום הוא:
+(מ"א ס"ק ב') כיונו גם למחיצה. נ"ב והרב ר' יהונתן כת' אפילו במחיצות שתי וערב ואינה מוקפת שתי וערב אפילו מוקף לדירה והוכיח כן מהא דאילן המסיך על הארץ אף על גב דעביד המחיצה בהוצא ודפנא כדמוקי לה בפרק הישן מ"מ לא מטלטלין תחתיו כ"א סאתיים משום דלא הוי תשמישו אלא לאויר ש"מ אפילו מחיצה גמורה אסור לטלטל אלא בסאתים ועוד הביא ראייה ע"ש וכ"פ רי"ו ח"א נתי' י"ב ח"ד וכ"כ הריטב"א ע"ש:
 
 
 
 ## Siman 362
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 362:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 362:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/362:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/362:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/362:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/362:1)
 
 
-**(סמ"ע ב') אבל סתם אבידה מיקרי פשיעה וכמ"ש לעיל .**נ"ב יעוין מה שציינתי שם:
+(מ"א ס"ק י"ו.) וז"ל הגהות אשרי ואוירא נ"ב נראה דלקח דין זה מדפריך בדף יו"ד כמתמי' ש"מ דעומד מרובה על הפרוץ משני רוחות לא הוי עומד וצ"ל דתלמודא ס"ל דהוי עומד יבדף י"ו מתמיה בהפך ומה שתי' תוס' דבדף י"ו מתמיה דאיכא דאתי אוירא דהאי גיסא ודהאי גיסא ומבטל ליה. אם כן ה"ל לתלמודא לפרוך בפעם א' אי מוקי ליה עילאי או באמנע אתי אוירא דהאי גיסא ודהאי גיסא ומבטל ליה מש"ה מחלק הג"א ואומר דלעיל דף י' מתמיה דקים ליה לתלמודא דבעמוד גמור בשני רוחות הוי עמוד דאתי אוירא וכו' אבל מסקנא משני כולי האי לא אטרחוהו רבנן חוזר מסברא זו דבעומד גמור לא אמרינן אתיא אוירא וכו' ולהכי לא פריך הכי אמצעי אתי אוירא וכו' דבעומד משני רוחות לא אמרינן הך סברא ולא פריך אלא כמתמיה ש"מ עומד מרובה על הפרוץ היכא דעומד ע"י לבוד הוי עומד בתמיה ומעתה א"צ לדחוקיו של מ"א. ובסוף הסעיף אין הבנה לדבריו:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 362:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/362:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/362:2)
+
+
+(ט"ז ס"ק ד') אבל אם הוא כרוך נ"ב ליתא דבעינן ע"ג ממש כדאי' בברייתא וקנה אחד על גביהן ואי לאו הכי הוי מן הצד וכן פסק בת"ח ע"ש:
 
 
 
 ## Siman 363
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 363:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 363:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/363:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/363:1)
-
-
-**(ש"ך ב')**דלענין ב"ח שאני דלא סמך דעתיה כו' הן אמת שכתב כן הרשב"ם בב"ב דף קכ"ח ע"א גם תוס' ביבמות דף ל"ט אמנם מ"ש הש"ך דפרוזבל ג"כ שייך סברא דלא סמך צ"ע דהא כותבין פרוזבל אף על עציץ נקוב ועל הקרקע כ"ש גבי פרוזבול ע"כ צ"ל כטעם התוס' משום דהוא מדרבנן וכיון דמייתי ר"ל מזה ראיה דאין גובין מעבדים כמו שאמר אלא מתניתא ידענא וחשוב דיינא נהרדעי ואינך לטועים בדבר משנ' ע"כ צ"ל כמ"ש התוספות שם שסובר שיעבודא לאו דאורייתא ודמי לדין פרוזבול ואגב שהמה ג"כ מדרבנן:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/363:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/363:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 363:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/363:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/363:2)
+(מ"א סק"ד.) יום ה' יום ו' א"כ יום ב' חול ולא שייך כצ"ל:
 
 
-**(ש"ך ז') כל דבריו אינן מוחוורין.**נ"ב יעוין שו"ת שער אפרים סי' ב"ח ובחק יעקב סי' תמ"ג ס"ק ז' ויעוין חדושי הרשב"א לגיטין דף נ"ד ע"ב ד"ה אמר אביי שמפרש שהשומר אומר שנטמא בפשיעתו לכך סובר אביי דלאו כל כמיניה לומר שפשע בשמיר' וע"כ אינו נאמן אלא כשהוא בידו דאי"ל מגו יע"ש. נרא' מבואר מזה שאף שפשע השומר פטור מלשלם וע"כ מטעם שגם השומר יכול לומר הש"ל וביותר מבואר כן ממה דאיתא ביו"ד סי' קכ"ז סעיף ב' בד"א כו' שמפסיד כל שכרו כגון שאומר שנתנסך בפשיעתו ע"כ. ואין להקשות דא"כ אמאי נאמן לאביי משום מגו דבידו לטמא הא אם יטמא בידים שנצטרך לשלם אם יהיה ניכר שעש' כן במזיד ויעוין ברא"ש שם שדח' בזה הטעם משום מגו ואפשר לומר לשיטות המפרשים דמטעם מגו נאמן שדעתם שאף אם יטמא בידים יכול לפטור עצמו מלשלם בטענת ברי שכבר נטמאו בפשיעות שמירתו ואף אם לא היה המפקיד צריך להאמינו מ"מ כיון שידוע להנפקד שנטמאו אין לחייבו על מה שטמא אח"כ ואפשר שמשורת הדין שיעש' כן בפני המפקיד למען הצילו מאכילת פירות טמאים דין זה מחודש וצ"ע גדול ובפרט שלא נכתב כן בדברי הרא"ש הנ"ל:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 363:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/363:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/363:2)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 363:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/363:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/363:3)
+(ט"ז ס"ק ה'.) ותמהני שנעלם ממנו. נ"ב ואני אומר שנעלם ממנו דברי תוספות בעירובין דף פ' דא"כ מעיניהם ג"כ נעלם משנה זו. אבל לק"מ דמצות לאו להנות נתנו כמ"ש הרא"ש פ' בכל מערבין סימן ב' ע"ש:
 
 
-**(רמ"א ס"ה) ואם שכרו הגזלן לאחר צריך כו' .**נ"ב יעוין באס"ז לב"ק דף ל'ג מ"ש בד"ה למה מכור לדודיי כו' בשם חדושי הרשב"א ובשם המאירי:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 363:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/363:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/363:3)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 363:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/363:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/363:4)
+(רמ"א סעיף ו'.) ולכן עושין לחי. נ"ב ע"כ ר"ת לא ס"ל הך דינא דאל"כ לא מקשה מידי בעירובין דף י"א ד"ה איפכא גם הב"י והב"ח וריטב"א הביאו דברי תוס' הללו ולא תירצו בכה"ג בכן אל תחוש מה שהוא רוצה לקיים המנהג וכן עשיתי ע"פ הסברא בהיותי בפראג בכל המקומות שני לחי בבנין חומה מזה ומזה וחוט של ברזל ע"ג דלהוי צ"ה שלא יתקלקלו ע"י חזרים ועגלות ושבחו רבנן:
 
 
-**(ש"ך י"ג) והב"ח פסק .**נ"ב יעוין בשו"ת ב"ח סי' ל"ט וסי' קי"ד ויעוין באה"ע סי' ע' ובב"ש ס"ק כ"ח:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 363:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/363:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/363:4)
+
+
+(מ"א סקי"ח) ואם הם יחד עם האויר שביניהם כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 363:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/363:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/363:5)
+
+
+(ש"ע סעיף כ"ד) ונמשכת קצת למטה מי' כשרה נ"ב נראה דלרבותא נקטי הכי כלומר אפילו הקורה נמשך תוך יו"ד לקרקע המבוי והכשר הקורה צריך להיות למטה מעשרה וניכר שלא הניח הקורה הזה משום הכשר קורה כי אם בתורת מחיצה שהקורה רחבה עשרה קמ"ל דמ"מ כשר ומה שנכנס מן הקורה תוך עשרה רואין כו'. ולפי הנחה זו אין צריכין להגהות ב"ח וט"ז ומ"א ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 363:6
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/363:6](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/363:6)
+
+
+(ט"ז סקי"ב.) ואעיג דדין לבוד נ"ב לשון זה איתא בהגמ"י לפי' ר"מ דהקורות עצמן נוגעין והמה בעצמן צריכין להיות רחבן טפח אבל להי"א דס"ל אפילו רחוקות עדיין קשה זיל הכא ליכא שיעורא וזיל הכא ליכא שיעורא אלא הכי פי' דהי"א ס"ל דצריך דוקא לקבל אריח לרחבו ורמב"ם ס"ל אפילו מקבל אריח לארכו:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 363:7
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/363:7](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/363:7)
+
+
+(ט"ז ס"ק כ"ו.) הוא פתח ממבוי א' לחבירו. נ"ב א"א להולמו דא"כ כל מבוי עקום אם מפולש עשר' נימא דהוי פתח:
 
 
 
-## Siman 368
+## Siman 365
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 368:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 365:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/368:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/368:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/365:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/365:1)
 
 
-**(סמ"ע ג') שלא נתייאשו הבעלים .**נ"ב יעוין מ"ש בספר בית מאיר על אה"ע סי' כ"ח:
+(מ"א סק"ג.) מיירי שמתוקן בלחי מצד הבתים. נ"ב דברי תימא הם דא"כ מאי פריך מ"ש מצידו בעשר דאימא פתחא הוא מראשו נמי נימא פתחא הוא לישני דאיירי בהכשר קורה וה"ט דפסול בד' דבעינן ע"ג מבוי. גם מה שתי' הט"ז סק"א תמוהים דאם כן מה פריך בדף י' אהא דר' מ"ש מרב אמי ורב אסי וצ"ע:
+
+
+
+## Siman 366
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 366:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/366:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/366:1)
+
+
+(ט"ז סק"ב) וי"ל דגם למ"ד משום קנין. נ"ב זה אינו דאם כן לא הוי מקשין תוס' מידי בדף מ"ט ד"ה עירוב ע"ש ואישתמיטתיה תוספות בסוכה דף ג' ד"ה ואין שהקשו תוספות קושית הב"ע ע"ש ונראה דכוונת הטור דה"ק לא מיבעיא למ"ד משום קנין פשיטא הבית שמניחין בו עירוב א"צ פת דהא הבית שלו אלא שמקצה נמי ביתו לאחרים. אלא למ"ד משום דירה שאין אדם דר אלא במקום פתו וסד"א דגם בה"ב צריך להיות לו פת והא דאמר שמואל בית שמניחין בו עירוב א"צ ליתן פת לשיטתו אזיל דס"ל עירוב משום קנין לזה כתב הטור ומפני זה וכו' כלומר דלמ"ד משום דירה נמי ניחא הך דינא דא"צ לתת פת:
+
+
+
+## Siman 367
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 367:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/367:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/367:1)
+
+
+(מ"א סק"ה.) וצ"ע דבפ' חלון נ"ב ולק"מ דהא דבעינן דעת אשתו כדי שלא תהיה בידם פת גזולה שאין שם עירוב עליו משא"כ שייך בשכירות דהא יכולים לערב בע"כ וה"ה בשכירות:
 
 
 
 ## Siman 369
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 369:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 369:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/369:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/369:1)
-
-
-**(רמ"א ס"ו) וי"א דאפי' ידוע .**נ"ב יעוין שו"ת מבי"ט שאלה רי"א דף קנ"א:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/369:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/369:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 369:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/369:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/369:2)
+(מ"א סק"א) וצ"ע דבח"מ נ"ב ולק"מ דקידוש על היין סמכו על הקרא זכור את יום השבת לקדשו והוי כעין דאורייתא משא"כ עירובי חצירות וכן מחלקין תוס' להדיא בשבת דף ל"ד בד"ה ל"ק בהך מילתא בין עירובי תחומין ובין עירובי חצירות ע"ש:
 
 
-**(מחבר ס"ו) אבל אם קנאו עכו"ם מותר.**נ"ב בב"י כתב שהטור הוציא דין זה מפ"ד דנדרים דף כ"ח כו' רב אשי קאמר במוכס גוי כו' יע"ש ודברי הב"י נפלאים דפרוקא דרב אשי ליתא בנדרים רב בב"ק דף קי"ג ודעת הראב"ד שם וכמבואר באס"ז דדברי רב אשי קאי לתרץ גם אמתניתין דנדרים דסובר דלדעת ר"ת מותר לידור למוכסן נכרי אף ששכר מאת המלך ויש לו קצבה אמנם הרשב"א בחידושיו מובא גם באס"ז הנ"ל חולק ע"ז וסובר דאף דקרקעות הלואה מותר עכ"ז אין להתיר לדור על סמך דברים שבלב כיון שאין הנכרי רוצ' לגוזלו ומביא סעד לדעתו מדלא הזכיר בנדרים פרוקא דרב אשי א"ו דר"א לא קאי רק אהאי דכלאים וספרים שמגיהים כו'. ולכאורה נרא' דעת הר"ן ג"כ דעת הרשב"א דהא מבואר בר"ן והב"י בעצמו מביא דבריו לקמן שגם במלך שייך היתר הפקעת הלואה ועכ"ז פוסק להדיא דאסור לידור נגד ישראל שהעומד לגבות מנת המלך וכן נראה דעת הש"ע שביו"ד סי' רל"ב לא הוזכר היתר לידור אונס מוכסין רק כשנוטל יותר מקצבתו או שהעומד מאליו. ודע דביש"ש ב"ק פרק עשירי דין י"ח מפרש בפשיטות דפרוקא דרב אשי קאי גם אמתניתין דנדרים ולבסוף מביא דברי הר"ן הנ"ל והסכים לדעתו ולכאורה הוי שני הפכים בנושא א' וצ"ע:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 369:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/369:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/369:2)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 369:3
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/369:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/369:3)
-
-
-**(סמ"ע כ') וידונו בדיני עכו"ם.**נ"ב המעיין בריב"ש יראה שלא נתכוון כלל למ"ש הסמ"ע בהסבר' טעמו:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 369:4
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/369:4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/369:4)
-
-
-**(רמ"א ס' י"א) דלא אמרינן דינא דמלכותא אלא .**נ"ב יעוין לעיל סי' ע"ג בש"ך ס"ק ל"ט:
-
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 369:5
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/369:5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/369:5)
-
-
-**(סמ"ע כ"א) עיין בד"מ שהביא לשון הרשב"א.**נ"ב מובא גם בב"י סוף סי' כ"ו:
+(ט"ז סק"ב) וקשה לי ממ"ש הרא"ש נ"ב ולא ידענא מה קא קשיא לי' במזכה לי' עם אחרים אין הנחתו' מכוין לזכות לו כ"א בעד מעה ואם בזיכה לו לבדו באמת קנה העירוב והתוס' דס"ל שאפי' בשזיכה ע"י אחר נמי לא מהני ס"ל דהכא שאני דקפיד דוקא למיעבד מצוה בממוניה ולא חפץ לזכות בחנם המצוה וע"כ הוצרך לומר הך סברא מכח קושית הרא"ש על התו' ע"ש:
 
 
 
 ## Siman 370
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 370:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 370:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/370:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/370:1)
-
-
-**(ש"ך א') עיין בשו"ת מהר"א ששון.**נ"ב יעוין בשו"ת שער אפרים סי' ק"ג:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/370:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/370:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 370:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/370:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/370:2)
-
-
-**(מחבר ס' ו') הגוזל נחיל דבורים או שמנעם.**נ"ב יעוין בטור שהביא דין נאמנות אשה וקטן לומר דמכאן יצא נחיל זה. ובפר"ח יו"ד סי' ס"ט ס"ק מ"ס מתמה למה השמיט הש"ע דין זה:
+(ט"ז סק"ב.) ומו"ח ז"ל אגב חורפיה. נ"ב השיג עליו שלא כדת שהבין בדבריו כשאינם מחולקים א"צ עירוב כלל וליתא דאיהו סובר כשאינם מחולקים אין הפנימים מחוייבין יותר משאר מבורות בטרקלין רק כולם נותנים עירוב א' ע"ש:
 
 
 
 ## Siman 371
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 371:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 371:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/371:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/371:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/371:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/371:1)
 
 
-**(ש"ך ה') או דר בבית השכירה ולקח השכר.**נ"ב בכה"ג גם במטלטלין חייב להחזיר להנגזל כמבואר לעיל סימן שס"ג ס"ה בשם הרמ"ה ומובאים דברי הרמ"א באריכות באס"ז לב"ק דין צ"ז בד"ה ולענין פסק:
+(ש"ע ס"א) וי"א שגם עכו"ם נ"ב ותמה אני קורא מנ"ל להקל בנכרי בחצר אחרת דהא די לנו להקל כרבי יהודה בעיר אחרת דוקא אמר ולא בחצר אחרת:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 371:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/371:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/371:2)
+
+
+(ט"ז סק"א) אבל אם היה נראה. נ"ב וליתא דא"כ מאי קאמר הרא"ש ולא דמי לנכרי אם הנכרי משיאה מלבו באמת לשיטתו אינו אוסר. אבל האמת יורה דרכו ודאי מחמת אומדנא בין בנכרי בין בישראל לא אמרינן שמשיאה מלבו להקל ולומר שאין אוסר כי אין עוד נביא. אלא איירי כשהלך לשבות אצל בתו אמר בפיו שדעתו לשבות ולא לחזו' בשבת מ"ה אינו אוס' כי שארי' ישראל לא ימצא כזב אפי' בפי' משא"כ גבי עכו"ם אשר פיהם וכו' וכ"כ רבינו יהונתן ע"ש:
 
 
 
 ## Siman 372
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 372:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 372:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/372:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/372:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/372:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/372:1)
 
 
-**(סמ"ע ב') כיון דאין לו קול כמה הפסיד כו'.**נ"ב צ"ע דגבי תשלומין פירות שאכל הגזלן לא שייך דין מלוה הכתובה בתורה דלא הצריכה התורה לחייבו דמ"ה לא ישלם והוי בחיוב פרעון הלואה דלא מקרי מלוה הכתובה בתורה אף דכתיב והאיש אשר אתה נושה בו. וכמו שכתב התוס' בקידושין דף י"ד ע"ב:
+(מ"א סקכ"ו) וצריך עיון דברס"י. נ"ב ולק"מ דהדין הזה הוא בש' הרא"ש והוא פסק בהמוציא תפילין סי' י"א וי"ב דמותר להשתמש באילן יבש וא"ת לאיזה ענין הביא המחבר דין זה י"ל דנפקא מינ' עץ בעלמא שנעבד שג"כ אשירה מקרי:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 372:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/372:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/372:2)
+
+
+(ס"ק כ"ח) והקשה דבגמרא נ"ב ולק"מ דהתם חוליות הבור עם הבור אינם כ"א עשרה ורוחב ד' שעולה ביחד ק"ס טפחים מה שמחזיק אין שם אוצ' עליו דהא אוצ' קטן מחזיק ה' קופות שהוא ט"ו סאין שהוא אמה על אמה ברום אמה וג' אצבעות לפי חשבון המקוה כ"כ מ"א סי' של"ג שעולה רט"ז טפחים משא"כ חריץ שבין ב' חצירות מחזיק יותר מדאי שפיר איכא למימר שעשה אוצ' בתוך החריץ:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 372:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/372:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/372:3)
+
+
+(שם) וע"ק על רמ"א נ"ב גם זה אינו דמ"מ אסור להתחיל בו לפנותו:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 372:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/372:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/372:4)
+
+
+(שם) וע"ק דאי מתרמי נ"ב זה ליתא וכי יכבד אורחים לישב בחריץ:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 372:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/372:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/372:5)
+
+
+(ט"ז סק"י) ואולי יש ט"ס נ"ב כוונתו דלשיטת רש"י א"א לומר כן ואני אומר שצדקו דברי הב"ח דודאי קים לן להלכתא כר"ה כיון שהותר הותר אך מ"מ לכתחלה אין להעמיד הבהמה על המתבן דסבירא ליה לרש"י דלכתחלה אין למעט המחיצה ולסמוך על הדין לומ' כיון שהותרה הותרה:
 
 
 
 ## Siman 374
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 374:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 374:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/374:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/374:1)
-
-
-**(רמ"א סי' ב') אבל אם הכיר בה וקנאה כו'.**נ"ב בבעה"ת חולק על זה:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/374:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/374:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 374:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/374:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/374:2)
+(מ"א ס"ק א') א"כ כשנפתח בשבת אסור. נ"ב ולק"מ דכוונת הרמ"א ג"כ כשפתחה קודם שבת ואשמעינן כמו שנסתם ממילא ונפתח ממילא בחול ה"ה אם הסתימ' והפתיחה היה במזיד נמי שרי ותדע דאם נפרש דברי רמ"א כשנפתח בשבת ה"ל להעמיד הגהתו קודם שנפתח בשבת אבל דברי הלבוש שכתב סתמא במזיד דאף שנפתח בשבת נ"ע:
 
 
-**(רמ"א סימן ד') ואין מוציא מיד הגזלן כו'.**נ"ב לפי שיטות הרשב"א והרמב"ן בחדושיהם שמובא באס"ז לב"מ דף ט"ו ודף ט"ז דלכך בחזר' ולקחה הוא של הלוקח משום דאמרינן שהנגזל הקנ' הקרקע להלוקח ע"י הגזלן שהוא..:זה כשלוחו של הלוקח יש סברא דגם במתנה שיש ספק מוקמינן הקרקע ביד הלוקח. דאמרינן בסיפא היכא דקיימא ארעא תיקו כיון דליכא התנגדות לזה מצד חזקת מריה קמא דהא אם נאמר דמתנה כמכר והיה הגזלן שלוחו של הלוקח לא היה להגזלן כלל חזקה באותו קרקע ויעו"ש באס"ז שכ' להדיא שקושי' הגמ' האי שטרא חספא כו' אינה רק על גבי' בחובו דלא שייך ביה דנגזל מקנה ללוקח:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 374:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/374:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/374:2)
+
+
+(מ"א סק"ה) בתוס' משמע. נ"ב אמת הדבר שבתחלה מפרשים כך. אבל אחר זה מסיק תוספות דהירושלמי לא סבר הכי דגג הבולט לד' כיון דאין לה מחיצות הוי מקום פטור ומפ' סוגיא דכל הני שמעתין ע"פ הירושלמי וא"כ אפילו בבליעה די מ"מ הוי מקום פטור. אבל הרא"ש והטור והש"ע פסקו כשיטת רש"י ולדידהו הגגין שלנו הוי כרמלית אפילו כשאין הבליטה ד':
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 374:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/374:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/374:3)
+
+
+(מ"א סק"ה) וכ"ה בגמ' נ"ב אינו יודע מאין לקח אי משום דקא פריך ת"ש ב' גזוזטראות לשמואל ולא פריך לרב משום הא לא אריא דאיכא למימר דפריך נמי אדרב דעד כאן לא פליג רב אלא לזה בשילשול ולזה בזריקה אבל בב' כוחות לזה בשילשול ובזריקה ולזה בשלשול מודה רב דאין שניהם אסורין. ואם תאמר אם פריך נמי לרב מאי משני רב אדא בר אהבה אם כן תקשי לרב דמפליג בין סמוכה למופלגת מאי שנא מופלגת ד' הא יש סולם מתחתונה לעליונה. וי"ל דרב אדא באמת לא משני כי אם לשמואל ואביי קאתי לתרץ בין לרב בין לשמואל. ואם כיון להא דמשני תלמודא בדף פ"ה דילמא הכא שאני דכיון לזה בזריקה ושילשול ולזה בשילשול משמע דוקא בזריקת אויר אבל בסמיכה דהוי בשילשול וזריקת גובה אסורין. איכא למימר דהך שינויא מוקי למתני' כאביי כגון דקיימינן בתוך עשרה כמ"ש המהרש"א ע"ש:
 
 
 
-## Siman 375
+## Siman 376
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 375:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 376:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/375:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/375:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/376:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/376:1)
 
 
-**(רמ"א סי' ט') והזיקו זה את זה כו' דרך שמחה.**נ"ב יעוין או"ח סי' תרצ"ה במג"א ס"ק וא"ו. מדברי מהרי"א בפסקיו נראה דאין חילוק בין היזק ממון או בגוף. וכן מבואר משמו בשו"ת ב"ח סימן ס"ב. והב"ח שם מחלק בין היזק קטן בגוף או בממון לבין היזק גדול בגוף או כממון:
+(ט"ז ס"ק א') ונ"ל דהוא נ"ב דבריו תמוהין ונראה דהטור ס"ל כסברת תוס' דפליגי ב"ש וב"ה בזה דב"ש קפיד אמחיצה וב"ה קפיד אהית' לכן צריך לעשות למעלה וקיי"ל כב"ה:
+
+
+
+## Siman 377
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 377:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/377:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/377:1)
+
+
+(מ"א ס"ק ב') ול"נ דנקט והשניה נ"ב וצ"ע דעדיין קשה אפילו עשו עוקה יהיה אסורין דהא א"א לילך עם המים לדיוטא עליונה כיון דלא עירבו לעצמן ורוצה להעמיד דבריו מחמת שלא עשו עוקא אפילו לשפוך בבית אסור משום קילקול בית לא ידענא מאי תיקן בזה מ"מ קשה מאי אריא שלא עשו עוקה אפילו עשו עוקה נמי. כבר תמה בזה הט"ז ע"ש והנה האיר ה' עיני בזה ליישב דברי הטו' וזהו דע"כ צ"ל דאותן שעשו עוקא עירבו לעצמן דהא מקצתן עשו עוקה מותרין ואותן מותרין משמע כולם מותרין וא"א לשפוך המים כ"א ע"י דיוטא כמ"ש תו' והרא"ש ואי לא עירבו לעצמן התחתונים אסורין לטלטל המים ע"י דיוטא העליונה כיון דלא עירבו ואותן שלא עשו עוקא כולם אסורים משום דלא עשו עוקה ע"כ איירי בדלא עירבו כלל לעצמן. דאי עירבו הוי רגל המתרת במקומו ומותרים לטלטל מאני דבתי בחצר וליכא להקשות א"כ אפילו עשו נמי. דאם עשו עוקה שאינו לחוש לקלקול חצר א"כ עכ"פ העליון שדר בדיוט' יהיה מותר לשפוך מים על ידי הדיוטא ואמאי קתני כולם אסורים להכי קתני שלא עשו עוקה ואז אפילו העליון אסור משום קלקול חצר אתא לטלטל מאני דבתים בחצר ודו"ק:
 
 
 
 ## Siman 381
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 381:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 381:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/381:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/381:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/381:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/381:1)
 
 
-**(רמ"א סי' א') אם לא היתה נשברה בלא ישיבת האחרון כו'.**נ"ב יעוין בת"ח לב"ק דף יו"ד ע"ב שחולק אדין זה דהוי להו לעמוד כשבא האחרון לישב. ודע שדין זה נמי מוזכר בהג"ה אשר"י ולא הזכיר תחלה שיהיה עומד הספסל להשבר בתרי שעה וגם אין רמז בדבריו שהיושבים עליה היו אנשים כבדים. ומעתה י"ל שסובר הגהות אשר"י דבסתם בני אדם שאין בעל הספסל מקפיד על ישיבתו ממילא בין שישבו ראשונה הוי כאלו שאול להם הספסל לישיבתן בידיעת בעליו ואין ביד הבא אחרון לטעון שהיה להם לעמוד כדי שלא ישבר מחמת ישיבתו כי באמת לא היה רשות לגרום מניעות ישיבתם שהחזיקו בזה ראשונה ברשות והוי כאלו בעל הספסל בעצמו ישב שם וקושית הגמרא ולימא להו אי לאו אתון מפרש הג"א שאינו רק במעשה שהיה שם שהיו כולם כמו פפא בר אבא וכפירוש הרשב"ם ואנשים כאלו שכבידים אין רשות לישב על הספסל כיון שעומד להשבר (וכן לשון התוס' שם אבל פפא כו' סתמא אין שאול לו) ולכך יכול לומר אי לאו אתון דגם המה שלא ברשות ישבו:
+(ט"ז ס"ק א') וקשה מ"ש מסי' שע"א נ"ב אישתמיטתיה ברייתא ערוכה דף ע' זה הכלל כל שמותר למקצת שבת הותר לכל השבת וכל שנאסר למקצת נאסר לכל השבת חוץ ממבטל רשות וקאי נמי ארישא דלא אמרינן כיון שהותרה הותרה במבטל רשות דכשם שאין שייך בו למימר כיון שנאס' למקצת שבת נאסר לכל השבת לא אמרינן כיון שהותרה הותרה ולפי מה דאסיק אין מתורת ביטול רשות ויורש בכלל. היינו נמי לענין ביטול רשות אף שביטל המורש רשותו אחר שמת פקע ביטולו אוסר היורש עד שיבטל ולא אמרינן כיון שהותרה הותרה וכמו כן אם המורש לא ביטל אח"כ היורש יש לו כח לבטל רשותו ולא אמרינן כיון שנאס' וכו' ואפשר ליתן טעם דלא אמרינן הותרה הותרה אלא בדבר שהותרה ע"י עירוב ע"י מעשה אבל לא במקום אחר:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 381:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/381:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/381:2)
+
+
+(מ"א ס"ק ז') ודבריהם תמוהים נ"ב כבר תי' הלבוש כיון שעדיין אסו' לו להוציא מחדרו לביתו לא הוי כמחזיק ברשותו ומה תאמר הלא גם אם ביטל רשות חצירו וביתו נמי יהא מותר להוציא מבית חבירו לחצ' דהא עדיין יש היכר שאין מוציא ומכניס מביתו לחצר או מחצירו לביתו אין תי' באשה שמחזיק ברשות חוזר החצר לאיסורו בשביל שלא עירב משא"כ גבי בית אם ביטל ביטלו והחזיק ברשותו מי מוחה לטלטל מחדא לחדא. א"נ טילטול בית היכר טפי דמצוי יותר טלטול זה מטלטול חצר לבית או מבית לחצר:
 
 
 
 ## Siman 382
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 382:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 382:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/382:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/382:1)
-
-
-**(ש"ך ד') ומדברי הרא"ש שהבאתי.**נ"ב יעוין בת"ש סי' כ"ח ובפליתי שם. וביו"ד סי' רס"ד בד"מ שם ובאבודרהם דף ח' ובפסחים דף ז' ע"ב פסח וקדשים מא"ל וברש"י שם דושחט קאי על בעלים וכ"כ רש"י ביומא דף כ"ז ע"א. ויעוין בר"פ האיש מקדש בכל המקומות שציינתי מבואר שדעת רש"י דמצות שחיטה חל על הבעלים ואעפי"כ יכולין לעשות שליח ומ"ש מצות מילה שמוטל על האדם שלא יועיל שליחות כי מצוה שבגופו הוא כמו תפילין. אמנם בדברי הרא"ש יש עיון שפוטר באם נתן האב לאחד למול ובא אחד ומל. וקשה הא יהיה מחויב לשלם להאב דהא אם היה שלוחו המוהל היה האב עושה המצוה כדין שלוחו של אדם כמותו משא"כ במל האחד שלא מדעתו. יעויין תוי"ט פ"ג דנדרים משנה י"א דקרי ליה מצוה שבגופו. וצ"ע. ואם נאמר דלא שייך שליחות רק על גוף המעשה במילה דהוי כאלו האב מל בעצמו אבל לא לענין הברכה שמברך השליח מיושב קושייתו הנ"ל דהקנס אינו אלא על הברכה וכיון שהאב לא רצה למול בעצמו ומסר להשליח לא היה לו זכות בברכה שהיה שלוחו מברך:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/382:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/382:1)
 
 
-
-## Siman 385
-
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 385:1
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/385:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/385:1)
+(מ"א ס"ק ז'.) צ"ע מ"ש נ"ב ע' לקמן סימן שפ"ג ס"ק ח' מ"ש ע"ש:
 
 
-**(מחבר סי' א') שלא קנסו אלא מזיד.**נ"ב ברמב"ם פ"ז מהלכות חובל ומזיק אי' בזה"ל וכן המזיק בשגגה או באונס פטור שלא קנסו אלא במתכוין להזיק עכ"ל. וכן מבואר מדבריו בפ' י"ג מהלכות מאכלות אסורות דין כ"ח שכ' כיון שנתכוון זה העכו"ם להזיקו ולאסור יינו כו' ויעו"ש בפ"מ ובב"י לטור י"ד סימן קל"ב ובדרישה שם. וכן מבואר מדברי הראב"ד בהשגתו בדין ד' פ"ז מה' חובל ומזיק הנ"ל דאף כשהוא מזיד אם היה לו כוונה להנאתו ולא לכוונתו היזק לחבירו אינו חייב בדיני אדם:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 382:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/382:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/382:2)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 385:2
-
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/385:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/385:2)
+(מ"א ס"ק י"ג) וחיישי' שיסברו שבפנימית. נ"ב וק' אם כן מאי דקאמר ואפילו עכו"ם בפנימית וכו' מאי לשון אפילו ע"כ נראה ליישב כי הטור סובר הטעם כשהנכרי בפנימית וב' ישראלים בחיצונה וכיון שיש לנכרי דרך על החיצונה אם בני אדם יראו ב' ישראל ונכרי ויודעים שהמה דרים בשני חצירות יסברו שישראל א' דר אצל נכרי בחצר א' בפנימי או בחיצונה ובכה"ג אוסר הישראל אף דהוי רגל המותרת במקומה מ"מ בדירת נכרי החמירו. ומעתה מיושב הלשון בטור וש"ע ואפילו נכרי גם מיושב קושית בעל המאור על אלפסי שהשמיט הא דב' חצירות דף ס"ה דלמה שכתבתי הא דלעיל משנה שאינה צריכה דהא ממילא שמעינן מהך דירת עכו"ם הרי הוא כרבים משום דמחלפי בשני חצירות ובחצר א' דר יהודי ונכרי ש"מ דבכה"ג אוסר ישראל ובשו"ת יד אליהו סימן י"ד האריך ע"ש:
 
 
-**(ש"ך ד') יעוין מ"ש בש"ך בי"ד סימן ד'.**נ"ב יעוין סימן ש"ו סעיף ה' ובש"ך ס"ק י"ד:
+
+## Siman 383
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 383:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/383:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/383:1)
+
+
+(מ"א ס"ק א') וא"כ קשה. נ"ב גברא חזינא ותיובתא לא חזינא דגבי ספינה אף שנפסקו בחול ובחצר אפי' נסתם בחול עם היות שאינה עומדת לפתוח או לקשור מ"מ מתחלה כשעירבו הספינות היו מקושרים ואין עומדים לפסוק באותו שבת וכן בשתי חצירות כשעירבו אין עומדת הפתח לסתום באותו שבת וכיון דמתחלת קניית העירוב עירוב גמור לאותו שבת אף שנפסק ונסתם אח"כ בחול אם חזרו ונתקשרו או חזר ונפתח אפילו בשבת אמרו חזרו להתירו הראשון אפילו כשנכנס שבת זה אין עומדת לקשור מ"מ אם נקשר תו אפילו בשבת מהני העירוב הא' לכל השנה כי מתחילה כשעירב לכל השנה יודע בוודאי שלא ירא עומדים קשורים כל השנה אלא דעתו היה אימתי שיפסקו יהיו אסורים ותו אם יקשרו יחזרו להיתרם הא' הם אמרו והם אמרו משא"כ הכא מתחלה כשנעשה העירוב אין סופו להתקיים ובזה מוישב קושיית מ"א לעיל סימן שפ"ב ס"ק ו' ע"ש:
 
 
 
 ## Siman 386
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 386:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 386:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/386:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/386:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/386:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/386:1)
 
 
-**(ש"ך י"ג) אבל נטלו ושרפו חייב אי לאו קרא .**נ"ב צ"ע דא"כ הו"ל להתוס' לומר שאם נטלו ונשרף דהא אי הוי דין גזילה בשטרות הי' הגזלן מחויב אף באונסין שנשרף מאליו אמנם לפי פי' רש"י במס' סנהדרין ד' ע"ב ע"א ד"ה ולא הוא שכ' בזה"ל דלא גרע גזלן משואל כו' הא נמי כל הנאה שלו ומחייב לשלומי ע"כ. הרי שמה שמחויב הגזלן באונסי' הוא מפני הנאה שיש לו מהגזיל' בעודה תחת רשותו. ויש לומר לכאורה דזה לא שייך רק בגזילה שאפשר להשתמש בה או להגע' הנאה אחרת. אבל בגזילות שנכתבו ע"ש הנגזל המלוה ואין מציאת הנאה להגזלן וע"כ אף אם הי' שייך דין גזל בשטרות לא הי' הגזלן מתחייב באונסין ואם נשרף השטר מאליו הי' פטור ול"צ הקרא למעט שטרות רק אף בגוזלן ושורפן בעצמו שג"כ פטור משום דאין שם גזילה בשטרות. ובפשיטות יותר חשבתי לומר דבשטרות דאימעוטי משמירה וליכא חיוב גם בשואל אף אם הי' שם גזילה בשטרות לא הי' חיוב אונסין. אמנם לכאורה לא משמע כן מדברי התוס' מס' פסחים דף כ"ט ע"א ד"ה בדין הוא כו' יעו"ש דאף בגוזל מנכרי חייב באחריות מיד בשעה שגזלה והרי אף דלגבי נכרי ליכא חיוב שומרי' מ"מ הי' פשיטא להו להתוס' שהגזיל' מנכרי יש חיוב אחריות על הגזלן. ע"כ צ"ל שהתוס' לא נחית לפי רש"י בדברי הגמר' הנ"ל בסנהדרין מידי דהוי אשואל:
+(מ"א ס"ק י'.) שלא כיון. נ"ב במחילת כבודו שגג בזה כשנדר שלא אהנה וודאי על שום הנאה כיוון כדאיתא בנדרים ובהל' נדרים ומ"ש רש"י בד"ה קשיא דלא מסיק אדעתיה לאסור עליו אלא דרך הנאה דהיינו אכילה אינו אלא באומר ככר זה עלי אבל נראה שהרב"י למד זה מדכת' הרמב"ם פ"א מהלכות עירובין מערבין ומשתתפין בה ובעירוב יצא אפילו בשלא אהנה ה"ה בשיתוף גם בפ"ו מה"ל עירובין כת' כל שמותר לערב מותר להשתתף וכל שאסור להשתתף בו אסור לערב בו והיינו טעמא דס"ל להרמב"ם דשיתוף נמי מצוה היא מדכתי' ופקדתיך ולא תחטא וכ"מ בב"י עסי' שצ"ד ע"ש:
 
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 386:2
 
-## Siman 388
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/386:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/386:2)
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 388:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/388:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/388:1)
+(שם) וא"כ מ"ש הרמ"א. נ"ב חלילה להשוות הרא"ש כטועה. אבל נראה דכוונתו דקשיא ליה על המחבר דהל"ל עוד חילוק בין הרמב"ם והרא"ש והוא דעת הי"א היינו בקונם אכילת ככר עלי דלהרא"ש אין מערבין בה ולהרמב"ם אף משתתפין בזה. ולזה בא כמתרץ דבכה"ג לכ"ע אין משתתפין דהרמב"ם נמי סובר דאין משתתפין בקונם ולא מטעם שכת' הרא"ש גזירה אטו אמר ככר זה הקדש אלא מטעמא אחרינא כיון שאמר קונם הוא כינוי כקרבן ואם מעל חייב בקרבן כעל הקדש כמ"ש הרמב"ם פ"ד דמעילה א"כ הוי כמו הקדש ואין מערבין בה אף דחזי לאחרינא וזה שלא זכר הרמב"ם דבקונם אין מערבין ומשתתפין בו דסמך על מ"ש פ"ד דמעילה דהוי כהקדש ודייק בלישניה הנודר מאוכל זה היינו שאמר ככר זה עלי אסור באכילה בנדר אבל קונם אין משתתפין ומערבין בו ואם תקשה לך הברייתא דקתני לפי שאין מערבין בהקדשות משמע הא בקונם מערבין י"ל דלשיטת הרמב"ם נכלל קונם בהקדשות א"נ הברייתא אתיא כחכמים דס"ל בנדרים דף ל"ה דאין מעילה בקונמות והא ליכא למימר דהרמב"ם נמי אוסר בקונם מטעמיה גזרה אטו הקדש דאם כן ה"ל להזכיר דין זה דמהיכי תיתי אנו יודעין גזירה זו. ומעתה דברי רמ"א ישרים:
 
 
-**(רמ"א ס' ב') היה רואה נזק בא עליו.**נ"ב יעוין לעיל סי' קס"ג ס"ק י"ח בש"ך:
 
+## Siman 389
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 388:2
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 389:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/388:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/388:2)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/389:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/389:1)
 
 
-**(מחבר סעי' ז') ואם לא תפס אין מוציאין מן המוסר אלא כו'.**נ"ב יעוין לעיל סוף סי' ל"ה. וביש"ש ב"ק בפרק ראשון סימן מ"א כ' בזה"ל ומ"מ נראה דלא בעינן עדות ברורה על המוסר אלא באומדנא סגי כדברי ר"ת לעיל בתשוב' שוב מצאתי בתשובת המופלא ר' מנחם מינץ ז"ל אף באומד הדעת נאמנים על המוסר אע"פ שאין שומעין שהלשון רק רואים שמדבר עם השר ואז ציוה השר מיד על הנלשן ותפסו או שארי אמתלאות כה"ג ע"כ כו' יעו"ש. גם בראש הסימן. ויעוין שו"ת מהרי"ל סי' צ' ובש"ך לקמן ס"ק ל"ט:
+(מ"א ס"ק א'.) צ"ע דאפילו נ"ב לק"מ דהא עכ"פ מותר לטלטל בכל הקרפף כלים ששבתו בתוכו ובמבוי כיון דלא עירוב עם בני מבוי ג"כ אין רשאי לטלטל במבוי כ"א כלים ששבתו בתוכה ופתחא דמיחדא לקרפף אנן סהדי דניחא ליה טפי דנפיש אוירא ממבוי:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 388:3
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/388:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/388:3)
+## Siman 392
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 392:1
 
-**(ש"ך ס"ג) וכן עיקר וכן משמע להדיא מתשוב' רש"י.**נ"ב וכן מבואר מדברי הראב"ד בהשגות פ"ב מהלכות עכו"ם דין ה'. ויעיון לעיל סימן רפ"ג:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/392:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/392:1)
 
 
+(מ"א ס"ק ד') צ"ע דרש"י כת'. נ"ב וקשה לדבריו לפי מה שמסיק הרא"ש כשיטת הירושלמי אם חצי בני מבוי לא עירבו ולא עשאו קורה או לחי לחלק מבוי שלהן כיון דאסורין לטלטל במבוי סגי לאנשי מבוי החצר שני שעירבו בלחי או בקירה ולא בעי היכר פסין או צ"ה א"כ אותו החצר באמצע מבוי אסור לטלטל במבוי ואמאי בעי היכר. אבל האמת יורה דרכו שהמ"א לא שת לבו אל דברי הרא"ש רק מה שהביא ב"י אפס קציהו ולא ראה בפנים מ"ש בשם תוס' וכן הביא הריטב"א בשמם וז"ל על האי דרחבה מערבין וצריך שיהי' ביניהם צ"ה או משהו מכאן ומשהו מכאן שלא יהיה כל אחד נפרץ במילואו למקום האסורה לו וכ"כ על שיור של עיר רבים עכ"ל אם כן צדקו דברי הרמ"א דבעינן היכר כדי שלא יהא נפרץ במלואו למקום האסור לו:
 
-## Siman 396
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 396:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 392:2
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/396:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/396:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/392:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/392:2)
 
 
-**(מחבר סעי' ב') אבל נפרצה ביום חייב דקלא כו'.**נ"ב ואם מסרו לשומר שלא קיבל עליו שמירת נזקין היינו שלא יזיק והעמיד' ברפת ונפרצ' ביום ויצא' והזיקה. יעוין באס"ז לב"מ דף י"ד שכ' בזה בשם הרשב"א. והרא"ש שסוברי' שבכה"ג גם בעל השור פטור כיון שלא היתה בביתו לא ידע שנפרצ'. ויש לעיין דלפמ"ש המחבר כאן דקלא אית למילתא ומסתמא ידע אפשר לומר דגם לבעל השור מגיע הקול וצ"ע ויעוין שם באס"ז שמבי' דעת הראב"ד שבגוונא דלעיל בעל השור חייב אף בנפרצה בליל' דהוי תחלתו בפשיע' מה שמסר' לשומר דלא קיבל עליו שמירת נזקין יעו"ש:
+(ס"ק ו'.) ואפשר דהכא. נ"ב וקשה דהא בדף ח' בשלש מחיצות שא ור לטלטל ג"כ אינם אלא גזירה דרבנן ומ"מ חיישי' בי' גזרה שמא תנטל האשפה:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 396:2
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 392:3
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/396:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/396:2)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/392:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/392:3)
 
 
-**(ש"ך א' ) ואפשר דבהכיש' כו'.**נ"ב דברי הש"ך בכאן צריכין ביאור ויעוין בכנ"י לב"ק דף צ"ה ע"א בתוס' ד"ה וה"מ:
+(ס"ק ז') דאל"כ קשה. נ"ב לא ידעתי מאי קשיא ליה דאיירי דהמבוי רחב מעשר אמות דלא מהני ב' פסין:
 
 
 
-## Siman 400
+## Siman 394
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 400:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 394:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/400:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/400:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/394:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/394:1)
 
 
-**(ש"ך וא"ו) כיון שיש שם עדים חייב שבועת התור' .**נ"ב בחדושי רשב"א לב"ק דף מ"א ע"ב מביא בשם הראב"ד שסובר דאף בקנם מחייבין שבועה וגם נגד ע"א ודיינין ביה ג"כ דין מחשואיל"מ והרשב"א אינו מודה לדבריו וסובר כדעת התוס' שם דבקנס לא שייך להשביע כיון דאם מודה פטור יעו"ש. ופשוט שאף לדעת הראב"ד ליכא בקנס רק חיוב שבועה דאורייתא אבל לא היסת וא"כ ליכא סתירה למה שמבואר ר"ס זה. והחדושי רשב"א הנ"ל הוא באס"ז לב"ק יעו"ש:
+(ט"ז ס"ק ב'.) וקשה לי כיון. נ"ב לק"מ דאיירי בשדה שהוא ר"ה אבל בשדה כרמלית באמת עירובו עירוב:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 400:2
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 394:2
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/400:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/400:2)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/394:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/394:2)
 
 
-**(ש"ך הנ"ל) והכי מוכח נמי להדיא כו'.**נ"ב לפ"ד מהרש"א שם לא הוי בכה"ג מודה בקנס. ויעוין בתומים סימן פ"ח ס"ק י"א:
+(מ"א ס"ק ב') ונ"ל דהטור נ"ב זה ליתא דהא ר"מ גופיה לא שרי אלא בי"ט משמע דת"ק אפי' בכה"ג פליג. ע"כ נראה דאוקמת' דרב ושמואל אתי אפילו לת"ק דס"ל כר' דכל דבר שהוא משום שבות לא גזרו עליו ב"ה. אלא דלא ניחא להו לאוקמי מתני' כר' משום דרישא דמתני' אתיא כרבנן כמ"ש תוס' שם בעירובין והאמר מ"מ לדינא כת' הרא"ש דמוקי לה באויר' דליבנ' אפי' לת"ק:
 
 
 
-## Siman 401
+## Siman 397
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 401:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 397:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/401:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/401:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/397:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/397:1)
 
 
-**(ש"ך ג') והו"ל כהוציאהו לסטים .**נ"ב יעוין לעיל סי' שצ"ו ס"ג:
+(מ"א ס"ק ה') לשני רועים ואם מעי"ט מסרה כצ"ל:
 
 
 
-## Siman 420
+## Siman 398
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 420:1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 398:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/420:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/420:1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/398:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/398:1)
 
 
-**(סמ"ע נ"ו) ופי' ר"י דמותר להכותו כו'.**נ"ב על דעת רבי' יונה שמפרש יורד עד לחייו מלשון לחי כמובא בשמו בס' אס"ז. אבל ביש"ש ב"ק פ"ק סימן מ"ב אי' שאף כשחרפו תחלה בשם רע וחזר והכהו עובר בלאו:
+(מ"א ס"ק ד') וצ"ע למה סתם. נ"ב וי"ל דהכא היינו טעמא דמצי אתי דרך היתר מראש א' מן הקשת לראש אחר ע"י בתים כיון דהיתר מובלע תוך הקשת כמ"ש התוס' דף כ"ה ד"ה פחות משא"כ בס"א שאין בתים אף על גב דהוי תוך אלפים ויכול לבוא לאמצעית מ"מ רחוקה החיצונית מן האמצעית שוב אלפים שאין יכול עוד לבוא שם לצאת חוץ לתחום:
 
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 398:2
 
-## Siman 421
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/398:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/398:2)
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 421:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/421:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/421:1)
+(מ"א ס"ק י"ב) וצ"ע דסתם הטור נ"ב שגג בזה כי מי הגיד לו ממשמעות זו בשלמא היושבים באמצעית הקשת יכולים למדוד משני ראשי קשת ולהלן דמשני ראשי הקשת המה מעיר א' אלא שנראה כשני עיירות כיון שמובלע הוי כחד ואף יושבי האמצעית יכולין לבוא ע"י בתים לשני ראשי קשת דיינין להו כמו יושבי ראשי קשת לענין זה למדוד תחומין משם אבל ג' כפרים לא חשבינן להו כחד כיון דמובלע תחומין בשני דבשני עיירית לא חשבינן להו כחד אא"כ אינם רחוקים זו מזו יותר מקמ"א אמה והא דחשבינן בג' כפרים להיות שלשתן כאחד היינו טעמא דכל ב' כפרים הסמוכות זה לזה רשאין למדוד תחומין מכפר שני הימנית דחשבינן כחד דאמרינן מלי אויר שביניהן מכפר שלישי אם כן שאתה מתיר מכח מלי. תו לא יכול למדוד התחום מכפר צד שמאלו דהא אם יבא למדוד התחום מכפר צד שמאל מכח מה דאמרינן מלי מכח כפר ג' הימיני א"כ מפסיד התחום מכפר הימיני וצדקו דברי הטור שלא חילק:
 
 
-**(מחבר ס' י"ג) וחבל בו הרבה חייב.**נ"ב ביש"ש ב"ק פ"ג סימן כ"ז מפרש דאינו חייב על החבלות יתרות שעשה המוכה אחר שהשמיט והציל א"ע מן המכה דאף דהוי כאונס בעוד חם לבבו אבל אינו חייב על מה שלא דקדק בהכאות פצעי בעת שהוצרך להכות להציל עצמו אף שהי' יכול להציל את עצמו בהכא' קטנה דאין אדם שליט ברוחו לדקדק בצמצום יעו"ש באריכו' והמתקות דבריו:
 
+## Siman 405
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 405:1
 
-## Siman 425
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/405:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/405:1)
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 425:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/425:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/425:1)
+(מ"א ס"ק י"ד.) וצ"ל דדוקא בדאית נ"ב ולא נהירא דאם כן ה"ל להרי"ף והרא"ש לפרש דבדאית ליה פרי אחרינא אסור למאן דאפקא אבל העיקר מה שמצאתי בחי' ריטב"א בשם ר' יונה וז"ל דאפילו בשבת לא מיתסר מעשה שבת מפני שנעשה בו איסור העברה בר"ה או הכנסה והוצאה שלא אסרו במעשה אלא דבר שיש בו מעשה דהיינו שנעש' שום תיקון בגופו שזה נקרא מעשה והיינו דנקטינן בכל דוכתא מעשה שבת וטעמא מסתבר הוא:
 
 
-**(מחבר סי' ב') שאין דוחין נפש מפני נפש.**נ"ב יעוין שו"ת גאוני בתראי:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 405:2
 
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/405:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/405:2)
 
 
-## Siman 426
+(ש"ע סעיף ז') ואם הוא ליפתן בכדי נ"ב ע' ברמב"ם פ"ו מה' מתנות עניים הלכה ו':
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 426:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/426:1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/426:1)
 
+## Siman 409
 
-**(סמ"ע א') אם יש לו ממון להציל עצמו חייב לשלם.**נ"ב דלפי הסברא נראה דאף אם אין לו ממון בעת הצלה חל עליו לחוב לשלם כשתמצא ידו. ויעוין לשון הרא"ש בפ' בן סורר:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 409:1
 
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/409:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/409:1)
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 426:2
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/426:2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/426:2)
+(מ"א ס"ק י"ז) וצ"ע שבי"ד נ"ב י"ל דהטור איירי בענין שיוכל לבוא המשלח לידי מכשול עבירה כגון שנתן טובת הנאה להשליח אך מידת הכרי ידועה למשלח ועי"ז יודע אם תרם ובכה"ג איכא למיחש דילמא שמע אחר ותרם אך סמכינן שליח עשה שליחותו אבל תוס' והרא"ש והרמזים איירי שלא נתן טובת הנאה לשליח ואז לא יוכל לבוא לידי מכשול דמהיכי תיתי יבוא אחר לתרום שלא מדעת בעלים ואף אם תאמר משום טובת הנאה ליתן לאוהבו כהן מ"ה יתרום. מ"מ עדיין לא יבואו לידי עבירה דאם לא ימצא התרומה אצל הכרי סובר המשלח שאינו תרום:
 
 
-**(סמ"ע ב') והרמב"ם והרא"ש והטור לא הביאו.**נ"ב יעוין יש"ש ב"ק פ"ו סימן כ"ו ומובא במג"א סי' תקע"ד ס"ק וא"ו:
 
+## Siman 415
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 426:3
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 415:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/426:3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/426:3)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/415:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/415:1)
 
 
-**(ש"ך א') כתבו מור"ם ביו"ד סי' כ"ו.**נ"ב יעוין בחידושי ריטב"א לקידושין דף ח' ד"ה כלב רע ויעוין תוס' ב"ק דף ס' ע"ב ד"ה מהו להציל. ובפני משה על הירושלמי ס"פ החובל ובאס"ז לב"ק על דף קי"ד:
-תם ונשלם
+(מ"א ס"ק ה') ואם לא אמר הוי עירוב כמו שכתב כצ"ל:
 
 
 
-## Klalei Tefisa
+## Siman 422
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat, Klalei Tefisa 1
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 422:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Klalei%20Tefisa/r/1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Klalei%20Tefisa/r/1)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/422:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/422:1)
 
 
-**(בכללי דיני תפיסה) מדמצריך הספק פטר חמור פדיון.** נ"ב לפ"ד המפרשים הא דס"ד דגמ' דאי תקפו כהן מוציאין לא היה לאסור בגיזה ועבודה הטעם דס"ד להתיר ספק איסור בכור מטעם חזקה דיש לבעל הולד חזקה קמייתא שהיה שלו קודם שנולד ומוקמינן בחזקה זו שגם אחרי הלידה הוא שלו. וז"א רק לגבי בכור דאם קדוש בבכורה יצא מרשות בעלים. אבל בספק פ"ח אף אם היה פ"ח מ"מ עודנו ברשות הבעלים והרי הגונב פ"ח משלם כפל לבעלים ולא נפקע בזה חזקת מריה קמא:
+(ש"ע סעיף א') ומנחה מחזירין אותו. נ"ב טעה ולא הזכיר יעלה ויבא במנחה ר"ח או במנחה ער"ח שכח ולא התפלל עסי' ק"ח:
 
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 422:2
 
-## Dinei Migo
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/422:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/422:2)
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat, Dinei Migo 1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/1](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/1)
+(מ"א ס"ק ד'.) כמ"ש הרב"י ב"ב מה שתמה הב"י שלא נסתכל וכו' חלילה לומר כן על גברא רבה כרבינו מאיר אלא שר"מ רמי דר"י אדר"י דשני מימרות בירושלמי בשם ר"י מיתני וע"כ צ"ל דיש חילוק בין הזכרת גשם ובין אמירת המאורע דר"ח וחש"מ כיון דליכא שלשים יום שאין מזכיר יעלה ויבא בתפלה ובברכת המזון כמ"ש הרמ"א ומשה אמת ותורתו אמת:
 
 
-**(ש"ך סק"ו) אבל דבריו תמוהין כו'.** נ"ב דברי הש"ך תמוהים דהא הנ"י ביאר להדיא דלאפטורי משבוע' לא אמרינן מגו דהעזה אבל בממון מודה הנ"י דאמרינן אף מגו דהעז'. ומל' הר"ן שכתב להדיא בזה"ל ואפ"ה מהני לאוקמי ממונא וכן מדברי הקדמונים שכתבו בזה"ל דלאפטורי ממונא אמרינן מגו דהעזה נרא' מבואר שדעתם רק לאוקמי ממונא ביד המחזיק אמרינן מגו דהעזה וא"כ א"ש דברי הנ"י מה שתמה ר"פ הגוזל. דהתם לאו לאוקמא ממונא הוא רק להצריך את הנתבע שיתן לו הכלי אבל באמת דעת ר"ת דבממון בכל גוונא אמרינן מגו דהעז' כמבואר בל' התוס' ב"ב דף נ"ב. עכ"פ סרה השגת הש"ך על הנ"י מה שמשיג עליו כאן:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 422:3
 
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/422:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/422:3)
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat, Dinei Migo 2
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/2](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/2)
+(מ"א ס"ק ד'.) וכן יש להורות עיין בספרי דף ע"א ע"ג:
 
 
-**(שם) דהא מוכח בכמה דוכתי דאמרינן מגו ממעיז כשאינו מעיז.** נ"ב בדין מגו דהפה שאסר כו' לענין לאפטורי משבוע' עיין בדברי הבעה"מ בגיטין פרק הניזקין בסוגיא דשני כיסין קשורים. ומ"ש עליו שם הרמב"ן במלחמות בד"ה ועוד יש דבר קשה כו' שלפי פירוש הרמב"ן דעת בעה"מ דאף היכא שהיורש לא ידע לתבעו ורק מתוך דבריו של זה שאמר מנה לאביך בידי ואכלתיו פרס יכול הבן לטעון שיודע שאביו לא נפרע בכה"ג יש מגו דאי בעי שתיק מ"מ היה מחיוב שבוע' ע"פ הדין לולא תקנת חכמים שפטרו חכמים משבוע' את המשיב אביד':
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 422:4
 
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/422:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/422:4)
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat, Dinei Migo 3
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/3](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/3)
+(סק"ה ופליאה בעיני.) נ"ב ולא עיין יפה דהא בסוכה לא מפליג בין בקי לשאינו בקי כמו שפירש"י והר"ן בין שיצא או לא יצא בכל פעם צריך השומע לענות הללויה והך דר"ה לענין ברכות הוא אמנם לענין קריא' הלל לא דיבר שם כלום וסמך אמתני' דסוכה לכן דברי רי"ו תמוהים:
 
 
-**(ש"ך סק"ט) דכי האי גוונא אמרינן ביבמות.** נ"ב יעויין באס"ז ריש ב"מ ד"ה והאומר חצי שלי ול"נ לשר מקוצי.
 
+## Siman 432
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat, Dinei Migo 4
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 432:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/4](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/4)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/432:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/432:1)
 
 
-**(ש"ך סק"י אלא ודאי נמי משום חזק'.** נ"ב צ"ע דהתם מיירי בשגיטה יצא' מתחת ידה ואסורה לו ואין טענתו שלא נבעל' כ"א להצריך חליצה ולפי דברי היבם כבר יצאה ממנו מכל וכל כי בעלה ואח"כ גירשה ואינה עוד לא זקוקה ולא אשתו ומה"ת נאמר בגוונא כזה חזק' זו דאין אשה מעיז' פניה בפני בעלה. ויעויין בחמ"ח סי' י"ז סק"ב. ויעוין בש"ך לעיל סימן ס"ב סק"ה ובר"ן נדרים דף כ"א עמוד א' בדברי המתחיל ואיכא למידק:
+(ט"ז ס"ק ב'.) הקשה מהרש"י נ"ב ולי נראה דלק"מ דלקמן בסי' תרמ"א הביא ב"י בשם המרדכי וז"ל והאידנא מברכין על עשיית סוכה כמו שעשו החכמים התנאים והאמוראים לפי שבזמניהם שכל א' היה עושה סוכה לעצמו לפיכך היה מברך אבל עתה שא' עושה לכלן אין נראה שיברך העושה ושאר לא יברכו וסמכינין אהא דאמר רב שהוא מסדר להו אכסא דקידושא וכן עמא דבר עכ"ל ה"ה הכא מהאי טעמא אין נראה שיברך הבודק ושאר לא יברכו מ"ה מסדרו ליה ג"כ אכסא דקידושא ומפני זה גם כן לא מצינו שהיה מברך שהחיינו על זביחת הפסח:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat, Dinei Migo 5
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 432:2
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/5](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/5)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/432:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/432:2)
 
 
-**(ש"ך סקט"ו) ומצינו מגו להוציא.** נ"ב יעויין ברא"ש מס' שבועות פרק שבועות הדיינים דין י"ט מ"ש בשם מהר"י נמג"ש על הקושיא למה נאמן סטראי במגו דלהד"מ הא הוי מגו להוצי' (ובחדושי הר"י במג"ש שלפנינו לא נמצא מה שכתב הרא"ש בשמו מדין מגו להוציא יעו"ש) וזה לשון רמב"ן בחידושיו לב"ב דף ל"ב מאי קשיא לך כו' מגו דיכול לומר להד"מ יכול לומר סטראי כו' לאו קושיא הוא דאיהו נאמן לומר על מה שתפס סטראי נינהו באין נאמנותו על מנה שבשטר אלא על מה שפרע לו כו' ואף ע"ג דממילא מהני ליה מגו לגבות בו מנה שבשטר ולפי"ז ל"ק קושית הש"ך. גם יעוין בבה"ת שער י"ז ח"ב שכ' טעם אחר בדין מיגו להוציא כשיש שטר וזה לשונו דלקיומא שטרא מעליא אמרינן מגו ואכתי איתא לשעבודא לשטרא עכ"ל. וכן מורים דברי התשוב' במיוחסת סי' ק' שעיקר הטעם שהמגו באה להחזיק השטר בחזקתו הראשונה ותלינן שלא איתרע השטר משא"כ היכא שהדו"ד על תחלתו של שטר כמו בטוען עד שלא ארסתיך או בגוונא שמבואר בסימן פ"ב סי"ב יעו"ש בש"ך סקכ"ח ויעוין באה"ע סי' קנ"ז ס"ו. ויעוין בחדושי רשב"א שבועות דף מ"ב ע"א ד"ה ה"מ דפרעי' ובחדושי הריטב"א שם
+(ט"ז ס"ק ג') ול"ד לסוכ' וסעודה. נ"ב אין דבריו מדוקדקים דהכא נמי יכול להפסיק מבדיקה זו ויתן רשות לאחר לבדוק השאר ויברך כמ"ש המ"א ס"ק ו' ע"ש:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat, Dinei Migo 6
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/6](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/6)
+## Siman 433
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 433:1
 
-**(ש"ך סקי"ז בדיני מגו. וכן אשת איש הייתי וגרושה אני כו'.** נ"ב כסברת הש"ך דגבי כתובה אין להחזיק טענתה מצד שטר כתובה שלה משום שאין הבעל חייב כלום רק אם היא בתולה מבואר בחידושי רשב"א לכתובות דף י' ד"ה עוד למדת כו' יעו"ש שכ' להדיא כיון שחוב הכתובה אינו רק על תנאי שתהי' בתולה אף שהשטר כתובה בידה היה מן הדין שיהי' בעל נאמן נגדה בטענות פ"פ דאמרינן לה ברר שנתקיים כפי התנאי והא דהוצרכו לטעם חזקה אין אדם טורח בסעודה אינו רק משום כיון דרוב נשים בתולות נשאת וחזקה דגופה לכך לא היה נאמן לולי חזקה הנ"ל וכן הוא שם בר"ן בשם הרמב"ן ויעוין בחדושי ריטב"א והרא"ה ר"פ האשה שנתארמלה. אמנם מדברי הר"י במג"ש שמובא באס"ז לכתובות ר"פ הנ"ל בד"ה וכתב רב כו' נראה שלא סבר כסברת הפוסקים הנ"ל ודעתו שדין האשה כדין בעל השטר:
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/433:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/433:1)
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat, Dinei Migo 7
+(מ"א ס"ק ה') ושל שמן שמתירא להכניס' לחורין ולסדקין פן ישפוך השמן. מ"מ אין דינו כאבוקה וא"ת של שעוה כצ"ל ונ"ב דאל"כ קשה לכלול שמן בהדי אבוקה בחד בבא מש"ה כ' דתלתא דיני באבוקה אפילו בדיעבד צריך לחזור ולבדוק ונר שמן לכתחילה אסור מצד הדין אבל לא צריך לחזור לבדוק בדיעבד ובנר של שומן הוא מצד חומרא ונ"מ אם באיזה מקום לא קבלו עלייהו ודוק:
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/7](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/7)
 
 
-**(ש"ך סקכ"ב) ואדרבא אמרינן בריש פרק.** נ"ב יעוין בחידושי הריטב"א והרא"ה שגרסו התם אין שור שחוט לפניך ומפרשינן כלומר אין דבר מחוור לפניך. דגבי אשה אין דבר ברור דמגו דידה לאו מגו תרוצא הוא כו'. יעו"ש. ועד"ז י"ל שהיה מפרש רבינו שמשון דלאו מגו מעליא הוא משום דמ"ע לא. גם לפני בעה"מ הי' בגמרא גי' כנ"ל. וכעין דברי הריטב"א הוא גם בחדושי הרשב"א. רק בחדושי הרא"ה מפורש באריכות יותר דאין שור שחוט לפניך הכוונ' כיון דלאו מגו מעליא הוא ליכא בירור ע"י אותה מגו להאמינ' אם כן פשוט שבסגנון זה הי' מפר' רבינו לפי שיטתו דאינו מגו מעליא מחמת שהוא מגו שלא שכיח. אמנם לשון התוס' מורים דהלכה לא קבע רק כפי סיום דברים שכתב וכן לכ"ע היכא דלא שכיח כלל ע"כ. הרי שמדייק דל"ש כלל וי"ל שכוונתו כיון דר"ג דהל' כוותי' סובר מגו דל"ש גבי משארסתני נאנסתי ע"כ אין לנו לבטל מגו זו רק היכא דלא שכיח כלל:
+## Siman 435
 
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 435:1
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat, Dinei Migo 8
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/435:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/435:1)
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/8](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/8)
 
+(מ"א ס"ק ב'.) וצ"ע אם יברך. נ"ב בתר דאיבעי' הדר פשטיה בריש סי' תמ"ו ע"ש:
 
-**(ש"ך סקכ"ה) בדינו מגו. ל' זה מוטעה. אבל הענין נכון כו'.** נ"ב צ"ע דהא לפי דברי התוס' אין שם הטעם משום דלא הוי מגו אלא מפני שעד הצריך לשבועה אינו עד מדכתיב ע"פ שנים עדים יקום דבר משמע דנאמנים בדבור בלבד אבל העדים הצריכים לישבע קודם שיאמין דבריהם אין ממש בעדותם:
 
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat, Dinei Migo 9
+## Siman 440
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/9](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/9)
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 440:1
 
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/440:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/440:1)
 
-**(נה"מ סק"א בכללי מגו. עוד תמה על הרמב"ן כו'.** נ"ב הרמב"ן בחידושיו לב"ב דף ל"א ע"ב מקשה בעצמו קושיא זו ומדחה ודבריו מובאים בתומים:
 
+(מ"א ס"ק א'.) רשאי ליתן לו החמץ. נ"ב ואני מצאתי ראיתי ביש"ש פ"ט דב"ק סי' ך' דדוקא בגזלן אמרינן הרי שלך לפניך אבל לא בשומר ע"ש:
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat, Dinei Migo 10
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/10](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/10)
 
+## Siman 441
 
-**(נה"מ). הנ"ל ע"כ צ"ל בהאי.** נ"ב הרמב"ן בעצמו הקש' קושיא זו לשיטתו ותירץ תירץ אחר:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 441:1
 
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/441:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/441:1)
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat, Dinei Migo 11
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/11](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/11)
+(מ"א סק"א) ובש"ג כתב. נ"ב ואני אומר שהרא"ש ג"כ מודה שהקנין מהני והארכתי בזה דלא כהב"ח:
 
 
-**(נה"מ הנ"ל הרי מגו בממון לממון.** נ"ב צ"ע דהא יכולה שתאמר באמת מגיע לי אלף זהובים ורק מרצוני ואני מוותר ומוחל לך ואיני תובע רק מאה:
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 441:2
 
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/441:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/441:2)
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat, Dinei Migo 12
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/12](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/12)
+(ס"ק ו'.) לא קני משכון. נ"ב ומ"מ צריך התנאו שאין אחריות עליו דהיינו שהתנה בפי' אפי' אם יאבד המשכון דאם לא התנה בפי' אף ע"ג דלא קני משכון מדר"י מ"מ מקרי ש"ש עליו משום הך דשמואל אבד קתא דמגלא אבד אלפא זוזי אע"ג דשמואל איירי בדפריש מ"מ נגד המשכון הוי כפריש כמ"ש תוס' בפ' האומנין ד' פ"ב ד"ה לא וכו' ע"ש:
 
 
-**(נה"מ) הנ"ל. א"כ ה"נ.** נ"ב י"ל דלגבי יורשים הטעם כיון דעל היורשים ליכא שום חיוב רק מחמת אביהם ואמרינן דטענינן להו כל מה דהוי מצי אביהן למיטען וכ"כ בלקוחות כשנתבעי' על חוב מחמת המוכר שמכר לשם דאמרינן דילמא אם היה המוכר לפנינו היה טוען כך בברי ולא היה אפשר למחייבי' אבל הכא התביע' על הלוקח שיתן לו מה שמכיר אצלו שהוא שלו. ובסברא זו יש מקום עיון בדברי הרא"ש בפרק חזקת הבתים דף ל"ג דין י"ז שכתב בתירוץ הראשון והכא ליכא טענת ברי שאין ודאי ליתומים שקרקע זו אינה לקוח' בידו. ובתירוץ השני מסיק דגם בכהאי גוונא אמרינן כל מה דהוי מצי אבוהן למיטען ולהשביע טענו' ליתומים ומשביעין אפי' בשמא:
 
+## Siman 442
 
-###### Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat, Dinei Migo 13
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 442:1
 
-[https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/13](https://torahapp.org/share/book/Haggahot%20Imrei%20Barukh%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Dinei%20Migo/r/13)
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/442:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/442:1)
 
 
-**(נה"מ י"ד) בפנים. ואם כן החזרתי גופיה.** נ"ב לא מחוורין דבריו כיון דמגו דלא שכיח לא אמרינן ע"כ הטעם דאין נוח לו לאדם לפטור את עצמו בטענ' דל"ש דלא יאמן להשומעים כ"כ מהראוי לומר כשטוען פרעתי על שטר שלא יהי' נאמן דהא אם איתא דפרע למה הניח השטר דאין לומר שסמך א"ע שיהי' נאמן הן בטענות פרעון או בנאנסו דהא טענות אלו לא שכיחין ומה ולמה סמך א"ע על צורך פטור בטענת דלא שכיח נשאר' החזקה דשטרך בידי מאי בעי:
+(מ"א ס"ק א') כיון שהתחיל להחמיץ לכן ישרף נ"ב ר"ל דישרוף אח"כ כשנעשה חמץ וכמו שפסק הב"ח דחמץ גמור הנעשה בי"ט מבערו בי"ט ע' לקמן סימן תמ"ו מ"ש ססק"א. והרשב"א ס"ל כאידך פוסקים דאסרי לבער בי"ט מ"ה מוכרח לו' דלא פלוג רבנן:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 442:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/442:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/442:2)
+
+
+(ט"ז. ס"ק א'.) וראיה לזה מדכתי נ"ב ונר' דיש לתקן לשון הטור דבודאי גבי תערובות כתב דוקא שאין לאו בתערובות משמע הא אסור' דאוריי' איכא. ומ"ש אלא איסור דרבנן נמשך על ולא חמץ נוקשה וא"ת אם מרבינן מכל א"כ נוקשה נמי נרבי לאיסור י"ל דמסתבר לאוקמי' אתערובו' לאיסור כיון דבלא"ה כשהוא בעין אסור מדאורייתא דחצי שיעור הוא:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 442:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/442:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/442:3)
+
+
+(מ"א ס"ק י"ד) ומהתימ' על הטור נ"ב ולי לק"מ דהטור אוסר באכילה משום דאחשבי' אפי' למאן דלא ס"ל הך סברא מ"מ אסור באכילה מטעם שמא לא נחרכו יפה אבל מפני התערובות אזיל לשיטתיה דמסיק בס"ס תמ"ז דמותר לערב לכתחלה חמץ אדעת' דלשהותו וכ"פ בסי' תמ"ב בשיטת הרי"ף וזהו דעת הי"א שהביא הרא"ש אמנם פי' מ"א צריד לימוד היאך מוכח דאסור בהנאה מדלא קתני מותר באכילה ונראה דה"פ די"א הא' ס"ל דמורייס מותר באכיל' מטעם זה דחמץ' גמור ע"י תערובת מותר בהנא' וחירוך קודם זמנו אפי' בעין מותר בהנאה וחירוך ע"י תערובת מעלינן חד דרג' שמותר אפי' באכילה וחולק עליו דמוכח דאסור באכילה דא"כ הל"ל רבותא יותר חירוך קודם זמנו מותר באכילה ולפ"ז צדקו דברי הטור ונכון:
+
+
+
+## Siman 443
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 443:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/443:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/443:1)
+
+
+(מ"א ס"ק ה) ובשומר אומר ב"ב כבר כתבתי לעיל בסימן ת"מ בשם יש"ש דבשומר לא אמרינן הרי שלך לפניך ע"ש:
+
+
+
+## Siman 444
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 444:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/444:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/444:1)
+
+
+(בש"ע סעיף א'.) י"ד שחל. נ"ב ע' סי' תמ"ו סקכ"ג:
+
+
+
+## Siman 446
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 446:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/446:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/446:1)
+
+
+(מ"א ס"ק ב') לא מצרפי' לל"ת. נ"ב לתי' מהר"ם שהביא כ"מ מ"מ מוכח דלא הוי עשה דרבים:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 446:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/446:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/446:2)
+
+
+(שם) דגבי שופר לא שרי'. נ"ב ודבריו תמוהים דהא בסי' תקפ"ו מתי' אמירה לעכו"ם ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 446:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/446:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/446:3)
+
+
+(שם) דהא מיירי לאחר זמן. נ"ב וי"ל דשל"ה איירי בחמץ שנתבטל ואינו אלא מצות עשה דרבנן להשבית מביתו שמא יבוא לאכלו וכיון שנותן לעכו"ם תו ליכא למיחש שיבא יבוא לאכלו ועיין ברש"י פ"ק דפסחים דף ה' ד"ה כופה ע"ש ובזה יש ליישב כל הג' קושיות:
+
+
+
+## Siman 447
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 447:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:1)
+
+
+(מ"א סק"ה) דהרא"ש כ' סוף ע"ז. נ"ב נעלם ממנו מה שכ' הרא"ש בפ' כל שעה סימן ה' ע"ש כי הוא לא ראה אלא ראי' אחת ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 447:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:2)
+
+
+(שם) דחשוב קצת בדילי כיון דזמן הביעור והשבת' בע"פ הוא ועוד דהא חמץ כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 447:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:3)
+
+
+(שם) סק"ט א"כ צ"ל כמ"ש ובב"י סי' תס"ז כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 447:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:4)
+
+
+(שם כ') דין צונן דאסור הבשר בשם המרדכי נ"ב פ' כל שעה סי' תקע"ב:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 447:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:5)
+
+
+(שם) ואח"כ כ' בשם המרדכי. נ"ב שם סי' תקע"ח:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 447:6
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:6](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:6)
+
+
+(שם) בקערת חמץ והוא כ"ש אסור' דוקא רותחין עכ"ל כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 447:7
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:7](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:7)
+
+
+(בהג"ה) סעי' ג' ציון הגה"מ פ"א צ"ל אחר ויש מחמירין קודם וטוב להחמיר:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 447:8
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:8](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:8)
+
+
+(שם) ולפי מ"ש לק"מ לכן נראה לי. נ"ב דבריו סתומים ונראה דה"פ לפי מ"ש דהמרדכי מטעם עירוי אוסר אבל כ"ש מתיר אפי' חמץ בעין א"כ הדרא קושיא לדוכתא למה אוסר המרדכי אפי' צונן ע"ז קאמר לכן נראה דהמרדכי איירי בפילי. ולי הקטן שמעון הירש נראה דה"ק דהא מוכח מהגהת מיימוני דמטעם עירוי הוא דאוסר. דאי מטעם כלי שני. אם כן קשה דברי הגהות מיימוני אהדדי דבפ"א כתב ההגהות דאין לחוש לכלי שני (באמת בהגהה שלפנינו ליתא בפ"א רק הב"י הביא דאין לחוש בכלי שני בשם הגהות ע"ש אבל לא פרש על איזה הגה"ה כוון) ואם כן מעתה מי הוא היש מחמירין בכלי שני שהביא הרמ"א דהגהות מיימוני בפ' אחרון גם המרדכי שאוסרין מליגה בכ"ש היינו מטעם עירוי ומנ"ל לאסור כ"ש. וליכא למימר דהך דבעינן עירוי היינו לפלוט מכלי חמץ וכאן על ידי עירוי ס"ל דפולט. ומינה ראיי' להחמיר בכ"ש אם החמץ בעין זה ליתא דהא חמץ בעין אוסר המרדכי אפי' בצונן וגם הגהות מיימוני אוסר בצונן כשיש רוטב. וצ"ל דהך יש מחמירין קאי אתרנגולת ובדליכא רוטב א"כ מנ"ל דכ"ש אוסר ע"ז תירץ דהא דאוסר הצונן המרדכי היינו כשיש פילי ומעתה שפיר איכא למימר דהיש מחמירין הוא המרדכי וכשחמץ בעין אוסרין בכ"ש מדאוסר עירוי להפליט מכלי. וכ"ת א"כ צונן נמי אוסר כשהחמץ בעין יש לו' דצונן אינו אוסר בשר אלא כשיש פילי אבל הך חטה דנמצאת בתרנגולת דלית בה פילי אינו אוסר הצונן וק"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 447:9
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:9](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:9)
+
+
+(שם) חתיכת בשר רותח הקער' יש להחמיר כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 447:10
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:10](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:10)
+
+
+(מ"א ס"ק י"א) במקום הפסד ועוד נ"ל דאם יכול כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 447:11
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:11](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:11)
+
+
+(מ"א ס"ק ל"ח) דברי הש"ך בי"ד סי' צ"ו סק"ך והב"ח כאן ס"ג כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 447:12
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:12](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:12)
+
+
+(ס"ק מ"ב.) כמ"ש ס"ק א' ואפשר כתב הרי"ז כצ"ל. ונ"ב והובא לעיל סי' תמ"ב ס"ק א' ע"ש:
+
+
+
+## Siman 448
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 448:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/448:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/448:1)
+
+
+(במ"א ס"ק ד') הפוסקים ס"ל כר"ל וכ"כ כצ"ל מ"א:
+
+
+
+## Siman 452
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 452:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/452:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/452:1)
+
+
+(מ"א ס"ק א'.) אם הכלים ב"י אבל קודם שעה ה' שאע"פ כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 452:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/452:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/452:2)
+
+
+(ס"ק ה) או בסוף נ"ב כיון שהוא קודם שעה ה' וחד הגעלה צריך אם רוצה להשתמש ביור' בפסח אבל אחר שעה ה' אם נח מרתיחתו בלע צריך להגעילו תחילה וסוף כדאיתא בהרא"ש והטור:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 452:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/452:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/452:3)
+
+
+(שם) אלא טעם חמץ ל"א חו"נ בראיה זו איני מכיר דהתם טעם חטה משהו משא"כ בנדון דידן הטעם נרגש אמרי' ביה חוזר וניעור אמאי קאמר אח"כ מרתיח בה מים רותחים בלי שיעור בתחילה נמי יוכל ליתן מים רותחים בלי שיעור שא"כ להיות מלא אפי' אצבע או ב' פחות דהמים הם ס' נגדה כמו שאמרי' נגד שפתה וא"ל דאין מבטלין איסור לכתחילה א"כ גבי שפת' נמי ליחוש שמא יעלו הרתיחה ניצוצות על שפתה ולא על מקום הניצוצות הראשונים ויחזרו לתוך המים וכ"ת שבטל בס' הלא אין מבטלין איסור לכתחילה ועיין שיטות הגאונים יהיה דעת שלישית דהא לפירוש כיצד מגעילה אינו קאי אהגעלה ראשונה בשרוצה להגעיל בה דלדידיה לא צריך גדנפא וצ"ע:
+
+
+
+## Siman 454
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 454:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/454:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/454:1)
+
+
+(מ"א. ס"ק א') מוכח קצת דבא לידי חימוץ ונ"ב צ"ע הלא משנה שלימה דף נ"ט אין שורין המורסן מפני שהן מחמיצות:
+
+
+
+## Siman 455
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 455:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/455:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/455:1)
+
+
+(ט"ז ס"ק א') אלא העיקר דיש חימום ביום ובלילה. נ"ב אגב שיטפיה כ"כ דהא קתני בברייתא בהדיא בימות הגשמים חמה מהלכה בשיפולי רקיע לפיכך כל העולם צונן ומעיינות רותחין ע"ש:
+
+
+
+## Siman 457
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 457:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/457:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/457:1)
+
+
+(מ"א ס"ק ג') דהא בטור כ' שמותר וכו' והרא"ש פ"א דביצה תוורו בעיסה א' כ' מהרי"ל כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 457:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/457:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/457:2)
+
+
+(שם) דהא חולק עד מן המוקף. נ"ב ועבב"ח שזה שייך מוקדם לזה ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 457:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/457:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/457:3)
+
+
+(במ"א סק"ד) כל הפוסקים השמיטוהו. נ"ב לאסור בדיעבד:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 457:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/457:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/457:4)
+
+
+(שם) וא"כ שרי נ"ב מדלא פריך דגבי פסח אפי' בדיעבד אסור אלא ש"מ דכשר בדיעבד. ולי הקטן שמעון הירש נראה דאי' שם דר"י אוסר סריקין כמין גלוסקאות אלמא דמותר לעשות פת עבה ואנן קי"ל כר"י כמו שכ' הב"י ע' ט"ז סק"ה אלא על כרחך בדיעבד מותר:
+
+
+
+## Siman 462
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 462:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/462:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/462:1)
+
+
+(מ"א סק"א) וברא"ש משמע נ"ב ע' מהרש"א פסחים דף לח גבי רביעית היא ע"ש:
+
+
+
+## Siman 467
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 467:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/467:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/467:1)
+
+
+(רמ"א סעיף ב') אותן שנתלחלחו. נ"ב אעתיק לך דברי אגור שמשם לקוחים דברי רמ"א ועי"ז נבוא אל הביאור הובא בב"י וז"ל האגור שנשאל אביו על חטים שהיו שטוחים בעליה תחת הגג ועברו מים דרך הגג וזלפו על הדגן בקצת מקומות שהיו בהם כל כך מים שהיו טופח ע"מ להטפיח והשיב כי רא"ם וריב"א החמירו ואמרו גבי חטים (כיון שיש להם ביקוע) אם יש ריבוי מים אפי' לא נתבקעה אסורין החטים דבחטים לא צריך ביקוע מכל מקום לסמוך על ההיתר שכת' ראבי' והובא במרדכי הארוך לאכול מקצתה קודם הפסח או למכור לעכו"ם מעט מעט והשאר לישתרי מכח ספק ספיקא שמא לא ירדו עליהם מים ואת"ל ירדו עליהם שמא לא נתבקעו (ר"ל שמא לא נתחמצו) אבל החטים התחתונים שהם אצל קרקע העליה קרוב לוודאי שהמים ירדו שם עד עובי אצבע ואותם יזרק והשאר מותר להשהותן. אבל לאכול מהם בפסח דאף על גב דלענין בל יראה יתבטלו הספיקות ברובן לגבי אכילה דהוי במשהו לא מקלינן עכ"ל ולכאורה דבריו אלו אין להם הבנה. ונראה לי דהשאלה כך היה ע"י דליפת הגג זולף על הדגן בקצת מקומות וגם דולף טורד היה סמוך אצל שטוח התבואה עד שהמים ירדו בקרקע העלי' תחת דיגון התבואה ועתה תוכל להבין התשובה שעליו והנה מה שכת' ברמ"א אותן שנתלחלחו אסורות אבל שאר מקומות וכו' זה אינו מבואר בדברי האגור. אלא שהיה קשה לו אם נפרש דברי האגור דקאי אאותן שלא נתלחלחו הא בלאו הכי ספק ספיקא מותר אפי' בנתחמצו ממש חדא שמא אכלו כבר מן האסורים ואם תמצא לומר לא אכלו יש שיאכלו עתה מן ההיתר כמו בטבעת ע"ז שנתערב ונפל א' מהן לים והותרו כולן להנות ביחד ואין לך כל מצה שלא יהיה יותר תרתי תרתי כמו שהאריך בזה הט"ז סק"ד עכ"ל ביאר רמ"א זה שכתב האגור לאכול מקצתה או למכור לעכו"ם מעט מעט. היינו אותן מקומות הידועים שנתלחלחו ושאר הכרי א"צ לאכול או למכור קצת מהם ובכל מקום שרי מכח ספיקא. ובזה יתורץ קושית הט"ז וזה שהרמ"א אינו מתיר באכילה קאי במקום שאין ספיקא שיש לו חטים אחרים כשרים בלי ספק למצת מצוה כמ"ש בכל בו. אמנם אם אין לו חטים אחרים מותרים אפי' באכילה דספק ספיקא מהני אפי' באיסור דאורייתא ודוק:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 467:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/467:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/467:2)
+
+
+(מג"א ס"ק י"ב.) וע"כ לא פליגי אלא בלתיתא. נ"ב ר"ל כיון דעסיק בי' לא אתי לידי חימוץ ואיני יודע מה מקשה דבסעיף ב' אע"פ שלא נתבקעו אפי' לא הוי ודאי האי סברא כיון דמינח ניחא הוי חמץ מ"מ כיון דהוי ספיקא דאורייתא שמא אע"פ שלא נתבקעו הוי חמץ אבל הכא דאיירי באיסור משהו הוי ספיקא דרבנן. גם מה שתירץ דהלשון אתי לידי חימוץ דהוי ספק משום הכי הכא מותר דהוי ספיקא דרבנן קשה דידיה אדידיה דהא בס"ק י"ו כתב דספק לא נתחמצה לא הוו ספק דהוי ספק חסרון ידיעה. ע"כ נראה כמ"ש ול' אתי לידי חימוץ יש לכוון דהטור ס"ל דצונן אינו מחמיץ והני חיטי דטבעי בחישתא היינו כל זמן שהם במים אינם מחומצים אבל לאחר שיצאו מן המים אתי לידי חימוץ:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 467:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/467:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/467:3)
+
+
+(מ"א סקט"ו) א"כ מוכח דאוסר אפילו בצונן. ונ"ב וליתא דעיסה שאני דע"י המלאכה מתחמצת ע"י חטה חמוצם שהיתה במים וכן כתב הט"ז חקי"ג ע"ש ודבריו נכונים. וכן מוכח בב"י אבל קשה אמאי לא קאמר דלא חיישינן שמא היתה החטה במים דאמרינן כאן נמצא וכאן היה דהוי ממקום למקום:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 467:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/467:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/467:4)
+
+
+(במג"א ס"ק כ"א) דאם נמצאת החטה בעיסה אוסרין כנ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 467:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/467:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/467:5)
+
+
+(שם) אבל בעיסה הוי מזמן כצ"ל:
+
+
+
+## Siman 471
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 471:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/471:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/471:1)
+
+
+(מ"א סק"ד) מיהו קשה נ"ב אשמיטתיה תו' בפ' ערבי פסחים דף ל"ד ד"ה סמוך וכ' ע"ש:
+
+
+
+## Siman 472
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 472:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/472:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/472:1)
+
+
+(ט"ז סק"ה) בלא טעם דמוסיף אלא שמא ישתכר. נ"ב ולי נראה דצריך תרווייהו טעמי דמטעם מוסיף אינו אסור רק בהסיבה ומשום משתכר אסור אפי' שלא בהסיבה וגם צריך לטעם מוסיף היכא דשתה רביעי' שלא בהסיבה כיון דשתה שלא כתיקון חכמים לא חיישינן שישתכר כמו דלא חיישינן בכוס ג' או ד' עם שהוא משתכר כיון דתקינו להו רבנן. משום הכי קאמר דאסור מטעם מוסיף:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 472:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/472:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/472:2)
+
+
+(מ"א סקט"ז) שבזכות נשים. נ"ב אגב שיטפי' לא דק דזהו פרש"י אבל התו' לא ניחא להו מדקתני אף ע"ש:
+
+
+
+## Siman 473
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 473:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/473:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/473:1)
+
+
+(מ"א סקי"ג) משמע דאין יוצאין בכמושין נ"ב כן   כתב הריא"ז בשם הירושלמי פ"ב הלכה ה' דבעלין פסולון וזהו חומרא גדולה מאד דהיאך יעשה ישרה אותו במים חיישינן משום כבוש יניח אותו בלא מים חיישינן משום כמוש ופוק חזי מאי עמא דבר דנהגו לצאת בכמושין וכדי ליישב המנהג חפשתי במקור הדין בירושלמי ד"ק וז"ל בין כמושין (ר"ל דקאי אמתני' דגרס בין כמושין) אית תניא תרי אבל לא כמושין אמר רב חסדא מ"ד כמושין בקלח ומ"ד לא כמושין בעלין עכ"ל ומזה פסק דאין יוצאין בעלין כמושין והנה זה לפי גי הירושל' דגרס במתני' בין כמושין דצריך לתרץ הברייתא שלא תקשה אמתני' אבל לפי גי' שלנו דגרס בין יבשין איכא למימר דהברייתא אתיא כאידי מ"ד ואנן פסקינן כר"מ וכחכמי' שלו וכראב"צ וכן מצאתי בראב"ן דף ע"ג דיוצאין בכמושין ועוד מדאמר ר"א ל"ש אלא בקלח אבל בעלין לחין אין יבשין לא מדאמר ר"א יבשין ולא אמר כמושין משמע דכמושין כשרים דהאמת היה לפ' דבריו כמו שכת' הרשב"ם בפסחים דף ק"א ד"ה לקיבעא קמא וכו' והא דאמר לחין לאו דוקא כמו שכת' הרא"ש פ' לולב הגזול סימן י' ע' שם ומשום הכי השמיטוה הפוסקים דין זה דלא צריכין דיחיד ורבים הלכה כרבי' ודוק:
+
+
+
+## Siman 475
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 475:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/475:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/475:1)
+
+
+(ש"ע ס"א) ויברך על אכילת מרור. נ"ב ובי"ד סימן שכ"ח פסק שמברך להפריש תרומה או חלה והוי כתרי מילי דסתרי אהדדי ונראה משום דחלה בזמן הזה מדרבנן אפי' בארץ כשאין כל ישראל עליה כמו שכת' בסי' שכ"ב וכמה חילוקים יש בין חלה דאורייתא לדרבנן ולהורות שהחלה שאנו מפרישין עכשיו שהיא מדרבנן מברכין בלמ"ד להפריש חלה:
+
+
+
+## Siman 482
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 482:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/482:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/482:1)
+
+
+(ט"ז סק"א) ולענ"ד דיש חילוק. נ"ל דבריו תמוהים דאם כן ברייתא דדובשנין פשיטא דאין שם מצה עליהם וא"כ מאי צריך הרא"ש לדחוקי הברייתא בזמן שבית המקדש קיים ע"ש:
+
+
+
+## Siman 489
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 489:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/489:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/489:1)
+
+
+(במ"א סק"א) הקשה הכ"מ נ"ב כ"ז כתב הר"ן סוף פסחים וסוף סוכה:
+
+
+
+## Siman 493
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 493:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/493:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/493:1)
+
+
+(מ"א סק"ו) ובדבר שיש לתלות שאין מתכוין לאיסור נ"ב תמהני אם יצא זה מפיו הלא בתספורת אם קצת המקום א' יסתפרו עד ר"ח אייר וקצתן יסתפרו מל"ג בעומר ואילך פשיטא דהוי לא תתגודדו אפילו לפי תי' ראשון דמשני גבי מלאכה לא הוי ל"ת דאומר מלאכה הוא דלית ליה דהא מקצתו מתנגדן למקצתן בעיר א' דהא לכ"ע צריך לנהוג איסור ל"ג ימים וזיל הכא ליכא ל"ג וזיל הכא ליכא ל"ג. גם מה שכתב דלמסקנא דרבא לא מחלקינן בהך סברא דהרואה אומר וכו' באמת למסקנא נמי סברא תלמודא לסברא נכונה דהא קאמר תלתא ש"מ דעשו כדבריהם ולא קאמר ש"מ מהא דפיחת המעזיבה או משוקת יהוא. אלא משום דמצי למידחי הרואה אומר לאפושי אויר קעביד או לאפושי מיא קעביד וכן כ' מהרש"ל ביש"ש בפ' ה' סוף פ' י' ע' שם:
+
+
+
+## Siman 494
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 494:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/494:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/494:1)
+
+
+(מ"א בהתחלה) מה שהקשה עוד. נ"ב ע' בראב"ח פ' אמור:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 494:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/494:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/494:2)
+
+
+(מ"א שם) בטעם התחתון בפתח. ובטעם העליון בקמץ כצ"ל:
+
+
+
+## Siman 497
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 497:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/497:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/497:1)
+
+
+(מ"א סק"ו) ומהרש"ל תפס לו שיטה אחרת נ"ב תמהני עליו איך תפס שיטת ירושלמי ושבק תלמודא דידן בשבת דף ע"ה הצד חלזון והפוצעו אינו חייב אלא אחת והיינו משום צידה אבל על הפציעה אינו חייב שאין פציעה בכלל דישה דקסברי רבנן דאין דישה אלא בגידולי קרקע ומ"ה תלמודא דידן פליג אהך דירוש' פרק כלל גדול רבנן דקסרי אמרי כהן דצייר כוורא וכו' דבר שאתה מבדילו מחיותו חייב משום קיצר דכשם שאין דישה אלא בגדולי קרקע ה"ה שאין קצירה אלא בגידולי קרקע והך דירושלמי אתיא כר"י דמחייבא פציעה משום דישה ה"ה הצד דג חייב משום קצירה ולית הילכתא כוותיה אח"כ מצאתי בחידושי רשב"א שלא במקומו בשבת דף ק"ז שכ' בשם הרמב"ן וכמ"ש ע"ש וששתי. ועיין במהר"ם דף ע"ה ד"ה הצד חלזון ע"ש וליכא לאקשויי אי רבנן דקסרי אתיא כר"י איך תני שם ה"ל ג' מ"ד הצד חלזון חייב א' דלית ביה משום צידה וחייב משום נטילת נשמה למה אינו חייב נמי משום קוצר. י"ל דחלזון עולה מן הים להרים א' לשבעים שנה כמו שפרש"י במגילה דף ו' והביאו המזרחי צד חלזון שאינו עוקר החלזון מגידולו ודו"ק:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 497:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/497:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/497:2)
+
+
+(שם) מיירי בדג שהוא ניצד. נ"ב ותימא איך אפשר לומר כן אם כן להירוש' איך אפשר לאכול דג חי בי"ט דהא אם לוקח דג מן המים חייב משום קוצר וקצירה אסור בי"ט אלא דהירושלמי איירי דוקא שנוטל ממקום חיותו היינו הביברין שעל הארץ שאוכלין שם מן הגידולי קרקע אבל לא כשנוטלו מן הארגז מנוקב וכ"ש כשנוטלו מן כלי מלא מים:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 497:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/497:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/497:3)
+
+
+(ס"ק י"ד) דלמסקנא דאמרינן נ"ב ע' בהרא"ש פ"ק דביצה סי' ט"ו דמוכח אפילו במדדין חיישינן שמא אזלי לעלמא ובעיקר קושייתו לק"מ כמ"ש הש"ך בי"ד סי' ר"י ס"ק נ"ו שהר"ן ס"ל כשו"ת הרא"ש ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 497:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/497:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/497:4)
+
+
+(ט"ז ס"ק ט) ויש לי לדקדק למה הוצרך ר"א נ"ב לקמן דהכריח ר"א לאוקמא פלוגתא אפילו במקושרים מהך מימרא דפסחים דף יו"ד הניח עשר ומצא תשע היינו פלוגתא דרבי ורבנן והתם איירי במקושרין כמ"ש התוס' שם:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 497:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/497:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/497:5)
+
+
+(ט"ז ס"ק ט') אלא דבר זה יש ללמוד מבכור נ"ב ולא ראיתי מעולם רבנן קשישאי דחשו לזה. ואין הנכון דומה לראיה דלפרש"י הטעם משום דהוי כדן את הדין אין זה אלא בבכור דהוי כדיני ממונות שע"י פסק הדיין מוציא ממון מרשות זה לרשות אחר ה"נ יוציא הבכור מרשות הקדש לרשות כהן ע"י הוראתו משא"כ בהלכות איסור והיתר ואי משום מוקצה הא אתמול מוכן לכלבים היה ומוכן לכלבים הוי מוכן לאדם. וא"א למצוא אלא באיסור בשר בחלב לח בלח שאסור לכלבים מאתמול בבשר בחלב אמרינן חנ"נ וצ"ל שנתוסף היתר ס' פעמים נגד התערובות א"כ על הרוב הזה אנו דנין וזה היה לו חזקת היתר כנלע"ד ועיין ת"ה סימן צ"ד ע"ש:
+
+
+
+## Siman 498
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 498:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/498:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/498:1)
+
+
+(מ"א ס"ק כ"ה) ומשום שמחת י"ט שרי. נ"ב שגג בזה דהרא"ש כתב ה"ט לב"ש לשחוט לכתחלה. אבל לב"ה אם שחט אין הכיסוי מעכב אכילה וטעמא דב"ה משום מצות כיסוי דם שרינן וכמ"ש מהרש"א ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 498:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/498:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/498:2)
+
+
+(שם) שרי לכסות בו אם שחט נ"ב ר"ל ואותו עפר אינו מוכן מ"ה אינו שרי אלא בדעבד שלא לעבור מצות כיסוי משא"כ אם הוא מוכן ותיחוח אפילו לכתחלה שרי כמו אפר כירה מוכן הוכיח מהר"מ בחידושיו ממה דפריך והא קעבד גומא מאי פריך אימא דאיירי תיחוח לגמרי אפילו סביב נמי א"ו כיון דאיירי בדקר נעוץ שהיה מוכן ובעפר תיחוח לגמרי אפילו לכתחלה שרי ע"ש והדין עמו. אבל הראיי' יש לסתור די"ל דע"כ איירי בשאינו תיחוח לגמרי דאל"כ למה לי דקר נעוץ אי משום הכנה. משום כיסוי אנו מתירין מוקצ' לכסות בעפר שהוסק בי"ט כדאמרינן בירושל' א"ו דאיירי בענין שעושה גומא וכיון דאיכא תרתי איסורא הכנה וחפירת גומא לכך צריך נעיצת דקר:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 498:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/498:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/498:3)
+
+
+(שם) דקמשווה גומות. נ"ב קשה לי מי גרע מחופר גומא וא"צ אלא לעפר פא"א ואיסורא דרבנן דחינן כדי לקיים מצות כיסוי כדאמרי' בירו' הנ"ל וצ"ע לדינא:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 498:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/498:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/498:4)
+
+
+(שם) ופשוט דבעפר נ"ב וכגון שכל המקום סביב העפר תחוח וכמ"ש תו' דף ח' ד"ה בעכר תחוח אבל כשהקרקע קשה סביב הגומא ותחוח באמצע וניכרת הגומא אע"ג דחופר גומא וא"צ אלא לעפרא פא"א הוא לא שרי לב"ה לשחוט לכתחלה משום שמחת י"ט כ"א בדיעבד אם שחט:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 498:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/498:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/498:5)
+
+
+(ס"ק כ"ט) אסור לטלטלן. נ"ב וקשה דהא אכתי עומדין למלאכתן ראשונה ולפי מה שפירש הראב"ן ואם עפר חם וראוי לצלות בו ביצה מותר דמתוך שהותרה לטלטל האפר לצורך ביצה שראוי לצלות בו יוכל נמי לטלטלה לכסות פשיטא שמותר ע"כ שטעות נפל בדפוס וצ"ל מותר לטלטל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 498:6
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/498:6](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/498:6)
+
+
+(ט"ז ס"ק י"ב) לסמוך עליהם שלא לבטל נ"ב דברי תימא הם כיון ששחט אין הכיסוי מעכב אכילה ומה שמחת י"ט שייך הכא וכ"כ בתו' דף ט' ד"ה גלגל עיסה ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 498:7
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/498:7](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/498:7)
+
+
+(מ"א ס"ק ל"א) עושה איסור דעביד גומא אין זה מדוקדק דהא הך חפיר' א"צ אלא לעפרא פטור ואין אסור אלא לכתחלה מדרבנן כי היכי דשרינן מוקצה לטלטל משום מצות כיסוי אף ע"ג שאסור מדרבנן ה"נ דחינן הך איסורא מפני מצות כסוי:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 498:8
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/498:8](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/498:8)
+
+
+(בט"ז ס"ק כ"א) וא"כ ה"נ בכל חלק יש עכ"פ דם חיה או עוף. נ"ב ולי נראה דמיירי ששחט העוף בקצה א' ונשכח ממנו המקום ששחט ושפיר פסק המהרש"ל שמא לא יכסה המחויב בכיסוי ונמצא טורח בי"ט שלא לצורך.
+
+
+
+## Siman 499
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 499:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/499:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/499:1)
+
+
+(מ"א סק"ט) וצ"ע מ"ש מגרעינין וכו'. נ"ב מ"ש בגליון השגה ע"ז ותורף דבריו כיון דחלבים חזי לכלבא ושונרא לאו נולד הוא לפי מה דקי"ל כר"ש בנולד שמתחל' ראוי לאדם ועכשיו מאכל בהמה לא נולד הוא ע"ש באריכות. ואין אני רואה דבריו דדוקא בקליפין ועצמות דהוא מאכל בהמה. אבל חלבים אין עומדים לאכילת כלבים שהיא דבר שנמכר כפלים בבשר ומידי דחזו לאדם לא שדי לכלבים וכמ"ש סי' ש"ח ס"ק נ"ו בשם המאור דכל מידי דבר אכיל' דלא חזי למיכל עד מ"ש לכלבים נמי לא קאי ולא מטלטלי ע"ש אבל נרא' דלאו נולד הוא והשתא נמי אוכל הוא אך ארי' הוא דרביע עלי' וכמו שפי' רש"י בשבועות דף כ"ד וכן מוכח הסוגיא שם ומ"ש תו' בשבת דף מ"ו ד"ה מי יימר גבי נדר דהו' מוקצה אבל לא נולד ע"ש:
+
+
+
+## Siman 502
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 502:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/502:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/502:1)
+
+
+(מ"א ס"ק ט) ולי צ"ע דאדרבה וכו'. נ"ב הא דלא מקשה על הרא"ש. משום דפי' לקמן בסי' תרל"ב דכוונ' הרא"ש דוודאי אמרי' לבוד אף להחמיר דחשוב כאילו שניהם סמוכים זה לזה מ"מ לא אמרי' לבוד להחמיר שיהיה מעורב סתום בסכך פסול ע"ש וקשה לי טובא דמקוד' לזה מסתפק הרא"ש אם יש סכך פסול ב' טפחים מזה ומזה ואויר פחות מג' מפסיק אם מצטרף הסכך פסול או לא וקשה ספיקתו פשיטא דמצטרפין דאמרי' לבוד אלא ע"כ דס"ל להרא"ש והטור דאפילו להיות שניהם סמוכים זה לזה על ידי לבוד לא אמרינן לבוד להחמיר אבל נראה ליישב קושית מ"מ דמש"ה לא דחי תלמודא דשאני התם דלא אמרי' לבוד להחמיר משום דאכתי הוי ש"מ מסיפא דהתם לא אמרינן לבוד באמצע לקולא דהתני התם מקצת טומא' דבבית ומקצתה לנגד ארובה הבית טמא וכנגד הטומאה טמא אמאי נימא לבוד ועל מה שעליו יהיה טהור נגד הטומאה לכך דחי שאני טומאה ועוד נראה דודאי מן הצד אמרי' לבוד אפילו לחומרא רק באמצע פסק הרא"ש דלא אמרינן לבוד לחומרא דהא דאמרינן לבוד באמצע היינו מטעם דאמרינן הלכתא כרבינא לקולא משא"כ אם הלבוד לחומרא הלכתא כרב אחא שהוא לקולא בכה"ג ודרך מקר' מצאתי כן בסמ"ע סי' ש"ן ע"ש. וכל זה לדידן אבל למ"ד דס"ל דאמרינן לבוד באמצע לדידיה אמרינן לבוד בין לקולא בין לחומרא ומ"ד דלא אמרינן לבוד נמי לא מחלק בין לקולא בין לחומרא ומש"ה דחי תלמודא שאני טומאה דהילכתא גמירי לה. ובזה נסתלקה קושית מ"א מהא דמוכח בעירובין ד' ט' לגבי לחיים באנו לפלוגתא דרשב"ג ורבנן דאמרי' לבוד לחומרא לרשב"ג היינו בלבוד מן הצד. ומזה מוכח כדברי ב"י כשמגיע השולחן סמוך לארץ ושלא כדין השיג עליו הד"מ דמן הצד מוכח דאמרינן לבוד אפילו לחומרא ובזה נסתלקה תלונת שו"ת חכם צבי סימן נ"ט וז"ל ולא משום שאני חושש למ"ש הרמ"א סימן שע"א בי"ד דלא אמרינן לבוד להחמי' דבמחילת כת"ר אישתמיט' תלמוד ערוך בעירובין דף כ"ה הרחיק מן הכותל פחות פחות מג' לא הועיל ופרש"י דהוי כמחיצה ע"ג מחיצה הרי דאמרינן לבוד אפי' להחמיר ע"ש. ואני או' מ"ט שבק הך דעירובין דף ט' גבי לחיים ולא מותיב מיני' משום די"ל כמ"ש דמן הצד אמרינן לבוד אפילו להחמיר אך באמצע לא אמרינן. א"כ בהך דעושין פסין נמי כיון דהוי מן הצד אמרינן לבוד אפי' להחמיר וק"ל:
+
+
+
+## Siman 505
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 505:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/505:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/505:1)
+
+
+(מ"א ס"ק א') ולמאן דשרי במוקצה הכל שרי. נ"ב רבי' נתקשו בזה מכח סברת מהרש"א דהא מ"מ מקצה מדעתו והוי נולד מ' מוקצ' ולק"מ דמהרש"א כתב זה לפי ס"ד אבל למסקנא לא ס"ל הך סברא אלא למאן דשרי במוקצה אם היות שתרנגולת עומדת לגדל ביצים מ"מ לא יצאה מתורת אוכל ודוק:
+
+
+
+## Siman 506
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 506:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/506:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/506:1)
+
+
+(ט"ז סעיף קטן ה) וכתבו התו' בפ"ק וכו' נ"ב ולי נראה שזה שכתב בירושלמי היינו לב"ש או לב"ה אליבא דר"י. אבל לפי מה דקיימא לן כר"י דשם שמוליכים ולא יסברו העולם שהוא תרם בביתו. ולפי' האחר שפי' הר"ש שצריך שיודיעוהו דפעמי' אינו טהור הכהן ואסור בתרומ' ועני כמו כן אין ראוי לטמא טהרותיו של חבירו לא שייך האידנא דאין מדקדקין עכשיו על טומאת אוכלין הגם בחלה בטומאה היוצא מגופו נזהרין. י"ל דכל הפוסקים לא ס"ל הך טעמא:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 506:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/506:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/506:2)
+
+
+(מ"א ס"ק ח'.) לכן נראה דאין לו תקנה. נ"ב ולא נהירא דכדאי אלו הפוסקים ר"ח והרא"ש ובעל התרומות וראב"ד ור"ן וראב"ן שפסקו לקולא להפריש חלה וליתן לכהן קטן או לגדול שטבל לקריו ואף לכהן טמא דיוכל לבטלה ברוב ויכול לאכול כדקיי"לן בהל' חלה סימן שכ"ג. ואי ליכא כהן אוכל והולך וישייר פחות מכזית ויכפה עליו כלי עד מוצאי יום טוב כמו שאר חמץ שנשאר אם אין לו עכו"ם בסימן תמ"ד ס"ק ה'. ולפסק מ"א קשה הא מפקיע מחלה בידי' כנ"ל לפסק הלכה:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 506:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/506:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/506:3)
+
+
+(שם ס"ק י) ונ"ל ראיה וכו'. נ"ב ויש אומרים דאין משם ראיה דבשלמא בנידון דידן אסור לאפות מדאפשר לחלק בעיסה ויניח העיסה עד אחר י"ט משא"כ התם אי אפשר למיעבד הכי דא"כ כל העיסה יהיה חמץ. ואני אומר מ"מ יש ראיה דהא לפי מ"ש תו' שם במתני' דאין שורפין תרומה בי"ט אינו אלא מדרבנן דגזרי' תרומה אטו קדשים ואם כן וודאי קשה יהיה החלה אסור לאפות דהא אפשר לחלק העיסה והחלה ישרפנו דהא אין איסורה אלא מדרבנן ומדאורייתא מותר ואם כן איסור' דרביע עלה רק מדרבנן כמו הכא ודו"ק:
+
+
+
+## Siman 507
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 507:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/507:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/507:1)
+
+
+(מ"א ס"ק ד') משמט דחד טעמא נינהו. נ"ב ולי נראה דה"פ הרי"ף והרא"ש אסרו להו רבנן כלו' שאסרו חכמים עוד מטעם חדש גזירה שמא יעלה ויתלוש וא"ת הכל קשה למה צריך לב' טעמים וע"ק דהא עצים שנשרו מילתא דלא שכיח ואמאי גזרו בהו רבנן שמא יעלה ויתלוש וניחא לי בזה דאם יושב ומצפה לא שייך טעמא דנולד כמ"ש תוספות בחולין דף י"ד בד"ה מחתכין אך אם יושב ומצפה שכיח שנושרין אם כן אסו' שמא יעלה ויתלוש. וא"ת ל"ל הנך טעמים כיון דביו"ט אחר שבת אסור משום הכנה י"ט דעלמא גזרינן משום יום טוב אחר שבת כדאמרינן לעיל גבי ביצה תי' מהר"ם שיף ומגן אברהם וט"ז גם דברי מהרש"א יש לכוונתם על דרך זה והוא הנכון דלא דמי לביצה דהתם גזרי' אי שרי ביצה נולד ביו"ט שרינן נמי ביצה הנולדה ביו"ט אחר שבת אבל הכא ליכא למגזר אם שרינן ביום טוב עצים שנשרו אתי למטעי אם נשרו עצים בשבת למשרי ביום טוב דבין י"ט לשבת לא טעו אינשי ולשיטת הר"ן בלא"ה לא קשה דיום טוב אחר שבת היא גופא מדרבנן ואי נגזור יום טוב אטו יו"ט אחר שבת הוי גזירה לגזירה. ומעתה קשה מאד על שיטת מהרש"ל דהוי הכנה דאורייתא ובפ"ק בס' יש"ש סי' י"ו בהשיגו על ר' יחיאל ע"ש לא ניחא ליה להך תו' ראשון א"כ הקושיא במ"ע ופסק ר' יחיאל שריר וקים:
+
+
+
+## Siman 512
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 512:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/512:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/512:1)
+
+
+(מגן אברהם סעיף קטן ה') משמע בתוס' וכו' נ"ב לפי מ"ש בסי' שכ"ד סק"ד דחשבינן שיווי אוכלין ע"י הדחק בלא חתיכה לק"מ דאיכא למימר דכל הך סוגיא דאמר אביי לרב יוסף לר"י הגלילי הני סופלא לחיותא אזלי לרב הונא דקא משני אליביה והא ס"ל שיווי אוכלא אסור והני סופלי אפילו נאכלין ע"י הדחק שיווי אוכל הוא משא"כ לדידן דקיי"ל כר' יהודה שינוי אוכלא מותר מ"ה פסקו סתם מותר לטלטול וליתן לפניהם. אבל בלא"ה לק"מ דה"ק מותר לטלטל מזונות וליתן לפניהם בדבר שראוי למאכל בהמה כמות שהוא ואשמועינן לאפוקי מדעת בעל המאור דאוס' כל טלטול מאכל לר"י ואנן קיי"ל כר"י הגלילי:
+
+
+
+## Siman 513
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 513:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/513:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/513:1)
+
+
+(מגן אברהם סעיף קטן ג'.) דהוי דשל"מ נ"ב עיין בתשו' צ"צ מה שהקשה מגמרא דביצה דף ג' ע"ש ולכאורה עלה בדעתי דלק"מ דהא אליבא דס"ד הבין דבמלתא דרבנן לא אמרינן דשל"מ כי ר"א במסקנא חדית לן הך דינא ואמר לי מורי הגאון זצ"ל דמאן דקמותי' שפיר קמותי' דלפי האמת קשה ל"ל לרב אשי לו' ספק יו"ט ספק חול ואפילו בספיקא דרבנן אמרי' דשיל"מ לא בטיל לא הל"ל לר"א אלא בוודאי דרבנן אמרי' דשיל"מ והדקתני וספיקא אסורה שנולד ביו"ט ספק טריפה:
+
+
+
+## Siman 514
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 514:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/514:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/514:1)
+
+
+(בט"ז ס"ק ה') וצ"ע מאי שנא וכו' נ"ב ולק"מ דוודאי לא לחנם לוקח עץ דולק מצד זה ומנוחה בצד זה. אי משום שבצד זה יקדיח הקדירה מרוב אש או בצד שני ליכא עצים כדי צרכו לבשל הקדירה ואין לו אש אחר נמצא צריך לאוכל נפש וכיבוי לצורך אוכל נפש מותר כמו הבערה אבל פתילה דולקת ליכא בי' אוכל נפש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 514:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/514:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/514:2)
+
+
+(מ"א ס"ק ז') דאל"כ לא הוי קשה נ"ב ואין לומר דה"פ וקייל"ן כרבנן דגרם כיבוי מותר כשיש פסידא אם כן במקום דליכא פסידא אינו אסור אלא מדרבנן אם כן אמאי קתני בברייתא המסתפק ממנו חייב. דע"כ צ"ל אף לדברי הרא"ש דהא דקא חייב היינו מכת מרדות כמ"ש התוס' דנראה ומחזי ככיבוי דאלת"ה מאי האי דקאמר וקיי"לן כרבנן אפילו לר"י נמי דאסיק בפ' כ"כ דלא אוסר ר"י גרם כיבוי מדאורייתא דכתי' לא תעשה כל מלאכה וזה אינו עושה ע"ש. אלא דראיה זו יש לדחות שמצינו למימר דהרא"ש דכת' וקיי"לן כרבנן אינו אלא כמעתיק לשון התו' אבל הוא בעצמו ס"ל חייב דקתני בברייתא מדאורייתא הוא ולדידיה אפילו קייל"ן כר"י נמי קשה אלא דלפי"ז מאי קא סותר פי' תוספות מהא דשפופרת שאינו מכחיש אור הנר התם טעמא משום גרם כיבוי דהא התם ליכא פסידא והתם לא קתני חייב אלא ש"מ דס"ל להרא"ש אנן דקיי"לן כרבנן גרם כיבוי אפילו בלא מקום פסידא:
+
+
+
+## Siman 515
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 515:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/515:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/515:1)
+
+
+(ש"ע ס"א) ולערב מותרין. וכאן אפילו המחמירין מודו ובי"ט ב' פסק לעיל סימן תצ"ו דספק מותר בו ודלא כמהרש"ל דאסר בפ' ג' דביצה:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 515:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/515:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/515:2)
+
+
+(במ"א בהתחלה) ותימא דבפסחים וכו'. נ"ב לק"מ דר"ע ע"כ לא ס"ל הך דרשא ביום השבת דהא הרב המגיד ע"כ דרשה זו אומר אפי' למ"ד לחלק יצאת דהא הרמב"ם פסק להדיא בהל' שבת דחייב סקילה אהבערה ואהכי קאמר תלמודא שם שפיר ש"מ דלא אמרי' מתוך ס"ל לר"ע. ומ"ש תוס' בביצה דף כ"ג דפליגי הנך מ"ד אי ללאו או לחלק היה לו לתוס' גירסא אחרת בירושלמי דאי היה לתוס' גירסא זו ביום השבת ולא בי"ט אין מקום לדבריהם לומר מאן דשרי ס"ל ללאו יצאה א"כ ביום השבת ל"ל הא לאו מלאכה היא. וקושיא שני' שהקשה היאך יתכן דפליגי ב"ש וב"ה בפלוגתא דר"י ור"ן זה אינו דלתרווייהו ס"ל דלחלק יצאה אלא דפליגי בהך דרשה ביום השבת דב"ה דריש הך דרשה ומ"ה התירה תורה דאמרינן מתוך אף שהוא דבר שלא לצורך וב"ש לא ס"ל הך דרשה כמו ר"ע ועתה מיושב הרמב"ם לשיטת ה"ה על נכון וכל הקושיות שהקשה הרא"ש יש ליישבם דמהך דאופה מיו"ט לחול דלוקה היינו טעמא דלא אמרינן מתוך אלא בזמן האכילה שראוי לעשות בהם אוכל נפש וכן תלתה התורה באוכל נפש אבל מי"ט לחול שהוא לאחר האכילה לא אמרי' ביה מתוך ועיין מזה בס' מגיני שלמה ומה שהקשה הפ"ח במה דלא אמרי' מתוך במבשל לכותי' או לכלבים התם התורה אסרה בפי' דכתיב לכם. ומה שהקשה משריפת קדשים קושיא זו אינה אלא לרב אשי דלאידך מ"ד כולהו ילפי' מקרא דאין שורפין קדשים בי"ט וגזירת הכתוב היא. ולרב אשי תירץ רש"י בעצמו קושיא זו לקמן דף כ"ז דרחמנא אחשביה דכתיב באש ישרפו ע"ש. וממוגמר נמי ל"ק דמוגמר הוי דבר שאינו רגיל וגרע מדבר הרגיל ואינו לצורך כלל. ומזה אני אומר ששיטת ה"ה שרירא וקיימא דהרמב"ם סובר כשיטת רש"י. והרמב"ם סובר דבכל מילי אמרי' מתוך והוצאה לדוגמא נקט. ובזה נסתלקו כמה קושיות בסוגיא עליו ומה שהקשה הפ"ח מהא דכתב בהמגבן שאינו אסור אלא מדרבנן שכתב שאם גבן מעי"ט אין בו חסרון טעם משמע הא מדאורייתא שרי א"כ הבונה לא יתחייב מלקות דנימא מתוך וקושיא זו הקשו תו' בשבת דף צ"ה. ונראה דלק"מ כיון דגבינה הנעשה מאתמול עדיף מגבינה בת יומא כדאיתא בשבת דף קלד אפילו באוכל נפש לוקה דהיה לו לעשותה מעי"ט וכן מצאתי להדיא במגילה דף ז' בתוס' ד"ה כאן ע"ש. ומה שהוכיח פ"ח מדקא מפליג בפ' אין צדין במכשירין בין אפשר לעשות מעי"ט ובין א"א משמע הא באוכל נפש ליכא למפליג. היינו בדבר שלא ישובח ולא יגונ' אבל בדבר שעדיף אם עשה מעי"ט משאם עשה ביום טוב אפילו באוכל נפש אסור ולוקה. וזוהי שיטה המחוורת בהרמב"ם ודוק:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 515:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/515:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/515:3)
+
+
+(ט"ז ס"ק ג') אלא דקשה וכו'. נ"ב ונראה דס"ל כשיטת ה"ג הביא המ"א בסי' ש"ח ס"ק ל"ז דדוקא קוץ שאינו נראה אבל קוץ גדול לא שרינן לטלטל בכרמלית דהא ניכר לעין כל שלא יזיק א"כ קשה (ולי הקטן שמעון הירש נראה דבה"ג מוקי האי שפוד דאיירי לאחר צלי' ועדיין חם הוא ומש"ה מטלטל אותו דילמא יגע בצדדיו ושם אינו נזהר מליגע כי אינו מזיק כשהוא קר ושפיר מדמה רבינא לקוץ) מהך דשפוד דמסתמא גדול הוא ואיך מקיש רבינא שפוד לקוץ בר"ה. אע"כ דרבינא לא שרי אלא טלטול מן הצד וה"ק מידי דהוי אקוץ בר"ה שרי לטלטל טילטול גמור עכ"פ בשפוד גדול שרי לטלטל בטילטול מן הצד דלפעמים אדם הולך דרך הלוכו וניזק ע"י השפוד. אבל רש"י ורמב"ם לא ס"ל הך דינא דכה"ג ומ"ה התירו טלטול גמור כמו קוץ אפי' גדול שניכר. ובזה מיושב קושיות מ"א בסי' ש"ח ס"ק לז:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 515:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/515:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/515:4)
+
+
+(שם) ומ"מ צ"ע למה וכו' ולק"מ דמדר"ש נשמע לרבנן אם התנה הכל לפי תנאו אתאן לת"ק בסוכה דעלמא לא מהני תנאי כ"א בנפולה ורעועה וכשיטת המאור דלא מהני תנאי במוקצה מ' איסור כ"א ברעועה דאין בו איסור סתירת אוהל מן התורה ובמעות שעל הכר לא מיירי בהתנה שאם התנה באמת מהני:
+
+
+
+## Siman 519
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 519:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/519:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/519:1)
+
+
+(ט"ז ס"ק ה) ובגמרא מדמי בהדיא קוטם וכו'. נ"ב לק"מ כי הרא"ש בפ' חבית סי' ו' דאף לרבנן במסקנא מוקמי' לה להאי דחביות במוסרקי. וא"כ אף כשמתכווין לעשות פה אינו חייב חטאת מ"ה שובר לכתחילה בסייף וה"ה אבוס בהמה נמי לא יוכל לבוא לידי חטאת בכלי מ"ה מותר אפי' לכתחילה ולא גזרינן משום קיסם לחצות בו שניו דא"כ מוסתקי נמי נגזור אטו חבית שלם אלא לא גזרי' אטו הא. והא דפריך בתחילה וקשין לא מ"ש מחבי' דס"ד דהמקשן דבחבית שלימה איירי ומ"מ לא גזרינן לא מתכוין אטו מתכוין אם כן קשין נמי אבל לבתר דאוקמי' במוסתקי שפיר גזרי' אינו מתכוין אטו מתכוין ובקיס' כשקיס' בכלי לחצות בו שניו חייב חטאת גזרי' אף באינו מתכוין. ובאבוס בהמה בקשין לקטום בסכין אסור לכתחלה. וברכין לחוד הוא דמותר אפי' לכתחילה דכיון דאפילו במתכוון לא יכול לבוא לידי חיוב חטאת כיון דאוכלי בהמה הם. זהו שדקדק הרא"ש וקטם להריח א' קשין וא' רכין ולא שנא מהא דתנן שובר וכו' הכי הל"ל א' רכין וא' קשין אלא ה"ק א' קשין ביד וא' רכין בסכין דרכין דומין ממש לחבית מוסתקי דאיירי בכלי:
+
+
+
+## Siman 527
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 527:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/527:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/527:1)
+
+
+(מ"א ס"ק א') ואם קבל עליו וכו' נ"ב ואני אומר שמותר גם הט"ז מביא בשם הראב"ן דשרי לערב כ"ז שהציבור לא התפללו תפלת י"ט והוא בראב"ן סי' קס"ח ובאמת מהראב"ן אין ראיה דהוא מסיק שם דאפי' בשבת היחיד אין נגרר אחר הציבור כ"ז שלא התפללו תפילת שבת ע"ש. אבל אנן פסקינן דבשבת אסור ליחיד לעשות מלאכה כשהתפללו ברכו מ"מ נראה לי דאין דומה לשבת. דבשבת היו תוקעין שש תקיעות וברכו הוא במקום תקיעה ששית אבל בעי"ט לא היו תוקעין דכן מוכח בפ"ה דסוכה דקחשיב מ"ח תקיעות בשבת בתוך החג ואי בי"ט נמי היו תוקעין אם כן מצינו מ"ח תקיעות כל שנה ושנה בעי"ט האחרון ע"כ נראה לפסוק דאחר שהתחילו הציבור ברכו יכול עדיין היחיד לעשות ערובי תבשילין:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 527:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/527:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/527:2)
+
+
+(סק"ג במ"א) משמע דמליח נ"ב ואפרש שיחתו מדקתני במתניתין ועושה תבשיל מעי"ט לאפוקי דג מליח משא"כ כבוש צלי וקולייס האספנין הדחתן זהו בשולן וחייב עליו בשבת כל הני נכללין בתבשיל. ואפשר עוד לומר דלחומר' בלחוד הוא דאמרי' מליח כרותח דצלי ולא לקול' כדאשכחן ממליחת כבד דאין תקנה לבשלה כ"א אחר צלי ש"מ דלקילא לא אמרי' כרותח דצלי:
+
+
+
+## Siman 538
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 538:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/538:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/538:1)
+
+
+(מ"א ס"ק א'.) כתב בשם הרא"ש דלא אמרי' כצ"ל ונ"ב לק"מ דהתם כוונת הרא"ש כיון דר' הונא ור"ח פליגי. ור"ה ור"ח הלכה כר"ה רבי' דר"ח אך דלא ידעי איזה דר"ה או איזה דר"ח וכל חד החמי' בחד צד ומשום דלא ידעי' האיך ס"ל ר"ה פסקי' לחומרא משא"כ הכא:
+
+
+
+## Siman 540
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 540:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/540:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/540:1)
+
+
+(ט"ז ס"ק ג') וצ"ע דהא הרמב"ם וכו'. נ"ב לק"מ דהך ושווין קאי אפלוגתא דר"א ורבנן בדף י' וחכמים אומרים יגמו' היינו אפי' בימות הגשמים יגמור הטפילה סביב לתנור והיינו דתנור כבר עשוי מעי"ט אך הטפילה גומר בי"ט אפי' בימות הגשמים כיון דתנור כבר נתייבש מעי"ט לא אכפת לו עם מה שהטפילה לא נתייבש בי"ט מ"מ ראוי לאפות בו וזהו שכת' הרמב"ם בין כך ובין כך בונין וכ"כ הרב המגיד בביאור דעת הרמב"ם ע"ש:
+
+
+
+## Siman 543
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 543:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/543:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/543:1)
+
+
+(מ"א ס"ק ו') ערסי' ר"מ כצ"ל:
+
+
+
+## Siman 546
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 546:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/546:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/546:1)
+
+
+(מ"א ס"ק א') ונ"ל דלק"מ דהא וכו' נ"ב וקשה לדבריו חדא דלדידיה קים ליה לתוס' להלכה כמ"ד אין מערבין והוא נגד תוס' במ"ק דף ט' ד"ה מפני וכו' ועוד שהתוספות מסופקים אם עושין פדיון הבן במועד ולפי מה שמפרש ושמחת בסעודה שאתה עושה לצורך המועד בשר ויין ולא באשתך ע"ד זה יש למעט נמי סעודת פדיון הבן ונראה ליישב קושית מהרש"ל דהך מ"ד בחגך ולא באשתך ס"ל נמי אין מערבין שמחה בשמחה ול"צ דרשת בחגך אלא לאסור נשואין בלא סעודה וכ"מ בפ"ח א"ח סימן תרפ"ח דלר"א נמי ס"ל אין מערבין ולפ"ז מיושב קושי' מהרש"ל דהתם פריך למ"ד אין מערבין שמחה בשמחה דלא מצינו דפליג חד על רב התם וברייתא דלקמן דף י"ט אתיא כמ"ד בחגך ולא באשתך ולדידיה נשואין בלא סעודה אסור ואין להקשות מהך ברייתא למאן דאמר אין מערבין דהך מ"ד ס"ל כהך ברייתא פ"ק דחגיגה דף ח' דדרש בחגך למעוטי עופות ומנחות:
+
+
+
+## Siman 551
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 551:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/551:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/551:1)
+
+
+(מ"א סקי"ו) ועוד נ"ל כיון דר"ג ס"ל בגמרא דכל השבת אסור נהגו כר"ג ולכן אפילו כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 551:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/551:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/551:2)
+
+
+(מ"א סקל"א) דלגדולים אסור. נ"ב כמו שהזכיר מסברא זו בטור:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 551:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/551:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/551:3)
+
+
+(סקל"ג) וכ' הר"ם כצ"ל:
+
+
+
+## Siman 552
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 552:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/552:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/552:1)
+
+
+(במג"א סק"ד) אבל דגים. נ"ב לדוגמ' נקט דהא דגים בלא"ה נהגו לאסור:
+
+
+
+## Siman 556
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 556:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/556:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/556:1)
+
+
+(מ"א בהתחל') משמע כו' מפלג וכו' נ"ב וכ"כ בסי' תקנ"ג בשמו ע"ש וליתא דוודאי ס"ל להרמב"ן אף אם קיבל עליו התענית מותר לאכול חוץ מעי"כ שהוא דאורייתא וכ"כ הטור להדיא בסימן תקנ"ג בשם הרמב"ן והכי איתא במלחמות בפ"ק דתענית והכא היינו טעמא כיון דאיבדל אם יאכל אח"כ הוי ברכה לבטלה כמו בעי"כ אם אמר זמן. אבל בלא הבדלה מותר לאכול אח"כ ואוכל תו סעודה המפסקת ומה שהביא ראיה מלשון ב"י סי' תקצ"ג אגב שיטפי' לא דק דרמב"ן בתורת האדם לא כתב כן רק לדעת הרי"ף לתרץ דבריו והוא אינו סובר כן:
+
+
+
+## Siman 558
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 558:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/558:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/558:1)
+
+
+(מ"א סק"ג) בסי' תרכ"ג סק"ז כצ"ל:
+
+
+
+## Siman 559
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 559:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/559:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/559:1)
+
+
+(מ"א ס"ק ח') ואם הוא אחר ג"י לאכלו אפי' הוי ט"ב בתוך כצ"ל נ"ב ולי נראה דכוונת הרא"ש דט"ב הוי כאבלים מג' ימים ואילך דאלת"ה קשה על כל העול' האיך אנחנו הולכים לבה"כ הא אבל כל שלשה ימים אין הולך לבה"כ. וכל מ"ש המ"א הוי כשגג' היוצא מלפני השליט:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 559:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/559:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/559:2)
+
+
+(שם) פ"ג דמ"ק סי' פ"ד כצ"ל:
+
+
+
+## Siman 562
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 562:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/562:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/562:1)
+
+
+(רמ"א סעיף ה') וי"א דמתפלל עננו. נ"ב ולבי מהסס דאם יתפלל עננו יעלה על לבו שיצא ידי נדרו בזה ומ"ה עדיף טפי להורות לו שלא יתפלל עננו כדי שידע מזה שהתענית לאינו כלום נחשב אבל בנדון מהרי"א (אשר משם לקח דינו כמ"ש בד"מ) שלא השלים תענית אכל בחצי יום יודע דלא מקרי תענית לא אתי לאחלופי שיסבור שיוצא בתענית זה אם הוא מחויב יום שלם. ע"כ נראה להלכה שלא יתפלל ענינו אם לא ע"י דילוג צום תעניתנו וכ"כ הט"ז:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 562:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/562:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/562:2)
+
+
+(בט"ז סק"ח) אבל לו' עצמו לא ס"ל כן. נ"ב אני אומר מ"ש הרא"ש דראיית ר"ת לא היתה הוא דעת עצמו אבל ר"ת היה אומר אף כי לא גמר בלבו עד הלילה יכול להתענות ולהתפלל ענינו ויצא ידי נדרו כ"כ תוס' בשמו בע"ז דף ל"ד. וא"כ קשה לדבריו מצדק'. ע"כ התי' הנכון כמ"ש הדרישה שם סקי"ב דמ"ש הרא"ש ראיה מצדקה היינו צדקה דקרא דאיירי בצדקה דבדק הבית דומיא דמוצא שפתיך תשמור דדרשי' פ"ק דר"ה דקאי אקרבנות ולזו מדמה ג"כ תענית דדומה לקרבן דבו נתמעט חלבו ודמו והנוסח יה"ר שיהא חלבי ודמי שנתייעט היום במקום קרבן ועפ"ז ניחא מ"ש הרא"ש בפ' שבועות שתים סי' י"ד אמר שמואל גמר בלבו צריך להוציא בשפתיו שנאמר לבטא בשפתים דאינה שבועה עד שיוציא מחשבתו בשפתיו וה"ה לנדר והב"ח הניח זה בצ"ע. דהתם נדרש בצדקה בזמן הזה. ומ"ש הרא"ש בתענית מסתברא כל עניני נדר ילפי' מהדדי היינו נדרי תענית דהוי כמו נדר קרבן. ויותר נראה להגיה שם תיבת ואם וכצ"ל. וה"ה לנדר אם גמר בלבו להוציא פת חוטין והוציא פת שעורין דהך שייכי אפי' בקרבן. כדקתני פ"ב דתרומות נתכוין לומר עולה ואמר שלמים לא אמר כלום. והא דכתיב נדיב לב היינו היכא דאין הדיבור מכחיש מחשבתו שבלב. וכ"כ הר"ש ור"ע מברטנורא שם משנה ח' ע"ש:
+
+
+
+## Siman 568
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 568:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/568:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/568:1)
+
+
+(בש"ע ס"ו) ומ"מ לכתחלה נ"ב אבל הרא"ש בתענית סי' ט' וסי' י"ג דאין אומרין בתענית יחיד וכן הוא ברמזים ומ"ש הטור בסי' תקס"ג פי' ר"ח שיאמר בש"ת הריני בתענית יחיד שגרת לשון משום דקאי נמי אדרב והש"ע לקח הדין מהמרדכי עבב"י. משם אין ראיה שכ' כן אליבא דרב דהוא סבר יש ת"צ בבבל ועלה קמפרש רב שילא היכי ליעבד יאמר הריני בתענית יחיד אבל אנו דקי"ל כשמואל אין ת"צ בבבל לית דין צריך בשש לקבל עליו תענית יחיד וכמו שהביא הרא"ש ראיה מתענית של בה"ב שאין מזכירין אפי' לכתחילה תענית יחיד. גם נראה להביא ראוה מהא דאמרינן בנדרים דף י"ח סתם חרמים ביהודה מותר כיון דרגילים שם כהנים אם אמר חרם סתם כוון לחרם כהנים ולא לחרם שמים. וכ"כ הרמב"ם פ"ב דנדרים וכן כל כיוצא בזה שאין הולכין בנדרים אלא אחר לשון ב"א אך בתוס' דף י"ד בד"ה כל תענית וכו' איתא שצ"ל אהי' בתענית יחיד. ובב"י לא הזכיר מאומה מדברי תוס'. ובאמת אין משם ראיה כי תוס' פי' אין ת"צ בבבל שהיו להם הרבה גשמים. משמע הא שאר ארצות יש להם ת"צ אבל לא מה שפי' הרא"ש והראב"י מפני שאין להם נשיא א"כ ה"ה שאר ארצות. לפ"ז אין לספק שמא ת"צ קיבל עליו. ע"כ א"נ לכתחלה לומר אהי' בתענית יחיד
+
+
+
+## Siman 576
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 576:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/576:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/576:1)
+
+
+(מ"א בהתחלה) ואני תמה למה. נ"ב ולי לק"מ דהא מקרא מלא הוא וכי תבואו מלחמה בארצכם וגו' והרעותם בחצוצרות נמצא שמצות עשה מן התורה בא"י הוא. וז"ס הרמב"ם ומריעין בחצוצרות בלבד בגבולין היינו חוץ למקדש אבל מ"מ בא"י דוקא:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 576:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/576:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/576:2)
+
+
+(מ"א ס"ק י"ב) תמה אני וכו'. נ"ב ולי נראה דכנופיא ילפינן מדכתיב אספו זקנים והדר כתיב קדשו צום קראו עצרה וצום ועצרה ממלאכה אין בבבל כיון דאין נשיא וכמ"ש בספרי במסכת תענית פ"ק סימן ט' ע"ש מ"ה אין אסיפת זקנים א"נ כמ"ש הריטב"א הטעם בתענית ויחל ולא ברכות וקללות כדתנן במגילה כדי לעשות היכר שנדע דלאו ת"צ היא ה"נ איכא למימר בהך מילתא שלא לעשות כנופיא להיכר:
+
+
+
+## Siman 584
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 584:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/584:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/584:1)
+
+
+(מ"א ס"ק ג') א"א אותו במנחה. נ"ב וכן הוא במהרי"ל ע"ש.
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 584:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/584:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/584:2)
+
+
+(מ"א ס"ק ה') ול"נ דהא קייל"ן נ"ב אי משום הא לא אריא דרש"י פירש להתם וקני לה בהגבהה דכל דבר הפקר כגון מציאה נקנית בהגבהה. ואגב שיטפיה לא עיין בפירש"י גם מה שהקשה דאל"כ לא מקשי תוס' כבר נשמר הב"ח מזה דקושית תוס' מדאמר רבא סתם ע"א של נכרי משמע אפילו אין לה בעלים רק שמצאה אבל האמת יורה דרכו שסברתו היא סברא אמתית כיון דישראל חייב באחריותו שלי מקרי:
+
+
+
+## Siman 586
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 586:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/586:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/586:1)
+
+
+(ט"ז ס"ק י') ותימא מ"ש מציפהו וכו'. נ"ב ולי נראה מילתא בטעמא אם עדיין קולו פגום לאחר הסתימה מסתמא אינו מהודקת יפה מ"ה עדיין קולו פגום שמקצת יוצא דרך שם ואותה סתימה מצטרפת לפסול ולא להכשיר דלעמוד ולנטל משם קאי מאחר שאינה מהודקת יפה. וזהו הטעם כמו כן בציפוי זהב אם נשתנה קולו מסתמא יטל משם ואינו בטל לגבי שופר משא"כ אם חזר קולו כמו שהיה קודם נקיבה לא מיקרי שופר וד"א דבטל הסתימה לגבי שופר כמו בצפוי זהב אם לא נשתנה קולו בטלה ציפוי לגבי שופר ולקחתי קצת סברא מס' בעל מלחמות ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 586:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/586:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/586:2)
+
+
+(שם) וכ"כ הרא"ש בהדיא נ"ב פלא בעיני איך נעלם ממנו דברי הרא"ש בר"ה פ"ג סי' י"ב שכ' אפי' בשאינו מינו אם הקול כמו שהיה קודם נקיבה אע"ג דקודם הסתימה היה מעכב התקיעה כשר ויותר מהמה הלא פסק כאן בש"ע וכן יש להכשי' בסתמו שלא במינן אם נשתייר רובו וחזר קולו לכמות שהיה בתחילה קודם שניקב והוא דעת הרא"ש שסומך עליו בשעת הדחק ע"ש:
+
+
+
+## Siman 587
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 587:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/587:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/587:1)
+
+
+(ט"ז ס"ק א') ולענ"ד להביא ראיה נ"ב ונראה ליישב דהרב"י ורש"י ורמב"ם הם לא פירשו כפי הבנת הפשוטה מהו דתימא זמנין וכו' וה"א דנגזור הא אטו הא קמ"ל דלא גזרינן אבל בענין זה אם שופר בתוך הבור וראשו חוץ לבור לא יצא דא"כ הכי הל"ל מהו דתימא לגזור זמנין וכו' אלא ה"פ זימנין דמפיק רישי' ואכתי שופר בבור קא מיערבב קלא ואי לא אשמעי' ה"א אפי' הוא קרוב לבור מ"מ לא יצא דהעומד חוץ לבור תמיד אינו שומע אלא קול הבר' כסברת הרא"ש דהקול מתבלבל בבור קמ"ל דאפי' בכה"ג יצא מטעם דזה תלוי בקירוב או ריחוק מבור והבחנתו אם אמר שקול שופר שמע יצא:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 587:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/587:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/587:2)
+
+
+(מ"א ס"ק ב') חבית אבל הר"ן כ' אפי' העומד בתוכו לא יצא כצ"ל:
+
+
+
+## Siman 590
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 590:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/590:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/590:1)
+
+
+(מ"א ס"ק ה') למ"ד דתקיעה. נ"ב ולא אוכל להבין דבריהם דא"כ תקשי להו משנה שלימה דקתני אין בידו אלא אחת דהיינו עכ"פ תקיעה ראשונה. אלא ש"מ דדוקא במתעסק שלא לשם תקיעה דבהא איירי סעיף ח' משא"כ אם האריך בתקיעה שניה כיון דנתכוין ותקע לשם מצוה א"צ לתקוע שוב שנית כ"א תקיעה שניה וכמו שהארכתי בספרי בר"ה סימן כ"ח ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 590:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/590:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/590:2)
+
+
+(מ"א סק"ה) וצ"ל ג"כ. נ"ב אבל הרא"ש בר"ה דף ל"ה לא כ"כ ע"ש:
+
+
+
+## Siman 592
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 592:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/592:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/592:1)
+
+
+(מ"א בהתחלה) והתוקע והשומעין על סדר הברכות צריכין כצ"ל:
+
+
+
+## Siman 596
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 596:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/596:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/596:1)
+
+
+(ט"ז ס"ק ב') ותו ק"ל דאם יש נ"ב ואין מקום לזה דמ"ה מותר לטלטלו דילמא איתרמי ליה מי שלא שמע התקיעות ויכול הוא להוציא אותו מידי דהוי אלולב בסי' תרנ"ח דלא הוזכר איסור טלטול אלא בשבת. והתו' בחולין דף פ"ז ד"ה תקיעת שופר ובר"ה דף כ"ט ד"ה רדיית. ומהרש"א שם וב"י סי' תק"ץ בשם הר"ם והגאונום וסמ"ג וה"ה וכ"מ פ"ב מה' שופר וכ"כ הרא"ש בר"ה סי' ל"א מכל הלין נשמע דאין לתקוע בחנם בי"ט דהא תקיעה איכא מלאכה דרבנן:
+
+
+
+## Siman 600
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 600:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/600:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/600:1)
+
+
+(מ"א ס"ק א') מלבוש מוכן אבל קנה בגד ועשה ממנו מלבוש אז השמחה כשגמרו ועסי' כ"ב כצ"ל:
+
+
+
+## Siman 602
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 602:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/602:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/602:1)
+
+
+(בהג"ה) המנהג לו' צו"ץ נ"ב ומהרי"ל כ' שאין לאומרו:
+
+
+
+## Siman 608
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 608:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/608:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/608:1)
+
+
+(מ"א ס"ק ב') אף על פי שהוא. נ"ב ראיית מהרש"ל מדלא גרס רש"י משחשיכה ע"ש. איני מכיר דאי אכלי בהש"מ מה צ"ל דהא תוספות י"כ מדאורייתא אף אם תאמר שאינו מדאורייתא עכ"פ בהש"מ מן התורה וכן הוא בס"ח סי' רס"ב דאפי' בספק חשיכה אמרינן מוטב שיהיו שוגגין ע"ש:
+
+
+
+## Siman 613
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 613:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:1)
+
+
+(מ"א ס"ק י') כ"ש כאן דיש איסור נ"ב ולי נראה דבתוספת סו"פ ח' שרצים הקשו האיך שרי לעבור במים ניחוש שמא אתי לידי סחיטה ותירץ מצוה שאני ע"ש ודבריהם תמוהים דהא בביצה דף י"ח גזרינן שמא יסחוט אפילו בטבילת מצוה וצ"ל כמ"ש הרא"ש ביומא סימן ד' כיון שלא התירו לו אלא דרך מלבוש כדאמר בלבד שלא יוציא ידו מתחת שפת חלוקו מינכר' מילתא ולא אתי לידי סחיטה וכדאמרינן. נדה טובלת בבגדיה אך האי לחוד לא שרינן במילי דרשות לכך תרצו מצוה שאני ובצירוף טעמא אחרינא דמינכרא מילתא לא אתי לידי סחיטה ועיין ביומא סימן ד' וכיון דהתירו חכמים בדבר מצוה עדיף טפי לעבו' מלהפיש בהלוך:
+
+
+
+## Siman 618
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 618:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/618:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/618:1)
+
+
+(מ"א סק"ט) ולא חילק. נ"ב משמע הא אם די בנותר אינו מותר לאכול בלא מעשר:
+
+
+
+## Siman 626
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 626:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/626:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/626:1)
+
+
+(מ"א ס"ק ג') כיון שהן מעורבין ברובא עכ"ל כצ"ל:
+
+
+
+## Siman 627
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 627:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/627:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/627:1)
+
+
+(מ"א ס"ק ג'.) צ"ל דהנך י"ט נ"ב אגב שיטפיה כ' כן דהא איתא להדיא בברייתא ובלבד שלא יהיו נקליטין גבוהין מן המטה י' גם ראיית הרי"ף מהירושלמי שכן הוא עושה חלל באצילי ידיו ואותו חלל מן המטה ולא אישתמט חד מהפוסקים שהזכיר מזה. ומה שהביא ראיה מתוספת חילוק גדול יש ביניהם דהתם הכרים והכסתות לא יניח שם משא"כ בכיל' ונקלוטין העצים מחוברים במטה עצמה ומותחין עליה סדין ואם אין מטה אין נקליטין לפיכך אם אין י' מהמטה לאו אוהל הוי:
+
+
+
+## Siman 629
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 629:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/629:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/629:1)
+
+
+(ט"ז ס"ק ב') והכותב ס' מהרי"ל נ"ב וחלילה להשוות כטועה. והילך ל' מהרי"ל בה' סוכה אמר מהרי"ל כל דבר המקבל טומאה אסור לסכך בו לכן יזהר כל אדם שלא להניח סולם או שברי כלים של ספסלאות וקתדראות על הסכך להחזיק את הערב' דחיישי' שמא נטמאו במדרס ע"כ הבין דהך טעמא שמא נטמאו במדרם אכולהו קאי. ולא כן הוא דסולם אסור לסכך דראוי לקבל טומאה אלא דשברי כלים שאינם ראויים עוד לקבל טומאה להכי הוצרך לתת טעם דחיישינן שמא נטמאו במדרס:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 629:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/629:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/629:2)
+
+
+(ס"ק י"א) ודע דכל כלי עץ הרחב. נ"ב ואני אומר שתירוץ זה של תוס' ליתא לדידן דהתוס' דכלים ופסק' הרמב"ם פ"ד מה' כלים ג' מדות עץ שאינם עשוים לקבלה כל כלי עץ שעשוי לתשמיש אדם בלבד כגון סולם אינו מקבל טומאה כלל ולא רבוה חכמים לטומאה כלל. וכל כלי עץ שעשוי לתשמיש כלים והאדם כגון שולחן וטבלא ומטה מקבלין טומאה ומנין שהן לתשמיש אדם ותשמישי משמשין שהרי מניחין הקערות על השלחן והכוסות על הטבלא וכל כלי שהוא לתשמיש כלים בלבד וכו' ואם נאמר שכלי עץ שמשתמש אדם וכלים מטמאין מדאורייתא ודף של נחתומין אינו דומה לשולחן וטבלא ועכ"פ מדרבנן מטמא כיון שהדף רחב קצת להניח דבר עליו וכמ"ש תו' בתי' קמא א"כ ה"ל להרמב"ם למיחשב ד' מדות בכלים והרמב"ם דקדק כלי עץ העשוי לתשמיש אדם וכלים אבל הני נסרים משופין שמסכך בהן אינם עשוים לתשמיש אדם וכלים מ"ה אינם מקבלין טומאה אפי' מדרבנן ולפ"ז אין על המגרפה שום טומאה דהא כלי עץ המשמש אדם הוא כמו סולם ומנורה ואפשר לדעת הרמב"ן שסובר כלי קיבול העשוי למלאות הוי כלי קבול כמו שמסופק בסולם ששליבותיו נעוצים בנקבים אבל לדעת הרמב"ם בפ"ג דכלים דימו ככלי פשוט ואינו מקבל טומאה וגם לדעת הרמב"ן אינו אוסר אלא בסולם בצירוף שאר טעמים ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 629:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/629:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/629:3)
+
+
+(שם) אפי' נשבר' משמע דוקא מטעם שראוי להניח עליו וז"א דאפי' אינו רק עכשיו מ"מ פסולין לסיכוך הואיל ומכלי קאתי מתחלתה היתה ראויה לקבל טומאה כמו דף של נחתומין וכמו שפירש"י גבי מטלניות שאין בהם ג' על ג' ותוס' פ"ב דף כ"ו ד"ה אין בו ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 629:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/629:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/629:4)
+
+
+(מ"א ס"ק י"ט) וגם התרה. נ"ב ואני איני יודע שום טעם לחלק בין הך להא דנסרים דהא חביל' סכך כשר הוא אלא משום גזירת אוצר והוא פסול מטעם תעשה ולא מן העשוי דכיון שהוא מהדר לבטלה ומנענע את החבילין הרי הוא בקי בתולמ"ה וליכא למגזר שמא יאהיל תחת האוצר כמ"ש הרא"ש סברא זו גבי נסרים סוכה סי' כ"ט ומפני זה א"צ להזיזו ממקומו כמו גבי תקרה שאין עליה מעזיבה שאינו מזיז הנסרים ממקומן כי אם שלוקח המסמרים שהיו קבועים חזינן שהוא בקי בתולמ"ה ע"כ אין לזוז מפסק ש"ע שדי בנענוע בלי התרה:
+
+
+
+## Siman 630
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 630:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/630:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/630:1)
+
+
+(מ"א בהתחל') היינו כשעושה ד' דפנות. נ"ב זה ליתא דאם כן אמאי צריך הר"ן לומר בצ"ה של ד' אפילו של ג' צריך צ"ה דלא אמרי' תרי לבוד אף בשתי כ"א שעוש' ד' דפנות:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 630:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/630:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/630:2)
+
+
+(שם) ואם כן אין אנו צריכין. נ"ב גם זה ליתא חדא דהא כבר תרצו בקיצור דלא התירו אלא בשיירה ומ"ה לא שרינן אלא כשעושה ד' דפנות אלא ש"מ דאין סברא כלל לחלק בין ד' דפנות לשלש' כמ"ש ותוספות ודברי מהרש"ל מתוקנים ומקובלים דלדברי תו' צריך לחלק בין שתי לערב. אבל רש"י פי' לעיל דופן סוכה כדופן שבת בין שתי בין ערב ע"ש צ"ל א' משתי פנים או דס"ל לחלק בין ד' דפנות לשלש' או שס"ל דהך ברייתא דופן סוכה כדופן שבת אתיא כחכמים דמתירין יחיד בישוב אבל רב אלעזר אומר למילתי' אליבא דהלכתא כר"י כדריש ר"נ שם בעירובין דלא התירו אלא בשיירה ומ"ה בעי הכא פס ד' ומשהו:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 630:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/630:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/630:3)
+
+
+(ס"ק ג') ואפשר דדוקא בסוכה נ"ב ואיני יודע ספיקתו דהכא סוכה העשוי כמבוי דומיא דשתים כהלכתן ושלישית אפי' טפח איירי וכך דינא בברייתא מתני' כשהסוכ' אפילו רחבה הרבה דהא אית לה צורת הפתח. ועוד דהוה כפסל היוצא' מן הסוכה:
+
+
+
+## Siman 631
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 631:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/631:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/631:1)
+
+
+(מ"א ס"ק ג') כיון. נ"ב נ"ל להגי' כיון שהיא מחיצה שלימה ולא ע"י לבוד הוי מחיצה:
+
+
+
+## Siman 632
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 632:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/632:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/632:1)
+
+
+(מ"א ס"ק א') משמע דדוקא. נ"ב עמ"ש בספרי מס' סוכה סי' ד' שאין לזוז מפסק הש"ע:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 632:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/632:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/632:2)
+
+
+(שם) דאמרינן דופן עקומ' עכ"פ אסור כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 632:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/632:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/632:3)
+
+
+(שם) ול"נ דכוונת רש"י נ"ב אינו מן הצורך דלדידן אפילו כשאין דופן בכה"ג כשר וגם לא ידעתי מה תיקן בזה ליישב קושי' מהרש"א דאם הכוונה אם יש דופן מפסיק דופן הנסר לשנים טפח לחוץ וג' לגיו דא"כ אמאי פרש"י שאין שם דופן דלפנים מני' על ידי דופן עקומ' ואם הכוונה דווקא על ידי דופן עקומה נחשב הנסר כחתיכות שתים אם כן אסור לישב תחתיו דהא סכך פסול הוא דמן הדופן חשבינן לדעת שאין ישנים תחתיו אא"כ הוא פחות מג' כמו שהביא ב"י בשמו בסי' זה וכמ"ש הרא"ש בסוכה סס"ג וז"ל ולא הכשיר רש"י כל הסוכה שהרי אין לה סכך דרואין את הסכך כאילו הוא עקום. וי"ל דרש"י ס"ל לסכך פסול בסוכה גדולה דכל שהוא פחות מד' ישנים תחתיו וזהו דעת הרז"ה כמו שהביא הר"ן בשמו פ"ג דסוכה ולהנך פוסקים דלא מכשרי בסוכה גדולה לישן תחתיו כ"א בפחות מג"ט ס"ל דדופן מפסיק הנסר לשתי חתיכות בלי דופן עקומה ואין על הנסר שם סכך פסול ומותר לישן תחתיו:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 632:4
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/632:4](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/632:4)
+
+
+(ט"ז סק"ד) כ"ל הטעם נ"ב ולא ידעתי מי הכריחו ליתן טעם על הל"מ אלו יותר משאר הל"מ:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 632:5
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/632:5](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/632:5)
+
+
+(מ"א ס"ק ד) ואם יש פחות מד"א מדופן אמצעי ע"ס הסכך כשר אף חלק החיצון כצ"ל:
+
+
+
+## Siman 633
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 633:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/633:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/633:1)
+
+
+(מ"א ס"ק ב') מ"מ הוצין. נ"ב עיין בספרי פ"ק דסוכה סימן ג' שהוכחתי שהרא"ש ס"ל דמקרקע הסוכה עד ההוצין יש ך' אמות ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 633:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/633:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/633:2)
+
+
+(ט"ז ס"ק א'.) דהא אותו פסוק גופיה. נ"ב שגג בזה דמקרא שבעת מים לה' נפקא ולא מקרא חג הסוכות תעשה לך שבעת ימים וכל מה שהאריך שלא מן הצורך:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 633:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/633:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/633:3)
+
+
+(שם) הרי לפנינו דאפילו וכו' אסור משום מוקצה. נ"ב ט"ס הוא דהא התוס' כתבו להדיא בשבת דף כ"ב דמשום מוקצה אינו אסור אלא בי"ט ושבת ולא בחש"מ ע"ש והיכי קתני אסור להסתפק מהן עד מוצאי י"ט אחרון של חג משום דאיתקצי לב"ה הא ב"ה גופיה מותר ממ"נ אלא טעמא משום ביזוי מצוה ע"ש בתוס':
+
+
+
+## Siman 638
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 638:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/638:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/638:1)
+
+
+(מ"א ס"ק א') דה"ה שקים נ"ב נ"ל שצ"ל קנים ור"ל קנים שסומכים בדפנות הסוכה להעבותם ולחזקם:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 638:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/638:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/638:2)
+
+
+(מ"א ס"ק ח') דצריך לעמוד ב"ה אבל להתנות מבע"י לא שייך כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 638:3
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/638:3](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/638:3)
+
+
+(שם ס"ק ט') הרא"ש דנוי סוכה הן כצ"ל:
+
+
+
+## Siman 639
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 639:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/639:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/639:1)
+
+
+(מ"א ס"ק ז') ולמד כן מדאמרינן נ"ב ואני תמה לדבריו מה אתא הרא"ש לאפלוגי על מהר"ם אטו המהר"ם לא מודה דמדינא בפירות בעי קבא אך שהוא החמיר כמו רשב"ג בשני כותבות ואם כן מה זה שכ' הרא"ש ומיהו נראה דמוכח מהתם דאפי' אי פירי בעי סוכה וכו' היאך פסק התם דאין רשאי להחמיר אם לא בשקובע סעודתו עליו:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 639:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/639:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/639:2)
+
+
+(שם וצ"ע) דהא לעיל מינה נ"ב גם מה שכ' הרא"ש ואשמועינן דקבע דידהו אינו מכוון לפי פירושו ע"כ נראה דה"פ דאפי' אי פירי בעי סוכה היינו כשקובע עצמו לאכילת פירות רצונו דאפי' למ"ד פירי בעי סוכה כשאוכל כשיעור היינו כשקובע עצמו ובכה"ג החמיר רבן שב"ג אפי' בשתי כותבות היינו מפני שאכלם דרך קביעות דאי לא תימא הכי אלא רשב"ג דרך עראי אכל דומי' דטעימת תבשיל קשה על תנא דמתני' דלא הוה לי' להביא מעשה דר"י בן זכאי אך מעשה דר"ג ונשמע משם דאפילו שתי כותבות שהוא פחות מכביצה יאכל דרך עראי החמיר בה ר"ג לכ"ש תבשיל אע"כ צ"ל דהני תרי מעסיס אינם דומיא בעובדא דריב"ז אשמועינן דהחמיר אף שאוכל דרך עראי ובפירות אשמועינן דהחמיר ר"ג אם אוכל פחות מכשיעור דרך קביעות וזהו שכ' הרא"ש ואשמועינן דקבע דידהו הוי כאכילת עראי דפת משום הכי החמיר אבל באכילת עראי דפירות ליכא מאן דאסר:
+
+
+
+## Siman 648
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 648:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/648:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/648:1)
+
+
+(מ"א סק"א) נקב מפולש (ב"ח) דהיינו כצ"ל:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 648:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/648:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/648:2)
+
+
+(בש"ע סעיף ב') ושאינו מפולש אם היה כאיסר כצ"ל. ונ"כ כאן מצוין המ"א בס"ק ג':
+
+
+
+## Siman 649
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 649:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/649:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/649:1)
+
+
+(מ"א סקי"ג) שאם נתבטל. נ"ב ודבריו אלו צל"ע אם כוונתו אם נתבטל לולב או אתרוג של ע"ז ע"י גוי אין הנדון דומה לראיה גבי דמאי יש לו בידו המגו דאי בעי מפקיר כל נכסיה והוי עני משא"כ הכא בנדון דידן אין בידו לכופו לנכרי לבטל ע"ז שלו ואם כוונתו אם נתבטל בשאר אתרוגים או לולבים ברוב וזה יש לו בידו אף דאין מבטלין איסור לכתחלה מ"מ בדיעבד ביטולו ביטול. קשה הא אין לו ביטול דאם נתבטל מקרי חתיכה הראויה להתכבד כמ"ש תוס' ביבמות דף פ"א ד"ה דברי הכל לא תעלה והעיקר הטעם היא כמ"ש רש"י מצות לאו ליהנות נתנו וכ"כ מהרש"א בשיטת תוס' ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 649:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/649:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/649:2)
+
+
+(ס"ק יז) וכן משמע בסי' תרמ"ה ס"ו. נ"ב ע"ש שמביא לזה ראיה מהירו' ול"נ ראיה ברורה מדברי תו' ר"פ לולב הגזול דפסול ניטל פטמתו מטעם חסר דבתו' ד"ה קא פסיק ותני שכ' ותימא דהא אמרי' לקמן ניקב וחסר כל שהוא פסול אע"ג דבי"ט שני כשר ואי משום דקתני גזול דומיא דיבש ה"נ גבי ניקב קתני עלתה חזזית על רובו דמפסל' בי"ט שני משום הדר. מיהו בירו' משמע קצת דמשום חזזית לא מפסיל אלא ביו"ט ראשין וכו' ע"ש בתו' וקשה הא גבי ניקב קתני ניטל פטמתו דאיפסל בי"ט שני משום הדר ולסברת המ"א משמע מהירו' דפסול בי"ט שני וא"כ מאי תירצו תוס' בהא דחזזית ע"פ הירו' מ"מ קשה מנטל פטמתו אלא ש"מ דס"ל להתוס' דניטל פטמתו אינו פסול אלא משום חסר. והנה לכאורה י"ל דלק"מ דהא לפי תי' תו' דלא אמרי' דומיא אך עיקר הוכחה דה"ל לתוס' לסתור מכח ניטל פטמתו. לזה יש לתרץ דמש"ה סותר תוס' פי' ירושלמי מכח חזזית ולא מכח ניטל פטמתו. דלפו' חד פי' לקמן ניטל פטמתו היינו העוקץ ובעוקץ ודאי משום חסר אתינן עלה דוודאי לפום הך פי' ניטל פטמתו דד שבראש האתרוג איכא למימר משום הדר כיון דהוא בראש האתרוג ע"ג חוטם ומ"ה סתר תוס' פי' הירו' אף בחזזית וזה ניחא לכל הפירושים אך עדיין אני במקומי עומד דבדף ל"ז הביא תוס' בשם ירו' ניטל פטמתו תמן אמרו ניטל שושנתו משמע שהוא לצד ראשו וא"כ ה"ל לתו' להקשות מירו' אירושלמי גופיה:
+
+
+
+## Siman 651
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 651:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/651:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/651:1)
+
+
+(מג"א ס"ק ח') יטול תחילה. נ"ב וברא"ש פרק לולב הגזול ססי' י"ד לא כתב כן ע"ש:
+
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 651:2
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/651:2](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/651:2)
+
+
+(ס"ק כ"ז) ח"ג דהתם משני אליבא דמ"ד מצות כצ"ל:
+
+
+
+## Siman 662
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 662:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/662:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/662:1)
+
+
+(מ"א ס"ק א') ודבר תימא. נ"ב נעלם ממנו מ"ש רי"ץ גאות הובא בהגהות הרא"ש פ' בכל מערבין דזמן ליל ר"ה הוא מדרבנן אבל זמן ליל חג סוכות דאורייתא וה"פ דר"ה וי"ה ע"כ לא מקרי רגלים מדאורייתא ורבנן מחייבי לברך כדמסיק פ' בכל מערבין וזמן דשופר אומרים על מצות דאורייתא ואין זמן על דבר שהוא מדרבנן פוטר זמן שהוא על מצוה שהיא דאורייתא משא"כ זמן החג דסוכות שהוא רגל מדאורייתא פוטר זמן דלולב:
+
+
+
+## Siman 663
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 663:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/663:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/663:1)
+
+
+(מ"א בהתחלה) ואם חל יום שלישי בשבת אז אומר כצ"ל:
+
+
+
+## Siman 665
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 665:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/665:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/665:1)
+
+
+(ט"ז סק"ב) דאם נפסל אז מותר בח' נ"ב תמה אני אם יצאו דברים אלו מפיו דא"כ היכא קאמר בסוכה דף מ"ו קם ר"ז בשיטתיה דאבוה דשמואל דאמר ר"ו אתרוג שנפסלה אסור לאכלה כל ז'. ואי כדברי הט"ז אימא דר"ז ס"ל כלוי והא דלא אסר בשמיני היינו טעמא משום דנפסלה ובהא מודה אפי' לוי דבח' מותר:
+
+
+
+## Siman 668
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 668:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/668:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/668:1)
+
+
+(מ"א ס"ק ג) ומ"מ נ"ל. נ"ב לא ע' בתשו' מהרש"ל סי' ס"ח דכל דבריו מסיק הוא ע"ש:
+
+
+
+## Siman 673
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 673:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/673:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/673:1)
+
+
+(במ"א סק"ב) לנר שרי (ב"י ר"מ ורש"ל בתשו') וב"ח פסק להחמי' וכ"כ הסמ"ג וסמ"ק דאפי' כצ"ל:
+
+
+
+## Siman 684
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 684:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/684:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/684:1)
+
+
+(רמ"א ס"ג) ואם טעה והתחיל נ"ב ואני אומר דליתא דאין מעבירין על המצות דוחה את התדיר וראיה לזה דהקשו התוס' ביומא דף ל"ג ד"ה אין מעבירין וא"ת ל"ל קרא דשירי הדם בי"כ היה שופך על יסוד מערבי אמאי לא נפקא מדר"ל דאין מעבירין על המצות ומאי קשיא הא יסוד דרומי הוא תדיר שכל קרבנות ציבור נשפכין לשם אלא ש"מ דאין מעבירין דוחה את התדיר ע"ש:
+
+
+
+## Siman 687
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 687:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/687:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/687:1)
+
+
+(במ"א בהתחלה) שעלה עמוד השחר נ"ב וכ"מ במגילה דף י"ט ברש"י ד"ה אלא ע"ש:
+
+
+
+## Siman 688
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 688:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/688:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/688:1)
+
+
+(ש"ע סעיף ב') וכן הכפרים. נ"ב וה"ה עיירות כ"מ בגמרא.
+
+
+
+## Siman 690
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 690:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/690:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/690:1)
+
+
+(מ"א ס"ק ה'.) דילמא אפי' אם השמיט כו'. נ"ב ונראה דה"פ מדר' חלבו דסבר דלכתחילה שצריכ' לכתו' כולה נשמע מניה דברוב' בדעבד פסו' גזרי' רוב' אטו כולה חד דרגא. אבל אי רובא יצא בדיעבד למה גזרו רבנן כולי האי ה"ל לגזור דבעינן רובה לכתחיל' ולא לפסוע תרתי דרגא עוד י"ל דוודאי קושייתו מברייתא אך בלא דר' חלבו ה"א מתני' דקתני היתה כתובה היינו מן בלילה ההוא כרשב"ג שאליבי' החיוב קריאת המגילה מתחיל משם וא"כ איכא למימר כבר כתובה המגיילה עד שם. ורובה כבר היא כתובה להכי מייתי דרב חלבו הלכה שצריכה לקרות כולה וא"כ הא דקתני במתני' היה כותבה שכת' לו מגילה קריאה מתחילה עד סופה ושפיר פריך הא אם לא כתבה כולה אפי' בדיעבד לא יצא. עוד י"ל דבלאו דרבי חלבו ה"א דהלכה כרשב"י וא"כ יצא בקריאה דהא בכך כתובה רובה. מש"ה פריך מדרב חלבו דצריכה לקרות כולה:
+
+
+
+## Siman 692
+
+###### Netiv Chayim on Shulchan Arukh, Orach Chayim 692:1
+
+[https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/692:1](https://torahapp.org/share/book/Netiv%20Chayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/692:1)
+
+
+(בהג"ה ס"א) וי"א דאף נ"ב מנהג אשכנז כהרב המחבר:
 

@@ -30,7 +30,7 @@ Version (En): William Davidson Edition - English (Segments: 4381)
 מַתְנִי׳ **הַכֹּל** שׁוֹחֲטִין וּשְׁחִיטָתָן כְּשֵׁרָה, חוּץ מֵחֵרֵשׁ שׁוֹטֶה וְקָטָן, שֶׁמָּא יְקַלְקְלוּ אֶת שְׁחִיטָתָן. וְכוּלָּן שֶׁשָּׁחֲטוּ וַאֲחֵרִים רוֹאִין אוֹתָן – שְׁחִיטָתָן כְּשֵׁרָה.
 
 
-**MISHNA:** **Everyone slaughters** an animal, i.e., can perform halakhically valid slaughter, **and their slaughter is valid, except for a deaf-mute, an imbecile, and a minor, lest they ruin their slaughter** because they lack competence. **And** for **all of them, when they slaughtered** an animal **and others see** and supervise **them, their slaughter is valid.**
+**MISHNA: Everyone slaughters** an animal, i.e., can perform halakhically valid slaughter, **and their slaughter is valid, except for a deaf-mute, an imbecile, and a minor, lest they ruin their slaughter** because they lack competence. **And** for **all of them, when they slaughtered** an animal **and others see** and supervise **them, their slaughter is valid.**
 
 
 ###### Chullin 2a:2
@@ -3550,7 +3550,7 @@ Rabbi Ḥiyya bar Abba said to Rabbi Ami that **this** is **the dilemma** that R
 **מַתְנִי׳** שְׁחִיטַת נׇכְרִי נְבֵלָה, וּמְטַמְּאָה בְּמַשָּׂא.
 
 
-**MISHNA:** **Slaughter** performed by **a gentile** renders the animal **an unslaughtered carcass, and** the carcass **imparts ritual impurity through carrying.**
+**MISHNA: Slaughter** performed by **a gentile** renders the animal **an unslaughtered carcass, and** the carcass **imparts ritual impurity through carrying.**
 
 
 ###### Chullin 13a:13
@@ -3743,7 +3743,7 @@ The Gemara asks: **From where** do you draw that conclusion? **Perhaps this** is
 **גְּמָ׳** אָמַר רַב הוּנָא, דָּרַשׁ חִיָּיא בַּר רַב מִשְּׁמֵיהּ דְּרַב: אֲסוּרָה בַּאֲכִילָה לְיוֹמָא, וְנָסְבִין חַבְרַיָּא לְמֵימַר רַבִּי יְהוּדָה הִיא.
 
 
-**GEMARA:** **Rav Huna says** that **Ḥiyya bar Rav taught in the name of Rav:** If one slaughtered an animal on Shabbat and Yom Kippur, although the slaughter is valid, **consumption** of the animal is **prohibited for** that **day, and** the members of **the company** of Sages, i.e., those in the academy, **tended to say** that this *halakha* **is** the opinion of **Rabbi Yehuda.**
+**GEMARA: Rav Huna says** that **Ḥiyya bar Rav taught in the name of Rav:** If one slaughtered an animal on Shabbat and Yom Kippur, although the slaughter is valid, **consumption** of the animal is **prohibited for** that **day, and** the members of **the company** of Sages, i.e., those in the academy, **tended to say** that this *halakha* **is** the opinion of **Rabbi Yehuda.**
 
 
 ###### Chullin 14a:3
@@ -5153,7 +5153,7 @@ The Gemara answers that the contradiction between this statement with regard to 
 **גְּמָ׳** אָמַר רַבִּי חִיָּיא בַּר אַבָּא אָמַר רַבִּי יוֹחָנָן: אַף כְּשֶׁהִכְשִׁירוּ בֵּית הִלֵּל, לֹא הִכְשִׁירוּ אֶלָּא לְטַהֲרָהּ מִידֵי נְבֵילָה, אֲבָל בַּאֲכִילָה אֲסוּרָה. אָמַר רַב אָשֵׁי: דַּיְקָא נָמֵי, דְּקָתָנֵי ״בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין״, וְלָא קָתָנֵי ״בֵּית שַׁמַּאי אוֹסְרִין וּבֵית הִלֵּל מַתִּירִין״. וְלִיטַעְמָיךְ, לִיתְנֵי ״בֵּית שַׁמַּאי מְטַמְּאִין וּבֵית הִלֵּל מְטַהֲרִין״! אֶלָּא, פּוֹסְלִין וּמַכְשִׁירִין וְאוֹסְרִין וּמַתִּירִין – חֲדָא מִילְּתָא הִיא.
 
 
-**GEMARA:** **Rabbi Ḥiyya bar Abba says** that **Rabbi Yoḥanan says: Even when Beit Hillel deemed** the slaughter **valid, they deemed** it **valid only to purify it from** the ritual impurity of **an unslaughtered carcass; but its consumption is prohibited. Rav Ashi said:** The language of the mishna **is also precise, as** the *tanna* **teaches: Beit Shammai deem** the slaughter **not valid and Beit Hillel deem** it **valid, and he does not teach: Beit Shammai prohibit and Beit Hillel permit** its consumption. The Gemara objects: **But according to your reasoning, let** the *tanna* **teach: Beit Shammai deem** the carcass **ritually impure and Beit Hillel deem** it **ritually pure. Rather,** the terms **deem** it **not valid and deem** it **valid and** the terms **prohibit and permit are** all **one matter,** and no inferences may be drawn from that phrasing.
+**GEMARA: Rabbi Ḥiyya bar Abba says** that **Rabbi Yoḥanan says: Even when Beit Hillel deemed** the slaughter **valid, they deemed** it **valid only to purify it from** the ritual impurity of **an unslaughtered carcass; but its consumption is prohibited. Rav Ashi said:** The language of the mishna **is also precise, as** the *tanna* **teaches: Beit Shammai deem** the slaughter **not valid and Beit Hillel deem** it **valid, and he does not teach: Beit Shammai prohibit and Beit Hillel permit** its consumption. The Gemara objects: **But according to your reasoning, let** the *tanna* **teach: Beit Shammai deem** the carcass **ritually impure and Beit Hillel deem** it **ritually pure. Rather,** the terms **deem** it **not valid and deem** it **valid and** the terms **prohibit and permit are** all **one matter,** and no inferences may be drawn from that phrasing.
 
 
 ###### Chullin 18a:11
@@ -5679,7 +5679,7 @@ Rabbi Elazar **said to him:** In a case where **one cut in a place** where there
 **מַתְנִי׳** הַשּׁוֹחֵט מִן הַצְּדָדִין – שְׁחִיטָתוֹ כְּשֵׁרָה, הַמּוֹלֵק מִן הַצְּדָדִין – מְלִיקָתוֹ פְּסוּלָה. הַשּׁוֹחֵט מִן הָעוֹרֶף – שְׁחִיטָתוֹ פְּסוּלָה, הַמּוֹלֵק מִן הָעוֹרֶף – מְלִיקָתוֹ כְּשֵׁירָה. הַשּׁוֹחֵט מִן הַצַּוָּאר – שְׁחִיטָתוֹ כְּשֵׁרָה, הַמּוֹלֵק מִן הַצַּוָּאר – מְלִיקָתוֹ פְּסוּלָה, שֶׁכׇּל הָעוֹרֶף כָּשֵׁר לִמְלִיקָה, וְכׇל הַצַּוָּאר כָּשֵׁר לִשְׁחִיטָה. נִמְצָא, כָּשֵׁר בִּשְׁחִיטָה – פָּסוּל בִּמְלִיקָה, כָּשֵׁר בִּמְלִיקָה – פָּסוּל בִּשְׁחִיטָה.
 
 
-**MISHNA:** **One who slaughters from the sides** of the throat, **his slaughter is valid. One who pinches** the neck of a bird offering **from the sides, his pinching is not valid. One who slaughters from the nape [*oref*]** of the neck, **his slaughter is not valid. One who pinches** a bird offering **from the nape** of the neck, **his pinching is valid. One who slaughters from the throat, his slaughter is valid. One who pinches** a bird offering **from the throat, his pinching is not valid, as the entire nape is valid for pinching and the entire throat is valid for slaughter. It is found that** that which is **valid for slaughter** is **not valid for pinching** and that which is **valid for pinching** is **not valid for slaughter.**
+**MISHNA: One who slaughters from the sides** of the throat, **his slaughter is valid. One who pinches** the neck of a bird offering **from the sides, his pinching is not valid. One who slaughters from the nape [*oref*]** of the neck, **his slaughter is not valid. One who pinches** a bird offering **from the nape** of the neck, **his pinching is valid. One who slaughters from the throat, his slaughter is valid. One who pinches** a bird offering **from the throat, his pinching is not valid, as the entire nape is valid for pinching and the entire throat is valid for slaughter. It is found that** that which is **valid for slaughter** is **not valid for pinching** and that which is **valid for pinching** is **not valid for slaughter.**
 
 
 ###### Chullin 19b:13
@@ -6354,7 +6354,7 @@ It is taught in the *baraita* that Rabbi Yishmael derived from the term “accor
 **גְּמָ׳** תָּנוּ רַבָּנַן: תּוֹרִין גְּדוֹלִים – כְּשֵׁרִים, קְטַנִּים – פְּסוּלִים; בְּנֵי יוֹנָה קְטַנִּים – כְּשֵׁרִים, גְּדוֹלִים – פְּסוּלִין. נִמְצָא כָּשֵׁר בְּתוֹרִין – פָּסוּל בִּבְנֵי יוֹנָה, כָּשֵׁר בִּבְנֵי יוֹנָה – פָּסוּל בְּתוֹרִין.
 
 
-**GEMARA:** **The Sages taught** a *baraita* in explaining the mishna: **Doves,** when they are **older,** are **fit** for sacrifice; when they are **younger,** they are **unfit. Pigeons,** when they are **younger,** are **fit** for sacrifice; when they are **older,** they are **unfit. It is found** that that which is **fit** for sacrifice **in doves** is **unfit** for sacrifice **in pigeons;** that which is **fit** for sacrifice **in pigeons** is **unfit** for sacrifice **in doves.**
+**GEMARA: The Sages taught** a *baraita* in explaining the mishna: **Doves,** when they are **older,** are **fit** for sacrifice; when they are **younger,** they are **unfit. Pigeons,** when they are **younger,** are **fit** for sacrifice; when they are **older,** they are **unfit. It is found** that that which is **fit** for sacrifice **in doves** is **unfit** for sacrifice **in pigeons;** that which is **fit** for sacrifice **in pigeons** is **unfit** for sacrifice **in doves.**
 
 
 ###### Chullin 22a:15
@@ -6671,7 +6671,7 @@ The Gemara objects: **Ultimately, this man** who brings the thanks offering **do
 **גְּמָ׳** תָּנוּ רַבָּנַן: פָּרָה בִּשְׁחִיטָה כְּשֵׁרָה, בַּעֲרִיפָה פְּסוּלָה; עֶגְלָה בַּעֲרִיפָה כְּשֵׁרָה, בִּשְׁחִיטָה פְּסוּלָה; (נמצאת) [נִמְצָא] כָּשֵׁר בַּפָּרָה – פָּסוּל בָּעֶגְלָה, כָּשֵׁר בָּעֶגְלָה – פָּסוּל בַּפָּרָה.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* in explanation of the mishna: With regard to the red **heifer, with slaughter** it is **fit; with breaking the neck** it is **unfit.** With regard to the **heifer** whose neck is broken, **with breaking the neck** it is **fit; with slaughter** it is **unfit. Consequently,** that which is **fit in** a red **heifer** is **unfit in a heifer** whose neck is broken; that which is **fit in a heifer** whose neck is broken is **unfit in** a red **heifer.**
+**GEMARA: The Sages taught** in a *baraita* in explanation of the mishna: With regard to the red **heifer, with slaughter** it is **fit; with breaking the neck** it is **unfit.** With regard to the **heifer** whose neck is broken, **with breaking the neck** it is **fit; with slaughter** it is **unfit. Consequently,** that which is **fit in** a red **heifer** is **unfit in a heifer** whose neck is broken; that which is **fit in a heifer** whose neck is broken is **unfit in** a red **heifer.**
 
 
 ###### Chullin 23b:13
@@ -6773,7 +6773,7 @@ The Gemara challenges: **And let it be** derived that the heifer whose neck is b
 **גְּמָ׳** תָּנוּ רַבָּנַן: כֹּהֲנִים, בְּמוּמִין – פְּסוּלִים, בְּשָׁנִים – כְּשֵׁרִים. לְוִיִּם, בְּמוּמִין – כְּשֵׁרִים, בְּשָׁנִים – פְּסוּלִים. נִמְצָא כָּשֵׁר בַּכֹּהֲנִים – פָּסוּל בַּלְוִיִּם, כָּשֵׁר בַּלְוִיִּם – פָּסוּל בַּכֹּהֲנִים.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* in explanation of the mishna: **Priests are** rendered **unfit** for Temple service **with** the **blemishes** enumerated in the Torah (see Leviticus 21:16–23), but remain **fit with** the passage of **years,** as from the moment that they reach majority they are fit for service for the rest of their lives. **Levites** remain **fit** for Temple service **with** the **blemishes** enumerated in the Torah but **are unfit with** the passage of **years,** as they are fit for service only between the ages of thirty and fifty (see Numbers 4:47). **It is found** that there is an element with which **priests** remain **fit** and **Levites are unfit,** and there is an element with which **Levites** remain **fit** and **priests are unfit.**
+**GEMARA: The Sages taught** in a *baraita* in explanation of the mishna: **Priests are** rendered **unfit** for Temple service **with** the **blemishes** enumerated in the Torah (see Leviticus 21:16–23), but remain **fit with** the passage of **years,** as from the moment that they reach majority they are fit for service for the rest of their lives. **Levites** remain **fit** for Temple service **with** the **blemishes** enumerated in the Torah but **are unfit with** the passage of **years,** as they are fit for service only between the ages of thirty and fifty (see Numbers 4:47). **It is found** that there is an element with which **priests** remain **fit** and **Levites are unfit,** and there is an element with which **Levites** remain **fit** and **priests are unfit.**
 
 
 ###### Chullin 24a:9
@@ -6974,7 +6974,7 @@ The Gemara asks: **But** what proof can be cited from this verse with regard to 
 **גְּמָ׳** תָּנוּ רַבָּנַן: אֲוִיר כְּלִי חֶרֶשׂ טָמֵא, וְגַבּוֹ טָהוֹר. אֲוִיר כׇּל הַכֵּלִים טָהוֹר, וְגַבָּן טָמֵא. נִמְצָא, טָהוֹר בִּכְלִי חֶרֶשׂ טָמֵא בְּכׇל הַכֵּלִים, טָהוֹר בְּכׇל הַכֵּלִים טָמֵא בִּכְלִי חֶרֶשׂ.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* explaining the mishna: If a primary source of ritual impurity fell into the **airspace of an earthenware vessel** the vessel is **ritually impure, and** if it fell on **its outer side,** the vessel is **ritually pure.** If a primary source of ritual impurity fell into the **airspace of all the** other types of **vessels,** the vessels are **ritually pure, and** if it fell on **their outer side,** they are **ritually impure. It is found** that that which is **ritually pure in an earthenware vessel** is **ritually impure in all the** other **vessels,** and that which is **ritually pure in all the** other **vessels** is **ritually impure in an earthenware vessel.**
+**GEMARA: The Sages taught** in a *baraita* explaining the mishna: If a primary source of ritual impurity fell into the **airspace of an earthenware vessel** the vessel is **ritually impure, and** if it fell on **its outer side,** the vessel is **ritually pure.** If a primary source of ritual impurity fell into the **airspace of all the** other types of **vessels,** the vessels are **ritually pure, and** if it fell on **their outer side,** they are **ritually impure. It is found** that that which is **ritually pure in an earthenware vessel** is **ritually impure in all the** other **vessels,** and that which is **ritually pure in all the** other **vessels** is **ritually impure in an earthenware vessel.**
 
 
 ###### Chullin 24b:12
@@ -7142,7 +7142,7 @@ The Gemara answers: Therefore, **the verse states: “And every open vessel that
 **גְּמָ׳** תָּנוּ רַבָּנַן: גּוֹלְמֵי כְּלִי עֵץ טְמֵאִין, פְּשׁוּטֵיהֶן טְהוֹרִין; גּוֹלְמֵי כְּלֵי מַתָּכוֹת טְהוֹרִין, פְּשׁוּטֵיהֶן טְמֵאִין. נִמְצָא טָהוֹר בִּכְלֵי עֵץ – טָמֵא בִּכְלֵי מַתָּכוֹת, טָהוֹר בִּכְלֵי מַתָּכוֹת – טָמֵא בִּכְלֵי עֵץ.
 
 
-**GEMARA:** **The Sages taught** in explanation of the mishna: **Unfinished [*golmei*] wooden vessels** that are receptacles and are fit for use but work remains to complete their crafting are susceptible to becoming **impure. Flat** wooden utensils are **not susceptible to impurity. Unfinished metal vessels** are **not susceptible to impurity. Flat** metal utensils are susceptible to becoming **impure. It is found** that that which is **ritually pure in wooden vessels** is **ritually impure in metal vessels;** that which is **ritually pure in metal vessels** is **ritually impure in wooden vessels.**
+**GEMARA: The Sages taught** in explanation of the mishna: **Unfinished [*golmei*] wooden vessels** that are receptacles and are fit for use but work remains to complete their crafting are susceptible to becoming **impure. Flat** wooden utensils are **not susceptible to impurity. Unfinished metal vessels** are **not susceptible to impurity. Flat** metal utensils are susceptible to becoming **impure. It is found** that that which is **ritually pure in wooden vessels** is **ritually impure in metal vessels;** that which is **ritually pure in metal vessels** is **ritually impure in wooden vessels.**
 
 
 ###### Chullin 25a:13
@@ -7244,7 +7244,7 @@ The Gemara asks: Is that to say **by inference that bone vessels are susceptible
 **גְּמָ׳** תָּנוּ רַבָּנַן: שְׁקֵדִים הַמָּרִים, קְטַנִּים – חַיָּיבִין, גְּדוֹלִים – פְּטוּרִין. מְתוּקִים, גְּדוֹלִים – חַיָּיבִין, קְטַנִּים – פְּטוּרִין.
 
 
-**GEMARA:** **The Sages taught** in explanation of the mishna: In the case of **bitter almonds,** when they are **small** one is **obligated** to separate *teruma* and tithes, as they are not yet bitter and are fit for consumption; when they are **large** one is **exempt** from separating *teruma* and tithes, because they are bitter and unfit for consumption. In the case of **sweet** almonds, when they are **large** one is **obligated** to separate *teruma* and tithes, because the almonds are ripe and fit for consumption; when they are **small** one is **exempt** from separating *teruma* and tithes, because they are not fit for consumption.
+**GEMARA: The Sages taught** in explanation of the mishna: In the case of **bitter almonds,** when they are **small** one is **obligated** to separate *teruma* and tithes, as they are not yet bitter and are fit for consumption; when they are **large** one is **exempt** from separating *teruma* and tithes, because they are bitter and unfit for consumption. In the case of **sweet** almonds, when they are **large** one is **obligated** to separate *teruma* and tithes, because the almonds are ripe and fit for consumption; when they are **small** one is **exempt** from separating *teruma* and tithes, because they are not fit for consumption.
 
 
 ###### Chullin 25b:7
@@ -7277,7 +7277,7 @@ The Gemara asks: **And according to the one who says to obligate** both **this**
 **מַתְנִי׳** הַתֶּמֶד, עַד שֶׁלֹּא הֶחְמִיץ – אֵינוֹ נִיקָּח בְּכֶסֶף מַעֲשֵׂר, וּפוֹסֵל אֶת הַמִּקְוֶה. מִשֶּׁהֶחְמִיץ – נִיקָּח בְּכֶסֶף מַעֲשֵׂר, וְאֵינוֹ פּוֹסֵל אֶת הַמִּקְוֶה.
 
 
-**MISHNA:** ***Temed*,** a beverage produced from grape residue soaked in water, **until it fermented, may not be purchased with** second-**tithe money** to be drunk in Jerusalem, because it is not wine. **And** if three *log* of it fall into a ritual bath, its halakhic status is that of drawn water and **it invalidates the ritual bath. Once it fermented, it** is wine, and therefore it **may be purchased with** second-**tithe money and it does not invalidate the ritual bath.**
+**MISHNA: *Temed*,** a beverage produced from grape residue soaked in water, **until it fermented, may not be purchased with** second-**tithe money** to be drunk in Jerusalem, because it is not wine. **And** if three *log* of it fall into a ritual bath, its halakhic status is that of drawn water and **it invalidates the ritual bath. Once it fermented, it** is wine, and therefore it **may be purchased with** second-**tithe money and it does not invalidate the ritual bath.**
 
 
 ###### Chullin 25b:10
@@ -7470,7 +7470,7 @@ Apparently, Rabbi Elazar **holds** that it is **in** a case where the *temed* **
 **מַתְנִי׳** כׇּל מָקוֹם שֶׁיֵּשׁ מֶכֶר, אֵין קְנָס, וְכׇל מָקוֹם שֶׁיֵּשׁ קְנָס, אֵין מֶכֶר.
 
 
-**MISHNA:** **Any situation where there is sale** of one’s daughter as a Hebrew maidservant, i.e., when she is a minor, **there is no fine** of fifty *sela* paid to her father if she is raped or seduced, as that fine is paid to her father only when she is a young woman. **And any situation where there is a fine** paid to the father **there is no sale.**
+**MISHNA: Any situation where there is sale** of one’s daughter as a Hebrew maidservant, i.e., when she is a minor, **there is no fine** of fifty *sela* paid to her father if she is raped or seduced, as that fine is paid to her father only when she is a young woman. **And any situation where there is a fine** paid to the father **there is no sale.**
 
 
 ###### Chullin 26b:5
@@ -7481,7 +7481,7 @@ Apparently, Rabbi Elazar **holds** that it is **in** a case where the *temed* **
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר רַב: זוֹ דִּבְרֵי רַבִּי מֵאִיר, אֲבָל חֲכָמִים אָמְרוּ: יֵשׁ קְנָס בִּמְקוֹם מֶכֶר, דְּתַנְיָא: קְטַנָּה מִבַּת יוֹם אֶחָד עַד שֶׁתָּבִיא שְׁתֵּי שְׂעָרוֹת – יֵשׁ לָהּ מֶכֶר וְאֵין לָהּ קְנָס, מִשֶּׁתָּבִיא שְׁתֵּי שְׂעָרוֹת עַד שֶׁתִּיבְגַּר – יֵשׁ לָהּ קְנָס וְאֵין לָהּ מֶכֶר, דִּבְרֵי רַבִּי מֵאִיר, שֶׁהָיָה רַבִּי מֵאִיר אוֹמֵר: כׇּל מָקוֹם שֶׁיֵּשׁ מֶכֶר – אֵין קְנָס, וְכׇל מָקוֹם שֶׁיֵּשׁ קְנָס – אֵין מֶכֶר.
 
 
-**GEMARA:** **Rav Yehuda says** that **Rav says: This is the statement of Rabbi Meir, but the Rabbis said: There is** the possibility of payment of **a fine in a situation** where there is **sale, as it is taught** in a *baraita*: **A minor girl from** the age of **one day old until she** reaches puberty and **grows two** pubic **hairs is subject to sale, but is not entitled to** receive payment of **a fine. Once she** reaches puberty and **grows two** pubic **hairs,** from that point **until she matures** into a grown woman **she is entitled to** receive payment of **a fine, but is not subject to sale.** This is **the statement of Rabbi Meir, as Rabbi Meir would state** a principle: **Any situation where there is a sale, there is no fine; and any situation where there is a fine, there is no sale.**
+**GEMARA: Rav Yehuda says** that **Rav says: This is the statement of Rabbi Meir, but the Rabbis said: There is** the possibility of payment of **a fine in a situation** where there is **sale, as it is taught** in a *baraita*: **A minor girl from** the age of **one day old until she** reaches puberty and **grows two** pubic **hairs is subject to sale, but is not entitled to** receive payment of **a fine. Once she** reaches puberty and **grows two** pubic **hairs,** from that point **until she matures** into a grown woman **she is entitled to** receive payment of **a fine, but is not subject to sale.** This is **the statement of Rabbi Meir, as Rabbi Meir would state** a principle: **Any situation where there is a sale, there is no fine; and any situation where there is a fine, there is no sale.**
 
 
 ###### Chullin 26b:6
@@ -7514,7 +7514,7 @@ The Gemara asks: Is that to say that **yes,** she is entitled to payment of **a 
 **מַתְנִי׳** כׇּל מָקוֹם שֶׁיֵּשׁ מֵיאוּן – אֵין חֲלִיצָה, וְכׇל מָקוֹם שֶׁיֵּשׁ חֲלִיצָה – אֵין מֵיאוּן.
 
 
-**MISHNA:** **Any situation where there is** the right of **refusal** for a minor girl married by her mother or brothers, enabling her to opt out of the marriage, **there is no *ḥalitza*,** as a minor girl whose husband died without children cannot perform *ḥalitza*. **And any situation where there is *ḥalitza*,** once she has reached majority, **there is no** right of **refusal.**
+**MISHNA: Any situation where there is** the right of **refusal** for a minor girl married by her mother or brothers, enabling her to opt out of the marriage, **there is no *ḥalitza*,** as a minor girl whose husband died without children cannot perform *ḥalitza*. **And any situation where there is *ḥalitza*,** once she has reached majority, **there is no** right of **refusal.**
 
 
 ###### Chullin 26b:9
@@ -7525,7 +7525,7 @@ The Gemara asks: Is that to say that **yes,** she is entitled to payment of **a 
 **גְּמָ׳** אָמַר רַב יְהוּדָה, אָמַר רַב: זוֹ דִּבְרֵי רַבִּי מֵאִיר, אֲבָל חֲכָמִים אוֹמְרִים: יֵשׁ מֵיאוּן בִּמְקוֹם חֲלִיצָה, דְּתַנְיָא: עַד מָתַי הַבַּת מְמָאֶנֶת? עַד שֶׁתָּבִיא שְׁתֵּי שְׂעָרוֹת, דִּבְרֵי רַבִּי מֵאִיר. רַבִּי יְהוּדָה אוֹמֵר: עַד שֶׁיִּרְבֶּה הַשָּׁחוֹר עַל הַלָּבָן.
 
 
-**GEMARA:** **Rav Yehuda says** that **Rav says: This is the statement of Rabbi Meir, but the Rabbis say: There is** the right of **refusal in a situation** where there is ***ḥalitza*, as it is taught** in a *baraita*: **Until when may a girl refuse?** She may do so as long as she is a minor, **until she grows two** pubic **hairs,** which are signs of puberty rendering her a young woman; this is **the statement of Rabbi Meir. Rabbi Yehuda says:** She may refuse **until the black** hairs in the pubic area appear to cover an area **greater than the white** skin of the area uncovered by hair. At that stage, she is already eligible to perform the rite of *ḥalitza*. That is the opinion of the Rabbis.
+**GEMARA: Rav Yehuda says** that **Rav says: This is the statement of Rabbi Meir, but the Rabbis say: There is** the right of **refusal in a situation** where there is ***ḥalitza*, as it is taught** in a *baraita*: **Until when may a girl refuse?** She may do so as long as she is a minor, **until she grows two** pubic **hairs,** which are signs of puberty rendering her a young woman; this is **the statement of Rabbi Meir. Rabbi Yehuda says:** She may refuse **until the black** hairs in the pubic area appear to cover an area **greater than the white** skin of the area uncovered by hair. At that stage, she is already eligible to perform the rite of *ḥalitza*. That is the opinion of the Rabbis.
 
 
 ###### Chullin 26b:10
@@ -7536,7 +7536,7 @@ The Gemara asks: Is that to say that **yes,** she is entitled to payment of **a 
 **מַתְנִי׳** כׇּל מָקוֹם שֶׁיֵּשׁ תְּקִיעָה – אֵין הַבְדָּלָה, וְכׇל מָקוֹם שֶׁיֵּשׁ הַבְדָּלָה – אֵין תְּקִיעָה.
 
 
-**MISHNA:** **Any situation where there is a shofar blast** sounded on the eve of Shabbat or a Festival to stop the people from performing labor and to demarcate between the sacred and the profane, **there is no *havdala*** recited at the conclusion of the Shabbat or Festival in prayer and over a cup of wine. **And any situation where there is *havdala*** recited, **there is no shofar blast** sounded.
+**MISHNA: Any situation where there is a shofar blast** sounded on the eve of Shabbat or a Festival to stop the people from performing labor and to demarcate between the sacred and the profane, **there is no *havdala*** recited at the conclusion of the Shabbat or Festival in prayer and over a cup of wine. **And any situation where there is *havdala*** recited, **there is no shofar blast** sounded.
 
 
 ###### Chullin 26b:11
@@ -12482,7 +12482,7 @@ The Gemara suggests: **Come** and **hear** a contradiction to the distinction be
 **מַתְנִי׳** אֵין שׁוֹחֲטִין לֹא לְתוֹךְ יַמִּים, וְלֹא לְתוֹךְ נְהָרוֹת, וְלֹא לְתוֹךְ כֵּלִים, אֲבָל שׁוֹחֵט הוּא לְתוֹךְ עוּגָה שֶׁל מַיִם. וּבִסְפִינָה, עַל גַּבֵּי כֵלִים. אֵין שׁוֹחֲטִין לַגּוּמָּא כׇּל עִיקָּר, אֲבָל עוֹשֶׂה גּוּמָּא בְּתוֹךְ בֵּיתוֹ בִּשְׁבִיל שֶׁיִּכָּנֵס הַדָּם לְתוֹכָהּ. וּבַשּׁוּק לֹא יַעֲשֶׂה כֵּן, שֶׁלֹּא
 
 
-**MISHNA:** **One may not slaughter** an animal and have its blood flow, **neither into seas, nor into rivers, nor into vessels,** as in all those cases it appears that he is slaughtering the animal in the manner of idolaters. **But one may slaughter** an animal and have its blood flow **into a round excavation** containing **water. And on a ship,** one may slaughter an animal **onto vessels** as it is clear that his objective is to avoid sullying the ship. **One may not slaughter** an animal and have its blood flow **into a small hole** in the ground **at all, but one may fashion a small hole inside his house so that the blood will enter into it. And in the marketplace one may not do so,** so **that** he will **not**
+**MISHNA: One may not slaughter** an animal and have its blood flow, **neither into seas, nor into rivers, nor into vessels,** as in all those cases it appears that he is slaughtering the animal in the manner of idolaters. **But one may slaughter** an animal and have its blood flow **into a round excavation** containing **water. And on a ship,** one may slaughter an animal **onto vessels** as it is clear that his objective is to avoid sullying the ship. **One may not slaughter** an animal and have its blood flow **into a small hole** in the ground **at all, but one may fashion a small hole inside his house so that the blood will enter into it. And in the marketplace one may not do so,** so **that** he will **not**
 
 
 
@@ -12727,7 +12727,7 @@ The Gemara answers: **Lest you say: If it is so that** his wife **gave birth, it
 מַתְנִי׳ **אֵלּוּ טְרֵפוֹת** בַּבְּהֵמָה: נְקוּבַת הַוֶּושֶׁט, וּפְסוּקַת הַגַּרְגֶּרֶת, נִיקַּב קְרוּם שֶׁל מוֹחַ, נִיקַּב הַלֵּב לְבֵית חֲלָלוֹ, נִשְׁבְּרָה הַשִּׁדְרָה וְנִפְסַק הַחוּט שֶׁלָּהּ, נִיטַּל הַכָּבֵד וְלֹא נִשְׁתַּיֵּיר הֵימֶנּוּ כְּלוּם.
 
 
-**MISHNA:** **These** wounds constitute ***tereifot* in an animal,** rendering them prohibited for consumption: **A perforated gullet,** where the perforation goes through the wall of the gullet, **or a cut windpipe.** If **the membrane of the brain was perforated,** or if **the heart was perforated to its chamber;** if **the spinal** column **was broken and its cord was cut;** if **the liver was removed and nothing remained of it,** any of these render the animal a *tereifa*.
+**MISHNA: These** wounds constitute ***tereifot* in an animal,** rendering them prohibited for consumption: **A perforated gullet,** where the perforation goes through the wall of the gullet, **or a cut windpipe.** If **the membrane of the brain was perforated,** or if **the heart was perforated to its chamber;** if **the spinal** column **was broken and its cord was cut;** if **the liver was removed and nothing remained of it,** any of these render the animal a *tereifa*.
 
 
 ###### Chullin 42a:4
@@ -12760,7 +12760,7 @@ Likewise, if an animal **fell from the roof,** or if **the majority of its ribs 
 **גְּמָ׳** אָמַר רַבִּי שִׁמְעוֹן בֶּן לָקִישׁ: רֶמֶז לִטְרֵפָה מִן הַתּוֹרָה מִנַּיִן? מִנַּיִן?! ״וּבָשָׂר בַּשָּׂדֶה טְרֵפָה לֹא תֹאכֵלוּ״! אֶלָּא, רֶמֶז לִטְרֵפָה שֶׁאֵינָהּ חַיָּה מִן הַתּוֹרָה מִנַּיִן? דְּקָתָנֵי סֵיפָא: זֶה הַכְּלָל, כֹּל שֶׁאֵין כָּמוֹהָ חַיָּה – טְרֵפָה, מִכְּלָל דִּטְרֵפָה אֵינָהּ חַיָּה, מְנָא לַן?
 
 
-**GEMARA:** **Rabbi Shimon ben Lakish says: Where is there an allusion in the Torah to** the prohibition of **a *tereifa*?** The Gemara interjects: **Where** is there an allusion? Doesn’t the Torah state explicitly: **“You shall not eat any flesh that is torn of animals [*tereifa*] in the field”** (Exodus 22:30)? **Rather,** the question is: **Where is there an allusion in the Torah to** the principle **that a *tereifa* cannot live? As** the mishna **teaches** in **the last clause: This is the principle: Any** animal that was injured such **that** an animal in **a similar** condition **could not live** for an extended period is **a *tereifa*;** one learns **by inference that a *tereifa* cannot live.** If so, **from where do we** derive this?
+**GEMARA: Rabbi Shimon ben Lakish says: Where is there an allusion in the Torah to** the prohibition of **a *tereifa*?** The Gemara interjects: **Where** is there an allusion? Doesn’t the Torah state explicitly: **“You shall not eat any flesh that is torn of animals [*tereifa*] in the field”** (Exodus 22:30)? **Rather,** the question is: **Where is there an allusion in the Torah to** the principle **that a *tereifa* cannot live? As** the mishna **teaches** in **the last clause: This is the principle: Any** animal that was injured such **that** an animal in **a similar** condition **could not live** for an extended period is **a *tereifa*;** one learns **by inference that a *tereifa* cannot live.** If so, **from where do we** derive this?
 
 
 ###### Chullin 42a:7
@@ -16814,7 +16814,7 @@ The Gemara objects: **But we see that they die.** Isn’t this an indication tha
 **מַתְנִי׳** וְאֵלּוּ כְּשֵׁרוֹת בַּבְּהֵמָה, נִיקְּבָה הַגַּרְגֶּרֶת אוֹ שֶׁנִּסְדְּקָה. עַד כַּמָּה תֶּחְסַר? רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: עַד כְּאִיסָּר הָאִיטַלְקִי. נִפְחֲתָה הַגּוּלְגּוֹלֶת וְלֹא נִיקַּב קְרוּם שֶׁל מוֹחַ, נִיקַּב הַלֵּב וְלֹא לְבֵית חֲלָלוֹ, נִשְׁבְּרָה הַשִּׁדְרָה וְלֹא נִפְסַק הַחוּט שֶׁלָּהּ, נִיטְּלָה הַכָּבֵד וְנִשְׁתַּיֵּיר הֵימֶנָּה כְּזַיִת.
 
 
-**MISHNA:** **And these,** despite their condition, **are kosher in an animal:** If its **windpipe was perforated or cracked** lengthwise. **How much can** the windpipe **be missing** and still be kosher? **Rabban Shimon ben Gamliel says: Until** the perforation is the same size **as the Italian *issar*.** If **the skull was fractured but the membrane of the brain was not perforated,** it is kosher. If **the heart was perforated and** the perforation **did not** reach **its chamber,** or if **the spinal** column **was broken but its cord was not cut,** or if **the liver was removed and an olive-bulk of it remained,** it is kosher.
+**MISHNA: And these,** despite their condition, **are kosher in an animal:** If its **windpipe was perforated or cracked** lengthwise. **How much can** the windpipe **be missing** and still be kosher? **Rabban Shimon ben Gamliel says: Until** the perforation is the same size **as the Italian *issar*.** If **the skull was fractured but the membrane of the brain was not perforated,** it is kosher. If **the heart was perforated and** the perforation **did not** reach **its chamber,** or if **the spinal** column **was broken but its cord was not cut,** or if **the liver was removed and an olive-bulk of it remained,** it is kosher.
 
 
 ###### Chullin 54a:14
@@ -17376,7 +17376,7 @@ The Gemara recounts: **Rabbi Asi asked Rabbi Yoḥanan:** With regard to the **h
 **מַתְנִי׳** וְאֵלּוּ טְרֵפוֹת בָּעוֹף: נְקוּבַת הַוֶּושֶׁט, וּפְסוּקַת הַגַּרְגֶּרֶת, הִכְּתָה חוּלְדָּה עַל רֹאשָׁהּ מָקוֹם שֶׁעוֹשֶׂה אוֹתָהּ טְרֵפָה, נִיקַּב הַקּוּרְקְבָן, נִיקְּבוּ הַדַּקִּין, נָפְלָה לָאוּר וְנֶחְמְרוּ בְּנֵי מֵעֶיהָ, אִם יְרוּקִּים – פְּסוּלִים, אִם אֲדוּמִּים – כְּשֵׁרִים. דְּרָסָהּ וּטְרָפָהּ בַּכּוֹתֶל אוֹ שֶׁרִיצְּצַתָּה בְּהֵמָה וּמְפַרְכֶּסֶת, וְשָׁהֲתָה מֵעֵת לְעֵת וּשְׁחָטָהּ – כְּשֵׁרָה.
 
 
-**MISHNA:** **And these are *tereifot* in a bird:** One with **a perforated gullet, or** with **a cut windpipe** that was cut across its width; or if **a weasel struck** the bird **on its head** in **a place that renders it a *tereifa*,** as one must be concerned that the membrane of the brain was perforated; or if **the gizzard was perforated;** or if **the small intestines were perforated.** In a case where a bird **fell into the fire and its innards were singed [*neḥmeru*], if** they turned **green** they are **unfit,** and the bird is a *tereifa*, but **if** they are **red** the bird is **kosher.** If a person **trampled** the bird, **or slammed it against a wall, or if an animal crushed it and it is twitching,** it is a *tereifa* because its limbs were shattered. **But** if the bird **lasted for** a twenty-four-hour **period, and** then **one slaughtered it,** it is **kosher.**
+**MISHNA: And these are *tereifot* in a bird:** One with **a perforated gullet, or** with **a cut windpipe** that was cut across its width; or if **a weasel struck** the bird **on its head** in **a place that renders it a *tereifa*,** as one must be concerned that the membrane of the brain was perforated; or if **the gizzard was perforated;** or if **the small intestines were perforated.** In a case where a bird **fell into the fire and its innards were singed [*neḥmeru*], if** they turned **green** they are **unfit,** and the bird is a *tereifa*, but **if** they are **red** the bird is **kosher.** If a person **trampled** the bird, **or slammed it against a wall, or if an animal crushed it and it is twitching,** it is a *tereifa* because its limbs were shattered. **But** if the bird **lasted for** a twenty-four-hour **period, and** then **one slaughtered it,** it is **kosher.**
 
 
 ###### Chullin 56a:3
@@ -17599,7 +17599,7 @@ The Gemara recounts: **Rabbi Yitzḥak bar Yosef had a certain hen** that fell i
 **מַתְנִי׳** וְאֵלּוּ כְּשֵׁרוֹת בָּעוֹף: נִיקְּבָה הַגַּרְגֶּרֶת, אוֹ שֶׁנִּסְדְּקָה, הִכְּתָה חוּלְדָּה עַל רֹאשָׁהּ מָקוֹם שֶׁאֵינוֹ עוֹשֶׂה אוֹתָהּ טְרֵפָה, נִיקַּב הַזֶּפֶק, רַבִּי אוֹמֵר: אֲפִילּוּ נִיטַּל, יָצְאוּ בְּנֵי מֵעֶיהָ וְלֹא נִיקְּבוּ, נִשְׁתַּבְּרוּ גַּפֶּיהָ, נִשְׁתַּבְּרוּ רַגְלֶיהָ, נִמְרְטוּ כְּנָפֶיהָ, רַבִּי יְהוּדָה אוֹמֵר: אִם נִטְּלָה הַנּוֹצָה פְּסוּלָה.
 
 
-**MISHNA:** **And these are kosher among birds:** If a bird’s **windpipe was perforated or cracked** lengthwise; or if **a weasel struck** the bird **on its head** in **a place that does not render it a *tereifa*;** or if **the crop was perforated. Rabbi** Yehuda HaNasi **says:** It is kosher **even** if the crop **was removed.** If the bird’s **intestines emerged** from the abdominal wall **but were not perforated,** or if **its wings were broken,** or if **its legs were broken,** or if the feathers on **its wings were plucked,** the bird is kosher. **Rabbi Yehuda says: If the down** covering its body **was removed,** it is a *tereifa* and **unfit** for consumption.
+**MISHNA: And these are kosher among birds:** If a bird’s **windpipe was perforated or cracked** lengthwise; or if **a weasel struck** the bird **on its head** in **a place that does not render it a *tereifa*;** or if **the crop was perforated. Rabbi** Yehuda HaNasi **says:** It is kosher **even** if the crop **was removed.** If the bird’s **intestines emerged** from the abdominal wall **but were not perforated,** or if **its wings were broken,** or if **its legs were broken,** or if the feathers on **its wings were plucked,** the bird is kosher. **Rabbi Yehuda says: If the down** covering its body **was removed,** it is a *tereifa* and **unfit** for consumption.
 
 
 ###### Chullin 56b:10
@@ -17610,7 +17610,7 @@ The Gemara recounts: **Rabbi Yitzḥak bar Yosef had a certain hen** that fell i
 **גְּמָ׳** תָּנוּ רַבָּנַן: מַעֲשֶׂה בְּרַבִּי סִימַאי וְרַבִּי צָדוֹק שֶׁהָלְכוּ לְעַבֵּר שָׁנָה בְּלוֹד, וְשָׁבְתוּ בְּאוֹנוֹ, וְהוֹרוּ בְּטַרְפַּחַת כְּרַבִּי בְּזֶפֶק.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: There was **an incident involving Rabbi Simai and Rabbi Tzadok, who went to intercalate the year in Lod, and they spent Shabbat in** the town of **Ono. And they ruled with regard to** an animal whose **womb** was removed, **in accordance with** the opinion of **Rabbi** Yehuda HaNasi in the mishna **with regard to the crop.**
+**GEMARA: The Sages taught** in a *baraita*: There was **an incident involving Rabbi Simai and Rabbi Tzadok, who went to intercalate the year in Lod, and they spent Shabbat in** the town of **Ono. And they ruled with regard to** an animal whose **womb** was removed, **in accordance with** the opinion of **Rabbi** Yehuda HaNasi in the mishna **with regard to the crop.**
 
 
 ###### Chullin 56b:11
@@ -18271,7 +18271,7 @@ The Gemara asks: **Granted, according to the one who says** that **it** is koshe
 **גְּמָ׳** אָמַר שְׁמוּאֵל: הִלְעִיטָהּ חִלְתִּית – טְרֵפָה, מַאי טַעְמָא? דִּמְינַקְּבָה לְהוּ לְמַעְיָינַהּ.
 
 
-**GEMARA:** **Shmuel says:** If one **fed** an animal **asafoetida,** a very sharp plant, it is **a *tereifa*. What is the reason? Since it perforates its intestines.**
+**GEMARA: Shmuel says:** If one **fed** an animal **asafoetida,** a very sharp plant, it is **a *tereifa*. What is the reason? Since it perforates its intestines.**
 
 
 ###### Chullin 58b:15
@@ -18373,7 +18373,7 @@ Rav **said to him: What is the rectification** for such an uncertainty? Shmuel s
 **מַתְנִי׳** סִימָנֵי בְּהֵמָה וְחַיָּה נֶאֶמְרוּ מִן הַתּוֹרָה, וְסִימָנֵי הָעוֹף לֹא נֶאֶמְרוּ, אֲבָל אָמְרוּ חֲכָמִים: כׇּל עוֹף הַדּוֹרֵס – טָמֵא, כֹּל שֶׁיֵּשׁ לוֹ אֶצְבַּע יְתֵירָה וְזֶפֶק וְקוּרְקְבָנוֹ נִקְלָף – טָהוֹר. רַבִּי אֶלְעָזָר בְּרַבִּי צָדוֹק אוֹמֵר: כׇּל עוֹף הַחוֹלֵק אֶת רַגְלָיו – טָמֵא.
 
 
-**MISHNA:** **The signs** that indicate that **a domesticated animal and an undomesticated animal** are kosher **were stated in the Torah, and the signs of** a kosher **bird were not** explicitly **stated. But the Sages stated** certain signs in a bird: **Any bird that claws** its prey and eats it is **non-kosher. Any** bird **that has an extra digit** behind the leg slightly elevated above the other digits, **and a crop,** which is a sack alongside the gullet in which food is stored prior to digestion, **and** for which the yellowish membrane inside **its gizzard can be peeled,** is **kosher. Rabbi Elazar, son of Rabbi Tzadok, says: Any bird that splits** the digits of **its feet** when standing on a string, placing two digits on one side of the string and two on the other, is **non-kosher.**
+**MISHNA: The signs** that indicate that **a domesticated animal and an undomesticated animal** are kosher **were stated in the Torah, and the signs of** a kosher **bird were not** explicitly **stated. But the Sages stated** certain signs in a bird: **Any bird that claws** its prey and eats it is **non-kosher. Any** bird **that has an extra digit** behind the leg slightly elevated above the other digits, **and a crop,** which is a sack alongside the gullet in which food is stored prior to digestion, **and** for which the yellowish membrane inside **its gizzard can be peeled,** is **kosher. Rabbi Elazar, son of Rabbi Tzadok, says: Any bird that splits** the digits of **its feet** when standing on a string, placing two digits on one side of the string and two on the other, is **non-kosher.**
 
 
 ###### Chullin 59a:7
@@ -22127,7 +22127,7 @@ The Gemara answers: **The entire** verse **comes to** teach **that which Rabbi**
 **גְּמָ׳** אָמַר רַבָּה: כְּשֵׁם שֶׁטּוּמְאָה בְּלוּעָה אֵינָהּ מְטַמְּאָה, כָּךְ טׇהֳרָה בְּלוּעָה אֵינָהּ מִיטַּמְּאָה.
 
 
-**GEMARA:** **Rabba says: Just as** a ritually **impure** item that is **encapsulated** within a body **does not impart impurity** to an item that comes in contact with it, **so too,** a ritually **pure** item that is **encapsulated** within a body **cannot be rendered impure** if it comes in contact with an impure item. For example, if one swallowed a ring that was ritually pure and then entered a tent containing a corpse, the ring would not be rendered impure.
+**GEMARA: Rabba says: Just as** a ritually **impure** item that is **encapsulated** within a body **does not impart impurity** to an item that comes in contact with it, **so too,** a ritually **pure** item that is **encapsulated** within a body **cannot be rendered impure** if it comes in contact with an impure item. For example, if one swallowed a ring that was ritually pure and then entered a tent containing a corpse, the ring would not be rendered impure.
 
 
 ###### Chullin 71a:18
@@ -23204,7 +23204,7 @@ If **he found** within it **a live nine-**month**-old** fetus, **it requires** i
 **גְּמָ׳** אָמַר רַבִּי אֶלְעָזָר אָמַר רַבִּי אוֹשַׁעְיָא: לֹא הִילְּכוּ בּוֹ אֶלָּא עַל עִסְקֵי שְׁחִיטָה בִּלְבַד. לְמַעוֹטֵי מַאי? לְמַעוֹטֵי חֶלְבּוֹ וְגִידוֹ.
 
 
-**GEMARA:** **Rabbi Elazar says** that **Rabbi Oshaya says:** The Sages **discussed** the permissibility of a live nine-month-old fetus found inside a slaughtered animal **only with regard to the matter of** whether it requires its own **slaughter.** The Gemara asks: **What does** Rav Oshaya’s statement serve **to exclude?** Rav Oshaya’s statement indicates that with regard to other matters all agree that it is considered an independent animal, with the associated prohibitions. The Gemara suggests: It serves **to exclude its fat,** i.e., the fats that are prohibited in a regular animal, such as the fat of the kidneys and innards, **and its** sciatic **nerve.**
+**GEMARA: Rabbi Elazar says** that **Rabbi Oshaya says:** The Sages **discussed** the permissibility of a live nine-month-old fetus found inside a slaughtered animal **only with regard to the matter of** whether it requires its own **slaughter.** The Gemara asks: **What does** Rav Oshaya’s statement serve **to exclude?** Rav Oshaya’s statement indicates that with regard to other matters all agree that it is considered an independent animal, with the associated prohibitions. The Gemara suggests: It serves **to exclude its fat,** i.e., the fats that are prohibited in a regular animal, such as the fat of the kidneys and innards, **and its** sciatic **nerve.**
 
 
 ###### Chullin 74b:3
@@ -23851,7 +23851,7 @@ If **the bone** of a limb **was broken** but the limb was not completely severed
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר רַב אָמַר רַבִּי חִיָּיא: לְמַטָּה – לְמַטָּה מִן הָאַרְכּוּבָּה, לְמַעְלָה – לְמַעְלָה מִן הָאַרְכּוּבָּה. בְּאֵיזוֹ אַרְכּוּבָּה אָמְרוּ? בְּאַרְכּוּבָּה הַנִּמְכֶּרֶת עִם הָרֹאשׁ.
 
 
-**GEMARA:** **Rav Yehuda says** that **Rav says** that **Rabbi Ḥiyya says:** When the mishna makes reference to the leg being severed from the leg joint and **below,** it means that the cut was **below the leg joint,** and when it says that if it was severed from the leg joint and **above** it is a *tereifa*, **it means** that the cut was **above the leg joint.** And **with regard to which leg joint did they say** this? **With regard to** the **leg joint that is sold together with the head** of the animal. This is the lower leg joint that connects the lower bone, or metatarsus, and middle bone, or tibia. Accordingly, the animal is a *tereifa* only if the leg was severed in the middle bone or upper bone.
+**GEMARA: Rav Yehuda says** that **Rav says** that **Rabbi Ḥiyya says:** When the mishna makes reference to the leg being severed from the leg joint and **below,** it means that the cut was **below the leg joint,** and when it says that if it was severed from the leg joint and **above** it is a *tereifa*, **it means** that the cut was **above the leg joint.** And **with regard to which leg joint did they say** this? **With regard to** the **leg joint that is sold together with the head** of the animal. This is the lower leg joint that connects the lower bone, or metatarsus, and middle bone, or tibia. Accordingly, the animal is a *tereifa* only if the leg was severed in the middle bone or upper bone.
 
 
 ###### Chullin 76a:4
@@ -24751,7 +24751,7 @@ If both animals were **non-sacred,** and one slaughters them, the first **inside
 **גְּמָ׳** תָּנוּ רַבָּנַן: מִנַּיִן לְאוֹתוֹ וְאֶת בְּנוֹ שֶׁנּוֹהֵג בְּמוּקְדָּשִׁין? תַּלְמוּד לוֹמַר: ״שׁוֹר אוֹ כֶשֶׂב אוֹ עֵז כִּי יִוָּלֵד״, וּכְתִיב בָּתְרֵיהּ: ״וְשׁוֹר אוֹ שֶׂה אֹתוֹ וְאֶת בְּנוֹ לֹא תִשְׁחֲטוּ בְּיוֹם אֶחָד״ – לִימֵּד עַל אוֹתוֹ וְאֶת בְּנוֹ שֶׁנּוֹהֵג בְּמוּקְדָּשִׁין.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **From where** is it derived **that** the prohibition against slaughtering an animal **itself and its offspring** in a single day **applies to sacrificial** animals? It is derived from a verse, **as the verse states: “When a bull, or a sheep, or a goat, is born**…but from the eighth day and forward it may be accepted for an offering…to the Lord” (Leviticus 22:27), **and it is written** in the **following** verse: **“And whether it be a bull or a sheep, you shall not slaughter it and its offspring both in one day.”** The juxtaposition of the verses **teaches with regard to** the prohibition against slaughtering an animal **itself and its offspring that it applies to sacrificial** animals as well.
+**GEMARA: The Sages taught** in a *baraita*: **From where** is it derived **that** the prohibition against slaughtering an animal **itself and its offspring** in a single day **applies to sacrificial** animals? It is derived from a verse, **as the verse states: “When a bull, or a sheep, or a goat, is born**…but from the eighth day and forward it may be accepted for an offering…to the Lord” (Leviticus 22:27), **and it is written** in the **following** verse: **“And whether it be a bull or a sheep, you shall not slaughter it and its offspring both in one day.”** The juxtaposition of the verses **teaches with regard to** the prohibition against slaughtering an animal **itself and its offspring that it applies to sacrificial** animals as well.
 
 
 ###### Chullin 78a:16
@@ -25883,7 +25883,7 @@ All agree that **one who slaughters** an animal **and it becomes a carcass by hi
 **גְּמָ׳** אָמַר רַבִּי שִׁמְעוֹן בֶּן לָקִישׁ: לֹא שָׁנוּ אֶלָּא שֶׁשָּׁחַט רִאשׁוֹן לַעֲבוֹדָה זָרָה וְשֵׁנִי לְשֻׁלְחָנוֹ, אֲבָל רִאשׁוֹן לְשֻׁלְחָנוֹ וְשֵׁנִי לַעֲבוֹדָה זָרָה – פָּטוּר, דְּקָם לֵיהּ בִּדְרַבָּה מִינֵּיהּ.
 
 
-**GEMARA:** **Rabbi Shimon ben Lakish says:** The Rabbis in the mishna **taught** that one is liable when one of the animals is slaughtered for the sake of idol worship **only when he slaughtered** the **first** animal **for** the sake of **idol worship and** the **second** animal **for his** own **table. But** if he slaughtered the **first** animal **for his** own **table and** the **second** animal **for** the sake of **idol worship,** he is **exempt** from lashes for the second act of slaughter, **as he receives** only **the greater** punishment, that for idol worship, which is death.
+**GEMARA: Rabbi Shimon ben Lakish says:** The Rabbis in the mishna **taught** that one is liable when one of the animals is slaughtered for the sake of idol worship **only when he slaughtered** the **first** animal **for** the sake of **idol worship and** the **second** animal **for his** own **table. But** if he slaughtered the **first** animal **for his** own **table and** the **second** animal **for** the sake of **idol worship,** he is **exempt** from lashes for the second act of slaughter, **as he receives** only **the greater** punishment, that for idol worship, which is death.
 
 
 ###### Chullin 81b:7
@@ -26073,7 +26073,7 @@ His reasoning is that he **derives** it via verbal analogy **from** the terms: *
 **גְּמָ׳** אָמַר רַב יוֹסֵף: לְעִנְיַן דִּינָא תְּנַן, תְּנָא: אִם קָדַם הַשֵּׁנִי – הֲרֵי זֶה זָרִיז וְנִשְׂכָּר, זָרִיז – דְּלָא עֲבַד אִיסּוּרָא, וְנִשְׂכָּר – דְּקָאָכֵיל בִּשְׂרָא.
 
 
-**GEMARA:** **Rav Yosef said: We learn** in the mishna that the first purchaser is granted precedence only **with regard to the matter of** a court **judgment,** in case the two purchasers go to court each demanding to slaughter his animal first. But there is no prohibition against the second one slaughtering his animal first if no claim is brought to court. Likewise, a Sage **taught** in a *baraita*: **If the second** one **preceded** him and slaughtered his animal first, **he is diligent and rewarded;** he is **diligent because he did not violate a prohibition, and** he is **rewarded because he eats meat** already that day.
+**GEMARA: Rav Yosef said: We learn** in the mishna that the first purchaser is granted precedence only **with regard to the matter of** a court **judgment,** in case the two purchasers go to court each demanding to slaughter his animal first. But there is no prohibition against the second one slaughtering his animal first if no claim is brought to court. Likewise, a Sage **taught** in a *baraita*: **If the second** one **preceded** him and slaughtered his animal first, **he is diligent and rewarded;** he is **diligent because he did not violate a prohibition, and** he is **rewarded because he eats meat** already that day.
 
 
 ###### Chullin 82a:11
@@ -26398,7 +26398,7 @@ The Gemara responds: **Actually,** he ate the two sciatic nerves **one after the
 **מַתְנִי׳** בְּאַרְבָּעָה פְּרָקִים בַּשָּׁנָה, הַמּוֹכֵר בְּהֵמָה לַחֲבֵירוֹ צָרִיךְ לְהוֹדִיעוֹ: ״אִמָּהּ מָכַרְתִּי לִשְׁחוֹט״, ״בִּתָּהּ מָכַרְתִּי לִשְׁחוֹט״. וְאֵלּוּ הֵן: עֶרֶב יוֹם טוֹב הָאַחֲרוֹן שֶׁל חַג, וְעֶרֶב יוֹם טוֹב הָרִאשׁוֹן שֶׁל פֶּסַח, וְעֶרֶב עֲצֶרֶת, וְעֶרֶב רֹאשׁ הַשָּׁנָה. וּכְדִבְרֵי רַבִּי יוֹסֵי הַגְּלִילִי, אַף עֶרֶב יוֹם הַכִּפּוּרִים בַּגָּלִיל.
 
 
-**MISHNA:** **On four occasions during the year one who sells an animal to another is required to inform him: I sold the mother of** this animal today for the buyer **to slaughter** it,or: **I sold the daughter of** this animal today for the buyer **to slaughter** it. **And those** four occasions **are: The eve of the last day of the festival** of *Sukkot*, **the eve of the first day of the festival of Passover, and the eve of *Shavuot*, and the eve of Rosh HaShana. And according to the statement of Rabbi Yosei HaGelili, the eve of Yom Kippur in the Galilee** is included **as well.**
+**MISHNA: On four occasions during the year one who sells an animal to another is required to inform him: I sold the mother of** this animal today for the buyer **to slaughter** it,or: **I sold the daughter of** this animal today for the buyer **to slaughter** it. **And those** four occasions **are: The eve of the last day of the festival** of *Sukkot*, **the eve of the first day of the festival of Passover, and the eve of *Shavuot*, and the eve of Rosh HaShana. And according to the statement of Rabbi Yosei HaGelili, the eve of Yom Kippur in the Galilee** is included **as well.**
 
 
 ###### Chullin 83a:7
@@ -26508,7 +26508,7 @@ The mishna teaches that **Rabbi Yehuda says: When** must he inform the buyer on 
 **גְּמָ׳** תָּנוּ רַבָּנַן: אֶת זוֹ דָּרַשׁ רַבִּי שִׁמְעוֹן בֶּן זוֹמָא, לְפִי שֶׁכׇּל הָעִנְיָן כּוּלּוֹ אֵינוֹ מְדַבֵּר אֶלָּא בְּקָדָשִׁים, וּבְקָדָשִׁים לַיְלָה הוֹלֵךְ אַחַר הַיּוֹם, יָכוֹל אַף זֶה כֵּן? נֶאֱמַר כָּאן ״יוֹם אֶחָד״, וְנֶאֱמַר בְּמַעֲשֵׂה בְרֵאשִׁית ״יוֹם אֶחָד״, מָה ״יוֹם אֶחָד״ הָאָמוּר בְּמַעֲשֵׂה בְרֵאשִׁית – הַיּוֹם הוֹלֵךְ אַחַר הַלַּיְלָה, אַף יוֹם הָאָמוּר בְּאוֹתוֹ וְאֶת בְּנוֹ – הַיּוֹם הוֹלֵךְ אַחַר הַלַּיְלָה.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **Rabbi Shimon ben Zoma taught this** explanation: **Because the entire section** of the Torah where the prohibition: Itself and its offspring, appears **speaks only about sacrificial** animals, **and with regard to sacrificial** animals the **night follows the day,** one **might** have thought that **even** with regard to **this** prohibition it **is so.** Therefore, the following derivation is required: **It is stated here,** with regard to the slaughter of an animal and its offspring: **“One day,” and it is stated in the act of Creation: “One day.” Just as** concerning the phrase **“one day” that is stated in the act of Creation, the day follows the night, so too** concerning the phrase **“one day” that is stated with regard to** the slaughter of an animal **itself and its offspring, the day follows the night.**
+**GEMARA: The Sages taught** in a *baraita*: **Rabbi Shimon ben Zoma taught this** explanation: **Because the entire section** of the Torah where the prohibition: Itself and its offspring, appears **speaks only about sacrificial** animals, **and with regard to sacrificial** animals the **night follows the day,** one **might** have thought that **even** with regard to **this** prohibition it **is so.** Therefore, the following derivation is required: **It is stated here,** with regard to the slaughter of an animal and its offspring: **“One day,” and it is stated in the act of Creation: “One day.” Just as** concerning the phrase **“one day” that is stated in the act of Creation, the day follows the night, so too** concerning the phrase **“one day” that is stated with regard to** the slaughter of an animal **itself and its offspring, the day follows the night.**
 
 
 
@@ -27780,7 +27780,7 @@ The Gemara asks: **What** conclusion **was** reached **about it?** The Gemara su
 **גְּמָ׳** תָּנוּ רַבָּנַן: חַיָּה – כֹּל מַשְׁמַע חַיָּה, בֵּין מְרוּבָּה וּבֵין מוּעֶטֶת; עוֹף – כֹּל מַשְׁמַע עוֹף, בֵּין מְרוּבֶּה וּבֵין מוּעָט; מִכָּאן אָמְרוּ: שָׁחַט מֵאָה חַיּוֹת בְּמָקוֹם אֶחָד – כִּסּוּי אֶחָד לְכוּלָּן, מֵאָה עוֹפוֹת בְּמָקוֹם אֶחָד – כִּסּוּי אֶחָד לְכוּלָּן, חַיָּה וָעוֹף בְּמָקוֹם אֶחָד – כִּסּוּי אֶחָד לְכוּלָּן.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: The verse states with regard to the mitzva of covering the blood: “An undomesticated animal or bird” (Leviticus 17:13). **“Undomesticated animal”** is inclusive, i.e., **any** number of animals is **included** in the term **undomesticated animal, whether many or few.** Likewise, **“bird”** is inclusive, i.e., **any** amount is **included** in the term **bird, whether many or few. From here** the Rabbis **stated:** If one **slaughtered one hundred undomesticated animals in one place, one covering** of the blood suffices **for all** the animals. Likewise, if one slaughtered **one hundred birds in one place, one covering** of the blood suffices **for all** the birds. If one slaughtered **an undomesticated animal and a bird in one place, one covering for all of** the blood is sufficient.
+**GEMARA: The Sages taught** in a *baraita*: The verse states with regard to the mitzva of covering the blood: “An undomesticated animal or bird” (Leviticus 17:13). **“Undomesticated animal”** is inclusive, i.e., **any** number of animals is **included** in the term **undomesticated animal, whether many or few.** Likewise, **“bird”** is inclusive, i.e., **any** amount is **included** in the term **bird, whether many or few. From here** the Rabbis **stated:** If one **slaughtered one hundred undomesticated animals in one place, one covering** of the blood suffices **for all** the animals. Likewise, if one slaughtered **one hundred birds in one place, one covering** of the blood suffices **for all** the birds. If one slaughtered **an undomesticated animal and a bird in one place, one covering for all of** the blood is sufficient.
 
 
 ###### Chullin 86b:9
@@ -27871,7 +27871,7 @@ The Gemara rejects this: **How can** these cases **be compared? There,** in the 
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״וְשָׁפַךְ וְכִסָּה״ – מִי שֶׁשָּׁפַךְ יְכַסֶּה. שָׁחַט וְלֹא כִּסָּה, וְרָאָהוּ אַחֵר, מִנַּיִן שֶׁחַיָּיב לְכַסּוֹת? שֶׁנֶּאֱמַר: ״וָאֹמַר לִבְנֵי יִשְׂרָאֵל״ – אַזְהָרָה לְכׇל בְּנֵי יִשְׂרָאֵל.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: The verse states: **“And he shall pour out** its blood **and cover** it with earth” (Leviticus 17:13), indicating that **the one who poured out** its blood, i.e., slaughtered the animal, **shall cover it.** If one **slaughtered** the animal or bird **and did not cover** the blood, **and another person saw** the uncovered blood, **from where** is it derived **that** the person who saw the blood **is obligated to cover** it? It is derived from the following verse, **as it is stated: “Therefore I said to the children of Israel”** (Leviticus 17:12), which is **a warning to all the children of Israel** to fulfill the mitzva of covering the blood.
+**GEMARA: The Sages taught** in a *baraita*: The verse states: **“And he shall pour out** its blood **and cover** it with earth” (Leviticus 17:13), indicating that **the one who poured out** its blood, i.e., slaughtered the animal, **shall cover it.** If one **slaughtered** the animal or bird **and did not cover** the blood, **and another person saw** the uncovered blood, **from where** is it derived **that** the person who saw the blood **is obligated to cover** it? It is derived from the following verse, **as it is stated: “Therefore I said to the children of Israel”** (Leviticus 17:12), which is **a warning to all the children of Israel** to fulfill the mitzva of covering the blood.
 
 
 ###### Chullin 87a:4
@@ -28028,7 +28028,7 @@ With regard to **blood that spurts** outside the pit over which the animal was s
 **גְּמָ׳** תְּנַן הָתָם: דָּם שֶׁנִּתְעָרֵב בְּמַיִם, אִם יֵשׁ בּוֹ מַרְאִית דָּם – כָּשֵׁר. נִתְעָרֵב בְּיַיִן – רוֹאִין אוֹתוֹ כְּאִילּוּ הוּא מַיִם. נִתְעָרֵב בְּדַם בְּהֵמָה אוֹ בְּדַם הַחַיָּה – רוֹאִין אוֹתוֹ כְּאִילּוּ הוּא מַיִם. רַבִּי יְהוּדָה אוֹמֵר: אֵין דָּם מְבַטֵּל דָּם.
 
 
-**GEMARA:** **We learned** in a mishna **there** (*Zevaḥim* 77b): In the case of **blood** of an offering fit for sacrifice **that was mixed with water, if** the mixture **has the appearance of blood** it is **fit** for sprinkling on the altar, even though the majority of the mixture is water. If the blood **was mixed with** red **wine, one views** the wine **as though it is water.** If that amount of water would leave the mixture with the appearance of blood it is fit for presentation. And likewise, if the blood **was mixed with the blood of** a non-sacred **domesticated animal or the blood of** a non-sacred **undomesticated animal, one considers** the non-sacred blood **as though it is water. Rabbi Yehuda says: Blood does not nullify blood.** Therefore, the priest presents the blood of the mixture on the altar.
+**GEMARA: We learned** in a mishna **there** (*Zevaḥim* 77b): In the case of **blood** of an offering fit for sacrifice **that was mixed with water, if** the mixture **has the appearance of blood** it is **fit** for sprinkling on the altar, even though the majority of the mixture is water. If the blood **was mixed with** red **wine, one views** the wine **as though it is water.** If that amount of water would leave the mixture with the appearance of blood it is fit for presentation. And likewise, if the blood **was mixed with the blood of** a non-sacred **domesticated animal or the blood of** a non-sacred **undomesticated animal, one considers** the non-sacred blood **as though it is water. Rabbi Yehuda says: Blood does not nullify blood.** Therefore, the priest presents the blood of the mixture on the altar.
 
 
 ###### Chullin 87b:4
@@ -28185,7 +28185,7 @@ The Gemara asks: **With regard to what** matter **do they disagree?** The Gemara
 **מַתְנִי׳** בַּמֶּה מְכַסִּין וּבַמֶּה אֵין מְכַסִּין? מְכַסִּין בְּזֶבֶל הַדַּק, וּבְחוֹל הַדַּק, בְּסִיד, וּבְחַרְסִית, וּבִלְבֵנָה וּבִמְגוּפָה שֶׁכְּתָשָׁן, אֲבָל אֵין מְכַסִּין לֹא בְּזֶבֶל הַגַּס, וְלֹא בְּחוֹל הַגַּס, וְלֹא בִּלְבֵנָה וּבִמְגוּפָה שֶׁלֹּא כְּתָשָׁן, וְלֹא יִכְפֶּה עָלָיו אֶת הַכְּלִי. כְּלָל אָמַר רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל: דָּבָר שֶׁמְּגַדֵּל בּוֹ צְמָחִים – מְכַסִּין בּוֹ, וְשֶׁאֵינוֹ מְגַדֵּל צְמָחִים – אֵין מְכַסִּין בּוֹ.
 
 
-**MISHNA:** **With what** substances **may one cover** the blood **and with what** substances **may one not cover** the blood? **One** may **cover** the blood **with fine** granulated **manure, with fine sand, with lime, with** crushed **potsherd, and with a brick or** the **lid** of an earthenware barrel **that one crushed. But one may not cover** the blood **with thick manure, nor with thick,** clumped **sand, nor with a brick or the lid** of an earthenware barrel **that one did not crush. Neither may one** merely **turn a vessel over** the blood. **Rabban Shimon ben Gamliel stated a principle:** With regard to **a substance in which plants grow, one may cover** blood **with it; and** with regard to a substance in **which plants do not grow, one may not cover** blood **with it.**
+**MISHNA: With what** substances **may one cover** the blood **and with what** substances **may one not cover** the blood? **One** may **cover** the blood **with fine** granulated **manure, with fine sand, with lime, with** crushed **potsherd, and with a brick or** the **lid** of an earthenware barrel **that one crushed. But one may not cover** the blood **with thick manure, nor with thick,** clumped **sand, nor with a brick or the lid** of an earthenware barrel **that one did not crush. Neither may one** merely **turn a vessel over** the blood. **Rabban Shimon ben Gamliel stated a principle:** With regard to **a substance in which plants grow, one may cover** blood **with it; and** with regard to a substance in **which plants do not grow, one may not cover** blood **with it.**
 
 
 ###### Chullin 88a:8
@@ -31189,7 +31189,7 @@ Furthermore, one must hold that sensory recognition is reliable even without ide
 **מַתְנִי׳** הַנּוֹטֵל גִּיד הַנָּשֶׁה, צָרִיךְ שֶׁיִּטּוֹל אֶת כּוּלּוֹ. רַבִּי יְהוּדָה אוֹמֵר: כְּדֵי לְקַיֵּים בּוֹ מִצְוַת נְטִילָה.
 
 
-**MISHNA:** **One who removes the sciatic nerve must** scrape away the flesh in the area surrounding the nerve to ensure **that he will remove all of it. Rabbi Yehuda says:** Scraping is not required; it is sufficient to excise it from the area above the rounded protrusion **in order to** thereby **fulfill the mitzva of removal** of the sciatic nerve.
+**MISHNA: One who removes the sciatic nerve must** scrape away the flesh in the area surrounding the nerve to ensure **that he will remove all of it. Rabbi Yehuda says:** Scraping is not required; it is sufficient to excise it from the area above the rounded protrusion **in order to** thereby **fulfill the mitzva of removal** of the sciatic nerve.
 
 
 ###### Chullin 96a:6
@@ -33712,7 +33712,7 @@ The Gemara counters: **Ultimately,** even a stewpot is only **a secondary vessel
 **מַתְנִי׳** הָעוֹף עוֹלֶה עִם הַגְּבִינָה עַל הַשּׁוּלְחָן, וְאֵינוֹ נֶאֱכָל, דִּבְרֵי בֵּית שַׁמַּאי. וּבֵית הִלֵּל אוֹמְרִים: לֹא עוֹלֶה וְלֹא נֶאֱכָל. אָמַר רַבִּי יוֹסֵי: זוֹ מִקּוּלֵּי בֵּית שַׁמַּאי וּמֵחוּמְרֵי בֵּית הִלֵּל.
 
 
-**MISHNA:** **The** meat of **birds may be placed with cheese on** one **table but** may **not be eaten** together with it; this is **the statement of Beit Shammai. And Beit Hillel say:** It may **neither be placed** on one table **nor be eaten** with cheese. **Rabbi Yosei said: This is** one **of the** disputes involving **leniencies of Beit Shammai and stringencies of Beit Hillel.**
+**MISHNA: The** meat of **birds may be placed with cheese on** one **table but** may **not be eaten** together with it; this is **the statement of Beit Shammai. And Beit Hillel say:** It may **neither be placed** on one table **nor be eaten** with cheese. **Rabbi Yosei said: This is** one **of the** disputes involving **leniencies of Beit Shammai and stringencies of Beit Hillel.**
 
 
 ###### Chullin 104b:7
@@ -34764,7 +34764,7 @@ Shmuel’s father **said to him: Is it not enough that** your teacher **did not 
 **מַתְנִי׳** צוֹרֵר אָדָם בָּשָׂר וּגְבִינָה בְּמִטְפַּחַת אַחַת, וּבִלְבַד שֶׁלֹּא יְהוּ נוֹגְעִין זֶה בָּזֶה. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: שְׁנֵי אַכְסְנָאִין אוֹכְלִין עַל שֻׁלְחָן אֶחָד, זֶה בָּשָׂר וְזֶה גְּבִינָה, וְאֵין חוֹשְׁשִׁין.
 
 
-**MISHNA:** **A person may bind meat and cheese in one cloth, provided that they do not come into contact with each other. Rabban Shimon ben Gamliel says: Two** unacquainted **guests [*akhsena’in*] may eat** together **on one table, this** one eating **meat and that** one eating **cheese, and they** need **not be concerned** lest they come to violate the prohibition of eating meat and milk by partaking of the food of the other.
+**MISHNA: A person may bind meat and cheese in one cloth, provided that they do not come into contact with each other. Rabban Shimon ben Gamliel says: Two** unacquainted **guests [*akhsena’in*] may eat** together **on one table, this** one eating **meat and that** one eating **cheese, and they** need **not be concerned** lest they come to violate the prohibition of eating meat and milk by partaking of the food of the other.
 
 
 ###### Chullin 107b:16
@@ -34877,7 +34877,7 @@ Rav Yeimar responded: **But according to your reasoning,** one may refute **that
 **גְּמָ׳** אָמַר אַבָּיֵי: טַעְמוֹ וְלֹא מַמָּשׁוֹ בְּעָלְמָא – דְּאוֹרָיְיתָא.
 
 
-**GEMARA:** **Abaye said:** The principle that **the flavor** of a forbidden food renders prohibited the substance in which it is absorbed, **and** it is **not** necessary for there to be **actual** forbidden substance, applies **by Torah law in general,** and not just to the prohibition of meat cooked in milk.
+**GEMARA: Abaye said:** The principle that **the flavor** of a forbidden food renders prohibited the substance in which it is absorbed, **and** it is **not** necessary for there to be **actual** forbidden substance, applies **by Torah law in general,** and not just to the prohibition of meat cooked in milk.
 
 
 ###### Chullin 108a:4
@@ -36326,7 +36326,7 @@ The Gemara relates: **Rav Sheshet would salt** meat **one bone,** i.e., one piec
 **מַתְנִי׳** הַמַּעֲלֶה אֶת הָעוֹף עִם הַגְּבִינָה עַל הַשֻּׁלְחָן – אֵינוֹ עוֹבֵר בְּלֹא תַעֲשֶׂה.
 
 
-**MISHNA:** **One who places** the meat of **birds with cheese on the table** upon which he eats **does not** thereby **violate** a Torah **prohibition.**
+**MISHNA: One who places** the meat of **birds with cheese on the table** upon which he eats **does not** thereby **violate** a Torah **prohibition.**
 
 
 ###### Chullin 113a:17
@@ -40282,7 +40282,7 @@ Therefore, Rav Huna **teaches us** that **the reason** for the opinion **of Rabb
 **מַתְנִי׳** אֵלּוּ שֶׁעוֹרוֹתֵיהֶן כִּבְשָׂרָן: עוֹר הָאָדָם, וָעוֹר חֲזִיר שֶׁל יִשּׁוּב. רַבִּי יְהוּדָה אוֹמֵר: אַף עוֹר חֲזִיר הַבָּר.
 
 
-**MISHNA:** **These** are the entities **whose skin** has the same halakhic status **as their flesh: The skin of** a dead **person,** which imparts impurity like his flesh; **and the skin of a domesticated pig,** which is soft and eaten by gentiles, and imparts the impurity of an animal carcass like its flesh. **Rabbi Yehuda says: Even the skin of a wild boar** has the same status.
+**MISHNA: These** are the entities **whose skin** has the same halakhic status **as their flesh: The skin of** a dead **person,** which imparts impurity like his flesh; **and the skin of a domesticated pig,** which is soft and eaten by gentiles, and imparts the impurity of an animal carcass like its flesh. **Rabbi Yehuda says: Even the skin of a wild boar** has the same status.
 
 
 ###### Chullin 122a:11
@@ -42344,7 +42344,7 @@ Rabbi Oshaya **then resolves** the dilemma: A thigh bone **lacking perforation i
 **מַתְנִי׳** בֵּיצַת הַשֶּׁרֶץ הַמְרוּקֶּמֶת טְהוֹרָה, נִיקְּבָה כׇּל שֶׁהוּא – טָמֵא. עַכְבָּר שֶׁחֶצְיוֹ בָּשָׂר וְחֶצְיוֹ אֲדָמָה – הַנּוֹגֵעַ בַּבָּשָׂר טָמֵא, בָּאֲדָמָה טָהוֹר. רַבִּי יְהוּדָה אוֹמֵר: אַף הַנּוֹגֵעַ בָּאֲדָמָה שֶׁכְּנֶגֶד הַבָּשָׂר טָמֵא.
 
 
-**MISHNA:** **The egg of a creeping animal in which tissue** of an embryo **developed** and one who comes into contact with the egg are **ritually pure,** as the impure creeping animal is hermetically sealed. But if **one perforated** the egg with a hole of **any size,** one who comes in contact with the egg is **ritually impure.** In the case of **a mouse that** grows from the ground and **is half-flesh half-earth, one who touches the** half that is **flesh is impure;** one who touches **the** half that is **earth is pure. Rabbi Yehuda says: Even one who touches the** half that is **earth where it is adjacent to the flesh is ritually impure.**
+**MISHNA: The egg of a creeping animal in which tissue** of an embryo **developed** and one who comes into contact with the egg are **ritually pure,** as the impure creeping animal is hermetically sealed. But if **one perforated** the egg with a hole of **any size,** one who comes in contact with the egg is **ritually impure.** In the case of **a mouse that** grows from the ground and **is half-flesh half-earth, one who touches the** half that is **flesh is impure;** one who touches **the** half that is **earth is pure. Rabbi Yehuda says: Even one who touches the** half that is **earth where it is adjacent to the flesh is ritually impure.**
 
 
 ###### Chullin 126b:12
@@ -42666,7 +42666,7 @@ The Gemara objects: **But didn’t the Master say: All** different animals **who
 **מַתְנִי׳** הָאֵבֶר וְהַבָּשָׂר הַמְדוּלְדָּלִין בַּבְּהֵמָה, מְטַמְּאִין טוּמְאַת אֳכָלִין בִּמְקוֹמָן, וּצְרִיכִין הֶכְשֵׁר.
 
 
-**MISHNA:** **The limb** of an animal, with flesh, sinews, and bones, **and the flesh** of an animal, **that were** partially severed and remain **hanging from the animal** do not have the halakhic status of a limb severed from a living animal, which imparts impurity like an unslaughtered carcass, or of flesh severed from a living animal, which is ritually pure, respectively. If one had intent to eat the limb or the flesh, the limb or flesh becomes impure if it comes in contact with a source of impurity, and they **impart impurity as food** to other foods and liquids, although they remain **in their place** attached to the animal. **But** in order for them to become impure, **they need** to be **rendered susceptible** to impurity through contact with one of the seven liquids that facilitate susceptibility.
+**MISHNA: The limb** of an animal, with flesh, sinews, and bones, **and the flesh** of an animal, **that were** partially severed and remain **hanging from the animal** do not have the halakhic status of a limb severed from a living animal, which imparts impurity like an unslaughtered carcass, or of flesh severed from a living animal, which is ritually pure, respectively. If one had intent to eat the limb or the flesh, the limb or flesh becomes impure if it comes in contact with a source of impurity, and they **impart impurity as food** to other foods and liquids, although they remain **in their place** attached to the animal. **But** in order for them to become impure, **they need** to be **rendered susceptible** to impurity through contact with one of the seven liquids that facilitate susceptibility.
 
 
 
@@ -43671,7 +43671,7 @@ Rather, it is **either in accordance with** the explanation **of Rava or in acco
 **מַתְנִי׳** הָאֵבֶר וְהַבָּשָׂר הַמְדוּלְדָּלִין בְּאָדָם – טְהוֹרִים. מֵת הָאָדָם – הַבָּשָׂר טָהוֹר. הָאֵבֶר מְטַמֵּא מִשּׁוּם אֵבֶר מִן הַחַי, וְאֵינוֹ מְטַמֵּא מִשּׁוּם אֵבֶר מִן הַמֵּת, דִּבְרֵי רַבִּי מֵאִיר. וְרַבִּי שִׁמְעוֹן מְטַהֵר.
 
 
-**MISHNA:** **The limb and the flesh** of a person that were partially severed and remain **hanging from a person are ritually pure,** although there is no potential for healing. If **the person died, the** hanging **flesh is ritually pure,** as its halakhic status is that of flesh severed from a living person. **The** hanging **limb imparts impurity as a limb** severed **from the living and does not impart impurity as a limb from a corpse;** this is **the statement of Rabbi Meir. And Rabbi Shimon deems** the flesh and the limb **ritually pure.**
+**MISHNA: The limb and the flesh** of a person that were partially severed and remain **hanging from a person are ritually pure,** although there is no potential for healing. If **the person died, the** hanging **flesh is ritually pure,** as its halakhic status is that of flesh severed from a living person. **The** hanging **limb imparts impurity as a limb** severed **from the living and does not impart impurity as a limb from a corpse;** this is **the statement of Rabbi Meir. And Rabbi Shimon deems** the flesh and the limb **ritually pure.**
 
 
 ###### Chullin 129b:11
@@ -45733,7 +45733,7 @@ The Gemara responds: No, the extra term of leaving is required **for that which 
 **מַתְנִי׳** אֵיזֶהוּ הַזְּרוֹעַ? מִן הַפֶּרֶק שֶׁל אַרְכוּבָּה עַד כַּף שֶׁל יָד, וְהוּא שֶׁל נָזִיר, וּכְנֶגְדּוֹ בָּרֶגֶל – שׁוֹק. רַבִּי יְהוּדָה אוֹמֵר: שׁוֹק מִן הַפֶּרֶק שֶׁל אַרְכוּבָּה עַד סוֹבֶךְ שֶׁל רֶגֶל. אֵי זֶהוּ לֶחִי? מִן הַפֶּרֶק שֶׁל לֶחִי עַד פִּיקָה שֶׁל גַּרְגֶּרֶת.
 
 
-**MISHNA:** **What is the** definition of the **foreleg** that is given to the priests as one of the gifts? It is the part of the leg **from the joint of the** lower **knee until the rounded protrusion** surrounding the thigh bone **of the foreleg; and that is** the foreleg mentioned in the Torah **with regard to the nazirite:** “And the priest shall take the foreleg of the ram when it is cooked” (Numbers 6:19). **And the parallel in the hind leg is the thigh** that is given to the priest from the peace offering, which is also from the joint of the lower knee until the rounded protrusion surrounding the thigh bone. **Rabbi Yehuda says:** The **thigh is from the joint of the** lower **knee until the upper knee** joint, which connects the middle and upper parts of the leg. **What is the** definition of the **jaw?** It is **from the joint of the** lower **jaw** beneath the temples and downward **until the upper ring of the windpipe.**
+**MISHNA: What is the** definition of the **foreleg** that is given to the priests as one of the gifts? It is the part of the leg **from the joint of the** lower **knee until the rounded protrusion** surrounding the thigh bone **of the foreleg; and that is** the foreleg mentioned in the Torah **with regard to the nazirite:** “And the priest shall take the foreleg of the ram when it is cooked” (Numbers 6:19). **And the parallel in the hind leg is the thigh** that is given to the priest from the peace offering, which is also from the joint of the lower knee until the rounded protrusion surrounding the thigh bone. **Rabbi Yehuda says:** The **thigh is from the joint of the** lower **knee until the upper knee** joint, which connects the middle and upper parts of the leg. **What is the** definition of the **jaw?** It is **from the joint of the** lower **jaw** beneath the temples and downward **until the upper ring of the windpipe.**
 
 
 ###### Chullin 134b:15
@@ -45744,7 +45744,7 @@ The Gemara responds: No, the extra term of leaving is required **for that which 
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַזְּרוֹעַ – זֶה זְרוֹעַ יָמִין. אַתָּה אוֹמֵר זֶה זְרוֹעַ יָמִין, אוֹ אֵינוֹ אֶלָּא זְרוֹעַ שְׂמֹאל? תַּלְמוּד לוֹמַר ״הַזְּרוֹעַ״.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: The verse states with regard to the gifts of the priesthood: “That they shall give to the priest the foreleg, and the jaw, and the maw” (Deuteronomy 18:3). **“The foreleg”; this is** the **right foreleg** of the animal. The *baraita* continues: **Do you say** that **this is** the **right foreleg, or is it only the left foreleg? The verse states: “The foreleg.”** The definite article indicates that the verse is referring to the right foreleg.
+**GEMARA: The Sages taught** in a *baraita*: The verse states with regard to the gifts of the priesthood: “That they shall give to the priest the foreleg, and the jaw, and the maw” (Deuteronomy 18:3). **“The foreleg”; this is** the **right foreleg** of the animal. The *baraita* continues: **Do you say** that **this is** the **right foreleg, or is it only the left foreleg? The verse states: “The foreleg.”** The definite article indicates that the verse is referring to the right foreleg.
 
 
 ###### Chullin 134b:16

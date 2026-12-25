@@ -24,13 +24,13 @@ Version (He): Chidushei Chatam Sofer, 1864-1908 (Segments: 557, License: Public 
 [https://torahapp.org/share/book/Chidushei%20Chatam%20Sofer%20on%20Shevuot/r/2a:1](https://torahapp.org/share/book/Chidushei%20Chatam%20Sofer%20on%20Shevuot/r/2a:1)
 
 
-**יושב בגבהי שמים:
-אדני אלהי הצבאות:
-הבורא ניב שפתים: דברי חכמה ונבואות, וחננו מאתך כמים:
-נובעים בינה ודעות:
-הלכות מזוקקות שבעתים:
-יצרפו מבלי טעות:
-בעסקינו בשבועות שתים פרק ראשון שבועות:**
+**יושב בגבהי שמים:**
+**אדני אלהי הצבאות:**
+**הבורא ניב שפתים: דברי חכמה ונבואות, וחננו מאתך כמים:**
+**נובעים בינה ודעות:**
+**הלכות מזוקקות שבעתים:**
+**יצרפו מבלי טעות:**
+**בעסקינו בשבועות שתים פרק ראשון שבועות:**
 
 
 ###### Chidushei Chatam Sofer on Shevuot 2a:2
@@ -826,9 +826,9 @@ Version (He): Chidushei Chatam Sofer, 1864-1908 (Segments: 557, License: Public 
 [https://torahapp.org/share/book/Chidushei%20Chatam%20Sofer%20on%20Shevuot/r/13a:10](https://torahapp.org/share/book/Chidushei%20Chatam%20Sofer%20on%20Shevuot/r/13a:10)
 
 
-**אהודך בניב ושפתים. החונן לאדם דעות:
-עזרתני בשבועות שתים. פרק ראשון שבועות:
-ככה אל תעזבני. העומד לימין עני, הדריכני באמתך ולמדני. בידיעות פרק שני:**
+**אהודך בניב ושפתים. החונן לאדם דעות:**
+**עזרתני בשבועות שתים. פרק ראשון שבועות:**
+**ככה אל תעזבני. העומד לימין עני, הדריכני באמתך ולמדני. בידיעות פרק שני:**
 
 
 
@@ -1525,9 +1525,9 @@ Version (He): Chidushei Chatam Sofer, 1864-1908 (Segments: 557, License: Public 
 [https://torahapp.org/share/book/Chidushei%20Chatam%20Sofer%20on%20Shevuot/r/19b:8](https://torahapp.org/share/book/Chidushei%20Chatam%20Sofer%20on%20Shevuot/r/19b:8)
 
 
-**אליך אלי. המחתל מחלי אמצת חילי, אשא קולי:
-בקידה וכריעות אליך מגיני. אשא עיני. החזקת ימיני. בפרק שני:
-פרק ידיעות אליך קדושי. אכף ראשי מלא מבוקשי. בפ' שלישי:**
+**אליך אלי. המחתל מחלי אמצת חילי, אשא קולי:**
+**בקידה וכריעות אליך מגיני. אשא עיני. החזקת ימיני. בפרק שני:**
+**פרק ידיעות אליך קדושי. אכף ראשי מלא מבוקשי. בפ' שלישי:**
 
 
 
@@ -2576,8 +2576,8 @@ Version (He): Chidushei Chatam Sofer, 1864-1908 (Segments: 557, License: Public 
 [https://torahapp.org/share/book/Chidushei%20Chatam%20Sofer%20on%20Shevuot/r/29b:7](https://torahapp.org/share/book/Chidushei%20Chatam%20Sofer%20on%20Shevuot/r/29b:7)
 
 
-**כבודי ומרים ראשי. אשלם לך תודות. עזרתני בפרק שלישי. מקדם להביע חידות:
-אליך אשא נפשי. בהשתחויה כריעה וקידות. הוציאני מטיט רפשי. בפרק שבועת העדות:**
+**כבודי ומרים ראשי. אשלם לך תודות. עזרתני בפרק שלישי. מקדם להביע חידות:**
+**אליך אשא נפשי. בהשתחויה כריעה וקידות. הוציאני מטיט רפשי. בפרק שבועת העדות:**
 
 
 
@@ -3358,8 +3358,8 @@ Version (He): Chidushei Chatam Sofer, 1864-1908 (Segments: 557, License: Public 
 [https://torahapp.org/share/book/Chidushei%20Chatam%20Sofer%20on%20Shevuot/r/38a:5](https://torahapp.org/share/book/Chidushei%20Chatam%20Sofer%20on%20Shevuot/r/38a:5)
 
 
-**כבודי ומרים ראשי. חונן דעה לנבונים. אמצתני בפרק החמישי. להרבות עצמה ואונים:
-אזון עתה לחשי. והצילני משגיאות וכשלונים. והורני כאות נפשי. פרק שבועת הדיינים:**
+**כבודי ומרים ראשי. חונן דעה לנבונים. אמצתני בפרק החמישי. להרבות עצמה ואונים:**
+**אזון עתה לחשי. והצילני משגיאות וכשלונים. והורני כאות נפשי. פרק שבועת הדיינים:**
 
 
 
@@ -4613,9 +4613,9 @@ Version (He): Chidushei Chatam Sofer, 1864-1908 (Segments: 557, License: Public 
 [https://torahapp.org/share/book/Chidushei%20Chatam%20Sofer%20on%20Shevuot/r/48a:2](https://torahapp.org/share/book/Chidushei%20Chatam%20Sofer%20on%20Shevuot/r/48a:2)
 
 
-**יפה דודי אף נעים. האל העומד לימיני:
-לעזרני בפרק כל חנשבעים. וככה בפרק שמיני:
-ועד יעמודו שבעה רועים, לנצח אל תשכחני:**
+**יפה דודי אף נעים. האל העומד לימיני:**
+**לעזרני בפרק כל חנשבעים. וככה בפרק שמיני:**
+**ועד יעמודו שבעה רועים, לנצח אל תשכחני:**
 
 
 

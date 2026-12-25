@@ -26,7 +26,7 @@ Version (En): Rambam Introduction to the Mishnah, translation by Rabbi Francis N
 [https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/1:1](https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/1:1)
 
 
-הקדמה לרבינו משה בר מיימון ז"ל מסדר זרעים. הנאום יהודה בן שלמה הספרדי הידוע בן חריזי: **נקרא**נקראתי בעיר מרשילייא אשר על מבואת ים יושבת. ובית נתיבות נצבת. ובמבחר המקומות נחצבת. ושמעה יוצא בכל הארץ. ואליה גוים יבואו מאפסי ארץ. ושם קהל גדול מזרע הקדש. עובדי עבודת הקדש. מלאכתם מלאכת ה'. וערב ובקר שתולים בבית ה'. עולים במעלות גבוהים. אנשי חיל יראי אלהים. עומדים בארחות יושר ומעמידין. ומעלין בקדש ואין מורידין. ותהי עלי שם יד רבותי אציליה ושועיה. נקובי ראשית בחכמה וידועיה. לפרש להם בלשון הקדש פירוש המשניות שחיבר רב הגדול נר ישראל. וברבוץ התורה משנה ליקותיאל. הוא עץ הדעת אשר תאוה הוא לעינים. כגן ה' כארץ מצרים. אשר העלה מזוהר התלמוד מנורות. והיו למאורות. לפקוח עינים עורות. המחזיקים ידי גלות ספרד ופתח קבריהם. ונפח רוח חכמה בהם. ותבא בהם הרוח ויחיו ויעמדו על רגליהם: רבנא משה נ"ר בן הרב רבי מיימון ז"ל. לרב משה. יהודה כל מחבר ולפי מעיניו ידום ויחשה. נביא חכמות שמו נקרא ולא קם נביא חכמות בישראל כמשה:
+הקדמה לרבינו משה בר מיימון ז"ל מסדר זרעים. הנאום יהודה בן שלמה הספרדי הידוע בן חריזי: **נקרא** נקראתי בעיר מרשילייא אשר על מבואת ים יושבת. ובית נתיבות נצבת. ובמבחר המקומות נחצבת. ושמעה יוצא בכל הארץ. ואליה גוים יבואו מאפסי ארץ. ושם קהל גדול מזרע הקדש. עובדי עבודת הקדש. מלאכתם מלאכת ה'. וערב ובקר שתולים בבית ה'. עולים במעלות גבוהים. אנשי חיל יראי אלהים. עומדים בארחות יושר ומעמידין. ומעלין בקדש ואין מורידין. ותהי עלי שם יד רבותי אציליה ושועיה. נקובי ראשית בחכמה וידועיה. לפרש להם בלשון הקדש פירוש המשניות שחיבר רב הגדול נר ישראל. וברבוץ התורה משנה ליקותיאל. הוא עץ הדעת אשר תאוה הוא לעינים. כגן ה' כארץ מצרים. אשר העלה מזוהר התלמוד מנורות. והיו למאורות. לפקוח עינים עורות. המחזיקים ידי גלות ספרד ופתח קבריהם. ונפח רוח חכמה בהם. ותבא בהם הרוח ויחיו ויעמדו על רגליהם: רבנא משה נ"ר בן הרב רבי מיימון ז"ל. לרב משה. יהודה כל מחבר ולפי מעיניו ידום ויחשה. נביא חכמות שמו נקרא ולא קם נביא חכמות בישראל כמשה:
 
 
 [Translators's Introduction]
@@ -37,7 +37,7 @@ Version (En): Rambam Introduction to the Mishnah, translation by Rabbi Francis N
 [https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/1:2](https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/1:2)
 
 
-**וכאשר**דבריהם הבינותי. חשתי ולא התמהמהתי. ומצותם הקימותי. והעתקתי פירוש זה הרב. ללשון הקדש מלשון ערב. והפכתי מאוריו למזרח מן המערב. והשיבותי אל שפתנו הפניניה הפנימה החודרת. שפת ידיעת מליצתו החיצונה הקיצונה במחברת. והעתקתיו מלשון קדר הקודרת. אל לשון הזהב והאדרת. כי קנאתי לאלה הפרושים אשר ילדה התורה. ולהם משפט הבכורה. ויולדו על ברכי הגר שפחת שרי ותהי שרי עקרה. ותמהתי ואמרתי איך קדש וחול יחד נחבר וימשוך. ואיזה דרך ישכון אור וחשך. אבל כונת החכם היתה לתת לפתאים ערמה ולא חברו כי אם לאשר לא ידעו לשון הקדש כי אם הגרית. ולשונם חצי מדברת אשדודית. ואינם מכירים לדבר לשון יהודית. ועל כן התאמצתי. ועוז התאזרתי. והסירותי מאמר קדוש מלשונות זרים. ויצא למלוך מבית האסורים. ורחץ במים טהורים. ופשט את בגדיו ולבש בגדים אחרים. ומליו באמרי צחות העתקתי. ובצוף לשון קדש טעמו המתקתי. וזה משפט ההעתקה אשר אני נוטה אליה והדרך אשר אנכי הולך עליה. אני מעתיק ברוב המקומות מלה כנגד מלה. אבל ארוץ להשיג הענין תחלה. ולא אחדול לרדוף אחריו ולעוללהו במסלה. עד המקום אשר היה שם אהלו בתחלה. וכשאמצא בלשון ערב מלה בודדת. ועלי מורדת. ודרך מרי לוקחת. כשפחה בורחת. חלוצי זממי ירדפוה עד השברים. וכל רודפיה השיגוה בין המצרים. וכשיזדמן לי בלשון קדש מלה קשה בזולתה אמירנה. ומגבירה אסירנה. ומלכותה אתן לרעותה הטובה ממנה. וכל מלה מלשון ערב אשר אני רוצה לפרש. אזמן לה ארבע מלות או שלש. והטובה אשר בכלן אדרוש. אבחור דרכם ואשב ראש. ומלשון קדש מליו המתוקים אלקט ואחטוף. ומראש יונקותיו רך אקטוף. כדי שיהיו דבריו נכנסין בלב המאזין. וכלם נכוחים למבין: וחכמי כל אומה הסכימו כי אין לאדם להעתיק ספר עד ידע ג' דברים סוד הלשון אשר יעתיק מגבוליה. וסוד הלשון אשר הוא מעתיק אליה. וסוד החכמה אשר הוא מפרש מליה: ובשלשה אלה חבל המליצה ירתק. וחוט המשולש לא במהרה ינתק. ואם לבו מן החכמה נעור וריק כגפן בוקק. והדעת ממני נשגבה. ועד השלשה לא בא. אשיב כל מאודי לשמור הענין. ולתקון הבנין. וזה יהיה קרבן שגגתי ובשניהן אצא ידי חובתי. והאל המגלה עלומים ומרנין לשון אלמים. ינצור לשוני בהגיוני. ויהיה עם פי בהטיפי. ויהיו לרצון אמרי פי. כמו שידעתי כי חנוניו המה חנונים. ומלומדיו הם מלומדים. כמו שנאמר ויאמר אני אעביר כל טובי על פניך וקראתי בשם ה' לפניך וחנותי את אשר אחון ורחמתי את אשר ארחם:
+**וכאשר** דבריהם הבינותי. חשתי ולא התמהמהתי. ומצותם הקימותי. והעתקתי פירוש זה הרב. ללשון הקדש מלשון ערב. והפכתי מאוריו למזרח מן המערב. והשיבותי אל שפתנו הפניניה הפנימה החודרת. שפת ידיעת מליצתו החיצונה הקיצונה במחברת. והעתקתיו מלשון קדר הקודרת. אל לשון הזהב והאדרת. כי קנאתי לאלה הפרושים אשר ילדה התורה. ולהם משפט הבכורה. ויולדו על ברכי הגר שפחת שרי ותהי שרי עקרה. ותמהתי ואמרתי איך קדש וחול יחד נחבר וימשוך. ואיזה דרך ישכון אור וחשך. אבל כונת החכם היתה לתת לפתאים ערמה ולא חברו כי אם לאשר לא ידעו לשון הקדש כי אם הגרית. ולשונם חצי מדברת אשדודית. ואינם מכירים לדבר לשון יהודית. ועל כן התאמצתי. ועוז התאזרתי. והסירותי מאמר קדוש מלשונות זרים. ויצא למלוך מבית האסורים. ורחץ במים טהורים. ופשט את בגדיו ולבש בגדים אחרים. ומליו באמרי צחות העתקתי. ובצוף לשון קדש טעמו המתקתי. וזה משפט ההעתקה אשר אני נוטה אליה והדרך אשר אנכי הולך עליה. אני מעתיק ברוב המקומות מלה כנגד מלה. אבל ארוץ להשיג הענין תחלה. ולא אחדול לרדוף אחריו ולעוללהו במסלה. עד המקום אשר היה שם אהלו בתחלה. וכשאמצא בלשון ערב מלה בודדת. ועלי מורדת. ודרך מרי לוקחת. כשפחה בורחת. חלוצי זממי ירדפוה עד השברים. וכל רודפיה השיגוה בין המצרים. וכשיזדמן לי בלשון קדש מלה קשה בזולתה אמירנה. ומגבירה אסירנה. ומלכותה אתן לרעותה הטובה ממנה. וכל מלה מלשון ערב אשר אני רוצה לפרש. אזמן לה ארבע מלות או שלש. והטובה אשר בכלן אדרוש. אבחור דרכם ואשב ראש. ומלשון קדש מליו המתוקים אלקט ואחטוף. ומראש יונקותיו רך אקטוף. כדי שיהיו דבריו נכנסין בלב המאזין. וכלם נכוחים למבין: וחכמי כל אומה הסכימו כי אין לאדם להעתיק ספר עד ידע ג' דברים סוד הלשון אשר יעתיק מגבוליה. וסוד הלשון אשר הוא מעתיק אליה. וסוד החכמה אשר הוא מפרש מליה: ובשלשה אלה חבל המליצה ירתק. וחוט המשולש לא במהרה ינתק. ואם לבו מן החכמה נעור וריק כגפן בוקק. והדעת ממני נשגבה. ועד השלשה לא בא. אשיב כל מאודי לשמור הענין. ולתקון הבנין. וזה יהיה קרבן שגגתי ובשניהן אצא ידי חובתי. והאל המגלה עלומים ומרנין לשון אלמים. ינצור לשוני בהגיוני. ויהיה עם פי בהטיפי. ויהיו לרצון אמרי פי. כמו שידעתי כי חנוניו המה חנונים. ומלומדיו הם מלומדים. כמו שנאמר ויאמר אני אעביר כל טובי על פניך וקראתי בשם ה' לפניך וחנותי את אשר אחון ורחמתי את אשר ארחם:
 
 
 [Translators's Introduction]
@@ -48,7 +48,7 @@ Version (En): Rambam Introduction to the Mishnah, translation by Rabbi Francis N
 [https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/1:3](https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/1:3)
 
 
-**התקבצו**חכמים ועמדו על עמדכם. כי זבד טוב אזבדכם. לכו בנים שמעו לי יראת ה' אלמדכם. שמעו שמוע אלי ואכלו טוב. ותהיה נפשכם כגן רטוב. מי האיש החפץ חיים אוהב ימים לראות טוב. אשר לא העלה עליו [א] מלך גדול ולא שחת תחתיו ולא השיאוהו משאיו ולא היה ממפותיו. וישם על לבו אשר לא יתגאל בפת בג המלך וביין משתיו. יסור הנה אל טבחי אשר טבחתי. ואל ייני אשר נסכתי. ואל שולחני אשר ערכתי. לכו לחמו בלחמי ושתו ביין מסכתי: והנה בו מכל פרי מגדים חדשים גם ישנים ויין הרקח עסיס הרמונים. דובב שפתי ישנים. והוא תרומת ייני. וראשית כל דגני. מדשתי ובן גרני. וייני מכרם קרן בן שמן. ולחמו לחם אבירים כל אוכליו חלקו ושמן. וטעמו כטעם לשד השמן. אכלו משמנים ושתו ממתקים בני. אכלו רעים שתו ושכרו נבוני. זה השלחן אשר לפני אדני. והוא פירוש המשנה אשר שננו אבותיכם. ובאור הגדרות אשר גדרו הרועים מנהלי עולותיכם. ועקרי היסודות אשר המה יסודותיכם. והמנהגות והגזרות והתקנות אשר תקנו בעלי גבורותיכם. מן היום אשר צוה ה' והלאה לדורותיכם: והנה הוא כמגדל דוד עומד על תליו. אלף המגן תלוי עליו. עם כל כלי מלחמות הגבורים. כל שלטי הגבורים **אני משה בן מיימון הספרדי** בניתיהו. ומים קדמונינו משיתיהו. ומספיר התוספתא סדתיהו. ובפוך ספרא רבצתיהו. ומזוהר ספרי טחתיהו. ובדברי הגאונים סמכתיהו. וככסף הצרוף זקקתיהו. ובמעבה לבי יצקתיהו. והנה הוא ככרם חמד ונטע שעשועים נטעתיהו. וימי ולילי נצרתיהו. ולרגעים השקיתיהו. עד אשר נצניו גמלו. ואשכלותיו בשלו: וכל הסמדר פתח. וכל עץ בו פורח. והדודאים נתנו ריח: פתחתי את שעריו ולא נעלתיהו. ויומם ולילה לא סגרתיהו. ולכל ישר ונבר שמעתיהו. ומנחה אל התלמידים שלחתיהו. והנני אסרתיהו. על כל אשר מלין מעתיק. ליושבים לפני ה' יהיה לאכול לשבעה ולמכסה עתיק:
+**התקבצו** חכמים ועמדו על עמדכם. כי זבד טוב אזבדכם. לכו בנים שמעו לי יראת ה' אלמדכם. שמעו שמוע אלי ואכלו טוב. ותהיה נפשכם כגן רטוב. מי האיש החפץ חיים אוהב ימים לראות טוב. אשר לא העלה עליו [א] מלך גדול ולא שחת תחתיו ולא השיאוהו משאיו ולא היה ממפותיו. וישם על לבו אשר לא יתגאל בפת בג המלך וביין משתיו. יסור הנה אל טבחי אשר טבחתי. ואל ייני אשר נסכתי. ואל שולחני אשר ערכתי. לכו לחמו בלחמי ושתו ביין מסכתי: והנה בו מכל פרי מגדים חדשים גם ישנים ויין הרקח עסיס הרמונים. דובב שפתי ישנים. והוא תרומת ייני. וראשית כל דגני. מדשתי ובן גרני. וייני מכרם קרן בן שמן. ולחמו לחם אבירים כל אוכליו חלקו ושמן. וטעמו כטעם לשד השמן. אכלו משמנים ושתו ממתקים בני. אכלו רעים שתו ושכרו נבוני. זה השלחן אשר לפני אדני. והוא פירוש המשנה אשר שננו אבותיכם. ובאור הגדרות אשר גדרו הרועים מנהלי עולותיכם. ועקרי היסודות אשר המה יסודותיכם. והמנהגות והגזרות והתקנות אשר תקנו בעלי גבורותיכם. מן היום אשר צוה ה' והלאה לדורותיכם: והנה הוא כמגדל דוד עומד על תליו. אלף המגן תלוי עליו. עם כל כלי מלחמות הגבורים. כל שלטי הגבורים **אני משה בן מיימון הספרדי** בניתיהו. ומים קדמונינו משיתיהו. ומספיר התוספתא סדתיהו. ובפוך ספרא רבצתיהו. ומזוהר ספרי טחתיהו. ובדברי הגאונים סמכתיהו. וככסף הצרוף זקקתיהו. ובמעבה לבי יצקתיהו. והנה הוא ככרם חמד ונטע שעשועים נטעתיהו. וימי ולילי נצרתיהו. ולרגעים השקיתיהו. עד אשר נצניו גמלו. ואשכלותיו בשלו: וכל הסמדר פתח. וכל עץ בו פורח. והדודאים נתנו ריח: פתחתי את שעריו ולא נעלתיהו. ויומם ולילה לא סגרתיהו. ולכל ישר ונבר שמעתיהו. ומנחה אל התלמידים שלחתיהו. והנני אסרתיהו. על כל אשר מלין מעתיק. ליושבים לפני ה' יהיה לאכול לשבעה ולמכסה עתיק:
 
 
 [Introductory poem from the Rambam]
@@ -409,7 +409,7 @@ And I say at the outset that that which I say is a fundamental principle in our 
 [https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/4:1](https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/4:1)
 
 
-**החלק הראשון**שיקום נביא ויאמר כוכב פלוני נתן עלי רוחו ואמר לי עבוד אותי בכך או קרא אלי בכך ואענך. וכן אם יקרא בני איש לעבוד לבעל או לדמות מן הדמותים ויאמר הדמות הודיעני בכך והגיד לי כך וצוה עלי לצוות בעבודתו על ענין פלוני. כמו שהיו עושין נביאי הבעל ונביאי האשרה (מלכים א י״ח:י״ט):
+**החלק הראשון** שיקום נביא ויאמר כוכב פלוני נתן עלי רוחו ואמר לי עבוד אותי בכך או קרא אלי בכך ואענך. וכן אם יקרא בני איש לעבוד לבעל או לדמות מן הדמותים ויאמר הדמות הודיעני בכך והגיד לי כך וצוה עלי לצוות בעבודתו על ענין פלוני. כמו שהיו עושין נביאי הבעל ונביאי האשרה (מלכים א י״ח:י״ט):
 
 
 **The first category** is that a prophet arise and say, "X star cast its spirit upon me and said to me like this," or "Call upon me like this and I will answer you." And so [too], if he calls [people] to serve the Baal or one of the images, and says "The image informed me like this and said to me, thus, and commanded me about his worship with matter x," as the prophets of Baal and Asherah would do (I Kings 18).
@@ -2007,7 +2007,7 @@ And about this the sages said (Avot 5:7), "Concede to the truth." They wanted to
 וקרא כל חלק מהם סדר. החלק הראשון נקרא סדר זרעים. והשני סדר מועד. והשלישי סדר נשים. והרביעי סדר נזיקין. והחמישי סדר קדשים. והששי סדר טהרות. (והסימן זמ"ן נק"ט).
 
 
-And he called each of its divisions, Order – [such that] the first division is the Order of Seeds (Zeraim); the second is the Order of Appointed Time (Moed); the third is the Order of Women (*Nashim*); the fourth is the Order of Damages (Nezikin); the fifth is the Order of Holy Things (Kodashim); and the sixth is the Order of Purities (Tahorot). (And their mnemonic is *zeman nakat*).
+And he called each of its divisions, Order – [such that] the first division is the Order of Seeds (Zeraim); the second is the Order of Appointed Time (Moed); the third is the Order of Women (*Nashim*); the fourth is the Order of Damages (Nezikin); the fifth is the Order of Holy Things (Kodashim); and the sixth is the Order of Purities (Tahorot). (And their mnemonic is *zeman nakat* ).
 
 
 ###### Rambam Introduction to the Mishnah 15:9
@@ -4114,7 +4114,7 @@ And I likewise composed a commentary on Chullin due to the great need for it. An
 [https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/18:1](https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/18:1)
 
 
-**ואשר**קראני לחבר זה החבור הוא אשר ראיתי התלמוד שהוא עושה במשנה דבר שאי אפשר להשיגו בסברא לעולם שהוא מביא עקרים ויאמר כי זו המשנה העידה על ענין כך וכך. שזאת המשנה חסרה מלים ותקון דברים ראוי להיות כך או שזאת המשנה היא לפלוני ודעתו כך. ועוד שהוא מוסיף במיליה ומחסר מהם ויגלה טעמיה וראיתי כשיהיה עשוי זה החבור על הענין אשר אבאר על כל המשנה יהיו בו ד' תועלות גדולות.
+**ואשר** קראני לחבר זה החבור הוא אשר ראיתי התלמוד שהוא עושה במשנה דבר שאי אפשר להשיגו בסברא לעולם שהוא מביא עקרים ויאמר כי זו המשנה העידה על ענין כך וכך. שזאת המשנה חסרה מלים ותקון דברים ראוי להיות כך או שזאת המשנה היא לפלוני ודעתו כך. ועוד שהוא מוסיף במיליה ומחסר מהם ויגלה טעמיה וראיתי כשיהיה עשוי זה החבור על הענין אשר אבאר על כל המשנה יהיו בו ד' תועלות גדולות.
 
 
 **And that which** called me to write this composition is that which I saw that the Talmud does to the Mishnah something which is impossible to arrive at by reasoning ever. As it brings fundamental principles and it says that this mishnah is testifying about such and such a matter, that this mishnah is lacking words and the correction of the words should be like so, or that this mishnah is from x and his opinion is such; and it also adds to its words and removes from them and reveals its reasons. And I saw that when [the present] composition will be done on all of the Mishnah according to the matter that I will elucidate, four great purposes will [be accomplished].
@@ -4249,7 +4249,7 @@ And God should teach us to be in front of the truth and distance us from its opp
 [https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/19:1](https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/19:1)
 
 
-**וראיתי**להביא פרקים עשרה קודם שאתחיל לפרש והם באמונת האל אין בהם תועלת גדולה כנגד הענין שאנו עוסקים בו ייטב לעמוד עליהם למי שירצה להיות שלם במשנה:
+**וראיתי** להביא פרקים עשרה קודם שאתחיל לפרש והם באמונת האל אין בהם תועלת גדולה כנגד הענין שאנו עוסקים בו ייטב לעמוד עליהם למי שירצה להיות שלם במשנה:
 
 
 **And I saw** fit to bring ten [appendices] before I begin [the Commentary]. And they, in God's faith, do not have in them a great benefit with regard to the matter that we are dealing with. [But] it will benefit one who masters them [if] he wants to be complete in his Mishnah.
@@ -4260,7 +4260,7 @@ And God should teach us to be in front of the truth and distance us from its opp
 [https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/19:2](https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/19:2)
 
 
-**הפרק הראשון**במנין החכמים הנזכרים במשנה ונקראו ההלכות על שמם: השני במנין החכמים הנזכרים במשנה בשביל מעשה שהיתה בזמן אחד או למוסר שלמדו ממנו או דרש שאמר: הג' להודיע מה שנתפרסם מיחס חכמי המשנה: הד' בחכמים שהיו בדור אחד והדורות שהשיגו קצת החכמים לקצתם: הה' בביאור שם התלמיד והרב מהם כפי אשר נתפרסם: הו' בהודעת שמותם הסתומים ולהוסיף בידיעתם: הז' בזכרון מעלתם כפי שעשה המחבר: הח' ביחוסם לארצות ולמלאכות ולאנשים ולמשפחות: הט' באנשים שנפלה ביניהם מחלוקת ברוב דבריהם: היו"ד בחלוק הלכותיהם ברוב או במעוט:
+**הפרק הראשון** במנין החכמים הנזכרים במשנה ונקראו ההלכות על שמם: השני במנין החכמים הנזכרים במשנה בשביל מעשה שהיתה בזמן אחד או למוסר שלמדו ממנו או דרש שאמר: הג' להודיע מה שנתפרסם מיחס חכמי המשנה: הד' בחכמים שהיו בדור אחד והדורות שהשיגו קצת החכמים לקצתם: הה' בביאור שם התלמיד והרב מהם כפי אשר נתפרסם: הו' בהודעת שמותם הסתומים ולהוסיף בידיעתם: הז' בזכרון מעלתם כפי שעשה המחבר: הח' ביחוסם לארצות ולמלאכות ולאנשים ולמשפחות: הט' באנשים שנפלה ביניהם מחלוקת ברוב דבריהם: היו"ד בחלוק הלכותיהם ברוב או במעוט:
 
 
 **The first** [appendix] relates to the count of the sages that are mentioned in the Mishnah and that the laws are called according to their names; the second is regarding the count of the sages that are mentioned in the Mishnah because of a story that happened at one time or for an ethic that they learned from him or from a homily that he said; the third is to make known that which was disseminated about the lineage of the sages in the Mishnah; the fourth is regarding the sages that were in the same generation and the generations that some of the sages overlapped with others of them; the fifth is regarding the elucidation of the name of the students and their teacher, according to what is disseminated; the sixth is regarding the making known of the names [of the authors] of the undifferentiated ones, and to add to their acquaintance; the seventh is regarding the mention of their levels, according to that which was done by the redactor; the eighth is regarding their relation to lands and crafts and people and families; the ninth is regarding the people that disagreement occurred about must of their words; the tenth is regarding the distribution of their laws, [to whom is attributed] many or few.
@@ -4274,7 +4274,7 @@ And God should teach us to be in front of the truth and distance us from its opp
 [https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/20:1](https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/20:1)
 
 
-**הראשון**במנין החכמים הנזכרים במשנה ונקראו ההלכות בשמו שם. כבר אמרנו בפתיחת דברינו שמחבר המשנה קצר דבריו בספור שמות האנשים המקובלים להחל משמעון הצדיק וריעיו והקבלה כולה חוזרת לשמעון ומנין אלו האנשים אשר בשמם נכתבו כל הדינים והקושיות והתקנות והגזירות בכל המשנה אחד ותשעים איש ואלו הם:
+**הראשון** במנין החכמים הנזכרים במשנה ונקראו ההלכות בשמו שם. כבר אמרנו בפתיחת דברינו שמחבר המשנה קצר דבריו בספור שמות האנשים המקובלים להחל משמעון הצדיק וריעיו והקבלה כולה חוזרת לשמעון ומנין אלו האנשים אשר בשמם נכתבו כל הדינים והקושיות והתקנות והגזירות בכל המשנה אחד ותשעים איש ואלו הם:
 
 
 **The first** is regarding the count of the sages that are mentioned in the Mishnah and that the laws are called according to their names there. We have already said in the introduction to our words that the redactor of the Mishnah abridged his words in the recounting of the names of the people that received [the tradition], to start [only] from Shimon the Righteous and his companions, and that the entire transmission [that he records] goes back to Shimon. And the number of these people according to whose name all of the laws and the challenges and the rectifications and the decrees were written in all of the Mishnah is ninety-one men. And these are them:
@@ -4299,7 +4299,7 @@ Rabbi Eliezer ben Horkanos, Rabbi Eliezer ben Yaakov, Rabbi Eliezer the son of R
 [https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/21:1](https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/21:1)
 
 
-**הפרק השני**במנין החכמים הנזכרים במשנה בשביל מעשה שהיה בזמן אחד מהם או מוסר שיסר בו או פסוק שאמר בו דרש.
+**הפרק השני** במנין החכמים הנזכרים במשנה בשביל מעשה שהיה בזמן אחד מהם או מוסר שיסר בו או פסוק שאמר בו דרש.
 
 
 **The second [appendix]** relates to the count of the sages that are mentioned in the Mishnah because of a story that happened at one of their times or for an ethic with which they rebuked or a verse about which he said a homily.
@@ -4357,7 +4357,7 @@ And there are two [other] men the mention of which was brought in the Mishnah, a
 [https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/22:1](https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/22:1)
 
 
-**הפרק השלישי**באשר נתפרסם מיחס חכמי המשנה מהם רבן גמליאל בנו של רבי יהודה הנשיא ורבי יהודה הנשיא בן רבן גמליאל בן רבי שמעון בן גמליאל הזקן בן רבן שמעון בן הלל הנשיא והוא הלל הבבלי אשר אליו נסמכה כת מן החכמים האחרונים ועל דעתו היתה ונקראת בית הלל.
+**הפרק השלישי** באשר נתפרסם מיחס חכמי המשנה מהם רבן גמליאל בנו של רבי יהודה הנשיא ורבי יהודה הנשיא בן רבן גמליאל בן רבי שמעון בן גמליאל הזקן בן רבן שמעון בן הלל הנשיא והוא הלל הבבלי אשר אליו נסמכה כת מן החכמים האחרונים ועל דעתו היתה ונקראת בית הלל.
 
 
 **The third [appendix]** relates to when it is made known about the lineage of the sages of the Mishnah. Among them are [that] Rabban Gamliel is the son of Rabbi Yehudah HaNassi and Rabbi Yehudah HaNassi is the son of Rabban Gamliel the son of Rabban Shimon ben Gamliel the Elder, [Gamliel the elder being] the son of Rabban Shimon ben Hillel HaNassi. And [that Hillel] is Hillel the Babylonian upon which a group of the later sages relied upon and [went] according to his opinion. And [this group] was called the House of Hillel.
@@ -4415,7 +4415,7 @@ And the rest of them are from Israel and no lineage about them that I know about
 [https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/23:1](https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/23:1)
 
 
-**הפרק הרביעי**באנשים שהיו בדור אחד מן החכמים והשיגו קצתם לקצתם שמעון הצדיק ורבי דוסא בן הרכינס היו בדור אחד והאריך ימים ר׳ דוסא בן הרכינס עד שהשיג לרבי עקיבא ואנשי דורו וזו היא החבורה הראשונה.
+**הפרק הרביעי** באנשים שהיו בדור אחד מן החכמים והשיגו קצתם לקצתם שמעון הצדיק ורבי דוסא בן הרכינס היו בדור אחד והאריך ימים ר׳ דוסא בן הרכינס עד שהשיג לרבי עקיבא ואנשי דורו וזו היא החבורה הראשונה.
 
 
 **The fourth [appendix]** relates to the sages that were in the same generation and the generations that some of the sages overlapped with others of them: Shimon the righteous and Rabbi Dosa ben Horkinas were in one generation, and Rabbi Dosa ben Horkinas had length of days, to the point that he reached Rabbi Akiva and the men of his generation. And that is the first group.
@@ -4539,7 +4539,7 @@ And the fourth grouping was Rabbi Yehudah HaNassi, Rabban Gamliel, Rabban Shimon
 [https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/24:1](https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/24:1)
 
 
-**הפרק החמישי**בביאור שם התלמיד והרב מהם כפי אשר נתפרסם: כבר הקדמנו בפתיחת דברינו שרבינו הקדוש מחבר המשנה תלמיד אביו היה וכן כל אחד מזקניו ע"ה תלמיד האב עד הלל עד שמעון הצדיק כמו שזכרנו וכן רבן יוחנן בן זכאי עד הלל.
+**הפרק החמישי** בביאור שם התלמיד והרב מהם כפי אשר נתפרסם: כבר הקדמנו בפתיחת דברינו שרבינו הקדוש מחבר המשנה תלמיד אביו היה וכן כל אחד מזקניו ע"ה תלמיד האב עד הלל עד שמעון הצדיק כמו שזכרנו וכן רבן יוחנן בן זכאי עד הלל.
 
 
 **And the fifth [appendix]** relates to the elucidation of the name of the student and their teacher, as is made known: We have already prefaced in our introduction of our words that the Holy Rabbi, the redactor of the Mishnah, was a student of his father. And so [too] each one of his elders, peace be upon them, was a student of his father to Hillel [back] from Shimon the Righteous, as we mentioned. And so [too, up to] Rabban Yochanan ben Zakkai [back] from Hillel.
@@ -4630,7 +4630,7 @@ And Sumkhos was a student of Rabbi Meir. And he thought to study in front of Rab
 [https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/25:1](https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/25:1)
 
 
-**הפרק הששי**לגלות הסתום משמותם ולהוסיף בם פרסום עד שיהיו נקובים: ר"א סתם הנזכר במשנה הוא ר"א בן הורקנוס תלמיד רבן יוחנן בן זכאי.
+**הפרק הששי** לגלות הסתום משמותם ולהוסיף בם פרסום עד שיהיו נקובים: ר"א סתם הנזכר במשנה הוא ר"א בן הורקנוס תלמיד רבן יוחנן בן זכאי.
 
 
 **The sixth [appendix]** is to reveal from their names that were hidden and to add celebrity to them, until they would be [more] clearly recognized: The undifferentiated Rabbi Eliezer that is mentioned in the Mishnah is Rabbi Eliezer ben Horkanos, the student of Rabban Yochanan ben Zakkai.
@@ -4878,7 +4878,7 @@ And the group of the people that were called by their names by way of honor and 
 [https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/27:1](https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/27:1)
 
 
-**הפרק השמיני**בהתיחסם לארצות ולמלאכות ולאנשים ולמשפחות:
+**הפרק השמיני** בהתיחסם לארצות ולמלאכות ולאנשים ולמשפחות:
 
 
 **The eight [appendix]** relates to their association with lands and with crafts and with people and families.
@@ -4925,7 +4925,7 @@ And there are some of them that he made known by the name of his father or his b
 [https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/28:1](https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/28:1)
 
 
-**הפרק התשיעי**באנשים אשר בינם נפלו מחלוקת ברוב המקומות האנשים אשר תמצא ביניהם מחלוקת במשנה ברוב הדברים אלו הן:
+**הפרק התשיעי** באנשים אשר בינם נפלו מחלוקת ברוב המקומות האנשים אשר תמצא ביניהם מחלוקת במשנה ברוב הדברים אלו הן:
 
 
 **The ninth appendix** relates to men between which disagreement occurred in most instances. These are the men in the Mishnah that you will find disagreement between in most things:
@@ -4983,7 +4983,7 @@ And after them in disagreement are Raban Gamliel or Rabbi Shimon ben Gamliel or 
 [https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/29:1](https://torahapp.org/share/book/Rambam%20Introduction%20to%20the%20Mishnah/r/29:1)
 
 
-**הפרק העשירי**בחלוק הלכותיהם בין רב למעט: אלו החכמים המקבלים המשנה כאשר חלקנו יש מהם מי שנכתבו בשמו הלכות רבות כמו ר"מ ורבי יהודה ויש מהם מי שנכתב בשמו הלכות מועטות כגון רבי אלעזר בן יעקב כאשר אמרו משנתו של רבי אלעזר בן יעקב קב ונקי ר"ל מעטים והלכה כמותם.
+**הפרק העשירי** בחלוק הלכותיהם בין רב למעט: אלו החכמים המקבלים המשנה כאשר חלקנו יש מהם מי שנכתבו בשמו הלכות רבות כמו ר"מ ורבי יהודה ויש מהם מי שנכתב בשמו הלכות מועטות כגון רבי אלעזר בן יעקב כאשר אמרו משנתו של רבי אלעזר בן יעקב קב ונקי ר"ל מעטים והלכה כמותם.
 
 
 **The tenth [appendix]:** relates to the distribution of laws between the many and the few: The sages that received the Mishnah who we have divided – some of them had many laws written in their name, such as Rabbi Meir and Rabbi Yehudah. And some of them had few laws written in their names, such as Rabbi Elazar ben Yaakov – as they said, "The teaching of Rabbi Elazar ben Yaakov is straight and clean," meaning to say, sparse and the law is according to [his teachings].

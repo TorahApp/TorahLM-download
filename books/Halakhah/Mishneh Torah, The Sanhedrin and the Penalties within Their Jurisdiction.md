@@ -2109,7 +2109,7 @@ When, by contrast, the head of the academy transgresses, he is given lashes in t
 
 
 These are the individuals who receive lashes:
-a) anyone who transgresses a negative commandment punishable by*kerait*, but which is not punishable by execution by the court, e.g., a person who eats either fats, blood, or *chametz* on Passover,
+a) anyone who transgresses a negative commandment punishable by *kerait*, but which is not punishable by execution by the court, e.g., a person who eats either fats, blood, or *chametz* on Passover,
 b) anyone who transgresses a negative commandment punishable by death at the hand of heaven, e.g., a person who eats *tevel*, or a priest who eats *terumah* that is ritually pure, while he is in a state of ritual impurity,
 c) anyone who involves a negative prohibition that involves a deed, e.g., a person who eats milk and meat or who wears *sha'atnez*.
 When, however, a prohibition does not involve a deed, i.e., a gossiper, a person who takes revenge, or who bears a grudge, and a judge who hears a false report, a violator does not receive lashes.

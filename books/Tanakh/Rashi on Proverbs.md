@@ -6280,7 +6280,7 @@ Heb. נעוה, as in (Isa. 21:3): “I have become confused (נעויתי) from 
 [https://torahapp.org/share/book/Rashi%20on%20Proverbs/r/14:15:1](https://torahapp.org/share/book/Rashi%20on%20Proverbs/r/14:15:1)
 
 
-**פֶּתִי יַאֲמִין.** לְדִבְרֵיהֶם וְנִסָּת אַחֲרֵיהֶם. דָּבָר אַחֵר: **בִּשְׂחוֹק יִכְאַב לֵב,** ״שְׂחוֹק לִכְסִיל עֲשׂוֹת זִמָּה״ (משלי י:כג), וְסוֹפוֹ **יִכְאַב לֵב.** **סוּג לֵב** – רָשָׁע, כְּמוֹ ״כֶּסֶף סִיגִים״ (משלי כו:כג). סוּג הוּא שֵׁם הַפְּסֹלֶת, סוּג הוּא הַכֶּסֶף הַמְעֻרְבָּב בַּפְּסֹלֶת:
+**פֶּתִי יַאֲמִין.** לְדִבְרֵיהֶם וְנִסָּת אַחֲרֵיהֶם. דָּבָר אַחֵר: **בִּשְׂחוֹק יִכְאַב לֵב,** ״שְׂחוֹק לִכְסִיל עֲשׂוֹת זִמָּה״ (משלי י:כג), וְסוֹפוֹ **יִכְאַב לֵב. סוּג לֵב** – רָשָׁע, כְּמוֹ ״כֶּסֶף סִיגִים״ (משלי כו:כג). סוּג הוּא שֵׁם הַפְּסֹלֶת, סוּג הוּא הַכֶּסֶף הַמְעֻרְבָּב בַּפְּסֹלֶת:
 
 
 **A fool believes** their words and is enticed after them. Another explanation: **with laughter the heart aches** It is sport for a fool to carry out a sinful plot (above 10:23), and ultimately, his heart will ache. The one with an impure heart is a wicked man, as in (below 26:23) “Impure (סיגים) silver.” סיג is the name of the dross. סוג is the silver mixed with the dross.
@@ -10276,7 +10276,7 @@ Heb. נעוה, as in (Isa. 21:3): “I have become confused (נעויתי) from 
 [https://torahapp.org/share/book/Rashi%20on%20Proverbs/r/22:28:1](https://torahapp.org/share/book/Rashi%20on%20Proverbs/r/22:28:1)
 
 
-**אַל תַּסֵּג גְּבוּל עוֹלָם.** אַל תָּשֵׁג אָחוֹר מִנְהַג אֲבוֹתֶיךָ. וְאָמְרוּ זִכְרוֹנָם לִבְרָכָה (תורת כהנים קדושים פרשתא א פרק ג): הַמַּנִּיחַ כַּלְכָּלָה תַּחַת הַגֶּפֶן בִּשְׁעַת בְּצִירָה כְּדֵי שֶׁיִּפּוֹל בְּתוֹכוֹ הַפֶּרֶט, עַל זֶה נֶאֱמַר **אַל תַּסֵּג גְּבוּל וְגוֹ׳.** **תַּסֵּג** כְּמוֹ ״יִסּוֹגוּ אָחוֹר״ (תהלים קכט:ה):
+**אַל תַּסֵּג גְּבוּל עוֹלָם.** אַל תָּשֵׁג אָחוֹר מִנְהַג אֲבוֹתֶיךָ. וְאָמְרוּ זִכְרוֹנָם לִבְרָכָה (תורת כהנים קדושים פרשתא א פרק ג): הַמַּנִּיחַ כַּלְכָּלָה תַּחַת הַגֶּפֶן בִּשְׁעַת בְּצִירָה כְּדֵי שֶׁיִּפּוֹל בְּתוֹכוֹ הַפֶּרֶט, עַל זֶה נֶאֱמַר **אַל תַּסֵּג גְּבוּל וְגוֹ׳. תַּסֵּג** כְּמוֹ ״יִסּוֹגוּ אָחוֹר״ (תהלים קכט:ה):
 
 
 **Do not remove an ancient boundary** Do not turn away from the custom of your forefathers. Our Sages of blessed memory said: If one places a basket under a vine at the time of vintage so that the fallen grapes should fall into it, concerning this was stated: “Do not remove an ancient boundary, etc.” **remove** Heb. תסג, as in (Ps. 129:5) “and shall draw backwards (ויסגו).”
@@ -11285,7 +11285,7 @@ Heb. נעוה, as in (Isa. 21:3): “I have become confused (נעויתי) from 
 [https://torahapp.org/share/book/Rashi%20on%20Proverbs/r/25:11:1](https://torahapp.org/share/book/Rashi%20on%20Proverbs/r/25:11:1)
 
 
-**תַּפּוּחֵי זָהָב.** כְּעֵין כַּפְתּוֹרִין מְצֻיָּרִין עַל **מַשְׂכִּיּוֹת כָּסֶף.** **מַשְׂכִּיּוֹת** כֵּלִים הַמְצֻפִּין בְּכֶסֶף, כְּמוֹ ״וְשַׂכֹּתִי כַפִּי״ (שמות לג:כב):
+**תַּפּוּחֵי זָהָב.** כְּעֵין כַּפְתּוֹרִין מְצֻיָּרִין עַל **מַשְׂכִּיּוֹת כָּסֶף. מַשְׂכִּיּוֹת** כֵּלִים הַמְצֻפִּין בְּכֶסֶף, כְּמוֹ ״וְשַׂכֹּתִי כַפִּי״ (שמות לג:כב):
 
 
 **golden apples** Like knobs depicted on silverplated vessels. **silverplated vessels** Heb. משכיות כסף, vessels plated with silver, as in (Ex. 33:22): “and I will cover (ושכתי) you with My hand.”

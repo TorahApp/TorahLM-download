@@ -29,7 +29,7 @@ Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sef
 זה הספר נקרא משנה תורה. וכתבו התוס' ריש מס׳ גיטין דמשנה תורה אינו אלא חוזר ושונה מה שלמעלה. וזה הטעם שומה בפי הרמב״ן ז״ל. עד שהרמב״ן כשמגיע למצות שבפ׳ שופטים תצא מבאר בכמה מצות שמצוה זו מעין וחלק אותה מצוה הכתובה כבר. עד שחושב מצות שלוח הקן. חלק ממצות אותו ואת בנו. ובעיני הוא פלא. כי שתי מצות אלו רחוקות זמ״ז מן הקצה אל הקצה, וגם כפילות המצות נמצא בס׳ שמות מן תחלת פרשת שמר לו עד בחלב אמו, בפ׳ תשא. היא כפולה וכבר נאמרה בפ׳ משפטים. אלא שמ״מ אינו מיותר ח״ו כמבואר שם בס״ד. וכך בס׳ דברים לא נמצא הרבה מצות שנשנה. ומה שנשנה אינו מיותר ח״ו.
 
 
-This book is called *Mishneh Torah*. And at the beginning to tractate *Gittin, Tosafos* writes that *Mishneh Torah* denotes that [this Book] “only recapitulates and repeats what was stated previously [in the other four Books].” ¹ The Ramban of blessed memory is so convinced of this understanding [of *Mishneh Torah*] that when he addresses the *mitzvos* listed in the *parashios* of *Shoftim*² and [*Ki*] *Seitzei*,³ he explains some of them as being part and parcel of *mitzvos* written earlier. [And he applies this understanding] to the extreme by considering the *mitzvah* of *shi’luach ha’kein* (sending away the mother bird),⁴ to be part of the *mitzvah* of *oso v’es b’no*, (the prohibition of slaughtering the mother and her calf in the same day).⁵ And in my opinion, this is astonishing, for these two *mitzvos* are entirely different. Moreover, we also find a duplication of the *mitzvos* in the Book of Exodus: In the *parasha*of *Ki Sissa* beginning with the verse, “Beware of what I command you today,” ⁶ until “Do not cook a kid in its mother’s milk,”⁷ it is a repetition of what was already written in the *parasha*of *Mishpatim*.⁸ We explained there with God’s assistance how none [of those words] are superfluous – Heaven forbid [that one should say so].⁹ And accordingly in the Book of Devarim one does not find that many duplicated mitzvos and whatever [seem to be] repeated are not considered – Heaven forbid – to be superfluous.
+This book is called *Mishneh Torah*. And at the beginning to tractate *Gittin, Tosafos* writes that *Mishneh Torah* denotes that [this Book] “only recapitulates and repeats what was stated previously [in the other four Books].” ¹ The Ramban of blessed memory is so convinced of this understanding [of *Mishneh Torah*] that when he addresses the *mitzvos* listed in the *parashios* of *Shoftim*² and [*Ki*] *Seitzei*,³ he explains some of them as being part and parcel of *mitzvos* written earlier. [And he applies this understanding] to the extreme by considering the *mitzvah* of *shi’luach ha’kein* (sending away the mother bird),⁴ to be part of the *mitzvah* of *oso v’es b’no*, (the prohibition of slaughtering the mother and her calf in the same day).⁵ And in my opinion, this is astonishing, for these two *mitzvos* are entirely different. Moreover, we also find a duplication of the *mitzvos* in the Book of Exodus: In the *parasha* of *Ki Sissa* beginning with the verse, “Beware of what I command you today,” ⁶ until “Do not cook a kid in its mother’s milk,”⁷ it is a repetition of what was already written in the *parasha* of *Mishpatim*.⁸ We explained there with God’s assistance how none [of those words] are superfluous – Heaven forbid [that one should say so].⁹ And accordingly in the Book of Devarim one does not find that many duplicated mitzvos and whatever [seem to be] repeated are not considered – Heaven forbid – to be superfluous.
 
 footnotes:
 ¹ Gittin 2a; Tosafos, s.v. Ha’meivi Get. Thus Mishneh Torah is to be translated as “Repetition of the Torah.”
@@ -67,7 +67,7 @@ footnotes:
 ואם נרצה לפרש משנה מלשון כפול כהבנת הגמ׳ סנהדרין דכ״א ב׳. תהיה הכונה לפי הפשט ביחוד ע״ז הספר. משום דבזה הספר יש הרבה מקראות שא״א לפרש לפי הפשט ההכרחי שאין המקרא יוצא ממנו אלא בשתי כוונות. כאשר יבואר כ״פ בפ' שופטים תצא תבוא וכן בפרשיות הקודמות דכתיב כ״פ שמירה ועשיה למצות חקים ומשפטים. ומשמעות שמירה ועשיה דמצות אינו דומה לחקים ומשפטים. דבמצות משמעו מעשה המצות. ובחקים ומשפטים משמעו תקון הלכה. כמש״כ בס׳ ויקרא י״ח ה׳. מש״ה מכונה זה הספר משנה תורה.
 
 
-And if you prefer to explain *mishneh* as “duplication” – as understood by the Gemara in *Sanhedrin* 21b¹³ – it refers to how specifically in this Book, the plain meaning of the verses is to be understood. For this Book contains numerous verses for which one is unable to provide a convincing, distinct plain understanding; as these verses have two different connotations,¹⁴ as we will explain several times in *parashios Shoftim*,¹⁵ *Ki* S*ei’tzei*,¹⁶ *Ki Savo*,¹⁷ Similarly in the earlier *parashios*[we find many verses written with two connotations, as for example] *shemirah¹⁸* and *ase’yah¹⁹* is written numerous times in the context of *mitzvos*,²⁰ *chukim²¹* and *mishpatim²²*– yet *shemirah* and *ase’yah* have a different connotation with *mitzvos* than they do with *chukim* and *mishpatim.²³* For as I wrote on Lev. 18:5,²⁴ relative to *mitzvos* they refer to the performance of the *mitzvos*.*²⁵* Whereas in relation to *chukim* and *mishpatim*,*²⁶* they denote the enhancement of *halacha*.²⁷ Thus this book is designated, *Mishneh Torah*. These two explanations for this title can be found pertaining to [the usage of] *mishneh* in II Kings 22:14.²⁸ Targum Yonasan translates *mishneh* as “study hall”²⁹ and there is a second interpretation translating it as, “between the double walls.”³⁰ These are the two meanings of *Mishneh Torah*. Similarly see the Aruch, under the entry, *mishneh,* who includes these two meanings.
+And if you prefer to explain *mishneh* as “duplication” – as understood by the Gemara in *Sanhedrin* 21b¹³ – it refers to how specifically in this Book, the plain meaning of the verses is to be understood. For this Book contains numerous verses for which one is unable to provide a convincing, distinct plain understanding; as these verses have two different connotations,¹⁴ as we will explain several times in *parashios Shoftim*,¹⁵ *Ki* S*ei’tzei*,¹⁶ *Ki Savo*,¹⁷ Similarly in the earlier *parashios* [we find many verses written with two connotations, as for example] *shemirah¹⁸* and *ase’yah¹⁹* is written numerous times in the context of *mitzvos*,²⁰ *chukim²¹* and *mishpatim²²*– yet *shemirah* and *ase’yah* have a different connotation with *mitzvos* than they do with *chukim* and *mishpatim.²³* For as I wrote on Lev. 18:5,²⁴ relative to *mitzvos* they refer to the performance of the *mitzvos*.*²⁵* Whereas in relation to *chukim* and *mishpatim*,*²⁶* they denote the enhancement of *halacha*.²⁷ Thus this book is designated, *Mishneh Torah*. These two explanations for this title can be found pertaining to [the usage of] *mishneh* in II Kings 22:14.²⁸ Targum Yonasan translates *mishneh* as “study hall”²⁹ and there is a second interpretation translating it as, “between the double walls.”³⁰ These are the two meanings of *Mishneh Torah*. Similarly see the Aruch, under the entry, *mishneh,* who includes these two meanings.
 
 footnotes:
 ¹³ The Talmud ad loc. understands, “he shall write for himself Mishneh Torah,” as “he shall write for himself the duplicate of the Torah,” meaning the king is to write for himself two Torah scrolls.
@@ -434,7 +434,7 @@ footnotes:
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/1:15:3](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/1:15:3)
 
 
-**ואתן אותם.** האי אותם נראה מיותר. ותו וכי שרי חמשים ושרי עשרות היו ג״כ תחלה ראשי שבטים אלא יש לפרש אותם עפ״י שתי כוונות. אותם ממש. וגם אתם כמו עמם. [וע׳ ויקרא י״ז ה׳ ולהלן ד׳ י״ד] דעם ראשי שבטים שהיה תחלה הצטרף משה עמהם ועשו ראשים. שרי אלפים ושרי מאות וגו׳. היינו המה בחרו ראשי אלפים. והראשי אלפים בחרו מאליהם שרי מאות וכן כולן. וכמש״כ בס׳ שמות י״ח כ״א. ומכ״מ מתפרש האי **ואתן אותם ראשים** כמשמעו ג״כ שיהיו דנים גם בע״כ כד״ת. והיינו **עליכם.** **ושוטרים לשבטיכם.** בכל שבט משרתים אחרים בינם ובין השופטים שלהם:
+**ואתן אותם.** האי אותם נראה מיותר. ותו וכי שרי חמשים ושרי עשרות היו ג״כ תחלה ראשי שבטים אלא יש לפרש אותם עפ״י שתי כוונות. אותם ממש. וגם אתם כמו עמם. [וע׳ ויקרא י״ז ה׳ ולהלן ד׳ י״ד] דעם ראשי שבטים שהיה תחלה הצטרף משה עמהם ועשו ראשים. שרי אלפים ושרי מאות וגו׳. היינו המה בחרו ראשי אלפים. והראשי אלפים בחרו מאליהם שרי מאות וכן כולן. וכמש״כ בס׳ שמות י״ח כ״א. ומכ״מ מתפרש האי **ואתן אותם ראשים** כמשמעו ג״כ שיהיו דנים גם בע״כ כד״ת. והיינו **עליכם. ושוטרים לשבטיכם.** בכל שבט משרתים אחרים בינם ובין השופטים שלהם:
 
 
 
@@ -743,7 +743,7 @@ footnotes:
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/1:35:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/1:35:1)
 
 
-**הדור** **הרע הזה.** באשר אותו הכת שמבואר כאן לא היו ראוים לעונש הגדול הזה כי דעתם הטעתם. בכ״ז באשר היה באותו דור כמה דמפקרי ואומרים כי אין יכולת או אין אנו רוצים בהשגחתו ית׳ ובהדי הוצא לקי כרבא. ובעידן ריתחא ענשי גם על עון קל ע״כ לא יראה שום איש:
+**הדור הרע הזה.** באשר אותו הכת שמבואר כאן לא היו ראוים לעונש הגדול הזה כי דעתם הטעתם. בכ״ז באשר היה באותו דור כמה דמפקרי ואומרים כי אין יכולת או אין אנו רוצים בהשגחתו ית׳ ובהדי הוצא לקי כרבא. ובעידן ריתחא ענשי גם על עון קל ע״כ לא יראה שום איש:
 
 
 **This wicked generation.** There were many people in that generation who said that Hashem was unable to do this, or that they did not want Hashem’s providence. And the righteous are punished along with the wicked, and when Hashem is angry He punishes even for light sins.
@@ -801,7 +801,7 @@ footnotes:
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/1:39:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/1:39:1)
 
 
-**וטפכם אשר אמרתם וגו׳ ובניכם וגו׳.** כפלות הדברים לא דבר ריק הוא וכן סיפא דקרא **ולהם** **אתננה והם יירשוה.** היינו הך. אלא הוא כדברינו שהיו שתי כתות באותו הדור. הא׳ שאמרו בשנאת ה׳ אותנו וגו׳ וחשבו שכך רצון ה׳ שהדור שיבא לא״י יהי נשמד מן הכנענים ונשינו וטפנו יהיו לבז. וזו הכת לא נקרא מנאצי ה׳ רק טעו בדמיונם. והיה עוד כת שלא רצו לבא לא״י מחמת שיהיו משועבדים לעבודת הקרבנות וכל תורת אלהי הארץ. ע״כ אמרו נתנה ראש כמש״כ בפ׳ שלח והמה נקראו מנאצי ה׳. ואמר הקב״ה להכת הראשונה **וטפכם אשר אמרתם לבז יהיה המה יבאו שמה ולהם אתננה.** לא כמו שחשבתם שהבאים יהיו נשמדים מבני ענק ורק זרעם ודור שאחריהם יכבשו אח״כ אלא הבאים שמה להם יותן הארץ. ועל הכת השני׳ אמר הקב״ה **ובניכם אשר לא ידעו היום טוב ורע** שלא היו בעצמם מנאצים שאם היו מנאצים אפילו היו פחות מבני עשרים נענשו בדבר ה׳ וכל מנאצי לא יראוה אבל אשר לא ידעו היום טוב ורע אלא הלכו בתומם **והם יירשוה.** הם יקבלו סגולת הארץ בתורה ועבודה וזה הוא משמעות ירושה שאמר הקב״ה לא״א בברית בה״ב לתת לך את הארץ הזאת לרשתה. וביארנו שם דכפלות הדברים הוא שהודיע הקב״ה לא״א דהארץ בסגולתה משעת בריאת שמים וארץ היא שייך לישראל באשר גם המה מסוגלים באותה סגולה. והרי הם כמו ירושת היורש שאינו מתנה ורצון המוריש אלא כך הוא סגולת הנחלה להבא בכח הירושה. כך טבע הארץ הקדושה לישראל. וע״ז אמר ה׳ שהם יירשוה יקבלו סגולתה:
+**וטפכם אשר אמרתם וגו׳ ובניכם וגו׳.** כפלות הדברים לא דבר ריק הוא וכן סיפא דקרא **ולהם אתננה והם יירשוה.** היינו הך. אלא הוא כדברינו שהיו שתי כתות באותו הדור. הא׳ שאמרו בשנאת ה׳ אותנו וגו׳ וחשבו שכך רצון ה׳ שהדור שיבא לא״י יהי נשמד מן הכנענים ונשינו וטפנו יהיו לבז. וזו הכת לא נקרא מנאצי ה׳ רק טעו בדמיונם. והיה עוד כת שלא רצו לבא לא״י מחמת שיהיו משועבדים לעבודת הקרבנות וכל תורת אלהי הארץ. ע״כ אמרו נתנה ראש כמש״כ בפ׳ שלח והמה נקראו מנאצי ה׳. ואמר הקב״ה להכת הראשונה **וטפכם אשר אמרתם לבז יהיה המה יבאו שמה ולהם אתננה.** לא כמו שחשבתם שהבאים יהיו נשמדים מבני ענק ורק זרעם ודור שאחריהם יכבשו אח״כ אלא הבאים שמה להם יותן הארץ. ועל הכת השני׳ אמר הקב״ה **ובניכם אשר לא ידעו היום טוב ורע** שלא היו בעצמם מנאצים שאם היו מנאצים אפילו היו פחות מבני עשרים נענשו בדבר ה׳ וכל מנאצי לא יראוה אבל אשר לא ידעו היום טוב ורע אלא הלכו בתומם **והם יירשוה.** הם יקבלו סגולת הארץ בתורה ועבודה וזה הוא משמעות ירושה שאמר הקב״ה לא״א בברית בה״ב לתת לך את הארץ הזאת לרשתה. וביארנו שם דכפלות הדברים הוא שהודיע הקב״ה לא״א דהארץ בסגולתה משעת בריאת שמים וארץ היא שייך לישראל באשר גם המה מסוגלים באותה סגולה. והרי הם כמו ירושת היורש שאינו מתנה ורצון המוריש אלא כך הוא סגולת הנחלה להבא בכח הירושה. כך טבע הארץ הקדושה לישראל. וע״ז אמר ה׳ שהם יירשוה יקבלו סגולתה:
 
 
 
@@ -929,7 +929,7 @@ footnotes:
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/2:1:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/2:1:2)
 
 
-**ונסב את הר שעיר ימים** **רבים.** רמז לנו אשר תכלית הנדידה בשביל הגלות שיהיה לאח״ז יהיה רוב הזמן בגלות אדום. וע״ע בסמוך מבואר יותר זה הרמז:
+**ונסב את הר שעיר ימים רבים.** רמז לנו אשר תכלית הנדידה בשביל הגלות שיהיה לאח״ז יהיה רוב הזמן בגלות אדום. וע״ע בסמוך מבואר יותר זה הרמז:
 
 
 
@@ -1909,7 +1909,7 @@ footnotes:
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/4:9:5](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/4:9:5)
 
 
-**והודעתם** **לבניך ולבני בניך.** עוד הוא מ״ע ללמד לבניו אותם הדברים. והא שלמדנו מכאן דמ״ע ללמד לבנים ממש. ולא נתפרש לבניך המה תלמידים וכמש״כ הרמב״ם ריש הל׳ ת״ת המקרא ושננתם לבניך. היינו משום דכתיב ולבני בניך ואי מיירי בתלמידים הלא הכל בכלל תלמידים. אלא פי׳ בנים ובני בנים כמשמעו. והא שלמדנו מהאי קרא מקרא כולה ואע״ג שלא מיירי אלא בעשרת הדברים הוא מצד הסברא שהרי הכל הוא דבר ה׳. ולולי יראת העם מהאש הגדולה שלא ימותו היו שומעים כל דבר ה׳. כמו משה רבינו:
+**והודעתם לבניך ולבני בניך.** עוד הוא מ״ע ללמד לבניו אותם הדברים. והא שלמדנו מכאן דמ״ע ללמד לבנים ממש. ולא נתפרש לבניך המה תלמידים וכמש״כ הרמב״ם ריש הל׳ ת״ת המקרא ושננתם לבניך. היינו משום דכתיב ולבני בניך ואי מיירי בתלמידים הלא הכל בכלל תלמידים. אלא פי׳ בנים ובני בנים כמשמעו. והא שלמדנו מהאי קרא מקרא כולה ואע״ג שלא מיירי אלא בעשרת הדברים הוא מצד הסברא שהרי הכל הוא דבר ה׳. ולולי יראת העם מהאש הגדולה שלא ימותו היו שומעים כל דבר ה׳. כמו משה רבינו:
 
 
 
@@ -2168,7 +2168,7 @@ footnotes:
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/4:26:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/4:26:1)
 
 
-**אשר** **אתם עוברים את הירדן וגו׳**. פי׳ אפילו אותה הארץ תאבד ע״י כן. אבל עה״י נחרבה מקודם. ואע״ג שלא עבדו ע״ז יותר מכל עשרת השבטים מכ״מ נחרבה תחלה משום שהיו רחוקים ממעשה התורה והמצות. וזה בעצמו היה די לגרום גלות כי באין תורה אין כלום אבל ארץ הגליל ויהודה היו מתנהגים עוד ע״פ התורה. וגם היו בם חכמי תורה רבים אבל מחמת ע״ז שעבדו רובם גלו ממנה:
+**אשר אתם עוברים את הירדן וגו׳**. פי׳ אפילו אותה הארץ תאבד ע״י כן. אבל עה״י נחרבה מקודם. ואע״ג שלא עבדו ע״ז יותר מכל עשרת השבטים מכ״מ נחרבה תחלה משום שהיו רחוקים ממעשה התורה והמצות. וזה בעצמו היה די לגרום גלות כי באין תורה אין כלום אבל ארץ הגליל ויהודה היו מתנהגים עוד ע״פ התורה. וגם היו בם חכמי תורה רבים אבל מחמת ע״ז שעבדו רובם גלו ממנה:
 
 
 
@@ -2702,7 +2702,7 @@ footnotes:
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/5:19:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/5:19:2)
 
 
-**ולא יסף.** לא היה בזה קול אחר כ״א באותו מעמד. והוכיח שכן הוא שהרי **ויכתבם על שני לחות אבנים וגו׳.**דזה ברור דבלוחות אחרונות היה כתוב לשון דברות השניות כדמוכח בב״ק דנ״ה ח׳ מפני מה בדברות הראשונות לא נאמר בהם טוב ובדברות האחרונות כתיב בהם טוב הואיל וסופן להשתבר. הרי דבלוחות האחרונות שלא נשתברו כתיב בהם באמת טוב. וכ״כ בפרש״י סנהדרין דנ״ו ב׳ בד״ה כאשר צוך. וכל מה שכתוב בדברות האחרונות היה כתוב בלוחות וכן שמע בסיני עכ״ל. וכ״כ הראב״ע בס׳ שמות ר״פ פסל לך בשם גאון. והיינו דמצלינן בשחרית של ש״ק ושני לוחות אבנים הוריד בידו וכתוב בהם שמירת שבת. וזה אינו אלא דברות אחרונות דכתיב לשון שמור וע״ע להלן י׳ ד׳ הוכחה לזה מדיוק לשון המקרא ומזה הביא משה ראיה שהן הדברים ששמעו קול הברה באותו מעמד ולא ידעו מה עד שפירש אח״כ משה. ומזה הגיע לדרוש שהחל משה שמחמת שיראתם מפני האש לא זכיתם לשמוע אלו הדברים כמני וכמש״כ במקרא ה׳ מה שהוציא מזה דבר תוכחה:
+**ולא יסף.** לא היה בזה קול אחר כ״א באותו מעמד. והוכיח שכן הוא שהרי **ויכתבם על שני לחות אבנים וגו׳.** דזה ברור דבלוחות אחרונות היה כתוב לשון דברות השניות כדמוכח בב״ק דנ״ה ח׳ מפני מה בדברות הראשונות לא נאמר בהם טוב ובדברות האחרונות כתיב בהם טוב הואיל וסופן להשתבר. הרי דבלוחות האחרונות שלא נשתברו כתיב בהם באמת טוב. וכ״כ בפרש״י סנהדרין דנ״ו ב׳ בד״ה כאשר צוך. וכל מה שכתוב בדברות האחרונות היה כתוב בלוחות וכן שמע בסיני עכ״ל. וכ״כ הראב״ע בס׳ שמות ר״פ פסל לך בשם גאון. והיינו דמצלינן בשחרית של ש״ק ושני לוחות אבנים הוריד בידו וכתוב בהם שמירת שבת. וזה אינו אלא דברות אחרונות דכתיב לשון שמור וע״ע להלן י׳ ד׳ הוכחה לזה מדיוק לשון המקרא ומזה הביא משה ראיה שהן הדברים ששמעו קול הברה באותו מעמד ולא ידעו מה עד שפירש אח״כ משה. ומזה הגיע לדרוש שהחל משה שמחמת שיראתם מפני האש לא זכיתם לשמוע אלו הדברים כמני וכמש״כ במקרא ה׳ מה שהוציא מזה דבר תוכחה:
 
 
 
@@ -3121,7 +3121,7 @@ And these words shall be, etc. According to the first approach (in the comment t
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/6:8:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/6:8:1)
 
 
-**וקשרתם לאות על ידך והיו לטטפת** **בין עיניך.** נתבאר בס׳ שמות ס״פ בא דזה הלשון ענינו דקשירת תפלין המה כלי מלחמה נגד המפריעים לשמור סגולת היהדות בשני אופני מלחמה שמועיל החרב כמבואר שם בארוכה:
+**וקשרתם לאות על ידך והיו לטטפת בין עיניך.** נתבאר בס׳ שמות ס״פ בא דזה הלשון ענינו דקשירת תפלין המה כלי מלחמה נגד המפריעים לשמור סגולת היהדות בשני אופני מלחמה שמועיל החרב כמבואר שם בארוכה:
 
 
 And you shall tie them as a sign on your hand, and they shall be for totaphoth between your eyes. It was explained in the Book of Exodus at the end of Parshas Bo (Netziv to Exodus 13:16), that this language's meaning is that the tying of Tefillin is like weapons of war against that which interferes with the guarding of Jewish virtue, in the two aspects of war in which the sword can be effective, as was explained there at length.
@@ -3132,7 +3132,7 @@ And you shall tie them as a sign on your hand, and they shall be for totaphoth b
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/6:8:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/6:8:2)
 
 
-**וכתבתם על מזזות ביתך.** **על** משמעו לקבוע במסמר על המזוזה מבחוץ:
+**וכתבתם על מזזות ביתך. על** משמעו לקבוע במסמר על המזוזה מבחוץ:
 
 
 And you should write them on the doorposts of your houses. "On" implies that they should be set with a nail on the outside of the doorpost.
@@ -3386,7 +3386,7 @@ And on your gates. This implies to carve into the gate and to inset the passage 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/6:25:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/6:25:2)
 
 
-**כי נשמור לעשות את כל המצוה הזאת.** במה שנתרבה עדות והיינו כפלות והכנות הרי מרבה זכות במה שנשמור כל המצוה בהכנותיה וגם **החקים** **והמשפטים.** תועלת לדקדוקי המצוה שבזה שאנו מרבים בעסק התורה מתרבים דקדוקי המצוה לאין חקר כידוע וכל מה שאנו מדקדקים יותר באופני מעשה המצוה הזכות מתרבה שהרי לפום צערא אגרא:
+**כי נשמור לעשות את כל המצוה הזאת.** במה שנתרבה עדות והיינו כפלות והכנות הרי מרבה זכות במה שנשמור כל המצוה בהכנותיה וגם **החקים והמשפטים.** תועלת לדקדוקי המצוה שבזה שאנו מרבים בעסק התורה מתרבים דקדוקי המצוה לאין חקר כידוע וכל מה שאנו מדקדקים יותר באופני מעשה המצוה הזכות מתרבה שהרי לפום צערא אגרא:
 
 
 
@@ -3454,7 +3454,7 @@ And on your gates. This implies to carve into the gate and to inset the passage 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/7:3:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/7:3:1)
 
 
-**ולא תתחתן** **בם.** לדעת סתמא דגמ׳ קאי בגיות. ודרך חתנות אסרה תורה כדאי׳ במס׳ עבודת כוכבים ד״ל ומיקרי נשואין אע״ג שאין קידושין תופשין בה. כדאיתא בסנהדרין דנ״א ניסת ללוי כו׳ לעובד כוכבים כו׳ ועי׳ פרש״י שם והא דכתיב כי יסיר וגו׳ מיותר ללמדנו דכל האומות עובדי כוכבים אסורין משום שמסירין אפי׳ לרבנן דר״ש דלא דרשי טעמא דקרא מכ״מ כאן עיקר המקרא מיותר לרבות כל המסירים [וזהו פסק הרי״ף יבמות פ״ב והרמב״ם ז״ל כמש״כ בהע״ש סי׳ קל״ד בס״ד] אבל רבא ביבמות פ׳ הערל ס״ל דלא תתחתן מיירי בגרות דתפשי קידושין ושייך חתנות. ואיסור גיות מכי יסיר נ״ל. [ולפי זה דעיקר קרא דכי יסיר אינו מיותר לרבות שארי עובדי כוכבים. א״כ תלי׳ אי אזלינן בתר טעמא במחלוקת ר״ש ורבנן. והיינו סוגי׳ דקידושין דס״ט ויבמות דכ״ג. והדברים עתיקים]:
+**ולא תתחתן בם.** לדעת סתמא דגמ׳ קאי בגיות. ודרך חתנות אסרה תורה כדאי׳ במס׳ עבודת כוכבים ד״ל ומיקרי נשואין אע״ג שאין קידושין תופשין בה. כדאיתא בסנהדרין דנ״א ניסת ללוי כו׳ לעובד כוכבים כו׳ ועי׳ פרש״י שם והא דכתיב כי יסיר וגו׳ מיותר ללמדנו דכל האומות עובדי כוכבים אסורין משום שמסירין אפי׳ לרבנן דר״ש דלא דרשי טעמא דקרא מכ״מ כאן עיקר המקרא מיותר לרבות כל המסירים [וזהו פסק הרי״ף יבמות פ״ב והרמב״ם ז״ל כמש״כ בהע״ש סי׳ קל״ד בס״ד] אבל רבא ביבמות פ׳ הערל ס״ל דלא תתחתן מיירי בגרות דתפשי קידושין ושייך חתנות. ואיסור גיות מכי יסיר נ״ל. [ולפי זה דעיקר קרא דכי יסיר אינו מיותר לרבות שארי עובדי כוכבים. א״כ תלי׳ אי אזלינן בתר טעמא במחלוקת ר״ש ורבנן. והיינו סוגי׳ דקידושין דס״ט ויבמות דכ״ג. והדברים עתיקים]:
 
 
 ###### Haamek Davar on Deuteronomy 7:3:2
@@ -3988,7 +3988,7 @@ And on your gates. This implies to carve into the gate and to inset the passage 
 **כל המצוה וגו׳ תשמרון לעשות.** החל דרוש חדש. ללמד דגם בשעה שלא הגיעו לידי מעשה כל המצות כמו בתחלת ביאה לארץ שחסר עוד כמה מצות שלא נתחייבו עד אחר ירושה וישיבה מכ״מ הזהירם ללמוד כל המצוה כדי לעשות כאשר יגיעו לידי כך. ומזה למדנו דה״ה בזמן הגלות שיהיה אח״כ. וכתיב תשמרון בנו״ן הנוסף להקטין דמכ״מ אינו דומה למוד הלכה שנוגע למעשה מיד ללמוד הלכתא למשיחא. וכמש״כ להלן ל׳ ח׳ דהלמוד עד שלא הגיע למעשה אינו די להורות בשעת מעשה עד שישוב לעיין אז אבל מכ״מ הזהיר ללמוד כדי לעשות כאשר יבואו לזה **למען תחיון.** הלמוד גורם חיות הנפש כמש״כ לעיל ו׳ כ״ד ובכ״מ. וכתיב תחיון בנו״ן הנוסף המקטין. דודאי אין חיות הנפש בשלמות עד בואם לא״י וע׳ להלן ל׳ ו׳:
 
 
-**The entire *mitzvah* … you are to guard so as to fulfill.**To teach that even when the Jewish people had not reached the ability to perform all the *mitzvos*, as when they first entered the land of Israel and there will still some *mitzvos* in which they were not obligated until after they had inherited, divided and settled the land, nevertheless, Hashem commanded them to learn all the *mitzvos*, so that when they have the ability to perform them they will be able to do so properly. From here we also learn that during the exile we must learn how to act once we are redeemed from that exile.
+**The entire *mitzvah* … you are to guard so as to fulfill.** To teach that even when the Jewish people had not reached the ability to perform all the *mitzvos*, as when they first entered the land of Israel and there will still some *mitzvos* in which they were not obligated until after they had inherited, divided and settled the land, nevertheless, Hashem commanded them to learn all the *mitzvos*, so that when they have the ability to perform them they will be able to do so properly. From here we also learn that during the exile we must learn how to act once we are redeemed from that exile.
 
 
 ###### Haamek Davar on Deuteronomy 8:1:2
@@ -4124,7 +4124,7 @@ And on your gates. This implies to carve into the gate and to inset the passage 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/8:11:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/8:11:1)
 
 
-**השמר לך פן** **תשכח את ה׳ אלהיך.** אין הכונה כאן כמו לעיל ו׳ י״ב השמר לך פן תשכח את ה׳. דשם מיירי בשעת כיבוש הארץ כמו שביארנו שם והזהירם שלא יסיחו דעתם מן ה׳ כמבואר בענין. אבל כאן מיירי לאחר שנתיישבו בארץ כדכתיב בסמוך ובתים טובים תבנה וישבת והזהירם שלא ישכחו בדרך כלל שה׳ מנהיגם ומפרנסם והיינו דכתיב את ה׳ אלהיך והדבר מובן דמכש״כ הננו מוזהרים ע״ז בעת הגלות. אלא בראש הפ׳ שהזהירנו על הבטחון העיר ביותר על עת הגלות. וכאן שהזהירנו על השכחה בהשגחת ה׳ העיר ביותר על עת של ישיבת הארץ במנוחה והשקט. (וע׳ מש״כ בס׳ ויקרא כ״ג שהזהירה תורה בישיבת סוכה להיות לאות לשני אופנים הללו):
+**השמר לך פן תשכח את ה׳ אלהיך.** אין הכונה כאן כמו לעיל ו׳ י״ב השמר לך פן תשכח את ה׳. דשם מיירי בשעת כיבוש הארץ כמו שביארנו שם והזהירם שלא יסיחו דעתם מן ה׳ כמבואר בענין. אבל כאן מיירי לאחר שנתיישבו בארץ כדכתיב בסמוך ובתים טובים תבנה וישבת והזהירם שלא ישכחו בדרך כלל שה׳ מנהיגם ומפרנסם והיינו דכתיב את ה׳ אלהיך והדבר מובן דמכש״כ הננו מוזהרים ע״ז בעת הגלות. אלא בראש הפ׳ שהזהירנו על הבטחון העיר ביותר על עת הגלות. וכאן שהזהירנו על השכחה בהשגחת ה׳ העיר ביותר על עת של ישיבת הארץ במנוחה והשקט. (וע׳ מש״כ בס׳ ויקרא כ״ג שהזהירה תורה בישיבת סוכה להיות לאות לשני אופנים הללו):
 
 
 ###### Haamek Davar on Deuteronomy 8:11:2
@@ -4557,7 +4557,7 @@ Moshe warned them excessively to remove two mistaken ideas from their minds. 1. 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/9:13:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/9:13:1)
 
 
-**ויאמר ה׳** **וגו׳.** אמירה בפ״ע הוא ככתוב בפ׳ תשא. באמירה ראשונה ביטל מעשה הלוחות שיגע משה מ׳ יום וכאשר יבואר. ובאמירה שניה עלה ברצון להשחית כל האומה אע״ג שהם תכלית הבריאה והיו באהבה כמש״כ לעיל:
+**ויאמר ה׳ וגו׳.** אמירה בפ״ע הוא ככתוב בפ׳ תשא. באמירה ראשונה ביטל מעשה הלוחות שיגע משה מ׳ יום וכאשר יבואר. ובאמירה שניה עלה ברצון להשחית כל האומה אע״ג שהם תכלית הבריאה והיו באהבה כמש״כ לעיל:
 
 
 
@@ -4620,7 +4620,7 @@ I did not tilt my hand and let them fall by themselves, but rather I grasped the
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/9:18:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/9:18:1)
 
 
-**ואתנפל לפני ה׳ כראשונה ארבעים וגו׳.** הוסיף משה להוכיח כי כמו שהיה קשה הדבר שינתנו הלוחות והיה נצרך מ׳ יום. כך היה קשה לפעול שלא יתבטל הברית שהיה עמכם לגמרי. כ״ז הוכחה גמורה שמדה״ד קשה לבטל ואין בטחון כמש״כ לעיל. ופי׳ **כראשונה ארבעים יום וארבעים** **לילה** אין הכוונה שהתפלל בתמידות ארבעים מעל״ע שזה א״א בשום אופן. וגם אינו כראשונה שלא היה תפלה אלא שעה קטנה. ובס׳ שמות ל״ב ל׳ הבאתי פרקי דר״א פמ״ו שבכל אותם מ׳ יום אמצעים היה למשה עסק במחנה. וכ״כ הגר״א בפי׳ סע״ר אלא שפי׳ כראשונה היינו שעלה להר בכל יום להתפלל ואח״כ ירד. ולי נראה דה״פ כמו בראשונה שאמר לי ה׳ לך רד מגדולתך. ושניתי דרכי להתפלל תפלה מיוחדת של למה ה׳ יחרה אפך בעמך וגו׳ ובתוך תפלה קבועה דוקא ומש״ה לא הקדים שבח כמו שעשה בתפלה דפ׳ ואתחנן וכדאיתא בעבודת כוכבים ד״ח דכך הדין אלא משום שהתפללתי תפלה קבועה שיש בו שלש ראשונות וזהו שבח כמש״כ שם בס׳ שמות בפסוק ויחל משה. כך במ׳ יום הללו אע״ג שכבר הנחם ה׳ על הכליון מ״מ הייתי בירידה מגדולתי. והתפללתי בכל יום ולילה תפלה קבועה ובו תפלה מיוחדת הכתובה להלן פסוק כ״ו ומש״ה גם כאן לא הקדים שבח. והא שהתפלל משה הרבה פעמים הוא משום דכל מה שמרבים בתפלה נשמעת יותר כדאיתא ביומא דף כ״ט א׳:
+**ואתנפל לפני ה׳ כראשונה ארבעים וגו׳.** הוסיף משה להוכיח כי כמו שהיה קשה הדבר שינתנו הלוחות והיה נצרך מ׳ יום. כך היה קשה לפעול שלא יתבטל הברית שהיה עמכם לגמרי. כ״ז הוכחה גמורה שמדה״ד קשה לבטל ואין בטחון כמש״כ לעיל. ופי׳ **כראשונה ארבעים יום וארבעים לילה** אין הכוונה שהתפלל בתמידות ארבעים מעל״ע שזה א״א בשום אופן. וגם אינו כראשונה שלא היה תפלה אלא שעה קטנה. ובס׳ שמות ל״ב ל׳ הבאתי פרקי דר״א פמ״ו שבכל אותם מ׳ יום אמצעים היה למשה עסק במחנה. וכ״כ הגר״א בפי׳ סע״ר אלא שפי׳ כראשונה היינו שעלה להר בכל יום להתפלל ואח״כ ירד. ולי נראה דה״פ כמו בראשונה שאמר לי ה׳ לך רד מגדולתך. ושניתי דרכי להתפלל תפלה מיוחדת של למה ה׳ יחרה אפך בעמך וגו׳ ובתוך תפלה קבועה דוקא ומש״ה לא הקדים שבח כמו שעשה בתפלה דפ׳ ואתחנן וכדאיתא בעבודת כוכבים ד״ח דכך הדין אלא משום שהתפללתי תפלה קבועה שיש בו שלש ראשונות וזהו שבח כמש״כ שם בס׳ שמות בפסוק ויחל משה. כך במ׳ יום הללו אע״ג שכבר הנחם ה׳ על הכליון מ״מ הייתי בירידה מגדולתי. והתפללתי בכל יום ולילה תפלה קבועה ובו תפלה מיוחדת הכתובה להלן פסוק כ״ו ומש״ה גם כאן לא הקדים שבח. והא שהתפלל משה הרבה פעמים הוא משום דכל מה שמרבים בתפלה נשמעת יותר כדאיתא ביומא דף כ״ט א׳:
 
 
 ###### Haamek Davar on Deuteronomy 9:18:2
@@ -4982,7 +4982,7 @@ I did not tilt my hand and let them fall by themselves, but rather I grasped the
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/10:8:3](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/10:8:3)
 
 
-**ולברך בשמו.**למי שנדרש לברכה יהיו הלוים עמלי תורה מיוחדים. ועי׳ להלן י״ח ה׳ ובס׳ במדבר ו׳ כ״ז. וכך הפי׳ בדה״י א׳ כ״ג י״ג להקטיר לפני ה׳ לשרתו ולברך בשמו. וא״א לפרש לשרתו עבודה דא״כ היינו להקטיר אלא כמש״כ:
+**ולברך בשמו.** למי שנדרש לברכה יהיו הלוים עמלי תורה מיוחדים. ועי׳ להלן י״ח ה׳ ובס׳ במדבר ו׳ כ״ז. וכך הפי׳ בדה״י א׳ כ״ג י״ג להקטיר לפני ה׳ לשרתו ולברך בשמו. וא״א לפרש לשרתו עבודה דא״כ היינו להקטיר אלא כמש״כ:
 
 
 
@@ -5657,7 +5657,7 @@ The elders are instructed only “to go in His ways and to love Him and to serve
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/11:23:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/11:23:1)
 
 
-**והוריש** **וגו׳ וירשתם גוים גדולים ועצומים מכם.** אחר שתורישו יושבי א״י תוסיפו להוריש ולכבוש יותר מאלה והכי תניא בספרי כאן. וכ״ז נעשה א״י כדתניא בספרי שם. ומפרש היכן אפשר להרחיב הישוב של א״י
+**והוריש וגו׳ וירשתם גוים גדולים ועצומים מכם.** אחר שתורישו יושבי א״י תוסיפו להוריש ולכבוש יותר מאלה והכי תניא בספרי כאן. וכ״ז נעשה א״י כדתניא בספרי שם. ומפרש היכן אפשר להרחיב הישוב של א״י
 
 
 
@@ -5840,7 +5840,7 @@ The elders are instructed only “to go in His ways and to love Him and to serve
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/12:3:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/12:3:1)
 
 
-**ואשריהם תשרפון באש.**מה שהיה בשעת כבוש רק מצות גדוע עתה תשרפון וכדאיתא בע״ז דמ״ה גדע ואח״כ שרוף:
+**ואשריהם תשרפון באש.** מה שהיה בשעת כבוש רק מצות גדוע עתה תשרפון וכדאיתא בע״ז דמ״ה גדע ואח״כ שרוף:
 
 
 ###### Haamek Davar on Deuteronomy 12:3:2
@@ -6774,7 +6774,7 @@ The elders are instructed only “to go in His ways and to love Him and to serve
 **כי עם קדוש אתה לה׳ אלהיך ובך בחר ה׳ וגו׳.** נתן המקרא שני פעמים על איסור גדידה בכלי וקרחה ביד על מת. א׳ משום **כי עם קדוש אתה וגו׳** פרוש ומובדל לגבוה. וא״כ יש לדעת כי כל צער ומקרה רע ר״ל רצון הקב״ה הוא לכבודו ית׳ או לכפרת עון של החי שהוא גם כן כבוד ה׳ ורצונו. וראוי למי שמובדל לה׳ שיבטל צערו מפני רצון ה׳ מיהו בכי ואבילות כפי שיעור שנתנה תורה הוא רצון ה׳ לתת כבוד למת עד שכבוד המת דוחה כ״מ שבתורה ואבילות בכלל כבוד המת הוא. אבל לעשות דבר שישאר הרושם לאח״ז שקבעה התורה אין זה כבוד המת ורק הפקת צער הוא ואין ראוי לקדוש ה׳ לעשות כן. ואם כן הוא טעם מצדנו. ועוד טעם **ובך בחר ה׳ וגו׳.** שיהיו נכנסים ונקבצים בכם כל מי שבא לעבוד ה׳ מכל העמים כמו שביארנו ענין סגולה בפ׳ יתרו ולעיל ז׳ ו׳ וא״כ אין זה כבודו ית׳ לפני אוה״ע שיהי׳ עם סגולה שלו ממושך וממורט מש״ה כתיב בישראל בין עיניכם מקום הנראה לכל אדם אע״ג שאסור בכל הראש כמו בכהנים. וכמש״כ בס׳ ויקרא שם:
 
 
-**For you are a sacred people to Hashem, your God.** The verse gives two reasons for the prohibition of lacerating with a utensil or making a bald spot with your hand as a sign of mourning. 1. Because you are sacred people to Hashem, meaning separate and elevated. Therefore you must know that every pain or difficult event that happens to you is the will of Hashem, or to atone for sin, which is also part of the Glory of Hashem and His will. One who is set aside for service of Hashem should set aside his personal pain for the will of Hashem. However, crying and mourning according to the appropriate measures that the Torah gave is the will of Hashem, to give honor to the deceased, to the extent that the honor of the deceased overrides all the *mitzvos* in the Torah. But acting in a way which leaves a lasting mark after the time that the Torah gave for mourning is not honor for the deceased, but simply an expression of grief. It is not appropriate for those who are sacred to Hashem to act in this way. 2. **Hashem chose you.**You should gather all those who come to worship Hashem from the other nations. If so, it would not be giving glory to Hashem before the other nations of the world if His chosen people were lacerated or bald.
+**For you are a sacred people to Hashem, your God.** The verse gives two reasons for the prohibition of lacerating with a utensil or making a bald spot with your hand as a sign of mourning. 1. Because you are sacred people to Hashem, meaning separate and elevated. Therefore you must know that every pain or difficult event that happens to you is the will of Hashem, or to atone for sin, which is also part of the Glory of Hashem and His will. One who is set aside for service of Hashem should set aside his personal pain for the will of Hashem. However, crying and mourning according to the appropriate measures that the Torah gave is the will of Hashem, to give honor to the deceased, to the extent that the honor of the deceased overrides all the *mitzvos* in the Torah. But acting in a way which leaves a lasting mark after the time that the Torah gave for mourning is not honor for the deceased, but simply an expression of grief. It is not appropriate for those who are sacred to Hashem to act in this way. 2. **Hashem chose you.** You should gather all those who come to worship Hashem from the other nations. If so, it would not be giving glory to Hashem before the other nations of the world if His chosen people were lacerated or bald.
 
 
 
@@ -6933,7 +6933,7 @@ The elders are instructed only “to go in His ways and to love Him and to serve
 **מעשר דגנך תירשך ויצהרך.** לדעת הגאונים והרמב״ם יש להבין מדוע דייק הכתוב כאן לפרש דגנך וגו׳ אף על גב שביארנו בספר במדבר י״ח י״ב דבכלל דגן כל דמידגן במשמע זרעים ופירות האילן לאפוקי משקה אינו מידגן מש״ה פירש הכתוב תירוש שהוא משקה יין ויצהר שהוא שמן מכ״מ למאי פי׳ הכתוב בזה המקרא הני תלתא. וגם קשה הא דכתיב כאן בענין דמעשר **ובכרת בקרך וצאנך.** שהוא מאכל כהנים ולא בעלים ואי נימא דאגב מעשר כתיב בכורות באכילה בירושלים. א״כ למאי ייחד הכתוב רק בכורות ולא כל נדרים ונדבות דמותר גם לבעלים כמע״ש וכלשון המקרא לעיל י״ב אלא מתחלה יש לבאר סוף המקרא **למען תלמד ליראה את ה׳ אלהיך כל הימים.** ותניא בספרי והובא בתוספות קדושין דכ״ג וב״ב דכ״א לא ניתן מעשר שני אלא בשביל תלמוד ויראה והפי׳ כי מע״ש אינו נאכל אלא בירושלים וא״א לבעלים לאכול במשך ימי רגלים שבא לירושלים כל עשירית תבואתו וע״כ או יושב בעצמו בירושלים גם אחרי הרגל והרי אין לו עסק שמה כ״א תלמוד ויראה. או שמניח לתלמידים בירושלים מזה התלמידים מתפרנסים ומתרבים. וזהו תכלית מצות מע״ש להגדיל תורה. ונמצא מיירי כאן באכילה שלא בימי הרגל אלא בכל השנה. ומעתה לעיל דמיירי בביאת המקדש ברגלים כדכתיב ובאת שמה והבאתם שמה וגו׳. וע״כ מקריבים במועד או לפני הרגל שהרי המשהה קרבנו רגל א׳ עובר בעשה כדאיתא בר״ה ד״ו מש״ה נתפרש אכילת כל הקדשים וכן במקרא י״א דכתיב ושמחתם לפני ה׳ אלהיכם וגו׳ היינו שמחת רגלים בבשר קדשים. משא״כ כאן דמיירי באכילת כל השנה בירושלים וזה אינו אלא הנשאר ממע״ש ומן בכורות דכתיב בהו לפני ה׳ אלהיך תאכלנו שנה בשנה ולא נצרך הכהן להקריבם ברגל דוקא כ״א באותה שנה. אחר שכן דמיירי בתלמידים פי׳ הכתוב דגנך תירושך ויצהרך. שהמה הכרחי לחיות האדם הנדרש לתלמידים כדאיתא בב״ב ד״צ ב׳ דיינות שמנים וסלתות המה חיי נפש. ולא שארי פירות. ואם כן פי׳ כאן דגן כמשמעו חמשת המינים. ובכורות נאכל לכהנים תלמידים:
 
 
-**Your grain, your wine.** First we must explain the end of the verse, “In order that you learn to fear Hashem…” It is taught in *Sifrei*: The mitzvah of *maaser sheini*was only given in order that you will learn to fear Hashem. The explanation is that *maaser sheini* may only be eaten in Yerushalayim, and it is impossible for the owners to eat all of the tithes in the short time that they are there for the festivals. Therefore the owner must remain on his own in Yerushalayim after the festival, when he has nothing to do but to learn to fear Hashem, or he must leave the food to students in Yerushalayim, which is the purpose of *maaser sheini*, to increase Torah study. So this verse is speaking not about during the days of the festival, but all the other days of the year.
+**Your grain, your wine.** First we must explain the end of the verse, “In order that you learn to fear Hashem…” It is taught in *Sifrei*: The mitzvah of *maaser sheini* was only given in order that you will learn to fear Hashem. The explanation is that *maaser sheini* may only be eaten in Yerushalayim, and it is impossible for the owners to eat all of the tithes in the short time that they are there for the festivals. Therefore the owner must remain on his own in Yerushalayim after the festival, when he has nothing to do but to learn to fear Hashem, or he must leave the food to students in Yerushalayim, which is the purpose of *maaser sheini*, to increase Torah study. So this verse is speaking not about during the days of the festival, but all the other days of the year.
 
 
 
@@ -7271,7 +7271,7 @@ The elders are instructed only “to go in His ways and to love Him and to serve
 **בכל מעשך.** בשדה או במלאכה:
 
 
-**In all your work.**Whether in the field, or in creative activity.
+**In all your work.** Whether in the field, or in creative activity.
 
 
 ###### Haamek Davar on Deuteronomy 15:10:4
@@ -7282,7 +7282,7 @@ The elders are instructed only “to go in His ways and to love Him and to serve
 **ובכל משלח ידך.** היינו מסחור:
 
 
-**And in all your commerce.**In all your business dealings.
+**And in all your commerce.** In all your business dealings.
 
 
 
@@ -7727,7 +7727,7 @@ The elders are instructed only “to go in His ways and to love Him and to serve
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/17:2:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/17:2:1)
 
 
-**כי ימצא בקרבך** **באחד שעריך וגו׳.** כל זה בא לענין המיוחד בעובד עבודת כוכבים שנהרג בשער שעבד ע״ז ולא בשער שנדון ככל ח״מ. ע״ז דייק זה המקרא דוקא בקרבך היינו בעיר של ישראל ולא בעיר של עובדי כוכבים. ודוקא באחד שעריך אשר ה׳ אלהיך נותן לך. היינו בא״י ולא בחו״ל כמש״כ הרמב״ן ז״ל דבחו״ל נדון על פתח ב״ד שנדון שם ככל ח״מ:
+**כי ימצא בקרבך באחד שעריך וגו׳.** כל זה בא לענין המיוחד בעובד עבודת כוכבים שנהרג בשער שעבד ע״ז ולא בשער שנדון ככל ח״מ. ע״ז דייק זה המקרא דוקא בקרבך היינו בעיר של ישראל ולא בעיר של עובדי כוכבים. ודוקא באחד שעריך אשר ה׳ אלהיך נותן לך. היינו בא״י ולא בחו״ל כמש״כ הרמב״ן ז״ל דבחו״ל נדון על פתח ב״ד שנדון שם ככל ח״מ:
 
 
 ###### Haamek Davar on Deuteronomy 17:2:2
@@ -8033,7 +8033,7 @@ The elders are instructed only “to go in His ways and to love Him and to serve
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/17:16:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/17:16:1)
 
 
-**וה׳ אמר לכם לא תוסיפון** **וגו׳.** כבר פי׳ הראשונים שהוא המקרא שבפ׳ בשלח לא תוסיפו לראותם עוד עד עולם. וכ״ה ברבה מגילת אסתר בשם רשב״י בג׳ מקומות הזהיר הקב״ה כו׳. ולא שעיקר פשטא דקרא הוא לאזהרה דודאי אינו אלא הבטחה רק למדנו משה רבינו בשם ה׳ שיש באותו מקרא כוונה שניה שהוא אזהרה ג״כ והיינו לשון וה׳ אמר לכם וגו׳ ואלו היה כך פשט המקרא לא היה נצרך לפרש הכי אלא משום שאינו לפי הפשט הוצרך ללמדנו שיש בדבר עוד כוונה שניה. ומזה למדנו שיש בדבר ה׳ כוונות שונות לבד הנראה ממשמעות הענין . והיינו ממה שאמר בשם ה׳ לא תוסיפו לראותם עוד. והוא כפל לשון דהוספה היינו עוד הפעם. אלא ללמדנו בזו אזהרה שלא יוסיפו ברצון לראותם עוד. ומעתה מדויק האי עוד לפרש כדתנן שלהי מס׳ סנהדרין לא תבנה עוד לכמות שהיתה כו׳. ה״נ דוקא כמו שהיו במצרים. וכדאיתא בירו׳ והביא הרמב״ן ז״ל לישיבה אי אתה חוזר אבל אתה חוזר לסחורה לפרקמטיא ולכבוש הארץ דאלו דברים מטרידים את הדעת ולא יבוא ללמוד דרך אנשי מצרים. והיינו שדייק הכתוב כאן לא תוסיפון לשוב בדרך הזה עוד:
+**וה׳ אמר לכם לא תוסיפון וגו׳.** כבר פי׳ הראשונים שהוא המקרא שבפ׳ בשלח לא תוסיפו לראותם עוד עד עולם. וכ״ה ברבה מגילת אסתר בשם רשב״י בג׳ מקומות הזהיר הקב״ה כו׳. ולא שעיקר פשטא דקרא הוא לאזהרה דודאי אינו אלא הבטחה רק למדנו משה רבינו בשם ה׳ שיש באותו מקרא כוונה שניה שהוא אזהרה ג״כ והיינו לשון וה׳ אמר לכם וגו׳ ואלו היה כך פשט המקרא לא היה נצרך לפרש הכי אלא משום שאינו לפי הפשט הוצרך ללמדנו שיש בדבר עוד כוונה שניה. ומזה למדנו שיש בדבר ה׳ כוונות שונות לבד הנראה ממשמעות הענין . והיינו ממה שאמר בשם ה׳ לא תוסיפו לראותם עוד. והוא כפל לשון דהוספה היינו עוד הפעם. אלא ללמדנו בזו אזהרה שלא יוסיפו ברצון לראותם עוד. ומעתה מדויק האי עוד לפרש כדתנן שלהי מס׳ סנהדרין לא תבנה עוד לכמות שהיתה כו׳. ה״נ דוקא כמו שהיו במצרים. וכדאיתא בירו׳ והביא הרמב״ן ז״ל לישיבה אי אתה חוזר אבל אתה חוזר לסחורה לפרקמטיא ולכבוש הארץ דאלו דברים מטרידים את הדעת ולא יבוא ללמוד דרך אנשי מצרים. והיינו שדייק הכתוב כאן לא תוסיפון לשוב בדרך הזה עוד:
 
 
 
@@ -8130,7 +8130,7 @@ The elders are instructed only “to go in His ways and to love Him and to serve
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/17:20:3](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/17:20:3)
 
 
-**למען** **יאריך ימים וגו׳.** עוד תהי׳ קרה״ת תועיל שבשביל זה יאריך ימים וגו׳:
+**למען יאריך ימים וגו׳.** עוד תהי׳ קרה״ת תועיל שבשביל זה יאריך ימים וגו׳:
 
 
 
@@ -8307,7 +8307,7 @@ The elders are instructed only “to go in His ways and to love Him and to serve
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/18:10:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/18:10:1)
 
 
-**לא ימצא בך**עובד כוכבים שהוא**מעביר וגו׳.** כדי שאם ישראל יהי׳ נדרש לדעת יהא שואל ממנו:
+**לא ימצא בך** עובד כוכבים שהוא **מעביר וגו׳.** כדי שאם ישראל יהי׳ נדרש לדעת יהא שואל ממנו:
 
 
 
@@ -8348,7 +8348,7 @@ The elders are instructed only “to go in His ways and to love Him and to serve
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/18:14:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/18:14:1)
 
 
-**כי הגוים האלה וגו׳ ואתה לא כן וגו׳ נביא וגו׳.** לפי דברינו במשמעות תמים תהיה לילך בטח בתום. וא״כ מה זו תמימות שנחקור מן הנביא עתידות. אבל יש לדעת דאע״ג דבהליכות האדם בעולמו של עצמו יש להיות תמים עם ה׳. ולא לחקור עתידות וכמאמר בלעם כי לא נחש ביעקב וגו׳ מ״מ בזמן מלחמה ואין עצה ברורה והרי הוא סכ״נ יש לחקור ולדעת. וזהו טעמו של שאול המלך הצדיק ששאל באוב שהרי בפירוש דברה תורה כי אתה לא כן וגו׳ נביא מקרבך וגו׳. מבואר שבזמן שאין נביא ואין אפוד ההכרח לשאול גם באוב והא שנענש על זה כדכתיב בדה״י א׳ י׳ וגם לשאול באוב לדרוש. היינו משום שהוא גרם לזה. והי׳ לו לשוב ולבקש מה׳ שיענהו ע״י דברים שבקדושה אבל ודאי ההכרח לדעת מה לעשות. ובזה מתפרש הפ׳ כי הגוים האלה וגו׳. על כן מצוי בתוכם מעוננים וקוסמים לדברים הכרחים וממילא הורגלו בכך גם לדבר שאין ההכרח לדעת וכל יחיד הולך למעונן וקוסם. אבל **אתה** **לא כן נתן וגו׳.** בדבר שמוכרח לכלל ישראל הלא יש נביא שיושב במקום המלך או סנהדרין אבל יחיד לא ידע ממנו כ״א במקרה שרצה הקב״ה להודיע את הנביא דבר אותו אדם כמו ענין האתונות של שאול. אבל לא כל מה שרוצה היחיד לדעת ידע ע״י הנביא שהרי אפילו על משה רבינו אמרו במ״ק דט״ז דשליחא דב״ד ליכא משום לישנא בישא. מדידע משה מדבר דו״א ואי דליכא משום לישנא בישא מנא ידע משה מכ״ש שארי נביאים. וגם על שמואל שהיה ידוע לנביא בישראל אמר הנער לשאול אולי יגיד לנו וגו׳ [ובפי׳ המשניות להרמב״ם בהקדמה כתב בזה״ל ולא היה מתחדש אצלם שלא היו שואלים לנביא. ולולי היה מנהגם לשאול לנביא לא בא שאול לשמואל בעד אבידה כו׳ עכ״ל ולא זכיתי להבין ואדרבה משם מבואר להיפך] אכל כ״ז הוא בנביא ה׳ שאינו דבר סגולה אלא הקב״ה מגיד דבריו לנביא. משא״כ עניני כישוף הוא דבר סגולה בסתרי הטבע וכשמשתמשים בו ההכרח לדעת לפי סגולת הטבע שהטביע יוצר כל ית׳ בו:
+**כי הגוים האלה וגו׳ ואתה לא כן וגו׳ נביא וגו׳.** לפי דברינו במשמעות תמים תהיה לילך בטח בתום. וא״כ מה זו תמימות שנחקור מן הנביא עתידות. אבל יש לדעת דאע״ג דבהליכות האדם בעולמו של עצמו יש להיות תמים עם ה׳. ולא לחקור עתידות וכמאמר בלעם כי לא נחש ביעקב וגו׳ מ״מ בזמן מלחמה ואין עצה ברורה והרי הוא סכ״נ יש לחקור ולדעת. וזהו טעמו של שאול המלך הצדיק ששאל באוב שהרי בפירוש דברה תורה כי אתה לא כן וגו׳ נביא מקרבך וגו׳. מבואר שבזמן שאין נביא ואין אפוד ההכרח לשאול גם באוב והא שנענש על זה כדכתיב בדה״י א׳ י׳ וגם לשאול באוב לדרוש. היינו משום שהוא גרם לזה. והי׳ לו לשוב ולבקש מה׳ שיענהו ע״י דברים שבקדושה אבל ודאי ההכרח לדעת מה לעשות. ובזה מתפרש הפ׳ כי הגוים האלה וגו׳. על כן מצוי בתוכם מעוננים וקוסמים לדברים הכרחים וממילא הורגלו בכך גם לדבר שאין ההכרח לדעת וכל יחיד הולך למעונן וקוסם. אבל **אתה לא כן נתן וגו׳.** בדבר שמוכרח לכלל ישראל הלא יש נביא שיושב במקום המלך או סנהדרין אבל יחיד לא ידע ממנו כ״א במקרה שרצה הקב״ה להודיע את הנביא דבר אותו אדם כמו ענין האתונות של שאול. אבל לא כל מה שרוצה היחיד לדעת ידע ע״י הנביא שהרי אפילו על משה רבינו אמרו במ״ק דט״ז דשליחא דב״ד ליכא משום לישנא בישא. מדידע משה מדבר דו״א ואי דליכא משום לישנא בישא מנא ידע משה מכ״ש שארי נביאים. וגם על שמואל שהיה ידוע לנביא בישראל אמר הנער לשאול אולי יגיד לנו וגו׳ [ובפי׳ המשניות להרמב״ם בהקדמה כתב בזה״ל ולא היה מתחדש אצלם שלא היו שואלים לנביא. ולולי היה מנהגם לשאול לנביא לא בא שאול לשמואל בעד אבידה כו׳ עכ״ל ולא זכיתי להבין ואדרבה משם מבואר להיפך] אכל כ״ז הוא בנביא ה׳ שאינו דבר סגולה אלא הקב״ה מגיד דבריו לנביא. משא״כ עניני כישוף הוא דבר סגולה בסתרי הטבע וכשמשתמשים בו ההכרח לדעת לפי סגולת הטבע שהטביע יוצר כל ית׳ בו:
 
 
 
@@ -8921,7 +8921,7 @@ Do not let your heart falter - to do on them what's wrong, once they fell in you
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/20:16:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/20:16:1)
 
 
-**רק מערי** **העמים האלה.** פי׳ שהמה בחו״ל אלא שהם שייכים לעמים האלה:
+**רק מערי העמים האלה.** פי׳ שהמה בחו״ל אלא שהם שייכים לעמים האלה:
 
 
 ###### Haamek Davar on Deuteronomy 20:16:2
@@ -8940,7 +8940,7 @@ Do not let your heart falter - to do on them what's wrong, once they fell in you
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/20:17:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/20:17:1)
 
 
-**כאשר צוך ה׳** **אלהיך.** בשבעה אומות שבא״י היתה האזהרה לעיל ז׳ ב׳ החרם תחרים אותם. כמו כן אותה עיר. אע״ג דשם לא הוזהרו לכלות הכל כמבואר לעיל שם כ״ב. כבר ביארנו שם דמכ״מ על אנשי חיל שהולכים למלחמה הוזהרו להכרית את הכל. וגם אשר ישארו אינו אלא משום ההכרח משום חית השדה. משא״כ אלו וכמש״כ במקרא הקודם:
+**כאשר צוך ה׳ אלהיך.** בשבעה אומות שבא״י היתה האזהרה לעיל ז׳ ב׳ החרם תחרים אותם. כמו כן אותה עיר. אע״ג דשם לא הוזהרו לכלות הכל כמבואר לעיל שם כ״ב. כבר ביארנו שם דמכ״מ על אנשי חיל שהולכים למלחמה הוזהרו להכרית את הכל. וגם אשר ישארו אינו אלא משום ההכרח משום חית השדה. משא״כ אלו וכמש״כ במקרא הקודם:
 
 
 
@@ -9344,7 +9344,7 @@ The word "within" teaches us a second understanding of bringing her into his hom
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/22:3:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/22:3:2)
 
 
-**לכל אבדת** **אחיך.** מיותר ובא לרבות אפי׳ אבדת קרקע כדאי׳ שם דל״א. ועדיין אחיך מיותר. והכי מיבעי לכל אבדתו. ומזה דרשו במ׳ ע״ז דכ״ו לכל אבדת אחיך לרבות את המומר והוי כמו דכתיב לכל אבדה לכל אחיך:
+**לכל אבדת אחיך.** מיותר ובא לרבות אפי׳ אבדת קרקע כדאי׳ שם דל״א. ועדיין אחיך מיותר. והכי מיבעי לכל אבדתו. ומזה דרשו במ׳ ע״ז דכ״ו לכל אבדת אחיך לרבות את המומר והוי כמו דכתיב לכל אבדה לכל אחיך:
 
 
 ###### Haamek Davar on Deuteronomy 22:3:3
@@ -10336,7 +10336,7 @@ And this too is a characteristic of a refined soul to pay back the good that is
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/25:1:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/25:1:1)
 
 
-**כי** **יהיה ריב בין אנשים.** זה מקלל ומבזה את חבירו:
+**כי יהיה ריב בין אנשים.** זה מקלל ומבזה את חבירו:
 
 
 ###### Haamek Davar on Deuteronomy 25:1:2
@@ -11594,7 +11594,7 @@ It is known according to the Midrash Shemot Rabbah perek 41 that every time the 
 **יצו ה׳ וגו׳.** עתה היתה הברכה לסוחרים שיש להם אוצרות ואסמות מחוץ למדינה אבל הברכה תבא **בארץ אשר וגו׳.** כמו לענין תפלה הורונו חז״ל שהמתפלל בחו״ל יכוין נגד א״י כך הברכה שבחו״ל תבא ממה שיברך ה׳ בא״י:
 
 
-**Hashem will order upon you a blessing.** Now the blessing is for the traders who have storehouses and commerce overseas. But in the future the blessing will be **in the land.**Just as our Sages have instructed us that one who prays outside of Israel should face towards Israel, so too the blessing outside of Israel will come from the blessing that Hashem will give to the land of Israel.
+**Hashem will order upon you a blessing.** Now the blessing is for the traders who have storehouses and commerce overseas. But in the future the blessing will be **in the land.** Just as our Sages have instructed us that one who prays outside of Israel should face towards Israel, so too the blessing outside of Israel will come from the blessing that Hashem will give to the land of Israel.
 
 
 
@@ -11665,7 +11665,7 @@ It is known according to the Midrash Shemot Rabbah perek 41 that every time the 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/28:13:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/28:13:1)
 
 
-**ונתנך** **ה׳ לראש וגו׳.** עתה מדבר המקרא במעלות הנפש שהרי יש איש מעלה באיזה פרט. ובדבר אחר הוא גרוע משארי ב״א ואמר הכתוב שתהי׳ לראש ולא לזנב בשום פרט אפילו באותו דבר שלא תהי׳ לראש מ״מ לא יהיו אוה״ע מצוינים ממך:
+**ונתנך ה׳ לראש וגו׳.** עתה מדבר המקרא במעלות הנפש שהרי יש איש מעלה באיזה פרט. ובדבר אחר הוא גרוע משארי ב״א ואמר הכתוב שתהי׳ לראש ולא לזנב בשום פרט אפילו באותו דבר שלא תהי׳ לראש מ״מ לא יהיו אוה״ע מצוינים ממך:
 
 
 ###### Haamek Davar on Deuteronomy 28:13:2
@@ -12133,7 +12133,7 @@ It is known according to the Midrash Shemot Rabbah perek 41 that every time the 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/28:52:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/28:52:2)
 
 
-**עד רדת וגו׳.** וגם בעירות הפרזות **הצר לך** **בכל שעריך וגו׳:**
+**עד רדת וגו׳.** וגם בעירות הפרזות **הצר לך בכל שעריך וגו׳:**
 
 
 
@@ -12805,7 +12805,7 @@ And now we will come to the clarification of the verses with which Moses our tea
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/29:26:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/29:26:1)
 
 
-**ויחר אף ה׳ בארץ ההיא להביא עליה את כל הקללה הכתובה** **בספר הזה.** המה יראו הקללות המרובות שעל הארץ וישראל אשר לא נזכרו בספר ויקרא ידונו המה שהוא חרון אף שלא מצד הברית הכרותה אלא כעס ונקמה לענוש בלי חשבון כפי הקללות שבספר הזה אשר הכל נכלל בה שהרי מפורש גם כל חלי וכל מכה אשר לא כתוב וגו׳ וגם המפורשות המה נפלאות וגדולות:
+**ויחר אף ה׳ בארץ ההיא להביא עליה את כל הקללה הכתובה בספר הזה.** המה יראו הקללות המרובות שעל הארץ וישראל אשר לא נזכרו בספר ויקרא ידונו המה שהוא חרון אף שלא מצד הברית הכרותה אלא כעס ונקמה לענוש בלי חשבון כפי הקללות שבספר הזה אשר הכל נכלל בה שהרי מפורש גם כל חלי וכל מכה אשר לא כתוב וגו׳ וגם המפורשות המה נפלאות וגדולות:
 
 
 
@@ -13123,7 +13123,7 @@ And now we will come to the clarification of the verses with which Moses our tea
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/30:14:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/30:14:2)
 
 
-**בפיך ובלבבך לעשותו.** זהו עצות להגיע לעומק דעת התורה. שהרי אפי׳ להשיג אשה אשר הוכיח ה׳ לו. וידוע שהזיווג האמתי מזדמן להמצא ומתקרב בנקל. מכ״מ בלי שום סיבה והשתדלות לא יגיע לה. ופי׳ הכתוב העצה בפיך וגו׳. ולפי פשוטו **בפיך** היינו ללמוד. **ובלבבך** **לעשותו.** על מנת לעשותו היינו לקיים מה שלומד. אבל א״כ אינו לפי נגינת הטעם שהיה ראוי לפי זה להיות הטפחא על בפיך. אלא יש בכאן עוד כונה שניה ומבוארת שמות רבה הנ״ל שתהא יגע בהם בפיך. והכונה שתלמוד ביגיעה עד שיהא נוגע אל הלב. והיינו עם תלמידים. ופי׳ לעשותו. או עשיית הפרשה להבין דקדוקיה כמו שביארנו בס׳ ויקרא ט׳ ו׳. או להיפך עשיית הלכה עפ״י הויות התלמוד במקורה בפרשה כמש״כ שם י״ח ו׳ ובכ״מ. והמחדש בזה מיקרי שהוא עושה. ועצה עמוקה זו פי׳ שלמה המלך בסוף קהלת אחר שאמר דברי חכמים כדרבונות וגו׳. אמר עוד ויותר מהמה בני הזהר עשות ספרים הרבה אין קץ ולהג הרבה יגיעת בשר. הביאור שמזהיר לת״ח שנקרא בני כמש״כ בס׳ בראשית מ״ט ט׳. אשר אם יותר מהמה. אם רוצה לחדש ולהגדיל תורה. הזהר בשני דברים. א׳ עשיית ספרים הרבה אין קץ. היינו שתכתוב לעצמך כל רעיון וכל חידוש. דהא שתורה שבע״פ אסור בכתב אינו אלא לאמרן בכתב. אבל לעצמו מותר וגם מצוה כמש״כ הרמב״ם בהקדמת ספר היד שכך היו נוהגים אפי׳ הנביאים הראשונים לרשום כל חידושי התורה. ומקרא מלא הוא מני מכיר ירדו מחוקקים ומזבולון מושכים בשבט סופר. כמש״כ בביאור זה המקרא לעיל ג׳ ט״ז. ועע״ס שמות ל״ד כ״ז. ב׳ ולהג הרבה יגיעת בשר. שיהא מדבר הרבה ביגיעת בשר היינו עם תלמידים. כ״ז הוא לפי׳ הגמרא בפרשה זו. ועתה נבא לפי׳ השני דקאי על תשובה מאהבה. והוא באמת למעלה מטבע האנושי. וכדתני׳ בספרי בפ׳ עקב ואהבת את ה׳. וכי היאך אדם אהב להקב״ה. דטבע של אהבה אינו אלא ע״י השתוות האוהב והנאהב וגם משיג בשכלו מעלות הנאהב. ושני דברים אלו שגבו משכל האדם. ופי׳ הכתוב דמכ״מ **לא נפלאת היא ממך.** באשר קוב״ה וישראל חד הוא. וכמו האב והבן אפי׳ לא הכירו זא״ז מכ״מ כשמזדווגין יחד נמשכים איש לרעהו בידיעה קלה משום שהטבע מסייע לזה. וביאר הכתוב תחלה כמה גבוה היא מטבע האדם שלא נטעה להיפך לחשוב כי באמת קלה היא ע״י השתוקקות לזה. ע״כ פי׳ הכתוב תחלה מה שראוי לחשוב. כי היא בשמים. היינו ע״י חקירה בגובה שמים וגלגלים. ומזה באמת יש תקוה להשיג אהבה כמש״כ הרמב״ם בהל׳ יסה״ת ובשלהי הל׳ תשובה כ׳ עוד דבר ידוע וברור שאין אהבת הקב״ה נקשרת בלבו ש״א כו׳ לפיכך צריך האדם להבין ולהשכיל בחכמות כו׳. או רחוקה לילך למקום שגורם אהבה והתדבקות כמו בהמ״ק. וא״כ הוא דבר קשה. אבל לא כן. **אליך.** ישראל כי קרוב הוא. **בפיך.** היינו ע״י רנה שנכלל בזה גם שירות ותשבחות להקב״ה. גם רנה ש״ת וכדתני׳ בספרי שם וכי היאך אוהב להקב״ה והיו הדברים האלה וגו׳ וטבע התורה ליתן אהבת ה׳ בלב העמל בה. גם בלי שום ידיעת סיבה עפ״י שכל האנושי. ונתבאר עוד בשה״ש שהתפלל שלמה ישקני מנשיקות פיהו וגו׳. וקאי על בקשת אהבה ע״י דברי דודים של תורה וסיים על כן עלמות אהבוך. שנעלם הטעם איך המה מביאים לידי אהבתך. **ובלבבך לעשותו.** שיהא הרצון והתשוקה להגיע לזה. דבלא תשוקת הלב ודאי יש משורר זמירות כל היום. או הוגה בתורה ואינו טועם טעם אהבת ה׳. מבלי משים לב. אבל בשום לב לכך. מתעורר ע״י זה אהבה עזה. כמו הבן הזוכר את אביו ברעיון אהבה כן נפש הישראלי להקב״ה :
+**בפיך ובלבבך לעשותו.** זהו עצות להגיע לעומק דעת התורה. שהרי אפי׳ להשיג אשה אשר הוכיח ה׳ לו. וידוע שהזיווג האמתי מזדמן להמצא ומתקרב בנקל. מכ״מ בלי שום סיבה והשתדלות לא יגיע לה. ופי׳ הכתוב העצה בפיך וגו׳. ולפי פשוטו **בפיך** היינו ללמוד. **ובלבבך לעשותו.** על מנת לעשותו היינו לקיים מה שלומד. אבל א״כ אינו לפי נגינת הטעם שהיה ראוי לפי זה להיות הטפחא על בפיך. אלא יש בכאן עוד כונה שניה ומבוארת שמות רבה הנ״ל שתהא יגע בהם בפיך. והכונה שתלמוד ביגיעה עד שיהא נוגע אל הלב. והיינו עם תלמידים. ופי׳ לעשותו. או עשיית הפרשה להבין דקדוקיה כמו שביארנו בס׳ ויקרא ט׳ ו׳. או להיפך עשיית הלכה עפ״י הויות התלמוד במקורה בפרשה כמש״כ שם י״ח ו׳ ובכ״מ. והמחדש בזה מיקרי שהוא עושה. ועצה עמוקה זו פי׳ שלמה המלך בסוף קהלת אחר שאמר דברי חכמים כדרבונות וגו׳. אמר עוד ויותר מהמה בני הזהר עשות ספרים הרבה אין קץ ולהג הרבה יגיעת בשר. הביאור שמזהיר לת״ח שנקרא בני כמש״כ בס׳ בראשית מ״ט ט׳. אשר אם יותר מהמה. אם רוצה לחדש ולהגדיל תורה. הזהר בשני דברים. א׳ עשיית ספרים הרבה אין קץ. היינו שתכתוב לעצמך כל רעיון וכל חידוש. דהא שתורה שבע״פ אסור בכתב אינו אלא לאמרן בכתב. אבל לעצמו מותר וגם מצוה כמש״כ הרמב״ם בהקדמת ספר היד שכך היו נוהגים אפי׳ הנביאים הראשונים לרשום כל חידושי התורה. ומקרא מלא הוא מני מכיר ירדו מחוקקים ומזבולון מושכים בשבט סופר. כמש״כ בביאור זה המקרא לעיל ג׳ ט״ז. ועע״ס שמות ל״ד כ״ז. ב׳ ולהג הרבה יגיעת בשר. שיהא מדבר הרבה ביגיעת בשר היינו עם תלמידים. כ״ז הוא לפי׳ הגמרא בפרשה זו. ועתה נבא לפי׳ השני דקאי על תשובה מאהבה. והוא באמת למעלה מטבע האנושי. וכדתני׳ בספרי בפ׳ עקב ואהבת את ה׳. וכי היאך אדם אהב להקב״ה. דטבע של אהבה אינו אלא ע״י השתוות האוהב והנאהב וגם משיג בשכלו מעלות הנאהב. ושני דברים אלו שגבו משכל האדם. ופי׳ הכתוב דמכ״מ **לא נפלאת היא ממך.** באשר קוב״ה וישראל חד הוא. וכמו האב והבן אפי׳ לא הכירו זא״ז מכ״מ כשמזדווגין יחד נמשכים איש לרעהו בידיעה קלה משום שהטבע מסייע לזה. וביאר הכתוב תחלה כמה גבוה היא מטבע האדם שלא נטעה להיפך לחשוב כי באמת קלה היא ע״י השתוקקות לזה. ע״כ פי׳ הכתוב תחלה מה שראוי לחשוב. כי היא בשמים. היינו ע״י חקירה בגובה שמים וגלגלים. ומזה באמת יש תקוה להשיג אהבה כמש״כ הרמב״ם בהל׳ יסה״ת ובשלהי הל׳ תשובה כ׳ עוד דבר ידוע וברור שאין אהבת הקב״ה נקשרת בלבו ש״א כו׳ לפיכך צריך האדם להבין ולהשכיל בחכמות כו׳. או רחוקה לילך למקום שגורם אהבה והתדבקות כמו בהמ״ק. וא״כ הוא דבר קשה. אבל לא כן. **אליך.** ישראל כי קרוב הוא. **בפיך.** היינו ע״י רנה שנכלל בזה גם שירות ותשבחות להקב״ה. גם רנה ש״ת וכדתני׳ בספרי שם וכי היאך אוהב להקב״ה והיו הדברים האלה וגו׳ וטבע התורה ליתן אהבת ה׳ בלב העמל בה. גם בלי שום ידיעת סיבה עפ״י שכל האנושי. ונתבאר עוד בשה״ש שהתפלל שלמה ישקני מנשיקות פיהו וגו׳. וקאי על בקשת אהבה ע״י דברי דודים של תורה וסיים על כן עלמות אהבוך. שנעלם הטעם איך המה מביאים לידי אהבתך. **ובלבבך לעשותו.** שיהא הרצון והתשוקה להגיע לזה. דבלא תשוקת הלב ודאי יש משורר זמירות כל היום. או הוגה בתורה ואינו טועם טעם אהבת ה׳. מבלי משים לב. אבל בשום לב לכך. מתעורר ע״י זה אהבה עזה. כמו הבן הזוכר את אביו ברעיון אהבה כן נפש הישראלי להקב״ה :
 
 
 
@@ -13259,7 +13259,7 @@ And now we will come to the clarification of the verses with which Moses our tea
 **ולדבקה בו.** מי שאינו בר הכי להיות עמל בתורה. מכ״מ יכול להשיג אהבת ה׳ ע״י ולדבקה בו. וכפי׳ התלמוד בכתובות דקי״א משיא בתו לת״ח ועושה פרקמטיא לת״ח ומהנה לת״ח מנכסיו מעלה עליו הכתוב כאלו דבק בשכינה. אכן בזה שמתחבר ומתרועע לת״ח משיג שמץ אהבת ה׳. וכמו שביארנו בפי׳ שה״ש ג׳ בפסוק מצאוני השומרים וגו׳:
 
 
-**To cling to Him:**One who is unable to learn Torah should at least try to attain the love of Hashem through clinging to Him. This is explained in the Gemara (Kesuvos 111) as referring to one who marries his daughter to a Torah scholar, and helps a Torah scholar financially. The Torah considers this as if he is clinging to the Divine Presence. Through joining with, and helping a Torah scholar, he attains a small part of the love of Hashem.
+**To cling to Him:** One who is unable to learn Torah should at least try to attain the love of Hashem through clinging to Him. This is explained in the Gemara (Kesuvos 111) as referring to one who marries his daughter to a Torah scholar, and helps a Torah scholar financially. The Torah considers this as if he is clinging to the Divine Presence. Through joining with, and helping a Torah scholar, he attains a small part of the love of Hashem.
 
 
 ###### Haamek Davar on Deuteronomy 30:20:3
@@ -13729,7 +13729,7 @@ There are two meanings in this, according to the manner of Mishneh Torah (Deuter
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/31:18:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/31:18:1)
 
 
-**ואנכי הסתר** **אסתיר וגו׳.** אוסיף להסתיר פנים הרבה:
+**ואנכי הסתר אסתיר וגו׳.** אוסיף להסתיר פנים הרבה:
 
 
 ###### Haamek Davar on Deuteronomy 31:18:2
@@ -14177,7 +14177,7 @@ There are two meanings in this, according to the manner of Mishneh Torah (Deuter
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/32:3:8](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/32:3:8)
 
 
-**כי שם** **ה׳ אקרא.** שהרי דברי נאמרים בברכה בשם ה׳ לפניה ע״כ יש בה כח להתברך בפיכם דהברכה היא תועלת להצלחת הלימוד:
+**כי שם ה׳ אקרא.** שהרי דברי נאמרים בברכה בשם ה׳ לפניה ע״כ יש בה כח להתברך בפיכם דהברכה היא תועלת להצלחת הלימוד:
 
 
 ###### Haamek Davar on Deuteronomy 32:3:9
@@ -14563,7 +14563,7 @@ There are two meanings in this, according to the manner of Mishneh Torah (Deuter
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/32:17:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/32:17:1)
 
 
-**יזבחו לשדים לא אלוה.** הן כל ע״ז שהיו בדורות ראשונים היה עפ״י כח ידוע להם שחלק לו ה׳ וכש״כ מלכת השמים שהוא השמש אבל שדים אין להם שום כח והמה ברי׳ מיוסד מיסוד הרוח ומקומם בציה ושממה וניזונים כב״א ממה שקבע להם ה׳ יוצרם וגם יש להם מאכל תאוה הוא רוח הדם של הבהמה. והנה יש לשדים כח פנימי להסתער ולעוף למעלה ולשמוע מאחורי הפרגוד מה שנגמר ולהודיע לב״א כדאיתא חגיגה דט״ז א׳. אמנם המה כיונה שיש לה כח פנימי לשליחות כמש״כ בפ׳ נח. מ״מ לא כל בני יונה יכולים אלא המלומדת לכך והוא יקר המציאות ובעליה מהנה לה הרבה. כך לא כל השדים מסתערים אלא המלומדים. והמה יקרים למי שמשתמש בם ומהנה להם בזבחי בהמה ואמר יזבחו לשדים לא אלוה אין להם שום כח רק ידיעה. וגם זה **אלהים לא ידעום.** אלא שומעים מעצמם מאחורי הפרגוד והמה זובחים להם למען יסתערו ויודיעו להם. ואמר כי עוד נפתים עד אשר יזבחו לשדים שלא למדו והמה **חדשים מקרוב באו.** שהרי שדים מתים כב״א. ונולדים כב״א. והנה שדים חדשים שמקרוב באו בישוב ב״א. ועדיין **לא שערום** **אבותיכם.** לא השתמשו בם ע״י השתערות לעוף ולידע דברים מה ישמעו. והמה זבחו גם לשדים הללו והוא רק כדי להכעיס את ה׳ להרחיק שכינתו הק׳ מהם:
+**יזבחו לשדים לא אלוה.** הן כל ע״ז שהיו בדורות ראשונים היה עפ״י כח ידוע להם שחלק לו ה׳ וכש״כ מלכת השמים שהוא השמש אבל שדים אין להם שום כח והמה ברי׳ מיוסד מיסוד הרוח ומקומם בציה ושממה וניזונים כב״א ממה שקבע להם ה׳ יוצרם וגם יש להם מאכל תאוה הוא רוח הדם של הבהמה. והנה יש לשדים כח פנימי להסתער ולעוף למעלה ולשמוע מאחורי הפרגוד מה שנגמר ולהודיע לב״א כדאיתא חגיגה דט״ז א׳. אמנם המה כיונה שיש לה כח פנימי לשליחות כמש״כ בפ׳ נח. מ״מ לא כל בני יונה יכולים אלא המלומדת לכך והוא יקר המציאות ובעליה מהנה לה הרבה. כך לא כל השדים מסתערים אלא המלומדים. והמה יקרים למי שמשתמש בם ומהנה להם בזבחי בהמה ואמר יזבחו לשדים לא אלוה אין להם שום כח רק ידיעה. וגם זה **אלהים לא ידעום.** אלא שומעים מעצמם מאחורי הפרגוד והמה זובחים להם למען יסתערו ויודיעו להם. ואמר כי עוד נפתים עד אשר יזבחו לשדים שלא למדו והמה **חדשים מקרוב באו.** שהרי שדים מתים כב״א. ונולדים כב״א. והנה שדים חדשים שמקרוב באו בישוב ב״א. ועדיין **לא שערום אבותיכם.** לא השתמשו בם ע״י השתערות לעוף ולידע דברים מה ישמעו. והמה זבחו גם לשדים הללו והוא רק כדי להכעיס את ה׳ להרחיק שכינתו הק׳ מהם:
 
 
 
@@ -15074,7 +15074,7 @@ There are two meanings in this, according to the manner of Mishneh Torah (Deuter
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/32:39:8](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/32:39:8)
 
 
-**ואין** **אלהים עמדי.** מעולם לא מסרתי השגחתי לאלוה אחר:
+**ואין אלהים עמדי.** מעולם לא מסרתי השגחתי לאלוה אחר:
 
 
 ###### Haamek Davar on Deuteronomy 32:39:9
@@ -16046,7 +16046,7 @@ There are two meanings in this, according to the manner of Mishneh Torah (Deuter
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/33:29:7](https://torahapp.org/share/book/Haamek%20Davar%20on%20Deuteronomy/r/33:29:7)
 
 
-**מגן** **עזרך.** הוא זכות א״א שבו כתיב אנכי מגן לך:
+**מגן עזרך.** הוא זכות א״א שבו כתיב אנכי מגן לך:
 
 
 ###### Haamek Davar on Deuteronomy 33:29:8

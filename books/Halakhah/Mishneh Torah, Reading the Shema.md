@@ -410,8 +410,7 @@ footnotes:
 
 
 A person who immerses in a ritual bath and is able to come up and dress before sunrise, should do so, and [then] recite [the *Shema*].¹ If he is afraid that perhaps the sun will rise² before he can recite the *Shema*,³ he should cover himself with the water in which he stands and recite the *Shema*.⁴
-He should not cover himself with putrid water that has an unpleasant odor⁵ or with water that has been used for soaking flax⁶ or with water so clean that his nakedness is visible.⁷ However, he may cover himself with murky water that has no unpleasant odor and recite [the *Shema] where he is.⁸
-*
+He should not cover himself with putrid water that has an unpleasant odor⁵ or with water that has been used for soaking flax⁶ or with water so clean that his nakedness is visible.⁷ However, he may cover himself with murky water that has no unpleasant odor and recite [the *Shema] where he is.⁸*
 
 footnotes:
 ¹ This is based on the Mishnah in Berachot 22b.

@@ -29,7 +29,7 @@ Version (En): Translation by Rabbi Robert Alpert, 2023 (Segments: 58)
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:1:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:1:1)
 
 
-**ארבעה ראשי שנים הם באחד בניסן ראש השנה כו':**למלכים רוצה בו למלכי ישראל וזאת התועלת היא לענין השטרות לפי שכיון שיכנס יום אחד מניסן נחשוב לו שנה יתירה על מנינם.
+**ארבעה ראשי שנים הם באחד בניסן ראש השנה כו':** למלכים רוצה בו למלכי ישראל וזאת התועלת היא לענין השטרות לפי שכיון שיכנס יום אחד מניסן נחשוב לו שנה יתירה על מנינם.
 
 
 למלכים– it is his desire to state, Jewish kings, and the benefit/value in this is for the dating of documents, that when a day in [the month of] Nisan enters, we count it as an additional year on his time [as king] (see Tractate Rosh Hashanah 2a, but Maimonides does not distinguish in his writings between Jewish kings and kings of other nations of the world).
@@ -87,7 +87,7 @@ Version (En): Translation by Rabbi Robert Alpert, 2023 (Segments: 58)
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:2:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:2:1)
 
 
-**בארבעה פרקים העולם נדון בפסח על התבואה כו':**על התבואה במה שיתחדש עליה מלקות ואם תהיה מרובה או מעוטה.
+**בארבעה פרקים העולם נדון בפסח על התבואה כו':** על התבואה במה שיתחדש עליה מלקות ואם תהיה מרובה או מעוטה.
 
 
 על התבואה – with what would happen to it, לקיון and miniscule return/yield or increase.
@@ -112,7 +112,7 @@ Version (En): Translation by Rabbi Robert Alpert, 2023 (Segments: 58)
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:3:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:3:1)
 
 
-**על ששה חדשים השלוחין יוצאין כו':**העדת העדות בראיית הלבנה אינו אלא בירושלים. ומירושלים היו בית דין שולחין השלוחין לכל הארצות כמו שיתבאר. ובבית שני לא היו מתענין לא עשרה בטבת ולא שבעה עשר בתמוז אלא מי שהיה רוצה מתענה ומי שלא היה רוצה לא היה מתענה ומפני זה לא היו יוצאין על טבת ועל תמוז אמר השם יתברך [זכריה ח] כה אמר ה' [צבאות] צום הרביעי וצום החמישי וגו' נראה כמי שנתן בידם הבחירה רצו מתענין רצו אין מתענין וצום הרביעי הוא י"ז בתמוז כי תמוז החדש הרביעי. וצום החמישי תשעה באב שיחול בחדש החמישי. וצום השביעי צום גדליה. וצום העשירי עשרה בטבת לפי שהוא בחדש העשירי ואע"פ שהיה הרשות בידם שלא להתענות בתשעה באב כמו שזכרנו היו מתענין בו מפני תכיפת מיני האבל שאירעו בו כמו שיתבאר בתענית.
+**על ששה חדשים השלוחין יוצאין כו':** העדת העדות בראיית הלבנה אינו אלא בירושלים. ומירושלים היו בית דין שולחין השלוחין לכל הארצות כמו שיתבאר. ובבית שני לא היו מתענין לא עשרה בטבת ולא שבעה עשר בתמוז אלא מי שהיה רוצה מתענה ומי שלא היה רוצה לא היה מתענה ומפני זה לא היו יוצאין על טבת ועל תמוז אמר השם יתברך [זכריה ח] כה אמר ה' [צבאות] צום הרביעי וצום החמישי וגו' נראה כמי שנתן בידם הבחירה רצו מתענין רצו אין מתענין וצום הרביעי הוא י"ז בתמוז כי תמוז החדש הרביעי. וצום החמישי תשעה באב שיחול בחדש החמישי. וצום השביעי צום גדליה. וצום העשירי עשרה בטבת לפי שהוא בחדש העשירי ואע"פ שהיה הרשות בידם שלא להתענות בתשעה באב כמו שזכרנו היו מתענין בו מפני תכיפת מיני האבל שאירעו בו כמו שיתבאר בתענית.
 
 
 Transmission of testimony in seeing the New Moon is not other than in Jerusalem, but from Jerusalme, the Jewish court sends out emissaries/messengers to the entire country as it will be explained. But during the Second Temple period they would not fast on the tenth of [the month of] Tevet nor on the seventeenth of [the month of] Tammuz, but a person who wanted could fast or not fast and therefore, they would not go forth regarding [the month of] Tevet nor on [the month of] Tammuz, as God said (Zechariah 8:19): “The fast of the fourth month, the fast of the fifth month, the fast of the seventh month, and the fast of the tenth month shall beccome occasions for joy and gladnes, happy fstivals for the House of Judah,” like these He (i.e., God) gave the choise in their hands on those days that if they want, they can fast on them, or that they should not fast (see Tractate Rosh Hashanah 18b). And the fast of the fourth month is the seventeenth day of Tammuz, because Tammu is the fourth month, and the fast of the fifth month is Tisha B’Av/Ninth of Av which is the fifth month, and the fast of the seventh month is the Fast of Gedaliah, and the fast of the tenth month is the tenth of Tevet because it is the tenth month. But they would fast on the Ninth of Av, even though it was delivered to their wills because the troubles were multiplied on it, as will be explained in [Tractate] Taaniyot (in Chapter 4, Mishnah 6).
@@ -137,7 +137,7 @@ And it is stated (i.e., in the Mishnah): "על אלול מפני ראש השנה
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:4:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:4:1)
 
 
-**על שני חדשים מחללין את השבת על ניסן כו':**העדים שרואין את הלבנה הם שמחללין את השבת אם היו רחוקים מירושלים כמו שיתבאר לקמן. ואמר מפני תקנת הקרבן והוא לשון התורה בקרבן מוסף של כל חדש וחדש:
+**על שני חדשים מחללין את השבת על ניסן כו':** העדים שרואין את הלבנה הם שמחללין את השבת אם היו רחוקים מירושלים כמו שיתבאר לקמן. ואמר מפני תקנת הקרבן והוא לשון התורה בקרבן מוסף של כל חדש וחדש:
 
 
 The witneses who saw the “New” (i.e., crescent) moon are those who "שמחללין את השבת"/who violate the Sabbath if they are far from Jersuaelm as will be explained further on (see Mishnah 9 of this chapter). And it will be explained in the teaching of [the recitation of] Musaf of each and every New Moon.
@@ -151,7 +151,7 @@ The witneses who saw the “New” (i.e., crescent) moon are those who "שמחל
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:5:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:5:1)
 
 
-**בין שנראה בעליל בין שלא נראה בעליל כו':**בעליל פירוש נגלה ומפורסם והוא אם נראה הירח גדול בזכות האויר גבוה מן האופק כדי שיראוהו כל העם כי לפעמים יראה נסתר קרוב מהאדמימות הנראה בעת שקיעת השמש עד שלא ישיגנו אלא אדם שראות עיניו חד. אמר ר' יוסי כי כשהוא נגלה לכל העם ראוהו בכל מקום כי באמת נראה בירושלים ואין צריכין לעדים ולפיכך אין מחללין את השבת ואין הלכה כרבי יוסי:
+**בין שנראה בעליל בין שלא נראה בעליל כו':** בעליל פירוש נגלה ומפורסם והוא אם נראה הירח גדול בזכות האויר גבוה מן האופק כדי שיראוהו כל העם כי לפעמים יראה נסתר קרוב מהאדמימות הנראה בעת שקיעת השמש עד שלא ישיגנו אלא אדם שראות עיניו חד. אמר ר' יוסי כי כשהוא נגלה לכל העם ראוהו בכל מקום כי באמת נראה בירושלים ואין צריכין לעדים ולפיכך אין מחללין את השבת ואין הלכה כרבי יוסי:
 
 
 בעליל (clearly visible) – clearly revealed (see Tractate Rosh Hashanah 21b), as for example, that it appears large and the heaves are clear and it is high above the horizon and it is possible for all to see it, because it is possible that it will appear very hidden near the redness of the sunset until one is not is not able to see it other than one whose eyesight is sharp. Rabbi Yossi says that if it appears clear that people have already seen it in every place, it certainly has already been seen in Jerusalem and there is no need for these witnesses, and therefore, we don’t violate the Sabbat. But the Halakha is not according to Rabbi Yossi.
@@ -165,7 +165,7 @@ The witneses who saw the “New” (i.e., crescent) moon are those who "שמחל
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:6:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:6:1)
 
 
-**מעשה שעברו יותר מארבעים זוג ועכבן כו':**מפני זה עשה כן לפי שראה כי עדותם לא היתה בו תועלת ואמר לו רבן גמליאל אע"פ שאלו העדיות הם בלי תועלת שמא יהיה אצל אחד מהם בזמן העתיד עדות מועיל בירח אחד וימנע מלבא להעיד מפני שלא נשמעו דבריו בזמן שעבר והלכה כרבן גמליאל:
+**מעשה שעברו יותר מארבעים זוג ועכבן כו':** מפני זה עשה כן לפי שראה כי עדותם לא היתה בו תועלת ואמר לו רבן גמליאל אע"פ שאלו העדיות הם בלי תועלת שמא יהיה אצל אחד מהם בזמן העתיד עדות מועיל בירח אחד וימנע מלבא להעיד מפני שלא נשמעו דבריו בזמן שעבר והלכה כרבן גמליאל:
 
 
 He did not do this but rather because he saw that the testimony that in their mouths was not useful. Rabban Gamaliel said to him – even though that their testimony is not useful, it is possible that in the future, the testimonyh of one of them will be useful for another New Moon, and he should not come before us to testify beaus they didn’t hear his words in the past. And the Halakha is according to Rabban Gamaliel.
@@ -179,7 +179,7 @@ He did not do this but rather because he saw that the testimony that in their mo
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:7:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:7:1)
 
 
-**אב ובנו שראו את החדש ילכו לא שמצטרפין כו':**מי שמכשיר עדות החדש בקרובים יביא ראיה מן הפסוק ויאמר ה' אל משה החדש הזה לכם עדות זו תהא כשרה בכם. וחכמים אומרים עדות זו תהא מסורה לכם פירוש כי ראיית הירח ענינה יהיה מסור לבית דין לא לכל אדם שיראה אותו שיוכל לקבוע חג כפי ראייתו ואין הלכה כר' שמעון:
+**אב ובנו שראו את החדש ילכו לא שמצטרפין כו':** מי שמכשיר עדות החדש בקרובים יביא ראיה מן הפסוק ויאמר ה' אל משה החדש הזה לכם עדות זו תהא כשרה בכם. וחכמים אומרים עדות זו תהא מסורה לכם פירוש כי ראיית הירח ענינה יהיה מסור לבית דין לא לכל אדם שיראה אותו שיוכל לקבוע חג כפי ראייתו ואין הלכה כר' שמעון:
 
 
 Whomever authorizes the testimony of the New Moon with relatives learns from what the Torah stated (Exodus 12:1-2): “The LORD said to Moses and Aaron in the land of Egypt: This month shall mark for you the beginning of the months,” this testimony will be acceptable through you. But the Sages state that this testimonyh will be transmitted to them (see Tractate Rosh Hashanah 22a) meaning to say, that the vieweing of the New Moon, its matter is given over to the Jewish court/Bet Din, not to every person who saw it is able to make a Festival on account of his viewing. But the Halakha is not according to Rabbi Shimon.
@@ -193,7 +193,7 @@ Whomever authorizes the testimony of the New Moon with relatives learns from wha
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:8:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:8:1)
 
 
-**אלו הן הפסולין המשחק בקוביא ומלוי ברבית כו':**עוד יתבארו דיני פסולי עדות ותנאיהן בסנהדרין:
+**אלו הן הפסולין המשחק בקוביא ומלוי ברבית כו':** עוד יתבארו דיני פסולי עדות ותנאיהן בסנהדרין:
 
 
 The laws of those who are ineligible to provide testimony and their conditions will be explained in Tractate Sanhedrin (Chapter 3, Mishnah 2).
@@ -207,7 +207,7 @@ The laws of those who are ineligible to provide testimony and their conditions w
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:9:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/1:9:1)
 
 
-**מי שראה את החדש ואינו יכול להלך מוליכין אותו כו':**כבר בארנו לך בפרק ששי [הלכה א] מפסחים כי בכל מקום שיבא מלת מועד רוצה בו אפילו בשבת:
+**מי שראה את החדש ואינו יכול להלך מוליכין אותו כו':** כבר בארנו לך בפרק ששי [הלכה א] מפסחים כי בכל מקום שיבא מלת מועד רוצה בו אפילו בשבת:
 
 
 We have already explained to you that on the sixth chapter of [Tractate] Pesahim that in every place wher it states the word "מועד", it means to say even on the Sabbath.
@@ -224,7 +224,7 @@ We have already explained to you that on the sixth chapter of [Tractate] Pesahim
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/2:1:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/2:1:1)
 
 
-**אם אינן מכירין אותו משלחין אחר עמו כו':**השיעור אם אין בית דין מכירין זוג זה שהעיד על החדש משלחין אנשי המקום עמו זוג אחר להעיד שזוג זה כשר הוא. ואח"כ זכר הטעם שמחמתו אין מקבלין עדות אלא מן הידועים והמכירים. ואמר בראשונה וכו' היו שוכרין הצדוקים עדי שקר להעיד על הראייה:
+**אם אינן מכירין אותו משלחין אחר עמו כו':** השיעור אם אין בית דין מכירין זוג זה שהעיד על החדש משלחין אנשי המקום עמו זוג אחר להעיד שזוג זה כשר הוא. ואח"כ זכר הטעם שמחמתו אין מקבלין עדות אלא מן הידועים והמכירים. ואמר בראשונה וכו' היו שוכרין הצדוקים עדי שקר להעיד על הראייה:
 
 
 The order of the language is such: If the Jewish court/Bet Din does not recognize this pair that testified on the New Moon, the people of the place send another set [of witnesses] with him to testify that this pair is appropriate/kosher (see Tractate Rosh Hashanah 22b). And afterwards he explained the reason that on account of it, they don’t accept the testimony other than from a person who is known or that is known by others, and it states [in the Mishnah]: "בראשונה וכו'" – tha the sectarians would hire false witnesses to testify regarding the New Moon.
@@ -238,7 +238,7 @@ The order of the language is such: If the Jewish court/Bet Din does not recogniz
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/2:2:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/2:2:1)
 
 
-**בראשונה היו משיאין משואות משקלקלו כו':**היו הכותים משיאין משואות ענינו שהיו מבערים אורים גדולים שלא בעת הראייה והרואה אותן האורים היה סבור שמירושלים היו יוצאין:
+**בראשונה היו משיאין משואות משקלקלו כו':** היו הכותים משיאין משואות ענינו שהיו מבערים אורים גדולים שלא בעת הראייה והרואה אותן האורים היה סבור שמירושלים היו יוצאין:
 
 
 The Cutheans would raise fire signals at an inappropriate time announcing the New Moon in the moutains, and everyone who saw the fire signals would also kindle [them] on hhis own as he thinks that the lighting began in Jerusalem.
@@ -252,7 +252,7 @@ The Cutheans would raise fire signals at an inappropriate time announcing the Ne
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/2:5:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/2:5:1)
 
 
-**חצר גדולה היתה בירושלים ובית יעזק היתה נקראת כו':**כל זה מבואר וכבר קדמו עקרי זאת ההלכה האחרונה בפרק הרביעי מעירובין:
+**חצר גדולה היתה בירושלים ובית יעזק היתה נקראת כו':** כל זה מבואר וכבר קדמו עקרי זאת ההלכה האחרונה בפרק הרביעי מעירובין:
 
 
 All of this is clear and obvious and we have already advanced to you the general rules of this last Halakha in the fourth chpater of [Tractate] Eruvin (Mishnah 3).
@@ -266,7 +266,7 @@ All of this is clear and obvious and we have already advanced to you the general
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/2:6:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/2:6:1)
 
 
-**כיצד בודקין את העדים זוג שבא ראשון כו':**לפני החמה או לאחר החמה רוצה בו המאיר ממנה מצד השמש.
+**כיצד בודקין את העדים זוג שבא ראשון כו':** לפני החמה או לאחר החמה רוצה בו המאיר ממנה מצד השמש.
 
 
 לפני החמה או לאחר החמה – meaning to say, the side that shines within it that was towards the son or the darkness that is within it that was towards the sun.
@@ -324,7 +324,7 @@ And it states [in the Mishnah]: "כמה היה גבוה" – that is to say, how
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/2:7:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/2:7:1)
 
 
-**ראש בית דין אומר מקודש וכל העם עונין כו':**זמנו הוא ליל שלשים מן החדש שעבר.
+**ראש בית דין אומר מקודש וכל העם עונין כו':** זמנו הוא ליל שלשים מן החדש שעבר.
 
 
 זמנו – this is the night of the thirtieth day of the concluding month.
@@ -349,7 +349,7 @@ And it states [in the Mishnah]: "כמה היה גבוה" – that is to say, how
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/2:8:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/2:8:1)
 
 
-**דמות צורות לבנות היו לו לרבן גמליאל כו':****מעשה שבאו שנים ואמרו ראינוהו שחרית כו':**היה מצייר בלוח שיעור הלבנה שיהיה בו נטיית קרניה מצד האופק וחכמי הכוכבים מציירים זה הרבה ושמא תחשוב באמרם ראינוהו שחרית במזרח וערבית במערב מה שחושבין הטפשים שהאמינם בשני הדברים והיה אצל רבן גמליאל אפשר שיראה הירח במזרח קודם הנץ החמה ובו ביום שיראה בעצמו במערב אחר שקיעת החמה זהו מן הנמנע בתכלית המניעות לא יתחייב בשום פנים ואין מאמין זה אלא אדם עם הארץ טפש בתכלית הטפשות לא ירגיש מן הגלגל אלא כמו שירגיש השור והחמור וכל מה שנפל בדמיונם מזה הוא אמרם בגמ' אמר להם רבן גמליאל לחכמים כך מקובל אני מבית אבי אבא פעמים בא בארוכה ופעמים בא בקצרה וענין זה המאמר כי הזמן שיש בין קיבוץ השמש והירח ובין ראייתו ישתנה שינוי גדול כפי מהירות הירח והתמהמהתו וכפי רוחבו בצפון ובדרום וכפי ערך מערכי המזל שהוא בו וקוצר מערכיו וכפי שינוי תנועת השמש ומפני אלו השינוים כולם שהם מחייבים קוצר הזמן שיש בין הקבוץ וראייתו וארכו אמר פעמים בא בארוכה ופעמים בא בקצרה ומי שלמד בחכמת התכונה ידע כל מה שאמרתי ורבן גמליאל לפי שדקדק זה הענין ידע שאפשר שיראה באותו הלילה וקיבל דבריהם באמרם ראינוהו ערבית במערב ולא השגיח לאמרם שחרית במזרח כי התורה לא הטריח אותנו לשאל העדיות על ראייתו שחרית ולא היתה אמונתו שכזבו אבל האמין שנראה להם דבר בדמות ירח ולא היה כן כי מן הנמנע ראייתו בבקרו של אותו היום ולפעמים יצטייר באויר צורת ירח כמו שאמרנו והם זכרו זה בגמ' ואמרו פעם אחת נתקשרו שמים בעבים ונראית הלבנה בעשרים ושבעה לחדש וכאשר קבל רבן גמליאל עדותן שנראה ערבית הרחיקו חכמים זה הדבר לפי שלא היה בין הראייה ובין הקבוץ זמן הראייה לפי חשבונם הגדול והוא הודיעם העיקר ואמר פעמים בא בארוכה ופעמים בא בקצרה וכן יפרש מי שיבין וישכיל אצלו הכרה אנושית.
+**דמות צורות לבנות היו לו לרבן גמליאל כו': מעשה שבאו שנים ואמרו ראינוהו שחרית כו':** היה מצייר בלוח שיעור הלבנה שיהיה בו נטיית קרניה מצד האופק וחכמי הכוכבים מציירים זה הרבה ושמא תחשוב באמרם ראינוהו שחרית במזרח וערבית במערב מה שחושבין הטפשים שהאמינם בשני הדברים והיה אצל רבן גמליאל אפשר שיראה הירח במזרח קודם הנץ החמה ובו ביום שיראה בעצמו במערב אחר שקיעת החמה זהו מן הנמנע בתכלית המניעות לא יתחייב בשום פנים ואין מאמין זה אלא אדם עם הארץ טפש בתכלית הטפשות לא ירגיש מן הגלגל אלא כמו שירגיש השור והחמור וכל מה שנפל בדמיונם מזה הוא אמרם בגמ' אמר להם רבן גמליאל לחכמים כך מקובל אני מבית אבי אבא פעמים בא בארוכה ופעמים בא בקצרה וענין זה המאמר כי הזמן שיש בין קיבוץ השמש והירח ובין ראייתו ישתנה שינוי גדול כפי מהירות הירח והתמהמהתו וכפי רוחבו בצפון ובדרום וכפי ערך מערכי המזל שהוא בו וקוצר מערכיו וכפי שינוי תנועת השמש ומפני אלו השינוים כולם שהם מחייבים קוצר הזמן שיש בין הקבוץ וראייתו וארכו אמר פעמים בא בארוכה ופעמים בא בקצרה ומי שלמד בחכמת התכונה ידע כל מה שאמרתי ורבן גמליאל לפי שדקדק זה הענין ידע שאפשר שיראה באותו הלילה וקיבל דבריהם באמרם ראינוהו ערבית במערב ולא השגיח לאמרם שחרית במזרח כי התורה לא הטריח אותנו לשאל העדיות על ראייתו שחרית ולא היתה אמונתו שכזבו אבל האמין שנראה להם דבר בדמות ירח ולא היה כן כי מן הנמנע ראייתו בבקרו של אותו היום ולפעמים יצטייר באויר צורת ירח כמו שאמרנו והם זכרו זה בגמ' ואמרו פעם אחת נתקשרו שמים בעבים ונראית הלבנה בעשרים ושבעה לחדש וכאשר קבל רבן גמליאל עדותן שנראה ערבית הרחיקו חכמים זה הדבר לפי שלא היה בין הראייה ובין הקבוץ זמן הראייה לפי חשבונם הגדול והוא הודיעם העיקר ואמר פעמים בא בארוכה ופעמים בא בקצרה וכן יפרש מי שיבין וישכיל אצלו הכרה אנושית.
 
 
 He would draw on a board the measurement of the light that would be in it, and placement of its borders for the directions of the horizon, and many many would draw sas such that deal with the paths of the stars, and don’t think that when it (i.e., the Mishnah) states: "ראינוהו שחרית במזרח וערבית במערב" what the ignorant imagine that they believeed inthese two things together, but it was possible for Rabban Gamaliel that the moon would appear in the east before sunrise, and on the same day itself, it would appear in the west after sunset, but since this is certainly prevented, it is would be completely impossible, and a person would not believe in this other than a common person which includes all of the commoners that do not attain from the traveling path of the spheres other than what the ox and the donkey comprehend, and more, he brings them to this imagery of what is stated in the Talmud: Rabban Gamaliel said to the Sages: Such is what I received from the house of my grandfather sometimes it comes at length and sometimes through a short [path] (see Tractate Rosh Hashanah 25a – and Rashi’s commentary there on the Mishnah s.v. "עדי שקר הם" ) . amd the matter of these things that the time that is betweem the ingathering of the sun and the moon and the sighting which makes a great change in accordance with the speed of the moon and its procrastination/slowness and according to its width in the north and in the sourth, and according to the length of the setting of the constellation that it is within and the shortness of its sunset, and according to the change of its appearance in length and width , and according to the change of the movement of the sun. And on these changes all of them are the causes of the shortness of the time between the ingathering of the sun and the moon and tween its appearnce of its length, it states that sometimes it comes in length and sometimes in shortness. And whomever has knowledge in the wisdom of the astronomy will understand everything that I said. But Rabban Gamaliel with his exacting knowledge of this wisdom knew that it is possible that it (i.e., the moon) could appear this evening, and therefore, he accepted their (i.e., those of the witnesses) when they said, “we saw it (i.e., the crescent New Moon) in the evening in the west, without fear for what they said about [seeing it] in the morning in the east, because the Torah did not obligate us to accept testimony of its appearnce in the morning. But not because he thought that they (i.e., the witnesses) lied, but that the matter dependended upon the fact that they imagined that they saw something that is similar to the moon but it was nothing, for it is impossible that it would appar in the morning of that same dasy. Because it is possible that he would draw/paint in the air the image of the moon as we had said, and already, they mentioned this in the Talmud and stated that one time, the sky was overcast and it appeared like the moon on the twenty-seventh [day] of the month etc. (see Ttractate Rosh Hashanah 25a and Rashi’s commentary there), and when Rabban Gamaliel accepted their testimony that the moon appeared near the sunset, the Sages disputede with him on this, because there wasn’t between it and the required gathering of time that it would appear according to their calculations which are not exact, and therefore, he transmitted to them the general principle that sometimes it comes at length, and sometimes shortly. And therefore, one must interpret anhyone who understands and is enlightened and possesses personal differentiation.
@@ -374,7 +374,7 @@ And it states [in the Mishnah]: "ראינוהו בזמנו ובלילי עבור
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/2:9:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/2:9:1)
 
 
-**שלח לו רבן גמליאל גוזרני עליך שתבא כו':**זה מבואר ואמת:
+**שלח לו רבן גמליאל גוזרני עליך שתבא כו':** זה מבואר ואמת:
 
 
 This is clear and correct.
@@ -391,7 +391,7 @@ This is clear and correct.
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/3:1:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/3:1:1)
 
 
-**ראוהו בית דין וכל ישראל נחקרו העדים כו':**שיעור זו המשנה ראוהו בית דין וכל ישראל או שנחקרו העדים ולא הספיקו (העדים) [הב"ד] לומר מקודש עד שחשיכה כי כשראוהו בית דין וכל ישראל אולי יעלה על דעתנו שאין צריך קידוש מפני שהדבר גלוי ומפורסם ולפיכך הודיענו כי על כל פנים צריכין לומר מקודש מקודש ואז יהיה אותו יום ראש חודש. ושמא יעלה על דעתנו כי כמו שיספיק יחיד מומחה לדין אע"פ שהעיקר הדין בשלשה כמו שיתבאר במקומו כמו כן יספיק בקידוש החדש ביחיד לפיכך הודיעך כי אין מספיקין בכאן בפחות משלשה או יותר לפי שאמר השם ויאמר ה' אל משה ואל אהרן בארץ מצרים כמו שבאר במה שקדם. וכן אם יעלה על לבך כי לפי שנחקרו העדים יום שלשים ונתקיימה עדותם ביום שלשים כי הם ראוהו אמש נתברר היות אותו יום ראש חדש ואע"פ שלא הספיקו בית דין לומר מקודש מקודש אלא בלילה ליל אחד ושלשים ויהיה אמרם מקודש מקודש כאילו הוא גמר דין כי העיקר אצלנו גמר דין מותר בלילה ולפיכך הודיענו כי קידוש החדש לא יהיה בלילה בשום פנים כי התורה קראו משפט שנאמר [תהלים פא] כי חק לישראל הוא משפט וגו' משפט לא יהיה אלא ביום לפי שאמר הכתוב [דברים כא] ועל פיהם יהיה כל ריב וכל נגע מה ראיית נגעים ביום ולא בלילה אף דינים ביום ולא בלילה והיות ראיית נגעים ביום ולא בלילה מה שנאמר [ויקרא יג] וביום הראות בו בשר חי יטמא ביום ולא בלילה ולפיכך יהיה ראש חדש יום אחד ושלשים ויהיה החדש שיצא מעובר משלשים יום אע"פ שנראה הירח ליל שלשים כיון שלא נתקדש יום שלשים. וממה שאתה צריך לדעת כי הירח כשנראה בזמנו והוא יום עשרים ותשעה ערבית ונשאר מן היום כדי שיאמרו מקודש מקודש קודם שיראו הכוכבים כי זה מותר אע"פ שהעריב השמש כי הלילה אצלינו אינה אלא משעת צאת הכוכבים כמו שבארנו בשני משבת (הלכה ו) וזכרתי לך זה שלא תחשוב כי קידוש החדש לא יהיה לעולם אלא יום ל' כי אפשר שיהיה קודם ליל ל' כמו שבארנו:
+**ראוהו בית דין וכל ישראל נחקרו העדים כו':** שיעור זו המשנה ראוהו בית דין וכל ישראל או שנחקרו העדים ולא הספיקו (העדים) [הב"ד] לומר מקודש עד שחשיכה כי כשראוהו בית דין וכל ישראל אולי יעלה על דעתנו שאין צריך קידוש מפני שהדבר גלוי ומפורסם ולפיכך הודיענו כי על כל פנים צריכין לומר מקודש מקודש ואז יהיה אותו יום ראש חודש. ושמא יעלה על דעתנו כי כמו שיספיק יחיד מומחה לדין אע"פ שהעיקר הדין בשלשה כמו שיתבאר במקומו כמו כן יספיק בקידוש החדש ביחיד לפיכך הודיעך כי אין מספיקין בכאן בפחות משלשה או יותר לפי שאמר השם ויאמר ה' אל משה ואל אהרן בארץ מצרים כמו שבאר במה שקדם. וכן אם יעלה על לבך כי לפי שנחקרו העדים יום שלשים ונתקיימה עדותם ביום שלשים כי הם ראוהו אמש נתברר היות אותו יום ראש חדש ואע"פ שלא הספיקו בית דין לומר מקודש מקודש אלא בלילה ליל אחד ושלשים ויהיה אמרם מקודש מקודש כאילו הוא גמר דין כי העיקר אצלנו גמר דין מותר בלילה ולפיכך הודיענו כי קידוש החדש לא יהיה בלילה בשום פנים כי התורה קראו משפט שנאמר [תהלים פא] כי חק לישראל הוא משפט וגו' משפט לא יהיה אלא ביום לפי שאמר הכתוב [דברים כא] ועל פיהם יהיה כל ריב וכל נגע מה ראיית נגעים ביום ולא בלילה אף דינים ביום ולא בלילה והיות ראיית נגעים ביום ולא בלילה מה שנאמר [ויקרא יג] וביום הראות בו בשר חי יטמא ביום ולא בלילה ולפיכך יהיה ראש חדש יום אחד ושלשים ויהיה החדש שיצא מעובר משלשים יום אע"פ שנראה הירח ליל שלשים כיון שלא נתקדש יום שלשים. וממה שאתה צריך לדעת כי הירח כשנראה בזמנו והוא יום עשרים ותשעה ערבית ונשאר מן היום כדי שיאמרו מקודש מקודש קודם שיראו הכוכבים כי זה מותר אע"פ שהעריב השמש כי הלילה אצלינו אינה אלא משעת צאת הכוכבים כמו שבארנו בשני משבת (הלכה ו) וזכרתי לך זה שלא תחשוב כי קידוש החדש לא יהיה לעולם אלא יום ל' כי אפשר שיהיה קודם ליל ל' כמו שבארנו:
 
 
 The subject of this Mishnah: "ראוהו בית דין וכל ישראל או שנחקרו העדים ולא הספיקו לומר:/the Jewish court/Bet Din had seen it or the entire Jewish people had seen and he witnesses were examined, but they didn’t manage to proclaim [that the New Moon is sanctified]. Because since the Bet Din saw it or the the entire Jewish people, it would aise in our minds that it does not require sanctificatio since the matter is well known/attested, therefore, it comes to inform you that nevertheless it is necessary to state, “It is sanctified, It is Sanctified,” and then that day will be Rosh Hodesh. It might arise in our minds that it is like that an individual who is an expert is permitted to judge even though the essense of laws is with three judges as will be explained in its place (see Tractate Sanhedrin, Chapter 1, Mishnah 1 and folio 5a, so too it is permitted to sanctify the New Moon with an individual [witness], therefore it coes to inform you that this is not the case other than with three [judges] or more according to what God said (Exodus 12:1): “The LORD said to Moses and Aaron in the land of Egypt, etc., as we have explained above (see Tractate Rosh Hashanah, Chapter 1, Mishnah 7). And similarly it might arise in our minds that since the witnesses were examined during the day and their testimony was confimred on the thirtieth day that they saw it (i.e., the New Moon) the previous evening it became clear that that day was Rosh Hodesh een though the Bet Din did not manage to declar, “It is sanctified, It is sanctified” other than at night on the night of the thirty-first [of the previous month], and their statement that will be “that it is sanctified, that it is sanctified” is like a close of legal proceedings, because the general principle among us is that the close of the legal proceedings can be at night (see Tractate Sanhedrin 32a), therefore, it comes to inform us tha the Sanctification of the New Moon should not be at night in any manner because Scripture calls it a judgement and it is stated (in Psalms 81:5): “For it is a law for Israel, a ruling of the God of Jacob." and a law/judgement cannot be other than during the daytime, for behold God said (Deuteronomy 21:5): “and every lawsuit and case of assault is subject to their ruling,” Just as the seeing/examination of “plagues” (called “assault” in the JPS translation of the verse) is during the daytime and not at night, even judgements are during the daytime and not at night(see Tractate Sanhedrin 34b and see also Tractate Yevamot 104b and Tractate Nidah 3a). for the examination of plagues does not take place other than during the daytime, as it states (Leviticus 13:14): “But as soon as undiscolored flesh appears in it, he shall be impure” (where the words"וביום הראות בו" are literally translated as “during the day when it appears in it), during the daytime but not at night. And therefore, Rosh Hodesh will be on the thirty=first day, and the month that has completed will be a leap month, meaning to say, thirty days, and even though the New Moon appeared on the night of the thirtieth day since the New Month was not sanctified on the thirtieth day (see Tractate Rosh Hashanah 25b). aNd from what you need to know that the New Moon appeared at its proper time, which is at the end of the twenty-ninth [day] and there remains a delay during the daytime in order to state, “It is Sanctified, It is Sanctified,” prior to the appearance of the stars , this is mpermitted even though the sun had already set, because among us, night is not other than with the coming out of the stars, as we have explained in the Second Chapter of [Tractate] Shabbat (Mishnah 6; see also the Laws of the Sanctification of the New Moon, Chapter 2, Halakha 9). And I have mentioned to you this inorder that you should not think tha tht eh Sanctificarion of the New Moon should never be other than on the thirtieth day [of the month] but that it is possible that it will be before the night of the thirtieth [day] as we have explained.
@@ -405,7 +405,7 @@ The subject of this Mishnah: "ראוהו בית דין וכל ישראל או ש
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/3:2:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/3:2:1)
 
 
-**כל השופרות כשרין חוץ משל פרה כו':**קריאת קרן של פרה קרן הוא למה שאמר הכתוב [דברים לג] בכור שורו הדר לו וקרני ראם קרניו. וחכמים טוענים על ר' יוסי ואומרים והלא כל השופרות נקראו קרן ונקראו שופר ושל פרה נקרא קרן ולעולם לא נקרא שופר ואין הלכה כר' יוסי:
+**כל השופרות כשרין חוץ משל פרה כו':** קריאת קרן של פרה קרן הוא למה שאמר הכתוב [דברים לג] בכור שורו הדר לו וקרני ראם קרניו. וחכמים טוענים על ר' יוסי ואומרים והלא כל השופרות נקראו קרן ונקראו שופר ושל פרה נקרא קרן ולעולם לא נקרא שופר ואין הלכה כר' יוסי:
 
 
 The calling of the horn of a cow a horn is the word of God (Deuteronomy 33:17): “Like a firstling bull in his majesty, He has horns like the horns of the wild-ox.” But the Sages pleaded on Rabbi Yossi with this when they said to him that arll of the Shofarot ae called “a horn” and were called a Shofar, [but] that of a cow is called a horn but is never called a shofar (see Tractate Rosh Hashanah 26a). And the Halakha is not according to Rabbi Yossi.
@@ -419,7 +419,7 @@ The calling of the horn of a cow a horn is the word of God (Deuteronomy 33:17): 
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/3:3:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/3:3:1)
 
 
-**שופר של ראש השנה של יעל פשוט כו':**זה הסדר לא היה אלא במקדש לאמרו הש"י [תהלים צח] בחצוצרות וקול שופר הריעו לפני המלך ה' אבל חוץ למקדש אין תוקעין בראש השנה אלא בשופר בלבד. ואין תוקעין בתעניות אלא בחצוצרות בלבד ומפני זה הי' מצות יום תענית בחצוצרות לפי שהתענית אינו אלא על צרות הציבור והשם אמר [במדבר יח] על הצר הצורר אתכם והרעותם בחצוצרות ונזכרתם:
+**שופר של ראש השנה של יעל פשוט כו':** זה הסדר לא היה אלא במקדש לאמרו הש"י [תהלים צח] בחצוצרות וקול שופר הריעו לפני המלך ה' אבל חוץ למקדש אין תוקעין בראש השנה אלא בשופר בלבד. ואין תוקעין בתעניות אלא בחצוצרות בלבד ומפני זה הי' מצות יום תענית בחצוצרות לפי שהתענית אינו אלא על צרות הציבור והשם אמר [במדבר יח] על הצר הצורר אתכם והרעותם בחצוצרות ונזכרתם:
 
 
 This order did not exist other than in the Temple, as it states (Psalms 98:6): “With trumpets and the blast of the horn raise a shout before the LORD, the King.” But when one is not in the Temple, one does not blow other than with a Shofar alone on Rosh Hashanah. And we don’t blow on fast days other than with trumpets alone (see Tractate Rosh Hashanah 27a) . And they made (see the legal decsion in the Laws of Fasts, Chapter 1, Halakha 1 – which is a unique commandment) the commandments of the day of a fast with trumpets because a fast day is not other than because of the troubles of a commnunity, and behold God stated (Numbers 10:9): “[When you are at war in your land] against an agressor who attacks you, oyou shall sound short blasts on the trumpets, [that you may may be dremembered before the LORD your God and be delivered from your enemies].”]
@@ -433,7 +433,7 @@ This order did not exist other than in the Temple, as it states (Psalms 98:6): �
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/3:5:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/3:5:1)
 
 
-**שוה היובל לראש השנה לתקיעה ולברכות כו':**ר"ל בתקיעה מנין התקיעות.
+**שוה היובל לראש השנה לתקיעה ולברכות כו':** ר"ל בתקיעה מנין התקיעות.
 
 
 בתקיעה– that is to say the number of blasts of the Shofar
@@ -458,7 +458,7 @@ This order did not exist other than in the Temple, as it states (Psalms 98:6): �
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/3:6:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/3:6:1)
 
 
-**שופר שנסדק ודבקו פסול דבק שברי שופרות כו':**נסדק פסול זהו כשנסדק לארכו אבל אם נסדק לרחבו אם נשתייר מארכו לאחר מקום הסדק שיעור של שופר והוא כדי שיאחזנו בידו ויראה לכאן ולכאן הוא כשר. ואם ניקב יש בו דינים והם כי הוא צריך לסתום הנקב אם סתמו במינו ונשאר ממנו רובו שלם בלי נקב ולא עכבו הנקבים את התקיעה כמו שנזכר כשר ואם סתמו שלא במינו פסול.
+**שופר שנסדק ודבקו פסול דבק שברי שופרות כו':** נסדק פסול זהו כשנסדק לארכו אבל אם נסדק לרחבו אם נשתייר מארכו לאחר מקום הסדק שיעור של שופר והוא כדי שיאחזנו בידו ויראה לכאן ולכאן הוא כשר. ואם ניקב יש בו דינים והם כי הוא צריך לסתום הנקב אם סתמו במינו ונשאר ממנו רובו שלם בלי נקב ולא עכבו הנקבים את התקיעה כמו שנזכר כשר ואם סתמו שלא במינו פסול.
 
 
 נסדק פסול – if it (i.e., the Shofar) is split/cut off lengtgh-wise, but if it is split width-wise after the place of of the split that the measurement of the Shofar is enough in order that he can hold it in his hand and it exudes to here and to there, it is fit/kosher *see Tractate Rosh Hashanah 27b). But there are in its piercing/perforating differences in the laws, and it is that one must stop up the perforation, but if one stopped it up with its own kind and there remained in ti the majority that was whole without a perforation, and the holes did not prevent the sounding [of the Shofar] as it explains, it is fit/appropriate. But if one closed it up with something that is not of its kind, it is invalid (and see that Maimonides decreed the same thing in the Laws of Shofar, Chapter 1, Halakha 5).
@@ -516,7 +516,7 @@ This order did not exist other than in the Temple, as it states (Psalms 98:6): �
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/3:8:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/3:8:1)
 
 
-**והיה כאשר ירים משה ידו וגבר ישראל כו':**דיבר בכאן כפי מה שאנחנו צריכין בו במה שאנחנו בדרכו וכפי כוונת המסכתא:
+**והיה כאשר ירים משה ידו וגבר ישראל כו':** דיבר בכאן כפי מה שאנחנו צריכין בו במה שאנחנו בדרכו וכפי כוונת המסכתא:
 
 
 All of this is clear according to what is necessary here in this matter that we are dealing with and according to the purpose of the book.
@@ -533,7 +533,7 @@ All of this is clear according to what is necessary here in this matter that we 
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:1:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:1:1)
 
 
-**יום טוב של ראש השנה שחל להיות בשבת כו':**כבר בארנו פעמים [מ"ש פ"ג ה"ד, שקלים פ"א ה"ג] כי מקדש תקרא ירושלים כולה ומדינה שאר העיירות שבכל ארץ ישראל: והטעם שבעבורו נאסרה תקיעת שופר בשבת גזירה שמא יטלנו בידו ויעבירנו ד' אמות ברשות הרבים כמו שבארנו בלולב לפי שתקיעת שופר אינה מלאכה.
+**יום טוב של ראש השנה שחל להיות בשבת כו':** כבר בארנו פעמים [מ"ש פ"ג ה"ד, שקלים פ"א ה"ג] כי מקדש תקרא ירושלים כולה ומדינה שאר העיירות שבכל ארץ ישראל: והטעם שבעבורו נאסרה תקיעת שופר בשבת גזירה שמא יטלנו בידו ויעבירנו ד' אמות ברשות הרבים כמו שבארנו בלולב לפי שתקיעת שופר אינה מלאכה.
 
 
 Whe have already explained several times (see Tractate Maaser Sheni, Chapter 2, Mishnah 4, Tractate Shekalim, Chapter 1, Mishnah 3, and Tractate Sukkah, Chapter 3, Mishnah 10) that [the word in the Mishnah]: "מקדש" is what all of Jerusalem is called. ומדינה – all of the rest of the Land of Isarel, and the reason that on its account that the Sounding of the Shofar on Shabbat is forbidden is a decree lest one carry it in his hand and traverse four cubits in the public domain (see Tractate Rosh Hashanah 29b) as we have explained regarding a Lulav [and Etrog] (see Tractate Sukkah, Chapter 4, Mishnah 2), because the Sounding of the Shofar is not work.
@@ -558,7 +558,7 @@ And it is stated [in the Mishnah]: "אחד יבנה ואחד כל מקום שי�
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:2:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:2:1)
 
 
-**ועוד זאת היתה ירושלים יתירה על יבנה כו':**אמרו ועוד יורה כי היה שם מעשה שני מלבד זה שזכר והוא כי בירושלים היו תוקעין כל העם כל זמן שב"ד יושבין במקדש וביבנה לא היו תוקעין אלא בב"ד בלבד כמו שזכרנו ולא נאסור תקיעת שופר על ב"ד בשבת לפי שב"ד זריזין הם ולא יקרם עון בדבר הזה:
+**ועוד זאת היתה ירושלים יתירה על יבנה כו':** אמרו ועוד יורה כי היה שם מעשה שני מלבד זה שזכר והוא כי בירושלים היו תוקעין כל העם כל זמן שב"ד יושבין במקדש וביבנה לא היו תוקעין אלא בב"ד בלבד כמו שזכרנו ולא נאסור תקיעת שופר על ב"ד בשבת לפי שב"ד זריזין הם ולא יקרם עון בדבר הזה:
 
 
 It is stated [in the Mishnah]: "ועוד", which implies that there was there another matter other than this that it mentiond, and it is this, that in Jerusalem, every person would sound the Shofar whnever the Bet Din was sitting in the Temple, but in Yavneh, they would not sound the Shofar other than in the Bet Din alone, as it mentioned (see Tractate Rosh Hashanah 30a), but they did n’t say reagrding a Bet Din that the shounding of Shofar would occur on Shabbat because they were scrupulous that they would not come to making an unintention error (see Tractate Shabbat, chpater 7, note 15 and Chapter 19, note 2) in a case ssuch as this.
@@ -572,7 +572,7 @@ It is stated [in the Mishnah]: "ועוד", which implies that there was there an
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:3:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:3:1)
 
 
-**בראשונה היה הלולב ניטל במקדש שבעה כו':**כבר קדם לך הדבר בזה ההלכה בשלישי מסוכה:
+**בראשונה היה הלולב ניטל במקדש שבעה כו':** כבר קדם לך הדבר בזה ההלכה בשלישי מסוכה:
 
 
 We have aready advanced our comments on this Halakha in the third chapter of [Tractate] Sukkah {Mishnah 10).,
@@ -586,7 +586,7 @@ We have aready advanced our comments on this Halakha in the third chapter of [Tr
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:4:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:4:1)
 
 
-**בראשונה היו מקבלין עדות החדש כל היום כו':****אמר ר"י בן קרחה ועוד זאת התקין כו':**נתקלקלו הלוים בשיר ענינו שלא אמרו שירה כלל שלא ידעו אם היה חול ואין שם עדים שיעידו על הראייה או אם הוא קדש ועוד יבאו העדים בסוף היום כי על כל פנים צריך שירה על כל קרבן כמו שיתבאר במקומות ועת המנחה הוא עת הקרבת תמיד שבין הערבים ואחר שמקריבין אותו לא היו מקריבין אחריו שום דבר כמו שמבואר בחמישי מפסחים.
+**בראשונה היו מקבלין עדות החדש כל היום כו': אמר ר"י בן קרחה ועוד זאת התקין כו':** נתקלקלו הלוים בשיר ענינו שלא אמרו שירה כלל שלא ידעו אם היה חול ואין שם עדים שיעידו על הראייה או אם הוא קדש ועוד יבאו העדים בסוף היום כי על כל פנים צריך שירה על כל קרבן כמו שיתבאר במקומות ועת המנחה הוא עת הקרבת תמיד שבין הערבים ואחר שמקריבין אותו לא היו מקריבין אחריו שום דבר כמו שמבואר בחמישי מפסחים.
 
 
 נתקלקלו הלוים בשיר (the Levites were misled in the Psalm/song) – that they didn’t recite the song/psalm at all (see Tractate Rosh Hashanah 30a) for they didn’t know if it was a weekday and that witnesses did not would not be coming to testify on the appearance [of the New Moon] or that it is Sanctified and the witnesses would come at the end of the day. Because at any rate, one must sastate tha Psalm for every sacrifice as will be explained in its place (see Tractate Tamid, Chapter 7, Mishnah 4. And the time of Minha is the time for the offering of the daily burnt offering of the eventide, and when they offered it, they do not offer after it anything as will be explained in the fifth [chapter] of [Tractate] Pesahim.
@@ -611,7 +611,7 @@ We have aready advanced our comments on this Halakha in the third chapter of [Tr
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:5:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:5:1)
 
 
-**סדר ברכות אומר אבות וגבורות וקדושת השם כו':**אמר השם בראש השנה [ויקרא כג] זכרון תרועה ובאה הקבלה זכרון אלו זכרונות תרועה אלו שופרות ועוד אמר [במדבר י] והיו לכם לזכרון לפני אלהיכם אני ה' אלהיכם ובאה הקבלה כי מה שהחזיר אלהיכם בנין אב כל מקום שנאמר זכרונות ושופרות יהיו מלכיות עמהן ומן הראוי להקדים המלכיות ואחריהן זכרונות ואחריהן שופרות כמו שאמר אמרו לפני מלכיות כדי שתמליכוני עליכם זכרונות כדי שיעלה זכרוניכם לפני לטובה ובמה בשופר והלכה כר' יהודה:
+**סדר ברכות אומר אבות וגבורות וקדושת השם כו':** אמר השם בראש השנה [ויקרא כג] זכרון תרועה ובאה הקבלה זכרון אלו זכרונות תרועה אלו שופרות ועוד אמר [במדבר י] והיו לכם לזכרון לפני אלהיכם אני ה' אלהיכם ובאה הקבלה כי מה שהחזיר אלהיכם בנין אב כל מקום שנאמר זכרונות ושופרות יהיו מלכיות עמהן ומן הראוי להקדים המלכיות ואחריהן זכרונות ואחריהן שופרות כמו שאמר אמרו לפני מלכיות כדי שתמליכוני עליכם זכרונות כדי שיעלה זכרוניכם לפני לטובה ובמה בשופר והלכה כר' יהודה:
 
 
 God stated concerening Rosh Hashanah (Leviticusd 23:24): “a sacred occasion commemorated with loud blasts,”/"זכרון תרועה" and it comes in the accepted tradition that [the word] “remembrance” is the Zikhronot [section of Musaf Amidah]. The [word] “Teruah” these are the Shofarot [section of the Musaf Amidah]. (see Tractate Rosh Hashanah 32a). And it is stated further (Numbers 10:10): “And they shall be a reminder of you before the LORD your God. I, the LORD, am your God.” It comes in the accedpted tradition that this fact that [the Biblical text] doubles “I, the LORD, am your God” is an analogy/Binyan Av. – that every place where it states Zikhronot and Shofarot, the Malkhyyot (Prayers for God’s sovereignty) will be with them. And it is from what is appropriate that the Malkhuyot prayers should come first, followed by the Zikhnorot and and after them, the Shofarot, as it is stated (Tractate Rosh Hashanah 16a): State before me the Malkhuyot prayers in order that you proclaim My sovereignty upon you, the Zikhronot, in order that that your rememberances will arise before Me for Good, and conclude with Shofar. And the Halkah is according to Rabbi Akiva.
@@ -625,7 +625,7 @@ God stated concerening Rosh Hashanah (Leviticusd 23:24): “a sacred occasion co
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:6:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:6:1)
 
 
-**אין פוחתין מעשרה מלכיות מעשרה זכרונות כו':****אין מזכירין זכרון מלכות דשופר של פורענות כו':**אלו העשרה ועשרה ר"ל בהם ג' פסוקים מן התורה ג' מן הכתובים שלשה מן הנביאים וא' מן התורה משלים בו ור' יוחנן בן נורי אומר אם אמר אחד מן התורה ואחד מן הכתובים ואחד מן הנביאים יצא. ושיעור מאמר ר' יוסי האמור בכאן כפי מה שנראה מדעתו כך הוא כשם שיצא ידי חובתו אם השלים בתורה כך אם השלים בנביא יצא.
+**אין פוחתין מעשרה מלכיות מעשרה זכרונות כו': אין מזכירין זכרון מלכות דשופר של פורענות כו':** אלו העשרה ועשרה ר"ל בהם ג' פסוקים מן התורה ג' מן הכתובים שלשה מן הנביאים וא' מן התורה משלים בו ור' יוחנן בן נורי אומר אם אמר אחד מן התורה ואחד מן הכתובים ואחד מן הנביאים יצא. ושיעור מאמר ר' יוסי האמור בכאן כפי מה שנראה מדעתו כך הוא כשם שיצא ידי חובתו אם השלים בתורה כך אם השלים בנביא יצא.
 
 
 The words [in the Mishnah]: "[מ]עשר [מלגכויות, מ]עשרה [זכרונות]" means to say, ten [Biblical] verses, three from the Torah, and three [verses] from the Writings (i.e., the third section of the Bible) and three [verses] from Prophets and one [verse] from the Torah completes it. But Rabbi Yohanan ben Nuri states that if one reitces one verse] from the Torah and one [ verse] from the Writings and on[] from the Prophets, he has fulfilled his religious obligation (see Tractate Rosh Hashanah 32a) and the subject of the words of Rabbi Yossi that are stated here because it is known that he is explaining this, that just as one fulfills one’s religious obligation if he completed [with a verse] in the Torah, so also if he completed [with a verse] in the Prophets, he has fulfilled his religious obligation (see Tractate Rosh Hashanah 32b).
@@ -650,7 +650,7 @@ The words [in the Mishnah]: "[מ]עשר [מלגכויות, מ]עשרה [זכרו
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:7:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:7:1)
 
 
-**העובר לפני התיבה בי"ט של ראש השנה כו':**לא התקינו זה אלא בעת צרה לפי שהיו שומרין לאותו שהיה מתפלל שחרית שלא יתקע בשופר וכשהיו משלימין התפלה היו השומרים הולכים לדרכם ולפיכך אותו שהיה עובר לפני התיבה להתפלל תפלת מוסף היה תוקע. ואמרו ובשעת ההלל לפי שלא היו קורין הלל לא בראש השנה ולא ביום הכפורים לפי שהם ימי עבודה והכנעה ופחד ומורא מהשם ויראה ממנו ומברח ומנוס אליו ותשובה ותחנונים ובקשה כפרה וסליחה ובכל אלו הענינים אינו הגון השחוק והשמחה:
+**העובר לפני התיבה בי"ט של ראש השנה כו':** לא התקינו זה אלא בעת צרה לפי שהיו שומרין לאותו שהיה מתפלל שחרית שלא יתקע בשופר וכשהיו משלימין התפלה היו השומרים הולכים לדרכם ולפיכך אותו שהיה עובר לפני התיבה להתפלל תפלת מוסף היה תוקע. ואמרו ובשעת ההלל לפי שלא היו קורין הלל לא בראש השנה ולא ביום הכפורים לפי שהם ימי עבודה והכנעה ופחד ומורא מהשם ויראה ממנו ומברח ומנוס אליו ותשובה ותחנונים ובקשה כפרה וסליחה ובכל אלו הענינים אינו הגון השחוק והשמחה:
 
 
 This was not enacted other than at a time of religious persecution. Because there were guards over the person leading the prayer service at Shaharit/the morning service that he should not sound the Shofar, and when the Amidah [of Shaharit] was completed, the guards leave, and therefore, the person who sounds the Shofar stans aftewards for the Musaf prayer, and it is stated [in the Mishnah]: "ובשעת ההלל" , since we don’t recite Hallel neither on Rosh Hashanah nor on Yom Kippur (see Tractate Rosh Hashanah 32b), because they are days of prayer and submission before God and fear of Him and test before him and repentance and supplication and the request for pardon, and it is not appropriate in these conditions to be happy and to rejoice.
@@ -664,7 +664,7 @@ This was not enacted other than at a time of religious persecution. Because ther
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:8:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:8:1)
 
 
-**שופר של ראש השנה אין מעבירין עליו את התחום כו':**כבר בארנו לך כי י"ט הוא עשה ולא תעשה כי אמרו שבתון מצות עשה ואמר כל מלאכה לא תעשו ושופר מצות עשה בלבד והעיקר אצלנו לא אתי עשה ודחי את לא תעשה ועשה.
+**שופר של ראש השנה אין מעבירין עליו את התחום כו':** כבר בארנו לך כי י"ט הוא עשה ולא תעשה כי אמרו שבתון מצות עשה ואמר כל מלאכה לא תעשו ושופר מצות עשה בלבד והעיקר אצלנו לא אתי עשה ודחי את לא תעשה ועשה.
 
 
 It has already been explained to you (i.e., Tractate Shabbat, Chaper 2, Mishnah 1 and Tractate Pesahim, Chapter 7, Mishnah 10) that the Festival day is a positive commandment and a negative commandhat you cut it with a ment, since this is stated [in the Torah] (Leviticus 23:32): “It shall be a sabbath of complete rest for you” which is a positive commandment, and it states [in the Torah] (Lecutive 23:31): “Do no work whatsoever”, is a negative commandment, but the Sounding of the Shofar is only a positive commandment. And the general principle among us is that a positiive commandment does not come and supersede a negative commandment and a positive commandment (see Tractate Rosh Hashanah 32b).
@@ -711,7 +711,7 @@ It has already been explained to you (i.e., Tractate Shabbat, Chaper 2, Mishnah 
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:9:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Rosh%20Hashanah/r/4:9:1)
 
 
-**סדר תקיעות שלש של שלש שלש כו':**העיקר אצלנו כי תקיעות של ר"ה ותקיעת יובל שוין וכל הכתוב בר"ה נתחייבנו כמותו ביובל וכל מה שכתוב בתקיעת יובל נתחייבנו כמותו בראש השנה וכאלו הכתובים בו כולם נכתבו בכל אחד משני הזמנים וזה למה שאמר השם [ויקרא כה] והעברת שופר תרועה בחדש השביעי וגו' ובאה הקבלה שיהיו כל תקיעות של חדש השביעי זה כזה והעיקר אצלנו כי כל תרועה יש תקיעה לפניה ולאחריה וכן באה הקבלה מניין שפשוטה לפניה תלמוד לומר והעברת שופר ומניין שפשוטה לאחריה תלמוד לומר [שם] תעבירו שופר ונשנית מלת תרועה בר"ה וביום הכפורים ג' פעמים והעברת שופר תרועה שבתון זכרון תרועה יום תרועה יהיה לכם ולפיכך תוקעין ג' תרועות ושתי תקיעות לכל תרועה כמו שנתננו העיקר ואלו הם הט' תקיעות שנתחייבנו בהם בר"ה וביום הכפורים.
+**סדר תקיעות שלש של שלש שלש כו':** העיקר אצלנו כי תקיעות של ר"ה ותקיעת יובל שוין וכל הכתוב בר"ה נתחייבנו כמותו ביובל וכל מה שכתוב בתקיעת יובל נתחייבנו כמותו בראש השנה וכאלו הכתובים בו כולם נכתבו בכל אחד משני הזמנים וזה למה שאמר השם [ויקרא כה] והעברת שופר תרועה בחדש השביעי וגו' ובאה הקבלה שיהיו כל תקיעות של חדש השביעי זה כזה והעיקר אצלנו כי כל תרועה יש תקיעה לפניה ולאחריה וכן באה הקבלה מניין שפשוטה לפניה תלמוד לומר והעברת שופר ומניין שפשוטה לאחריה תלמוד לומר [שם] תעבירו שופר ונשנית מלת תרועה בר"ה וביום הכפורים ג' פעמים והעברת שופר תרועה שבתון זכרון תרועה יום תרועה יהיה לכם ולפיכך תוקעין ג' תרועות ושתי תקיעות לכל תרועה כמו שנתננו העיקר ואלו הם הט' תקיעות שנתחייבנו בהם בר"ה וביום הכפורים.
 
 
 The general rule among us is that the Shofar blowing for Rosh Hashanah and the Shofar blowing for the Jubilee are equivalent,and everything that is stated regarding the Rosh Hashanah Shofar blowing is indeed an obligation also on the Jubille, and all that is said regarding the Shofar blowing on the Jubilee is also obligatory on Rosh Hashanah, and like these, all the Biblical verses that were stated for each one of the two days are together, and all of this is is the case because God said (Leviticus 25:9): “Then youshall sound the horn loud in he seventh month, [on the tenth day of the month -the Day of Atonement – you shall have the horn sounded throughout your land],” (see Tractate Rosh Hashanah 33b) and it comes in the received tradition that all of the of the Teruot of the [first day of the] Seventh Month are this like that (see Tractate Rosh Hashanah 34a). And another general principle among us is that each Teruah/tremolo has a Tekiah before it and and a Tekiah after it, and so they stated in the received tradition: From where that a simple sound precedes it? The inference teaches us (Leviticus 25:9): “”you shall have the horn sounded/תעבירו שופר” (see Tractate Rosh Hashanah 33b) and the word “Teruah” is multiplied/doubled on Rosh Hshanah and Yom Kippur three times, (Leviticus 25:9): “And you shall sound the Shofar loud in the seventh month,etc.” and (Leviticus 23:24): “you shall observe complete rest, a sxred occasion commemoratd with loud blasts,” (Numbers 29:1): “You shall observe it as a day when the horn is sounded,” behold these are the three Teruot/tremolo sounds , and the six Tekiot as as we have explained, they make the nine Tekiot that are obligatory on Rosh Hashanah and Yom Kippur [of the Jubilee year].

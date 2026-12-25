@@ -16136,7 +16136,7 @@ Version (En): Sefaria Community Translation (Segments: 6)
 [https://torahapp.org/share/book/Minchat%20Shai%20on%20Torah/s/Leviticus/r/24:3:1](https://torahapp.org/share/book/Minchat%20Shai%20on%20Torah/s/Leviticus/r/24:3:1)
 
 
-**מחוץ לפרכת.** **ל'** וחד לפרכת דריש תצוה ושם פירשתי מסורת ב' פ' מטעים בתורה:
+**מחוץ לפרכת. ל'** וחד לפרכת דריש תצוה ושם פירשתי מסורת ב' פ' מטעים בתורה:
 
 
 ###### Minchat Shai on Torah, Leviticus 24:5:1

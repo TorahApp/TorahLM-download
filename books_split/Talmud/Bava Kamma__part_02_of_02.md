@@ -352,7 +352,7 @@ The Gemara responds: One can **say** that **if we held in accordance with** the 
 **מַתְנִי׳** אֵין לוֹקְחִין מִן הָרוֹעִים – צֶמֶר וְחָלָב וּגְדָיִים, וְלֹא מִשּׁוֹמְרֵי פֵירוֹת – עֵצִים וּפֵירוֹת.
 
 
-**MISHNA:** **One may not purchase wool, milk, and kids from the shepherds** who tend the flocks of others, due to the concern that they have stolen these items from the owners of the flocks. **And** similarly, one may **not** purchase **wood and produce from produce watchmen.**
+**MISHNA: One may not purchase wool, milk, and kids from the shepherds** who tend the flocks of others, due to the concern that they have stolen these items from the owners of the flocks. **And** similarly, one may **not** purchase **wood and produce from produce watchmen.**
 
 
 ###### Bava Kamma 118b:15
@@ -374,7 +374,7 @@ The Gemara responds: One can **say** that **if we held in accordance with** the 
 **גְּמָ׳** תָּנוּ רַבָּנַן: אֵין לוֹקְחִין מִן הָרוֹעִים לֹא עִזִּים וְלֹא גְּדָיִים וְלֹא גִּיזִּין וְלֹא תְּלוּשִׁין שֶׁל צֶמֶר, אֲבָל לוֹקְחִין מֵהֶן תְּפוּרִין – מִפְּנֵי שֶׁהֵן שֶׁלָּהֶן. וְלוֹקְחִין מֵהֶן חָלָב וּגְבִינָה בַּמִּדְבָּר, וְלֹא בַּיִּשּׁוּב.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* (*Tosefta* 11:9): **One may purchase from shepherds neither goats, nor kids, nor fleeces, nor torn** pieces **of wool, but one may purchase sewn** garments **from them, because they are** presumed to be **theirs. And one may purchase milk and cheese from them in an unsettled area, but not in a settled area.**
+**GEMARA: The Sages taught** in a *baraita* (*Tosefta* 11:9): **One may purchase from shepherds neither goats, nor kids, nor fleeces, nor torn** pieces **of wool, but one may purchase sewn** garments **from them, because they are** presumed to be **theirs. And one may purchase milk and cheese from them in an unsettled area, but not in a settled area.**
 
 
 ###### Bava Kamma 118b:17
@@ -707,7 +707,7 @@ The Gemara relates: When **Ravina arrived at Bei Meḥoza, the women of Bei Me�
 **מַתְנִי׳** מוֹכִין שֶׁהַכּוֹבֵס מוֹצִיא – הֲרֵי אֵלּוּ שֶׁלּוֹ, וְהַסּוֹרֵק מוֹצִיא – הֲרֵי אֵלּוּ שֶׁל בַּעַל הַבַּיִת. כּוֹבֵס נוֹטֵל שְׁלֹשָׁה חוּטִין – וְהֵן שֶׁלּוֹ, יָתֵר מִכֵּן – הֲרֵי אֵלּוּ שֶׁל בַּעַל הַבַּיִת. אִם הָיָה שָׁחוֹר עַל גַּבֵּי הַלָּבָן – נוֹטֵל אֶת הַכֹּל וְהֵן שֶׁלּוֹ.
 
 
-**MISHNA:** **Strands** of wool **that the launderer removes** from the garment **belong to him,** as it can be assumed that the customer is uninterested in them, **but** strands that **the carder,** i.e., one who prepares wool for use as a textile, **removes belong to the customer,** as it is assumed that the customer would want them, since the carder often removes a significant number of strands. **A launderer takes three threads** that were inserted at the edge of a garment, **and they are his,** but with regard to **more** threads **than this, these** additional threads **belong to the customer. If** these **were black** threads **on a white** garment, **he takes all of them and they are his.** As the removal of the threads improves the appearance of the garment, the customer does not want them.
+**MISHNA: Strands** of wool **that the launderer removes** from the garment **belong to him,** as it can be assumed that the customer is uninterested in them, **but** strands that **the carder,** i.e., one who prepares wool for use as a textile, **removes belong to the customer,** as it is assumed that the customer would want them, since the carder often removes a significant number of strands. **A launderer takes three threads** that were inserted at the edge of a garment, **and they are his,** but with regard to **more** threads **than this, these** additional threads **belong to the customer. If** these **were black** threads **on a white** garment, **he takes all of them and they are his.** As the removal of the threads improves the appearance of the garment, the customer does not want them.
 
 
 ###### Bava Kamma 119a:23
@@ -729,7 +729,7 @@ In the case of **a tailor who left** enough **thread** attached to the cloth tha
 **גְּמָ׳** תָּנוּ רַבָּנַן: לוֹקְחִין מוֹכִין מִן הַכּוֹבֵס, מִפְּנֵי שֶׁהֵן שֶׁלּוֹ. הַכּוֹבֵס נוֹטֵל שְׁנֵי חוּטִין הָעֶלְיוֹנִים – וְהֵן שֶׁלּוֹ.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* (*Tosefta* 11:13): **One may purchase strands** of wool **from a launderer, because they are** assumed to be **his. A launderer may take the two upper threads** of a garment, **and they are his.**
+**GEMARA: The Sages taught** in a *baraita* (*Tosefta* 11:13): **One may purchase strands** of wool **from a launderer, because they are** assumed to be **his. A launderer may take the two upper threads** of a garment, **and they are his.**
 
 
 

@@ -512,7 +512,7 @@ Version (He): Vilna Edition (Segments: 103, License: unknown)
 [https://torahapp.org/share/book/Haggahot%20Ya%27avetz%20on%20Yoma/r/39b:2](https://torahapp.org/share/book/Haggahot%20Ya%27avetz%20on%20Yoma/r/39b:2)
 
 
-**תוס' ישנים ד"ה עשר. של ד' אותיות היה כו'.**נ"ב שבמקדש היו מזכירין את השם ככתבו כדתנן בפא"נ (סוטה דף לז ע"ב):
+**תוס' ישנים ד"ה עשר. של ד' אותיות היה כו'.** נ"ב שבמקדש היו מזכירין את השם ככתבו כדתנן בפא"נ (סוטה דף לז ע"ב):
 
 
 

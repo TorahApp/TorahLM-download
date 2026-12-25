@@ -4676,7 +4676,7 @@ When it rested, he would say: “Come to rest, Adonoy, [**dwell in Your glory**]
 [https://torahapp.org/share/book/Onkelos%20Numbers/r/11:1](https://torahapp.org/share/book/Onkelos%20Numbers/r/11:1)
 
 
-וַהֲוָה עַמָּא כַּד מִסְתַּקְפִין בִּישׁ **קֳדָם** יְיָ וּשְׁמִיעַ**קֳדָם יְיָ** וּתְקֵף רָגְזֵיהּ וּדְלֵקַת בְּהוֹן אֶשָּׁתָא מִן **קֳדָם** יְיָ וְשֵׁצִיאַת בִּסְיָפֵי מַשְׁרִיתָא:
+וַהֲוָה עַמָּא כַּד מִסְתַּקְפִין בִּישׁ **קֳדָם** יְיָ וּשְׁמִיעַ **קֳדָם יְיָ** וּתְקֵף רָגְזֵיהּ וּדְלֵקַת בְּהוֹן אֶשָּׁתָא מִן **קֳדָם** יְיָ וְשֵׁצִיאַת בִּסְיָפֵי מַשְׁרִיתָא:
 
 
 The people were like complainers; [it was] wicked in the ears of [**before**] Adonoy. Adonoy heard [**before Hashem it was revealed**] and His Anger flared and the fire of [**from before**] Adonoy burned among them and consumed [some] of the outcasts of the camp.
@@ -11209,7 +11209,7 @@ and one tenth [of an *eiphah*] for each of the seven lambs.
 [https://torahapp.org/share/book/Onkelos%20Numbers/r/29:6](https://torahapp.org/share/book/Onkelos%20Numbers/r/29:6)
 
 
-בַּר מֵעֲלַת יַרְחָא וּמִנְחָתַהּ וַעֲלַת תְּדִירָא וּמִנְחָתַהּ וְנִסְכֵּיהוֹן **כִּדְחָזֵי לְהוֹן** **לְאִתְקַבָּלָא בְרַעֲוָא** קֻרְבָּנָא **קֳדָם** יְיָ:
+בַּר מֵעֲלַת יַרְחָא וּמִנְחָתַהּ וַעֲלַת תְּדִירָא וּמִנְחָתַהּ וְנִסְכֵּיהוֹן **כִּדְחָזֵי לְהוֹן לְאִתְקַבָּלָא בְרַעֲוָא** קֻרְבָּנָא **קֳדָם** יְיָ:
 
 
 Aside from the [Rosh] Chodesh burnt-offering and its meal-offering, and the constant (daily) burnt-offering and its required meal-offering and libations [**appropriate for them**], for a pleasing aroma [**accepted willingly**], a fire-offering to [**before**] Adonoy.

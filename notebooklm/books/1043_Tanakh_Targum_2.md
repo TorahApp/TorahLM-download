@@ -2945,7 +2945,7 @@ On the second day, Nethanel bar Zuar, chief of the house of the fathers of the t
 קָרֵיב יַת קוּרְבָּנֵיהּ בָּתַר יְהוּדָה עַל פּוּם קוּדְשָׁא פַיְילֵי דִכְסַף חֲדָא גִילְדָא סְמִיךְ מְאָה וּתְלָתִין סִלְעִין בְּסִלְעֵי בֵּית קוּדְשָׁה הֲוָה מַתְקְלֵיה מַזִירְקָא חֲדָא דִכְסֵף דְגִילְדָא קַלִיש שׁוּבְעִין סִלְעִין בְּסִלְעֵי בֵּית קוּדְשָׁה תְּרֵין מָנַיָא הָאִילֵן קְרֵיב יַתְהוֹן מַלְיָין סְמִידָא מִן אַפְרָשוּתָא פְּתִיכָא בִּמְשַׁח זֵיתָא לְמִנְחָתָא
 
 
-He brought his oblation after Jehudah by commandment of the Holy: one silver dish thickly embossed, one hundred and thirty shekels, c., as the first.
+He brought his oblation after Jehudah by commandment of the Holy: one silver dish thickly embossed, one hundred and thirty shekels, &c., as the first.
 
 
 ###### Targum Jonathan on Numbers 7:20
@@ -8754,7 +8754,7 @@ for honouring I will honour thee greatly, and whatever thou biddest me I will do
 וְאָתֵיב בִּלְעָם וַאֲמַר לְעַבְדֵי בָלָק אִין יִתֵּן לִי בָּלָק מְלֵי בֵיתֵיהּ קוּרְטוּר דִילֵיהּ כְּסַף וּדְהַב לֵית לִי רְשׁוּ לְמֶעֱבַר עַל גְזֵירַת מֵימְרָא דַיְיָ אֱלָהָי לְמֶעֱבַד מִילְתָא זְעֵירְתָּא אוֹ רַבְּתָא
 
 
-And Bileam answered the servants of Balak, and said, If Balak would give me out of his treasury a house full of silver and gold, I have no power to transgress the decree gzyrt of the Word mymr' of the Lord my God, to fabricate a word mlt' either small or great.
+And Bileam answered the servants of Balak, and said, If Balak would give me out of his treasury a house full of silver and gold, I have no power to transgress the decree (gzyrt) of the Word (mymr') of the Lord my God, to fabricate a word (mlt') either small or great.
 
 
 ###### Targum Jonathan on Numbers 22:19
@@ -8765,7 +8765,7 @@ And Bileam answered the servants of Balak, and said, If Balak would give me out 
 וּכְדוּן אַסְחָרוּ בְּבָעוּ הָכָא אוּף אַתּוּן בְּלֵילְיָא וְאִינְדַע מַה יוֹסִיף מֵימְרָא דַיְיָ לְמַלָלָא עִמִי
 
 
-But I entreat you to remain here this night also, that I may know what the Word mymr' of the Lord may yet speak with me.
+But I entreat you to remain here this night also, that I may know what the Word (mymr') of the Lord may yet speak with me.
 
 
 ###### Targum Jonathan on Numbers 22:20
@@ -8776,7 +8776,7 @@ But I entreat you to remain here this night also, that I may know what the Word 
 וְאָתָא מֵימַר מִן קֳדָם יְיָ לְבִלְעָם בְּלֵילְיָא וַאֲמַר לֵיהּ אִין לְמִקְרֵי לָךְ אָתוּ גוּבְרַיָא קוּם טַיֵיל עִמְהוֹן וּלְחוֹד פִּתְגָמָא דַאֲמַלֵיל עִמָךְ יָתֵיהּ תַּעֲבֵיד
 
 
-And the Word mymr' came from before the Lord unto Bileam in the night, and said to him, If these men come to call thee, arise, go with them; only, the word ptgm' that I will speak with thee, that shalt thou do.
+And the Word (mymr') came from before the Lord unto Bileam in the night, and said to him, If these men come to call thee, arise, go with them; only, the word (ptgm') that I will speak with thee, that shalt thou do.
 
 
 ###### Targum Jonathan on Numbers 22:21
@@ -10595,7 +10595,7 @@ Why should the name of our father be taken away from among his family because he
 דֵין חַד מִן אַרְבָּעָה דִינִין דִי עָלוּ קֳדָם משֶׁה נְבִיָא וּסְכַם יַתְהוֹן עַל דַעְתָּא דִלְעֵיל מִנְהוֹן דִינֵי מָמוֹנָא וּמִנְהוֹן דִינֵי נַפְשָׁתָא בְּדִינֵי מָמוֹנָא הֲוָה משֶׁה זָרִיז וּבְדִינֵי נַפְשָׁתָא הֲוָה משֶׁה מָתוּן וּבְאִלֵין וּבְאִלֵין אָמַר משֶׁה לָא שְׁמָעִית מִן בִּגְלַל לְמַלְפָא רֵישֵׁי סַנְהֶדְרֵי דְיִשְרָאֵל דַעֲתִידִין לְמֵיקוּם מִן בַּתְרֵיהּ דִי הֲווֹן זְרִיזִין לְדִינֵי מָמוֹנָא וּמְתוּנִין לְדִינֵי נַפְשָׁתָא וְלָא יְבַהֲתוּן לִמְשַׁיְילָא דִינָא דְמִתְקַשֵׁי לְהוֹן אֲרוּם משֶׁה דַהֲוָה רַבְּהוֹן דְיִשְרָאֵל צָרִיךְ דְיֵימַר לָא שְׁמָעִית בְּגִין כֵּן קְרַב משֶׁה יַת דִינְהֵין קֳדָם יְיָ
 
 
-This is one of the four cases of judgment brought before Mosheh the prophet, and which he resolved in the manner above said. Of them some were judgments, c. And Mosheh brought their cause before the Lord.
+This is one of the four cases of judgment brought before Mosheh the prophet, and which he resolved in the manner above said. Of them some were judgments, &c. And Mosheh brought their cause before the Lord.
 
 
 ###### Targum Jonathan on Numbers 27:6

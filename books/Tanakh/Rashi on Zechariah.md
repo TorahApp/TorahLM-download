@@ -545,7 +545,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **יִגְעַר ה׳ בְּךָ הַשָּׂטָן.** יִגְעַר הַקָּדוֹשׁ בָּרוּךְ הוּא בְּךָ אַתָּה הַשָּׂטָן, וְחוֹזֵר וְאוֹמֵר **וְיִגְעַר ה׳ בְּךָ** הוּא **הַבֹּחֵר בִּירוּשָׁלִָם**, שֶׁלֹּא תִּכָּנֵס לְפָנָיו לְקַטְרֵג עַל הַצַּדִּיק הַזֶּה. הֲלֹא רָאוּי הוּא וְזָכָה לְכָךְ שֶׁהֻצַּל **מֵאֵשׁ** הַשְּׂרֵפָה:
 
 
-**The Lord shall rebuke you, O Satan** The Holy One, blessed be He, shall rebuke you, O you Satan (and then he repeated and said: The Lord shall rebuke you, He who chose Jerusalem *Moharaz Margolioth*); and He Who rebukes you is the One Who chose Jerusalem, that you shall not enter before Him to accuse this righteous man. Is he not fit, and has he not merited this? For he was saved from the consuming fire.
+**The Lord shall rebuke you, O Satan** The Holy One, blessed be He, shall rebuke you, O you Satan (and then he repeated and said: The Lord shall rebuke you, He who chose Jerusalem *Moharaz Margolioth* ); and He Who rebukes you is the One Who chose Jerusalem, that you shall not enter before Him to accuse this righteous man. Is he not fit, and has he not merited this? For he was saved from the consuming fire.
 
 
 ###### Rashi on Zechariah 3:2:2

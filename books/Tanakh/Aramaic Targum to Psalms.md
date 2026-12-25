@@ -1256,7 +1256,7 @@ The peoples have sunk in the pit that they made; in the very net they concealed,
 גְלֵי קֳדָם יְיָ דִין דַעֲבַד בְּעוֹבָדֵי אַיְדוֹי אִתְּקַל רַשִׁיעָא יְרַנְנוּן צַדִיקַיָא לְעָלְמִין:
 
 
-Manifest before the LORD is the judgement he executed: through the works of his hands,³³ or he executed on the works of his hands.*the righteous will rejoice* forever.
+Manifest before the LORD is the judgement he executed: through the works of his hands,³³ or he executed on the works of his hands. *the righteous will rejoice* forever.
 
 footnotes:
 ³³ aaaaa
@@ -2708,7 +2708,7 @@ footnotes:
 אֲרוּם נִסָא וּפוּרְקָנָא דְתַעְבֵּיד לִמְשִׁיחָךְ וּלְשִׁיוּרֵי עַמָךְ דְיִשְׁתָּאֲרוּן יוֹדוּן כָּל עַמְמַיָא אוּמַיָא וְלִשָׁנַיָא וְיֵימְרוּן לֵית אֱלָהָא אֶלָא יְיָ אֲרוּם לֵית בַּר מִנָךְ וְעַמֵךְ יֵימְרוּן לֵית דְתַקִיף אֶלָא אֱלָהָנָא:
 
 
-*For because of the miracle and deliverance that you will perform for your Messiah, and for the remnants of your people who will remain, all the Gentiles, nations, and tongues will confess and say,*There is no God but the LORD, *for there is none besides you; and your people⁹⁶ will say,* There is none *mighty* except our God.
+*For because of the miracle and deliverance that you will perform for your Messiah, and for the remnants of your people who will remain, all the Gentiles, nations, and tongues will confess and say,* There is no God but the LORD, *for there is none besides you; and your people⁹⁶ will say,* There is none *mighty* except our God.
 
 footnotes:
 ⁹⁶ + the house of Israel
@@ -9383,7 +9383,7 @@ Praise before **God**, praise **His** glorious **Name, commend He who sits** upo
 אֱלָהָא כַּד נְפַקְתָּא בְעַמוּדָא דַעֲנָנָא וּבְעַמוּדָא דְאֶשְׁתָּא קֳדָם עַמָךְ כַּד טְיַלְתָּא בְּמַדְבְּרָא דִישִׁימוֹן לְעַלְמִין כַּד יְהַבְתָּא אוֹרַיְתָא לְעַמָךְ:
 
 
-**God, when You went out** in a pillar of smoke and a pillar of fire **before Your people, when You stepped in the**wilderness**wasteland forever,** when You gave Torah to Your people,
+**God, when You went out** in a pillar of smoke and a pillar of fire **before Your people, when You stepped in the** wilderness **wasteland forever,** when You gave Torah to Your people,
 
 
 ###### Aramaic Targum to Psalms 68:9
@@ -9505,7 +9505,7 @@ Said God: **Why are you leaping, mountains?** It is not My will to give the Tora
 אַרְתִּיכִין דֶאֱלָהָא תְּרֵין רִבְבָן דְנוּר דְלִיק תְּרֵין אַלְפִין דְאַנְגְלַיָא מַדְבְּרִין לְהוֹן שְׁכִנְתָּא דַייָ שְׁרָת עֲלֵיהוֹן עַל טוּרָא דְסִינָי בִּקְדוּשָׁה:
 
 
-**The chariot**s **of God**are**double myriads** of burning fire, **two thousand** angels leading them, the presence of **the LORD** dwells **upon them** upon Mount **Sinai in holiness.**
+**The chariot**s **of God** are **double myriads** of burning fire, **two thousand** angels leading them, the presence of **the LORD** dwells **upon them** upon Mount **Sinai in holiness.**
 
 
 ###### Aramaic Targum to Psalms 68:19
@@ -9549,7 +9549,7 @@ Said God: **Why are you leaping, mountains?** It is not My will to give the Tora
 בְּרַם אֱלָהָא יִתְּבַר רֵישׁ בַּעֲלֵי דְבָבוֹי יְנַתֵּר שְׂעַר גְבַר דִי מִתְהַלֵךְ בְּחוֹבוֹ:
 
 
-**But God will shatter the heads of His enemies,**making **the hair** fall out from the man who **walks about in his guilt.**
+**But God will shatter the heads of His enemies,** making **the hair** fall out from the man who **walks about in his guilt.**
 
 
 ###### Aramaic Targum to Psalms 68:23
@@ -9574,7 +9574,7 @@ footnotes:
 מִן בִּגְלַל דְיֶחֱמוּן פּוּרְעֲנוּת רַשִׁיעָא יִטְמְשׁוּן רַגְלֵיהוֹן בְּדַם קַטִילִין לִישָׁן חֵיוָת בָּרָא מִן תַּרְבֵּיהוֹן יִדְהֲנוּן מִן בַּעֲלֵי דְבָבָא מִנְהוֹן יִסְבְּעוּן:
 
 
-**So that** they will see the punishment of the wicked, **dipping** their **feet in the blood**of the slain; **the tongue of** the wild beast will become fat off the fat of **their enemies, some of them** sated.
+**So that** they will see the punishment of the wicked, **dipping** their **feet in the blood** of the slain; **the tongue of** the wild beast will become fat off the fat of **their enemies, some of them** sated.
 
 
 ###### Aramaic Targum to Psalms 68:25
@@ -9585,7 +9585,7 @@ footnotes:
 חֲמוֹן בֵּית יִשְׂרָאֵל הֲלִיכוֹת שְׁכִינְתָּךְ עַל יַמָא אֱלָהָא אָמְרִין הֲלִיכָת אֱלָהָא מְלַךְ כָּל עַלְמָא בִקְדוּשָׁא:
 
 
-The house of Israel **saw the paths** of Your presence by the sea, **God**, saying, **"The paths of God, sovereign**over all the earth**in holiness!"**
+The house of Israel **saw the paths** of Your presence by the sea, **God**, saying, **"The paths of God, sovereign** over all the earth **in holiness!"**
 
 
 ###### Aramaic Targum to Psalms 68:26
@@ -9676,7 +9676,7 @@ footnotes:
 מַלְכְּוָת אַרְעָא שַׁבַּחוּ קֳדָם יְיָ שַׁבַּחוּ יְיָ לְעָלְמִין:
 
 
-**Kingdoms of the earth,**praise before the LORD; praise **the LORD forever.**
+**Kingdoms of the earth,** praise before the LORD; praise **the LORD forever.**
 
 
 ###### Aramaic Targum to Psalms 68:34
@@ -9709,7 +9709,7 @@ footnotes:
 דְחִיל אֱלָהָא מִן בֵּית מַקְדְשָׁךְ תַּקִיפָא דְיִשְׂרָאֵל הוּא יְהַב עוּשְׁנָא וְתוּקְפָא לְעַמֵיהּ בְּרִיךְ אֱלָהָא:
 
 
-**Awesome is God from Your sanctuary**-house, mighty one **of Israel; He gives strength and migty to**His **people; bless God!**
+**Awesome is God from Your sanctuary**-house, mighty one **of Israel; He gives strength and migty to** His **people; bless God!**
 
 
 
@@ -13446,7 +13446,7 @@ Not to mention Sennacherib king of Assyria, who partnered with them to be help t
 כַּד אִתְגְלֵי קֳדָמָךְ דְעַמָךְ עֲתִידִין לְמֵחוֹב אַתְקֵנְתָּא תְּתוּבָא עַד דְלָא טוּרַיָא אִתְנַטַלוּ וְאִתְבְּרִיאַת אַרְעָא וְיָתְבֵי תֵבֵל מִן עַלְמָא הָדֵין עַד עַלְמָא דְאָתֵי אַתְּ הוּא אֱלָהָא:
 
 
-When it was manifest in your presence that your people were going to sin, you established repentance; **before ever the mountains were** lifted up **and the earth and the world**’s inhabitants **created, and from**this**age to the age**to come,**you are God.**
+When it was manifest in your presence that your people were going to sin, you established repentance; **before ever the mountains were** lifted up **and the earth and the world**’s inhabitants **created, and from** this **age to the age** to come, **you are God.**
 
 
 ###### Aramaic Targum to Psalms 90:3
@@ -13457,7 +13457,7 @@ When it was manifest in your presence that your people were going to sin, you es
 תְּתֵיב בַּר נַשׁ עַל חוֹבֵיהּ עַד מוֹתָא וַאֲמַרֵת תּוּבוּ בְנֵי נָשָׁא:
 
 
-**You will return a son of man to**death because of his sin; **and**[yet]**you have said, “Repent, O sons of men.”**
+**You will return a son of man to** death because of his sin; **and** [yet] **you have said, “Repent, O sons of men.”**
 
 
 ###### Aramaic Targum to Psalms 90:4
@@ -13468,7 +13468,7 @@ When it was manifest in your presence that your people were going to sin, you es
 אֲרוּם אֲלַף שְׁנִין בְּעֵינָךְ מִתְחַשְׁבִין קֳדָמָךְ הֵיךְ יוֹמָא דְאִתְמָלֵי אֲרוּם יֶעְבַּר וְהֵיךְ מַטְרַת לֵילְיָא:
 
 
-**For a thousand years in your eyes**are considered in your presence**like a yesterday, for it will pass; and**like**a watch in the night.**
+**For a thousand years in your eyes** are considered in your presence **like a yesterday, for it will pass; and** like **a watch in the night.**
 
 
 ###### Aramaic Targum to Psalms 90:5
@@ -13479,7 +13479,7 @@ When it was manifest in your presence that your people were going to sin, you es
 וְאִין לָא תָיְבִין תֵּיתֵי עֲלֵיהוֹן מוֹתָא הֵיךְ דְמָכִין יְהוֹן וּלְעָלְמָא דְאָתִי הֵיךְ עִסְבָּא דְמִתְפָּרְכָא יִתְחַלְפוּן:
 
 
-And if they do not repent, death will come upon them, **they will be** as those who are **sleeping;** and in the age to come, **they will disappear like**crumbling **grass.**
+And if they do not repent, death will come upon them, **they will be** as those who are **sleeping;** and in the age to come, **they will disappear like** crumbling **grass.**
 
 
 ###### Aramaic Targum to Psalms 90:6
@@ -13490,7 +13490,7 @@ And if they do not repent, death will come upon them, **they will be** as those 
 דַמְיָן עוֹבָדֵיהוֹן הֵיךְ עִסְבָּא דִי בְצַפְרָא יְנִיץ וְיַסְגֵי לְרַמְשָׁא מִתְמוֹלֵל וּמִתְיַבֵּשׁ מִן חוּרְבָּא:
 
 
-Their deeds are like grass that**in the morning will spring up and** multiply; **in the evening it fades and dries up** from the heat.
+Their deeds are like grass that **in the morning will spring up and** multiply; **in the evening it fades and dries up** from the heat.
 
 
 ###### Aramaic Targum to Psalms 90:7
@@ -13501,7 +13501,7 @@ Their deeds are like grass that**in the morning will spring up and** multiply; *
 אֲרוּם אִשְׁתֵּיצָנָא מִן תּוּקְפָךְ וּמִן רוּגְזָךְ אִתְבַּהֵלְנָא:
 
 
-**For we have been destroyed by your**harshness,**and by your anger¹ we have been terrified.**
+**For we have been destroyed by your** harshness, **and by your anger¹ we have been terrified.**
 
 footnotes:
 ¹ alternate Targum: rage
@@ -13515,7 +13515,7 @@ footnotes:
 שַׁוִיתָא חוֹבָנָא לְקִבְלָךְ עַוְיַת טַלְיוּתָנָא קָבֵל נְהוֹר אַפָּךְ:
 
 
-**You have set our sins in front of you,**the iniquities of**our youth**before **the light of your face.**
+**You have set our sins in front of you,**the iniquities of **our youth** before **the light of your face.**
 
 
 ###### Aramaic Targum to Psalms 90:9
@@ -13526,7 +13526,7 @@ footnotes:
 אֲרוּם כָּל יוֹמָנָא אִתְפְּנִיאוּ קֳדָמָךְ בְּרוּגְזָךְ שֵׁצֵינָא יוֹמֵי חַיָנָא הֵיךְ הֲבֵל פּוּמָא דְסִתְוָא:
 
 
-**For all our days**have been removed from your presence **in your anger; we have completed**the days of our lives **like** a vapor of the mouth in winter.
+**For all our days** have been removed from your presence **in your anger; we have completed** the days of our lives **like** a vapor of the mouth in winter.
 
 
 ###### Aramaic Targum to Psalms 90:10
@@ -13537,7 +13537,7 @@ footnotes:
 יוֹמֵי שְׁנוֹתָנָא בְּעָלְמָא הָדֵין שׁוּבְעִין שְׁנִין מִתְאַלְמִין וְאִין בִּגְבוּרְתָּא תַּמְנָן שְׁנִין וְסוּגְעֵיהוֹן לֵיאוּת וּשְׁקַר לְחַיָבַיָא אֲרוּם עֲדוּ בְּסַרְהוֹבְיָא וְטָיְסִין לְצַפְרָא:
 
 
-**The days of our years** in this age**are seventy years,**quickly passing;²**and if** [one is]**in strength, eighty years; but most of them are toil and deceit** for the guilty,**for they pass in haste and fly away** to the morning.³
+**The days of our years** in this age **are seventy years,** quickly passing;² **and if** [one is] **in strength, eighty years; but most of them are toil and deceit** for the guilty, **for they pass in haste and fly away** to the morning.³
 
 footnotes:
 ² Translation uncertain.
@@ -13552,7 +13552,7 @@ footnotes:
 מַן הוּא דְיָדַע לְאַתְבָא עוּשְׁנָא דְתוּקְפָךְ אֱלָהֵין צַדִיקַיָא דְדָחֲלִין מִנָךְ מְשַׁדְכִין רוּגְזָךְ:
 
 
-**Who is he who knows**how to turn back **the force of your harshness?**– except the righteous, **who fear you,**appease **your anger.**
+**Who is he who knows** how to turn back **the force of your harshness?** – except the righteous, **who fear you,** appease **your anger.**
 
 
 ###### Aramaic Targum to Psalms 90:12
@@ -13563,7 +13563,7 @@ footnotes:
 לְמִמְנֵי יוֹמָנָא כֵּן יִתְכַּוֵן לְהוֹדַע בְּרַם נְבִיָא דְלִבֵּיהּ מַבַּע חוּכְמָתָא:
 
 
-Who **is right to teach us to number our days,**except **the prophet, whose heart**pours forth **wisdom?**
+Who **is right to teach us to number our days,** except **the prophet, whose heart** pours forth **wisdom?**
 
 
 ###### Aramaic Targum to Psalms 90:13
@@ -13574,7 +13574,7 @@ Who **is right to teach us to number our days,**except **the prophet, whose hear
 תּוּב יְיָ עַד אֵימָתַי תְסַגְפִנָנָא וְתוּב מִן בִּישְׁתָּא דִי מַלֵלְתָּא לְמֶעְבַּד לְעַבְדָךְ:
 
 
-**Turn, O LORD – how long**will you afflict us? – **and**turn from the harm that you commanded to do **to your servants.⁴**
+**Turn, O LORD – how long** will you afflict us? – **and** turn from the harm that you commanded to do **to your servants.⁴**
 
 footnotes:
 ⁴ alternate Targum: people.
@@ -13588,7 +13588,7 @@ footnotes:
 שַׂבַּע יָתָנָא לְעַלְמָא דִמְתִיל לְצַפְרָא טוּבָךְ וּנְרַנֵן וְנֶחְדֵי בְּכוּלְהוֹן יוֹמָנָא:
 
 
-**Satisfy us with your goodness in** the age that is likened to a**morning, and we will rejoice and be glad in all our days.**
+**Satisfy us with your goodness in** the age that is likened to a **morning, and we will rejoice and be glad in all our days.**
 
 
 ###### Aramaic Targum to Psalms 90:15
@@ -13599,7 +13599,7 @@ footnotes:
 שַׂמַח יָתָנָא הֵיךְ יוֹמִין דְסַגִפְתָּנָא הֵיךְ שְׁנַיָא דַחֲמֵינָא בִּישְׁתָּא:
 
 
-**Gladden us like the days that you afflicted us,**like**the years that we saw harm.**
+**Gladden us like the days that you afflicted us,** like **the years that we saw harm.**
 
 
 ###### Aramaic Targum to Psalms 90:16
@@ -13610,7 +13610,7 @@ footnotes:
 יִתְחֲמֵי לְעַבְדָךְ עוֹבָדֵי נִסָךְ וְשִׁבְהוֹרָךְ עַל בְּנֵיהוֹן:
 
 
-**Let the works**of your miracles**appear to your servants, and let your splendor be upon their sons.**
+**Let the works** of your miracles **appear to your servants, and let your splendor be upon their sons.**
 
 
 ###### Aramaic Targum to Psalms 90:17
@@ -13621,7 +13621,7 @@ footnotes:
 וִיהֵי בְסִימוּתָא דְגַן עֵדֶן מִן קֳדָם יְיָ עֲלָנָא וְעוֹבָדֵי יְדֵינָא מִנֵיהּ יִתַּקְנוּן:
 
 
-**And may the pleasantness**of the Garden of Eden **be upon us**from the presence **of the LORD our God, and the works of our hands will be established by him.⁵**
+**And may the pleasantness** of the Garden of Eden **be upon us** from the presence **of the LORD our God, and the works of our hands will be established by him.⁵**
 
 footnotes:
 ⁵ some manuscripts conclude: and may the works of our hands flourish; he has firmly set the words of Torah upon us.
@@ -13638,7 +13638,7 @@ footnotes:
 דְאַשְׁרֵי שְׁכִנְתֵּיהּ בְּרָזָא עִלָאָה בִּטְלַל עֲנָנֵי יְקָרָא דְשַׁדַי יְבִית:
 
 
-**He who** makes his presence abide**in secret is the Most High; he will lodge in the shadow of** the clouds of the glory of**Shaddai.**
+**He who** makes his presence abide **in secret is the Most High; he will lodge in the shadow of** the clouds of the glory of **Shaddai.**
 
 
 ###### Aramaic Targum to Psalms 91:2
@@ -13649,7 +13649,7 @@ footnotes:
 אֲמַר דָוִד אֵימַר לַיְיָ רוּחְצָנִי וּכְרַךְ תּוּקְפִי אֱלָהִי אָכְלֵי בְּמֵימְרֵיהּ:
 
 
-David said: **“I will say to the LORD, ‘My confidence and my** strong**fortress’; my God, I will trust in****his word.”**
+David said: **“I will say to the LORD, ‘My confidence and my** strong **fortress’; my God, I will trust in his word.”**
 
 
 ###### Aramaic Targum to Psalms 91:3
@@ -13660,7 +13660,7 @@ David said: **“I will say to the LORD, ‘My confidence and my** strong**fortr
 אֲרוּם הוּא יִפְצִנָךְ שְׁלֹמֹה בְּרִי מִפַּחָא וְתִקְלָא מִמוֹתָא וְאִתְרְגוּשְׁתָּא:
 
 
-**For he will deliver you,** Solomon my son,**from the snare** and**the obstacle, from death**and**confusion.**
+**For he will deliver you,** Solomon my son,**from the snare** and **the obstacle, from death** and **confusion.**
 
 
 ###### Aramaic Targum to Psalms 91:4
@@ -13671,7 +13671,7 @@ David said: **“I will say to the LORD, ‘My confidence and my** strong**fortr
 בִּטְלַל שְׁכִנְתֵּיהּ יַטְלַל עֲלָךְ וּתְחוֹת טְלַל יְקָרֵיהּ תִּתְרְחֵץ תְּרִיסָא וַעֲגִילָא הֵימְנוּתֵיהּ:
 
 
-**With** the shelter of his presence**he will shelter you, and you will be confident** under the shelter of his glory; **his faithfulness is a shield and buckler.**
+**With** the shelter of his presence **he will shelter you, and you will be confident** under the shelter of his glory; **his faithfulness is a shield and buckler.**
 
 
 ###### Aramaic Targum to Psalms 91:5
@@ -13682,7 +13682,7 @@ David said: **“I will say to the LORD, ‘My confidence and my** strong**fortr
 לָא תִדְחַל מִן דְלוּחָא דְמַזִיקֵי דְאָזְלִין בְּלֵילְיָא מִן גִרְרָא דְמַלְאָךְ מוֹתָא דְשָׁדֵי בִימָמָא:
 
 
-**Be not afraid of the terror of** demons who walk at**night, of the arrow** of the angel of death that he looses**during the day;**
+**Be not afraid of the terror of** demons who walk at **night, of the arrow** of the angel of death that he looses **during the day;**
 
 
 ###### Aramaic Targum to Psalms 91:6
@@ -13693,7 +13693,7 @@ David said: **“I will say to the LORD, ‘My confidence and my** strong**fortr
 מִן מוּתָא דִי בְקִבְלָא מְהַלֵךְ מִסִיעַת שֵׁידִין דִמְחַבְּלִין בְּטִיהֲרָא:
 
 
-**Of the** death**that walks in darkness, of** the band of demons**that attacks at noon.**
+**Of the** death **that walks in darkness, of** the band of demons **that attacks at noon.**
 
 
 ###### Aramaic Targum to Psalms 91:7
@@ -13704,7 +13704,7 @@ David said: **“I will say to the LORD, ‘My confidence and my** strong**fortr
 תַּדְכַּר שְׁמָא דְקוּדְשָׁא יִפְּלוּן מִן סְטַר שְׂמָאלָךְ אַלְפָא וְרִבְבוּתָא מִן יְמִינָךְ לְוָתָךְ לָא יִקְרְבוּן לְמִנְזָק:
 
 
-You will invoke the holy name;**a thousand will fall at your** left**side, and ten thousand at your right; they will not come near you** to do harm.
+You will invoke the holy name; **a thousand will fall at your** left **side, and ten thousand at your right; they will not come near you** to do harm.
 
 
 ###### Aramaic Targum to Psalms 91:8
@@ -13715,7 +13715,7 @@ You will invoke the holy name;**a thousand will fall at your** left**side, and t
 לְחוֹד בְּעַיְנָךְ תְּהֵי מִסְתַּכַּל וְהֵיךְ מִתְגַמְרִין רַשִׁיעֵי תֶחֱמֵי:
 
 
-**Only with your eyes you will watch, and you will see the wicked**as they are destroyed.
+**Only with your eyes you will watch, and you will see the wicked** as they are destroyed.
 
 
 ###### Aramaic Targum to Psalms 91:9
@@ -13726,7 +13726,7 @@ You will invoke the holy name;**a thousand will fall at your** left**side, and t
 עֲנֵי שְׁלֹמֹה וְכֵן אֲמַר אֲרוּם אַנְתְּ הוּא יְיָ רוּחֲצָנִי בִּמְדוֹר עִלָאָה שַׁוֵיתָא בֵּית שְׁכִנְתָּךְ:
 
 
-Solomon answered and said: **“For you are my confidence, O LORD;** in the**highest** dwelling place**you have placed the house** of your presence.”
+Solomon answered and said: **“For you are my confidence, O LORD;** in the **highest** dwelling place **you have placed the house** of your presence.”
 
 
 ###### Aramaic Targum to Psalms 91:10
@@ -13737,7 +13737,7 @@ Solomon answered and said: **“For you are my confidence, O LORD;** in the**hig
 אֲתִיב מָרֵי עַלְמָא וְכֵן אֲמַר לָא תְאָרַע לָךְ בִּישְׁתָּא וּמַכְתָּשָׁא וּמַזִיקַיָא לָא יִקְרְבוּן בְּמַשְׁכְּנָיִךְ:
 
 
-The lord of the world responded and thus he said: **“No harm shall happen to you; and no plague** or demon**shall come near to your tents.”**
+The lord of the world responded and thus he said: **“No harm shall happen to you; and no plague** or demon **shall come near to your tents.”**
 
 
 ###### Aramaic Targum to Psalms 91:11
@@ -13759,7 +13759,7 @@ The lord of the world responded and thus he said: **“No harm shall happen to y
 עַל תּוּקְפֵיהוֹן יִטְלוּנָךְ דִלְמָא תַתְקֵל בְּיִצְרָא בִישָׁא דִמְתִיל לְאַבְנֵי רִגְלָךְ:
 
 
-**They will lift you up by their** strength,**lest you stumble on** the evil impulse, which is likened to**the stones at your feet.**
+**They will lift you up by their** strength, **lest you stumble on** the evil impulse, which is likened to **the stones at your feet.**
 
 
 ###### Aramaic Targum to Psalms 91:13
@@ -13770,7 +13770,7 @@ The lord of the world responded and thus he said: **“No harm shall happen to y
 עַל גּוּר בַּר אַרְוְיָן וּפִתְנָא תִּבְעוֹט תִּרְמוֹס אַרְיָא וְחוּרְמָנָא:
 
 
-**You will trample on**⁶**the**lions’ whelp**and the adder; you will tread down the lion and the viper.**
+**You will trample on**⁶**the** lions’ whelp **and the adder; you will tread down the lion and the viper.**
 
 footnotes:
 ⁶ Alternate targum: kick
@@ -13795,7 +13795,7 @@ footnotes:
 יְצֵלֵי קֳדָמַי וַאֲנָא עָנֵי יָתֵיהּ עִמֵיהּ אֲנָא בְעַקְתָא אֶפְצִנֵיהּ וַאֲיַקְרִנֵיהּ:
 
 
-**He will** pray in my presence **and I will answer him; I am with him in distress, I will save him and glorify**⁷**him.**
+**He will** pray in my presence **and I will answer him; I am with him in distress, I will save him and glorify**⁷ **him.**
 
 footnotes:
 ⁷ Alternate targum: exalt
@@ -13823,7 +13823,7 @@ I will satisfy him with length of days; I will show him my redemption.
 שְׁבָחָא וְשִׁירָא דִי אֲמַר אָדָם קַדְמָאָה עַל יוֹמָא דְשַׁבַּתָּא:
 
 
-**A psalm and song that the first Adam uttered concerning the Sabbath day.**
+**A psalm and song** that the first Adam uttered concerning **the Sabbath day.**
 
 
 ###### Aramaic Targum to Psalms 92:2
@@ -13856,7 +13856,7 @@ I will satisfy him with length of days; I will show him my redemption.
 עַל פּוּם כִּנָרָא דַעֲשַׂרְתֵּי נִימִין וְעַל פּוּם נִבְלָא עֲלֵי רִנְנַת כִּנָרַיָא:
 
 
-**According to the** harp of **ten**strings, **and according to the lyre, upon the murmuring of harps.**
+**According to the** harp of **ten** strings, **and according to the lyre, upon the murmuring of harps.**
 
 
 ###### Aramaic Targum to Psalms 92:5
@@ -13900,7 +13900,7 @@ I will satisfy him with length of days; I will show him my redemption.
 כַּד מִתְלַבְלְבִין רַשִׁיעַיָא הֵיךְ עִסְבָּא וְנָצְצִין כָּל עָבְדֵי שְׁקַר וַעֲתִיד דִישֵׁצִינוּן אֱלָהָא עַד עָלְמָא:
 
 
-**While the wicked flourish like grass and all workers of deceit blossom,**God **is going to destroy them forever.**
+**While the wicked flourish like grass and all workers of deceit blossom,** God **is going to destroy them forever.**
 
 
 ###### Aramaic Targum to Psalms 92:9
@@ -13911,7 +13911,7 @@ I will satisfy him with length of days; I will show him my redemption.
 וְאַתְּ רְמָא וְעִלָאָה בְעַלְמָא הָדֵין יְיָ וְאַתְּ רְמָא וְעִלָאָה לְעַלְמָא דְאָתֵי:
 
 
-**But you are high**and supreme **in**this **age, O LORD,**and you are high and supreme in the age to come.¹
+**But you are high** and supreme **in** this **age, O LORD,** and you are high and supreme in the age to come.¹
 
 footnotes:
 ¹ Another Targum: And you, your hand is supreme to punish the wicked in the age to come, in the great day of judgment, O LORD; and you, your hand is supreme to give a good reward to the righteous in the age to come, O LORD.
@@ -13939,7 +13939,7 @@ footnotes:
 וְזַקֵפְתָּא הֵיךְ רֵימְנָא תוּקְפִי רַבֵּיתָא יָתִי בִּמְשַׁח רְבוּתָא רַטִיבָא דְזַיִת עַבּוּף:
 
 
-**You have raised up my**might **like a wild-ox; you have**anointed **me with**moist anointing **oil of the leafy olive.**
+**You have raised up my** might **like a wild-ox; you have** anointed **me with** moist anointing **oil of the leafy olive.**
 
 
 ###### Aramaic Targum to Psalms 92:12
@@ -13950,7 +13950,7 @@ footnotes:
 וְאִסְתַּכָּלַת עַיְנִי בְּאוּבְדָנָא דִמְעִיקֵי בְּקָיְמִין עֲלַי לְאַבְאָשָׁא שָׁמְעָן אוּדְנַי קָל תְּבִירְהוֹן:
 
 
-**And my eye has looked on**the perdition of **my oppressors; my ear has heard**the sound of the destruction of **those who stand against me to do harm.**
+**And my eye has looked on** the perdition of **my oppressors; my ear has heard** the sound of the destruction of **those who stand against me to do harm.**
 
 
 ###### Aramaic Targum to Psalms 92:13
@@ -13961,7 +13961,7 @@ footnotes:
 צַדִיקָא הֵיךְ דִקְלָא יְלַבְלֵב פֵּרִין הֵיךְ אַרְזָא בְּלִבְנָן יִסְגֵא וְיַעְבֵּיד שָׁרָשִׁין:
 
 
-**The righteous man will grow**fruit **like the palm-tree, like the cedar in Lebanon he will grow**and produce roots.
+**The righteous man will grow** fruit **like the palm-tree, like the cedar in Lebanon he will grow** and produce roots.
 
 
 ###### Aramaic Targum to Psalms 92:14
@@ -13983,7 +13983,7 @@ His sons will be **planted in the sanctuary of the Lord; in the court of the h
 תּוּב כַּאֲבָהָתְהוֹן יַעְבְּדוּן בְּנִין בְּשֵׂיבוּ דְהֵנִין וְרַטִיבִין יְהוֹן:
 
 
-**Again**like their fathers **they will**produce sons **in old age; they will be plump and juicy.**
+**Again** like their fathers **they will** produce sons **in old age; they will be plump and juicy.**
 
 
 ###### Aramaic Targum to Psalms 92:16
@@ -13994,7 +13994,7 @@ His sons will be **planted in the sanctuary of the Lord; in the court of the h
 מְטוּל דִיחַווּן דַיָרֵי אַרְעָא אֲרוּם תְרִיץ יְיָ תָּקְפִי וְלֵית עַוְלְתָה בֵּיהּ:
 
 
-**So that**the inhabitants of the earth **might tell it, for the Lord is upright; my**strength,³ **and there is no wrong in him.**
+**So that** the inhabitants of the earth **might tell it, for the Lord is upright; my** strength,³ **and there is no wrong in him.**
 
 footnotes:
 ³ many targumim read: mighty one;
@@ -15212,7 +15212,7 @@ footnotes:
 בָּרִיכִי נַפְשִׁי יַת שְׁמָא דַייָ יְיָ אֱלָהִי אִתְגַדַלְתָּא לַחֲדָא שְׁבָחָא וְשִׁבְהוֹרָא אַלְבִּישְׁתָּא:
 
 
-**Bless, O my soul,**the name of**the LORD. O LORD my God, you are greatly exalted; you have put on praise and splendor.**
+**Bless, O my soul,** the name of **the LORD. O LORD my God, you are greatly exalted; you have put on praise and splendor.**
 
 
 ###### Aramaic Targum to Psalms 104:2
@@ -15234,7 +15234,7 @@ footnotes:
 דְטָלֵל בְּמַיָא הֵיךְ בִּנְיָנָא דְכָשׁוּרֵי אַכְסַדְרוֹי דְשַׁוֵי עֲנָנִין אַרְתִיכֵיהּ עַל עֲנָנִין קְלִילִין הֵיךְ כַּנְפֵי נִשְׁרָא:
 
 
-**Who covers his chambers with water**like a building with beams;**who placed his chariot**, as it were,**upon swift clouds; who goes on the wings of**an eagle.
+**Who covers his chambers with water** like a building with beams; **who placed his chariot**, as it were, **upon swift clouds; who goes on the wings of** an eagle.
 
 
 ###### Aramaic Targum to Psalms 104:4
@@ -15245,7 +15245,7 @@ footnotes:
 דַעֲבַד אִזְגַדוֹ סַרְהוֹבִין הֵיךְ רוּחָא שַׁמָשׁוֹי תַּקִיפִין הֵיךְ אֶשָׁא מְצַלְהֲבָא:
 
 
-**Who made his messengers**as swift as**wind; his servants,**as strong as**burning fire.**
+**Who made his messengers** as swift as **wind; his servants,** as strong as **burning fire.**
 
 
 ###### Aramaic Targum to Psalms 104:5
@@ -15267,7 +15267,7 @@ footnotes:
 תְהוֹמָא כַּד בִּלְבוּשָׁא חֲפִיתָהּ וּמְבַזְעִין עַל טוּרַיָא וְקָיְמִין מַיָא:
 
 
-**You have covered over the abyss as with a garment; and the waters**split**on the mountains,**and**endure.**
+**You have covered over the abyss as with a garment; and the waters** split **on the mountains,** and **endure.**
 
 
 ###### Aramaic Targum to Psalms 104:7
@@ -15278,7 +15278,7 @@ footnotes:
 מִן מְזוֹפִיתָךְ יַעַרְקוּן לְמִגַד מִן קָל אַכְלָיוּתָךְ יִתְבַּהֲלוּן לְמִשְׁפָּךְ:
 
 
-**At your rebuke, they will flee,**flowing down;**at the sound of your shout, they will be frightened,**pouring themselves out.
+**At your rebuke, they will flee,** flowing down; **at the sound of your shout, they will be frightened,** pouring themselves out.
 
 
 ###### Aramaic Targum to Psalms 104:8
@@ -15289,7 +15289,7 @@ footnotes:
 יְסַלְקוּן מִן תְּהוֹמָא לְטוּרַיָא וְנָחֲתִין בְּבִקְעֲתָא לַאֲתַר דְנָן דִיסַדְתָּא לְהוֹן:
 
 
-**They will go up**from the abyss**to the mountains,**and**descend to the valleys, to this place**that**you founded for them.**
+**They will go up** from the abyss **to the mountains,** and **descend to the valleys, to this place** that **you founded for them.**
 
 
 ###### Aramaic Targum to Psalms 104:9
@@ -15300,7 +15300,7 @@ footnotes:
 תְּחוּם שַׁוֵיתָא לְגַלְלֵי יַמָא דִי לָא יֶעְבְּרוּן דִי לָא יְתוּבוּן לְמֶחְפֵּי אַרְעָא:
 
 
-**You have placed a boundary**for the waves of the sea**that they will not cross,**lest**they return to cover the earth.**
+**You have placed a boundary** for the waves of the sea **that they will not cross,** lest **they return to cover the earth.**
 
 
 ###### Aramaic Targum to Psalms 104:10
@@ -15333,7 +15333,7 @@ footnotes:
 עִלַוֵיהוֹן צִפְּרֵי שְׁמַיָא יִשְׁרוּן מִבֵּינֵי זָאַזְיָא יִתְּנוּ קָל זְמָר:
 
 
-**The birds of heaven will settle on them; they will give out a sound**of singing**from among the branches.**
+**The birds of heaven will settle on them; they will give out a sound** of singing **from among the branches.**
 
 
 ###### Aramaic Targum to Psalms 104:13
@@ -15344,7 +15344,7 @@ footnotes:
 דְמַשְׁקֵי טוּרַיָא מִן בֵּית גִנְזֵי עִלָאִי דִי לֵיהּ מִן עוֹבָדָיִךְ תִּשְׂבַּע אַרְעָא:
 
 
-Who**waters the mountains from his**upper treasury;**the earth will be satisfied with the fruit of your deeds.**
+Who **waters the mountains from his** upper treasury; **the earth will be satisfied with the fruit of your deeds.**
 
 
 ###### Aramaic Targum to Psalms 104:14
@@ -15355,7 +15355,7 @@ Who**waters the mountains from his**upper treasury;**the earth will be satisfied
 דִמְרַכֵּי עִסְבָּא לִבְעִירֵי וְיַרְקֵי לְפוּלְחָנָא דְבַר נָשָׁא לְמִפַּק לַחְמָא מִן אַרְעָא:
 
 
-Who**makes grass grow for beasts, and herbs for the cultivation of**the son of**man, that bread may come forth from the earth;**
+Who **makes grass grow for beasts, and herbs for the cultivation of** the son of **man, that bread may come forth from the earth;**
 
 
 ###### Aramaic Targum to Psalms 104:15
@@ -15366,7 +15366,7 @@ Who**makes grass grow for beasts, and herbs for the cultivation of**the son of**
 וְחַמְרָא דְמֶחְדֵי לִבָּא דְבַר נָשָׁא לְאַנְהָרָא אַפַּיָא מִן מִשְׁחָא וְלַחְמָא לִבָּא דְבַר נָשָׁא יִסְעָד:
 
 
-**And wine**that**gladdens the heart of**the son of**man, to make the face shine by oil; and bread will support the heart of**the son of**man.**
+**And wine** that **gladdens the heart of** the son of **man, to make the face shine by oil; and bread will support the heart of** the son of **man.**
 
 
 ###### Aramaic Targum to Psalms 104:16
@@ -15377,7 +15377,7 @@ Who**makes grass grow for beasts, and herbs for the cultivation of**the son of**
 שָׂבְעִין אִילָנַיָא דִי בְרָא יְיָ אַרְזֵי לִבְנָן דִי נְצִיב:
 
 
-**The trees**that**the LORD**created**are satisfied, the cedars of Lebanon that he planted:**
+**The trees** that **the LORD** created **are satisfied, the cedars of Lebanon that he planted:**
 
 
 ###### Aramaic Targum to Psalms 104:17
@@ -15410,7 +15410,7 @@ Who**makes grass grow for beasts, and herbs for the cultivation of**the son of**
 עֲבַד סִיהֲרָא לְמִימְנֵי בֵיהּ זִמְנַיָא שִׁמְשָׁא יָדַע עִידָן טְמוֹעֵיהּ:
 
 
-**He made the moon**to calculate**times**by; the sun knows the time of**his setting.**
+**He made the moon** to calculate **times** by; the sun knows the time of **his setting.**
 
 
 ###### Aramaic Targum to Psalms 104:20
@@ -15432,7 +15432,7 @@ Who**makes grass grow for beasts, and herbs for the cultivation of**the son of**
 בְּנֵי אַרְיְוָן אָכְלִין לְמִשְׁכַּח מְזוֹנָא וּלְמִבְעֵי מִן אֱלָהָא מֵיכַלְהוֹן:
 
 
-**The**offspring of**lions roar**to find**food, and to seek their sustenance from God.**
+**The** offspring of **lions roar** to find **food, and to seek their sustenance from God.**
 
 
 ###### Aramaic Targum to Psalms 104:22
@@ -15454,7 +15454,7 @@ Who**makes grass grow for beasts, and herbs for the cultivation of**the son of**
 יִפּוֹק בַּר נָשָׁא לְעוֹבָדֵיהּ וּלְפוּלְחָנֵיהּ עַד עֵרוּבֵי רַמְשָׁא:
 
 
-**A**son of**man will go forth to his work and to his cultivation, until**the sunset of**evening.**
+**A** son of **man will go forth to his work and to his cultivation, until** the sunset of **evening.**
 
 
 ###### Aramaic Targum to Psalms 104:24
@@ -15487,7 +15487,7 @@ Who**makes grass grow for beasts, and herbs for the cultivation of**the son of**
 תַּמָן אִלְפַיָא אָזְלִין לִוְיָתָן דֵין בָּרֵיתָא לְמִגְחַךְ בֵּיהּ לְצַדִיקַיָא בִּסְעוּדַת בֵּית מְדוֹרֵיהּ:
 
 
-**There the ships go about,**and**this Leviathan you created for the sport**of the righteous at the supper of his dwelling place.
+**There the ships go about,** and **this Leviathan you created for the sport** of the righteous at the supper of his dwelling place.
 
 
 ###### Aramaic Targum to Psalms 104:27
@@ -15509,7 +15509,7 @@ Who**makes grass grow for beasts, and herbs for the cultivation of**the son of**
 תִּתֵּן לְהוֹן וְכָנְשִׁין תִּפְתַּח אַיְדָךְ וְשָׂבְעִין טָבָא:
 
 
-**You will give it to them,**and**they gather it; you will open your hand,**and**they are satisfied with goodness.**
+**You will give it to them,** and **they gather it; you will open your hand,** and **they are satisfied with goodness.**
 
 
 ###### Aramaic Targum to Psalms 104:29
@@ -15520,7 +15520,7 @@ Who**makes grass grow for beasts, and herbs for the cultivation of**the son of**
 תְּסַלֵּק שְׁכִנְתָּךְ מִתְבַּהֲלִין תִּכְנוֹשׁ רוּחֲהוֹן מִתְנַגְדִין וּלְוַת עֲפַרְהוֹן תָיְבִין:
 
 
-**You will**remove your presence,**they are dazed; you will gather their spirit**and**they expire, and return to their dust.**
+**You will** remove your presence, **they are dazed; you will gather their spirit** and **they expire, and return to their dust.**
 
 
 ###### Aramaic Targum to Psalms 104:30
@@ -15531,7 +15531,7 @@ Who**makes grass grow for beasts, and herbs for the cultivation of**the son of**
 תְּשַׁלַח רוּחַ קוּדְשָׁךְ מִתְבַּרְיָן וּתְחַדֵת אַפֵּי אַרְעָא:
 
 
-**You will send out your**holy**spirit**and**they are created; and you will make new the surface of the earth.**
+**You will send out your** holy **spirit** and **they are created; and you will make new the surface of the earth.**
 
 
 ###### Aramaic Targum to Psalms 104:31
@@ -15553,7 +15553,7 @@ Who**makes grass grow for beasts, and herbs for the cultivation of**the son of**
 דְמִסְתַּכֵּל לְאַרְעָא וּמִתְרַגְפָא מְקָרֵב בְּטוּרַיָא וּמַסְקִין תְּנָנָא:
 
 
-**Who looks at the earth, and it shakes; he draws near to the mountains, and they**emit**smoke.**
+**Who looks at the earth, and it shakes; he draws near to the mountains, and they** emit **smoke.**
 
 
 ###### Aramaic Targum to Psalms 104:33
@@ -15575,7 +15575,7 @@ Who**makes grass grow for beasts, and herbs for the cultivation of**the son of**
 יִבְסַם קֳדָמוֹי שׁוּתִי אֲנָא אֶחְדֵי בְּמֵימְרָא דַיָי:
 
 
-**May my talk be pleasing in his presence; I will rejoice in**the word of**the LORD.**
+**May my talk be pleasing in his presence; I will rejoice in** the word of **the LORD.**
 
 
 ###### Aramaic Targum to Psalms 104:35
@@ -15586,7 +15586,7 @@ Who**makes grass grow for beasts, and herbs for the cultivation of**the son of**
 יִשְׁתֵּיצוּן חַטָאַיָא מִן אַרְעָא וּרְשִׁיעַיָא תּוּב לֵיתֵיהוֹן בָּרִיכִי נַפְשִׁי יַת שְׁמָא דַייָ הַלְלוּיָהּ:
 
 
-**The sinners will be destroyed from the earth, and wicked exist no longer. Bless, O my soul,**the name of**the LORD. Hallelujah!**
+**The sinners will be destroyed from the earth, and wicked exist no longer. Bless, O my soul,** the name of **the LORD. Hallelujah!**
 
 
 
@@ -17404,7 +17404,7 @@ footnotes:
 הֲוָת כְּנִשְׁתָּא דְבֵית יְהוּדָה אֲחִידָא לְקוּדְשֵׁיהּ יִשְׂרָאֵל לְשַׁלִיטוֹי:
 
 
-the assembly of the house of **Judah was**taken **for His holiness, Israel for His rule.**
+the assembly of the house of **Judah was** taken **for His holiness, Israel for His rule.**
 
 
 ###### Aramaic Targum to Psalms 114:3
@@ -17496,7 +17496,7 @@ footnotes:
 לָא מְטוּלְתָּנָא יְיָ לָא מְטוּל זַכְוָתָנָא אֲרוּם לִשְׁמָךְ הַב אַיְקָרָא מְטוּל טוּבָךְ וּמְטוּל קוּשְׁטָךְ:
 
 
-**Not on our** account**, o LORD, not for our**merits, **but for Your name, grant honor, for Your goodness** and **for Your truth.**
+**Not on our** account**, o LORD, not for our** merits, **but for Your name, grant honor, for Your goodness** and **for Your truth.**
 
 
 ###### Aramaic Targum to Psalms 115:2
@@ -17650,7 +17650,7 @@ May the word of **the LORD add upon you, upon you and upon your children!**
 בְּרִיכִין אַתּוּן מִן קֳדָם יְיָ עָבֵד שְׁמַיָא וְאַרְעָא:
 
 
-**Blessed are you**from before **the LORD, Maker of heaven and earth.**
+**Blessed are you** from before **the LORD, Maker of heaven and earth.**
 
 
 ###### Aramaic Targum to Psalms 115:16
@@ -17796,7 +17796,7 @@ Sicknesses of **death surrounded me, troubles of Sheol found me, stress and sorr
 הֵימְנֵית אֲרוּם אֲמַלֵל בִּכְנִישַׁת צַדִיקֵי אֲנָא שַׁבְּחִית לַחֲדָא:
 
 
-**I believed, for I spoke,**in the assembly of the righteous **I praised greatly.**
+**I believed, for I spoke,** in the assembly of the righteous **I praised greatly.**
 
 
 ###### Aramaic Targum to Psalms 116:11
@@ -17807,7 +17807,7 @@ Sicknesses of **death surrounded me, troubles of Sheol found me, stress and sorr
 אֲנָא אֲמַרֵית בְּמֶעֱרְקִי כָּל בְּנֵי נָשָׁא מְכַדְבִין:
 
 
-**I said in**my fleeing, **all men are liars.**
+**I said in** my fleeing, **all men are liars.**
 
 
 ###### Aramaic Targum to Psalms 116:12
@@ -17818,7 +17818,7 @@ Sicknesses of **death surrounded me, troubles of Sheol found me, stress and sorr
 מָה אֲתִיב קֳדָם יְיָ כָּל גְמוּלָן טָבָן דִילֵיהּ גְמִילִין חִנוּן עֲלָי:
 
 
-**How can I repay**before**the LORD all the**good payback that He graciously **repaid me?**
+**How can I repay** before**the LORD all the** good payback that He graciously **repaid me?**
 
 
 ###### Aramaic Targum to Psalms 116:13
@@ -17840,7 +17840,7 @@ Sicknesses of **death surrounded me, troubles of Sheol found me, stress and sorr
 נִדְרַי קֳדָם יְיָ אֲשַׁלֵם אֲתַנֵי כְדוֹן נִסוֹי לְכָל עַמֵיהּ:
 
 
-**My vows** before **the LORD I will fulfill,**repeating **now** His miracles **to all His people.**
+**My vows** before **the LORD I will fulfill,** repeating **now** His miracles **to all His people.**
 
 
 ###### Aramaic Targum to Psalms 116:15
@@ -17873,7 +17873,7 @@ Sicknesses of **death surrounded me, troubles of Sheol found me, stress and sorr
 לָךְ אֶדְבַּח דְבַח נִכְסְתָא וּבִשְׁמָא דַייָ אֶקְרֵי:
 
 
-**To You I will sacrifice a**slaughtered **sacrifice, and in the name of the LORD I will call.**
+**To You I will sacrifice a** slaughtered **sacrifice, and in the name of the LORD I will call.**
 
 
 ###### Aramaic Targum to Psalms 116:18
@@ -17884,7 +17884,7 @@ Sicknesses of **death surrounded me, troubles of Sheol found me, stress and sorr
 נִדְרַי קֳדָם יְיָ אֲשַׁלֵם אֲתַנֵי כְדוּן נִסוֹי לְכָל עַמֵיהּ:
 
 
-**My vows** before **the LORD I will fulfill,**repeating **now** His miracles **to all His people.**
+**My vows** before **the LORD I will fulfill,** repeating **now** His miracles **to all His people.**
 
 
 ###### Aramaic Targum to Psalms 116:19
@@ -17934,7 +17934,7 @@ Sicknesses of **death surrounded me, troubles of Sheol found me, stress and sorr
 שַׁבַּחוּ קֳדָם יְיָ אֲרוּם טָב אֲרוּם לַעֲלַם טוּבֵיהּ:
 
 
-**Praise**before **the LORD, for He is good — for eternal is His goodness!**
+**Praise** before **the LORD, for He is good — for eternal is His goodness!**
 
 
 ###### Aramaic Targum to Psalms 118:2
@@ -17989,7 +17989,7 @@ Sicknesses of **death surrounded me, troubles of Sheol found me, stress and sorr
 מֵימְרָא דַייָ בְּסַעֲדִי לָא אֶדְחַל מָא יַעְבֵּיד לִי בַּר נָשׁ:
 
 
-The Word of **the LORD is my**help; **I will not fear; what can a human do to me?**
+The Word of **the LORD is my** help; **I will not fear; what can a human do to me?**
 
 
 ###### Aramaic Targum to Psalms 118:7
@@ -18011,7 +18011,7 @@ The Word of **the LORD is my help; and I will see** the punishment of **my foes.
 טָב לְמִתְרְחָצָא בְּמֵימְרָא דַייָ מִן לְמִרְחָץ בְּבַר נָשׁ:
 
 
-**It is better to trust in**the Word of **the LORD than to trust in humans.**
+**It is better to trust in** the Word of **the LORD than to trust in humans.**
 
 
 ###### Aramaic Targum to Psalms 118:9
@@ -18022,7 +18022,7 @@ The Word of **the LORD is my help; and I will see** the punishment of **my foes.
 טָב לְמִתְרְחָצָא בְּמֵימְרָא דַייָ מִן לְמִרְחָץ בְּרַבְרְבַיָא:
 
 
-**It is better to trust in**the Word of **the LORD than to trust in nobles.**
+**It is better to trust in** the Word of **the LORD than to trust in nobles.**
 
 
 ###### Aramaic Targum to Psalms 118:10
@@ -18033,7 +18033,7 @@ The Word of **the LORD is my help; and I will see** the punishment of **my foes.
 כָּל עַמְמַיָא חֲזַרוּ יָתִי בְּשׁוּם מֵימְרָא דַייָ רַחֲצִית אֲרוּם אֶתְּשִׁנוּן:
 
 
-**All the nations surrounded me; in the name of**the Word of **the LORD**I have trusted, **for I will tear them apart.**
+**All the nations surrounded me; in the name of** the Word of **the LORD** I have trusted, **for I will tear them apart.**
 
 
 ###### Aramaic Targum to Psalms 118:11
@@ -18044,7 +18044,7 @@ The Word of **the LORD is my help; and I will see** the punishment of **my foes.
 אַקִיפִין לִי אַף חֲזַרוּ יָתִי בְּשׁוּם מֵימְרָא דַייָ רַחֲצִית אֲרוּם אֶתְּשִׁנוּן:
 
 
-**They encompassed me, yea, surrounded me; in the name of**the Word of **the LORD**I have trusted, **for I will tear them apart.**
+**They encompassed me, yea, surrounded me; in the name of** the Word of **the LORD** I have trusted, **for I will tear them apart.**
 
 
 ###### Aramaic Targum to Psalms 118:12
@@ -18055,7 +18055,7 @@ The Word of **the LORD is my help; and I will see** the punishment of **my foes.
 אַקִיפוּן לִי הֵיךְ זְבוּרְיָתָא דָלְקִין הֵיךְ אֶשְׁתָּא בְּכוּבִין בְּשׁוּם מֵימְרָא דַייָ רַחֲצֵית אֲרוּם אֶתְּשִׁנוּן:
 
 
-**They encompassed me like**hornets, **burning like fire**in **thorns; in the name of**the Word of **the LORD**I have trusted, **for I will tear them apart.**
+**They encompassed me like** hornets, **burning like fire** in **thorns; in the name of** the Word of **the LORD** I have trusted, **for I will tear them apart.**
 
 
 ###### Aramaic Targum to Psalms 118:13
@@ -18066,7 +18066,7 @@ The Word of **the LORD is my help; and I will see** the punishment of **my foes.
 מִדְחֵי דְחִיתָא יָתִי לְמִנְפַּל וּמֵימְרָא דַייָ סַיְעַנִי:
 
 
-**Lowered, You lowered me to fall, but**the Word of **the LORD helped me.**
+**Lowered, You lowered me to fall, but** the Word of **the LORD helped me.**
 
 
 ###### Aramaic Targum to Psalms 118:14
@@ -18077,7 +18077,7 @@ The Word of **the LORD is my help; and I will see** the punishment of **my foes.
 תּוּקְפִי וְתוּשְׁבַּחְתִּי דְחִיל עַל כָּל עַלְמָא יְיָ אֲמַר בְּמֵימְרֵיהּ וַהֲוָה לִי לְפָרִיק:
 
 
-**My strength and mypraise is awesome against all the world; the LORD said in His Word that He will be my salvation.**
+**My strength and mypraise is** awesome against all the world; **the LORD** said in His Word that **He will be my salvation.**
 
 
 ###### Aramaic Targum to Psalms 118:15
@@ -18088,7 +18088,7 @@ The Word of **the LORD is my help; and I will see** the punishment of **my foes.
 קַל תּוּשְׁבַּחְתָּא וּפוּרְקָנָא בְּמַשְׁכְּנֵהוֹן דְצַדִיקֵי יְמִינָא דַייָ עַבְדַת חֵילָא:
 
 
-**The voice of**praise **and salvation in the tents of the righteous; the right hand of the LORD does power!**
+**The voice of** praise **and salvation in the tents of the righteous; the right hand of the LORD does power!**
 
 
 ###### Aramaic Targum to Psalms 118:16
@@ -18121,7 +18121,7 @@ The Word of **the LORD is my help; and I will see** the punishment of **my foes.
 מִכְסְנָא אַכְסְנַנִי יָהּ וּלְמוֹתָא לָא מְסַר יָתִי:
 
 
-Impoverished, **Yah has**impoverished **me, but to death He has not**handed me over.
+Impoverished, **Yah has** impoverished **me, but to death He has not** handed me over.
 
 
 ###### Aramaic Targum to Psalms 118:19
@@ -18132,7 +18132,7 @@ Impoverished, **Yah has**impoverished **me, but to death He has not**handed me o
 פְּתַחוּ לִי מַעֲלָנֵי קַרְתָּא דְצִדְקָא אֵעוֹל בְּהוֹן אֲשַׁבַּח יָהּ:
 
 
-**Open for me the gates of the**city of the **righteous; I will**enter **them, I will**praise **Yah.**
+**Open for me the gates of the** city of the **righteous; I will** enter **them, I will** praise **Yah.**
 
 
 ###### Aramaic Targum to Psalms 118:20
@@ -18143,7 +18143,7 @@ Impoverished, **Yah has**impoverished **me, but to death He has not**handed me o
 דֵין מַעֲלָנָא דְבֵית מַקְדָשָׁא דַייָ צַדִיקַיָא יַעֲלוּן בֵּיהּ:
 
 
-**This is the gate of** the sanctuary-house of **the LORD; the righteous will**enter**it.**
+**This is the gate of** the sanctuary-house of **the LORD; the righteous will** enter **it.**
 
 
 ###### Aramaic Targum to Psalms 118:21
@@ -18176,7 +18176,7 @@ The child the architects **rejected** was of the descendants of Jesse, and merit
 מִן קֳדָם יְיָ הֲוָת דָא אֲמַרוּ אַרְדִיכְלַיָא הִיא פְרִישָׁא קַדְמָנָא אֲמַרוּ בְנוֹי דְיִשָׁי:
 
 
-**"From**before **the LORD was this!"** said the architects. **"It is wonderful**before us!" said the descendants of Jesse.
+**"From** before **the LORD was this!"** said the architects. **"It is wonderful** before us!" said the descendants of Jesse.
 
 
 ###### Aramaic Targum to Psalms 118:24
@@ -18198,7 +18198,7 @@ The child the architects **rejected** was of the descendants of Jesse, and merit
 בְּבָעוּ מִנָךְ יְיָ כְּדוּן אֲמַרוּ אַרְדִיכְלַיָא בְּבָעוּ מִנָךְ יְיָ אַצְלַח כְּדוּן אֲמַרוּ יִשַׁי וְאִנְתְּתֵיהּ:
 
 
-"If it **please**s You, **LORD, save**¹**now!"** said the architects. "If it **please**s You, **LORD, grant success now!"** said Jesse and his wivfe.
+"If it **please**s You, **LORD, save**¹ **now!"** said the architects. "If it **please**s You, **LORD, grant success now!"** said Jesse and his wivfe.
 
 footnotes:
 ¹ Some texts, including the one here, do not include the word "save."
@@ -18212,7 +18212,7 @@ footnotes:
 בְּרִיךְ דְאָתֵי בְּשׁוּם מֵימְרָא דַייָ אֲמַרוּ אַרְדִיכְלֵי יְבָרְכוּן יַתְכוֹן מִן בֵית מַקְדָשָׁא דַייָ אֲמַר דָוִד:
 
 
-**"Blessed be he who comes in the name of** the Word of **the LORD,"** said the architects. **"Bless them from the**sanctuary-**house of the LORD!"** said David.
+**"Blessed be he who comes in the name of** the Word of **the LORD,"** said the architects. **"Bless them from the** sanctuary-**house of the LORD!"** said David.
 
 
 ###### Aramaic Targum to Psalms 118:27
@@ -18223,7 +18223,7 @@ footnotes:
 אֱלָהָא יְיָ אַנְהַר לָנָא אֲמַרוּ שִׁבְטַיָא דְבֵית יְהוּדָה כְּפִיתוּ טַלְיָא לְנִכְסַת חַגָא בְּשִׁלְשְׁלָוָן עַד דִי תִקְרְבוּנֵיהּ וְתִשְׁדוּן אַדְמֵיהּ בְּקַרְנַת מַדְבְּחָא אֲמַר שְׁמוּאֵל נְבִיָא:
 
 
-**"God is the LORD, who enlightened us!"** said the tribes of the house of Judah.**"Bind the**lamb for a **festival** sacrifice **with cords** until you sacrifice it and sprinkle its blood **on the corners of the altar!"** said Samuel the prophet.
+**"God is the LORD, who enlightened us!"** said the tribes of the house of Judah.**"Bind the** lamb for a **festival** sacrifice **with cords** until you sacrifice it and sprinkle its blood **on the corners of the altar!"** said Samuel the prophet.
 
 
 ###### Aramaic Targum to Psalms 118:28
@@ -18245,7 +18245,7 @@ footnotes:
 מְתִיב שְׁמוּאֵל וַאֲמַר שַׁבַּחוּ כְנִשְׁתָּא דְיִשְׂרָאֵל אוֹדוּ קֳדָם יְיָ אֲרוּם טָב אֲרוּם לַעֲלַם טוּבֵיהּ:
 
 
-Samuel responded and said, "Praise, assembly of Israel! **Give thanks**before **the LORD, for He is good — for eternal is His goodness!"**
+Samuel responded and said, "Praise, assembly of Israel! **Give thanks** before **the LORD, for He is good — for eternal is His goodness!"**
 
 
 

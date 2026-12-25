@@ -2521,7 +2521,7 @@ footnotes:
 בַּת אֵשֶׁת אָבִיו שֶׁהִיא אֲחוֹתוֹ מֵאָבִיו הֲרֵי הִיא עֶרְוָה עָלָיו שֶׁנֶּאֱמַר (ויקרא יח יא) "עֶרְוַת בַּת אֵשֶׁת אָבִיךָ מוֹלֶדֶת אָבִיךָ". אֲבָל אִם נָשָׂא אָבִיו אִשָּׁה וְיֵשׁ לָהּ בַּת מֵאִישׁ אַחֵר אוֹתָהּ הַבַּת מֻתֶּרֶת לוֹ שֶׁאֵין זוֹ מוֹלֶדֶת אָבִיו. וַהֲלֹא מִשּׁוּם אֲחוֹתוֹ חַיָּב עָלֶיהָ וְלָמָּה נֶאֱמַר (ויקרא יח יא) "בַּת אֵשֶׁת אָבִיךָ" לְחַיֵּב עָלֶיהָ אַף מִשּׁוּם זֶה:
 
 
-The daughter of his father's wife who is his paternal sister is an *ervah*for him, [as *ibid.*:11] states: "the nakedness of the daughter of your father's wife, your father's offspring." If, however, a man's father marries a woman and she has a daughter from another man, that daughter is permitted to him.⁸ She is not "your father's offspring." Behold one is already liable for [relations] with her because she is a sister, why then [does the Torah mention]: "the daughter of your father's wife"? So that one should be liable for this prohibition as well.⁹
+The daughter of his father's wife who is his paternal sister is an *ervah* for him, [as *ibid.*:11] states: "the nakedness of the daughter of your father's wife, your father's offspring." If, however, a man's father marries a woman and she has a daughter from another man, that daughter is permitted to him.⁸ She is not "your father's offspring." Behold one is already liable for [relations] with her because she is a sister, why then [does the Torah mention]: "the daughter of your father's wife"? So that one should be liable for this prohibition as well.⁹
 
 footnotes:
 ⁸ Even if they were raised in the same household like a brother and a sister, marriage between them is permitted. We are not considered with the possible impression such a union might create [Shulchan Aruch (Even HaEzer 15:11)].
@@ -11292,7 +11292,7 @@ The milk of a non-kosher animal will not congeal and solidify as the milk of a k
 וּמִפְּנֵי זֶה יִתֵּן הַדִּין שֶׁכָּל חָלָב הַנִּמְצָא בְּיַד עַכּוּ"ם אָסוּר שֶׁמָּא עֵרֵב בּוֹ חֲלֵב בְּהֵמָה טְמֵאָה. וּגְבִינַת הָעַכּוּ"ם מֻתֶּרֶת שֶׁאֵין חֲלֵב בְּהֵמָה טְמֵאָה מִתְגַּבֵּן. אֲבָל בִּימֵי חַכְמֵי מִשְׁנָה גָּזְרוּ עַל גְּבִינַת הָעַכּוּ"ם וַאֲסָרוּם מִפְּנֵי שֶׁמַּעֲמִידִין אוֹתָהּ בְּעוֹר קֵבָה שֶׁל שְׁחִיטָתָן שֶׁהִיא נְבֵלָה. וְאִם תֹּאמַר וַהֲלֹא עוֹר הַקֵּבָה דָּבָר קָטָן הוּא עַד מְאֹד בֶּחָלָב שֶׁעָמַד בּוֹ וְלָמָּה לֹא יִבָּטֵל בְּמִעוּטוֹ. מִפְּנֵי שֶׁהוּא הַמַּעֲמִיד הַגְּבִינָה. וְהוֹאִיל וְדָבָר הָאָסוּר הוּא שֶׁהֶעֱמִיד הֲרֵי הַכּל אָסוּר כְּמוֹ שֶׁיִּתְבָּאֵר:
 
 
-Accordingly, logic would dictate that any milk found in the possession of a gentile is forbidden, lest the gentile have mixed the milk of a non-kosher animal with it. And the cheese of the gentiles should be permitted, for the milk of a non-kosher animal will not form cheese. Nevertheless, during the age of the Sages of the Mishnah, they issued a decree against gentile cheese and forbade it, lest they use the skin of the stomach of an animal they slaughtered - which is forbidden as a*nevelah*²⁸ - to cause it to solidify.²⁹
+Accordingly, logic would dictate that any milk found in the possession of a gentile is forbidden, lest the gentile have mixed the milk of a non-kosher animal with it. And the cheese of the gentiles should be permitted, for the milk of a non-kosher animal will not form cheese. Nevertheless, during the age of the Sages of the Mishnah, they issued a decree against gentile cheese and forbade it, lest they use the skin of the stomach of an animal they slaughtered - which is forbidden as a *nevelah*²⁸ - to cause it to solidify.²⁹
 If one would say: The stomach skin is a very small entity when compared to the milk that it is used to solidify. Why is it not nullified because of its insignificant size?³⁰ Because it is used as the catalyst to cause the cheese to curdle. Since the catalyst which causes it to curdle is forbidden, everything is forbidden, as will be explained.³¹
 
 footnotes:
@@ -11488,7 +11488,7 @@ footnotes:
 הָאוֹכֵל כְּזַיִת מִבְּשַׂר בְּהֵמָה שֶׁמֵּתָה אוֹ חַיָּה שֶׁמֵּתָה אוֹ עוֹף שֶׁמֵּת לוֹקֶה שֶׁנֶּאֱמַר (דברים יד כא) "לֹא תֹאכְלוּ כָל נְבֵלָה". וְכָל שֶׁלֹּא נִשְׁחֲטָה כָּרָאוּי הֲרֵי זוֹ מֵתָה. וּבְהִלְכוֹת הַשְּׁחִיטָה יִתְבָּאֵר הַשְּׁחִיטָה שֶׁהִיא כָּרָאוּי וְשֶׁאֵינָהּ כָּרָאוּי:
 
 
-A person who partakes of an olive-sized portion of a domesticated animal, wild beast, or fowl which dies is liable for lashes, as [Deuteronomy 14:21] states: "Do not partake of any *nevelah*."¹ All animals that were not slaughtered in the appropriate manner are considered as if they died. In the Laws of*Shechitah*, we will explain which types of slaughter are appropriate and which are not.
+A person who partakes of an olive-sized portion of a domesticated animal, wild beast, or fowl which dies is liable for lashes, as [Deuteronomy 14:21] states: "Do not partake of any *nevelah*."¹ All animals that were not slaughtered in the appropriate manner are considered as if they died. In the Laws of *Shechitah*, we will explain which types of slaughter are appropriate and which are not.
 
 footnotes:
 ¹ Sefer HaMitzvot (negative commandment 180) and Sefer HaChinuch (mitzvah 472) include this among the 613 mitzvot of the Torah.
@@ -11584,7 +11584,7 @@ footnotes:
 וְאִם הַטְּרֵפָה שֶׁלֹּא מֵתָה אֲסוּרָה יָכוֹל אִם בָּא זְאֵב וְגָרַר הַגְּדִי בְּרַגְלוֹ אוֹ בִּזְנָבוֹ אוֹ בְּאָזְנוֹ וְרָדַף אָדָם וְהִצִּילוֹ מִפִּיו יִהְיֶה אָסוּר שֶׁהֲרֵי נִטְרַף תַּלְמוּד לוֹמַר (שמות כב ל) "וּבָשָׂר בַּשָּׂדֶה טְרֵפָה" וְגוֹ' (שמות כב ל) "לַכֶּלֶב תַּשְׁלִיכוּן אֹתוֹ". עַד שֶׁיַּעֲשֶׂה אוֹתָהּ בָּשָׂר הָרְאוּיָה לַכֶּלֶב. הָא לָמַדְתָּ שֶׁהַטְּרֵפָה הָאֲמוּרָה בַּתּוֹרָה הִיא שֶׁטָּרְפָה אוֹתוֹ חַיַּת הַיַּעַר וְשָׁבְרָה אוֹתָהּ וְנָטָה לָמוּת וַעֲדַיִן לֹא מֵתָה. אַף עַל פִּי שֶׁקָּדַם וּשְׁחָטָהּ קֹדֶם שֶׁתָּמוּת הֲרֵי זוֹ אֲסוּרָה מִשּׁוּם טְרֵפָה הוֹאִיל וְאִי אֶפְשָׁר שֶׁתִּחְיֶה מִמַּכָּה זוֹ הַבָּאָה עָלֶיהָ:
 
 
-If an animal that is mortally wounded is forbidden, shall we say that if a wolf or a lion comes and drags a kid by its foot, its tail, or its ear, and a man pursues [the beast] and saves [the kid], it will be forbidden, because it was attacked?¹⁷ The Torah states: "Do not eat meat [from an animal that was] mortally wounded (*trefe*) in the field. Cast it to the dogs." [An animal is not considered *trefe*] unless it was brought to a state that its meat is fit [only] for the dogs. Thus we have learned that the term *trefe* employed by the Torah refers to [an animal] that was attacked by a wild beast and battered by it that has not died yet. Even if the person hurries and slaughters it before it dies, it is forbidden as*trefe*. For it is impossible that it will live after suffering such wounds.
+If an animal that is mortally wounded is forbidden, shall we say that if a wolf or a lion comes and drags a kid by its foot, its tail, or its ear, and a man pursues [the beast] and saves [the kid], it will be forbidden, because it was attacked?¹⁷ The Torah states: "Do not eat meat [from an animal that was] mortally wounded (*trefe*) in the field. Cast it to the dogs." [An animal is not considered *trefe*] unless it was brought to a state that its meat is fit [only] for the dogs. Thus we have learned that the term *trefe* employed by the Torah refers to [an animal] that was attacked by a wild beast and battered by it that has not died yet. Even if the person hurries and slaughters it before it dies, it is forbidden as *trefe*. For it is impossible that it will live after suffering such wounds.
 
 footnotes:
 ¹⁷ The term trefe literally means "preyed upon." Our translation "mortally wounded" is the halachic definition as the Rambam proceeds to explain.
@@ -11598,7 +11598,7 @@ footnotes:
 נִמְצֵאתָ לָמֵד שֶׁהַתּוֹרָה אָסְרָה הַמֵּתָה וְהִיא הַנְּבֵלָה. וְאָסְרָה הַנּוֹטָה לָמוּת מֵחֲמַת מַכּוֹתֶיהָ וְאַף עַל פִּי שֶׁעֲדַיִן לֹא מֵתָה וְהִיא הַטְּרֵפָה. וּכְשֵׁם שֶׁלֹּא תַּחֲלֹק בְּמִיתָה בֵּין מֵתָה מֵחֲמַת עַצְמָהּ בֵּין שֶׁנָּפְלָה וָמֵתָה בֵּין שֶׁחֲנָקָהּ עַד שֶׁמֵּתָה בֵּין שֶׁדְּרָסַתָּה חַיָּה וַהֲרָגַתָּה. כָּךְ לֹא תַּחֲלֹק בְּנוֹטָה לָמוּת בֵּין שֶׁטְּרָפַתָּה חַיָּה וּשְׁבָרַתָּה בֵּין שֶׁנָּפְלָה מִן הַגַּג וְנִשְׁתַּבְּרוּ רֹב צַלְעוֹתֶיהָ בֵּין שֶׁנָּפְלָה וְנִתְרַסְּקוּ אֵיבָרֶיהָ בֵּין שֶׁזָּרַק בָּהּ חֵץ וְנָקַב לִבָּהּ אוֹ רֵאָתָהּ בֵּין שֶׁבָּא לָהּ חלִי מֵחֲמַת עַצְמָהּ וְנָקַב לִבָּהּ אוֹ רֵאָתָהּ אוֹ שִׁבֵּר רֹב צַלְעוֹתֶיהָ וְכַיּוֹצֵא בָּהֶן. הוֹאִיל וְהִיא נוֹטָה לָמוּת מִכָּל מָקוֹם הֲרֵי זוֹ טְרֵפָה. בֵּין שֶׁהָיָה הַגּוֹרֵם בִּידֵי בָּשָׂר וָדָם בֵּין שֶׁהָיָה בִּידֵי שָׁמַיִם. אִם כֵּן לָמָּה נֶאֱמַר בַּתּוֹרָה (שמות כב ל) "טְרֵפָה". דִּבֵּר הַכָּתוּב בַּהוֹוֶה. שֶׁאִם לֹא תֹּאמַר כֵּן לֹא תֵּאָסֵר אֶלָּא אוֹתָהּ שֶׁנִּטְרְפָה בַּשָּׂדֶה אֲבָל אִם נִטְרְפָה בֶּחָצֵר לֹא תֵּאָסֵר. הָא לָמַדְתָּ שֶׁאֵין הַכָּתוּב מְדַבֵּר אֶלָּא בַּהוֹוֶה:
 
 
-Thus we have learned that the Torah forbade [an animal] that died, a*nevelah*, and it forbade one that was on the verge of death because of its wounds even though it has not died yet, i.e., a *trefe*.
+Thus we have learned that the Torah forbade [an animal] that died, a *nevelah*, and it forbade one that was on the verge of death because of its wounds even though it has not died yet, i.e., a *trefe*.
 Now we do not make a distinction with regard to an animal that has died regardless of whether it died naturally, it fell and died, it was strangled until it died, or it was attacked by a wild beast who killed it. Similarly, we do not make a distinction between an animal that is on the verge of death, regardless of whether it was attacked by an animal and battered, fell from the roof and broke the majority of its ribs,¹⁸ fell and crushed its limbs, it was shot with an arrow and its heart or lung pierced, it developed an illness that caused its heart or lung to be perforated, one broke the majority of its ribs, or the like. Since it is on the verge of death regardless of the cause, it is a *trefe*. [This applies] whether [its wound] was caused by flesh and blood or by God's hand.
 If so, why does the Torah use the term *trefe*? For Scripture speaks with regard to prevalent situations.¹⁹ [We are forced] to say this. If not, only an animal that was mortally wounded in the field would be forbidden.²⁰ One that is mortally wounded in a courtyard would not be forbidden. Thus we learn that Scripture [is employing this example,] only because it speaks with regard to prevalent situations.
 
@@ -11729,7 +11729,7 @@ footnotes:
 כָּל אִסּוּרִין שֶׁבַּתּוֹרָה אֵין מִצְטָרְפִין זֶה עִם זֶה חוּץ מֵאִסּוּרֵי נָזִיר כְּמוֹ שֶׁיִּתְבָּאֵר שָׁם. לְפִיכָךְ הַלּוֹקֵחַ מְעַט חֵלֶב וּמְעַט דָּם וּמְעַט בְּשַׂר בְּהֵמָה טְמֵאָה וּמְעַט בְּשַׂר נְבֵלָה וּמְעַט בְּשַׂר דָּג טָמֵא וּמְעַט בְּשַׂר עוֹף טָמֵא וְכַיּוֹצֵא בָּאֵלּוּ מִשְּׁאָר הָאִסּוּרִין וְצֵרֵף מִן הַכּל כְּזַיִת וַאֲכָלוֹ אֵינוֹ לוֹקֶה וְדִינוֹ כְּדִין אוֹכֵל חֲצִי שִׁעוּר:
 
 
-None of the substances prohibited by the Torah can be combined with each other [to reach the minimum measure for which one is liable for lashes] with the exception of the prohibitions that apply to a nazarite, as explained in that source.³⁹ Therefore when a person takes a small amount of fat, a small amount of blood, a small amount of the meat of a non-kosher animal, a small amount of the meat of a*nevelah*, a small amount of the meat of a non-kosher fish, a small amount of the meat of a non-kosher fowl, or the like from other prohibited substances, although he collects an olive-sized portion from the entire mixture and partakes of it, he is not liable for lashes. He is bound by the laws that apply when one eats half the minimum measure [of a forbidden] substance.⁴⁰
+None of the substances prohibited by the Torah can be combined with each other [to reach the minimum measure for which one is liable for lashes] with the exception of the prohibitions that apply to a nazarite, as explained in that source.³⁹ Therefore when a person takes a small amount of fat, a small amount of blood, a small amount of the meat of a non-kosher animal, a small amount of the meat of a *nevelah*, a small amount of the meat of a non-kosher fish, a small amount of the meat of a non-kosher fowl, or the like from other prohibited substances, although he collects an olive-sized portion from the entire mixture and partakes of it, he is not liable for lashes. He is bound by the laws that apply when one eats half the minimum measure [of a forbidden] substance.⁴⁰
 
 footnotes:
 ³⁹ As stated in Hilchot Nazirut 5:3, although there are separate prohibitions against eating raisins, grape peels, grape seeds, and partaking of wine, if one combined all these substances together, one is liable.
@@ -11744,8 +11744,8 @@ footnotes:
 כָּל הַנְּבֵלוֹת מִצְטָרְפוֹת זוֹ עִם זוֹ. וּנְבֵלָה מִצְטָרֶפֶת עִם טְרֵפָה. וְכֵן כָּל בְּהֵמָה וְחַיָּה הַטְּמֵאִים מִצְטָרְפִין זֶה עִם זֶה. אֲבָל בְּשַׂר נְבֵלָה עִם בְּשַׂר בְּהֵמָה טְמֵאָה אֵין מִצְטָרְפִין. כֵּיצַד. הַלּוֹקֵחַ מִנִּבְלַת הַשּׁוֹר וְנִבְלַת הַצְּבִי וְנִבְלַת הַתַּרְנְגוֹל וְקִבֵּץ מִן הַכּל כְּזַיִת בָּשָׂר וַאֲכָלוֹ לוֹקֶה. וְכֵן אִם קִבֵּץ חֲצִי זַיִת מִנִּבְלַת בְּהֵמָה טְהוֹרָה וַחֲצִי זַיִת מִן הַטְּרֵפָה אוֹ חֲצִי זַיִת מִבְּשַׂר נְבֵלָה וַחֲצִי זַיִת מִבָּשָׂר מִן הַחַי מִן הַטְּהוֹרָה וַאֲכָלוֹ לוֹקֶה. וְכֵן בְּשַׂר הַגָּמָל וְהַחֲזִיר וְהָאַרְנֶבֶת שֶׁקִּבֵּץ מִכֻּלָּם כְּזַיִת וַאֲכָלוֹ לוֹקֶה. אֲבָל אִם צֵרֵף חֲצִי זַיִת מִנִּבְלַת הַשּׁוֹר וַחֲצִי זַיִת מִבְּשַׂר הַגָּמָל אֵינָן מִצְטָרְפִין. וְכֵן כָּל כַּיּוֹצֵא בָּזֶה. וְכֵן בְּהֵמָה טְמֵאָה וְעוֹף טָמֵא אוֹ דָּג טָמֵא אֵין בְּשַׂר שְׁנֵיהֶן מִצְטָרֵף. לְפִי שֶׁהֵן שְׁנֵי שֵׁמוֹת. שֶׁהֲרֵי כָּל אֶחָד מֵהֶן בְּלָאו בִּפְנֵי עַצְמוֹ כְּמוֹ שֶׁבֵּאַרְנוּ. אֲבָל כָּל הָעוֹפוֹת הַטְּמֵאִין מִצְטָרְפִין כְּמוֹ שֶׁמִּצְטָרְפִין כָּל בְּהֵמָה וְחַיָּה הַטְּמֵאִין. זֶה הַכְּלָל כָּל שֶׁאִסּוּרָן בְּלָאו אֶחָד מִצְטָרְפִין. בִּשְׁנֵי לָאוִין אֵין מִצְטָרְפִין. חוּץ מִנְּבֵלָה וּטְרֵפָה הוֹאִיל וְהַטְּרֵפָה תְּחִלַּת נְבֵלָה הִיא:
 
 
-All [types of] *nevelot* may be combined together. A*nevelah* may be combined with a *trefe*. All the non-kosher animals and wild beasts may be combined with each other. But the meat of a *nevelah* and the meat of a non-kosher animal may not be combined.
-What is implied? When one takes [some meat] from a *nevelah* of an ox, some from the *nevelah* of a deer, some from the *nevelah* of a chicken and combined it so that he has an olive-sized portion of meat, he is liable for lashes if he eats it. Similarly, if he collected half of an olive-sized portion from the *nevelah* of a kosher animal and half of an olive-sized portion from a*trefe*, or half of an olive-sized portion from the meat of a *nevelah* and half from meat taken from a living kosher animal,⁴¹ he is liable if he eats it. Similarly, if he collects an olive-sized portion [by combining] the meat of a camel, a pig, and a hare,⁴² he is liable if he eats it.
+All [types of] *nevelot* may be combined together. A *nevelah* may be combined with a *trefe*. All the non-kosher animals and wild beasts may be combined with each other. But the meat of a *nevelah* and the meat of a non-kosher animal may not be combined.
+What is implied? When one takes [some meat] from a *nevelah* of an ox, some from the *nevelah* of a deer, some from the *nevelah* of a chicken and combined it so that he has an olive-sized portion of meat, he is liable for lashes if he eats it. Similarly, if he collected half of an olive-sized portion from the *nevelah* of a kosher animal and half of an olive-sized portion from a *trefe*, or half of an olive-sized portion from the meat of a *nevelah* and half from meat taken from a living kosher animal,⁴¹ he is liable if he eats it. Similarly, if he collects an olive-sized portion [by combining] the meat of a camel, a pig, and a hare,⁴² he is liable if he eats it.
 If, by contrast, he takes half of an olive-sized portion of a *nevelah* of an ox and half an olive-sized portion of a camel [an eats it], they are not combined.⁴³ Similar principles apply in all analogous situations. Similarly, the meat of a non-kosher animal, fowl, or fish are not combined for they involve different prohibitions. For each one is forbidden by a separate negative commandment, as we explained.⁴⁴ Nevertheless, all the forbidden species of fowl can be combined as may all the forbidden species of domesticated animals and wild beasts.
 This is the general principle: Whenever substances are included in the same prohibition, they may be combined. [If they are included] in two [separate] prohibitions, they are not combined. The [only] exceptions are a *nevelah* and a *trefe*. [The rationale is that] a *trefe* is the beginning of [an animal] becoming a *nevelah*.
 
@@ -11913,7 +11913,7 @@ footnotes:
 תָּלַשׁ אֵיבָר מִן הַחַי וְנִטְרְפָה בִּנְטִילָתוֹ וַאֲכָלוֹ חַיָּב שְׁתַּיִם. מִשּׁוּם אֵיבָר מִן הַחַי וּמִשּׁוּם טְרֵפָה שֶׁהֲרֵי שְׁנֵי הָאִסּוּרִין בָּאִין כְּאַחַת. וְכֵן הַתּוֹלֵשׁ חֵלֶב מִן הַחַי וַאֲכָלוֹ לוֹקֶה שְׁתַּיִם. מִשּׁוּם אֵיבָר מִן הַחַי וּמִשּׁוּם חֵלֶב. תָּלַשׁ חֵלֶב מִן הַטְּרֵפָה וַאֲכָלוֹ לוֹקֶה שָׁלֹשׁ:
 
 
-When a person rips a limb from a living animal and causes it to become *trefe* when doing so, he is doubly liable for partaking of it: once for [partaking of] a limb from a living animal and once for [partaking of] a*trefe*. Both of these prohibitions take effect at the same time.¹¹ Similarly, if one rips fat from a living animal and partakes of it, he is doubly liable: for [partaking of] a limb from a living animal and for [partaking of] fat.¹² If he rips fat from a*trefe* [animal], he is liable for [the violation of] three [negative commandments].¹³
+When a person rips a limb from a living animal and causes it to become *trefe* when doing so, he is doubly liable for partaking of it: once for [partaking of] a limb from a living animal and once for [partaking of] a *trefe*. Both of these prohibitions take effect at the same time.¹¹ Similarly, if one rips fat from a living animal and partakes of it, he is doubly liable: for [partaking of] a limb from a living animal and for [partaking of] fat.¹² If he rips fat from a *trefe* [animal], he is liable for [the violation of] three [negative commandments].¹³
 
 footnotes:
 ¹¹ This explains why the person is liable for the prohibition against partaking of a trefe, for seemingly, we should follow the principle "a prohibition does not fall on a substance which is already forbidden." This principle does not apply in this instance, for here, both prohibitions take effect at the same time. Hence, one does not take precedence over the other and the transgressor is liable for both. (See Hilchot Issurei Bi'ah 17:8-10; Chapter 14, Halachah 18, for explanation regarding these principles.)
@@ -12462,7 +12462,7 @@ footnotes:
 
 
 When a person willfully eats an olive-sized portion of forbidden fat,¹ he is liable for *kerat*. If he partakes of it inadvertently, he must bring a fixed sin-offering.
-It is explicitly stated in the Torah that he is liable for partaking² [of the fat] of the three species of kosher domesticated animals alone, as [Leviticus 7:23] states: "Do not partake of any fat from an ox, lamb, or goat."³ [This applies] whether one partakes of fat from an animal that is ritually slaughtered or one partakes of fat from a*nevelah* or a *trefe* [from a kosher species].⁴ With regard to other domesticated animals and wild beasts, whether non-kosher or kosher, their fat is comparable to their meat.⁵ Similarly, the fat of a stillborn fetus of the three species of kosher animals is comparable to its flesh. When one partakes of an olive-sized portion of it, one is liable for lashes for partaking of a *nevelah*.⁶
+It is explicitly stated in the Torah that he is liable for partaking² [of the fat] of the three species of kosher domesticated animals alone, as [Leviticus 7:23] states: "Do not partake of any fat from an ox, lamb, or goat."³ [This applies] whether one partakes of fat from an animal that is ritually slaughtered or one partakes of fat from a *nevelah* or a *trefe* [from a kosher species].⁴ With regard to other domesticated animals and wild beasts, whether non-kosher or kosher, their fat is comparable to their meat.⁵ Similarly, the fat of a stillborn fetus of the three species of kosher animals is comparable to its flesh. When one partakes of an olive-sized portion of it, one is liable for lashes for partaking of a *nevelah*.⁶
 
 footnotes:
 ¹ The term forbidden fat refers to the Hebrew term cheilev, to distinguish it from shuman which refers to fat that may be eaten. Unless otherwise mentioned, the term "fat" in this text will refer to forbidden fat.
@@ -12481,7 +12481,7 @@ footnotes:
 הָאוֹכֵל מֵחֵלֶב נְבֵלָה וּטְרֵפָה חַיָּב מִשּׁוּם אוֹכֵל חֵלֶב וּמִשּׁוּם אוֹכֵל נְבֵלָה וּטְרֵפָה מִתּוֹךְ שֶׁנּוֹסָף הָאִסּוּר בִּבְשָׂרָהּ שֶׁהָיָה מֻתָּר נוֹסָף עַל הַחֵלֶב וּלְפִיכָךְ לוֹקֶה שְׁתַּיִם:
 
 
-When a person partakes of the fat of a *nevelah* or a*trefe*, he is liable for partaking of fat and for partaking of a *nevelah* or a*trefe*. [The rationale]⁷ is that since a prohibition is added to its meat - for it was permitted beforehand - it is also added to its fat.⁸ Hence one is liable for two sets of lashes.
+When a person partakes of the fat of a *nevelah* or a *trefe*, he is liable for partaking of fat and for partaking of a *nevelah* or a *trefe*. [The rationale]⁷ is that since a prohibition is added to its meat - for it was permitted beforehand - it is also added to its fat.⁸ Hence one is liable for two sets of lashes.
 
 footnotes:
 ⁷ I.e., why we do not follow the principle that one prohibition does not fall upon another.
@@ -12526,7 +12526,7 @@ footnotes:
 שְׁלֹשָׁה חֲלָבִים הֵן שֶׁחַיָּבִין עֲלֵיהֶן כָּרֵת. חֵלֶב שֶׁעַל הַקֶּרֶב וְשֶׁעַל שְׁתֵּי הַכְּלָיוֹת וְשֶׁעַל הַכְּסָלִים. אֲבָל הָאַלְיָה מֻתֶּרֶת בַּאֲכִילָה. לֹא נִקְרֵאת חֵלֶב אֶלָּא לְעִנְיַן קָרְבָּן בִּלְבַד כְּמוֹ שֶׁנִּקְרְאוּ חֲלָבִים כְּלָיוֹת וְיוֹתֶרֶת הַכָּבֵד לְעִנְיַן קָרְבָּן. כְּמוֹ שֶׁאַתָּה אוֹמֵר (בראשית מה יח) "חֵלֶב הָאָרֶץ" וְ(דברים לב יד) "חֵלֶב כִּלְיוֹת חִטָּה" שֶׁהוּא טוּבָם. וּלְפִי שֶׁמְּרִימִין דְּבָרִים אֵלּוּ מִן הַקָּרְבָּן לִשְׂרֵפָה לַשֵּׁם נִקְרְאוּ חֵלֶב. שֶׁאֵין שֵׁם דָּבָר טוֹב אֶלָּא הַמּוּרָם לַשֵּׁם. וּלְכָךְ נֶאֱמַר בִּתְרוּמַת מַעֲשֵׂר (במדבר יח ל לב) "בַּהֲרִימְכֶם אֶת חֶלְבּוֹ מִמֶּנּוּ":
 
 
-There are three types of forbidden fat for which one is liable for*kerat*: the fat on the digestive organs, on both kidneys, and on the flanks. The fat-tail, by contrast, is permitted to be eaten.¹³ It is called fat only with regard to the sacrifices, just as the kidneys and the large lobe of the liver are referred to as "fat" with regard to the sacrifices.¹⁴ Similarly, we find the expressions¹⁵ "the fat of the land," and "wheat as fat as kidneys" [where the intent is not "fat,"] but "choice."
+There are three types of forbidden fat for which one is liable for *kerat*: the fat on the digestive organs, on both kidneys, and on the flanks. The fat-tail, by contrast, is permitted to be eaten.¹³ It is called fat only with regard to the sacrifices, just as the kidneys and the large lobe of the liver are referred to as "fat" with regard to the sacrifices.¹⁴ Similarly, we find the expressions¹⁵ "the fat of the land," and "wheat as fat as kidneys" [where the intent is not "fat,"] but "choice."
 Since these entities are being raised up from the sacrifice to be consumed with fire for God, they are called "the fat," i.e., the choice portion, for there is nothing more choice than the portion consumed with fire for God. For this reason, with regard to *terumat ma'aser*¹⁶ [Numbers 18:30] states: "When you raise up its *fat* from it."¹⁷
 
 footnotes:
@@ -12880,7 +12880,7 @@ footnotes:
 הָאוֹכֵל גִּיד הַנָּשֶׁה שֶׁל נְבֵלָה אוֹ שֶׁל טְרֵפָה אוֹ שֶׁל עוֹלָה חַיָּב שְׁתַּיִם. מִתּוֹךְ שֶׁנִּכְלָל בְּאִסּוּר שְׁאָר גּוּפָהּ שֶׁהָיָה מֻתָּר נִכְלָל גַּם הַגִּיד וְנוֹסָף עָלָיו אִסּוּר אַחֵר:
 
 
-When a person partakes of a *gid hanesheh* from a*nevelah*, a *trefe*, or an animal consecrated as a burnt offering, he is liable for two [sets of lashes]. Since [the prohibition]¹⁷ includes the remainder of its body which was permitted, it also includes the *gid* and causes another prohibition to be added to it.¹⁸
+When a person partakes of a *gid hanesheh* from a *nevelah*, a *trefe*, or an animal consecrated as a burnt offering, he is liable for two [sets of lashes]. Since [the prohibition]¹⁷ includes the remainder of its body which was permitted, it also includes the *gid* and causes another prohibition to be added to it.¹⁸
 
 footnotes:
 ¹⁷ I.e., the prohibition against partaking of a nevelah, trefe, or burnt offering.
@@ -12895,7 +12895,7 @@ footnotes:
 הַנּוֹטֵל גִּיד הַנָּשֶׁה צָרִיךְ לְחַטֵּט אַחֲרָיו עַד שֶׁלֹּא יַשְׁאִיר מִמֶּנּוּ כְּלוּם. וְנֶאֱמָן הַטַּבָּח עַל גִּיד הַנָּשֶׁה כְּשֵׁם שֶׁנֶּאֱמָן עַל הַחֵלֶב. וְאֵין לוֹקְחִין בָּשָׂר מִכָּל טַבָּח אֶלָּא אִם הָיָה אָדָם כָּשֵׁר וּמֻחְזָק בְּכַשְׁרוּת הוּא שֶׁשּׁוֹחֵט לְעַצְמוֹ וּמוֹכֵר וְנֶאֱמָן:
 
 
-One who removes the *gid hanesheh* must ferret out all traces of it until nothing remains.¹⁹ A butcher's word is accepted with regard to the*gid hanesheh*,²⁰ just as it is accepted with regard to forbidden fat. [Accordingly,] we do not purchase meat from every butcher, [only from] an upright man who has established a reputation for observance.²¹ If he slaughters meat himself and sells it, his word is accepted.
+One who removes the *gid hanesheh* must ferret out all traces of it until nothing remains.¹⁹ A butcher's word is accepted with regard to the *gid hanesheh*,²⁰ just as it is accepted with regard to forbidden fat. [Accordingly,] we do not purchase meat from every butcher, [only from] an upright man who has established a reputation for observance.²¹ If he slaughters meat himself and sells it, his word is accepted.
 
 footnotes:
 ¹⁹ Since the gid hanesheh and the gid forbidden by Rabbinic decree subdivide into several branches, this is a rather difficult task. For this reason, in most sectors of the Jewish community today, it is customary not to eat the hind-quarters of an animal. Accordingly, several cuts of meat, e.g., sirloin steak, are not available from kosher butchers.
@@ -12925,7 +12925,7 @@ footnotes:
 טַבָּח הַנֶּאֱמָן לִמְכֹּר בָּשָׂר וְנִמְצָא בְּשַׂר נְבֵלָה אוֹ בְּשַׂר טְרֵפָה יוֹצֵא מִתַּחַת יָדוֹ. מַחֲזִיר אֶת הַדָּמִים לַבְּעָלִים ומְשַׁמְּתִין אוֹתוֹ וּמַעֲבִירִין אוֹתוֹ. וְאֵין לוֹ תַּקָּנָה לְעוֹלָם לִקַּח מִמֶּנּוּ בָּשָׂר עַד שֶׁיֵּלֵךְ לְמָקוֹם שֶׁאֵין מַכִּירִין אוֹתוֹ וְיַחֲזִיר אֲבֵדָה בְּדָבָר חָשׁוּב אוֹ יִשְׁחֹט לְעַצְמוֹ וְיוֹצִיא טְרֵפָה לְעַצְמוֹ בְּמָמוֹן חָשׁוּב שֶׁוַּדַּאי עָשָׂה תְּשׁוּבָה בְּלֹא הַעֲרָמָה:
 
 
-[The following rules apply when] a butcher is considered as trustworthy to sell meat, but it is discovered that he sold meat that was *nevelah* or*trefe*. He must return the money to its owners.²³ He is placed under a ban of ostracism and is removed from his position.²⁴
+[The following rules apply when] a butcher is considered as trustworthy to sell meat, but it is discovered that he sold meat that was *nevelah* or *trefe*. He must return the money to its owners.²³ He is placed under a ban of ostracism and is removed from his position.²⁴
 There is no way that he can correct [his act] so that people [will be allowed] to purchase meat from him until he goes to a place where his identity is unknown²⁵and returns a lost object of significant worth or slaughters an animal for his own self and has it declared *trefe* although it involves a significant financial loss. For these actions indicate that he certainly repented without any [intent to] deceive.²⁶
 
 footnotes:
@@ -13486,7 +13486,7 @@ footnotes:
 סַכִּין שֶׁחָתַךְ בָּהּ בָּשָׂר צָלִי וְחָזַר וְחָתַךְ בָּהּ צְנוֹן וְכַיּוֹצֵא בּוֹ מִדְּבָרִים חֲרִיפִין אָסוּר לְאָכְלָן בְּכוּתָח. אֲבָל אִם חָתַךְ בָּהּ בָּשָׂר וְחָזַר וְחָתַךְ בָּהּ קִישׁוּת אוֹ אֲבַטִּיחַ גּוֹרֵד מְקוֹם הַחֲתָךְ וְאוֹכֵל הַשְּׁאָר בְּחָלָב:
 
 
-When a knife was used to cut roasted meat⁸⁵ and then was used to cut radish or other sharp foods, it is forbidden to eat them together with*kutach*.⁸⁶ If, however, one cut meat [with a knife] and afterwards cut zucchini or watermelon,⁸⁷ one should scrape away the place where the cut was made and the remainder may be eaten with milk.
+When a knife was used to cut roasted meat⁸⁵ and then was used to cut radish or other sharp foods, it is forbidden to eat them together with *kutach*.⁸⁶ If, however, one cut meat [with a knife] and afterwards cut zucchini or watermelon,⁸⁷ one should scrape away the place where the cut was made and the remainder may be eaten with milk.
 
 footnotes:
 ⁸⁵ The Rambam's wording implies that the meat was hot (Radbaz). This ruling applies also to hot cooked meat (Kessef Mishneh). There are opinions that maintain that this ruling also applies when the meat was cold (Radbaz).
@@ -13567,7 +13567,7 @@ footnotes:
 כָּל אִסּוּרִין שֶׁאָמַרְנוּ הֵן בְּמִינֵי נֶפֶשׁ חַיָּה. וְיֵשׁ אִסּוּרִין אֲחֵרִים שֶׁל תּוֹרָה בְּזֶרַע הָאָרֶץ וְהֵן הֶחָדָשׁ וְכִלְאֵי הַכֶּרֶם וְהַטֶּבֶל וְהָעָרְלָה:
 
 
-All the prohibitions we mentioned involve living beings. There are also other Scriptural prohibitions that involve the produce of the earth. They include:*chadash, kilai hakerem, tevel,* and *orlah*.¹
+All the prohibitions we mentioned involve living beings. There are also other Scriptural prohibitions that involve the produce of the earth. They include: *chadash, kilai hakerem, tevel,* and *orlah*.¹
 
 footnotes:
 ¹ The Rambam proceeds to define each of these terms in the subsequent halachot. The prohibitions the Rambam mentions in this chapter apply universally. There are other prohibitions involving the consumption of agricultural products that apply with regard to non-priests, e.g., terumah, as explained in Sefer Zeraim and others involving the sacrifices as explained in Sefer HaAvodah (Radbaz).
@@ -13581,7 +13581,7 @@ footnotes:
 הֶחָדָשׁ כֵּיצַד. כָּל אֶחָד מֵחֲמִשָּׁה מִינֵי תְּבוּאָה בִּלְבַד אָסוּר לֶאֱכל מֵהֶחָדָשׁ שֶׁלּוֹ קֹדֶם שֶׁיִּקָּרֵב הָעֹמֶר בְּט"ז בְּנִיסָן שֶׁנֶּאֱמַר (ויקרא כג יד) "וְלֶחֶם וְקָלִי וְכַרְמֶל לֹא תֹאכְלוּ". וְכָל הָאוֹכֵל כְּזַיִת חָדָשׁ קֹדֶם הַקְרָבַת הָעֹמֶר לוֹקֶה מִן הַתּוֹרָה בְּכָל מָקוֹם וּבְכָל זְמַן בֵּין בָּאָרֶץ בֵּין בְּחוּצָה לָאָרֶץ בֵּין בִּפְנֵי הַבַּיִת בֵּין שֶׁלֹּא בִּפְנֵי הַבַּיִת. אֶלָּא שֶׁבִּזְמַן שֶׁיֵּשׁ מִקְדָּשׁ מִשֶּׁיִּקָּרֵב הָעֹמֶר הֻתַּר הֶחָדָשׁ בִּירוּשָׁלַיִם. וְהַמְּקוֹמוֹת הָרְחוֹקִין מֻתָּרִין אַחַר חֲצוֹת שֶׁאֵין בֵּית דִּין מִתְעַצְּלִין בּוֹ עַד אַחַר חֲצוֹת. וּבִזְמַן שֶׁאֵין בֵּית הַמִּקְדָּשׁ כָּל הַיּוֹם כֻּלּוֹ אָסוּר מִן הַתּוֹרָה. וּבַזְּמַן הַזֶּה בִּמְקוֹמוֹת שֶׁעוֹשִׂין שְׁנֵי יָמִים טוֹבִים הֶחָדָשׁ אָסוּר כָּל יוֹם י"ז בְּנִיסָן עַד לָעֶרֶב מִדִּבְרֵי סוֹפְרִים:
 
 
-What is meant by *chadash*?² It is forbidden to partake of any of the five species of grain³ alone⁴ before the*omer*⁵ is offered on the sixteenth of Nisan, as [Leviticus 23:14] states: "You may not partake of bread, roasted kernels, or fresh kernels."⁶
+What is meant by *chadash*?² It is forbidden to partake of any of the five species of grain³ alone⁴ before the *omer*⁵ is offered on the sixteenth of Nisan, as [Leviticus 23:14] states: "You may not partake of bread, roasted kernels, or fresh kernels."⁶
 Anyone who partakes of an olive-sized portion of fresh grain before the offering of the *omer* is liable for lashes. [This applies] in every place and at all times, whether in *Eretz [Yisrael*] or in the Diaspora,⁷ whether at the time of the Temple or when the Temple is no longer standing.⁸
 [The only difference in observance is that] while the Temple is standing, once the *omer* has been offered, it is permitted [to partake of] new grain in Jerusalem. Distant places⁹ are permitted [to partake of new grain] after midday. For the court will not be indolent with regard to [the offering of *omer*] beyond midday.¹⁰ [Now] when the Temple is no longer standing, the entire day is forbidden according to Scriptural Law. In the present age, in the places where the festivals are observed for two days,¹¹ *chadash* is forbidden on the entire day of the seventeenth of Nisan until the evening according to Rabbinic Law.¹²
 
@@ -13637,7 +13637,7 @@ footnotes:
 
 
 [There is an unresolved halachic difficulty in the following situations:] Grain took root after the *omer*. One harvested it and sowed this wheat in the ground. Afterwards, the *omer* of the following year was offered, while these kernels of wheat were still in the ground.¹⁶ There is a doubt whether [the offering of] the *omer* caused [these kernels] to be permitted as if they had been stored in a jar or it did not cause them to be permitted, because they have been nullified in the ground.¹⁷ Therefore if a person collected them and partook of them, he is not liable for lashes, but [instead] is given stripes for rebellious conduct.
-Similarly, when a stalk reached a third of its growth before the offering of the*omer*,¹⁸ one uprooted it and then replanted it after the offering of the *omer,*and it increased in size. There is a doubt whether it is forbidden because of the increase in size until the offering of the *omer* the following year or it is not forbidden because it took root before the offering of the *omer*.¹⁹
+Similarly, when a stalk reached a third of its growth before the offering of the *omer*,¹⁸ one uprooted it and then replanted it after the offering of the *omer,* and it increased in size. There is a doubt whether it is forbidden because of the increase in size until the offering of the *omer* the following year or it is not forbidden because it took root before the offering of the *omer*.¹⁹
 
 footnotes:
 ¹⁶ And had not sprouted (Shulchan Aruch (Yoreh De'ah 293:4).
@@ -13686,7 +13686,7 @@ footnotes:
 בַּמֶּה דְּבָרִים אֲמוּרִים שֶׁנִּזְרְעוּ בְּאֶרֶץ יִשְׂרָאֵל. אֲבָל בְּחוּצָה לָאָרֶץ כִּלְאֵי הַכֶּרֶם מִדִּבְרֵי סוֹפְרִים. וּבְהִלְכוֹת כִּלְאַיִם יִתְבָּאֵר אֵי זֶה מִין אָסוּר בְּכִלְאֵי הַכֶּרֶם וְאֵי זֶה מִין אֵינוֹ אָסוּר וְהֵיאַךְ יֶאֱסֹר וּמָתַי יֵאָסֵר וְאֵי זֶה דָּבָר מְקַדֵּשׁ וְאֵי זֶה אֵינוֹ מְקַדֵּשׁ:
 
 
-When does the above²⁶ apply? When they were sown in *Eretz Yisrael.²⁷*In the Diaspora, by contrast, *kilai hakerem* are forbidden by Rabbinic decree.
+When does the above²⁶ apply? When they were sown in *Eretz Yisrael.²⁷* In the Diaspora, by contrast, *kilai hakerem* are forbidden by Rabbinic decree.
 In *Hilchot Kelayim*,²⁸ it will be explained which species are forbidden as *kilai hakerem* and which are not forbidden, how they become forbidden, when they become forbidden, in which situations, produce causes vines to become "hallowed," and when they do not cause them to become "hallowed."
 
 footnotes:
@@ -13719,7 +13719,7 @@ footnotes:
 בַּמֶּה דְּבָרִים אֲמוּרִים בְּנוֹטֵעַ בְּאֶרֶץ יִשְׂרָאֵל שֶׁנֶּאֱמַר (ויקרא יט כג) "כִּי תָבֹאוּ אֶל הָאָרֶץ" וְגוֹ'. אֲבָל אִסּוּר עָרְלָה בְּחוּצָה לָאָרֶץ הֲלָכָה לְמשֶׁה מִסִּינַי שֶׁוַּדַּאי הָעָרְלָה בְּחוּצָה לָאָרֶץ אֲסוּרָה וּסְפֵקָהּ מֻתָּר. וּבְהִלְכוֹת מַעֲשֵׂר שֵׁנִי יִתְבָּאֵר דְּבָרִים הָאֲסוּרִין מִשּׁוּם עָרְלָה וּדְבָרִים הַמֻּתָּרִין:
 
 
-When does this apply? When one plants in *Eretz Yisrael*, as [the above] verse states: "When you enter the land...." With regard to the prohibition against *orlah*in the Diaspora, it is a *halachah* transmitted to Moses at Sinai³² that fruit that is definitely *orlah* is forbidden. If there is a doubt regarding the matter, it is permitted. In *Hilchot Ma'aaser Sheni*,³³ it will be explained which [growths] are forbidden as *orlah* and which are permitted.³⁴
+When does this apply? When one plants in *Eretz Yisrael*, as [the above] verse states: "When you enter the land...." With regard to the prohibition against *orlah* in the Diaspora, it is a *halachah* transmitted to Moses at Sinai³² that fruit that is definitely *orlah* is forbidden. If there is a doubt regarding the matter, it is permitted. In *Hilchot Ma'aaser Sheni*,³³ it will be explained which [growths] are forbidden as *orlah* and which are permitted.³⁴
 
 footnotes:
 ³² I.e., an element of the Oral Tradition that has no explicit source in the Written Law.
@@ -13767,7 +13767,7 @@ footnotes:
 חָבִית יַיִן הַנִּמְצֵאת טְמוּנָה בְּפַרְדֵּס שֶׁל עָרְלָה אֲסוּרָה בִּשְׁתִיָּה וּמֻתֶּרֶת בַּהֲנָיָה שֶׁאֵין הַגַּנָּב גּוֹנֵב מִמָּקוֹם וְטוֹמֵן בּוֹ. אֲבָל עֲנָבִים הַנִּמְצָאִין טְמוּנִים שָׁם אֲסוּרִים שֶׁמָּא מִשָּׁם נִלְקְטוּ וְהִצְנִיעָן שָׁם:
 
 
-It is forbidden⁴⁰ to drink a jug of wine that is found hidden in an orchard [whose produce is]*orlah*. It is permitted to benefit from it. [The rationale is] that a thief will not steal from a place and hide [what he stole] there. Grapes that are hidden there are forbidden, lest they have been harvested from there and stored away there.
+It is forbidden⁴⁰ to drink a jug of wine that is found hidden in an orchard [whose produce is] *orlah*. It is permitted to benefit from it. [The rationale is] that a thief will not steal from a place and hide [what he stole] there. Grapes that are hidden there are forbidden, lest they have been harvested from there and stored away there.
 
 footnotes:
 ⁴⁰ This represents the Rambam's interpretation of Bava Batra 24a. Others interpret that passage as stating that we are even permitted to partake of the wine. This is the view quoted by the Shulchan Aruch (Yoreh De'ah 294:11). Tosafot questions: Why isn't the wine forbidden as yayin nesech, wine touched by a gentile? They reply that we assume that the thieves were Jewish. Thus if there is reason to think that the thieves are gentile, the wine is forbidden (Siftei Cohen 294:22).
@@ -13884,7 +13884,7 @@ footnotes:
 אֲבָל הָאוֹכֵל מִדָּבָר שֶׁנִּטְּלָה מִמֶּנּוּ תְּרוּמָה גְּדוֹלָה וּתְרוּמַת מַעֲשֵׂר וַעֲדַיִן לֹא הִפְרִישׁ מִמֶּנּוּ מַעַשְׂרוֹת וַאֲפִלּוּ לֹא נִשְׁאַר בּוֹ אֶלָּא מַעֲשַׂר עָנִי הֲרֵי זֶה לוֹקֶה מִשּׁוּם אוֹכֵל טֶבֶל. וְאֵין בּוֹ מִיתָה שֶׁאֵין עֲוֹן מִיתָה אֶלָּא בִּתְרוּמָה גְּדוֹלָה וּתְרוּמַת מַעֲשֵׂר:
 
 
-When, however, one partakes of food from which *terumah gedolah*and *terumat ma'aser*⁶³ have been separated, but from which tithes - even the tithes of the poor have not been separated - he is worthy of lashes for partaking of *tevel*. He is not worthy of death. For only with regard to*terumah gedolah* and *terumat ma'aser* is the sin worthy of death.⁶⁴
+When, however, one partakes of food from which *terumah gedolah* and *terumat ma'aser*⁶³ have been separated, but from which tithes - even the tithes of the poor have not been separated - he is worthy of lashes for partaking of *tevel*. He is not worthy of death. For only with regard to *terumah gedolah* and *terumat ma'aser* is the sin worthy of death.⁶⁴
 
 footnotes:
 ⁶³ Terumat Ma'aser should be separated after the tithes are separated. Nevertheless, after the fact, if one separated it beforehand, the separation is valid.
@@ -15252,7 +15252,7 @@ footnotes:
 אֲבָל אִם אָמַר לָהֶם אִכְלוּ וּשְׁתוּ בְּדִינָר זֶה. אוֹ שֶׁאָמַר לָהֶם אִכְלוּ וּשְׁתוּ עָלַי מִן הַחֶנְוָנִי וַאֲנִי פּוֹרֵעַ אַף עַל פִּי שֶׁנִּשְׁתַּעְבֵּד הוֹאִיל וְלֹא נִתְיַחֵד שִׁעְבּוּדוֹ הֲרֵי זֶה מֻתָּר וְאֵינוֹ חוֹשֵׁשׁ לֹא מִשּׁוּם יֵין נֶסֶךְ וְלֹא מִשּׁוּם שְׁבִיעִית וְלֹא מִשּׁוּם מַעֲשֵׂר:
 
 
-If, however, he told them: "Eat and drink the worth of this*dinar*," or "Eat and drink from the storekeeper on my account and I will pay him," this is permitted. Although the Jew becomes liable, his liability is not specifically related [to the foods from which the employees partake].⁵² [Therefore,] he need not be concerned, not about wine used as a libation, not about produce of the Sabbatical year, nor about untithed produce.⁵³
+If, however, he told them: "Eat and drink the worth of this *dinar*," or "Eat and drink from the storekeeper on my account and I will pay him," this is permitted. Although the Jew becomes liable, his liability is not specifically related [to the foods from which the employees partake].⁵² [Therefore,] he need not be concerned, not about wine used as a libation, not about produce of the Sabbatical year, nor about untithed produce.⁵³
 
 footnotes:
 ⁵² I.e., he undertakes a financial obligation to the storekeeper, but since he does not pay him the money beforehand, that obligation is not explicitly associated with the food or drink of which the worker partakes.
@@ -15303,7 +15303,7 @@ footnotes:
 כָּל אִסּוּרֵי מַאֲכָלוֹת שֶׁבַּתּוֹרָה שִׁעוּרָן בִּכְזַיִת בֵּינוֹנִי בֵּין לְמַלְקוֹת בֵּין לְכָרֵת בֵּין לְמִיתָה בִּידֵי שָׁמַיִם. וּכְבָר בֵּאַרְנוּ שֶׁכָּל הַמְחֻיָּב כָּרֵת אוֹ מִיתָה בִּידֵי שָׁמַיִם עַל מַאֲכָל לוֹקֶה:
 
 
-The minimum measure for which one is liable for partaking of any of the forbidden foods in the Torah is [the size of] an average olive.¹ [This applies] whether for lashes,*kerait*, ² or death at the hand of heaven.³ We already explained⁴ that anyone who is liable for *kerait* or death at the hand of heaven for [partaking of] forbidden food, should receive lashes.
+The minimum measure for which one is liable for partaking of any of the forbidden foods in the Torah is [the size of] an average olive.¹ [This applies] whether for lashes, *kerait*, ² or death at the hand of heaven.³ We already explained⁴ that anyone who is liable for *kerait* or death at the hand of heaven for [partaking of] forbidden food, should receive lashes.
 
 footnotes:
 ¹ The measure of "the size of an olive" cannot be determined by measuring an average olive today. Instead, this refers to a measure established by our Sages and is the subject of debate by later Rabbinic authorities. The Pri Chadash (Orach Chayim 486) states that the Rambam considers an olive as one-third the size of an egg with its shell (17.3 grams according to Shiurei Torah 3:13, 24 grams according to Chazon Ish). Tosafot, Chullin 103a, differs and defines an olive as one-half the size of a shelled egg (25.6 grams according to Shiurei Torah 3:12, 36 grams according to Chazon Ish). In practice, with regard to questions of Scriptural Law, the more stringent opinion should be followed. With regard to questions of Rabbinic Law, one may rely on the more lenient view.
@@ -15370,7 +15370,7 @@ footnotes:
 כְּבָר בֵּאַרְנוּ שֶׁכָּל אִסּוּרִין שֶׁבַּתּוֹרָה אֵין מִצְטָרְפִין זֶה עִם זֶה לִכְזַיִת. חוּץ מִבְּשַׂר נְבֵלָה עִם בְּשַׂר טְרֵפָה וְאִסּוּרֵי נָזִיר שֶׁיִּתְבָּאֲרוּ בִּמְקוֹמָן. וַחֲמֵשֶׁת מִינֵי תְּבוּאָה וּקְמָחִין שֶׁלָּהֶן וְהַבְּצֵקוֹת שֶׁלָּהֶן הַכּל מִצְטָרְפִים לִכְזַיִת בֵּין לְאִסּוּר חָמֵץ בְּפֶסַח. בֵּין לְאִסּוּר חָדָשׁ מִלִּפְנֵי הָעֹמֶר. בֵּין לְאִסּוּרֵי מַעֲשֵׂר שֵׁנִי וּתְרוּמוֹת:
 
 
-We already explained¹⁴ that all of the forbidden substances in the Torah are not combined with each other to reach the minimum measure of the size of an olive with the exception of the meat of a *nevelah* and the meat of a *trefe*¹⁵ and the prohibitions involving a nazirite,¹⁶ as explained in the appropriate places. The five types of grain,¹⁷ their flour, and the dough made from them all can be combined with each other to reach the minimum measure of the size of an olive with regard to the prohibition against leaven on Pesach, the prohibition against partaking of *chadash* before the offering of the*omer*,¹⁸ and the prohibitions involving the second tithe and the *terumot*.
+We already explained¹⁴ that all of the forbidden substances in the Torah are not combined with each other to reach the minimum measure of the size of an olive with the exception of the meat of a *nevelah* and the meat of a *trefe*¹⁵ and the prohibitions involving a nazirite,¹⁶ as explained in the appropriate places. The five types of grain,¹⁷ their flour, and the dough made from them all can be combined with each other to reach the minimum measure of the size of an olive with regard to the prohibition against leaven on Pesach, the prohibition against partaking of *chadash* before the offering of the *omer*,¹⁸ and the prohibitions involving the second tithe and the *terumot*.
 
 footnotes:
 ¹⁴ Chapter 4, Halachot 16 and 17.
@@ -15694,7 +15694,7 @@ Into what quantity [of a permitted substance] must a forbidden substance be mixe
 נִמְצֵאתָ לָמֵד שֶׁכָּל אִסּוּרִין שֶׁבַּתּוֹרָה. בֵּין אִסּוּרֵי מַלְקוֹת. בֵּין אִסּוּרֵי כָּרֵת. בֵּין אִסּוּרֵי הֲנָיָה. שֶׁנִּתְעָרְבוּ בַּמַּאֲכָל הַמֻּתָּר מִין בְּשֶׁאֵינוֹ מִינוֹ בְּנוֹתֵן טַעַם. מִין בְּמִינוֹ שֶׁאִי אֶפְשָׁר לַעֲמֹד עַל הַטַּעַם שִׁעוּרוֹ בְּשִׁשִּׁים אוֹ בְּמֵאָה אוֹ בְּמָאתַיִם. חוּץ מִיֵּין נֶסֶךְ מִפְּנֵי חֻמְרַת עַבוֹדָה זָרָה. וְחוּץ מִטֶּבֶל שֶׁהֲרֵי אֶפְשָׁר לְתַקְּנוֹ. וּמִפְּנֵי זֶה אוֹסְרִין בְּמִינָן בְּכָל שֶׁהֵן. וְשֶׁלֹּא בְּמִינָן בְּנוֹתֵן טַעַם כִּשְׁאָר כָּל הָאִסּוּרִין:
 
 
-Thus we learn from this that [the following laws apply] with regard to all of the prohibited substances in the Torah, whether those punishable by lashes or punishable by*kerait* or substances from which it is forbidden to benefit that become mixed with permitted substances. If the substances are of different types, [the mixture is forbidden] if the flavor is detectable.
+Thus we learn from this that [the following laws apply] with regard to all of the prohibited substances in the Torah, whether those punishable by lashes or punishable by *kerait* or substances from which it is forbidden to benefit that become mixed with permitted substances. If the substances are of different types, [the mixture is forbidden] if the flavor is detectable.
 If the substances are of the same type and thus it is impossible to detect the flavor [of the forbidden substance], we measure [whether there was] 60, 100, or 200 [times the amount of permitted substances]. The only exceptions are wine poured as a libation to a false deity, because of the severity [of the prohibition against] worship of a false deity¹⁵ and *tevel*, because it can be corrected.¹⁶ For that reason, even the slightest mixture of them with a substance of their type is forbidden. If they become mixed with substances of a different type, the matter is dependent on whether their flavor is detectable.
 
 footnotes:
@@ -15812,7 +15812,7 @@ footnotes:
 
 
 These are the measures which the Sages established: *Terumah, terumat ma'aser³⁹ challah*, and *bikkurim* become nullified [when the mixture is] 101 times the [original] amount. [In addition,] one must separate [a portion and give it to a priest].⁴⁰ [All of these sacred foods] are combined one with the other.⁴¹ Similarly, a slice of the showbread becomes nullified when mixed with slices of ordinary bread [if] the mixture is 101 times the original amount.⁴²
-What is implied? When a *se'ah* of flour from one of the above⁴³- or one *se'ah* from all of them [combined] - falls into 100*se'ah* of ordinary [flour] and [the flour] became mixed together,⁴⁴ one should separate one *se'ah* from the mixture for the *se'ah* that fell in originally. The remainder is permitted to all people.⁴⁵ If it fell into less than 100 *se'ah*, the entire mixture is *meduma*.⁴⁶
+What is implied? When a *se'ah* of flour from one of the above⁴³- or one *se'ah* from all of them [combined] - falls into 100 *se'ah* of ordinary [flour] and [the flour] became mixed together,⁴⁴ one should separate one *se'ah* from the mixture for the *se'ah* that fell in originally. The remainder is permitted to all people.⁴⁵ If it fell into less than 100 *se'ah*, the entire mixture is *meduma*.⁴⁶
 
 footnotes:
 ³⁹ The terumah which the Levites offer from the tithes they are given.
@@ -15834,7 +15834,7 @@ footnotes:
 
 
 *Orlah* and mixed species grown in a vineyard become nullified [when the mixture is] 201 times the [original] amount. The [two prohibitions] are combined one with the other,⁴⁷ and it is not necessary to separate any thing.⁴⁸
-What is implied? When a *revi'it* of wine which is *orlah* or which [came from grapes] grown together with mixed species in a vineyard - or one *revi'it* was combined from both prohibited substances - falls into 200*revi'iot* of wine, the entire mixture is permitted. It is not necessary to separate anything. If it falls into less than 200, it is forbidden to benefit from the entire [mixture].⁴⁹
+What is implied? When a *revi'it* of wine which is *orlah* or which [came from grapes] grown together with mixed species in a vineyard - or one *revi'it* was combined from both prohibited substances - falls into 200 *revi'iot* of wine, the entire mixture is permitted. It is not necessary to separate anything. If it falls into less than 200, it is forbidden to benefit from the entire [mixture].⁴⁹
 
 footnotes:
 ⁴⁷ Although they are separate and unrelated prohibitions, since it is forbidden to benefit from both of them and we derive the laws pertaining to one from the laws pertaining to the other, we rule that they may be combined (Orlah 2:1).
@@ -15850,7 +15850,7 @@ footnotes:
 וְלָמָּה צָרִיךְ לְהָרִים הַתְּרוּמָה וְלֹא יָרִים עָרְלָה וְכִלְאֵי הַכֶּרֶם. שֶׁהַתְּרוּמָה מָמוֹן כֹּהֲנִים. לְפִיכָךְ כָּל תְּרוּמָה שֶׁאֵין הַכֹּהֲנִים מַקְפִּידִין עָלֶיהָ כְּגוֹן תְּרוּמַת הַכְּלִיסִין וְהַחֲרוּבִין וּשְׂעוֹרִין שֶׁבֶּאֱדוֹם אֵינוֹ צָרִיךְ לְהָרִים:
 
 
-Why is it necessary to separate [a measure of] *terumah* and not a measure of *orlah* or mixed species from a vineyard? Because *terumah*is the property of the priests. Accordingly, any *terumah* which the priests are not concerned with, e.g., *terumah* from [low-grade] figs,⁵⁰ carobs, and Edomite barley, need not be separated.⁵¹
+Why is it necessary to separate [a measure of] *terumah* and not a measure of *orlah* or mixed species from a vineyard? Because *terumah* is the property of the priests. Accordingly, any *terumah* which the priests are not concerned with, e.g., *terumah* from [low-grade] figs,⁵⁰ carobs, and Edomite barley, need not be separated.⁵¹
 
 footnotes:
 ⁵⁰ Our translation is based on the Rambam's Commentary to the Mishnah (Terumot 11:4).
@@ -15866,7 +15866,7 @@ footnotes:
 
 
 Why was the measure doubled for *orlah* and mixed species grown in a vineyard? Because it is forbidden to benefit from them.⁵²
-Why did [the Sages] choose the figure of 100 for *terumot*? For*terumat ma'aser* is one hundredth of the entire crop,⁵³ and yet it causes the entire crop to be "sanctified,"⁵⁴ as [Numbers 18:29] states: "its sacred part."⁵⁵ Our Sages said: "An entity which must be separated from it sanctifies it if it returns to it.
+Why did [the Sages] choose the figure of 100 for *terumot*? For *terumat ma'aser* is one hundredth of the entire crop,⁵³ and yet it causes the entire crop to be "sanctified,"⁵⁴ as [Numbers 18:29] states: "its sacred part."⁵⁵ Our Sages said: "An entity which must be separated from it sanctifies it if it returns to it.
 
 footnotes:
 ⁵² Therefore they were treated more stringently. The Radbaz emphasizes that they are compared to terumah and not to other forbidden substances for the root kodesh is used with regard to them.
@@ -16137,7 +16137,7 @@ footnotes:
 אֵין צוֹלִין בְּשַׂר שְׁחוּטָה עִם בְּשַׂר נְבֵלָה אוֹ בְּהֵמָה טְמֵאָה בְּתַנּוּר אֶחָד. וְאַף עַל פִּי שֶׁאֵין נוֹגְעִין זֶה בָּזֶה. וְאִם צְלָאָן הֲרֵי זֶה מֻתָּר. וַאֲפִלּוּ הָיְתָה הָאֲסוּרָה שְׁמֵנָה הַרְבֵּה וְהַמֻּתֶּרֶת רָזָה שֶׁהָרֵיחַ אֵינוֹ אוֹסֵר. וְאֵינוֹ אוֹסֵר אֶלָּא טַעֲמוֹ שֶׁל אִסּוּר:
 
 
-One should not roast ritually slaughtered meat with the meat of a*nevelah* or the meat of a non-kosher species in one oven, even though they do not touch each other.⁹⁹ If one roasted them together, [the kosher meat] is permitted. [This applies] even if the forbidden meat was very succulent and the permitted meat was lean. For an aroma does not cause a substance to become forbidden; only the flavor of a forbidden substance does.
+One should not roast ritually slaughtered meat with the meat of a *nevelah* or the meat of a non-kosher species in one oven, even though they do not touch each other.⁹⁹ If one roasted them together, [the kosher meat] is permitted. [This applies] even if the forbidden meat was very succulent and the permitted meat was lean. For an aroma does not cause a substance to become forbidden; only the flavor of a forbidden substance does.
 
 footnotes:
 ⁹⁹ The Shulchan Aruch (Yoreh De'ah 108:1) quotes the Rambam's ruling forbidding roasting the two in the same oven, but allows for certain leniencies, e.g., the oven is very large or the substances are covered.
@@ -16222,7 +16222,7 @@ footnotes:
 כֵּיצַד. רִמּוֹן אֶחָד מֵרִמּוֹנֵי בְּדַן שֶׁהָיָה עָרְלָה וְנִתְעָרֵב בְּכַמָּה אֲלָפִים רִמּוֹנִים הַכּל אָסוּר בַּהֲנָיָה. וְכֵן חָבִית סְתוּמָה שֶׁל יֵין עָרְלָה אוֹ שֶׁל כִּלְאֵי הַכֶּרֶם שֶׁנִּתְעָרְבָה בְּכַמָּה אֲלָפִים חָבִיּוֹת סְתוּמוֹת הַכּל אֲסוּרִים בַּהֲנָיָה. וְכֵן שְׁאָר הַשִּׁבְעָה דְּבָרִים:
 
 
-What is implied? If one pomegranate from Baden that was *orlah* became mixed with several thousand other pomegranates, it is forbidden to benefit from the entire mixture.⁹ Similarly, if a sealed barrel of wine that is*orlah* or that is a product of mixed species from a vineyard that became mixed with several thousand sealed barrels, it is forbidden to benefit from the entire quantity.
+What is implied? If one pomegranate from Baden that was *orlah* became mixed with several thousand other pomegranates, it is forbidden to benefit from the entire mixture.⁹ Similarly, if a sealed barrel of wine that is *orlah* or that is a product of mixed species from a vineyard that became mixed with several thousand sealed barrels, it is forbidden to benefit from the entire quantity.
 
 footnotes:
 ⁹ I.e., all the pomegranates are considered as if they are the pomegranate that is orlah. The Radbaz mentions opinions that state that one may throw away the value of the forbidden pomegranate, but then benefit from the entire mixture. He, however, brings support for the Rambam's position. The Shulchan Aruch (Yoreh De'ah 101:1) appears to support the Rambam's ruling. Note, however, the comments of the Siftei Cohen 110:2 who writes that even though a Jew may not benefit from any one of the forbidden pomegranates himself, he may sell the entire mixture to a gentile, minus the price of the forbidden pomegranate. See also the notes to Halachah 7.
@@ -16335,7 +16335,7 @@ footnotes:
 נִתְפַּצְּעוּ אֱגוֹזִים אֵלּוּ שֶׁנֶּאֶסְרוּ כֻּלָּן מִפְּנֵי אֱגוֹז עָרְלָה שֶׁבֵּינֵיהֶן אוֹ נִתְפָּרְרוּ הָרִמּוֹנִים וְנִתְפַּתְּחוּ הֶחָבִיּוֹת וְנִתְחַתְּכוּ הַדְּלוּעִין וְנִתְפָּרְסוּ הַכִּכָּרוֹת אַחַר שֶׁנֶּאֶסְרוּ הֲרֵי אֵלּוּ יַעֲלוּ בְּאֶחָד וּמָאתַיִם. וְהוּא הַדִּין לַחֲתִיכַת נְבֵלָה שֶׁנִּדּוֹכָה בְּכָל הַחֲתִיכוֹת וְנַעֲשָׂה הַכּל כְּמוֹת שֶׁהִיא עוֹלֶה בְּשִׁשִּׁים:
 
 
-If the nuts that were forbidden because of the nut that was *orlah*intermingled with them were cracked open, the pomegranates were taken apart, the barrels were opened, the squash was cut, or the bread was sliced after they became forbidden, [the presence of the forbidden entity] can be nullified if there is 201 times its volume.³⁰ This law also applies with regard to a piece of forbidden meat³¹ that is minced together with other pieces and they are all [minced] in the same way, [the presence of the forbidden entity] can be nullified if there is 60 times its volume.
+If the nuts that were forbidden because of the nut that was *orlah* intermingled with them were cracked open, the pomegranates were taken apart, the barrels were opened, the squash was cut, or the bread was sliced after they became forbidden, [the presence of the forbidden entity] can be nullified if there is 201 times its volume.³⁰ This law also applies with regard to a piece of forbidden meat³¹ that is minced together with other pieces and they are all [minced] in the same way, [the presence of the forbidden entity] can be nullified if there is 60 times its volume.
 
 footnotes:
 ³⁰ As required with regard to the prohibitions of orlah and mixed species in a vineyard. I.e., the stringency of a significant article no longer applies, because the entities are no longer whole and in their present form, they are not significant.
@@ -16365,7 +16365,7 @@ footnotes:
 שְׂאוֹר שֶׁל כִּלְאֵי הַכֶּרֶם וְשֶׁל תְּרוּמָה שֶׁנָּפְלוּ לְתוֹךְ הָעִסָּה לֹא בָּזֶה כְּדֵי לְחַמֵּץ וְלֹא בָּזֶה כְּדֵי לְחַמֵּץ וּבִשְׁנֵיהֶם כְּשֶׁיִּצְטָרְפוּ יֵשׁ בָּהֶם כְּדֵי לְחַמֵּץ. אוֹתָהּ עִסָּה אֲסוּרָה לְיִשְׂרָאֵל וּמֻתֶּרֶת לַכֹּהֲנִים. וְכֵן תַּבְלִין שֶׁל תְּרוּמָה וְשֶׁל כִּלְאֵי הַכֶּרֶם שֶׁנָּפְלוּ לְתוֹךְ הַקְּדֵרָה. וְלֹא בְּאֶחָד מֵהֶן כְּדֵי לְתַבֵּל וּבִשְׁנֵיהֶם כְּדֵי לְתַבֵּל. אוֹתָהּ קְדֵרָה אֲסוּרָה לְיִשְׂרָאֵל שֶׁהֲרֵי דָּבָר הָאָסוּר לָהֶם תִּבְּלָה. וּמֻתֶּרֶת לַכֹּהֲנִים:
 
 
-[The following rule applies when] yeast that comes from mixed species in a vineyard and from*terumah* falls into dough and there is not enough of either of [the forbidden substances] alone to cause the dough to rise, but when the two are combined, there is enough to cause the dough to rise. This dough is forbidden to an Israelite, but permitted to the priests.³⁴
+[The following rule applies when] yeast that comes from mixed species in a vineyard and from *terumah* falls into dough and there is not enough of either of [the forbidden substances] alone to cause the dough to rise, but when the two are combined, there is enough to cause the dough to rise. This dough is forbidden to an Israelite, but permitted to the priests.³⁴
 Similarly, when spices that come from *terumah* and from mixed species in a vineyard fall into a pot and there is not enough of either of [the forbidden substances] to spice the pot, but together there is enough of both of them to spice the pot, that pot is forbidden to an Israelite - for an entity forbidden to him spice it - and permitted to the priests.
 
 footnotes:
@@ -16421,7 +16421,7 @@ footnotes:
 
 
 *Terumah* can [help] cause *orlah* and mixed species from a vineyard to be nullified.
-What is implied? When a *se'ah* of *terumah* falls into 99 [*se'ah* of] ordinary produce and afterwards, a half *se'ah* of*orlah* or mixed species from a vineyard falls into the entire mixture, the prohibition against *orlah* or mixed species in a vineyard does not apply.³⁷ For it is nullified because of the presence of 201 times [the size of the forbidden substance] even though a portion of the 201 is *terumah*.³⁸
+What is implied? When a *se'ah* of *terumah* falls into 99 [*se'ah* of] ordinary produce and afterwards, a half *se'ah* of *orlah* or mixed species from a vineyard falls into the entire mixture, the prohibition against *orlah* or mixed species in a vineyard does not apply.³⁷ For it is nullified because of the presence of 201 times [the size of the forbidden substance] even though a portion of the 201 is *terumah*.³⁸
 
 footnotes:
 ³⁷ The mixture is, however, forbidden to Israelites and permitted only to priests, for the presence of the terumah is not nullified.
@@ -16437,7 +16437,7 @@ footnotes:
 
 
 Similarly, *orlah* and mixed species from a vineyard can [help] cause *terumah* to be nullified.
-What is implied? When 100 *se'ah* of *orlah* or mixed species from a vineyard fall into 20,000 *se'ah* of ordinary produce, the entire mixture is thus 20,100 *se'ah*.³⁹ Afterwards, a *se'ah* of *terumah*fell into every 100 *se'ah*, the entire [mixture] is permitted and the presence of the *terumah* is nullified because of the presence of 101 times [the original amount of *terumah*].⁴⁰ [This applies] even though part of the 100 that nullify its presence are *orlah* or mixed species from a vineyard.
+What is implied? When 100 *se'ah* of *orlah* or mixed species from a vineyard fall into 20,000 *se'ah* of ordinary produce, the entire mixture is thus 20,100 *se'ah*.³⁹ Afterwards, a *se'ah* of *terumah* fell into every 100 *se'ah*, the entire [mixture] is permitted and the presence of the *terumah* is nullified because of the presence of 101 times [the original amount of *terumah*].⁴⁰ [This applies] even though part of the 100 that nullify its presence are *orlah* or mixed species from a vineyard.
 
 footnotes:
 ³⁹ I.e., the presence of the orlah or the mixed species from the vineyard are nullified.
@@ -16534,7 +16534,7 @@ footnotes:
 פַּת שֶׁבִּשְּׁלָהּ עַל גַּבֵּי גֶּחָלִים שֶׁל עֲצֵי עָרְלָה מֻתֶּרֶת. כֵּיוָן שֶׁנַּעֲשׂוּ גֶּחָלִים הָלַךְ אִסּוּרָן אַף עַל פִּי שֶׁהֵן בּוֹעֲרוֹת. קְדֵרָה שֶׁבִּשֵּׁל אוֹתָהּ בִּקְלִפֵּי עָרְלָה אוֹ בְּכִלְאֵי הַכֶּרֶם וּבַעֲצֵי הֶתֵּר הֲרֵי הַתַּבְשִׁיל אָסוּר. וְאַף עַל פִּי שֶׁזֶּה וְזֶה גּוֹרֵם. שֶׁבְּשָׁעָה שֶׁנִּתְבַּשְּׁלָה מֵחֲמַת עֲצֵי אִסּוּר עֲדַיִן לֹא בָּאוּ עֲצֵי הַהֶתֵּר וְנִמְצָא מִקְצָת הַבִּשּׁוּל בַּעֲצֵי הֶתֵּר וּמִקְצָתוֹ בְּאִסּוּר:
 
 
-When bread was baked on coals from wood⁵⁶ that is *orlah,*it is permitted. Once [the wood] becomes coals, the forbidden dimension is no longer present, even though they are still glowing.⁵⁷
+When bread was baked on coals from wood⁵⁶ that is *orlah,* it is permitted. Once [the wood] becomes coals, the forbidden dimension is no longer present, even though they are still glowing.⁵⁷
 When a pot was cooked with shells from *orlah* or mixed species from a vineyard together with permitted wood,⁵⁸ the food [cooked in it] is forbidden, even though [it was cooked by two factors, one forbidden and one permitted]. [The rationale is] that at the time it was cooked with the forbidden wood, the permitted wood had not been introduced. Thus part of the cooking process was performed with permitted wood and part with forbidden wood.⁵⁹
 
 footnotes:
@@ -19418,7 +19418,7 @@ footnotes:
 
 
 [The following rules apply when] a sound is heard when a lung is inflated. If the place from which the sound emanates can be detected, saliva, a straw, or the like should be placed over it. If they flutter, it is apparent that the lung is perforated and [the animal] is *trefe*.
-If the place [from which the sound emanates] cannot be detected, the lung should be placed in lukewarm²¹ water and blown. If the water bubbles, [the animal] is*trefe*.²² If not, it is apparent that only the lower membrane has been perforated, the air is moving between the two membranes. For this reason, it will be possible to hear a hushed sound when it is inflated.
+If the place [from which the sound emanates] cannot be detected, the lung should be placed in lukewarm²¹ water and blown. If the water bubbles, [the animal] is *trefe*.²² If not, it is apparent that only the lower membrane has been perforated, the air is moving between the two membranes. For this reason, it will be possible to hear a hushed sound when it is inflated.
 
 footnotes:
 ²¹ Chullin 47b states that hot water will cause the lung to contract and cold water will cause it to become firmer. If it was put in either hot or cold water first, it may not be checked in lukewarm water afterwards [Rama (Yoreh De'ah 36:4)].
@@ -19516,7 +19516,7 @@ footnotes:
 
 
 We do not compare the lung of a small domesticated animal to the lung of a large domesticated animal. Instead, [the lung of] a small animal [must be compared to that] of a small animal and that of a large animal to that of a large animal.³⁷
-If a perforation is found in one of the boils of a lung, [the animal] is *trefe.*We do not say: "Perforate another boil and compare them,"³⁸ because the matter is not clearly apparent.³⁹
+If a perforation is found in one of the boils of a lung, [the animal] is *trefe.* We do not say: "Perforate another boil and compare them,"³⁸ because the matter is not clearly apparent.³⁹
 
 footnotes:
 ³⁷ This represents the Rambam's understanding of Chullin 50a. Rashi interprets the passage slightly differently. The Rama (Yoreh De'ah 36:5) follows Rashi's understanding and states that we do not compare a lung from one animal to that of another one at all. And even within one animal, we do not compare a perforation in a large lobe to one in a small lobe.
@@ -19877,7 +19877,7 @@ footnotes:
 בְּהֵמָה שֶׁנֶּחְתְּכוּ רַגְלֶיהָ בִּמְקוֹם צֹמֶת הַגִּידִין טְרֵפָה. וְאַל תִּתְמַהּ וְתֹאמַר כֵּיצַד תַּחְתֹּךְ לְמַעְלָה מִצֹּמֶת הַגִּידִים וְהִיא מֻתֶּרֶת עַד שֶׁתַּחְתֹּךְ לְמַעְלָה מִן הָאַרְכֻּבָּה הָעֶלְיוֹנָה כְּמוֹ שֶׁבֵּאַרְנוּ וְאִם נֶחְתַּךְ לְמַטָּה מִצֹּמֶת הַגִּידִים אֲסוּרָה. שֶׁבִּטְרֵפוֹת תַּחְתֹּךְ מִכָּאן וְתִחְיֶה וּמִכָּאן וְתָמוּת. וְלֹא נֶאֶסְרָה בְּהֵמָה זוֹ מִפְּנֵי שֶׁהִיא חֲתוּכַת רֶגֶל מִמָּקוֹם זֶה אֶלָּא מִפְּנֵי שֶׁנֶּחְתְּכוּ הַגִּידִין שֶׁחֲתִיכָתָן מִכְּלַל הַטְּרֵפוֹת כְּמוֹ שֶׁיִּתְבָּאֵר:
 
 
-When an animal's feet are cut off at the juncture of the sinews, it is*trefe*. Do not be amazed and say: "How is it possible that [an animal] will be permitted if its [legs] are cut off above the juncture of the sinews - indeed, it is permitted unless its [legs] are cut off above the highest joint as we explained³⁴- but forbidden if they are cut off at a lower point, at the juncture of the sinews?
+When an animal's feet are cut off at the juncture of the sinews, it is *trefe*. Do not be amazed and say: "How is it possible that [an animal] will be permitted if its [legs] are cut off above the juncture of the sinews - indeed, it is permitted unless its [legs] are cut off above the highest joint as we explained³⁴- but forbidden if they are cut off at a lower point, at the juncture of the sinews?
 [The resolution is as follows: With regard to the designation of an animal] as *trefe*, [there are times when] one will cut from this point and it will live, but if [one would cut] from this point, it would die. We have not forbidden this animal, because its feet were cut off at a particular point,³⁵ but rather because its sinews were severed³⁶ and this renders it *trefe*, as will be explained.³⁷
 
 footnotes:
@@ -20015,7 +20015,7 @@ footnotes:
 כָּל אֵיבָר שֶׁנֶּאֱמַר בּוֹ שֶׁאִם הָיָה חָסֵר טְרֵפָה כָּךְ אִם נִטַּל טְרֵפָה. אֲבָל אֵיבָר שֶׁנֶּאֱמַר בּוֹ אִם נִטַּל טְרֵפָה אֵינָהּ נֶאֱסֶרֶת אֶלָּא אִם נֶחְתַּךְ אוֹתוֹ אֵיבָר. אֲבָל אִם נִבְרֵאת חֲסֵרָה אוֹתוֹ אֵיבָר הֲרֵי זוֹ מֻתֶּרֶת. שֶׁאִם לֹא תֹּאמַר כֵּן נִמְצֵאת הַחֲסֵרָה וְהַנְּטוּלָה אַחַת. וְכָל אֵיבָר שֶׁנֶּאֱמַר בּוֹ שֶׁאִם נִטַּל מֻתֶּרֶת קַל וָחֹמֶר אִם חָסֵר מִתְּחִלַּת בְּרִיָּתָהּ וְלֹא נִבְרָא שֶׁהִיא מֻתֶּרֶת:
 
 
-Whenever it is said that an animal is *trefe* if a limb or organ is lacking,⁵³ so, too, it is *trefe* if that organ is removed.⁵⁴ If, however, it is said that an animal is *trefe* if an organ is removed, [the animal] is not forbidden unless that organ was cut off. If, however, the animal was created lacking that organ, it is permitted. For if not, the categories of *chasairah* and*netulah* would be identical.⁵⁵ Whenever it is said that [an animal] is permitted if a limb is removed, it is certainly permitted⁵⁶ if this organ was lacking from the beginning of the animal's existence and was never created.
+Whenever it is said that an animal is *trefe* if a limb or organ is lacking,⁵³ so, too, it is *trefe* if that organ is removed.⁵⁴ If, however, it is said that an animal is *trefe* if an organ is removed, [the animal] is not forbidden unless that organ was cut off. If, however, the animal was created lacking that organ, it is permitted. For if not, the categories of *chasairah* and *netulah* would be identical.⁵⁵ Whenever it is said that [an animal] is permitted if a limb is removed, it is certainly permitted⁵⁶ if this organ was lacking from the beginning of the animal's existence and was never created.
 
 footnotes:
 ⁵³ I.e., the lungs and the hindlegs as stated in Halachah 1.
@@ -20048,7 +20048,7 @@ footnotes:
 אַף עַל פִּי שֶׁהַכּוּלְיָא שֶׁנִּטְּלָה אוֹ חֲסֵרָה מֻתֶּרֶת אִם נִמְצֵאת קְטַנָּה בְּיוֹתֵר. וְהַקְּטַנָּה בְּדָקָה עַד כְּפוֹל וּבְגַסָּה עַד כְּעֵנָב. טְרֵפָה. וְכֵן אִם לָקְתָה הַכּוּלְיָא וְהוּא שֶׁיֵּעָשֶׂה בְּשָׂרָהּ כִּבְשַׂר הַמֵּת שֶׁהִבְאִישׁ אַחַר יָמִים שֶׁאִם תֶּאֱחֹז בְּמִקְצָתוֹ יִתְמַסְמֵס וְיִפּל וְהִגִּיעַ חלִי זֶה עַד הַלָּבָן שֶׁבְּתוֹךְ הַכּוּלְיָא הֲרֵי זוֹ טְרֵפָה. וְכֵן אִם נִמְצֵאת בַּכּוּלְיָא לֵחָה אַף עַל פִּי שֶׁאֵינָהּ סְרוּחָה אוֹ שֶׁנִּמְצָא בָּהּ מַיִם עֲכוּרִין אוֹ סְרוּחִים הֲרֵי זוֹ טְרֵפָה. אֲבָל אִם נִמְצְאוּ בָּהּ מַיִם זַכִּים הֲרֵי זוֹ מֻתֶּרֶת:
 
 
-Although [an animal] is permitted despite the fact that a kidney was removed or it was created without it, if its kidney is extremely undersized, it is*trefe*.⁶⁰ For a small animal, this means the size of a bean, for a large one, the size of a grape.⁶¹ Similarly, [an animal could be deemed trefe] if a kidney became afflicted, i.e., its flesh became like the flesh of a dead [animal] that decayed after several days, [degenerating] to the extent that were one to take hold of a portion of it, it would decompose and fall apart. If this condition reached the white portion⁶² in the kidney, the animal is *trefe*. Similarly, if moisture - even if it is not putrid - is found in the kidney or murky or putrid fluid is found there, it is *trefe*. If, however, clear water is found there,⁶³ [the animal] is permitted.
+Although [an animal] is permitted despite the fact that a kidney was removed or it was created without it, if its kidney is extremely undersized, it is *trefe*.⁶⁰ For a small animal, this means the size of a bean, for a large one, the size of a grape.⁶¹ Similarly, [an animal could be deemed trefe] if a kidney became afflicted, i.e., its flesh became like the flesh of a dead [animal] that decayed after several days, [degenerating] to the extent that were one to take hold of a portion of it, it would decompose and fall apart. If this condition reached the white portion⁶² in the kidney, the animal is *trefe*. Similarly, if moisture - even if it is not putrid - is found in the kidney or murky or putrid fluid is found there, it is *trefe*. If, however, clear water is found there,⁶³ [the animal] is permitted.
 
 footnotes:
 ⁶⁰ In his Kessef Mishneh, Rav Yosef Caro states that many Rishonim disqualify an animal only when its kidneys shrank because of illness. If, however, it was born with an undersized kidney, it is acceptable. And in his Shulchan Aruch (Yoreh De'ah 44:5), he accepts this ruling as law.
@@ -20826,7 +20826,7 @@ footnotes:
 מִן הַדִּין הָיָה עַל דֶּרֶךְ זוֹ שֶׁאִם נִמְצֵאת הָרֵאָה תְּלוּיָה בְּסִרְכוֹת כְּמוֹ חוּטִין. אִם הָיוּ מִן הָאוֹם שֶׁל רֵאָה וְלַדֹּפֶן אוֹ שֶׁהָיוּ לַלֵּב אוֹ לְטַרְפַּשׁ הַכָּבֵד שֶׁחוֹתְכִים אֶת הַסִּרְכָא וּמוֹצִיאִין אֶת הָרֵאָה וְנוֹפְחִין אוֹתָהּ בְּפוֹשְׁרִין. אִם נִמְצֵאת נְקוּבָה טְרֵפָה. וְאִם לֹא נִתְבַּעְבֵּעַ הַמַּיִם הֲרֵי הִיא שְׁלֵמָה מִכָּל נֶקֶב וּמֻתֶּרֶת וְסִרְכָא זוֹ לֹא הָיְתָה בִּמְקוֹם נֶקֶב אוֹ שֶׁמָּא נִקַּב קְרוּם הָעֶלְיוֹן בִּלְבַד. וּמֵעוֹלָם לֹא רָאִינוּ מִי שֶׁהוֹרָה כָּךְ וְלֹא שָׁמַעְנוּ מָקוֹם שֶׁעוֹשִׂין בּוֹ כָּךְ:
 
 
-[Following the logic] of this law, [the following rules] would apply if it was discovered that *sirchos* like strands were hanging from the lung, whether they extended from the body of the lung to the ribcage or to the heart or to the diaphragm. We cut the *sirchah*, take out the lung, and [place it] in lukewarm water, and blow it up.¹⁰ If it is discovered to be perforated,¹¹ [the animal] is*trefe*. If the water does not bubble, it is intact, without any perforations, and [the animal] is permitted. For [the *sirchah*] was not at the place of a perforation¹² or perhaps only the outer membrane [of the lung] was perforated. Nevertheless, I never saw anyone who ruled in this manner, nor did I hear of a place that follows such practice.¹³
+[Following the logic] of this law, [the following rules] would apply if it was discovered that *sirchos* like strands were hanging from the lung, whether they extended from the body of the lung to the ribcage or to the heart or to the diaphragm. We cut the *sirchah*, take out the lung, and [place it] in lukewarm water, and blow it up.¹⁰ If it is discovered to be perforated,¹¹ [the animal] is *trefe*. If the water does not bubble, it is intact, without any perforations, and [the animal] is permitted. For [the *sirchah*] was not at the place of a perforation¹² or perhaps only the outer membrane [of the lung] was perforated. Nevertheless, I never saw anyone who ruled in this manner, nor did I hear of a place that follows such practice.¹³
 
 footnotes:
 ¹⁰ See Chapter 7, Halachah 8. As mentioned in the notes to that halachah, there is a difference of opinion among the Rishonim concerning this issue. The Ra'avad also mentions that the Rambam's ruling here appears to contradict his ruling in Chapter 7, Halachah 5. For there, the Rambam differentiates between whether or not there is a bruise on the chest, and there he does not speak of inspecting the lung in warm water. In a lengthy discussion in his gloss to Chapter 7, the Kessef Mishneh explains that there is no contradiction between the two rulings.
@@ -20966,7 +20966,7 @@ footnotes:
 יֵשׁ מְקוֹמוֹת שֶׁאִם נִמְצְאוּ סִרְכוֹת מְדֻלְדָּלוֹת מִן הָרֵאָה אַף עַל פִּי שֶׁאֵינָן דְּבוּקוֹת לֹא לַדֹּפֶן וְלֹא לְמָקוֹם אַחֵר אוֹסְרִין אוֹתָהּ. וְדָבָר זֶה הֶפְסֵד גָּדוֹל הוּא וְאִבּוּד מָמוֹן לְיִשְׂרָאֵל. וּמֵעוֹלָם לֹא נָהֲגוּ זֶה לֹא בְּצָרְפַת וְלֹא בִּסְפָרַד וְלֹא נִשְׁמַע זֶה בַּמַּעֲרָב. וְאֵין רָאוּי לִנְהֹג בְּמִנְהָג זֶה. אֶלָּא נוֹפְחִין אוֹתָהּ בִּלְבַד. אִם נִמְצֵאת שְׁלֵמָה מִן הַנֶּקֶב הֲרֵי זוֹ מֻתֶּרֶת:
 
 
-There are places who rule that we forbid [an animal] if there are*sirchot* hanging from the lung, even if they are not attached to the chest or to another place. This practice causes great loss and the forfeit of Jewish money. This was never the custom in France or in Spain and it was never heard in the West. It is not proper to follow this custom. Instead, all that is necessary is to blow up [the lung]. If it is discovered to be intact without a perforation, [the animal] is permitted.³²
+There are places who rule that we forbid [an animal] if there are *sirchot* hanging from the lung, even if they are not attached to the chest or to another place. This practice causes great loss and the forfeit of Jewish money. This was never the custom in France or in Spain and it was never heard in the West. It is not proper to follow this custom. Instead, all that is necessary is to blow up [the lung]. If it is discovered to be intact without a perforation, [the animal] is permitted.³²
 
 footnotes:
 ³² The Shulchan Aruch (Yoreh De'ah 39:8) rules that such an animal is permitted without the lung being inspected. The Turei Zahav 39:12 states that an examination must be conducted to see whether the lung is perforated or not. This represents the difference between glatt meat and meat that is not glatt. Glatt means "smooth," i.e., i.e., there are no sirchot, adhesions, or growths, extending from the animal's lungs. Thus there is no need to inspect it. When meat is not glatt, there were sirchot and/or the like extending from the lungs. They were inspected and no perforation was discovered. Hence, the meat is kosher. Nevertheless, there are many who follow the stringency of not partaking of it. (It must be emphasized that, at present, glatt is sometimes used as a general term to connote a higher level of punctilious observance of the details of kashrus in general without specifically referring to questions concerning the lungs.)
@@ -22408,7 +22408,7 @@ Similarly, one is not liable for oaths involving exaggerations or unintentional 
 שְׁבוּעָה שֶׁל שְׁגָגוֹת כֵּיצַד. אִם שְׁבוּעַת הָעֵדוּת אוֹ הַפִּקָּדוֹן הִיא כְּגוֹן שֶׁשָּׁגַג בְּפִקָּדוֹן וּבְעֵדוּת שֶׁהוּא פָּטוּר מִכְּלוּם כְּמוֹ שֶּׁבֵּאַרְנוּ. וְאִם שְׁבוּעַת שָׁוְא הִיא כְּגוֹן שֶׁנִּשְׁבַּע שֶׁלֹּא יִלְבַּשׁ תְּפִלִּין וְלֹא יָדַע שֶׁהַתְּפִלִּין מִצְוָה. וְאִם שְׁבוּעַת שֶׁקֶר הִיא כְּגוֹן שֶׁנִּשְׁבַּע שֶׁלֹּא אָכַל וְנִזְכַּר שֶׁאָכַל. אוֹ שֶׁנִּשְׁבַּע שֶׁלֹּא יֹאכַל וְשָׁכַח וְאָכַל. אוֹ שֶׁלֹּא תֵּהָנֶה אִשְׁתּוֹ לוֹ מִפְּנֵי שֶׁגָּנְבָה כִּיסוֹ אוֹ שֶׁהִכְּתָה אֶת בְּנוֹ וְנוֹדַע שֶׁלֹּא גָּנְבָה וְשֶׁלֹּא הִכְּתָה. וְכֵן כָּל כַּיּוֹצֵא בָּזֶה:
 
 
-What is meant by an oath taken inadvertently? With regard to a*sh'vuat hapikadon* or a *sh'vuat ha'edut*, it refers to a situation where the person forgot about the entrusted article or the testimony. He is entirely exempt, as we explained. 
+What is meant by an oath taken inadvertently? With regard to a *sh'vuat hapikadon* or a *sh'vuat ha'edut*, it refers to a situation where the person forgot about the entrusted article or the testimony. He is entirely exempt, as we explained. 
 With regard to an oath taken in vain, it refers to a situation where the person took an oath not to wear *tefilin*, but did not know that *tefilin* are a mitzvah. With regard to a false oath, it refers to a situation where the person took an oath that he did not eat and then remembered that he did in fact eat, he took an oath that he would not eat and then forgot and ate, he took an oath that he would not give any satisfaction to his wife because she stole his wallet or beat his son and afterwards, he found out that she did not steal it or beat him. Similar concepts apply in all analogous situations.
 
 
@@ -22901,7 +22901,7 @@ footnotes:
 שְׁבוּעָה שֶׁלֹּא אָכַלְתִּי וְהוּא אָכַל דְּבָרִים שֶׁאֵינָן רְאוּיִין לַאֲכִילָה אוֹ נְבֵלוֹת וּטְרֵפוֹת חַיָּב שֶׁאֲכִילָתָן שְׁמָהּ אֲכִילָה שֶׁכְּבָר הֵן חֲשׁוּבִין אֶצְלוֹ שֶׁהֲרֵי אֲכָלָן. אֲבָל לְהַבָּא שֶׁנִּשְׁבַּע שֶׁלֹּא יֹאכַל וְנִקְרָה מִקְרֶה וַאֲכָלָן אֵינָהּ אֲכִילָה כְּמוֹ שֶׁבֵּאַרְנוּ:
 
 
-[When a person said: "I am taking] an oath that I did not eat," and he ate articles that were not fit to be eaten or he partook of a *nevelah* or a*trefe*, he is liable. Eating them is considered eating, because they are important to him, as evidenced by his having eaten them.¹⁶ With regard to the future, by contrast, i.e., he took an oath that he would not eat and then in an extraordinary instance, he ate them, this is not considered eating, as we explained [above].
+[When a person said: "I am taking] an oath that I did not eat," and he ate articles that were not fit to be eaten or he partook of a *nevelah* or a *trefe*, he is liable. Eating them is considered eating, because they are important to him, as evidenced by his having eaten them.¹⁶ With regard to the future, by contrast, i.e., he took an oath that he would not eat and then in an extraordinary instance, he ate them, this is not considered eating, as we explained [above].
 
 footnotes:
 ¹⁶ Even before he took his oath.
@@ -22963,7 +22963,7 @@ footnotes:
 שְׁבוּעָה שֶׁלֹּא אֹכַל תְּמָרִים וּנְבֵלוֹת וּטְרֵפוֹת וְאָכַל כְּזַיִת נְבֵלָה אוֹ טְרֵפָה חַיָּב אַף מִשּׁוּם שְׁבוּעַת בִּטּוּי שֶׁהֲרֵי כָּלַל דְּבָרִים הָאֲסוּרִין עִם דְּבָרִים הַמֻּתָּרִין. וּמִתּוֹךְ שֶׁחָלָה שְׁבוּעָה עַל הַתְּמָרִים חָלָה עַל דְּבָרִים הָאֲסוּרִים כְּמוֹ שֶׁבֵּאַרְנוּ:
 
 
-[When a person says: "I am taking] an oath that I will not eat dates, a *nevelah* or a *trefe*," and he ate an olive-sized portion of a*nevelah* or a *trefe*, he is liable also²⁵ for [taking] a [false] *sh'vuat bitui*.²⁶ For he included forbidden entities together with permitted entities. Since the oath took effect with regard to the dates, it also takes effect with regard to the forbidden entities, as we explained.²⁷
+[When a person says: "I am taking] an oath that I will not eat dates, a *nevelah* or a *trefe*," and he ate an olive-sized portion of a *nevelah* or a *trefe*, he is liable also²⁵ for [taking] a [false] *sh'vuat bitui*.²⁶ For he included forbidden entities together with permitted entities. Since the oath took effect with regard to the dates, it also takes effect with regard to the forbidden entities, as we explained.²⁷
 
 footnotes:
 ²⁵ I.e., in addition to violating the prohibition against forbidden foods.
@@ -23060,7 +23060,7 @@ footnotes:
 
 
 When a person takes an oath to fulfill a mitzvah and fails to fulfill it, he is not liable for not fulfilling a *sh'vuat bitui*.⁴²
-What is implied? A person took an oath to make a *lulav* or a*sukkah*, to give charity, or to testify on behalf [of a colleague] if he knew testimony [that could affect him]. If he did not make [these articles], give [the charity], or testify, he is exempt for [not fulfilling his] *sh'vuat bitui*. For a *sh'vuat bitui* takes effect only with regard to matters left to one's choice - [i.e., matters that] if he wants to, he may perform and if he does not want to, he need not perform, as implied by [Leviticus 5:4]: "whether he will do harm or do good."
+What is implied? A person took an oath to make a *lulav* or a *sukkah*, to give charity, or to testify on behalf [of a colleague] if he knew testimony [that could affect him]. If he did not make [these articles], give [the charity], or testify, he is exempt for [not fulfilling his] *sh'vuat bitui*. For a *sh'vuat bitui* takes effect only with regard to matters left to one's choice - [i.e., matters that] if he wants to, he may perform and if he does not want to, he need not perform, as implied by [Leviticus 5:4]: "whether he will do harm or do good."
 Therefore whenever anyone takes an oath to harm another person, he is exempt from a *sh'vuat bitui*, e.g., he takes an oath to strike so-and-so, to curse him, steal his money, or deliver him to the control of a man of force. [The rationale is that] he is commanded not to do [these things]. It appears to me that he is liable for lashes for taking an oath in vain.⁴³
 
 footnotes:

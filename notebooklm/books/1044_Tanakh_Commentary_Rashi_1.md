@@ -6844,7 +6844,7 @@ If, however, I had a son, my son would be in charge of my affairs. דמשק OF D
 **ויאמר לה מלאך וגו'.** עַל כָּל אֲמִירָה הָיָה שָׁלוּחַ לָהּ מַלְאָךְ אַחֵר, לְכָךְ נֶאֱמַר מַלְאָךְ בְּכָל אֲמִירָה וַאֲמִירָה:
 
 
-'ויאמר לה מלאך ה' וגו AND THE ANGEL OF THE LORD SAID UNTO HER etc. (see also Genesis 16:10 Genesis 16:11). For each statement (in these three verses) a different angel was sent to her, and this explains why in reference to each statement the phrase is used, “and an angel said to her” (Genesis Rabbah 45:7).
+'ויאמר לה מלאך ה' וגו AND THE ANGEL OF THE LORD SAID UNTO HER etc. (see also Genesis 16:10 & Genesis 16:11). For each statement (in these three verses) a different angel was sent to her, and this explains why in reference to each statement the phrase is used, “and an angel said to her” (Genesis Rabbah 45:7).
 
 
 
@@ -26794,7 +26794,7 @@ That there women did not miscarry and did not die when they were young.
 [https://torahapp.org/share/book/Rashi%20on%20Exodus/r/3:18:3](https://torahapp.org/share/book/Rashi%20on%20Exodus/r/3:18:3)
 
 
-**(אלהי העבריים.**יו"ד יתירה, רמז לי' מכות. ברש"י ישן):
+**(אלהי העבריים.** יו"ד יתירה, רמז לי' מכות. ברש"י ישן):
 
 
 **God of the Hebrews.** [הָעִבְרִיִּים is written with] an additional *yud* as an allusion to the ten plagues. (From an old Rashi manuscript.)
@@ -26945,7 +26945,7 @@ That there women did not miscarry and did not die when they were young.
 [https://torahapp.org/share/book/Rashi%20on%20Exodus/r/4:9:1](https://torahapp.org/share/book/Rashi%20on%20Exodus/r/4:9:1)
 
 
-**ולקחת ממימי היאור.**רמז להם שבמכה ראשונה נפרע מאלהותם, (פירוש, כשהקב"ה נפרע מן האומות, נפרע מאלהותם תחלה, שהיו עובדים לנילוס המחיה אותם, והפכם לדם. ברש"י ישן):
+**ולקחת ממימי היאור.** רמז להם שבמכה ראשונה נפרע מאלהותם, (פירוש, כשהקב"ה נפרע מן האומות, נפרע מאלהותם תחלה, שהיו עובדים לנילוס המחיה אותם, והפכם לדם. ברש"י ישן):
 
 
 **You shall take from the water of the river.** He alluded to them that with the first plague He will exact retribution from their deity (Explanation: When God exacts retribution from the nations He first exacts retribution from their deity, for they had worshipped the Nile which gave them sustenance and He turned them (its waters) to blood. [This explanation is found] in an old Rashi manuscript.
@@ -28963,7 +28963,7 @@ And it came to pass on the day that the Lord spoke unto Moses in the land of Egy
 [https://torahapp.org/share/book/Rashi%20on%20Exodus/r/8:28:1](https://torahapp.org/share/book/Rashi%20on%20Exodus/r/8:28:1)
 
 
-**גם בפעם הזאת.**אע"פ שאמר אנכי אשלח אתכם, לא קיים הבטחתו:
+**גם בפעם הזאת.** אע"פ שאמר אנכי אשלח אתכם, לא קיים הבטחתו:
 
 
 **Again this time.** [Once more,] though he said, “I will send you out,” he did not keep his promise.
@@ -35437,7 +35437,7 @@ AND MOSES AND AARON AND HUR — From this we may infer as regards a public fast 
 [https://torahapp.org/share/book/Rashi%20on%20Exodus/r/19:10:1](https://torahapp.org/share/book/Rashi%20on%20Exodus/r/19:10:1)
 
 
-**ויאמר ה' אל משה.**אם כן שמזקיקין לְדַבֵּר עמם, לך אל העם:
+**ויאמר ה' אל משה.** אם כן שמזקיקין לְדַבֵּר עמם, לך אל העם:
 
 
 **Adonoy said to Moshe.** If that be so — that they make it necessary to speak to them [directly] — go to the people —
@@ -65308,7 +65308,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **וְגָלוּת יְרוּשָׁלַ͏ִם אֲשֶׁר בִּסְפָרַד.** שֶׁהֵם מִבְּנֵי יְהוּדָה אֲשֶׁר גָּלוּ לִסְפָרַד, הֵם יִירְשׁוּ אֶת עָרֵי הַנֶּגֶב שֶׁבִּדְרוֹמָהּ שֶׁל אֶרֶץ יִשְׂרָאֵל. וְאוֹמְרִים הַפּוֹתְרִים: **צָרְפַת** הוּא הַמַּלְכוּת שֶׁקּוֹרִין פרנצ״א בְּלַעַ״ז. **סְפָרַד** תִּרְגֵּם יוֹנָתָן: אספמיא:
 
 
-**and the exile of Jerusalem which is in Sepharad**—who are of the people of Judah who were exiled to Sepharad - they shall inherit the cities of the southland, which are in the southern part of Eretz Israel. The exegetes claim that Zarephath is the kingdom called France in French. **Sepharad**—*Jonathan*renders: Spain.
+**and the exile of Jerusalem which is in Sepharad**—who are of the people of Judah who were exiled to Sepharad - they shall inherit the cities of the southland, which are in the southern part of Eretz Israel. The exegetes claim that Zarephath is the kingdom called France in French. **Sepharad**—*Jonathan* renders: Spain.
 
 
 

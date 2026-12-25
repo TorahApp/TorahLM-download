@@ -513,7 +513,7 @@ What is implied? The court tells the person: "Do business with their property. I
 
 
 One may lend money to and borrow money from a gentile and a resident alien at interest, as implied by Deuteronomy 23:20: "Do not offer interest to your brother." We may infer: Offering - and taking - interest from "your brother" is prohibited; from people at large, by contrast, it is permitted.
-It is a positive mitzvah to lend money to a gentile at interest, as *Ibid:21*states: "You may offer interest to a gentile." The Oral Tradition teaches that this is a positive commandment. This is the Scriptural Law.
+It is a positive mitzvah to lend money to a gentile at interest, as *Ibid:21* states: "You may offer interest to a gentile." The Oral Tradition teaches that this is a positive commandment. This is the Scriptural Law.
 
 
 ###### Mishneh Torah, Creditor and Debtor 5:2
@@ -594,7 +594,7 @@ It is a mitzvah to lend money to a Jew without charge before lending money to a 
 
 
 It is forbidden for a person to invest his money in a manner where his share in the profit is great and his share in the eventuality of loss is minimal. This is considered "the shade of interest." A person who makes such investments is considered "wicked."
-If a person makes such an investment, the profits and the losses are divided according to the laws governing a *hetter iska.*A person who invests his money in a manner where his share in the profit is minimal and his share in the eventuality of loss is great is considered pious.
+If a person makes such an investment, the profits and the losses are divided according to the laws governing a *hetter iska.* A person who invests his money in a manner where his share in the profit is minimal and his share in the eventuality of loss is great is considered pious.
 
 
 ###### Mishneh Torah, Creditor and Debtor 5:9
@@ -617,8 +617,8 @@ These arrangements are permitted only when the investor pays the manager a wage 
 הַמִּשְׁתַּתֵּף עִם חֲבֵרוֹ בְּמָעוֹת אוֹ בְּקַרְקַע אוֹ הַנּוֹתֵן לוֹ עֵסֶק לֹא יְצָרֵף הַשָּׂכָר עִם הַקֶּרֶן שֶׁמָּא לֹא יִהְיֶה שָׁם שָׂכָר וְנִמְצְאוּ בָּאִין לִידֵי רִבִּית. וְכֵן לֹא יִתֵּן לוֹ מָעוֹת בְּתוֹרַת עֵסֶק אוֹ שֻׁתָּפוּת וְיִכְתֹּב אוֹתָן מִלְוֶה שֶׁמָּא יָמוּת וְנִמְצָא הַשְּׁטָר בְּיַד הַיּוֹרֵשׁ וְגוֹבֶה בּוֹ אֶת הָרִבִּית:
 
 
-When a person enters into a partnership arrangement with a colleague, entrusting him with money or with land, or making an *iska*agreement, he should not include the profit together with the principal as a single sum in the promissory note, lest there be no profit and this lead to interest.
-Similarly, a person should not give a colleague money as an *iska*or in a partnership, but have a promissory note written as if it were a loan. This is prohibited lest he die and the promissory note be given to his heir, who will use it to collect interest.
+When a person enters into a partnership arrangement with a colleague, entrusting him with money or with land, or making an *iska* agreement, he should not include the profit together with the principal as a single sum in the promissory note, lest there be no profit and this lead to interest.
+Similarly, a person should not give a colleague money as an *iska* or in a partnership, but have a promissory note written as if it were a loan. This is prohibited lest he die and the promissory note be given to his heir, who will use it to collect interest.
 
 
 ###### Mishneh Torah, Creditor and Debtor 5:11
@@ -640,7 +640,7 @@ It is forbidden to pay interest before taking a loan or to pay it afterwards. Wh
 מִי שֶׁלָּוָה מֵחֲבֵרוֹ וְלֹא הָיָה רָגִיל מִקֹּדֶם לְהַקְדִּים לוֹ שָׁלוֹם אָסוּר לְהַקְדִּים לוֹ שָׁלוֹם. וְאֵין צָרִיךְ לוֹמַר שֶׁיְּקַלְּסוֹ בִּדְבָרִים אוֹ יַשְׁכִּים לְפִתְחוֹ שֶׁנֶּאֱמַר (דברים כג כ) "נֶשֶׁךְ כָּל דָּבָר" אֲפִלּוּ דְּבָרִים אֲסוּרִים. וְכֵן אָסוּר לוֹ לְלַמֵּד אֶת הַמַּלְוֶה מִקְרָא אוֹ גְּמָרָא כָּל זְמַן שֶׁמְּעוֹתָיו בְּיָדוֹ אִם לֹא הָיָה רָגִיל בָּזֶה מִקֹּדֶם שֶׁנֶּאֱמַר נֶשֶׁךְ כָּל דָּבָר:
 
 
-When a person who borrowed money from a colleague would not ordinarily greet him first, it is forbidden for him to greet him first. Needless to say, it is forbidden for him to praise the lender in public or go to his home. These prohibitions are derived from the phrase Deuteronomy 23:20: "All types of *neshech";*even words are forbidden.
+When a person who borrowed money from a colleague would not ordinarily greet him first, it is forbidden for him to greet him first. Needless to say, it is forbidden for him to praise the lender in public or go to his home. These prohibitions are derived from the phrase Deuteronomy 23:20: "All types of *neshech";* even words are forbidden.
 Similarly, it is forbidden for the borrower to teach the lender Scripture or Talmud throughout the duration of the loan if the borrower was not accustomed to doing so previously, as implied by the phrase: "All types of interest."
 
 
@@ -663,8 +663,8 @@ When a person lends money to a colleague, he should not tell the borrower: "Take
 יֵשׁ דְּבָרִים שֶׁהֵן כְּמוֹ רִבִּית וּמֻתָּרִין כֵּיצַד. לוֹקֵחַ אָדָם שִׁטְרוֹתָיו שֶׁל חֲבֵרוֹ בְּפָחוֹת וְאֵינוֹ חוֹשֵׁשׁ. וּמֻתָּר לְאָדָם לִתֵּן לַחֲבֵרוֹ דִּינָר כְּדֵי שֶׁיַּלְוֶה לִפְלוֹנִי מֵאָה דִּינָרִין שֶׁלֹּא אָסְרָה תּוֹרָה אֶלָּא רִבִּית הַבָּאָה מִן הַלּוֶֹה לַמַּלְוֶה. וְכֵן אוֹמֵר אָדָם לַחֲבֵרוֹ הֵא לְךָ דִּינָר זֶה וֶאֱמֹר לִפְלוֹנִי שֶׁיַּלְוֵנִי. שֶׁלֹּא נָתַן אֶלָּא שְׂכַר אֲמִירָה:
 
 
-There are practices that resemble interest, but which are permitted. What is implied? A person may purchase a promissory note from a colleague for less than its face value without any concern. A person may give a colleague a *dinar*so that he will lend a third party 100 *dinarim.*The rationale is that the Torah forbade only interest given by the borrower to the lender.
-Similarly, a person may tell a colleague: "Here is a *dinar.*Tell so and so to give me a loan." This is permitted, because he gave him a wage only for making the suggestion.
+There are practices that resemble interest, but which are permitted. What is implied? A person may purchase a promissory note from a colleague for less than its face value without any concern. A person may give a colleague a *dinar* so that he will lend a third party 100 *dinarim.* The rationale is that the Torah forbade only interest given by the borrower to the lender.
+Similarly, a person may tell a colleague: "Here is a *dinar.* Tell so and so to give me a loan." This is permitted, because he gave him a wage only for making the suggestion.
 
 
 ###### Mishneh Torah, Creditor and Debtor 5:15
@@ -675,9 +675,9 @@ Similarly, a person may tell a colleague: "Here is a *dinar.*Tell so and so to g
 יֵשׁ דְּבָרִים שֶׁהֵן מֻתָּרִין וְאָסוּר לַעֲשׂוֹתָן מִפְּנֵי הַעֲרָמַת רִבִּית. כֵּיצַד. אָמַר לוֹ הַלְוֵנִי מָנֶה אָמַר לוֹ מָנֶה אֵין לִי חִטִּים יֵשׁ לִי בְּמָנֶה וְנָתַן לוֹ חִטִּים בְּמָנֶה וְחָזַר וּלְקָחָן מִמֶּנּוּ בְּתִשְׁעִים הֲרֵי זֶה מֻתָּר. אֲבָל אֲסָרוּהוּ מִפְּנֵי הַעֲרָמַת רִבִּית שֶׁהֲרֵי נָתַן לוֹ תִּשְׁעִים וְלוֹקֵחַ מָנֶה. וְאִם עָבַר וְעָשָׂה כָּזֶה הֲרֵי הוּא מוֹצִיא מִמֶּנּוּ מֵאָה בְּדִין שֶׁאֲפִלּוּ אֲבַק רִבִּית אֵין כָּאן. וְכֵן מִי שֶׁהָיְתָה שָׂדֶה מְמֻשְׁכֶּנֶת בְּיָדוֹ לֹא יַחְזֹר וְיַשְׂכִּיר אוֹתָהּ לְבַעַל הַשָּׂדֶה מִפְּנֵי הַעֲרָמַת רִבִּית שֶׁהֲרֵי זֶה עוֹמֵד בְּשָׂדֵהוּ כְּשֶׁהָיָה וְנוֹתֵן לָזֶה שָׂכָר בְּכָל חֹדֶשׁ בִּשְׁבִיל מְעוֹתָיו שֶׁהִלְוָהוּ:
 
 
-There are certain matters that are permitted, and yet are forbidden because they are *ha'aramat ribit*(a circumvention of the prohibition against interest).
-What is implied? The borrower tells the lender: "Lend me a *maneh."*The lender answers: "I do not have a *maneh.*I have wheat worth a *maneh,"*and he gave him the wheat for a *maneh*and then purchased it from him for 90 zuz. This is permitted, but it was forbidden by the Sages as a circumvention of the prohibition against interest. For he gave him 90 and received a *maneh.*
-If the lender transgressed and carried out these transactions, the lender may expropriate 100 *zuz*from the borrower through legal process, because even "the shade of interest" is not involved. Similarly, if a field was given as security for a loan, the lender may not rent it back to the owner of the field, because this is a circumvention of the prohibition against interest. For the borrower is receiving the field that he owned and paying the lender rent each month because he lent him money.
+There are certain matters that are permitted, and yet are forbidden because they are *ha'aramat ribit* (a circumvention of the prohibition against interest).
+What is implied? The borrower tells the lender: "Lend me a *maneh."* The lender answers: "I do not have a *maneh.* I have wheat worth a *maneh,"* and he gave him the wheat for a *maneh* and then purchased it from him for 90 zuz. This is permitted, but it was forbidden by the Sages as a circumvention of the prohibition against interest. For he gave him 90 and received a *maneh.*
+If the lender transgressed and carried out these transactions, the lender may expropriate 100 *zuz* from the borrower through legal process, because even "the shade of interest" is not involved. Similarly, if a field was given as security for a loan, the lender may not rent it back to the owner of the field, because this is a circumvention of the prohibition against interest. For the borrower is receiving the field that he owned and paying the lender rent each month because he lent him money.
 
 
 ###### Mishneh Torah, Creditor and Debtor 5:16
@@ -688,7 +688,7 @@ If the lender transgressed and carried out these transactions, the lender may ex
 אָסוּר לְהַשְׂכִּיר הַדִּינָרִין שֶׁאֵין זֶה דּוֹמֶה לְמַשְׂכִּיר אֶת הַכְּלִי שֶׁהַכְּלִי חוֹזֵר בְּעַצְמוֹ וְזֶה מוֹצִיא אֵלּוּ וּמֵבִיא דִּינָרִין אֲחֵרוֹת וְנִמְצָא זֶה אֲבַק רִבִּית:
 
 
-It is forbidden to hire out *dinarim.*This does not resemble hiring out other utensils. In the latter case, the same utensil that was hired out is returned, In this instance, however, the recipient spends the *dinarim*he receives and pays him back with others. Hence, "the shade of interest" is involved.
+It is forbidden to hire out *dinarim.* This does not resemble hiring out other utensils. In the latter case, the same utensil that was hired out is returned, In this instance, however, the recipient spends the *dinarim* he receives and pays him back with others. Hence, "the shade of interest" is involved.
 
 
 ###### Mishneh Torah, Creditor and Debtor 5:17
@@ -699,7 +699,7 @@ It is forbidden to hire out *dinarim.*This does not resemble hiring out other ut
 מֶלֶךְ שֶׁהָיוּ דִּינָיו שֶׁכָּל מִי שֶׁיִּתֵּן הַמַּס הַקָּצוּב עַל כָּל אִישׁ וְאִישׁ עַל יְדֵי זֶה שֶׁלֹּא נָתַן יִשְׁתַּעְבֵּד בּוֹ וְנָתַן עַל יָדוֹ דִּינָר אַף עַל פִּי שֶׁמְּשַׁעְבֵּד בּוֹ יֶתֶר מִדִּינָר הֲרֵי זֶה מֻתָּר. וְכֵן כָּל כַּיּוֹצֵא בָּזֶה:
 
 
-The following rules apply when a king has established a law that whoever pays the head tax imposed on every person for a particular person has the right to take control of that person and treat him as a serf. If a person pays a *dinar*as the tax for a particular person and then has him work for more than a *dinar,*this is permitted. Similar principles apply in all analogous situations.
+The following rules apply when a king has established a law that whoever pays the head tax imposed on every person for a particular person has the right to take control of that person and treat him as a serf. If a person pays a *dinar* as the tax for a particular person and then has him work for more than a *dinar,* this is permitted. Similar principles apply in all analogous situations.
 
 
 

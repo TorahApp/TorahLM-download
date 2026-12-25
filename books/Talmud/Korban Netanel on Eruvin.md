@@ -1784,8 +1784,8 @@ Version (He): Vilna Edition (Segments: 531, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/52:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/52:1)
 
 
-**חרס שבין תחומי שבת. הנקודה צ"ל חרס שמחליף הסמך באות צ' כיון שהוא מוצא אחת באותיות זסשרץ: 
-ה"ג** אמר רבא שמנה:
+**חרס שבין תחומי שבת. הנקודה צ"ל חרס שמחליף הסמך באות צ' כיון שהוא מוצא אחת באותיות זסשרץ:** 
+**ה"ג** אמר רבא שמנה:
 
 
 
@@ -2780,8 +2780,8 @@ Version (He): Vilna Edition (Segments: 531, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/81:13](https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/81:13)
 
 
-**והאי טעמא שייך נמי הכא. והא דקאמר רב אשי טעמא משום דלא שכיח. היינו דעיקר תקנתא דרבנן היא בטלטול מתוכה לכרמלית במקום שאינו שכיח. ומשום דלא פלוג מתירין לטלטל מגנה לכרמלית אפי' במקום שכיח וכן פי' מהרש"א: 
-ה"ג** משאר כרמלית לקרפף יותר מבית סאתים:
+**והאי טעמא שייך נמי הכא. והא דקאמר רב אשי טעמא משום דלא שכיח. היינו דעיקר תקנתא דרבנן היא בטלטול מתוכה לכרמלית במקום שאינו שכיח. ומשום דלא פלוג מתירין לטלטל מגנה לכרמלית אפי' במקום שכיח וכן פי' מהרש"א:** 
+**ה"ג** משאר כרמלית לקרפף יותר מבית סאתים:
 
 
 ###### Korban Netanel on Eruvin 81:14
@@ -3399,8 +3399,8 @@ Version (He): Vilna Edition (Segments: 531, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/96:5](https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/96:5)
 
 
-**דבפ"ק דיום טוב. דף ט' וע"ש בחידושי: 
-ה"ג** וברה"ר אומר להטיח: 
+**דבפ"ק דיום טוב. דף ט' וע"ש בחידושי:** 
+**ה"ג** וברה"ר אומר להטיח: 
  ח"ג
 
 
@@ -4067,8 +4067,8 @@ Version (He): Vilna Edition (Segments: 531, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/116:5](https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/116:5)
 
 
-**הזורק לתוכו חייב. ובמבוי שהכשירו בקורה הזורק לתוכו פטור: 
-ה"ג** דהא רבא דהוא: 
+**הזורק לתוכו חייב. ובמבוי שהכשירו בקורה הזורק לתוכו פטור:** 
+**ה"ג** דהא רבא דהוא: 
  ה"ג
 
 

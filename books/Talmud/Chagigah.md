@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English; Sefaria Community Translation 
 **הַכֹּל חַיָּיבִין** בִּרְאִיָּיה, חוּץ מֵחֵרֵשׁ שׁוֹטֶה וְקָטָן, וְטוּמְטוּם וְאַנְדְּרוֹגִינוֹס, וְנָשִׁים, וַעֲבָדִים שֶׁאֵינָם מְשׁוּחְרָרִים, הַחִיגֵּר וְהַסּוֹמֵא, וְהַחוֹלֶה וְהַזָּקֵן, וּמִי שֶׁאֵינוֹ יָכוֹל לַעֲלוֹת בְּרַגְלָיו.
 
 
-**MISHNA:** **All are obligated** on the three pilgrim Festivals **in the** mitzva of **appearance,** i.e., to appear in the Temple as well as to sacrifice an offering, **except for a deaf-mute, an imbecile, and a minor; and a *tumtum*, and a hermaphrodite, and women, and slaves who are not emancipated; and the lame, and the blind, and the sick, and the old, and one who is unable to ascend** to Jerusalem **on his** own **legs.**
+**MISHNA: All are obligated** on the three pilgrim Festivals **in the** mitzva of **appearance,** i.e., to appear in the Temple as well as to sacrifice an offering, **except for a deaf-mute, an imbecile, and a minor; and a *tumtum*, and a hermaphrodite, and women, and slaves who are not emancipated; and the lame, and the blind, and the sick, and the old, and one who is unable to ascend** to Jerusalem **on his** own **legs.**
 
 
 ###### Chagigah 2a:2
@@ -1899,7 +1899,7 @@ This explanation is **in accordance with** the opinion of **Rabbi Levi, as Rabbi
 **מַתְנִי׳** עוֹלוֹת בַּמּוֹעֵד בָּאוֹת מִן הַחוּלִּין, וְהַשְּׁלָמִים מִן הַמַּעֲשֵׂר. יוֹם טוֹב הָרִאשׁוֹן שֶׁל פֶּסַח, בֵּית שַׁמַּאי אוֹמְרִים: מִן הַחוּלִּין, וּבֵית הִלֵּל אוֹמְרִים: מִן הַמַּעֲשֵׂר.
 
 
-**MISHNA:** **Burnt**-offerings that one sacrifices **on** the intermediate days of **the Festival** must **come from non-sacred** property, not from sacred property such as second-tithe money. **But the peace-**offerings may be brought **from the** second **tithe,** i.e., from money with which one redeemed second tithe, which is subsequently used to purchase food in Jerusalem. With regard to the Festival peace-offering sacrificed on **the first day of the festival of Passover, Beit Shammai say:** It must come **from non-sacred** property, **and Beit Hillel say:** It may be brought even **from the** second **tithe.**
+**MISHNA: Burnt**-offerings that one sacrifices **on** the intermediate days of **the Festival** must **come from non-sacred** property, not from sacred property such as second-tithe money. **But the peace-**offerings may be brought **from the** second **tithe,** i.e., from money with which one redeemed second tithe, which is subsequently used to purchase food in Jerusalem. With regard to the Festival peace-offering sacrificed on **the first day of the festival of Passover, Beit Shammai say:** It must come **from non-sacred** property, **and Beit Hillel say:** It may be brought even **from the** second **tithe.**
 
 
 ###### Chagigah 7b:4
@@ -2136,7 +2136,7 @@ The Gemara asks: **And what does Rav Ashi do with** the phrase: **“In your fea
 **מַתְנִי׳** מִי שֶׁיֵּשׁ לוֹ אוֹכְלִים מְרוּבִּים וּנְכָסִים מוּעָטִים — מֵבִיא שְׁלָמִים מְרוּבִּים וְעוֹלוֹת מוּעָטוֹת. נְכָסִים מְרוּבִּים וְאוֹכְלִין מוּעָטִין — מֵבִיא עוֹלוֹת מְרוּבּוֹת וּשְׁלָמִים מוּעָטִין.
 
 
-**MISHNA:** **One who has many eaters,** i.e., members of his household, **and a small** amount of **property, may bring many peace-**offerings **and few burnt-**offerings, so he can feed the members of his household with the peace-offerings. If one has **much property and few eaters, he** should **bring many burnt-**offerings **and few peace-**offerings.
+**MISHNA: One who has many eaters,** i.e., members of his household, **and a small** amount of **property, may bring many peace-**offerings **and few burnt-**offerings, so he can feed the members of his household with the peace-offerings. If one has **much property and few eaters, he** should **bring many burnt-**offerings **and few peace-**offerings.
 
 
 ###### Chagigah 8b:5
@@ -2750,7 +2750,7 @@ Since the Gemara mentioned a Torah scholar who abandons the study of Torah, it c
 **גְּמָ׳** תַּנְיָא, רַבִּי אֱלִיעֶזֶר אוֹמֵר: יֵשׁ לָהֶם עַל מָה שֶׁיִּסָּמֵכוּ, שֶׁנֶּאֱמַר: ״כִּי יַפְלִיא״ ״כִּי יַפְלִיא״ שְׁתֵּי פְּעָמִים: אַחַת הַפְלָאָה לְאִיסּוּר, וְאַחַת הַפְלָאָה לְהֶיתֵּר.
 
 
-**GEMARA:** **It is taught** in a *baraita* that **Rabbi Eliezer said:** The *halakhot* of the dissolution of vows **have something to support them, as it is stated: “When** a man shall **clearly utter** a vow” (Leviticus 27:2), and: **“When** either man or woman shall **clearly utter** a vow” (Numbers 6:2), i.e., the words “clearly utter” appear **twice. One clear utterance is for prohibition,** i.e., when one states his intention to accept the vow, **and one clear utterance is for dissolution,** when he provides the Sage with a reason why the vow should no longer apply. This is an allusion in the Torah to the annulment of vows.
+**GEMARA: It is taught** in a *baraita* that **Rabbi Eliezer said:** The *halakhot* of the dissolution of vows **have something to support them, as it is stated: “When** a man shall **clearly utter** a vow” (Leviticus 27:2), and: **“When** either man or woman shall **clearly utter** a vow” (Numbers 6:2), i.e., the words “clearly utter” appear **twice. One clear utterance is for prohibition,** i.e., when one states his intention to accept the vow, **and one clear utterance is for dissolution,** when he provides the Sage with a reason why the vow should no longer apply. This is an allusion in the Torah to the annulment of vows.
 
 
 ###### Chagigah 10a:7
@@ -3309,7 +3309,7 @@ We shall return to you, [chapter of] "All of obligated..."
 **אֵין דּוֹרְשִׁין** בָּעֲרָיוֹת בִּשְׁלֹשָׁה, וְלֹא בְּמַעֲשֵׂה בְרֵאשִׁית בִּשְׁנַיִם, וְלֹא בַּמֶּרְכָּבָה בְּיָחִיד, אֶלָּא אִם כֵּן הָיָה חָכָם וּמֵבִין מִדַּעְתּוֹ.
 
 
-**MISHNA:** **One may not expound** the topic of **forbidden sexual relations before three** or more individuals; **nor** may one expound the **act of Creation** and the secrets of the beginning of the world **before two** or more individuals; **nor** may one expound **by oneself the** Design of the Divine **Chariot,** a mystical teaching with regard to the ways God conducts the world, **unless** he is **wise and understands** most matters **on his own.**
+**MISHNA: One may not expound** the topic of **forbidden sexual relations before three** or more individuals; **nor** may one expound the **act of Creation** and the secrets of the beginning of the world **before two** or more individuals; **nor** may one expound **by oneself the** Design of the Divine **Chariot,** a mystical teaching with regard to the ways God conducts the world, **unless** he is **wise and understands** most matters **on his own.**
 
 
 ###### Chagigah 11b:7
@@ -5052,7 +5052,7 @@ Apropos this Sage, the Gemara cites another statement of his: **Rabbi Yehuda, so
 **מַתְנִי׳** יוֹסֵי בֶּן יוֹעֶזֶר אוֹמֵר שֶׁלֹּא לִסְמוֹךְ, יוֹסֵף בֶּן יוֹחָנָן אוֹמֵר לִסְמוֹךְ. יְהוֹשֻׁעַ בֶּן פְּרַחְיָה אוֹמֵר שֶׁלֹּא לִסְמוֹךְ, נִיתַּאי הַאַרְבֵּלִי אוֹמֵר לִסְמוֹךְ. יְהוּדָה בֶּן טָבַאי אוֹמֵר שֶׁלֹּא לִסְמוֹךְ, שִׁמְעוֹן בֶּן שָׁטַח אוֹמֵר לִסְמוֹךְ. שְׁמַעְיָה אוֹמֵר לִסְמוֹךְ, אַבְטַלְיוֹן אוֹמֵר שֶׁלֹּא לִסְמוֹךְ. הִלֵּל וּמְנַחֵם לֹא נֶחְלְקוּ. יָצָא מְנַחֵם, נִכְנַס שַׁמַּאי. שַׁמַּאי אוֹמֵר שֶׁלֹּא לִסְמוֹךְ, הִלֵּל אוֹמֵר לִסְמוֹךְ.
 
 
-**MISHNA:** **Yosei ben Yo’ezer says not to place** one’s hands on offerings before slaughtering them on a Festival because this is considered performing labor with an animal on a Festival. His colleague, **Yosef ben Yoḥanan, says to place** them; **Yehoshua ben Peraḥya says not to place** them; **Nitai HaArbeli says to place** them; **Yehuda ben Tabbai says not to place** them; **Shimon ben Shataḥ says to place** them; **Shemaya says to place** them; **Avtalyon says not to place** them. **Hillel and Menaḥem did not disagree** with regard to this issue. **Menaḥem departed** from his post, and **Shammai entered** in his stead. **Shammai says not to place** them; **Hillel says to place** them.
+**MISHNA: Yosei ben Yo’ezer says not to place** one’s hands on offerings before slaughtering them on a Festival because this is considered performing labor with an animal on a Festival. His colleague, **Yosef ben Yoḥanan, says to place** them; **Yehoshua ben Peraḥya says not to place** them; **Nitai HaArbeli says to place** them; **Yehuda ben Tabbai says not to place** them; **Shimon ben Shataḥ says to place** them; **Shemaya says to place** them; **Avtalyon says not to place** them. **Hillel and Menaḥem did not disagree** with regard to this issue. **Menaḥem departed** from his post, and **Shammai entered** in his stead. **Shammai says not to place** them; **Hillel says to place** them.
 
 
 
@@ -5077,7 +5077,7 @@ Apropos this Sage, the Gemara cites another statement of his: **Rabbi Yehuda, so
 **גְּמָ׳** תָּנוּ רַבָּנַן: שְׁלֹשָׁה מִזּוּגוֹת הָרִאשׁוֹנִים שֶׁאָמְרוּ שֶׁלֹּא לִסְמוֹךְ, וּשְׁנַיִם מִזּוּגוֹת הָאַחֲרוֹנִים שֶׁאָמְרוּ לִסְמוֹךְ — (הָרִאשׁוֹנִים) הָיוּ נְשִׂיאִים, וּשְׁנִיִּים לָהֶם אֲבוֹת בֵּית דִּין, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: יְהוּדָה בֶּן טָבַאי — אַב בֵּית דִּין, וְשִׁמְעוֹן בֶּן שָׁטַח — נָשִׂיא.
 
 
-**GEMARA:** **The Sages taught: Three of the first pairs who say not to place hands and two of the last pairs who say to place hands served as *Nasi*, and their counterparts** served as **deputy *Nasi*;** this is **the statement of Rabbi Meir. And the Rabbis say** the opposite: **Yehuda ben Tabbai** was **deputy *Nasi* and Shimon ben Shataḥ** was the ***Nasi*.**
+**GEMARA: The Sages taught: Three of the first pairs who say not to place hands and two of the last pairs who say to place hands served as *Nasi*, and their counterparts** served as **deputy *Nasi*;** this is **the statement of Rabbi Meir. And the Rabbis say** the opposite: **Yehuda ben Tabbai** was **deputy *Nasi* and Shimon ben Shataḥ** was the ***Nasi*.**
 
 
 ###### Chagigah 16b:3
@@ -5289,7 +5289,7 @@ The Gemara rejects this: **Actually, I** could **say to you** that **we do requi
 **מַתְנִי׳** בֵּית שַׁמַּאי אוֹמְרִים: מְבִיאִין שְׁלָמִים, וְאֵין סוֹמְכִין עֲלֵיהֶם, אֲבָל לֹא עוֹלוֹת. וּבֵית הִלֵּל אוֹמְרִים: מְבִיאִין שְׁלָמִים וְעוֹלוֹת, וְסוֹמְכִין עֲלֵיהֶם.
 
 
-**MISHNA:** **Beit Shammai say: One may bring peace-offerings** on a Festival because both the owners and the priests partake of them, **but one may not place** his hands **on them,** on the peace-offerings before sacrificing them. **However,** one may **not** bring **burnt-offerings** at all because they are not eaten, and labor is permitted on Festivals only for the sake of preparing food for humans. **And Beit Hillel say: One may bring peace-offerings and** also **burnt-offerings, and one places** his **hands on** both of **them.**
+**MISHNA: Beit Shammai say: One may bring peace-offerings** on a Festival because both the owners and the priests partake of them, **but one may not place** his hands **on them,** on the peace-offerings before sacrificing them. **However,** one may **not** bring **burnt-offerings** at all because they are not eaten, and labor is permitted on Festivals only for the sake of preparing food for humans. **And Beit Hillel say: One may bring peace-offerings and** also **burnt-offerings, and one places** his **hands on** both of **them.**
 
 
 ###### Chagigah 17a:3
@@ -5322,7 +5322,7 @@ The mishna relates that when the day of slaughter was on a Sunday, **the High Pr
 **גְּמָ׳** אָמַר רַבִּי אֶלְעָזָר אָמַר רַבִּי אוֹשַׁעְיָא: מִנַּיִין לָעֲצֶרֶת שֶׁיֵּשׁ לָהּ תַּשְׁלוּמִין, כָּל שִׁבְעָה — שֶׁנֶּאֱמַר: ״בְּחַג הַמַּצּוֹת וּבְחַג הַשָּׁבוּעוֹת וּבְחַג הַסּוּכּוֹת״, מַקִּישׁ חַג הַשָּׁבוּעוֹת לְחַג הַמַּצּוֹת: מָה חַג הַמַּצּוֹת יֵשׁ לָהּ תַּשְׁלוּמִין כָּל שִׁבְעָה — אַף חַג הַשָּׁבוּעוֹת יֵשׁ לָהּ תַּשְׁלוּמִין כָּל שִׁבְעָה.
 
 
-**GEMARA:** **Rabbi Elazar said** that **Rabbi Oshaya said: From where** is it derived **that** the ***Shavuot*** offerings **can be redressed,** i.e., that the obligatory Festival offerings can be sacrificed **all seven** days following the Festival? **As it is stated:** “Three times a year all your males shall appear…**on the festival of Passover, and on the festival of *Shavuot*, and on the festival of *Sukkot*”** (Deuteronomy 16:16). The verse compares **the festival of *Shavuot* to the festival of Passover by analogy: Just as one can redress the failure to bring the offering on the festival of Passover on all seven** days of the Festival, **so too, on the festival of *Shavuot*, one can redress the failure to bring the offering for all seven,** i.e., *Shavuot* and the six days following it.
+**GEMARA: Rabbi Elazar said** that **Rabbi Oshaya said: From where** is it derived **that** the ***Shavuot*** offerings **can be redressed,** i.e., that the obligatory Festival offerings can be sacrificed **all seven** days following the Festival? **As it is stated:** “Three times a year all your males shall appear…**on the festival of Passover, and on the festival of *Shavuot*, and on the festival of *Sukkot*”** (Deuteronomy 16:16). The verse compares **the festival of *Shavuot* to the festival of Passover by analogy: Just as one can redress the failure to bring the offering on the festival of Passover on all seven** days of the Festival, **so too, on the festival of *Shavuot*, one can redress the failure to bring the offering for all seven,** i.e., *Shavuot* and the six days following it.
 
 
 ###### Chagigah 17a:6
@@ -5640,7 +5640,7 @@ After discussing many issues unrelated to the main topic of the tractate, the Ge
 **מַתְנִי׳** נוֹטְלִין לַיָּדַיִם לַחוּלִּין וְלַמַּעֲשֵׂר וְלַתְּרוּמָה, וְלַקּוֹדֶשׁ — מַטְבִּילִין. וְלַחַטָּאת — אִם נִטְמְאוּ יָדָיו, נִטְמָא גּוּפוֹ.
 
 
-**MISHNA:** **One must wash his hands** by pouring a quarter-*log* of water over them before eating **non-sacred** food, **and for tithes and for *teruma*; but for** eating **sacrificial** food **one must immerse** one’s hands in **purification** waters, such as those of a ritual bath. **And with** regard to one who wishes to touch the **purification** waters of the red heifer used for sprinkling, concerning which the Sages ordained further measures of sanctity, **if one’s hands were rendered impure** even by rabbinical ritual impurity, which usually only renders the hands impure, **his** entire **body is rendered impure,** and he must immerse himself in a ritual bath.
+**MISHNA: One must wash his hands** by pouring a quarter-*log* of water over them before eating **non-sacred** food, **and for tithes and for *teruma*; but for** eating **sacrificial** food **one must immerse** one’s hands in **purification** waters, such as those of a ritual bath. **And with** regard to one who wishes to touch the **purification** waters of the red heifer used for sprinkling, concerning which the Sages ordained further measures of sanctity, **if one’s hands were rendered impure** even by rabbinical ritual impurity, which usually only renders the hands impure, **his** entire **body is rendered impure,** and he must immerse himself in a ritual bath.
 
 
 ###### Chagigah 18b:2
@@ -7813,7 +7813,7 @@ The Gemara asks: **And does** the concept of *meduma* **apply to sacrificial** f
 **מַתְנִי׳** מִן הַמּוֹדִיעִים וְלִפְנִים נֶאֱמָנִין עַל כְּלֵי חֶרֶס. מִן הַמּוֹדִיעִים וְלַחוּץ — אֵין נֶאֱמָנִין. כֵּיצַד? הַקַּדָּר שֶׁהוּא מוֹכֵר הַקְּדֵרוֹת, נִכְנַס לִפְנִים מִן הַמּוֹדִיעִים, הוּא הַקַּדָּר וְהֵן הַקְּדֵרוֹת וְהֵן הַלּוֹקְחִין — נֶאֱמָן, יָצָא — אֵינוֹ נֶאֱמָן.
 
 
-**MISHNA:** **From Modi’im and inward** toward Jerusalem, i.e., in the area surrounding Jerusalem, up to the distance of the town of Modi’im, which is fifteen *mil* from Jerusalem, all potters, including *amei ha’aretz*, **are deemed credible with regard to** the purity of **earthenware vessels** that they have produced. Because these places supplied earthenware vessels for the people in Jerusalem, the Sages did not decree impurity for them. **From Modi’im and outward,** however, **they are not deemed credible.** The details of this ruling are specified: **How so? A potter who sells pots,** if he **entered within Modi’im** from outside it, although **the potter, and the pots, and the customers** were all previously located outside Modi’im, where he is not deemed credible with regard to purity, **he is** now **deemed credible.** And the opposite is true of the opposite case: If the same person who was deemed credible inside **left** the boundaries of Modi’im, **he is no** longer **deemed credible.**
+**MISHNA: From Modi’im and inward** toward Jerusalem, i.e., in the area surrounding Jerusalem, up to the distance of the town of Modi’im, which is fifteen *mil* from Jerusalem, all potters, including *amei ha’aretz*, **are deemed credible with regard to** the purity of **earthenware vessels** that they have produced. Because these places supplied earthenware vessels for the people in Jerusalem, the Sages did not decree impurity for them. **From Modi’im and outward,** however, **they are not deemed credible.** The details of this ruling are specified: **How so? A potter who sells pots,** if he **entered within Modi’im** from outside it, although **the potter, and the pots, and the customers** were all previously located outside Modi’im, where he is not deemed credible with regard to purity, **he is** now **deemed credible.** And the opposite is true of the opposite case: If the same person who was deemed credible inside **left** the boundaries of Modi’im, **he is no** longer **deemed credible.**
 
 
 ###### Chagigah 25b:18
@@ -7893,7 +7893,7 @@ The Gemara asks: **And does** the concept of *meduma* **apply to sacrificial** f
 **גְּמָ׳** וּרְמִינְהִי: הַגַּבָּאִין שֶׁנִּכְנְסוּ לְתוֹךְ הַבַּיִת — הַבַּיִת כּוּלּוֹ טָמֵא. לָא קַשְׁיָא: הָא דְּאִיכָּא גּוֹי בַּהֲדַיְיהוּ, הָא דְּלֵיכָּא גּוֹי בַּהֲדַיְיהוּ. דִּתְנַן: אִם יֶשׁ גּוֹי עִמָּהֶן — נֶאֱמָנִין לוֹמַר ״לֹא נִכְנַסְנוּ״, אֲבָל אֵין נֶאֱמָנִים לוֹמַר ״נִכְנַסְנוּ אֲבָל לֹא נָגַעְנוּ״.
 
 
-**GEMARA:** **And** the Gemara **raises a contradiction** from a different mishna (*Teharot* 7:6): If *amei ha’aretz* tax **collectors entered a house, the entire house is impure.** The Gemara answers: It is **not difficult,** as **that** mishna is referring to a situation **where there is a gentile with them,** in which case they conduct a thorough search in the whole house, and certainly will have touched everything; whereas **this** mishna deals with a case **when there is no gentile with them,** and their claim not to have touched anything is therefore accepted. **As we learned** in a mishna (*Teharot* 7:6): **If there is a gentile with** the tax collectors, **they are deemed credible** if they were **to say: We did not enter** the house at all; **but they are not deemed credible** if they were **to say: We entered** the house **but did not touch** its vessels.
+**GEMARA: And** the Gemara **raises a contradiction** from a different mishna (*Teharot* 7:6): If *amei ha’aretz* tax **collectors entered a house, the entire house is impure.** The Gemara answers: It is **not difficult,** as **that** mishna is referring to a situation **where there is a gentile with them,** in which case they conduct a thorough search in the whole house, and certainly will have touched everything; whereas **this** mishna deals with a case **when there is no gentile with them,** and their claim not to have touched anything is therefore accepted. **As we learned** in a mishna (*Teharot* 7:6): **If there is a gentile with** the tax collectors, **they are deemed credible** if they were **to say: We did not enter** the house at all; **but they are not deemed credible** if they were **to say: We entered** the house **but did not touch** its vessels.
 
 
 ###### Chagigah 26a:7
@@ -7959,7 +7959,7 @@ The Gemara raises a question: **And when there is a gentile with them, what of i
 **גְּמָ׳** יָתֵיב רַבִּי אַמֵּי וְרַבִּי יִצְחָק נַפָּחָא אַקִּילְעָא דְּרַבִּי יִצְחָק נַפָּחָא, פְּתַח חַד וַאֲמַר: מַהוּ שֶׁיַּנִּיחֶנָּה לְרֶגֶל אַחֵר?
 
 
-**GEMARA:** **Rabbi Ami and Rabbi Yitzḥak Nappaḥa were** once **sitting in the courtyard of Rabbi Yitzḥak Nappaḥa. One of them opened** the discussion **and said: What is** the *halakha* **with regard to** the possibility of **him leaving** his wine **for another,** subsequent **pilgrimage Festival** and continuing to sell it at that point? Although according to the Rabbis one may not continue selling it once the Festival has concluded, may he leave the barrel aside until the next Festival, at which point it would once again be able to be sold in purity?
+**GEMARA: Rabbi Ami and Rabbi Yitzḥak Nappaḥa were** once **sitting in the courtyard of Rabbi Yitzḥak Nappaḥa. One of them opened** the discussion **and said: What is** the *halakha* **with regard to** the possibility of **him leaving** his wine **for another,** subsequent **pilgrimage Festival** and continuing to sell it at that point? Although according to the Rabbis one may not continue selling it once the Festival has concluded, may he leave the barrel aside until the next Festival, at which point it would once again be able to be sold in purity?
 
 
 ###### Chagigah 26a:13
@@ -8003,7 +8003,7 @@ The Gemara rejects this suggestion: **No,** it is possible that **this** *barait
 **מַתְנִי׳** מִשֶּׁעָבַר הָרֶגֶל — מַעֲבִירִין עַל טׇהֳרַת הָעֲזָרָה. עָבַר הָרֶגֶל לְיוֹם שִׁשִּׁי — לֹא הָיוּ מַעֲבִירִין, מִפְּנֵי כְּבוֹד הַשַּׁבָּת. רַבִּי יְהוּדָה אוֹמֵר: אַף לֹא בְּיוֹם חֲמִישִׁי, שֶׁאֵין הַכֹּהֲנִים פְּנוּיִין.
 
 
-**MISHNA:** **Once the pilgrimage Festival has passed by,** the priests **pass** all the vessels of **the Temple courtyard** through a process of **purification,** since they were touched by *am ha’aretz* priests during the Festival. If **the Festival passed by into a Friday,** i.e., if the Festival ended on Thursday night, **they would not pass** the vessels through the purification process on that day, **due to the honor of Shabbat,** in order to give the priests time to prepare the requirements of Shabbat. **Rabbi Yehuda says:** They do **not even** purify them **on Thursday,** in the event that the Festival ended on Wednesday night, because **the priests are not free** to do so.
+**MISHNA: Once the pilgrimage Festival has passed by,** the priests **pass** all the vessels of **the Temple courtyard** through a process of **purification,** since they were touched by *am ha’aretz* priests during the Festival. If **the Festival passed by into a Friday,** i.e., if the Festival ended on Thursday night, **they would not pass** the vessels through the purification process on that day, **due to the honor of Shabbat,** in order to give the priests time to prepare the requirements of Shabbat. **Rabbi Yehuda says:** They do **not even** purify them **on Thursday,** in the event that the Festival ended on Wednesday night, because **the priests are not free** to do so.
 
 
 ###### Chagigah 26a:17
@@ -8025,7 +8025,7 @@ The Gemara rejects this suggestion: **No,** it is possible that **this** *barait
 **מַתְנִי׳** כֵּיצַד מַעֲבִירִין עַל טׇהֳרַת עֲזָרָה? מַטְבִּילִין אֶת הַכֵּלִים שֶׁהָיוּ בַּמִּקְדָּשׁ, וְאוֹמְרִין לָהֶם: הִזָּהֲרוּ
 
 
-**MISHNA:** **How do they pass** all the vessels of the Temple **courtyard** through a process of **purification? They immerse the vessels that were in the Temple. And they say to** the *am ha’aretz* priests who served in the Temple during the Festival: **Be careful**
+**MISHNA: How do they pass** all the vessels of the Temple **courtyard** through a process of **purification? They immerse the vessels that were in the Temple. And they say to** the *am ha’aretz* priests who served in the Temple during the Festival: **Be careful**
 
 
 

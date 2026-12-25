@@ -125637,7 +125637,7 @@ for sins between a man and his fellow,
 the Day of Atonement does not make atonement,
 until he makes peace with his fellow.
 Rabbi Elazar ben Azaria interpreted this verse:
-“Of all your *sins before the* *LORD* you shall be purified.”
+“Of all your *sins before the LORD* you shall be purified.”
 for sins that are between a man and his God,
 the Day of Atonement makes atonement;
 for sins between a man and his fellow,
@@ -126557,7 +126557,7 @@ who has not made me a slave.
 
 
 בָּרוּךְ אַתָּה יהוה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם
-** שֶׁלֹּא עָשַֽׂנִי אִשָּׁה. / ** שֶׁעָשַֽׂנִי כִּרְצוֹנוֹ.
+ שֶׁלֹּא עָשַֽׂנִי אִשָּׁה. / שֶׁעָשַֽׂנִי כִּרְצוֹנוֹ.
 
 
 Blessed are You, LORD our God, King of the Universe,
@@ -157534,7 +157534,7 @@ uttered in the world – and say: Amen.
 [https://torahapp.org/share/book/The%20Koren%20Yom%20Kippur%20Mahzor%3B%20Ashkenaz/s/Ne%27ila,_Verses%20of%20Unity/r/12](https://torahapp.org/share/book/The%20Koren%20Yom%20Kippur%20Mahzor%3B%20Ashkenaz/s/Ne%27ila,_Verses%20of%20Unity/r/12)
 
 
-*Some congregations sound the*שופר*(next page) at this point.*
+*Some congregations sound the* שופר *(next page) at this point.*
 
 
 *Some congregations sound the Shofar* (*next page*) *at this point.*

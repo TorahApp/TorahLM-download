@@ -2227,7 +2227,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **כִּי קָטֹן.** אֲרֵי מְטַלְטְלִין:
 
 
-**for he is small** [*Jonathan*renders:] For they are wandering.
+**for he is small** [*Jonathan* renders:] For they are wandering.
 
 
 

@@ -51,7 +51,7 @@ If the **court issued a ruling and one of** the judges **knew that they erred,**
 **גְּמָ׳** אָמַר שְׁמוּאֵל: לְעוֹלָם אֵין בֵּית דִּין חַיָּיבִין עַד שֶׁיֹּאמְרוּ לָהֶם ״מוּתָּרִין אַתֶּם״. רַב דִּימִי מִנְּהַרְדְּעָא אָמַר: עַד שֶׁיֹּאמְרוּ לָהֶם ״מוּתָּרִין אַתֶּם לַעֲשׂוֹת״. מַאי טַעְמָא? לְפִי שֶׁלֹּא נִגְמְרָה הוֹרָאָה.
 
 
-**GEMARA:** **Shmuel says:** The judges of the **court are never liable** to bring an offering for an erroneous ruling **until they say to** those seeking a ruling: **It is permitted for you. Rav Dimi from Neharde’a says:** The judges are not liable **unless they say to** those seeking a ruling: **It is permitted for you to perform** this action. **What is the reason** that Rav Dimi says that there is liability only if the judges say: To perform this action? It is **due to** the fact **that the ruling is not completed** if they say only: It is permitted, as perhaps the judges were expressing a theoretical opinion and not issuing a ruling.
+**GEMARA: Shmuel says:** The judges of the **court are never liable** to bring an offering for an erroneous ruling **until they say to** those seeking a ruling: **It is permitted for you. Rav Dimi from Neharde’a says:** The judges are not liable **unless they say to** those seeking a ruling: **It is permitted for you to perform** this action. **What is the reason** that Rav Dimi says that there is liability only if the judges say: To perform this action? It is **due to** the fact **that the ruling is not completed** if they say only: It is permitted, as perhaps the judges were expressing a theoretical opinion and not issuing a ruling.
 
 
 ###### Horayot 2a:4
@@ -2358,7 +2358,7 @@ Therefore, the term **“from the eyes of” is stated here,** with regard to id
 **מַתְנִי׳** אֵין חַיָּיבִין אֶלָּא עַל הֶעְלֵם דָּבָר עִם שִׁגְגַת הַמַּעֲשֶׂה, וְכֵן הַמָּשִׁיחַ, וְלֹא בַּעֲבוֹדָה זָרָה – אֵין חַיָּיבִין אֶלָּא עַל הֶעְלֵם דָּבָר עִם שִׁגְגַת הַמַּעֲשֶׂה.
 
 
-**MISHNA:** **The court is liable only for absence** of awareness **of** the **matter,** leading to an erroneous ruling, together **with unwitting** performance **of the action** by the general public on the basis of that ruling. **And likewise, the anointed** priest is liable only for an erroneous ruling and his unwitting performance of an action on the basis of that ruling. **And** the court and the priest are liable for a ruling **with regard to idol worship only for absence** of awareness **of the matter,** leading to an erroneous ruling, together **with unwitting** performance **of the action** on the basis of that ruling.
+**MISHNA: The court is liable only for absence** of awareness **of** the **matter,** leading to an erroneous ruling, together **with unwitting** performance **of the action** by the general public on the basis of that ruling. **And likewise, the anointed** priest is liable only for an erroneous ruling and his unwitting performance of an action on the basis of that ruling. **And** the court and the priest are liable for a ruling **with regard to idol worship only for absence** of awareness **of the matter,** leading to an erroneous ruling, together **with unwitting** performance **of the action** on the basis of that ruling.
 
 
 ###### Horayot 7b:11
@@ -2526,7 +2526,7 @@ The Gemara asks: **Is it written** in the verse: For **all** his unwitting acts 
 **מַתְנִי׳** אֵין בֵּית דִּין חַיָּיבִין עַד שֶׁיּוֹרוּ בְּדָבָר שֶׁזְּדוֹנוֹ כָּרֵת וְשִׁגְגָתוֹ חַטָּאת, וְכֵן הַמָּשִׁיחַ, וְלֹא בַּעֲבוֹדָה זָרָה – עַד שֶׁיּוֹרוּ עַל דָּבָר שֶׁזְּדוֹנוֹ כָּרֵת וְשִׁגְגָתוֹ חַטָּאת.
 
 
-**MISHNA:** **The court is not liable** to bring an offering for absence of awareness of the matter **unless they issue a ruling with regard to a matter** for **whose intentional** violation one is liable to receive ***karet* and** for **whose unwitting** violation one is liable to bring **a sin-offering. And likewise the anointed priest** is liable only for such a ruling. **Neither** is the court liable to bring a sin-offering **for idol worship unless** the judges **issue a ruling with regard to a matter** for **whose intentional** violation one is liable to receive ***karet*, and** for **whose unwitting** violation one is liable to bring **a sin-offering.**
+**MISHNA: The court is not liable** to bring an offering for absence of awareness of the matter **unless they issue a ruling with regard to a matter** for **whose intentional** violation one is liable to receive ***karet* and** for **whose unwitting** violation one is liable to bring **a sin-offering. And likewise the anointed priest** is liable only for such a ruling. **Neither** is the court liable to bring a sin-offering **for idol worship unless** the judges **issue a ruling with regard to a matter** for **whose intentional** violation one is liable to receive ***karet*, and** for **whose unwitting** violation one is liable to bring **a sin-offering.**
 
 
 ###### Horayot 8a:5
@@ -2848,7 +2848,7 @@ The Gemara asks: **And what difference** is there between the different verb con
 **גְּמָ׳** אָמַר עוּלָּא: מַאי טַעְמָא דְּרַבִּי יוֹסֵי הַגְּלִילִי? אָמַר קְרָא: ״וְהָיָה כִי יֶאְשַׁם לְאַחַת מֵאֵלֶּה״, כֹּל שֶׁמִּתְחַיֵּיב בְּאַחַת – מִתְחַיֵּיב בְּכוּלָּן, וְשֶׁאֵין מִתְחַיֵּיב בְּאַחַת – אֵין מִתְחַיֵּיב בְּכוּלָּן.
 
 
-**GEMARA:** **Ulla said: What is the reason** for the opinion **of Rabbi Yosei HaGelili?** It is as **the verse states** with regard to a sliding-scale offering: **“And it shall be when he shall be guilty of one of these matters”** (Leviticus 5:5), indicating that **anyone who becomes liable in** every **one** of the instances for which one brings a sliding-scale offering **becomes liable in all of** those instances; **and anyone who does not become liable in** every **one** of the instances to bring a sliding-scale offering **does not become liable in any of** those instances. Since the king is exempt from taking an oath of testimony, he is exempt in the other cases as well.
+**GEMARA: Ulla said: What is the reason** for the opinion **of Rabbi Yosei HaGelili?** It is as **the verse states** with regard to a sliding-scale offering: **“And it shall be when he shall be guilty of one of these matters”** (Leviticus 5:5), indicating that **anyone who becomes liable in** every **one** of the instances for which one brings a sliding-scale offering **becomes liable in all of** those instances; **and anyone who does not become liable in** every **one** of the instances to bring a sliding-scale offering **does not become liable in any of** those instances. Since the king is exempt from taking an oath of testimony, he is exempt in the other cases as well.
 
 
 ###### Horayot 8b:12
@@ -3005,7 +3005,7 @@ With regard to **a provisional guilt-offering, the individual and the king are l
 **גְּמָ׳** תַּנְיָא, רַבִּי שִׁמְעוֹן הָיָה נוֹתֵן כְּלָל: כֹּל שֶׁהַיָּחִיד בְּאָשָׁם תָּלוּי – הַנָּשִׂיא כַּיּוֹצֵא בּוֹ, מָשִׁיחַ וּבֵית דִּין פְּטוּרִין. וְכֹל שֶׁהוּא בְּאָשָׁם וַדַּאי – נָשִׂיא וּמָשִׁיחַ כַּיּוֹצֵא בָּהֶן, וּבֵית דִּין פְּטוּרִין.
 
 
-**GEMARA:** **It is taught** in a *baraita* that **Rabbi Shimon would posit a principle:** For **any** case in **which the individual** is liable **to** bring **a provisional guilt-offering,** the status of **the king** is **like** that of the individual, **and an anointed** priest **and a court are exempt. And** for **any** case in **which** an individual is liable **to** bring **a definite guilt-offering,** the status of **a king and an anointed** priest is **like** that of the individual, **and** the **court is exempt.**
+**GEMARA: It is taught** in a *baraita* that **Rabbi Shimon would posit a principle:** For **any** case in **which the individual** is liable **to** bring **a provisional guilt-offering,** the status of **the king** is **like** that of the individual, **and an anointed** priest **and a court are exempt. And** for **any** case in **which** an individual is liable **to** bring **a definite guilt-offering,** the status of **a king and an anointed** priest is **like** that of the individual, **and** the **court is exempt.**
 
 
 ###### Horayot 9a:13
@@ -3875,7 +3875,7 @@ The Gemara asks: **What** is the practical difference **between** the opinion of
 **מַתְנִי׳** וְאֵיזֶהוּ הַמָּשִׁיחַ? הַמָּשׁוּחַ בְּשֶׁמֶן הַמִּשְׁחָה, לֹא הַמְרוּבֶּה בִּבְגָדִים. אֵין בֵּין כֹּהֵן הַמָּשׁוּחַ בְּשֶׁמֶן הַמִּשְׁחָה לִמְרוּבֵּה בְּגָדִים, אֶלָּא פַּר הַבָּא עַל כׇּל הַמִּצְוֹת.
 
 
-**MISHNA:** **And who is the anointed** priest? It is the High Priest **who is anointed with the anointing oil, not the** High Priest consecrated by donning **multiple garments,** i.e., one who served after the anointing oil had been sequestered, toward the end of the First Temple period. **The difference between** a High **Priest anointed with the anointing oil and** one consecrated by donning **multiple garments** unique to the High Priest **is only** that the latter does not bring the **bull that comes for** the transgression of **any of the mitzvot.**
+**MISHNA: And who is the anointed** priest? It is the High Priest **who is anointed with the anointing oil, not the** High Priest consecrated by donning **multiple garments,** i.e., one who served after the anointing oil had been sequestered, toward the end of the First Temple period. **The difference between** a High **Priest anointed with the anointing oil and** one consecrated by donning **multiple garments** unique to the High Priest **is only** that the latter does not bring the **bull that comes for** the transgression of **any of the mitzvot.**
 
 
 ###### Horayot 11b:5
@@ -3908,7 +3908,7 @@ Both **this** High Priest currently serving **and that** former High Priest **ar
 **גְּמָ׳** תָּנוּ רַבָּנַן: שֶׁמֶן הַמִּשְׁחָה שֶׁעָשָׂה מֹשֶׁה בַּמִּדְבָּר הָיוּ שׁוֹלְקִים בּוֹ אֶת הָעִיקָּרִים, דִּבְרֵי רַבִּי יְהוּדָה. רַבִּי יוֹסֵי אוֹמֵר: וַהֲלֹא לָסוּךְ אֶת הָעִקָּרִים אֵינוֹ סוֹפֵק?! אֶלָּא: שׁוֹרִין אֶת הָעִקָּרִים בְּמַיִם, וּמֵצִיף עָלָיו שֶׁמֶן, וְקוֹלֵט אֶת הָרֵיחַ וְקוֹפְחוֹ.
 
 
-**GEMARA:** **The Sages taught:** To blend **the anointing oil that Moses prepared in the wilderness, they would boil in** the oil **the roots** of the spices in the quantities enumerated in the verse; this is **the statement of Rabbi Yehuda. Rabbi Yosei says: But isn’t** that amount of oil **insufficient** even **to smear on the roots** of those spices, as the oil would be absorbed into the roots? How then could the roots be boiled in the oil? **Rather, they soak the roots in water.** Once the roots are waterlogged, they do not absorb the oil. The fragrance of the spices gradually rises **and they float oil on** the water **and** the oil **absorbs the fragrance. And** at that point, **one removed** the oil **[*vekippeḥo*]** from the water, and that was the anointing oil.
+**GEMARA: The Sages taught:** To blend **the anointing oil that Moses prepared in the wilderness, they would boil in** the oil **the roots** of the spices in the quantities enumerated in the verse; this is **the statement of Rabbi Yehuda. Rabbi Yosei says: But isn’t** that amount of oil **insufficient** even **to smear on the roots** of those spices, as the oil would be absorbed into the roots? How then could the roots be boiled in the oil? **Rather, they soak the roots in water.** Once the roots are waterlogged, they do not absorb the oil. The fragrance of the spices gradually rises **and they float oil on** the water **and** the oil **absorbs the fragrance. And** at that point, **one removed** the oil **[*vekippeḥo*]** from the water, and that was the anointing oil.
 
 
 ###### Horayot 11b:8
@@ -4409,7 +4409,7 @@ On another **occasion, Rav Pappa was sitting and he raised** the same **dilemma.
 **מַתְנִי׳** כֹּהֵן גָּדוֹל פּוֹרֵם מִלְּמַטָּה, וְהַהֶדְיוֹט מִלְמַעְלָה. כֹּהֵן גָּדוֹל מַקְרִיב אוֹנֵן וְלֹא אוֹכֵל, וְהַהֶדְיוֹט לֹא מַקְרִיב וְלֹא אוֹכֵל.
 
 
-**MISHNA:** **A High Priest rends** his garments **from below** when he is in mourning, **and an ordinary** priest rends his garments **from above** like a non-priest. **A High Priest sacrifices** offerings as **an acute mourner,** i.e., on the day of the death of one of his close relatives, **but he may not eat** from those offerings. **And an ordinary** priest who is an acute mourner **neither sacrifices** offerings **nor eats** from those offerings.
+**MISHNA: A High Priest rends** his garments **from below** when he is in mourning, **and an ordinary** priest rends his garments **from above** like a non-priest. **A High Priest sacrifices** offerings as **an acute mourner,** i.e., on the day of the death of one of his close relatives, **but he may not eat** from those offerings. **And an ordinary** priest who is an acute mourner **neither sacrifices** offerings **nor eats** from those offerings.
 
 
 ###### Horayot 12b:15
@@ -4420,7 +4420,7 @@ On another **occasion, Rav Pappa was sitting and he raised** the same **dilemma.
 **גְּמָ׳** אָמַר [רַב]: לְמַטָּה – לְמַטָּה מַמָּשׁ, לְמַעְלָה – לְמַעְלָה מַמָּשׁ. וּשְׁמוּאֵל אָמַר: לְמַטָּה – לְמַטָּה מִקַּמֵּי שָׂפָה, לְמַעְלָה – לְמַעְלָה מִקַּמֵּי שָׂפָה. וְזֶה וָזֶה בַּצַּוָּאר.
 
 
-**GEMARA:** **Rav says: From below,** written with regard to the High Priest, means **actually from below,** from the bottom of the garment, and **from above** means **actually from above,** from the top of the garment. **And Shmuel said: From below** means **from below the neckline, and from above** means **from above the neckline,** i.e., from the neckline itself, **and** both **this** High Priest **and that** ordinary priest rend their garments **at the neck** of their garment.
+**GEMARA: Rav says: From below,** written with regard to the High Priest, means **actually from below,** from the bottom of the garment, and **from above** means **actually from above,** from the top of the garment. **And Shmuel said: From below** means **from below the neckline, and from above** means **from above the neckline,** i.e., from the neckline itself, **and** both **this** High Priest **and that** ordinary priest rend their garments **at the neck** of their garment.
 
 
 ###### Horayot 12b:16
@@ -4475,7 +4475,7 @@ The Gemara answers: **Shmuel holds in accordance with** the opinion of **Rabbi Y
 **מַתְנִי׳** כׇּל הַתָּדִיר מֵחֲבֵירוֹ קוֹדֵם אֶת חֲבֵירוֹ, וְכׇל הַמְקוּדָּשׁ מֵחֲבֵירוֹ קוֹדֵם אֶת חֲבֵירוֹ. פַּר הַמָּשִׁיחַ וּפַר הָעֵדָה עוֹמְדִים – פַּר הַמָּשִׁיחַ קוֹדֵם לְפַר הָעֵדָה בְּכׇל מַעֲשָׂיו.
 
 
-**MISHNA:** **Any** mitzva **that is** more **frequent than another** mitzva **precedes** that **other** mitzva if the opportunity to fulfill one of them coincides with an opportunity to fulfill the other. **And anyone who is** more **sanctified than another precedes** that **other** person. If **the bull of the anointed** priest **and the bull of the congregation,** which are brought for absence of awareness of the matter, **are pending, the bull of the anointed priest precedes the bull of the congregation in all its actions,** i.e., its sacrificial rites.
+**MISHNA: Any** mitzva **that is** more **frequent than another** mitzva **precedes** that **other** mitzva if the opportunity to fulfill one of them coincides with an opportunity to fulfill the other. **And anyone who is** more **sanctified than another precedes** that **other** person. If **the bull of the anointed** priest **and the bull of the congregation,** which are brought for absence of awareness of the matter, **are pending, the bull of the anointed priest precedes the bull of the congregation in all its actions,** i.e., its sacrificial rites.
 
 
 ###### Horayot 12b:21
@@ -4588,7 +4588,7 @@ The ***omer*** offering **precedes the lamb that accompanies it; the two loaves,
 **מַתְנִי׳** הָאִישׁ קוֹדֵם לָאִשָּׁה לְהַחֲיוֹת וּלְהָשֵׁב אֲבֵדָה. וְהָאִשָּׁה קוֹדֶמֶת לָאִישׁ לִכְסוּת וּלְהוֹצִיא מִבֵּית הַשְּׁבִי. בִּזְמַן שֶׁשְּׁנֵיהֶם עוֹמְדִים בְּקַלְקָלָה – הָאִישׁ קוֹדֵם לָאִשָּׁה.
 
 
-**MISHNA:** **The man precedes the woman** when there is uncertainty with regard to which of them **to rescue or to return a lost item** to first. **And the woman precedes the man** with regard to which of them **to** provide with **a garment** first, because her humiliation is great, **or to release from captivity** first, due to the concern that she will be raped. **When they are both subject to degradation,** i.e., there is also concern that the man will be raped in captivity, the release of **the man precedes** the release of **the woman.**
+**MISHNA: The man precedes the woman** when there is uncertainty with regard to which of them **to rescue or to return a lost item** to first. **And the woman precedes the man** with regard to which of them **to** provide with **a garment** first, because her humiliation is great, **or to release from captivity** first, due to the concern that she will be raped. **When they are both subject to degradation,** i.e., there is also concern that the man will be raped in captivity, the release of **the man precedes** the release of **the woman.**
 
 
 ###### Horayot 13a:9
@@ -4687,7 +4687,7 @@ The *baraita* concludes: **A deputy** High Priest **precedes the overseer [*la�
 **מַתְנִי׳** כֹּהֵן קוֹדֵם לְלֵוִי, לֵוִי לְיִשְׂרָאֵל, יִשְׂרָאֵל לְמַמְזֵר, וּמַמְזֵר לְנָתִין, וְנָתִין לְגֵר, וְגֵר לְעֶבֶד מְשׁוּחְרָר. אֵימָתַי? בִּזְמַן שֶׁכּוּלָּם שָׁוִים. אֲבָל אִם הָיָה מַמְזֵר תַּלְמִיד חָכָם וְכֹהֵן גָּדוֹל עַם הָאָרֶץ – מַמְזֵר תַּלְמִיד חָכָם קוֹדֵם לְכֹהֵן גָּדוֹל עַם הָאָרֶץ.
 
 
-**MISHNA:** **A priest precedes a Levite. A Levite** precedes **an Israelite. An Israelite** precedes **a son born from an incestuous or adulterous relationship [*mamzer*], and a *mamzer*** precedes **a Gibeonite, and a Gibeonite** precedes **a convert, and a convert** precedes **an emancipated slave. When** do these *halakhot* of precedence take effect? In circumstances **when they are all equal** in terms of wisdom. **But if there were a *mamzer*** who is **a Torah scholar and a High Priest** who is **an ignoramus, a *mamzer*** who is **a Torah scholar precedes a High Priest** who is **an ignoramus,** as Torah wisdom surpasses all else.
+**MISHNA: A priest precedes a Levite. A Levite** precedes **an Israelite. An Israelite** precedes **a son born from an incestuous or adulterous relationship [*mamzer*], and a *mamzer*** precedes **a Gibeonite, and a Gibeonite** precedes **a convert, and a convert** precedes **an emancipated slave. When** do these *halakhot* of precedence take effect? In circumstances **when they are all equal** in terms of wisdom. **But if there were a *mamzer*** who is **a Torah scholar and a High Priest** who is **an ignoramus, a *mamzer*** who is **a Torah scholar precedes a High Priest** who is **an ignoramus,** as Torah wisdom surpasses all else.
 
 
 ###### Horayot 13a:18
@@ -4698,7 +4698,7 @@ The *baraita* concludes: **A deputy** High Priest **precedes the overseer [*la�
 **גְּמָ׳** כֹּהֵן קוֹדֵם לְלֵוִי – שֶׁנֶּאֱמַר: ״(וּבְנֵי) [בְּנֵי] עַמְרָם אַהֲרֹן וּמֹשֶׁה וַיִּבָּדֵל אַהֲרֹן (לְהַקְרִיב) [לְהַקְדִּישׁוֹ] קֹדֶשׁ (הַקֳּדָשִׁים) [קָדָשִׁים]״. לֵוִי קוֹדֵם לְיִשְׂרָאֵל – שֶׁנֶּאֱמַר: ״בָּעֵת הַהִיא הִבְדִּיל ה׳ אֶת שֵׁבֶט הַלֵּוִי (מִתּוֹךְ) וְגוֹ׳״.
 
 
-**GEMARA:** **A priest precedes a Levite, as it is stated: “The sons of Amram: Aaron and Moses, and Aaron was separated that he should be sanctified as the most sacred”** (I Chronicles 23:13). **A Levite precedes an Israelite, as it is stated: “At that time the Lord separated the tribe of Levi,** to bear the Ark of the Covenant of the Lord, to stand before the Lord to minister unto Him, and to bless in His name, unto this day” (Deuteronomy 10:8).
+**GEMARA: A priest precedes a Levite, as it is stated: “The sons of Amram: Aaron and Moses, and Aaron was separated that he should be sanctified as the most sacred”** (I Chronicles 23:13). **A Levite precedes an Israelite, as it is stated: “At that time the Lord separated the tribe of Levi,** to bear the Ark of the Covenant of the Lord, to stand before the Lord to minister unto Him, and to bless in His name, unto this day” (Deuteronomy 10:8).
 
 
 ###### Horayot 13a:19
@@ -5042,5 +5042,5 @@ The Gemara relates: **Abaye, Rava, Rabbi Zeira, and Rabba bar Mattana were sitti
 [https://torahapp.org/share/book/Horayot/r/14a:7](https://torahapp.org/share/book/Horayot/r/14a:7)
 
 
-**הֲדַרַן עֲלָךְ כֹּהֵן מָשִׁיחַ, וּסְלִיקָא לַהּ מַסֶּכֶת הוֹרָיוֹת. **
+**הֲדַרַן עֲלָךְ כֹּהֵן מָשִׁיחַ, וּסְלִיקָא לַהּ מַסֶּכֶת הוֹרָיוֹת.**
 

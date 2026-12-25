@@ -46,7 +46,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/1:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/1:2:2)
 
 
-**לוקח מעט וכו'**היינו אחר שיעשר כמ"ש בפ"ב הל' י"א עיי"ש:
+**לוקח מעט וכו'** היינו אחר שיעשר כמ"ש בפ"ב הל' י"א עיי"ש:
 
 
 
@@ -125,7 +125,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/1:14:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/1:14:3)
 
 
-**והפר"ח**ז"ל הוסיף להקשות מדאמרינן בפ' החולץ (יבמות דף מ"ז) דאפילו בארץ מקבלין גרים דסד"א משום טיבותא דא"י קא מגיירי והשתא נמי דליכא טיבותא איכא שכחה ופאה ולקט ומעשר עני אלמא דבחו"ל ליכא לקט ושכחה עכ"ל. וקושיא זו אף שלא תירץ בה הרב כלום מ"מ תירוצה קל מאד דהתם מדין תורה קאמר דאדפריך ואלא הא כתיב בארץ ההוא מבעי ליה דאפילו בארץ מקבלין גרים דסד"א וכו' והין הכי נמי דמדין תורה אין מתנות עניים נוהגין אלא בארץ דוקא ותדע עוד דאל"כ תקשי ליה מעובדא דלוי דלקט וכו' כנז"ל אלא ודאי דמדין תורה קאמר התם ולא נחית התם למה שתקנו חז"ל ודע שהרב קרית ספר ז"ל כתב וז"ל כל המתנות האלו אינן נוהגות מן התורה אלא בארץ וכו' ומדברי סופרים הוו נמי בחו"ל ע"כ וקצת קשה דאיך החליט הדבר דמד"ס כולן נוהגין בחו"ל דהרי לא מצינו מבואר בגמרא אלא לקט ופאה כנ"ל וצ"ל דכלפי היראה לי שכתב רבינו הוא שכתב כן גם בסמ"ג לאוין רפ"ח ייחס דבר זה לרבינו דוקא מפני שלא מצא בגמ' אלא ההיא דפרק ראשית הגז עיין עליו:
+**והפר"ח** ז"ל הוסיף להקשות מדאמרינן בפ' החולץ (יבמות דף מ"ז) דאפילו בארץ מקבלין גרים דסד"א משום טיבותא דא"י קא מגיירי והשתא נמי דליכא טיבותא איכא שכחה ופאה ולקט ומעשר עני אלמא דבחו"ל ליכא לקט ושכחה עכ"ל. וקושיא זו אף שלא תירץ בה הרב כלום מ"מ תירוצה קל מאד דהתם מדין תורה קאמר דאדפריך ואלא הא כתיב בארץ ההוא מבעי ליה דאפילו בארץ מקבלין גרים דסד"א וכו' והין הכי נמי דמדין תורה אין מתנות עניים נוהגין אלא בארץ דוקא ותדע עוד דאל"כ תקשי ליה מעובדא דלוי דלקט וכו' כנז"ל אלא ודאי דמדין תורה קאמר התם ולא נחית התם למה שתקנו חז"ל ודע שהרב קרית ספר ז"ל כתב וז"ל כל המתנות האלו אינן נוהגות מן התורה אלא בארץ וכו' ומדברי סופרים הוו נמי בחו"ל ע"כ וקצת קשה דאיך החליט הדבר דמד"ס כולן נוהגין בחו"ל דהרי לא מצינו מבואר בגמרא אלא לקט ופאה כנ"ל וצ"ל דכלפי היראה לי שכתב רבינו הוא שכתב כן גם בסמ"ג לאוין רפ"ח ייחס דבר זה לרבינו דוקא מפני שלא מצא בגמ' אלא ההיא דפרק ראשית הגז עיין עליו:
 
 
 
@@ -213,7 +213,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/2:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/2:11:2)
 
 
-**ועדיין לא זרע.**בשאר נוסחאות וכתב יד ועדיין לא זרה ופשוט הוא:
+**ועדיין לא זרע.** בשאר נוסחאות וכתב יד ועדיין לא זרה ופשוט הוא:
 
 
 
@@ -243,7 +243,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/2:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/2:18:2)
 
 
-**ובמ"ש**מרן ז"ל דמפרש רבינו דכולה ר' מאיר היא ע"כ הפר"ח ז"ל חלק עליו אמנם הרדב"ז ז"ל שם הזכיר השני תירוצים ותירוץ מרן הביאו באחרונה ואין בידינו להכריע:
+**ובמ"ש** מרן ז"ל דמפרש רבינו דכולה ר' מאיר היא ע"כ הפר"ח ז"ל חלק עליו אמנם הרדב"ז ז"ל שם הזכיר השני תירוצים ותירוץ מרן הביאו באחרונה ואין בידינו להכריע:
 
 
 
@@ -342,7 +342,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/3:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/3:18:2)
 
 
-**שכיון שהתחיל לקצור וכו'**קשה קצת דלעיל פ"ב הל' ה' פסק דאם קצר חצי השדה ומכר חציה הלוקח נותן פאה לכל וצ"ל דהכא היינו טעמא מפני ששייר:
+**שכיון שהתחיל לקצור וכו'** קשה קצת דלעיל פ"ב הל' ה' פסק דאם קצר חצי השדה ומכר חציה הלוקח נותן פאה לכל וצ"ל דהכא היינו טעמא מפני ששייר:
 
 
 
@@ -397,7 +397,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/4:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/4:4:2)
 
 
-**והשבולים שבקש וכו'**תוספתא סוף פרק שני השבולין שבקשין ושבשדות הרי אלו של בעה"ב אמר ר"ע בזה נהגו בעלי בתים עין יפה ע"כ ורבינו העתיק עיקר הדין:
+**והשבולים שבקש וכו'** תוספתא סוף פרק שני השבולין שבקשין ושבשדות הרי אלו של בעה"ב אמר ר"ע בזה נהגו בעלי בתים עין יפה ע"כ ורבינו העתיק עיקר הדין:
 
 
 
@@ -438,7 +438,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/4:17:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/4:17:2)
 
 
-**ואם ספק לעניים**היינו כמ"ש בהל' ו' מדכתיב תעזוב יתירה:
+**ואם ספק לעניים** היינו כמ"ש בהל' ו' מדכתיב תעזוב יתירה:
 
 
 
@@ -523,7 +523,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:3:2)
 
 
-**סמוך לנפה**וכן בדברי מרן ז"ל טעות סופר הניכר הוא וצ"ל לגפה והוא גדר של אבנים כמ"ש (ה"המ) [הכ"מ] ז"ל:
+**סמוך לנפה** וכן בדברי מרן ז"ל טעות סופר הניכר הוא וצ"ל לגפה והוא גדר של אבנים כמ"ש (ה"המ) [הכ"מ] ז"ל:
 
 
 
@@ -608,7 +608,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:12:2)
 
 
-**וכשיפנה ממקום שהוא גמר מלאכה לגורן אין לו שכחה**נראה דטענת סופר הוא וצ"ל יש לו שכחה שהרי אחר כך כתב בהיפך והפר"ח ז"ל הגיה למקום שאינו גמר מלאכה עיין עליו:
+**וכשיפנה ממקום שהוא גמר מלאכה לגורן אין לו שכחה** נראה דטענת סופר הוא וצ"ל יש לו שכחה שהרי אחר כך כתב בהיפך והפר"ח ז"ל הגיה למקום שאינו גמר מלאכה עיין עליו:
 
 
 
@@ -627,7 +627,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:18:2)
 
 
-**אע"פ שיש בשניהם סאתים**בנוסח אחר כתב יד מוסיף הואיל ואין בכל אחד מהם סאתים:
+**אע"פ שיש בשניהם סאתים** בנוסח אחר כתב יד מוסיף הואיל ואין בכל אחד מהם סאתים:
 
 
 
@@ -646,7 +646,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:23:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:23:2)
 
 
-**או הבשני**צ"ל הבישני כלשון המשנה וכן העתיק ז"ל שם ועיין למהראנ"ח ז"ל בדרשותיו ריש פרשת מסעי דף ע"ה שנתן טעם לשבח לסדור החלוקות ששנה רבינו מלשון המשנה:
+**או הבשני** צ"ל הבישני כלשון המשנה וכן העתיק ז"ל שם ועיין למהראנ"ח ז"ל בדרשותיו ריש פרשת מסעי דף ע"ה שנתן טעם לשבח לסדור החלוקות ששנה רבינו מלשון המשנה:
 
 
 
@@ -665,7 +665,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:26:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:26:2)
 
 
-**בכרם וכו'**היינו הרוגליות שכתוב במשנה וכ"כ רבינו שם. ומ"ש
+**בכרם וכו'** היינו הרוגליות שכתוב במשנה וכ"כ רבינו שם. ומ"ש
 
 
 ###### Maaseh Rokeach on Gifts to the Poor 5:26:3
@@ -673,7 +673,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:26:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/5:26:3)
 
 
-**מן הגפן ומן הגפנים**כתב מרן ז"ל דטעות סופר הוא כלומר מ"ש ומן הגפנים שהרי אין כן לשון המשנה ושוב כתב לקיים הגירסא מפני שאינו ניכר השכחה עד שיבצור גפן אחר וכו' ע"כ והפר"ח ז"ל כתב משום דקי"ל דשני גפנים הוי שכחה וכשעבר מהם ושכח אותם הוי שכחה וכו' ע"כ ואף דרבינו כתב בלשון יחיד שהרי כתב וישכח אותה ולפי דברי הפר"ח היה לו לכתוב אותם כיון דקאי אשני גפנים צ"ל דאשכחה קאי לפירושו ז"ל:
+**מן הגפן ומן הגפנים** כתב מרן ז"ל דטעות סופר הוא כלומר מ"ש ומן הגפנים שהרי אין כן לשון המשנה ושוב כתב לקיים הגירסא מפני שאינו ניכר השכחה עד שיבצור גפן אחר וכו' ע"כ והפר"ח ז"ל כתב משום דקי"ל דשני גפנים הוי שכחה וכשעבר מהם ושכח אותם הוי שכחה וכו' ע"כ ואף דרבינו כתב בלשון יחיד שהרי כתב וישכח אותה ולפי דברי הפר"ח היה לו לכתוב אותם כיון דקאי אשני גפנים צ"ל דאשכחה קאי לפירושו ז"ל:
 
 
 
@@ -739,7 +739,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/6:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/6:8:2)
 
 
-**מן החרובין שלשה קבין**בכ"י נמחק ונ"ל שיש להגיהו שהרי איתיה בירושלמי ומ"ש
+**מן החרובין שלשה קבין** בכ"י נמחק ונ"ל שיש להגיהו שהרי איתיה בירושלמי ומ"ש
 
 
 ###### Maaseh Rokeach on Gifts to the Poor 6:8:3
@@ -780,7 +780,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/6:15:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/6:15:1)
 
 
-**המקבל שדה וכו'.**וכ"ש האריס שהרי יש לו חלק בגוף השדה והרי הוא כבעה"ב וכמ"ש רבינו פ"ד הל' י"א ומינה שמ"ש שם ואפילו שכרו וכו' היינו בכל השדה דומיא דאריס וכו' והפר"ח ז"ל תמה על דברי רבינו ואין כאן תמיהה עיין עליו כי הוא פשוט:
+**המקבל שדה וכו'.** וכ"ש האריס שהרי יש לו חלק בגוף השדה והרי הוא כבעה"ב וכמ"ש רבינו פ"ד הל' י"א ומינה שמ"ש שם ואפילו שכרו וכו' היינו בכל השדה דומיא דאריס וכו' והפר"ח ז"ל תמה על דברי רבינו ואין כאן תמיהה עיין עליו כי הוא פשוט:
 
 
 
@@ -992,7 +992,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/9:15:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/9:15:2)
 
 
-**וליהנות מן הצדקה**דלא נימא דוקא לקט שכחה ופאה דהפקירא נינהו אלא דכיון שהותר הותר לכל:
+**וליהנות מן הצדקה** דלא נימא דוקא לקט שכחה ופאה דהפקירא נינהו אלא דכיון שהותר הותר לכל:
 
 
 
@@ -1039,7 +1039,7 @@ Version (He): Friedberg Edition (Segments: 101, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/10:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Gifts%20to%20the%20Poor/r/10:5:1)
 
 
-**אני.**בנוסח אחר כתב יד (כי) [כתוב] אנכי וכן הוא בפסוק:
+**אני.** בנוסח אחר כתב יד (כי) [כתוב] אנכי וכן הוא בפסוק:
 
 
 

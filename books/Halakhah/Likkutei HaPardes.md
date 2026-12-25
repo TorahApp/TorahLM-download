@@ -26,7 +26,7 @@ Version (En): Sefaria Community Translation (Segments: 4)
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/The%20Laws%20of%20Niddah/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/The%20Laws%20of%20Niddah/r/1)
 
 
-**פסקי נידה**
+**פסקי נידה** 
 כך כתב בלקח טוב אשה כי תזריע בתחלת הפרשה אומר כך כתיב מצא אשה מצא טוב ויפק רצון מה' בא וראה כמה יפה אשה טובה שהרי הכתוב קורא אותה מציאה טובה ובאשה ממש הכתוב מדבר שכבר נקראת טובה והמשילה הכתוב באשה מלמד שבחה של אשה טובה וכן הוא אומר אשת חיל מי ימצא.
 
 
@@ -214,7 +214,7 @@ Version (En): Sefaria Community Translation (Segments: 4)
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/The%20Laws%20of%20the%20Groom%20in%20his%20First%20Year/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/The%20Laws%20of%20the%20Groom%20in%20his%20First%20Year/r/1)
 
 
-**דין החתן כשהוא בשנה ראשונה**
+**דין החתן כשהוא בשנה ראשונה** 
 דין החתן כשהוא נושא אשה באותה שנה צריך לעמוד בעירו שנה שלימה לכל הפחות כדי לשמוח עמה כדין תורה כמו שנאמר בפרשת כי תצא כי יקח איש אשה חדשה לא יצא בצבא ולא יעבור עליו לכל דבר נקי יהיה לביתו שנה אחת ושמח את אשתו אשר לקח ד"א אמרו חכמים הרוצה לעשות כל בניו זכרים יבעול וישנה ויהא ראש מטתו ופניו בעת שיבעול לצד מזרח.
 
 
@@ -474,7 +474,7 @@ Version (En): Sefaria Community Translation (Segments: 4)
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/Blessings/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/Blessings/r/1)
 
 
-**ענין ברכות**
+**ענין ברכות** 
 כך פי' רב האי גאון ב' שבאו לאכול כאחת המברך נוטל רשות מחבירו דרך כבוד ואומר ברשות מורי או ברשות רבי או ברשות רבותי והן עונין אחריו ברשות שמים.
 
 
@@ -558,7 +558,7 @@ Version (En): Sefaria Community Translation (Segments: 4)
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/The%20Washing%20of%20the%20Hands/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/The%20Washing%20of%20the%20Hands/r/1)
 
 
-**ענין נטילה**
+**ענין נטילה** 
 שאלו תלמידיו לרבינו שלמה הנפנ' ונטל ידיו צריך ליטול ידיו פע' אחרת לאכיל' או לאו אמר להם אף אני שאלתי את רבינו יעקב בר יקר ואמר צרי' ליטול ולחזו' וליטול ולברך על הראשו' אשר יצר את האדם ועל השניי' על נטילת ידים אבל סבירא לי נטילה אחת לכאן ולכאן וראיה לדבר מהא דרב והורה יצחק בר' יהודה ז"ל מי שהולך בספינה ואין לו כלי ורוצה לאוכל שוטף ידיו בנהר וידיו ואינו מבר' על נטיל' ידים הואי' ואינו נוטל מן הכלי דעל שם נטלא תיקנו חכמים שצריך לברך על נטילת ידים אלא מברך על שטיפ' ידי' ועוד הורה שכל פעם ופעם שחוזרין מלהסך רגליו בין לגדולים בין לקטנים נוטל ידיו וצריך לברך אשר יצר את האדם.
 
 
@@ -650,7 +650,7 @@ Version (En): Sefaria Community Translation (Segments: 4)
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/Interpretation%20of%20the%20Kaddish/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/Interpretation%20of%20the%20Kaddish/r/1)
 
 
-**פירוש קדיש**
+**פירוש קדיש** 
 יתגדל לשון הפסוק הוא דכתי' והתגדלתי והתקדשתי ונודעתי לעיני עמים רבים וידעו כי שמי ה' ובמלחמת גוג ומגוג הכתוב מדבר ולכך הוא מדבר בלשון עברי ולא בלשון ארמי דומיא דקרא שהוא לשון עברי.
 
 
@@ -1178,7 +1178,7 @@ Accordingly one then says, “May His great name be glorified and sanctified,”
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/Motzei%20Shabbat/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/Motzei%20Shabbat/r/1)
 
 
-**ענין מוצאי שבת**
+**ענין מוצאי שבת** 
 נהגו העם לומר ויהי נועם וקידושא דסידרא באפוקי דשבתא בנעימה ובמשיכה כדי שישהו ישראל סדריהן. ובכך יאריך מנוח לרשעים מלחזור בגיהנם כדאמרי' שכל השבת נוחין הרשעים ויוצאין מגיהנם.
 
 
@@ -1374,7 +1374,7 @@ Accordingly one then says, “May His great name be glorified and sanctified,”
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/Yom%20Kippur/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/Yom%20Kippur/r/1)
 
 
-**ענין יום הכפורים**
+**ענין יום הכפורים** 
 וששאלתם איכא בינייהו יום הכיפורים שחל להיות אחר שבת כו' והוקש' לו מאי שנא יום הכיפורים דנקט אלא מאי כולי נקט אי נקט יום טוב אכילת ירק שלו בו ביום הוא וליכא למימר אימר קא בעי להו לאורחא וכי תימא לימ' אפשר בחמימי מסקנא הכי מוקים לה ושהוקשה עוד בה היכי דחינן יום הכפורים ומועדות משום אכילת ירק מס"ר.
 
 
@@ -1530,7 +1530,7 @@ Accordingly one then says, “May His great name be glorified and sanctified,”
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/Parashat%20Aser%20Teaser/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/Parashat%20Aser%20Teaser/r/1)
 
 
-**פרשת עשר תעשר**
+**פרשת עשר תעשר** 
 בפסח ובעצרת אין קורין אלא מתחילין בכל הבכור אלא א"כ אירע קריאת' בשבת מפני שבע' היום ויהא הפרש' קצרה לפיכך מתחילין בעשר תעשר ובסוכות בין בחול בין בשבת מפני שיש בה מצות וחוקים נתינת מעשרות וחילוק מתנות לעניים שמפורשין בה ובסוכות עת הבציר והאסיף הוא וכדי להשמיע ולהזכיר חוקי הפרשה כדי שיחלקו העניים ויסמכו האביונים נהגו לאומר' מ"ר.
 
 
@@ -1598,7 +1598,7 @@ Accordingly one then says, “May His great name be glorified and sanctified,”
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/The%20Redemption%20of%20the%20Firstborn/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/The%20Redemption%20of%20the%20Firstborn/r/1)
 
 
-**ענין פדיון הבן הבכור**
+**ענין פדיון הבן הבכור** 
 ובר ישראל דאיתיליד ליה ברא בוכר' מיחייב למיפרקי' מכהן ואי לא פריק לי' קאי באיסורא ומכמ' יומי בעי למיפרקי' מכי מלו לי' ל' יומי ולא פדאו יפדהו לעולם ואם לאו עומד באיסורו. וכד' פריק יתיה מברך אבי הבן בא"י אמ"ה שהחיינו וקיימנו והגיענו לזמן הזה בא"י אמ"ה אק"בו על פדיון הבכור. וכיצד פריק ליה. מייתי ליה קמי הכהן. ואומר לכהן אבי התינוק הא לך אילו הסלעים או בגד או שום דבר שיישר לכהן ויהא זה בני בכור פדוי ממך ומביא כסף שווה שלשים זוז.
 
 
@@ -1626,7 +1626,7 @@ Accordingly one then says, “May His great name be glorified and sanctified,”
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/Circumcision/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/Circumcision/r/1)
 
 
-**ענין מילה**
+**ענין מילה** 
 מהו זה שמוהלין התינוק בבית הכנסת על החול ועל המים ומכסי' את הדם ואת בשרו של תינוק אין בכך כלום שאפי' אם לא עש' כך אינו אסור אלא מנהג. ואבי הבן מברך להכניסו לאחר המילה ואע"פ שאמרו חכמים כל המצוות כולן מברך עליהן עובר לעשייתן ואם כן היה לו לברך להכניסו קודם המילה ועוד אם תאמר והלא מיל' שאינו מברך לאחריה אלא לפניה הם הכי נמי איהו ליבריך להכניסו קודם.
 
 
@@ -1854,7 +1854,7 @@ Accordingly one then says, “May His great name be glorified and sanctified,”
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/Visiting%20of%20the%20Sick/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/Visiting%20of%20the%20Sick/r/1)
 
 
-**הילכות ביקור חולים**
+**הילכות ביקור חולים** 
 תניא ביקור חולים אין לו שיעור סבר רב יוסף למימר אין לו שיעור למתן שכרו א"ל אביי וכל מצות יש שיעור למתן שכרן התנן הוי זהיר במצוה קלה כבחמור' שאין אתה יודע מתן שכרן של מצות.
 
 
@@ -1946,7 +1946,7 @@ Accordingly one then says, “May His great name be glorified and sanctified,”
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/Fasting/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/Fasting/r/1)
 
 
-**ענין תענית**
+**ענין תענית** 
 ויום תענית של י"ז בתמוז אין מדלגין ויחל משה כשאר כל התעניות אלא קורין כל מעשה העגל לפי שבו ביום נשתברו הלוחות דתנן חמשה דברים אירעו לאבותינו בי"ז בתמוז וחמשה בט' באב.
 
 
@@ -1990,7 +1990,7 @@ Accordingly one then says, “May His great name be glorified and sanctified,”
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/Tisha%20Be%27Av/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/Tisha%20Be%27Av/r/1)
 
 
-**ענין ט' באב**
+**ענין ט' באב** 
 תנו רבנן ערב תשעה באב לא יאכל אדם ב' תבשילין לא יאכל בשר ולא ישתה יין. אמר רב יהודה אמר שמואל לא שנו אלא בסעודה המפסקת בה אבל בסעודה שאין מפסיק בה מותר. ואמר רב יהודה אמר שמואל לא שנו אלא מו' שעות ולמעלה אבל מו' שעות ולמטה מותר. שאילה זו אצל רבינו שר שלום גאון יעקב אדרת ישראל ויהודה. אימתי קובעין סעודת ערב ט' באב המפסיק בה. דאיכא ביננא אינשי דאמר' דמיבעי לן למיקבעה בתר צלותא דמנחה כי האי גוונא דערב יו"הכ. ואיכא אינשי דאמר' דמיבעי לן למיקבעה קודם צלותא דמנחה. יליף מרנא לעבדוהי.
 
 
@@ -2322,7 +2322,7 @@ Accordingly one then says, “May His great name be glorified and sanctified,”
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/The%20Signs%20of%20the%20Haftarot/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/The%20Signs%20of%20the%20Haftarot/r/1)
 
 
-**סימני ההפטרות**
+**סימני ההפטרות** 
 אלו הן סימני ההפטרות מי"ז בתמוז עד סוף החומש.
 
 
@@ -2374,7 +2374,7 @@ Accordingly one then says, “May His great name be glorified and sanctified,”
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/The%20Order%20of%20the%20Parshiyot/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/The%20Order%20of%20the%20Parshiyot/r/1)
 
 
-**סדר פרשיות**
+**סדר פרשיות** 
 זהו סדר פרשיות כמו שפירש רבינו שלמה זצ"ל
 
 
@@ -2466,7 +2466,7 @@ Accordingly one then says, “May His great name be glorified and sanctified,”
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/The%20Signs%20of%20the%20Holidays%20and%20their%20Tradition/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/The%20Signs%20of%20the%20Holidays%20and%20their%20Tradition/r/1)
 
 
-**סימן המועדות ומסורת שלהם**
+**סימן המועדות ומסורת שלהם** 
  לעולם לא זב"ד פור. ולא בד"ו פסח לעולם. ולא גה"ז עצרת ולא אד"ו ראש השנה וסוכה וסימנן ופסוקין שיצאו מהן אך אשר יאכל לכל נפש הוא לבדו יעשה לכם. לא גה"ז עצרת ויהי חורב על הגזה לבדה. לא אד"ו ראש השנה וסימנם ואצוה אותם אל אד"ו הראש בכספייא המקום. לא אג"ו יום הכיפורים וסימן אגורה באהלך עולמים. לא זב"ד פור וסי' זבדני אלקים אותי זבד טוב. לעולם שני לפסח ראשון לעצרת. שני לעצרת ראשון לראש השנה וסוכה כי לעולם יום ראש הוא יום סוכה. וסימנם א"ת ב"ש ג"ר ד"ק ה"ץ.
 
 
@@ -2710,7 +2710,7 @@ Accordingly one then says, “May His great name be glorified and sanctified,”
 [https://torahapp.org/share/book/Likkutei%20HaPardes/s/Addition/r/1](https://torahapp.org/share/book/Likkutei%20HaPardes/s/Addition/r/1)
 
 
-**תוספת**
+**תוספת** 
 שמעתי בשם ה"ר יצחק הלבן שהיה אוסר טמון מבערב יום הכיפורים ולאכלו במוצאי יום הכיפורים ואין לומר משום שביתת כלים היה עושה דהא בית הלל לית להו שבת' רשות ואפי' לבית שמאי אמרינן התם גיגית נר וקדירה אפקורי מפקר להו ושמא כשום הכנה דמכין מיום הכיפורי' לחול דמצטמק ויפה לו הוא ואע"ג דשבת מותר זהו הטעם דשבת מכינ' לעצמה כדאמרינן בעירובין בפרק בכל מערבין מי סברת סוף היום קונה עירוב תחילת היום קונה עירוב ושבת מכינה לעצמה וכולי.
 
 

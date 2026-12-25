@@ -38,7 +38,7 @@ And after the death of Shaul, Dovid returned from defeating Amoleik. Dovid dwell
 [https://torahapp.org/share/book/II%20Samuel/r/1:2](https://torahapp.org/share/book/II%20Samuel/r/1:2)
 
 
-וַיְהִ֣י**׀** בַּיּ֣וֹם הַשְּׁלִישִׁ֗י וְהִנֵּה֩ אִ֨ישׁ בָּ֤א מִן־הַֽמַּחֲנֶה֙ מֵעִ֣ם שָׁא֔וּל וּבְגָדָ֣יו קְרֻעִ֔ים וַאֲדָמָ֖ה עַל־רֹאשׁ֑וֹ וַֽיְהִי֙ בְּבֹא֣וֹ אֶל־דָּוִ֔ד וַיִּפֹּ֥ל אַ֖רְצָה וַיִּשְׁתָּֽחוּ׃
+וַיְהִ֣י **׀** בַּיּ֣וֹם הַשְּׁלִישִׁ֗י וְהִנֵּה֩ אִ֨ישׁ בָּ֤א מִן־הַֽמַּחֲנֶה֙ מֵעִ֣ם שָׁא֔וּל וּבְגָדָ֣יו קְרֻעִ֔ים וַאֲדָמָ֖ה עַל־רֹאשׁ֑וֹ וַֽיְהִי֙ בְּבֹא֣וֹ אֶל־דָּוִ֔ד וַיִּפֹּ֥ל אַ֖רְצָה וַיִּשְׁתָּֽחוּ׃
 
 
 On the third day behold a man came from the camp, from Shaul's people. His clothes were torn and dirt was on his head. And when he came to Dovid, he fell to the ground and prostrated himself.
@@ -82,7 +82,7 @@ Dovid said to the young man who was informing him, "How do you know that Shaul a
 [https://torahapp.org/share/book/II%20Samuel/r/1:6](https://torahapp.org/share/book/II%20Samuel/r/1:6)
 
 
-וַיֹּ֜אמֶר הַנַּ֣עַר**׀** הַמַּגִּ֣יד ל֗וֹ נִקְרֹ֤א נִקְרֵ֙יתִי֙ בְּהַ֣ר הַגִּלְבֹּ֔עַ וְהִנֵּ֥ה שָׁא֖וּל נִשְׁעָ֣ן עַל־חֲנִית֑וֹ וְהִנֵּ֥ה הָרֶ֛כֶב וּבַעֲלֵ֥י הַפָּרָשִׁ֖ים הִדְבִּקֻֽהוּ׃
+וַיֹּ֜אמֶר הַנַּ֣עַר **׀** הַמַּגִּ֣יד ל֗וֹ נִקְרֹ֤א נִקְרֵ֙יתִי֙ בְּהַ֣ר הַגִּלְבֹּ֔עַ וְהִנֵּ֥ה שָׁא֖וּל נִשְׁעָ֣ן עַל־חֲנִית֑וֹ וְהִנֵּ֥ה הָרֶ֛כֶב וּבַעֲלֵ֥י הַפָּרָשִׁ֖ים הִדְבִּקֻֽהוּ׃
 
 
 The young man who was informing him replied, I happened by chance upon Mount Gilboa and there was Shaul impaled upon his spear. Presently, the chariots and horsemen were coming close to him.
@@ -126,7 +126,7 @@ He said to me, 'Stand over me and kill me—because I am gripped with convulsion
 [https://torahapp.org/share/book/II%20Samuel/r/1:10](https://torahapp.org/share/book/II%20Samuel/r/1:10)
 
 
-וָאֶעֱמֹ֤ד עָלָיו֙ וַאֲמֹ֣תְתֵ֔הוּ כִּ֣י יָדַ֔עְתִּי כִּ֛י לֹ֥א יִֽחְיֶ֖ה אַחֲרֵ֣י נִפְל֑וֹ וָאֶקַּ֞ח הַנֵּ֣זֶר**׀** אֲשֶׁ֣ר עַל־רֹאשׁ֗וֹ וְאֶצְעָדָה֙ אֲשֶׁ֣ר עַל־זְרֹע֔וֹ וָאֲבִיאֵ֥ם אֶל־אֲדֹנִ֖י הֵֽנָּה׃
+וָאֶעֱמֹ֤ד עָלָיו֙ וַאֲמֹ֣תְתֵ֔הוּ כִּ֣י יָדַ֔עְתִּי כִּ֛י לֹ֥א יִֽחְיֶ֖ה אַחֲרֵ֣י נִפְל֑וֹ וָאֶקַּ֞ח הַנֵּ֣זֶר **׀** אֲשֶׁ֣ר עַל־רֹאשׁ֗וֹ וְאֶצְעָדָה֙ אֲשֶׁ֣ר עַל־זְרֹע֔וֹ וָאֲבִיאֵ֥ם אֶל־אֲדֹנִ֖י הֵֽנָּה׃
 
 
 I stood over him and killed him because I knew he would not live after his fall. I took the crown that was upon his head and the bracelet that was on his arm and I have brought them here to my master."
@@ -148,7 +148,7 @@ Dovid took hold of his clothes and ripped them as did all the men that were with
 [https://torahapp.org/share/book/II%20Samuel/r/1:12](https://torahapp.org/share/book/II%20Samuel/r/1:12)
 
 
-וַֽיִּסְפְּדוּ֙ וַיִּבְכּ֔וּ וַיָּצֻ֖מוּ עַד־הָעָ֑רֶב עַל־שָׁא֞וּל וְעַל־יְהוֹנָתָ֣ן בְּנ֗וֹ וְעַל־עַ֤ם יְהֹוָה֙ וְעַל־בֵּ֣ית יִשְׂרָאֵ֔ל כִּ֥י נָפְל֖וּ בֶּחָֽרֶב׃{פ}
+וַֽיִּסְפְּדוּ֙ וַיִּבְכּ֔וּ וַיָּצֻ֖מוּ עַד־הָעָ֑רֶב עַל־שָׁא֞וּל וְעַל־יְהוֹנָתָ֣ן בְּנ֗וֹ וְעַל־עַ֤ם יְהֹוָה֙ וְעַל־בֵּ֣ית יִשְׂרָאֵ֔ל כִּ֥י נָפְל֖וּ בֶּחָֽרֶב׃ {פ}
 
 
 The eulogized, they cried and they fasted until the evening over Shaul, and over his son Yohonoson, over the people of Adonoy and over the house of Yisroel because they fell by the sword.
@@ -192,7 +192,7 @@ Dovid called one of the young men and said, "Come here. Execute him." He struck 
 [https://torahapp.org/share/book/II%20Samuel/r/1:16](https://torahapp.org/share/book/II%20Samuel/r/1:16)
 
 
-וַיֹּ֤אמֶר אֵלָיו֙ דָּוִ֔ד (דמיך) [דָּמְךָ֖] עַל־רֹאשֶׁ֑ךָ כִּ֣י פִ֗יךָ עָנָ֤ה בְךָ֙ לֵאמֹ֔ר אָנֹכִ֥י מֹתַ֖תִּי אֶת־מְשִׁ֥יחַ יְהֹוָֽה׃{פ}
+וַיֹּ֤אמֶר אֵלָיו֙ דָּוִ֔ד (דמיך) [דָּמְךָ֖] עַל־רֹאשֶׁ֑ךָ כִּ֣י פִ֗יךָ עָנָ֤ה בְךָ֙ לֵאמֹ֔ר אָנֹכִ֥י מֹתַ֖תִּי אֶת־מְשִׁ֥יחַ יְהֹוָֽה׃ {פ}
 
 
 Dovid said to him, "Your blood is on your own head because your own mouth testified against yourself, saying, 'I killed Adonoy's anointed one.'"
@@ -313,7 +313,7 @@ I anguish over you, my brother Yohansan you were very cherished to me. Your love
 [https://torahapp.org/share/book/II%20Samuel/r/1:27](https://torahapp.org/share/book/II%20Samuel/r/1:27)
 
 
-אֵ֚יךְ נָפְל֣וּ גִבּוֹרִ֔ים וַיֹּאבְד֖וּ כְּלֵ֥י מִלְחָמָֽה׃{פ}
+אֵ֚יךְ נָפְל֣וּ גִבּוֹרִ֔ים וַיֹּאבְד֖וּ כְּלֵ֥י מִלְחָמָֽה׃ {פ}
 
 
 How the mighty have fallen and the weapons of war lost.
@@ -327,7 +327,7 @@ How the mighty have fallen and the weapons of war lost.
 [https://torahapp.org/share/book/II%20Samuel/r/2:1](https://torahapp.org/share/book/II%20Samuel/r/2:1)
 
 
-וַיְהִ֣י אַחֲרֵי־כֵ֗ן וַיִּשְׁאַל֩ דָּוִ֨ד בַּיהֹוָ֤ה׀לֵאמֹר֙ הַאֶֽעֱלֶ֗ה בְּאַחַת֙ עָרֵ֣י יְהוּדָ֔ה וַיֹּ֧אמֶר יְהֹוָ֛ה אֵלָ֖יו עֲלֵ֑ה וַיֹּ֧אמֶר דָּוִ֛ד אָ֥נָה אֶעֱלֶ֖ה וַיֹּ֥אמֶר חֶבְרֹֽנָה׃
+וַיְהִ֣י אַחֲרֵי־כֵ֗ן וַיִּשְׁאַל֩ דָּוִ֨ד בַּיהֹוָ֤ה ׀ לֵאמֹר֙ הַאֶֽעֱלֶ֗ה בְּאַחַת֙ עָרֵ֣י יְהוּדָ֔ה וַיֹּ֧אמֶר יְהֹוָ֛ה אֵלָ֖יו עֲלֵ֑ה וַיֹּ֧אמֶר דָּוִ֛ד אָ֥נָה אֶעֱלֶ֖ה וַיֹּ֥אמֶר חֶבְרֹֽנָה׃
 
 
 And after this, Dovid asked of Adonoy saying, "Should I go up to one of the cities of Yehudah?" Adonoy said to him, "Go up." Dovid said, "Where should I go up to?" And He said, "To Chevron."
@@ -360,7 +360,7 @@ Dovid brought up his men that were with him, each man and his household, and the
 [https://torahapp.org/share/book/II%20Samuel/r/2:4](https://torahapp.org/share/book/II%20Samuel/r/2:4)
 
 
-וַיָּבֹ֙אוּ֙ אַנְשֵׁ֣י יְהוּדָ֔ה וַיִּמְשְׁחוּ־שָׁ֧ם אֶת־דָּוִ֛ד לְמֶ֖לֶךְ עַל־בֵּ֣ית יְהוּדָ֑ה וַיַּגִּ֤דוּ לְדָוִד֙ לֵאמֹ֔ר אַנְשֵׁי֙ יָבֵ֣ישׁ גִּלְעָ֔ד אֲשֶׁ֥ר קָבְר֖וּ אֶת־שָׁאֽוּל׃{ס}
+וַיָּבֹ֙אוּ֙ אַנְשֵׁ֣י יְהוּדָ֔ה וַיִּמְשְׁחוּ־שָׁ֧ם אֶת־דָּוִ֛ד לְמֶ֖לֶךְ עַל־בֵּ֣ית יְהוּדָ֑ה וַיַּגִּ֤דוּ לְדָוִד֙ לֵאמֹ֔ר אַנְשֵׁי֙ יָבֵ֣ישׁ גִּלְעָ֔ד אֲשֶׁ֥ר קָבְר֖וּ אֶת־שָׁאֽוּל׃ {ס}
 
 
 The people of Yehudah came and anointed Dovid there to be the king over Beis Yehudah. They informed Dovid, telling [him] that the people of Yoveish Gilod had buried Shaul.
@@ -393,7 +393,7 @@ Dovid sent messengers to the people of Yoveish Gilod and he said to them, "You s
 [https://torahapp.org/share/book/II%20Samuel/r/2:7](https://torahapp.org/share/book/II%20Samuel/r/2:7)
 
 
-וְעַתָּ֣ה**׀** תֶּחֱזַ֣קְנָה יְדֵיכֶ֗ם וִֽהְיוּ֙ לִבְנֵי־חַ֔יִל כִּי־מֵ֖ת אֲדֹנֵיכֶ֣ם שָׁא֑וּל וְגַם־אֹתִ֗י מָשְׁח֧וּ בֵית־יְהוּדָ֛ה לְמֶ֖לֶךְ עֲלֵיהֶֽם׃{פ}
+וְעַתָּ֣ה **׀** תֶּחֱזַ֣קְנָה יְדֵיכֶ֗ם וִֽהְיוּ֙ לִבְנֵי־חַ֔יִל כִּי־מֵ֖ת אֲדֹנֵיכֶ֣ם שָׁא֑וּל וְגַם־אֹתִ֗י מָשְׁח֧וּ בֵית־יְהוּדָ֛ה לְמֶ֖לֶךְ עֲלֵיהֶֽם׃ {פ}
 
 
 "Now, strengthen you hands and become brave because your master Shaul has died, and the House of Yehudah have anointed me to be king over them."
@@ -415,7 +415,7 @@ Avner, the son of Ner, Shaul's military chief of staff took Ish Boshes, the son 
 [https://torahapp.org/share/book/II%20Samuel/r/2:9](https://torahapp.org/share/book/II%20Samuel/r/2:9)
 
 
-וַיַּמְלִכֵ֙הוּ֙ אֶל־הַגִּלְעָ֔ד וְאֶל־הָאֲשׁוּרִ֖י וְאֶֽל־יִזְרְעֶ֑אל וְעַל־אֶפְרַ֙יִם֙ וְעַל־בִּנְיָמִ֔ן וְעַל־יִשְׂרָאֵ֖ל כֻּלֹּֽה׃{פ}
+וַיַּמְלִכֵ֙הוּ֙ אֶל־הַגִּלְעָ֔ד וְאֶל־הָאֲשׁוּרִ֖י וְאֶֽל־יִזְרְעֶ֑אל וְעַל־אֶפְרַ֙יִם֙ וְעַל־בִּנְיָמִ֔ן וְעַל־יִשְׂרָאֵ֖ל כֻּלֹּֽה׃ {פ}
 
 
 He made him king over Gilod, over Asher, over Yizrael, over Ephraim, over Binyomin and over all Yisroel.
@@ -437,7 +437,7 @@ Forty year old was Ish Boshes, the son of Shaul when he reigned over Yisroel. He
 [https://torahapp.org/share/book/II%20Samuel/r/2:11](https://torahapp.org/share/book/II%20Samuel/r/2:11)
 
 
-וַֽיְהִי֙ מִסְפַּ֣ר הַיָּמִ֔ים אֲשֶׁר֩ הָיָ֨ה דָוִ֥ד מֶ֛לֶךְ בְּחֶבְר֖וֹן עַל־בֵּ֣ית יְהוּדָ֑ה שֶׁ֥בַע שָׁנִ֖ים וְשִׁשָּׁ֥ה חֳדָשִֽׁים׃{ס}
+וַֽיְהִי֙ מִסְפַּ֣ר הַיָּמִ֔ים אֲשֶׁר֩ הָיָ֨ה דָוִ֥ד מֶ֛לֶךְ בְּחֶבְר֖וֹן עַל־בֵּ֣ית יְהוּדָ֑ה שֶׁ֥בַע שָׁנִ֖ים וְשִׁשָּׁ֥ה חֳדָשִֽׁים׃ {ס}
 
 
 And the number of years, that David was king in Chevron, over the house of Yehuda was seven years and six months.
@@ -492,7 +492,7 @@ And they got up and crossed over to the other side [of the pool] in even numbers
 [https://torahapp.org/share/book/II%20Samuel/r/2:16](https://torahapp.org/share/book/II%20Samuel/r/2:16)
 
 
-וַֽיַּחֲזִ֜קוּ אִ֣ישׁ**׀** בְּרֹ֣אשׁ רֵעֵ֗הוּ וְחַרְבּוֹ֙ בְּצַ֣ד רֵעֵ֔הוּ וַֽיִּפְּל֖וּ יַחְדָּ֑ו וַיִּקְרָא֙ לַמָּק֣וֹם הַה֔וּא חֶלְקַ֥ת הַצֻּרִ֖ים אֲשֶׁ֥ר בְּגִבְעֽוֹן׃
+וַֽיַּחֲזִ֜קוּ אִ֣ישׁ **׀** בְּרֹ֣אשׁ רֵעֵ֗הוּ וְחַרְבּוֹ֙ בְּצַ֣ד רֵעֵ֔הוּ וַֽיִּפְּל֖וּ יַחְדָּ֑ו וַיִּקְרָא֙ לַמָּק֣וֹם הַה֔וּא חֶלְקַ֥ת הַצֻּרִ֖ים אֲשֶׁ֥ר בְּגִבְעֽוֹן׃
 
 
 Each of the men grabbed his opponent's head and [thrust] his sword in his opponent's side, and they all fell [dead] together. That place was called the plain of swords which is in Givon.
@@ -682,7 +682,7 @@ They carried Asoel and buried him in the grave of his father that is in Beis Lec
 [https://torahapp.org/share/book/II%20Samuel/r/3:1](https://torahapp.org/share/book/II%20Samuel/r/3:1)
 
 
-וַתְּהִ֤י הַמִּלְחָמָה֙ אֲרֻכָּ֔ה בֵּ֚ין בֵּ֣ית שָׁא֔וּל וּבֵ֖ין בֵּ֣ית דָּוִ֑ד וְדָוִד֙ הֹלֵ֣ךְ וְחָזֵ֔ק וּבֵ֥ית שָׁא֖וּל הֹלְכִ֥ים וְדַלִּֽים׃{ס}
+וַתְּהִ֤י הַמִּלְחָמָה֙ אֲרֻכָּ֔ה בֵּ֚ין בֵּ֣ית שָׁא֔וּל וּבֵ֖ין בֵּ֣ית דָּוִ֑ד וְדָוִד֙ הֹלֵ֣ךְ וְחָזֵ֔ק וּבֵ֥ית שָׁא֖וּל הֹלְכִ֥ים וְדַלִּֽים׃ {ס}
 
 
 There was a long war between the house of Shaul and the house of Dovid. Dovid was [continuosly] getting stronger, and the house of Shaul was [continuously] getting weaker.
@@ -726,7 +726,7 @@ The fourth [son] was Adoniyoh, the son of Chagis. The fifth [son] was Shephatiyo
 [https://torahapp.org/share/book/II%20Samuel/r/3:5](https://torahapp.org/share/book/II%20Samuel/r/3:5)
 
 
-וְהַשִּׁשִּׁ֣י יִתְרְעָ֔ם לְעֶגְלָ֖ה אֵ֣שֶׁת דָּוִ֑ד אֵ֛לֶּה יֻלְּד֥וּ לְדָוִ֖ד בְּחֶבְרֽוֹן׃{פ}
+וְהַשִּׁשִּׁ֣י יִתְרְעָ֔ם לְעֶגְלָ֖ה אֵ֣שֶׁת דָּוִ֑ד אֵ֛לֶּה יֻלְּד֥וּ לְדָוִ֖ד בְּחֶבְרֽוֹן׃ {פ}
 
 
 The sixth [son] was Yisrom by Egloh, the wife of Dovid. These [sons] were born to Dovid in Chevron.
@@ -759,7 +759,7 @@ Shaul had a concubine and her name was Rizpah, the daughter of Ayoh [Ish boshes]
 [https://torahapp.org/share/book/II%20Samuel/r/3:8](https://torahapp.org/share/book/II%20Samuel/r/3:8)
 
 
-וַיִּ֩חַר֩ לְאַבְנֵ֨ר מְאֹ֜ד עַל־דִּבְרֵ֣י אִֽישׁ־בֹּ֗שֶׁת וַיֹּ֙אמֶר֙ הֲרֹ֨אשׁ כֶּ֥לֶב אָנֹ֘כִי֮ אֲשֶׁ֣ר לִֽיהוּדָה֒ הַיּ֨וֹם אֶעֱשֶׂה־חֶ֜סֶד עִם־בֵּ֣ית**׀** שָׁא֣וּל אָבִ֗יךָ אֶל־אֶחָיו֙ וְאֶל־מֵ֣רֵעֵ֔הוּ וְלֹ֥א הִמְצִיתִ֖ךָ בְּיַד־דָּוִ֑ד וַתִּפְקֹ֥ד עָלַ֛י עֲוֺ֥ן הָאִשָּׁ֖ה הַיּֽוֹם׃{ס}
+וַיִּ֩חַר֩ לְאַבְנֵ֨ר מְאֹ֜ד עַל־דִּבְרֵ֣י אִֽישׁ־בֹּ֗שֶׁת וַיֹּ֙אמֶר֙ הֲרֹ֨אשׁ כֶּ֥לֶב אָנֹ֘כִי֮ אֲשֶׁ֣ר לִֽיהוּדָה֒ הַיּ֨וֹם אֶעֱשֶׂה־חֶ֜סֶד עִם־בֵּ֣ית **׀** שָׁא֣וּל אָבִ֗יךָ אֶל־אֶחָיו֙ וְאֶל־מֵ֣רֵעֵ֔הוּ וְלֹ֥א הִמְצִיתִ֖ךָ בְּיַד־דָּוִ֑ד וַתִּפְקֹ֥ד עָלַ֛י עֲוֺ֥ן הָאִשָּׁ֖ה הַיּֽוֹם׃ {ס}
 
 
 Avner became very angry on account of] the words of Ish Boshes and said, "Am I the chief dog [watcher] for [the kingdom of] Yehuda? From this day on should I [continue to] be kind to the house of Shaul, your father, to his brothers and to his friends? And I have not delivered you into the hand of Dovid. [But] you [still] remember the sin [involving] the woman, [using it] against me today."
@@ -792,7 +792,7 @@ Avner became very angry on account of] the words of Ish Boshes and said, "Am I t
 [https://torahapp.org/share/book/II%20Samuel/r/3:11](https://torahapp.org/share/book/II%20Samuel/r/3:11)
 
 
-וְלֹא־יָכֹ֣ל ע֔וֹד לְהָשִׁ֥יב אֶת־אַבְנֵ֖ר דָּבָ֑ר מִיִּרְאָת֖וֹ אֹתֽוֹ׃{ס}
+וְלֹא־יָכֹ֣ל ע֔וֹד לְהָשִׁ֥יב אֶת־אַבְנֵ֖ר דָּבָ֑ר מִיִּרְאָת֖וֹ אֹתֽוֹ׃ {ס}
 
 
 [Ish Boshes] couldn't answer anything to Avner because of his fear of him.
@@ -803,7 +803,7 @@ Avner became very angry on account of] the words of Ish Boshes and said, "Am I t
 [https://torahapp.org/share/book/II%20Samuel/r/3:12](https://torahapp.org/share/book/II%20Samuel/r/3:12)
 
 
-וַיִּשְׁלַח֩ אַבְנֵ֨ר מַלְאָכִ֧ים׀אֶל־דָּוִ֛ד תַּחְתָּ֥ו לֵאמֹ֖ר לְמִי־אָ֑רֶץ לֵאמֹ֗ר כׇּרְתָ֤ה בְרִֽיתְךָ֙ אִתִּ֔י וְהִנֵּה֙ יָדִ֣י עִמָּ֔ךְ לְהָסֵ֥ב אֵלֶ֖יךָ אֶת־כׇּל־יִשְׂרָאֵֽל׃
+וַיִּשְׁלַח֩ אַבְנֵ֨ר מַלְאָכִ֧ים ׀ אֶל־דָּוִ֛ד תַּחְתָּ֥ו לֵאמֹ֖ר לְמִי־אָ֑רֶץ לֵאמֹ֗ר כׇּרְתָ֤ה בְרִֽיתְךָ֙ אִתִּ֔י וְהִנֵּה֙ יָדִ֣י עִמָּ֔ךְ לְהָסֵ֥ב אֵלֶ֖יךָ אֶת־כׇּל־יִשְׂרָאֵֽל׃
 
 
 Avner sent messengers to Dovid in his behalf, saying, by He Who [possesses] the land [and] saying [further], "Enact a convenant with me and my hand will be with you to bring all of Yisroel around to you."
@@ -814,7 +814,7 @@ Avner sent messengers to Dovid in his behalf, saying, by He Who [possesses] the 
 [https://torahapp.org/share/book/II%20Samuel/r/3:13](https://torahapp.org/share/book/II%20Samuel/r/3:13)
 
 
-וַיֹּ֣אמֶר ט֔וֹב אֲנִ֕י אֶכְרֹ֥ת אִתְּךָ֖ בְּרִ֑ית אַ֣ךְ דָּבָ֣ר אֶחָ֡ד אָנֹכִי֩ שֹׁאֵ֨ל מֵאִתְּךָ֤ לֵאמֹר֙ לֹא־תִרְאֶ֣ה אֶת־פָּנַ֔י כִּ֣י**׀** אִם־לִפְנֵ֣י הֱבִיאֲךָ֗ אֵ֚ת מִיכַ֣ל בַּת־שָׁא֔וּל בְּבֹאֲךָ֖ לִרְא֥וֹת אֶת־פָּנָֽי׃{ס}
+וַיֹּ֣אמֶר ט֔וֹב אֲנִ֕י אֶכְרֹ֥ת אִתְּךָ֖ בְּרִ֑ית אַ֣ךְ דָּבָ֣ר אֶחָ֡ד אָנֹכִי֩ שֹׁאֵ֨ל מֵאִתְּךָ֤ לֵאמֹר֙ לֹא־תִרְאֶ֣ה אֶת־פָּנַ֔י כִּ֣י **׀** אִם־לִפְנֵ֣י הֱבִיאֲךָ֗ אֵ֚ת מִיכַ֣ל בַּת־שָׁא֔וּל בְּבֹאֲךָ֖ לִרְא֥וֹת אֶת־פָּנָֽי׃ {ס}
 
 
 He said [in response] "Good, I will enact a convenant with you, but just one thing I ask of you saying, do not see my face unless you first bring Michal, the daughter of Shaul when you come to see my face."
@@ -869,7 +869,7 @@ The word of Avner was [sent] to the elders of Yisroel, saying "Yesterday and als
 [https://torahapp.org/share/book/II%20Samuel/r/3:18](https://torahapp.org/share/book/II%20Samuel/r/3:18)
 
 
-וְעַתָּ֖ה עֲשׂ֑וּ כִּ֣י יְהֹוָ֗ה אָמַ֤ר אֶל־דָּוִד֙ לֵאמֹ֔ר בְּיַ֣ד**׀** דָּוִ֣ד עַבְדִּ֗י הוֹשִׁ֜יעַ אֶת־עַמִּ֤י יִשְׂרָאֵל֙ מִיַּ֣ד פְּלִשְׁתִּ֔ים וּמִיַּ֖ד כׇּל־אֹיְבֵיהֶֽם׃
+וְעַתָּ֖ה עֲשׂ֑וּ כִּ֣י יְהֹוָ֗ה אָמַ֤ר אֶל־דָּוִד֙ לֵאמֹ֔ר בְּיַ֣ד **׀** דָּוִ֣ד עַבְדִּ֗י הוֹשִׁ֜יעַ אֶת־עַמִּ֤י יִשְׂרָאֵל֙ מִיַּ֣ד פְּלִשְׁתִּ֔ים וּמִיַּ֖ד כׇּל־אֹיְבֵיהֶֽם׃
 
 
 "And now, do it because Adonoy said about Dovid, 'through the hand of Dovid My servant I will save My people Yisroel from the hand of the Pelishtim and the hand of all their enemies.'"
@@ -902,7 +902,7 @@ Avner came to Dovid in Chevron, and with him were twenty men. Dovid made for Avn
 [https://torahapp.org/share/book/II%20Samuel/r/3:21](https://torahapp.org/share/book/II%20Samuel/r/3:21)
 
 
-וַיֹּ֣אמֶר אַבְנֵ֣ר אֶל־דָּוִ֡ד אָק֣וּמָה׀וְֽאֵלֵ֡כָה וְאֶקְבְּצָה֩ אֶל־אֲדֹנִ֨י הַמֶּ֜לֶךְ אֶת־כׇּל־יִשְׂרָאֵ֗ל וְיִכְרְת֤וּ אִתְּךָ֙ בְּרִ֔ית וּמָ֣לַכְתָּ֔ בְּכֹ֥ל אֲשֶׁר־תְּאַוֶּ֖ה נַפְשֶׁ֑ךָ וַיְשַׁלַּ֥ח דָּוִ֛ד אֶת־אַבְנֵ֖ר וַיֵּ֥לֶךְ בְּשָׁלֽוֹם׃
+וַיֹּ֣אמֶר אַבְנֵ֣ר אֶל־דָּוִ֡ד אָק֣וּמָה ׀ וְֽאֵלֵ֡כָה וְאֶקְבְּצָה֩ אֶל־אֲדֹנִ֨י הַמֶּ֜לֶךְ אֶת־כׇּל־יִשְׂרָאֵ֗ל וְיִכְרְת֤וּ אִתְּךָ֙ בְּרִ֔ית וּמָ֣לַכְתָּ֔ בְּכֹ֥ל אֲשֶׁר־תְּאַוֶּ֖ה נַפְשֶׁ֑ךָ וַיְשַׁלַּ֥ח דָּוִ֛ד אֶת־אַבְנֵ֖ר וַיֵּ֥לֶךְ בְּשָׁלֽוֹם׃
 
 
 Avner said to Dovid, "I'll get up and go and I will gather for my master, the king, all of Yisroel. They will enact a convenant with you and you will reign over all that you desire." Dovid sent Avner [to do this] and he went in peace.
@@ -1001,7 +1001,7 @@ And afterwards, when Dovid heard [about this] he said, I and my kingdom are inno
 [https://torahapp.org/share/book/II%20Samuel/r/3:30](https://torahapp.org/share/book/II%20Samuel/r/3:30)
 
 
-וְיוֹאָב֙ וַאֲבִישַׁ֣י אָחִ֔יו הָרְג֖וּ לְאַבְנֵ֑ר עַל֩ אֲשֶׁ֨ר הֵמִ֜ית אֶת־עֲשָׂהאֵ֧ל אֲחִיהֶ֛ם בְּגִבְע֖וֹן בַּמִּלְחָמָֽה׃{ס}
+וְיוֹאָב֙ וַאֲבִישַׁ֣י אָחִ֔יו הָרְג֖וּ לְאַבְנֵ֑ר עַל֩ אֲשֶׁ֨ר הֵמִ֜ית אֶת־עֲשָׂהאֵ֧ל אֲחִיהֶ֛ם בְּגִבְע֖וֹן בַּמִּלְחָמָֽה׃ {ס}
 
 
 Yoav and his brother Avishai killed Avner because he killed their brother Asoel in Givon, in battle.
@@ -1023,7 +1023,7 @@ Dovid said to Yoav and to all the people that were with him, "Rent your clothes,
 [https://torahapp.org/share/book/II%20Samuel/r/3:32](https://torahapp.org/share/book/II%20Samuel/r/3:32)
 
 
-וַיִּקְבְּר֥וּ אֶת־אַבְנֵ֖ר בְּחֶבְר֑וֹן וַיִּשָּׂ֧א הַמֶּ֣לֶךְ אֶת־קוֹל֗וֹ וַיֵּבְךְּ֙ אֶל־קֶ֣בֶר אַבְנֵ֔ר וַיִּבְכּ֖וּ כׇּל־הָעָֽם׃{ס}
+וַיִּקְבְּר֥וּ אֶת־אַבְנֵ֖ר בְּחֶבְר֑וֹן וַיִּשָּׂ֧א הַמֶּ֣לֶךְ אֶת־קוֹל֗וֹ וַיֵּבְךְּ֙ אֶל־קֶ֣בֶר אַבְנֵ֔ר וַיִּבְכּ֖וּ כׇּל־הָעָֽם׃ {ס}
 
 
 They buried Avner in Chevron, and the king lifted up his voice and wept over Avner's grave and all the people wept.
@@ -1078,7 +1078,7 @@ All the people recognized [that Dovid wasn't involved] and [this] was good in th
 [https://torahapp.org/share/book/II%20Samuel/r/3:37](https://torahapp.org/share/book/II%20Samuel/r/3:37)
 
 
-וַיֵּדְע֧וּ כׇל־הָעָ֛ם וְכׇל־יִשְׂרָאֵ֖ל בַּיּ֣וֹם הַה֑וּא כִּ֣י לֹ֤א הָֽיְתָה֙ מֵֽהַמֶּ֔לֶךְ לְהָמִ֖ית אֶת־אַבְנֵ֥ר בֶּן־נֵֽר׃{ס}
+וַיֵּדְע֧וּ כׇל־הָעָ֛ם וְכׇל־יִשְׂרָאֵ֖ל בַּיּ֣וֹם הַה֑וּא כִּ֣י לֹ֤א הָֽיְתָה֙ מֵֽהַמֶּ֔לֶךְ לְהָמִ֖ית אֶת־אַבְנֵ֥ר בֶּן־נֵֽר׃ {ס}
 
 
 All of the people and all Yisroel knew on that day that it was not [an order] from the king to kill Avner, the son of Ner.
@@ -1100,7 +1100,7 @@ And the king said to his servants You know that an officer and a great man fell 
 [https://torahapp.org/share/book/II%20Samuel/r/3:39](https://torahapp.org/share/book/II%20Samuel/r/3:39)
 
 
-וְאָנֹכִ֨י הַיּ֥וֹם רַךְ֙ וּמָשׁ֣וּחַ מֶ֔לֶךְ וְהָאֲנָשִׁ֥ים הָאֵ֛לֶּה בְּנֵ֥י צְרוּיָ֖ה קָשִׁ֣ים מִמֶּ֑נִּי יְשַׁלֵּ֧ם יְהֹוָ֛ה לְעֹשֵׂ֥ה הָרָעָ֖ה כְּרָעָתֽוֹ׃{פ}
+וְאָנֹכִ֨י הַיּ֥וֹם רַךְ֙ וּמָשׁ֣וּחַ מֶ֔לֶךְ וְהָאֲנָשִׁ֥ים הָאֵ֛לֶּה בְּנֵ֥י צְרוּיָ֖ה קָשִׁ֣ים מִמֶּ֑נִּי יְשַׁלֵּ֧ם יְהֹוָ֛ה לְעֹשֵׂ֥ה הָרָעָ֖ה כְּרָעָתֽוֹ׃ {פ}
 
 
 I am today weak [as a commoner] and only just annointed king and these men, the sons of Tseruyoh are tougher then me. Adonoy will repay the evildoer according to his evil deed.
@@ -1136,7 +1136,7 @@ Two men were officers of troops for the son of Shaul, the name of one was Ba'ano
 [https://torahapp.org/share/book/II%20Samuel/r/4:3](https://torahapp.org/share/book/II%20Samuel/r/4:3)
 
 
-וַיִּבְרְח֥וּ הַבְּאֵרֹתִ֖ים גִּתָּ֑יְמָה וַיִּהְיוּ־שָׁ֣ם גָּרִ֔ים עַ֖ד הַיּ֥וֹם הַזֶּֽה׃{ס}
+וַיִּבְרְח֥וּ הַבְּאֵרֹתִ֖ים גִּתָּ֑יְמָה וַיִּהְיוּ־שָׁ֣ם גָּרִ֔ים עַ֖ד הַיּ֥וֹם הַזֶּֽה׃ {ס}
 
 
 The Be'erosites fled to Gitoim and they lived there until this day.
@@ -1202,7 +1202,7 @@ They brought the head of Ish Boshes to Dovid in Chevron and they said to the kin
 [https://torahapp.org/share/book/II%20Samuel/r/4:9](https://torahapp.org/share/book/II%20Samuel/r/4:9)
 
 
-וַיַּ֨עַן דָּוִ֜ד אֶת־רֵכָ֣ב**׀** וְאֶת־בַּעֲנָ֣ה אָחִ֗יו בְּנֵ֛י רִמּ֥וֹן הַבְּאֵרֹתִ֖י וַיֹּ֣אמֶר לָהֶ֑ם חַי־יְהֹוָ֕ה אֲשֶׁר־פָּדָ֥ה אֶת־נַפְשִׁ֖י מִכׇּל־צָרָֽה׃
+וַיַּ֨עַן דָּוִ֜ד אֶת־רֵכָ֣ב **׀** וְאֶת־בַּעֲנָ֣ה אָחִ֗יו בְּנֵ֛י רִמּ֥וֹן הַבְּאֵרֹתִ֖י וַיֹּ֣אמֶר לָהֶ֑ם חַי־יְהֹוָ֕ה אֲשֶׁר־פָּדָ֥ה אֶת־נַפְשִׁ֖י מִכׇּל־צָרָֽה׃
 
 
 Dovid responded to Raichov and his brother Ba'ano the sons of Rimon the Be'erosite and said to them, "By the living Adonoy that saved me from all anguish.
@@ -1235,7 +1235,7 @@ Even [more so I am displeased] that these wicked men killed a righteous man in h
 [https://torahapp.org/share/book/II%20Samuel/r/4:12](https://torahapp.org/share/book/II%20Samuel/r/4:12)
 
 
-וַיְצַו֩ דָּוִ֨ד אֶת־הַנְּעָרִ֜ים וַיַּהַרְג֗וּם וַֽיְקַצְּצ֤וּ אֶת־יְדֵיהֶם֙ וְאֶת־רַגְלֵיהֶ֔ם וַיִּתְל֥וּ עַל־הַבְּרֵכָ֖ה בְּחֶבְר֑וֹן וְאֵ֨ת רֹ֤אשׁ אִֽישׁ־בֹּ֙שֶׁת֙ לָקָ֔חוּ וַיִּקְבְּר֥וּ בְקֶבֶר־אַבְנֵ֖ר בְּחֶבְרֽוֹן׃{פ}
+וַיְצַו֩ דָּוִ֨ד אֶת־הַנְּעָרִ֜ים וַיַּהַרְג֗וּם וַֽיְקַצְּצ֤וּ אֶת־יְדֵיהֶם֙ וְאֶת־רַגְלֵיהֶ֔ם וַיִּתְל֥וּ עַל־הַבְּרֵכָ֖ה בְּחֶבְר֑וֹן וְאֵ֨ת רֹ֤אשׁ אִֽישׁ־בֹּ֙שֶׁת֙ לָקָ֔חוּ וַיִּקְבְּר֥וּ בְקֶבֶר־אַבְנֵ֖ר בְּחֶבְרֽוֹן׃ {פ}
 
 
 Dovid gave orders to the young soldiers and they killed them. They cut off their hands and their feet and they hung them by the pool in Chevron. They took the head of Ish Boshes and they buried it by Avner's burial place in Chevron.
@@ -1271,7 +1271,7 @@ Both yesterday and the day before yesterday while Shaul was king over us you wer
 [https://torahapp.org/share/book/II%20Samuel/r/5:3](https://torahapp.org/share/book/II%20Samuel/r/5:3)
 
 
-וַ֠יָּבֹ֠אוּ כׇּל־זִקְנֵ֨י יִשְׂרָאֵ֤ל אֶל־הַמֶּ֙לֶךְ֙ חֶבְר֔וֹנָה וַיִּכְרֹ֣ת לָהֶם֩ הַמֶּ֨לֶךְ דָּוִ֥ד בְּרִ֛ית בְּחֶבְר֖וֹן לִפְנֵ֣י יְהֹוָ֑ה וַיִּמְשְׁח֧וּ אֶת־דָּוִ֛ד לְמֶ֖לֶךְ עַל־יִשְׂרָאֵֽל׃{ס}
+וַ֠יָּבֹ֠אוּ כׇּל־זִקְנֵ֨י יִשְׂרָאֵ֤ל אֶל־הַמֶּ֙לֶךְ֙ חֶבְר֔וֹנָה וַיִּכְרֹ֣ת לָהֶם֩ הַמֶּ֨לֶךְ דָּוִ֥ד בְּרִ֛ית בְּחֶבְר֖וֹן לִפְנֵ֣י יְהֹוָ֑ה וַיִּמְשְׁח֧וּ אֶת־דָּוִ֛ד לְמֶ֖לֶךְ עַל־יִשְׂרָאֵֽל׃ {ס}
 
 
 All the elders of Yisroel came to Chevron to the king and King Dovid enacted a pact with them in Chevron before Adonoy and they anointed Dovid to be king over Yisroel.
@@ -1348,7 +1348,7 @@ Dovid settled in the fortress, and he called it the city of Dovid. Dovid built a
 [https://torahapp.org/share/book/II%20Samuel/r/5:10](https://torahapp.org/share/book/II%20Samuel/r/5:10)
 
 
-וַיֵּ֥לֶךְ דָּוִ֖ד הָל֣וֹךְ וְגָד֑וֹל וַיהֹוָ֛ה אֱלֹהֵ֥י צְבָא֖וֹת עִמּֽוֹ׃{פ}
+וַיֵּ֥לֶךְ דָּוִ֖ד הָל֣וֹךְ וְגָד֑וֹל וַיהֹוָ֛ה אֱלֹהֵ֥י צְבָא֖וֹת עִמּֽוֹ׃ {פ}
 
 
 Dovid became continuously greater, and Adonoy, the God of Legions was with him.
@@ -1370,7 +1370,7 @@ Chirom, the king of Tzor sent messengers to Dovid [bringing with them] cedarwood
 [https://torahapp.org/share/book/II%20Samuel/r/5:12](https://torahapp.org/share/book/II%20Samuel/r/5:12)
 
 
-וַיֵּ֣דַע דָּוִ֔ד כִּֽי־הֱכִינ֧וֹ יְהֹוָ֛ה לְמֶ֖לֶךְ עַל־יִשְׂרָאֵ֑ל וְכִי֙ נִשֵּׂ֣א מַמְלַכְתּ֔וֹ בַּעֲב֖וּר עַמּ֥וֹ יִשְׂרָאֵֽל׃{ס}
+וַיֵּ֣דַע דָּוִ֔ד כִּֽי־הֱכִינ֧וֹ יְהֹוָ֛ה לְמֶ֖לֶךְ עַל־יִשְׂרָאֵ֑ל וְכִי֙ נִשֵּׂ֣א מַמְלַכְתּ֔וֹ בַּעֲב֖וּר עַמּ֥וֹ יִשְׂרָאֵֽל׃ {ס}
 
 
 Dovid understood that Adonoy had established him king over Yisroel and that his kingdom had been elevated for the sake of His people Yisroel.
@@ -1414,7 +1414,7 @@ Yivchor, Elishua, Nepheg and Yophia.
 [https://torahapp.org/share/book/II%20Samuel/r/5:16](https://torahapp.org/share/book/II%20Samuel/r/5:16)
 
 
-וֶאֱלִישָׁמָ֥ע וְאֶלְיָדָ֖ע וֶאֱלִיפָֽלֶט׃{פ}
+וֶאֱלִישָׁמָ֥ע וְאֶלְיָדָ֖ע וֶאֱלִיפָֽלֶט׃ {פ}
 
 
 Elishoma, Elyodo and Elipholet.
@@ -1447,7 +1447,7 @@ The Pelishtim came and fanned out acros the valley of Rephaim.
 [https://torahapp.org/share/book/II%20Samuel/r/5:19](https://torahapp.org/share/book/II%20Samuel/r/5:19)
 
 
-וַיִּשְׁאַ֨ל דָּוִ֤ד בַּֽיהֹוָה֙ לֵאמֹ֔ר הַאֶֽעֱלֶה֙ אֶל־פְּלִשְׁתִּ֔ים הֲתִתְּנֵ֖ם בְּיָדִ֑י{פ}
+וַיִּשְׁאַ֨ל דָּוִ֤ד בַּֽיהֹוָה֙ לֵאמֹ֔ר הַאֶֽעֱלֶה֙ אֶל־פְּלִשְׁתִּ֔ים הֲתִתְּנֵ֖ם בְּיָדִ֑י {פ}
 וַיֹּ֨אמֶר יְהֹוָ֤ה אֶל־דָּוִד֙ עֲלֵ֔ה כִּֽי־נָתֹ֥ן אֶתֵּ֛ן אֶת־הַפְּלִשְׁתִּ֖ים בְּיָדֶֽךָ׃
 
 
@@ -1470,7 +1470,7 @@ Dovid came into the plain of Perotzim. Dovid smote them there and declared, "Ado
 [https://torahapp.org/share/book/II%20Samuel/r/5:21](https://torahapp.org/share/book/II%20Samuel/r/5:21)
 
 
-וַיַּ֥עַזְבוּ שָׁ֖ם אֶת־עֲצַבֵּיהֶ֑ם וַיִּשָּׂאֵ֥ם דָּוִ֖ד וַאֲנָשָֽׁיו׃{פ}
+וַיַּ֥עַזְבוּ שָׁ֖ם אֶת־עֲצַבֵּיהֶ֑ם וַיִּשָּׂאֵ֥ם דָּוִ֖ד וַאֲנָשָֽׁיו׃ {פ}
 
 
 [The Pelishtim] abandoned their idols there and Dovid and his men burnt them.
@@ -1514,7 +1514,7 @@ Dovid asked Adonoy [what to do] and He answered, "Do not go up, circle around to
 [https://torahapp.org/share/book/II%20Samuel/r/5:25](https://torahapp.org/share/book/II%20Samuel/r/5:25)
 
 
-וַיַּ֤עַשׂ דָּוִד֙ כֵּ֔ן כַּאֲשֶׁ֥ר צִוָּ֖הוּ יְהֹוָ֑ה וַיַּךְ֙ אֶת־פְּלִשְׁתִּ֔ים מִגֶּ֖בַע עַד־בֹּאֲךָ֥ גָֽזֶר׃{פ}
+וַיַּ֤עַשׂ דָּוִד֙ כֵּ֔ן כַּאֲשֶׁ֥ר צִוָּ֖הוּ יְהֹוָ֑ה וַיַּךְ֙ אֶת־פְּלִשְׁתִּ֔ים מִגֶּ֖בַע עַד־בֹּאֲךָ֥ גָֽזֶר׃ {פ}
 
 
 Dovid did as Adonoy commanded him and he smote the Plishtim from Gevah until you come to Gozer.
@@ -1539,7 +1539,7 @@ Dovid again gathered all the chosen men of Yisroel, thirty thousand.
 [https://torahapp.org/share/book/II%20Samuel/r/6:2](https://torahapp.org/share/book/II%20Samuel/r/6:2)
 
 
-וַיָּ֣קׇם**׀** וַיֵּ֣לֶךְ דָּוִ֗ד וְכׇל־הָעָם֙ אֲשֶׁ֣ר אִתּ֔וֹ מִֽבַּעֲלֵ֖י יְהוּדָ֑ה לְהַעֲל֣וֹת מִשָּׁ֗ם אֵ֚ת אֲר֣וֹן הָאֱלֹהִ֔ים אֲשֶׁר־נִקְרָ֣א שֵׁ֗ם שֵׁ֣ם יְהֹוָ֧ה צְבָא֛וֹת יֹשֵׁ֥ב הַכְּרֻבִ֖ים עָלָֽיו׃
+וַיָּ֣קׇם **׀** וַיֵּ֣לֶךְ דָּוִ֗ד וְכׇל־הָעָם֙ אֲשֶׁ֣ר אִתּ֔וֹ מִֽבַּעֲלֵ֖י יְהוּדָ֑ה לְהַעֲל֣וֹת מִשָּׁ֗ם אֵ֚ת אֲר֣וֹן הָאֱלֹהִ֔ים אֲשֶׁר־נִקְרָ֣א שֵׁ֗ם שֵׁ֣ם יְהֹוָ֧ה צְבָא֛וֹת יֹשֵׁ֥ב הַכְּרֻבִ֖ים עָלָֽיו׃
 
 
 Dovid arose and went with all the people that were with him from Baalei Yehuda, to bring up from there the Ark of Elokim, whose name is called by the name of Adonoy of Hosts who dwells upon the Cherubim.
@@ -1572,7 +1572,7 @@ They carried it from the house of Avinodov that was in Givoh accompanying the Ar
 [https://torahapp.org/share/book/II%20Samuel/r/6:5](https://torahapp.org/share/book/II%20Samuel/r/6:5)
 
 
-וְדָוִ֣ד**׀** וְכׇל־בֵּ֣ית יִשְׂרָאֵ֗ל מְשַֽׂחֲקִים֙ לִפְנֵ֣י יְהֹוָ֔ה בְּכֹ֖ל עֲצֵ֣י בְרוֹשִׁ֑ים וּבְכִנֹּר֤וֹת וּבִנְבָלִים֙ וּבְתֻפִּ֔ים וּבִמְנַעַנְעִ֖ים וּֽבְצֶלְצֱלִֽים׃
+וְדָוִ֣ד **׀** וְכׇל־בֵּ֣ית יִשְׂרָאֵ֗ל מְשַֽׂחֲקִים֙ לִפְנֵ֣י יְהֹוָ֔ה בְּכֹ֖ל עֲצֵ֣י בְרוֹשִׁ֑ים וּבְכִנֹּר֤וֹת וּבִנְבָלִים֙ וּבְתֻפִּ֔ים וּבִמְנַעַנְעִ֖ים וּֽבְצֶלְצֱלִֽים׃
 
 
 Dovid and all the house of Yisroel were rejoicing before [the Ark of] Adonoy with all [instruments made of] cypress wood [such as] harps, lyres, drums, coronets and cymbals.
@@ -1693,7 +1693,7 @@ Dovid and all of the house of Yisroel brought up the Ark of Adonoy with shouting
 [https://torahapp.org/share/book/II%20Samuel/r/6:16](https://torahapp.org/share/book/II%20Samuel/r/6:16)
 
 
-וְהָיָה֙ אֲר֣וֹן יְהֹוָ֔ה בָּ֖א עִ֣יר דָּוִ֑ד וּמִיכַ֨ל בַּת־שָׁא֜וּל נִשְׁקְפָ֣ה**׀** בְּעַ֣ד הַחַלּ֗וֹן וַתֵּ֨רֶא אֶת־הַמֶּ֤לֶךְ דָּוִד֙ מְפַזֵּ֤ז וּמְכַרְכֵּר֙ לִפְנֵ֣י יְהֹוָ֔ה וַתִּ֥בֶז ל֖וֹ בְּלִבָּֽהּ׃
+וְהָיָה֙ אֲר֣וֹן יְהֹוָ֔ה בָּ֖א עִ֣יר דָּוִ֑ד וּמִיכַ֨ל בַּת־שָׁא֜וּל נִשְׁקְפָ֣ה **׀** בְּעַ֣ד הַחַלּ֗וֹן וַתֵּ֨רֶא אֶת־הַמֶּ֤לֶךְ דָּוִד֙ מְפַזֵּ֤ז וּמְכַרְכֵּר֙ לִפְנֵ֣י יְהֹוָ֔ה וַתִּ֥בֶז ל֖וֹ בְּלִבָּֽהּ׃
 
 
 As the Ark of Adonoy came [to] the city of Dovid Michal, the daughter of Shaul was looking through the window. She saw king Dovid dancing and leaping before [the Ark of] Adonoy, and he was disgraced in her heart.
@@ -1737,7 +1737,7 @@ He distributed to all the people, to the whole multitude of Yisroel whether man 
 [https://torahapp.org/share/book/II%20Samuel/r/6:20](https://torahapp.org/share/book/II%20Samuel/r/6:20)
 
 
-וַיָּ֥שׇׁב דָּוִ֖ד לְבָרֵ֣ךְ אֶת־בֵּית֑וֹ{ס}וַתֵּצֵ֞א מִיכַ֤ל בַּת־שָׁאוּל֙ לִקְרַ֣את דָּוִ֔ד וַתֹּ֗אמֶר מַה־נִּכְבַּ֨ד הַיּ֜וֹם מֶ֣לֶךְ יִשְׂרָאֵ֗ל אֲשֶׁ֨ר נִגְלָ֤ה הַיּוֹם֙ לְעֵינֵי֙ אַמְה֣וֹת עֲבָדָ֔יו כְּהִגָּל֥וֹת נִגְל֖וֹת אַחַ֥ד הָרֵקִֽים׃
+וַיָּ֥שׇׁב דָּוִ֖ד לְבָרֵ֣ךְ אֶת־בֵּית֑וֹ {ס} וַתֵּצֵ֞א מִיכַ֤ל בַּת־שָׁאוּל֙ לִקְרַ֣את דָּוִ֔ד וַתֹּ֗אמֶר מַה־נִּכְבַּ֨ד הַיּ֜וֹם מֶ֣לֶךְ יִשְׂרָאֵ֗ל אֲשֶׁ֨ר נִגְלָ֤ה הַיּוֹם֙ לְעֵינֵי֙ אַמְה֣וֹת עֲבָדָ֔יו כְּהִגָּל֥וֹת נִגְל֖וֹת אַחַ֥ד הָרֵקִֽים׃
 
 
 Dovid returned to bless his household. Michal, the daughter of Shaul went out to greet Dovid and she said, "How glorious is this day! The king of Yisroel revealed [himself] today [before] the eyes of the handmaidens of his servants as one of the riff-raff reveals [himself]."
@@ -1770,7 +1770,7 @@ Dovid said to Michal, "Before Adonoy, Who has chosen me [over] your father and a
 [https://torahapp.org/share/book/II%20Samuel/r/6:23](https://torahapp.org/share/book/II%20Samuel/r/6:23)
 
 
-וּלְמִיכַל֙ בַּת־שָׁא֔וּל לֹא־הָ֥יָה לָ֖הּ יָ֑לֶד עַ֖ד י֥וֹם מוֹתָֽהּ׃{פ}
+וּלְמִיכַל֙ בַּת־שָׁא֔וּל לֹא־הָ֥יָה לָ֖הּ יָ֑לֶד עַ֖ד י֥וֹם מוֹתָֽהּ׃ {פ}
 
 
 Michal, the daughter of Shaul had no child until the day of her death.
@@ -1817,7 +1817,7 @@ Noson said to the king, "All that is in your heart, go do because Adonoy is with
 [https://torahapp.org/share/book/II%20Samuel/r/7:4](https://torahapp.org/share/book/II%20Samuel/r/7:4)
 
 
-וַיְהִ֖י בַּלַּ֣יְלָה הַה֑וּא{ס}וַֽיְהִי֙ דְּבַר־יְהֹוָ֔ה אֶל־נָתָ֖ן לֵאמֹֽר׃
+וַיְהִ֖י בַּלַּ֣יְלָה הַה֑וּא {ס} וַֽיְהִי֙ דְּבַר־יְהֹוָ֔ה אֶל־נָתָ֖ן לֵאמֹֽר׃
 
 
 And it was on that night, the word of Adonoy [came] to Noson saying.
@@ -1828,7 +1828,7 @@ And it was on that night, the word of Adonoy [came] to Noson saying.
 [https://torahapp.org/share/book/II%20Samuel/r/7:5](https://torahapp.org/share/book/II%20Samuel/r/7:5)
 
 
-לֵ֤ךְ וְאָֽמַרְתָּ֙ אֶל־עַבְדִּ֣י אֶל־דָּוִ֔ד{ס}כֹּ֖ה אָמַ֣ר יְהֹוָ֑ה הַאַתָּ֛ה תִּבְנֶה־לִּ֥י בַ֖יִת לְשִׁבְתִּֽי׃
+לֵ֤ךְ וְאָֽמַרְתָּ֙ אֶל־עַבְדִּ֣י אֶל־דָּוִ֔ד {ס} כֹּ֖ה אָמַ֣ר יְהֹוָ֑ה הַאַתָּ֛ה תִּבְנֶה־לִּ֥י בַ֖יִת לְשִׁבְתִּֽי׃
 
 
 Go and say to my servant Dovid, "Thus said Adonoy, 'Is it you that will build for Me a house for My dwelling?'
@@ -1905,7 +1905,7 @@ And from the day that I commanded Judges over My people Yisroel.' 'I will give y
 [https://torahapp.org/share/book/II%20Samuel/r/7:12](https://torahapp.org/share/book/II%20Samuel/r/7:12)
 
 
-כִּ֣י**׀** יִמְלְא֣וּ יָמֶ֗יךָ וְשָֽׁכַבְתָּ֙ אֶת־אֲבֹתֶ֔יךָ וַהֲקִימֹתִ֤י אֶֽת־זַרְעֲךָ֙ אַחֲרֶ֔יךָ אֲשֶׁ֥ר יֵצֵ֖א מִמֵּעֶ֑יךָ וַהֲכִינֹתִ֖י אֶת־מַמְלַכְתּֽוֹ׃
+כִּ֣י **׀** יִמְלְא֣וּ יָמֶ֗יךָ וְשָֽׁכַבְתָּ֙ אֶת־אֲבֹתֶ֔יךָ וַהֲקִימֹתִ֤י אֶֽת־זַרְעֲךָ֙ אַחֲרֶ֔יךָ אֲשֶׁ֥ר יֵצֵ֖א מִמֵּעֶ֑יךָ וַהֲכִינֹתִ֖י אֶת־מַמְלַכְתּֽוֹ׃
 
 
 When your days are filled and you are [laid] to rest with your fathers, I will establish your offspring after you that will emerge from your bowels; and I will establish his monarchy.'
@@ -1960,7 +1960,7 @@ Your House and monarchy will be established forever before you,' Your throne wil
 [https://torahapp.org/share/book/II%20Samuel/r/7:17](https://torahapp.org/share/book/II%20Samuel/r/7:17)
 
 
-כְּכֹל֙ הַדְּבָרִ֣ים הָאֵ֔לֶּה וּכְכֹ֖ל הַחִזָּי֣וֹן הַזֶּ֑ה כֵּ֛ן דִּבֶּ֥ר נָתָ֖ן אֶל־דָּוִֽד׃{פ}
+כְּכֹל֙ הַדְּבָרִ֣ים הָאֵ֔לֶּה וּכְכֹ֖ל הַחִזָּי֣וֹן הַזֶּ֑ה כֵּ֛ן דִּבֶּ֥ר נָתָ֖ן אֶל־דָּוִֽד׃ {פ}
 
 
 All these things and this entire vision, Noson told it to Dovid.
@@ -2037,7 +2037,7 @@ Who is like Your people, like Yisroel a unique nation in the world, for whom lea
 [https://torahapp.org/share/book/II%20Samuel/r/7:24](https://torahapp.org/share/book/II%20Samuel/r/7:24)
 
 
-וַתְּכ֣וֹנֵֽן לְ֠ךָ֠ אֶת־עַמְּךָ֨ יִשְׂרָאֵ֧ל׀לְךָ֛ לְעָ֖ם עַד־עוֹלָ֑ם וְאַתָּ֣ה יְהֹוָ֔ה הָיִ֥יתָ לָהֶ֖ם לֵאלֹהִֽים׃{ס}
+וַתְּכ֣וֹנֵֽן לְ֠ךָ֠ אֶת־עַמְּךָ֨ יִשְׂרָאֵ֧ל ׀ לְךָ֛ לְעָ֖ם עַד־עוֹלָ֑ם וְאַתָּ֣ה יְהֹוָ֔ה הָיִ֥יתָ לָהֶ֖ם לֵאלֹהִֽים׃ {ס}
 
 
 You prepared for Yourself your people Yisroel [to be] a people for you until eternity and You Adonoy have been for them, Elokim.
@@ -2081,7 +2081,7 @@ Because You Adonoy of Hosts, the God of Yisroel revealed to the ear of Your serv
 [https://torahapp.org/share/book/II%20Samuel/r/7:28](https://torahapp.org/share/book/II%20Samuel/r/7:28)
 
 
-וְעַתָּ֣ה**׀** אֲדֹנָ֣י יֱהֹוִ֗ה אַתָּה־הוּא֙ הָאֱלֹהִ֔ים וּדְבָרֶ֖יךָ יִהְי֣וּ אֱמֶ֑ת וַתְּדַבֵּר֙ אֶֽל־עַבְדְּךָ֔ אֶת־הַטּוֹבָ֖ה הַזֹּֽאת׃
+וְעַתָּ֣ה **׀** אֲדֹנָ֣י יֱהֹוִ֗ה אַתָּה־הוּא֙ הָאֱלֹהִ֔ים וּדְבָרֶ֖יךָ יִהְי֣וּ אֱמֶ֑ת וַתְּדַבֵּר֙ אֶֽל־עַבְדְּךָ֔ אֶת־הַטּוֹבָ֖ה הַזֹּֽאת׃
 
 
 And now Adonoy Elokim, You are the Elokim and Your words will be true, and You have spoken, to Your servant, [about] this good [thing to come].
@@ -2092,7 +2092,7 @@ And now Adonoy Elokim, You are the Elokim and Your words will be true, and You h
 [https://torahapp.org/share/book/II%20Samuel/r/7:29](https://torahapp.org/share/book/II%20Samuel/r/7:29)
 
 
-וְעַתָּ֗ה הוֹאֵל֙ וּבָרֵךְ֙ אֶת־בֵּ֣ית עַבְדְּךָ֔ לִֽהְי֥וֹת לְעוֹלָ֖ם לְפָנֶ֑יךָ כִּֽי־אַתָּ֞ה אֲדֹנָ֤י יֱהֹוִה֙ דִּבַּ֔רְתָּ וּמִבִּרְכָ֣תְךָ֔ יְבֹרַ֥ךְ בֵּֽית־עַבְדְּךָ֖ לְעוֹלָֽם׃{פ}
+וְעַתָּ֗ה הוֹאֵל֙ וּבָרֵךְ֙ אֶת־בֵּ֣ית עַבְדְּךָ֔ לִֽהְי֥וֹת לְעוֹלָ֖ם לְפָנֶ֑יךָ כִּֽי־אַתָּ֞ה אֲדֹנָ֤י יֱהֹוִה֙ דִּבַּ֔רְתָּ וּמִבִּרְכָ֣תְךָ֔ יְבֹרַ֥ךְ בֵּֽית־עַבְדְּךָ֖ לְעוֹלָֽם׃ {פ}
 
 
 And now, may it please You [to] bless the House of Your servant to be forever [servants] before You, for You have spoken, my Master Elokim, and from Your blessings, may the House of Your servant be blessed forever.
@@ -2183,7 +2183,7 @@ Dovid took the golden quivers that had belonged to the servants of Heddadezcr an
 [https://torahapp.org/share/book/II%20Samuel/r/8:8](https://torahapp.org/share/book/II%20Samuel/r/8:8)
 
 
-וּמִבֶּ֥טַח וּמִבֵּרֹתַ֖י עָרֵ֣י הֲדַדְעָ֑זֶר לָקַ֞ח הַמֶּ֧לֶךְ דָּוִ֛ד נְחֹ֖שֶׁת הַרְבֵּ֥ה מְאֹֽד׃{ס}
+וּמִבֶּ֥טַח וּמִבֵּרֹתַ֖י עָרֵ֣י הֲדַדְעָ֑זֶר לָקַ֞ח הַמֶּ֧לֶךְ דָּוִ֛ד נְחֹ֖שֶׁת הַרְבֵּ֥ה מְאֹֽד׃ {ס}
 
 
 From Betach and from Bairosy, cities of Haddadezer, King Dovid took a large amount of bronze.
@@ -2293,7 +2293,7 @@ Tsodok, the son of Achituv and Achimelech, the son of Evyosor were [leaders of] 
 [https://torahapp.org/share/book/II%20Samuel/r/8:18](https://torahapp.org/share/book/II%20Samuel/r/8:18)
 
 
-וּבְנָיָ֙הוּ֙ בֶּן־יְה֣וֹיָדָ֔ע וְהַכְּרֵתִ֖י וְהַפְּלֵתִ֑י וּבְנֵ֥י דָוִ֖ד כֹּהֲנִ֥ים הָיֽוּ׃{ס}
+וּבְנָיָ֙הוּ֙ בֶּן־יְה֣וֹיָדָ֔ע וְהַכְּרֵתִ֖י וְהַפְּלֵתִ֑י וּבְנֵ֥י דָוִ֖ד כֹּהֲנִ֥ים הָיֽוּ׃ {ס}
 
 
 Venoyohu, the son of Yehoyodoh [was in charge of] the archers and the sling shooters. The sons of Dovid were [prominent] leaders.
@@ -2439,7 +2439,7 @@ Mephivoshes had a small son, his name was Michoh, all those who dwelled in the h
 [https://torahapp.org/share/book/II%20Samuel/r/9:13](https://torahapp.org/share/book/II%20Samuel/r/9:13)
 
 
-וּמְפִיבֹ֗שֶׁת יֹשֵׁב֙ בִּיר֣וּשָׁלַ֔͏ִם כִּ֣י עַל־שֻׁלְחַ֥ן הַמֶּ֛לֶךְ תָּמִ֖יד ה֣וּא אֹכֵ֑ל וְה֥וּא פִסֵּ֖חַ שְׁתֵּ֥י רַגְלָֽיו׃{פ}
+וּמְפִיבֹ֗שֶׁת יֹשֵׁב֙ בִּיר֣וּשָׁלַ֔͏ִם כִּ֣י עַל־שֻׁלְחַ֥ן הַמֶּ֛לֶךְ תָּמִ֖יד ה֣וּא אֹכֵ֑ל וְה֥וּא פִסֵּ֖חַ שְׁתֵּ֥י רַגְלָֽיו׃ {פ}
 
 
 Mephivoshes dwelled in Yerusholayim because he always ate at the King's table and he was lame [on] both his legs.
@@ -2464,7 +2464,7 @@ And it was, afterwords [that] the king of the people of Amon died and Chonun, hi
 [https://torahapp.org/share/book/II%20Samuel/r/10:2](https://torahapp.org/share/book/II%20Samuel/r/10:2)
 
 
-וַיֹּ֨אמֶר דָּוִ֜ד אֶעֱשֶׂה־חֶ֣סֶד**׀** עִם־חָנ֣וּן בֶּן־נָחָ֗שׁ כַּאֲשֶׁר֩ עָשָׂ֨ה אָבִ֤יו עִמָּדִי֙ חֶ֔סֶד וַיִּשְׁלַ֨ח דָּוִ֧ד לְנַחֲמ֛וֹ בְּיַד־עֲבָדָ֖יו אֶל־אָבִ֑יו וַיָּבֹ֙אוּ֙ עַבְדֵ֣י דָוִ֔ד אֶ֖רֶץ בְּנֵ֥י עַמּֽוֹן׃
+וַיֹּ֨אמֶר דָּוִ֜ד אֶעֱשֶׂה־חֶ֣סֶד **׀** עִם־חָנ֣וּן בֶּן־נָחָ֗שׁ כַּאֲשֶׁר֩ עָשָׂ֨ה אָבִ֤יו עִמָּדִי֙ חֶ֔סֶד וַיִּשְׁלַ֨ח דָּוִ֧ד לְנַחֲמ֛וֹ בְּיַד־עֲבָדָ֖יו אֶל־אָבִ֑יו וַיָּבֹ֙אוּ֙ עַבְדֵ֣י דָוִ֔ד אֶ֖רֶץ בְּנֵ֥י עַמּֽוֹן׃
 
 
 Dovid said, "I will act with kindness towards Chonun, the son of Nochosh as his father acted with kindness towards me." Dovid sent to console him by the hand of his servants about his father. The servants of Dovid came to the land of the people of Amon.
@@ -2618,7 +2618,7 @@ The men of Arom saw that they were stricken before Yisroel and they gathered tog
 [https://torahapp.org/share/book/II%20Samuel/r/10:16](https://torahapp.org/share/book/II%20Samuel/r/10:16)
 
 
-וַיִּשְׁלַ֣ח הֲדַדְעֶ֗זֶר וַיֹּצֵ֤א אֶת־אֲרָם֙ אֲשֶׁר֙ מֵעֵ֣בֶר הַנָּהָ֔ר וַיָּבֹ֖אוּ חֵילָ֑ם וְשׁוֹבַ֛ךְ שַׂר־צְבָ֥א הֲדַדְעֶ֖זֶר לִפְנֵיהֶֽם׃{ס}
+וַיִּשְׁלַ֣ח הֲדַדְעֶ֗זֶר וַיֹּצֵ֤א אֶת־אֲרָם֙ אֲשֶׁר֙ מֵעֵ֣בֶר הַנָּהָ֔ר וַיָּבֹ֖אוּ חֵילָ֑ם וְשׁוֹבַ֛ךְ שַׂר־צְבָ֥א הֲדַדְעֶ֖זֶר לִפְנֵיהֶֽם׃ {ס}
 
 
 Hadadezer sent and brought out the men of Arom that were across the river. They came to Chailom and Shovach, the commander of Hadadezer's army was in front of them.
@@ -2651,7 +2651,7 @@ The men of Arom fled from before Yisroel. Dovid killed from Arom the men of seve
 [https://torahapp.org/share/book/II%20Samuel/r/10:19](https://torahapp.org/share/book/II%20Samuel/r/10:19)
 
 
-וַיִּרְא֨וּ כׇֽל־הַמְּלָכִ֜ים עַבְדֵ֣י הֲדַדְעֶ֗זֶר כִּ֤י נִגְּפוּ֙ לִפְנֵ֣י יִשְׂרָאֵ֔ל וַיַּשְׁלִ֥מוּ אֶת־יִשְׂרָאֵ֖ל וַיַּעַבְד֑וּם וַיִּֽרְא֣וּ אֲרָ֔ם לְהוֹשִׁ֥יעַ ע֖וֹד אֶת־בְּנֵ֥י עַמּֽוֹן׃{פ}
+וַיִּרְא֨וּ כׇֽל־הַמְּלָכִ֜ים עַבְדֵ֣י הֲדַדְעֶ֗זֶר כִּ֤י נִגְּפוּ֙ לִפְנֵ֣י יִשְׂרָאֵ֔ל וַיַּשְׁלִ֥מוּ אֶת־יִשְׂרָאֵ֖ל וַיַּעַבְד֑וּם וַיִּֽרְא֣וּ אֲרָ֔ם לְהוֹשִׁ֥יעַ ע֖וֹד אֶת־בְּנֵ֥י עַמּֽוֹן׃ {פ}
 
 
 All the kings, the servants of Hadadezer saw that they were stricken before Yisroel. They made peace with Yisroel and served them. The men of Arom were afraid to help the people of Amon any more.
@@ -2665,7 +2665,7 @@ All the kings, the servants of Hadadezer saw that they were stricken before Yisr
 [https://torahapp.org/share/book/II%20Samuel/r/11:1](https://torahapp.org/share/book/II%20Samuel/r/11:1)
 
 
-וַיְהִי֩ לִתְשׁוּבַ֨ת הַשָּׁנָ֜ה לְעֵ֣ת**׀** צֵ֣את הַמְּלָאכִ֗ים וַיִּשְׁלַ֣ח דָּוִ֡ד אֶת־יוֹאָב֩ וְאֶת־עֲבָדָ֨יו עִמּ֜וֹ וְאֶת־כׇּל־יִשְׂרָאֵ֗ל וַיַּשְׁחִ֙תוּ֙ אֶת־בְּנֵ֣י עַמּ֔וֹן וַיָּצֻ֖רוּ עַל־רַבָּ֑ה וְדָוִ֖ד יוֹשֵׁ֥ב בִּירוּשָׁלָֽ͏ִם׃{ס}
+וַיְהִי֩ לִתְשׁוּבַ֨ת הַשָּׁנָ֜ה לְעֵ֣ת **׀** צֵ֣את הַמְּלָאכִ֗ים וַיִּשְׁלַ֣ח דָּוִ֡ד אֶת־יוֹאָב֩ וְאֶת־עֲבָדָ֨יו עִמּ֜וֹ וְאֶת־כׇּל־יִשְׂרָאֵ֗ל וַיַּשְׁחִ֙תוּ֙ אֶת־בְּנֵ֣י עַמּ֔וֹן וַיָּצֻ֖רוּ עַל־רַבָּ֑ה וְדָוִ֖ד יוֹשֵׁ֥ב בִּירוּשָׁלָֽ͏ִם׃ {ס}
 
 
 And it was at the turn of the year at the time [of year] when kings go forth. Dovid sent Yoav, and his servants with him and all of Yisroel. They destroyed the people of Amon and they beseiged Rabboh [while] Dovid dwelled in Yerushalayim.
@@ -2676,7 +2676,7 @@ And it was at the turn of the year at the time [of year] when kings go forth. Do
 [https://torahapp.org/share/book/II%20Samuel/r/11:2](https://torahapp.org/share/book/II%20Samuel/r/11:2)
 
 
-וַיְהִ֣י**׀** לְעֵ֣ת הָעֶ֗רֶב וַיָּ֨קׇם דָּוִ֜ד מֵעַ֤ל מִשְׁכָּבוֹ֙ וַיִּתְהַלֵּךְ֙ עַל־גַּ֣ג בֵּית־הַמֶּ֔לֶךְ וַיַּ֥רְא אִשָּׁ֛ה רֹחֶ֖צֶת מֵעַ֣ל הַגָּ֑ג וְהָ֣אִשָּׁ֔ה טוֹבַ֥ת מַרְאֶ֖ה מְאֹֽד׃
+וַיְהִ֣י **׀** לְעֵ֣ת הָעֶ֗רֶב וַיָּ֨קׇם דָּוִ֜ד מֵעַ֤ל מִשְׁכָּבוֹ֙ וַיִּתְהַלֵּךְ֙ עַל־גַּ֣ג בֵּית־הַמֶּ֔לֶךְ וַיַּ֥רְא אִשָּׁ֛ה רֹחֶ֖צֶת מֵעַ֣ל הַגָּ֑ג וְהָ֣אִשָּׁ֔ה טוֹבַ֥ת מַרְאֶ֖ה מְאֹֽד׃
 
 
 And it was at evening time, and Dovid got up from his bed and was walking on the palace roof. He saw a woman bathing from [his vantage point] on the rooftop and the woman was very beautiful.
@@ -2819,7 +2819,7 @@ And it was in the morning Dovid wrote a letter to Yoav and sent it in the hand o
 [https://torahapp.org/share/book/II%20Samuel/r/11:15](https://torahapp.org/share/book/II%20Samuel/r/11:15)
 
 
-וַיִּכְתֹּ֥ב בַּסֵּ֖פֶר לֵאמֹ֑ר הָב֣וּ אֶת־אוּרִיָּ֗ה אֶל־מוּל֙ פְּנֵ֤י הַמִּלְחָמָה֙ הַחֲזָקָ֔ה וְשַׁבְתֶּ֥ם מֵאַחֲרָ֖יו וְנִכָּ֥ה וָמֵֽת׃{ס}
+וַיִּכְתֹּ֥ב בַּסֵּ֖פֶר לֵאמֹ֑ר הָב֣וּ אֶת־אוּרִיָּ֗ה אֶל־מוּל֙ פְּנֵ֤י הַמִּלְחָמָה֙ הַחֲזָקָ֔ה וְשַׁבְתֶּ֥ם מֵאַחֲרָ֖יו וְנִכָּ֥ה וָמֵֽת׃ {ס}
 
 
 He wrote in the letter saying, "Put Urioh up against the front of the strong [intense] battle and retreat behind him and he will be struck and killed."
@@ -2918,7 +2918,7 @@ The messenger said to Dovid, "When the [enemy] men overpowered us, they came out
 [https://torahapp.org/share/book/II%20Samuel/r/11:24](https://torahapp.org/share/book/II%20Samuel/r/11:24)
 
 
-וַיֹּר֨אוּ הַמּוֹרִ֤אים אֶל־עֲבָדֶ֙יךָ֙ מֵעַ֣ל הַחוֹמָ֔ה וַיָּמ֖וּתוּ מֵעַבְדֵ֣י הַמֶּ֑לֶךְ וְגַ֗ם עַבְדְּךָ֛ אוּרִיָּ֥ה הַחִתִּ֖י מֵֽת׃{ס}
+וַיֹּר֨אוּ הַמּוֹרִ֤אים אֶל־עֲבָדֶ֙יךָ֙ מֵעַ֣ל הַחוֹמָ֔ה וַיָּמ֖וּתוּ מֵעַבְדֵ֣י הַמֶּ֑לֶךְ וְגַ֗ם עַבְדְּךָ֛ אוּרִיָּ֥ה הַחִתִּ֖י מֵֽת׃ {ס}
 
 
 The throwers threw down [objects] on your servants from atop the wall. Some of the king's servants were killed and your servant Urioh, the Chitite also died."
@@ -2951,7 +2951,7 @@ Urioh's wife heard that her husband Urioh had died and she lamented her husband.
 [https://torahapp.org/share/book/II%20Samuel/r/11:27](https://torahapp.org/share/book/II%20Samuel/r/11:27)
 
 
-וַיַּעֲבֹ֣ר הָאֵ֗בֶל וַיִּשְׁלַ֨ח דָּוִ֜ד וַיַּאַסְפָ֤הּ אֶל־בֵּיתוֹ֙ וַתְּהִי־ל֣וֹ לְאִשָּׁ֔ה וַתֵּ֥לֶד ל֖וֹ בֵּ֑ן וַיֵּ֧רַע הַדָּבָ֛ר אֲשֶׁר־עָשָׂ֥ה דָוִ֖ד בְּעֵינֵ֥י יְהֹוָֽה׃{פ}
+וַיַּעֲבֹ֣ר הָאֵ֗בֶל וַיִּשְׁלַ֨ח דָּוִ֜ד וַיַּאַסְפָ֤הּ אֶל־בֵּיתוֹ֙ וַתְּהִי־ל֣וֹ לְאִשָּׁ֔ה וַתֵּ֥לֶד ל֖וֹ בֵּ֑ן וַיֵּ֧רַע הַדָּבָ֛ר אֲשֶׁר־עָשָׂ֥ה דָוִ֖ד בְּעֵינֵ֥י יְהֹוָֽה׃ {פ}
 
 
 When the mourning period passed, Dovid sent [for her] and gathered her into his house, and she became a wife to him, and she gave birth to a son by him What Dovid did was bad in the eyes of God.
@@ -3020,7 +3020,7 @@ Dovid became very angry with the man and he said to Noson, "[By] the life of God
 [https://torahapp.org/share/book/II%20Samuel/r/12:6](https://torahapp.org/share/book/II%20Samuel/r/12:6)
 
 
-וְאֶת־הַכִּבְשָׂ֖ה יְשַׁלֵּ֣ם אַרְבַּעְתָּ֑יִם עֵ֗קֶב אֲשֶׁ֤ר עָשָׂה֙ אֶת־הַדָּבָ֣ר הַזֶּ֔ה וְעַ֖ל אֲשֶׁ֥ר לֹא־חָמָֽל׃{ס}
+וְאֶת־הַכִּבְשָׂ֖ה יְשַׁלֵּ֣ם אַרְבַּעְתָּ֑יִם עֵ֗קֶב אֲשֶׁ֤ר עָשָׂה֙ אֶת־הַדָּבָ֣ר הַזֶּ֔ה וְעַ֖ל אֲשֶׁ֥ר לֹא־חָמָֽל׃ {ס}
 
 
 And for the lamb he should pay fourfold because he did this thing and because he had no pity."
@@ -3031,7 +3031,7 @@ And for the lamb he should pay fourfold because he did this thing and because he
 [https://torahapp.org/share/book/II%20Samuel/r/12:7](https://torahapp.org/share/book/II%20Samuel/r/12:7)
 
 
-וַיֹּ֧אמֶר נָתָ֛ן אֶל־דָּוִ֖ד אַתָּ֣ה הָאִ֑ישׁ{ס}כֹּה־אָמַ֨ר יְהֹוָ֜ה אֱלֹהֵ֣י יִשְׂרָאֵ֗ל אָנֹכִ֞י מְשַׁחְתִּ֤יךָֽ לְמֶ֙לֶךְ֙ עַל־יִשְׂרָאֵ֔ל וְאָנֹכִ֥י הִצַּלְתִּ֖יךָ מִיַּ֥ד שָׁאֽוּל׃
+וַיֹּ֧אמֶר נָתָ֛ן אֶל־דָּוִ֖ד אַתָּ֣ה הָאִ֑ישׁ {ס} כֹּה־אָמַ֨ר יְהֹוָ֜ה אֱלֹהֵ֣י יִשְׂרָאֵ֗ל אָנֹכִ֞י מְשַׁחְתִּ֤יךָֽ לְמֶ֙לֶךְ֙ עַל־יִשְׂרָאֵ֔ל וְאָנֹכִ֥י הִצַּלְתִּ֖יךָ מִיַּ֥ד שָׁאֽוּל׃
 
 
 Noson said to Dovid, "You are that man. Thus said God, the God of Yisroel, 'I have anointed you king over Yisroel and I have saved you from the hand of Shaul.
@@ -3053,7 +3053,7 @@ I have given you your master's house and your master's woman in your bosom. I ha
 [https://torahapp.org/share/book/II%20Samuel/r/12:9](https://torahapp.org/share/book/II%20Samuel/r/12:9)
 
 
-מַדּ֜וּעַ בָּזִ֣יתָ**׀** אֶת־דְּבַ֣ר יְהֹוָ֗ה לַעֲשׂ֣וֹת הָרַע֮ (בעינו) [בְּעֵינַי֒] אֵ֣ת אוּרִיָּ֤ה הַחִתִּי֙ הִכִּ֣יתָ בַחֶ֔רֶב וְאֶ֨ת־אִשְׁתּ֔וֹ לָקַ֥חְתָּ לְּךָ֖ לְאִשָּׁ֑ה וְאֹת֣וֹ הָרַ֔גְתָּ בְּחֶ֖רֶב בְּנֵ֥י עַמּֽוֹן׃
+מַדּ֜וּעַ בָּזִ֣יתָ **׀** אֶת־דְּבַ֣ר יְהֹוָ֗ה לַעֲשׂ֣וֹת הָרַע֮ (בעינו) [בְּעֵינַי֒] אֵ֣ת אוּרִיָּ֤ה הַחִתִּי֙ הִכִּ֣יתָ בַחֶ֔רֶב וְאֶ֨ת־אִשְׁתּ֔וֹ לָקַ֥חְתָּ לְּךָ֖ לְאִשָּׁ֑ה וְאֹת֣וֹ הָרַ֔גְתָּ בְּחֶ֖רֶב בְּנֵ֥י עַמּֽוֹן׃
 
 
 Why did you desecrate the word of God to do [what's] bad in his eyes? You struck [down] Urioh the Chitite with the sword and his wife you took as a wife for yourself. Him, you killed with the sword of the people of Amon.
@@ -3064,7 +3064,7 @@ Why did you desecrate the word of God to do [what's] bad in his eyes? You struck
 [https://torahapp.org/share/book/II%20Samuel/r/12:10](https://torahapp.org/share/book/II%20Samuel/r/12:10)
 
 
-וְעַתָּ֗ה לֹא־תָס֥וּר חֶ֛רֶב מִבֵּיתְךָ֖ עַד־עוֹלָ֑ם עֵ֚קֶב כִּ֣י בְזִתָ֔נִי וַתִּקַּ֗ח אֶת־אֵ֙שֶׁת֙ אוּרִיָּ֣ה הַחִתִּ֔י לִהְי֥וֹת לְךָ֖ לְאִשָּֽׁה׃{ס}
+וְעַתָּ֗ה לֹא־תָס֥וּר חֶ֛רֶב מִבֵּיתְךָ֖ עַד־עוֹלָ֑ם עֵ֚קֶב כִּ֣י בְזִתָ֔נִי וַתִּקַּ֗ח אֶת־אֵ֙שֶׁת֙ אוּרִיָּ֣ה הַחִתִּ֔י לִהְי֥וֹת לְךָ֖ לְאִשָּֽׁה׃ {ס}
 
 
 And now the sword will never cease from your house on account of you having degraded Me, and you have taken the wife of Urioh, the Chitite to be for you as a wife.
@@ -3075,7 +3075,7 @@ And now the sword will never cease from your house on account of you having degr
 [https://torahapp.org/share/book/II%20Samuel/r/12:11](https://torahapp.org/share/book/II%20Samuel/r/12:11)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה הִנְנִי֩ מֵקִ֨ים עָלֶ֤יךָ רָעָה֙ מִבֵּיתֶ֔ךָ וְלָקַחְתִּ֤י אֶת־נָשֶׁ֙יךָ֙ לְעֵינֶ֔יךָ וְנָתַתִּ֖י לְרֵעֶ֑יךָ וְשָׁכַב֙ עִם־נָשֶׁ֔יךָ לְעֵינֵ֖י הַשֶּׁ֥מֶשׁ הַזֹּֽאת׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה הִנְנִי֩ מֵקִ֨ים עָלֶ֤יךָ רָעָה֙ מִבֵּיתֶ֔ךָ וְלָקַחְתִּ֤י אֶת־נָשֶׁ֙יךָ֙ לְעֵינֶ֔יךָ וְנָתַתִּ֖י לְרֵעֶ֑יךָ וְשָׁכַב֙ עִם־נָשֶׁ֔יךָ לְעֵינֵ֖י הַשֶּׁ֥מֶשׁ הַזֹּֽאת׃
 
 
 Thus said God, I will cause evil to you from your [own] house, I will take your wives [in front of] your eyes and I will give [them] to your friend. He will lay with your wives in the eyes [sight] of this sun.
@@ -3086,7 +3086,7 @@ Thus said God, I will cause evil to you from your [own] house, I will take your 
 [https://torahapp.org/share/book/II%20Samuel/r/12:12](https://torahapp.org/share/book/II%20Samuel/r/12:12)
 
 
-כִּ֥י אַתָּ֖ה עָשִׂ֣יתָ בַסָּ֑תֶר וַאֲנִ֗י אֶֽעֱשֶׂה֙ אֶת־הַדָּבָ֣ר הַזֶּ֔ה נֶ֥גֶד כׇּל־יִשְׂרָאֵ֖ל וְנֶ֥גֶד הַשָּֽׁמֶשׁ׃{ס}
+כִּ֥י אַתָּ֖ה עָשִׂ֣יתָ בַסָּ֑תֶר וַאֲנִ֗י אֶֽעֱשֶׂה֙ אֶת־הַדָּבָ֣ר הַזֶּ֔ה נֶ֥גֶד כׇּל־יִשְׂרָאֵ֖ל וְנֶ֥גֶד הַשָּֽׁמֶשׁ׃ {ס}
 
 
 Because you have done [your misdeed] clandestinely I will do this thing in front of all Yisroel and in front of the sun.' "
@@ -3097,7 +3097,7 @@ Because you have done [your misdeed] clandestinely I will do this thing in front
 [https://torahapp.org/share/book/II%20Samuel/r/12:13](https://torahapp.org/share/book/II%20Samuel/r/12:13)
 
 
-וַיֹּ֤אמֶר דָּוִד֙ אֶל־נָתָ֔ן חָטָ֖אתִי לַיהֹוָ֑ה{ס}וַיֹּ֨אמֶר נָתָ֜ן אֶל־דָּוִ֗ד גַּם־יְהֹוָ֛ה הֶעֱבִ֥יר חַטָּאתְךָ֖ לֹ֥א תָמֽוּת׃
+וַיֹּ֤אמֶר דָּוִד֙ אֶל־נָתָ֔ן חָטָ֖אתִי לַיהֹוָ֑ה {ס} וַיֹּ֨אמֶר נָתָ֜ן אֶל־דָּוִ֗ד גַּם־יְהֹוָ֛ה הֶעֱבִ֥יר חַטָּאתְךָ֖ לֹ֥א תָמֽוּת׃
 
 
 Dovid said to Noson, "I have sinned [against] Adonoy." Noson said to Dovid, "Adonoy has also removed your sin, you shall not die.
@@ -3152,7 +3152,7 @@ The elders of his house went to him to get him up from the ground. He did not wa
 [https://torahapp.org/share/book/II%20Samuel/r/12:18](https://torahapp.org/share/book/II%20Samuel/r/12:18)
 
 
-וַיְהִ֛י בַּיּ֥וֹם הַשְּׁבִיעִ֖י וַיָּ֣מׇת הַיָּ֑לֶד וַיִּֽרְאוּ֩ עַבְדֵ֨י דָוִ֜ד לְהַגִּ֥יד ל֣וֹ**׀** כִּי־מֵ֣ת הַיֶּ֗לֶד כִּ֤י אָֽמְרוּ֙ הִנֵּה֩ בִֽהְי֨וֹת הַיֶּ֜לֶד חַ֗י דִּבַּ֤רְנוּ אֵלָיו֙ וְלֹא־שָׁמַ֣ע בְּקוֹלֵ֔נוּ וְאֵ֨יךְ נֹאמַ֥ר אֵלָ֛יו מֵ֥ת הַיֶּ֖לֶד וְעָשָׂ֥ה רָעָֽה׃
+וַיְהִ֛י בַּיּ֥וֹם הַשְּׁבִיעִ֖י וַיָּ֣מׇת הַיָּ֑לֶד וַיִּֽרְאוּ֩ עַבְדֵ֨י דָוִ֜ד לְהַגִּ֥יד ל֣וֹ **׀** כִּי־מֵ֣ת הַיֶּ֗לֶד כִּ֤י אָֽמְרוּ֙ הִנֵּה֩ בִֽהְי֨וֹת הַיֶּ֜לֶד חַ֗י דִּבַּ֤רְנוּ אֵלָיו֙ וְלֹא־שָׁמַ֣ע בְּקוֹלֵ֔נוּ וְאֵ֨יךְ נֹאמַ֥ר אֵלָ֛יו מֵ֥ת הַיֶּ֖לֶד וְעָשָׂ֥ה רָעָֽה׃
 
 
 On the seventh day, the boy died. Dovid's servants were afraid to tell him that the boy had died because they [reasoned and] said, "When the boy was alive, we spoke to him [Dovid] and he did not heed our voice. How are we going to say to him, 'The boy died'? He will do [something] bad [to himself]."
@@ -3207,7 +3207,7 @@ He said [in reply], "While the boy was [still] alive I fasted and cried because 
 [https://torahapp.org/share/book/II%20Samuel/r/12:23](https://torahapp.org/share/book/II%20Samuel/r/12:23)
 
 
-וְעַתָּ֣ה**׀** מֵ֗ת לָ֤מָּה זֶּה֙ אֲנִ֣י צָ֔ם הַאוּכַ֥ל לַהֲשִׁיב֖וֹ ע֑וֹד אֲנִי֙ הֹלֵ֣ךְ אֵלָ֔יו וְה֖וּא לֹא־יָשׁ֥וּב אֵלָֽי׃
+וְעַתָּ֣ה **׀** מֵ֗ת לָ֤מָּה זֶּה֙ אֲנִ֣י צָ֔ם הַאוּכַ֥ל לַהֲשִׁיב֖וֹ ע֑וֹד אֲנִי֙ הֹלֵ֣ךְ אֵלָ֔יו וְה֖וּא לֹא־יָשׁ֥וּב אֵלָֽי׃
 
 
 And now [that the boy is] dead why should I fast? Can I any longer [cause] him to return? I am going to him, he is not returning to me.
@@ -3229,7 +3229,7 @@ Dovid consoled his wife Bas Sheva. He came to her and lay with her. She gave bir
 [https://torahapp.org/share/book/II%20Samuel/r/12:25](https://torahapp.org/share/book/II%20Samuel/r/12:25)
 
 
-וַיִּשְׁלַ֗ח בְּיַד֙ נָתָ֣ן הַנָּבִ֔יא וַיִּקְרָ֥א אֶת־שְׁמ֖וֹ יְדִ֣ידְיָ֑הּ בַּעֲב֖וּר יְהֹוָֽה׃{פ}
+וַיִּשְׁלַ֗ח בְּיַד֙ נָתָ֣ן הַנָּבִ֔יא וַיִּקְרָ֥א אֶת־שְׁמ֖וֹ יְדִ֣ידְיָ֑הּ בַּעֲב֖וּר יְהֹוָֽה׃ {פ}
 
 
 He [God] sent by the hand of Noson the prophet [a message], and he [Dovid] called his name Yedidyoh because of Adonoy.
@@ -3295,7 +3295,7 @@ He took the crown of Malkom from its head, its weight was a golden kikor and [in
 [https://torahapp.org/share/book/II%20Samuel/r/12:31](https://torahapp.org/share/book/II%20Samuel/r/12:31)
 
 
-וְאֶת־הָעָ֨ם אֲשֶׁר־בָּ֜הּ הוֹצִ֗יא וַיָּ֣שֶׂם בַּ֠מְּגֵרָ֠ה וּבַחֲרִצֵ֨י הַבַּרְזֶ֜ל וּֽבְמַגְזְרֹ֣ת הַבַּרְזֶ֗ל וְהֶעֱבִ֤יר אוֹתָם֙ (במלכן) [בַּמַּלְבֵּ֔ן] וְכֵ֣ן יַעֲשֶׂ֔ה לְכֹ֖ל עָרֵ֣י בְנֵֽי־עַמּ֑וֹן וַיָּ֧שׇׁב דָּוִ֛ד וְכׇל־הָעָ֖ם יְרֽוּשָׁלָֽ͏ִם׃{פ}
+וְאֶת־הָעָ֨ם אֲשֶׁר־בָּ֜הּ הוֹצִ֗יא וַיָּ֣שֶׂם בַּ֠מְּגֵרָ֠ה וּבַחֲרִצֵ֨י הַבַּרְזֶ֜ל וּֽבְמַגְזְרֹ֣ת הַבַּרְזֶ֗ל וְהֶעֱבִ֤יר אוֹתָם֙ (במלכן) [בַּמַּלְבֵּ֔ן] וְכֵ֣ן יַעֲשֶׂ֔ה לְכֹ֖ל עָרֵ֣י בְנֵֽי־עַמּ֑וֹן וַיָּ֧שׇׁב דָּוִ֛ד וְכׇל־הָעָ֖ם יְרֽוּשָׁלָֽ͏ִם׃ {פ}
 
 
 He took out the people that were in it. He put them in saw-like utensils, iron threshing utensils and iron axes. He had them pass [through] the streets. He did this to all the cities of the people of Ammon. Dovid and all the people returned to Yerushaloyim.
@@ -3540,7 +3540,7 @@ King Dovid heard all these things and became very angry.
 [https://torahapp.org/share/book/II%20Samuel/r/13:22](https://torahapp.org/share/book/II%20Samuel/r/13:22)
 
 
-וְלֹא־דִבֶּ֧ר אַבְשָׁל֛וֹם עִם־אַמְנ֖וֹן לְמֵרָ֣ע וְעַד־ט֑וֹב כִּֽי־שָׂנֵ֤א אַבְשָׁלוֹם֙ אֶת־אַמְנ֔וֹן עַל־דְּבַר֙ אֲשֶׁ֣ר עִנָּ֔ה אֵ֖ת תָּמָ֥ר אֲחֹתֽוֹ׃{פ}
+וְלֹא־דִבֶּ֧ר אַבְשָׁל֛וֹם עִם־אַמְנ֖וֹן לְמֵרָ֣ע וְעַד־ט֑וֹב כִּֽי־שָׂנֵ֤א אַבְשָׁלוֹם֙ אֶת־אַמְנ֔וֹן עַל־דְּבַר֙ אֲשֶׁ֣ר עִנָּ֔ה אֵ֖ת תָּמָ֥ר אֲחֹתֽוֹ׃ {פ}
 
 
 Avsholom did not speak with Amnon neither bad or good because Avsholom hated Amnon because he had raped his sister, Tomor.
@@ -3595,7 +3595,7 @@ Avsholom said, "Will not my brother Amnon come with us?" The king said to him, "
 [https://torahapp.org/share/book/II%20Samuel/r/13:27](https://torahapp.org/share/book/II%20Samuel/r/13:27)
 
 
-וַיִּפְרׇץ־בּ֖וֹ אַבְשָׁל֑וֹם וַיִּשְׁלַ֤ח אִתּוֹ֙ אֶת־אַמְנ֔וֹן וְאֵ֖ת כׇּל־בְּנֵ֥י הַמֶּֽלֶךְ׃{ס}
+וַיִּפְרׇץ־בּ֖וֹ אַבְשָׁל֑וֹם וַיִּשְׁלַ֤ח אִתּוֹ֙ אֶת־אַמְנ֔וֹן וְאֵ֖ת כׇּל־בְּנֵ֥י הַמֶּֽלֶךְ׃ {ס}
 
 
 Avsholom beseeched him [Dovid] and he sent Amnon with him [with] all the king's sons.
@@ -3617,7 +3617,7 @@ Avsholom commanded his young men saying, "Look out for [when] Amnon's heart is h
 [https://torahapp.org/share/book/II%20Samuel/r/13:29](https://torahapp.org/share/book/II%20Samuel/r/13:29)
 
 
-וַֽיַּעֲשׂ֞וּ נַעֲרֵ֤י אַבְשָׁלוֹם֙ לְאַמְנ֔וֹן כַּאֲשֶׁ֥ר צִוָּ֖ה אַבְשָׁל֑וֹם וַיָּקֻ֣מוּ**׀** כׇּל־בְּנֵ֣י הַמֶּ֗לֶךְ וַֽיִּרְכְּב֛וּ אִ֥ישׁ עַל־פִּרְדּ֖וֹ וַיָּנֻֽסוּ׃
+וַֽיַּעֲשׂ֞וּ נַעֲרֵ֤י אַבְשָׁלוֹם֙ לְאַמְנ֔וֹן כַּאֲשֶׁ֥ר צִוָּ֖ה אַבְשָׁל֑וֹם וַיָּקֻ֣מוּ **׀** כׇּל־בְּנֵ֣י הַמֶּ֗לֶךְ וַֽיִּרְכְּב֛וּ אִ֥ישׁ עַל־פִּרְדּ֖וֹ וַיָּנֻֽסוּ׃
 
 
 Avsholom's young men did to Amnon as Avsholom commanded. All the king's sons rose, and each man mounted his mule and they fled.
@@ -3628,7 +3628,7 @@ Avsholom's young men did to Amnon as Avsholom commanded. All the king's sons ros
 [https://torahapp.org/share/book/II%20Samuel/r/13:30](https://torahapp.org/share/book/II%20Samuel/r/13:30)
 
 
-וַֽיְהִי֙ הֵ֣מָּה בַדֶּ֔רֶךְ וְהַשְּׁמֻעָ֣ה בָ֔אָה אֶל־דָּוִ֖ד לֵאמֹ֑ר הִכָּ֤ה אַבְשָׁלוֹם֙ אֶת־כׇּל־בְּנֵ֣י הַמֶּ֔לֶךְ וְלֹא־נוֹתַ֥ר מֵהֶ֖ם אֶחָֽד׃{פ}
+וַֽיְהִי֙ הֵ֣מָּה בַדֶּ֔רֶךְ וְהַשְּׁמֻעָ֣ה בָ֔אָה אֶל־דָּוִ֖ד לֵאמֹ֑ר הִכָּ֤ה אַבְשָׁלוֹם֙ אֶת־כׇּל־בְּנֵ֣י הַמֶּ֔לֶךְ וְלֹא־נוֹתַ֥ר מֵהֶ֖ם אֶחָֽד׃ {פ}
 
 
 As they were on the way the news came to Dovid saying, "Avsholom struck [down] all the king's children and not one is left."
@@ -3639,7 +3639,7 @@ As they were on the way the news came to Dovid saying, "Avsholom struck [down] a
 [https://torahapp.org/share/book/II%20Samuel/r/13:31](https://torahapp.org/share/book/II%20Samuel/r/13:31)
 
 
-וַיָּ֧קׇם הַמֶּ֛לֶךְ וַיִּקְרַ֥ע אֶת־בְּגָדָ֖יו וַיִּשְׁכַּ֣ב אָ֑רְצָה וְכׇל־עֲבָדָ֥יו נִצָּבִ֖ים קְרֻעֵ֥י בְגָדִֽים׃{ס}
+וַיָּ֧קׇם הַמֶּ֛לֶךְ וַיִּקְרַ֥ע אֶת־בְּגָדָ֖יו וַיִּשְׁכַּ֣ב אָ֑רְצָה וְכׇל־עֲבָדָ֥יו נִצָּבִ֖ים קְרֻעֵ֥י בְגָדִֽים׃ {ס}
 
 
 The king rose, he rent his clothes and he laid down on the ground. All his servants stood by with torn clothes.
@@ -3650,7 +3650,7 @@ The king rose, he rent his clothes and he laid down on the ground. All his serva
 [https://torahapp.org/share/book/II%20Samuel/r/13:32](https://torahapp.org/share/book/II%20Samuel/r/13:32)
 
 
-וַיַּ֡עַן יוֹנָדָ֣ב**׀** בֶּן־שִׁמְעָ֨ה אֲחִי־דָוִ֜ד וַיֹּ֗אמֶר אַל־יֹאמַ֤ר אֲדֹנִי֙ אֵ֣ת כׇּל־הַנְּעָרִ֤ים בְּנֵֽי־הַמֶּ֙לֶךְ֙ הֵמִ֔יתוּ כִּֽי־אַמְנ֥וֹן לְבַדּ֖וֹ מֵ֑ת כִּֽי־עַל־פִּ֤י אַבְשָׁלוֹם֙ הָיְתָ֣ה שׂוּמָ֔ה מִיּוֹם֙ עַנֹּת֔וֹ אֵ֖ת תָּמָ֥ר אֲחֹתֽוֹ׃
+וַיַּ֡עַן יוֹנָדָ֣ב **׀** בֶּן־שִׁמְעָ֨ה אֲחִי־דָוִ֜ד וַיֹּ֗אמֶר אַל־יֹאמַ֤ר אֲדֹנִי֙ אֵ֣ת כׇּל־הַנְּעָרִ֤ים בְּנֵֽי־הַמֶּ֙לֶךְ֙ הֵמִ֔יתוּ כִּֽי־אַמְנ֥וֹן לְבַדּ֖וֹ מֵ֑ת כִּֽי־עַל־פִּ֤י אַבְשָׁלוֹם֙ הָיְתָ֣ה שׂוּמָ֔ה מִיּוֹם֙ עַנֹּת֔וֹ אֵ֖ת תָּמָ֥ר אֲחֹתֽוֹ׃
 
 
 Yonodov replied, he was the son of Shimoh [who was] Dovid's brother and said, "My master, do not say that all the young men, the sons of the king were killed because only Amnon died. Because this has been Avsholom's order from the day he [Amnon] raped his sister, Tomor.
@@ -3661,7 +3661,7 @@ Yonodov replied, he was the son of Shimoh [who was] Dovid's brother and said, "M
 [https://torahapp.org/share/book/II%20Samuel/r/13:33](https://torahapp.org/share/book/II%20Samuel/r/13:33)
 
 
-וְעַתָּ֡ה אַל־יָשֵׂם֩ אֲדֹנִ֨י הַמֶּ֤לֶךְ אֶל־לִבּוֹ֙ דָּבָ֣ר לֵאמֹ֔ר כׇּל־בְּנֵ֥י הַמֶּ֖לֶךְ מֵ֑תוּ כִּֽי־(אם)־אַמְנ֥וֹן לְבַדּ֖וֹ מֵֽת׃{פ}
+וְעַתָּ֡ה אַל־יָשֵׂם֩ אֲדֹנִ֨י הַמֶּ֤לֶךְ אֶל־לִבּוֹ֙ דָּבָ֣ר לֵאמֹ֔ר כׇּל־בְּנֵ֥י הַמֶּ֖לֶךְ מֵ֑תוּ כִּֽי־(אם)־אַמְנ֥וֹן לְבַדּ֖וֹ מֵֽת׃ {פ}
 
 
 And now, Let not my master, the king take this thing to his heart saying, 'All the king's sons died,' for only Amnon died."
@@ -3694,7 +3694,7 @@ Yonodov said to the king, "The king's sons have come [back], as the words of you
 [https://torahapp.org/share/book/II%20Samuel/r/13:36](https://torahapp.org/share/book/II%20Samuel/r/13:36)
 
 
-וַיְהִ֣י**׀** כְּכַלֹּת֣וֹ לְדַבֵּ֗ר וְהִנֵּ֤ה בְנֵֽי־הַמֶּ֙לֶךְ֙ בָּ֔אוּ וַיִּשְׂא֥וּ קוֹלָ֖ם וַיִּבְכּ֑וּ וְגַם־הַמֶּ֙לֶךְ֙ וְכׇל־עֲבָדָ֔יו בָּכ֕וּ בְּכִ֖י גָּד֥וֹל מְאֹֽד׃
+וַיְהִ֣י **׀** כְּכַלֹּת֣וֹ לְדַבֵּ֗ר וְהִנֵּ֤ה בְנֵֽי־הַמֶּ֙לֶךְ֙ בָּ֔אוּ וַיִּשְׂא֥וּ קוֹלָ֖ם וַיִּבְכּ֑וּ וְגַם־הַמֶּ֙לֶךְ֙ וְכׇל־עֲבָדָ֔יו בָּכ֕וּ בְּכִ֖י גָּד֥וֹל מְאֹֽד׃
 
 
 And as he finished speaking, the king's sons came and lifted up their voices and wept. So too, the king and all his servants wept greatly.
@@ -3727,7 +3727,7 @@ Avsholom fled and went to Geshur and was there for three years.
 [https://torahapp.org/share/book/II%20Samuel/r/13:39](https://torahapp.org/share/book/II%20Samuel/r/13:39)
 
 
-וַתְּכַל֙ דָּוִ֣ד הַמֶּ֔לֶךְ לָצֵ֖את אֶל־אַבְשָׁל֑וֹם כִּי־נִחַ֥ם עַל־אַמְנ֖וֹן כִּי־מֵֽת׃{ס}
+וַתְּכַל֙ דָּוִ֣ד הַמֶּ֔לֶךְ לָצֵ֖את אֶל־אַבְשָׁל֑וֹם כִּי־נִחַ֥ם עַל־אַמְנ֖וֹן כִּי־מֵֽת׃ {ס}
 
 
 King Dovid desired to go out to Avsholom because he was consoled concerning the death of Amnon.
@@ -3774,7 +3774,7 @@ Yoav sent to Tekoah and took a wise woman from there. He said to her, "Please pr
 [https://torahapp.org/share/book/II%20Samuel/r/14:4](https://torahapp.org/share/book/II%20Samuel/r/14:4)
 
 
-וַ֠תֹּ֠אמֶר הָאִשָּׁ֤ה הַתְּקֹעִית֙ אֶל־הַמֶּ֔לֶךְ וַתִּפֹּ֧ל עַל־אַפֶּ֛יהָ אַ֖רְצָה וַתִּשְׁתָּ֑חוּ וַתֹּ֖אמֶר הוֹשִׁ֥עָה הַמֶּֽלֶךְ׃{ס}
+וַ֠תֹּ֠אמֶר הָאִשָּׁ֤ה הַתְּקֹעִית֙ אֶל־הַמֶּ֔לֶךְ וַתִּפֹּ֧ל עַל־אַפֶּ֛יהָ אַ֖רְצָה וַתִּשְׁתָּ֑חוּ וַתֹּ֖אמֶר הוֹשִׁ֥עָה הַמֶּֽלֶךְ׃ {ס}
 
 
 The Tekois woman greeted the king and fell to the ground on her face and said, "Help [me] O king."
@@ -3807,7 +3807,7 @@ Your handmaid had two sons. Both were fighting [each other] in the field; and no
 [https://torahapp.org/share/book/II%20Samuel/r/14:7](https://torahapp.org/share/book/II%20Samuel/r/14:7)
 
 
-וְהִנֵּה֩ קָ֨מָה כׇֽל־הַמִּשְׁפָּחָ֜ה עַל־שִׁפְחָתֶ֗ךָ וַיֹּֽאמְרוּ֙ תְּנִ֣י**׀** אֶת־מַכֵּ֣ה אָחִ֗יו וּנְמִתֵ֙הוּ֙ בְּנֶ֤פֶשׁ אָחִיו֙ אֲשֶׁ֣ר הָרָ֔ג וְנַשְׁמִ֖ידָה גַּ֣ם אֶת־הַיּוֹרֵ֑שׁ וְכִבּ֗וּ אֶת־גַּֽחַלְתִּי֙ אֲשֶׁ֣ר נִשְׁאָ֔רָה לְבִלְתִּ֧י (שום) [שִׂים־]לְאִישִׁ֛י שֵׁ֥ם וּשְׁאֵרִ֖ית עַל־פְּנֵ֥י הָאֲדָמָֽה׃{פ}
+וְהִנֵּה֩ קָ֨מָה כׇֽל־הַמִּשְׁפָּחָ֜ה עַל־שִׁפְחָתֶ֗ךָ וַיֹּֽאמְרוּ֙ תְּנִ֣י **׀** אֶת־מַכֵּ֣ה אָחִ֗יו וּנְמִתֵ֙הוּ֙ בְּנֶ֤פֶשׁ אָחִיו֙ אֲשֶׁ֣ר הָרָ֔ג וְנַשְׁמִ֖ידָה גַּ֣ם אֶת־הַיּוֹרֵ֑שׁ וְכִבּ֗וּ אֶת־גַּֽחַלְתִּי֙ אֲשֶׁ֣ר נִשְׁאָ֔רָה לְבִלְתִּ֧י (שום) [שִׂים־]לְאִישִׁ֛י שֵׁ֥ם וּשְׁאֵרִ֖ית עַל־פְּנֵ֥י הָאֲדָמָֽה׃ {פ}
 
 
 Then the entire family rose up against your handmaid and said, 'Give us the one who killed his brother and we will kill him for the soul of his brother whom he murdered, we shall also destroy the heir.' They will extinguish my coal that is left, preventing the perpetuation of my husband's name nor anything remaining [of him] on the face of the earth."
@@ -3829,7 +3829,7 @@ The king said to the woman, "Go [back] to your house and I will command [someone
 [https://torahapp.org/share/book/II%20Samuel/r/14:9](https://torahapp.org/share/book/II%20Samuel/r/14:9)
 
 
-וַתֹּ֜אמֶר הָאִשָּׁ֤ה הַתְּקוֹעִית֙ אֶל־הַמֶּ֔לֶךְ עָלַ֞י אֲדֹנִ֥י הַמֶּ֛לֶךְ הֶעָוֺ֖ן וְעַל־בֵּ֣ית אָבִ֑י וְהַמֶּ֥לֶךְ וְכִסְא֖וֹ נָקִֽי׃{ס}
+וַתֹּ֜אמֶר הָאִשָּׁ֤ה הַתְּקוֹעִית֙ אֶל־הַמֶּ֔לֶךְ עָלַ֞י אֲדֹנִ֥י הַמֶּ֛לֶךְ הֶעָוֺ֖ן וְעַל־בֵּ֣ית אָבִ֑י וְהַמֶּ֥לֶךְ וְכִסְא֖וֹ נָקִֽי׃ {ס}
 
 
 The Tekois woman said to the king, "My master, the king, the sin is upon me and on my father's house and the king and his throne are innocent."
@@ -3862,7 +3862,7 @@ She said, "Please remember Adonoy, your God, and not give more [time] for the av
 [https://torahapp.org/share/book/II%20Samuel/r/14:12](https://torahapp.org/share/book/II%20Samuel/r/14:12)
 
 
-וַתֹּ֙אמֶר֙ הָֽאִשָּׁ֔ה תְּדַבֶּר־נָ֧א שִׁפְחָתְךָ֛ אֶל־אֲדֹנִ֥י הַמֶּ֖לֶךְ דָּבָ֑ר וַיֹּ֖אמֶר דַּבֵּֽרִי׃{ס}
+וַתֹּ֙אמֶר֙ הָֽאִשָּׁ֔ה תְּדַבֶּר־נָ֧א שִׁפְחָתְךָ֛ אֶל־אֲדֹנִ֥י הַמֶּ֖לֶךְ דָּבָ֑ר וַיֹּ֖אמֶר דַּבֵּֽרִי׃ {ס}
 
 
 The woman said, "Please let your handmaiden say something to my master, the king." He [Dovid] said, "Talk."
@@ -3917,7 +3917,7 @@ When the king hears [and agrees] to save his handmaiden from the [avenger] man's
 [https://torahapp.org/share/book/II%20Samuel/r/14:17](https://torahapp.org/share/book/II%20Samuel/r/14:17)
 
 
-וַתֹּ֙אמֶר֙ שִׁפְחָ֣תְךָ֔ יִֽהְיֶה־נָּ֛א דְּבַר־אֲדֹנִ֥י הַמֶּ֖לֶךְ לִמְנֻחָ֑ה כִּ֣י**׀** כְּמַלְאַ֣ךְ הָאֱלֹהִ֗ים כֵּ֣ן אֲדֹנִ֤י הַמֶּ֙לֶךְ֙ לִשְׁמֹ֙עַ֙ הַטּ֣וֹב וְהָרָ֔ע וַיהֹוָ֥ה אֱלֹהֶ֖יךָ יְהִ֥י עִמָּֽךְ׃{פ}
+וַתֹּ֙אמֶר֙ שִׁפְחָ֣תְךָ֔ יִֽהְיֶה־נָּ֛א דְּבַר־אֲדֹנִ֥י הַמֶּ֖לֶךְ לִמְנֻחָ֑ה כִּ֣י **׀** כְּמַלְאַ֣ךְ הָאֱלֹהִ֗ים כֵּ֣ן אֲדֹנִ֤י הַמֶּ֙לֶךְ֙ לִשְׁמֹ֙עַ֙ הַטּ֣וֹב וְהָרָ֔ע וַיהֹוָ֥ה אֱלֹהֶ֖יךָ יְהִ֥י עִמָּֽךְ׃ {פ}
 
 
 Your handmaiden says let the words of my master, the king provide relief because just as an angel of God so too is my master the king [able] to discern good and bad. Adonoy your God should be with you."
@@ -3939,7 +3939,7 @@ The king replied and said to the woman, "Please do not conceal from me the matte
 [https://torahapp.org/share/book/II%20Samuel/r/14:19](https://torahapp.org/share/book/II%20Samuel/r/14:19)
 
 
-וַיֹּ֣אמֶר הַמֶּ֔לֶךְ הֲיַ֥ד יוֹאָ֛ב אִתָּ֖ךְ בְּכׇל־זֹ֑את וַתַּ֣עַן הָאִשָּׁ֣ה וַתֹּ֡אמֶר חֵי־נַפְשְׁךָ֩ אֲדֹנִ֨י הַמֶּ֜לֶךְ אִם־אִ֣שׁ**׀** לְהֵמִ֣ין וּלְהַשְׂמִ֗יל מִכֹּ֤ל אֲשֶׁר־דִּבֶּר֙ אֲדֹנִ֣י הַמֶּ֔לֶךְ כִּֽי־עַבְדְּךָ֤ יוֹאָב֙ ה֣וּא צִוָּ֔נִי וְה֗וּא שָׂ֚ם בְּפִ֣י שִׁפְחָֽתְךָ֔ אֵ֥ת כׇּל־הַדְּבָרִ֖ים הָאֵֽלֶּה׃
+וַיֹּ֣אמֶר הַמֶּ֔לֶךְ הֲיַ֥ד יוֹאָ֛ב אִתָּ֖ךְ בְּכׇל־זֹ֑את וַתַּ֣עַן הָאִשָּׁ֣ה וַתֹּ֡אמֶר חֵי־נַפְשְׁךָ֩ אֲדֹנִ֨י הַמֶּ֜לֶךְ אִם־אִ֣שׁ **׀** לְהֵמִ֣ין וּלְהַשְׂמִ֗יל מִכֹּ֤ל אֲשֶׁר־דִּבֶּר֙ אֲדֹנִ֣י הַמֶּ֔לֶךְ כִּֽי־עַבְדְּךָ֤ יוֹאָב֙ ה֣וּא צִוָּ֔נִי וְה֗וּא שָׂ֚ם בְּפִ֣י שִׁפְחָֽתְךָ֔ אֵ֥ת כׇּל־הַדְּבָרִ֖ים הָאֵֽלֶּה׃
 
 
 The king said, "Is Yoav's hand with you in all of this?" The woman replied and said, "By your life, my master, the king, it is impossible to go right or left from all that my master, the king has said because [indeed] your servant, Yoav, he is the one who commanded me and he put in your handmaiden's mouth all these words.
@@ -3950,7 +3950,7 @@ The king said, "Is Yoav's hand with you in all of this?" The woman replied and s
 [https://torahapp.org/share/book/II%20Samuel/r/14:20](https://torahapp.org/share/book/II%20Samuel/r/14:20)
 
 
-לְבַעֲב֤וּר סַבֵּב֙ אֶת־פְּנֵ֣י הַדָּבָ֔ר עָשָׂ֛ה עַבְדְּךָ֥ יוֹאָ֖ב אֶת־הַדָּבָ֣ר הַזֶּ֑ה וַאדֹנִ֣י חָכָ֗ם כְּחׇכְמַת֙ מַלְאַ֣ךְ הָאֱלֹהִ֔ים לָדַ֖עַת אֶֽת־כׇּל־אֲשֶׁ֥ר בָּאָֽרֶץ׃{ס}
+לְבַעֲב֤וּר סַבֵּב֙ אֶת־פְּנֵ֣י הַדָּבָ֔ר עָשָׂ֛ה עַבְדְּךָ֥ יוֹאָ֖ב אֶת־הַדָּבָ֣ר הַזֶּ֑ה וַאדֹנִ֣י חָכָ֗ם כְּחׇכְמַת֙ מַלְאַ֣ךְ הָאֱלֹהִ֔ים לָדַ֖עַת אֶֽת־כׇּל־אֲשֶׁ֥ר בָּאָֽרֶץ׃ {ס}
 
 
 In order to skirt around the [direct] face of the matter has your servant, Yoav done this thing. [But] my master is wise like the wisdom possessed by an angel of God to know everything [going on] in the land."
@@ -3983,7 +3983,7 @@ Yoav fell on his face to the ground and prostrated himself and blessed the king.
 [https://torahapp.org/share/book/II%20Samuel/r/14:23](https://torahapp.org/share/book/II%20Samuel/r/14:23)
 
 
-וַיָּ֥קׇם יוֹאָ֖ב וַיֵּ֣לֶךְ גְּשׁ֑וּרָה וַיָּבֵ֥א אֶת־אַבְשָׁל֖וֹם יְרוּשָׁלָֽ͏ִם׃{ס}
+וַיָּ֥קׇם יוֹאָ֖ב וַיֵּ֣לֶךְ גְּשׁ֑וּרָה וַיָּבֵ֥א אֶת־אַבְשָׁל֖וֹם יְרוּשָׁלָֽ͏ִם׃ {ס}
 
 
 Yoav got up went to Goshur and brought Avsholom back to Yerusholayim.
@@ -3994,7 +3994,7 @@ Yoav got up went to Goshur and brought Avsholom back to Yerusholayim.
 [https://torahapp.org/share/book/II%20Samuel/r/14:24](https://torahapp.org/share/book/II%20Samuel/r/14:24)
 
 
-וַיֹּ֤אמֶר הַמֶּ֙לֶךְ֙ יִסֹּ֣ב אֶל־בֵּית֔וֹ וּפָנַ֖י לֹ֣א יִרְאֶ֑ה וַיִּסֹּ֤ב אַבְשָׁלוֹם֙ אֶל־בֵּית֔וֹ וּפְנֵ֥י הַמֶּ֖לֶךְ לֹ֥א רָאָֽה׃{ס}
+וַיֹּ֤אמֶר הַמֶּ֙לֶךְ֙ יִסֹּ֣ב אֶל־בֵּית֔וֹ וּפָנַ֖י לֹ֣א יִרְאֶ֑ה וַיִּסֹּ֤ב אַבְשָׁלוֹם֙ אֶל־בֵּית֔וֹ וּפְנֵ֥י הַמֶּ֖לֶךְ לֹ֥א רָאָֽה׃ {ס}
 
 
 The king said, "He should make his way around to his house and he should not see my face." Avsholom made his way around to his house and he did not see the king's face.
@@ -4016,7 +4016,7 @@ There was no man as beautiful as Avsholom in all of Yisroel to be so much praise
 [https://torahapp.org/share/book/II%20Samuel/r/14:26](https://torahapp.org/share/book/II%20Samuel/r/14:26)
 
 
-וּֽבְגַלְּחוֹ֮ אֶת־רֹאשׁוֹ֒ וְֽ֠הָיָ֠ה מִקֵּ֨ץ יָמִ֤ים׀לַיָּמִים֙ אֲשֶׁ֣ר יְגַלֵּ֔חַ כִּי־כָבֵ֥ד עָלָ֖יו וְגִלְּח֑וֹ וְשָׁקַל֙ אֶת־שְׂעַ֣ר רֹאשׁ֔וֹ מָאתַ֥יִם שְׁקָלִ֖ים בְּאֶ֥בֶן הַמֶּֽלֶךְ׃
+וּֽבְגַלְּחוֹ֮ אֶת־רֹאשׁוֹ֒ וְֽ֠הָיָ֠ה מִקֵּ֨ץ יָמִ֤ים ׀ לַיָּמִים֙ אֲשֶׁ֣ר יְגַלֵּ֔חַ כִּי־כָבֵ֥ד עָלָ֖יו וְגִלְּח֑וֹ וְשָׁקַל֙ אֶת־שְׂעַ֣ר רֹאשׁ֔וֹ מָאתַ֥יִם שְׁקָלִ֖ים בְּאֶ֥בֶן הַמֶּֽלֶךְ׃
 
 
 When he shaved his head, it was at the end of each year that he shaved because [the hair] weighed heavily upon him and [so] he shaved it off. The hair of his head weighed two hundred shekalim using the king's stone [weight].
@@ -4027,7 +4027,7 @@ When he shaved his head, it was at the end of each year that he shaved because [
 [https://torahapp.org/share/book/II%20Samuel/r/14:27](https://torahapp.org/share/book/II%20Samuel/r/14:27)
 
 
-וַיִּוָּלְד֤וּ לְאַבְשָׁלוֹם֙ שְׁלוֹשָׁ֣ה בָנִ֔ים וּבַ֥ת אַחַ֖ת וּשְׁמָ֣הּ תָּמָ֑ר הִ֣יא הָֽיְתָ֔ה אִשָּׁ֖ה יְפַ֥ת מַרְאֶֽה׃{פ}
+וַיִּוָּלְד֤וּ לְאַבְשָׁלוֹם֙ שְׁלוֹשָׁ֣ה בָנִ֔ים וּבַ֥ת אַחַ֖ת וּשְׁמָ֣הּ תָּמָ֑ר הִ֣יא הָֽיְתָ֔ה אִשָּׁ֖ה יְפַ֥ת מַרְאֶֽה׃ {פ}
 
 
 To Avsholom was born three sons and one daughter, Her name was Tomor, she was a beautiful woman.
@@ -4060,7 +4060,7 @@ Avsholom sent [a message] to Yoav asking [Yoav] to go to the king, He [Yoav] ref
 [https://torahapp.org/share/book/II%20Samuel/r/14:30](https://torahapp.org/share/book/II%20Samuel/r/14:30)
 
 
-וַיֹּ֨אמֶר אֶל־עֲבָדָ֜יו רְאוּ֩ חֶלְקַ֨ת יוֹאָ֤ב אֶל־יָדִי֙ וְלוֹ־שָׁ֣ם שְׂעֹרִ֔ים לְכ֖וּ (והוצתיה) [וְהַצִּית֣וּהָ] בָאֵ֑שׁ וַיַּצִּ֜תוּ עַבְדֵ֧י אַבְשָׁל֛וֹם אֶת־הַחֶלְקָ֖ה בָּאֵֽשׁ׃{פ}
+וַיֹּ֨אמֶר אֶל־עֲבָדָ֜יו רְאוּ֩ חֶלְקַ֨ת יוֹאָ֤ב אֶל־יָדִי֙ וְלוֹ־שָׁ֣ם שְׂעֹרִ֔ים לְכ֖וּ (והוצתיה) [וְהַצִּית֣וּהָ] בָאֵ֑שׁ וַיַּצִּ֜תוּ עַבְדֵ֧י אַבְשָׁל֛וֹם אֶת־הַחֶלְקָ֖ה בָּאֵֽשׁ׃ {פ}
 
 
 He [Avsholom] said to his servants, "Look Yoav's plantation is near mine, and he has barley there. Go and set it on fire, and Avsholom's servants set the plantation on fire.
@@ -4082,7 +4082,7 @@ Yoav got up and went to Avsholom in [his] house. He said to him, why did your se
 [https://torahapp.org/share/book/II%20Samuel/r/14:32](https://torahapp.org/share/book/II%20Samuel/r/14:32)
 
 
-וַיֹּ֣אמֶר אַבְשָׁל֣וֹם אֶל־יוֹאָ֡ב הִנֵּ֣ה שָׁלַ֣חְתִּי אֵלֶ֣יךָ׀לֵאמֹ֡ר בֹּ֣א הֵ֠נָּה וְאֶשְׁלְחָה֩ אֹתְךָ֨ אֶל־הַמֶּ֜לֶךְ לֵאמֹ֗ר לָ֤מָּה בָּ֙אתִי֙ מִגְּשׁ֔וּר ט֥וֹב לִ֖י עֹ֣ד אֲנִי־שָׁ֑ם וְעַתָּ֗ה אֶרְאֶה֙ פְּנֵ֣י הַמֶּ֔לֶךְ וְאִם־יֶשׁ־בִּ֥י עָוֺ֖ן וֶהֱמִתָֽנִי׃
+וַיֹּ֣אמֶר אַבְשָׁל֣וֹם אֶל־יוֹאָ֡ב הִנֵּ֣ה שָׁלַ֣חְתִּי אֵלֶ֣יךָ ׀ לֵאמֹ֡ר בֹּ֣א הֵ֠נָּה וְאֶשְׁלְחָה֩ אֹתְךָ֨ אֶל־הַמֶּ֜לֶךְ לֵאמֹ֗ר לָ֤מָּה בָּ֙אתִי֙ מִגְּשׁ֔וּר ט֥וֹב לִ֖י עֹ֣ד אֲנִי־שָׁ֑ם וְעַתָּ֗ה אֶרְאֶה֙ פְּנֵ֣י הַמֶּ֔לֶךְ וְאִם־יֶשׁ־בִּ֥י עָוֺ֖ן וֶהֱמִתָֽנִי׃
 
 
 Avsholom said to Yoav, "Behold I sent [a message] to you saying, 'Come here and I will send you to king saying, 'Why have you brought me from Geshur? It would be better for me if I were still there. And now, let me see the king's face and if I have a sin [then] kill me.' "
@@ -4093,7 +4093,7 @@ Avsholom said to Yoav, "Behold I sent [a message] to you saying, 'Come here and 
 [https://torahapp.org/share/book/II%20Samuel/r/14:33](https://torahapp.org/share/book/II%20Samuel/r/14:33)
 
 
-וַיָּבֹ֨א יוֹאָ֣ב אֶל־הַמֶּ֘לֶךְ֮ וַיַּגֶּד־לוֹ֒ וַיִּקְרָ֤א אֶל־אַבְשָׁלוֹם֙ וַיָּבֹ֣א אֶל־הַמֶּ֔לֶךְ וַיִּשְׁתַּ֨חוּ ל֧וֹ עַל־אַפָּ֛יו אַ֖רְצָה לִפְנֵ֣י הַמֶּ֑לֶךְ וַיִּשַּׁ֥ק הַמֶּ֖לֶךְ לְאַבְשָׁלֽוֹם׃{ס}
+וַיָּבֹ֨א יוֹאָ֣ב אֶל־הַמֶּ֘לֶךְ֮ וַיַּגֶּד־לוֹ֒ וַיִּקְרָ֤א אֶל־אַבְשָׁלוֹם֙ וַיָּבֹ֣א אֶל־הַמֶּ֔לֶךְ וַיִּשְׁתַּ֨חוּ ל֧וֹ עַל־אַפָּ֛יו אַ֖רְצָה לִפְנֵ֣י הַמֶּ֑לֶךְ וַיִּשַּׁ֥ק הַמֶּ֖לֶךְ לְאַבְשָׁלֽוֹם׃ {ס}
 
 
 Yoav came to the king and told him [the message]. He [Dovid] summoned Avsholom. He came to the king he prostrated himself on his face to the ground before the king, and the king kissed Avsholom.
@@ -4162,7 +4162,7 @@ And when the man would draw near to bow down to him, he [Avsholom] would extend 
 [https://torahapp.org/share/book/II%20Samuel/r/15:6](https://torahapp.org/share/book/II%20Samuel/r/15:6)
 
 
-וַיַּ֨עַשׂ אַבְשָׁל֜וֹם כַּדָּבָ֤ר הַזֶּה֙ לְכׇל־יִשְׂרָאֵ֔ל אֲשֶׁר־יָבֹ֥אוּ לַמִּשְׁפָּ֖ט אֶל־הַמֶּ֑לֶךְ וַיְגַנֵּב֙ אַבְשָׁל֔וֹם אֶת־לֵ֖ב אַנְשֵׁ֥י יִשְׂרָאֵֽל׃{פ}
+וַיַּ֨עַשׂ אַבְשָׁל֜וֹם כַּדָּבָ֤ר הַזֶּה֙ לְכׇל־יִשְׂרָאֵ֔ל אֲשֶׁר־יָבֹ֥אוּ לַמִּשְׁפָּ֖ט אֶל־הַמֶּ֑לֶךְ וַיְגַנֵּב֙ אַבְשָׁל֔וֹם אֶת־לֵ֖ב אַנְשֵׁ֥י יִשְׂרָאֵֽל׃ {פ}
 
 
 Avsholom did this to all of Yisroel coming for judgment to the king. [In this way] Avsholom stole the hearts of [misled] the people of Yisroel.
@@ -4195,7 +4195,7 @@ For your servant made a vow while I was staying in Geshur in Arom saying, 'If Go
 [https://torahapp.org/share/book/II%20Samuel/r/15:9](https://torahapp.org/share/book/II%20Samuel/r/15:9)
 
 
-וַיֹּֽאמֶר־ל֥וֹ הַמֶּ֖לֶךְ לֵ֣ךְ בְּשָׁל֑וֹם וַיָּ֖קׇם וַיֵּ֥לֶךְ חֶבְרֽוֹנָה׃{פ}
+וַיֹּֽאמֶר־ל֥וֹ הַמֶּ֖לֶךְ לֵ֣ךְ בְּשָׁל֑וֹם וַיָּ֖קׇם וַיֵּ֥לֶךְ חֶבְרֽוֹנָה׃ {פ}
 
 
 The king said to him "Go in peace." He [Avsholom] got up and went to Chevron.
@@ -4294,7 +4294,7 @@ The king and all the people left by foot. They stopped far away.
 [https://torahapp.org/share/book/II%20Samuel/r/15:18](https://torahapp.org/share/book/II%20Samuel/r/15:18)
 
 
-וְכׇל־עֲבָדָיו֙ עֹבְרִ֣ים עַל־יָד֔וֹ וְכׇל־הַכְּרֵתִ֖י וְכׇל־הַפְּלֵתִ֑י וְכׇֽל־הַגִּתִּ֞ים שֵׁשׁ־מֵא֣וֹת אִ֗ישׁ אֲשֶׁר־בָּ֤אוּ בְרַגְלוֹ֙ מִגַּ֔ת עֹבְרִ֖ים עַל־פְּנֵ֥י הַמֶּֽלֶךְ׃{ס}
+וְכׇל־עֲבָדָיו֙ עֹבְרִ֣ים עַל־יָד֔וֹ וְכׇל־הַכְּרֵתִ֖י וְכׇל־הַפְּלֵתִ֑י וְכׇֽל־הַגִּתִּ֞ים שֵׁשׁ־מֵא֣וֹת אִ֗ישׁ אֲשֶׁר־בָּ֤אוּ בְרַגְלוֹ֙ מִגַּ֔ת עֹבְרִ֖ים עַל־פְּנֵ֥י הַמֶּֽלֶךְ׃ {ס}
 
 
 All his servants were passing by him, all the archers, all the throwers and all the Gitites. Six hundred men that came by foot from Gat, all passing by the face of the king.
@@ -4316,7 +4316,7 @@ The king said to Itai the Gitite, "Why are you going with us? Return and stay wi
 [https://torahapp.org/share/book/II%20Samuel/r/15:20](https://torahapp.org/share/book/II%20Samuel/r/15:20)
 
 
-תְּמ֣וֹל**׀** בּוֹאֶ֗ךָ וְהַיּ֞וֹם (אנועך) [אֲנִֽיעֲךָ֤] עִמָּ֙נוּ֙ לָלֶ֔כֶת וַאֲנִ֣י הוֹלֵ֔ךְ עַ֥ל אֲשֶׁר־אֲנִ֖י הוֹלֵ֑ךְ שׁ֣וּב וְהָשֵׁ֧ב אֶת־אַחֶ֛יךָ עִמָּ֖ךְ חֶ֥סֶד וֶאֱמֶֽת׃
+תְּמ֣וֹל **׀** בּוֹאֶ֗ךָ וְהַיּ֞וֹם (אנועך) [אֲנִֽיעֲךָ֤] עִמָּ֙נוּ֙ לָלֶ֔כֶת וַאֲנִ֣י הוֹלֵ֔ךְ עַ֥ל אֲשֶׁר־אֲנִ֖י הוֹלֵ֑ךְ שׁ֣וּב וְהָשֵׁ֧ב אֶת־אַחֶ֛יךָ עִמָּ֖ךְ חֶ֥סֶד וֶאֱמֶֽת׃
 
 
 You [just] came yesterday and should I today cause you to move out with us. I am going to where [circumstances have] me go. Return and take back your brethren with you. I will consider it kindness and truth."
@@ -4327,7 +4327,7 @@ You [just] came yesterday and should I today cause you to move out with us. I am
 [https://torahapp.org/share/book/II%20Samuel/r/15:21](https://torahapp.org/share/book/II%20Samuel/r/15:21)
 
 
-וַיַּ֧עַן אִתַּ֛י אֶת־הַמֶּ֖לֶךְ וַיֹּאמַ֑ר חַי־יְהֹוָ֗ה וְחֵי֙ אֲדֹנִ֣י הַמֶּ֔לֶךְ כִּ֠י (אם) בִּמְק֞וֹם אֲשֶׁ֥ר יִהְיֶה־שָּׁ֣ם**׀** אֲדֹנִ֣י הַמֶּ֗לֶךְ אִם־לְמָ֙וֶת֙ אִם־לְחַיִּ֔ים כִּי־שָׁ֖ם יִהְיֶ֥ה עַבְדֶּֽךָ׃
+וַיַּ֧עַן אִתַּ֛י אֶת־הַמֶּ֖לֶךְ וַיֹּאמַ֑ר חַי־יְהֹוָ֗ה וְחֵי֙ אֲדֹנִ֣י הַמֶּ֔לֶךְ כִּ֠י (אם) בִּמְק֞וֹם אֲשֶׁ֥ר יִהְיֶה־שָּׁ֣ם **׀** אֲדֹנִ֣י הַמֶּ֗לֶךְ אִם־לְמָ֙וֶת֙ אִם־לְחַיִּ֔ים כִּי־שָׁ֖ם יִהְיֶ֥ה עַבְדֶּֽךָ׃
 
 
 Itai replied to the king and said, "As Adonoy lives and as my master the king lives, only in the place where my master the king will be whether for death or for life [that is] where your servant will be."
@@ -4360,7 +4360,7 @@ All the [people of] the land were crying with a loud voice as all the people wer
 [https://torahapp.org/share/book/II%20Samuel/r/15:24](https://torahapp.org/share/book/II%20Samuel/r/15:24)
 
 
-וְהִנֵּ֨ה גַם־צָד֜וֹק וְכׇֽל־הַלְוִיִּ֣ם אִתּ֗וֹ נֹֽשְׂאִים֙ אֶת־אֲרוֹן֙ בְּרִ֣ית הָאֱלֹהִ֔ים וַיַּצִּ֙קוּ֙ אֶת־אֲר֣וֹן הָאֱלֹהִ֔ים וַיַּ֖עַל אֶבְיָתָ֑ר עַד־תֹּ֥ם כׇּל־הָעָ֖ם לַעֲב֥וֹר מִן־הָעִֽיר׃{ס}
+וְהִנֵּ֨ה גַם־צָד֜וֹק וְכׇֽל־הַלְוִיִּ֣ם אִתּ֗וֹ נֹֽשְׂאִים֙ אֶת־אֲרוֹן֙ בְּרִ֣ית הָאֱלֹהִ֔ים וַיַּצִּ֙קוּ֙ אֶת־אֲר֣וֹן הָאֱלֹהִ֔ים וַיַּ֖עַל אֶבְיָתָ֑ר עַד־תֹּ֥ם כׇּל־הָעָ֖ם לַעֲב֥וֹר מִן־הָעִֽיר׃ {ס}
 
 
 And also Tzodok and all the Levites with him who were carrying the Ark of the convenant of God. They set down the Ark of Elokim and Evyosor went off [to the side] until all the people finished passing out of the city.
@@ -4382,7 +4382,7 @@ The king said to Tzodok, "Return the Ark of God to the city. If I find favor in 
 [https://torahapp.org/share/book/II%20Samuel/r/15:26](https://torahapp.org/share/book/II%20Samuel/r/15:26)
 
 
-וְאִם֙ כֹּ֣ה יֹאמַ֔ר לֹ֥א חָפַ֖צְתִּי בָּ֑ךְ הִנְנִ֕י יַעֲשֶׂה־לִּ֕י כַּאֲשֶׁ֖ר ט֥וֹב בְּעֵינָֽיו׃{ס}
+וְאִם֙ כֹּ֣ה יֹאמַ֔ר לֹ֥א חָפַ֖צְתִּי בָּ֑ךְ הִנְנִ֕י יַעֲשֶׂה־לִּ֕י כַּאֲשֶׁ֖ר ט֥וֹב בְּעֵינָֽיו׃ {ס}
 
 
 And if he says as follows, 'I do not want you.' Here I am, do unto me whatever is favorable in Your Eyes."
@@ -4426,7 +4426,7 @@ Tzodok and Evyosor returned the Ark of Elokim to Yerusholoyim and they stayed th
 [https://torahapp.org/share/book/II%20Samuel/r/15:30](https://torahapp.org/share/book/II%20Samuel/r/15:30)
 
 
-וְדָוִ֡ד עֹלֶה֩ בְמַעֲלֵ֨ה הַזֵּיתִ֜ים עֹלֶ֣ה**׀** וּבוֹכֶ֗ה וְרֹ֥אשׁ לוֹ֙ חָפ֔וּי וְה֖וּא הֹלֵ֣ךְ יָחֵ֑ף וְכׇל־הָעָ֣ם אֲשֶׁר־אִתּ֗וֹ חָפוּ֙ אִ֣ישׁ רֹאשׁ֔וֹ וְעָל֥וּ עָלֹ֖ה וּבָכֹֽה׃
+וְדָוִ֡ד עֹלֶה֩ בְמַעֲלֵ֨ה הַזֵּיתִ֜ים עֹלֶ֣ה **׀** וּבוֹכֶ֗ה וְרֹ֥אשׁ לוֹ֙ חָפ֔וּי וְה֖וּא הֹלֵ֣ךְ יָחֵ֑ף וְכׇל־הָעָ֣ם אֲשֶׁר־אִתּ֗וֹ חָפוּ֙ אִ֣ישׁ רֹאשׁ֔וֹ וְעָל֥וּ עָלֹ֖ה וּבָכֹֽה׃
 
 
 Dovid went upon the heights of Mount of Olives, crying as he went up. His head was covered and he went barefoot. All the people that were with him, each man covered his head and they went up crying as they went up.
@@ -4503,7 +4503,7 @@ Their two sons are there with them, Achimaatz for Tzodok and Yohonoson for Evyos
 [https://torahapp.org/share/book/II%20Samuel/r/15:37](https://torahapp.org/share/book/II%20Samuel/r/15:37)
 
 
-וַיָּבֹ֥א חוּשַׁ֛י רֵעֶ֥ה דָוִ֖ד הָעִ֑יר וְאַ֨בְשָׁל֔וֹם יָב֖וֹא יְרֽוּשָׁלָֽ͏ִם׃{ס}
+וַיָּבֹ֥א חוּשַׁ֛י רֵעֶ֥ה דָוִ֖ד הָעִ֑יר וְאַ֨בְשָׁל֔וֹם יָב֖וֹא יְרֽוּשָׁלָֽ͏ִם׃ {ס}
 
 
 Chashai, Dovid's friend came to the city and Avsholom was going to come to Yerosholoyim.
@@ -4594,7 +4594,7 @@ This is what Shimi said in his cursing, "Begone, begone, man of blood and debase
 [https://torahapp.org/share/book/II%20Samuel/r/16:8](https://torahapp.org/share/book/II%20Samuel/r/16:8)
 
 
-הֵשִׁיב֩ עָלֶ֨יךָ יְהֹוָ֜ה כֹּ֣ל**׀** דְּמֵ֣י בֵית־שָׁא֗וּל אֲשֶׁ֤ר מָלַ֙כְתָּ֙ תַּחְתָּ֔ו וַיִּתֵּ֤ן יְהֹוָה֙ אֶת־הַמְּלוּכָ֔ה בְּיַ֖ד אַבְשָׁל֣וֹם בְּנֶ֑ךָ וְהִנְּךָ֙ בְּרָ֣עָתֶ֔ךָ כִּ֛י אִ֥ישׁ דָּמִ֖ים אָֽתָּה׃
+הֵשִׁיב֩ עָלֶ֨יךָ יְהֹוָ֜ה כֹּ֣ל **׀** דְּמֵ֣י בֵית־שָׁא֗וּל אֲשֶׁ֤ר מָלַ֙כְתָּ֙ תַּחְתָּ֔ו וַיִּתֵּ֤ן יְהֹוָה֙ אֶת־הַמְּלוּכָ֔ה בְּיַ֖ד אַבְשָׁל֣וֹם בְּנֶ֑ךָ וְהִנְּךָ֙ בְּרָ֣עָתֶ֔ךָ כִּ֛י אִ֥ישׁ דָּמִ֖ים אָֽתָּה׃
 
 
 Adonoy has repayed you for all the blood of the House of Shaul that you have replaced as king. Adonoy has delivered the monarchy into the hand of your son Avsholom. Here you are in a bad way because you are a man of blood."
@@ -4605,7 +4605,7 @@ Adonoy has repayed you for all the blood of the House of Shaul that you have rep
 [https://torahapp.org/share/book/II%20Samuel/r/16:9](https://torahapp.org/share/book/II%20Samuel/r/16:9)
 
 
-וַיֹּ֨אמֶר אֲבִישַׁ֤י בֶּן־צְרוּיָה֙ אֶל־הַמֶּ֔לֶךְ לָ֣מָּה יְקַלֵּ֞ל הַכֶּ֤לֶב הַמֵּת֙ הַזֶּ֔ה אֶת־אֲדֹנִ֖י הַמֶּ֑לֶךְ אֶעְבְּרָה־נָּ֖א וְאָסִ֥ירָה אֶת־רֹאשֽׁוֹ׃{ס}
+וַיֹּ֨אמֶר אֲבִישַׁ֤י בֶּן־צְרוּיָה֙ אֶל־הַמֶּ֔לֶךְ לָ֣מָּה יְקַלֵּ֞ל הַכֶּ֤לֶב הַמֵּת֙ הַזֶּ֔ה אֶת־אֲדֹנִ֖י הַמֶּ֑לֶךְ אֶעְבְּרָה־נָּ֖א וְאָסִ֥ירָה אֶת־רֹאשֽׁוֹ׃ {ס}
 
 
 Avishai, the son of Tsruyoh said to the king, "Why is this dead dog cursing my master, the king? I will go over there and take off his head.
@@ -4616,7 +4616,7 @@ Avishai, the son of Tsruyoh said to the king, "Why is this dead dog cursing my m
 [https://torahapp.org/share/book/II%20Samuel/r/16:10](https://torahapp.org/share/book/II%20Samuel/r/16:10)
 
 
-וַיֹּ֣אמֶר הַמֶּ֔לֶךְ מַה־לִּ֥י וְלָכֶ֖ם בְּנֵ֣י צְרֻיָ֑ה (כי) [כֹּ֣ה] יְקַלֵּ֗ל (וכי) [כִּ֤י] יְהֹוָה֙ אָ֤מַר לוֹ֙ קַלֵּ֣ל אֶת־דָּוִ֔ד וּמִ֣י יֹאמַ֔ר מַדּ֖וּעַ עָשִׂ֥יתָה כֵּֽן׃{ס}
+וַיֹּ֣אמֶר הַמֶּ֔לֶךְ מַה־לִּ֥י וְלָכֶ֖ם בְּנֵ֣י צְרֻיָ֑ה (כי) [כֹּ֣ה] יְקַלֵּ֗ל (וכי) [כִּ֤י] יְהֹוָה֙ אָ֤מַר לוֹ֙ קַלֵּ֣ל אֶת־דָּוִ֔ד וּמִ֣י יֹאמַ֔ר מַדּ֖וּעַ עָשִׂ֥יתָה כֵּֽן׃ {ס}
 
 
 The king said [in reply], "What is between me and you sons of Tsruyoh? He should curse [me] like this because Adonoy told him 'Curse Dovid.' Who can say, 'Why have you done this?'."
@@ -4649,7 +4649,7 @@ Maybe, Adonoy will see [the tears] in my eyes, and Adonoy will bring good to me 
 [https://torahapp.org/share/book/II%20Samuel/r/16:13](https://torahapp.org/share/book/II%20Samuel/r/16:13)
 
 
-וַיֵּ֧לֶךְ דָּוִ֛ד וַאֲנָשָׁ֖יו בַּדָּ֑רֶךְ{ס}וְשִׁמְעִ֡י הֹלֵךְ֩ בְּצֵ֨לַע הָהָ֜ר לְעֻמָּת֗וֹ הָלוֹךְ֙ וַיְקַלֵּ֔ל וַיְסַקֵּ֤ל בָּאֲבָנִים֙ לְעֻמָּת֔וֹ וְעִפַּ֖ר בֶּעָפָֽר׃{פ}
+וַיֵּ֧לֶךְ דָּוִ֛ד וַאֲנָשָׁ֖יו בַּדָּ֑רֶךְ {ס} וְשִׁמְעִ֡י הֹלֵךְ֩ בְּצֵ֨לַע הָהָ֜ר לְעֻמָּת֗וֹ הָלוֹךְ֙ וַיְקַלֵּ֔ל וַיְסַקֵּ֤ל בָּאֲבָנִים֙ לְעֻמָּת֔וֹ וְעִפַּ֖ר בֶּעָפָֽר׃ {פ}
 
 
 Dovid and his men went on the path and Shimi went along the side of the mountain opposite him cursing as he went and throwing stones at him and throwing dirt.
@@ -4715,7 +4715,7 @@ Chushai said to Avsholom, No, because to whom God has chosen along with this peo
 [https://torahapp.org/share/book/II%20Samuel/r/16:19](https://torahapp.org/share/book/II%20Samuel/r/16:19)
 
 
-וְהַשֵּׁנִ֗ית לְמִי֙ אֲנִ֣י אֶעֱבֹ֔ד הֲל֖וֹא לִפְנֵ֣י בְנ֑וֹ כַּאֲשֶׁ֤ר עָבַ֙דְתִּי֙ לִפְנֵ֣י אָבִ֔יךָ כֵּ֖ן אֶהְיֶ֥ה לְפָנֶֽיךָ׃{פ}
+וְהַשֵּׁנִ֗ית לְמִי֙ אֲנִ֣י אֶעֱבֹ֔ד הֲל֖וֹא לִפְנֵ֣י בְנ֑וֹ כַּאֲשֶׁ֤ר עָבַ֙דְתִּי֙ לִפְנֵ֣י אָבִ֔יךָ כֵּ֖ן אֶהְיֶ֥ה לְפָנֶֽיךָ׃ {פ}
 
 
 Secondly, whom am I serving? Is it not before his [own] son? As I have served before your father so too I will be before you."
@@ -4759,7 +4759,7 @@ They pitched a tent on the roof for Avsholom and Avsholom laid with his father's
 [https://torahapp.org/share/book/II%20Samuel/r/16:23](https://torahapp.org/share/book/II%20Samuel/r/16:23)
 
 
-וַעֲצַ֣ת אֲחִיתֹ֗פֶל אֲשֶׁ֤ר יָעַץ֙ בַּיָּמִ֣ים הָהֵ֔ם כַּאֲשֶׁ֥ר יִשְׁאַל־[אִ֖ישׁ] בִּדְבַ֣ר הָאֱלֹהִ֑ים כֵּ֚ן כׇּל־עֲצַ֣ת אֲחִיתֹ֔פֶל גַּם־לְדָוִ֖ד גַּ֥ם לְאַבְשָׁלֹֽם׃{ס}
+וַעֲצַ֣ת אֲחִיתֹ֗פֶל אֲשֶׁ֤ר יָעַץ֙ בַּיָּמִ֣ים הָהֵ֔ם כַּאֲשֶׁ֥ר יִשְׁאַל־[אִ֖ישׁ] בִּדְבַ֣ר הָאֱלֹהִ֑ים כֵּ֚ן כׇּל־עֲצַ֣ת אֲחִיתֹ֔פֶל גַּם־לְדָוִ֖ד גַּ֥ם לְאַבְשָׁלֹֽם׃ {ס}
 
 
 The counsel of Achitophel that he counselled in those days [was as trustworthy] as inquiring of the word of God. So was the advice of Achitophel, both for Dovid and [later] for Avsholom.
@@ -4806,7 +4806,7 @@ I will return all the people to you. When they all return [to you] [except] the 
 [https://torahapp.org/share/book/II%20Samuel/r/17:4](https://torahapp.org/share/book/II%20Samuel/r/17:4)
 
 
-וַיִּישַׁ֥ר הַדָּבָ֖ר בְּעֵינֵ֣י אַבְשָׁלֹ֑ם וּבְעֵינֵ֖י כׇּל־זִקְנֵ֥י יִשְׂרָאֵֽל׃{ס}
+וַיִּישַׁ֥ר הַדָּבָ֖ר בְּעֵינֵ֣י אַבְשָׁלֹ֑ם וּבְעֵינֵ֖י כׇּל־זִקְנֵ֥י יִשְׂרָאֵֽל׃ {ס}
 
 
 The idea was favorable in Avsholom's eyes and in the eyes of all of the elders of Yisroel.
@@ -4828,7 +4828,7 @@ Avsholom said, "Call Chushai the Arkite also and let us hear what he has to say.
 [https://torahapp.org/share/book/II%20Samuel/r/17:6](https://torahapp.org/share/book/II%20Samuel/r/17:6)
 
 
-וַיָּבֹ֣א חוּשַׁי֮ אֶל־אַבְשָׁלוֹם֒ וַיֹּ֩אמֶר֩ אַבְשָׁל֨וֹם אֵלָ֜יו לֵאמֹ֗ר כַּדָּבָ֤ר הַזֶּה֙ דִּבֶּ֣ר אֲחִיתֹ֔פֶל הֲנַעֲשֶׂ֖ה אֶת־דְּבָר֑וֹ אִם־אַ֖יִן אַתָּ֥ה דַבֵּֽר׃{ס}
+וַיָּבֹ֣א חוּשַׁי֮ אֶל־אַבְשָׁלוֹם֒ וַיֹּ֩אמֶר֩ אַבְשָׁל֨וֹם אֵלָ֜יו לֵאמֹ֗ר כַּדָּבָ֤ר הַזֶּה֙ דִּבֶּ֣ר אֲחִיתֹ֔פֶל הֲנַעֲשֶׂ֖ה אֶת־דְּבָר֑וֹ אִם־אַ֖יִן אַתָּ֥ה דַבֵּֽר׃ {ס}
 
 
 Chushai came to Avsholom and Avsholom said to him, saying, "Achitophel said such and such, should we do as he said or not? you tell [us]."
@@ -4905,7 +4905,7 @@ We will reach him in one of the places where he will be found and we will encamp
 [https://torahapp.org/share/book/II%20Samuel/r/17:13](https://torahapp.org/share/book/II%20Samuel/r/17:13)
 
 
-וְאִם־אֶל־עִיר֙ יֵאָסֵ֔ף וְהִשִּׂ֧יאוּ כׇֽל־יִשְׂרָאֵ֛ל אֶל־הָעִ֥יר הַהִ֖יא חֲבָלִ֑ים וְסָחַ֤בְנוּ אֹתוֹ֙ עַד־הַנַּ֔חַל עַ֛ד אֲשֶֽׁר־לֹֽא־נִמְצָ֥א שָׁ֖ם גַּם־צְרֽוֹר׃{פ}
+וְאִם־אֶל־עִיר֙ יֵאָסֵ֔ף וְהִשִּׂ֧יאוּ כׇֽל־יִשְׂרָאֵ֛ל אֶל־הָעִ֥יר הַהִ֖יא חֲבָלִ֑ים וְסָחַ֤בְנוּ אֹתוֹ֙ עַד־הַנַּ֔חַל עַ֛ד אֲשֶֽׁר־לֹֽא־נִמְצָ֥א שָׁ֖ם גַּם־צְרֽוֹר׃ {פ}
 
 
 And if they gather into a city [then] all of Yisroel should go up to that city in groups. We will drag [the city wall] into the valley [below] until not even a pebble will be found there.
@@ -4916,7 +4916,7 @@ And if they gather into a city [then] all of Yisroel should go up to that city i
 [https://torahapp.org/share/book/II%20Samuel/r/17:14](https://torahapp.org/share/book/II%20Samuel/r/17:14)
 
 
-וַיֹּ֤אמֶר אַבְשָׁלוֹם֙ וְכׇל־אִ֣ישׁ יִשְׂרָאֵ֔ל טוֹבָ֗ה עֲצַת֙ חוּשַׁ֣י הָאַרְכִּ֔י מֵעֲצַ֖ת אֲחִיתֹ֑פֶל{ס}וַיהֹוָ֣ה צִוָּ֗ה לְהָפֵ֞ר אֶת־עֲצַ֤ת אֲחִיתֹ֙פֶל֙ הַטּוֹבָ֔ה לְבַעֲב֗וּר הָבִ֧יא יְהֹוָ֛ה אֶל־אַבְשָׁל֖וֹם אֶת־הָרָעָֽה׃{ס}
+וַיֹּ֤אמֶר אַבְשָׁלוֹם֙ וְכׇל־אִ֣ישׁ יִשְׂרָאֵ֔ל טוֹבָ֗ה עֲצַת֙ חוּשַׁ֣י הָאַרְכִּ֔י מֵעֲצַ֖ת אֲחִיתֹ֑פֶל {ס} וַיהֹוָ֣ה צִוָּ֗ה לְהָפֵ֞ר אֶת־עֲצַ֤ת אֲחִיתֹ֙פֶל֙ הַטּוֹבָ֔ה לְבַעֲב֗וּר הָבִ֧יא יְהֹוָ֛ה אֶל־אַבְשָׁל֖וֹם אֶת־הָרָעָֽה׃ {ס}
 
 
 Avsholom and all the men of Yisroel said, "Chushai the Arkite's advice is better then Achitophel's advice." Adonoy commanded to annul the good advice of Achitophel in order for Adonoy to bring evil upon Avsholom.
@@ -4960,7 +4960,7 @@ Yahonoson and Achima'atz were standing by the launderers' fountain, and the hand
 [https://torahapp.org/share/book/II%20Samuel/r/17:18](https://torahapp.org/share/book/II%20Samuel/r/17:18)
 
 
-וַיַּ֤רְא אֹתָם֙ נַ֔עַר וַיַּגֵּ֖ד לְאַבְשָׁלֹ֑ם וַיֵּלְכוּ֩ שְׁנֵיהֶ֨ם מְהֵרָ֜ה וַיָּבֹ֣אוּ**׀** אֶל־בֵּֽית־אִ֣ישׁ בְּבַחוּרִ֗ים וְל֥וֹ בְאֵ֛ר בַּחֲצֵר֖וֹ וַיֵּ֥רְדוּ שָֽׁם׃
+וַיַּ֤רְא אֹתָם֙ נַ֔עַר וַיַּגֵּ֖ד לְאַבְשָׁלֹ֑ם וַיֵּלְכוּ֩ שְׁנֵיהֶ֨ם מְהֵרָ֜ה וַיָּבֹ֣אוּ **׀** אֶל־בֵּֽית־אִ֣ישׁ בְּבַחוּרִ֗ים וְל֥וֹ בְאֵ֛ר בַּחֲצֵר֖וֹ וַיֵּ֥רְדוּ שָֽׁם׃
 
 
 A young man saw them and told Avsholom. They went quickly and came to a man's house in Bachurim and he had a well in his courtyard and they descended into it.
@@ -4982,7 +4982,7 @@ The woman took [a curtain] and spread the curtain over the face of the well and 
 [https://torahapp.org/share/book/II%20Samuel/r/17:20](https://torahapp.org/share/book/II%20Samuel/r/17:20)
 
 
-וַיָּבֹ֣אוּ עַבְדֵי֩ אַבְשָׁל֨וֹם אֶֽל־הָאִשָּׁ֜ה הַבַּ֗יְתָה וַיֹּֽאמְרוּ֙ אַיֵּ֗ה אֲחִימַ֙עַץ֙ וִיה֣וֹנָתָ֔ן וַתֹּ֤אמֶר לָהֶם֙ הָאִשָּׁ֔ה עָבְר֖וּ מִיכַ֣ל הַמָּ֑יִם וַיְבַקְשׁוּ֙ וְלֹ֣א מָצָ֔אוּ וַיָּשֻׁ֖בוּ יְרוּשָׁלָֽ͏ִם׃{ס}
+וַיָּבֹ֣אוּ עַבְדֵי֩ אַבְשָׁל֨וֹם אֶֽל־הָאִשָּׁ֜ה הַבַּ֗יְתָה וַיֹּֽאמְרוּ֙ אַיֵּ֗ה אֲחִימַ֙עַץ֙ וִיה֣וֹנָתָ֔ן וַתֹּ֤אמֶר לָהֶם֙ הָאִשָּׁ֔ה עָבְר֖וּ מִיכַ֣ל הַמָּ֑יִם וַיְבַקְשׁוּ֙ וְלֹ֣א מָצָ֔אוּ וַיָּשֻׁ֖בוּ יְרוּשָׁלָֽ͏ִם׃ {ס}
 
 
 Avsholom's servants came to the woman's house and said, "Where are Achima'atz and Yehonoson?" The woman said [in reply], "They crossed over the stream of water." They searched [but] did not find [them] and returned to Yerusholoyim.
@@ -4993,7 +4993,7 @@ Avsholom's servants came to the woman's house and said, "Where are Achima'atz an
 [https://torahapp.org/share/book/II%20Samuel/r/17:21](https://torahapp.org/share/book/II%20Samuel/r/17:21)
 
 
-וַיְהִ֣י**׀** אַחֲרֵ֣י לֶכְתָּ֗ם וַֽיַּעֲלוּ֙ מֵֽהַבְּאֵ֔ר וַיֵּ֣לְכ֔וּ וַיַּגִּ֖דוּ לַמֶּ֣לֶךְ דָּוִ֑ד וַיֹּאמְר֣וּ אֶל־דָּוִ֗ד ק֣וּמוּ וְעִבְר֤וּ מְהֵרָה֙ אֶת־הַמַּ֔יִם כִּי־כָ֛כָה יָעַ֥ץ עֲלֵיכֶ֖ם אֲחִיתֹֽפֶל׃
+וַיְהִ֣י **׀** אַחֲרֵ֣י לֶכְתָּ֗ם וַֽיַּעֲלוּ֙ מֵֽהַבְּאֵ֔ר וַיֵּ֣לְכ֔וּ וַיַּגִּ֖דוּ לַמֶּ֣לֶךְ דָּוִ֑ד וַיֹּאמְר֣וּ אֶל־דָּוִ֗ד ק֣וּמוּ וְעִבְר֤וּ מְהֵרָה֙ אֶת־הַמַּ֔יִם כִּי־כָ֛כָה יָעַ֥ץ עֲלֵיכֶ֖ם אֲחִיתֹֽפֶל׃
 
 
 After they [Avsholom's servants] left they climbed up from the well and went and told King Dovid. They said to Dovid, "Rise and quickly cross over the water for such has Achitophfelophel advised against you."
@@ -5015,7 +5015,7 @@ Dovid rose together with all the people with him and they crossed over the Yarde
 [https://torahapp.org/share/book/II%20Samuel/r/17:23](https://torahapp.org/share/book/II%20Samuel/r/17:23)
 
 
-וַאֲחִיתֹ֣פֶל רָאָ֗ה כִּ֣י לֹ֣א נֶעֶשְׂתָה֮ עֲצָתוֹ֒ וַיַּחֲבֹ֣שׁ אֶֽת־הַחֲמ֗וֹר וַיָּ֜קׇם וַיֵּ֤לֶךְ אֶל־בֵּיתוֹ֙ אֶל־עִיר֔וֹ וַיְצַ֥ו אֶל־בֵּית֖וֹ וַיֵּחָנַ֑ק וַיָּ֕מׇת וַיִּקָּבֵ֖ר בְּקֶ֥בֶר אָבִֽיו׃{ס}
+וַאֲחִיתֹ֣פֶל רָאָ֗ה כִּ֣י לֹ֣א נֶעֶשְׂתָה֮ עֲצָתוֹ֒ וַיַּחֲבֹ֣שׁ אֶֽת־הַחֲמ֗וֹר וַיָּ֜קׇם וַיֵּ֤לֶךְ אֶל־בֵּיתוֹ֙ אֶל־עִיר֔וֹ וַיְצַ֥ו אֶל־בֵּית֖וֹ וַיֵּחָנַ֑ק וַיָּ֕מׇת וַיִּקָּבֵ֖ר בְּקֶ֥בֶר אָבִֽיו׃ {ס}
 
 
 Achitophel saw that his advice was not put into action. He saddled his donkey, got up and went to his house [in] his city. He gave [his last] instructions to his family. He [then] strangled himself and died. He was buried in his father's grave.
@@ -5048,7 +5048,7 @@ Avsholom put Amosoh [at the head] of the army in place of Yoav. Amosoh was the s
 [https://torahapp.org/share/book/II%20Samuel/r/17:26](https://torahapp.org/share/book/II%20Samuel/r/17:26)
 
 
-וַיִּ֤חַן יִשְׂרָאֵל֙ וְאַבְשָׁלֹ֔ם אֶ֖רֶץ הַגִּלְעָֽד׃{ס}
+וַיִּ֤חַן יִשְׂרָאֵל֙ וְאַבְשָׁלֹ֔ם אֶ֖רֶץ הַגִּלְעָֽד׃ {ס}
 
 
 [The men of] Yisroel and Avsholom encamped in the land of Gilod.
@@ -5081,7 +5081,7 @@ When Dovid came to Machanoyim, [he met] Shovi, the son of Nochosh from Rabbahs o
 [https://torahapp.org/share/book/II%20Samuel/r/17:29](https://torahapp.org/share/book/II%20Samuel/r/17:29)
 
 
-וּדְבַ֣שׁ וְחֶמְאָ֗ה וְצֹאן֙ וּשְׁפ֣וֹת בָּקָ֔ר הִגִּ֧ישׁוּ לְדָוִ֛ד וְלָעָ֥ם אֲשֶׁר־אִתּ֖וֹ לֶאֱכ֑וֹל כִּ֣י אָמְר֔וּ הָעָ֗ם רָעֵ֛ב וְעָיֵ֥ף וְצָמֵ֖א בַּמִּדְבָּֽר׃{ס}
+וּדְבַ֣שׁ וְחֶמְאָ֗ה וְצֹאן֙ וּשְׁפ֣וֹת בָּקָ֔ר הִגִּ֧ישׁוּ לְדָוִ֛ד וְלָעָ֥ם אֲשֶׁר־אִתּ֖וֹ לֶאֱכ֑וֹל כִּ֣י אָמְר֔וּ הָעָ֗ם רָעֵ֛ב וְעָיֵ֥ף וְצָמֵ֖א בַּמִּדְבָּֽר׃ {ס}
 
 
 honey, butter, sheep and cow's cheese they brought to Dovid and to the people with him to eat because they said, "The people are hungry, tired and thirsty in the desert."
@@ -5106,7 +5106,7 @@ Dovid numbered the people that were with him and appointed over them officers [t
 [https://torahapp.org/share/book/II%20Samuel/r/18:2](https://torahapp.org/share/book/II%20Samuel/r/18:2)
 
 
-וַיְשַׁלַּ֨ח דָּוִ֜ד אֶת־הָעָ֗ם הַשְּׁלִשִׁ֤ית בְּיַד־יוֹאָב֙ וְ֠הַשְּׁלִשִׁ֠ית בְּיַ֨ד אֲבִישַׁ֤י בֶּן־צְרוּיָה֙ אֲחִ֣י יוֹאָ֔ב וְהַ֨שְּׁלִשִׁ֔ת בְּיַ֖ד אִתַּ֣י הַגִּתִּ֑י{ס}וַיֹּ֤אמֶר הַמֶּ֙לֶךְ֙ אֶל־הָעָ֔ם יָצֹ֥א אֵצֵ֛א גַּם־אֲנִ֖י עִמָּכֶֽם׃
+וַיְשַׁלַּ֨ח דָּוִ֜ד אֶת־הָעָ֗ם הַשְּׁלִשִׁ֤ית בְּיַד־יוֹאָב֙ וְ֠הַשְּׁלִשִׁ֠ית בְּיַ֨ד אֲבִישַׁ֤י בֶּן־צְרוּיָה֙ אֲחִ֣י יוֹאָ֔ב וְהַ֨שְּׁלִשִׁ֔ת בְּיַ֖ד אִתַּ֣י הַגִּתִּ֑י {ס} וַיֹּ֤אמֶר הַמֶּ֙לֶךְ֙ אֶל־הָעָ֔ם יָצֹ֥א אֵצֵ֛א גַּם־אֲנִ֖י עִמָּכֶֽם׃
 
 
 Dovid sent the people forth, a third under the hand of Yoav, a third under the hand of Avishai, the son of Tsruyoh, Yoav's brother and a third by the hand of Itai, the Gitite. The king said to the people, "I will also go out with you."
@@ -5117,7 +5117,7 @@ Dovid sent the people forth, a third under the hand of Yoav, a third under the h
 [https://torahapp.org/share/book/II%20Samuel/r/18:3](https://torahapp.org/share/book/II%20Samuel/r/18:3)
 
 
-וַיֹּ֨אמֶר הָעָ֜ם לֹ֣א תֵצֵ֗א כִּי֩ אִם־נֹ֨ס נָנ֜וּס לֹֽא־יָשִׂ֧ימוּ אֵלֵ֣ינוּ לֵ֗ב וְאִם־יָמֻ֤תוּ חֶצְיֵ֙נוּ֙ לֹא־יָשִׂ֤ימוּ אֵלֵ֙ינוּ֙ לֵ֔ב כִּֽי־עַתָּ֥ה כָמֹ֖נוּ עֲשָׂרָ֣ה אֲלָפִ֑ים וְעַתָּ֣ה ט֔וֹב כִּֽי־תִֽהְיֶה־לָּ֥נוּ מֵעִ֖יר (לעזיר) [לַעְזֽוֹר]׃{ס}
+וַיֹּ֨אמֶר הָעָ֜ם לֹ֣א תֵצֵ֗א כִּי֩ אִם־נֹ֨ס נָנ֜וּס לֹֽא־יָשִׂ֧ימוּ אֵלֵ֣ינוּ לֵ֗ב וְאִם־יָמֻ֤תוּ חֶצְיֵ֙נוּ֙ לֹא־יָשִׂ֤ימוּ אֵלֵ֙ינוּ֙ לֵ֔ב כִּֽי־עַתָּ֥ה כָמֹ֖נוּ עֲשָׂרָ֣ה אֲלָפִ֑ים וְעַתָּ֣ה ט֔וֹב כִּֽי־תִֽהְיֶה־לָּ֥נוּ מֵעִ֖יר (לעזיר) [לַעְזֽוֹר]׃ {ס}
 
 
 The people said [in reply], "Do not go out [with us] because if we flee they will not pay us any attention and if they kill half of us they will not pay us any attention because now [you are worth] ten thousand of us. And now, it will be better if you help us from the city."
@@ -5282,7 +5282,7 @@ They took Avsholom, threw him into a big ditch in the forest, and piled up a gre
 [https://torahapp.org/share/book/II%20Samuel/r/18:18](https://torahapp.org/share/book/II%20Samuel/r/18:18)
 
 
-וְאַבְשָׁלֹ֣ם לָקַ֗ח וַיַּצֶּב־ל֤וֹ בְחַיָּו֙ אֶת־מַצֶּ֙בֶת֙ אֲשֶׁ֣ר בְּעֵֽמֶק־הַמֶּ֔לֶךְ כִּ֤י אָמַר֙ אֵֽין־לִ֣י בֵ֔ן בַּעֲב֖וּר הַזְכִּ֣יר שְׁמִ֑י וַיִּקְרָ֤א לַמַּצֶּ֙בֶת֙ עַל־שְׁמ֔וֹ וַיִּקָּ֤רֵא לָהּ֙ יַ֣ד אַבְשָׁל֔וֹם עַ֖ד הַיּ֥וֹם הַזֶּֽה׃{ס}
+וְאַבְשָׁלֹ֣ם לָקַ֗ח וַיַּצֶּב־ל֤וֹ בְחַיָּו֙ אֶת־מַצֶּ֙בֶת֙ אֲשֶׁ֣ר בְּעֵֽמֶק־הַמֶּ֔לֶךְ כִּ֤י אָמַר֙ אֵֽין־לִ֣י בֵ֔ן בַּעֲב֖וּר הַזְכִּ֣יר שְׁמִ֑י וַיִּקְרָ֤א לַמַּצֶּ֙בֶת֙ עַל־שְׁמ֔וֹ וַיִּקָּ֤רֵא לָהּ֙ יַ֣ד אַבְשָׁל֔וֹם עַ֖ד הַיּ֥וֹם הַזֶּֽה׃ {ס}
 
 
 Avsholom had taken and built for himself a monument during his lifetime, which is in the king's valley because he said, "I have no son, this will memorialize my name." He named the monument after himself calling it, "the place of Avsholom." [It remains] until today.
@@ -5392,7 +5392,7 @@ The lookout said, "I recognize the first man's running as being the runing of Ac
 [https://torahapp.org/share/book/II%20Samuel/r/18:28](https://torahapp.org/share/book/II%20Samuel/r/18:28)
 
 
-וַיִּקְרָ֣א אֲחִימַ֗עַץ וַיֹּ֤אמֶר אֶל־הַמֶּ֙לֶךְ֙ שָׁל֔וֹם וַיִּשְׁתַּ֧חוּ לַמֶּ֛לֶךְ לְאַפָּ֖יו אָ֑רְצָה{ס}וַיֹּ֗אמֶר בָּרוּךְ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ אֲשֶׁ֤ר סִגַּר֙ אֶת־הָ֣אֲנָשִׁ֔ים אֲשֶׁר־נָשְׂא֥וּ אֶת־יָדָ֖ם בַּאדֹנִ֥י הַמֶּֽלֶךְ׃{ס}
+וַיִּקְרָ֣א אֲחִימַ֗עַץ וַיֹּ֤אמֶר אֶל־הַמֶּ֙לֶךְ֙ שָׁל֔וֹם וַיִּשְׁתַּ֧חוּ לַמֶּ֛לֶךְ לְאַפָּ֖יו אָ֑רְצָה {ס} וַיֹּ֗אמֶר בָּרוּךְ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ אֲשֶׁ֤ר סִגַּר֙ אֶת־הָ֣אֲנָשִׁ֔ים אֲשֶׁר־נָשְׂא֥וּ אֶת־יָדָ֖ם בַּאדֹנִ֥י הַמֶּֽלֶךְ׃ {ס}
 
 
 Achima'atz called out and said to the king, "All is well." He bowed to king with his face to the ground, and said, "Blessed is Adonoy your God that has delivered [into Yoav's hands] those men who rebelled against my master, the king."
@@ -5425,7 +5425,7 @@ The king said, "Move over there and stand there." He moved over there and stood 
 [https://torahapp.org/share/book/II%20Samuel/r/18:31](https://torahapp.org/share/book/II%20Samuel/r/18:31)
 
 
-וְהִנֵּ֥ה הַכּוּשִׁ֖י בָּ֑א וַיֹּ֣אמֶר הַכּוּשִׁ֗י יִתְבַּשֵּׂר֙ אֲדֹנִ֣י הַמֶּ֔לֶךְ כִּֽי־שְׁפָטְךָ֤ יְהֹוָה֙ הַיּ֔וֹם מִיַּ֖ד כׇּל־הַקָּמִ֥ים עָלֶֽיךָ׃{ס}
+וְהִנֵּ֥ה הַכּוּשִׁ֖י בָּ֑א וַיֹּ֣אמֶר הַכּוּשִׁ֗י יִתְבַּשֵּׂר֙ אֲדֹנִ֣י הַמֶּ֔לֶךְ כִּֽי־שְׁפָטְךָ֤ יְהֹוָה֙ הַיּ֔וֹם מִיַּ֖ד כׇּל־הַקָּמִ֥ים עָלֶֽיךָ׃ {ס}
 
 
 The Kushite arrived and the Kushite said, "Let it be announced [to all], my master, the king that today God has punished all those who have risen up against you."
@@ -5436,7 +5436,7 @@ The Kushite arrived and the Kushite said, "Let it be announced [to all], my mast
 [https://torahapp.org/share/book/II%20Samuel/r/18:32](https://torahapp.org/share/book/II%20Samuel/r/18:32)
 
 
-וַיֹּ֤אמֶר הַמֶּ֙לֶךְ֙ אֶל־הַכּוּשִׁ֔י הֲשָׁל֥וֹם לַנַּ֖עַר לְאַבְשָׁל֑וֹם וַיֹּ֣אמֶר הַכּוּשִׁ֗י יִהְי֤וּ כַנַּ֙עַר֙ אֹֽיְבֵי֙ אֲדֹנִ֣י הַמֶּ֔לֶךְ וְכֹ֛ל אֲשֶׁר־קָ֥מוּ עָלֶ֖יךָ לְרָעָֽה׃{ס}
+וַיֹּ֤אמֶר הַמֶּ֙לֶךְ֙ אֶל־הַכּוּשִׁ֔י הֲשָׁל֥וֹם לַנַּ֖עַר לְאַבְשָׁל֑וֹם וַיֹּ֣אמֶר הַכּוּשִׁ֗י יִהְי֤וּ כַנַּ֙עַר֙ אֹֽיְבֵי֙ אֲדֹנִ֣י הַמֶּ֔לֶךְ וְכֹ֛ל אֲשֶׁר־קָ֥מוּ עָלֶ֖יךָ לְרָעָֽה׃ {ס}
 
 
 The king said to the Kushite, "Is it well with the young man, Avsholom?" The Kushite replied, "May they [die] as did the young man [those who] are enemies of my master, the king as should all those who have risen up against you."
@@ -5450,7 +5450,7 @@ The king said to the Kushite, "Is it well with the young man, Avsholom?" The Kus
 [https://torahapp.org/share/book/II%20Samuel/r/19:1](https://torahapp.org/share/book/II%20Samuel/r/19:1)
 
 
-וַיִּרְגַּ֣ז הַמֶּ֗לֶךְ וַיַּ֛עַל עַל־עֲלִיַּ֥ת הַשַּׁ֖עַר וַיֵּ֑בְךְּ וְכֹ֣ה**׀** אָמַ֣ר בְּלֶכְתּ֗וֹ בְּנִ֤י אַבְשָׁלוֹם֙ בְּנִ֣י בְנִ֣י אַבְשָׁל֔וֹם מִֽי־יִתֵּ֤ן מוּתִי֙ אֲנִ֣י תַחְתֶּ֔יךָ אַבְשָׁל֖וֹם בְּנִ֥י בְנִֽי׃
+וַיִּרְגַּ֣ז הַמֶּ֗לֶךְ וַיַּ֛עַל עַל־עֲלִיַּ֥ת הַשַּׁ֖עַר וַיֵּ֑בְךְּ וְכֹ֣ה **׀** אָמַ֣ר בְּלֶכְתּ֗וֹ בְּנִ֤י אַבְשָׁלוֹם֙ בְּנִ֣י בְנִ֣י אַבְשָׁל֔וֹם מִֽי־יִתֵּ֤ן מוּתִי֙ אֲנִ֣י תַחְתֶּ֔יךָ אַבְשָׁל֖וֹם בְּנִ֥י בְנִֽי׃
 
 
 The king began to tremble and went up to the room over the gate and wept. And this is what he said as he went, "My son Avsholom. My son, my son Avsholom. If only I had died instead of you. Avsholom my son, my son.
@@ -5494,7 +5494,7 @@ On that day the people entered the city discreetly like people silent and ashame
 [https://torahapp.org/share/book/II%20Samuel/r/19:5](https://torahapp.org/share/book/II%20Samuel/r/19:5)
 
 
-וְהַמֶּ֙לֶךְ֙ לָאַ֣ט אֶת־פָּנָ֔יו וַיִּזְעַ֥ק הַמֶּ֖לֶךְ ק֣וֹל גָּד֑וֹל בְּנִי֙ אַבְשָׁל֔וֹם אַבְשָׁל֖וֹם בְּנִ֥י בְנִֽי׃{ס}
+וְהַמֶּ֙לֶךְ֙ לָאַ֣ט אֶת־פָּנָ֔יו וַיִּזְעַ֥ק הַמֶּ֖לֶךְ ק֣וֹל גָּד֑וֹל בְּנִי֙ אַבְשָׁל֔וֹם אַבְשָׁל֖וֹם בְּנִ֥י בְנִֽי׃ {ס}
 
 
 The king covered his face and the king cried out loudly, "My son Avsholom, Avsholom my son, my son.
@@ -5516,7 +5516,7 @@ Yoav came inside the king's chamber and said, "Today, you have embarassed all yo
 [https://torahapp.org/share/book/II%20Samuel/r/19:7](https://torahapp.org/share/book/II%20Samuel/r/19:7)
 
 
-לְאַֽהֲבָה֙ אֶת־שֹׂ֣נְאֶ֔יךָ וְלִשְׂנֹ֖א אֶת־אֹהֲבֶ֑יךָ כִּ֣י**׀** הִגַּ֣דְתָּ הַיּ֗וֹם כִּ֣י אֵ֤ין לְךָ֙ שָׂרִ֣ים וַעֲבָדִ֔ים כִּ֣י**׀** יָדַ֣עְתִּי הַיּ֗וֹם כִּ֠י (לא) [ל֣וּ] אַבְשָׁל֥וֹם חַי֙ וְכֻלָּ֤נוּ הַיּוֹם֙ מֵתִ֔ים כִּי־אָ֖ז יָשָׁ֥ר בְּעֵינֶֽיךָ׃
+לְאַֽהֲבָה֙ אֶת־שֹׂ֣נְאֶ֔יךָ וְלִשְׂנֹ֖א אֶת־אֹהֲבֶ֑יךָ כִּ֣י **׀** הִגַּ֣דְתָּ הַיּ֗וֹם כִּ֣י אֵ֤ין לְךָ֙ שָׂרִ֣ים וַעֲבָדִ֔ים כִּ֣י **׀** יָדַ֣עְתִּי הַיּ֗וֹם כִּ֠י (לא) [ל֣וּ] אַבְשָׁל֥וֹם חַי֙ וְכֻלָּ֤נוּ הַיּוֹם֙ מֵתִ֔ים כִּי־אָ֖ז יָשָׁ֥ר בְּעֵינֶֽיךָ׃
 
 
 You are showing love to your enemies and hatred towards your friends for [by your actions] today you are declaring that you do not value your officers or servants. For today I know that [you are thinking] if only Avsholom were alive and all of us dead, it would have been right in your eyes.
@@ -5527,7 +5527,7 @@ You are showing love to your enemies and hatred towards your friends for [by you
 [https://torahapp.org/share/book/II%20Samuel/r/19:8](https://torahapp.org/share/book/II%20Samuel/r/19:8)
 
 
-וְעַתָּה֙ ק֣וּם צֵ֔א וְדַבֵּ֖ר עַל־לֵ֣ב עֲבָדֶ֑יךָ{ס}כִּי֩ בַיהֹוָ֨ה נִשְׁבַּ֜עְתִּי כִּֽי־אֵינְךָ֣ יוֹצֵ֗א אִם־יָלִ֨ין אִ֤ישׁ אִתְּךָ֙ הַלַּ֔יְלָה וְרָעָ֧ה לְךָ֣ זֹ֗את מִכׇּל־הָרָעָה֙ אֲשֶׁר־בָּ֣אָה עָלֶ֔יךָ מִנְּעֻרֶ֖יךָ עַד־עָֽתָּה׃{ס}
+וְעַתָּה֙ ק֣וּם צֵ֔א וְדַבֵּ֖ר עַל־לֵ֣ב עֲבָדֶ֑יךָ {ס} כִּי֩ בַיהֹוָ֨ה נִשְׁבַּ֜עְתִּי כִּֽי־אֵינְךָ֣ יוֹצֵ֗א אִם־יָלִ֨ין אִ֤ישׁ אִתְּךָ֙ הַלַּ֔יְלָה וְרָעָ֧ה לְךָ֣ זֹ֗את מִכׇּל־הָרָעָה֙ אֲשֶׁר־בָּ֣אָה עָלֶ֔יךָ מִנְּעֻרֶ֖יךָ עַד־עָֽתָּה׃ {ס}
 
 
 Now, get up, go out and speak to the hearts of your servants because I have sworn by Adonoy that [if] you do not go out [to the people] then no one will remain here with you tonight. This will be worse for you then all the evil that has befallen you from your youth up until today."
@@ -5538,7 +5538,7 @@ Now, get up, go out and speak to the hearts of your servants because I have swor
 [https://torahapp.org/share/book/II%20Samuel/r/19:9](https://torahapp.org/share/book/II%20Samuel/r/19:9)
 
 
-וַיָּ֥קׇם הַמֶּ֖לֶךְ וַיֵּ֣שֶׁב בַּשָּׁ֑עַר וּֽלְכׇל־הָעָ֞ם הִגִּ֣ידוּ לֵאמֹ֗ר הִנֵּ֤ה הַמֶּ֙לֶךְ֙ יוֹשֵׁ֣ב בַּשַּׁ֔עַר וַיָּבֹ֤א כׇל־הָעָם֙ לִפְנֵ֣י הַמֶּ֔לֶךְ וְיִ֨שְׂרָאֵ֔ל נָ֖ס אִ֥ישׁ לְאֹהָלָֽיו׃{ס}
+וַיָּ֥קׇם הַמֶּ֖לֶךְ וַיֵּ֣שֶׁב בַּשָּׁ֑עַר וּֽלְכׇל־הָעָ֞ם הִגִּ֣ידוּ לֵאמֹ֗ר הִנֵּ֤ה הַמֶּ֙לֶךְ֙ יוֹשֵׁ֣ב בַּשַּׁ֔עַר וַיָּבֹ֤א כׇל־הָעָם֙ לִפְנֵ֣י הַמֶּ֔לֶךְ וְיִ֨שְׂרָאֵ֔ל נָ֖ס אִ֥ישׁ לְאֹהָלָֽיו׃ {ס}
 
 
 The king rose, [went] and sat by the gate. All the people were told, "The king is sitting by the gate." All the people came before the king [as the people of] Yisroel fled back to their homes.
@@ -5549,7 +5549,7 @@ The king rose, [went] and sat by the gate. All the people were told, "The king i
 [https://torahapp.org/share/book/II%20Samuel/r/19:10](https://torahapp.org/share/book/II%20Samuel/r/19:10)
 
 
-וַיְהִ֤י כׇל־הָעָם֙ נָד֔וֹן בְּכׇל־שִׁבְטֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר הַמֶּ֜לֶךְ הִצִּילָ֣נוּ**׀** מִכַּ֣ף אֹיְבֵ֗ינוּ וְה֤וּא מִלְּטָ֙נוּ֙ מִכַּ֣ף פְּלִשְׁתִּ֔ים וְעַתָּ֛ה בָּרַ֥ח מִן־הָאָ֖רֶץ מֵעַ֥ל אַבְשָׁלֽוֹם׃
+וַיְהִ֤י כׇל־הָעָם֙ נָד֔וֹן בְּכׇל־שִׁבְטֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר הַמֶּ֜לֶךְ הִצִּילָ֣נוּ **׀** מִכַּ֣ף אֹיְבֵ֗ינוּ וְה֤וּא מִלְּטָ֙נוּ֙ מִכַּ֣ף פְּלִשְׁתִּ֔ים וְעַתָּ֛ה בָּרַ֥ח מִן־הָאָ֖רֶץ מֵעַ֥ל אַבְשָׁלֽוֹם׃
 
 
 All the people reproached each other throughout all the tribes of Yisroel, saying. "The king saved us from the hands of our enemies and he saved us from the hands of the Pelishtim, now he has had to flee from the land because of Avsholom.
@@ -5560,7 +5560,7 @@ All the people reproached each other throughout all the tribes of Yisroel, sayin
 [https://torahapp.org/share/book/II%20Samuel/r/19:11](https://torahapp.org/share/book/II%20Samuel/r/19:11)
 
 
-וְאַבְשָׁלוֹם֙ אֲשֶׁ֣ר מָשַׁ֣חְנוּ עָלֵ֔ינוּ מֵ֖ת בַּמִּלְחָמָ֑ה וְעַתָּ֗ה לָמָ֥ה אַתֶּ֛ם מַחֲרִשִׁ֖ים לְהָשִׁ֥יב אֶת־הַמֶּֽלֶךְ׃{ס}
+וְאַבְשָׁלוֹם֙ אֲשֶׁ֣ר מָשַׁ֣חְנוּ עָלֵ֔ינוּ מֵ֖ת בַּמִּלְחָמָ֑ה וְעַתָּ֗ה לָמָ֥ה אַתֶּ֛ם מַחֲרִשִׁ֖ים לְהָשִׁ֥יב אֶת־הַמֶּֽלֶךְ׃ {ס}
 
 
 Avsholom whom we anointed king over us, has died in battle. And now, why are you silent about restoring the king [to his throne]."
@@ -5670,7 +5670,7 @@ He said to the king, "Do not consider it a sin on my behalf, do not remember how
 [https://torahapp.org/share/book/II%20Samuel/r/19:21](https://torahapp.org/share/book/II%20Samuel/r/19:21)
 
 
-כִּ֚י יָדַ֣ע עַבְדְּךָ֔ כִּ֖י אֲנִ֣י חָטָ֑אתִי וְהִנֵּה־בָ֣אתִי הַיּ֗וֹם רִאשׁוֹן֙ לְכׇל־בֵּ֣ית יוֹסֵ֔ף לָרֶ֕דֶת לִקְרַ֖את אֲדֹנִ֥י הַמֶּֽלֶךְ׃{ס}
+כִּ֚י יָדַ֣ע עַבְדְּךָ֔ כִּ֖י אֲנִ֣י חָטָ֑אתִי וְהִנֵּה־בָ֣אתִי הַיּ֗וֹם רִאשׁוֹן֙ לְכׇל־בֵּ֣ית יוֹסֵ֔ף לָרֶ֕דֶת לִקְרַ֖את אֲדֹנִ֥י הַמֶּֽלֶךְ׃ {ס}
 
 
 Because your servant knows that I have sinned, behold I come today the first from among all the House of Yoseif to come down and greet my master the king.
@@ -5681,7 +5681,7 @@ Because your servant knows that I have sinned, behold I come today the first fro
 [https://torahapp.org/share/book/II%20Samuel/r/19:22](https://torahapp.org/share/book/II%20Samuel/r/19:22)
 
 
-וַיַּ֨עַן אֲבִישַׁ֤י בֶּן־צְרוּיָה֙ וַיֹּ֔אמֶר הֲתַ֣חַת זֹ֔את לֹ֥א יוּמַ֖ת שִׁמְעִ֑י כִּ֥י קִלֵּ֖ל אֶת־מְשִׁ֥יחַ יְהֹוָֽה׃{ס}
+וַיַּ֨עַן אֲבִישַׁ֤י בֶּן־צְרוּיָה֙ וַיֹּ֔אמֶר הֲתַ֣חַת זֹ֔את לֹ֥א יוּמַ֖ת שִׁמְעִ֑י כִּ֥י קִלֵּ֖ל אֶת־מְשִׁ֥יחַ יְהֹוָֽה׃ {ס}
 
 
 Avishai, the son of Tsruyoh replied and said, Should Shimi not be put to death for this since he cursed the anointed one of Adonoy?
@@ -5703,7 +5703,7 @@ Dovid said, "What [hatred] exists between me and you, sons of Tsruyoh that today
 [https://torahapp.org/share/book/II%20Samuel/r/19:24](https://torahapp.org/share/book/II%20Samuel/r/19:24)
 
 
-וַיֹּ֧אמֶר הַמֶּ֛לֶךְ אֶל־שִׁמְעִ֖י לֹ֣א תָמ֑וּת וַיִּשָּׁ֥בַֽע ל֖וֹ הַמֶּֽלֶךְ׃{ס}
+וַיֹּ֧אמֶר הַמֶּ֛לֶךְ אֶל־שִׁמְעִ֖י לֹ֣א תָמ֑וּת וַיִּשָּׁ֥בַֽע ל֖וֹ הַמֶּֽלֶךְ׃ {ס}
 
 
 The king said to Shimi, "You shall not die." And the king swore unto him.
@@ -5758,7 +5758,7 @@ And he [Tsivoh] maligned your servant to my master the king. My master the king 
 [https://torahapp.org/share/book/II%20Samuel/r/19:29](https://torahapp.org/share/book/II%20Samuel/r/19:29)
 
 
-כִּי֩ לֹ֨א הָיָ֜ה כׇּל־בֵּ֣ית אָבִ֗י כִּ֤י אִם־אַנְשֵֽׁי־מָ֙וֶת֙ לַאדֹנִ֣י הַמֶּ֔לֶךְ וַתָּ֙שֶׁת֙ אֶֽת־עַבְדְּךָ֔ בְּאֹכְלֵ֖י שֻׁלְחָנֶ֑ךָ וּמַה־יֶּשׁ־לִ֥י עוֹד֙ צְדָקָ֔ה וְלִזְעֹ֥ק ע֖וֹד אֶל־הַמֶּֽלֶךְ׃{פ}
+כִּי֩ לֹ֨א הָיָ֜ה כׇּל־בֵּ֣ית אָבִ֗י כִּ֤י אִם־אַנְשֵֽׁי־מָ֙וֶת֙ לַאדֹנִ֣י הַמֶּ֔לֶךְ וַתָּ֙שֶׁת֙ אֶֽת־עַבְדְּךָ֔ בְּאֹכְלֵ֖י שֻׁלְחָנֶ֑ךָ וּמַה־יֶּשׁ־לִ֥י עוֹד֙ צְדָקָ֔ה וְלִזְעֹ֥ק ע֖וֹד אֶל־הַמֶּֽלֶךְ׃ {פ}
 
 
 The entire house of my father were nothing but mortal enemies to my master the king and [nevertheless] you placed your servant among those eating at your table. What more charity can I [ask of you]? About what more can I cry to the king?"
@@ -5780,7 +5780,7 @@ The king said to him, "Why speak any further, I have said that you and Tsivoh sh
 [https://torahapp.org/share/book/II%20Samuel/r/19:31](https://torahapp.org/share/book/II%20Samuel/r/19:31)
 
 
-וַיֹּ֤אמֶר מְפִיבֹ֙שֶׁת֙ אֶל־הַמֶּ֔לֶךְ גַּ֥ם אֶת־הַכֹּ֖ל יִקָּ֑ח אַ֠חֲרֵי אֲשֶׁר־בָּ֞א אֲדֹנִ֥י הַמֶּ֛לֶךְ בְּשָׁל֖וֹם אֶל־בֵּיתֽוֹ׃{ס}
+וַיֹּ֤אמֶר מְפִיבֹ֙שֶׁת֙ אֶל־הַמֶּ֔לֶךְ גַּ֥ם אֶת־הַכֹּ֖ל יִקָּ֑ח אַ֠חֲרֵי אֲשֶׁר־בָּ֞א אֲדֹנִ֥י הַמֶּ֛לֶךְ בְּשָׁל֖וֹם אֶל־בֵּיתֽוֹ׃ {ס}
 
 
 Mephivoshes said to the king, "Let him take everything now that my master the king has returned to his palace in peace."
@@ -5835,7 +5835,7 @@ Barzilai said to the king, "How many more years of life [do I have] that I shoul
 [https://torahapp.org/share/book/II%20Samuel/r/19:36](https://torahapp.org/share/book/II%20Samuel/r/19:36)
 
 
-בֶּן־שְׁמֹנִ֣ים שָׁנָה֩ אָנֹכִ֨י הַיּ֜וֹם הַאֵדַ֣ע**׀** בֵּֽין־ט֣וֹב לְרָ֗ע אִם־יִטְעַ֤ם עַבְדְּךָ֙ אֶת־אֲשֶׁ֤ר אֹכַל֙ וְאֶת־אֲשֶׁ֣ר אֶשְׁתֶּ֔ה אִם־אֶשְׁמַ֣ע ע֔וֹד בְּק֖וֹל שָׁרִ֣ים וְשָׁר֑וֹת וְלָ֩מָּה֩ יִֽהְיֶ֨ה עַבְדְּךָ֥ עוֹד֙ לְמַשָּׂ֔א אֶל־אֲדֹנִ֖י הַמֶּֽלֶךְ׃
+בֶּן־שְׁמֹנִ֣ים שָׁנָה֩ אָנֹכִ֨י הַיּ֜וֹם הַאֵדַ֣ע **׀** בֵּֽין־ט֣וֹב לְרָ֗ע אִם־יִטְעַ֤ם עַבְדְּךָ֙ אֶת־אֲשֶׁ֤ר אֹכַל֙ וְאֶת־אֲשֶׁ֣ר אֶשְׁתֶּ֔ה אִם־אֶשְׁמַ֣ע ע֔וֹד בְּק֖וֹל שָׁרִ֣ים וְשָׁר֑וֹת וְלָ֩מָּה֩ יִֽהְיֶ֨ה עַבְדְּךָ֥ עוֹד֙ לְמַשָּׂ֔א אֶל־אֲדֹנִ֖י הַמֶּֽלֶךְ׃
 
 
 I am eighty years old today, can I differentiate between something good or bad? Does your servant taste what I eat or what I drink? Can I still hear the voices of princes and princesses? Why should you servant remain a burden to my master the king?"
@@ -5857,7 +5857,7 @@ Your servant will just cross over the Yardein to accompany the king. Why should 
 [https://torahapp.org/share/book/II%20Samuel/r/19:38](https://torahapp.org/share/book/II%20Samuel/r/19:38)
 
 
-יָשׇׁב־נָ֤א עַבְדְּךָ֙ וְאָמֻ֣ת בְּעִירִ֔י עִ֛ם קֶ֥בֶר אָבִ֖י וְאִמִּ֑י וְהִנֵּ֣ה**׀** עַבְדְּךָ֣ כִמְהָ֗ם יַֽעֲבֹר֙ עִם־אֲדֹנִ֣י הַמֶּ֔לֶךְ וַעֲשֵׂה־ל֕וֹ אֵ֥ת אֲשֶׁר־ט֖וֹב בְּעֵינֶֽיךָ׃{ס}
+יָשׇׁב־נָ֤א עַבְדְּךָ֙ וְאָמֻ֣ת בְּעִירִ֔י עִ֛ם קֶ֥בֶר אָבִ֖י וְאִמִּ֑י וְהִנֵּ֣ה **׀** עַבְדְּךָ֣ כִמְהָ֗ם יַֽעֲבֹר֙ עִם־אֲדֹנִ֣י הַמֶּ֔לֶךְ וַעֲשֵׂה־ל֕וֹ אֵ֥ת אֲשֶׁר־ט֖וֹב בְּעֵינֶֽיךָ׃ {ס}
 
 
 Let your servant return and I will die in my own city [and be buried] in the burial place of my father and mother and your servant Kimhom will travel on with my master, the king and do unto him as you see fit."
@@ -5879,7 +5879,7 @@ The king said, "Kimhom will cross over with me and I will do unto him what you s
 [https://torahapp.org/share/book/II%20Samuel/r/19:40](https://torahapp.org/share/book/II%20Samuel/r/19:40)
 
 
-וַיַּעֲבֹ֧ר כׇּל־הָעָ֛ם אֶת־הַיַּרְדֵּ֖ן וְהַמֶּ֣לֶךְ עָבָ֑ר וַיִּשַּׁ֨ק הַמֶּ֤לֶךְ לְבַרְזִלַּי֙ וַיְבָ֣רְכֵ֔הוּ וַיָּ֖שׇׁב לִמְקֹמֽוֹ׃{ס}
+וַיַּעֲבֹ֧ר כׇּל־הָעָ֛ם אֶת־הַיַּרְדֵּ֖ן וְהַמֶּ֣לֶךְ עָבָ֑ר וַיִּשַּׁ֨ק הַמֶּ֤לֶךְ לְבַרְזִלַּי֙ וַיְבָ֣רְכֵ֔הוּ וַיָּ֖שׇׁב לִמְקֹמֽוֹ׃ {ס}
 
 
 All the people crossed the Yardein and the king crossed over. The king kissed Barzilai and blessed him. He [then] returned home.
@@ -5901,7 +5901,7 @@ The king went over to Gilgol and Kimhon went over with him. All the people of Ye
 [https://torahapp.org/share/book/II%20Samuel/r/19:42](https://torahapp.org/share/book/II%20Samuel/r/19:42)
 
 
-וְהִנֵּ֛ה כׇּל־אִ֥ישׁ יִשְׂרָאֵ֖ל בָּאִ֣ים אֶל־הַמֶּ֑לֶךְ וַיֹּאמְר֣וּ אֶל־הַמֶּ֡לֶךְ מַדּ֩וּעַ֩ גְּנָב֨וּךָ אַחֵ֜ינוּ אִ֣ישׁ יְהוּדָ֗ה וַיַּעֲבִ֨רוּ אֶת־הַמֶּ֤לֶךְ וְאֶת־בֵּיתוֹ֙ אֶת־הַיַּרְדֵּ֔ן וְכׇל־אַנְשֵׁ֥י דָוִ֖ד עִמּֽוֹ׃{ס}
+וְהִנֵּ֛ה כׇּל־אִ֥ישׁ יִשְׂרָאֵ֖ל בָּאִ֣ים אֶל־הַמֶּ֑לֶךְ וַיֹּאמְר֣וּ אֶל־הַמֶּ֡לֶךְ מַדּ֩וּעַ֩ גְּנָב֨וּךָ אַחֵ֜ינוּ אִ֣ישׁ יְהוּדָ֗ה וַיַּעֲבִ֨רוּ אֶת־הַמֶּ֤לֶךְ וְאֶת־בֵּיתוֹ֙ אֶת־הַיַּרְדֵּ֔ן וְכׇל־אַנְשֵׁ֥י דָוִ֖ד עִמּֽוֹ׃ {ס}
 
 
 [Then] all the men of Yisroel came to the king and they said to the king, "Why did our brothers, steal you away the men of Yehudah and [secretly] cross the king and his household over the Yardein together with all of Dovid's men?"
@@ -5912,7 +5912,7 @@ The king went over to Gilgol and Kimhon went over with him. All the people of Ye
 [https://torahapp.org/share/book/II%20Samuel/r/19:43](https://torahapp.org/share/book/II%20Samuel/r/19:43)
 
 
-וַיַּ֩עַן֩ כׇּל־אִ֨ישׁ יְהוּדָ֜ה עַל־אִ֣ישׁ יִשְׂרָאֵ֗ל כִּֽי־קָר֤וֹב הַמֶּ֙לֶךְ֙ אֵלַ֔י וְלָ֤מָּה זֶּה֙ חָרָ֣ה לְךָ֔ עַל־הַדָּבָ֖ר הַזֶּ֑ה הֶאָכ֤וֹל אָכַ֙לְנוּ֙ מִן־הַמֶּ֔לֶךְ אִם־נִשֵּׂ֥את נִשָּׂ֖א לָֽנוּ׃{ס}
+וַיַּ֩עַן֩ כׇּל־אִ֨ישׁ יְהוּדָ֜ה עַל־אִ֣ישׁ יִשְׂרָאֵ֗ל כִּֽי־קָר֤וֹב הַמֶּ֙לֶךְ֙ אֵלַ֔י וְלָ֤מָּה זֶּה֙ חָרָ֣ה לְךָ֔ עַל־הַדָּבָ֖ר הַזֶּ֑ה הֶאָכ֤וֹל אָכַ֙לְנוּ֙ מִן־הַמֶּ֔לֶךְ אִם־נִשֵּׂ֥את נִשָּׂ֖א לָֽנוּ׃ {ס}
 
 
 All the men of Yehudah answered to the men of Yisroel, "Because the king is close to us, why should this anger you? Have we received any food from the king, have any presents been given to us?"
@@ -5923,7 +5923,7 @@ All the men of Yehudah answered to the men of Yisroel, "Because the king is clos
 [https://torahapp.org/share/book/II%20Samuel/r/19:44](https://torahapp.org/share/book/II%20Samuel/r/19:44)
 
 
-וַיַּ֣עַן אִֽישׁ־יִשְׂרָאֵל֩ אֶת־אִ֨ישׁ יְהוּדָ֜ה וַיֹּ֗אמֶר עֶשֶׂר־יָד֨וֹת לִ֣י בַמֶּ֘לֶךְ֮ וְגַם־בְּדָוִד֮ אֲנִ֣י מִמְּךָ֒ וּמַדּ֙וּעַ֙ הֱקִלֹּתַ֔נִי וְלֹא־הָיָ֨ה דְבָרִ֥י רִאשׁ֛וֹן לִ֖י לְהָשִׁ֣יב אֶת־מַלְכִּ֑י וַיִּ֙קֶשׁ֙ דְּבַר־אִ֣ישׁ יְהוּדָ֔ה מִדְּבַ֖ר אִ֥ישׁ יִשְׂרָאֵֽל׃{ס}
+וַיַּ֣עַן אִֽישׁ־יִשְׂרָאֵל֩ אֶת־אִ֨ישׁ יְהוּדָ֜ה וַיֹּ֗אמֶר עֶשֶׂר־יָד֨וֹת לִ֣י בַמֶּ֘לֶךְ֮ וְגַם־בְּדָוִד֮ אֲנִ֣י מִמְּךָ֒ וּמַדּ֙וּעַ֙ הֱקִלֹּתַ֔נִי וְלֹא־הָיָ֨ה דְבָרִ֥י רִאשׁ֛וֹן לִ֖י לְהָשִׁ֣יב אֶת־מַלְכִּ֑י וַיִּ֙קֶשׁ֙ דְּבַר־אִ֣ישׁ יְהוּדָ֔ה מִדְּבַ֖ר אִ֥ישׁ יִשְׂרָאֵֽל׃ {ס}
 
 
 The men of Yisroel replied to men of Yehudah, and said, "We have ten parts of the king and we also have more right in Dovid than you. Why have you made light of me? Was I not first in asking to have my king return?" The words of men of Yehudah overpowered the words of the men of Yisroel.
@@ -5959,7 +5959,7 @@ All of the men of Yisroel abandoned Dovid to follow Shevah, the son of Bichri. T
 [https://torahapp.org/share/book/II%20Samuel/r/20:3](https://torahapp.org/share/book/II%20Samuel/r/20:3)
 
 
-וַיָּבֹ֨א דָוִ֣ד אֶל־בֵּיתוֹ֮ יְרוּשָׁלַ֒͏ִם֒ וַיִּקַּ֣ח הַמֶּ֡לֶךְ אֵ֣ת עֶשֶׂר־נָשִׁ֣ים׀פִּלַגְשִׁ֡ים אֲשֶׁ֣ר הִנִּ֩יחַ֩ לִשְׁמֹ֨ר הַבַּ֜יִת וַֽיִּתְּנֵ֤ם בֵּית־מִשְׁמֶ֙רֶת֙ וַֽיְכַלְכְּלֵ֔ם וַאֲלֵיהֶ֖ם לֹא־בָ֑א וַתִּהְיֶ֧ינָה צְרֻר֛וֹת עַד־י֥וֹם מֻתָ֖ן אַלְמְנ֥וּת חַיּֽוּת׃{ס}
+וַיָּבֹ֨א דָוִ֣ד אֶל־בֵּיתוֹ֮ יְרוּשָׁלַ֒͏ִם֒ וַיִּקַּ֣ח הַמֶּ֡לֶךְ אֵ֣ת עֶשֶׂר־נָשִׁ֣ים ׀ פִּלַגְשִׁ֡ים אֲשֶׁ֣ר הִנִּ֩יחַ֩ לִשְׁמֹ֨ר הַבַּ֜יִת וַֽיִּתְּנֵ֤ם בֵּית־מִשְׁמֶ֙רֶת֙ וַֽיְכַלְכְּלֵ֔ם וַאֲלֵיהֶ֖ם לֹא־בָ֑א וַתִּהְיֶ֧ינָה צְרֻר֛וֹת עַד־י֥וֹם מֻתָ֖ן אַלְמְנ֥וּת חַיּֽוּת׃ {ס}
 
 
 Dovid came to his palace in Yerusholoyim, he took the ten women who were concubines that he had left behind to watch the palace and placed them in a guarded house and provided for them [there]. He had no relations with them, and they were guarded [there] until the day of their deaths They became widows whose husband was alive.
@@ -5981,7 +5981,7 @@ The king said to Amosoh, Rally the men of Yehudah and have them here within thre
 [https://torahapp.org/share/book/II%20Samuel/r/20:5](https://torahapp.org/share/book/II%20Samuel/r/20:5)
 
 
-וַיֵּ֥לֶךְ עֲמָשָׂ֖א לְהַזְעִ֣יק אֶת־יְהוּדָ֑ה (וייחר) [וַיּ֕וֹחֶר] מִן־הַמּוֹעֵ֖ד אֲשֶׁ֥ר יְעָדֽוֹ׃{ס}
+וַיֵּ֥לֶךְ עֲמָשָׂ֖א לְהַזְעִ֣יק אֶת־יְהוּדָ֑ה (וייחר) [וַיּ֕וֹחֶר] מִן־הַמּוֹעֵ֖ד אֲשֶׁ֥ר יְעָדֽוֹ׃ {ס}
 
 
 Amosoh went to rally Yehudah but was delayed past the appointed time that had been set.
@@ -6014,7 +6014,7 @@ Yoav's men went out after him, the archers and the slingers and all the strong s
 [https://torahapp.org/share/book/II%20Samuel/r/20:8](https://torahapp.org/share/book/II%20Samuel/r/20:8)
 
 
-הֵ֗ם עִם־הָאֶ֤בֶן הַגְּדוֹלָה֙ אֲשֶׁ֣ר בְּגִבְע֔וֹן וַעֲמָשָׂ֖א בָּ֣א לִפְנֵיהֶ֑ם וְיוֹאָ֞ב חָג֣וּר**׀** מִדּ֣וֹ לְבֻשׁ֗וֹ וְעָלָ֞ו חֲג֥וֹר חֶ֙רֶב֙ מְצֻמֶּ֤דֶת עַל־מׇתְנָיו֙ בְּתַעְרָ֔הּ וְה֥וּא יָצָ֖א וַתִּפֹּֽל׃{ס}
+הֵ֗ם עִם־הָאֶ֤בֶן הַגְּדוֹלָה֙ אֲשֶׁ֣ר בְּגִבְע֔וֹן וַעֲמָשָׂ֖א בָּ֣א לִפְנֵיהֶ֑ם וְיוֹאָ֞ב חָג֣וּר **׀** מִדּ֣וֹ לְבֻשׁ֗וֹ וְעָלָ֞ו חֲג֥וֹר חֶ֙רֶב֙ מְצֻמֶּ֤דֶת עַל־מׇתְנָיו֙ בְּתַעְרָ֔הּ וְה֥וּא יָצָ֖א וַתִּפֹּֽל׃ {ס}
 
 
 When [Yoav and his men] were by the great stone which is in Givon Amosoh came before them. Yoav was girded with a belt on his garment and a sword was fastened on it [the belt]. He wore it close to his loins in its sheath, and as he went towards Amosoh, it fell out.
@@ -6036,7 +6036,7 @@ Yoav said to Amosoh, "How are you, my brother?" Yoav grabbed Amosoh's beard with
 [https://torahapp.org/share/book/II%20Samuel/r/20:10](https://torahapp.org/share/book/II%20Samuel/r/20:10)
 
 
-וַעֲמָשָׂ֨א לֹא־נִשְׁמַ֜ר בַּחֶ֣רֶב**׀** אֲשֶׁ֣ר בְּיַד־יוֹאָ֗ב וַיַּכֵּ֩הוּ֩ בָ֨הּ אֶל־הַחֹ֜מֶשׁ וַיִּשְׁפֹּ֨ךְ מֵעָ֥יו אַ֛רְצָה וְלֹא־שָׁ֥נָה ל֖וֹ וַיָּמֹ֑ת וְיוֹאָב֙ וַאֲבִישַׁ֣י אָחִ֔יו רָדַ֕ף אַחֲרֵ֖י שֶׁ֥בַע בֶּן־בִּכְרִֽי׃
+וַעֲמָשָׂ֨א לֹא־נִשְׁמַ֜ר בַּחֶ֣רֶב **׀** אֲשֶׁ֣ר בְּיַד־יוֹאָ֗ב וַיַּכֵּ֩הוּ֩ בָ֨הּ אֶל־הַחֹ֜מֶשׁ וַיִּשְׁפֹּ֨ךְ מֵעָ֥יו אַ֛רְצָה וְלֹא־שָׁ֥נָה ל֖וֹ וַיָּמֹ֑ת וְיוֹאָב֙ וַאֲבִישַׁ֣י אָחִ֔יו רָדַ֕ף אַחֲרֵ֖י שֶׁ֥בַע בֶּן־בִּכְרִֽי׃
 
 
 Amosoh was not watching out for the sword that was in Yoav's hand. He [Yoav] struck him with it into his fifth rib. and his insides poured out unto the ground, and he did not strike him again, for he died [instantly]. Yoav and his brother Avishai [then] chased after Sheva, the son of Bichiri.
@@ -6080,7 +6080,7 @@ When it was withdrawn from the road all the men followed Yoav to pursue Shevah, 
 [https://torahapp.org/share/book/II%20Samuel/r/20:14](https://torahapp.org/share/book/II%20Samuel/r/20:14)
 
 
-וַֽיַּעֲבֹ֞ר בְּכׇל־שִׁבְטֵ֣י יִשְׂרָאֵ֗ל אָבֵ֛לָה וּבֵ֥ית מַעֲכָ֖ה וְכׇל־הַבֵּרִ֑ים{ס}(ויקלהו) [וַיִּקָּ֣הֲל֔וּ] וַיָּבֹ֖אוּ אַף־אַחֲרָֽיו׃
+וַֽיַּעֲבֹ֞ר בְּכׇל־שִׁבְטֵ֣י יִשְׂרָאֵ֗ל אָבֵ֛לָה וּבֵ֥ית מַעֲכָ֖ה וְכׇל־הַבֵּרִ֑ים {ס} (ויקלהו) [וַיִּקָּ֣הֲל֔וּ] וַיָּבֹ֖אוּ אַף־אַחֲרָֽיו׃
 
 
 He [Shevah] went through all the tribes of Yisroel, to Oveil, Beis Ma'achoh and all the Beirim. They [Yoav's men] gathered together and went after him.
@@ -6135,7 +6135,7 @@ She spoke saying, "You should have talked [peace] first, if you had asked [for p
 [https://torahapp.org/share/book/II%20Samuel/r/20:19](https://torahapp.org/share/book/II%20Samuel/r/20:19)
 
 
-אָנֹכִ֕י שְׁלֻמֵ֖י אֱמוּנֵ֣י יִשְׂרָאֵ֑ל אַתָּ֣ה מְבַקֵּ֗שׁ לְהָמִ֨ית עִ֤יר וְאֵם֙ בְּיִשְׂרָאֵ֔ל לָ֥מָּה תְבַלַּ֖ע נַחֲלַ֥ת יְהֹוָֽה׃{פ}
+אָנֹכִ֕י שְׁלֻמֵ֖י אֱמוּנֵ֣י יִשְׂרָאֵ֑ל אַתָּ֣ה מְבַקֵּ֗שׁ לְהָמִ֨ית עִ֤יר וְאֵם֙ בְּיִשְׂרָאֵ֔ל לָ֥מָּה תְבַלַּ֖ע נַחֲלַ֥ת יְהֹוָֽה׃ {פ}
 
 
 "I am [from the people of the city] that are loyal [and] trustworthy to Yisroel, You are seeking to annhilate a city that is a metropolis of Yisroel. Why destroy the portion that Adonoy [gave to us]?"
@@ -6168,7 +6168,7 @@ That is not the case because it is a man from Har Ephraim, whose name is Shevah,
 [https://torahapp.org/share/book/II%20Samuel/r/20:22](https://torahapp.org/share/book/II%20Samuel/r/20:22)
 
 
-וַתָּבוֹא֩ הָאִשָּׁ֨ה אֶל־כׇּל־הָעָ֜ם בְּחׇכְמָתָ֗הּ וַֽיִּכְרְת֞וּ אֶת־רֹ֨אשׁ שֶׁ֤בַע בֶּן־בִּכְרִי֙ וַיַּשְׁלִ֣כוּ אֶל־יוֹאָ֔ב וַיִּתְקַע֙ בַּשֹּׁפָ֔ר וַיָּפֻ֥צוּ מֵעַל־הָעִ֖יר אִ֣ישׁ לְאֹהָלָ֑יו וְיוֹאָ֛ב שָׁ֥ב יְרוּשָׁלַ֖͏ִם אֶל־הַמֶּֽלֶךְ׃{ס}
+וַתָּבוֹא֩ הָאִשָּׁ֨ה אֶל־כׇּל־הָעָ֜ם בְּחׇכְמָתָ֗הּ וַֽיִּכְרְת֞וּ אֶת־רֹ֨אשׁ שֶׁ֤בַע בֶּן־בִּכְרִי֙ וַיַּשְׁלִ֣כוּ אֶל־יוֹאָ֔ב וַיִּתְקַע֙ בַּשֹּׁפָ֔ר וַיָּפֻ֥צוּ מֵעַל־הָעִ֖יר אִ֣ישׁ לְאֹהָלָ֑יו וְיוֹאָ֛ב שָׁ֥ב יְרוּשָׁלַ֖͏ִם אֶל־הַמֶּֽלֶךְ׃ {ס}
 
 
 The woman came [and spoke] to all the people with her [persuasive] wisdom. They cut off the head of Shevah, the son of Bichri and threw it to Yoav: He blew the trumpet and they disengaged from the city and dispersed, each man returning to his home. Yoav returned to Yerusholoyim to the king.
@@ -6212,7 +6212,7 @@ Shov was the scribe and Tsodok and Evyosor were the chief Kohanim.
 [https://torahapp.org/share/book/II%20Samuel/r/20:26](https://torahapp.org/share/book/II%20Samuel/r/20:26)
 
 
-וְגַ֗ם עִירָא֙ הַיָּ֣אִרִ֔י הָיָ֥ה כֹהֵ֖ן לְדָוִֽד׃{ס}
+וְגַ֗ם עִירָא֙ הַיָּ֣אִרִ֔י הָיָ֥ה כֹהֵ֖ן לְדָוִֽד׃ {ס}
 
 
 Eiroh the Yoiri was also a Kohein for Dovid.
@@ -6226,7 +6226,7 @@ Eiroh the Yoiri was also a Kohein for Dovid.
 [https://torahapp.org/share/book/II%20Samuel/r/21:1](https://torahapp.org/share/book/II%20Samuel/r/21:1)
 
 
-וַיְהִ֣י רָעָב֩ בִּימֵ֨י דָוִ֜ד שָׁלֹ֣שׁ שָׁנִ֗ים שָׁנָה֙ אַחֲרֵ֣י שָׁנָ֔ה וַיְבַקֵּ֥שׁ דָּוִ֖ד אֶת־פְּנֵ֣י יְהֹוָ֑ה{ס}וַיֹּ֣אמֶר יְהֹוָ֗ה אֶל־שָׁאוּל֙ וְאֶל־בֵּ֣ית הַדָּמִ֔ים עַ֥ל אֲשֶׁר־הֵמִ֖ית אֶת־הַגִּבְעֹנִֽים׃
+וַיְהִ֣י רָעָב֩ בִּימֵ֨י דָוִ֜ד שָׁלֹ֣שׁ שָׁנִ֗ים שָׁנָה֙ אַחֲרֵ֣י שָׁנָ֔ה וַיְבַקֵּ֥שׁ דָּוִ֖ד אֶת־פְּנֵ֣י יְהֹוָ֑ה {ס} וַיֹּ֣אמֶר יְהֹוָ֗ה אֶל־שָׁאוּל֙ וְאֶל־בֵּ֣ית הַדָּמִ֔ים עַ֥ל אֲשֶׁר־הֵמִ֖ית אֶת־הַגִּבְעֹנִֽים׃
 
 
 There was a famine during the days of Dovid, that lasted for three years, year after year [consecutively]. Dovid asked (Hashem) [why has this occurred]. (Adonoy) said, "On account of Shaul and his bloody House because he killed the Givonim."
@@ -6281,7 +6281,7 @@ They replied to the king, "The man who stopped us and intended to destroy us [pr
 [https://torahapp.org/share/book/II%20Samuel/r/21:6](https://torahapp.org/share/book/II%20Samuel/r/21:6)
 
 
-(ינתן) [יֻתַּן־]לָ֜נוּ שִׁבְעָ֤ה אֲנָשִׁים֙ מִבָּנָ֔יו וְהוֹקַֽעֲנוּם֙ לַיהֹוָ֔ה בְּגִבְעַ֥ת שָׁא֖וּל בְּחִ֣יר יְהֹוָ֑ה{פ}
+(ינתן) [יֻתַּן־]לָ֜נוּ שִׁבְעָ֤ה אֲנָשִׁים֙ מִבָּנָ֔יו וְהוֹקַֽעֲנוּם֙ לַיהֹוָ֔ה בְּגִבְעַ֥ת שָׁא֖וּל בְּחִ֣יר יְהֹוָ֑ה {פ}
 וַיֹּ֥אמֶר הַמֶּ֖לֶךְ אֲנִ֥י אֶתֵּֽן׃
 
 
@@ -6370,7 +6370,7 @@ He brought up the bones of Shaul and the bones of Yohonoson, his son and they ga
 [https://torahapp.org/share/book/II%20Samuel/r/21:14](https://torahapp.org/share/book/II%20Samuel/r/21:14)
 
 
-וַיִּקְבְּר֣וּ אֶת־עַצְמוֹת־שָׁא֣וּל וִיהוֹנָֽתָן־בְּ֠נ֠וֹ בְּאֶ֨רֶץ בִּנְיָמִ֜ן בְּצֵלָ֗ע בְּקֶ֙בֶר֙ קִ֣ישׁ אָבִ֔יו וַֽיַּעֲשׂ֔וּ כֹּ֥ל אֲשֶׁר־צִוָּ֖ה הַמֶּ֑לֶךְ וַיֵּעָתֵ֧ר אֱלֹהִ֛ים לָאָ֖רֶץ אַחֲרֵי־כֵֽן׃{פ}
+וַיִּקְבְּר֣וּ אֶת־עַצְמוֹת־שָׁא֣וּל וִיהוֹנָֽתָן־בְּ֠נ֠וֹ בְּאֶ֨רֶץ בִּנְיָמִ֜ן בְּצֵלָ֗ע בְּקֶ֙בֶר֙ קִ֣ישׁ אָבִ֔יו וַֽיַּעֲשׂ֔וּ כֹּ֥ל אֲשֶׁר־צִוָּ֖ה הַמֶּ֑לֶךְ וַיֵּעָתֵ֧ר אֱלֹהִ֛ים לָאָ֖רֶץ אַחֲרֵי־כֵֽן׃ {פ}
 
 
 They buried the bones of Shaul and the bones of Yohonoson, his son in the land of Binyomin, in Tzailoh, in the grave of his father Kish. They did everything that the king had commanded. After that, God accepted the plea of the land
@@ -6392,7 +6392,7 @@ There was another war of the Pelishtim with Yisroel. Dovid and his servants went
 [https://torahapp.org/share/book/II%20Samuel/r/21:16](https://torahapp.org/share/book/II%20Samuel/r/21:16)
 
 
-(וישבו) [וְיִשְׁבִּ֨י] בְנֹ֜ב אֲשֶׁ֣ר**׀** בִּילִידֵ֣י הָרָפָ֗ה וּמִשְׁקַ֤ל קֵינוֹ֙ שְׁלֹ֤שׁ מֵאוֹת֙ מִשְׁקַ֣ל נְחֹ֔שֶׁת וְה֖וּא חָג֣וּר חֲדָשָׁ֑ה וַיֹּ֖אמֶר לְהַכּ֥וֹת אֶת־דָּוִֽד׃
+(וישבו) [וְיִשְׁבִּ֨י] בְנֹ֜ב אֲשֶׁ֣ר **׀** בִּילִידֵ֣י הָרָפָ֗ה וּמִשְׁקַ֤ל קֵינוֹ֙ שְׁלֹ֤שׁ מֵאוֹת֙ מִשְׁקַ֣ל נְחֹ֔שֶׁת וְה֖וּא חָג֣וּר חֲדָשָׁ֑ה וַיֹּ֖אמֶר לְהַכּ֥וֹת אֶת־דָּוִֽד׃
 
 
 Isho Benov, who was one of children of the giant and who had a spear case weighing three hundred bronze weights and who was armed with a new sword, said he was going to kill Dovid.
@@ -6403,7 +6403,7 @@ Isho Benov, who was one of children of the giant and who had a spear case weighi
 [https://torahapp.org/share/book/II%20Samuel/r/21:17](https://torahapp.org/share/book/II%20Samuel/r/21:17)
 
 
-וַיַּֽעֲזׇר־לוֹ֙ אֲבִישַׁ֣י בֶּן־צְרוּיָ֔ה וַיַּ֥ךְ אֶת־הַפְּלִשְׁתִּ֖י וַיְמִתֵ֑הוּ אָ֣ז נִשְׁבְּעוּ֩ אַנְשֵֽׁי־דָוִ֨ד ל֜וֹ לֵאמֹ֗ר לֹא־תֵצֵ֨א ע֤וֹד אִתָּ֙נוּ֙ לַמִּלְחָמָ֔ה וְלֹ֥א תְכַבֶּ֖ה אֶת־נֵ֥ר יִשְׂרָאֵֽל׃{פ}
+וַיַּֽעֲזׇר־לוֹ֙ אֲבִישַׁ֣י בֶּן־צְרוּיָ֔ה וַיַּ֥ךְ אֶת־הַפְּלִשְׁתִּ֖י וַיְמִתֵ֑הוּ אָ֣ז נִשְׁבְּעוּ֩ אַנְשֵֽׁי־דָוִ֨ד ל֜וֹ לֵאמֹ֗ר לֹא־תֵצֵ֨א ע֤וֹד אִתָּ֙נוּ֙ לַמִּלְחָמָ֔ה וְלֹ֥א תְכַבֶּ֖ה אֶת־נֵ֥ר יִשְׂרָאֵֽל׃ {פ}
 
 
 Avishai, the son Tsruyoh [came] to his aid, and struck the Peleshti and killed him. At that time, Dovid's men swore to him saying, "You shall no longer go out to war with us so that the light of Yisroel not become extinguished.
@@ -6414,7 +6414,7 @@ Avishai, the son Tsruyoh [came] to his aid, and struck the Peleshti and killed h
 [https://torahapp.org/share/book/II%20Samuel/r/21:18](https://torahapp.org/share/book/II%20Samuel/r/21:18)
 
 
-וַֽיְהִי֙ אַֽחֲרֵי־כֵ֔ן וַתְּהִי־ע֧וֹד הַמִּלְחָמָ֛ה בְּג֖וֹב עִם־פְּלִשְׁתִּ֑ים אָ֣ז הִכָּ֗ה סִבְּכַי֙ הַחֻ֣שָׁתִ֔י אֶת־סַ֕ף אֲשֶׁ֖ר בִּילִדֵ֥י הָרָפָֽה׃{ס}
+וַֽיְהִי֙ אַֽחֲרֵי־כֵ֔ן וַתְּהִי־ע֧וֹד הַמִּלְחָמָ֛ה בְּג֖וֹב עִם־פְּלִשְׁתִּ֑ים אָ֣ז הִכָּ֗ה סִבְּכַי֙ הַחֻ֣שָׁתִ֔י אֶת־סַ֕ף אֲשֶׁ֖ר בִּילִדֵ֥י הָרָפָֽה׃ {ס}
 
 
 Afterwards, there was more war with the Pelishtim in Gov. At that time, Sivkai the Chushosi struck down Sof, who was one of the giant's children.
@@ -6425,7 +6425,7 @@ Afterwards, there was more war with the Pelishtim in Gov. At that time, Sivkai t
 [https://torahapp.org/share/book/II%20Samuel/r/21:19](https://torahapp.org/share/book/II%20Samuel/r/21:19)
 
 
-וַתְּהִי־ע֧וֹד הַמִּלְחָמָ֛ה בְּג֖וֹב עִם־פְּלִשְׁתִּ֑ים וַיַּ֡ךְ אֶלְחָנָן֩ בֶּן־יַעְרֵ֨י אֹרְגִ֜ים בֵּ֣ית הַלַּחְמִ֗י אֵ֚ת גׇּלְיָ֣ת הַגִּתִּ֔י וְעֵ֣ץ חֲנִית֔וֹ כִּמְנ֖וֹר אֹרְגִֽים׃{ס}
+וַתְּהִי־ע֧וֹד הַמִּלְחָמָ֛ה בְּג֖וֹב עִם־פְּלִשְׁתִּ֑ים וַיַּ֡ךְ אֶלְחָנָן֩ בֶּן־יַעְרֵ֨י אֹרְגִ֜ים בֵּ֣ית הַלַּחְמִ֗י אֵ֚ת גׇּלְיָ֣ת הַגִּתִּ֔י וְעֵ֣ץ חֲנִית֔וֹ כִּמְנ֖וֹר אֹרְגִֽים׃ {ס}
 
 
 There was more war with the Pelishtim in Gov. and Elchonon, the son of Yari [whose family] were weavers in Beis Lechem, struck down Golias the Gitite, the wood part of his spear was like that of the weaver's rod.
@@ -6436,7 +6436,7 @@ There was more war with the Pelishtim in Gov. and Elchonon, the son of Yari [who
 [https://torahapp.org/share/book/II%20Samuel/r/21:20](https://torahapp.org/share/book/II%20Samuel/r/21:20)
 
 
-וַתְּהִי־ע֥וֹד מִלְחָמָ֖ה בְּגַ֑ת וַיְהִ֣י**׀** אִ֣ישׁ (מדין) [מָד֗וֹן] וְאֶצְבְּעֹ֣ת יָדָיו֩ וְאֶצְבְּעֹ֨ת רַגְלָ֜יו שֵׁ֣שׁ וָשֵׁ֗שׁ עֶשְׂרִ֤ים וְאַרְבַּע֙ מִסְפָּ֔ר וְגַם־ה֖וּא יֻלַּ֥ד לְהָרָפָֽה׃
+וַתְּהִי־ע֥וֹד מִלְחָמָ֖ה בְּגַ֑ת וַיְהִ֣י **׀** אִ֣ישׁ (מדין) [מָד֗וֹן] וְאֶצְבְּעֹ֣ת יָדָיו֩ וְאֶצְבְּעֹ֨ת רַגְלָ֜יו שֵׁ֣שׁ וָשֵׁ֗שׁ עֶשְׂרִ֤ים וְאַרְבַּע֙ מִסְפָּ֔ר וְגַם־ה֖וּא יֻלַּ֥ד לְהָרָפָֽה׃
 
 
 There was another war in Gas and there was a giant man whose fingers and toes numbered six each for a total number of twenty-four. He also was a child of Horopho's.
@@ -6458,7 +6458,7 @@ He cursed Yisroel and Yohonoson killed him, [Yohonoson was] the son of Shimi, Do
 [https://torahapp.org/share/book/II%20Samuel/r/21:22](https://torahapp.org/share/book/II%20Samuel/r/21:22)
 
 
-אֶת־אַרְבַּ֥עַת אֵ֛לֶּה יֻלְּד֥וּ לְהָרָפָ֖ה בְּגַ֑ת וַיִּפְּל֥וּ בְיַד־דָּוִ֖ד וּבְיַ֥ד עֲבָדָֽיו׃{פ}
+אֶת־אַרְבַּ֥עַת אֵ֛לֶּה יֻלְּד֥וּ לְהָרָפָ֖ה בְּגַ֑ת וַיִּפְּל֥וּ בְיַד־דָּוִ֖ד וּבְיַ֥ד עֲבָדָֽיו׃ {פ}
 
 
 These four [giants] were born to Horophoh in Gas and they [eventually] fell into the hands of Dovid and in the hands of his servants.
@@ -6472,7 +6472,7 @@ These four [giants] were born to Horophoh in Gas and they [eventually] fell into
 [https://torahapp.org/share/book/II%20Samuel/r/22:1](https://torahapp.org/share/book/II%20Samuel/r/22:1)
 
 
-וַיְדַבֵּ֤ר דָּוִד֙ לַיהֹוָ֔ה אֶת־דִּבְרֵ֖י הַשִּׁירָ֣ה הַזֹּ֑אתבְּיוֹם֩ הִצִּ֨יל יְהֹוָ֥ה אֹת֛וֹ מִכַּ֥ף כׇּל־אֹיְבָ֖יו וּמִכַּ֥ף שָׁאֽוּל׃
+וַיְדַבֵּ֤ר דָּוִד֙ לַיהֹוָ֔ה אֶת־דִּבְרֵ֖י הַשִּׁירָ֣ה הַזֹּ֑את בְּיוֹם֩ הִצִּ֨יל יְהֹוָ֥ה אֹת֛וֹ מִכַּ֥ף כׇּל־אֹיְבָ֖יו וּמִכַּ֥ף שָׁאֽוּל׃
 
 
 Dovid spoke to Adonoy the words of this song. on the day Adonoy saved him from the hand of all his enemies and from the hand of Shaul.
@@ -6494,7 +6494,7 @@ He said, Adonoy is my Rock, my Fortress and my Rescuer.
 [https://torahapp.org/share/book/II%20Samuel/r/22:3](https://torahapp.org/share/book/II%20Samuel/r/22:3)
 
 
-אֱלֹהֵ֥י צוּרִ֖י אֶחֱסֶה־בּ֑וֹמָגִנִּ֞י וְקֶ֣רֶן יִשְׁעִ֗י מִשְׂגַּבִּי֙ וּמְנוּסִ֔ימֹשִׁעִ֕י מֵחָמָ֖ס תֹּשִׁעֵֽנִי׃
+אֱלֹהֵ֥י צוּרִ֖י אֶחֱסֶה־בּ֑וֹ מָגִנִּ֞י וְקֶ֣רֶן יִשְׁעִ֗י מִשְׂגַּבִּי֙ וּמְנוּסִ֔י מֹשִׁעִ֕י מֵחָמָ֖ס תֹּשִׁעֵֽנִי׃
 
 
 My God is my Rock I take refuge in Him. He is my Shield and the horn of my salvation. My Stronghold, my Refuge, my Saviour. He saved me from [all] violence.
@@ -6505,7 +6505,7 @@ My God is my Rock I take refuge in Him. He is my Shield and the horn of my salva
 [https://torahapp.org/share/book/II%20Samuel/r/22:4](https://torahapp.org/share/book/II%20Samuel/r/22:4)
 
 
-מְהֻלָּ֖ל אֶקְרָ֣א יְהֹוָ֑הוּמֵאֹיְבַ֖י אִוָּשֵֽׁעַ׃
+מְהֻלָּ֖ל אֶקְרָ֣א יְהֹוָ֑ה וּמֵאֹיְבַ֖י אִוָּשֵֽׁעַ׃
 
 
 I call to Adonoy in praise and I am saved from my enemies.
@@ -6516,7 +6516,7 @@ I call to Adonoy in praise and I am saved from my enemies.
 [https://torahapp.org/share/book/II%20Samuel/r/22:5](https://torahapp.org/share/book/II%20Samuel/r/22:5)
 
 
-כִּ֥י אֲפָפֻ֖נִי מִשְׁבְּרֵי־מָ֑וֶתנַחֲלֵ֥י בְלִיַּ֖עַל יְבַעֲתֻֽנִי׃
+כִּ֥י אֲפָפֻ֖נִי מִשְׁבְּרֵי־מָ֑וֶת נַחֲלֵ֥י בְלִיַּ֖עַל יְבַעֲתֻֽנִי׃
 
 
 Death's destruction surrounded me, the deluge of wicked soldiers alarmed me.
@@ -6527,7 +6527,7 @@ Death's destruction surrounded me, the deluge of wicked soldiers alarmed me.
 [https://torahapp.org/share/book/II%20Samuel/r/22:6](https://torahapp.org/share/book/II%20Samuel/r/22:6)
 
 
-חֶבְלֵ֥י שְׁא֖וֹל סַבֻּ֑נִיקִדְּמֻ֖נִי מֹ֥קְשֵׁי מָֽוֶת׃
+חֶבְלֵ֥י שְׁא֖וֹל סַבֻּ֑נִי קִדְּמֻ֖נִי מֹ֥קְשֵׁי מָֽוֶת׃
 
 
 Groups of evil men surrounded me, death traps were before me.
@@ -6538,7 +6538,7 @@ Groups of evil men surrounded me, death traps were before me.
 [https://torahapp.org/share/book/II%20Samuel/r/22:7](https://torahapp.org/share/book/II%20Samuel/r/22:7)
 
 
-בַּצַּר־לִי֙ אֶקְרָ֣א יְהֹוָ֔ה וְאֶל־אֱלֹהַ֖י אֶקְרָ֑אוַיִּשְׁמַ֤ע מֵהֵֽיכָלוֹ֙ קוֹלִ֔י וְשַׁוְעָתִ֖י בְּאׇזְנָֽיו׃
+בַּצַּר־לִי֙ אֶקְרָ֣א יְהֹוָ֔ה וְאֶל־אֱלֹהַ֖י אֶקְרָ֑א וַיִּשְׁמַ֤ע מֵהֵֽיכָלוֹ֙ קוֹלִ֔י וְשַׁוְעָתִ֖י בְּאׇזְנָֽיו׃
 
 
 In my distress I called to Adonoy, and to my God I called. He hears my voice from His abode, and my cries reach His ears.
@@ -6549,7 +6549,7 @@ In my distress I called to Adonoy, and to my God I called. He hears my voice fro
 [https://torahapp.org/share/book/II%20Samuel/r/22:8](https://torahapp.org/share/book/II%20Samuel/r/22:8)
 
 
-(ותגעש) [וַיִּתְגָּעַ֤שׁ] וַתִּרְעַשׁ֙ הָאָ֔רֶץמוֹסְד֥וֹת הַשָּׁמַ֖יִם יִרְגָּ֑זוּ וַיִּֽתְגָּעֲשׁ֖וּ כִּי־חָ֥רָה לֽוֹ׃
+(ותגעש) [וַיִּתְגָּעַ֤שׁ] וַתִּרְעַשׁ֙ הָאָ֔רֶץ מוֹסְד֥וֹת הַשָּׁמַ֖יִם יִרְגָּ֑זוּ וַיִּֽתְגָּעֲשׁ֖וּ כִּי־חָ֥רָה לֽוֹ׃
 
 
 The world shook and shuddered, the pillars of heaven trembled. They shook when God became angry:
@@ -6560,7 +6560,7 @@ The world shook and shuddered, the pillars of heaven trembled. They shook when G
 [https://torahapp.org/share/book/II%20Samuel/r/22:9](https://torahapp.org/share/book/II%20Samuel/r/22:9)
 
 
-עָלָ֤ה עָשָׁן֙ בְּאַפּ֔וֹ וְאֵ֥שׁ מִפִּ֖יו תֹּאכֵ֑לגֶּחָלִ֖ים בָּעֲר֥וּ מִמֶּֽנּוּ׃
+עָלָ֤ה עָשָׁן֙ בְּאַפּ֔וֹ וְאֵ֥שׁ מִפִּ֖יו תֹּאכֵ֑ל גֶּחָלִ֖ים בָּעֲר֥וּ מִמֶּֽנּוּ׃
 
 
 Smoke rose from His nostrils, fire from His mouth consumed [the wicked]. Coals flamed forth from Him.
@@ -6571,7 +6571,7 @@ Smoke rose from His nostrils, fire from His mouth consumed [the wicked]. Coals f
 [https://torahapp.org/share/book/II%20Samuel/r/22:10](https://torahapp.org/share/book/II%20Samuel/r/22:10)
 
 
-וַיֵּ֥ט שָׁמַ֖יִם וַיֵּרַ֑דוַעֲרָפֶ֖ל תַּ֥חַת רַגְלָֽיו׃
+וַיֵּ֥ט שָׁמַ֖יִם וַיֵּרַ֑ד וַעֲרָפֶ֖ל תַּ֥חַת רַגְלָֽיו׃
 
 
 He bent heaven and descended and clouds of darkness were beneath His feet.
@@ -6582,7 +6582,7 @@ He bent heaven and descended and clouds of darkness were beneath His feet.
 [https://torahapp.org/share/book/II%20Samuel/r/22:11](https://torahapp.org/share/book/II%20Samuel/r/22:11)
 
 
-וַיִּרְכַּ֥ב עַל־כְּר֖וּב וַיָּעֹ֑ףוַיֵּרָ֖א עַל־כַּנְפֵי־רֽוּחַ׃
+וַיִּרְכַּ֥ב עַל־כְּר֖וּב וַיָּעֹ֑ף וַיֵּרָ֖א עַל־כַּנְפֵי־רֽוּחַ׃
 
 
 He rode on a cherub and flew, He was seen on wings of wind.
@@ -6593,7 +6593,7 @@ He rode on a cherub and flew, He was seen on wings of wind.
 [https://torahapp.org/share/book/II%20Samuel/r/22:12](https://torahapp.org/share/book/II%20Samuel/r/22:12)
 
 
-וַיָּ֥שֶׁת חֹ֛שֶׁךְ סְבִיבֹתָ֖יו סֻכּ֑וֹתחַֽשְׁרַת־מַ֖יִם עָבֵ֥י שְׁחָקִֽים׃
+וַיָּ֥שֶׁת חֹ֛שֶׁךְ סְבִיבֹתָ֖יו סֻכּ֑וֹת חַֽשְׁרַת־מַ֖יִם עָבֵ֥י שְׁחָקִֽים׃
 
 
 He put [a protective] darkness around His shelter, abundant waters, thick clouds of the sky.
@@ -6637,7 +6637,7 @@ He shot arrows and scattered [the enemy] [He sent forth] lightning and terrified
 [https://torahapp.org/share/book/II%20Samuel/r/22:16](https://torahapp.org/share/book/II%20Samuel/r/22:16)
 
 
-וַיֵּֽרָאוּ֙ אֲפִ֣קֵי יָ֔ם יִגָּל֖וּ מֹסְד֣וֹת תֵּבֵ֑לבְּגַעֲרַ֣ת יְהֹוָ֔ה מִנִּשְׁמַ֖ת ר֥וּחַ אַפּֽוֹ׃
+וַיֵּֽרָאוּ֙ אֲפִ֣קֵי יָ֔ם יִגָּל֖וּ מֹסְד֣וֹת תֵּבֵ֑ל בְּגַעֲרַ֣ת יְהֹוָ֔ה מִנִּשְׁמַ֖ת ר֥וּחַ אַפּֽוֹ׃
 
 
 The bed of the ocean appeared, and the foundations of the earth were revealed by Adonoy's [commanding] shout, by the wind blowing from His nostrils.
@@ -6648,7 +6648,7 @@ The bed of the ocean appeared, and the foundations of the earth were revealed by
 [https://torahapp.org/share/book/II%20Samuel/r/22:17](https://torahapp.org/share/book/II%20Samuel/r/22:17)
 
 
-יִשְׁלַ֥ח מִמָּר֖וֹם יִקָּחֵ֑נִייַֽמְשֵׁ֖נִי מִמַּ֥יִם רַבִּֽים׃
+יִשְׁלַ֥ח מִמָּר֖וֹם יִקָּחֵ֑נִי יַֽמְשֵׁ֖נִי מִמַּ֥יִם רַבִּֽים׃
 
 
 He delivers [salvation] from on high, He took me away [from my enemies]. He plucked me out of mighty waters.
@@ -6659,7 +6659,7 @@ He delivers [salvation] from on high, He took me away [from my enemies]. He pluc
 [https://torahapp.org/share/book/II%20Samuel/r/22:18](https://torahapp.org/share/book/II%20Samuel/r/22:18)
 
 
-יַצִּילֵ֕נִי מֵאֹיְבִ֖י עָ֑זמִשֹּׂ֣נְאַ֔י כִּ֥י אָמְצ֖וּ מִמֶּֽנִּי׃
+יַצִּילֵ֕נִי מֵאֹיְבִ֖י עָ֑ז מִשֹּׂ֣נְאַ֔י כִּ֥י אָמְצ֖וּ מִמֶּֽנִּי׃
 
 
 He saved me from my mighty enemy, and from those who hate me for they were too powerful for me.
@@ -6725,7 +6725,7 @@ Because all his judgments were before me, and His statutes, I did not turn from.
 [https://torahapp.org/share/book/II%20Samuel/r/22:24](https://torahapp.org/share/book/II%20Samuel/r/22:24)
 
 
-וָאֶהְיֶ֥ה תָמִ֖ים ל֑וֹוָאֶשְׁתַּמְּרָ֖ה מֵעֲוֺנִֽי׃
+וָאֶהְיֶ֥ה תָמִ֖ים ל֑וֹ וָאֶשְׁתַּמְּרָ֖ה מֵעֲוֺנִֽי׃
 
 
 I was wholehearted with Him, and guarded myself from sinning.
@@ -6736,7 +6736,7 @@ I was wholehearted with Him, and guarded myself from sinning.
 [https://torahapp.org/share/book/II%20Samuel/r/22:25](https://torahapp.org/share/book/II%20Samuel/r/22:25)
 
 
-וַיָּ֧שֶׁב יְהֹוָ֛ה לִ֖י כְּצִדְקָתִ֑יכְּבֹרִ֖י לְנֶ֥גֶד עֵינָֽיו׃
+וַיָּ֧שֶׁב יְהֹוָ֛ה לִ֖י כְּצִדְקָתִ֑י כְּבֹרִ֖י לְנֶ֥גֶד עֵינָֽיו׃
 
 
 Adonoy compensated me according to my righteous and my purity in His eyes.
@@ -6747,7 +6747,7 @@ Adonoy compensated me according to my righteous and my purity in His eyes.
 [https://torahapp.org/share/book/II%20Samuel/r/22:26](https://torahapp.org/share/book/II%20Samuel/r/22:26)
 
 
-עִם־חָסִ֖יד תִּתְחַסָּ֑דעִם־גִּבּ֥וֹר תָּמִ֖ים תִּתַּמָּֽם׃
+עִם־חָסִ֖יד תִּתְחַסָּ֑ד עִם־גִּבּ֥וֹר תָּמִ֖ים תִּתַּמָּֽם׃
 
 
 With the devout, you are kind, with the wholehearted, You are wholehearted.
@@ -6758,7 +6758,7 @@ With the devout, you are kind, with the wholehearted, You are wholehearted.
 [https://torahapp.org/share/book/II%20Samuel/r/22:27](https://torahapp.org/share/book/II%20Samuel/r/22:27)
 
 
-עִם־נָבָ֖ר תִּתָּבָ֑רוְעִם־עִקֵּ֖שׁ תִּתַּפָּֽל׃
+עִם־נָבָ֖ר תִּתָּבָ֑ר וְעִם־עִקֵּ֖שׁ תִּתַּפָּֽל׃
 
 
 With the pure, You are pure, and with those who are deviant You act perversely.
@@ -6769,7 +6769,7 @@ With the pure, You are pure, and with those who are deviant You act perversely.
 [https://torahapp.org/share/book/II%20Samuel/r/22:28](https://torahapp.org/share/book/II%20Samuel/r/22:28)
 
 
-וְאֶת־עַ֥ם עָנִ֖י תּוֹשִׁ֑יעַוְעֵינֶ֥יךָ עַל־רָמִ֖ים תַּשְׁפִּֽיל׃
+וְאֶת־עַ֥ם עָנִ֖י תּוֹשִׁ֑יעַ וְעֵינֶ֥יךָ עַל־רָמִ֖ים תַּשְׁפִּֽיל׃
 
 
 You deliver an afflicted people And Your eyes are upon the haughty to humble them.
@@ -6780,7 +6780,7 @@ You deliver an afflicted people And Your eyes are upon the haughty to humble the
 [https://torahapp.org/share/book/II%20Samuel/r/22:29](https://torahapp.org/share/book/II%20Samuel/r/22:29)
 
 
-כִּֽי־אַתָּ֥ה נֵירִ֖י יְהֹוָ֑הוַיהֹוָ֖ה יַגִּ֥יהַּ חׇשְׁכִּֽי׃
+כִּֽי־אַתָּ֥ה נֵירִ֖י יְהֹוָ֑ה וַיהֹוָ֖ה יַגִּ֥יהַּ חׇשְׁכִּֽי׃
 
 
 For You are my light, Adonoy and Adonoy will brighten my darkness.
@@ -6791,7 +6791,7 @@ For You are my light, Adonoy and Adonoy will brighten my darkness.
 [https://torahapp.org/share/book/II%20Samuel/r/22:30](https://torahapp.org/share/book/II%20Samuel/r/22:30)
 
 
-כִּ֥י בְכָ֖ה אָר֣וּץ גְּד֑וּדבֵּאלֹהַ֖י אֲדַלֶּג־שֽׁוּר׃
+כִּ֥י בְכָ֖ה אָר֣וּץ גְּד֑וּד בֵּאלֹהַ֖י אֲדַלֶּג־שֽׁוּר׃
 
 
 With Your [help] I will overrun [enemy] troops, with [the aid of] my God I will scale a wall.
@@ -6802,7 +6802,7 @@ With Your [help] I will overrun [enemy] troops, with [the aid of] my God I will 
 [https://torahapp.org/share/book/II%20Samuel/r/22:31](https://torahapp.org/share/book/II%20Samuel/r/22:31)
 
 
-הָאֵ֖ל תָּמִ֣ים דַּרְכּ֑וֹ אִמְרַ֤ת יְהֹוָה֙ צְרוּפָ֔המָגֵ֣ן ה֔וּא לְכֹ֖ל הַחֹסִ֥ים בּֽוֹ׃
+הָאֵ֖ל תָּמִ֣ים דַּרְכּ֑וֹ אִמְרַ֤ת יְהֹוָה֙ צְרוּפָ֔ה מָגֵ֣ן ה֔וּא לְכֹ֖ל הַחֹסִ֥ים בּֽוֹ׃
 
 
 God Whose way is perfect, the word of Adonoy is refined. He is the shield of all those who seek refuge in Him.
@@ -6813,7 +6813,7 @@ God Whose way is perfect, the word of Adonoy is refined. He is the shield of all
 [https://torahapp.org/share/book/II%20Samuel/r/22:32](https://torahapp.org/share/book/II%20Samuel/r/22:32)
 
 
-כִּ֥י מִי־אֵ֖ל מִבַּלְעֲדֵ֣י יְהֹוָ֑הוּמִ֥י צ֖וּר מִֽבַּלְעֲדֵ֥י אֱלֹהֵֽינוּ׃
+כִּ֥י מִי־אֵ֖ל מִבַּלְעֲדֵ֣י יְהֹוָ֑ה וּמִ֥י צ֖וּר מִֽבַּלְעֲדֵ֥י אֱלֹהֵֽינוּ׃
 
 
 For who is mighty other then Adonoy? And who is a Protector other then our God?
@@ -6824,7 +6824,7 @@ For who is mighty other then Adonoy? And who is a Protector other then our God?
 [https://torahapp.org/share/book/II%20Samuel/r/22:33](https://torahapp.org/share/book/II%20Samuel/r/22:33)
 
 
-הָאֵ֥ל מָעוּזִּ֖י חָ֑יִלוַיַּתֵּ֥ר תָּמִ֖ים (דרכו) [דַּרְכִּֽי]׃
+הָאֵ֥ל מָעוּזִּ֖י חָ֑יִל וַיַּתֵּ֥ר תָּמִ֖ים (דרכו) [דַּרְכִּֽי]׃
 
 
 The Almighty who empowered me with strength and cleared my path to perfection.
@@ -6835,7 +6835,7 @@ The Almighty who empowered me with strength and cleared my path to perfection.
 [https://torahapp.org/share/book/II%20Samuel/r/22:34](https://torahapp.org/share/book/II%20Samuel/r/22:34)
 
 
-מְשַׁוֶּ֥ה (רגליו) [רַגְלַ֖י] כָּאַיָּל֑וֹתוְעַ֥ל בָּמֹתַ֖י יַעֲמִדֵֽנִי׃
+מְשַׁוֶּ֥ה (רגליו) [רַגְלַ֖י] כָּאַיָּל֑וֹת וְעַ֥ל בָּמֹתַ֖י יַעֲמִדֵֽנִי׃
 
 
 He made my feet like [those of] deer and placed me on the heights.
@@ -6846,7 +6846,7 @@ He made my feet like [those of] deer and placed me on the heights.
 [https://torahapp.org/share/book/II%20Samuel/r/22:35](https://torahapp.org/share/book/II%20Samuel/r/22:35)
 
 
-מְלַמֵּ֥ד יָדַ֖י לַמִּלְחָמָ֑הוְנִחַ֥ת קֶשֶׁת־נְחוּשָׁ֖ה זְרֹעֹתָֽי׃
+מְלַמֵּ֥ד יָדַ֖י לַמִּלְחָמָ֑ה וְנִחַ֥ת קֶשֶׁת־נְחוּשָׁ֖ה זְרֹעֹתָֽי׃
 
 
 He trained my hands for war, my arms to bend a copper bow.
@@ -6879,7 +6879,7 @@ You have expanded my stride beneath me and [nevertheless] my ankles did not slip
 [https://torahapp.org/share/book/II%20Samuel/r/22:38](https://torahapp.org/share/book/II%20Samuel/r/22:38)
 
 
-אֶרְדְּפָ֥ה אֹיְבַ֖י וָאַשְׁמִידֵ֑םוְלֹ֥א אָשׁ֖וּב עַד־כַּלּוֹתָֽם׃
+אֶרְדְּפָ֥ה אֹיְבַ֖י וָאַשְׁמִידֵ֑ם וְלֹ֥א אָשׁ֖וּב עַד־כַּלּוֹתָֽם׃
 
 
 I have pursued my enemies and destroyed them and I did not return until they were consumed.
@@ -6890,7 +6890,7 @@ I have pursued my enemies and destroyed them and I did not return until they wer
 [https://torahapp.org/share/book/II%20Samuel/r/22:39](https://torahapp.org/share/book/II%20Samuel/r/22:39)
 
 
-וָאֲכַלֵּ֥ם וָאֶמְחָצֵ֖ם וְלֹ֣א יְקוּמ֑וּןוַֽיִּפְּל֖וּ תַּ֥חַת רַגְלָֽי׃
+וָאֲכַלֵּ֥ם וָאֶמְחָצֵ֖ם וְלֹ֣א יְקוּמ֑וּן וַֽיִּפְּל֖וּ תַּ֥חַת רַגְלָֽי׃
 
 
 I have consumed them, I will strike them and they will not get up. and they fell beneath my feet.
@@ -6901,7 +6901,7 @@ I have consumed them, I will strike them and they will not get up. and they fell
 [https://torahapp.org/share/book/II%20Samuel/r/22:40](https://torahapp.org/share/book/II%20Samuel/r/22:40)
 
 
-וַתַּזְרֵ֥נִי חַ֖יִל לַמִּלְחָמָ֑התַּכְרִ֥יעַ קָמַ֖י תַּחְתֵּֽנִי׃
+וַתַּזְרֵ֥נִי חַ֖יִל לַמִּלְחָמָ֑ה תַּכְרִ֥יעַ קָמַ֖י תַּחְתֵּֽנִי׃
 
 
 You infused me with strength for the battles, You caused my enemies to fall beneath me.
@@ -6934,7 +6934,7 @@ They cried out but there was no one to deliver them [they cried] to Adonoy but H
 [https://torahapp.org/share/book/II%20Samuel/r/22:43](https://torahapp.org/share/book/II%20Samuel/r/22:43)
 
 
-וְאֶשְׁחָקֵ֖ם כַּעֲפַר־אָ֑רֶץכְּטִיט־חוּצ֥וֹת אֲדִקֵּ֖ם אֶרְקָעֵֽם׃
+וְאֶשְׁחָקֵ֖ם כַּעֲפַר־אָ֑רֶץ כְּטִיט־חוּצ֥וֹת אֲדִקֵּ֖ם אֶרְקָעֵֽם׃
 
 
 I crushed them like the dust of the earth, like the mud in the streets I ground them, I trampled them.
@@ -6945,7 +6945,7 @@ I crushed them like the dust of the earth, like the mud in the streets I ground 
 [https://torahapp.org/share/book/II%20Samuel/r/22:44](https://torahapp.org/share/book/II%20Samuel/r/22:44)
 
 
-וַֽתְּפַלְּטֵ֔נִי מֵרִיבֵ֖י עַמִּ֑י תִּשְׁמְרֵ֙נִי֙ לְרֹ֣אשׁ גּוֹיִ֔םעַ֥ם לֹא־יָדַ֖עְתִּי יַעַבְדֻֽנִי׃
+וַֽתְּפַלְּטֵ֔נִי מֵרִיבֵ֖י עַמִּ֑י תִּשְׁמְרֵ֙נִי֙ לְרֹ֣אשׁ גּוֹיִ֔ם עַ֥ם לֹא־יָדַ֖עְתִּי יַעַבְדֻֽנִי׃
 
 
 You rescued me from the antagonists among my people. You preserved me to be a leader of nations, A people that I did not [even] know serves me.
@@ -6978,7 +6978,7 @@ Foreign people will wither, and become lame from [the agony of] their imprisonme
 [https://torahapp.org/share/book/II%20Samuel/r/22:47](https://torahapp.org/share/book/II%20Samuel/r/22:47)
 
 
-חַי־יְהֹוָ֖ה וּבָר֣וּךְ צוּרִ֑יוְיָרֻ֕ם אֱלֹהֵ֖י צ֥וּר יִשְׁעִֽי׃
+חַי־יְהֹוָ֖ה וּבָר֣וּךְ צוּרִ֑י וְיָרֻ֕ם אֱלֹהֵ֖י צ֥וּר יִשְׁעִֽי׃
 
 
 Adonoy lives, and blessed is [protecting] Rock, and exalted is God, my (Rock) and my Saviour.
@@ -6989,7 +6989,7 @@ Adonoy lives, and blessed is [protecting] Rock, and exalted is God, my (Rock) an
 [https://torahapp.org/share/book/II%20Samuel/r/22:48](https://torahapp.org/share/book/II%20Samuel/r/22:48)
 
 
-הָאֵ֕ל הַנֹּתֵ֥ן נְקָמֹ֖ת לִ֑יוּמֹרִ֥יד עַמִּ֖ים תַּחְתֵּֽנִי׃
+הָאֵ֕ל הַנֹּתֵ֥ן נְקָמֹ֖ת לִ֑י וּמֹרִ֥יד עַמִּ֖ים תַּחְתֵּֽנִי׃
 
 
 Almighty, Who avenges me [of my enemies] and subdues peoples beneath me.
@@ -7000,7 +7000,7 @@ Almighty, Who avenges me [of my enemies] and subdues peoples beneath me.
 [https://torahapp.org/share/book/II%20Samuel/r/22:49](https://torahapp.org/share/book/II%20Samuel/r/22:49)
 
 
-וּמוֹצִיאִ֖י מֵאֹֽיְבָ֑י וּמִקָּמַי֙ תְּר֣וֹמְמֵ֔נִימֵאִ֥ישׁ חֲמָסִ֖ים תַּצִּילֵֽנִי׃
+וּמוֹצִיאִ֖י מֵאֹֽיְבָ֑י וּמִקָּמַי֙ תְּר֣וֹמְמֵ֔נִי מֵאִ֥ישׁ חֲמָסִ֖ים תַּצִּילֵֽנִי׃
 
 
 You extract me from my enemies' [clutches], You lift me above those who rise against me. You save me from violent men.
@@ -7011,7 +7011,7 @@ You extract me from my enemies' [clutches], You lift me above those who rise aga
 [https://torahapp.org/share/book/II%20Samuel/r/22:50](https://torahapp.org/share/book/II%20Samuel/r/22:50)
 
 
-עַל־כֵּ֛ן אוֹדְךָ֥ יְהֹוָ֖ה בַּגּוֹיִ֑םוּלְשִׁמְךָ֖ אֲזַמֵּֽר׃
+עַל־כֵּ֛ן אוֹדְךָ֥ יְהֹוָ֖ה בַּגּוֹיִ֑ם וּלְשִׁמְךָ֖ אֲזַמֵּֽר׃
 
 
 Therefore I will laud You, Adonoy, among the nations and I will sing to Your Name.
@@ -7022,7 +7022,7 @@ Therefore I will laud You, Adonoy, among the nations and I will sing to Your Nam
 [https://torahapp.org/share/book/II%20Samuel/r/22:51](https://torahapp.org/share/book/II%20Samuel/r/22:51)
 
 
-(מגדיל) [מִגְדּ֖וֹל] יְשׁוּע֣וֹת מַלְכּ֑וֹ וְעֹֽשֶׂה־חֶ֧סֶד לִמְשִׁיח֛וֹלְדָוִ֥ד וּלְזַרְע֖וֹ עַד־עוֹלָֽם׃{פ}
+(מגדיל) [מִגְדּ֖וֹל] יְשׁוּע֣וֹת מַלְכּ֑וֹ וְעֹֽשֶׂה־חֶ֧סֶד לִמְשִׁיח֛וֹ לְדָוִ֥ד וּלְזַרְע֖וֹ עַד־עוֹלָֽם׃ {פ}
 
 
 He delivers great salvation to His king, and bestows kindness upon His anointed one, to Dovid and his children for eternity.
@@ -7102,7 +7102,7 @@ The wicked's [kingdoms] are all like an itinerant thorn unable to be held in one
 [https://torahapp.org/share/book/II%20Samuel/r/23:7](https://torahapp.org/share/book/II%20Samuel/r/23:7)
 
 
-וְאִישׁ֙ יִגַּ֣ע בָּהֶ֔ם יִמָּלֵ֥א בַרְזֶ֖ל וְעֵ֣ץ חֲנִ֑ית וּבָאֵ֕שׁ שָׂר֥וֹף יִשָּׂרְפ֖וּ בַּשָּֽׁבֶת׃{פ}
+וְאִישׁ֙ יִגַּ֣ע בָּהֶ֔ם יִמָּלֵ֥א בַרְזֶ֖ל וְעֵ֣ץ חֲנִ֑ית וּבָאֵ֕שׁ שָׂר֥וֹף יִשָּׂרְפ֖וּ בַּשָּֽׁבֶת׃ {פ}
 
 
 Any man [wanting] to touch them must be armed with iron and with the handle of a spear. They will be completely burnt, totally consumed by the fire.
@@ -7113,7 +7113,7 @@ Any man [wanting] to touch them must be armed with iron and with the handle of a
 [https://torahapp.org/share/book/II%20Samuel/r/23:8](https://torahapp.org/share/book/II%20Samuel/r/23:8)
 
 
-אֵ֛לֶּה שְׁמ֥וֹת הַגִּבֹּרִ֖ים אֲשֶׁ֣ר לְדָוִ֑ד יֹשֵׁ֨ב בַּשֶּׁ֜בֶת תַּחְכְּמֹנִ֣י**׀** רֹ֣אשׁ הַשָּׁלִשִׁ֗י ה֚וּא עֲדִינ֣וֹ (העצנו) [הָֽעֶצְנִ֔י] עַל־שְׁמֹנֶ֥ה מֵא֛וֹת חָלָ֖ל בְּפַ֥עַם (אחד) [אֶחָֽת]׃{ס}
+אֵ֛לֶּה שְׁמ֥וֹת הַגִּבֹּרִ֖ים אֲשֶׁ֣ר לְדָוִ֑ד יֹשֵׁ֨ב בַּשֶּׁ֜בֶת תַּחְכְּמֹנִ֣י **׀** רֹ֣אשׁ הַשָּׁלִשִׁ֗י ה֚וּא עֲדִינ֣וֹ (העצנו) [הָֽעֶצְנִ֔י] עַל־שְׁמֹנֶ֥ה מֵא֛וֹת חָלָ֖ל בְּפַ֥עַם (אחד) [אֶחָֽת]׃ {ס}
 
 
 These are the names of the mighty men that were with Dovid. The man who sat in the council of wisdom, who was unique in three areas was Adino the Etzonite. He killed eight hundred men in one [battle].
@@ -7135,7 +7135,7 @@ After him was Elozor, the son of Dodo, the son of Achochi, one of the three migh
 [https://torahapp.org/share/book/II%20Samuel/r/23:10](https://torahapp.org/share/book/II%20Samuel/r/23:10)
 
 
-ה֣וּא קָם֩ וַיַּ֨ךְ בַּפְּלִשְׁתִּ֜ים עַ֣ד**׀** כִּֽי־יָגְעָ֣ה יָד֗וֹ וַתִּדְבַּ֤ק יָדוֹ֙ אֶל־הַחֶ֔רֶב וַיַּ֧עַשׂ יְהֹוָ֛ה תְּשׁוּעָ֥ה גְדוֹלָ֖ה בַּיּ֣וֹם הַה֑וּא וְהָעָ֛ם יָשֻׁ֥בוּ אַחֲרָ֖יו אַךְ־לְפַשֵּֽׁט׃{ס}
+ה֣וּא קָם֩ וַיַּ֨ךְ בַּפְּלִשְׁתִּ֜ים עַ֣ד **׀** כִּֽי־יָגְעָ֣ה יָד֗וֹ וַתִּדְבַּ֤ק יָדוֹ֙ אֶל־הַחֶ֔רֶב וַיַּ֧עַשׂ יְהֹוָ֛ה תְּשׁוּעָ֥ה גְדוֹלָ֖ה בַּיּ֣וֹם הַה֑וּא וְהָעָ֛ם יָשֻׁ֥בוּ אַחֲרָ֖יו אַךְ־לְפַשֵּֽׁט׃ {ס}
 
 
 He got up and struck the Pelishtim until his hand tired and his hand stuck to the sword. Adonoy brought great salvation on that day. The [rest of the] people returned after him but only to strip [the corpses].
@@ -7157,7 +7157,7 @@ After him was Shamoh, the son of Ogaih from the mountain. The Pelishtim gathered
 [https://torahapp.org/share/book/II%20Samuel/r/23:12](https://torahapp.org/share/book/II%20Samuel/r/23:12)
 
 
-וַיִּתְיַצֵּ֤ב בְּתוֹךְ־הַחֶלְקָה֙ וַיַּצִּילֶ֔הָ וַיַּ֖ךְ אֶת־פְּלִשְׁתִּ֑ים וַיַּ֥עַשׂ יְהֹוָ֖ה תְּשׁוּעָ֥ה גְדוֹלָֽה׃{ס}
+וַיִּתְיַצֵּ֤ב בְּתוֹךְ־הַחֶלְקָה֙ וַיַּצִּילֶ֔הָ וַיַּ֖ךְ אֶת־פְּלִשְׁתִּ֑ים וַיַּ֥עַשׂ יְהֹוָ֖ה תְּשׁוּעָ֥ה גְדוֹלָֽה׃ {ס}
 
 
 He [Shamoh] stood in this field and saved it. and he struck the Pelishtim. And Adonoy brought a great salvation.
@@ -7190,7 +7190,7 @@ Dovid was then in the fortress and a contingent of Pelishtim was then in Beis Le
 [https://torahapp.org/share/book/II%20Samuel/r/23:15](https://torahapp.org/share/book/II%20Samuel/r/23:15)
 
 
-וַיִּתְאַוֶּ֥ה דָוִ֖ד וַיֹּאמַ֑ר מִ֚י יַשְׁקֵ֣נִי מַ֔יִם מִבֹּ֥אר בֵּֽית־לֶ֖חֶם אֲשֶׁ֥ר בַּשָּֽׁעַר׃{ס}
+וַיִּתְאַוֶּ֥ה דָוִ֖ד וַיֹּאמַ֑ר מִ֚י יַשְׁקֵ֣נִי מַ֔יִם מִבֹּ֥אר בֵּֽית־לֶ֖חֶם אֲשֶׁ֥ר בַּשָּֽׁעַר׃ {ס}
 
 
 Dovid desired [something] and said, "Who will give me water to drink from the well of Beis Lechem that is at the gate?"
@@ -7212,7 +7212,7 @@ The three warriors broke into the Pelishtim camp and drew water from the well of
 [https://torahapp.org/share/book/II%20Samuel/r/23:17](https://torahapp.org/share/book/II%20Samuel/r/23:17)
 
 
-וַיֹּ֡אמֶר חָלִ֩ילָה֩ לִּ֨י יְהֹוָ֜ה מֵעֲשֹׂ֣תִי זֹ֗את הֲדַ֤ם הָאֲנָשִׁים֙ הַהֹלְכִ֣ים בְּנַפְשׁוֹתָ֔ם וְלֹ֥א אָבָ֖ה לִשְׁתּוֹתָ֑ם אֵ֣לֶּה עָשׂ֔וּ שְׁלֹ֖שֶׁת הַגִּבֹּרִֽים׃{ס}
+וַיֹּ֡אמֶר חָלִ֩ילָה֩ לִּ֨י יְהֹוָ֜ה מֵעֲשֹׂ֣תִי זֹ֗את הֲדַ֤ם הָאֲנָשִׁים֙ הַהֹלְכִ֣ים בְּנַפְשׁוֹתָ֔ם וְלֹ֥א אָבָ֖ה לִשְׁתּוֹתָ֑ם אֵ֣לֶּה עָשׂ֔וּ שְׁלֹ֖שֶׁת הַגִּבֹּרִֽים׃ {ס}
 
 
 he said, "Far be it from me, Adonoy, to do this. [Do I want] the blood of [these] who risked their lives?" therefore he did not drink [the water]. This is what these three warriors did.
@@ -7223,7 +7223,7 @@ he said, "Far be it from me, Adonoy, to do this. [Do I want] the blood of [these
 [https://torahapp.org/share/book/II%20Samuel/r/23:18](https://torahapp.org/share/book/II%20Samuel/r/23:18)
 
 
-וַאֲבִישַׁ֞י אֲחִ֣י**׀** יוֹאָ֣ב בֶּן־צְרוּיָ֗ה ה֚וּא רֹ֣אשׁ (השלשי) [הַשְּׁלֹשָׁ֔ה] וְהוּא֙ עוֹרֵ֣ר אֶת־חֲנִית֔וֹ עַל־שְׁלֹ֥שׁ מֵא֖וֹת חָלָ֑ל וְלוֹ־שֵׁ֖ם בַּשְּׁלֹשָֽׁה׃
+וַאֲבִישַׁ֞י אֲחִ֣י **׀** יוֹאָ֣ב בֶּן־צְרוּיָ֗ה ה֚וּא רֹ֣אשׁ (השלשי) [הַשְּׁלֹשָׁ֔ה] וְהוּא֙ עוֹרֵ֣ר אֶת־חֲנִית֔וֹ עַל־שְׁלֹ֥שׁ מֵא֖וֹת חָלָ֑ל וְלוֹ־שֵׁ֖ם בַּשְּׁלֹשָֽׁה׃
 
 
 And Avishai, the brother of Yoav, the son of Tsruyoh was the leader of the three. He swung his spear and killed three hundred men. His name was best known of the three.
@@ -7234,7 +7234,7 @@ And Avishai, the brother of Yoav, the son of Tsruyoh was the leader of the three
 [https://torahapp.org/share/book/II%20Samuel/r/23:19](https://torahapp.org/share/book/II%20Samuel/r/23:19)
 
 
-מִן־הַשְּׁלֹשָׁה֙ הֲכִ֣י נִכְבָּ֔ד וַיְהִ֥י לָהֶ֖ם לְשָׂ֑ר וְעַד־הַשְּׁלֹשָׁ֖ה לֹא־בָֽא׃{ס}
+מִן־הַשְּׁלֹשָׁה֙ הֲכִ֣י נִכְבָּ֔ד וַיְהִ֥י לָהֶ֖ם לְשָׂ֑ר וְעַד־הַשְּׁלֹשָׁ֖ה לֹא־בָֽא׃ {ס}
 
 
 Of the three, he was most honored and was their leader but he did not reach [the status] of the first three.
@@ -7278,7 +7278,7 @@ These things did Benoyohu, the son of Yehoydoh do, his name was best known of th
 [https://torahapp.org/share/book/II%20Samuel/r/23:23](https://torahapp.org/share/book/II%20Samuel/r/23:23)
 
 
-מִן־הַשְּׁלֹשִׁ֣ים נִכְבָּ֔ד וְאֶל־הַשְּׁלֹשָׁ֖ה לֹא־בָ֑א וַיְשִׂמֵ֥הוּ דָוִ֖ד אֶל־מִשְׁמַעְתּֽוֹ׃{ס}
+מִן־הַשְּׁלֹשִׁ֣ים נִכְבָּ֔ד וְאֶל־הַשְּׁלֹשָׁ֖ה לֹא־בָ֑א וַיְשִׂמֵ֥הוּ דָוִ֖ד אֶל־מִשְׁמַעְתּֽוֹ׃ {ס}
 
 
 Most honoured of the thirty but he did not reach [the status] of the first three. Dovid made him his aide.
@@ -7289,7 +7289,7 @@ Most honoured of the thirty but he did not reach [the status] of the first three
 [https://torahapp.org/share/book/II%20Samuel/r/23:24](https://torahapp.org/share/book/II%20Samuel/r/23:24)
 
 
-עֲשָׂהאֵ֥ל אֲחִֽי־יוֹאָ֖ב בַּשְּׁלֹשִׁ֑ים אֶלְחָנָ֥ן בֶּן־דֹּד֖וֹ בֵּ֥ית לָֽחֶם׃{ס}
+עֲשָׂהאֵ֥ל אֲחִֽי־יוֹאָ֖ב בַּשְּׁלֹשִׁ֑ים אֶלְחָנָ֥ן בֶּן־דֹּד֖וֹ בֵּ֥ית לָֽחֶם׃ {ס}
 
 
 Asoel, Yoav's brother [was one] of the thirty [as was] Elchonon, the son of Dodo [from] Beis Lochem.
@@ -7300,7 +7300,7 @@ Asoel, Yoav's brother [was one] of the thirty [as was] Elchonon, the son of Dodo
 [https://torahapp.org/share/book/II%20Samuel/r/23:25](https://torahapp.org/share/book/II%20Samuel/r/23:25)
 
 
-שַׁמָּה֙ הַחֲרֹדִ֔י{ס}אֱלִיקָ֖א הַחֲרֹדִֽי׃{ס}
+שַׁמָּה֙ הַחֲרֹדִ֔י {ס} אֱלִיקָ֖א הַחֲרֹדִֽי׃ {ס}
 
 
 Shamoh the Charodite, Elikoh the Charodite.
@@ -7311,7 +7311,7 @@ Shamoh the Charodite, Elikoh the Charodite.
 [https://torahapp.org/share/book/II%20Samuel/r/23:26](https://torahapp.org/share/book/II%20Samuel/r/23:26)
 
 
-חֶ֚לֶץ הַפַּלְטִ֔י{ס}עִירָ֥א בֶן־עִקֵּ֖שׁ{ס}הַתְּקוֹעִֽי׃{ס}
+חֶ֚לֶץ הַפַּלְטִ֔י {ס} עִירָ֥א בֶן־עִקֵּ֖שׁ {ס} הַתְּקוֹעִֽי׃ {ס}
 
 
 Cheletz the Paltite, Iroh, the son of Ikeish, the Tokite
@@ -7322,7 +7322,7 @@ Cheletz the Paltite, Iroh, the son of Ikeish, the Tokite
 [https://torahapp.org/share/book/II%20Samuel/r/23:27](https://torahapp.org/share/book/II%20Samuel/r/23:27)
 
 
-אֲבִיעֶ֙זֶר֙ הָעַנְּתֹתִ֔י{ס}מְבֻנַּ֖י הַחֻשָׁתִֽי׃{ס}
+אֲבִיעֶ֙זֶר֙ הָעַנְּתֹתִ֔י {ס} מְבֻנַּ֖י הַחֻשָׁתִֽי׃ {ס}
 
 
 Aviezer the Ansosite, Mevunai the Chushosite.
@@ -7333,7 +7333,7 @@ Aviezer the Ansosite, Mevunai the Chushosite.
 [https://torahapp.org/share/book/II%20Samuel/r/23:28](https://torahapp.org/share/book/II%20Samuel/r/23:28)
 
 
-צַלְמוֹן֙ הָאֲחֹחִ֔י{ס}מַהְרַ֖י הַנְּטֹפָתִֽי׃{ס}
+צַלְמוֹן֙ הָאֲחֹחִ֔י {ס} מַהְרַ֖י הַנְּטֹפָתִֽי׃ {ס}
 
 
 Tsalmon the Achochite Mahary the Netophosite.
@@ -7344,7 +7344,7 @@ Tsalmon the Achochite Mahary the Netophosite.
 [https://torahapp.org/share/book/II%20Samuel/r/23:29](https://torahapp.org/share/book/II%20Samuel/r/23:29)
 
 
-חֵ֥לֶב בֶּֽן־בַּעֲנָ֖ה הַנְּטֹפָתִ֑י{ס}אִתַּי֙ בֶּן־רִיבַ֔י מִגִּבְעַ֖ת בְּנֵ֥י בִנְיָמִֽן׃{ס}
+חֵ֥לֶב בֶּֽן־בַּעֲנָ֖ה הַנְּטֹפָתִ֑י {ס} אִתַּי֙ בֶּן־רִיבַ֔י מִגִּבְעַ֖ת בְּנֵ֥י בִנְיָמִֽן׃ {ס}
 
 
 Cheilev, the son Ba'anoh the Netophosite, Itai, the son of Rivai from the valley of Bnai Binyomin.
@@ -7355,7 +7355,7 @@ Cheilev, the son Ba'anoh the Netophosite, Itai, the son of Rivai from the valley
 [https://torahapp.org/share/book/II%20Samuel/r/23:30](https://torahapp.org/share/book/II%20Samuel/r/23:30)
 
 
-בְּנָיָ֙הוּ֙ פִּרְעָ֣תֹנִ֔י{ס}הִדַּ֖י מִנַּ֥חֲלֵי גָֽעַשׁ׃{ס}
+בְּנָיָ֙הוּ֙ פִּרְעָ֣תֹנִ֔י {ס} הִדַּ֖י מִנַּ֥חֲלֵי גָֽעַשׁ׃ {ס}
 
 
 Benoyohu the Pirosonite, Hidai from Nachalei Goash.
@@ -7366,7 +7366,7 @@ Benoyohu the Pirosonite, Hidai from Nachalei Goash.
 [https://torahapp.org/share/book/II%20Samuel/r/23:31](https://torahapp.org/share/book/II%20Samuel/r/23:31)
 
 
-אֲבִֽי־עַלְבוֹן֙ הָעַרְבָתִ֔י{ס}עַזְמָ֖וֶת הַבַּרְחֻמִֽי׃{ס}
+אֲבִֽי־עַלְבוֹן֙ הָעַרְבָתִ֔י {ס} עַזְמָ֖וֶת הַבַּרְחֻמִֽי׃ {ס}
 
 
 Avi Alvon the Arvosite, Azmoves, the Barchumite.
@@ -7377,7 +7377,7 @@ Avi Alvon the Arvosite, Azmoves, the Barchumite.
 [https://torahapp.org/share/book/II%20Samuel/r/23:32](https://torahapp.org/share/book/II%20Samuel/r/23:32)
 
 
-אֶלְיַחְבָּא֙ הַשַּׁ֣עַלְבֹנִ֔י{ס}בְּנֵ֥י יָשֵׁ֖ן יְהוֹנָתָֽן׃{ס}
+אֶלְיַחְבָּא֙ הַשַּׁ֣עַלְבֹנִ֔י {ס} בְּנֵ֥י יָשֵׁ֖ן יְהוֹנָתָֽן׃ {ס}
 
 
 Elyachboh the Sha'alvonite, Yoshain's son, Yehonoson.
@@ -7388,7 +7388,7 @@ Elyachboh the Sha'alvonite, Yoshain's son, Yehonoson.
 [https://torahapp.org/share/book/II%20Samuel/r/23:33](https://torahapp.org/share/book/II%20Samuel/r/23:33)
 
 
-שַׁמָּה֙ הַהֲרָרִ֔י{ס}אֲחִיאָ֥ם בֶּן־שָׁרָ֖ר הָארָרִֽי׃{ס}
+שַׁמָּה֙ הַהֲרָרִ֔י {ס} אֲחִיאָ֥ם בֶּן־שָׁרָ֖ר הָארָרִֽי׃ {ס}
 
 
 Shamoh the Havorite, Achiom, the son of Shoror the Arorite.
@@ -7399,7 +7399,7 @@ Shamoh the Havorite, Achiom, the son of Shoror the Arorite.
 [https://torahapp.org/share/book/II%20Samuel/r/23:34](https://torahapp.org/share/book/II%20Samuel/r/23:34)
 
 
-אֱלִיפֶ֥לֶט בֶּן־אֲחַסְבַּ֖י בֶּן־הַמַּעֲכָתִ֑י{ס}אֱלִיעָ֥ם בֶּן־אֲחִיתֹ֖פֶל הַגִּלֹנִֽי׃{ס}
+אֱלִיפֶ֥לֶט בֶּן־אֲחַסְבַּ֖י בֶּן־הַמַּעֲכָתִ֑י {ס} אֱלִיעָ֥ם בֶּן־אֲחִיתֹ֖פֶל הַגִּלֹנִֽי׃ {ס}
 
 
 Eliphelet, the son of Achasbuy the son of the Machosite, Eliom, the son of Achitophel the Gilonite.
@@ -7410,7 +7410,7 @@ Eliphelet, the son of Achasbuy the son of the Machosite, Eliom, the son of Achit
 [https://torahapp.org/share/book/II%20Samuel/r/23:35](https://torahapp.org/share/book/II%20Samuel/r/23:35)
 
 
-(חצרו) [חֶצְרַי֙] הַֽכַּרְמְלִ֔י{ס}פַּעֲרַ֖י הָאַרְבִּֽי׃{ס}
+(חצרו) [חֶצְרַי֙] הַֽכַּרְמְלִ֔י {ס} פַּעֲרַ֖י הָאַרְבִּֽי׃ {ס}
 
 
 Chetzry the Carmelite, Pa'ary the Arbite.
@@ -7421,7 +7421,7 @@ Chetzry the Carmelite, Pa'ary the Arbite.
 [https://torahapp.org/share/book/II%20Samuel/r/23:36](https://torahapp.org/share/book/II%20Samuel/r/23:36)
 
 
-יִגְאָ֤ל בֶּן־נָתָן֙ מִצֹּבָ֔ה{ס}בָּנִ֖י הַגָּדִֽי׃{ס}
+יִגְאָ֤ל בֶּן־נָתָן֙ מִצֹּבָ֔ה {ס} בָּנִ֖י הַגָּדִֽי׃ {ס}
 
 
 Yigol, the son of Noson from Tzovoh, Boni the Godite.
@@ -7432,7 +7432,7 @@ Yigol, the son of Noson from Tzovoh, Boni the Godite.
 [https://torahapp.org/share/book/II%20Samuel/r/23:37](https://torahapp.org/share/book/II%20Samuel/r/23:37)
 
 
-צֶ֖לֶק הָעַמֹּנִ֑י{ס}נַחְרַי֙ הַבְּאֵ֣רֹתִ֔י (נשאי) [נֹשֵׂ֕א] כְּלֵ֖י יוֹאָ֥ב בֶּן־צְרֻיָֽה׃{ס}
+צֶ֖לֶק הָעַמֹּנִ֑י {ס} נַחְרַי֙ הַבְּאֵ֣רֹתִ֔י (נשאי) [נֹשֵׂ֕א] כְּלֵ֖י יוֹאָ֥ב בֶּן־צְרֻיָֽה׃ {ס}
 
 
 Tzelek the Amonite [and] Nachrai the Be'erosite the weapons carriers of Yoav, the son of Tsruyoh.
@@ -7443,7 +7443,7 @@ Tzelek the Amonite [and] Nachrai the Be'erosite the weapons carriers of Yoav, th
 [https://torahapp.org/share/book/II%20Samuel/r/23:38](https://torahapp.org/share/book/II%20Samuel/r/23:38)
 
 
-עִירָא֙ הַיִּתְרִ֔י{ס}גָּרֵ֖ב הַיִּתְרִֽי׃{ס}
+עִירָא֙ הַיִּתְרִ֔י {ס} גָּרֵ֖ב הַיִּתְרִֽי׃ {ס}
 
 
 Iroh the Yisrite, Goreiv the Yirite.
@@ -7454,7 +7454,7 @@ Iroh the Yisrite, Goreiv the Yirite.
 [https://torahapp.org/share/book/II%20Samuel/r/23:39](https://torahapp.org/share/book/II%20Samuel/r/23:39)
 
 
-אֽוּרִיָּה֙ הַחִתִּ֔י כֹּ֖ל שְׁלֹשִׁ֥ים וְשִׁבְעָֽה׃{פ}
+אֽוּרִיָּה֙ הַחִתִּ֔י כֹּ֖ל שְׁלֹשִׁ֥ים וְשִׁבְעָֽה׃ {פ}
 
 
 Urioh the Chitite, [these are] all thirty-seven.
@@ -7479,7 +7479,7 @@ Adonoy's anger was again kindled against Yisroel. he enticed Dovid against sayin
 [https://torahapp.org/share/book/II%20Samuel/r/24:2](https://torahapp.org/share/book/II%20Samuel/r/24:2)
 
 
-וַיֹּ֨אמֶר הַמֶּ֜לֶךְ אֶל־יוֹאָ֣ב**׀** שַׂר־הַחַ֣יִל אֲשֶׁר־אִתּ֗וֹ שֽׁוּט־נָ֞א בְּכׇל־שִׁבְטֵ֤י יִשְׂרָאֵל֙ מִדָּן֙ וְעַד־בְּאֵ֣ר שֶׁ֔בַע וּפִקְד֖וּ אֶת־הָעָ֑ם וְיָ֣דַעְתִּ֔י אֵ֖ת מִסְפַּ֥ר הָעָֽם׃{ס}
+וַיֹּ֨אמֶר הַמֶּ֜לֶךְ אֶל־יוֹאָ֣ב **׀** שַׂר־הַחַ֣יִל אֲשֶׁר־אִתּ֗וֹ שֽׁוּט־נָ֞א בְּכׇל־שִׁבְטֵ֤י יִשְׂרָאֵל֙ מִדָּן֙ וְעַד־בְּאֵ֣ר שֶׁ֔בַע וּפִקְד֖וּ אֶת־הָעָ֑ם וְיָ֣דַעְתִּ֔י אֵ֖ת מִסְפַּ֥ר הָעָֽם׃ {ס}
 
 
 The king said to Yoav the general of the army that was with him, "Go to all the tribes of Yisroel from Don until Be'er Shevah and number the people [in order] that I should be able to know, the count of the people."
@@ -7490,7 +7490,7 @@ The king said to Yoav the general of the army that was with him, "Go to all the 
 [https://torahapp.org/share/book/II%20Samuel/r/24:3](https://torahapp.org/share/book/II%20Samuel/r/24:3)
 
 
-וַיֹּ֨אמֶר יוֹאָ֜ב אֶל־הַמֶּ֗לֶךְ וְיוֹסֵ֣ף יְהֹוָה֩ אֱלֹהֶ֨יךָ אֶל־הָעָ֜ם כָּהֵ֤ם׀וְכָהֵם֙ מֵאָ֣ה פְעָמִ֔ים וְעֵינֵ֥י אֲדֹנִֽי־הַמֶּ֖לֶךְ רֹא֑וֹת וַאדֹנִ֣י הַמֶּ֔לֶךְ לָ֥מָּה חָפֵ֖ץ בַּדָּבָ֥ר הַזֶּֽה׃
+וַיֹּ֨אמֶר יוֹאָ֜ב אֶל־הַמֶּ֗לֶךְ וְיוֹסֵ֣ף יְהֹוָה֩ אֱלֹהֶ֨יךָ אֶל־הָעָ֜ם כָּהֵ֤ם ׀ וְכָהֵם֙ מֵאָ֣ה פְעָמִ֔ים וְעֵינֵ֥י אֲדֹנִֽי־הַמֶּ֖לֶךְ רֹא֑וֹת וַאדֹנִ֣י הַמֶּ֔לֶךְ לָ֥מָּה חָפֵ֖ץ בַּדָּבָ֥ר הַזֶּֽה׃
 
 
 Yoav said to the king, "Adonoy your God should add to the people one hundred times their [current] number, and may my master the king's eyes see it. [But] my master the king, why do you want such a thing?"
@@ -7567,7 +7567,7 @@ Yoav gave the sum of the people's census, to the king, and there were in Yisroel
 [https://torahapp.org/share/book/II%20Samuel/r/24:10](https://torahapp.org/share/book/II%20Samuel/r/24:10)
 
 
-וַיַּ֤ךְ לֵב־דָּוִד֙ אֹת֔וֹ אַחֲרֵי־כֵ֖ן סָפַ֣ר אֶת־הָעָ֑ם{פ}
+וַיַּ֤ךְ לֵב־דָּוִד֙ אֹת֔וֹ אַחֲרֵי־כֵ֖ן סָפַ֣ר אֶת־הָעָ֑ם {פ}
 וַיֹּ֨אמֶר דָּוִ֜ד אֶל־יְהֹוָ֗ה חָטָ֤אתִֽי מְאֹד֙ אֲשֶׁ֣ר עָשִׂ֔יתִי וְעַתָּ֣ה יְהֹוָ֗ה הַֽעֲבֶר־נָא֙ אֶת־עֲוֺ֣ן עַבְדְּךָ֔ כִּ֥י נִסְכַּ֖לְתִּי מְאֹֽד׃
 
 
@@ -7579,7 +7579,7 @@ Dovid's heart pained him that he had counted the people. Dovid said to Adonoy, "
 [https://torahapp.org/share/book/II%20Samuel/r/24:11](https://torahapp.org/share/book/II%20Samuel/r/24:11)
 
 
-וַיָּ֥קׇם דָּוִ֖ד בַּבֹּ֑קֶר{פ}
+וַיָּ֥קׇם דָּוִ֖ד בַּבֹּ֑קֶר {פ}
 וּדְבַר־יְהֹוָ֗ה הָיָה֙ אֶל־גָּ֣ד הַנָּבִ֔יא חֹזֵ֥ה דָוִ֖ד לֵאמֹֽר׃
 
 
@@ -7602,7 +7602,7 @@ Dovid rose in the morning and the word of Adonoy came to the prophet Gad, Dovid'
 [https://torahapp.org/share/book/II%20Samuel/r/24:13](https://torahapp.org/share/book/II%20Samuel/r/24:13)
 
 
-וַיָּבֹא־גָ֥ד אֶל־דָּוִ֖ד וַיַּגֶּד־ל֑וֹ וַיֹּ֣אמֶר ל֡וֹ הֲתָב֣וֹא לְךָ֣ שֶׁבַע־שָׁנִ֣ים׀רָעָ֣ב׀בְּאַרְצֶ֡ךָ אִם־שְׁלֹשָׁ֣ה חֳ֠דָשִׁ֠ים נֻסְךָ֨ לִפְנֵי־צָרֶ֜יךָ וְה֣וּא רֹדְפֶ֗ךָ וְאִם־הֱ֠י֠וֹת שְׁלֹ֨שֶׁת יָמִ֥ים דֶּ֙בֶר֙ בְּאַרְצֶ֔ךָ עַתָּה֙ דַּ֣ע וּרְאֵ֔ה מָה־אָשִׁ֥יב שֹׁלְחִ֖י דָּבָֽר׃{ס}
+וַיָּבֹא־גָ֥ד אֶל־דָּוִ֖ד וַיַּגֶּד־ל֑וֹ וַיֹּ֣אמֶר ל֡וֹ הֲתָב֣וֹא לְךָ֣ שֶׁבַע־שָׁנִ֣ים ׀ רָעָ֣ב ׀ בְּאַרְצֶ֡ךָ אִם־שְׁלֹשָׁ֣ה חֳ֠דָשִׁ֠ים נֻסְךָ֨ לִפְנֵי־צָרֶ֜יךָ וְה֣וּא רֹדְפֶ֗ךָ וְאִם־הֱ֠י֠וֹת שְׁלֹ֨שֶׁת יָמִ֥ים דֶּ֙בֶר֙ בְּאַרְצֶ֔ךָ עַתָּה֙ דַּ֣ע וּרְאֵ֔ה מָה־אָשִׁ֥יב שֹׁלְחִ֖י דָּבָֽר׃ {ס}
 
 
 Gad came to Dovid and told him. He said to him, "Do you want seven years of famine to come in your land or to flee from your enemy for three months and he will pursue you or to have three days of pestilence in your land? Now, think clearly what I should answer to the [One] who has sent me with this message,"
@@ -7635,7 +7635,7 @@ Adonoy inflicted a pestilence upon Yisroel from the morning until the appointed 
 [https://torahapp.org/share/book/II%20Samuel/r/24:16](https://torahapp.org/share/book/II%20Samuel/r/24:16)
 
 
-וַיִּשְׁלַח֩ יָד֨וֹ הַמַּלְאָ֥ךְ׀יְֽרוּשָׁלַ֘͏ִם֮ לְשַׁחֲתָהּ֒ וַיִּנָּ֤חֶם יְהֹוָה֙ אֶל־הָ֣רָעָ֔ה וַ֠יֹּ֠אמֶר לַמַּלְאָ֞ךְ הַמַּשְׁחִ֤ית בָּעָם֙ רַ֔ב עַתָּ֖ה הֶ֣רֶף יָדֶ֑ךָ וּמַלְאַ֤ךְ יְהֹוָה֙ הָיָ֔ה עִם־גֹּ֖רֶן (האורנה) [הָֽאֲרַ֥וְנָה] הַיְבֻסִֽי׃{ס}
+וַיִּשְׁלַח֩ יָד֨וֹ הַמַּלְאָ֥ךְ ׀ יְֽרוּשָׁלַ֘͏ִם֮ לְשַׁחֲתָהּ֒ וַיִּנָּ֤חֶם יְהֹוָה֙ אֶל־הָ֣רָעָ֔ה וַ֠יֹּ֠אמֶר לַמַּלְאָ֞ךְ הַמַּשְׁחִ֤ית בָּעָם֙ רַ֔ב עַתָּ֖ה הֶ֣רֶף יָדֶ֑ךָ וּמַלְאַ֤ךְ יְהֹוָה֙ הָיָ֔ה עִם־גֹּ֖רֶן (האורנה) [הָֽאֲרַ֥וְנָה] הַיְבֻסִֽי׃ {ס}
 
 
 The angel stetched forth his hand to destroy Yerusholoyim and Adonoy decided against further evil and said to the angel, that destroyed the people, "It is enough, now withdraw your hand." The angel of Adonoy was close to the threshing floor of Aravnoh the Yevusite.
@@ -7646,7 +7646,7 @@ The angel stetched forth his hand to destroy Yerusholoyim and Adonoy decided aga
 [https://torahapp.org/share/book/II%20Samuel/r/24:17](https://torahapp.org/share/book/II%20Samuel/r/24:17)
 
 
-וַיֹּ֩אמֶר֩ דָּוִ֨ד אֶל־יְהֹוָ֜ה בִּרְאֹת֣וֹ**׀** אֶֽת־הַמַּלְאָ֣ךְ**׀** הַמַּכֶּ֣ה בָעָ֗ם וַיֹּ֙אמֶר֙ הִנֵּ֨ה אָנֹכִ֤י חָטָ֙אתִי֙ וְאָנֹכִ֣י הֶעֱוֵ֔יתִי וְאֵ֥לֶּה הַצֹּ֖אן מֶ֣ה עָשׂ֑וּ תְּהִ֨י נָ֥א יָדְךָ֛ בִּ֖י וּבְבֵ֥ית אָבִֽי׃{פ}
+וַיֹּ֩אמֶר֩ דָּוִ֨ד אֶל־יְהֹוָ֜ה בִּרְאֹת֣וֹ **׀** אֶֽת־הַמַּלְאָ֣ךְ **׀** הַמַּכֶּ֣ה בָעָ֗ם וַיֹּ֙אמֶר֙ הִנֵּ֨ה אָנֹכִ֤י חָטָ֙אתִי֙ וְאָנֹכִ֣י הֶעֱוֵ֔יתִי וְאֵ֥לֶּה הַצֹּ֖אן מֶ֣ה עָשׂ֑וּ תְּהִ֨י נָ֥א יָדְךָ֛ בִּ֖י וּבְבֵ֥ית אָבִֽי׃ {פ}
 
 
 Dovid said to Adonoy when he saw the angel striking the people, and he said, "I have sinned, and I have acted perversely [but] this flock, what did it do? Your hand should [strike] me and my father's house."
@@ -7712,7 +7712,7 @@ Aravnoh said to Dovid, "Take it and offer my master, the king, [whatever] is goo
 [https://torahapp.org/share/book/II%20Samuel/r/24:23](https://torahapp.org/share/book/II%20Samuel/r/24:23)
 
 
-הַכֹּ֗ל נָתַ֛ן אֲרַ֥וְנָה הַמֶּ֖לֶךְ לַמֶּ֑לֶךְ{ס}וַיֹּ֤אמֶר אֲרַ֙וְנָה֙ אֶל־הַמֶּ֔לֶךְ יְהֹוָ֥ה אֱלֹהֶ֖יךָ יִרְצֶֽךָ׃
+הַכֹּ֗ל נָתַ֛ן אֲרַ֥וְנָה הַמֶּ֖לֶךְ לַמֶּ֑לֶךְ {ס} וַיֹּ֤אמֶר אֲרַ֙וְנָה֙ אֶל־הַמֶּ֔לֶךְ יְהֹוָ֥ה אֱלֹהֶ֖יךָ יִרְצֶֽךָ׃
 
 
 Aravnoh the prince gave all of this to the king and Aravnoh said to the king, "Adonoy, your God should accept your [offerings]."

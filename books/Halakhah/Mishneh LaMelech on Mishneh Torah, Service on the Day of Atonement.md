@@ -102,7 +102,7 @@ Version (He): Warsaw, 1881 (Segments: 9, License: Public Domain)
 [https://torahapp.org/share/book/Mishneh%20LaMelech%20on%20Mishneh%20Torah%2C%20Service%20on%20the%20Day%20of%20Atonement/r/4:2:1](https://torahapp.org/share/book/Mishneh%20LaMelech%20on%20Mishneh%20Torah%2C%20Service%20on%20the%20Day%20of%20Atonement/r/4:2:1)
 
 
-**מ"ש**מרן בשם הר"י קורקוס דאיכא למידק דבפרק שלישי כתב על אמצעו של מזבח וכו'. עיין מוהרימ"ט חא"ה סימן ח' ודוק:
+**מ"ש** מרן בשם הר"י קורקוס דאיכא למידק דבפרק שלישי כתב על אמצעו של מזבח וכו'. עיין מוהרימ"ט חא"ה סימן ח' ודוק:
 
 
 

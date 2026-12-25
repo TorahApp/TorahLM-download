@@ -51,7 +51,7 @@ If the **court issued a ruling and one of** the judges **knew that they erred,**
 **גְּמָ׳** אָמַר שְׁמוּאֵל: לְעוֹלָם אֵין בֵּית דִּין חַיָּיבִין עַד שֶׁיֹּאמְרוּ לָהֶם ״מוּתָּרִין אַתֶּם״. רַב דִּימִי מִנְּהַרְדְּעָא אָמַר: עַד שֶׁיֹּאמְרוּ לָהֶם ״מוּתָּרִין אַתֶּם לַעֲשׂוֹת״. מַאי טַעְמָא? לְפִי שֶׁלֹּא נִגְמְרָה הוֹרָאָה.
 
 
-**GEMARA:** **Shmuel says:** The judges of the **court are never liable** to bring an offering for an erroneous ruling **until they say to** those seeking a ruling: **It is permitted for you. Rav Dimi from Neharde’a says:** The judges are not liable **unless they say to** those seeking a ruling: **It is permitted for you to perform** this action. **What is the reason** that Rav Dimi says that there is liability only if the judges say: To perform this action? It is **due to** the fact **that the ruling is not completed** if they say only: It is permitted, as perhaps the judges were expressing a theoretical opinion and not issuing a ruling.
+**GEMARA: Shmuel says:** The judges of the **court are never liable** to bring an offering for an erroneous ruling **until they say to** those seeking a ruling: **It is permitted for you. Rav Dimi from Neharde’a says:** The judges are not liable **unless they say to** those seeking a ruling: **It is permitted for you to perform** this action. **What is the reason** that Rav Dimi says that there is liability only if the judges say: To perform this action? It is **due to** the fact **that the ruling is not completed** if they say only: It is permitted, as perhaps the judges were expressing a theoretical opinion and not issuing a ruling.
 
 
 ###### Horayot 2a:4
@@ -2358,7 +2358,7 @@ Therefore, the term **“from the eyes of” is stated here,** with regard to id
 **מַתְנִי׳** אֵין חַיָּיבִין אֶלָּא עַל הֶעְלֵם דָּבָר עִם שִׁגְגַת הַמַּעֲשֶׂה, וְכֵן הַמָּשִׁיחַ, וְלֹא בַּעֲבוֹדָה זָרָה – אֵין חַיָּיבִין אֶלָּא עַל הֶעְלֵם דָּבָר עִם שִׁגְגַת הַמַּעֲשֶׂה.
 
 
-**MISHNA:** **The court is liable only for absence** of awareness **of** the **matter,** leading to an erroneous ruling, together **with unwitting** performance **of the action** by the general public on the basis of that ruling. **And likewise, the anointed** priest is liable only for an erroneous ruling and his unwitting performance of an action on the basis of that ruling. **And** the court and the priest are liable for a ruling **with regard to idol worship only for absence** of awareness **of the matter,** leading to an erroneous ruling, together **with unwitting** performance **of the action** on the basis of that ruling.
+**MISHNA: The court is liable only for absence** of awareness **of** the **matter,** leading to an erroneous ruling, together **with unwitting** performance **of the action** by the general public on the basis of that ruling. **And likewise, the anointed** priest is liable only for an erroneous ruling and his unwitting performance of an action on the basis of that ruling. **And** the court and the priest are liable for a ruling **with regard to idol worship only for absence** of awareness **of the matter,** leading to an erroneous ruling, together **with unwitting** performance **of the action** on the basis of that ruling.
 
 
 ###### Horayot 7b:11
@@ -2526,7 +2526,7 @@ The Gemara asks: **Is it written** in the verse: For **all** his unwitting acts 
 **מַתְנִי׳** אֵין בֵּית דִּין חַיָּיבִין עַד שֶׁיּוֹרוּ בְּדָבָר שֶׁזְּדוֹנוֹ כָּרֵת וְשִׁגְגָתוֹ חַטָּאת, וְכֵן הַמָּשִׁיחַ, וְלֹא בַּעֲבוֹדָה זָרָה – עַד שֶׁיּוֹרוּ עַל דָּבָר שֶׁזְּדוֹנוֹ כָּרֵת וְשִׁגְגָתוֹ חַטָּאת.
 
 
-**MISHNA:** **The court is not liable** to bring an offering for absence of awareness of the matter **unless they issue a ruling with regard to a matter** for **whose intentional** violation one is liable to receive ***karet* and** for **whose unwitting** violation one is liable to bring **a sin-offering. And likewise the anointed priest** is liable only for such a ruling. **Neither** is the court liable to bring a sin-offering **for idol worship unless** the judges **issue a ruling with regard to a matter** for **whose intentional** violation one is liable to receive ***karet*, and** for **whose unwitting** violation one is liable to bring **a sin-offering.**
+**MISHNA: The court is not liable** to bring an offering for absence of awareness of the matter **unless they issue a ruling with regard to a matter** for **whose intentional** violation one is liable to receive ***karet* and** for **whose unwitting** violation one is liable to bring **a sin-offering. And likewise the anointed priest** is liable only for such a ruling. **Neither** is the court liable to bring a sin-offering **for idol worship unless** the judges **issue a ruling with regard to a matter** for **whose intentional** violation one is liable to receive ***karet*, and** for **whose unwitting** violation one is liable to bring **a sin-offering.**
 
 
 ###### Horayot 8a:5
@@ -2848,7 +2848,7 @@ The Gemara asks: **And what difference** is there between the different verb con
 **גְּמָ׳** אָמַר עוּלָּא: מַאי טַעְמָא דְּרַבִּי יוֹסֵי הַגְּלִילִי? אָמַר קְרָא: ״וְהָיָה כִי יֶאְשַׁם לְאַחַת מֵאֵלֶּה״, כֹּל שֶׁמִּתְחַיֵּיב בְּאַחַת – מִתְחַיֵּיב בְּכוּלָּן, וְשֶׁאֵין מִתְחַיֵּיב בְּאַחַת – אֵין מִתְחַיֵּיב בְּכוּלָּן.
 
 
-**GEMARA:** **Ulla said: What is the reason** for the opinion **of Rabbi Yosei HaGelili?** It is as **the verse states** with regard to a sliding-scale offering: **“And it shall be when he shall be guilty of one of these matters”** (Leviticus 5:5), indicating that **anyone who becomes liable in** every **one** of the instances for which one brings a sliding-scale offering **becomes liable in all of** those instances; **and anyone who does not become liable in** every **one** of the instances to bring a sliding-scale offering **does not become liable in any of** those instances. Since the king is exempt from taking an oath of testimony, he is exempt in the other cases as well.
+**GEMARA: Ulla said: What is the reason** for the opinion **of Rabbi Yosei HaGelili?** It is as **the verse states** with regard to a sliding-scale offering: **“And it shall be when he shall be guilty of one of these matters”** (Leviticus 5:5), indicating that **anyone who becomes liable in** every **one** of the instances for which one brings a sliding-scale offering **becomes liable in all of** those instances; **and anyone who does not become liable in** every **one** of the instances to bring a sliding-scale offering **does not become liable in any of** those instances. Since the king is exempt from taking an oath of testimony, he is exempt in the other cases as well.
 
 
 ###### Horayot 8b:12
@@ -3005,7 +3005,7 @@ With regard to **a provisional guilt-offering, the individual and the king are l
 **גְּמָ׳** תַּנְיָא, רַבִּי שִׁמְעוֹן הָיָה נוֹתֵן כְּלָל: כֹּל שֶׁהַיָּחִיד בְּאָשָׁם תָּלוּי – הַנָּשִׂיא כַּיּוֹצֵא בּוֹ, מָשִׁיחַ וּבֵית דִּין פְּטוּרִין. וְכֹל שֶׁהוּא בְּאָשָׁם וַדַּאי – נָשִׂיא וּמָשִׁיחַ כַּיּוֹצֵא בָּהֶן, וּבֵית דִּין פְּטוּרִין.
 
 
-**GEMARA:** **It is taught** in a *baraita* that **Rabbi Shimon would posit a principle:** For **any** case in **which the individual** is liable **to** bring **a provisional guilt-offering,** the status of **the king** is **like** that of the individual, **and an anointed** priest **and a court are exempt. And** for **any** case in **which** an individual is liable **to** bring **a definite guilt-offering,** the status of **a king and an anointed** priest is **like** that of the individual, **and** the **court is exempt.**
+**GEMARA: It is taught** in a *baraita* that **Rabbi Shimon would posit a principle:** For **any** case in **which the individual** is liable **to** bring **a provisional guilt-offering,** the status of **the king** is **like** that of the individual, **and an anointed** priest **and a court are exempt. And** for **any** case in **which** an individual is liable **to** bring **a definite guilt-offering,** the status of **a king and an anointed** priest is **like** that of the individual, **and** the **court is exempt.**
 
 
 ###### Horayot 9a:13
@@ -3875,7 +3875,7 @@ The Gemara asks: **What** is the practical difference **between** the opinion of
 **מַתְנִי׳** וְאֵיזֶהוּ הַמָּשִׁיחַ? הַמָּשׁוּחַ בְּשֶׁמֶן הַמִּשְׁחָה, לֹא הַמְרוּבֶּה בִּבְגָדִים. אֵין בֵּין כֹּהֵן הַמָּשׁוּחַ בְּשֶׁמֶן הַמִּשְׁחָה לִמְרוּבֵּה בְּגָדִים, אֶלָּא פַּר הַבָּא עַל כׇּל הַמִּצְוֹת.
 
 
-**MISHNA:** **And who is the anointed** priest? It is the High Priest **who is anointed with the anointing oil, not the** High Priest consecrated by donning **multiple garments,** i.e., one who served after the anointing oil had been sequestered, toward the end of the First Temple period. **The difference between** a High **Priest anointed with the anointing oil and** one consecrated by donning **multiple garments** unique to the High Priest **is only** that the latter does not bring the **bull that comes for** the transgression of **any of the mitzvot.**
+**MISHNA: And who is the anointed** priest? It is the High Priest **who is anointed with the anointing oil, not the** High Priest consecrated by donning **multiple garments,** i.e., one who served after the anointing oil had been sequestered, toward the end of the First Temple period. **The difference between** a High **Priest anointed with the anointing oil and** one consecrated by donning **multiple garments** unique to the High Priest **is only** that the latter does not bring the **bull that comes for** the transgression of **any of the mitzvot.**
 
 
 ###### Horayot 11b:5
@@ -3908,7 +3908,7 @@ Both **this** High Priest currently serving **and that** former High Priest **ar
 **גְּמָ׳** תָּנוּ רַבָּנַן: שֶׁמֶן הַמִּשְׁחָה שֶׁעָשָׂה מֹשֶׁה בַּמִּדְבָּר הָיוּ שׁוֹלְקִים בּוֹ אֶת הָעִיקָּרִים, דִּבְרֵי רַבִּי יְהוּדָה. רַבִּי יוֹסֵי אוֹמֵר: וַהֲלֹא לָסוּךְ אֶת הָעִקָּרִים אֵינוֹ סוֹפֵק?! אֶלָּא: שׁוֹרִין אֶת הָעִקָּרִים בְּמַיִם, וּמֵצִיף עָלָיו שֶׁמֶן, וְקוֹלֵט אֶת הָרֵיחַ וְקוֹפְחוֹ.
 
 
-**GEMARA:** **The Sages taught:** To blend **the anointing oil that Moses prepared in the wilderness, they would boil in** the oil **the roots** of the spices in the quantities enumerated in the verse; this is **the statement of Rabbi Yehuda. Rabbi Yosei says: But isn’t** that amount of oil **insufficient** even **to smear on the roots** of those spices, as the oil would be absorbed into the roots? How then could the roots be boiled in the oil? **Rather, they soak the roots in water.** Once the roots are waterlogged, they do not absorb the oil. The fragrance of the spices gradually rises **and they float oil on** the water **and** the oil **absorbs the fragrance. And** at that point, **one removed** the oil **[*vekippeḥo*]** from the water, and that was the anointing oil.
+**GEMARA: The Sages taught:** To blend **the anointing oil that Moses prepared in the wilderness, they would boil in** the oil **the roots** of the spices in the quantities enumerated in the verse; this is **the statement of Rabbi Yehuda. Rabbi Yosei says: But isn’t** that amount of oil **insufficient** even **to smear on the roots** of those spices, as the oil would be absorbed into the roots? How then could the roots be boiled in the oil? **Rather, they soak the roots in water.** Once the roots are waterlogged, they do not absorb the oil. The fragrance of the spices gradually rises **and they float oil on** the water **and** the oil **absorbs the fragrance. And** at that point, **one removed** the oil **[*vekippeḥo*]** from the water, and that was the anointing oil.
 
 
 ###### Horayot 11b:8
@@ -4409,7 +4409,7 @@ On another **occasion, Rav Pappa was sitting and he raised** the same **dilemma.
 **מַתְנִי׳** כֹּהֵן גָּדוֹל פּוֹרֵם מִלְּמַטָּה, וְהַהֶדְיוֹט מִלְמַעְלָה. כֹּהֵן גָּדוֹל מַקְרִיב אוֹנֵן וְלֹא אוֹכֵל, וְהַהֶדְיוֹט לֹא מַקְרִיב וְלֹא אוֹכֵל.
 
 
-**MISHNA:** **A High Priest rends** his garments **from below** when he is in mourning, **and an ordinary** priest rends his garments **from above** like a non-priest. **A High Priest sacrifices** offerings as **an acute mourner,** i.e., on the day of the death of one of his close relatives, **but he may not eat** from those offerings. **And an ordinary** priest who is an acute mourner **neither sacrifices** offerings **nor eats** from those offerings.
+**MISHNA: A High Priest rends** his garments **from below** when he is in mourning, **and an ordinary** priest rends his garments **from above** like a non-priest. **A High Priest sacrifices** offerings as **an acute mourner,** i.e., on the day of the death of one of his close relatives, **but he may not eat** from those offerings. **And an ordinary** priest who is an acute mourner **neither sacrifices** offerings **nor eats** from those offerings.
 
 
 ###### Horayot 12b:15
@@ -4420,7 +4420,7 @@ On another **occasion, Rav Pappa was sitting and he raised** the same **dilemma.
 **גְּמָ׳** אָמַר [רַב]: לְמַטָּה – לְמַטָּה מַמָּשׁ, לְמַעְלָה – לְמַעְלָה מַמָּשׁ. וּשְׁמוּאֵל אָמַר: לְמַטָּה – לְמַטָּה מִקַּמֵּי שָׂפָה, לְמַעְלָה – לְמַעְלָה מִקַּמֵּי שָׂפָה. וְזֶה וָזֶה בַּצַּוָּאר.
 
 
-**GEMARA:** **Rav says: From below,** written with regard to the High Priest, means **actually from below,** from the bottom of the garment, and **from above** means **actually from above,** from the top of the garment. **And Shmuel said: From below** means **from below the neckline, and from above** means **from above the neckline,** i.e., from the neckline itself, **and** both **this** High Priest **and that** ordinary priest rend their garments **at the neck** of their garment.
+**GEMARA: Rav says: From below,** written with regard to the High Priest, means **actually from below,** from the bottom of the garment, and **from above** means **actually from above,** from the top of the garment. **And Shmuel said: From below** means **from below the neckline, and from above** means **from above the neckline,** i.e., from the neckline itself, **and** both **this** High Priest **and that** ordinary priest rend their garments **at the neck** of their garment.
 
 
 ###### Horayot 12b:16
@@ -4475,7 +4475,7 @@ The Gemara answers: **Shmuel holds in accordance with** the opinion of **Rabbi Y
 **מַתְנִי׳** כׇּל הַתָּדִיר מֵחֲבֵירוֹ קוֹדֵם אֶת חֲבֵירוֹ, וְכׇל הַמְקוּדָּשׁ מֵחֲבֵירוֹ קוֹדֵם אֶת חֲבֵירוֹ. פַּר הַמָּשִׁיחַ וּפַר הָעֵדָה עוֹמְדִים – פַּר הַמָּשִׁיחַ קוֹדֵם לְפַר הָעֵדָה בְּכׇל מַעֲשָׂיו.
 
 
-**MISHNA:** **Any** mitzva **that is** more **frequent than another** mitzva **precedes** that **other** mitzva if the opportunity to fulfill one of them coincides with an opportunity to fulfill the other. **And anyone who is** more **sanctified than another precedes** that **other** person. If **the bull of the anointed** priest **and the bull of the congregation,** which are brought for absence of awareness of the matter, **are pending, the bull of the anointed priest precedes the bull of the congregation in all its actions,** i.e., its sacrificial rites.
+**MISHNA: Any** mitzva **that is** more **frequent than another** mitzva **precedes** that **other** mitzva if the opportunity to fulfill one of them coincides with an opportunity to fulfill the other. **And anyone who is** more **sanctified than another precedes** that **other** person. If **the bull of the anointed** priest **and the bull of the congregation,** which are brought for absence of awareness of the matter, **are pending, the bull of the anointed priest precedes the bull of the congregation in all its actions,** i.e., its sacrificial rites.
 
 
 ###### Horayot 12b:21
@@ -4588,7 +4588,7 @@ The ***omer*** offering **precedes the lamb that accompanies it; the two loaves,
 **מַתְנִי׳** הָאִישׁ קוֹדֵם לָאִשָּׁה לְהַחֲיוֹת וּלְהָשֵׁב אֲבֵדָה. וְהָאִשָּׁה קוֹדֶמֶת לָאִישׁ לִכְסוּת וּלְהוֹצִיא מִבֵּית הַשְּׁבִי. בִּזְמַן שֶׁשְּׁנֵיהֶם עוֹמְדִים בְּקַלְקָלָה – הָאִישׁ קוֹדֵם לָאִשָּׁה.
 
 
-**MISHNA:** **The man precedes the woman** when there is uncertainty with regard to which of them **to rescue or to return a lost item** to first. **And the woman precedes the man** with regard to which of them **to** provide with **a garment** first, because her humiliation is great, **or to release from captivity** first, due to the concern that she will be raped. **When they are both subject to degradation,** i.e., there is also concern that the man will be raped in captivity, the release of **the man precedes** the release of **the woman.**
+**MISHNA: The man precedes the woman** when there is uncertainty with regard to which of them **to rescue or to return a lost item** to first. **And the woman precedes the man** with regard to which of them **to** provide with **a garment** first, because her humiliation is great, **or to release from captivity** first, due to the concern that she will be raped. **When they are both subject to degradation,** i.e., there is also concern that the man will be raped in captivity, the release of **the man precedes** the release of **the woman.**
 
 
 ###### Horayot 13a:9
@@ -4687,7 +4687,7 @@ The *baraita* concludes: **A deputy** High Priest **precedes the overseer [*la�
 **מַתְנִי׳** כֹּהֵן קוֹדֵם לְלֵוִי, לֵוִי לְיִשְׂרָאֵל, יִשְׂרָאֵל לְמַמְזֵר, וּמַמְזֵר לְנָתִין, וְנָתִין לְגֵר, וְגֵר לְעֶבֶד מְשׁוּחְרָר. אֵימָתַי? בִּזְמַן שֶׁכּוּלָּם שָׁוִים. אֲבָל אִם הָיָה מַמְזֵר תַּלְמִיד חָכָם וְכֹהֵן גָּדוֹל עַם הָאָרֶץ – מַמְזֵר תַּלְמִיד חָכָם קוֹדֵם לְכֹהֵן גָּדוֹל עַם הָאָרֶץ.
 
 
-**MISHNA:** **A priest precedes a Levite. A Levite** precedes **an Israelite. An Israelite** precedes **a son born from an incestuous or adulterous relationship [*mamzer*], and a *mamzer*** precedes **a Gibeonite, and a Gibeonite** precedes **a convert, and a convert** precedes **an emancipated slave. When** do these *halakhot* of precedence take effect? In circumstances **when they are all equal** in terms of wisdom. **But if there were a *mamzer*** who is **a Torah scholar and a High Priest** who is **an ignoramus, a *mamzer*** who is **a Torah scholar precedes a High Priest** who is **an ignoramus,** as Torah wisdom surpasses all else.
+**MISHNA: A priest precedes a Levite. A Levite** precedes **an Israelite. An Israelite** precedes **a son born from an incestuous or adulterous relationship [*mamzer*], and a *mamzer*** precedes **a Gibeonite, and a Gibeonite** precedes **a convert, and a convert** precedes **an emancipated slave. When** do these *halakhot* of precedence take effect? In circumstances **when they are all equal** in terms of wisdom. **But if there were a *mamzer*** who is **a Torah scholar and a High Priest** who is **an ignoramus, a *mamzer*** who is **a Torah scholar precedes a High Priest** who is **an ignoramus,** as Torah wisdom surpasses all else.
 
 
 ###### Horayot 13a:18
@@ -4698,7 +4698,7 @@ The *baraita* concludes: **A deputy** High Priest **precedes the overseer [*la�
 **גְּמָ׳** כֹּהֵן קוֹדֵם לְלֵוִי – שֶׁנֶּאֱמַר: ״(וּבְנֵי) [בְּנֵי] עַמְרָם אַהֲרֹן וּמֹשֶׁה וַיִּבָּדֵל אַהֲרֹן (לְהַקְרִיב) [לְהַקְדִּישׁוֹ] קֹדֶשׁ (הַקֳּדָשִׁים) [קָדָשִׁים]״. לֵוִי קוֹדֵם לְיִשְׂרָאֵל – שֶׁנֶּאֱמַר: ״בָּעֵת הַהִיא הִבְדִּיל ה׳ אֶת שֵׁבֶט הַלֵּוִי (מִתּוֹךְ) וְגוֹ׳״.
 
 
-**GEMARA:** **A priest precedes a Levite, as it is stated: “The sons of Amram: Aaron and Moses, and Aaron was separated that he should be sanctified as the most sacred”** (I Chronicles 23:13). **A Levite precedes an Israelite, as it is stated: “At that time the Lord separated the tribe of Levi,** to bear the Ark of the Covenant of the Lord, to stand before the Lord to minister unto Him, and to bless in His name, unto this day” (Deuteronomy 10:8).
+**GEMARA: A priest precedes a Levite, as it is stated: “The sons of Amram: Aaron and Moses, and Aaron was separated that he should be sanctified as the most sacred”** (I Chronicles 23:13). **A Levite precedes an Israelite, as it is stated: “At that time the Lord separated the tribe of Levi,** to bear the Ark of the Covenant of the Lord, to stand before the Lord to minister unto Him, and to bless in His name, unto this day” (Deuteronomy 10:8).
 
 
 ###### Horayot 13a:19
@@ -5042,7 +5042,7 @@ The Gemara relates: **Abaye, Rava, Rabbi Zeira, and Rabba bar Mattana were sitti
 [https://torahapp.org/share/book/Horayot/r/14a:7](https://torahapp.org/share/book/Horayot/r/14a:7)
 
 
-**הֲדַרַן עֲלָךְ כֹּהֵן מָשִׁיחַ, וּסְלִיקָא לַהּ מַסֶּכֶת הוֹרָיוֹת. **
+**הֲדַרַן עֲלָךְ כֹּהֵן מָשִׁיחַ, וּסְלִיקָא לַהּ מַסֶּכֶת הוֹרָיוֹת.**
 
 
 
@@ -5079,7 +5079,7 @@ Version (En): William Davidson Edition - English (Segments: 1023)
 **מַשְׁקִין בֵּית הַשְּׁלָחִין** בַּמּוֹעֵד וּבַשְּׁבִיעִית, בֵּין מִמַּעְיָין שֶׁיָּצָא בַּתְּחִילָּה, בֵּין מִמַּעְיָין שֶׁלֹּא יָצָא בַּתְּחִילָּה. אֲבָל אֵין מַשְׁקִין לֹא מִמֵּי הַגְּשָׁמִים, וְלֹא מִמֵּי הַקִּילוֹן.
 
 
-**MISHNA:** **One may irrigate a field that requires irrigation on** the intermediate days of **a Festival as well as during the Sabbatical Year, both from a newly emerged spring** that began to flow only during the Festival, **and from a spring that did not just emerge** and that has been flowing for some time. **However, one may not irrigate** a field **with rainwater** collected in a cistern, a procedure that requires excessive exertion, **or with water drawn with a shadoof [*kilon*],** a lever used to raise water with a bucket from deep down in a well.
+**MISHNA: One may irrigate a field that requires irrigation on** the intermediate days of **a Festival as well as during the Sabbatical Year, both from a newly emerged spring** that began to flow only during the Festival, **and from a spring that did not just emerge** and that has been flowing for some time. **However, one may not irrigate** a field **with rainwater** collected in a cistern, a procedure that requires excessive exertion, **or with water drawn with a shadoof [*kilon*],** a lever used to raise water with a bucket from deep down in a well.
 
 
 ###### Moed Katan 2a:2
@@ -7009,7 +7009,7 @@ The Sages, therefore, **ordained that** the agents of the court **should uproot*
 **מַתְנִי׳** רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב אוֹמֵר: מוֹשְׁכִין אֶת הַמַּיִם מֵאִילָן לְאִילָן, וּבִלְבַד שֶׁלֹּא יַשְׁקֶה אֶת כׇּל הַשָּׂדֶה. זְרָעִים שֶׁלֹּא שָׁתוּ לִפְנֵי הַמּוֹעֵד — לָא יַשְׁקֵם בַּמּוֹעֵד. וַחֲכָמִים מַתִּירִין בָּזֶה וּבָזֶה.
 
 
-**MISHNA:** **Rabbi Eliezer ben Ya’akov says:** In a field that is filled with trees, **one may draw water** via channels **from** one **tree to** another **tree** on the intermediate days of a Festival because trees are in dire need of water. **And** this is permitted **provided that** in doing so **he does not water the entire field.** With regard to **plants that were not watered prior to the Festival, one may not water them on** the intermediate days of **the Festival** because they do not need the water. **But the Rabbis permit** watering in **this** case, i.e., trees, **and that** case, i.e., plants.
+**MISHNA: Rabbi Eliezer ben Ya’akov says:** In a field that is filled with trees, **one may draw water** via channels **from** one **tree to** another **tree** on the intermediate days of a Festival because trees are in dire need of water. **And** this is permitted **provided that** in doing so **he does not water the entire field.** With regard to **plants that were not watered prior to the Festival, one may not water them on** the intermediate days of **the Festival** because they do not need the water. **But the Rabbis permit** watering in **this** case, i.e., trees, **and that** case, i.e., plants.
 
 
 ###### Moed Katan 6b:6
@@ -7020,7 +7020,7 @@ The Sages, therefore, **ordained that** the agents of the court **should uproot*
 **גְּמָ׳** אָמַר רַב יְהוּדָה: אִם הָיְתָה שָׂדֶה מְטוּנֶּנֶת — מוּתָּר. תַּנְיָא נָמֵי הָכִי: כְּשֶׁאָמְרוּ אָסוּר לְהַשְׁקוֹתָן בַּמּוֹעֵד, לֹא אָמְרוּ אֶלָּא בִּזְרָעִים שֶׁלֹּא שָׁתוּ מִלִּפְנֵי הַמּוֹעֵד, אֲבָל זְרָעִים שֶׁשָּׁתוּ לִפְנֵי הַמּוֹעֵד — מוּתָּר לְהַשְׁקוֹתָן בַּמּוֹעֵד.
 
 
-**GEMARA:** **Rav Yehuda said: If the field was moist [*metunenet*]** before the Festival but in the meantime it dried up, **it is permitted** to water the entire field even according to Rabbi Eliezer ben Ya’akov. **That** ruling **is also taught** in a *baraita*: **When they said** that **it is prohibited to water them on** the intermediate days of **a Festival, they said this only with regard to plants that were not watered** at all **before the Festival. However,** with regard to **plants that were** already **watered before the Festival** and had begun to grow, **it is permitted to water them on** the intermediate days of **the Festival** because failure to water them would lead to substantial financial loss.
+**GEMARA: Rav Yehuda said: If the field was moist [*metunenet*]** before the Festival but in the meantime it dried up, **it is permitted** to water the entire field even according to Rabbi Eliezer ben Ya’akov. **That** ruling **is also taught** in a *baraita*: **When they said** that **it is prohibited to water them on** the intermediate days of **a Festival, they said this only with regard to plants that were not watered** at all **before the Festival. However,** with regard to **plants that were** already **watered before the Festival** and had begun to grow, **it is permitted to water them on** the intermediate days of **the Festival** because failure to water them would lead to substantial financial loss.
 
 
 ###### Moed Katan 6b:7
@@ -7086,7 +7086,7 @@ The Gemara asks: **But isn’t it taught** in another *baraita*: **One may sprin
 **מַתְנִי׳** צָדִין אֶת הָאִישׁוּת וְאֶת הָעַכְבָּרִים מִשְּׂדֵה הָאִילָן וּמִשְּׂדֵה הַלָּבָן כְּדַרְכּוֹ בַּמּוֹעֵד וּבִשְׁבִיעִית. וַחֲכָמִים אוֹמְרִים: מִשְּׂדֵה הָאִילָן — כְּדַרְכּוֹ, וּמִשְּׂדֵה הַלָּבָן — שֶׁלֹּא כְּדַרְכּוֹ.
 
 
-**MISHNA:** **One may trap moles** [***ishut***] **and mice in an orchard and in a field of grain in his** usual **manner,** i.e., as he would trap them all year round, both **on** the intermediate days of **a Festival and during the Sabbatical Year. But the Rabbis say: In an orchard** he may trap them **in his** usual **manner, but in a field of grain,** where there is no danger of substantial financial loss, he may only trap them in a way that is **not his** usual **manner.**
+**MISHNA: One may trap moles** [***ishut***] **and mice in an orchard and in a field of grain in his** usual **manner,** i.e., as he would trap them all year round, both **on** the intermediate days of **a Festival and during the Sabbatical Year. But the Rabbis say: In an orchard** he may trap them **in his** usual **manner, but in a field of grain,** where there is no danger of substantial financial loss, he may only trap them in a way that is **not his** usual **manner.**
 
 
 ###### Moed Katan 6b:13
@@ -7276,7 +7276,7 @@ The Gemara clarifies: **Where** is the wall to which the mishna refers? **If we 
 **גְּמָ׳** תַּנְיָא, רַבִּי מֵאִיר אוֹמֵר: רוֹאִין אֶת הַנְּגָעִים לְהָקֵל, אֲבָל לֹא לְהַחְמִיר. רַבִּי יוֹסֵי אוֹמֵר: לֹא לְהָקֵל וְלֹא לְהַחְמִיר. שֶׁאִם אַתָּה נִזְקָק לוֹ לְהָקֵל — [אַתָּה] נִזְקָק לוֹ אַף לְהַחְמִיר.
 
 
-**GEMARA:** **It is taught** in a *baraita*: **Rabbi Meir says:** A priest **may examine** an individual showing **symptoms of leprosy on the intermediate days of a Festival** in order **to be lenient, but not** in order **to be stringent. Rabbi Yosei says:** The priest **may not** examine the symptoms **to be lenient or to be stringent.** The reasoning behind Rabbi Yosei’s opinion is **that if you attend to** the individual with the symptoms of leprosy **to be lenient, you must attend to him even to be stringent.** If the priest sees that the symptom is in fact leprosy, he must declare the affected person ritually impure rather than remain silent. Consequently, in order to avoid declaring that he has leprosy on the Festival, the priest should not examine him at all.
+**GEMARA: It is taught** in a *baraita*: **Rabbi Meir says:** A priest **may examine** an individual showing **symptoms of leprosy on the intermediate days of a Festival** in order **to be lenient, but not** in order **to be stringent. Rabbi Yosei says:** The priest **may not** examine the symptoms **to be lenient or to be stringent.** The reasoning behind Rabbi Yosei’s opinion is **that if you attend to** the individual with the symptoms of leprosy **to be lenient, you must attend to him even to be stringent.** If the priest sees that the symptom is in fact leprosy, he must declare the affected person ritually impure rather than remain silent. Consequently, in order to avoid declaring that he has leprosy on the Festival, the priest should not examine him at all.
 
 
 ###### Moed Katan 7a:14
@@ -7579,7 +7579,7 @@ If so, **from where** does Rava derive the *halakha* that a priest examines lepr
 **מַתְנִי׳** וְעוֹד אָמַר רַבִּי מֵאִיר: מְלַקֵּט אָדָם עַצְמוֹת אָבִיו וְאִמּוֹ, מִפְּנֵי שֶׁשִּׂמְחָה הִיא לוֹ.
 
 
-**MISHNA:** **Rabbi Meir also stated** another leniency concerning the *halakhot* of the intermediate days of a Festival: **A person may gather the bones of his father and mother** from their temporary graves on the intermediate days of a Festival. In ancient times, it was customary to first bury a corpse in a temporary grave. After the flesh had decomposed, the bones would be collected, placed in a coffin, and buried in a vault together with the bones of the deceased individual’s ancestors. This is permitted on the intermediate days of a Festival **because** the fact that one merited to bring the bones of his deceased parents to the graves of their ancestors **is** a source of **joy for him.**
+**MISHNA: Rabbi Meir also stated** another leniency concerning the *halakhot* of the intermediate days of a Festival: **A person may gather the bones of his father and mother** from their temporary graves on the intermediate days of a Festival. In ancient times, it was customary to first bury a corpse in a temporary grave. After the flesh had decomposed, the bones would be collected, placed in a coffin, and buried in a vault together with the bones of the deceased individual’s ancestors. This is permitted on the intermediate days of a Festival **because** the fact that one merited to bring the bones of his deceased parents to the graves of their ancestors **is** a source of **joy for him.**
 
 
 ###### Moed Katan 8a:13
@@ -7692,7 +7692,7 @@ It is **because the dead is not forgotten from the heart** and put out of mind *
 **מַתְנִי׳** אֵין חוֹפְרִין כּוּכִין וּקְבָרוֹת בַּמּוֹעֵד, אֲבָל מְחַנְּכִין אֶת הַכּוּכִין בַּמּוֹעֵד. וְעוֹשִׂין נִבְרֶכֶת בַּמּוֹעֵד, וְאָרוֹן עִם הַמֵּת בֶּחָצֵר. רַבִּי יְהוּדָה אוֹסֵר אֶלָּא אִם כֵּן יֵשׁ עִמּוֹ נְסָרִים.
 
 
-**MISHNA:** **One may not dig crypts or graves on** the intermediate days of **a Festival** in preparation for those who are still alive, **but one may adjust** previously dug **crypts on** the intermediate days of **a Festival** in order to receive a particular corpse. **And one may** also **construct** a laundry **pond on** the intermediate days of **a Festival** as it does not involve excessive effort. **And** one may also prepare **a coffin** if he is together **with the corpse in the** same **courtyard,** as in that case everyone knows that he is preparing the coffin for the deceased. **Rabbi Yehuda prohibits** making the coffin **unless** one **has** wooden **boards with him** that had already been cut before the Festival and that need only to be attached.
+**MISHNA: One may not dig crypts or graves on** the intermediate days of **a Festival** in preparation for those who are still alive, **but one may adjust** previously dug **crypts on** the intermediate days of **a Festival** in order to receive a particular corpse. **And one may** also **construct** a laundry **pond on** the intermediate days of **a Festival** as it does not involve excessive effort. **And** one may also prepare **a coffin** if he is together **with the corpse in the** same **courtyard,** as in that case everyone knows that he is preparing the coffin for the deceased. **Rabbi Yehuda prohibits** making the coffin **unless** one **has** wooden **boards with him** that had already been cut before the Festival and that need only to be attached.
 
 
 ###### Moed Katan 8b:3
@@ -7747,7 +7747,7 @@ It was taught in the mishna: **And** one may also prepare **a coffin** on the in
 **מַתְנִי׳** אֵין נוֹשְׂאִין נָשִׁים בַּמּוֹעֵד, לֹא בְּתוּלוֹת וְלֹא אַלְמָנוֹת, וְלֹא מְיַיבְּמִין — מִפְּנֵי שֶׁשִּׂמְחָה הִיא לוֹ. אֲבָל מַחְזִיר הוּא אֶת גְּרוּשָׁתוֹ.
 
 
-**MISHNA:** **One may not marry a woman on** the intermediate days of **a Festival, not virgins and not widows, and one may not perform levirate marriage** with his sister-in-law, if his brother died childless, **because it is** a **joyous** occasion **for him. However, one may remarry his divorced wife** on the intermediate days of a Festival, as this is not as great a joy for him.
+**MISHNA: One may not marry a woman on** the intermediate days of **a Festival, not virgins and not widows, and one may not perform levirate marriage** with his sister-in-law, if his brother died childless, **because it is** a **joyous** occasion **for him. However, one may remarry his divorced wife** on the intermediate days of a Festival, as this is not as great a joy for him.
 
 
 ###### Moed Katan 8b:8
@@ -8427,7 +8427,7 @@ The Gemara answers: **Yes,** indeed, according to this opinion, it is prohibited
 **מַתְנִי׳** מַעֲמִידִין תַּנּוּר וְכִירַיִם וְרֵיחַיִם בַּמּוֹעֵד. רַבִּי יְהוּדָה אוֹמֵר: אֵין מְכַבְּשִׁין אֶת הָרֵיחַיִם בַּתְּחִילָּה.
 
 
-**MISHNA:** **One may set up an oven, a stove, and a mill on** the intermediate days of **a Festival. Rabbi Yehuda says: One may not chisel millstones for the first time** on the intermediate days of a Festival.
+**MISHNA: One may set up an oven, a stove, and a mill on** the intermediate days of **a Festival. Rabbi Yehuda says: One may not chisel millstones for the first time** on the intermediate days of a Festival.
 
 
 ###### Moed Katan 10a:12
@@ -8686,7 +8686,7 @@ It was further related that **Rav Yehuda permitted Ami the oven maker to constru
 **מַתְנִי׳** עוֹשִׂין מַעֲקֶה לַגַּג וְלַמִּרְפֶּסֶת מַעֲשֵׂה הֶדְיוֹט, אֲבָל לֹא מַעֲשֵׂה אוּמָּן. שָׁפִין אֶת הַסְּדָקִין וּמַעֲגִילִין אוֹתָן בַּמַּעֲגִילָה, בַּיָּד וּבָרֶגֶל אֲבָל לֹא בְּמַחְלָצַיִם.
 
 
-**MISHNA:** **One may construct a railing for a roof or a balcony** if it is done in a nonprofessional manner, as **the work of a layman, but not** if it is done skillfully, as **the work of a craftsman. One may plaster the cracks** in an oven **and roll over them with a roller,** a wooden tool used to smooth out clay, **with a hand or a foot, but not with a presser,** a tool that is specially designed for this task.
+**MISHNA: One may construct a railing for a roof or a balcony** if it is done in a nonprofessional manner, as **the work of a layman, but not** if it is done skillfully, as **the work of a craftsman. One may plaster the cracks** in an oven **and roll over them with a roller,** a wooden tool used to smooth out clay, **with a hand or a foot, but not with a presser,** a tool that is specially designed for this task.
 
 
 ###### Moed Katan 11a:5
@@ -9151,7 +9151,7 @@ The *baraita* continues: **And one may not assist** gentile shepherds in pasturi
 **מַתְנִי׳** וְכֵן מִי שֶׁהָיָה יֵינוֹ בְּתוֹךְ הַבּוֹר וְאֵירְעוֹ אֵבֶל אוֹ אוֹנֶס אוֹ שֶׁהִטְעוּהוּ — זוֹלֵף וְגוֹמֵר וְגָף כְּדַרְכּוֹ, דִּבְרֵי רַבִּי יוֹסֵי. רַבִּי יְהוּדָה אוֹמֵר: עוֹשֶׂה לוֹ לִימּוּדִים בִּשְׁבִיל שֶׁלֹּא יַחְמִיץ.
 
 
-**MISHNA:** **And similarly,** with regard to **one whose wine was** already **in the** collection **pit** beside the wine press and needed to be removed lest it sour, **and mourning** for some close relative **or** some other **unavoidable accident befell him, or** his workers **misled him,** promising to come but failing to do so, during the intermediate days of the Festival **he may draw off** the wine **and complete** the process, **and** then **plug** each barrel of wine **in its** usual **manner;** this is **the statement of Rabbi Yosei. Rabbi Yehuda says: He should construct a wooden panel** to cover the collection pit **so that** the wine **will not sour.**
+**MISHNA: And similarly,** with regard to **one whose wine was** already **in the** collection **pit** beside the wine press and needed to be removed lest it sour, **and mourning** for some close relative **or** some other **unavoidable accident befell him, or** his workers **misled him,** promising to come but failing to do so, during the intermediate days of the Festival **he may draw off** the wine **and complete** the process, **and** then **plug** each barrel of wine **in its** usual **manner;** this is **the statement of Rabbi Yosei. Rabbi Yehuda says: He should construct a wooden panel** to cover the collection pit **so that** the wine **will not sour.**
 
 
 ###### Moed Katan 12a:13
@@ -9429,7 +9429,7 @@ It was further mentioned that **Rabbi Yannai had an orchard whose time** for har
 **מַתְנִי׳** מַכְנִיס אָדָם פֵּירוֹתָיו מִפְּנֵי הַגַּנָּבִים, וְשׁוֹלֶה פִּשְׁתָּנוֹ מִן הַמִּשְׁרָה בִּשְׁבִיל שֶׁלֹּא תֹּאבַד, וּבִלְבַד שֶׁלֹּא יְכַוֵּין אֶת מְלַאכְתּוֹ בַּמּוֹעֵד. וְכוּלָּן אִם כִּוְּונוּ מְלַאכְתָּן בַּמּוֹעֵד — יֹאבֵדוּ.
 
 
-**MISHNA:** **A person may bring his fruit in** from the field on the intermediate days of the Festival **because** he is concerned **about thieves, and he may draw his flax out of the soaking pool so that it is not ruined** from soaking too long in the water, **provided that he does not plan** from the outset to perform **his work on** the intermediate days of **the Festival. And** with regard to **all** of these cases, **if one planned** from the outset to perform **his labor on** the intermediate days of **the Festival,** the fruit of that labor **must be lost** and no benefit may be derived from it.
+**MISHNA: A person may bring his fruit in** from the field on the intermediate days of the Festival **because** he is concerned **about thieves, and he may draw his flax out of the soaking pool so that it is not ruined** from soaking too long in the water, **provided that he does not plan** from the outset to perform **his work on** the intermediate days of **the Festival. And** with regard to **all** of these cases, **if one planned** from the outset to perform **his labor on** the intermediate days of **the Festival,** the fruit of that labor **must be lost** and no benefit may be derived from it.
 
 
 ###### Moed Katan 12b:19
@@ -9553,7 +9553,7 @@ Rabbi Zeira **said to** Rabbi Yirmeya: **You** already **learned** the answer to
 **מַתְנִי׳** אֵין לוֹקְחִין בָּתִּים עֲבָדִים וּבְהֵמָה אֶלָּא לְצוֹרֶךְ הַמּוֹעֵד, אוֹ לְצוֹרֶךְ הַמּוֹכֵר שֶׁאֵין לוֹ מַה יֹּאכַל.
 
 
-**MISHNA:** **One may not purchase houses, slaves, and cattle** on the intermediate days of a Festival **unless** it is **for the sake of the Festival, or** to provide **for the needs of the seller who does not have anything to eat.**
+**MISHNA: One may not purchase houses, slaves, and cattle** on the intermediate days of a Festival **unless** it is **for the sake of the Festival, or** to provide **for the needs of the seller who does not have anything to eat.**
 
 
 ###### Moed Katan 13a:7
@@ -9564,7 +9564,7 @@ Rabbi Zeira **said to** Rabbi Yirmeya: **You** already **learned** the answer to
 **גְּמָ׳** בְּעָא מִינֵּיהּ רָבָא מֵרַב נַחְמָן: שְׂכַר פְּעוּלָּה שֶׁאֵין לוֹ מַה יֹּאכַל, מַהוּ? אֲמַר לֵיהּ, תְּנֵינָא: אוֹ לְצוֹרֶךְ הַמּוֹכֵר שֶׁאֵין לוֹ מַה יֹּאכַל. לְאֵתוֹיֵי מַאי? לָאו לְאֵתוֹיֵי שְׂכַר פְּעוּלָּה! אֲמַר לֵיהּ: לָא, פָּרוֹשֵׁי קָא מְפָרֵשׁ.
 
 
-**GEMARA:** **Rava asked Rav Naḥman: What is** the *halakha* with regard to **wages** for a worker **who does not have anything to eat?** Is it permitted to provide a poor worker with work on the intermediate days of the Festival? Rav Naḥman **said to him: We learned** this in the mishna: **Or** to provide **for the needs of the seller, if he has nothing to eat. What is added by** mentioning the condition that he has nothing to eat? Does it not **add** the case of **wages** and not only the case of one selling items he owns? Rava **said to him: No,** it **is** merely **explaining** what is meant by the needs of the seller.
+**GEMARA: Rava asked Rav Naḥman: What is** the *halakha* with regard to **wages** for a worker **who does not have anything to eat?** Is it permitted to provide a poor worker with work on the intermediate days of the Festival? Rav Naḥman **said to him: We learned** this in the mishna: **Or** to provide **for the needs of the seller, if he has nothing to eat. What is added by** mentioning the condition that he has nothing to eat? Does it not **add** the case of **wages** and not only the case of one selling items he owns? Rava **said to him: No,** it **is** merely **explaining** what is meant by the needs of the seller.
 
 
 ###### Moed Katan 13a:8
@@ -9641,7 +9641,7 @@ Rabbi Zeira **said to** Rabbi Yirmeya: **You** already **learned** the answer to
 **מַתְנִי׳** אֵין מְפַנִּין מִבַּיִת לְבַיִת, אֲבָל מְפַנֶּה הוּא לַחֲצֵרוֹ. אֵין מְבִיאִין כֵּלִים מִבֵּית הָאוּמָּן, אִם חוֹשֵׁשׁ לָהֶם — מְפַנָּן לְחָצֵר אַחֶרֶת.
 
 
-**MISHNA:** **One may not move** his possessions **from house to house** during the intermediate days of a Festival, **but he may move** them **to his courtyard** if that is necessary. **One may not bring** home **utensils from the house of a craftsman** after he has completed his work, but **if one is concerned about them** that if he leaves them in the craftsman’s house they are likely to be stolen, **he may move them to another courtyard.**
+**MISHNA: One may not move** his possessions **from house to house** during the intermediate days of a Festival, **but he may move** them **to his courtyard** if that is necessary. **One may not bring** home **utensils from the house of a craftsman** after he has completed his work, but **if one is concerned about them** that if he leaves them in the craftsman’s house they are likely to be stolen, **he may move them to another courtyard.**
 
 
 ###### Moed Katan 13a:15
@@ -9721,7 +9721,7 @@ The Gemara comments: **You have** adequately **explained** the contradiction bet
 **גְּמָ׳** פְּלִיגִי בַּהּ רַבִּי חִיָּיא בַּר אַבָּא וְרַבִּי אַסִּי, וְתַרְוַיְיהוּ מִשְּׁמֵיהּ דְּחִזְקִיָּה וְרַבִּי יוֹחָנָן. חַד אָמַר: ״מְחַפִּין״ אַקְלוֹשֵׁי, ״מְעַבִּין״ אַסְמוֹכֵי. וְחַד אָמַר: ״מְחַפִּין״ בֵּין אַקְלוֹשֵׁי בֵּין אַסְמוֹכֵי, ״מְעַבִּין״ — עוֹשֶׂה אוֹתוֹ כְּמִין כְּרִי. תַּנְיָא נָמֵי הָכִי: ״מְעַבִּין״ עוֹשֶׂה אוֹתוֹ כְּמִין כְּרִי, דִּבְרֵי רַבִּי יְהוּדָה.
 
 
-**GEMARA:** **Rabbi Ḥiyya bar Abba and Rabbi Asi disagree about** the following issue, **and both of them** assert their opinions **in the name of Ḥizkiyya and Rabbi Yoḥanan. One said: Cover** the figs means to **lightly** cover them with straw, and **condense** means to spread straw over them **densely. And** the other **one said: Cover** means to spread straw over them **whether lightly or densely,** and **condense** means to amass the figs into a pile, **making it as if** it were **a pile** of grain. **This is also taught** in a *baraita*: **One may condense,** i.e., amass the figs into a pile, **making it as if** it were **a pile** of grain. This is **the statement of Rabbi Yehuda.**
+**GEMARA: Rabbi Ḥiyya bar Abba and Rabbi Asi disagree about** the following issue, **and both of them** assert their opinions **in the name of Ḥizkiyya and Rabbi Yoḥanan. One said: Cover** the figs means to **lightly** cover them with straw, and **condense** means to spread straw over them **densely. And** the other **one said: Cover** means to spread straw over them **whether lightly or densely,** and **condense** means to amass the figs into a pile, **making it as if** it were **a pile** of grain. **This is also taught** in a *baraita*: **One may condense,** i.e., amass the figs into a pile, **making it as if** it were **a pile** of grain. This is **the statement of Rabbi Yehuda.**
 
 
 ###### Moed Katan 13b:5
@@ -9839,7 +9839,7 @@ The Gemara answers: This is **not difficult: This** *baraita* that prohibits sel
 **וְאֵלּוּ מְגַלְּחִין** בַּמּוֹעֵד: הַבָּא מִמְּדִינַת הַיָּם וּמִבֵּית הַשִּׁבְיָה, וְהַיּוֹצֵא מִבֵּית הָאֲסוּרִין, וְהַמְנוּדֶּה שֶׁהִתִּירוּ לוֹ חֲכָמִים, וְכֵן מִי שֶׁנִּשְׁאַל לְחָכָם וְהוּתַּר, וְהַנָּזִיר וְהַמְּצוֹרָע מִטּוּמְאָתוֹ לְטׇהֳרָתוֹ.
 
 
-**MISHNA:** **And these may shave** and cut their hair **on** the intermediate days of **a Festival: One who comes from a country overseas; and** one who is released **from a house of captivity; and one who comes out of prison** on the intermediate days of a Festival; **and one who had been ostracized** and therefore prohibited from cutting his hair, **and the Sages released him** from his decree of ostracism on the intermediate days of the Festival; **and similarly, one who** had vowed not to cut his hair and then **requested of a Sage** to dissolve his vow **and was released** from it on the intermediate days of the Festival; **and the nazirite** whose term of naziriteship ended on the intermediate days of a Festival; **and the leper** who needs to purify himself on the intermediate days and must shave his entire body in order to leave **his** state of ritual **impurity** and regain **his** ritual **purity.** Since these people were not able to cut their hair on the eve of the Festival, they are permitted to do so on the intermediate days of the Festival.
+**MISHNA: And these may shave** and cut their hair **on** the intermediate days of **a Festival: One who comes from a country overseas; and** one who is released **from a house of captivity; and one who comes out of prison** on the intermediate days of a Festival; **and one who had been ostracized** and therefore prohibited from cutting his hair, **and the Sages released him** from his decree of ostracism on the intermediate days of the Festival; **and similarly, one who** had vowed not to cut his hair and then **requested of a Sage** to dissolve his vow **and was released** from it on the intermediate days of the Festival; **and the nazirite** whose term of naziriteship ended on the intermediate days of a Festival; **and the leper** who needs to purify himself on the intermediate days and must shave his entire body in order to leave **his** state of ritual **impurity** and regain **his** ritual **purity.** Since these people were not able to cut their hair on the eve of the Festival, they are permitted to do so on the intermediate days of the Festival.
 
 
 ###### Moed Katan 13b:16
@@ -12069,7 +12069,7 @@ The Gemara answers: **A woman is not usually** found **in the study hall,** and 
 **מַתְנִי׳** וְאֵלּוּ כּוֹתְבִין בַּמּוֹעֵד: קִדּוּשֵׁי נָשִׁים וְגִיטִּין וְשׁוֹבָרִין. דְּיָיתֵיקֵי, מַתָּנָה וּפְרוֹזְבּוּלִין. אִיגְּרוֹת שׁוּם וְאִיגְּרוֹת מָזוֹן.
 
 
-**MISHNA:** **And these** are the documents that **may be written on** the intermediate days of **a Festival:** Documents of **betrothal of wives,** through which bridegrooms betroth their brides; **bills of divorce; receipts** for the repayment of debts; **wills [*deyateiki*];** deeds of **gift; *perozbolin*,** documents through which lenders authorize the courts to collect their loans on their behalf, thereby preventing the Sabbatical year from canceling their debts; **letters of valuation,** which were drawn up by the court when they valuated property and transferred it to the lender; and **letters of sustenance,** which were drawn up when one accepted upon himself to maintain another, e.g., his step-daughter.
+**MISHNA: And these** are the documents that **may be written on** the intermediate days of **a Festival:** Documents of **betrothal of wives,** through which bridegrooms betroth their brides; **bills of divorce; receipts** for the repayment of debts; **wills [*deyateiki*];** deeds of **gift; *perozbolin*,** documents through which lenders authorize the courts to collect their loans on their behalf, thereby preventing the Sabbatical year from canceling their debts; **letters of valuation,** which were drawn up by the court when they valuated property and transferred it to the lender; and **letters of sustenance,** which were drawn up when one accepted upon himself to maintain another, e.g., his step-daughter.
 
 
 ###### Moed Katan 18b:5
@@ -12091,7 +12091,7 @@ The list continues: **Documents of the ritual through which the brother-in-law f
 **גְּמָ׳** אָמַר שְׁמוּאֵל: מוּתָּר לְאָרֵס אִשָּׁה בְּחוּלּוֹ שֶׁל מוֹעֵד, שֶׁמָּא יִקְדְּמֶנּוּ אַחֵר. לֵימָא מְסַיַּיע לֵיהּ: וְאֵלּוּ כּוֹתְבִין בַּמּוֹעֵד — קִדּוּשֵׁי נָשִׁים,
 
 
-**GEMARA:** **Shmuel said: It is permitted to betroth** a woman **on the intermediate days of a Festival, lest another** come and betroth her **first.** The Gemara asks: **Let us say that** the mishna **supports** Shmuel, who said: **And these** are the documents that **may be drawn up on the** intermediate days of **a Festival: Documents of betrothal.**
+**GEMARA: Shmuel said: It is permitted to betroth** a woman **on the intermediate days of a Festival, lest another** come and betroth her **first.** The Gemara asks: **Let us say that** the mishna **supports** Shmuel, who said: **And these** are the documents that **may be drawn up on the** intermediate days of **a Festival: Documents of betrothal.**
 
 
 ###### Moed Katan 18b:7
@@ -12278,7 +12278,7 @@ The Gemara comments: **This applies only** if the rumor **did not stop in betwee
 **מַתְנִי׳** אֵין כּוֹתְבִין שְׁטָרֵי חוֹב בַּמּוֹעֵד. וְאִם אֵינוֹ מַאֲמִינוֹ, אוֹ שֶׁאֵין לוֹ מַה יֹּאכַל — הֲרֵי זֶה יִכְתּוֹב.
 
 
-**MISHNA:** **One may not write bills of debt on** the intermediate days of **a Festival. But if** the lender **does not trust** the borrower, and he is concerned that the borrower will later deny the loan, **or** if the scribe **has nothing to eat,** then **he may write** a bill of debt during the Festival week.
+**MISHNA: One may not write bills of debt on** the intermediate days of **a Festival. But if** the lender **does not trust** the borrower, and he is concerned that the borrower will later deny the loan, **or** if the scribe **has nothing to eat,** then **he may write** a bill of debt during the Festival week.
 
 
 ###### Moed Katan 18b:24
@@ -12314,7 +12314,7 @@ The Gemara comments: **This applies only** if the rumor **did not stop in betwee
 **גְּמָ׳** תָּנוּ רַבָּנַן: כּוֹתֵב אָדָם תְּפִילִּין וּמְזוּזוֹת לְעַצְמוֹ, וְטוֹוֶה עַל יְרֵיכוֹ תְּכֵלֶת לְצִיצִיתוֹ, וְלַאֲחֵרִים בְּטוֹבָה, דִּבְרֵי רַבִּי מֵאִיר. רַבִּי יְהוּדָה אוֹמֵר: מַעֲרִים, וּמוֹכֵר אֶת שֶׁלּוֹ, וְחוֹזֵר וְכוֹתֵב לְעַצְמוֹ. רַבִּי יוֹסֵי אוֹמֵר: כּוֹתֵב וּמוֹכֵר כְּדַרְכּוֹ כְּדֵי פַרְנָסָתוֹ.
 
 
-**GEMARA:** **The Sages taught** the following *baraita*: **A person may write phylacteries and *mezuzot* for himself and spin sky-blue** wool **for his fringes on his thigh. And for others** he may do these things **as a favor,** but not for payment. This is **the statement of Rabbi Meir. Rabbi Yehuda says:** If he initially made them for himself, **he may employ artifice, sell his own and** then **go back and write** new ones **for himself. Rabbi Yosei says: He may write and sell** them **in his** usual **manner,** in the amount that is **enough** to provide **for his livelihood.**
+**GEMARA: The Sages taught** the following *baraita*: **A person may write phylacteries and *mezuzot* for himself and spin sky-blue** wool **for his fringes on his thigh. And for others** he may do these things **as a favor,** but not for payment. This is **the statement of Rabbi Meir. Rabbi Yehuda says:** If he initially made them for himself, **he may employ artifice, sell his own and** then **go back and write** new ones **for himself. Rabbi Yosei says: He may write and sell** them **in his** usual **manner,** in the amount that is **enough** to provide **for his livelihood.**
 
 
 ###### Moed Katan 19a:3
@@ -12358,7 +12358,7 @@ The Gemara comments: **This applies only** if the rumor **did not stop in betwee
 **מַתְנִי׳** הַקּוֹבֵר אֶת מֵתוֹ שְׁלֹשָׁה יָמִים קוֹדֶם לָרֶגֶל — בָּטְלָה הֵימֶנּוּ גְּזֵרַת שִׁבְעָה. שְׁמוֹנָה — בָּטְלוּ הֵימֶנּוּ גְּזֵרַת שְׁלֹשִׁים.
 
 
-**MISHNA:** **One who buries his deceased** relative **three days before a pilgrimage Festival** has **the decree of** the **seven-**day period of mourning, i.e., the *halakhot* and prohibitions associated with that period, **nullified for him** by the Festival. He is not required to complete this seven-day mourning period after the Festival. If one buries his deceased relative **eight** days before a pilgrimage Festival, then **the decree of thirty** days **is nullified for him.** The restrictions that ordinarily apply during this thirty-day mourning period no longer apply after the Festival.
+**MISHNA: One who buries his deceased** relative **three days before a pilgrimage Festival** has **the decree of** the **seven-**day period of mourning, i.e., the *halakhot* and prohibitions associated with that period, **nullified for him** by the Festival. He is not required to complete this seven-day mourning period after the Festival. If one buries his deceased relative **eight** days before a pilgrimage Festival, then **the decree of thirty** days **is nullified for him.** The restrictions that ordinarily apply during this thirty-day mourning period no longer apply after the Festival.
 
 
 ###### Moed Katan 19a:7
@@ -15120,7 +15120,7 @@ The Gemara answers: **This is not difficult. This** *baraita*, which states that
 תָּנוּ רַבָּנַן: תְּחִילַּת קְרִיעָה — טֶפַח, וְתוֹסֶפֶת — שָׁלֹשׁ אֶצְבָּעוֹת, דִּבְרֵי רַבִּי מֵאִיר. רַבִּי יְהוּדָה אוֹמֵר: תְּחִילַּת קְרִיעָה — שָׁלֹשׁ אֶצְבָּעוֹת, וְתוֹסֶפֶת — כׇּל שֶׁהוּ.
 
 
-**The Sages taught** a *baraita*: **The initial rending is a handbreadth** in length,**and** the **extension,** if one is obligated to rend his garment for other deceased relatives and he wishes to use the same rent for this purpose, **is three fingerbreadths;** this is **the statement of Rabbi Meir. Rabbi Yehuda says:** The **initial rending is three fingerbreadths** in length, **and** its **extension is any amount,** with no minimum measure.
+**The Sages taught** a *baraita*: **The initial rending is a handbreadth** in length, **and** the **extension,** if one is obligated to rend his garment for other deceased relatives and he wishes to use the same rent for this purpose, **is three fingerbreadths;** this is **the statement of Rabbi Meir. Rabbi Yehuda says:** The **initial rending is three fingerbreadths** in length, **and** its **extension is any amount,** with no minimum measure.
 
 
 ###### Moed Katan 26b:5
@@ -15574,7 +15574,7 @@ The Gemara explains: **It is not difficult. Here,** the *baraita* is referring *
 **מַתְנִי׳** אֵין מוֹלִיכִין לְבֵית הָאֵבֶל, לֹא בְּטַבְלָא, וְלֹא בְּאִסְקוּטְלָא, וְלֹא בְּקָנוֹן, אֶלָּא בְּסַלִּים. וְאֵין אוֹמְרִים בִּרְכַּת אֲבֵלִים בַּמּוֹעֵד, אֲבָל עוֹמְדִין בְּשׁוּרָה וּמְנַחֲמִין, וּפוֹטְרִין אֶת הָרַבִּים.
 
 
-**MISHNA:** **One does not bring** the first meal after the burial **to the house of mourning on a small tray [*tavla*], in a bowl [*iskutla*], or in a narrow-mouthed basket [*kanon*], but rather in** ordinary **baskets. And the mourners’ blessing is not recited on** the intermediate days of **a Festival, but** the consolers may **stand in a row** when the mourners leave the cemetery **and console** them. **And** the mourners **dismiss the many** consolers, by telling them that they may return home after they have fulfilled the mitzva of consoling the mourners.
+**MISHNA: One does not bring** the first meal after the burial **to the house of mourning on a small tray [*tavla*], in a bowl [*iskutla*], or in a narrow-mouthed basket [*kanon*], but rather in** ordinary **baskets. And the mourners’ blessing is not recited on** the intermediate days of **a Festival, but** the consolers may **stand in a row** when the mourners leave the cemetery **and console** them. **And** the mourners **dismiss the many** consolers, by telling them that they may return home after they have fulfilled the mitzva of consoling the mourners.
 
 
 ###### Moed Katan 27a:21
@@ -15596,7 +15596,7 @@ The Gemara explains: **It is not difficult. Here,** the *baraita* is referring *
 **גְּמָ׳** תָּנוּ רַבָּנַן: בָּרִאשׁוֹנָה הָיוּ מוֹלִיכִין בְּבֵית הָאֵבֶל, עֲשִׁירִים — בִּקְלָתוֹת שֶׁל כֶּסֶף וְשֶׁל זָהָב, וַעֲנִיִּים — בְּסַלֵּי נְצָרִים שֶׁל עֲרָבָה קְלוּפָה, וְהָיוּ עֲנִיִּים מִתְבַּיְּישִׁים. הִתְקִינוּ שֶׁיְּהוּ הַכֹּל מְבִיאִין בְּסַלֵּי נְצָרִים שֶׁל עֲרָבָה קְלוּפָה, מִפְּנֵי כְּבוֹדָן שֶׁל עֲנִיִּים.
 
 
-**GEMARA:** **The Sages taught** the following *baraita*: **At first,** the meal after the burial **would be brought to the house of the mourner** in various ways. **The wealthy** would bring the meal **in baskets of silver and gold, and the poor** would bring it in **baskets of peeled willow branches. And the poor were embarrassed,** as everyone would see that they were poor. The Sages **instituted that everyone should bring** the meal **in baskets of peeled willow branches, due to the honor of the poor.**
+**GEMARA: The Sages taught** the following *baraita*: **At first,** the meal after the burial **would be brought to the house of the mourner** in various ways. **The wealthy** would bring the meal **in baskets of silver and gold, and the poor** would bring it in **baskets of peeled willow branches. And the poor were embarrassed,** as everyone would see that they were poor. The Sages **instituted that everyone should bring** the meal **in baskets of peeled willow branches, due to the honor of the poor.**
 
 
 ###### Moed Katan 27a:23
@@ -16122,7 +16122,7 @@ The Angel of Death **could not come near Rabbi Ḥiyya,** owing to his righteous
 **מַתְנִי׳** נָשִׁים בַּמּוֹעֵד מְעַנּוֹת, אֲבָל לֹא מְטַפְּחוֹת. רַבִּי יִשְׁמָעֵאל אוֹמֵר: הַסְּמוּכוֹת לַמִּטָּה מְטַפְּחוֹת.
 
 
-**MISHNA:** **On** the intermediate days of **a Festival women may wail** in grief over the deceased, **but they may not clap [*metapeḥot*]** their hands in mourning. **Rabbi Yishmael says: Those who are close to the bier may clap.**
+**MISHNA: On** the intermediate days of **a Festival women may wail** in grief over the deceased, **but they may not clap [*metapeḥot*]** their hands in mourning. **Rabbi Yishmael says: Those who are close to the bier may clap.**
 
 
 ###### Moed Katan 28b:2
@@ -16166,7 +16166,7 @@ In order to conclude on a positive note, the mishna says: **But with regard to t
 **גְּמָ׳** מַאי אֲמַרַן? אָמַר רַב: ״וַיי לְאָזְלָא, וַיי לַחֲבִילָא״.
 
 
-**GEMARA:** **What do** the women who wail over the dead **say? Rav said:** They say: **Woe over him who is** now **departing; woe over** him who is now returning **the pledge,** i.e., his soul, which had been deposited in his hands all the years of his life.
+**GEMARA: What do** the women who wail over the dead **say? Rav said:** They say: **Woe over him who is** now **departing; woe over** him who is now returning **the pledge,** i.e., his soul, which had been deposited in his hands all the years of his life.
 
 
 ###### Moed Katan 28b:6
@@ -16544,7 +16544,7 @@ Version (En): William Davidson Edition - English (Segments: 1021)
 **אַרְבָּעָה רָאשֵׁי שָׁנִים** הֵם, בְּאֶחָד בְּנִיסָן — רֹאשׁ הַשָּׁנָה לַמְּלָכִים וְלָרְגָלִים.
 
 
-**MISHNA:** **They are four** days in the year that serve as the **New Year,** each for a different purpose: **On the first of Nisan is the New Year for kings;** it is from this date that the years of a king’s rule are counted. **And** the first of Nisan is also the New Year **for** the order of **the Festivals,** as it determines which is considered the first Festival of the year and which the last.
+**MISHNA: They are four** days in the year that serve as the **New Year,** each for a different purpose: **On the first of Nisan is the New Year for kings;** it is from this date that the years of a king’s rule are counted. **And** the first of Nisan is also the New Year **for** the order of **the Festivals,** as it determines which is considered the first Festival of the year and which the last.
 
 
 ###### Rosh Hashanah 2a:2
@@ -17946,7 +17946,7 @@ in a case **where** the offspring **was sick on *Shavuot*,** and therefore it co
 וְאִידַּךְ: כֹּל הֵיכָא דְּתָנֵי פֶּסַח, תָּנֵי עֲצֶרֶת.
 
 
-The Gemara asks: **And** what does **the other** *amora*, Rav Zevid, say to this? He argues that **anywhere that** the *tanna* **teaches** a *halakha* concerning Passover using the term ***Pesaḥ*, he** **teaches** the *halakha* concerning *Shavuot* using the term ***Atzaret***, not the term *Ḥag*. In such a context, the term *Ḥag* is reserved exclusively for *Sukkot*.
+The Gemara asks: **And** what does **the other** *amora*, Rav Zevid, say to this? He argues that **anywhere that** the *tanna* **teaches** a *halakha* concerning Passover using the term ***Pesaḥ*, he teaches** the *halakha* concerning *Shavuot* using the term ***Atzaret***, not the term *Ḥag*. In such a context, the term *Ḥag* is reserved exclusively for *Sukkot*.
 
 
 ###### Rosh Hashanah 6b:3
@@ -20709,7 +20709,7 @@ Rabbi Abba the priest asked further: Rabbi Yoḥanan **should have said to** Rei
 **מַתְנִי׳** בְּאַרְבָּעָה פְּרָקִים הָעוֹלָם נִידּוֹן: בַּפֶּסַח — עַל הַתְּבוּאָה, בַּעֲצֶרֶת — עַל פֵּירוֹת הָאִילָן, בְּרֹאשׁ הַשָּׁנָה — כׇּל בָּאֵי עוֹלָם עוֹבְרִין לְפָנָיו כִּבְנֵי מָרוֹן, שֶׁנֶּאֱמַר: ״הַיּוֹצֵר יַחַד לִבָּם הַמֵּבִין אֶל כׇּל מַעֲשֵׂיהֶם״, וּבֶחָג נִידּוֹנִין עַל הַמַּיִם.
 
 
-**MISHNA:** **At four times** of the year **the world is judged: On Passover** judgment is passed **concerning grain; on *Shavuot* concerning fruits** that grow on **a tree; on Rosh HaShana all creatures pass before Him like sheep [*benei maron*], as it is stated: “He Who fashions their hearts alike, Who considers all their deeds”** (Psalms 33:15); **and on the festival** of *Sukkot* **they are judged concerning water,** i.e., the rainfall of the coming year.
+**MISHNA: At four times** of the year **the world is judged: On Passover** judgment is passed **concerning grain; on *Shavuot* concerning fruits** that grow on **a tree; on Rosh HaShana all creatures pass before Him like sheep [*benei maron*], as it is stated: “He Who fashions their hearts alike, Who considers all their deeds”** (Psalms 33:15); **and on the festival** of *Sukkot* **they are judged concerning water,** i.e., the rainfall of the coming year.
 
 
 ###### Rosh Hashanah 16a:2
@@ -21612,7 +21612,7 @@ The Gemara asks: **But isn’t it written: “Seek the Lord while He may be foun
 **מַתְנִי׳** עַל שִׁשָּׁה חֳדָשִׁים הַשְּׁלוּחִין יוֹצְאִין: עַל נִיסָן מִפְּנֵי הַפֶּסַח, עַל אָב מִפְּנֵי הַתַּעֲנִית, עַל אֱלוּל מִפְּנֵי רֹאשׁ הַשָּׁנָה, עַל תִּשְׁרֵי מִפְּנֵי תַּקָּנַת הַמּוֹעֲדוֹת, עַל כִּסְלֵיו מִפְּנֵי חֲנוּכָּה, וְעַל אֲדָר מִפְּנֵי הַפּוּרִים.
 
 
-**MISHNA:** **In six months** of the year **the messengers go out** from the court in Jerusalem to report throughout Eretz Yisrael and the Diaspora which day was established as the New Moon, the thirtieth or the thirty-first day since the previous New Moon. They go out **in** the month of **Nisan, due to Passover,** so that people will know on which day to celebrate it; **in** the month of **Av, due to the fast** of the Ninth of Av; **in Elul, due to Rosh HaShana,** which begins thirty days after the New Moon of Elul; **in Tishrei, due to the** need to establish the **correct** dates on which to celebrate **the Festivals** of Tishrei, i.e., Yom Kippur and *Sukkot*; **in Kislev, due to Hanukkah; and in Adar, due to Purim.**
+**MISHNA: In six months** of the year **the messengers go out** from the court in Jerusalem to report throughout Eretz Yisrael and the Diaspora which day was established as the New Moon, the thirtieth or the thirty-first day since the previous New Moon. They go out **in** the month of **Nisan, due to Passover,** so that people will know on which day to celebrate it; **in** the month of **Av, due to the fast** of the Ninth of Av; **in Elul, due to Rosh HaShana,** which begins thirty days after the New Moon of Elul; **in Tishrei, due to the** need to establish the **correct** dates on which to celebrate **the Festivals** of Tishrei, i.e., Yom Kippur and *Sukkot*; **in Kislev, due to Hanukkah; and in Adar, due to Purim.**
 
 
 ###### Rosh Hashanah 18a:16
@@ -22678,7 +22678,7 @@ One **might** have thought **that just as** Shabbat **may be desecrated** by the
 **מַתְנִי׳** בֵּין שֶׁנִּרְאָה בַּעֲלִיל, בֵּין שֶׁלֹּא נִרְאָה בַּעֲלִיל — מְחַלְּלִין עָלָיו אֶת הַשַּׁבָּת. רַבִּי יוֹסֵי אוֹמֵר: אִם נִרְאָה בַּעֲלִיל — אֵין מְחַלְּלִין עָלָיו אֶת הַשַּׁבָּת.
 
 
-**MISHNA:** **Whether** the new moon **was seen clearly [*ba’alil*]** by everyone **or whether it was not clearly seen, one may desecrate Shabbat** in order to testify before the court. **Rabbi Yosei says: If** the moon **was clearly seen, they may not desecrate Shabbat for it,** since other witnesses, located nearer to the court, will certainly testify. If these distant witnesses go to court to testify, they will desecrate Shabbat unnecessarily.
+**MISHNA: Whether** the new moon **was seen clearly [*ba’alil*]** by everyone **or whether it was not clearly seen, one may desecrate Shabbat** in order to testify before the court. **Rabbi Yosei says: If** the moon **was clearly seen, they may not desecrate Shabbat for it,** since other witnesses, located nearer to the court, will certainly testify. If these distant witnesses go to court to testify, they will desecrate Shabbat unnecessarily.
 
 
 ###### Rosh Hashanah 21b:9
@@ -22700,7 +22700,7 @@ There was once **an incident where more than forty pairs** of witnesses **were p
 **גְּמָ׳** מַאי מַשְׁמַע דְּהַאי ״עֲלִיל״ לִישָּׁנָא דְּמִיגַּלֵּי הוּא? אָמַר רַבִּי אֲבָהוּ, אָמַר קְרָא: ״אִמְרוֹת ה׳ אֲמָרוֹת טְהוֹרוֹת כֶּסֶף צָרוּף בַּעֲלִיל לָאָרֶץ מְזוּקָּק שִׁבְעָתָיִם״.
 
 
-**GEMARA:** **From where** may it **be inferred** that the term ***alil*** denotes that the new moon is clearly **revealed? Rabbi Abbahu said: The verse states: “The words of the Lord are pure words; silver refined in the clear sight [*ba’alil*] of the earth, purified seven times”** (Psalms 12:7).
+**GEMARA: From where** may it **be inferred** that the term ***alil*** denotes that the new moon is clearly **revealed? Rabbi Abbahu said: The verse states: “The words of the Lord are pure words; silver refined in the clear sight [*ba’alil*] of the earth, purified seven times”** (Psalms 12:7).
 
 
 ###### Rosh Hashanah 21b:11
@@ -22780,7 +22780,7 @@ The aforementioned verse states: “The words of the Lord are pure words…purif
 **גְּמָ׳** אָמַר רַבִּי לֵוִי: מַאי טַעְמָא דְּרַבִּי שִׁמְעוֹן, דִּכְתִיב: ״וַיֹּאמֶר ה׳ אֶל מֹשֶׁה וְאֶל אַהֲרֹן בְּאֶרֶץ מִצְרַיִם לֵאמֹר. הַחֹדֶשׁ הַזֶּה לָכֶם״ — עֵדוּת זוֹ תְּהֵא כְּשֵׁרָה בָּכֶם.
 
 
-**GEMARA:** **Rabbi Levi said: What is the reason** for **Rabbi Shimon’s** opinion permitting relatives to jointly testify about the new moon, despite the fact that relatives are generally disqualified from testifying together? It is **as it is written: “And the Lord spoke to Moses and Aaron in the land of Egypt, saying: This month shall be to you** the beginning of months; it shall be the first month of the year to you” (Exodus 12:1–2). The words “to you” come to teach that **this testimony** concerning the new moon **will be valid** even when it is given **by you** two, i.e., Moses and Aaron, who are brothers and could not ordinarily testify together.
+**GEMARA: Rabbi Levi said: What is the reason** for **Rabbi Shimon’s** opinion permitting relatives to jointly testify about the new moon, despite the fact that relatives are generally disqualified from testifying together? It is **as it is written: “And the Lord spoke to Moses and Aaron in the land of Egypt, saying: This month shall be to you** the beginning of months; it shall be the first month of the year to you” (Exodus 12:1–2). The words “to you” come to teach that **this testimony** concerning the new moon **will be valid** even when it is given **by you** two, i.e., Moses and Aaron, who are brothers and could not ordinarily testify together.
 
 
 ###### Rosh Hashanah 22a:5
@@ -22824,7 +22824,7 @@ Rav Ḥanan bar Rava **said to him: But many times I said before Rav** that **th
 **מַתְנִי׳** אֵלּוּ הֵן הַפְּסוּלִין: הַמְשַׂחֵק בְּקוּבְיָא, וּמַלְוֵי בְּרִבִּית, וּמַפְרִיחֵי יוֹנִים, וְסוֹחֲרֵי שְׁבִיעִית, וַעֲבָדִים. זֶה הַכְּלָל: כׇּל עֵדוּת שֶׁאֵין הָאִשָּׁה כְּשֵׁירָה לָהּ, אַף הֵן אֵינָן כְּשֵׁירִין לָהּ.
 
 
-**MISHNA:** **The following are unfit** to give testimony, as they are considered thieves and robbers: **One who plays with dice [*kubbiyya*]** or other games of chance for money; **and those who lend** money **with interest; and those who race pigeons** and place wagers on the outcome; and **merchants** who deal in produce of **the Sabbatical Year,** which may be eaten, but may not be an object of commerce; **and slaves. This is the principle: Any testimony for which a woman is unfit, these too are unfit.** Although in certain cases a woman’s testimony is accepted, e.g., to testify to the death of someone’s husband, in the majority of cases her testimony is not valid.
+**MISHNA: The following are unfit** to give testimony, as they are considered thieves and robbers: **One who plays with dice [*kubbiyya*]** or other games of chance for money; **and those who lend** money **with interest; and those who race pigeons** and place wagers on the outcome; and **merchants** who deal in produce of **the Sabbatical Year,** which may be eaten, but may not be an object of commerce; **and slaves. This is the principle: Any testimony for which a woman is unfit, these too are unfit.** Although in certain cases a woman’s testimony is accepted, e.g., to testify to the death of someone’s husband, in the majority of cases her testimony is not valid.
 
 
 ###### Rosh Hashanah 22a:9
@@ -22835,7 +22835,7 @@ Rav Ḥanan bar Rava **said to him: But many times I said before Rav** that **th
 **גְּמָ׳** הָא אִשָּׁה כְּשֵׁירָה לָהּ — אַף הֵן כְּשֵׁירִין לָהּ. אָמַר רַב אָשֵׁי: זֹאת אוֹמֶרֶת, גַּזְלָן דְּדִבְרֵיהֶם כְּשֵׁירִין לְעֵדוּת אִשָּׁה.
 
 
-**GEMARA:** **This** implies that any testimony **for which a woman is fit, these too are fit. Rav Ashi said: That is to say,** one who is regarded as **a robber by rabbinic law,** i.e., one who illegally came into possession of money but did not actually steal it from another, is like those mentioned in the mishna. Although they are generally unfit to give testimony, **they are fit** to give **testimony** to enable **a woman** to remarry.
+**GEMARA: This** implies that any testimony **for which a woman is fit, these too are fit. Rav Ashi said: That is to say,** one who is regarded as **a robber by rabbinic law,** i.e., one who illegally came into possession of money but did not actually steal it from another, is like those mentioned in the mishna. Although they are generally unfit to give testimony, **they are fit** to give **testimony** to enable **a woman** to remarry.
 
 
 ###### Rosh Hashanah 22a:10
@@ -22876,7 +22876,7 @@ Rav Ḥanan bar Rava **said to him: But many times I said before Rav** that **th
 **אִם אֵינָן מַכִּירִין** אוֹתוֹ — מְשַׁלְּחִין עִמּוֹ אַחֵר לְהַעִידוֹ. בָּרִאשׁוֹנָה הָיוּ מְקַבְּלִין עֵדוּת הַחֹדֶשׁ מִכׇּל אָדָם. מִשֶּׁקִּלְקְלוּ הַבַּיְיתּוֹסִים, הִתְקִינוּ שֶׁלֹּא יְהוּ מְקַבְּלִין אֶלָּא מִן הַמַּכִּירִין.
 
 
-**MISHNA:** **If** the members of the Great Sanhedrin in Jerusalem **are not familiar with that** one who saw the new moon, i.e., that he is a valid witness, the members of his local court of twenty-three **send another with him to testify** about **him.** The mishna adds: **Initially,** the court **would accept testimony** to determine the start **of the month from any person,** as all are presumed to be qualified witnesses, absent any disqualifying factors. However, **when the Boethusians,** a sect whose members had their own opinions with regard to the establishment of the Festivals, **corrupted** the process by sending false witnesses to testify about the new moon, the Sages **instituted that they would accept** this testimony **only from those** men **familiar** to the Sanhedrin as valid witnesses.
+**MISHNA: If** the members of the Great Sanhedrin in Jerusalem **are not familiar with that** one who saw the new moon, i.e., that he is a valid witness, the members of his local court of twenty-three **send another with him to testify** about **him.** The mishna adds: **Initially,** the court **would accept testimony** to determine the start **of the month from any person,** as all are presumed to be qualified witnesses, absent any disqualifying factors. However, **when the Boethusians,** a sect whose members had their own opinions with regard to the establishment of the Festivals, **corrupted** the process by sending false witnesses to testify about the new moon, the Sages **instituted that they would accept** this testimony **only from those** men **familiar** to the Sanhedrin as valid witnesses.
 
 
 ###### Rosh Hashanah 22a:14
@@ -23011,7 +23011,7 @@ The Sages **said to him: The two hundred dinars** that you received from the Boe
 **מַתְנִי׳** בָּרִאשׁוֹנָה הָיוּ מַשִּׂיאִין מַשּׂוּאוֹת. מִשֶּׁקִּלְקְלוּ הַכּוּתִים, הִתְקִינוּ שֶׁיְּהוּ שְׁלוּחִין יוֹצְאִין.
 
 
-**MISHNA:** **Initially,** after the court sanctified the new month **they would light torches** on the mountaintops, from one peak to another, to signal to the community in Babylonia that the month had been sanctified. **After the Samaritans [*Kutim*] corrupted** and ruined this method by lighting torches at the wrong times to confuse the Jews, the Sages **instituted that messengers should go out** to the Diaspora and inform them of the start of the month.
+**MISHNA: Initially,** after the court sanctified the new month **they would light torches** on the mountaintops, from one peak to another, to signal to the community in Babylonia that the month had been sanctified. **After the Samaritans [*Kutim*] corrupted** and ruined this method by lighting torches at the wrong times to confuse the Jews, the Sages **instituted that messengers should go out** to the Diaspora and inform them of the start of the month.
 
 
 ###### Rosh Hashanah 22b:12
@@ -23292,7 +23292,7 @@ The Gemara provides a source for this claim. **As it is written: “Therefore, b
 **מַתְנִי׳** חָצֵר גְּדוֹלָה הָיְתָה בִּירוּשָׁלַיִם וּבֵית יַעְזֵק הָיְתָה נִקְרֵאת, וּלְשָׁם כׇּל הָעֵדִים מִתְכַּנְּסִין. וּבֵית דִּין בּוֹדְקִין אוֹתָם שָׁם. וּסְעוּדוֹת גְּדוֹלוֹת עוֹשִׂין לָהֶם, בִּשְׁבִיל שֶׁיְּהוּ רְגִילִין לָבֹא.
 
 
-**MISHNA:** **There was a large courtyard in Jerusalem, which was called Beit Ya’zek. And there all the witnesses** coming to testify about the new moon would **gather, and the court** of seventy-one judges would **examine them there. And they** would **prepare great feasts for them, so that they would be** willing and **accustomed to coming** and submitting their testimony.
+**MISHNA: There was a large courtyard in Jerusalem, which was called Beit Ya’zek. And there all the witnesses** coming to testify about the new moon would **gather, and the court** of seventy-one judges would **examine them there. And they** would **prepare great feasts for them, so that they would be** willing and **accustomed to coming** and submitting their testimony.
 
 
 ###### Rosh Hashanah 23b:7
@@ -23325,7 +23325,7 @@ The mishna continues: **And not only these** witnesses are granted two thousand 
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: ״בֵּית יַעְזֵק״ תְּנַן, אוֹ ״בֵּית יָזֵק״ תְּנַן? ״בֵּית יַעְזֵק״ תְּנַן — לִישָּׁנָא מְעַלְּיָא הוּא, דִּכְתִיב: ״וַיְעַזְּקֵהוּ וַיְסַקְּלֵהוּ״, אוֹ דִלְמָא ״בֵּית יָזֵק״ תְּנַן — לִישָּׁנָא דְצַעֲרָא הוּא, כְּדִכְתִיב: ״וְהוּא אָסוּר בָּאזִיקִּים״?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: What is the correct reading of the mishna? Did **we learn: Beit Ya’zek, or** did **we learn: Beit Yazek?** The Gemara explains the difference between these two versions. **Did we learn: Beit Ya’zek,** which is **an lofty term,** indicating that it was a fine place where the witnesses had a pleasant experience, **as it is written: “And he dug it [*vaye’azzekehu*] and cleared it of stones”** (Isaiah 5:2), which shows that the root *a-z-k* denotes improvement? **Or perhaps we learned: Beit Yazek,** which **is a term of distress,** reflecting the fact that the witnesses who arrived there on Shabbat were not permitted to move from there all day, **as it is written: “And he was bound with chains [*bazikim*]”** (Jeremiah 40:1).
+**GEMARA: A dilemma was raised before** the Sages: What is the correct reading of the mishna? Did **we learn: Beit Ya’zek, or** did **we learn: Beit Yazek?** The Gemara explains the difference between these two versions. **Did we learn: Beit Ya’zek,** which is **an lofty term,** indicating that it was a fine place where the witnesses had a pleasant experience, **as it is written: “And he dug it [*vaye’azzekehu*] and cleared it of stones”** (Isaiah 5:2), which shows that the root *a-z-k* denotes improvement? **Or perhaps we learned: Beit Yazek,** which **is a term of distress,** reflecting the fact that the witnesses who arrived there on Shabbat were not permitted to move from there all day, **as it is written: “And he was bound with chains [*bazikim*]”** (Jeremiah 40:1).
 
 
 ###### Rosh Hashanah 23b:10
@@ -23347,7 +23347,7 @@ The mishna continues: **And not only these** witnesses are granted two thousand 
 **מַתְנִי׳** כֵּיצַד בּוֹדְקִין אֶת הָעֵדִים? זוּג שֶׁבָּא רִאשׁוֹן — בּוֹדְקִין אוֹתוֹ רִאשׁוֹן. וּמַכְנִיסִין אֶת הַגָּדוֹל שֶׁבָּהֶן, וְאוֹמְרִין לוֹ, אֱמוֹר כֵּיצַד רָאִיתָ אֶת הַלְּבָנָה: לִפְנֵי הַחַמָּה, אוֹ לְאַחַר הַחַמָּה? לִצְפוֹנָהּ, אוֹ לִדְרוֹמָהּ? כַּמָּה הָיָה גָּבוֹהַּ, וּלְאַיִן הָיָה נוֹטֶה, וְכַמָּה הָיָה רָחָב. אִם אָמַר לִפְנֵי הַחַמָּה — לֹא אָמַר כְּלוּם.
 
 
-**MISHNA:** **How do they examine the witnesses** who come to testify about the new moon? They deal with them in order, as **the pair** of witnesses **that arrives first they examine first. They bring in the greater of** the two witnesses, **and they say to him: Say how you saw the moon.** Was it **in front of the sun or behind the sun? To its north or to its south? How high was** the moon over the horizon, **and in which direction did it tilt? And how wide was** it? **If,** for example, **he said** that he saw the moon **in front of the sun, he has not said anything** of substance, as this is impossible and therefore he is either mistaken or lying.
+**MISHNA: How do they examine the witnesses** who come to testify about the new moon? They deal with them in order, as **the pair** of witnesses **that arrives first they examine first. They bring in the greater of** the two witnesses, **and they say to him: Say how you saw the moon.** Was it **in front of the sun or behind the sun? To its north or to its south? How high was** the moon over the horizon, **and in which direction did it tilt? And how wide was** it? **If,** for example, **he said** that he saw the moon **in front of the sun, he has not said anything** of substance, as this is impossible and therefore he is either mistaken or lying.
 
 
 ###### Rosh Hashanah 23b:12
@@ -23581,7 +23581,7 @@ The Gemara rejects this argument: There is no proof from here, as **it was neces
 **מַתְנִי׳** דְּמוּת צוּרוֹת לְבָנָה הָיוּ לוֹ לְרַבָּן גַּמְלִיאֵל בְּטַבְלָא וּבְכוֹתֶל בַּעֲלִיָּיתוֹ, שֶׁבָּהֶן מַרְאֶה אֶת הַהֶדְיוֹטוֹת, וְאוֹמֵר: הֲכָזֶה רָאִיתָ אוֹ כָּזֶה.
 
 
-**MISHNA:** **Rabban Gamliel had** a diagram of the different **forms of the moon** drawn **on a tablet** that hung **on the wall of his attic, which he would show to the laymen** who came to testify about the new moon but were unable to describe adequately what they had seen. **And he** would **say** to them: **Did you see** a form **like this or like this?**
+**MISHNA: Rabban Gamliel had** a diagram of the different **forms of the moon** drawn **on a tablet** that hung **on the wall of his attic, which he would show to the laymen** who came to testify about the new moon but were unable to describe adequately what they had seen. **And he** would **say** to them: **Did you see** a form **like this or like this?**
 
 
 ###### Rosh Hashanah 24a:19
@@ -23840,7 +23840,7 @@ When Rabbi Yehoshua heard that even Rabbi Dosa ben Horkinas maintained that they
 **גְּמָ׳** תַּנְיָא, אָמַר לָהֶם רַבָּן גַּמְלִיאֵל לַחֲכָמִים: כָּךְ מְקוּבְּלַנִי מִבֵּית אֲבִי אַבָּא — פְּעָמִים שֶׁבָּא בַּאֲרוּכָּה וּפְעָמִים שֶׁבָּא בִּקְצָרָה.
 
 
-**GEMARA:** **It is taught** in a *baraita* that **Rabban Gamliel said to the Sages,** in explanation of his opinion that it is possible for the new moon to be visible so soon after the last sighting of the waning moon: **This is** the tradition that **I received from the house of my father’s father: Sometimes** the moon **comes by a long** path **and sometimes it comes by a short** one.
+**GEMARA: It is taught** in a *baraita* that **Rabban Gamliel said to the Sages,** in explanation of his opinion that it is possible for the new moon to be visible so soon after the last sighting of the waning moon: **This is** the tradition that **I received from the house of my father’s father: Sometimes** the moon **comes by a long** path **and sometimes it comes by a short** one.
 
 
 ###### Rosh Hashanah 25a:8
@@ -24195,7 +24195,7 @@ The Gemara rejects this argument: **You** can **even say** that the mishna was t
 **גְּמָ׳** שַׁפִּיר קָאָמַר רַבִּי יוֹסֵי וְרַבָּנַן: כׇּל הַשּׁוֹפָרוֹת אִקְּרוֹ שׁוֹפָר וְאִקְּרוֹ קֶרֶן. דְּפָרָה — קֶרֶן אִקְּרִי, שׁוֹפָר לָא אִקְּרִי, דִּכְתִיב: ״בְּכוֹר שׁוֹרוֹ הָדָר לוֹ וְקַרְנֵי רְאֵם קַרְנָיו״.
 
 
-**GEMARA:** **Rabbi Yosei is saying well,** i.e., presents a convincing argument. Why do the Rabbis not accept it? The Gemara explains that **the Rabbis** counter Rabbi Yosei’s argument as follows: Indeed, **all** other ***shofarot* are called *shofar* and** they are also **called *keren*,** but that of **a cow is called *keren*,** but **it is not called *shofar*, as it is written: “His firstborn bull, grandeur is his, and his horns [*karnav*] are the horns of [*karnei*] a wild ox”** (Deuteronomy 33:17). It is therefore clear that the horns of a bull are called *keren*, and nowhere are they called *shofar*.
+**GEMARA: Rabbi Yosei is saying well,** i.e., presents a convincing argument. Why do the Rabbis not accept it? The Gemara explains that **the Rabbis** counter Rabbi Yosei’s argument as follows: Indeed, **all** other ***shofarot* are called *shofar* and** they are also **called *keren*,** but that of **a cow is called *keren*,** but **it is not called *shofar*, as it is written: “His firstborn bull, grandeur is his, and his horns [*karnav*] are the horns of [*karnei*] a wild ox”** (Deuteronomy 33:17). It is therefore clear that the horns of a bull are called *keren*, and nowhere are they called *shofar*.
 
 
 ###### Rosh Hashanah 26a:5
@@ -24462,7 +24462,7 @@ It is further related that **the Sages did not know the meaning** of the words i
 **מַתְנִי׳** שׁוֹפָר שֶׁל רֹאשׁ הַשָּׁנָה שֶׁל יָעֵל פָּשׁוּט וּפִיו מְצוּפֶּה זָהָב, וּשְׁתֵּי חֲצוֹצְרוֹת מִן הַצְּדָדִין. שׁוֹפָר מַאֲרִיךְ וַחֲצוֹצְרוֹת מְקַצְּרוֹת, שֶׁמִּצְוַת הַיּוֹם בְּשׁוֹפָר.
 
 
-**MISHNA:** **The *shofar*** that was used **on Rosh HaShana** in the Temple was made from the **straight** horn **of an ibex, and its mouth,** the mouthpiece into which one blows, **was plated with gold. And** there were **two trumpets,** one **on** each of **the** two **sides** of the person sounding the *shofar*. **The *shofar* would sound a long** blast, **whereas the trumpets would sound a short** blast, **because the mitzva of the day is with the *shofar*.**
+**MISHNA: The *shofar*** that was used **on Rosh HaShana** in the Temple was made from the **straight** horn **of an ibex, and its mouth,** the mouthpiece into which one blows, **was plated with gold. And** there were **two trumpets,** one **on** each of **the** two **sides** of the person sounding the *shofar*. **The *shofar* would sound a long** blast, **whereas the trumpets would sound a short** blast, **because the mitzva of the day is with the *shofar*.**
 
 
 ###### Rosh Hashanah 26b:8
@@ -24495,7 +24495,7 @@ Yom Kippur of **the Jubilee Year is the same as Rosh HaShana with regard to** bo
 **גְּמָ׳** אָמַר רַבִּי לֵוִי: מִצְוָה שֶׁל רֹאשׁ הַשָּׁנָה וְשֶׁל יוֹם הַכִּפּוּרִים בִּכְפוּפִין, וְשֶׁל כׇּל הַשָּׁנָה בִּפְשׁוּטִין. וְהָתְנַן: שׁוֹפָר שֶׁל רֹאשׁ הַשָּׁנָה שֶׁל יָעֵל פָּשׁוּט! הוּא דְּאָמַר כִּי הַאי תַּנָּא דְּתַנְיָא, רַבִּי יְהוּדָה אוֹמֵר: בְּרֹאשׁ הַשָּׁנָה הָיוּ תּוֹקְעִין בְּשֶׁל זְכָרִים כְּפוּפִין, וּבַיּוֹבְלוֹת בְּשֶׁל יְעֵלִים.
 
 
-**GEMARA:** **Rabbi Levi said: The mitzva of Rosh HaShana and of Yom Kippur** of the Jubilee Year is to blow **with curved** *shofarot*, **and** that **of the rest of the year,** on fast days, is to blow **with straight** *shofarot*. The Gemara raises a difficulty: **But didn’t we learn** differently in the mishna: **The *shofar*** that was used **on Rosh HaShana** was made from the **straight** horn **of an ibex?** The Gemara answers: Rabbi Levi **said** his statement **in accordance with** the opinion of **that *tanna*,** Rabbi Yehuda, **as it was taught** in a *baraita*: **Rabbi Yehuda says: On Rosh HaShana they would blow with the curved** horns **of rams, and on** the Days of Atonement of **the Jubilee Years with** the horns **of ibexes.**
+**GEMARA: Rabbi Levi said: The mitzva of Rosh HaShana and of Yom Kippur** of the Jubilee Year is to blow **with curved** *shofarot*, **and** that **of the rest of the year,** on fast days, is to blow **with straight** *shofarot*. The Gemara raises a difficulty: **But didn’t we learn** differently in the mishna: **The *shofar*** that was used **on Rosh HaShana** was made from the **straight** horn **of an ibex?** The Gemara answers: Rabbi Levi **said** his statement **in accordance with** the opinion of **that *tanna*,** Rabbi Yehuda, **as it was taught** in a *baraita*: **Rabbi Yehuda says: On Rosh HaShana they would blow with the curved** horns **of rams, and on** the Days of Atonement of **the Jubilee Years with** the horns **of ibexes.**
 
 
 ###### Rosh Hashanah 26b:11
@@ -24718,7 +24718,7 @@ It is related that **Rav Pappa bar Shmuel thought to act in accordance with the 
 **מַתְנִי׳** שׁוֹפָר שֶׁנִּסְדַּק וְדִבְּקוֹ — פָּסוּל. דִּיבֵּק שִׁבְרֵי שׁוֹפָרוֹת — פָּסוּל.
 
 
-**MISHNA:** **A *shofar* that was cracked and** then **glued together,** even though it appears to be whole, is **unfit.** Similarly, if **one glued together broken fragments of *shofarot*** to form a complete *shofar*, the *shofar* is **unfit.**
+**MISHNA: A *shofar* that was cracked and** then **glued together,** even though it appears to be whole, is **unfit.** Similarly, if **one glued together broken fragments of *shofarot*** to form a complete *shofar*, the *shofar* is **unfit.**
 
 
 
@@ -24754,7 +24754,7 @@ If the *shofar* **was punctured and** the puncture **was sealed, if it impedes t
 **גְּמָ׳** תָּנוּ רַבָּנַן: אָרוֹךְ וְקִצְּרוֹ — כָּשֵׁר. גֵּרְדוֹ וְהֶעֱמִידוֹ עַל גִּלְדּוֹ — כָּשֵׁר. צִיפָּהוּ זָהָב בִּמְקוֹם הַנָּחַת פֶּה — פָּסוּל. שֶׁלֹּא בִּמְקוֹם הַנָּחַת פֶּה — כָּשֵׁר. צִיפָּהוּ זָהָב מִבִּפְנִים — פָּסוּל. מִבַּחוּץ, אִם נִשְׁתַּנָּה קוֹלוֹ מִכְּמוֹת שֶׁהָיָה — פָּסוּל, וְאִם לָאו — כָּשֵׁר.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: If a *shofar* was **long and it was shortened,** it **is** still **fit.** If it **was scraped** out, **so that** only **its outer layer remains,** it **is** also **fit.** If the *shofar* **was plated with gold at the place where one puts his mouth,** it is **unfit; if** it was plated **not at the place where he puts his mouth,** it is **fit.** If it **was plated with gold on the inside,** it is **unfit,** as one does not hear the sound of a *shofar* but the sound of a golden instrument. If, however, it was plated with gold **on the outside,** the following distinction applies: **If its sound changed from what it was** before the plating, it is **unfit, but if not,** the gold plating is mere ornamentation and **it is** therefore **fit.**
+**GEMARA: The Sages taught** in a *baraita*: If a *shofar* was **long and it was shortened,** it **is** still **fit.** If it **was scraped** out, **so that** only **its outer layer remains,** it **is** also **fit.** If the *shofar* **was plated with gold at the place where one puts his mouth,** it is **unfit; if** it was plated **not at the place where he puts his mouth,** it is **fit.** If it **was plated with gold on the inside,** it is **unfit,** as one does not hear the sound of a *shofar* but the sound of a golden instrument. If, however, it was plated with gold **on the outside,** the following distinction applies: **If its sound changed from what it was** before the plating, it is **unfit, but if not,** the gold plating is mere ornamentation and **it is** therefore **fit.**
 
 
 ###### Rosh Hashanah 27b:4
@@ -25489,7 +25489,7 @@ Returning to its halakhic discussion, the mishna continues: **A deaf-mute, an im
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַכֹּל חַיָּיבִין בִּתְקִיעַת שׁוֹפָר. כֹּהֲנִים וּלְוִיִּם וְיִשְׂרְאֵלִים. גֵּרִים וַעֲבָדִים מְשׁוּחְרָרִים. וְטוּמְטוּם וְאַנְדְּרוֹגִינוֹס. מִי שֶׁחֶצְיוֹ עֶבֶד וְחֶצְיוֹ בֶּן חוֹרִין.
 
 
-**GEMARA:** **The Sages taught** the following *baraita*: **All are obligated to sound the *shofar*: Priests, Levites, and** ordinary **Israelites; converts; freed slaves; a *tumtum*,** i.e., one whose sexual organs from birth are concealed or are so undeveloped that it is impossible to determine whether the individual is male or female; **a hermaphrodite [*androginos*],** i.e., one with both male and female reproductive organs; and a **half-slave, half-freeman.**
+**GEMARA: The Sages taught** the following *baraita*: **All are obligated to sound the *shofar*: Priests, Levites, and** ordinary **Israelites; converts; freed slaves; a *tumtum*,** i.e., one whose sexual organs from birth are concealed or are so undeveloped that it is impossible to determine whether the individual is male or female; **a hermaphrodite [*androginos*],** i.e., one with both male and female reproductive organs; and a **half-slave, half-freeman.**
 
 
 ###### Rosh Hashanah 29a:10
@@ -26089,7 +26089,7 @@ The Gemara raises a difficulty. **But it is taught** in the mishna: **Instituted
 **מַתְנִי׳** בָּרִאשׁוֹנָה הָיוּ מְקַבְּלִין עֵדוּת הַחֹדֶשׁ כׇּל הַיּוֹם.
 
 
-**MISHNA:** **Initially, they would accept testimony** to determine the start **of the month** throughout **the entire** thirtieth **day** from the beginning of the month of Elul, before Rosh HaShana, and if witnesses arrived from afar and testified that they had sighted the New Moon the previous night, they would declare that day the Festival.
+**MISHNA: Initially, they would accept testimony** to determine the start **of the month** throughout **the entire** thirtieth **day** from the beginning of the month of Elul, before Rosh HaShana, and if witnesses arrived from afar and testified that they had sighted the New Moon the previous night, they would declare that day the Festival.
 
 
 ###### Rosh Hashanah 30b:6
@@ -26447,7 +26447,7 @@ The Gemara cites the sources for each of these stages: **From the Ark cover** th
 **מַתְנִי׳** אָמַר רַבִּי יְהוֹשֻׁעַ בֶּן קׇרְחָה: וְעוֹד זֹאת הִתְקִין רַבָּן יוֹחָנָן בֶּן זַכַּאי, שֶׁאֲפִילּוּ רֹאשׁ בֵּית דִּין בְּכׇל מָקוֹם, שֶׁלֹּא יְהוּ הָעֵדִים הוֹלְכִין אֶלָּא לִמְקוֹם הַוַּעַד.
 
 
-**MISHNA:** **Rabbi Yehoshua ben Korḥa said: And this, too, Rabban Yoḥanan ben Zakkai instituted, that even** if **the head of the court** of seventy-one **is in any** other **place,** not where the Great Sanhedrin is in session, **the witnesses should** nevertheless **go only to the place** where the Great Sanhedrin **gathers** to deliver testimony to determine the start of the month. Although the date of the month is dependent on the head of the Great Sanhedrin, as it is he who declares that the month is sanctified (see 24a), nevertheless, Rabban Yoḥanan ben Zakkai instituted that the members of the Great Sanhedrin may sanctify the month in the absence of the head of the court.
+**MISHNA: Rabbi Yehoshua ben Korḥa said: And this, too, Rabban Yoḥanan ben Zakkai instituted, that even** if **the head of the court** of seventy-one **is in any** other **place,** not where the Great Sanhedrin is in session, **the witnesses should** nevertheless **go only to the place** where the Great Sanhedrin **gathers** to deliver testimony to determine the start of the month. Although the date of the month is dependent on the head of the Great Sanhedrin, as it is he who declares that the month is sanctified (see 24a), nevertheless, Rabban Yoḥanan ben Zakkai instituted that the members of the Great Sanhedrin may sanctify the month in the absence of the head of the court.
 
 
 ###### Rosh Hashanah 31b:4
@@ -26626,7 +26626,7 @@ The Gemara asks: **And what is the reason** that **Rav Pappa did not state** his
 **מַתְנִי׳** סֵדֶר בְּרָכוֹת: אוֹמֵר אָבוֹת וּגְבוּרוֹת וּקְדוּשַּׁת הַשֵּׁם, וְכוֹלֵל מַלְכִיּוֹת עִמָּהֶן, וְאֵינוֹ תּוֹקֵעַ.
 
 
-**MISHNA:** **The order of the blessings** of the additional prayer on Rosh HaShana is as follows: **One recites** the blessing of **the Patriarchs,** the blessing of God’s **Mighty Deeds, and** the blessing of **the Sanctification of** God’s **Name,** all of which are recited all year long. **And one includes** the blessing of **Kingship,** containing many biblical verses on that theme, **with them,** i.e., in the blessing of the Sanctification of God’s Name, **and he does not sound** the *shofar* after it.
+**MISHNA: The order of the blessings** of the additional prayer on Rosh HaShana is as follows: **One recites** the blessing of **the Patriarchs,** the blessing of God’s **Mighty Deeds, and** the blessing of **the Sanctification of** God’s **Name,** all of which are recited all year long. **And one includes** the blessing of **Kingship,** containing many biblical verses on that theme, **with them,** i.e., in the blessing of the Sanctification of God’s Name, **and he does not sound** the *shofar* after it.
 
 
 ###### Rosh Hashanah 32a:3
@@ -26857,7 +26857,7 @@ The Gemara clarifies this matter: **Come** and **hear** a proof, **as it is taug
 **מַתְנִי׳** אֵין מַזְכִּירִין זִכָּרוֹן מַלְכוּת וְשׁוֹפָר שֶׁל פּוּרְעָנוּת. מַתְחִיל בַּתּוֹרָה, וּמַשְׁלִים בַּנָּבִיא, רַבִּי יוֹסֵי אוֹמֵר: אִם הִשְׁלִים בַּתּוֹרָה — יָצָא.
 
 
-**MISHNA:** **One does not mention** verses of **Remembrance, Kingship, and *Shofar*** that have a theme **of punishment.** When reciting the ten verses, **one begins with** verses from the **Torah and concludes with** verses from **the Prophets. Rabbi Yosei says: If he concluded with** a verse from **the Torah, he has fulfilled** his obligation.
+**MISHNA: One does not mention** verses of **Remembrance, Kingship, and *Shofar*** that have a theme **of punishment.** When reciting the ten verses, **one begins with** verses from the **Torah and concludes with** verses from **the Prophets. Rabbi Yosei says: If he concluded with** a verse from **the Torah, he has fulfilled** his obligation.
 
 
 
@@ -27113,7 +27113,7 @@ The Gemara asks: **Granted,** it is possible to conclude **Remembrances and *Sho
 **מַתְנִי׳** שׁוֹפָר שֶׁל רֹאשׁ הַשָּׁנָה אֵין מַעֲבִירִין עָלָיו אֶת הַתְּחוּם, וְאֵין מְפַקְּחִין עָלָיו אֶת הַגַּל. לֹא עוֹלִין בָּאִילָן, וְלֹא רוֹכְבִין עַל גַּבֵּי בְהֵמָה, וְלֹא שָׁטִין עַל פְּנֵי הַמַּיִם, וְאֵין חוֹתְכִין אוֹתוֹ — בֵּין בְּדָבָר שֶׁהוּא מִשּׁוּם שְׁבוּת, וּבֵין בְּדָבָר שֶׁהוּא מִשּׁוּם לֹא תַעֲשֶׂה. אֲבָל אִם רָצָה לִיתֵּן לְתוֹכוֹ מַיִם אוֹ יַיִן — יִתֵּן.
 
 
-**MISHNA:** With regard to **the *shofar* of Rosh HaShana, one may not pass** the Shabbat **limit for it,** i.e., to go and hear it, **nor may one clear a pile** of rubble to uncover a buried *shofar*. **One may not climb a tree, nor may one ride on an animal, nor may one swim in water,** in order to find a *shofar* to sound.**And one may not cut** the *shofar* to prepare it for use, **neither with an object that is prohibited due to a rabbinic decree nor with an object that** may not be used **due to a prohibition** by Torah law. **However, if one wishes to place water or wine into** the *shofar* on Rosh HaShana so that it emits a clear sound, **he may place it,** as this does not constitute a prohibited labor.
+**MISHNA:** With regard to **the *shofar* of Rosh HaShana, one may not pass** the Shabbat **limit for it,** i.e., to go and hear it, **nor may one clear a pile** of rubble to uncover a buried *shofar*. **One may not climb a tree, nor may one ride on an animal, nor may one swim in water,** in order to find a *shofar* to sound. **And one may not cut** the *shofar* to prepare it for use, **neither with an object that is prohibited due to a rabbinic decree nor with an object that** may not be used **due to a prohibition** by Torah law. **However, if one wishes to place water or wine into** the *shofar* on Rosh HaShana so that it emits a clear sound, **he may place it,** as this does not constitute a prohibited labor.
 
 
 ###### Rosh Hashanah 32b:24
@@ -27306,7 +27306,7 @@ The Gemara rejects this argument. **Perhaps** one can explain that **since** the
 **מַתְנִי׳** סֵדֶר תְּקִיעוֹת: שָׁלֹשׁ שֶׁל שָׁלֹשׁ שָׁלֹשׁ. שִׁיעוּר תְּקִיעָה כְּשָׁלֹשׁ תְּרוּעוֹת, שִׁיעוּר תְּרוּעָה כְּשָׁלֹשׁ יְבָבוֹת. תָּקַע בָּרִאשׁוֹנָה וּמָשַׁךְ בַּשְּׁנִיָּה כִּשְׁתַּיִם — אֵין בְּיָדוֹ אֶלָּא אַחַת.
 
 
-**MISHNA:** **The order of the blasts** is **three** sets **of three** blasts **each,** which are: *Tekia*, *terua*, and *tekia*. **The length of a *tekia*** is **equal to** the length of **three *teruot*,** and **the length of a *terua*** is **equal to** the length of **three whimpers.** If **one sounded the first** *tekia* of the initial series of *tekia*, *terua*, *tekia*, **and** then **extended the second** *tekia* of that series **to** the length of **two** *tekiot*, so that it should count as both the second *tekia* of the first set and the first *tekia* of the second set, **he has in his hand** the fulfillment of **only one** *tekia*, and he must begin the second set with a new *tekia*.
+**MISHNA: The order of the blasts** is **three** sets **of three** blasts **each,** which are: *Tekia*, *terua*, and *tekia*. **The length of a *tekia*** is **equal to** the length of **three *teruot*,** and **the length of a *terua*** is **equal to** the length of **three whimpers.** If **one sounded the first** *tekia* of the initial series of *tekia*, *terua*, *tekia*, **and** then **extended the second** *tekia* of that series **to** the length of **two** *tekiot*, so that it should count as both the second *tekia* of the first set and the first *tekia* of the second set, **he has in his hand** the fulfillment of **only one** *tekia*, and he must begin the second set with a new *tekia*.
 
 
 ###### Rosh Hashanah 33b:6
@@ -28031,7 +28031,7 @@ Version (En): William Davidson Edition - English (Segments: 1143)
 מַתְנִי׳ **הַכֹּל מְמִירִין**, אֶחָד אֲנָשִׁים וְאֶחָד נָשִׁים. לֹא שֶׁאָדָם רַשַּׁאי לְהָמִיר, אֶלָּא שֶׁאִם הֵמִיר — מוּמָר, וְסוֹפֵג אֶת הָאַרְבָּעִים.
 
 
-**MISHNA:** **Everyone substitutes** a non-sacred animal for a consecrated animal, **both men and women.** That is **not** to say **that it is permitted for a person to effect substitution; rather,** it means **that if one substituted** a non-sacred animal for a consecrated animal, **the substitution takes effect,** and the non-sacred animal becomes consecrated, and the consecrated animal remains sacred. **And** the one who substituted the non-sacred animal **incurs the forty [*sofeg et ha’arba’im*]** lashes.
+**MISHNA: Everyone substitutes** a non-sacred animal for a consecrated animal, **both men and women.** That is **not** to say **that it is permitted for a person to effect substitution; rather,** it means **that if one substituted** a non-sacred animal for a consecrated animal, **the substitution takes effect,** and the non-sacred animal becomes consecrated, and the consecrated animal remains sacred. **And** the one who substituted the non-sacred animal **incurs the forty [*sofeg et ha’arba’im*]** lashes.
 
 
 ###### Temurah 2a:2
@@ -30187,7 +30187,7 @@ The Gemara presents **an alternative version** of the previous point: **But** fr
 **מַתְנִי׳** הַכֹּהֲנִים מְמִירִין בְּשֶׁלָּהֶן, וְיִשְׂרָאֵל מְמִירִין בְּשֶׁלָּהֶן. אֵין הַכֹּהֲנִים מְמִירִין לֹא בְּחַטָּאת וְלֹא בְּאָשָׁם וְלֹא בִּבְכוֹר. אָמַר רַבִּי יוֹחָנָן בֶּן נוּרִי: מִפְּנֵי מָה אֵין מְמִירִין בִּבְכוֹר? אָמַר לוֹ רַבִּי עֲקִיבָא: חַטָּאת וְאָשָׁם מַתָּנָה לַכֹּהֵן, וּבְכוֹר מַתָּנָה לַכֹּהֵן. מָה חַטָּאת וְאָשָׁם אֵין מְמִירִין בּוֹ, אַף בְּכוֹר אֵין מְמִירִין בּוֹ.
 
 
-**MISHNA:** **The priests substitute for their** own offerings **and Israelites substitute for their** own offerings. **The priests substitute neither for a sin offering, nor for a guilt offering, nor for a firstborn** offering that they received from an Israelite, as those animals are not their property, and one does not substitute an animal that is not his. **Rabbi Yoḥanan ben Nuri said: For what** reason can priests **not substitute for a firstborn** offering that they received from an Israelite? Does it not belong to them? **Rabbi Akiva said to him: A sin offering and a guilt offering** are **a gift to the priest, and the firstborn** offering is likewise **a gift to the priest. Just as** in the cases of **a sin offering and a guilt offering,** priests that receive one of them from an Israelite **cannot substitute for it, so too** with regard to **a firstborn** offering, priests that receive it from an Israelite **cannot substitute for it.**
+**MISHNA: The priests substitute for their** own offerings **and Israelites substitute for their** own offerings. **The priests substitute neither for a sin offering, nor for a guilt offering, nor for a firstborn** offering that they received from an Israelite, as those animals are not their property, and one does not substitute an animal that is not his. **Rabbi Yoḥanan ben Nuri said: For what** reason can priests **not substitute for a firstborn** offering that they received from an Israelite? Does it not belong to them? **Rabbi Akiva said to him: A sin offering and a guilt offering** are **a gift to the priest, and the firstborn** offering is likewise **a gift to the priest. Just as** in the cases of **a sin offering and a guilt offering,** priests that receive one of them from an Israelite **cannot substitute for it, so too** with regard to **a firstborn** offering, priests that receive it from an Israelite **cannot substitute for it.**
 
 
 ###### Temurah 7b:13
@@ -30209,7 +30209,7 @@ The Gemara presents **an alternative version** of the previous point: **But** fr
 **גְּמָ׳** תְּנַן הָתָם: בְּכוֹר מוֹכְרִין אוֹתוֹ תָּם חַי, וּבַעַל מוּם חַי וְשָׁחוּט, וּמְקַדְּשִׁין בּוֹ הָאִשָּׁה. אָמַר רַב נַחְמָן אָמַר רַבָּה בַּר אֲבוּהּ: לֹא שָׁנוּ אֶלָּא בִּזְמַן הַזֶּה, הוֹאִיל וְאִית לֵיהּ לְכֹהֵן זְכִיָּיה בְּגַוֵּויהּ (הוֹאִיל וְיֵשׁ לַכֹּהֵן שׁוּתָּפוּת בּוֹ), אֲבָל בִּזְמַן שֶׁבֵּית הַמִּקְדָּשׁ קַיָּים, כֵּיוָן דְּתָם לְהַקְרָבָה הוּא דְּקָאֵי — אֵין מוֹכְרִין אוֹתוֹ תָּמִים חַי.
 
 
-**GEMARA:** **We learned** in a mishna **elsewhere** (*Ma’aser Sheni* 1:2): With regard to **a firstborn** offering, **one may sell it** if it is **unblemished** only while it is still **alive,** as after it is slaughtered outside the Temple one may not derive benefit from it, and if it was offered in the Temple, one may not sell sacrificial meat. **And** if it is **blemished,** one may sell it while it is **alive or** after it has been **slaughtered. And** a priest **can betroth a woman with it,** as it is his property. **Rav Naḥman says** that **Rabba bar Avuh says: They taught** this *halakha* **only with regard to the present,** when there is no Temple, **since the priest has** the ability to **acquire** the firstborn offering. **But when the Temple is standing, since** the **unblemished** firstborn animal **stands for sacrifice,** one may **not sell it unblemished** while it is **alive.**
+**GEMARA: We learned** in a mishna **elsewhere** (*Ma’aser Sheni* 1:2): With regard to **a firstborn** offering, **one may sell it** if it is **unblemished** only while it is still **alive,** as after it is slaughtered outside the Temple one may not derive benefit from it, and if it was offered in the Temple, one may not sell sacrificial meat. **And** if it is **blemished,** one may sell it while it is **alive or** after it has been **slaughtered. And** a priest **can betroth a woman with it,** as it is his property. **Rav Naḥman says** that **Rabba bar Avuh says: They taught** this *halakha* **only with regard to the present,** when there is no Temple, **since the priest has** the ability to **acquire** the firstborn offering. **But when the Temple is standing, since** the **unblemished** firstborn animal **stands for sacrifice,** one may **not sell it unblemished** while it is **alive.**
 
 
 ###### Temurah 7b:15
@@ -30625,7 +30625,7 @@ The source for this is **as it is stated: “He shall neither exchange it, nor s
 **גְּמָ׳** מְנָא הָנֵי מִילֵּי? דְּתָנוּ רַבָּנַן: ״בְּהֵמָה בִּבְהֵמָה״ — מִכָּאן שֶׁמְּמִירִין מִן הַצֹּאן עַל הַבָּקָר, וּמִן הַבָּקָר עַל הַצֹּאן, מִן הַכְּבָשִׂים עַל הָעִזִּים, וּמִן הָעִזִּים עַל הַכְּבָשִׂים, וּמִן הַזְּכָרִים עַל הַנְּקֵבוֹת, וּמִן הַנְּקֵבוֹת עַל הַזְּכָרִים, וּמִן בַּעֲלֵי מוּמִין עַל הַתְּמִימִים, וּמִן הַתְּמִימִים עַל בַּעֲלֵי מוּמִין.
 
 
-**GEMARA:** **From where are these matters** derived? They are derived from a verse, **as the Sages taught** in a *baraita*: The verse states: “And if he substitutes an animal for an animal, then both it and its substitute shall be sacred” (Leviticus 27:10). When the verse states: **“An animal for an animal,” from here** it is derived **that one substitutes** for consecrated animals **from the flock** and the sanctity takes effect **upon** animals from **the herd, and** one likewise substitutes **from the herd upon** animals from **the flock;** and one substitutes **from the sheep** and the sanctity takes effect **upon the goats, and from the goats upon the sheep; and from the males upon the females and from the females upon the males; and from the blemished** animals **upon the unblemished** animals **and from the unblemished** animals **upon the blemished** animals.
+**GEMARA: From where are these matters** derived? They are derived from a verse, **as the Sages taught** in a *baraita*: The verse states: “And if he substitutes an animal for an animal, then both it and its substitute shall be sacred” (Leviticus 27:10). When the verse states: **“An animal for an animal,” from here** it is derived **that one substitutes** for consecrated animals **from the flock** and the sanctity takes effect **upon** animals from **the herd, and** one likewise substitutes **from the herd upon** animals from **the flock;** and one substitutes **from the sheep** and the sanctity takes effect **upon the goats, and from the goats upon the sheep; and from the males upon the females and from the females upon the males; and from the blemished** animals **upon the unblemished** animals **and from the unblemished** animals **upon the blemished** animals.
 
 
 ###### Temurah 9a:5
@@ -30735,7 +30735,7 @@ The Gemara explains: **Actually,** the *baraita* is referring **to a consecrated
 **מַתְנִי׳** מְמִירִין אֶחָד בִּשְׁנַיִם, וּשְׁנַיִם בְּאֶחָד, אֶחָד בְּמֵאָה, וּמֵאָה בְּאֶחָד. רַבִּי שִׁמְעוֹן אוֹמֵר: אֵין מְמִירִין אֶלָּא אֶחָד בְּאֶחָד, שֶׁנֶּאֱמַר: ״וְהָיָה הוּא וּתְמוּרָתוֹ יִהְיֶה קֹּדֶשׁ״, מָה ״הוּא״ מְיוּחָד, אַף הִיא מְיוּחֶדֶת.
 
 
-**MISHNA:** **One substitutes one** non-sacred animal **for two** consecrated animals **and two** non-sacred animals **for one** consecrated animal, and one substitutes **one** non-sacred animal **for one hundred** consecrated animals **and one hundred** non-sacred animals **for one** consecrated animal. **Rabbi Shimon says: One substitutes only one** non-sacred animal **for one** consecrated animal, **as it is stated: “Then both it and its substitute shall be sacred”** (Leviticus 27:10). **Just as “it”** indicates one **specific** animal, **so too,** its substitute can be only one **specific** animal.
+**MISHNA: One substitutes one** non-sacred animal **for two** consecrated animals **and two** non-sacred animals **for one** consecrated animal, and one substitutes **one** non-sacred animal **for one hundred** consecrated animals **and one hundred** non-sacred animals **for one** consecrated animal. **Rabbi Shimon says: One substitutes only one** non-sacred animal **for one** consecrated animal, **as it is stated: “Then both it and its substitute shall be sacred”** (Leviticus 27:10). **Just as “it”** indicates one **specific** animal, **so too,** its substitute can be only one **specific** animal.
 
 
 ###### Temurah 9a:15
@@ -31137,7 +31137,7 @@ Rabbi Yoḥanan’s statement continues: And if one **separates *teruma* from hi
 **מַתְנִי׳** אֵין מְמִירִין, לֹא אֵבָרִין בְּעוּבָּרִין, וְלֹא עוּבָּרִין בְּאֵבָרִים, וְלֹא עוּבָּרִין וְאֵבָרִים בִּשְׁלֵימִים, וְלֹא שְׁלֵימִים בָּהֶן.
 
 
-**MISHNA:** **One does not substitute** non-sacred **limbs for** consecrated **fetuses,** i.e., if one says that a certain limb of a non-sacred animal is substituted for a fetus in the womb of a consecrated animal, it is not consecrated. **And** likewise, one does **not** substitute non-sacred **fetuses for** consecrated **limbs. And** one substitutes **neither** non-sacred **limbs nor fetuses for whole** consecrated animals **nor** non-sacred **whole** animals **for** consecrated limbs or fetuses.
+**MISHNA: One does not substitute** non-sacred **limbs for** consecrated **fetuses,** i.e., if one says that a certain limb of a non-sacred animal is substituted for a fetus in the womb of a consecrated animal, it is not consecrated. **And** likewise, one does **not** substitute non-sacred **fetuses for** consecrated **limbs. And** one substitutes **neither** non-sacred **limbs nor fetuses for whole** consecrated animals **nor** non-sacred **whole** animals **for** consecrated limbs or fetuses.
 
 
 ###### Temurah 10a:11
@@ -31159,7 +31159,7 @@ Rabbi Yoḥanan’s statement continues: And if one **separates *teruma* from hi
 **גְּמָ׳** אִתְּמַר, בַּר פְּדָא אָמַר: אֵין קְדוּשָּׁה חָלָה עַל עוּבָּרִין, רַבִּי יוֹחָנָן אָמַר: קְדוּשָּׁה חָלָה עַל עוּבָּרִין. וְאַזְדָּא רַבִּי יוֹחָנָן לְטַעְמֵיהּ, דְּאָמַר רַבִּי יוֹחָנָן: הִקְדִּישׁ חַטָּאת מְעוּבֶּרֶת וְיָלְדָה — רָצָה בָּהּ מִתְכַּפֵּר, רָצָה בִּוְולָדָהּ מִתְכַּפֵּר.
 
 
-**GEMARA:** **It was stated** that **Bar Padda says: Fetuses are not imbued with sanctity** if one attempts to consecrate them for sacrifice, and **Rabbi Yoḥanan said: Fetuses are imbued with sanctity.** The Gemara notes: **And Rabbi Yoḥanan follows his** line of **reasoning** in this regard, **as Rabbi Yoḥanan said:** In the case of **one who consecrated a pregnant animal** as **a sin offering, and it** later **gave birth,** if **he wishes he may achieve atonement by** sacrificing the mother, and the offspring will be left to graze until it develops a blemish that renders it unfit, whereupon it will be sold and the money is used to purchase a gift burnt offering; and if **he wishes he may achieve atonement through** the animal’s **offspring,** and the mother will be left to graze until it develops a blemish.
+**GEMARA: It was stated** that **Bar Padda says: Fetuses are not imbued with sanctity** if one attempts to consecrate them for sacrifice, and **Rabbi Yoḥanan said: Fetuses are imbued with sanctity.** The Gemara notes: **And Rabbi Yoḥanan follows his** line of **reasoning** in this regard, **as Rabbi Yoḥanan said:** In the case of **one who consecrated a pregnant animal** as **a sin offering, and it** later **gave birth,** if **he wishes he may achieve atonement by** sacrificing the mother, and the offspring will be left to graze until it develops a blemish that renders it unfit, whereupon it will be sold and the money is used to purchase a gift burnt offering; and if **he wishes he may achieve atonement through** the animal’s **offspring,** and the mother will be left to graze until it develops a blemish.
 
 
 ###### Temurah 10a:13
@@ -32123,7 +32123,7 @@ A *beit haperas* extends over **three fields,** the field that was plowed and th
 **מַתְנִי׳** הָעוֹפוֹת וְהַמְּנָחוֹת אֵין עוֹשִׂין תְּמוּרָה, שֶׁלֹּא נֶאֱמַר אֶלָּא בְּהֵמָה. הַצִּיבּוּר וְהַשּׁוּתָּפִין אֵין עוֹשִׂין תְּמוּרָה, שֶׁנֶּאֱמַר ״לֹא יַחֲלִיפֶנּוּ וְלֹא יָמִיר״. יָחִיד עוֹשֶׂה תְּמוּרָה, וְאֵין הַצִּבּוּר וְהַשּׁוּתָּפִין עוֹשִׂין תְּמוּרָה. קׇדְשֵׁי בֶּדֶק הַבַּיִת אֵין עוֹשִׂין תְּמוּרָה.
 
 
-**MISHNA:** **The birds** sacrificed as offerings, i.e., doves and pigeons, **and the meal offerings do not render** non-sacred items exchanged for them **substitutes, as only** the term **“an animal” is stated** with regard to substitution, in the verse: “And if he substitutes an animal for an animal” (Leviticus 27:10). A consecrated animal belonging to **the community or** to **partners does not render** a non-sacred animal exchanged for it **a substitute, as it is stated** in the same verse: **“He shall neither exchange it nor substitute** it.” One derives from the singular pronoun in the verse that **an individual renders** a non-sacred animal **a substitute, but the community and partners do not render** a non-sacred animal **a substitute.** Items **consecrated for Temple maintenance do not render** non-sacred items exchanged for them **substitutes.**
+**MISHNA: The birds** sacrificed as offerings, i.e., doves and pigeons, **and the meal offerings do not render** non-sacred items exchanged for them **substitutes, as only** the term **“an animal” is stated** with regard to substitution, in the verse: “And if he substitutes an animal for an animal” (Leviticus 27:10). A consecrated animal belonging to **the community or** to **partners does not render** a non-sacred animal exchanged for it **a substitute, as it is stated** in the same verse: **“He shall neither exchange it nor substitute** it.” One derives from the singular pronoun in the verse that **an individual renders** a non-sacred animal **a substitute, but the community and partners do not render** a non-sacred animal **a substitute.** Items **consecrated for Temple maintenance do not render** non-sacred items exchanged for them **substitutes.**
 
 
 ###### Temurah 13a:8
@@ -32434,7 +32434,7 @@ As explained earlier (9b), Rabbi Avin’s dilemma was first posed **with regard 
 מַתְנִי׳ **יֵשׁ בְּקׇרְבְּנוֹת** יָחִיד שֶׁאֵין בְּקׇרְבְּנוֹת הַצִּיבּוּר, וְיֵשׁ בְּקׇרְבְּנוֹת הַצִּיבּוּר שֶׁאֵין בְּקׇרְבְּנוֹת הַיָּחִיד, שֶׁקׇּרְבְּנוֹת הַיָּחִיד עוֹשִׂין תְּמוּרָה, וְאֵין קׇרְבְּנוֹת הַצִּיבּוּר עוֹשִׂין תְּמוּרָה.
 
 
-**MISHNA:** **There are** *halakhot* in effect **with regard to offerings of an individual that are not** in effect **with regard to communal offerings; and there are** *halakhot* in effect **with regard to communal offerings that are not** in effect **with regard to offerings of an individual.** The mishna elaborates: There are *halakhot* in effect with regard to offerings of an individual that are not in effect with regard to communal offerings, **as offerings of an individual render** a non-sacred animal exchanged for the offering **a substitute, and communal offerings do not render** a non-sacred animal exchanged for the offering **a substitute.**
+**MISHNA: There are** *halakhot* in effect **with regard to offerings of an individual that are not** in effect **with regard to communal offerings; and there are** *halakhot* in effect **with regard to communal offerings that are not** in effect **with regard to offerings of an individual.** The mishna elaborates: There are *halakhot* in effect with regard to offerings of an individual that are not in effect with regard to communal offerings, **as offerings of an individual render** a non-sacred animal exchanged for the offering **a substitute, and communal offerings do not render** a non-sacred animal exchanged for the offering **a substitute.**
 
 
 ###### Temurah 14a:2
@@ -32979,7 +32979,7 @@ There were **ten years** during which **Samuel reigned alone,** from the death o
 **גְּמָ׳** תָּנוּ רַבָּנַן: מַהוּ אוֹמֵר חַטָּאת ״יָבִיא״? מִנַּיִן לְמַקְדִּישׁ חַטָּאתוֹ וְאָבְדָה, וְהִפְרִישׁ אַחֶרֶת תַּחְתֶּיהָ, וְנִמְצֵאת הָרִאשׁוֹנָה קַיֶּימֶת, וַהֲרֵי שְׁתֵּיהֶן עוֹמְדוֹת — מִנַּיִן שֶׁאֵיזוֹ מֵהֶן שֶׁיִּרְצֶה יָבִיא? תַּלְמוּד לוֹמַר ״חַטָּאת״. יָכוֹל יָבִיא שְׁתֵּיהֶן? תַּלְמוּד לוֹמַר ״יְבִיאֶנָּה״ — אַחַת וְלֹא שְׁתַּיִם.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **What is** the verse teaching when it **says:** “And if **he bring** a lamb as his offering for **a sin offering,** he shall bring it a female without blemish” (Leviticus 4:32)? **From where** is it derived with regard **to one who separated his sin offering and it was lost, and he separated another in its place and the first one was found alive, and they both stand** fit to be sacrificed, **from where** is it derived **that he may bring whichever of them he wishes? The verse states: “A sin offering.”** One **might** have thought that **he** must **bring both of them.** Therefore, the continuation of **the verse states: “He shall bring it.”** This teaches that he must bring **one** of the animals **but not two** of them.
+**GEMARA: The Sages taught** in a *baraita*: **What is** the verse teaching when it **says:** “And if **he bring** a lamb as his offering for **a sin offering,** he shall bring it a female without blemish” (Leviticus 4:32)? **From where** is it derived with regard **to one who separated his sin offering and it was lost, and he separated another in its place and the first one was found alive, and they both stand** fit to be sacrificed, **from where** is it derived **that he may bring whichever of them he wishes? The verse states: “A sin offering.”** One **might** have thought that **he** must **bring both of them.** Therefore, the continuation of **the verse states: “He shall bring it.”** This teaches that he must bring **one** of the animals **but not two** of them.
 
 
 ###### Temurah 15a:5
@@ -33893,7 +33893,7 @@ The Gemara explains that **Shmuel** could have **said to you: Perhaps this** *ta
 מַתְנִי׳ **אֵלּוּ קָדָשִׁים** שֶׁוַּולְדוֹתֵיהֶן וּתְמוּרוֹתֵיהֶן כַּיּוֹצֵא בָּהֶן, וְלַד שְׁלָמִים וּתְמוּרָתָן, וְלָדָן וּוְלַד וְלָדָן עַד סוֹף כׇּל הָעוֹלָם — הֲרֵי הֵן שְׁלָמִים, וּטְעוּנִין סְמִיכָה וּנְסָכִים וּתְנוּפַת חָזֶה וָשׁוֹק.
 
 
-**MISHNA:** **These are the sacrificial** animals for which the halakhic status of **their offspring and substitutes** is **like their own** halakhic status: **The offspring of peace offerings, and their substitute** animals, and even **the offspring** of their offspring or their substitute animals, **and** even **the offspring of their offspring, until the end of all time [*ad sof kol ha’olam*]. They are** all endowed with the sanctity and halakhic status of **peace offerings, and** therefore **they require placing hands** on the head of the animal, **and libations, and the waving of the breast and the thigh** in order to give them to the priest.
+**MISHNA: These are the sacrificial** animals for which the halakhic status of **their offspring and substitutes** is **like their own** halakhic status: **The offspring of peace offerings, and their substitute** animals, and even **the offspring** of their offspring or their substitute animals, **and** even **the offspring of their offspring, until the end of all time [*ad sof kol ha’olam*]. They are** all endowed with the sanctity and halakhic status of **peace offerings, and** therefore **they require placing hands** on the head of the animal, **and libations, and the waving of the breast and the thigh** in order to give them to the priest.
 
 
 ###### Temurah 17b:4
@@ -34237,7 +34237,7 @@ The Gemara asks: **And according to this *tanna*** of the first *baraita*, **who
 **גְּמָ׳** אָמַר רַבִּי אַמֵּי אָמַר רַבִּי יוֹחָנָן: מַאי טַעְמָא דְּרַבִּי אֱלִיעֶזֶר? אֲמַר קְרָא ״וְאִם זֶבַח שְׁלָמִים קׇרְבָּנוֹ לַה׳״, וְאֵם — וְלֹא וָלָד.
 
 
-**GEMARA:** **Rabbi Ami said** that **Rabbi Yoḥanan said: What is the reason of Rabbi Eliezer,** that the offspring of a peace offering does not have the status of a peace offering? It is that **the verse states** with regard to a peace offering: **“And if his offering be a sacrifice of peace offerings for the Lord”** (Leviticus 3:1). The term **“and if [*ve’im*],”** can be read as: And a mother [*ve’em*], which teaches that the mother may be offered as a peace offering, **but not the offspring.**
+**GEMARA: Rabbi Ami said** that **Rabbi Yoḥanan said: What is the reason of Rabbi Eliezer,** that the offspring of a peace offering does not have the status of a peace offering? It is that **the verse states** with regard to a peace offering: **“And if his offering be a sacrifice of peace offerings for the Lord”** (Leviticus 3:1). The term **“and if [*ve’im*],”** can be read as: And a mother [*ve’em*], which teaches that the mother may be offered as a peace offering, **but not the offspring.**
 
 
 ###### Temurah 18a:14
@@ -34416,7 +34416,7 @@ The Gemara asks: **If so,** that the offspring of the peace offering was not sac
 **מַתְנִי׳** וְלַד תּוֹדָה וּתְמוּרָתָהּ, וְלָדָן וְלַד וְלָדָן עַד סוֹף כׇּל הַדּוֹרוֹת — הֲרֵי אֵלּוּ כְּתוֹדָה, וּבִלְבַד שֶׁאֵין טְעוּנִין לֶחֶם.
 
 
-**MISHNA:** **The offspring of a thanks offering and the substitute** of a thanks offering, and **the offspring** of the offspring and its substitute, **and the offspring of their offspring until the end of all time, they are** all **like thanks offerings,** with the **only** difference being **that they do not require** the accompanying **loaves,** unlike the thanks offering itself.
+**MISHNA: The offspring of a thanks offering and the substitute** of a thanks offering, and **the offspring** of the offspring and its substitute, **and the offspring of their offspring until the end of all time, they are** all **like thanks offerings,** with the **only** difference being **that they do not require** the accompanying **loaves,** unlike the thanks offering itself.
 
 
 ###### Temurah 18b:11
@@ -35663,7 +35663,7 @@ The Gemara asks: **And the Rabbis,** Rabbi Yishmael, Rabbi Akiva, and ben Azzai,
 מַתְנִי׳ **וְלַד חַטָּאת**, וּתְמוּרַת חַטָּאת, וְחַטָּאת שֶׁמֵּתוּ בְּעָלֶיהָ — יָמוּתוּ, וְשֶׁעִיבְּרָה שְׁנָתָהּ, וְשֶׁאָבְדָה וְנִמְצֵאת בַּעֲלַת מוּם, אִם מִשֶּׁכִּפְּרוּ הַבְּעָלִים — תָּמוּת, וְאֵינָהּ עוֹשָׂה תְּמוּרָה.
 
 
-**MISHNA:** **The offspring of a sin offering and the substitute for a sin offering, and a sin offering whose owner has died shall** be sequestered and left to **die. And** with regard to a sin offering that is unfit for sacrifice because **its** first **year** from birth **has passed, and** a sin offering **that was lost and** when it was **found,** it was **blemished, if** it was **after the owner achieved atonement** through sacrifice of another animal as a sin offering, the blemished animal **shall die, and it does not render** a non-sacred animal exchanged for it **a substitute.**
+**MISHNA: The offspring of a sin offering and the substitute for a sin offering, and a sin offering whose owner has died shall** be sequestered and left to **die. And** with regard to a sin offering that is unfit for sacrifice because **its** first **year** from birth **has passed, and** a sin offering **that was lost and** when it was **found,** it was **blemished, if** it was **after the owner achieved atonement** through sacrifice of another animal as a sin offering, the blemished animal **shall die, and it does not render** a non-sacred animal exchanged for it **a substitute.**
 
 
 
@@ -36789,7 +36789,7 @@ The Gemara objects: **But does Rabbi Elazar, son of Rabbi Shimon, not hold** in 
 מַתְנִי׳ **כֵּיצַד מַעֲרִימִין** עַל הַבְּכוֹר? מְבַכֶּרֶת שֶׁהָיְתָה מְעוּבֶּרֶת, אוֹמֵר: ״מַה שֶּׁבְּמֵעֶיהָ שֶׁל זוֹ אִם זָכָר — עוֹלָה״, יָלְדָה זָכָר — יִקְרַב עוֹלָה, ״וְאִם נְקֵבָה — זִבְחֵי שְׁלָמִים״, יָלְדָה נְקֵבָה — תִּקְרַב שְׁלָמִים.
 
 
-**MISHNA:** **How** may **one employ artifice to** circumvent the obligation to give **the firstborn** to the priest and utilize the animal for a different offering that he is obligated to bring? The owner approaches **an animal** that is going to **give birth to its firstborn** while **that** animal **was** still **pregnant,** and **says:** That **which is in the womb of this** animal, **if** it is **male,** is designated as a **burnt offering.** In that case, if the animal **gave birth to a male, it will be sacrificed as a burnt offering. And** in a case where he says: **If it is female,** it is designated as a **peace offering,** if the animal **gave birth to a female, it will be sacrificed as a peace offering.**
+**MISHNA: How** may **one employ artifice to** circumvent the obligation to give **the firstborn** to the priest and utilize the animal for a different offering that he is obligated to bring? The owner approaches **an animal** that is going to **give birth to its firstborn** while **that** animal **was** still **pregnant,** and **says:** That **which is in the womb of this** animal, **if** it is **male,** is designated as a **burnt offering.** In that case, if the animal **gave birth to a male, it will be sacrificed as a burnt offering. And** in a case where he says: **If it is female,** it is designated as a **peace offering,** if the animal **gave birth to a female, it will be sacrificed as a peace offering.**
 
 
 ###### Temurah 24b:2
@@ -36822,7 +36822,7 @@ If the animal **gave birth to two females, one of them will be sacrificed as a p
 **גְּמָ׳** אָמַר רַב יְהוּדָה: מוּתָּר לְהַטִּיל מוּם בִּבְכוֹר קוֹדֶם שֶׁיֵּצֵא לַאֲוִיר הָעוֹלָם. תְּנַן: אוֹמֵר אָדָם ״מַה שֶּׁבְּמֵעֶיהָ שֶׁל זוֹ עוֹלָה״ — עוֹלָה אִין, שְׁלָמִים לָא, וְאַתְּ אָמְרַתְּ דְּמָצֵית מַפְקְעַתְּ לֵיהּ מִקְּדוּשְּׁתַהּ!
 
 
-**GEMARA:** **Rav Yehuda says:** It is permitted **to inflict a blemish upon a firstborn before it left** the womb and entered **into the air of the world,** as it has not yet become sanctified as a firstborn. The Gemara raises a difficulty: **We learned** in the mishna: **A person says** about an animal that is going to give birth to its firstborn: **That which is in the womb of this** animal, if it is male, is designated as a **burnt offering.** This indicates that as **a burnt offering, yes,** one may designate it in this manner, as the sanctity of a burnt offering is more stringent than that of a firstborn but as **a peace offering, no. And** yet **you say that one may** entirely **abrogate** the animal’s **sanctity** by inflicting a blemish upon it before it is born.
+**GEMARA: Rav Yehuda says:** It is permitted **to inflict a blemish upon a firstborn before it left** the womb and entered **into the air of the world,** as it has not yet become sanctified as a firstborn. The Gemara raises a difficulty: **We learned** in the mishna: **A person says** about an animal that is going to give birth to its firstborn: **That which is in the womb of this** animal, if it is male, is designated as a **burnt offering.** This indicates that as **a burnt offering, yes,** one may designate it in this manner, as the sanctity of a burnt offering is more stringent than that of a firstborn but as **a peace offering, no. And** yet **you say that one may** entirely **abrogate** the animal’s **sanctity** by inflicting a blemish upon it before it is born.
 
 
 ###### Temurah 24b:5
@@ -37023,7 +37023,7 @@ The Gemara explains the dilemma: **Is it gleanings, as its sanctity** is dictate
 **מַתְנִי׳** הָאוֹמֵר ״וְלָדָהּ שֶׁל זוֹ עוֹלָה, וְהִיא שְׁלָמִים״ — דְּבָרָיו קַיָּימִים. ״הִיא שְׁלָמִים, וּוְלָדָהּ עוֹלָה״ — הֲרֵי זֶה וְלַד זִבְחֵי שְׁלָמִים, דִּבְרֵי רַבִּי מֵאִיר.
 
 
-**MISHNA:** **One who says: The offspring of this** non-sacred animal **is a burnt offering and** the animal **itself is a peace offering, his statement stands,** i.e., is effective. If he says: The animal **itself is a peace offering and its offspring is a burnt offering,** then since consecration of the mother preceded consecration of the offspring, it is **the offspring of a peace offering,** whose halakhic status is that of a peace offering; this is **the statement of Rabbi Meir.**
+**MISHNA: One who says: The offspring of this** non-sacred animal **is a burnt offering and** the animal **itself is a peace offering, his statement stands,** i.e., is effective. If he says: The animal **itself is a peace offering and its offspring is a burnt offering,** then since consecration of the mother preceded consecration of the offspring, it is **the offspring of a peace offering,** whose halakhic status is that of a peace offering; this is **the statement of Rabbi Meir.**
 
 
 ###### Temurah 25a:13
@@ -37045,7 +37045,7 @@ The Gemara explains the dilemma: **Is it gleanings, as its sanctity** is dictate
 **גְּמָ׳** אָמַר רַבִּי יוֹחָנָן: הִפְרִישׁ חַטָּאת מְעוּבֶּרֶת וְיָלְדָה — רָצָה בָּהּ מִתְכַּפֵּר, רָצָה בִּוְלָדָהּ מִתְכַּפֵּר.
 
 
-**GEMARA:** **Rabbi Yoḥanan says:** In the case of **one who separated a pregnant** animal as **a sin offering and** that animal later **gave birth** to a female, both animals are consecrated as sin offerings. If **he wishes he may achieve atonement** by sacrificing the mother **itself,** and if **he wishes he may achieve atonement** by sacrificing **the offspring.** Since he consecrated the animal when it was already pregnant, his act of consecration took effect with regard to both the mother and the offspring.
+**GEMARA: Rabbi Yoḥanan says:** In the case of **one who separated a pregnant** animal as **a sin offering and** that animal later **gave birth** to a female, both animals are consecrated as sin offerings. If **he wishes he may achieve atonement** by sacrificing the mother **itself,** and if **he wishes he may achieve atonement** by sacrificing **the offspring.** Since he consecrated the animal when it was already pregnant, his act of consecration took effect with regard to both the mother and the offspring.
 
 
 ###### Temurah 25a:15
@@ -37326,7 +37326,7 @@ By contrast, **there,** the first *baraita* is referring to a case **where** the
 **גְּמָ׳** אָמַר רַבִּי יִצְחָק בְּרַבִּי יוֹסֵי אָמַר רַבִּי יוֹחָנָן: הַכֹּל מוֹדִים בְּאוֹמֵר ״תָּחוּל זוֹ״ וְאַחַר כָּךְ ״תָּחוּל זוֹ״ — דִּבְרֵי הַכֹּל תְּפוֹס לָשׁוֹן רִאשׁוֹן.
 
 
-**GEMARA:** **Rabbi Yitzḥak, son of Rabbi Yosei, says** that **Rabbi Yoḥanan says,** with regard to the disagreement between Rabbi Meir and Rabbi Yosei: **Everyone concedes in** a case **where one says:** The consecration of this animal as a substitute for a burnt offering **will take effect and afterward** the consecration of this animal as a substitute for a peace offering **will take effect.** In this case, **everyone agrees** that one **attends** only to **the first statement,** i.e., the sanctity of the burnt offering takes effect but the sanctity of the peace offering does not take effect.
+**GEMARA: Rabbi Yitzḥak, son of Rabbi Yosei, says** that **Rabbi Yoḥanan says,** with regard to the disagreement between Rabbi Meir and Rabbi Yosei: **Everyone concedes in** a case **where one says:** The consecration of this animal as a substitute for a burnt offering **will take effect and afterward** the consecration of this animal as a substitute for a peace offering **will take effect.** In this case, **everyone agrees** that one **attends** only to **the first statement,** i.e., the sanctity of the burnt offering takes effect but the sanctity of the peace offering does not take effect.
 
 
 ###### Temurah 26a:2
@@ -38061,7 +38061,7 @@ Consequently, **Rav Yehuda said** that **Rav said: The mishna is not in accordan
 **גְּמָ׳** אָמַר מָר: אוֹסְרִין בְּכׇל שֶׁהֵן, דְּלָא בָּטְלִי בְּרוּבָּא. תְּנֵינָא: כׇּל הַקֳּדָשִׁים שֶׁנִּתְעָרְבוּ בְּחַטָּאוֹת מֵתוֹת אוֹ בְּשׁוֹר הַנִּסְקָל, אֲפִילּוּ אֶחָד בְּרִבּוֹא — יָמוּתוּ.
 
 
-**GEMARA:** **The Master said** in the mishna, with regard to all animals whose sacrifice on the altar is prohibited, that if they are intermingled with animals whose sacrifice is permitted, they **prohibit** the entire mixture **in any amount.** This teaches **that they are not nullified by a majority.** This is difficult, as **we** already **learn** this in a mishna (*Zevaḥim* 70b): **All the sacrificial** animals **that were intermingled with** an animal from which deriving benefit is prohibited, e.g., **sin offerings** that were disqualified and left to **die, or** if they were intermingled **with an ox that is** sentenced to be **stoned, even** if the ratio is **one in ten thousand,** deriving benefit from them all is prohibited and **they must** all **die.**
+**GEMARA: The Master said** in the mishna, with regard to all animals whose sacrifice on the altar is prohibited, that if they are intermingled with animals whose sacrifice is permitted, they **prohibit** the entire mixture **in any amount.** This teaches **that they are not nullified by a majority.** This is difficult, as **we** already **learn** this in a mishna (*Zevaḥim* 70b): **All the sacrificial** animals **that were intermingled with** an animal from which deriving benefit is prohibited, e.g., **sin offerings** that were disqualified and left to **die, or** if they were intermingled **with an ox that is** sentenced to be **stoned, even** if the ratio is **one in ten thousand,** deriving benefit from them all is prohibited and **they must** all **die.**
 
 
 ###### Temurah 28a:4
@@ -38672,7 +38672,7 @@ The Gemara answers: **That** derivation from animal tithe **was also necessary,*
 **מַתְנִי׳** וְאֵיזֶהוּ אֶתְנַן? — הָאוֹמֵר לְזוֹנָה ״הֵולִיךְ טָלֶה זֶה בִּשְׂכָרֵךְ״, אֲפִילּוּ הֵן מֵאָה, כּוּלָּן אֲסוּרִין. וְכֵן הָאוֹמֵר לַחֲבֵירוֹ ״הֵולָיךְ טָלֶה זֶה וְתָלִין שִׁפְחָתְךָ אֵצֶל עַבְדִּי״ — רַבִּי מֵאִיר אוֹמֵר: אֵינוֹ אֶתְנַן, וַחֲכָמִים אוֹמְרִים: אֶתְנַן.
 
 
-**MISHNA:** **And which** is the case of an animal used as **payment** to a prostitute, which is prohibited as a sacrifice? It is the case of **one who says to a prostitute: Here is this lamb as your fee. Even if they were one hundred** lambs that he gave her, **all of them are** considered as payment to a prostitute and are **prohibited. And likewise,** in the case of **one who says to another: Here is this lamb and** in return **your maidservant will lie with my slave** and engage in intercourse with him, **Rabbi Meir says:** Its halakhic status **is not** that of **payment** to a prostitute, **and the Rabbis say:** Its halakhic status is that of **payment** to a prostitute.
+**MISHNA: And which** is the case of an animal used as **payment** to a prostitute, which is prohibited as a sacrifice? It is the case of **one who says to a prostitute: Here is this lamb as your fee. Even if they were one hundred** lambs that he gave her, **all of them are** considered as payment to a prostitute and are **prohibited. And likewise,** in the case of **one who says to another: Here is this lamb and** in return **your maidservant will lie with my slave** and engage in intercourse with him, **Rabbi Meir says:** Its halakhic status **is not** that of **payment** to a prostitute, **and the Rabbis say:** Its halakhic status is that of **payment** to a prostitute.
 
 
 ###### Temurah 29a:16
@@ -38683,7 +38683,7 @@ The Gemara answers: **That** derivation from animal tithe **was also necessary,*
 **גְּמָ׳** אָמַר מָר: וַאֲפִילּוּ הֵן מֵאָה, כּוּלָּן אֲסוּרִין. הֵיכִי דָמֵי? אִילֵּימָא דְּשָׁקְלָה אַגְרַאּ מֵאָה בְּהֵמוֹת — פְּשִׁיטָא דְּכוּלְּהוּ אֲסִירִי, מָה לִי חַד, מָה לִי מְאָה!
 
 
-**GEMARA:** **The Master said** in the mishna: **And even if they were one hundred** lambs, **all of them are** considered as payment to a prostitute, and are **prohibited.** The Gemara asks: **What are the circumstances? If we say** that this is referring to a prostitute **who takes one hundred animals as payment** for her services, it is **obvious that all** one hundred animals **are prohibited,** as **what** difference is it **to me** if she was paid **one** lamb **or** if she was paid **one hundred** lambs? What, then, is the novelty of the mishna here?
+**GEMARA: The Master said** in the mishna: **And even if they were one hundred** lambs, **all of them are** considered as payment to a prostitute, and are **prohibited.** The Gemara asks: **What are the circumstances? If we say** that this is referring to a prostitute **who takes one hundred animals as payment** for her services, it is **obvious that all** one hundred animals **are prohibited,** as **what** difference is it **to me** if she was paid **one** lamb **or** if she was paid **one hundred** lambs? What, then, is the novelty of the mishna here?
 
 
 ###### Temurah 29a:17
@@ -39085,7 +39085,7 @@ The Gemara asks: **If so, what is the reason for** the ruling of **the Rabbis?**
 **מַתְנִי׳** וְאֵיזֶהוּ ״מְחִיר כֶּלֶב״? הָאוֹמֵר לַחֲבֵירוֹ ״הֵולָיךְ טָלֶה זֶה תַּחַת כֶּלֶב״.
 
 
-**MISHNA:** **And which** is the case where an animal has the halakhic status of **the price of a dog,** and it is therefore prohibited to sacrifice the animal on the altar? It is the case of **one who says to another: Here is this lamb in place of a dog.**
+**MISHNA: And which** is the case where an animal has the halakhic status of **the price of a dog,** and it is therefore prohibited to sacrifice the animal on the altar? It is the case of **one who says to another: Here is this lamb in place of a dog.**
 
 
 ###### Temurah 30a:7
@@ -39297,7 +39297,7 @@ The mishna adds a principle: With regard to **all** animals **whose** sacrifice 
 **גְּמָ׳** תָּנוּ רַבָּנַן: נָתַן לָהּ חִיטִּין וַעֲשָׂאָתַן סוֹלֶת, זֵיתִים וַעֲשָׂאָתַן שֶׁמֶן, עֲנָבִים וַעֲשָׂאָתַן יַיִן. תָּנֵי חֲדָא: אֲסוּרִים, וְתַנְיָא אִידַּךְ: מוּתָּרִין. אָמַר רַב יוֹסֵף: תָּנֵי גּוּרְיוֹן דְּמִן אַסְפּוֹרַק — בֵּית שַׁמַּאי אוֹסְרִין וּבֵית הִלֵּל מַתִּירִין.
 
 
-**GEMARA:** **The Sages taught: If one gave wheat to** a prostitute **and** she **made** the wheat into **flour,** or if he gave her **olives and she made them** into **oil,** or if he gave her **grapes and she made them** into **wine,** it **is taught** in **one** *baraita* that these products **are prohibited** to be used as an offering in the Temple, **and** it **is taught** in **another** *baraita* that they **are permitted,** as the physical change transforms them into new objects. **Rav Yosef said** that **Guryon of Aspork teaches** in a *baraita*: **Beit Shammai prohibit** these products **and Beit Hillel permit** them. If so, the two *baraitot* cited above reflect a dispute between Beit Shammai and Beit Hillel.
+**GEMARA: The Sages taught: If one gave wheat to** a prostitute **and** she **made** the wheat into **flour,** or if he gave her **olives and she made them** into **oil,** or if he gave her **grapes and she made them** into **wine,** it **is taught** in **one** *baraita* that these products **are prohibited** to be used as an offering in the Temple, **and** it **is taught** in **another** *baraita* that they **are permitted,** as the physical change transforms them into new objects. **Rav Yosef said** that **Guryon of Aspork teaches** in a *baraita*: **Beit Shammai prohibit** these products **and Beit Hillel permit** them. If so, the two *baraitot* cited above reflect a dispute between Beit Shammai and Beit Hillel.
 
 
 ###### Temurah 30b:12
@@ -39616,7 +39616,7 @@ By contrast, **according to the one who says** that **a *tereifa* cannot survive
 מַתְנִי׳ **יֵשׁ בְּקׇדְשֵׁי מִזְבֵּחַ** שֶׁאֵין בְּקׇדְשֵׁי בֶּדֶק הַבַּיִת, וְיֵשׁ בְּקׇדְשֵׁי בֶּדֶק הַבַּיִת שֶׁאֵין בְּקׇדְשֵׁי מִזְבֵּחַ.
 
 
-**MISHNA:** **There are** elements that apply **to** animals **consecrated for the altar that do not** apply **to** items **consecrated for Temple maintenance, and there are** elements that apply **to** items **consecrated for Temple maintenance that do not** apply **to** animals **consecrated for the altar.**
+**MISHNA: There are** elements that apply **to** animals **consecrated for the altar that do not** apply **to** items **consecrated for Temple maintenance, and there are** elements that apply **to** items **consecrated for Temple maintenance that do not** apply **to** animals **consecrated for the altar.**
 
 
 ###### Temurah 31a:14
@@ -39886,7 +39886,7 @@ This is **as it is taught** in a *baraita*: With regard to **milk of sacrificial
 **גְּמָ׳** אָמַר רַב הוּנָא: קׇדְשֵׁי מִזְבֵּחַ שֶׁהִתְפִּיסָן לְחֶרְמֵי כֹהֲנִים — לֹא עָשָׂה כְּלוּם. מַאי טַעְמָא? אָמַר קְרָא: ״כׇּל חֵרֶם קֹדֶשׁ קָדָשִׁים הוּא לַה׳״ — כׇּל חֵרֶם דְּקֹדֶשׁ קָדָשִׁים הָוֵי, הָהוּא לַה׳ לֶיהֱוֵי.
 
 
-**GEMARA:** **Rav Huna says:** With regard to animals **consecrated for the altar, if one associated** such objects of his vow **with dedications** for the **priests,** i.e., he vowed to give their value as a dedication to the priests, **he has done nothing. What is the reason? The verse states:** “Notwithstanding, no devoted item that a man may devote unto the Lord of all that he has, whether of man or animal, or of his ancestral field, shall be sold or redeemed; **every dedicated item is most holy unto the Lord”** (Leviticus 27:28). The verse is interpreted to mean that **any dedicated** item **that is most holy,** i.e., that was consecrated for the altar and then dedicated to the priests, **that** item **should be for the Lord,** and the priests are not entitled to it.
+**GEMARA: Rav Huna says:** With regard to animals **consecrated for the altar, if one associated** such objects of his vow **with dedications** for the **priests,** i.e., he vowed to give their value as a dedication to the priests, **he has done nothing. What is the reason? The verse states:** “Notwithstanding, no devoted item that a man may devote unto the Lord of all that he has, whether of man or animal, or of his ancestral field, shall be sold or redeemed; **every dedicated item is most holy unto the Lord”** (Leviticus 27:28). The verse is interpreted to mean that **any dedicated** item **that is most holy,** i.e., that was consecrated for the altar and then dedicated to the priests, **that** item **should be for the Lord,** and the priests are not entitled to it.
 
 
 ###### Temurah 32a:3
@@ -40588,7 +40588,7 @@ Abaye **said to him:** The reason **that** Rav Yehuda **does not teach** in **th
 **מַתְנִי׳** וְאֵלּוּ הֵן הַנִּקְבָּרִין: קָדָשִׁים שֶׁהִפִּילוּ — יִקָּבֵרוּ, הִפִּילָה שִׁלְיָא — תִּקָּבֵר, וְשׁוֹר הַנִּסְקָל, וְעֶגְלָה עֲרוּפָה, וְצִפֳּרֵי מְצוֹרָע, וְשֵׂיעַר נָזִיר,
 
 
-**MISHNA:** **And these are the** items **that are buried** from which deriving benefit is forbidden: In the case of **a sacrificial** animal **that miscarried,** the fetus **shall be buried.** If the animal **miscarried a placenta,** the placenta **shall be buried. And** the same *halakha* applies to **an ox that is stoned** for killing a person; **and a heifer whose neck is broken** when a corpse is found between two cities and the killer is unknown; **and the birds** brought **by a leper** for purification; **and the hair of a nazirite** who became ritually impure, who shaves his head before beginning a new term of naziriteship.
+**MISHNA: And these are the** items **that are buried** from which deriving benefit is forbidden: In the case of **a sacrificial** animal **that miscarried,** the fetus **shall be buried.** If the animal **miscarried a placenta,** the placenta **shall be buried. And** the same *halakha* applies to **an ox that is stoned** for killing a person; **and a heifer whose neck is broken** when a corpse is found between two cities and the killer is unknown; **and the birds** brought **by a leper** for purification; **and the hair of a nazirite** who became ritually impure, who shaves his head before beginning a new term of naziriteship.
 
 
 ###### Temurah 33b:16

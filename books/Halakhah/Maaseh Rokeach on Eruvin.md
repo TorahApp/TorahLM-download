@@ -78,7 +78,7 @@ Version (He): Friedberg Edition (Segments: 228, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/1:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/1:2:2)
 
 
-**עד שיערבו**בנוסח אחר כתב יד עד שיתערבו.
+**עד שיערבו** בנוסח אחר כתב יד עד שיתערבו.
 
 
 
@@ -97,7 +97,7 @@ Version (He): Friedberg Edition (Segments: 228, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/1:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/1:3:2)
 
 
-**ומ"ש**בספרי רבינו עד שיערבו בנוסח אחר כתב יד עד שיתערבו.
+**ומ"ש** בספרי רבינו עד שיערבו בנוסח אחר כתב יד עד שיתערבו.
 
 
 
@@ -138,7 +138,7 @@ Version (He): Friedberg Edition (Segments: 228, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/1:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/1:6:2)
 
 
-**חולק רשות מחברו**נוסח אחר כתב יד חולק רשות לעצמו.
+**חולק רשות מחברו** נוסח אחר כתב יד חולק רשות לעצמו.
 
 
 
@@ -195,7 +195,7 @@ Version (He): Friedberg Edition (Segments: 228, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/1:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/1:9:2)
 
 
-**אבל אם היו מרובין על זה**בנוסח אחר כתב יד כתוב אבל אם היו מרובין זה על זה. ובנוסח אחר אין שם תיבת המשתתפין.
+**אבל אם היו מרובין על זה** בנוסח אחר כתב יד כתוב אבל אם היו מרובין זה על זה. ובנוסח אחר אין שם תיבת המשתתפין.
 
 
 
@@ -249,7 +249,7 @@ Version (He): Friedberg Edition (Segments: 228, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/1:11:5](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/1:11:5)
 
 
-**וחזין.**בנוסח אחר כתב יד והזיז ובב"ק דף קי"ט פי' רש"י חזיז של תבואה חטין ושעורין בעודן ירק ע"כ. ומ"ש רבינו שכל האוכלין מצטרפין וכו' שם דף כ"ט ממתניתין דמעילה דף י"ז וכשיטת התוספות ז"ל אמנם הראב"ד ז"ל יש לו שיטה אחרת בזה עיין למרן והרב מגדל עוז ז"ל.
+**וחזין.** בנוסח אחר כתב יד והזיז ובב"ק דף קי"ט פי' רש"י חזיז של תבואה חטין ושעורין בעודן ירק ע"כ. ומ"ש רבינו שכל האוכלין מצטרפין וכו' שם דף כ"ט ממתניתין דמעילה דף י"ז וכשיטת התוספות ז"ל אמנם הראב"ד ז"ל יש לו שיטה אחרת בזה עיין למרן והרב מגדל עוז ז"ל.
 
 
 
@@ -788,7 +788,7 @@ Version (He): Friedberg Edition (Segments: 228, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/3:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/3:5:2)
 
 
-**ודין**המדרגות של עץ וכו' שם אמר רב נחמן אמר רבה בר אבוה סולם שהליכותיו פורחות וכו' ופי' רש"י מדרגות וכו' וגם שם גרסינן אין בשליבה התחתונה ד' ויש בשליבה העליונה ד' וגם זה נראה דלא הוה גריס רבינו או שנאמר בקצת דוחק דנקט לשון קצר בשניהם ועיין עוד להתוס' שם והרב ב"י סי' שע"ב הסכים לדברי הרב המגידבכל אלו הדינים עיי"ש.
+**ודין** המדרגות של עץ וכו' שם אמר רב נחמן אמר רבה בר אבוה סולם שהליכותיו פורחות וכו' ופי' רש"י מדרגות וכו' וגם שם גרסינן אין בשליבה התחתונה ד' ויש בשליבה העליונה ד' וגם זה נראה דלא הוה גריס רבינו או שנאמר בקצת דוחק דנקט לשון קצר בשניהם ועיין עוד להתוס' שם והרב ב"י סי' שע"ב הסכים לדברי הרב המגידבכל אלו הדינים עיי"ש.
 
 
 
@@ -941,7 +941,7 @@ Version (He): Friedberg Edition (Segments: 228, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/3:16:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/3:16:2)
 
 
-**אבל אם לא ערבו וכו'**מבואר שם דדוקא לבתים נאסרו דאילו לחצרות (כל א') אפי' בב' ערובין שרי ועיין בזה בשו"ת הרא"ש כלל כ"א סי' ט'.
+**אבל אם לא ערבו וכו'** מבואר שם דדוקא לבתים נאסרו דאילו לחצרות (כל א') אפי' בב' ערובין שרי ועיין בזה בשו"ת הרא"ש כלל כ"א סי' ט'.
 
 
 
@@ -1045,7 +1045,7 @@ Version (He): Friedberg Edition (Segments: 228, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/3:24:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/3:24:2)
 
 
-**נשאר להם פצימין**בנוסח אחר כתב יד נשאר להם פסים ועיין לרבינו פ"ח דהלכות תפילה דין ז' ומ"ש שם.
+**נשאר להם פצימין** בנוסח אחר כתב יד נשאר להם פסים ועיין לרבינו פ"ח דהלכות תפילה דין ז' ומ"ש שם.
 
 
 
@@ -1105,7 +1105,7 @@ Version (He): Friedberg Edition (Segments: 228, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/4:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/4:2:2)
 
 
-**ואם היה הערוב בא אצלן**שם באידך מתניתין.
+**ואם היה הערוב בא אצלן** שם באידך מתניתין.
 
 
 
@@ -1157,7 +1157,7 @@ Version (He): Friedberg Edition (Segments: 228, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/4:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/4:6:2)
 
 
-**ואינן סומכין על שלחן אביהן**בנוסח אחר כתב יד כתוב ואינן סומכין על אביהן. ומ"ש אם אין עמהם דיורין בנוסח אחר כתב יד אין עמהם דיורין ונראה דיש להגיה נוסחא זו.
+**ואינן סומכין על שלחן אביהן** בנוסח אחר כתב יד כתוב ואינן סומכין על אביהן. ומ"ש אם אין עמהם דיורין בנוסח אחר כתב יד אין עמהם דיורין ונראה דיש להגיה נוסחא זו.
 
 
 
@@ -1187,7 +1187,7 @@ Version (He): Friedberg Edition (Segments: 228, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/4:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/4:8:2)
 
 
-**לפיכך אם קבע לו וכו'**שם דף פ"ה מבואר דבית שער וכו' אינו אוסר בית התבן ובית הבקר וכו' אם קבע דירתו בהם אוסר וכמ"ש רבינו בפ"א שם.
+**לפיכך אם קבע לו וכו'** שם דף פ"ה מבואר דבית שער וכו' אינו אוסר בית התבן ובית הבקר וכו' אם קבע דירתו בהם אוסר וכמ"ש רבינו בפ"א שם.
 
 
 
@@ -1365,7 +1365,7 @@ Version (He): Friedberg Edition (Segments: 228, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/4:22:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/4:22:2)
 
 
-**ואם היה גוי בפנימית וכו'.**נראה דבשני ישראלים בחיצונה קאמר מדכתב עד שישכרו מקומו משמע דגוי אחד לבדו בפנימית ושני ישראלים לפחות בחיצונה וכן הבין הרב מג"א סי' שפ"ב וחלק על הרב ב"י ז"ל שהבין דברי רבינו דבישראל אחד דוקא קאמר עיי"ש.
+**ואם היה גוי בפנימית וכו'.** נראה דבשני ישראלים בחיצונה קאמר מדכתב עד שישכרו מקומו משמע דגוי אחד לבדו בפנימית ושני ישראלים לפחות בחיצונה וכן הבין הרב מג"א סי' שפ"ב וחלק על הרב ב"י ז"ל שהבין דברי רבינו דבישראל אחד דוקא קאמר עיי"ש.
 
 
 
@@ -1395,7 +1395,7 @@ Version (He): Friedberg Edition (Segments: 228, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/4:24:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/4:24:2)
 
 
-**ובדברי**מרן ז"ל שכתב ולפיכך שיערבו צ"ל ולפיכך הצריך שיערבו. בא"ד והרב המגיד דברי צ"ל והרה"מ יישב דברי וכ"ה בדפוס אמשטרדם.
+**ובדברי** מרן ז"ל שכתב ולפיכך שיערבו צ"ל ולפיכך הצריך שיערבו. בא"ד והרב המגיד דברי צ"ל והרה"מ יישב דברי וכ"ה בדפוס אמשטרדם.
 
 
 
@@ -1634,7 +1634,7 @@ Version (He): Friedberg Edition (Segments: 228, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/5:17:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/5:17:2)
 
 
-**וכן אם היה פתוח לקרפף וכו'**בעיא ופרוקא ושם וכרבה ורב יוסף ויש נוסח אחר כתב יד שכתוב וכן אם היה פתח לקרפף ונוסחת הגמ' כנוסחתינו.
+**וכן אם היה פתוח לקרפף וכו'** בעיא ופרוקא ושם וכרבה ורב יוסף ויש נוסח אחר כתב יד שכתוב וכן אם היה פתח לקרפף ונוסחת הגמ' כנוסחתינו.
 
 
 
@@ -2182,7 +2182,7 @@ Version (He): Friedberg Edition (Segments: 228, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/8:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/8:1:2)
 
 
-**טעה ועירב וכו'**ברייתא דף נ' ופי' רש"י דכיון שנתכוון לשתיהם ואינו יודע איזו היא נותנין עליו חומרי זו וחומרי זו.
+**טעה ועירב וכו'** ברייתא דף נ' ופי' רש"י דכיון שנתכוון לשתיהם ואינו יודע איזו היא נותנין עליו חומרי זו וחומרי זו.
 
 
 
@@ -2330,7 +2330,7 @@ Version (He): Friedberg Edition (Segments: 228, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/8:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Eruvin/r/8:14:2)
 
 
-**ומ"ש ואם שכח וכו'**בדף י"ז וכרבא דעירובי תחומין לא משום דלמקני שביתה בשבתא לא ופי' רש"י דלאו דוקא שבת אלא יו"ט קרי שבתא משא"כ ערובי חצרות דאינו אלא ביטול רשות שרי ע"י תנאי וכמו שיתבאר.
+**ומ"ש ואם שכח וכו'** בדף י"ז וכרבא דעירובי תחומין לא משום דלמקני שביתה בשבתא לא ופי' רש"י דלאו דוקא שבת אלא יו"ט קרי שבתא משא"כ ערובי חצרות דאינו אלא ביטול רשות שרי ע"י תנאי וכמו שיתבאר.
 
 
 ###### Maaseh Rokeach on Eruvin 8:14:3

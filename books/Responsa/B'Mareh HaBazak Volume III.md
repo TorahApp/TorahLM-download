@@ -9529,7 +9529,7 @@ footnotes:
 [https://torahapp.org/share/book/B%27Mareh%20HaBazak%20Volume%20III/r/99:19](https://torahapp.org/share/book/B%27Mareh%20HaBazak%20Volume%20III/r/99:19)
 
 
-**חלק ב של המכונה**(המכלים והצינורות.
+**חלק ב של המכונה** (המכלים והצינורות.
 
 
 ###### B'Mareh HaBazak Volume III 99:20

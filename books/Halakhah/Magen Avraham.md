@@ -17814,7 +17814,7 @@ From this punishment - The explanation is that until now the father was punished
 **להקיז דם**. נ"ל דה"ה בכל מידי דרפואה יאמר זה, מי שמתעטש וחבירו א"ל אסותא יאמר לו ברוך תהיה ואח"כ יאמר לישועתך קויתי ה' דהמתפלל על חבירו הוא נענ' תחלה יש"ש ב"ק פ"ח סי' ס"ד:
 
 
-Not only bloodletting, but anything to do with healing is a cause for this blessing. And one who sneezes, and his friend says *"Assuta!"*(healing!), s/he should respond 'Blessed be you', and then say 'I hope for Your salvation, God' . For one who prays for another is answered first.
+Not only bloodletting, but anything to do with healing is a cause for this blessing. And one who sneezes, and his friend says *"Assuta!"* (healing!), s/he should respond 'Blessed be you', and then say 'I hope for Your salvation, God' . For one who prays for another is answered first.
 
 
 

@@ -51,7 +51,7 @@ Version (He): Vilna Edition (Segments: 56, License: unknown)
 [https://torahapp.org/share/book/Haggahot%20Ya%27avetz%20on%20Beitzah/r/5b:1](https://torahapp.org/share/book/Haggahot%20Ya%27avetz%20on%20Beitzah/r/5b:1)
 
 
-**גמ׳ מהרה יבנה.**יעויין תוס׳ גיטין דף יח ע"א ד"ה הנהו ותוס׳ עירובין מג ע"ב ד״ה ואסור:
+**גמ׳ מהרה יבנה.** יעויין תוס׳ גיטין דף יח ע"א ד"ה הנהו ותוס׳ עירובין מג ע"ב ד״ה ואסור:
 
 
 

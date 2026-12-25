@@ -5623,7 +5623,7 @@ Version (En): 138 Openings of Wisdom, translated by Rabbi Avraham Greenbaum. The
 יסוד האמונה ועיקר החכמה הוא יחודו העליון ית"ש, לפיכך זה מה שצריך לבאר ראשונה. וזה, כי כל חכמת האמת אינה אלא חכמה מראה אמיתת האמונה, להבין כל מה שנברא או שנעשה בעולם, איך יוצא מן הרצון העליון, ואיך מתנהג הכל בדרך נכון מן האל האחד ב"ה, לגלגל הכל, להביאו אל השלמות הגמור באחרונה. ופרטות החכמה הזאת הוא רק פרטות ידיעת ההנהגה בכל חקותיה ומסיבותיה.
 
 
-*God’s supreme unity is the foundation of faith and the root of wisdom. Accordingly, this is what must be explained first. For the entire Wisdom of Truth (חכמת האמת,*Chochmat HaEmet*, the Kabbalah) comes only to demonstrate the truth of Faith (אמונה,*Emunah*). It comes to explain how all the created realms and beings and everything that happens in the universe all emerge from the Supreme Will (הרצון העליון,*HaRatzon HaElyon*). It shows how everything is governed in the right way by the One God, blessed be He, to bring the entire cycle of creation to complete perfection in the end. The component details of this wisdom provide detailed understanding of all the laws and processes by which the universe is governed.*
+*God’s supreme unity is the foundation of faith and the root of wisdom. Accordingly, this is what must be explained first. For the entire Wisdom of Truth (חכמת האמת,* Chochmat HaEmet*, the Kabbalah) comes only to demonstrate the truth of Faith (אמונה,* Emunah*). It comes to explain how all the created realms and beings and everything that happens in the universe all emerge from the Supreme Will (הרצון העליון,* HaRatzon HaElyon*). It shows how everything is governed in the right way by the One God, blessed be He, to bring the entire cycle of creation to complete perfection in the end. The component details of this wisdom provide detailed understanding of all the laws and processes by which the universe is governed.*
 
 
 ###### Kalach Pitchei Chokhmah 1:5
@@ -5723,7 +5723,7 @@ Everything we see that appears to be contrary to His will exists only because He
 וזה: **שרק רצונו ית"ש** - רצונו של המאציל ית"ש, שהוא מה שהזכרנו - יחוד הא"ס ב"ה: **הוא הנמצא**, שיש לו מציאות מוכרח מעצמו. וזה, כי כמו שאנו צריכים להאמין היחוד במציאותו המוכרח, כך צריכין אנו להאמין היחוד בשליטתו ורצונו. שכמו שמציאותו מוכרח, ואי אפשר בלאו הכי, והוא לבדו עילה מוכרח, והשאר עלול ממנו - כן רצונו ושליטתו מוכרחת, שאי אפשר בלאו הכי, והיא לבדה שולטת, וכל שאר הרצונות אינם אלא לפי רצון זה. וזהו **ואין שום רצון אחר נמצא אלא ממנו**.
 
 
-Thus **…only His Will…** – the Will of the Emanator, the unified Eyn Sof, blessed be His Name –**…exists…** because only God exists of necessity. In other words, just as we must believe in the oneness of God’s existence – that God alone exists of necessity – so we must believe in the oneness of His power and will. Just as His existence is necessary, and it cannot be otherwise – and He alone is the necessary cause, while everything else derives from Him – so too, His will and power are necessary, and it cannot be otherwise. His power alone holds sway, and all other wills exist only in accordance with this Will. Thus **…no other will exists except through Him**.
+Thus **…only His Will…** – the Will of the Emanator, the unified Eyn Sof, blessed be His Name – **…exists…** because only God exists of necessity. In other words, just as we must believe in the oneness of God’s existence – that God alone exists of necessity – so we must believe in the oneness of His power and will. Just as His existence is necessary, and it cannot be otherwise – and He alone is the necessary cause, while everything else derives from Him – so too, His will and power are necessary, and it cannot be otherwise. His power alone holds sway, and all other wills exist only in accordance with this Will. Thus **…no other will exists except through Him**.
 
 
 ###### Kalach Pitchei Chokhmah 1:14
@@ -5848,7 +5848,7 @@ If you argue that all this applies only *after* the long exile and punishment �
 **ולכן לא יתקיים שום דבר אלא טובו,** השתא דאתית להכי שהרצון הוא רק להיטיב, צריך שאפילו כך לא ילכו הדברים לבלי תכלית. פירוש, בשלמא אם לא היה הרצון מואס להאביד הרשעים, אז אמרנו אין העונש הזה דבר רע, אלא "חטאים תרדף רעה", וכך היא המדה, וכמש"ל. אך כיון שאמרנו שאין הדרך כך, אלא כדי להחזיר החוטא שישוב ויטיב לו, אם כן העונש הוא רע, עד שצריך שיהיה כלה, ולא נצחי, כדי שיצא ממנו החוטא. ולפי שהוא רע - הוא נגד הרצון העליון. אך כיון שהוא נגד הרצון העליון, כמו שבפרטות לכל איש אי אפשר להיותו נצחי, כך בכלל העולם אי אפשר למציאותו שיהיה נצחי.
 
 
-**And therefore nothing will endure except His goodness.**Seeing that His will is only to benefit, it must be that the present state will not continue endlessly. Granted, if He did not spurn the destruction of the wicked, we could have said that their punishment is not bad, but rather that, “Evil pursues sinners” (Proverbs 13:21) and their punishment is fair retribution, as discussed above. However, now that we have said this is not His way, but that he punishes the sinner in order to bring him to repent so as to benefit him, the punishment itself is bad. As such, it cannot continue forever. It must come to an end so that the sinner may be released. Since the punishment is bad, it is against the Supreme Will. And just as it cannot continue forever in each individual case, so it cannot continue forever in the world as a whole, for it is against the Supreme Will.
+**And therefore nothing will endure except His goodness.** Seeing that His will is only to benefit, it must be that the present state will not continue endlessly. Granted, if He did not spurn the destruction of the wicked, we could have said that their punishment is not bad, but rather that, “Evil pursues sinners” (Proverbs 13:21) and their punishment is fair retribution, as discussed above. However, now that we have said this is not His way, but that he punishes the sinner in order to bring him to repent so as to benefit him, the punishment itself is bad. As such, it cannot continue forever. It must come to an end so that the sinner may be released. Since the punishment is bad, it is against the Supreme Will. And just as it cannot continue forever in each individual case, so it cannot continue forever in the world as a whole, for it is against the Supreme Will.
 
 
 ###### Kalach Pitchei Chokhmah 2:7
@@ -5903,7 +5903,7 @@ Since the Supreme Will planned that all the individual components of creation wi
 **וכל מה שהוא רע בתחילה, אינו יוצא מרשות אחר ח"ו, שיוכל להתקיים נגדו,** כיון שידענו שמה שהוא פועל - צריך שבסוף יהיה טוב, עתה צריך שנדע עוד אמת אחר, והוא שודאי אין יש אלא רשות אחת, לאפוקי מן הכופרים שאמרו שתי רשויות יש. והיינו כי כשאנו אומרים שאלקינו הוא אחד - צריך להבין בכאן שני דברים, שאף על פי שאנו רואים כל כך מקרים בעולם וכל כך מסיבות גדולות מתהפכות לכמה גוונים, אנו יודעים אף על פי כן שאין יש אלא מאציל אחד ית"ש, ורצון אחד. לאפוקי - שאין שום רצון מונע על ידו אפילו עלול ממנו. ומכל שכן לאפוקי - שאין יש שתי רשויות ח"ו, אחד פועל טוב ואחד פועל רע, אלא ה' אלקינו ה' אחד בכל מיני יחוד.
 
 
-**All that is initially evil does not arise from another domain that could endure against Him.**Now that we understand that what He does must ultimately be good, we must understand another truth. This is that there is certainly only one domain, contrary to the claim of the unbelievers that there are two domains. When we say that our God is one, it is necessary to understand two things. The first is that even though we see such a multitude of diverse phenomena in the universe and so many different and opposing causal chains, we know that even so, there is only One God, blessed be His Name, and only one Will. The second thing that follows from saying that God is one is that no other will can limit Him, even one brought into being by Him. And it is certainly impossible that two powers or realms exist, one creating good and the other creating evil. “HaShem our God, HaShem is One” – with every kind of oneness and unity.
+**All that is initially evil does not arise from another domain that could endure against Him.** Now that we understand that what He does must ultimately be good, we must understand another truth. This is that there is certainly only one domain, contrary to the claim of the unbelievers that there are two domains. When we say that our God is one, it is necessary to understand two things. The first is that even though we see such a multitude of diverse phenomena in the universe and so many different and opposing causal chains, we know that even so, there is only One God, blessed be His Name, and only one Will. The second thing that follows from saying that God is one is that no other will can limit Him, even one brought into being by Him. And it is certainly impossible that two powers or realms exist, one creating good and the other creating evil. “HaShem our God, HaShem is One” – with every kind of oneness and unity.
 
 
 ###### Kalach Pitchei Chokhmah 2:12
@@ -6016,7 +6016,7 @@ Evil is not an independent domain God forbid. It is created by God in order for 
 **תכלית בריאת העולם,** זה פשוט, שכל פועל - פועל לתכלית: **הוא להיות מיטיב,** פירוש - לא לצרכו, כי הוא אינו צריך לבריותיו, אלא לברוא בריות להיטיב להם: **כפי חשקו הטוב,** אם תשאל - ומהיכן נולד זה התכלית? התשובה ברורה, כל טוב חשקו להיטיב, הרצון ב"ה הוא תכלית הטוב, אם כן חשקו להיטיב: **בתכלית הטוב,** לפי שהוא תכלית הטוב, גם חשקו הוא להיטיב בתכלית הטוב. וזה הטעם למה עשה העולם בזה הדרך של בחירה ושכר ועונש, לפי שזהו הוא תכלית הטוב, וכדלקמן במאמר שלאחר זה:
 
 
-**The ultimate purpose of the creation of the world…** For clearly, every actor acts for a purpose **…was for God… to bestow…** not for His own need, since He has no need for His creatures, but in order to benefit His creatures **…in accordance with His good desire.**In other words, if you ask, “Where did this purpose originate?” the answer is clear: That which is good desires to bestow good. The Supreme Will is the ultimate good. If so, His desire is to bestow good – **the ultimate good,** because He is the ultimate good, and therefore His desire is to bestow the ultimate good. This is why He made the world in this way, with free will, reward and punishment. For this is the means to bring His creatures to the ultimate good, as will be explained in the next Opening.
+**The ultimate purpose of the creation of the world…** For clearly, every actor acts for a purpose **…was for God… to bestow…** not for His own need, since He has no need for His creatures, but in order to benefit His creatures **…in accordance with His good desire.** In other words, if you ask, “Where did this purpose originate?” the answer is clear: That which is good desires to bestow good. The Supreme Will is the ultimate good. If so, His desire is to bestow good – **the ultimate good,** because He is the ultimate good, and therefore His desire is to bestow the ultimate good. This is why He made the world in this way, with free will, reward and punishment. For this is the means to bring His creatures to the ultimate good, as will be explained in the next Opening.
 
 
 
@@ -6052,7 +6052,7 @@ Evil is not an independent domain God forbid. It is created by God in order for 
 אחר שבארנו תכלית הבריאה, נבאר עתה הסדר שהוחק לפי התכלית הזה: חלקי המאמר הזה ד'. ח"א, **רצה הא"ס ב"ה,** והוא כללות הסדר המחוקק על פי התכלית שזכרתי. ח"ב, **ושיער לגלות,** והוא שיעור סדר הזה. ח"ג, **דהיינו במה שנתן,** והוא ענין החזרת הרע לטוב - איך הוא. ח"ד, **והרי היחוד מתגלה,** והוא סוף הסיבוב מה הוא:
 
 
-The proposition consists of four parts: **Part 1: The Eyn Sof, blessed be He...** This is the underlying principle of the order that was instituted to serve the ultimate purpose as discussed in the previous Opening. **Part 2: He planned and calculated how to reveal...**This is the plan that lies behind this order. **Part 3: Initially, He gave a place...** This discusses how evil reverts to good. **Part 4: And thus His oneness is revealed...** This tells us what comes at the end of the cycle.
+The proposition consists of four parts: **Part 1: The Eyn Sof, blessed be He...** This is the underlying principle of the order that was instituted to serve the ultimate purpose as discussed in the previous Opening. **Part 2: He planned and calculated how to reveal...** This is the plan that lies behind this order. **Part 3: Initially, He gave a place...** This discusses how evil reverts to good. **Part 4: And thus His oneness is revealed...** This tells us what comes at the end of the cycle.
 
 
 ###### Kalach Pitchei Chokhmah 4:4
@@ -6064,7 +6064,7 @@ The proposition consists of four parts: **Part 1: The Eyn Sof, blessed be He...*
 **רצה הא"ס ב"ה להיות מיטיב הטבה שלימה,** והוא מ"ש כבר, שרצה להיטיב בתכלית ההטבה והשלמות:**שלא יהיה אפילו בושת למקבלים אותו,** כענין שאמרו, מאן דאכל דלאו דליה בהית לאסתכולי באפיה. ועל הטעם הזה רצה שיהיה דרך עבודה לבני אדם לשיזכו על ידה לטוב, ואז יקבלוהו בשכרם. ועל כן שם הטוב והרע והבחירה באדם, והשכר והעונש, עד שיצא התכלית המכוון הזה:
 
 
-**Part 1:** **The Eyn Sof, blessed be He, wanted to bestow complete good...** As explained earlier, He wanted to bestow good to the utmost degree of goodness and perfection **…so that its recipients will not even be ashamed.**For, as the rabbis stated, “One who eats what is not his, feels ashamed to look in the face of his benefactor” (*Yerushalmi*, *Orlah* 1:3). In order to avoid this, He wanted that people should have a way of working in order thereby to *earn* the good which they then receive as their reward. Accordingly He created good and evil and gave man free will, placing him in a situation of reward and punishment until the intended goal is achieved.
+**Part 1: The Eyn Sof, blessed be He, wanted to bestow complete good...** As explained earlier, He wanted to bestow good to the utmost degree of goodness and perfection **…so that its recipients will not even be ashamed.** For, as the rabbis stated, “One who eats what is not his, feels ashamed to look in the face of his benefactor” (*Yerushalmi*, *Orlah* 1:3). In order to avoid this, He wanted that people should have a way of working in order thereby to *earn* the good which they then receive as their reward. Accordingly He created good and evil and gave man free will, placing him in a situation of reward and punishment until the intended goal is achieved.
 
 
 ###### Kalach Pitchei Chokhmah 4:5
@@ -6235,7 +6235,7 @@ Thus the complete path of government in its perfection involves the initial conc
 חלקי המאמר הזה ב'. ח"א הוא, **הספירות הם הארות,** והוא ידיעת הספירות מה הם. ח"ב, מה **שלא ניתן אור הפשוט,** והוא ידיעת מה מתחלף ממהותם זה הא"ס ב"ה. שתי הבחנות האלה צריכות לידיעת הספירות. וזה - כי הנה לדעת הספירות, צריך לדעת מה שנתחדש לצורך הבריאה, שלא היה כן בתחילה. ראיה לזה - שהרי הספירות אינם אלא מה שנתחדש לצורך הבריאה,וזה נתפרש כבר. אך מתחילה לא היה אלא א"ס ב"ה. אם כן לדעת הספירות - צריך לדעת מה נתחדש שלא היה כך, ושאינו כן בא"ס ב"ה:
 
 
-The proposition consists of two parts. **Part 1: The Sefirot are lights…**This tells us what the Sefirot *are*. **Part 2: …which is not so in the case of the simple light.**This tells us in what way the Sefirot are different in their nature from Eyn Sof. For in order to understand the Sefirot, it is necessary to understand in what way they were an innovation introduced for the sake of the creation: this is explained in Part 1. Initially, however, there was only Eyn Sof, blessed be He. If so, in order to know the Sefirot, it is necessary to know in what way they differ from their original state, and from Eyn Sof.
+The proposition consists of two parts. **Part 1: The Sefirot are lights…**This tells us what the Sefirot *are*. **Part 2: …which is not so in the case of the simple light.** This tells us in what way the Sefirot are different in their nature from Eyn Sof. For in order to understand the Sefirot, it is necessary to understand in what way they were an innovation introduced for the sake of the creation: this is explained in Part 1. Initially, however, there was only Eyn Sof, blessed be He. If so, in order to know the Sefirot, it is necessary to know in what way they differ from their original state, and from Eyn Sof.
 
 
 ###### Kalach Pitchei Chokhmah 5:6
@@ -6269,7 +6269,7 @@ Indeed we cannot call Godliness anything other than a radiation of light. In tru
 **שניתנו ליראות,** שהרי זה כל החילוק בינם ובין א"ס ב"ה, שניתנו ליראות. ובזה ב' הוראות, הא' - שאינו מחויב בהיות ספירות - שיהיו נראות, כי הרי יש ספירות עליונות שאינן נראות אפילו מן העליונים, אלא שיהיו ראוים ליראות, שאם המקרה ימנע הרואה מראות אותם - לא יחסרו הם ממהותם. אך אור א"ס ב"ה אינו ניתן ליראות כלל, והרי הטעם מצד עצמו.
 
 
-**…that were permitted to be seen.** For the difference between the Sefirot and Eyn Sof, blessed be He, is that it was made possible for the Sefirot to be “seen” (in the sense of being spiritually apprehended). This means two things. Firstly, it means that the Sefirot are *capable* of being seen, though this does not imply that the Sefirot must necessarily be visible, for indeed there are exalted Sefirot that are not visible even in the higher realms. What is implied is that they are *fit and able*to be seen. Should it happen that the spectator is prevented from seeing them, this does not detract from their nature of being potentially visible. However, the light of Eyn Sof, blessed be He, cannot be seen at all because of its intrinsic essence, which is unseeable.
+**…that were permitted to be seen.** For the difference between the Sefirot and Eyn Sof, blessed be He, is that it was made possible for the Sefirot to be “seen” (in the sense of being spiritually apprehended). This means two things. Firstly, it means that the Sefirot are *capable* of being seen, though this does not imply that the Sefirot must necessarily be visible, for indeed there are exalted Sefirot that are not visible even in the higher realms. What is implied is that they are *fit and able* to be seen. Should it happen that the spectator is prevented from seeing them, this does not detract from their nature of being potentially visible. However, the light of Eyn Sof, blessed be He, cannot be seen at all because of its intrinsic essence, which is unseeable.
 
 
 ###### Kalach Pitchei Chokhmah 5:9
@@ -6313,7 +6313,7 @@ From this you can understand why it is so appropriate to refer to the Sefirot as
 חלק ב, **מה שלא ניתן אור הפשוט א"ס ב"ה,** ר"ל שהוא האור משולל מכל מלה, שאי אפשר לדבר באורו כי כיון שאין שום מלה ראויה ליאמר בא"ס ב"ה, על כן נזכירהו במה שנוכל, ונשלול ממנו מה שהיה נראה מתחייב בו המלה ההיא, שלפי האמת אינו מתחייב בו. וזה, שלא ניתן ליראות - זהו החילוק שבין א"ס ב"ה לספירות:
 
 
-**Part 2: …which is not so in the case of the simple light of Eyn Sof, blessed be He.** The “simple light” is that which simply cannot be described, defined or categorized in any way. It is impossible to say anything about His light. Since there is no word or name fit to be applied to Eyn Sof, blessed be He, we will refer to Him in the only way that we can, using the expression “simple light”. However, we qualify this by negating any limitation that may appear to be implied in Him on account of the term we have chosen. For in truth, no such limitation is intended. Thus we say that the light of Eyn Sof**cannot be seen. This is the difference between Eyn Sof, blessed be He, and the Sefirot.
+**Part 2: …which is not so in the case of the simple light of Eyn Sof, blessed be He.** The “simple light” is that which simply cannot be described, defined or categorized in any way. It is impossible to say anything about His light. Since there is no word or name fit to be applied to Eyn Sof, blessed be He, we will refer to Him in the only way that we can, using the expression “simple light”. However, we qualify this by negating any limitation that may appear to be implied in Him on account of the term we have chosen. For in truth, no such limitation is intended. Thus we say that the light of Eyn Sof cannot be seen. This is the difference between Eyn Sof, blessed be He, and the Sefirot.
 
 
 
@@ -6661,7 +6661,7 @@ In an actual prophetic vision, the Sefirot and Partzufim may appear in many diff
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/7:16](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/7:16)
 
 
-**מה שבהם לא יש שום צורה ודמיון:** **רק נראות בדרך צורה ודמיון.** שאין מה שאנו אומרים - משל ורמז גרידא, אלא שהראיה הוא כך ממש, ומה שאנו אומרים בפרצופים - הכל הוא ממש, שכך רואים במרכבה:
+**מה שבהם לא יש שום צורה ודמיון: רק נראות בדרך צורה ודמיון.** שאין מה שאנו אומרים - משל ורמז גרידא, אלא שהראיה הוא כך ממש, ומה שאנו אומרים בפרצופים - הכל הוא ממש, שכך רואים במרכבה:
 
 
 **...although in truth they have no form or appearance.** This is clear in the light of what we have explained above. **It is just that they appear in some form or likeness.** What this means is that prophetic likenesses and images are not mere metaphors and allusions: this is the way the prophet actually sees what he sees. What we say about the Partzufim is actually the way they are seen in the Chariot.
@@ -6686,7 +6686,7 @@ In an actual prophetic vision, the Sefirot and Partzufim may appear in many diff
 וזהו שהיה מזהיר להם לישראל, "ונשמרתם מאד לנפשותיכם כי לא ראיתם כל תמונה ביום דיבר ה' אליכם בחורב מתוך האש", שלא יהיה ראייתם מכשול להם ח"ו, אלא ידעו באמת שכבר כל המראה אינה אלא נבואית, כמו שהבינו בשעת הסתכלות. וזה מה שאמרו ז"ל גם כן, (מכילתא כ, ב) אנכי ה' אלהיך - לפי שנגלה להם על הים כגבור, והיינו ז"א, ובמתן תורה בחסד, והיינו א"א כידוע. והוא הכל שלא יהיו נכשלים במראה ח"ו, אלא יעמדו על האמת בעיקרו של ההסתכלות כראוי:
 
 
-Thus Moses warned Israel: “And guard your souls very much, for you did not see any form on the day that HaShem your God spoke to you at Horeb from out of the fire” (Deuteronomy 4:15). They were warned not to allow what they saw to cause them to err. They were to know that the entire vision was only prophetic, as they understood at the very time they saw it. Similarly, the rabbis said: “Since He was revealed to them at the sea as mighty (= Zeir Anpin), whereas at the Giving of the Torah He appeared in His attribute of kindness (= Arich Anpin), the verse states, ‘I am HaShem your God’, so as not to leave room to say there are two domains…” (*Mechilta,*Exodus 20:2). This was so that they should not fall into error because of what they saw in the vision but that they should understand the underlying truth of what they saw in the proper way.
+Thus Moses warned Israel: “And guard your souls very much, for you did not see any form on the day that HaShem your God spoke to you at Horeb from out of the fire” (Deuteronomy 4:15). They were warned not to allow what they saw to cause them to err. They were to know that the entire vision was only prophetic, as they understood at the very time they saw it. Similarly, the rabbis said: “Since He was revealed to them at the sea as mighty (= Zeir Anpin), whereas at the Giving of the Torah He appeared in His attribute of kindness (= Arich Anpin), the verse states, ‘I am HaShem your God’, so as not to leave room to say there are two domains…” (*Mechilta,* Exodus 20:2). This was so that they should not fall into error because of what they saw in the vision but that they should understand the underlying truth of what they saw in the proper way.
 
 
 ###### Kalach Pitchei Chokhmah 7:19
@@ -7002,7 +7002,7 @@ If you say that the intellect forms a mental picture of something seen by the so
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/9:7](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/9:7)
 
 
-וזהו: **אלא נראה ענין אחד שמובן בו כאילו רואים הצורה ההיא למטה:** **וזה נקרא ראיית הנשמה,** פירוש - דבר מובן מענין הנשמה עצמה, שאין ראייתה כראיית העינים, והכבוד אינו ניתן ליראות לעינים. ועל כן אין צריך שיצטייר אלא בציורים שייכים ומתיחסים לראיית הנשמה שרואה בו, שאינה רואה אלא מציאות הדברים, לא מצב צורתם,
+וזהו: **אלא נראה ענין אחד שמובן בו כאילו רואים הצורה ההיא למטה: וזה נקרא ראיית הנשמה,** פירוש - דבר מובן מענין הנשמה עצמה, שאין ראייתה כראיית העינים, והכבוד אינו ניתן ליראות לעינים. ועל כן אין צריך שיצטייר אלא בציורים שייכים ומתיחסים לראיית הנשמה שרואה בו, שאינה רואה אלא מציאות הדברים, לא מצב צורתם,
 
 
 Thus – **What is seen is something that is understood *as if* one could see that form in the lower world. This is called the vision of the soul, whose vision is not like the vision of the body.** In other words, the soul itself understands what it sees. The vision of the soul itself is not like the vision of the physical eyes – for God’s glory cannot be seen by the physical eye. Accordingly it need not be pictured other than in forms appropriate and relevant to the vision of the soul that beholds it, and the soul sees things as they actually are, not some external physical form.
@@ -7438,7 +7438,7 @@ The proposition has two parts: **Part 1: The entire government of the universe..
 **כללות כל ההנהגה הסובבת עד תשלומה,** פירוש - כל המעשים שנעשו ושעתידים ליעשות עד סוף העולם: **כל האורות למעלה,** וכל הנבראים למטה, בין בגופים, ובין בחוקות טבעם: **הוא רק ענין אחד,** לא תחשוב מפני שאתה רואה כל כך בריות - שיהיו מינים רבים, זה לדבר אחד, וזה לדבר אחר, אך שלא יכנסו תחת ענין אחד להיות כמו ענפים לשורש, כי הרבוי הבלתי מסודר ומתיחד בקצהו לא ישובח.
 
 
-**Part 1: The entire government of the universe in all its cycles until its completion...** This means everything that has happened and everything that is destined to happen in the future until the very end of the universe... **and so too, the totality of all that exists...** This includes all of the lights above (the Sefirot) and all the created realms and beings below (the worlds and their inhabitants), including their substance, form and qualities. **...all comprise one single system and one order...**This means that you should not think – because you see so many creatures of so many different kinds, this one serving one function, that one serving a different function – that they do not all enter under a single system like branches emerging from a single root. For a mere random multiplicity lacking any order or unity of purpose in its constituent parts is not commendable.
+**Part 1: The entire government of the universe in all its cycles until its completion...** This means everything that has happened and everything that is destined to happen in the future until the very end of the universe... **and so too, the totality of all that exists...** This includes all of the lights above (the Sefirot) and all the created realms and beings below (the worlds and their inhabitants), including their substance, form and qualities. **...all comprise one single system and one order...** This means that you should not think – because you see so many creatures of so many different kinds, this one serving one function, that one serving a different function – that they do not all enter under a single system like branches emerging from a single root. For a mere random multiplicity lacking any order or unity of purpose in its constituent parts is not commendable.
 
 
 ###### Kalach Pitchei Chokhmah 12:5
@@ -7705,7 +7705,7 @@ Nevertheless, even in the circular form, there is a difference between the quali
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/13:14](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/13:14)
 
 
-**אלא כמו השגחה כללית:** **לפי מהות הספירה ההיא:** **וזה בסוד ההשתלשלות:** **אך היושר מראה ההנהגה** **מפורטת לפי חד"ר** **- ימין ושמאל ואמצע,** והיינו כי הצדדים ימין ושמאל אמצע - ר"ל חד"ר, ואז מבחינים בהם השיעורים, לדעת התפשטות זה, והערך שביניהם, והתולדות וכל שאר הדברים שמבחינים בפרצופים:
+**אלא כמו השגחה כללית: לפי מהות הספירה ההיא: וזה בסוד ההשתלשלות: אך היושר מראה ההנהגה מפורטת לפי חד"ר - ימין ושמאל ואמצע,** והיינו כי הצדדים ימין ושמאל אמצע - ר"ל חד"ר, ואז מבחינים בהם השיעורים, לדעת התפשטות זה, והערך שביניהם, והתולדות וכל שאר הדברים שמבחינים בפרצופים:
 
 
 **...like a general, overall providence reflecting the distinctive quality of the particular Sefirah seen in this form. This is from the standpoint of causal development (*hishtalshelut*). On the other hand, the straight or upright form (*yosher*) indicates detailed government varying according to the requirements of Kindness, Judgment and Mercy – right, left and center.** In other words, the different “sides” – right, left and center – indicate Kindness, Judgment and Mercy. When there are different “sides”, we can measure the degree to which a given force extends, assess the relative power and quality of different forces, trace their effects and make all the other distinctions that are discussed in relation to the Partzufim. Each Partzuf is an upright array of powers arranged along the lines of Kindness, Judgment and Mercy.
@@ -7873,7 +7873,7 @@ One should not seek a reason for all of these, because the overall reason is tha
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/14:14](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/14:14)
 
 
-**לפי שהוא ידע שזהו מה שצריך, לא פחות ולא יותר, לסבב הנהגה אחת שלמה:** **לבא אל המכוון אליו בבריאתו שהוא ההטבה השלמה:**
+**לפי שהוא ידע שזהו מה שצריך, לא פחות ולא יותר, לסבב הנהגה אחת שלמה: לבא אל המכוון אליו בבריאתו שהוא ההטבה השלמה:**
 
 
 **For He knew that this is what is necessary, no less and no more, to bring about one complete cycle of government in order to attain the intended goal of His creation, which is the perfect bestowal of good. This should now be clear in the light of the above.**
@@ -7975,7 +7975,7 @@ In other words, the Mind (מחשבה, *machshavah* = Chochmah) calculated the to
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/15:9](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/15:9)
 
 
-**וכל מה שבא אחר המונח הזה - ניתן לשאול ולהבין:** **שהוא פעולות המדרגות האלה - מה הם בהנהגה,**
+**וכל מה שבא אחר המונח הזה - ניתן לשאול ולהבין: שהוא פעולות המדרגות האלה - מה הם בהנהגה,**
 
 
 **…However, it is permissible to investigate and seek to understand everything that comes after this foundation, namely how these levels function in the government of the worlds.**
@@ -8134,7 +8134,7 @@ The prophetic vision was so instituted because all ten Sefirot are a complete cy
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/16:13](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/16:13)
 
 
-**והמדרגות** - **כל הקרוב קרוב אליו מתגדל בשמו:** **ומה שהיה מלכות נעשה כתר,** פירוש - הקצוות, וממילא כל הנמשך אחריהם, וזה פשוט, כי כמו שלמות הראש - צריך להבין בתחלה השלמות, ואחר כך החסרונות, עד המדרגה האחרונה, כן להבין הסוף צריך להפך ממש.
+**והמדרגות** - **כל הקרוב קרוב אליו מתגדל בשמו: ומה שהיה מלכות נעשה כתר,** פירוש - הקצוות, וממילא כל הנמשך אחריהם, וזה פשוט, כי כמו שלמות הראש - צריך להבין בתחלה השלמות, ואחר כך החסרונות, עד המדרגה האחרונה, כן להבין הסוף צריך להפך ממש.
 
 
 **The closer any given level is to Him, the more it is magnified with His Name, and what was Malchut becomes Keter.** This means that the ends turn about (from Malchut to Keter and from Keter to Malchut) and all the others change around in sequence (Yesod into Chochmah etc.).
@@ -8189,7 +8189,7 @@ For every branch is rooted in its source, and its power below is not like its po
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/16:18](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/16:18)
 
 
-**ואחר כך מידי עלותו מניח למטה מדרגה מה שמניח,** **והוא מתעלה,** זהו כשיש לו לעשות מדרגות - יורד בכח, ואחר כך עולה, וכפי מה שעולה - כך מניח מדרגות, שהוא מתעלה מהם ומניח אותם: **ואז המדרגה נשארת כבנינה, וכן כולם,** והיינו כי בהיות הכח הגדול של השורש פועל את הענף - יוצא, ואין הענף יוצא אלא במקומו, אלא יורד כח השורש עד (המקור) [המקום], ומשם מתעלה, ונשאר הענף ממילא עשוי בבנינו. וכך עושה - הולך ומתעלה עד סוף תשלום המדרגות:
+**ואחר כך מידי עלותו מניח למטה מדרגה מה שמניח, והוא מתעלה,** זהו כשיש לו לעשות מדרגות - יורד בכח, ואחר כך עולה, וכפי מה שעולה - כך מניח מדרגות, שהוא מתעלה מהם ומניח אותם: **ואז המדרגה נשארת כבנינה, וכן כולם,** והיינו כי בהיות הכח הגדול של השורש פועל את הענף - יוצא, ואין הענף יוצא אלא במקומו, אלא יורד כח השורש עד (המקור) [המקום], ומשם מתעלה, ונשאר הענף ממילא עשוי בבנינו. וכך עושה - הולך ומתעלה עד סוף תשלום המדרגות:
 
 
 **Afterwards, as it ascends, it leaves down in its place below the level in question, while the light itself goes up.** This is when it has to make levels: the light descends with power and then ascends. As the light ascends, so it leaves levels – the levels from which it ascends, leaving them behind. **The given level then remains there, built in its place within the structure, and so in the case of all of them.** For it is when the great power of the root activates the branch that the branch emerges. The branch emerges only in its proper place. The root power descends to the place of the branch, and from there ascends, leaving the branch formed there and built into the structure. The root light does the same thing (i.e. it leaves level after level) as it continues its ascent to the very end of all the levels.
@@ -8318,7 +8318,7 @@ And when we know the Partzuf, besides knowing from which Sefirah something in th
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/17:11](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/17:11)
 
 
-**אך פרצוף הוא שלמות כל הכח ההוא בפרט:** **נראה מפורש בסוד דמות אדם,** שלא די כדי להקרא פרצוף שהוא פרט, אלא לפי שהפרט הולך על סוד דמות אדם - על כן יקרא פרצוף:
+**אך פרצוף הוא שלמות כל הכח ההוא בפרט: נראה מפורש בסוד דמות אדם,** שלא די כדי להקרא פרצוף שהוא פרט, אלא לפי שהפרט הולך על סוד דמות אדם - על כן יקרא פרצוף:
 
 
 **But the Partzuf shows in detail the complete perfection of each whole power, seen explicitly in the form of the fundamental Likeness of Man.** To be called a Partzuf, it is not enough that it is a particular. It is because this particular is ordered according to the fundamental Likeness of Man that it is called a Partzuf or “face”.
@@ -8425,7 +8425,7 @@ To apply this to the subject of our present discussion: The lights are preparati
 **והם מציאות סדר אחד,** כל שורש שמבחינים לאיזה ענין או לאיזה פועל - הנה יש לו סדרים בפני עצמם לפי ענינו, שכל מי שצריך לבא אל השורש ההוא, ולעבור על ידו, צריך שיכנס תחת הסדרים ההם: **העומד להוציא כל הדברים לפועל,** והיינו שאין האותיות ענין עומד בסדרי ההנהגה, כמו המדות והספירות, אלא עומד להוציא ההנהגה המזומנת כבר לפועל. וסדריו הם מתוקנים על דרך זה - שתשלם פעולה זאת התלויה בו:
 
 
-**Part 2: The letters constitute a complete order...** Each root that we can identify as serving a particular purpose or function is ordered appropriately in its own unique way, and everything that has to pass through the root in question must enter into this unique order. Since the letters are the root through which what is conceived in thought is executed in actuality, when the thought is ready to be implemented, it requires the order of letters **...which exists to bring all things into actual being.**The letters do not stand as part of the governmental order in the same way as the attributes and Sefirot, which define and shape it. Rather, the purpose of the letters is to put into actual effect the governmental order already prepared on the level of thought. The order of the letters is so arranged as to ensure the fulfillment of the executive function dependent upon it.
+**Part 2: The letters constitute a complete order...** Each root that we can identify as serving a particular purpose or function is ordered appropriately in its own unique way, and everything that has to pass through the root in question must enter into this unique order. Since the letters are the root through which what is conceived in thought is executed in actuality, when the thought is ready to be implemented, it requires the order of letters **...which exists to bring all things into actual being.** The letters do not stand as part of the governmental order in the same way as the attributes and Sefirot, which define and shape it. Rather, the purpose of the letters is to put into actual effect the governmental order already prepared on the level of thought. The order of the letters is so arranged as to ensure the fulfillment of the executive function dependent upon it.
 
 
 ###### Kalach Pitchei Chokhmah 18:9
@@ -8494,7 +8494,7 @@ To apply this to the subject of our present discussion: The lights are preparati
 **כללות האותיות הם כ"ב מיני סדרים.** כבר שמעת שלכל פעולה יש שורש בפני עצמו, ואותו השורש מסתדר בסדרים הראוים לפי השורש ההוא, לפי הפעולה הנרצית בו. ומהות המדרגות וכמותם בכל הסדרים ההם - הכל ענין פרטי, לפי ענין הפעולה הנרצית. ובנידון דידן - כל אות הוא סדר אחד מן הסדרים האלה, מן קשרי האורות הצריכים לפעולות, וכדלקמן:
 
 
-**In total, the letters consist of twenty-two different kinds of orders or arrangements** **(סדרים, *sedarim*)...** As you have already heard, each different function has its own particular root, and this root is organized into orders or arrangements that are fitted to the root in question and its intended function. The quality and number of levels in each of these various orders or arrangements is an individual matter depending upon the intended function of any given order. In the case of the letters, each individual letter is one of the various different orders or interconnected clusters of lights necessary to bring about action. Each letter is a unique root suited to the execution of the action that has to emerge from it.
+**In total, the letters consist of twenty-two different kinds of orders or arrangements (סדרים, *sedarim*)...** As you have already heard, each different function has its own particular root, and this root is organized into orders or arrangements that are fitted to the root in question and its intended function. The quality and number of levels in each of these various orders or arrangements is an individual matter depending upon the intended function of any given order. In the case of the letters, each individual letter is one of the various different orders or interconnected clusters of lights necessary to bring about action. Each letter is a unique root suited to the execution of the action that has to emerge from it.
 
 
 ###### Kalach Pitchei Chokhmah 19:5
@@ -8789,7 +8789,7 @@ The proposition has two parts: **Part 1: All the various kinds...** This explain
 חלקי המאמר הזה ב'. ח"א, **סוד השמות,** והוא ענין השמות והתורה. ח"ב, **לפיכד נקראת,** והוא ענין הפעולות של השמות, שה"ס כלי אומנתו של הקב"ה:
 
 
-The proposition has two parts: **Part 1: It is through the names...** This introduces the subject of the divine names of which the Torah consists. **Part 2: It is therefore called…**This explains the executive function of the names, which are the “craftsman’s tool” of the Holy One, blessed be He.
+The proposition has two parts: **Part 1: It is through the names...** This introduces the subject of the divine names of which the Torah consists. **Part 2: It is therefore called…** This explains the executive function of the names, which are the “craftsman’s tool” of the Holy One, blessed be He.
 
 
 ###### Kalach Pitchei Chokhmah 23:5
@@ -8801,7 +8801,7 @@ The proposition has two parts: **Part 1: It is through the names...** This intro
 **סוד השמות הוא מה שבאים האורות לבחינת פעולה,** כי הנה דבר זה אנו רואים, שכל הפעולות תלויות בשמות הקודש, והשמות עצמם הם רבים. והנה כולם נדרשים על קשרי המאורות והרכבותיהם, ושמהם המלאכים מקבלים. אך שורש זה הענין הוא ההקדמה הזאת אשר הקדמנו פה, כי האותיות הם המביאות האורות לידי פעולה. ומתחברות האותיות, ועושות שמות לצורך כל פעולה ופעולה, ואותם השמות הם המסוגלים לפעולות ההם, כי על ידיהם יוצאות לעולם. והנה התורה היא כללות כל השמות האלה, שכן ארז"ל, כל התורה שמותיו של הקב"ה:
 
 
-**Part 1: It is through the names that the lights come to execute their functions...** For we see that the execution of all the different functions depends upon the holy names, of which there are many. All of the various names are understood as different combinations of interconnected lights (since each name is a unique combination of letters, and the letters are clusters of lights, as explained in Opening 20). It is from these lights that the angels receive their power to act. At the root of the matter lies the fundamental idea set forth here: that it is the letters which bring the lights to execute their functions. The letters join together in various combinations, producing different names to execute the various functions. Each name possesses a unique power to execute a particular function, and it is through the different names that all the different functions are executed. The Torah constitutes the sum total of all these names, as the sages said: “The whole Torah is made up of the names of the Holy One, blessed be He” (*Zohar*,*Yitro* 87a, and Ramban’s Commentary on the Torah, Introduction).
+**Part 1: It is through the names that the lights come to execute their functions...** For we see that the execution of all the different functions depends upon the holy names, of which there are many. All of the various names are understood as different combinations of interconnected lights (since each name is a unique combination of letters, and the letters are clusters of lights, as explained in Opening 20). It is from these lights that the angels receive their power to act. At the root of the matter lies the fundamental idea set forth here: that it is the letters which bring the lights to execute their functions. The letters join together in various combinations, producing different names to execute the various functions. Each name possesses a unique power to execute a particular function, and it is through the different names that all the different functions are executed. The Torah constitutes the sum total of all these names, as the sages said: “The whole Torah is made up of the names of the Holy One, blessed be He” (*Zohar*, *Yitro* 87a, and Ramban’s Commentary on the Torah, Introduction).
 
 
 ###### Kalach Pitchei Chokhmah 23:6
@@ -8873,7 +8873,7 @@ footnotes:
 אחר שידענו מה שתלוי בהבנת הספירות, וידענו שהם מחודשות, צריך עתה לדעת דרך השתלשלותם אחרי שנתחדשו. הנה כבר שמעת, שיש בצפית המרכבה - מראה ופתרון, דהיינו הבנה וראיה. והנה עתה שאני מפרש לך הפתרון של המראה, שפרשתי לך כבר במקום אחר, הנה היית צריך להבין למפרע מהו הנראה במראה, שזה פתרונו. ולמען הקל מעליך מכאן ולהבא, אציין לך כל ידיעה - מה היא במראה:
 
 
-*Having discussed how to understand the Sefirot, we know that they were an innovation. We must now learn how they developed thereafter. You have already heard that in viewing the Chariot, there are two factors: the vision and the explanation – seeing and understanding. I will now proceed to explain the vision. Since I have already set forth elsewhere the details of what is seen in the vision (see*Pitchey Chochmah VaDaat*and*Klalut HaIlan*), you should now be able to understand them, for what follows is the explanation of the details. In order to make things easier, from this point onwards I will indicate how the various aspects appear in the vision.*
+*Having discussed how to understand the Sefirot, we know that they were an innovation. We must now learn how they developed thereafter. You have already heard that in viewing the Chariot, there are two factors: the vision and the explanation – seeing and understanding. I will now proceed to explain the vision. Since I have already set forth elsewhere the details of what is seen in the vision (see* Pitchey Chochmah VaDaat *and* Klalut HaIlan*), you should now be able to understand them, for what follows is the explanation of the details. In order to make things easier, from this point onwards I will indicate how the various aspects appear in the vision.*
 
 
 ###### Kalach Pitchei Chokhmah 24:5
@@ -9489,7 +9489,7 @@ The sway which the Unlimited holds over each of them is considered as the other 
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/26:23](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/26:23)
 
 
-**הוא הנקרא מקום כל הנמצא, לפי שהוא נותן להם מציאות,** **מה שלא היה נותן הבלתי -תכליות,** ר"ל שהוא נקרא מקום, לפי שעושה מעשה המקום, שמכיל העומד בו. אך אינו מקום כמקום הגשמי, שהוא מציאות מקום ממש, לעמוד בתוכו מי שעומד. שאין שייך דבר זה בספירות כיון שהם אלקות, ובאלקות אין שום מקרה גוף:
+**הוא הנקרא מקום כל הנמצא, לפי שהוא נותן להם מציאות, מה שלא היה נותן הבלתי -תכליות,** ר"ל שהוא נקרא מקום, לפי שעושה מעשה המקום, שמכיל העומד בו. אך אינו מקום כמקום הגשמי, שהוא מציאות מקום ממש, לעמוד בתוכו מי שעומד. שאין שייך דבר זה בספירות כיון שהם אלקות, ובאלקות אין שום מקרה גוף:
 
 
 **... is called the Place (or Space) of all that exists, because this is what gives them the ability to exist, which the aspect of limitlessness did not give them.** It is called a “place” or “space” inasmuch as it fulfills the function of a place or space, which contains that which stands within it. However, it is not a place in the physical sense of being an actual place containing whatever stands within it. For the concept of physical space is not applicable to the Sefirot, since they are Godliness, and Godliness has no physical dimensions.
@@ -9595,7 +9595,7 @@ The way this appears in the prophetic vision is as a hollow, vacated space, fill
 חלקי המאמר הזה ג'. ח"א, **בזה הרשימו** וכו', והוא ידיעת מה היא סגולת הרשימו הזה. ח"ב, **ואף על פי כן כל המושרש שם** וכו', וזה שהרשימו צריך לבלתי -תכלית. ח"ג, **כי זה הענין** וכו', וזה גדר ב' הדברים - קו ורשימו לפי פעולתם:
 
 
-The proposition has four parts. **Part 1: Rooted in this Residue...** This explains the distinctive quality of this Residue. **Part 2: Even so, all that is rooted there...** This explains that the Residue requires the Unlimited. **Part 3: Nevertheless, the Unlimited acts only…** This explains that the Unlimited governs the Residue as the soul governs the body. **Part 4: The action of the Unlimited within the Residue is called one Line…**This explains the Line in relation to the Residue and how the Unlimited looks down providentially upon the level of the Residue via the Channel or Pipe.
+The proposition has four parts. **Part 1: Rooted in this Residue...** This explains the distinctive quality of this Residue. **Part 2: Even so, all that is rooted there...** This explains that the Residue requires the Unlimited. **Part 3: Nevertheless, the Unlimited acts only…** This explains that the Unlimited governs the Residue as the soul governs the body. **Part 4: The action of the Unlimited within the Residue is called one Line…** This explains the Line in relation to the Residue and how the Unlimited looks down providentially upon the level of the Residue via the Channel or Pipe.
 
 
 ###### Kalach Pitchei Chokhmah 27:5
@@ -10032,7 +10032,7 @@ The proposition consists of four parts. **Part 1: The Line of Eyn Sof...** This 
 
 
 חלק ג:
-**ואף על פי כן,** **הכל רק בדרך מה שהוא משתווה לרשימו,** אף על פי שהוא מקיף, שלא נגבל בכלי, אינו כמו הא"ס ב"ה המקיף שהוא חוץ לכל גבול, אלא כל מה שנכנס לחלל משתווה הכל לרשימו. ולכן האור המקיף שייך לכלי:
+**ואף על פי כן, הכל רק בדרך מה שהוא משתווה לרשימו,** אף על פי שהוא מקיף, שלא נגבל בכלי, אינו כמו הא"ס ב"ה המקיף שהוא חוץ לכל גבול, אלא כל מה שנכנס לחלל משתווה הכל לרשימו. ולכן האור המקיף שייך לכלי:
 
 
 **Part 3: Even so, all this occurs in such a way that the Line accommodates itself to the Residue.** Even though the light is *encompassing* light and is not limited by the vessel, it is not like Eyn Sof, Who encompasses everything yet is beyond all limitations. In the case of the Line, everything that enters into the Space accommodates itself entirely to the Residue. The Encompassing Light thus has a relationship with the Vessel. In other words, the Encompassing Light is also within the Space, unlike Eyn Sof, Who surrounds and encompasses the Vacated Space or Place from outside.
@@ -10160,7 +10160,7 @@ In the vision this appears as lights made of perfectly wrought vessels, within a
 חלקי המאמר הזה ד'. ח"א, **הספירות הם מה שיצא** וכו', וזה בנין חיצוניות הספירות. ח"ב, **ולפנים מזה,** וזה ענין פנימיותם. ח"ג, **והקו מאיר,** וזה ענין פנימיות נעלם יותר. ח"ד, **ומצד זה הוא שוה,** וזה ההפרש שבין הפנימיות בין הא' לב':
 
 
-The proposition consists of four parts: **Part 1: The Sefirot are what came forth...** This explains the external structure of the Sefirot. **Part 2: Within each Sefirah…** This explains the inner essence of the Sefirot. **Part 3: The Line shines...** This is a level of interiority that is even more concealed.**Part 4: ...and in this aspect it is completely equal...** This explains the difference between the first and second levels of interiority.
+The proposition consists of four parts: **Part 1: The Sefirot are what came forth...** This explains the external structure of the Sefirot. **Part 2: Within each Sefirah…** This explains the inner essence of the Sefirot. **Part 3: The Line shines...** This is a level of interiority that is even more concealed. **Part 4: ...and in this aspect it is completely equal...** This explains the difference between the first and second levels of interiority.
 
 
 ###### Kalach Pitchei Chokhmah 29:5
@@ -10641,7 +10641,7 @@ These are examples of the function of perfection, where evil itself reverts to g
 ובזמנים הטובים שלטה הקדושה כל כך, שאף על פי שהרע היה נמצא בעולם, לא היה יכול לפעול, והיה כפוי ומשועבד. רק דור המדבר במתן תורה היו הולכים על דרך גילוי השלמות על ידי משה, שהוא היה שלם בסוד הפנימיות, כמבואר בזוהר בכמה מקומות ממנו, ולכן נאמר בהם - "חרות על הלוחות".
 
 
-In the good times, holiness held sway to such a degree that even though evil existed in the world, it was unable to act but was bound and subordinate. Only the generation of the wilderness at the giving of the Torah were on the path to the revelation of perfection through Moses, who was complete and was the embodiment of the inner essence, as explained in several passages in the *Zohar*. Accordingly it was said of that generation: “…the writing of God was *engraved* upon the tablets” (Exodus 32:16). The Hebrew word for “engraved” (חָרוּת, *charut)* may be read as “freedom” (חֵרוּת*cherut*), teaching that they were “free from the Angel of Death and free from servitude to the nations…” (*Eruvin* 54b; *Zohar* II, 46a, 114a).
+In the good times, holiness held sway to such a degree that even though evil existed in the world, it was unable to act but was bound and subordinate. Only the generation of the wilderness at the giving of the Torah were on the path to the revelation of perfection through Moses, who was complete and was the embodiment of the inner essence, as explained in several passages in the *Zohar*. Accordingly it was said of that generation: “…the writing of God was *engraved* upon the tablets” (Exodus 32:16). The Hebrew word for “engraved” (חָרוּת, *charut)* may be read as “freedom” (חֵרוּת *cherut*), teaching that they were “free from the Angel of Death and free from servitude to the nations…” (*Eruvin* 54b; *Zohar* II, 46a, 114a).
 
 
 ###### Kalach Pitchei Chokhmah 30:25
@@ -11296,7 +11296,7 @@ What we learn from all this is that various orders of government exist relating 
 **לעמוד בסוד ע"ס,** והיינו שאף על פי שכל הנמצא הוא רק עשר ספירות, אך כמה בחינות פרטיות נבחנות בכל ספירה וספירה בפני עצמה, בלא שיהיו שוות זו לזו. אלא כל אחת לפי ענינה נמצאים לה אלו המדרגות הפרטיות. ולפי דרך זה הם כל שאר האילנות לפי המדרגות הפרטיות של איזה ספירה, המדרגה שממנה האילן ההוא. אך האילן של שם הוי"ה ב"ה - הוא בסוד כל עשר הספירות ביחד, על הענין הכללי שלהם, פירוש - על מנין העשר,
 
 
-**...standing in the form of Ten Sefirot...**Even though all that exists is only Ten Sefirot, many individual aspects can be discerned within each and every Sefirah by itself – they are not all the same. Each one, depending on its individual purpose, has its own individual levels. Accordingly, all the other trees correspond to the individual levels of the various Sefirot, depending on the level from which any given tree derives. However, the Tree of the Name of HaVaYaH, blessed be He, is the mystery of all Ten Sefirot together for their collective purpose under the number ten.
+**...standing in the form of Ten Sefirot...** Even though all that exists is only Ten Sefirot, many individual aspects can be discerned within each and every Sefirah by itself – they are not all the same. Each one, depending on its individual purpose, has its own individual levels. Accordingly, all the other trees correspond to the individual levels of the various Sefirot, depending on the level from which any given tree derives. However, the Tree of the Name of HaVaYaH, blessed be He, is the mystery of all Ten Sefirot together for their collective purpose under the number ten.
 
 
 ###### Kalach Pitchei Chokhmah 31:21
@@ -11453,7 +11453,7 @@ Let me give you an example. We say that the musical notes, vowels, crowns and le
 וכן אורות אזן חוטם פה ועינים, שבמקום אחד נאמר שהם ד' אותיות הוי"ה ב"ה, והיינו עינים - ה' אחרונה. והרי אזן חוטם פה כולם אינם אלא ה' שבשם דהיינו ס"ג. אך הענין הוא מ"ש כבר, כי החילוקים מתחלקים לפי הצורך. אך כל החילוקים מסתדרים תחת סדר הוי"ה ב"ה.
 
 
-The same way of resolving apparent contradictions applies in the case of the lights of the ear, the nose, the mouth and the eyes. In one place it says that they are the four letters of the Name of HaVaYaH. According to this, the ear is Yud, the nose is Heh, the mouth is Vav and the eyes are the last Heh (see *Etz Chayim*, *Shaar Ozen, Chotem, Peh* 4, 18a and *Derushey Nekudot* 8, 34b). **Yet we find that the ear, nose and mouth are all only the first Heh of the Name, i.e. SaG (*Derushey Nekudot* 8, 34b). The apparent contradiction is resolved through understanding that the divisions are according to the need. Thus on the level of the particular, the ear-nose-mouth are the category of SaG, the first Heh. Yet all the different divisions are arranged under the order of HaVaYaH, blessed be He, and thus in general the ear, nose, mouth and eyes divide up according to the four letters of HaVaYaH.
+The same way of resolving apparent contradictions applies in the case of the lights of the ear, the nose, the mouth and the eyes. In one place it says that they are the four letters of the Name of HaVaYaH. According to this, the ear is Yud, the nose is Heh, the mouth is Vav and the eyes are the last Heh (see *Etz Chayim*, *Shaar Ozen, Chotem, Peh* 4, 18a and *Derushey Nekudot* 8, 34b). Yet we find that the ear, nose and mouth are all only the first Heh of the Name, i.e. SaG (*Derushey Nekudot* 8, 34b). The apparent contradiction is resolved through understanding that the divisions are according to the need. Thus on the level of the particular, the ear-nose-mouth are the category of SaG, the first Heh. Yet all the different divisions are arranged under the order of HaVaYaH, blessed be He, and thus in general the ear, nose, mouth and eyes divide up according to the four letters of HaVaYaH.
 
 
 ###### Kalach Pitchei Chokhmah 31:35
@@ -12471,7 +12471,7 @@ footnotes:
 עכשיו מתחיל עולם הנקודים והוא עולם התוהו, זה ראוי להתבאר תחלה אחר הקודם לו, כי זה הוא האור היוצא אחר האורות שזכרנו למעלה:
 
 
-*Now starts the World of the Nekudim – the World of Chaos (תוהו,*Tohu*). This is the first thing that must be explained after the preceding discussion because this is the light that emerged after the lights we have discussed above.*
+*Now starts the World of the Nekudim – the World of Chaos (תוהו,* Tohu*). This is the first thing that must be explained after the preceding discussion because this is the light that emerged after the lights we have discussed above.*
 
 
 ###### Kalach Pitchei Chokhmah 36:5
@@ -12719,7 +12719,7 @@ Thus the existence of the governmental order above, its being drawn down to be r
 והנה בתחלה המחשבה העליונה שיערה הנמצאים בלתי מתוקנים, ור"ל שיהיה בהם חלקים הרבה של רע, ולמעלה הם הם הנהגות של הפסד, העתידים להפסיד אותם הנמצאים עצמם, והיו החלקים האלה כלולים בהם. אחר כך שיערה הנמצאים האלה עצמם - נפסדים ומבוטלים, דהיינו שאלה החלקים של רע, שהיו מעורבים בהם, היו מתגברים ושולטים וגורמים להם עצמם הפסד. ואז נראה בשיעור העליונים - הנמצאים עצמם נפסדים ונבטלים מחמת החלקים של הרע ששולטים בנמצאים עצמם. והנה כיון שהיו הנמצאים בשיעור העליון, וגם נפסדו, הרי ניתן להם מציאות של הויה והפסד. אך ההפסד בתחלה היה שולט וגובר, שלא היה מניח לנמצאים מציאות כלל. אחר כך שיערה המחשבה העליונה את הנמצאים האלה מתוקנים, אך לא לגמרי, אלא מתוקנים כמו שהן עתה, דהיינו שאינם חרבים, אלא הוים וגם נפסדים. והנה שיעור הנמצאים כך - הם הספירות שיש עתה אחר המשקלא, כדלקמן.
 
 
-The Supreme Mind first calculated how the creations should be in their unrectified state, i.e. that they should contain many parts of evil. In the worlds above, these are the governmental laws of destruction, which stand ready to destroy those very entities, and these parts were included in them. Afterwards He calculated how those same realms and beings were to be in a state of destruction and negation. The evil components mixed up in them were to attack and gain power, bringing about their own destruction. On the level of the upper realms the existing entities are then seen to be broken, destroyed and negated because of the rule of the evil components over those entities themselves. Now, since these entities existed on the level of the upper world (that of the Sefirot) and were also destroyed, we see that they were indeed brought into existence in the mode of creation and destruction. However, initially it was the force of destruction that took greater and greater control – which would not have allowed anything to exist at all. Afterwards the Supreme Mind calculated how these entities should exist in a state of repair, though not one of complete repair. They were to be rectified only to the extent that they are now: they are not in complete ruins – they exist – but they are damaged. The measure and calculation of how existence is to be in this state constitutes the Sefirot as they are now, after the “balance” (משקלא, *mashkela*, “weight” or “scales” – *Zohar*,*Terumah* 176b). This balance is the key to the entire repair. (See Opening 59 Part 1 and Opening 69 Part 1.)
+The Supreme Mind first calculated how the creations should be in their unrectified state, i.e. that they should contain many parts of evil. In the worlds above, these are the governmental laws of destruction, which stand ready to destroy those very entities, and these parts were included in them. Afterwards He calculated how those same realms and beings were to be in a state of destruction and negation. The evil components mixed up in them were to attack and gain power, bringing about their own destruction. On the level of the upper realms the existing entities are then seen to be broken, destroyed and negated because of the rule of the evil components over those entities themselves. Now, since these entities existed on the level of the upper world (that of the Sefirot) and were also destroyed, we see that they were indeed brought into existence in the mode of creation and destruction. However, initially it was the force of destruction that took greater and greater control – which would not have allowed anything to exist at all. Afterwards the Supreme Mind calculated how these entities should exist in a state of repair, though not one of complete repair. They were to be rectified only to the extent that they are now: they are not in complete ruins – they exist – but they are damaged. The measure and calculation of how existence is to be in this state constitutes the Sefirot as they are now, after the “balance” (משקלא, *mashkela*, “weight” or “scales” – *Zohar*, *Terumah* 176b). This balance is the key to the entire repair. (See Opening 59 Part 1 and Opening 69 Part 1.)
 
 
 ###### Kalach Pitchei Chokhmah 37:10
@@ -12845,7 +12845,7 @@ As to what remains of the kings that was not purified: this means that the damag
 חלקי המאמר הזה ב'. ח"א, **כללות ענין אבי"ע,** והוא הענין הכללי שלהם. ח"ב, **נמצא** וכו', והוא ב' בחינות הנמצאים בהם לפי ענין זה:
 
 
-The proposition consists of two parts. **Part 1: Taken as a whole, Atzilut, Beriyah, Yetzirah and Asiyah...** This explains their overall arrangement.**Part 2: Accordingly...** This explains two aspects they contain because of this.
+The proposition consists of two parts. **Part 1: Taken as a whole, Atzilut, Beriyah, Yetzirah and Asiyah...** This explains their overall arrangement. **Part 2: Accordingly...** This explains two aspects they contain because of this.
 
 
 ###### Kalach Pitchei Chokhmah 38:5
@@ -13149,7 +13149,7 @@ This is the same as we said above (Opening 27) regarding the Residue. It is a ca
 **כי הכל ענין אחד ומציאות אחת לבד של בריאה,** שלפי הענין שאמרנו, נמצא שנוכל לקרוא לכל הנמצא מעולם הנקודים ולמטה - מציאות אחת לבד, שכל המדרגות שנזכיר, אינם אלא חלקי המציאות הכללי הזה: **המשלמת גילוי יחודו,** היינו כי כל המציאות בכל חלקיו צריך כדי שיתגלה היחוד העליון בשלמות: **וכבודו של א"ס ב"ה.** כי זהו גדר כל הענין הזה - מציאות העשוי לכבודו של א"ס ב"ה, לגלות כבוד יחודו במציאות הזה:
 
 
-**...for everything is only one system and one single existence of a creation...** For in accordance with the overall purpose as we have explained it, we can call everything that exists from the world of Nekudim and below one single existence such that all the different levels that we will discuss are nothing but parts of this overall existence**...that completes the revelation of the unity...**For all existence in all its parts is necessary in order for the Supreme Unity to be revealed to perfection. **...and glory of Eyn Sof blessed be He.** For this is the definition of this entire matter: it is an existence made for the glory of Eyn Sof, blessed be He, whereby to reveal the glory of His unity.
+**...for everything is only one system and one single existence of a creation...** For in accordance with the overall purpose as we have explained it, we can call everything that exists from the world of Nekudim and below one single existence such that all the different levels that we will discuss are nothing but parts of this overall existence **...that completes the revelation of the unity...** For all existence in all its parts is necessary in order for the Supreme Unity to be revealed to perfection. **...and glory of Eyn Sof blessed be He.** For this is the definition of this entire matter: it is an existence made for the glory of Eyn Sof, blessed be He, whereby to reveal the glory of His unity.
 
 
 
@@ -13274,7 +13274,7 @@ This entire initial division within the overall material is called only a single
 **והיו נקראים ג' עולמות בי"ע,** והיינו כמ"ש כבר למעלה, כי כל מה שניתן לו שליטה בפני עצמו קונה שם בפני עצמו, ומגלה כחותיו בפני עצמם, כי מה שכשהוא נטפל לאחרים אינו נקרא בשם בפני עצמו, אלא כמו חלק קטן מן האחרים שהוא נכלל בהם:
 
 
-**...and they were called the three worlds of Beriyah, Yetzirah and Asiyah.** As already mentioned earlier (Openings 31 38), everything which is given power and control by itself acquires its own name and reveals its powers separately. However, when it is secondary to others, it is not called by a separate name but is considered as merely a small part of the others in which it is included.
+**...and they were called the three worlds of Beriyah, Yetzirah and Asiyah.** As already mentioned earlier (Openings 31 & 38), everything which is given power and control by itself acquires its own name and reveals its powers separately. However, when it is secondary to others, it is not called by a separate name but is considered as merely a small part of the others in which it is included.
 
 
 ###### Kalach Pitchei Chokhmah 40:12
@@ -13297,7 +13297,7 @@ This entire initial division within the overall material is called only a single
 **ובי"ע - מוציאי תולדות האצילות,** שזהו גדרם של בי"ע ממש - להוציא פעולות האצילות: **כל אחד מוציא תולדה בפני עצמו הראוי לו,** והיינו שלפי מהות העולמות בבחינת תיקוניהם ומציאותם - הם מוציאים מן האצילות פעולות לפועל. והדברים הולכים בהדרגה, כי כח מה שמוציאה היצירה הוא פחות משל בריאה. אך מלבד ההדרגה, יש להם ענינים כל אחד מוציא תולדה בפני עצמו, אלא שכוחם הוא הנבחן בערך ההדרגה:
 
 
-**...while Beriyah, Yetzirah and Asiyah serve to bring forth the offshoots of Atzilut.**This is the defining quality of Beriyah, Yetzirah and Asiyah – that they execute the functions of Atzilut. **Each one individually brings forth the offshoot suited to it...** i.e. they execute and actualize the functions of Atzilut, each world according to its individual nature, institutions and level of existence. And things proceed stage by stage on a scale, for the power produced by Yetzirah is less than that produced by Beriyah. But besides their different levels, each has its own individual aspects and produces offshoots in accordance with its intrinsic nature. (For example, besides the fact that Yetzirah in itself is a level lower than that of Beriyah, it has its own unique aspects, such as angels.) But their strength is considered on a relative scale.
+**...while Beriyah, Yetzirah and Asiyah serve to bring forth the offshoots of Atzilut.** This is the defining quality of Beriyah, Yetzirah and Asiyah – that they execute the functions of Atzilut. **Each one individually brings forth the offshoot suited to it...** i.e. they execute and actualize the functions of Atzilut, each world according to its individual nature, institutions and level of existence. And things proceed stage by stage on a scale, for the power produced by Yetzirah is less than that produced by Beriyah. But besides their different levels, each has its own individual aspects and produces offshoots in accordance with its intrinsic nature. (For example, besides the fact that Yetzirah in itself is a level lower than that of Beriyah, it has its own unique aspects, such as angels.) But their strength is considered on a relative scale.
 
 
 ###### Kalach Pitchei Chokhmah 40:14
@@ -13463,7 +13463,7 @@ When the vessels are purified of the evil, the Line will radiate within them and
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/41:14](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/41:14)
 
 
-**כי מפני כך היה הצמצום בתחלה** **- כדי שימצא מקום לרע שיהיה ניתקן, וסוף הכל יהיה טוב,** אפילו לפי סדר הטבעי צריך שלא יתחבר הקו אל הרשימו, כי אם אחר ההתברר מן הרע כנ"ל, כיון שהם בהדרגה. והוא כי הצמצום עצמו, שממנו נולד הרשימו, כבר אמרנו שהיה בדרך זה - שיהיה בתחלה הרע יוצא, ושאחר כך הרע ההוא עצמו יחזור לטוב. אם כן הרשימו לא נקרא שנשלם ענינו עצמו, אלא אם כן הוציא הרע, ואחר כך יעמוד לחזור לטוב. אם כן חיבור ממש - צריך שלא ימצא אלא אחר שהוציא הרע, ואחר כך יתוקן בסוד החזרה לטוב. שאחר שהשלים הרשימו, יתחיל הקו הבא אחריו.
+**כי מפני כך היה הצמצום בתחלה - כדי שימצא מקום לרע שיהיה ניתקן, וסוף הכל יהיה טוב,** אפילו לפי סדר הטבעי צריך שלא יתחבר הקו אל הרשימו, כי אם אחר ההתברר מן הרע כנ"ל, כיון שהם בהדרגה. והוא כי הצמצום עצמו, שממנו נולד הרשימו, כבר אמרנו שהיה בדרך זה - שיהיה בתחלה הרע יוצא, ושאחר כך הרע ההוא עצמו יחזור לטוב. אם כן הרשימו לא נקרא שנשלם ענינו עצמו, אלא אם כן הוציא הרע, ואחר כך יעמוד לחזור לטוב. אם כן חיבור ממש - צריך שלא ימצא אלא אחר שהוציא הרע, ואחר כך יתוקן בסוד החזרה לטוב. שאחר שהשלים הרשימו, יתחיל הקו הבא אחריו.
 
 
 **...because this was the whole reason why the Tzimtzum took place – in order to bring into existence a place for evil, so that it can be rectified and ultimately become good.** Even the natural order of things requires that the Line should not be joined with the Residue except after it has been cleansed and purified of evil, because they are levels resulting from the first Tzimtzum. As discussed earlier, it was the Tzimtzum – out of which the Residue developed – that instituted this pattern whereby evil emerged at the outset and would afterwards have to revert to good. The Residue can therefore only be said to have fulfilled its purpose if it produces evil, which then stands waiting to revert to good. If so, a genuine connection between the Line and the Residue can only exist after it has brought forth evil, which can afterwards be rectified through the mystery of the return to good. For after the Residue is complete, the Line that comes after it begins to hold sway.
@@ -13775,7 +13775,7 @@ The proposition contains two parts. **Part 1: Evil was rooted only in...** This 
 **שיניחו כתחלה מקום לרע,** והוא כל עניניהם בשבירה: **לפי מה שהיה מוכן בהם,** דהיינו כל מה שנעשה בשבירה - הכל הוא גילוי ענינם, מה שהיה כבר כלול באלה הלבושים לענין הוצאות הרע: **וסוף סוף יחזרו לתקן כל הקלקולים,** הוא כל מה שהולך לדרך התיקון, דהיינו כניסת האור בכלים, שגם זה הוא מה ששייך לכלים עצמם כנ"ל:
 
 
-**...in such a way that they would first provide a place for evil...** This was the whole purpose of their being broken. **...in accordance with what was prepared in them...** In other words, everything that happened when the vessels broke came to reveal what those garments contained in order to fulfill their function of producing evil.**...and then eventually come back to repair all the damage.** This refers to everything that is directed towards the repair, i.e. the entry of the light into the vessels, for this too relates to the vessels themselves.
+**...in such a way that they would first provide a place for evil...** This was the whole purpose of their being broken. **...in accordance with what was prepared in them...** In other words, everything that happened when the vessels broke came to reveal what those garments contained in order to fulfill their function of producing evil. **...and then eventually come back to repair all the damage.** This refers to everything that is directed towards the repair, i.e. the entry of the light into the vessels, for this too relates to the vessels themselves.
 
 
 
@@ -13822,7 +13822,7 @@ The proposition contains two parts. **Part 1: Evil was rooted only in...** This 
 חלקי המאמר הזה ב'. ח"א, **האורות אינם מוציאים,** ומבאר מתי אור אחד נקרא סיבה לעניך אחד. ח"ב, **ולפי זה הדין,** ומבאר הענין הזה בנידון דידן:
 
 
-The proposition consists of two parts. **Part 1: The lights do not produce...** This explains when a given light can rightly be called the cause of a given phenomenon. **Part 2: Accordingly, the Judgment...**This explains how this applies in the subject under consideration.
+The proposition consists of two parts. **Part 1: The lights do not produce...** This explains when a given light can rightly be called the cause of a given phenomenon. **Part 2: Accordingly, the Judgment...** This explains how this applies in the subject under consideration.
 
 
 ###### Kalach Pitchei Chokhmah 44:5
@@ -13865,7 +13865,7 @@ The fundamental idea is that even though the purpose of the lights as a whole wa
 
 
 חלק ב:
-**ולפי זה. הדין שנתגלה ברשימו,** **לא הגיע למדרגה שיוכל לקרא סיבה כלל אל הס"א,** והיינו תירוץ - שאין אומרים שורש לס"א אלא בנקודים, אף על פי שכבר הדין נתגלה למעלה, כי הדין למעלה לא היה בערך עם הס"א כלל ועיקר:
+**ולפי זה. הדין שנתגלה ברשימו, לא הגיע למדרגה שיוכל לקרא סיבה כלל אל הס"א,** והיינו תירוץ - שאין אומרים שורש לס"א אלא בנקודים, אף על פי שכבר הדין נתגלה למעלה, כי הדין למעלה לא היה בערך עם הס"א כלל ועיקר:
 
 
 **Part 2: Accordingly, the Judgment that was revealed in the Residue did not reach a level where it could in any way be called the cause of the Other Side...** This is the reason why there is no mention of a root of the Other Side except in the case of Nekudim, even though Judgment (דין, *din*) had already been revealed above. However the Judgment above was not on a level that bears any relation to that of the Other Side in any way at all.
@@ -13901,7 +13901,7 @@ The fundamental idea is that even though the purpose of the lights as a whole wa
 **כי רק כאן היה המונח הכללי של כל אבי"ע האלה, המגיעים עד הגשמיות, ועד סוף כל הנמצא,** כללות שני השרשים שזכרתי למעלה שם יש כל הנפרדים, ובהם אפילו הגשמיות, וכן הס"א, והיינו - עד סוף כל הנמצא.
 
 
-**For here alone is the general foundation consisting of all these worlds of Atzilut, Beriyah, Yetzirah and Asiyah, which extend to the level of material physicality and to the end of all existence.** The two overall roots that I mentioned above, the lights of the Sefirot and *Tzur Tak* (see Openings 39 43), comprise all the separate realms and beings and even material physicality and the Other Side **…to the end of all existence.**
+**For here alone is the general foundation consisting of all these worlds of Atzilut, Beriyah, Yetzirah and Asiyah, which extend to the level of material physicality and to the end of all existence.** The two overall roots that I mentioned above, the lights of the Sefirot and *Tzur Tak* (see Openings 39 & 43), comprise all the separate realms and beings and even material physicality and the Other Side **…to the end of all existence.**
 
 
 ###### Kalach Pitchei Chokhmah 44:12
@@ -14035,7 +14035,7 @@ The proposition consists of two parts: **Part 1: Only in the lowest parts...** T
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/45:10](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/45:10)
 
 
-**ולכן עד שלא הגיעו להם - לא היתה השבירה.** **ובהגיעם שם - היתה:** **ואז חזרו לאחור, ויצאו אפילו מן החלקים העליונים,** והיינו כי אז גזרה המחשבה - שכיון שאי אפשר לידבק האור עם הכלי מחמת ענין זה שיש בכלי, אין טוב אלא להניח לכלי לעשות את שלו. ואחר כך יבוא האור ויכנס בו, ויתחבר חיבור שלם:
+**ולכן עד שלא הגיעו להם - לא היתה השבירה. ובהגיעם שם - היתה: ואז חזרו לאחור, ויצאו אפילו מן החלקים העליונים,** והיינו כי אז גזרה המחשבה - שכיון שאי אפשר לידבק האור עם הכלי מחמת ענין זה שיש בכלי, אין טוב אלא להניח לכלי לעשות את שלו. ואחר כך יבוא האור ויכנס בו, ויתחבר חיבור שלם:
 
 
 **Accordingly, as long as the lights did not reach them, there was no breakage. It was when they reached there that breakage took place. They then turned around and departed from even the highest parts.** For then the Mind decreed that since it was impossible for the light to be joined with the vessel because of this aspect contained in the vessel, it would be best to allow the vessel to do all in its power, and then afterwards the light would enter into it and be joined with it in a perfect bond.
@@ -14572,7 +14572,7 @@ The answer is that it is true that the maintenance of evil does indeed involve g
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/47:30](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/47:30)
 
 
-**וכן כל מדרגה למדרגה שתחתיה,** **עד שנתבררו כל המדרגות של אבי"ע:** **כמו שהם עתה,** אחר שנעשו מבי"ע - אבי"ע, וכדלקמן:
+**וכן כל מדרגה למדרגה שתחתיה, עד שנתבררו כל המדרגות של אבי"ע: כמו שהם עתה,** אחר שנעשו מבי"ע - אבי"ע, וכדלקמן:
 
 
 **The same happened on each successive level in relation to the level below it, until all the levels of Atzilut, Beriyah, Yetzirah and Asiyah were cleansed, as they are now...** i.e. after Beriyah-Yetzirah-Asiyah turned into Atzilut-Beriyah-Yetzirah-Asiyah, as will be discussed below.
@@ -14583,7 +14583,7 @@ The answer is that it is true that the maintenance of evil does indeed involve g
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/47:31](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/47:31)
 
 
-**והניחו ענין הוצאת הרע אל המדרגה התחתונה שבכל המדרגות - במלכות דעשייה.** **ואז הוכנו כולם לקבל את האור, חוץ מזאת האחרונה,** שבכולם יש האור הפנימי, ובזאת אינו. והוא מה שכתב הרכ זללה"ה - שנקראת עשוק, שצריך להצילה מיד עושקה. **באשר שאין לאור להתפשט אלא בכלי שנוקה מן הרע,** זהו הטעם מה שביארנו למעלה לכל ענין הבירור הזה:
+**והניחו ענין הוצאת הרע אל המדרגה התחתונה שבכל המדרגות - במלכות דעשייה. ואז הוכנו כולם לקבל את האור, חוץ מזאת האחרונה,** שבכולם יש האור הפנימי, ובזאת אינו. והוא מה שכתב הרכ זללה"ה - שנקראת עשוק, שצריך להצילה מיד עושקה. **באשר שאין לאור להתפשט אלא בכלי שנוקה מן הרע,** זהו הטעם מה שביארנו למעלה לכל ענין הבירור הזה:
 
 
 **...and they then left the task of producing evil to the lowest of all levels, that of Malchut of Asiyah. They were then all ready to receive the light except for this last level...** For the inner light is found in all the others, but not in this one. This was the intention of the ARI in writing that Malchut is called “robbed” or “despoiled” and must be rescued from the hands of the oppressor. (This means that the rejected waste of all the other levels remains in the Sefirah of Malchut, which has to maintain the Other Side, and in this sense the latter “oppresses” Malchut.) **...because the light can only spread in a vessel that is cleansed of evil.** This is the underlying reason for this entire process of cleansing, as explained above.
@@ -14767,7 +14767,7 @@ The proposition consists of two parts. **Part 1: The repair of this last level..
 **חק אחד של תיקון שלם,** זהו טעם מה שחוזר הכל אל זה הענין. אלא שזהו באמת עיקר המציאות שהמציאה המחשבה העליונה, וזהו מה שצריך שיצא לפועל, והיינו החק של התיקון השלם: **בענין גילוי יחודו של מקום ב"ה,** דהיינו כי זה תכלית המחשבה מתחלה - לגלות יחודו העליון, שהוא השלמות השלם, כדי שבו יתענגו הנמצאים, כמפורש למעלה:
 
 
-**...a single law of perfect repair...** This is the reason why everything comes back to this goal, but this is in truth the essence of the existence which the Supreme Mind brought forth, and this is what needs to come forth to operate in actuality, namely the law of the complete repair**...revealing the unity of God, blessed be He.** For this was the ultimate goal of the plan from the outset – to reveal His supreme unity, which is complete perfection, in order that all that exists might delight in Him, as explained above.
+**...a single law of perfect repair...** This is the reason why everything comes back to this goal, but this is in truth the essence of the existence which the Supreme Mind brought forth, and this is what needs to come forth to operate in actuality, namely the law of the complete repair **...revealing the unity of God, blessed be He.** For this was the ultimate goal of the plan from the outset – to reveal His supreme unity, which is complete perfection, in order that all that exists might delight in Him, as explained above.
 
 
 ###### Kalach Pitchei Chokhmah 48:12
@@ -15012,7 +15012,7 @@ We thus see that evil itself reverts to good, for it is evil that brings about t
 
 
 חלק ב:
-**וכדי לעשות בפועל זה הדבר,** **הוצרך שאלה הלבושים יתנו מקום לו להמצא,** זהו מ"ש למעלה, שרצה הרצון העליון שיהיה נבחן הדבר בהבחנה פרטית - החסרונות לבד והתיקון לבד:
+**וכדי לעשות בפועל זה הדבר, הוצרך שאלה הלבושים יתנו מקום לו להמצא,** זהו מ"ש למעלה, שרצה הרצון העליון שיהיה נבחן הדבר בהבחנה פרטית - החסרונות לבד והתיקון לבד:
 
 
 **Part 2: In order to accomplish this in actuality, it was necessary for these garments to provide a place for it to come into being.** As explained above, the Supreme Will wanted the individual details of the process to be distinct – the deficiencies by themselves and the repair by itself.
@@ -15133,7 +15133,7 @@ As mentioned above, the root of the existence of evil in the sense of actual evi
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/49:29](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/49:29)
 
 
-**ואין צורך לו לימצא בפועל,** רע כמו שהוא רע ממש - לא נראה בלבושים שיכול להיות, אדרבא, אינו נמצא מפני היחוד כנ"ל: **כי די שהיה כבר,** **וניתקן,** בתחלה היה צריך לצאת, כי לא ידענו עדיין מה הוא, עד שנבחין ממנו השלמות. עכשיו שהיה כבר, וניתקן - די שיראה כך שהוא אותו הרע שהיה כבר, ושהיה יכול להיות, והיחוד הוא המתקן ואינו מניח רע:
+**ואין צורך לו לימצא בפועל,** רע כמו שהוא רע ממש - לא נראה בלבושים שיכול להיות, אדרבא, אינו נמצא מפני היחוד כנ"ל: **כי די שהיה כבר, וניתקן,** בתחלה היה צריך לצאת, כי לא ידענו עדיין מה הוא, עד שנבחין ממנו השלמות. עכשיו שהיה כבר, וניתקן - די שיראה כך שהוא אותו הרע שהיה כבר, ושהיה יכול להיות, והיחוד הוא המתקן ואינו מניח רע:
 
 
 **...and there is no longer any need for it to exist in actuality...** Evil as such – actual evil – is not seen in the garments as something capable of action. On the contrary, it does not exist because of the unity. **...for it is sufficient that it once existed and has now been rectified.** Initially it had to come out, because we did not yet know what it was and thus did not understand the true power of perfection. But now that it has already existed and has been rectified, it is sufficient that it should be seen to be the same evil that once existed and could still exist were it not for the unity. This shows that it is the unity that brings about the repair and does not permit evil.
@@ -15347,10 +15347,10 @@ The proposition consists of two parts. **Part 1: Nothing is in vain.** This expl
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/50:6](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/50:6)
 
 
-**ועל כן מה שנכנס האור בתחלה,** **ואחר כך חזר ויצא,** אפילו שלא היינו יודעים מה היא התולדה היוצאת מדבר אחד, בכח ההקדמה הזאת שאין בה ספק, ודאי נדע שהדבר ההוא יש לו תולדה, אלא שלא השגנוהו. ואדרבא, נקבע מזה ידיעה שגם זה צריך להעמיד הנושא - שהדבר ההוא נפעל בעדו בתכונה הצריך לנושא ההוא.
+**ועל כן מה שנכנס האור בתחלה, ואחר כך חזר ויצא,** אפילו שלא היינו יודעים מה היא התולדה היוצאת מדבר אחד, בכח ההקדמה הזאת שאין בה ספק, ודאי נדע שהדבר ההוא יש לו תולדה, אלא שלא השגנוהו. ואדרבא, נקבע מזה ידיעה שגם זה צריך להעמיד הנושא - שהדבר ההוא נפעל בעדו בתכונה הצריך לנושא ההוא.
 
 
-**Therefore the initial entry of the light and its subsequent turnabout and departure...**Even when we do not know what results from a given phenomenon, on the strength of the above unshakeable premise we certainly know that it has some consequence, except that we have not understood it. Moreover, on the basis of that premise we can legitimately infer that the phenomenon in question is also necessary in order to produce a result of precisely the required nature.
+**Therefore the initial entry of the light and its subsequent turnabout and departure...** Even when we do not know what results from a given phenomenon, on the strength of the above unshakeable premise we certainly know that it has some consequence, except that we have not understood it. Moreover, on the basis of that premise we can legitimately infer that the phenomenon in question is also necessary in order to produce a result of precisely the required nature.
 
 
 ###### Kalach Pitchei Chokhmah 50:7
@@ -15383,7 +15383,7 @@ To apply this to the subject under discussion: Since we see that the lights ente
 **גם לזה יש פעולה,** שודאי הכנס האור בכלים פועל איזה דבר בכלים ההם: **ותולדה עיקרית,** כל הפעולות הנעשות למעלה יש להם תולדה בהנהגה:
 
 
-**…also has an essential function...**For certainly the entry of the light into the vessels produces some effect in those vessels.**...and consequence.** Everything that was done above has a conseqence in the governmental order of the worlds.
+**…also has an essential function...** For certainly the entry of the light into the vessels produces some effect in those vessels. **...and consequence.** Everything that was done above has a conseqence in the governmental order of the worlds.
 
 
 ###### Kalach Pitchei Chokhmah 50:10
@@ -15628,7 +15628,7 @@ This is the reason for the institution of the seven lower and three upper Sefiro
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/51:18](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/51:18)
 
 
-**כי אם היה נתקן,** **היו כל הז' תחתונות מתוקנים גם כן,** בחינה זו שאנו מדברים עליה היא בחינת מציאות מה שהג"ר מתקנים את הז"ת, וזהו מה שאנו אומרים שהיה חסר. וזה פשוט, אם זה היה, ר"ל שהם היו מתקנים את הז"ת, אם כן היו הז"ת מתוקנים, והרי ז"ת צריך שלא יהיו מתוקנים בספירות האלה. אם כן מוכרח שתיקון ז"ת תלוי בג"ר, דהיינו שבין עניניהם יש ענין מציאות זה שהם המתקנים אותם. בחינה זאת של תיקון הז"ת תהיה חסרה מן הג"ר:
+**כי אם היה נתקן, היו כל הז' תחתונות מתוקנים גם כן,** בחינה זו שאנו מדברים עליה היא בחינת מציאות מה שהג"ר מתקנים את הז"ת, וזהו מה שאנו אומרים שהיה חסר. וזה פשוט, אם זה היה, ר"ל שהם היו מתקנים את הז"ת, אם כן היו הז"ת מתוקנים, והרי ז"ת צריך שלא יהיו מתוקנים בספירות האלה. אם כן מוכרח שתיקון ז"ת תלוי בג"ר, דהיינו שבין עניניהם יש ענין מציאות זה שהם המתקנים אותם. בחינה זאת של תיקון הז"ת תהיה חסרה מן הג"ר:
 
 
 **...for if it had been repaired, all of the seven lower Sefirot would also have been rectified.** We are discussing the aspect whereby the three upper Sefirot rectify the lower seven. This is what we say was lacking in them. Obviously, if it had been present – i.e. if they had been able to repair the lower seven – the latter would have been repaired, whereas it was necessary that the seven lower Sefirot should not be repaired by the first three (since the breaking of the vessels was a necessity). If so, it must be that the repair of the seven lower Sefirot depends on the first three – i.e. among their various aspects is the aspect whereby they repair them, and it is this aspect of being able to rectify the seven lower Sefirot that was lacking from the first three.
@@ -15756,7 +15756,7 @@ The proposition consists of two parts. **Part 1: The root of Zeir Anpin’s esse
 והנה שורש הדינים הוא למעלה, אבל אינו ניכר ונודע, כי החסד שולט שם. אלא כשמגיע ליסוד אי' - שם הגיע כבר למדרגה שהוא מתגלה, ועושה שם הה"ג, בסוד, דינין מתערין מינה. והוא בדיוק - מתערין מינה, שאינה עצמה דין, אלא שממנה נמשך מדת הדין. ונמצא שה"ג שביסוד אי' כבר הם דין מגולה, ומשם נעשה שורש הז"א, שהוא הנהגת המשפט, כדלקמן, שעיקרו הראשון דין, והמיתוק מתגבר עליו כנ"ל, בזמן שמתגבר. וה"ס מה שאמרו, "הכל היה מן העפר - ואפילו גלגל חמה," והיינו הגבורות, שכבר הגיעו למדרגה זאת להיות גבורות ממש. ומשם נבנה ז"א, שעיקרו גבורות ודין, ואחר כך המיתוק מתגבר עליו:
 
 
-Now the root of the stern judgments lies above, but it is not clearly discernible there because Kindness holds sway above. However, when it reaches Yesod of Imma, it comes to a level where it can be revealed, producing there the five “mighty powers” (גבורות, *gevurot*) according to the mystery whereby “stern judgments are stirred up through her (i.e. Imma)” (*Zohar*,*Vayikra* 65a). The wording is precise: the stern judgments “are stirred up through her”. For Imma is not intrinsically an aspect of Judgment, yet the attribute of Judgment *derives* from Imma.
+Now the root of the stern judgments lies above, but it is not clearly discernible there because Kindness holds sway above. However, when it reaches Yesod of Imma, it comes to a level where it can be revealed, producing there the five “mighty powers” (גבורות, *gevurot*) according to the mystery whereby “stern judgments are stirred up through her (i.e. Imma)” (*Zohar*, *Vayikra* 65a). The wording is precise: the stern judgments “are stirred up through her”. For Imma is not intrinsically an aspect of Judgment, yet the attribute of Judgment *derives* from Imma.
  Thus the five mighty powers in Yesod of Imma already enter the category of revealed Judgment, and from there stems the root of Zeir Anpin, which constitutes the governmental order of Justice (משפט, *mishpat*), as will be discussed below. Its essence is first and foremost strict Judgment, but at certain times the power of mitigation gains strength and holds sway over it. This is the underlying secret of the saying of the sages that, “Everything came from the earth (עפר, *aphar*), including even the sphere of the sun” (*Zohar*, *Tzav* 34b; *Midrash Rabbah Bereishit* 12:11). The “sun” is an allusion to Zeir Anpin, while the “earth” refers to the five mighty powers, which had already reached this level (in Yesod of Imma) of being actual powers of severity. Out of this was built Zeir Anpin, whose essence is mighty powers and stern Judgment, over which the power of mitigation holds sway only afterwards.
 
 
@@ -15908,7 +15908,7 @@ Consider this mystery as we see it here below. When all the souls are able to at
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/52:21](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/52:21)
 
 
-**שלא ישפיעו האורות כל אחד בפני עצמו,** **אלא ילכו כולם רק אל מקום אחד,** זה כבר הוכן בחק - שכל ההשפעות באות על ידי המלכות, ועל כן בהתעוררה היא - ממילא מתעורר החיבור. והנה מלכות - סודה כנסת ישראל, שהכל הולך רק אל מקום אחד זה, והיא מעוררת האהבה ממש של המחשבה העליונה בכל ענינה, שכבר אין להם פנייה אלא אליה. ועל כן בהיותה מוכנת לקבל - מיד כל האורות, מחמת האהבה שבין קב"ה לכנ"י, תמיד מתעוררים כנגדה, וממילא נעשה ביניהם חיבור והתלהטות. הא למה זה דומה? לאדם שאוהב את בנו אהבה רבה, או את אשתו, שכל מחשבותיו להיטיב אליהם, כשמזדמנים לקראתו - מתלהטת נשמתו בכל כחותיה לפנות רק אל הילד ההוא או לאשתו.
+**שלא ישפיעו האורות כל אחד בפני עצמו, אלא ילכו כולם רק אל מקום אחד,** זה כבר הוכן בחק - שכל ההשפעות באות על ידי המלכות, ועל כן בהתעוררה היא - ממילא מתעורר החיבור. והנה מלכות - סודה כנסת ישראל, שהכל הולך רק אל מקום אחד זה, והיא מעוררת האהבה ממש של המחשבה העליונה בכל ענינה, שכבר אין להם פנייה אלא אליה. ועל כן בהיותה מוכנת לקבל - מיד כל האורות, מחמת האהבה שבין קב"ה לכנ"י, תמיד מתעוררים כנגדה, וממילא נעשה ביניהם חיבור והתלהטות. הא למה זה דומה? לאדם שאוהב את בנו אהבה רבה, או את אשתו, שכל מחשבותיו להיטיב אליהם, כשמזדמנים לקראתו - מתלהטת נשמתו בכל כחותיה לפנות רק אל הילד ההוא או לאשתו.
 
 
 **...so that instead of each light shining separately by itself, they are all directed to one single place.** It has already been instituted as a law that all the influences come through Malchut. Accordingly, when Malchut is aroused, this connection is aroused as a matter of course. Now the mystery of Malchut is that of the Assembly of Israel (כנסת ישראל, *Knesset Yisrael*), i.e. everything goes only to this one place, and she arouses the actual love of the Supreme Mind in every aspect, for the higher powers are directed to her alone. Accordingly, as soon as she is ready to receive, all the lights – because of the love between the Holy One, blessed be He, and the Assembly of Israel – become aroused and directed continually towards her, which automatically creates a bond of connection and mutual excitement between them. It is like a man who has tremendous love for his son or his wife, and all his thoughts are only to benefit them. When they approach him, his soul takes fire with all its powers and he gives his son or wife his exclusive attention.
@@ -16192,7 +16192,7 @@ This proposition is made up of two parts: **Part 1: All that was damaged...** Th
 **כל מה שנחסר באותו הזמן.** הוא הפרטות של התיקונים שהיה להם לימצא, שבקלקולי השבירה חסרו, והם רבים: **הרי התחיל מילואו בזמן התיקון. וסוף מילוי הכל - הוא התיקון השלם שיהיה לעתיד לבוא,** והוא מה שכתוב כבר למעלה, שהמחשבה העליונה הרי נתנה תיקון לדברים מצד עצמה מה שנתנה, ואחר כך הניחה הסוף לעשותו מעט על ידי בני אדם:
 
 
-**...because everything that was lacking during that time...** All the individual repairs that had to be brought about were lacking owing to the damage caused by the breaking of the vessels, and they include many particulars.**...started to be replenished during the time of the repair.** As explained earlier, the Supreme Mind brought about a certain degree of repair through the power of God, and afterwards left the rest to be done little by little by man. **And everything will eventually be fully complete in the perfect repair that will come about in time to come.**
+**...because everything that was lacking during that time...** All the individual repairs that had to be brought about were lacking owing to the damage caused by the breaking of the vessels, and they include many particulars. **...started to be replenished during the time of the repair.** As explained earlier, the Supreme Mind brought about a certain degree of repair through the power of God, and afterwards left the rest to be done little by little by man. **And everything will eventually be fully complete in the perfect repair that will come about in time to come.**
 
 
 
@@ -16440,7 +16440,7 @@ In the case of the expansion of AV itself, 72 is the simple sum of the numerical
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/55:10](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/55:10)
 
 
-**שלכל אחד יש דרך בפני עצמו,** **אך כולם מגיעים לזה,** הוא מ"ש שלהגיע לזה - צריך לחשוב בכל אחד חשבונות אחרים:
+**שלכל אחד יש דרך בפני עצמו, אך כולם מגיעים לזה,** הוא מ"ש שלהגיע לזה - צריך לחשוב בכל אחד חשבונות אחרים:
 
 
 **For while each one has its own individual pathway, they all arrive at this.** As we have just said, in order to reach this total, different calculations are necessary in each case.
@@ -16451,7 +16451,7 @@ In the case of the expansion of AV itself, 72 is the simple sum of the numerical
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/55:11](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/55:11)
 
 
-**זה מראה שהוא עיקר אחד שצריכים כולם להגיע אליו,** **כל אחד לפי דרכו,** פירוש - בכלל חוץ מן נידן דידן, צריך שיהיה מציאות זה בשמות אלו, ועוד אפילו בנידן דידן, ועם כל הטעמים שנאמר בכל שם ושם בפני עצמו, כמפורש בדברי הרח"ו זללה"ה. וכי אפשר דאתרמי מלתא דוקא בכי האי גונא שיהיה ע"ב בכל אחד, ולא יהיה טעם לזה, שכולם סוף סוף מגיעים לזה הענין. ודאי הלא דבר הוא, שרואים שזה צריך שיהיה. ואדרבא, נמצאו כל כך טעמים עד שיצא זה - צריך שיהיה איזה סיבה פנימית לזה הדבר:
+**זה מראה שהוא עיקר אחד שצריכים כולם להגיע אליו, כל אחד לפי דרכו,** פירוש - בכלל חוץ מן נידן דידן, צריך שיהיה מציאות זה בשמות אלו, ועוד אפילו בנידן דידן, ועם כל הטעמים שנאמר בכל שם ושם בפני עצמו, כמפורש בדברי הרח"ו זללה"ה. וכי אפשר דאתרמי מלתא דוקא בכי האי גונא שיהיה ע"ב בכל אחד, ולא יהיה טעם לזה, שכולם סוף סוף מגיעים לזה הענין. ודאי הלא דבר הוא, שרואים שזה צריך שיהיה. ואדרבא, נמצאו כל כך טעמים עד שיצא זה - צריך שיהיה איזה סיבה פנימית לזה הדבר:
 
 
 **This shows that it is one essential root which all of them must reach, each one in its own way.** This means that it was necessary overall (and not only in connection with our present subject of the fall of the 288 sparks) that these names should exhibit this phenomenon. At the same time, it has a particular significance in the present connection, notwithstanding all the other reasons for the numerical values of each of the different expansions, as explained in the writings of Rabbi Chaim Vital. For how could it be pure chance and for no reason that each of the different expansions has a way of reaching the total of 72? This must certainly have significance, for we see that it has to be this way. On the contrary, we find so many reasons for it to work out this way that there must necessarily be some underlying internal cause.
@@ -16807,7 +16807,7 @@ The sum of the matter is that it is through these names of AV that Arich Anpin l
 **להחזיק ולקיים הכלים היורדים,** ונמשך זה אחר הענין שפירשנו למעלה, שהיחוד אף על פי שמתעלם - אבל מציאותו מוכרח, ולכן אפילו בשעת החרבן לא נעשה חרבן גמור, אלא נתקיים בסוד היחוד, בדרך שאין היחוד מעכב השליטה הגדולה של ס"א, אלא שאין מניח לה שליטה גמורה: **שלא יעשה החרבן גמור, אלא בדרך שיחזור ליתקן, [חרבן]** פירוש - ביטול גמור, אלא שיוכל אחר כך לחזור וליתקן:
 
 
-**...to hold and sustain the vessels as they were descending...** This is a consequence that flows from what was explained earlier (Opening 30) that even though the unity becomes concealed, it necessarily continues to exist. Accordingly, even at the very moment of destruction, the destruction was not total but took place through the mystery of unity, whereby the unity does not prevent the Other Side from exercising great power yet still does not allow it complete control. **...so that the destruction would not be complete...** i.e. total negation.**...but only such that it could be repaired again.** So that afterwards it would be able to be repaired again.
+**...to hold and sustain the vessels as they were descending...** This is a consequence that flows from what was explained earlier (Opening 30) that even though the unity becomes concealed, it necessarily continues to exist. Accordingly, even at the very moment of destruction, the destruction was not total but took place through the mystery of unity, whereby the unity does not prevent the Other Side from exercising great power yet still does not allow it complete control. **...so that the destruction would not be complete...** i.e. total negation. **...but only such that it could be repaired again.** So that afterwards it would be able to be repaired again.
 
 
 ###### Kalach Pitchei Chokhmah 57:12
@@ -16819,7 +16819,7 @@ The sum of the matter is that it is through these names of AV that Arich Anpin l
 **וכן הושרשו עניני העולם הזה,** שהרי כל מה שנעשה בספירות - אינו אלא שורש למה שצריך בתחתונים: **שיעמוד כך כח אחד, שלא לעזוב העולם ליחרב ח"ו,** שלא יהיה שום נפילה שלא ישאר איזה חלק של אור מקיים, אם מיתה - יש הבלא דגרמי, אם גלות - לא זזה שכינה להאיר באיזה אור של ישראל: **אלא בכח זה הנשאר - יתוקן מה שנתקלקל,** זה הנשאר, אף על פי שהוא קטן, הוא מקיים בדרך שאחר כך יהיה התיקון:
 
 
-**Part 3: The affairs of this world were thus rooted...** For everything that comes about in the Sefirot is nothing but a root for what is required in the lower creations.**...in such a way that one power should endure so as not to allow the world to be destroyed, God forbid.** Nothing was to fall so far that no part of the light would be left to sustain it. If death is a fall, the vapor of the bones remains. If there is exile, the Shechinah never stops shining light over Israel.**Rather, through this remaining power, what was damaged will be repaired.** Even though what remains may be small, this is what maintains things in such a way that the repair will follow afterwards.
+**Part 3: The affairs of this world were thus rooted...** For everything that comes about in the Sefirot is nothing but a root for what is required in the lower creations. **...in such a way that one power should endure so as not to allow the world to be destroyed, God forbid.** Nothing was to fall so far that no part of the light would be left to sustain it. If death is a fall, the vapor of the bones remains. If there is exile, the Shechinah never stops shining light over Israel. **Rather, through this remaining power, what was damaged will be repaired.** Even though what remains may be small, this is what maintains things in such a way that the repair will follow afterwards.
 
 
 
@@ -16855,7 +16855,7 @@ The sum of the matter is that it is through these names of AV that Arich Anpin l
 זה תירוץ לסתירה אחת שנראית לכאורה בענין זה של המ"ק, שאנו אומרים [שהיו] מצד מלכות, ועכ"ז [נ"א, ועל כן] היו כך בלתי תיקון. ובמקום אחר אנו אומרים - אדרבא ששליטת המלכות גורמת התיקון:
 
 
-*This is the answer to an apparent contradiction in the teachings relating to the Primordial Kings. On the one hand we are taught that they were from the side of Malchut and were therefore lacking repair (*Etz Chayim*,*Shaar Shevirat HaKelim*ch. 8, 47a). Elsewhere, however, we find that, on the contrary, it is the rule of Malchut that brings the repair (*Etz Chayim*,*Derushey HaNekudot*ch. 3, 37b).*
+*This is the answer to an apparent contradiction in the teachings relating to the Primordial Kings. On the one hand we are taught that they were from the side of Malchut and were therefore lacking repair (*Etz Chayim*,* Shaar Shevirat HaKelim *ch. 8, 47a). Elsewhere, however, we find that, on the contrary, it is the rule of Malchut that brings the repair (*Etz Chayim*,* Derushey HaNekudot *ch. 3, 37b).*
 
 
 ###### Kalach Pitchei Chokhmah 58:4
@@ -16944,7 +16944,7 @@ Such is the nature of Judgment (Din) and all that comes from it. If it is mitiga
 וזהו תירוץ הקושיא, כשאומרים ששליטת המלכות גורמת תיקון - הוא שליטת המלכות עם אור הזכר. אך כשאומרים להיות המ"ק מהב"ן - היו חסרים, הוא להיותם, ממלכות בלא אור הזכר:
 
 
-This enables us to resolve the apparent contradiction mentioned above. When we say that it is the rule of Malchut that causes the repair, this is the rule of Malchut*with* the light of the male. However, when we say that the Primordial Kings were deficient because they derive from the name of BaN, this is because they are from Malchut *without* the light of the male.
+This enables us to resolve the apparent contradiction mentioned above. When we say that it is the rule of Malchut that causes the repair, this is the rule of Malchut *with* the light of the male. However, when we say that the Primordial Kings were deficient because they derive from the name of BaN, this is because they are from Malchut *without* the light of the male.
 
 
 ###### Kalach Pitchei Chokhmah 58:12
@@ -17219,7 +17219,7 @@ The sum of the matter is that the entire order of the Sefirot was instituted on 
 זהו תירוץ קושיא אחת הנראית לכאורה בענין המ"ק ותיקונם, שפעם אחת אומרים שהמ"ק מן העינים, ומ"ה מן המצח, ופעם אחת אומרים שהמ"ק בסוד מלכות דא"ק, ומ"ה היא טיפת מ"ד של היסוד שלו:
 
 
-*This answers an apparent difficulty regarding the Primordial Kings and their repair. For in one place the Primordial Kings (=BaN) are said to have come from the Eyes and MaH from the Forehead (*Etz Chayim*,* Shaar Derushey Nekudot *ch.1). Elsewhere, however, the Primordial Kings are said to be bound up with the mystery of Malchut of Adam Kadmon while MaH is the drop of male waters of Adam Kadmon’s Yesod (*Etz Chayim*,*Seder Atzilut*ch. 2; see Opening 96 below).*
+*This answers an apparent difficulty regarding the Primordial Kings and their repair. For in one place the Primordial Kings (=BaN) are said to have come from the Eyes and MaH from the Forehead (*Etz Chayim*,* Shaar Derushey Nekudot *ch.1). Elsewhere, however, the Primordial Kings are said to be bound up with the mystery of Malchut of Adam Kadmon while MaH is the drop of male waters of Adam Kadmon’s Yesod (*Etz Chayim*,* Seder Atzilut *ch. 2; see Opening 96 below).*
 
 
 ###### Kalach Pitchei Chokhmah 60:4
@@ -17239,7 +17239,7 @@ This proposition consists of two parts. **Part 1: After the emergence...** This 
 
 
 חלק א:
-**אחר שיצאו האורות של העינים דא"ק,** **שהם ב"ן,** **נקשרו תחת הנהגת מלכותו של א"ק,** והיינו כי האורות - זו היא מדתם, מלבד מקוריהם, יש המקורות שהם נקשרים בם, ולוקחים שליטתם והנהגתם משם. ועל פי זה, אלה המאורות יצאו מן העינים, ואחר כך נקשרו במלכות א"ק, והיו מקבלים ההנהגה משם:
+**אחר שיצאו האורות של העינים דא"ק, שהם ב"ן, נקשרו תחת הנהגת מלכותו של א"ק,** והיינו כי האורות - זו היא מדתם, מלבד מקוריהם, יש המקורות שהם נקשרים בם, ולוקחים שליטתם והנהגתם משם. ועל פי זה, אלה המאורות יצאו מן העינים, ואחר כך נקשרו במלכות א"ק, והיו מקבלים ההנהגה משם:
 
 
 **Part 1: After the emergence of the lights of the Eyes of Adam Kadmon – these being BaN – they were bound under the rule of Malchut of Adam Kadmon.** For the nature of the lights is such that, besides the original sources from which they emerged, we must also take into account the sources to which they are bound and from which they take their power and rule in the governmental order. In accordance with this principle, these lights emerged from the Eyes and were afterwards bound to Malchut of Adam Kadmon and received their governmental power from there.
@@ -17334,7 +17334,7 @@ This proposition consists of two parts. **Part 1: After the emergence...** This 
 חלקי המאמר הזה ג':
 
 
-The proposition consists of three parts. **Part 1: MaH went through the process of joining...** **Part 2: However, there remained...** **Part 3: This is steadily repaired...**
+The proposition consists of three parts. **Part 1: MaH went through the process of joining... Part 2: However, there remained... Part 3: This is steadily repaired...**
 
 
 ###### Kalach Pitchei Chokhmah 61:5
@@ -17558,7 +17558,7 @@ This proposition has two parts: **Part 1: In the Sefirot of BaN...** This explai
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/62:8](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/62:8)
 
 
-**בספירות מ"ה - כל דברי התיקון:** **לתקן קלקולים אלה,** שהם בהקבלה - תיקוני מ"ה הם לתקן קלקול ב"ן. ועל פי הסדר הזה נעשה ההתחברות של מ"ה וב"ן. כי לקלקולים הנ"ל צריך לתת אותם התיקונים, המתקנים דווקא אותם הקלקולים:
+**בספירות מ"ה - כל דברי התיקון: לתקן קלקולים אלה,** שהם בהקבלה - תיקוני מ"ה הם לתקן קלקול ב"ן. ועל פי הסדר הזה נעשה ההתחברות של מ"ה וב"ן. כי לקלקולים הנ"ל צריך לתת אותם התיקונים, המתקנים דווקא אותם הקלקולים:
 
 
 **In the Sefirot of MaH are rooted all aspects of the repair – to repair these defects.** They are parallel: the repairs of MaH come to repair the damage of BaN. It was through this arrangement that the joining of MaH and BaN was brought about. For the above-mentioned defects require precisely those repairs that have the power to rectify these very defects.
@@ -17933,10 +17933,10 @@ The advantage of this pathway is that we need to arrive at man down below and al
 
 
 חלק ב:
-**אף על פי כן בתיקון הכלים העולים על ידי הנוק' נכנס גם הזכר,** **והוא מתקן הימין שבהם, והנקבה מתקנת השמאל שבהם,** זה תירוץ קושיא אחת שנראית לכאורה בדברי הרב הקדוש זללה"ה, שבמקום אחד אומר שנוק' מעלה בירורי ב"ן, והזכר מוריד מ"ה, ובמקום אחר אומר שאבא מברר החלקים הימינים של ב"ן, ואי' השמאלים, כאמור בסוד ג' ימי קליטה.
+**אף על פי כן בתיקון הכלים העולים על ידי הנוק' נכנס גם הזכר, והוא מתקן הימין שבהם, והנקבה מתקנת השמאל שבהם,** זה תירוץ קושיא אחת שנראית לכאורה בדברי הרב הקדוש זללה"ה, שבמקום אחד אומר שנוק' מעלה בירורי ב"ן, והזכר מוריד מ"ה, ובמקום אחר אומר שאבא מברר החלקים הימינים של ב"ן, ואי' השמאלים, כאמור בסוד ג' ימי קליטה.
 
 
-**Part 2: Nevertheless, the Male also enters into the repair of the vessels that ascend through the Female: the Male repairs the right side of all the vessels and Partzufim, while the Female repairs their left side.**This enables us to resolve a seeming contradiction in the teachings of the holy ARI of blessed memory. In one place we find that the Nukva elevates the selected parts of BaN while the Male brings down MaH (*Mevo Shearim* II, Part 3 ch. 4). Elsewhere, however, we find that Abba selects the right-hand parts of BaN and Imma the left, as stated in connection with the mystery of the three days of conception (*Etz Chayim*, *Shaar Orot-Nitzotzot-Kelim* ch. 1; see Ramchal, *Klalut HaIlan HaKadosh* 4:2).
+**Part 2: Nevertheless, the Male also enters into the repair of the vessels that ascend through the Female: the Male repairs the right side of all the vessels and Partzufim, while the Female repairs their left side.** This enables us to resolve a seeming contradiction in the teachings of the holy ARI of blessed memory. In one place we find that the Nukva elevates the selected parts of BaN while the Male brings down MaH (*Mevo Shearim* II, Part 3 ch. 4). Elsewhere, however, we find that Abba selects the right-hand parts of BaN and Imma the left, as stated in connection with the mystery of the three days of conception (*Etz Chayim*, *Shaar Orot-Nitzotzot-Kelim* ch. 1; see Ramchal, *Klalut HaIlan HaKadosh* 4:2).
 
 
 ###### Kalach Pitchei Chokhmah 64:16
@@ -18059,7 +18059,7 @@ This proposition has two parts. **Part 1: The aspect of Male and Female...** Thi
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/65:8](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/65:8)
 
 
-**יען יצא ב"ן לבדו,** זהו הטעם הפרטי שהיה בנקודים, לפי הכוונה המכוונת בהם, כמ"ש עד עתה:**ואחר כך ניתן בהם מ"ה על ידי התיקון,** שהוא ענין חדש שנתחדש בעולמות האלה, בבחינת מ"ה שנתגלה:
+**יען יצא ב"ן לבדו,** זהו הטעם הפרטי שהיה בנקודים, לפי הכוונה המכוונת בהם, כמ"ש עד עתה: **ואחר כך ניתן בהם מ"ה על ידי התיקון,** שהוא ענין חדש שנתחדש בעולמות האלה, בבחינת מ"ה שנתגלה:
 
 
 **...on account of BaN’s having emerged on its own.** This is the particular reason applying specifically in the case of the Nekudim, in accordance with their intended purpose, as has already been explained. **Only afterwards was MaH put into them through the process of the repair.** The repair was a new state brought about in these worlds through the revelation of MaH.
@@ -18152,10 +18152,10 @@ This proposition consists of two parts. **Part 1: The repair of each aspect...**
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/66:7](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/66:7)
 
 
-**עד שניתן הכל בנוק':** **ושם נמצא בכלל אחד כל מה שצריך לימצא באור ההוא, שלא יהיה צריך להוסיף או לגרוע,** זה מבואר כי הנה סיבת המצא האור המשתלשל הוא רק הזיווג. והנה אי אפשר לימצא שום דבר בנושא שלא יהיה סיבה מסבבת אותו. כשנשלם הזיווג - הסיבה הראשונה השלימה כבר לתת מה שיש לה לתת לו, ואין עוד סיבה אחרת פועלת בו. אם כן אי אפשר לימצא בו עוד שום דבר מה שלא נמצא בו כבר. אמנם שלא יהיה סיבה אחרת פועלת בתולדת הזיווג - פשוט הוא, כי תולדת הזיווג הוא מה שאי אפשר לצאת ולהמצא אלא על ידי זיווג, שעל כן הושם הדרך הזה להיותו הפרטי של ההשתלשלות. אם כן ודאי הוא שכיון שנשלם הזיווג כבר יש בסיבה שלו כל מה שצריך להמצא בתולדה שתבנה משם:
+**עד שניתן הכל בנוק': ושם נמצא בכלל אחד כל מה שצריך לימצא באור ההוא, שלא יהיה צריך להוסיף או לגרוע,** זה מבואר כי הנה סיבת המצא האור המשתלשל הוא רק הזיווג. והנה אי אפשר לימצא שום דבר בנושא שלא יהיה סיבה מסבבת אותו. כשנשלם הזיווג - הסיבה הראשונה השלימה כבר לתת מה שיש לה לתת לו, ואין עוד סיבה אחרת פועלת בו. אם כן אי אפשר לימצא בו עוד שום דבר מה שלא נמצא בו כבר. אמנם שלא יהיה סיבה אחרת פועלת בתולדת הזיווג - פשוט הוא, כי תולדת הזיווג הוא מה שאי אפשר לצאת ולהמצא אלא על ידי זיווג, שעל כן הושם הדרך הזה להיותו הפרטי של ההשתלשלות. אם כן ודאי הוא שכיון שנשלם הזיווג כבר יש בסיבה שלו כל מה שצריך להמצא בתולדה שתבנה משם:
 
 
-**...until everything is placed in the Female. There in a single whole is found everything that needs to exist in the light in question so that there will be no need to add or subtract.**This is clearly the case, because the cause of the resultant light’s existence is only the coupling. Nothing can exist in any given subject without a cause. With the completion of the process of coupling, the first cause (the Male) has already completed giving what it has to give to the resultant light, and no other further causal factor acts in it. If so, nothing can exist in it that was not there already. It is quite clear that no other causal agent acts in the offspring that comes forth as a result of the coupling, for this offspring is precisely that which is able to emerge and exist only through the coupling. (There are no other concomitant factors.) Indeed, this is why this pathway was instituted as the particular pathway followed throughout the developmental chain of the lights. If so, once the coupling is completed, the cause (the Female) certainly contains all that has to exist in the resultant offspring that is to be built therefrom.
+**...until everything is placed in the Female. There in a single whole is found everything that needs to exist in the light in question so that there will be no need to add or subtract.** This is clearly the case, because the cause of the resultant light’s existence is only the coupling. Nothing can exist in any given subject without a cause. With the completion of the process of coupling, the first cause (the Male) has already completed giving what it has to give to the resultant light, and no other further causal factor acts in it. If so, nothing can exist in it that was not there already. It is quite clear that no other causal agent acts in the offspring that comes forth as a result of the coupling, for this offspring is precisely that which is able to emerge and exist only through the coupling. (There are no other concomitant factors.) Indeed, this is why this pathway was instituted as the particular pathway followed throughout the developmental chain of the lights. If so, once the coupling is completed, the cause (the Female) certainly contains all that has to exist in the resultant offspring that is to be built therefrom.
 
 
 ###### Kalach Pitchei Chokhmah 66:8
@@ -18163,7 +18163,7 @@ This proposition consists of two parts. **Part 1: The repair of each aspect...**
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/66:8](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/66:8)
 
 
-**אחר כך צריך לפרט זה הכלל לחלקיו,** זה מבואר, שההדרגה כך הולכת תמיד, שבתחלה יש כלל, אחר כך יתפרט הכלל לחלקיו: **ואינו מתגלה בפני עצמו,** **עד שיעמוד כל חלקיו בגילוי שלם,** כיון שבדרך הדרגה אנו הולכים, הנה שום אור אינו יכול לפעול פעולותיו עד שיהיו מגולים בו כל חלקיו, כי כולם צריכים כדי להוציא ממנו הפעולה ההיא. ועל כן עד שאינו כך, לא נוכל למנות אותו בין כחות המנהיגים:
+**אחר כך צריך לפרט זה הכלל לחלקיו,** זה מבואר, שההדרגה כך הולכת תמיד, שבתחלה יש כלל, אחר כך יתפרט הכלל לחלקיו: **ואינו מתגלה בפני עצמו, עד שיעמוד כל חלקיו בגילוי שלם,** כיון שבדרך הדרגה אנו הולכים, הנה שום אור אינו יכול לפעול פעולותיו עד שיהיו מגולים בו כל חלקיו, כי כולם צריכים כדי להוציא ממנו הפעולה ההיא. ועל כן עד שאינו כך, לא נוכל למנות אותו בין כחות המנהיגים:
 
 
 **Afterwards this overall whole must be differentiated into its detailed parts...** Clearly, this is always the way of gradation: first there is the overall whole, and afterwards this whole divides up into its constituent parts. **...and the embryo is not revealed on its own until it displays all its constituent parts fully revealed.** Since we are following the path of gradation, the fact is that no light can carry out its functions until all its constituent parts are revealed in it. (The path of gradation requires first the overall whole – through coupling – and afterwards the details – which develop during the pregnancy.) For all those parts are necessary in order to produce the required function. Thus as long as it has not reached this point, we cannot count it among the governing powers (i.e. as a Partzuf in itself).
@@ -18374,7 +18374,7 @@ footnotes:
 **וזה היה החלק של א"א, שבו היו נשרשים הכלים בזמן רדתם,** פחות מרגלים לא יש, ובזמן רדת הכלים היו נשרשים רק בחלק כל כך תחתון, וזה כפי ערכם:
 
 
-**The legs were the part of Arich Anpin in which the vessels were rooted during the time of their descent.**There is nothing lower than the legs, and during the time of their descent, the vessels were rooted only in such a lowly part because of their own lowly status.
+**The legs were the part of Arich Anpin in which the vessels were rooted during the time of their descent.** There is nothing lower than the legs, and during the time of their descent, the vessels were rooted only in such a lowly part because of their own lowly status.
 
 
 ###### Kalach Pitchei Chokhmah 67:10
@@ -18478,7 +18478,7 @@ There are two parts to this proposition: **Part 1: The parts that ascend...** Th
 **בכל כך תיקונים, בכל כך חסרונות,** כבר ביארנו דבר זה למעלה, שתכונת הנבראים תלוים בסיתומים ופתיחות, ולעשותם חזקים כמה שצריך, וחלשים כמה שצריך:
 
 
-**Part 2:** **...with just so many positive repairs and just so many deficiencies...** We have already explained above (Opening 50, Part 2) that the nature of the different creatures depends on degrees of closure and openness and making them as strong as necessary and as weak as necessary.
+**Part 2: ...with just so many positive repairs and just so many deficiencies...** We have already explained above (Opening 50, Part 2) that the nature of the different creatures depends on degrees of closure and openness and making them as strong as necessary and as weak as necessary.
 
 
 ###### Kalach Pitchei Chokhmah 68:9
@@ -18833,7 +18833,7 @@ Another fundamental distinction is between the head or start and the end, and be
 
 
 *Having explained that the Partzufim are rooted in the mystery of the Likeness of Man, we will now elaborate further on the correspondence between the Partzufim and the human form.*
- *“And in truth, the physical human form is the offspring of all the Sefirot together... and shows everything that can be understood about Godliness” (*Daat Tevunot*p. 329).*
+ *“And in truth, the physical human form is the offspring of all the Sefirot together... and shows everything that can be understood about Godliness” (*Daat Tevunot *p. 329).*
 
 
 ###### Kalach Pitchei Chokhmah 71:4
@@ -19016,7 +19016,7 @@ The third reason why the flow of influence must be a combination of Kindness and
 **ויש איזה שינויים באורותיהם,** זה פשוט, שהאורות לפי ענינם מוציאים התולדה, ואם התולדות משונות - שמע מינה שיש שינוי באורות:
 
 
-**Part 2: And there are certain differences in the lights of the male and female...**This is obvious, because the lights produce their effect according to their function, and if the effects are different we may infer that there is a difference in the lights – one is the light of Kindness while the other is the light of Judgment.
+**Part 2: And there are certain differences in the lights of the male and female...** This is obvious, because the lights produce their effect according to their function, and if the effects are different we may infer that there is a difference in the lights – one is the light of Kindness while the other is the light of Judgment.
 
 
 ###### Kalach Pitchei Chokhmah 72:13
@@ -19253,7 +19253,7 @@ This proposition consists of two parts: **Part 1: Atik is the first...** This co
 
 
 חלק א:
-**עתיק הוא פרצוף הראשון:** **הנחשב לאצילות,** פירוש - הוא מספירות א"ק, כדלקמן, אבל נחשב לאצילות:
+**עתיק הוא פרצוף הראשון: הנחשב לאצילות,** פירוש - הוא מספירות א"ק, כדלקמן, אבל נחשב לאצילות:
 
 
 **Part 1: Atik is the first Partzuf attributed to Atzilut...** In other words, it is one of the Sefirot of Adam Kadmon, as the proposition goes on to state, yet it is considered to relate to Atzilut.
@@ -19290,7 +19290,7 @@ This proposition consists of two parts: **Part 1: Atik is the first...** This co
 **ומתלבשת באצילות,** היינו בא"א דאצילות, שהוא כלל העולם: **לקשרו בא"ק,** זה פשוט, כי מקשר ההנהגה הוא זה - שהענף יהיה מקושר בשורש, ועומד לקבל קיום והנהגה. וזהו: **לקיימו,** שקיום הענף תלוי בשורש: **ולהנהיגו,** שהעליון מנהיג את התחתון, והוא מסובב ממנו:
 
 
-**...and clothes itself in Atzilut...** i.e. in Arich Anpin of Atzilut, which includes the entire world. **...in order to bind it with Adam Kadmon...** This is clearly so, because the governmental bond requires the branch to be bound up with the root in order to receive maintenance and direction. Accordingly, the proposition continues: **...and to sustain it...** i.e. the existence of the branch depends on the root.**...and govern it...** The higher level governs the lower, and the latter is the effect of the former.
+**...and clothes itself in Atzilut...** i.e. in Arich Anpin of Atzilut, which includes the entire world. **...in order to bind it with Adam Kadmon...** This is clearly so, because the governmental bond requires the branch to be bound up with the root in order to receive maintenance and direction. Accordingly, the proposition continues: **...and to sustain it...** i.e. the existence of the branch depends on the root. **...and govern it...** The higher level governs the lower, and the latter is the effect of the former.
 
 
 
@@ -19380,7 +19380,7 @@ The proposition consists of two parts. **Part 1: The Partzuf of Atik...** This e
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/75:8](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/75:8)
 
 
-**ומתחברים כחיבור אחד ממש,** **שנעשה מביניהם גוף אחד,** לפי שהיה נראה דו"ן בגוף אחד, אלא שזה לימין וזה לשמאל, ובעתיק - זה פנים וזה אחור. והיה נראה לכאורה שגם זה נקרא ציור מקום, מה שאומרים זה פנים וזה אחור. אך האמת הוא, שאינן פנים ואחור, כדלקמן, אלא שהם ממש כמו שני פשוטים שבהתרכבם נעשה גוף אחד משניהם. ובכל מקום יש הרכבות שניהם, שאין ברירה לחלק אותם, אלא שבדרך כלל אומרים זה - בכל מקום שהוא, נחשב לאחור - בכל מקום שהוא:
+**ומתחברים כחיבור אחד ממש, שנעשה מביניהם גוף אחד,** לפי שהיה נראה דו"ן בגוף אחד, אלא שזה לימין וזה לשמאל, ובעתיק - זה פנים וזה אחור. והיה נראה לכאורה שגם זה נקרא ציור מקום, מה שאומרים זה פנים וזה אחור. אך האמת הוא, שאינן פנים ואחור, כדלקמן, אלא שהם ממש כמו שני פשוטים שבהתרכבם נעשה גוף אחד משניהם. ובכל מקום יש הרכבות שניהם, שאין ברירה לחלק אותם, אלא שבדרך כלל אומרים זה - בכל מקום שהוא, נחשב לאחור - בכל מקום שהוא:
 
 
 **Rather, they are joined together in literally one joint entity made out of both of them into one body.** It might appear as if calling one the front and the other the back is a spatial description, but the truth is that they are not front and back in the same sense as we will be using these terms later. Rather they are literally like two simple entities which, through being combined, become one body made of both of them. Both are compounded together in every place with no way of separating them. We can only say in general terms that in every place where the female is found, it is considered the back of wherever it is. (In other words, in every part of Atik there are male and female aspects, and in relative terms the female is “behind” in relation to the male. The female thus has no specific place, which is not so in the case of Arich Anpin, where the female is on the left.)
@@ -19645,7 +19645,7 @@ There are two parts to this proposition. **Part 1: The consequences...** This ex
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/78:7](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/78:7)
 
 
-**והיינו קלקול שנתקן - אין רושם הקלקול אבד,** כל מה שנעשה למטה נרשם למעלה, כדי שהדין הנעשה אחר כך, יעשה על פי מה שהיה כבר: **אלא נרשם כך, קלקול שהיה לו תיקון.** **וכן להיפך ח"ו.** [אלא נרשם כך,] פירוש - בפרטיותו המיוחד לו שהוא מתחלף משאר הענינים, דהיינו אחר כמה תיקונים אחרים וכמה קלקולים הוא בא, וכן כל שאר פרטי דברים שיש להבחין בו:
+**והיינו קלקול שנתקן - אין רושם הקלקול אבד,** כל מה שנעשה למטה נרשם למעלה, כדי שהדין הנעשה אחר כך, יעשה על פי מה שהיה כבר: **אלא נרשם כך, קלקול שהיה לו תיקון. וכן להיפך ח"ו.** [אלא נרשם כך,] פירוש - בפרטיותו המיוחד לו שהוא מתחלף משאר הענינים, דהיינו אחר כמה תיקונים אחרים וכמה קלקולים הוא בא, וכן כל שאר פרטי דברים שיש להבחין בו:
 
 
 **Thus, when a flaw has been repaired, the trace of the flaw does not disappear...** Everything that is done below is registered above in order that the judgment that is passed afterwards will take account of what happened previously. **...but rather, it is registered as a flaw that received its repair. And the reverse also applies.** In other words, each thing is registered in its uniqueness with all that distinguishes it from everything else – after how many other repairs and how many flaws it came, and all the other individual details that can be discerned in it.
@@ -19760,7 +19760,7 @@ The proposition has two parts.
 
 
 חלק א:
-**יום הדין הגדול,** פירוש - זה הוא היום שעתיד הקב"ה לדון את כל מעשיו. הנה הכוונה בו הוא לסדר כל משפטו מראשית ההנהגה עד הסוף, להוכיח על פני האדם יושר משפטיו. וזהו: **בו יהיו נסדרים כל מעשה העולם:** **לפי סדריהם כמו שנעשו,** והיינו כדי להבחין מציאות הדברים כראוי לפי מה שהם, שלא די שהם נדונים על פי מה שהם, אלא על פי כל מה שקדם להם גם כן: **מראשית העולם ועד סופו,** שעל כן נעשה בסוף כל המעשים, כדי לכלול בו הכל:
+**יום הדין הגדול,** פירוש - זה הוא היום שעתיד הקב"ה לדון את כל מעשיו. הנה הכוונה בו הוא לסדר כל משפטו מראשית ההנהגה עד הסוף, להוכיח על פני האדם יושר משפטיו. וזהו: **בו יהיו נסדרים כל מעשה העולם: לפי סדריהם כמו שנעשו,** והיינו כדי להבחין מציאות הדברים כראוי לפי מה שהם, שלא די שהם נדונים על פי מה שהם, אלא על פי כל מה שקדם להם גם כן: **מראשית העולם ועד סופו,** שעל כן נעשה בסוף כל המעשים, כדי לכלול בו הכל:
 
 
 **Part 1: The Great Day of Judgment...** This is the day when God is destined to judge all His works. The purpose of this will be to lay out His entire Judgment from the beginning of the governmental order until the end, to prove to man the righteousness of His laws. Thus the proposition states that this Day of Judgment **...is when all the deeds of the world will be laid out in their proper order, just as they were performed...** In other words, to ascertain the true nature and significance of things as they really are, it is not sufficient for them to be judged according to what they are in themselves. Everything that came before them must also be taken into account. **...from the beginning of the world until its end.** This is why the Great Day of Judgment comes at the end, when all the deeds will have been done, in order to include everything in it.
@@ -19842,7 +19842,7 @@ This proposition contains two parts. **Part 1: All the different kinds...** This
 
 
 חלק א:
-**כל מיני קלקולים שהיו יכולים להמצא,** שכל שנעשה בספירות, אינם אלא דרכים מוכנים, אם לטוב או להיפך ח"ו, לימצא על ידו מקום לעבודת בני האדם, לעשות טוב או רע: **היו מושרשים בב"ן:** **וכל מיני תיקונים לקלקולים האלה מושרשים בחיבורים שנתחבר מ"ה עם ב"ן,** כי דרכי החיבורים שנתחבר מ"ה עם ב"ן הם דוקא הדרכים מה שצריך לתקן הקלקולים האלה:
+**כל מיני קלקולים שהיו יכולים להמצא,** שכל שנעשה בספירות, אינם אלא דרכים מוכנים, אם לטוב או להיפך ח"ו, לימצא על ידו מקום לעבודת בני האדם, לעשות טוב או רע: **היו מושרשים בב"ן: וכל מיני תיקונים לקלקולים האלה מושרשים בחיבורים שנתחבר מ"ה עם ב"ן,** כי דרכי החיבורים שנתחבר מ"ה עם ב"ן הם דוקא הדרכים מה שצריך לתקן הקלקולים האלה:
 
 
 **Part 1: All the different kinds of defects that could possibly exist...** Clearly, all the different processes on the level of the Sefirot are nothing but ready-made pathways, whether for good or for the opposite, heaven forbid, in order to provide a place for man’s service of God through having the freedom to do either good or bad. **...were rooted in BaN. And all the different kinds of repairs for all these defects are rooted in the interconnections whereby MaH joins with BaN.** For the different pathways with which MaH is interconnected with BaN are precisely the pathways required in order to repair these defects.
@@ -20002,7 +20002,7 @@ Thus the connection of MaH with BaN **...is the true root of the entire governme
 
 
 חלק ב:
-**לפיכך יש הסדר שהקב"ה מראה ענינו,** כי מן השורש הראשון של ההנהגה שאמרנו - נעשים פרצופים שהם סדר אחד נראה. אך ידוע תמיד שלכל ענין שאנו רואים בזה המגולה - יש שורש וסיבה בשורש העבודה - שלא ידענוהו: **והוא סדר האצילות בפרצופיו:** **ויש השורש הנעלם, שהוא איך שנתחבר מ"ה עם ב"ן:** **וזה אינו נודע:**
+**לפיכך יש הסדר שהקב"ה מראה ענינו,** כי מן השורש הראשון של ההנהגה שאמרנו - נעשים פרצופים שהם סדר אחד נראה. אך ידוע תמיד שלכל ענין שאנו רואים בזה המגולה - יש שורש וסיבה בשורש העבודה - שלא ידענוהו: **והוא סדר האצילות בפרצופיו: ויש השורש הנעלם, שהוא איך שנתחבר מ"ה עם ב"ן: וזה אינו נודע:**
 
 
 **Part 2: Accordingly, there is on the one hand the order whose function the Holy One, blessed be He, displays...** For out of this first hidden root of the governmental order come the Partzufim, which make up a single visible order. However, we always know that every aspect that we see in this revealed order has a root and a cause that lies in the concealed root, which exists to bring about the possibility of man’s service, and this root we cannot know. Thus on the one hand there is the revealed order: **...this is the order of Atzilut with its various Partzufim. On the other hand, there is the concealed root which lies in the way MaH is joined with BaN, and this is not known.**
@@ -20221,7 +20221,7 @@ This proposition consists of two parts. **Part 1: The way MaH is joined with BaN
 
 
 חלק א:
-**ענין חיבור מ"ה עם ב"ן לפי הבירורים שנעשו:** **ודאי שאינו דבר לבטלה,** פירוש - בפרצופים עצמם, כי לא די שיהיה שורש להנהגה למעלה, אבל אי אפשר בלאו הכי, שלא יעשה רושם בפרצופים סיכום פג, כל הפרצופים שוים להיותם הנהגת האצילות. אך כדי להגיע לכך היה צריך בכל אחד דרך בפני עצמו - פרצוף שצריך פעולה רבה להגיע להנהגת האצילות, מורכב מחלקים רבים של מ"ה וב"ן, והצריך פחות - מורכב מפחות חלקים. הרכבות אלו הן הדרכים להגיע להנהגת האצילות. טבע הפרצופים לפי חיבורי מ"ה וב"ן אינו ניכר, אלא התפקיד שכל אחד נוטל בהנהגת האצילות. עצמם. וזה כי אם היה רק שורש אחד נעלם להנהגה, היה צריך להיות מדרגה אחת בפני עצמה, שממנה תצא מדרגה אחרת, שהיא האצילות. אך כיון שהפרצופים עצמם נבנים מזה, אם כן צריך שיהיה זה בפרצופים עצמם:
+**ענין חיבור מ"ה עם ב"ן לפי הבירורים שנעשו: ודאי שאינו דבר לבטלה,** פירוש - בפרצופים עצמם, כי לא די שיהיה שורש להנהגה למעלה, אבל אי אפשר בלאו הכי, שלא יעשה רושם בפרצופים סיכום פג, כל הפרצופים שוים להיותם הנהגת האצילות. אך כדי להגיע לכך היה צריך בכל אחד דרך בפני עצמו - פרצוף שצריך פעולה רבה להגיע להנהגת האצילות, מורכב מחלקים רבים של מ"ה וב"ן, והצריך פחות - מורכב מפחות חלקים. הרכבות אלו הן הדרכים להגיע להנהגת האצילות. טבע הפרצופים לפי חיבורי מ"ה וב"ן אינו ניכר, אלא התפקיד שכל אחד נוטל בהנהגת האצילות. עצמם. וזה כי אם היה רק שורש אחד נעלם להנהגה, היה צריך להיות מדרגה אחת בפני עצמה, שממנה תצא מדרגה אחרת, שהיא האצילות. אך כיון שהפרצופים עצמם נבנים מזה, אם כן צריך שיהיה זה בפרצופים עצמם:
 
 
 **Part 1: The way MaH is joined with BaN in the different Partzufim as a result of the process of selection and sorting that took place...** This refers to the interconnection we discussed earlier. **...is certainly not without purpose.** In other words, the way they are joined together in each case is not without purpose in the Partzufim themselves. For the way in which MaH and BaN are combined is not merely the root of the governmental order above, for it cannot fail to leave some mark on the Partzufim themselves. If the way MaH and BaN are joined were merely one overall hidden root of the governmental order, this would have had to be a separate level by itself out of which another level – Atzilut – would have then emerged. (In that case, the Unknown Head would have been no more than an intermediary level out of which Atzilut as a whole developed and would not have needed to have expression in each individual Partzuf through the particular combination of MaH and BaN making up that Partzuf.) Since the Partzufim themselves are in each case built of unique combinations of different parts of MaH and BaN, the combination of the two is not merely a general preparation for the world of Atzilut but must have an influence on the Partzufim themselves.
@@ -20358,7 +20358,7 @@ This proposition has two parts. **Part 1: The location...** This explains where 
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/85:7](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/85:7)
 
 
-**לפי ענין ההתחברות של מ"ה עם ב"ן:** **הוא ברישא דלא אתידע,** היינו כי הפרצופים הם באצילות, אבל עתיק הוא למעלה מכולם, וראש לכולם, והוא המקום הראשון שנעשה חיבור של מ"ה וב"ן. כי צריך בודאי שיהיה נידון מיד ענין זה של התחברות. כי קודם שיתחיל, צריך שיקבע הדרך איך שיתחבר. ואחר שיהיה נקבע כך, אחר כך יהיה בכל המקומות שלמטה ממנו:
+**לפי ענין ההתחברות של מ"ה עם ב"ן: הוא ברישא דלא אתידע,** היינו כי הפרצופים הם באצילות, אבל עתיק הוא למעלה מכולם, וראש לכולם, והוא המקום הראשון שנעשה חיבור של מ"ה וב"ן. כי צריך בודאי שיהיה נידון מיד ענין זה של התחברות. כי קודם שיתחיל, צריך שיקבע הדרך איך שיתחבר. ואחר שיהיה נקבע כך, אחר כך יהיה בכל המקומות שלמטה ממנו:
 
 
 **...that depends on the interconnection of MaH with BaN is in the Unknown Head.** For the Partzufim are in Atzilut, but Atik is higher than all of them and is the head of all of them, and this was the first place where the joining of MaH and BaN occured. For the way they interconnect certainly has to be decided immediately at the outset, since before they start to join, it is necessary to lay down the pathway whereby the interconnection will be made. Once it has been laid down in this way, the same path will be followed in all the places lower down.
@@ -20384,7 +20384,7 @@ This proposition has two parts. **Part 1: The location...** This explains where 
 **אך בין היא ובין תולדותיה,** מה שהיא עושה בפרצופים: **אינם מושגים ונודעים כלל,** זהו ענין דלא אתידע: **כי אם לפעמים נראות איזה תנועות בפרצופים, שאין שרשם נודע, ובאמת הם תלויות מכאן,** כל זה הוא ענין הספיקות, וכמ"ש:
 
 
-**However, neither the underlying order nor its consequences...** i.e. what it brings about in the Partzufim**...are ascertainable or understandable in the least.** This is why it is called the *Unknown* Head. **Even though at times certain movements are seen in the Parztufim whose root is unknown, the truth is that they derive from here.** This brings us to the subject of the uncertainties in the Unknown Head.
+**However, neither the underlying order nor its consequences...** i.e. what it brings about in the Partzufim **...are ascertainable or understandable in the least.** This is why it is called the *Unknown* Head. **Even though at times certain movements are seen in the Parztufim whose root is unknown, the truth is that they derive from here.** This brings us to the subject of the uncertainties in the Unknown Head.
 
 
 
@@ -20454,7 +20454,7 @@ The proposition consists of two parts: **Part 1: All the different kinds of conn
 והיינו יכולים לתרץ ולומר, שהיא הראשונה, שבה נולדים הספיקות בתחלה, ואחריה נמשכים באצילות. אך אין זה נראה לפי כוונת רשב"י זללה"ה, שנראה מדבריו באידרא - שקורא לרישא הזאת בשם זה לרוב גדולתה ויקרה, שעל כן היא נעלמת, שאמר, רישא דלא ידיע ולא אתידע. ואם כן, כל האצילות שוה, ומאי אולמיה, ומה יתרון לקרוא לרישא זאת בשם זה.
 
 
-We could try to answer this by saying that this one is the first in the sense that it is in this Head that the uncertainties are first born, and only thereafter are they drawn into the other Partzufim of Atzilut. However, this does not seem consistent with the clear intent of the words of Rabbi Shimon bar Yochai of blessed memory. For in the *Idra* *Zuta* (288a) it is evident that he calls this Head by this name because of its tremendous greatness and glory, and this is why it is concealed. (The implication is not as we tried to answer, that this Head is the first and the root with respect to the uncertainties. Rather, it is that the Head is unknown because of its very greatness and glory, and this is why it cannot be grasped.) For he says: “The Head that does not know and is not known... that is not attached to Wisdom and not to Understanding...” If so, all of Atzilut is the same – so what special reason is there to call this Head by this name? (The same greatness and glory are also in the other Partzufim as well as uncertainties as to their composition.)
+We could try to answer this by saying that this one is the first in the sense that it is in this Head that the uncertainties are first born, and only thereafter are they drawn into the other Partzufim of Atzilut. However, this does not seem consistent with the clear intent of the words of Rabbi Shimon bar Yochai of blessed memory. For in the *Idra Zuta* (288a) it is evident that he calls this Head by this name because of its tremendous greatness and glory, and this is why it is concealed. (The implication is not as we tried to answer, that this Head is the first and the root with respect to the uncertainties. Rather, it is that the Head is unknown because of its very greatness and glory, and this is why it cannot be grasped.) For he says: “The Head that does not know and is not known... that is not attached to Wisdom and not to Understanding...” If so, all of Atzilut is the same – so what special reason is there to call this Head by this name? (The same greatness and glory are also in the other Partzufim as well as uncertainties as to their composition.)
 
 
 ###### Kalach Pitchei Chokhmah 86:7
@@ -20692,7 +20692,7 @@ This proposition consists of three parts. **Part 1: All the deeds...** All deeds
 **וכן מתחלפים המצבים ברצוא ושוב בפרצופים,** היינו אותם האיכויות שזכרתי: **ואין מבין ומשיג אלא מה שמתגלה לפי הסדר והחק הנראה בפרצופים,** שאין השגה בהתחלפות זה, אלא בסדר הפרצופים. אך זה נקרא סדר רדל"א, כי ממנה הוא נמשך, ואינו ניתן להוודע: **אבל מקור הדבר תלוי בחיבורים אלה, וזה אינו מתגלה ונודע כלל,** כך היא המדה, הדבר הנעלם - מתגלה ממנו איזה ענף, אך השורש הוא נשאר תמיד בהעלם:
 
 
-**...because the entire governmental order exists in each part.** **And the states of the Partzufim shift correspondingly in the mode of “running and returning”.** These different states give rise to the different qualities found in the Partzufim, as mentioned in the previous Opening. **And no one can understand or grasp anything except what is revealed through the order and law visible in the Partzufim.** The only grasp we have of these changes is as it is expressed in the order of the Partzufim. However, it is called the order of the Unknown Head, because it is from here that it derives, but this cannnot be known. **But the source of the matter lies in these combinations, and this is not revealed or known at all.** The rule is that a branch of something that is concealed may be revealed, but the root itself always remains concealed.
+**...because the entire governmental order exists in each part. And the states of the Partzufim shift correspondingly in the mode of “running and returning”.** These different states give rise to the different qualities found in the Partzufim, as mentioned in the previous Opening. **And no one can understand or grasp anything except what is revealed through the order and law visible in the Partzufim.** The only grasp we have of these changes is as it is expressed in the order of the Partzufim. However, it is called the order of the Unknown Head, because it is from here that it derives, but this cannnot be known. **But the source of the matter lies in these combinations, and this is not revealed or known at all.** The rule is that a branch of something that is concealed may be revealed, but the root itself always remains concealed.
 
 
 
@@ -20759,7 +20759,7 @@ The proposition has two parts. **Part 1: The Unknown Head... Part 2: Thus althou
 
 
 חלק א:
-**רדל"א היא הארה אחת:****שבה עומדים כל ההיבורים האלה של מ"ה וב"ן,** שהוא אור שאינה מושג כמו שאר האורות. וזאת היא תשובה למה שנראה קשה - שלא היה לנו לומר שיש בה ספיקות, אדרבא, נאמר שיש בה ודאי כל החיבורים. אך הענין הוא, כי על ההשגה אנו מדברים, שהמשיג אותה בהארתה - לא יוכל לעמוד באורה: **אך היא הארה שאינה מושגת, ואין עומדים עליה כלל,** היא בראיתה. וזהו:
+**רדל"א היא הארה אחת:שבה עומדים כל ההיבורים האלה של מ"ה וב"ן,** שהוא אור שאינה מושג כמו שאר האורות. וזאת היא תשובה למה שנראה קשה - שלא היה לנו לומר שיש בה ספיקות, אדרבא, נאמר שיש בה ודאי כל החיבורים. אך הענין הוא, כי על ההשגה אנו מדברים, שהמשיג אותה בהארתה - לא יוכל לעמוד באורה: **אך היא הארה שאינה מושגת, ואין עומדים עליה כלל,** היא בראיתה. וזהו:
 
 
 **Part 1: The Unknown Head is a single radiation containing all these interconnections of MaH and BaN.** It is a light that cannot be grasped in the same way as the other lights. And this is the answer to something that may appear problematic. For it might seem as if there was no need to say that there are uncertainties about it. Should we not have said rather that it certainly contains all the interconnections? The explanation is that we are not talking about what is intrinsic in the Head itself but rather about our ability to grasp and understand it: one who attains a perception of the radiance of this Head cannot determine how to understand this light. **However, it is a radiation that is impossible to grasp or understand at all.** I.e. when looking at it.
@@ -20773,7 +20773,7 @@ The proposition has two parts. **Part 1: The Unknown Head... Part 2: Thus althou
 **ומי שמביט בה נשאר בכמה מיני ספיקות,** כי הספק נופל במי שמביט בה ובאורותיה: **שאין נראה שיהיו בה כל מיני חיבורים,** אף על פי שאנו אומרים יש בה הכל, אינו כך דרך ראיתה: **אלא היא מין הארה אחת שאי אפשר לעמוד עליה,** היינו שטבע הארה עשוי כך, וכדלקמן: **ובאמת אין נראה מה שיש בה,** שגם [נ"א, שורש] ממה שיש בה אינו נראה כלל: **כי לפעמים נראה שיש בה חיבור זה, ולפעמים נראה שיש בה חיבור אחר, ואפילו הפכי מזה:**
 
 
-The reason is that **Looking at it leaves one with various kinds of uncertainties...** The uncertainty is in the observer gazing at this Head and its lights. **...because it does not seem as if it would contain all kinds of interconnections...** Even though we say that it contains everything, this is not the way it appears when one looks at it. Rather **...it is a kind of radiation that is impossible to understand.** In other words, this is the intrinsic nature of this radiation.**And in truth, what it contains is not apparent...** Even what it contains is not seen at all – even when we think we understand, we afterwards see that we have not understood it. **...because sometimes one interconnection appears to exist in it and sometimes a different interconnection that may even be opposite to the first.**
+The reason is that **Looking at it leaves one with various kinds of uncertainties...** The uncertainty is in the observer gazing at this Head and its lights. **...because it does not seem as if it would contain all kinds of interconnections...** Even though we say that it contains everything, this is not the way it appears when one looks at it. Rather **...it is a kind of radiation that is impossible to understand.** In other words, this is the intrinsic nature of this radiation. **And in truth, what it contains is not apparent...** Even what it contains is not seen at all – even when we think we understand, we afterwards see that we have not understood it. **...because sometimes one interconnection appears to exist in it and sometimes a different interconnection that may even be opposite to the first.**
 
 
 ###### Kalach Pitchei Chokhmah 88:8
@@ -20782,7 +20782,7 @@ The reason is that **Looking at it leaves one with various kinds of uncertaintie
 
 
 חלק ב:
-**ונמצא שאפילו שכבר ידענו שיש בה כל החיבורים - ההארה עצמה עומדת בדרך שאין עומדים עליה,** **ונראה שהוא בדרך אחד, ונראה שהוא בדרך אחר,** פירוש - אינו קשה מה שהקשינו למעלה, לפי שהארה עצמה היא הארה בלתי נודעת: **ומכח זה אין יודעים הנהגתה,** אם תאמר מה תועלת בספק זה, כיון שכבר ידענו שיש בה הכל. התועלת הוא - שהשליטה וההנהגה אין יודעים:
+**ונמצא שאפילו שכבר ידענו שיש בה כל החיבורים - ההארה עצמה עומדת בדרך שאין עומדים עליה, ונראה שהוא בדרך אחד, ונראה שהוא בדרך אחר,** פירוש - אינו קשה מה שהקשינו למעלה, לפי שהארה עצמה היא הארה בלתי נודעת: **ומכח זה אין יודעים הנהגתה,** אם תאמר מה תועלת בספק זה, כיון שכבר ידענו שיש בה הכל. התועלת הוא - שהשליטה וההנהגה אין יודעים:
 
 
 **Part 2: Thus although we already know that it contains all the different interconnections, the radiation itself nevertheless stands in such a way that it is impossible to understand. First it appears one way, then differently.** The apparent problem we raised above is not really a problem – because the radiation itself is one that is intrinsically unknowable. **As a result, the way it governs is unknown.** If you ask what is gained from this uncertainty since we already know that this Head contains everything, the answer is that it is the mode of government ruling at any specific time that we do not know.
@@ -20796,7 +20796,7 @@ The reason is that **Looking at it leaves one with various kinds of uncertaintie
 **כי בדבר אחד עצמו שיש למטה באצילות - אם נלך אחריו למצוא שרשו ברישא הזאת, הרי לא מצאנו ידינו ורגלינו, כי לא נוכל לדון בה כלום,** הלא כיון שהוא שורש לאצילות - היה צריך שנוכל להתעלות מן הענף אל השורש, ונשיגהו. אבל לפי שהיא מסופקת - אין משיגים אותו. כי על כל דבר מסתפקים אם השליטה היא מצד זה או מצד זה, פירוש - מצד חיבור זה או מצד חיבור אחר. כי דבר זה אין אנו עומדים עליו, אלא נראה כאילו הוא שניהם, וזה ודאי אינו. כי הלא לכל דבר יש מקום פרטי, וזה המקום הוא מסופק, נראה שכל המקומות הם, דהיינו בתחלה נראה דבר אחד, וכשמביטים עליו - נראה שהוא דבר אחר, ואי אפשר לקבוע. וזהו:
 
 
-**For if we were to try to follow a single thing that exists below in Atzilut and trace its root in this Head, we would not be able to find our arms and legs – we would be unable to determine anything about it.**We might have thought that since this Head is the root of Atzilut, we should have been able to ascend from the branch (=Atzilut) to the root (=the Unknown Head) and thereby grasp it. However, because our perception of the root is uncertain, we are unable to grasp it. If we try to trace anything to the root, we are always left uncertain as to whether it lies on one side or another – i.e. in one given interconnection or another. This is impossible to determine, because it looks as if both combinations rule, yet this is certainly not the case. For everything surely has its own particular place – the entire governmental order runs through one particular aspect at any given time. It is the place in the source, the ruling combination in which any given aspect of Atzilut is rooted, that is uncertain – because it looks as if it could be all of them. At first it looks like one thing, but on further examination it looks like something else, and it is impossible to come to a definite conclusion.
+**For if we were to try to follow a single thing that exists below in Atzilut and trace its root in this Head, we would not be able to find our arms and legs – we would be unable to determine anything about it.** We might have thought that since this Head is the root of Atzilut, we should have been able to ascend from the branch (=Atzilut) to the root (=the Unknown Head) and thereby grasp it. However, because our perception of the root is uncertain, we are unable to grasp it. If we try to trace anything to the root, we are always left uncertain as to whether it lies on one side or another – i.e. in one given interconnection or another. This is impossible to determine, because it looks as if both combinations rule, yet this is certainly not the case. For everything surely has its own particular place – the entire governmental order runs through one particular aspect at any given time. It is the place in the source, the ruling combination in which any given aspect of Atzilut is rooted, that is uncertain – because it looks as if it could be all of them. At first it looks like one thing, but on further examination it looks like something else, and it is impossible to come to a definite conclusion.
 
 
 ###### Kalach Pitchei Chokhmah 88:10
@@ -20901,7 +20901,7 @@ footnotes:
 **אלא אין עומדין בה כלל, שלפעמים נראה שיש בה ההן, ומיד נראה שאינו כלל,** ועיקר הענין, שכל החיבורים עומדים בפנימיותה בהעלם. אך היא מזדהרת בסוד שליטתה, וזהו העיקר, כי שליטתה תלוי בהזדהרה. והזוהר הזה - מה שאין אנו מבינים מהיכן הוא יוצא, שנראה כך ונראה כך, ואין מבינים אותו. והנה תמצא שמה שבפנים - אינו אפילו נראה, ומה שאפשר להשיג - הוא הזוהר, וגם זה הוא מסופק ואינו נודע. לפיכך נקראת רדל"א:
 
 
-**It is simply impossible to attain any certainty about it, because sometimes it appears as if it contains the yes and then immediately afterwards it looks as if that is not the case at all.**The essence of the matter is that all the interconnections stand concealed within the interior of this Head. However the Head radiates through the mystery of its rulership, and this is essentially what determines the direction of the governmental order. For the power which the Head exercises depends on the way it shines. The radiant splendor (זוהר, *zohar*) which shines forth from the light contained within the interior of the Head that is not Known is what rules at any given time. However, we are unable to grasp the nature of this radiant splendor, let alone the interior light itself. The reason why we cannot understand the nature of this radiant splendor and from where it derives is that one moment it seems one way and then it seems different and it is therefore impossible to understand. We thus conclude that what is within is not even seen, while even that which can be perceived – i.e. the radiant splendor – is also a matter of uncertainty and is not known. This is why it is called the Unknown Head.
+**It is simply impossible to attain any certainty about it, because sometimes it appears as if it contains the yes and then immediately afterwards it looks as if that is not the case at all.** The essence of the matter is that all the interconnections stand concealed within the interior of this Head. However the Head radiates through the mystery of its rulership, and this is essentially what determines the direction of the governmental order. For the power which the Head exercises depends on the way it shines. The radiant splendor (זוהר, *zohar*) which shines forth from the light contained within the interior of the Head that is not Known is what rules at any given time. However, we are unable to grasp the nature of this radiant splendor, let alone the interior light itself. The reason why we cannot understand the nature of this radiant splendor and from where it derives is that one moment it seems one way and then it seems different and it is therefore impossible to understand. We thus conclude that what is within is not even seen, while even that which can be perceived – i.e. the radiant splendor – is also a matter of uncertainty and is not known. This is why it is called the Unknown Head.
 
 
 
@@ -21231,7 +21231,7 @@ This proposition consists of two parts. **Part 1: The ultimate intention…** Th
 **שהא"א הוא בסוד ההטבה הגמורה, שאינו כי אם מיטיב,** א"א הוא לפי סוף הענין, שלא יהיה כי אם טוב, כך א"א כל עניניו אינו אלא להיטיב, בסוד היחוד המחזיר כל רע לטוב, כידוע. שבספירות עצמם יש ענין זה לצורך קיום העולם, שאם לא היתה ההנהגה בנויה על זה, והיה העולם מתנהג תחת הנהגת המשפט מצד הספירות, לא היתה תקומה לעולם מפני הרשעים.
 
 
-**…is that Arich Anpin is rooted in the mystery of complete beneficence, for Arich Anpin only bestows good.**Arich Anpin is as it will be in the end, when there will be only good. Thus Arich Anpin’s only purpose in all aspects is to bestow good through the mystery of the unity that brings all evil back to good. The Sefirot themselves contain this aspect (of Arich Anpin clothed within Zeir Anpin) in order for the world to survive. For if the governmental order had not been built on this but instead the world had been governed only in the mode of Justice through the Sefirot, it would not have been able to endure because of the wicked.
+**…is that Arich Anpin is rooted in the mystery of complete beneficence, for Arich Anpin only bestows good.** Arich Anpin is as it will be in the end, when there will be only good. Thus Arich Anpin’s only purpose in all aspects is to bestow good through the mystery of the unity that brings all evil back to good. The Sefirot themselves contain this aspect (of Arich Anpin clothed within Zeir Anpin) in order for the world to survive. For if the governmental order had not been built on this but instead the world had been governed only in the mode of Justice through the Sefirot, it would not have been able to endure because of the wicked.
 
 
 ###### Kalach Pitchei Chokhmah 92:13
@@ -21322,7 +21322,7 @@ Accordingly the Supreme Thought prepared in advance in the Sefirot themselves no
 חלקי המאמר הזה ב'. ח"א, **היות המשפט** וכו', והוא איך הוא מיתוק למשפט היותו יוצא מן הכוונה התכליתית של ההטבה. ח"ב, **וזהו ענין** וכו', והוא התמתק ז"א מא"א על פי זה:
 
 
-This proposition has two parts.**Part 1: The fact that...** This explains how Justice is mitigated because it stems from the ultimate purpose – the bestowal of good.**Part 2: Thus Arich Anpin’s intrinsic existence...** This explains how the severity of Zeir Anpin is accordingly mitigated through Arich Anpin.
+This proposition has two parts. **Part 1: The fact that...** This explains how Justice is mitigated because it stems from the ultimate purpose – the bestowal of good. **Part 2: Thus Arich Anpin’s intrinsic existence...** This explains how the severity of Zeir Anpin is accordingly mitigated through Arich Anpin.
 
 
 ###### Kalach Pitchei Chokhmah 93:5
@@ -21331,7 +21331,7 @@ This proposition has two parts.**Part 1: The fact that...** This explains how Ju
 
 
 חלק א:
-**היות המשפט עצמו יוצא רק מענין ההטבה הגמורה:** **הוא גורם מיתוק למשפט עצמו:** **כי סוף סוף כוונת המלך הוא רק להיטיב,** פירוש - היה יכול להיות שהרצון העליון היה רוצה דוקא לנהוג משפט ולא עוד, אז היה צריך לחזק אותו בכל צד, בין בצד ההטבה, בין בצד העונש. אבל כיון שהכוונה אינה אלא להביא ההטבה השלמה, ואדרבא, המשפט הוא עושה אותו רק לפי שהוא צריך לעשותו, ואם היה יכול לעשות בלאו הכי - היה עושה. הנה ודאי יכוון וישתדל להמתיק המשפט כל מה שאפשר. וזהו:
+**היות המשפט עצמו יוצא רק מענין ההטבה הגמורה: הוא גורם מיתוק למשפט עצמו: כי סוף סוף כוונת המלך הוא רק להיטיב,** פירוש - היה יכול להיות שהרצון העליון היה רוצה דוקא לנהוג משפט ולא עוד, אז היה צריך לחזק אותו בכל צד, בין בצד ההטבה, בין בצד העונש. אבל כיון שהכוונה אינה אלא להביא ההטבה השלמה, ואדרבא, המשפט הוא עושה אותו רק לפי שהוא צריך לעשותו, ואם היה יכול לעשות בלאו הכי - היה עושה. הנה ודאי יכוון וישתדל להמתיק המשפט כל מה שאפשר. וזהו:
 
 
 **Part 1: The fact that Justice emerges only for the sake of the bestowal of complete good mitigates that very Justice itself. For after all, the purpose of the King is only to bestow good…** The Supreme Will could have chosen to govern with Justice alone and nothing more. In that case He would have had to give full power to Justice on all sides – in bestowing good (upon only those who justly deserve it) and in inflicting punishment. However, since the goal is only to bestow complete good and He metes out Justice only because this is necessary to bestow complete good – for if He could have done it without this He would have done so – His intention is certainly to mitigate strict Justice to the fullest possible extent.
@@ -21342,10 +21342,10 @@ This proposition has two parts.**Part 1: The fact that...** This explains how Ju
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/93:6](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/93:6)
 
 
-**אלא שצריך המשפט כדי לבוא אל ההטבה השלמה:** **מה שאינו כן אם לא היה המשפט רק לנקום מן החוטאים,** שאז היתה הכוונה להחזיק המשפט. וזה מטבע הס"א, שכיון שאינה רוצה אלא להרע - מחזקת הרע בכל כח. אבל הרצון העליון, שכוונתו להיטיב, המשפט שהוא עושה אותו - כיון שצריך, אך הכוונה למתקו כנ"ל:
+**אלא שצריך המשפט כדי לבוא אל ההטבה השלמה: מה שאינו כן אם לא היה המשפט רק לנקום מן החוטאים,** שאז היתה הכוונה להחזיק המשפט. וזה מטבע הס"א, שכיון שאינה רוצה אלא להרע - מחזקת הרע בכל כח. אבל הרצון העליון, שכוונתו להיטיב, המשפט שהוא עושה אותו - כיון שצריך, אך הכוונה למתקו כנ"ל:
 
 
-**…except that Justice is necessary in order to attain the bestowal of good to perfection. This would not be so if the only purpose of Justice were to take vengeance upon the sinners.**For in that case the intention would have been to give full strength to Justice. That is the mark of the Other Side: since it only wants to harm, it gives full power to evil. (“The rebellion of the Other Side – though it has no power against God – lies in thinking that it has” – *Ginzey Ramchal* p. 41.). But the Supreme Will – whose intention is to bestow good – metes out Justice only because this is necessary, but the intention is to sweeten it, as stated above.
+**…except that Justice is necessary in order to attain the bestowal of good to perfection. This would not be so if the only purpose of Justice were to take vengeance upon the sinners.** For in that case the intention would have been to give full strength to Justice. That is the mark of the Other Side: since it only wants to harm, it gives full power to evil. (“The rebellion of the Other Side – though it has no power against God – lies in thinking that it has” – *Ginzey Ramchal* p. 41.). But the Supreme Will – whose intention is to bestow good – metes out Justice only because this is necessary, but the intention is to sweeten it, as stated above.
 
 
 ###### Kalach Pitchei Chokhmah 93:7
@@ -21415,7 +21415,7 @@ This proposition has two parts.**Part 1: The fact that...** This explains how Ju
 חלקי המאמר הזה ב'. ח"א, **כדי שיתקיים** וכו', והוא שצריך לפעמים להעביר שליטת הדין. ח"ב, **וזהו מה שמתגבר**, והוא ענין ההנהגה בין א"א לז"א לפי ענין זה:
 
 
-This proposition consists of two parts. **Part 1: In order for…** This explains that at times it is necessary to suspend the rule of Judgment.**Part 2: This is when…**This explains the consequent governmental relationship between Arich and Zeir Anpin.
+This proposition consists of two parts. **Part 1: In order for…** This explains that at times it is necessary to suspend the rule of Judgment. **Part 2: This is when…** This explains the consequent governmental relationship between Arich and Zeir Anpin.
 
 
 ###### Kalach Pitchei Chokhmah 94:5
@@ -21427,7 +21427,7 @@ This proposition consists of two parts. **Part 1: In order for…** This explain
 **כדי שיתקיים העולם - הוצרך שלפעמים תגבר ההטבה על המשפט,** שאף על פי שרצה הרצון העליון שתהיה הנהגת העולם במשפט, אך צפה מתחלה שלא (ש)יכלו הבריות לעמוד בו, ושם ענין זה בהנהגה - שלפעמים יתגבר החסד לגמרי, ויעביר הנהגת הדין לגמרי. אך לא בכל ענין, אלא לזמן מיוחד ודברים מיוחדים. וגם זה אף על פי כן הולך לפי המשפט,
 
 
-**In order for the world to survive it is sometimes necessary for beneficence to prevail over Justice…**Even though the Supreme Will wanted the world to be governed with Justice, He saw from the beginning that the creations would be unable to endure such Justice. Accordingly, He instituted as part of the governmental order that at times Kindness should prevail completely and altogether suspend the rule of Justice. However this does not apply at all times but only at certain specific times and junctures, and moreover, even this still follows the principle of Justice.
+**In order for the world to survive it is sometimes necessary for beneficence to prevail over Justice…** Even though the Supreme Will wanted the world to be governed with Justice, He saw from the beginning that the creations would be unable to endure such Justice. Accordingly, He instituted as part of the governmental order that at times Kindness should prevail completely and altogether suspend the rule of Justice. However this does not apply at all times but only at certain specific times and junctures, and moreover, even this still follows the principle of Justice.
 
 
 ###### Kalach Pitchei Chokhmah 94:6
@@ -21508,7 +21508,7 @@ For the commandments are divided into two kinds. There are some commandments who
 חלקי המאמר הזה ב'. ח"א, **כיון שז"א** וכו', והיא הקדמה שצריד להבחין בא"א - ענין הנהגה זאת שהוא מנהג את ז"א, שהוא דבר חוץ מהנהגתו לפי עצמו. ח"ב, **בסדר הנהגתו** וכו', לבאר שורש זה, מהו בו:
 
 
-The proposition has two parts: **Part 1: Since Zeir Anpin…** This introductory premise states that we must understand the governmental mode with which Arich Anpin governs Zeir Anpin as something separate from Arich Anpin’s own intrinsic mode of government.**Part 2: In connection with Arich’s…** This explains where this root lies in Arich Anpin.
+The proposition has two parts: **Part 1: Since Zeir Anpin…** This introductory premise states that we must understand the governmental mode with which Arich Anpin governs Zeir Anpin as something separate from Arich Anpin’s own intrinsic mode of government. **Part 2: In connection with Arich’s…** This explains where this root lies in Arich Anpin.
 
 
 ###### Kalach Pitchei Chokhmah 95:5
@@ -21520,7 +21520,7 @@ The proposition has two parts: **Part 1: Since Zeir Anpin…** This introductory
 **כיון שז"א יוצא מא"א, על כן נבין בא"א שני דברים,** כי כל מעשה הנמצא במציאות, צריך שיהיה נרשם באור אחד, אם מעשה כללי - באור בפני עצמו, ואם תנאי מעשה - בחלקי האור הכללי. אם כן כיון שמלבד מה שמנהיג (ב)א"א מצד עצמו, נוסף בו דבר אחר - שגם הוא מוציא הז"א. על כן צריך שתמצא בו בחינה אחת שיהיה שורש לזה בפרט:
 
 
-**Part 1: Since Zeir Anpin emerges from Arich Anpin, we must therefore understand two things about Arich Anpin.**Every function in existence must be traced to a particular light. If it is a general function – a unique governmental mode that does not depend on some other mode – then it must be traced to a light of its own. However, if it is a governmental mode that depends on some other mode, then it must be rooted in one of the parts of the general light from which it stems. Accordingly, since in addition to Arich Anpin’s intrinsic mode of government it also generates Zeir Anpin, Arich Anpin must necessarily contain a certain aspect that is the specific root of this.
+**Part 1: Since Zeir Anpin emerges from Arich Anpin, we must therefore understand two things about Arich Anpin.** Every function in existence must be traced to a particular light. If it is a general function – a unique governmental mode that does not depend on some other mode – then it must be traced to a light of its own. However, if it is a governmental mode that depends on some other mode, then it must be rooted in one of the parts of the general light from which it stems. Accordingly, since in addition to Arich Anpin’s intrinsic mode of government it also generates Zeir Anpin, Arich Anpin must necessarily contain a certain aspect that is the specific root of this.
 
 
 ###### Kalach Pitchei Chokhmah 95:6
@@ -21531,7 +21531,7 @@ The proposition has two parts: **Part 1: Since Zeir Anpin…** This introductory
 **אחד - עניני הנהגתו לפי ענינו, פירוש, לפי מה שהוא מנהיג לפי עצמו - הנהגת החסד שלו,** מה שהוא מיטיב לכל, מה שאינו רוצה שום רע. ועל פי הדבר הזה יהיו בו ודאי סדרים ותיקונים, כמו שצריך להיות לכל אור לפי המחוקק בו. כי כפי חק האורות נמצאים להם סדרים הרבה, ותיקונים, להספיק להוציא פעולותיהם לאורה, (בכל) [לכל] מי שצריך לקבלה: **ואחד - מה שהוא שורש מוציא הז"א,** גם לזה יהיו סדרים ותיקונים לפי חק זה:
 
 
-**The first is those aspects of Arich’s government that are bound up with its own intrinsic nature: how Arich governs according to what it is in itself in its own governmental mode of Kindness.** The intrinsic nature of Arich Anpin is to bestow good on all and to desire no evil whatever. Accordingly Arich Anpin certainly contains corresponding arrangements and repairs, just as is necessarily the case in every light depending on the governmental law instituted in it. For depending on their law of operation, the lights have many different arrangements and repairs in order to be able to execute their functions and radiate their light to all who need it.**The second is Arich Anpin as the root that generates Zeir Anpin.** This too requires arrangements and repairs in accordance with this law.
+**The first is those aspects of Arich’s government that are bound up with its own intrinsic nature: how Arich governs according to what it is in itself in its own governmental mode of Kindness.** The intrinsic nature of Arich Anpin is to bestow good on all and to desire no evil whatever. Accordingly Arich Anpin certainly contains corresponding arrangements and repairs, just as is necessarily the case in every light depending on the governmental law instituted in it. For depending on their law of operation, the lights have many different arrangements and repairs in order to be able to execute their functions and radiate their light to all who need it. **The second is Arich Anpin as the root that generates Zeir Anpin.** This too requires arrangements and repairs in accordance with this law.
 
 
 ###### Kalach Pitchei Chokhmah 95:7
@@ -21554,7 +21554,7 @@ The proposition has two parts: **Part 1: Since Zeir Anpin…** This introductory
 **אין אנו חושבים אלא גולגלתא ומוחא,** שני ענינים אלו מצאנו בשני האדרות - רבא וזוטא. באדרא רבא אינו מזכיר אלא גולגלתא ומוחא שבתוכה, ושם מזכיר בפרט כל התיקונים של שערות, של חוטמא, הכל כמבואר שם, כל תיקון ותיקון בפני עצמו באר היטב. ובאדרא זוטא מזכיר תלת רישין, ואינו מאריך בתיקונים, אלא מקצר, ומזכירם כולם רק להכניסם תחת ההקדמה שמודיע שם.
 
 
-**…we reckon only the Skull and the Brain…** Both these aspects are mentioned in both *Idras* – the *Idra Rabba* and *Idra Zuta*. The *Idra Rabba* speaks only of the Skull and the Brain within it (mentioning the Cavity only as the membrane of the concealed brain), while specifying in detail all the repairs instituted in the hairs and nose, explaining each institution individually in full (see*Idra Rabba* p. 128b). On the other hand the *Idra Zuta* mentions Three Heads and does not speak at any length about the repairs, making only brief reference to them in order to bring them under the overall premise discussed there. (*Idra Zuta*p. 288a, and see *Etz Chayim*, *Shaar Arich Anpin* ch. 3: “the Three Heads include the Cavity”.)
+**…we reckon only the Skull and the Brain…** Both these aspects are mentioned in both *Idras* – the *Idra Rabba* and *Idra Zuta*. The *Idra Rabba* speaks only of the Skull and the Brain within it (mentioning the Cavity only as the membrane of the concealed brain), while specifying in detail all the repairs instituted in the hairs and nose, explaining each institution individually in full (see *Idra Rabba* p. 128b). On the other hand the *Idra Zuta* mentions Three Heads and does not speak at any length about the repairs, making only brief reference to them in order to bring them under the overall premise discussed there. (*Idra Zuta* p. 288a, and see *Etz Chayim*, *Shaar Arich Anpin* ch. 3: “the Three Heads include the Cavity”.)
 
 
 ###### Kalach Pitchei Chokhmah 95:9
@@ -21587,7 +21587,7 @@ However inasmuch as Arich Anpin is the root of Zeir Anpin – the governmental o
 אלא שצריך לרדת ולהשתלשל מדרגה אחר מדרגה, עד שיגיע למקומו ממש, שהוא ז"א, וכמו שנבאר זה הענין לקמן באר היטב בס"ד. וזהו מה שמפורש באדרא זוטא, ואין הכוונה שם לסדר תיקוני הא"א, אלא להראות איך כל התיקונים מסכימים גם כן לזה - להיות שורש לז"א, וכמפורש שם בהדיא:
 
 
-From here the developmental chain must descend level by level until it reaches the actual place of Kindness-Judgment-Mercy on the level of Zeir Anpin, as will be fully explained below with the help of Heaven (see Openings 105 114). This is what is discussed in the *Idra Zuta*, where the intention is not to set out the repairs of Arich Anpin but only to show that they are also all consistent with Arich Anpin’s being the root of Zeir Anpin, as explained there explicitly. (This is why it is only in the *Idra Zuta* that Abba and Imma are mentioned, since their role is to transfer the influence descending from Arich Anpin to Zeir Anpin.)
+From here the developmental chain must descend level by level until it reaches the actual place of Kindness-Judgment-Mercy on the level of Zeir Anpin, as will be fully explained below with the help of Heaven (see Openings 105 & 114). This is what is discussed in the *Idra Zuta*, where the intention is not to set out the repairs of Arich Anpin but only to show that they are also all consistent with Arich Anpin’s being the root of Zeir Anpin, as explained there explicitly. (This is why it is only in the *Idra Zuta* that Abba and Imma are mentioned, since their role is to transfer the influence descending from Arich Anpin to Zeir Anpin.)
 
 
 ###### Kalach Pitchei Chokhmah 95:12
@@ -21598,7 +21598,7 @@ From here the developmental chain must descend level by level until it reaches t
 **עם שאר תיקוניהם לפי פעולותיהם** - שאר התיקונים הנזכרים שם עם הפעולות שלהם, שהם כולם מיתוקי דינים: **בסוד הגברת החסד,** כל אלה הם לפי הענין הזה של הגברת החסד, כי אינם אלא מיתוקים:
 
 
-**…together with the other repairs relating to their functions…** The other repairs mentioned there together with their functions are all bound up with the mitigation of stern judgments.**…in increasing the strength of Kindness.** They all serve to increase the strength of Kindness, for they are nothing but forces of mitigation.
+**…together with the other repairs relating to their functions…** The other repairs mentioned there together with their functions are all bound up with the mitigation of stern judgments. **…in increasing the strength of Kindness.** They all serve to increase the strength of Kindness, for they are nothing but forces of mitigation.
 
 
 ###### Kalach Pitchei Chokhmah 95:13
@@ -21667,7 +21667,7 @@ From here the developmental chain must descend level by level until it reaches t
 חלקי המאמר הזה ב'. ת"א, **התלבשות,** והוא ביאור סוד התלבשות ע"י בא"א. ח"ב, **ובזה הוא עומד** וכו', והוא לפרש איד אצילות נקרא שהוא תחת א"ק:
 
 
-The proposition consists of two parts.**Part 1: Atik Yomin is clothed…** This explains the concept of Atik Yomin being clothed in Arich Anpin.**Part 2: In this respect…** This explains in what respect Atzilut is said to be *under* Adam Kadmon.
+The proposition consists of two parts. **Part 1: Atik Yomin is clothed…** This explains the concept of Atik Yomin being clothed in Arich Anpin. **Part 2: In this respect…** This explains in what respect Atzilut is said to be *under* Adam Kadmon.
 
 
 ###### Kalach Pitchei Chokhmah 96:6
@@ -21702,7 +21702,7 @@ The proposition consists of two parts.**Part 1: Atik Yomin is clothed…** This 
 **ובזה הוא עומד תחת הנהגת א"ק,** זהו שאנו אומרים - שא"ק הוא למעלה, ואצילות מתחת לרגליו, והלא אמרנו שהוא הזיו שלו. אם כן מה ענינו להיות תחתיו,
 
 
-**Part 2: In this respect Arich Anpin stands under the rule of Adam Kadmon…**Here we are saying that Adam Kadmon is above, while Atzilut is below the legs of Adam Kadmon (see *Etz Chayim*, *Shaar* 3, *Seder Atzilut*). However, we said earlier that Atzilut is the *radiance* of Adam Kadmon (Opening 32). If that is the case, why do we say that Atzilut is *under* Adam Kadmon? (Why is Atzilut not said to be *in front* of Adam Kadmon, since it emerges from the radiance emitting from the face of Adam Kadmon through the Ears, Nose, Mouth and Eyes?)
+**Part 2: In this respect Arich Anpin stands under the rule of Adam Kadmon…** Here we are saying that Adam Kadmon is above, while Atzilut is below the legs of Adam Kadmon (see *Etz Chayim*, *Shaar* 3, *Seder Atzilut*). However, we said earlier that Atzilut is the *radiance* of Adam Kadmon (Opening 32). If that is the case, why do we say that Atzilut is *under* Adam Kadmon? (Why is Atzilut not said to be *in front* of Adam Kadmon, since it emerges from the radiance emitting from the face of Adam Kadmon through the Ears, Nose, Mouth and Eyes?)
 
 
 ###### Kalach Pitchei Chokhmah 96:9
@@ -21839,7 +21839,7 @@ Thus we are saying that by clothing itself in Arich Anpin, Atik Yomin strengthen
 **הכל הוא לפי מה שיהיה בנצחיות,** מאלף השביעי והלאה. כי הכל נקרא נצחיות, כיון שאין עוד מיתה. אך בזה הזמן יש לחלק בין זמן העליות, והוא עד אלף העשירי, שמגיעים לאורות דע"ב. וזמן הנצחיות אחר שקבעו הדברים, שהוא לנצח נצחים:
 
 
-**…everything is as it will be in eternity**– from the seventh millennium and onwards. For these millennia are all called eternity since there will be no more death. However, within this period one must distinguish between the time of ascents, which is up to the tenth millennium, when they reach the lights of AV, and the time of eternity, after things are firmly fixed. This will be for ever and for all eternity. (See *Daat Tevunot* pp. 253-5.)
+**…everything is as it will be in eternity** – from the seventh millennium and onwards. For these millennia are all called eternity since there will be no more death. However, within this period one must distinguish between the time of ascents, which is up to the tenth millennium, when they reach the lights of AV, and the time of eternity, after things are firmly fixed. This will be for ever and for all eternity. (See *Daat Tevunot* pp. 253-5.)
 
 
 ###### Kalach Pitchei Chokhmah 97:8
@@ -21942,7 +21942,7 @@ The answer is that when Malchut of Adam Kadmon becomes Atik, it also stands leve
 חלקי המאמר הזה ב'. ח"א, **עד ענין** וכו', והוא איך שהעבודה אינו אלא מאצילות ולמטה. ח"ב, **על כן עתיק** וכו', והוא ענין העבודה שהולך לנצחיות לסוד השכר:
 
 
-The proposition consists of two parts.**Part 1: Until…** The place of service is from Atzilut and below. **Part 2: Therefore, since…** How the service ascends to eternity, which is the level of the reward.
+The proposition consists of two parts. **Part 1: Until…** The place of service is from Atzilut and below. **Part 2: Therefore, since…** How the service ascends to eternity, which is the level of the reward.
 
 
 ###### Kalach Pitchei Chokhmah 98:5
@@ -22118,10 +22118,10 @@ Thus the actual repair in MaH and BaN brought about through man’s deeds elicit
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/98:20](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/98:20)
 
 
-**יהיה נשלם כל הצריך בחיבור מ"ה וב"ן:** **ונקבע מה שצריך לכל הנצחיות להיות לפי מעשה שעשו בני האדם,** שסוף הפעולה מגעת שם על דרך הנ"ל:
+**יהיה נשלם כל הצריך בחיבור מ"ה וב"ן: ונקבע מה שצריך לכל הנצחיות להיות לפי מעשה שעשו בני האדם,** שסוף הפעולה מגעת שם על דרך הנ"ל:
 
 
-**…everything necessary in the interconnection of MaH and BaN will be complete and what is necessary will be fixed for all eternity according to the deeds performed by man.**The end effect reaches eternity in the way explained above.
+**…everything necessary in the interconnection of MaH and BaN will be complete and what is necessary will be fixed for all eternity according to the deeds performed by man.** The end effect reaches eternity in the way explained above.
 
 
 ###### Kalach Pitchei Chokhmah 98:21
@@ -22179,7 +22179,7 @@ Thus the actual repair in MaH and BaN brought about through man’s deeds elicit
 **רדל"א הוא סוד חיבורי מ"ה וב"ן למעלה, מקור לכל ההנהגה,** הוא מה שכתבתי, שמקור ההנהגה הוא בסוד חיבור מ"ה וב"ן, וזהו רדל"א:
 
 
-**The Unknown Head – foundation of the interconnections of MaH and BaN above – is the source of the entire governmental order.** This states what I discussed above (Openings 85 96): the source of the governmental order that rules during the six thousand years of the duration of this world lies in the mystery of the interconnection of MaH and BaN, which is rooted in the Unknown Head. (The first connection of MaH and BaN is in the Unknown Head, and this is the source of all their interconnections in building the Partzufim of Atzilut, which make up the governmental order of the six thousand years.)
+**The Unknown Head – foundation of the interconnections of MaH and BaN above – is the source of the entire governmental order.** This states what I discussed above (Openings 85 & 96): the source of the governmental order that rules during the six thousand years of the duration of this world lies in the mystery of the interconnection of MaH and BaN, which is rooted in the Unknown Head. (The first connection of MaH and BaN is in the Unknown Head, and this is the source of all their interconnections in building the Partzufim of Atzilut, which make up the governmental order of the six thousand years.)
 
 
 ###### Kalach Pitchei Chokhmah 99:5
@@ -22259,7 +22259,7 @@ Thus the actual repair in MaH and BaN brought about through man’s deeds elicit
 אחר שביארנו הקשר הזה של ההנהגות, היה צריך לתשלום זה לבאר ההלבשה בפרט, של עתיק בא"א, למה בכח"ב יש ג' ספירות שלמות, ובחג"ת נה"י רק פרקי ספירה אחת. וזהו מה שנפרש עתה בהקדמה כללית בכל עניני ההתלבשות:
 
 
-*In order to complete our explanation of the link between the present governmental order and that of eternity it would be necessary to explain in detail how Atik is clothed in Arich Anpin – why Keter, Chochmah and Binah of Arich each clothe one whole Sefirah of Atik (Chessed, Gevurah and Tiferet respectively) while Chessed-Gevurah-Tiferet-Netzach-Hod-Yesod of Arich in each case clothe only certain parts or limbs of the Sefirot of Netzach-Hod-Yesod-Malchut of Atik clothed within them (see*Mevo Shearim*3:2:2). This is what we will now explain through a general introduction relating to all aspects of the phenomenon whereby one power clothes itself in another.*
+*In order to complete our explanation of the link between the present governmental order and that of eternity it would be necessary to explain in detail how Atik is clothed in Arich Anpin – why Keter, Chochmah and Binah of Arich each clothe one whole Sefirah of Atik (Chessed, Gevurah and Tiferet respectively) while Chessed-Gevurah-Tiferet-Netzach-Hod-Yesod of Arich in each case clothe only certain parts or limbs of the Sefirot of Netzach-Hod-Yesod-Malchut of Atik clothed within them (see* Mevo Shearim *3:2:2). This is what we will now explain through a general introduction relating to all aspects of the phenomenon whereby one power clothes itself in another.*
 
 
 ###### Kalach Pitchei Chokhmah 100:4
@@ -22270,7 +22270,7 @@ Thus the actual repair in MaH and BaN brought about through man’s deeds elicit
 חלקי המאמר הזה ב'. ח"א, **חילוקי** וכו', זהו הקדמה בעניך התלבשות. ח"ב, **אך טעם** וכו', היא אזהרה בעניך הקדמה זאת:
 
 
-This proposition consists of two parts: **Part 1: Differences…** This is a fundamental premise relating to clothing.**Part 2: However, as to the reason…**This is a qualification with regard to this premise.
+This proposition consists of two parts: **Part 1: Differences…** This is a fundamental premise relating to clothing. **Part 2: However, as to the reason…** This is a qualification with regard to this premise.
 
 
 ###### Kalach Pitchei Chokhmah 100:5
@@ -22338,7 +22338,7 @@ We must always compare one garment to another in terms of which one clothes a gr
 **אך טעם הערך הוא - כי זהו המצטרך לפי הכוונה הכללית,** אין צריך לבקש טעם על זה, כי כבר אמרנו, כל מה שהוא בבנין - אין מבקשים טעם. אדרבא, מהבנין שאנו רואים שהוא כך - נילף מינה שזהו מה שצריך. ויותר נוכל להבין אחר כך דברים על פי ההקדמה של הבנין ההוא, ממה שנוכל להבין טעם לבנין ההוא. הבנין הוא המקובל בכל שיעוריו, וממנו נמשך כל ההנהגה.
 
 
-**Part 2: However, as to the reason for the degree of action in any given case – it is because this is what the overall purpose requires.** There is no need to look for a reason for this, for as discussed earlier (see Openings 14 15), we do not seek the reason for everything that exists in the overall structure. On the contrary, if we see that this is the way the structure is, we may infer that this is what is necessary, and afterwards we will be able to gain a better understanding of the nature of the building through application of our present premise. When we understand which parts of the wearer are clothed in which parts of the clothing, we can then infer the reason why the structure is so. The structure itself is something handed down by tradition in all its measurements and from it derives the entire governmental order.
+**Part 2: However, as to the reason for the degree of action in any given case – it is because this is what the overall purpose requires.** There is no need to look for a reason for this, for as discussed earlier (see Openings 14 &15), we do not seek the reason for everything that exists in the overall structure. On the contrary, if we see that this is the way the structure is, we may infer that this is what is necessary, and afterwards we will be able to gain a better understanding of the nature of the building through application of our present premise. When we understand which parts of the wearer are clothed in which parts of the clothing, we can then infer the reason why the structure is so. The structure itself is something handed down by tradition in all its measurements and from it derives the entire governmental order.
 
 
 ###### Kalach Pitchei Chokhmah 100:11
@@ -22419,7 +22419,7 @@ Indeed, we could find many valid reasons for these structures, but this is not o
 חלקי המאמר הזה ב'. ח"א, **הראש תמיד הוא,** והוא ענין הראש בפרצוף. ח"ב, **והיינו בסוד** וכו', הוא ביאור הקדמה הזאת:
 
 
-This proposition has two parts. **Part 1: The Head is always…** This defines the Head of a Partzuf.**Part 2: …that is, through the mystery…** This explains the above premise.
+This proposition has two parts. **Part 1: The Head is always…** This defines the Head of a Partzuf. **Part 2: …that is, through the mystery…** This explains the above premise.
 
 
 ###### Kalach Pitchei Chokhmah 101:6
@@ -22512,7 +22512,7 @@ This proposition has two parts. **Part 1: The Head is always…** This defines t
 אחר שנתבאר ענין הראש, נבאר עתה תיקוניו בא"א שאנו עוסקים:
 
 
-*Having explained the concept of the head in general terms, we will now discuss the specific arrangements or “repairs” (תיקונים,*tikkunim*) found in the Head of Arich Anpin, which is our present focus.*
+*Having explained the concept of the head in general terms, we will now discuss the specific arrangements or “repairs” (תיקונים,* tikkunim*) found in the Head of Arich Anpin, which is our present focus.*
 
 
 ###### Kalach Pitchei Chokhmah 102:4
@@ -22554,7 +22554,7 @@ This proposition consists of two parts. **Part 1: By the Head of Arich Anpin…*
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/102:7](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/102:7)
 
 
-**ובו הם הז' תיקוני רישא:** **והיינו כי כל הנהגת א"א תלויה בעתיק,** זהו כמו ששמעת איך עתיק עשוי לקשר כל ספירות א"א תחת א"ק, ולהעמידם בסוד המתקלא:
+**ובו הם הז' תיקוני רישא: והיינו כי כל הנהגת א"א תלויה בעתיק,** זהו כמו ששמעת איך עתיק עשוי לקשר כל ספירות א"א תחת א"ק, ולהעמידם בסוד המתקלא:
 
 
 **The Seven Repairs of the Head are found in Arich Anpin, and this is because the entire government of Arich Anpin depends upon Atik…** As you have already heard, the purpose of Atik is to bind all the Sefirot of Arich Anpin under Adam Kadmon and maintain them in the state of Balance. (This is through the Head of Atik, which contains the initial interconnection of MaH and BaN – see Opening 96.)
@@ -22565,7 +22565,7 @@ This proposition consists of two parts. **Part 1: By the Head of Arich Anpin…*
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/102:8](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/102:8)
 
 
-**ולכן ברישא דא"א עצמו שולטים הז' דעתיק,** **ופרטי תיקוניו,** היינו כי במקום השליטה הראשונה - שם צריך לעשות תיקון זה, ונשאר התיקון לכל הפרצוף:
+**ולכן ברישא דא"א עצמו שולטים הז' דעתיק, ופרטי תיקוניו,** היינו כי במקום השליטה הראשונה - שם צריך לעשות תיקון זה, ונשאר התיקון לכל הפרצוף:
 
 
 **For this reason the seven lower Sefirot of Atik rule in the Head of Arich Anpin through the various particular repairs therein deriving from Atik.** It is in the place where they first rule – in the Head – that this repair must be carried out, and it then extends to the entire Partzuf.
@@ -22588,7 +22588,7 @@ This proposition consists of two parts. **Part 1: By the Head of Arich Anpin…*
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/102:10](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/102:10)
 
 
-**ובפנים עושים בפרט, יען הם עשויים להאיר בפרט:** **וצריך שכל הארותיהם יהיו מתוקנים בתיקוני העתיק,** הכוונה היא לתקן הכל, ועל כן צריך שלא להניח החלקים לחוץ, אלא במקום שיש פרט - יהיו כל הפרטים מתוקנים:
+**ובפנים עושים בפרט, יען הם עשויים להאיר בפרט: וצריך שכל הארותיהם יהיו מתוקנים בתיקוני העתיק,** הכוונה היא לתקן הכל, ועל כן צריך שלא להניח החלקים לחוץ, אלא במקום שיש פרט - יהיו כל הפרטים מתוקנים:
 
 
 **…while in the Face they operate in detail, because the Face is made to shine in detail and all its radiations must be rectified through the repairs deriving from Atik.** The intention is to rectify everything. Accordingly the individual parts cannot be left out. Wherever there are detailed aspects, they must all be repaired. (Atik repairs the Head of Arich Anpin overall through the repair of the Skull and all the details individually through the repairs of the Face.)¹
@@ -22699,7 +22699,7 @@ footnotes:
 אחר שנתבאר מה שיש לבאר בפרטיות הנהגת א"א מצד עצמו, עתה נבאר להשלים ענין שורש ז"א. כבר נתבאר למעלה - לעיל פתחים כ"ג -כ"ד. ליסוד המתקן המצח. עי' פתחי חכמה ודעת סי' י"א ד"ה, התיקון הד' (שערי רמח"ל עמ' קמ"ט), שם סי' פ"ד ד"ה, והנה המצח (שם עמ' ר"כ). תיקונים חדשים עמ' קט"ו. סיכום קג, כל עניני א"א ענינם הגברת החסד, על ידי הימין שבו, ומיתוק הדינים על ידי השמאל שבו. המצחא כשהוא בהעלם ממתק הדינים, ובהגלותו - מעביר הדינים לגמרי, וזה ע"י כח יסוד דעתיק שבמצחא. שאר התיקונים בכוחם רק למתק הדינים. להשלים ענין שורש ז"א. ענין זה כבר מבואר לעיל בפתח צ"ה. כאן חוזר ומזכירו בסדר:
 
 
-*Having discussed Arich Anpin’s own intrinsic governmental mode as expressed in the Seven Repairs of the Head, we will now examine how Arich Anpin serves as the root of Zeir Anpin. (The Three Heads are the Skull and Brain, as discussed in Opening 102, and the Cavity, אווירא,*avira*, in between, which clothes Daat of Atik.)*
+*Having discussed Arich Anpin’s own intrinsic governmental mode as expressed in the Seven Repairs of the Head, we will now examine how Arich Anpin serves as the root of Zeir Anpin. (The Three Heads are the Skull and Brain, as discussed in Opening 102, and the Cavity, אווירא,* avira*, in between, which clothes Daat of Atik.)*
 
 
 ###### Kalach Pitchei Chokhmah 104:4
@@ -22710,7 +22710,7 @@ footnotes:
 חלקי המאמר הזה ב'. ח"א, **ענין ההנהגה,** והיא הקדמה בענין ההנהגה. ח"ב, **ולשורש ענין זה,** והוא ענין ג' רישין על פי זה:
 
 
-This proposition consists of two parts. **Part 1: The entire governmental order…**This is an introductory premise about the governmental order. **Part 2: At the root…** This discusses the Three Heads in Arich Anpin accordingly.
+This proposition consists of two parts. **Part 1: The entire governmental order…** This is an introductory premise about the governmental order. **Part 2: At the root…** This discusses the Three Heads in Arich Anpin accordingly.
 
 
 ###### Kalach Pitchei Chokhmah 104:5
@@ -22731,7 +22731,7 @@ This proposition consists of two parts. **Part 1: The entire governmental order�
 
 
 חלק ב:
-**ולשורש ענין זה נמצא בא"א:** **התחלקות התלת רישין,** זהו כמ"ש למעלה, שהנהגת המשפט עצמה יוצא מא"א:
+**ולשורש ענין זה נמצא בא"א: התחלקות התלת רישין,** זהו כמ"ש למעלה, שהנהגת המשפט עצמה יוצא מא"א:
 
 
 **Part 2: At the root of all this we find the division into the Three Heads in Arich Anpin…** As discussed earlier, the very governmental order based on Justice itself derives from Arich Anpin.
@@ -22814,7 +22814,7 @@ Accordingly the entire arousal comes from the Shechinah – in order to benefit 
 חלקי המאמר הזה ב'. ח"א, **שערות הראש** וכו' והוא ענין שערות הראש. ח"ב, **אך הדיקנא,** והוא שערות הדיקנא:
 
 
-The proposition consists of two parts. **Part 1: The Hairs of the Head…** This explains the nature of the Hairs of the Head.**Part 2: However, the Beard…** This explains the nature of the Hairs of the Beard.
+The proposition consists of two parts. **Part 1: The Hairs of the Head…** This explains the nature of the Hairs of the Head. **Part 2: However, the Beard…** This explains the nature of the Hairs of the Beard.
 
 
 ###### Kalach Pitchei Chokhmah 105:5
@@ -22897,7 +22897,7 @@ The proposition consists of two parts. **Part 1: The Hairs of the Head…** This
 זהו כלל בכל התיקונים, אך ענינו לפרש בו ענין תיקוני הדיקנא:
 
 
-*This is a general rule that applies to all the different repairs found in the Partzufim. Our purpose here is to understand how it applies to the Repairs of the Beard. (The 13 “Repairs” of the Beard of Arich Anpin – the 13 Attributes of Mercy, as signified by differing arrangements of the hairs in different locations of the beard – are elaborated in the*Idra Rabba*.)*
+*This is a general rule that applies to all the different repairs found in the Partzufim. Our purpose here is to understand how it applies to the Repairs of the Beard. (The 13 “Repairs” of the Beard of Arich Anpin – the 13 Attributes of Mercy, as signified by differing arrangements of the hairs in different locations of the beard – are elaborated in the* Idra Rabba*.)*
 
 
 ###### Kalach Pitchei Chokhmah 106:4
@@ -23021,10 +23021,10 @@ The proposition consists of two parts. **Part 1: The Hairs of the Head…** This
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/108:4](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/108:4)
 
 
-**הדיקנא מראה כח הפרצוף,** זה ענין הדרת פנים - זקן. וגם למטה הוא כך: **על כן בה מתגלה כח א"א:** **וכופה הדינים,** כי ענינו הוא להגביר החסד, ובהתגברו בכחו - ממתק הדינים: **ומכניע הקליפות,** כי הדינים הבלתי מתוקים הם נותנים כח לס"א, אך הדינים הממותקים, אדרבא, גורמים הכנעה לס"א:
+**הדיקנא מראה כח הפרצוף,** זה ענין הדרת פנים - זקן. וגם למטה הוא כך: **על כן בה מתגלה כח א"א: וכופה הדינים,** כי ענינו הוא להגביר החסד, ובהתגברו בכחו - ממתק הדינים: **ומכניע הקליפות,** כי הדינים הבלתי מתוקים הם נותנים כח לס"א, אך הדינים הממותקים, אדרבא, גורמים הכנעה לס"א:
 
 
-**The Beard shows the power of the Partzuf.** This is the concept of “the glory of the face is the beard” (*Shabbat* 152b), and this principle also applies in the lower world.**It is therefore through the Beard that the power of Arich Anpin…**– which is complete Kindness – **…is revealed, and this subdues the stern judgments…** The nature of Arich Anpin is to give sway to Kindness, and when Arich Anpin asserts its power, this sweetens and mitigates the stern judgments. **…and humbles the husks…** For as long as the stern judgments are unmitigated, they give power to the Other Side. But the mitigation of the stern judgments causes the humiliation of the Other Side. (For the Other Side is the agent that executes the stern judgments, and when they are sweetened, there is no need for the Other Side, which is thus humbled.)
+**The Beard shows the power of the Partzuf.** This is the concept of “the glory of the face is the beard” (*Shabbat* 152b), and this principle also applies in the lower world. **It is therefore through the Beard that the power of Arich Anpin…** – which is complete Kindness – **…is revealed, and this subdues the stern judgments…** The nature of Arich Anpin is to give sway to Kindness, and when Arich Anpin asserts its power, this sweetens and mitigates the stern judgments. **…and humbles the husks…** For as long as the stern judgments are unmitigated, they give power to the Other Side. But the mitigation of the stern judgments causes the humiliation of the Other Side. (For the Other Side is the agent that executes the stern judgments, and when they are sweetened, there is no need for the Other Side, which is thus humbled.)
 
 
 ###### Kalach Pitchei Chokhmah 108:5
@@ -23071,7 +23071,7 @@ The proposition consists of two parts. **Part 1: The Hairs of the Head…** This
 תירוץ סתירה לדברי הרב זללה"ה, שבמקום אחד נראה שיסוד דעתיק כלה ביסוד דא"א, ובמקום אחר נראה שכלה בת"ת:
 
 
-*This distinction makes it possible to resolve an apparent contradiction in the teachings of the ARI of blessed memory. In one place Yesod of Atik is said to end in Yesod of Arich Anpin (*Etz Chayim*,*Shaar Arich Anpin*ch. 1). Elsewhere, however, we find that Yesod of Atik ends in Tiferet of Arich Anpin (ibid.*Shaar HaMelachim*ch. 4). How the seeming contradiction is resolved will be explained in the next Opening.*
+*This distinction makes it possible to resolve an apparent contradiction in the teachings of the ARI of blessed memory. In one place Yesod of Atik is said to end in Yesod of Arich Anpin (*Etz Chayim*,* Shaar Arich Anpin *ch. 1). Elsewhere, however, we find that Yesod of Atik ends in Tiferet of Arich Anpin (ibid.* Shaar HaMelachim *ch. 4). How the seeming contradiction is resolved will be explained in the next Opening.*
 
 
 ###### Kalach Pitchei Chokhmah 109:4
@@ -23253,7 +23253,7 @@ Thus certain aspects of a given Partzuf derive from its intrinsic power as estab
 **או"א הם התפשטות חכמא סתימאה,** כי לפי שורש הוצאת הז"א - ח"ס היא הכוללת כל החד"ר שבכל התלת רישין,
 
 
-**Abba and Imma are an extension of Chochmah S’tima’ah, the Concealed Wisdom, through the columns of Kindness-Judgment-Mercy included therein…**Chochmah S’tima’ah is the root from which Zeir Anpin – the governmental order of Justice based on Kindness-Judgment-Mercy – emerges. As such, Chochmah S’tima’ah includes all the Kindness-Judgment-Mercy contained in all the Three Heads of Arich Anpin – for as the Third Head, Chochmah S’tima’ah includes what is in all three.
+**Abba and Imma are an extension of Chochmah S’tima’ah, the Concealed Wisdom, through the columns of Kindness-Judgment-Mercy included therein…** Chochmah S’tima’ah is the root from which Zeir Anpin – the governmental order of Justice based on Kindness-Judgment-Mercy – emerges. As such, Chochmah S’tima’ah includes all the Kindness-Judgment-Mercy contained in all the Three Heads of Arich Anpin – for as the Third Head, Chochmah S’tima’ah includes what is in all three.
 
 
 ###### Kalach Pitchei Chokhmah 111:5
@@ -23319,7 +23319,7 @@ See how all this is literally the root of Zeir Anpin. For Abba and Imma, which d
 **ונשרשים בסוד מזל נוצר ומזל נקה,** בדיקנא עצמה בזמן התפשטה. ונמצא שורש לשתי מדרגות האלה שהיו עתידים לצאת מכחה, והיינו מזל נוצר ומזל ונקה, שבהם כלולים כל הדיקנא. אחד - במזל "נוצר" בסוד זכר, ואחד - ב"ונקה" שהיא נקבה. וזה שורש לאו"א שיוצאים גם כן דו"ן, וניתן להם פעולתם, לזכר כראוי לו, וכפי המגיע אליו משרשו, ולנקבה כראוי לה, וכפי שמגיע לה משרשה:
 
 
-**Abba and Imma are rooted in the mystery of the Mazal of Notzer and the Mazal of Venakeh**– i.e. in the Beard itself when it spreads forth. The Beard is thus the root of these two levels that were to emerge through its power. The Mazal of Notzer and the Mazal of Venakeh essentially include the entire Beard. One of these two levels – Abba – is rooted in the Mazal of Notzer, the male aspect, and the other – Imma – in the Mazal of Venakeh, the female. Abba and Imma likewise come forth as male and female, and each has its own function – the male as befits it in accordance with its root, and likewise in the case of the female.
+**Abba and Imma are rooted in the mystery of the Mazal of Notzer and the Mazal of Venakeh** – i.e. in the Beard itself when it spreads forth. The Beard is thus the root of these two levels that were to emerge through its power. The Mazal of Notzer and the Mazal of Venakeh essentially include the entire Beard. One of these two levels – Abba – is rooted in the Mazal of Notzer, the male aspect, and the other – Imma – in the Mazal of Venakeh, the female. Abba and Imma likewise come forth as male and female, and each has its own function – the male as befits it in accordance with its root, and likewise in the case of the female.
 
 
 
@@ -23443,10 +23443,10 @@ So it is above: Abba and Imma both contain Zeir Anpin’s Mental Powers within t
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/113:4](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/113:4)
 
 
-**או"א עומדים בזיווגם תמיד למעלה:** **כדי שלא להפריד תיקון המוחין מצד השורש,** כבר שמעת איך עיקר ההנהגה תלויה במוחין. ואמנם אלו הם העולים והיורדים לצורך השכר והעונש בעולם, וכפי כח המוחין - כך כח ההשפעה.
+**או"א עומדים בזיווגם תמיד למעלה: כדי שלא להפריד תיקון המוחין מצד השורש,** כבר שמעת איך עיקר ההנהגה תלויה במוחין. ואמנם אלו הם העולים והיורדים לצורך השכר והעונש בעולם, וכפי כח המוחין - כך כח ההשפעה.
 
 
-**The interactive coupling of Abba and Imma above is continuous so as not to interrupt the proper functioning of the Mental Powers at root.**As discussed earlier, the governmental order depends on the Mental Powers in Zeir Anpin. These Mental Powers are liable to “ascend” (to be enhanced) or “descend” (to be diminished) as required for the allocation of reward and punishment in the world according to men’s deeds. And the strength of the flow of influence into the world is in proportion to the strength of these Mental Powers.
+**The interactive coupling of Abba and Imma above is continuous so as not to interrupt the proper functioning of the Mental Powers at root.** As discussed earlier, the governmental order depends on the Mental Powers in Zeir Anpin. These Mental Powers are liable to “ascend” (to be enhanced) or “descend” (to be diminished) as required for the allocation of reward and punishment in the world according to men’s deeds. And the strength of the flow of influence into the world is in proportion to the strength of these Mental Powers.
 
 
 ###### Kalach Pitchei Chokhmah 113:5
@@ -23637,7 +23637,7 @@ This proposition consists of two parts. **Part 1: The order in which… Part 2: 
 **דרך חיך וגרון,** שאין השפע נמשך מיד ממזלא ונקה אל או"א, אלא נכנס בגרון. והטעם הוא - כי הגרון דא"א הוא הכתר של או"א, ושם צריך ליכנס כדי ליכנס בתוך פנימיותם. ועל כן כשהגיע האור למזל ונקה - חוזר ונכנס בגרון לאו"א. אך מה שהולך לגרון - צריך שיעבור דרך החיך, שהוא הזכר של הגרון, שהוא חכמה, והגרון - בינה.
 
 
-**…by way of the Palate and Throat…** The flow is not channeled directly from the Mazal of Venakeh to Abba and Imma but enters into the Throat. The reason is that the Throat of Arich Anpin is Keter of Abba and Imma. (“Binah of Arich, which is in the Throat, becomes two crowns for Abba and Imma” – *Etz Chayim*,*Shaar Arich Anpin* ch. 2.) The flow must enter there in order to go into their interior. For this reason, when the light reaches the Mazal of Venakeh (the overall receiver of the 13 Repairs of the Beard), it returns, enters the Throat and from there goes to Abba and Imma. In entering the Throat it must pass by way of the Palate, which is the male aspect, i.e. Chochmah (of Binah), in relation to the Throat, which is Binah (of Binah).
+**…by way of the Palate and Throat…** The flow is not channeled directly from the Mazal of Venakeh to Abba and Imma but enters into the Throat. The reason is that the Throat of Arich Anpin is Keter of Abba and Imma. (“Binah of Arich, which is in the Throat, becomes two crowns for Abba and Imma” – *Etz Chayim*, *Shaar Arich Anpin* ch. 2.) The flow must enter there in order to go into their interior. For this reason, when the light reaches the Mazal of Venakeh (the overall receiver of the 13 Repairs of the Beard), it returns, enters the Throat and from there goes to Abba and Imma. In entering the Throat it must pass by way of the Palate, which is the male aspect, i.e. Chochmah (of Binah), in relation to the Throat, which is Binah (of Binah).
 
 
 ###### Kalach Pitchei Chokhmah 114:8
@@ -23845,7 +23845,7 @@ This proposition has two parts. **Part 1: The root…** Zeir Anpin and Nukva are
 
 
 *Having introduced the subject of Zeir Anpin and Nukva in general we must now examine them in detail, beginning with Zeir Anpin’s Mental Powers – Chochmah-Binah-Daat – and everything related to this.*
- *“…Netzach-Hod-Yesod of Imma change from their original nature to become ‘bone of his bones and flesh of his flesh’ of Zeir Anpin himself and are literally like his own body” –*Etz Chayim*,*Shaar HaMochin deTzelem*ch. 1. “And Tiferet of Arich Anpin turns into the Keter and Skull of Zeir Anpin” – ibid.*Shaar Arich Anpin*ch. 7.*
+ *“…Netzach-Hod-Yesod of Imma change from their original nature to become ‘bone of his bones and flesh of his flesh’ of Zeir Anpin himself and are literally like his own body” –* Etz Chayim*,* Shaar HaMochin deTzelem *ch. 1. “And Tiferet of Arich Anpin turns into the Keter and Skull of Zeir Anpin” – ibid.* Shaar Arich Anpin *ch. 7.*
 
 
 ###### Kalach Pitchei Chokhmah 116:4
@@ -24547,7 +24547,7 @@ The proposition divides into three parts. **Part 1: From the outset…** This pr
 **מתחלה נבנה הז"א בסוד עשר ספירות,** כי שני ענינים סותרים נמצאו בדברי הרב זללה"ה, במקום אחד אומר שבעיבור הוא בה"י, וביניקה חג"ת, ובמקום אחד הוא אומר שבעיבור נתקנו חב"ד חג"ת נצח, ונשאר הי"ם ליברר.
 
 
-**Part 1: From the outset Zeir Anpin was built as Ten Sefirot…**Two apparently contradictory teachings are found in the writings of the ARI of blessed memory. In one place it states that during Pregnancy Netzach-Hod-Yesod are repaired, while Chessed-Gevurah-Tiferet are repaired during Suckling (*Etz Chayim*, *Shaar Pirkey HaTzelem* chs 1-3). Elsewhere, however, it states that during the Pregnancy it is Chochmah-Binah-Daat, Chessed-Gevurah-Tiferet and Netzach that are repaired – leaving Hod-Yesod-Malchut still to be cleansed (*Etz Chayim*, *Shaar RaPaCh* chs 5-6).
+**Part 1: From the outset Zeir Anpin was built as Ten Sefirot…** Two apparently contradictory teachings are found in the writings of the ARI of blessed memory. In one place it states that during Pregnancy Netzach-Hod-Yesod are repaired, while Chessed-Gevurah-Tiferet are repaired during Suckling (*Etz Chayim*, *Shaar Pirkey HaTzelem* chs 1-3). Elsewhere, however, it states that during the Pregnancy it is Chochmah-Binah-Daat, Chessed-Gevurah-Tiferet and Netzach that are repaired – leaving Hod-Yesod-Malchut still to be cleansed (*Etz Chayim*, *Shaar RaPaCh* chs 5-6).
 
 
 ###### Kalach Pitchei Chokhmah 121:7
@@ -24566,7 +24566,7 @@ To resolve this apparent contradiction, it must be understood that two things ha
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/121:8](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/121:8)
 
 
-ואז נבנה בע"ס, מה שבתחלה לא היה אלא ו"ק. וזהו ג"כ:**שמתקשרים המוחין על ו"ק, שלא היו מאירים כן בעולם התהו.** **ונקרא שיש לו נה"י בקביעות,** כאן נשלם בע"ס, שהמוחין נקשרים, מה שלא היה תחלה.
+ואז נבנה בע"ס, מה שבתחלה לא היה אלא ו"ק. וזהו ג"כ:**שמתקשרים המוחין על ו"ק, שלא היו מאירים כן בעולם התהו. ונקרא שיש לו נה"י בקביעות,** כאן נשלם בע"ס, שהמוחין נקשרים, מה שלא היה תחלה.
 
 
 Thus having initially in the World of Desolation consisted of only the Six Directions, Zeir Anpin was now from the very outset of the repair – the beginning of the Pregnancy – built as Ten Sefirot **…through the binding together of the Mental Powers over the Six Directions – for they did not radiate in this way in the World of Desolation.** It is now that Zeir Anpin becomes complete with the full complement of Ten Sefirot, because the Mental Powers are bound up with the body, which was not the case at first.
@@ -24611,7 +24611,7 @@ Rather, as we have said, the sifting and selection of all the Ten Sefirot of Zei
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/121:12](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/121:12)
 
 
-**ונקרא שיש לו נה"י בקביעות,** **והשאר צריך עדיין להתגלות בפועל:** והוא מבואר כמ"ש.
+**ונקרא שיש לו נה"י בקביעות, והשאר צריך עדיין להתגלות בפועל:** והוא מבואר כמ"ש.
 
 
 **Zeir Anpin is then described as being in fixed possession of Netzach-Hod-Yesod, while the others still need to be revealed in actuality.** This should be clear in the light of what I have written.
@@ -24710,7 +24710,7 @@ What was built during the Pregnancy is completed during the first twenty-four mo
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/121:21](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/121:21)
 
 
-**ומיד שיוצא מאימא - נמצאים בו חג"ת בקביעות,** **ונקרא שהולכים ומזדמנים לבוא חב"ד:**
+**ומיד שיוצא מאימא - נמצאים בו חג"ת בקביעות, ונקרא שהולכים ומזדמנים לבוא חב"ד:**
 
 
 **Immediately on coming forth from Imma, Zeir Anpin is in fixed possession of Chessed-Gevurah-Tiferet, and we say that Chochmah-Binah-Daat are in the process of coming.**
@@ -24884,7 +24884,7 @@ Thus indeed **…the initial purification is not truly complete…** Although at
 **ומיד שיוצא - מתחילים האורות לפעול,** וכן רואים למטה, שהולד פועל מיד אחר צאתו, אך אינם פעולות שלמות בדעת שלמה. וזה ר"ל למעלה - שהפעולות אינם שלמות לפי תיקון האורות העליונים:
 
 
-**As soon as he comes forth, his lights begin to act.** **However their actions are not complete…** We see the same below: the newborn baby is active immediately after coming out, but his actions are incomplete and without full intention. Likewise above, the actions of the lights of Zeir Anpin are incomplete without the repairs they are to receive from the supernal lights.
+**As soon as he comes forth, his lights begin to act. However their actions are not complete…** We see the same below: the newborn baby is active immediately after coming out, but his actions are incomplete and without full intention. Likewise above, the actions of the lights of Zeir Anpin are incomplete without the repairs they are to receive from the supernal lights.
 
 
 ###### Kalach Pitchei Chokhmah 122:6
@@ -24965,7 +24965,7 @@ This proposition has two parts. **Part 1: Expanding Judgment…** This is what c
 **וגורם לאורות שלא יוכלו להוציא אורם בהרחבה, כשהוא** שולט באור אחד - גורם לו שלא ירחיב כחותיו: **בכל כחם השלם,** מניעה זאת היא חסרון השלמות, וכשהולכת לה - נקרא שמשתלם האור ההוא. ומכח זה נשער מצבי האורות מתחלתם עד השתלמם, פירוש - מזמן שהמניעה גורמת, עד שכלתה ללכת לה:
 
 
-**…by preventing the lights from radiating widely…**When Judgment rules in a given light, this prevents its innate powers from expanding. **…with their full force.** This limitation is a lack of completeness, and when it departs, we say that the light in question becomes complete. This enables us to measure the different states of the lights from their inception until their completion – i.e. from the time the limitation has an effect until it departs altogether.
+**…by preventing the lights from radiating widely…** When Judgment rules in a given light, this prevents its innate powers from expanding. **…with their full force.** This limitation is a lack of completeness, and when it departs, we say that the light in question becomes complete. This enables us to measure the different states of the lights from their inception until their completion – i.e. from the time the limitation has an effect until it departs altogether.
  (Pregnancy and immaturity are thus explained as being the outcome of Judgment – for the active influence could have conferred maturity from the outset had not the power of Judgment prevented it. All the different states of deficiency and completeness depend on the intensification or removal of restraint, and can therefore be measured according to the degree of the restraint that rules or is negated.)
 
 
@@ -25148,7 +25148,7 @@ Nevertheless Zeir Anpin’s Chochmah, Binah and Daat are found to be double in t
 **ולכן הוא יש לו להתפשט יותר מכל שאר המוחין,** זה התפשטות החסדים בז"א, והגבורות בנוק', כמפורש במקומו:
 
 
-**Part 2: Accordingly Daat can spread further than all the other Mental Powers.**The spread of Daat comes about through the spread of the Five Kindnesses to all the Sefirot of Zeir Anpin and of the Five Strengths to those of Nukva, as will be discussed in due course (see Opening 126).
+**Part 2: Accordingly Daat can spread further than all the other Mental Powers.** The spread of Daat comes about through the spread of the Five Kindnesses to all the Sefirot of Zeir Anpin and of the Five Strengths to those of Nukva, as will be discussed in due course (see Opening 126).
 
 
 ###### Kalach Pitchei Chokhmah 124:13
@@ -25159,7 +25159,7 @@ Nevertheless Zeir Anpin’s Chochmah, Binah and Daat are found to be double in t
 **כי שאר המוחין,** כשנקח הסדר עם מה שכתבנו למעלה, נראה כי חו"ב, ר"ל ב' הרכבות של אבא ושל אי' - אין התפשטות צורך בהם, אלא שיהיו כך במציאות -: **עומדים בתוך כליהם, כי די להם להמצא בז"א,** כי כן הוא דרך המצא המוחין, וכדלקמן בהבחנה: **ולעמוד בקו שלהם,** כי זה ודאי, כל עניני אבא נמשכים ע"פ הימין, ואימא ע"פ השמאל, על כן אלה יעמדו בתוך כליהם, כמשפט המוחין. שכיון שהם האורות העליונים שבאים להנהיג את ז"א, צריך שיעמדו במשפט הסתירם והעלימם. והוא עניני המצאם בתוך לבושים, כל אחד בקו שלו.
 
 
-**For the other Mental Powers…** When we consider the way things are ordered in the light of our discussion above, we can see that once Abba and Imma are engrafted in Zeir Anpin’s Chochmah and Binah there is no need for them to spread. It is enough that they are present and **…remain within their vessels since it is enough that they exist in Zeir Anpin…**– for this is the way of the Mental Powers when they are present – **…and stand in their respective columns...** Certainly all aspects of Abba incline to the right and all aspects of Imma to the left, and these two therefore remain in their vessels according to the law of the Mental Powers. Since they are higher lights that come to direct Zeir Anpin, they are too exalted to function without being clothed in a vessel, and must therefore remain hidden and concealed. This is why they are present in a garb – each in its own column – in the vessels of Netzach and Hod of Abba and Imma respectively.
+**For the other Mental Powers…** When we consider the way things are ordered in the light of our discussion above, we can see that once Abba and Imma are engrafted in Zeir Anpin’s Chochmah and Binah there is no need for them to spread. It is enough that they are present and **…remain within their vessels since it is enough that they exist in Zeir Anpin…** – for this is the way of the Mental Powers when they are present – **…and stand in their respective columns...** Certainly all aspects of Abba incline to the right and all aspects of Imma to the left, and these two therefore remain in their vessels according to the law of the Mental Powers. Since they are higher lights that come to direct Zeir Anpin, they are too exalted to function without being clothed in a vessel, and must therefore remain hidden and concealed. This is why they are present in a garb – each in its own column – in the vessels of Netzach and Hod of Abba and Imma respectively.
 
 
 ###### Kalach Pitchei Chokhmah 124:14
@@ -25240,7 +25240,7 @@ The proposition has two parts. **Part 1: According to the order… Part 2: This 
 **לפי סדר הספירות,** לפי מספר המדרגות, שהוא שיעור ההשתלשלות: **כמו שנבנה לפי חו"ב,** היינו כי בנין ז"א הוא מחו"ב. ואפילו כשבאים או"א ומתרכבים, אינם משנים כלום בענין זה:
 
 
-**Part 1: According to the order of the Sefirot…** i.e. in terms of the number of levels that make up the developmental chain.**…as built through Chochmah and Binah…** For the building of Zeir Anpin is through Chochmah and Binah – the Pregnancy and Birth of Zeir Anpin come about through Abba and Imma. Even when Abba and Imma enter and become engrafted in Zeir Anpin, this does not change anything in regard to Nukva being the tenth Sefirah of Zeir Anpin.
+**Part 1: According to the order of the Sefirot…** i.e. in terms of the number of levels that make up the developmental chain. **…as built through Chochmah and Binah…** For the building of Zeir Anpin is through Chochmah and Binah – the Pregnancy and Birth of Zeir Anpin come about through Abba and Imma. Even when Abba and Imma enter and become engrafted in Zeir Anpin, this does not change anything in regard to Nukva being the tenth Sefirah of Zeir Anpin.
 
 
 ###### Kalach Pitchei Chokhmah 125:6
@@ -25286,7 +25286,7 @@ The proposition has two parts. **Part 1: According to the order… Part 2: This 
 **שהדעת מתחלק ביניהם,** זה מבואר כבר במקומו, שהחסדים מתפשטים בז"א, והגבורות לנוק'. והנה מצד זה נמצאו שוים ומקבילים -: **בשוה,** והיינו כי הכוונה להשוותם, שתתחלק ההנהגה ביניהם בהשואה אחת:
 
 
-**…through which Daat divides up between them…**As already explained, the Kindnesses spread in Zeir Anpin and the Strengths in Nukva, and from this point of view they are equal and parallel. **…equally.** For the intention is to make them equal and divide the government between them on an equal basis.
+**…through which Daat divides up between them…** As already explained, the Kindnesses spread in Zeir Anpin and the Strengths in Nukva, and from this point of view they are equal and parallel. **…equally.** For the intention is to make them equal and divide the government between them on an equal basis.
 
 
 
@@ -25333,7 +25333,7 @@ The proposition has two parts. **Part 1: According to the order… Part 2: This 
 **הדעת העשוי להתפשט בגוף,** זה מבואר כמ"ש בענין הדעת. והנה בתחלה יש לו להתפשט בקו שלו ובכלי שלו כמו האחרים, ומשם להתפשט אחר כך בדרך הפרטי שלו. וזה ענין כלי היסוד, שאינו אלא פרק וחצי, כי הכוונה בו לגלות האורות. ובתחלה צריך שיהיו בו, ונכללים שם בפרק העליון. ובפרק הב' - שם נעשה הגילוי, שהוא מכלל הכלים המוציאים, שפירשנו בענין החושים (פתח לד):
 
 
-**The nature of Daat is to extend through the body…** This should be clear in the light of what has already been said about Daat. Initially Daat must spread in its own center column and its own vessel – Yesod of Imma – in just the same way as Chochmah and Binah spread in their own vessels. From there Daat must later spread along its own unique path, whereby it emerges from the vessel of Yesod of Imma and extends uncovered and revealed. Accordingly the vessel of Yesod of Imma from which Daat is revealed consists of only one and a half joints, because its purpose is to reveal the lights. Initially they have to be within it, included there in the top joint of Yesod, which is clothed in the head of Zeir Anpin. It is in the second joint that the revelation takes place, this being one of the exit vessels discussed earlier in connection with the sensory organs (see Openings 32 34).
+**The nature of Daat is to extend through the body…** This should be clear in the light of what has already been said about Daat. Initially Daat must spread in its own center column and its own vessel – Yesod of Imma – in just the same way as Chochmah and Binah spread in their own vessels. From there Daat must later spread along its own unique path, whereby it emerges from the vessel of Yesod of Imma and extends uncovered and revealed. Accordingly the vessel of Yesod of Imma from which Daat is revealed consists of only one and a half joints, because its purpose is to reveal the lights. Initially they have to be within it, included there in the top joint of Yesod, which is clothed in the head of Zeir Anpin. It is in the second joint that the revelation takes place, this being one of the exit vessels discussed earlier in connection with the sensory organs (see Openings 32 & 34).
 
 
 ###### Kalach Pitchei Chokhmah 126:5
@@ -25355,7 +25355,7 @@ The order is therefore as follows: First come the beginnings of Daat, which in t
 **וברדתו מגולה - יורד לקו שלו מתחלה להשלימו שם,** אחר שכבר נוסף בו גילוי בתחלה משלים עניניו בעצמו, שהוא הקו שלו:
 
 
-**…and when it descends uncovered and revealed, it does so in its own column first so as to fulfill its function there.**Having gained the added aspect of being revealed, it first fulfills its own intrinsic functions in its own column.
+**…and when it descends uncovered and revealed, it does so in its own column first so as to fulfill its function there.** Having gained the added aspect of being revealed, it first fulfills its own intrinsic functions in its own column.
 
 
 ###### Kalach Pitchei Chokhmah 126:7
@@ -26006,7 +26006,7 @@ Indeed the intrinsic function of Israel Sabba-Tevunah is to enable the Mental Po
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/129:16](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/129:16)
 
 
-**אז ישראל סבא ותבונה הם נותנין המוחין לז"א, כמלכות שלהם, ומלכות שלהם נקראת יסו"ת שניים, והם מלבישים צלם דז"א כסדר הנ"ל:** **ואלו נקראים שני גדלות,** ב' מיני גדלות, אך שניהם שוים. פירוש או מוחין מאו"א, שהם העיקרים - בחלק העליון של או"א, או מיסו"ת, שהם חלק התחתון:
+**אז ישראל סבא ותבונה הם נותנין המוחין לז"א, כמלכות שלהם, ומלכות שלהם נקראת יסו"ת שניים, והם מלבישים צלם דז"א כסדר הנ"ל: ואלו נקראים שני גדלות,** ב' מיני גדלות, אך שניהם שוים. פירוש או מוחין מאו"א, שהם העיקרים - בחלק העליון של או"א, או מיסו"ת, שהם חלק התחתון:
 
 
 **…it is Israel Sabba and Tevunah that give the Mental Powers to Zeir Anpin through their Malchut, which is called the Second Israel Sabba-Tevunah, and the latter clothe themselves in Zeir Anpin’s Tzelem in the same order as above. These are called two levels of Maturity…** They are two kinds of Maturity, yet they both follow the same pattern. The Mental Powers that come from Abba and Imma (i.e. in the Second Maturity) are primary, as opposed to the Mental Powers given by Israel Sabba-Tevunah, which are the bottom part.
@@ -26235,7 +26235,7 @@ For all that is deficient seeks fulfillment – a hungry person wants to eat. Bu
 **העולמות נבראו בדרך שיוכלו לעלות ממדרגתם,** כל מעשה בני אדם הוא להעלות הבריאה בעילוי וחשיבות יותר ממה שהיא. כי הרי הועמדה במדרגה התחתונה כדי שישלטו בה הקלקולים, שיוכלו בני אדם לתקנם, ויהיה להם זכות בזה. אך זהו זכותם וכל מעשיהם - להעלות אותה עד המדרגה העליונה, להוציא אותה מן הקלקולים, ולהעמידה בדרך שלא יהיה עוד קלקול.
 
 
-¹**The worlds were created in such a way as to be able to rise above their intrinsic level.**Men’s whole task is to elevate and enhance the status of the creation. For the creation was placed on the lowest level in order to allow destruction to rule over it – so that men would be able to repair the damage, thereby acquiring merit. Men’s merit and all their endeavors are bound up with elevating the creation to the highest level, rescuing it from destruction and ordering it in such a way as to prevent further damage.
+¹**The worlds were created in such a way as to be able to rise above their intrinsic level.** Men’s whole task is to elevate and enhance the status of the creation. For the creation was placed on the lowest level in order to allow destruction to rule over it – so that men would be able to repair the damage, thereby acquiring merit. Men’s merit and all their endeavors are bound up with elevating the creation to the highest level, rescuing it from destruction and ordering it in such a way as to prevent further damage.
 
 footnotes:
 ¹ The explanation of the building of Nukva in the previous Opening is followed in this and the next Opening by a discussion of Zeir Anpin’s maturity and various ascents – which do not depend on men’s deeds. Discussion of the Nukva – whose various states do depend on men’s deeds – is resumed in Opening 134.
@@ -26393,7 +26393,7 @@ This proposition consists of two parts. **Part 1: The Emanator…** This explain
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/132:7](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/132:7)
 
 
-**וגופם לא ישתנה,** **והוא ענין הנפש היתרה שניתנת באדם,** שהרי המציאות מוכיח על עצמו שהוא כך, והיינו בסוד הנפש היתרה, שבאה נשמה אחרת מלבד הראשונה, והמעלה נתרבה, ובגוף אין שינוי:
+**וגופם לא ישתנה, והוא ענין הנפש היתרה שניתנת באדם,** שהרי המציאות מוכיח על עצמו שהוא כך, והיינו בסוד הנפש היתרה, שבאה נשמה אחרת מלבד הראשונה, והמעלה נתרבה, ובגוף אין שינוי:
 
 
 **…even though their body does not change. This is the Additional Soul given to man.** Experience proves the existence of the Additional Soul (נפש יתירה, *nefesh yeteirah*) – another Neshamah that enters in addition to the first. This brings a great increase in status yet there is no change in the body.
@@ -26405,7 +26405,7 @@ This proposition consists of two parts. **Part 1: The Emanator…** This explain
 
 
 חלק ב:
-**ולכן גם למעלה בספירות שם** **זה הענין,** כי צריך שיהיה שורש לזה למעלה, כי אין דבר בלא שורש:
+**ולכן גם למעלה בספירות שם זה הענין,** כי צריך שיהיה שורש לזה למעלה, כי אין דבר בלא שורש:
 
 
 **Part 2: Correspondingly in the higher realm too He instituted in the Sefirot the phenomenon…** This phenomenon must necessarily have a root in the higher realm, for there is nothing that does not have a root.
@@ -26614,7 +26614,7 @@ In making inferences from the lower world to the upper world, what must always b
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/132:27](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/132:27)
 
 
-**שבזה תלוי מציאות תוספת הזמנים,** **כמו חול ושבת, ושאר ימי הקדושה,** שהרי כל המצבים יש להם תולדותם למטה - זמן שליטתם בדמן, ופעולתם, ומה שהם פועלים בכללות ההנהגה. וכלל כל הדבר הוא - לשיהיה הסיבוב נשלם ומספיק לכל מה שיזדמן בעולם, עד שהכל ישוב לשלמות הגמור בסוף הכל לעתיד לבוא:
+**שבזה תלוי מציאות תוספת הזמנים, כמו חול ושבת, ושאר ימי הקדושה,** שהרי כל המצבים יש להם תולדותם למטה - זמן שליטתם בדמן, ופעולתם, ומה שהם פועלים בכללות ההנהגה. וכלל כל הדבר הוא - לשיהיה הסיבוב נשלם ומספיק לכל מה שיזדמן בעולם, עד שהכל ישוב לשלמות הגמור בסוף הכל לעתיד לבוא:
 
 
 **…for this is the source of the addition that comes at different times on weekdays, Shabbat and the other holidays.** All the different states of the Partzufim generate consequences below. The effects of a given state are felt at the time when it holds sway – the holiness of Shabbat and festivals are felt on those particular days – and they also contribute to the overall government of the world. Thus, besides their rule on those particular days, the holiness of Shabbat and the festivals contribute to perfecting the overall governmental order.¹ Everything is designed to ensure that the cycle will be complete and suffice for all that is destined to happen in the world until everything returns to complete perfection at the final end in the future.
@@ -26806,7 +26806,7 @@ Nukva is built with certain specific attributes and arrangements that constitute
 **והיינו לקבל מאחוריו,** אלה הם כל המצבים השונים של נוק', או שתהיה אחור באחור, או שתהיה פנים בפנים. וזהו: **ולקבל מפניו מך החזה ולמטה,** או שתהיה גם מן החזה ולמעלה. וזהו: **מן החזה ולמעלה,** שכל אלה הם דרכים מזומנים כבר, שבהם היא עולה ויורדת לפי מעשה התחתונים, וזהו:
 
 
-**Part 2: …whether by receiving from his back parts or receiving from his front…**These are all the different states of Nukva. She may be either Back-to-Back or Face-to-Face, and this in one of two ways: **…be it from the chest and below or the chest and above.** All these are different ways already prepared by Zeir Anpin whereby Nukva ascends or descends depending on the deeds of the lower creations, as the proposition goes on to say.
+**Part 2: …whether by receiving from his back parts or receiving from his front…** These are all the different states of Nukva. She may be either Back-to-Back or Face-to-Face, and this in one of two ways: **…be it from the chest and below or the chest and above.** All these are different ways already prepared by Zeir Anpin whereby Nukva ascends or descends depending on the deeds of the lower creations, as the proposition goes on to say.
 
 
 ###### Kalach Pitchei Chokhmah 134:10
@@ -27806,10 +27806,10 @@ Malchut came out first, and Ze'ir Anpin after her. And so with all, and the stre
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/2:1](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/2:1)
 
 
-**שבירת הכלים -**עמדו נקודותיו לצאת, אסף ס"ג מ"ה ב"ן שלו, ועלה עמהם למעלה מן הטבור, ופירש שם מסך, מתחיל מלפניו בחזה, ומשפיע ויורד מלאחריו עד כנגד הטבור. ומן הב"ן יצאו מן העינים ע"ס מהימין וע"ס מהשמאל, יצאו וירדו מן הטבור ולמטה, ולקחו אור ממה שלמעלה, כח"ב מאח"פ בשבולת של זקן, והשאר משם ולמטה. ומבפנים ירד ובקע ב''ן כנגדם, והאיר דרך עורו לחוץ, מן הטבור ומן היסוד, נחלק האור לכח"ב, והשאר מאצבעות הרגלים, נמצאו ג"ר מתוקנות זה כנגד זה, והשאר זה תחת זה.
+**שבירת הכלים -** עמדו נקודותיו לצאת, אסף ס"ג מ"ה ב"ן שלו, ועלה עמהם למעלה מן הטבור, ופירש שם מסך, מתחיל מלפניו בחזה, ומשפיע ויורד מלאחריו עד כנגד הטבור. ומן הב"ן יצאו מן העינים ע"ס מהימין וע"ס מהשמאל, יצאו וירדו מן הטבור ולמטה, ולקחו אור ממה שלמעלה, כח"ב מאח"פ בשבולת של זקן, והשאר משם ולמטה. ומבפנים ירד ובקע ב''ן כנגדם, והאיר דרך עורו לחוץ, מן הטבור ומן היסוד, נחלק האור לכח"ב, והשאר מאצבעות הרגלים, נמצאו ג"ר מתוקנות זה כנגד זה, והשאר זה תחת זה.
 
 
-**The Breaking of Vessels**- His vowels were ready to come out, He collected His [names] 63, 45, 52, and went with them to above the bellybutton - meaning, the Name-Screen [Tetragrammaton] - initiated before Him in vision, and flows and goes down behind Him until the point corresponding to the bellybutton. And from [the name] 52 ten sefirot came out from the eyes, from the right; and ten sefirot from the left, they came out and went down from the bellybutton to below, and took light from what was above,
+**The Breaking of Vessels** - His vowels were ready to come out, He collected His [names] 63, 45, 52, and went with them to above the bellybutton - meaning, the Name-Screen [Tetragrammaton] - initiated before Him in vision, and flows and goes down behind Him until the point corresponding to the bellybutton. And from [the name] 52 ten sefirot came out from the eyes, from the right; and ten sefirot from the left, they came out and went down from the bellybutton to below, and took light from what was above,
 
 
 ###### Asarah Perakim LeRamchal 2:2
@@ -28185,7 +28185,7 @@ The Female is inclusive of her branches, and she is adorned with her adornments.
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/7:1](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/7:1)
 
 
-**פרצופים -**כללם של הפרצופין ב', עשר ספירות, ה' פרצופין. והשאר מתפשטים מהם: א"א ונוק'. או"א. ישסו"ת ראשונים. ישסו"ת שניים. ישראל ורחל, יעקב ולאה. מתלבשים אלו בתוך אלו.
+**פרצופים -** כללם של הפרצופין ב', עשר ספירות, ה' פרצופין. והשאר מתפשטים מהם: א"א ונוק'. או"א. ישסו"ת ראשונים. ישסו"ת שניים. ישראל ורחל, יעקב ולאה. מתלבשים אלו בתוך אלו.
 
 
 ###### Asarah Perakim LeRamchal 7:2
@@ -28399,7 +28399,7 @@ The Female is inclusive of her branches, and she is adorned with her adornments.
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/9:1](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/9:1)
 
 
-**תולדות הספירות -**תולדותיהם של ספירות ג': מלאכים, ס"א. גשמים. לכל שליחות מלאך, הספירות גוזרות, והמלאך עושה. שנאמר עושה מלאכיי רוחות וגו'.
+**תולדות הספירות -** תולדותיהם של ספירות ג': מלאכים, ס"א. גשמים. לכל שליחות מלאך, הספירות גוזרות, והמלאך עושה. שנאמר עושה מלאכיי רוחות וגו'.
 
 
 ###### Asarah Perakim LeRamchal 9:2
@@ -28442,7 +28442,7 @@ The Female is inclusive of her branches, and she is adorned with her adornments.
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/10:1](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/10:1)
 
 
-**נשמות -**עבודתו של מקום לנשמות, ה' שמות הם: נ. ר. נ. ח. י. מה' פרצופין. ח"י מאצילות. נשמה, מבריאה. רוח, מיצירה. נפש, מעשיה. נמצא כוחו של אדם, ממלכותו של עשיה, עד כתרו של אצילות. זה שנאמר, נעשה אדם בצלמנו כדמותנו וירדו בדגת הים.
+**נשמות -** עבודתו של מקום לנשמות, ה' שמות הם: נ. ר. נ. ח. י. מה' פרצופין. ח"י מאצילות. נשמה, מבריאה. רוח, מיצירה. נפש, מעשיה. נמצא כוחו של אדם, ממלכותו של עשיה, עד כתרו של אצילות. זה שנאמר, נעשה אדם בצלמנו כדמותנו וירדו בדגת הים.
 
 
 ###### Asarah Perakim LeRamchal 10:2

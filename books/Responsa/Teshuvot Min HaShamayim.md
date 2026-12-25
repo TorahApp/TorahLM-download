@@ -968,7 +968,7 @@ footnotes:
 והשיבו אמור לחכמה אחותי את אם ברור לך הדבר (שהוא) כאחותך שהיא אסורה לך אמרהו ומי יוכל לשער ולברר מה שיצא מהכף. ואחר שעה השיבו אחד היה אברהם ואחרי רבים להטות:
 
 
-They responded: *"Say to Wisdom, my sister are you!" (Proverbs 7:4) - "if something is as clear to you as the prohibition of your sister, only then speak it." (Sanhedrin 7b:2)* And who can truly examine and calculate how much flavour was exuded from a spoon? Some time later they responded: *"One was Abraham," (Ezekiel 33:24) "Incline after the majority." (Exodus 23:2)*¹
+They responded: *"Say to Wisdom, my sister are you!" (Proverbs 7:4) - "if something is as clear to you as the prohibition of your sister, only then speak it." (Sanhedrin 7b:2)* And who can truly examine and calculate how much flavour was exuded from a spoon? Some time later they responded: *"One was Abraham," (Ezekiel 33:24) "Incline after the majority." (Exodus 23:2)* ¹
 
 footnotes:
 ¹ i.e., the opinion of R. Abraham b. David is rejected.
@@ -1252,7 +1252,7 @@ footnotes:
 והשיבו זו אינה צריכה לפנים שהרי כתוב למען תזכרו, והנח להם לישראל מוטב שיהיו שוגגין ואל יהו מזידין:
 
 
-They responded: *'Such an argument need not enter here' (Bava Metzia 16a:18)*, since the Torah says *"In order that you shall remember" (Numbers 15:40).*³*"Nonetheless, leave the Jews alone, it is better than they sin unintentionally than intentionally." (Bava Batra 60b:21)*
+They responded: *'Such an argument need not enter here' (Bava Metzia 16a:18)*, since the Torah says *"In order that you shall remember" (Numbers 15:40).*³ *"Nonetheless, leave the Jews alone, it is better than they sin unintentionally than intentionally." (Bava Batra 60b:21)*
 
 footnotes:
 ³ Therefore there is a positive commandment to perform an action of remembering, namely, to wear tzitzit.
@@ -1457,7 +1457,7 @@ footnotes:
 והשיבו בני אל יקנא לבך בחטאים וגו', אשרי נוצרי עדותיו וגו', שאו ידיכם קדש וגו', ברוך ה' יום יום, בחנוני נא בזאת אם לא אריק לכם ברכה וגו', ואחר שעה השיבוני כל פרשה שנאמרה ונשנית לא נשנית אלא לחדש בה דבר וכל מה שאמרו חכמים לא אמרו למעט רק להוסיף ולזרז, והזריז הרי זה משובח, ואז תתענג על ה' ויתן לך משאלות לבך:
 
 
-They responded: *"My son, do not envy sinners in your heart," (Proverbs 23:15-17) "Happy are those who abide by His laws," (Psalms 119:2) "Lift your hands towards the sacred," (Psalms 134:2) "Blessed is God day by day," (Psalms 68:20) "Test Me by this, if I do not pour down blessings upon you ceaselessly." (Malachi 3:10).* Some time later, they responded: *"Any passage stated and then repeated is only repeated to teach something new." (Sotah 3b:2)* - and the sages did not come to take away, but only to add and to encourage. *"One who is vigilant is praiseworthy," (Yoma 84b:8) "And then you shall find delight in God," (Isaiah 58:14) "And He shall grant you the desires of your heart." (Psalms 37:4)*¹
+They responded: *"My son, do not envy sinners in your heart," (Proverbs 23:15-17) "Happy are those who abide by His laws," (Psalms 119:2) "Lift your hands towards the sacred," (Psalms 134:2) "Blessed is God day by day," (Psalms 68:20) "Test Me by this, if I do not pour down blessings upon you ceaselessly." (Malachi 3:10).* Some time later, they responded: *"Any passage stated and then repeated is only repeated to teach something new." (Sotah 3b:2)* - and the sages did not come to take away, but only to add and to encourage. *"One who is vigilant is praiseworthy," (Yoma 84b:8) "And then you shall find delight in God," (Isaiah 58:14) "And He shall grant you the desires of your heart." (Psalms 37:4)* ¹
 
 footnotes:
 ¹ Perhaps this answer follows the line of reasoning of Eleazar of Worms (Sefer Haroke'ach 369, quoted by Beit Yosef Orach Chaim 38), whereby the meaning of the sentence 'One who wears tefillin is like one who reads from the Torah, etc.' is understood to give those who do both the reward of both commandments.
@@ -1607,7 +1607,7 @@ footnotes:
 והשיבו אין גוזרין גזירה על הציבור אא"כ רוב ציבור יכולים לעמוד בה וע"א נאמן באיסורין ובלבד שיהי' בקי וכל הפורש בעת שאינו ראוי לו מעשיהו מעשה לעג:
 
 
-They responded: *"They do not issue a decree on the people that the majority are unable to withstand," (Horayot 3b:6) "and one witness is credible in matters of prohibitions" (Gittin 2b:5)*- as long as they are knowledgeable. And all who abstain from something when it is not appropriate to abstain, their actions are considered foolish.
+They responded: *"They do not issue a decree on the people that the majority are unable to withstand," (Horayot 3b:6) "and one witness is credible in matters of prohibitions" (Gittin 2b:5)* - as long as they are knowledgeable. And all who abstain from something when it is not appropriate to abstain, their actions are considered foolish.
 
 
 
@@ -1757,7 +1757,7 @@ footnotes:
 והשיבו מה זה מהרת למצוא בני זר"ח בחושך אור לישרי"ם:
 
 
-They responded: *"How quickly have you found your desire, my son," (Genesis 27:20) "Shining ['Zarach'] in the darkness is light for the upright ['Yesharim']." (Psalms 112:4)*¹
+They responded: *"How quickly have you found your desire, my son," (Genesis 27:20) "Shining ['Zarach'] in the darkness is light for the upright ['Yesharim']." (Psalms 112:4)* ¹
 
 footnotes:
 ¹ Possibly, the meaning here is that R. Zerachia is in the darkness, while Rashi (the letters of his name are in the word Yesharim) is in the light and should be followed. Another possibility is that the first verse, spoken by the biblical Isaac, is a reference either to Rashi (R. Shlomo Yitzhaki) or to the Rif, R. Isaac Alfasi, who omits the statements of Rabbi Zeira in his Talmudic commentary. See Keset Hasofer ad loc. It is also unclear here to what extent the question here is theoretical. Maimonides omits the calendrical calculations as a commandment, while Sefer Mitzvot Gadol 47 seems to hold that it is a positive commandment incumbent upon every Jew who is able to make such calculations.

@@ -2506,7 +2506,7 @@ Version (En): Sefaria Community Translation (Segments: 5)
 [https://torahapp.org/share/book/Chatam%20Sofer%20on%20Torah/s/Vayeilech/r/16](https://torahapp.org/share/book/Chatam%20Sofer%20on%20Torah/s/Vayeilech/r/16)
 
 
-**הנכנס לשנת מרחם משחר לך טל ילדותך לפ"ק.**
+**הנכנס לשנת מרחם משחר לך** טל ילדותך לפ"ק.
 
 
 ###### Chatam Sofer on Torah, Vayeilech 17
@@ -2570,7 +2570,7 @@ Version (En): Sefaria Community Translation (Segments: 5)
 [https://torahapp.org/share/book/Chatam%20Sofer%20on%20Torah/s/Vayeilech/r/24](https://torahapp.org/share/book/Chatam%20Sofer%20on%20Torah/s/Vayeilech/r/24)
 
 
-**ואתם תהיו לי ממלכת כהנים וגוי קדוש לפ"ק.**
+**וא**תם **ת**היו **ל**י **מ**מלכת **כ**הנים וגוי **ק**דוש לפ"ק.
 
 
 ###### Chatam Sofer on Torah, Vayeilech 25
@@ -2634,7 +2634,7 @@ Version (En): Sefaria Community Translation (Segments: 5)
 [https://torahapp.org/share/book/Chatam%20Sofer%20on%20Torah/s/Vayeilech/r/32](https://torahapp.org/share/book/Chatam%20Sofer%20on%20Torah/s/Vayeilech/r/32)
 
 
-**מה שחנני הי"ת ר"ה שנת ש"ש אנכי על אמרתך.**
+**מה שחנני הי"ת ר"ה שנת ש"ש** אנכי על אמרתך.
 
 
 ###### Chatam Sofer on Torah, Vayeilech 33

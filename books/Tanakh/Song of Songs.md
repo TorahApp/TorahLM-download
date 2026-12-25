@@ -89,7 +89,7 @@ For fragrance Your oils are good. Oil poured forth [(its fragrance spreading abr
 [https://torahapp.org/share/book/Song%20of%20Songs/r/1:4](https://torahapp.org/share/book/Song%20of%20Songs/r/1:4)
 
 
-מׇשְׁכֵ֖נִי אַחֲרֶ֣יךָ נָּר֑וּצָה הֱבִיאַ֨נִי הַמֶּ֜לֶךְ חֲדָרָ֗יו נָגִ֤ילָה וְנִשְׂמְחָה֙ בָּ֔ךְ נַזְכִּ֤ירָה דֹדֶ֙יךָ֙ מִיַּ֔יִן מֵישָׁרִ֖ים אֲהֵבֽוּךָ׃{פ}
+מׇשְׁכֵ֖נִי אַחֲרֶ֣יךָ נָּר֑וּצָה הֱבִיאַ֨נִי הַמֶּ֜לֶךְ חֲדָרָ֗יו נָגִ֤ילָה וְנִשְׂמְחָה֙ בָּ֔ךְ נַזְכִּ֤ירָה דֹדֶ֙יךָ֙ מִיַּ֔יִן מֵישָׁרִ֖ים אֲהֵבֽוּךָ׃ {פ}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -169,7 +169,7 @@ Tell me, O thou whom my soul loves, where thou feedest, where thou makest thy fl
 [https://torahapp.org/share/book/Song%20of%20Songs/r/1:8](https://torahapp.org/share/book/Song%20of%20Songs/r/1:8)
 
 
-אִם־לֹ֤א תֵֽדְעִי֙ לָ֔ךְ הַיָּפָ֖ה בַּנָּשִׁ֑ים צְֽאִי־לָ֞ךְ בְּעִקְבֵ֣י הַצֹּ֗אן וּרְעִי֙ אֶת־גְּדִיֹּתַ֔יִךְ עַ֖ל מִשְׁכְּנ֥וֹת הָרֹעִֽים׃{פ}
+אִם־לֹ֤א תֵֽדְעִי֙ לָ֔ךְ הַיָּפָ֖ה בַּנָּשִׁ֑ים צְֽאִי־לָ֞ךְ בְּעִקְבֵ֣י הַצֹּ֗אן וּרְעִי֙ אֶת־גְּדִיֹּתַ֔יִךְ עַ֖ל מִשְׁכְּנ֥וֹת הָרֹעִֽים׃ {פ}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -269,7 +269,7 @@ While the king was reclining at his board, my nard sent forth its fragrance.
 [https://torahapp.org/share/book/Song%20of%20Songs/r/1:13](https://torahapp.org/share/book/Song%20of%20Songs/r/1:13)
 
 
-צְר֨וֹר הַמֹּ֤ר׀דּוֹדִי֙ לִ֔י בֵּ֥ין שָׁדַ֖י יָלִֽין׃
+צְר֨וֹר הַמֹּ֤ר ׀ דּוֹדִי֙ לִ֔י בֵּ֥ין שָׁדַ֖י יָלִֽין׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -289,7 +289,7 @@ My wellbeloved is to me a bundle of myrrh that lies between my breasts.
 [https://torahapp.org/share/book/Song%20of%20Songs/r/1:14](https://torahapp.org/share/book/Song%20of%20Songs/r/1:14)
 
 
-אֶשְׁכֹּ֨ל הַכֹּ֤פֶר׀דּוֹדִי֙ לִ֔י בְּכַרְמֵ֖י עֵ֥ין גֶּֽדִי׃{ס}
+אֶשְׁכֹּ֨ל הַכֹּ֤פֶר ׀ דּוֹדִי֙ לִ֔י בְּכַרְמֵ֖י עֵ֥ין גֶּֽדִי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -492,7 +492,7 @@ His left hand was under my head [in the desert], and His right hand embraced me 
 [https://torahapp.org/share/book/Song%20of%20Songs/r/2:7](https://torahapp.org/share/book/Song%20of%20Songs/r/2:7)
 
 
-הִשְׁבַּ֨עְתִּי אֶתְכֶ֜ם בְּנ֤וֹת יְרוּשָׁלַ֙͏ִם֙ בִּצְבָא֔וֹת א֖וֹ בְּאַיְל֣וֹת הַשָּׂדֶ֑ה אִם־תָּעִ֧ירוּ׀וְֽאִם־תְּע֥וֹרְר֛וּ אֶת־הָאַהֲבָ֖ה עַ֥ד שֶׁתֶּחְפָּֽץ׃{ס}
+הִשְׁבַּ֨עְתִּי אֶתְכֶ֜ם בְּנ֤וֹת יְרוּשָׁלַ֙͏ִם֙ בִּצְבָא֔וֹת א֖וֹ בְּאַיְל֣וֹת הַשָּׂדֶ֑ה אִם־תָּעִ֧ירוּ ׀ וְֽאִם־תְּע֥וֹרְר֛וּ אֶת־הָאַהֲבָ֖ה עַ֥ד שֶׁתֶּחְפָּֽץ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -612,7 +612,7 @@ The blossoms have appeared on the earth [(and provide pleasure to the wayfarer)]
 [https://torahapp.org/share/book/Song%20of%20Songs/r/2:13](https://torahapp.org/share/book/Song%20of%20Songs/r/2:13)
 
 
-הַתְּאֵנָה֙ חָנְטָ֣ה פַגֶּ֔יהָ וְהַגְּפָנִ֥ים׀סְמָדַ֖ר נָ֣תְנוּ רֵ֑יחַ ק֥וּמִי (לכי) [לָ֛ךְ] רַעְיָתִ֥י יָפָתִ֖י וּלְכִי־לָֽךְ׃{ס}
+הַתְּאֵנָה֙ חָנְטָ֣ה פַגֶּ֔יהָ וְהַגְּפָנִ֥ים ׀ סְמָדַ֖ר נָ֣תְנוּ רֵ֑יחַ ק֥וּמִי (לכי) [לָ֛ךְ] רַעְיָתִ֥י יָפָתִ֖י וּלְכִי־לָֽךְ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -632,7 +632,7 @@ The fig-tree has put forth its green figs; and the budding vines have given fort
 [https://torahapp.org/share/book/Song%20of%20Songs/r/2:14](https://torahapp.org/share/book/Song%20of%20Songs/r/2:14)
 
 
-יוֹנָתִ֞י בְּחַגְוֵ֣י הַסֶּ֗לַע בְּסֵ֙תֶר֙ הַמַּדְרֵגָ֔ה הַרְאִ֙ינִי֙ אֶת־מַרְאַ֔יִךְ הַשְׁמִיעִ֖נִי אֶת־קוֹלֵ֑ךְ כִּֽי־קוֹלֵ֥ךְ עָרֵ֖ב וּמַרְאֵ֥יךְ נָאוֶֽה׃{ס}
+יוֹנָתִ֞י בְּחַגְוֵ֣י הַסֶּ֗לַע בְּסֵ֙תֶר֙ הַמַּדְרֵגָ֔ה הַרְאִ֙ינִי֙ אֶת־מַרְאַ֔יִךְ הַשְׁמִיעִ֖נִי אֶת־קוֹלֵ֑ךְ כִּֽי־קוֹלֵ֥ךְ עָרֵ֖ב וּמַרְאֵ֥יךְ נָאוֶֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -692,7 +692,7 @@ My Beloved [turned] to me [(and to no other nation for the requital of all His n
 [https://torahapp.org/share/book/Song%20of%20Songs/r/2:17](https://torahapp.org/share/book/Song%20of%20Songs/r/2:17)
 
 
-עַ֤ד שֶׁיָּפ֙וּחַ֙ הַיּ֔וֹם וְנָ֖סוּ הַצְּלָלִ֑ים סֹב֩ דְּמֵה־לְךָ֨ דוֹדִ֜י לִצְבִ֗י א֛וֹ לְעֹ֥פֶר הָאַיָּלִ֖ים עַל־הָ֥רֵי בָֽתֶר׃{ס}
+עַ֤ד שֶׁיָּפ֙וּחַ֙ הַיּ֔וֹם וְנָ֖סוּ הַצְּלָלִ֑ים סֹב֩ דְּמֵה־לְךָ֨ דוֹדִ֜י לִצְבִ֗י א֛וֹ לְעֹ֥פֶר הָאַיָּלִ֖ים עַל־הָ֥רֵי בָֽתֶר׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -795,7 +795,7 @@ I had almost passed them by [i.e., close to their leaving me, at the end of fort
 [https://torahapp.org/share/book/Song%20of%20Songs/r/3:5](https://torahapp.org/share/book/Song%20of%20Songs/r/3:5)
 
 
-הִשְׁבַּ֨עְתִּי אֶתְכֶ֜ם בְּנ֤וֹת יְרוּשָׁלַ֙͏ִם֙ בִּצְבָא֔וֹת א֖וֹ בְּאַיְל֣וֹת הַשָּׂדֶ֑ה אִם־תָּעִ֧ירוּ׀וְֽאִם־תְּע֥וֹרְר֛וּ אֶת־הָאַהֲבָ֖ה עַ֥ד שֶׁתֶּחְפָּֽץ׃{ס}
+הִשְׁבַּ֨עְתִּי אֶתְכֶ֜ם בְּנ֤וֹת יְרוּשָׁלַ֙͏ִם֙ בִּצְבָא֔וֹת א֖וֹ בְּאַיְל֣וֹת הַשָּׂדֶ֑ה אִם־תָּעִ֧ירוּ ׀ וְֽאִם־תְּע֥וֹרְר֛וּ אֶת־הָאַהֲבָ֖ה עַ֥ד שֶׁתֶּחְפָּֽץ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -855,7 +855,7 @@ Behold, the "bed" of Shlomoh [(the tent of meeting and the ark, which they carri
 [https://torahapp.org/share/book/Song%20of%20Songs/r/3:8](https://torahapp.org/share/book/Song%20of%20Songs/r/3:8)
 
 
-כֻּלָּם֙ אֲחֻ֣זֵי חֶ֔רֶב מְלֻמְּדֵ֖י מִלְחָמָ֑ה אִ֤ישׁ חַרְבּוֹ֙ עַל־יְרֵכ֔וֹ מִפַּ֖חַד בַּלֵּילֽוֹת׃{ס}
+כֻּלָּם֙ אֲחֻ֣זֵי חֶ֔רֶב מְלֻמְּדֵ֖י מִלְחָמָ֑ה אִ֤ישׁ חַרְבּוֹ֙ עַל־יְרֵכ֔וֹ מִפַּ֖חַד בַּלֵּילֽוֹת׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -915,7 +915,7 @@ Its pillars He made of silver; its base [i.e., the kaporeth (the ark cover)], of
 [https://torahapp.org/share/book/Song%20of%20Songs/r/3:11](https://torahapp.org/share/book/Song%20of%20Songs/r/3:11)
 
 
-צְאֶ֧נָה׀וּֽרְאֶ֛ינָה בְּנ֥וֹת צִיּ֖וֹן בַּמֶּ֣לֶךְ שְׁלֹמֹ֑ה בָּעֲטָרָ֗ה שֶׁעִטְּרָה־לּ֤וֹ אִמּוֹ֙ בְּי֣וֹם חֲתֻנָּת֔וֹ וּבְי֖וֹם שִׂמְחַ֥ת לִבּֽוֹ׃{ס}
+צְאֶ֧נָה ׀ וּֽרְאֶ֛ינָה בְּנ֥וֹת צִיּ֖וֹן בַּמֶּ֣לֶךְ שְׁלֹמֹ֑ה בָּעֲטָרָ֗ה שֶׁעִטְּרָה־לּ֤וֹ אִמּוֹ֙ בְּי֣וֹם חֲתֻנָּת֔וֹ וּבְי֖וֹם שִׂמְחַ֥ת לִבּֽוֹ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1058,7 +1058,7 @@ Before the day cools, and the shadows flee away, I will get me to the mountain o
 [https://torahapp.org/share/book/Song%20of%20Songs/r/4:7](https://torahapp.org/share/book/Song%20of%20Songs/r/4:7)
 
 
-כֻּלָּ֤ךְ יָפָה֙ רַעְיָתִ֔י וּמ֖וּם אֵ֥ין בָּֽךְ׃{ס}
+כֻּלָּ֤ךְ יָפָה֙ רַעְיָתִ֔י וּמ֖וּם אֵ֥ין בָּֽךְ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1078,7 +1078,7 @@ Thou art all fair, my love; there is no blemish in thee.
 [https://torahapp.org/share/book/Song%20of%20Songs/r/4:8](https://torahapp.org/share/book/Song%20of%20Songs/r/4:8)
 
 
-אִתִּ֤י מִלְּבָנוֹן֙ כַּלָּ֔ה אִתִּ֖י מִלְּבָנ֣וֹן תָּב֑וֹאִי תָּשׁ֣וּרִי**׀** מֵרֹ֣אשׁ אֲמָנָ֗ה מֵרֹ֤אשׁ שְׂנִיר֙ וְחֶרְמ֔וֹן מִמְּעֹנ֣וֹת אֲרָי֔וֹת מֵֽהַרְרֵ֖י נְמֵרִֽים׃
+אִתִּ֤י מִלְּבָנוֹן֙ כַּלָּ֔ה אִתִּ֖י מִלְּבָנ֣וֹן תָּב֑וֹאִי תָּשׁ֣וּרִי **׀** מֵרֹ֣אשׁ אֲמָנָ֗ה מֵרֹ֤אשׁ שְׂנִיר֙ וְחֶרְמ֔וֹן מִמְּעֹנ֣וֹת אֲרָי֔וֹת מֵֽהַרְרֵ֖י נְמֵרִֽים׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1158,7 +1158,7 @@ They drip [(with Torah "sweets")] like the honeycomb, your lips, my bride. Honey
 [https://torahapp.org/share/book/Song%20of%20Songs/r/4:12](https://torahapp.org/share/book/Song%20of%20Songs/r/4:12)
 
 
-גַּ֥ן׀נָע֖וּל אֲחֹתִ֣י כַלָּ֑ה גַּ֥ל נָע֖וּל מַעְיָ֥ן חָתֽוּם׃
+גַּ֥ן ׀ נָע֖וּל אֲחֹתִ֣י כַלָּ֑ה גַּ֥ל נָע֖וּל מַעְיָ֥ן חָתֽוּם׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1198,7 +1198,7 @@ Your dry fields [i.e., even the "mediocre" among you] are like a [fruitful] orch
 [https://torahapp.org/share/book/Song%20of%20Songs/r/4:14](https://torahapp.org/share/book/Song%20of%20Songs/r/4:14)
 
 
-נֵ֣רְדְּ**׀** וְכַרְכֹּ֗ם קָנֶה֙ וְקִנָּמ֔וֹן עִ֖ם כׇּל־עֲצֵ֣י לְבוֹנָ֑ה מֹ֚ר וַאֲהָל֔וֹת עִ֖ם כׇּל־רָאשֵׁ֥י בְשָׂמִֽים׃
+נֵ֣רְדְּ **׀** וְכַרְכֹּ֗ם קָנֶה֙ וְקִנָּמ֔וֹן עִ֖ם כׇּל־עֲצֵ֣י לְבוֹנָ֑ה מֹ֚ר וַאֲהָל֔וֹת עִ֖ם כׇּל־רָאשֵׁ֥י בְשָׂמִֽים׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1261,7 +1261,7 @@ Awake, O north wind; and come, thou south; blow upon my garden, that the spices 
 [https://torahapp.org/share/book/Song%20of%20Songs/r/5:1](https://torahapp.org/share/book/Song%20of%20Songs/r/5:1)
 
 
-בָּ֣אתִי לְגַנִּי֮ אֲחֹתִ֣י כַלָּה֒ אָרִ֤יתִי מוֹרִי֙ עִם־בְּשָׂמִ֔י אָכַ֤לְתִּי יַעְרִי֙ עִם־דִּבְשִׁ֔י שָׁתִ֥יתִי יֵינִ֖י עִם־חֲלָבִ֑י אִכְל֣וּ רֵעִ֔ים שְׁת֥וּ וְשִׁכְר֖וּ דּוֹדִֽים׃{ס}
+בָּ֣אתִי לְגַנִּי֮ אֲחֹתִ֣י כַלָּה֒ אָרִ֤יתִי מוֹרִי֙ עִם־בְּשָׂמִ֔י אָכַ֤לְתִּי יַעְרִי֙ עִם־דִּבְשִׁ֔י שָׁתִ֥יתִי יֵינִ֖י עִם־חֲלָבִ֑י אִכְל֣וּ רֵעִ֔ים שְׁת֥וּ וְשִׁכְר֖וּ דּוֹדִֽים׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1281,7 +1281,7 @@ I came to My garden [(in the days of the investiture of the sanctuary, My sister
 [https://torahapp.org/share/book/Song%20of%20Songs/r/5:2](https://torahapp.org/share/book/Song%20of%20Songs/r/5:2)
 
 
-אֲנִ֥י יְשֵׁנָ֖ה וְלִבִּ֣י עֵ֑ר ק֣וֹל**׀** דּוֹדִ֣י דוֹפֵ֗ק פִּתְחִי־לִ֞י אֲחֹתִ֤י רַעְיָתִי֙ יוֹנָתִ֣י תַמָּתִ֔י שֶׁרֹּאשִׁי֙ נִמְלָא־טָ֔ל קְוֻצּוֹתַ֖י רְסִ֥יסֵי לָֽיְלָה׃
+אֲנִ֥י יְשֵׁנָ֖ה וְלִבִּ֣י עֵ֑ר ק֣וֹל **׀** דּוֹדִ֣י דוֹפֵ֗ק פִּתְחִי־לִ֞י אֲחֹתִ֤י רַעְיָתִי֙ יוֹנָתִ֣י תַמָּתִ֔י שֶׁרֹּאשִׁי֙ נִמְלָא־טָ֔ל קְוֻצּוֹתַ֖י רְסִ֥יסֵי לָֽיְלָה׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1624,7 +1624,7 @@ My beloved is gone down into his garden, to the beds of spices, to feed in the g
 [https://torahapp.org/share/book/Song%20of%20Songs/r/6:3](https://torahapp.org/share/book/Song%20of%20Songs/r/6:3)
 
 
-אֲנִ֤י לְדוֹדִי֙ וְדוֹדִ֣י לִ֔י הָרֹעֶ֖ה בַּשּׁוֹשַׁנִּֽים׃{ס}
+אֲנִ֤י לְדוֹדִי֙ וְדוֹדִ֣י לִ֔י הָרֹעֶ֖ה בַּשּׁוֹשַׁנִּֽים׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1744,7 +1744,7 @@ Sixty are the queens [(Abraham and his descendants)]; and eighty, the concubines
 [https://torahapp.org/share/book/Song%20of%20Songs/r/6:9](https://torahapp.org/share/book/Song%20of%20Songs/r/6:9)
 
 
-אַחַ֥ת הִיא֙ יוֹנָתִ֣י תַמָּתִ֔י אַחַ֥ת הִיא֙ לְאִמָּ֔הּ בָּרָ֥ה הִ֖יא לְיֽוֹלַדְתָּ֑הּ רָא֤וּהָ בָנוֹת֙ וַֽיְאַשְּׁר֔וּהָ מְלָכ֥וֹת וּפִֽילַגְשִׁ֖ים וַֽיְהַלְלֽוּהָ׃{ס}
+אַחַ֥ת הִיא֙ יוֹנָתִ֣י תַמָּתִ֔י אַחַ֥ת הִיא֙ לְאִמָּ֔הּ בָּרָ֥ה הִ֖יא לְיֽוֹלַדְתָּ֑הּ רָא֤וּהָ בָנוֹת֙ וַֽיְאַשְּׁר֔וּהָ מְלָכ֥וֹת וּפִֽילַגְשִׁ֖ים וַֽיְהַלְלֽוּהָ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1764,7 +1764,7 @@ My dove, my undefiled is but one; she is the only one of her mother, she is the 
 [https://torahapp.org/share/book/Song%20of%20Songs/r/6:10](https://torahapp.org/share/book/Song%20of%20Songs/r/6:10)
 
 
-מִי־זֹ֥את הַנִּשְׁקָפָ֖ה כְּמוֹ־שָׁ֑חַר יָפָ֣ה כַלְּבָנָ֗ה בָּרָה֙ כַּֽחַמָּ֔ה אֲיֻמָּ֖ה כַּנִּדְגָּלֽוֹת׃{ס}
+מִי־זֹ֥את הַנִּשְׁקָפָ֖ה כְּמוֹ־שָׁ֑חַר יָפָ֣ה כַלְּבָנָ֗ה בָּרָה֙ כַּֽחַמָּ֔ה אֲיֻמָּ֖ה כַּנִּדְגָּלֽוֹת׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2027,7 +2027,7 @@ And let your palate [i.e., your affirmation to the nations] be [(apt)] like good
 [https://torahapp.org/share/book/Song%20of%20Songs/r/7:11](https://torahapp.org/share/book/Song%20of%20Songs/r/7:11)
 
 
-אֲנִ֣י לְדוֹדִ֔י וְעָלַ֖י תְּשׁוּקָתֽוֹ׃{ס}
+אֲנִ֣י לְדוֹדִ֔י וְעָלַ֖י תְּשׁוּקָתֽוֹ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2170,7 +2170,7 @@ His left hand was under my head, and His right hand embraced me. [see 2:6]
 [https://torahapp.org/share/book/Song%20of%20Songs/r/8:4](https://torahapp.org/share/book/Song%20of%20Songs/r/8:4)
 
 
-הִשְׁבַּ֥עְתִּי אֶתְכֶ֖ם בְּנ֣וֹת יְרוּשָׁלָ֑͏ִם מַה־תָּעִ֧ירוּ׀וּֽמַה־תְּעֹ֥רְר֛וּ אֶת־הָאַהֲבָ֖ה עַ֥ד שֶׁתֶּחְפָּֽץ׃{ס}
+הִשְׁבַּ֥עְתִּי אֶתְכֶ֖ם בְּנ֣וֹת יְרוּשָׁלָ֑͏ִם מַה־תָּעִ֧ירוּ ׀ וּֽמַה־תְּעֹ֥רְר֛וּ אֶת־הָאַהֲבָ֖ה עַ֥ד שֶׁתֶּחְפָּֽץ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2230,7 +2230,7 @@ Set me as a seal upon thy heart, as a seal upon thy arm: for love is strong as d
 [https://torahapp.org/share/book/Song%20of%20Songs/r/8:7](https://torahapp.org/share/book/Song%20of%20Songs/r/8:7)
 
 
-מַ֣יִם רַבִּ֗ים לֹ֤א יֽוּכְלוּ֙ לְכַבּ֣וֹת אֶת־הָֽאַהֲבָ֔ה וּנְהָר֖וֹת לֹ֣א יִשְׁטְפ֑וּהָ אִם־יִתֵּ֨ן אִ֜ישׁ אֶת־כׇּל־ה֤וֹן בֵּיתוֹ֙ בָּאַהֲבָ֔ה בּ֖וֹז יָב֥וּזוּ לֽוֹ׃{ס}
+מַ֣יִם רַבִּ֗ים לֹ֤א יֽוּכְלוּ֙ לְכַבּ֣וֹת אֶת־הָֽאַהֲבָ֔ה וּנְהָר֖וֹת לֹ֣א יִשְׁטְפ֑וּהָ אִם־יִתֵּ֨ן אִ֜ישׁ אֶת־כׇּל־ה֤וֹן בֵּיתוֹ֙ בָּאַהֲבָ֔ה בּ֖וֹז יָב֥וּזוּ לֽוֹ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2290,7 +2290,7 @@ If she [fortifies herself against them in her faith (by refusing to intermarry w
 [https://torahapp.org/share/book/Song%20of%20Songs/r/8:10](https://torahapp.org/share/book/Song%20of%20Songs/r/8:10)
 
 
-אֲנִ֣י חוֹמָ֔ה וְשָׁדַ֖י כַּמִּגְדָּל֑וֹת אָ֛ז הָיִ֥יתִי בְעֵינָ֖יו כְּמוֹצְאֵ֥ת שָׁלֽוֹם׃{פ}
+אֲנִ֣י חוֹמָ֔ה וְשָׁדַ֖י כַּמִּגְדָּל֑וֹת אָ֛ז הָיִ֥יתִי בְעֵינָ֖יו כְּמוֹצְאֵ֥ת שָׁלֽוֹם׃ {פ}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2370,7 +2370,7 @@ Thou that dwellest in the gardens, the companions hearken for thy voice: cause m
 [https://torahapp.org/share/book/Song%20of%20Songs/r/8:14](https://torahapp.org/share/book/Song%20of%20Songs/r/8:14)
 
 
-בְּרַ֣ח**׀** דּוֹדִ֗י וּֽדְמֵה־לְךָ֤ לִצְבִי֙ א֚וֹ לְעֹ֣פֶר הָֽאַיָּלִ֔ים עַ֖ל הָרֵ֥י בְשָׂמִֽים׃
+בְּרַ֣ח **׀** דּוֹדִ֗י וּֽדְמֵה־לְךָ֤ לִצְבִי֙ א֚וֹ לְעֹ֣פֶר הָֽאַיָּלִ֔ים עַ֖ל הָרֵ֥י בְשָׂמִֽים׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**

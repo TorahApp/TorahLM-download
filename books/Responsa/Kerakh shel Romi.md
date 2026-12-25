@@ -486,7 +486,7 @@ And in the synagogue in the Holy Language, during worship and prayer, all the mo
 [https://torahapp.org/share/book/Kerakh%20shel%20Romi/r/7:4](https://torahapp.org/share/book/Kerakh%20shel%20Romi/r/7:4)
 
 
-ע"ה **יצחק גואיטע** **קורפו** י"ג לח' ניסן בצר **הרחבת** לי לפ"ק.
+ע"ה **יצחק גואיטע קורפו** י"ג לח' ניסן בצר **הרחבת** לי לפ"ק.
 
 
 ###### Kerakh shel Romi 7:5

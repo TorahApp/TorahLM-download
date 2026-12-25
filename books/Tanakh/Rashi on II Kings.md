@@ -32,7 +32,7 @@ Version (En): The Metsudah Tanach series, Lakewood, N.J; Sefaria Community Trans
 **בְּעַד הַשְּׂבָכָה.** גראד"ה בְּלַעַ"ז. אוֹמֵר אֲנִי שֶׁרְגִילִים לְאָרְגוֹ שְׁתִי וָעֵרֶב בִּנְסָרִים אֲרֻכִּים וּקְצָרִים שֶׁקּוֹרִין קנטינל"י בְּלַעַ"ז, וְעוֹשִׂין נְקָבִים נְקָבִים כְּעֵין שְׂבָכָה, וְקָרוּי פרדונ"י בְּלַעַ"ז. וַאֲנִי שָׁמַעְתִּי 'שְׂבָכָה' ווי"ץ בְּלַעַ"ז, וּבִלְשׁוֹן אַשְׁכְּנַז שווינדל שטיג כְּמוֹ שֶׁפֵּרַשְׁתִּי וּבְלוּלִּים יַעֲלוּ.
 
 
-**Through the lattice.** *Gradil*, in Latin. I say that they were accustomed to weave it as a warp and a woof with long and short boards, which is called (*lates*) *cantineli*, in Latin, and it was made full of holes like sort of a net, and it is called *prodne*, in O.F. But I heard that שְׂבָכָה is *wiz*, in O.F., and in German, *schwindel* *steg*, as I explained [in], “and by a winding stairway they went up.”¹
+**Through the lattice.** *Gradil*, in Latin. I say that they were accustomed to weave it as a warp and a woof with long and short boards, which is called (*lates*) *cantineli*, in Latin, and it was made full of holes like sort of a net, and it is called *prodne*, in O.F. But I heard that שְׂבָכָה is *wiz*, in O.F., and in German, *schwindel steg*, as I explained [in], “and by a winding stairway they went up.”¹
 
 footnotes:
 ¹ Melochim 2:1
@@ -4181,7 +4181,7 @@ footnotes:
 **לַכֹּהֲנִים יִהְיוּ.** וְהֵם לוֹקְחִים מֵהֶם עוֹלוֹת קַיִץ לַמִּזְבֵּחַ, הַבָּשָׂר לְעוֹלָה, וְהָעוֹרוֹת שֶׁלָּהֶם, כָּךְ שָׁנִינוּ בִּתְמוּרָה: זֶה מִדְרָשׁ דָּרַשׁ יְהוֹיָדָע הַכֹּהֵן, כָּל הַבָּא מִמּוֹתַר חַטָּאת וּמִמּוֹתַר אָשָׁם, יִלָּקַח בָּהֶן עוֹלוֹת.
 
 
-**It was for the*kohanim*.** And they would [use the funds to] buy burnt-offerings, “fruit” for the altar; the flesh was for a burnt-offering and the hides were theirs [the *kohanim’s*]. Thus we learned in [Maseches] Temurah.¹⁴ Yehoyoda the *kohein* expounded on this as follows: Everything that comes from the remainder of a sin-offering and of a guilt-offering should be used to purchase burnt-offerings.¹⁵
+**It was for the *kohanim*.** And they would [use the funds to] buy burnt-offerings, “fruit” for the altar; the flesh was for a burnt-offering and the hides were theirs [the *kohanim’s*]. Thus we learned in [Maseches] Temurah.¹⁴ Yehoyoda the *kohein* expounded on this as follows: Everything that comes from the remainder of a sin-offering and of a guilt-offering should be used to purchase burnt-offerings.¹⁵
 
 footnotes:
 ¹⁴ 23b.

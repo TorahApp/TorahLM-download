@@ -11482,8 +11482,8 @@ Blessed is the L-rd forever. Amen, Amen.
 [https://torahapp.org/share/book/Derashot%20HaRan/r/12:38](https://torahapp.org/share/book/Derashot%20HaRan/r/12:38)
 
 
-**לשון הר"ן
-לההפרש שיש בין לו ובין אליו**
+**לשון הר"ן**
+**לההפרש שיש בין לו ובין אליו**
 
 
 ###### Derashot HaRan 12:39

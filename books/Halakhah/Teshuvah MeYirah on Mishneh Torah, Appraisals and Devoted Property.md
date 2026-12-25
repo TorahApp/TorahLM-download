@@ -27,6 +27,6 @@ Version (He): Friedberg Edition (Segments: 1, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Appraisals%20and%20Devoted%20Property/r/6:31:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Appraisals%20and%20Devoted%20Property/r/6:31:1)
 
 
-**יראה**
-**לי שאע"פ שאין אדם מקדיש דבר שלא בא לעולם וכו'.** עיי"ש בהראב"ד ובחו"מ סי' ר"ט ובאור הגר"א ז"ל.
+**יראה** 
+ **לי שאע"פ שאין אדם מקדיש דבר שלא בא לעולם וכו'.** עיי"ש בהראב"ד ובחו"מ סי' ר"ט ובאור הגר"א ז"ל.
 

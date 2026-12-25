@@ -445,7 +445,7 @@ Version (He): Vilna Edition (Segments: 39, License: Public Domain)
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Beitzah/r/5:1:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Beitzah/r/5:1:1)
 
 
-**משילין פירות דרך ארובה ביום טוב כו':**
+**משילין פירות דרך ארובה ביום טוב כו':** 
 מותר להשיל פירות ארובה בגג אחד כשירצה לטלטלן ממקום למקום אבל להשילן מגג לגג אחר אסור. והטעם מה שאמרנו כמה פעמים שלא יעשה כדרך שהוא עושה בחול. ודלף המים הנוזלים מן הגגות התלושות בעת ירידת הגשם:
 
 

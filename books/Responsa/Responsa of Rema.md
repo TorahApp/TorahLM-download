@@ -107,7 +107,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/1](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/1)
 
 
-**א** על דבר עקירת שלחן ממקום למקום על סמך שיברך באחרונה ויעלה לשתי האכילות. ואם אוכלים פת למתק השתיה אם צריך נטילה:
+**א** 
+ על דבר עקירת שלחן ממקום למקום על סמך שיברך באחרונה ויעלה לשתי האכילות. ואם אוכלים פת למתק השתיה אם צריך נטילה:
 
 
 ###### Responsa of Rema, Index 2
@@ -115,7 +116,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/2](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/2)
 
 
-**ב** אשה שהחזיקה עצמה בטמאה בפני בני ביתה מטעם מה, אם מותרת לבעלה בחדרה:
+**ב** 
+ אשה שהחזיקה עצמה בטמאה בפני בני ביתה מטעם מה, אם מותרת לבעלה בחדרה:
 
 
 ###### Responsa of Rema, Index 3
@@ -123,7 +125,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/3](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/3)
 
 
-**ג** שטר חצי זכר מירושת אבי חמיו אי מקרי ראוי או מוחזק:
+**ג** 
+ שטר חצי זכר מירושת אבי חמיו אי מקרי ראוי או מוחזק:
 
 
 ###### Responsa of Rema, Index 4
@@ -131,7 +134,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/4](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/4)
 
 
-**ד** תשובת מהרש"ל ע"ז. (ונחסרה בדפוסים הקודמים)
+**ד** 
+ תשובת מהרש"ל ע"ז. (ונחסרה בדפוסים הקודמים)
 
 
 ###### Responsa of Rema, Index 5
@@ -139,7 +143,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/5](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/5)
 
 
-**ה** להגאון מהרש"ל ז"ל על ענין טינרא ומראיה, לא נדפסה בתשובותיו:
+**ה** 
+ להגאון מהרש"ל ז"ל על ענין טינרא ומראיה, לא נדפסה בתשובותיו:
 
 
 ###### Responsa of Rema, Index 6
@@ -147,7 +152,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/6](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/6)
 
 
-**ו** תשובה מהגאון מהרש"ל להגאון המחבר בענין הטינרא:
+**ו** 
+ תשובה מהגאון מהרש"ל להגאון המחבר בענין הטינרא:
 
 
 ###### Responsa of Rema, Index 7
@@ -155,7 +161,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/7](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/7)
 
 
-**ז** חזר הגאון המחבר לכתוב להגאון מהרש"ל ע"ז. ותוכחת מגולה ואהבה מיותרת על למוד חכמת היונים:
+**ז** 
+ חזר הגאון המחבר לכתוב להגאון מהרש"ל ע"ז. ותוכחת מגולה ואהבה מיותרת על למוד חכמת היונים:
 
 
 ###### Responsa of Rema, Index 8
@@ -163,7 +170,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/8](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/8)
 
 
-**ח** תשלום תשובת ענין ירושת אבי חמיו שבסי' ג' לעיל:
+**ח** 
+ תשלום תשובת ענין ירושת אבי חמיו שבסי' ג' לעיל:
 
 
 ###### Responsa of Rema, Index 9
@@ -171,7 +179,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/9](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/9)
 
 
-**ט** מה שחסר ולא נדפס בתשובת מהרש"ל סי' מ"ט:
+**ט** 
+ מה שחסר ולא נדפס בתשובת מהרש"ל סי' מ"ט:
 
 
 ###### Responsa of Rema, Index 10
@@ -179,7 +188,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/10](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/10)
 
 
-**י** ישראל וכותי שותפים איך יש לדון אם הכותי סר למשמעת דין ישראל:
+**י** 
+ ישראל וכותי שותפים איך יש לדון אם הכותי סר למשמעת דין ישראל:
 
 
 ###### Responsa of Rema, Index 11
@@ -187,7 +197,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/11](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/11)
 
 
-**יא** כתב התנצלות מדבר בענין רדיפת שלום לגדול אחד:
+**יא** 
+ כתב התנצלות מדבר בענין רדיפת שלום לגדול אחד:
 
 
 ###### Responsa of Rema, Index 12
@@ -195,7 +206,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/12](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/12)
 
 
-**יב** שאלה מהוצאת ש"ר איש על אשתו שבתשובת מהרש"ל סי' ל"ג:
+**יב** 
+ שאלה מהוצאת ש"ר איש על אשתו שבתשובת מהרש"ל סי' ל"ג:
 
 
 ###### Responsa of Rema, Index 13
@@ -203,7 +215,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/13](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/13)
 
 
-**יב** תשובת מהרש"ל על זה (ונחסרה בדפוסים הקודמים):
+**יב** 
+ תשובת מהרש"ל על זה (ונחסרה בדפוסים הקודמים):
 
 
 ###### Responsa of Rema, Index 14
@@ -211,7 +224,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/14](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/14)
 
 
-**יד** פסק על ענין זה מהגאון מה"ר הירץ ז"ל מבריסק:
+**יד** 
+ פסק על ענין זה מהגאון מה"ר הירץ ז"ל מבריסק:
 
 
 ###### Responsa of Rema, Index 15
@@ -219,7 +233,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/15](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/15)
 
 
-**טו** תשובה על ענין זה מהגאון מהר"ר קלמן מווירמיש:
+**טו** 
+ תשובה על ענין זה מהגאון מהר"ר קלמן מווירמיש:
 
 
 ###### Responsa of Rema, Index 16
@@ -227,7 +242,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/16](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/16)
 
 
-**טז** תשובה ע"ז ממהר"ר אליעזר בר מנוח:
+**טז** 
+ תשובה ע"ז ממהר"ר אליעזר בר מנוח:
 
 
 ###### Responsa of Rema, Index 17
@@ -235,7 +251,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/17](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/17)
 
 
-**יז** על ענין המלשין המוזכר בתשובת מהרש"ל סי' י"א:
+**יז** 
+ על ענין המלשין המוזכר בתשובת מהרש"ל סי' י"א:
 
 
 ###### Responsa of Rema, Index 18
@@ -243,7 +260,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/18](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/18)
 
 
-**יח** על ענין הטבילה והחפיפה ביום (ונחסרה בדפוסים הקודמים):
+**יח** 
+ על ענין הטבילה והחפיפה ביום (ונחסרה בדפוסים הקודמים):
 
 
 ###### Responsa of Rema, Index 19
@@ -251,7 +269,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/19](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/19)
 
 
-**יט** מי ששכר בית ורוצה המשכיר לחזור מפני שחלתה אשת השוכר:
+**יט** 
+ מי ששכר בית ורוצה המשכיר לחזור מפני שחלתה אשת השוכר:
 
 
 ###### Responsa of Rema, Index 20
@@ -259,7 +278,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/20](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/20)
 
 
-**כ** צוואה שקיימה היורש בטרם נודע לו מה בתוכו. וכשנודע לו מה בתוכו רוצה לחזור באומרו שלא כן היה דעת המצווה:
+**כ** 
+ צוואה שקיימה היורש בטרם נודע לו מה בתוכו. וכשנודע לו מה בתוכו רוצה לחזור באומרו שלא כן היה דעת המצווה:
 
 
 ###### Responsa of Rema, Index 21
@@ -267,7 +287,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/21](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/21)
 
 
-**כא** תשובת הגאון המחבר בענין הטבילה והחפיפה שבתשובת מהרש"ל סי' ז':
+**כא** 
+ תשובת הגאון המחבר בענין הטבילה והחפיפה שבתשובת מהרש"ל סי' ז':
 
 
 ###### Responsa of Rema, Index 22
@@ -275,7 +296,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/22](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/22)
 
 
-**כב** תשובה על מודעא באונס וביטול המודעא:
+**כב** 
+ תשובה על מודעא באונס וביטול המודעא:
 
 
 ###### Responsa of Rema, Index 23
@@ -283,7 +305,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/23](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/23)
 
 
-**כג** האומרת לכשר נבעלתי אי נאמנת להיות הבן כשר:
+**כג** 
+ האומרת לכשר נבעלתי אי נאמנת להיות הבן כשר:
 
 
 ###### Responsa of Rema, Index 24
@@ -291,7 +314,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/24](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/24)
 
 
-**כד** על אודות השתוקי. וע"ל בסי' ס"ט:
+**כד** 
+ על אודות השתוקי. וע"ל בסי' ס"ט:
 
 
 ###### Responsa of Rema, Index 25
@@ -299,7 +323,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/25](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/25)
 
 
-**כה** תשובה מהגאון מהר"ר ישראל בן הגאון מהר"ר שכנא ז"ל על ענין פ' התפילין שבתשובת מהרש"ל סי' ל"ו, ראה זה חדש
+**כה** 
+ תשובה מהגאון מהר"ר ישראל בן הגאון מהר"ר שכנא ז"ל על ענין פ' התפילין שבתשובת מהרש"ל סי' ל"ו, ראה זה חדש
 
 
 ###### Responsa of Rema, Index 26
@@ -307,7 +332,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/26](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/26)
 
 
-**כו** עוד על ענין השתוקי הנ"ל שם סי' כ"ד:
+**כו** 
+ עוד על ענין השתוקי הנ"ל שם סי' כ"ד:
 
 
 ###### Responsa of Rema, Index 27
@@ -315,7 +341,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/27](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/27)
 
 
-**כז** אפוטרופסים אם הם כב' שלוו להיות נקרא ערב בעד חבירו:
+**כז** 
+ אפוטרופסים אם הם כב' שלוו להיות נקרא ערב בעד חבירו:
 
 
 ###### Responsa of Rema, Index 28
@@ -323,7 +350,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/28](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/28)
 
 
-**כח** חעה הנמצאה בפסח על חתיכת בשר מלוח בחבית מה דין השאר. וע"ל סימן צ':
+**כח** 
+ חעה הנמצאה בפסח על חתיכת בשר מלוח בחבית מה דין השאר. וע"ל סימן צ':
 
 
 ###### Responsa of Rema, Index 29
@@ -331,7 +359,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/29](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/29)
 
 
-**כט** סוכה שאינה משומרת מפני גנבים אי כשירה:
+**כט** 
+ סוכה שאינה משומרת מפני גנבים אי כשירה:
 
 
 ###### Responsa of Rema, Index 30
@@ -339,7 +368,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/30](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/30)
 
 
-**ל** תשובה על שאלה שבתשובת מהרש"ל סי' כ"א על א' שטען שקידש הכלה, והשאלה וגבה"ע נדפסו בתשובת מהרש"ל:
+**ל** 
+ תשובה על שאלה שבתשובת מהרש"ל סי' כ"א על א' שטען שקידש הכלה, והשאלה וגבה"ע נדפסו בתשובת מהרש"ל:
 
 
 ###### Responsa of Rema, Index 31
@@ -347,7 +377,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/31](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/31)
 
 
-**לא** צוואת ש"מ שאין היורשים רוצים לקיימה באומרם שאין משמעות הלשון כך והגבאים וב"ד רוצים לכופו לקיים הצוואה:
+**לא** 
+ צוואת ש"מ שאין היורשים רוצים לקיימה באומרם שאין משמעות הלשון כך והגבאים וב"ד רוצים לכופו לקיים הצוואה:
 
 
 ###### Responsa of Rema, Index 32
@@ -355,7 +386,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/32](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/32)
 
 
-**לב** יחיד שיש לו חזקת חלונות לחצר בית הכנסת והקהל רוצים לפתוח ג"כ חלונות לחצרו אי יכול למחות:
+**לב** 
+ יחיד שיש לו חזקת חלונות לחצר בית הכנסת והקהל רוצים לפתוח ג"כ חלונות לחצרו אי יכול למחות:
 
 
 ###### Responsa of Rema, Index 33
@@ -363,7 +395,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/33](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/33)
 
 
-**לג** חלוקים על שטר שטוענים עליו שכבר נפרע ושלא בא לידו בהכשר. ואם חיישינן לקנוניא:
+**לג** 
+ חלוקים על שטר שטוענים עליו שכבר נפרע ושלא בא לידו בהכשר. ואם חיישינן לקנוניא:
 
 
 ###### Responsa of Rema, Index 34
@@ -371,7 +404,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/34](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/34)
 
 
-**לד** אם מותר לישב ע"ג תיבה שיש בה ספרים:
+**לד** 
+ אם מותר לישב ע"ג תיבה שיש בה ספרים:
 
 
 ###### Responsa of Rema, Index 35
@@ -379,7 +413,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/35](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/35)
 
 
-**לה** ענין ברכת הלל לקרות או לגמור. וברכת על מקרא מגילה על שיר השירים ורות וקהלת. ועוד שם אי מהני צינון לחמי האור לענין לישה במים שלנו בפסח:
+**לה** 
+ ענין ברכת הלל לקרות או לגמור. וברכת על מקרא מגילה על שיר השירים ורות וקהלת. ועוד שם אי מהני צינון לחמי האור לענין לישה במים שלנו בפסח:
 
 
 ###### Responsa of Rema, Index 36
@@ -387,7 +422,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/36](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/36)
 
 
-**לו** אם לכוף לגרש בת ת"ח שניסת לדסני שומעניה ולא יוכל לדור במקומה וטוענת עליו מאיס עלי מחמת רוע מעשיו. ועוד עיין מזה תשובה ממהר"א אשכנזי לקמן בסי' צ"ו:
+**לו** 
+ אם לכוף לגרש בת ת"ח שניסת לדסני שומעניה ולא יוכל לדור במקומה וטוענת עליו מאיס עלי מחמת רוע מעשיו. ועוד עיין מזה תשובה ממהר"א אשכנזי לקמן בסי' צ"ו:
 
 
 ###### Responsa of Rema, Index 37
@@ -395,7 +431,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/37](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/37)
 
 
-**לז** מי שהרג אחד בשוגג ע"י כלי משחית שקורין ביק"ש:
+**לז** 
+ מי שהרג אחד בשוגג ע"י כלי משחית שקורין ביק"ש:
 
 
 ###### Responsa of Rema, Index 38
@@ -403,7 +440,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/38](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/38)
 
 
-**לח** ששה שאלות במרדכי מפוזרות הנה והנה:
+**לח** 
+ ששה שאלות במרדכי מפוזרות הנה והנה:
 
 
 ###### Responsa of Rema, Index 39
@@ -411,7 +449,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/39](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/39)
 
 
-**לט** שאלה במרדכי פ' אד"מ בנשבע להכחיש העד דנפסל לאלתר:
+**לט** 
+ שאלה במרדכי פ' אד"מ בנשבע להכחיש העד דנפסל לאלתר:
 
 
 ###### Responsa of Rema, Index 40
@@ -419,7 +458,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/40](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/40)
 
 
-**מ** שאלות במרדכי מפוזרות. ובתרנגולת שנמצאת שחיטה ביד כותי. ועוד ב' שאלות בטור או"ח ובאה"ע:
+**מ** 
+ שאלות במרדכי מפוזרות. ובתרנגולת שנמצאת שחיטה ביד כותי. ועוד ב' שאלות בטור או"ח ובאה"ע:
 
 
 ###### Responsa of Rema, Index 41
@@ -427,7 +467,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/41](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/41)
 
 
-**מא** בענין בן מומר איך לקראותו לתורה:
+**מא** 
+ בענין בן מומר איך לקראותו לתורה:
 
 
 ###### Responsa of Rema, Index 42
@@ -435,7 +476,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/42](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/42)
 
 
-**מב** הרשאה בלא זמן. או אם צריך לכתוב בו זמן כלל:
+**מב** 
+ הרשאה בלא זמן. או אם צריך לכתוב בו זמן כלל:
 
 
 ###### Responsa of Rema, Index 43
@@ -443,7 +485,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/43](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/43)
 
 
-**מג** עוד מדין הרשאה מוקדמת בזמן:
+**מג** 
+ עוד מדין הרשאה מוקדמת בזמן:
 
 
 ###### Responsa of Rema, Index 44
@@ -451,7 +494,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/44](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/44)
 
 
-**מד** חרם הניתן בעבור עדות ולא הגידו ואח"כ רצו להגיד:
+**מד** 
+ חרם הניתן בעבור עדות ולא הגידו ואח"כ רצו להגיד:
 
 
 ###### Responsa of Rema, Index 45
@@ -459,7 +503,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/45](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/45)
 
 
-**מה** אשה הוציאה ש"ר על חבירתה ותלתה קלקולה באחרת ששמעה מפיה:
+**מה** 
+ אשה הוציאה ש"ר על חבירתה ותלתה קלקולה באחרת ששמעה מפיה:
 
 
 ###### Responsa of Rema, Index 46
@@ -467,7 +512,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/46](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/46)
 
 
-**מו** אפוטרופס שהוזקו ערבים שלו שערבו בעדו נגד השר אי חייב לשלם:
+**מו** 
+ אפוטרופס שהוזקו ערבים שלו שערבו בעדו נגד השר אי חייב לשלם:
 
 
 ###### Responsa of Rema, Index 47
@@ -475,7 +521,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/47](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/47)
 
 
-**מז** תשובה מהגאון בעל הבית יוסף בענין מתנת ש"מ לעניים שנכתבה בלשון מתנת בריא:
+**מז** 
+ תשובה מהגאון בעל הבית יוסף בענין מתנת ש"מ לעניים שנכתבה בלשון מתנת בריא:
 
 
 ###### Responsa of Rema, Index 48
@@ -483,7 +530,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/48](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/48)
 
 
-**מח** הגאון המחבר הקשה לו שאלות על תשובתו והסכים עמו הגאון מהר"ר מאיר מפדווא"ה:
+**מח** 
+ הגאון המחבר הקשה לו שאלות על תשובתו והסכים עמו הגאון מהר"ר מאיר מפדווא"ה:
 
 
 ###### Responsa of Rema, Index 49
@@ -491,7 +539,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/49](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/49)
 
 
-**מט** שטר שכתוב בו אסמכתא וכתוב בו בח"ח ובשד"א ובק"ס:
+**מט** 
+ שטר שכתוב בו אסמכתא וכתוב בו בח"ח ובשד"א ובק"ס:
 
 
 ###### Responsa of Rema, Index 50
@@ -499,7 +548,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/50](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/50)
 
 
-**נ** קהל שכרו רב לזמן. ובהגיע הזמן רצו לחזור בהן:
+**נ** 
+ קהל שכרו רב לזמן. ובהגיע הזמן רצו לחזור בהן:
 
 
 ###### Responsa of Rema, Index 51
@@ -507,7 +557,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/51](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/51)
 
 
-**נא** אחד שרצה לבטל חזקת ישוב וגער בו מהרמ"פ על שהתרו כנגדו:
+**נא** 
+ אחד שרצה לבטל חזקת ישוב וגער בו מהרמ"פ על שהתרו כנגדו:
 
 
 ###### Responsa of Rema, Index 52
@@ -515,7 +566,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/52](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/52)
 
 
-**נב** עוד מזה מהגאון המחבר ז"ל:
+**נב** 
+ עוד מזה מהגאון המחבר ז"ל:
 
 
 ###### Responsa of Rema, Index 53
@@ -523,7 +575,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/53](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/53)
 
 
-**נג** היתר לשמן זית. (לפי שיש אומרים שמערבין בו שומן חזיר):
+**נג** 
+ היתר לשמן זית. (לפי שיש אומרים שמערבין בו שומן חזיר):
 
 
 ###### Responsa of Rema, Index 54
@@ -531,7 +584,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/54](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/54)
 
 
-**נד** עוד מזה מהרב הגאון המחבר ז"ל:
+**נד** 
+ עוד מזה מהרב הגאון המחבר ז"ל:
 
 
 ###### Responsa of Rema, Index 55
@@ -539,7 +593,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/55](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/55)
 
 
-**נה** רב אחד ערער על גט הניתן שלא כדת ורצו לנדותו:
+**נה** 
+ רב אחד ערער על גט הניתן שלא כדת ורצו לנדותו:
 
 
 ###### Responsa of Rema, Index 56
@@ -547,7 +602,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/56](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/56)
 
 
-**נו** ביטול הנדוי ההוא ממהר"ם קורפו וממה"ר אליה ומה"ר יעקב:
+**נו** 
+ ביטול הנדוי ההוא ממהר"ם קורפו וממה"ר אליה ומה"ר יעקב:
 
 
 ###### Responsa of Rema, Index 57
@@ -555,7 +611,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/57](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/57)
 
 
-**נז** עוד על זה ממהר"ר מנוח:
+**נז** 
+ עוד על זה ממהר"ר מנוח:
 
 
 ###### Responsa of Rema, Index 58
@@ -563,7 +620,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/58](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/58)
 
 
-**נח** עוד על זה ממהר"ר יוחנן טריווש והה"ר שלמה:
+**נח** 
+ עוד על זה ממהר"ר יוחנן טריווש והה"ר שלמה:
 
 
 ###### Responsa of Rema, Index 59
@@ -571,7 +629,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/59](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/59)
 
 
-**נט** עוד ע"ז ממהר"מ פרוביניצא ומהר"ר מאיר מפדוואה וסיים כדאי הוא לסמוך עליו:
+**נט** 
+ עוד ע"ז ממהר"מ פרוביניצא ומהר"ר מאיר מפדוואה וסיים כדאי הוא לסמוך עליו:
 
 
 ###### Responsa of Rema, Index 60
@@ -579,7 +638,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/60](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/60)
 
 
-**ס** צוואת ש"מ שתדור בתו בביתו ואינה רוצה ליתן צרכי הבית גם להשכיר דירתה לאחרים. נדפס בתשובת מהרש"ל סמ"ט:
+**ס** 
+ צוואת ש"מ שתדור בתו בביתו ואינה רוצה ליתן צרכי הבית גם להשכיר דירתה לאחרים. נדפס בתשובת מהרש"ל סמ"ט:
 
 
 ###### Responsa of Rema, Index 61
@@ -587,7 +647,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/61](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/61)
 
 
-**סא** שתוקי אם כשר לכהונה ושם אם אורח אוסר בשבת קודם ל' יום:
+**סא** 
+ שתוקי אם כשר לכהונה ושם אם אורח אוסר בשבת קודם ל' יום:
 
 
 ###### Responsa of Rema, Index 62
@@ -595,7 +656,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/62](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/62)
 
 
-**סב** קידושין של בן מומר למומרת אי חוששין לקידושין:
+**סב** 
+ קידושין של בן מומר למומרת אי חוששין לקידושין:
 
 
 ###### Responsa of Rema, Index 63
@@ -603,7 +665,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/63](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/63)
 
 
-**סג** כתב לשני גדולים שהתעוררו בקטטות להשקיטם ממריבה:
+**סג** 
+ כתב לשני גדולים שהתעוררו בקטטות להשקיטם ממריבה:
 
 
 ###### Responsa of Rema, Index 64
@@ -611,7 +674,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/64](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/64)
 
 
-**סד** כתב בענין טענה לבדה"ג קאזילנא אימתי רשאי:
+**סד** 
+ כתב בענין טענה לבדה"ג קאזילנא אימתי רשאי:
 
 
 ###### Responsa of Rema, Index 65
@@ -619,7 +683,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/65](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/65)
 
 
-**סה** אשה זקוקה ליבם ונתקדשה לאחר קודם שחלצה:
+**סה** 
+ אשה זקוקה ליבם ונתקדשה לאחר קודם שחלצה:
 
 
 ###### Responsa of Rema, Index 66
@@ -627,7 +692,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/66](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/66)
 
 
-**סו** שמעון מכר חמאה בחזקת כשרות ואמר שראובן תקנה לו וראובן מכחישו:
+**סו** 
+ שמעון מכר חמאה בחזקת כשרות ואמר שראובן תקנה לו וראובן מכחישו:
 
 
 ###### Responsa of Rema, Index 67
@@ -635,7 +701,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/67](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/67)
 
 
-**סז** על ענין אחיזת עינים:
+**סז** 
+ על ענין אחיזת עינים:
 
 
 ###### Responsa of Rema, Index 68
@@ -643,7 +710,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/68](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/68)
 
 
-**סח** שומא אי הדרה בכתובה מתשובת מהרש"ל (ונחסרה בדפה"ק):
+**סח** 
+ שומא אי הדרה בכתובה מתשובת מהרש"ל (ונחסרה בדפה"ק):
 
 
 ###### Responsa of Rema, Index 69
@@ -651,7 +719,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/69](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/69)
 
 
-**סט** על השתוקי דלעיל בסי' כ"ח ממה"ר יהודה מפדווא"ה:
+**סט** 
+ על השתוקי דלעיל בסי' כ"ח ממה"ר יהודה מפדווא"ה:
 
 
 ###### Responsa of Rema, Index 70
@@ -659,7 +728,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/70](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/70)
 
 
-**ע** שומא בכתובה אי הדרא, נדפסה בתשובת מהרש"ל וע"ל סי' מ"ט בסי' ט':
+**ע** 
+ שומא בכתובה אי הדרא, נדפסה בתשובת מהרש"ל וע"ל סי' מ"ט בסי' ט':
 
 
 ###### Responsa of Rema, Index 71
@@ -667,7 +737,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/71](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/71)
 
 
-**עא** בענין ראוי אי נמכר בתשו' רש"ל מ"ט וע"ל סי' ד' ח':
+**עא** 
+ בענין ראוי אי נמכר בתשו' רש"ל מ"ט וע"ל סי' ד' ח':
 
 
 ###### Responsa of Rema, Index 72
@@ -675,7 +746,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/72](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/72)
 
 
-**עב** ערב שלא בשעת מתן מעות והערב תפס ממי שנתערב בעדו:
+**עב** 
+ ערב שלא בשעת מתן מעות והערב תפס ממי שנתערב בעדו:
 
 
 ###### Responsa of Rema, Index 73
@@ -683,7 +755,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/73](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/73)
 
 
-**עג** בני עיר גדולה נשאו ונתנו בעיר קטנה הסרים למשמעתם. ואח"כ גברו בני עיר הקטנה ורוצים למחות בהם:
+**עג** 
+ בני עיר גדולה נשאו ונתנו בעיר קטנה הסרים למשמעתם. ואח"כ גברו בני עיר הקטנה ורוצים למחות בהם:
 
 
 ###### Responsa of Rema, Index 74
@@ -691,7 +764,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/74](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/74)
 
 
-**עד** פשרה שטוענין עליה שנעשית בטעות מחמת שהשטר מזוייף:
+**עד** 
+ פשרה שטוענין עליה שנעשית בטעות מחמת שהשטר מזוייף:
 
 
 ###### Responsa of Rema, Index 75
@@ -699,7 +773,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/75](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/75)
 
 
-**עה** על ענין בני עיר גדולה הנזכר בסי' ע"ג ממהר"ם פדוואה:
+**עה** 
+ על ענין בני עיר גדולה הנזכר בסי' ע"ג ממהר"ם פדוואה:
 
 
 ###### Responsa of Rema, Index 76
@@ -707,7 +782,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/76](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/76)
 
 
-**עו** אם שני מוהלים מותרים למול תינוק אחד בשבת:
+**עו** 
+ אם שני מוהלים מותרים למול תינוק אחד בשבת:
 
 
 ###### Responsa of Rema, Index 77
@@ -715,7 +791,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/77](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/77)
 
 
-**עז** פשרה הנעשים בק"ס ורצו אח"כ לבטל מכח ירושה דאוריי':
+**עז** 
+ פשרה הנעשים בק"ס ורצו אח"כ לבטל מכח ירושה דאוריי':
 
 
 ###### Responsa of Rema, Index 78
@@ -723,7 +800,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/78](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/78)
 
 
-**עח** עוד מזה הענין:
+**עח** 
+ עוד מזה הענין:
 
 
 ###### Responsa of Rema, Index 79
@@ -731,7 +809,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/79](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/79)
 
 
-**עט** על דבר המראת אווזות בשבת דשרי ע"י כותי:
+**עט** 
+ על דבר המראת אווזות בשבת דשרי ע"י כותי:
 
 
 ###### Responsa of Rema, Index 80
@@ -739,7 +818,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/80](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/80)
 
 
-**פ** שותפים שהתנו שיסולק אחד מהן בתת לו רווחים ממעותיו ואח"כ אירע היזק בשותפות השלשה שנשארו, אם ראובן חייב בהפסד הזה לקבל חלקו:
+**פ** 
+ שותפים שהתנו שיסולק אחד מהן בתת לו רווחים ממעותיו ואח"כ אירע היזק בשותפות השלשה שנשארו, אם ראובן חייב בהפסד הזה לקבל חלקו:
 
 
 ###### Responsa of Rema, Index 81
@@ -747,7 +827,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/81](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/81)
 
 
-**פא** אם צריך ליתן נר השמש בחנוכה סמוך לנרות כשמדליקין סמוך לפתח או על השלחן דוקא:
+**פא** 
+ אם צריך ליתן נר השמש בחנוכה סמוך לנרות כשמדליקין סמוך לפתח או על השלחן דוקא:
 
 
 ###### Responsa of Rema, Index 82
@@ -755,7 +836,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/82](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/82)
 
 
-**פב** שאלה מק"ק בודו"ן קהל אשכנזים וקהל הגרים השתתפו בחברת ג"ח ורצו אח"כ לחזור באומרה שיותר טוב החלוקה כל קהל לעצמו. אם יכולים לחזור בהן:
+**פב** 
+ שאלה מק"ק בודו"ן קהל אשכנזים וקהל הגרים השתתפו בחברת ג"ח ורצו אח"כ לחזור באומרה שיותר טוב החלוקה כל קהל לעצמו. אם יכולים לחזור בהן:
 
 
 ###### Responsa of Rema, Index 83
@@ -763,7 +845,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/83](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/83)
 
 
-**פג** תשובה מהגאון המחבר על ענין זה:
+**פג** 
+ תשובה מהגאון המחבר על ענין זה:
 
 
 ###### Responsa of Rema, Index 84
@@ -771,7 +854,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/84](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/84)
 
 
-**פד** א' נקרא שמו ישעיה ונקרא לס"ת סעדיה איך יש לכותבו בגט:
+**פד** 
+ א' נקרא שמו ישעיה ונקרא לס"ת סעדיה איך יש לכותבו בגט:
 
 
 ###### Responsa of Rema, Index 85
@@ -779,7 +863,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/85](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/85)
 
 
-**פה** אורח הבא לעיר שישראל אחד דר שם אי אוסר. (וע' סס"א)
+**פה** 
+ אורח הבא לעיר שישראל אחד דר שם אי אוסר. (וע' סס"א)
 
 
 ###### Responsa of Rema, Index 86
@@ -787,7 +872,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/86](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/86)
 
 
-**פו** שאלה כוללת ענין אחד שנתפשר עם שכנגדו וטען אח"כ שהוכרח כי ירא ממלשינות והיזק שגיזם לו ושעשה כן ורוצה שישלם לו היזקותיו:
+**פו** 
+ שאלה כוללת ענין אחד שנתפשר עם שכנגדו וטען אח"כ שהוכרח כי ירא ממלשינות והיזק שגיזם לו ושעשה כן ורוצה שישלם לו היזקותיו:
 
 
 ###### Responsa of Rema, Index 87
@@ -795,7 +881,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/87](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/87)
 
 
-**פז** ספק בכור במי שקנה פרה ולא משכה עד שילדה בין המכירה למשיכתו לביתו:
+**פז** 
+ ספק בכור במי שקנה פרה ולא משכה עד שילדה בין המכירה למשיכתו לביתו:
 
 
 ###### Responsa of Rema, Index 88
@@ -803,7 +890,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/88](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/88)
 
 
-**פח** אחד טען על חבירו שהכהו באישון לילה ולמחר הלך להשר לקבול עליו:
+**פח** 
+ אחד טען על חבירו שהכהו באישון לילה ולמחר הלך להשר לקבול עליו:
 
 
 ###### Responsa of Rema, Index 89
@@ -811,7 +899,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/89](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/89)
 
 
-**פט** ערבים של ראובן שנתנו שטר חוב גמור מחמת נדוניא ומתה בת שמעון במשך זמן הפרעון טרם בא הנדן ליד הבעל ורוצים הערבים לפטור עצמן בפטור של ראובן שהוא פטור מכח שהיא נדוניא שלא באה עדיין ליד הבעל שגם הם פטורים:
+**פט** 
+ ערבים של ראובן שנתנו שטר חוב גמור מחמת נדוניא ומתה בת שמעון במשך זמן הפרעון טרם בא הנדן ליד הבעל ורוצים הערבים לפטור עצמן בפטור של ראובן שהוא פטור מכח שהיא נדוניא שלא באה עדיין ליד הבעל שגם הם פטורים:
 
 
 ###### Responsa of Rema, Index 90
@@ -819,7 +908,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/90](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/90)
 
 
-**צ** חטה הנמצאת בפסח על חתיכת בשר מלוח, תשובה ממהר"ם פדווא"ה, וע"ל סימן כ"ח:
+**צ** 
+ חטה הנמצאת בפסח על חתיכת בשר מלוח, תשובה ממהר"ם פדווא"ה, וע"ל סימן כ"ח:
 
 
 ###### Responsa of Rema, Index 91
@@ -827,7 +917,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/91](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/91)
 
 
-**צא** אחד הוציא לעז על גט נגד תקנת וגזרת ר"ת:
+**צא** 
+ אחד הוציא לעז על גט נגד תקנת וגזרת ר"ת:
 
 
 ###### Responsa of Rema, Index 92
@@ -835,7 +926,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/92](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/92)
 
 
-**צב** יורש שנתרצה בצוואת מורישו וקיבל עליו בח"ח לקיימה אם יוכל לחזור בו:
+**צב** 
+ יורש שנתרצה בצוואת מורישו וקיבל עליו בח"ח לקיימה אם יוכל לחזור בו:
 
 
 ###### Responsa of Rema, Index 93
@@ -843,7 +935,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/93](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/93)
 
 
-**צג** אם כתובה נגבית מחיים באשה שתפסה מנכסי בעלה בחייו:
+**צג** 
+ אם כתובה נגבית מחיים באשה שתפסה מנכסי בעלה בחייו:
 
 
 ###### Responsa of Rema, Index 94
@@ -851,7 +944,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/94](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/94)
 
 
-**צד** על טבילת היולדת ואם צריך לפרוש ליל מ"א ופ"א:
+**צד** 
+ על טבילת היולדת ואם צריך לפרוש ליל מ"א ופ"א:
 
 
 ###### Responsa of Rema, Index 95
@@ -859,7 +953,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/95](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/95)
 
 
-**צה** עשר תשובות לעשר שאלות שנדפסו לקמן בסימן קי"ג:
+**צה** 
+ עשר תשובות לעשר שאלות שנדפסו לקמן בסימן קי"ג:
 
 
 ###### Responsa of Rema, Index 96
@@ -867,7 +962,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/96](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/96)
 
 
-**צו** הטוענת מאיס עלי מחמת רוע מעשים. תשובה ממהר"א אשכנזי. וע"ל בסי' ל"ו:
+**צו** 
+ הטוענת מאיס עלי מחמת רוע מעשים. תשובה ממהר"א אשכנזי. וע"ל בסי' ל"ו:
 
 
 ###### Responsa of Rema, Index 97
@@ -875,7 +971,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/97](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/97)
 
 
-**צז** כתם יותר מכגריס ועוד, שיש במה לתלות ונמצא במקום כתמי מראות הכשרים:
+**צז** 
+ כתם יותר מכגריס ועוד, שיש במה לתלות ונמצא במקום כתמי מראות הכשרים:
 
 
 ###### Responsa of Rema, Index 98
@@ -883,7 +980,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/98](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/98)
 
 
-**צח** איש שיש לו חולי האבן ב"מ ועי"כ לא יוכל לעצור עצמו ומטפטף תמיד איך יעשה לק"ש ולתפלה וליכנס לבהכ"נ:
+**צח** 
+ איש שיש לו חולי האבן ב"מ ועי"כ לא יוכל לעצור עצמו ומטפטף תמיד איך יעשה לק"ש ולתפלה וליכנס לבהכ"נ:
 
 
 ###### Responsa of Rema, Index 99
@@ -891,7 +989,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/99](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/99)
 
 
-**צט** אדם שמדליקים עליו בביתו אם חייב לראות נרות חנוכה אף שאינו מברך עליהם:
+**צט** 
+ אדם שמדליקים עליו בביתו אם חייב לראות נרות חנוכה אף שאינו מברך עליהם:
 
 
 ###### Responsa of Rema, Index 100
@@ -899,7 +998,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/100](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/100)
 
 
-**ק** ששה עשר שאלות מפוזרות הנה והנה במרדכי:
+**ק** 
+ ששה עשר שאלות מפוזרות הנה והנה במרדכי:
 
 
 ###### Responsa of Rema, Index 101
@@ -907,7 +1007,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/101](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/101)
 
 
-**קא** כותי מסל"ת על יהודי שהלך עמהם למלחמה ונהרג שם:
+**קא** 
+ כותי מסל"ת על יהודי שהלך עמהם למלחמה ונהרג שם:
 
 
 ###### Responsa of Rema, Index 102
@@ -915,7 +1016,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/102](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/102)
 
 
-**קב** ע"ד הטמנת חמין שמוציאין הקדרות בערב ואח"כ חוזרין וסותמים הדלת, ובקצת המקומות מקילין יותר שהשפחה כותית טחה את פי התנור בטיט:
+**קב** 
+ ע"ד הטמנת חמין שמוציאין הקדרות בערב ואח"כ חוזרין וסותמים הדלת, ובקצת המקומות מקילין יותר שהשפחה כותית טחה את פי התנור בטיט:
 
 
 ###### Responsa of Rema, Index 103
@@ -923,7 +1025,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/103](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/103)
 
 
-**קג** מי שנדר על בנו בעת צרה עד י"ג שנה וירא שיבא לידי מכשול אי יכול להתירו:
+**קג** 
+ מי שנדר על בנו בעת צרה עד י"ג שנה וירא שיבא לידי מכשול אי יכול להתירו:
 
 
 ###### Responsa of Rema, Index 104
@@ -931,7 +1034,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/104](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/104)
 
 
-**קד** שנים שביררו להם בוררים ולשניהם מורשים ואח"כ נמצא בורר של התובע פסול למורשה של הנתבע ותובע אומר שיקח לו מורשה אחר:
+**קד** 
+ שנים שביררו להם בוררים ולשניהם מורשים ואח"כ נמצא בורר של התובע פסול למורשה של הנתבע ותובע אומר שיקח לו מורשה אחר:
 
 
 ###### Responsa of Rema, Index 105
@@ -939,7 +1043,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/105](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/105)
 
 
-**קה** ענין מסירת מודעא בגט:
+**קה** 
+ ענין מסירת מודעא בגט:
 
 
 ###### Responsa of Rema, Index 106
@@ -947,7 +1052,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/106](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/106)
 
 
-**קו** שומר שכר שהניח הפקדון עם שלו ונשרף בתיבה עם שלו והציל דברים אחרים שבחדר זה ואותה תיבה לא הציל אם חייב לשלם:
+**קו** 
+ שומר שכר שהניח הפקדון עם שלו ונשרף בתיבה עם שלו והציל דברים אחרים שבחדר זה ואותה תיבה לא הציל אם חייב לשלם:
 
 
 ###### Responsa of Rema, Index 107
@@ -955,7 +1061,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/107](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/107)
 
 
-**קז** שאלה בדיבור תוס' פ' הזרוע והלחיים. עוד שאלה פירוש סוגיא נראה מבחוץ ושוה מבפנים פ"ק דעירובין והלכה דים של שלמה:
+**קז** 
+ שאלה בדיבור תוס' פ' הזרוע והלחיים. עוד שאלה פירוש סוגיא נראה מבחוץ ושוה מבפנים פ"ק דעירובין והלכה דים של שלמה:
 
 
 ###### Responsa of Rema, Index 108
@@ -963,7 +1070,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/108](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/108)
 
 
-**קח** מי שנשתעבד בכתובה בח"ח ובשד"א ורשות ללכת בעש"כ אי שרי ללכת בעש"כ:
+**קח** 
+ מי שנשתעבד בכתובה בח"ח ובשד"א ורשות ללכת בעש"כ אי שרי ללכת בעש"כ:
 
 
 ###### Responsa of Rema, Index 109
@@ -971,7 +1079,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/109](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/109)
 
 
-**קט** בני ראובן טוענים טענות רבות על בית אביהן וחזקה. ואמם טוענת לנגדם שלא נעשה כחוק וכמשפט רק בפני עש"כ וטענות הרבה:
+**קט** 
+ בני ראובן טוענים טענות רבות על בית אביהן וחזקה. ואמם טוענת לנגדם שלא נעשה כחוק וכמשפט רק בפני עש"כ וטענות הרבה:
 
 
 ###### Responsa of Rema, Index 110
@@ -979,7 +1088,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/110](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/110)
 
 
-**קי** א' שיש בידו שובר על מקצת כתובת אשת אביו ורוצה לקיימו ע"פ עד אחד מן העדים שלא בפני האשה:
+**קי** 
+ א' שיש בידו שובר על מקצת כתובת אשת אביו ורוצה לקיימו ע"פ עד אחד מן העדים שלא בפני האשה:
 
 
 ###### Responsa of Rema, Index 111
@@ -987,7 +1097,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/111](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/111)
 
 
-**קיא** חתיכת עור אווזא שנמלח עם שאר בשר ונמצא אח"כ אותה אווזא טריפה:
+**קיא** 
+ חתיכת עור אווזא שנמלח עם שאר בשר ונמצא אח"כ אותה אווזא טריפה:
 
 
 ###### Responsa of Rema, Index 112
@@ -995,7 +1106,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/112](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/112)
 
 
-**קיב** מי שהיה בדעתו לגרש אשתו ומתה בתוך הזמן אי יורשה:
+**קיב** 
+ מי שהיה בדעתו לגרש אשתו ומתה בתוך הזמן אי יורשה:
 
 
 ###### Responsa of Rema, Index 113
@@ -1003,7 +1115,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/113](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/113)
 
 
-**קיג** י"ב שאלות מפוזרות הנה והנה בפוסקים ותשובות עליהן, מהן נדפס לעיל סי' צ', והובאו לקמן סי' קכ"א:
+**קיג** 
+ י"ב שאלות מפוזרות הנה והנה בפוסקים ותשובות עליהן, מהן נדפס לעיל סי' צ', והובאו לקמן סי' קכ"א:
 
 
 ###### Responsa of Rema, Index 114
@@ -1011,7 +1124,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/114](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/114)
 
 
-**קיד** שאלה מק"ק בודון בדבור תוס' פ' כ"ה חידוש הוא:
+**קיד** 
+ שאלה מק"ק בודון בדבור תוס' פ' כ"ה חידוש הוא:
 
 
 ###### Responsa of Rema, Index 115
@@ -1019,7 +1133,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/115](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/115)
 
 
-**קטו** תשובה על דיבור תוס' ופשט ההלכה שלא כאשר הבינו הלומדים הספרדים בספר בן לב:
+**קטו** 
+ תשובה על דיבור תוס' ופשט ההלכה שלא כאשר הבינו הלומדים הספרדים בספר בן לב:
 
 
 ###### Responsa of Rema, Index 116
@@ -1027,7 +1142,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/116](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/116)
 
 
-**קטז** אשה שירשה סך גדול מאביה ובעלה הפסידו אם יכולה להחזיק במה שתחת ידה קודם גביית הכתובה:
+**קטז** 
+ אשה שירשה סך גדול מאביה ובעלה הפסידו אם יכולה להחזיק במה שתחת ידה קודם גביית הכתובה:
 
 
 ###### Responsa of Rema, Index 117
@@ -1035,7 +1151,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/117](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/117)
 
 
-**קיז** הפרש בין אתרוג מורכב דפסול והדס מצראה דכשר:
+**קיז** 
+ הפרש בין אתרוג מורכב דפסול והדס מצראה דכשר:
 
 
 ###### Responsa of Rema, Index 118
@@ -1043,7 +1160,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/118](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/118)
 
 
-**קיח** אם בן הבן יאמר קדיש על זקנו במקום אבלים על אב ואם:
+**קיח** 
+ אם בן הבן יאמר קדיש על זקנו במקום אבלים על אב ואם:
 
 
 ###### Responsa of Rema, Index 119
@@ -1051,7 +1169,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/119](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/119)
 
 
-**קיט** אם מותר לפתוח ולסגור בשבת ספר שכתוב שמו על דפיו מבחוץ:
+**קיט** 
+ אם מותר לפתוח ולסגור בשבת ספר שכתוב שמו על דפיו מבחוץ:
 
 
 ###### Responsa of Rema, Index 120
@@ -1059,7 +1178,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/120](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/120)
 
 
-**קכ** אם מותר לטלטל בעיר לובלין בהתאסף שם היהודים:
+**קכ** 
+ אם מותר לטלטל בעיר לובלין בהתאסף שם היהודים:
 
 
 ###### Responsa of Rema, Index 121
@@ -1067,7 +1187,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/121](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/121)
 
 
-**קכא** תשובות לב' שאלות שבסי' קי"ג לעיל:
+**קכא** 
+ תשובות לב' שאלות שבסי' קי"ג לעיל:
 
 
 ###### Responsa of Rema, Index 122
@@ -1075,7 +1196,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/122](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/122)
 
 
-**קכב** מי שאין לו יד שמאל אם חייב להניח תפילין בימינו, שאלה זו שאל אותו בנו מהר"ר ליב ז"ל כשהיה בחור:
+**קכב** 
+ מי שאין לו יד שמאל אם חייב להניח תפילין בימינו, שאלה זו שאל אותו בנו מהר"ר ליב ז"ל כשהיה בחור:
 
 
 ###### Responsa of Rema, Index 123
@@ -1083,7 +1205,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/123](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/123)
 
 
-**קכג** רב שהועמד מהשררה אי אמרינן בו דינא דמלכותא דינא:
+**קכג** 
+ רב שהועמד מהשררה אי אמרינן בו דינא דמלכותא דינא:
 
 
 ###### Responsa of Rema, Index 124
@@ -1091,7 +1214,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/124](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/124)
 
 
-**קכד** אותן שנוהגין באיזה מדינות היתר בסתם יינם, אם נאמנים לאחרים:
+**קכד** 
+ אותן שנוהגין באיזה מדינות היתר בסתם יינם, אם נאמנים לאחרים:
 
 
 ###### Responsa of Rema, Index 125
@@ -1099,7 +1223,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/125](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/125)
 
 
-**קכה** היתר לעשות חופה לפעמים בשבת בלילה ודאית כמו שעה ושתים בלילה:
+**קכה** 
+ היתר לעשות חופה לפעמים בשבת בלילה ודאית כמו שעה ושתים בלילה:
 
 
 ###### Responsa of Rema, Index 126
@@ -1107,7 +1232,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/126](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/126)
 
 
-**קכו** טעם ללשון הגט שבא מעורב ארמית ולה"ק, ממהר"ר יהודה מפדווא"ה:
+**קכו** 
+ טעם ללשון הגט שבא מעורב ארמית ולה"ק, ממהר"ר יהודה מפדווא"ה:
 
 
 ###### Responsa of Rema, Index 127
@@ -1115,7 +1241,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/127](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/127)
 
 
-**קכז** עוד אחרת מהגאון מהר"ר יהודה:
+**קכז** 
+ עוד אחרת מהגאון מהר"ר יהודה:
 
 
 ###### Responsa of Rema, Index 128
@@ -1123,7 +1250,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/128](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/128)
 
 
-**קכח** על ענין זה מהגאון המחבר להגאון מהר"ר יהודה:
+**קכח** 
+ על ענין זה מהגאון המחבר להגאון מהר"ר יהודה:
 
 
 ###### Responsa of Rema, Index 129
@@ -1131,7 +1259,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/129](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/129)
 
 
-**קכט** עוד להגאון מוהר"ר יהודה מפדווא"ה:
+**קכט** 
+ עוד להגאון מוהר"ר יהודה מפדווא"ה:
 
 
 ###### Responsa of Rema, Index 130
@@ -1139,7 +1268,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/130](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/130)
 
 
-**קל** עוד מהגאון המחבר בענין זה להגאון מהר"ר יהודה:
+**קל** 
+ עוד מהגאון המחבר בענין זה להגאון מהר"ר יהודה:
 
 
 ###### Responsa of Rema, Index 131
@@ -1147,7 +1277,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/131](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/131)
 
 
-**קלא** ה' שאלות ובתוכו ענין מי שמבשל במוצאי שבת אחר שהבדיל לאכול אותן שעדיין לא הבדילו:
+**קלא** 
+ ה' שאלות ובתוכו ענין מי שמבשל במוצאי שבת אחר שהבדיל לאכול אותן שעדיין לא הבדילו:
 
 
 ###### Responsa of Rema, Index 132
@@ -1155,7 +1286,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/132](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/132)
 
 
-**קלב** ששה שאלות מפוזרות:
+**קלב** 
+ ששה שאלות מפוזרות:
 
 
 ###### Responsa of Rema, Index 133
@@ -1163,7 +1295,8 @@ Version (He): Sheelot uTeshuvut Remah, Warsaw, 1883 (Segments: 696, License: Pub
 [https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/133](https://torahapp.org/share/book/Responsa%20of%20Rema/s/Index/r/133)
 
 
-**קלג** שאלה בעיר אחת עשו תקנה שלא לקבל רב מחוץ לעירו שיש לו צד קורבה בעיר וכהיום רוצים לקבל אחד שהיה שה בעיר והוא חתן הרב שמת ויש לו קורבה מצד אשתו בעיר. איך דינו:
+**קלג** 
+ שאלה בעיר אחת עשו תקנה שלא לקבל רב מחוץ לעירו שיש לו צד קורבה בעיר וכהיום רוצים לקבל אחד שהיה שה בעיר והוא חתן הרב שמת ויש לו קורבה מצד אשתו בעיר. איך דינו:
 
 
 

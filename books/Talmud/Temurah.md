@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English (Segments: 1143)
 מַתְנִי׳ **הַכֹּל מְמִירִין**, אֶחָד אֲנָשִׁים וְאֶחָד נָשִׁים. לֹא שֶׁאָדָם רַשַּׁאי לְהָמִיר, אֶלָּא שֶׁאִם הֵמִיר — מוּמָר, וְסוֹפֵג אֶת הָאַרְבָּעִים.
 
 
-**MISHNA:** **Everyone substitutes** a non-sacred animal for a consecrated animal, **both men and women.** That is **not** to say **that it is permitted for a person to effect substitution; rather,** it means **that if one substituted** a non-sacred animal for a consecrated animal, **the substitution takes effect,** and the non-sacred animal becomes consecrated, and the consecrated animal remains sacred. **And** the one who substituted the non-sacred animal **incurs the forty [*sofeg et ha’arba’im*]** lashes.
+**MISHNA: Everyone substitutes** a non-sacred animal for a consecrated animal, **both men and women.** That is **not** to say **that it is permitted for a person to effect substitution; rather,** it means **that if one substituted** a non-sacred animal for a consecrated animal, **the substitution takes effect,** and the non-sacred animal becomes consecrated, and the consecrated animal remains sacred. **And** the one who substituted the non-sacred animal **incurs the forty [*sofeg et ha’arba’im*]** lashes.
 
 
 ###### Temurah 2a:2
@@ -2185,7 +2185,7 @@ The Gemara presents **an alternative version** of the previous point: **But** fr
 **מַתְנִי׳** הַכֹּהֲנִים מְמִירִין בְּשֶׁלָּהֶן, וְיִשְׂרָאֵל מְמִירִין בְּשֶׁלָּהֶן. אֵין הַכֹּהֲנִים מְמִירִין לֹא בְּחַטָּאת וְלֹא בְּאָשָׁם וְלֹא בִּבְכוֹר. אָמַר רַבִּי יוֹחָנָן בֶּן נוּרִי: מִפְּנֵי מָה אֵין מְמִירִין בִּבְכוֹר? אָמַר לוֹ רַבִּי עֲקִיבָא: חַטָּאת וְאָשָׁם מַתָּנָה לַכֹּהֵן, וּבְכוֹר מַתָּנָה לַכֹּהֵן. מָה חַטָּאת וְאָשָׁם אֵין מְמִירִין בּוֹ, אַף בְּכוֹר אֵין מְמִירִין בּוֹ.
 
 
-**MISHNA:** **The priests substitute for their** own offerings **and Israelites substitute for their** own offerings. **The priests substitute neither for a sin offering, nor for a guilt offering, nor for a firstborn** offering that they received from an Israelite, as those animals are not their property, and one does not substitute an animal that is not his. **Rabbi Yoḥanan ben Nuri said: For what** reason can priests **not substitute for a firstborn** offering that they received from an Israelite? Does it not belong to them? **Rabbi Akiva said to him: A sin offering and a guilt offering** are **a gift to the priest, and the firstborn** offering is likewise **a gift to the priest. Just as** in the cases of **a sin offering and a guilt offering,** priests that receive one of them from an Israelite **cannot substitute for it, so too** with regard to **a firstborn** offering, priests that receive it from an Israelite **cannot substitute for it.**
+**MISHNA: The priests substitute for their** own offerings **and Israelites substitute for their** own offerings. **The priests substitute neither for a sin offering, nor for a guilt offering, nor for a firstborn** offering that they received from an Israelite, as those animals are not their property, and one does not substitute an animal that is not his. **Rabbi Yoḥanan ben Nuri said: For what** reason can priests **not substitute for a firstborn** offering that they received from an Israelite? Does it not belong to them? **Rabbi Akiva said to him: A sin offering and a guilt offering** are **a gift to the priest, and the firstborn** offering is likewise **a gift to the priest. Just as** in the cases of **a sin offering and a guilt offering,** priests that receive one of them from an Israelite **cannot substitute for it, so too** with regard to **a firstborn** offering, priests that receive it from an Israelite **cannot substitute for it.**
 
 
 ###### Temurah 7b:13
@@ -2207,7 +2207,7 @@ The Gemara presents **an alternative version** of the previous point: **But** fr
 **גְּמָ׳** תְּנַן הָתָם: בְּכוֹר מוֹכְרִין אוֹתוֹ תָּם חַי, וּבַעַל מוּם חַי וְשָׁחוּט, וּמְקַדְּשִׁין בּוֹ הָאִשָּׁה. אָמַר רַב נַחְמָן אָמַר רַבָּה בַּר אֲבוּהּ: לֹא שָׁנוּ אֶלָּא בִּזְמַן הַזֶּה, הוֹאִיל וְאִית לֵיהּ לְכֹהֵן זְכִיָּיה בְּגַוֵּויהּ (הוֹאִיל וְיֵשׁ לַכֹּהֵן שׁוּתָּפוּת בּוֹ), אֲבָל בִּזְמַן שֶׁבֵּית הַמִּקְדָּשׁ קַיָּים, כֵּיוָן דְּתָם לְהַקְרָבָה הוּא דְּקָאֵי — אֵין מוֹכְרִין אוֹתוֹ תָּמִים חַי.
 
 
-**GEMARA:** **We learned** in a mishna **elsewhere** (*Ma’aser Sheni* 1:2): With regard to **a firstborn** offering, **one may sell it** if it is **unblemished** only while it is still **alive,** as after it is slaughtered outside the Temple one may not derive benefit from it, and if it was offered in the Temple, one may not sell sacrificial meat. **And** if it is **blemished,** one may sell it while it is **alive or** after it has been **slaughtered. And** a priest **can betroth a woman with it,** as it is his property. **Rav Naḥman says** that **Rabba bar Avuh says: They taught** this *halakha* **only with regard to the present,** when there is no Temple, **since the priest has** the ability to **acquire** the firstborn offering. **But when the Temple is standing, since** the **unblemished** firstborn animal **stands for sacrifice,** one may **not sell it unblemished** while it is **alive.**
+**GEMARA: We learned** in a mishna **elsewhere** (*Ma’aser Sheni* 1:2): With regard to **a firstborn** offering, **one may sell it** if it is **unblemished** only while it is still **alive,** as after it is slaughtered outside the Temple one may not derive benefit from it, and if it was offered in the Temple, one may not sell sacrificial meat. **And** if it is **blemished,** one may sell it while it is **alive or** after it has been **slaughtered. And** a priest **can betroth a woman with it,** as it is his property. **Rav Naḥman says** that **Rabba bar Avuh says: They taught** this *halakha* **only with regard to the present,** when there is no Temple, **since the priest has** the ability to **acquire** the firstborn offering. **But when the Temple is standing, since** the **unblemished** firstborn animal **stands for sacrifice,** one may **not sell it unblemished** while it is **alive.**
 
 
 ###### Temurah 7b:15
@@ -2623,7 +2623,7 @@ The source for this is **as it is stated: “He shall neither exchange it, nor s
 **גְּמָ׳** מְנָא הָנֵי מִילֵּי? דְּתָנוּ רַבָּנַן: ״בְּהֵמָה בִּבְהֵמָה״ — מִכָּאן שֶׁמְּמִירִין מִן הַצֹּאן עַל הַבָּקָר, וּמִן הַבָּקָר עַל הַצֹּאן, מִן הַכְּבָשִׂים עַל הָעִזִּים, וּמִן הָעִזִּים עַל הַכְּבָשִׂים, וּמִן הַזְּכָרִים עַל הַנְּקֵבוֹת, וּמִן הַנְּקֵבוֹת עַל הַזְּכָרִים, וּמִן בַּעֲלֵי מוּמִין עַל הַתְּמִימִים, וּמִן הַתְּמִימִים עַל בַּעֲלֵי מוּמִין.
 
 
-**GEMARA:** **From where are these matters** derived? They are derived from a verse, **as the Sages taught** in a *baraita*: The verse states: “And if he substitutes an animal for an animal, then both it and its substitute shall be sacred” (Leviticus 27:10). When the verse states: **“An animal for an animal,” from here** it is derived **that one substitutes** for consecrated animals **from the flock** and the sanctity takes effect **upon** animals from **the herd, and** one likewise substitutes **from the herd upon** animals from **the flock;** and one substitutes **from the sheep** and the sanctity takes effect **upon the goats, and from the goats upon the sheep; and from the males upon the females and from the females upon the males; and from the blemished** animals **upon the unblemished** animals **and from the unblemished** animals **upon the blemished** animals.
+**GEMARA: From where are these matters** derived? They are derived from a verse, **as the Sages taught** in a *baraita*: The verse states: “And if he substitutes an animal for an animal, then both it and its substitute shall be sacred” (Leviticus 27:10). When the verse states: **“An animal for an animal,” from here** it is derived **that one substitutes** for consecrated animals **from the flock** and the sanctity takes effect **upon** animals from **the herd, and** one likewise substitutes **from the herd upon** animals from **the flock;** and one substitutes **from the sheep** and the sanctity takes effect **upon the goats, and from the goats upon the sheep; and from the males upon the females and from the females upon the males; and from the blemished** animals **upon the unblemished** animals **and from the unblemished** animals **upon the blemished** animals.
 
 
 ###### Temurah 9a:5
@@ -2733,7 +2733,7 @@ The Gemara explains: **Actually,** the *baraita* is referring **to a consecrated
 **מַתְנִי׳** מְמִירִין אֶחָד בִּשְׁנַיִם, וּשְׁנַיִם בְּאֶחָד, אֶחָד בְּמֵאָה, וּמֵאָה בְּאֶחָד. רַבִּי שִׁמְעוֹן אוֹמֵר: אֵין מְמִירִין אֶלָּא אֶחָד בְּאֶחָד, שֶׁנֶּאֱמַר: ״וְהָיָה הוּא וּתְמוּרָתוֹ יִהְיֶה קֹּדֶשׁ״, מָה ״הוּא״ מְיוּחָד, אַף הִיא מְיוּחֶדֶת.
 
 
-**MISHNA:** **One substitutes one** non-sacred animal **for two** consecrated animals **and two** non-sacred animals **for one** consecrated animal, and one substitutes **one** non-sacred animal **for one hundred** consecrated animals **and one hundred** non-sacred animals **for one** consecrated animal. **Rabbi Shimon says: One substitutes only one** non-sacred animal **for one** consecrated animal, **as it is stated: “Then both it and its substitute shall be sacred”** (Leviticus 27:10). **Just as “it”** indicates one **specific** animal, **so too,** its substitute can be only one **specific** animal.
+**MISHNA: One substitutes one** non-sacred animal **for two** consecrated animals **and two** non-sacred animals **for one** consecrated animal, and one substitutes **one** non-sacred animal **for one hundred** consecrated animals **and one hundred** non-sacred animals **for one** consecrated animal. **Rabbi Shimon says: One substitutes only one** non-sacred animal **for one** consecrated animal, **as it is stated: “Then both it and its substitute shall be sacred”** (Leviticus 27:10). **Just as “it”** indicates one **specific** animal, **so too,** its substitute can be only one **specific** animal.
 
 
 ###### Temurah 9a:15
@@ -3135,7 +3135,7 @@ Rabbi Yoḥanan’s statement continues: And if one **separates *teruma* from hi
 **מַתְנִי׳** אֵין מְמִירִין, לֹא אֵבָרִין בְּעוּבָּרִין, וְלֹא עוּבָּרִין בְּאֵבָרִים, וְלֹא עוּבָּרִין וְאֵבָרִים בִּשְׁלֵימִים, וְלֹא שְׁלֵימִים בָּהֶן.
 
 
-**MISHNA:** **One does not substitute** non-sacred **limbs for** consecrated **fetuses,** i.e., if one says that a certain limb of a non-sacred animal is substituted for a fetus in the womb of a consecrated animal, it is not consecrated. **And** likewise, one does **not** substitute non-sacred **fetuses for** consecrated **limbs. And** one substitutes **neither** non-sacred **limbs nor fetuses for whole** consecrated animals **nor** non-sacred **whole** animals **for** consecrated limbs or fetuses.
+**MISHNA: One does not substitute** non-sacred **limbs for** consecrated **fetuses,** i.e., if one says that a certain limb of a non-sacred animal is substituted for a fetus in the womb of a consecrated animal, it is not consecrated. **And** likewise, one does **not** substitute non-sacred **fetuses for** consecrated **limbs. And** one substitutes **neither** non-sacred **limbs nor fetuses for whole** consecrated animals **nor** non-sacred **whole** animals **for** consecrated limbs or fetuses.
 
 
 ###### Temurah 10a:11
@@ -3157,7 +3157,7 @@ Rabbi Yoḥanan’s statement continues: And if one **separates *teruma* from hi
 **גְּמָ׳** אִתְּמַר, בַּר פְּדָא אָמַר: אֵין קְדוּשָּׁה חָלָה עַל עוּבָּרִין, רַבִּי יוֹחָנָן אָמַר: קְדוּשָּׁה חָלָה עַל עוּבָּרִין. וְאַזְדָּא רַבִּי יוֹחָנָן לְטַעְמֵיהּ, דְּאָמַר רַבִּי יוֹחָנָן: הִקְדִּישׁ חַטָּאת מְעוּבֶּרֶת וְיָלְדָה — רָצָה בָּהּ מִתְכַּפֵּר, רָצָה בִּוְולָדָהּ מִתְכַּפֵּר.
 
 
-**GEMARA:** **It was stated** that **Bar Padda says: Fetuses are not imbued with sanctity** if one attempts to consecrate them for sacrifice, and **Rabbi Yoḥanan said: Fetuses are imbued with sanctity.** The Gemara notes: **And Rabbi Yoḥanan follows his** line of **reasoning** in this regard, **as Rabbi Yoḥanan said:** In the case of **one who consecrated a pregnant animal** as **a sin offering, and it** later **gave birth,** if **he wishes he may achieve atonement by** sacrificing the mother, and the offspring will be left to graze until it develops a blemish that renders it unfit, whereupon it will be sold and the money is used to purchase a gift burnt offering; and if **he wishes he may achieve atonement through** the animal’s **offspring,** and the mother will be left to graze until it develops a blemish.
+**GEMARA: It was stated** that **Bar Padda says: Fetuses are not imbued with sanctity** if one attempts to consecrate them for sacrifice, and **Rabbi Yoḥanan said: Fetuses are imbued with sanctity.** The Gemara notes: **And Rabbi Yoḥanan follows his** line of **reasoning** in this regard, **as Rabbi Yoḥanan said:** In the case of **one who consecrated a pregnant animal** as **a sin offering, and it** later **gave birth,** if **he wishes he may achieve atonement by** sacrificing the mother, and the offspring will be left to graze until it develops a blemish that renders it unfit, whereupon it will be sold and the money is used to purchase a gift burnt offering; and if **he wishes he may achieve atonement through** the animal’s **offspring,** and the mother will be left to graze until it develops a blemish.
 
 
 ###### Temurah 10a:13
@@ -4121,7 +4121,7 @@ A *beit haperas* extends over **three fields,** the field that was plowed and th
 **מַתְנִי׳** הָעוֹפוֹת וְהַמְּנָחוֹת אֵין עוֹשִׂין תְּמוּרָה, שֶׁלֹּא נֶאֱמַר אֶלָּא בְּהֵמָה. הַצִּיבּוּר וְהַשּׁוּתָּפִין אֵין עוֹשִׂין תְּמוּרָה, שֶׁנֶּאֱמַר ״לֹא יַחֲלִיפֶנּוּ וְלֹא יָמִיר״. יָחִיד עוֹשֶׂה תְּמוּרָה, וְאֵין הַצִּבּוּר וְהַשּׁוּתָּפִין עוֹשִׂין תְּמוּרָה. קׇדְשֵׁי בֶּדֶק הַבַּיִת אֵין עוֹשִׂין תְּמוּרָה.
 
 
-**MISHNA:** **The birds** sacrificed as offerings, i.e., doves and pigeons, **and the meal offerings do not render** non-sacred items exchanged for them **substitutes, as only** the term **“an animal” is stated** with regard to substitution, in the verse: “And if he substitutes an animal for an animal” (Leviticus 27:10). A consecrated animal belonging to **the community or** to **partners does not render** a non-sacred animal exchanged for it **a substitute, as it is stated** in the same verse: **“He shall neither exchange it nor substitute** it.” One derives from the singular pronoun in the verse that **an individual renders** a non-sacred animal **a substitute, but the community and partners do not render** a non-sacred animal **a substitute.** Items **consecrated for Temple maintenance do not render** non-sacred items exchanged for them **substitutes.**
+**MISHNA: The birds** sacrificed as offerings, i.e., doves and pigeons, **and the meal offerings do not render** non-sacred items exchanged for them **substitutes, as only** the term **“an animal” is stated** with regard to substitution, in the verse: “And if he substitutes an animal for an animal” (Leviticus 27:10). A consecrated animal belonging to **the community or** to **partners does not render** a non-sacred animal exchanged for it **a substitute, as it is stated** in the same verse: **“He shall neither exchange it nor substitute** it.” One derives from the singular pronoun in the verse that **an individual renders** a non-sacred animal **a substitute, but the community and partners do not render** a non-sacred animal **a substitute.** Items **consecrated for Temple maintenance do not render** non-sacred items exchanged for them **substitutes.**
 
 
 ###### Temurah 13a:8
@@ -4432,7 +4432,7 @@ As explained earlier (9b), Rabbi Avin’s dilemma was first posed **with regard 
 מַתְנִי׳ **יֵשׁ בְּקׇרְבְּנוֹת** יָחִיד שֶׁאֵין בְּקׇרְבְּנוֹת הַצִּיבּוּר, וְיֵשׁ בְּקׇרְבְּנוֹת הַצִּיבּוּר שֶׁאֵין בְּקׇרְבְּנוֹת הַיָּחִיד, שֶׁקׇּרְבְּנוֹת הַיָּחִיד עוֹשִׂין תְּמוּרָה, וְאֵין קׇרְבְּנוֹת הַצִּיבּוּר עוֹשִׂין תְּמוּרָה.
 
 
-**MISHNA:** **There are** *halakhot* in effect **with regard to offerings of an individual that are not** in effect **with regard to communal offerings; and there are** *halakhot* in effect **with regard to communal offerings that are not** in effect **with regard to offerings of an individual.** The mishna elaborates: There are *halakhot* in effect with regard to offerings of an individual that are not in effect with regard to communal offerings, **as offerings of an individual render** a non-sacred animal exchanged for the offering **a substitute, and communal offerings do not render** a non-sacred animal exchanged for the offering **a substitute.**
+**MISHNA: There are** *halakhot* in effect **with regard to offerings of an individual that are not** in effect **with regard to communal offerings; and there are** *halakhot* in effect **with regard to communal offerings that are not** in effect **with regard to offerings of an individual.** The mishna elaborates: There are *halakhot* in effect with regard to offerings of an individual that are not in effect with regard to communal offerings, **as offerings of an individual render** a non-sacred animal exchanged for the offering **a substitute, and communal offerings do not render** a non-sacred animal exchanged for the offering **a substitute.**
 
 
 ###### Temurah 14a:2
@@ -4977,7 +4977,7 @@ There were **ten years** during which **Samuel reigned alone,** from the death o
 **גְּמָ׳** תָּנוּ רַבָּנַן: מַהוּ אוֹמֵר חַטָּאת ״יָבִיא״? מִנַּיִן לְמַקְדִּישׁ חַטָּאתוֹ וְאָבְדָה, וְהִפְרִישׁ אַחֶרֶת תַּחְתֶּיהָ, וְנִמְצֵאת הָרִאשׁוֹנָה קַיֶּימֶת, וַהֲרֵי שְׁתֵּיהֶן עוֹמְדוֹת — מִנַּיִן שֶׁאֵיזוֹ מֵהֶן שֶׁיִּרְצֶה יָבִיא? תַּלְמוּד לוֹמַר ״חַטָּאת״. יָכוֹל יָבִיא שְׁתֵּיהֶן? תַּלְמוּד לוֹמַר ״יְבִיאֶנָּה״ — אַחַת וְלֹא שְׁתַּיִם.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **What is** the verse teaching when it **says:** “And if **he bring** a lamb as his offering for **a sin offering,** he shall bring it a female without blemish” (Leviticus 4:32)? **From where** is it derived with regard **to one who separated his sin offering and it was lost, and he separated another in its place and the first one was found alive, and they both stand** fit to be sacrificed, **from where** is it derived **that he may bring whichever of them he wishes? The verse states: “A sin offering.”** One **might** have thought that **he** must **bring both of them.** Therefore, the continuation of **the verse states: “He shall bring it.”** This teaches that he must bring **one** of the animals **but not two** of them.
+**GEMARA: The Sages taught** in a *baraita*: **What is** the verse teaching when it **says:** “And if **he bring** a lamb as his offering for **a sin offering,** he shall bring it a female without blemish” (Leviticus 4:32)? **From where** is it derived with regard **to one who separated his sin offering and it was lost, and he separated another in its place and the first one was found alive, and they both stand** fit to be sacrificed, **from where** is it derived **that he may bring whichever of them he wishes? The verse states: “A sin offering.”** One **might** have thought that **he** must **bring both of them.** Therefore, the continuation of **the verse states: “He shall bring it.”** This teaches that he must bring **one** of the animals **but not two** of them.
 
 
 ###### Temurah 15a:5
@@ -5891,7 +5891,7 @@ The Gemara explains that **Shmuel** could have **said to you: Perhaps this** *ta
 מַתְנִי׳ **אֵלּוּ קָדָשִׁים** שֶׁוַּולְדוֹתֵיהֶן וּתְמוּרוֹתֵיהֶן כַּיּוֹצֵא בָּהֶן, וְלַד שְׁלָמִים וּתְמוּרָתָן, וְלָדָן וּוְלַד וְלָדָן עַד סוֹף כׇּל הָעוֹלָם — הֲרֵי הֵן שְׁלָמִים, וּטְעוּנִין סְמִיכָה וּנְסָכִים וּתְנוּפַת חָזֶה וָשׁוֹק.
 
 
-**MISHNA:** **These are the sacrificial** animals for which the halakhic status of **their offspring and substitutes** is **like their own** halakhic status: **The offspring of peace offerings, and their substitute** animals, and even **the offspring** of their offspring or their substitute animals, **and** even **the offspring of their offspring, until the end of all time [*ad sof kol ha’olam*]. They are** all endowed with the sanctity and halakhic status of **peace offerings, and** therefore **they require placing hands** on the head of the animal, **and libations, and the waving of the breast and the thigh** in order to give them to the priest.
+**MISHNA: These are the sacrificial** animals for which the halakhic status of **their offspring and substitutes** is **like their own** halakhic status: **The offspring of peace offerings, and their substitute** animals, and even **the offspring** of their offspring or their substitute animals, **and** even **the offspring of their offspring, until the end of all time [*ad sof kol ha’olam*]. They are** all endowed with the sanctity and halakhic status of **peace offerings, and** therefore **they require placing hands** on the head of the animal, **and libations, and the waving of the breast and the thigh** in order to give them to the priest.
 
 
 ###### Temurah 17b:4
@@ -6235,7 +6235,7 @@ The Gemara asks: **And according to this *tanna*** of the first *baraita*, **who
 **גְּמָ׳** אָמַר רַבִּי אַמֵּי אָמַר רַבִּי יוֹחָנָן: מַאי טַעְמָא דְּרַבִּי אֱלִיעֶזֶר? אֲמַר קְרָא ״וְאִם זֶבַח שְׁלָמִים קׇרְבָּנוֹ לַה׳״, וְאֵם — וְלֹא וָלָד.
 
 
-**GEMARA:** **Rabbi Ami said** that **Rabbi Yoḥanan said: What is the reason of Rabbi Eliezer,** that the offspring of a peace offering does not have the status of a peace offering? It is that **the verse states** with regard to a peace offering: **“And if his offering be a sacrifice of peace offerings for the Lord”** (Leviticus 3:1). The term **“and if [*ve’im*],”** can be read as: And a mother [*ve’em*], which teaches that the mother may be offered as a peace offering, **but not the offspring.**
+**GEMARA: Rabbi Ami said** that **Rabbi Yoḥanan said: What is the reason of Rabbi Eliezer,** that the offspring of a peace offering does not have the status of a peace offering? It is that **the verse states** with regard to a peace offering: **“And if his offering be a sacrifice of peace offerings for the Lord”** (Leviticus 3:1). The term **“and if [*ve’im*],”** can be read as: And a mother [*ve’em*], which teaches that the mother may be offered as a peace offering, **but not the offspring.**
 
 
 ###### Temurah 18a:14
@@ -6414,7 +6414,7 @@ The Gemara asks: **If so,** that the offspring of the peace offering was not sac
 **מַתְנִי׳** וְלַד תּוֹדָה וּתְמוּרָתָהּ, וְלָדָן וְלַד וְלָדָן עַד סוֹף כׇּל הַדּוֹרוֹת — הֲרֵי אֵלּוּ כְּתוֹדָה, וּבִלְבַד שֶׁאֵין טְעוּנִין לֶחֶם.
 
 
-**MISHNA:** **The offspring of a thanks offering and the substitute** of a thanks offering, and **the offspring** of the offspring and its substitute, **and the offspring of their offspring until the end of all time, they are** all **like thanks offerings,** with the **only** difference being **that they do not require** the accompanying **loaves,** unlike the thanks offering itself.
+**MISHNA: The offspring of a thanks offering and the substitute** of a thanks offering, and **the offspring** of the offspring and its substitute, **and the offspring of their offspring until the end of all time, they are** all **like thanks offerings,** with the **only** difference being **that they do not require** the accompanying **loaves,** unlike the thanks offering itself.
 
 
 ###### Temurah 18b:11
@@ -7661,7 +7661,7 @@ The Gemara asks: **And the Rabbis,** Rabbi Yishmael, Rabbi Akiva, and ben Azzai,
 מַתְנִי׳ **וְלַד חַטָּאת**, וּתְמוּרַת חַטָּאת, וְחַטָּאת שֶׁמֵּתוּ בְּעָלֶיהָ — יָמוּתוּ, וְשֶׁעִיבְּרָה שְׁנָתָהּ, וְשֶׁאָבְדָה וְנִמְצֵאת בַּעֲלַת מוּם, אִם מִשֶּׁכִּפְּרוּ הַבְּעָלִים — תָּמוּת, וְאֵינָהּ עוֹשָׂה תְּמוּרָה.
 
 
-**MISHNA:** **The offspring of a sin offering and the substitute for a sin offering, and a sin offering whose owner has died shall** be sequestered and left to **die. And** with regard to a sin offering that is unfit for sacrifice because **its** first **year** from birth **has passed, and** a sin offering **that was lost and** when it was **found,** it was **blemished, if** it was **after the owner achieved atonement** through sacrifice of another animal as a sin offering, the blemished animal **shall die, and it does not render** a non-sacred animal exchanged for it **a substitute.**
+**MISHNA: The offspring of a sin offering and the substitute for a sin offering, and a sin offering whose owner has died shall** be sequestered and left to **die. And** with regard to a sin offering that is unfit for sacrifice because **its** first **year** from birth **has passed, and** a sin offering **that was lost and** when it was **found,** it was **blemished, if** it was **after the owner achieved atonement** through sacrifice of another animal as a sin offering, the blemished animal **shall die, and it does not render** a non-sacred animal exchanged for it **a substitute.**
 
 
 
@@ -8787,7 +8787,7 @@ The Gemara objects: **But does Rabbi Elazar, son of Rabbi Shimon, not hold** in 
 מַתְנִי׳ **כֵּיצַד מַעֲרִימִין** עַל הַבְּכוֹר? מְבַכֶּרֶת שֶׁהָיְתָה מְעוּבֶּרֶת, אוֹמֵר: ״מַה שֶּׁבְּמֵעֶיהָ שֶׁל זוֹ אִם זָכָר — עוֹלָה״, יָלְדָה זָכָר — יִקְרַב עוֹלָה, ״וְאִם נְקֵבָה — זִבְחֵי שְׁלָמִים״, יָלְדָה נְקֵבָה — תִּקְרַב שְׁלָמִים.
 
 
-**MISHNA:** **How** may **one employ artifice to** circumvent the obligation to give **the firstborn** to the priest and utilize the animal for a different offering that he is obligated to bring? The owner approaches **an animal** that is going to **give birth to its firstborn** while **that** animal **was** still **pregnant,** and **says:** That **which is in the womb of this** animal, **if** it is **male,** is designated as a **burnt offering.** In that case, if the animal **gave birth to a male, it will be sacrificed as a burnt offering. And** in a case where he says: **If it is female,** it is designated as a **peace offering,** if the animal **gave birth to a female, it will be sacrificed as a peace offering.**
+**MISHNA: How** may **one employ artifice to** circumvent the obligation to give **the firstborn** to the priest and utilize the animal for a different offering that he is obligated to bring? The owner approaches **an animal** that is going to **give birth to its firstborn** while **that** animal **was** still **pregnant,** and **says:** That **which is in the womb of this** animal, **if** it is **male,** is designated as a **burnt offering.** In that case, if the animal **gave birth to a male, it will be sacrificed as a burnt offering. And** in a case where he says: **If it is female,** it is designated as a **peace offering,** if the animal **gave birth to a female, it will be sacrificed as a peace offering.**
 
 
 ###### Temurah 24b:2
@@ -8820,7 +8820,7 @@ If the animal **gave birth to two females, one of them will be sacrificed as a p
 **גְּמָ׳** אָמַר רַב יְהוּדָה: מוּתָּר לְהַטִּיל מוּם בִּבְכוֹר קוֹדֶם שֶׁיֵּצֵא לַאֲוִיר הָעוֹלָם. תְּנַן: אוֹמֵר אָדָם ״מַה שֶּׁבְּמֵעֶיהָ שֶׁל זוֹ עוֹלָה״ — עוֹלָה אִין, שְׁלָמִים לָא, וְאַתְּ אָמְרַתְּ דְּמָצֵית מַפְקְעַתְּ לֵיהּ מִקְּדוּשְּׁתַהּ!
 
 
-**GEMARA:** **Rav Yehuda says:** It is permitted **to inflict a blemish upon a firstborn before it left** the womb and entered **into the air of the world,** as it has not yet become sanctified as a firstborn. The Gemara raises a difficulty: **We learned** in the mishna: **A person says** about an animal that is going to give birth to its firstborn: **That which is in the womb of this** animal, if it is male, is designated as a **burnt offering.** This indicates that as **a burnt offering, yes,** one may designate it in this manner, as the sanctity of a burnt offering is more stringent than that of a firstborn but as **a peace offering, no. And** yet **you say that one may** entirely **abrogate** the animal’s **sanctity** by inflicting a blemish upon it before it is born.
+**GEMARA: Rav Yehuda says:** It is permitted **to inflict a blemish upon a firstborn before it left** the womb and entered **into the air of the world,** as it has not yet become sanctified as a firstborn. The Gemara raises a difficulty: **We learned** in the mishna: **A person says** about an animal that is going to give birth to its firstborn: **That which is in the womb of this** animal, if it is male, is designated as a **burnt offering.** This indicates that as **a burnt offering, yes,** one may designate it in this manner, as the sanctity of a burnt offering is more stringent than that of a firstborn but as **a peace offering, no. And** yet **you say that one may** entirely **abrogate** the animal’s **sanctity** by inflicting a blemish upon it before it is born.
 
 
 ###### Temurah 24b:5
@@ -9021,7 +9021,7 @@ The Gemara explains the dilemma: **Is it gleanings, as its sanctity** is dictate
 **מַתְנִי׳** הָאוֹמֵר ״וְלָדָהּ שֶׁל זוֹ עוֹלָה, וְהִיא שְׁלָמִים״ — דְּבָרָיו קַיָּימִים. ״הִיא שְׁלָמִים, וּוְלָדָהּ עוֹלָה״ — הֲרֵי זֶה וְלַד זִבְחֵי שְׁלָמִים, דִּבְרֵי רַבִּי מֵאִיר.
 
 
-**MISHNA:** **One who says: The offspring of this** non-sacred animal **is a burnt offering and** the animal **itself is a peace offering, his statement stands,** i.e., is effective. If he says: The animal **itself is a peace offering and its offspring is a burnt offering,** then since consecration of the mother preceded consecration of the offspring, it is **the offspring of a peace offering,** whose halakhic status is that of a peace offering; this is **the statement of Rabbi Meir.**
+**MISHNA: One who says: The offspring of this** non-sacred animal **is a burnt offering and** the animal **itself is a peace offering, his statement stands,** i.e., is effective. If he says: The animal **itself is a peace offering and its offspring is a burnt offering,** then since consecration of the mother preceded consecration of the offspring, it is **the offspring of a peace offering,** whose halakhic status is that of a peace offering; this is **the statement of Rabbi Meir.**
 
 
 ###### Temurah 25a:13
@@ -9043,7 +9043,7 @@ The Gemara explains the dilemma: **Is it gleanings, as its sanctity** is dictate
 **גְּמָ׳** אָמַר רַבִּי יוֹחָנָן: הִפְרִישׁ חַטָּאת מְעוּבֶּרֶת וְיָלְדָה — רָצָה בָּהּ מִתְכַּפֵּר, רָצָה בִּוְלָדָהּ מִתְכַּפֵּר.
 
 
-**GEMARA:** **Rabbi Yoḥanan says:** In the case of **one who separated a pregnant** animal as **a sin offering and** that animal later **gave birth** to a female, both animals are consecrated as sin offerings. If **he wishes he may achieve atonement** by sacrificing the mother **itself,** and if **he wishes he may achieve atonement** by sacrificing **the offspring.** Since he consecrated the animal when it was already pregnant, his act of consecration took effect with regard to both the mother and the offspring.
+**GEMARA: Rabbi Yoḥanan says:** In the case of **one who separated a pregnant** animal as **a sin offering and** that animal later **gave birth** to a female, both animals are consecrated as sin offerings. If **he wishes he may achieve atonement** by sacrificing the mother **itself,** and if **he wishes he may achieve atonement** by sacrificing **the offspring.** Since he consecrated the animal when it was already pregnant, his act of consecration took effect with regard to both the mother and the offspring.
 
 
 ###### Temurah 25a:15
@@ -9324,7 +9324,7 @@ By contrast, **there,** the first *baraita* is referring to a case **where** the
 **גְּמָ׳** אָמַר רַבִּי יִצְחָק בְּרַבִּי יוֹסֵי אָמַר רַבִּי יוֹחָנָן: הַכֹּל מוֹדִים בְּאוֹמֵר ״תָּחוּל זוֹ״ וְאַחַר כָּךְ ״תָּחוּל זוֹ״ — דִּבְרֵי הַכֹּל תְּפוֹס לָשׁוֹן רִאשׁוֹן.
 
 
-**GEMARA:** **Rabbi Yitzḥak, son of Rabbi Yosei, says** that **Rabbi Yoḥanan says,** with regard to the disagreement between Rabbi Meir and Rabbi Yosei: **Everyone concedes in** a case **where one says:** The consecration of this animal as a substitute for a burnt offering **will take effect and afterward** the consecration of this animal as a substitute for a peace offering **will take effect.** In this case, **everyone agrees** that one **attends** only to **the first statement,** i.e., the sanctity of the burnt offering takes effect but the sanctity of the peace offering does not take effect.
+**GEMARA: Rabbi Yitzḥak, son of Rabbi Yosei, says** that **Rabbi Yoḥanan says,** with regard to the disagreement between Rabbi Meir and Rabbi Yosei: **Everyone concedes in** a case **where one says:** The consecration of this animal as a substitute for a burnt offering **will take effect and afterward** the consecration of this animal as a substitute for a peace offering **will take effect.** In this case, **everyone agrees** that one **attends** only to **the first statement,** i.e., the sanctity of the burnt offering takes effect but the sanctity of the peace offering does not take effect.
 
 
 ###### Temurah 26a:2
@@ -10059,7 +10059,7 @@ Consequently, **Rav Yehuda said** that **Rav said: The mishna is not in accordan
 **גְּמָ׳** אָמַר מָר: אוֹסְרִין בְּכׇל שֶׁהֵן, דְּלָא בָּטְלִי בְּרוּבָּא. תְּנֵינָא: כׇּל הַקֳּדָשִׁים שֶׁנִּתְעָרְבוּ בְּחַטָּאוֹת מֵתוֹת אוֹ בְּשׁוֹר הַנִּסְקָל, אֲפִילּוּ אֶחָד בְּרִבּוֹא — יָמוּתוּ.
 
 
-**GEMARA:** **The Master said** in the mishna, with regard to all animals whose sacrifice on the altar is prohibited, that if they are intermingled with animals whose sacrifice is permitted, they **prohibit** the entire mixture **in any amount.** This teaches **that they are not nullified by a majority.** This is difficult, as **we** already **learn** this in a mishna (*Zevaḥim* 70b): **All the sacrificial** animals **that were intermingled with** an animal from which deriving benefit is prohibited, e.g., **sin offerings** that were disqualified and left to **die, or** if they were intermingled **with an ox that is** sentenced to be **stoned, even** if the ratio is **one in ten thousand,** deriving benefit from them all is prohibited and **they must** all **die.**
+**GEMARA: The Master said** in the mishna, with regard to all animals whose sacrifice on the altar is prohibited, that if they are intermingled with animals whose sacrifice is permitted, they **prohibit** the entire mixture **in any amount.** This teaches **that they are not nullified by a majority.** This is difficult, as **we** already **learn** this in a mishna (*Zevaḥim* 70b): **All the sacrificial** animals **that were intermingled with** an animal from which deriving benefit is prohibited, e.g., **sin offerings** that were disqualified and left to **die, or** if they were intermingled **with an ox that is** sentenced to be **stoned, even** if the ratio is **one in ten thousand,** deriving benefit from them all is prohibited and **they must** all **die.**
 
 
 ###### Temurah 28a:4
@@ -10670,7 +10670,7 @@ The Gemara answers: **That** derivation from animal tithe **was also necessary,*
 **מַתְנִי׳** וְאֵיזֶהוּ אֶתְנַן? — הָאוֹמֵר לְזוֹנָה ״הֵולִיךְ טָלֶה זֶה בִּשְׂכָרֵךְ״, אֲפִילּוּ הֵן מֵאָה, כּוּלָּן אֲסוּרִין. וְכֵן הָאוֹמֵר לַחֲבֵירוֹ ״הֵולָיךְ טָלֶה זֶה וְתָלִין שִׁפְחָתְךָ אֵצֶל עַבְדִּי״ — רַבִּי מֵאִיר אוֹמֵר: אֵינוֹ אֶתְנַן, וַחֲכָמִים אוֹמְרִים: אֶתְנַן.
 
 
-**MISHNA:** **And which** is the case of an animal used as **payment** to a prostitute, which is prohibited as a sacrifice? It is the case of **one who says to a prostitute: Here is this lamb as your fee. Even if they were one hundred** lambs that he gave her, **all of them are** considered as payment to a prostitute and are **prohibited. And likewise,** in the case of **one who says to another: Here is this lamb and** in return **your maidservant will lie with my slave** and engage in intercourse with him, **Rabbi Meir says:** Its halakhic status **is not** that of **payment** to a prostitute, **and the Rabbis say:** Its halakhic status is that of **payment** to a prostitute.
+**MISHNA: And which** is the case of an animal used as **payment** to a prostitute, which is prohibited as a sacrifice? It is the case of **one who says to a prostitute: Here is this lamb as your fee. Even if they were one hundred** lambs that he gave her, **all of them are** considered as payment to a prostitute and are **prohibited. And likewise,** in the case of **one who says to another: Here is this lamb and** in return **your maidservant will lie with my slave** and engage in intercourse with him, **Rabbi Meir says:** Its halakhic status **is not** that of **payment** to a prostitute, **and the Rabbis say:** Its halakhic status is that of **payment** to a prostitute.
 
 
 ###### Temurah 29a:16
@@ -10681,7 +10681,7 @@ The Gemara answers: **That** derivation from animal tithe **was also necessary,*
 **גְּמָ׳** אָמַר מָר: וַאֲפִילּוּ הֵן מֵאָה, כּוּלָּן אֲסוּרִין. הֵיכִי דָמֵי? אִילֵּימָא דְּשָׁקְלָה אַגְרַאּ מֵאָה בְּהֵמוֹת — פְּשִׁיטָא דְּכוּלְּהוּ אֲסִירִי, מָה לִי חַד, מָה לִי מְאָה!
 
 
-**GEMARA:** **The Master said** in the mishna: **And even if they were one hundred** lambs, **all of them are** considered as payment to a prostitute, and are **prohibited.** The Gemara asks: **What are the circumstances? If we say** that this is referring to a prostitute **who takes one hundred animals as payment** for her services, it is **obvious that all** one hundred animals **are prohibited,** as **what** difference is it **to me** if she was paid **one** lamb **or** if she was paid **one hundred** lambs? What, then, is the novelty of the mishna here?
+**GEMARA: The Master said** in the mishna: **And even if they were one hundred** lambs, **all of them are** considered as payment to a prostitute, and are **prohibited.** The Gemara asks: **What are the circumstances? If we say** that this is referring to a prostitute **who takes one hundred animals as payment** for her services, it is **obvious that all** one hundred animals **are prohibited,** as **what** difference is it **to me** if she was paid **one** lamb **or** if she was paid **one hundred** lambs? What, then, is the novelty of the mishna here?
 
 
 ###### Temurah 29a:17
@@ -11083,7 +11083,7 @@ The Gemara asks: **If so, what is the reason for** the ruling of **the Rabbis?**
 **מַתְנִי׳** וְאֵיזֶהוּ ״מְחִיר כֶּלֶב״? הָאוֹמֵר לַחֲבֵירוֹ ״הֵולָיךְ טָלֶה זֶה תַּחַת כֶּלֶב״.
 
 
-**MISHNA:** **And which** is the case where an animal has the halakhic status of **the price of a dog,** and it is therefore prohibited to sacrifice the animal on the altar? It is the case of **one who says to another: Here is this lamb in place of a dog.**
+**MISHNA: And which** is the case where an animal has the halakhic status of **the price of a dog,** and it is therefore prohibited to sacrifice the animal on the altar? It is the case of **one who says to another: Here is this lamb in place of a dog.**
 
 
 ###### Temurah 30a:7
@@ -11295,7 +11295,7 @@ The mishna adds a principle: With regard to **all** animals **whose** sacrifice 
 **גְּמָ׳** תָּנוּ רַבָּנַן: נָתַן לָהּ חִיטִּין וַעֲשָׂאָתַן סוֹלֶת, זֵיתִים וַעֲשָׂאָתַן שֶׁמֶן, עֲנָבִים וַעֲשָׂאָתַן יַיִן. תָּנֵי חֲדָא: אֲסוּרִים, וְתַנְיָא אִידַּךְ: מוּתָּרִין. אָמַר רַב יוֹסֵף: תָּנֵי גּוּרְיוֹן דְּמִן אַסְפּוֹרַק — בֵּית שַׁמַּאי אוֹסְרִין וּבֵית הִלֵּל מַתִּירִין.
 
 
-**GEMARA:** **The Sages taught: If one gave wheat to** a prostitute **and** she **made** the wheat into **flour,** or if he gave her **olives and she made them** into **oil,** or if he gave her **grapes and she made them** into **wine,** it **is taught** in **one** *baraita* that these products **are prohibited** to be used as an offering in the Temple, **and** it **is taught** in **another** *baraita* that they **are permitted,** as the physical change transforms them into new objects. **Rav Yosef said** that **Guryon of Aspork teaches** in a *baraita*: **Beit Shammai prohibit** these products **and Beit Hillel permit** them. If so, the two *baraitot* cited above reflect a dispute between Beit Shammai and Beit Hillel.
+**GEMARA: The Sages taught: If one gave wheat to** a prostitute **and** she **made** the wheat into **flour,** or if he gave her **olives and she made them** into **oil,** or if he gave her **grapes and she made them** into **wine,** it **is taught** in **one** *baraita* that these products **are prohibited** to be used as an offering in the Temple, **and** it **is taught** in **another** *baraita* that they **are permitted,** as the physical change transforms them into new objects. **Rav Yosef said** that **Guryon of Aspork teaches** in a *baraita*: **Beit Shammai prohibit** these products **and Beit Hillel permit** them. If so, the two *baraitot* cited above reflect a dispute between Beit Shammai and Beit Hillel.
 
 
 ###### Temurah 30b:12
@@ -11614,7 +11614,7 @@ By contrast, **according to the one who says** that **a *tereifa* cannot survive
 מַתְנִי׳ **יֵשׁ בְּקׇדְשֵׁי מִזְבֵּחַ** שֶׁאֵין בְּקׇדְשֵׁי בֶּדֶק הַבַּיִת, וְיֵשׁ בְּקׇדְשֵׁי בֶּדֶק הַבַּיִת שֶׁאֵין בְּקׇדְשֵׁי מִזְבֵּחַ.
 
 
-**MISHNA:** **There are** elements that apply **to** animals **consecrated for the altar that do not** apply **to** items **consecrated for Temple maintenance, and there are** elements that apply **to** items **consecrated for Temple maintenance that do not** apply **to** animals **consecrated for the altar.**
+**MISHNA: There are** elements that apply **to** animals **consecrated for the altar that do not** apply **to** items **consecrated for Temple maintenance, and there are** elements that apply **to** items **consecrated for Temple maintenance that do not** apply **to** animals **consecrated for the altar.**
 
 
 ###### Temurah 31a:14
@@ -11884,7 +11884,7 @@ This is **as it is taught** in a *baraita*: With regard to **milk of sacrificial
 **גְּמָ׳** אָמַר רַב הוּנָא: קׇדְשֵׁי מִזְבֵּחַ שֶׁהִתְפִּיסָן לְחֶרְמֵי כֹהֲנִים — לֹא עָשָׂה כְּלוּם. מַאי טַעְמָא? אָמַר קְרָא: ״כׇּל חֵרֶם קֹדֶשׁ קָדָשִׁים הוּא לַה׳״ — כׇּל חֵרֶם דְּקֹדֶשׁ קָדָשִׁים הָוֵי, הָהוּא לַה׳ לֶיהֱוֵי.
 
 
-**GEMARA:** **Rav Huna says:** With regard to animals **consecrated for the altar, if one associated** such objects of his vow **with dedications** for the **priests,** i.e., he vowed to give their value as a dedication to the priests, **he has done nothing. What is the reason? The verse states:** “Notwithstanding, no devoted item that a man may devote unto the Lord of all that he has, whether of man or animal, or of his ancestral field, shall be sold or redeemed; **every dedicated item is most holy unto the Lord”** (Leviticus 27:28). The verse is interpreted to mean that **any dedicated** item **that is most holy,** i.e., that was consecrated for the altar and then dedicated to the priests, **that** item **should be for the Lord,** and the priests are not entitled to it.
+**GEMARA: Rav Huna says:** With regard to animals **consecrated for the altar, if one associated** such objects of his vow **with dedications** for the **priests,** i.e., he vowed to give their value as a dedication to the priests, **he has done nothing. What is the reason? The verse states:** “Notwithstanding, no devoted item that a man may devote unto the Lord of all that he has, whether of man or animal, or of his ancestral field, shall be sold or redeemed; **every dedicated item is most holy unto the Lord”** (Leviticus 27:28). The verse is interpreted to mean that **any dedicated** item **that is most holy,** i.e., that was consecrated for the altar and then dedicated to the priests, **that** item **should be for the Lord,** and the priests are not entitled to it.
 
 
 ###### Temurah 32a:3
@@ -12586,7 +12586,7 @@ Abaye **said to him:** The reason **that** Rav Yehuda **does not teach** in **th
 **מַתְנִי׳** וְאֵלּוּ הֵן הַנִּקְבָּרִין: קָדָשִׁים שֶׁהִפִּילוּ — יִקָּבֵרוּ, הִפִּילָה שִׁלְיָא — תִּקָּבֵר, וְשׁוֹר הַנִּסְקָל, וְעֶגְלָה עֲרוּפָה, וְצִפֳּרֵי מְצוֹרָע, וְשֵׂיעַר נָזִיר,
 
 
-**MISHNA:** **And these are the** items **that are buried** from which deriving benefit is forbidden: In the case of **a sacrificial** animal **that miscarried,** the fetus **shall be buried.** If the animal **miscarried a placenta,** the placenta **shall be buried. And** the same *halakha* applies to **an ox that is stoned** for killing a person; **and a heifer whose neck is broken** when a corpse is found between two cities and the killer is unknown; **and the birds** brought **by a leper** for purification; **and the hair of a nazirite** who became ritually impure, who shaves his head before beginning a new term of naziriteship.
+**MISHNA: And these are the** items **that are buried** from which deriving benefit is forbidden: In the case of **a sacrificial** animal **that miscarried,** the fetus **shall be buried.** If the animal **miscarried a placenta,** the placenta **shall be buried. And** the same *halakha* applies to **an ox that is stoned** for killing a person; **and a heifer whose neck is broken** when a corpse is found between two cities and the killer is unknown; **and the birds** brought **by a leper** for purification; **and the hair of a nazirite** who became ritually impure, who shaves his head before beginning a new term of naziriteship.
 
 
 ###### Temurah 33b:16

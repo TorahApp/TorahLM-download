@@ -159,7 +159,7 @@ And now come, I will advise you; and you will save your life and the life of you
 [https://torahapp.org/share/book/I%20Kings/r/1:13](https://torahapp.org/share/book/I%20Kings/r/1:13)
 
 
-לְכִ֞י וּבֹ֣אִי**׀** אֶל־הַמֶּ֣לֶךְ דָּוִ֗ד וְאָמַ֤רְתְּ אֵלָיו֙ הֲלֹֽא־אַתָּ֞ה אֲדֹנִ֣י הַמֶּ֗לֶךְ נִשְׁבַּ֤עְתָּ לַאֲמָֽתְךָ֙ לֵאמֹ֔ר כִּֽי־שְׁלֹמֹ֤ה בְנֵךְ֙ יִמְלֹ֣ךְ אַחֲרַ֔י וְה֖וּא יֵשֵׁ֣ב עַל־כִּסְאִ֑י וּמַדּ֖וּעַ מָלַ֥ךְ אֲדֹנִיָּֽהוּ׃
+לְכִ֞י וּבֹ֣אִי **׀** אֶל־הַמֶּ֣לֶךְ דָּוִ֗ד וְאָמַ֤רְתְּ אֵלָיו֙ הֲלֹֽא־אַתָּ֞ה אֲדֹנִ֣י הַמֶּ֗לֶךְ נִשְׁבַּ֤עְתָּ לַאֲמָֽתְךָ֙ לֵאמֹ֔ר כִּֽי־שְׁלֹמֹ֤ה בְנֵךְ֙ יִמְלֹ֣ךְ אַחֲרַ֔י וְה֖וּא יֵשֵׁ֣ב עַל־כִּסְאִ֑י וּמַדּ֖וּעַ מָלַ֥ךְ אֲדֹנִיָּֽהוּ׃
 
 
 Go and come to Melech Dovid and say to him, ‘For certain my lord, the king, did you swear to your maidservant saying, that “Shlomo, your son, will reign after me, and he will sit on my throne.” And now why has Adoniyohu become king?’
@@ -225,7 +225,7 @@ And now, behold, Adoniyohu has become king, and now my lord, the king, you did n
 [https://torahapp.org/share/book/I%20Kings/r/1:19](https://torahapp.org/share/book/I%20Kings/r/1:19)
 
 
-וַ֠יִּזְבַּ֠ח שׁ֥וֹר וּֽמְרִיא־וְצֹאן֮ לָרֹב֒{פ}
+וַ֠יִּזְבַּ֠ח שׁ֥וֹר וּֽמְרִיא־וְצֹאן֮ לָרֹב֒ {פ}
 וַיִּקְרָא֙ לְכׇל־בְּנֵ֣י הַמֶּ֔לֶךְ וּלְאֶבְיָתָר֙ הַכֹּהֵ֔ן וּלְיֹאָ֖ב שַׂ֣ר הַצָּבָ֑א וְלִשְׁלֹמֹ֥ה עַבְדְּךָ֖ לֹ֥א קָרָֽא׃
 
 
@@ -292,7 +292,7 @@ And Nosson said, “My lord, the king, did you say, ‘Adoniyohu will reign afte
 [https://torahapp.org/share/book/I%20Kings/r/1:25](https://torahapp.org/share/book/I%20Kings/r/1:25)
 
 
-כִּ֣י**׀** יָרַ֣ד הַיּ֗וֹם וַ֠יִּזְבַּ֠ח שׁ֥וֹר וּֽמְרִיא־וְצֹאן֮ לָרֹב֒ וַיִּקְרָא֩ לְכׇל־בְּנֵ֨י הַמֶּ֜לֶךְ וּלְשָׂרֵ֤י הַצָּבָא֙ וּלְאֶבְיָתָ֣ר הַכֹּהֵ֔ן וְהִנָּ֛ם אֹכְלִ֥ים וְשֹׁתִ֖ים לְפָנָ֑יו וַיֹּ֣אמְר֔וּ יְחִ֖י הַמֶּ֥לֶךְ אֲדֹנִיָּֽהוּ׃
+כִּ֣י **׀** יָרַ֣ד הַיּ֗וֹם וַ֠יִּזְבַּ֠ח שׁ֥וֹר וּֽמְרִיא־וְצֹאן֮ לָרֹב֒ וַיִּקְרָא֩ לְכׇל־בְּנֵ֨י הַמֶּ֜לֶךְ וּלְשָׂרֵ֤י הַצָּבָא֙ וּלְאֶבְיָתָ֣ר הַכֹּהֵ֔ן וְהִנָּ֛ם אֹכְלִ֥ים וְשֹׁתִ֖ים לְפָנָ֑יו וַיֹּ֣אמְר֔וּ יְחִ֖י הַמֶּ֥לֶךְ אֲדֹנִיָּֽהוּ׃
 
 
 For he has gone down this very day and slaughtered many oxen and fattened cattle and sheep, and he invited all the king’s sons, and the officers of the army, and Aviyosor, the *kohein.* Behold, they are eating and drinking before him; and proclaimed, ‘Long live King Adoniyohu.’
@@ -314,7 +314,7 @@ But me your servant and Tzodok, the *kohein,* and Bnoyohu ben Yehayah and Shlomo
 [https://torahapp.org/share/book/I%20Kings/r/1:27](https://torahapp.org/share/book/I%20Kings/r/1:27)
 
 
-אִ֗ם מֵאֵת֙ אֲדֹנִ֣י הַמֶּ֔לֶךְ נִֽהְיָ֖ה הַדָּבָ֣ר הַזֶּ֑ה וְלֹ֤א הוֹדַ֙עְתָּ֙ אֶֽת־[עַבְדְּךָ֔] (עבדיך) מִ֗י יֵשֵׁ֛ב עַל־כִּסֵּ֥א אֲדֹנִֽי־הַמֶּ֖לֶךְ אַחֲרָֽיו׃{ס}
+אִ֗ם מֵאֵת֙ אֲדֹנִ֣י הַמֶּ֔לֶךְ נִֽהְיָ֖ה הַדָּבָ֣ר הַזֶּ֑ה וְלֹ֤א הוֹדַ֙עְתָּ֙ אֶֽת־[עַבְדְּךָ֔] (עבדיך) מִ֗י יֵשֵׁ֛ב עַל־כִּסֵּ֥א אֲדֹנִֽי־הַמֶּ֖לֶךְ אַחֲרָֽיו׃ {ס}
 
 
 If from my lord, the king, does this matter come, and you did not inform your servant who would sit on the throne of my lord, the king, after him.”
@@ -358,7 +358,7 @@ As I swore to you by Adonoy, God of Yisroel, saying, that Shlomo, your son, will
 [https://torahapp.org/share/book/I%20Kings/r/1:31](https://torahapp.org/share/book/I%20Kings/r/1:31)
 
 
-וַתִּקֹּ֨ד בַּת־שֶׁ֤בַע אַפַּ֙יִם֙ אֶ֔רֶץ וַתִּשְׁתַּ֖חוּ לַמֶּ֑לֶךְ וַתֹּ֕אמֶר יְחִ֗י אֲדֹנִ֛י הַמֶּ֥לֶךְ דָּוִ֖ד לְעֹלָֽם׃{פ}
+וַתִּקֹּ֨ד בַּת־שֶׁ֤בַע אַפַּ֙יִם֙ אֶ֔רֶץ וַתִּשְׁתַּ֖חוּ לַמֶּ֑לֶךְ וַתֹּ֕אמֶר יְחִ֗י אֲדֹנִ֛י הַמֶּ֥לֶךְ דָּוִ֖ד לְעֹלָֽם׃ {פ}
 
 
 And Bas-Sheva bowed on her face to the ground, and prostrated herself to the king and said, “May my lord, Dovid Hamelech live forever.”
@@ -369,7 +369,7 @@ And Bas-Sheva bowed on her face to the ground, and prostrated herself to the kin
 [https://torahapp.org/share/book/I%20Kings/r/1:32](https://torahapp.org/share/book/I%20Kings/r/1:32)
 
 
-וַיֹּ֣אמֶר**׀** הַמֶּ֣לֶךְ דָּוִ֗ד קִרְאוּ־לִ֞י לְצָד֤וֹק הַכֹּהֵן֙ וּלְנָתָ֣ן הַנָּבִ֔יא וְלִבְנָיָ֖הוּ בֶּן־יְהוֹיָדָ֑ע וַיָּבֹ֖אוּ לִפְנֵ֥י הַמֶּֽלֶךְ׃
+וַיֹּ֣אמֶר **׀** הַמֶּ֣לֶךְ דָּוִ֗ד קִרְאוּ־לִ֞י לְצָד֤וֹק הַכֹּהֵן֙ וּלְנָתָ֣ן הַנָּבִ֔יא וְלִבְנָיָ֖הוּ בֶּן־יְהוֹיָדָ֑ע וַיָּבֹ֖אוּ לִפְנֵ֥י הַמֶּֽלֶךְ׃
 
 
 And Dovid Hamelech said, “Summon unto me Tzodok, the *kohein,* and Nosson, the prophet, and Bnoyohu ben Yehoyodoh,” and they came before the king.
@@ -413,7 +413,7 @@ And you come up after him, and he will come and sit on my throne, and he will re
 [https://torahapp.org/share/book/I%20Kings/r/1:36](https://torahapp.org/share/book/I%20Kings/r/1:36)
 
 
-וַיַּ֨עַן בְּנָיָ֧הוּ בֶן־יְהוֹיָדָ֛ע אֶת־הַמֶּ֖לֶךְ וַיֹּ֣אמֶר׀אָמֵ֑ן כֵּ֚ן יֹאמַ֣ר יְהֹוָ֔ה אֱלֹהֵ֖י אֲדֹנִ֥י הַמֶּֽלֶךְ׃
+וַיַּ֨עַן בְּנָיָ֧הוּ בֶן־יְהוֹיָדָ֛ע אֶת־הַמֶּ֖לֶךְ וַיֹּ֣אמֶר ׀ אָמֵ֑ן כֵּ֚ן יֹאמַ֣ר יְהֹוָ֔ה אֱלֹהֵ֖י אֲדֹנִ֥י הַמֶּֽלֶךְ׃
 
 
 And Benoyohu ben Yehoyodoh answered the king and said, “Amein, may this be the will of Adonoy, the God of my lord, the king.
@@ -512,7 +512,7 @@ And the king sent with him Tzodok, the *kohein*, Nosson, the prophet, Bnoyohu be
 [https://torahapp.org/share/book/I%20Kings/r/1:45](https://torahapp.org/share/book/I%20Kings/r/1:45)
 
 
-וַיִּמְשְׁח֣וּ אֹת֡וֹ צָד֣וֹק הַכֹּהֵ֣ן וְנָתָן֩ הַנָּבִ֨יא׀לְמֶ֜לֶךְ בְּגִח֗וֹן וַיַּעֲל֤וּ מִשָּׁם֙ שְׂמֵחִ֔ים וַתֵּהֹ֖ם הַקִּרְיָ֑ה ה֥וּא הַקּ֖וֹל אֲשֶׁ֥ר שְׁמַעְתֶּֽם׃
+וַיִּמְשְׁח֣וּ אֹת֡וֹ צָד֣וֹק הַכֹּהֵ֣ן וְנָתָן֩ הַנָּבִ֨יא ׀ לְמֶ֜לֶךְ בְּגִח֗וֹן וַיַּעֲל֤וּ מִשָּׁם֙ שְׂמֵחִ֔ים וַתֵּהֹ֖ם הַקִּרְיָ֑ה ה֥וּא הַקּ֖וֹל אֲשֶׁ֥ר שְׁמַעְתֶּֽם׃
 
 
 And they annointed him, [so did] Tzodok, the kohein, and Nosson, the prophet, [annoint him] as king at Gichon. The went up from there rejoicing, and the city is in a state of commotion. This is the sound you have heard.
@@ -600,7 +600,7 @@ And Shlomo said, “If he will be a valiant person, not a hair of his head will 
 [https://torahapp.org/share/book/I%20Kings/r/1:53](https://torahapp.org/share/book/I%20Kings/r/1:53)
 
 
-וַיִּשְׁלַ֞ח הַמֶּ֣לֶךְ שְׁלֹמֹ֗ה וַיּוֹרִדֻ֙הוּ֙ מֵעַ֣ל הַמִּזְבֵּ֔חַ וַיָּבֹ֕א וַיִּשְׁתַּ֖חוּ לַמֶּ֣לֶךְ שְׁלֹמֹ֑ה וַיֹּאמֶר־ל֥וֹ שְׁלֹמֹ֖ה לֵ֥ךְ לְבֵיתֶֽךָ׃{פ}
+וַיִּשְׁלַ֞ח הַמֶּ֣לֶךְ שְׁלֹמֹ֗ה וַיּוֹרִדֻ֙הוּ֙ מֵעַ֣ל הַמִּזְבֵּ֔חַ וַיָּבֹ֕א וַיִּשְׁתַּ֖חוּ לַמֶּ֣לֶךְ שְׁלֹמֹ֑ה וַיֹּאמֶר־ל֥וֹ שְׁלֹמֹ֖ה לֵ֥ךְ לְבֵיתֶֽךָ׃ {פ}
 
 
 And king Shlomo sent [men] and they brought him down from the Altar, and he came and prostrated himself to Shlomo Hamelech, and Shlomo said to him, “Go to your house.”
@@ -636,7 +636,7 @@ And Dovid’s days were nearing the time when he would die, and he commanded his
 [https://torahapp.org/share/book/I%20Kings/r/2:3](https://torahapp.org/share/book/I%20Kings/r/2:3)
 
 
-וְשָׁמַרְתָּ֞ אֶת־מִשְׁמֶ֣רֶת**׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ לָלֶ֤כֶת בִּדְרָכָיו֙ לִשְׁמֹ֨ר חֻקֹּתָ֤יו מִצְוֺתָיו֙ וּמִשְׁפָּטָ֣יו וְעֵדְוֺתָ֔יו כַּכָּת֖וּב בְּתוֹרַ֣ת מֹשֶׁ֑ה לְמַ֣עַן תַּשְׂכִּ֗יל אֵ֚ת כׇּל־אֲשֶׁ֣ר תַּעֲשֶׂ֔ה וְאֵ֛ת כׇּל־אֲשֶׁ֥ר תִּפְנֶ֖ה שָֽׁם׃
+וְשָׁמַרְתָּ֞ אֶת־מִשְׁמֶ֣רֶת **׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ לָלֶ֤כֶת בִּדְרָכָיו֙ לִשְׁמֹ֨ר חֻקֹּתָ֤יו מִצְוֺתָיו֙ וּמִשְׁפָּטָ֣יו וְעֵדְוֺתָ֔יו כַּכָּת֖וּב בְּתוֹרַ֣ת מֹשֶׁ֑ה לְמַ֣עַן תַּשְׂכִּ֗יל אֵ֚ת כׇּל־אֲשֶׁ֣ר תַּעֲשֶׂ֔ה וְאֵ֛ת כׇּל־אֲשֶׁ֥ר תִּפְנֶ֖ה שָֽׁם׃
 
 
 Preserve the safeguards of Adonoy, your God, to go in His ways, to preserve His statutes, His commandments, His judgements, and His testimonies, as recorded in the Torah of Moshe, so that you will be successful in everything you do and wherever you turn.
@@ -713,7 +713,7 @@ And now, do not consider him innocent, for you are a wise man, and you will know
 [https://torahapp.org/share/book/I%20Kings/r/2:10](https://torahapp.org/share/book/I%20Kings/r/2:10)
 
 
-וַיִּשְׁכַּ֥ב דָּוִ֖ד עִם־אֲבֹתָ֑יו וַיִּקָּבֵ֖ר בְּעִ֥יר דָּוִֽד׃{פ}
+וַיִּשְׁכַּ֥ב דָּוִ֖ד עִם־אֲבֹתָ֑יו וַיִּקָּבֵ֖ר בְּעִ֥יר דָּוִֽד׃ {פ}
 
 
 And then Dovid slept with his fathers, and was buried in the City of Dovid.
@@ -735,7 +735,7 @@ The days that Dovid was king over Yisroel totaled forty years. He was king in Ch
 [https://torahapp.org/share/book/I%20Kings/r/2:12](https://torahapp.org/share/book/I%20Kings/r/2:12)
 
 
-וּשְׁלֹמֹ֕ה יָשַׁ֕ב עַל־כִּסֵּ֖א דָּוִ֣ד אָבִ֑יו וַתִּכֹּ֥ן מַלְכֻת֖וֹ מְאֹֽד׃{ס}
+וּשְׁלֹמֹ֕ה יָשַׁ֕ב עַל־כִּסֵּ֖א דָּוִ֣ד אָבִ֑יו וַתִּכֹּ֥ן מַלְכֻת֖וֹ מְאֹֽד׃ {ס}
 
 
 And Shlomo sat on the throne of his father, Dovid, and his kingdom was firmly established.
@@ -845,7 +845,7 @@ And she said, “Let Avishag the Shunamis be given to Adoniyohu, your brother, a
 [https://torahapp.org/share/book/I%20Kings/r/2:22](https://torahapp.org/share/book/I%20Kings/r/2:22)
 
 
-וַיַּ֩עַן֩ הַמֶּ֨לֶךְ שְׁלֹמֹ֜ה וַיֹּ֣אמֶר לְאִמּ֗וֹ וְלָמָה֩ אַ֨תְּ שֹׁאֶ֜לֶת אֶת־אֲבִישַׁ֤ג הַשֻּֽׁנַמִּית֙ לַאֲדֹ֣נִיָּ֔הוּ וְשַֽׁאֲלִי־לוֹ֙ אֶת־הַמְּלוּכָ֔ה כִּ֛י ה֥וּא אָחִ֖י הַגָּד֣וֹל מִמֶּ֑נִּי וְלוֹ֙ וּלְאֶבְיָתָ֣ר הַכֹּהֵ֔ן וּלְיוֹאָ֖ב בֶּן־צְרוּיָֽה׃{פ}
+וַיַּ֩עַן֩ הַמֶּ֨לֶךְ שְׁלֹמֹ֜ה וַיֹּ֣אמֶר לְאִמּ֗וֹ וְלָמָה֩ אַ֨תְּ שֹׁאֶ֜לֶת אֶת־אֲבִישַׁ֤ג הַשֻּֽׁנַמִּית֙ לַאֲדֹ֣נִיָּ֔הוּ וְשַֽׁאֲלִי־לוֹ֙ אֶת־הַמְּלוּכָ֔ה כִּ֛י ה֥וּא אָחִ֖י הַגָּד֣וֹל מִמֶּ֑נִּי וְלוֹ֙ וּלְאֶבְיָתָ֣ר הַכֹּהֵ֔ן וּלְיוֹאָ֖ב בֶּן־צְרוּיָֽה׃ {פ}
 
 
 Shlomo Hamelech answered and said to his mother, “Why do you ask [only] that Avishag the Shunamis [be given to] Adoniyohu, ask that the kingdom be given to him, since he is my older brother; to him and to Evyosor, the *kohein,* and to Yoav ben Tsruyoh.”
@@ -878,7 +878,7 @@ And now as Adonoy lives, Who has established me and set me on the throne of Dovi
 [https://torahapp.org/share/book/I%20Kings/r/2:25](https://torahapp.org/share/book/I%20Kings/r/2:25)
 
 
-וַיִּשְׁלַח֙ הַמֶּ֣לֶךְ שְׁלֹמֹ֔ה בְּיַ֖ד בְּנָיָ֣הוּ בֶן־יְהוֹיָדָ֑ע וַיִּפְגַּע־בּ֖וֹ וַיָּמֹֽת׃{ס}
+וַיִּשְׁלַח֙ הַמֶּ֣לֶךְ שְׁלֹמֹ֔ה בְּיַ֖ד בְּנָיָ֣הוּ בֶן־יְהוֹיָדָ֑ע וַיִּפְגַּע־בּ֖וֹ וַיָּמֹֽת׃ {ס}
 
 
 And Shlomo Hamelech dispatched Benoyohu Ben Yehoyodoh and he struck him and he died.
@@ -900,7 +900,7 @@ And the king said to Evyosor, “Go to Anosos, to your fields, for you should be
 [https://torahapp.org/share/book/I%20Kings/r/2:27](https://torahapp.org/share/book/I%20Kings/r/2:27)
 
 
-וַיְגָ֤רֶשׁ שְׁלֹמֹה֙ אֶת־אֶבְיָתָ֔ר מִֽהְי֥וֹת כֹּהֵ֖ן לַיהֹוָ֑ה לְמַלֵּא֙ אֶת־דְּבַ֣ר יְהֹוָ֔ה אֲשֶׁ֥ר דִּבֶּ֛ר עַל־בֵּ֥ית עֵלִ֖י בְּשִׁלֹֽה׃{פ}
+וַיְגָ֤רֶשׁ שְׁלֹמֹה֙ אֶת־אֶבְיָתָ֔ר מִֽהְי֥וֹת כֹּהֵ֖ן לַיהֹוָ֑ה לְמַלֵּא֙ אֶת־דְּבַ֣ר יְהֹוָ֔ה אֲשֶׁ֥ר דִּבֶּ֛ר עַל־בֵּ֥ית עֵלִ֖י בְּשִׁלֹֽה׃ {פ}
 
 
 And Shlomo banished Evyosor from being a *kohein* to Adonoy, thereby fulfilling the word of Adonoy that He had spoken concerning the house of Eli in Shiloh.
@@ -933,7 +933,7 @@ And it was told to Shlomo Hamelech that Yoav had fled to the Tent of Adonoy, and
 [https://torahapp.org/share/book/I%20Kings/r/2:30](https://torahapp.org/share/book/I%20Kings/r/2:30)
 
 
-וַיָּבֹ֨א בְנָיָ֜הוּ אֶל־אֹ֣הֶל יְהֹוָ֗ה וַיֹּ֨אמֶר אֵלָ֜יו כֹּֽה־אָמַ֤ר הַמֶּ֙לֶךְ֙ צֵ֔א וַיֹּ֥אמֶֽר׀לֹ֖א כִּ֣י פֹ֣ה אָמ֑וּת וַיָּ֨שֶׁב בְּנָיָ֤הוּ אֶת־הַמֶּ֙לֶךְ֙ דָּבָ֣ר לֵאמֹ֔ר כֹּֽה־דִבֶּ֥ר יוֹאָ֖ב וְכֹ֥ה עָנָֽנִי׃
+וַיָּבֹ֨א בְנָיָ֜הוּ אֶל־אֹ֣הֶל יְהֹוָ֗ה וַיֹּ֨אמֶר אֵלָ֜יו כֹּֽה־אָמַ֤ר הַמֶּ֙לֶךְ֙ צֵ֔א וַיֹּ֥אמֶֽר ׀ לֹ֖א כִּ֣י פֹ֣ה אָמ֑וּת וַיָּ֨שֶׁב בְּנָיָ֤הוּ אֶת־הַמֶּ֙לֶךְ֙ דָּבָ֣ר לֵאמֹ֔ר כֹּֽה־דִבֶּ֥ר יוֹאָ֖ב וְכֹ֥ה עָנָֽנִי׃
 
 
 And Benoyohu came to the Tent of Adonoy, and said to him, “The king has said, ‘Go out.’ ” And he said, “No, for here will I die.” And Benoyohu brought back word to the king, saying, “This is what Yoav said, and this is what he answered me.”
@@ -944,7 +944,7 @@ And Benoyohu came to the Tent of Adonoy, and said to him, “The king has said, 
 [https://torahapp.org/share/book/I%20Kings/r/2:31](https://torahapp.org/share/book/I%20Kings/r/2:31)
 
 
-וַיֹּ֧אמֶר ל֣וֹ הַמֶּ֗לֶךְ עֲשֵׂה֙ כַּאֲשֶׁ֣ר דִּבֶּ֔ר וּפְגַע־בּ֖וֹ וּקְבַרְתּ֑וֹ וַהֲסִירֹ֣תָ**׀** דְּמֵ֣י חִנָּ֗ם אֲשֶׁר֙ שָׁפַ֣ךְ יוֹאָ֔ב מֵעָלַ֕י וּמֵעַ֖ל בֵּ֥ית אָבִֽי׃
+וַיֹּ֧אמֶר ל֣וֹ הַמֶּ֗לֶךְ עֲשֵׂה֙ כַּאֲשֶׁ֣ר דִּבֶּ֔ר וּפְגַע־בּ֖וֹ וּקְבַרְתּ֑וֹ וַהֲסִירֹ֣תָ **׀** דְּמֵ֣י חִנָּ֗ם אֲשֶׁר֙ שָׁפַ֣ךְ יוֹאָ֔ב מֵעָלַ֕י וּמֵעַ֖ל בֵּ֥ית אָבִֽי׃
 
 
 And the king said to him, “Do as he said, strike him and bury him. Thus you will remove the innocent blood that Yoav spilled, from me and from my father’s house.
@@ -1010,7 +1010,7 @@ And the king sent and summoned Shimi and said to him, “Build a house for yours
 [https://torahapp.org/share/book/I%20Kings/r/2:37](https://torahapp.org/share/book/I%20Kings/r/2:37)
 
 
-וְהָיָ֣ה**׀** בְּי֣וֹם צֵאתְךָ֗ וְעָֽבַרְתָּ֙ אֶת־נַ֣חַל קִדְר֔וֹן יָדֹ֥עַ תֵּדַ֖ע כִּ֣י מ֣וֹת תָּמ֑וּת דָּמְךָ֖ יִהְיֶ֥ה בְרֹאשֶֽׁךָ׃
+וְהָיָ֣ה **׀** בְּי֣וֹם צֵאתְךָ֗ וְעָֽבַרְתָּ֙ אֶת־נַ֣חַל קִדְר֔וֹן יָדֹ֥עַ תֵּדַ֖ע כִּ֣י מ֣וֹת תָּמ֑וּת דָּמְךָ֖ יִהְיֶ֥ה בְרֹאשֶֽׁךָ׃
 
 
 And on the day you go out, and cross over the Kidron Brook, know for sure that you will die, your blood will be on your head.”
@@ -1021,7 +1021,7 @@ And on the day you go out, and cross over the Kidron Brook, know for sure that y
 [https://torahapp.org/share/book/I%20Kings/r/2:38](https://torahapp.org/share/book/I%20Kings/r/2:38)
 
 
-וַיֹּ֨אמֶר שִׁמְעִ֤י לַמֶּ֙לֶךְ֙ ט֣וֹב הַדָּבָ֔ר כַּאֲשֶׁ֤ר דִּבֶּר֙ אֲדֹנִ֣י הַמֶּ֔לֶךְ כֵּ֖ן יַעֲשֶׂ֣ה עַבְדֶּ֑ךָ וַיֵּ֧שֶׁב שִׁמְעִ֛י בִּירוּשָׁלַ֖͏ִם יָמִ֥ים רַבִּֽים׃{ס}
+וַיֹּ֨אמֶר שִׁמְעִ֤י לַמֶּ֙לֶךְ֙ ט֣וֹב הַדָּבָ֔ר כַּאֲשֶׁ֤ר דִּבֶּר֙ אֲדֹנִ֣י הַמֶּ֔לֶךְ כֵּ֖ן יַעֲשֶׂ֣ה עַבְדֶּ֑ךָ וַיֵּ֧שֶׁב שִׁמְעִ֛י בִּירוּשָׁלַ֖͏ִם יָמִ֥ים רַבִּֽים׃ {ס}
 
 
 And Shimi said to the king, “It is good what you say; as my master, the king, has said, so will your servant do.” And so Shimi lived in Yerusholayim many days.
@@ -1043,7 +1043,7 @@ And it was at the end of three years, that two of Shimi’s slaves ran away to O
 [https://torahapp.org/share/book/I%20Kings/r/2:40](https://torahapp.org/share/book/I%20Kings/r/2:40)
 
 
-וַיָּ֣קׇם שִׁמְעִ֗י וַֽיַּחֲבֹשׁ֙ אֶת־חֲמֹר֔וֹ וַיֵּ֤לֶךְ גַּ֙תָה֙ אֶל־אָכִ֔ישׁ לְבַקֵּ֖שׁ אֶת־עֲבָדָ֑יו וַיֵּ֣לֶךְ שִׁמְעִ֔י וַיָּבֵ֥א אֶת־עֲבָדָ֖יו מִגַּֽת׃{ס}
+וַיָּ֣קׇם שִׁמְעִ֗י וַֽיַּחֲבֹשׁ֙ אֶת־חֲמֹר֔וֹ וַיֵּ֤לֶךְ גַּ֙תָה֙ אֶל־אָכִ֔ישׁ לְבַקֵּ֖שׁ אֶת־עֲבָדָ֑יו וַיֵּ֣לֶךְ שִׁמְעִ֔י וַיָּבֵ֥א אֶת־עֲבָדָ֖יו מִגַּֽת׃ {ס}
 
 
 And Shimi got up and saddled his donkey, and went to Gas to Ochish to look for his slaves. And so Shimi went and brought back his slaves from Gas.
@@ -1134,7 +1134,7 @@ Shlomo became the son-in-law of Pharaoh, the king of Egypt. he married the daugh
 [https://torahapp.org/share/book/I%20Kings/r/3:2](https://torahapp.org/share/book/I%20Kings/r/3:2)
 
 
-רַ֣ק הָעָ֔ם מְזַבְּחִ֖ים בַּבָּמ֑וֹת כִּ֠י לֹֽא־נִבְנָ֥ה בַ֙יִת֙ לְשֵׁ֣ם יְהֹוָ֔ה עַ֖ד הַיָּמִ֥ים הָהֵֽם׃{פ}
+רַ֣ק הָעָ֔ם מְזַבְּחִ֖ים בַּבָּמ֑וֹת כִּ֠י לֹֽא־נִבְנָ֥ה בַ֙יִת֙ לְשֵׁ֣ם יְהֹוָ֔ה עַ֖ד הַיָּמִ֥ים הָהֵֽם׃ {פ}
 
 
 However, the people still sacrificed on improvised altars, for a house had not yet been built to the Name of Adonoy until those days.
@@ -1244,7 +1244,7 @@ And God said to him, “Because you asked for this thing and did not ask for you
 [https://torahapp.org/share/book/I%20Kings/r/3:12](https://torahapp.org/share/book/I%20Kings/r/3:12)
 
 
-הִנֵּ֥ה עָשִׂ֖יתִי כִּדְבָרֶ֑יךָ הִנֵּ֣ה**׀** נָתַ֣תִּֽי לְךָ֗ לֵ֚ב חָכָ֣ם וְנָב֔וֹן אֲשֶׁ֤ר כָּמ֙וֹךָ֙ לֹא־הָיָ֣ה לְפָנֶ֔יךָ וְאַחֲרֶ֖יךָ לֹא־יָק֥וּם כָּמֽוֹךָ׃
+הִנֵּ֥ה עָשִׂ֖יתִי כִּדְבָרֶ֑יךָ הִנֵּ֣ה **׀** נָתַ֣תִּֽי לְךָ֗ לֵ֚ב חָכָ֣ם וְנָב֔וֹן אֲשֶׁ֤ר כָּמ֙וֹךָ֙ לֹא־הָיָ֣ה לְפָנֶ֔יךָ וְאַחֲרֶ֖יךָ לֹא־יָק֥וּם כָּמֽוֹךָ׃
 
 
 Behold I have done according to your words. Behold I have given you a wise and understanding heart the likes of which never existed before you nor will there arise like you after you.
@@ -1266,7 +1266,7 @@ And also that for which you did not ask, I have given you, both wealth and honor
 [https://torahapp.org/share/book/I%20Kings/r/3:14](https://torahapp.org/share/book/I%20Kings/r/3:14)
 
 
-וְאִ֣ם**׀** תֵּלֵ֣ךְ בִּדְרָכַ֗י לִשְׁמֹ֤ר חֻקַּי֙ וּמִצְוֺתַ֔י כַּאֲשֶׁ֥ר הָלַ֖ךְ דָּוִ֣יד אָבִ֑יךָ וְהַאֲרַכְתִּ֖י אֶת־יָמֶֽיךָ׃{ס}
+וְאִ֣ם **׀** תֵּלֵ֣ךְ בִּדְרָכַ֗י לִשְׁמֹ֤ר חֻקַּי֙ וּמִצְוֺתַ֔י כַּאֲשֶׁ֥ר הָלַ֖ךְ דָּוִ֣יד אָבִ֑יךָ וְהַאֲרַכְתִּ֖י אֶת־יָמֶֽיךָ׃ {ס}
 
 
 And if you will go in My ways, to preserve My statutes and My commandments as your father, Dovid, walked, I will lengthen your days.
@@ -1277,7 +1277,7 @@ And if you will go in My ways, to preserve My statutes and My commandments as yo
 [https://torahapp.org/share/book/I%20Kings/r/3:15](https://torahapp.org/share/book/I%20Kings/r/3:15)
 
 
-וַיִּקַ֥ץ שְׁלֹמֹ֖ה וְהִנֵּ֣ה חֲל֑וֹם וַיָּב֨וֹא יְרוּשָׁלַ֜͏ִם וַֽיַּעֲמֹ֣ד**׀** לִפְנֵ֣י**׀** אֲר֣וֹן בְּרִית־אֲדֹנָ֗י וַיַּ֤עַל עֹלוֹת֙ וַיַּ֣עַשׂ שְׁלָמִ֔ים וַיַּ֥עַשׂ מִשְׁתֶּ֖ה לְכׇל־עֲבָדָֽיו׃{פ}
+וַיִּקַ֥ץ שְׁלֹמֹ֖ה וְהִנֵּ֣ה חֲל֑וֹם וַיָּב֨וֹא יְרוּשָׁלַ֜͏ִם וַֽיַּעֲמֹ֣ד **׀** לִפְנֵ֣י **׀** אֲר֣וֹן בְּרִית־אֲדֹנָ֗י וַיַּ֤עַל עֹלוֹת֙ וַיַּ֣עַשׂ שְׁלָמִ֔ים וַיַּ֥עַשׂ מִשְׁתֶּ֖ה לְכׇל־עֲבָדָֽיו׃ {פ}
 
 
 Shlomo woke up and behold it was a dream. he came to Yerusholayim and stood before the Ark of the Covenant of God, and he offered burnt offerings, and slaughtered peace offerings; and made a feast for all his servants.
@@ -1365,7 +1365,7 @@ The other woman said, “It is not so. My son is the live one and your son is th
 [https://torahapp.org/share/book/I%20Kings/r/3:23](https://torahapp.org/share/book/I%20Kings/r/3:23)
 
 
-וַיֹּ֣אמֶר הַמֶּ֔לֶךְ זֹ֣את אֹמֶ֔רֶת זֶה־בְּנִ֥י הַחַ֖י וּבְנֵ֣ךְ הַמֵּ֑ת וְזֹ֤את אֹמֶ֙רֶת֙ לֹ֣א כִ֔י בְּנֵ֥ךְ הַמֵּ֖ת וּבְנִ֥י הֶחָֽי׃{פ}
+וַיֹּ֣אמֶר הַמֶּ֔לֶךְ זֹ֣את אֹמֶ֔רֶת זֶה־בְּנִ֥י הַחַ֖י וּבְנֵ֣ךְ הַמֵּ֑ת וְזֹ֤את אֹמֶ֙רֶת֙ לֹ֣א כִ֔י בְּנֵ֥ךְ הַמֵּ֖ת וּבְנִ֥י הֶחָֽי׃ {פ}
 
 
 The king said, “This one says,, ‘This is my son who is alive and your son is the dead one;’ and this one says, ‘it is not so, for your son is the dead one, and my son is the live one.’ ”
@@ -1398,7 +1398,7 @@ And the king said, “Divide the living child in two, and give half to one and h
 [https://torahapp.org/share/book/I%20Kings/r/3:26](https://torahapp.org/share/book/I%20Kings/r/3:26)
 
 
-וַתֹּ֣אמֶר הָאִשָּׁה֩ אֲשֶׁר־בְּנָ֨הּ הַחַ֜י אֶל־הַמֶּ֗לֶךְ כִּֽי־נִכְמְר֣וּ רַחֲמֶ֘יהָ֮ עַל־בְּנָהּ֒ וַתֹּ֣אמֶר**׀** בִּ֣י אֲדֹנִ֗י תְּנוּ־לָהּ֙ אֶת־הַיָּל֣וּד הַחַ֔י וְהָמֵ֖ת אַל־תְּמִיתֻ֑הוּ וְזֹ֣את אֹמֶ֗רֶת גַּם־לִ֥י גַם־לָ֛ךְ לֹ֥א יִהְיֶ֖ה גְּזֹֽרוּ׃
+וַתֹּ֣אמֶר הָאִשָּׁה֩ אֲשֶׁר־בְּנָ֨הּ הַחַ֜י אֶל־הַמֶּ֗לֶךְ כִּֽי־נִכְמְר֣וּ רַחֲמֶ֘יהָ֮ עַל־בְּנָהּ֒ וַתֹּ֣אמֶר **׀** בִּ֣י אֲדֹנִ֗י תְּנוּ־לָהּ֙ אֶת־הַיָּל֣וּד הַחַ֔י וְהָמֵ֖ת אַל־תְּמִיתֻ֑הוּ וְזֹ֣את אֹמֶ֗רֶת גַּם־לִ֥י גַם־לָ֛ךְ לֹ֥א יִהְיֶ֖ה גְּזֹֽרוּ׃
 
 
 The woman whose son was the live one said to the king, for her compassion for her son was aroused, and she said, “Please my master, give her the live child, and do not kill him.” But this [the other] one said, “It shall be neither mine nor yours, divide him.”
@@ -1409,7 +1409,7 @@ The woman whose son was the live one said to the king, for her compassion for he
 [https://torahapp.org/share/book/I%20Kings/r/3:27](https://torahapp.org/share/book/I%20Kings/r/3:27)
 
 
-וַיַּ֨עַן הַמֶּ֜לֶךְ וַיֹּ֗אמֶר תְּנוּ־לָהּ֙ אֶת־הַיָּל֣וּד הַחַ֔י וְהָמֵ֖ת לֹ֣א תְמִיתֻ֑הוּ הִ֖יא אִמּֽוֹ׃{ס}
+וַיַּ֨עַן הַמֶּ֜לֶךְ וַיֹּ֗אמֶר תְּנוּ־לָהּ֙ אֶת־הַיָּל֣וּד הַחַ֔י וְהָמֵ֖ת לֹ֣א תְמִיתֻ֑הוּ הִ֖יא אִמּֽוֹ׃ {ס}
 
 
 The king declared and said, “Give her the live child, and do not kill him. She is his mother.”
@@ -1420,7 +1420,7 @@ The king declared and said, “Give her the live child, and do not kill him. She
 [https://torahapp.org/share/book/I%20Kings/r/3:28](https://torahapp.org/share/book/I%20Kings/r/3:28)
 
 
-וַיִּשְׁמְע֣וּ כׇל־יִשְׂרָאֵ֗ל אֶת־הַמִּשְׁפָּט֙ אֲשֶׁ֣ר שָׁפַ֣ט הַמֶּ֔לֶךְ וַיִּֽרְא֖וּ מִפְּנֵ֣י הַמֶּ֑לֶךְ כִּ֣י רָא֔וּ כִּֽי־חׇכְמַ֧ת אֱלֹהִ֛ים בְּקִרְבּ֖וֹ לַעֲשׂ֥וֹת מִשְׁפָּֽט׃{ס}
+וַיִּשְׁמְע֣וּ כׇל־יִשְׂרָאֵ֗ל אֶת־הַמִּשְׁפָּט֙ אֲשֶׁ֣ר שָׁפַ֣ט הַמֶּ֔לֶךְ וַיִּֽרְא֖וּ מִפְּנֵ֣י הַמֶּ֑לֶךְ כִּ֣י רָא֔וּ כִּֽי־חׇכְמַ֧ת אֱלֹהִ֛ים בְּקִרְבּ֖וֹ לַעֲשׂ֥וֹת מִשְׁפָּֽט׃ {ס}
 
 
 And all of Yisroel heard the judgement that the king had judged and they feared the king; for they saw that the wisdom of God was within him to do justice.
@@ -1434,7 +1434,7 @@ And all of Yisroel heard the judgement that the king had judged and they feared 
 [https://torahapp.org/share/book/I%20Kings/r/4:1](https://torahapp.org/share/book/I%20Kings/r/4:1)
 
 
-וַֽיְהִי֙ הַמֶּ֣לֶךְ שְׁלֹמֹ֔ה מֶ֖לֶךְ עַל־כׇּל־יִשְׂרָאֵֽל׃{ס}
+וַֽיְהִי֙ הַמֶּ֣לֶךְ שְׁלֹמֹ֔ה מֶ֖לֶךְ עַל־כׇּל־יִשְׂרָאֵֽל׃ {ס}
 
 
 Shlomo Hamelech was king over all of Yisroel.
@@ -1445,7 +1445,7 @@ Shlomo Hamelech was king over all of Yisroel.
 [https://torahapp.org/share/book/I%20Kings/r/4:2](https://torahapp.org/share/book/I%20Kings/r/4:2)
 
 
-וְאֵ֥לֶּה הַשָּׂרִ֖ים אֲשֶׁר־ל֑וֹ עֲזַרְיָ֥הוּ בֶן־צָד֖וֹק הַכֹּהֵֽן׃{ס}
+וְאֵ֥לֶּה הַשָּׂרִ֖ים אֲשֶׁר־ל֑וֹ עֲזַרְיָ֥הוּ בֶן־צָד֖וֹק הַכֹּהֵֽן׃ {ס}
 
 
 These were the officials that he had: Azaryohu, the son of Tzodok, the *kohein.*
@@ -1456,7 +1456,7 @@ These were the officials that he had: Azaryohu, the son of Tzodok, the *kohein.*
 [https://torahapp.org/share/book/I%20Kings/r/4:3](https://torahapp.org/share/book/I%20Kings/r/4:3)
 
 
-אֱלִיחֹ֧רֶף וַאֲחִיָּ֛ה בְּנֵ֥י שִׁישָׁ֖א סֹפְרִ֑ים{ס}יְהוֹשָׁפָ֥ט בֶּן־אֲחִיל֖וּד הַמַּזְכִּֽיר׃{ס}
+אֱלִיחֹ֧רֶף וַאֲחִיָּ֛ה בְּנֵ֥י שִׁישָׁ֖א סֹפְרִ֑ים {ס} יְהוֹשָׁפָ֥ט בֶּן־אֲחִיל֖וּד הַמַּזְכִּֽיר׃ {ס}
 
 
 Elichoref and Achiyoh, the sons of Shisha, were scribes. Yehoshofat, son of Achilud, was the secretary.
@@ -1467,7 +1467,7 @@ Elichoref and Achiyoh, the sons of Shisha, were scribes. Yehoshofat, son of Achi
 [https://torahapp.org/share/book/I%20Kings/r/4:4](https://torahapp.org/share/book/I%20Kings/r/4:4)
 
 
-וּבְנָיָ֥הוּ בֶן־יְהוֹיָדָ֖ע עַל־הַצָּבָ֑א{ס}וְצָד֥וֹק וְאֶבְיָתָ֖ר כֹּהֲנִֽים׃{ס}
+וּבְנָיָ֥הוּ בֶן־יְהוֹיָדָ֖ע עַל־הַצָּבָ֑א {ס} וְצָד֥וֹק וְאֶבְיָתָ֖ר כֹּהֲנִֽים׃ {ס}
 
 
 Benoyohu ben Yehoyodoh was chief of the army, and Tzodok and Evyosor were *Kohanim.*
@@ -1478,7 +1478,7 @@ Benoyohu ben Yehoyodoh was chief of the army, and Tzodok and Evyosor were *Kohan
 [https://torahapp.org/share/book/I%20Kings/r/4:5](https://torahapp.org/share/book/I%20Kings/r/4:5)
 
 
-וַעֲזַרְיָ֥הוּ בֶן־נָתָ֖ן עַל־הַנִּצָּבִ֑ים{ס}וְזָב֧וּד בֶּן־נָתָ֛ן כֹּהֵ֖ן רֵעֶ֥ה הַמֶּֽלֶךְ׃{ס}
+וַעֲזַרְיָ֥הוּ בֶן־נָתָ֖ן עַל־הַנִּצָּבִ֑ים {ס} וְזָב֧וּד בֶּן־נָתָ֛ן כֹּהֵ֖ן רֵעֶ֥ה הַמֶּֽלֶךְ׃ {ס}
 
 
 Azaryohu ben Noson was over the officers, and Zovud ben Noson was chief official, and confidant of the king.
@@ -1489,7 +1489,7 @@ Azaryohu ben Noson was over the officers, and Zovud ben Noson was chief official
 [https://torahapp.org/share/book/I%20Kings/r/4:6](https://torahapp.org/share/book/I%20Kings/r/4:6)
 
 
-וַאֲחִישָׁ֖ר עַל־הַבָּ֑יִת{ס}וַאֲדֹנִירָ֥ם בֶּן־עַבְדָּ֖א עַל־הַמַּֽס׃{ס}
+וַאֲחִישָׁ֖ר עַל־הַבָּ֑יִת {ס} וַאֲדֹנִירָ֥ם בֶּן־עַבְדָּ֖א עַל־הַמַּֽס׃ {ס}
 
 
 Achishor was over the household, and Adonirom ben Avdoh was the tax commisoner.
@@ -1500,7 +1500,7 @@ Achishor was over the household, and Adonirom ben Avdoh was the tax commisoner.
 [https://torahapp.org/share/book/I%20Kings/r/4:7](https://torahapp.org/share/book/I%20Kings/r/4:7)
 
 
-וְלִשְׁלֹמֹ֞ה שְׁנֵים־עָשָׂ֤ר נִצָּבִים֙ עַל־כׇּל־יִשְׂרָאֵ֔ל וְכִלְכְּל֥וּ אֶת־הַמֶּ֖לֶךְ וְאֶת־בֵּית֑וֹ חֹ֧דֶשׁ בַּשָּׁנָ֛ה יִהְיֶ֥ה עַל־[הָאֶחָ֖ד] (אחד) לְכַלְכֵּֽל׃{ס}
+וְלִשְׁלֹמֹ֞ה שְׁנֵים־עָשָׂ֤ר נִצָּבִים֙ עַל־כׇּל־יִשְׂרָאֵ֔ל וְכִלְכְּל֥וּ אֶת־הַמֶּ֖לֶךְ וְאֶת־בֵּית֑וֹ חֹ֧דֶשׁ בַּשָּׁנָ֛ה יִהְיֶ֥ה עַל־[הָאֶחָ֖ד] (אחד) לְכַלְכֵּֽל׃ {ס}
 
 
 Shlomo had twelve officers over [the various divisions] of all Yisroel and they provided sustenance for the king and for his household. For one month a year each of them had to provide sustenance.
@@ -1511,7 +1511,7 @@ Shlomo had twelve officers over [the various divisions] of all Yisroel and they 
 [https://torahapp.org/share/book/I%20Kings/r/4:8](https://torahapp.org/share/book/I%20Kings/r/4:8)
 
 
-וְאֵ֣לֶּה שְׁמוֹתָ֔ם בֶּן־ח֖וּר בְּהַ֥ר אֶפְרָֽיִם׃{ס}
+וְאֵ֣לֶּה שְׁמוֹתָ֔ם בֶּן־ח֖וּר בְּהַ֥ר אֶפְרָֽיִם׃ {ס}
 
 
 And these are their names: Ben Chur in the hills of Ephrayim.
@@ -1522,7 +1522,7 @@ And these are their names: Ben Chur in the hills of Ephrayim.
 [https://torahapp.org/share/book/I%20Kings/r/4:9](https://torahapp.org/share/book/I%20Kings/r/4:9)
 
 
-בֶּן־דֶּ֛קֶר בְּמָקַ֥ץ וּבְשַׁעַלְבִ֖ים וּבֵ֣ית שָׁ֑מֶשׁ וְאֵיל֖וֹן בֵּ֥ית חָנָֽן׃{ס}
+בֶּן־דֶּ֛קֶר בְּמָקַ֥ץ וּבְשַׁעַלְבִ֖ים וּבֵ֣ית שָׁ֑מֶשׁ וְאֵיל֖וֹן בֵּ֥ית חָנָֽן׃ {ס}
 
 
 Ben Deker in Mokatz, and Shaalvim, in Beis Shemesh, and in Eilon Beis Chonon.
@@ -1533,7 +1533,7 @@ Ben Deker in Mokatz, and Shaalvim, in Beis Shemesh, and in Eilon Beis Chonon.
 [https://torahapp.org/share/book/I%20Kings/r/4:10](https://torahapp.org/share/book/I%20Kings/r/4:10)
 
 
-בֶּן־חֶ֖סֶד בָּאֲרֻבּ֑וֹת ל֥וֹ שֹׂכֹ֖ה וְכׇל־אֶ֥רֶץ חֵֽפֶר׃{ס}
+בֶּן־חֶ֖סֶד בָּאֲרֻבּ֑וֹת ל֥וֹ שֹׂכֹ֖ה וְכׇל־אֶ֥רֶץ חֵֽפֶר׃ {ס}
 
 
 Ben Chesed in Arubos; his responsibilty included Sochoh, and the entire land of Cheifer.
@@ -1544,7 +1544,7 @@ Ben Chesed in Arubos; his responsibilty included Sochoh, and the entire land of 
 [https://torahapp.org/share/book/I%20Kings/r/4:11](https://torahapp.org/share/book/I%20Kings/r/4:11)
 
 
-בֶּן־אֲבִינָדָ֖ב כׇּל־נָ֣פַת דֹּ֑אר טָפַת֙ בַּת־שְׁלֹמֹ֔ה הָ֥יְתָה לּ֖וֹ לְאִשָּֽׁה׃{ס}
+בֶּן־אֲבִינָדָ֖ב כׇּל־נָ֣פַת דֹּ֑אר טָפַת֙ בַּת־שְׁלֹמֹ֔ה הָ֥יְתָה לּ֖וֹ לְאִשָּֽׁה׃ {ס}
 
 
 Ben Avinodov all of Nofas-dor; Tofas, the daughter of Shlomo was his wife.
@@ -1555,7 +1555,7 @@ Ben Avinodov all of Nofas-dor; Tofas, the daughter of Shlomo was his wife.
 [https://torahapp.org/share/book/I%20Kings/r/4:12](https://torahapp.org/share/book/I%20Kings/r/4:12)
 
 
-בַּֽעֲנָא֙ בֶּן־אֲחִיל֔וּד תַּעְנַ֖ךְ וּמְגִדּ֑וֹ וְכׇל־בֵּ֣ית שְׁאָ֡ן אֲשֶׁר֩ אֵ֨צֶל צָרְתַ֜נָה מִתַּ֣חַת לְיִזְרְעֶ֗אל מִבֵּ֤ית שְׁאָן֙ עַ֚ד אָבֵ֣ל מְחוֹלָ֔ה עַ֖ד מֵעֵ֥בֶר לְיׇקְמְעָֽם׃{ס}
+בַּֽעֲנָא֙ בֶּן־אֲחִיל֔וּד תַּעְנַ֖ךְ וּמְגִדּ֑וֹ וְכׇל־בֵּ֣ית שְׁאָ֡ן אֲשֶׁר֩ אֵ֨צֶל צָרְתַ֜נָה מִתַּ֣חַת לְיִזְרְעֶ֗אל מִבֵּ֤ית שְׁאָן֙ עַ֚ד אָבֵ֣ל מְחוֹלָ֔ה עַ֖ד מֵעֵ֥בֶר לְיׇקְמְעָֽם׃ {ס}
 
 
 Baanoh ben Achiluds responsibility was Tanaach and Megido, all of Beis-sheon which is near Tzorsano, below Yizrael, from Beis-sheon to Oveil-Mecholoh, until across from Yokmoom.
@@ -1566,7 +1566,7 @@ Baanoh ben Achiluds responsibility was Tanaach and Megido, all of Beis-sheon whi
 [https://torahapp.org/share/book/I%20Kings/r/4:13](https://torahapp.org/share/book/I%20Kings/r/4:13)
 
 
-בֶּן־גֶּ֖בֶר בְּרָמֹ֣ת גִּלְעָ֑ד ל֡וֹ חַוֺּת֩ יָאִ֨יר בֶּן־מְנַשֶּׁ֜ה אֲשֶׁ֣ר בַּגִּלְעָ֗ד ל֚וֹ חֶ֤בֶל אַרְגֹּב֙ אֲשֶׁ֣ר בַּבָּשָׁ֔ן שִׁשִּׁים֙ עָרִ֣ים גְּדֹל֔וֹת חוֹמָ֖ה וּבְרִ֥יחַ נְחֹֽשֶׁת׃{ס}
+בֶּן־גֶּ֖בֶר בְּרָמֹ֣ת גִּלְעָ֑ד ל֡וֹ חַוֺּת֩ יָאִ֨יר בֶּן־מְנַשֶּׁ֜ה אֲשֶׁ֣ר בַּגִּלְעָ֗ד ל֚וֹ חֶ֤בֶל אַרְגֹּב֙ אֲשֶׁ֣ר בַּבָּשָׁ֔ן שִׁשִּׁים֙ עָרִ֣ים גְּדֹל֔וֹת חוֹמָ֖ה וּבְרִ֥יחַ נְחֹֽשֶׁת׃ {ס}
 
 
 Ben Gever in Ramos Gilod; his responsibility included: the villages of Yahir ben Menashe, which is in Gilod. He was also responsible for the Argov region; which is in Boshon, sixty great cities with walls and bronze bars.
@@ -1577,7 +1577,7 @@ Ben Gever in Ramos Gilod; his responsibility included: the villages of Yahir ben
 [https://torahapp.org/share/book/I%20Kings/r/4:14](https://torahapp.org/share/book/I%20Kings/r/4:14)
 
 
-אֲחִינָדָ֥ב בֶּן־עִדֹּ֖א מַחֲנָֽיְמָה׃{ס}
+אֲחִינָדָ֥ב בֶּן־עִדֹּ֖א מַחֲנָֽיְמָה׃ {ס}
 
 
 Achinodov ben Edoh had Machanayim.
@@ -1588,7 +1588,7 @@ Achinodov ben Edoh had Machanayim.
 [https://torahapp.org/share/book/I%20Kings/r/4:15](https://torahapp.org/share/book/I%20Kings/r/4:15)
 
 
-אֲחִימַ֖עַץ בְּנַפְתָּלִ֑י גַּם־ה֗וּא לָקַ֛ח אֶת־בָּשְׂמַ֥ת בַּת־שְׁלֹמֹ֖ה לְאִשָּֽׁה׃{ס}
+אֲחִימַ֖עַץ בְּנַפְתָּלִ֑י גַּם־ה֗וּא לָקַ֛ח אֶת־בָּשְׂמַ֥ת בַּת־שְׁלֹמֹ֖ה לְאִשָּֽׁה׃ {ס}
 
 
 Achimaatz was in Naftoli. He also took Bosmas, the daughter of Shlomo, as a wife.
@@ -1599,7 +1599,7 @@ Achimaatz was in Naftoli. He also took Bosmas, the daughter of Shlomo, as a wife
 [https://torahapp.org/share/book/I%20Kings/r/4:16](https://torahapp.org/share/book/I%20Kings/r/4:16)
 
 
-בַּֽעֲנָא֙ בֶּן־חוּשָׁ֔י בְּאָשֵׁ֖ר וּבְעָלֽוֹת׃{ס}
+בַּֽעֲנָא֙ בֶּן־חוּשָׁ֔י בְּאָשֵׁ֖ר וּבְעָלֽוֹת׃ {ס}
 
 
 Baanoh ben Chushai in Osheir and in Olos.
@@ -1610,7 +1610,7 @@ Baanoh ben Chushai in Osheir and in Olos.
 [https://torahapp.org/share/book/I%20Kings/r/4:17](https://torahapp.org/share/book/I%20Kings/r/4:17)
 
 
-יְהוֹשָׁפָ֥ט בֶּן־פָּר֖וּחַ בְּיִשָּׂשכָֽר׃{ס}
+יְהוֹשָׁפָ֥ט בֶּן־פָּר֖וּחַ בְּיִשָּׂשכָֽר׃ {ס}
 
 
 Yehoshofot ben Paruach was in Yessocher.
@@ -1621,7 +1621,7 @@ Yehoshofot ben Paruach was in Yessocher.
 [https://torahapp.org/share/book/I%20Kings/r/4:18](https://torahapp.org/share/book/I%20Kings/r/4:18)
 
 
-שִׁמְעִ֥י בֶן־אֵלָ֖א בְּבִנְיָמִֽן׃{ס}
+שִׁמְעִ֥י בֶן־אֵלָ֖א בְּבִנְיָמִֽן׃ {ס}
 
 
 Shimi ben Eiloh was in Binyomin.
@@ -1632,7 +1632,7 @@ Shimi ben Eiloh was in Binyomin.
 [https://torahapp.org/share/book/I%20Kings/r/4:19](https://torahapp.org/share/book/I%20Kings/r/4:19)
 
 
-גֶּ֥בֶר בֶּן־אֻרִ֖י בְּאֶ֣רֶץ גִּלְעָ֑ד אֶ֜רֶץ סִיח֣וֹן**׀** מֶ֣לֶךְ הָאֱמֹרִ֗י וְעֹג֙ מֶ֣לֶךְ הַבָּשָׁ֔ן וּנְצִ֥יב אֶחָ֖ד אֲשֶׁ֥ר בָּאָֽרֶץ׃
+גֶּ֥בֶר בֶּן־אֻרִ֖י בְּאֶ֣רֶץ גִּלְעָ֑ד אֶ֜רֶץ סִיח֣וֹן **׀** מֶ֣לֶךְ הָאֱמֹרִ֗י וְעֹג֙ מֶ֣לֶךְ הַבָּשָׁ֔ן וּנְצִ֥יב אֶחָ֖ד אֲשֶׁ֥ר בָּאָֽרֶץ׃
 
 
 Gever ben Uri in the land of Gilod, the land of Sichon, king of the Emorites, and Og, king of Boshon, and one officer over the land.
@@ -1657,7 +1657,7 @@ Yehudah and Yisroel were many, like the sand along the sea in multitude; eating 
 [https://torahapp.org/share/book/I%20Kings/r/5:1](https://torahapp.org/share/book/I%20Kings/r/5:1)
 
 
-וּשְׁלֹמֹ֗ה הָיָ֤ה מוֹשֵׁל֙ בְּכׇל־הַמַּמְלָכ֔וֹת מִן־הַנָּהָר֙ אֶ֣רֶץ פְּלִשְׁתִּ֔ים וְעַ֖ד גְּב֣וּל מִצְרָ֑יִם מַגִּשִׁ֥ים מִנְחָ֛ה וְעֹבְדִ֥ים אֶת־שְׁלֹמֹ֖ה כׇּל־יְמֵ֥י חַיָּֽיו׃{פ}
+וּשְׁלֹמֹ֗ה הָיָ֤ה מוֹשֵׁל֙ בְּכׇל־הַמַּמְלָכ֔וֹת מִן־הַנָּהָר֙ אֶ֣רֶץ פְּלִשְׁתִּ֔ים וְעַ֖ד גְּב֣וּל מִצְרָ֑יִם מַגִּשִׁ֥ים מִנְחָ֛ה וְעֹבְדִ֥ים אֶת־שְׁלֹמֹ֖ה כׇּל־יְמֵ֥י חַיָּֽיו׃ {פ}
 
 
 Shlomo ruled over all the kingdoms, from the [Euphrates] river to the land of the Pelishtim, to the border of Mitzrayim. They brought gifts and served Shlomo all the days of his life.
@@ -1690,7 +1690,7 @@ Ten fat oxen, twenty pastured oxen and one hundred sheep. In addition to gazelle
 [https://torahapp.org/share/book/I%20Kings/r/5:4](https://torahapp.org/share/book/I%20Kings/r/5:4)
 
 
-כִּי־ה֞וּא רֹדֶ֣ה**׀** בְּכׇל־עֵ֣בֶר הַנָּהָ֗ר מִתִּפְסַח֙ וְעַד־עַזָּ֔ה בְּכׇל־מַלְכֵ֖י עֵ֣בֶר הַנָּהָ֑ר וְשָׁל֗וֹם הָ֥יָה ל֛וֹ מִכׇּל־עֲבָרָ֖יו מִסָּבִֽיב׃
+כִּי־ה֞וּא רֹדֶ֣ה **׀** בְּכׇל־עֵ֣בֶר הַנָּהָ֗ר מִתִּפְסַח֙ וְעַד־עַזָּ֔ה בְּכׇל־מַלְכֵ֖י עֵ֣בֶר הַנָּהָ֑ר וְשָׁל֗וֹם הָ֥יָה ל֛וֹ מִכׇּל־עֲבָרָ֖יו מִסָּבִֽיב׃
 
 
 For he ruled over the entire side of the river, from Tifsach to Aza, over all the kings of this side of the river. He enjoyed peace on all sides all around.
@@ -1701,7 +1701,7 @@ For he ruled over the entire side of the river, from Tifsach to Aza, over all th
 [https://torahapp.org/share/book/I%20Kings/r/5:5](https://torahapp.org/share/book/I%20Kings/r/5:5)
 
 
-וַיֵּ֩שֶׁב֩ יְהוּדָ֨ה וְיִשְׂרָאֵ֜ל לָבֶ֗טַח אִ֣ישׁ תַּ֤חַת גַּפְנוֹ֙ וְתַ֣חַת תְּאֵנָת֔וֹ מִדָּ֖ן וְעַד־בְּאֵ֣ר שָׁ֑בַע כֹּ֖ל יְמֵ֥י שְׁלֹמֹֽה׃{ס}
+וַיֵּ֩שֶׁב֩ יְהוּדָ֨ה וְיִשְׂרָאֵ֜ל לָבֶ֗טַח אִ֣ישׁ תַּ֤חַת גַּפְנוֹ֙ וְתַ֣חַת תְּאֵנָת֔וֹ מִדָּ֖ן וְעַד־בְּאֵ֣ר שָׁ֑בַע כֹּ֖ל יְמֵ֥י שְׁלֹמֹֽה׃ {ס}
 
 
 Yehudah and Yisroel lived securely, each man under his vine and under his fig tree, from Don to Ber-sheva; during all the days of Shlomo.
@@ -1734,7 +1734,7 @@ These [twelve] officers supplied provisions for Shlomo Ha Melech, and for all wh
 [https://torahapp.org/share/book/I%20Kings/r/5:8](https://torahapp.org/share/book/I%20Kings/r/5:8)
 
 
-וְהַשְּׂעֹרִ֣ים וְהַתֶּ֔בֶן לַסּוּסִ֖ים וְלָרָ֑כֶשׁ יָבִ֗אוּ אֶל־הַמָּקוֹם֙ אֲשֶׁ֣ר יִֽהְיֶה־שָּׁ֔ם אִ֖ישׁ כְּמִשְׁפָּטֽוֹ׃{ס}
+וְהַשְּׂעֹרִ֣ים וְהַתֶּ֔בֶן לַסּוּסִ֖ים וְלָרָ֑כֶשׁ יָבִ֗אוּ אֶל־הַמָּקוֹם֙ אֲשֶׁ֣ר יִֽהְיֶה־שָּׁ֔ם אִ֖ישׁ כְּמִשְׁפָּטֽוֹ׃ {ס}
 
 
 And the barley and the straw for the horses and the fast horses, they brought to the place where he would be. Each of them according to his [monthly] quota.
@@ -1800,7 +1800,7 @@ He spoke of trees, from the cedar tree of Levonon to the hyssop that grows out o
 [https://torahapp.org/share/book/I%20Kings/r/5:14](https://torahapp.org/share/book/I%20Kings/r/5:14)
 
 
-וַיָּבֹ֙אוּ֙ מִכׇּל־הָ֣עַמִּ֔ים לִשְׁמֹ֕עַ אֵ֖ת חׇכְמַ֣ת שְׁלֹמֹ֑ה מֵאֵת֙ כׇּל־מַלְכֵ֣י הָאָ֔רֶץ אֲשֶׁ֥ר שָׁמְע֖וּ אֶת־חׇכְמָתֽוֹ׃{ס}
+וַיָּבֹ֙אוּ֙ מִכׇּל־הָ֣עַמִּ֔ים לִשְׁמֹ֕עַ אֵ֖ת חׇכְמַ֣ת שְׁלֹמֹ֑ה מֵאֵת֙ כׇּל־מַלְכֵ֣י הָאָ֔רֶץ אֲשֶׁ֥ר שָׁמְע֖וּ אֶת־חׇכְמָתֽוֹ׃ {ס}
 
 
 From all the nations, they came to hear the wisdom of Shlomo, from all the kings of the earth, who heard about his wisdom.
@@ -1811,7 +1811,7 @@ From all the nations, they came to hear the wisdom of Shlomo, from all the kings
 [https://torahapp.org/share/book/I%20Kings/r/5:15](https://torahapp.org/share/book/I%20Kings/r/5:15)
 
 
-וַ֠יִּשְׁלַ֠ח חִירָ֨ם מֶלֶךְ־צ֤וֹר אֶת־עֲבָדָיו֙ אֶל־שְׁלֹמֹ֔ה כִּ֣י שָׁמַ֔ע כִּ֥י אֹת֛וֹ מָשְׁח֥וּ לְמֶ֖לֶךְ תַּ֣חַת אָבִ֑יהוּ כִּ֣י אֹהֵ֗ב הָיָ֥ה חִירָ֛ם לְדָוִ֖ד כׇּל־הַיָּמִֽים׃{ס}
+וַ֠יִּשְׁלַ֠ח חִירָ֨ם מֶלֶךְ־צ֤וֹר אֶת־עֲבָדָיו֙ אֶל־שְׁלֹמֹ֔ה כִּ֣י שָׁמַ֔ע כִּ֥י אֹת֛וֹ מָשְׁח֥וּ לְמֶ֖לֶךְ תַּ֣חַת אָבִ֑יהוּ כִּ֣י אֹהֵ֗ב הָיָ֥ה חִירָ֛ם לְדָוִ֖ד כׇּל־הַיָּמִֽים׃ {ס}
 
 
 And Chirom, king of Tzor, sent his servants to Shlomo, for he heard that he was annointed as king in place of his father; for Chirom loved Dovid all the days.
@@ -1855,7 +1855,7 @@ And now, Adonoy, my God, had given me repose on every side. There is no challeng
 [https://torahapp.org/share/book/I%20Kings/r/5:19](https://torahapp.org/share/book/I%20Kings/r/5:19)
 
 
-וְהִנְנִ֣י אֹמֵ֔ר לִבְנ֣וֹת בַּ֔יִת לְשֵׁ֖ם יְהֹוָ֣ה אֱלֹהָ֑י כַּאֲשֶׁ֣ר**׀** דִּבֶּ֣ר יְהֹוָ֗ה אֶל־דָּוִ֤ד אָבִי֙ לֵאמֹ֔ר בִּנְךָ֗ אֲשֶׁ֨ר אֶתֵּ֤ן תַּחְתֶּ֙יךָ֙ עַל־כִּסְאֶ֔ךָ הוּא־יִבְנֶ֥ה הַבַּ֖יִת לִשְׁמִֽי׃
+וְהִנְנִ֣י אֹמֵ֔ר לִבְנ֣וֹת בַּ֔יִת לְשֵׁ֖ם יְהֹוָ֣ה אֱלֹהָ֑י כַּאֲשֶׁ֣ר **׀** דִּבֶּ֣ר יְהֹוָ֗ה אֶל־דָּוִ֤ד אָבִי֙ לֵאמֹ֔ר בִּנְךָ֗ אֲשֶׁ֨ר אֶתֵּ֤ן תַּחְתֶּ֙יךָ֙ עַל־כִּסְאֶ֔ךָ הוּא־יִבְנֶ֥ה הַבַּ֖יִת לִשְׁמִֽי׃
 
 
 And now I declare [my plan] to build a House for the Name of Adonoy, my God, just as Adonoy spoke to my father, Dovid, saying, ‘Your son, whom I will put in your place, upon your throne, he will build the House for My Name.’
@@ -1866,7 +1866,7 @@ And now I declare [my plan] to build a House for the Name of Adonoy, my God, jus
 [https://torahapp.org/share/book/I%20Kings/r/5:20](https://torahapp.org/share/book/I%20Kings/r/5:20)
 
 
-וְעַתָּ֡ה צַוֵּה֩ וְיִכְרְתוּ־לִ֨י אֲרָזִ֜ים מִן־הַלְּבָנ֗וֹן וַעֲבָדַי֙ יִהְי֣וּ עִם־עֲבָדֶ֔יךָ וּשְׂכַ֤ר עֲבָדֶ֙יךָ֙ אֶתֵּ֣ן לְךָ֔ כְּכֹ֖ל אֲשֶׁ֣ר תֹּאמֵ֑ר כִּ֣י**׀** אַתָּ֣ה יָדַ֗עְתָּ כִּ֣י אֵ֥ין בָּ֛נוּ אִ֛ישׁ יֹדֵ֥עַ לִכְרׇת־עֵצִ֖ים כַּצִּדֹנִֽים׃
+וְעַתָּ֡ה צַוֵּה֩ וְיִכְרְתוּ־לִ֨י אֲרָזִ֜ים מִן־הַלְּבָנ֗וֹן וַעֲבָדַי֙ יִהְי֣וּ עִם־עֲבָדֶ֔יךָ וּשְׂכַ֤ר עֲבָדֶ֙יךָ֙ אֶתֵּ֣ן לְךָ֔ כְּכֹ֖ל אֲשֶׁ֣ר תֹּאמֵ֑ר כִּ֣י **׀** אַתָּ֣ה יָדַ֗עְתָּ כִּ֣י אֵ֥ין בָּ֛נוּ אִ֛ישׁ יֹדֵ֥עַ לִכְרׇת־עֵצִ֖ים כַּצִּדֹנִֽים׃
 
 
 And now, command, and have them cut for me cedar trees from Levonon. My servants will be with your servants, and the wages of your servants, I will give to you, according to your word; for you know that there is no one among us who knows how to cut down trees as the Tzedonim.”
@@ -1921,7 +1921,7 @@ And so Chirom provided Shlomo with cedar trees and cypress trees all that he des
 [https://torahapp.org/share/book/I%20Kings/r/5:25](https://torahapp.org/share/book/I%20Kings/r/5:25)
 
 
-וּשְׁלֹמֹה֩ נָתַ֨ן לְחִירָ֜ם עֶשְׂרִים֩ אֶ֨לֶף כֹּ֤ר חִטִּים֙ מַכֹּ֣לֶת לְבֵית֔וֹ וְעֶשְׂרִ֥ים כֹּ֖ר שֶׁ֣מֶן כָּתִ֑ית כֹּֽה־יִתֵּ֧ן שְׁלֹמֹ֛ה לְחִירָ֖ם שָׁנָ֥ה בְשָׁנָֽה׃{פ}
+וּשְׁלֹמֹה֩ נָתַ֨ן לְחִירָ֜ם עֶשְׂרִים֩ אֶ֨לֶף כֹּ֤ר חִטִּים֙ מַכֹּ֣לֶת לְבֵית֔וֹ וְעֶשְׂרִ֥ים כֹּ֖ר שֶׁ֣מֶן כָּתִ֑ית כֹּֽה־יִתֵּ֧ן שְׁלֹמֹ֛ה לְחִירָ֖ם שָׁנָ֥ה בְשָׁנָֽה׃ {פ}
 
 
 And Shlomo gave Chirom twenty thousand *kor* of of wheat for food for his household, and twenty *kor* of crushed oil. This is what Shlomo sent to Chirom each year.
@@ -1954,7 +1954,7 @@ Shlomo Ha Melech raised a tax from all of Yisroel. The tax consisted of thirty t
 [https://torahapp.org/share/book/I%20Kings/r/5:28](https://torahapp.org/share/book/I%20Kings/r/5:28)
 
 
-וַיִּשְׁלָחֵ֣ם לְבָנ֗וֹנָה עֲשֶׂ֨רֶת אֲלָפִ֤ים בַּחֹ֙דֶשׁ֙ חֲלִיפ֔וֹת חֹ֚דֶשׁ יִהְי֣וּ בַלְּבָנ֔וֹן שְׁנַ֥יִם חֳדָשִׁ֖ים בְּבֵית֑וֹ וַאֲדֹנִירָ֖ם עַל־הַמַּֽס׃{ס}
+וַיִּשְׁלָחֵ֣ם לְבָנ֗וֹנָה עֲשֶׂ֨רֶת אֲלָפִ֤ים בַּחֹ֙דֶשׁ֙ חֲלִיפ֔וֹת חֹ֚דֶשׁ יִהְי֣וּ בַלְּבָנ֔וֹן שְׁנַ֥יִם חֳדָשִׁ֖ים בְּבֵית֑וֹ וַאֲדֹנִירָ֖ם עַל־הַמַּֽס׃ {ס}
 
 
 He sent them to Lebanon [at the rate of] ten thousand a month in shifts. Each shift would be in Lebanon for a month, and two months in their home. Adonirom was in charge of the tax.
@@ -1976,7 +1976,7 @@ And Shlomo had seventy thousand men who carried loads [of stone] and eighty thou
 [https://torahapp.org/share/book/I%20Kings/r/5:30](https://torahapp.org/share/book/I%20Kings/r/5:30)
 
 
-לְ֠בַ֠ד מִשָּׂרֵ֨י הַנִּצָּבִ֤ים לִשְׁלֹמֹה֙ אֲשֶׁ֣ר עַל־הַמְּלָאכָ֔ה שְׁלֹ֥שֶׁת אֲלָפִ֖ים וּשְׁלֹ֣שׁ מֵא֑וֹת הָרֹדִ֣ים בָּעָ֔ם הָעֹשִׂ֖ים בַּמְּלָאכָֽה׃{ס}
+לְ֠בַ֠ד מִשָּׂרֵ֨י הַנִּצָּבִ֤ים לִשְׁלֹמֹה֙ אֲשֶׁ֣ר עַל־הַמְּלָאכָ֔ה שְׁלֹ֥שֶׁת אֲלָפִ֖ים וּשְׁלֹ֣שׁ מֵא֑וֹת הָרֹדִ֣ים בָּעָ֔ם הָעֹשִׂ֖ים בַּמְּלָאכָֽה׃ {ס}
 
 
 These were in addition to Shlomo’s chief officers who supervised the work. There were three thousand three hundred [officers] who controlled the people that did the work.
@@ -1998,7 +1998,7 @@ The king commanded and they brought great stones, heavy stones to make the found
 [https://torahapp.org/share/book/I%20Kings/r/5:32](https://torahapp.org/share/book/I%20Kings/r/5:32)
 
 
-וַֽיִּפְסְל֞וּ בֹּנֵ֧י שְׁלֹמֹ֛ה וּבֹנֵ֥י חִיר֖וֹם וְהַגִּבְלִ֑ים וַיָּכִ֛ינוּ הָעֵצִ֥ים וְהָאֲבָנִ֖ים לִבְנ֥וֹת הַבָּֽיִת׃{פ}
+וַֽיִּפְסְל֞וּ בֹּנֵ֧י שְׁלֹמֹ֛ה וּבֹנֵ֥י חִיר֖וֹם וְהַגִּבְלִ֑ים וַיָּכִ֛ינוּ הָעֵצִ֥ים וְהָאֲבָנִ֖ים לִבְנ֥וֹת הַבָּֽיִת׃ {פ}
 
 
 Shlomo’s builders and Chirom’s builders and the Givlim carved the stones and they prepared the wood and the stones to build the Beis Hamikdosh.
@@ -2111,7 +2111,7 @@ He built the Beis Hamikdosh and completed it, and covered the Beis Hamikdosh wit
 [https://torahapp.org/share/book/I%20Kings/r/6:10](https://torahapp.org/share/book/I%20Kings/r/6:10)
 
 
-וַיִּ֤בֶן אֶת־[הַיָּצִ֙יעַ֙] (היצוע) עַל־כׇּל־הַבַּ֔יִת חָמֵ֥שׁ אַמּ֖וֹת קוֹמָת֑וֹ וַיֶּאֱחֹ֥ז אֶת־הַבַּ֖יִת בַּעֲצֵ֥י אֲרָזִֽים׃{פ}
+וַיִּ֤בֶן אֶת־[הַיָּצִ֙יעַ֙] (היצוע) עַל־כׇּל־הַבַּ֔יִת חָמֵ֥שׁ אַמּ֖וֹת קוֹמָת֑וֹ וַיֶּאֱחֹ֥ז אֶת־הַבַּ֖יִת בַּעֲצֵ֥י אֲרָזִֽים׃ {פ}
 
 
 He built the chambers around the whole Beis Hamikdosh. [Each of them] was five *amohs* high, and he covered the Beis Hamikdosh with cedar wood.
@@ -2144,7 +2144,7 @@ And the word of Adonoy came to Shlomo, saying,
 [https://torahapp.org/share/book/I%20Kings/r/6:13](https://torahapp.org/share/book/I%20Kings/r/6:13)
 
 
-וְשָׁ֣כַנְתִּ֔י בְּת֖וֹךְ בְּנֵ֣י יִשְׂרָאֵ֑ל וְלֹ֥א אֶעֱזֹ֖ב אֶת־עַמִּ֥י יִשְׂרָאֵֽל׃{פ}
+וְשָׁ֣כַנְתִּ֔י בְּת֖וֹךְ בְּנֵ֣י יִשְׂרָאֵ֑ל וְלֹ֥א אֶעֱזֹ֖ב אֶת־עַמִּ֥י יִשְׂרָאֵֽל׃ {פ}
 
 
 And I will dwell among the Bnei Yisroel, and I will not abandon My people, Yisroel.”
@@ -2298,7 +2298,7 @@ The height of one *cherub* was ten *amohs,* and so was the second *cherub*.
 [https://torahapp.org/share/book/I%20Kings/r/6:27](https://torahapp.org/share/book/I%20Kings/r/6:27)
 
 
-וַיִּתֵּ֨ן אֶת־הַכְּרוּבִ֜ים בְּת֣וֹךְ**׀** הַבַּ֣יִת הַפְּנִימִ֗י וַֽיִּפְרְשׂוּ֮ אֶת־כַּנְפֵ֣י הַכְּרֻבִים֒ וַתִּגַּ֤ע כְּנַף־הָאֶחָד֙ בַּקִּ֔יר וּכְנַף֙ הַכְּר֣וּב הַשֵּׁנִ֔י נֹגַ֖עַת בַּקִּ֣יר הַשֵּׁנִ֑י וְכַנְפֵיהֶם֙ אֶל־תּ֣וֹךְ הַבַּ֔יִת נֹגְעֹ֖ת כָּנָ֥ף אֶל־כָּנָֽף׃
+וַיִּתֵּ֨ן אֶת־הַכְּרוּבִ֜ים בְּת֣וֹךְ **׀** הַבַּ֣יִת הַפְּנִימִ֗י וַֽיִּפְרְשׂוּ֮ אֶת־כַּנְפֵ֣י הַכְּרֻבִים֒ וַתִּגַּ֤ע כְּנַף־הָאֶחָד֙ בַּקִּ֔יר וּכְנַף֙ הַכְּר֣וּב הַשֵּׁנִ֔י נֹגַ֖עַת בַּקִּ֣יר הַשֵּׁנִ֑י וְכַנְפֵיהֶם֙ אֶל־תּ֣וֹךְ הַבַּ֔יִת נֹגְעֹ֖ת כָּנָ֥ף אֶל־כָּנָֽף׃
 
 
 And he placed the *cherubim* in the innermost chamber and they spread the wings of the *cherubim.* The wing of one touched the wall, and the wing of the second *cherub* touched the other wall; and their wings which were inside the chamber were touching, wing to wing.
@@ -2320,7 +2320,7 @@ And he covered the *cherubim* with gold.
 [https://torahapp.org/share/book/I%20Kings/r/6:29](https://torahapp.org/share/book/I%20Kings/r/6:29)
 
 
-וְאֵת֩ כׇּל־קִיר֨וֹת הַבַּ֜יִת מֵסַ֣ב**׀** קָלַ֗ע פִּתּוּחֵי֙ מִקְלְעוֹת֙ כְּרוּבִ֣ים וְתִמֹרֹ֔ת וּפְטוּרֵ֖י צִצִּ֑ים מִלִּפְנִ֖ים וְלַחִיצֽוֹן׃
+וְאֵת֩ כׇּל־קִיר֨וֹת הַבַּ֜יִת מֵסַ֣ב **׀** קָלַ֗ע פִּתּוּחֵי֙ מִקְלְעוֹת֙ כְּרוּבִ֣ים וְתִמֹרֹ֔ת וּפְטוּרֵ֖י צִצִּ֑ים מִלִּפְנִ֖ים וְלַחִיצֽוֹן׃
 
 
 And all the walls of the Beis Hamikdosh, he encircled with figures, of carved figures of *cherubim* and palm trees, and budding flowers; from within and without.
@@ -2444,7 +2444,7 @@ Shlomo built his [own] house in thirteen years, and he completed his whole house
 [https://torahapp.org/share/book/I%20Kings/r/7:2](https://torahapp.org/share/book/I%20Kings/r/7:2)
 
 
-וַיִּ֜בֶן אֶת־בֵּ֣ית**׀** יַ֣עַר הַלְּבָנ֗וֹן מֵאָ֨ה אַמָּ֤ה אׇרְכּוֹ֙ וַחֲמִשִּׁ֤ים אַמָּה֙ רׇחְבּ֔וֹ וּשְׁלֹשִׁ֥ים אַמָּ֖ה קוֹמָת֑וֹ עַ֗ל אַרְבָּעָה֙ טוּרֵי֙ עַמּוּדֵ֣י אֲרָזִ֔ים וּכְרֻת֥וֹת אֲרָזִ֖ים עַל־הָעַמּוּדִֽים׃
+וַיִּ֜בֶן אֶת־בֵּ֣ית **׀** יַ֣עַר הַלְּבָנ֗וֹן מֵאָ֨ה אַמָּ֤ה אׇרְכּוֹ֙ וַחֲמִשִּׁ֤ים אַמָּה֙ רׇחְבּ֔וֹ וּשְׁלֹשִׁ֥ים אַמָּ֖ה קוֹמָת֑וֹ עַ֗ל אַרְבָּעָה֙ טוּרֵי֙ עַמּוּדֵ֣י אֲרָזִ֔ים וּכְרֻת֥וֹת אֲרָזִ֖ים עַל־הָעַמּוּדִֽים׃
 
 
 He built the house of the Forest of Lebanon. It was one hundred *amohs* long, fifty *amohs* wide and thirty *amohs* high; on fours rows of cedar columns and cut beams of cedar on the columns.
@@ -2554,7 +2554,7 @@ And above it were precious stones according to the dimensions of standard cut st
 [https://torahapp.org/share/book/I%20Kings/r/7:12](https://torahapp.org/share/book/I%20Kings/r/7:12)
 
 
-וְחָצֵ֨ר הַגְּדוֹלָ֜ה סָבִ֗יב שְׁלֹשָׁה֙ טוּרִ֣ים גָּזִ֔ית וְט֖וּר כְּרֻתֹ֣ת אֲרָזִ֑ים וְלַחֲצַ֧ר בֵּית־יְהֹוָ֛ה הַפְּנִימִ֖ית וּלְאֻלָ֥ם הַבָּֽיִת׃{פ}
+וְחָצֵ֨ר הַגְּדוֹלָ֜ה סָבִ֗יב שְׁלֹשָׁה֙ טוּרִ֣ים גָּזִ֔ית וְט֖וּר כְּרֻתֹ֣ת אֲרָזִ֑ים וְלַחֲצַ֧ר בֵּית־יְהֹוָ֛ה הַפְּנִימִ֖ית וּלְאֻלָ֥ם הַבָּֽיִת׃ {פ}
 
 
 And the great courtyard all around was of three rows of cut stones, and a row of cut cedar planks. So too the was the courtyard of the Beis Hamikdosh—the inner one, and the entrance hall of the Beis Hamikdosh.
@@ -2675,7 +2675,7 @@ The top of the columns was designed like lilies, and the work of the columns was
 [https://torahapp.org/share/book/I%20Kings/r/7:23](https://torahapp.org/share/book/I%20Kings/r/7:23)
 
 
-וַיַּ֥עַשׂ אֶת־הַיָּ֖ם מוּצָ֑ק עֶ֣שֶׂר בָּ֠אַמָּ֠ה מִשְּׂפָת֨וֹ עַד־שְׂפָת֜וֹ עָגֹ֣ל**׀** סָבִ֗יב וְחָמֵ֤שׁ בָּֽאַמָּה֙ קוֹמָת֔וֹ (וקוה) [וְקָו֙] שְׁלֹשִׁ֣ים בָּאַמָּ֔ה יָסֹ֥ב אֹת֖וֹ סָבִֽיב׃
+וַיַּ֥עַשׂ אֶת־הַיָּ֖ם מוּצָ֑ק עֶ֣שֶׂר בָּ֠אַמָּ֠ה מִשְּׂפָת֨וֹ עַד־שְׂפָת֜וֹ עָגֹ֣ל **׀** סָבִ֗יב וְחָמֵ֤שׁ בָּֽאַמָּה֙ קוֹמָת֔וֹ (וקוה) [וְקָו֙] שְׁלֹשִׁ֣ים בָּאַמָּ֔ה יָסֹ֥ב אֹת֖וֹ סָבִֽיב׃
 
 
 He made the “sea” of cast metal, ten amohs from rim to rim. It was circular all around and it was five *amohs* high. A line of thirty *amohs* [the circumference] would encompass it all around.
@@ -2686,7 +2686,7 @@ He made the “sea” of cast metal, ten amohs from rim to rim. It was circular 
 [https://torahapp.org/share/book/I%20Kings/r/7:24](https://torahapp.org/share/book/I%20Kings/r/7:24)
 
 
-וּפְקָעִים֩ מִתַּ֨חַת לִשְׂפָת֤וֹ׀סָבִיב֙ סֹבְבִ֣ים אֹת֔וֹ עֶ֚שֶׂר בָּאַמָּ֔ה מַקִּפִ֥ים אֶת־הַיָּ֖ם סָבִ֑יב שְׁנֵ֤י טוּרִים֙ הַפְּקָעִ֔ים יְצֻקִ֖ים בִּיצֻֽקָתֽוֹ׃
+וּפְקָעִים֩ מִתַּ֨חַת לִשְׂפָת֤וֹ ׀ סָבִיב֙ סֹבְבִ֣ים אֹת֔וֹ עֶ֚שֶׂר בָּאַמָּ֔ה מַקִּפִ֥ים אֶת־הַיָּ֖ם סָבִ֑יב שְׁנֵ֤י טוּרִים֙ הַפְּקָעִ֔ים יְצֻקִ֖ים בִּיצֻֽקָתֽוֹ׃
 
 
 There were knobs beneath its rim all around encircling it, ten to an *amoh,* surrounding the sea all around. The knobs were in two rows, cast together with it [the sea itself.]
@@ -2697,7 +2697,7 @@ There were knobs beneath its rim all around encircling it, ten to an *amoh,* sur
 [https://torahapp.org/share/book/I%20Kings/r/7:25](https://torahapp.org/share/book/I%20Kings/r/7:25)
 
 
-עֹמֵ֞ד עַל־שְׁנֵ֧י עָשָׂ֣ר בָּקָ֗ר שְׁלֹשָׁ֣ה פֹנִ֣ים׀צָפ֡וֹנָה וּשְׁלֹשָׁה֩ פֹנִ֨ים׀יָ֜מָּה וּשְׁלֹשָׁ֣ה**׀** פֹּנִ֣ים נֶ֗גְבָּה וּשְׁלֹשָׁה֙ פֹּנִ֣ים מִזְרָ֔חָה וְהַיָּ֥ם עֲלֵיהֶ֖ם מִלְמָ֑עְלָה וְכׇל־אֲחֹרֵיהֶ֖ם בָּֽיְתָה׃
+עֹמֵ֞ד עַל־שְׁנֵ֧י עָשָׂ֣ר בָּקָ֗ר שְׁלֹשָׁ֣ה פֹנִ֣ים ׀ צָפ֡וֹנָה וּשְׁלֹשָׁה֩ פֹנִ֨ים ׀ יָ֜מָּה וּשְׁלֹשָׁ֣ה **׀** פֹּנִ֣ים נֶ֗גְבָּה וּשְׁלֹשָׁה֙ פֹּנִ֣ים מִזְרָ֔חָה וְהַיָּ֥ם עֲלֵיהֶ֖ם מִלְמָ֑עְלָה וְכׇל־אֲחֹרֵיהֶ֖ם בָּֽיְתָה׃
 
 
 It stood on twelve oxen, three facing north, three facing west, three facing south and three facing east. The sea was set upon them above, and all their hind parts were inward.
@@ -2708,7 +2708,7 @@ It stood on twelve oxen, three facing north, three facing west, three facing sou
 [https://torahapp.org/share/book/I%20Kings/r/7:26](https://torahapp.org/share/book/I%20Kings/r/7:26)
 
 
-וְעׇבְי֣וֹ טֶ֔פַח וּשְׂפָת֛וֹ כְּמַעֲשֵׂ֥ה שְׂפַת־כּ֖וֹס פֶּ֣רַח שׁוֹשָׁ֑ן אַלְפַּ֥יִם בַּ֖ת יָכִֽיל׃{פ}
+וְעׇבְי֣וֹ טֶ֔פַח וּשְׂפָת֛וֹ כְּמַעֲשֵׂ֥ה שְׂפַת־כּ֖וֹס פֶּ֣רַח שׁוֹשָׁ֑ן אַלְפַּ֥יִם בַּ֖ת יָכִֽיל׃ {פ}
 
 
 Its thickness was a handbreadth, and its rim was made like the rim of a cup [designed] with flowers of lilies; it contained two thousand *bas.*
@@ -2741,7 +2741,7 @@ The bases were made in the following manner: They had frames and frames between 
 [https://torahapp.org/share/book/I%20Kings/r/7:29](https://torahapp.org/share/book/I%20Kings/r/7:29)
 
 
-וְעַֽל־הַמִּסְגְּר֞וֹת אֲשֶׁ֣ר**׀** בֵּ֣ין הַשְׁלַבִּ֗ים אֲרָי֤וֹת׀בָּקָר֙ וּכְרוּבִ֔ים וְעַל־הַשְׁלַבִּ֖ים כֵּ֣ן מִמָּ֑עַל וּמִתַּ֙חַת֙ לַאֲרָי֣וֹת וְלַבָּקָ֔ר לֹי֖וֹת מַעֲשֵׂ֥ה מוֹרָֽד׃
+וְעַֽל־הַמִּסְגְּר֞וֹת אֲשֶׁ֣ר **׀** בֵּ֣ין הַשְׁלַבִּ֗ים אֲרָי֤וֹת ׀ בָּקָר֙ וּכְרוּבִ֔ים וְעַל־הַשְׁלַבִּ֖ים כֵּ֣ן מִמָּ֑עַל וּמִתַּ֙חַת֙ לַאֲרָי֣וֹת וְלַבָּקָ֔ר לֹי֖וֹת מַעֲשֵׂ֥ה מוֹרָֽד׃
 
 
 And on the frames that were between the rungs there were lions, oxen and *cherubs*; and on the rungs there was a base above; and beneath the lions and oxen were thin strips of metal joined together.
@@ -2807,7 +2807,7 @@ There were four shoulders on the four corners of one [each] base; the shoulders 
 [https://torahapp.org/share/book/I%20Kings/r/7:35](https://torahapp.org/share/book/I%20Kings/r/7:35)
 
 
-וּבְרֹ֣אשׁ הַמְּכוֹנָ֗ה חֲצִ֧י הָאַמָּ֛ה קוֹמָ֖ה עָגֹ֣ל׀סָבִ֑יב וְעַ֨ל רֹ֤אשׁ הַמְּכֹנָה֙ יְדֹתֶ֔יהָ וּמִסְגְּרֹתֶ֖יהָ מִמֶּֽנָּה׃
+וּבְרֹ֣אשׁ הַמְּכוֹנָ֗ה חֲצִ֧י הָאַמָּ֛ה קוֹמָ֖ה עָגֹ֣ל ׀ סָבִ֑יב וְעַ֨ל רֹ֤אשׁ הַמְּכֹנָה֙ יְדֹתֶ֔יהָ וּמִסְגְּרֹתֶ֖יהָ מִמֶּֽנָּה׃
 
 
 At the top of the base, [was a frame] half an *amoh* high circular all around; and on the top of the base were its axles and its frames. They were all of one piece.
@@ -2829,7 +2829,7 @@ He engraved on the plates, on its axles, and on its frames, *cherubs,* lions and
 [https://torahapp.org/share/book/I%20Kings/r/7:37](https://torahapp.org/share/book/I%20Kings/r/7:37)
 
 
-כָּזֹ֣את עָשָׂ֔ה אֵ֖ת עֶ֣שֶׂר הַמְּכֹנ֑וֹת מוּצָ֨ק אֶחָ֜ד מִדָּ֥ה אַחַ֛ת קֶ֥צֶב אֶחָ֖ד לְכֻלָּֽהְנָֽה׃{ס}
+כָּזֹ֣את עָשָׂ֔ה אֵ֖ת עֶ֣שֶׂר הַמְּכֹנ֑וֹת מוּצָ֨ק אֶחָ֜ד מִדָּ֥ה אַחַ֛ת קֶ֥צֶב אֶחָ֖ד לְכֻלָּֽהְנָֽה׃ {ס}
 
 
 This is how he made the ten bases, all cast in the same manner, all were of the same dimension, one size for all of them.
@@ -2840,7 +2840,7 @@ This is how he made the ten bases, all cast in the same manner, all were of the 
 [https://torahapp.org/share/book/I%20Kings/r/7:38](https://torahapp.org/share/book/I%20Kings/r/7:38)
 
 
-וַיַּ֛עַשׂ עֲשָׂרָ֥ה כִיֹּר֖וֹת נְחֹ֑שֶׁת אַרְבָּעִ֨ים בַּ֜ת יָכִ֣יל**׀** הַכִּיּ֣וֹר הָאֶחָ֗ד אַרְבַּ֤ע בָּֽאַמָּה֙ הַכִּיּ֣וֹר הָאֶחָ֔ד כִּיּ֤וֹר אֶחָד֙ עַל־הַמְּכוֹנָ֣ה הָאַחַ֔ת לְעֶ֖שֶׂר הַמְּכֹנֽוֹת׃
+וַיַּ֛עַשׂ עֲשָׂרָ֥ה כִיֹּר֖וֹת נְחֹ֑שֶׁת אַרְבָּעִ֨ים בַּ֜ת יָכִ֣יל **׀** הַכִּיּ֣וֹר הָאֶחָ֗ד אַרְבַּ֤ע בָּֽאַמָּה֙ הַכִּיּ֣וֹר הָאֶחָ֔ד כִּיּ֤וֹר אֶחָד֙ עַל־הַמְּכוֹנָ֣ה הָאַחַ֔ת לְעֶ֖שֶׂר הַמְּכֹנֽוֹת׃
 
 
 He made ten copper [wash] basins. Each basin could hold forty *bas,* and each basin was four *amohs;* one basin on each base of the ten bases.
@@ -2851,7 +2851,7 @@ He made ten copper [wash] basins. Each basin could hold forty *bas,* and each ba
 [https://torahapp.org/share/book/I%20Kings/r/7:39](https://torahapp.org/share/book/I%20Kings/r/7:39)
 
 
-וַיִּתֵּן֙ אֶת־הַמְּכֹנ֔וֹת חָמֵ֞שׁ עַל־כֶּ֤תֶף הַבַּ֙יִת֙ מִיָּמִ֔ין וְחָמֵ֛שׁ עַל־כֶּ֥תֶף הַבַּ֖יִת מִשְּׂמֹאל֑וֹ וְאֶת־הַיָּ֗ם נָתַ֞ן מִכֶּ֨תֶף הַבַּ֧יִת הַיְמָנִ֛ית קֵ֖דְמָה מִמּ֥וּל נֶֽגֶב׃{ס}
+וַיִּתֵּן֙ אֶת־הַמְּכֹנ֔וֹת חָמֵ֞שׁ עַל־כֶּ֤תֶף הַבַּ֙יִת֙ מִיָּמִ֔ין וְחָמֵ֛שׁ עַל־כֶּ֥תֶף הַבַּ֖יִת מִשְּׂמֹאל֑וֹ וְאֶת־הַיָּ֗ם נָתַ֞ן מִכֶּ֨תֶף הַבַּ֧יִת הַיְמָנִ֛ית קֵ֖דְמָה מִמּ֥וּל נֶֽגֶב׃ {ס}
 
 
 And he set up the bases, five on the right side of the Beis Hamikdosh, and five on the left side of the Beis Hamikdosh; And he placed the sea [away] from the right side of the Beis Hamikdosh eastward, facing southward.
@@ -2972,7 +2972,7 @@ And the *Menorahs,* five on the right and five on the left, before the *Kodesh K
 [https://torahapp.org/share/book/I%20Kings/r/7:50](https://torahapp.org/share/book/I%20Kings/r/7:50)
 
 
-וְ֠הַסִּפּ֠וֹת וְהַֽמְזַמְּר֧וֹת וְהַמִּזְרָק֛וֹת וְהַכַּפּ֥וֹת וְהַמַּחְתּ֖וֹת זָהָ֣ב סָג֑וּר וְהַפֹּת֡וֹת לְדַלְתוֹת֩ הַבַּ֨יִת הַפְּנִימִ֜י לְקֹ֣דֶשׁ הַקֳּדָשִׁ֗ים לְדַלְתֵ֥י הַבַּ֛יִת לַהֵיכָ֖ל זָהָֽב׃{פ}
+וְ֠הַסִּפּ֠וֹת וְהַֽמְזַמְּר֧וֹת וְהַמִּזְרָק֛וֹת וְהַכַּפּ֥וֹת וְהַמַּחְתּ֖וֹת זָהָ֣ב סָג֑וּר וְהַפֹּת֡וֹת לְדַלְתוֹת֩ הַבַּ֨יִת הַפְּנִימִ֜י לְקֹ֣דֶשׁ הַקֳּדָשִׁ֗ים לְדַלְתֵ֥י הַבַּ֛יִת לַהֵיכָ֖ל זָהָֽב׃ {פ}
 
 
 The Sippos, the Mezamros and the bowls, the spoons and the fire pans were of pure gold. The keys for the doors of the inner Beis Hamikdosh, the Holy of Holies, the doors of the Beis Hamikdosh, the Heichal [itself] were of gold.
@@ -2983,7 +2983,7 @@ The Sippos, the Mezamros and the bowls, the spoons and the fire pans were of pur
 [https://torahapp.org/share/book/I%20Kings/r/7:51](https://torahapp.org/share/book/I%20Kings/r/7:51)
 
 
-וַתִּשְׁלַם֙ כׇּל־הַמְּלָאכָ֔ה אֲשֶׁ֥ר עָשָׂ֛ה הַמֶּ֥לֶךְ שְׁלֹמֹ֖ה בֵּ֣ית יְהֹוָ֑ה וַיָּבֵ֨א שְׁלֹמֹ֜ה אֶת־קׇדְשֵׁ֣י**׀** דָּוִ֣ד אָבִ֗יו אֶת־הַכֶּ֤סֶף וְאֶת־הַזָּהָב֙ וְאֶת־הַכֵּלִ֔ים נָתַ֕ן בְּאֹצְר֖וֹת בֵּ֥ית יְהֹוָֽה׃{פ}
+וַתִּשְׁלַם֙ כׇּל־הַמְּלָאכָ֔ה אֲשֶׁ֥ר עָשָׂ֛ה הַמֶּ֥לֶךְ שְׁלֹמֹ֖ה בֵּ֣ית יְהֹוָ֑ה וַיָּבֵ֨א שְׁלֹמֹ֜ה אֶת־קׇדְשֵׁ֣י **׀** דָּוִ֣ד אָבִ֗יו אֶת־הַכֶּ֤סֶף וְאֶת־הַזָּהָב֙ וְאֶת־הַכֵּלִ֔ים נָתַ֕ן בְּאֹצְר֖וֹת בֵּ֥ית יְהֹוָֽה׃ {פ}
 
 
 And all the work was completed that Shlomo ha Melech had done in the House of Adonoy; and then Shlomo brought in the sacred things of his father, Dovid, the silver, the gold and the vessels, [and] he put them in the vaults of the House of Adonoy.
@@ -3107,7 +3107,7 @@ And after the *Kohanim* went out of the *Kodesh,* the cloud filled the House of 
 [https://torahapp.org/share/book/I%20Kings/r/8:11](https://torahapp.org/share/book/I%20Kings/r/8:11)
 
 
-וְלֹא־יָכְל֧וּ הַכֹּהֲנִ֛ים לַעֲמֹ֥ד לְשָׁרֵ֖ת מִפְּנֵ֣י הֶעָנָ֑ן כִּי־מָלֵ֥א כְבוֹד־יְהֹוָ֖ה אֶת־בֵּ֥ית יְהֹוָֽה׃{פ}
+וְלֹא־יָכְל֧וּ הַכֹּהֲנִ֛ים לַעֲמֹ֥ד לְשָׁרֵ֖ת מִפְּנֵ֣י הֶעָנָ֑ן כִּי־מָלֵ֥א כְבוֹד־יְהֹוָ֖ה אֶת־בֵּ֥ית יְהֹוָֽה׃ {פ}
 
 
 The *Kohanim* were unable to stand up to serve because of the cloud, for the glory of Adonoy filled the House of Adonoy.
@@ -3206,7 +3206,7 @@ Except you will not build the Beis Hamikdosh, rather your son, who comes from yo
 [https://torahapp.org/share/book/I%20Kings/r/8:20](https://torahapp.org/share/book/I%20Kings/r/8:20)
 
 
-וַיָּ֣קֶם יְהֹוָ֔ה אֶת־דְּבָר֖וֹ אֲשֶׁ֣ר דִּבֵּ֑ר וָאָקֻ֡ם תַּ֩חַת֩ דָּוִ֨ד אָבִ֜י וָאֵשֵׁ֣ב**׀** עַל־כִּסֵּ֣א יִשְׂרָאֵ֗ל כַּֽאֲשֶׁר֙ דִּבֶּ֣ר יְהֹוָ֔ה וָאֶבְנֶ֣ה הַבַּ֔יִת לְשֵׁ֥ם יְהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
+וַיָּ֣קֶם יְהֹוָ֔ה אֶת־דְּבָר֖וֹ אֲשֶׁ֣ר דִּבֵּ֑ר וָאָקֻ֡ם תַּ֩חַת֩ דָּוִ֨ד אָבִ֜י וָאֵשֵׁ֣ב **׀** עַל־כִּסֵּ֣א יִשְׂרָאֵ֗ל כַּֽאֲשֶׁר֙ דִּבֶּ֣ר יְהֹוָ֔ה וָאֶבְנֶ֣ה הַבַּ֔יִת לְשֵׁ֥ם יְהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
 
 
 Adonoy has fulfilled His word that He spoke; and I have ascended in place of Dovid, my father, and sit on the throne of Yisroel as Adonoy had said, and have built the Beis Hamikdosh for the Name, Adonoy, God of Yisroel.
@@ -3217,7 +3217,7 @@ Adonoy has fulfilled His word that He spoke; and I have ascended in place of Dov
 [https://torahapp.org/share/book/I%20Kings/r/8:21](https://torahapp.org/share/book/I%20Kings/r/8:21)
 
 
-וָאָשִׂ֨ם שָׁ֤ם מָקוֹם֙ לָאָר֔וֹן אֲשֶׁר־שָׁ֖ם בְּרִ֣ית יְהֹוָ֑ה אֲשֶׁ֤ר כָּרַת֙ עִם־אֲבֹתֵ֔ינוּ בְּהוֹצִיא֥וֹ אֹתָ֖ם מֵאֶ֥רֶץ מִצְרָֽיִם׃{ס}
+וָאָשִׂ֨ם שָׁ֤ם מָקוֹם֙ לָאָר֔וֹן אֲשֶׁר־שָׁ֖ם בְּרִ֣ית יְהֹוָ֑ה אֲשֶׁ֤ר כָּרַת֙ עִם־אֲבֹתֵ֔ינוּ בְּהוֹצִיא֥וֹ אֹתָ֖ם מֵאֶ֥רֶץ מִצְרָֽיִם׃ {ס}
 
 
 I have established a place there for the Ark in which there is the Covenant of Adonoy that He made with our fathers after he took them out of the land of Egypt.”
@@ -3261,7 +3261,7 @@ You preserved for Your servant, Dovid, my father that what You spoke to him. You
 [https://torahapp.org/share/book/I%20Kings/r/8:25](https://torahapp.org/share/book/I%20Kings/r/8:25)
 
 
-וְעַתָּ֞ה יְהֹוָ֣ה**׀** אֱלֹהֵ֣י יִשְׂרָאֵ֗ל שְׁ֠מֹ֠ר לְעַבְדְּךָ֨ דָוִ֤ד אָבִי֙ אֵת֩ אֲשֶׁ֨ר דִּבַּ֤רְתָּ לּוֹ֙ לֵאמֹ֔ר לֹא־יִכָּרֵ֨ת לְךָ֥ אִישׁ֙ מִלְּפָנַ֔י יֹשֵׁ֖ב עַל־כִּסֵּ֣א יִשְׂרָאֵ֑ל רַ֠ק אִם־יִשְׁמְר֨וּ בָנֶ֤יךָ אֶת־דַּרְכָּם֙ לָלֶ֣כֶת לְפָנַ֔י כַּאֲשֶׁ֥ר הָלַ֖כְתָּ לְפָנָֽי׃
+וְעַתָּ֞ה יְהֹוָ֣ה **׀** אֱלֹהֵ֣י יִשְׂרָאֵ֗ל שְׁ֠מֹ֠ר לְעַבְדְּךָ֨ דָוִ֤ד אָבִי֙ אֵת֩ אֲשֶׁ֨ר דִּבַּ֤רְתָּ לּוֹ֙ לֵאמֹ֔ר לֹא־יִכָּרֵ֨ת לְךָ֥ אִישׁ֙ מִלְּפָנַ֔י יֹשֵׁ֖ב עַל־כִּסֵּ֣א יִשְׂרָאֵ֑ל רַ֠ק אִם־יִשְׁמְר֨וּ בָנֶ֤יךָ אֶת־דַּרְכָּם֙ לָלֶ֣כֶת לְפָנַ֔י כַּאֲשֶׁ֥ר הָלַ֖כְתָּ לְפָנָֽי׃
 
 
 And now Adonoy, God of Yisroel, preserve for Your servant, Dovid, my father, that what You spoke to him; saying, ‘Not one of yours will be cut off from before Me to sit on the throne of Yisroel, provided your sons preserve their way to walk before Me as you walked before Me.’
@@ -3338,7 +3338,7 @@ Should a person sin against his fellow man, and is liable that a curse be upon h
 [https://torahapp.org/share/book/I%20Kings/r/8:32](https://torahapp.org/share/book/I%20Kings/r/8:32)
 
 
-וְאַתָּ֣ה**׀** תִּשְׁמַ֣ע הַשָּׁמַ֗יִם וְעָשִׂ֙יתָ֙ וְשָׁפַטְתָּ֣ אֶת־עֲבָדֶ֔יךָ לְהַרְשִׁ֣יעַ רָשָׁ֔ע לָתֵ֥ת דַּרְכּ֖וֹ בְּרֹאשׁ֑וֹ וּלְהַצְדִּ֣יק צַדִּ֔יק לָ֥תֶת ל֖וֹ כְּצִדְקָתֽוֹ׃
+וְאַתָּ֣ה **׀** תִּשְׁמַ֣ע הַשָּׁמַ֗יִם וְעָשִׂ֙יתָ֙ וְשָׁפַטְתָּ֣ אֶת־עֲבָדֶ֔יךָ לְהַרְשִׁ֣יעַ רָשָׁ֔ע לָתֵ֥ת דַּרְכּ֖וֹ בְּרֹאשׁ֑וֹ וּלְהַצְדִּ֣יק צַדִּ֔יק לָ֥תֶת ל֖וֹ כְּצִדְקָתֽוֹ׃
 
 
 May You listen from the heavens, and act and judge Your servants, to condemn the wicked one, to set his [evil] way upon his head; and to justify the righteous one, to give him according to his righteousness.
@@ -3360,7 +3360,7 @@ When Your people, Yisroel are defeated by an enemy because they sinned against Y
 [https://torahapp.org/share/book/I%20Kings/r/8:34](https://torahapp.org/share/book/I%20Kings/r/8:34)
 
 
-וְאַתָּה֙ תִּשְׁמַ֣ע הַשָּׁמַ֔יִם וְסָ֣לַחְתָּ֔ לְחַטַּ֖את עַמְּךָ֣ יִשְׂרָאֵ֑ל וַהֲשֵֽׁבֹתָם֙ אֶל־הָ֣אֲדָמָ֔ה אֲשֶׁ֥ר נָתַ֖תָּ לַאֲבוֹתָֽם׃{ס}
+וְאַתָּה֙ תִּשְׁמַ֣ע הַשָּׁמַ֔יִם וְסָ֣לַחְתָּ֔ לְחַטַּ֖את עַמְּךָ֣ יִשְׂרָאֵ֑ל וַהֲשֵֽׁבֹתָם֙ אֶל־הָ֣אֲדָמָ֔ה אֲשֶׁ֥ר נָתַ֖תָּ לַאֲבוֹתָֽם׃ {ס}
 
 
 May You listen from the heavens, and forgive the sin of Your people, Yisroel; and return them to the land that You gave to their fathers.
@@ -3382,7 +3382,7 @@ When the heavens are closed off and there is no rain, because they sinned agains
 [https://torahapp.org/share/book/I%20Kings/r/8:36](https://torahapp.org/share/book/I%20Kings/r/8:36)
 
 
-וְאַתָּ֣ה**׀** תִּשְׁמַ֣ע הַשָּׁמַ֗יִם וְסָ֨לַחְתָּ֜ לְחַטַּ֤את עֲבָדֶ֙יךָ֙ וְעַמְּךָ֣ יִשְׂרָאֵ֔ל כִּ֥י תוֹרֵ֛ם אֶת־הַדֶּ֥רֶךְ הַטּוֹבָ֖ה אֲשֶׁ֣ר יֵֽלְכוּ־בָ֑הּ וְנָתַתָּ֤ה מָטָר֙ עַֽל־אַרְצְךָ֔ אֲשֶׁר־נָתַ֥תָּה לְעַמְּךָ֖ לְנַחֲלָֽה׃{ס}
+וְאַתָּ֣ה **׀** תִּשְׁמַ֣ע הַשָּׁמַ֗יִם וְסָ֨לַחְתָּ֜ לְחַטַּ֤את עֲבָדֶ֙יךָ֙ וְעַמְּךָ֣ יִשְׂרָאֵ֔ל כִּ֥י תוֹרֵ֛ם אֶת־הַדֶּ֥רֶךְ הַטּוֹבָ֖ה אֲשֶׁ֣ר יֵֽלְכוּ־בָ֑הּ וְנָתַתָּ֤ה מָטָר֙ עַֽל־אַרְצְךָ֔ אֲשֶׁר־נָתַ֥תָּה לְעַמְּךָ֖ לְנַחֲלָֽה׃ {ס}
 
 
 May You listen from the heavens and forgive the sin of Your servants and Your people, Yisroel, for You will teach them the right way so they will walk in it; and give rain on Your land that You gave to Your people for an inheritance.
@@ -3503,7 +3503,7 @@ When they sin against You, for there is no man who does not sin, and You will be
 [https://torahapp.org/share/book/I%20Kings/r/8:47](https://torahapp.org/share/book/I%20Kings/r/8:47)
 
 
-וְהֵשִׁ֙יבוּ֙ אֶל־לִבָּ֔ם בָּאָ֖רֶץ אֲשֶׁ֣ר נִשְׁבּוּ־שָׁ֑ם וְשָׁ֣בוּ**׀** וְהִֽתְחַנְּנ֣וּ אֵלֶ֗יךָ בְּאֶ֤רֶץ שֹֽׁבֵיהֶם֙ לֵאמֹ֔ר חָטָ֥אנוּ וְהֶעֱוִ֖ינוּ רָשָֽׁעְנוּ׃
+וְהֵשִׁ֙יבוּ֙ אֶל־לִבָּ֔ם בָּאָ֖רֶץ אֲשֶׁ֣ר נִשְׁבּוּ־שָׁ֑ם וְשָׁ֣בוּ **׀** וְהִֽתְחַנְּנ֣וּ אֵלֶ֗יךָ בְּאֶ֤רֶץ שֹֽׁבֵיהֶם֙ לֵאמֹ֔ר חָטָ֥אנוּ וְהֶעֱוִ֖ינוּ רָשָֽׁעְנוּ׃
 
 
 And then if they admit in their hearts, in the land of their captivity, and they repent and beseech You in the land of their captors, saying, “We have sinned, we have committed iniquities and we have been wicked.”
@@ -3569,7 +3569,7 @@ May Your eyes be open to the plea of Your servant and to the plea of Your people
 [https://torahapp.org/share/book/I%20Kings/r/8:53](https://torahapp.org/share/book/I%20Kings/r/8:53)
 
 
-כִּֽי־אַתָּ֞ה הִבְדַּלְתָּ֤ם לְךָ֙ לְֽנַחֲלָ֔ה מִכֹּ֖ל עַמֵּ֣י הָאָ֑רֶץ כַּאֲשֶׁ֨ר דִּבַּ֜רְתָּ בְּיַ֣ד**׀** מֹשֶׁ֣ה עַבְדֶּ֗ךָ בְּהוֹצִיאֲךָ֧ אֶת־אֲבֹתֵ֛ינוּ מִמִּצְרַ֖יִם אֲדֹנָ֥י יֱהֹוִֽה׃{פ}
+כִּֽי־אַתָּ֞ה הִבְדַּלְתָּ֤ם לְךָ֙ לְֽנַחֲלָ֔ה מִכֹּ֖ל עַמֵּ֣י הָאָ֑רֶץ כַּאֲשֶׁ֨ר דִּבַּ֜רְתָּ בְּיַ֣ד **׀** מֹשֶׁ֣ה עַבְדֶּ֗ךָ בְּהוֹצִיאֲךָ֧ אֶת־אֲבֹתֵ֛ינוּ מִמִּצְרַ֖יִם אֲדֹנָ֥י יֱהֹוִֽה׃ {פ}
 
 
 For You separated them for Yourself as an inheritance from among all the nations of the earth, as You spoke through the hand of Moshe, Your servant when you took our fathers out of Egypt, [our] Master, God.
@@ -3580,7 +3580,7 @@ For You separated them for Yourself as an inheritance from among all the nations
 [https://torahapp.org/share/book/I%20Kings/r/8:54](https://torahapp.org/share/book/I%20Kings/r/8:54)
 
 
-וַיְהִ֣י**׀** כְּכַלּ֣וֹת שְׁלֹמֹ֗ה לְהִתְפַּלֵּל֙ אֶל־יְהֹוָ֔ה אֵ֛ת כׇּל־הַתְּפִלָּ֥ה וְהַתְּחִנָּ֖ה הַזֹּ֑את קָ֞ם מִלִּפְנֵ֨י מִזְבַּ֤ח יְהֹוָה֙ מִכְּרֹ֣עַ עַל־בִּרְכָּ֔יו וְכַפָּ֖יו פְּרֻשׂ֥וֹת הַשָּׁמָֽיִם׃
+וַיְהִ֣י **׀** כְּכַלּ֣וֹת שְׁלֹמֹ֗ה לְהִתְפַּלֵּל֙ אֶל־יְהֹוָ֔ה אֵ֛ת כׇּל־הַתְּפִלָּ֥ה וְהַתְּחִנָּ֖ה הַזֹּ֑את קָ֞ם מִלִּפְנֵ֨י מִזְבַּ֤ח יְהֹוָה֙ מִכְּרֹ֣עַ עַל־בִּרְכָּ֔יו וְכַפָּ֖יו פְּרֻשׂ֥וֹת הַשָּׁמָֽיִם׃
 
 
 And when Shlomo finished praying to Adonoy, this entire prayer and plea, he got up from before the Altar of Adonoy, from kneeling on his knees, and his hands spread heavenward.
@@ -3635,7 +3635,7 @@ May he turn our hearts to Him; to walk in all His ways, to preserve His *Mitzvos
 [https://torahapp.org/share/book/I%20Kings/r/8:59](https://torahapp.org/share/book/I%20Kings/r/8:59)
 
 
-וְיִֽהְי֨וּ דְבָרַ֜י אֵ֗לֶּה אֲשֶׁ֤ר הִתְחַנַּ֙נְתִּי֙ לִפְנֵ֣י יְהֹוָ֔ה קְרֹבִ֛ים אֶל־יְהֹוָ֥ה אֱלֹהֵ֖ינוּ יוֹמָ֣ם וָלָ֑יְלָה לַעֲשׂ֣וֹת**׀** מִשְׁפַּ֣ט עַבְדּ֗וֹ וּמִשְׁפַּ֛ט עַמּ֥וֹ יִשְׂרָאֵ֖ל דְּבַר־י֥וֹם בְּיוֹמֽוֹ׃
+וְיִֽהְי֨וּ דְבָרַ֜י אֵ֗לֶּה אֲשֶׁ֤ר הִתְחַנַּ֙נְתִּי֙ לִפְנֵ֣י יְהֹוָ֔ה קְרֹבִ֛ים אֶל־יְהֹוָ֥ה אֱלֹהֵ֖ינוּ יוֹמָ֣ם וָלָ֑יְלָה לַעֲשׂ֣וֹת **׀** מִשְׁפַּ֣ט עַבְדּ֗וֹ וּמִשְׁפַּ֛ט עַמּ֥וֹ יִשְׂרָאֵ֖ל דְּבַר־י֥וֹם בְּיוֹמֽוֹ׃
 
 
 And may these words of mine that I have pleaded before Adonoy, be near to Adonoy, our God day and night, to do justice to His servant, and the justice of His people, Yisroel, fulfilling the need of each day, on that day.
@@ -3701,7 +3701,7 @@ On that day the king sanctified the inside of the Courtyard that was in front of
 [https://torahapp.org/share/book/I%20Kings/r/8:65](https://torahapp.org/share/book/I%20Kings/r/8:65)
 
 
-וַיַּ֣עַשׂ שְׁלֹמֹ֣ה בָעֵת־הַהִ֣יא׀אֶת־הֶחָ֡ג וְכׇל־יִשְׂרָאֵ֣ל עִמּוֹ֩ קָהָ֨ל גָּד֜וֹל מִלְּב֥וֹא חֲמָ֣ת**׀** עַד־נַ֣חַל מִצְרַ֗יִם לִפְנֵי֙ יְהֹוָ֣ה אֱלֹהֵ֔ינוּ שִׁבְעַ֥ת יָמִ֖ים וְשִׁבְעַ֣ת יָמִ֑ים אַרְבָּעָ֥ה עָשָׂ֖ר יֽוֹם׃
+וַיַּ֣עַשׂ שְׁלֹמֹ֣ה בָעֵת־הַהִ֣יא ׀ אֶת־הֶחָ֡ג וְכׇל־יִשְׂרָאֵ֣ל עִמּוֹ֩ קָהָ֨ל גָּד֜וֹל מִלְּב֥וֹא חֲמָ֣ת **׀** עַד־נַ֣חַל מִצְרַ֗יִם לִפְנֵי֙ יְהֹוָ֣ה אֱלֹהֵ֔ינוּ שִׁבְעַ֥ת יָמִ֖ים וְשִׁבְעַ֣ת יָמִ֑ים אַרְבָּעָ֥ה עָשָׂ֖ר יֽוֹם׃
 
 
 And Shlomo celebrated the *chag* at that time, and all of Yisroel were with him, a huge congregation, [stretching] from the entrance of Chamos to the Brook of Egypt, in the presence of Adonoy, our God, [lasting] seven days and seven [more] days, a total of fourteen days.
@@ -3726,7 +3726,7 @@ On the eighth day, he sent the people off and they blessed the king, and they re
 [https://torahapp.org/share/book/I%20Kings/r/9:1](https://torahapp.org/share/book/I%20Kings/r/9:1)
 
 
-וַֽיְהִי֙ כְּכַלּ֣וֹת שְׁלֹמֹ֔ה לִבְנ֥וֹת אֶת־בֵּית־יְהֹוָ֖ה וְאֶת־בֵּ֣ית הַמֶּ֑לֶךְ וְאֵת֙ כׇּל־חֵ֣שֶׁק שְׁלֹמֹ֔ה אֲשֶׁ֥ר חָפֵ֖ץ לַעֲשֽׂוֹת׃{פ}
+וַֽיְהִי֙ כְּכַלּ֣וֹת שְׁלֹמֹ֔ה לִבְנ֥וֹת אֶת־בֵּית־יְהֹוָ֖ה וְאֶת־בֵּ֣ית הַמֶּ֑לֶךְ וְאֵת֙ כׇּל־חֵ֣שֶׁק שְׁלֹמֹ֔ה אֲשֶׁ֥ר חָפֵ֖ץ לַעֲשֽׂוֹת׃ {פ}
 
 
 And it was when Shlomo completed building the Beis Hamikdosh of Adonoy and the house of the king, and all the desires of Shlomo that he wished to do.
@@ -3814,7 +3814,7 @@ And this Beis Hamikdosh will be most high, [and] all who pass by it will be asto
 [https://torahapp.org/share/book/I%20Kings/r/9:9](https://torahapp.org/share/book/I%20Kings/r/9:9)
 
 
-וְאָמְר֗וּ עַל֩ אֲשֶׁ֨ר עָזְב֜וּ אֶת־יְהֹוָ֣ה אֱלֹהֵיהֶ֗ם אֲשֶׁ֨ר הוֹצִ֣יא אֶת־אֲבֹתָם֮ מֵאֶ֣רֶץ מִצְרַ֒יִם֒ וַֽיַּחֲזִ֙קוּ֙ בֵּאלֹהִ֣ים אֲחֵרִ֔ים (וישתחו) [וַיִּשְׁתַּחֲו֥וּ] לָהֶ֖ם וַיַּעַבְדֻ֑ם עַל־כֵּ֗ן הֵבִ֤יא יְהֹוָה֙ עֲלֵיהֶ֔ם אֵ֥ת כׇּל־הָרָעָ֖ה הַזֹּֽאת׃{פ}
+וְאָמְר֗וּ עַל֩ אֲשֶׁ֨ר עָזְב֜וּ אֶת־יְהֹוָ֣ה אֱלֹהֵיהֶ֗ם אֲשֶׁ֨ר הוֹצִ֣יא אֶת־אֲבֹתָם֮ מֵאֶ֣רֶץ מִצְרַ֒יִם֒ וַֽיַּחֲזִ֙קוּ֙ בֵּאלֹהִ֣ים אֲחֵרִ֔ים (וישתחו) [וַיִּשְׁתַּחֲו֥וּ] לָהֶ֖ם וַיַּעַבְדֻ֑ם עַל־כֵּ֗ן הֵבִ֤יא יְהֹוָה֙ עֲלֵיהֶ֔ם אֵ֥ת כׇּל־הָרָעָ֖ה הַזֹּֽאת׃ {פ}
 
 
 And they will say, ‘Because they abandoned Adonoy, their God Who took out their fathers from the land of Egypt, and they took hold of other gods, and bowed to them, and worshipped them. Therefore, Adonoy, their god brought upon them all this evil.
@@ -3858,7 +3858,7 @@ Chirom left Tzor to see the cities that Shlomo had given to him and they did not
 [https://torahapp.org/share/book/I%20Kings/r/9:13](https://torahapp.org/share/book/I%20Kings/r/9:13)
 
 
-וַיֹּ֕אמֶר מָ֚ה הֶעָרִ֣ים הָאֵ֔לֶּה אֲשֶׁר־נָתַ֥תָּה לִּ֖י אָחִ֑י וַיִּקְרָ֤א לָהֶם֙ אֶ֣רֶץ כָּב֔וּל עַ֖ד הַיּ֥וֹם הַזֶּֽה׃{פ}
+וַיֹּ֕אמֶר מָ֚ה הֶעָרִ֣ים הָאֵ֔לֶּה אֲשֶׁר־נָתַ֥תָּה לִּ֖י אָחִ֑י וַיִּקְרָ֤א לָהֶם֙ אֶ֣רֶץ כָּב֔וּל עַ֖ד הַיּ֥וֹם הַזֶּֽה׃ {פ}
 
 
 And he said [to Shlomo], “What kind of cities are these that you have given me, my brother?” So he called them the land of Kovul to this day.
@@ -3880,7 +3880,7 @@ Then Chirom sent to the king one hundred twenty measures of gold.
 [https://torahapp.org/share/book/I%20Kings/r/9:15](https://torahapp.org/share/book/I%20Kings/r/9:15)
 
 
-וְזֶ֨ה דְבַר־הַמַּ֜ס אֲשֶֽׁר־הֶעֱלָ֣ה**׀** הַמֶּ֣לֶךְ שְׁלֹמֹ֗ה לִבְנוֹת֩ אֶת־בֵּ֨ית יְהֹוָ֤ה וְאֶת־בֵּיתוֹ֙ וְאֶת־הַמִּלּ֔וֹא וְאֵ֖ת חוֹמַ֣ת יְרוּשָׁלָ֑͏ִם וְאֶת־חָצֹ֥ר וְאֶת־מְגִדּ֖וֹ וְאֶת־גָּֽזֶר׃
+וְזֶ֨ה דְבַר־הַמַּ֜ס אֲשֶֽׁר־הֶעֱלָ֣ה **׀** הַמֶּ֣לֶךְ שְׁלֹמֹ֗ה לִבְנוֹת֩ אֶת־בֵּ֨ית יְהֹוָ֤ה וְאֶת־בֵּיתוֹ֙ וְאֶת־הַמִּלּ֔וֹא וְאֵ֖ת חוֹמַ֣ת יְרוּשָׁלָ֑͏ִם וְאֶת־חָצֹ֥ר וְאֶת־מְגִדּ֖וֹ וְאֶת־גָּֽזֶר׃
 
 
 And this is the review of the tax that Shlomo ha Melech imposed [in order] to build the Beis Hamikdosh of Adonoy, and his own house, the Millo, and the walls of Yerushalayim, and Chotzor, Megido and Gezer.
@@ -3924,7 +3924,7 @@ And [also] Baalos and Tadmor, in the desert of the land.
 [https://torahapp.org/share/book/I%20Kings/r/9:19](https://torahapp.org/share/book/I%20Kings/r/9:19)
 
 
-וְאֵ֨ת כׇּל־עָרֵ֤י הַֽמִּסְכְּנוֹת֙ אֲשֶׁ֣ר הָי֣וּ לִשְׁלֹמֹ֔ה וְאֵת֙ עָרֵ֣י הָרֶ֔כֶב וְאֵ֖ת עָרֵ֣י הַפָּרָשִׁ֑ים וְאֵ֣ת**׀** חֵ֣שֶׁק שְׁלֹמֹ֗ה אֲשֶׁ֤ר חָשַׁק֙ לִבְנ֤וֹת בִּירוּשָׁלַ֙͏ִם֙ וּבַלְּבָנ֔וֹן וּבְכֹ֖ל אֶ֥רֶץ מֶמְשַׁלְתּֽוֹ׃
+וְאֵ֨ת כׇּל־עָרֵ֤י הַֽמִּסְכְּנוֹת֙ אֲשֶׁ֣ר הָי֣וּ לִשְׁלֹמֹ֔ה וְאֵת֙ עָרֵ֣י הָרֶ֔כֶב וְאֵ֖ת עָרֵ֣י הַפָּרָשִׁ֑ים וְאֵ֣ת **׀** חֵ֣שֶׁק שְׁלֹמֹ֗ה אֲשֶׁ֤ר חָשַׁק֙ לִבְנ֤וֹת בִּירוּשָׁלַ֙͏ִם֙ וּבַלְּבָנ֔וֹן וּבְכֹ֖ל אֶ֥רֶץ מֶמְשַׁלְתּֽוֹ׃
 
 
 And all the storage cities that Shlomo possessed, and the cities of [his] chariots, and the cities of his cavalry, and the desires of Shlomo that he desired to build in Yerushalayim, in Lebanon and in all the land of his dominion.
@@ -3957,7 +3957,7 @@ Their children who remained after them in the land whom the Bnei Yisroel were un
 [https://torahapp.org/share/book/I%20Kings/r/9:22](https://torahapp.org/share/book/I%20Kings/r/9:22)
 
 
-וּמִבְּנֵי֙ יִשְׂרָאֵ֔ל לֹא־נָתַ֥ן שְׁלֹמֹ֖ה עָ֑בֶד כִּי־הֵ֞ם אַנְשֵׁ֣י הַמִּלְחָמָ֗ה וַֽעֲבָדָיו֙ וְשָׂרָ֣יו וְשָׁלִישָׁ֔יו וְשָׂרֵ֥י רִכְבּ֖וֹ וּפָרָשָֽׁיו׃{ס}
+וּמִבְּנֵי֙ יִשְׂרָאֵ֔ל לֹא־נָתַ֥ן שְׁלֹמֹ֖ה עָ֑בֶד כִּי־הֵ֞ם אַנְשֵׁ֣י הַמִּלְחָמָ֗ה וַֽעֲבָדָיו֙ וְשָׂרָ֣יו וְשָׁלִישָׁ֔יו וְשָׂרֵ֥י רִכְבּ֖וֹ וּפָרָשָֽׁיו׃ {ס}
 
 
 [However] from the Bnei Yisroel, Shlomo did not place [any type] of servitude; for they were men of war, his servants, his officers, his aides, and the commanders of his chariots and cavalry.
@@ -3968,7 +3968,7 @@ Their children who remained after them in the land whom the Bnei Yisroel were un
 [https://torahapp.org/share/book/I%20Kings/r/9:23](https://torahapp.org/share/book/I%20Kings/r/9:23)
 
 
-אֵ֣לֶּה**׀** שָׂרֵ֣י הַנִּצָּבִ֗ים אֲשֶׁ֤ר עַל־הַמְּלָאכָה֙ לִשְׁלֹמֹ֔ה חֲמִשִּׁ֖ים וַחֲמֵ֣שׁ מֵא֑וֹת הָרֹדִ֣ים בָּעָ֔ם הָעֹשִׂ֖ים בַּמְּלָאכָֽה׃
+אֵ֣לֶּה **׀** שָׂרֵ֣י הַנִּצָּבִ֗ים אֲשֶׁ֤ר עַל־הַמְּלָאכָה֙ לִשְׁלֹמֹ֔ה חֲמִשִּׁ֖ים וַחֲמֵ֣שׁ מֵא֑וֹת הָרֹדִ֣ים בָּעָ֔ם הָעֹשִׂ֖ים בַּמְּלָאכָֽה׃
 
 
 These were the supervising officers that over saw the work for Shlomo, [there were] five hundred and fifty [of them], who controlled the people who did the work.
@@ -4023,7 +4023,7 @@ And Chirom sent his servants in the ship, they were sailors, who were experts of
 [https://torahapp.org/share/book/I%20Kings/r/9:28](https://torahapp.org/share/book/I%20Kings/r/9:28)
 
 
-וַיָּבֹ֣אוּ אוֹפִ֔ירָה וַיִּקְח֤וּ מִשָּׁם֙ זָהָ֔ב אַרְבַּע־מֵא֥וֹת וְעֶשְׂרִ֖ים כִּכָּ֑ר וַיָּבִ֖אוּ אֶל־הַמֶּ֥לֶךְ שְׁלֹמֹֽה׃{פ}
+וַיָּבֹ֣אוּ אוֹפִ֔ירָה וַיִּקְח֤וּ מִשָּׁם֙ זָהָ֔ב אַרְבַּע־מֵא֥וֹת וְעֶשְׂרִ֖ים כִּכָּ֑ר וַיָּבִ֖אוּ אֶל־הַמֶּ֥לֶךְ שְׁלֹמֹֽה׃ {פ}
 
 
 They came to ophir and took from there for hundred measures of gold, and they delivered it to Shlomo haMelech.
@@ -4136,7 +4136,7 @@ Blessed be Adonoy, your God, Who desired you to place you on the throne of Yisro
 [https://torahapp.org/share/book/I%20Kings/r/10:10](https://torahapp.org/share/book/I%20Kings/r/10:10)
 
 
-וַתִּתֵּ֨ן לַמֶּ֜לֶךְ מֵאָ֥ה וְעֶשְׂרִ֣ים**׀** כִּכַּ֣ר זָהָ֗ב וּבְשָׂמִ֛ים הַרְבֵּ֥ה מְאֹ֖ד וְאֶ֣בֶן יְקָרָ֑ה לֹ֣א בָא֩ כַבֹּ֨שֶׂם הַה֥וּא עוֹד֙ לָרֹ֔ב אֲשֶׁר־נָתְנָ֥ה מַֽלְכַּת־שְׁבָ֖א לַמֶּ֥לֶךְ שְׁלֹמֹֽה׃
+וַתִּתֵּ֨ן לַמֶּ֜לֶךְ מֵאָ֥ה וְעֶשְׂרִ֣ים **׀** כִּכַּ֣ר זָהָ֗ב וּבְשָׂמִ֛ים הַרְבֵּ֥ה מְאֹ֖ד וְאֶ֣בֶן יְקָרָ֑ה לֹ֣א בָא֩ כַבֹּ֨שֶׂם הַה֥וּא עוֹד֙ לָרֹ֔ב אֲשֶׁר־נָתְנָ֥ה מַֽלְכַּת־שְׁבָ֖א לַמֶּ֥לֶךְ שְׁלֹמֹֽה׃
 
 
 She gave the king one hundred and twenty measures of gold, and huge amounts of spices and precious stones. There never again came spices in such huge amounts as the queen of Sheva gave to Shlomo ha Melech.
@@ -4169,7 +4169,7 @@ The king made the coral into a pathway to the Beis Hamikdosh of Adonoy and for t
 [https://torahapp.org/share/book/I%20Kings/r/10:13](https://torahapp.org/share/book/I%20Kings/r/10:13)
 
 
-וְהַמֶּ֨לֶךְ שְׁלֹמֹ֜ה נָתַ֣ן לְמַֽלְכַּת־שְׁבָ֗א אֶת־כׇּל־חֶפְצָהּ֙ אֲשֶׁ֣ר שָׁאָ֔לָה מִלְּבַד֙ אֲשֶׁ֣ר נָֽתַן־לָ֔הּ כְּיַ֖ד הַמֶּ֣לֶךְ שְׁלֹמֹ֑ה וַתֵּ֛פֶן וַתֵּ֥לֶךְ לְאַרְצָ֖הּ הִ֥יא וַעֲבָדֶֽיהָ׃{פ}
+וְהַמֶּ֨לֶךְ שְׁלֹמֹ֜ה נָתַ֣ן לְמַֽלְכַּת־שְׁבָ֗א אֶת־כׇּל־חֶפְצָהּ֙ אֲשֶׁ֣ר שָׁאָ֔לָה מִלְּבַד֙ אֲשֶׁ֣ר נָֽתַן־לָ֔הּ כְּיַ֖ד הַמֶּ֣לֶךְ שְׁלֹמֹ֑ה וַתֵּ֛פֶן וַתֵּ֥לֶךְ לְאַרְצָ֖הּ הִ֥יא וַעֲבָדֶֽיהָ׃ {פ}
 
 
 And Shlomo ha Melech gave to the queen of Sheva all that she desired, all that she asked for; aside from what he gave her in keeping with the generosity of Shlomo haMelech. She turned, and went back to her land she and all her servants.
@@ -4213,7 +4213,7 @@ And Shlomo ha Melech made two hundred [full] shields of soft gold; six hundred m
 [https://torahapp.org/share/book/I%20Kings/r/10:17](https://torahapp.org/share/book/I%20Kings/r/10:17)
 
 
-וּשְׁלֹשׁ־מֵא֤וֹת מָֽגִנִּים֙ זָהָ֣ב שָׁח֔וּט שְׁלֹ֤שֶׁת מָנִים֙ זָהָ֔ב יַעֲלֶ֖ה עַל־הַמָּגֵ֣ן הָאֶחָ֑ת וַיִּתְּנֵ֣ם הַמֶּ֔לֶךְ בֵּ֖ית יַ֥עַר הַלְּבָנֽוֹן׃{פ}
+וּשְׁלֹשׁ־מֵא֤וֹת מָֽגִנִּים֙ זָהָ֣ב שָׁח֔וּט שְׁלֹ֤שֶׁת מָנִים֙ זָהָ֔ב יַעֲלֶ֖ה עַל־הַמָּגֵ֣ן הָאֶחָ֑ת וַיִּתְּנֵ֣ם הַמֶּ֔לֶךְ בֵּ֖ית יַ֥עַר הַלְּבָנֽוֹן׃ {פ}
 
 
 [He also made] three hundred [regular] shields of soft gold, three hundred *maneh* of gold went into one shield; and the king placed them in the House of the forest of Lebanon.
@@ -4268,7 +4268,7 @@ All the drinking cups of Shlomo ha Melech were made of gold, and all the vessels
 [https://torahapp.org/share/book/I%20Kings/r/10:22](https://torahapp.org/share/book/I%20Kings/r/10:22)
 
 
-כִּי֩ אֳנִ֨י תַרְשִׁ֤ישׁ לַמֶּ֙לֶךְ֙ בַּיָּ֔ם עִ֖ם אֳנִ֣י חִירָ֑ם אַחַת֩ לְשָׁלֹ֨שׁ שָׁנִ֜ים תָּב֣וֹא**׀** אֳנִ֣י תַרְשִׁ֗ישׁ נֹֽשְׂאֵת֙ זָהָ֣ב וָכֶ֔סֶף שֶׁנְהַבִּ֥ים וְקֹפִ֖ים וְתֻכִּיִּֽים׃
+כִּי֩ אֳנִ֨י תַרְשִׁ֤ישׁ לַמֶּ֙לֶךְ֙ בַּיָּ֔ם עִ֖ם אֳנִ֣י חִירָ֑ם אַחַת֩ לְשָׁלֹ֨שׁ שָׁנִ֜ים תָּב֣וֹא **׀** אֳנִ֣י תַרְשִׁ֗ישׁ נֹֽשְׂאֵת֙ זָהָ֣ב וָכֶ֔סֶף שֶׁנְהַבִּ֥ים וְקֹפִ֖ים וְתֻכִּיִּֽים׃
 
 
 For the king had ships of Tarshish at sea, with the ships of Chirom [as well]; [and] once in three years the ships of Tarshish would come carrying gold, silver, ivory, monkeys and peacocks.
@@ -4301,7 +4301,7 @@ And the whole world sought the presence of Shlomo, to listen to the wisdom that 
 [https://torahapp.org/share/book/I%20Kings/r/10:25](https://torahapp.org/share/book/I%20Kings/r/10:25)
 
 
-וְהֵ֣מָּה מְבִאִ֣ים אִ֣ישׁ מִנְחָת֡וֹ כְּלֵ֣י כֶ֩סֶף֩ וּכְלֵ֨י זָהָ֤ב וּשְׂלָמוֹת֙ וְנֵ֣שֶׁק וּבְשָׂמִ֔ים סוּסִ֖ים וּפְרָדִ֑ים דְּבַר־שָׁנָ֖ה בְּשָׁנָֽה׃{ס}
+וְהֵ֣מָּה מְבִאִ֣ים אִ֣ישׁ מִנְחָת֡וֹ כְּלֵ֣י כֶ֩סֶף֩ וּכְלֵ֨י זָהָ֤ב וּשְׂלָמוֹת֙ וְנֵ֣שֶׁק וּבְשָׂמִ֔ים סוּסִ֖ים וּפְרָדִ֑ים דְּבַר־שָׁנָ֖ה בְּשָׁנָֽה׃ {ס}
 
 
 They brought, each one of them, his gift, vessels of silver, vessels of gold, clothing, weapons, spices, horses and mules; year after year.
@@ -4345,7 +4345,7 @@ The source of the horses that Shlomo possessed was from Egypt and from a privile
 [https://torahapp.org/share/book/I%20Kings/r/10:29](https://torahapp.org/share/book/I%20Kings/r/10:29)
 
 
-וַֽ֠תַּעֲלֶ֠ה וַתֵּצֵ֨א מֶרְכָּבָ֤ה מִמִּצְרַ֙יִם֙ בְּשֵׁ֣שׁ מֵא֣וֹת כֶּ֔סֶף וְס֖וּס בַּחֲמִשִּׁ֣ים וּמֵאָ֑ה וְ֠כֵ֠ן לְכׇל־מַלְכֵ֧י הַחִתִּ֛ים וּלְמַלְכֵ֥י אֲרָ֖ם בְּיָדָ֥ם יֹצִֽאוּ׃{פ}
+וַֽ֠תַּעֲלֶ֠ה וַתֵּצֵ֨א מֶרְכָּבָ֤ה מִמִּצְרַ֙יִם֙ בְּשֵׁ֣שׁ מֵא֣וֹת כֶּ֔סֶף וְס֖וּס בַּחֲמִשִּׁ֣ים וּמֵאָ֑ה וְ֠כֵ֠ן לְכׇל־מַלְכֵ֧י הַחִתִּ֛ים וּלְמַלְכֵ֥י אֲרָ֖ם בְּיָדָ֥ם יֹצִֽאוּ׃ {פ}
 
 
 A chariot would be exported from Egypt for six hundred silver pieces and a single horse for one hundred fifty. In this manner [the horses of] all the kings of Hittite and Aram were exported through them.
@@ -4414,7 +4414,7 @@ Shlomo followed after Ashtores, the god of the Tzodnites, and after Milcom, the 
 [https://torahapp.org/share/book/I%20Kings/r/11:6](https://torahapp.org/share/book/I%20Kings/r/11:6)
 
 
-וַיַּ֧עַשׂ שְׁלֹמֹ֛ה הָרַ֖ע בְּעֵינֵ֣י יְהֹוָ֑ה וְלֹ֥א מִלֵּ֛א אַחֲרֵ֥י יְהֹוָ֖ה כְּדָוִ֥ד אָבִֽיו׃{ס}
+וַיַּ֧עַשׂ שְׁלֹמֹ֛ה הָרַ֖ע בְּעֵינֵ֣י יְהֹוָ֑ה וְלֹ֥א מִלֵּ֛א אַחֲרֵ֥י יְהֹוָ֖ה כְּדָוִ֥ד אָבִֽיו׃ {ס}
 
 
 And thus Shlomo did that which was evil in the eyes of Adonoy; and he was not completely devoted to Adonoy as was Dovid, his father.
@@ -4458,7 +4458,7 @@ And Adonoy was angered by Shlomo, for his heart was turned away from Adonoy, the
 [https://torahapp.org/share/book/I%20Kings/r/11:10](https://torahapp.org/share/book/I%20Kings/r/11:10)
 
 
-וְצִוָּ֤ה אֵלָיו֙ עַל־הַדָּבָ֣ר הַזֶּ֔ה לְבִ֨לְתִּי־לֶ֔כֶת אַחֲרֵ֖י אֱלֹהִ֣ים אֲחֵרִ֑ים וְלֹ֣א שָׁמַ֔ר אֵ֥ת אֲשֶׁר־צִוָּ֖ה יְהֹוָֽה׃{פ}
+וְצִוָּ֤ה אֵלָיו֙ עַל־הַדָּבָ֣ר הַזֶּ֔ה לְבִ֨לְתִּי־לֶ֔כֶת אַחֲרֵ֖י אֱלֹהִ֣ים אֲחֵרִ֑ים וְלֹ֣א שָׁמַ֔ר אֵ֥ת אֲשֶׁר־צִוָּ֖ה יְהֹוָֽה׃ {פ}
 
 
 And had commanded him about this [very] thing, not to go after alien gods; and he did not preserve what Adonoy commanded.
@@ -4491,7 +4491,7 @@ But in your lifetime I will not do it, for the sake of Dovid, your father, but f
 [https://torahapp.org/share/book/I%20Kings/r/11:13](https://torahapp.org/share/book/I%20Kings/r/11:13)
 
 
-רַ֤ק אֶת־כׇּל־הַמַּמְלָכָה֙ לֹ֣א אֶקְרָ֔ע שֵׁ֥בֶט אֶחָ֖ד אֶתֵּ֣ן לִבְנֶ֑ךָ לְמַ֙עַן֙ דָּוִ֣ד עַבְדִּ֔י וּלְמַ֥עַן יְרוּשָׁלַ֖͏ִם אֲשֶׁ֥ר בָּחָֽרְתִּי׃{ס}
+רַ֤ק אֶת־כׇּל־הַמַּמְלָכָה֙ לֹ֣א אֶקְרָ֔ע שֵׁ֥בֶט אֶחָ֖ד אֶתֵּ֣ן לִבְנֶ֑ךָ לְמַ֙עַן֙ דָּוִ֣ד עַבְדִּ֔י וּלְמַ֥עַן יְרוּשָׁלַ֖͏ִם אֲשֶׁ֥ר בָּחָֽרְתִּי׃ {ס}
 
 
 However, the entire kingdom I will not tear away [from you]; but one tribe, I will give to your son, for the sake of Dovid, your father, and for the sake of Yerushalayim that I have chosen.
@@ -4590,7 +4590,7 @@ Hadad heard in Egypt that Dovid slept with his fathers, and that Yoav, commander
 [https://torahapp.org/share/book/I%20Kings/r/11:22](https://torahapp.org/share/book/I%20Kings/r/11:22)
 
 
-וַיֹּ֧אמֶר ל֣וֹ פַרְעֹ֗ה כִּ֠י מָֽה־אַתָּ֤ה חָסֵר֙ עִמִּ֔י וְהִנְּךָ֥ מְבַקֵּ֖שׁ לָלֶ֣כֶת אֶל־אַרְצֶ֑ךָ וַיֹּ֣אמֶֽר׀לֹ֔א כִּ֥י שַׁלֵּ֖חַ תְּשַׁלְּחֵֽנִי׃
+וַיֹּ֧אמֶר ל֣וֹ פַרְעֹ֗ה כִּ֠י מָֽה־אַתָּ֤ה חָסֵר֙ עִמִּ֔י וְהִנְּךָ֥ מְבַקֵּ֖שׁ לָלֶ֣כֶת אֶל־אַרְצֶ֑ךָ וַיֹּ֣אמֶֽר ׀ לֹ֔א כִּ֥י שַׁלֵּ֖חַ תְּשַׁלְּחֵֽנִי׃
 
 
 Pharaoh said to him, “What are you lacking with me that you ask to go to your land?” And he said, “No, but release me nevertheless.”
@@ -4623,7 +4623,7 @@ He gathered men around him and he was the leader of troops when Dovid killed the
 [https://torahapp.org/share/book/I%20Kings/r/11:25](https://torahapp.org/share/book/I%20Kings/r/11:25)
 
 
-וַיְהִ֨י שָׂטָ֤ן לְיִשְׂרָאֵל֙ כׇּל־יְמֵ֣י שְׁלֹמֹ֔ה וְאֶת־הָרָעָ֖ה אֲשֶׁ֣ר הֲדָ֑ד וַיָּ֙קָץ֙ בְּיִשְׂרָאֵ֔ל וַיִּמְלֹ֖ךְ עַל־אֲרָֽם׃{פ}
+וַיְהִ֨י שָׂטָ֤ן לְיִשְׂרָאֵל֙ כׇּל־יְמֵ֣י שְׁלֹמֹ֔ה וְאֶת־הָרָעָ֖ה אֲשֶׁ֣ר הֲדָ֑ד וַיָּ֙קָץ֙ בְּיִשְׂרָאֵ֔ל וַיִּמְלֹ֖ךְ עַל־אֲרָֽם׃ {פ}
 
 
 He antagonized Yisroel during all the days of Shlomo in conjunction with the evil of Hadad. He detested yisroel and ruled over Arom.
@@ -4656,7 +4656,7 @@ It was about this matter that he raised his hand against the king: Shlomo had bu
 [https://torahapp.org/share/book/I%20Kings/r/11:28](https://torahapp.org/share/book/I%20Kings/r/11:28)
 
 
-וְהָאִ֥ישׁ יָרׇבְעָ֖ם גִּבּ֣וֹר חָ֑יִל וַיַּ֨רְא שְׁלֹמֹ֜ה אֶת־הַנַּ֗עַר כִּֽי־עֹשֵׂ֤ה מְלָאכָה֙ ה֔וּא וַיַּפְקֵ֣ד אֹת֔וֹ לְכׇל־סֵ֖בֶל בֵּ֥ית יוֹסֵֽף׃{ס}
+וְהָאִ֥ישׁ יָרׇבְעָ֖ם גִּבּ֣וֹר חָ֑יִל וַיַּ֨רְא שְׁלֹמֹ֜ה אֶת־הַנַּ֗עַר כִּֽי־עֹשֵׂ֤ה מְלָאכָה֙ ה֔וּא וַיַּפְקֵ֣ד אֹת֔וֹ לְכׇל־סֵ֖בֶל בֵּ֥ית יוֹסֵֽף׃ {ס}
 
 
 This man Yerovom was a man of great valor; and Shlomo had seen that this young man, did his work with diligence, and appointed him over all the [tax] burdens of the House of Yosef.
@@ -4700,7 +4700,7 @@ And he said to Yerovom, “Take ten pieces for yourself, for so has said Adonoy,
 [https://torahapp.org/share/book/I%20Kings/r/11:32](https://torahapp.org/share/book/I%20Kings/r/11:32)
 
 
-וְהַשֵּׁ֥בֶט הָאֶחָ֖ד יִֽהְיֶה־לּ֑וֹ לְמַ֣עַן**׀** עַבְדִּ֣י דָוִ֗ד וּלְמַ֙עַן֙ יְר֣וּשָׁלַ֔͏ִם הָעִיר֙ אֲשֶׁ֣ר בָּחַ֣רְתִּי בָ֔הּ מִכֹּ֖ל שִׁבְטֵ֥י יִשְׂרָאֵֽל׃
+וְהַשֵּׁ֥בֶט הָאֶחָ֖ד יִֽהְיֶה־לּ֑וֹ לְמַ֣עַן **׀** עַבְדִּ֣י דָוִ֗ד וּלְמַ֙עַן֙ יְר֣וּשָׁלַ֔͏ִם הָעִיר֙ אֲשֶׁ֣ר בָּחַ֣רְתִּי בָ֔הּ מִכֹּ֖ל שִׁבְטֵ֥י יִשְׂרָאֵֽל׃
 
 
 One tribe will remain his for the sake of My servant, Dovid, and for the sake of Yerushalayim, the city that I chose from [among] all the tribes of Yisroel.
@@ -4711,7 +4711,7 @@ One tribe will remain his for the sake of My servant, Dovid, and for the sake of
 [https://torahapp.org/share/book/I%20Kings/r/11:33](https://torahapp.org/share/book/I%20Kings/r/11:33)
 
 
-יַ֣עַן**׀** אֲשֶׁ֣ר עֲזָב֗וּנִי וַיִּֽשְׁתַּחֲווּ֮ לְעַשְׁתֹּ֘רֶת֮ אֱלֹהֵ֣י צִדֹנִין֒ לִכְמוֹשׁ֙ אֱלֹהֵ֣י מוֹאָ֔ב וּלְמִלְכֹּ֖ם אֱלֹהֵ֣י בְנֵֽי־עַמּ֑וֹן וְלֹא־הָלְכ֣וּ בִדְרָכַ֗י לַעֲשׂ֨וֹת הַיָּשָׁ֧ר בְּעֵינַ֛י וְחֻקֹּתַ֥י וּמִשְׁפָּטַ֖י כְּדָוִ֥ד אָבִֽיו׃
+יַ֣עַן **׀** אֲשֶׁ֣ר עֲזָב֗וּנִי וַיִּֽשְׁתַּחֲווּ֮ לְעַשְׁתֹּ֘רֶת֮ אֱלֹהֵ֣י צִדֹנִין֒ לִכְמוֹשׁ֙ אֱלֹהֵ֣י מוֹאָ֔ב וּלְמִלְכֹּ֖ם אֱלֹהֵ֣י בְנֵֽי־עַמּ֑וֹן וְלֹא־הָלְכ֣וּ בִדְרָכַ֗י לַעֲשׂ֨וֹת הַיָּשָׁ֧ר בְּעֵינַ֛י וְחֻקֹּתַ֥י וּמִשְׁפָּטַ֖י כְּדָוִ֥ד אָבִֽיו׃
 
 
 Because they abandoned Me and bowed down to Ashtores, god of the Tsidonim, to Chemosh, god of Moav and to Milcom, god of the children of Amon; and they did not follow in My ways, to do that what is upright in My eyes, to keep My statutes and My judgements as did Dovid, his father.
@@ -4722,7 +4722,7 @@ Because they abandoned Me and bowed down to Ashtores, god of the Tsidonim, to Ch
 [https://torahapp.org/share/book/I%20Kings/r/11:34](https://torahapp.org/share/book/I%20Kings/r/11:34)
 
 
-וְלֹא־אֶקַּ֥ח אֶת־כׇּל־הַמַּמְלָכָ֖ה מִיָּד֑וֹ כִּ֣י**׀** נָשִׂ֣יא אֲשִׁתֶ֗נּוּ כֹּ֚ל יְמֵ֣י חַיָּ֔יו לְמַ֨עַן דָּוִ֤ד עַבְדִּי֙ אֲשֶׁ֣ר בָּחַ֣רְתִּי אֹת֔וֹ אֲשֶׁ֥ר שָׁמַ֖ר מִצְוֺתַ֥י וְחֻקֹּתָֽי׃
+וְלֹא־אֶקַּ֥ח אֶת־כׇּל־הַמַּמְלָכָ֖ה מִיָּד֑וֹ כִּ֣י **׀** נָשִׂ֣יא אֲשִׁתֶ֗נּוּ כֹּ֚ל יְמֵ֣י חַיָּ֔יו לְמַ֨עַן דָּוִ֤ד עַבְדִּי֙ אֲשֶׁ֣ר בָּחַ֣רְתִּי אֹת֔וֹ אֲשֶׁ֥ר שָׁמַ֖ר מִצְוֺתַ֥י וְחֻקֹּתָֽי׃
 
 
 However, I will not take any part of the kingdom from his hand, for I will make him king all the days of his life, for the sake of Dovid, My servant, whom I have chosen, who preserved My *Mitzvos* and My statutes.
@@ -4744,7 +4744,7 @@ But I will take the the kingdom from the hand of his son, and give it to you, th
 [https://torahapp.org/share/book/I%20Kings/r/11:36](https://torahapp.org/share/book/I%20Kings/r/11:36)
 
 
-וְלִבְנ֖וֹ אֶתֵּ֣ן שֵֽׁבֶט־אֶחָ֑ד לְמַ֣עַן הֱיֽוֹת־נִ֣יר לְדָֽוִיד־עַ֠בְדִּ֠י כׇּֽל־הַיָּמִ֤ים׀לְפָנַי֙ בִּיר֣וּשָׁלַ֔͏ִם הָעִיר֙ אֲשֶׁ֣ר בָּחַ֣רְתִּי לִ֔י לָשׂ֥וּם שְׁמִ֖י שָֽׁם׃
+וְלִבְנ֖וֹ אֶתֵּ֣ן שֵֽׁבֶט־אֶחָ֑ד לְמַ֣עַן הֱיֽוֹת־נִ֣יר לְדָֽוִיד־עַ֠בְדִּ֠י כׇּֽל־הַיָּמִ֤ים ׀ לְפָנַי֙ בִּיר֣וּשָׁלַ֔͏ִם הָעִיר֙ אֲשֶׁ֣ר בָּחַ֣רְתִּי לִ֔י לָשׂ֥וּם שְׁמִ֖י שָֽׁם׃
 
 
 And to his son, I will give one tribe in order that there be a lamp for Dovid, My servant, all the days before Me in Yerushalayim, the city that I chose for Myself, to place My Name there.
@@ -4777,7 +4777,7 @@ And it will be, that if you listen to all that I command you, and follow in My w
 [https://torahapp.org/share/book/I%20Kings/r/11:39](https://torahapp.org/share/book/I%20Kings/r/11:39)
 
 
-וַאעַנֶּ֛ה אֶת־זֶ֥רַע דָּוִ֖ד לְמַ֣עַן זֹ֑את אַ֖ךְ לֹ֥א כׇל־הַיָּמִֽים׃{ס}
+וַאעַנֶּ֛ה אֶת־זֶ֥רַע דָּוִ֖ד לְמַ֣עַן זֹ֑את אַ֖ךְ לֹ֥א כׇל־הַיָּמִֽים׃ {ס}
 
 
 And I will afflict Dovid’s descendants because of this, but not for all the days.’ ”
@@ -4788,7 +4788,7 @@ And I will afflict Dovid’s descendants because of this, but not for all the da
 [https://torahapp.org/share/book/I%20Kings/r/11:40](https://torahapp.org/share/book/I%20Kings/r/11:40)
 
 
-וַיְבַקֵּ֥שׁ שְׁלֹמֹ֖ה לְהָמִ֣ית אֶת־יָרׇבְעָ֑ם וַיָּ֣קׇם יָרׇבְעָ֗ם וַיִּבְרַ֤ח מִצְרַ֙יִם֙ אֶל־שִׁישַׁ֣ק מֶֽלֶךְ־מִצְרַ֔יִם וַיְהִ֥י בְמִצְרַ֖יִם עַד־מ֥וֹת שְׁלֹמֹֽה׃{ס}
+וַיְבַקֵּ֥שׁ שְׁלֹמֹ֖ה לְהָמִ֣ית אֶת־יָרׇבְעָ֑ם וַיָּ֣קׇם יָרׇבְעָ֗ם וַיִּבְרַ֤ח מִצְרַ֙יִם֙ אֶל־שִׁישַׁ֣ק מֶֽלֶךְ־מִצְרַ֔יִם וַיְהִ֥י בְמִצְרַ֖יִם עַד־מ֥וֹת שְׁלֹמֹֽה׃ {ס}
 
 
 Shlomo wanted to kill Yerovom, but Yerovom got up and fled to Egypt, to Sheshak, the king of Egypt, and he remained in Egypt until the death of Shlomo.
@@ -4821,7 +4821,7 @@ The days that Shlomo reigned in Yerushalayim; over all Yisroel, were forty years
 [https://torahapp.org/share/book/I%20Kings/r/11:43](https://torahapp.org/share/book/I%20Kings/r/11:43)
 
 
-וַיִּשְׁכַּ֤ב שְׁלֹמֹה֙ עִם־אֲבֹתָ֔יו וַיִּ֨קָּבֵ֔ר בְּעִ֖יר דָּוִ֣ד אָבִ֑יו וַיִּמְלֹ֛ךְ רְחַבְעָ֥ם בְּנ֖וֹ תַּחְתָּֽיו׃{ס}
+וַיִּשְׁכַּ֤ב שְׁלֹמֹה֙ עִם־אֲבֹתָ֔יו וַיִּ֨קָּבֵ֔ר בְּעִ֖יר דָּוִ֣ד אָבִ֑יו וַיִּמְלֹ֛ךְ רְחַבְעָ֥ם בְּנ֖וֹ תַּחְתָּֽיו׃ {ס}
 
 
 Shlomo slept with his fathers, and was buried in the city of Dovid, his father; and Rechavom, his son reigned in his place.
@@ -4846,7 +4846,7 @@ Rechavom went to Shechem because all Yisroel had come to Shechem, to crown him k
 [https://torahapp.org/share/book/I%20Kings/r/12:2](https://torahapp.org/share/book/I%20Kings/r/12:2)
 
 
-וַיְהִ֞י כִּשְׁמֹ֣עַ**׀** יָרׇבְעָ֣ם בֶּן־נְבָ֗ט וְהוּא֙ עוֹדֶ֣נּוּ בְמִצְרַ֔יִם אֲשֶׁ֣ר בָּרַ֔ח מִפְּנֵ֖י הַמֶּ֣לֶךְ שְׁלֹמֹ֑ה וַיֵּ֥שֶׁב יָרׇבְעָ֖ם בְּמִצְרָֽיִם׃
+וַיְהִ֞י כִּשְׁמֹ֣עַ **׀** יָרׇבְעָ֣ם בֶּן־נְבָ֗ט וְהוּא֙ עוֹדֶ֣נּוּ בְמִצְרַ֔יִם אֲשֶׁ֣ר בָּרַ֔ח מִפְּנֵ֖י הַמֶּ֣לֶךְ שְׁלֹמֹ֑ה וַיֵּ֥שֶׁב יָרׇבְעָ֖ם בְּמִצְרָֽיִם׃
 
 
 When Yerovam ben Nevot heard [about this], he was still in Egypt where he had fled from Shlomo ha Melech; and Yerovom continued to live in Egypt.
@@ -5000,7 +5000,7 @@ Thus, the king did not listen to the people, for ti had been ordained by Adonoy 
 [https://torahapp.org/share/book/I%20Kings/r/12:16](https://torahapp.org/share/book/I%20Kings/r/12:16)
 
 
-וַיַּ֣רְא כׇּל־יִשְׂרָאֵ֗ל כִּ֠י לֹא־שָׁמַ֣ע הַמֶּ֘לֶךְ֮ אֲלֵהֶם֒ וַיָּשִׁ֣בוּ הָעָ֣ם אֶת־הַמֶּ֣לֶךְ׀דָּבָ֣ר׀לֵאמֹ֡ר מַה־לָּ֩נוּ֩ חֵ֨לֶק בְּדָוִ֜ד וְלֹא־נַחֲלָ֣ה בְּבֶן־יִשַׁ֗י לְאֹהָלֶ֙יךָ֙ יִשְׂרָאֵ֔ל עַתָּ֕ה רְאֵ֥ה בֵיתְךָ֖ דָּוִ֑ד וַיֵּ֥לֶךְ יִשְׂרָאֵ֖ל לְאֹהָלָֽיו׃
+וַיַּ֣רְא כׇּל־יִשְׂרָאֵ֗ל כִּ֠י לֹא־שָׁמַ֣ע הַמֶּ֘לֶךְ֮ אֲלֵהֶם֒ וַיָּשִׁ֣בוּ הָעָ֣ם אֶת־הַמֶּ֣לֶךְ ׀ דָּבָ֣ר ׀ לֵאמֹ֡ר מַה־לָּ֩נוּ֩ חֵ֨לֶק בְּדָוִ֜ד וְלֹא־נַחֲלָ֣ה בְּבֶן־יִשַׁ֗י לְאֹהָלֶ֙יךָ֙ יִשְׂרָאֵ֔ל עַתָּ֕ה רְאֵ֥ה בֵיתְךָ֖ דָּוִ֑ד וַיֵּ֥לֶךְ יִשְׂרָאֵ֖ל לְאֹהָלָֽיו׃
 
 
 And all Yisroel realized that the king did not listen to them, and the people answered the king with this; saying, “What part do we have in Dovid, nor do we have a heritage in the son of Yishai. [Go] to your tents Oh Yisroel. Now look after your own house, Dovid.” And Yisroel went [back] to their tents.
@@ -5011,7 +5011,7 @@ And all Yisroel realized that the king did not listen to them, and the people an
 [https://torahapp.org/share/book/I%20Kings/r/12:17](https://torahapp.org/share/book/I%20Kings/r/12:17)
 
 
-וּבְנֵ֣י יִשְׂרָאֵ֔ל הַיֹּשְׁבִ֖ים בְּעָרֵ֣י יְהוּדָ֑ה וַיִּמְלֹ֥ךְ עֲלֵיהֶ֖ם רְחַבְעָֽם׃{פ}
+וּבְנֵ֣י יִשְׂרָאֵ֔ל הַיֹּשְׁבִ֖ים בְּעָרֵ֣י יְהוּדָ֑ה וַיִּמְלֹ֥ךְ עֲלֵיהֶ֖ם רְחַבְעָֽם׃ {פ}
 
 
 But as for the Bnei Yisroel, who lived in the cities of Yehudah, Rechavom reigned over them.
@@ -5033,7 +5033,7 @@ Then king Rechavom sent Adoram who was in charge of [collecting] the tax, and al
 [https://torahapp.org/share/book/I%20Kings/r/12:19](https://torahapp.org/share/book/I%20Kings/r/12:19)
 
 
-וַיִּפְשְׁע֤וּ יִשְׂרָאֵל֙ בְּבֵ֣ית דָּוִ֔ד עַ֖ד הַיּ֥וֹם הַזֶּֽה׃{ס}
+וַיִּפְשְׁע֤וּ יִשְׂרָאֵל֙ בְּבֵ֣ית דָּוִ֔ד עַ֖ד הַיּ֥וֹם הַזֶּֽה׃ {ס}
 
 
 So Yisroel revolted against the House of Dovid until this day.
@@ -5055,7 +5055,7 @@ And when all [of] Yisroel heard that Yerovom had returned, they sent and called 
 [https://torahapp.org/share/book/I%20Kings/r/12:21](https://torahapp.org/share/book/I%20Kings/r/12:21)
 
 
-(ויבאו) [וַיָּבֹ֣א] רְחַבְעָם֮ יְרוּשָׁלַ֒͏ִם֒ וַיַּקְהֵל֩ אֶת־כׇּל־בֵּ֨ית יְהוּדָ֜ה וְאֶת־שֵׁ֣בֶט בִּנְיָמִ֗ן מֵאָ֨ה וּשְׁמֹנִ֥ים אֶ֛לֶף בָּח֖וּר עֹשֵׂ֣ה מִלְחָמָ֑ה לְהִלָּחֵם֙ עִם־בֵּ֣ית יִשְׂרָאֵ֔ל לְהָשִׁיב֙ אֶת־הַמְּלוּכָ֔ה לִרְחַבְעָ֖ם בֶּן־שְׁלֹמֹֽה׃{פ}
+(ויבאו) [וַיָּבֹ֣א] רְחַבְעָם֮ יְרוּשָׁלַ֒͏ִם֒ וַיַּקְהֵל֩ אֶת־כׇּל־בֵּ֨ית יְהוּדָ֜ה וְאֶת־שֵׁ֣בֶט בִּנְיָמִ֗ן מֵאָ֨ה וּשְׁמֹנִ֥ים אֶ֛לֶף בָּח֖וּר עֹשֵׂ֣ה מִלְחָמָ֑ה לְהִלָּחֵם֙ עִם־בֵּ֣ית יִשְׂרָאֵ֔ל לְהָשִׁיב֙ אֶת־הַמְּלוּכָ֔ה לִרְחַבְעָ֖ם בֶּן־שְׁלֹמֹֽה׃ {פ}
 
 
 Rechavom came to Yerushalayim, and assembled the entire House of Yehudah, and the tribe of Binyomin one hundred and eighty thousand chosen men of war to fight with the House of Yisroel, to return the kingdom to Rechavom, the son of Shlomo.
@@ -5088,7 +5088,7 @@ Then the word of God was transmitted to Shemayoh, the man of God, saying,
 [https://torahapp.org/share/book/I%20Kings/r/12:24](https://torahapp.org/share/book/I%20Kings/r/12:24)
 
 
-כֹּ֣ה אָמַ֣ר יְהֹוָ֡ה לֹא־תַעֲלוּ֩ וְלֹא־תִלָּ֨חֲמ֜וּן עִם־אֲחֵיכֶ֣ם בְּנֵֽי־יִשְׂרָאֵ֗ל שׁ֚וּבוּ אִ֣ישׁ לְבֵית֔וֹ כִּ֧י מֵאִתִּ֛י נִֽהְיָ֖ה הַדָּבָ֣ר הַזֶּ֑ה וַֽיִּשְׁמְעוּ֙ אֶת־דְּבַ֣ר יְהֹוָ֔ה וַיָּשֻׁ֥בוּ לָלֶ֖כֶת כִּדְבַ֥ר יְהֹוָֽה׃{ס}
+כֹּ֣ה אָמַ֣ר יְהֹוָ֡ה לֹא־תַעֲלוּ֩ וְלֹא־תִלָּ֨חֲמ֜וּן עִם־אֲחֵיכֶ֣ם בְּנֵֽי־יִשְׂרָאֵ֗ל שׁ֚וּבוּ אִ֣ישׁ לְבֵית֔וֹ כִּ֧י מֵאִתִּ֛י נִֽהְיָ֖ה הַדָּבָ֣ר הַזֶּ֑ה וַֽיִּשְׁמְעוּ֙ אֶת־דְּבַ֣ר יְהֹוָ֔ה וַיָּשֻׁ֥בוּ לָלֶ֖כֶת כִּדְבַ֥ר יְהֹוָֽה׃ {ס}
 
 
 ‘So has Adonoy spoken, “Do not go up and do not fight with your brothers, the Bnei Yisroel; let each man return to his house, for this occurence was ordained by Me.’” They listened to the word of Adonoy, and they returned to go [home], according to the word of Adonoy.
@@ -5121,7 +5121,7 @@ And Yerovom said to himself, “Now the kingdom will return to the House of Dovi
 [https://torahapp.org/share/book/I%20Kings/r/12:27](https://torahapp.org/share/book/I%20Kings/r/12:27)
 
 
-אִֽם־יַעֲלֶ֣ה**׀** הָעָ֣ם הַזֶּ֗ה לַעֲשׂ֨וֹת זְבָחִ֤ים בְּבֵית־יְהֹוָה֙ בִּיר֣וּשָׁלַ֔͏ִם וְ֠שָׁ֠ב לֵ֣ב הָעָ֤ם הַזֶּה֙ אֶל־אֲדֹ֣נֵיהֶ֔ם אֶל־רְחַבְעָ֖ם מֶ֣לֶךְ יְהוּדָ֑ה וַהֲרָגֻ֕נִי וְשָׁ֖בוּ אֶל־רְחַבְעָ֥ם מֶלֶךְ־יְהוּדָֽה׃
+אִֽם־יַעֲלֶ֣ה **׀** הָעָ֣ם הַזֶּ֗ה לַעֲשׂ֨וֹת זְבָחִ֤ים בְּבֵית־יְהֹוָה֙ בִּיר֣וּשָׁלַ֔͏ִם וְ֠שָׁ֠ב לֵ֣ב הָעָ֤ם הַזֶּה֙ אֶל־אֲדֹ֣נֵיהֶ֔ם אֶל־רְחַבְעָ֖ם מֶ֣לֶךְ יְהוּדָ֑ה וַהֲרָגֻ֕נִי וְשָׁ֖בוּ אֶל־רְחַבְעָ֥ם מֶלֶךְ־יְהוּדָֽה׃
 
 
 If this people will go up to offer sacrifices in the House of Adonoy, in Yerushalayim; the heart of the this people will turn to their master; to Rechavom, king of Yehudah, and they will kill me and return to Rechavom, king of Yehudah.
@@ -5176,7 +5176,7 @@ And he made the house of altars, and he appointed as priests some of the people,
 [https://torahapp.org/share/book/I%20Kings/r/12:32](https://torahapp.org/share/book/I%20Kings/r/12:32)
 
 
-וַיַּ֣עַשׂ יָרׇבְעָ֣ם׀חָ֡ג בַּחֹ֣דֶשׁ הַשְּׁמִינִ֣י בַחֲמִשָּֽׁה־עָשָׂר֩ י֨וֹם׀לַחֹ֜דֶשׁ כֶּחָ֣ג**׀** אֲשֶׁ֣ר בִּיהוּדָ֗ה וַיַּ֙עַל֙ עַל־הַמִּזְבֵּ֔חַ כֵּ֤ן עָשָׂה֙ בְּבֵֽית־אֵ֔ל לְזַבֵּ֖חַ לָעֲגָלִ֣ים אֲשֶׁר־עָשָׂ֑ה וְהֶֽעֱמִיד֙ בְּבֵ֣ית אֵ֔ל אֶת־כֹּהֲנֵ֥י הַבָּמ֖וֹת אֲשֶׁ֥ר עָשָֽׂה׃
+וַיַּ֣עַשׂ יָרׇבְעָ֣ם ׀ חָ֡ג בַּחֹ֣דֶשׁ הַשְּׁמִינִ֣י בַחֲמִשָּֽׁה־עָשָׂר֩ י֨וֹם ׀ לַחֹ֜דֶשׁ כֶּחָ֣ג **׀** אֲשֶׁ֣ר בִּיהוּדָ֗ה וַיַּ֙עַל֙ עַל־הַמִּזְבֵּ֔חַ כֵּ֤ן עָשָׂה֙ בְּבֵֽית־אֵ֔ל לְזַבֵּ֖חַ לָעֲגָלִ֣ים אֲשֶׁר־עָשָׂ֑ה וְהֶֽעֱמִיד֙ בְּבֵ֣ית אֵ֔ל אֶת־כֹּהֲנֵ֥י הַבָּמ֖וֹת אֲשֶׁ֥ר עָשָֽׂה׃
 
 
 And Yerovom made a festival in the eighth month, on the fifteenth day of the month, like the festival that was held in Yehudah, and he brought up [sacrifices] on the altar. He did the same in Beis Eil, to offer [sacrifices] to the calves that he made; and he established at Beis Eil the priest of the altars, that he had made.
@@ -5187,7 +5187,7 @@ And Yerovom made a festival in the eighth month, on the fifteenth day of the mon
 [https://torahapp.org/share/book/I%20Kings/r/12:33](https://torahapp.org/share/book/I%20Kings/r/12:33)
 
 
-וַיַּ֜עַל עַֽל־הַמִּזְבֵּ֣חַ**׀** אֲשֶׁר־עָשָׂ֣ה בְּבֵֽית־אֵ֗ל בַּחֲמִשָּׁ֨ה עָשָׂ֥ר יוֹם֙ בַּחֹ֣דֶשׁ הַשְּׁמִינִ֔י בַּחֹ֖דֶשׁ אֲשֶׁר־בָּדָ֣א (מלבד) [מִלִּבּ֑וֹ] וַיַּ֤עַשׂ חָג֙ לִבְנֵ֣י יִשְׂרָאֵ֔ל וַיַּ֥עַל עַל־הַמִּזְבֵּ֖חַ לְהַקְטִֽיר׃{פ}
+וַיַּ֜עַל עַֽל־הַמִּזְבֵּ֣חַ **׀** אֲשֶׁר־עָשָׂ֣ה בְּבֵֽית־אֵ֗ל בַּחֲמִשָּׁ֨ה עָשָׂ֥ר יוֹם֙ בַּחֹ֣דֶשׁ הַשְּׁמִינִ֔י בַּחֹ֖דֶשׁ אֲשֶׁר־בָּדָ֣א (מלבד) [מִלִּבּ֑וֹ] וַיַּ֤עַשׂ חָג֙ לִבְנֵ֣י יִשְׂרָאֵ֔ל וַיַּ֥עַל עַל־הַמִּזְבֵּ֖חַ לְהַקְטִֽיר׃ {פ}
 
 
 He brought up [offerings] on the altar that he made in Beis Eil, on the fifteenth day of the eighth month, the month that he thought up out of his own heart; and, he made a festival for the Bnei Yisroel and he went up to the altar to burn incense.
@@ -5201,7 +5201,7 @@ He brought up [offerings] on the altar that he made in Beis Eil, on the fifteent
 [https://torahapp.org/share/book/I%20Kings/r/13:1](https://torahapp.org/share/book/I%20Kings/r/13:1)
 
 
-וְהִנֵּ֣ה**׀** אִ֣ישׁ אֱלֹהִ֗ים בָּ֧א מִיהוּדָ֛ה בִּדְבַ֥ר יְהֹוָ֖ה אֶל־בֵּֽית־אֵ֑ל וְיָרׇבְעָ֛ם עֹמֵ֥ד עַל־הַמִּזְבֵּ֖חַ לְהַקְטִֽיר׃
+וְהִנֵּ֣ה **׀** אִ֣ישׁ אֱלֹהִ֗ים בָּ֧א מִיהוּדָ֛ה בִּדְבַ֥ר יְהֹוָ֖ה אֶל־בֵּֽית־אֵ֑ל וְיָרׇבְעָ֛ם עֹמֵ֥ד עַל־הַמִּזְבֵּ֖חַ לְהַקְטִֽיר׃
 
 
 Then behold, a man of God came from Yehudah, with the word of Adonoy, to Beis Eil; and Yerovom was standing at the Altar to burn an incense offering.
@@ -5234,7 +5234,7 @@ And he gave a sign [proof] on that day saying, “This is the sign that Adonoy h
 [https://torahapp.org/share/book/I%20Kings/r/13:4](https://torahapp.org/share/book/I%20Kings/r/13:4)
 
 
-וַיְהִי֩ כִשְׁמֹ֨עַ הַמֶּ֜לֶךְ אֶת־דְּבַ֣ר אִישׁ־הָאֱלֹהִ֗ים אֲשֶׁ֨ר קָרָ֤א עַל־הַמִּזְבֵּ֙חַ֙ בְּבֵֽית־אֵ֔ל וַיִּשְׁלַ֨ח יָרׇבְעָ֧ם אֶת־יָד֛וֹ מֵעַ֥ל הַמִּזְבֵּ֖חַ לֵאמֹ֣ר׀תִּפְשֻׂ֑הוּ וַתִּיבַ֤שׁ יָדוֹ֙ אֲשֶׁ֣ר שָׁלַ֣ח עָלָ֔יו וְלֹ֥א יָכֹ֖ל לַהֲשִׁיבָ֥הּ אֵלָֽיו׃
+וַיְהִי֩ כִשְׁמֹ֨עַ הַמֶּ֜לֶךְ אֶת־דְּבַ֣ר אִישׁ־הָאֱלֹהִ֗ים אֲשֶׁ֨ר קָרָ֤א עַל־הַמִּזְבֵּ֙חַ֙ בְּבֵֽית־אֵ֔ל וַיִּשְׁלַ֨ח יָרׇבְעָ֧ם אֶת־יָד֛וֹ מֵעַ֥ל הַמִּזְבֵּ֖חַ לֵאמֹ֣ר ׀ תִּפְשֻׂ֑הוּ וַתִּיבַ֤שׁ יָדוֹ֙ אֲשֶׁ֣ר שָׁלַ֣ח עָלָ֔יו וְלֹ֥א יָכֹ֖ל לַהֲשִׁיבָ֥הּ אֵלָֽיו׃
 
 
 And when the king heard the word [message] of the man of God, that he proclaimed about the altar in Beis Eil, Yerovom reached out his hand from above the altar, saying, “Seize him;” but his hand dried up [stiffened] with which he reached out toward him, and he was unable to draw it back to himself.
@@ -5256,7 +5256,7 @@ And the altar split and the ashes spilled from the altar, just as the sign that 
 [https://torahapp.org/share/book/I%20Kings/r/13:6](https://torahapp.org/share/book/I%20Kings/r/13:6)
 
 
-וַיַּ֨עַן הַמֶּ֜לֶךְ וַיֹּ֣אמֶר**׀** אֶל־אִ֣ישׁ הָאֱלֹהִ֗ים חַל־נָ֞א אֶת־פְּנֵ֨י יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ וְהִתְפַּלֵּ֣ל בַּעֲדִ֔י וְתָשֹׁ֥ב יָדִ֖י אֵלָ֑י וַיְחַ֤ל אִישׁ־הָֽאֱלֹהִים֙ אֶת־פְּנֵ֣י יְהֹוָ֔ה וַתָּ֤שׇׁב יַד־הַמֶּ֙לֶךְ֙ אֵלָ֔יו וַתְּהִ֖י כְּבָרִאשֹׁנָֽה׃
+וַיַּ֨עַן הַמֶּ֜לֶךְ וַיֹּ֣אמֶר **׀** אֶל־אִ֣ישׁ הָאֱלֹהִ֗ים חַל־נָ֞א אֶת־פְּנֵ֨י יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ וְהִתְפַּלֵּ֣ל בַּעֲדִ֔י וְתָשֹׁ֥ב יָדִ֖י אֵלָ֑י וַיְחַ֤ל אִישׁ־הָֽאֱלֹהִים֙ אֶת־פְּנֵ֣י יְהֹוָ֔ה וַתָּ֤שׇׁב יַד־הַמֶּ֙לֶךְ֙ אֵלָ֔יו וַתְּהִ֖י כְּבָרִאשֹׁנָֽה׃
 
 
 The king cried out and said to the man of God, “Please beseech Adonoy, your God, and pray for me, that my hand return to me.” The man of God beseeched Adonoy and king’s hand was returned to him, as it was originally.
@@ -5289,7 +5289,7 @@ And the man of God said to the king, “[Even] if you give me half of your house
 [https://torahapp.org/share/book/I%20Kings/r/13:9](https://torahapp.org/share/book/I%20Kings/r/13:9)
 
 
-כִּי־כֵ֣ן**׀** צִוָּ֣ה אֹתִ֗י בִּדְבַ֤ר יְהֹוָה֙ לֵאמֹ֔ר לֹא־תֹ֥אכַל לֶ֖חֶם וְלֹ֣א תִשְׁתֶּה־מָּ֑יִם וְלֹ֣א תָשׁ֔וּב בַּדֶּ֖רֶךְ אֲשֶׁ֥ר הָלָֽכְתָּ׃
+כִּי־כֵ֣ן **׀** צִוָּ֣ה אֹתִ֗י בִּדְבַ֤ר יְהֹוָה֙ לֵאמֹ֔ר לֹא־תֹ֥אכַל לֶ֖חֶם וְלֹ֣א תִשְׁתֶּה־מָּ֑יִם וְלֹ֣א תָשׁ֔וּב בַּדֶּ֖רֶךְ אֲשֶׁ֥ר הָלָֽכְתָּ׃
 
 
 For so has He commanded me by the word of God, saying, “You must not eat bread, nor drink water, and do not return by the road on which you came.”
@@ -5300,7 +5300,7 @@ For so has He commanded me by the word of God, saying, “You must not eat bread
 [https://torahapp.org/share/book/I%20Kings/r/13:10](https://torahapp.org/share/book/I%20Kings/r/13:10)
 
 
-וַיֵּ֖לֶךְ בְּדֶ֣רֶךְ אַחֵ֑ר וְלֹא־שָׁ֣ב בַּדֶּ֔רֶךְ אֲשֶׁ֛ר בָּ֥א בָ֖הּ אֶל־בֵּֽית־אֵֽל׃{פ}
+וַיֵּ֖לֶךְ בְּדֶ֣רֶךְ אַחֵ֑ר וְלֹא־שָׁ֣ב בַּדֶּ֔רֶךְ אֲשֶׁ֛ר בָּ֥א בָ֖הּ אֶל־בֵּֽית־אֵֽל׃ {פ}
 
 
 And so he went on a different way, and he did not return by the road on which he had come to Beis Eil.
@@ -5311,7 +5311,7 @@ And so he went on a different way, and he did not return by the road on which he
 [https://torahapp.org/share/book/I%20Kings/r/13:11](https://torahapp.org/share/book/I%20Kings/r/13:11)
 
 
-וְנָבִ֤יא אֶחָד֙ זָקֵ֔ן יֹשֵׁ֖ב בְּבֵֽית־אֵ֑ל וַיָּב֣וֹא בְנ֡וֹ וַיְסַפֶּר־ל֣וֹ אֶת־כׇּל־הַמַּעֲשֶׂ֣ה אֲשֶׁר־עָשָׂה֩ אִישׁ־הָאֱלֹהִ֨ים׀הַיּ֜וֹם בְּבֵֽית־אֵ֗ל אֶת־הַדְּבָרִים֙ אֲשֶׁ֣ר דִּבֶּ֣ר אֶל־הַמֶּ֔לֶךְ וַֽיְסַפְּר֖וּם לַאֲבִיהֶֽם׃
+וְנָבִ֤יא אֶחָד֙ זָקֵ֔ן יֹשֵׁ֖ב בְּבֵֽית־אֵ֑ל וַיָּב֣וֹא בְנ֡וֹ וַיְסַפֶּר־ל֣וֹ אֶת־כׇּל־הַמַּעֲשֶׂ֣ה אֲשֶׁר־עָשָׂה֩ אִישׁ־הָאֱלֹהִ֨ים ׀ הַיּ֜וֹם בְּבֵֽית־אֵ֗ל אֶת־הַדְּבָרִים֙ אֲשֶׁ֣ר דִּבֶּ֣ר אֶל־הַמֶּ֔לֶךְ וַֽיְסַפְּר֖וּם לַאֲבִיהֶֽם׃
 
 
 There was an old prophet who lived in Beis Eil; and his son came and told him about everything that the man of God performed that day in Beis Eil, [and] the words that he had spoken to the king, they related to their father.
@@ -5410,7 +5410,7 @@ And he returned with him and he ate bread in his house and drank water.
 [https://torahapp.org/share/book/I%20Kings/r/13:20](https://torahapp.org/share/book/I%20Kings/r/13:20)
 
 
-וַיְהִ֕י הֵ֥ם יֹשְׁבִ֖ים אֶל־הַשֻּׁלְחָ֑ן{פ}
+וַיְהִ֕י הֵ֥ם יֹשְׁבִ֖ים אֶל־הַשֻּׁלְחָ֑ן {פ}
 וַֽיְהִי֙ דְּבַר־יְהֹוָ֔ה אֶל־הַנָּבִ֖יא אֲשֶׁ֥ר הֱשִׁיבֽוֹ׃
 
 
@@ -5543,7 +5543,7 @@ After he buried him, he spoke to his sons saying, “When I die, bury me in the 
 [https://torahapp.org/share/book/I%20Kings/r/13:32](https://torahapp.org/share/book/I%20Kings/r/13:32)
 
 
-כִּי֩ הָיֹ֨ה יִֽהְיֶ֜ה הַדָּבָ֗ר אֲשֶׁ֤ר קָרָא֙ בִּדְבַ֣ר יְהֹוָ֔ה עַל־הַמִּזְבֵּ֖חַ אֲשֶׁ֣ר בְּבֵֽית־אֵ֑ל וְעַל֙ כׇּל־בָּתֵּ֣י הַבָּמ֔וֹת אֲשֶׁ֖ר בְּעָרֵ֥י שֹׁמְרֽוֹן׃{פ}
+כִּי֩ הָיֹ֨ה יִֽהְיֶ֜ה הַדָּבָ֗ר אֲשֶׁ֤ר קָרָא֙ בִּדְבַ֣ר יְהֹוָ֔ה עַל־הַמִּזְבֵּ֖חַ אֲשֶׁ֣ר בְּבֵֽית־אֵ֑ל וְעַל֙ כׇּל־בָּתֵּ֣י הַבָּמ֔וֹת אֲשֶׁ֖ר בְּעָרֵ֥י שֹׁמְרֽוֹן׃ {פ}
 
 
 For the message will certainly come to pass that he called out by the word of God concerning the altar that is in Beis Eil, and about all the houses of the altars that are in the cities of Shomron.”
@@ -5565,7 +5565,7 @@ For the message will certainly come to pass that he called out by the word of Go
 [https://torahapp.org/share/book/I%20Kings/r/13:34](https://torahapp.org/share/book/I%20Kings/r/13:34)
 
 
-וַֽיְהִי֙ בַּדָּבָ֣ר הַזֶּ֔ה לְחַטַּ֖את בֵּ֣ית יָרׇבְעָ֑ם וּלְהַכְחִיד֙ וּלְהַשְׁמִ֔יד מֵעַ֖ל פְּנֵ֥י הָאֲדָמָֽה׃{פ}
+וַֽיְהִי֙ בַּדָּבָ֣ר הַזֶּ֔ה לְחַטַּ֖את בֵּ֣ית יָרׇבְעָ֑ם וּלְהַכְחִיד֙ וּלְהַשְׁמִ֔יד מֵעַ֖ל פְּנֵ֥י הָאֲדָמָֽה׃ {פ}
 
 
 And this thing became a sin for the house of Yerovom, and caused it to be cut off and destroyed from the face of the earth.
@@ -5612,7 +5612,7 @@ And take with you ten loaves of bread, biscuits and a jar of honey, and come to 
 [https://torahapp.org/share/book/I%20Kings/r/14:4](https://torahapp.org/share/book/I%20Kings/r/14:4)
 
 
-וַתַּ֤עַשׂ כֵּן֙ אֵ֣שֶׁת יָרׇבְעָ֔ם וַתָּ֙קׇם֙ וַתֵּ֣לֶךְ שִׁלֹ֔ה וַתָּבֹ֖א בֵּ֣ית אֲחִיָּ֑ה וַאֲחִיָּ֙הוּ֙ לֹא־יָכֹ֣ל לִרְא֔וֹת כִּ֛י קָ֥מוּ עֵינָ֖יו מִשֵּׂיבֽוֹ׃{פ}
+וַתַּ֤עַשׂ כֵּן֙ אֵ֣שֶׁת יָרׇבְעָ֔ם וַתָּ֙קׇם֙ וַתֵּ֣לֶךְ שִׁלֹ֔ה וַתָּבֹ֖א בֵּ֣ית אֲחִיָּ֑ה וַאֲחִיָּ֙הוּ֙ לֹא־יָכֹ֣ל לִרְא֔וֹת כִּ֛י קָ֥מוּ עֵינָ֖יו מִשֵּׂיבֽוֹ׃ {פ}
 
 
 And the wife of Yerovom did so, and she got up and went to Shilo, and came to the house of Achiyoh. Achiyoh was unable to see because his eyes were stationary due to his old age.
@@ -5788,7 +5788,7 @@ The rest of the events of Yerovom, how he fought and how he reigned, they are re
 [https://torahapp.org/share/book/I%20Kings/r/14:20](https://torahapp.org/share/book/I%20Kings/r/14:20)
 
 
-וְהַיָּמִים֙ אֲשֶׁ֣ר מָלַ֣ךְ יָרׇבְעָ֔ם עֶשְׂרִ֥ים וּשְׁתַּ֖יִם שָׁנָ֑ה וַיִּשְׁכַּב֙ עִם־אֲבֹתָ֔יו וַיִּמְלֹ֛ךְ נָדָ֥ב בְּנ֖וֹ תַּחְתָּֽיו׃{פ}
+וְהַיָּמִים֙ אֲשֶׁ֣ר מָלַ֣ךְ יָרׇבְעָ֔ם עֶשְׂרִ֥ים וּשְׁתַּ֖יִם שָׁנָ֑ה וַיִּשְׁכַּב֙ עִם־אֲבֹתָ֔יו וַיִּמְלֹ֛ךְ נָדָ֥ב בְּנ֖וֹ תַּחְתָּֽיו׃ {פ}
 
 
 And the days that Yerovom reigned were twenty two years; and he slept with his fathers, and his son, Nadav reigned in his place.
@@ -5799,7 +5799,7 @@ And the days that Yerovom reigned were twenty two years; and he slept with his f
 [https://torahapp.org/share/book/I%20Kings/r/14:21](https://torahapp.org/share/book/I%20Kings/r/14:21)
 
 
-וּרְחַבְעָם֙ בֶּן־שְׁלֹמֹ֔ה מָלַ֖ךְ בִּיהוּדָ֑ה בֶּן־אַרְבָּעִ֣ים וְאַחַ֣ת שָׁנָה֩ רְחַבְעָ֨ם בְּמׇלְכ֜וֹ וּֽשְׁבַ֨ע עֶשְׂרֵ֥ה שָׁנָ֣ה**׀** מָלַ֣ךְ בִּירוּשָׁלַ֗͏ִם הָ֠עִ֠יר אֲשֶׁר־בָּחַ֨ר יְהֹוָ֜ה לָשׂ֨וּם אֶת־שְׁמ֥וֹ שָׁם֙ מִכֹּל֙ שִׁבְטֵ֣י יִשְׂרָאֵ֔ל וְשֵׁ֣ם אִמּ֔וֹ נַעֲמָ֖ה הָעַמֹּנִֽית׃
+וּרְחַבְעָם֙ בֶּן־שְׁלֹמֹ֔ה מָלַ֖ךְ בִּיהוּדָ֑ה בֶּן־אַרְבָּעִ֣ים וְאַחַ֣ת שָׁנָה֩ רְחַבְעָ֨ם בְּמׇלְכ֜וֹ וּֽשְׁבַ֨ע עֶשְׂרֵ֥ה שָׁנָ֣ה **׀** מָלַ֣ךְ בִּירוּשָׁלַ֗͏ִם הָ֠עִ֠יר אֲשֶׁר־בָּחַ֨ר יְהֹוָ֜ה לָשׂ֨וּם אֶת־שְׁמ֥וֹ שָׁם֙ מִכֹּל֙ שִׁבְטֵ֣י יִשְׂרָאֵ֔ל וְשֵׁ֣ם אִמּ֔וֹ נַעֲמָ֖ה הָעַמֹּנִֽית׃
 
 
 And Rechavom, the son of Shlomo reigned in Yehuda. Rechavom was forty one years old when he became king, and for seventeen years he reigned in Yerushalayim; the city that Adonoy had chosen to place His Name there from among all the tribes of Yisroel. His mother’s name was Naamoh, the Ammonite.
@@ -5832,7 +5832,7 @@ They too built for themselves altars and statues and trees for worship on every 
 [https://torahapp.org/share/book/I%20Kings/r/14:24](https://torahapp.org/share/book/I%20Kings/r/14:24)
 
 
-וְגַם־קָדֵ֖שׁ הָיָ֣ה בָאָ֑רֶץ עָשׂ֗וּ כְּכֹל֙ הַתּוֹעֲבֹ֣ת הַגּוֹיִ֔ם אֲשֶׁר֙ הוֹרִ֣ישׁ יְהֹוָ֔ה מִפְּנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃{פ}
+וְגַם־קָדֵ֖שׁ הָיָ֣ה בָאָ֑רֶץ עָשׂ֗וּ כְּכֹל֙ הַתּוֹעֲבֹ֣ת הַגּוֹיִ֔ם אֲשֶׁר֙ הוֹרִ֣ישׁ יְהֹוָ֔ה מִפְּנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃ {פ}
 
 
 There was also prostitution in the land; they did the same as all the abominations of the nations that Adonoy had driven out from before the Bnei Yisroel.
@@ -5909,7 +5909,7 @@ There was war between Rechavom and Yerovom all the days.
 [https://torahapp.org/share/book/I%20Kings/r/14:31](https://torahapp.org/share/book/I%20Kings/r/14:31)
 
 
-וַיִּשְׁכַּ֨ב רְחַבְעָ֜ם עִם־אֲבֹתָ֗יו וַיִּקָּבֵ֤ר עִם־אֲבֹתָיו֙ בְּעִ֣יר דָּוִ֔ד וְשֵׁ֣ם אִמּ֔וֹ נַעֲמָ֖ה הָעַמֹּנִ֑ית וַיִּמְלֹ֛ךְ אֲבִיָּ֥ם בְּנ֖וֹ תַּחְתָּֽיו׃{פ}
+וַיִּשְׁכַּ֨ב רְחַבְעָ֜ם עִם־אֲבֹתָ֗יו וַיִּקָּבֵ֤ר עִם־אֲבֹתָיו֙ בְּעִ֣יר דָּוִ֔ד וְשֵׁ֣ם אִמּ֔וֹ נַעֲמָ֖ה הָעַמֹּנִ֑ית וַיִּמְלֹ֛ךְ אֲבִיָּ֥ם בְּנ֖וֹ תַּחְתָּֽיו׃ {פ}
 
 
 And Rechavom slept with his fathers and was buried with his fathers in the city of Dovid. His mother’s name was Naamoh the Ammonite. His son Aviyom reigned in his place.
@@ -6000,7 +6000,7 @@ The rest of the events of Aviyom and all that he did are recorded in the Book of
 [https://torahapp.org/share/book/I%20Kings/r/15:8](https://torahapp.org/share/book/I%20Kings/r/15:8)
 
 
-וַיִּשְׁכַּ֤ב אֲבִיָּם֙ עִם־אֲבֹתָ֔יו וַיִּקְבְּר֥וּ אֹת֖וֹ בְּעִ֣יר דָּוִ֑ד וַיִּמְלֹ֛ךְ אָסָ֥א בְנ֖וֹ תַּחְתָּֽיו׃{פ}
+וַיִּשְׁכַּ֤ב אֲבִיָּם֙ עִם־אֲבֹתָ֔יו וַיִּקְבְּר֥וּ אֹת֖וֹ בְּעִ֣יר דָּוִ֑ד וַיִּמְלֹ֛ךְ אָסָ֥א בְנ֖וֹ תַּחְתָּֽיו׃ {פ}
 
 
 Aviyom slept with his fathers and they buried him in the city of Dovid, His son, Asa, reigned in his place.
@@ -6055,7 +6055,7 @@ And he rid the land of prostitutes, and he removed all the idols that his father
 [https://torahapp.org/share/book/I%20Kings/r/15:13](https://torahapp.org/share/book/I%20Kings/r/15:13)
 
 
-וְגַ֣ם**׀** אֶת־מַעֲכָ֣ה אִמּ֗וֹ וַיְסִרֶ֙הָ֙ מִגְּבִירָ֔ה אֲשֶׁר־עָשְׂתָ֥ה מִפְלֶ֖צֶת לָאֲשֵׁרָ֑ה וַיִּכְרֹ֤ת אָסָא֙ אֶת־מִפְלַצְתָּ֔הּ וַיִּשְׂרֹ֖ף בְּנַ֥חַל קִדְרֽוֹן׃
+וְגַ֣ם **׀** אֶת־מַעֲכָ֣ה אִמּ֗וֹ וַיְסִרֶ֙הָ֙ מִגְּבִירָ֔ה אֲשֶׁר־עָשְׂתָ֥ה מִפְלֶ֖צֶת לָאֲשֵׁרָ֑ה וַיִּכְרֹ֤ת אָסָא֙ אֶת־מִפְלַצְתָּ֔הּ וַיִּשְׂרֹ֖ף בְּנַ֥חַל קִדְרֽוֹן׃
 
 
 And also Maachoh, his mother, he removed from her position of authority, for she had made a fearful image for an *Asheira,* and Asa cut down her *Mifletses* and burned it the Valley of Kidron.
@@ -6066,7 +6066,7 @@ And also Maachoh, his mother, he removed from her position of authority, for she
 [https://torahapp.org/share/book/I%20Kings/r/15:14](https://torahapp.org/share/book/I%20Kings/r/15:14)
 
 
-וְהַבָּמ֖וֹת לֹא־סָ֑רוּ רַ֣ק לְבַב־אָסָ֗א הָיָ֥ה שָׁלֵ֛ם עִם־יְהֹוָ֖ה כׇּל־יָמָֽיו׃{ס}
+וְהַבָּמ֖וֹת לֹא־סָ֑רוּ רַ֣ק לְבַב־אָסָ֗א הָיָ֥ה שָׁלֵ֛ם עִם־יְהֹוָ֖ה כׇּל־יָמָֽיו׃ {ס}
 
 
 [However] the [private] altars, he did not remove but Asa’s heart was whole with Adonoy all his days.
@@ -6110,7 +6110,7 @@ Bashah, king of Yisroel went up against Yehudah, and he built a high tower, to p
 [https://torahapp.org/share/book/I%20Kings/r/15:18](https://torahapp.org/share/book/I%20Kings/r/15:18)
 
 
-וַיִּקַּ֣ח אָ֠סָ֠א אֶת־כׇּל־הַכֶּ֨סֶף וְהַזָּהָ֜ב הַנּוֹתָרִ֣ים**׀** בְּאוֹצְר֣וֹת בֵּית־יְהֹוָ֗ה וְאֶת־אֽוֹצְרוֹת֙ בֵּ֣ית (מלך) [הַמֶּ֔לֶךְ] וַֽיִּתְּנֵ֖ם בְּיַד־עֲבָדָ֑יו וַיִּשְׁלָחֵ֞ם הַמֶּ֣לֶךְ אָסָ֗א אֶל־בֶּן־הֲ֠דַ֠ד בֶּן־טַבְרִמֹּ֤ן בֶּן־חֶזְיוֹן֙ מֶ֣לֶךְ אֲרָ֔ם הַיֹּשֵׁ֥ב בְּדַמֶּ֖שֶׂק לֵאמֹֽר׃
+וַיִּקַּ֣ח אָ֠סָ֠א אֶת־כׇּל־הַכֶּ֨סֶף וְהַזָּהָ֜ב הַנּוֹתָרִ֣ים **׀** בְּאוֹצְר֣וֹת בֵּית־יְהֹוָ֗ה וְאֶת־אֽוֹצְרוֹת֙ בֵּ֣ית (מלך) [הַמֶּ֔לֶךְ] וַֽיִּתְּנֵ֖ם בְּיַד־עֲבָדָ֑יו וַיִּשְׁלָחֵ֞ם הַמֶּ֣לֶךְ אָסָ֗א אֶל־בֶּן־הֲ֠דַ֠ד בֶּן־טַבְרִמֹּ֤ן בֶּן־חֶזְיוֹן֙ מֶ֣לֶךְ אֲרָ֔ם הַיֹּשֵׁ֥ב בְּדַמֶּ֖שֶׂק לֵאמֹֽר׃
 
 
 And Asa took all the silver and gold, that remained in the treasuries of the House of Adonoy, and in the treasuries of the house of the king, and he gave them into the hands of his servants. And king Asa sent them [his servants] to Ben Haddad, the son of Tavrimon, the son Chezyon, king of Arom, who lived in Damascus, saying,
@@ -6176,7 +6176,7 @@ All the rest of the events of Asa, and all his might[y deeds], and all that he a
 [https://torahapp.org/share/book/I%20Kings/r/15:24](https://torahapp.org/share/book/I%20Kings/r/15:24)
 
 
-וַיִּשְׁכַּ֤ב אָסָא֙ עִם־אֲבֹתָ֔יו וַיִּקָּבֵר֙ עִם־אֲבֹתָ֔יו בְּעִ֖יר דָּוִ֣ד אָבִ֑יו וַיִּמְלֹ֛ךְ יְהוֹשָׁפָ֥ט בְּנ֖וֹ תַּחְתָּֽיו׃{פ}
+וַיִּשְׁכַּ֤ב אָסָא֙ עִם־אֲבֹתָ֔יו וַיִּקָּבֵר֙ עִם־אֲבֹתָ֔יו בְּעִ֖יר דָּוִ֣ד אָבִ֑יו וַיִּמְלֹ֛ךְ יְהוֹשָׁפָ֥ט בְּנ֖וֹ תַּחְתָּֽיו׃ {פ}
 
 
 And Asa slept with his fathers and he was buried with his fathers in the city of Dovid, his [grand] father. Yehoshofat, his son, reigned in his place.
@@ -6264,7 +6264,7 @@ The rest of the deeds of Nodov and all that he did, are indeed recorded in the B
 [https://torahapp.org/share/book/I%20Kings/r/15:32](https://torahapp.org/share/book/I%20Kings/r/15:32)
 
 
-וּמִלְחָמָ֨ה הָיְתָ֜ה בֵּ֣ין אָסָ֗א וּבֵ֛ין בַּעְשָׁ֥א מֶֽלֶךְ־יִשְׂרָאֵ֖ל כׇּל־יְמֵיהֶֽם׃{פ}
+וּמִלְחָמָ֨ה הָיְתָ֜ה בֵּ֣ין אָסָ֗א וּבֵ֛ין בַּעְשָׁ֥א מֶֽלֶךְ־יִשְׂרָאֵ֖ל כׇּל־יְמֵיהֶֽם׃ {פ}
 
 
 There was war between Asa and between Bashah, king of Yisroel all their days.
@@ -6286,7 +6286,7 @@ It was during the third year of Asa, king of Yehudah, that Bashah son of Achiyoh
 [https://torahapp.org/share/book/I%20Kings/r/15:34](https://torahapp.org/share/book/I%20Kings/r/15:34)
 
 
-וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהֹוָ֑ה וַיֵּ֙לֶךְ֙ בְּדֶ֣רֶךְ יָרׇבְעָ֔ם וּ֨בְחַטָּאת֔וֹ אֲשֶׁ֥ר הֶחֱטִ֖יא אֶת־יִשְׂרָאֵֽל׃{ס}
+וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהֹוָ֑ה וַיֵּ֙לֶךְ֙ בְּדֶ֣רֶךְ יָרׇבְעָ֔ם וּ֨בְחַטָּאת֔וֹ אֲשֶׁ֥ר הֶחֱטִ֖יא אֶת־יִשְׂרָאֵֽל׃ {ס}
 
 
 And he did that which was evil in the eyes of Adonoy, and he followed in the way of Yerovom, and in his sins that he caused Yisroel to sin.
@@ -6311,7 +6311,7 @@ There was a word of Adonoy to Yeihu, the son of Chanoni, concerning Bashah, sayi
 [https://torahapp.org/share/book/I%20Kings/r/16:2](https://torahapp.org/share/book/I%20Kings/r/16:2)
 
 
-יַ֗עַן אֲשֶׁ֤ר הֲרִימֹתִ֙יךָ֙ מִן־הֶ֣עָפָ֔ר וָאֶתֶּנְךָ֣ נָגִ֔יד עַ֖ל עַמִּ֣י יִשְׂרָאֵ֑ל וַתֵּ֣לֶךְ**׀** בְּדֶ֣רֶךְ יָרׇבְעָ֗ם וַֽתַּחֲטִא֙ אֶת־עַמִּ֣י יִשְׂרָאֵ֔ל לְהַכְעִיסֵ֖נִי בְּחַטֹּאתָֽם׃
+יַ֗עַן אֲשֶׁ֤ר הֲרִימֹתִ֙יךָ֙ מִן־הֶ֣עָפָ֔ר וָאֶתֶּנְךָ֣ נָגִ֔יד עַ֖ל עַמִּ֣י יִשְׂרָאֵ֑ל וַתֵּ֣לֶךְ **׀** בְּדֶ֣רֶךְ יָרׇבְעָ֗ם וַֽתַּחֲטִא֙ אֶת־עַמִּ֣י יִשְׂרָאֵ֔ל לְהַכְעִיסֵ֖נִי בְּחַטֹּאתָֽם׃
 
 
 “Since I picked you up from the dust, and appointed you a prince over My people, Yisroel, you followed in the way of Yerovom, and caused My people, Yisroel to sin, and to anger Me with their sins.
@@ -6366,7 +6366,7 @@ And Bashah slept with his fathers, and he was buried in Tirtzah. His son, Eiloh,
 [https://torahapp.org/share/book/I%20Kings/r/16:7](https://torahapp.org/share/book/I%20Kings/r/16:7)
 
 
-וְגַ֡ם בְּיַד־יֵה֨וּא בֶן־חֲנָ֜נִי הַנָּבִ֗יא דְּבַר־יְהֹוָ֡ה הָיָה֩ אֶל־בַּעְשָׁ֨א וְאֶל־בֵּית֜וֹ וְעַ֥ל כׇּל־הָרָעָ֣ה**׀** אֲשֶׁר־עָשָׂ֣ה**׀** בְּעֵינֵ֣י יְהֹוָ֗ה לְהַכְעִיסוֹ֙ בְּמַעֲשֵׂ֣ה יָדָ֔יו לִֽהְי֖וֹת כְּבֵ֣ית יָרׇבְעָ֑ם וְעַ֥ל אֲשֶׁר־הִכָּ֖ה אֹתֽוֹ׃{פ}
+וְגַ֡ם בְּיַד־יֵה֨וּא בֶן־חֲנָ֜נִי הַנָּבִ֗יא דְּבַר־יְהֹוָ֡ה הָיָה֩ אֶל־בַּעְשָׁ֨א וְאֶל־בֵּית֜וֹ וְעַ֥ל כׇּל־הָרָעָ֣ה **׀** אֲשֶׁר־עָשָׂ֣ה **׀** בְּעֵינֵ֣י יְהֹוָ֗ה לְהַכְעִיסוֹ֙ בְּמַעֲשֵׂ֣ה יָדָ֔יו לִֽהְי֖וֹת כְּבֵ֣ית יָרׇבְעָ֑ם וְעַ֥ל אֲשֶׁר־הִכָּ֖ה אֹתֽוֹ׃ {פ}
 
 
 Also in the hand of Yeihu, the son of Chanoni, the prophet there was a word of Adonoy concerning Bashah and his house[hold], and all the evil that he did in the eyes of Adonoy, to anger Him by the deeds of his hands, that [his end] would be like the [end of] the house of Yerovom, and because he had killed him [Nodov].
@@ -6443,7 +6443,7 @@ For all Bashah’s sins and the sins of Eiloh, his son that they sinned and they
 [https://torahapp.org/share/book/I%20Kings/r/16:14](https://torahapp.org/share/book/I%20Kings/r/16:14)
 
 
-וְיֶ֛תֶר דִּבְרֵ֥י אֵלָ֖ה וְכׇל־אֲשֶׁ֣ר עָשָׂ֑ה הֲלוֹא־הֵ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יִשְׂרָאֵֽל׃{פ}
+וְיֶ֛תֶר דִּבְרֵ֥י אֵלָ֖ה וְכׇל־אֲשֶׁ֣ר עָשָׂ֑ה הֲלוֹא־הֵ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יִשְׂרָאֵֽל׃ {פ}
 
 
 The rest of the events of Eiloh and all that he did, are recorded in the Book of Chronicles of the kings of Yisroel.
@@ -6509,7 +6509,7 @@ This was because of his sins that he sinned, to do that which was evil in the ey
 [https://torahapp.org/share/book/I%20Kings/r/16:20](https://torahapp.org/share/book/I%20Kings/r/16:20)
 
 
-וְיֶ֙תֶר֙ דִּבְרֵ֣י זִמְרִ֔י וְקִשְׁר֖וֹ אֲשֶׁ֣ר קָשָׁ֑ר הֲלֹא־הֵ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יִשְׂרָאֵֽל׃{פ}
+וְיֶ֙תֶר֙ דִּבְרֵ֣י זִמְרִ֔י וְקִשְׁר֖וֹ אֲשֶׁ֣ר קָשָׁ֑ר הֲלֹא־הֵ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יִשְׂרָאֵֽל׃ {פ}
 
 
 The rest of the events of Zimri and the conspiracy that he plotted, they are recorded in the Book of chronicles of the kings of Yisroel.
@@ -6531,7 +6531,7 @@ Then the people of Yisroel were split in half. Half of the people went after Tiv
 [https://torahapp.org/share/book/I%20Kings/r/16:22](https://torahapp.org/share/book/I%20Kings/r/16:22)
 
 
-וַיֶּחֱזַ֤ק הָעָם֙ אֲשֶׁ֣ר אַחֲרֵ֣י עׇמְרִ֔י אֶת־הָעָ֕ם אֲשֶׁ֥ר אַחֲרֵ֖י תִּבְנִ֣י בֶן־גִּינַ֑ת וַיָּ֣מׇת תִּבְנִ֔י וַיִּמְלֹ֖ךְ עׇמְרִֽי׃{פ}
+וַיֶּחֱזַ֤ק הָעָם֙ אֲשֶׁ֣ר אַחֲרֵ֣י עׇמְרִ֔י אֶת־הָעָ֕ם אֲשֶׁ֥ר אַחֲרֵ֖י תִּבְנִ֣י בֶן־גִּינַ֑ת וַיָּ֣מׇת תִּבְנִ֔י וַיִּמְלֹ֖ךְ עׇמְרִֽי׃ {פ}
 
 
 The people that followed Omri overpowered the people that followed Tivni ben Ginas. Tivni died and Omri reigned.
@@ -6597,7 +6597,7 @@ The rest of the events of Omri that he did, and what he accomplished with his mi
 [https://torahapp.org/share/book/I%20Kings/r/16:28](https://torahapp.org/share/book/I%20Kings/r/16:28)
 
 
-וַיִּשְׁכַּ֤ב עׇמְרִי֙ עִם־אֲבֹתָ֔יו וַיִּקָּבֵ֖ר בְּשֹׁמְר֑וֹן וַיִּמְלֹ֛ךְ אַחְאָ֥ב בְּנ֖וֹ תַּחְתָּֽיו׃{פ}
+וַיִּשְׁכַּ֤ב עׇמְרִי֙ עִם־אֲבֹתָ֔יו וַיִּקָּבֵ֖ר בְּשֹׁמְר֑וֹן וַיִּמְלֹ֛ךְ אַחְאָ֥ב בְּנ֖וֹ תַּחְתָּֽיו׃ {פ}
 
 
 And Omri slept with his fathers and he was buried in Shomron. His son, Achov, reigned in his place.
@@ -6663,7 +6663,7 @@ And Achov [also] made an *Asheirah,* and Achov continued to do more to anger Ado
 [https://torahapp.org/share/book/I%20Kings/r/16:34](https://torahapp.org/share/book/I%20Kings/r/16:34)
 
 
-בְּיָמָ֞יו בָּנָ֥ה חִיאֵ֛ל בֵּ֥ית הָאֱלִ֖י אֶת־יְרִיחֹ֑ה בַּאֲבִירָ֨ם בְּכֹר֜וֹ יִסְּדָ֗הּ (ובשגיב) [וּבִשְׂג֤וּב] צְעִירוֹ֙ הִצִּ֣יב דְּלָתֶ֔יהָ כִּדְבַ֣ר יְהֹוָ֔ה אֲשֶׁ֣ר דִּבֶּ֔ר בְּיַ֖ד יְהוֹשֻׁ֥עַ בִּן־נֽוּן׃{ס}
+בְּיָמָ֞יו בָּנָ֥ה חִיאֵ֛ל בֵּ֥ית הָאֱלִ֖י אֶת־יְרִיחֹ֑ה בַּאֲבִירָ֨ם בְּכֹר֜וֹ יִסְּדָ֗הּ (ובשגיב) [וּבִשְׂג֤וּב] צְעִירוֹ֙ הִצִּ֣יב דְּלָתֶ֔יהָ כִּדְבַ֣ר יְהֹוָ֔ה אֲשֶׁ֣ר דִּבֶּ֔ר בְּיַ֖ד יְהוֹשֻׁ֥עַ בִּן־נֽוּן׃ {ס}
 
 
 In his days Chieil, of Beis Eil, built Jericho; with Avirom, his first born, he laid the foundation, and with Seguv his youngest, he put up its doors [gates]. [Everything happened] like the word of Adonoy that He spoke to Yehoshua ben Nun.
@@ -6677,7 +6677,7 @@ In his days Chieil, of Beis Eil, built Jericho; with Avirom, his first born, he 
 [https://torahapp.org/share/book/I%20Kings/r/17:1](https://torahapp.org/share/book/I%20Kings/r/17:1)
 
 
-וַיֹּ֩אמֶר֩ אֵלִיָּ֨הוּ הַתִּשְׁבִּ֜י מִתֹּשָׁבֵ֣י גִלְעָד֮ אֶל־אַחְאָב֒ חַי־יְהֹוָ֞ה אֱלֹהֵ֤י יִשְׂרָאֵל֙ אֲשֶׁ֣ר עָמַ֣דְתִּי לְפָנָ֔יו אִם־יִֽהְיֶ֛ה הַשָּׁנִ֥ים הָאֵ֖לֶּה טַ֣ל וּמָטָ֑ר כִּ֖י אִם־לְפִ֥י דְבָרִֽי׃{ס}
+וַיֹּ֩אמֶר֩ אֵלִיָּ֨הוּ הַתִּשְׁבִּ֜י מִתֹּשָׁבֵ֣י גִלְעָד֮ אֶל־אַחְאָב֒ חַי־יְהֹוָ֞ה אֱלֹהֵ֤י יִשְׂרָאֵל֙ אֲשֶׁ֣ר עָמַ֣דְתִּי לְפָנָ֔יו אִם־יִֽהְיֶ֛ה הַשָּׁנִ֥ים הָאֵ֖לֶּה טַ֣ל וּמָטָ֑ר כִּ֖י אִם־לְפִ֥י דְבָרִֽי׃ {ס}
 
 
 Eliyahu haTisbli of the inhabitants of Gilad said to Achov, “As Adonoy, God of Yisroel lives, before whom I serve, there will be no dew or rain these years except by my word.”
@@ -6743,7 +6743,7 @@ And the ravens brought him bread and meat each morning and bread and meat each e
 [https://torahapp.org/share/book/I%20Kings/r/17:7](https://torahapp.org/share/book/I%20Kings/r/17:7)
 
 
-וַיְהִ֛י מִקֵּ֥ץ יָמִ֖ים וַיִּיבַ֣שׁ הַנָּ֑חַל כִּ֛י לֹא־הָיָ֥ה גֶ֖שֶׁם בָּאָֽרֶץ׃{ס}
+וַיְהִ֛י מִקֵּ֥ץ יָמִ֖ים וַיִּיבַ֣שׁ הַנָּ֑חַל כִּ֛י לֹא־הָיָ֥ה גֶ֖שֶׁם בָּאָֽרֶץ׃ {ס}
 
 
 After a number of days the brook dried up, because there had been no rain in the land.
@@ -6776,7 +6776,7 @@ There was a word of Adonoy to him, saying,
 [https://torahapp.org/share/book/I%20Kings/r/17:10](https://torahapp.org/share/book/I%20Kings/r/17:10)
 
 
-וַיָּ֣קׇם**׀** וַיֵּ֣לֶךְ צָֽרְפַ֗תָה וַיָּבֹא֙ אֶל־פֶּ֣תַח הָעִ֔יר וְהִנֵּה־שָׁ֛ם אִשָּׁ֥ה אַלְמָנָ֖ה מְקֹשֶׁ֣שֶׁת עֵצִ֑ים וַיִּקְרָ֤א אֵלֶ֙יהָ֙ וַיֹּאמַ֔ר קְחִי־נָ֨א לִ֧י מְעַט־מַ֛יִם בַּכְּלִ֖י וְאֶשְׁתֶּֽה׃
+וַיָּ֣קׇם **׀** וַיֵּ֣לֶךְ צָֽרְפַ֗תָה וַיָּבֹא֙ אֶל־פֶּ֣תַח הָעִ֔יר וְהִנֵּה־שָׁ֛ם אִשָּׁ֥ה אַלְמָנָ֖ה מְקֹשֶׁ֣שֶׁת עֵצִ֑ים וַיִּקְרָ֤א אֵלֶ֙יהָ֙ וַיֹּאמַ֔ר קְחִי־נָ֨א לִ֧י מְעַט־מַ֛יִם בַּכְּלִ֖י וְאֶשְׁתֶּֽה׃
 
 
 And he got up and went to Tzorphas. He came to the entrance of the city, and behold there was a widowed woman gathering wood. He called to her and said, “Please bring me a little water in a vessel and I will drink.”
@@ -6842,7 +6842,7 @@ She went and did as Eliyohu said, and she and he and her household ate for days.
 [https://torahapp.org/share/book/I%20Kings/r/17:16](https://torahapp.org/share/book/I%20Kings/r/17:16)
 
 
-כַּ֤ד הַקֶּ֙מַח֙ לֹ֣א כָלָ֔תָה וְצַפַּ֥חַת הַשֶּׁ֖מֶן לֹ֣א חָסֵ֑ר כִּדְבַ֣ר יְהֹוָ֔ה אֲשֶׁ֥ר דִּבֶּ֖ר בְּיַ֥ד אֵֽלִיָּֽהוּ׃{פ}
+כַּ֤ד הַקֶּ֙מַח֙ לֹ֣א כָלָ֔תָה וְצַפַּ֥חַת הַשֶּׁ֖מֶן לֹ֣א חָסֵ֑ר כִּדְבַ֣ר יְהֹוָ֔ה אֲשֶׁ֥ר דִּבֶּ֖ר בְּיַ֥ד אֵֽלִיָּֽהוּ׃ {פ}
 
 
 The jar of flour was never finished, and the bottle of oil was never diminished, as the word of Adonoy that He had spoken through Eliyahu.
@@ -6930,7 +6930,7 @@ And Eliyahu took the child and brought him down from from the attic to the house
 [https://torahapp.org/share/book/I%20Kings/r/17:24](https://torahapp.org/share/book/I%20Kings/r/17:24)
 
 
-וַתֹּ֤אמֶר הָֽאִשָּׁה֙ אֶל־אֵ֣לִיָּ֔הוּ עַתָּה֙ זֶ֣ה יָדַ֔עְתִּי כִּ֛י אִ֥ישׁ אֱלֹהִ֖ים אָ֑תָּה וּדְבַר־יְהֹוָ֥ה בְּפִ֖יךָ אֱמֶֽת׃{פ}
+וַתֹּ֤אמֶר הָֽאִשָּׁה֙ אֶל־אֵ֣לִיָּ֔הוּ עַתָּה֙ זֶ֣ה יָדַ֔עְתִּי כִּ֛י אִ֥ישׁ אֱלֹהִ֖ים אָ֑תָּה וּדְבַר־יְהֹוָ֥ה בְּפִ֖יךָ אֱמֶֽת׃ {פ}
 
 
 And the woman said to Eliyahu “Now I know this, that you are indeed a man of God, and the word of Adonoy [that is] in your mouth, is true.
@@ -6988,7 +6988,7 @@ And when Ezevel killed the prophets of Adonoy, Ovadyohu took one hundred prophet
 [https://torahapp.org/share/book/I%20Kings/r/18:5](https://torahapp.org/share/book/I%20Kings/r/18:5)
 
 
-וַיֹּ֤אמֶר אַחְאָב֙ אֶל־עֹ֣בַדְיָ֔הוּ לֵ֤ךְ בָּאָ֙רֶץ֙ אֶל־כׇּל־מַעְיְנֵ֣י הַמַּ֔יִם וְאֶ֖ל כׇּל־הַנְּחָלִ֑ים אוּלַ֣י**׀** נִמְצָ֣א חָצִ֗יר וּנְחַיֶּה֙ ס֣וּס וָפֶ֔רֶד וְל֥וֹא נַכְרִ֖ית מֵהַבְּהֵמָֽה׃
+וַיֹּ֤אמֶר אַחְאָב֙ אֶל־עֹ֣בַדְיָ֔הוּ לֵ֤ךְ בָּאָ֙רֶץ֙ אֶל־כׇּל־מַעְיְנֵ֣י הַמַּ֔יִם וְאֶ֖ל כׇּל־הַנְּחָלִ֑ים אוּלַ֣י **׀** נִמְצָ֣א חָצִ֗יר וּנְחַיֶּה֙ ס֣וּס וָפֶ֔רֶד וְל֥וֹא נַכְרִ֖ית מֵהַבְּהֵמָֽה׃
 
 
 And Achov said to Ovadyahu, “Go through the land to all the springs of water, and to all the brooks; perhaps we will find [some] grass and keep [some] horse[s] and mule[s] alive, and we will not be bereft of [our] animals.”
@@ -7043,7 +7043,7 @@ And [Ovadyahu] said, “What have I sinned that you put your servant into the ha
 [https://torahapp.org/share/book/I%20Kings/r/18:10](https://torahapp.org/share/book/I%20Kings/r/18:10)
 
 
-חַ֣י**׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ אִם־יֶשׁ־גּ֤וֹי וּמַמְלָכָה֙ אֲ֠שֶׁ֠ר לֹא־שָׁלַ֨ח אֲדֹנִ֥י שָׁם֙ לְבַקֶּשְׁךָ֔ וְאָמְר֖וּ אָ֑יִן וְהִשְׁבִּ֤יעַ אֶת־הַמַּמְלָכָה֙ וְאֶת־הַגּ֔וֹי כִּ֖י לֹ֥א יִמְצָאֶֽכָּה׃
+חַ֣י **׀** יְהֹוָ֣ה אֱלֹהֶ֗יךָ אִם־יֶשׁ־גּ֤וֹי וּמַמְלָכָה֙ אֲ֠שֶׁ֠ר לֹא־שָׁלַ֨ח אֲדֹנִ֥י שָׁם֙ לְבַקֶּשְׁךָ֔ וְאָמְר֖וּ אָ֑יִן וְהִשְׁבִּ֤יעַ אֶת־הַמַּמְלָכָה֙ וְאֶת־הַגּ֔וֹי כִּ֖י לֹ֥א יִמְצָאֶֽכָּה׃
 
 
 As Adonoy, your God lives, there is not a nation or a kingdom to which my master has not sent to search for you, and they have said, ‘He is not here.’ and he made the kingdoms and the nations swear that they did not find you.
@@ -7065,7 +7065,7 @@ And now you say [to me] ‘Go say to your master ‘Here is Eliyohu.’
 [https://torahapp.org/share/book/I%20Kings/r/18:12](https://torahapp.org/share/book/I%20Kings/r/18:12)
 
 
-וְהָיָ֞ה אֲנִ֣י**׀** אֵלֵ֣ךְ מֵאִתָּ֗ךְ וְר֨וּחַ יְהֹוָ֤ה׀יִֽשָּׂאֲךָ֙ עַ֚ל אֲשֶׁ֣ר לֹֽא־אֵדָ֔ע וּבָ֨אתִי לְהַגִּ֧יד לְאַחְאָ֛ב וְלֹ֥א יִֽמְצָאֲךָ֖ וַהֲרָגָ֑נִי וְעַבְדְּךָ֛ יָרֵ֥א אֶת־יְהֹוָ֖ה מִנְּעֻרָֽי׃
+וְהָיָ֞ה אֲנִ֣י **׀** אֵלֵ֣ךְ מֵאִתָּ֗ךְ וְר֨וּחַ יְהֹוָ֤ה ׀ יִֽשָּׂאֲךָ֙ עַ֚ל אֲשֶׁ֣ר לֹֽא־אֵדָ֔ע וּבָ֨אתִי לְהַגִּ֧יד לְאַחְאָ֛ב וְלֹ֥א יִֽמְצָאֲךָ֖ וַהֲרָגָ֑נִי וְעַבְדְּךָ֛ יָרֵ֥א אֶת־יְהֹוָ֖ה מִנְּעֻרָֽי׃
 
 
 And it will be that when I leave you, a wind from Adonoy will carry you away to where I do not know. Then I will come to tell Achov and he will not find you and he will kill me; and your servant feared Adonoy since my youth.
@@ -7087,7 +7087,7 @@ It has been surely told to my master what I did when Ezevel killed the prophets 
 [https://torahapp.org/share/book/I%20Kings/r/18:14](https://torahapp.org/share/book/I%20Kings/r/18:14)
 
 
-וְעַתָּה֙ אַתָּ֣ה אֹמֵ֔ר לֵ֛ךְ אֱמֹ֥ר לַאדֹנֶ֖יךָ הִנֵּ֣ה אֵלִיָּ֑הוּ וַהֲרָגָֽנִי׃{ס}
+וְעַתָּה֙ אַתָּ֣ה אֹמֵ֔ר לֵ֛ךְ אֱמֹ֥ר לַאדֹנֶ֖יךָ הִנֵּ֣ה אֵלִיָּ֑הוּ וַהֲרָגָֽנִי׃ {ס}
 
 
 And now you say to me, ‘Go tell your master, “Here is Eliyohu.’” He will [certainly] kill me.”
@@ -7186,7 +7186,7 @@ And Eliyahu said to the people, “I alone have remained as a prophet of Adonoy;
 [https://torahapp.org/share/book/I%20Kings/r/18:23](https://torahapp.org/share/book/I%20Kings/r/18:23)
 
 
-וְיִתְּנוּ־לָ֜נוּ שְׁנַ֣יִם פָּרִ֗ים וְיִבְחֲר֣וּ לָהֶם֩ הַפָּ֨ר הָאֶחָ֜ד וִינַתְּחֻ֗הוּ וְיָשִׂ֙ימוּ֙ עַל־הָ֣עֵצִ֔ים וְאֵ֖שׁ לֹ֣א יָשִׂ֑ימוּ וַאֲנִ֞י אֶעֱשֶׂ֣ה**׀** אֶת־הַפָּ֣ר הָאֶחָ֗ד וְנָֽתַתִּי֙ עַל־הָ֣עֵצִ֔ים וְאֵ֖שׁ לֹ֥א אָשִֽׂים׃
+וְיִתְּנוּ־לָ֜נוּ שְׁנַ֣יִם פָּרִ֗ים וְיִבְחֲר֣וּ לָהֶם֩ הַפָּ֨ר הָאֶחָ֜ד וִינַתְּחֻ֗הוּ וְיָשִׂ֙ימוּ֙ עַל־הָ֣עֵצִ֔ים וְאֵ֖שׁ לֹ֣א יָשִׂ֑ימוּ וַאֲנִ֞י אֶעֱשֶׂ֣ה **׀** אֶת־הַפָּ֣ר הָאֶחָ֗ד וְנָֽתַתִּי֙ עַל־הָ֣עֵצִ֔ים וְאֵ֖שׁ לֹ֥א אָשִֽׂים׃
 
 
 Have them give us two oxen and let them choose the one ox, and cut it up and place it on the wood without fire. And I will prepare the one ox, and place it on the wood, without fire.
@@ -7329,7 +7329,7 @@ The water went around the Altar, and even the ditch, he filled with water.
 [https://torahapp.org/share/book/I%20Kings/r/18:36](https://torahapp.org/share/book/I%20Kings/r/18:36)
 
 
-וַיְהִ֣י**׀** בַּעֲל֣וֹת הַמִּנְחָ֗ה וַיִּגַּ֞שׁ אֵלִיָּ֣הוּ הַנָּבִיא֮ וַיֹּאמַר֒ יְהֹוָ֗ה אֱלֹהֵי֙ אַבְרָהָם֙ יִצְחָ֣ק וְיִשְׂרָאֵ֔ל הַיּ֣וֹם יִוָּדַ֗ע כִּֽי־אַתָּ֧ה אֱלֹהִ֛ים בְּיִשְׂרָאֵ֖ל וַאֲנִ֣י עַבְדֶּ֑ךָ (ובדבריך) [וּבִדְבָרְךָ֣] עָשִׂ֔יתִי אֵ֥ת כׇּל־הַדְּבָרִ֖ים הָאֵֽלֶּה׃
+וַיְהִ֣י **׀** בַּעֲל֣וֹת הַמִּנְחָ֗ה וַיִּגַּ֞שׁ אֵלִיָּ֣הוּ הַנָּבִיא֮ וַיֹּאמַר֒ יְהֹוָ֗ה אֱלֹהֵי֙ אַבְרָהָם֙ יִצְחָ֣ק וְיִשְׂרָאֵ֔ל הַיּ֣וֹם יִוָּדַ֗ע כִּֽי־אַתָּ֧ה אֱלֹהִ֛ים בְּיִשְׂרָאֵ֖ל וַאֲנִ֣י עַבְדֶּ֑ךָ (ובדבריך) [וּבִדְבָרְךָ֣] עָשִׂ֔יתִי אֵ֥ת כׇּל־הַדְּבָרִ֖ים הָאֵֽלֶּה׃
 
 
 And as it was time to offer the afternoon sacrifice, Eliyahu, the prophet, prayed and said, “Adonoy, God of Avrohom, Yitzchok and Yisroel, let it be known today that You are God in Yisroel, and that I am Your servant; and at Your word have I done all these things.
@@ -7373,7 +7373,7 @@ And all the people saw and they fell on their faces; and they said, “Adonoy, H
 [https://torahapp.org/share/book/I%20Kings/r/18:40](https://torahapp.org/share/book/I%20Kings/r/18:40)
 
 
-וַיֹּ֩אמֶר֩ אֵלִיָּ֨הוּ לָהֶ֜ם תִּפְשׂ֣וּ**׀** אֶת־נְבִיאֵ֣י הַבַּ֗עַל אִ֛ישׁ אַל־יִמָּלֵ֥ט מֵהֶ֖ם וַֽיִּתְפְּשׂ֑וּם וַיּוֹרִדֵ֤ם אֵלִיָּ֙הוּ֙ אֶל־נַ֣חַל קִישׁ֔וֹן וַיִּשְׁחָטֵ֖ם שָֽׁם׃
+וַיֹּ֩אמֶר֩ אֵלִיָּ֨הוּ לָהֶ֜ם תִּפְשׂ֣וּ **׀** אֶת־נְבִיאֵ֣י הַבַּ֗עַל אִ֛ישׁ אַל־יִמָּלֵ֥ט מֵהֶ֖ם וַֽיִּתְפְּשׂ֑וּם וַיּוֹרִדֵ֤ם אֵלִיָּ֙הוּ֙ אֶל־נַ֣חַל קִישׁ֔וֹן וַיִּשְׁחָטֵ֖ם שָֽׁם׃
 
 
 And Eliyohu said to them, “Seize the prophets of Baal, let not one of them escape,” and they seized them. Eliyohu took them down to the Valley of Kishon and slaughtered them there.
@@ -7428,7 +7428,7 @@ On the seventh time, he [the servant] said, “Behold, there is a small cloud th
 [https://torahapp.org/share/book/I%20Kings/r/18:45](https://torahapp.org/share/book/I%20Kings/r/18:45)
 
 
-וַיְהִ֣י**׀** עַד־כֹּ֣ה וְעַד־כֹּ֗ה וְהַשָּׁמַ֙יִם֙ הִֽתְקַדְּרוּ֙ עָבִ֣ים וְר֔וּחַ וַיְהִ֖י גֶּ֣שֶׁם גָּד֑וֹל וַיִּרְכַּ֥ב אַחְאָ֖ב וַיֵּ֥לֶךְ יִזְרְעֶֽאלָה׃
+וַיְהִ֣י **׀** עַד־כֹּ֣ה וְעַד־כֹּ֗ה וְהַשָּׁמַ֙יִם֙ הִֽתְקַדְּרוּ֙ עָבִ֣ים וְר֔וּחַ וַיְהִ֖י גֶּ֣שֶׁם גָּד֑וֹל וַיִּרְכַּ֥ב אַחְאָ֖ב וַיֵּ֥לֶךְ יִזְרְעֶֽאלָה׃
 
 
 In the meantime, the sky grew dark with clouds and wind, and there was a heavy rain. Achov rode and traveled to Yizreil.
@@ -7486,7 +7486,7 @@ And he realized and got up and went to [save] his life. He came to Beer Sheva wh
 [https://torahapp.org/share/book/I%20Kings/r/19:4](https://torahapp.org/share/book/I%20Kings/r/19:4)
 
 
-וְהֽוּא־הָלַ֤ךְ בַּמִּדְבָּר֙ דֶּ֣רֶךְ י֔וֹם וַיָּבֹ֕א וַיֵּ֕שֶׁב תַּ֖חַת רֹ֣תֶם (אחת) [אֶחָ֑ד] וַיִּשְׁאַ֤ל אֶת־נַפְשׁוֹ֙ לָמ֔וּת וַיֹּ֣אמֶר**׀** רַ֗ב עַתָּ֤ה יְהֹוָה֙ קַ֣ח נַפְשִׁ֔י כִּֽי־לֹא־ט֥וֹב אָנֹכִ֖י מֵאֲבֹתָֽי׃
+וְהֽוּא־הָלַ֤ךְ בַּמִּדְבָּר֙ דֶּ֣רֶךְ י֔וֹם וַיָּבֹ֕א וַיֵּ֕שֶׁב תַּ֖חַת רֹ֣תֶם (אחת) [אֶחָ֑ד] וַיִּשְׁאַ֤ל אֶת־נַפְשׁוֹ֙ לָמ֔וּת וַיֹּ֣אמֶר **׀** רַ֗ב עַתָּ֤ה יְהֹוָה֙ קַ֣ח נַפְשִׁ֔י כִּֽי־לֹא־ט֥וֹב אָנֹכִ֖י מֵאֲבֹתָֽי׃
 
 
 And he traveled into the desert, [which was] a one day journey. He arrived and sat under a single juniper tree, and asked for his soul, that it die, and he said, “It is enough, now Adonoy, take my soul, for I am no better than my fathers.”
@@ -7519,7 +7519,7 @@ He looked, and there near his head was a cake baked on hot coals and a jar of wa
 [https://torahapp.org/share/book/I%20Kings/r/19:7](https://torahapp.org/share/book/I%20Kings/r/19:7)
 
 
-וַיָּ֩שׇׁב֩ מַלְאַ֨ךְ יְהֹוָ֤ה׀שֵׁנִית֙ וַיִּגַּע־בּ֔וֹ וַיֹּ֖אמֶר ק֣וּם אֱכֹ֑ל כִּ֛י רַ֥ב מִמְּךָ֖ הַדָּֽרֶךְ׃
+וַיָּ֩שׇׁב֩ מַלְאַ֨ךְ יְהֹוָ֤ה ׀ שֵׁנִית֙ וַיִּגַּע־בּ֔וֹ וַיֹּ֖אמֶר ק֣וּם אֱכֹ֑ל כִּ֛י רַ֥ב מִמְּךָ֖ הַדָּֽרֶךְ׃
 
 
 And the angel of Adonoy returned, and touched him and said, “Get up and eat, because it is a long journey for you.”
@@ -7530,7 +7530,7 @@ And the angel of Adonoy returned, and touched him and said, “Get up and eat, b
 [https://torahapp.org/share/book/I%20Kings/r/19:8](https://torahapp.org/share/book/I%20Kings/r/19:8)
 
 
-וַיָּ֖קׇם וַיֹּ֣אכַל וַיִּשְׁתֶּ֑ה וַיֵּ֜לֶךְ בְּכֹ֣חַ**׀** הָאֲכִילָ֣ה הַהִ֗יא אַרְבָּעִ֥ים יוֹם֙ וְאַרְבָּעִ֣ים לַ֔יְלָה עַ֛ד הַ֥ר הָאֱלֹהִ֖ים חֹרֵֽב׃
+וַיָּ֖קׇם וַיֹּ֣אכַל וַיִּשְׁתֶּ֑ה וַיֵּ֜לֶךְ בְּכֹ֣חַ **׀** הָאֲכִילָ֣ה הַהִ֗יא אַרְבָּעִ֥ים יוֹם֙ וְאַרְבָּעִ֣ים לַ֔יְלָה עַ֛ד הַ֥ר הָאֱלֹהִ֖ים חֹרֵֽב׃
 
 
 So he got up and he ate and drank; and he traveled with the strength of that meal forty days and forty nights, until [he came to] the Mountain of God, Chorev.
@@ -7552,7 +7552,7 @@ He came there, to the cave, and he rested there; and behold, the word of Adonoy 
 [https://torahapp.org/share/book/I%20Kings/r/19:10](https://torahapp.org/share/book/I%20Kings/r/19:10)
 
 
-וַיֹּ֩אמֶר֩ קַנֹּ֨א קִנֵּ֜אתִי לַיהֹוָ֣ה**׀** אֱלֹהֵ֣י צְבָא֗וֹת כִּֽי־עָזְב֤וּ בְרִֽיתְךָ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֶת־מִזְבְּחֹתֶ֣יךָ הָרָ֔סוּ וְאֶת־נְבִיאֶ֖יךָ הָרְג֣וּ בֶחָ֑רֶב וָאִוָּתֵ֤ר אֲנִי֙ לְבַדִּ֔י וַיְבַקְשׁ֥וּ אֶת־נַפְשִׁ֖י לְקַחְתָּֽהּ׃
+וַיֹּ֩אמֶר֩ קַנֹּ֨א קִנֵּ֜אתִי לַיהֹוָ֣ה **׀** אֱלֹהֵ֣י צְבָא֗וֹת כִּֽי־עָזְב֤וּ בְרִֽיתְךָ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֶת־מִזְבְּחֹתֶ֣יךָ הָרָ֔סוּ וְאֶת־נְבִיאֶ֖יךָ הָרְג֣וּ בֶחָ֑רֶב וָאִוָּתֵ֤ר אֲנִי֙ לְבַדִּ֔י וַיְבַקְשׁ֥וּ אֶת־נַפְשִׁ֖י לְקַחְתָּֽהּ׃
 
 
 And he said, “I have acted jealously for Adonoy, God of Hosts, for the Bnei Yisroel have abandoned Your covenant. They have demolished Your Altars, and killed Your prophets by the sword; and I alone have remained, and they seek my soul to take it.”
@@ -7585,7 +7585,7 @@ After the earthquake, there was fire, but Adonoy was not in the fire, and after 
 [https://torahapp.org/share/book/I%20Kings/r/19:13](https://torahapp.org/share/book/I%20Kings/r/19:13)
 
 
-וַיְהִ֣י**׀** כִּשְׁמֹ֣עַ אֵלִיָּ֗הוּ וַיָּ֤לֶט פָּנָיו֙ בְּאַדַּרְתּ֔וֹ וַיֵּצֵ֕א וַֽיַּעֲמֹ֖ד פֶּ֣תַח הַמְּעָרָ֑ה וְהִנֵּ֤ה אֵלָיו֙ ק֔וֹל וַיֹּ֕אמֶר מַה־לְּךָ֥ פֹ֖ה אֵלִיָּֽהוּ׃
+וַיְהִ֣י **׀** כִּשְׁמֹ֣עַ אֵלִיָּ֗הוּ וַיָּ֤לֶט פָּנָיו֙ בְּאַדַּרְתּ֔וֹ וַיֵּצֵ֕א וַֽיַּעֲמֹ֖ד פֶּ֣תַח הַמְּעָרָ֑ה וְהִנֵּ֤ה אֵלָיו֙ ק֔וֹל וַיֹּ֕אמֶר מַה־לְּךָ֥ פֹ֖ה אֵלִיָּֽהוּ׃
 
 
 When Eliyahu heard he wrapped his face with his cloak, and he went out, and stood at the entrance to the cave; and behold a voice came to him and said, “What are you doing here, Eliyahu?”
@@ -7596,7 +7596,7 @@ When Eliyahu heard he wrapped his face with his cloak, and he went out, and stoo
 [https://torahapp.org/share/book/I%20Kings/r/19:14](https://torahapp.org/share/book/I%20Kings/r/19:14)
 
 
-וַיֹּ֩אמֶר֩ קַנֹּ֨א קִנֵּ֜אתִי לַיהֹוָ֣ה**׀** אֱלֹהֵ֣י צְבָא֗וֹת כִּֽי־עָזְב֤וּ בְרִֽיתְךָ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֶת־מִזְבְּחֹתֶ֣יךָ הָרָ֔סוּ וְאֶת־נְבִיאֶ֖יךָ הָרְג֣וּ בֶחָ֑רֶב וָאִוָּתֵ֤ר אֲנִי֙ לְבַדִּ֔י וַיְבַקְשׁ֥וּ אֶת־נַפְשִׁ֖י לְקַחְתָּֽהּ׃{ס}
+וַיֹּ֩אמֶר֩ קַנֹּ֨א קִנֵּ֜אתִי לַיהֹוָ֣ה **׀** אֱלֹהֵ֣י צְבָא֗וֹת כִּֽי־עָזְב֤וּ בְרִֽיתְךָ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֶת־מִזְבְּחֹתֶ֣יךָ הָרָ֔סוּ וְאֶת־נְבִיאֶ֖יךָ הָרְג֣וּ בֶחָ֑רֶב וָאִוָּתֵ֤ר אֲנִי֙ לְבַדִּ֔י וַיְבַקְשׁ֥וּ אֶת־נַפְשִׁ֖י לְקַחְתָּֽהּ׃ {ס}
 
 
 And he said, “I have acted jealously for Adonoy, God of Hosts, for the Bnei Yisroel have abandoned Your covenant. They have demolished Your Altars, and killed Your prophets by the sword; and I alone have remained, and they seek my soul to take it.”
@@ -7673,7 +7673,7 @@ He left the oxen, and ran after Eliyahu and said, “Let me just kiss my father 
 [https://torahapp.org/share/book/I%20Kings/r/19:21](https://torahapp.org/share/book/I%20Kings/r/19:21)
 
 
-וַיָּ֨שׇׁב מֵאַחֲרָ֜יו וַיִּקַּ֣ח אֶת־צֶ֧מֶד הַבָּקָ֣ר וַיִּזְבָּחֵ֗הוּ וּבִכְלִ֤י הַבָּקָר֙ בִּשְּׁלָ֣ם הַבָּשָׂ֔ר וַיִּתֵּ֥ן לָעָ֖ם וַיֹּאכֵ֑לוּ וַיָּ֗קׇם וַיֵּ֛לֶךְ אַחֲרֵ֥י אֵלִיָּ֖הוּ וַֽיְשָׁרְתֵֽהוּ׃{פ}
+וַיָּ֨שׇׁב מֵאַחֲרָ֜יו וַיִּקַּ֣ח אֶת־צֶ֧מֶד הַבָּקָ֣ר וַיִּזְבָּחֵ֗הוּ וּבִכְלִ֤י הַבָּקָר֙ בִּשְּׁלָ֣ם הַבָּשָׂ֔ר וַיִּתֵּ֥ן לָעָ֖ם וַיֹּאכֵ֑לוּ וַיָּ֗קׇם וַיֵּ֛לֶךְ אַחֲרֵ֥י אֵלִיָּ֖הוּ וַֽיְשָׁרְתֵֽהוּ׃ {פ}
 
 
 He went back after following him, and took the pair of oxen and slaughtered them, and with the gear of the oxen, he cooked the meat for them and he gave it the people and they ate. Then he got up and followed after Eliyohu, and he served him.
@@ -7742,7 +7742,7 @@ The messengers returned, and said, “Thus has said Ben-Hadad, saying, ‘When I
 [https://torahapp.org/share/book/I%20Kings/r/20:6](https://torahapp.org/share/book/I%20Kings/r/20:6)
 
 
-כִּ֣י**׀** אִם־כָּעֵ֣ת מָחָ֗ר אֶשְׁלַ֤ח אֶת־עֲבָדַי֙ אֵלֶ֔יךָ וְחִפְּשׂוּ֙ אֶת־בֵּ֣יתְךָ֔ וְאֵ֖ת בָּתֵּ֣י עֲבָדֶ֑יךָ וְהָיָה֙ כׇּל־מַחְמַ֣ד עֵינֶ֔יךָ יָשִׂ֥ימוּ בְיָדָ֖ם וְלָקָֽחוּ׃
+כִּ֣י **׀** אִם־כָּעֵ֣ת מָחָ֗ר אֶשְׁלַ֤ח אֶת־עֲבָדַי֙ אֵלֶ֔יךָ וְחִפְּשׂוּ֙ אֶת־בֵּ֣יתְךָ֔ וְאֵ֖ת בָּתֵּ֣י עֲבָדֶ֑יךָ וְהָיָה֙ כׇּל־מַחְמַ֣ד עֵינֶ֔יךָ יָשִׂ֥ימוּ בְיָדָ֖ם וְלָקָֽחוּ׃
 
 
 But tomorrow, at this time, I will send my servants to you, and they will search your house and the houses of your servants; and everything you cherish, they will put in their hands and take.’”
@@ -7819,7 +7819,7 @@ When he heard this report he and the kings were drinking in the shelters. He sai
 [https://torahapp.org/share/book/I%20Kings/r/20:13](https://torahapp.org/share/book/I%20Kings/r/20:13)
 
 
-וְהִנֵּ֣ה**׀** נָבִ֣יא אֶחָ֗ד נִגַּשׁ֮ אֶל־אַחְאָ֣ב מֶלֶךְ־יִשְׂרָאֵל֒ וַיֹּ֗אמֶר כֹּ֚ה אָמַ֣ר יְהֹוָ֔ה הֲֽרָאִ֔יתָ אֵ֛ת כׇּל־הֶהָמ֥וֹן הַגָּד֖וֹל הַזֶּ֑ה הִנְנִ֨י נֹתְנ֤וֹ בְיָֽדְךָ֙ הַיּ֔וֹם וְיָדַעְתָּ֖ כִּֽי־אֲנִ֥י יְהֹוָֽה׃
+וְהִנֵּ֣ה **׀** נָבִ֣יא אֶחָ֗ד נִגַּשׁ֮ אֶל־אַחְאָ֣ב מֶלֶךְ־יִשְׂרָאֵל֒ וַיֹּ֗אמֶר כֹּ֚ה אָמַ֣ר יְהֹוָ֔ה הֲֽרָאִ֔יתָ אֵ֛ת כׇּל־הֶהָמ֥וֹן הַגָּד֖וֹל הַזֶּ֑ה הִנְנִ֨י נֹתְנ֤וֹ בְיָֽדְךָ֙ הַיּ֔וֹם וְיָדַעְתָּ֖ כִּֽי־אֲנִ֥י יְהֹוָֽה׃
 
 
 Then behold, a certain prophet approached Achov, king of Yisroel, and said, “So said Adonoy. ‘Do you see this entire tremendous multitude? Behold, I am putting them into your hands today, and thus you will know that I am Adonoy.’”
@@ -7918,7 +7918,7 @@ And [then] the king of Yisroel went forth and struck the horses and the chariots
 [https://torahapp.org/share/book/I%20Kings/r/20:22](https://torahapp.org/share/book/I%20Kings/r/20:22)
 
 
-וַיִּגַּ֤שׁ הַנָּבִיא֙ אֶל־מֶ֣לֶךְ יִשְׂרָאֵ֔ל וַיֹּ֤אמֶר לוֹ֙ לֵ֣ךְ הִתְחַזַּ֔ק וְדַ֥ע וּרְאֵ֖ה אֵ֣ת אֲשֶׁר־תַּעֲשֶׂ֑ה כִּ֚י לִתְשׁוּבַ֣ת הַשָּׁנָ֔ה מֶ֥לֶךְ אֲרָ֖ם עֹלֶ֥ה עָלֶֽיךָ׃{פ}
+וַיִּגַּ֤שׁ הַנָּבִיא֙ אֶל־מֶ֣לֶךְ יִשְׂרָאֵ֔ל וַיֹּ֤אמֶר לוֹ֙ לֵ֣ךְ הִתְחַזַּ֔ק וְדַ֥ע וּרְאֵ֖ה אֵ֣ת אֲשֶׁר־תַּעֲשֶׂ֑ה כִּ֚י לִתְשׁוּבַ֣ת הַשָּׁנָ֔ה מֶ֥לֶךְ אֲרָ֖ם עֹלֶ֥ה עָלֶֽיךָ׃ {פ}
 
 
 The prophet approached the king of Yisroel, and said to him, “Go fortify yourself. You shall know and see what you must do, for at the end of the year, the king of Aram will come up against you.”
@@ -7951,7 +7951,7 @@ This is the thing you must do. Remove the kings, each from his position, and rep
 [https://torahapp.org/share/book/I%20Kings/r/20:25](https://torahapp.org/share/book/I%20Kings/r/20:25)
 
 
-וְאַתָּ֣ה תִֽמְנֶֽה־לְךָ֣׀חַ֡יִל כַּחַ֩יִל֩ הַנֹּפֵ֨ל מֵאוֹתָ֜ךְ וְס֥וּס כַּסּ֣וּס**׀** וְרֶ֣כֶב כָּרֶ֗כֶב וְנִֽלָּחֲמָ֤ה אוֹתָם֙ בַּמִּישׁ֔וֹר אִם־לֹ֥א נֶחֱזַ֖ק מֵהֶ֑ם וַיִּשְׁמַ֥ע לְקֹלָ֖ם וַיַּ֥עַשׂ כֵּֽן׃{פ}
+וְאַתָּ֣ה תִֽמְנֶֽה־לְךָ֣ ׀ חַ֡יִל כַּחַ֩יִל֩ הַנֹּפֵ֨ל מֵאוֹתָ֜ךְ וְס֥וּס כַּסּ֣וּס **׀** וְרֶ֣כֶב כָּרֶ֗כֶב וְנִֽלָּחֲמָ֤ה אוֹתָם֙ בַּמִּישׁ֔וֹר אִם־לֹ֥א נֶחֱזַ֖ק מֵהֶ֑ם וַיִּשְׁמַ֥ע לְקֹלָ֖ם וַיַּ֥עַשׂ כֵּֽן׃ {פ}
 
 
 And muster an amount of soldiers equal to those of yours that fell, and horses equal to the number of horses, and chariots equal to the number of chariots. We will then battle them in the plains, and we will be more powerful than them. He listened to them and acted accordingly.
@@ -7995,7 +7995,7 @@ And the man of God approached and spoke to the king of Yisroel, and he said, thi
 [https://torahapp.org/share/book/I%20Kings/r/20:29](https://torahapp.org/share/book/I%20Kings/r/20:29)
 
 
-וַֽיַּחֲנ֧וּ אֵ֦לֶּה נֹֽכַח־אֵ֖לֶּה שִׁבְעַ֣ת יָמִ֑ים וַיְהִ֣י**׀** בַּיּ֣וֹם הַשְּׁבִיעִ֗י וַתִּקְרַב֙ הַמִּלְחָמָ֔ה וַיַּכּ֨וּ בְנֵי־יִשְׂרָאֵ֧ל אֶת־אֲרָ֛ם מֵאָה־אֶ֥לֶף רַגְלִ֖י בְּי֥וֹם אֶחָֽד׃
+וַֽיַּחֲנ֧וּ אֵ֦לֶּה נֹֽכַח־אֵ֖לֶּה שִׁבְעַ֣ת יָמִ֑ים וַיְהִ֣י **׀** בַּיּ֣וֹם הַשְּׁבִיעִ֗י וַתִּקְרַב֙ הַמִּלְחָמָ֔ה וַיַּכּ֨וּ בְנֵי־יִשְׂרָאֵ֧ל אֶת־אֲרָ֛ם מֵאָה־אֶ֥לֶף רַגְלִ֖י בְּי֥וֹם אֶחָֽד׃
 
 
 They camped opposite each other for seven days; and on the seventh day they engaged in battle. The Bnei Yisroel struck Aram [and killed] one hundred thousand foot soldiers in one day.
@@ -8006,7 +8006,7 @@ They camped opposite each other for seven days; and on the seventh day they enga
 [https://torahapp.org/share/book/I%20Kings/r/20:30](https://torahapp.org/share/book/I%20Kings/r/20:30)
 
 
-וַיָּנֻ֨סוּ הַנּוֹתָרִ֥ים׀אֲפֵ֘קָה֮ אֶל־הָעִיר֒ וַתִּפֹּל֙ הַחוֹמָ֔ה עַל־עֶשְׂרִ֨ים וְשִׁבְעָ֥ה אֶ֛לֶף אִ֖ישׁ הַנּוֹתָרִ֑ים וּבֶן־הֲדַ֣ד נָ֔ס וַיָּבֹ֥א אֶל־הָעִ֖יר חֶ֥דֶר בְּחָֽדֶר׃
+וַיָּנֻ֨סוּ הַנּוֹתָרִ֥ים ׀ אֲפֵ֘קָה֮ אֶל־הָעִיר֒ וַתִּפֹּל֙ הַחוֹמָ֔ה עַל־עֶשְׂרִ֨ים וְשִׁבְעָ֥ה אֶ֛לֶף אִ֖ישׁ הַנּוֹתָרִ֑ים וּבֶן־הֲדַ֣ד נָ֔ס וַיָּבֹ֥א אֶל־הָעִ֖יר חֶ֥דֶר בְּחָֽדֶר׃
 
 
 Those that survived fled to Aphek, to the city, and the wall fell upon the twenty seven thousand men that survived. Ben-Hadad fled and entered the city, into a room within a room.
@@ -8050,7 +8050,7 @@ The men took it for a [good] Omen, and hurried to confirm it from him, and they 
 [https://torahapp.org/share/book/I%20Kings/r/20:34](https://torahapp.org/share/book/I%20Kings/r/20:34)
 
 
-וַיֹּ֣אמֶר אֵלָ֡יו הֶעָרִ֣ים אֲשֶׁר־לָֽקַח־אָבִי֩ מֵאֵ֨ת אָבִ֜יךָ אָשִׁ֗יב וְ֠חֻצ֠וֹת תָּשִׂ֨ים לְךָ֤ בְדַמֶּ֙שֶׂק֙ כַּֽאֲשֶׁר־שָׂ֤ם אָבִי֙ בְּשֹׁ֣מְר֔וֹן וַאֲנִ֖י בַּבְּרִ֣ית אֲשַׁלְּחֶ֑ךָּ וַיִּכְרׇת־ל֥וֹ בְרִ֖ית וַֽיְשַׁלְּחֵֽהוּ׃{ס}
+וַיֹּ֣אמֶר אֵלָ֡יו הֶעָרִ֣ים אֲשֶׁר־לָֽקַח־אָבִי֩ מֵאֵ֨ת אָבִ֜יךָ אָשִׁ֗יב וְ֠חֻצ֠וֹת תָּשִׂ֨ים לְךָ֤ בְדַמֶּ֙שֶׂק֙ כַּֽאֲשֶׁר־שָׂ֤ם אָבִי֙ בְּשֹׁ֣מְר֔וֹן וַאֲנִ֖י בַּבְּרִ֣ית אֲשַׁלְּחֶ֑ךָּ וַיִּכְרׇת־ל֥וֹ בְרִ֖ית וַֽיְשַׁלְּחֵֽהוּ׃ {ס}
 
 
 He [Ben-Hadad] said, “The cities that my father took from your father. I will return, and you may establish markets in Damascus as my father established in Shomron.” And [Achov] said, “With this treaty I will release you.” [Lit. send you off]. And he made a treaty with him, and released him.
@@ -8105,7 +8105,7 @@ And the prophet went and waited for the king on the road, and disguised himself 
 [https://torahapp.org/share/book/I%20Kings/r/20:39](https://torahapp.org/share/book/I%20Kings/r/20:39)
 
 
-וַיְהִ֤י הַמֶּ֙לֶךְ֙ עֹבֵ֔ר וְה֖וּא צָעַ֣ק אֶל־הַמֶּ֑לֶךְ וַיֹּ֜אמֶר עַבְדְּךָ֣**׀** יָצָ֣א בְקֶרֶב־הַמִּלְחָמָ֗ה וְהִנֵּֽה־אִ֨ישׁ סָ֜ר וַיָּבֵ֧א אֵלַ֣י אִ֗ישׁ וַיֹּ֙אמֶר֙ שְׁמֹר֙ אֶת־הָאִ֣ישׁ הַזֶּ֔ה אִם־הִפָּקֵד֙ יִפָּקֵ֔ד וְהָיְתָ֤ה נַפְשְׁךָ֙ תַּ֣חַת נַפְשׁ֔וֹ א֥וֹ כִכַּר־כֶּ֖סֶף תִּשְׁקֽוֹל׃
+וַיְהִ֤י הַמֶּ֙לֶךְ֙ עֹבֵ֔ר וְה֖וּא צָעַ֣ק אֶל־הַמֶּ֑לֶךְ וַיֹּ֜אמֶר עַבְדְּךָ֣ **׀** יָצָ֣א בְקֶרֶב־הַמִּלְחָמָ֗ה וְהִנֵּֽה־אִ֨ישׁ סָ֜ר וַיָּבֵ֧א אֵלַ֣י אִ֗ישׁ וַיֹּ֙אמֶר֙ שְׁמֹר֙ אֶת־הָאִ֣ישׁ הַזֶּ֔ה אִם־הִפָּקֵד֙ יִפָּקֵ֔ד וְהָיְתָ֤ה נַפְשְׁךָ֙ תַּ֣חַת נַפְשׁ֔וֹ א֥וֹ כִכַּר־כֶּ֖סֶף תִּשְׁקֽוֹל׃
 
 
 And when the king passed by, he cried out to the king and said, “Your servant went out in the thick of the battle, and behold a man turned aside and brought a man to me, and said, ‘Guard this man. If he shall be missing, it will be your life instead of his life, or you will pay a *kikar* of silver.
@@ -8149,7 +8149,7 @@ He [the prophet] said to him, “So said Adonoy, ‘Because you released the man
 [https://torahapp.org/share/book/I%20Kings/r/20:43](https://torahapp.org/share/book/I%20Kings/r/20:43)
 
 
-וַיֵּ֧לֶךְ מֶלֶךְ־יִשְׂרָאֵ֛ל עַל־בֵּית֖וֹ סַ֣ר וְזָעֵ֑ף וַיָּבֹ֖א שֹׁמְרֽוֹנָה׃{פ}
+וַיֵּ֧לֶךְ מֶלֶךְ־יִשְׂרָאֵ֛ל עַל־בֵּית֖וֹ סַ֣ר וְזָעֵ֑ף וַיָּבֹ֖א שֹׁמְרֽוֹנָה׃ {פ}
 
 
 And the king of Yisroel went to his home dejected and angry, and [then] he came to Shomron.
@@ -8174,7 +8174,7 @@ After these things [this occured.] Navos, the Yizreili had a vineyard, which was
 [https://torahapp.org/share/book/I%20Kings/r/21:2](https://torahapp.org/share/book/I%20Kings/r/21:2)
 
 
-וַיְדַבֵּ֣ר אַחְאָ֣ב אֶל־נָב֣וֹת׀לֵאמֹר֩׀תְּנָה־לִּ֨י אֶֽת־כַּרְמְךָ֜ וִיהִי־לִ֣י לְגַן־יָרָ֗ק כִּ֣י ה֤וּא קָרוֹב֙ אֵ֣צֶל בֵּיתִ֔י וְאֶתְּנָ֤ה לְךָ֙ תַּחְתָּ֔יו כֶּ֖רֶם ט֣וֹב מִמֶּ֑נּוּ אִ֚ם ט֣וֹב בְּעֵינֶ֔יךָ אֶתְּנָֽה־לְךָ֥ כֶ֖סֶף מְחִ֥יר זֶֽה׃
+וַיְדַבֵּ֣ר אַחְאָ֣ב אֶל־נָב֣וֹת ׀ לֵאמֹר֩ ׀ תְּנָה־לִּ֨י אֶֽת־כַּרְמְךָ֜ וִיהִי־לִ֣י לְגַן־יָרָ֗ק כִּ֣י ה֤וּא קָרוֹב֙ אֵ֣צֶל בֵּיתִ֔י וְאֶתְּנָ֤ה לְךָ֙ תַּחְתָּ֔יו כֶּ֖רֶם ט֣וֹב מִמֶּ֑נּוּ אִ֚ם ט֣וֹב בְּעֵינֶ֔יךָ אֶתְּנָֽה־לְךָ֥ כֶ֖סֶף מְחִ֥יר זֶֽה׃
 
 
 Achov spoke to Navos, saying, “Give me your vineyard, and I will have it for a vegetable garden, for it is close, next to my house. I will give you as a replacement a vineyard that is better than it; or if it pleases you, I will give you an amount of silver the worth of this one.”
@@ -8317,7 +8317,7 @@ They sent [a message] to Ezevel saying, “Navos was stoned and he is dead.”
 [https://torahapp.org/share/book/I%20Kings/r/21:15](https://torahapp.org/share/book/I%20Kings/r/21:15)
 
 
-וַֽיְהִי֙ כִּשְׁמֹ֣עַ אִיזֶ֔בֶל כִּי־סֻקַּ֥ל נָב֖וֹת וַיָּמֹ֑ת וַתֹּ֨אמֶר אִיזֶ֜בֶל אֶל־אַחְאָ֗ב ק֣וּם רֵ֞שׁ אֶת־כֶּ֣רֶם**׀** נָב֣וֹת הַיִּזְרְעֵאלִ֗י אֲשֶׁ֤ר מֵאֵן֙ לָתֶת־לְךָ֣ בְכֶ֔סֶף כִּ֣י אֵ֥ין נָב֛וֹת חַ֖י כִּי־מֵֽת׃
+וַֽיְהִי֙ כִּשְׁמֹ֣עַ אִיזֶ֔בֶל כִּי־סֻקַּ֥ל נָב֖וֹת וַיָּמֹ֑ת וַתֹּ֨אמֶר אִיזֶ֜בֶל אֶל־אַחְאָ֗ב ק֣וּם רֵ֞שׁ אֶת־כֶּ֣רֶם **׀** נָב֣וֹת הַיִּזְרְעֵאלִ֗י אֲשֶׁ֤ר מֵאֵן֙ לָתֶת־לְךָ֣ בְכֶ֔סֶף כִּ֣י אֵ֥ין נָב֛וֹת חַ֖י כִּי־מֵֽת׃
 
 
 When Ezevel heard that Navos was stoned and that he died, Ezevel said to Achov, “Get up and take possession of the vineyard of Navos, the Yizreili, that he refused to give you for money, for Navos is not alive for he is dead.”
@@ -8328,7 +8328,7 @@ When Ezevel heard that Navos was stoned and that he died, Ezevel said to Achov, 
 [https://torahapp.org/share/book/I%20Kings/r/21:16](https://torahapp.org/share/book/I%20Kings/r/21:16)
 
 
-וַיְהִ֛י כִּשְׁמֹ֥עַ אַחְאָ֖ב כִּ֣י מֵ֣ת נָב֑וֹת וַיָּ֣קׇם אַחְאָ֗ב לָרֶ֛דֶת אֶל־כֶּ֛רֶם נָב֥וֹת הַיִּזְרְעֵאלִ֖י לְרִשְׁתּֽוֹ׃{פ}
+וַיְהִ֛י כִּשְׁמֹ֥עַ אַחְאָ֖ב כִּ֣י מֵ֣ת נָב֑וֹת וַיָּ֣קׇם אַחְאָ֗ב לָרֶ֛דֶת אֶל־כֶּ֛רֶם נָב֥וֹת הַיִּזְרְעֵאלִ֖י לְרִשְׁתּֽוֹ׃ {פ}
 
 
 And when Achov heard that Navos was dead, Achov arose to go down to the vineyard of Navos, the Yizreili, to take possession of it.
@@ -8438,7 +8438,7 @@ But there was none the likes of Achov who sold himself to do evil in the eyes of
 [https://torahapp.org/share/book/I%20Kings/r/21:26](https://torahapp.org/share/book/I%20Kings/r/21:26)
 
 
-וַיַּתְעֵ֣ב מְאֹ֔ד לָלֶ֖כֶת אַחֲרֵ֣י הַגִּלֻּלִ֑ים כְּכֹל֙ אֲשֶׁ֣ר עָשׂ֣וּ הָאֱמֹרִ֔י אֲשֶׁר֙ הוֹרִ֣ישׁ יְהֹוָ֔ה מִפְּנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃{פ}
+וַיַּתְעֵ֣ב מְאֹ֔ד לָלֶ֖כֶת אַחֲרֵ֣י הַגִּלֻּלִ֑ים כְּכֹל֙ אֲשֶׁ֣ר עָשׂ֣וּ הָאֱמֹרִ֔י אֲשֶׁר֙ הוֹרִ֣ישׁ יְהֹוָ֔ה מִפְּנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃ {פ}
 
 
 He acted most abominably to follow the idols, as practiced by the Amorim that Adonoy expelled from before the Bnei Yisroel.
@@ -8449,7 +8449,7 @@ He acted most abominably to follow the idols, as practiced by the Amorim that Ad
 [https://torahapp.org/share/book/I%20Kings/r/21:27](https://torahapp.org/share/book/I%20Kings/r/21:27)
 
 
-וַיְהִי֩ כִשְׁמֹ֨עַ אַחְאָ֜ב אֶת־הַדְּבָרִ֤ים הָאֵ֙לֶּה֙ וַיִּקְרַ֣ע בְּגָדָ֔יו וַיָּשֶׂם־שַׂ֥ק עַל־בְּשָׂר֖וֹ וַיָּצ֑וֹם וַיִּשְׁכַּ֣ב בַּשָּׂ֔ק וַיְהַלֵּ֖ךְ אַֽט׃{פ}
+וַיְהִי֩ כִשְׁמֹ֨עַ אַחְאָ֜ב אֶת־הַדְּבָרִ֤ים הָאֵ֙לֶּה֙ וַיִּקְרַ֣ע בְּגָדָ֔יו וַיָּשֶׂם־שַׂ֥ק עַל־בְּשָׂר֖וֹ וַיָּצ֑וֹם וַיִּשְׁכַּ֣ב בַּשָּׂ֔ק וַיְהַלֵּ֖ךְ אַֽט׃ {פ}
 
 
 And when Achov heard these words he tore his clothes, and put sackcloth on flesh and he fasted. He lay on sackcloth and walked barefoot.
@@ -8485,7 +8485,7 @@ And the word of Adonoy came to Eliyah, the Tishbi saying.
 [https://torahapp.org/share/book/I%20Kings/r/22:1](https://torahapp.org/share/book/I%20Kings/r/22:1)
 
 
-וַיֵּשְׁב֖וּ שָׁלֹ֣שׁ שָׁנִ֑ים אֵ֚ין מִלְחָמָ֔ה בֵּ֥ין אֲרָ֖ם וּבֵ֥ין יִשְׂרָאֵֽל׃{פ}
+וַיֵּשְׁב֖וּ שָׁלֹ֣שׁ שָׁנִ֑ים אֵ֚ין מִלְחָמָ֔ה בֵּ֥ין אֲרָ֖ם וּבֵ֥ין יִשְׂרָאֵֽל׃ {פ}
 
 
 They lived for three years; there was no war between Aram and Yisroel.
@@ -8562,7 +8562,7 @@ And Yehoshofat said, “Is there no othe prophet of Adonoy here, that we might i
 [https://torahapp.org/share/book/I%20Kings/r/22:8](https://torahapp.org/share/book/I%20Kings/r/22:8)
 
 
-וַיֹּ֣אמֶר מֶלֶךְ־יִשְׂרָאֵ֣ל׀אֶֽל־יְהוֹשָׁפָ֡ט ע֣וֹד אִישׁ־אֶחָ֡ד לִדְרֹשׁ֩ אֶת־יְהֹוָ֨ה מֵאֹת֜וֹ וַאֲנִ֣י שְׂנֵאתִ֗יו כִּ֠י לֹא־יִתְנַבֵּ֨א עָלַ֥י טוֹב֙ כִּ֣י אִם־רָ֔ע מִיכָ֖יְהוּ בֶּן־יִמְלָ֑ה וַיֹּ֙אמֶר֙ יְה֣וֹשָׁפָ֔ט אַל־יֹאמַ֥ר הַמֶּ֖לֶךְ כֵּֽן׃
+וַיֹּ֣אמֶר מֶלֶךְ־יִשְׂרָאֵ֣ל ׀ אֶֽל־יְהוֹשָׁפָ֡ט ע֣וֹד אִישׁ־אֶחָ֡ד לִדְרֹשׁ֩ אֶת־יְהֹוָ֨ה מֵאֹת֜וֹ וַאֲנִ֣י שְׂנֵאתִ֗יו כִּ֠י לֹא־יִתְנַבֵּ֨א עָלַ֥י טוֹב֙ כִּ֣י אִם־רָ֔ע מִיכָ֖יְהוּ בֶּן־יִמְלָ֑ה וַיֹּ֙אמֶר֙ יְה֣וֹשָׁפָ֔ט אַל־יֹאמַ֥ר הַמֶּ֖לֶךְ כֵּֽן׃
 
 
 And the king of Yisroel said to Yehoshofat, “There is another man from whom to ask of Adonoy, but I hate him for he will not prophecy good about me, but only evil; he is Michohyu ben Yimloh.” Yehoshofat said, “Let the king not say that.”
@@ -8617,7 +8617,7 @@ All the prophets were prophesying the same, saying, “Go up to Ramot Gilad and 
 [https://torahapp.org/share/book/I%20Kings/r/22:13](https://torahapp.org/share/book/I%20Kings/r/22:13)
 
 
-וְהַמַּלְאָ֞ךְ אֲשֶׁר־הָלַ֣ךְ**׀** לִקְרֹ֣א מִיכָ֗יְהוּ דִּבֶּ֤ר אֵלָיו֙ לֵאמֹ֔ר הִנֵּה־נָ֞א דִּבְרֵ֧י הַנְּבִיאִ֛ים פֶּה־אֶחָ֥ד ט֖וֹב אֶל־הַמֶּ֑לֶךְ יְהִי־נָ֣א (דבריך) [דְבָרְךָ֗] כִּדְבַ֛ר אַחַ֥ד מֵהֶ֖ם וְדִבַּ֥רְתָּ טּֽוֹב׃
+וְהַמַּלְאָ֞ךְ אֲשֶׁר־הָלַ֣ךְ **׀** לִקְרֹ֣א מִיכָ֗יְהוּ דִּבֶּ֤ר אֵלָיו֙ לֵאמֹ֔ר הִנֵּה־נָ֞א דִּבְרֵ֧י הַנְּבִיאִ֛ים פֶּה־אֶחָ֥ד ט֖וֹב אֶל־הַמֶּ֑לֶךְ יְהִי־נָ֣א (דבריך) [דְבָרְךָ֗] כִּדְבַ֛ר אַחַ֥ד מֵהֶ֖ם וְדִבַּ֥רְתָּ טּֽוֹב׃
 
 
 The messenger that went to call Michohyu spoke to him saying, “Behold, please, the words of the prophets are one, and they are favorable for the king. Please let your words be like the words of one of them, and speak favorably.”
@@ -8672,7 +8672,7 @@ And he [Michohyu] said, “I saw all of Yisroel scattered on the mountains like 
 [https://torahapp.org/share/book/I%20Kings/r/22:18](https://torahapp.org/share/book/I%20Kings/r/22:18)
 
 
-וַיֹּ֥אמֶר מֶלֶךְ־יִשְׂרָאֵ֖ל אֶל־יְהוֹשָׁפָ֑ט הֲלוֹא֙ אָמַ֣רְתִּי אֵלֶ֔יךָ לוֹא־יִתְנַבֵּ֥א עָלַ֛י ט֖וֹב כִּ֥י אִם־רָֽע׃{ס}
+וַיֹּ֥אמֶר מֶלֶךְ־יִשְׂרָאֵ֖ל אֶל־יְהוֹשָׁפָ֑ט הֲלוֹא֙ אָמַ֣רְתִּי אֵלֶ֔יךָ לוֹא־יִתְנַבֵּ֥א עָלַ֛י ט֖וֹב כִּ֥י אִם־רָֽע׃ {ס}
 
 
 And the king of Yisroel said to Yehoshofat, “Did I not say to you that he does not prophecy good for me but only bad?”
@@ -8892,7 +8892,7 @@ The king died and was brought to Shomron; and they buried the king in Shomron.
 [https://torahapp.org/share/book/I%20Kings/r/22:38](https://torahapp.org/share/book/I%20Kings/r/22:38)
 
 
-וַיִּשְׁטֹ֨ף אֶת־הָרֶ֜כֶב עַ֣ל**׀** בְּרֵכַ֣ת שֹׁמְר֗וֹן וַיָּלֹ֤קּוּ הַכְּלָבִים֙ אֶת־דָּמ֔וֹ וְהַזֹּנ֖וֹת רָחָ֑צוּ כִּדְבַ֥ר יְהֹוָ֖ה אֲשֶׁ֥ר דִּבֵּֽר׃
+וַיִּשְׁטֹ֨ף אֶת־הָרֶ֜כֶב עַ֣ל **׀** בְּרֵכַ֣ת שֹׁמְר֗וֹן וַיָּלֹ֤קּוּ הַכְּלָבִים֙ אֶת־דָּמ֔וֹ וְהַזֹּנ֖וֹת רָחָ֑צוּ כִּדְבַ֥ר יְהֹוָ֖ה אֲשֶׁ֥ר דִּבֵּֽר׃
 
 
 They washed the chariot at the pool of Shomron, and the dogs licked his blood, and they washed the weapons [there] like the word of Adonoy that He had spoken.
@@ -8914,7 +8914,7 @@ And the rest of the things about Achov and all that he accomplished, the ivory p
 [https://torahapp.org/share/book/I%20Kings/r/22:40](https://torahapp.org/share/book/I%20Kings/r/22:40)
 
 
-וַיִּשְׁכַּ֥ב אַחְאָ֖ב עִם־אֲבֹתָ֑יו וַיִּמְלֹ֛ךְ אֲחַזְיָ֥הוּ בְנ֖וֹ תַּחְתָּֽיו׃{פ}
+וַיִּשְׁכַּ֥ב אַחְאָ֖ב עִם־אֲבֹתָ֑יו וַיִּמְלֹ֛ךְ אֲחַזְיָ֥הוּ בְנ֖וֹ תַּחְתָּֽיו׃ {פ}
 
 
 Achov lay with his fathers, and Achazyohu, his son, reigned in his place.
@@ -9035,7 +9035,7 @@ Then Achazyohu ben Achov said to Yehoshofot, “Let my servants go with your ser
 [https://torahapp.org/share/book/I%20Kings/r/22:51](https://torahapp.org/share/book/I%20Kings/r/22:51)
 
 
-וַיִּשְׁכַּ֤ב יְהוֹשָׁפָט֙ עִם־אֲבֹתָ֔יו וַיִּקָּבֵר֙ עִם־אֲבֹתָ֔יו בְּעִ֖יר דָּוִ֣ד אָבִ֑יו וַיִּמְלֹ֛ךְ יְהוֹרָ֥ם בְּנ֖וֹ תַּחְתָּֽיו׃{ס}
+וַיִּשְׁכַּ֤ב יְהוֹשָׁפָט֙ עִם־אֲבֹתָ֔יו וַיִּקָּבֵר֙ עִם־אֲבֹתָ֔יו בְּעִ֖יר דָּוִ֣ד אָבִ֑יו וַיִּמְלֹ֛ךְ יְהוֹרָ֥ם בְּנ֖וֹ תַּחְתָּֽיו׃ {ס}
 
 
 Yehoshofat lay with his fathers, and was buried with his fathers, in the city of Dovid, his father, and Yehorom, his son, reigned in his place.

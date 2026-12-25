@@ -3428,7 +3428,7 @@ This dispute as to the nature of the transgression of the blasphemer **is taught
 **מַתְנִי׳** יֵשׁ מְבִיאוֹת קׇרְבָּן וְנֶאֱכָל, וְיֵשׁ מְבִיאוֹת קׇרְבָּן וְאֵינוֹ נֶאֱכָל, וְיֵשׁ שֶׁאֵינָם מְבִיאוֹת.
 
 
-**MISHNA:** **There are** some women who **bring** a sin **offering** of a woman after childbirth **and** the offering **is eaten** by the priests. **And there are** some women who **bring** a sin **offering but it is not eaten. And** there are **some** women who **do not bring** a sin offering at all.
+**MISHNA: There are** some women who **bring** a sin **offering** of a woman after childbirth **and** the offering **is eaten** by the priests. **And there are** some women who **bring** a sin **offering but it is not eaten. And** there are **some** women who **do not bring** a sin offering at all.
 
 
 ###### Keritot 7b:8
@@ -3483,7 +3483,7 @@ With regard to a woman **who miscarries a sandal** fetus, i.e., one that has the
 **גְּמָ׳** שִׁפְחָה מְנָלַן? דְּתָנוּ רַבָּנַן: ״בְּנֵי יִשְׂרָאֵל״, אֵין לִי אֶלָּא בְּנֵי יִשְׂרָאֵל, גִּיּוֹרֶת וְשִׁפְחָה מִנַּיִן? תַּלְמוּד לוֹמַר: ״אִשָּׁה״.
 
 
-**GEMARA:** **From where do we** derive that in the case of a Canaanite **maidservant,** owned by a Jew, who miscarried, she brings a sin offering and it is eaten? **As the Sages taught** in a *baraita*: The passage discussing the *halakhot* of a woman following childbirth begins with the verse: “Speak to **the children of Israel,** saying: If a woman conceives and gives birth to a male” (Leviticus 12:2). From this verse **I have** derived **only** that the full-fledged **children of Israel** are included in these *halakhot*; **from where** do I derive that **a convert and** a Canaanite **maidservant** are also included in these *halakhot*? **The verse states “a woman,”** which includes other women.
+**GEMARA: From where do we** derive that in the case of a Canaanite **maidservant,** owned by a Jew, who miscarried, she brings a sin offering and it is eaten? **As the Sages taught** in a *baraita*: The passage discussing the *halakhot* of a woman following childbirth begins with the verse: “Speak to **the children of Israel,** saying: If a woman conceives and gives birth to a male” (Leviticus 12:2). From this verse **I have** derived **only** that the full-fledged **children of Israel** are included in these *halakhot*; **from where** do I derive that **a convert and** a Canaanite **maidservant** are also included in these *halakhot*? **The verse states “a woman,”** which includes other women.
 
 
 ###### Keritot 7b:13
@@ -3827,7 +3827,7 @@ There was **an incident where** the price of **nests,** i.e., pairs of birds, **
 **גְּמָ׳** תָּנוּ רַבָּנַן: חָמֵשׁ לֵידוֹת וַדַּאי חָמֵשׁ זִיבוֹת סָפֵק אוֹ חָמֵשׁ לֵידוֹת וַדַּאי וְחָמֵשׁ לֵידוֹת סָפֵק – מְבִיאָה שְׁתֵּי קִינִּין, אַחַת עַל הַוַּדַּאי וְאַחַת עַל הַסָּפֵק, שֶׁל וַדַּאי נֶאֱכֶלֶת וְהַשְּׁאָר עָלֶיהָ חוֹבָה, שֶׁל סָפֵק אֵין נֶאֱכֶלֶת וְאֵין הַשְּׁאָר עָלֶיהָ חוֹבָה.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* (*Tosefta* 1:10): If a woman has the obligations of **five definite births and five uncertain discharges of a *zava*, or five definite births and five uncertain births, she brings two nests, one for the definite** obligation **and one for the uncertain** obligation. That which she brought **for** the **definite** obligation is **eaten** by the priests, **and the remaining** offerings **are an obligation for her.** That which she brought **for** the **uncertain** obligation is **not eaten, and the remaining** offerings **are not an obligation for her.**
+**GEMARA: The Sages taught** in a *baraita* (*Tosefta* 1:10): If a woman has the obligations of **five definite births and five uncertain discharges of a *zava*, or five definite births and five uncertain births, she brings two nests, one for the definite** obligation **and one for the uncertain** obligation. That which she brought **for** the **definite** obligation is **eaten** by the priests, **and the remaining** offerings **are an obligation for her.** That which she brought **for** the **uncertain** obligation is **not eaten, and the remaining** offerings **are not an obligation for her.**
 
 
 ###### Keritot 8a:18
@@ -4259,7 +4259,7 @@ The *baraita* continues: **Rabbi Akiva says:** A *ger toshav* may perform labor 
 **מַתְנִי׳** אֵלּוּ מְבִיאִין עַל הַזָּדוֹן כַּשּׁוֹגֵג: הַבָּא עַל שִׁפְחָה, וְנָזִיר שֶׁנִּטְמָא, וּשְׁבוּעַת הָעֵדוּת, וּשְׁבוּעַת הַפִּקָּדוֹן.
 
 
-**MISHNA:** **These** individuals **bring** an offering **for an intentional** transgression in the same manner **as** they do for **an unwitting** transgression: **One who engages in intercourse with** an espoused **maidservant,** who is liable to bring a guilt offering (see Leviticus 19:20–22); **and a nazirite who became ritually impure,** who is required to bring a sheep as a guilt offering and two doves or two pigeons, one as a sin offering and one as a burnt offering (see Numbers 6:9–12); **and** one who falsely takes **the oath of testimony,** asserting that he does not have any testimony to provide on a given issue (see Leviticus 5:1); **and** one who falsely takes **the oath on a deposit,** asserting that an item belonging to another is not in his possession (see Leviticus 5:21–26).
+**MISHNA: These** individuals **bring** an offering **for an intentional** transgression in the same manner **as** they do for **an unwitting** transgression: **One who engages in intercourse with** an espoused **maidservant,** who is liable to bring a guilt offering (see Leviticus 19:20–22); **and a nazirite who became ritually impure,** who is required to bring a sheep as a guilt offering and two doves or two pigeons, one as a sin offering and one as a burnt offering (see Numbers 6:9–12); **and** one who falsely takes **the oath of testimony,** asserting that he does not have any testimony to provide on a given issue (see Leviticus 5:1); **and** one who falsely takes **the oath on a deposit,** asserting that an item belonging to another is not in his possession (see Leviticus 5:21–26).
 
 
 ###### Keritot 9a:15
@@ -4961,7 +4961,7 @@ it is possible for a woman who gave birth to count **dispersed** days? No, as **
 **מַתְנִי׳** אֵלּוּ מְבִיאִין קׇרְבָּן עוֹלֶה וְיוֹרֵד: עַל שְׁמִיעַת קוֹל, וְעַל בִּטּוּי שְׂפָתָיִם, וְעַל טוּמְאַת מִקְדָּשׁ וְקָדָשָׁיו, וְהַיּוֹלֶדֶת, וְהַמְצוֹרָע.
 
 
-**MISHNA:** **These** are the five situations mentioned in the mishna (9a) in which one **brings a sliding-scale offering: For hearing the voice** of an oath, i.e., where one took a false oath that he does not have any testimony to provide on a given issue; **and for** the **utterance of the lips,** which is a case where one took a false oath about a different matter; **and for** the **defiling of** the **Temple,** by entering it while ritually impure, **or** defiling **its sacrificial** foods, by partaking of them while ritually impure; **and a woman after childbirth; and a leper** at the end of his purification process.
+**MISHNA: These** are the five situations mentioned in the mishna (9a) in which one **brings a sliding-scale offering: For hearing the voice** of an oath, i.e., where one took a false oath that he does not have any testimony to provide on a given issue; **and for** the **utterance of the lips,** which is a case where one took a false oath about a different matter; **and for** the **defiling of** the **Temple,** by entering it while ritually impure, **or** defiling **its sacrificial** foods, by partaking of them while ritually impure; **and a woman after childbirth; and a leper** at the end of his purification process.
 
 
 ###### Keritot 10b:5
@@ -4972,7 +4972,7 @@ it is possible for a woman who gave birth to count **dispersed** days? No, as **
 **גְּמָ׳** תָּנוּ רַבָּנַן: יֵשׁ מֵבִיא בְּדַלּוּת וַעֲשִׁירוּת, וְיֵשׁ מֵבִיא בְּדַלּוּת וְיֵשׁ מֵבִיא בְּדַלֵּי דַלּוּת:
 
 
-**GEMARA:** **The Sages taught** a *baraita* with regard to the nature of a sliding-scale offering, which varies depending on the owner’s financial status: **There is** a case in which **one brings** the offering in one of two possible states, either a bird offering if the individual is in a state **of poverty or** an animal offering if he is in a state of **wealth; and there is** a case in which **one brings** the offering in one of three possible states, of wealth, **of poverty,** or **of extreme poverty.**
+**GEMARA: The Sages taught** a *baraita* with regard to the nature of a sliding-scale offering, which varies depending on the owner’s financial status: **There is** a case in which **one brings** the offering in one of two possible states, either a bird offering if the individual is in a state **of poverty or** an animal offering if he is in a state of **wealth; and there is** a case in which **one brings** the offering in one of three possible states, of wealth, **of poverty,** or **of extreme poverty.**
 
 
 ###### Keritot 10b:6
@@ -5104,7 +5104,7 @@ The Gemara objects: **If so,** the value should **be one *peruta* minus one-quar
 **מַתְנִי׳** מָה בֵּין שִׁפְחָה לְבֵין כׇּל הָעֲרָיוֹת? שֶׁלֹּא שָׁוְותָה לָהֶן לֹא בָּעוֹנֶשׁ וְלֹא בַּקׇּרְבָּן. שֶׁכׇּל הָעֲרָיוֹת בְּחַטָּאת, וְשִׁפְחָה בְּאָשָׁם. כׇּל הָעֲרָיוֹת בִּנְקֵבָה, וְשִׁפְחָה בְּזָכָר.
 
 
-**MISHNA:** **What are** the differences **between** an espoused **maidservant and all those** others **with whom relations are forbidden?** The difference is **that** the status of the maidservant **is not equal to their** status, **neither with regard to punishment nor with regard to an offering, as** one who unwittingly engages in intercourse with **any of those with whom relations are forbidden** is liable **to** bring **a sin offering, and** by contrast, one who unwittingly engages in intercourse with an espoused **maidservant** is liable **to** bring **a guilt offering.** One who unwittingly engages in intercourse with **any of those with whom relations are forbidden** brings **a female** animal, **and** one who unwittingly engages in intercourse with an espoused **maidservant** brings **a male** animal, as a sin offering is a female and a guilt offering is a male.
+**MISHNA: What are** the differences **between** an espoused **maidservant and all those** others **with whom relations are forbidden?** The difference is **that** the status of the maidservant **is not equal to their** status, **neither with regard to punishment nor with regard to an offering, as** one who unwittingly engages in intercourse with **any of those with whom relations are forbidden** is liable **to** bring **a sin offering, and** by contrast, one who unwittingly engages in intercourse with an espoused **maidservant** is liable **to** bring **a guilt offering.** One who unwittingly engages in intercourse with **any of those with whom relations are forbidden** brings **a female** animal, **and** one who unwittingly engages in intercourse with an espoused **maidservant** brings **a male** animal, as a sin offering is a female and a guilt offering is a male.
 
 
 ###### Keritot 10b:18
@@ -5437,7 +5437,7 @@ The Gemara concludes: It **has been determined** that **one who** engages in int
 [https://torahapp.org/share/book/Keritot/r/11b:5](https://torahapp.org/share/book/Keritot/r/11b:5)
 
 
-**הֲדַרַן עֲלָךְ אַרְבָּעָה מְחוּסְּרֵי כַּפָּרָה **
+**הֲדַרַן עֲלָךְ אַרְבָּעָה מְחוּסְּרֵי כַּפָּרָה**
 
 
 ###### Keritot 11b:6
@@ -5993,7 +5993,7 @@ The basis of this dispute is that **Rabban Gamliel holds** that **there is no aw
 **מַתְנִי׳** כַּמָּה יִשְׁהֶא בָּאוֹכָלִין? כְּאִילּוּ אוֹכֵל קְלָיוֹת, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: עַד שֶׁיִּשְׁהֶא מִתְּחִלָּה וְעַד סוֹף כְּדֵי אֲכִילַת פְּרָס – חַיָּיב.
 
 
-**MISHNA:** **How much** time **can one expend** while eating an olive-bulk **of** forbidden **food** and still be liable for violating the prohibition? The duration is calculated **as though he were eating toasted grain,** which one eats one kernel at a time. If he eats the olive-bulk of forbidden food within the amount of time it would take to eat an olive-bulk of toasted grain, he is liable. This is **the statement of Rabbi Meir. And the Rabbis say: Unless** the amount of time **he expends from beginning to end** is more than the time it takes **to eat a half-loaf [*peras*]** of bread, he is **liable.**
+**MISHNA: How much** time **can one expend** while eating an olive-bulk **of** forbidden **food** and still be liable for violating the prohibition? The duration is calculated **as though he were eating toasted grain,** which one eats one kernel at a time. If he eats the olive-bulk of forbidden food within the amount of time it would take to eat an olive-bulk of toasted grain, he is liable. This is **the statement of Rabbi Meir. And the Rabbis say: Unless** the amount of time **he expends from beginning to end** is more than the time it takes **to eat a half-loaf [*peras*]** of bread, he is **liable.**
 
 
 ###### Keritot 12b:22
@@ -6015,7 +6015,7 @@ Likewise, one who **ate** a quarter-loaf of **ritually impure foods or drank** a
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: רַבִּי מֵאִיר, לְחוּמְרָא קָאָמַר אוֹ לְקוּלָּא קָאָמַר? לְחוּמְרָא קָאָמַר, וְהָכִי קָתָנֵי: כְּאִילּוּ אוֹכֵל קְלָיוֹת, דַּאֲפִילּוּ כּוּלֵּיהּ יוֹמָא. וְאַף עַל גַּב דְּמִתְּחִלָּה וְעַד סוֹף יוֹתֵר מִכְּדֵי אֲכִילַת פְּרָס, כֵּיוָן דִּמְשִׁיכָה אֲכִילְתֵיהּ – מִחַיַּיב. וַאֲמַרוּ לֵיהּ רַבָּנַן: דְּעַד שֶׁיִּשְׁהֶא בִּכְדֵי אֲכִילַת פְּרָס הוּא דְּחַיָּיב יוֹתֵר מִכְּדֵי אֲכִילַת פְּרָס – פָּטוּר.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: Does **Rabbi Meir state** his opinion, that the duration of time is calculated as though one were eating toasted grain, **as a stringency or** does **he state** it **as a leniency?** The Gemara elaborates: **Does he state it as a stringency, and this** is what he **is teaching:** The duration is calculated **as though he were eating toasted grain** a little at a time, and therefore **even** if it takes him **the entire day** to consume an olive-bulk of the forbiden food, **and even though from beginning to end** he expends **more than** the time it takes **to eat a half-loaf** of bread, **since** he consumed a full olive-bulk in one **extended** act of **eating, he is liable; and the Rabbis said to him that unless he expends** less than the time it takes **to eat a half-loaf** of bread, **he is liable,** but if he expends **more than** the time it takes **to eat a half-loaf** of bread, he is **exempt?**
+**GEMARA: A dilemma was raised before** the Sages: Does **Rabbi Meir state** his opinion, that the duration of time is calculated as though one were eating toasted grain, **as a stringency or** does **he state** it **as a leniency?** The Gemara elaborates: **Does he state it as a stringency, and this** is what he **is teaching:** The duration is calculated **as though he were eating toasted grain** a little at a time, and therefore **even** if it takes him **the entire day** to consume an olive-bulk of the forbiden food, **and even though from beginning to end** he expends **more than** the time it takes **to eat a half-loaf** of bread, **since** he consumed a full olive-bulk in one **extended** act of **eating, he is liable; and the Rabbis said to him that unless he expends** less than the time it takes **to eat a half-loaf** of bread, **he is liable,** but if he expends **more than** the time it takes **to eat a half-loaf** of bread, he is **exempt?**
 
 
 ###### Keritot 12b:24
@@ -6516,7 +6516,7 @@ The Gemara asks: **In accordance with whose** opinion **is that which is taught*
 **מַתְנִי׳** יֵשׁ אוֹכֵל אֲכִילָה אַחַת וְחַיָּיבִין עָלֶיהָ אַרְבָּעָה חַטָּאוֹת וְאָשָׁם אֶחָד: טָמֵא שֶׁאָכַל חֵלֶב, וְהָיָה נוֹתָר מִן הַמּוּקְדָּשִׁין, בְּיוֹם הַכִּפּוּרִים.
 
 
-**MISHNA:** **There is** a case where one can perform **a single** act of **eating** an olive-bulk of food **and** be **liable** to bring **four sin offerings and one guilt offering for it.** How so? This *halakha* applies to one who is **ritually impure who ate** forbidden **fat, and it was left over from a consecrated** offering after the time allotted for its consumption **[*notar*], on Yom Kippur.** He is liable to bring sin offerings for eating forbidden fat and *notar*, for eating the meat of an offering while impure, and for eating on Yom Kippur. He is also liable to bring a guilt offering for misuse of consecrated property.
+**MISHNA: There is** a case where one can perform **a single** act of **eating** an olive-bulk of food **and** be **liable** to bring **four sin offerings and one guilt offering for it.** How so? This *halakha* applies to one who is **ritually impure who ate** forbidden **fat, and it was left over from a consecrated** offering after the time allotted for its consumption **[*notar*], on Yom Kippur.** He is liable to bring sin offerings for eating forbidden fat and *notar*, for eating the meat of an offering while impure, and for eating on Yom Kippur. He is also liable to bring a guilt offering for misuse of consecrated property.
 
 
 ###### Keritot 13b:22
@@ -6750,7 +6750,7 @@ The Gemara objects to Rafram’s inference: **From where** does he cite proof fo
 **מַתְנִי׳** יֵשׁ בָּא בִּיאָה אַחַת וְחַיָּיב עָלֶיהָ שֵׁשׁ חַטָּאוֹת, כֵּיצַד? הַבָּא עַל בִּתּוֹ חַיָּיב עָלֶיהָ מִשּׁוּם בִּתּוֹ, וַאֲחוֹתוֹ, אֵשֶׁת אָחִיו, וְאֵשֶׁת אֲחִי אָבִיו, וְאֵשֶׁת אִישׁ, וְנִדָּה.
 
 
-**MISHNA:** **There is** a case where **one** can **engage in a single** act of **intercourse and** be **liable** to bring **six sin offerings for it. How so?** It is possible for **one who engages in intercourse with his daughter** to be **liable due to** having violated the prohibitions of engaging in intercourse with **his daughter, his sister, the wife of his brother, the wife of his father’s brother, a married woman, and a menstruating woman.**
+**MISHNA: There is** a case where **one** can **engage in a single** act of **intercourse and** be **liable** to bring **six sin offerings for it. How so?** It is possible for **one who engages in intercourse with his daughter** to be **liable due to** having violated the prohibitions of engaging in intercourse with **his daughter, his sister, the wife of his brother, the wife of his father’s brother, a married woman, and a menstruating woman.**
 
 
 
@@ -6819,7 +6819,7 @@ If **she** later **married his father’s brother,** then **since a prohibition 
 **גְּמָ׳** קָתָנֵי: חַיָּיב עָלֶיהָ מִשּׁוּם אֵשֶׁת אָב. מִי שַׁרְיָא לֵיהּ? אָמַר רַבִּי יוֹחָנָן: כְּגוֹן שֶׁנָּפְלָה לוֹ לְיִבּוּם.
 
 
-**GEMARA:** **It is taught** in the mishna that Rabbi Yosei says: If the elder, i.e., the man’s father, who is the woman’s great-grandfather, transgressed and married her, the man would also be **liable for** engaging in intercourse with **her due to** the prohibition against engaging in intercourse with **the wife of his father.** The Gemara asks: **Is she permitted to** marry the man’s father? She had already been married to the man’s father’s brother, and therefore even if she was widowed or divorced from him, marriage would not even take effect with the man’s father, to whom she is forbidden as the wife of his brother. **Rabbi Yoḥanan said:** The marriage can take effect in a case **where she happened to** become designated to **him for levirate marriage,** when his brother died without children.
+**GEMARA: It is taught** in the mishna that Rabbi Yosei says: If the elder, i.e., the man’s father, who is the woman’s great-grandfather, transgressed and married her, the man would also be **liable for** engaging in intercourse with **her due to** the prohibition against engaging in intercourse with **the wife of his father.** The Gemara asks: **Is she permitted to** marry the man’s father? She had already been married to the man’s father’s brother, and therefore even if she was widowed or divorced from him, marriage would not even take effect with the man’s father, to whom she is forbidden as the wife of his brother. **Rabbi Yoḥanan said:** The marriage can take effect in a case **where she happened to** become designated to **him for levirate marriage,** when his brother died without children.
 
 
 ###### Keritot 14b:7
@@ -6929,7 +6929,7 @@ The Gemara asks: **What expanded prohibition is there here?** The Gemara answers
 **גְּמָ׳** אָמַר רַבִּי אֶלְעָזָר אָמַר רַבִּי הוֹשַׁעְיָא: רַבִּי יוֹחָנָן בֶּן נוּרִי וְסוֹמְכוֹס אָמְרוּ דָּבָר אֶחָד. רַבִּי יוֹחָנָן בֶּן נוּרִי – הָא דַּאֲמַרַן. סוֹמְכוֹס מַאי הִיא? דִּתְנַן:
 
 
-**GEMARA:** **Rabbi Elazar says** that **Rabbi Hoshaya says: Rabbi Yoḥanan ben Nuri and Sumakhos said the same thing.** With regard to **Rabbi Yoḥanan ben Nuri,** this is referring to **that which we stated** in the mishna. With regard to **Sumakhos, what is** the equivalent ruling that he stated? It is the following ruling, **as we learned** in a mishna (*Ḥullin* 82a):
+**GEMARA: Rabbi Elazar says** that **Rabbi Hoshaya says: Rabbi Yoḥanan ben Nuri and Sumakhos said the same thing.** With regard to **Rabbi Yoḥanan ben Nuri,** this is referring to **that which we stated** in the mishna. With regard to **Sumakhos, what is** the equivalent ruling that he stated? It is the following ruling, **as we learned** in a mishna (*Ḥullin* 82a):
 
 
 
@@ -6998,7 +6998,7 @@ By contrast, **Rav Naḥman bar Yitzḥak said: Perhaps Sumakhos says** that one
 **מַתְנִי׳** אָמַר רַבִּי עֲקִיבָא: שָׁאַלְתִּי אֶת רַבָּן גַּמְלִיאֵל וְאֶת רַבִּי יְהוֹשֻׁעַ בָּאִיטְלֵיס שֶׁל עֵימָאוּם, שֶׁהָלְכוּ לִיקַּח בְּהֵמָה לְמִשְׁתֵּה בְנוֹ שֶׁל רַבָּן גַּמְלִיאֵל, הַבָּא עַל אֲחוֹתוֹ וְעַל אֲחוֹת אָבִיו וְעַל אֲחוֹת אִמּוֹ, מַהוּ? חַיָּיב אַחַת עַל כּוּלָּן, אוֹ חַיָּיב עַל כָּל אַחַת וְאֶחָת?
 
 
-**MISHNA:** **Rabbi Akiva said: I asked Rabban Gamliel and Rabbi Yehoshua in the meat market [*itlis*] in Emmaus, where they went to purchase an animal for the** wedding **feast of the son of Rabban Gamliel:** In the case of **one who** unwittingly **engages in intercourse with his sister, and the sister of his father, and the sister of his mother,** during one lapse of awareness, **what is** the *halakha*? Is he **liable** to bring **one** sin offering **for all** three prohibitions, **or** is he **liable** to bring a separate sin offering **for each and every one** of the prohibitions?
+**MISHNA: Rabbi Akiva said: I asked Rabban Gamliel and Rabbi Yehoshua in the meat market [*itlis*] in Emmaus, where they went to purchase an animal for the** wedding **feast of the son of Rabban Gamliel:** In the case of **one who** unwittingly **engages in intercourse with his sister, and the sister of his father, and the sister of his mother,** during one lapse of awareness, **what is** the *halakha*? Is he **liable** to bring **one** sin offering **for all** three prohibitions, **or** is he **liable** to bring a separate sin offering **for each and every one** of the prohibitions?
 
 
 ###### Keritot 15a:7
@@ -7240,7 +7240,7 @@ It is a case **of a climbing grapevine that is trellised over a fig tree, and he
 **מַתְנִי׳** וְעוֹד שָׁאַל רַבִּי עֲקִיבָא: אֵבֶר הַמְדֻולְדָּל בַּבְּהֵמָה, מַהוּ? אָמְרוּ לוֹ: לֹא שָׁמַעְנוּ, אֲבָל שָׁמַעְנוּ אֵבֶר הַמְדֻולְדָּל בָּאָדָם שֶׁהוּא טָהוֹר, וְכָךְ הָיוּ
 
 
-**MISHNA:** **And furthermore, Rabbi Akiva asked** Rabban Gamliel and Rabbi Yehoshua in the meat market of Emmaus: **What is** the status of **a dangling limb of an animal?** Does it impart ritual impurity like a severed limb? **They said to** Rabbi Akiva: **We have not heard** a ruling from our teachers in that specific case, **but we have heard** with regard to **a dangling limb of a person that it is ritually pure. And** in **this** manner **would**
+**MISHNA: And furthermore, Rabbi Akiva asked** Rabban Gamliel and Rabbi Yehoshua in the meat market of Emmaus: **What is** the status of **a dangling limb of an animal?** Does it impart ritual impurity like a severed limb? **They said to** Rabbi Akiva: **We have not heard** a ruling from our teachers in that specific case, **but we have heard** with regard to **a dangling limb of a person that it is ritually pure. And** in **this** manner **would**
 
 
 
@@ -7276,7 +7276,7 @@ the people **afflicted with boils,** whose limbs were dangling due to their affl
 **גְּמָ׳** תְּנַן הָתָם: הַמּוֹחֵק אֶת הַכְּרֵישָׁה, וְהַסּוֹחֵט בִּשְׂעָרוֹ וּבִכְסוּתוֹ – מַשְׁקִין שֶׁבְּתוֹכוֹ אֵינָם בְּ״כִי יוּתַּן״, וְהַיּוֹצְאִין מִמֶּנּוּ הֲרֵי הֵן בְּ״כִי יוּתַּן״.
 
 
-**GEMARA:** **We learned** in a mishna **elsewhere** (*Makhshirin* 1:5): With regard to **one who** forcefully **wipes** rainwater from the surface of **a leek or squeezes out** water absorbed **in his hair or in his clothing, the liquid that** remains **within it is not** included **under** the rubric of the verse: **“If** water **be put** upon the seed, and some of their carcass fall on it, it is impure for you” (Leviticus 11:38). Therefore, it cannot render food susceptible to contracting ritual impurity. **But** the liquid **that is released from it,** in this process of wiping or squeezing, **is** included **under** the rubric of the verse: **“If** water **be put,”** and therefore it renders any food it touches susceptible to ritual impurity, as the person has accorded it significance.
+**GEMARA: We learned** in a mishna **elsewhere** (*Makhshirin* 1:5): With regard to **one who** forcefully **wipes** rainwater from the surface of **a leek or squeezes out** water absorbed **in his hair or in his clothing, the liquid that** remains **within it is not** included **under** the rubric of the verse: **“If** water **be put** upon the seed, and some of their carcass fall on it, it is impure for you” (Leviticus 11:38). Therefore, it cannot render food susceptible to contracting ritual impurity. **But** the liquid **that is released from it,** in this process of wiping or squeezing, **is** included **under** the rubric of the verse: **“If** water **be put,”** and therefore it renders any food it touches susceptible to ritual impurity, as the person has accorded it significance.
 
 
 ###### Keritot 15b:4
@@ -7342,7 +7342,7 @@ Once the liquids **have emerged from** those garments **entirely they render** f
 **מַתְנִי׳** וְעוֹד (שָׁאֲלוּ) [שְׁאֵלָן] רַבִּי עֲקִיבָא: הַשּׁוֹחֵט חֲמִשָּׁה זְבָחִים בַּחוּץ בְּהֶעְלֵם (אַחַת) [אֶחָד] מַהוּ? חַיָּיב עַל כׇּל אַחַת וְאַחַת, אוֹ אַחַת עַל כּוּלָּן? אָמְרוּ לוֹ: לֹא שָׁמַעְנוּ.
 
 
-**MISHNA:** **And furthermore, Rabbi Akiva asked** Rabban Gamliel and Rabbi Yehoshua: With regard to **one who** unwittingly **slaughters five offerings outside** the Temple **during one lapse of awareness, what is** the *halakha*? Is he **liable** to bring five sin offerings, one **for each and every** act of slaughter, **or** is he liable to bring **one** sin offering **for all** the acts of slaughter? **They said to** Rabbi Akiva: **We have not heard** a ruling from our teachers in that specific case.
+**MISHNA: And furthermore, Rabbi Akiva asked** Rabban Gamliel and Rabbi Yehoshua: With regard to **one who** unwittingly **slaughters five offerings outside** the Temple **during one lapse of awareness, what is** the *halakha*? Is he **liable** to bring five sin offerings, one **for each and every** act of slaughter, **or** is he liable to bring **one** sin offering **for all** the acts of slaughter? **They said to** Rabbi Akiva: **We have not heard** a ruling from our teachers in that specific case.
 
 
 ###### Keritot 15b:10
@@ -7598,7 +7598,7 @@ But once the *baraita* is interpreted in accordance with two different *tanna’
 **מַתְנִי׳** אָמַר רַבִּי עֲקִיבָא: שָׁאַלְתִּי אֶת רַבִּי אֱלִיעֶזֶר בְּעוֹשֶׂה מְלָאכוֹת הַרְבֵּה בְּשַׁבָּתוֹת הַרְבֵּה מֵעֵין מְלָאכָה אַחַת בְּהֶעְלֵם (אַחַת) [אֶחָד], מַהוּ? חַיָּיב אַחַת עַל כּוּלָּן, אוֹ חַיָּיב עַל כׇּל אַחַת וְאֶחָת?
 
 
-**MISHNA:** **Rabbi Akiva said: I asked Rabbi Eliezer with regard to** one who **performs multiple** prohibited **labors on several *Shabbatot*,** and all those labors were **subsumed** as subcategories of **one** primary category of prohibited **labor,** and he performed them **during one lapse of awareness. What is** the *halakha*? Is he **liable** to bring **one** sin offering **for** unwitting performance of **all** these labors **or** is he **liable** to bring a sin offering **for** violation of **each and every one** of the labors?
+**MISHNA: Rabbi Akiva said: I asked Rabbi Eliezer with regard to** one who **performs multiple** prohibited **labors on several *Shabbatot*,** and all those labors were **subsumed** as subcategories of **one** primary category of prohibited **labor,** and he performed them **during one lapse of awareness. What is** the *halakha*? Is he **liable** to bring **one** sin offering **for** unwitting performance of **all** these labors **or** is he **liable** to bring a sin offering **for** violation of **each and every one** of the labors?
 
 
 ###### Keritot 16a:9
@@ -8184,7 +8184,7 @@ Rabbi Akiva **said to him: No, if you said** that one is liable for each one **w
 [https://torahapp.org/share/book/Keritot/r/17a:25](https://torahapp.org/share/book/Keritot/r/17a:25)
 
 
-**הֲדַרַן עֲלָךְ אָמְרוּ לוֹ **
+**הֲדַרַן עֲלָךְ אָמְרוּ לוֹ**
 
 
 ###### Keritot 17a:26
@@ -9555,7 +9555,7 @@ This is referring to a case **where he intended** both **to extinguish and to ki
 [https://torahapp.org/share/book/Keritot/r/20b:6](https://torahapp.org/share/book/Keritot/r/20b:6)
 
 
-**הֲדַרַן עֲלָךְ סָפֵק אָכַל חֵלֶב **
+**הֲדַרַן עֲלָךְ סָפֵק אָכַל חֵלֶב**
 
 
 ###### Keritot 20b:7
@@ -9588,7 +9588,7 @@ But with regard to **blood of the spleen, blood of the heart, blood of eggs, blo
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״כָּל דָּם לֹא תֹאכְלוּ״, שׁוֹמֵעַ אֲנִי אֲפִילּוּ דַּם מְהַלְּכֵי שְׁתַּיִם, דַּם בֵּיצִים, דַּם חֲגָבִים, דַּם דָּגִים, הַכֹּל בַּכְּלָל? תַּלְמוּד לוֹמַר: ״לְעוֹף וְלִבְהֵמָה״,
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: The verse states: **“And you shall consume no manner of blood”** (Leviticus 7:26). **I** would **derive** from here that **even** with regard to the **blood of bipeds,** i.e., human beings, and the **blood of eggs,** the **blood of grasshoppers,** and the **blood of fish, all** these are **included** in the prohibition against consuming blood. Therefore, **the verse states: “Whether it is of bird or of animal”** (Leviticus 7:26).
+**GEMARA: The Sages taught** in a *baraita*: The verse states: **“And you shall consume no manner of blood”** (Leviticus 7:26). **I** would **derive** from here that **even** with regard to the **blood of bipeds,** i.e., human beings, and the **blood of eggs,** the **blood of grasshoppers,** and the **blood of fish, all** these are **included** in the prohibition against consuming blood. Therefore, **the verse states: “Whether it is of bird or of animal”** (Leviticus 7:26).
 
 
 ###### Keritot 20b:10
@@ -10945,7 +10945,7 @@ The Gemara answers that **he interprets it** as referring **to** the **offspring
 [https://torahapp.org/share/book/Keritot/r/23b:11](https://torahapp.org/share/book/Keritot/r/23b:11)
 
 
-**הֲדַרַן עֲלָךְ דַּם שְׁחִיטָה **
+**הֲדַרַן עֲלָךְ דַּם שְׁחִיטָה**
 
 
 ###### Keritot 23b:12
@@ -11581,7 +11581,7 @@ The *baraita* continues: Therefore, the offerings brought outside the Temple are
 **מַתְנִי׳** רַבִּי אֱלִיעֶזֶר אוֹמֵר: מִתְנַדֵּב אָדָם אָשָׁם תָּלוּי בְּכׇל יוֹם וּבְכׇל עֵת שֶׁיִּרְצֶה. הוּא הָיָה נִקְרָא אֲשַׁם חֲסִידִים. אָמְרוּ עָלָיו עַל בָּבָא בֶּן בּוּטָא שֶׁהָיָה מִתְנַדֵּב אָשָׁם תָּלוּי בְּכׇל יוֹם, חוּץ מֵאַחַר יוֹם כִּיפּוּרִים יוֹם אֶחָד.
 
 
-**MISHNA:** **Rabbi Eliezer says: A person may volunteer** to bring **a provisional guilt offering every day and at any time that he chooses,** even if there is no uncertainty as to whether he sinned, and **this** type of offering **was called the guilt offering of the pious,** as they brought it due to their constant concern that they might have sinned. **They said about Bava ben Buta that he would volunteer** to bring **a provisional guilt offering every day except for one day after Yom Kippur,** when he would not bring the offering.
+**MISHNA: Rabbi Eliezer says: A person may volunteer** to bring **a provisional guilt offering every day and at any time that he chooses,** even if there is no uncertainty as to whether he sinned, and **this** type of offering **was called the guilt offering of the pious,** as they brought it due to their constant concern that they might have sinned. **They said about Bava ben Buta that he would volunteer** to bring **a provisional guilt offering every day except for one day after Yom Kippur,** when he would not bring the offering.
 
 
 ###### Keritot 25a:14
@@ -11625,7 +11625,7 @@ Those **liable** to bring **sin offerings and definite guilt offerings for whom 
 **גְּמָ׳** מַאי טַעְמָא דְּרַבִּי אֱלִיעֶזֶר? אִי סָלְקָא דַעְתָּךְ חוֹבָה הִיא, [כִּי] מִתְיְידַע לֵיהּ, אַמַּאי מַיְיתֵי חַטָּאת? אֶלָּא שְׁמַע מִינָּה: נְדָבָה הִיא.
 
 
-**GEMARA:** **What is the reason that Rabbi Eliezer** holds that one may volunteer to bring a provisional guilt offering every day and at any time that he chooses? **If it enters your mind** that a provisional guilt offering **is obligatory,** then **why does he bring a sin offering when it becomes known to him** that he sinned? In that case, he has already fulfilled his obligation by sacrificing a provisional guilt offering. **Rather, conclude from this** inference that a provisional guilt offering **is a gift** offering.
+**GEMARA: What is the reason that Rabbi Eliezer** holds that one may volunteer to bring a provisional guilt offering every day and at any time that he chooses? **If it enters your mind** that a provisional guilt offering **is obligatory,** then **why does he bring a sin offering when it becomes known to him** that he sinned? In that case, he has already fulfilled his obligation by sacrificing a provisional guilt offering. **Rather, conclude from this** inference that a provisional guilt offering **is a gift** offering.
 
 
 ###### Keritot 25a:18
@@ -12415,7 +12415,7 @@ In a case where he purchased two rams with those two *sela* designated for a gui
 **גְּמָ׳** מַאי ״מְעִילָתוֹ״ דְּקָתָנֵי רֵישָׁא, וְהַשֵּׁנִי לִמְעִילָתוֹ?
 
 
-**GEMARA:** **What** is the term: **His misuse,** referring to, with regard to the *halakha* **that is taught** in **the first clause** of the mishna: If he purchased two rams for non-sacred use with those two *sela* designated for a guilt offering, if one of the rams is now worth two *sela* and the other one is worth ten dinars, the one that is worth two *sela* shall be sacrificed as his guilt offering **and the second one** shall be sacrificed **for his misuse?**
+**GEMARA: What** is the term: **His misuse,** referring to, with regard to the *halakha* **that is taught** in **the first clause** of the mishna: If he purchased two rams for non-sacred use with those two *sela* designated for a guilt offering, if one of the rams is now worth two *sela* and the other one is worth ten dinars, the one that is worth two *sela* shall be sacrificed as his guilt offering **and the second one** shall be sacrificed **for his misuse?**
 
 
 ###### Keritot 26b:18
@@ -12894,7 +12894,7 @@ The Gemara asks: **What** is the meaning of the phrase in the *baraita*: **He** 
 **מַתְנִי׳** מְבִיאִין מֵהֶקְדֵּשׁ כִּשְׂבָּה – שְׂעִירָה, מֵהֶקְדֵּשׁ שְׂעִירָה – כִּשְׂבָּה, וּמֵהֶקְדֵּשׁ כִּשְׂבָּה וּשְׂעִירָה – תּוֹרִין וּבְנֵי יוֹנָה, וּמֵהֶקְדֵּשׁ תּוֹרִין וּבְנֵי יוֹנָה – עֲשִׂירִית הָאֵיפָה.
 
 
-**MISHNA:** **One may bring a female goat from** money **consecrated** for a sin offering of **a female lamb,** and **a female lamb from** money **consecrated** for a sin offering of **a female goat. And** likewise, one may bring **doves and pigeons from** money **consecrated** for a sin offering of **a female lamb and a female goat; and one-tenth of an ephah** of fine flour **from** money **consecrated** for a sin offering of **doves and pigeons.**
+**MISHNA: One may bring a female goat from** money **consecrated** for a sin offering of **a female lamb,** and **a female lamb from** money **consecrated** for a sin offering of **a female goat. And** likewise, one may bring **doves and pigeons from** money **consecrated** for a sin offering of **a female lamb and a female goat; and one-tenth of an ephah** of fine flour **from** money **consecrated** for a sin offering of **doves and pigeons.**
 
 
 ###### Keritot 27b:13
@@ -13326,7 +13326,7 @@ The Gemara raises a difficulty: **But** why not **derive** a principle **from th
 **מַתְנִי׳** רַבִּי שִׁמְעוֹן אוֹמֵר: כְּבָשִׂים קוֹדְמִין אֶת הָעִזִּים בְּכׇל מָקוֹם, יָכוֹל מִפְּנֵי שֶׁהֵן מוּבְחָרִים מֵהֶם? תַּלְמוּד לוֹמַר: ״וְאִם כֶּבֶשׂ יָבִיא קׇרְבָּנוֹ לְחַטָּאת״ – מְלַמֵּד שֶׁשְּׁנֵיהֶם שְׁקוּלִין.
 
 
-**MISHNA:** **Rabbi Shimon says: Lambs precede goats** almost **everywhere** in the Torah that they are both mentioned, as in the verse: “You shall take it from the lambs or from the goats” (Exodus 12:5). One **might** have thought that it is **due to** the fact **that** sheep **are more select than** goats. Therefore, **the verse states:** “And he shall bring for his offering a goat” (Leviticus 4:28), after which it is written: **“And if he bring a lamb as his offering for a sin offering”** (Leviticus 4:32), which **teaches that both of them are equal.**
+**MISHNA: Rabbi Shimon says: Lambs precede goats** almost **everywhere** in the Torah that they are both mentioned, as in the verse: “You shall take it from the lambs or from the goats” (Exodus 12:5). One **might** have thought that it is **due to** the fact **that** sheep **are more select than** goats. Therefore, **the verse states:** “And he shall bring for his offering a goat” (Leviticus 4:28), after which it is written: **“And if he bring a lamb as his offering for a sin offering”** (Leviticus 4:32), which **teaches that both of them are equal.**
 
 
 ###### Keritot 28a:28
@@ -13480,5 +13480,5 @@ The Gemara asks: **What** ultimately **happened to** Yissakhar from the village 
 [https://torahapp.org/share/book/Keritot/r/28b:9](https://torahapp.org/share/book/Keritot/r/28b:9)
 
 
-**הֲדַרַן עֲלָךְ הַמֵּבִיא אָשָׁם וּסְלִיקָא לָהּ מַסֶּכֶת כְּרִיתוּת **
+**הֲדַרַן עֲלָךְ הַמֵּבִיא אָשָׁם וּסְלִיקָא לָהּ מַסֶּכֶת כְּרִיתוּת**
 

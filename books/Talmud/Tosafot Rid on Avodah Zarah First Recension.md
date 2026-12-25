@@ -206,7 +206,7 @@ Version (He): Tosafot Rid, Lemberg, 1861 (Segments: 117, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rid%20on%20Avodah%20Zarah%20First%20Recension/r/10b:1](https://torahapp.org/share/book/Tosafot%20Rid%20on%20Avodah%20Zarah%20First%20Recension/r/10b:1)
 
 
-**גרגירה**פירוש ניאפי גיראי לא תנאף תרגום ירושלמי לא תיהוון גיורין.
+**גרגירה** פירוש ניאפי גיראי לא תנאף תרגום ירושלמי לא תיהוון גיורין.
 
 
 

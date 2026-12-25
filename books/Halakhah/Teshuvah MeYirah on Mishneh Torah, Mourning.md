@@ -41,6 +41,6 @@ Version (He): Friedberg Edition (Segments: 2, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Mourning/r/9:12:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Mourning/r/9:12:1)
 
 
-**ויראה**
-**לי שהקורע על החכם וכו' וכן יראה לי וכו'.**
+**ויראה** 
+ **לי שהקורע על החכם וכו' וכן יראה לי וכו'.**
 

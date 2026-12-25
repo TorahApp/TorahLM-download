@@ -29,7 +29,7 @@ Versions (En):
 [https://torahapp.org/share/book/Lamentations/r/1:1](https://torahapp.org/share/book/Lamentations/r/1:1)
 
 
-אֵיכָ֣ה**׀** יָשְׁבָ֣ה בָדָ֗ד הָעִיר֙ רַבָּ֣תִי עָ֔ם הָיְתָ֖ה כְּאַלְמָנָ֑ה רַבָּ֣תִי בַגּוֹיִ֗ם שָׂרָ֙תִי֙ בַּמְּדִינ֔וֹת הָיְתָ֖ה לָמַֽס׃{ס}
+אֵיכָ֣ה **׀** יָשְׁבָ֣ה בָדָ֗ד הָעִיר֙ רַבָּ֣תִי עָ֔ם הָיְתָ֖ה כְּאַלְמָנָ֑ה רַבָּ֣תִי בַגּוֹיִ֗ם שָׂרָ֙תִי֙ בַּמְּדִינ֔וֹת הָיְתָ֖ה לָמַֽס׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -49,7 +49,7 @@ How solitary does she sit, the city [formerly] rich in people. She has become li
 [https://torahapp.org/share/book/Lamentations/r/1:2](https://torahapp.org/share/book/Lamentations/r/1:2)
 
 
-בָּכ֨וֹ תִבְכֶּ֜ה בַּלַּ֗יְלָה וְדִמְעָתָהּ֙ עַ֣ל לֶֽחֱיָ֔הּ אֵֽין־לָ֥הּ מְנַחֵ֖ם מִכׇּל־אֹהֲבֶ֑יהָ כׇּל־רֵעֶ֙יהָ֙ בָּ֣גְדוּ בָ֔הּ הָ֥יוּ לָ֖הּ לְאֹיְבִֽים׃{ס}
+בָּכ֨וֹ תִבְכֶּ֜ה בַּלַּ֗יְלָה וְדִמְעָתָהּ֙ עַ֣ל לֶֽחֱיָ֔הּ אֵֽין־לָ֥הּ מְנַחֵ֖ם מִכׇּל־אֹהֲבֶ֑יהָ כׇּל־רֵעֶ֙יהָ֙ בָּ֣גְדוּ בָ֔הּ הָ֥יוּ לָ֖הּ לְאֹיְבִֽים׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -69,7 +69,7 @@ She weeps, she weeps [(two "weepings" for two Temples)] at night [(the Temple ha
 [https://torahapp.org/share/book/Lamentations/r/1:3](https://torahapp.org/share/book/Lamentations/r/1:3)
 
 
-גָּֽלְתָ֨ה יְהוּדָ֤ה מֵעֹ֙נִי֙ וּמֵרֹ֣ב עֲבֹדָ֔ה הִ֚יא יָשְׁבָ֣ה בַגּוֹיִ֔ם לֹ֥א מָצְאָ֖ה מָנ֑וֹחַ כׇּל־רֹדְפֶ֥יהָ הִשִּׂיג֖וּהָ בֵּ֥ין הַמְּצָרִֽים׃{ס}
+גָּֽלְתָ֨ה יְהוּדָ֤ה מֵעֹ֙נִי֙ וּמֵרֹ֣ב עֲבֹדָ֔ה הִ֚יא יָשְׁבָ֣ה בַגּוֹיִ֔ם לֹ֥א מָצְאָ֖ה מָנ֑וֹחַ כׇּל־רֹדְפֶ֥יהָ הִשִּׂיג֖וּהָ בֵּ֥ין הַמְּצָרִֽים׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -89,7 +89,7 @@ Judah has gone into exile from affliction and from much servitude [(of the Kasdi
 [https://torahapp.org/share/book/Lamentations/r/1:4](https://torahapp.org/share/book/Lamentations/r/1:4)
 
 
-דַּרְכֵ֨י צִיּ֜וֹן אֲבֵל֗וֹת מִבְּלִי֙ בָּאֵ֣י מוֹעֵ֔ד כׇּל־שְׁעָרֶ֙יהָ֙ שֽׁוֹמֵמִ֔ין כֹּהֲנֶ֖יהָ נֶאֱנָחִ֑ים בְּתוּלֹתֶ֥יהָ נּוּג֖וֹת וְהִ֥יא מַר־לָֽהּ׃{ס}
+דַּרְכֵ֨י צִיּ֜וֹן אֲבֵל֗וֹת מִבְּלִי֙ בָּאֵ֣י מוֹעֵ֔ד כׇּל־שְׁעָרֶ֙יהָ֙ שֽׁוֹמֵמִ֔ין כֹּהֲנֶ֖יהָ נֶאֱנָחִ֑ים בְּתוּלֹתֶ֥יהָ נּוּג֖וֹת וְהִ֥יא מַר־לָֽהּ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -109,7 +109,7 @@ The ways of Zion mourn, without the festival-pilgrims. All of her gates are deso
 [https://torahapp.org/share/book/Lamentations/r/1:5](https://torahapp.org/share/book/Lamentations/r/1:5)
 
 
-הָי֨וּ צָרֶ֤יהָ לְרֹאשׁ֙ אֹיְבֶ֣יהָ שָׁל֔וּ כִּֽי־יְהֹוָ֥ה הוֹגָ֖הּ עַ֣ל רֹב־פְּשָׁעֶ֑יהָ עוֹלָלֶ֛יהָ הָלְכ֥וּ שְׁבִ֖י לִפְנֵי־צָֽר׃{ס}
+הָי֨וּ צָרֶ֤יהָ לְרֹאשׁ֙ אֹיְבֶ֣יהָ שָׁל֔וּ כִּֽי־יְהֹוָ֥ה הוֹגָ֖הּ עַ֣ל רֹב־פְּשָׁעֶ֑יהָ עוֹלָלֶ֛יהָ הָלְכ֥וּ שְׁבִ֖י לִפְנֵי־צָֽר׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -129,7 +129,7 @@ Her adversaries have become the heads; her foes have prospered. For the L-rd has
 [https://torahapp.org/share/book/Lamentations/r/1:6](https://torahapp.org/share/book/Lamentations/r/1:6)
 
 
-וַיֵּצֵ֥א (מן בת) [מִבַּת־]צִיּ֖וֹן כׇּל־הֲדָרָ֑הּ הָי֣וּ שָׂרֶ֗יהָ כְּאַיָּלִים֙ לֹא־מָצְא֣וּ מִרְעֶ֔ה וַיֵּלְכ֥וּ בְלֹא־כֹ֖חַ לִפְנֵ֥י רוֹדֵֽף׃{ס}
+וַיֵּצֵ֥א (מן בת) [מִבַּת־]צִיּ֖וֹן כׇּל־הֲדָרָ֑הּ הָי֣וּ שָׂרֶ֗יהָ כְּאַיָּלִים֙ לֹא־מָצְא֣וּ מִרְעֶ֔ה וַיֵּלְכ֥וּ בְלֹא־כֹ֖חַ לִפְנֵ֥י רוֹדֵֽף׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -149,7 +149,7 @@ And there went forth from the daughter of Zion all of her splendor. Her princes 
 [https://torahapp.org/share/book/Lamentations/r/1:7](https://torahapp.org/share/book/Lamentations/r/1:7)
 
 
-זָֽכְרָ֣ה יְרוּשָׁלַ֗͏ִם יְמֵ֤י עׇנְיָהּ֙ וּמְרוּדֶ֔יהָ כֹּ֚ל מַחֲמֻדֶ֔יהָ אֲשֶׁ֥ר הָי֖וּ מִ֣ימֵי קֶ֑דֶם בִּנְפֹ֧ל עַמָּ֣הּ בְּיַד־צָ֗ר וְאֵ֤ין עוֹזֵר֙ לָ֔הּ רָא֣וּהָ צָרִ֔ים שָׂחֲק֖וּ עַ֥ל מִשְׁבַּתֶּֽהָ׃{ס}
+זָֽכְרָ֣ה יְרוּשָׁלַ֗͏ִם יְמֵ֤י עׇנְיָהּ֙ וּמְרוּדֶ֔יהָ כֹּ֚ל מַחֲמֻדֶ֔יהָ אֲשֶׁ֥ר הָי֖וּ מִ֣ימֵי קֶ֑דֶם בִּנְפֹ֧ל עַמָּ֣הּ בְּיַד־צָ֗ר וְאֵ֤ין עוֹזֵר֙ לָ֔הּ רָא֣וּהָ צָרִ֔ים שָׂחֲק֖וּ עַ֥ל מִשְׁבַּתֶּֽהָ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -169,7 +169,7 @@ Jerusalem [(i.e., the daughter of Zion in her exile)] remembered the days of [he
 [https://torahapp.org/share/book/Lamentations/r/1:8](https://torahapp.org/share/book/Lamentations/r/1:8)
 
 
-חֵ֤טְא חָֽטְאָה֙ יְר֣וּשָׁלַ֔͏ִם עַל־כֵּ֖ן לְנִידָ֣ה הָיָ֑תָה כׇּֽל־מְכַבְּדֶ֤יהָ הִזִּיל֙וּהָ֙ כִּי־רָא֣וּ עֶרְוָתָ֔הּ גַּם־הִ֥יא נֶאֶנְחָ֖ה וַתָּ֥שׇׁב אָחֽוֹר׃{ס}
+חֵ֤טְא חָֽטְאָה֙ יְר֣וּשָׁלַ֔͏ִם עַל־כֵּ֖ן לְנִידָ֣ה הָיָ֑תָה כׇּֽל־מְכַבְּדֶ֤יהָ הִזִּיל֙וּהָ֙ כִּי־רָא֣וּ עֶרְוָתָ֔הּ גַּם־הִ֥יא נֶאֶנְחָ֖ה וַתָּ֥שׇׁב אָחֽוֹר׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -189,7 +189,7 @@ A sin has Jerusalem sinned; she has, therefore, been made an exile. All who hono
 [https://torahapp.org/share/book/Lamentations/r/1:9](https://torahapp.org/share/book/Lamentations/r/1:9)
 
 
-טֻמְאָתָ֣הּ בְּשׁוּלֶ֗יהָ לֹ֤א זָֽכְרָה֙ אַחֲרִיתָ֔הּ וַתֵּ֣רֶד פְּלָאִ֔ים אֵ֥ין מְנַחֵ֖ם לָ֑הּ רְאֵ֤ה יְהֹוָה֙ אֶת־עׇנְיִ֔י כִּ֥י הִגְדִּ֖יל אוֹיֵֽב׃{ס}
+טֻמְאָתָ֣הּ בְּשׁוּלֶ֗יהָ לֹ֤א זָֽכְרָה֙ אַחֲרִיתָ֔הּ וַתֵּ֣רֶד פְּלָאִ֔ים אֵ֥ין מְנַחֵ֖ם לָ֑הּ רְאֵ֤ה יְהֹוָה֙ אֶת־עׇנְיִ֔י כִּ֥י הִגְדִּ֖יל אוֹיֵֽב׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -209,7 +209,7 @@ Her blood was on her skirts [i.e., she sinned openly]. She did not bethink herse
 [https://torahapp.org/share/book/Lamentations/r/1:10](https://torahapp.org/share/book/Lamentations/r/1:10)
 
 
-יָדוֹ֙ פָּ֣רַשׂ צָ֔ר עַ֖ל כׇּל־מַחֲמַדֶּ֑יהָ כִּֽי־רָאֲתָ֤ה גוֹיִם֙ בָּ֣אוּ מִקְדָּשָׁ֔הּ אֲשֶׁ֣ר צִוִּ֔יתָה לֹא־יָבֹ֥אוּ בַקָּהָ֖ל לָֽךְ׃{ס}
+יָדוֹ֙ פָּ֣רַשׂ צָ֔ר עַ֖ל כׇּל־מַחֲמַדֶּ֑יהָ כִּֽי־רָאֲתָ֤ה גוֹיִם֙ בָּ֣אוּ מִקְדָּשָׁ֔הּ אֲשֶׁ֣ר צִוִּ֔יתָה לֹא־יָבֹ֥אוּ בַקָּהָ֖ל לָֽךְ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -229,7 +229,7 @@ The foe [(Ammon and Moav)] has stretched out his hand against all her precious t
 [https://torahapp.org/share/book/Lamentations/r/1:11](https://torahapp.org/share/book/Lamentations/r/1:11)
 
 
-כׇּל־עַמָּ֤הּ נֶאֱנָחִים֙ מְבַקְשִׁ֣ים לֶ֔חֶם נָתְנ֧וּ (מחמודיהם) [מַחֲמַדֵּיהֶ֛ם] בְּאֹ֖כֶל לְהָשִׁ֣יב נָ֑פֶשׁ רְאֵ֤ה יְהֹוָה֙ וְֽהַבִּ֔יטָה כִּ֥י הָיִ֖יתִי זוֹלֵלָֽה׃{ס}
+כׇּל־עַמָּ֤הּ נֶאֱנָחִים֙ מְבַקְשִׁ֣ים לֶ֔חֶם נָתְנ֧וּ (מחמודיהם) [מַחֲמַדֵּיהֶ֛ם] בְּאֹ֖כֶל לְהָשִׁ֣יב נָ֑פֶשׁ רְאֵ֤ה יְהֹוָה֙ וְֽהַבִּ֔יטָה כִּ֥י הָיִ֖יתִי זוֹלֵלָֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -249,7 +249,7 @@ All her people sigh, seeking bread. They have given their precious things for fo
 [https://torahapp.org/share/book/Lamentations/r/1:12](https://torahapp.org/share/book/Lamentations/r/1:12)
 
 
-ל֣וֹא אֲלֵיכֶם֮ כׇּל־עֹ֣בְרֵי דֶ֒רֶךְ֒ הַבִּ֣יטוּ וּרְא֔וּ אִם־יֵ֤שׁ מַכְאוֹב֙ כְּמַכְאֹבִ֔י אֲשֶׁ֥ר עוֹלַ֖ל לִ֑י אֲשֶׁר֙ הוֹגָ֣ה יְהֹוָ֔ה בְּי֖וֹם חֲר֥וֹן אַפּֽוֹ׃{ס}
+ל֣וֹא אֲלֵיכֶם֮ כׇּל־עֹ֣בְרֵי דֶ֒רֶךְ֒ הַבִּ֣יטוּ וּרְא֔וּ אִם־יֵ֤שׁ מַכְאוֹב֙ כְּמַכְאֹבִ֔י אֲשֶׁ֥ר עוֹלַ֖ל לִ֑י אֲשֶׁר֙ הוֹגָ֣ה יְהֹוָ֔ה בְּי֖וֹם חֲר֥וֹן אַפּֽוֹ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -269,7 +269,7 @@ May [such woe] nevermore [be inflicted upon] all who transgress the way [i.e., t
 [https://torahapp.org/share/book/Lamentations/r/1:13](https://torahapp.org/share/book/Lamentations/r/1:13)
 
 
-מִמָּר֛וֹם שָֽׁלַח־אֵ֥שׁ בְּעַצְמֹתַ֖י וַיִּרְדֶּ֑נָּה פָּרַ֨שׂ רֶ֤שֶׁת לְרַגְלַי֙ הֱשִׁיבַ֣נִי אָח֔וֹר נְתָנַ֙נִי֙ שֹֽׁמֵמָ֔ה כׇּל־הַיּ֖וֹם דָּוָֽה׃{ס}
+מִמָּר֛וֹם שָֽׁלַח־אֵ֥שׁ בְּעַצְמֹתַ֖י וַיִּרְדֶּ֑נָּה פָּרַ֨שׂ רֶ֤שֶׁת לְרַגְלַי֙ הֱשִׁיבַ֣נִי אָח֔וֹר נְתָנַ֙נִי֙ שֹֽׁמֵמָ֔ה כׇּל־הַיּ֖וֹם דָּוָֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -289,7 +289,7 @@ From the heights He sent fire against my bones, and He has overmastered [(and br
 [https://torahapp.org/share/book/Lamentations/r/1:14](https://torahapp.org/share/book/Lamentations/r/1:14)
 
 
-נִשְׂקַד֩ עֹ֨ל פְּשָׁעַ֜י בְּיָד֗וֹ יִשְׂתָּ֥רְג֛וּ עָל֥וּ עַל־צַוָּארִ֖י הִכְשִׁ֣יל כֹּחִ֑י נְתָנַ֣נִי אֲדֹנָ֔י בִּידֵ֖י לֹא־אוּכַ֥ל קֽוּם׃{ס}
+נִשְׂקַד֩ עֹ֨ל פְּשָׁעַ֜י בְּיָד֗וֹ יִשְׂתָּ֥רְג֛וּ עָל֥וּ עַל־צַוָּארִ֖י הִכְשִׁ֣יל כֹּחִ֑י נְתָנַ֣נִי אֲדֹנָ֔י בִּידֵ֖י לֹא־אוּכַ֥ל קֽוּם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -309,7 +309,7 @@ The yoke of my offenses has become spotted in His hand [i.e., each of them has b
 [https://torahapp.org/share/book/Lamentations/r/1:15](https://torahapp.org/share/book/Lamentations/r/1:15)
 
 
-סִלָּ֨ה כׇל־אַבִּירַ֤י׀אֲדֹנָי֙ בְּקִרְבִּ֔י קָרָ֥א עָלַ֛י מוֹעֵ֖ד לִשְׁבֹּ֣ר בַּחוּרָ֑י גַּ֚ת דָּרַ֣ךְ אֲדֹנָ֔י לִבְתוּלַ֖ת בַּת־יְהוּדָֽה׃{ס}
+סִלָּ֨ה כׇל־אַבִּירַ֤י ׀ אֲדֹנָי֙ בְּקִרְבִּ֔י קָרָ֥א עָלַ֛י מוֹעֵ֖ד לִשְׁבֹּ֣ר בַּחוּרָ֑י גַּ֚ת דָּרַ֣ךְ אֲדֹנָ֔י לִבְתוּלַ֖ת בַּת־יְהוּדָֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -329,7 +329,7 @@ The L-rd has trodden down all my mighty ones in my midst. He has called out a ho
 [https://torahapp.org/share/book/Lamentations/r/1:16](https://torahapp.org/share/book/Lamentations/r/1:16)
 
 
-עַל־אֵ֣לֶּה**׀** אֲנִ֣י בוֹכִיָּ֗ה עֵינִ֤י׀עֵינִי֙ יֹ֣רְדָה מַּ֔יִם כִּֽי־רָחַ֥ק מִמֶּ֛נִּי מְנַחֵ֖ם מֵשִׁ֣יב נַפְשִׁ֑י הָי֤וּ בָנַי֙ שֽׁוֹמֵמִ֔ים כִּ֥י גָבַ֖ר אוֹיֵֽב׃{ס}
+עַל־אֵ֣לֶּה **׀** אֲנִ֣י בוֹכִיָּ֗ה עֵינִ֤י ׀ עֵינִי֙ יֹ֣רְדָה מַּ֔יִם כִּֽי־רָחַ֥ק מִמֶּ֛נִּי מְנַחֵ֖ם מֵשִׁ֣יב נַפְשִׁ֑י הָי֤וּ בָנַי֙ שֽׁוֹמֵמִ֔ים כִּ֥י גָבַ֖ר אוֹיֵֽב׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -349,7 +349,7 @@ Over these I weep. My eye, my eye, [endlessly] sheds water; for consolation is f
 [https://torahapp.org/share/book/Lamentations/r/1:17](https://torahapp.org/share/book/Lamentations/r/1:17)
 
 
-פֵּֽרְשָׂ֨ה צִיּ֜וֹן בְּיָדֶ֗יהָ אֵ֤ין מְנַחֵם֙ לָ֔הּ צִוָּ֧ה יְהֹוָ֛ה לְיַעֲקֹ֖ב סְבִיבָ֣יו צָרָ֑יו הָיְתָ֧ה יְרוּשָׁלַ֛͏ִם לְנִדָּ֖ה בֵּינֵיהֶֽם׃{ס}
+פֵּֽרְשָׂ֨ה צִיּ֜וֹן בְּיָדֶ֗יהָ אֵ֤ין מְנַחֵם֙ לָ֔הּ צִוָּ֧ה יְהֹוָ֛ה לְיַעֲקֹ֖ב סְבִיבָ֣יו צָרָ֑יו הָיְתָ֧ה יְרוּשָׁלַ֛͏ִם לְנִדָּ֖ה בֵּינֵיהֶֽם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -369,7 +369,7 @@ Zion has spread out her hands [(in agony)]; there is none to console her. The L-
 [https://torahapp.org/share/book/Lamentations/r/1:18](https://torahapp.org/share/book/Lamentations/r/1:18)
 
 
-צַדִּ֥יק ה֛וּא יְהֹוָ֖ה כִּ֣י פִ֣יהוּ מָרִ֑יתִי שִׁמְעוּ־נָ֣א כׇל־[הָֽעַמִּ֗ים] (עמים) וּרְאוּ֙ מַכְאֹבִ֔י בְּתוּלֹתַ֥י וּבַחוּרַ֖י הָלְכ֥וּ בַשֶּֽׁבִי׃{ס}
+צַדִּ֥יק ה֛וּא יְהֹוָ֖ה כִּ֣י פִ֣יהוּ מָרִ֑יתִי שִׁמְעוּ־נָ֣א כׇל־[הָֽעַמִּ֗ים] (עמים) וּרְאוּ֙ מַכְאֹבִ֔י בְּתוּלֹתַ֥י וּבַחוּרַ֖י הָלְכ֥וּ בַשֶּֽׁבִי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -389,7 +389,7 @@ Righteous is the L-rd, for I have rebelled against His word. Hear, I pray you, a
 [https://torahapp.org/share/book/Lamentations/r/1:19](https://torahapp.org/share/book/Lamentations/r/1:19)
 
 
-קָרָ֤אתִי לַֽמְאַהֲבַי֙ הֵ֣מָּה רִמּ֔וּנִי כֹּהֲנַ֥י וּזְקֵנַ֖י בָּעִ֣יר גָּוָ֑עוּ כִּֽי־בִקְשׁ֥וּ אֹ֙כֶל֙ לָ֔מוֹ וְיָשִׁ֖יבוּ אֶת־נַפְשָֽׁם׃{ס}
+קָרָ֤אתִי לַֽמְאַהֲבַי֙ הֵ֣מָּה רִמּ֔וּנִי כֹּהֲנַ֥י וּזְקֵנַ֖י בָּעִ֣יר גָּוָ֑עוּ כִּֽי־בִקְשׁ֥וּ אֹ֙כֶל֙ לָ֔מוֹ וְיָשִׁ֖יבוּ אֶת־נַפְשָֽׁם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -409,7 +409,7 @@ I called [(those who appeared to be)] my lovers; they deceived me. My priests an
 [https://torahapp.org/share/book/Lamentations/r/1:20](https://torahapp.org/share/book/Lamentations/r/1:20)
 
 
-רְאֵ֨ה יְהֹוָ֤ה כִּֽי־צַר־לִי֙ מֵעַ֣י חֳמַרְמָ֔רוּ נֶהְפַּ֤ךְ לִבִּי֙ בְּקִרְבִּ֔י כִּ֥י מָר֖וֹ מָרִ֑יתִי מִח֥וּץ שִׁכְּלָה־חֶ֖רֶב בַּבַּ֥יִת כַּמָּֽוֶת׃{ס}
+רְאֵ֨ה יְהֹוָ֤ה כִּֽי־צַר־לִי֙ מֵעַ֣י חֳמַרְמָ֔רוּ נֶהְפַּ֤ךְ לִבִּי֙ בְּקִרְבִּ֔י כִּ֥י מָר֖וֹ מָרִ֑יתִי מִח֥וּץ שִׁכְּלָה־חֶ֖רֶב בַּבַּ֥יִת כַּמָּֽוֶת׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -429,7 +429,7 @@ See, O L-rd, that I am afflicted; my innards are shriveled. My heart is overturn
 [https://torahapp.org/share/book/Lamentations/r/1:21](https://torahapp.org/share/book/Lamentations/r/1:21)
 
 
-שָׁמְע֞וּ כִּ֧י נֶאֱנָחָ֣ה אָ֗נִי אֵ֤ין מְנַחֵם֙ לִ֔י כׇּל־אֹ֨יְבַ֜י שָׁמְע֤וּ רָֽעָתִי֙ שָׂ֔שׂוּ כִּ֥י אַתָּ֖ה עָשִׂ֑יתָ הֵבֵ֥אתָ יוֹם־קָרָ֖אתָ וְיִֽהְי֥וּ כָמֹֽנִי׃{ס}
+שָׁמְע֞וּ כִּ֧י נֶאֱנָחָ֣ה אָ֗נִי אֵ֤ין מְנַחֵם֙ לִ֔י כׇּל־אֹ֨יְבַ֜י שָׁמְע֤וּ רָֽעָתִי֙ שָׂ֔שׂוּ כִּ֥י אַתָּ֖ה עָשִׂ֑יתָ הֵבֵ֥אתָ יוֹם־קָרָ֖אתָ וְיִֽהְי֥וּ כָמֹֽנִי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -449,7 +449,7 @@ They have heard how I sigh, but none console me. All of my foes have heard of my
 [https://torahapp.org/share/book/Lamentations/r/1:22](https://torahapp.org/share/book/Lamentations/r/1:22)
 
 
-תָּבֹ֨א כׇל־רָעָתָ֤ם לְפָנֶ֙יךָ֙ וְעוֹלֵ֣ל לָ֔מוֹ כַּאֲשֶׁ֥ר עוֹלַ֛לְתָּ לִ֖י עַ֣ל כׇּל־פְּשָׁעָ֑י כִּֽי־רַבּ֥וֹת אַנְחֹתַ֖י וְלִבִּ֥י דַוָּֽי׃{פ}
+תָּבֹ֨א כׇל־רָעָתָ֤ם לְפָנֶ֙יךָ֙ וְעוֹלֵ֣ל לָ֔מוֹ כַּאֲשֶׁ֥ר עוֹלַ֛לְתָּ לִ֖י עַ֣ל כׇּל־פְּשָׁעָ֑י כִּֽי־רַבּ֥וֹת אַנְחֹתַ֖י וְלִבִּ֥י דַוָּֽי׃ {פ}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -472,7 +472,7 @@ Let all their evil come [(in remembrance)] before You, and do to them as You hav
 [https://torahapp.org/share/book/Lamentations/r/2:1](https://torahapp.org/share/book/Lamentations/r/2:1)
 
 
-אֵיכָה֩ יָעִ֨יב בְּאַפּ֤וֹ׀אֲדֹנָי֙ אֶת־בַּת־צִיּ֔וֹן הִשְׁלִ֤יךְ מִשָּׁמַ֙יִם֙ אֶ֔רֶץ תִּפְאֶ֖רֶת יִשְׂרָאֵ֑ל וְלֹא־זָכַ֥ר הֲדֹם־רַגְלָ֖יו בְּי֥וֹם אַפּֽוֹ׃{ס}
+אֵיכָה֩ יָעִ֨יב בְּאַפּ֤וֹ ׀ אֲדֹנָי֙ אֶת־בַּת־צִיּ֔וֹן הִשְׁלִ֤יךְ מִשָּׁמַ֙יִם֙ אֶ֔רֶץ תִּפְאֶ֖רֶת יִשְׂרָאֵ֑ל וְלֹא־זָכַ֥ר הֲדֹם־רַגְלָ֖יו בְּי֥וֹם אַפּֽוֹ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -492,7 +492,7 @@ How the L-rd has beclouded in His wrath the daughter of Zion! He has cast down f
 [https://torahapp.org/share/book/Lamentations/r/2:2](https://torahapp.org/share/book/Lamentations/r/2:2)
 
 
-בִּלַּ֨ע אֲדֹנָ֜י (לא) [וְלֹ֣א] חָמַ֗ל אֵ֚ת כׇּל־נְא֣וֹת יַעֲקֹ֔ב הָרַ֧ס בְּעֶבְרָת֛וֹ מִבְצְרֵ֥י בַת־יְהוּדָ֖ה הִגִּ֣יעַ לָאָ֑רֶץ חִלֵּ֥ל מַמְלָכָ֖ה וְשָׂרֶֽיהָ׃{ס}
+בִּלַּ֨ע אֲדֹנָ֜י (לא) [וְלֹ֣א] חָמַ֗ל אֵ֚ת כׇּל־נְא֣וֹת יַעֲקֹ֔ב הָרַ֧ס בְּעֶבְרָת֛וֹ מִבְצְרֵ֥י בַת־יְהוּדָ֖ה הִגִּ֣יעַ לָאָ֑רֶץ חִלֵּ֥ל מַמְלָכָ֖ה וְשָׂרֶֽיהָ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -512,7 +512,7 @@ The L-rd has swallowed up without pity all the habitations of Jacob. He has dest
 [https://torahapp.org/share/book/Lamentations/r/2:3](https://torahapp.org/share/book/Lamentations/r/2:3)
 
 
-גָּדַ֣ע בׇּֽחֳרִי־אַ֗ף כֹּ֚ל קֶ֣רֶן יִשְׂרָאֵ֔ל הֵשִׁ֥יב אָח֛וֹר יְמִינ֖וֹ מִפְּנֵ֣י אוֹיֵ֑ב וַיִּבְעַ֤ר בְּיַעֲקֹב֙ כְּאֵ֣שׁ לֶֽהָבָ֔ה אָכְלָ֖ה סָבִֽיב׃{ס}
+גָּדַ֣ע בׇּֽחֳרִי־אַ֗ף כֹּ֚ל קֶ֣רֶן יִשְׂרָאֵ֔ל הֵשִׁ֥יב אָח֛וֹר יְמִינ֖וֹ מִפְּנֵ֣י אוֹיֵ֑ב וַיִּבְעַ֤ר בְּיַעֲקֹב֙ כְּאֵ֣שׁ לֶֽהָבָ֔ה אָכְלָ֖ה סָבִֽיב׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -532,7 +532,7 @@ He has cut off in burning wrath all the glory of Israel. He has drawn back His r
 [https://torahapp.org/share/book/Lamentations/r/2:4](https://torahapp.org/share/book/Lamentations/r/2:4)
 
 
-דָּרַ֨ךְ קַשְׁתּ֜וֹ כְּאוֹיֵ֗ב נִצָּ֤ב יְמִינוֹ֙ כְּצָ֔ר וַֽיַּהֲרֹ֔ג כֹּ֖ל מַחֲמַדֵּי־עָ֑יִן בְּאֹ֙הֶל֙ בַּת־צִיּ֔וֹן שָׁפַ֥ךְ כָּאֵ֖שׁ חֲמָתֽוֹ׃{ס}
+דָּרַ֨ךְ קַשְׁתּ֜וֹ כְּאוֹיֵ֗ב נִצָּ֤ב יְמִינוֹ֙ כְּצָ֔ר וַֽיַּהֲרֹ֔ג כֹּ֖ל מַחֲמַדֵּי־עָ֑יִן בְּאֹ֙הֶל֙ בַּת־צִיּ֔וֹן שָׁפַ֥ךְ כָּאֵ֖שׁ חֲמָתֽוֹ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -552,7 +552,7 @@ He has drawn His bow as an enemy; He has set His right hand as an oppressor, and
 [https://torahapp.org/share/book/Lamentations/r/2:5](https://torahapp.org/share/book/Lamentations/r/2:5)
 
 
-הָיָ֨ה אֲדֹנָ֤י׀כְּאוֹיֵב֙ בִּלַּ֣ע יִשְׂרָאֵ֔ל בִּלַּע֙ כׇּל־אַרְמְנוֹתֶ֔יהָ שִׁחֵ֖ת מִבְצָרָ֑יו וַיֶּ֙רֶב֙ בְּבַת־יְהוּדָ֔ה תַּאֲנִיָּ֖ה וַאֲנִיָּֽה׃{ס}
+הָיָ֨ה אֲדֹנָ֤י ׀ כְּאוֹיֵב֙ בִּלַּ֣ע יִשְׂרָאֵ֔ל בִּלַּע֙ כׇּל־אַרְמְנוֹתֶ֔יהָ שִׁחֵ֖ת מִבְצָרָ֑יו וַיֶּ֙רֶב֙ בְּבַת־יְהוּדָ֔ה תַּאֲנִיָּ֖ה וַאֲנִיָּֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -572,7 +572,7 @@ The L-rd has become like an enemy. He has swallowed up Israel; He has swallowed 
 [https://torahapp.org/share/book/Lamentations/r/2:6](https://torahapp.org/share/book/Lamentations/r/2:6)
 
 
-וַיַּחְמֹ֤ס כַּגַּן֙ שֻׂכּ֔וֹ שִׁחֵ֖ת מֹעֲד֑וֹ שִׁכַּ֨ח יְהֹוָ֤ה׀בְּצִיּוֹן֙ מוֹעֵ֣ד וְשַׁבָּ֔ת וַיִּנְאַ֥ץ בְּזַֽעַם־אַפּ֖וֹ מֶ֥לֶךְ וְכֹהֵֽן׃{ס}
+וַיַּחְמֹ֤ס כַּגַּן֙ שֻׂכּ֔וֹ שִׁחֵ֖ת מֹעֲד֑וֹ שִׁכַּ֨ח יְהֹוָ֤ה ׀ בְּצִיּוֹן֙ מוֹעֵ֣ד וְשַׁבָּ֔ת וַיִּנְאַ֥ץ בְּזַֽעַם־אַפּ֖וֹ מֶ֥לֶךְ וְכֹהֵֽן׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -592,7 +592,7 @@ And He has cut off His abode [(the Temple)] as [(one cuts the vegetables of)] a 
 [https://torahapp.org/share/book/Lamentations/r/2:7](https://torahapp.org/share/book/Lamentations/r/2:7)
 
 
-זָנַ֨ח אֲדֹנָ֤י׀מִזְבְּחוֹ֙ נִאֵ֣ר מִקְדָּשׁ֔וֹ הִסְגִּיר֙ בְּיַד־אוֹיֵ֔ב חוֹמֹ֖ת אַרְמְנוֹתֶ֑יהָ ק֛וֹל נָתְנ֥וּ בְּבֵית־יְהֹוָ֖ה כְּי֥וֹם מוֹעֵֽד׃{ס}
+זָנַ֨ח אֲדֹנָ֤י ׀ מִזְבְּחוֹ֙ נִאֵ֣ר מִקְדָּשׁ֔וֹ הִסְגִּיר֙ בְּיַד־אוֹיֵ֔ב חוֹמֹ֖ת אַרְמְנוֹתֶ֑יהָ ק֛וֹל נָתְנ֥וּ בְּבֵית־יְהֹוָ֖ה כְּי֥וֹם מוֹעֵֽד׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -612,7 +612,7 @@ The L-rd has voided His altar; He has abolished His sanctuary. He has handed ove
 [https://torahapp.org/share/book/Lamentations/r/2:8](https://torahapp.org/share/book/Lamentations/r/2:8)
 
 
-חָשַׁ֨ב יְהֹוָ֤ה׀לְהַשְׁחִית֙ חוֹמַ֣ת בַּת־צִיּ֔וֹן נָ֣טָה קָ֔ו לֹא־הֵשִׁ֥יב יָד֖וֹ מִבַּלֵּ֑עַ וַיַּֽאֲבֶל־חֵ֥ל וְחוֹמָ֖ה יַחְדָּ֥ו אֻמְלָֽלוּ׃{ס}
+חָשַׁ֨ב יְהֹוָ֤ה ׀ לְהַשְׁחִית֙ חוֹמַ֣ת בַּת־צִיּ֔וֹן נָ֣טָה קָ֔ו לֹא־הֵשִׁ֥יב יָד֖וֹ מִבַּלֵּ֑עַ וַיַּֽאֲבֶל־חֵ֥ל וְחוֹמָ֖ה יַחְדָּ֥ו אֻמְלָֽלוּ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -632,7 +632,7 @@ The L-rd had [long] thought to destroy the wall of the daughter of Zion. He stre
 [https://torahapp.org/share/book/Lamentations/r/2:9](https://torahapp.org/share/book/Lamentations/r/2:9)
 
 
-טָבְע֤וּ בָאָ֙רֶץ֙ שְׁעָרֶ֔יהָ אִבַּ֥ד וְשִׁבַּ֖ר בְּרִיחֶ֑יהָ מַלְכָּ֨הּ וְשָׂרֶ֤יהָ בַגּוֹיִם֙ אֵ֣ין תּוֹרָ֔ה גַּם־נְבִיאֶ֕יהָ לֹא־מָצְא֥וּ חָז֖וֹן מֵיְהֹוָֽה׃{ס}
+טָבְע֤וּ בָאָ֙רֶץ֙ שְׁעָרֶ֔יהָ אִבַּ֥ד וְשִׁבַּ֖ר בְּרִיחֶ֑יהָ מַלְכָּ֨הּ וְשָׂרֶ֤יהָ בַגּוֹיִם֙ אֵ֣ין תּוֹרָ֔ה גַּם־נְבִיאֶ֕יהָ לֹא־מָצְא֥וּ חָז֖וֹן מֵיְהֹוָֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -652,7 +652,7 @@ Her gates are sunk in the ground. He has destroyed and broken her bars. Her king
 [https://torahapp.org/share/book/Lamentations/r/2:10](https://torahapp.org/share/book/Lamentations/r/2:10)
 
 
-יֵשְׁב֨וּ לָאָ֤רֶץ יִדְּמוּ֙ זִקְנֵ֣י בַת־צִיּ֔וֹן הֶֽעֱל֤וּ עָפָר֙ עַל־רֹאשָׁ֔ם חָגְר֖וּ שַׂקִּ֑ים הוֹרִ֤ידוּ לָאָ֙רֶץ֙ רֹאשָׁ֔ן בְּתוּלֹ֖ת יְרוּשָׁלָֽ͏ִם׃{ס}
+יֵשְׁב֨וּ לָאָ֤רֶץ יִדְּמוּ֙ זִקְנֵ֣י בַת־צִיּ֔וֹן הֶֽעֱל֤וּ עָפָר֙ עַל־רֹאשָׁ֔ם חָגְר֖וּ שַׂקִּ֑ים הוֹרִ֤ידוּ לָאָ֙רֶץ֙ רֹאשָׁ֔ן בְּתוּלֹ֖ת יְרוּשָׁלָֽ͏ִם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -672,7 +672,7 @@ They have sat upon the ground; they have been silent, the elders of the daughter
 [https://torahapp.org/share/book/Lamentations/r/2:11](https://torahapp.org/share/book/Lamentations/r/2:11)
 
 
-כָּל֨וּ בַדְּמָע֤וֹת עֵינַי֙ חֳמַרְמְר֣וּ מֵעַ֔י נִשְׁפַּ֤ךְ לָאָ֙רֶץ֙ כְּבֵדִ֔י עַל־שֶׁ֖בֶר בַּת־עַמִּ֑י בֵּֽעָטֵ֤ף עוֹלֵל֙ וְיוֹנֵ֔ק בִּרְחֹב֖וֹת קִרְיָֽה׃{ס}
+כָּל֨וּ בַדְּמָע֤וֹת עֵינַי֙ חֳמַרְמְר֣וּ מֵעַ֔י נִשְׁפַּ֤ךְ לָאָ֙רֶץ֙ כְּבֵדִ֔י עַל־שֶׁ֖בֶר בַּת־עַמִּ֑י בֵּֽעָטֵ֤ף עוֹלֵל֙ וְיוֹנֵ֔ק בִּרְחֹב֖וֹת קִרְיָֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -692,7 +692,7 @@ My eyes have failed with tears; my innards have shriveled up; my liver is poured
 [https://torahapp.org/share/book/Lamentations/r/2:12](https://torahapp.org/share/book/Lamentations/r/2:12)
 
 
-לְאִמֹּתָם֙ יֹֽאמְר֔וּ אַיֵּ֖ה דָּגָ֣ן וָיָ֑יִן בְּהִֽתְעַטְּפָ֤ם כֶּֽחָלָל֙ בִּרְחֹב֣וֹת עִ֔יר בְּהִשְׁתַּפֵּ֣ךְ נַפְשָׁ֔ם אֶל־חֵ֖יק אִמֹּתָֽם׃{ס}
+לְאִמֹּתָם֙ יֹֽאמְר֔וּ אַיֵּ֖ה דָּגָ֣ן וָיָ֑יִן בְּהִֽתְעַטְּפָ֤ם כֶּֽחָלָל֙ בִּרְחֹב֣וֹת עִ֔יר בְּהִשְׁתַּפֵּ֣ךְ נַפְשָׁ֔ם אֶל־חֵ֖יק אִמֹּתָֽם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -712,7 +712,7 @@ To their mothers they say: Where is corn and wine, expiring as a slain one in th
 [https://torahapp.org/share/book/Lamentations/r/2:13](https://torahapp.org/share/book/Lamentations/r/2:13)
 
 
-מָֽה־אֲעִידֵ֞ךְ מָ֣ה אֲדַמֶּה־לָּ֗ךְ הַבַּת֙ יְר֣וּשָׁלַ֔͏ִם מָ֤ה אַשְׁוֶה־לָּךְ֙ וַאֲנַֽחֲמֵ֔ךְ בְּתוּלַ֖ת בַּת־צִיּ֑וֹן כִּֽי־גָד֥וֹל כַּיָּ֛ם שִׁבְרֵ֖ךְ מִ֥י יִרְפָּא־לָֽךְ׃{ס}
+מָֽה־אֲעִידֵ֞ךְ מָ֣ה אֲדַמֶּה־לָּ֗ךְ הַבַּת֙ יְר֣וּשָׁלַ֔͏ִם מָ֤ה אַשְׁוֶה־לָּךְ֙ וַאֲנַֽחֲמֵ֔ךְ בְּתוּלַ֖ת בַּת־צִיּ֑וֹן כִּֽי־גָד֥וֹל כַּיָּ֛ם שִׁבְרֵ֖ךְ מִ֥י יִרְפָּא־לָֽךְ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -732,7 +732,7 @@ What testimony shall I bring for you? What shall I compare to you? [(saying: Why
 [https://torahapp.org/share/book/Lamentations/r/2:14](https://torahapp.org/share/book/Lamentations/r/2:14)
 
 
-נְבִיאַ֗יִךְ חָ֤זוּ לָךְ֙ שָׁ֣וְא וְתָפֵ֔ל וְלֹֽא־גִלּ֥וּ עַל־עֲוֺנֵ֖ךְ לְהָשִׁ֣יב (שביתך) [שְׁבוּתֵ֑ךְ] וַיֶּ֣חֱזוּ לָ֔ךְ מַשְׂא֥וֹת שָׁ֖וְא וּמַדּוּחִֽים׃{ס}
+נְבִיאַ֗יִךְ חָ֤זוּ לָךְ֙ שָׁ֣וְא וְתָפֵ֔ל וְלֹֽא־גִלּ֥וּ עַל־עֲוֺנֵ֖ךְ לְהָשִׁ֣יב (שביתך) [שְׁבוּתֵ֑ךְ] וַיֶּ֣חֱזוּ לָ֔ךְ מַשְׂא֥וֹת שָׁ֖וְא וּמַדּוּחִֽים׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -752,7 +752,7 @@ Your prophets prophesied for you vanity and folly, and they did not expose [and 
 [https://torahapp.org/share/book/Lamentations/r/2:15](https://torahapp.org/share/book/Lamentations/r/2:15)
 
 
-סָֽפְק֨וּ עָלַ֤יִךְ כַּפַּ֙יִם֙ כׇּל־עֹ֣בְרֵי דֶ֔רֶךְ שָֽׁרְקוּ֙ וַיָּנִ֣עוּ רֹאשָׁ֔ם עַל־בַּ֖ת יְרוּשָׁלָ֑͏ִם הֲזֹ֣את הָעִ֗יר שֶׁיֹּֽאמְרוּ֙ כְּלִ֣ילַת יֹ֔פִי מָשׂ֖וֹשׂ לְכׇל־הָאָֽרֶץ׃{ס}
+סָֽפְק֨וּ עָלַ֤יִךְ כַּפַּ֙יִם֙ כׇּל־עֹ֣בְרֵי דֶ֔רֶךְ שָֽׁרְקוּ֙ וַיָּנִ֣עוּ רֹאשָׁ֔ם עַל־בַּ֖ת יְרוּשָׁלָ֑͏ִם הֲזֹ֣את הָעִ֗יר שֶׁיֹּֽאמְרוּ֙ כְּלִ֣ילַת יֹ֔פִי מָשׂ֖וֹשׂ לְכׇל־הָאָֽרֶץ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -772,7 +772,7 @@ All the wayfarers clapped their hands over you. They whistled [in astonishment] 
 [https://torahapp.org/share/book/Lamentations/r/2:16](https://torahapp.org/share/book/Lamentations/r/2:16)
 
 
-פָּצ֨וּ עָלַ֤יִךְ פִּיהֶם֙ כׇּל־אֹ֣יְבַ֔יִךְ שָֽׁרְקוּ֙ וַיַּֽחַרְקוּ־שֵׁ֔ן אָמְר֖וּ בִּלָּ֑עְנוּ אַ֣ךְ זֶ֥ה הַיּ֛וֹם שֶׁקִּוִּינֻ֖הוּ מָצָ֥אנוּ רָאִֽינוּ׃{ס}
+פָּצ֨וּ עָלַ֤יִךְ פִּיהֶם֙ כׇּל־אֹ֣יְבַ֔יִךְ שָֽׁרְקוּ֙ וַיַּֽחַרְקוּ־שֵׁ֔ן אָמְר֖וּ בִּלָּ֑עְנוּ אַ֣ךְ זֶ֥ה הַיּ֛וֹם שֶׁקִּוִּינֻ֖הוּ מָצָ֥אנוּ רָאִֽינוּ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -792,7 +792,7 @@ They opened their mouths against you, all of your enemies. They hissed and gnash
 [https://torahapp.org/share/book/Lamentations/r/2:17](https://torahapp.org/share/book/Lamentations/r/2:17)
 
 
-עָשָׂ֨ה יְהֹוָ֜ה אֲשֶׁ֣ר זָמָ֗ם בִּצַּ֤ע אֶמְרָתוֹ֙ אֲשֶׁ֣ר צִוָּ֣ה מִֽימֵי־קֶ֔דֶם הָרַ֖ס וְלֹ֣א חָמָ֑ל וַיְשַׂמַּ֤ח עָלַ֙יִךְ֙ אוֹיֵ֔ב הֵרִ֖ים קֶ֥רֶן צָרָֽיִךְ׃{ס}
+עָשָׂ֨ה יְהֹוָ֜ה אֲשֶׁ֣ר זָמָ֗ם בִּצַּ֤ע אֶמְרָתוֹ֙ אֲשֶׁ֣ר צִוָּ֣ה מִֽימֵי־קֶ֔דֶם הָרַ֖ס וְלֹ֣א חָמָ֑ל וַיְשַׂמַּ֤ח עָלַ֙יִךְ֙ אוֹיֵ֔ב הֵרִ֖ים קֶ֥רֶן צָרָֽיִךְ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -812,7 +812,7 @@ The L-rd has wrought what He devised. He consummated His word which He pronounce
 [https://torahapp.org/share/book/Lamentations/r/2:18](https://torahapp.org/share/book/Lamentations/r/2:18)
 
 
-צָעַ֥ק לִבָּ֖ם אֶל־אֲדֹנָ֑י חוֹמַ֣ת בַּת־צִ֠יּ֠וֹן הוֹרִ֨ידִי כַנַּ֤חַל דִּמְעָה֙ יוֹמָ֣ם וָלַ֔יְלָה אַֽל־תִּתְּנִ֤י פוּגַת֙ לָ֔ךְ אַל־תִּדֹּ֖ם בַּת־עֵינֵֽךְ׃{ס}
+צָעַ֥ק לִבָּ֖ם אֶל־אֲדֹנָ֑י חוֹמַ֣ת בַּת־צִ֠יּ֠וֹן הוֹרִ֨ידִי כַנַּ֤חַל דִּמְעָה֙ יוֹמָ֣ם וָלַ֔יְלָה אַֽל־תִּתְּנִ֤י פוּגַת֙ לָ֔ךְ אַל־תִּדֹּ֖ם בַּת־עֵינֵֽךְ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -832,7 +832,7 @@ Their [(Israel's)] heart cried out to the L-rd: O wall of the daughter of Zion, 
 [https://torahapp.org/share/book/Lamentations/r/2:19](https://torahapp.org/share/book/Lamentations/r/2:19)
 
 
-ק֣וּמִי**׀** רֹ֣נִּי (בליל) [בַלַּ֗יְלָה] לְרֹאשׁ֙ אַשְׁמֻר֔וֹת שִׁפְכִ֤י כַמַּ֙יִם֙ לִבֵּ֔ךְ נֹ֖כַח פְּנֵ֣י אֲדֹנָ֑י שְׂאִ֧י אֵלָ֣יו כַּפַּ֗יִךְ עַל־נֶ֙פֶשׁ֙ עֽוֹלָלַ֔יִךְ הָעֲטוּפִ֥ים בְּרָעָ֖ב בְּרֹ֥אשׁ כׇּל־חוּצֽוֹת׃{ס}
+ק֣וּמִי **׀** רֹ֣נִּי (בליל) [בַלַּ֗יְלָה] לְרֹאשׁ֙ אַשְׁמֻר֔וֹת שִׁפְכִ֤י כַמַּ֙יִם֙ לִבֵּ֔ךְ נֹ֖כַח פְּנֵ֣י אֲדֹנָ֑י שְׂאִ֧י אֵלָ֣יו כַּפַּ֗יִךְ עַל־נֶ֙פֶשׁ֙ עֽוֹלָלַ֔יִךְ הָעֲטוּפִ֥ים בְּרָעָ֖ב בְּרֹ֥אשׁ כׇּל־חוּצֽוֹת׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -852,7 +852,7 @@ Arise, cry out in the night, at the start of [(the last two)] of the [(three nig
 [https://torahapp.org/share/book/Lamentations/r/2:20](https://torahapp.org/share/book/Lamentations/r/2:20)
 
 
-רְאֵ֤ה יְהֹוָה֙ וְֽהַבִּ֔יטָה לְמִ֖י עוֹלַ֣לְתָּ כֹּ֑ה אִם־תֹּאכַ֨לְנָה נָשִׁ֤ים פִּרְיָם֙ עֹלְלֵ֣י טִפֻּחִ֔ים אִם־יֵהָרֵ֛ג בְּמִקְדַּ֥שׁ אֲדֹנָ֖י כֹּהֵ֥ן וְנָבִֽיא׃{ס}
+רְאֵ֤ה יְהֹוָה֙ וְֽהַבִּ֔יטָה לְמִ֖י עוֹלַ֣לְתָּ כֹּ֑ה אִם־תֹּאכַ֨לְנָה נָשִׁ֤ים פִּרְיָם֙ עֹלְלֵ֣י טִפֻּחִ֔ים אִם־יֵהָרֵ֛ג בְּמִקְדַּ֥שׁ אֲדֹנָ֖י כֹּהֵ֥ן וְנָבִֽיא׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -872,7 +872,7 @@ See, O L-rd, and behold: To whom have You wrought thus? Shall women eat their fr
 [https://torahapp.org/share/book/Lamentations/r/2:21](https://torahapp.org/share/book/Lamentations/r/2:21)
 
 
-שָׁכְב֨וּ לָאָ֤רֶץ חוּצוֹת֙ נַ֣עַר וְזָקֵ֔ן בְּתוּלֹתַ֥י וּבַחוּרַ֖י נָפְל֣וּ בֶחָ֑רֶב הָרַ֙גְתָּ֙ בְּי֣וֹם אַפֶּ֔ךָ טָבַ֖חְתָּ לֹ֥א חָמָֽלְתָּ׃{ס}
+שָׁכְב֨וּ לָאָ֤רֶץ חוּצוֹת֙ נַ֣עַר וְזָקֵ֔ן בְּתוּלֹתַ֥י וּבַחוּרַ֖י נָפְל֣וּ בֶחָ֑רֶב הָרַ֙גְתָּ֙ בְּי֣וֹם אַפֶּ֔ךָ טָבַ֖חְתָּ לֹ֥א חָמָֽלְתָּ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -892,7 +892,7 @@ They lay on the ground in the streets, young and old. My virgins and my young me
 [https://torahapp.org/share/book/Lamentations/r/2:22](https://torahapp.org/share/book/Lamentations/r/2:22)
 
 
-תִּקְרָא֩ כְי֨וֹם מוֹעֵ֤ד מְגוּרַי֙ מִסָּבִ֔יב וְלֹ֥א הָיָ֛ה בְּי֥וֹם אַף־יְהֹוָ֖ה פָּלִ֣יט וְשָׂרִ֑יד אֲשֶׁר־טִפַּ֥חְתִּי וְרִבִּ֖יתִי אֹיְבִ֥י כִלָּֽם׃{פ}
+תִּקְרָא֩ כְי֨וֹם מוֹעֵ֤ד מְגוּרַי֙ מִסָּבִ֔יב וְלֹ֥א הָיָ֛ה בְּי֥וֹם אַף־יְהֹוָ֖ה פָּלִ֣יט וְשָׂרִ֑יד אֲשֶׁר־טִפַּ֥חְתִּי וְרִבִּ֖יתִי אֹיְבִ֥י כִלָּֽם׃ {פ}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -915,7 +915,7 @@ You have called, as on a festival day, my [evil] neighbors roundabout [to partic
 [https://torahapp.org/share/book/Lamentations/r/3:1](https://torahapp.org/share/book/Lamentations/r/3:1)
 
 
-אֲנִ֤י הַגֶּ֙בֶר֙ רָאָ֣ה עֳנִ֔י בְּשֵׁ֖בֶט עֶבְרָתֽוֹ׃{ס}
+אֲנִ֤י הַגֶּ֙בֶר֙ רָאָ֣ה עֳנִ֔י בְּשֵׁ֖בֶט עֶבְרָתֽוֹ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -935,7 +935,7 @@ I [(Jeremiah, am the prophet who)] has seen affliction [(i.e., the destruction o
 [https://torahapp.org/share/book/Lamentations/r/3:2](https://torahapp.org/share/book/Lamentations/r/3:2)
 
 
-אוֹתִ֥י נָהַ֛ג וַיֹּלַ֖ךְ חֹ֥שֶׁךְ וְלֹא־אֽוֹר׃{ס}
+אוֹתִ֥י נָהַ֛ג וַיֹּלַ֖ךְ חֹ֥שֶׁךְ וְלֹא־אֽוֹר׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -955,7 +955,7 @@ He has led me, and He has brought [me into] darkness and not light.
 [https://torahapp.org/share/book/Lamentations/r/3:3](https://torahapp.org/share/book/Lamentations/r/3:3)
 
 
-אַ֣ךְ בִּ֥י יָשֻׁ֛ב יַהֲפֹ֥ךְ יָד֖וֹ כׇּל־הַיּֽוֹם׃{ס}
+אַ֣ךְ בִּ֥י יָשֻׁ֛ב יַהֲפֹ֥ךְ יָד֖וֹ כׇּל־הַיּֽוֹם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -975,7 +975,7 @@ Only against me does He renew [His blows], turning His hand [against me] all the
 [https://torahapp.org/share/book/Lamentations/r/3:4](https://torahapp.org/share/book/Lamentations/r/3:4)
 
 
-בִּלָּ֤ה בְשָׂרִי֙ וְעוֹרִ֔י שִׁבַּ֖ר עַצְמוֹתָֽי׃{ס}
+בִּלָּ֤ה בְשָׂרִי֙ וְעוֹרִ֔י שִׁבַּ֖ר עַצְמוֹתָֽי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -995,7 +995,7 @@ He has worn away my flesh and my skin. He has broken my bones.
 [https://torahapp.org/share/book/Lamentations/r/3:5](https://torahapp.org/share/book/Lamentations/r/3:5)
 
 
-בָּנָ֥ה עָלַ֛י וַיַּקַּ֖ף רֹ֥אשׁ וּתְלָאָֽה׃{ס}
+בָּנָ֥ה עָלַ֛י וַיַּקַּ֖ף רֹ֥אשׁ וּתְלָאָֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1015,7 +1015,7 @@ He has built [(mounds)] upon me and has encompassed me with gall and woe.
 [https://torahapp.org/share/book/Lamentations/r/3:6](https://torahapp.org/share/book/Lamentations/r/3:6)
 
 
-בְּמַחֲשַׁכִּ֥ים הוֹשִׁיבַ֖נִי כְּמֵתֵ֥י עוֹלָֽם׃{ס}
+בְּמַחֲשַׁכִּ֥ים הוֹשִׁיבַ֖נִי כְּמֵתֵ֥י עוֹלָֽם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1035,7 +1035,7 @@ In darkness did He seat me, as the dead of yore.
 [https://torahapp.org/share/book/Lamentations/r/3:7](https://torahapp.org/share/book/Lamentations/r/3:7)
 
 
-גָּדַ֧ר בַּעֲדִ֛י וְלֹ֥א אֵצֵ֖א הִכְבִּ֥יד נְחׇשְׁתִּֽי׃{ס}
+גָּדַ֧ר בַּעֲדִ֛י וְלֹ֥א אֵצֵ֖א הִכְבִּ֥יד נְחׇשְׁתִּֽי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1055,7 +1055,7 @@ He has fenced me about; I cannot escape. He has weighted down my [foot] with sha
 [https://torahapp.org/share/book/Lamentations/r/3:8](https://torahapp.org/share/book/Lamentations/r/3:8)
 
 
-גַּ֣ם כִּ֤י אֶזְעַק֙ וַאֲשַׁוֵּ֔עַ שָׂתַ֖ם תְּפִלָּתִֽי׃{ס}
+גַּ֣ם כִּ֤י אֶזְעַק֙ וַאֲשַׁוֵּ֔עַ שָׂתַ֖ם תְּפִלָּתִֽי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1075,7 +1075,7 @@ Though I call and cry out, He closes up [(the "windows of heaven" to)] my prayer
 [https://torahapp.org/share/book/Lamentations/r/3:9](https://torahapp.org/share/book/Lamentations/r/3:9)
 
 
-גָּדַ֤ר דְּרָכַי֙ בְּגָזִ֔ית נְתִיבֹתַ֖י עִוָּֽה׃{ס}
+גָּדַ֤ר דְּרָכַי֙ בְּגָזִ֔ית נְתִיבֹתַ֖י עִוָּֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1095,7 +1095,7 @@ He has blocked my ways with hewn stones; He has made my paths crooked [(by block
 [https://torahapp.org/share/book/Lamentations/r/3:10](https://torahapp.org/share/book/Lamentations/r/3:10)
 
 
-דֹּ֣ב אֹרֵ֥ב הוּא֙ לִ֔י (אריה) [אֲרִ֖י] בְּמִסְתָּרִֽים׃{ס}
+דֹּ֣ב אֹרֵ֥ב הוּא֙ לִ֔י (אריה) [אֲרִ֖י] בְּמִסְתָּרִֽים׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1115,7 +1115,7 @@ He has become a bear in ambush to me; a lion in the covert.
 [https://torahapp.org/share/book/Lamentations/r/3:11](https://torahapp.org/share/book/Lamentations/r/3:11)
 
 
-דְּרָכַ֥י סוֹרֵ֛ר וַֽיְפַשְּׁחֵ֖נִי שָׂמַ֥נִי שֹׁמֵֽם׃{ס}
+דְּרָכַ֥י סוֹרֵ֛ר וַֽיְפַשְּׁחֵ֖נִי שָׂמַ֥נִי שֹׁמֵֽם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1135,7 +1135,7 @@ He has turned aside my ways and straitened my strides; He has made me desolate.
 [https://torahapp.org/share/book/Lamentations/r/3:12](https://torahapp.org/share/book/Lamentations/r/3:12)
 
 
-דָּרַ֤ךְ קַשְׁתּוֹ֙ וַיַּצִּיבֵ֔נִי כַּמַּטָּרָ֖א לַחֵֽץ׃{ס}
+דָּרַ֤ךְ קַשְׁתּוֹ֙ וַיַּצִּיבֵ֔נִי כַּמַּטָּרָ֖א לַחֵֽץ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1155,7 +1155,7 @@ He has bent His bow and set me up as a target for the arrow.
 [https://torahapp.org/share/book/Lamentations/r/3:13](https://torahapp.org/share/book/Lamentations/r/3:13)
 
 
-הֵבִיא֙ בְּכִלְיֹתָ֔י בְּנֵ֖י אַשְׁפָּתֽוֹ׃{ס}
+הֵבִיא֙ בְּכִלְיֹתָ֔י בְּנֵ֖י אַשְׁפָּתֽוֹ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1175,7 +1175,7 @@ He has brought into my reins the "sons of His quiver" [i.e., His arrows].
 [https://torahapp.org/share/book/Lamentations/r/3:14](https://torahapp.org/share/book/Lamentations/r/3:14)
 
 
-הָיִ֤יתִי שְּׂחֹק֙ לְכׇל־עַמִּ֔י נְגִינָתָ֖ם כׇּל־הַיּֽוֹם׃{ס}
+הָיִ֤יתִי שְּׂחֹק֙ לְכׇל־עַמִּ֔י נְגִינָתָ֖ם כׇּל־הַיּֽוֹם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1195,7 +1195,7 @@ I was a mockery to all my people, their song the entire day.
 [https://torahapp.org/share/book/Lamentations/r/3:15](https://torahapp.org/share/book/Lamentations/r/3:15)
 
 
-הִשְׂבִּיעַ֥נִי בַמְּרוֹרִ֖ים הִרְוַ֥נִי לַעֲנָֽה׃{ס}
+הִשְׂבִּיעַ֥נִי בַמְּרוֹרִ֖ים הִרְוַ֥נִי לַעֲנָֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1215,7 +1215,7 @@ He has sated me with bitterness; He has glutted me with wormwood.
 [https://torahapp.org/share/book/Lamentations/r/3:16](https://torahapp.org/share/book/Lamentations/r/3:16)
 
 
-וַיַּגְרֵ֤ס בֶּֽחָצָץ֙ שִׁנָּ֔י הִכְפִּישַׁ֖נִי בָּאֵֽפֶר׃{ס}
+וַיַּגְרֵ֤ס בֶּֽחָצָץ֙ שִׁנָּ֔י הִכְפִּישַׁ֖נִי בָּאֵֽפֶר׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1235,7 +1235,7 @@ He broke my teeth with gravel [(The exiles were constrained to knead their dough
 [https://torahapp.org/share/book/Lamentations/r/3:17](https://torahapp.org/share/book/Lamentations/r/3:17)
 
 
-וַתִּזְנַ֧ח מִשָּׁל֛וֹם נַפְשִׁ֖י נָשִׁ֥יתִי טוֹבָֽה׃{ס}
+וַתִּזְנַ֧ח מִשָּׁל֛וֹם נַפְשִׁ֖י נָשִׁ֥יתִי טוֹבָֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1255,7 +1255,7 @@ My soul was removed from peace; I forgot good.
 [https://torahapp.org/share/book/Lamentations/r/3:18](https://torahapp.org/share/book/Lamentations/r/3:18)
 
 
-וָאֹמַר֙ אָבַ֣ד נִצְחִ֔י וְתוֹחַלְתִּ֖י מֵיְהֹוָֽה׃{ס}
+וָאֹמַר֙ אָבַ֣ד נִצְחִ֔י וְתוֹחַלְתִּ֖י מֵיְהֹוָֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1275,7 +1275,7 @@ And I said: My world and my hope are lost from the L-rd.
 [https://torahapp.org/share/book/Lamentations/r/3:19](https://torahapp.org/share/book/Lamentations/r/3:19)
 
 
-זְכׇר־עׇנְיִ֥י וּמְרוּדִ֖י לַעֲנָ֥ה וָרֹֽאשׁ׃{ס}
+זְכׇר־עׇנְיִ֥י וּמְרוּדִ֖י לַעֲנָ֥ה וָרֹֽאשׁ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1295,7 +1295,7 @@ Remember my affliction and my plaint, wormwood and gall.
 [https://torahapp.org/share/book/Lamentations/r/3:20](https://torahapp.org/share/book/Lamentations/r/3:20)
 
 
-זָכ֣וֹר תִּזְכּ֔וֹר (ותשיח) [וְתָשׁ֥וֹחַ] עָלַ֖י נַפְשִֽׁי׃{ס}
+זָכ֣וֹר תִּזְכּ֔וֹר (ותשיח) [וְתָשׁ֥וֹחַ] עָלַ֖י נַפְשִֽׁי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1315,7 +1315,7 @@ My soul well remembers and is bowed down within me.
 [https://torahapp.org/share/book/Lamentations/r/3:21](https://torahapp.org/share/book/Lamentations/r/3:21)
 
 
-זֹ֛את אָשִׁ֥יב אֶל־לִבִּ֖י עַל־כֵּ֥ן אוֹחִֽיל׃{ס}
+זֹ֛את אָשִׁ֥יב אֶל־לִבִּ֖י עַל־כֵּ֥ן אוֹחִֽיל׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1335,7 +1335,7 @@ This I recall to my mind, therefore I have hope:
 [https://torahapp.org/share/book/Lamentations/r/3:22](https://torahapp.org/share/book/Lamentations/r/3:22)
 
 
-חַֽסְדֵ֤י יְהֹוָה֙ כִּ֣י לֹא־תָ֔מְנוּ כִּ֥י לֹא־כָל֖וּ רַחֲמָֽיו׃{ס}
+חַֽסְדֵ֤י יְהֹוָה֙ כִּ֣י לֹא־תָ֔מְנוּ כִּ֥י לֹא־כָל֖וּ רַחֲמָֽיו׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1355,7 +1355,7 @@ The lovingkindnesses of the L-rd do not cease, for His mercies are endless.
 [https://torahapp.org/share/book/Lamentations/r/3:23](https://torahapp.org/share/book/Lamentations/r/3:23)
 
 
-חֲדָשִׁים֙ לַבְּקָרִ֔ים רַבָּ֖ה אֱמוּנָתֶֽךָ׃{ס}
+חֲדָשִׁים֙ לַבְּקָרִ֔ים רַבָּ֖ה אֱמוּנָתֶֽךָ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1375,7 +1375,7 @@ They renew themselves every morning; great is Your trust [(to fulfill Your assur
 [https://torahapp.org/share/book/Lamentations/r/3:24](https://torahapp.org/share/book/Lamentations/r/3:24)
 
 
-חֶלְקִ֤י יְהֹוָה֙ אָמְרָ֣ה נַפְשִׁ֔י עַל־כֵּ֖ן אוֹחִ֥יל לֽוֹ׃{ס}
+חֶלְקִ֤י יְהֹוָה֙ אָמְרָ֣ה נַפְשִׁ֔י עַל־כֵּ֖ן אוֹחִ֥יל לֽוֹ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1395,7 +1395,7 @@ The L-rd is my portion, my soul has said; and, therefore, I shall trust in Him.
 [https://torahapp.org/share/book/Lamentations/r/3:25](https://torahapp.org/share/book/Lamentations/r/3:25)
 
 
-ט֤וֹב יְהֹוָה֙ לְקֹוָ֔ו לְנֶ֖פֶשׁ תִּדְרְשֶֽׁנּוּ׃{ס}
+ט֤וֹב יְהֹוָה֙ לְקֹוָ֔ו לְנֶ֖פֶשׁ תִּדְרְשֶֽׁנּוּ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1415,7 +1415,7 @@ The L-rd is good to those who hope in him, to the soul that seeks Him.
 [https://torahapp.org/share/book/Lamentations/r/3:26](https://torahapp.org/share/book/Lamentations/r/3:26)
 
 
-ט֤וֹב וְיָחִיל֙ וְדוּמָ֔ם לִתְשׁוּעַ֖ת יְהֹוָֽה׃{ס}
+ט֤וֹב וְיָחִיל֙ וְדוּמָ֔ם לִתְשׁוּעַ֖ת יְהֹוָֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1435,7 +1435,7 @@ It is good that one hope and await the salvation of the L-rd.
 [https://torahapp.org/share/book/Lamentations/r/3:27](https://torahapp.org/share/book/Lamentations/r/3:27)
 
 
-ט֣וֹב לַגֶּ֔בֶר כִּֽי־יִשָּׂ֥א עֹ֖ל בִּנְעוּרָֽיו׃{ס}
+ט֣וֹב לַגֶּ֔בֶר כִּֽי־יִשָּׂ֥א עֹ֖ל בִּנְעוּרָֽיו׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1455,7 +1455,7 @@ It is good for a man that he bear the yoke in his youth.
 [https://torahapp.org/share/book/Lamentations/r/3:28](https://torahapp.org/share/book/Lamentations/r/3:28)
 
 
-יֵשֵׁ֤ב בָּדָד֙ וְיִדֹּ֔ם כִּ֥י נָטַ֖ל עָלָֽיו׃{ס}
+יֵשֵׁ֤ב בָּדָד֙ וְיִדֹּ֔ם כִּ֥י נָטַ֖ל עָלָֽיו׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1475,7 +1475,7 @@ Let him [(the mourner)] sit alone and await [(reprieve)], for He has imposed [th
 [https://torahapp.org/share/book/Lamentations/r/3:29](https://torahapp.org/share/book/Lamentations/r/3:29)
 
 
-יִתֵּ֤ן בֶּֽעָפָר֙ פִּ֔יהוּ אוּלַ֖י יֵ֥שׁ תִּקְוָֽה׃{ס}
+יִתֵּ֤ן בֶּֽעָפָר֙ פִּ֔יהוּ אוּלַ֖י יֵ֥שׁ תִּקְוָֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1495,7 +1495,7 @@ Let him place his mouth in the dust; perhaps there is hope.
 [https://torahapp.org/share/book/Lamentations/r/3:30](https://torahapp.org/share/book/Lamentations/r/3:30)
 
 
-יִתֵּ֧ן לְמַכֵּ֛הוּ לֶ֖חִי יִשְׂבַּ֥ע בְּחֶרְפָּֽה׃{ס}
+יִתֵּ֧ן לְמַכֵּ֛הוּ לֶ֖חִי יִשְׂבַּ֥ע בְּחֶרְפָּֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1515,7 +1515,7 @@ Let him give his cheek to his smiter; let him take his fill of insult.
 [https://torahapp.org/share/book/Lamentations/r/3:31](https://torahapp.org/share/book/Lamentations/r/3:31)
 
 
-כִּ֣י לֹ֥א יִזְנַ֛ח לְעוֹלָ֖ם אֲדֹנָֽי׃{ס}
+כִּ֣י לֹ֥א יִזְנַ֛ח לְעוֹלָ֖ם אֲדֹנָֽי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1535,7 +1535,7 @@ For the L-rd does not abandon (one) forever.
 [https://torahapp.org/share/book/Lamentations/r/3:32](https://torahapp.org/share/book/Lamentations/r/3:32)
 
 
-כִּ֣י אִם־הוֹגָ֔ה וְרִחַ֖ם כְּרֹ֥ב חֲסָדָֽיו׃{ס}
+כִּ֣י אִם־הוֹגָ֔ה וְרִחַ֖ם כְּרֹ֥ב חֲסָדָֽיו׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1555,7 +1555,7 @@ For if he sorrows [(over his sin)], He will pity (him) in the abundance of His l
 [https://torahapp.org/share/book/Lamentations/r/3:33](https://torahapp.org/share/book/Lamentations/r/3:33)
 
 
-כִּ֣י לֹ֤א עִנָּה֙ מִלִּבּ֔וֹ וַיַּגֶּ֖ה בְּנֵי־אִֽישׁ׃{ס}
+כִּ֣י לֹ֤א עִנָּה֙ מִלִּבּ֔וֹ וַיַּגֶּ֖ה בְּנֵי־אִֽישׁ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1575,7 +1575,7 @@ For He does not afflict (men) from His heart [i.e., from His will] and cause men
 [https://torahapp.org/share/book/Lamentations/r/3:34](https://torahapp.org/share/book/Lamentations/r/3:34)
 
 
-לְדַכֵּא֙ תַּ֣חַת רַגְלָ֔יו כֹּ֖ל אֲסִ֥ירֵי אָֽרֶץ׃{ס}
+לְדַכֵּא֙ תַּ֣חַת רַגְלָ֔יו כֹּ֖ל אֲסִ֥ירֵי אָֽרֶץ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1595,7 +1595,7 @@ To crush under foot all the prisoners of the earth,
 [https://torahapp.org/share/book/Lamentations/r/3:35](https://torahapp.org/share/book/Lamentations/r/3:35)
 
 
-לְהַטּוֹת֙ מִשְׁפַּט־גָּ֔בֶר נֶ֖גֶד פְּנֵ֥י עֶלְיֽוֹן׃{ס}
+לְהַטּוֹת֙ מִשְׁפַּט־גָּ֔בֶר נֶ֖גֶד פְּנֵ֥י עֶלְיֽוֹן׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1615,7 +1615,7 @@ to turn aside a man's judgment before the face of the Most High,
 [https://torahapp.org/share/book/Lamentations/r/3:36](https://torahapp.org/share/book/Lamentations/r/3:36)
 
 
-לְעַוֵּ֤ת אָדָם֙ בְּרִיב֔וֹ אֲדֹנָ֖י לֹ֥א רָאָֽה׃{ס}
+לְעַוֵּ֤ת אָדָם֙ בְּרִיב֔וֹ אֲדֹנָ֖י לֹ֥א רָאָֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1635,7 +1635,7 @@ to subvert a man in his quarrel — the L-rd does not countenance [such things].
 [https://torahapp.org/share/book/Lamentations/r/3:37](https://torahapp.org/share/book/Lamentations/r/3:37)
 
 
-מִ֣י זֶ֤ה אָמַר֙ וַתֶּ֔הִי אֲדֹנָ֖י לֹ֥א צִוָּֽה׃{ס}
+מִ֣י זֶ֤ה אָמַר֙ וַתֶּ֔הִי אֲדֹנָ֖י לֹ֥א צִוָּֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1655,7 +1655,7 @@ Who is he that says, and it comes to pass, when the Lord commands it not?
 [https://torahapp.org/share/book/Lamentations/r/3:38](https://torahapp.org/share/book/Lamentations/r/3:38)
 
 
-מִפִּ֤י עֶלְיוֹן֙ לֹ֣א תֵצֵ֔א הָרָע֖וֹת וְהַטּֽוֹב׃{ס}
+מִפִּ֤י עֶלְיוֹן֙ לֹ֣א תֵצֵ֔א הָרָע֖וֹת וְהַטּֽוֹב׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1675,7 +1675,7 @@ Out of the mouth of the most High do not both good and evil come?
 [https://torahapp.org/share/book/Lamentations/r/3:39](https://torahapp.org/share/book/Lamentations/r/3:39)
 
 
-מַה־יִּתְאוֹנֵן֙ אָדָ֣ם חָ֔י גֶּ֖בֶר עַל־חֲטָאָֽו׃{ס}
+מַה־יִּתְאוֹנֵן֙ אָדָ֣ם חָ֔י גֶּ֖בֶר עַל־חֲטָאָֽו׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1695,7 +1695,7 @@ What, then, should a living man complain of? — [Each] man [should complain] of
 [https://torahapp.org/share/book/Lamentations/r/3:40](https://torahapp.org/share/book/Lamentations/r/3:40)
 
 
-נַחְפְּשָׂ֤ה דְרָכֵ֙ינוּ֙ וְֽנַחְקֹ֔רָה וְנָשׁ֖וּבָה עַד־יְהֹוָֽה׃{ס}
+נַחְפְּשָׂ֤ה דְרָכֵ֙ינוּ֙ וְֽנַחְקֹ֔רָה וְנָשׁ֖וּבָה עַד־יְהֹוָֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1715,7 +1715,7 @@ Let us seek out our ways and search them out, and let us return to the L-rd!
 [https://torahapp.org/share/book/Lamentations/r/3:41](https://torahapp.org/share/book/Lamentations/r/3:41)
 
 
-נִשָּׂ֤א לְבָבֵ֙נוּ֙ אֶל־כַּפָּ֔יִם אֶל־אֵ֖ל בַּשָּׁמָֽיִם׃{ס}
+נִשָּׂ֤א לְבָבֵ֙נוּ֙ אֶל־כַּפָּ֔יִם אֶל־אֵ֖ל בַּשָּׁמָֽיִם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1735,7 +1735,7 @@ Let us lift up our hearts [(in contrition)] with our palms [(in prayer)] to the 
 [https://torahapp.org/share/book/Lamentations/r/3:42](https://torahapp.org/share/book/Lamentations/r/3:42)
 
 
-נַ֤חְנוּ פָשַׁ֙עְנוּ֙ וּמָרִ֔ינוּ אַתָּ֖ה לֹ֥א סָלָֽחְתָּ׃{ס}
+נַ֤חְנוּ פָשַׁ֙עְנוּ֙ וּמָרִ֔ינוּ אַתָּ֖ה לֹ֥א סָלָֽחְתָּ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1755,7 +1755,7 @@ We have offended and rebelled [(as is our way)], [but] You have not forgiven [(a
 [https://torahapp.org/share/book/Lamentations/r/3:43](https://torahapp.org/share/book/Lamentations/r/3:43)
 
 
-סַכּ֤וֹתָה בָאַף֙ וַֽתִּרְדְּפֵ֔נוּ הָרַ֖גְתָּ לֹ֥א חָמָֽלְתָּ׃{ס}
+סַכּ֤וֹתָה בָאַף֙ וַֽתִּרְדְּפֵ֔נוּ הָרַ֖גְתָּ לֹ֥א חָמָֽלְתָּ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1775,7 +1775,7 @@ You have covered [Yourself] with wrath [(as a partition between You and us)] and
 [https://torahapp.org/share/book/Lamentations/r/3:44](https://torahapp.org/share/book/Lamentations/r/3:44)
 
 
-סַכּ֤וֹתָה בֶֽעָנָן֙ לָ֔ךְ מֵעֲב֖וֹר תְּפִלָּֽה׃{ס}
+סַכּ֤וֹתָה בֶֽעָנָן֙ לָ֔ךְ מֵעֲב֖וֹר תְּפִלָּֽה׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1795,7 +1795,7 @@ You have covered Yourself with a cloud against the passing of prayer.
 [https://torahapp.org/share/book/Lamentations/r/3:45](https://torahapp.org/share/book/Lamentations/r/3:45)
 
 
-סְחִ֧י וּמָא֛וֹס תְּשִׂימֵ֖נוּ בְּקֶ֥רֶב הָעַמִּֽים׃{ס}
+סְחִ֧י וּמָא֛וֹס תְּשִׂימֵ֖נוּ בְּקֶ֥רֶב הָעַמִּֽים׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1815,7 +1815,7 @@ Repulsive and loathsome have You rendered us in the midst of the peoples.
 [https://torahapp.org/share/book/Lamentations/r/3:46](https://torahapp.org/share/book/Lamentations/r/3:46)
 
 
-פָּצ֥וּ עָלֵ֛ינוּ פִּיהֶ֖ם כׇּל־אֹיְבֵֽינוּ׃{ס}
+פָּצ֥וּ עָלֵ֛ינוּ פִּיהֶ֖ם כׇּל־אֹיְבֵֽינוּ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1835,7 +1835,7 @@ They have opened their mouths against us, all of our foes.
 [https://torahapp.org/share/book/Lamentations/r/3:47](https://torahapp.org/share/book/Lamentations/r/3:47)
 
 
-פַּ֧חַד וָפַ֛חַת הָ֥יָה לָ֖נוּ הַשֵּׁ֥את וְהַשָּֽׁבֶר׃{ס}
+פַּ֧חַד וָפַ֛חַת הָ֥יָה לָ֖נוּ הַשֵּׁ֥את וְהַשָּֽׁבֶר׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1855,7 +1855,7 @@ Fear and, [(when we fled from it,)] the pit [(into which we fell)] are come upon
 [https://torahapp.org/share/book/Lamentations/r/3:48](https://torahapp.org/share/book/Lamentations/r/3:48)
 
 
-פַּלְגֵי־מַ֙יִם֙ תֵּרַ֣ד עֵינִ֔י עַל־שֶׁ֖בֶר בַּת־עַמִּֽי׃{ס}
+פַּלְגֵי־מַ֙יִם֙ תֵּרַ֣ד עֵינִ֔י עַל־שֶׁ֖בֶר בַּת־עַמִּֽי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1875,7 +1875,7 @@ Streams of water shall my eye shed over the destruction of the daughter of my pe
 [https://torahapp.org/share/book/Lamentations/r/3:49](https://torahapp.org/share/book/Lamentations/r/3:49)
 
 
-עֵינִ֧י נִגְּרָ֛ה וְלֹ֥א תִדְמֶ֖ה מֵאֵ֥ין הֲפֻגֽוֹת׃{ס}
+עֵינִ֧י נִגְּרָ֛ה וְלֹ֥א תִדְמֶ֖ה מֵאֵ֥ין הֲפֻגֽוֹת׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1895,7 +1895,7 @@ My eye shall flow and not be still, without surcease,
 [https://torahapp.org/share/book/Lamentations/r/3:50](https://torahapp.org/share/book/Lamentations/r/3:50)
 
 
-עַד־יַשְׁקִ֣יף וְיֵ֔רֶא יְהֹוָ֖ה מִשָּׁמָֽיִם׃{ס}
+עַד־יַשְׁקִ֣יף וְיֵ֔רֶא יְהֹוָ֖ה מִשָּׁמָֽיִם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1915,7 +1915,7 @@ until the L-rd look and behold from heaven.
 [https://torahapp.org/share/book/Lamentations/r/3:51](https://torahapp.org/share/book/Lamentations/r/3:51)
 
 
-עֵינִי֙ עֽוֹלְלָ֣ה לְנַפְשִׁ֔י מִכֹּ֖ל בְּנ֥וֹת עִירִֽי׃{ס}
+עֵינִי֙ עֽוֹלְלָ֣ה לְנַפְשִׁ֔י מִכֹּ֖ל בְּנ֥וֹת עִירִֽי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1935,7 +1935,7 @@ My eye has disfigured my face [with ceaseless weeping] more than all the daughte
 [https://torahapp.org/share/book/Lamentations/r/3:52](https://torahapp.org/share/book/Lamentations/r/3:52)
 
 
-צ֥וֹד צָד֛וּנִי כַּצִּפּ֖וֹר אֹיְבַ֥י חִנָּֽם׃{ס}
+צ֥וֹד צָד֛וּנִי כַּצִּפּ֖וֹר אֹיְבַ֥י חִנָּֽם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1955,7 +1955,7 @@ They hunted me as a bird, my foes — in vain.
 [https://torahapp.org/share/book/Lamentations/r/3:53](https://torahapp.org/share/book/Lamentations/r/3:53)
 
 
-צָֽמְת֤וּ בַבּוֹר֙ חַיָּ֔י וַיַּדּוּ־אֶ֖בֶן בִּֽי׃{ס}
+צָֽמְת֤וּ בַבּוֹר֙ חַיָּ֔י וַיַּדּוּ־אֶ֖בֶן בִּֽי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1975,7 +1975,7 @@ They bound my life in the pit [(in the prison-house)], and [(that not sufficing 
 [https://torahapp.org/share/book/Lamentations/r/3:54](https://torahapp.org/share/book/Lamentations/r/3:54)
 
 
-צָֽפוּ־מַ֥יִם עַל־רֹאשִׁ֖י אָמַ֥רְתִּי נִגְזָֽרְתִּי׃{ס}
+צָֽפוּ־מַ֥יִם עַל־רֹאשִׁ֖י אָמַ֥רְתִּי נִגְזָֽרְתִּי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1995,7 +1995,7 @@ Waters flowed over my head; I said: I am cut off [(from life)].
 [https://torahapp.org/share/book/Lamentations/r/3:55](https://torahapp.org/share/book/Lamentations/r/3:55)
 
 
-קָרָ֤אתִי שִׁמְךָ֙ יְהֹוָ֔ה מִבּ֖וֹר תַּחְתִּיּֽוֹת׃{ס}
+קָרָ֤אתִי שִׁמְךָ֙ יְהֹוָ֔ה מִבּ֖וֹר תַּחְתִּיּֽוֹת׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2015,7 +2015,7 @@ I called Your name, O L-rd, from the nethermost pit.
 [https://torahapp.org/share/book/Lamentations/r/3:56](https://torahapp.org/share/book/Lamentations/r/3:56)
 
 
-קוֹלִ֖י שָׁמָ֑עְתָּ אַל־תַּעְלֵ֧ם אׇזְנְךָ֛ לְרַוְחָתִ֖י לְשַׁוְעָתִֽי׃{ס}
+קוֹלִ֖י שָׁמָ֑עְתָּ אַל־תַּעְלֵ֧ם אׇזְנְךָ֛ לְרַוְחָתִ֖י לְשַׁוְעָתִֽי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2035,7 +2035,7 @@ You heard my voice; deaden not Your ear to my sigh, to my cry.
 [https://torahapp.org/share/book/Lamentations/r/3:57](https://torahapp.org/share/book/Lamentations/r/3:57)
 
 
-קָרַ֙בְתָּ֙ בְּי֣וֹם אֶקְרָאֶ֔ךָּ אָמַ֖רְתָּ אַל־תִּירָֽא׃{ס}
+קָרַ֙בְתָּ֙ בְּי֣וֹם אֶקְרָאֶ֔ךָּ אָמַ֖רְתָּ אַל־תִּירָֽא׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2055,7 +2055,7 @@ Thou didst draw near in the day that I called upon Thee: Thou didst say,
 [https://torahapp.org/share/book/Lamentations/r/3:58](https://torahapp.org/share/book/Lamentations/r/3:58)
 
 
-רַ֧בְתָּ אֲדֹנָ֛י רִיבֵ֥י נַפְשִׁ֖י גָּאַ֥לְתָּ חַיָּֽי׃{ס}
+רַ֧בְתָּ אֲדֹנָ֛י רִיבֵ֥י נַפְשִׁ֖י גָּאַ֥לְתָּ חַיָּֽי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2075,7 +2075,7 @@ Fear not. O Lord, Thou hast pleaded the causes of my soul; Thou hast redeemed my
 [https://torahapp.org/share/book/Lamentations/r/3:59](https://torahapp.org/share/book/Lamentations/r/3:59)
 
 
-רָאִ֤יתָה יְהֹוָה֙ עַוָּ֣תָתִ֔י שׇׁפְטָ֖ה מִשְׁפָּטִֽי׃{ס}
+רָאִ֤יתָה יְהֹוָה֙ עַוָּ֣תָתִ֔י שׇׁפְטָ֖ה מִשְׁפָּטִֽי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2095,7 +2095,7 @@ You have seen, O L-rd, how I am wronged. Judge my cause [(as You did in the past
 [https://torahapp.org/share/book/Lamentations/r/3:60](https://torahapp.org/share/book/Lamentations/r/3:60)
 
 
-רָאִ֙יתָה֙ כׇּל־נִקְמָתָ֔ם כׇּל־מַחְשְׁבֹתָ֖ם לִֽי׃{ס}
+רָאִ֙יתָה֙ כׇּל־נִקְמָתָ֔ם כׇּל־מַחְשְׁבֹתָ֖ם לִֽי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2115,7 +2115,7 @@ You have seen all their revenge, all their thoughts against me.
 [https://torahapp.org/share/book/Lamentations/r/3:61](https://torahapp.org/share/book/Lamentations/r/3:61)
 
 
-שָׁמַ֤עְתָּ חֶרְפָּתָם֙ יְהֹוָ֔ה כׇּל־מַחְשְׁבֹתָ֖ם עָלָֽי׃{ס}
+שָׁמַ֤עְתָּ חֶרְפָּתָם֙ יְהֹוָ֔ה כׇּל־מַחְשְׁבֹתָ֖ם עָלָֽי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2135,7 +2135,7 @@ You have heard their insults, O L-rd, all their thoughts against me,
 [https://torahapp.org/share/book/Lamentations/r/3:62](https://torahapp.org/share/book/Lamentations/r/3:62)
 
 
-שִׂפְתֵ֤י קָמַי֙ וְהֶגְיוֹנָ֔ם עָלַ֖י כׇּל־הַיּֽוֹם׃{ס}
+שִׂפְתֵ֤י קָמַי֙ וְהֶגְיוֹנָ֔ם עָלַ֖י כׇּל־הַיּֽוֹם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2155,7 +2155,7 @@ the lips of those who rose against me, and their muttering against me all the da
 [https://torahapp.org/share/book/Lamentations/r/3:63](https://torahapp.org/share/book/Lamentations/r/3:63)
 
 
-שִׁבְתָּ֤ם וְקִֽימָתָם֙ הַבִּ֔יטָה אֲנִ֖י מַנְגִּינָתָֽם׃{ס}
+שִׁבְתָּ֤ם וְקִֽימָתָם֙ הַבִּ֔יטָה אֲנִ֖י מַנְגִּינָתָֽם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2175,7 +2175,7 @@ Behold their sitting down and their rising up — I am their song.
 [https://torahapp.org/share/book/Lamentations/r/3:64](https://torahapp.org/share/book/Lamentations/r/3:64)
 
 
-תָּשִׁ֨יב לָהֶ֥ם גְּמ֛וּל יְהֹוָ֖ה כְּמַעֲשֵׂ֥ה יְדֵיהֶֽם׃{ס}
+תָּשִׁ֨יב לָהֶ֥ם גְּמ֛וּל יְהֹוָ֖ה כְּמַעֲשֵׂ֥ה יְדֵיהֶֽם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2195,7 +2195,7 @@ Render them their recompense, O L-rd, according to the work of their hands.
 [https://torahapp.org/share/book/Lamentations/r/3:65](https://torahapp.org/share/book/Lamentations/r/3:65)
 
 
-תִּתֵּ֤ן לָהֶם֙ מְגִנַּת־לֵ֔ב תַּאֲלָֽתְךָ֖ לָהֶֽם׃{ס}
+תִּתֵּ֤ן לָהֶם֙ מְגִנַּת־לֵ֔ב תַּאֲלָֽתְךָ֖ לָהֶֽם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2215,7 +2215,7 @@ Give them breaking of heart; [cast] Your curse upon them!
 [https://torahapp.org/share/book/Lamentations/r/3:66](https://torahapp.org/share/book/Lamentations/r/3:66)
 
 
-תִּרְדֹּ֤ף בְּאַף֙ וְתַשְׁמִידֵ֔ם מִתַּ֖חַת שְׁמֵ֥י יְהֹוָֽה׃{פ}
+תִּרְדֹּ֤ף בְּאַף֙ וְתַשְׁמִידֵ֔ם מִתַּ֖חַת שְׁמֵ֥י יְהֹוָֽה׃ {פ}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2238,7 +2238,7 @@ Pursue (them) in wrath and wipe them out from under the heavens of the L-rd!
 [https://torahapp.org/share/book/Lamentations/r/4:1](https://torahapp.org/share/book/Lamentations/r/4:1)
 
 
-אֵיכָה֙ יוּעַ֣ם זָהָ֔ב יִשְׁנֶ֖א הַכֶּ֣תֶם הַטּ֑וֹב תִּשְׁתַּפֵּ֙כְנָה֙ אַבְנֵי־קֹ֔דֶשׁ בְּרֹ֖אשׁ כׇּל־חוּצֽוֹת׃{ס}
+אֵיכָה֙ יוּעַ֣ם זָהָ֔ב יִשְׁנֶ֖א הַכֶּ֣תֶם הַטּ֑וֹב תִּשְׁתַּפֵּ֙כְנָה֙ אַבְנֵי־קֹ֔דֶשׁ בְּרֹ֖אשׁ כׇּל־חוּצֽוֹת׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2258,7 +2258,7 @@ How is the gold [(the face of King Yoshiyahu, which glowed like gold)] dulled! [
 [https://torahapp.org/share/book/Lamentations/r/4:2](https://torahapp.org/share/book/Lamentations/r/4:2)
 
 
-בְּנֵ֤י צִיּוֹן֙ הַיְקָרִ֔ים הַמְסֻלָּאִ֖ים בַּפָּ֑ז אֵיכָ֤ה נֶחְשְׁבוּ֙ לְנִבְלֵי־חֶ֔רֶשׂ מַעֲשֵׂ֖ה יְדֵ֥י יוֹצֵֽר׃{ס}
+בְּנֵ֤י צִיּוֹן֙ הַיְקָרִ֔ים הַמְסֻלָּאִ֖ים בַּפָּ֑ז אֵיכָ֤ה נֶחְשְׁבוּ֙ לְנִבְלֵי־חֶ֔רֶשׂ מַעֲשֵׂ֖ה יְדֵ֥י יוֹצֵֽר׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2278,7 +2278,7 @@ The precious sons of Zion, valued as fine gold — how are they become as earthe
 [https://torahapp.org/share/book/Lamentations/r/4:3](https://torahapp.org/share/book/Lamentations/r/4:3)
 
 
-גַּם־[תַּנִּים֙] (תנין) חָ֣לְצוּ שַׁ֔ד הֵינִ֖יקוּ גּוּרֵיהֶ֑ן בַּת־עַמִּ֣י לְאַכְזָ֔ר (כי ענים) [כַּיְעֵינִ֖ים] בַּמִּדְבָּֽר׃{ס}
+גַּם־[תַּנִּים֙] (תנין) חָ֣לְצוּ שַׁ֔ד הֵינִ֖יקוּ גּוּרֵיהֶ֑ן בַּת־עַמִּ֣י לְאַכְזָ֔ר (כי ענים) [כַּיְעֵינִ֖ים] בַּמִּדְבָּֽר׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2298,7 +2298,7 @@ Even the jackals draw out the breast; they give suck to their young ones. The da
 [https://torahapp.org/share/book/Lamentations/r/4:4](https://torahapp.org/share/book/Lamentations/r/4:4)
 
 
-דָּבַ֨ק לְשׁ֥וֹן יוֹנֵ֛ק אֶל־חִכּ֖וֹ בַּצָּמָ֑א עֽוֹלָלִים֙ שָׁ֣אֲלוּ לֶ֔חֶם פֹּרֵ֖שׂ אֵ֥ין לָהֶֽם׃{ס}
+דָּבַ֨ק לְשׁ֥וֹן יוֹנֵ֛ק אֶל־חִכּ֖וֹ בַּצָּמָ֑א עֽוֹלָלִים֙ שָׁ֣אֲלוּ לֶ֔חֶם פֹּרֵ֖שׂ אֵ֥ין לָהֶֽם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2318,7 +2318,7 @@ The tongue of the nursing child cleaves to its palate in thirst. Young children 
 [https://torahapp.org/share/book/Lamentations/r/4:5](https://torahapp.org/share/book/Lamentations/r/4:5)
 
 
-הָאֹֽכְלִים֙ לְמַ֣עֲדַנִּ֔ים נָשַׁ֖מּוּ בַּחוּצ֑וֹת הָאֱמֻנִים֙ עֲלֵ֣י תוֹלָ֔ע חִבְּק֖וּ אַשְׁפַּתּֽוֹת׃{ס}
+הָאֹֽכְלִים֙ לְמַ֣עֲדַנִּ֔ים נָשַׁ֖מּוּ בַּחוּצ֑וֹת הָאֱמֻנִים֙ עֲלֵ֣י תוֹלָ֔ע חִבְּק֖וּ אַשְׁפַּתּֽוֹת׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2338,7 +2338,7 @@ Those who were fed on delicacies expired in the streets. Those who were reared i
 [https://torahapp.org/share/book/Lamentations/r/4:6](https://torahapp.org/share/book/Lamentations/r/4:6)
 
 
-וַיִּגְדַּל֙ עֲוֺ֣ן בַּת־עַמִּ֔י מֵֽחַטַּ֖את סְדֹ֑ם הַֽהֲפוּכָ֣ה כְמוֹ־רָ֔גַע וְלֹא־חָ֥לוּ בָ֖הּ יָדָֽיִם׃{ס}
+וַיִּגְדַּל֙ עֲוֺ֣ן בַּת־עַמִּ֔י מֵֽחַטַּ֖את סְדֹ֑ם הַֽהֲפוּכָ֣ה כְמוֹ־רָ֔גַע וְלֹא־חָ֥לוּ בָ֖הּ יָדָֽיִם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2358,7 +2358,7 @@ And the transgression of the daughter of my people [(judging from the severity a
 [https://torahapp.org/share/book/Lamentations/r/4:7](https://torahapp.org/share/book/Lamentations/r/4:7)
 
 
-זַכּ֤וּ נְזִירֶ֙יהָ֙ מִשֶּׁ֔לֶג צַח֖וּ מֵחָלָ֑ב אָ֤דְמוּ עֶ֙צֶם֙ מִפְּנִינִ֔ים סַפִּ֖יר גִּזְרָתָֽם׃{ס}
+זַכּ֤וּ נְזִירֶ֙יהָ֙ מִשֶּׁ֔לֶג צַח֖וּ מֵחָלָ֑ב אָ֤דְמוּ עֶ֙צֶם֙ מִפְּנִינִ֔ים סַפִּ֖יר גִּזְרָתָֽם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2378,7 +2378,7 @@ Her [(Jerusalem's)] Nazirites were purer than snow, whiter than milk, ruddier th
 [https://torahapp.org/share/book/Lamentations/r/4:8](https://torahapp.org/share/book/Lamentations/r/4:8)
 
 
-חָשַׁ֤ךְ מִשְּׁחוֹר֙ תׇּֽאֳרָ֔ם לֹ֥א נִכְּר֖וּ בַּחוּצ֑וֹת צָפַ֤ד עוֹרָם֙ עַל־עַצְמָ֔ם יָבֵ֖שׁ הָיָ֥ה כָעֵֽץ׃{ס}
+חָשַׁ֤ךְ מִשְּׁחוֹר֙ תׇּֽאֳרָ֔ם לֹ֥א נִכְּר֖וּ בַּחוּצ֑וֹת צָפַ֤ד עוֹרָם֙ עַל־עַצְמָ֔ם יָבֵ֖שׁ הָיָ֥ה כָעֵֽץ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2398,7 +2398,7 @@ now their visage is blacker than coal; they are not known in the streets: their 
 [https://torahapp.org/share/book/Lamentations/r/4:9](https://torahapp.org/share/book/Lamentations/r/4:9)
 
 
-טוֹבִ֤ים הָיוּ֙ חַלְלֵי־חֶ֔רֶב מֵֽחַלְלֵ֖י רָעָ֑ב שֶׁ֣הֵ֤ם יָזֻ֙בוּ֙ מְדֻקָּרִ֔ים מִתְּנוּבֹ֖ת שָׂדָֽי׃{ס}
+טוֹבִ֤ים הָיוּ֙ חַלְלֵי־חֶ֔רֶב מֵֽחַלְלֵ֖י רָעָ֑ב שֶׁ֣הֵ֤ם יָזֻ֙בוּ֙ מְדֻקָּרִ֔ים מִתְּנוּבֹ֖ת שָׂדָֽי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2418,7 +2418,7 @@ More fortunate were those slain by the sword than those slain by hunger. For the
 [https://torahapp.org/share/book/Lamentations/r/4:10](https://torahapp.org/share/book/Lamentations/r/4:10)
 
 
-יְדֵ֗י נָשִׁים֙ רַחֲמָ֣נִיּ֔וֹת בִּשְּׁל֖וּ יַלְדֵיהֶ֑ן הָי֤וּ לְבָרוֹת֙ לָ֔מוֹ בְּשֶׁ֖בֶר בַּת־עַמִּֽי׃{ס}
+יְדֵ֗י נָשִׁים֙ רַחֲמָ֣נִיּ֔וֹת בִּשְּׁל֖וּ יַלְדֵיהֶ֑ן הָי֤וּ לְבָרוֹת֙ לָ֔מוֹ בְּשֶׁ֖בֶר בַּת־עַמִּֽי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2438,7 +2438,7 @@ The hands of merciful women boiled their children. They were a meal to them in t
 [https://torahapp.org/share/book/Lamentations/r/4:11](https://torahapp.org/share/book/Lamentations/r/4:11)
 
 
-כִּלָּ֤ה יְהֹוָה֙ אֶת־חֲמָת֔וֹ שָׁפַ֖ךְ חֲר֣וֹן אַפּ֑וֹ וַיַּצֶּת־אֵ֣שׁ בְּצִיּ֔וֹן וַתֹּ֖אכַל יְסֹדֹתֶֽיהָ׃{ס}
+כִּלָּ֤ה יְהֹוָה֙ אֶת־חֲמָת֔וֹ שָׁפַ֖ךְ חֲר֣וֹן אַפּ֑וֹ וַיַּצֶּת־אֵ֣שׁ בְּצִיּ֔וֹן וַתֹּ֖אכַל יְסֹדֹתֶֽיהָ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2458,7 +2458,7 @@ The L-rd has consummated His wrath [(which burned in Him for many years)]. He ha
 [https://torahapp.org/share/book/Lamentations/r/4:12](https://torahapp.org/share/book/Lamentations/r/4:12)
 
 
-לֹ֤א הֶאֱמִ֙ינוּ֙ מַלְכֵי־אֶ֔רֶץ (וכל) [כֹּ֖ל] יֹשְׁבֵ֣י תֵבֵ֑ל כִּ֤י יָבֹא֙ צַ֣ר וְאוֹיֵ֔ב בְּשַׁעֲרֵ֖י יְרוּשָׁלָֽ͏ִם׃{ס}
+לֹ֤א הֶאֱמִ֙ינוּ֙ מַלְכֵי־אֶ֔רֶץ (וכל) [כֹּ֖ל] יֹשְׁבֵ֣י תֵבֵ֑ל כִּ֤י יָבֹא֙ צַ֣ר וְאוֹיֵ֔ב בְּשַׁעֲרֵ֖י יְרוּשָׁלָֽ͏ִם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2478,7 +2478,7 @@ The kings of the earth could not believe, and all the inhabitants of the world, 
 [https://torahapp.org/share/book/Lamentations/r/4:13](https://torahapp.org/share/book/Lamentations/r/4:13)
 
 
-מֵֽחַטֹּ֣אות נְבִיאֶ֔יהָ עֲוֺנֹ֖ת כֹּהֲנֶ֑יהָ הַשֹּׁפְכִ֥ים בְּקִרְבָּ֖הּ דַּ֥ם צַדִּיקִֽים׃{ס}
+מֵֽחַטֹּ֣אות נְבִיאֶ֔יהָ עֲוֺנֹ֖ת כֹּהֲנֶ֑יהָ הַשֹּׁפְכִ֥ים בְּקִרְבָּ֖הּ דַּ֥ם צַדִּיקִֽים׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2498,7 +2498,7 @@ Because of the sins of her prophets, the transgressions of her priests, the spil
 [https://torahapp.org/share/book/Lamentations/r/4:14](https://torahapp.org/share/book/Lamentations/r/4:14)
 
 
-נָע֤וּ עִוְרִים֙ בַּֽחוּצ֔וֹת נְגֹֽאֲל֖וּ בַּדָּ֑ם בְּלֹ֣א יֽוּכְל֔וּ יִגְּע֖וּ בִּלְבֻשֵׁיהֶֽם׃{ס}
+נָע֤וּ עִוְרִים֙ בַּֽחוּצ֔וֹת נְגֹֽאֲל֖וּ בַּדָּ֑ם בְּלֹ֣א יֽוּכְל֔וּ יִגְּע֖וּ בִּלְבֻשֵׁיהֶֽם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2518,7 +2518,7 @@ The blind wandered in the streets, smeared with the blood [(of the slain, on whi
 [https://torahapp.org/share/book/Lamentations/r/4:15](https://torahapp.org/share/book/Lamentations/r/4:15)
 
 
-ס֣וּרוּ טָמֵ֞א קָ֣רְאוּ לָ֗מוֹ ס֤וּרוּ ס֙וּרוּ֙ אַל־תִּגָּ֔עוּ כִּ֥י נָצ֖וּ גַּם־נָ֑עוּ אָֽמְרוּ֙ בַּגּוֹיִ֔ם לֹ֥א יוֹסִ֖פוּ לָגֽוּר׃{ס}
+ס֣וּרוּ טָמֵ֞א קָ֣רְאוּ לָ֗מוֹ ס֤וּרוּ ס֙וּרוּ֙ אַל־תִּגָּ֔עוּ כִּ֥י נָצ֖וּ גַּם־נָ֑עוּ אָֽמְרוּ֙ בַּגּוֹיִ֔ם לֹ֥א יוֹסִ֖פוּ לָגֽוּר׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2538,7 +2538,7 @@ Away! unclean ones, they cried out to them. Away! Away! do not touch. For they w
 [https://torahapp.org/share/book/Lamentations/r/4:16](https://torahapp.org/share/book/Lamentations/r/4:16)
 
 
-פְּנֵ֤י יְהֹוָה֙ חִלְּקָ֔ם לֹ֥א יוֹסִ֖יף לְהַבִּיטָ֑ם פְּנֵ֤י כֹהֲנִים֙ לֹ֣א נָשָׂ֔אוּ (זקנים) [וּזְקֵנִ֖ים] לֹ֥א חָנָֽנוּ׃{ס}
+פְּנֵ֤י יְהֹוָה֙ חִלְּקָ֔ם לֹ֥א יוֹסִ֖יף לְהַבִּיטָ֑ם פְּנֵ֤י כֹהֲנִים֙ לֹ֣א נָשָׂ֔אוּ (זקנים) [וּזְקֵנִ֖ים] לֹ֥א חָנָֽנוּ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2558,7 +2558,7 @@ The face [(of wrath)] of the L-rd has divided them [(among the nations)]. He wil
 [https://torahapp.org/share/book/Lamentations/r/4:17](https://torahapp.org/share/book/Lamentations/r/4:17)
 
 
-(עודינה) [עוֹדֵ֙ינוּ֙] תִּכְלֶ֣ינָה עֵינֵ֔ינוּ אֶל־עֶזְרָתֵ֖נוּ הָ֑בֶל בְּצִפִּיָּתֵ֣נוּ צִפִּ֔ינוּ אֶל־גּ֖וֹי לֹ֥א יוֹשִֽׁעַ׃{ס}
+(עודינה) [עוֹדֵ֙ינוּ֙] תִּכְלֶ֣ינָה עֵינֵ֔ינוּ אֶל־עֶזְרָתֵ֖נוּ הָ֑בֶל בְּצִפִּיָּתֵ֣נוּ צִפִּ֔ינוּ אֶל־גּ֖וֹי לֹ֥א יוֹשִֽׁעַ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2578,7 +2578,7 @@ As for us, our eyes do yet fail for our vain help: in our watching we have watch
 [https://torahapp.org/share/book/Lamentations/r/4:18](https://torahapp.org/share/book/Lamentations/r/4:18)
 
 
-צָד֣וּ צְעָדֵ֔ינוּ מִלֶּ֖כֶת בִּרְחֹבֹתֵ֑ינוּ קָרַ֥ב קִצֵּ֛נוּ מָלְא֥וּ יָמֵ֖ינוּ כִּי־בָ֥א קִצֵּֽנוּ׃{ס}
+צָד֣וּ צְעָדֵ֔ינוּ מִלֶּ֖כֶת בִּרְחֹבֹתֵ֑ינוּ קָרַ֥ב קִצֵּ֛נוּ מָלְא֥וּ יָמֵ֖ינוּ כִּי־בָ֥א קִצֵּֽנוּ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2598,7 +2598,7 @@ They [(our enemies)] spied out our steps against walking in our broad places. Ou
 [https://torahapp.org/share/book/Lamentations/r/4:19](https://torahapp.org/share/book/Lamentations/r/4:19)
 
 
-קַלִּ֤ים הָיוּ֙ רֹדְפֵ֔ינוּ מִנִּשְׁרֵ֖י שָׁמָ֑יִם עַל־הֶהָרִ֣ים דְּלָקֻ֔נוּ בַּמִּדְבָּ֖ר אָ֥רְבוּ לָֽנוּ׃{ס}
+קַלִּ֤ים הָיוּ֙ רֹדְפֵ֔ינוּ מִנִּשְׁרֵ֖י שָׁמָ֑יִם עַל־הֶהָרִ֣ים דְּלָקֻ֔נוּ בַּמִּדְבָּ֖ר אָ֥רְבוּ לָֽנוּ׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2618,7 +2618,7 @@ Swifter were our pursuers than the eagles in the heavens. On the mountains they 
 [https://torahapp.org/share/book/Lamentations/r/4:20](https://torahapp.org/share/book/Lamentations/r/4:20)
 
 
-ר֤וּחַ אַפֵּ֙ינוּ֙ מְשִׁ֣יחַ יְהֹוָ֔ה נִלְכַּ֖ד בִּשְׁחִיתוֹתָ֑ם אֲשֶׁ֣ר אָמַ֔רְנוּ בְּצִלּ֖וֹ נִֽחְיֶ֥ה בַגּוֹיִֽם׃{ס}
+ר֤וּחַ אַפֵּ֙ינוּ֙ מְשִׁ֣יחַ יְהֹוָ֔ה נִלְכַּ֖ד בִּשְׁחִיתוֹתָ֑ם אֲשֶׁ֣ר אָמַ֔רְנוּ בְּצִלּ֖וֹ נִֽחְיֶ֥ה בַגּוֹיִֽם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2638,7 +2638,7 @@ The breath of our nostrils, the anointed of the L-rd [(King Yoshiyahu, viz. II C
 [https://torahapp.org/share/book/Lamentations/r/4:21](https://torahapp.org/share/book/Lamentations/r/4:21)
 
 
-שִׂ֤ישִׂי וְשִׂמְחִי֙ בַּת־אֱד֔וֹם (יושבתי) [יוֹשֶׁ֖בֶת] בְּאֶ֣רֶץ ע֑וּץ גַּם־עָלַ֙יִךְ֙ תַּעֲבׇר־כּ֔וֹס תִּשְׁכְּרִ֖י וְתִתְעָרִֽי׃{ס}
+שִׂ֤ישִׂי וְשִׂמְחִי֙ בַּת־אֱד֔וֹם (יושבתי) [יוֹשֶׁ֖בֶת] בְּאֶ֣רֶץ ע֑וּץ גַּם־עָלַ֙יִךְ֙ תַּעֲבׇר־כּ֔וֹס תִּשְׁכְּרִ֖י וְתִתְעָרִֽי׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2658,7 +2658,7 @@ Rejoice and be glad, O daughter of Edom, that dwellest in the land of ῾Uż; th
 [https://torahapp.org/share/book/Lamentations/r/4:22](https://torahapp.org/share/book/Lamentations/r/4:22)
 
 
-תַּם־עֲוֺנֵךְ֙ בַּת־צִיּ֔וֹן לֹ֥א יוֹסִ֖יף לְהַגְלוֹתֵ֑ךְ פָּקַ֤ד עֲוֺנֵךְ֙ בַּת־אֱד֔וֹם גִּלָּ֖ה עַל־חַטֹּאתָֽיִךְ׃{פ}
+תַּם־עֲוֺנֵךְ֙ בַּת־צִיּ֔וֹן לֹ֥א יוֹסִ֖יף לְהַגְלוֹתֵ֑ךְ פָּקַ֤ד עֲוֺנֵךְ֙ בַּת־אֱד֔וֹם גִּלָּ֖ה עַל־חַטֹּאתָֽיִךְ׃ {פ}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -3021,7 +3021,7 @@ For this [(what follows)] our heart was afflicted; for these our eyes were darke
 [https://torahapp.org/share/book/Lamentations/r/5:18](https://torahapp.org/share/book/Lamentations/r/5:18)
 
 
-עַ֤ל הַר־צִיּוֹן֙ שֶׁשָּׁמֵ֔ם שׁוּעָלִ֖ים הִלְּכוּ־בֽוֹ׃{פ}
+עַ֤ל הַר־צִיּוֹן֙ שֶׁשָּׁמֵ֔ם שׁוּעָלִ֖ים הִלְּכוּ־בֽוֹ׃ {פ}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -3081,7 +3081,7 @@ Why [then] should You forget us eternally, forsake us everlastingly? [(Did You n
 [https://torahapp.org/share/book/Lamentations/r/5:21](https://torahapp.org/share/book/Lamentations/r/5:21)
 
 
-הֲשִׁיבֵ֨נוּ יְהֹוָ֤ה׀אֵלֶ֙יךָ֙ (ונשוב) [וְֽנָשׁ֔וּבָה] חַדֵּ֥שׁ יָמֵ֖ינוּ כְּקֶֽדֶם׃
+הֲשִׁיבֵ֨נוּ יְהֹוָ֤ה ׀ אֵלֶ֙יךָ֙ (ונשוב) [וְֽנָשׁ֔וּבָה] חַדֵּ֥שׁ יָמֵ֖ינוּ כְּקֶֽדֶם׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**

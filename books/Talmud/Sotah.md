@@ -1912,7 +1912,7 @@ The Gemara answers: Nevertheless, this *a fortiori* inference is not applicable 
 **מַתְנִי׳** וְאֵלּוּ אֲסוּרוֹת מִלֶּאֱכוֹל בִּתְרוּמָה: הָאוֹמֶרֶת ״טְמֵאָה אֲנִי לָךְ״, וְשֶׁבָּאוּ עֵדִים שֶׁהִיא טְמֵאָה, וְהָאוֹמֶרֶת ״אֵינִי שׁוֹתָה״, וְשֶׁבַּעְלָהּ אֵינוֹ רוֹצֶה לְהַשְׁקוֹתָהּ, וְשֶׁבַּעְלָהּ בָּא עָלֶיהָ בַּדֶּרֶךְ.
 
 
-**MISHNA:** **And these** are women who, despite being married to priests, **are prohibited from partaking of *teruma*** due to suspicion of adultery: A woman **who says** to her husband: **I am defiled to you,** i.e., she admitted to having committed adultery with another man; **and** in a case **where witnesses came** forth and testified **that she is defiled; and** a woman **who says** after a warning and seclusion: **I will not drink** the bitter water of a *sota*; **and** in a case **where her husband does not want to force her to drink** the water even after she secluded herself with another man after his warning; **and** in a case **where her husband engaged in sexual intercourse with her on the way** to bringing her to the Temple to drink the bitter water, as in such a case the water will not be effective in evaluating whether she was unfaithful, due to the husband’s own prohibited act.
+**MISHNA: And these** are women who, despite being married to priests, **are prohibited from partaking of *teruma*** due to suspicion of adultery: A woman **who says** to her husband: **I am defiled to you,** i.e., she admitted to having committed adultery with another man; **and** in a case **where witnesses came** forth and testified **that she is defiled; and** a woman **who says** after a warning and seclusion: **I will not drink** the bitter water of a *sota*; **and** in a case **where her husband does not want to force her to drink** the water even after she secluded herself with another man after his warning; **and** in a case **where her husband engaged in sexual intercourse with her on the way** to bringing her to the Temple to drink the bitter water, as in such a case the water will not be effective in evaluating whether she was unfaithful, due to the husband’s own prohibited act.
 
 
 ###### Sotah 6a:10
@@ -1923,7 +1923,7 @@ The Gemara answers: Nevertheless, this *a fortiori* inference is not applicable 
 **גְּמָ׳** אָמַר רַב עַמְרָם: הָא מִילְּתָא אֲמַר לַן רַב שֵׁשֶׁת, וְאַנְהַר לַן עַיְינִין מִמַּתְנִיתִין: סוֹטָה שֶׁיֵּשׁ לָהּ עֵדִים בִּמְדִינַת הַיָּם — אֵין הַמַּיִם בּוֹדְקִין אוֹתָהּ. מַאי טַעְמָא? דְּאָמַר קְרָא ״וְנִסְתְּרָה וְהִיא נִטְמָאָה וְעֵד אֵין בָּהּ״, דְּלֵיכָּא דְּיָדַע בָּהּ. לְאַפּוֹקֵי הָא, דְּהָא אִיכָּא דְּיָדַע בָּהּ.
 
 
-**GEMARA:** **Rav Amram says: Rav Sheshet told us this matter, and he enlightened our eyes for us** by citing support for his statement **from the mishna:** In the case of **a *sota*** for **whom there are witnesses concerning her in a country overseas,** who can testify that she engaged in sexual intercourse, **the** bitter **water** of a *sota* **does not evaluate** whether or not **she** was unfaithful. Although she committed adultery, the water evaluates her fidelity only when there is no possibility of proving her guilt in court. **What is the reason** for this? It is **as the verse states:** “And a man lie with her carnally, and it was hidden from the eyes of her husband, **and she was defiled secretly, and there was no witness against her”** (Numbers 5:13). This indicates that the bitter water is given only **when there is no** one **who knows about her** action, **to the exclusion** of the case **of this** woman who is not given the bitter water, **as there are** those **who know about her.**
+**GEMARA: Rav Amram says: Rav Sheshet told us this matter, and he enlightened our eyes for us** by citing support for his statement **from the mishna:** In the case of **a *sota*** for **whom there are witnesses concerning her in a country overseas,** who can testify that she engaged in sexual intercourse, **the** bitter **water** of a *sota* **does not evaluate** whether or not **she** was unfaithful. Although she committed adultery, the water evaluates her fidelity only when there is no possibility of proving her guilt in court. **What is the reason** for this? It is **as the verse states:** “And a man lie with her carnally, and it was hidden from the eyes of her husband, **and she was defiled secretly, and there was no witness against her”** (Numbers 5:13). This indicates that the bitter water is given only **when there is no** one **who knows about her** action, **to the exclusion** of the case **of this** woman who is not given the bitter water, **as there are** those **who know about her.**
 
 
 ###### Sotah 6a:11
@@ -2928,7 +2928,7 @@ Rav Huna **said to him: You learned** the answer to this dilemma in a *baraita* 
 **גְּמָ׳** אָמַר רַב יוֹסֵף: אַף עַל גַּב דְּמִדָּה בְּטֵילָה, בַּמִּדָּה לֹא בָּטֵיל.
 
 
-**GEMARA:** **Rav Yosef says: Although the measure** with regard to court-imposed capital punishment **has ceased,** as there is no court today empowered to adjudicate and apply corporal punishment, punishment that is suitable to be applied **with a measure** by God **has not ceased,** as a person is punished by Heaven in accordance with his sin.
+**GEMARA: Rav Yosef says: Although the measure** with regard to court-imposed capital punishment **has ceased,** as there is no court today empowered to adjudicate and apply corporal punishment, punishment that is suitable to be applied **with a measure** by God **has not ceased,** as a person is punished by Heaven in accordance with his sin.
 
 
 ###### Sotah 8b:13
@@ -3286,7 +3286,7 @@ The mishna continues: **And the same** is so **with regard to the** reward of **
 **גְּמָ׳** תָּנוּ רַבָּנַן: שִׁמְשׁוֹן בְּעֵינָיו מָרַד, שֶׁנֶּאֱמַר: ״וַיֹּאמֶר שִׁמְשׁוֹן אֶל אָבִיו אוֹתָהּ קַח לִי כִּי הִיא יָשְׁרָה בְעֵינָי״ — לְפִיכָךְ נִקְּרוּ פְּלִשְׁתִּים אֶת עֵינָיו, שֶׁנֶּאֱמַר: ״וַיֹּאחֲזוּהוּ פְלִשְׁתִּים וַיְנַקְּרוּ אֶת עֵינָיו״.
 
 
-**GEMARA:** **The Sages taught** (*Tosefta* 3:15): **Samson rebelled with his eyes, as it is stated:** “Then his father and his mother said to him: Is there never a woman among the daughters of your brethren, or among all my people, that you go out to take a wife of the uncircumcised Philistines? **And Samson said to his father: Get her for me; for she is pleasant in my eyes”** (Judges 14:3). **Therefore, the Philistines gouged out his eyes, as it is stated: “And the Philistines laid hold on him, and put out his eyes”** (Judges 16:21).
+**GEMARA: The Sages taught** (*Tosefta* 3:15): **Samson rebelled with his eyes, as it is stated:** “Then his father and his mother said to him: Is there never a woman among the daughters of your brethren, or among all my people, that you go out to take a wife of the uncircumcised Philistines? **And Samson said to his father: Get her for me; for she is pleasant in my eyes”** (Judges 14:3). **Therefore, the Philistines gouged out his eyes, as it is stated: “And the Philistines laid hold on him, and put out his eyes”** (Judges 16:21).
 
 
 ###### Sotah 9b:12
@@ -5532,7 +5532,7 @@ The mishna lists differences between this meal-offering and other meal-offerings
 **גְּמָ׳** תַּנְיָא, אַבָּא חָנִין אוֹמֵר מִשּׁוּם רַבִּי אֱלִיעֶזֶר: [וְכׇל כָּךְ לָמָּה —] כְּדֵי לְיַגְּעָהּ, כְּדֵי שֶׁתַּחֲזוֹר בָּהּ. אִם כָּכָה חָסָה תּוֹרָה עַל עוֹבְרֵי רְצוֹנוֹ, קַל וָחוֹמֶר עַל עוֹשֵׂי רְצוֹנוֹ.
 
 
-**GEMARA:** **It is taught** in a *baraita* that **Abba Ḥanin says in the name of Rabbi Eliezer: And why** is **so much** done to her? It is **in order to fatigue her, so that she will retract** and confess her guilt and be spared death. And **if the Torah is so protective of those who transgress His will,** i.e., the *sota*, who secluded herself with the man she was warned against, then by ***a fortiori*** inference He is protective **of those who do His will.**
+**GEMARA: It is taught** in a *baraita* that **Abba Ḥanin says in the name of Rabbi Eliezer: And why** is **so much** done to her? It is **in order to fatigue her, so that she will retract** and confess her guilt and be spared death. And **if the Torah is so protective of those who transgress His will,** i.e., the *sota*, who secluded herself with the man she was warned against, then by ***a fortiori*** inference He is protective **of those who do His will.**
 
 
 ###### Sotah 14a:16
@@ -6507,7 +6507,7 @@ The Gemara answers: **Just as we find in every instance** that the **facilitatin
 **מַתְנִי׳** בָּא לוֹ לִכְתּוֹב אֶת הַמְּגִילָּה, מֵאֵיזֶה מָקוֹם הוּא כּוֹתֵב?
 
 
-**MISHNA:** **When** the priest **comes to write the scroll** of the *sota* that is to be placed in the water, **from what place** in the Torah passage concerning the *sota* (Numbers 5:11–31) **does he write?**
+**MISHNA: When** the priest **comes to write the scroll** of the *sota* that is to be placed in the water, **from what place** in the Torah passage concerning the *sota* (Numbers 5:11–31) **does he write?**
 
 
 ###### Sotah 17a:2
@@ -6562,7 +6562,7 @@ He starts **from** the verse: **“If no man has lain** with you, and if you hav
 **גְּמָ׳** בְּמַאי קָא מִיפַּלְגִי? בְּהַאי קְרָא קָמִיפַּלְגִי: ״וְכָתַב אֶת הָאָלוֹת הָאֵלֶּה הַכֹּהֵן בַּסֵּפֶר״.
 
 
-**GEMARA:** **With regard to what** issue **do** the Sages in the mishna **disagree?** What is the source of their disagreement? **They disagree concerning the** proper interpretation of the **verse: “And the priest shall write these [*ha’eleh*] curses [*et ha’alot*] in a scroll”** (Numbers 5:23).
+**GEMARA: With regard to what** issue **do** the Sages in the mishna **disagree?** What is the source of their disagreement? **They disagree concerning the** proper interpretation of the **verse: “And the priest shall write these [*ha’eleh*] curses [*et ha’alot*] in a scroll”** (Numbers 5:23).
 
 
 ###### Sotah 17a:7
@@ -6807,7 +6807,7 @@ It is **because sky-blue** dye **is similar** in its color **to the sea, and the
 **גְּמָ׳** אָמַר רָבָא: מְגִילַּת סוֹטָה שֶׁכְּתָבָהּ בַּלַּיְלָה — פְּסוּלָה. מַאי טַעְמָא — אָתְיָא ״תּוֹרָה״ ״תּוֹרָה״. כְּתִיב הָכָא: ״וְעָשָׂה לָהּ הַכֹּהֵן אֵת כׇּל הַתּוֹרָה הַזֹּאת״, וּכְתִיב הָתָם: ״עַל פִּי הַתּוֹרָה אֲשֶׁר יוֹרוּךָ וְעַל הַמִּשְׁפָּט״, מָה מִשְׁפָּט בַּיּוֹם — אַף מְגִילַּת סוֹטָה בַּיּוֹם.
 
 
-**GEMARA:** **Rava says: A scroll of a *sota* that one wrote at night is unfit. What is the reason** for this? It is **derived** by verbal analogy between one instance of the word **“law”** and another instance of the word **“law.” It is written here,** with regard to a *sota*: **“And the priest shall execute upon her all this law”** (Numbers 5:30), **and it is written there,** with regard to judgment: **“According to the law, which they shall teach you, and according to the judgment,** which they shall tell you” (Deuteronomy 17:11). **Just as judgment** may be done only **by day, so too the scroll of a *sota*** may be written only **by day.**
+**GEMARA: Rava says: A scroll of a *sota* that one wrote at night is unfit. What is the reason** for this? It is **derived** by verbal analogy between one instance of the word **“law”** and another instance of the word **“law.” It is written here,** with regard to a *sota*: **“And the priest shall execute upon her all this law”** (Numbers 5:30), **and it is written there,** with regard to judgment: **“According to the law, which they shall teach you, and according to the judgment,** which they shall tell you” (Deuteronomy 17:11). **Just as judgment** may be done only **by day, so too the scroll of a *sota*** may be written only **by day.**
 
 
 ###### Sotah 17b:4
@@ -6986,7 +6986,7 @@ The Gemara asks: **What are the circumstances** of **an oath that has a curse wi
 **מַתְנִי׳** עַל מָה הִיא אוֹמֶרֶת ״אָמֵן״ ״אָמֵן״ — אָמֵן עַל הָאָלָה, אָמֵן עַל הַשְּׁבוּעָה. אָמֵן מֵאִישׁ זֶה, אָמֵן מֵאִישׁ אַחֵר. אָמֵן שֶׁלֹּא שָׂטִיתִי אֲרוּסָה וּנְשׂוּאָה
 
 
-**MISHNA:** **With regard to what does she say: “Amen, amen”** (Number 5:22), twice, as recorded in the verse? The mishna explains that it includes of the following: **Amen on the curse,** as she accepts the curse upon herself if she is guilty, and **amen on the oath,** as she declares that she is not defiled. She states: **Amen** if I committed adultery **with this man** about whom I was warned, **amen** if I committed adultery **with another man. Amen that I did not stray** when I was **betrothed nor** after I was **married,**
+**MISHNA: With regard to what does she say: “Amen, amen”** (Number 5:22), twice, as recorded in the verse? The mishna explains that it includes of the following: **Amen on the curse,** as she accepts the curse upon herself if she is guilty, and **amen on the oath,** as she declares that she is not defiled. She states: **Amen** if I committed adultery **with this man** about whom I was warned, **amen** if I committed adultery **with another man. Amen that I did not stray** when I was **betrothed nor** after I was **married,**
 
 
 
@@ -7055,7 +7055,7 @@ Similarly, if a husband divorced his wife, and while divorced **she secluded her
 **גְּמָ׳** אָמַר רַב הַמְנוּנָא: שׁוֹמֶרֶת יָבָם שֶׁזִּינְּתָה — אֲסוּרָה לִיבָמָהּ. מִמַּאי — מִדְּקָתָנֵי שׁוֹמֶרֶת יָבָם וּכְנוּסָה.
 
 
-**GEMARA:** **Rav Hamnuna says:** In the case of **a widow awaiting her *yavam* who committed adultery, she** becomes **forbidden to her *yavam*. From where** is this derived? It is **from** the fact **that** the mishna **teaches: Nor as a widow waiting for my *yavam*** to perform levirate marriage, **nor** when **married** through levirate marriage.
+**GEMARA: Rav Hamnuna says:** In the case of **a widow awaiting her *yavam* who committed adultery, she** becomes **forbidden to her *yavam*. From where** is this derived? It is **from** the fact **that** the mishna **teaches: Nor as a widow waiting for my *yavam*** to perform levirate marriage, **nor** when **married** through levirate marriage.
 
 
 ###### Sotah 18b:7
@@ -7275,7 +7275,7 @@ The opinions are justified as follows: **The first *tanna* holds** that the phra
 **הָיָה נוֹטֵל** אֶת מִנְחָתָהּ מִתּוֹךְ כְּפִיפָה מִצְרִית, וְנוֹתְנָהּ לְתוֹךְ כְּלִי שָׁרֵת, וְנוֹתְנָהּ עַל יָדָהּ, וְכֹהֵן מַנִּיחַ יָדוֹ מִתַּחְתֶּיהָ וּמְנִיפָהּ. הֵנִיף וְהִגִּישׁ, קָמַץ וְהִקְטִיר, וְהַשְּׁאָר נֶאֱכָל לַכֹּהֲנִים.
 
 
-**MISHNA:** **He would take her meal-offering out of** the **Egyptian wicker basket** made of palm leaves in which it was lying **and would put it into a service vessel and** then **place it on her hand. And** the **priest** would then **place his hand underneath hers and wave it** together with her. The priest **waved** it **and brought** it **near** to the southwest corner of the altar, **removed a handful** from it, **and burned** the handful; **and the remainder was eaten by the priests.**
+**MISHNA: He would take her meal-offering out of** the **Egyptian wicker basket** made of palm leaves in which it was lying **and would put it into a service vessel and** then **place it on her hand. And** the **priest** would then **place his hand underneath hers and wave it** together with her. The priest **waved** it **and brought** it **near** to the southwest corner of the altar, **removed a handful** from it, **and burned** the handful; **and the remainder was eaten by the priests.**
 
 
 ###### Sotah 19a:8
@@ -7297,7 +7297,7 @@ The priest **would force** the woman **to drink** the bitter water of a *sota*, 
 **גְּמָ׳** אֲמַר לֵיהּ רַבִּי אֶלְעָזָר לְרַבִּי יֹאשִׁיָּה דְּדָרֵיהּ: לָא תֵּיתֵב אַכַּרְעָךְ עַד דִּמְפָרְשַׁתְּ לָהּ לְהָא מִילְּתָא: מִנַּיִן לְמִנְחַת סוֹטָה שֶׁטְּעוּנָה תְּנוּפָה? מְנָא לַן?! ״וְהֵנִיף״ כְּתִיב בַּהּ! בִּבְעָלִים, מְנָלַן?
 
 
-**GEMARA:** **Rabbi Elazar said to Rabbi Yoshiya of his generation,** i.e., his contemporary: **You shall not sit on your feet until you explain this matter** to me: **From where** is it derived that **the meal-offering of a *sota* requires waving?** The Gemara expresses surprise at the question: **From where do we** derive this? It is explicitly **written with regard to** the meal-offering of a *sota*: “And the priest shall take the meal-offering of jealousy out of the woman’s hand, **and shall wave** the meal-offering before the Lord, and bring it unto the altar” (Numbers 5:25). Rather, the question is as follows: **From where do we** derive that the waving is performed **by the owner,** i.e., the woman, and not only by the priest?
+**GEMARA: Rabbi Elazar said to Rabbi Yoshiya of his generation,** i.e., his contemporary: **You shall not sit on your feet until you explain this matter** to me: **From where** is it derived that **the meal-offering of a *sota* requires waving?** The Gemara expresses surprise at the question: **From where do we** derive this? It is explicitly **written with regard to** the meal-offering of a *sota*: “And the priest shall take the meal-offering of jealousy out of the woman’s hand, **and shall wave** the meal-offering before the Lord, and bring it unto the altar” (Numbers 5:25). Rather, the question is as follows: **From where do we** derive that the waving is performed **by the owner,** i.e., the woman, and not only by the priest?
 
 
 ###### Sotah 19a:10
@@ -7611,7 +7611,7 @@ The mishna limits the scope of the previous statement: **If she has merit, it de
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל מִשּׁוּם רַבִּי מֵאִיר: כְּשֶׁהָיִיתִי לָמֵד תּוֹרָה אֵצֶל רַבִּי עֲקִיבָא, הָיִיתִי מֵטִיל קַנְקַנְתּוֹם לְתוֹךְ הַדְּיוֹ, וְלֹא אָמַר לִי דָּבָר. כְּשֶׁבָּאתִי אֵצֶל רַבִּי יִשְׁמָעֵאל, אָמַר לִי: בְּנִי מָה מְלַאכְתֶּךָ? אָמַרְתִּי לוֹ: לַבְלָר אֲנִי. אָמַר לִי: בְּנִי, הֱוֵי זָהִיר, שֶׁמְּלַאכְתְּךָ מְלֶאכֶת שָׁמַיִם הִיא, שֶׁמָּא תַּחְסִיר אוֹת אַחַת אוֹ תֹּתִיר אוֹת אַחַת, נִמְצֵאתָ אַתָּה מַחְרִיב אֶת כָּל הָעוֹלָם כֻּלּוֹ.
 
 
-**GEMARA:** **Rav Yehuda says** that **Shmuel says in the name of Rabbi Meir: When I was studying Torah before Rabbi Akiva,** as his disciple, **I used to put iron sulfate into the ink** with which I wrote Torah scrolls, **and he did not say anything to me** in protest. Afterward, **when I came** to learn Torah **before Rabbi Yishmael, he said to me: My son, what is your vocation? I said to him: I am a scribe [*lavlar*]** who writes Torah scrolls. **He said to me: My son, be careful** in your work, **as your work is the work of Heaven, lest you omit a single letter** from the Torah scroll **or add a single letter,** and in this **you are found to be destroying the entire world** if the mistake alters the meaning of the verse and results in blasphemy.
+**GEMARA: Rav Yehuda says** that **Shmuel says in the name of Rabbi Meir: When I was studying Torah before Rabbi Akiva,** as his disciple, **I used to put iron sulfate into the ink** with which I wrote Torah scrolls, **and he did not say anything to me** in protest. Afterward, **when I came** to learn Torah **before Rabbi Yishmael, he said to me: My son, what is your vocation? I said to him: I am a scribe [*lavlar*]** who writes Torah scrolls. **He said to me: My son, be careful** in your work, **as your work is the work of Heaven, lest you omit a single letter** from the Torah scroll **or add a single letter,** and in this **you are found to be destroying the entire world** if the mistake alters the meaning of the verse and results in blasphemy.
 
 
 ###### Sotah 20a:10
@@ -8385,7 +8385,7 @@ The *baraita* also includes in the list of pseudo-righteous people those who are
 **מַתְנִי׳** רַבִּי שִׁמְעוֹן אוֹמֵר: אֵין זְכוּת תּוֹלָה בְּמַיִם הַמָּרִים. וְאִם אַתָּה אוֹמֵר הַזְּכוּת תּוֹלָה בַּמַּיִם הַמְאָרְרִין — מַדְהֶה אַתָּה אֶת הַמַּיִם בִּפְנֵי כׇּל הַנָּשִׁים הַשּׁוֹתוֹת. וּמוֹצִיא אַתָּה שֵׁם רַע עַל הַטְּהוֹרוֹת שֶׁשָּׁתוּ, שֶׁאוֹמְרִים: טְמֵאוֹת הֵן, אֶלָּא שֶׁתָּלְתָה לָהֶן זְכוּת. רַבִּי אוֹמֵר: הַזְּכוּת תּוֹלָה בְּמַיִם הַמְאָרְרִים, וְאֵינָהּ יוֹלֶדֶת וְאֵינָהּ מַשְׁבַּחַת, אֶלָּא מִתְנַוְּונָה וְהוֹלֶכֶת, לְסוֹף הִיא מֵתָה בְּאוֹתָהּ מִיתָה.
 
 
-**MISHNA:** **Rabbi Shimon says: Merit does not delay** the punishment **of the bitter water** of a *sota*, **and if you say** that **merit does delay** the punishment **of the water that causes the curse,** as stated earlier by the Rabbis (20a), **you weaken [*madhe*]** the power of **the** bitter **water before all the women who drink** the water, who will no longer be afraid of it, as they will rely on their merit to save them. **And you defame the untainted women who drank** the water and survived, **as** people **say: They are defiled but** it is their **merit that delayed** the punishment **for them. Rabbi** Yehuda HaNasi **says: Merit delays** the punishment **of the water that causes the curse, but** a woman whose punishment is delayed **does not give birth and does not flourish; rather, she progressively deteriorates. Ultimately she dies by the same death** as a *sota* who dies immediately.
+**MISHNA: Rabbi Shimon says: Merit does not delay** the punishment **of the bitter water** of a *sota*, **and if you say** that **merit does delay** the punishment **of the water that causes the curse,** as stated earlier by the Rabbis (20a), **you weaken [*madhe*]** the power of **the** bitter **water before all the women who drink** the water, who will no longer be afraid of it, as they will rely on their merit to save them. **And you defame the untainted women who drank** the water and survived, **as** people **say: They are defiled but** it is their **merit that delayed** the punishment **for them. Rabbi** Yehuda HaNasi **says: Merit delays** the punishment **of the water that causes the curse, but** a woman whose punishment is delayed **does not give birth and does not flourish; rather, she progressively deteriorates. Ultimately she dies by the same death** as a *sota* who dies immediately.
 
 
 ###### Sotah 22b:8
@@ -8476,7 +8476,7 @@ The **daughter of a priest may become impure** with impurity imparted **by a cor
 **גְּמָ׳** תָּנוּ רַבָּנַן: כׇּל הַנְּשׂוּאוֹת לַכְּהוּנָּה מִנְחוֹתֵיהֶן נִשְׂרָפוֹת. כֵּיצַד? כֹּהֶנֶת לְוִיָּה וְיִשְׂרְאֵלִית שֶׁנִּשֵּׂאת לְכֹהֵן — אֵין מִנְחָתָהּ נֶאֱכֶלֶת, מִפְּנֵי שֶׁיֵּשׁ לוֹ חֵלֶק בָּהּ. וְאֵינָהּ עוֹלָה כָּלִיל — מִפְּנֵי שֶׁיֵּשׁ לָהּ חֵלֶק בָּהּ. אֶלָּא — הַקּוֹמֶץ קָרֵב בְּעַצְמוֹ, וְהַשִּׁירַיִם קְרֵיבִין בְּעַצְמָן.
 
 
-**GEMARA:** **The Sages taught** (*Tosefta* 2:6): **All** the women **who are married into the priesthood, their meal-offerings are burned. How so?** With regard to **the daughter of a priest,** or **the daughter of a Levite or an Israelite woman who is married to a priest, her meal-offering is not eaten due to** the fact **that** her father or husband, respectively, **has a share in** the meal-offering, and it is therefore treated as the meal-offering of a priest, which is not eaten. **But it is not completely burned** without removing a handful from it, as the Torah states with regard to the meal-offering of a priest, **due to** the fact **that she** also **has a share in it. Rather, the handful is sacrificed by itself, and the remainder** of the meal-offering **is sacrificed by itself.**
+**GEMARA: The Sages taught** (*Tosefta* 2:6): **All** the women **who are married into the priesthood, their meal-offerings are burned. How so?** With regard to **the daughter of a priest,** or **the daughter of a Levite or an Israelite woman who is married to a priest, her meal-offering is not eaten due to** the fact **that** her father or husband, respectively, **has a share in** the meal-offering, and it is therefore treated as the meal-offering of a priest, which is not eaten. **But it is not completely burned** without removing a handful from it, as the Torah states with regard to the meal-offering of a priest, **due to** the fact **that she** also **has a share in it. Rather, the handful is sacrificed by itself, and the remainder** of the meal-offering **is sacrificed by itself.**
 
 
 ###### Sotah 23a:8
@@ -9707,7 +9707,7 @@ The Gemara asks: **With regard to what do they disagree?** The Gemara answers: *
 **כְּשֵׁם שֶׁהַמַּיִם** בּוֹדְקִין אוֹתָהּ, כָּךְ הַמַּיִם בּוֹדְקִין אוֹתוֹ, שֶׁנֶּאֱמַר: ״וּבָאוּ״ ״וּבָאוּ״.
 
 
-**MISHNA:** **Just as the water evaluates her** fidelity, **so too, the water evaluates his,** i.e., her alleged paramour’s, involvement in the sin, **as it is stated: “And** the water that causes the curse **shall enter** into her” (Numbers 5:24), and it is stated again: **“And** the water that causes the curse **shall enter** into her and become bitter” (Numbers 5:27). It is derived from the double mention of the phrase “and…shall enter” that both the woman and her paramour are evaluated by the water.
+**MISHNA: Just as the water evaluates her** fidelity, **so too, the water evaluates his,** i.e., her alleged paramour’s, involvement in the sin, **as it is stated: “And** the water that causes the curse **shall enter** into her” (Numbers 5:24), and it is stated again: **“And** the water that causes the curse **shall enter** into her and become bitter” (Numbers 5:27). It is derived from the double mention of the phrase “and…shall enter” that both the woman and her paramour are evaluated by the water.
 
 
 ###### Sotah 27b:4
@@ -11389,7 +11389,7 @@ The Gemara poses a question on these two interpretations of the mishna: **And wh
 **אֵלּוּ נֶאֱמָרִין** בְּכׇל לָשׁוֹן: פָּרָשַׁת סוֹטָה, וּוִידּוּי מַעֲשֵׂר, קְרִיַּת שְׁמַע, וּתְפִלָּה, וּבִרְכַּת הַמָּזוֹן, וּשְׁבוּעַת הָעֵדוּת, וּשְׁבוּעַת הַפִּיקָּדוֹן.
 
 
-**MISHNA:** **These are recited in any language,** not specifically Hebrew: **The portion of** the warning and the oath administered by the priest to **a woman suspected by her husband of having been unfaithful [*sota*]; and the declaration of tithes,** which occurs after the third and the sixth years of the seven-year Sabbatical cycle, when one declares that he has given his tithes appropriately; ***Shema*; and** the *Amida* **prayer; and Grace after Meals; and an oath of testimony,** where one takes an oath that he does not have any testimony to provide on a given issue; **and an oath on a deposit,** where one takes an oath that he does not have possession of another’s deposit.
+**MISHNA: These are recited in any language,** not specifically Hebrew: **The portion of** the warning and the oath administered by the priest to **a woman suspected by her husband of having been unfaithful [*sota*]; and the declaration of tithes,** which occurs after the third and the sixth years of the seven-year Sabbatical cycle, when one declares that he has given his tithes appropriately; ***Shema*; and** the *Amida* **prayer; and Grace after Meals; and an oath of testimony,** where one takes an oath that he does not have any testimony to provide on a given issue; **and an oath on a deposit,** where one takes an oath that he does not have possession of another’s deposit.
 
 
 ###### Sotah 32a:6
@@ -11502,7 +11502,7 @@ to Gilgal **and slept in their** lodging **place.**
 **גְּמָ׳** פָּרָשַׁת סוֹטָה מְנָלַן? — דִּכְתִיב: ״וְאָמַר הַכֹּהֵן לָאִשָּׁה״ — בְּכׇל לָשׁוֹן שֶׁהוּא אוֹמֵר.
 
 
-**GEMARA:** **From where do we** derive that **the portion of** the warning and the oath administered by the priest to **a *sota*** can be recited in any language? **As it is written: “And the priest shall say to the woman”** (Numbers 5:21), which indicates: **In any language that he speaks.**
+**GEMARA: From where do we** derive that **the portion of** the warning and the oath administered by the priest to **a *sota*** can be recited in any language? **As it is written: “And the priest shall say to the woman”** (Numbers 5:21), which indicates: **In any language that he speaks.**
 
 
 ###### Sotah 32b:3
@@ -13179,7 +13179,7 @@ Years later, **when** Joseph **said to** Pharaoh: **“My father made me swear, 
 שִׁבְטוֹ שֶׁל בִּנְיָמִין וְיָרַד לַיָּם תְּחִילָּה, שֶׁנֶּאֱמַר: ״שָׁם בִּנְיָמִין צָעִיר רֹדֵם״, אַל תִּקְרֵי ״רֹדֵם״ אֶלָּא ״רָד יָם״. וְהָיוּ שָׂרֵי יְהוּדָה רוֹגְמִים אוֹתָם, שֶׁנֶּאֱמַר: ״שָׂרֵי יְהוּדָה רִגְמָתָם״.
 
 
-**the tribe of Benjamin and descended into the sea first, as it is stated: “There is Benjamin, the youngest, ruling them [*rodem*]”** (Psalms 68:28). **Do not read** it as: “**Ruling them [*rodem*]”; rather,** read it as: **Descending [*red*]** into the **sea** **[*yam*]. And the princes of** the tribe of **Judah were stoning them [*rogmim otam*]** for plunging in first and not in the proper order, **as it is stated** in the continuation of the verse: **“The princes of Judah, their council [*rigmatam*]”** (Psalms 68:28).
+**the tribe of Benjamin and descended into the sea first, as it is stated: “There is Benjamin, the youngest, ruling them [*rodem*]”** (Psalms 68:28). **Do not read** it as: “**Ruling them [*rodem*]”; rather,** read it as: **Descending [*red*]** into the **sea [*yam*]. And the princes of** the tribe of **Judah were stoning them [*rogmim otam*]** for plunging in first and not in the proper order, **as it is stated** in the continuation of the verse: **“The princes of Judah, their council [*rigmatam*]”** (Psalms 68:28).
 
 
 ###### Sotah 37a:2
@@ -13435,7 +13435,7 @@ One **might** have thought that **all of the blessings** should **precede the cu
 **מַתְנִי׳** בִּרְכַּת כֹּהֲנִים כֵּיצַד? בַּמְּדִינָה אוֹמֵר אוֹתָהּ שָׁלֹשׁ בְּרָכוֹת, וּבַמִּקְדָּשׁ בְּרָכָה אַחַת. בַּמִּקְדָּשׁ אוֹמֵר אֶת הַשֵּׁם
 
 
-**MISHNA:** **How** is **the Priestly Benediction** recited? **In the country,** i.e., outside the Temple, the priest **recites** the verses as **three blessings,** pausing between each verse while the people respond amen. **And in the Temple,** the priests recite all three verses as **one blessing,** after which the people respond: Blessed be the Lord, God, the God of Israel, from eternity to eternity, as is the customary response to blessings in the Temple. **In the Temple,** the priest **utters the name** of God
+**MISHNA: How** is **the Priestly Benediction** recited? **In the country,** i.e., outside the Temple, the priest **recites** the verses as **three blessings,** pausing between each verse while the people respond amen. **And in the Temple,** the priests recite all three verses as **one blessing,** after which the people respond: Blessed be the Lord, God, the God of Israel, from eternity to eternity, as is the customary response to blessings in the Temple. **In the Temple,** the priest **utters the name** of God
 
 
 
@@ -13460,7 +13460,7 @@ One **might** have thought that **all of the blessings** should **precede the cu
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״כֹּה תְבָרְכוּ״ — בִּלְשׁוֹן הַקּוֹדֶשׁ. אַתָּה אוֹמֵר בִּלְשׁוֹן הַקּוֹדֶשׁ, אוֹ אֵינוֹ אֶלָּא בְּכׇל לָשׁוֹן? נֶאֱמַר כָּאן ״כֹּה תְבָרְכוּ״, וְנֶאֱמַר לְהַלָּן ״אֵלֶּה יַעַמְדוּ לְבָרֵךְ אֶת הָעָם״. מָה לְהַלָּן בִּלְשׁוֹן הַקּוֹדֶשׁ, אַף כָּאן בִּלְשׁוֹן הַקּוֹדֶשׁ.
 
 
-**GEMARA:** **The Sages taught:** The mitzva given to the priests: **“So you shall bless** the children of Israel” (Numbers 6:23), is that they bless them **in the sacred tongue,** Hebrew. Do **you say** that the benediction must be recited **in the sacred tongue, or** perhaps it may be recited **in any language?** The *baraita* answers: **It is stated here,** with regard to the Priestly Benediction: **“So you shall bless,” and it is stated there,** with regard to the blessings and curses: **“These shall stand** on Mount Gerizim **to bless the people”** (Deuteronomy 27:12). There is a verbal analogy between these two usages of the word “bless”: **Just as there,** the blessings and curses were recited **in the sacred tongue,** as stated above (33a), **so too here,** the Priestly Benediction is recited **in the sacred tongue.**
+**GEMARA: The Sages taught:** The mitzva given to the priests: **“So you shall bless** the children of Israel” (Numbers 6:23), is that they bless them **in the sacred tongue,** Hebrew. Do **you say** that the benediction must be recited **in the sacred tongue, or** perhaps it may be recited **in any language?** The *baraita* answers: **It is stated here,** with regard to the Priestly Benediction: **“So you shall bless,” and it is stated there,** with regard to the blessings and curses: **“These shall stand** on Mount Gerizim **to bless the people”** (Deuteronomy 27:12). There is a verbal analogy between these two usages of the word “bless”: **Just as there,** the blessings and curses were recited **in the sacred tongue,** as stated above (33a), **so too here,** the Priestly Benediction is recited **in the sacred tongue.**
 
 
 ###### Sotah 38a:3
@@ -14267,7 +14267,7 @@ The Gemara asks: **And why** does the practice in the Temple differ **so much** 
 **מַתְנִי׳** בִּרְכוֹת כֹּהֵן גָּדוֹל כֵּיצַד? חַזַּן הַכְּנֶסֶת נוֹטֵל סֵפֶר תּוֹרָה וְנוֹתְנָהּ לוֹ לְרֹאשׁ הַכְּנֶסֶת, וְרֹאשׁ הַכְּנֶסֶת נוֹתְנָהּ לַסְּגָן, וְהַסְּגָן נוֹתְנָהּ לְכֹהֵן גָּדוֹל,
 
 
-**MISHNA:** **How** are **the blessings of the High Priest** recited on Yom Kippur? **The synagogue attendant takes a Torah scroll and gives it to the head of the synagogue** that stands on the Temple Mount, **and the head of the synagogue gives it to the deputy** High Priest, **and the deputy** High Priest **gives it to the High Priest.**
+**MISHNA: How** are **the blessings of the High Priest** recited on Yom Kippur? **The synagogue attendant takes a Torah scroll and gives it to the head of the synagogue** that stands on the Temple Mount, **and the head of the synagogue gives it to the deputy** High Priest, **and the deputy** High Priest **gives it to the High Priest.**
 
 
 ###### Sotah 40b:4
@@ -14512,7 +14512,7 @@ With regard to the end of the mishna, which states: **And the rest of the prayer
 **מַתְנִי׳** פָּרָשַׁת הַמֶּלֶךְ כֵּיצַד? מוֹצָאֵי יוֹם טוֹב הָרִאשׁוֹן שֶׁל חַג, בַּשְּׁמִינִי בְּמוֹצָאֵי שְׁבִיעִית, עוֹשִׂין לוֹ בִּימָה שֶׁל עֵץ בָּעֲזָרָה וְהוּא יוֹשֵׁב עָלֶיהָ, שֶׁנֶּאֱמַר: ״מִקֵּץ שֶׁבַע שָׁנִים בְּמֹעֵד וְגוֹ׳״.
 
 
-**MISHNA:** **How** is **the portion of** the Torah that is read by **the king** recited at the assembly, when all the Jewish people would assemble? At **the conclusion of the first day of the festival** of *Sukkot*, **on the eighth,** after **the conclusion of the Sabbatical Year, they make a wooden platform for** the king **in the** Temple **courtyard, and he sits on it, as it is stated: “At the end of every seven years, in the Festival** of the Sabbatical Year” (Deuteronomy 31:10).
+**MISHNA: How** is **the portion of** the Torah that is read by **the king** recited at the assembly, when all the Jewish people would assemble? At **the conclusion of the first day of the festival** of *Sukkot*, **on the eighth,** after **the conclusion of the Sabbatical Year, they make a wooden platform for** the king **in the** Temple **courtyard, and he sits on it, as it is stated: “At the end of every seven years, in the Festival** of the Sabbatical Year” (Deuteronomy 31:10).
 
 
 ###### Sotah 41a:16
@@ -15236,7 +15236,7 @@ The next verse states: **“And what man is there that has betrothed a wife,** a
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״וְדִבְּרוּ הַשֹּׁטְרִים״, יָכוֹל דְּבָרִים שֶׁל עַצְמָן? כְּשֶׁהוּא אוֹמֵר ״וְיָסְפוּ הַשֹּׁטְרִים״ — הֲרֵי דְּבָרִים שֶׁל עַצְמָן אָמוּר, הָא מָה אֲנִי מְקַיֵּים ״וְדִבְּרוּ הַשֹּׁטְרִים״ — בְּדִבְרֵי מְשׁוּחַ מִלְחָמָה הַכָּתוּב מְדַבֵּר. הָא כֵּיצַד? — כֹּהֵן מְדַבֵּר וְשׁוֹטֵר מַשְׁמִיעַ.
 
 
-**GEMARA:** **The Sages taught: “And the officers shall speak…**What man is there that has built a new house, and has not dedicated it? Let him go and return to his house, lest he die in the battle, and another man dedicate it” (Deuteronomy 20:5). One **might** have thought that they say **their own words** and that the priest does not issue these proclamations. However, **when it says: “And the officers shall** speak **further”** (Deuteronomy 20:8), **their own words are mentioned** only in this latter verse. Evidently, then, the priest is the speaker in the earlier verse. **How** then **do I realize** the meaning of: **“And the officers shall speak”** in the first verse? **The verse is speaking of the words of the** priest **anointed for war. How so? The priest speaks** in an undertone, **and an officer calls out** the priest’s words so that they are audible to the assembled.
+**GEMARA: The Sages taught: “And the officers shall speak…**What man is there that has built a new house, and has not dedicated it? Let him go and return to his house, lest he die in the battle, and another man dedicate it” (Deuteronomy 20:5). One **might** have thought that they say **their own words** and that the priest does not issue these proclamations. However, **when it says: “And the officers shall** speak **further”** (Deuteronomy 20:8), **their own words are mentioned** only in this latter verse. Evidently, then, the priest is the speaker in the earlier verse. **How** then **do I realize** the meaning of: **“And the officers shall speak”** in the first verse? **The verse is speaking of the words of the** priest **anointed for war. How so? The priest speaks** in an undertone, **and an officer calls out** the priest’s words so that they are audible to the assembled.
 
 
 ###### Sotah 43a:10
@@ -16406,7 +16406,7 @@ The Gemara asks: **However, if that is so,** if the word “*bah*” precludes a
 אַלְּמָה אָמַר רַב יְהוּדָה אָמַר רַב: הִנִּיחַ עָלֶיהָ עוּדָּה שֶׁל שַׂקִּין — פְּסוּלָה, וּבְעֶגְלָה עַד שֶׁתִּמְשׁוֹךְ! שָׁאנֵי פָּרָה, דְּיָלְפִינַן ״עֹל״ ״עֹל״ מֵעֶגְלָה.
 
 
-**Why,** then, does **Rav Yehuda say** that **Rav says:** If **he placed a bundle [*uda*] of sacks on** a red heifer**,**the heifer is immediately **disqualified** from being used as the red heifer; **and** as **for the heifer** whose neck is broken, it is not disqualified by such labor **until it pulls** and moves the burden, as the verse states: “That has not pulled a yoke” (Deuteronomy 21:3). Why does bearing the weight of the bundle disqualify the red heifer? The Gemara explains: The *halakha* with regard to the red **heifer is different, as we learn** by a verbal analogy between the word **“yoke”** used with regard to the red heifer and the word **“yoke”** used with regard **to** the **heifer** whose neck is broken that any labor disqualifies the former.
+**Why,** then, does **Rav Yehuda say** that **Rav says:** If **he placed a bundle [*uda*] of sacks on** a red heifer**,** the heifer is immediately **disqualified** from being used as the red heifer; **and** as **for the heifer** whose neck is broken, it is not disqualified by such labor **until it pulls** and moves the burden, as the verse states: “That has not pulled a yoke” (Deuteronomy 21:3). Why does bearing the weight of the bundle disqualify the red heifer? The Gemara explains: The *halakha* with regard to the red **heifer is different, as we learn** by a verbal analogy between the word **“yoke”** used with regard to the red heifer and the word **“yoke”** used with regard **to** the **heifer** whose neck is broken that any labor disqualifies the former.
 
 
 ###### Sotah 46a:5
@@ -17061,7 +17061,7 @@ The Gemara returns to the incident in which **Yehoshua ben Peraḥya** turned aw
 **מַתְנִי׳** נִמְצָא הַהוֹרֵג עַד שֶׁלֹּא נֶעֶרְפָה הָעֶגְלָה — תֵּצֵא וְתִרְעֶה בָּעֵדֶר. מִשֶּׁנֶּעֶרְפָה הָעֶגְלָה — תִּקָּבֵר בִּמְקוֹמָהּ, שֶׁעַל סָפֵק בָּאתָה מִתְּחִילָּתָהּ — כִּיפְּרָה סְפֵיקָהּ, וְהָלְכָה לָהּ. נֶעֶרְפָה הָעֶגְלָה וְאַחַר כָּךְ נִמְצָא הַהוֹרֵג — הֲרֵי זֶה יֵהָרֵג.
 
 
-**MISHNA:** **If the killer is found before the heifer’s neck was broken,** the heifer **shall go out and graze among the herd.** It is not considered sacred at all, and it may rejoin the other animals. If the killer is found **from** the time **when the heifer’s neck was broken,** even if the rest of the ritual has not yet been performed, it is prohibited to benefit from the animal, despite the killer having been found; it **should be buried in its place.** This is **because** the heifer **initially came for uncertainty,** as the killer was unknown, and **it atoned** for **its uncertainty and left,** i.e., it fulfilled its purpose of bringing atonement and is considered a heifer whose neck is broken in all regards. If **the heifer’s neck was broken and afterward the killer was found, he is killed.** The ritual does not atone for him.
+**MISHNA: If the killer is found before the heifer’s neck was broken,** the heifer **shall go out and graze among the herd.** It is not considered sacred at all, and it may rejoin the other animals. If the killer is found **from** the time **when the heifer’s neck was broken,** even if the rest of the ritual has not yet been performed, it is prohibited to benefit from the animal, despite the killer having been found; it **should be buried in its place.** This is **because** the heifer **initially came for uncertainty,** as the killer was unknown, and **it atoned** for **its uncertainty and left,** i.e., it fulfilled its purpose of bringing atonement and is considered a heifer whose neck is broken in all regards. If **the heifer’s neck was broken and afterward the killer was found, he is killed.** The ritual does not atone for him.
 
 
 ###### Sotah 47a:17
@@ -17130,7 +17130,7 @@ The mishna teaches a similar occurrence: **From** the time **when adulterers pro
 **גְּמָ׳** תָּנוּ רַבָּנַן: מִנַּיִן שֶׁאִם נֶעֶרְפָה הָעֶגְלָה וְאַחַר כָּךְ נִמְצָא הַהוֹרֵג שֶׁאֵין פּוֹטֶרֶת אוֹתוֹ — תַּלְמוּד לוֹמַר: ״וְלָאָרֶץ לֹא יְכֻפַּר לַדָּם אֲשֶׁר שֻׁפַּךְ בָּהּ כִּי אִם בְּדַם שֹׁפְכוֹ״.
 
 
-**GEMARA:** **The Sages taught: From where** is it derived **that if the heifer’s neck was broken and afterward the killer was found,** then the breaking of the neck **does not exempt him** from punishment? **The verse states: “And the land shall not be atoned, for the blood that was spilled in it, but by the blood of he who spilled it”** (Numbers 35:33).
+**GEMARA: The Sages taught: From where** is it derived **that if the heifer’s neck was broken and afterward the killer was found,** then the breaking of the neck **does not exempt him** from punishment? **The verse states: “And the land shall not be atoned, for the blood that was spilled in it, but by the blood of he who spilled it”** (Numbers 35:33).
 
 
 ###### Sotah 47b:3
@@ -17964,7 +17964,7 @@ The Gemara relates another incident: **Rav Aḥa bar Ya’akov took care of Rav 
 **מַתְנִי׳** בְּפוּלְמוּס שֶׁל אַסְפַּסְיָינוּס גָּזְרוּ עַל עַטְרוֹת חֲתָנִים וְעַל הָאִירוּס.
 
 
-**MISHNA:** **In the war [*pulemus*] of Vespasian** the Sages **decreed upon the crowns of bridegrooms,** i.e., that bridegrooms may no longer wear crowns, **and upon the drums,** meaning they also banned the playing of drums.
+**MISHNA: In the war [*pulemus*] of Vespasian** the Sages **decreed upon the crowns of bridegrooms,** i.e., that bridegrooms may no longer wear crowns, **and upon the drums,** meaning they also banned the playing of drums.
 
 
 ###### Sotah 49a:13
@@ -18019,7 +18019,7 @@ The mishna lists more things that ceased: **From** the time **when Rabbi Meir di
 [**גְּמָ׳**] תָּנוּ רַבָּנַן: רַבִּי פִּנְחָס בֶּן יָאִיר אוֹמֵר: מִשֶּׁחָרַב בֵּית הַמִּקְדָּשׁ בּוֹשׁוּ חֲבֵרִים וּבְנֵי חוֹרִין, וְחָפוּ רֹאשָׁם, וְנִדַּלְדְּלוּ אַנְשֵׁי מַעֲשֶׂה, וְגָבְרוּ בַּעֲלֵי זְרוֹעַ וּבַעֲלֵי לָשׁוֹן, וְאֵין דּוֹרֵשׁ וְאֵין מְבַקֵּשׁ וְאֵין שׁוֹאֵל,
 
 
-**GEMARA:** **The Sages taught: Rabbi Pineḥas ben Ya’ir says: From** the time **when the** Second **Temple was destroyed, the *ḥaverim* and free men** of noble lineage **were ashamed, and their heads were covered** in shame, **and men of action dwindled, and violent and smooth-talking men gained the upper hand, and none seek, and none ask, and none inquire** of the fear of Heaven.
+**GEMARA: The Sages taught: Rabbi Pineḥas ben Ya’ir says: From** the time **when the** Second **Temple was destroyed, the *ḥaverim* and free men** of noble lineage **were ashamed, and their heads were covered** in shame, **and men of action dwindled, and violent and smooth-talking men gained the upper hand, and none seek, and none ask, and none inquire** of the fear of Heaven.
 
 
 ###### Sotah 49a:18

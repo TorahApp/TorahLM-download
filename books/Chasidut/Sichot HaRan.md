@@ -966,7 +966,7 @@ footnotes:
 וְאֵין צָרִיךְ לוֹמַר, כְּשֶׁהַתּוֹרָה מַרְאָה אַהֲבָה לְאֶחָד, אָז אֵין רוֹצֶה כְּלָל עוֹלָם הַבָּא, רַק שֶׁרוֹצֶה אֶת הַתּוֹרָה בְּעַצְמָהּ. וַהֲלֹא גַּם הַשֵּׁם יִתְבָּרַךְ לוֹמֵד (כְּמוֹ שֶׁמְּבֹאָר בְּדִבְרֵי רַבּוֹתֵינוּ ז"ל (עֲבוֹדָה זָרָה ג:) סֵדֶר הַיּוֹם שֶׁיֵּשׁ לְהַקָּדוֹשׁ־בָּרוּךְ־הוּא: שָׁלֹשׁ שָׁעוֹת עוֹסֵק בַּתּוֹרָה וְכוּ').
 
 
-Certainly, when the Torah reveals its love to a person, he no longer thinks about his future reward, only desiring the Torah itself. Even God studies the Torah, for we are taught that God’s day includes three hours of such study (*Avodah Zarah*3b).
+Certainly, when the Torah reveals its love to a person, he no longer thinks about his future reward, only desiring the Torah itself. Even God studies the Torah, for we are taught that God’s day includes three hours of such study (*Avodah Zarah* 3b).
 
 
 ###### Sichot HaRan 17:3
@@ -1559,7 +1559,7 @@ footnotes:
 וְדַע, שֶׁלֶּעָתִיד מַזְכִּירִין אֶת הָאָדָם כָּל מַה שֶּׁלָּמַד. אַף אִם שָׁכַח. גַּם בְּנֵי אָדָם הַשּׁוֹמְעִים הַתּוֹרָה שֶׁל הַצַּדִּיק הָאֱמֶת וְאֵינָם מְבִינִים אוֹתָהּ, לֶעָתִיד בָּעוֹלָם הַבָּא יָבִינוּ.
 
 
-In the future, God will make everyone remember everything he ever learned, even if it was forgotten during his lifetime (*Zohar*I, 185a). This is also true of lessons heard from the lips of a true tzaddik and not understood. In the World to Come, they will be comprehended (*Tzaddik* #388).
+In the future, God will make everyone remember everything he ever learned, even if it was forgotten during his lifetime (*Zohar* I, 185a). This is also true of lessons heard from the lips of a true tzaddik and not understood. In the World to Come, they will be comprehended (*Tzaddik* #388).
 
 
 ###### Sichot HaRan 26:11
@@ -2723,7 +2723,7 @@ The three categories of creation – transcendental, celestial, material – all
 וְזֶה בְּחִינַת הָאוֹתִיּוֹת הַחֲקוּקִים עַל הַדְּרֵיידִיל שֶׁהֵם הנג"שׂ רָאשֵׁי־תֵּבוֹת הִ'יּוּלִי נִ'בְדָּל גַּ'לְגַּל שָׁ'פָל, שֶׁהֵם כְּלָל כָּל הַבְּרִיאָה כַּנַּ"ל, שֶׁכֻּלָּם חוֹזְרִים חָלִילָה וּמִתְגַּלְגְּלִים וּמִתְהַפְּכִים מִזֶּה לָזֶה וּמִזֶּה לָזֶה כַּנַּ"ל, שֶׁזֶּה מְרֻמָּז בַּחֲנֻכָּה שֶׁהוּא בְּחִינַת חֲנֻכַּת הַבֵּית־הַמִּקְדָּשׁ שֶׁשָּׁם הָיָה בְּחִינַת עֶלְיוֹנִים לְמַטָּה וְתַחְתּוֹנִים לְמַעְלָה שֶׁזֶּה בְּחִינַת דְּרֵיידִיל בְּחִינַת גַּלְגַּל הַחוֹזֵר שֶׁנִּתְהַפֵּךְ מִבְּחִינָה זוֹ לִבְחִינָה זוֹ וּמִזּוֹ לָזוֹ כַּנַּ"ל.
 
 
-The letters on the dreidel are *Hei, Nun, Gimel, Shin*. *Hei* is *Hiyuli*, the Hyle; *Nun* is *Nivda,*the transcendental; *Gimel* is *Galgal*, the celestial; *Shin* is *Shafal*, the material. The letters of the dreidel thus encompass all the categories of creation, which turn in cycles, alternating and revolving, one thing becoming another. Chanukah means dedication. That is, the dedication of the Holy Temple, “the superior below and the inferior above.” This wheel which revolves is the dreidel.
+The letters on the dreidel are *Hei, Nun, Gimel, Shin*. *Hei* is *Hiyuli*, the Hyle; *Nun* is *Nivda,* the transcendental; *Gimel* is *Galgal*, the celestial; *Shin* is *Shafal*, the material. The letters of the dreidel thus encompass all the categories of creation, which turn in cycles, alternating and revolving, one thing becoming another. Chanukah means dedication. That is, the dedication of the Holy Temple, “the superior below and the inferior above.” This wheel which revolves is the dreidel.
 
 
 ###### Sichot HaRan 40:25
@@ -2756,7 +2756,7 @@ When the Jews crossed the Red Sea after the redemption from Egypt, they sang, �
 וְזֶהוּ גַּם־כֵּן בְּחִינַת הָאוֹתִיּוֹת הַנַּ"ל שֶׁהֵם הנג"שׂ רָאשֵׁי־תֵּבוֹת "גָּ'אַלְתָּ שֵׁ'בֶט נַ'חֲלָתֶךָ הַ'ר צִיּוֹן" (תְּהִלִּים עד־ב), בְּחִינַת "תְּבִיאֵמוֹ וְתִטָּעֵמוֹ בְּהַר נַחֲלָתְךָ" בְּחִינַת הַבֵּית־הַמִּקְדָּשׁ שֶׁשָּׁם הָיָה בְּחִינַת גַּלְגַּל הַחוֹזֵר שֶׁזֶּהוּ עִקַּר הַגְּאֻלָּה כַּנַּ"ל.
 
 
-This is the meaning of the letters of the dreidel, *Gimel*, *Shin*, *Nun* and*Hei*. These are the first letters of the words, “*Ga’alta Shevet Nachalatecha, Har Tzion* — You redeemed the tribe of Your inheritance, Mount Zion” (Psalms 74:2). This relates to “You brought them and planted them on the mount of Your inheritance.” It is the aspect of the Holy Temple, symbolizing the revolving wheel, which is the main concept of redemption.
+This is the meaning of the letters of the dreidel, *Gimel*, *Shin*, *Nun* and *Hei*. These are the first letters of the words, “*Ga’alta Shevet Nachalatecha, Har Tzion* — You redeemed the tribe of Your inheritance, Mount Zion” (Psalms 74:2). This relates to “You brought them and planted them on the mount of Your inheritance.” It is the aspect of the Holy Temple, symbolizing the revolving wheel, which is the main concept of redemption.
 
 
 ###### Sichot HaRan 40:28
@@ -3745,7 +3745,7 @@ Take my advice and do not let the world fool you. It may try to deceive you, but
 וַאֲפִלּוּ אֻמּוֹת הָעוֹלָם צְרִיכִים לֵידַע מִזֶּה, מֵאַחַר שֶׁאֵין הָעוֹלָם הַזֶּה כְּלוּם, מַה צְּרִיכִים לַעֲשׂוֹת. עַל זֶה צְרִיכִים זְכִיָּה מִן הַשָּׁמַיִם, לִזְכּוֹת לֵידַע מַה שֶּׁצְּרִיכִים לַעֲשׂוֹת. אַךְ יִשְׂרָאֵל, אֵין צְרִיכִים לָזֶה, כִּי כְּבָר הֵם יוֹדְעִים מַה לַּעֲשׂוֹת עַל יְדֵי הַתּוֹרָה.
 
 
-Non-Jews as well need to know this. If the world is nothing, then what can one do? To know this, one must have help from on high. But Israel needs no further help, for the Torah has already taught us (ibid.,*Peru U-Revu* 3:34).
+Non-Jews as well need to know this. If the world is nothing, then what can one do? To know this, one must have help from on high. But Israel needs no further help, for the Torah has already taught us (ibid., *Peru U-Revu* 3:34).
 
 
 ###### Sichot HaRan 51:21
@@ -6734,7 +6734,7 @@ For you have free will. You can easily train your mind to discard that which is 
 וְאַל תֹּאמַר שֶׁהַשְּׁאוֹל וְהַקֶּבֶר בֵּית מָנוֹס לָךְ (אָבוֹת ד).
 
 
-Do not say that the pit and grave will be your refuge (cf.*Avot*4:22).
+Do not say that the pit and grave will be your refuge (cf. *Avot* 4:22).
 
 
 ###### Sichot HaRan 84:2
@@ -7093,7 +7093,7 @@ footnotes:
 כִּי אָמְרֵי אֱנָשֵׁי: 'כָּל נַעַר יֵשׁ לוֹ אִשָּׁה נָאָה'. וְהָאֶתְרוֹג הוּא בְּחִינַת אִשָּׁה, כְּמוֹ שֶׁכָּתוּב בַּזֹּהַר (תִּקּוּנִים יג, כא) שֶׁהָאֶתְרוֹג הוּא בְּחִינַת (שִׁיר־הַשִּׁירִים ד): "כֻּלָּךְ יָפָה רַעְיָתִי וּמוּם אֵין בָּךְ".
 
 
-People say that a fool has a beautiful wife. The *etrog* is analogous to a wife. It is written, “You are entirely beautiful, my beloved, and have no blemish” (Song of Songs 4:7). The*Zohar* states that this is the *etrog* (*Tikkuney Zohar* #13, 29a; #21, 56b).
+People say that a fool has a beautiful wife. The *etrog* is analogous to a wife. It is written, “You are entirely beautiful, my beloved, and have no blemish” (Song of Songs 4:7). The *Zohar* states that this is the *etrog* (*Tikkuney Zohar* #13, 29a; #21, 56b).
 
 
 ###### Sichot HaRan 87:3
@@ -7256,7 +7256,7 @@ This is also the concept of the sukkah. It is written, “For Israel is a child 
 הֲפִיכַת הַשֻּׁלְחָן בְּשַׁבָּת הַגָּדוֹל, מְרַמֵּז כִּי עֲדַיִן לֹא יָצָא הַדִּבּוּר מֵהַגָּלוּת עַד פֶּסַח, שֶׁאָז יָצָא הַדִּבּוּר מֵהַגָּלוּת בְּחִינַת "פֶּה סָח" כַּיָּדוּעַ, שֶׁזֶּה עִקַּר בְּחִינַת יְצִיאַת מִצְרַיִם, שֶׁיָּצָא הַדִּבּוּר מֵהַגָּלוּת.
 
 
-Regarding the custom to turn over the tables on *Shabbat HaGadol*, the Shabbat right before Pesach. Speech remains in exile until Pesach. *PeSaCh* is *Peh SaCh*(a mouth speaking).¹⁴¹ On Pesach, speech emerges from exile. This is the main idea of the Exodus.
+Regarding the custom to turn over the tables on *Shabbat HaGadol*, the Shabbat right before Pesach. Speech remains in exile until Pesach. *PeSaCh* is *Peh SaCh* (a mouth speaking).¹⁴¹ On Pesach, speech emerges from exile. This is the main idea of the Exodus.
 
 footnotes:
 ¹⁴¹ Sha'ar HaKavanot, Inyan Pesach #6; Likutey Moharan I, 49:6.
@@ -8041,7 +8041,7 @@ One who understands it can bring the dead back to life. He is the one the Talmud
 וְיוֹדֵעַ מַה הוּא מֵת, כִּי עַל־יְדֵי שֶׁמְּחַלֵּק אֲלָפִים לְמֵאוֹת וּמַמְשִׁיךְ הָאֲלָפִים לְתוֹךְ הַמֵּאוֹת כַּנַּ"ל עַל־יְדֵי־זֶה נַעֲשֶׂה מִמָּוֶת – מֵאוֹת עַל־יְדֵי שֶׁנִּכְנְסוּ הָאֲלָפִים לְתוֹכָם.
 
 
-One who understands it truly understands death. When one divides the thousands into hundreds, he brings the thousand into the hundred and makes from “death,” “hundreds.” Thousand is *alef* — the letter *Alef*. Death is *mavet*. Bring the *Alef* into *MaVeT* and you have *Mem*,*Aleph*,*Vav*,*Tav*– *MAOT* (hundreds).
+One who understands it truly understands death. When one divides the thousands into hundreds, he brings the thousand into the hundred and makes from “death,” “hundreds.” Thousand is *alef* — the letter *Alef*. Death is *mavet*. Bring the *Alef* into *MaVeT* and you have *Mem*, *Aleph*, *Vav*, *Tav* – *MAOT* (hundreds).
 
 
 ###### Sichot HaRan 93:14
@@ -9062,7 +9062,7 @@ You may be pained when you regret your sins. You may contemplate God’s greatne
 גַּם מִי שֶׁהוּא אִישׁ אֱמוּנָה, הַתְּשׁוּבָה שֶׁלּוֹ הִיא יוֹתֵר קַלָּה.
 
 
-If you are a person of faith, you will find it easier to repent (*Mey Nachal*II, 86).
+If you are a person of faith, you will find it easier to repent (*Mey Nachal* II, 86).
 
 
 ###### Sichot HaRan 102:13
@@ -9936,7 +9936,7 @@ The Talmud states, “Only the Jews are called ‘Adam’” and not the idolato
 כִּי אָדָ"ם הוּא רָאשֵׁי־תֵּבוֹת דֶּ'רֶךְ מִ'צְווֹתֶיךָ אָ'רוּץ, כִּי יִשְׂרָאֵל עַם קָדוֹשׁ אֲפִלּוּ הַמִּצְווֹת שֶׁהֵם מִצַּד הַשֵּׂכֶל וְדֶרֶךְ אֶרֶץ, גַּם אוֹתָם הַמִּצְווֹת אֵינָם מְקַיְּמִים מִצַּד הַיֹּשֶׁר כִּי־אִם מֵחֲמַת מִצְווֹת הַתּוֹרָה הַקְּדוֹשָׁה כַּנַּ"ל. וְעַל־כֵּן הֵם קְרוּיִם אָדָ"ם בְּחִינַת דֶּ'רֶךְ מִ'צְווֹתֶיךָ אָ'רוּץ וְכוּ' כַּנַּ"ל.
 
 
-“*Derech Mitzvotecha Arutz* – The way of Your commandments I will run”: The first letters of the Hebrew words form spell out *ADaM*(man). Israel is a holy people and they are called *Adam*. They do not keep mitzvot because they may be logical or ethical, but because they are decreed by God. ¹⁸⁹
+“*Derech Mitzvotecha Arutz* – The way of Your commandments I will run”: The first letters of the Hebrew words form spell out *ADaM* (man). Israel is a holy people and they are called *Adam*. They do not keep mitzvot because they may be logical or ethical, but because they are decreed by God. ¹⁸⁹
 
 footnotes:
 ¹⁸⁹ The original edition of the Sichot, which incidentally was also called Likutey Moharan, was published together with the Sipurey Ma'asiot in 5576/1816 in Ostrog. It only went as far as this sichah. The rest was added on in the next edition. See Alim LeTerufah #17, where Reb Noson writes that a certain Reb Ber of Lipovitz had a number of the Rebbe's writings.
@@ -11076,7 +11076,7 @@ But there are sages “who do not *begin* with a blessing for the Torah.” The 
 מַה שֶּׁכָּתוּב בְּהַתּוֹרָה הַמְּדַבֶּרֶת מִגֹּדֶל אִסּוּר גְּזֵלָה וְחֶמְדָּה אֲפִלּוּ בְּמַחֲשָׁבָה (בְּסִימָן ס"ט חֵלֶק רִאשׁוֹן) פֵּרוּשׁ עַל הַגּוֹזֵל אֶת חֲבֵרוֹ, שֶׁפֵּרֵשׁ: 'יוֹלִיכֶנּוּ אַחֲרָיו אֲפִלּוּ לְמָדַי' (בָּבָא קַמָּא קג.). דְּהַיְנוּ לִמּוּדֵי ה', הַיְנוּ הַבָּנִים וְכוּ' עַיֵּן שָׁם.
 
 
-In *Likutey Moharan* I, 69, the Rebbe speaks of the great sin of stealing or coveting, even in thought.²¹⁰ In this lesson, the Rebbe explains the Talmudic teaching, “One who steals even a penny from another must pursue him even to Media (*leMadai*) to return it” (*Bava Kama* 103a). He asks why, of all nations, Media is mentioned. He answers that the word *LeMaDai*("to Media") can also be spelled *LiMuDei* ("taught of"). Therefore, it refers to those “taught of God” (Isaiah 54:13) – namely, children. Theft can pursue even one’s children.
+In *Likutey Moharan* I, 69, the Rebbe speaks of the great sin of stealing or coveting, even in thought.²¹⁰ In this lesson, the Rebbe explains the Talmudic teaching, “One who steals even a penny from another must pursue him even to Media (*leMadai*) to return it” (*Bava Kama* 103a). He asks why, of all nations, Media is mentioned. He answers that the word *LeMaDai* ("to Media") can also be spelled *LiMuDei* ("taught of"). Therefore, it refers to those “taught of God” (Isaiah 54:13) – namely, children. Theft can pursue even one’s children.
 
 footnotes:
 ²¹⁰ This lesson was said on a Rosh HaShanah. R' Moshe Chenkes was there at the time, and when he later asked the Rebbe to pray for him to have children, the latter alluded to this lesson. R' Moshe later realized that the Rebbe was hinting at the jealousy of his partner, R' Abraham Payes. Just before the Rebbe passed away, he suggested to Reb Noson that R' Moshe would have children if he remarried. R' Moshe took this advice, divorced his wife, married a sister of the Rabbi of Tomoshpil, and had a son and daughter. This daughter eventually married the Rebbe's grandson, R' Avraham Dov. R' Moshe's partner, R' Abraham, lost his wife and later remarried R' Moshe's first wife (Parparaot LeChokhmah #69; Tzaddik #155; Kokhavey Or, p. 44, #7, #8; Yemey HaTlaot, p. 4b ff. See details in Through Fire and Water, Parts 4, 6-7, which was published by the Breslov Research Institute).
@@ -14670,7 +14670,7 @@ I know all twenty-four courts. I can appeal a case from one court to another, th
 וְכֵן מִבֵּית דִּין לְבֵית דִּין עַד כֻּלָּם. וּמִסְּתָמָא מוֹעִיל בְּוַדַּאי, כִּי עַל כָּל פָּנִים בֵּין כָּךְ וּבֵין כָּךְ נִמְשָׁךְ וְנִדְחֶה הַמִּשְׁפָּט, וּכְשֶׁנִּמְשָׁךְ קַל יוֹתֵר הַדָּבָר. כִּי בְּתוֹךְ כָּךְ עוֹשֶׂה אוֹתוֹ הָאָדָם אֵיזֶה מִצְוָה וְכַיּוֹצֵא וַאֲפִלּוּ אִם אֵינוֹ מוֹעִיל אֲנִי יָכוֹל לַעֲשׂוֹת "אַנְדֶענְסֶענְיֶא" דְּהַיְנוּ לִשְׁלֹחַ הַדָּבָר לְהַקֵּיסָר בְּעַצְמוֹ.
 
 
-Going from one court to another is certainly beneficial. No matter what the final outcome, the sentence is still delayed. Because of this delay, the sentence can be reduced because of some merit on the part of the defendant. Even if this does not help, I can still appeal directly to the King (see*Tzaddik* #242).
+Going from one court to another is certainly beneficial. No matter what the final outcome, the sentence is still delayed. Because of this delay, the sentence can be reduced because of some merit on the part of the defendant. Even if this does not help, I can still appeal directly to the King (see *Tzaddik* #242).
 
 
 ###### Sichot HaRan 175:6
@@ -14870,7 +14870,7 @@ These angels seek out lost things.
 כִּי יֵשׁ דְּבָרִים אֲבוּדִים הַרְבֵּה. וְזֶה בְּחִינַת "תַּאֲוַת רְשָׁעִים תֹּאבֵד" (תְּהִלִּים קיב) תר"ת – "יַחְפְּרוּ וְיֹאבֵדוּ" (תְּהִלִּים פג־יח).
 
 
-Many things are lost. This is because of desire. It is written, “*Ta'avot resha'im toved* – The desire of the wicked shall be lost” (Psalms 112:10). The mnemonic for *Tekiah, teRuah, Tekiah* is *TRT.* The initial letters of the words in this verse are the same as the mnemonic: *Ta'avot* (*Tekiah*), *Resha'im*(*teRuah*), *Toved*(*Tekiah*).
+Many things are lost. This is because of desire. It is written, “*Ta'avot resha'im toved* – The desire of the wicked shall be lost” (Psalms 112:10). The mnemonic for *Tekiah, teRuah, Tekiah* is *TRT.* The initial letters of the words in this verse are the same as the mnemonic: *Ta'avot* (*Tekiah*), *Resha'im* (*teRuah*), *Toved* (*Tekiah*).
 
 
 ###### Sichot HaRan 180:5
@@ -15216,7 +15216,7 @@ footnotes:
 וְזֹאת הָיְתָה הַנְהָגָה הַכְּלָלִית שֶׁצִּוָּה וְהִזְהִיר אֶת כֻּלָּם: דְּהַיְנוּ לִלְמֹד פּוֹסֵק בְּכָל יוֹם. אֲפִלּוּ בְּיוֹם שֶׁאֵין לוֹ פְּנַאי יִלְמַד עַל כָּל פָּנִים אֵיזֶה סְעִיף "שֻׁלְחָן עָרוּךְ" בְּכָל מָקוֹם שֶׁהוּא. וְאָמַר שֶׁהוּא חִיּוּב גָּדוֹל עַל כָּל אֶחָד מִיִּשְׂרָאֵל.
 
 
-There was one course of study, however, that was prescribed for all – the daily study of the *Shulchan Arukh*(see “*His Wisdom*” #29). The Rebbe said that even when one has no time, one should still study at least one law in the *Shulchan Arukh* each day, no matter where that law might be. He said that this is an important obligation for every Jew.
+There was one course of study, however, that was prescribed for all – the daily study of the *Shulchan Arukh* (see “*His Wisdom*” #29). The Rebbe said that even when one has no time, one should still study at least one law in the *Shulchan Arukh* each day, no matter where that law might be. He said that this is an important obligation for every Jew.
 
 
 ###### Sichot HaRan 185:9
@@ -16665,7 +16665,7 @@ The Rebbe said, “My lessons are not only for you, but for ‘those who are her
 וּפַעַם אַחַת אָמַר בְּפֵרוּשׁ: גַּם לִבְנֵיכֶם תּוֹדִיעוּ אֶת כָּל הַתּוֹרוֹת וְהַשִּׂיחוֹת הַנִּפְלָאוֹת וְהַנּוֹרָאוֹת וְהַמַּעֲשִׂיּוֹת וְכַיּוֹצֵא בָּהֶם אֲשֶׁר גִּלָּה לָנוּ, וְאָמַר אָז זֶה הַפָּסוּק בְּהִתְלַהֲבוּת גָּדוֹל כְּגַחֲלֵי אֵשׁ: "וְהוֹדַעְתָּם לְבָנֶיךָ וְלִבְנֵי בָנֶיךָ" (דְּבָרִים ד־ט).
 
 
-We spoke to the Rebbe about this many times. He said that we should teach future generations about “all of God’s great deeds toward us” (ibid., 11:7). Another time, he said, “You must also teach your children all the lessons, discussions and tales that I revealed to you.” His words became like burning coals (*Avot*2:10) as he then quoted the verse, “You shall make them known to your children and to your children’s children” (Deuteronomy 4:9).
+We spoke to the Rebbe about this many times. He said that we should teach future generations about “all of God’s great deeds toward us” (ibid., 11:7). Another time, he said, “You must also teach your children all the lessons, discussions and tales that I revealed to you.” His words became like burning coals (*Avot* 2:10) as he then quoted the verse, “You shall make them known to your children and to your children’s children” (Deuteronomy 4:9).
 
 
 ###### Sichot HaRan 209:4
@@ -18923,7 +18923,7 @@ A man by the name of … came to the Rebbe in a village. He was a great scholar 
 עָנָה רַבֵּנוּ ז"ל וְאָמַר: מִפְּנֵי מָה כְּתִיב (בְּרֵאשִׁית לח): "וַיְהִי עֵר בְּכוֹר יְהוּדָה רַע בְּעֵינֵי ה'"? מַדּוּעַ רַע וְלֹא רָשָׁע? (וְעַיֵּן בַּזֹּהַר הַקָּדוֹשׁ (א נז.) שֶׁמְּדַקְדֵּק גַּם כֵּן דִּקְדּוּק זֶה) אַךְ מִי שֶׁעוֹבֵר עֲבֵרָה זוֹ שֶׁל עֵר ח"ו, הוּא רַע תָּמִיד (שֶׁקּוֹרִין בִּלְשׁוֹן אַשְׁכְּנַז בֵּייז), דְּהַיְנוּ שֶׁהוּא אִישׁ רַע וּבְכַעַס תָּמִיד.
 
 
-The Rebbe said to him, “Why is it written, ‘Er, Judah’s firstborn, was bad (*ra*) in God’s sight’ (Genesis 38:7)? Why is the word *ra*(bad) used rather than the word *rasha* (wicked)?” [The *Zohar* (I, 57a) poses a similar question.] “The reason is because one who commits the sin of Er is always bad-tempered and unpleasant. He is disagreeable and always angry.”
+The Rebbe said to him, “Why is it written, ‘Er, Judah’s firstborn, was bad (*ra*) in God’s sight’ (Genesis 38:7)? Why is the word *ra* (bad) used rather than the word *rasha* (wicked)?” [The *Zohar* (I, 57a) poses a similar question.] “The reason is because one who commits the sin of Er is always bad-tempered and unpleasant. He is disagreeable and always angry.”
 
 
 ###### Sichot HaRan 249:3
@@ -19751,7 +19751,7 @@ It is written, “For a sun and shield is God the Lord (*YHVH Elokim*)” (Psalm
 כִּי נִכְתָּב בְּיו"ד ק"א וְנִקְרָא בְּאָלֶ"ף דָּלֶ"ת, וְלָעוֹלָם הַבָּא נִכְתָּב וְנִקְרָא בְּיו"ד ה"א'. וְזֶהוּ מֵחֲמַת פְּגִימַת הַלְּבָנָה שֶׁנִּמְשָׁךְ עַל יְדֵי פְּגַם הָאֱמוּנָה כַּנַּ"ל. עַל כֵּן אִי אֶפְשָׁר שֶׁיִּהְיֶה הַקְּרִיאָה וְהַכְּתִיבָה אַחַת, כִּי מֵעוֹלָם לֹא רָאֲתָה חַמָּה פְּגִימָתָהּ שֶׁל לְבָנָה (רֹאשׁ הַשָּׁנָה כג:).
 
 
-It is written *YHVH*(the Tetragrammaton) and read *Adonoy*. But in the World to Come, it will be both written and read *YHVH*” (*Pesachim* 50a). This is because the moon is incomplete, resulting from a blemish of faith. The written Name and the spoken Name cannot be the same, for, “The sun has never seen the blemish of the moon” (*Rosh HaShanah* 23b).
+It is written *YHVH* (the Tetragrammaton) and read *Adonoy*. But in the World to Come, it will be both written and read *YHVH*” (*Pesachim* 50a). This is because the moon is incomplete, resulting from a blemish of faith. The written Name and the spoken Name cannot be the same, for, “The sun has never seen the blemish of the moon” (*Rosh HaShanah* 23b).
 
 
 ###### Sichot HaRan 261:21
@@ -20499,7 +20499,7 @@ Taking this as a clue, you can understand more of the story. Use it as a means o
 טוֹב מְאֹד לְהָאָדָם שֶׁיִּהְיֶה לוֹ חֶדֶר מְיֻחָד לוֹ לְבַדּוֹ לַעֲסֹק שָׁם בַּעֲבוֹדַת ה' בְּתוֹרָה וּתְפִלָּה. וּבִפְרָט הִתְבּוֹדְדוּת וְשִׂיחָה בֵּינוֹ לְבֵין קוֹנוֹ, שֶׁלָּזֶה צְרִיכִין בְּוַדַּאי חֶדֶר מְיֻחָד.
 
 
-It is very good to have a special room set aside for Torah study and prayer. Such a room is especially beneficial for *hitbodedut –*secluded meditation and conversation with God (see “*His Wisdom*” #248; *Yemey Moharnat* #82).
+It is very good to have a special room set aside for Torah study and prayer. Such a room is especially beneficial for *hitbodedut –* secluded meditation and conversation with God (see “*His Wisdom*” #248; *Yemey Moharnat* #82).
 
 
 

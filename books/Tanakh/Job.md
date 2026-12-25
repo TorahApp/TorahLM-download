@@ -28,7 +28,7 @@ Versions (En):
 [https://torahapp.org/share/book/Job/r/1:1](https://torahapp.org/share/book/Job/r/1:1)
 
 
-אִ֛ישׁ הָיָ֥ה בְאֶֽרֶץ־ע֖וּץ אִיּ֣וֹב שְׁמ֑וֹ וְהָיָ֣ה**׀** הָאִ֣ישׁ הַה֗וּא תָּ֧ם וְיָשָׁ֛ר וִירֵ֥א אֱלֹהִ֖ים וְסָ֥ר מֵרָֽע׃
+אִ֛ישׁ הָיָ֥ה בְאֶֽרֶץ־ע֖וּץ אִיּ֣וֹב שְׁמ֑וֹ וְהָיָ֣ה **׀** הָאִ֣ישׁ הַה֗וּא תָּ֧ם וְיָשָׁ֛ר וִירֵ֥א אֱלֹהִ֖ים וְסָ֥ר מֵרָֽע׃
 
 
 **The Koren Jerusalem Bible:**
@@ -92,7 +92,7 @@ And his sons would go and make a feast in the house of each on his set day, and 
 [https://torahapp.org/share/book/Job/r/1:5](https://torahapp.org/share/book/Job/r/1:5)
 
 
-וַיְהִ֡י כִּ֣י הִקִּ֩יפוּ֩ יְמֵ֨י הַמִּשְׁתֶּ֜ה וַיִּשְׁלַ֧ח אִיּ֣וֹב וַֽיְקַדְּשֵׁ֗ם וְהִשְׁכִּ֣ים בַּבֹּ֘קֶר֮ וְהֶעֱלָ֣ה עֹלוֹת֮ מִסְפַּ֣ר כֻּלָּם֒ כִּ֚י אָמַ֣ר אִיּ֔וֹב אוּלַי֙ חָטְא֣וּ בָנַ֔י וּבֵרְכ֥וּ אֱלֹהִ֖ים בִּלְבָבָ֑ם כָּ֛כָה יַעֲשֶׂ֥ה אִיּ֖וֹב כׇּל־הַיָּמִֽים׃{פ}
+וַיְהִ֡י כִּ֣י הִקִּ֩יפוּ֩ יְמֵ֨י הַמִּשְׁתֶּ֜ה וַיִּשְׁלַ֧ח אִיּ֣וֹב וַֽיְקַדְּשֵׁ֗ם וְהִשְׁכִּ֣ים בַּבֹּ֘קֶר֮ וְהֶעֱלָ֣ה עֹלוֹת֮ מִסְפַּ֣ר כֻּלָּם֒ כִּ֚י אָמַ֣ר אִיּ֔וֹב אוּלַי֙ חָטְא֣וּ בָנַ֔י וּבֵרְכ֥וּ אֱלֹהִ֖ים בִּלְבָבָ֑ם כָּ֛כָה יַעֲשֶׂ֥ה אִיּ֖וֹב כׇּל־הַיָּמִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -268,7 +268,7 @@ when [the people of] Sheva descended upon them and took them, and the youths [i.
 [https://torahapp.org/share/book/Job/r/1:16](https://torahapp.org/share/book/Job/r/1:16)
 
 
-ע֣וֹד**׀** זֶ֣ה מְדַבֵּ֗ר וְזֶה֮ בָּ֣א וַיֹּאמַר֒ אֵ֣שׁ אֱלֹהִ֗ים נָֽפְלָה֙ מִן־הַשָּׁמַ֔יִם וַתִּבְעַ֥ר בַּצֹּ֛אן וּבַנְּעָרִ֖ים וַתֹּֽאכְלֵ֑ם וָאִמָּ֨לְטָ֧ה רַק־אֲנִ֛י לְבַדִּ֖י לְהַגִּ֥יד לָֽךְ׃
+ע֣וֹד **׀** זֶ֣ה מְדַבֵּ֗ר וְזֶה֮ בָּ֣א וַיֹּאמַר֒ אֵ֣שׁ אֱלֹהִ֗ים נָֽפְלָה֙ מִן־הַשָּׁמַ֔יִם וַתִּבְעַ֥ר בַּצֹּ֛אן וּבַנְּעָרִ֖ים וַתֹּֽאכְלֵ֑ם וָאִמָּ֨לְטָ֧ה רַק־אֲנִ֛י לְבַדִּ֖י לְהַגִּ֥יד לָֽךְ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -284,7 +284,7 @@ While the first was yet speaking, a second came and said: "A fire of G d fell fr
 [https://torahapp.org/share/book/Job/r/1:17](https://torahapp.org/share/book/Job/r/1:17)
 
 
-ע֣וֹד**׀** זֶ֣ה מְדַבֵּ֗ר וְזֶה֮ בָּ֣א וַיֹּאמַר֒ כַּשְׂדִּ֞ים שָׂ֣מוּ**׀** שְׁלֹשָׁ֣ה רָאשִׁ֗ים וַֽיִּפְשְׁט֤וּ עַל־הַגְּמַלִּים֙ וַיִּקָּח֔וּם וְאֶת־הַנְּעָרִ֖ים הִכּ֣וּ לְפִי־חָ֑רֶב וָאִמָּ֨לְטָ֧ה רַק־אֲנִ֛י לְבַדִּ֖י לְהַגִּ֥יד לָֽךְ׃
+ע֣וֹד **׀** זֶ֣ה מְדַבֵּ֗ר וְזֶה֮ בָּ֣א וַיֹּאמַר֒ כַּשְׂדִּ֞ים שָׂ֣מוּ **׀** שְׁלֹשָׁ֣ה רָאשִׁ֗ים וַֽיִּפְשְׁט֤וּ עַל־הַגְּמַלִּים֙ וַיִּקָּח֔וּם וְאֶת־הַנְּעָרִ֖ים הִכּ֣וּ לְפִי־חָ֑רֶב וָאִמָּ֨לְטָ֧ה רַק־אֲנִ֛י לְבַדִּ֖י לְהַגִּ֥יד לָֽךְ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -316,7 +316,7 @@ While the third was yet speaking, a fourth came and said: "Your sons and daughte
 [https://torahapp.org/share/book/Job/r/1:19](https://torahapp.org/share/book/Job/r/1:19)
 
 
-וְהִנֵּה֩ ר֨וּחַ גְּדוֹלָ֜ה בָּ֣אָה**׀** מֵעֵ֣בֶר הַמִּדְבָּ֗ר וַיִּגַּע֙ בְּאַרְבַּע֙ פִּנּ֣וֹת הַבַּ֔יִת וַיִּפֹּ֥ל עַל־הַנְּעָרִ֖ים וַיָּמ֑וּתוּ וָאִמָּ֨לְטָ֧ה רַק־אֲנִ֛י לְבַדִּ֖י לְהַגִּ֥יד לָֽךְ׃
+וְהִנֵּה֩ ר֨וּחַ גְּדוֹלָ֜ה בָּ֣אָה **׀** מֵעֵ֣בֶר הַמִּדְבָּ֗ר וַיִּגַּע֙ בְּאַרְבַּע֙ פִּנּ֣וֹת הַבַּ֔יִת וַיִּפֹּ֥ל עַל־הַנְּעָרִ֖ים וַיָּמ֑וּתוּ וָאִמָּ֨לְטָ֧ה רַק־אֲנִ֛י לְבַדִּ֖י לְהַגִּ֥יד לָֽךְ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -364,7 +364,7 @@ And he said: "Just as I came naked from the womb of my mother [(the earth)], so 
 [https://torahapp.org/share/book/Job/r/1:22](https://torahapp.org/share/book/Job/r/1:22)
 
 
-בְּכׇל־זֹ֖את לֹא־חָטָ֣א אִיּ֑וֹב וְלֹא־נָתַ֥ן תִּפְלָ֖ה לֵאלֹהִֽים׃{פ}
+בְּכׇל־זֹ֖את לֹא־חָטָ֣א אִיּ֑וֹב וְלֹא־נָתַ֥ן תִּפְלָ֖ה לֵאלֹהִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -527,7 +527,7 @@ And his wife said to him: "Are you still persisting in your purity? 'Bless' G d 
 [https://torahapp.org/share/book/Job/r/2:10](https://torahapp.org/share/book/Job/r/2:10)
 
 
-וַיֹּ֣אמֶר אֵלֶ֗יהָ כְּדַבֵּ֞ר אַחַ֤ת הַנְּבָלוֹת֙ תְּדַבֵּ֔רִי גַּ֣ם אֶת־הַטּ֗וֹב נְקַבֵּל֙ מֵאֵ֣ת הָאֱלֹהִ֔ים וְאֶת־הָרָ֖ע לֹ֣א נְקַבֵּ֑ל בְּכׇל־זֹ֛את לֹא־חָטָ֥א אִיּ֖וֹב בִּשְׂפָתָֽיו׃{פ}
+וַיֹּ֣אמֶר אֵלֶ֗יהָ כְּדַבֵּ֞ר אַחַ֤ת הַנְּבָלוֹת֙ תְּדַבֵּ֔רִי גַּ֣ם אֶת־הַטּ֗וֹב נְקַבֵּל֙ מֵאֵ֣ת הָאֱלֹהִ֔ים וְאֶת־הָרָ֖ע לֹ֣א נְקַבֵּ֑ל בְּכׇל־זֹ֛את לֹא־חָטָ֥א אִיּ֖וֹב בִּשְׂפָתָֽיו׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -543,7 +543,7 @@ And he said to her: "You speak as one of the lowly ones. [(Is it not enough that
 [https://torahapp.org/share/book/Job/r/2:11](https://torahapp.org/share/book/Job/r/2:11)
 
 
-וַֽיִּשְׁמְע֞וּ שְׁלֹ֣שֶׁת**׀** רֵעֵ֣י אִיּ֗וֹב אֵ֣ת כׇּל־הָרָעָ֣ה הַזֹּאת֮ הַבָּ֣אָה עָלָיו֒ וַיָּבֹ֙אוּ֙ אִ֣ישׁ מִמְּקֹמ֔וֹ אֱלִיפַ֤ז הַתֵּֽימָנִי֙ וּבִלְדַּ֣ד הַשּׁוּחִ֔י וְצוֹפַ֖ר הַנַּֽעֲמָתִ֑י וַיִּוָּעֲד֣וּ יַחְדָּ֔ו לָב֥וֹא לָנֽוּד־ל֖וֹ וּֽלְנַחֲמֽוֹ׃
+וַֽיִּשְׁמְע֞וּ שְׁלֹ֣שֶׁת **׀** רֵעֵ֣י אִיּ֗וֹב אֵ֣ת כׇּל־הָרָעָ֣ה הַזֹּאת֮ הַבָּ֣אָה עָלָיו֒ וַיָּבֹ֙אוּ֙ אִ֣ישׁ מִמְּקֹמ֔וֹ אֱלִיפַ֤ז הַתֵּֽימָנִי֙ וּבִלְדַּ֣ד הַשּׁוּחִ֔י וְצוֹפַ֖ר הַנַּֽעֲמָתִ֑י וַיִּוָּעֲד֣וּ יַחְדָּ֔ו לָב֥וֹא לָנֽוּד־ל֖וֹ וּֽלְנַחֲמֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -594,7 +594,7 @@ And they sat with him upon the ground seven days and seven nights, and no one sp
 [https://torahapp.org/share/book/Job/r/3:1](https://torahapp.org/share/book/Job/r/3:1)
 
 
-אַֽחֲרֵי־כֵ֗ן פָּתַ֤ח אִיּוֹב֙ אֶת־פִּ֔יהוּ וַיְקַלֵּ֖ל אֶת־יוֹמֽוֹ׃{פ}
+אַֽחֲרֵי־כֵ֗ן פָּתַ֤ח אִיּוֹב֙ אֶת־פִּ֔יהוּ וַיְקַלֵּ֖ל אֶת־יוֹמֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -786,7 +786,7 @@ Why did [my mother's] knees receive me, and why [her] breasts, that I should suc
 [https://torahapp.org/share/book/Job/r/3:13](https://torahapp.org/share/book/Job/r/3:13)
 
 
-כִּֽי־עַ֭תָּה שָׁכַ֣בְתִּי וְאֶשְׁק֑וֹט יָ֝שַׁ֗נְתִּי אָ֤ז**׀** יָנ֬וּחַֽ לִֽי׃
+כִּֽי־עַ֭תָּה שָׁכַ֣בְתִּי וְאֶשְׁק֑וֹט יָ֝שַׁ֗נְתִּי אָ֤ז **׀** יָנ֬וּחַֽ לִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -994,7 +994,7 @@ For what I feared [(for my children, viz. 1:5)] has come upon me; what I dreaded
 [https://torahapp.org/share/book/Job/r/3:26](https://torahapp.org/share/book/Job/r/3:26)
 
 
-לֹ֤א שָׁלַ֨וְתִּי**׀** וְלֹ֖א שָׁקַ֥טְתִּי וְֽלֹא־נָ֗חְתִּי וַיָּ֥בֹא רֹֽגֶז׃{פ}
+לֹ֤א שָׁלַ֨וְתִּי **׀** וְלֹ֖א שָׁקַ֥טְתִּי וְֽלֹא־נָ֗חְתִּי וַיָּ֥בֹא רֹֽגֶז׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1077,7 +1077,7 @@ Your words would raise the stumbling and you would strengthen the buckling knees
 [https://torahapp.org/share/book/Job/r/4:5](https://torahapp.org/share/book/Job/r/4:5)
 
 
-כִּ֤י עַתָּ֨ה**׀** תָּב֣וֹא אֵלֶ֣יךָ וַתֵּ֑לֶא תִּגַּ֥ע עָ֝דֶ֗יךָ וַתִּבָּהֵֽל׃
+כִּ֤י עַתָּ֨ה **׀** תָּב֣וֹא אֵלֶ֣יךָ וַתֵּ֑לֶא תִּגַּ֥ע עָ֝דֶ֗יךָ וַתִּבָּהֵֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1253,7 +1253,7 @@ And a spirit [(an angel)] passed before my face; it stood the hair of my flesh o
 [https://torahapp.org/share/book/Job/r/4:16](https://torahapp.org/share/book/Job/r/4:16)
 
 
-יַעֲמֹ֤ד**׀** וְֽלֹא־אַכִּ֬יר מַרְאֵ֗הוּ תְּ֭מוּנָה לְנֶ֣גֶד עֵינָ֑י דְּמָמָ֖ה וָק֣וֹל אֶשְׁמָֽע׃
+יַעֲמֹ֤ד **׀** וְֽלֹא־אַכִּ֬יר מַרְאֵ֗הוּ תְּ֭מוּנָה לְנֶ֣גֶד עֵינָ֑י דְּמָמָ֖ה וָק֣וֹל אֶשְׁמָֽע׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1301,7 +1301,7 @@ In His very servants [(Moses and Aaron)] He places no faith and to His angels [M
 [https://torahapp.org/share/book/Job/r/4:19](https://torahapp.org/share/book/Job/r/4:19)
 
 
-אַ֤ף**׀** שֹׁכְנֵ֬י בָֽתֵּי־חֹ֗מֶר אֲשֶׁר־בֶּעָפָ֥ר יְסוֹדָ֑ם יְ֝דַכְּא֗וּם לִפְנֵי־עָֽשׁ׃
+אַ֤ף **׀** שֹׁכְנֵ֬י בָֽתֵּי־חֹ֗מֶר אֲשֶׁר־בֶּעָפָ֥ר יְסוֹדָ֑ם יְ֝דַכְּא֗וּם לִפְנֵי־עָֽשׁ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1416,7 +1416,7 @@ Let his children be far from safety, and let them be crushed in the gate, with n
 [https://torahapp.org/share/book/Job/r/5:5](https://torahapp.org/share/book/Job/r/5:5)
 
 
-אֲשֶׁ֤ר קְצִיר֨וֹ**׀** רָ֘עֵ֤ב יֹאכֵ֗ל וְאֶֽל־מִצִּנִּ֥ים יִקָּחֵ֑הוּ וְשָׁאַ֖ף צַמִּ֣ים חֵילָֽם׃
+אֲשֶׁ֤ר קְצִיר֨וֹ **׀** רָ֘עֵ֤ב יֹאכֵ֗ל וְאֶֽל־מִצִּנִּ֥ים יִקָּחֵ֑הוּ וְשָׁאַ֖ף צַמִּ֣ים חֵילָֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1432,7 +1432,7 @@ Let the hungry eat up his harvest, and take it to the thorn hedges, and let the 
 [https://torahapp.org/share/book/Job/r/5:6](https://torahapp.org/share/book/Job/r/5:6)
 
 
-כִּ֤י**׀** לֹא־יֵצֵ֣א מֵעָפָ֣ר אָ֑וֶן וּ֝מֵאֲדָמָ֗ה לֹא־יִצְמַ֥ח עָמָֽל׃
+כִּ֤י **׀** לֹא־יֵצֵ֣א מֵעָפָ֣ר אָ֑וֶן וּ֝מֵאֲדָמָ֗ה לֹא־יִצְמַ֥ח עָמָֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1640,7 +1640,7 @@ For [wherewith] He wounds, He binds up, and with the hands He strikes with He he
 [https://torahapp.org/share/book/Job/r/5:19](https://torahapp.org/share/book/Job/r/5:19)
 
 
-בְּשֵׁ֣שׁ צָ֭רוֹת יַצִּילֶ֑ךָּ וּבְשֶׁ֓בַע**׀** לֹֽא־יִגַּ֖ע בְּךָ֣ רָֽע׃
+בְּשֵׁ֣שׁ צָ֭רוֹת יַצִּילֶ֑ךָּ וּבְשֶׁ֓בַע **׀** לֹֽא־יִגַּ֖ע בְּךָ֣ רָֽע׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1768,7 +1768,7 @@ You will come to the grave in a ripe old age, as the harvest is taken up in its 
 [https://torahapp.org/share/book/Job/r/5:27](https://torahapp.org/share/book/Job/r/5:27)
 
 
-הִנֵּה־זֹ֖את חֲקַרְנ֥וּהָ כֶּֽן־הִ֑יא שְׁ֝מָעֶ֗נָּה וְאַתָּ֥ה דַֽע־לָֽךְ׃{פ}
+הִנֵּה־זֹ֖את חֲקַרְנ֥וּהָ כֶּֽן־הִ֑יא שְׁ֝מָעֶ֗נָּה וְאַתָּ֥ה דַֽע־לָֽךְ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1931,7 +1931,7 @@ that G d will and stamp me out, that He strengthen His hand [i.e., His blow] and
 [https://torahapp.org/share/book/Job/r/6:10](https://torahapp.org/share/book/Job/r/6:10)
 
 
-וּ֥תְהִי־ע֨וֹד**׀** נֶ֘חָ֤מָתִ֗י וַאֲסַלְּדָ֣ה בְ֭חִילָה לֹ֣א יַחְמ֑וֹל כִּי־לֹ֥א כִ֝חַ֗דְתִּי אִמְרֵ֥י קָדֽוֹשׁ׃
+וּ֥תְהִי־ע֨וֹד **׀** נֶ֘חָ֤מָתִ֗י וַאֲסַלְּדָ֣ה בְ֭חִילָה לֹ֣א יַחְמ֑וֹל כִּי־לֹ֥א כִ֝חַ֗דְתִּי אִמְרֵ֥י קָדֽוֹשׁ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2574,7 +2574,7 @@ How [long it is] that You do not quit me. You do not leave me long enough to swa
 [https://torahapp.org/share/book/Job/r/7:20](https://torahapp.org/share/book/Job/r/7:20)
 
 
-חָטָ֡אתִי מָ֤ה אֶפְעַ֨ל**׀** לָךְ֮ נֹצֵ֢ר הָ֫אָדָ֥ם לָ֤מָה שַׂמְתַּ֣נִי לְמִפְגָּ֣ע לָ֑ךְ וָאֶהְיֶ֖ה עָלַ֣י לְמַשָּֽׂא׃
+חָטָ֡אתִי מָ֤ה אֶפְעַ֨ל **׀** לָךְ֮ נֹצֵ֢ר הָ֫אָדָ֥ם לָ֤מָה שַׂמְתַּ֣נִי לְמִפְגָּ֣ע לָ֑ךְ וָאֶהְיֶ֖ה עָלַ֣י לְמַשָּֽׂא׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2590,7 +2590,7 @@ And if I sinned, what can I do to You? Creator of man, why did You make me, to o
 [https://torahapp.org/share/book/Job/r/7:21](https://torahapp.org/share/book/Job/r/7:21)
 
 
-וּמֶ֤ה**׀** לֹא־תִשָּׂ֣א פִשְׁעִי֮ וְתַעֲבִ֢יר אֶת־עֲוֺ֫נִ֥י כִּֽי־עַ֭תָּה לֶעָפָ֣ר אֶשְׁכָּ֑ב וְשִׁ֖חַרְתַּ֣נִי וְאֵינֶֽנִּי׃{פ}
+וּמֶ֤ה **׀** לֹא־תִשָּׂ֣א פִשְׁעִי֮ וְתַעֲבִ֢יר אֶת־עֲוֺ֫נִ֥י כִּֽי־עַ֭תָּה לֶעָפָ֣ר אֶשְׁכָּ֑ב וְשִׁ֖חַרְתַּ֣נִי וְאֵינֶֽנִּי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2945,7 +2945,7 @@ Until [(He will again have mercy upon you)] and He will fill your mouth with lau
 [https://torahapp.org/share/book/Job/r/8:22](https://torahapp.org/share/book/Job/r/8:22)
 
 
-שֹׂנְאֶ֥יךָ יִלְבְּשׁוּ־בֹ֑שֶׁת וְאֹ֖הֶל רְשָׁעִ֣ים אֵינֶֽנּוּ׃{פ}
+שֹׂנְאֶ֥יךָ יִלְבְּשׁוּ־בֹ֑שֶׁת וְאֹ֖הֶל רְשָׁעִ֣ים אֵינֶֽנּוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3332,7 +3332,7 @@ If the scourge [(of Satan's tongue)] kills [the righteous one] suddenly, he [Sat
 [https://torahapp.org/share/book/Job/r/9:24](https://torahapp.org/share/book/Job/r/9:24)
 
 
-אֶ֤רֶץ**׀** נִתְּנָ֬ה בְֽיַד־רָשָׁ֗ע פְּנֵֽי־שֹׁפְטֶ֥יהָ יְכַסֶּ֑ה אִם־לֹ֖א אֵפ֣וֹא מִי־הֽוּא׃
+אֶ֤רֶץ **׀** נִתְּנָ֬ה בְֽיַד־רָשָׁ֗ע פְּנֵֽי־שֹׁפְטֶ֥יהָ יְכַסֶּ֑ה אִם־לֹ֖א אֵפ֣וֹא מִי־הֽוּא׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3559,7 +3559,7 @@ I say to G d: Do not brand me as an evildoer. Tell me what You accuse me of.
 [https://torahapp.org/share/book/Job/r/10:3](https://torahapp.org/share/book/Job/r/10:3)
 
 
-הֲט֤וֹב לְךָ֨**׀** כִּֽי־תַעֲשֹׁ֗ק כִּֽי־תִ֭מְאַס יְגִ֣יעַ כַּפֶּ֑יךָ וְעַל־עֲצַ֖ת רְשָׁעִ֣ים הוֹפָֽעְתָּ׃
+הֲט֤וֹב לְךָ֨ **׀** כִּֽי־תַעֲשֹׁ֗ק כִּֽי־תִ֭מְאַס יְגִ֣יעַ כַּפֶּ֑יךָ וְעַל־עֲצַ֖ת רְשָׁעִ֣ים הוֹפָֽעְתָּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3783,7 +3783,7 @@ If my head is lifted up proudly, Thou huntest me like a lion: and again Thou dos
 [https://torahapp.org/share/book/Job/r/10:17](https://torahapp.org/share/book/Job/r/10:17)
 
 
-תְּחַדֵּ֬שׁ עֵדֶ֨יךָ**׀** נֶגְדִּ֗י וְתֶ֣רֶב כַּ֭עַשְׂךָ עִמָּדִ֑י חֲלִיפ֖וֹת וְצָבָ֣א עִמִּֽי׃
+תְּחַדֵּ֬שׁ עֵדֶ֨יךָ **׀** נֶגְדִּ֗י וְתֶ֣רֶב כַּ֭עַשְׂךָ עִמָּדִ֑י חֲלִיפ֖וֹת וְצָבָ֣א עִמִּֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3863,7 +3863,7 @@ before I go — not to return — to the land of darkness and the shadow of deat
 [https://torahapp.org/share/book/Job/r/10:22](https://torahapp.org/share/book/Job/r/10:22)
 
 
-אֶ֤רֶץ עֵפָ֨תָה**׀** כְּמ֥וֹ אֹ֗פֶל צַ֭לְמָוֶת וְלֹ֥א סְדָרִ֗ים וַתֹּ֥פַע כְּמוֹ־אֹֽפֶל׃{פ}
+אֶ֤רֶץ עֵפָ֨תָה **׀** כְּמ֥וֹ אֹ֗פֶל צַ֭לְמָוֶת וְלֹ֥א סְדָרִ֗ים וַתֹּ֥פַע כְּמוֹ־אֹֽפֶל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3962,7 +3962,7 @@ But would that G d spoke and opened His lips [to contend] with you.
 [https://torahapp.org/share/book/Job/r/11:6](https://torahapp.org/share/book/Job/r/11:6)
 
 
-וְיַגֶּד־לְךָ֨**׀** תַּ֥עֲלֻמ֣וֹת חׇכְמָה֮ כִּֽי־כִפְלַ֢יִם לְֽת֫וּשִׁיָּ֥ה וְדַ֡ע כִּֽי־יַשֶּׁ֥ה לְךָ֥ אֱ֝ל֗וֹהַּ מֵעֲוֺנֶֽךָ׃
+וְיַגֶּד־לְךָ֨ **׀** תַּ֥עֲלֻמ֣וֹת חׇכְמָה֮ כִּֽי־כִפְלַ֢יִם לְֽת֫וּשִׁיָּ֥ה וְדַ֡ע כִּֽי־יַשֶּׁ֥ה לְךָ֥ אֱ֝ל֗וֹהַּ מֵעֲוֺנֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4106,7 +4106,7 @@ If there is iniquity in your hand remove it far from you and let no wrong dwell 
 [https://torahapp.org/share/book/Job/r/11:15](https://torahapp.org/share/book/Job/r/11:15)
 
 
-כִּי־אָ֤ז**׀** תִּשָּׂ֣א פָנֶ֣יךָ מִמּ֑וּם וְהָיִ֥יתָ מֻ֝צָ֗ק וְלֹ֣א תִירָֽא׃
+כִּי־אָ֤ז **׀** תִּשָּׂ֣א פָנֶ֣יךָ מִמּ֑וּם וְהָיִ֥יתָ מֻ֝צָ֗ק וְלֹ֣א תִירָֽא׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4186,7 +4186,7 @@ And [when] you lie down, no one will affright [you]. And great ones will solicit
 [https://torahapp.org/share/book/Job/r/11:20](https://torahapp.org/share/book/Job/r/11:20)
 
 
-וְעֵינֵ֥י רְשָׁעִ֗ים תִּ֫כְלֶ֥ינָה וּ֭מָנוֹס אָבַ֣ד מִנְהֶ֑ם וְ֝תִקְוָתָ֗ם מַֽפַּֽח־נָֽפֶשׁ׃{פ}
+וְעֵינֵ֥י רְשָׁעִ֗ים תִּ֫כְלֶ֥ינָה וּ֭מָנוֹס אָבַ֣ד מִנְהֶ֑ם וְ֝תִקְוָתָ֗ם מַֽפַּֽח־נָֽפֶשׁ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -4237,7 +4237,7 @@ True, you are the people [and its princes] and wisdom will perish with you.
 [https://torahapp.org/share/book/Job/r/12:3](https://torahapp.org/share/book/Job/r/12:3)
 
 
-גַּם־לִ֤י לֵבָ֨ב**׀** כְּֽמוֹכֶ֗ם לֹא־נֹפֵ֣ל אָנֹכִ֣י מִכֶּ֑ם וְאֶת־מִי־אֵ֥ין כְּמוֹ־אֵֽלֶּה׃
+גַּם־לִ֤י לֵבָ֨ב **׀** כְּֽמוֹכֶ֗ם לֹא־נֹפֵ֣ל אָנֹכִ֣י מִכֶּ֑ם וְאֶת־מִי־אֵ֥ין כְּמוֹ־אֵֽלֶּה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4253,7 +4253,7 @@ But I have understanding as well as you; I am not inferior to you; yea, who know
 [https://torahapp.org/share/book/Job/r/12:4](https://torahapp.org/share/book/Job/r/12:4)
 
 
-שְׂחֹ֤ק לְרֵעֵ֨הוּ**׀** אֶהְיֶ֗ה קֹרֵ֣א לֶ֭אֱלוֹהַּ וַֽיַּעֲנֵ֑הוּ שְׂ֝ח֗וֹק צַדִּ֥יק תָּמִֽים׃
+שְׂחֹ֤ק לְרֵעֵ֨הוּ **׀** אֶהְיֶ֗ה קֹרֵ֣א לֶ֭אֱלוֹהַּ וַֽיַּעֲנֵ֑הוּ שְׂ֝ח֗וֹק צַדִּ֥יק תָּמִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4285,7 +4285,7 @@ Contempt is ready in the thought of him that is at ease, for those that are ruin
 [https://torahapp.org/share/book/Job/r/12:6](https://torahapp.org/share/book/Job/r/12:6)
 
 
-יִשְׁלָ֤יוּ אֹהָלִ֨ים**׀** לְשֹׁ֥דְדִ֗ים וּֽ֭בַטֻּחוֹת לְמַרְגִּ֣יזֵי אֵ֑ל לַאֲשֶׁ֤ר הֵבִ֖יא אֱל֣וֹהַּ בְּיָדֽוֹ׃
+יִשְׁלָ֤יוּ אֹהָלִ֨ים **׀** לְשֹׁ֥דְדִ֗ים וּֽ֭בַטֻּחוֹת לְמַרְגִּ֣יזֵי אֵ֑ל לַאֲשֶׁ֤ר הֵבִ֖יא אֱל֣וֹהַּ בְּיָדֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4816,7 +4816,7 @@ Leave off speaking against me, and let me speak, and let there come upon me what
 [https://torahapp.org/share/book/Job/r/13:14](https://torahapp.org/share/book/Job/r/13:14)
 
 
-עַל־מָ֤ה**׀** אֶשָּׂ֣א בְשָׂרִ֣י בְשִׁנָּ֑י וְ֝נַפְשִׁ֗י אָשִׂ֥ים בְּכַפִּֽי׃
+עַל־מָ֤ה **׀** אֶשָּׂ֣א בְשָׂרִ֣י בְשִׁנָּ֑י וְ֝נַפְשִׁ֗י אָשִׂ֥ים בְּכַפִּֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5024,7 +5024,7 @@ For You write down my contrariness against me [(and not the good that I have don
 [https://torahapp.org/share/book/Job/r/13:27](https://torahapp.org/share/book/Job/r/13:27)
 
 
-וְתָ֘שֵׂ֤ם בַּסַּ֨ד**׀** רַגְלַ֗י וְתִשְׁמ֥וֹר כׇּל־אׇרְחוֹתָ֑י עַל־שׇׁרְשֵׁ֥י רַ֝גְלַ֗י תִּתְחַקֶּֽה׃
+וְתָ֘שֵׂ֤ם בַּסַּ֨ד **׀** רַגְלַ֗י וְתִשְׁמ֥וֹר כׇּל־אׇרְחוֹתָ֑י עַל־שׇׁרְשֵׁ֥י רַ֝גְלַ֗י תִּתְחַקֶּֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5123,7 +5123,7 @@ Can pure [(one wholly free of sin)] emerge from impure? — not one!
 [https://torahapp.org/share/book/Job/r/14:5](https://torahapp.org/share/book/Job/r/14:5)
 
 
-אִ֥ם־חֲרוּצִ֨ים**׀** יָמָ֗יו מִֽסְפַּר־חֳדָשָׁ֥יו אִתָּ֑ךְ חֻקָּ֥ו עָ֝שִׂ֗יתָ וְלֹ֣א יַעֲבֹֽר׃
+אִ֥ם־חֲרוּצִ֨ים **׀** יָמָ֗יו מִֽסְפַּר־חֳדָשָׁ֥יו אִתָּ֑ךְ חֻקָּ֥ו עָ֝שִׂ֗יתָ וְלֹ֣א יַעֲבֹֽר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5251,7 +5251,7 @@ So a man will lie down and not rise. Until the heavens are worn away, they [(men
 [https://torahapp.org/share/book/Job/r/14:13](https://torahapp.org/share/book/Job/r/14:13)
 
 
-מִ֤י יִתֵּ֨ן**׀** בִּשְׁא֬וֹל תַּצְפִּנֵ֗נִי תַּ֭סְתִּירֵנִי עַד־שׁ֣וּב אַפֶּ֑ךָ תָּ֤שִֽׁית־לִ֖י חֹ֣ק וְתִזְכְּרֵֽנִי׃
+מִ֤י יִתֵּ֨ן **׀** בִּשְׁא֬וֹל תַּצְפִּנֵ֗נִי תַּ֭סְתִּירֵנִי עַד־שׁ֣וּב אַפֶּ֑ךָ תָּ֤שִֽׁית־לִ֖י חֹ֣ק וְתִזְכְּרֵֽנִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5347,7 +5347,7 @@ And surely the mountain falling crumbles away, and the rock is removed out of it
 [https://torahapp.org/share/book/Job/r/14:19](https://torahapp.org/share/book/Job/r/14:19)
 
 
-אֲבָנִ֤ים**׀** שָׁ֥חֲקוּ מַ֗יִם תִּשְׁטֹֽף־סְפִיחֶ֥יהָ עֲפַר־אָ֑רֶץ וְתִקְוַ֖ת אֱנ֣וֹשׁ הֶאֱבַֽדְתָּ׃
+אֲבָנִ֤ים **׀** שָׁ֥חֲקוּ מַ֗יִם תִּשְׁטֹֽף־סְפִיחֶ֥יהָ עֲפַר־אָ֑רֶץ וְתִקְוַ֖ת אֱנ֣וֹשׁ הֶאֱבַֽדְתָּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5395,7 +5395,7 @@ If his sons are "weighted" [(with wealth)], he will not know it; if they are red
 [https://torahapp.org/share/book/Job/r/14:22](https://torahapp.org/share/book/Job/r/14:22)
 
 
-אַךְ־בְּ֭שָׂרוֹ עָלָ֣יו יִכְאָ֑ב וְ֝נַפְשׁ֗וֹ עָלָ֥יו תֶּאֱבָֽל׃{פ}
+אַךְ־בְּ֭שָׂרוֹ עָלָ֣יו יִכְאָ֑ב וְ֝נַפְשׁ֗וֹ עָלָ֥יו תֶּאֱבָֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -5766,7 +5766,7 @@ He does not believe that he will return out of darkness, and he is waited for by
 [https://torahapp.org/share/book/Job/r/15:23](https://torahapp.org/share/book/Job/r/15:23)
 
 
-נֹ֘דֵ֤ד ה֣וּא לַלֶּ֣חֶם אַיֵּ֑ה יָדַ֓ע**׀** כִּי־נָכ֖וֹן בְּיָד֣וֹ יֽוֹם־חֹֽשֶׁךְ׃
+נֹ֘דֵ֤ד ה֣וּא לַלֶּ֣חֶם אַיֵּ֑ה יָדַ֓ע **׀** כִּי־נָכ֖וֹן בְּיָד֣וֹ יֽוֹם־חֹֽשֶׁךְ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5782,7 +5782,7 @@ and to wander in search of bread. He knows [for a certainty] that the day of dar
 [https://torahapp.org/share/book/Job/r/15:24](https://torahapp.org/share/book/Job/r/15:24)
 
 
-יְֽ֭בַעֲתֻהוּ צַ֣ר וּמְצוּקָ֑ה תִּ֝תְקְפֵ֗הוּ כְּמֶ֤לֶךְ**׀** עָתִ֬יד לַכִּידֽוֹר׃
+יְֽ֭בַעֲתֻהוּ צַ֣ר וּמְצוּקָ֑ה תִּ֝תְקְפֵ֗הוּ כְּמֶ֤לֶךְ **׀** עָתִ֬יד לַכִּידֽוֹר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5846,7 +5846,7 @@ For he has covered his face with his fat and has made "mouths" [i.e., folds of f
 [https://torahapp.org/share/book/Job/r/15:28](https://torahapp.org/share/book/Job/r/15:28)
 
 
-וַיִּשְׁכּ֤וֹן**׀** עָ֘רִ֤ים נִכְחָד֗וֹת בָּ֭תִּים לֹא־יֵ֣שְׁבוּ לָ֑מוֹ אֲשֶׁ֖ר הִתְעַתְּד֣וּ לְגַלִּֽים׃
+וַיִּשְׁכּ֤וֹן **׀** עָ֘רִ֤ים נִכְחָד֗וֹת בָּ֭תִּים לֹא־יֵ֣שְׁבוּ לָ֑מוֹ אֲשֶׁ֖ר הִתְעַתְּד֣וּ לְגַלִּֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5878,7 +5878,7 @@ He shall not be rich, neither shall his substance continue, neither shall their 
 [https://torahapp.org/share/book/Job/r/15:30](https://torahapp.org/share/book/Job/r/15:30)
 
 
-לֹֽא־יָס֨וּר**׀** מִנִּי־חֹ֗שֶׁךְ יֹ֭נַקְתּוֹ תְּיַבֵּ֣שׁ שַׁלְהָ֑בֶת וְ֝יָס֗וּר בְּר֣וּחַ פִּֽיו׃
+לֹֽא־יָס֨וּר **׀** מִנִּי־חֹ֗שֶׁךְ יֹ֭נַקְתּוֹ תְּיַבֵּ֣שׁ שַׁלְהָ֑בֶת וְ֝יָס֗וּר בְּר֣וּחַ פִּֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5958,7 +5958,7 @@ For the company of the flatterer will be solitary and the fire [(G d's wrath)] w
 [https://torahapp.org/share/book/Job/r/15:35](https://torahapp.org/share/book/Job/r/15:35)
 
 
-הָרֹ֣ה עָ֭מָל וְיָ֣לֹֽד אָ֑וֶן וּ֝בִטְנָ֗ם תָּכִ֥ין מִרְמָֽה׃{פ}
+הָרֹ֣ה עָ֭מָל וְיָ֣לֹֽד אָ֑וֶן וּ֝בִטְנָ֗ם תָּכִ֥ין מִרְמָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -6025,7 +6025,7 @@ Is there an end to words of vanity? What [would] impel you to answer [cogently]?
 [https://torahapp.org/share/book/Job/r/16:4](https://torahapp.org/share/book/Job/r/16:4)
 
 
-גַּ֤ם**׀** אָנֹכִי֮ כָּכֶ֢ם אֲדַ֫בֵּ֥רָה ל֤וּ יֵ֪שׁ נַפְשְׁכֶ֡ם תַּ֤חַת נַפְשִׁ֗י אַחְבִּ֣ירָה עֲלֵיכֶ֣ם בְּמִלִּ֑ים וְאָנִ֥יעָה עֲ֝לֵיכֶ֗ם בְּמ֣וֹ רֹאשִֽׁי׃
+גַּ֤ם **׀** אָנֹכִי֮ כָּכֶ֢ם אֲדַ֫בֵּ֥רָה ל֤וּ יֵ֪שׁ נַפְשְׁכֶ֡ם תַּ֤חַת נַפְשִׁ֗י אַחְבִּ֣ירָה עֲלֵיכֶ֣ם בְּמִלִּ֑ים וְאָנִ֥יעָה עֲ֝לֵיכֶ֗ם בְּמ֣וֹ רֹאשִֽׁי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6105,7 +6105,7 @@ You have shriveled me up as testimony [to my sin]. My leanness has risen against
 [https://torahapp.org/share/book/Job/r/16:9](https://torahapp.org/share/book/Job/r/16:9)
 
 
-אַפּ֤וֹ טָרַ֨ף**׀** וַֽיִּשְׂטְמֵ֗נִי חָרַ֣ק עָלַ֣י בְּשִׁנָּ֑יו צָרִ֓י**׀** יִלְטֹ֖שׁ עֵינָ֣יו לִֽי׃
+אַפּ֤וֹ טָרַ֨ף **׀** וַֽיִּשְׂטְמֵ֗נִי חָרַ֣ק עָלַ֣י בְּשִׁנָּ֑יו צָרִ֓י **׀** יִלְטֹ֖שׁ עֵינָ֣יו לִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6121,7 +6121,7 @@ His wrath has torn me and He has hated me. He has gnashed His teeth against me a
 [https://torahapp.org/share/book/Job/r/16:10](https://torahapp.org/share/book/Job/r/16:10)
 
 
-פָּעֲר֬וּ עָלַ֨י**׀** בְּפִיהֶ֗ם בְּ֭חֶרְפָּה הִכּ֣וּ לְחָיָ֑י יַ֝֗חַד עָלַ֥י יִתְמַלָּאֽוּן׃
+פָּעֲר֬וּ עָלַ֨י **׀** בְּפִיהֶ֗ם בְּ֭חֶרְפָּה הִכּ֣וּ לְחָיָ֑י יַ֝֗חַד עָלַ֥י יִתְמַלָּאֽוּן׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6153,7 +6153,7 @@ G d has handed me over to a mocker, and by the hands of the wicked He "heals" me
 [https://torahapp.org/share/book/Job/r/16:12](https://torahapp.org/share/book/Job/r/16:12)
 
 
-שָׁ֘לֵ֤ו הָיִ֨יתִי**׀** וַֽיְפַרְפְּרֵ֗נִי וְאָחַ֣ז בְּ֭עׇרְפִּי וַֽיְפַצְפְּצֵ֑נִי וַיְקִימֵ֥נִי ל֝֗וֹ לְמַטָּרָֽה׃
+שָׁ֘לֵ֤ו הָיִ֨יתִי **׀** וַֽיְפַרְפְּרֵ֗נִי וְאָחַ֣ז בְּ֭עׇרְפִּי וַֽיְפַצְפְּצֵ֑נִי וַיְקִימֵ֥נִי ל֝֗וֹ לְמַטָּרָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6169,7 +6169,7 @@ I was at peace and he [(the mocker)] crumbled me. He seized my neck and smashed 
 [https://torahapp.org/share/book/Job/r/16:13](https://torahapp.org/share/book/Job/r/16:13)
 
 
-יָ֘סֹ֤בּוּ עָלַ֨י**׀** רַבָּ֗יו יְפַלַּ֣ח כִּ֭לְיוֹתַי וְלֹ֣א יַחְמֹ֑ל יִשְׁפֹּ֥ךְ לָ֝אָ֗רֶץ מְרֵרָתִֽי׃
+יָ֘סֹ֤בּוּ עָלַ֨י **׀** רַבָּ֗יו יְפַלַּ֣ח כִּ֭לְיוֹתַי וְלֹ֣א יַחְמֹ֑ל יִשְׁפֹּ֥ךְ לָ֝אָ֗רֶץ מְרֵרָתִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6572,7 +6572,7 @@ Where is [(the realization of)] my hope, and who will see my hope [(to hurry it 
 [https://torahapp.org/share/book/Job/r/17:16](https://torahapp.org/share/book/Job/r/17:16)
 
 
-בַּדֵּ֣י שְׁאֹ֣ל תֵּרַ֑דְנָה אִם־יַ֖חַד עַל־עָפָ֣ר נָֽחַת׃{פ}
+בַּדֵּ֣י שְׁאֹ֣ל תֵּרַ֑דְנָה אִם־יַ֖חַד עַל־עָפָ֣ר נָֽחַת׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -6607,7 +6607,7 @@ Then Bildad the Shuchite raised his voice and said:
 [https://torahapp.org/share/book/Job/r/18:2](https://torahapp.org/share/book/Job/r/18:2)
 
 
-עַד־אָ֤נָה**׀** תְּשִׂימ֣וּן קִנְצֵ֣י לְמִלִּ֑ין תָּ֝בִ֗ינוּ וְאַחַ֥ר נְדַבֵּֽר׃
+עַד־אָ֤נָה **׀** תְּשִׂימ֣וּן קִנְצֵ֣י לְמִלִּ֑ין תָּ֝בִ֗ינוּ וְאַחַ֥ר נְדַבֵּֽר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6911,7 +6911,7 @@ The later ones will be astounded at his day [(of destruction)], and the early on
 [https://torahapp.org/share/book/Job/r/18:21](https://torahapp.org/share/book/Job/r/18:21)
 
 
-אַךְ־אֵ֭לֶּה מִשְׁכְּנ֣וֹת עַוָּ֑ל וְ֝זֶ֗ה מְק֣וֹם לֹֽא־יָדַֽע־אֵֽל׃{פ}
+אַךְ־אֵ֭לֶּה מִשְׁכְּנ֣וֹת עַוָּ֑ל וְ֝זֶ֗ה מְק֣וֹם לֹֽא־יָדַֽע־אֵֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -7106,7 +7106,7 @@ And He has vented His wrath upon me, accounting me as [one of] His foes.
 [https://torahapp.org/share/book/Job/r/19:12](https://torahapp.org/share/book/Job/r/19:12)
 
 
-יַ֤חַד**׀** יָ֘בֹ֤אוּ גְדוּדָ֗יו וַיָּסֹ֣לּוּ עָלַ֣י דַּרְכָּ֑ם וַיַּחֲנ֖וּ סָבִ֣יב לְאׇהֳלִֽי׃
+יַ֤חַד **׀** יָ֘בֹ֤אוּ גְדוּדָ֗יו וַיָּסֹ֣לּוּ עָלַ֣י דַּרְכָּ֑ם וַיַּחֲנ֖וּ סָבִ֣יב לְאׇהֳלִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -7346,7 +7346,7 @@ But whilst I am still in my flesh, though it be after my skin is torn from my bo
 [https://torahapp.org/share/book/Job/r/19:27](https://torahapp.org/share/book/Job/r/19:27)
 
 
-אֲשֶׁ֤ר אֲנִ֨י**׀** אֶחֱזֶה־לִּ֗י וְעֵינַ֣י רָא֣וּ וְלֹא־זָ֑ר כָּל֖וּ כִלְיֹתַ֣י בְּחֵקִֽי׃
+אֲשֶׁ֤ר אֲנִ֨י **׀** אֶחֱזֶה־לִּ֗י וְעֵינַ֣י רָא֣וּ וְלֹא־זָ֑ר כָּל֖וּ כִלְיֹתַ֣י בְּחֵקִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -7378,7 +7378,7 @@ Would it enter your minds to say, "Why should we pursue him?" and [to attempt to
 [https://torahapp.org/share/book/Job/r/19:29](https://torahapp.org/share/book/Job/r/19:29)
 
 
-גּ֤וּרוּ לָכֶ֨ם**׀** מִפְּנֵי־חֶ֗רֶב כִּֽי־חֵ֭מָה עֲוֺנ֣וֹת חָ֑רֶב לְמַ֖עַן תֵּדְע֣וּן (שדין) [שַׁדּֽוּן]׃{פ}
+גּ֤וּרוּ לָכֶ֨ם **׀** מִפְּנֵי־חֶ֗רֶב כִּֽי־חֵ֭מָה עֲוֺנ֣וֹת חָ֑רֶב לְמַ֖עַן תֵּדְע֣וּן (שדין) [שַׁדּֽוּן]׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -7701,7 +7701,7 @@ After having broken the poor, he left [them] (and was "dispatched" from the worl
 [https://torahapp.org/share/book/Job/r/20:20](https://torahapp.org/share/book/Job/r/20:20)
 
 
-כִּ֤י**׀** לֹא־יָדַ֣ע שָׁלֵ֣ו בְּבִטְנ֑וֹ בַּ֝חֲמוּד֗וֹ לֹ֣א יְמַלֵּֽט׃
+כִּ֤י **׀** לֹא־יָדַ֣ע שָׁלֵ֣ו בְּבִטְנ֑וֹ בַּ֝חֲמוּד֗וֹ לֹ֣א יְמַלֵּֽט׃
 
 
 **The Koren Jerusalem Bible:**
@@ -7749,7 +7749,7 @@ When he attains to the fulfillment of his desire, he will be aggrieved. Every la
 [https://torahapp.org/share/book/Job/r/20:23](https://torahapp.org/share/book/Job/r/20:23)
 
 
-יְהִ֤י**׀** לְמַלֵּ֬א בִטְנ֗וֹ יְֽשַׁלַּח־בּ֭וֹ חֲר֣וֹן אַפּ֑וֹ וְיַמְטֵ֥ר עָ֝לֵ֗ימוֹ בִּלְחוּמֽוֹ׃
+יְהִ֤י **׀** לְמַלֵּ֬א בִטְנ֗וֹ יְֽשַׁלַּח־בּ֭וֹ חֲר֣וֹן אַפּ֑וֹ וְיַמְטֵ֥ר עָ֝לֵ֗ימוֹ בִּלְחוּמֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -7845,7 +7845,7 @@ The produce of his house will go lost. [His treasures will be] swept away on the
 [https://torahapp.org/share/book/Job/r/20:29](https://torahapp.org/share/book/Job/r/20:29)
 
 
-זֶ֤ה**׀** חֵלֶק־אָדָ֣ם רָ֭שָׁע מֵאֱלֹהִ֑ים וְנַחֲלַ֖ת אִמְר֣וֹ מֵאֵֽל׃{פ}
+זֶ֤ה **׀** חֵלֶק־אָדָ֣ם רָ֭שָׁע מֵאֱלֹהִ֑ים וְנַחֲלַ֖ת אִמְר֣וֹ מֵאֵֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -8120,7 +8120,7 @@ Is their good not in their hands? — But the counsel of the wicked is far from 
 [https://torahapp.org/share/book/Job/r/21:17](https://torahapp.org/share/book/Job/r/21:17)
 
 
-כַּמָּ֤ה**׀** נֵר־רְשָׁ֘עִ֤ים יִדְעָ֗ךְ וְיָבֹ֣א עָלֵ֣ימוֹ אֵידָ֑ם חֲ֝בָלִ֗ים יְחַלֵּ֥ק בְּאַפּֽוֹ׃
+כַּמָּ֤ה **׀** נֵר־רְשָׁ֘עִ֤ים יִדְעָ֗ךְ וְיָבֹ֣א עָלֵ֣ימוֹ אֵידָ֑ם חֲ֝בָלִ֗ים יְחַלֵּ֥ק בְּאַפּֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8296,7 +8296,7 @@ Now I know your thoughts and your evil devisings against me.
 [https://torahapp.org/share/book/Job/r/21:28](https://torahapp.org/share/book/Job/r/21:28)
 
 
-כִּ֤י תֹאמְר֗וּ אַיֵּ֥ה בֵית־נָדִ֑יב וְ֝אַיֵּ֗ה אֹ֤הֶל**׀** מִשְׁכְּנ֬וֹת רְשָׁעִֽים׃
+כִּ֤י תֹאמְר֗וּ אַיֵּ֥ה בֵית־נָדִ֑יב וְ֝אַיֵּ֗ה אֹ֤הֶל **׀** מִשְׁכְּנ֬וֹת רְשָׁעִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8392,7 +8392,7 @@ The river clods will be sweet to him, and all men will trail after him [to death
 [https://torahapp.org/share/book/Job/r/21:34](https://torahapp.org/share/book/Job/r/21:34)
 
 
-וְ֭אֵיךְ תְּנַחֲמ֣וּנִי הָ֑בֶל וּ֝תְשׁ֥וּבֹתֵיכֶ֗ם נִשְׁאַר־מָֽעַל׃{פ}
+וְ֭אֵיךְ תְּנַחֲמ֣וּנִי הָ֑בֶל וּ֝תְשׁ֥וּבֹתֵיכֶ֗ם נִשְׁאַר־מָֽעַל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -8875,7 +8875,7 @@ If they [(the men of your generation)] are lowly, by your word [they will be] up
 [https://torahapp.org/share/book/Job/r/22:30](https://torahapp.org/share/book/Job/r/22:30)
 
 
-יְמַלֵּ֥ט אִֽי־נָקִ֑י וְ֝נִמְלַ֗ט בְּבֹ֣ר כַּפֶּֽיךָ׃{פ}
+יְמַלֵּ֥ט אִֽי־נָקִ֑י וְ֝נִמְלַ֗ט בְּבֹ֣ר כַּפֶּֽיךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -9233,7 +9233,7 @@ They repel the paupers from the road; the poor of the earth [(in fear of them)] 
 [https://torahapp.org/share/book/Job/r/24:5](https://torahapp.org/share/book/Job/r/24:5)
 
 
-הֵ֤ן פְּרָאִ֨ים**׀** בַּ֥מִּדְבָּ֗ר יָצְא֣וּ בְּ֭פׇעֳלָם מְשַׁחֲרֵ֣י לַטָּ֑רֶף עֲרָבָ֥ה ל֥וֹ לֶ֝֗חֶם לַנְּעָרִֽים׃
+הֵ֤ן פְּרָאִ֨ים **׀** בַּ֥מִּדְבָּ֗ר יָצְא֣וּ בְּ֭פׇעֳלָם מְשַׁחֲרֵ֣י לַטָּ֑רֶף עֲרָבָ֥ה ל֥וֹ לֶ֝֗חֶם לַנְּעָרִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9341,7 +9341,7 @@ Between their rows [of olives] they [(the owners)] make oil; they tread the wine
 [https://torahapp.org/share/book/Job/r/24:12](https://torahapp.org/share/book/Job/r/24:12)
 
 
-מֵ֘עִ֤יר מְתִ֨ים**׀** יִנְאָ֗קוּ וְנֶֽפֶשׁ־חֲלָלִ֥ים תְּשַׁוֵּ֑עַ וֶ֝אֱל֗וֹהַּ לֹֽא־יָשִׂ֥ים תִּפְלָֽה׃
+מֵ֘עִ֤יר מְתִ֨ים **׀** יִנְאָ֗קוּ וְנֶֽפֶשׁ־חֲלָלִ֥ים תְּשַׁוֵּ֑עַ וֶ֝אֱל֗וֹהַּ לֹֽא־יָשִׂ֥ים תִּפְלָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9357,7 +9357,7 @@ The people [(whom they ravish)] scream from the city, and the slain cry out, and
 [https://torahapp.org/share/book/Job/r/24:13](https://torahapp.org/share/book/Job/r/24:13)
 
 
-הֵ֤מָּה**׀** הָיוּ֮ בְּֽמֹרְדֵ֫י־א֥וֹר לֹא־הִכִּ֥ירוּ דְרָכָ֑יו וְלֹ֥א יָ֝שְׁב֗וּ בִּנְתִיבֹתָֽיו׃
+הֵ֤מָּה **׀** הָיוּ֮ בְּֽמֹרְדֵ֫י־א֥וֹר לֹא־הִכִּ֥ירוּ דְרָכָ֑יו וְלֹ֥א יָ֝שְׁב֗וּ בִּנְתִיבֹתָֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9389,7 +9389,7 @@ If the murderer wakes at daylight, he slays the poor and the needy, and [if] at 
 [https://torahapp.org/share/book/Job/r/24:15](https://torahapp.org/share/book/Job/r/24:15)
 
 
-וְעֵ֤ין נֹאֵ֨ף**׀** שָׁ֤מְרָֽה־נֶ֣שֶׁף לֵ֭אמֹר לֹא־תְשׁוּרֵ֣נִי עָ֑יִן וְסֵ֖תֶר פָּנִ֣ים יָשִֽׂים׃
+וְעֵ֤ין נֹאֵ֨ף **׀** שָׁ֤מְרָֽה־נֶ֣שֶׁף לֵ֭אמֹר לֹא־תְשׁוּרֵ֣נִי עָ֑יִן וְסֵ֖תֶר פָּנִ֣ים יָשִֽׂים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9421,7 +9421,7 @@ He [(the wicked one who is not bold enough to operate by day)] tunnels under hou
 [https://torahapp.org/share/book/Job/r/24:17](https://torahapp.org/share/book/Job/r/24:17)
 
 
-כִּ֤י יַחְדָּ֨ו**׀** בֹּ֣קֶר לָ֣מוֹ צַלְמָ֑וֶת כִּֽי־יַ֝כִּ֗יר בַּלְה֥וֹת צַלְמָֽוֶת׃
+כִּ֤י יַחְדָּ֨ו **׀** בֹּ֣קֶר לָ֣מוֹ צַלְמָ֑וֶת כִּֽי־יַ֝כִּ֗יר בַּלְה֥וֹת צַלְמָֽוֶת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9437,7 +9437,7 @@ For night was one with [(i.e., the same as)] morning to them, for he [i.e., each
 [https://torahapp.org/share/book/Job/r/24:18](https://torahapp.org/share/book/Job/r/24:18)
 
 
-קַל־ה֤וּא**׀** עַל־פְּנֵי־מַ֗יִם תְּקֻלַּ֣ל חֶלְקָתָ֣ם בָּאָ֑רֶץ לֹא־יִ֝פְנֶ֗ה דֶּ֣רֶךְ כְּרָמִֽים׃
+קַל־ה֤וּא **׀** עַל־פְּנֵי־מַ֗יִם תְּקֻלַּ֣ל חֶלְקָתָ֣ם בָּאָ֑רֶץ לֹא־יִ֝פְנֶ֗ה דֶּ֣רֶךְ כְּרָמִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9469,7 +9469,7 @@ Dryness and heat they steal [(Because of the wickedness of the generation of the
 [https://torahapp.org/share/book/Job/r/24:20](https://torahapp.org/share/book/Job/r/24:20)
 
 
-יִשְׁכָּ֘חֵ֤הוּ רֶ֨חֶם**׀** מְתָ֘ק֤וֹ רִמָּ֗ה ע֥וֹד לֹֽא־יִזָּכֵ֑ר וַתִּשָּׁבֵ֖ר כָּעֵ֣ץ עַוְלָֽה׃
+יִשְׁכָּ֘חֵ֤הוּ רֶ֨חֶם **׀** מְתָ֘ק֤וֹ רִמָּ֗ה ע֥וֹד לֹֽא־יִזָּכֵ֑ר וַתִּשָּׁבֵ֖ר כָּעֵ֣ץ עַוְלָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9533,7 +9533,7 @@ He [(G d)] grants him security, and he relies [(on his wealth, until the day of 
 [https://torahapp.org/share/book/Job/r/24:24](https://torahapp.org/share/book/Job/r/24:24)
 
 
-ר֤וֹמּוּ מְּעַ֨ט**׀** וְֽאֵינֶ֗נּוּ וְֽהֻמְּכ֗וּ כַּכֹּ֥ל יִקָּפְצ֑וּן וּכְרֹ֖אשׁ שִׁבֹּ֣לֶת יִמָּֽלוּ׃
+ר֤וֹמּוּ מְּעַ֨ט **׀** וְֽאֵינֶ֗נּוּ וְֽהֻמְּכ֗וּ כַּכֹּ֥ל יִקָּפְצ֑וּן וּכְרֹ֖אשׁ שִׁבֹּ֣לֶת יִמָּֽלוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9549,7 +9549,7 @@ They are removed [from the world] in a moment and are no more [(without having s
 [https://torahapp.org/share/book/Job/r/24:25](https://torahapp.org/share/book/Job/r/24:25)
 
 
-וְאִם־לֹ֣א אֵ֭פוֹ מִ֣י יַכְזִיבֵ֑נִי וְיָשֵׂ֥ם לְ֝אַ֗ל מִלָּתִֽי׃{פ}
+וְאִם־לֹ֣א אֵ֭פוֹ מִ֣י יַכְזִיבֵ֑נִי וְיָשֵׂ֥ם לְ֝אַ֗ל מִלָּתִֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -9648,7 +9648,7 @@ He removes [the light of] the moon and it does not shine, and the stars are not 
 [https://torahapp.org/share/book/Job/r/25:6](https://torahapp.org/share/book/Job/r/25:6)
 
 
-אַ֭ף כִּֽי־אֱנ֣וֹשׁ רִמָּ֑ה וּבֶן־אָ֝דָ֗ם תּוֹלֵעָֽה׃{פ}
+אַ֭ף כִּֽי־אֱנ֣וֹשׁ רִמָּ֑ה וּבֶן־אָ֝דָ֗ם תּוֹלֵעָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -9875,7 +9875,7 @@ He tented the heavens with His breath, and His hand formed the [sea-] spanning L
 [https://torahapp.org/share/book/Job/r/26:14](https://torahapp.org/share/book/Job/r/26:14)
 
 
-הֶן־אֵ֤לֶּה**׀** קְצ֬וֹת דְּרָכָ֗ו וּמַה־שֵּׁ֣מֶץ דָּ֭בָר נִשְׁמַע־בּ֑וֹ וְרַ֥עַם גְּ֝בוּרֹתָ֗ו מִ֣י יִתְבּוֹנָֽן׃{פ}
+הֶן־אֵ֤לֶּה **׀** קְצ֬וֹת דְּרָכָ֗ו וּמַה־שֵּׁ֣מֶץ דָּ֭בָר נִשְׁמַע־בּ֑וֹ וְרַ֥עַם גְּ֝בוּרֹתָ֗ו מִ֣י יִתְבּוֹנָֽן׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -10022,7 +10022,7 @@ For what is the hope of the flatterer who robs, when G d casts away his soul?
 [https://torahapp.org/share/book/Job/r/27:9](https://torahapp.org/share/book/Job/r/27:9)
 
 
-הֲֽ֭צַעֲקָתוֹ יִשְׁמַ֥ע׀אֵ֑ל כִּֽי־תָב֖וֹא עָלָ֣יו צָרָֽה׃
+הֲֽ֭צַעֲקָתוֹ יִשְׁמַ֥ע ׀ אֵ֑ל כִּֽי־תָב֖וֹא עָלָ֣יו צָרָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10086,7 +10086,7 @@ In truth, all of you have seen [viz. verse 13, etc.]. Why, then, do you pursue v
 [https://torahapp.org/share/book/Job/r/27:13](https://torahapp.org/share/book/Job/r/27:13)
 
 
-זֶ֤ה**׀** חֵלֶק־אָדָ֖ם רָשָׁ֥ע׀עִם־אֵ֑ל וְֽנַחֲלַ֥ת עָ֝רִיצִ֗ים מִשַּׁדַּ֥י יִקָּֽחוּ׃
+זֶ֤ה **׀** חֵלֶק־אָדָ֖ם רָשָׁ֥ע ׀ עִם־אֵ֑ל וְֽנַחֲלַ֥ת עָ֝רִיצִ֗ים מִשַּׁדַּ֥י יִקָּֽחוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10297,7 +10297,7 @@ Iron is drawn from the earth and a stone gives forth copper. [(All things have a
 [https://torahapp.org/share/book/Job/r/28:3](https://torahapp.org/share/book/Job/r/28:3)
 
 
-קֵ֤ץ**׀** שָׂ֤ם לַחֹ֗שֶׁךְ וּֽלְכׇל־תַּ֭כְלִית ה֣וּא חוֹקֵ֑ר אֶ֖בֶן אֹ֣פֶל וְצַלְמָֽוֶת׃
+קֵ֤ץ **׀** שָׂ֤ם לַחֹ֗שֶׁךְ וּֽלְכׇל־תַּ֭כְלִית ה֣וּא חוֹקֵ֑ר אֶ֖בֶן אֹ֣פֶל וְצַלְמָֽוֶת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10313,7 +10313,7 @@ He has set an end for the [onset of] darkness [i.e., oblivion], and He searches 
 [https://torahapp.org/share/book/Job/r/28:4](https://torahapp.org/share/book/Job/r/28:4)
 
 
-פָּ֤רַץ נַ֨חַל**׀** מֵֽעִם־גָּ֗ר הַֽנִּשְׁכָּחִ֥ים מִנִּי־רָ֑גֶל דַּ֖לּוּ מֵאֱנ֣וֹשׁ נָֽעוּ׃
+פָּ֤רַץ נַ֨חַל **׀** מֵֽעִם־גָּ֗ר הַֽנִּשְׁכָּחִ֥ים מִנִּי־רָ֑גֶל דַּ֖לּוּ מֵאֱנ֣וֹשׁ נָֽעוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10425,7 +10425,7 @@ He cuts out channels among the rocks; and his eye sees every precious thing.
 [https://torahapp.org/share/book/Job/r/28:11](https://torahapp.org/share/book/Job/r/28:11)
 
 
-מִ֭בְּכִי נְהָר֣וֹת חִבֵּ֑שׁ וְ֝תַעֲלֻמָ֗הּ יֹ֣צִא אֽוֹר׃{פ}
+מִ֭בְּכִי נְהָר֣וֹת חִבֵּ֑שׁ וְ֝תַעֲלֻמָ֗הּ יֹ֣צִא אֽוֹר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -10697,7 +10697,7 @@ He saw [it (and made everything by its counsel)] and He counted [(its letters an
 [https://torahapp.org/share/book/Job/r/28:28](https://torahapp.org/share/book/Job/r/28:28)
 
 
-וַיֹּ֤אמֶר**׀** לָאָדָ֗ם הֵ֤ן יִרְאַ֣ת אֲ֭דֹנָי הִ֣יא חׇכְמָ֑ה וְס֖וּר מֵרָ֣ע בִּינָֽה׃{פ}
+וַיֹּ֤אמֶר **׀** לָאָדָ֗ם הֵ֤ן יִרְאַ֣ת אֲ֭דֹנָי הִ֣יא חׇכְמָ֑ה וְס֖וּר מֵרָ֣ע בִּינָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11119,7 +11119,7 @@ I would choose their ways [(for them at their solicitation)] and I would sit at 
 [https://torahapp.org/share/book/Job/r/30:1](https://torahapp.org/share/book/Job/r/30:1)
 
 
-וְעַתָּ֤ה**׀** שָׂ֥חֲק֣וּ עָלַי֮ צְעִירִ֥ים מִמֶּ֗נִּי לְיָ֫מִ֥ים אֲשֶׁר־מָאַ֥סְתִּי אֲבוֹתָ֑ם לָ֝שִׁ֗ית עִם־כַּלְבֵ֥י צֹאנִֽי׃
+וְעַתָּ֤ה **׀** שָׂ֥חֲק֣וּ עָלַי֮ צְעִירִ֥ים מִמֶּ֗נִּי לְיָ֫מִ֥ים אֲשֶׁר־מָאַ֥סְתִּי אֲבוֹתָ֑ם לָ֝שִׁ֗ית עִם־כַּלְבֵ֥י צֹאנִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12146,7 +12146,7 @@ Did I conceal my offenses as other men do, hiding my sins in secret places?
 [https://torahapp.org/share/book/Job/r/31:34](https://torahapp.org/share/book/Job/r/31:34)
 
 
-כִּ֤י אֶעֱר֨וֹץ**׀** הָ֘מ֤וֹן רַבָּ֗ה וּבוּז־מִשְׁפָּח֥וֹת יְחִתֵּ֑נִי וָ֝אֶדֹּ֗ם לֹא־אֵ֥צֵא פָֽתַח׃
+כִּ֤י אֶעֱר֨וֹץ **׀** הָ֘מ֤וֹן רַבָּ֗ה וּבוּז־מִשְׁפָּח֥וֹת יְחִתֵּ֑נִי וָ֝אֶדֹּ֗ם לֹא־אֵ֥צֵא פָֽתַח׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12162,7 +12162,7 @@ Did I fear the great multitude, or did the contempt of families terrify me? but 
 [https://torahapp.org/share/book/Job/r/31:35](https://torahapp.org/share/book/Job/r/31:35)
 
 
-מִ֤י יִתֶּן־לִ֨י**׀** שֹׁ֘מֵ֤עַֽ לִ֗י הֶן־תָּ֭וִי שַׁדַּ֣י יַעֲנֵ֑נִי וְסֵ֥פֶר כָּ֝תַ֗ב אִ֣ישׁ רִיבִֽי׃
+מִ֤י יִתֶּן־לִ֨י **׀** שֹׁ֘מֵ֤עַֽ לִ֗י הֶן־תָּ֭וִי שַׁדַּ֣י יַעֲנֵ֑נִי וְסֵ֥פֶר כָּ֝תַ֗ב אִ֣ישׁ רִיבִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12242,7 +12242,7 @@ If I have consumed its strength without pay [(for its workers)] and have aggriev
 [https://torahapp.org/share/book/Job/r/31:40](https://torahapp.org/share/book/Job/r/31:40)
 
 
-תַּ֤חַת חִטָּ֨ה**׀** יֵ֥צֵא ח֗וֹחַ וְתַֽחַת־שְׂעֹרָ֥ה בׇאְשָׁ֑ה תַּ֝֗מּוּ דִּבְרֵ֥י אִיּֽוֹב׃{פ}
+תַּ֤חַת חִטָּ֨ה **׀** יֵ֥צֵא ח֗וֹחַ וְתַֽחַת־שְׂעֹרָ֥ה בׇאְשָׁ֑ה תַּ֝֗מּוּ דִּבְרֵ֥י אִיּֽוֹב׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -12261,7 +12261,7 @@ then in place of wheat let thistles grow, and in place of barley, cockles. The w
 [https://torahapp.org/share/book/Job/r/32:1](https://torahapp.org/share/book/Job/r/32:1)
 
 
-וַֽיִּשְׁבְּת֡וּ שְׁלֹ֤שֶׁת הָאֲנָשִׁ֣ים הָ֭אֵלֶּה מֵעֲנ֣וֹת אֶת־אִיּ֑וֹב כִּ֤י ה֖וּא צַדִּ֣יק בְּעֵינָֽיו׃{פ}
+וַֽיִּשְׁבְּת֡וּ שְׁלֹ֤שֶׁת הָאֲנָשִׁ֣ים הָ֭אֵלֶּה מֵעֲנ֣וֹת אֶת־אִיּ֑וֹב כִּ֤י ה֖וּא צַדִּ֣יק בְּעֵינָֽיו׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -12277,7 +12277,7 @@ Then the three men ceased answering Iyyov because he was righteous in his own ey
 [https://torahapp.org/share/book/Job/r/32:2](https://torahapp.org/share/book/Job/r/32:2)
 
 
-וַיִּ֤חַר אַ֨ף**׀** אֱלִיה֣וּא בֶן־בַּרַכְאֵ֣ל הַבּוּזִי֮ מִמִּשְׁפַּ֢חַ֫ת רָ֥ם בְּ֭אִיּוֹב חָרָ֣ה אַפּ֑וֹ עַֽל־צַדְּק֥וֹ נַ֝פְשׁ֗וֹ מֵאֱלֹהִֽים׃
+וַיִּ֤חַר אַ֨ף **׀** אֱלִיה֣וּא בֶן־בַּרַכְאֵ֣ל הַבּוּזִי֮ מִמִּשְׁפַּ֢חַ֫ת רָ֥ם בְּ֭אִיּוֹב חָרָ֣ה אַפּ֑וֹ עַֽל־צַדְּק֥וֹ נַ֝פְשׁ֗וֹ מֵאֱלֹהִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12325,7 +12325,7 @@ And Elihu had held back his words against Iyyov, for they [(the three)] were old
 [https://torahapp.org/share/book/Job/r/32:5](https://torahapp.org/share/book/Job/r/32:5)
 
 
-וַיַּ֤רְא אֱלִיה֗וּא כִּ֘י־אֵ֤ין מַעֲנֶ֗ה בְּ֭פִי שְׁלֹ֥שֶׁת הָאֲנָשִׁ֗ים וַיִּ֥חַר אַפּֽוֹ׃{פ}
+וַיַּ֤רְא אֱלִיה֗וּא כִּ֘י־אֵ֤ין מַעֲנֶ֗ה בְּ֭פִי שְׁלֹ֥שֶׁת הָאֲנָשִׁ֗ים וַיִּ֥חַר אַפּֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -12341,7 +12341,7 @@ But when Elihu saw that the three men had no answer, he was angered.
 [https://torahapp.org/share/book/Job/r/32:6](https://torahapp.org/share/book/Job/r/32:6)
 
 
-וַיַּ֤עַן**׀** אֱלִיה֖וּא בֶן־בַּרַכְאֵ֥ל הַבּוּזִ֗י וַיֹּ֫אמַ֥ר צָ֘עִ֤יר אֲנִ֣י לְ֭יָמִים וְאַתֶּ֣ם יְשִׁישִׁ֑ים עַל־כֵּ֖ן זָחַ֥לְתִּי וָאִירָ֓א**׀** מֵחַוֺּ֖ת דֵּעִ֣י אֶתְכֶֽם׃
+וַיַּ֤עַן **׀** אֱלִיה֖וּא בֶן־בַּרַכְאֵ֥ל הַבּוּזִ֗י וַיֹּ֫אמַ֥ר צָ֘עִ֤יר אֲנִ֣י לְ֭יָמִים וְאַתֶּ֣ם יְשִׁישִׁ֑ים עַל־כֵּ֖ן זָחַ֥לְתִּי וָאִירָ֓א **׀** מֵחַוֺּ֖ת דֵּעִ֣י אֶתְכֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12421,7 +12421,7 @@ That is why I have said: "Listen to me; I, too, will speak my mind."
 [https://torahapp.org/share/book/Job/r/32:11](https://torahapp.org/share/book/Job/r/32:11)
 
 
-הֵ֤ן הוֹחַ֨לְתִּי**׀** לְֽדִבְרֵיכֶ֗ם אָ֭זִין עַד־תְּב֥וּנֹֽתֵיכֶ֑ם עַֽד־תַּחְקְר֥וּן מִלִּֽין׃
+הֵ֤ן הוֹחַ֨לְתִּי **׀** לְֽדִבְרֵיכֶ֗ם אָ֭זִין עַד־תְּב֥וּנֹֽתֵיכֶ֑ם עַֽד־תַּחְקְר֥וּן מִלִּֽין׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12840,7 +12840,7 @@ For G d speaks in one way — and in a second, for him who does not see [the fir
 [https://torahapp.org/share/book/Job/r/33:15](https://torahapp.org/share/book/Job/r/33:15)
 
 
-בַּחֲל֤וֹם**׀** חֶזְי֬וֹן לַ֗יְלָה בִּנְפֹ֣ל תַּ֭רְדֵּמָה עַל־אֲנָשִׁ֑ים בִּ֝תְנוּמ֗וֹת עֲלֵ֣י מִשְׁכָּֽב׃
+בַּחֲל֤וֹם **׀** חֶזְי֬וֹן לַ֗יְלָה בִּנְפֹ֣ל תַּ֭רְדֵּמָה עַל־אֲנָשִׁ֑ים בִּ֝תְנוּמ֗וֹת עֲלֵ֣י מִשְׁכָּֽב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12968,7 +12968,7 @@ And then his spirit draws near to the pit, and his soul [draws near] to the kill
 [https://torahapp.org/share/book/Job/r/33:23](https://torahapp.org/share/book/Job/r/33:23)
 
 
-אִם־יֵ֤שׁ עָלָ֨יו**׀** מַלְאָ֗ךְ מֵלִ֗יץ אֶחָ֥ד מִנִּי־אָ֑לֶף לְהַגִּ֖יד לְאָדָ֣ם יׇשְׁרֽוֹ׃
+אִם־יֵ֤שׁ עָלָ֨יו **׀** מַלְאָ֗ךְ מֵלִ֗יץ אֶחָ֥ד מִנִּי־אָ֑לֶף לְהַגִּ֖יד לְאָדָ֣ם יׇשְׁרֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13016,7 +13016,7 @@ His flesh will cease from its convulsions. He will return to the days of his you
 [https://torahapp.org/share/book/Job/r/33:26](https://torahapp.org/share/book/Job/r/33:26)
 
 
-יֶעְתַּ֤ר אֶל־אֱל֨וֹהַּ**׀** וַיִּרְצֵ֗הוּ וַיַּ֣רְא פָּ֭נָיו בִּתְרוּעָ֑ה וַיָּ֥שֶׁב לֶ֝אֱנ֗וֹשׁ צִדְקָתֽוֹ׃
+יֶעְתַּ֤ר אֶל־אֱל֨וֹהַּ **׀** וַיִּרְצֵ֗הוּ וַיַּ֣רְא פָּ֭נָיו בִּתְרוּעָ֑ה וַיָּ֥שֶׁב לֶ֝אֱנ֗וֹשׁ צִדְקָתֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13032,7 +13032,7 @@ And when he entreats G d and courts His favor and beholds His face with prayer, 
 [https://torahapp.org/share/book/Job/r/33:27](https://torahapp.org/share/book/Job/r/33:27)
 
 
-יָשֹׁ֤ר**׀** עַל־אֲנָשִׁ֗ים וַיֹּ֗אמֶר חָ֭טָאתִי וְיָשָׁ֥ר הֶעֱוֵ֗יתִי וְלֹא־שָׁ֥וָה לִֽי׃
+יָשֹׁ֤ר **׀** עַל־אֲנָשִׁ֗ים וַיֹּ֗אמֶר חָ֭טָאתִי וְיָשָׁ֥ר הֶעֱוֵ֗יתִי וְלֹא־שָׁ֥וָה לִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13128,7 +13128,7 @@ If you have words, answer me; for I desire to vindicate you.
 [https://torahapp.org/share/book/Job/r/33:33](https://torahapp.org/share/book/Job/r/33:33)
 
 
-אִם־אַ֭יִן אַתָּ֥ה שְֽׁמַֽע־לִ֑י הַ֝חֲרֵ֗שׁ וַאֲאַלֶּפְךָ֥ חׇכְמָֽה׃{פ}
+אִם־אַ֭יִן אַתָּ֥ה שְֽׁמַֽע־לִ֑י הַ֝חֲרֵ֗שׁ וַאֲאַלֶּפְךָ֥ חׇכְמָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13291,7 +13291,7 @@ Who says it profits not a man to desire [to go] with G d?
 [https://torahapp.org/share/book/Job/r/34:10](https://torahapp.org/share/book/Job/r/34:10)
 
 
-לָכֵ֤ן**׀** אַ֥נְשֵׁ֥י לֵבָ֗ב שִׁמְע֫וּ־לִ֥י חָלִ֖לָה לָאֵ֥ל מֵרֶ֗שַׁע וְשַׁדַּ֥י מֵעָֽוֶל׃
+לָכֵ֤ן **׀** אַ֥נְשֵׁ֥י לֵבָ֗ב שִׁמְע֫וּ־לִ֥י חָלִ֖לָה לָאֵ֥ל מֵרֶ֗שַׁע וְשַׁדַּ֥י מֵעָֽוֶל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13435,7 +13435,7 @@ Would one call the king "worthless," or the nobles "wicked"?
 [https://torahapp.org/share/book/Job/r/34:19](https://torahapp.org/share/book/Job/r/34:19)
 
 
-אֲשֶׁ֤ר לֹֽא־נָשָׂ֨א**׀** פְּנֵ֥י שָׂרִ֗ים וְלֹ֣א נִכַּר־שׁ֭וֹעַ לִפְנֵי־דָ֑ל כִּֽי־מַעֲשֵׂ֖ה יָדָ֣יו כֻּלָּֽם׃
+אֲשֶׁ֤ר לֹֽא־נָשָׂ֨א **׀** פְּנֵ֥י שָׂרִ֗ים וְלֹ֣א נִכַּר־שׁ֭וֹעַ לִפְנֵי־דָ֑ל כִּֽי־מַעֲשֵׂ֖ה יָדָ֣יו כֻּלָּֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13451,7 +13451,7 @@ How much less to him who does not respect the persons of princes, nor regards th
 [https://torahapp.org/share/book/Job/r/34:20](https://torahapp.org/share/book/Job/r/34:20)
 
 
-רֶ֤גַע**׀** יָמֻתוּ֮ וַחֲצ֢וֹת לָ֥֫יְלָה יְגֹעֲשׁ֣וּ עָ֣ם וְיַעֲבֹ֑רוּ וְיָסִ֥ירוּ אַ֝בִּ֗יר לֹ֣א בְיָֽד׃
+רֶ֤גַע **׀** יָמֻתוּ֮ וַחֲצ֢וֹת לָ֥֫יְלָה יְגֹעֲשׁ֣וּ עָ֣ם וְיַעֲבֹ֑רוּ וְיָסִ֥ירוּ אַ֝בִּ֗יר לֹ֣א בְיָֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13595,7 +13595,7 @@ so that they cause the cry of the poor to come to him, and he hears the cry of t
 [https://torahapp.org/share/book/Job/r/34:29](https://torahapp.org/share/book/Job/r/34:29)
 
 
-וְה֤וּא יַשְׁקִ֨ט**׀** וּמִ֥י יַרְשִׁ֗עַ וְיַסְתֵּ֣ר פָּ֭נִים וּמִ֣י יְשׁוּרֶ֑נּוּ וְעַל־גּ֖וֹי וְעַל־אָדָ֣ם יָֽחַד׃
+וְה֤וּא יַשְׁקִ֨ט **׀** וּמִ֥י יַרְשִׁ֗עַ וְיַסְתֵּ֣ר פָּ֭נִים וּמִ֣י יְשׁוּרֶ֑נּוּ וְעַל־גּ֖וֹי וְעַל־אָדָ֣ם יָֽחַד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13659,7 +13659,7 @@ that which I do not see teach me: if I have done iniquity, I will do no more.
 [https://torahapp.org/share/book/Job/r/34:33](https://torahapp.org/share/book/Job/r/34:33)
 
 
-הֲֽמֵעִמְּךָ֬ יְשַׁלְּמֶ֨נָּה**׀** כִּֽי־מָאַ֗סְתָּ כִּֽי־אַתָּ֣ה תִבְחַ֣ר וְלֹא־אָ֑נִי וּֽמַה־יָּדַ֥עְתָּ דַבֵּֽר׃
+הֲֽמֵעִמְּךָ֬ יְשַׁלְּמֶ֨נָּה **׀** כִּֽי־מָאַ֗סְתָּ כִּֽי־אַתָּ֣ה תִבְחַ֣ר וְלֹא־אָ֑נִי וּֽמַה־יָּדַ֥עְתָּ דַבֵּֽר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13723,7 +13723,7 @@ My Father, would that Iyyov were tried eternally, so that men of iniquity would 
 [https://torahapp.org/share/book/Job/r/34:37](https://torahapp.org/share/book/Job/r/34:37)
 
 
-כִּ֥י־יֹ֘סִ֤יף עַֽל־חַטָּאת֣וֹ פֶ֭שַׁע בֵּינֵ֣ינוּ יִשְׂפּ֑וֹק וְיֶ֖רֶב אֲמָרָ֣יו לָאֵֽל׃{פ}
+כִּ֥י־יֹ֘סִ֤יף עַֽל־חַטָּאת֣וֹ פֶ֭שַׁע בֵּינֵ֣ינוּ יִשְׂפּ֑וֹק וְיֶ֖רֶב אֲמָרָ֣יו לָאֵֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13934,7 +13934,7 @@ There, when they cry he does not answer, because of the pride of evil men.
 [https://torahapp.org/share/book/Job/r/35:13](https://torahapp.org/share/book/Job/r/35:13)
 
 
-אַךְ־שָׁ֭וְא לֹא־יִשְׁמַ֥ע׀אֵ֑ל וְ֝שַׁדַּ֗י לֹ֣א יְשׁוּרֶֽנָּה׃
+אַךְ־שָׁ֭וְא לֹא־יִשְׁמַ֥ע ׀ אֵ֑ל וְ֝שַׁדַּ֗י לֹ֣א יְשׁוּרֶֽנָּה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13982,7 +13982,7 @@ And now, [realize] that this visitation of His wrath [upon you] is nothing [comp
 [https://torahapp.org/share/book/Job/r/35:16](https://torahapp.org/share/book/Job/r/35:16)
 
 
-וְ֭אִיּוֹב הֶ֣בֶל יִפְצֶה־פִּ֑יהוּ בִּבְלִי־דַ֝֗עַת מִלִּ֥ין יַכְבִּֽר׃{פ}
+וְ֭אִיּוֹב הֶ֣בֶל יִפְצֶה־פִּ֑יהוּ בִּבְלִי־דַ֝֗עַת מִלִּ֥ין יַכְבִּֽר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14241,7 +14241,7 @@ He rescues the afflicted one [(from Gehinnom)] by His afflictions and opens thei
 [https://torahapp.org/share/book/Job/r/36:16](https://torahapp.org/share/book/Job/r/36:16)
 
 
-וְאַ֤ף הֲסִֽיתְךָ֨**׀** מִפִּי־צָ֗ר רַ֭חַב לֹא־מוּצָ֣ק תַּחְתֶּ֑יהָ וְנַ֥חַת שֻׁ֝לְחָנְךָ֗ מָ֣לֵא דָֽשֶׁן׃
+וְאַ֤ף הֲסִֽיתְךָ֨ **׀** מִפִּי־צָ֗ר רַ֭חַב לֹא־מוּצָ֣ק תַּחְתֶּ֑יהָ וְנַ֥חַת שֻׁ֝לְחָנְךָ֗ מָ֣לֵא דָֽשֶׁן׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14433,7 +14433,7 @@ When He increases [the number of] drops of water, they [(the firmaments)] pour r
 [https://torahapp.org/share/book/Job/r/36:28](https://torahapp.org/share/book/Job/r/36:28)
 
 
-אֲשֶֽׁר־יִזְּל֥וּ שְׁחָקִ֑ים יִ֝רְעֲפ֗וּ עֲלֵ֤י**׀** אָדָ֬ם רָֽב׃
+אֲשֶֽׁר־יִזְּל֥וּ שְׁחָקִ֑ים יִ֝רְעֲפ֗וּ עֲלֵ֤י **׀** אָדָ֬ם רָֽב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14580,7 +14580,7 @@ Beneath all the heavens I have seen it [(the lightning)]; His light is on the en
 [https://torahapp.org/share/book/Job/r/37:4](https://torahapp.org/share/book/Job/r/37:4)
 
 
-אַחֲרָ֤יו**׀** יִשְׁאַג־ק֗וֹל יַ֭רְעֵם בְּק֣וֹל גְּאוֹנ֑וֹ וְלֹ֥א יְ֝עַקְּבֵ֗ם כִּֽי־יִשָּׁמַ֥ע קוֹלֽוֹ׃
+אַחֲרָ֤יו **׀** יִשְׁאַג־ק֗וֹל יַ֭רְעֵם בְּק֣וֹל גְּאוֹנ֑וֹ וְלֹ֥א יְ֝עַקְּבֵ֗ם כִּֽי־יִשָּׁמַ֥ע קוֹלֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14612,7 +14612,7 @@ G d thunders with His voice wondrously. He does [even] greater things that we do
 [https://torahapp.org/share/book/Job/r/37:6](https://torahapp.org/share/book/Job/r/37:6)
 
 
-כִּ֤י לַשֶּׁ֨לֶג**׀** יֹאמַ֗ר הֱוֵ֫א־אָ֥רֶץ וְגֶ֥שֶׁם מָטָ֑ר וְ֝גֶ֗שֶׁם מִטְר֥וֹת עֻזּֽוֹ׃
+כִּ֤י לַשֶּׁ֨לֶג **׀** יֹאמַ֗ר הֱוֵ֫א־אָ֥רֶץ וְגֶ֥שֶׁם מָטָ֑ר וְ֝גֶ֗שֶׁם מִטְר֥וֹת עֻזּֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14708,7 +14708,7 @@ Af-Beri [(an angel)] burdens the cloud [(with rain)] and he scatters His rain cl
 [https://torahapp.org/share/book/Job/r/37:12](https://torahapp.org/share/book/Job/r/37:12)
 
 
-וְה֤וּא מְסִבּ֨וֹת**׀** מִתְהַפֵּ֣ךְ בְּתַחְבּוּלֹתָ֣ו לְפׇעֳלָ֑ם כֹּ֖ל אֲשֶׁ֥ר יְצַוֵּ֓ם**׀** עַל־פְּנֵ֖י תֵבֵ֣ל אָֽרְצָה׃
+וְה֤וּא מְסִבּ֨וֹת **׀** מִתְהַפֵּ֣ךְ בְּתַחְבּוּלֹתָ֣ו לְפׇעֳלָ֑ם כֹּ֖ל אֲשֶׁ֥ר יְצַוֵּ֓ם **׀** עַל־פְּנֵ֖י תֵבֵ֣ל אָֽרְצָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14740,7 +14740,7 @@ Whether for punishment [(in which instance he causes it to rain on mountains and
 [https://torahapp.org/share/book/Job/r/37:14](https://torahapp.org/share/book/Job/r/37:14)
 
 
-הַאֲזִ֣ינָה זֹּ֣את אִיּ֑וֹב עֲ֝מֹ֗ד וְהִתְבּוֹנֵ֤ן**׀** נִפְלְא֬וֹת אֵֽל׃
+הַאֲזִ֣ינָה זֹּ֣את אִיּ֑וֹב עֲ֝מֹ֗ד וְהִתְבּוֹנֵ֤ן **׀** נִפְלְא֬וֹת אֵֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14852,7 +14852,7 @@ Need He be told what I shall say? If one says [something], it is [already] revea
 [https://torahapp.org/share/book/Job/r/37:21](https://torahapp.org/share/book/Job/r/37:21)
 
 
-וְעַתָּ֤ה**׀** לֹ֘א־רָ֤אוּ א֗וֹר בָּהִ֣יר ה֭וּא בַּשְּׁחָקִ֑ים וְר֥וּחַ עָ֝בְרָ֗ה וַֽתְּטַהֲרֵֽם׃
+וְעַתָּ֤ה **׀** לֹ֘א־רָ֤אוּ א֗וֹר בָּהִ֣יר ה֭וּא בַּשְּׁחָקִ֑ים וְר֥וּחַ עָ֝בְרָ֗ה וַֽתְּטַהֲרֵֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14900,7 +14900,7 @@ The Almighty — we have not found Him [to be] overbearing in power [(in judging
 [https://torahapp.org/share/book/Job/r/37:24](https://torahapp.org/share/book/Job/r/37:24)
 
 
-לָ֭כֵן יְרֵא֣וּהוּ אֲנָשִׁ֑ים לֹֽא־יִ֝רְאֶ֗ה כׇּל־חַכְמֵי־לֵֽב׃{פ}
+לָ֭כֵן יְרֵא֣וּהוּ אֲנָשִׁ֑ים לֹֽא־יִ֝רְאֶ֗ה כׇּל־חַכְמֵי־לֵֽב׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14919,7 +14919,7 @@ Therefore, men will fear [(debating with)] Him; He does not see all the wise of 
 [https://torahapp.org/share/book/Job/r/38:1](https://torahapp.org/share/book/Job/r/38:1)
 
 
-וַיַּעַן־יְהֹוָ֣ה אֶת־אִ֭יּוֹב (מנהסערה) [מִ֥ן׀הַסְּעָרָ֗ה] וַיֹּאמַֽר׃
+וַיַּעַן־יְהֹוָ֣ה אֶת־אִ֭יּוֹב (מנהסערה) [מִ֥ן ׀ הַסְּעָרָ֗ה] וַיֹּאמַֽר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14935,7 +14935,7 @@ Then the L rd answered Iyyov from the tempest and said:
 [https://torahapp.org/share/book/Job/r/38:2](https://torahapp.org/share/book/Job/r/38:2)
 
 
-מִ֤י זֶ֨ה**׀** מַחְשִׁ֖יךְ עֵצָ֥ה בְמִלִּ֗ין בְּֽלִי־דָֽעַת׃
+מִ֤י זֶ֨ה **׀** מַחְשִׁ֖יךְ עֵצָ֥ה בְמִלִּ֗ין בְּֽלִי־דָֽעַת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15850,7 +15850,7 @@ For G d has made her forget wisdom and has given her no share in understanding.
 [https://torahapp.org/share/book/Job/r/39:18](https://torahapp.org/share/book/Job/r/39:18)
 
 
-כָּ֭עֵת בַּמָּר֣וֹם תַּמְרִ֑יא תִּֽשְׂחַ֥ק לַ֝סּ֗וּס וּלְרֹכְבֽוֹ׃{פ}
+כָּ֭עֵת בַּמָּר֣וֹם תַּמְרִ֑יא תִּֽשְׂחַ֥ק לַ֝סּ֗וּס וּלְרֹכְבֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -15962,7 +15962,7 @@ With sound and fury he laps up the land and pays no heed to the shofar's blast.
 [https://torahapp.org/share/book/Job/r/39:25](https://torahapp.org/share/book/Job/r/39:25)
 
 
-בְּדֵ֤י שֹׁפָ֨ר**׀** יֹ֘אמַ֤ר הֶאָ֗ח וּֽ֭מֵרָחוֹק יָרִ֣יחַ מִלְחָמָ֑ה רַ֥עַם שָׂ֝רִ֗ים וּתְרוּעָֽה׃
+בְּדֵ֤י שֹׁפָ֨ר **׀** יֹ֘אמַ֤ר הֶאָ֗ח וּֽ֭מֵרָחוֹק יָרִ֣יחַ מִלְחָמָ֑ה רַ֥עַם שָׂ֝רִ֗ים וּתְרוּעָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16042,7 +16042,7 @@ From there he scouts out food, his eyes ranging far.
 [https://torahapp.org/share/book/Job/r/39:30](https://torahapp.org/share/book/Job/r/39:30)
 
 
-וְאֶפְרֹחָ֥ו יְעַלְעוּ־דָ֑ם וּבַאֲשֶׁ֥ר חֲ֝לָלִ֗ים שָׁ֣ם הֽוּא׃{פ}
+וְאֶפְרֹחָ֥ו יְעַלְעוּ־דָ֑ם וּבַאֲשֶׁ֥ר חֲ֝לָלִ֗ים שָׁ֣ם הֽוּא׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -16077,7 +16077,7 @@ And the L rd answered Iyyov and said:
 [https://torahapp.org/share/book/Job/r/40:2](https://torahapp.org/share/book/Job/r/40:2)
 
 
-הֲ֭רֹב עִם־שַׁדַּ֣י יִסּ֑וֹר מוֹכִ֖יחַ אֱל֣וֹהַּ יַעֲנֶֽנָּה׃{פ}
+הֲ֭רֹב עִם־שַׁדַּ֣י יִסּ֑וֹר מוֹכִ֖יחַ אֱל֣וֹהַּ יַעֲנֶֽנָּה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -16125,7 +16125,7 @@ I have recognized my lowliness and how can I answer You?
 [https://torahapp.org/share/book/Job/r/40:5](https://torahapp.org/share/book/Job/r/40:5)
 
 
-אַחַ֣ת דִּ֭בַּרְתִּי וְלֹ֣א אֶעֱנֶ֑ה וּ֝שְׁתַּ֗יִם וְלֹ֣א אוֹסִֽיף׃{פ}
+אַחַ֣ת דִּ֭בַּרְתִּי וְלֹ֣א אֶעֱנֶ֑ה וּ֝שְׁתַּ֗יִם וְלֹ֣א אוֹסִֽיף׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -16141,7 +16141,7 @@ I have spoken one [thing, i.e., a little], and I shall not say [more], and [to] 
 [https://torahapp.org/share/book/Job/r/40:6](https://torahapp.org/share/book/Job/r/40:6)
 
 
-וַיַּעַן־יְהֹוָ֣ה אֶת־אִ֭יּוֹב (מנסערה) [מִ֥ן׀סְעָרָ֗ה] וַיֹּאמַֽר׃
+וַיַּעַן־יְהֹוָ֣ה אֶת־אִ֭יּוֹב (מנסערה) [מִ֥ן ׀ סְעָרָ֗ה] וַיֹּאמַֽר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16189,7 +16189,7 @@ Would you also repudiate My justice, condemn Me because of your [(assumed)] righ
 [https://torahapp.org/share/book/Job/r/40:9](https://torahapp.org/share/book/Job/r/40:9)
 
 
-וְאִם־זְר֖וֹעַ כָּאֵ֥ל׀לָ֑ךְ וּ֝בְק֗וֹל כָּמֹ֥הוּ תַרְעֵֽם׃
+וְאִם־זְר֖וֹעַ כָּאֵ֥ל ׀ לָ֑ךְ וּ֝בְק֗וֹל כָּמֹ֥הוּ תַרְעֵֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16413,7 +16413,7 @@ Can the shade of trees cover him [as] his shade? Will the willows of the stream 
 [https://torahapp.org/share/book/Job/r/40:23](https://torahapp.org/share/book/Job/r/40:23)
 
 
-הֵ֤ן יַעֲשֹׁ֣ק נָ֭הָר לֹ֣א יַחְפּ֑וֹז יִבְטַ֓ח**׀** כִּֽי־יָגִ֖יחַ יַרְדֵּ֣ן אֶל־פִּֽיהוּ׃
+הֵ֤ן יַעֲשֹׁ֣ק נָ֭הָר לֹ֣א יַחְפּ֑וֹז יִבְטַ֓ח **׀** כִּֽי־יָגִ֖יחַ יַרְדֵּ֣ן אֶל־פִּֽיהוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -16976,7 +16976,7 @@ There is not his like upon the earth, constituted without fear.
 [https://torahapp.org/share/book/Job/r/41:26](https://torahapp.org/share/book/Job/r/41:26)
 
 
-אֵֽת־כׇּל־גָּבֹ֥הַּ יִרְאֶ֑ה ה֝֗וּא מֶ֣לֶךְ עַל־כׇּל־בְּנֵי־שָֽׁחַץ׃{פ}
+אֵֽת־כׇּל־גָּבֹ֥הַּ יִרְאֶ֑ה ה֝֗וּא מֶ֣לֶךְ עַל־כׇּל־בְּנֵי־שָֽׁחַץ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -17027,7 +17027,7 @@ I have [always] known that You are omnipotent, and that no thought is withheld f
 [https://torahapp.org/share/book/Job/r/42:3](https://torahapp.org/share/book/Job/r/42:3)
 
 
-מִ֤י זֶ֨ה**׀** מַעְלִ֥ים עֵצָ֗ה בְּֽלִ֫י־דָ֥עַת לָכֵ֣ן הִ֭גַּדְתִּי וְלֹ֣א אָבִ֑ין נִפְלָא֥וֹת מִ֝מֶּ֗נִּי וְלֹ֣א אֵדָֽע׃
+מִ֤י זֶ֨ה **׀** מַעְלִ֥ים עֵצָ֗ה בְּֽלִ֫י־דָ֥עַת לָכֵ֣ן הִ֭גַּדְתִּי וְלֹ֣א אָבִ֑ין נִפְלָא֥וֹת מִ֝מֶּ֗נִּי וְלֹ֣א אֵדָֽע׃
 
 
 **The Koren Jerusalem Bible:**
@@ -17075,7 +17075,7 @@ I have heard of Thee by the hearing of the ear: but now my eye sees Thee.
 [https://torahapp.org/share/book/Job/r/42:6](https://torahapp.org/share/book/Job/r/42:6)
 
 
-עַל־כֵּ֭ן אֶמְאַ֣ס וְנִחַ֑מְתִּי עַל־עָפָ֥ר וָאֵֽפֶר׃{פ}
+עַל־כֵּ֭ן אֶמְאַ֣ס וְנִחַ֑מְתִּי עַל־עָפָ֥ר וָאֵֽפֶר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -17091,7 +17091,7 @@ Therefore, I despise [my life]. And I would be consoled [if I could return] to d
 [https://torahapp.org/share/book/Job/r/42:7](https://torahapp.org/share/book/Job/r/42:7)
 
 
-וַיְהִ֗י אַחַ֨ר דִּבֶּ֧ר יְהֹוָ֛ה אֶת־הַדְּבָרִ֥ים הָאֵ֖לֶּה אֶל־אִיּ֑וֹב וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־אֱלִיפַ֣ז הַתֵּימָנִ֗י חָרָ֨ה אַפִּ֤י בְךָ֙ וּבִשְׁנֵ֣י רֵעֶ֔יךָ כִּ֠י לֹ֣א דִבַּרְתֶּ֥ם אֵלַ֛י נְכוֹנָ֖ה כְּעַבְדִּ֥י אִיּֽוֹב׃{ס}
+וַיְהִ֗י אַחַ֨ר דִּבֶּ֧ר יְהֹוָ֛ה אֶת־הַדְּבָרִ֥ים הָאֵ֖לֶּה אֶל־אִיּ֑וֹב וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־אֱלִיפַ֣ז הַתֵּימָנִ֗י חָרָ֨ה אַפִּ֤י בְךָ֙ וּבִשְׁנֵ֣י רֵעֶ֔יךָ כִּ֠י לֹ֣א דִבַּרְתֶּ֥ם אֵלַ֛י נְכוֹנָ֖ה כְּעַבְדִּ֥י אִיּֽוֹב׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -17107,7 +17107,7 @@ And it was, after G d had spoken these words to Iyyov, that the L rd said to Eli
 [https://torahapp.org/share/book/Job/r/42:8](https://torahapp.org/share/book/Job/r/42:8)
 
 
-וְעַתָּ֡ה קְחוּ־לָכֶ֣ם שִׁבְעָֽה־פָרִים֩ וְשִׁבְעָ֨ה אֵילִ֜ים וּלְכ֣וּ**׀** אֶל־עַבְדִּ֣י אִיּ֗וֹב וְהַעֲלִיתֶ֤ם עוֹלָה֙ בַּעַדְכֶ֔ם וְאִיּ֣וֹב עַבְדִּ֔י יִתְפַּלֵּ֖ל עֲלֵיכֶ֑ם כִּ֧י אִם־פָּנָ֣יו אֶשָּׂ֗א לְבִלְתִּ֞י עֲשׂ֤וֹת עִמָּכֶם֙ נְבָלָ֔ה כִּ֠י לֹ֣א דִבַּרְתֶּ֥ם אֵלַ֛י נְכוֹנָ֖ה כְּעַבְדִּ֥י אִיּֽוֹב׃
+וְעַתָּ֡ה קְחוּ־לָכֶ֣ם שִׁבְעָֽה־פָרִים֩ וְשִׁבְעָ֨ה אֵילִ֜ים וּלְכ֣וּ **׀** אֶל־עַבְדִּ֣י אִיּ֗וֹב וְהַעֲלִיתֶ֤ם עוֹלָה֙ בַּעַדְכֶ֔ם וְאִיּ֣וֹב עַבְדִּ֔י יִתְפַּלֵּ֖ל עֲלֵיכֶ֑ם כִּ֧י אִם־פָּנָ֣יו אֶשָּׂ֗א לְבִלְתִּ֞י עֲשׂ֤וֹת עִמָּכֶם֙ נְבָלָ֔ה כִּ֠י לֹ֣א דִבַּרְתֶּ֥ם אֵלַ֛י נְכוֹנָ֖ה כְּעַבְדִּ֥י אִיּֽוֹב׃
 
 
 **The Koren Jerusalem Bible:**

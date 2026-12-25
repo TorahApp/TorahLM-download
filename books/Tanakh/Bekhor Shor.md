@@ -448,7 +448,7 @@ He said, "It was since, **I heard Your voice in the Garden, and I was afraid bec
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Genesis/r/3:11:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Genesis/r/3:11:1)
 
 
-אמר לו הק' מתוך דבריך נתפשת כי כמה פעמים באתי אליך ולא הקפדת על שאתה ערום כדכתיב למעלה והיו שניהם ערומים ועכשיו אתה מקפיד, **מי הגיד לך כי ערום אתה** שאין נקרא ערום אלא מי שראוי ללבוש ואין לו, אין דרך לומר על הבהמה ערומה היא כיון שאינה ראויה לבגדים כי היא מכוסה בכסות הראוי לה, ואף הגדולים הלבושים בבגדים גרועים קוראין עצמן ערומים לפי שאין להם בגדים הראוין להם, וגם אתה קורא עצמך ערום כלו' שאתה ראוי לבגדים מי הגיד לך שאתה ראוי לבגדים**המן העץ וגו':**
+אמר לו הק' מתוך דבריך נתפשת כי כמה פעמים באתי אליך ולא הקפדת על שאתה ערום כדכתיב למעלה והיו שניהם ערומים ועכשיו אתה מקפיד, **מי הגיד לך כי ערום אתה** שאין נקרא ערום אלא מי שראוי ללבוש ואין לו, אין דרך לומר על הבהמה ערומה היא כיון שאינה ראויה לבגדים כי היא מכוסה בכסות הראוי לה, ואף הגדולים הלבושים בבגדים גרועים קוראין עצמן ערומים לפי שאין להם בגדים הראוין להם, וגם אתה קורא עצמך ערום כלו' שאתה ראוי לבגדים מי הגיד לך שאתה ראוי לבגדים **המן העץ וגו':**
 
 
 The Holy One said to him, "From your words, you are caught! How many times did I come to you and you were not concerned that you were naked." As it is written above (Genesis 2:25), "The two of them were naked." "But now you are concerned? **Who told you that you were naked?**" As only something that is fit for clothing, but does not have any, is called naked. It is not customary to say that a beast is naked, since it is not fit for clothing. For it is covered with the covering that is fit for it. And even great people who wear inferior clothing call themselves naked, because they do not have clothes that are fit for them. "And you also call yourself, naked" - meaning to say, that you are fit for clothes. "Who told you that you are fit for clothes? **From the tree whereof, etc.**"
@@ -7684,7 +7684,7 @@ It is to be a commemoration for them that their forefather fought with the angel
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Genesis/r/49:2:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Genesis/r/49:2:1)
 
 
-**הקבצו** **ושמעו.** מכריז היה להם שיבואו לשמוע נבואת אביהם ועניין ברכתם:
+**הקבצו ושמעו.** מכריז היה להם שיבואו לשמוע נבואת אביהם ועניין ברכתם:
 
 
 ###### Bekhor Shor, Genesis 49:3:1
@@ -7692,7 +7692,7 @@ It is to be a commemoration for them that their forefather fought with the angel
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Genesis/r/49:3:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Genesis/r/49:3:1)
 
 
-**ראובן בכורי אתה.** שמודה אני שאתה בכורי **כחי וראשית** **אוני** לשון כח כמו (ישעיה מ' ולאין אונים עצמה ירבה וכפל מלה הוא:
+**ראובן בכורי אתה.** שמודה אני שאתה בכורי **כחי וראשית אוני** לשון כח כמו (ישעיה מ' ולאין אונים עצמה ירבה וכפל מלה הוא:
 
 
 ###### Bekhor Shor, Genesis 49:3:2
@@ -7812,7 +7812,7 @@ It is to be a commemoration for them that their forefather fought with the angel
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Genesis/r/49:6:4](https://torahapp.org/share/book/Bekhor%20Shor/s/Genesis/r/49:6:4)
 
 
-**ובאפם.** **וברצונם.** אפי' בלא כעס עוקרים שוריהם של בני אדם ולפיכך איני רוצה שימשלו על נפשי וכבודי כלו' על בניי שיוכלו להקהל ולהמתיק סוד עליהם:
+**ובאפם. וברצונם.** אפי' בלא כעס עוקרים שוריהם של בני אדם ולפיכך איני רוצה שימשלו על נפשי וכבודי כלו' על בניי שיוכלו להקהל ולהמתיק סוד עליהם:
 
 
 ###### Bekhor Shor, Genesis 49:7:1
@@ -9630,7 +9630,7 @@ And you will legislate decreed commands upon others; meaning to say, until Shilo
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Exodus/r/9:23:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Exodus/r/9:23:1)
 
 
-**וה' נתן קולות טוני"ר**(tonnère, Donner):
+**וה' נתן קולות טוני"ר** (tonnère, Donner):
 
 
 ###### Bekhor Shor, Exodus 9:23:2
@@ -11379,7 +11379,7 @@ And you will legislate decreed commands upon others; meaning to say, until Shilo
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Exodus/r/17:10:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Exodus/r/17:10:1)
 
 
-**ומשה אהרן וחור עלו.** עמו כדי לסמוך ידיו כי היה יודע שאם היה מניח ידו יהיו נרתעין בני המלחמה ויתגברו בני עמלק כמו שכת' שאם ירים ידו מתגברין ישראל שיודעים שהם נוצחין ומתגברין.**וכאשר יניח ידו.** כלו' אם יניח ידו יתש כחם כי יאמרו אין אנו מתגברין וגבר עמלק ולפיכך היו סומכין ידיו ולא היה מניח את ידיו וגבר ישראל כדכת' [**ויהי ידיו אמונה** קיימי בחזקם וכן (ישעיה כ"ב) יתד במקום נאמן פי' מקום חזק וכן (תהילים ק׳:ה׳) דור ודור אמונתו קיומו הגה"ה] **ויהי ידיו אמונה** ולא גבר מעולם עליהם עמלק כי לא הוצרך להניח וכן פי' הפסוק לפי שהיה יודע משה כי כאשר יניח ידו וגבר עמלק וכאשר ירים וגבר ישראל לפיכך העלה אהרן וחור עמו שלא יניח:
+**ומשה אהרן וחור עלו.** עמו כדי לסמוך ידיו כי היה יודע שאם היה מניח ידו יהיו נרתעין בני המלחמה ויתגברו בני עמלק כמו שכת' שאם ירים ידו מתגברין ישראל שיודעים שהם נוצחין ומתגברין. **וכאשר יניח ידו.** כלו' אם יניח ידו יתש כחם כי יאמרו אין אנו מתגברין וגבר עמלק ולפיכך היו סומכין ידיו ולא היה מניח את ידיו וגבר ישראל כדכת' [**ויהי ידיו אמונה** קיימי בחזקם וכן (ישעיה כ"ב) יתד במקום נאמן פי' מקום חזק וכן (תהילים ק׳:ה׳) דור ודור אמונתו קיומו הגה"ה] **ויהי ידיו אמונה** ולא גבר מעולם עליהם עמלק כי לא הוצרך להניח וכן פי' הפסוק לפי שהיה יודע משה כי כאשר יניח ידו וגבר עמלק וכאשר ירים וגבר ישראל לפיכך העלה אהרן וחור עמו שלא יניח:
 
 
 ###### Bekhor Shor, Exodus 17:13:1
@@ -12932,7 +12932,7 @@ And you will legislate decreed commands upon others; meaning to say, until Shilo
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Exodus/r/22:26:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Exodus/r/22:26:1)
 
 
-**כי היא כסותה לבדו.** כי זה כמו אי אם זה כסותה לבדו והוא שמלתו לעורו אז אני מזהירך שתשיבנו לו כי**במה ישכב** מאחר שאין לו אלא היא לבדה:
+**כי היא כסותה לבדו.** כי זה כמו אי אם זה כסותה לבדו והוא שמלתו לעורו אז אני מזהירך שתשיבנו לו כי **במה ישכב** מאחר שאין לו אלא היא לבדה:
 
 
 ###### Bekhor Shor, Exodus 22:26:2
@@ -15370,7 +15370,7 @@ And if a sacrifice of peace. Therefore it is called peace (shelamim), because fr
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Leviticus/r/7:9:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Leviticus/r/7:9:1)
 
 
-**וכל מנחה אשר תאפה בתנור... לכהן המקריב אתה לו תהיה;** **וכל מנחה בלולה בשמן וחרבה לכל בני אהרן.** ודאי כמו שפירשו רבותינו הוא, דלכל אשי בית אב הוא זו בזו, מכל מקום נראות המנחות הנאפות מתחלקות לאותן העומדים שם בשעת הקרבה, דכולם קרי המקריב וזה מגיש, וזה קומץ, וזה מקטיר, וזה מצית האש, ואינם ממתינים לאותם שאינם שם, לפי שלא יצטנן ויתקלקל. ולכך אומר לכהן המקריב אתה, אבל בלולה בשמן וחרבה, שאינה נאפת, צריך להמתין לכל אנשי בית אב, שאינה מתקלקלת, ולכך כתיב בה לכל בני אהרן; וזהו פשוטו לפי הדרשה. ולפי הסברא ולפי פשוטו של מקרא נראה, דנאפת בתנור לכהן המקריב אתה, אבל הבלולה וחרבה לכל אנשי המשמר, וסברא, לפי שטרח בה לאפות אותה בתנור, הרי הוא שלו. (אלו שני הפסוקים מפרשה דלעיל):
+**וכל מנחה אשר תאפה בתנור... לכהן המקריב אתה לו תהיה; וכל מנחה בלולה בשמן וחרבה לכל בני אהרן.** ודאי כמו שפירשו רבותינו הוא, דלכל אשי בית אב הוא זו בזו, מכל מקום נראות המנחות הנאפות מתחלקות לאותן העומדים שם בשעת הקרבה, דכולם קרי המקריב וזה מגיש, וזה קומץ, וזה מקטיר, וזה מצית האש, ואינם ממתינים לאותם שאינם שם, לפי שלא יצטנן ויתקלקל. ולכך אומר לכהן המקריב אתה, אבל בלולה בשמן וחרבה, שאינה נאפת, צריך להמתין לכל אנשי בית אב, שאינה מתקלקלת, ולכך כתיב בה לכל בני אהרן; וזהו פשוטו לפי הדרשה. ולפי הסברא ולפי פשוטו של מקרא נראה, דנאפת בתנור לכהן המקריב אתה, אבל הבלולה וחרבה לכל אנשי המשמר, וסברא, לפי שטרח בה לאפות אותה בתנור, הרי הוא שלו. (אלו שני הפסוקים מפרשה דלעיל):
 
 
 ###### Bekhor Shor, Leviticus 7:18:1
@@ -16893,7 +16893,7 @@ And if a sacrifice of peace. Therefore it is called peace (shelamim), because fr
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Leviticus/r/19:25:3](https://torahapp.org/share/book/Bekhor%20Shor/s/Leviticus/r/19:25:3)
 
 
-**אני ה'.**ואין ראוי להדרין לפני כי אם דבר מקובל, אי נמי, אל יקשה לך אם תאבד ג' שנים, כי בכך תהא תוספת וברכה בתבואה:
+**אני ה'.** ואין ראוי להדרין לפני כי אם דבר מקובל, אי נמי, אל יקשה לך אם תאבד ג' שנים, כי בכך תהא תוספת וברכה בתבואה:
 
 
 ###### Bekhor Shor, Leviticus 19:26:1
@@ -16981,7 +16981,7 @@ And if a sacrifice of peace. Therefore it is called peace (shelamim), because fr
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Leviticus/r/19:31:2](https://torahapp.org/share/book/Bekhor%20Shor/s/Leviticus/r/19:31:2)
 
 
-**אני ה'** **אלהיכם.** ואין לכם לבקש אלא ממני ומנביאי:
+**אני ה' אלהיכם.** ואין לכם לבקש אלא ממני ומנביאי:
 
 
 ###### Bekhor Shor, Leviticus 19:33:1
@@ -17165,7 +17165,7 @@ And if a sacrifice of peace. Therefore it is called peace (shelamim), because fr
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Leviticus/r/20:24:2](https://torahapp.org/share/book/Bekhor%20Shor/s/Leviticus/r/20:24:2)
 
 
-**אשר הבדלתי אתכם** **מן העמים.** וכשם שאני הבדלתי אתכם מן העמים שהם טמאים להיות טהורים וקדושים כן אתם תבדילו בין הבהמה הטהורה לטמאה, לקחת לכם הטהורה:
+**אשר הבדלתי אתכם מן העמים.** וכשם שאני הבדלתי אתכם מן העמים שהם טמאים להיות טהורים וקדושים כן אתם תבדילו בין הבהמה הטהורה לטמאה, לקחת לכם הטהורה:
 
 
 ###### Bekhor Shor, Leviticus 20:25:1
@@ -17683,7 +17683,7 @@ And if a sacrifice of peace. Therefore it is called peace (shelamim), because fr
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Leviticus/r/23:22:2](https://torahapp.org/share/book/Bekhor%20Shor/s/Leviticus/r/23:22:2)
 
 
-**לא תלקט** **לעני.** להזהיר עני על שלו, אפילו עני צריך להניח פאה בשדה, ואף שלא ילקט אדם לקרובו עני, אלא יניחנה לעני הנמצא ראשון, ואם עבר ולקטה לצרך קרובו, פלוגתא אם זכה לו אם לא זכה לו:
+**לא תלקט לעני.** להזהיר עני על שלו, אפילו עני צריך להניח פאה בשדה, ואף שלא ילקט אדם לקרובו עני, אלא יניחנה לעני הנמצא ראשון, ואם עבר ולקטה לצרך קרובו, פלוגתא אם זכה לו אם לא זכה לו:
 
 
 ###### Bekhor Shor, Leviticus 23:22:3
@@ -19535,7 +19535,7 @@ And if a sacrifice of peace. Therefore it is called peace (shelamim), because fr
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/7:23:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/7:23:1)
 
 
-**עתודים.**בן שתי שנים כמו אלים ולכך הקדימם לכשבים שהם בני שנתם אעפ"י שבכל מקום מקדים כבשים לעזים אבל שעיר בן שנתו הוא:
+**עתודים.** בן שתי שנים כמו אלים ולכך הקדימם לכשבים שהם בני שנתם אעפ"י שבכל מקום מקדים כבשים לעזים אבל שעיר בן שנתו הוא:
 
 
 ###### Bekhor Shor, Numbers 7:84:1
@@ -19999,7 +19999,7 @@ Verse: "For you wept before the LORD." Commentary: "In other words, not because 
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/11:19:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/11:19:1)
 
 
-**לא יום אחד.** בלבד**תאכלו**:
+**לא יום אחד.** בלבד **תאכלו**:
 
 
 Verse: "Not one day." Commentary: "Only (bilvad)" i.e : restricted to a specific condition or circumstance.
@@ -20254,7 +20254,7 @@ Verse: "They will flatten the ground for them" Commentary: "They flattened traps
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/12:10:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/12:10:1)
 
 
-**והענן סר מעל האהל.** ואחר כך**והנה מרים מצורעת כשלג** לאחר שנסתלק הענן כי אין דרך קדושה לעמוד במקום טומאה ומצורע טמא:
+**והענן סר מעל האהל.** ואחר כך **והנה מרים מצורעת כשלג** לאחר שנסתלק הענן כי אין דרך קדושה לעמוד במקום טומאה ומצורע טמא:
 
 
 ###### Bekhor Shor, Numbers 12:11:1
@@ -20286,7 +20286,7 @@ Verse: "They will flatten the ground for them" Commentary: "They flattened traps
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/12:13:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/12:13:1)
 
 
-**אל נא רפא נא.** בבקשה ממך**רפא נא לה** רפא עתה לה נא ראשון לשון בקשה והשיני לשון עתה ולפיכך השיבו אם עתה מיד תרפא א"כ לא תהיה נזופה אפי' יום אחד ואם אבי' ירוק ירק בפניה להכלימה הלא תכלם ז' ימים בתמיה כי ה' של הלא תמוהה וכן כל הלא שבתורה והוא שינון ב"ל קל וחומר לשכינה ארבע' עשר שהרי מצינו בשאר מצורעים בין פשה בין לא פשה עושין לו הסגר השיני כדמפר' באשה כי תזריע והיינו י"ד יום אבל הכא דיו לבא מן הדין להיות כנדון **תסגר ז' ימים** ואחר תטהר:
+**אל נא רפא נא.** בבקשה ממך **רפא נא לה** רפא עתה לה נא ראשון לשון בקשה והשיני לשון עתה ולפיכך השיבו אם עתה מיד תרפא א"כ לא תהיה נזופה אפי' יום אחד ואם אבי' ירוק ירק בפניה להכלימה הלא תכלם ז' ימים בתמיה כי ה' של הלא תמוהה וכן כל הלא שבתורה והוא שינון ב"ל קל וחומר לשכינה ארבע' עשר שהרי מצינו בשאר מצורעים בין פשה בין לא פשה עושין לו הסגר השיני כדמפר' באשה כי תזריע והיינו י"ד יום אבל הכא דיו לבא מן הדין להיות כנדון **תסגר ז' ימים** ואחר תטהר:
 
 
 ###### Bekhor Shor, Numbers 12:15:1
@@ -20494,7 +20494,7 @@ Verse: "They will flatten the ground for them" Commentary: "They flattened traps
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/13:30:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/13:30:1)
 
 
-**ויהס כלב את העם.** שישמעו מה שמשה אומ' שהיה מדבר כדכת' במשנה תורה ואומ' אליכם לא תערצון ולא תיראון מהם כי ה' הוא ההולך וגו'**ויאמר עלה נעלה**:
+**ויהס כלב את העם.** שישמעו מה שמשה אומ' שהיה מדבר כדכת' במשנה תורה ואומ' אליכם לא תערצון ולא תיראון מהם כי ה' הוא ההולך וגו' **ויאמר עלה נעלה**:
 
 
 ###### Bekhor Shor, Numbers 13:31:1
@@ -21119,7 +21119,7 @@ I have forgiven according to your words: that I will be patient with them (liter
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/16:23:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/16:23:1)
 
 
-**אל** **אלהי הרוחת.** לבות ורוחות בני אדם ודעתם, אין תימה על מלך בשר ודם שסרחה עליו מדינה אם פורע מכולם שאינו מבחין בין אבו לשנאו אבל אתה מלך מלכי המלכים אתה יודע מי פשע ומי לא פשע, אם כן לא תקצוף על כולם, **האיש אחד יחטא** כי היו סבורים שהקב"ה מדבר על כל העדה והוא לא היה אומר כי אם על עדת קרח כמו שפי' להם **העלו מסביב למשכן קרח** אז אמר לעדה כמו שאמר להם הק':
+**אל אלהי הרוחת.** לבות ורוחות בני אדם ודעתם, אין תימה על מלך בשר ודם שסרחה עליו מדינה אם פורע מכולם שאינו מבחין בין אבו לשנאו אבל אתה מלך מלכי המלכים אתה יודע מי פשע ומי לא פשע, אם כן לא תקצוף על כולם, **האיש אחד יחטא** כי היו סבורים שהקב"ה מדבר על כל העדה והוא לא היה אומר כי אם על עדת קרח כמו שפי' להם **העלו מסביב למשכן קרח** אז אמר לעדה כמו שאמר להם הק':
 
 
 ###### Bekhor Shor, Numbers 16:25:1
@@ -21623,7 +21623,7 @@ I have forgiven according to your words: that I will be patient with them (liter
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/19:6:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/19:6:1)
 
 
-**ולקח** אלעזר**הכהן**:
+**ולקח** אלעזר **הכהן**:
 
 
 ###### Bekhor Shor, Numbers 19:7:1
@@ -21711,7 +21711,7 @@ I have forgiven according to your words: that I will be patient with them (liter
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/19:16:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/19:16:1)
 
 
-וכן הנוגע **על** **פני השדה.** שלא באהל **בחלל חרב או במת או בעצם אדם או בקבר** צריך הזאה שלישי ושביעי:
+וכן הנוגע **על פני השדה.** שלא באהל **בחלל חרב או במת או בעצם אדם או בקבר** צריך הזאה שלישי ושביעי:
 
 
 ###### Bekhor Shor, Numbers 19:18:1
@@ -21834,7 +21834,7 @@ They were hoping for a little compassion from Edom, their brother.
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/20:18:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/20:18:1)
 
 
-**ויאמר אליו אדום לא תעבר** **בי.** בתוכי דרך ערי סברו בני ישראל שמא הם מחזיקים אותנו כשקרנים דאיך יכול להיות שנעבור בגבולם ולא נשתה מן המים ולכך אינם רוצים להאמין בנו שנעבור בגבולם:
+**ויאמר אליו אדום לא תעבר בי.** בתוכי דרך ערי סברו בני ישראל שמא הם מחזיקים אותנו כשקרנים דאיך יכול להיות שנעבור בגבולם ולא נשתה מן המים ולכך אינם רוצים להאמין בנו שנעבור בגבולם:
 
 
 ###### Bekhor Shor, Numbers 20:19:1
@@ -22154,7 +22154,7 @@ They were hoping for a little compassion from Edom, their brother.
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/21:28:5](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/21:28:5)
 
 
-**נתן בניו** **פליטם.** כלו' אותם מבניו שהיו פליטי חרב מחרב סיחון:
+**נתן בניו פליטם.** כלו' אותם מבניו שהיו פליטי חרב מחרב סיחון:
 
 
 ###### Bekhor Shor, Numbers 21:28:6
@@ -22338,7 +22338,7 @@ They were hoping for a little compassion from Edom, their brother.
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/22:30:2](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/22:30:2)
 
 
-**מעודך עד היום.** [קאי א**הסכן** **הסכנתי** כאדם שאומר המעולם עשיתי לך כן, וכך אמרה לו מאחר שאיני רגילה בכך, היה לך להבין שלא בחנם הייתי עושה]:
+**מעודך עד היום.** [קאי א**הסכן הסכנתי** כאדם שאומר המעולם עשיתי לך כן, וכך אמרה לו מאחר שאיני רגילה בכך, היה לך להבין שלא בחנם הייתי עושה]:
 
 
 ###### Bekhor Shor, Numbers 22:32:1
@@ -22370,7 +22370,7 @@ They were hoping for a little compassion from Edom, their brother.
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/22:33:3](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/22:33:3)
 
 
-**גם** **אתכה הרגתי.** [כמו שאמרת עליה שאמרת "לו יש חרב בידי"]:
+**גם אתכה הרגתי.** [כמו שאמרת עליה שאמרת "לו יש חרב בידי"]:
 
 
 ###### Bekhor Shor, Numbers 22:33:4
@@ -22386,7 +22386,7 @@ They were hoping for a little compassion from Edom, their brother.
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/22:35:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/22:35:1)
 
 
-אך **את הדבר אשר אדבר אליך** **אתו תעשה.** [ולא תל עוד על דעת ראשונה שאם יעלה עוד על דעתך תהרג בחרב וכדי לירשאו ולבהלו בא המלאך]:
+אך **את הדבר אשר אדבר אליך אתו תעשה.** [ולא תל עוד על דעת ראשונה שאם יעלה עוד על דעתך תהרג בחרב וכדי לירשאו ולבהלו בא המלאך]:
 
 
 ###### Bekhor Shor, Numbers 22:41:1
@@ -22474,7 +22474,7 @@ They were hoping for a little compassion from Edom, their brother.
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/23:17:2](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/23:17:2)
 
 
-**מה** דבר**דבר ה'.** כלו' יודע אני בך שלא תאמר אלא מה שדיבר ה' והוא ענה לו מה אתה סבור שדיבר:
+**מה** דבר **דבר ה'.** כלו' יודע אני בך שלא תאמר אלא מה שדיבר ה' והוא ענה לו מה אתה סבור שדיבר:
 
 
 ###### Bekhor Shor, Numbers 23:19:1
@@ -22482,7 +22482,7 @@ They were hoping for a little compassion from Edom, their brother.
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/23:19:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/23:19:1)
 
 
-**לא איש אל** **ויכזב.** כזב קורא מי שחוזר בדבורו בחנם שיש ספק בידו לעשות מה שאמר והוא אינו עומד בדבורו וחוזר בו בחנם, זהו כזבן, אבל הק' אינו כן, וכן **אדם ויתנחם** כמו אדם שאין ספק לעשות מה שאמר ומתנחם על מה שאמרו אבל הק' כל יכול ואלו שתי מדות אינם מצויות בהק', אבל יש מידה שלישית כגון אדם שאומר לחבירו אני נותן לך כך וכך בשביל שתכבדינו ותעבדינו וזה אינו רוצה לעבוד ולכבד והוא מתנחם מלתת לו וזאת הנחמה בפשיעת המקבל שלא מילא תנאו, והנותן אמיתי ועמד בדבורו שלא התנה אלא על מנת, וכן גבי רעה שאדם אומ' להרע לחבירו ובא זה ופייסו ואינו עושה לו רע: זה מצוי בהק' - כי הדין עמו - כמו גבי אדם דכתי' "כי נחמתי כי עשתים" שאני בראתים לכבודי כדכתי' "כל הנקרא בשמי לכבודי בראתיו" וגו' והם השחיתו דרכם לכך נחמתי על פשיעתם וכן "נחמתי כי המלכתי את שאול למלך כי שב מאחרי" ואני אמרתי לו על ידי שמואל "והיתם גם אתם וגם המלך אשר מלך עליכם אחרי ה' אלהיכם" והוא שב מאחרי, וכן במדה רעה כמו בנינוה ובישראל ששבו מדרכם הרעה ומן החמס "וינחם ה' על הרעה" וכן הוא אומ' ודוד "אם ישמרו בניך את דרכם" וכן פי' בבראשית כי [ג' נחמות מצויות באדם, אחת שאינו עומד בדבורו ואחת שאינו יכול ואחת בפשיעת המקבל ועל השנים אמר בלעם] שאינו בהק' נחמת כזב ונחמת שאינו יכול ולכך מתמה ואומ' ההוא הק' אמר ולא יעשה וגו' בתמיה:
+**לא איש אל ויכזב.** כזב קורא מי שחוזר בדבורו בחנם שיש ספק בידו לעשות מה שאמר והוא אינו עומד בדבורו וחוזר בו בחנם, זהו כזבן, אבל הק' אינו כן, וכן **אדם ויתנחם** כמו אדם שאין ספק לעשות מה שאמר ומתנחם על מה שאמרו אבל הק' כל יכול ואלו שתי מדות אינם מצויות בהק', אבל יש מידה שלישית כגון אדם שאומר לחבירו אני נותן לך כך וכך בשביל שתכבדינו ותעבדינו וזה אינו רוצה לעבוד ולכבד והוא מתנחם מלתת לו וזאת הנחמה בפשיעת המקבל שלא מילא תנאו, והנותן אמיתי ועמד בדבורו שלא התנה אלא על מנת, וכן גבי רעה שאדם אומ' להרע לחבירו ובא זה ופייסו ואינו עושה לו רע: זה מצוי בהק' - כי הדין עמו - כמו גבי אדם דכתי' "כי נחמתי כי עשתים" שאני בראתים לכבודי כדכתי' "כל הנקרא בשמי לכבודי בראתיו" וגו' והם השחיתו דרכם לכך נחמתי על פשיעתם וכן "נחמתי כי המלכתי את שאול למלך כי שב מאחרי" ואני אמרתי לו על ידי שמואל "והיתם גם אתם וגם המלך אשר מלך עליכם אחרי ה' אלהיכם" והוא שב מאחרי, וכן במדה רעה כמו בנינוה ובישראל ששבו מדרכם הרעה ומן החמס "וינחם ה' על הרעה" וכן הוא אומ' ודוד "אם ישמרו בניך את דרכם" וכן פי' בבראשית כי [ג' נחמות מצויות באדם, אחת שאינו עומד בדבורו ואחת שאינו יכול ואחת בפשיעת המקבל ועל השנים אמר בלעם] שאינו בהק' נחמת כזב ונחמת שאינו יכול ולכך מתמה ואומ' ההוא הק' אמר ולא יעשה וגו' בתמיה:
 
 
 ###### Bekhor Shor, Numbers 23:20:1
@@ -22490,7 +22490,7 @@ They were hoping for a little compassion from Edom, their brother.
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/23:20:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/23:20:1)
 
 
-[**הנה ברך לקחתי וברך.** וקבלתי מאת הק' וברך כלו' אברך אותם **לא** **אשיבנה** הברכה מהם] כי על כרחי אומ' מה שצוה עלי, וכן תירג' אונקלוס:
+[**הנה ברך לקחתי וברך.** וקבלתי מאת הק' וברך כלו' אברך אותם **לא אשיבנה** הברכה מהם] כי על כרחי אומ' מה שצוה עלי, וכן תירג' אונקלוס:
 
 
 ###### Bekhor Shor, Numbers 23:21:1
@@ -22773,7 +22773,7 @@ They were hoping for a little compassion from Edom, their brother.
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:20:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:20:1)
 
 
-**וירא את עמלק.. וירא את הקיני** [אלו שתי אומות לקח ביחד שעמלק היה ראשית מלחמות ישראל כדמתר' אונקלוס והקיני בא להקביל פניהם במדבר ועשה עמהם חסד שעל פיו העמידו שרי אלפים ושרי מאות] ומקומם ביחד כדכתי' "ויאמר שאול אל הקיני סרו רדו מתוך העמלקי: [ועתה ראה מה בין הנלחם לגומל חסד]**עמלק…עדי אבד** שיהיה נאבד מן העולם כדכתי' "אמחה את זכה עמלק מתחת השמים" והקיני **איתן** **מושבך** **ושים** [שם דבר כלו' ושימת מושבך **בסלע** חזק]:
+**וירא את עמלק.. וירא את הקיני** [אלו שתי אומות לקח ביחד שעמלק היה ראשית מלחמות ישראל כדמתר' אונקלוס והקיני בא להקביל פניהם במדבר ועשה עמהם חסד שעל פיו העמידו שרי אלפים ושרי מאות] ומקומם ביחד כדכתי' "ויאמר שאול אל הקיני סרו רדו מתוך העמלקי: [ועתה ראה מה בין הנלחם לגומל חסד] **עמלק…עדי אבד** שיהיה נאבד מן העולם כדכתי' "אמחה את זכה עמלק מתחת השמים" והקיני **איתן מושבך ושים** [שם דבר כלו' ושימת מושבך **בסלע** חזק]:
 
 
 ###### Bekhor Shor, Numbers 24:22:1
@@ -22905,7 +22905,7 @@ The people who are fortunate after the burning, a fire that does not consume the
 **ושם האשה המכה.** [להודיעך כי גדולים היו וצריך שיבטיחנו הק' כמו שאמ' "אל תירא אברם" אחר שהרג המלכים ורבותינו אמרו שלא נתכהן פנחס עד שהרג לזמרי שכשנתן הק' כהונה, לאהרן ולבניו ולזרעם שיולידו לאחר שנעשו כהנים נתנה, תדע דהא כת' (בפרשה) [בפרשת] בגדים "ולבניו תעשה כתנת" אבל לבני בניו לא צוה]:
 
 
-**And the name of the woman who struck (him) is...**To inform you that they were great, and it is necessary for the Holy One to reassure us, just as He said to Abraham, "Fear not, Abram," after he killed the kings. And our sages have said that Pinchas did not take any spoils until he killed Zimri. When the Lord granted priesthood to Aaron and his sons and their descendants, after they became priests, it is known that it is written in the portion of the garments, "And for his sons you shall make tunics," but for his grandsons, He did not command.
+**And the name of the woman who struck (him) is...** To inform you that they were great, and it is necessary for the Holy One to reassure us, just as He said to Abraham, "Fear not, Abram," after he killed the kings. And our sages have said that Pinchas did not take any spoils until he killed Zimri. When the Lord granted priesthood to Aaron and his sons and their descendants, after they became priests, it is known that it is written in the portion of the garments, "And for his sons you shall make tunics," but for his grandsons, He did not command.
 
 
 ###### Bekhor Shor, Numbers 25:18:1
@@ -22929,7 +22929,7 @@ The people who are fortunate after the burning, a fire that does not consume the
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/26:4:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/26:4:1)
 
 
-**כאשר צוה ה' את משה** **ובני ישראל היוצאים.** [שהיו נמנין מבן עשרים כמו כן נמנו כאן מבן עשרים] ולפי שחלוקת הארץ שייכא ביוצאי מצרים לדברי הכל הזכיר כאן יוצאי מצרים. ובזה המנין מנה והזכיר עד לשלא היה להם בנים כבר פיר' לעיל. [ונקראים על משפחת אחיהם שהיתה משפחת מרובה ונטמעו בהם ולא היה להם שם לעצמן כגון בבני שמעון שאינו מונה משפחות לאהד ולצוחר, וגם מבני אשר, ישוה לא מנה לו משפחה ונטמעו בני ישוה עם בני ישוי, ופעמים שאין המשפחה נקראת אלא בני בניהם כגון "לזרח משפחת הזרחי" ולא מצינו זרח בבני שמעון אלא מבני בניו היה והיה גדול ונתלה בו המשפחה, וכן אצבון וכן ארד ונעמן שהיו בני בלע ומדקאמ' "לבלע משפחת הבלעי" שהיו לבלע בנים אחרים שנקראו על שמו שהוא אומר "למכיר משפחת המכירי". ויש מהם שנשתנו שמם קצת כגון ימואל נמואל, חושים שוחם, אחי אחירם, חופים שפופם:
+**כאשר צוה ה' את משה ובני ישראל היוצאים.** [שהיו נמנין מבן עשרים כמו כן נמנו כאן מבן עשרים] ולפי שחלוקת הארץ שייכא ביוצאי מצרים לדברי הכל הזכיר כאן יוצאי מצרים. ובזה המנין מנה והזכיר עד לשלא היה להם בנים כבר פיר' לעיל. [ונקראים על משפחת אחיהם שהיתה משפחת מרובה ונטמעו בהם ולא היה להם שם לעצמן כגון בבני שמעון שאינו מונה משפחות לאהד ולצוחר, וגם מבני אשר, ישוה לא מנה לו משפחה ונטמעו בני ישוה עם בני ישוי, ופעמים שאין המשפחה נקראת אלא בני בניהם כגון "לזרח משפחת הזרחי" ולא מצינו זרח בבני שמעון אלא מבני בניו היה והיה גדול ונתלה בו המשפחה, וכן אצבון וכן ארד ונעמן שהיו בני בלע ומדקאמ' "לבלע משפחת הבלעי" שהיו לבלע בנים אחרים שנקראו על שמו שהוא אומר "למכיר משפחת המכירי". ויש מהם שנשתנו שמם קצת כגון ימואל נמואל, חושים שוחם, אחי אחירם, חופים שפופם:
 
 
 ###### Bekhor Shor, Numbers 26:11:1
@@ -23121,7 +23121,7 @@ The people who are fortunate after the burning, a fire that does not consume the
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/28:2:2](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/28:2:2)
 
 
-**תשמרו** **להקריב לי במועדו.** שלא יפסוק בשום ענין ולא תאמרו אם לא תקרב היום יהיו לו תשלומין למחר לכך נאמר "במועדו" שלא יהא הפסק:
+**תשמרו להקריב לי במועדו.** שלא יפסוק בשום ענין ולא תאמרו אם לא תקרב היום יהיו לו תשלומין למחר לכך נאמר "במועדו" שלא יהא הפסק:
 
 
 ###### Bekhor Shor, Numbers 28:5:1
@@ -23415,7 +23415,7 @@ the zeal of Pinchas
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/30:16:2](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/30:16:2)
 
 
-**ונשא** הוא**את עונה.** [אבל היא אנוסה שסבורה שיכול להפר] וביבם אם יכול להפר ג' מחלוקת בדבר. איכא למ"ד אין זיקה כלל ואין יכול להפר אפי' אין שם אלא יבם אחד, ואיכא למאן דאמר יש זיקה אפי' בהרבה אחין וכולם יכולים להפר, ואיכא למ"ד בחד אחין יש זיקה ויכול להפר אם אין שם אלא יבם אחד אבל לא בתרי אחי שאם שומרת לשני יבמין אינם יכולין להפר לא זה ולא זה אלא שניהם כאחד:
+**ונשא** הוא **את עונה.** [אבל היא אנוסה שסבורה שיכול להפר] וביבם אם יכול להפר ג' מחלוקת בדבר. איכא למ"ד אין זיקה כלל ואין יכול להפר אפי' אין שם אלא יבם אחד, ואיכא למאן דאמר יש זיקה אפי' בהרבה אחין וכולם יכולים להפר, ואיכא למ"ד בחד אחין יש זיקה ויכול להפר אם אין שם אלא יבם אחד אבל לא בתרי אחי שאם שומרת לשני יבמין אינם יכולין להפר לא זה ולא זה אלא שניהם כאחד:
 
 
 ###### Bekhor Shor, Numbers 31:3:1
@@ -23554,7 +23554,7 @@ the zeal of Pinchas
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/32:41:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/32:41:1)
 
 
-**ויקרא אתהם** **חות יאיר** וכן **ויקרא לה נבח בשמו.** [להזכיר עליהם שם גבורתם]:
+**ויקרא אתהם חות יאיר** וכן **ויקרא לה נבח בשמו.** [להזכיר עליהם שם גבורתם]:
 
 
 ###### Bekhor Shor, Numbers 32:41:2
@@ -24171,7 +24171,7 @@ the zeal of Pinchas
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/3:25:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/3:25:1)
 
 
-עתה**אעברה נא.** כי אז מלאת כל תאות לבי. ואיני מבקש בשביל חמדת הארץ, שהרי אני לוי ואין לי חלק ונחלה ואיני מגעגע רק על הראיה:
+עתה **אעברה נא.** כי אז מלאת כל תאות לבי. ואיני מבקש בשביל חמדת הארץ, שהרי אני לוי ואין לי חלק ונחלה ואיני מגעגע רק על הראיה:
 
 
 ###### Bekhor Shor, Deuteronomy 3:26:1
@@ -24323,7 +24323,7 @@ the zeal of Pinchas
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/4:20:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/4:20:1)
 
 
-**ואותך** **לקח [ה' וגו'] להיות [לו] עם נחלה.** וסגולה, ואיך תשתחוה לכל צבא השמים שנבראו לשמש להדיוטות? דבר גנאי הוא זה והשחתה:
+**ואותך לקח [ה' וגו'] להיות [לו] עם נחלה.** וסגולה, ואיך תשתחוה לכל צבא השמים שנבראו לשמש להדיוטות? דבר גנאי הוא זה והשחתה:
 
 
 ###### Bekhor Shor, Deuteronomy 4:21:1
@@ -24443,7 +24443,7 @@ the zeal of Pinchas
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/4:35:2](https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/4:35:2)
 
 
-**לדעת.** להודיע**כי ה' הוא האלהים [וגו']**:
+**לדעת.** להודיע **כי ה' הוא האלהים [וגו']**:
 
 
 ###### Bekhor Shor, Deuteronomy 4:36:1
@@ -25510,7 +25510,7 @@ the zeal of Pinchas
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/11:12:2](https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/11:12:2)
 
 
-**תמיד עיני ה' אלהיך בה.** לבדקם שאינם ניזונים אלא על פי מעשיהם. ואומר הק' כשהוא פוקד אותם **והיה אם שמוע תשמעו אל מצותי.** אני אתן גשמים ו**מטר ארצכם** **בעתו** בעת הצורך לתבואות, ולפיכך צריך אתה להזהר במצות:
+**תמיד עיני ה' אלהיך בה.** לבדקם שאינם ניזונים אלא על פי מעשיהם. ואומר הק' כשהוא פוקד אותם **והיה אם שמוע תשמעו אל מצותי.** אני אתן גשמים ו**מטר ארצכם בעתו** בעת הצורך לתבואות, ולפיכך צריך אתה להזהר במצות:
 
 
 ###### Bekhor Shor, Deuteronomy 11:14:1
@@ -27762,7 +27762,7 @@ the zeal of Pinchas
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/21:23:2](https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/21:23:2)
 
 
-**ולא תטמא את** (הארץ)**אדמתך.** טעם אחד, כלומר: לכך לא תלין שאדם מת מטמא את הנוגע בו והמאהיל תחתיו, ונמצאו נושאי־טהרות לבני־אדם־טהורים מטמאים:
+**ולא תטמא את** (הארץ) **אדמתך.** טעם אחד, כלומר: לכך לא תלין שאדם מת מטמא את הנוגע בו והמאהיל תחתיו, ונמצאו נושאי־טהרות לבני־אדם־טהורים מטמאים:
 
 
 ###### Bekhor Shor, Deuteronomy 22:2:1
@@ -31439,7 +31439,7 @@ the zeal of Pinchas
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/32:43:4](https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/32:43:4)
 
 
-ויש לפר' מקראות הללו **כי גוי אובד עצות המה** על ישראל. שהיה להם לתת לב כשחוטאין איכה ירדוף אחד מן הגוים אלף מהם **אם לא כי צורם מכרם** בפשעיהם. והיה להם לחזור בתשובה לפניו, כי יודעים הם**כי לא כצורינו צורם** של גוים:
+ויש לפר' מקראות הללו **כי גוי אובד עצות המה** על ישראל. שהיה להם לתת לב כשחוטאין איכה ירדוף אחד מן הגוים אלף מהם **אם לא כי צורם מכרם** בפשעיהם. והיה להם לחזור בתשובה לפניו, כי יודעים הם **כי לא כצורינו צורם** של גוים:
 
 
 ###### Bekhor Shor, Deuteronomy 32:43:5

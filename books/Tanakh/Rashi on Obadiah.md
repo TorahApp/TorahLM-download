@@ -410,7 +410,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **וְגָלוּת יְרוּשָׁלַ͏ִם אֲשֶׁר בִּסְפָרַד.** שֶׁהֵם מִבְּנֵי יְהוּדָה אֲשֶׁר גָּלוּ לִסְפָרַד, הֵם יִירְשׁוּ אֶת עָרֵי הַנֶּגֶב שֶׁבִּדְרוֹמָהּ שֶׁל אֶרֶץ יִשְׂרָאֵל. וְאוֹמְרִים הַפּוֹתְרִים: **צָרְפַת** הוּא הַמַּלְכוּת שֶׁקּוֹרִין פרנצ״א בְּלַעַ״ז. **סְפָרַד** תִּרְגֵּם יוֹנָתָן: אספמיא:
 
 
-**and the exile of Jerusalem which is in Sepharad**—who are of the people of Judah who were exiled to Sepharad - they shall inherit the cities of the southland, which are in the southern part of Eretz Israel. The exegetes claim that Zarephath is the kingdom called France in French. **Sepharad**—*Jonathan*renders: Spain.
+**and the exile of Jerusalem which is in Sepharad**—who are of the people of Judah who were exiled to Sepharad - they shall inherit the cities of the southland, which are in the southern part of Eretz Israel. The exegetes claim that Zarephath is the kingdom called France in French. **Sepharad**—*Jonathan* renders: Spain.
 
 
 

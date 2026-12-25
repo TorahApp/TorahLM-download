@@ -1,3 +1,703 @@
+# Mekorei HaRambam LeRashash on Mishneh Torah, Ownerless Property and Gifts
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות זכייה ומתנה
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ownerless%20Property%20and%20Gifts](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ownerless%20Property%20and%20Gifts)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Kinyan
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 1, License: Public Domain)
+
+
+## Chapter 7
+
+
+### Halakhah 8
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Ownerless Property and Gifts 7:8:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ownerless%20Property%20and%20Gifts/r/7:8:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ownerless%20Property%20and%20Gifts/r/7:8:1)
+
+
+**ושיעור השושבינות וכו'.** הציון אות ח' צריך למחקו כי כ"ז שייך להלכה דלעיל:
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Defilement of Foods
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות טומאת אוכלים
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20of%20Foods](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20of%20Foods)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Taharah
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 4, License: Public Domain)
+
+
+## Chapter 2
+
+
+### Halakhah 14
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Defilement of Foods 2:14:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20of%20Foods/r/2:14:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20of%20Foods/r/2:14:1)
+
+
+**בכ"מ,** בפ"ג דבכורות אמרינן דבסרוחה מעיקרא ל"צ קרא כו'. זהו דוקא לבר פדא אבל לר' יוחנן ע"ז קאי קרא דלגר אשר בשעריך כו' כמש"כ רבינו לעיל פ"א מהלכות אה"ט הי"ד:
+
+
+
+### Halakhah 18
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Defilement of Foods 2:18:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20of%20Foods/r/2:18:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20of%20Foods/r/2:18:1)
+
+
+**בכ"מ,** וכר' יוחנן. בזה גם בר פדא מודה:
+
+
+
+## Chapter 7
+
+
+### Halakhah 8
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Defilement of Foods 7:8:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20of%20Foods/r/7:8:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20of%20Foods/r/7:8:1)
+
+
+**בכ"מ,** ועוד שנינו שהתיאה כו' וא"י למה השמיטו רבינו. עמש"כ שם בהגהותי בס"ד:
+
+
+
+## Chapter 16
+
+
+### Halakhah 2
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Defilement of Foods 16:2:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20of%20Foods/r/16:2:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20of%20Foods/r/16:2:1)
+
+
+**ציין** הכ"מ מהירושלמי. אישתמיטתיה במחכ"ת שכ"ה גם בבבלי חגיגה (דף כ"ב:):
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Other Sources of Defilement
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות שאר אבות הטומאות
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Other%20Sources%20of%20Defilement](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Other%20Sources%20of%20Defilement)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Taharah
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 5, License: Public Domain)
+
+
+## Chapter 4
+
+
+### Halakhah 3
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Other Sources of Defilement 4:3:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Other%20Sources%20of%20Defilement/r/4:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Other%20Sources%20of%20Defilement/r/4:3:1)
+
+
+**צ"ל** הלכה אחת:
+
+
+
+### Halakhah 4
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Other Sources of Defilement 4:4:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Other%20Sources%20of%20Defilement/r/4:4:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Other%20Sources%20of%20Defilement/r/4:4:1)
+
+
+**צ"ל** הלכה אחת:
+
+
+
+## Chapter 6
+
+
+### Halakhah 5
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Other Sources of Defilement 6:5:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Other%20Sources%20of%20Defilement/r/6:5:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Other%20Sources%20of%20Defilement/r/6:5:1)
+
+
+**ובית ע"ז עצמו כו'.** הכ"מ לא ציין מקורו והוא משנה בע"ז (דף מ"ז:):
+
+
+
+### Halakhah 16
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Other Sources of Defilement 6:16:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Other%20Sources%20of%20Defilement/r/6:16:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Other%20Sources%20of%20Defilement/r/6:16:1)
+
+
+**הנוגע באב מאה"ט המושלך בתוך המקוה כו'.** עיין בכ"מ שציין מת"כ. וכ"ה בתוספתא ב"פ דמכשירין שמביא בסמוך. ועיין נדרים (דף ע"ה: ע"ו.) ובמש"כ שם:
+
+
+
+## Chapter 14
+
+
+### Halakhah 4
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Other Sources of Defilement 14:4:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Other%20Sources%20of%20Defilement/r/14:4:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Other%20Sources%20of%20Defilement/r/14:4:1)
+
+
+**שרץ שהיה מונח בכלי וכלי צף כו'.** המגיה בכ"מ כתב ע"ז ל"י למה שינה רבינו כו' דשם הבעיא במת כו'. לפי שיטת רבינו לעיל בהלכה ג' דל"א ספק טומאה צפה טהור אלא לשרץ בלבד דמשמע דבמת אפילו ספק מגע טמא ודלא כהתוס' שם ד"ה והמאהיל והמפרש בד"ה בעי רמב"ח. ע"כ א"א לגרוס בהאי בעיות מת (תור"ע אות נ"ג):
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Those Who Defile Bed or Seat
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות מטמאי משכב ומושב
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Those%20Who%20Defile%20Bed%20or%20Seat](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Those%20Who%20Defile%20Bed%20or%20Seat)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Taharah
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 1, License: Public Domain)
+
+
+## Chapter 4
+
+
+### Halakhah 6
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Those Who Defile Bed or Seat 4:6:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Those%20Who%20Defile%20Bed%20or%20Seat/r/4:6:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Those%20Who%20Defile%20Bed%20or%20Seat/r/4:6:1)
+
+
+**הרואה דם אחר דם טוהר בתוך כ"ד שעות ד"ש.** הכ"מ לא חשף מקורו והוא ברייתא בנדה (דף ל"ו) כדאוקימנא אליבא דרב ועמש"כ שם:
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Defilement by Leprosy
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות טומאת צרעת
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20Leprosy](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20Leprosy)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Taharah
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 6, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Halakhah 6
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Defilement by Leprosy 1:6:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20Leprosy/r/1:6:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20Leprosy/r/1:6:1)
+
+
+**בכ"מ,** וכ"נ דעת אונקלוס כו'. זה צריך להיות לקמיה כי הוא ראיה לדעת רבינו ורש"י:
+
+
+
+## Chapter 3
+
+
+### Halakhah 8
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Defilement by Leprosy 3:8:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20Leprosy/r/3:8:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20Leprosy/r/3:8:1)
+
+
+**בהשגת** הראב"ד וא"כ למה לא אמרו כו' כצ"ל:
+
+
+
+## Chapter 5
+
+
+### Halakhah 1
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Defilement by Leprosy 5:1:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20Leprosy/r/5:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20Leprosy/r/5:1:1)
+
+
+**ואם היתה המכה שלא מחמת האש** כצ"ל:
+
+
+
+## Chapter 10
+
+
+### Halakhah 1
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Defilement by Leprosy 10:1:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20Leprosy/r/10:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20Leprosy/r/10:1:1)
+
+
+**במל"מ,** ויש להסתפק בתולש לאחר הפטור מהו שילקה כו'. וסיים ול"מ גלוי לד"ז. בתוספתא רפ"ז מבואר להדיא דלוקה:
+
+
+
+## Chapter 11
+
+
+### Halakhah 1
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Defilement by Leprosy 11:1:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20Leprosy/r/11:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20Leprosy/r/11:1:1)
+
+
+**בכ"מ,** ד"ה כיצד מגלחו ופסק כר"ע מחבירו. גם מבלעדי זאת הלא סתם מתניתין כוותיה, ועתוי"ט פי"ד מ"ב:
+
+
+
+## Chapter 15
+
+
+### Halakhah 2
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Defilement by Leprosy 15:2:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20Leprosy/r/15:2:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20Leprosy/r/15:2:1)
+
+
+**בכ"מ,** בפי"ג הכוהה בראשון וההולך או קולפו. נ"ל להגיה כו' תחת או, עיין במשנה:
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Red Heifer
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות פרה אדומה
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Red%20Heifer](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Red%20Heifer)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Taharah
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 1, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Halakhah 3
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Red Heifer 1:3:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Red%20Heifer/r/1:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Red%20Heifer/r/1:3:1)
+
+
+**בכ"מ** תוספתא כו'. והובאה ג"כ בגמרא בכורות (דף כ"ה):
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Defilement by a Corpse
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות טומאת מת
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20a%20Corpse](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20a%20Corpse)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Taharah
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 2, License: Public Domain)
+
+
+## Chapter 15
+
+
+### Halakhah 1
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Defilement by a Corpse 15:1:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20a%20Corpse/r/15:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20a%20Corpse/r/15:1:1)
+
+
+**בהשגת** הראב"ד אבל למת שלם כו' דיו אם מיעטו לפחות מד'. וצע"ג דהתנן בפ"ג דאהלות מ"ו אבל להוציא הטומאה בפותח טפח פירוש אפילו מת שלם ע"ש:
+
+
+
+### Halakhah 3
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Defilement by a Corpse 15:3:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20a%20Corpse/r/15:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Defilement%20by%20a%20Corpse/r/15:3:1)
+
+
+**בהשגה** אבל לחור של טפח כו' אע"פ שאינו מבטל המיעוט. עכ"מ בשם הרי"ק של"מ מקום מאין חילק כן. ולעד"נ דהוציא זה מהא דשלהי שבת דפקקו את המאור בטפיח ושם לא ביטלן כמש"כ התוס' בב"ב (דף כ'):
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Substitution
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות תמורה
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Substitution](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Substitution)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Korbanot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 1, License: Public Domain)
+
+
+## Chapter 4
+
+
+### Halakhah 9
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Substitution 4:9:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Substitution/r/4:9:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Substitution/r/4:9:1)
+
+
+**ולד בע"מ כו' ויקרב כראוי לו.** הוא פלוגתת שמואל ובר פדא וכן פליגי בזה רבא ור"פ ר"פ אלו קדשים (דף י"ז:) ופסק כשמואל ורבא. וציון הכ"מ במקורו תמוה. אבל קשה דהא אפילו הם לא אמרו אלא לר"א אבל לרבנן משמע דלכ"ע רועה ורבינו פסק לעיל בהלכה ה' כרבנן. וע"כ לא היה בגירסתו ואליבא דר"א וכמ"ק בבכורות (דף ט"ו:):
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Offerings for Those with Incomplete Atonement
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות מחוסרי כפרה
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Offerings%20for%20Those%20with%20Incomplete%20Atonement](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Offerings%20for%20Those%20with%20Incomplete%20Atonement)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Korbanot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 2, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Halakhah 10
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Offerings for Those with Incomplete Atonement 1:10:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Offerings%20for%20Those%20with%20Incomplete%20Atonement/r/1:10:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Offerings%20for%20Those%20with%20Incomplete%20Atonement/r/1:10:1)
+
+
+**היה עליה ה' זיבות ודאות וה' לידות ספק** כצ"ל. עמש"כ בהגהותי לגמרא דשם בס"ד:
+
+
+
+## Chapter 5
+
+
+### Halakhah 8
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Offerings for Those with Incomplete Atonement 5:8:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Offerings%20for%20Those%20with%20Incomplete%20Atonement/r/5:8:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Offerings%20for%20Those%20with%20Incomplete%20Atonement/r/5:8:1)
+
+
+**וכן אם הביא אשמו.** ר"ל לנגע השני:
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Offerings for Unintentional Transgressions
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות שגגות
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Offerings%20for%20Unintentional%20Transgressions](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Offerings%20for%20Unintentional%20Transgressions)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Korbanot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 3, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Halakhah 4
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Offerings for Unintentional Transgressions 1:4:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Offerings%20for%20Unintentional%20Transgressions/r/1:4:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Offerings%20for%20Unintentional%20Transgressions/r/1:4:1)
+
+
+**ואם המלך כו'. מביא שעיר עזים לחטאת** כצ"ל:
+
+
+
+## Chapter 8
+
+
+### Halakhah 6
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Offerings for Unintentional Transgressions 8:6:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Offerings%20for%20Unintentional%20Transgressions/r/8:6:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Offerings%20for%20Unintentional%20Transgressions/r/8:6:1)
+
+
+**וכן אם נסתפק לו כו' או פלונית הערוה כו'. שחייב עליה ח' חטאות ה"ז מביא ח' א"ת.** נראה דלמד זה מהתוספתא פ"ה חתיכה של חלב פגול וחתיכה של חולין אכל את אחת מהן וא"י כו' מביא ב' אשמות תלוין:
+
+
+
+### Halakhah 7
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Offerings for Unintentional Transgressions 8:7:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Offerings%20for%20Unintentional%20Transgressions/r/8:7:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Offerings%20for%20Unintentional%20Transgressions/r/8:7:1)
+
+
+**בכ"מ,** ופסק כרבי כו' משום דמפרשי אמוראי למילתיה. לא היה צריך לטע"ז אלא דסתמא דמתני' שם בריש פרקין כוותיה:
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Firstlings
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות בכורות
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Firstlings](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Firstlings)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Korbanot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 1, License: Public Domain)
+
+
+## Chapter 6
+
+
+### Halakhah 8
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Firstlings 6:8:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Firstlings/r/6:8:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Firstlings/r/6:8:1)
+
+
+**ואם היו דמי העצמות יקרים כו'.** וכתב הכ"מ שם פלוגתא ופסק לקולא בדרבנן. תמוה דבגמרא איתא ולא פליגי כו':
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Paschal Offering
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות קרבן פסח
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Paschal%20Offering](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Paschal%20Offering)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Korbanot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 3, License: Public Domain)
+
+
+## Chapter 4
+
+
+### Halakhah 3
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Paschal Offering 4:3:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Paschal%20Offering/r/4:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Paschal%20Offering/r/4:3:1)
+
+
+**בכ"מ** ד"ה נטמא שלם. ודע דבגמרא רמי אמתני' ברייתא כו' וגם זו במתני' (בדף מ"ט):
+
+
+
+## Chapter 10
+
+
+### Halakhah 15
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Paschal Offering 10:15:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Paschal%20Offering/r/10:15:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Paschal%20Offering/r/10:15:1)
+
+
+**ונאכלין צלי על מצה ומרור** כ"נ דצ"ל. ותיבות בבית אחד למחוק:
+
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Paschal Offering 10:15:2
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Paschal%20Offering/r/10:15:2](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Paschal%20Offering/r/10:15:2)
+
+
+**והם חקות הפסח שכלל. זה שנאמר כו'** כנ"ל הפסקת הנקודה:
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Trespass
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות מעילה
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Trespass](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Trespass)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Avodah
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 2, License: Public Domain)
+
+
+## Chapter 3
+
+
+### Halakhah 1
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Trespass 3:1:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Trespass/r/3:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Trespass/r/3:1:1)
+
+
+**בכ"מ,** דחזקיה סבר היתר זריקה סגי הילכך כל שנתקבל הדם בהכשר כו' כצ"ל. אבל ע"ש בגמרא דס"ל לחזקיה היתר שחיטה:
+
+
+
+## Chapter 7
+
+
+### Halakhah 2
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Trespass 7:2:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Trespass/r/7:2:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Trespass/r/7:2:1)
+
+
+**עי'** מל"מ. ונראה דאישתמיטתיה גמרא דנדרים (דף לה.) דמבואר שם להדיא כמסקנתו ע"ש:
+
+
+
+---
+
 # Mekorei HaRambam LeRashash on Mishneh Torah, Service on the Day of Atonement
 
 מקורי הרמב"ם לרש"ש על משנה תורה, הלכות עבודת יום הכפורים
@@ -42,6 +742,179 @@ Version (He): Friedberg Edition (Segments: 2, License: Public Domain)
 
 
 **בלח"מ,** ובדברי ר"י גורס לעולם כהנים עולין באמצע כו'. איני יודע מה דחקו להגיה כן:
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Sacrifices Rendered Unfit
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות פסולי המוקדשין
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrifices%20Rendered%20Unfit](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrifices%20Rendered%20Unfit)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Avodah
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 5, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Halakhah 2
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Sacrifices Rendered Unfit 1:2:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrifices%20Rendered%20Unfit/r/1:2:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrifices%20Rendered%20Unfit/r/1:2:1)
+
+
+**בלח"מ,** דהלכה כר"י לגבי רב וכ"ש לגבי שמואל כו'. לחנם למד מק"ו דגמרא ערוכה היא בעירובין (דף מ"ז:) דשמואל ור"י הלכה כר"י:
+
+
+
+## Chapter 16
+
+
+### Halakhah 7
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Sacrifices Rendered Unfit 16:7:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrifices%20Rendered%20Unfit/r/16:7:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrifices%20Rendered%20Unfit/r/16:7:1)
+
+
+**במל"מ,** שמעינן מהאי ברייתא כו' וכן בהילוך דמתן כלי אליבא דכ"ע כו' מתפגל. לא זכר הרב ז"ל מש"כ בעצמו לעיל בפי"ג הלכה ו' לדעת רבינו דהילוך זה לא חשיב עבודה לפגל לר' יוחנן ע"ש:
+
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Sacrifices Rendered Unfit 16:7:2
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrifices%20Rendered%20Unfit/r/16:7:2](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrifices%20Rendered%20Unfit/r/16:7:2)
+
+
+**מה** שגמגם על מרן ז"ל מדוע לא הרגיש על רבינו לעיל בפי"ג שכתב ג"כ ובזריקתו. נ"ל פשוט דשם סיים להדיא על האש. ומה שכתב לשון זריקה כוונתו למה שכתב לעיל פ"ו מהלכות מעשה הקרבנות ה"ד ע"ש:
+
+
+
+## Chapter 18
+
+
+### Halakhah 3
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Sacrifices Rendered Unfit 18:3:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrifices%20Rendered%20Unfit/r/18:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrifices%20Rendered%20Unfit/r/18:3:1)
+
+
+**כל קרבן שנאמר שהוא פסול כו' כל האוכל ממנו כו' לוקה שנאמר לא תאכל כל תועבה.** ובהלכה ה' וכן קדשים שהוטל בהם מום כו' לוקה הרי הוא בכלל כל תועבה. לכאורה זה נקרא לאו שבכללות עי' סנהדרין (דף ס"ג), ויש לחלק וע"ש בתוס' ד"ה על כולם:
+
+
+
+### Halakhah 7
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Sacrifices Rendered Unfit 18:7:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrifices%20Rendered%20Unfit/r/18:7:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrifices%20Rendered%20Unfit/r/18:7:1)
+
+
+**אבל כו' כגון בשר חטאות הנשרפות כו' אינן מתפגלין לעולם.** עיין מש"כ בזה בזבחים (דף ל"ה) בס"ד:
+
+
+
+---
+
+# Mekorei HaRambam LeRashash on Mishneh Torah, Sacrificial Procedure
+
+מקורי הרמב"ם לרש"ש על משנה תורה, הלכות מעשה הקרבנות
+
+Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrificial%20Procedure](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrificial%20Procedure)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halakhah-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Avodah
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 5, License: Public Domain)
+
+
+## Chapter 2
+
+
+### Halakhah 6
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Sacrificial Procedure 2:6:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrificial%20Procedure/r/2:6:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrificial%20Procedure/r/2:6:1)
+
+
+**שהן באין בגלל הזבחים שלו.** כ"נ דצ"ל:
+
+
+
+## Chapter 5
+
+
+### Halakhah 4
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Sacrificial Procedure 5:4:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrificial%20Procedure/r/5:4:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrificial%20Procedure/r/5:4:1)
+
+
+**בכ"מ,** אח"כ מצאתי בפי"ג דזבחים כו' כצ"ל. והוא שם (דף ק"ז:):
+
+
+
+## Chapter 7
+
+
+### Halakhah 5
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Sacrificial Procedure 7:5:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrificial%20Procedure/r/7:5:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrificial%20Procedure/r/7:5:1)
+
+
+**ושריפת כל הנשרפין כשרה בזר ובלילה.** הכ"מ השמיט לציין מקורו, ואנכי מצאתיו בירושלמי ס"פ שני שעירי, ועמש"כ בס"ד בשבת (דף ס"ו) בד"ה כוורת בהלכה זו:
+
+
+
+## Chapter 9
+
+
+### Halakhah 14
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Sacrificial Procedure 9:14:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrificial%20Procedure/r/9:14:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrificial%20Procedure/r/9:14:1)
+
+
+**היה בעל התודה כהן כו' נאכל כו' שאין כו' קרוי מנחה.** גם כאן השמיט הכ"מ להראות מקורו, והוא במנחות (דף מ"ו:) אטו תודה ולחמה מי לא מנדבי כהנים ואכלי להו ואמר אביי שם טעמא דלחמי תודה לא איקרי מנחה:
+
+
+
+## Chapter 12
+
+
+### Halakhah 19
+
+###### Mekorei HaRambam LeRashash on Mishneh Torah, Sacrificial Procedure 12:19:1
+
+[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrificial%20Procedure/r/12:19:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Sacrificial%20Procedure/r/12:19:1)
+
+
+**אבל מנחת נסכים כו' ואם גבלה ביין של נסכים כו'.** עיין נו"ב חלק או"ח סי' כ"ב. ונראה שט"ס הוא וצ"ל בשמן:
 
 
 
@@ -175,11 +1048,11 @@ Version (He): Friedberg Edition (Segments: 4, License: Public Domain)
 
 ---
 
-# Mekorei HaRambam LeRashash on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary
+# Maggid Mishneh on Mishneh Torah, Damages to Property
 
-מקורי הרמב"ם לרש"ש על משנה תורה, הלכות ביכורים ושאר מתנות כהונה שבגבולין
+מגיד משנה על משנה תורה, הלכות נזקי ממון
 
-Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary)
+Link: [https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property)
 
 חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
 
@@ -187,11 +1060,158 @@ Legal code written by Maimonides in the 12th century, groundbreaking in its orga
 
 Sections: Chapter-Halakhah-Comment
 
-Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Zeraim
+Location: Halakhah/Mishneh Torah/Commentary/Maggid Mishneh/Sefer Nezikim
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Friedberg Edition (Segments: 5, License: Public Domain)
+Version (He): ToratEmet (Segments: 300, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Halakhah 1
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 1:1:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:1:1)
+
+
+**כל נפש חיה שהיא ברשותו של אדם שהזיקה הבעלים וכו'.** זה מבואר במשנה פירקא קמא דבבא קמא (דף ט"ו:) שמונה זאב וארי ובכיצד הרגל (דף כ"א:) משנה וגמרא:
+
+
+
+### Halakhah 2
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 1:2:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:2:1)
+
+
+**וכמה משלם אם הזיקה בדברים שדרכה לעשותם.** משנה פירקא קמא (דף ט"ז:) מה בין תם למועד וכו' ומבואר בגמרא (דף ז') באורחיה ולאו אורחיה ואמר כולן כאבות הן לשלם ממיטב ופירוש בעדית כמ"ש הניזקין מן העדית. וזה שכתב רבינו המעולה שבנכסיו ר"ל בקרקע ויתבאר בפרק ח':
+
+
+
+### Halakhah 5
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 1:5:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:5:1)
+
+
+**חמשה מעשים תמים יש בבהמה וכו'.** משנה שם (דף ט"ו:) נתבאר בגמרא.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 1:5:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:5:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:5:2)
+
+
+**ומה שאמר ואם הועדה לאחד מהן נעשית מועדת לאותו מעשה.** ר"ל אבל לא לאחר שאם הועדה ליגח לא הועדה לישך וכן הוא בגמרא (דף ט"ז) דקאמר אם הועדו חמשתן:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 1:5:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:5:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:5:3)
+
+
+**אבל השן מועדת וכו' ורגל מועדת וכו'.** במשנה שם ובכיצד הרגל (דף י"ט:).
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 1:5:4
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:5:4](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:5:4)
+
+
+**ומה שכתב לרבוץ על כלים קטנים.** מימרא דר"א פירקא קמא (דף ט"ז) ויש שם לשונות חלוקים פסק הרב ז"ל כלשון אחרון ועיקר ותימה שאינה בהלכות:
+
+
+
+### Halakhah 6
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 1:6:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:6:1)
+
+
+**חמשה מיני וכו'.** משנה שם (דף ט"ו:) כת"ק והנחש ג"כ מפורש במשנה וכל אלו אם עשו מעשה שן ורגל דינם כדין שן ורגל ואם עשו מעשה קרן והם ה' מעשים הנזכרים למעלה דינן כדין קרן לענין חלוק הרשויות כמבואר בסמוך אלא שהן מועדים מתחלתן:
+
+
+
+### Halakhah 7
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 1:7:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:7:1)
+
+
+**כל מועד וכו'.** כבר נתבאר למעלה והוא במשנה שם (דף ט"ז):
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 1:7:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:7:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:7:2)
+
+
+**אבל אם נכנס הניזק וכו'.** משנה (דף ט':) וגמרא (דף י"ג:) שם:
+
+
+
+### Halakhah 8
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 1:8:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:8:1)
+
+
+**הזיקה בר"ה או בחצר שאינה של שניהם וכו'.** דין חצר שאינה של שניהם שהיא בר"ה מבואר כדאמרינן בסוגיא (דף י"ד) מאי לא לזה ולא לזה [אילימא לא לזה ולא לזה כלל] אלא לאחר והא בעינן ובער בשדה אחר וליכא, וזה פשוט:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 1:8:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:8:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:8:2)
+
+
+**או בחצר שהיא של שניהם והרי וכו'.** החלוק הזה בחצר של שותפין הוא מחלוקת אמוראים שם ופסק כפסק ההלכות והחלוק בין קרן ושן ורגל מבואר שם ומוסכם. ודע שבחצר המיוחדת לשנים לפירות או לבהמה ובאה שם בהמת אחרים שאינה מאחד מהשותפין והזיקה שם בשן ורגל הרי הן כאילו הזיקה בחצר הניזק לגמרי דלגבי אחרים ברשות הניזק הוא וזה מבואר ראש פ' הפרה (דף מ"ז:) בסוגיא ההיא דתני יהודה בר סימון ולזה נתכוון הרב באמרו שיש לה רשות להלך כאן וכאן ובהמת אחרים אין לה רשות:
+
+
+
+### Halakhah 10
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 1:10:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:10:1)
+
+
+**שלשה אבות נזיקין בשור.** ברייתא פרק קמא (דף ב':):
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 1:10:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:10:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:10:2)
+
+
+**תולדות הקרן וכו'.** שם פ"ק ואמרינן עליה בגמרא נשיכה תולדה דשן היא לא שן יש הנאה להיזקה הא אין הנאה להיזקה ופירשו ז"ל שהנשיכה בזמן שהיא מכוונת להזיק ולא לאכול היא תולדת הקרן אבל בזמן שהיא מכוונת לאכול וליהנות בהיזקה אע"פ שלא אכלה וכגון שלא הספיקה בנשיכה זו הרי הוא תולדת השן. ורבינו ז"ל לא חלק ואפשר שהוא מפרש ה"מ היכא דיש הנאה להיזקה דוקא נהנית שאכלה הא לא אכלה לא והראשון נכון יותר שהרי דרכן בכך. ואפשר שגם הרב ז"ל סמך על מ"ש שכל כדרכו מועד הוא:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 1:10:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:10:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:10:3)
+
+
+**תולדות השן וכו' תולדות הרגל וכו'.** שם פ"ק והרי הן כאבות. ודין כשכשה בזנבה מבואר בסוגיא בכיצד הרגל (דף י"ט:) במילתא דיתיב [רבי יהודה נשיאה] ורבי אושעיא. ודין אוכף ופרומביא וחמור במשאו פירוש אף על פי שאינו מהודק עליו וברייתות הם שם:
+
+
+
+### Halakhah 11
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 1:11:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/1:11:1)
+
+
+**כשכשה בזנבה כשכוש רב שאין דרכה וכו' או כשכשה באמתה וכו'.** בעיות ולא איפשיטו שם. ויש מי שסובר דההיא דזנבה נפשטה לפטור שהרי היא כרגל דהא דקא הדר וכי יאחזנה בזנבה וילך אפילו אכשכוש יתר קאי ואין כן דעת הרב ז"ל אלא שהמשיב היה סבור שעל כשכוש כדרכו הוא שואל ומתוך כך פסק שאם תפס אין מוציאין מידו וכן דרכו ז"ל בכל תיקו דממונא מלבד קצת מקומות שיש טעם למה לא כתב כן. והרמב"ן ז"ל חולק בזה ואומר שכל תיקו שנסתפק לנו בגמ' מחמת הדין עצמו לא מחמת הכחשה כיון שדינו לקולא לנתבע בין תפס בעדים בין שלא בעדים מוציאין אותו מידו זהו דעתו:
+
 
 
 ## Chapter 2
@@ -199,3088 +1219,1082 @@ Version (He): Friedberg Edition (Segments: 5, License: Public Domain)
 
 ### Halakhah 1
 
-###### Mekorei HaRambam LeRashash on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 2:1:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:1:1
 
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/2:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/2:1:1)
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:1:1)
 
 
-**בכ"מ,** דל"פ ת"ק אלא מדרבנן אבל מדאורייתא מודה דאינו חייב כצ"ל. ועי' במהרי"ק שם סי' קכ"ב:
+**אחד אבות נזיקין וכו'.** מאמרו זה מבואר שהוא באותן המועדים מתחלתן בשן ורגל אבל הקרן שהועדה ליגח אין תולדותיה מועדין וכמו שנתבאר פ"א. ומאמרו שהתולדה כאב, רפ"ק דב"ק:
+
+
+
+### Halakhah 2
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:2:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:2:1)
+
+
+**כל תולדה כאב שלה חוץ מצרורות וכו'.** דין הצרורות לפטור בר"ה הוא מבואר בכיצד הרגל (דף י"ט) בבעיא דר' ירמיה מר' זירא. ובפ"ק (דף ג') לשלם מן העליה בעי לה רבא בפ"ק ולרב פפא פשיטא ליה. ותשלומי צרורות ח"נ משנה בכיצד הרגל (דף י"ז) דלא כסומכוס:
+
+
+
+### Halakhah 4
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:4:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:4:1)
+
+
+**וכן אם היתה מהלכת ברשות הרבים ונתזו צרורות וכו'.** מבואר בכיצד הרגל (דף י"ח) בבעיא דרבי ירמיה ומהכרח ברייתות:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:4:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:4:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:4:2)
+
+
+**דרסה על הכלי ברשות הניזק ושברתו וכו'.** משנה שם (דף י"ז) וברשות הניזק למעט רשות הרבים וכן הוא בברייתא:
+
+
+
+### Halakhah 5
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:5:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:5:1)
+
+
+('ה-ו') **היתה מהלכת בר"ה ובעטה והתיזה וכו' בעטה בארץ ברשות הניזק והתיזה צרורות וכו' היתה מהלכת במקום שא"א שלא להתיז וכו'.** שנינו במשנה שם היתה מבעטת או שהיו צרורות מנתזין מתחת רגליה ושברה את הכלים משלם חצי נזק ע"כ. ובגמ' (דף י"ט) איתמר עלה דרב אשי בעי הכי היתה מבעטת והזיקה בביעוטה (בגופה) או צרורות כי אורחייהו ח"נ הא מחמת ביעוט רביע נזק ויש שינוי או דילמא ה"ק היתה מבעטת והזיקה בביעוטה או שהיו מנתזין צרורות מחמת ביעוט ח"נ ואין שינוי תיקו ע"כ. וסובר הרב ז"ל דאי אמרינן יש שינוי משמע קולא וחומרא קולא דאפילו ברשות הניזק רביע נזק ותו לא חומרא דאפילו בר"ה משלם רביע נזק דהוי לה כתולדה דקרן דכי אמרינן צרורות תולדה דרגל ופטורין בר"ה דוקא כדרכן אבל ע"י שינוי אי אמרינן יש שינוי לצרורות אפילו בר"ה חייב ואינו משלם אלא רביע נזק דהכי גמירי לה הלכה מפי הקבלה דכל צרורות לא משלמי אלא חצי ממה שהיו ראויים לשלם הילכך כדרכן שהן תולדה דרגל ורגל משלם נזק שלם הן משלמין חצי ודוקא ברשות הניזק אבל שלא כדרכן אם יש שינוי לצרורות הן תולדה דקרן וקרן תמה משלם ח"נ הן אין משלמין אלא רביע נזק ואפילו בר"ה משלם ואי אמרינן אין שינוי בר"ה פטורין לגמרי ואפילו בשלא כדרכן כגון מחמת ביעוט וברשות הניזק ח"נ. ועלתה שאלה זו בתיקו ולפיכך כתב הרב ז"ל בשתי הבבות הראשונות מ"ש כפי שיטתו ז"ל בתיקו האמורין בגמרא והבבא השלישית במהלכת במקום שאי אפשר שלא להתיז יצא לו מאיבעיא דר' אבא בר ממל הסמוכה לזה ופירושו בה כפירוש רש"י ויש בה ביאור אחר. ובהשגות כתוב על מ"ש רבינו ואם תפס הניזק רביע נזק אין מוציאין מידו א"א זו טעות הוא כי בודאי הביעוט שינוי הוא דאי לא שינוי בצרורות לרביע נזק היכי משכחת לה ובעיא דרבי ירמיה מר' זירא לאו בביעוט הוא אלא אפילו בצרורות כי אורחייהו וכו'. וחוץ מכבודו הטעה כוונת רבינו שלא יצא לו מבעיא דרבי ירמיה דההיא ודאי בכדרכן הוא וברשות הרבים פטור וכבר כתבתיה למעלה אלא מבעיא דרב אשי שהזכרתי יצא לו ודברים ברורים הם שזו כוונת רבינו והוא דבר נכון:
+
+
+
+### Halakhah 7
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:7:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:7:1)
+
+
+**כל המשלם נזק שלם הרי התשלומין ממון וכו'.** פרק קמא (דף ט"ו:) פסק הלכה בגמרא:
+
+
+
+### Halakhah 8
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:8:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:8:1)
+
+
+**ומ"ש והמודה בכל קנס מן הקנסות פטור.** כשלא באו עדים עד אחר כן הוא על דרך שיתבאר פ"ג מהל' גניבה:
+
+
+
+### Halakhah 9
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:9:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:9:1)
+
+
+**תרנגול שהושיט ראשו וכו' ואם היה הכלי ריקן הרי זה משונה ומשלם ח"נ.** הראב"ד השיגו ז"ל מן החלק האחרון דכשהכלי ריקן צרורות על ידי שינוי הם ושמא יש שינוי ואין לו רביע נזק. ובהלכות כשיש תבלין בכלי מיחייב נזק שלם ובאין תבלין חצי נזק. ולא ירדתי לסוף דעתו ז"ל באמת אך אכתוב מה שנ"ל בטעמו של רבינו ז"ל דבגמ' שם בעי רבא יש העדה לצרורות או אין העדה לצרורות ואמרינן תא שמע דתני רמי בר יחזקאל תרנגול שהושיט ראשו לאויר כלי זכוכית ותקע בו ושברו משלם נזק שלם ואמר רב יוסף אמרי בי רב סוס שצנף וחמור שנער ושבר את הכלים משלם חצי נזק מאי לאו כגון דעבד תלתא זימני ובהא קא מיפלגי מר סבר יש העדה וכו' ודחינן לא בפלוגתא דסומכוס ורבנן קא מיפלגי כלומר דסומכוס מיחייב נזק שלם בצרורות ורמי בר יחזקאל סובר כמותו ואקשינן והא משונה הוא ופרקינן דשדי ביה ביזרוני פי' תבלין או זרועים, ודעת רבינו ז"ל דכי אקשינן והא משונה הוא לסומכוס בלבד הקשו דאי לרבנן מאן לימא לן דיש שינוי לצרורות שיקשו להדיא והא משונה הוא אלא לסוכמוס הקשו לומר שאע"פ שלסומכוס משלם בצרורות נזק שלם דוקא כדרכה שהן תולדות דרגל והלכתא לא גמיר אבל במשונה תולדה דקרן הוא ולא ישלם אלא חצי נזק ופריקו דשדו בה ביזרוני ודרכו בכך אבל לרבנן לא שניא ליה כלל שאע"פ שמסופק לנו אם יש שינוי לצרורות דוקא בשיש שינוי בגוף המעשה כגון התזת צרורות ע"י ביעוט אבל כשאין שינוי בגוף המעשה כגון תקיעת התרנגול אף על פי שאין דרכו להכניס ראשו לאויר הכלי אין זה שינוי בצרורות אלא תולדה דקרן הוא. וחלק הרב ז"ל ולא עשה מהן בבא אחת לפטור על הראשונה ברה"ר ולחייב על השניה ועדיין צ"ע ודעת ההלכות כתבה רשב"א ז"ל:
+
+
+
+### Halakhah 10
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:10:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:10:1)
+
+
+**תרנגולין מועדין להלך כדרכן כו'.** משנה שם (דף י"ז):
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:10:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:10:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:10:2)
+
+
+**בד"א כשקשרו אדם וכו'.** זה כתב על הסוגי' האמורה על משנה זו, ואיני יודע למה לפי גרסת ספרינו וכבר הושג מזה:
+
+
+
+### Halakhah 12
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:12:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:12:1)
+
+
+**תרנגולין שהיו מפריחין וכו' היו מהדסין וכו'.** ברייתות שם (י"ז:):
+
+
+
+### Halakhah 14
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:14:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:14:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:14:1)
+
+
+**היו מחטטין בחבל ונפסק החבל. ומה שכתב ואם על החבל וכו'.** בהשגות א"א לא נהיר ולא צהיר וכו'. ולא כן פירשו שאר המפרשים ז"ל אלא ה"ק אי אמרת בשלמא אדלי קאי משכחת לה בחבל בלוי שדרכן לחטט בו כדי להוציא מעט מים שבתוכו ובחטט מעט נפסק החבל והדלי נופל ונשבר והתשלומין לא על החבל שאין לו דמים אלא על הדלי אלא אי אמרת אחבל קאי והא משונה הוא ואינו משלם נזק שלם ע"כ בחידושי הרשב"א ז"ל ואמרו דמאוס בלישא פירוש שיש בה עיסה והוא השיטה לדעת רבינו ז"ל וכשדרכן לחטט הוא מאמרו על הדרך שכתבתי. **ומה שכתב והוא שנתגלגל הדלי** לכוונה שנגעו בגוף הדלי וכן דעת הרשב"א ז"ל:
+
+
+
+### Halakhah 15
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:15:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:15:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:15:1)
+
+
+**הכלב והגדי שקפצו וכו' וכן אם נפלו וכו'.** משנה וגמרא שם (דף כ"ח:) חולק בין מלמעלה למטה ומלמטה למעלה הוא כפי גרסת ההלכות ודין התרנגולין שם ברייתא וסוגיא:
+
+
+
+### Halakhah 17
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:17:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:17:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:17:1)
+
+
+**כלב שנטל את החררה וכו'.** הושג ממה שאמרו בסוף ועל שאר הגדיש פטור א"א ליתא דצרורות ע"י שינוי וכו': **ואיני** יודע לתרץ ודבריו בנויים על המשנה ובאוקימתא דר"י (דף כ"ב) דאמר אשו משום חציו ומתני' בדאנח אנוחי בדוקא הוא ואולי שהוא ז"ל סובר שכיון שהניח כלו חציו ושוב אינו מחוייב על הגרירה כיון שלא נשרף הגדיש אלא מחמת הגרירה וצ"ע. והחררה הזו יש בה גחלים שכך דרך לאפותה עליהם:
+
+
+
+### Halakhah 18
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:18:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:18:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:18:1)
+
+
+**בד"א בששמר בעל הגחלת וכו'.** בסוגיא שם (דף כ"ג) ויש בה פירוש אחר וגורסין וליחייב נמי בעל הגחלת:
+
+
+
+### Halakhah 19
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:19:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:19:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:19:1)
+
+
+**המשסה כלבו של חבירו בחבירו פטור וכו' ובעל הכלב חייב בחצי נזק כו'.** שם (דף כ"ד:). ובהשגות א"א ואם הוא מועד נזק שלם משלם ע"כ. ולי נראה שאפילו מועד אינו משלם אלא חצי נזק כיון שלא עשה מעצמו אלא ע"י שסוי וכדאמרינן בדין מיתת אדם שור האיצטדין פטור כי יגח ולא שיגיחוהו אף כאן דינו כתם ואינו משלם אלא חצי נזק ולפיכך סתם רבינו ז"ל.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:19:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:19:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:19:2)
+
+
+**ומה שאמר ואם שסהו בעצמו.** מבואר שם:
+
+
+
+### Halakhah 20
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 2:20:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:20:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/2:20:1)
+
+
+**שתי פרות ברשות הרבים וכו'.** פלוגתא דר"ל ורבה שם ופסק כרבה וכן פסקו בהלכות:
 
 
 
 ## Chapter 3
 
 
-### Halakhah 5
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 3:5:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/3:5:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/3:5:1)
-
-
-**וכהן טהור שאכל בכורים טמאים לוקה.** הכ"מ לא הראנו מקורו והוא מפורש ביבמות (דף ע"ג:):
-
-
-
-## Chapter 4
-
-
-### Halakhah 3
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 4:3:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/4:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/4:3:1)
-
-
-**ולאברהם היתה השבועה תחילה כו'.** עכ"מ מש"כ בכוונתו ועי' שאגת אריה (סי' מ"ט) שכתב כוונה אחרת יותר נאותה בדברי רבינו:
-
-
-
-## Chapter 6
-
-
-### Halakhah 12
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 6:12:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/6:12:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/6:12:1)
-
-
-**בכ"מ,** דאפילו לריו"ח כיון דמשם ר' יהושע (כצ"ל) כו'. אפשר דראא"ב בתרייתא היא וש"ד למימר הכי כו' תמוה דהרי רבינו פסק לקמן בפ"ח מהל' טומאת אוכלין הט"ז כר"ע:
-
-
-
-## Chapter 11
-
-
-### Halakhah 13
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 11:13:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/11:13:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20First%20Fruits%20and%20other%20Gifts%20to%20Priests%20Outside%20the%20Sanctuary/r/11:13:1)
-
-
-**אין ידוע כו' המע"ה.** וכתב ע"ז הכ"מ פשוט הוא. אבל גמרא מפורשת היא בחולין (דף קל"ד:):
-
-
-
----
-
-# Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit
-
-מקורי הרמב"ם לרש"ש על משנה תורה, הלכות מעשר שני ונטע רבעי
-
-Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit)
-
-חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
-
-Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
-
-Sections: Chapter-Halakhah-Comment
-
-Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Zeraim
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Friedberg Edition (Segments: 9, License: Public Domain)
-
-
-## Chapter 1
-
-
-### Halakhah 5
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 1:5:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/1:5:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/1:5:1)
-
-
-**בכ"מ,** משנה כו' וכר"ג כו'. תמוה דהא ר"ג סובר דלשביעית אזלינן בתר חנטה ורבינו כתב אחר לקיטתו אף לשביעית והוא כסתם מתניתין דסוכה (דף ל"ט) וכרבותינו דאושא. ועיין לקמן פ"ד מהל' שמיטה הי"ב ובכ"מ שם:
-
-
-
-### Halakhah 6
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 1:6:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/1:6:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/1:6:1)
-
-
-**בכ"מ,** ורבינו סובר דכיון דסמיך להא דר' יוסי (כצ"ל) כו'. דבריו מגומגמין דהרי כוונת הראב"ד הוא להשיג על רבינו במה שתפס החבל בשני ראשין כר"י ור"ל דאזלי בתר חנטה לשביעית וכרבותינו דאושא דאזלי אחר לקיטה כמש"כ לעיל בסמוך ועיין לקמן בהלכות שמיטה ובכ"מ שם:
-
-
-
-## Chapter 2
-
-
-### Halakhah 6
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 2:6:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/2:6:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/2:6:1)
-
-
-**שנאמר לא תוכל לאכול בשעריך וכו' לפני ה' אלהיך תאכלנו כיון כו'** כצ"ל:
-
-
-
-## Chapter 3
-
-
-### Halakhah 18
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 3:18:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/3:18:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/3:18:1)
-
-
-**אבל אומר לו הא לך יין שאין לי שמן כו'.** ק"ל דהא זה מתנה גמורה ולעיל בסמוך כתב לפיכך אינו נקנה במתנה ועמש"כ בפסחים (דף ז'):
-
-
-
-## Chapter 4
-
-
 ### Halakhah 2
 
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 4:2:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:2:1
 
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/4:2:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/4:2:1)
-
-
-**בכ"מ,** י"ל דדהבא שאני דע"כ לא שרי רבינו לחלל אלא על פירות שהם אוכל. אולי צ"ל שהם מינן וכדלעיל:
-
-
-
-### Halakhah 3
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 4:3:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/4:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/4:3:1)
-
-
-**בכ"מ,** הפודה כו' של דמאי כו' שם במשנה כו'. כוונתו ע"כ ללמוד בה"ה הפדייה מההפרשה או מק"ו. אבל יש לבע"ד לחלוק עמ"ש בס"ד ביומא (דף פ"ג:). אמנם שם בירושלמי איתא מפורש מחללין דמאי במרחץ שאינו טעון ברכה. ולטעמיה לא היה צריך להביא מהירושלמי כי כן מבואר גם בבבלי שבת (דף כ"ג):
-
-
-
-### Halakhah 5
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 4:5:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/4:5:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/4:5:1)
-
-
-(מדפוס וויניציאה)
-**אין מחללין כו' או הראשונות נחושת והשניות כסף.** נ"ל דזה ט"ס דבהדיא שנינו (מע"ש פ"ב עדיות פ"א והובאה בגמרא ר"פ הזהב) הפורט סלע ממעות מע"ש בש"א כו' ע"ש:
-
-
-
-## Chapter 9
-
-
-### Halakhah 10
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 9:10:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/9:10:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/9:10:1)
-
-
-**מה** שתמה הכ"מ על הר"ן שכתב דפלוגתא היא דלפי האמת לאו פלוגתא היא כו'. במחכת"ה אמת שכ"ה לפי גירסת הראב"ד ופירושו בירושלמי. אבל לפי הגירסא שהביא הר"ן (וכ"ה גירסת הרז"ה) ופירושו בו פליג ר' זעירא על ר"א בר ממל ע"ש. ומש"כ עוד בהלכה י"ב על הראב"ד שכבר אפשר כו' או אחרי כן, תמוה דאחרי כן לא משכחת לה כיון דנטעו קודם ט"ו בשבט ואם תנכה ימי קליטה תשלם בט"ו שבט עכ"פ ולא אחריו וכן דברי הש"ך ביו"ד סי' רצ"ד ס"ק י' מה שהקשה עלה מע"מ לכאורה תמוהים בזה. וכן שם בס"ק שאחריו ע"ש:
-
-
-
-## Chapter 10
-
-
-### Halakhah 19
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 10:19:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/10:19:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Second%20Tithes%20and%20Fourth%20Year%27s%20Fruit/r/10:19:1)
-
-
-**בכ"מ,** תוספתא כו' ורבינו גירסא אחרת כו'. במחכת"ה אישתמיטתיה שהתוספתא הלזו הובאה בגמ' בבלי שלהי ב"מ ומסיים אחר דברי ת"ק דברי ר"מ רי"א מן הגזע פטור ומן השרשין חייב ולפ"ז שפיר פסק הרמב"ם כר"י נגד ר"מ. שוב מצאתי בנו"ב מ"ת חלק יו"ד סי' קפ"ה שעמד בו הגרי"פ והוא ישבו בדוחק ע"ש:
-
-
-
----
-
-# Mekorei HaRambam LeRashash on Mishneh Torah, Tithes
-
-מקורי הרמב"ם לרש"ש על משנה תורה, הלכות מעשרות
-
-Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Tithes](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Tithes)
-
-חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
-
-Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
-
-Sections: Chapter-Halakhah-Comment
-
-Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Zeraim
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Friedberg Edition (Segments: 2, License: Public Domain)
-
-
-## Chapter 1
-
-
-### Halakhah 4
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Tithes 1:4:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Tithes/r/1:4:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Tithes/r/1:4:1)
-
-
-**אין מוציאין המעשר מיד הכהנים שנאמר כו'.** דברי הכ"מ בזה אינם מוכרחים אבל דין זה מפורש בספרי פ' קרח סי' קכ"א. ומה שהקשה על רבינו מהברייתא דכ"ד שהוא בקדושה כגון תרומה כו' מוציאין אותן מידם. תמוה מאד דהתם מיירי מלוי לכהן כפירש"י:
-
-
-
-## Chapter 7
-
-
-### Halakhah 4
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Tithes 7:4:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Tithes/r/7:4:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Tithes/r/7:4:1)
-
-
-**בכ"מ,** וא"י למה השמיט רבינו תרומה. ול"נ משום דנקיט מפריש עליהן דהוא לישנא דלכתחילה לכן קאמר מעשרות דשרי להפרישן שלא מן המוקף כדלעיל פ"א ה"ו. אבל תרומה אסור לכתחילה שלא מן המוקף ולענין דיעבד כבר כתב לה בספ"ה מהל' תרומות כמש"כ המל"מ:
-
-
-
----
-
-# Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings
-
-מקורי הרמב"ם לרש"ש על משנה תורה, הלכות תרומות
-
-Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings)
-
-חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
-
-Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
-
-Sections: Chapter-Halakhah-Comment
-
-Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Zeraim
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Friedberg Edition (Segments: 7, License: Public Domain)
-
-
-## Chapter 2
-
-
-### Halakhah 1
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings 2:1:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/2:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/2:1:1)
-
-
-**בכ"מ,** וגם בפ"ב דעירובין כו' מוכח דתאנה חייבת מה"ת. צ"ל בפ"ג וכוונתו לשם (דף ל"ב) ודלא כתוס' שם ד"ה תאנים (נו"ב מ"ק חלק אה"ע סי' ב' וע"ש):
-
-
-
-### Halakhah 9
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings 2:9:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/2:9:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/2:9:1)
-
-
-**במל"מ** בסופו, הא ל"ק משום דאפשר דשאני לקט מפאה כו'. תמוה דהא במתני' דפ"ד שהובאה בהשולח תנן לקט נמי:
-
-
-
-## Chapter 7
-
-
-### Halakhah 1
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings 7:1:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/7:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/7:1:1)
-
-
-**וטמא שאכל תרומה כו' אינו לוקה כו'.** במל"מ נסתפק בנטמאה טומאה דרבנן אם פוטרת את הטמא ממיתה (וט"ס שם כרת). ול"נ כיון דהטעם הוא משום דאין איסור חל על איסור כמבואר בסוגיא דפ' כה"ב (דף קי"ג:) ואיסור תורה ודאי חייל על איסור דרבנן ועמש"כ בס"ד בהל' סנהדרין פי"ט ה"ב:
-
-
-
-## Chapter 11
-
-
-### Halakhah 7
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings 11:7:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/11:7:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/11:7:1)
-
-
-**אבל סכין את הקטן כו'.** וכתב ע"ז הכ"מ בעיא דאיפשיטא ותימא דאדרבה ר"ז רצה שם לפשוט לאיסורא ודחוהו שם בכמה גווני. וכ"כ התוס' בר"פ שם דלא איפשיטא האיבעיא. אבל רבינו סמך בפסק זה על הירושלמי שהביאו התוס' שם דפשיטא ליה דערלות שלא בזמנה לא הוי ערלות וכדרכו בכ"מ בכיוצא בזה. אח"ז מצאתי כן בש"ק. ודע דהירושלמי הזה איתא ג"כ בפ' ר"א דמילה הלכה ה':
-
-
-
-### Halakhah 8
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings 11:8:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/11:8:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/11:8:1)
-
-
-**במל"מ** בסופו, נראה דמסקנתו דל"א סברת כבר הוא מחולל אלא בנתחלל בהיתר. ואישתמיטתיה הת"י ביומא (דף פ"א) ד"ה זר שכתב בשם ר"ח כהן דה"ה נתחללה באיסור. וכן הביאו בשמו התוס' במנחות (דף ס"ט) ד"ה דבלע וכ"מ בת"י בכתובות (דף נ':) ויש לדחות זה דכיון דהלעיסה אינה איסור הוי ליה כנתחללה בהיתר:
-
-
-
-## Chapter 12
-
-
-### Halakhah 1
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings 12:1:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/12:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/12:1:1)
-
-
-**במל"מ,** מתוך דברי התוס' בפ' כל הפסולין (דף ל"ג:) כו' כצ"ל:
-
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings 12:1:2
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/12:1:2](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Heave%20Offerings/r/12:1:2)
-
-
-**אף** שפסק כריו"ח בפי"ח מהל' פהמ"ק. ר"ל שם הי"ב שפסק דהמטמא אה"ק אינו לוקה. וא"כ ע"כ הא דאפקיה קרא בלשון נגיעה היינו לענין תרומה כריו"ח ומתורץ תמיהת התוס' שם מהא דיבמות דמייתי להך ברייתא אנגיעת תרומה. ומאי דקאמר הכא ת"כ דר"ל היינו למאי דיליף אכילת קדש מהאי קרא:
-
-
-
----
-
-# Mekorei HaRambam LeRashash on Mishneh Torah, Nazariteship
-
-מקורי הרמב"ם לרש"ש על משנה תורה, הלכות נזירות
-
-Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship)
-
-חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
-
-Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
-
-Sections: Chapter-Halakhah-Comment
-
-Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Haflaah
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Friedberg Edition (Segments: 4, License: Public Domain)
-
-
-## Chapter 1
-
-
-### Halakhah 17
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Nazariteship 1:17:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship/r/1:17:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship/r/1:17:1)
-
-
-**במל"מ,** יש להסתפק כו'. לפי המתבאר בתוס' ב"ב (קמ"א) ד"ה אלא ע"ש היטב לרשב"ג ודאי לא הוה נזיר, ולרבנן פלוגתא דאביי ורבא לאביי אינו נזיר ולרבא הוי נזיר. ותימה על המחבר שנעלמו ממנו דבריהם:
-
-
-
-## Chapter 3
-
-
-### Halakhah 10
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Nazariteship 3:10:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship/r/3:10:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship/r/3:10:1)
-
-
-**מי שנזר שני נזירות בין כו' בין כו'.** וכתב ע"ז הכ"מ כ"מ בירושלמי כו'. ותימה שלא ציין לש"ס דילן נדרים (דף י"ז י"ח) ע"ש. וכן מה שהראה על מש"כ רבינו ואפילו הביא כפרתו כו' ג"כ לירושלמי, כ"ה ג"כ בש"ס דילן להדיא בשבועות (דף כ"ח):
-
-
-
-## Chapter 5
-
-
-### Halakhah 14
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Nazariteship 5:14:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship/r/5:14:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship/r/5:14:1)
-
-
-**ואם עשה כן אינו לוקה.** וכתב הכ"מ משום דא"מ להשיר וקי"ל כר"ש דבר שאינו מתכוין מותר ותימא דהא כאן הוה פסיק רישא דאף ר"ש מודה. אבל נ"פ דלהכי אינו לוקה דלא עדיפי מהעביר סם על ראשו דפסק לעיל הי"ב דאינו לוקה:
-
-
-
-## Chapter 6
-
-
-### Halakhah 17
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Nazariteship 6:17:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship/r/6:17:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Nazariteship/r/6:17:1)
-
-
-**בכ"מ,** ואפשר שטעמו כו' וסיים כך כתבו התוס'. התוס' לא כתבו כן אלא בקושיתם אבל לתירוצם מחלקי בין תגלחת לזריקה ולרבנן דתגלחת לא מעכבא אף בנזיר קודם זריקה יזרוק. והא שכתבו דלגבי עושה פסח מיירי הוא לאוקמי אפילו כר"א. אבל לרבנן אין חילוק בין נזיר לפסח כיון דתגלחת לא מעכבא. וכן מתבאר בדבריהם בפסחים:
-
-
-
----
-
-# Mekorei HaRambam LeRashash on Mishneh Torah, Oaths
-
-מקורי הרמב"ם לרש"ש על משנה תורה, הלכות שבועות
-
-Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Oaths](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Oaths)
-
-חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
-
-Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
-
-Sections: Chapter-Halakhah-Comment
-
-Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Haflaah
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Friedberg Edition (Segments: 6, License: Public Domain)
-
-
-## Chapter 1
-
-
-### Halakhah 3
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Oaths 1:3:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Oaths/r/1:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Oaths/r/1:3:1)
-
-
-**בכ"מ,** שהרי שבועת ביטוי כו' וכתיב בה תשבע על שקר כו'. במחכ"ת תקפה עליו משנתו דלא נמצא קרא כזה בשבועת ביטוי. וגם בריב"ש סי' תמ"ה ליתא לזה:
-
-
-
-### Halakhah 7
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Oaths 1:7:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Oaths/r/1:7:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Oaths/r/1:7:1)
-
-
-**או שלא יטעום כלום שבעת ימים רצופים.** עיין לקמן פרק ה' הלכה כ' ובכ"מ שם:
-
-
-
-## Chapter 5
-
-
-### Halakhah 16
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Oaths 5:16:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Oaths/r/5:16:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Oaths/r/5:16:1)
-
-
-**ויראה לי שהוא לוקה משום שבועת שוא.** לכאורה תימה מה שתלה הדבר ביראה לי והלא משנה ערוכה היא (כ"ט) נשבע לבטל את המצוה כו' זו היא שבועת שוא כו'. וא"ל משום דבמתני' לא חשיב אלא מצות שהן בקום ועשה, דא"כ מדוע לא כתב כן לעיל בהלכה י"ב ושם כתב הכ"מ מקורו מהמשנה הנ"ל. ואולי קאי רבינו על ריש דבריו נשבע לקיים את המצוה:
-
-
-
-### Halakhah 20
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Oaths 5:20:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Oaths/r/5:20:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Oaths/r/5:20:1)
-
-
-**בכ"מ,** מיהו בירושלמי פ"ב דנדרים (סוף ה"א) איתא כדברי הר"ן כצ"ל ור"ל כדבריו הראשונים ודלא כרבינו:
-
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Oaths 5:20:2
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Oaths/r/5:20:2](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Oaths/r/5:20:2)
-
-
-**שבועה שלא אוכל שלשה ימים כו'.** נראה דצ"ל שבעה ימים. אח"ז מצאתי להק"ע בתוספותיו שהגיה כן. אך דנראה שם מדבריו דאישתמיטתיה דברי הר"ן הללו שהביאן הכ"מ:
-
-
-
-## Chapter 9
-
-
-### Halakhah 6
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Oaths 9:6:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Oaths/r/9:6:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Oaths/r/9:6:1)
-
-
-**או שלוחו.** עתוי"ט פ"ה מ"ב שכתב דר"ל כשבא בהרשאה וסמך א"ע על מ"ש לעיל בפ"ז לענין פקדון דצריך הרשאה (והלח"מ שם לא כ"כ אבל דבריו אינם מחוורין):
-
-
-
----
-
-# Mekorei HaRambam LeRashash on Mishneh Torah, Ritual Slaughter
-
-מקורי הרמב"ם לרש"ש על משנה תורה, הלכות שחיטה
-
-Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter)
-
-חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
-
-Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
-
-Sections: Chapter-Halakhah-Comment
-
-Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Kedushah
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Friedberg Edition (Segments: 6, License: Public Domain)
-
-
-## Chapter 1
-
-
-### Halakhah 1
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Ritual Slaughter 1:1:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/1:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/1:1:1)
-
-
-**בכ"מ** ד"ה ויש. ורבינו ז"ל תפס חומרא כו' משום דהוי ספיקא דאורייתא ולחומרא. זהו חידוש גדול לא שמענו מעולם דליבעי בעוף ב' סימנים לכתחילה מדאורייתא. ועוד דא"כ אפי' דיעבד ליפסול בשחיטת סימן אחד. ועי' פמ"ג יו"ד ר"ס כ"א במ"ז:
-
-
-
-## Chapter 2
-
-
-### Halakhah 1
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Ritual Slaughter 2:1:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/2:1:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/2:1:1)
-
-
-**בלח"מ,** דבגמרא אשכח לר"י דס"ל דחולין שנב"ע לאו דאורייתא כו'. תמוה דהא בסוף הסוגיא (כ"ג ב') אמרינן מאי בינייהו א"ב חשנב"ע חזקיה סבר כו' אותו למעוטי חשנב"ע וע"ש בפירש"י. הרי דלחזקיה סבר ר"י דהוי דאורייתא ואיך אפשר לומר דהגמרא אשכחא להדיא לר"י דס"ל לאו דאורייתא. ואדרבה התוס' הביאו שם (כ"ב) מהתו"כ דס"ל דהוי דאורייתא:
-
-
-
-### Halakhah 3
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Ritual Slaughter 2:3:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/2:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/2:3:1)
-
-
-**במל"מ** בסופו. ודברי מרן אילו קשים להולמן כו' דאף לפי שיטת הרב כו'. דבריו אלו אינם מובנים לכאורה. ואולי יכוון דלשיטת הרב כ"מ לעיל ברפ"ה מהל' אישות בדעת הרמב"ם דדוקא בחמץ דאורייתא בשעות דרבנן או חמץ דרבנן בשעות דאורייתא אינה מקודשת. ולפ"ז בחשנב"ע אי לא הוי אלא מדרבנן ה"נ דמקודשת כדמוכח בתוס' קדושין (נ"ח). וא"כ אין סתירה למש"כ הרמב"ם בהל' אישות דהא כתב שם כגון חמץ כו' וכפי' הכ"מ ואתא לאפוקי באמת חשנב"ע:
-
-
-
-## Chapter 13
-
-
-### Halakhah 5
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Ritual Slaughter 13:5:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/13:5:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/13:5:1)
-
-
-**בכ"מ,** ופסק כר"י דגדול מר"ה. תמוה דעי' תוס' מנחות (ל"ו) ד"ה אמר רבה ובכורות (י"ד) ד"ה רב אשי והרא"ש בפ' הגוזל קמא סימן יו"ד כתבו דהל' כר"ה נגד ר"י דהוה רבינו והא דפסקינן הכא כר"י עי' בר"ן שנתן טעם בזה:
-
-
-
-### Halakhah 20
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Ritual Slaughter 13:20:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/13:20:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/13:20:1)
-
-
-**בלח"מ,** ופסק רבינו כוותיה (כשמואל נגד רב) דהילכתא כוותיה באיסורי. תמוה דאדרבה קיי"ל כרב באיסורי בכורות (מ"ט ב'). אלא דהכא פסקינן כוותיה משום דר"י קאי כוותיה וכמש"כ הכ"מ: (כבר נתקן ע"י המגיהים)
-
-
-
-## Chapter 14
-
-
-### Halakhah 3
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Ritual Slaughter 14:3:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/14:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/14:3:1)
-
-
-**בכ"מ,** בתוספתא כו'. וכ"ה בגמרא חולין (קל"ט) ולזה כיון המ"ע:
-
-
-
----
-
-# Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods
-
-מקורי הרמב"ם לרש"ש על משנה תורה, הלכות מאכלות אסורות
-
-Link: [https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods)
-
-חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
-
-Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
-
-Sections: Chapter-Halakhah-Comment
-
-Location: Halakhah/Mishneh Torah/Commentary/Mekorei HaRambam LeRashash/Sefer Kedushah
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Friedberg Edition (Segments: 7, License: Public Domain)
-
-
-## Chapter 10
-
-
-### Halakhah 20
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods 10:20:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/10:20:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/10:20:1)
-
-
-**ואפי' לא נשאר בו אלא מ"ע כו' ואין בו מיתה כו'.** וקלסי' איש ריבו הראב"ד ז"ל. אבל הר"ן בנדרים (פ"ד ב') כתב שיש בו חיוב מיתה. והתוס' ביבמות (פ"ו) ד"ה אי נסתפקו בזה. אולם במדרש איכה בפסוק גלתה יהודה מעוני איתא ר"ב ור"ה בשם רב האוכל טבל של מ"ע חייב מיתה. וכ"ה בירושלמי פ"ד דדמאי הביאו הר"ש שם מ"ג:
-
-
-
-## Chapter 14
-
-
-### Halakhah 3
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods 14:3:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/14:3:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/14:3:1)
-
-
-**בכ"מ** ועי' בדברי המגיה. ולנ"פ דהרמב"ם פסק כר"פ שם דאמר בשל בין שנים דכ"ע ל"פ כו' ופסק כר"י. דמשמע לי' דר"פ ל"פ אסתמא דגמרא אלא פרושי קמפרש מדל"ק ר"פ אמר. ובכ"מ נסתרסו הדברים ועל דין הראשון צ"ל לדברי הכל ועל דין הב' פלוגתא דר"י ור"ל כו':
-
-
-
-## Chapter 15
-
-
-### Halakhah 6
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods 15:6:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/15:6:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/15:6:1)
-
-
-**וחוץ מטבל שהרי אפשר לתקנו.** ועי' בכ"מ ולח"מ שהביאו טעם זה מהירושלמי ואישתמיטתייהו במחכת"ה דטע"ז איתא ג"כ בגמרא דילן בנדרים (ל"ח):
-
-
-
-### Halakhah 12
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods 15:12:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/15:12:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/15:12:1)
-
-
-**בכ"מ,** ונ"ל שטעמו מההיא דפ' משילין כו' ופרקה ר"א משום דהוי דשיל"מ כו'. תמוה דאזיל בתר איפכא דאדרבה משם מוכח דאפי' במבשא"מ אסור בדשיל"מ וכמ"ש לעיל בשם הרשב"א:
-
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods 15:12:2
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/15:12:2](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/15:12:2)
-
-
-**יש** לדחות ולומר דלא מיקרי דשיל"מ כו'. תמוה דהרי גם בגמרא דילן בנדרים (נ"ט) מסקינן דהוי דשיל"מ. וברור דהראב"ד כיון למשנה זו דנדרים וכמש"כ הר"ן שם:
-**מה** שהביא השעה"מ בה"ו ראיה דרש"י ס"ל דלר"י מב"מ במשהו אפי' באיסור דרבנן מהא דכתב בחולין (קט"ז ב') בענין חלב הקיבה דלא הוה אלא דרבנן משום דהוה חלב שחוטה. דברי שגגה הן כמו שהשבתי עליו בהגהותי שם דרשנו משם:
-
-
-
-## Chapter 16
-
-
-### Halakhah 29
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods 16:29:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/16:29:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/16:29:1)
-
-
-**נתערב סתם יינם ביין ה"ז אסור בכל שהוא בשתיה כו'.** הלכה זו נתעלמה מבעל מג"א בס' המצות מצות ל"ת קצ"ד שכתב שלא הביא הרמב"ם בחבורו הגדול שסתם יינם במשהו:
-
-
-
-## Chapter 17
-
-
-### Halakhah 6
-
-###### Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods 17:6:1
-
-[https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/17:6:1](https://torahapp.org/share/book/Mekorei%20HaRambam%20LeRashash%20on%20Mishneh%20Torah%2C%20Forbidden%20Foods/r/17:6:1)
-
-
-**וכן כלים חרשים א"צ להטביל,** כצ"ל ברי"ש:
-
-
-
----
-
-# Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release
-
-מגיד משנה על משנה תורה, הלכות יבום וחליצה
-
-Link: [https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release)
-
-חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
-
-Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
-
-Sections: Chapter-Halakhah-Comment
-
-Location: Halakhah/Mishneh Torah/Commentary/Maggid Mishneh/Sefer Nashim
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): ToratEmet (Segments: 241, License: unknown)
-
-
-## Chapter 1
-
-
-### Halakhah 1
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:1:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:1:1)
-
-
-**מצות עשה מן התורה.** זה מבואר בכתוב כמ"ש רבינו ונזכר בהרבה מקומות:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:1:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:1:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:1:2)
-
-
-**ומן התורה אינו צריך.** זה מבואר בהרבה מקומות ביבמות ונתבאר פרק שני שמדבריהם צריך לקדשה קודם ביאה וכן נתבאר פכ"ב מהלכות אישות שאם אין לה כתובה מראשון תקינו לה חכמים משני:
-
-
-
-### Halakhah 2
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:2:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:2:1)
-
-
-**לא רצה ליבם.** מ"ש רבינו **בכאן או שלא רצתה היא** הוא כפי דעתו ז"ל שהוא סובר שהאשה האומרת מאיס עלי כופין הבעל לגרשה וכן הוא סובר ביבמה שכופין היבם לחלוץ וכ"כ בבאור פרק שני ושם אכתוב בדין זה:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:2:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:2:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:2:2)
-
-
-**ומ״ש ומצות יבום קודמת.** כך מסקנ' דגמרא פרק החולץ (יבמות דף ל"ט) ומבואר בהלכות שם:
-
-
-
-### Halakhah 3
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:3:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:3:1)
-
-
-**זה שנאמר בתורה.** מבואר בהרבה מקומות ומהם פרק כיצד (יבמות דף כ"ב) מי שיש לו בן מ"מ פוטר [את] אשת אביו מן הייבום וחייב על מכתו ועל קללתו ובנו הוא לכל דבר חוץ ממי שיש לו מן השפחה ומן הכותית ואמרו בגמרא מ"מ לאתויי מאי א"ר יהודה לאתויי ממזר. **ומה שכתב רבינו שטעם בן השפחה הוא ממ"ש האשה וילדיה** מבואר בקידושין בפרק האומר (דף ס"ח) וגם שם נזכר טעם בן הכותית שהוא מדכתיב כי יסיר את בנך מאחרי ויש מפרש אותו בדרך אחרת ואין זה מעלה ומוריד בעיקר הדין:
-
-
-
-### Halakhah 4
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:4:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:4:1)
-
-
-**הרי שהיה לו בן.** דין זה הוא פשוט ומוסכם בשפחה שלא היתה שלו בשעה שנתעברה מהבן הזה לפי שאין הבן הזה חשוב כבנו לשום דבר כמו שנתבאר אבל בשפחתו הוא לפי שיטתו שכתב פ"י מהלכות גירושין ושם כתב הוא שיש מן הגאונים ז"ל שהורו שמי שיש לו בן משפחתו חוששין לו ולא תתייבם אשתו שמא שחררה ואח"כ בא עליה וכבר הארכתי פ"ד מהל' נחלות לבאר דעתו וראיותיו בזה:
-
-
-
-### Halakhah 5
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:5:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:5:1)
-
-
-**מי שמת.** זה מתבאר במשנה ובגמרא בפ' החולץ ביבמות (דף ל"ה):
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:5:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:5:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:5:2)
-
-
-**ואם ילדה ויצא הולד חי.** כבר כתב רבינו פ״א מהלכות מילה שבן ח' שהיה שלם בשערו ובצפרניו ה״ז ולד שלם ובן ז' הוא אלא שנשתהא ואם נולד כשהוא לקוי ואין צפרניו שלמים ה״ז כנפל אא״כ שהה ל' יום ואם שהה ל' אפילו שידוע שהוא בן ח' ולא גמרו סימניו ה״ז ולד של קיימא [וכן מתבאר בדבריו כאן ובמקומות אחרים שכל שכלו לו חדשיו בודאי אע״פ שלא גמרו סימניו שהם שערו וצפרניו ה״ז ולד של קיימא] ואם לא נודע אם הוא בן ז' או בן ח' ולא גמרו סימניו נראה ודאי שדעת רבינו הוא שהוא ספק כיון שלא גמרו סימניו ולא שהה שלשים יום והספק הזה הוא ספק בשל תורה והולכין בו להחמיר אלא שלענין מילה מלין אותו בשבת ממה נפשך שאם בן ז' הוא בדין הוא שידחה שבת ואם הוא בן ח' ה״ז נפל ומחתך בשר בעלמא הוא כמ״ש רבינו שם זהו דין תורה לדעת רבינו. ויש לדברים אלו עיקר בשבת בפרק ר' אליעזר דמילה (שבת דף קל"ה:) וביבמות פרק הערל (יבמות דף פ':) ובמקומות אחרים ולבאר הסוגיא לדעת זה יארכו הדברים אבל כללו של דבר הוא שרבינו פוסק כרבי דאמר אישתהויי אשתהי בכל שגמרו לו סימניו וזהו הדין הראשון שכתבתי. ופסק כרשב״ג דכל ששהה שלשים יום אינו נפל ואינו צריך לגמרו לו סימניו דבחדא מן תרתי דהיינו או גמר סימנין או שהוי שלשים יום נפק ליה מתורת נפל אע״פ שלא כלו לו חדשיו דאמרינן האי בר שבעה הוא ואשתהויי אשתהי וזהו הדין השני. ואם נודע שכלו לו חדשיו כ״ע מודו שהוא של קיימא ואין צורך לדבר אחר וזהו הדין הג'. זהו דין תורה אבל חכמים החמירו בזה במקצת דברים. ובענין ירושה שהוא דבר ממון סובר רבינו שהעמידוהו על דין תורה ולזה כתב רבינו פ״א מהלכות נחלות שקטן בן יומו שלא כלו לו חדשיו אם חיה אחר אמו שעה אחת ומת ה״ז נוחל ומנחיל ור״ל בשנגמרו סימניו שזה קרוי ולד אבל אם לא נגמרו סימניו ולא כלו לו חדשיו נפל הוא קרוי כמ״ש רבינו בהלכות מילה ולא רצו חכמים לשנות דבר בדין הירושה מפני שכל דבר שבממון קולו של זה חומרו של זה. ובדין הרוצח כתב פ״ב מהלכות רוצח ושמירת נפש שההורג קטן שנולד פחות מבן ט' שאינו נהרג עליו תוך שלשים ללידתו דבעינן חדא מתרתי או שהוי ל' יום או שכלו לו חדשיו אבל בבן ח' שלא שהה אע״פ שנגמרו סימניו אינו נהרג וזהו ששנו חכמים על דין תורה מפני שכיון שאין אנו מחשבין אותו כולד שלם לכל דבר אינו בדין שיהא אדם נהרג עליו וידוע כל ספק נפשות להקל וכיוצא בזה כתב פ״א מהלכות אבל שאין מתאבלין אלא על מי ששהה ל' יום או שכלו לו חדשיו לפי שהקילו באבילות כמו שאמרו הלכה כדברי המיקל באבל וכאן בדין החליצה כתב שדין תורה הוא כפי מה שנתבאר שכל שיצא הולד חי פוטר את אמו והוא כשנגמרו סימניו שהוא קרוי ולד ואין צורך לדבר אחר וחכמים החמירו בזה ואמרו דכל דליכא חדא מן תרתי או שהוי ל' יום או שכלו לו חדשיו אע״פ דאיכא גמר סימנין הרי זו חולצת ולא מתיבמת ויתבאר סוף פרק ב' שזהו לכתחילה אבל אם עמדה ונשאת לכהן תעמוד תחתיו בלא חליצה. ונראה שכל זה למד רבינו מן הסוגיא שבריש פרק החולץ (יבמות דף ל"ז) דגרסינן התם אמר ליה רב אשי לרב הושעיא בריה דרב אידי תנן רשב״ג אומר כל ששהה באדם ל' יום אינו נפל הא לא שהה ספיקא הוי ואתמר מת בתוך שלשים יום ועמדה ונתקדשה רבינא משמיה דרבא אמר אם אשת ישראל היא חולצת ואם אשת כהן היא אינה חולצת וכו' הכא גבי מעוברת חבירו ומינקת חבירו הנשואה לכהן מאי מי עבוד רבנן תקנתא לכהן או לא אמר ליה הכי השתא בשלמא התם כיון דאיכא רבנן דפליגי עליה דרשב״ג דאמרי אע״ג דלא שהה ולד מעליא הוי גבי אשת כהן דלא אפשר עבדינן כרבנן אבל הכא כמאן נעביד. וסובר רבינו דהא ודאי בשלא כלו לו חדשיו הוא דאי הוא בשכלו לו חדשיו כ״ע מודו דולד גמור הוא וכמו שנתבאר בגמרא בנדה פרק יוצא דופן (נדה דף מ"ד) אלא ודאי בשלא כלו לו חדשיו הוא ואמרי' דבדיעבד עבדינן כרבנן ומאן רבנן רבי היא דאמר אשתהויי אשתהי והוא שגמרו סימניו דאי לא גמרו סימניו כיון שלא כלו לו חדשיו ולא שהה לכ״ע נפל גמור הוא כדמוכח בפרק הערל ומתוך כך למד רבינו שדין תורה הוא דבגמרו סימניו אע״פ שלא כלו לו חדשיו ולא שהה ולד של קיימא גמור הוא ובזה החלק בלבד החמירו חכמים כאן לכתחלה אבל בכלו לו חדשיו או ששהה לא מצאנו שהחמירו כלל זהו דעת רבינו. **ומ״ש בין שמת מחולי וכו'** מתבאר בשבת פרק רבי אליעזר דמילה (שבת דף קל"ה:) דהא דרשב״ג בכל גוונא היא. ויש שטה אחרת בדברים אלו שהעמידו סוגיא זו דהחולץ בסתם שלא נודע אם כלו לו חדשיו אם לאו ואזלינן בתר רובא אבל בשנודע ודאי שלא כלו לו חדשיו אע״פ שגמרו סימניו נפל הוא דלא קיימא לן כרבי ויש מי שכתב דאפילו לרבי ספיקא הוי וכתב הרמב״ן ז״ל דלא כלו לו חדשיו ולא גמרו לו סמניו נפל גמור לא כלו לו חדשיו וגמרו סימניו ספק הוא וחולצת אפילו אשת כהן ולשאר כל הדברים מטילין אותו לחומרא כלו לו חדשיו ולא גמרו סימניו ולד מעליא הוא אינו ידוע אם כלו לו חדשיו בין גמרו בין לא גמרו סימניו ספק הוא אלא דבאשת כהן אינה חולצת לעולם ובאשת ישראל חולצת בשניהם שהה שלשים יום אינו נפל והרי הוא כאדם שלם לכל דבריו עכ״ל בפרק הערל. ועוד יש בזה שיטות אחרות ולבאר דעת רבינו באתי:
-
-
-
-### Halakhah 6
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:6:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:6:1)
-
-
-**מי שיש לו אח.** משנה פרק כיצד (דף כ"ב) מי שיש לו אח מכל מקום זוקק את אשתו ליבום ואחיו הוא לכל דבר חוץ ממי שיש לו אח מן השפחה ומן הכותית ובעטור לרבינו שרירא יבמה שנפלה לפני מומר כיון דהורתו ולידתו בקדושה זקוקה ליבום ומתעגנא עד דחליץ לה אותו מומר וכתב מר רב יהודאי אי כדנסבה בעל הוה יבם מומר לא בעיא מיניה חליצה ואם הוה בעל מומר וישבה תחתיו באונס ומת בהמרותו בלא בנים אינה זקוקה ליבום דלאו אחיו הוא ואינה זקוקה נמי לחליצה ע"כ והרשב"א ז"ל תמה על דברי רב יהודאי דהא לא מפקינן אלא ולד שפחה וכותית ועוד דמומר אע"פ שחטא ישראל הוא וקידושיו קידושין כנזכר פרק רביעי מהלכות אישות וכיון שיש להם קידושין זיקה נמי יש להם כדמשמע בהרבה מקומות דכל מי שקידושיו קידושין זיקתו זיקה וכ"ש שאשתו הנשואה לו בקדושה שאם המיר לאחר מיכן זיקת האח הכשר לא נסתלקה ממנה ע"כ דבריו והניח הדבר בצ"ע. ומדברי רבינו נראה שלא כדברי מר יהודאי שהרי לא חלק בין אם היה עובד כו"ם היבם בשעת הנשואין בין שהמיר אחרי כן וכ"ש בבעל מומר ואח כשר שאם מת שהיא זקוקה לחליצה ויבום וכמ"ש הרשב"א ז"ל.
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:6:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:6:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:6:2)
-
-
-**ומה שכתב ואע"פ שהיתה לידתו בקדושה וכו'.** פשוט הוא במקומות רבים ועוד יתבאר בסמוך:
-
-
-
-### Halakhah 7
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:7:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:7:1)
-
-
-**אחים מן האם.** זה נתבאר לענין אבילות פ"ב מהלכות אבל ואבילותם הוא מדברי סופרים כנזכר שם. ולענין עדות פרק י"ג מהלכות עדות ופיסולם מד"ס כנזכר שם. ולענין נחלה וחליצה ויבום מבואר במקומות רבים ומהם ראש פרק כיצד (דף י"ז) בסוגיא מבואר דנחלה מן האב ולא מן האם וכן יבום:
-
-
-
-### Halakhah 8
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:8:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:8:1)
-
-
-**גרים שנתגיירו.** פרק נושאין על האנוסה (יבמות דף צ"ז:) משנה הגיורת שנתגיירו בניה עמה לא חולצין ולא מייבמין אפילו הורתו של ראשון שלא בקדושה ולידתו בקדושה והשני הורתו ולידתו בקדושה וכן שפחה שנשתחררו בניה עמה. **ומ״ש ואפילו תאומים** מפורש בברייתא ובגמרא שם:
-
-
-
-### Halakhah 9
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:9:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:9:1)
-
-
-**מי שהיו לו נשים רבות.** משנה פרק החולץ (יבמות דף מ"ג:) מי שהיה נשוי לשתי נשים ומת ביאתה או חליצתה של אחת מהן פוטרת צרתה. **ומ״ש וכן אם היו לו אחים רבים** מתבאר שם בהרבה מקומות מן המסכתא:
-
-
-
-### Halakhah 10
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:10:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:10:1)
-
-
-**היו ביבמות אלו.** שם היתה אחת כשרה ואחת פסולה אם היה חולץ חולץ לפסולה ואם היה מייבם מייבם לכשרה ובגמ' א"ר יוסף כאן שנה רבי לא ישפוך אדם מי בורו ואחרים צריכין לו:
-
-
-
-### Halakhah 11
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:11:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:11:1)
-
-
-**מתו לו אחין רבים.** שם במשנה ארבעה אחין נשואים ארבע נשים ומתו אם רצה הגדול שבהם לייבם את כולן הרשות בידו והקשו בגמ' ושבקין ליה והא תניא וכו' ודברו אליו מלמד שמשיאין לו עצה ההוגנת לו שאם היה הוא ילד והיא זקנה הוא זקן והיא ילדה אומרין לו מה לך אצל ילדה מה לך אצל זקנה כלך אצל שכמותך ואל תשים קטטה בביתך ותירצו לא צריכא דאפשר ליה והקשו אי הכי אפילו טובא נמי ותירצו עצה טובה קא משמע לן ד' אין טפי לא כי היכי דנימטיי' עונה בחדש ע"כ בגמרא ובהלכות וכבר נתבאר פרק י"ד מהלכות אישות שלא ישא יתר על ד'. **ומה שכתב ואם לאו חולץ כו'** פשוט הוא ומתבאר בגמרא:
-
-
-
-### Halakhah 12
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:12:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:12:1)
-
-
-**הכונס את יבמתו.** פרק קמא (דף י') איתמר הבא על יבמתו וחזר ובא הוא או אחד מן האחין על צרתה פליגי בה רב אחא ורבינא חד אמר בעשה וחד אמר בכרת מ"ד בעשה כר"י מ"ד בכרת כר"ל. ופסקו בהלכות בפרק החולץ כר"י ורש"י ז"ל פי' בעשה משום דכתיב אשר לא יבנה את בית אחיו בית אחד הוא בונה ואינו בונה שני בתים ולאו הבא מכלל עשה עשה אבל רבינו פירש משום דכתיב יבמה יבא עליה וכו' ויש מי שגורס חד אמר בלאו הוא לאו דלא יבנה:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:12:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:12:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:12:2)
-
-
-**וכן החולץ ליבמתו.** פרק קמא (דף י':) איתמר החולץ ליבמתו וחזר וקדשה אמר ריש לקיש הוא אינו חייב על החלוצה כרת והאחין חייבין על החלוצה כרת על הצרה בין הוא ובין האחין חייבין על הצרה כרת ור״י אמר בין הוא ובין האחין אין חייבין לא על החלוצה כרת ולא על הצרה כרת מאי טעמא דר״ל אמר קרא אשר לא יבנה כיון שלא בנה שוב לא יבנה איהו הוא דקאי בלא יבנה אבל אחין כדקיימי קיימי ועלה דידה הוא דקאי בלא יבנה הא צרה כדקיימא קיימא פי' באיסור אשת אח שלא במקום מצוה ור״י [אמר לך] מי איכא מידי דמעיקרא אי בעי האי חליץ ואי בעי האי חליץ ואי בעי להאי חליץ ואי בעי להאי חליץ והשתא קאי עליה בכרת אלא איהו שליחותא דאחין קא עביד איהי שליחותא דצרה קא עבדה. ודעת רבינו שהלכה כר״י ולדידיה אפילו לאו ליכא וההיא דרשא דלא יבנה אסמכתא בעלמא היא דהא פשיטה דקרא לא משמע הכי ואין אסור בחליצה אלא מדבריהם והביאו לזה מה שאמרו בגמרא פרק החולץ (יבמות דף מ':) איבעיא להו גזרו שניות בחלוצה או לא [גזרו] בערוה דאורייתא גזרו בהו רבנן שניות [אבל] בחלוצה לא גזרו רבנן שניות או דילמא ל״ש והוא מפרש שהחלוצה עצמה מדרבנן ודברי תימה הם אצלי דהא בפירקא קמא (דף י':) אמרינן איתיביה ר״י לר״ל החולץ ליבמתו וחזר וקדשה צריכה חליצה מן האחין בשלמא לדידי דאמינא חייבי לאוין נינהו וכו' אלמא לר״י בלאו קיימא ובפ' ר״ג (יבמות דף נ"ג) אמרו בשלמא לר״י דאמר כולה ביתא בלאו קאי [מש״ה] איצטריך לאשמועינן דאין קידושין תופסין בחייבי לאוין פי' וכר״ע דאמר אין קידושין תופסין בחייבי לאוין. הנה בכאן מבואר דלר״י קיימא בלאו וההיא דפ' החולץ בקרובות חלוצה דודאי קרובותיה הם מדרבנן כמו שיתבאר בסמוך ויש ספרים שגורסין בערוה דרבנן ועל הקרובות קאמר וראיתי להרבה מפרשים שכתבו דרך פשיטות שהן ככל חייבי לאוין ומצאתי לרמב״ן ז״ל שכתב בספר ההשגות שחבר על ספר המצות דין זה במצוה מיוחדת ומנאה במצות לא תעשה והשיג על רבינו למה לא כתבה ומ״מ ודאי קידושין תופסין בחייבי לאוין כנזכר פ״ד מהלכות אישות:
-
-
-
-### Halakhah 13
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:13:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:13:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:13:1)
-
-
-**החולץ ליבמתו.** משנה בהחולץ (דף מ') ומסקנא דגמרא דגזרו שניות בחלוצה וכבר נתבאר פ"א מהלכות אישות מי הן קרובות ומי הן השניות:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:13:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:13:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:13:2)
-
-
-**וכן אם מתה.** פרק כיצד (דף י"ח:) אמר רב יהודה אמר שמואל שומרת יבם שמתה אסור באמה וכ"פ בהלכות וכן דעת הגאונים ז"ל:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:13:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:13:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:13:3)
-
-
-**ומותר אדם לישא.** במשנה פרק החולץ (יבמות דף מ':) ומותר אדם בקרובות חלוצתו:
-
-
-
-### Halakhah 14
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:14:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:14:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:14:1)
-
-
-**אסור ליבם לישא וכו'.** משנה בהחולץ (יבמות דף מ') שומרת יבם שקידש אחיו את אחותה משום רבי יהודה בן בתירא אמרו אומרין לו המתן עד שיעשה אחיך [הגדול] מעשה חלץ לה אחיו או כנסה יכנוס את אשתו ובגמרא אמר שמואל הלכה כדברי רבי יהודה בן בתירא:
-
-
-
-### Halakhah 16
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:16:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:16:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:16:1)
-
-
-**כבר בארנו בהל' אישות (פי"א) לפיכך יבם קטן שבא על יבמתו אם היה בן ט' וכו'.** דין קטן בן ט' שבא על יבמתו יתבאר פ״ה בארוכה (וכן דין קטן בן ט' ביבמתו ע"י ביאה). **ומ״ש יקיים** מבואר במשנה פרק ב״ש (יבמות דף קי"א:) יבם קטן שבא על יבמה גדולה תגדלנו. **ומ״ש שאינו חולץ** מבואר בגמ' בהרבה מקומות במסכתא ומהם ריש פרק האשה צרה (דף קי"ט) דלד״ה אין חליצת קטן פוטרת:
-
-
-
-### Halakhah 17
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:17:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:17:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:17:1)
-
-
-**וכן היבמה.** מסקנא דגמרא פרק מצות חליצה (יבמות דף ק"ה:) והלכתא עד שתביא שתי שערות פירוש ואפילו בדיעבד אין חליצת קטנה חליצה:
-
-
-
-### Halakhah 18
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:18:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:18:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:18:1)
-
-
-**ויבם קטן.** משנה פ' ב״ש (יבמות דף קי"א:) יבם קטן שבא על יבמה קטנה יגדלו זה עם זה:
-
-
-
-### Halakhah 19
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:19:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:19:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:19:1)
-
-
-**היבמה לא תתייבם.** משנה פרק החולץ (יבמות דף מ"א) היבמה לא תחלוץ ולא תתיבם עד שיהו לה ג' חדשים ומתבאר בגמרא שם צ' יום כמ״ש רבינו. ודין שאר הנשים נתבאר פי״א מהלכות גירושין:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:19:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:19:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:19:2)
-
-
-**ומפני מה לא תחלוץ.** שם בגמרא:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:19:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:19:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:19:3)
-
-
-**ואם יבם אותה.** מתבאר שם בגמרא:
-
-
-
-### Halakhah 20
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:20:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:20:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:20:1)
-
-
-**החולץ ליבמתו.** משנה (דף ל"ה:) ראש פרק החולץ ליבמתו ונמצאת מעוברת וילדה בזמן שהולד של קיימא וכו':
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:20:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:20:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:20:2)
-
-
-**ואם הפילה או שלא שהה ל' יום וכו'.** פירוש או שלא נודע אם כלו לו חדשיו ומת בתוך ל' אבל כלו לו חדשיו בודאי מתבאר למעלה שאמו פטורה וכבר הארכתי בזה למעלה והדין הזה שכתב רבינו כאן הוא במשנה אין הולד של קיימא הוא אסור בקרובותי' והיא אסורה בקרוביו ופסלה מן הכהונה ובגמרא איתמר החולץ למעוברת והפילה וכו' ונפסקה הלכה בגמ' כר"ל ופירש רבינו דלאו דוקא מן האחים האחרים אלא מאחד מהם או ממנו או מן האחים האחרים וכבר כתבתי המשנה שיש איסור קורבה בחליצה זו אע"פ שאינה פוטרת ואף רבינו סובר כן וקיצר בלשונו כמנהגו הטוב:
-
-
-
-### Halakhah 21
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:21:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:21:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:21:1)
-
-
-**לפיכך הכונס.** ברייתא שם:
-
-
-
-### Halakhah 22
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:22:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:22:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:22:1)
-
-
-**הכונס את יבמתו ונמצאת מעוברת וכו'.** משנה שם (דף ל"ה:) **ומה שכתב רבינו מפרישין אותם** פשוט הוא שהרי הוא ספק אשת אח שלא במקום מצוה. **ומה שכתב אם הפילה** הוא כשילדה ולד שלא נגמרו סימניו ולא כלו לו חדשיו שהוא קרוי נפל כנזכר למעלה בדעתו ז"ל. **ומה שכתב ואם ילדה** הוא בשלא נודע בבירור שכלו לו חדשיו אלא שנגמרו סימניו ולפיכך אינה צריכה חליצה בהכרח שכבר נתבאר למעלה שולד כזה פוטר מן התורה ואינו פוטר מדבריהם ולפי שאינו פוטר מדבריהם צריכה חליצה לזיקתו שאין ביאת המעוברת ביאה לפטור מן היבום כנזכר למעלה וסובר רבינו שאם כן צריכה גט לביאתו דדמיא לכנוסה וכן דעת קצת מפרשים ז"ל וכן נראה שהסכים הרשב"א ז"ל. **ומה שכתב ואם נתקיים הולד שלשים יום** פשוט הוא והוא הדין אם נודע בבירור שכלו לו חדשיו שכל אחד מאלו פוטר את אמו כמו שנתבאר למעלה:
-
-
-
-### Halakhah 23
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:23:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:23:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/1:23:1)
-
-
-**ומה שכתב ילדה לאחר ששה חדשים.** כבר נזכר במשנה והטעם מפני שהיולדת לשבעה יולדת למקוטעין. **ומ"ש** גם **כן ואם בא עליה** שם בגמרא:
-
-
-
-## Chapter 2
-
-
-### Halakhah 1
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:1:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:1:1)
-
-
-**מדברי סופרים.** בפרק רבן גמליאל (יבמות דף נ"ב) אמר רב הונא מצות יבמה מקדש ואח"כ בועל ושם נתבאר שאין המאמר קונה קנין גמור כמו שיתבאר פ"ה ומתבאר שם שהמאמר ג"כ אפשר בשטר כדין קידושי אשה וכסף לאו דוקא:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:1:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:1:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:1:2)
-
-
-**והעושה מאמר.** בפרק האיש מקדש (קידושין דף מ"ד) מחלוקת רבי ורבנן והלכה כרבנן ושם נתבאר דין הקטנה ודוקא מן האירוסין אבל מן הנישואין כיון שנשאת שוב אין לאביה רשות בה וה"ז כדין קידושין דעלמא וכבר נתבאר בארוכה פ"ג מהלכות אישות:
-
-
-
-### Halakhah 2
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:2:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:2:1)
-
-
-**וכשם שהוא מקדש.** שם (יבמות דף נ"ב) בגמרא שטר כתובת יבמין כיצד וכו' וכתוב בעטור בשם גאון שמברך הוא ברכת נישואין וכמ"ש רבינו:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:2:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:2:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:2:2)
-
-
-**ואם בא על יבמתו.** שם אם בעל בלא מאמר קנה ומקשינן והתנן לוקה ומתרצינן מכת מרדות מדרבנן דרב מנגיד אמאן דמקדש בביאה:
-
-
-
-### Halakhah 3
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:3:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:3:1)
-
-
-**הבא על יבמתו.** הכל מבואר שם ראש פ' הבא על יבמתו (יבמות דף נ"ג:) במשנה ובגמרא ופי' קנה שזכה בנחלה ויוצאה בגט אם בא להוציאה:
-
-
-
-### Halakhah 4
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:4:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:4:1)
-
-
-**במה דברים אמורים כשנתכוון.** שם מבואר בגמרא נפל מן הגג ונתקע והוא שיגיע לשכרותו של לוט וזהו שכתב שאינו מכיר כלום ובפרק רביעי מהלכות אישות כתב שאין קידושיו קידושין ומתישבין בדבר זה:
-
-
-
-### Halakhah 5
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:5:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:5:1)
-
-
-**יבמה שנתיבמה.** פ' ב״ש (יבמות דף קי"א:) משנה היבמה שאמרה בתוך ל' יום לא נבעלתי כופין אותו עד שיחלוץ לה אחר שלשים יום מבקשים הימנו שיחלוץ לה ובזמן שהוא מודה אפילו לאחר י״ב חדש כופין אותו עד שיחלוץ לה. ובגמרא הקשו עד שכופין אותו לחלוץ נכפהו לייבם ותירץ רב בשגיטה יוצא מתחת ידה שכיון שנתן לה גט קודם בעילה פסלה ע״י עצמו תניא יבמה שאמרה בתוך ל' יום לא נבעלתי בין שהוא אומר בעלתי בין שהוא אומר לא בעלתי כופין אותו שיחלוץ לה לאחר ל' יום מבקשים הימנו שיחלוץ לה היא אומרת נבעלתי והוא אומר לא בעלתי הרי זו יוצאה בגט הוא אומר בעלתי והיא אומרת לא נבעלתי אע״פ שחזר ואמר לא בעלתי צריכה גט וחליצה הנהו שניהם מודים דאתו לקמיה דרבא אמר להו רבא חלוצו לה ושרו לה תגרא לאלתר א״ל רב שרביא לרבא והתניא צריכה גט וחליצה א״ל אי תניא תניא ע״כ בהלכות מן הגמרא. ועתה אבאר דברי רבינו. **מ״ש יבמה שנתיבמה וכו'** הוא דין המשנה שהעמידוה בשהגט יוצא מתחת ידה ופירשו ז״ל דהגט הזה נתן עכשיו דאי קודם כניסה אפילו לאחר ל' יום היתה היא נאמנת לומר לא נבעלתי דכיון דאיכא איסורא מוקי נפשיה מלבעול. וכתב **רבינו ואם עדיין לא גירש כופין אותו שיבעול או יחלוץ ויוציא בגט** כך היא עיקר הנוסחא, ויש ספרים כתב בהן או יוציא בגט וטעות סופר הוא דודאי גט בלבד אינו פוטרה כיון שאומרת לא נבעלתי אלא תרתי בעי והטעם לזה דכיון דאיהו אמר בעלתי חיישינן לה וצריכה גט וכיון דאיהי אמרה לא נבעלתי צריכה חליצה דלענין איסורא ספיקא הוא לדידן וזהו דין הברייתא דקתני הוא אומר בעלתי והיא אומרת לא נבעלתי אע״פ שחזר ואמר לא בעלתי צריכה גט וחליצה וי״מ אותה לאחר שלשים יום ונראה מדבריהם דתוך שלשים יום אינה צריכה אלא חליצה אבל אחר ל' צריכה גט לפי שהוא נאמן לומר בעלתי וחליצה משום דאיהי שויא אנפשה חתיכה דאיסורא ואין נראה מדברי רבינו כן אלא תרי בבי דסיפא דברייתא בכל זמן הן בין לאחר ל' בין בתוך ל' ועי״ל שמה שאמרו הנהו שניהם מודים וכו' שהוא אפילו תוך ל' ואע״פ שלא אמר מעיקרא בעלתי שלא כדברי רש״י ז״ל שפירש ומעיקרא אמר בעלתי והטעם דכל שכנסה אינה יוצאה [בלא גט] אע״פ ששניהם מודים שלא בעל משום דכיון שכנסה מסתמא בעל שמא יאמרו יבמה שנתיבמה יוצאה בחליצה ונ״ל ראיה לזה ממ״ש שם בעא מיניה הון בריה דר״נ מר״נ צרתה מהו א״ל וכי מפני שאנו כופין ומבקשין תיאסר צרה ופרש״י [דאע״ג דאמרה יבמה לא נבעלתי] צרתה ודאי לא מתסרא דחזקה כונס את האשה בועל לאלתר ע״כ, אלמא אפילו לקולא אמרינן דחזקת כנוסה שנבעלה וא״כ היאך תהיה מותרת בלא גט וזה נראה דעת רבינו שכתב או יחלוץ ויוציא בגט ומשמע דבכל גוונא צריכה גט שאם דוקא כשהוא אומר בעלתי היה לו לכתוב אע״פ שחזר ואמר לא בעלתי. וכן נראה מן ההלכות. שאם כפירש״י לא היו צריכין להביא ההיא דהנהו שניהם מודים כיון שכבר כתבו הברייתא כנ״ל. **ומ״ש רבינו גירשה לאחר ל' יום** הוא מבואר במשנה והטעם דאיהי שויא אנפשה חתיכה דאיסורא ולפיכך צריכה חליצה. **ומ״ש היא אומרת נבעלתי** הוא בברייתא ונראה שרבינו מפרשה אפילו תוך ל' יום וזהו שכתב שאין זה נאמן לאוסרה על כל אדם אחר שכנסה ולא כתב אחר ששהה ל'. אבל רש״י ז״ל פירשה דוקא לאחר ל' ודברי רבינו נ״ל עיקר דחזקת כנוסה בעולה וכיון שהיא אומרת נבעלתי נאמנת ולא גרעה מצרה שאמרו שהיא מותרת בחזקה זו ולא נתבאר לי למה לא נזכר דין הצרה בהלכות ובדברי רבינו:
-
-
-
-### Halakhah 6
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:6:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:6:1)
-
-
-**מי שמת והניח אחים.** משנה פרק כיצד (דף כ"ד) מצוה בגדול לייבם ואם קידם הקטן זכה ובגמרא ת"ר והיה הבכור מכאן שמצוה בגדול לייבם אשר תלד פרט לאילונית ורבינו פירש פשט הפסוק דרך המדרש **ואמר שאשר תלד** הוא על האם שילדה האחים הנזכר בפרשה:
-
-
-
-### Halakhah 7
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:7:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:7:1)
-
-
-**לא רצה הגדול ליבם.** משנה בפרק החולץ (יבמות דף ל"ט) מצוה בגדול לייבם לא רצה מהלכין על כל האחים לא רצו חוזרין אצל הגדול ואומרין לו עליך מצוה או חלוץ או יבם תלה בקטן עד שיגדיל או בגדול עד שיבא ממדה״י או בחרש או שוטה אין שומעין לו אלא אומרים לו עליך מצוה או חלוץ או יבם:
-
-
-
-### Halakhah 8
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:8:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:8:1)
-
-
-**אמר הגדול המתינו לי.** כבר נתבאר זה:
-
-
-
-### Halakhah 9
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:9:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:9:1)
-
-
-**וכן אם היה הגדול.** זהו ובגדול עד שיבוא ממדה"י הנזכר במשנה ופי' ז"ל קטן הנזכר ר"ל גדול בשנים וקטן מאחיו:
-
-
-
-### Halakhah 10
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:10:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:10:1)
-
-
-**יבמה הראויה.** כך העלו בהלכות בפרק אע"פ שכותבין אגרת מרד על שומרת יבם וכן דעת המפרשים האחרונים ז"ל משום דקי"ל דמצות יבום קודמת למצות חליצה כמו שנתבאר פ"א. **וכתב רבינו וכופין את יבמה לחלוץ לה** וזהו כפי דעתו ז"ל שכתב בהלכות אישות פי"ד שכופין את הבעל לגרש אשתו כשהיא מורדת ואומרת מאיס עלי וכ"ש ביבמה שכופין היבם לחלוץ לה ומה שאמרו מבקשים בקצת מקומות הוא בנתינת כתובה אבל אם היא מפסדת כתובה כופין הבעל לגרש והיבם לחלוץ זהו דעתו ז"ל. וכבר הארכתי שם בדעות החולקין עליו וכתבתי שאין לסמוך על רבינו בזה. ומקצת המפרשים כתבו שאם היה יבם שאינו הגון שאין כותבים עליה אגרת מרד וכן נראה עיקר שלא אמרו על זה מצות יבום קודמת:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:10:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:10:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:10:2)
-
-
-**ואם הניח אחיו נשים רבות.** דינין אלו שכתב רבינו מענין מרד היבמה לא נתבארו בפרט בגמרא אבל הם יוצאים מהיקש סברא כמו שאבאר בכל אחד מהם. **ומ"ש שאותה שהיבם תובע לייבם היא המורדת** הוא ברור שכיון שאי אפשר לייבם אלא האחת והרשות בידו ליבם אי זו שירצה כמו שנתבאר אותה שהוא רוצה היא המורדת שהרי הדבר תלוי בו. **ומ"ש יחלוץ לה** רוצה לומר שכופין אותו לחליצה והוא כפי דעתו שכתבתי בסמוך:
-
-
-
-### Halakhah 11
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:11:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:11:1)
-
-
-**היו היבמין רבים ותבע.** זה מתבאר ממה שנזכר למעלה מצוה בגדול לייבם וכיון שהיא אינה רוצה להתייבם למי שהמצוה בו הרי זו מורדת:
-
-
-
-### Halakhah 12
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:12:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:12:1)
-
-
-**אמר הגדול איני רוצה.** ג"ז מהיקש סברא שכיון שמצוה בגדול והוא אינו רוצה ליבמה אין כאן בחירה לאחד משאר האחין שהרי היתה מזומנת למי שהמצוה בו והעכוב בא מחמתו ולא
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:12:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:12:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:12:2)
-
-
-**מחמתה וכתב רבינו מאחר שנסתלק הגדול שמצוה בו כולן שוין.** ועל זה כתוב בהשגות: **א"א** ואיך יאמר שכולן שוין כו'. והאי דאביי קשישא היא בפרק כיצד (דף כ"ד) ויש שם גירסאות חלוקות וגירסת רבינו היתה מצוה בגדול לייבם לא רצה הולכין על כל האחים לא רצו הולכין אצל הגדול וכן נראה שהיתה גירסת ההלכות שלא הביאוה כלל וסמכו לפי שכתבו המשנה שבפרק החולץ הנזכרת למעלה אבל רש"י ז"ל גורס כגירסת הראב"ד ואמר דאם לא כן מתניתין דפרק החולץ היא ולמה לן הא דאביי קשישא ולגירסא זו הסכים הרשב"א ז"ל אם הגדול אינו רוצה בה ושני לו תובעה והיא תולה עצמה בשלישי הרי זו מורדת. ויש במקצת ספרי רבינו בכאן נוסחא משובשת שכתוב בהן והואיל והיא רוצה באחד מהם והוא אינו רוצה בה הרי זו לא מרדה וזה טעות מתבאר במ"ש רבינו למטה בא זה שתלה בו ולא רצה חוזרין אצל זה שתבע וכו' ועיקר הנוסחא כאן והוא רוצה בה ומה שחידש רבינו בכאן הוא שכיון שנסתלק הגדול אין לאחד מהם קדימה על האחר וכפי גירסתו שכתבתי אבל אם אותו שהיא תולה עצמה בו אינו רוצה בה כבר ביאר הוא ז"ל למטה שהרי זו מורדת:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:12:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:12:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:12:3)
-
-
-**ולא עוד אלא אם היה וכו'.** דעת רבינו שכל שהגדול שהמצוה בו אינו רוצה לייבם הואיל ואין שם קדימה לאחד משאר האחין ושמא ירצה זה שהיא תולה עצמה בו לייבם אין דנין אותה כמורדת עד שיודע אם הלה רוצה בה אם לאו ואע"פ שנתבאר למעלה שאם הקטן כאן וגדול במדינת הים שאין הקטן יכול לומר המתינו על אחי שהמצוה בו והיה נראה שכל שכן בשוין שלא תוכל היא לומר הרי היא ממתנת אותו י"ל שכיון שהגדול כאן ועליו המצוה והוא אינו רוצה בה ונמצא שאין המצוה נעשית כתקונה הרי היא יכולה לטעון טענה זו אבל למעלה אין כאן אלא זה ועליו היא המצוה כיון שאין כאן אחר. זה נראה בדעתו ז"ל:
-
-
-
-### Halakhah 13
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:13:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:13:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:13:1)
-
-
-**בא זה שתלתה.** יש לזה סמך בגמרא ממה שאמרו בביאת קטן וחליצת גדול ביאת קטן עדים וכיון שכן כיון שיש כאן מי שרוצה ליבם ושאר האחין אינן רוצים בין שיהיה קטן בין שיהיה גדול הרי זו מורדת שהרי מצות יבום קודמת מכל מקום:
-
-
-
-### Halakhah 14
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:14:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:14:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:14:1)
-
-
-**כל יבמה שאמרנו.** זה מתבאר בפרק יש מותרות (יבמות דף פ"ה) כמו שאכתוב בפ' זה ופ״ו יתבאר מי הן שדינן להתייבם:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:14:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:14:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:14:2)
-
-
-**וכן אם היה יבמה מוכה שחין.** מימרא פ״ק דיבמות (דף ד') מנין ליבמה שנפלה לפני מוכה שחין שאין חוסמין אותה וכו' ומתבאר בכתובות בפרק המדיר (כתובות דף ע"ה) במשנה שבכל המומין כן ונזכר שם שאפילו היו המומין ההם בבעל יכולה היא לומר לאחיך הייתי יכולה לקבל ולך איני יכולה לקבל וכבר נתבאר זה פכ״ה מהלכות אישות ושם נזכרו פרטי המומין שהיא יכולה לטעון בהן:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:14:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:14:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:14:3)
-
-
-**נולדו בה מומים.** זה פשוט ונלמד מדין האשה שנולדו בה מומין אחר שנתארסה כנזכר שם:
-
-
-
-### Halakhah 15
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:15:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:15:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:15:1)
-
-
-**יבמה שנדרה.** ביבמות פרק ב״ש (יבמות דף קי"א:) משנה הנודרת הנאה מיבמה וכו' ופירש״י ז״ל בחיי בעלה ולא נתכוונה לפטור עצמה הימנו לאחר מיתת בעלה אלא שהיה להן כעס זה עם זה עכ״ל, פירוש לפירושו שכל שהיה שם כעס חוששין שמא נתכוונה לכך ואין כופין אותו לחלוץ שמה שאמרו במשנה ואם נתכוונה לכך אינו רוצה לומר בשידוע בברור שלכך נתכוונה אלא כל שיש לומר שלכך נתכוונה ורישא דקתני כופין אותו משום דאמרינן דלא מסקא אדעתא דמיית בעל וכדאיתא בגמרא ושם מתבאר כן. **ומ״ש רבינו או שנדרה הנאה מכל היהודים** הוא ממה שאמרו בגמרא (שם קי"ב) איבעיא להו נטולה אני מן היהודים ליבם מהו מי מסקא אדעתה דמיית בעלה ונפלה קמי יבם או לא רב אמר יבם אינו כבעל ושמואל אמר יבם הרי הוא כבעל ומסקנא דגמרא כרב ובהלכות רב אמר יבם אינו כבעל וכופין אותו שיחלוץ לה וכן הלכתא ונ״מ דלא הויא מורדת וטעמא דנדרה בחיי בעלה הא לאחר מיתת בעלה הויא מורדת ע״כ. וזהו דעת רבינו ויש לזה פירוש אחר ולזה הסכים הרמב״ן ז״ל וכן עיקר. **ומ״ש אא״כ מרדה ותצא בלא כתובה** הוא כפי דעתו שנתבאר למעלה שהיבמה מורדת כופין יבמה לחלוץ לה ומפסדת כתובה ומה שאמרו כאן מבקשין הוא בשאינה רוצה להפסיד כתובה אבל בהפסד כתובה כופין על החליצה. וכבר כתבתי למעלה שאין לסמוך על רבינו בזה והר״א ז״ל נראה שמודה לו בדין המורדת בין ביבם בין בבעל אבל כתב שאין זו כדין המורדת, וזה לשונו: **א״א** אין הדעת מודה וכו'. ולא נתבררו לי דבריו שהרי לפי שיטה זו ג״כ יש מורדת שכופין לאלתר והוא באומרת מאיס עלי וכנזכר פרק י״ח מהלכות אישות וזה הנודרת הנאה מיבמה אין לך אומרת מאיס עלי גדול מזה ומ״מ עיקר הדין הוא שאין כאן כפייה לא לאלתר ולא לאחר כמה שנים שלא כדעתם ז״ל:
-
-
-
-### Halakhah 16
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:16:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:16:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:16:1)
-
-
-**יבמה שתבעה היבם.** בסוגיא בכתובות פרק אע״פ (כתובות דף ס"ד) ודעת רבינו דאפילו למסקנא דקי״ל כמשנה ראשונה דמצות יבום קודמת כנזכר פ״א כשהוא תובע לחלוץ נזקקין לו וההיא סוגיא קושטא היא אפילו למסקנא דגמרא והרשות בידו אם רצה לייבם מייבם ואם רצה לחלוץ חולץ. ויש מן המפרשים ז״ל חולקים בזה ואומרין דכיון דמצות יבום קודמת אם תבע הוא לחלוץ והיא רוצה להתייבם אין כופין אותה לחלוץ וההיא סוגיא דלא כמשנה ראשונה היא ויש מי שסובר כדעת רבינו:
-
-
-
-### Halakhah 17
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:17:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:17:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:17:1)
-
-
-**יבמה שלא היה לה על בעלה.** בפרק יש מותרות בעיא ופשטה [רב ששת וכו'] כתובתה על נכסי בעלה הראשון ואי לית לה מראשון תקינו לה [רבנן] משני ואם היתה שנייה לבעל אפילו מיבם אין לה ע"כ, וכתבו הרמב"ן והרשב"א ז"ל דהא ודאי בשכנסה היבם היא ובכנסה הוא דאמרינן דאי לית לה מראשון תקינו לה מב' וכשהיו נישואין הראשונים בעבירה אע"פ שכנסה היבם אין לה כתובה ואם בא לשהות עמה הא קי"ל שאסור לאדם שישהה עם אשתו בלא כתובה אלא כשבא עליה וקנאה והוא בא להוציאה קודם שיכתוב לה הוא דלית לה הלכך אפילו שהה עמה עשר שנים אם לא כתב לה אין לה כלום אלא שאסור לשהותה ע"כ דבריהם ז"ל ולשון רבינו צ"ע בזה אבל דברים נראין הן. עוד כתבו ז"ל ואילו שנייה ליבם ולא שנייה לבעל לא מיבעיא כלל דודאי מבעל אית לה כתובה דהא לא איתעבידא בה איסורא כלל ואע"ג דבעיא היא בירושלמי ולא אפשיטא אנן אגמרא דילן סמכינן דלא איסתפקא לן כלל ע"כ דבריהם, וזהו דעת רבינו שכתב למעלה כל יבמה שאמרנו שדינה שתחלוץ ולא תתייבם הרי זו נוטלת כתובה ושנייה ליבם ולא לבעל מן החולצות ולא מתיבמות הוא כנזכר פ"י:
-
-
-
-### Halakhah 18
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:18:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:18:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:18:1)
-
-
-**היבמה קודם שיבא.** זה מפורש בהרבה מקומות שהיבמה לזר היא מחייבי לאוין שיש בהן מלקות. **ומ״ש רבינו שמוציאה בגט** מפורש בגמרא בפרק האשה רבה (יבמות דף צ"ב:).
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:18:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:18:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:18:2)
-
-
-**ומ"ש ואפילו היו לו כמה בנים.** הוא מחלוקת בין הגאונים שיש מי שהיה סובר שאם נשאת לישראל ויש לה בנים ממנו חולץ לה היבם ויושבת תחת בעלה כדי שלא להוציא לעז על בניה והעלו בהלכות שאין הדבר כן אלא אפילו היו לה כמה בנים תצא ואסורה לחזור לו לעולם והכריעו כן מן הירושלמי וכן עיקר וכדעת רבינו:
-
-
-
-### Halakhah 21
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:21:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:21:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:21:1)
-
-
-(יט-כא)
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:21:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:21:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:21:2)
-
-
-**נתקדשה לאחר.** שם בגמרא אמר שמואל שהיבמה שנתקדשה צריכה גט (מספק) ואמר אמימר הלכתא כוותיה דשמואל אמר רב אשי השתא דאמר אמימר הלכתא כוותיה דשמואל אם היה יבמה כהן חולץ לה ושריא ליה והקשו א"כ מצינו חוטא נשכר אלא אם היה יבמה ישראל נותן לה שני גט והותרה לו ופירשו הגאונים אבל למקדש ודאי בכל גוונא אסורה כדי שלא יהא חוטא נשכר ואפילו חלץ לה היבם מדעת אסורה וכתב הרמב"ן ז"ל וזה תימה בעיני שנחמיר בזו יותר מן האשה שהלך בעלה למדה"י ונתקדשה שמותרת לחזור לבעלה ואם נתגרשה מותרת נמי למקדש ושמא י"ל התם היא נתקדשה ברשות הכא שלא ברשות נתקדשה עכ"ל. וכ"כ הרשב"א ז"ל שהטעם הוא מפני שהוא במזיד. **וכתב רבינו שאם חזר הזר שגירשה מן האירוסין ונשאה וכו' אין מוציאין אותו מידו** פירוש אע"פ שהיבם היה כהן וקידושיה הראשונים אסרוה על יבמה אין קונסין עליה להוציאה אחר שכנסה לפי שדי להחמיר בזה לכתחילה וכן כתב הרשב"א ז"ל:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:21:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:21:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:21:3)
-
-
-**אבל אם גירשה.** זה מבואר בגמרא שם והטעם כמ"ש דמיחלפא באשה שהלך בעלה למדה"י וכמבואר בהלכות:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:21:4
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:21:4](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:21:4)
-
-
-**והיבמה שזינתה.** בסוטה פרק היה מביא (סוטה דף י"ח:) אמרי במערבא לית הלכתא כרב המנונא דאמר שומרת יבם שזינתה אסורה ליבם:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 2:21:5
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:21:5](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/2:21:5)
-
-
-**כל יבמה שהיא ספק.** בפרק החולץ (יבמות דף ל"ה:) וכבר כתב זה בפרק ראשון בארוכה ושם כתבתי דעות קצת מפרשים בזה וביאר רבינו בכאן שאם גירשה הכהן וכו' ודברים נראין הם שהרי לא התירוה לו בלא חליצה אלא כדי שלא לאסרה עליו וכיון שגירשה או מת אינה מותרת לאחרים בלא חליצה:
-
-
-
-## Chapter 3
-
-
-### Halakhah 1
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:1:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:1:1)
-
-
-**האומר בני זה.** משנה בקידושין פרק האומר (דף ס"ד) מי שאמר בשעת מיתתו יש לי בנים נאמן ובבבא בתרא פרק יש נוחלין (בבא בתרא דף קל"ד) האומר זה בני נאמן ומבואר בגמרא שם לפטור את אשתו מן היבום והעמידוה אע״ג דמוחזק לן בגויה [שיש לו אחין] וזהו שסתם רבינו וכתב נאמן:
-
-
-
-### Halakhah 2
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:2:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:2:1)
-
-
-**אמר זה אחי.** שם בקידושין במשנה יש לי אחין אינו נאמן ובבבא בתרא זה אחי אינו נאמן ובקידושין הביאו ברייתא בפלוגתא דרבי ורבי נתן ואמר אביי התם דלרבי אפילו מוחזק לן באחין ואמר איהו אין לי אחין נאמן לפוטרה מן היבום מיגו דאי בעי פטר לה בגיטא ור' נתן פליג עליו ומתבאר בגמרא בב"ב שאין הלכה כרבי לפי אוקימתא זו כמו שאכתוב בסמוך וכ"כ המפרשים דכל היכא דמוחזק לן באחי אינו נאמן לומר אין לי אחים כמ"ש רבינו:
-
-
-
-### Halakhah 3
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:3:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:3:1)
-
-
-**לא היה מוחזק באחין.** פרק יש נוחלין (בבא בתרא דף קל"ה) ההוא דהוה מוחזק לן [בגויה] דלית ליה אחי ואמר בשעת מיתה [נמי] דלית ליה אחי אמר רב יוסף מאי ליחוש לה חדא דמוחזק לן [בגויה] דלית ליה אחי ועוד הא אמר בשעת מיתה דלית ליה [אחי] א״ל אביי הא עדים במדינת הים דידעי דאית ליה אחי ואסיקנא א״ל רבא לרב נתן בר אמי זיל חוש לה ויש גורסין הא אמרי דאיכא עדים וזו היא גירסת רבינו ואף לגירסא הראשונה כתבו ז״ל דנפק עלה קלא בהכי דאי לאו הכי פשיטא דלא חיישינן לה וזה פשוט ומוכרח ממה ששנינו יש לי אחין אינו נאמן והוא בדלא מוחזק באחין וכ״ש בדין זה והרמב״ן ז״ל כתב דלאו בקול דעלמא אסרינן לה אלא בדאמרי דאיכא עדים כלומר שהוחזק קול בב״ד וכ״נ דעת הרשב״א ז״ל ויש מן המפרשים אומרים דלא בעינן קול מוחזק בב״ד וזה דעת רבינו:
-
-
-
-### Halakhah 4
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:4:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:4:1)
-
-
-**מי שזנה עם אשה.** דין זה אינו מבואר בגמרא אבל דעת רבינו הוא דע״כ לא אמרינן האומר זה בני נאמן לפטור את אשתו מן היבום אלא כשהוא אומר שהוא בנו מאשתו שידוע לו שבנו הוא אבל בנו מאנוסתו או ממפותתו אינו יודע אם הוא זה בבירור הלכך מחמירין בו וזה דבר ברור הוא באשת איש שי״ל שרוב בעילות אחר הבעל ושמא מן הבעל הוא זה אבל בפנויה היה נראה לחלק בין אם חשודה ממנו בלבד או חשודה מאחרים שאם אינה חשודה מאחרים אלא ממנו בלבד הא אמרינן ביבמות פרק אלמנה לכהן גדול (יבמות דף ס"ט) כהן שבא על בת ישראל וילדה תאכל בתרומה ואיכא לישני בגמרא לישנא קמא דוקא דלא דיימא מעלמא (פי' שאינה חשודה מעלמא) לישנא בתרא אף על גב דדיימא מעלמא ונראה דעת רבינו פרק שביעי מהלכות תרומות כלישנא קמא וכיון דלענין תרומה דאיכא גם כן איסורא דאורייתא שדינן הולד בתר דידיה גבי יבום נמי אמאי לא ניהמניה וכל שכן ללישנא בתרא. והרשב״א ז״ל כתב בתשובה דכל שראינו שבא עליה או שהוא מודה שבא עליה בתר דידיה שדינן ליה והוא שלא ידענו שבא עליה אחר אבל אם בא עליה אחר בכי הא לא אמרינן לשדייה בתר קמא דה״ל כספק בן תשעה לראשון או בן שבעה לאחרון דמספקא לן מילתא ולא שדינן ליה בתר קמא ע״כ דבריו. ונראה בדעתו ז״ל שהוא פוסק כלישנא בתרא דהתם דכל דלא ידעינן בבירור שבא עליה אחר אף על גב דדיימא מעלמא בתר דידיה שדינן ליה ובזה נראה להחמיר דה״ל ספיקא דאורייתא ונקטינן חומרי דלישני אבל בדלא דיימא בעלמא אינו מוצא טעם נכון לחלק בין דין זה לדין התרומה ואפילו בדדיימא אפשר שהלכה כלישנא בתרא דסוגיין בפירקא קמא דכתובות אתא כי ההוא לישנא:
-
-
-
-### Halakhah 5
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:5:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:5:1)
-
-
-**נאמן עד אחד.** בפרק האשה רבה העלו בהלכות בשם הגאונים שנאמן עד אחד להעיד ליבמה שמת בעלה כדי שתתייבם או שיאמר שמת יבמה כדי שתנשא
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:5:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:5:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:5:2)
-
-
-**לשוק וכתב רבינו או שניתן לבעלה בן.** ובהשגות אמר אברהם זה הדמיון אינו מחוור כו' והרב בעל המאור סובר כדעת רבינו וכן הכריע הרשב״א ז״ל וכתב דאין ראיה מהבעל דשאני עד דאף היא דייקא ומינסבא משא״כ בבעל דסמכה עליה לגמרי ע״כ. ואני אומר שאף בבעל אין הדין פשוט כן שכבר נתבאר למעלה שאם אמר יש לי בנים אע״פ שמוחזק באחין נאמן כדאיתא בהדיא בגמרא בפרק יש נוחלין (בבא בתרא דף קל"ה) וסתמא קתני לה אע״ג דמוחזק דלית ליה בני נאמן ואפשר דכיון דמסקינן במוחזק באחין ואמר אין לי אחים אינו נאמן אלמא דבורו נגד חזקה לא מהני הה״נ במוחזק דלית ליה בני ואמר יש לי בנים אינו נאמן דכאן וכאן להתיר הוא בא וכי אמרינן דנאמן ה״מ דלא ידיע אי אית ליה בני או לא אבל במוחזק דלית ליה בני לא ויש לחלק ביניהם ולומר דשאני אחין דלא תליא מילתא בדידיה ואפשר דאית ליה אחין והוא לא ידע שהרי לא ראינו אינה ראיה נגד חזקה אבל באומר יש לי בנים דמילתא דתליא בדידיה ואיהו אמר דאית ליה בכל גוונא נאמן כנ״ל. **ומ״ש רבינו ואפילו עבד או אשה** פשוט הוא שכיון שעד אחד נאמן הרי הוא כעדות מיתת הבעל וכ״נ מן הסוגיא וכבר נתבאר פרק י״ב מהלכות גירושין דיני עדות מיתת הבעל ומי הן חמש נשים אלו שהזכיר כאן רבינו:
-
-
-
-### Halakhah 7
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:7:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:7:1)
-
-
-**שתי יבמות שבאו.** משנה פרק האשה צרה (דף קי"ט:) קרוב ללשון רבינו. **ומה שכתב שאין יבמתה נאמנת** הוא מפני שיבמתה היא אחת מחמש נשים שהזכיר בסמוך שנזכר פי"ב מהלכות גירושין:
-
-
-
-### Halakhah 8
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:8:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:8:1)
-
-
-**היה לאחת מהן.** שם במשנה:
-
-
-
-### Halakhah 9
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:9:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:9:1)
-
-
-**היה לזו בנים.** שם במשנה ובגמרא תנא לזו עדים ובנים ולזו לא עדים ולא בנים שתיהן מותרות ולא הוצרך רבינו להזכיר זה שפשוט הוא לפי מה שנתבאר:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:9:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:9:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:9:2)
-
-
-**היה להן יבם וכו'.** שם במשנה נתייבמו ומתו יבמין אסורות לינשא ר' אליעזר אומר הואיל והותרו ליבמין הותרו לכל אדם וקי"ל כת"ק וע"כ ל"פ אלא במתו אבל בנתגרשו לא ופי' מתו היבמין האלו בלא בנים אבל אם היו להם בנים ודאי מותרות הן בהכרח שהרי גמרא ערוכה שכל אחת נאמנת לומר מת בעלי לגבי עצמה אבל לגבי חבירתה לא וכיון שכן כשלאה אשת ראובן אומרת מת בעלי ונתייבמה ללוי והיו בנים ללוי אע"ג דאין אנו מאמינין לה לגבי רחל אשת ראובן האומרת מת בעלי מ"מ אפילו שמעון קיים הרי אינה יכולה להתייבם לו ולמה תאסר וכ"ש נתגרשו כמ"ש רבינו אבל בשמתו היבמין בלא בנים יש לחוש לכל אחת שמא בעלה של חבירתה קיים והיא זקוקה לו ופשוט הוא וכן פירש"י ז"ל נתייבמו שהיו להן כאן שני יבמין ונתייבמו שהאשה שאמרה מת בעלי תתייבם ולענין יבום לא הוצרכה זו לעדותה של זו וארישא קאי שאין להן לא עדים ולא בנים ומתו היבמין אסורות להנשא לשוק זו מפני בעלה הראשון של זו וזו מפני בעלה הראשון של זו שמא עדיין הם חיים ואף על פי שנשאו שתיהן ליבמין בחזקת שמתו בעליהן אצל עצמן נאמנות אבל עכשיו שינשאו לשוק נמצא עדותה של זו מועיל לזו ואין יבמות מעידות זו על זו צד היתר עכ"ל:
-
-
-
-### Halakhah 11
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:11:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:11:1)
-
-
-**אע״פ שהאשה.** משנה פרק האשה שלום (יבמות דף קי"ח:) אין האשה נאמנת לומר מת יבמי שתנשא וכו'. **ומ״ש עד שיעידו שני עדים וכו'** מפורש בסוגיא בפרק האשה רבה הדין והטעם:
-
-
-
-### Halakhah 12
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:12:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:12:1)
-
-
-**לפיכך האשה.** במשנה שם קרוב ללשון רבינו:
-
-
-
-### Halakhah 13
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:13:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:13:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:13:1)
-
-
-**האשה שהלכה.** במשנה שם מפורשת כל בבא זו:
-
-
-
-### Halakhah 15
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:15:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:15:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:15:1)
-
-
-**במה דברים אמורים.** מסקנא דגמרא בפ' האשה צרה שהקשו על משנה זו וליחוש דילמא אתו עדים ואמרי כדקאמרה ונמצא אתה מצריכה כרוז לכהונה ואוקמה רב פפא בגרושה ורב חייא בריה דרב הונא באמרה אני והוא נחבאנו במערה ע"כ ופרש"י ז"ל ואין איש עמנו לבוא ולהעיד הילכך ליכא למיחש דילמא אתו סהדי עכ"ל:
-
-
-
-### Halakhah 16
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:16:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:16:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:16:1)
-
-
-**וכן אשה שהלך בעלה.** ר"פ האשה שהלך בעלה וצרתה למה"י וכו' ובגמרא ולעולם אמר זעירי לעצמה ג' חדשים לחבירתה ט' וחולצת ממ"נ ר' חנינא אומר לעצמה ג' לחבירתה לעולם והקשו ותחלוץ ממ"נ ותירצו אביי בר אבין ורב חנניא ב"א גזירה שמא יהא ולד של קיימא ונמצא אתה מצריכה כרוז לכהונה והקשו ולצריכה ותירצו דילמא איכא דהוי בחליצה ולא הוי בהכרזה ויאמר קא שרו חלוצה לכהן ופסקו כן בהל' ופי' זה מבואר בדברי רבי':
-
-
-
-### Halakhah 17
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:17:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:17:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:17:1)
-
-
-**האשה שמת בעלה.** משנה שם:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:17:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:17:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:17:2)
-
-
-**ה"ה לאשה שמת.** זה מתבאר מן הגמרא והמשנה (דף כ"ח) שבפרק כל הגט ומסקנא שם שמא מת לא חיישינן:
-
-
-
-### Halakhah 18
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:18:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:18:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:18:1)
-
-
-**יצאת חמותה.** בפרק האשה צרה (יבמות דף קי"ט) במשנה מחלוקת ת"ק ור' יהושע ופסקו הלכה כסתם משנה:
-
-
-
-### Halakhah 19
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:19:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:19:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:19:1)
-
-
-**האשה שהלך בעלה.** במשנה בפרק האשה רבה (יבמות דף צ"ב) אמרו שם הולד ממזר והעמידוה בגמרא כר״ע אבל לרבנן הולד כשר שאין ממזר מחייבי לאוין:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:19:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:19:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/3:19:2)
-
-
-**אמרו לה.** שם במשנה:
-
-
-
-## Chapter 4
-
-
-### Halakhah 1
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:1:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:1:1)
-
-
-**כיצד מצות חליצה.** בסנהדרין פרק זה בורר (סנהדרין דף ל"א:) והיבמה הולכת אחר יבמה להתירה עד כמה אמר ר' אמי אפילו מטבריא לצפורי אמר רב כהנא מאי קרא וקראו לו זקני עירו ולא זקני עירה והביאוה בהלכות בפרק מצות חליצה:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:1:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:1:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:1:2)
-
-
-**והם קוראין.** שם בפרק מצות חליצה (יבמות דף ק"ו:) משנה וברייתא:
-
-
-
-### Halakhah 2
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:2:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:2:1)
-
-
-**וצריכין הדיינין.** שם (ק"א:) אמר רבא צריכי דייני למקבע דוכתא דכתיב ועלתה יבמתו השערה. **ומ"ש שאם לא נועדו שחליצתו כשרה** פשוט הוא ומתבאר שם שאין קביעות המקום מעכב:
-
-
-
-### Halakhah 3
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:3:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:3:1)
-
-
-**ומלמדין אותה.** שם אמר אביי האי דמקרי גט חליצה לא ליקרי לדידה לא לחודיה ואבה יבמי לחודיה דמשמע אבה יבמי אלא לא אבה יבמי ולא ליקרי לדידיה לא לחודיה חפצתי לחודיה דמשמע חפצתי לקחתה אבל לא חפצתי לקחתה רבא אמר אסוקי מילתא היא ואסוקי מילתא לית לן בה רב אשי אשכחיה לרב כהנא דקא מצטער ומקרי לה לא אבה יבמי אמר ליה לא סבר ליה מר להא דרבא אמר ליה מודה רבא בלא אבה יבמי כדרבי זירא דאמר רבי זירא כל הראוי לבילה אין בילה מעכבת בו ופירוש זה מבואר בהלכות כדברי רבינו וכתב הרשב"א ז"ל וכפי דבריהם אפילו בלא חפצתי לקחתה צריך שידע לומר לא חפצתי בבת אחת והא דנקט בלא אבה משום דאין דרכן של נשים לידע לקרות ואינן ראויות עד שילמדום אבל סתמן של אנשים לידע לקרות וראויין הם והוא ז"ל הקשה עליהן וכתב שיש גירסא אחרת בזה והראשונה נוסחת הגאונים והספרים וכן היא בעיטור:
-
-
-
-### Halakhah 5
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:5:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:5:1)
-
-
-**והחליצה ביום.** במשנה (דף ק"ד) חלצה בלילה חליצתה כשרה ור"א פוסל ואוקימנא לה בגמרא לסתמא דמתני' דיחידאה היא וכן מבואר בהלכות:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:5:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:5:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:5:2)
-
-
-**ובפני ג'.** שם (דף ק"א) ראש פרק מצות חליצה בשלשה דיינין ואפילו שלשתן הדיוטות ובגמרא דמאחר דאפילו שלשתן הדיוטות דיינין למה לי הא קמ"ל דבעינן שיודעים להקרות כעין דיינין ושם (דף ק"ב) מבואר בגמרא דבעינן לענין חליצה עד שיהא אביו ואמו מישראל:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:5:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:5:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:5:3)
-
-
-**ומצותה בחמשה.** שם מבואר מעשים בגמרא:
-
-
-
-### Halakhah 6
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:6:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:6:1)
-
-
-**כיצד חולצין.** שם משנה ובגמרא (דף קב:) סנדל התפור בפשתן אין חולצין בו ובמשנה (דף ק"ד) בשמאל חליצתה פסולה ורבי אלעזר מכשיר וכל הסדר שכתב רבינו מפורש שם בין המשנה והגמרא ומבואר בהלכות ומוסכם. ויתבאר בדברי רבינו בפרק זה שיש הרבה דברים מאלו שאינן מעכבין אבל לכתחלה כך היא הסדר וראוי. **ומה שכתב ג"כ ומשישמט רוב העקב** מימרא שם ובירושלמי אמרו כיצד היא עושה מתירתו בימין ותופסתו בשמאל ושומטת עקב בימין וגוררתו בימין כדי שתהא חליצה והתרה בימין ע"כ. ולא סמך עליו רבינו משום דבגמרין לא הוזכרה חליצה ביד ימין כלל וגבי יבמה גדמת אמרו (דף ק"ה) מי כתיב וחלצה ביד ורגל ימיני נמי אי לאו דגמרין ליה (דף ק"ד) ממצורע היו מכשירין אפילו של שמאל ויד דלא כתיב מנא לן ואפילו לכתחילה וכן כתב הרשב"א ז"ל:
-
-
-
-### Halakhah 7
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:7:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:7:1)
-
-
-**ואחר כך עומדת.** מה שכתב **רבינו שמצוה שיהו עומדין בשעת רקיקה ובשעת קריאה** הוא מן הברייתא השנוייה בספרי ועמד ואמר מלמד שאין אומרין דברים אלא בעמידה ואמירתה ואמירתו שוין ורקיקה סובר רבינו דכיון דאמר רבא דצריכי דייני למיחזי רוקא כי נפיק מפומה דכתיב לעיני וירקה הרי היא כדין וצריכין לעמוד לכתחילה אבל החליצה אפילו לכתחילה מיושב כמו שכתב רבינו והיא יושבת ואחר כך עומדת וכתב הרשב"א ז"ל שכן מוכח בגמרא דחליצה אפילו לכתחלה מיושב ואף רקיקה מסתפק הוא ז"ל למה הצריכה רבינו מעומד ויש מן המפרשים סוברין שהכל לכתחילה מעומד וכן נהגו:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:7:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:7:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:7:2)
-
-
-**וצריכין הדיינין.** כבר הזכרתי זה בסמוך:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:7:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:7:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:7:3)
-
-
-**ואחר כך מקרין.** במשנה שם:
-
-
-
-### Halakhah 8
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:8:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:8:1)
-
-
-**וצריך שתתכוין.** בגמרא ברייתא שם (דף ק"ב):
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:8:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:8:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:8:2)
-
-
-**והסומא אינו חולץ.** ממה שאמרו בברייתא שם (דף ק"ג) והחולצת מן הסומא חליצתה כשרה למד רבינו שאין חולץ לכתחילה ונתן לה טעם לדבר משום דכתיב וירקה בפניו אבל בדיעבד כשרה שהרי אין רקיקה מעכבת כמו שיתבאר. ובהשגות: **א"א** והוא שיש שם אחר שיחלוץ ע"כ סובר הוא ז"ל דכל היכא דליכא אחרינא אפילו לכתחילה חולץ וברייתא דמשמע דוקא דיעבד הוא בשיש שם אחר ואיני יודע הכרח בזה אלא או ברייתא הוא בדוקא בכל גוונא או דילמא לאו בדוקא אלא משום סיפא דקתני בשאר דינין חליצתה פסולה תנא רישא כשרה והוא הדין אפילו לכתחילה:
-
-
-
-### Halakhah 9
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:9:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:9:1)
-
-
-**נמצא סדר החליצה.** שם (דף ק"ו:) אמר רב יהודה מצות חליצה קוראה וקורא וחולצת ורוקקת וקוראה מאי קמ"ל מתניתין היא הא קמ"ל מצוה הכי ואי אפיך לית לן בה תניא נמי הכי בין שהקדים חליצה לרקיקה ובין שהקדים רקיקה לחליצה מה שעשה עשוי:
-
-
-
-### Halakhah 11
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:11:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:11:1)
-
-
-**ולמה לא תחזור ותרוק.** שם (דף ק"ה) ההיא דאתיא לקמיה דרב אמי הוה יתיב רבי אבא בר ממל קמיה רקקה מקמי דתחלוץ א"ל רבי אמי חלוץ לה ושרי לה תגרא א"ל רבי אבא והא בעינן מירק [א"ל] הא רקקה לה [א"ל תהדר] ותירוק ומה בכך [א"ל] נפיק מיניה חורבה דאי אמרת תהדר ותירוק אמרו רקיקה קמייתא לית בה מששא ואתו למשרי חלוצה לאחין:
-
-
-
-### Halakhah 12
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:12:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:12:1)
-
-
-**חלצה בלבד.** במשנה (דף ק"ד:) אמר לו רבי עקיבא משם ראיה ככה יעשה לאיש כל דבר שהוא מעשה באיש [מעכב] ובגמרא הביאו ברייתא אליבא דרבי עקיבא דקתני חלצה ולא רקקה ולא קראה חליצתה כשרה:
-
-
-
-### Halakhah 13
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:13:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:13:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:13:1)
-
-
-**במה דברים אמורים בשהיו יכולים לדבר וכו'.** מ"ש **רבינו שהאלם והאלמת חליצתן פסולה** מפורש שם בגמרא **במסקנא אבל מ"ש שחליצת חרש או חרשת אינה כלום** נראה שסמך לו על התוספתא ששנינו שם חרש שנחלץ וחרשת שחלצה והחולצת מן השוטה וכן שוטה שחלצה והחולצת מן הקטן וכו' תצא וי"ג דברים בה הרי שהשוו דין חרש שוטה וקטן ואמרו תצא ונתבאר בגמרא שאין חליצת קטן כלום וכן השוו אותם חכמים בכ"מ לכל דבר שצריך דעת. ויש מי שהקשה על דברי רבינו ממה ששנינו במשנה החרש שנחלץ והחרשת שחלצה והחולצת מן הקטן חליצתה פסולה ואמרו בגמרא אמר שמואל זו דברי ר"מ אבל חכמים אומרים אין חליצת קטן כלום מדקאמר אין חליצת קטן כלום ולא קאמר אין חליצתן כלום אלמא מודו חכמים בחליצת חרש וחרשת דחליצה פסולה היא. ועוד הקשו ממה שאמר שם בגמרא דטעמא דמתניתין לפי שאינן באמר ואמרה ואמר רבא השתא דקאמרת קריאה מעכבת לפיכך אלם ואלמת שחלצו חליצתן פסולה ומתני' דקתני אם לא קראה חליצתה כשירה כרבי זירא דאמר כל הראוי לבילה וכו' אלמא טעמא דמתניתין אינו משום דלאו בני דיעה נינהו אלא לפי שאינן ראויים לקריאה והרי הם כאלם וכאלמת ויש לדחוק בזה לדעת רבינו דלהכי מפרשינן טעמא דמתני' משום קריאה לאשמועינן דאפי' אלם ואלמת חליצתן פסולה ומיהו אינן שוין בדינן אלא הא כדאיתא והא כדאיתא ושמואל דקאמר אין חליצת קטן כלום ולא קאמר אין חליצתן כלום משום דהוה משמע ליה דמשום קטן בלחוד תני במתניתין חליצה פסולה אבל בחרש ובחרשת אפי' תנא דמתני' מודה דאינה כלום ואגב גררא דקטן נקט בהו פסולה הילכך לא איצטריך ליה אלא קטן א"נ דפלוגתא דר"מ וחכמים בקטן שמיע ליה באינך לא שמיע ליה ומשום הכי לא כייל להו ומיהו אנן סמכינן על התוספתא שהיא משוה אותן וזה התירוץ יותר נכון כנ"ל לדעת רבינו אבל הרמב"ן והרשב"א ז"ל סבורין שהחרש והחרשת הרי הם כאלם ואלמת ואינן כשוטה לדבר זה והאריכו בטעם זה וכן נראה מן ההלכות:
-
-
-
-### Halakhah 14
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:14:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:14:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:14:1)
-
-
-**רקקה בלבד.** זה מבואר בגמרא (דף ק"ה) אליבא דר"ע דהלכה כמותו. וק"ל קצת בדברי רבינו שנראה מהם שהוא סובר שהרקיקה בלבד פוסלת לאחין מן התורה והביא מקרא לזה ככה יעשה לאיש המעשה שהוא החליצה והרקיקה הוא מועיל ואע"פ שיש חילוק בין חליצה ורקיקה שהחליצה בלבד מכשרת בדיעבד ואילו רקיקה אינה מכשרת אלא פוסלת כמו שנתבאר סובר הוא ז"ל ששניהם שוין לפסול מן התורה וק"ל דהא משמע מסקנא דגמרא בהדיא דרקיקה אינה פוסלת אלא מדרבנן והטעם אמרו שם משום דאין דרך רקיקה אלא אחר חליצה הילכך אי לא הוה פסלה אתי לאחלופי בחלוצה דעלמא להתירה לאחין ועוד קשה דהא ר"ע לא דריש דבר שיש בו מעשה בלבד אלא דבר שיש בו מעשה באיש דהיינו חליצה בדוקא ור"א דדריש דבר שיש בו מעשה ס"ל דחלצה בלבד חליצתה פסולה וכיון דקי"ל כר"ע היאך כתב רבינו דרשתו של ר"א וצ"ע לי:
-
-
-
-### Halakhah 15
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:15:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:15:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:15:1)
-
-
-**חלצה ורקקה.** ברייתא ומשנה שם. **ומ"ש שאינן יודעין להקרות** מתבאר שם שאין צריך שידעו להקרות אלא לכתחלה:
-
-
-
-### Halakhah 16
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:16:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:16:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:16:1)
-
-
-**חלצה בלילה.** בבא זו ג"כ מבוארת שם במקומות חלוקים. ויש מי שנסתפק בקטנה שחלצה בדיעבד אם היא כשרה ומשמע דכיון דמסקנא דגמ' והלכה עד שתביא שתי שערות שאפילו בדיעבד פסולה וכדברי רבינו. ויש בקצת ספרים טעות סופר בכאן שכתוב בהן חליצתה כשרה ואינו אלא פסולה ופשוט הוא:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:16:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:16:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:16:2)
-
-
-**וכן אם חלצה.** שם מבואר:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:16:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:16:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:16:3)
-
-
-**אבל חרש שוטה וקטן.** כבר הארכתי למעלה בדין החרש. **ומ"ש וכל החולץ וכו'** זה מבואר בהרבה מקומות בגמרא שאין חליצה שאינה צריכה פוסלת לכהונה ומפני כך אמרו שאין ראוי לחלוץ בכיוצא בזה כמו שנתבאר פ"ג בבבא המתחלת בד"א בשהיתה פסולה וכו' ויתבאר פ"ח שאפילו ספק חלוצה לא גזרו בה:
-
-
-
-### Halakhah 17
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:17:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:17:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:17:1)
-
-
-**יבם שרגלו.** דעת רבינו וההלכות הוא שמי שנפסקה רגלו הימנית אע"פ שלא נפסק עד הארכובה אינו חולץ וכשאמרו במשנה (דף ק"א) מן הארכובה ולמטה חליצתו כשרה הוא בשלא נפסק רגלו אלא שהנעל קשור בשוק למטה מן הארכובה אבל נפסקה רגלו אינו חולץ מההיא דאמימר (דף ק"ג) דאמר האי מאן דמסגי על לוחתא דכרעיה לא חליץ וכ"ש נפסק רגלו וכן דעת בעל העטור ז"ל אבל רש"י פי' בההיא דאמימר ואע"ג דתנן מן הארכובה ולמטה כשרה התם הוא דכי נחתך רגלו קם ליה שוק ורחמנא אמר מעל רגלו דהיינו שוקו אבל האי לאו רגל הוא עכ"ל וזה דעת בעל המאור דכל שנחתך רגלו מן הארכובה ולמטה חולץ וכן דעת הרשב"א ז"ל וכתב הוא ז"ל והוא דדחיס מאי דאשתייר אארעא כדאמר אמימר האי מאן דחליץ צריך למדחסיה לכרעיה אארעא עכ"ל:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:17:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:17:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:17:2)
-
-
-**היתה רגלו עקומה.** זו היא מימרא דאמימר שהזכרתי בסמוך האי מאן דמסגי על לוחתא ופירש"י שרגלו הפוך ודורס בעליונו של רגל לוחתא לשון לווחין פלאנט"א בלע"ז כלומר שאינו דורס במקום מדרס הרגל עכ"ל. ופי' רבינו שזה כלל לכל שאינו יכול לדרוס במקום דריסה לפי שאינו יכול לנעוץ עקבו וכ"נ שם בגמ' דטעמא דאמימר משום אידך דידיה דאמר האי מאן דחליץ צריך למדחסיה לכרעיה אארעא ואע"ג דאם לא נעץ כשר בדיעבד מ"מ בעינן ראוי לנעוץ וכל שאינו ראוי חליצתו פסולה. ובהשגות א"א לא שמענו שהדריסה מעכבת לפסול החליצה ע"כ נראה שהוא ז"ל סובר דלא אמרה אמימר אלא לכתחלה ואין נראה כן מן ההלכות ומן הגאונים ז"ל שא"כ לא היו צריכין לחלק בין משנתינו להא דאמימר דמתני' בדיעבד היא:
-
-
-
-### Halakhah 18
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:18:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:18:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:18:1)
-
-
-**ויבמה שידיה חתוכות.** שם (ק"ה) יבמה גדמת חולצת בשיניה:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:18:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:18:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:18:2)
-
-
-**חלצה במנעל של בגד.** מ"ש **רבינו שבשל בגד אינה חליצה כלל ובשל שעם ושל סיב חליצה פסולה** נראה שהוא סובר דכיון דאסיקנא התם (דף ק"ג) דלר"מ דס"ל בשל שעם ושל סיב אע"פ שאינן מחופין עור חליצתן כשרה מודה בשל בגד דחליצתן פסולה משום דלא מגין לדידן דקי"ל כרבנן דבשל שעם ושל סיב כל שאינן מחופין עור חליצתן פסולה אע"פ שמגינים בשל בגד נמי כיון דלא מגין מעלינן ליה דרגא ואמרינן דאינה חליצה ומתניתין דקתני באנפליא חליצתה פסולה ר"מ היא דסתם מתני' ר"מ היא ולא קי"ל כוותיה. זה נראה בדעתו ז"ל ואינן דברים מוכרחין אבל הרשב"א ז"ל כתב שכולן שוין ובשל בגד נמי חליצה פסולה הויא דכולהו לרבנן ממעטין להו מדכתיב ואנעלך תחש אלמא עור בעינן הילכך כולן שוין ור"מ הוא דהוה קא מפליג בהו דלית ליה האי דרשא אלו דבריו ז"ל ולמטה בפרק זה מתבאר החילוק שיש בין חליצה פסולה לאינה חליצה כלל:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:18:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:18:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:18:3)
-
-
-**אבל אם חלצה במנעל.** כל זאת הבבא מפורש שם במקומות חלוקים:
-
-
-
-### Halakhah 19
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:19:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:19:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:19:1)
-
-
-**חלצה בסנדל של עץ.** פי' וה"ה לשאר דברים כלומר של שיער ושל סיב או של שעם ומחופין עור וכן מתבאר (שם ק"ב ק"ג) באוקימתא דאביי דאע"ג דאידחיא קושטא היא לענין דינא ופשוט הוא ורבינו כתב של עץ וה"ה לשאר. **ומ"ש או שלא היה המנעל שלו** מתבאר שלכתחילה צריך שיהיה המנעל שלו ואם אינו שלו צריך שיקנוהו לו וכן מבואר בגמרא דרב יוסף א"ל לאביי הב ליה סנדלא ואקנייה ליה וכתב הרשב"א דמדרבנן היא דאי מדאורייתא אפילו לכתחלה במנעל שאינו שלו אבל רבנן גזרו לכתחילה משום קטן שאינו חופה את רוב רגלו או גדול שאינו יכול להלך בו דכל שאינו שלו אינו עשוי כמדת רגלו ממש ע"כ דבריו. ויתר הדברים שכתב רבינו בבבא זו נתבאר שם במקומות חלוקים:
-
-
-
-### Halakhah 20
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:20:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:20:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:20:1)
-
-
-**סנדל המוסגר.** שם (ק"ג:) אמר רבא הלכתא אחד סנדל המוסגר ואחד סנדל המוחלט ואחד סנדל של עכו"ם לא תחלוץ [בו] ואם חלצה חליצתה כשרה של תקרובת עכו"ם ושל זקן העשוי לכבודו לא תחלוץ ואם חלצה חליצתה פסולה והוסיף רבינו של עיר הנדחת ופשוט הוא שהרי הוא כתקרובת עכו"ם שאין בטלה עולמית וכן כתבו ז"ל ופי' תקרובת עכו"ם כגון שזבח בהמה לפניה ועשה מנעל מעורה אבל אם הקריבו סנדל ומסרוהו לפניה לשם דורון אין זה תקרובת עכו"ם שאין תקרובת אלא המשתפך כעין פנים וכן מתבאר מדברי רבינו שהכשיר אותו שמניחים ברגלי הצורה וכן כתבו הרמב"ן והרשב"א ז"ל:
-
-
-
-### Halakhah 21
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:21:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:21:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:21:1)
-
-
-**קרעה המנעל.** שם (דף ק"ב) בעיא ולא איפשיטא וספיקא דאורייתא הוא ולחומרא הילכך פסולה. **ומ"ש או שהיה לבוש ב' מנעלים** בעיא שם ומקצת ספרים אין הגירסא כמ"ש רבינו:
-
-
-
-### Halakhah 22
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:22:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:22:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:22:1)
-
-
-**יבמה שאכלה שום.** שם (דף ק"ו:) אמר רבא אכלה תומא ורקתה אכלה גרגישתא ורקתה לא עשה ולא כלום מ"ט וירקה מעצמה בעינן ע"כ. ופי' ולא כלום שלא עשתה רקיקה כדין תורה אבל דיעבד כבר נתבאר למעלה שאפילו בלא רקיקה כלל חליצתה כשרה:
-
-
-
-### Halakhah 23
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:23:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:23:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:23:1)
-
-
-**רקקה דם.** שם (דף ק"ה) יבמה שרקקה דם תחלוץ לפי שאי אפשר לדם בלא צחצוחי רוק והקשו שם על זה ותירצו ל"ק כאן במוצצת כאן בשותתת וכתב הרשב"א ז"ל ואם רקקה ואינה שותתת ולא מוצצת איכא למימר דאף היא אפשר שתרוק דם בלא צחצוחי הרוק וכ"כ הרמב"ן ז"ל עכ"ל:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:23:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:23:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:23:2)
-
-
-**רקקה וקלטתו הרוח.** שם (דף ק"ו:) אמר אביי רקקה וקלטתו הרוח לא עשה ולא כלום מ"ט וירקה בפניו בעינן [וליכא] הילכך הוא אריך והיא גוצא קלטתו הרוח [הא] איכא בפניו היא ארוכה והוא גוץ בעינן עד דמטי [רוק] להדי אפיה והדר אזיל ע"כ:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:23:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:23:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:23:3)
-
-
-**וכן אם לא ראו.** פי' דהא דאמרינן צריכי דייני למיחזי רוקא ה"מ לכתחילה אבל אם לא ראו כבר עשתה חליצתה כהלכתה שהרי רקקה וזהו שלא אמר רבא שם אי לא חזו דייני רוקא לאו כלום היא כמו שאמרו בההיא דאכלה תומא הסמוכה שם:
-
-
-
-### Halakhah 24
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:24:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:24:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:24:1)
-
-
-**חליצה מוטעת.** שם (דף ק"ו) ת"ר חליצה מוטעת כשרה וכו' עד ותניא נמי כר"י וידוע שאין הלכה כר"ל לגבי ר"י. **וכתב רבינו או שאמרו לו חלוץ לה שזו מצוה היא** ונראה שהוציאו ממה שאמרו בירושלמי ארשב"ל כל שאומרים לו חלוץ [לה] והיא ניתרת לך לאחר זמן ונחלק עליו ר"י עוד שם בירושלמי אתא עובדא קמיה רבי ברבי חייא וא"ל בני האשה הזאת אינה רוצה להנשא לך דרך יבום אלא חלוץ לה ועקור זיקתך ממנה והיא נשאת לך דרך נישואין מן דחלץ לה א"ל אי אתו משה ושמואל לא שריו לה ע"כ. וכתב הרשב"א ז"ל שהמעשה הזה הלכה הוא ואפילו ר"י יודה בזה דכיון שהוא מתכוין לחלוץ ולהתירה באותה חליצה אף על פי שטועה שיועיל לו מצד אחר כשרה ואין נראה כן מדברי רבינו אלא המעשה הזה אתי כר"ל ואינו כהלכה ומה בין זה למה שאמר ר"ל שם חלוץ לה והיא ניתרת לך לאחר זמן ואפשר שכיון שפירשו לו בכאן שהוא עוקר זיקתה ממנה חליצה כשרה היא ואמרו בגמרא על ההוא יבם דהוה קא בעי ליבומי ההוא דאתא לקמיה דרבי חייא וכו' וקבעי למכליה מינה וכו' אמר ליה [רבי חייא] חלוץ לה ובכך אתה כונסה לבתר דחלץ ליה א"ל השתא מינך אפסיל לה חלוץ לה חליצה מעלייתא כי היכי דתשתרי לעלמא. וכתב הרשב"א ז"ל מסתברא דכופין אותו בכך עד שיאמר רוצה אני ואפילו בשוטים דכיון דאסירא ליה מעתה הרי זה חייב להוציאה והכי איתא בירושלמי דגרסינן התם הוה עובדא קמי רבי מונא ועבד כר"ל כד שמע ר"י פליג חזר וכפה [אותו] וחלץ לה זמן תניינות וטעמא דמילתא משום דכיון דאסורה ליה מדרבנן לא מעגנינן לה עכ"ל ועוד האריך:
-
-
-
-### Halakhah 25
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:25:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:25:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:25:1)
-
-
-**המוסר מודעא.** שם ת"ר חליצה מוטעת כשרה גט מוטעה פסול חליצה מעושת פסולה גט מעושה כשר והקשו היכי דמי אי דאמר רוצה אני אפילו חליצה נמי ואם לא אמר רוצה אני [אפילו] גט נמי לא ותירצו [אלא] ה"ק חליצה מוטעת לעולם כשרה גט מוטעה לעולם פסול חליצה מעושת וגט מעושה זימנין כשר וזימנין פסול הא דאמר רוצה אני הא דלא אמר רוצה אני והביאו שם מתני' דערכין (דף כ"א) דקתני וכן אתה מוצא בגיטי נשים כופין אותו עד שיאמר רוצה אני וע"ז המשנה א"ר ששת האי מאן דמסר מודעא אגיטא מודעיה מודעא וכבר כתבתיה פ"ב מהלכות גירושין. וממה שהשוו החליצה לגט כתב רבינו שאף בחליצה יכול למסור הוא מודעא וכתב דין העשוי כדין ושלא כדין והחילוק שיש בין ישראל לעכו"ם על הדרך שכתב פ"ב מהלכות גירושין בדין הגט וכבר הארכתי שם בביאור דינים אלו:
-
-
-
-### Halakhah 26
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:26:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:26:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:26:1)
-
-
-כו-כז **כ"מ שאמרנו אינה חליצה וכו'.** החילוקים שכתב בכאן רבינו פשוטין הם שכל מקום שאמרו אינה כלום הרי היא כאילו לא חלצה וכל מקום שאמרו חליצה פסולה הולכים להחמיר בה בכל דבר וכ"נ מן הגמרא. **אבל מ"ש שאם עברה ונשאת בחליצה פסולה שאין מוציאין אותה מידו** נראה ודאי שמפריש אותה עד שיחלוץ לה חליצה כשרה ואם לא כן כוונת רבינו קשה לי שהרי משמע בגמרא במקצת מקומות שהזכירו חליצה פסולה שמן התורה אינה כלום ואם כן היאך תעמוד עם בעלה בלא חליצה וזה צ"ע:
-
-
-
-### Halakhah 28
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:28:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:28:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:28:1)
-
-
-**יבמה שגדלה בין וכו'.** שם (דף ק"ב) א"ר יהודה אמר רב יבמה שהגדילה בין האחין מותרת לינשא לאחד מן האחין ואין חוששין שמא חלצה סנדל לאחד מהן ובהלכות מן הגמרא טעמא דלא חזינן הא חזינן חיישינן שמא כיוונה ואע"ג דתניא בין שנתכוין הוא ולא נתכוונה היא בין שנתכוונה היא ולא נתכוין הוא חליצתה פסולה עד שיתכוונו שניהם כאחת ה"מ למשרייה לעלמא אבל לאחין מיפסלא ע"כ. ומכאן כתבו מן המפרשים שמה שנזכר למעלה רקקה בלבד הרי זה חליצה פסולה אינו אלא בשרקקה בב"ד אבל רקקה בינו לבינה או בפני שנים אינה פוסלת שאל"כ בכאן א"א שלא רקקה בפני אחד מהן וזה דעת הרמב"ן והרשב"א ז"ל:
-
-
-
-### Halakhah 29
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:29:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:29:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:29:1)
-
-
-**גט חליצה שאנו וכו'.** (שם) רבא אמר אין חולצין אא"כ מכירין ואין ממאנין אא"כ מכירין לפיכך כותבין גט וחליצה אע"פ שאין מכירין וכותבין גט מיאון אעפ"י שאין מכירין דלא חיישינן לב"ד טועין פי' ואין חוששין שמא טעו הבית דין וחלצו אע"פ שלא הכירו וכמ"ש רבינו וגירסתו כגירסת ההלכות ורש"י ז"ל ויש שם גירסא אחרת ואין חילוק ביניהם בעיקר הדין:
-
-
-
-### Halakhah 30
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:30:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:30:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:30:1)
-
-
-**וזהו נוסח גט חליצה וכו'.** הנוסח שכתב רבינו כן הוא בהלכות אות באות:
-
-
-
-### Halakhah 31
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:31:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:31:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:31:1)
-
-
-**ומעידין עליו כו'.** מה שכתב **רבינו ששנים שראו החליצה יכולים להעיד אע"פ שאינן הדיינים** כבר נתבאר למעלה בסמוך. ומיהו ודאי כשחותמים בו אחרים אין הנוסח כאותו שהזכיר רבינו שאין מזכירין אנחנא בי דינא וכו' ולא שאר לשונות שמשמען שהם עשו המעשה אלא משנין הנוסח וכותבין שטר עדות מכל מה שראו וזה פשוט:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:31:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:31:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:31:2)
-
-
-**ואפי' אשה או עבד וכו'.** בפרק החולץ (יבמות דף ל"ט:) אשתמודענוהו פליגי בה רב אחא ורבינא חד אמר בעדים וחד אמר אפילו קרוב אפילו אשה והלכתא גלויי מילתא בעלמא הוא ואפי' קרוב ואפילו אשה. **ומ"ש רבינו בעדיות של ממון** מבואר בהלכות שם:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:31:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:31:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:31:3)
-
-
-**ואם רצה היבם וכו'.** נוסח הכתובה שהזכיר רבינו ביבם כתובה בהלכות כאן בפרק מצות חליצה ונוסח שאר כתובות פשוט הוא ובמקומותינו נהגו להוסיף בהן נאמנות והכל לפי מה שהם מתנים:
-
-
-
-### Halakhah 34
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:34:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:34:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:34:1)
-
-
-**ומה שכתב רבינו שאם היא אלמנה וכו'.** תיקון נאה הוא:
-
-
-
-### Halakhah 35
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:35:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:35:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:35:1)
-
-
-**כשכותבין גט יבמין וכו'.** מבואר בהלכות מן הטעם שהזכיר רבינו לפי שיש בהן פסוקים ואין כותבין אותן בלא שרטוט. מצאתי בכאן שאסור לכתוב שלש תיבות בלא שרטוט ובהלכות תפילין ומזוזה וס"ת פרק שביעי מצאתי ומותר לכתוב שלש תיבות בלא שרטוט יתר על כן אסור ומחלוקת הוא בגמרא פ"ק דגיטין (דף ז':) א"ר יצחק שתים כותבין ג' אין כותבין במתניתא תנא שלש כותבין ארבע אין כותבין ובהלכות גדולות פסקו כרבי יצחק ובהלכות תפילין נתבאר:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 4:35:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:35:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/4:35:2)
-
-
-**יבמה שחלצה וכו'.** בהלכות פרק מצות חליצה ופשוט הוא:
-
-
-
-## Chapter 5
-
-
-### Halakhah 1
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:1:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:1:1)
-
-
-**היבמה שנתן לה היבם גט כריתות וכו'.** מפורש בהרבה מקומות ומהם פרק רבן גמליאל (יבמות דף נ':) ואמרו שם בגמרא מאי טעמא אמור רבנן גט ביבמה מהני משום דמהני בעלמא דאי אמרת לא מהני אמרי גט להוציא וחליצה להוציא ומדגט לא מהני חליצה נמי לא מהניא ואתי למבעל אחר חליצה:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:1:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:1:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:1:2)
-
-
-**וכל גט הפוסל וכו'.** בעיא שם (נ"ב) דאפשיטא דכל דפסיל בכהונה פסיל ביבמה:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:1:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:1:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:1:3)
-
-
-**ואינה מותרת וכו'.** זה מבואר שם ובהרבה מקומות:
-
-
-
-### Halakhah 2
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:2:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:2:1)
-
-
-**המאמר אף על פי שאינו קונה וכו'.** לא הוצרך רבינו בכאן לבאר שהמאמר אינו אלא מדבריהם לפי שסמך לו על מה שכתב ראש פרק שני ופשוט הוא בגמרא דלדידן קיימא לן כבית הלל (דף כ"ט) דאמרי דאין מאמר קונה קנין גמור כמו שכתב רבינו שאינו אלא מדבריהם ובפירוש אומר בפרק רבן גמליאל מ"ט אמור רבנן מאמר ביבמה מהני משום דמהני בעלמא דאי אמרת לא מהני אמרי מאמר לקנות וביאה לקנות ומדמאמר לא מהני ביאה נמי לא מהני ואתי למבעל אחר ביאה ע"כ וכן מתבאר בהרבה מקומות:
-
-
-
-### Halakhah 3
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:3:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:3:1)
-
-
-**כיצד העושה מאמר וכו'.** שם ובהרבה מקומות:
-
-
-
-### Halakhah 4
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:4:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:4:1)
-
-
-**נתן מאמר ליבמתו כו'.** בפרק ארבעה אחין (יבמות דף ל"ב) אמר רבא נתן גט למאמרו הותרה צרתה אבל היא אסורה דמיחלפא בבעלת הגט איכא דאמרי אמר רבא נתן גט למאמרו הותרה אפילו היא מ״ט מאי דעביד בה שקליה ופירש״י ז״ל הותרה אפילו היא לאחים אבל לא לדידיה וזה כדעת רבינו ופסק כלישנא בתרא להקל בשל דבריהם: **ובהשגות** א״א ובגמרא בלישנא בתרא אמרינן הותרה אפילו היא ע״כ. סובר הרב ז״ל שכיון שאמרו סתם הותרה אפילו היא משמע אפילו לדידיה וכבר דחו טעם זה ואמרו דהתם קאי אמתניתין דשלשה אחין נשואין שלש נשים נכריות ומת אחד מהן ועשה בה השני מאמר ומת הרי אלו חולצות ולא מתייבמות לפי שיש אחת מהן שיש עליה זיקת שני יבמים ועלה קאמר רבה שאם נתן גט למאמרו הותרה אפי' היא לאח הנשאר ויכול ליבמה אם ירצה ומש״ה לא איצטריך לפרושי דלדידיה אסורה וזה דעת הרשב״א ז״ל וכן נראה מדברי הרמב״ן ז״ל:
-
-
-
-### Halakhah 5
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:5:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:5:1)
-
-
-**נתן גט לזיקתו וכו'.** זה מבואר בפרק ר״ג (יבמות דף נ"ב:) ופי' רש״י ז״ל דסתמא הרי הוא פוסל וכי אמרינן לעיל נתן גט למאמרו דוקא שפי' למאמרו אבל לא לזיקתו אבל סתמא פסלה אכולהו אחין ע״כ דבריו ז״ל:
-
-
-
-### Halakhah 6
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:6:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:6:1)
-
-
-**המאמר שנתן וכו'.** מ"ש
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:6:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:6:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:6:2)
-
-
-**רבינו שאין שום מאמר כשר אלא אותו שהוא קודם לדבר אחר ואין אחריו אלא ביאה שבה נותן המאמר על מי שקבלתו.** פשוט הוא שם (דף נ"א) ואמרו במשנה שם עשה מאמר ובעל הרי זו כמצותה פי' ולא בדרך אחרת כמו שמתבאר שם והכוונה בכאן לרבינו היא שאין שום מאמר אחר כשר וראוי לביאה כשרה ר"ל שיבעול הנותן למי שקבלתו אלא זה אבל כל שקדמו אחד משאר דברים או נתאחר אחריו ה"ז מאמר פסול ואינו רשאי לבעול אותה והטעם שאין המאמר קונה קנין גמור ולפיכך יש אחריו מעשה אחר ואין צ"ל שאם קדמו מעשה שכבר נפסל בשעת נתינה וכל זה מתבאר שם בפרק רבן גמליאל במשנה ובגמרא אליבא דהלכתא ופרק האשה רבה ובמקומות אחרים ומוסכם מכל המפרשים ז"ל ויתבאר בפרק זה שאף המאמר הפסול יש לו חלות וצריך גט לעקרו:
-
-
-
-### Halakhah 9
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:9:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:9:1)
-
-
-**הבעילה שבועל וכו'.** ג״ז מבואר שם בפרק ר״ג (יבמות דף נ':) שכל שקדם לה מאמר או גט היא ביאה פסולה ואמרו שם מ״ט אמור רבנן ביאה פסולה יש אחריה כלום ופירשו אי ביאה אחר הגט היא גזירה ביאה אחר הגט משום ביאה אחר חליצה ואי ביאה אחר מאמר היא גזירה ביאה אחר מאמר משום ביאה אחר ביאה ופירש״י ז״ל מ״ט אמור רבנן ביאה פסולה יש אחריה זיקת יבמין כדתנן לעיל מאמר לזו ובעל לזו צריכות שני גיטין וחליצה ולא אמרינן תיסגי לבטל ביאה בגט בלא חליצה ותפטר אף חבירתה בביאתה מן החליצה ותירצו אי ביאה אחר הגט כגון גט לזו ובעל לזו דאמרינן צריכה גט וחליצה ולא סגי בגט לחודיה כשאר יבמה שכנסה גזירה ביאה אחר גט משום ביאה אחר חליצה [דאי אמרת תיסגי לה בגט אתי למימר מדקניא ביאה אחר הגט בביאה גרידתא אלמא מעלייתא היא] ואתי למבעל לכתחילה אחר חליצה ואי ביאה אחר מאמר היא כגון מאמר לזו ובעל לזו להכי תנן צריכה גט וחליצה דאי אמרינן בגט סגי לה אמרי ביאה של זו אחר קנין של זו מעלייתא היא ואתי למעבד ביאה אחר ביאה [וקא פגע באיסור אשת אח עכ״ל]:
-
-
-
-### Halakhah 10
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:10:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:10:1)
-
-
-**החליצה שחולץ וכו'.** ג"ז מבואר שם ובמקומות אחרים ויתבארו למטה מה שיש בין ביאה כשרה לפסולה ובין חליצה כשרה לפסולה:
-
-
-
-### Halakhah 12
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:12:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:12:1)
-
-
-(יא-יב)
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:12:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:12:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:12:2)
-
-
-**יבמות רבות וכו'.** משנה (דף מ"ג:) פרק החולץ וכבר נתבאר זה פ"א:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:12:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:12:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:12:3)
-
-
-**כיון שנבעלה וכו'.** עיקר הנוסחא בדברי רבינו בכאן צריכה חליצה כל אחת מהן להתירן לזר שהוא סובר שחליצת אחת מהן אינה פוטרת צרתה וכמו שביאר בסמוך במ"ש נחלצה אחת מהן חליצה פחותה וכו'. ודעתו בזה צל"ע שהוא ז"ל סובר שאם נתן האחד מאמר לאחת או נתן לה גט ואח"כ בא עליה אחיו ואחד מהן חלץ לאחרת שלא נעשה בה מעשה שאין חליצתה של זו פוטרת זיקת היבום של שנייה וצריכה השנייה גט וחליצה והטעם לפי שזו חליצה פסולה כמו שנתבאר ואינה פוטרת חבירתה ואע"פ שיותר היא פסולה זו שנעשו בה מעשים אלו מ"מ אין חליצתה של שנייה אע"פ שמעולה פוטרתה ונמצא שהוא ז"ל פוסק דלא כשמואל דאמר (דף כ"ז) חלץ לבעלת הגט לא נפטרה צרתה לצרה נפטרה בעלת הגט חלץ לבעלת מאמר לא נפטרה צרתה לצרה נפטרה בעלת מאמר והוא ז"ל סובר שאין חליצת אחת מהן פוטרת צרתה וסובר דלפטור עצמה פוטרת וכן הוא ז"ל סובר שאם נחלצה אחת מהן מכל האחין נפטרה הצרה ואיני יודע מהיכן יצא לו זה ואיני יכול להלום הסוגיא לפי שיטתו וכבר נחלקו עליו הרמב"ן והרשב"א ז"ל בדין זה ודעת הרשב"א ז"ל הוא שכל שהן שוות כגון שיש לפניהם מאמר או גיטין חליצת אחת מהן פוטרת צרתה ואם האחת בעלת גט או מאמר חליצת אחרת פוטרתה אבל חליצתה של זו אינה פוטרת האחרת ואפילו חלצו לה כל האחין:
-
-
-
-### Halakhah 13
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:13:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:13:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:13:1)
-
-
-**כל יבמה וכו'.** זהו ממה שנתבאר שאין בכאן חייבי כרת אלא חייבי לאוין וידוע שקידושין תופסין בחייבי לאוין ולפיכך לביאה זו צריך גט וכן למאמר ומפורש הוא הדין בגמרא ובהלכות פרק רבן גמליאל (יבמות דף נ"ב) וכרבנן דסבירא להו הכין:
-
-
-
-### Halakhah 14
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:14:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:14:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:14:1)
-
-
-**כבר אמרנו וכו' לפיכך גט אחר גט וכו'.** שם (דף נ') פרק רבן גמליאל מחלוקת במשנה רבן גמליאל אמר אין גט אחר גט ואין מאמר אחר מאמר ולא בעילה אחר בעילה ולא חליצה אחר חליצה וחכמים אומרים יש גט אחר גט ומאמר אחר מאמר אבל לא לאחר בעילה ולא אחר חליצה כלום ע"כ. ומבואר עוד הדין בברייתא וידוע שהלכה כחכמים וכן מבואר בהלכות:
-
-
-
-### Halakhah 15
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:15:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:15:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:15:1)
-
-
-**כיצד יבם וכו'.** שם (דף נ"א) מבואר בברייתא:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:15:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:15:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:15:2)
-
-
-**אבל היבם שחלץ ליבמתו כו'.** כבר נזכר זה שאין אחר חליצה כלום:
-
-
-
-### Halakhah 16
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:16:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:16:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:16:1)
-
-
-**וכן הבועל יבמתו וכו'.** גם זה שם והטעם מפני שאין אחר ביאה כלום ופירוש דוקא אחר ביאה כשרה אבל לא לאחר ביאה פסולה כנזכר למעלה בדין ואם נבעלה אחת מהן וכו' וכתנא קמא דמתניתין דקתני והבעילה בזמן שהיא בתחילה אין אחריה כלום וזהו סתם משנה ודלא כרבי נחמיה דאמר בין בתחלה בין באמצע בין בסוף אין אחריה כלום:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:16:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:16:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:16:2)
-
-
-**וכן אם חזר אחריו וכו'.** שם מבואר במשנה ובגמרא:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:16:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:16:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:16:3)
-
-
-**אבל אם נתן וכו'.** שם מתבאר בסוגיא דלדידן דקי"ל דליכא כרת בצרתה כנזכר פ"א קידושין תופסין בהן וזה פשוט:
-
-
-
-### Halakhah 18
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:18:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:18:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:18:1)
-
-
-**יבם קטן בן ט' שנים וכו'.** במשנה פרק האשה רבה (יבמות דף צ"ו) מפורש במשנה הדין ובהרבה מקומות אמרו בגמרא שביאת בן תשע כמאמר דגדול שויוה רבנן. וכתב הרמב״ן ז״ל דמדאורייתא קנה אותה לכל דבר של יבום אבל אינה כאשת איש להתחייב עליה כדאיתא בהדיא פ״ק דקידושין (דף י"ט) אשת איש פרט לאשת קטן ואוקמה רב אשי ביבם בן ט' שנים ויום אחד הבא על יבמתו ס״ד אמינא הואיל ומדאורייתא חזיא ליה [וביאתו ביאה] לתחייב עלה משום אשת איש קמ״ל אבל מדבריהם עשו אותה כמאמר לגמרי והא דקני לה מדין תורה טעמא דמילתא כדתני עלה בתוספתא דמכילתין זה הכלל כל ביאה שצריכה דעת אין ביאתו ביאה אינה צריכה דעת ביאתו ביאה וכן בירושלמי ע״כ דבריו ז״ל ויש בזה שטה אחרת:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:18:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:18:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:18:2)
-
-
-**ומאמר בן תשע שנים וכו'.** מפורש שם בפרק האשה רבה (יבמות דף צ"ו) במשנה ואוקימתא בגמרא דביאה בין בתחילה בין בסוף ומאמר בתחילה דוקא אבל לא בסוף:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:18:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:18:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:18:3)
-
-
-**וגיטו וחליצתו וכו'.** פסק רבינו כת"ק דברייתא דפליג על ר"מ דאמר דחליצתו כגט דגדול וגיטו ג"כ מהני בתחילה והטעם משום דר"מ יחידאה הוא וכ"נ מן ההלכות. וכתב בעל המאור ז"ל וכן הדברים מוכיחין דע"כ לא קאמר בגמרא יש לו גט אלא לטעמיה דר"מ דאמר יש לו חליצה אבל לרבנן דאמרי אין חליצת קטן כלום ה"ה לגיטו ע"כ דבריו ז"ל והן מסכימים לדעת רבינו:
-
-
-
-### Halakhah 19
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:19:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:19:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:19:1)
-
-
-**כיצד בן ט' וכו'.** כבר נתבאר זה למעלה שהמאמר של קטן אינו פוסל אלא בתחילה והביאה שלו פוסלת תחלה וסוף:
-
-
-
-### Halakhah 20
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:20:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:20:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:20:1)
-
-
-**בן תשע שנים וכו'.** כל הבבא הזו במשנה שם וכסתם משנה:
-
-
-
-### Halakhah 21
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:21:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:21:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:21:1)
-
-
-**בן תשע שנים ויום אחד וכו'.** זה מתבאר ממה שאמרו שם ובמקומות אחרים ופשוט הוא לפי מה שכבר נתבאר:
-
-
-
-### Halakhah 22
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:22:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:22:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:22:1)
-
-
-**ואחד בן תשע שנים ויום אחד וכו'.** שם (דף צ"ז:) במשנה וכבר נתבאר זה פ"ב מהלכות אישות בארוכה:
-
-
-
-### Halakhah 23
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:23:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:23:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:23:1)
-
-
-**קטנה שראויה למאן וכו'.** הטעם שכתב רבינו לנשואי קטנה וחרשת שהם מדבריהם נתבאר בגמרא פ' חרש (דף קי"ב):
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:23:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:23:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:23:2)
-
-
-**לפיכך אם היו כל היבמות וכו'.** משנה פרק ב״ש (יבמות דף ק"י) מי שהיה נשוי לשתי יתומות קטנות ומת ביאתה או חליצתה של אחת מהן פוטרת צרתה וכן שתי חרשות ומפורש בגמ' שהחרשת אינה בת חליצה ומתניתין דקתני וכן שתי חרשות אביאה בלבד קאי. וקטנה סובר רבינו דאתיא כסתם מתניתין דפרק מצות חליצה (יבמות דף ק"ד:) דתנן דקטנה בת חליצה אבל לדידן דקי״ל עד שתביא שתי שערות אין חליצה בקטנה כמבואר פ״ד וזהו שלא הזכיר רבינו בכאן אלא ביאה:
-
-
-
-### Halakhah 24
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:24:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:24:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:24:1)
-
-
-**היתה אחת חרשת וכו'.** במשנה שם (דף ק"י:) קטנה וחרשת אין ביאת אחת מהן פוטרת צרתה ובגמרא כיצד תקנתן אמר רב כונס [את] החרשת ומוציאה בגט וקטנה תמתין עד שתגדיל ותחלוץ ובהלכות ולר"א מלמדין את הקטנה שתמאן בו ומייבם לה לחרשת וכן הלכתא והן הן דברי רבינו: **ובהשגות** א"א זה המחבר גמרא הוא עושה מדעת עצמו וכו'. סובר הרב ז"ל שלא א"ר אליעזר שם בכולן מלמדין את הקטנה שתמאן בו אלא באחת גדולה ואחת קטנה שיבום הגדולה מן התורה וע"ז נפסקה הלכה כמותו אבל כאן ששניהם מדבריהם לא אמרו בקטנה שתמאן ודעת רבינו כדעת ההלכות דרב דאמר כונס את החרשת לא אמרה אליבא דר"א דר"א בכל גווני מלמדין את הקטנה שתמאן והדבר צריך לי הכרע:
-
-
-
-### Halakhah 25
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:25:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:25:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:25:1)
-
-
-**היתה אחת וכו'.** משנה שם:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:25:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:25:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:25:2)
-
-
-**וכן קטנה וכו'.** גם זה משנה שם:
-
-
-
-### Halakhah 26
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:26:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:26:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:26:1)
-
-
-**היו שתיהן וכו'.** שם (דף קי"א) מי שהיה נשוי לשתי יתומות קטנות ומת בא יבם על הראשונה וחזר ובא על השניה או שבא אחיו על השניה לא פסל את הראשונה ופירש רש"י ז"ל שהרי ביאתן שוה ואם הראשונה קנויה היא הרי היא אשתו ואחרונה ביאת זנות ואי לאו קנויה היא הרי שתיהן נכריות אצלו שלא היו קנויות לאחיו ומקיים הראשונה שלא נפסלה עליו אבל אחרונה לא דילמא קנויות הוו ומשבא על הראשונה קיימא הך עליה באיסור שני בתים עכ"ל. וביאר רבינו שהשניה צריכה למאן וכן עיקר:
-
-
-
-### Halakhah 27
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:27:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:27:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:27:1)
-
-
-**וכן הדין וכו'.** שם קטנה וחרשת בא יבם על הקטנה וחזר ובא על החרשת או שבא אחיו על החרשת [לא] פסל את הקטנה כך היא הגירסא בספרי הגאונים ובהלכות והן הן דברי רבינו אבל רש"י ז"ל גורס פסל את הקטנה והביאו לזה הברייתא שהזכירו שם בא יבם על הקטנה וחזר ובא על החרשת או שבא אחיו על החרשת נאסרו שתיהן עליו ואמרו שהטעם דילמא קדים ובעיל חרשת ברישא וזהו דעת הר"א ז"ל בהשגות שכתב א"א טעות הוא זה כו'. ואפשר שרבינו וההלכות סוברין דהך ברייתא פליגא אמתני' והויא לה הלכה כסתם מתניתין והרשב"א ז"ל הכריע כדברי רש"י ז"ל והר"א ז"ל:
-
-
-
-### Halakhah 28
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:28:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:28:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:28:1)
-
-
-**בא היבם וכו'.** שם בא היבם על החרשת וחזר ובא על הקטנה או שבא אחיו על הקטנה פסל **החרשת וכתב רבינו מלמדין את הקטנה שתמאן** והוא כדברי ההלכות שכתבתי למעלה דלר"א בכל גווני מלמדין שתמאן והר"א ז"ל חולק בזה ולדבריו תמתין עד שתגדיל ותצא בגט וחליצה. ומ"ש בכאן דהא איכא מ"ד ממאנת למאמרו ואינה ממאנת לזיקתו אינה קושיא שכבר פסקו בהלכות כעולא דאמר ממאנת אף לזיקתו כמו שנתבאר פי"א מהלכות גירושין:
-
-
-
-### Halakhah 29
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:29:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:29:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:29:1)
-
-
-**היו אחת וכו'.** שם במשנה פקחת וחרשת בא יבם על הפקחת וחזר ובא על החרשת או שבא אחיו על החרשת לא פסל את הפקחת. **וכתב רבינו שהחרשת צריכה גט** והטעם שאע"פ שביאת פקחת פוטרת מן הזיקה כמו שנזכר למעלה בהיתה אחת פקחת וכו' מ"מ כבר נתבאר בדין כל יבמה שנבעלת ליבמה וכו' שיש ביאה אחר ביאה אפילו בב' פקחות להצריכה גט והוא שבא עליה לשם אישות או לשם יבמות:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:29:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:29:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:29:2)
-
-
-**בא היבם וכו'.** שם בא יבם על החרשת וחזר ובא על הפקחת או שבא אחיו על הפקחת פסל את החרשת. ופי' רבינו שהחרשת יוצאה בגט ופשוט הוא שביאתה ביאה כשרה היתה ומספיק לה בגט. וכן פי' שהפקחת צריכה גט וחליצה והטעם מפני שביאתה היתה ביאה פסולה:
-
-
-
-### Halakhah 30
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 5:30:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:30:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/5:30:1)
-
-
-**היו גדולה וכו'.** שם גדולה וקטנה בא יבם על הגדולה וחזר ובא על הקטנה או שבא אחיו על הקטנה לא פסל את הגדולה בא יבם על הקטנה וחזר ובא על הגדולה או שבא אחיו על הגדולה פסל את הקטנה ר"א אומר בכולן מלמדין את הקטנה שתמאן בו ונפסקה הלכה בגמרא כר"א:
-
-
-
-## Chapter 6
-
-
-### Halakhah 1
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:1:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:1:1)
-
-
-**יש אחין שהם ראויין ליבום וכו'.** החילוקים שהזכיר בכאן רבינו יתבארו בסמוך אחד לאחד:
-
-
-
-### Halakhah 2
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:2:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:2:1)
-
-
-**ואלו הן שאין וכו'.** סריס חמה מפורש במשנה בפרק הערל (יבמות דף ע"ט:) הסריס לא חולץ ולא מייבם והעמידוה בגמרא דוקא בידי שמים דהיינו סריס חמה ומבואר בהלכות:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:2:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:2:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:2:2)
-
-
-**ואנדרוגינוס.** מפורש בתוספתא הובאה בהלכות בסוף פרק קמא:
-
-
-
-### Halakhah 3
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:3:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:3:1)
-
-
-**ואלו מייבמין ואינן חולצין וכו'.** זה מתבאר בהרבה מקומות במסכתא ומהם פרק חרש (דף קי"ב:) אמרו חרש כונס ואינו מוציא לעולם ובתוספתא הנזכרת החרש והשוטה מייבמין ולא חולצין. ודין הקטן כבר נתבאר שאין חליצתו כלום פרק רביעי. ושביאתו כמאמר של גדול נתבאר פ"ה:
-
-
-
-### Halakhah 4
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:4:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:4:1)
-
-
-**ואלו חולצין ולא מייבמין וכו'.** גם זה מתבאר במקומות חלוקים בגמרא ובתוספתא הנזכרת הספיקות חולצין ולא מייבמין פצוע דכא וכרות שפכה סריס אדם והזקן חולצין ולא מייבמין ואם בעלו קנו ואסור לקיימן משום שנאמר לא יבא פצוע דכא. ודין הטומטום פשוט הוא שהוא בספק:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:4:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:4:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:4:2)
-
-
-**ואם נקרע ונמצא זכר הרי הוא זכר גמור.** כנזכר פ"ב מהלכות אישות ודלא כרבי יהודה דאמר בהערל (דף פ"א) טומטום שנקרע ונמצא זכר לא יחלוץ מפני שהוא כסריס:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:4:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:4:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:4:3)
-
-
-**ושאר כל האחים וכו'.** בתוספתא הנזכרת:
-
-
-
-### Halakhah 5
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:5:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:5:1)
-
-
-**יש יבמות שהן וכו'.** הצדדין האלו יתבארו בסמוך אחד לאחד:
-
-
-
-### Halakhah 6
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:6:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:6:1)
-
-
-**ואלו שמתייבמות ולא וכו'.** מתבאר במקומות חלוקים ומהם בתוספתא הנזכרת החרשת והשוטה מתייבמות ולא חולצות ובמשנה פרק חרש (דף קי"ב:) שני אחין פקחין נשואין שתי נכריות אחת פקחת ואחת חרשת מת פקח בעל חרשת מה יעשה פקח בעל פקחת כונס ואם רצה להוציא יוציא. ודין הקטנה כבר נתבאר פ"ד שאינה בת חליצה:
-
-
-
-### Halakhah 7
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:7:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:7:1)
-
-
-**ואלו חולצות ולא וכו'.** פ"א מהלכות אישות נתבאר מהו ענין השמות האלו שהזכיר כאן רבינו והדין יתבאר למטה פרק זה:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:7:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:7:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:7:2)
-
-
-**וכל אשה שהיא וכו'.** הטעם בזה שספק גירושין הוא לה ספק אשת אח שלא במקום מצוה ולפיכך חולצת ולא מתייבמת וזהו בכלל הספיקות שאמרו בתוספתא חולצות ולא מתייבמות אבל בספק קידושין ממ״נ הרי היא עולה לחליצה ויבום אם הן קידושין הרי היא אשת אח במקום מצוה ואם אינן קידושין הרי היא כנכרית דעלמא ויכול לכנסה ומתבאר בפרק החולץ (יבמות דף מ"ב:) בסוגיא בביאור גבי ברייתא דהספיקות חולצות ולא מתיבמות:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:7:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:7:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:7:3)
-
-
-**וכן אשת החרש וכו'.** דין אשת החרש כשהיבם פקח מבואר בפרק חרש (דף קי"ב:) ובהרבה מקומות. וזקנה ועקרה מבואר בתוספתא הנזכרת עקרה וזקנה ושאר כל הנשים או חולצות או מתייבמות:
-
-
-
-### Halakhah 8
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:8:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:8:1)
-
-
-**ואלו הן שהן וכו'.** כל אלו נתבארו במקומות חלוקים. **אשת סריס חמה** במשנה בפרק הערל (יבמות דף ע"ט:) כרבי עקיבא. **ואנדרוגינוס** מפורש בתוספתא הנזכרת. **ושוטה וקטן** ברייתא פרק האשה רבה שוטה וקטן שנשאו [נשים] ומתו נשותיהן פטורות מן החליצה ומן היבום. **ואילונית** בהרבה מקומות ומהם בפרק כיצד (דף כ"ד) אשר תלד פרט לאילונית. **ומי שהיא ערוה** בהרבה מקומות ומהם בראש פרק קמא. והמדרש שכתב **רבינו מולא ימחה** הוא בגמרא בפרק כיצד וכבר הזכרתי מדרש האילונית:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:8:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:8:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:8:2)
-
-
-**לא תהיה אשת המת וכו'.** מדרש זה אינו בגמרא:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:8:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:8:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:8:3)
-
-
-**ולקחה לו לאשה וכו'.** בגמרא פ"ק (דף ח') רבי אומר ולקח ולקחה וכו' לאסור צרות ועריות ואע"פ ששם העלו לאסור צרות של עריות ועריות גופייהו לא צריכי קרא שאין עשה דוחה את ל"ת שיש בו כרת רבינו כתב כפשט הברייתא וכסוגיין קמייתא דאמרינן דערוה צריכא קרא ואין זה מעלה ומוריד לעיקר הדין וע"כ לא חשש רבינו בזה. ודין הערוה מפורש בראש המסכתא חמש עשרה נשים פוטרות צרותיהן:
-
-
-
-### Halakhah 10
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:10:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:10:1)
-
-
-**היתה היבמה אסורה וכו'.** משנה פרק כיצד (דף כ'):
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:10:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:10:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:10:2)
-
-
-**ומן הדין היה וכו'.** מסקנא דגמרא שם גבי אלמנה לכ"ג שהוא מחייבי לאוין ושנינו במשנה שהיא חולצת ולא מתייבמת והקשו בגמרא קא פסיק ותני ל"ש אלמנה מן הנישואין ולא [שנא] מן האירוסין בשלמא מן הנישואין עשה ול"ת ואין עשה (דיבום) דוחה את ל"ת (דאלמנה לא יקח) ועשה (דהוא אשה בבתוליה יקח בתולה ולא בעולה ולאו הבא מכלל עשה עשה) אלא [אלמנה] מן האירוסין [אמאי] (ל"ת גרידא הוא) יבא עשה וידחה ל"ת ותירץ רב גידל בשם רב דאמר קרא [ואם לא יחפוץ האיש לקחת את יבמתו] ועלתה יבמתו וכו' שאין ת"ל יבמתו מה ת"ל יבמתו יש לך יבמה אחרת שעולה לחליצה ואינה עולה ליבום ואי זו זו חייבי לאוין והקשו ע"ז מן הברייתא דקתני גבי חייבי לאוין ואם בעלו קנו ואסור לקיימן וכו' ואי ס"ד ח"ל מדאורייתא לחליצה רמיין ליבום לא רמיין אם בעלו אמאי קנו ואסיקו דלאו מדאורייתא היא אלא מדרבנן אמרו שאינן עולות ליבום גזירה ביאה ראשונה אטו ביאה שניה ולפיכך אם בעלו קנו וכתב בעל הלכות גדולות הוא דרב גידל אמר רב מיקיימא באלמנה מן הנישואין דאף על גב דמדאורייתא לאו בת יבום היא רבייה רחמנא לחליצה ע"כ:
-
-
-
-### Halakhah 11
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:11:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:11:1)
-
-
-**יבמה שהיא אלמנה וכו'.** שם בגמרא:
-
-
-
-### Halakhah 12
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:12:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:12:1)
-
-
-**היתה היבמה ערוה וכו'.** זה פשוט והטעם שאין קידושין ואישות בעריות ומתבאר בפרק האשה רבה (יבמות דף צ"ו) במשנה אמרו לו מתה אשתך ונשא אחותה מאביה וכו':
-
-
-
-### Halakhah 13
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:13:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:13:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:13:1)
-
-
-**היתה היבמה וכו'.** במשנה בפרק יש מותרות (יבמות דף פ"ד) נתבאר זה. **ומ״ש רבינו חוץ ממחזיר גרושתו וכו'** מפורש פ״ק ומסקנא דגמרא שהיא חולצת ולא מתייבמת וצרתה או חולצת או מתייבמת פי' והיא נפטרת בחליצתה או בביאתה וצרתה נפטרה בחליצתה של זו אבל לא בביאתה אם עבר ובא עליה כדין אלמנה מן הנישואין לכ״ג וכ״כ הרשב״א ז״ל דממעטי לה מההיא דרב גידל דלעיל וזהו שלא הזכיר רבינו אסור בצרתה:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:13:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:13:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:13:2)
-
-
-**וכן יבמה שהיא ספק ערוה ליבם וכו'.** זה פשוט שספק ערוה של יבם חולצת ולא מתייבמת. **ומה שכתב שאשתו אסורה עליו** ג״כ פשוט כפי מה שנתבאר והכל מתבאר בפרק ד' אחין ונלמד כיוצא בזה ממשנת שומרת יבם שקידש אחיו את אחותה שבפרק החולץ (יבמות דף מ"א) שאמר בסוף המשנה יוציא את אשתו בגט ואת אשת אחיו בחליצה:
-
-
-
-### Halakhah 14
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:14:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:14:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:14:1)
-
-
-**מי שמת אחיו וכו'.** תחילת המסכתא ט"ו נשים פוטרות צרותיהן וכו':
-
-
-
-### Halakhah 15
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:15:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:15:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:15:1)
-
-
-**לפיכך ראובן שמת וכו'.** מבואר במשנה שם:
-
-
-
-### Halakhah 16
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:16:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:16:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:16:1)
-
-
-**וכן אשת אחיו שלא היה בעולמו וכו'.** שם מתבאר במשנה בפרק כיצד (דף י"ז) בתחלת הפרק וכסתם משנה:
-
-
-
-### Halakhah 18
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:18:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:18:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:18:1)
-
-
-**עשה שמעון וכו'.** גם זה שם סתם משנה ויש לדקדק למה לא ביאר רבינו שאפילו בלא מאמר צרתה חולצת ולא מתייבמת דמאמר דקתני מתניתין לאפוקי מדר"ש היא וכדאיתא בגמרא ואנן קי"ל יש זיקה אפילו בלא מאמר ולא נזכר זה בהלכות וגם רבינו לא כתב זה אבל הרשב"א ז"ל כ"כ ומבואר הוא בגמרא:
-
-
-
-### Halakhah 19
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:19:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:19:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:19:1)
-
-
-**אשה שזינתה תחת בעלה וכו'.** בפ"ק (דף י"א) א"ר יהודה אמר רב צרת סוטה אסורה טומאה כתיב בה כעריות וכו' מתיב רב אשי נכנסה עמו לסתר ושהתה עמו כדי טומאה אסורה לביתה (פי' לבעלה) ואסורה בתרומה ואם מת חולצת ולא מתייבמת ותירצו דכי אמר רב בסוטה ודאי והתם סוטה ספק ופירשו המפרשים ז"ל דלרב צרת סוטה ודאית פטורה לגמרי מן החליצה ומן היבום וכן מוכחת שם הסוגיא ופסק רבינו כן וכ"נ מן ההלכות אבל הראב"ד ז"ל פסק בפירושיו דחולצת ולא מתייבמת והיא וצרתה שוות וסמך לו על ההיא דא"ר יוסף בפ"ק דסוטה גבי מתניתין דנכנסה עמו שהזכרתי אילו איתיה לבעל מי לא בעיא גט השתא נמי תיבעי חליצה אלמא כל היכא דבעיא גט מבעל בעיא חליצה מיבם ואין זה הכרח דאיכא למימר דרב יוסף לטעמיה דהוה מותיב לרב הכא וסוגיא בדוכתה עדיפא טפי:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:19:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:19:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:19:2)
-
-
-**אבל סוטה שמת בעלה וכו'.** במשנה הנזכרת. **וכתב רבינו וצרתה חולצת או מתייבמת** ופשוט הוא והרי זו כצרת חייבי לאוין כמו שנתבאר בפ"ק (דף י"א) בגמרא בפירוש:
-
-
-
-### Halakhah 20
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:20:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:20:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:20:1)
-
-
-**וכן שתי יבמות וכו'.** כבר הזכרתי זה בסמוך. וצרת איילונית מסקנא דגמרא פרק קמא (דף י"ב):
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:20:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:20:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:20:2)
-
-
-**אבל החולץ ליבמתו וכו'.** במשנה בפרק החולץ (יבמות דף מ':) ואסור בצרת קרובת חלוצתו ופירש״י ז״ל כגון ראובן חלץ ללאה ורחל [אחותה] נשואה לנכרי ולזה צרה ומת הנכרי אסורה הצרה לראובן ע״כ. והקשו עליו שאין צרה אלא מאח ועוד שאפילו חלוצה עצמה שנשאת לאחר צרתה מותרת כמו שהוכיחו ז״ל ופירשוה כפירוש רבינו וכן דעת הרמב״ן והרשב״א ז״ל וכן עיקר והטעם שכתב מפורש שם בגמרא:
-
-
-
-### Halakhah 21
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:21:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:21:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:21:1)
-
-
-**שתי יבמות וכו'.** במשנה פרק קמא:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:21:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:21:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:21:2)
-
-
-**וכן אם גירש וכו'.** במשנה שם (דף י"ג) ומסקנא דגמרא לא שנא גירש ולבסוף כנס הנכרית לא שנא כנס הנכרית ולבסוף גירש הערוה נכרית חולצת או מתייבמת עד שתהא צרת ערוה בשעת נפילה כמ"ש רבינו:
-
-
-
-### Halakhah 22
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:22:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:22:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:22:1)
-
-
-**היתה זו שהיא ערוה וכו'.** פרק ד' אחין (יבמות דף ל') משנה וכולן שהיו בהן קידושין או גירושין בספק הרי אלו [צרות] חולצות ולא מתייבמות כיצד ספק קידושין זרק לה קידושין ספק קרוב לו ספק קרוב לה זהו ספק קידושין [כיצד] ספק גירושין כתב בכתב ידו ואין עליו עדים יש עליו עדים ואין בו זמן יש בו זמן ואין בו אלא עד אחד זהו ספק גירושין ע״כ במשנה ומתבאר מכאן שאפילו ודאי נתגרשו אלא שנתגרשו בגט פסול צרותיהן אינן מתייבמות שהרי אלו הנזכרין במשנה גיטין פסולין הן ואשה הנשאת בהן הולד כשר כמו שנתבאר בפרק המגרש ונזכר בדברי רבינו פ״א מהלכות גירושין:
-
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:22:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:22:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:22:2)
-
-
-**או שהיתה קטנה וכו'.** במשנה בפירקא קמא:
-
-
-
-### Halakhah 23
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:23:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:23:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:23:1)
-
-
-**הלכה צרת ערוה וכו'.** במשנה בגיטין פרק הזורק (גיטין דף פ') כל עריות שאמרו צרותיהן מותרות הלכו הצרות האלו ונשאו ונמצאו אלו אילונית תצא מזה ומזה וכל הדרכים האלו בה פירוש הדרכים הנזכרים פרק עשירי מהלכות גירושין במי ששמעה שמת בעלה ונשאת ולא היה מת או שנשאת בגט בטל ואחת מן הדרכים הולד ממזר מזה ומזה ובהלכות הביאו שם מה שאמרו בפרק האשה רבה (יבמות דף צ"ב) על כיוצא בזה זו דברי ר״ע שהיה אומר אין קידושין תופסין בחייבי לאוין אבל חכ״א אין ממזר מיבמה וקי״ל כחכמים ולזה לא כתב רבינו אלא תצא מזה ומזה:
-
-
-
-### Halakhah 24
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:24:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:24:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:24:1)
-
-
-**יבם היבם וכו'.** זה פשוט דכיון שהיא צרת ערוה הויא לה אשת אח שלא במקום מצוה: **והולד ממזר** דיש ממזר מחייבי כריתות וכן מתבאר בכמה מקומות במסכתא ומהם פ"ק דלבית הלל בני צרות העריות מן האחים הם ממזרים ובמקומות אחרים:
-
-
-
-### Halakhah 25
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:25:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:25:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:25:1)
-
-
-**שלשה אחים שנים מהם וכו'.** פרק ד' אחין (יבמות דף ל') משנה שלימה שלשה אחים שנים מהם נשואין שתי אחיות ואחד נשוי נכרית גירש אחד מבעלי אחיות את אשתו ומת נשוי נכרית וכנסה המגרש ומת זו היא שאמרו דכולן שמתו או נתגרשו צרותיהן מותרות ובגמרא טעמא דגירש ואח״כ מת פירוש דגירש אחד מבעלי אחיות את אשתו קודם שמת נשוי נכרית אבל מת ואח״כ גירש אסורה פי' מת נשוי נכרית ואח״כ גירש אחד מבעלי אחיות את אשתו א״ר אשי זאת אומרת יש זיקה ואפילו בתרי אחי ופסקו כן בהלכות. ועתה אבאר דברי רבינו. **מ״ש ואח״כ מת אחד מבעלי אחיות וכו'** הוא מוסכם מכל המפרשים ז״ל דכיון שמת ולא גירש את אשתו אפילו נכרית אסורה דהויא לה צרת אחות אשה בזיקת אחיו דזיקה ככנוסה דמיא לענין זה דקי״ל כרב אשי וכרבא דס״ל הכין לכל הגרסאות ולכל הפירושין. **ומ״ש ולא עוד אלא אפי' גירש אחד מבעלי אחיות וכו'** הוא כדעת ההלכות שפסקו כרב אשי וסובר רבינו שאע״פ שלא כנס המגרש את הנכרית ומת נכרית אסורה וכן נראה מדברי בעל המאור ז״ל וכתב הרמב״ן ז״ל שכן דעת קצת המפרשים ז״ל אבל הוא ז״ל נסתפק בזה דדילמא הא דאמרינן אבל מת ואח״כ גירש אסורה הוא בשכנס לבסוף את הנכרית וכולהו בשכנס קא מיירי דומיא דמתני' והרשב״א ז״ל כתב דרך פשיטות דאפי' לדעת ההלכות דכל שלא כנס המגרש את הנכרית נכרית מותרת דלא חשבינן לה צרת ערוה כיון דלבסוף לא כנסה ולא יפה כח זיקת השני שמת מכח זיקתו בשעה שהוא קיים שהרי בעודו קיים כל אחד היה יכול לכונסה ע״כ דבריו. ודע שיש מן המפרשים ז״ל חלוקים בזה ואומרים דכל מגרש אחת מבעלי אחיות את אשתו אפילו אחר מיתת נשוי נכרית ואפילו כנס את הנכרית ומת נכרית מותרת דלא קי״ל כרב אשי וזה דעת הר״א ז״ל שכתב בהשגות א״א כל זה מן ההלכות ואינו מחוור ע״כ. ומדברי הרב בה״ג נראה כן ולזה נראה שהסכים הרשב״א ז״ל:
-
-
-
-### Halakhah 26
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:26:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:26:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:26:1)
-
-
-**ומפני מה לא גזרו דבר וכו'.** זהו טעם נכון לדעת רבינו וההלכות וטעם אחר נזכר בהלכות:
-
-
-
-### Halakhah 27
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:27:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:27:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:27:1)
-
-
-**שלשה אחין נשואין וכו'.** פרק ד' אחין (יבמות דף ל"א:) שלשה אחין נשואין ג' נשים נכריות ומת אחד מהם ועשה בה הב' מאמר ומת הרי אלו חולצות ולא מתייבמות שנאמר ומת אחד מהן יבמה יבא עליה מי שעליה זיקת יבם אחד ולא שעליה זיקת שני יבמין ופירש רבינו ומת קודם שיכנסה ופשוט הוא שאם כנס פקעה זיקת הראשון ומתבאר זה בהרבה מקומות בגמרא ואי זיקת שני יבמין דאורייתא חליצה נמי לא תיבעי ותירצו אלא מדרבנן וגזרה שמא יאמרו שתי יבמות הבאות מבית אחד מתייבמות והקשו ולייבם לחדא וליחלוץ לחדא ותירצו גזירה שמא יאמרו בית מקצתו בנוי ומקצתו חולץ וכו' ודילמא חליץ ברישא והדר מייבם וקם ליה באשר לא יבנה ורחמנא אמר כיון שלא בנה שוב לא יבנה:
-
-
-
-### Halakhah 29
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:29:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:29:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:29:1)
-
-
-**עשה מאמר וכו'.** שם (דף ל"ג) בגמרא כלישנא בתרא דרבא:
-
-
-
-### Halakhah 30
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:30:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:30:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:30:1)
-
-
-**בן תשע שנים וכו'.** משנה בפרק האשה רבה (יבמות דף צ"ו:) בן תשע שנים ויום אחד שבא על יבמתו ומת חולצת ולא מתייבמת ובגמ' אמר רבא הא דאמור רבנן זיקת שני יבמים מיחלץ חלצה יבומי לא מיבמה לא תימא היכא דאיכא צרה דאיכא למיגזר משום צרה דהא הכא ליכא צרה ומיחלץ חלצה יבומי לא מיבמה ע״כ שם:
-
-
-
-### Halakhah 31
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 6:31:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:31:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/6:31:1)
-
-
-**מי שחציה שפחה וכו'.** מימרא פרק השולח (גיטין דף מ"ג) כלשונה וכבר כתבתיה פ"ד מהלכות אישות:
-
-
-
-## Chapter 7
-
-
-### Halakhah 2
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:2:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:2:1)
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:2:1)
 
 
 (א-ב)
 
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:2:2
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:2:2
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:2:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:2:2)
-
-
-**שנים מן האחין וכו'.** ראש פרק ארבעה אחין (יבמות דף כ"ו) שנים מהן נשואין שתי אחיות וכו' הרי אלו חולצות ולא מתיבמות ואם קדמו וכנסו יוציאו ובגמרא (דף כ"ז:) אמר רב הונא אמר רב שתי אחיות יבמות שנפלו לפני יבם אחד חלץ לראשונה הותרה לשניה הותרה מתה ראשונה מותר בשנייה ואין צריך לומר מתה שנייה שמותר בראשונה משום דהויא יבמה שהותרה ונאסרה וחזרה והותרה תחזור להיתרה הראשון ורבי יוחנן אמר מתה שנייה מותר בראשונה אבל מתה ראשונה אסור בשנייה מאי טעמא שכל יבמה שאין אני קורא בה בשעת נפילה יבמה יבא עליה הרי זו כאשת אח שיש לה בנים ואסורה וקיימא לן כרבי יוחנן כמו שיתבאר בסמוך וכיון דקיימא לן דמתה ראשונה אסור בשנייה כתב רבינו בשלא נודע אי זה מהן מת ראשון לא מתייבמות לפי שכל שלא נודע אי זה מהם מת ראשון אפילו מתה האחת האחרת אסורה.
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:2:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:2:2)
 
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:2:3
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:2:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:2:3)
+**הבהמה מועדת וכו'.** משנה פרק כיצד הרגל (דף י"ט:).
 
 
-**ומה שכתב ואפילו היתה אחת מהן אסורה וכו'.** במשנה הנזכרת. **ומה שכתב אבל אם היתה אחת מהן וכו'** במשנה שם. **ומה שכתב היתה אחת מהן אסורה על יבם זה משום ערוה וכו'** שם איתיביה רבי יוסי בר ר"ח לר"י ארבעה אחין שנים מהן נשואין לשתי אחיות ומתו הנשואין את האחיות הרי אלו חולצות ולא מתיבמות ואמאי ליקום חד מינייהו וליחלוץ לה לשניה ותיהוי ראשונה לגבי אידך כיבמה שהותרה ונאסרה וחזרה והותרה תחזור להיתרה הראשון א"ל אחיות איני יודע מי שנאן ובכאן מתבאר מה שכתב רבינו כאן:
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:2:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:2:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:2:3)
+
+
+**ומ"ש בסוף משלם דמי עמיר או דמי שעורים בזול.** בגמרא (דף כ':) הוא מחלוקת רבה אמר דמי עמיר רבא אמר דמי שעורים בזול. ותניא כוותיה דרבה ותניא כוותיה דרבא ותימה איך עירב רבינו את המחלוקת ואפשר שנסתפק לו פסק ההלכה כמי וכתב שתי הדעות להיות יד המזיק על העליונה אי זו מהם שיהא פחות ישלם. ונראה שהוא מפרש עמיר אגודת השבלים וכן פירשו בעלי הלשון שלא כדברי רש"י שפירש תבן או קש ופירוש אחר כתב תבן או עמיר. ודין אכלה אוכלים הרעים. שם בברייתא:
+
+
+
+### Halakhah 3
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:3:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:3:1)
+
+
+**אכלה אוכלין שאין דרכה לאוכלן וכו'.** משנה שם ומחלוקת אמוראים בגמ' (דף כ') פסק כשמואל ורבי יוחנן דלא כרב וריש לקיש:
 
 
 
 ### Halakhah 5
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:5:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:5:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:5:1)
-
-
-**וכן אם היתה הראשונה ערוה וכו'.** שם (דף כ"ח) גבי הא דר"י תנן היתה אחת מהן אסורה על האחד איסור ערוה אסור בה ומותר באחותה והשני אסור בשתיהן [קא] סלקא דעתך דנפלה חמות תחילה ואמאי ליקום חתן לייבם הך דאינה חמות ברישא ותהי חמות לגבי אידך כיבמה שהותרה ונאסרה וחזרה והותרה תחזור להיתרה הראשון א"ר פפא כגון דנפל הך דאינה חמות ברישא ע"כ:
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:5:1)
 
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:5:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:5:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:5:2)
+(ד-ה)
 
 
-**ואם קדמו וכנסו וכו'.** במשנה וכבר הזכרתיה ואף במה שנזכר בראש הפרק בשאין ידוע אי זה מהן מת ראשון אם קדמו וכנסו יוציאו:
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:5:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:5:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:5:2)
+
+
+**בהמה שהיתה עומדת ברשות הניזק וכו' כלב שנכנס לחצר וכו'.** דעת רבינו ז"ל דהיכא דלקיחת הדבר ברשות אחת ואכילתו ברשות אחרת הולכין אחרי רשות שהאכילה שם כל זמן שהוא להקל על המזיק וזו היא הבבא השנייה ויצאה לו מהסוגיא שעל משנת כלב שנטל את החררה וכשאמרו למעלה פרק שני ועל החררה משלם נזק שלם דוקא כשאכלה בגדיש של בעל החררה וכמו שנתבאר כאן וכל זמן שרשות האכילה הוא להחמיר על המזיק סובר רבינו שהיא בעיא דלא איפשיטא וגורס כך בעי רבי זירא מתגלגל מהו היכי דמי דקיימא ברשות היחיד וקא מיגלגל ואתי מרשות הרבים לרשות היחיד. ובהשגות והיא מיושרת מן הגרסאות שלנו ע"כ:
 
 
 
 ### Halakhah 6
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:6:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:6:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:6:1)
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:6:1)
 
 
-**שלשה אחין שנים מהן נשואין שתי אחיות.** משנה שם (דף כ"ט) שלשה אחים שנים נשואים שתי אחיות ואחד מופנה מת אחד מבעלי אחיות ועשה בה מופנה מאמר ואח"כ מת אחיו השני ב"ש וכו' וב"ה אומרים מוציא אשתו בגט ובחליצה ואשת אחיו בחליצה זו היא שאמרו אוי לו על אשתו ואוי לו על אשת אחיו:
+**בהמה שאכלה אוכלין שאין וכו'.** ברייתא שם:
 
 
 
 ### Halakhah 7
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:7:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:7:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:7:1)
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:7:1)
 
 
-**מת זה שעשה המאמר וכו'.** משנה שם (דף ל') ג' אחין ב' מהם נשואין ב' אחיות ואחד נשוי נכרית מת הנשוי נכרית וכנס אחד מבעלי אחיות את אשתו ומת הראשונה יוצאה משום אחות אשה ושניה משום צרתה עשה בה מאמר ומת נכרית חולצת ולא מתייבמת:
+**חיה שנכנסה לרשות הניזק וכו'.** ברייתא ספ"ק (ט"ז:) פסק רבינו כפשטה ולא חש לדשמואל:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:7:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:7:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:7:2)
+
+
+**אבל כלב שאכל כבשים וכו'.** בגמ' שם גבי פלגא נזקא קנסא:
 
 
 
 ### Halakhah 8
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:8:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:8:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:8:1)
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:8:1)
 
 
-**אחד מן היבמין וכו'.** משנה בפרק החולץ (יבמות דף מ"א) שומרת יבם שקידש אחיו את אחותה משום ר' יהודה בן בתירה וכו' [ובגמרא] איבעיא להו מתה אשתו מהו ביבמתו רב ורבי חנינא דאמרי תרווייהו מתה אשתו מותר ביבמתו ופסקו כן בהלכות וכן דעת המפרשים ז״ל:
+**סל שיש בו לחם וכו' וכן שעיר עזים כו' אבל אם נכנס החמור וכו'.** מעשים פשוטים פרק כיצד (דף י"ט כ'):
 
 
 
 ### Halakhah 9
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:9:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:9:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:9:1)
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:9:1)
 
 
-**שלשה אחין שנים מהם נשואין לשתי אחיות וכו'.** בפרק ארבעה אחין (יבמות דף כ"ז) אמר שמואל חלץ לאחיות לא נפטרו צרות לצרות נפטרו אחיות ובהלכות פסקו רבוותא הלכתא כשמואל ע״כ:
+**בהמה שאכלה מתוך הרחבה וכו'.** מחלוקת רב ושמואל שם (דף כ"א) פסק כשמואל וכלישנא קמא וכן פסקו בהלכות:
 
 
 
 ### Halakhah 10
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:10:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:10:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:10:1)
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:10:1)
 
 
-**יראה לי שכך הדין וכו'.** סברת רבינו בזה נראית נכונה שהרי חליצה פסולה הנזכרת בסמוך הוא מפני שאין האחיות מתייבמות משום דהויא כל אחת אחות אשה בזיקה ואין זה אלא מדרבנן ואעפ"כ אין חליצתה פוטרת צרתה וא"כ מ"ש שניה או חייבי עשה וחייבי לאוין שכולן אינן עולות ליבום ולמה תפטר חליצתן צרותיהן אלא משמע דכולן שוות אבל הרב בה"ג ז"ל כתב מי שהיה נשוי שתי נשים שניה ליבם ואחרת כשהוא מייבם מייבם לאחרת כשהוא חולץ חולץ לשניה ע"כ, וזה הפך מדברי רבינו. ויש מן המפרשים סוברים כן ואומרים שלא אמרו חליצה פסולה אינה פוטרת אלא כגון שנאסרה עליו בזיקה כגון זו דאחיות או שעשה בה מאמר או נתן לה גט או חליצת מעוברת או האשה שהלך בעלה למדינת הים ושמע שמת ולא מת כמו שאכתוב פ"ח אבל בשניה וכיוצא באלו שהן אסורות מתחלתן חליצה כשרה היא ופוטרת צרתה אלו דבריהם ואין בחלוק זה טעם נכון אלא שסמכו על התוספתא דקתני היתה האחת אסורה על אחד מן האחין איסור ערוה וחלץ לה לא עשה כלום ולא פטר צרתה אלא או היא או צרתה מתייבמת לשאר אחין פי' אפילו מתייבמת היתה איסור מצוה ואיסור קדושה פי' שניות וחייבי לאוין חלץ לה או בא עליה נפטרה צרתה ע"כ. ואפשר שדעת רבינו דהך ברייתא אתיא דלא כשמואל וכיון שלא הקשו ממנה בגמרא לשמואל לא סמכינן עלה דאם איתא הוה להו לאתויי בגמרא וא"ת שיש חילוק ביניהם ושמואל מודה בזו הוה להו לפרושי והברייתא הנזכרת פרק כיצד איסור מצוה ואיסור קדושה בא עליה או שחלץ לה נפטרה צרתה י"ל דצרתה שהיא כיוצא בה קאמר אלא שאין זה מספיק לתרץ דברי רבינו לפי דעתם שהוא סובר דחליצה פסולה אינה פוטרת כיוצא בה כמ"ש פ"ה וברייתא זו צריכה תלמוד לפי דבריו ז"ל:
+**היתה מהלכת ברה"ר וכו'.** מחלוקת אילפא ורבי אושעיא ופסק שם (דף כ') כרבי אושעיא וכתירוציה דרבא בקפיצה וכן דעת ההלכות:
 
 
 
 ### Halakhah 11
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:11:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:11:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:11:1)
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:11:1)
 
 
-**שלשה אחין וכו'.** משנה שם (דף ל') ומתבאר בגמ' דלא שנא מתה אשתו של שני בעוד שהיתה אחותה זקוקה קודם שכנסה נשוי נכרית ול"ש מתה אחר שכנסה והדבר פשוט ג"כ דלא שנא בנכרית אם היה נשוי אותה האח השני בשעה שכנס יבמתו לא שנא נשאה אחר כן דכל יבמה שאין אני קורא בה בשעת נפילה יבמה יבא עליה הרי היא כאשת אח שיש לו בנים ואסורה כדאיתא התם וצרתה הויא לה צרת ערוה:
+**בהמה שהוחלקה וכו'.** משנה שם וגמרא פרק הכונס (בבא קמא דף נ"ח).
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:11:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:11:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:11:2)
+
+
+**ומ"ש אפילו טנפה פירות וכו'.** מבואר שם דקי"ל כמ"ד (דף נ"ז) תחילתו בפשיעה וסופו באונס חייב:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:11:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:11:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:11:3)
+
+
+**וכן אם דחפתה וכו'.** מחלוקת אמוראים שם ופסק כפסק ההלכות:
 
 
 
 ### Halakhah 12
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:12:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:12:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:12:1)
-
-
-**וכן שני אחין וכו'.** גם זה מתבאר שם:
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:12:1)
 
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:12:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:12:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:12:2)
+**הוחלקה ונפלה וכו' מפני שהיה לו לשמרה וכו'.** דברי ר' יוחנן כפירושיה דר"פ שם דאמר כיון שיצאתה לדעת אע"פ שהחזירה שלא לדעת חייב וסובר רבינו ז"ל שכל שנעל בפניה כראוי והוא לא ידע בצאתה פטור ואינו משלם אלא מה שנהנית. ובהשגות א"א האי פירושא לא נהיר וכו'. ביאור דבריו ז"ל שכל שהיתה שם פעם אחת כל תחבולות היא עושה כדי ללכת שם ואפילו נעל בפניה כראוי חייב. ואיני צריך להכריע דברי רבינו ז"ל כי מן הדעת הם מוכרעים דודאי אע"פ שהיתה שם פעם אחת אינו צריך לעולם לאוחזה או לסוגרה בדלת שיכולה לעמוד בפני כל רוח, והר"א ז"ל בעצמו כך כתב בפירושיו דדוקא לא נעל בפניה כראוי הא לאו הכי אינו משלם אלא מה שנהנית וכ"כ הרשב"א שם בשמו, נראה שחזר בו מן ההשגה הזאת ובודאי אם החזיר דרך שם צריך לאוחזה כדי שלא תפיל עצמה שם וכ"כ הרב ז"ל:
 
 
-**אבל המגרש וכו'.** משנה פרק ב״ש (יבמות דף ק"ח ק"ט) המגרש את האשה והחזירה מותרת ליבם ור״א אוסר וכן המגרש את היתומה והחזירה מותרת ליבם ור״א אוסר קטנה שהשיאה אביה ונתגרשה והיא יתומה בחיי האב והחזירה ד״ה אסורה ליבם ע״כ במשנה ידוע שאין הלכה כר״א ובגמ' תניא מודים חכמים לר״א בקטנה שהשיאה אביה ונתגרשה הרי היא יתומה בחיי האב והחזירה שאסורה ליבם מפני שגירושיה גירושין גמורין ואין חזרתה חזרה גמורה במה דברים אמורים שגירשה כשהיא קטנה והחזירה כשהיא קטנה אבל גירשה כשהיא קטנה והחזירה כשהיא גדולה אי נמי החזירה כשהיא קטנה וגדלה אצלו ומת או חולצת או מתייבמת משום ר״א אמרו חולצת ולא מתיבמת. ויש בגמ' בעיא אליבא דר״א צרתה מהו ואפשיטא דהיא גופה גזירה ואנן ניקום ונגזור גזירה לגזירה הלכך חולצת או מתייבמת ובהלכות הביאוה לומר דכי היכי דלר״א בגדולה צרתה מתייבמת ה״ה קטנה לרבנן וזהו דעת רבינו ויש חולקין בזה וכבר הכריע הרמב״ן כדברי ההלכות וזה דעת הרשב״א ז״ל:
+
+### Halakhah 13
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:13:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:13:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:13:1)
+
+
+**הקדר שהכניס קדרותיו וכו'.** משנה פ' הפרה (דף מ"ז):
 
 
 
 ### Halakhah 14
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:14:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:14:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:14:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:14:1)
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:14:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:14:1)
 
 
-**והוא הדין למגרש פקחת וכו'.** זה פשוט לפי מה שנתבאר שנישואי החרשת שוין לנישואי הקטנה וכולן מדבריהם ויש סמך לזה בירושלמי פרק חרש ופשוט הוא:
+**ואם הכניס ברשות פטור וכו'.** שם.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:14:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:14:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:14:2)
+
+
+**ומ"ש רבינו ואם קבל.** הוא מחלו' רבי ורבנן ופסק ההלכה כרבי וכשמואל דפסיק הכי בגמ' (דף מ"ח:) והלכתא כוותיה דשמואל בדיני ואע"ג דקי"ל כרבי אף רבי לא אמרה דנבעי קבלה בפירוש אלא להתחייב בעל הבית בנזקי בעל קדרות אבל להפטר בעל הקדרות מנזקי בעל החצר כיון שהרשהו להכנס פטור ונכון הוא וכן דעת התוס' וגם הר"א ז"ל הודה לו בהשגות ונתן טעם לדבריו:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:14:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:14:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:14:3)
+
+
+**הכניסן שלא ברשות וכו'.** מימרא שם.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:14:4
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:14:4](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:14:4)
+
+
+**ומ"ש ואם הכניסן ברשות.** מעשה שם:
 
 
 
 ### Halakhah 15
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:15:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:15:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:15:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:15:1)
-
-
-**שני אחין נשואין לשתי אחיות וכו'.** משנה פרק ב"ש שני אחין נשואים לב' אחיות יתומות קטנות ומת בעלה של אחת מהן תצא משום אחות אשה וכן שתי חרשות גדולה וקטנה מת בעלה של קטנה תצא משום אחות אשה מת בעלה של גדולה ר"א אומר מלמדין את הקטנה שתמאן בו ונפסקה ההלכה בגמרא כרבי אליעזר:
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:15:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:15:1)
 
 
-
-### Halakhah 16
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:16:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:16:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:16:1)
+**המגדיש בתוך שדה חבירו וכו'.** פרק הכונס (בבא קמא דף נ"ט:) משנה.
 
 
-**שני אחין חרשין נשואין וכו'.** משנה בפרק חרש (דף קי"ב:) קרוב ללשון רבינו:
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 3:15:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:15:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/3:15:2)
+
+
+**ומה שכתב ואם הגדיש ברשות וכו'.** מפורש שם בגמרא הכא בנטר בי דרי עסקינן דכיון דא"ל עייל וגדיש עייל ואנטר לך הוא, ופירוש נטר בי דרי שומר בית הגרנות ולזה כתב רבינו שהשומר בגרנות שלא אמרו אלא בשומר דוקא וכ"כ בהשגות א"א ודוקא בשומר בית הגרנות ע"כ:
 
 
 
-### Halakhah 17
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:17:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:17:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:17:1)
+## Chapter 4
 
 
-**שני אחין אחד פקח וכו'.** משניות שם והטעם שכתב רבינו מפורש בגמ' שם:
+### Halakhah 1
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:1:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:1:1)
 
 
-
-### Halakhah 19
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:19:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:19:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:19:1)
+**הכונס צאן לדיר ונעל בפניהן וכו'.** משנה וברייתא שם בפרק הכונס (בבא קמא דף נ"ה:).
 
 
-**וכן שני אחין פקחין וכו'.** שם משנה:
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:1:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:1:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:1:2)
 
 
-
-### Halakhah 20
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:20:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:20:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:20:1)
-
-
-**שני אחין אחד פקח ואחד חרש וכו'.** מפורשת בבא זו בירושלמי וכך אמרו שם בתו פקחת נשואה לאחיו חרש צרתה פטורה מן החליצה ומן היבום וכו' בתו חרשת נשואה לאחיו פקח צרתה חולצת ולא מתייבמת בתו חרשת נשואה לאחיו חרש צרתה פטורה מן החליצה ומן היבום וכו' ע"כ ורבינו לא הזכיר בתו חרשת נשואה לאחיו חרש לפי שמתבאר הוא במה שכתב:
+**ומ"ש או שהיה כותלי הדיר וכו' ואפילו חתרה ויצאת וכו'.** למד מהסוגיא האמורה שם (דף נ"ו) על מימרא דרבא וכמ"ד תחלתו בפשיעה וסופו באונס חייב דהכין הלכתא. והוציאוה לסטים שכתב רבינו שהם חייבין. משנה שם והוציאוה שהכישוה ולכך חייבין כדאיתא בגמרא:
 
 
 
-### Halakhah 22
+### Halakhah 2
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 7:22:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:2:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:22:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/7:22:1)
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:2:1)
 
 
-**כל מקום שאמרנו וכו'.** דברים פשוטים הם נתבארו במסכת במקומות רבים:
+**הפורץ גדר לפני בהמת חבירו וכו'.** ברייתא (דף נ"ה:) וסוגיא בגמרא שם ופירש רבינו ז"ל פטור וחייב על הנזק שהזיקה הבהמה והקשו עליו מהמשנה שהביא הוא למעלה דקתני הוציאוה ליסטים דוקא הוציאוה הא פרצו בפניה אינן חייבין על נזקיה. והשיב ז"ל שחילוק יש בין הליסטים המתכוונים לגנוב ולא לפרוץ גדר ובין זה המתכוון לפרוץ הגדר ולא לגנוב והראה פנים לדבריו, ואחרים פירשו פטור וחייב על הבהמה שנאבדה וכן דעת ר"א בהשגות וכן דעת האחרונים ז"ל:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:2:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:2:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:2:2)
+
+
+**וכן הנותן סם המות וכו'.** מבואר שם (דף נ"ז):
+
+
+
+### Halakhah 3
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:3:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:3:1)
+
+
+**המעמיד בהמת חבירו וכו'.** מימרא שם (דף נ"ו:) ופי' וכ"ש בבהמה שלו.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:3:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:3:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:3:2)
+
+
+**ומ"ש וכן אם הכישה וכו'.** שם מבואר בגמרא ובהלכות. ובהשגות א"א וכ"ש קם לה באפה ע"כ. ולא ידעתי מהו דאדרבה קם לה באפה גרמא בלחוד הוא ופטור וכ"כ הוא עצמו בפירושיו וכן מוכח בגמרא שם ופשוט הוא. ודע שאפילו היו הפירות ברה"ר חייב המעמיד שאין זה שן שפטרה תורה ברה"ר שכאן המעמיד הוא שחייב:
+
+
+
+### Halakhah 4
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:4:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:4:1)
+
+
+**המוסר בהמתו לשומר חנם וכו'.** משנה פרק שור שנגח ארבעה וחמשה (דף מ"ד:).
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:4:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:4:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:4:2)
+
+
+**ומ"ש רבינו במה דברים אמורים.** הוא בגמרא על ברייתא. **ומ"ש והבעלים חייבין בששמרוה שמירה מעולה,** הוא בנזק קרן בלבד ר"ל בדברים שהיא תמה להם שבהן הבעלים חייבים אפילו בשמירה מעולה כמו שיתבאר פרק ז' אבל בנזק שן ורגל אפילו הבעלים פטורין וזהו דין הכונס שבראש הפרק וחילוק זה מבואר בגמרא. ודע ששמירה פחותה היא דלת שיכולה לעמוד ברוח מצויה ושמירה מעולה היא ביכולה לעמוד בפני כל רוח ובשמירה זו השומרין פטורין וכן נתבארו שמות אלו בגמרא בפרק הכונס. ויש מי שכתב שהשואל חייב מפני שהוא חייב באונסין ויש לחלק:
+
+
+
+### Halakhah 5
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:5:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:5:1)
+
+
+**הניחה בחמה אפילו חתרה וכו'.** משנה וגמ' ר״פ הכונס (בבא קמא דף נ"ו):
+
+
+
+### Halakhah 6
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:6:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:6:1)
+
+
+**מסר בהמתו לחרש שוטה וקטן וכו' אף על פי שהיה השור קשור וכו'.** ברייתא פירקא קמא (דף ט':) פסק כסוגיין ואליבא דחזקיה דאמר בשור קשור ופי' רבינו בשור קשור כראוי ואף על פי כן הוא [חייב] שדרכן של אלו לשחוק בהן ולהתירן וכיון שכן ה"ל תחלתו בפשיעה ואפילו סופו באונס כגון שחתרה חייב וכן עיקר ובהשגות א"א חיי ראשי דבר זה לא מצאתי לו שורש וכו'. וכבר הכריע הרשב"א ז"ל כפירוש המחבר ז"ל:
+
+
+
+### Halakhah 7
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:7:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:7:1)
+
+
+**מסר שורו לחמשה ופשע וכו'.** שם פרק קמא (דף י') מבואר.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:7:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:7:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:7:2)
+
+
+**ומה שכתב אף אלו הנשארים חייבין.** כן פירשו כל המפרשים ז"ל:
+
+
+
+### Halakhah 8
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:8:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:8:1)
+
+
+**שאלו בחזקת תם ונמצא וכו'.** פרק ארבעה וחמשה (דף מ') ברייתא שם. ועל מה **שכתב והשואל משלם חצי נזק** כתוב עליו בהשגות א״א הא דלא כהלכתא שאין זה הדין אלא בשתפסוהו בית דין ע״כ. ובאמת שהגמרא כך היא דמקשי נימא ליה (שואל) אי תם הוא הוה מערקנא ליה לאגמא ופריקו הכא במאי עסקינן דאקדום בית דין ותפסוה. ויש דרך לתרץ דברי רבינו שאותה סוגיא אינה לדעת רבי ישמעאל שאמר יושם השור וב״ח הוא אבל אליבא דרבי עקיבא דאמר שותפי נינהו אי מעריק ליה חייב ומחלוקתן פרק המניח (בבא קמא דף ל"ד) וקיימא לן הלכה כרבי עקיבא מחבירו ולפיכך לא חשש רבינו לאותה קושיא וכן פירשו מן המפרשים דההיא קושיא דוקא לרבי ישמעאל וכן כתב הרשב״א ז״ל:
+
+
+
+### Halakhah 9
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:9:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:9:1)
+
+
+**שאלו כשהוא תם והועד וכו'.** פסק רבינו כרב פפא דהוא בתרא דאמר רשות משנה ותימה שאין מזה רמז בהלכות:
+
+
+
+### Halakhah 10
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:10:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:10:1)
+
+
+**שומר שקבל עליו שמירה וכו'.** מימרא סוף הפרק (דף מ"ח:). **ומ"ש אבל לא שמירת נזקים** מאמרו ז"ל מסופק מה ידין רבינו בשקבל עליו שמירה סתם והמפרשים חלוקים בזה. ונראה מלשונו שהוא סובר דמן הסתם חייב בכל וכן דעת הרשב"א ז"ל אלא א"כ הכיר בשור שהוא נגחן שהוא פטור כשהוזק דלא ה"ל לאסוקי דעתיה כדאיתא התם:
+
+
+
+### Halakhah 11
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:11:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:11:1)
+
+
+**מסר השומר לשומר וכו'.** משנה (דף מ"ד) וגמרא בפ' הכונס (בבא קמא דף נ"ו:).
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:11:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:11:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:11:2)
+
+
+**ומ"ש מסר השומר לבנו וכו'.** מבואר שם מאמרם בעלמא (בבא מציעא דף ל"ו) כל המפקיד על דעת אשתו ובניו הוא מפקיד.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:11:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:11:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:11:3)
+
+
+**ומה שכתב נכנסו תחת השומר.** פירושו שאפילו אין להם לשלם לאלו הוא פטור ואין כאן מקום להשגה כלל ולא ידעתי מה היא שהרי הדברים מבוארים שם בגמרא ולזה לא כתבתיה:
+
+
+
+### Halakhah 12
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:12:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:12:1)
+
+
+**כל שומר שחייב וכו'.** זה יצא לרבינו ז״ל מהסוגיא שבפ' שור שנגח ד' וה' (בבא קמא דף מ') על הברייתא דשאלו בחזקת תם דקאמרי סוף סוף את לאו תורא בעית שלומי לדידי:
+
+
+
+### Halakhah 13
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:13:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:13:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:13:1)
+
+
+**כל בהמה שהזיקה וכו'.** משנה פ' הכונס (בבא קמא דף נ"ה:) וגמ'. **ומ״ש אפילו קלח אחד** הוא כחזקיה דגמ' (דף נ"ח:):
+
+
+
+### Halakhah 14
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:14:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:14:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:14:1)
+
+
+**אכלה פירות גמורין.** דברי ר"ש במשנה ופסק הלכה כמותו בגמ' (דף נ"ט:):
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 4:14:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:14:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/4:14:2)
+
+
+**הרי שאכלה וכו' וכן הלוקט וכו' ואם דקל פרסי הוא.** הכל מבואר שם בגמ' בסוגיא לפי המסקנא:
+
+
+
+## Chapter 5
+
+
+### Halakhah 1
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 5:1:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:1:1)
+
+
+**בהמה שהיתה רועה וכו'.** מימרא שם (דף כ"ג:) פרק כיצד הרגל ושם אמרו הני עיזי דשוקא וכו'. ובהשגות א"א דברים הללו לא נאמרו בגמרא וכו'. ורבינו סובר שפירושו עזים שהולכות בשוק כלומר שיוצאות לרעות בשוק. ורוב המפרשים כדברי הר"א ז"ל:
+
+
+
+### Halakhah 2
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 5:2:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:2:1)
+
+
+**לפיכך אסרו חכמים וכו'.** משנה וברייתא פרק מרובה (בבא קמא דף ע"ט:) ודוקא דקה אבל גסה מגדלין:
+
+
+
+### Halakhah 3
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 5:3:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:3:1)
+
+
+**עשרה תנאים וכו'.** מפורשין שם (דף פ':).
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 5:3:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:3:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:3:2)
+
+
+**ומ"ש חוץ משדה תלתן שזרעה לבהמה.** מפרש שם בגמרא שכשאינו עשוי ערוגות מוכיח שהוא לבהמה והרב ז"ל סתם לפי שהכל הולך אחר המנהג. **ומ"ש מאובו אבל לא מחודו** פי' מאובו מקום שיש שם ענפים הרבה ולא מחודו ענף האמצעי:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 5:3:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:3:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:3:3)
+
+
+**ומ"ש אלא בני השבט שהגיע אותו הים לחלקם.** חלקו על רבינו ואפרש מחלוקתם. שנינו שם (דף פ"א) ומחכין בימה של טבריא ובלבד שלא יפרוס קלע ויעמיד את הספינה וכו' ת"ר בראשונה התנו השבטים זה עם זה שלא יפרוס קליעה ויעמיד את הספינה אבל צד הוא ברשתות ומכמורות ע"כ. והנה הרב סובר שדין חכה ורשתות הכל אחד ומה שאמר התנו באותם השבטים שלא היה הים בחלקם שאל"כ לא יהיה חלוק בין אותו שבט לשאר וא"א וכן מוכרח שם. והחולקים עליו פירשו שפריסת קלע ולהעמיד בספינה אפילו בני אותו שבט אינם רשאים אלא שהם רשאים לצוד ברשתות ומכמורות והשאר בחכה בלבד.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 5:3:4
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:3:4](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:3:4)
+
+
+**ומ"ש בזמן שירבה הטיט.** הוא פירוש יתידות הדרכים האמורים בגמרא:
+
+
+
+### Halakhah 5
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 5:5:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:5:1)
+
+
+(ד-ה)
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 5:5:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:5:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:5:2)
+
+
+**שלמה תיקן וכו'.** שם. **ומ"ש אפי' בחוצה לארץ,** פסק כשמואל דהלכתא כוותיה בדיני:
+
+
+
+### Halakhah 6
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 5:6:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:6:1)
+
+
+**ומ"ש ומשירד הטל בבבל כו'.** מפורש שם:
+
+
+
+### Halakhah 7
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 5:7:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:7:1)
+
+
+**אע"פ שאין מגדלין בהמה דקה וכו'.** ברייתא שם (דף ע"ט:) ותמה אני למה לא הזכיר רבינו בטבח ובלבד שלא ישהה העגונה. פירוש מאוחרת שלשים יום דהכי איתא שם. ואפשר שהוא בכלל לוקח ושוחט לוקח ומשהה עד שישחוט מעט מעט וסמך לו על מה שהזכיר בקודם הרגל ל' יום ואמרי' התם דדוקא קודם הרגל אבל לפניו ט"ו ימים אסור למלאות ל' שלאחריו:
+
+
+
+### Halakhah 8
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 5:8:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:8:1)
+
+
+**וכבר עשו בבל וכו'.** מימרא שם (דף פ'). ודע שהמפרשים ז"ל נחלקו אם מותר לגדל בהמה דקה בא"י ע"י רועה שאין הבהמות שלו דנימא חזקה הרועה אינו חוטא ולא לו ואין שם ראיה מכרחת לא לאסור ולא להתיר:
+
+
+
+### Halakhah 9
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 5:9:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:9:1)
+
+
+**וכן אסרו חכמים וכו'.** משנה וברייתות שם (דף פ"ב:) סוף הפרק:
+
+
+
+### Halakhah 10
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 5:10:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/5:10:1)
+
+
+**רועה שעשה תשובה כו' וכן מי שנפלו לו כו'.** ברייתא מבוארת שם (דף פ'):
+
+
+
+## Chapter 6
+
+
+### Halakhah 1
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 6:1:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:1:1)
+
+
+**אי זהו מועד וכו'.** משנה פ' כיצד (דף כ"ג:) ופסק הלכה מבואר בגמ' (דף כ"ד):
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 6:1:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:1:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:1:2)
+
+
+**העידו בו ג' כיתי עדים וכו'.** פי' והוא עשה הנגיחות בימים חלוקים וכן פירש הר"א ז"ל בהשגות וז"ל א"א שנגח שלש פעמים בג' ימים ע"כ. ודבר פשוט הוא שזו היא כוונת רבינו והדין בעיא ולא איפשיטא שם:
+
+
+
+### Halakhah 2
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 6:2:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:2:1)
+
+
+**אין העדה אלא בפני הבעלים וכו'.** ברייתא שם:
+
+
+
+### Halakhah 3
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 6:3:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:3:1)
+
+
+**שור חש"ו וכו'.** משנה (דף ל"ט) ומחלוקת בברייתא ופסק כחכמים דברייתא דלא כמתני' לפי שהוא סובר דמתני' יחידאה היא וזהו שאמרו ומעמידין אפוטרופוס לתם לגבות מגופו תנאי היא ומתני' כסומכוס ורבא. ועוד כתוב בהשגות א"א אני מפרש לסתם מתני' וכו':
+
+
+
+### Halakhah 4
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 6:4:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:4:1)
+
+
+**ומה שאמר רבינו משלם נזק שלם מן המעולה שבנכסי אפוטרופוסין.** מחלוקת בגמרא ר"י אומר מעליית יתומים ורבי יוסי בר חנינא אמר מעליית אפוטרופסין ופסק כרבי יוסי בר חנינא ור"ח פסק כר"י:
+
+
+
+### Halakhah 5
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 6:5:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:5:1)
+
+
+**שוורים שמשחקין בהן וכו'.** זה שור האצטדין האמור במשנה (דף ל"ט) שאינו חייב מיתה. ועל מה שכתב אין מעידין זה לזה כתוב בהשגות א"א ולמה לא וכו'. ותימה הוא שהרי רבינו ז"ל כבר נזהר מזה ואמר למעלה פ"ב בעל הכלב חייב ח"נ וכן הוא האמת וכמ"ש וג"כ פשוט הוא שאינו דומה למועד לשופרות לפי שאלו ממש מכוונין לנגחן וכיון שהם פטורים מן המיתה דין הוא שלא יעשו מועדין:
+
+
+
+### Halakhah 6
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 6:6:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:6:1)
+
+
+**שור שהועד ונמכר כו'.** שם פרק שור שנגח ד' וה' (בבא קמא דף מ':) מחלוקת אם רשות משנה אם לאו ופסק כרב פפא דהוא בתרא ואוקימתיה בתרייתא דאמר דכולה ברייתא דרשות משנה אתייא והשאילו היינו טעמא דכ״מ שהלך שם בעליו עליו וזהו הטעם לשור שהועד בפני אפוטרופסין וכר' יוסי (דף ל"ט) דאמר הרי הוא בחזקתו אע״ג דמעיקרא אוקימנא הך דר' יוסי משום רשות אינה משנה ואנן קי״ל משנה רב פפא אמר חרש אע״ג דבעלמא משנה הכא לא. זהו דעת רבינו ולא ראיתי חולק:
+
+
+
+### Halakhah 7
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 6:7:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:7:1)
+
+
+**בהמה שהועדה וכו' ומאימתי היא חזרתו וכו'.** משנה ופסק הלכה בגמרא פרק כיצד הרגל (דף כ"ד):
+
+
+
+### Halakhah 8
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 6:8:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:8:1)
+
+
+**שור שהוא מועד למינו וכו'.** פרק שור שנגח ד' וה' (בבא קמא דף ל"ז) ופסק כרב פפא וכן פסקו רבינו חננאל והרב אלפסי ז״ל ויש חולקין:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 6:8:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:8:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:8:2)
+
+
+**הועד לאדם אינו מועד לבהמה.** שם משנה ומבואר בגמרא.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 6:8:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:8:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:8:3)
+
+
+**ומועד לקטנים.** משנה וגמרא שם וקטנים וגדולים במין אחד קאמר:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 6:8:4
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:8:4](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:8:4)
+
+
+**היה מועד לשבתות אינו וכו'.** משנה שם.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 6:8:5
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:8:5](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:8:5)
+
+
+**ומ"ש שחזרתו משיהיו התינוקות ממשמשין בו.** אע"פ שיש במשנה משיחזור בו שלשת ימי שבתות ר"י אמרה ולא קי"ל כוותיה בחזרה כדאיתא פרק כיצד (דף כ"ד) כמ"ש:
+
+
+
+### Halakhah 9
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 6:9:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/6:9:1)
+
+
+**נגח שור היום וחמור למחר וכו' נעשה מועד לכל.** בלשון הזה בעצמו יש בגמ' ומתוך מ"ש לפנינו נראה שדעתו ז"ל שזה הכל אינו כולל אלא המינין שנגח ולא מין אחר שהרי הזכיר בדין הסירוגין אחד משלשת המינין וכן הזכיר למטה אם לשלשת המינין הוא מועד וכתב שם בהשגות א"א א"נ לכל המינין ע"כ. ובאמת שאין ראיה מכרעת לאחת מן הדעות והתימה בדברי רבינו כשהזכיר בסוף או לשלשת הימים שהיה לו לומר בכל הימים שלא מצינו חלוק מיום ליום אלא משבת ליום חול ויש מפרשים מפני שהוא נח ממלאכה ובירושלמי נתנו טעם אחר דכיון דחמי לון לובשין מנין נקיים מגיס דעתיה ע"כ. אבל בימות החול לא מצינו חלוק אפשר שדעתו ז"ל שזה כוסת הנדה שכל הימים שוין בהם וכל זמן שהורגלה בימים ידועים אינה קובעת וסת אלא לאותן הימים וטעם הירושלמי אינה אלא למה אחזו במשנה שבתות ואמרי שהוא מצוי יותר אבל הדין שוה בכל הימים. ויתר דברי רבינו בזה הפרק כולם מבוארים הם שם וכבר כתבתי בפ' א' שהוא ז"ל פוסק בכל תיקו דממונא שאם תבע התובע אין מוציאין מידו:
+
+
+
+## Chapter 7
+
+
+### Halakhah 1
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:1:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:1:1)
+
+
+**שור שקשרו בעליו כו'.** החלוק בין תם למועד במשנה פרק ארבעה וחמשה ופסק כר"י וכרב דס"ל דלא אמרינן צד תמות במקומה עומדת אלא פטור לגמרי.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:1:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:1:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:1:2)
+
+
+**ומה שכתב וכן אם הזיק וכו'.** נתבאר ריש פרק הכונס (בבא קמא דף נ"ה:). וכראוי הוא דלת שיכולה לעמוד ברוח מצויה כמו שנתבאר שם:
+
+
+
+### Halakhah 2
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:2:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:2:1)
+
+
+**היה מועד לקרן ימין וכו'.** מימרא פרק ארבעה וחמשה (דף מ"ח ע"ב) בשם רב וי"מ שאם הזיק בקרן ימין שהוא מועד שפטור לגמרי ואין כן דעת הרב ז"ל ורבו הפירושים באותה שמועה ופירוש חצי נזק מגופו משתלם וכן כתוב בהשגות א"א מגופו כר"י ע"כ. ופשוט הוא דחצי נזק משום צד תמות הוא ומגופו בדוקא כדין תם בעלמא ולפיכך לא חשש רבינו ז"ל לפרש:
+
+
+
+### Halakhah 3
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:3:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:3:1)
+
+
+**בהמה שחבלה באדם וכו'.** נתבאר ס"פ כיצד הרגל (דף כ"ו) שהשור פטור מד' דברים.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:3:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:3:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:3:2)
+
+
+**ומ״ש לפיכך שורו שבייש וכו' ושורו שחבל באביו וכו'.** משניות פ' המניח (בבא קמא דף ל"ד:):
+
+
+
+### Halakhah 4
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:4:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:4:1)
+
+
+**המכניס שורו לחצר בעל הבית וכו'.** משנה פרק הפרה (דף מ"ז).
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:4:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:4:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:4:2)
+
+
+**ומה שכתב אם היה תם משלם חצי נזק.** פסק כחכמים ודלא כרבי טרפון דאמר קרן שבחצר הניזק נזק שלם ומחלוקתן פרק כיצד (דף כ"ד:):
+
+
+
+### Halakhah 5
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:5:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:5:1)
+
+
+**נפל לבור שבחצר זו והבאיש את מימיו וכו'.** משנה פ' הפרה (מ"ז:) והחילוק בין שעת נפילה לאחר נפילה מפורש שם בגמ' (מ"ח:) אליבא דשמואל דהלכתא כוותיה בדיני.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:5:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:5:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:5:2)
+
+
+**ומ"ש ואם הכניס ברשות בעל השור פטור.** לא נזכר במשנה כלל אלא בלשון זה ואם הכניס ברשות בעל החצר חייב רבי אומר בכולן אינו חייב עד שיקבל עליו (בעל הבית) לשמור ויש אומרים דברשות כל אחד חייב בנזקי חבירו דהוי להו כחצר של שותפין כיון שהזיקו זה את זה בידים. ובהשגות א"א זה לא ידעתי למה פטור וכו' ולזה אינו מיוחד אלא לשוורים ע"כ. ולא ידעתי טעם לחילוק זה שחילק הר"א ז"ל בין נגיחה להבאשת המים דאי כחצר השותפין חשיב לה אף אנגיחה ליחייב דהא קרן ודאי בחצר השותפין מחייבת. ואולי שהוא ט"ס בהשגות וראוי להיות למה פטור לא בנגיחה ולא בהבאשת מימיו וכבר נתבאר זה פ' ראשון. ברם נראין דברי התוס' והם כדברי רבינו שכתבו שכך סובר רבי שכשמכניס שורו ברשות הרי הוא כאילו הם מתנים בפירוש שיפטר כל אחד בנגיחת שורו ובשאר נזקין וכן עיקר. **ומ"ש רבינו ואם קבל** הוא כדברי רבי וכשמואל שפסק כן:
+
+
+
+### Halakhah 6
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:6:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:6:1)
+
+
+**הכניס שורו לחצר בעל הבית וכו'.** מימרות מפורשות שם (דף ס"ח:).
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:6:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:6:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:6:2)
+
+
+**ומה שכתב בעל חצר חייב בנזקי הבור.** הוא בשהפקיר שורו לאחר מכאן כדין כל בור האמור בכל מקום וזה פשוט ולזה סתם רבינו ז"ל:
+
+
+
+### Halakhah 8
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:8:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:8:1)
+
+
+**שמין לנזקין כיצד וכו'.** מימרא מפורשת פ"ג (דף י"א):
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:8:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:8:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:8:2)
+
+
+**פחת נבלה של הניזק וכו'.** משנה (דף ל"ד.) ומבואר בגמרא פ"ק (דף י':).
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:8:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:8:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:8:3)
+
+
+**ומ"ש שבח נבילה חולקין.** הוא מחלוקת ר"מ ור' יהודה שם בפ' המניח ופסק כר' יהודה:
+
+
+
+### Halakhah 11
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:11:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:11:1)
+
+
+**שור שוה מאתים וכו'.** ברייתא שם ופסק כר"ע:
+
+
+
+### Halakhah 12
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:12:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:12:1)
+
+
+**ומה שכתב השביח המזיק כו'.** גם זה שם:
+
+
+
+### Halakhah 13
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 7:13:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:13:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/7:13:1)
+
+
+**על המזיק לטרוח בנבלה וכו'.** מחלוקת תנאים בברייתא בגמרא (דף י"א) בפרק קמא ופסק כאבא שאול וכאחרים וכן עיקר:
 
 
 
@@ -3289,127 +2303,1776 @@ Version (He): ToratEmet (Segments: 241, License: unknown)
 
 ### Halakhah 1
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 8:1:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:1:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:1:1)
-
-
-**מי שקדש אחת מב' אחיות וכו'.** משנה וגמרא פרק כיצד (דף כ"ג:) וכבר נתבאר פרק תשיעי מהלכות אישות ושזה הוא אפילו כשאמר אחת מכם מקודשת לי ולא בירר איזו דקידושין שאין מסורין לביאה הוו קידושין כנזכר שם:
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:1:1)
 
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 8:1:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:1:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:1:2)
+**שור של ישראל וכו'.** משנה וברייתא פרק ארבעה וחמשה (דף ל"ו:):
 
 
-**קדמו שני האחין וכו'.** משנה שם ופירש רש"י ז"ל אין מוציאין אותן מידם דכל חד וחד אמר אנא שפיר נסיבי וא"נ הוי איפכא שהראשון ליבום כנס אחות זקוקתו ההיא שעתא ודאי הויא אסורה ומשבא אחיו ויבם השניה שהיא יבמתו פקע זיקה מאידך למפרע עד כאן לשונו:
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:1:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:1:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:1:2)
+
+
+**וכל הקדשים שחייבין עליהם וכו'.** משנה וגמרא פירקא קמא (דף ט') ודין פסולי המוקדשים מבואר בסוגיא פ"ק ופרק הפרה:
 
 
 
 ### Halakhah 2
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 8:2:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:2:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:2:1)
-
-
-**שנים שקדשו שתי אחיות וכו'.** משנה שם הכל מבואר:
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:2:1)
 
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 8:2:2
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:2:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:2:2)
-
-
-**ואפילו היו כהנים וכו'.** שם בגמרא (דף כ"ד) הדין והטעם ספק חלוצה לא גזרו רבנן ופירש רש"י ז"ל לא גזור רבנן לאפוקי מספק וכתב עליו הרמב"ן ז"ל וכן עיקר ואף על גב דשאר ספק של דבריהם אפילו לכתחילה לקולא כיון דאיכא מעשה רבה שחלץ לה בבית דין אין מתירין אותה לא היא ולא צרה שלה וה"נ מוכח בהדיא בפרק נושאין על האנוסה דאמרינן התם (דף צ"ח:) כהנים חולצין ושאינן כהנים מייבמין משום דספק חלוצה אסורה להו תדע שהרי אחות חלוצה נמי מדרבנן ותנן במתניתין שחולץ ולא מייבם מפני שהיא אחות ספק חלוצה ואחות זקוקה נמי דרבנן דזיקה דרבנן היא וקא אסרינן לייבומי והדר מיחלץ משום דפגע באחות זקוקתו והיינו טעמא דכיון דחליץ לאידך נראית כיבמה ומיפרסמא מילתא טובא הילכך חיישינן שמא יאמרו אחות זקוקה מותרת לכתחילה עכ"ל:
+**שלמים שהזיקו גובה וכו'.** מימרא דרבי אבא שם פרק קמא (דף י"ג):
 
 
 
 ### Halakhah 3
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 8:3:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:3:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:3:1)
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:3:1)
 
 
-**היו לזה שני אחין וכו'.** במשנה שם:
+**וכיצד אינו גובה וכו'.** שם:
 
 
 
 ### Halakhah 4
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 8:4:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:4:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:4:1)
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:4:1)
 
 
-**האשה שהיו לה בנים וכו'.** משנה פרק נושאין על האנוסה (יבמות דף צ"ט). **ומ״ש אחד חולץ בתחילה ואחד מייבם** פירוש אבל לייבם ואח״כ לחלוץ האחד לא דדילמא המייבם קא פגע ביבמה לשוק בשעת יבומו ופשוט הוא ומבואר בגמרא שם:
+**וכן שור הפקר שהזיק וכו'.** שם:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:4:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:4:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:4:2)
+
+
+**ולא עוד אלא שור וכו'.** שם (דף מ"ד:) בשם ר"י פ' ד' וה' ברייתא:
+
+
+
+### Halakhah 5
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:5:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:5:1)
+
+
+**שור של ישראל וכו'.** משנה היא פ' ד' וה' (דף ל"ז).
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:5:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:5:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:5:2)
+
+
+**ומ"ש רבינו לפי שאין וכו'.** נתינת טעם מדעתו ז"ל. ובהשגות א"א הטענה הזאת אינה מספקת וכו'. ואפשר שבזמן הגמ' לא היו העכו"ם נפרעים כלל ואף בזמן הזה אפשר שאין כל העכו"ם נפרעין מגוף המזיק ואף בארץ שדינם לגבות הדין כך. ודין שור של עכו"ם שהזיק וכו' מפורש שם:
 
 
 
 ### Halakhah 6
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 8:6:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:6:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:6:1)
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:6:1)
 
 
-**מי שלא שהתה אחר בעלה וכו'.** במשנה שם (יבמות דף ק'):
+**שור תם שהזיק וכו'.** ברייתא פ' המניח (בבא קמא דף ל"ג:) התחלתה ת״ר שור תם שהזיק וכו'.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:6:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:6:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:6:2)
+
+
+**ומ"ש אף על פי שהוא מכור.** הכוונה לומר שהלוקח חורש בו לכתחלה וכן שהמכר קיים ואין כל אחד יכול לחזור בו. נראה שהוא סובר שהברייתא אתיא אפי' לר"ע דאמר התם שותפי נינהו ויליף לה מדקאמר הקדישו מוקדש מדרבי אבהו וכו' דאי לר' ישמעאל דאמר בעל חוב הוא לא צרכינן לר' אבהו. ובאמת שאין בסוגיא דבר בהפך דוק ותשכח:
 
 
 
 ### Halakhah 7
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 8:7:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:7:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:7:1)
-
-
-**היה בן לראשון וכו'.** באותה משנה ופירש רש"י ז"ל כגון שאין [שם] אח אלא הוא דליכא לספוקי ביבמה לשוק עכ"ל ופשוט ומוכרח הוא:
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:7:1)
 
 
-
-### Halakhah 8
-
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 8:8:1
-
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:8:1)
-
-
-**מת הבן הספק וכו'.** במשנה שם ופשוט הוא שצריך שתהא החליצה תחילה כמו שכתב רבינו:
+**הקדישו המזיק וכו' כדי שלא יאמרו הקדש יוצא בלא פדיון.** זו היא דר' אבהו שהזכרתי למעלה והכוונה שפודה אותו בדבר מועט הניזק וגובה ממנו וכן פירשו המפרשים ז"ל:
 
 
 
 ### Halakhah 9
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 8:9:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:9:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:9:1)
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:9:1)
 
 
-**מי שהלך בעלה וכו'.** ראש פרק (דף פ"ז:) האשה שהלך בעלה למדינת הים ובאו ואמרו לה מת בעליך ונשאת ואח"כ בא בעלה תצא מזה ומזה וכו' ואם מתו אחיו של זה ואחיו של זה חולצין ולא מייבמין ובגמרא (דף צ"א) אחיו של ראשון חולץ מדאורייתא ולא מייבם מדרבנן אחיו של שני חולץ מדרבנן ולא מייבם לא מדאורייתא ולא מדרבנן ע"כ עוד במשנה ר"ש אומר ביאתה או חליצתה מאחיו של ראשון פוטרת צרתה ואמרו בירושלמי הדא אמרה קסבר ר"ש חליצה פסולה פוטרת צרתה ע"כ מכלל דלדידן דקי"ל דחליצה פסולה אינה פוטרת צרתה אין חליצתה של זו אפילו נחלצה משני אחין פוטרת צרתה וכן כתב ז"ל כמו שהזכרתי פרק שביעי:
+(ח-ט)
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:9:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:9:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:9:2)
+
+
+**הזיק ועמד בדין וכו' קדמו בעלי חובות של מזיק וכו' וכן מועד שהזיק בין שעמד בדין וכו' קדמו בעלי חובות והנהיגוהו וכו'.** כל אלו הדינים מפורשים בברייתא הנזכרת ובסוגיא שעליה. ומ"ש במועד ובעלי חובות זוכין בו. הא אפי' כשאין נכסים אחרים למזיק לפי שאם הזיק עד שלא חב אין דין קדימה במטלטלים ובעל חוב מאוחר שקדם וגבה בהן מה שגבה גבה כמו שיתבאר פ"ב מהל' מלוה ולוה משא"כ בתם שהרי הוא משתלם מגופו ושעבוד נזקו עליו לבד:
 
 
 
 ### Halakhah 10
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 8:10:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:10:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:10:1)
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:10:1)
 
 
-**חמש נשים שהיו לכל אחת מהן וכו'.** בפרק נושאין על האנוסה (יבמות דף צ"ח:) משנה וגמרא שם ופשוט הוא שאם רצו כולן לחלוץ לכל אחת הרשות בידן אבל לפי שמצות יבום קודמת פירשוה במשנה דרך לייבם כל אחד אחת וכבר אמרו בגמרא שם שאם הד' חלצו לכולן והאחד יבם את כולן שהוא מותר ופשוט הוא אלא לכתחלה כל חד וחד לייבם חדא דילמא מתרמיא ליה יבמתו כדאיתא התם:
+**כשב"ד נזקקין וכו'.** מבואר פ"ק (דף י"ד:) בסוגיא על פיסקא דשוה כסף וכן למעלה באותו פרק מחלוקת אמוראין ופסק רבינו כרב פפא ורב הונא בריה דרב יהושע וכן דעת ההלכות:
+
+
+
+### Halakhah 11
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:11:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:11:1)
+
+
+**מת המזיק קודם שישלם וכו'.** דין המטלטלין שם מוסכם ודין הזיבורית מחלוקת אמוראים פרק הניזקין בגיטין (דף נ') ופסק כר"נ דהלכתא כוותיה בדיני וכאביי דאמר הכי ודלא כרבא וכן פסקו ז"ל דיתומים אלו בין קטנים בין גדולים. אבל הרשב"א ז"ל כתב בשם הרב ר' יונה דלענין נזקין דוקא קטנים אבל גדולים מן העידית:
 
 
 
 ### Halakhah 12
 
-###### Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 8:12:1
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:12:1
 
-[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Levirate%20Marriage%20and%20Release/r/8:12:1)
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:12:1)
 
 
-**ולעולם הזהר בכל הספיקות וכו'.** זה פשוט ומבואר בהרבה מקומות במסכת ומתבאר מהדינין שהזכיר רבינו בהלכות אלו: **סליקו הלכות יבום וחליצה בס"ד**
+**כבר תקנו הגאונים לגבות וכו'.** בהלכות פ"ק:
+
+
+
+### Halakhah 13
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:13:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:13:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:13:1)
+
+
+**אין הנזקין משתלמין וכו'.** משנה שם פירקא קמא (דף י"ד:) על פי עדים בני חורין ובני ברית ומפורש בגמרא. ובהשגות א"א לא בא למעט אלא עדים פסולים וכו'. ופשוט הוא שכוונת רבינו כך הוא שהרי השוה אותן לשאר דיני ממונות שהודאת בעל דין בהם כמאה עדים מיהו דוקא נזק שלם שהוא חייב על פי עצמו אבל חצי נזק קנס הוא ואם הודה נפטר וכבר נתבאר בדברי רבינו דין זה בביאור למעלה בפרק ב':
+
+
+
+### Halakhah 14
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 8:14:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:14:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/8:14:1)
+
+
+**שור שהיה רועה וכו'.** ברייתא בשבועת העדות (דף ל"ד) ובהמוכר פרות (דף צ"ג) פסק כתנא קמא וכן דעת ההלכות פרק הפרה. ופירוש גמל האוחר שמשמש אחור כנגד אחור ודרכו להרוג כל המסתכל בו בשעת תשמישו. ל"א אוחר נוחר. ופירוש מ"ש **רבינו ואפילו גמל האוחר** פי' ואפילו הוא מועד ועוד שאוחר:
+
+
+
+## Chapter 9
+
+
+### Halakhah 1
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:1:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:1:1)
+
+
+**בהמה מעוברת שהזיקה גובה וכו'.** מימרא דרבא פרק הפרה (דף מ"ז) ובבהמה תמה שהיא משלמת חצי נזק מגופה. ודין ביצת התרנגולת כתבו קצת המפרשים דוקא בדלא אגידא בה אבל אגידא בה גובה ממנה ואולי לזה כתב רבינו ז"ל מובדלת ומופרשת ממנה:
+
+
+
+### Halakhah 2
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:2:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:2:1)
+
+
+**מעוברת שנגחה וכו'.** שם ופסק כחכמים וכן דעת ההלכות:
+
+
+
+### Halakhah 3
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:3:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:3:1)
+
+
+**שור שנגח פרה מעוברת וכו'.** גם זה כחכמים ודלא כסומכוס:
+
+
+
+### Halakhah 4
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:4:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:4:1)
+
+
+**נגח פרה מעוברת וכו'.** מימרא דרבא שם. **ומ"ש בריאה** לומר שפחתה אף היא בשמנה ופחותה בנפח מלבד נזק הולד כדין האמור בסמוך:
+
+
+
+### Halakhah 5
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:5:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:5:1)
+
+
+**היתה הפרה לאחד וכו'.** מבואר שם בגמ' בביאור:
+
+
+
+### Halakhah 6
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:6:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:6:1)
+
+
+**שור שהיה רודף וכו'.** משנה פרק המניח (בבא קמא דף ל"ה) ואפילו המזיק אומר שמא כדאיתא בגמרא ופרק הפרה (דף מ"ו) כחכמים:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:6:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:6:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:6:2)
+
+
+**טען הניזק ואמר ודאי אתה יודע וכו'.** זו היא שבועת היסת שתיקנו חכמים בכל מקום לכופר בכל והתובע טוען ברי ונתקנה אחר חכמי המשנה ועיקרה בשבועות (דף מ':):
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:6:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:6:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:6:3)
+
+
+**אבל [אם היה] תם פטור.** פשוט הוא:
+
+
+
+### Halakhah 8
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:8:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:8:1)
+
+
+(ז-ח)
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:8:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:8:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:8:2)
+
+
+**היו שנים רודפין אחר אחד וכו'.** משנה שם פ' המניח (בבא קמא דף ל"ה).
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:8:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:8:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:8:3)
+
+
+**ומה שכתב בד"א.** הוא מפורש בגמרא (דף ל"ו) על דרך פירושו ז"ל והוא הנכון שאם אבד אחד פטור לגמרי.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:8:4
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:8:4](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:8:4)
+
+
+**וכן מ"ש מגוף הפחות שבשניהם.** מפני שהוא ספק והמוציא מחבירו עליו הראיה ודברי רבינו עיקר:
+
+
+
+### Halakhah 9
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:9:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:9:1)
+
+
+**היו שני השוורין וכו'.** משנה שם.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:9:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:9:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:9:2)
+
+
+**ומ"ש המוציא מחבירו ע"ה.** ביאור דבריו שאם לא הביא הניזק ראיה כלל הרי המזיק פטור לגמרי כמ"ש לפנינו בדין היו הניזקין שנים שהרי הוא דומה לחטים ולשעורים ולא עוד אלא כיון שאינו מודה אלא בתם אם אין שם עדים הרי הוא מודה בקנס ופטור וסוגיין דמ"ד פלגא נזקא ממונא דאי מודה לא מיפטר אין הלכה כן.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:9:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:9:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:9:3)
+
+
+**ומ"ש רבינו לא היה שם ראיה ברורה שזה הזיק אלא עדים מעידים וכו' משלם המזיק כמו שאמר.** הוא דין נכון שאינו דומה לדין חיטים ושעורים שלפנינו שהרי יש כאן עדים:
+
+
+
+### Halakhah 10
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:10:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:10:1)
+
+
+**ואם טען הניזק שאתה יודע וכו' הרי המזיק נשבע שבועת התורה.** הודה לו הר"א ז"ל בהשגות דין זה ואמר בהשגות א"א אתם ואמועד קאי וכו'. והחילוק הזה שכתב הר"א ז"ל בין אומר לו אתה יודע בין אינו אומר לו אתה יודע יתבאר דעתו בהלכות שאלה ופקדון. ודעתו ז"ל באחד תם ואחד מועד הרי התם בכלל תביעת המועד שכל הנכסים משועבדים לו אבל כששניהם תמים הרי הם כחיטים ושעורים ואע"פ שיש שם עדים שאחד מהם הזיק פטור מן השבועה. ויש לחלוק שאפילו בששניהם תמים כיון שיש שם עדים חייב שבועת התורה וצ"ע:
+
+
+
+### Halakhah 11
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:11:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:11:1)
+
+
+**היו הניזקין שנים אחד גדול ואחד קטן וכו'.** משנה שם. ודבר ברור הוא החילוק שיש בין גדול לקטן בניזקין וכן פשוט במזיקין בששניהם תמים לפי שהתם אינו משלם אלא מגופו וכשהמזיק קטן לא יהיו דמי גופו בחצי נזקו:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:11:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:11:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:11:2)
+
+
+**לא היתה שם ראיה ברורה המזיק פטור וכו'.** אי אפשר לבאר מאמר רבינו ז"ל לומר שאין שם ראיה ברורה אי זה מהם הזיק אבל יש שם עדים שהזיקו שאם כן לא אמר פטור שהרי למעלה אמר בכיוצא בזה משלם המזיק כמו שאמר דכל שיש שם עדים אינו דומה לחיטים ושעורים כמו שנתבאר למעלה אלא ודאי כוונת רבינו ז"ל שאין שם עדים כלל והמזיק פטור בתמין מדינא דמודה בקנס פטור ובאחד תם ואחד מועד כדין טענו חיטים והודה לו בשעורים.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:11:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:11:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:11:3)
+
+
+**ומה שכתב רבינו ז"ל ואם תפס הניזק הרי זה משלם לקטן מן הגדול והוא ודאי בששניהם תמים.** כך הוא בגמרא מפורש ואף על פי שהמודה בקנס פטור כבר תירץ הר"א ז"ל בפירושיו דפלגא נזקא שאני משאר קנסות שאם תפס אין מוציאין מידו והוא דעת רבינו ז"ל. ודע שדיני בבא זו ושלמעלה ממנה שוין רצוני לומר שאם יש עדים בשהנזקין שנים משלם המזיק כמו שאמר כמו שנתבאר למעלה ואף שם אם לא היו שם עדים כלל פטור לגמרי כדין חטים ושעורים ואם תפס אין מוציאין מידו וזה מוכרח בגמרא וזה דעת כל המפרשים ז"ל להשוותן. ורבינו ז"ל כתב למעלה דין עדים מעידים שהוא חייב אף על פי שאין התביעה אלא על אחד מהם וכל שכן כאן שהתביעה על שניהם וכאן כתב כשאין שם עדים כלל שהוא פטור מדין חיטים ושעורים אף על פי שהתביעה על שניהם וכ"ש למעלה שאין התביעה אלא לאחד ולזה יש דעת אחרת למפרשים ז"ל:
+
+
+
+### Halakhah 12
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:12:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:12:1)
+
+
+**שור שנגח וחזר וכו'.** משנה פרק ד' וה' (דף ל"ז) פסק רבינו כר"ש דמתני' דאתיא כר"ע דגמרא:
+
+
+
+### Halakhah 13
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:13:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:13:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:13:1)
+
+
+**ניזק שתפס הבהמה וכו'.** זה נלמד מהסוגיא אשר שם וברור הוא וכ"כ בהלכות:
+
+
+
+### Halakhah 14
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 9:14:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:14:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/9:14:1)
+
+
+**שני שוורים וכו' עד סוף הפרק.** משנה מפורשת בבבא קמא בפרק המניח (בבא קמא דף ל"ג):
+
+
+
+## Chapter 10
+
+
+### Halakhah 1
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:1:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:1:1)
+
+
+**שור שהמית את האדם וכו'.** משנה פרק ארבעה וחמשה (בבא קמא דף מ"א).
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:1:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:1:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:1:2)
+
+
+**ומה שאמר ואחד חיה ועוף וכו'.** מבואר במשנה בפ"ו דעדיות דקתני תרנגול שנסקל בירושלים על שהרג את הנפש והובאה ברכות (דף כ"ז):
+
+
+
+### Halakhah 2
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:2:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:2:1)
+
+
+**מה בין תם שהרג את האדם למועד וכו'.** שם במשנה פרק ארבעה וחמשה (דף מ"א):
+
+
+
+### Halakhah 3
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:3:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:3:1)
+
+
+**והואיל וכל בהמה חיה ועוף שהרגו את האדם נסקלין וכו'.** סוגיית הגמ' עליה והצדדין שכתב רבינו ז"ל אוקימתות בגמרא אלא שאני תמה בשני הצדדין הראשונים שהם כשהרג עכו"ם או ישראלים טרפות הרי נדחו בגמ' דפרכינן ומועד לעכו"ם הוי מועד לישראל בתמיה פי' דילמא בעלים מנטרי ליה טפי מליגח לישראל ופרקינן אלא אמר ר"ל כגון שהרג בני אדם טרפה ופרכינן מועד לטרפה הוי מועד לשלם בתמיה ואמרינן אלא אמר רב פפא כגון דקטיל וערק וכו'. ואפשר שרבינו ז"ל אינו גורס בשני אוקימתות אלו אלא והוא מפרשן בניחותא שמועד לעכו"ם הוי מועד לישראל ומועד לטרפה הוי מועד לשלם ואין כן גירסת הספרים שלנו ולא כפי' רש"י ז"ל:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:3:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:3:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:3:2)
+
+
+**וכן אם סכן ג' בני אדם וכו'.** פי' ולא מתו וכשנגח הרביעי מתו כולן לפיכך לא נסקל עד עתה כך פירש רש"י ז"ל:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:3:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:3:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:3:3)
+
+
+**או שהרג ג' בהמות וכו'.** זה באמת קשה מן הראשונות דהא ודאי בתמיה אמר התם ומועד לבהמה הוי מועד לאדם ובכמה מקומות נראה כן ורבינו ז"ל עצמו כתב בפ"ו מועד לאדם אינו מועד לבהמה וכ"ש דמועד לבהמה לא הוי מועד לאדם ואפי' גרסינן לה בניחותא ודאי אין הלכה כדברי רב זביד דאמר הכין אלא כרב פפא דפליג בריש פירקין ואמר דשור שהוא מועד למין אחד אינו מועד למין אחר ורבינו ז"ל פסק כרב פפא כמ"ש למעלה פרק ו', וצריך לי עיון:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:3:4
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:3:4](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:3:4)
+
+
+**וכן אם הכירו העדים וכו'.** פי' ולבסוף הוכר בנגיחה רביעית ואוקימתא אמיתית הוא שם בגמ' (דף מ"א):
+
+
+
+### Halakhah 4
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:4:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:4:1)
+
+
+**זה שכתוב בתורה וגם בעליו יומת וכו'.** מבואר שם בסנהדרין.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:4:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:4:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:4:2)
+
+
+**ומה שכתב רבינו ז"ל ממשכנין מי שחייב בכופר.** בעיא שם בבא קמא (דף מ') ולא איפשיטא ופירשו בתוספות בד"ה חייבי כופר דביורשי הניזק מיבעיא ליה אם יכולין למשכנו ונראה מדבריהם דפשיטא דאילו לא רצה לשלם בית דין מגבין וממשכנין כשאר נזקין דעלמא ע"כ בחידושי הרשב"א ז"ל ונראה שזה דעת רבינו ז"ל:
+
+
+
+### Halakhah 5
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:5:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:5:1)
+
+
+**שור של שני שותפין וכו'.** זו ודאי בעיא שם דאמר כיצד משלמין כופר משלם האי כופר והאי כופר כופר אחד אמר רחמנא ולא שני כופרים נשלם האי חצי כופר והאי חצי כופר כופר שלם אמר רחמנא ולא חצי כופר ע"כ לשון הגמרא ולא פשטוה. ונראה דעת רבינו ז"ל בזה כיון דפשיטא לן שחייבין בכופר וכדקאמר כיצד משלמין כופר וקיימא לן דכופרא כפרה חייבין הן להביא כפרתן והולכין בה להחמיר ואין זה כשאר ספק חמץ דלקולא לנתבע:
+
+
+
+### Halakhah 6
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:6:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:6:1)
+
+
+**אין גומרין דין השור וכו'.** כדברי חכמים (דף מ"ה:) שבברייתא השנויה שם:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:6:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:6:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:6:2)
+
+
+**אבל אם לא היו לה בעלים וכו'.** הג' ראשונים שהזכיר רבינו ז"ל הם במחלוקת שם בגמרא (דף מ"ד:) ופסק כסתם משנה דלא כר' יהודה.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:6:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:6:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:6:3)
+
+
+**ומ"ש שאין האפוטרופסין משלמין את הכופר.** ברייתא מפורשת שם (דף מ'):
+
+
+
+### Halakhah 7
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:7:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:7:1)
+
+
+**שור שהוא טרפה וכו'.** בסנהדרין פרק אלו הנשרפין (דף ע"א) ופסק כרב אשי. ובהשגות א"א ואם בפני הבית דין הרג נהרג משום ובערת הרע מקרבך ע"כ. למד זה התם מדאמר התם באדם טרפה שהרג בפני בית דין חייב משום ובערת ודי שנמעט השור ממה שהבעלים פטורין דהתם נמי ילפינן פטורא דשור מדלא קרינן ביה וגם בעליו יומת ויש לחלק דהאי קרא דובערת לא כתיב אלא באדם:
+
+
+
+### Halakhah 8
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:8:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:8:1)
+
+
+**המשסה כלבו בחבירו וכו'.** זהו דין שור האיצטדין השנוי במשנה פרק ארבעה וחמשה (דף ל"ט) ודין הנחש משנה פרק אלו הן הנשרפין (ע"ו:) והובא פרק כיצד הרגל (כ"ט:) ופסק כחכמים:
+
+
+
+### Halakhah 9
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:9:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:9:1)
+
+
+**אין הבהמה נסקלת וכו'.** משנה פרק ארבעה וחמשה (דף מ"ד) ועולה מכלל דברי רבינו שאם נתכוון להרוג ראובן והרג שמעון שהוא נסקל וכן העלו בגמרא:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:9:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:9:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:9:2)
+
+
+**ואם היה מועד וכו'.** פסק כמימרא דשמואל בגמרא שם ובקנס העבד פסק כר"י:
+
+
+
+### Halakhah 10
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:10:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:10:1)
+
+
+**היה מועד ליפול על בני אדם בבורות וכו'.** מפורש שם ואליבא דשמואל, ופירוש מועד שעשה כן שלש פעמים וכן עיקר וכן מתברר פרק הפרה (דף מ"ח):
+
+
+
+### Halakhah 11
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:11:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:11:1)
+
+
+**אין הבעלים משלמין את הכופר וכו'.** ברייתא פ' המניח (בבא קמא דף ל"ג) ופסק כת״ק אבל במ״ש רבינו ז״ל ואפילו נכנס לתבוע שכרו יש קצת תימה איך לא חילק שלפי הסוגיא נראה דאי בעל הבית לא שכיח במתא פי' בשוק שהרי הוא כאילו נכנס ברשות ואולי שרבינו מפרשה בפנים אחרים:
+
+
+
+### Halakhah 12
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:12:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:12:1)
+
+
+**עמד בפתח וקרא וכו'.** שם בברייתא:
+
+
+
+### Halakhah 13
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:13:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:13:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:13:1)
+
+
+**בהמה שנכנסה בחצר הניזק.** בעיא דאיפשיטא סוף כיצד הרגל (דף כ"ו) ודוקא ברשות הניזק ואז חייב אפילו בביאה ראשונה אבל ברה"ר אפילו בג"פ פטור לפי שאין חיוב הרגל ברה"ר:
+
+
+
+### Halakhah 14
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 10:14:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:14:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/10:14:1)
+
+
+**נ"ל שאע"פ שהתם שהמית בכוונה עבד וכו'.** כבר כתב רבינו למעלה שהמועד שהמית את בני חורין או את העבד שלא בכוונה משלם כופר וקנס אבל בתם סובר הרב שאם המית בן חורין פטור אפי' מחצי דמים דאין דמים לבן חורין וההיא סוגיא דפ' ד' וה' (דף מ"ג) דמשמע מינה דיש דמים בבני חורין נאמרה דוקא לדעת רבה דאמר שור [שהמית בן חורין] שלא בכוונה פטור מן הכופר ואין הלכה כמותו ולדידן אין דמים לבן חורין אבל העבד יש דמים לעבד ושלא בכוונה שאין השור נסקל משלם מגופו. ובהשגות א"א זאת הסברא אינה מחוורת וכו'. ודברים אלו צריכין ביאור ארוך וכבר העירותי על דברי רבינו ז"ל. ודעת הר"א ז"ל הוא דתם לדידן כמועד אליבא דרבה ויש דמים לבן חורין:
+
+
+
+## Chapter 11
+
+
+### Halakhah 1
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 11:1:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:1:1)
+
+
+**כמה הוא הכופר וכו'.** זה מחלוקת פ' ד' וה' (דף מ') ופסק כחכמים דברייתא דאמרי דמי ניזק:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 11:1:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:1:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:1:2)
+
+
+**וכופר העבדים וכו'.** פשוט ומבואר במשנה:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 11:1:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:1:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:1:3)
+
+
+**וכל המעוכב גט שחרור וכו'.** בעיא ולא איפשיטא בגיטין פ' השולח (גיטין דף מ"ב:) ולקולא. ואני תמה למה לא כתב רבינו ז״ל שאם תפס אין מוציאין מידו כדרכו בשאר תיקו שבממון ואפילו בתיקו דקנס כמו שיתבאר פ״ב מהלכות גניבה. וי״ל שאפשר שרבינו ז״ל סובר שהיא פשוטה שאין לה קנס דההיא דברייתא דאוקימנא התם דילמא כמאן דאמר א״צ סובר הוא שצריך כמו שפסק בה' עבדים ולא מפקינן ברייתא לבר מהלכתא אבל מתוך מ״ש רבינו פ״ד מהל' חובל ומזיק אינו נראה כן אלא אם תפס אין מוציאין מידו:
+
+
+
+### Halakhah 2
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 11:2:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:2:1)
+
+
+**למי נותנים וכו' ואם המית אשה וכו'.** ברייתא פרק ד' וה' (דף מ"ב:) כר"ע:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 11:2:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:2:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:2:2)
+
+
+**המית מי שחציו עבד וחציו בן חורין וכו'.** דברי רבינו ז"ל קיימין בשפחה שחצייה בת חורין אבל בעבד ודאי צ"ע שהרי כבן חורין הוא אלא שמחוסר גט שחרור וזה מוכרח בגמרא שם פ' השולח דקא בעינן התם מעוכב גט שחרור יש לו קנס או לא ואמר ת"ש המית מי שחציו עבד וחציו בן חורין נותן חצי קנס לרבו וכו' מאי לאו כמשנה אחרונה פי' שהודו ב"ה שכופין את רבו לשחררו וכותב שטר על חצי דמיו כדי שלא יבטל מפריה ורביה וש"מ דיש קנס למחוסר גט שחרור ודחינן לא כמשנה ראשונה פי' שאמרו ב"ה עובד את רבו יום אחד ואת עצמו יום אחד ועבד גמור הוא בחציו וכיון שכתב רבינו דמעוכב גט שחרור אין לו קנס וקי"ל כמשנה אחרונה כמו שיתבאר בהל' עבדים פ"ז היאך יהיה לזה קנס אבל בשפחה דקי"ל דעובדת את רבה יום אחד ואין חוששין לפריה ורביה לפי שאינו מצוה עליה וכמו שיתבאר שם יש לרבה חצי נזק ואני תמה איך כתב רבינו ז"ל כן בסתם וע"ק שכתב חציו עבד וצ"ע. אחר כן מצאתי לרבינו מאיר ז"ל שכתב כדברי שעבד אין לו קנס וכן עיקר:
+
+
+
+### Halakhah 3
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 11:3:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:3:1)
+
+
+**שור שנגח את האשה וכו'.** מבואר בברייתא (דף מ"ב:) ובסוגיא פרק ד' וה':
+
+
+
+### Halakhah 4
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 11:4:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:4:1)
+
+
+**נגח שפחה ויצאו ילדיה וכו'.** מימרא פרק הפרה (דף מ"ט):
+
+
+
+### Halakhah 6
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 11:6:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:6:1)
+
+
+**שור שנתכוון לבהמה וכו'.** נזקין שלא בכוונה הם בברייתא מחלוקת רבי יהודה ור"ש פרק ד' וה' (דף נ') ופסק כר' יהודה וידוע דר"ש ור' יהודה הלכה כר"י:
+
+
+
+### Halakhah 7
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 11:7:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:7:1)
+
+
+**שור תם שהמית והזיק וכו'.** ברייתא וסוגיא פ' החובל (בבא קמא דף צ':) ודעת רבינו ששור המועד אחר שדנוהו דיני נפשות אם דנין אותו דיני ממונות אין הבעלים חייבין לשלם מן העליה וזה שאמרו שם (דף צ"א) סוף סוף מהיכא משתלם מרדיא פי' מחרישה ואין חוששין לעינוי דינו של שור וכשברח השור ליכא ביה רדיה ומבעלים ליכא לאשתלומי וכדאמרן. ואפשר לפרש הסוגיא על דרך זה ולומר דלהך אוקימתא בתרייתא לא חיישינן לעינוי דינו של שור. זה נ״ל לדעת רבינו ז״ל ובהשגות שיטה אחרת על דרך פירש״י ז״ל ואין בה הכרח:
+
+
+
+### Halakhah 9
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 11:9:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:9:1)
+
+
+**שור שהמית את האדם וכו'.** כרבנן בברייתא בסוף פרק ד' וה' (דף מ"ד:):
+
+
+
+### Halakhah 10
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 11:10:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:10:1)
+
+
+**שור שלא נגמר דינו שנתערב וכו'.** מבואר בסוגיא דאלו הן הנשרפים (דף ע"ט:) על המשנה דרוצח שנתערב באחרים ופסק כחכמים.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 11:10:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:10:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:10:2)
+
+
+**ומה שכתב רבינו והם אסורין בהנאה.** כן מוכח בזבחים פ' התערובת (זבחים דף ע"ו) ופשוט הוא:
+
+
+
+### Halakhah 11
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 11:11:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:11:1)
+
+
+**פרה מעוברת שהמיתה וכו'.** הכל מבואר שם באלו הן הנשרפים על ברייתא (דף פ') וסוגיא שעליה:
+
+
+
+### Halakhah 13
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 11:13:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:13:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/11:13:1)
+
+
+**שור הנסקל שהוזמו עדיו וכו' עד סוף הפרק.** מבואר בכריתות (דף כ"ד) ריש פרק המביא מימרא בשם ר"י ורבא:
+
+
+
+## Chapter 12
+
+
+### Halakhah 1
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:1:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:1:1)
+
+
+**החופר בור ברשות הרבים וכו'.** משנה פ' הפרה (דף נ':):
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:1:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:1:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:1:2)
+
+
+**אפילו היה הבור מלא גזות וכו'.** שם מפורש בגמרא:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:1:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:1:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:1:3)
+
+
+**ואחד שור וחמור וכו'.** משנה שם (דף נ"ד:):
+
+
+
+### Halakhah 2
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:2:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:2:1)
+
+
+**אחד החופר בור ברה"ר וכו'.** משנה שם (דף מ"ט:). **ומ"ש רבינו ז"ל או פתח לרשות חבירו** הוא פירוש שפי' רבינו ז"ל למה שאמרו במשנה ברה"י ופתחו לרה"י אחר חייב:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:2:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:2:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:2:2)
+
+
+**ומה שכתב רבינו בשהפקיר רשותו.** הוא מחלוקת שם ופסק כר"ע ואליבא דרבה או כר' ישמעאל ואליבא דרב יוסף וכסתם משנה וכן בהלכות. ומה שפטר רבינו כשהפקיר רשותו ובורו דבר פשוט ומוסכם מרוב המפרשים ז"ל שהרי על הכריה אינו חייב שברשות כרה וכשהפקירו הרי סלק עצמו מן הכל:
+
+
+
+### Halakhah 3
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:3:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:3:1)
+
+
+**אחר החופר או שנחפר וכו'.** מבואר בפרק הפרה שם במימרא דרבא:
+
+
+
+### Halakhah 4
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:4:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:4:1)
+
+
+**אחד החופר או המגלה וכו'.** מבואר שם:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:4:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:4:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:4:2)
+
+
+**ואם כסהו כראוי וכו'.** מפורש שם בסוגיא ובגמרא (דף נ"ב) ובמשנה:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:4:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:4:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:4:3)
+
+
+**כסהו בדבר שיכול לעמוד וכו'.** מבואר שם בסוגיא כלישנא בתרא וכו':
+
+
+
+### Halakhah 5
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:5:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:5:1)
+
+
+**התליע מתוכו ונפלו בו וכו'.** בעיא (דף נ"ב:) ואיפשיטא שם כדברי רבינו. בהשגות א"א הרי"ף לא הביא בהלכותיו מכל אותה הסוגיא כלום וכו'. וכבר חילקו המפרשים בין זו לתחילתה בפשיעה דשאני הכא שלא בא האונס מחמת הפשיעה וכן תירצו ז"ל והיאך עלה בדעת הר"א לדחות בעיא דאיפשיטא מברייתא בשביל סברא לומר שקשה לאמוראים דאמרי תחלתו בפשיעה וסופו באונס חייב ואין ראיה מדברי הרב רבי יצחק ז"ל שהרי השמיט הרבה הלכות פסוקות מענינים אלו לפי שאינם מצויין וזו אחת מהן:
+
+
+
+### Halakhah 6
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:6:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:6:1)
+
+
+**המוצא בור וכסהו וכו'.** מבואר בסוגיא בפ' המניח (בבא קמא דף כ"ט:) ובהשגות בעל הבור חייב בכדי שידע ע״כ. דימה הר״א ז״ל דין זה לבור של שותפין שיתבאר למטה שאין הראשון חייב עד שידע. ויש לי לחלק שכאן לא היה לו לסמוך על כסויו של אדם שאין לו חלק בבור ואפילו ידע בכסויו לפי שהיה לו לחוש שמא יבוא הלה ויטול כסויו ולפיכך היה לו לבעל הבור לכסותו משלו ואם לא כיסהו משלו אפילו בא אחר וגלהו חייב משא״כ בבור של שותפין שהראשון היה לו לסמוך על כסויו ועל השני שעבר שם הוא החיוב כיון שהראשון לא ידע וזה ברור:
+
+
+
+### Halakhah 7
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:7:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:7:1)
+
+
+**בור של שני שותפין ועבר הראשון וכו'.** משנה מפורשת פ' הפרה (דף נ"א) ומסירת הדלי מבואר בגמרא (שם ע"ב) ופסק כראב"י דאיפסיקא הלכה כוותיה בנדרים (דף נ"ו:):
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:7:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:7:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:7:2)
+
+
+**כסהו הראשון ובא השני וכו'.** משנה שם.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:7:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:7:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:7:3)
+
+
+**ומה שכתב רבינו ז"ל וכדי שישכור פועלים וכו'.** פסק כר"י וכן פסקו ז"ל. ובהשגות א"א אין בגמרא עד שידע הראשון וכו'. ומדברי שאר המפרשים נראה דבעינן שידע ממש וכדברי רבינו וכן עיקר:
+
+
+
+### Halakhah 8
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:8:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:8:1)
+
+
+**המוסר בורו לשומר וכן אם מסרו לחש"ו אע"פ שהיה מכוסה הרי הבעלים וכו'.** דין החרש שוטה וקטן ברייתא פ"ק (דף י'). ובהשגות א"א אני אומר שאינו מכוסה כראוי ע"כ. וכבר הכריע הרשב"א ז"ל כדברי רבינו ז"ל שאפילו מכוסה כראוי חייב אליבא דחזקיה דהלכתא כוותיה לגבי ר"י דרביה הוה וכמוכרח הוא בסוגיא שם וכבר כתבתי כיוצא בזה פרק רביעי בדין שור:
+
+
+
+### Halakhah 9
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:9:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:9:1)
+
+
+**המכסה בורו בדליו של חבירו ובא וכו'.** מימרא בפרק המניח (בבא קמא דף ל'):
+
+
+
+### Halakhah 10
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:10:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:10:1)
+
+
+**אחד החופר בור וכו'.** משנה פרק הפרה (דף נ':). **ומ"ש רבינו ואם הוזקו חייבין לשלם** פירוש בחפירת כל שהוא לפי שאין שיעור לנזקין וכמ"ש למטה, ובתוספתא מחלוקת ופסק כת"ק דאמר כל שהוא וכסתם משנה שלא נתנה בו שיעור:
+
+
+
+### Halakhah 11
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:11:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:11:1)
+
+
+**היה עומק הבור ט' וכו'.** מימרא פרק הפרה (דף נ"א:) לפי הנראה מדבריו כך היא גרסתו שם אמר רבא וכו' בור תשעה ומהם טפח מים חייב קסבר כל טפח מים כטפחיים ביבשה דמי איבעיא להו בור שמונה ומהם טפחיים מים מהו מי אמרי' כיון דלא עמיק לית ביה הבלא או דילמא כיון דנפישי מיא אית ביה הבלא ואת"ל כיון דנפישי מיא אית ביה הבלא בור שבעה ומהם שלשה טפחים מים מהו ודאי קריבה ליה לגבי ארעא או דילמא נפיש להו הבלא תיקו. ובספרינו מוחלפת השיטה דפשיטא להו בור שמונה ומהם טפחיים מים דחייב ומיבעיא להו בור תשעה וטפח מים ובור שבעה ושלשה טפחים מים:
+
+
+
+### Halakhah 12
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:12:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:12:1)
+
+
+**החופר בור עמוק עשרה טפחים וכו'.** ברייתא שם (דף נ"א) ואתיא אליבא דרבנן וכלישנא קמא דרב זביד דטפי עדיף לאוקמיה כהלכתא. ודע שהוא הדין לחופר בור שמונה ובא אחר והשלימו לתשעה ששניהם חייבין בנזקין שהרי היה במעשה הראשון שיעור לנזקין וכ"כ ז"ל:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:12:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:12:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:12:2)
+
+
+**חפר הראשון פחות מעשרה וכו' זה האחרון חייב.** פי' חייב לגמרי וכרבנן דאמרי הכי והראשון נפטר אפי' מנזקין. והטעם מפני שהאחרון העתיקו ממדת נזקין למדת מיתה ומתוך כך חייב בכל ואינו דומה לחופר בור ח' ובא אחר והשלימו לט' שכתבתי למעלה ששניהם חייבין לפי ששם עדיין במדת נזקין הוא עומד, זה דעת המפרשים ז"ל:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:12:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:12:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:12:3)
+
+
+**סתם טפח שהוסיף וכו'.** בעיא ולא איפשיטא (דף נ"א:):
+
+
+
+### Halakhah 13
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:13:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:13:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:13:1)
+
+
+**חפר הראשון בור עמוק וכו'.** בעיא שם והרכיב רבינו שתי הלשונות האמורין שם, וביאור דבריו ז"ל כך בשחפר הראשון בור עמוק לשיעור המיתה ובא אחר והרבה ברחבו ונפל השור מאותו צד שהרחיבו וכגון שלא הרחיבו בהיקף כולו אפילו מת מחמת הבל הבור חייב שאם לא הרחיב זה האחרון היזק הבור לא היה נופל שם ואין צריך לומר אם מת מחמת חבטה, נפל השור בצד האחר שלא הרחיב זה בו אם מת מחמת הבל האחרון פטור שהרי מיעט הבלו אם מחמת חבטה מת האחרון חייב. זהו כוונתו ז"ל והוא תימה איך עירב הלשונות דבודאי משמע דללישנא קמא הכל תלוי בהבל וחבט לבד ולא איכפת לן מאי זה צד נפל. ללישנא בתרא הכל תלוי מאי זה צד נפל ואם לא נפל מאותו צד שהרחיב הוא אפילו מת מחבטה האחרון פטור ואולי דעת רבינו ז"ל שאינן חולקין לענין הדין וצ"ע:
+
+
+
+### Halakhah 14
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:14:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:14:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:14:1)
+
+
+**בור שחייבה עליו תורה וכו'.** פסק כשמואל (דף נ':) דהלכתא כוותיה בדיני.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:14:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:14:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:14:2)
+
+
+**ומה שכתב לפיכך אם היה עומק הבור כרחבו אין לו הבל.** מימרא שם פרק הפרה ובשלא נחבטה הפרה כמה שכתב הוא ז"ל דאי נחבטה כיון דקי"ל כשמואל ודאי מיחייב בכל גוונא וכן פירשו ז"ל:
+
+
+
+### Halakhah 15
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:15:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:15:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:15:1)
+
+
+**עשה תל גבוה ברה"ר וכו'.** גם זה כשמואל ושיעור העשרה טפחים דומיא דבור:
+
+
+
+### Halakhah 16
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:16:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:16:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:16:1)
+
+
+**אבל אם היתה פקחת ונפלה ביום ומתה וכו'.** משנה שם (דף נ"ב) וגמרא (דף נ"ה):
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:16:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:16:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:16:2)
+
+
+**וכן אם נפל לתוכו אדם ומת וכו'.** משנה שם:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:16:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:16:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:16:3)
+
+
+**ואם הוזק בו אדם או הבהמה הפקחת וכו'.** נזקי האדם ליחייב הם מפורשים בגמרא פ' המניח (בבא קמא דף ל"ג) ה״מ לענין קטלא אבל לענין נזקי האדם חייב אבל חיוב נזקי הבהמה הפקחת לא נתבאר בגמרא. ובהשגות א״א ובהמה הפקחת ביום למה ומה בין נזק למיתה לענין זה ע״כ. ול״נ שיצא דין זה לרבינו ממה שאמרו פ' המניח (בבא קמא דף כ"ז:) לפי שאין דרכן של בני אדם להתבונן בדרכים והביאה ז״ל פי״ג וסובר הרב ז״ל דכ״ש בהמה שאין בה דעת וכשמיעטו בהמה פקחת ביום לא מיעטוה אלא מן המיתה בדוקא שהפקחות מעיינות ונשמרות ממכשול גדול שיש בו סכנת נפשות אבל אינן שומרות עצמן בכל עת מן הנזקים ולפיכך חייב בעל הבור על נזקיהם שאין זה אונס, ואפשר שהרב רבינו אברהם ז״ל סבור שהאדם שהוא בעל מחשבה הוא שאינו מתבונן בדרכים אבל בהמה דרכה להתבונן והלכך ה״ל כאונס ופטור וכן פי' הרשב״א ז״ל:
+
+
+
+### Halakhah 17
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:17:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:17:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:17:1)
+
+
+**נפל לתוכו שור של פסולי המוקדשין וכו'.** מימרא פ' הפרה (דף נ"א) ובהשגות א"א אע"ג דפרקיה ע"כ. ונראה שיצא לו להר"א ז"ל מן הסוגיא שמיעטו בבור שור פסולי המוקדשין החייב בשור כדאיתא התם בהדיא ובשלא נפדו אפילו בשור פטור כמו שיתבאר בפרק זה ואף דעת רבינו כן הוא שהרי לא חילק:
+
+
+
+### Halakhah 18
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:18:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:18:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:18:1)
+
+
+**היה חופר בבור ונפלה הבהמה מקול החפירה וכו' נפל לפניו מקול החפירה חוץ לבור וכו'.** הלשון הנמצא בספרי רבינו הוא משובש משבוש המעתיקים והר"א ז"ל תיקן דבריו בהשגות ולא הגיע בידי הנוסחא המתוקנת בהשגות ועיקר הדברים מחלוקת דרב ושמואל פרק הפרה (דף נ"ג) ונחלקו המפרשים ז"ל בפסק הדין ואין הדברים הללו מצויין כדי להאריך בהם:
+
+
+
+### Halakhah 19
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:19:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:19:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:19:1)
+
+
+**שור שדחף בהמה וכו' עד אתה משלם לי.** הכל מבואר שם בברייתא ובמימרא ואליבא דר' נתן ופסק כמוהו משום דדיינא הוה ונחית לעומקא דדינא ותו דקיימא מתנית' כוותיה וכן כתוב בהלכות.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:19:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:19:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:19:2)
+
+
+**ומ"ש רבינו ז"ל אע"פ שהיא גדולה ופקחת כיון שנדחפה הרי היא כמי שנפלה בלילה.** כן פירש"י ז"ל וכן עיקר אע"פ שבעלי התוס' חולקים בדבר. **ומ"ש בשור פסולי המוקדשין שנגח שהוא פטור,** אינו קשה למ"ש פרק שמיני ופסולי המוקדשין יש בהן נזקין בין שהזיקו בין שהוזקו מפני שדבריו שם הם בשנפדו כמו שכתב שם שהרי יצא לפדיון וכאן בשלא נפדו וכן דעת כל המפרשים:
+
+
+
+### Halakhah 22
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 12:22:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:22:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/12:22:1)
+
+
+**מי שהיה חופר בור ברשות הרבים וכו'.** ברייתא הובאה פרק קמא דערכין (דף ו') ופסק כפשט הברייתא ואיתא ס״פ גט פשוט (בבא בתרא דף קע"ה:) והאוקימתות שנאמרו עליהם בגמ' הם אליבא דמ״ד מלוה על פה אינו גובה מן היורשין ואין הלכה כן כמו שיתבאר פי״א מהל' מלוה ולוה:
+
+
+
+## Chapter 13
+
+
+### Halakhah 1
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:1:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:1:1)
+
+
+**כלים שנפלו לבור ונשתברו בעל הבור וכו'.** מבואר במשנה שם פרק הפרה (דף נ"ב) ודלא כר"י דגמ' (דף נ"ג:):
+
+
+
+### Halakhah 3
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:3:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:3:1)
+
+
+(ב-ג)
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:3:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:3:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:3:2)
+
+
+**הבור מאבות נזיקין הוא.** פסק כשמואל דאמר פרק המניח (בבא קמא דף כ"ח) כולן מבור למדנו וכן פסק האלפס ז"ל:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:3:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:3:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:3:3)
+
+
+**כיצד המניח אבנו או סכינו וכו'.** מפורש שם דין אבנו וסכינו ומשאו.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:3:4
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:3:4](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:3:4)
+
+
+**ומה שכתב רבינו ואם הניחן ברשותו והפקיר וכו'.** פשוט הוא שאחר שיש לו דין בור הכל שוה:
+
+
+
+### Halakhah 4
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:4:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:4:1)
+
+
+**הכניס שורו לחצר בעל הבית שלא וכו'.** פ' הפרה (דף מ"ח) מימרא:
+
+
+
+### Halakhah 5
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:5:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:5:1)
+
+
+**המניח את הכד ברה"ר וכו'.** משנה בהמניח (דף כ"ו).
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:5:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:5:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:5:2)
+
+
+**ומ"ש רבינו ז"ל לפי שאין דרך בני אדם להתבונן בדרכים.** אוקימתא אמיתית שם.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:5:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:5:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:5:3)
+
+
+**ומ"ש ואפילו הפקיר הכד.** פסק כר"י וכן בהלכות:
+
+
+
+### Halakhah 6
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:6:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:6:1)
+
+
+**הניח את הכד במקום שיש לו רשות להניחה וכו'.** זה יצא לרבינו ממה שאמרו שם (דף כ"ז:) קרנא דעצירי היה דכיון דברשות עבדי הוה ליה לעיוני ומיזל. ופירש רבינו קרנא דבי עצורי קרנות של גיתות וכן פסקו בהלכות. ומ"מ אפילו באותן מקומות חייב רבינו אם היתה אפלה והדין עמו שהרי כך נראה מהסוגיא שם:
+
+
+
+### Halakhah 7
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:7:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:7:1)
+
+
+**נשברה כדו ברה"ר והוחלק אחר במימיה.** פירוש כגון שנתקל ומתוך כך נשברה כדו ופסק כר"י דאמר נתקל לא פושע הוא ולזה כתב רבינו לפי שהוא אנוס אבל אם שברה בכוונה ודאי חייב, ופסק זה כפסק ההלכות כר"י דמתניתין וכחכמים דברייתא והכין קי"ל דמפקיר נכסיו מתוך האונס פטור וחייב בדיני שמים מפורש בברייתא.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:7:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:7:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:7:2)
+
+
+**ומ"ש רבינו ואם נתכוון לזכות בחרסיה והוזק בהן אחר חייב.** מפורש שם ובהלכות:
+
+
+
+### Halakhah 8
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:8:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:8:1)
+
+
+**שני קדרין שהיו מהלכים בדרך זה אחר זה וכו'.** משנה שם (דף ל"א) ופסק כר"י דגמרא ופטור הכלים הוא מפני שכל תולדות בור כלים פטורין בו כמו שנתבאר:
+
+
+
+### Halakhah 10
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:10:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:10:1)
+
+
+**הקדרין והזגגין וכיוצא בהן וכו'.** גרסת רבינו ז"ל כגרסת ההלכות ורש"י ז"ל והיא הנכונה. **ומ"ש רבינו הראשון חייב בנזקי גופו של שני** בשהיה לו לעמוד ולא עמד דדוקא בשהזיק גופו אבל בשהזיק ממונו אפילו בגוף הראשון פטור שלא מצינו בור שחייב בו את הכלים כמו שנתבאר בסמוך ולזה כתב רבינו בנזקי גופו של שני. ועל מ"ש רבינו **ז"ל בין שהוזק במשאו** כתוב בהשגות א"א זהו תימה שהרי כתב הסוגיא כדעת ר"י כו' ההיא שעתא מיהת בורו של ראשון הוא וראשון פטור דהא לאו בורו הוא ומפקיר נזקי אונסים פטור ע"כ. ודבריו פשוטים שכשחייב רבינו במשא הראשון לא חייב אלא בשלא הפקירו שאם בשהפקיר משאו כבר נתבאר בפרק זה שנתקל אנוס הוא ונתבאר שמפקיר נכסיו מתוך האונס פטור וחיוב השני כשהוזק גוף השלישי בגופו הוא מפני שהיה לו לעמוד ולא עמד ודבריו ז"ל כדברי ההלכות:
+
+
+
+### Halakhah 11
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:11:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:11:1)
+
+
+**נפל הראשון והיה מוטל לרוחב הדרך ונתקל וכו'.** מפורש שם (דף ל"א:) ברייתא:
+
+
+
+### Halakhah 12
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:12:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:12:1)
+
+
+**השופך את המים בר"ה וכו'.** שם (דף ל') משנה.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:12:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:12:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:12:2)
+
+
+**ומ"ש ואם נטנפו כליו פטורין.** הוא כשמואל דגמ' ודלא כרב והטעם מפני שכל אלו הנזקין תולדות בור ולא מצינו בור שחייב בו את הכלים:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:12:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:12:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:12:3)
+
+
+**נבלעו המים בארץ ונשארה הארץ חלקה וכו'.** נ"ל שכוונת רבינו היא שאפי' נבלעו המים כל זמן שהארץ חלקה מחמתן חייב וההיא מימרא דרב דאמר קרקע עולם הזיקתהו והסוגיא שעליה דמוכחא דדוקא בשלא תמו מיא כולא דלא כשמואל ואע"ג דלא פליג התם בהדיא הא פליג לעיל וזהו שבהלכות לא הביאו הא דתמו מיא לפטורא. אך הר"א ז"ל כתב בהשגות שכוונת רבינו היא בשלא נבלעו המים וז"ל א"א פירוש שנעשית טיט וכו'. ואין פירושו מחוור אלא לא תמו מיא שנעשית הקרקע רפש וטיט ותמו מיא הוא שאין טיט וכן פי' רש"י ז"ל ודברי ההלכות לראיה שדעתם שאותה סוגיא דלא כהלכה:
+
+
+
+### Halakhah 13
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:13:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:13:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:13:1)
+
+
+**כל אלו שפותקין ביבותיהן וכו'.** ברייתא שם (דף ל') ואם הוזקו בהם כלים פטור כמו שנתבאר:
+
+
+
+### Halakhah 14
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:14:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:14:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:14:1)
+
+
+**לא יוציא אדם תבנו וקשו וכו'.** משנה וגמרא שעליה ופסק כרב דאמר התם כל הקודם בהם זכה בין בגופן בין בשבחן מ"ט קנסו גופן משום שבחן.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:14:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:14:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:14:2)
+
+
+**ומ"ש רבינו ואם קדם אדם וזכה בהן משעת הוצאה לרה"ר וכו'.** בעיא שם ולא איפשיטא:
+
+
+
+### Halakhah 15
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:15:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:15:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:15:1)
+
+
+**יש לכל אדם להוציא את הזבל ואת הגללים וכו'.** פסק כר' יהודה במה שאמר שבשעת הוצאת זבלים מותר להוציא ברה"ר ופסק דלא כוותיה בנזקין שר' יהודה היה פוטר כשהוזק בהם אדם ואנן קי"ל דחייב וכ"כ בהלכות.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:15:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:15:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:15:2)
+
+
+**ומ"ש רבינו ז"ל וחייבין על זה הגלל משום גזל.** מפורש שם בגמרא:
+
+
+
+### Halakhah 16
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:16:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:16:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:16:1)
+
+
+**אין שורין טיט ברה״ר.** משנה בב״מ פרק הבית והעליה (בבא מציעא דף קי"ח):
+
+
+
+### Halakhah 17
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:17:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:17:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:17:1)
+
+
+**הבונה ברה"ר וכו'.** פי' שאינו רשאי להשהות אבניו ברה"ר אלא תיכף להובאה לקובעה בבנין וכן מוכח שם בגמרא ודלא כרשב"ג דאמר מתקן הוא מלאכתו לפני שלשים יום מפני שדברי רשב"ג העמידום בגמ' בשיטה ואינה הלכה וכמ"ש בהלכות:
+
+
+
+### Halakhah 18
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:18:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:18:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:18:1)
+
+
+**החוצב שחצב אבן ונתנה לסתת וכו'.** ברייתא שם וחלוק השכירות וקבלנות שם. ופי' שאפי' בקבלנות כל זמן שנפלה מיד אדם אי זה שיהיה הוא חייב בנזקיה כיון שמידו נפלה וכולן פטורים אבל כשהונחה על גבי הדימוס ונפלה כיון שהם בקבלנות כולן חייבים אבל בשכירות האחרון חייב לפי שעליו לקובעה בבנין:
+
+
+
+### Halakhah 19
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:19:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:19:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:19:1)
+
+
+**הכותל והאילן שנפלו לרשות הרבים וכו'.** משנה שם (דף קי"ז:) והובאה פרק קמא בבבא קמא (דף ו':) ודברי רבינו הם כשהזיקו בשעת נפילה ולפיכך פטור אע"פ שהפקירן וכן מוכח שם מפני הטענה שכתב רבינו ז"ל אבל אם הוזק בהן לאחר נפילה ודאי אם הפקירן הוה ליה מפקיר נזקיו מתוך האונס ופטור ואם מתכוון לזכות בהן חייב כמו שנתבאר למעלה בדין נשבר כדו ונתכוון לזכות בחרסיה וזה ברור וכשהזיק בשעת נפילה שהוא פטור כתב הרשב"א ז"ל ודוקא כשבנאו כראוי אבל אם לא בנאו כראוי חייב והכין איתא בתוספתא דקתני נפל הכותל מחמת הזועות מחמת הרוח ומחמת הגשמים אם בנאו כדרכו פטור ואם לאו חייב עכ"ל:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:19:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:19:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:19:2)
+
+
+**וכמה הזמן וכו'.** מימרא שם בהבית והעליה (דף קי"ח):
+
+
+
+### Halakhah 20
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:20:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:20:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:20:1)
+
+
+**המצניע את הקוץ והזכוכית כו'.** משנה פ' המניח (בבא קמא דף ל') מימרא שם, ופי' הפריח שהוציא חוץ מרשותו:
+
+
+
+### Halakhah 21
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:21:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:21:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:21:1)
+
+
+**המצניע קוציו וזכוכיותיו בתוך הכותל של חבירו וכו'.** ברייתא מימרא שם:
+
+
+
+### Halakhah 22
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:22:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:22:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:22:1)
+
+
+**חסידים הראשונים וכו'.** ברייתא ומעשים שם:
+
+
+
+### Halakhah 23
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:23:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:23:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:23:1)
+
+
+**לא יסקל אדם מרשותו לרשות הרבים וכו'.** ברייתא פרק הפרה (דף נ':):
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:23:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:23:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:23:2)
+
+
+**אין עושין חלל תחת רשות הרבים וכו'.** משנה פרק חזקת הבתים (בבא בתרא דף ס') ופסק כחכמים. ודע שאף על פי שאינו רשאי לעשות כן לכתחילה אם עשה וכסה כראוי פטור כמו שנתבאר פרק י״ב. ופי' כראוי הוא במקום שהשוורים מצויין לעמוד בפני השוורים ואם מצויין שם גמלים כראוי לגמלים. ובירושלמי מפרש שאם עגלות מצויות שם עד שתהא עגלה מצויה טעונה מהלכת וטעונה אבנים והכל כלל רבינו פ' י״ב במלת כראוי:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:23:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:23:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:23:3)
+
+
+**והחופר בור לצורכי הרבים מותר וכו'.** ברייתא פרק הפרה (דף נ'):
+
+
+
+### Halakhah 24
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:24:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:24:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:24:1)
+
+
+**אין מוציאין זיזין וגזוזטראות לרה״ר וכו'.** משנה פרק חזקת הבתים (בבא בתרא דף ס') ומה שהתיר רבינו למעלה מגמל ורוכבו היא סברא כתובה בהלכות ולמדוה מדין אילן שהוא נוטה כמו שיתבאר בסמוך.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:24:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:24:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:24:2)
+
+
+**ומ"ש רבינו אבל אינו יכול להחזיר כתלים למקומן.** מימרא שם ופסק כר"י:
+
+
+
+### Halakhah 25
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:25:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:25:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:25:1)
+
+
+**לקח חצר וכו'.** מימרא ומשנה שם:
+
+
+
+### Halakhah 26
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:26:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:26:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:26:1)
+
+
+**אילן שהיה וכו'.** משנה סוף פרק לא יחפור (בבא בתרא דף כ"ז:) ופסק כת״ק:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:26:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:26:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:26:2)
+
+
+**ומניחין מקום פנוי וכו'.** מימרא במציעא בפ' המקבל (בבא מציעא דף ק"ז:).
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:26:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:26:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:26:3)
+
+
+**ומ"ש ואין מתרין בבעליו.** מבואר שם מכריז ר' אמי מלא כתפי נגדי בתרי עברי נהרא קוצו:
+
+
+
+### Halakhah 27
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 13:27:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:27:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/13:27:1)
+
+
+**מי שהיתה וכו' עד סוף הפרק.** משנה פרק המוכר פירות (בבא בתרא דף צ"ט:):
+
+
+
+## Chapter 14
+
+
+### Halakhah 1
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:1:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:1:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:1:1)
+
+
+**המדליק וכו'.** זה פשוט ומבואר פרק הכונס (בבא קמא דף ס"א):
+
+
+
+### Halakhah 2
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:2:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:2:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:2:1)
+
+
+**הרחיק וכו'.** מפורש שם במשנה ופסק כרבי שמעון דהכין איפסיקא הלכתא בגמ':
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:2:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:2:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:2:2)
+
+
+**וכן אם עברה נהר או שלולית וכו'.** ברייתא שם. ופי' ר"י שלולית אמת מים שמחלקת שלל לאגפיה. ונראה שדעת רבינו שכל כיוצא בזה אפי' בדליקה גדולה פטור:
+
+
+
+### Halakhah 3
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:3:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:3:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:3:1)
+
+
+**במה דברים אמורים באש הקודחת וכו'.** פירוש קודחת שאין שלהבת גדולה ופסק כרב דאמר הכין ודלא כשמואל משום דתניא כוותיה דרב שם:
+
+
+
+### Halakhah 4
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:4:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:4:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:4:1)
+
+
+**נפלה דליקה בחצרו וכו'.** מבואר פ' כיצד הרגל (דף כ"ג) בסוגיא דאשו משום חציו:
+
+
+
+### Halakhah 5
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:5:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:5:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:5:1)
+
+
+**השולח את הבעירה ביד חרש וכו'.** משנה פ' הכונס (בבא קמא דף נ"ט:):
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:5:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:5:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:5:2)
+
+
+**בד"א שמסר להן גחלת וכו'.** פסק כחזקיה דאמר הכין בגמ' משום דהוא רביה דר"י ותו דמשמע דר"ל קאי כוותיה והוי להו תרי לגבי חד וכ"פ הרי"ף ז"ל בהלכות וכתב שיש חולקים:
+
+
+
+### Halakhah 6
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:6:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:6:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:6:1)
+
+
+**שלח את הבעירה ביד פקח וכו'.** משנה שם.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:6:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:6:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:6:2)
+
+
+**ומ"ש רבינו אם הניח שומר לשמור את הבעירה השומר חייב.** יצא לו ז"ל מדין שאר המזיקין שהשומרין נכנסין תחת הבעלים:
+
+
+
+### Halakhah 7
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:7:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:7:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:7:1)
+
+
+**אחד הביא את האור ואחד הביא את העצים וכו'.** משנה שם. ופי' המביא את העצים חייב כגון שהובערו ברוח מצויה תמיד והראשון פטור לפי שלא עשה כלום:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:7:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:7:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:7:2)
+
+
+**בא אחר וליבה המלבה חייב וכו'.** משנה שם והטעם שכיון שלא היתה מתלבה מאליה הראשונים פטורין:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:7:3
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:7:3](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:7:3)
+
+
+**ליבתו רוח שאינה מצויה וכו'.** במשנה שם לבתו הרוח כולן פטורים ופירשו בירושלמי דוקא ברוח שאינה מצויה וכדברי רבינו ז"ל והוא מוכרח במקומות רבים מן המסכת וכ"כ ז"ל. ופירוש רוח שאינה מצויה תמיד הוא שאין העולם מתנהג בה תמיד אלא לפעמים אע"פ שהיא באה בעתים הרבה ואצ"ל רוח סערה שאינה נושבת אלא לעתים רחוקים וכן מפורש בירושלמי וכן עיקר. וכתב
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:7:4
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:7:4](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:7:4)
+
+
+**ז"ל וכולן פטורים.** דוקא בשלא היה הרוח ההוא מנשב בשעה שהאחרון עשה מעשה אבל אם היה מנשב באותה שעה הרי חזר כרוח מצויה וחייב:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:7:5
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:7:5](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:7:5)
+
+
+**ליבה וליבתו הרוח חייב וכו'.** בהשגות א"א ואיך לא הפליג וכו'. והייתי סבור לתרץ שדעת רבינו ז"ל היה לפסוק כאחת מן האוקימתות שנאמרו על זאת הברייתא (דף ס') דאביי ורבא ודר' זירא דלכולהו דברי רבינו ז"ל קיימין דאביי אמר התם כי בעינן בלבויו כדי ללבות ה"מ כגון שליבה מצד זה וליבתו הרוח מצד אחר פי' והלכו שני האשים ונתערבו ומפני זה בדוקא ואם לא היה בלבויו כדי ללבות פטור ורבא אמר התם דלהכי פטור כגון שליבה הרוח מצויה וליבתו הרוח ברוח שאינה מצויה פירוש שבשעה שהתחיל ללבות לא היה נושב אלא מצויה ולא היה בשניהם כדי ללבות ואח"כ ליבתו הרוח שאינה מצויה ומש"ה פטור ור' זירא אמר דצמרה צמורי פירוש שלא נפח ממש אלא בנשימה שחממה ומש"ה פטור ולפי אוקימתות אלו דברי רבינו כפשטן קיימין ויפסוק רבינו דלא כרב אשי דאמר התם דגרמא בנזקין וגרמא בנזקין פטור בכל גוונא אלא שקשה לי שרבינו ז"ל עצמו פסק פי"ח מהלכות שכנים כאוקימתא דרב אשי וכמו שאכתוב שם ומוכרח הוא וצל"ע:
+
+
+
+### Halakhah 8
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:8:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:8:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:8:1)
+
+
+**אש שיצאה ואכלה עצים או אבנים וכו'.** משנה שם:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:8:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:8:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:8:2)
+
+
+**אכלה גדיש וכיוצא בו וכו'.** זה מבואר במשנה ובגמ' שם באוקימתא דרבא ופסק רבינו כרבנן וכ"כ בהלכות:
+
+
+
+### Halakhah 9
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:9:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:9:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:9:1)
+
+
+**ומ"ש רבינו אבל המדליק בתוך שדה שלו ועברה לשדה חבירו פטור על הכלים הטמונין בגדיש וכו'.** פירוש אפי' מוריגין וכלי בקר. ופירוש מוריגין כלי מכלי עבודת השדה הם:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:9:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:9:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:9:2)
+
+
+**ומ"ש רבינו אבל משלם הוא שיעור מקום הכלים וכו'.** הוא כלל אף המדליק בתוך שדה של חבירו והיו בגדים וכלי זכוכית טמונין בגדיש שהוא פטור על הכלים וחייב לשלם שיעור מקומן, וזה פשוט:
+
+
+
+### Halakhah 10
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:10:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:10:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:10:1)
+
+
+המדליק בתוך שדה חבירו ויצאת האש וכו' והיה גדי כפות וכו' היה עבד כפות לו וכו'. משנה פ' הכונס (דף ס"א:) וז"ל היה גדי כפות לו ועבד סמוך לו ונשרף עמו חייב היה עבד כפות לו וגדי סמוך לו ונשרף עמו פטור.
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:10:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:10:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:10:2)
+
+
+**ועם מ"ש רבינו שכן דרך בני אדם לעשות בגדיש** עלה לי תירוץ לקושיא אחת שהיתה קשה לי בסדר המשנה ששם שנינו המדליק את הגדיש והיו בו כלים ודלקו ר' יהודה אומר ישלם וכו' ומודים חכמים לר' יהודה במדליק את הבירה וכו' והייתי תמה למה נשנית זאת הבבא דגדי כפות בין מחלוקת חכמים והודאתן. אבל מפני שחכמים מודים במוריגין וכלי בקר וכל שדרכו להיות בגדיש השמיענו התנא שאף הגדי דרכו להיות בגדיש וחייב עליו, זה עולה לי מדברי רבינו ז"ל וכן מצאתי אח"כ בתוס' בד"ה והיה גדי בשם רבינו תם ז"ל בפרק כיצד הרגל. ובהשגות על מה שכתב רבינו חייב א"א זה איני יודע מהו דהכא לאו בטמון איירי ע"כ. ונעלם מעיני ולא ידעתי מה אינו יודע שהפטור כשעבד כפות הוא משום דקים ליה בדרבה מיניה במיתת העבד שהיה כפות ולא היה יכול לברוח, וכן מוכרח הסוגיא שבפרק כיצד הרגל (דף כ"ב:) וכשאמר רבינו בגדי כפות ועבד סמוך חייב פירשו המפרשים ז"ל שאינו חייב אלא על הגדי ולא על העבד מפני שהיה לו לברוח וכן יש מי שפירש דגדי כפות ל"ד אלא אפילו סמוך חייב מפני שאינו בן דעת לברוח. ויש מי שפירש דוקא כפות וכן עיקר:
+
+
+
+### Halakhah 11
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:11:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:11:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:11:1)
+
+
+**המשאיל מקום לחבירו וכו' השאילו מקום להגדיש חיטים וכו'.** הכל מבואר בברייתא פרק הכונס (ס"ב):
+
+
+
+### Halakhah 12
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:12:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:12:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:12:1)
+
+
+**המדליק את הבירה של חבירו משלם וכו'.** משנה שם (דף ס"א) ודין השבועה במה שהוא אמוד מפורש בגמרא וכתוב בהלכות. וכבר נחלקו המפרשים ז"ל בגלוי אם היה מדליק טוען ברי לא היה כי אם כור חטים והלה טוען שני כורין ונודע שהדליק אלא שאין שם עדים כמה היו שיש מי שכתב שמשלם כור אחד ונשבע ונפטר כיון שהוא טוען ברי ויש מי שכתב שהלה נשבע ונוטל כדין הנגזל וכן עיקר:
+
+
+
+### Halakhah 13
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:13:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:13:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:13:1)
+
+
+**גמל שהוא טעון פשתן ועובר ברה״ר וכו'.** משנה פרק הכונס (בבא קמא דף ס"ב:).
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:13:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:13:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:13:2)
+
+
+**ומ"ש בין שעמדה וכו'.** הוא מתבאר פ' כיצד (דף כ"ב) ויש מי שפירש שמה שאמרו בעל הגמל חייב פירושו על מקום השלהבת הראשון נזק שלם ועל שאר הבירה חצי נזק דומה לכלב שנטל חררה שנתבאר דינו פ"ב אבל אם היתה מסכסכת כל הבירה חייב על כל הבירה נזק שלם, ופי' מסכסכת שהדליק כל הבירה בבת אחת ואז תהיה כולה במקום שלהבת הראשון ונתלו בזה אלו המפרשים בסוגיא האמורה פרק כיצד ודברי רבינו ז"ל משנה כפשטה:
+
+
+
+### Halakhah 14
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:14:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:14:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:14:1)
+
+
+**הכופף קמתו של חבירו וכו'.** ברייתא ר״פ הכונס (בבא קמא דף נ"ה נ"ו) וכבר נתבאר פירוש רוח שאינה מצויה ודוקא שאינה מצויה בעת הכפיפה ואחר כן נשבה אבל אם היתה מצויה באותה שעה אפילו בדיני אדם חייב וכמו שנתבאר למעלה בפרק זה:
+
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:14:2
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:14:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:14:2)
+
+
+**והטומן קמתו של חבירו וכו'.** שם בהכונס:
+
+
+
+### Halakhah 15
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:15:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:15:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:15:1)
+
+
+**אש שעברה והזיקה את האדם וכו'.** זה מבואר פרק כיצד הרגל (דף כ"ב) בפלוגתא דר"י ופסק כר"י דאמר אשו משום חציו. ואני תמה אחר שהוא ז"ל פוסק כר"י איך לא חלק בטמון כמו שחלקו שם הסוגיא דלא משכחינן לר"י טמון פטור אלא כשנפל גדר שלא מחמת דליקה והיה לו לגדור ולא גדרו ואולי שרבינו ז"ל מפרשה בפנים אחרות, ואפשר שדעתו ז"ל שאין להניח פשט המשניות והברייתות והמימרות שלא חלקו בטמון מפני הסוגיא ההיא:
+
+
+
+### Halakhah 16
+
+###### Maggid Mishneh on Mishneh Torah, Damages to Property 14:16:1
+
+[https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:16:1](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Damages%20to%20Property/r/14:16:1)
+
+
+**כל וכו'.** זה מבואר בפירקא קמא וכן בהלכות: **סליקו הלכות נזקי ממון בס"ד**
 
 
 
@@ -6485,7 +7148,7 @@ Version (He): ToratEmet (Segments: 450, License: unknown)
 [https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Divorce/r/10:3:2](https://torahapp.org/share/book/Maggid%20Mishneh%20on%20Mishneh%20Torah%2C%20Divorce/r/10:3:2)
 
 
-**וכן אם גירש וכו'.** **מ"ש שהיא מותרת לבעלה** הוא בישראל כמו שנתבאר ולא הוצרך לומר כן שהרי אפילו נתגרשה בגט גמור רשאי להחזירה כל זמן שלא נתקדשה לאחר וזה פשוט ולא כתבו רבינו אלא מפני שהיה רוצה לומר א"צ לחדש הנישואין וכו' וברור דבריו דודאי צריך הוא לקדשה שנית ולא מבעיא בגט פסול שהיא כפנויה מן התורה אלא אפילו בספק מגורשת הרי היא ספק פנויה ואין לה לעמוד תחתיו אלא בקידושין גמורים וזה פשוט ומתבאר מהרבה מקומות אבל הנישואין אין צריך לחדשה ולברך והטעם נראה שהוא כספק מגורשת ומפני שאין מברכין על הספקות כפי שטת רבינו בהלכות ברכות וכבר כתבתיה בספר זמנים בשני מקומות ואפי' במגורשת בגט פסול סובר הוא ז"ל שכיון שאינה פנויה גמורה אין לברך, וחדוש הכתובה כבר נתבאר פרק ט"ז מהלכות אישות שהמגרש את האשה והחזירה סתם על כתובתה הראשונה החזירה ומכל מקום סבור רבינו בגירושין גמורים שצריך הוא לחדש ולכתוב אבל בספק מגורשת כיון שלא היתה יכולה לגבות כתובתה אין צריך לחדשה והשוה לזה גט פסול, ונראה שאינה גובה בו כתובה שהרי אינה רשאה לינשא לאחר לכתחלה ולא קרינא ביה לכשתנשאי לאחר תטלי מה שכתוב ליכי:
+**וכן אם גירש וכו'. מ"ש שהיא מותרת לבעלה** הוא בישראל כמו שנתבאר ולא הוצרך לומר כן שהרי אפילו נתגרשה בגט גמור רשאי להחזירה כל זמן שלא נתקדשה לאחר וזה פשוט ולא כתבו רבינו אלא מפני שהיה רוצה לומר א"צ לחדש הנישואין וכו' וברור דבריו דודאי צריך הוא לקדשה שנית ולא מבעיא בגט פסול שהיא כפנויה מן התורה אלא אפילו בספק מגורשת הרי היא ספק פנויה ואין לה לעמוד תחתיו אלא בקידושין גמורים וזה פשוט ומתבאר מהרבה מקומות אבל הנישואין אין צריך לחדשה ולברך והטעם נראה שהוא כספק מגורשת ומפני שאין מברכין על הספקות כפי שטת רבינו בהלכות ברכות וכבר כתבתיה בספר זמנים בשני מקומות ואפי' במגורשת בגט פסול סובר הוא ז"ל שכיון שאינה פנויה גמורה אין לברך, וחדוש הכתובה כבר נתבאר פרק ט"ז מהלכות אישות שהמגרש את האשה והחזירה סתם על כתובתה הראשונה החזירה ומכל מקום סבור רבינו בגירושין גמורים שצריך הוא לחדש ולכתוב אבל בספק מגורשת כיון שלא היתה יכולה לגבות כתובתה אין צריך לחדשה והשוה לזה גט פסול, ונראה שאינה גובה בו כתובה שהרי אינה רשאה לינשא לאחר לכתחלה ולא קרינא ביה לכשתנשאי לאחר תטלי מה שכתוב ליכי:
 
 
 
@@ -46107,7 +46770,7 @@ Version (He): Friedberg Edition (Segments: 409, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sales/r/22:14:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Sales/r/22:14:1)
 
 
-**לפיכך המקנה לחבירו וכו'.**בבבא בתרא דף קמ"ז [ע"ב] אמר רב נחמן, שכיב מרע שאמר ידור פלוני בבית זה יאכל פלוני פירות דקל זה לא אמר כלום, עד שיאמר תנו בית זה לפלוני וידור בו תנו דקל זה לפלוני ויאכל פירותיו, ופירש רשב"ם ז"ל, שהדירה אין בה ממש להקנותה, ופירות דקל נמי אין אדם מקנה דבר שלא בא לעולם וכו', ע"כ. ורבינו מפרש לשתיהם משום דבר שאין בו ממש, וכן כתב להדיא בפרק י' דהלכות זכיה ומתנה שהדירה והאכילה וכיוצא בהם הרי הם כדיבור וכשינה שאין נקנין וכו', ע"כ. וקצת יש לתמוה על מהר"ש הלוי שהביא הרב כנסת הגדולה ז"ל חו"מ רי"ב בהגהת הב"י אות ב', שכתב דלכו"ע אכילה הוי דבר שאין בו ממש, דהא להרשב"ם ז"ל שהזכרנו ע"כ אכילה הוי דבר שיש בו ממש, דאל"כ למה פירשה בדבר שלא בא לעולם, ונדחק בדברי רב נחמן דנקט שתיהם בשוה ופירשם ז"ל חדא לדבר שאין בו ממש וחדא לענין דבר שלא בא לעולם, ומהרשד"ם ז"ל בחו"מ סי' שכ"ג דקדק בדברי רבינו דלמה לא עירב אכילת פירות ודירת הבית עם הנך דלעיל, ולא עוד אלא דתני לפיכך וכו', דנראה כאילו לא הוזכרו אכילת פירות ודירת הבית בהדיא בגמרא והלא מימרא דרב נחמן מבוארת בגמרא וכו' עכ"ל, ואחרי המחילה הראויה מכבוד רבנותו ז"ל, כוונת רבינו מבוארת מתוך לשונו שנתכוון לעשות הקדמה לדין והביא דרך משל ריח התפוח או טעם הדבש או עין הבדולח שברור וידוע שאין ממש בדברים אלו בעולם, ושוב כתב לפיכך שהוא הדין שהוזכר בגמרא, ולזה נתכוון בתיבת לפיכך כלומר כשם שאין ממש באלו, כך אלו אין בהם, ודלא כסברת רשד"ם ז"ל כמו שכתבנו.
+**לפיכך המקנה לחבירו וכו'.** בבבא בתרא דף קמ"ז [ע"ב] אמר רב נחמן, שכיב מרע שאמר ידור פלוני בבית זה יאכל פלוני פירות דקל זה לא אמר כלום, עד שיאמר תנו בית זה לפלוני וידור בו תנו דקל זה לפלוני ויאכל פירותיו, ופירש רשב"ם ז"ל, שהדירה אין בה ממש להקנותה, ופירות דקל נמי אין אדם מקנה דבר שלא בא לעולם וכו', ע"כ. ורבינו מפרש לשתיהם משום דבר שאין בו ממש, וכן כתב להדיא בפרק י' דהלכות זכיה ומתנה שהדירה והאכילה וכיוצא בהם הרי הם כדיבור וכשינה שאין נקנין וכו', ע"כ. וקצת יש לתמוה על מהר"ש הלוי שהביא הרב כנסת הגדולה ז"ל חו"מ רי"ב בהגהת הב"י אות ב', שכתב דלכו"ע אכילה הוי דבר שאין בו ממש, דהא להרשב"ם ז"ל שהזכרנו ע"כ אכילה הוי דבר שיש בו ממש, דאל"כ למה פירשה בדבר שלא בא לעולם, ונדחק בדברי רב נחמן דנקט שתיהם בשוה ופירשם ז"ל חדא לדבר שאין בו ממש וחדא לענין דבר שלא בא לעולם, ומהרשד"ם ז"ל בחו"מ סי' שכ"ג דקדק בדברי רבינו דלמה לא עירב אכילת פירות ודירת הבית עם הנך דלעיל, ולא עוד אלא דתני לפיכך וכו', דנראה כאילו לא הוזכרו אכילת פירות ודירת הבית בהדיא בגמרא והלא מימרא דרב נחמן מבוארת בגמרא וכו' עכ"ל, ואחרי המחילה הראויה מכבוד רבנותו ז"ל, כוונת רבינו מבוארת מתוך לשונו שנתכוון לעשות הקדמה לדין והביא דרך משל ריח התפוח או טעם הדבש או עין הבדולח שברור וידוע שאין ממש בדברים אלו בעולם, ושוב כתב לפיכך שהוא הדין שהוזכר בגמרא, ולזה נתכוון בתיבת לפיכך כלומר כשם שאין ממש באלו, כך אלו אין בהם, ודלא כסברת רשד"ם ז"ל כמו שכתבנו.
 
 
 
@@ -47280,7 +47943,7 @@ Version (He): Friedberg Edition (Segments: 142, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/1:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/1:2:2)
 
 
-**וראיתי**להרב דינא דחיי ז"ל עשין ע"ה דף פ"ה, שגם הוא הקשה קצת ממה שהקשינו על רש"י ז"ל, ותירץ דסבירא ליה דתרי פעמים כתיב בפרשת גואל הדם הוא ימית את הרוצח בפגעו בו, אם אינו ענין למזיד תנהו ענין לשוגג וכו', עיי"ש, ואחרי המחילה הראויה מלבד שעדיין קשה כל מה שהקשינו, איך יאמרו הסמ"ג ורש"י ז"ל אם אינו ענין שלא הוזכר בתלמוד, ותו דכיון שהפסוק הראשון כתוב בסתמא, ואם בכלי ברזל וכו', ואם באבן יד וכו', או בכלי עץ יד וכו', גואל הדם הוא ימית את הרוצח בפגעו בו הוא ימיתנו, הרי שלא נתבאר בפסוק אם במזיד אם בשוגג, ושוב כתיב ואם בשנאה יהדפנו וכו', או באיבה הכהו בידו וימות מות יומת המכה, רוצח הוא, גואל הדם ימית את הרוצח בפגעו בו, ומדכתיב ואם בשנאה או באיבה, משמע ודאי דמזיד גמור קאמר, ואיך נאמר דאם אינו ענין וכו', ותו דיתכן זדון בלא שנאה ואיבה כידוע, אבל שנאה ואיבה מוכרח שהוא זדון.
+**וראיתי** להרב דינא דחיי ז"ל עשין ע"ה דף פ"ה, שגם הוא הקשה קצת ממה שהקשינו על רש"י ז"ל, ותירץ דסבירא ליה דתרי פעמים כתיב בפרשת גואל הדם הוא ימית את הרוצח בפגעו בו, אם אינו ענין למזיד תנהו ענין לשוגג וכו', עיי"ש, ואחרי המחילה הראויה מלבד שעדיין קשה כל מה שהקשינו, איך יאמרו הסמ"ג ורש"י ז"ל אם אינו ענין שלא הוזכר בתלמוד, ותו דכיון שהפסוק הראשון כתוב בסתמא, ואם בכלי ברזל וכו', ואם באבן יד וכו', או בכלי עץ יד וכו', גואל הדם הוא ימית את הרוצח בפגעו בו הוא ימיתנו, הרי שלא נתבאר בפסוק אם במזיד אם בשוגג, ושוב כתיב ואם בשנאה יהדפנו וכו', או באיבה הכהו בידו וימות מות יומת המכה, רוצח הוא, גואל הדם ימית את הרוצח בפגעו בו, ומדכתיב ואם בשנאה או באיבה, משמע ודאי דמזיד גמור קאמר, ואיך נאמר דאם אינו ענין וכו', ותו דיתכן זדון בלא שנאה ואיבה כידוע, אבל שנאה ואיבה מוכרח שהוא זדון.
 
 
 ###### Maaseh Rokeach on Murderer and the Preservation of Life 1:2:3
@@ -47288,7 +47951,7 @@ Version (He): Friedberg Edition (Segments: 142, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/1:2:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/1:2:3)
 
 
-**ועוד**במה שנתקשה הרב שם בדברי הסמ"ג בלאוין קס"ה, שכתב, רוצח שהרג בזדון אין ממיתין אותו בעדים עד שיבואו לבית דין וידינוהו למיתה, שנאמר ולא ימות הרוצח עד עמדו וכו', ע"כ. ודקדק עליו שלא הזכיר שכשדנוהו למיתה, שמצוה ביד גואל הדם להרגו, מפני שרצה להבין בדברי רבינו שכתב מצוה ביד גואל הדם וכו', דכוונתו דאע"ג דבשאר חייבי מיתות העדים ממיתים אותם, כדכתיב יד העדים וגו', מכל מקום ברוצח מצוה ביד גואל הדם וכו', והרואה יראה שזה דבר חדש שלא נמצא בכל התורה כולה, ולא נתבאר בפסוק ולא בגמרא, וכל כי האי הוי ליה לבארו להדיא, גם בהלכות סנהדרין כשכתב רבינו דין יד העדים וכו', הוי ליה לכתוב חוץ מרוצח, ואדרבה מצינו בדברי רבינו פרק י"ג דהלכות סנהדרין שכתב בכל חייבי מיתה, ועדיו הם ההורגים אותו בכל מיתה שיתחייב בה, ורוצח שלא הרגוהו עדיו חייבים להמיתו ביד כל אדם ע"כ, וכן כתב שם פרק י"ד דין ח' עיי"ש, הרי שלא הזכיר גואל הדם כלל מפני שהיתר ההריגה לגואל הדם אינו אלא בלא נתחייב מיתת בית דין, כגון בזדון ואין שם עדים, או אפילו בעדים ואין שם התראה בכל פרטיה בעדים והתראות וקודם שבא לבית דין כפשטיה דקרא, ובהא כו"ע מודו דמצוה ביד גואל הדם, ולזה נתכוון גם הכסף משנה ז"ל, שהביא מהספרי פן ירדוף גואל הדם מצוה ביד גואל הדם לרדוף, דהיינו בלא נתחייב מיתה בבית דין, ופלוגתא דרבי יוסי הגלילי ור' עקיבא אינה אלא ביצא חוץ לתחום עיר מקלטו, דהיינו אחר שיצא מבי"ד לחיוב גלות, ופלוגתייהו בלישנא דקרא ומצא אותו גואל הדם מחוץ לגבול עיר מקלטו ורצח וכו', ופסק רבינו כר' עקיבא לקמן פרק ה' דין י' דאם יצא חוץ לתחום בזדון הרי התיר עצמו למיתה, ורשות לגואל הדם להרגו.
+**ועוד** במה שנתקשה הרב שם בדברי הסמ"ג בלאוין קס"ה, שכתב, רוצח שהרג בזדון אין ממיתין אותו בעדים עד שיבואו לבית דין וידינוהו למיתה, שנאמר ולא ימות הרוצח עד עמדו וכו', ע"כ. ודקדק עליו שלא הזכיר שכשדנוהו למיתה, שמצוה ביד גואל הדם להרגו, מפני שרצה להבין בדברי רבינו שכתב מצוה ביד גואל הדם וכו', דכוונתו דאע"ג דבשאר חייבי מיתות העדים ממיתים אותם, כדכתיב יד העדים וגו', מכל מקום ברוצח מצוה ביד גואל הדם וכו', והרואה יראה שזה דבר חדש שלא נמצא בכל התורה כולה, ולא נתבאר בפסוק ולא בגמרא, וכל כי האי הוי ליה לבארו להדיא, גם בהלכות סנהדרין כשכתב רבינו דין יד העדים וכו', הוי ליה לכתוב חוץ מרוצח, ואדרבה מצינו בדברי רבינו פרק י"ג דהלכות סנהדרין שכתב בכל חייבי מיתה, ועדיו הם ההורגים אותו בכל מיתה שיתחייב בה, ורוצח שלא הרגוהו עדיו חייבים להמיתו ביד כל אדם ע"כ, וכן כתב שם פרק י"ד דין ח' עיי"ש, הרי שלא הזכיר גואל הדם כלל מפני שהיתר ההריגה לגואל הדם אינו אלא בלא נתחייב מיתת בית דין, כגון בזדון ואין שם עדים, או אפילו בעדים ואין שם התראה בכל פרטיה בעדים והתראות וקודם שבא לבית דין כפשטיה דקרא, ובהא כו"ע מודו דמצוה ביד גואל הדם, ולזה נתכוון גם הכסף משנה ז"ל, שהביא מהספרי פן ירדוף גואל הדם מצוה ביד גואל הדם לרדוף, דהיינו בלא נתחייב מיתה בבית דין, ופלוגתא דרבי יוסי הגלילי ור' עקיבא אינה אלא ביצא חוץ לתחום עיר מקלטו, דהיינו אחר שיצא מבי"ד לחיוב גלות, ופלוגתייהו בלישנא דקרא ומצא אותו גואל הדם מחוץ לגבול עיר מקלטו ורצח וכו', ופסק רבינו כר' עקיבא לקמן פרק ה' דין י' דאם יצא חוץ לתחום בזדון הרי התיר עצמו למיתה, ורשות לגואל הדם להרגו.
 
 
 ###### Maaseh Rokeach on Murderer and the Preservation of Life 1:2:4
@@ -47296,7 +47959,7 @@ Version (He): Friedberg Edition (Segments: 142, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/1:2:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/1:2:4)
 
 
-**ומעתה**מאי דתנן במתניתין וברייתא התם ופסקו רבינו שם בתחילה, אחד שוגג ואחד מזיד מקדימין לערי המקלט, ובית דין מביאין אותו משם ודנין אותו שנאמר ושלחו זקני עירו וכו', מי שנתחייב מיתה ממיתין אותו שנאמר ונתנו אותו ביד גואל הדם, מי שנפטר פוטרין אותו שנאמר והצילו העדה את הרוצח מיד גואל הדם, מי שנתחייב גלות מחזירין אותו למקומו וכו', מה שכתב מי שנתחייב מיתה הכוונה שהרג במזיד בראיה ברורה דלא רמיא על הבית דין להמיתו ע"י גואל הדם, דאילו היו שם עדים והתראה כדינו אין שייך ערי מקלט ולא גואל הדם דהבית דין ימיתוהו ע"י העדים, כדכתיב יד העדים תהיה בו בראשונה וכו', ומי שנפטר דהיינו שההריגה היתה באונס, כדכתיב בקרא ונדחה ידו בגרזן וכו', פוטרין אותו וצריך להצילו מיד גואל הדם ולהשיבו לערי מקלט מחמתו, ואם הרג בשוגג אז נתחייב גלות ומחזירין אותו לעיר מקלטו, דאין לומר בהרג בזדון דגולה דהרי בראש אותו פרק כתב רבינו, כל ההורג בשגגה גולה וכו', דמשמע דוקא בשגגה ולא בזדון, וכן נראה האמת שהרי כמה פסוקים נאמרו ברוצחים, ומכה איש ומת מות יומת, ואיש כי יכה כל נפש אדם מות יומת וכו', והתם ודאי היינו ע"י עדים והתראה, ויד העדים וכו', משא"כ ענין גואל הדם כי יחם לבבו, מחלקינן בין שוגג למזיד, ותו לא, אכן יש לגמגם בזה מדין הכיפה דתנן פרק אלו הן הנשרפין, ופסקו רבינו לקמן פרק ד' דין ח', ההורג בפני עדים בלא התראה, או שהוכחשו העדים בבדיקות ולא הוכחשו בחקירות מכניסין אותם לכיפה וכו', וכן כתב פרק י"ח דהלכות סנהדרין דין ד', דמשמע דאין מוסרין אותו ביד גואל הדם אלא א"כ נתחייב מיתת בית דין בעדים והתראה, וכיון שכן חזרנו לדברי הרב דינא דחיי ז"ל, וההיא דפרק י"ג דהלכות סנהדרין צריך לומר דבאין שם גואל הדם היא או שלא רצה להרגו, וצ"ע.
+**ומעתה** מאי דתנן במתניתין וברייתא התם ופסקו רבינו שם בתחילה, אחד שוגג ואחד מזיד מקדימין לערי המקלט, ובית דין מביאין אותו משם ודנין אותו שנאמר ושלחו זקני עירו וכו', מי שנתחייב מיתה ממיתין אותו שנאמר ונתנו אותו ביד גואל הדם, מי שנפטר פוטרין אותו שנאמר והצילו העדה את הרוצח מיד גואל הדם, מי שנתחייב גלות מחזירין אותו למקומו וכו', מה שכתב מי שנתחייב מיתה הכוונה שהרג במזיד בראיה ברורה דלא רמיא על הבית דין להמיתו ע"י גואל הדם, דאילו היו שם עדים והתראה כדינו אין שייך ערי מקלט ולא גואל הדם דהבית דין ימיתוהו ע"י העדים, כדכתיב יד העדים תהיה בו בראשונה וכו', ומי שנפטר דהיינו שההריגה היתה באונס, כדכתיב בקרא ונדחה ידו בגרזן וכו', פוטרין אותו וצריך להצילו מיד גואל הדם ולהשיבו לערי מקלט מחמתו, ואם הרג בשוגג אז נתחייב גלות ומחזירין אותו לעיר מקלטו, דאין לומר בהרג בזדון דגולה דהרי בראש אותו פרק כתב רבינו, כל ההורג בשגגה גולה וכו', דמשמע דוקא בשגגה ולא בזדון, וכן נראה האמת שהרי כמה פסוקים נאמרו ברוצחים, ומכה איש ומת מות יומת, ואיש כי יכה כל נפש אדם מות יומת וכו', והתם ודאי היינו ע"י עדים והתראה, ויד העדים וכו', משא"כ ענין גואל הדם כי יחם לבבו, מחלקינן בין שוגג למזיד, ותו לא, אכן יש לגמגם בזה מדין הכיפה דתנן פרק אלו הן הנשרפין, ופסקו רבינו לקמן פרק ד' דין ח', ההורג בפני עדים בלא התראה, או שהוכחשו העדים בבדיקות ולא הוכחשו בחקירות מכניסין אותם לכיפה וכו', וכן כתב פרק י"ח דהלכות סנהדרין דין ד', דמשמע דאין מוסרין אותו ביד גואל הדם אלא א"כ נתחייב מיתת בית דין בעדים והתראה, וכיון שכן חזרנו לדברי הרב דינא דחיי ז"ל, וההיא דפרק י"ג דהלכות סנהדרין צריך לומר דבאין שם גואל הדם היא או שלא רצה להרגו, וצ"ע.
 
 
 
@@ -47375,7 +48038,7 @@ Version (He): Friedberg Edition (Segments: 142, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/1:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/1:11:2)
 
 
-**מתוך**ריסי עיני כבודו נראה שדברי התוס' דף ל"ה וע"ג הביאוהו לידי ספק זה, אך לענ"ד הדבר מבואר הרבה שהרי בפרק בן סורר ומורה (סנהדרין דף ע"ד) [ע"א] השוו נערה מאורסה לרוצח, מה רוצח יהרג ולא יעבור, אף נערה מאורסה תהרג ולא תעבור, וכי היכי דרוצח ניתן להצילו בנפשו, אף בשבת, הכי נמי רודף אחר נערה מאורסה ניתן להצילה בנפשו, אפילו בשבת, תדע שאמרו שם, אמר רבי יוחנן משום רב שמעון בן יהוצדק נמנו וגמרו בעליית בית נתזא בלוד כל עבירות שבתורה אם אומרים לו לאדם עבור ואל תהרג יעבור ואל יהרג, חוץ מע"ז וגילוי עריות ושפיכות דמים, ופסקו רבינו פרק ה' דיסודי התורה, ושם ביאר רבינו כגון שאנסו לבנות ביתו בשבת וכו', דיעבור ואל יהרג, נמצא דגילוי עריות חמיר משבת, וכיון שכן חל עלינו חובת ביעור נפשו של הרודף אפילו בשבת כיון שקיל לגביה, וההיא שהביא המשנה למלך מהתוס' דף ע"ג, שאני דההיא דמיעוט שבת דאין מצילין בנפשו של מחלל שבת, דודאי לא יחלל זה שבת בשביל חבירו שרוצה לחלל שבת, משא"כ בעריות דחמירי משבת לענין זה פשיטא ודאי דמצילין אפילו בשבת לכו"ע, ודע שראיתי להשיירי כנסת הגדולה ז"ל או"ח סי' שכ"ט בהגהת הטור אות ג', שכתב, וזה לשונו: הרודף את חבירו להרגו יראה שניתן להצילו אפי' בשבת הרב המאירי ז"ל, ע"כ. וכן כתב בחו"מ סי' תכ"ה, ותמיהא מלתא איך כתב לשון יראה דנראה דסברא דנפשיה קאמר, הלא ברייתא ערוכה היא בפרק בן סורר ומורה, תנו רבנן אין לו דמים בין בחול בין בשבת, ופסקה רבינו פרק ט' דהלכות גניבה [הל' ז'], וידוע דכל עצמו של בא במחתרת שהתירה תורה דמו אינו אלא מפני שהוא רודף, והבא להרגך וכו'.
+**מתוך** ריסי עיני כבודו נראה שדברי התוס' דף ל"ה וע"ג הביאוהו לידי ספק זה, אך לענ"ד הדבר מבואר הרבה שהרי בפרק בן סורר ומורה (סנהדרין דף ע"ד) [ע"א] השוו נערה מאורסה לרוצח, מה רוצח יהרג ולא יעבור, אף נערה מאורסה תהרג ולא תעבור, וכי היכי דרוצח ניתן להצילו בנפשו, אף בשבת, הכי נמי רודף אחר נערה מאורסה ניתן להצילה בנפשו, אפילו בשבת, תדע שאמרו שם, אמר רבי יוחנן משום רב שמעון בן יהוצדק נמנו וגמרו בעליית בית נתזא בלוד כל עבירות שבתורה אם אומרים לו לאדם עבור ואל תהרג יעבור ואל יהרג, חוץ מע"ז וגילוי עריות ושפיכות דמים, ופסקו רבינו פרק ה' דיסודי התורה, ושם ביאר רבינו כגון שאנסו לבנות ביתו בשבת וכו', דיעבור ואל יהרג, נמצא דגילוי עריות חמיר משבת, וכיון שכן חל עלינו חובת ביעור נפשו של הרודף אפילו בשבת כיון שקיל לגביה, וההיא שהביא המשנה למלך מהתוס' דף ע"ג, שאני דההיא דמיעוט שבת דאין מצילין בנפשו של מחלל שבת, דודאי לא יחלל זה שבת בשביל חבירו שרוצה לחלל שבת, משא"כ בעריות דחמירי משבת לענין זה פשיטא ודאי דמצילין אפילו בשבת לכו"ע, ודע שראיתי להשיירי כנסת הגדולה ז"ל או"ח סי' שכ"ט בהגהת הטור אות ג', שכתב, וזה לשונו: הרודף את חבירו להרגו יראה שניתן להצילו אפי' בשבת הרב המאירי ז"ל, ע"כ. וכן כתב בחו"מ סי' תכ"ה, ותמיהא מלתא איך כתב לשון יראה דנראה דסברא דנפשיה קאמר, הלא ברייתא ערוכה היא בפרק בן סורר ומורה, תנו רבנן אין לו דמים בין בחול בין בשבת, ופסקה רבינו פרק ט' דהלכות גניבה [הל' ז'], וידוע דכל עצמו של בא במחתרת שהתירה תורה דמו אינו אלא מפני שהוא רודף, והבא להרגך וכו'.
 
 
 
@@ -47394,7 +48057,7 @@ Version (He): Friedberg Edition (Segments: 142, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/1:13:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/1:13:2)
 
 
-**וראיתי**להראב"ד ז"ל פרק ט' דהלכות מלכים דין ד', דאמה שכתב רבינו בבן נח דבכי הא נהרג עליו משא"כ בישראל, השיג על רבינו דקשיא ליה אבנר ע"כ, נראה שכוונתו שהבין בדברי רבינו דבישראל פטור לגמרי, דומיא דעובר במעי אמו והורג טריפה וכו', שכתב שם, ולכך השיג עליו שם, וכאן שתק מפני שכאן חייבו דיש במשמעותו דגואל הדם הוא ימיתנו, משא"כ אם נפרש שהראב"ד ז"ל דההיא דאבנר מיתת בית דין קאמר, וכדאמרינן התם שדנו דין סנהדרין, יקשה דלמה לא השיגו כאן, וזו נראית כוונת הטור ז"ל חו"מ סי' תכ"ה שהקשה על רבינו דלמה אין בית דין ממיתין אותו, משום דסבירא ליה דההיא דר' יונתן בן שאול נהרג בבית דין קאמר וראיה מאבנר שדנו דין סנהדרין, והרב בית יוסף ז"ל שם בבדק הבית כתב דאין שייך התראה במציל עצמו, וכמו שכתב כאן, והמשנה למלך ז"ל כתב עליו והדבר צריך תלמוד עיי"ש, ונראה פשוט דבהא הוא דפליגי, דלדעת הטור נתחייב מיתת בית דין, ולדעת רבינו כיון דאין שייך התראה אין כאן מיתת בית דין, ודנו בסנהדרין דקאמר היינו מחמת טענותיו ודבריו כאילו נתחייב ע"פ סנהדרין, וע"פ מה שכתבתי בכוונת הראב"ד ז"ל אין צורך לכל מה שכתב הכסף משנה ז"ל שם, ומפני שזכיתי לכוין כדברי המשנה למלך והרב ב"ח ז"ל לא אאריך עיין עליהם.
+**וראיתי** להראב"ד ז"ל פרק ט' דהלכות מלכים דין ד', דאמה שכתב רבינו בבן נח דבכי הא נהרג עליו משא"כ בישראל, השיג על רבינו דקשיא ליה אבנר ע"כ, נראה שכוונתו שהבין בדברי רבינו דבישראל פטור לגמרי, דומיא דעובר במעי אמו והורג טריפה וכו', שכתב שם, ולכך השיג עליו שם, וכאן שתק מפני שכאן חייבו דיש במשמעותו דגואל הדם הוא ימיתנו, משא"כ אם נפרש שהראב"ד ז"ל דההיא דאבנר מיתת בית דין קאמר, וכדאמרינן התם שדנו דין סנהדרין, יקשה דלמה לא השיגו כאן, וזו נראית כוונת הטור ז"ל חו"מ סי' תכ"ה שהקשה על רבינו דלמה אין בית דין ממיתין אותו, משום דסבירא ליה דההיא דר' יונתן בן שאול נהרג בבית דין קאמר וראיה מאבנר שדנו דין סנהדרין, והרב בית יוסף ז"ל שם בבדק הבית כתב דאין שייך התראה במציל עצמו, וכמו שכתב כאן, והמשנה למלך ז"ל כתב עליו והדבר צריך תלמוד עיי"ש, ונראה פשוט דבהא הוא דפליגי, דלדעת הטור נתחייב מיתת בית דין, ולדעת רבינו כיון דאין שייך התראה אין כאן מיתת בית דין, ודנו בסנהדרין דקאמר היינו מחמת טענותיו ודבריו כאילו נתחייב ע"פ סנהדרין, וע"פ מה שכתבתי בכוונת הראב"ד ז"ל אין צורך לכל מה שכתב הכסף משנה ז"ל שם, ומפני שזכיתי לכוין כדברי המשנה למלך והרב ב"ח ז"ל לא אאריך עיין עליהם.
 
 
 
@@ -47438,7 +48101,7 @@ Version (He): Friedberg Edition (Segments: 142, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/2:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/2:2:2)
 
 
-**והנה**יש לדקדק דרבינו העתיק שוכר או שולח עבדיו, משמע דמפרש שלוחו דאיפליגו ביה תנא קמא ושמאי בעבדו שהוא שכור וכפוף תחתיו, וממנו למד דהוא הדין לשוכר, משמע משום דעביד בידים הוא דמחייב מיתה בידי שמים, אבל לא שכר אלא בדברים בעלמא לא מחייב אפילו בידי שמים, וזו היא דעת הריטב"א שהביא המשנה למלך ז"ל, וכן נראה מדברי התוס' פרק הכונס (בבא קמא דף נ"ו), שכתבו דדוקא שוכר אבל אמר פטור מדיני שמים עיי"ש, אלא שראיתי להש"ך ז"ל חו"מ סי' ל"ב, שהקשה על התוס' מהך סוגיא דהאומר לשלוחו מתמה בגמרא מכלל דתנא קמא סבר אפילו בדיני שמים נמי פטור, ומשני דינא רבה וכו', ופירש רש"י עונש גדול ועונש קטן, ואפשר ליישב דבריהם בדוחק ע"כ, ואחרי המחילה הראויה לא ידענא מאי קשיא ליה על התוס' מהך סוגיין, דהרי דברי התוס' אינן אלא בדיני ממונות כדאיתא התם, תניא אמר ר' יהושע השוכר עידי שקר להעיד וכו', ובהא הוא דחילקו התוס' בין שוכר לאומר, ונסתייעו ממתניתין דשלח ביד פקח הפקח חייב, דמשמע דשולח פטור אף מדיני שמים, משא"כ בדיני נפשות דחמירי בהא לא איירו התוס' כלל, ותדע דאל"כ תקשי לתנא קמא ולשמאי מהך מתניתין, ואם תאמר דפליגא מכל מקום מאי קמתמה תלמודא אתנא קמא, מכלל דלרבנן אפילו בידי שמים נמי פטור, ולימא ליה דהיינו כפשטא דמתניתין דשלח ביד פקח, אלא ודאי דשאני דיני נפשות דחמירי ואפילו בדיבור מחייב בדינא רבה וזוטא.
+**והנה** יש לדקדק דרבינו העתיק שוכר או שולח עבדיו, משמע דמפרש שלוחו דאיפליגו ביה תנא קמא ושמאי בעבדו שהוא שכור וכפוף תחתיו, וממנו למד דהוא הדין לשוכר, משמע משום דעביד בידים הוא דמחייב מיתה בידי שמים, אבל לא שכר אלא בדברים בעלמא לא מחייב אפילו בידי שמים, וזו היא דעת הריטב"א שהביא המשנה למלך ז"ל, וכן נראה מדברי התוס' פרק הכונס (בבא קמא דף נ"ו), שכתבו דדוקא שוכר אבל אמר פטור מדיני שמים עיי"ש, אלא שראיתי להש"ך ז"ל חו"מ סי' ל"ב, שהקשה על התוס' מהך סוגיא דהאומר לשלוחו מתמה בגמרא מכלל דתנא קמא סבר אפילו בדיני שמים נמי פטור, ומשני דינא רבה וכו', ופירש רש"י עונש גדול ועונש קטן, ואפשר ליישב דבריהם בדוחק ע"כ, ואחרי המחילה הראויה לא ידענא מאי קשיא ליה על התוס' מהך סוגיין, דהרי דברי התוס' אינן אלא בדיני ממונות כדאיתא התם, תניא אמר ר' יהושע השוכר עידי שקר להעיד וכו', ובהא הוא דחילקו התוס' בין שוכר לאומר, ונסתייעו ממתניתין דשלח ביד פקח הפקח חייב, דמשמע דשולח פטור אף מדיני שמים, משא"כ בדיני נפשות דחמירי בהא לא איירו התוס' כלל, ותדע דאל"כ תקשי לתנא קמא ולשמאי מהך מתניתין, ואם תאמר דפליגא מכל מקום מאי קמתמה תלמודא אתנא קמא, מכלל דלרבנן אפילו בידי שמים נמי פטור, ולימא ליה דהיינו כפשטא דמתניתין דשלח ביד פקח, אלא ודאי דשאני דיני נפשות דחמירי ואפילו בדיבור מחייב בדינא רבה וזוטא.
 
 
 ###### Maaseh Rokeach on Murderer and the Preservation of Life 2:2:3
@@ -47446,7 +48109,7 @@ Version (He): Friedberg Edition (Segments: 142, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/2:2:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/2:2:3)
 
 
-**גם**מה שכתב הש"ך ז"ל שם, דלעולם חייב בדיני שמים היכא דגורם היזק לחבירו, אפילו לא שכרן, וההיא דשלח ביד פקח וכו', דהמשלח פטור לגמרי היינו משום דכיון דהפקח משלם, תו לא שייך דיני שמים על המשלח, ונסתייע מדברי הריטב"א ז"ל עיי"ש, תמהתי איך הסכים הרב ז"ל היפך דעת רבינו, שהרי בסוף פרק י"ז דהלכות עדות פסק, דהשוכר עידי שקר חייב בדיני שמים, משמע דבדיבור בעלמא פטור מדיני שמים, והיותר תמוה אצלי דדברי הריטב"א שהביא הש"ך ז"ל, הם היפך דברי עצמו שהביא המשנה למלך ז"ל, דבדיני נפשות קעסיק וקאמר דלא מחייב בדיני שמים, אלא דוקא בשוכר דעביד מעשה אבל בדיבור בעלמא פטור אף מדיני שמים, ואיך כתב הש"ך משמו דאפילו בדיני שמים מחייב אפילו בדיבור בעלמא, נמצאו דברי הריטב"א סתרי אהדדי, מן הקצה אל הקצה, אכן דברי רבינו מבוארים, דבשוכר להרוג חייב מיתה לשמים, דהיינו דינא זוטא שאמרו בגמרא, ובשוכר עדים לחבירו חייב בדיני שמים, דהיינו שהשי"ת יודע שיעור ענשו ולא מיתה, דלא מסתבר בדיני אדם, ועלה בידינו דחמירה מיתת בית דין ממיתה בידי שמים, אף שזה אינו מוכרח כל כך, דדינא רבה דקאמר אפשר שהוא כעין כרת דחמיר ממיתה בידי שמים, גם נתקשה אצלי בהא דאמר רבא התם בקידושין דף מ"ג [ע"א], דכו"ע מודו באומר לשלוחו צא בעול את הערוה ואכול את החלב שהוא חייב ושולחו פטור, שלא מצינו בכל התורה כולה זה נהנה וזה מתחייב ע"כ, ועל זה קשה מאי האי דאמרו בפרק זה בורר (סנהדרין דף כ"ט) [ע"א], מנין שאין טוענים למסית מנחש הקדמוני וכו', מאי הוי ליה למימר, דברי הרב ודברי התלמיד דברי מי שומעין ע"כ, וקשה דזאת הטענה מספקת דאין הנאה לשליח, אבל כשהשליח נהנה הרי המשלח נפטר דלא מצינו בכל התורה כולה זה נהנה וזה מתחייב, ותו לפי מה שכתב הש"ך בשם הריטב"א ז"ל דבגורם היזק אפילו האמירה בעלמא מתחייב, הרי כאן לא נתחייב מפני שהשליח נהנה, ואולי יש לומר דנכלל במה שכתב שם הרבה טענות היה לו לנחש לטעון וכו', וזו אחת מהם.
+**גם** מה שכתב הש"ך ז"ל שם, דלעולם חייב בדיני שמים היכא דגורם היזק לחבירו, אפילו לא שכרן, וההיא דשלח ביד פקח וכו', דהמשלח פטור לגמרי היינו משום דכיון דהפקח משלם, תו לא שייך דיני שמים על המשלח, ונסתייע מדברי הריטב"א ז"ל עיי"ש, תמהתי איך הסכים הרב ז"ל היפך דעת רבינו, שהרי בסוף פרק י"ז דהלכות עדות פסק, דהשוכר עידי שקר חייב בדיני שמים, משמע דבדיבור בעלמא פטור מדיני שמים, והיותר תמוה אצלי דדברי הריטב"א שהביא הש"ך ז"ל, הם היפך דברי עצמו שהביא המשנה למלך ז"ל, דבדיני נפשות קעסיק וקאמר דלא מחייב בדיני שמים, אלא דוקא בשוכר דעביד מעשה אבל בדיבור בעלמא פטור אף מדיני שמים, ואיך כתב הש"ך משמו דאפילו בדיני שמים מחייב אפילו בדיבור בעלמא, נמצאו דברי הריטב"א סתרי אהדדי, מן הקצה אל הקצה, אכן דברי רבינו מבוארים, דבשוכר להרוג חייב מיתה לשמים, דהיינו דינא זוטא שאמרו בגמרא, ובשוכר עדים לחבירו חייב בדיני שמים, דהיינו שהשי"ת יודע שיעור ענשו ולא מיתה, דלא מסתבר בדיני אדם, ועלה בידינו דחמירה מיתת בית דין ממיתה בידי שמים, אף שזה אינו מוכרח כל כך, דדינא רבה דקאמר אפשר שהוא כעין כרת דחמיר ממיתה בידי שמים, גם נתקשה אצלי בהא דאמר רבא התם בקידושין דף מ"ג [ע"א], דכו"ע מודו באומר לשלוחו צא בעול את הערוה ואכול את החלב שהוא חייב ושולחו פטור, שלא מצינו בכל התורה כולה זה נהנה וזה מתחייב ע"כ, ועל זה קשה מאי האי דאמרו בפרק זה בורר (סנהדרין דף כ"ט) [ע"א], מנין שאין טוענים למסית מנחש הקדמוני וכו', מאי הוי ליה למימר, דברי הרב ודברי התלמיד דברי מי שומעין ע"כ, וקשה דזאת הטענה מספקת דאין הנאה לשליח, אבל כשהשליח נהנה הרי המשלח נפטר דלא מצינו בכל התורה כולה זה נהנה וזה מתחייב, ותו לפי מה שכתב הש"ך בשם הריטב"א ז"ל דבגורם היזק אפילו האמירה בעלמא מתחייב, הרי כאן לא נתחייב מפני שהשליח נהנה, ואולי יש לומר דנכלל במה שכתב שם הרבה טענות היה לו לנחש לטעון וכו', וזו אחת מהם.
 
 
 
@@ -47509,7 +48172,7 @@ Version (He): Friedberg Edition (Segments: 142, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/2:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/2:9:2)
 
 
-**ועוד**דתימה על עצמך הרי מדהוצרכו חז"ל לרבות מיתתו מקרא דובערת הרע, משמע דאי לאו קרא היינו פוטרים אותו, וכיון שכן איך נחייביהו אפילו בלא התראה וכו', וממה שכתב הכסף משנה ז"ל בסוף פרק ה' דהלכות עדות דרבינו פוסק כר' טרפון ולא כר' עקיבא משום דרביה הוה בההיא דפרק החובל בסנהדרין שראו באחד שהרג את הנפש דמקצתן נעשין עדים ומקצתן דיינים עיי"ש, משמע מינה דאין צריך לבית דין אחר כדברי ר' עקיבא בההיא דמכות, והיינו טעמא דרבינו דפסק לעיל פרק א' דין ה' דרוצח שהרג בזדון אין ממיתין אותו העדים ולא הרואים עד שיבא לבית דין, והרואים דקאמר היינו הבית דין שהיא מימרת ר' עקיבא דמכות, אך לא פסק שידינוהו בית דין אחר מפני שהוא פוסק כר' טרפון, דמקצתן נעשים עדים ומקצתם דיינים, ואם נאמר דבדין זה ג"כ יעשו כן יקשה כנ"ל, על כן נראה דלעולם ע"י התראה קאמר, ואין צריך להעיד אלא כיון שראו דנין ע"פ ראייתם דלא תהא שמיעה גדולה מראיה, וכמו שכתבו התוס' שם בראש הדיבור עיי"ש, אף שלא נמצא דין זה בפירוש בדברי רבינו.
+**ועוד** דתימה על עצמך הרי מדהוצרכו חז"ל לרבות מיתתו מקרא דובערת הרע, משמע דאי לאו קרא היינו פוטרים אותו, וכיון שכן איך נחייביהו אפילו בלא התראה וכו', וממה שכתב הכסף משנה ז"ל בסוף פרק ה' דהלכות עדות דרבינו פוסק כר' טרפון ולא כר' עקיבא משום דרביה הוה בההיא דפרק החובל בסנהדרין שראו באחד שהרג את הנפש דמקצתן נעשין עדים ומקצתן דיינים עיי"ש, משמע מינה דאין צריך לבית דין אחר כדברי ר' עקיבא בההיא דמכות, והיינו טעמא דרבינו דפסק לעיל פרק א' דין ה' דרוצח שהרג בזדון אין ממיתין אותו העדים ולא הרואים עד שיבא לבית דין, והרואים דקאמר היינו הבית דין שהיא מימרת ר' עקיבא דמכות, אך לא פסק שידינוהו בית דין אחר מפני שהוא פוסק כר' טרפון, דמקצתן נעשים עדים ומקצתם דיינים, ואם נאמר דבדין זה ג"כ יעשו כן יקשה כנ"ל, על כן נראה דלעולם ע"י התראה קאמר, ואין צריך להעיד אלא כיון שראו דנין ע"פ ראייתם דלא תהא שמיעה גדולה מראיה, וכמו שכתבו התוס' שם בראש הדיבור עיי"ש, אף שלא נמצא דין זה בפירוש בדברי רבינו.
 
 
 
@@ -47632,7 +48295,7 @@ Version (He): Friedberg Edition (Segments: 142, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/3:9:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/3:9:4)
 
 
-**ומה**שכתב רבינו
+**ומה** שכתב רבינו
 
 
 ###### Maaseh Rokeach on Murderer and the Preservation of Life 3:9:5
@@ -47747,7 +48410,7 @@ Version (He): Friedberg Edition (Segments: 142, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/4:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/4:8:2)
 
 
-**והנה**בפרק הנשרפין (סנהדרין דף פ"א) [ע"ב], תנן מי שלקה ושנה בית דין מכניסין אותו לכיפה וכו', ההורג נפש שלא בעדים מכניסין אותו לכיפה וכו', ומדלא ערבינהו ותני מי שלקה ושנה וכן ההורג נפש שלא בעדים מכניסין אותם לכיפה, משמע שאין דינן שוה, והכי משמע נמי דמייתי ברייתא דהתרו בו ושתק וכו', אמתניתין דמי שלקה ושנה, ורבינו העתיקה לענין מי שעבר על איסור כרת או מיתת בית דין, דלא כפירוש רש"י ז"ל, דביאר האיך שקלא וטריא לענין מחוייבי מלקות גרידא, וכיון [שכן] נראה דרבינו מפרש דלענין שאר מיתות בית דין או מחוייבי כריתות הוו דומיא דמי שלקה ושנה דבעינן ג' פעמים דווקא, משא"כ לענין רוצח דיש בו השחתת עולם כמו שכתב רבינו אח"ז אפילו בפעם אחת נידון בכיפה לחומר עוונו, בלבד שיהא מזיד כלומר שיתברר אצל העדים שמזיד היה, דומיא דאתכחוש בבדיקות וכו', דהיינו שהיו שם כל פרטי ההתראה, ולא חשו לבאר לרוב פשיטותו, אף דלפי זה דברי הכסף משנה שם מגומגמים כמבואר, עוד היה אפשר דאף ברוצח אם הוא בשוגג אי איתחזק ג' פעמים נידון בכיפה, דכיון דעון הרוצח חמור מאוד דיש בו השחתת עולם אף דבשוגג הוה הוי ליה לאזדהורי טפי דהא סוף כל סוף איבד ג' נפשות מישראל, ומתניתין דתנן פרק אלו הן הגולין דקתני הרג באותה העיר גולה משכונה לשכונה וכו', לא מכרעא דהתם בשני פעמים קאמר, ובין לרשב"ג בין לרבי דמייתי בפרק הנשרפין שני פעמים לא הויא חזקה, אבל בג' פעמים לא גרע ממי שלקה ושנה, דאף שכבר נתייסר מפני שהיה מזיד ובעדים מכל שכן הורג נפש שלא נענש ויש בו השחתת עולם, ואיך שיהיה התירוץ הראשון נראה אמת ויציב. ודע דדין הכיפה פירש רש"י ז"ל שם שהוא הלכה למשה מסיני עיי"ש.
+**והנה** בפרק הנשרפין (סנהדרין דף פ"א) [ע"ב], תנן מי שלקה ושנה בית דין מכניסין אותו לכיפה וכו', ההורג נפש שלא בעדים מכניסין אותו לכיפה וכו', ומדלא ערבינהו ותני מי שלקה ושנה וכן ההורג נפש שלא בעדים מכניסין אותם לכיפה, משמע שאין דינן שוה, והכי משמע נמי דמייתי ברייתא דהתרו בו ושתק וכו', אמתניתין דמי שלקה ושנה, ורבינו העתיקה לענין מי שעבר על איסור כרת או מיתת בית דין, דלא כפירוש רש"י ז"ל, דביאר האיך שקלא וטריא לענין מחוייבי מלקות גרידא, וכיון [שכן] נראה דרבינו מפרש דלענין שאר מיתות בית דין או מחוייבי כריתות הוו דומיא דמי שלקה ושנה דבעינן ג' פעמים דווקא, משא"כ לענין רוצח דיש בו השחתת עולם כמו שכתב רבינו אח"ז אפילו בפעם אחת נידון בכיפה לחומר עוונו, בלבד שיהא מזיד כלומר שיתברר אצל העדים שמזיד היה, דומיא דאתכחוש בבדיקות וכו', דהיינו שהיו שם כל פרטי ההתראה, ולא חשו לבאר לרוב פשיטותו, אף דלפי זה דברי הכסף משנה שם מגומגמים כמבואר, עוד היה אפשר דאף ברוצח אם הוא בשוגג אי איתחזק ג' פעמים נידון בכיפה, דכיון דעון הרוצח חמור מאוד דיש בו השחתת עולם אף דבשוגג הוה הוי ליה לאזדהורי טפי דהא סוף כל סוף איבד ג' נפשות מישראל, ומתניתין דתנן פרק אלו הן הגולין דקתני הרג באותה העיר גולה משכונה לשכונה וכו', לא מכרעא דהתם בשני פעמים קאמר, ובין לרשב"ג בין לרבי דמייתי בפרק הנשרפין שני פעמים לא הויא חזקה, אבל בג' פעמים לא גרע ממי שלקה ושנה, דאף שכבר נתייסר מפני שהיה מזיד ובעדים מכל שכן הורג נפש שלא נענש ויש בו השחתת עולם, ואיך שיהיה התירוץ הראשון נראה אמת ויציב. ודע דדין הכיפה פירש רש"י ז"ל שם שהוא הלכה למשה מסיני עיי"ש.
 
 
 
@@ -48439,7 +49102,7 @@ Version (He): Friedberg Edition (Segments: 142, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/11:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/11:1:1)
 
 
-**אבל בית האוצרות וכו'.**הרב כסף משנה תמה על רבינו, דמהספרי מוכח דבית התבן ובית הבקר ובית העצים ובית האוצרות חייבים, מקרא דולא תשים דמים בביתך, ולא הוצאו אלא בית שער אכסדרה ומרפסת מתיבת בית. שהוא מיוחד לדירה, ותירץ דיליף לה ממזוזה וכו' עיי"ש, והרב כנסת הגדולה ז"ל דקדק בספרי, דקשיא רישא אסיפא, ומכח זה הכריח דמאי דקאמר תחילה תלמוד לומר לא תשים דמים בביתך, לקסלקא דעתין אמר כן וכו', עיי"ש, ובזה תיקן דעת רבינו, ואין צריך לתירוץ הכסף משנה עיי"ש, וכבר העיד ז"ל שהוא דרך דוחק, משום דמעיקרא קושיא ליתא, דידוע דבית הבקר ובית העצים וכו', הם ראוין לדירה ולהכי איתרבו מלא תשים דמים בביתך, משא"כ בית שער אכסדרה ומרפסת שאינן ראוין לדירה כלל ולהכי אימעוט מקרא דבית, ולענ"ד נראה יותר כדברי הרב כסף משנה, דהא בפרק ראשית הגז (חולין דף קל"ו) [ע"א], מיעטו מגגך בתי כנסיות ובתי מדרשות אף שראויין לדירה, מעתה מהך טעמא נמי אית לן למעוטי בית הבקר ובית העצים וכו', דאף שראוין לדירה כיון שאינן עשויין לדירה אינן בכלל ביתך דהיינו המיוחד לך, ומהך טעמא ממעטינן הני כולהו ממזוזה כמו שכתב רבינו פרק ו' דהלכות מזוזה, וכל שכן הכא דאיכא תרי מיעוטי גגך וביתך.
+**אבל בית האוצרות וכו'.** הרב כסף משנה תמה על רבינו, דמהספרי מוכח דבית התבן ובית הבקר ובית העצים ובית האוצרות חייבים, מקרא דולא תשים דמים בביתך, ולא הוצאו אלא בית שער אכסדרה ומרפסת מתיבת בית. שהוא מיוחד לדירה, ותירץ דיליף לה ממזוזה וכו' עיי"ש, והרב כנסת הגדולה ז"ל דקדק בספרי, דקשיא רישא אסיפא, ומכח זה הכריח דמאי דקאמר תחילה תלמוד לומר לא תשים דמים בביתך, לקסלקא דעתין אמר כן וכו', עיי"ש, ובזה תיקן דעת רבינו, ואין צריך לתירוץ הכסף משנה עיי"ש, וכבר העיד ז"ל שהוא דרך דוחק, משום דמעיקרא קושיא ליתא, דידוע דבית הבקר ובית העצים וכו', הם ראוין לדירה ולהכי איתרבו מלא תשים דמים בביתך, משא"כ בית שער אכסדרה ומרפסת שאינן ראוין לדירה כלל ולהכי אימעוט מקרא דבית, ולענ"ד נראה יותר כדברי הרב כסף משנה, דהא בפרק ראשית הגז (חולין דף קל"ו) [ע"א], מיעטו מגגך בתי כנסיות ובתי מדרשות אף שראויין לדירה, מעתה מהך טעמא נמי אית לן למעוטי בית הבקר ובית העצים וכו', דאף שראוין לדירה כיון שאינן עשויין לדירה אינן בכלל ביתך דהיינו המיוחד לך, ומהך טעמא ממעטינן הני כולהו ממזוזה כמו שכתב רבינו פרק ו' דהלכות מזוזה, וכל שכן הכא דאיכא תרי מיעוטי גגך וביתך.
 
 
 ###### Maaseh Rokeach on Murderer and the Preservation of Life 11:1:2
@@ -48710,7 +49373,7 @@ Version (He): Friedberg Edition (Segments: 142, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/13:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Murderer%20and%20the%20Preservation%20of%20Life/r/13:8:2)
 
 
-**ועל**מה שכתב רבינו,
+**ועל** מה שכתב רבינו,
 
 
 ###### Maaseh Rokeach on Murderer and the Preservation of Life 13:8:3
@@ -49220,7 +49883,7 @@ Version (He): Friedberg Edition (Segments: 104, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20One%20Who%20Injures%20a%20Person%20or%20Property/r/4:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20One%20Who%20Injures%20a%20Person%20or%20Property/r/4:6:2)
 
 
-**אך**לענ"ד אין כאן קושי אלא דברי רבינו שבהלכות רוצח כאמור, (ומכאן) [ומכיון] דרבינו הקדים הדברים בהלכות נערה, ובפרקין, סמי חדא מקמי תרתי, מכל שכן שגם הכסף משנה שם נדחק לומר דרבינו פסק כרבנן, וכבר כתבתי הנראה לענ"ד בהלכות נערה, הגם דמדקדוק לשון רבינו נראה לומר עוד שהוא מחלק בין נתכוין להרוג, דהיינו שעיקר כוונתו להרוג, לנתכוין להכות הכאה בעלמא ואירע הדבר שנגף את האשה ומתה, דבנתכוין להרוג אז פטור מן התשלומין דקים ליה בדרבה מיניה, אבל בנתכוין להכות והמית, כיון דבעיקר הכוונה אין בו דין מיתה אף שהמית איש אחר, אין כאן דין קים ליה בדרבה מיניה, והם דברי רב אדא בר אהבה דקאמר אטו באסון תליא מילתא, בכוונה תליא מילתא, וקרא דכי ינצו אנשים דריש ליה כפשוטו דלא נתכוונו להמית, ואז ונתת נפש תחת נפש ממון, ודלא כר' אלעזר דסבירא ליה [המצות] שבמיתה הכתוב מדבר, וכההיא דדרשינן שם דף פ"ח, [ע"א] בחבלה מהך קרא דכי ינצו אנשים [לכד' יהודה, והיינו] כרבי שמעון, והגם שיש כמה דוחקים לדרך זה, מכל מקום המעיין יבחר וטוב לנו להצדיק דברי הרבנים זלה"ה.
+**אך** לענ"ד אין כאן קושי אלא דברי רבינו שבהלכות רוצח כאמור, (ומכאן) [ומכיון] דרבינו הקדים הדברים בהלכות נערה, ובפרקין, סמי חדא מקמי תרתי, מכל שכן שגם הכסף משנה שם נדחק לומר דרבינו פסק כרבנן, וכבר כתבתי הנראה לענ"ד בהלכות נערה, הגם דמדקדוק לשון רבינו נראה לומר עוד שהוא מחלק בין נתכוין להרוג, דהיינו שעיקר כוונתו להרוג, לנתכוין להכות הכאה בעלמא ואירע הדבר שנגף את האשה ומתה, דבנתכוין להרוג אז פטור מן התשלומין דקים ליה בדרבה מיניה, אבל בנתכוין להכות והמית, כיון דבעיקר הכוונה אין בו דין מיתה אף שהמית איש אחר, אין כאן דין קים ליה בדרבה מיניה, והם דברי רב אדא בר אהבה דקאמר אטו באסון תליא מילתא, בכוונה תליא מילתא, וקרא דכי ינצו אנשים דריש ליה כפשוטו דלא נתכוונו להמית, ואז ונתת נפש תחת נפש ממון, ודלא כר' אלעזר דסבירא ליה [המצות] שבמיתה הכתוב מדבר, וכההיא דדרשינן שם דף פ"ח, [ע"א] בחבלה מהך קרא דכי ינצו אנשים [לכד' יהודה, והיינו] כרבי שמעון, והגם שיש כמה דוחקים לדרך זה, מכל מקום המעיין יבחר וטוב לנו להצדיק דברי הרבנים זלה"ה.
 
 
 
@@ -49288,7 +49951,7 @@ Version (He): Friedberg Edition (Segments: 104, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20One%20Who%20Injures%20a%20Person%20or%20Property/r/4:12:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20One%20Who%20Injures%20a%20Person%20or%20Property/r/4:12:2)
 
 
-**ויותר**היה נראה לומר דרבינו סבירא ליה דמעוכב גט שחרור לא דמי לחצי עבד וחצי בן חורין, דאף שחזינן דמעוכב גט שחרור, שחררו רבו להדיא ולא נשאר עליו שום צד עבדות אלא כתיבת הגט, משא"כ חצי עבד וחצי בן חורין דאף שחז"ל כפו אותו לשחררו, מכל מקום כל זמן שלא שחרר הרי חציו קנוי לו לעבדות בהכרח, והא ראיה שכותב לו שטר על חצי דמיו, משא"כ במעוכב גט שחרור, והכי מוכח מעובדא התם דף מ' [ע"א], והנהו בי תרי דהוה להו עבדא בשותפות, דחד שחרריה לפלגיה, קם אידך וקנייה לבנו קטן וכו', ומסיק דלא אהני מעשיו וכאשר עשה כן יעשה לו, ואם איתא דאין לו לרבו שום צד עבדות למאי נמי אקנייה לבנו קטן, עד שמכח זה הוצרכו התוס' ז"ל לידחק דאקנייה לבנו קטן קודם ששחררו האיך, משא"כ לפירוש רבינו דאתי שפיר גם מה שסיים כאשר עשה כן יעשה לו, דמשמע שנתכוון לשעבדו לעבד, והן הן דברי הרב בית חדש ז"ל חו"מ סי' תכ"ד עיין עליו, ודברי הרב לח"מ קיימים ע"פ מה שכתבנו, גם פסקו של רבינו בפרק י"א דהל' נזקי ממון, בהמית מי שחציו עבד וכו' קיימין למשנה אחרונה. ואזדא לה הצ"ע של הרב המגיד ז"ל על רבינו, דודאי בעבד זכר איירי רבינו מהטעם האמור, ולההיא דהל' קרבן פסח וחגיגה כבר תיקן דברי רבינו הכסף משנה ז"ל והר' אברהם בנו של רבינו ז"ל, ודברי רבינו קיימין על מכונם ואמיתתן.
+**ויותר** היה נראה לומר דרבינו סבירא ליה דמעוכב גט שחרור לא דמי לחצי עבד וחצי בן חורין, דאף שחזינן דמעוכב גט שחרור, שחררו רבו להדיא ולא נשאר עליו שום צד עבדות אלא כתיבת הגט, משא"כ חצי עבד וחצי בן חורין דאף שחז"ל כפו אותו לשחררו, מכל מקום כל זמן שלא שחרר הרי חציו קנוי לו לעבדות בהכרח, והא ראיה שכותב לו שטר על חצי דמיו, משא"כ במעוכב גט שחרור, והכי מוכח מעובדא התם דף מ' [ע"א], והנהו בי תרי דהוה להו עבדא בשותפות, דחד שחרריה לפלגיה, קם אידך וקנייה לבנו קטן וכו', ומסיק דלא אהני מעשיו וכאשר עשה כן יעשה לו, ואם איתא דאין לו לרבו שום צד עבדות למאי נמי אקנייה לבנו קטן, עד שמכח זה הוצרכו התוס' ז"ל לידחק דאקנייה לבנו קטן קודם ששחררו האיך, משא"כ לפירוש רבינו דאתי שפיר גם מה שסיים כאשר עשה כן יעשה לו, דמשמע שנתכוון לשעבדו לעבד, והן הן דברי הרב בית חדש ז"ל חו"מ סי' תכ"ד עיין עליו, ודברי הרב לח"מ קיימים ע"פ מה שכתבנו, גם פסקו של רבינו בפרק י"א דהל' נזקי ממון, בהמית מי שחציו עבד וכו' קיימין למשנה אחרונה. ואזדא לה הצ"ע של הרב המגיד ז"ל על רבינו, דודאי בעבד זכר איירי רבינו מהטעם האמור, ולההיא דהל' קרבן פסח וחגיגה כבר תיקן דברי רבינו הכסף משנה ז"ל והר' אברהם בנו של רבינו ז"ל, ודברי רבינו קיימין על מכונם ואמיתתן.
 
 
 
@@ -49376,7 +50039,7 @@ Version (He): Friedberg Edition (Segments: 104, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20One%20Who%20Injures%20a%20Person%20or%20Property/r/5:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20One%20Who%20Injures%20a%20Person%20or%20Property/r/5:1:2)
 
 
-**ואחר**עקבותיהם ז"ל נראה עוד [דדבר] זה מבואר בדברי רבינו שהרי חצי שיעור מבואר בכל התלמוד דהוי מדאורייתא וכר' יוחנן בפרק יום הכפורים, מרבויא דכל חלב, ובפרק ה' שבועות דין ז' פסק רבינו דאם נשבע עליו חלה השבועה דאף דהוי מדאורייתא מכל מקום אינו מושבע עליו מהר סיני, דאינו מושבע אלא על מצוה גמורה המפורשת בתורה, וכיון שכן אף אם נאמר דאין אדם רשאי לחבול בעצמו מהתורה, מכל מקום השבועה חלה עליו כיון שאינו מפורש בתורה למצוה גמורה, אלא דהמקשן בהחובל לא הוה מחלק בהכי, ולפי שיטתו השיבו מדברי שמואל וכו', אבל לפי האמת אף דמהתורה אין אדם רשאי לחבול בעצמו מכל מקום השבועה חלה עליו, ואתי שפיר לישנא דברייתא דקתני יכול נשבע להרע לעצמו ולא הרע יהא פטור וכו', ואי סבירא ליה דאדם רשאי לחבול בעצמו היכי תיסק אדעתין שיהא פטור, וזה הכרח נכון לפסק רבינו, דלפי האמת גם לזאת הדרשה סבירא ליה דאין אדם רשאי לחבול בעצמו אפשר גם מהברייתא דר' אלעזר הקפר הכי משמע דמייתי שם ובכמה מקומות הדרשה דהנודר עצמו מן היין נקרא חוטא, והוי הלכתא שהרי פסקה רבינו ריש פרק ג' דהלכות דעות עיי"ש, וזה סיוע למה שכתבנו, ואיסור זה דאין אדם רשאי לחבול בעצמו אפשר דנפקא ליה מקרא דונשמרתם מאוד לנפשותיכם וכמו שיבא לקמן בע"ה.
+**ואחר** עקבותיהם ז"ל נראה עוד [דדבר] זה מבואר בדברי רבינו שהרי חצי שיעור מבואר בכל התלמוד דהוי מדאורייתא וכר' יוחנן בפרק יום הכפורים, מרבויא דכל חלב, ובפרק ה' שבועות דין ז' פסק רבינו דאם נשבע עליו חלה השבועה דאף דהוי מדאורייתא מכל מקום אינו מושבע עליו מהר סיני, דאינו מושבע אלא על מצוה גמורה המפורשת בתורה, וכיון שכן אף אם נאמר דאין אדם רשאי לחבול בעצמו מהתורה, מכל מקום השבועה חלה עליו כיון שאינו מפורש בתורה למצוה גמורה, אלא דהמקשן בהחובל לא הוה מחלק בהכי, ולפי שיטתו השיבו מדברי שמואל וכו', אבל לפי האמת אף דמהתורה אין אדם רשאי לחבול בעצמו מכל מקום השבועה חלה עליו, ואתי שפיר לישנא דברייתא דקתני יכול נשבע להרע לעצמו ולא הרע יהא פטור וכו', ואי סבירא ליה דאדם רשאי לחבול בעצמו היכי תיסק אדעתין שיהא פטור, וזה הכרח נכון לפסק רבינו, דלפי האמת גם לזאת הדרשה סבירא ליה דאין אדם רשאי לחבול בעצמו אפשר גם מהברייתא דר' אלעזר הקפר הכי משמע דמייתי שם ובכמה מקומות הדרשה דהנודר עצמו מן היין נקרא חוטא, והוי הלכתא שהרי פסקה רבינו ריש פרק ג' דהלכות דעות עיי"ש, וזה סיוע למה שכתבנו, ואיסור זה דאין אדם רשאי לחבול בעצמו אפשר דנפקא ליה מקרא דונשמרתם מאוד לנפשותיכם וכמו שיבא לקמן בע"ה.
 
 
 ###### Maaseh Rokeach on One Who Injures a Person or Property 5:1:3
@@ -49392,7 +50055,7 @@ Version (He): Friedberg Edition (Segments: 104, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20One%20Who%20Injures%20a%20Person%20or%20Property/r/5:1:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20One%20Who%20Injures%20a%20Person%20or%20Property/r/5:1:4)
 
 
-**אכן**מאי דאיכא למידק דלדברי רבינו הפן יוסיף שכתוב באותו פסוק דהוי לא תעשה הוי מיותר, וגם בהלכות סנהדרין הביא מלא יוסיף על המוסיף על הארבעים, והמכה על האומד והמוסיף על האומד ועל המכה את חבירו, ואילו בספר המצוות לאוין ש' הביא מהספרי אין לי אלא מוסיף על הארבעים מנין על כל אומד ואומד ת"ל לא יוסיף פן יוסיף ע"כ, דמשמע דעל כל אומד נפיק מפן יוסיף, ובספר דינא דחיי ז"ל דף קפ"א ע"ב, הקשה על רבינו דאמאי לא מפיק מכה חבירו מפן יוסיף, ותירץ עם דברי רש"י ז"ל דכי איכא לאו מפורש, הפן שכתוב אחריו אינו אלא לתוספת אזהרה, אי נמי דמיתורא דפן יוסיף דרשינן שלא יוסיף על האומד עיי"ש, התירוץ הראשון יתכן בדעת רבינו, אך השני לא יתכן שהרי רבינו בהלכות סנהדרין כלל האומד בלאו דלא יוסיף כמבואר שם, ועוד אפשר דמעיקרא קושיא ליתא דידוע דרכו של רבינו בחיבורו דבדבר שאין בו נפקותא לענין דינא לא קפיד בדרשה, וכמו שכתב הרב לח"מ ז"ל בכמה מקומות, שוב ראיתי להרב בית חדש חו"מ סי' ת"כ שכתב בפשיטות דרבינו מפיק הכאת חבירו מפן יוסיף עיי"ש שהוא תמוה לכאורה.
+**אכן** מאי דאיכא למידק דלדברי רבינו הפן יוסיף שכתוב באותו פסוק דהוי לא תעשה הוי מיותר, וגם בהלכות סנהדרין הביא מלא יוסיף על המוסיף על הארבעים, והמכה על האומד והמוסיף על האומד ועל המכה את חבירו, ואילו בספר המצוות לאוין ש' הביא מהספרי אין לי אלא מוסיף על הארבעים מנין על כל אומד ואומד ת"ל לא יוסיף פן יוסיף ע"כ, דמשמע דעל כל אומד נפיק מפן יוסיף, ובספר דינא דחיי ז"ל דף קפ"א ע"ב, הקשה על רבינו דאמאי לא מפיק מכה חבירו מפן יוסיף, ותירץ עם דברי רש"י ז"ל דכי איכא לאו מפורש, הפן שכתוב אחריו אינו אלא לתוספת אזהרה, אי נמי דמיתורא דפן יוסיף דרשינן שלא יוסיף על האומד עיי"ש, התירוץ הראשון יתכן בדעת רבינו, אך השני לא יתכן שהרי רבינו בהלכות סנהדרין כלל האומד בלאו דלא יוסיף כמבואר שם, ועוד אפשר דמעיקרא קושיא ליתא דידוע דרכו של רבינו בחיבורו דבדבר שאין בו נפקותא לענין דינא לא קפיד בדרשה, וכמו שכתב הרב לח"מ ז"ל בכמה מקומות, שוב ראיתי להרב בית חדש חו"מ סי' ת"כ שכתב בפשיטות דרבינו מפיק הכאת חבירו מפן יוסיף עיי"ש שהוא תמוה לכאורה.
 
 
 
@@ -49612,7 +50275,7 @@ Version (He): Friedberg Edition (Segments: 104, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20One%20Who%20Injures%20a%20Person%20or%20Property/r/7:4:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20One%20Who%20Injures%20a%20Person%20or%20Property/r/7:4:3)
 
 
-**ודע**ששם ראיתי להפרי חדש ז"ל שכתב וזה לשונו, וראיתי להרא"ש בבבא קמא בדף צ"ח, שכתב דהא דפרכינן בגיטין מהעושה מלאכה במי חטאת, ומשני דהיינו טעמא דפטור משום דליכא אלא מחשבה בעלמא והוי גרמא בעלמא ופטור, היינו כרבנן דרבי מאיר דלית להו דינא דגרמי וכו', וזה היפך דעת הרמב"ם דהא איהו פסק דדיינינן דינא דגרמי, ואפ"ה פסקה להך דהעושה מלאכה דפטור מדיני אדם וצ"ע, ועוד אני תמיה בדברי הרא"ש בלמעלה בסמוך כתב דהעושה מלאכה בפרת חטאת הוי גרמא בנזיקין ופטור לכו"ע, וזה היפך מה שכתב כאן, וכעת אין לי פנאי לעיין וצ"ע עכ"ל, נתאמץ ז"ל להקשות על הרא"ש מכח דברי רבינו דפסקא להך דהעושה מלאכה דפטור מדיני אדם, גם מה שהקשה על הרא"ש ז"ל שדבריו סתרי אהדדי איני רואה שום סתירה, דהרא"ש ז"ל תחילה הזכיר אותם השנויים בפרק הכונס (בבא קמא דף נ"ו), בחלוקה דגרמא בנזיקין דמנו בהדייהו עושה מלאכה בפרת חטאת וכו', ובדינא דגרמי הביא שני פירושים, חד היכא דהוא בעצמו עושה היזק לממון חבירו וברי היזקא, והפירוש השני היכא דבשעת מעשה נעשה ההיזק, ושוב נרגש מהסוגיא דפרק הניזקין דמוקים לעושה מלאכה בפרת חטאת ובמי חטאת ע"י מחשבה דפטור מדיני אדם, ואמאי הוי גרמא, הא כיון שהוא בעצמו הזיק וברי היזקא אין זו גרמא, לזה תירץ דההיא כרבנן אתיא, דלא מחלקי בין דינא דגרמי לגרמא, ולפי זה סוגיא דהכונס שהזכיר לעיל דחשיב עושה מלאכה בפרת חטאת גרמא, והיינו ההיא דהכונס פרה כדי שתינק ותדוש, ואין זה פלא אם רבינו לא סבירא ליה כהרא"ש ז"ל בהא, וכמו שיבא לקמן, כל שכן דאתיא כרבנן, אבל לדידן דקיימא לן כרבי מאיר דמחייב בדינא דגרמי, עושה מלאכה בפרת חטאת מחייב אף שאין שם אלא מחשבה, מכיון דברי היזקא ובעצמו עשאה, וכבר העיד על עצמו הפרי חדש שמחמת [חוסר] הפנאי הניחה בצ"ע.
+**ודע** ששם ראיתי להפרי חדש ז"ל שכתב וזה לשונו, וראיתי להרא"ש בבבא קמא בדף צ"ח, שכתב דהא דפרכינן בגיטין מהעושה מלאכה במי חטאת, ומשני דהיינו טעמא דפטור משום דליכא אלא מחשבה בעלמא והוי גרמא בעלמא ופטור, היינו כרבנן דרבי מאיר דלית להו דינא דגרמי וכו', וזה היפך דעת הרמב"ם דהא איהו פסק דדיינינן דינא דגרמי, ואפ"ה פסקה להך דהעושה מלאכה דפטור מדיני אדם וצ"ע, ועוד אני תמיה בדברי הרא"ש בלמעלה בסמוך כתב דהעושה מלאכה בפרת חטאת הוי גרמא בנזיקין ופטור לכו"ע, וזה היפך מה שכתב כאן, וכעת אין לי פנאי לעיין וצ"ע עכ"ל, נתאמץ ז"ל להקשות על הרא"ש מכח דברי רבינו דפסקא להך דהעושה מלאכה דפטור מדיני אדם, גם מה שהקשה על הרא"ש ז"ל שדבריו סתרי אהדדי איני רואה שום סתירה, דהרא"ש ז"ל תחילה הזכיר אותם השנויים בפרק הכונס (בבא קמא דף נ"ו), בחלוקה דגרמא בנזיקין דמנו בהדייהו עושה מלאכה בפרת חטאת וכו', ובדינא דגרמי הביא שני פירושים, חד היכא דהוא בעצמו עושה היזק לממון חבירו וברי היזקא, והפירוש השני היכא דבשעת מעשה נעשה ההיזק, ושוב נרגש מהסוגיא דפרק הניזקין דמוקים לעושה מלאכה בפרת חטאת ובמי חטאת ע"י מחשבה דפטור מדיני אדם, ואמאי הוי גרמא, הא כיון שהוא בעצמו הזיק וברי היזקא אין זו גרמא, לזה תירץ דההיא כרבנן אתיא, דלא מחלקי בין דינא דגרמי לגרמא, ולפי זה סוגיא דהכונס שהזכיר לעיל דחשיב עושה מלאכה בפרת חטאת גרמא, והיינו ההיא דהכונס פרה כדי שתינק ותדוש, ואין זה פלא אם רבינו לא סבירא ליה כהרא"ש ז"ל בהא, וכמו שיבא לקמן, כל שכן דאתיא כרבנן, אבל לדידן דקיימא לן כרבי מאיר דמחייב בדינא דגרמי, עושה מלאכה בפרת חטאת מחייב אף שאין שם אלא מחשבה, מכיון דברי היזקא ובעצמו עשאה, וכבר העיד על עצמו הפרי חדש שמחמת [חוסר] הפנאי הניחה בצ"ע.
 
 
 
@@ -49760,7 +50423,7 @@ Version (He): Friedberg Edition (Segments: 104, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20One%20Who%20Injures%20a%20Person%20or%20Property/r/8:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20One%20Who%20Injures%20a%20Person%20or%20Property/r/8:2:2)
 
 
-**והנה**הטור ז"ל חו"מ סי' שפ"ח כתב במה דברים אמורים שהראה מעצמו בלי אונס, או שאנסוהו להראות שלו והראה שלו ושל חבירו או שיסרו אותו ולא אמרו לו על מה והראה ממון חבירו ונפטר בו בכך חייב, וכתב עליו הרב בית יוסף ז"ל כן משמע התם בעובדא דההוא גברא דאפקידו גביה כסא דכספא, סליקו גנבי עליה שקלה ויהבה להו ע"כ, והקושי מבואר, דהתם שאני דנשא ונתן ביד, ודברי הטור הם בהראה להם, והרב בית חדש ז"ל שם כתב, דנראה שכתב כן משום מתניתין דהגוזל שדה מחבירו ונטלוה מסיקין וכו', ואסיקנא כלישנא קמא, לא צריכא דאחוי אחויי, ומפרש הטור ז"ל דהיינו שאנסוהו מסיקין ויסרו אותו וכו', ע"כ. וגם דבריו מגומגמין, דמשמע שהטור פוסק כלישנא קמא, וזה אינו, מכמה טעמי, חדא, דדרך הפוסקים לפסוק כלישנא בתרא, ועוד הרי הטור ז"ל הזכיר הלישנא בתרא שכתב או שאנסוהו להראות שלו והראה שלו ושל חבירו, הרי שפסק כלישנא בתרא להדיא, דללישנא קמא באונס פטור עכ"פ כמו שהוכחנו לעיל, ויותר היה ראוי לומר דפסק כלישנא בתרא, ומינה דאף ביסרו אותו דהיינו מסיקין דמתניתין והראה ממון חבירו דחייב, דאף שלא אמרו לו על מה, השכל מחייב דאינם מבקשין אלא ממונו של עצמו, ומה לו להראות של אחרים הרי נמצא שפטר עצמו בממון של אחרים שהוא חייב, והנה רבינו ז"ל לא הזכיר הא דאנסוהו להראות את שלו והראה שלו ושל חבירו דהיינו לישנא בתרא, וצריך לומר דממה שכתב ואם נשא ונתן ביד אע"פ שהוא אנוס חייב לשלם מינה נפיק דמכל שכן אם הראה שלו ושל חבירו, דהא בשל חבירו לא אנסוהו, וכן כתב ז"ל ודייק טפי שסיים רבינו שהמציל עצמו בממון חבירו חייב לשלם.
+**והנה** הטור ז"ל חו"מ סי' שפ"ח כתב במה דברים אמורים שהראה מעצמו בלי אונס, או שאנסוהו להראות שלו והראה שלו ושל חבירו או שיסרו אותו ולא אמרו לו על מה והראה ממון חבירו ונפטר בו בכך חייב, וכתב עליו הרב בית יוסף ז"ל כן משמע התם בעובדא דההוא גברא דאפקידו גביה כסא דכספא, סליקו גנבי עליה שקלה ויהבה להו ע"כ, והקושי מבואר, דהתם שאני דנשא ונתן ביד, ודברי הטור הם בהראה להם, והרב בית חדש ז"ל שם כתב, דנראה שכתב כן משום מתניתין דהגוזל שדה מחבירו ונטלוה מסיקין וכו', ואסיקנא כלישנא קמא, לא צריכא דאחוי אחויי, ומפרש הטור ז"ל דהיינו שאנסוהו מסיקין ויסרו אותו וכו', ע"כ. וגם דבריו מגומגמין, דמשמע שהטור פוסק כלישנא קמא, וזה אינו, מכמה טעמי, חדא, דדרך הפוסקים לפסוק כלישנא בתרא, ועוד הרי הטור ז"ל הזכיר הלישנא בתרא שכתב או שאנסוהו להראות שלו והראה שלו ושל חבירו, הרי שפסק כלישנא בתרא להדיא, דללישנא קמא באונס פטור עכ"פ כמו שהוכחנו לעיל, ויותר היה ראוי לומר דפסק כלישנא בתרא, ומינה דאף ביסרו אותו דהיינו מסיקין דמתניתין והראה ממון חבירו דחייב, דאף שלא אמרו לו על מה, השכל מחייב דאינם מבקשין אלא ממונו של עצמו, ומה לו להראות של אחרים הרי נמצא שפטר עצמו בממון של אחרים שהוא חייב, והנה רבינו ז"ל לא הזכיר הא דאנסוהו להראות את שלו והראה שלו ושל חבירו דהיינו לישנא בתרא, וצריך לומר דממה שכתב ואם נשא ונתן ביד אע"פ שהוא אנוס חייב לשלם מינה נפיק דמכל שכן אם הראה שלו ושל חבירו, דהא בשל חבירו לא אנסוהו, וכן כתב ז"ל ודייק טפי שסיים רבינו שהמציל עצמו בממון חבירו חייב לשלם.
 
 
 
@@ -50008,7 +50671,7 @@ Version (He): Friedberg Edition (Segments: 184, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/1:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/1:9:2)
 
 
-**עוד**נקדים ההיא דחזקת הבתים דף מ"ז [ע"ב], אמר רב הונא תליוה וזבין זביניה זביני, ומסיק סברא הוא אגב אונסיה גמר ומקנה, ופירש רש"י זלה"ה הואיל ואיכא תרתי יסורין ומתן מעות ע"כ, והמתבאר מזה מהך סוגיא דאין חילוק בין אמר רוצה אני ללא אמר, דהא תלי טעמא דאגב אונסיה וכו', אכן בבבא קמא דף ס"ב [ע"א], אמר ליה רב אדא בריה דרב אויא לרב אשי מה בין גזלן לחמסן, א"ל חסמן יהיב דמי, גזלן לא יהיב דמי, א"ל אי יהיב דמי חמסן קרית ליה, והאמר רב הונא תליוה וזבין זביניה זביני, לא קשיא הא דאמר רוצה הא דלא אמר רוצה אני ע"כ, הרי מוכרח מהאי סוגיא דההיא דתליוה וזבין היא דווקא באומר רוצה אני, ונראה דפליגא אההיא דחזקת הבתים, אכן יש לומר בחדא מתרתי, או דגם ההיא דחזקת הבתים באומר רוצה אני דוקא היא, ומשו"ה אהני לן סברא דאגב אונסיה וכו', וזו היא דעת הראב"ד וכדלקמן בע"ה, [או] שנאמר דאף תירוצא לא קאי אלא [א]חמסן דכלפי שהוקשה לו אי יהיב דמי חמסן קרית ליה וכו', ותריץ לו דאין הכי נמי דאף דיהיב דמי מקרי חמסן, מפני שלא אמר רוצה אני, דאי אמר רוצה אני תו לא מקרי חמסן לענין לאו, נמצא דבההיא דתליוה וזבין לפי האמת אין חילוק בין אמר רוצה אני ללא אמר, וזו היא דעת רבינו זלה"ה כדלקמן בע"ה, והשתא הרב המגיד מפרש דלדעת רבינו דההיא דשינוי קונה היינו ע"י נתינת הדמים, דאז האמת קנה הגזילה לגמרי, וזה הוא מה שסיים אף כאן קנה בדמים, כלומר כי התם ממש, אי נמי יש לומר כפשוטו דכי היכי דשינוי קונה, אף נתינת הדמים דסבר וקיבל קונה ג"כ, וכל זה נראה מוכרח שהרי הרב המגיד ז"ל סיים, כדאיתא התם דהיינו היא גופא מוכרח שהבין כן בדעת רבינו, וכיון שאין דבר מנגדינו אלא פשטן של דברים, אינו פלא אם רבינו מפרש כן, ותתרוץ קושית מהר"י הכהן ז"ל.
+**עוד** נקדים ההיא דחזקת הבתים דף מ"ז [ע"ב], אמר רב הונא תליוה וזבין זביניה זביני, ומסיק סברא הוא אגב אונסיה גמר ומקנה, ופירש רש"י זלה"ה הואיל ואיכא תרתי יסורין ומתן מעות ע"כ, והמתבאר מזה מהך סוגיא דאין חילוק בין אמר רוצה אני ללא אמר, דהא תלי טעמא דאגב אונסיה וכו', אכן בבבא קמא דף ס"ב [ע"א], אמר ליה רב אדא בריה דרב אויא לרב אשי מה בין גזלן לחמסן, א"ל חסמן יהיב דמי, גזלן לא יהיב דמי, א"ל אי יהיב דמי חמסן קרית ליה, והאמר רב הונא תליוה וזבין זביניה זביני, לא קשיא הא דאמר רוצה הא דלא אמר רוצה אני ע"כ, הרי מוכרח מהאי סוגיא דההיא דתליוה וזבין היא דווקא באומר רוצה אני, ונראה דפליגא אההיא דחזקת הבתים, אכן יש לומר בחדא מתרתי, או דגם ההיא דחזקת הבתים באומר רוצה אני דוקא היא, ומשו"ה אהני לן סברא דאגב אונסיה וכו', וזו היא דעת הראב"ד וכדלקמן בע"ה, [או] שנאמר דאף תירוצא לא קאי אלא [א]חמסן דכלפי שהוקשה לו אי יהיב דמי חמסן קרית ליה וכו', ותריץ לו דאין הכי נמי דאף דיהיב דמי מקרי חמסן, מפני שלא אמר רוצה אני, דאי אמר רוצה אני תו לא מקרי חמסן לענין לאו, נמצא דבההיא דתליוה וזבין לפי האמת אין חילוק בין אמר רוצה אני ללא אמר, וזו היא דעת רבינו זלה"ה כדלקמן בע"ה, והשתא הרב המגיד מפרש דלדעת רבינו דההיא דשינוי קונה היינו ע"י נתינת הדמים, דאז האמת קנה הגזילה לגמרי, וזה הוא מה שסיים אף כאן קנה בדמים, כלומר כי התם ממש, אי נמי יש לומר כפשוטו דכי היכי דשינוי קונה, אף נתינת הדמים דסבר וקיבל קונה ג"כ, וכל זה נראה מוכרח שהרי הרב המגיד ז"ל סיים, כדאיתא התם דהיינו היא גופא מוכרח שהבין כן בדעת רבינו, וכיון שאין דבר מנגדינו אלא פשטן של דברים, אינו פלא אם רבינו מפרש כן, ותתרוץ קושית מהר"י הכהן ז"ל.
 
 
 ###### Maaseh Rokeach on Robbery and Lost Property 1:9:3
@@ -50016,7 +50679,7 @@ Version (He): Friedberg Edition (Segments: 184, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/1:9:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/1:9:3)
 
 
-**גם**מה שהקשה הרב לח"מ ז"ל בפרק י' דמכירה, אהא דכתב הרב המגיד ז"ל בדעת רבינו, דאע"פ שעבר הלאו דלא תחמוד המקח קיים דא"כ, מה הקשו בגמרא אי יהיב דמי חמסן קרית ליה, והא אמר רב הונא, ומאי קושיא הא אע"פ שהוא חמסן ועבר על(יו) לאו דלא תחמוד מקחו קיים וכו' ע"כ, והניחו בצ"ע. וכן הקשה הרב מהרש"ך ז"ל ח"א דף ל"ו, ואחר המחילה הראויה אין כל תמיהה ולא קושיא, דאף דחמסן הוא ג"כ חמדן, ועובר אתרי לאווי כמו שכתבו התוס' שם, לא מפני זה נאמר דחמדן שכתב רבינו הוי חמסן, דזה אינו באמת, תדע דחמדן בתחלת השתדלותו עובר הלאו אף שאינו גומר עד שעת לקיחה, וכמו שכתב הרב המגיד בביאור דברי רבינו, משא"כ החמסן כמבואר, ומעין זה השיג הרב בתי כהונה ז"ל שם, והרב עצמות יוסף דף י"ג כתב והוא פשוט הרבה.
+**גם** מה שהקשה הרב לח"מ ז"ל בפרק י' דמכירה, אהא דכתב הרב המגיד ז"ל בדעת רבינו, דאע"פ שעבר הלאו דלא תחמוד המקח קיים דא"כ, מה הקשו בגמרא אי יהיב דמי חמסן קרית ליה, והא אמר רב הונא, ומאי קושיא הא אע"פ שהוא חמסן ועבר על(יו) לאו דלא תחמוד מקחו קיים וכו' ע"כ, והניחו בצ"ע. וכן הקשה הרב מהרש"ך ז"ל ח"א דף ל"ו, ואחר המחילה הראויה אין כל תמיהה ולא קושיא, דאף דחמסן הוא ג"כ חמדן, ועובר אתרי לאווי כמו שכתבו התוס' שם, לא מפני זה נאמר דחמדן שכתב רבינו הוי חמסן, דזה אינו באמת, תדע דחמדן בתחלת השתדלותו עובר הלאו אף שאינו גומר עד שעת לקיחה, וכמו שכתב הרב המגיד בביאור דברי רבינו, משא"כ החמסן כמבואר, ומעין זה השיג הרב בתי כהונה ז"ל שם, והרב עצמות יוסף דף י"ג כתב והוא פשוט הרבה.
 
 
 ###### Maaseh Rokeach on Robbery and Lost Property 1:9:4
@@ -50024,7 +50687,7 @@ Version (He): Friedberg Edition (Segments: 184, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/1:9:4](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/1:9:4)
 
 
-**עוד**תמהתי על הרב מהרש"ך ז"ל שם, שהרבה להקשות על דברי הרב המגיד הנזכרים והניחם בצ"ע, והדברים נראים פשוטים, תחלה הקשה על מה שכתב רבינו ריש פרק ד' דאישות דהאיש שאנסוהו לקדש עד שיקדש בעל כרחו מקודשת, והשיג עליו הראב"ד ז"ל והוא שיאמר רוצה אני וכתב עליו הרב המגיד זלה"ה שהרי זה דומה למי שמכר באונס שהמקח קיים, כמו שכתב פרק י' דהלכות מכירה, ולא ראיתי שהצריך שם הראב"ד שיאמר רוצה אני, אלא כל זמן שהוא [עושה] הדבר קיים ע"כ, והקשה עליו [מהרש"ך] ממה שאיתא בפרקין [וזה לשונו], דהמעיין בלשונו [של הרה"מ] יראה בבירור שכתב [ש]הראב"ד ז"ל סובר שלהיות המקח קיים על כן צריך שיאמר רוצה אני, וגם הרמב"ם ז"ל לדעתו שכתב שם סובר כן, וא"כ יש לדקדק במה שכתב (בפרק א' ובמי) [בהלכות אישות במי] שתליוהו למכור דלא בעינן שיאמר רוצה אני להיות המקח קיים, בין להרמב"ם בין להראב"ד ע"כ [דברי מהרש"ך], תחלה מה שיחס להרמב"ם בדעת הרב המגיד שלהיות המקח קיים צריך שיאמר רוצה אני, זה אינו דדבר [זה] לא ימצא ברמב"ם בשום מקום, וגם בדברי הרב המגיד אין מקום להבין כן, לא בפרקין ולא בהלכות אישות, ואדרבה מדהשיג הראב"ד ש"מ דרבינו אינו מחלק, וגם בעיקר קושיתו יש לומר, דלעולם אימא לך דבתליוה וזבין לא בעינן שיאמר רוצה אני, וכוונת הרב המגיד דכאן בחומד דאין כאן אונס גמור, פשיטא ודאי דבאמרו רוצה אני לא גרע מתליוה וזבין סתמא דהמקח קיים, הכי נמי אף דאין שם אונס ודאי דברוצה אני הוי המקח מקח לדעת הראב"ד ז"ל.
+**עוד** תמהתי על הרב מהרש"ך ז"ל שם, שהרבה להקשות על דברי הרב המגיד הנזכרים והניחם בצ"ע, והדברים נראים פשוטים, תחלה הקשה על מה שכתב רבינו ריש פרק ד' דאישות דהאיש שאנסוהו לקדש עד שיקדש בעל כרחו מקודשת, והשיג עליו הראב"ד ז"ל והוא שיאמר רוצה אני וכתב עליו הרב המגיד זלה"ה שהרי זה דומה למי שמכר באונס שהמקח קיים, כמו שכתב פרק י' דהלכות מכירה, ולא ראיתי שהצריך שם הראב"ד שיאמר רוצה אני, אלא כל זמן שהוא [עושה] הדבר קיים ע"כ, והקשה עליו [מהרש"ך] ממה שאיתא בפרקין [וזה לשונו], דהמעיין בלשונו [של הרה"מ] יראה בבירור שכתב [ש]הראב"ד ז"ל סובר שלהיות המקח קיים על כן צריך שיאמר רוצה אני, וגם הרמב"ם ז"ל לדעתו שכתב שם סובר כן, וא"כ יש לדקדק במה שכתב (בפרק א' ובמי) [בהלכות אישות במי] שתליוהו למכור דלא בעינן שיאמר רוצה אני להיות המקח קיים, בין להרמב"ם בין להראב"ד ע"כ [דברי מהרש"ך], תחלה מה שיחס להרמב"ם בדעת הרב המגיד שלהיות המקח קיים צריך שיאמר רוצה אני, זה אינו דדבר [זה] לא ימצא ברמב"ם בשום מקום, וגם בדברי הרב המגיד אין מקום להבין כן, לא בפרקין ולא בהלכות אישות, ואדרבה מדהשיג הראב"ד ש"מ דרבינו אינו מחלק, וגם בעיקר קושיתו יש לומר, דלעולם אימא לך דבתליוה וזבין לא בעינן שיאמר רוצה אני, וכוונת הרב המגיד דכאן בחומד דאין כאן אונס גמור, פשיטא ודאי דבאמרו רוצה אני לא גרע מתליוה וזבין סתמא דהמקח קיים, הכי נמי אף דאין שם אונס ודאי דברוצה אני הוי המקח מקח לדעת הראב"ד ז"ל.
 
 
 ###### Maaseh Rokeach on Robbery and Lost Property 1:9:5
@@ -50032,7 +50695,7 @@ Version (He): Friedberg Edition (Segments: 184, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/1:9:5](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/1:9:5)
 
 
-**אכן**האמת יורה דרכו דדברי הרב המגיד שם קשים מצד אחר, דהא על כרחך הראב"ד ז"ל דסבירא ליה שם וכאן, דבעינן שיאמר רוצה אני, לא הוציאו מכלל, אלא מהסוגיא דבבא קמא דף ס"ב כנזכר, דמתרץ הא דאמר רוצה אני הא דלא אמר רוצה אני, ומפרש הדברים כפשטן דקאי גם לתליוה וזבין, א"כ מוכרח דגם בהלכות מכירה סבירא ליה הכי, אלא ומה שלא השיג שם מוכרח דסמך על מה שהשיג כאן, ובהלכות אישות, (ובמכ"ש) [ובמ"ש] הסוגיות כאמור לעיל, וכיון שכן מאי האי דקאמר הרב המגיד ז"ל דלא מצינו בהלכות מכירה שהשיג הראב"ד ז"ל, הלא אם איתא מנא ליה להראב"ד (דברייתא) [דבורא] דרוצה אני כלל, עוד הקשה ז"ל הרש"ך להרב המגיד ז"ל, מההיא דחמסן דלעיל שהיא קושית הרב לחם משנה ז"ל, וכבר כתבנו שאין כאן קושיא כלל, עוד הקשה ז"ל, (דע"כ) [דע"פ] דברי הרב המגיד ז"ל דאף כאן קנה הדבר בדמים, מעתה מה הוצרך הרמב"ם פרק י' דהלכות מכירה לתת טעם למי שאנסוהו שהיה המקח קיים שמפני אנסו גמר ומקנה, בלאו הכי הוי המקח קיים ואפילו שלא גמר והקנה כיון שקנהו בדמים, דהוי כמו שגוזל את חבירו וקנה בשינוי ע"כ, וגם מזה אין כאן קושיא, חדא, דרבינו לישנא דגמרא נקט, ועוד דעד כאן לא כתב הרב המגיד ז"ל דקניה בדמים מהני אלא לגבי לוקח דהיינו החמדן דגזירת הכתוב היא דליקני, משא"כ המוכר דאף שמקבל הדמים אימא דלא גמר ומקנה, ולכך בעינן ע"י האונס.:
+**אכן** האמת יורה דרכו דדברי הרב המגיד שם קשים מצד אחר, דהא על כרחך הראב"ד ז"ל דסבירא ליה שם וכאן, דבעינן שיאמר רוצה אני, לא הוציאו מכלל, אלא מהסוגיא דבבא קמא דף ס"ב כנזכר, דמתרץ הא דאמר רוצה אני הא דלא אמר רוצה אני, ומפרש הדברים כפשטן דקאי גם לתליוה וזבין, א"כ מוכרח דגם בהלכות מכירה סבירא ליה הכי, אלא ומה שלא השיג שם מוכרח דסמך על מה שהשיג כאן, ובהלכות אישות, (ובמכ"ש) [ובמ"ש] הסוגיות כאמור לעיל, וכיון שכן מאי האי דקאמר הרב המגיד ז"ל דלא מצינו בהלכות מכירה שהשיג הראב"ד ז"ל, הלא אם איתא מנא ליה להראב"ד (דברייתא) [דבורא] דרוצה אני כלל, עוד הקשה ז"ל הרש"ך להרב המגיד ז"ל, מההיא דחמסן דלעיל שהיא קושית הרב לחם משנה ז"ל, וכבר כתבנו שאין כאן קושיא כלל, עוד הקשה ז"ל, (דע"כ) [דע"פ] דברי הרב המגיד ז"ל דאף כאן קנה הדבר בדמים, מעתה מה הוצרך הרמב"ם פרק י' דהלכות מכירה לתת טעם למי שאנסוהו שהיה המקח קיים שמפני אנסו גמר ומקנה, בלאו הכי הוי המקח קיים ואפילו שלא גמר והקנה כיון שקנהו בדמים, דהוי כמו שגוזל את חבירו וקנה בשינוי ע"כ, וגם מזה אין כאן קושיא, חדא, דרבינו לישנא דגמרא נקט, ועוד דעד כאן לא כתב הרב המגיד ז"ל דקניה בדמים מהני אלא לגבי לוקח דהיינו החמדן דגזירת הכתוב היא דליקני, משא"כ המוכר דאף שמקבל הדמים אימא דלא גמר ומקנה, ולכך בעינן ע"י האונס.:
 
 
 ###### Maaseh Rokeach on Robbery and Lost Property 1:9:6
@@ -50040,7 +50703,7 @@ Version (He): Friedberg Edition (Segments: 184, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/1:9:6](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/1:9:6)
 
 
-**עוד**הקשה ז"ל במה שכתב פרק י' דהלכות מכירה על מ"ש (ד)הרמב"ם ז"ל, במה דברים אמורים באונס שהרי הוא חמסן וכו', זה לשונו שם, הלוקח באונס נקרא חמסן כל זמן שלא נתרצה המוכר אע"פ שנתן דמים, משמע דאם נתרצה לא הוי חמסן, וממה שכתב בהלכות אישות יראה שאע"פ שנתרצה נקרא חמסן ע"כ, זה גרם להרב ז"ל, מפני שנמשך אחר קושיתו הראשונה להשוות חמדן לחמסן, וכבר הוכחנו באמיתיות דלא ראי זה כראי זה, דאף [ד]חמסן הוא חמדן ג"כ, מכל מקום אינו מוכרח שהחמדן יהיה חמסן כמבואר בדברי רבינו כאן, דאינו עושה אלא ע"י השתדלות והפצרת דמים, ופשיטא שזה אינו חמסן, דחמסן הוי גזלן בפרהסיא ובזרוע, עוד הקשה הרב זלה"ה מההיא דבבבא קמא דגם בתליוה וזבין בעינן שיאמר רוצה אני, וכבר כתבנו דהרב המגיד ז"ל בעד רבינו מפרשה חמסן קרית ליה לגבי תליוה וזבין וכו', (שם) [עם] כי עדיין קשה מה שהקשינו להרה"מ ז"ל בדעת הראב"ד ז"ל, וכבר פסק רבינו כתרוצה דבבא קמא דגבי חמסן יש לחלק בין אמר רוצה אני ללא אמר, כמו שנראה ממה שכתב פרק י' דהלכות עדות [הל' ד'], דדברי הרב המגיד פרק י' דהלכות מכירה, [קשים] ועיין להרב לח"מ ז"ל פרק ד' דהלכות אישות [דג"כ הקשה כן], דבמה שכתבנו יתיישבו הקושיות שהקשה ז"ל.
+**עוד** הקשה ז"ל במה שכתב פרק י' דהלכות מכירה על מ"ש (ד)הרמב"ם ז"ל, במה דברים אמורים באונס שהרי הוא חמסן וכו', זה לשונו שם, הלוקח באונס נקרא חמסן כל זמן שלא נתרצה המוכר אע"פ שנתן דמים, משמע דאם נתרצה לא הוי חמסן, וממה שכתב בהלכות אישות יראה שאע"פ שנתרצה נקרא חמסן ע"כ, זה גרם להרב ז"ל, מפני שנמשך אחר קושיתו הראשונה להשוות חמדן לחמסן, וכבר הוכחנו באמיתיות דלא ראי זה כראי זה, דאף [ד]חמסן הוא חמדן ג"כ, מכל מקום אינו מוכרח שהחמדן יהיה חמסן כמבואר בדברי רבינו כאן, דאינו עושה אלא ע"י השתדלות והפצרת דמים, ופשיטא שזה אינו חמסן, דחמסן הוי גזלן בפרהסיא ובזרוע, עוד הקשה הרב זלה"ה מההיא דבבבא קמא דגם בתליוה וזבין בעינן שיאמר רוצה אני, וכבר כתבנו דהרב המגיד ז"ל בעד רבינו מפרשה חמסן קרית ליה לגבי תליוה וזבין וכו', (שם) [עם] כי עדיין קשה מה שהקשינו להרה"מ ז"ל בדעת הראב"ד ז"ל, וכבר פסק רבינו כתרוצה דבבא קמא דגבי חמסן יש לחלק בין אמר רוצה אני ללא אמר, כמו שנראה ממה שכתב פרק י' דהלכות עדות [הל' ד'], דדברי הרב המגיד פרק י' דהלכות מכירה, [קשים] ועיין להרב לח"מ ז"ל פרק ד' דהלכות אישות [דג"כ הקשה כן], דבמה שכתבנו יתיישבו הקושיות שהקשה ז"ל.
 
 
 
@@ -50564,7 +51227,7 @@ Version (He): Friedberg Edition (Segments: 184, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/5:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/5:11:2)
 
 
-**ובסמ"ע**(כתב) בחו"מ סי' שס"ח ראיתי שדקדק מדכתב רבינו מפני שזו כמכירה היא וכו', דמורה דכוונתו דהייאוש תלוי במפני דהוי כמכירה, גם ממה שכתב תיבת ממנה, נראה דסבירא ליה דודאי סתם נגזל מליסטים גוי או ממוכר גוי אינו מתייאש מטעם דגויים דייני בגיתי, ומהאי טעמא המציל מהם צריך להחמיר, ודווקא בזה שנטלו המוכס ונתנו לאחר תחת כסותו דהוי ליה כמכירה, בזה קאמר דנתייאשו הבעלים ממנו דכיון דרוצה דהוי ליה כאילו כבר נמכר ויצא מתחת יד המוכס אזי מתייאש נפשו מלהדר אחר כסותו או חמורו זה שהם ביד זה וכו' ע"כ, ולתירוץ זה אכתי קשה דרב אשי שחילק בין גוי לישראל אמתניתין קאי, דהא קתני עלה לא שנו וכו', הרי דגם המציאות דנטלו ונתנו מחלקינן בגוי לישראל, ואיך כתבו הרב דבזו דנטלו ונתנו שאני דהוי ליה כמכירה וכו', הרי לדידיה הדרא קושיא לדוכתא, ותו דאם איתא מאי פריך תלמודא אעולא מהך מתניתין דנטלו מוכסים את חמורו וכו', הא לא דמי דהכא שאני דהוי כמכירה, לכן נראה יותר כדברי הרב לח"מ ז"ל, ולענין דיוקי דברי רבינו עיין להרב בית חדש ז"ל, ועי' לקמן בפ' ו' בע"ה.
+**ובסמ"ע** (כתב) בחו"מ סי' שס"ח ראיתי שדקדק מדכתב רבינו מפני שזו כמכירה היא וכו', דמורה דכוונתו דהייאוש תלוי במפני דהוי כמכירה, גם ממה שכתב תיבת ממנה, נראה דסבירא ליה דודאי סתם נגזל מליסטים גוי או ממוכר גוי אינו מתייאש מטעם דגויים דייני בגיתי, ומהאי טעמא המציל מהם צריך להחמיר, ודווקא בזה שנטלו המוכס ונתנו לאחר תחת כסותו דהוי ליה כמכירה, בזה קאמר דנתייאשו הבעלים ממנו דכיון דרוצה דהוי ליה כאילו כבר נמכר ויצא מתחת יד המוכס אזי מתייאש נפשו מלהדר אחר כסותו או חמורו זה שהם ביד זה וכו' ע"כ, ולתירוץ זה אכתי קשה דרב אשי שחילק בין גוי לישראל אמתניתין קאי, דהא קתני עלה לא שנו וכו', הרי דגם המציאות דנטלו ונתנו מחלקינן בגוי לישראל, ואיך כתבו הרב דבזו דנטלו ונתנו שאני דהוי ליה כמכירה וכו', הרי לדידיה הדרא קושיא לדוכתא, ותו דאם איתא מאי פריך תלמודא אעולא מהך מתניתין דנטלו מוכסים את חמורו וכו', הא לא דמי דהכא שאני דהוי כמכירה, לכן נראה יותר כדברי הרב לח"מ ז"ל, ולענין דיוקי דברי רבינו עיין להרב בית חדש ז"ל, ועי' לקמן בפ' ו' בע"ה.
 
 
 ###### Maaseh Rokeach on Robbery and Lost Property 5:11:3
@@ -50572,7 +51235,7 @@ Version (He): Friedberg Edition (Segments: 184, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/5:11:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/5:11:3)
 
 
-**ועיין**מה שכתב הרב המגיד ז"ל, ופירש רבינו אוקמתיה דרבא וברייתא דרב אשי דאמר במוכס כותי עסקינן אף אמתניתין ולא פליגא אשאר אוקמיתא, והקשה הרב לחם משנה ז"ל דא"כ מאי הך ברייתא שהביא רב אשי לראיה דישראל וגוי שבאו לדין וכו', ומה שייך הא פלוגתא להך הא טעמא לא הוי אלא מפני שחזקתם שהוא נוטל יותר מן הראוי לו ע"כ, והרואה שדברי הרב המגיד ז"ל מוכרחים בדעת רבינו, דהוי דייקי דבריו, וצריך לומר דרב אשי מלתא פסיקתא נקט דמתניתין וברייתא דאסרו, במוכס גוי נינהו, דאין בו שום חילוק, ומינה דאוקימתא דעומד מאליו או שאין לו קצבה מוכרח דבישראל היא דיש לחלק בו כמבואר, ובדברי הכסף משנה ז"ל נפל ט"ס דמה שכתב מכל מקום יאוש כדי, צריך לומר מאי טעמא יאוש כדי, ומה שכתב ופסק רבינו כסתם מתניתין, צריך לומר ופסק רבינו כלישנא בתרא, דאתי כסתם מתניתין.
+**ועיין** מה שכתב הרב המגיד ז"ל, ופירש רבינו אוקמתיה דרבא וברייתא דרב אשי דאמר במוכס כותי עסקינן אף אמתניתין ולא פליגא אשאר אוקמיתא, והקשה הרב לחם משנה ז"ל דא"כ מאי הך ברייתא שהביא רב אשי לראיה דישראל וגוי שבאו לדין וכו', ומה שייך הא פלוגתא להך הא טעמא לא הוי אלא מפני שחזקתם שהוא נוטל יותר מן הראוי לו ע"כ, והרואה שדברי הרב המגיד ז"ל מוכרחים בדעת רבינו, דהוי דייקי דבריו, וצריך לומר דרב אשי מלתא פסיקתא נקט דמתניתין וברייתא דאסרו, במוכס גוי נינהו, דאין בו שום חילוק, ומינה דאוקימתא דעומד מאליו או שאין לו קצבה מוכרח דבישראל היא דיש לחלק בו כמבואר, ובדברי הכסף משנה ז"ל נפל ט"ס דמה שכתב מכל מקום יאוש כדי, צריך לומר מאי טעמא יאוש כדי, ומה שכתב ופסק רבינו כסתם מתניתין, צריך לומר ופסק רבינו כלישנא בתרא, דאתי כסתם מתניתין.
 
 
 ###### Maaseh Rokeach on Robbery and Lost Property 5:11:4
@@ -50646,7 +51309,7 @@ Version (He): Friedberg Edition (Segments: 184, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/6:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/6:3:2)
 
 
-**לכן**אבאר הסוגיא לענ"ד, וממילא רווחא שמעתא בע"ה, אמאי דכתב מפני שהבעלים [מתייאשין] מהם, קאמר רב אשי לא שנו וכו', ומתקיף עליה רב יוסף, ומסיק אלא איתמר אסיפא איתמר, המציל מן הגויים ומן הליסטים אם נתייאשו הבעלים אין, סתמא לא, [לא] שנו אלא גויים דדייני בגיתי לא מייאש, אבל ליסטים ישראל כיון דאמרי מימר מייאש ע"כ, נמצא מדסיפא בגויים מכלל דרישא בישראל, ולעולא דקיימא לן כוותיה רישא איירי בידוע ודברי הכל, וסיפא דאיירי בגויים אם ידוע הדבר ברור דמיקרי יאוש, ובסתמא לא מייאש, וההיא דעורות מתוקמא בישראל ובסתמא, דאז מחלקינן בין גזלן לגנב, ומה שכתב רבינו כאן וכל שכן בידוע מתייאש, שהוא הדין היוצא מהרישא דמוקמינן בידוע, הא סתמא בגנב דהיינו ליסטים מתייאש, דדין עורות הידוע מסתמא דליסטים הוי גנב, ובגזלן דהיינו מוכס ישראל לא מייאש, ולכך מוקמינן למתניתין אליבא דעולא בידוע, דהוי מלתא פסיקתא, אבל מסתמא שהוא הדיוק צריכין אנו להשוותו לדינן של רבנן בעורות, דמחלקינן בין גזלן לגנב, והשתא ברישא דמתניתין דהיינו מוכס דמוקמינן לה בידוע הא סתמא לא מתייאש, משום דהוי גזלן ישראל, משא"כ במוכס גוי דאף במסתמא מתייאש, וזהו הדין שהזכיר רבינו לעיל, גבי נטלו מוכסים את חמורו וכו', דאיירי במוכס גוי כדמוכח מבמה דברים אמורים שכתב שם רבינו, וזה הוציאו רבינו מכח דיוקא, דרישא איירי בישראל ובידוע הא בסתמא לא אייאש, וכל זה במוכס ישראל הא במוכס גוי מתייאש אבל בדיוקא דלסטים דהיינו גנב בנטלן וכו', לא שני לן בין ישראל לגוי, כיון דאין ידוע מי הוא, והיינו טעמא דרבינו לעיל לא העתיק אלא מוכס, וכל זה הוא בנטלו ונתנו לו אחרת, דכיון דהוי כמכירה אמרינן דנתייאשו אף בסתם, משא"כ המציל מידם דיודע שזה ודאי גזול אז בין מוכס בין ליסטים אין לן לחלק בין נתייאשו ללא, שזה הוא הדין שכתב רבינו כאן, ונמצאו דברי רבינו שרירין וקיימין, ולאידך קושיות שהקשה הרב לח"מ ז"ל, הלא ידוע מה שכתב הכסף משנה ז"ל להליץ בעד רבינו בההיא דהלכות תרומות, אשר על פי כל האמור יש לנו לומר דבההיא דאיסורי מזבח סמך למה שכתב במקומות אחרים, ועיין להכסף משנה שם.
+**לכן** אבאר הסוגיא לענ"ד, וממילא רווחא שמעתא בע"ה, אמאי דכתב מפני שהבעלים [מתייאשין] מהם, קאמר רב אשי לא שנו וכו', ומתקיף עליה רב יוסף, ומסיק אלא איתמר אסיפא איתמר, המציל מן הגויים ומן הליסטים אם נתייאשו הבעלים אין, סתמא לא, [לא] שנו אלא גויים דדייני בגיתי לא מייאש, אבל ליסטים ישראל כיון דאמרי מימר מייאש ע"כ, נמצא מדסיפא בגויים מכלל דרישא בישראל, ולעולא דקיימא לן כוותיה רישא איירי בידוע ודברי הכל, וסיפא דאיירי בגויים אם ידוע הדבר ברור דמיקרי יאוש, ובסתמא לא מייאש, וההיא דעורות מתוקמא בישראל ובסתמא, דאז מחלקינן בין גזלן לגנב, ומה שכתב רבינו כאן וכל שכן בידוע מתייאש, שהוא הדין היוצא מהרישא דמוקמינן בידוע, הא סתמא בגנב דהיינו ליסטים מתייאש, דדין עורות הידוע מסתמא דליסטים הוי גנב, ובגזלן דהיינו מוכס ישראל לא מייאש, ולכך מוקמינן למתניתין אליבא דעולא בידוע, דהוי מלתא פסיקתא, אבל מסתמא שהוא הדיוק צריכין אנו להשוותו לדינן של רבנן בעורות, דמחלקינן בין גזלן לגנב, והשתא ברישא דמתניתין דהיינו מוכס דמוקמינן לה בידוע הא סתמא לא מתייאש, משום דהוי גזלן ישראל, משא"כ במוכס גוי דאף במסתמא מתייאש, וזהו הדין שהזכיר רבינו לעיל, גבי נטלו מוכסים את חמורו וכו', דאיירי במוכס גוי כדמוכח מבמה דברים אמורים שכתב שם רבינו, וזה הוציאו רבינו מכח דיוקא, דרישא איירי בישראל ובידוע הא בסתמא לא אייאש, וכל זה במוכס ישראל הא במוכס גוי מתייאש אבל בדיוקא דלסטים דהיינו גנב בנטלן וכו', לא שני לן בין ישראל לגוי, כיון דאין ידוע מי הוא, והיינו טעמא דרבינו לעיל לא העתיק אלא מוכס, וכל זה הוא בנטלו ונתנו לו אחרת, דכיון דהוי כמכירה אמרינן דנתייאשו אף בסתם, משא"כ המציל מידם דיודע שזה ודאי גזול אז בין מוכס בין ליסטים אין לן לחלק בין נתייאשו ללא, שזה הוא הדין שכתב רבינו כאן, ונמצאו דברי רבינו שרירין וקיימין, ולאידך קושיות שהקשה הרב לח"מ ז"ל, הלא ידוע מה שכתב הכסף משנה ז"ל להליץ בעד רבינו בההיא דהלכות תרומות, אשר על פי כל האמור יש לנו לומר דבההיא דאיסורי מזבח סמך למה שכתב במקומות אחרים, ועיין להכסף משנה שם.
 
 
 
@@ -50701,7 +51364,7 @@ Version (He): Friedberg Edition (Segments: 184, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/8:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/8:8:2)
 
 
-**הן**אמת דהך קושיא שייכא בגמרא לרבא גופיה דף ק"י ע"ב, דהא רבא גופיה מיבעיא ליה בדף ק"ה [ע"א] נשבע על החמץ שעבר עליו הפסח מהו, ופשיט ליה רבין דאע"ג דעפרא בעלמא הוא, כיון דאי מיגנב בעי שלומי ליה ממונא מעליא, השתא נמי ממונא קא כפר ליה ע"כ, הרי דבנשבע ממונא מעליא בעי שלומי, והיכי קאמר הכא (דאין) [דאי] יורשין הוו היינו האי דירתי, (מוכיח) [מורית], גם דרבי יוסי הגלילי ור' עקיבא נחלקו בדף ק"ט [ע"א], בגזל הגר ונשבע וזקפן עליו במלוה אי זכה הלה במה שבידו או יוציא הגזילה מתחת ידו, דאי לא נשבע זכה הלה במה שבידו, ורבא גופיה מפרש דלר"ע דלנפשיה לא מצי מחיל, ומוקים לגזל הגר דניתנו לכהנים לר"י הגלילי בהודה לאחר מיתה, משמע דאם לא נשבע אין כאן חלק לכהנים, וכבר נתעורר בכל זה המשנה למלך ז"ל לעיל פרק ג', ולא תריץ כלום עיי"ש. ולענ"ד נראה דבהא בחמץ שעבר עליו הפסח, קים להו לרז"ל דבגר שמת חייב ליתנו לכהנים, דעד כאן לא אמרו דאומר לו הרי שלך לפניך אלא בישראל, או הוא או יורשיו, אבל בגר שאין לו יורשים בהא לא איירי רבא בהנך בעיות ומימרות דלעיל, דפשיטא שיש לו לקיים מצות השבת גזילה והיא לכהנים אלא שנסתפק אי יהיב להו גזילה בעיניה או דמיה כשעת הגזילה, ואף לרבינו שפסק לעיל דין ד' שיוציא הגזילה מתחת ידו, ולא קפיד שיתנה לכהנים, היינו בדבר שיכול לקיים בו מצות השבה, משא"כ באיסורי הנאה דאין כאן השבה דעפרא בעלמא הוא דיהב ליה בעי למיתב דמיה לכהנים, דאף (אם) [דאם] הגר היה קיים היה אומר לו הרי שלך לפניך היינו דוקא בדידיה שזה הוא מה שגזל לו, אבל בנותן לכהן דרך מתנה בעינן דמיה דווקא, ולכך רבינו לא הזכיר בדין זה החומש כלל, מפני שחומש אינו בא אלא מצד השבועה, והכא אין כאן שבועה, זה נראה לענ"ד מוכרח דברי רבינו והמעיין יבחין.
+**הן** אמת דהך קושיא שייכא בגמרא לרבא גופיה דף ק"י ע"ב, דהא רבא גופיה מיבעיא ליה בדף ק"ה [ע"א] נשבע על החמץ שעבר עליו הפסח מהו, ופשיט ליה רבין דאע"ג דעפרא בעלמא הוא, כיון דאי מיגנב בעי שלומי ליה ממונא מעליא, השתא נמי ממונא קא כפר ליה ע"כ, הרי דבנשבע ממונא מעליא בעי שלומי, והיכי קאמר הכא (דאין) [דאי] יורשין הוו היינו האי דירתי, (מוכיח) [מורית], גם דרבי יוסי הגלילי ור' עקיבא נחלקו בדף ק"ט [ע"א], בגזל הגר ונשבע וזקפן עליו במלוה אי זכה הלה במה שבידו או יוציא הגזילה מתחת ידו, דאי לא נשבע זכה הלה במה שבידו, ורבא גופיה מפרש דלר"ע דלנפשיה לא מצי מחיל, ומוקים לגזל הגר דניתנו לכהנים לר"י הגלילי בהודה לאחר מיתה, משמע דאם לא נשבע אין כאן חלק לכהנים, וכבר נתעורר בכל זה המשנה למלך ז"ל לעיל פרק ג', ולא תריץ כלום עיי"ש. ולענ"ד נראה דבהא בחמץ שעבר עליו הפסח, קים להו לרז"ל דבגר שמת חייב ליתנו לכהנים, דעד כאן לא אמרו דאומר לו הרי שלך לפניך אלא בישראל, או הוא או יורשיו, אבל בגר שאין לו יורשים בהא לא איירי רבא בהנך בעיות ומימרות דלעיל, דפשיטא שיש לו לקיים מצות השבת גזילה והיא לכהנים אלא שנסתפק אי יהיב להו גזילה בעיניה או דמיה כשעת הגזילה, ואף לרבינו שפסק לעיל דין ד' שיוציא הגזילה מתחת ידו, ולא קפיד שיתנה לכהנים, היינו בדבר שיכול לקיים בו מצות השבה, משא"כ באיסורי הנאה דאין כאן השבה דעפרא בעלמא הוא דיהב ליה בעי למיתב דמיה לכהנים, דאף (אם) [דאם] הגר היה קיים היה אומר לו הרי שלך לפניך היינו דוקא בדידיה שזה הוא מה שגזל לו, אבל בנותן לכהן דרך מתנה בעינן דמיה דווקא, ולכך רבינו לא הזכיר בדין זה החומש כלל, מפני שחומש אינו בא אלא מצד השבועה, והכא אין כאן שבועה, זה נראה לענ"ד מוכרח דברי רבינו והמעיין יבחין.
 
 
 
@@ -51146,7 +51809,7 @@ Version (He): Friedberg Edition (Segments: 184, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/13:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/13:1:2)
 
 
-**אמנם**האמת נראה שאין זו כוונת הרב המגיד ז"ל, אלא בא לבאר דלא נימא דכי היכי דקפדינן אשעת אבידה ואשעת מציאה, נקפיד ג"כ אשעת חזרה, ונימא דהיינו שעת מציאה, ואם הוזלה אחר מציאה נקפיד [ו]יפטר מלהשיבה, קמשמע לן רבינו דאפ"ה חייב להחזירה, וכזה הבין הלח"מ ז"ל, וכתב על דברי הכסף משנה דלא ידע למה כתב כן, והנה ראיתי להב"ח ז"ל דאשכח לן מרגינתא מההיא דפרק הזהב (בבא מציעא דף נ"ה), דקתני חמש פרוטות [הן] וחד מינייהו המוצא אבידה שוה פרוטה חייב להכריז ואע"ג דזל, ופירש רש"י אע"ג דזל בין מציאה להכרזה ע"כ, וזהו האפילו שכתב רבינו ומכוון לדברי הרב המגיד ז"ל, ואף שלא ביאר מקור הדין מכל מקום כיון אל האמת, אלא דעם כל זה עדיין לא נמצא הביאור בדברי רבינו דין הגמרא דאלו מציאות, דהוזלה בין אבידה למציאה, ואף לפירוש שהוא נכלל במה שכתב אפילו היתה שוה בעת המציאה והוזלה, כלומר בכל גווני בין הוזלה אח"כ בין הוזלה בנתיים דהיינו בין אבידה למציאה, דבשעת אבידה אין לטעות שהרי הקדים המוצא אבידה שהוא חייב להחזירה, וכבר הקדים בפ' י"א דין י"ב דאבידה שאין בה שו"פ אינו חייב ליטפל בה ולא להחזירה ע"כ, ומה מתוק מדבש דרך זה שנמצא שכלל בו הדין דפרק אלו מציאות והדין דפרק הזהב כנ"ל.
+**אמנם** האמת נראה שאין זו כוונת הרב המגיד ז"ל, אלא בא לבאר דלא נימא דכי היכי דקפדינן אשעת אבידה ואשעת מציאה, נקפיד ג"כ אשעת חזרה, ונימא דהיינו שעת מציאה, ואם הוזלה אחר מציאה נקפיד [ו]יפטר מלהשיבה, קמשמע לן רבינו דאפ"ה חייב להחזירה, וכזה הבין הלח"מ ז"ל, וכתב על דברי הכסף משנה דלא ידע למה כתב כן, והנה ראיתי להב"ח ז"ל דאשכח לן מרגינתא מההיא דפרק הזהב (בבא מציעא דף נ"ה), דקתני חמש פרוטות [הן] וחד מינייהו המוצא אבידה שוה פרוטה חייב להכריז ואע"ג דזל, ופירש רש"י אע"ג דזל בין מציאה להכרזה ע"כ, וזהו האפילו שכתב רבינו ומכוון לדברי הרב המגיד ז"ל, ואף שלא ביאר מקור הדין מכל מקום כיון אל האמת, אלא דעם כל זה עדיין לא נמצא הביאור בדברי רבינו דין הגמרא דאלו מציאות, דהוזלה בין אבידה למציאה, ואף לפירוש שהוא נכלל במה שכתב אפילו היתה שוה בעת המציאה והוזלה, כלומר בכל גווני בין הוזלה אח"כ בין הוזלה בנתיים דהיינו בין אבידה למציאה, דבשעת אבידה אין לטעות שהרי הקדים המוצא אבידה שהוא חייב להחזירה, וכבר הקדים בפ' י"א דין י"ב דאבידה שאין בה שו"פ אינו חייב ליטפל בה ולא להחזירה ע"כ, ומה מתוק מדבש דרך זה שנמצא שכלל בו הדין דפרק אלו מציאות והדין דפרק הזהב כנ"ל.
 
 
 
@@ -51381,7 +52044,7 @@ Version (He): Friedberg Edition (Segments: 184, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/14:13:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/14:13:3)
 
 
-**כיצד היה עוסק במס' נדה וכו'.**קשה קצת דמי הכריחו לפרש כן דמשמע מדבריו דאם היא מסכתא אחרת שאין שייך גנאי לא ישנה, ואילו בגמרא (מסתפק) [כתבו מסכתא] סתם דמשמע הטעם שלא ישבח את עצמו, ואפשר דרבינו קשיתיה קושית התוס' שם ובקדושין דף ל' [ע"א], תנו רבנן ושננתם שיהיו דברי תורה מסודרין בפיך שאם ישאלך אדם דבר שלא תגמגם ותאמר לו, אלא אמור לו מיד וכו', ולא ניחא ליה בתירוץ ר"ת שם, לכך כתב דהכא בלימוד דאפשר שימשך ממנו דבר גנאי קאמר, דומיא דאושפיזא ופוריא וכו', ונכון. והמפרשים ז"ל נקטו סימן לזה אל"ף פיך לומר איני יודע, ר"ת אושפיזא לימוד פוריא.
+**כיצד היה עוסק במס' נדה וכו'.** קשה קצת דמי הכריחו לפרש כן דמשמע מדבריו דאם היא מסכתא אחרת שאין שייך גנאי לא ישנה, ואילו בגמרא (מסתפק) [כתבו מסכתא] סתם דמשמע הטעם שלא ישבח את עצמו, ואפשר דרבינו קשיתיה קושית התוס' שם ובקדושין דף ל' [ע"א], תנו רבנן ושננתם שיהיו דברי תורה מסודרין בפיך שאם ישאלך אדם דבר שלא תגמגם ותאמר לו, אלא אמור לו מיד וכו', ולא ניחא ליה בתירוץ ר"ת שם, לכך כתב דהכא בלימוד דאפשר שימשך ממנו דבר גנאי קאמר, דומיא דאושפיזא ופוריא וכו', ונכון. והמפרשים ז"ל נקטו סימן לזה אל"ף פיך לומר איני יודע, ר"ת אושפיזא לימוד פוריא.
 
 
 ###### Maaseh Rokeach on Robbery and Lost Property 14:13:4
@@ -51471,7 +52134,7 @@ Version (He): Friedberg Edition (Segments: 184, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/15:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/15:8:2)
 
 
-**ובזה**תתורץ על נכון קושית הטור ז"ל שהזכיר הכסף משנה שהקשה דלא נהירא, דבגמרא מוקי למתניתין דמצא פירות הרי אלו שלו במכנשתא דבי דרי שמדעת הונחו שם ונתייאשו הבעלים וכו' ע"כ, נראה שהבין ז"ל דדין זה שהזכיר רבינו הוא דין המשנה, ואין נראה כן דדין המשנה הזכירו רבינו לקמן דין י"ב, באוקימתא דרב יצחק כדמותו, ודין זה הוציאו רבינו מדברי הגמרא, דאמרו אי דרך נפילה וכו', והכסף משנה נדחק מפני קושיא זו, דהך אוקימתא דמכנשתא דבי דרי היינו מקמי דידעינן טעמא דיקירי, אבל בתר דידעינן מתניתין בכל אופן מתוקמא וכו', וכן כתב בית יוסף חו"מ סי' רס"ב בשם הרב המרשים ז"ל עיי"ש, והוא דוחק שהרי אוקימתא דיקירי לא נאמר בגמרא אלא גבי עיגולי דבילה, ואם איתא לפחות הוי ליה למימר השתא דאתית להכי גם גבי פירות מפוזרים היינו טעמא משום דיקירי, וכמו שכתב הדרישה ופרישה ז"ל שם אם איתא שנפלה אוקימתא דמכנשתא דבי דרי, ומכל שכן שרבינו הזכירה לקמן, ודו"ק היטב.
+**ובזה** תתורץ על נכון קושית הטור ז"ל שהזכיר הכסף משנה שהקשה דלא נהירא, דבגמרא מוקי למתניתין דמצא פירות הרי אלו שלו במכנשתא דבי דרי שמדעת הונחו שם ונתייאשו הבעלים וכו' ע"כ, נראה שהבין ז"ל דדין זה שהזכיר רבינו הוא דין המשנה, ואין נראה כן דדין המשנה הזכירו רבינו לקמן דין י"ב, באוקימתא דרב יצחק כדמותו, ודין זה הוציאו רבינו מדברי הגמרא, דאמרו אי דרך נפילה וכו', והכסף משנה נדחק מפני קושיא זו, דהך אוקימתא דמכנשתא דבי דרי היינו מקמי דידעינן טעמא דיקירי, אבל בתר דידעינן מתניתין בכל אופן מתוקמא וכו', וכן כתב בית יוסף חו"מ סי' רס"ב בשם הרב המרשים ז"ל עיי"ש, והוא דוחק שהרי אוקימתא דיקירי לא נאמר בגמרא אלא גבי עיגולי דבילה, ואם איתא לפחות הוי ליה למימר השתא דאתית להכי גם גבי פירות מפוזרים היינו טעמא משום דיקירי, וכמו שכתב הדרישה ופרישה ז"ל שם אם איתא שנפלה אוקימתא דמכנשתא דבי דרי, ומכל שכן שרבינו הזכירה לקמן, ודו"ק היטב.
 
 
 
@@ -51669,7 +52332,7 @@ Version (He): Friedberg Edition (Segments: 184, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/17:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Robbery%20and%20Lost%20Property/r/17:1:2)
 
 
-**והנה**ידוע דהרב המגיד ז"ל כתב דמדסתם רבינו, נראה שהוא סומך על האוקימתא הראשונה וכו', כלומר דלא פליגי רבנן ולכך לא נתן טעם דגלי אדעתיה וכו', והכסף משנה ז"ל הקשה עליו, דאם כן לא הוי ליה לרבינו לכתוב לשון אפילו, דזה מורה דלא פסק כאוקימתא קמייתא ע"כ, ולענ"ד הא לא מכרעא, דלכל הפירושים יש להקשות כן, דבלישנא קמייתא הביאו ההיא דנפל או פירס טליתו עליה, וידוע דזו וא"צ לומר זו היא, אמטו להכי נקט רבינו לשון אפילו, כלומר לא מיבעיא שאר מציאות דגריעי מנפל שייך שפיר האי לישנא, אף אם נאמר דפסק כטעמא דגלי דעתיה וכו', כי הדדי מיתני התם גבי פיאה, ולא ביארו רבינו מטעמא דלא פלוג כאמור, ולפ"ז מה שכתב רבנו או לרשותו, כוונתו בחצר המשתמרת ע"פ מה שכתב לקמן דין ח', אי נמי אף שאינה משתמרת כיון שהיא לדעתו, או אפשר דהיינו בתוך ד' אמות ובסימטא כמו שכתב לקמן דין ט', ודין הנפילה יתבאר כפי ענינו, ועיין להפרי חדש ז"ל בנמוקיו על רבינו שגם הוא הסביר צד אפילו שכתב רבינו, והליץ בעד הרב המגיד ז"ל.
+**והנה** ידוע דהרב המגיד ז"ל כתב דמדסתם רבינו, נראה שהוא סומך על האוקימתא הראשונה וכו', כלומר דלא פליגי רבנן ולכך לא נתן טעם דגלי אדעתיה וכו', והכסף משנה ז"ל הקשה עליו, דאם כן לא הוי ליה לרבינו לכתוב לשון אפילו, דזה מורה דלא פסק כאוקימתא קמייתא ע"כ, ולענ"ד הא לא מכרעא, דלכל הפירושים יש להקשות כן, דבלישנא קמייתא הביאו ההיא דנפל או פירס טליתו עליה, וידוע דזו וא"צ לומר זו היא, אמטו להכי נקט רבינו לשון אפילו, כלומר לא מיבעיא שאר מציאות דגריעי מנפל שייך שפיר האי לישנא, אף אם נאמר דפסק כטעמא דגלי דעתיה וכו', כי הדדי מיתני התם גבי פיאה, ולא ביארו רבינו מטעמא דלא פלוג כאמור, ולפ"ז מה שכתב רבנו או לרשותו, כוונתו בחצר המשתמרת ע"פ מה שכתב לקמן דין ח', אי נמי אף שאינה משתמרת כיון שהיא לדעתו, או אפשר דהיינו בתוך ד' אמות ובסימטא כמו שכתב לקמן דין ט', ודין הנפילה יתבאר כפי ענינו, ועיין להפרי חדש ז"ל בנמוקיו על רבינו שגם הוא הסביר צד אפילו שכתב רבינו, והליץ בעד הרב המגיד ז"ל.
 
 
 
@@ -52509,7 +53172,7 @@ Version (He): Friedberg Edition (Segments: 89, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Theft/r/6:3:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Theft/r/6:3:3)
 
 
-**אכן**ראיתי להטור שם שחילק בדבר וכתב, במה דברים אמורים בסתם וכו', אבל אם ידוע לו שעדיין לא חלק אסור ליקח ממנו, והקשה עליו הרב בית יוסף ז"ל דאיך פסק כמר זוטרא הא כיון דאמימר ורב אשי עבוד עובדא דלא כוותיה הלכה כוותייהו דרבים נינהו וכו', ונדחק לתרץ דכיון דמסקנא דאמרי ליה השתא וכו' ולא הקשה על מר זוטרא משמע שהודו לדבריו עיי"ש, והרב ב"ח ז"ל שם דחה דברי הב"י, וכתב עליו שלא דקדק בדברי התוס' הנ"ל, וחלק על פסקו בשו"ע עיי"ש, ואחרי המחילה הראויה התפלל על אחרים וכו', שהרי הב"י פסק כדברי רבינו ממה שכתב והכריח הדבר כמו שכתבתי ואיך הרב ב"ח לא השגיח בזה, ובדברי הכסף משנה כאן גם יש כדי להליץ בעד הטור [ש]כתב שלמד כן מדברי הרא"ש ז"ל, שהזכיר אותו מעשה דפרק אלו מציאות וחילק חילוק התוס' הנ"ל, משמע שדעתו לפסוק כמר זוטרא, דאל"כ לא הוי ליה להזכירו כלל כמו שכתב הרי"ף ז"ל שלא הזכיר אלא עובדא דרבא עיי"ש, ולענ"ד אי מהא לא איריא דאימא דהיא גופא אתי לאשמועינן הרא"ש ז"ל, דהוה סלקא דעתך לחלק כסברת מר זוטרא ע"פ דברי התוס' קמשמע לן דאין לחלק, שהרי אמימר ורב אשי [רבים נינהו] לגבי מר זוטרא, ואנן בדידן טפי אית לן להסכים דברי הרי"ף עם רבינו והרא"ש ז"ל, מלומר שהרא"ש פליג, (ומסלקא דעתך) [ועוד] שהרי סתם, ואם איתא היה לו לבאר שההלכה היא כדברי מר זוטרא דאף דהוי יחיד דהוי רבותא טפי והמעיין יבחין.
+**אכן** ראיתי להטור שם שחילק בדבר וכתב, במה דברים אמורים בסתם וכו', אבל אם ידוע לו שעדיין לא חלק אסור ליקח ממנו, והקשה עליו הרב בית יוסף ז"ל דאיך פסק כמר זוטרא הא כיון דאמימר ורב אשי עבוד עובדא דלא כוותיה הלכה כוותייהו דרבים נינהו וכו', ונדחק לתרץ דכיון דמסקנא דאמרי ליה השתא וכו' ולא הקשה על מר זוטרא משמע שהודו לדבריו עיי"ש, והרב ב"ח ז"ל שם דחה דברי הב"י, וכתב עליו שלא דקדק בדברי התוס' הנ"ל, וחלק על פסקו בשו"ע עיי"ש, ואחרי המחילה הראויה התפלל על אחרים וכו', שהרי הב"י פסק כדברי רבינו ממה שכתב והכריח הדבר כמו שכתבתי ואיך הרב ב"ח לא השגיח בזה, ובדברי הכסף משנה כאן גם יש כדי להליץ בעד הטור [ש]כתב שלמד כן מדברי הרא"ש ז"ל, שהזכיר אותו מעשה דפרק אלו מציאות וחילק חילוק התוס' הנ"ל, משמע שדעתו לפסוק כמר זוטרא, דאל"כ לא הוי ליה להזכירו כלל כמו שכתב הרי"ף ז"ל שלא הזכיר אלא עובדא דרבא עיי"ש, ולענ"ד אי מהא לא איריא דאימא דהיא גופא אתי לאשמועינן הרא"ש ז"ל, דהוה סלקא דעתך לחלק כסברת מר זוטרא ע"פ דברי התוס' קמשמע לן דאין לחלק, שהרי אמימר ורב אשי [רבים נינהו] לגבי מר זוטרא, ואנן בדידן טפי אית לן להסכים דברי הרי"ף עם רבינו והרא"ש ז"ל, מלומר שהרא"ש פליג, (ומסלקא דעתך) [ועוד] שהרי סתם, ואם איתא היה לו לבאר שההלכה היא כדברי מר זוטרא דאף דהוי יחיד דהוי רבותא טפי והמעיין יבחין.
 
 
 
@@ -53436,7 +54099,7 @@ Version (He): Friedberg Edition (Segments: 143, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Damages%20to%20Property/r/5:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Damages%20to%20Property/r/5:9:2)
 
 
-**ודין**כלב רע וסולם רעוע נתבאר פרק ו' [דהלכות] תלמוד תורה דין י"ד עיי"ש.
+**ודין** כלב רע וסולם רעוע נתבאר פרק ו' [דהלכות] תלמוד תורה דין י"ד עיי"ש.
 
 
 
@@ -53673,7 +54336,7 @@ Version (He): Friedberg Edition (Segments: 143, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Damages%20to%20Property/r/9:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Damages%20to%20Property/r/9:1:2)
 
 
-**ולענ"ד**הא לא מכרעא שהרי עיקר למודו של רבא דמוכח מיניה דעובר ירך אמו הוא, היתה כי ליתא לפרה דמשתלם חצי נזק מן העובר וכמו שכתבו התוס', דאטו שני שוורים שאבד אחד מהם מי משלם, אידך, חלקו וחלק חבירו, ודין זה לא הזכירו רבינו כלל, משום דסבירא ליה דלאו הלכתא הוא, שהרי לדברי רבא שם דף מ"ז [ע"א] אתיא מתניתין דדף ל"ג כר' ישמעאל, דסבירא ליה בעל חוב הוא, ולא כר' עקיבא דסבירא ליה שותפים נינהו, כמו שכתבו התוס' שם בד"ה ליתא לפרה וכו', ואנן קיימא לן כר' עקיבא מחבירו, וכיון שכן רבינו כר"ת ז"ל, וזהו דעת הראב"ד והרב כסף משנה בפרק ז' דהלכות עבדים, ודייקו טפי דברי רבינו, דלקמן פרק י"א דין י"א פסק, דהיא וולדה נגחו, ושוב הביא דין ילדה אחר גמר דין דולדה אסור שהעובר ירך אמו הוא, וכוונתו כמו שכתבו התוס' שם דכיון דעד עכשיו היה חיות הולד תלוי באם, הוי ליה כאלו עמד דין שניהם להריגה ולאו משום דהוי ירך אמו, דאל"כ למה הוצרך רבינו לטעם היא וולדה נגחו, תיפוק ליה משום דעובר ירך אמו הוא, אלא ודאי הדברים מוכיחים דסבירא ליה דלאו ירך אמו הוא, ובהכי ניחא לההיא דפרק ד' דפסולי המוקדשין דין ו' דפסק דאם שיירו משוייר משום דלאו ירך אמו הוא, וכבר ביאר שם הרב לח"מ ז"ל דטעמו משום דאדם מתכפר בשבח הקדש, והרב עצמות יוסף ז"ל שכתב [כן] נראה שלא ראה דבריו עיי"ש. וניחא נמי לההיא דאיסורי מזבח [שהשוה] החיטים לוולדות שהרי נשתנו, הרי דלאו ירך אמם נינהו, וניחא נמי מה שפסק סוף פרק י"ב דהלכות סנהדרין גבי היתה עוברה ונגמר דינה דלה ולוולדה נגמר כיון דהוי בגופה, וכמ"ש פרק קמא דערכין, אכן ראיתי להרב המגיד ז"ל בפרק שלישי דהלכות נחלות דין ב' הניח להן אביהם וכו', שנראה מדבריו דרבינו סבירא ליה עובר ירך אמו הוא, אכן יש לתמוה עליו ממה שפסק רבינו בפרק ג' דאיסורי מזבח הנ"ל, שכתב רבינו להדיא שהרי נשתנו וכו', ומעתה מה שכתב רבינו כאן מפני שהוא מגופה הכוונה שהיא וולדה הזיקו, וכתב כן לחלק בינה לביצת התרנגולת.
+**ולענ"ד** הא לא מכרעא שהרי עיקר למודו של רבא דמוכח מיניה דעובר ירך אמו הוא, היתה כי ליתא לפרה דמשתלם חצי נזק מן העובר וכמו שכתבו התוס', דאטו שני שוורים שאבד אחד מהם מי משלם, אידך, חלקו וחלק חבירו, ודין זה לא הזכירו רבינו כלל, משום דסבירא ליה דלאו הלכתא הוא, שהרי לדברי רבא שם דף מ"ז [ע"א] אתיא מתניתין דדף ל"ג כר' ישמעאל, דסבירא ליה בעל חוב הוא, ולא כר' עקיבא דסבירא ליה שותפים נינהו, כמו שכתבו התוס' שם בד"ה ליתא לפרה וכו', ואנן קיימא לן כר' עקיבא מחבירו, וכיון שכן רבינו כר"ת ז"ל, וזהו דעת הראב"ד והרב כסף משנה בפרק ז' דהלכות עבדים, ודייקו טפי דברי רבינו, דלקמן פרק י"א דין י"א פסק, דהיא וולדה נגחו, ושוב הביא דין ילדה אחר גמר דין דולדה אסור שהעובר ירך אמו הוא, וכוונתו כמו שכתבו התוס' שם דכיון דעד עכשיו היה חיות הולד תלוי באם, הוי ליה כאלו עמד דין שניהם להריגה ולאו משום דהוי ירך אמו, דאל"כ למה הוצרך רבינו לטעם היא וולדה נגחו, תיפוק ליה משום דעובר ירך אמו הוא, אלא ודאי הדברים מוכיחים דסבירא ליה דלאו ירך אמו הוא, ובהכי ניחא לההיא דפרק ד' דפסולי המוקדשין דין ו' דפסק דאם שיירו משוייר משום דלאו ירך אמו הוא, וכבר ביאר שם הרב לח"מ ז"ל דטעמו משום דאדם מתכפר בשבח הקדש, והרב עצמות יוסף ז"ל שכתב [כן] נראה שלא ראה דבריו עיי"ש. וניחא נמי לההיא דאיסורי מזבח [שהשוה] החיטים לוולדות שהרי נשתנו, הרי דלאו ירך אמם נינהו, וניחא נמי מה שפסק סוף פרק י"ב דהלכות סנהדרין גבי היתה עוברה ונגמר דינה דלה ולוולדה נגמר כיון דהוי בגופה, וכמ"ש פרק קמא דערכין, אכן ראיתי להרב המגיד ז"ל בפרק שלישי דהלכות נחלות דין ב' הניח להן אביהם וכו', שנראה מדבריו דרבינו סבירא ליה עובר ירך אמו הוא, אכן יש לתמוה עליו ממה שפסק רבינו בפרק ג' דאיסורי מזבח הנ"ל, שכתב רבינו להדיא שהרי נשתנו וכו', ומעתה מה שכתב רבינו כאן מפני שהוא מגופה הכוונה שהיא וולדה הזיקו, וכתב כן לחלק בינה לביצת התרנגולת.
 
 
 
@@ -54432,6 +55095,900 @@ Version (He): Friedberg Edition (Segments: 143, License: Public Domain)
 
 ---
 
+# Maaseh Rokeach on Immersion Pools
+
+מעשה רקח על הלכות מקואות
+
+Link: [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools)
+
+חיבור הלכתי פורץ-דרך וחדשני מבחינת היקפו ואופן סידור הדינים שבו. נכתב על ידי הרמב"ם במאה ה-12.
+
+Legal code written by Maimonides in the 12th century, groundbreaking in its organization and scope.
+
+Sections: Chapter-Halacha-Comment
+
+Location: Halakhah/Mishneh Torah/Commentary/Maaseh Rokeach/Sefer Taharah
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Friedberg Edition (Segments: 81, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Halacha 2
+
+###### Maaseh Rokeach on Immersion Pools 1:2:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:2:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:2:1)
+
+
+**וזה שנאמר בזב וכו'.** וביאורו לקמן הל' י' והוא מהתורת כהנים:
+
+
+
+### Halacha 3
+
+###### Maaseh Rokeach on Immersion Pools 1:3:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:3:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:3:1)
+
+
+**אפילו חיברו בקרקע ואפילו קבעו במסמר.** קצת קשה דהכא משמע דקבעו במסמרין ובנאו בקרקע לא ביטלו מתורת כלי ולעיל בפ' כ"ו דהלכות כלים פסק דאם קבעו במסמרין ובנה עליו טהור הן אמת דהתם בראוי למדרס קאמר דעדיין לא נחתא ליה טומאה משא"כ הכא שכבר נטמא ובא לטהרו ע"י קביעות ובנין דלא מהני אלא דכפ"ז אם כבר נטמא במדרס אפילו קבעו במסמרין ובנין לא מהני כי הכא וקשה קצת דקי"ל מעשה מבטל מיד מעשה כמ"ש רבינו שם פ"א הל' י' ותו דמאי שנא מסדין ועשאו וילון דטהור כמ"ש פכ"ג הל' י' שם ויש ליישב דשאני כלי חרס דגזרת הכתוב היא דאין בו אלא שבירה ועיין מ"ש פ"ח דמעשה הקרבנות הל' י"ד:
+
+
+
+### Halacha 4
+
+###### Maaseh Rokeach on Immersion Pools 1:4:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:4:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:4:1)
+
+
+**שאין מתטהר במקוה אלא הכלים האמורין בתורה.** הרשב"א ז"ל בתשובה סימן תקמ"ז נשאל על כלי חרס המצופין באבר אם דינן ככלי חרס או ככלי מתכת עיי"ש ולדעת רבינו נראה פשוט שהרי לא הוזכרו בתורה והרי הם ככלי חרס שכתב דינן לעיל הל' ג':
+
+
+
+### Halacha 5
+
+###### Maaseh Rokeach on Immersion Pools 1:5:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:5:1)
+
+
+**הזב אין לו טהרה וכו'.** לקמן פ"ט הל' ח' ביאר רבינו פרטי דין זה וכאן דרך אגב ראיתי להמל"מ ז"ל שהביא שבשו"ת הגאונים סימן ר"ו כתוב נדה שטבלה בים לא עלתה לה טבילה מפני שהוא כמקוה שאינו מים חיים שבוש הוא ע"כ ותמיהני עליו איך ייחס שבוש להגאונים זלה"ה וממקום שבא הרי הרב ב"י יו"ד ריש סי' ר"א הביא שכן פי' רש"י פרק ב' דבכורות גבי אבוה דשמואל עביד לבנתיה מקואות לחד לישנא דזבה טעונה מים חיים והגם דשאר המפרשים דחו פי' זה מ"מ כיון שהם גאונים ופי' רש"י אף אי איהו גופיה לא ס"ל הכי לא יתכן לכתוב עליהם שהוא שבוש ח"ו והרואה יראה שעיקר הדין לא נפק"מ אלא מהתוספתא ואין לנו אלא משנה ולא גמרא בזה ואין ספק דהנך גאונים ופי' שהביא רש"י ז"ל יש להם ראיות מספיקות לדעתם ז"ל אלא דלפסק הלכה אחרי רבים כתיב:
+
+
+
+### Halacha 8
+
+###### Maaseh Rokeach on Immersion Pools 1:8:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:8:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:8:1)
+
+
+**או ירדה להקר.** כתב מרן ז"ל פשוט הוא דהוי כאילו אמר ואצ"ל אם ירדה להקר ע"כ ומ"מ עדיין יש לדקדק דלמאי אצטריך ליה לרבינו הך ואצ"ל כלל דהן אמת דבגמרא דחולין דף ל"א אמר רב פפא לר' נתן שנפלה מן הגשר לרבנן שירדה להקר וא"כ אפשר דלישנא דרבנן נקט אף דאפסיקה התם הלכתא כר"נ אלא דמ"מ קשה דרבינו סיים דלתרומה וקדשים אינה טהורה עד שתטבול בכוונה דמשמע דאף בטבלה להקר אינו מועיל לתרומה וקדשים ואמאי הרי טבלה ונתכוונה וי"ל דתרומה וקדשים אפילו נתכוונה לטבילה גמורה אינו מועיל עד שתתכוין לאותו דבר כמ"ש רבינו פי"ג דשאר אבות הטומאות הל' ב' עיי"ש:
+
+
+
+### Halacha 11
+
+###### Maaseh Rokeach on Immersion Pools 1:11:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:11:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:11:1)
+
+
+**אשה אינה טובלת בנמל וכו'.** מבואר הדבר דרבינו לא הוה גריס בפ' התינוקת דף ס"ז אע"ג דהשתא ליכא אימר ברדיוני נפל וכמ"ש התוס' שם ד"ה אשה לא תטבול בנמל וכו' וידוע דמרן ז"ל האריך לבאר דעת רבינו דס"ל דגזרת מרחצאות ליתא ועיין בשו"ת זרע אברהם ז"ל יו"ד סי' כ' דף פ"ז ע"ג שעמד בדברי מרן ז"ל הללו:
+
+
+
+### Halacha 12
+
+###### Maaseh Rokeach on Immersion Pools 1:12:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:12:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/1:12:1)
+
+
+**דבר מדבריהם.** צ"ל דבר מדברים ועיין במג"ע:
+
+
+
+## Chapter 2
+
+
+### Halacha 1
+
+###### Maaseh Rokeach on Immersion Pools 2:1:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:1:1)
+
+
+**וגלד שחוץ למכה.** בדפוס מגדל עוז כתוב וגלד שעל גבי המכה ונראה דגירסתינו עיקר שהרי לקמן הל' י"ד פסק דגלד שהעלתה המכה אינו חוצץ וכן בהל' כ':
+
+
+###### Maaseh Rokeach on Immersion Pools 2:1:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:1:2)
+
+
+**ושאר כל הטיט כשהוא לח אינו חוצץ.** הכי תנן פ"ט דמקואות אלא דקשיא לי מההיא דנדה דף ס"ז אמר שמואל בר יצחק אשה לא תטבול בנמל אע"ג דהשתא ליכא אימר ברדיוני נפל ופי' רש"י בנמל פורט"ו מקום שהספינות נקבעות שמעלות טיט וחוצץ ברדיוני נפל הטיט מעליה וכו' ע"כ והרי שם אינו אלא טיט לח ולמה הוא חוצץ אם לא שנאמר דאותו טיט הוא עב דהו"ל כטיט היון ששנינו שם דחוצץ:
+
+
+
+### Halacha 8
+
+###### Maaseh Rokeach on Immersion Pools 2:8:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:8:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:8:1)
+
+
+**וכן מי שבלע וכו'.** פרטי דיני טומאה בלועה ביארם רבינו פי"ד דהלכות כלים עיי"ש:
+
+
+
+### Halacha 9
+
+###### Maaseh Rokeach on Immersion Pools 2:9:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:9:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:9:1)
+
+
+**ראשם מודבק.** בדפוס מג"ע וראשן מודבק:
+
+
+
+### Halacha 10
+
+###### Maaseh Rokeach on Immersion Pools 2:10:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:10:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:10:1)
+
+
+**לא יטבול וכו'.** כתב מרן ז"ל דאם טבל אינו חוצץ תוספתא פ"ח ע"כ והתוס' יו"ט ז"ל הביא תוספתא דמשמע מינה בהיפך ואולי גירסת מרן ז"ל אינה כן ובאמת דהוה מצי למידק דאם טבל אינו חוצץ מדלא כללה בהנך דרישא וכמ"ש הרב ז"ל:
+
+
+
+### Halacha 12
+
+###### Maaseh Rokeach on Immersion Pools 2:12:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:12:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:12:1)
+
+
+**המפשלת בנה לאחוריה וכו'.** דין זה הובא בדברי התוס' ז"ל בנדה דף ס"ז אלא דקשיא לי אמאי לא עלתה לה טבילה כיון דהוי מידי דרבנן דמדאורייתא בעינן רובו ומקפיד עליו כמ"ש לעיל ספ"א ותו דהוי ספק ספיקא (דהא) [דדלמא] הטיט לח ואינו חוצץ כמ"ש רבינו לעיל הל' א':
+
+
+
+### Halacha 14
+
+###### Maaseh Rokeach on Immersion Pools 2:14:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:14:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:14:1)
+
+
+**ואלו שאין חוצצין וכו'.** במשנה פרק ט' דמקואות קתני בהדייהו שרף הלח ורבינו השמיטו כאן נראה שהוא מפרשה דלאו בכל שרף קאמר אלא בשרף התות וכיוצא בה כמ"ש לעיל הל' ב' והכי עדיף טפי כי היכי דלא ליפלוג אתוספתא, אך מאי דקשיא לי מכשות של קטן שהעתיקה כאן לענין חציצה ולשון המשנה שם כשות של קטן לא טמא ולא מטמא ואין לזה עסק לענין חציצה וכמו שהעיד רבינו עצמו שם והתוס' יו"ט כתב שם דגירסא אחרת היתה לו לרבינו ותמהתי על מרן ז"ל איך לא העיר בזה:
+
+
+
+### Halacha 16
+
+###### Maaseh Rokeach on Immersion Pools 2:16:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:16:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:16:1)
+
+
+**ואם אפשר לה לחוף וכו' ה"ז משובח.** לכאורה הדברים מגומגמין חדא דנראה כסותר דברי עצמו דמזה משמע דמן הדין לא בעינן תכף לחפיפה טבילה ושוב כתב ובשעת הדחק או החולי וכו' דמשמע דבדליכא חולי או דוחק בעינן סמוך מן הדין ותו דבנדה דף ס"ח אמרו והלכתא אשה חופפת ביום וטובלת בלילה והלכתא אשה לא תחוף אלא בלילה קשיא הלכתא אהלכתא לא קשיא הא דאפשר הא דלא אפשר ע"כ משמע דבדאפשר מן הדין צריכה לסמוך החפיפה לטבילה ואיך כתב רבינו דה"ז משובח דמשמע דאינו מן הדין וי"ל משום דלעיל מינה אפליגו רב הונא ורב חסדא ורב יימר אי אמרינן שכן ודרש מרימר הלכתא כר"ח וכדמתרץ רב יימר ואף דרבינו לא פסק כדרשת מרימר וכמ"ש מרן ז"ל מ"מ חש ליה דמדברי כולן יש ללמוד דמן הדין אינו מוכרח שתהא החפיפה סמוך אלא שאם עשתה כן ה"ז משובח גם ידוע דרבינו פסק כלישנא בתרא דרבא שם דף ס"ו ואמרינן התם דללישנא בתרא לא בעינן סמוך.
+
+
+###### Maaseh Rokeach on Immersion Pools 2:16:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:16:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:16:2)
+
+
+**ובמה** שלא התיר רבינו אלא מערב שבת למוצאי שבת בס' ידי אליהו ז"ל האריך בזה ורצה להבין בדברי רבינו דהוא הדין ביו"ט אחר השבת עיי"ש דאינו מוכרח כלל:
+
+
+
+### Halacha 18
+
+###### Maaseh Rokeach on Immersion Pools 2:18:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:18:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:18:1)
+
+
+**ואפילו בחמי חמין.** טעות סופר הוא וצ"ל בחמי חמה וכן כתוב בדפוס מגדל עוז וכן הגירסא בגמרא ופי' רש"י. ומ"ש בספרי רבינו
+
+
+###### Maaseh Rokeach on Immersion Pools 2:18:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:18:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:18:2)
+
+
+**אבל הצונין** צ"ל הצוננים וכן הוא בדפוס מג"ע ומ"ש מרן בשם מהרי"ק ז"ל הוא בשורש קנ"ט:
+
+
+
+### Halacha 20
+
+###### Maaseh Rokeach on Immersion Pools 2:20:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:20:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:20:1)
+
+
+**כגלד שע"ג המכה.** לעיל הל' י"ד כתב רבינו דגלד שהעלת המכה אינו חוצץ ולכך נראה דיש להגיה כאן שחוץ למכה וכמ"ש מרן ז"ל ועיין מה שכתבתי בריש פרקין:
+
+
+
+### Halacha 23
+
+###### Maaseh Rokeach on Immersion Pools 2:23:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:23:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/2:23:1)
+
+
+**מי שטבל וכו'.** לאו דוקא באיש קאמר דהוא הדין והוא הטעם באשה וכמ"ש רבינו לעיל הל' י"ז:
+
+
+
+## Chapter 3
+
+
+### Halacha 1
+
+###### Maaseh Rokeach on Immersion Pools 3:1:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:1:1)
+
+
+**ואלו חוצצין וכו'.** בפירוש המשנה ביאר רבינו פרק ט' דמקואות דבקצת נוסחאות יש המור והוא המוסק ובקצת כתוב חומר והוא עפר דבק דומה לזפת ע"כ אלא שיש לדקדק דכאן בחיבורו כתוב המר ולקמיה העתיק המור והקומוס וכו' ואם שניהם שוין בפעולתן למה כאן כתב שחוצצין בכלים סתמא ולקמיה לא כתב דחוצץ אלא בפרטי כלים ולזה י"ל שהוא העתיק המשנה והתוספתא וכאן כתב דרך כלל ולקמיה דרך פרט ובמשנה קתני הזפת והמור בכלי זכוכית ורבינו השמיטו מפני שרצה לזווג דין המשנה עם התוספתא:
+
+
+
+### Halacha 4
+
+###### Maaseh Rokeach on Immersion Pools 3:4:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:4:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:4:1)
+
+
+**היו הזפת או המר וכיוצא בהם על בגד תלמידי חכמים.** כן משמעות לשון המשנה אמנם מהסוגיא דשבת דף קי"ד משמע דהוא הדין רבב ורבד ובפ"ה דהלכות דעות העתיק רבינו כתם או שמנונית ולכוונה זו כתב רבינו וכיוצא בהם וכתב הטעם משום הקפדה וכו':
+
+
+
+### Halacha 5
+
+###### Maaseh Rokeach on Immersion Pools 3:5:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:5:1)
+
+
+**ושל ספסלי אילנות.** לשון המשנה שם מפסלי אילנות ופי' הר"ש והרא"ש ז"ל מפסלי אילנות שנוטל הפיסולת וכו' וכ"כ בדפוס מגדל עוז:
+
+
+
+### Halacha 7
+
+###### Maaseh Rokeach on Immersion Pools 3:7:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:7:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:7:1)
+
+
+**היה הטבח וכו' ה"ז ספק.** אף דבבעיא דלא איפשיטא הו"ל לפסוק הדין להדיא אי מדאורייתא לחומרא ואי מדרבנן לקולא מ"מ מצינו לרבינו בכמה מקומות שכותב כן וכל אחד יחוש לעצמו:
+
+
+
+### Halacha 15
+
+###### Maaseh Rokeach on Immersion Pools 3:15:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:15:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:15:1)
+
+
+**קלמרין וכו'.** פי' בלעז קאלא"מרו שמשימין בתוכו הדיו וכדי שלא ישפך עוקמין את פיו מבפנים כמ"ש רבינו ושאר מפרשין ז"ל רפ"י דמקואות אלא דקצת קשה מאי שנא מצלוחית שפיה שוקע שכתב רבינו בסמוך שבנטייתה על צידה סגי והכא בעינן שיקבנה מצידה דוקא אם לא שנאמר דהקלמרין יש בו עקמומיות כמ"ש רבינו ולכך לא סגי בנטיתה על צידה ובהכי תתורץ קושיית התוס' ז"ל שהקשו דלמה לא יועיל בקלמרין שיטנו על צידו עיי"ש:
+
+
+
+### Halacha 16
+
+###### Maaseh Rokeach on Immersion Pools 3:16:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:16:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:16:1)
+
+
+**בהמה שהיה השיר וכו'.** אף דתכשיטי בהמה לאו בר קבולי טומאה נינהו כמ"ש רבינו פ"ח דכלים הל' ז' כבר תירצו בגמרא דהכא טעמא הואיל ואדם מושך בהם את הבהמה ושם הקשו והאיכא חציצה ותירץ רבי אמי בשריתכן ובמתניתא תנא במחוללין ורבינו לא ביאר זה דמפרש מחוללין דהיינו רפויין:
+
+
+
+### Halacha 18
+
+###### Maaseh Rokeach on Immersion Pools 3:18:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:18:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:18:1)
+
+
+**היה בו מי חטאת.** פי' שקדשם באפר כמ"ש בפירוש המשנה דאגב חשיבותייהו לא בטלי אלא ברובא:
+
+
+
+### Halacha 22
+
+###### Maaseh Rokeach on Immersion Pools 3:22:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:22:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:22:1)
+
+
+**הקשרים שבפתחי החלוק.** בדפוס מג"ע כתוב שבפתחי החבק ומ"ש בספרי רבינו
+
+
+###### Maaseh Rokeach on Immersion Pools 3:22:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:22:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:22:2)
+
+
+**ושנץ של סנדל** כתוב שם שנצין:
+
+
+
+### Halacha 25
+
+###### Maaseh Rokeach on Immersion Pools 3:25:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:25:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:25:1)
+
+
+**כל ידות הכלים וכו'.** אף דבית הסתרים אין צריך שיבואו בהם המים כדילפינן מידיו לא שטף במים מה ידיו בגלוי אף כל שבגלוי לאפוקי בית הסתרים ודי להם שיהיו ראוין לביאת מים כמ"ש רבינו לעיל פ"א הל' י' והכא כשמטביל מקצת היד הויא חציצה דהרי אין ראוי לביאת מים במקום חיבורן אפ"ה שפיר דמי משום דבקפידה תלי רחמנא ובכלים לא קפדי אינשי וכ"כ [הרע"ב] ז"ל:
+
+
+
+### Halacha 26
+
+###### Maaseh Rokeach on Immersion Pools 3:26:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:26:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/3:26:1)
+
+
+**אע"פ שפי הכלי צר ביותר.** פי' שהכלי שהכלים בתוכו פיו צר ביותר וכמ"ש בפירוש המשנה וצ"ל שהוא עשוי פרקים דאל"כ איך יכנסו הכלים בתוכו כיון שפיו צר כל כך ועוד צ"ל שאין הפה שוקע לתוכו דאם הוא שוקע הרי נתבאר לעיל הל' י"ד שאינו טהור עד שיטנו על צדו:
+
+
+
+## Chapter 4
+
+
+### Halacha 2
+
+###### Maaseh Rokeach on Immersion Pools 4:2:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:2:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:2:1)
+
+
+**אע"פ שפיסול מים שאובין מדברי סופרים למדוהו בהיקש וכו'.** אף דבהקש על הרוב הוא דבר תורה שהרי קי"ל אין משיבין על ההיקש ולפעמים אתי היקש ומפיק מק"ו מ"מ רבינו ס"ל דזה אינו אלא אסמכתא בעלמא ולעולם מדרבנן גמור הוא ועיין עוד לרבינו בפירוש המשנה פ"ב משנה ז' אך קשה קצת דכמה גזרות גזרו בזה כמ"ש לקמיה ואם הוא מדרבנן למה הוצרכו להחמיר כ"כ וגזרה לגזרה ויש ליישב ועיין להרב ב"י יו"ד סי' ר"א ועיין מ"ש לקמן פ"ה הל' ד':
+
+
+
+### Halacha 4
+
+###### Maaseh Rokeach on Immersion Pools 4:4:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:4:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:4:1)
+
+
+**המניח כלים תחת הצינור וכו'.** שקבעו ואח"כ חקקו קאמר וכמ"ש ז"ל בפירוש המשנה וכ"כ המפרשים ז"ל וכאן העתיק לשון המשנה וסמך על מ"ש לקמן פ"ו הל' ו' ועיין מ"ש מרן ז"ל בישוב דעת רבינו וגם בפירוש המשנה די"ח דברים פסק רבינו כר' מאיר להדיא שהרי מנה אוכלין וכלים בחדא כמסקנא דהתם ואף דבפ"ד דאיסורי ביאה פסק דחז"ל גזרו על הכותים בין זכרים בין נקבות שיהיו כזבים לכל דבריהם והך מיתוקמא מי"ח דבר לר' יוסי כדאיתא התם מ"מ אין כאן גמגום דהדין אמת לכו"ע:
+
+
+
+### Halacha 5
+
+###### Maaseh Rokeach on Immersion Pools 4:5:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:5:1)
+
+
+**וכן המסדר את הקנקנים בתוך המקוה כדי לחסמן.** הוצרך לבאר כדי לחסמן דאל"כ הו"ל כממלא שהרי נתכוון שיתמלאו ודומיא דמניח קנקנים בראש הגג דבעינן שהניחם כדי לנגבן וכמ"ש בדין הקודם:
+
+
+
+### Halacha 6
+
+###### Maaseh Rokeach on Immersion Pools 4:6:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:6:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:6:1)
+
+
+**שאם היה במקוה פחות מארבעים סאה.** בדפוס מגדל עוז מוסיף ונפלו לתוכן שלשה לוגין והשלימו לארבעים סאה הכל פסול. ונוסחתנו נראית שהרי מכמה משניות מוכח דלא בעינן שיהיו שלשה לוגין עיין בדברי רבינו לקמן פ"ה:
+
+
+
+### Halacha 7
+
+###### Maaseh Rokeach on Immersion Pools 4:7:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:7:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:7:1)
+
+
+**מקוה שיש בו ארבעים סאה וכו'.** על מ"ש מרן לתמיהת הרא"ש ז"ל על דברי רבינו היה נראה עוד שאם שאב בכד לא הוציא מהמים הכשרים משא"כ בנותן סאה ונוטל סאה שנתערבו המים שהוציא הסאה בהכרח הוא מוציא מהכשרים ולכך לא נכשיר אלא עד רובו וההיא דמקוה נמי הו"ל ע"י המשכה ולקמן פסק רבינו דשאובה שהמשיכוה כולה כשרה:
+
+
+
+### Halacha 9
+
+###### Maaseh Rokeach on Immersion Pools 4:9:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:9:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/4:9:1)
+
+
+**הורו מקצת הגאונים וכו'.** עיין לרבינו בפירוש המשנה שהפליג בדבר זה ומ"מ מדברי הרא"ש ז"ל שם נראה שתופס כדברי הגאונים ועיין עוד להרב ב"י יו"ד סי' ר"א וכבר מרן ז"ל ביאר דעת רבינו בטוב טעם ודעת עוד ראיתי בס' לחם חמודות דף ש"ח שכתב דרך אחר על דברי רבינו עיי"ש:
+
+
+
+## Chapter 5
+
+
+### Halacha 1
+
+###### Maaseh Rokeach on Immersion Pools 5:1:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:1:1)
+
+
+**כיון שנפלו ג' לוגין.** בדפוס מגדל עוז כתוב כיון שנפלו ג' לוגין שאובין לתוך ארבעים סאה או לפחות מארבעים סאה נפסל הכל ונעשה שאוב ע"כ ולפי גירסא זו יש לגמגם בזה שפירש מרן ז"ל עיין עליו ועוד דברפ"י מבואר יוצא מדברי רבינו דביש בו ארבעים סאה תו לא מיפסל בג' לוגין וכן נראה ממ"ש לקמן הל' ד' ולכך נראה דנוסחתינו עיקר ע"פ פי' מרן ז"ל וכ"כ להדיא בפירוש המשנה פ"ב מ"ה:
+
+
+
+### Halacha 2
+
+###### Maaseh Rokeach on Immersion Pools 5:2:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:2:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:2:1)
+
+
+**והסוחט כסותו והגביהה.** פי' שבעוד שהוא מגביהה סחטה דכל עוד שהיא בתוך המים אין שייך בה סחיטה והו"ל כאילו כתב והמגביה כסותו וסחטה ולא דמי לכר וכסת שכתב לקמיה דמגביהם דרך שוליהם דהתם לא נשאבו המים כלל ולא עשה בהם שום מעשה:
+
+
+
+### Halacha 4
+
+###### Maaseh Rokeach on Immersion Pools 5:4:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:4:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:4:1)
+
+
+**אם ידוע שנפל לתוכו וכו'.** כתב מרן ז"ל בשם הרא"ש ז"ל דמשמע דדוקא בידוע אבל בספק פסול ע"כ ודבריו תמוהים חדא דגם מדברי רבינו משמע כן דמדכתב ואם לאו פסול משמעותו דאינו ידוע דהיינו ספק ועוד הקשה התוס' יו"ט ז"ל דאדרבה הרא"ש דקדק כן להוכיח דכולו שאוב הוי מדאורייתא כסברת רשב"ם בפרק מרובה ששם דקדק כן מדלא קתני אם ידוע שלא נפלו לתוכו מ' סאה עד שלא הגיעו לגומא וכו' ורבינו ס"ל דכולו שאוב אינו אלא מדברי סופרים גמור כמ"ש לעיל פ"ד הל' ב' וכבר עמדתי על זה לענ"ד שם אמנם עכשיו נראה לומר דדעת רבינו דאף שהוא מד"ס מ"מ כיון דדרשוהו חז"ל בתורת כהנים בהיקשא אהני לן לפסוק בספיקו לחומרא כפי הענין שנראה לחז"ל ובזה יתיישבו ג"כ דברי מרן ז"ל. ועיי"ש בדברי הרא"ש ז"ל שהביא כמה ראיות למר כדאית ליה ולמר כדאית ליה:
+
+
+
+### Halacha 5
+
+###### Maaseh Rokeach on Immersion Pools 5:5:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:5:1)
+
+
+**שני מקואות וכו'.** כתב מרן ז"ל שם רפ"ג ודלא כרבי יהושע אלא כר' יוסי וכחכמים ע"כ נראה דכתב כן מפני שבתוספתא שהביא הר"ש ז"ל מוכח דאתיא כרבי יהושע עיי"ש. ומ"ש בספרי רבינו
+
+
+###### Maaseh Rokeach on Immersion Pools 5:5:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:5:2)
+
+
+**אבל מקוה** בדפוס מגדל עוז כתוב שיש בו מ' סאה ועיין מ"ש בפ"ד הל' ו' ומתבאר עוד בדברי רבינו ספ"ו ובדברי מרן שם סוף ד"ה שתי בריכות וכו':
+
+
+
+### Halacha 6
+
+###### Maaseh Rokeach on Immersion Pools 5:6:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:6:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:6:1)
+
+
+**בור שהוא מלא מים וכו'.** עמ"ש מרן ז"ל דרבינו נראה שפוסק כרבנן דלית להו אפי' גוד אחית וכו' עיין להתוס' יו"ט ז"ל שהסביר דברי רבינו דאפילו גוד אסיק אית ליה ויש לחלק בין אדם לכלים עיי"ש. ומ"ש בספרי רבינו
+
+
+###### Maaseh Rokeach on Immersion Pools 5:6:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:6:2)
+
+
+**כיצד מקוה** בדפוס מגדל עוז כיצד נמחק:
+
+
+
+### Halacha 9
+
+###### Maaseh Rokeach on Immersion Pools 5:9:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:9:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:9:1)
+
+
+**אלא פירות.** טעות סופר הוא וצ"ל אלא פחות. ומ"ש בספרי רבינו
+
+
+###### Maaseh Rokeach on Immersion Pools 5:9:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/5:9:2)
+
+
+**שהשלימו** בדפוס מגדל עוז כתוב להשלימו:
+
+
+
+## Chapter 6
+
+
+### Halacha 2
+
+###### Maaseh Rokeach on Immersion Pools 6:2:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:2:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:2:1)
+
+
+**בין שהיו של מתכת או של חרס.** אף דלענין שאר טומאות לא קפדינן בהכי דאף שאינו עשוי לקבלה מתטמא וכמ"ש רבינו פ"י וי"א דהלכות כלים מ"מ לענין מקוה בעינן שיהא עשוי לקבלה דמקוה מים כתיב:
+
+
+
+### Halacha 3
+
+###### Maaseh Rokeach on Immersion Pools 6:3:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:3:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:3:1)
+
+
+**השוקת שבסלע וכו' אבל כלי שחיברו וכו'.** לא ידעתי למה לא העתיק כלשון המשנה היתה כלי וחברה וכו' דקאי אשוקת גופה דהיינו שחקקה ולבסוף קבעה וכבר יישב מרן ז"ל דברי רבינו דמפרש המשנה כפשטה לההיא דפ"ק דיבמות דף ט"ו ודין עירוב מקואות הביאו רבינו לקמן פ"ח:
+
+
+
+### Halacha 4
+
+###### Maaseh Rokeach on Immersion Pools 6:4:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:4:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:4:1)
+
+
+**ונקבו נקב ומטהרו.** טעות סופר הוא וצ"ל המטהרו וכן הוא במג"ע וכן העתיק מרן ז"ל. ומ"ש בספרי רבינו
+
+
+###### Maaseh Rokeach on Immersion Pools 6:4:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:4:2)
+
+
+**מן הסרדין** כתוב שם מן הצדדין וכבר מרן ז"ל יישב כל דברי רבינו עיי"ש:
+
+
+
+### Halacha 5
+
+###### Maaseh Rokeach on Immersion Pools 6:5:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:5:1)
+
+
+**אם היה לטבלה דופן וכו'.** לא הוצרך לבאר בתנאי שהדופן יקיף מד' רוחותיו מפני שכבר הקדים בתחילת הפרק דכלי העשוי לקבלה פוסל את המקוה:
+
+
+
+### Halacha 6
+
+###### Maaseh Rokeach on Immersion Pools 6:6:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:6:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:6:1)
+
+
+**והוא שקבעו אחר שחקק בו.** בדפוס מגדל עוז כתוב ואפי' קבעו אחר שחקק בו ועיין מ"ש בפ"ד הל' ד':
+
+
+
+### Halacha 7
+
+###### Maaseh Rokeach on Immersion Pools 6:7:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:7:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:7:1)
+
+
+**הספוג והדלי וכו'.** מרן ז"ל הביא פי' הר"ש והרא"ש ז"ל ולא ביאר דעת רבינו כמאן נראה משום דדבר פשוט הוא שמפרש כפי' הרא"ש ז"ל שהרי סתם:
+
+
+
+### Halacha 8
+
+###### Maaseh Rokeach on Immersion Pools 6:8:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:8:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:8:1)
+
+
+**השידה והתיבה וכו'.** פ"ו דמקואות ועיין מ"ש מרן ז"ל לעיל ד"ה ומ"ש אח"כ וכו':
+
+
+
+### Halacha 10
+
+###### Maaseh Rokeach on Immersion Pools 6:10:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:10:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:10:1)
+
+
+**וככר של תרומה שנפל לשם נטמא במים וכו'.** איני יודע לשער איך נטמאת זאת התרומה במים השאובין וכי מים שאובין הם טמאים מצד עצמן וחז"ל לא גזרו אלא לבא ראשו ורובו במים שאובין שיטמא את התרומה אם נגע בה וכמ"ש רבינו פ"ט דשאר אבות הטומאות אבל שהמים עצמן יטמאו את התרומה לא מצינו ואם כוונת רבינו כדברי רש"י ז"ל דאחר שטבל הטמא טימא את המים אין זה לענין ככר של תרומה והיותר קשה דהך דככר של תרומה מתניא התם במכות דף ד' באידך ברייתא אחבית של יין והטעם מפני שאין שום משקה מטהר במקוה אלא דע"י השקה בעלמא יתטהרו וכמ"ש רבינו פ"ב דטומאת אוכלין הל' כ"א וכ"ב והן הן דברי התוס' ז"ל שם דבמים לא יתכן דהא תנן מטבילין כלי ע"ג מימיו לטהרו ופסקו רבינו פ"ד דהלכות יו"ט הל' י"ז וגם המל"מ ז"ל הניח דברי רבינו בצ"ע, והיותר תמוה על מרן ז"ל שהביא הברייתא הראשונה ופי' רש"י ז"ל ולא נרגש מכל זה וגם דככר של תרומה לא איתנהי בהך ברייתא דמים:
+
+
+
+### Halacha 11
+
+###### Maaseh Rokeach on Immersion Pools 6:11:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:11:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:11:1)
+
+
+**מים שאובין וכו'.** אף שבכמה מקומות פסק רבינו דכל מים בין טמאים בין שאובין מתטהרים בהשקה מ"מ היינו דוקא שיגדילו ויעלו הטהורים על זולתן כמ"ש לקמן הל' י"ד ונערמו המים מכולן ונתערבו מלמעלה וכו' דהיינו עירוב גמור:
+
+
+
+### Halacha 14
+
+###### Maaseh Rokeach on Immersion Pools 6:14:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:14:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/6:14:1)
+
+
+**ואין המים השאובים וכו'.** מכאן ג"כ ראיה דמ"ש בדפוס מגדל עוז לעיל רפ"ה והל' ה' הוא טעות סופר וכ"כ מרן ז"ל להדיא לעיל ד"ה שתי בריכות וכו':
+
+
+
+## Chapter 7
+
+
+### Halacha 3
+
+###### Maaseh Rokeach on Immersion Pools 7:3:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:3:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:3:1)
+
+
+**וטיט הנדיק.** בדפוס מג"ע וטיט הנרוק ברי"ש ופי' הטור יו"ד סי' ר"א טיט שראוי להריקו אמנם רש"י ז"ל בזבחים דף כ"ב פי' נדוק דק שראוי להריקו מכלי אל כלי:
+
+
+
+### Halacha 4
+
+###### Maaseh Rokeach on Immersion Pools 7:4:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:4:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:4:1)
+
+
+@04והשכר}
+
+
+###### Maaseh Rokeach on Immersion Pools 7:4:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:4:2)
+
+
+**.** מרן ז"ל לא הזכיר מקומו והוא בפ"ג דעירובין דף כ"ט הביאו התוס' יו"ט ז"ל פ"ז א"ר זירא אמר שמואל שכר מערב בו ופוסל את המקוה בג' לוגין ופסקו רבינו פ"א דעירובין הל' י"א. ומ"ש בספרי רבינו
+
+
+###### Maaseh Rokeach on Immersion Pools 7:4:3
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:4:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:4:3)
+
+
+**ג' לוגין מהן.** בדפוס מג"ע מהן נמחק:
+
+
+
+### Halacha 7
+
+###### Maaseh Rokeach on Immersion Pools 7:7:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:7:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:7:1)
+
+
+**מקוה שהדיח בו כלי זתים.** כ"כ גם בדפוס מג"ע אמנם גירסתינו במשנה פ"ז סלי זתים:
+
+
+
+### Halacha 9
+
+###### Maaseh Rokeach on Immersion Pools 7:9:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:9:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:9:1)
+
+
+**ואם היה במקוה מ' סאה וכו'.** עיין מ"ש פ"ה הל' א' וה' ופ"ו הל' י"ד, ומ"ש
+
+
+###### Maaseh Rokeach on Immersion Pools 7:9:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:9:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:9:2)
+
+
+**אפילו חבית של יין** עיין מ"ש בפ"ו הל' י':
+
+
+
+### Halacha 10
+
+###### Maaseh Rokeach on Immersion Pools 7:10:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:10:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:10:1)
+
+
+**ג' לוגין מים שאובים וכו'.** אף דבחולין דף כ"ו תני לה ג' לוגין חסר קרטוב מ"מ במכות דף ד' מסיק כרב יוסף דלא תני חסר קרטוב וכן הוא סתם מתני' בפ"ז דמקואות וקצת תימה על מרן ז"ל שהזכיר מההיא דחולין דהתם חסר קרטוב וטפי הו"ל להזכיר ההיא דמכות כמבואר. וידוע דקרטוב הוא דינר וכמ"ש רבינו בפירוש המשנה:
+
+
+
+### Halacha 11
+
+###### Maaseh Rokeach on Immersion Pools 7:11:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:11:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:11:1)
+
+
+**ג' לוגין חסר דינר וכו'.** הא דלא תני ונפל לתוכן דינר יין כי רישא כבר כתבו ז"ל במכות דף ד' מפני שדרך היין לשנות מראה המים משא"כ החלב:
+
+
+
+## Chapter 8
+
+
+### Halacha 1
+
+###### Maaseh Rokeach on Immersion Pools 8:1:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:1:1)
+
+
+**ומקום פרסות רגלי בהמה וכו'.** פי' להטביל בו הכלים הטמאים וכ"כ רבינו:
+
+
+
+### Halacha 2
+
+###### Maaseh Rokeach on Immersion Pools 8:2:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:2:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:2:1)
+
+
+**סדרי המערה.** גירסת המשנה חורי המערה ובב"י יו"ד סי' ר"א הביא מחלוקת:
+
+
+
+### Halacha 5
+
+###### Maaseh Rokeach on Immersion Pools 8:5:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:5:1)
+
+
+**שנסדק לשנים.** בדפוס מגדל עוז לשתי וכן הוא במשנה וכן העתיק מרן ז"ל:
+
+
+
+### Halacha 6
+
+###### Maaseh Rokeach on Immersion Pools 8:6:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:6:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:6:1)
+
+
+**ואפילו מדבריהם וכו'.** טעות סופר הניכר הוא וצ"ל ואפילו מדברים שהם מברייתו של מים ודלא כרבן שמעון בן גמליאל שם במשנה אלא כת"ק אלא שיש להקשות דהא קי"ל כל מקום ששנה רשב"ג במשנתנו הלכה כמותו ומרן ז"ל בפ"ט [דטומאת מת ה"ה] כתב דרבינו ס"ל דהוא הדין בברייתא הן אמת שמצאנו לאחד גדול מדבר שזה הדבר דוקא היכא דמסתבר טעמיה בש"ס ודעת רבינו לא אתבריר ועיין מ"ש לקמן הל' י"א:
+
+
+###### Maaseh Rokeach on Immersion Pools 8:6:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:6:2)
+
+
+**וכל שעיקרו מן התורה וכו'.** בלשון זה נתחבטו בו גאוני עולם דמשמע מדבריהם אינו כדין תורה
+
+
+###### Maaseh Rokeach on Immersion Pools 8:6:3
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:6:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:6:3)
+
+
+וספיקו להקל והכא דוקא הוא להחמיר מפני שעיקרו מן התורה והא מצינו לרבינו בהיפך ועוד בדברי מרן ז"ל פ"א דהלכות אישות גבי קידושין ומהרשד"ם ז"ל יו"ד סי' קל"א וכן הפר"ח יו"ד ז"ל סי' כ"ט וגם הוא הביא דברי הרשב"א והרשב"ץ שעמדו בזה. ואחרי דבריהם ז"ל אין להאריך זולת מה שנראה לענ"ד בכוונת רבינו דכיון שכל הספיקות אינן אלא מדבריהם דכל ספיקא רחמנא שריא מעתה הם אמרו דבדבר שהוא מפורש בתורה אזלינן בספיקו להחמיר ודבר שהוא הלכה למשה מסיני אף שהוא כשל תורה מ"מ כיון שאינו מפורש בפסוק נמסר הדבר לחכמים שפעמים הולכים בספיקו להקל ופעמים להחמיר דהם אמרו והם אמרו והן הן דברי רבינו כאן וספ"ט דטומאת מת ויתיישבו גם בזה דברי הרב המגיד ומרן ז"ל בפ"א דהל' אישות אף שלא ביארו דבר זה מ"מ כדי לכוין דברי רבינו ודבריהם הקדושים ניתן ליאמר וגם רוב הסוגיאות יתיישבו בזה ועיין עוד בס' צרור החיים ז"ל שפלפל הרבה בענין זה והנראה לענ"ד כתבתי כדי שלא להניח דבריהם הנחמדים בסתירה וצ"ע והאמת יורה דרכו:
+
+
+
+### Halacha 8
+
+###### Maaseh Rokeach on Immersion Pools 8:8:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:8:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:8:1)
+
+
+**ג' גומות וכו'.** על מ"ש מרן ז"ל מהסוגיא דפ' אין דורשין דמחלוקתן בגוד אחית וכו' עיין מה שכתבתי לעיל פ"ה הל' ו' בשם התוס' יו"ט ז"ל:
+
+
+
+### Halacha 11
+
+###### Maaseh Rokeach on Immersion Pools 8:11:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:11:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:11:1)
+
+
+**כל שתחילת ברייתו מן המים וכו'.** ברייתא דרבן שמעון בן גמליאל בזבחים דף כ"ב אלא שיש לתמוה דלעיל הל' ו' פסק רבינו דכל שתחילת ברייתו מן המים אינו ממעט וסותר מ"ש כאן בפרק א' ששם פסק דלא כרשב"ג וכמ"ש שם וראיתי להרב ב"י יו"ד סי' ר"א ד"ה תנן פ"ו דמקואות וכו' תירץ דהך ברייתא דרשב"ג מודה בה ת"ק דמתני' ופסק כת"ק עיי"ש והתוס' יו"ט ז"ל חלק עליו ולא תירץ לדברי רבינו כלום אך לא נרגש דגם הב"י גופיה פסק לשני דינים אלו בשו"ע סעיף ל"ג ונ"ב ותמהתי על המפרשים ז"ל איך לא נתעוררו על זה:
+
+
+###### Maaseh Rokeach on Immersion Pools 8:11:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:11:2)
+
+
+**ומטבילין בעינו של דג.** שם בזבחים ופירש"י שנימוק שומן עינו בחורו ע"כ וקצת קשה דמשמע דלטבול בתוך שומן עינו קאמר דאל"כ הו"ל למיכתב שנתרוקן העין ונתמלא מים כשירים וזו לא שמענו שיהא שומן הדג חשוב כמים אך ראיתי להלבוש ז"ל שם שכתב בפירוש דשומן עינו של דג חשוב כמים ומטבילין בתוכו:
+
+
+
+### Halacha 12
+
+###### Maaseh Rokeach on Immersion Pools 8:12:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:12:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/8:12:1)
+
+
+**ומעלה אותה דרך שוליה.** וכן פסק לעיל פ"ה הל' ג' ועיין מ"ש שם ועמ"ש מרן ז"ל דברי הריב"ש ז"ל נראין הדברים וקרובים אל השכל:
+
+
+
+## Chapter 9
+
+
+### Halacha 1
+
+###### Maaseh Rokeach on Immersion Pools 9:1:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:1:1)
+
+
+**אע"פ שהן שאובין.** נראה שפירושו דאע"פ שנשאבו בידים דאל"כ הרי סתם בורות שחין ומערות אינן אלא מי גשמים כשרים ומ"מ מן הדין שכתב אח"כ במי תמצית נראין הדברים כפשוטן:
+
+
+
+### Halacha 2
+
+###### Maaseh Rokeach on Immersion Pools 9:2:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:2:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:2:1)
+
+
+**ומטביל בהם את המים שנטמאו.** הכי משמע בתוספתא שהביא הר"ש ז"ל פ"א והוא דבר חידוש דתהני השקה במקוה שאין בו ארבעים סאה:
+
+
+
+### Halacha 5
+
+###### Maaseh Rokeach on Immersion Pools 9:5:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:5:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:5:1)
+
+
+**חוץ מן הזב הזכר וכו'.** פשוט הוא משום דכתיב ביה במים חיים וכמ"ש רבינו לעיל פ"א הל' ה':
+
+
+
+### Halacha 6
+
+###### Maaseh Rokeach on Immersion Pools 9:6:1
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:6:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:6:1)
+
+
+**שהמעיין אין למימיו שיעור וכו'.** הר"ש והגהות הרא"ש ז"ל כתבו דאף דמעיין מטהר בכל שהוא מ"מ בעינן שהנטבל יעלה כל גופו במים מדכתיב את כל בשרו ורבינו לא ביאר הדבר ונראה דלא פליג ההא:
+
+
+###### Maaseh Rokeach on Immersion Pools 9:6:2
+
+[https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/9:6:2)
+
+
+(ע"כ מה שנמצא כתוב מחלק שלישי וחבל על דאבדין ולא משתכחין.)
+
+
+
+---
+
 # Maaseh Rokeach on Vessels
 
 מעשה רקח על הלכות כלים
@@ -54838,7 +56395,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/5:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/5:3:2)
 
 
-**.**כתב הראב"ד ז"ל קשיא לי מה ששנו במסכת שבת אנקטמין טהורין וכו' ע"כ. ולא ידעתי למה קבע קושיא זו על רבינו תקשי ליה מתני' אמתני' מכ"ש דלמה לא ביאר כדברי כל המפרשים דהך דהכא הוי עשוי לנגן (ולשים בתוכו המעות דומיא דנבלי המשוררין) ואותו של מסכת שבת הוא עשוי למי שנשברה רגלו לחוד ועוד נראה לענ"ד דאותו דשבת אין לו בית קיבול ולכך טהור:
+**.** כתב הראב"ד ז"ל קשיא לי מה ששנו במסכת שבת אנקטמין טהורין וכו' ע"כ. ולא ידעתי למה קבע קושיא זו על רבינו תקשי ליה מתני' אמתני' מכ"ש דלמה לא ביאר כדברי כל המפרשים דהך דהכא הוי עשוי לנגן (ולשים בתוכו המעות דומיא דנבלי המשוררין) ואותו של מסכת שבת הוא עשוי למי שנשברה רגלו לחוד ועוד נראה לענ"ד דאותו דשבת אין לו בית קיבול ולכך טהור:
 
 
 
@@ -54868,7 +56425,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/5:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/5:10:2)
 
 
-**.**בדפוס מג"ע האקון וכן עיקר:
+**.** בדפוס מג"ע האקון וכן עיקר:
 
 
 
@@ -54942,7 +56499,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/6:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/6:5:2)
 
 
-**.**בדפוס מג"ע הקנונים:
+**.** בדפוס מג"ע הקנונים:
 
 
 
@@ -55354,7 +56911,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/11:20:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/11:20:2)
 
 
-**.**בדפוס מגדל עוז בשבכד.
+**.** בדפוס מגדל עוז בשבכד.
 
 
 
@@ -55447,7 +57004,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/12:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/12:7:2)
 
 
-**.**בדפוס מג"ע כתוב שחמסו:
+**.** בדפוס מג"ע כתוב שחמסו:
 
 
 
@@ -55941,7 +57498,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/18:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/18:8:2)
 
 
-**.**צ"ל גיסטרא ומרן ז"ל ציין פ"ב ולא ידעתי למה לא חילק רבינו בין נגמרה מלאכתה ללא נגמרה כדאיתא התם והאמת הוא שאותו דין הביאו רבינו לקמן פי"ט הל' ח':
+**.** צ"ל גיסטרא ומרן ז"ל ציין פ"ב ולא ידעתי למה לא חילק רבינו בין נגמרה מלאכתה ללא נגמרה כדאיתא התם והאמת הוא שאותו דין הביאו רבינו לקמן פי"ט הל' ח':
 
 
 
@@ -56117,7 +57674,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/20:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/20:14:2)
 
 
-**.**בדפוס מגדל עוז ובעין. ומ"ש בספרי רבינו
+**.** בדפוס מגדל עוז ובעין. ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on Vessels 20:14:3
@@ -56169,7 +57726,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/21:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/21:1:2)
 
 
-**.**במשנה פכ"ט הסגוס וכן העתיק רבינו שם:
+**.** במשנה פכ"ט הסגוס וכן העתיק רבינו שם:
 
 
 
@@ -56188,7 +57745,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/21:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/21:2:2)
 
 
-**.**לשון המשנה גומדין ופי' רבינו שם מסוה שמשימין על הפנים ע"כ לכך נראה להגיה כאן והמסוה וכן הוא בדפוס מגדל עוז:
+**.** לשון המשנה גומדין ופי' רבינו שם מסוה שמשימין על הפנים ע"כ לכך נראה להגיה כאן והמסוה וכן הוא בדפוס מגדל עוז:
 
 
 
@@ -56388,7 +57945,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/23:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/23:3:2)
 
 
-**.**בדפוס מגדל עוז שנקרא ונוסחתינו עיקר:
+**.** בדפוס מגדל עוז שנקרא ונוסחתינו עיקר:
 
 
 
@@ -56711,7 +58268,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/27:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/27:2:2)
 
 
-**.**הראב"ד ז"ל השיג דבעי מחשבה ולשיטתיה אזיל שכתב בפרק הקודם הל' ז' ורבינו לא הוצרך לבארו:
+**.** הראב"ד ז"ל השיג דבעי מחשבה ולשיטתיה אזיל שכתב בפרק הקודם הל' ז' ורבינו לא הוצרך לבארו:
 
 
 
@@ -56976,7 +58533,7 @@ Version (He): Friedberg Edition (Segments: 147, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20of%20Foods/r/1:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20of%20Foods/r/1:6:2)
 
 
-**.**איני יודע למה מנאו עם ראשי בשמים ובפירוש המשנה כתב רבינו והחלתית עם תיעוב הריח והרי לך הרופאים זוכרים אותם בספרי המזונות ע"כ נראה מדבריו שהוא מועיל למזון:
+**.** איני יודע למה מנאו עם ראשי בשמים ובפירוש המשנה כתב רבינו והחלתית עם תיעוב הריח והרי לך הרופאים זוכרים אותם בספרי המזונות ע"כ נראה מדבריו שהוא מועיל למזון:
 
 
 
@@ -57329,7 +58886,7 @@ Version (He): Friedberg Edition (Segments: 147, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20of%20Foods/r/3:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20of%20Foods/r/3:6:2)
 
 
-**.**בדפוס מגדל עוז וחיפה אותה בבצק וכן הוא לשון רב חנניה בגמרא:
+**.** בדפוס מגדל עוז וחיפה אותה בבצק וכן הוא לשון רב חנניה בגמרא:
 
 
 
@@ -57718,7 +59275,7 @@ Version (He): Friedberg Edition (Segments: 147, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20of%20Foods/r/8:3:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20of%20Foods/r/8:3:3)
 
 
-**רקק**בדפוס מג"ע רקיק:
+**רקק** בדפוס מג"ע רקיק:
 
 
 
@@ -57902,7 +59459,7 @@ Version (He): Friedberg Edition (Segments: 147, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20of%20Foods/r/10:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20of%20Foods/r/10:1:1)
 
 
-**ה"ג**טעות סופר מבואר הוא וצ"ל הם וכן הוא בדפוס מג"ע וכבר ביארם רבינו בפ"א הל' ב':
+**ה"ג** טעות סופר מבואר הוא וצ"ל הם וכן הוא בדפוס מג"ע וכבר ביארם רבינו בפ"א הל' ב':
 
 
 

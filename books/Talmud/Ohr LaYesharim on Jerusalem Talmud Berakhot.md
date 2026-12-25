@@ -35,7 +35,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/2](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/2)
 
 
-מטרתו של**התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
+מטרתו של **התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 3
@@ -2499,7 +2499,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/310](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/310)
 
 
-אוקימתא ב קבלת מלכות שמים (א' פרנקל)
+אוקימתא ב > קבלת מלכות שמים (א' פרנקל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 311
@@ -2507,7 +2507,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/311](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/311)
 
 
-אסופות יא לדרכי שילובן של האגדות בירושלמי (ל' מוסקוביץ)
+אסופות יא > לדרכי שילובן של האגדות בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 312
@@ -2515,7 +2515,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/312](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/312)
 
 
-אסופות ומבואות בלשון ב עיונים לקסיקליים בעברית ובארמית (ש' נאה)
+אסופות ומבואות בלשון ב > עיונים לקסיקליים בעברית ובארמית (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 313
@@ -2523,7 +2523,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/313](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/313)
 
 
-בר אילן יח-יט הערות אפיגראפיות לירושלמי (מ' סוקולוף)
+בר אילן יח-יט > הערות אפיגראפיות לירושלמי (מ' סוקולוף)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 314
@@ -2531,7 +2531,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/314](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/314)
 
 
-בר אילן כו-כז לנוסחה הקדום של ברכת היום בעמידות השבת (ע' פליישר)
+בר אילן כו-כז > לנוסחה הקדום של ברכת היום בעמידות השבת (ע' פליישר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 315
@@ -2539,7 +2539,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/315](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/315)
 
 
-בר אילן ל-לא מסביב ל'סידרא' (מ' עסיס)
+בר אילן ל-לא > מסביב ל'סידרא' (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 316
@@ -2547,7 +2547,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/316](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/316)
 
 
-המעיין כרך לט גיליון ג למשמעו של הניב 'מטייל... ארוכות וקצרות' (נ"מ ברונזניק)
+המעיין כרך לט גיליון ג > למשמעו של הניב 'מטייל... ארוכות וקצרות' (נ"מ ברונזניק)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 317
@@ -2555,7 +2555,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/317](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/317)
 
 
-התקופה ו סדרי זמנים והתפתחותם בישראל (ח"י בורנשטיין)
+התקופה ו > סדרי זמנים והתפתחותם בישראל (ח"י בורנשטיין)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 318
@@ -2563,7 +2563,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/318](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/318)
 
 
-ואלה שמות 2 השם גורם (ש"י פרידמן)
+ואלה שמות 2 > השם גורם (ש"י פרידמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 319
@@ -2571,7 +2571,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/319](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/319)
 
 
-חורב ז פירושים והערות (א' וייס)
+חורב ז > פירושים והערות (א' וייס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 320
@@ -2579,7 +2579,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/320](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/320)
 
 
-חורב יא פירושים והארות במשנה ובתלמוד (א' וייס)
+חורב יא > פירושים והארות במשנה ובתלמוד (א' וייס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 321
@@ -2587,7 +2587,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/321](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/321)
 
 
-טורי ישורון מג חידושי תורה (נ' זבולוני)
+טורי ישורון מג > חידושי תורה (נ' זבולוני)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 322
@@ -2595,7 +2595,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/322](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/322)
 
 
-כנישתא ג ברכת חתנים וברכת אבלים (מ' כ"ץ ומ' סבתו)
+כנישתא ג > ברכת חתנים וברכת אבלים (מ' כ"ץ ומ' סבתו)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 323
@@ -2603,7 +2603,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/323](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/323)
 
 
-לשוננו כט פירורים וניסיונות ללקסיקון התלמודי (א"ש רוזנטל)
+לשוננו כט > פירורים וניסיונות ללקסיקון התלמודי (א"ש רוזנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 324
@@ -2611,7 +2611,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/324](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/324)
 
 
-לשוננו נט "כנגד המשחיתים" (ש' נאה)
+לשוננו נט > "כנגד המשחיתים" (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 325
@@ -2619,7 +2619,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/325](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/325)
 
 
-לשוננו לעם מג גדולי הדור וגדולי עולם (ש"י פרידמן)
+לשוננו לעם מג > גדולי הדור וגדולי עולם (ש"י פרידמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 326
@@ -2627,7 +2627,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/326](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/326)
 
 
-מדעי היהדות 41 מהדורת הירושלמי של המילון ההיסטורי (ב' אליצור)
+מדעי היהדות 41 > מהדורת הירושלמי של המילון ההיסטורי (ב' אליצור)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 327
@@ -2635,7 +2635,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/327](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/327)
 
 
-מחקרי תלמוד ג אגדת יהונתן בן גרשם בן משה (מ' בר)
+מחקרי תלמוד ג > אגדת יהונתן בן גרשם בן משה (מ' בר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 328
@@ -2643,7 +2643,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/328](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/328)
 
 
-מחקרי תלמוד ג 'תורה שבעל פה' פשוטה כמשמעה (י' זוסמן)
+מחקרי תלמוד ג > 'תורה שבעל פה' פשוטה כמשמעה (י' זוסמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 329
@@ -2651,7 +2651,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/329](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/329)
 
 
-מחקרי תלמוד ג 'אתא ר' פלוני' (ל' מוסקוביץ)
+מחקרי תלמוד ג > 'אתא ר' פלוני' (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 330
@@ -2659,7 +2659,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/330](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/330)
 
 
-מחקרים במקרא ובחינוך מנהג הקריאה המתיחס לסימן יתק"ק (י"ש שפיגל)
+מחקרים במקרא ובחינוך > מנהג הקריאה המתיחס לסימן יתק"ק (י"ש שפיגל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 331
@@ -2667,7 +2667,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/331](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/331)
 
 
-מקומראן עד קהיר: מחקרים בתולדות התפילה בין 'פרשת העיבור' לברכת המינים (ד' הנשקה)
+מקומראן עד קהיר: מחקרים בתולדות התפילה > בין 'פרשת העיבור' לברכת המינים (ד' הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 332
@@ -2675,7 +2675,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/332](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/332)
 
 
-מקומראן עד קהיר: מחקרים בתולדות התפילה עוד על 'פרשת העיבור' (ש' נאה)
+מקומראן עד קהיר: מחקרים בתולדות התפילה > עוד על 'פרשת העיבור' (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 333
@@ -2683,7 +2683,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/333](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/333)
 
 
-נטועים ה מבוא לפירוש ירושלמי נזיקין (י' לוי)
+נטועים ה > מבוא לפירוש ירושלמי נזיקין (י' לוי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 334
@@ -2691,7 +2691,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/334](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/334)
 
 
-נטועים ו אפיקרסין (ק' קירשנבום)
+נטועים ו > אפיקרסין (ק' קירשנבום)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 335
@@ -2699,7 +2699,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/335](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/335)
 
 
-סידרא ג נפילת אפיים ואיסור אבן משכית (צ"א שטיינפלד)
+סידרא ג > נפילת אפיים ואיסור אבן משכית (צ"א שטיינפלד)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 336
@@ -2707,7 +2707,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/336](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/336)
 
 
-סידרא ח 'לישני אחריני' בירושלמי (ל' מוסקוביץ)
+סידרא ח > 'לישני אחריני' בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 337
@@ -2715,7 +2715,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/337](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/337)
 
 
-סידרא י הערות וביאורים בירושלמי (ל' מוסקוביץ)
+סידרא י > הערות וביאורים בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 338
@@ -2723,7 +2723,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/338](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/338)
 
 
-סידרא יא ברכות המזון - שלוש או ארבע (א' שמש)
+סידרא יא > ברכות המזון - שלוש או ארבע (א' שמש)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 339
@@ -2731,7 +2731,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/339](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/339)
 
 
-סידרא כא לפירושו של מונח מוקשה בירושלמי (מ' עסיס)
+סידרא כא > לפירושו של מונח מוקשה בירושלמי (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 340
@@ -2739,7 +2739,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/340](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/340)
 
 
-סידרא כז-כח ברכת המצוות: הלכה ותולדותיה (ד' הנשקה)
+סידרא כז-כח > ברכת המצוות: הלכה ותולדותיה (ד' הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 341
@@ -2747,7 +2747,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/341](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/341)
 
 
-ספר היובל לרב מרדכי ברויאר על קטע ירושלמי שחדר לבבלי (ד' רוזנטל)
+ספר היובל לרב מרדכי ברויאר > על קטע ירושלמי שחדר לבבלי (ד' רוזנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 342
@@ -2755,7 +2755,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/342](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/342)
 
 
-ספר זיכרון למוריה ליבזון: מחקרים במדעי היהדות "הושבה" (ד' רוזנטל)
+ספר זיכרון למוריה ליבזון: מחקרים במדעי היהדות > "הושבה" (ד' רוזנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 343
@@ -2763,7 +2763,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/343](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/343)
 
 
-ספר זיכרון להרב יצחק נסים ב 'ואפילו על דר'... לית היא מקשייא' (מ' עסיס)
+ספר זיכרון להרב יצחק נסים ב > 'ואפילו על דר'... לית היא מקשייא' (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 344
@@ -2771,7 +2771,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/344](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/344)
 
 
-ספר יצחק אריה זליגמן חז"ל וחילופי נוסח במקרא (ד' רוזנטל)
+ספר יצחק אריה זליגמן > חז"ל וחילופי נוסח במקרא (ד' רוזנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 345
@@ -2779,7 +2779,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/345](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/345)
 
 
-עטרה לחיים: מחקרים בספרות התלמודית והרבנית 'ויידא אמרה דא' (ל' מוסקוביץ)
+עטרה לחיים: מחקרים בספרות התלמודית והרבנית > 'ויידא אמרה דא' (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 346
@@ -2787,7 +2787,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/346](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/346)
 
 
-על אתר ד-ה נווה בירת הבשן מימי הורדוס ועד הכיבוש המוסלמי (ב"צ רוזנפלד)
+על אתר ד-ה > נווה בירת הבשן מימי הורדוס ועד הכיבוש המוסלמי (ב"צ רוזנפלד)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 347
@@ -2795,7 +2795,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/347](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/347)
 
 
-פרקים א זוטות (ש' ליברמן)
+פרקים א > זוטות (ש' ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 348
@@ -2803,7 +2803,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/348](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/348)
 
 
-ציון סד הדחת רבן גמליאל - בין היסטוריה לאגדה (ח' שפירא)
+ציון סד > הדחת רבן גמליאל - בין היסטוריה לאגדה (ח' שפירא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 349
@@ -2811,7 +2811,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/349](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/349)
 
 
-ציון סו סיפור הדחת רבן גמליאל והמציאות ההיסטורית (מ' בן שלום)
+ציון סו > סיפור הדחת רבן גמליאל והמציאות ההיסטורית (מ' בן שלום)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 350
@@ -2819,7 +2819,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/350](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/350)
 
 
-ציון עא עיון ריאלי היסטורי מחודש במשנה ראשונה דפרק 'לפני אידיהן' (ע' פרידהיים)
+ציון עא > עיון ריאלי היסטורי מחודש במשנה ראשונה דפרק 'לפני אידיהן' (ע' פרידהיים)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 351
@@ -2827,7 +2827,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/351](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/351)
 
 
-קונטרסים לענייני הלשון העברית א ממעייני חז"ל (ש' ליברמן)
+קונטרסים לענייני הלשון העברית א > ממעייני חז"ל (ש' ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 352
@@ -2843,7 +2843,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/353](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/353)
 
 
-שערי לשון ב עולמם של גדולים (ש"י פרידמן)
+שערי לשון ב > עולמם של גדולים (ש"י פרידמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 354
@@ -2851,7 +2851,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/354](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/354)
 
 
-קתדרה 17 יהודי ארץ ישראל ויהדות העולם בתקופת המשנה והתלמוד (ש' ליברמן)
+קתדרה 17 > יהודי ארץ ישראל ויהדות העולם בתקופת המשנה והתלמוד (ש' ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 355
@@ -2859,7 +2859,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/355](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/355)
 
 
-קתדרה 91 הרפואה בארץ ישראל במאות הראשונות לספירה (מ' בר-אילן)
+קתדרה 91 > הרפואה בארץ ישראל במאות הראשונות לספירה (מ' בר-אילן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 356
@@ -2867,7 +2867,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/356](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/356)
 
 
-קתדרה 92 מסורות ארץ ישראליות ודרכן לבבל (ד' רוזנטל)
+קתדרה 92 > מסורות ארץ ישראליות ודרכן לבבל (ד' רוזנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 357
@@ -2875,7 +2875,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/357](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/357)
 
 
-תורה לשמה: מחקרים במדעי היהדות קריאת שמע של ערבית כמנהג ארץ ישראל (ע' פליישר)
+תורה לשמה: מחקרים במדעי היהדות > קריאת שמע של ערבית כמנהג ארץ ישראל (ע' פליישר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 358
@@ -2883,7 +2883,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/358](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/358)
 
 
-תעודה א שרידי תלמוד בגניזה (י' זוסמן)
+תעודה א > שרידי תלמוד בגניזה (י' זוסמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 359
@@ -2891,7 +2891,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/359](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/359)
 
 
-תעודה י סוגיות מצוטטות בירושלמי (ל' מוסקוביץ)
+תעודה י > סוגיות מצוטטות בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 360
@@ -2899,7 +2899,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/360](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/360)
 
 
-תעודה י לתולדות קידושא רבא (ד' הנשקה)
+תעודה י > לתולדות קידושא רבא (ד' הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 361
@@ -2907,7 +2907,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/361](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/361)
 
 
-תרביץ יב בקורת - שערי תורת ארץ ישראל (ג' אלון)
+תרביץ יב > בקורת - שערי תורת ארץ ישראל (ג' אלון)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 362
@@ -2915,7 +2915,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/362](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/362)
 
 
-תרביץ כ שוב על כת"י ליידן של הירושלמי (ש' ליברמן)
+תרביץ כ > שוב על כת"י ליידן של הירושלמי (ש' ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 363
@@ -2923,7 +2923,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/363](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/363)
 
 
-תרביץ כא בשם (ג' אלון)
+תרביץ כא > בשם (ג' אלון)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 364
@@ -2931,7 +2931,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/364](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/364)
 
 
-תרביץ לו פת קיבר (ד' שפרבר)
+תרביץ לו > פת קיבר (ד' שפרבר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 365
@@ -2939,7 +2939,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/365](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/365)
 
 
-תרביץ לו רבי זירא ומנהג בבל בארץ ישראל (א' גולדברג)
+תרביץ לו > רבי זירא ומנהג בבל בארץ ישראל (א' גולדברג)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 366
@@ -2947,7 +2947,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/366](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/366)
 
 
-תרביץ לו שבעתות הבדלה ארץ ישראליות (ע' פליישר)
+תרביץ לו > שבעתות הבדלה ארץ ישראליות (ע' פליישר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 367
@@ -2955,7 +2955,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/367](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/367)
 
 
-תרביץ מו קטע של ירושלמי סנהדרין (מ' עסיס)
+תרביץ מו > קטע של ירושלמי סנהדרין (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 368
@@ -2963,7 +2963,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/368](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/368)
 
 
-תרביץ נג פרשה שיש בה קיבול מלכות שמים (י' קנוהל)
+תרביץ נג > פרשה שיש בה קיבול מלכות שמים (י' קנוהל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 369
@@ -2971,7 +2971,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/369](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/369)
 
 
-תרביץ נו לבעיית עריכתה של מסכת נזיקין ירושלמי (מ' עסיס)
+תרביץ נו > לבעיית עריכתה של מסכת נזיקין ירושלמי (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 370
@@ -2979,7 +2979,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/370](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/370)
 
 
-תרביץ נט חקר תולדות ההלכה ומגילות מדבר יהודה (י' זוסמן)
+תרביץ נט > חקר תולדות ההלכה ומגילות מדבר יהודה (י' זוסמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 371
@@ -2987,7 +2987,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/371](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/371)
 
 
-תרביץ נט לקדמוניות תפילות החובה בישראל (ע' פליישר)
+תרביץ נט > לקדמוניות תפילות החובה בישראל (ע' פליישר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 372
@@ -2995,7 +2995,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/372](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/372)
 
 
-תרביץ ס סוגיות מוחלפות בירושלמי (ל' מוסקוביץ)
+תרביץ ס > סוגיות מוחלפות בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 373
@@ -3003,7 +3003,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/373](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/373)
 
 
-תרביץ ס בנימין גנזכייה - מנימין סקסנאה (ד' רוזנטל)
+תרביץ ס > בנימין גנזכייה - מנימין סקסנאה (ד' רוזנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 374
@@ -3011,7 +3011,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/374](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/374)
 
 
-תרביץ ס סוגיות מקבילות ומסורת נוסח הירושלמי (ל' מוסקוביץ)
+תרביץ ס > סוגיות מקבילות ומסורת נוסח הירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 375
@@ -3019,7 +3019,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/375](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/375)
 
 
-תרביץ סב תפילת שמונה עשרה - עיונים באופיה, סדרה, תוכנה ומגמותיה (ע' פליישר)
+תרביץ סב > תפילת שמונה עשרה - עיונים באופיה, סדרה, תוכנה ומגמותיה (ע' פליישר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 376
@@ -3027,7 +3027,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/376](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/376)
 
 
-תרביץ סג 'בורא ניב שפתים': פרק בפנומנולוגיה של התפילה (ש' נאה)
+תרביץ סג > 'בורא ניב שפתים': פרק בפנומנולוגיה של התפילה (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 377
@@ -3035,7 +3035,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/377](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/377)
 
 
-תרביץ סד לחקר הגופים הזרים האגדיים בירושלמי (ל' מוסקוביץ)
+תרביץ סד > לחקר הגופים הזרים האגדיים בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 378
@@ -3043,7 +3043,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/378](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/378)
 
 
-תרביץ סה מקורה המקראי של תפילת העמידה בשבת ומועד (מ' ויינפלד)
+תרביץ סה > מקורה המקראי של תפילת העמידה בשבת ומועד (מ' ויינפלד)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 379
@@ -3051,7 +3051,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/379](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/379)
 
 
-תרביץ סה מקום השכינה בתודעת המתפלל (א' ארליך)
+תרביץ סה > מקום השכינה בתודעת המתפלל (א' ארליך)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 380
@@ -3059,7 +3059,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/380](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/380)
 
 
-תרביץ סו כפלי גרסה בירושלמי (ל' מוסקוביץ)
+תרביץ סו > כפלי גרסה בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 381
@@ -3067,7 +3067,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/381](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/381)
 
 
-תרביץ סז קדושת העמידה: היבטים היסטוריים, ליטורגיים ואידאולוגיים (ע' פליישר)
+תרביץ סז > קדושת העמידה: היבטים היסטוריים, ליטורגיים ואידאולוגיים (ע' פליישר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 382
@@ -3075,7 +3075,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/382](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/382)
 
 
-תרביץ עא המחלוקת על אש קודחת ונכפפת (ל' אליאס בר-לבב)
+תרביץ עא > המחלוקת על אש קודחת ונכפפת (ל' אליאס בר-לבב)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 383
@@ -3083,7 +3083,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/383](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/383)
 
 
-תרביץ עא תלמוד ירושלמי במהדורת האקדמיה ללשון העברית (ש' נאה)
+תרביץ עא > תלמוד ירושלמי במהדורת האקדמיה ללשון העברית (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 384
@@ -3091,7 +3091,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/384](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/384)
 
 
-תרביץ עב 'בר פחין', 'בן פיחה' ו'בר פחתי' (א' עמית)
+תרביץ עב > 'בר פחין', 'בן פיחה' ו'בר פחתי' (א' עמית)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 385
@@ -3099,7 +3099,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/385](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/385)
 
 
-תרביץ עד 'פרשת ראש חודש כיצד קורין אותה?' (מ' סבתו)
+תרביץ עד > 'פרשת ראש חודש כיצד קורין אותה?' (מ' סבתו)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 386
@@ -3107,7 +3107,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/386](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/386)
 
 
-תרביץ עד ערך 'פיקרין' (א' עמית)
+תרביץ עד > ערך 'פיקרין' (א' עמית)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 387
@@ -3115,7 +3115,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/387](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/387)
 
 
-תרביץ עח תקנון בית הדין ביבנה - עיון מחודש בתוספתא סנהדרין פרק ז (י' רוזן-צבי)
+תרביץ עח > תקנון בית הדין ביבנה - עיון מחודש בתוספתא סנהדרין פרק ז (י' רוזן-צבי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 388
@@ -3123,7 +3123,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/388](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/388)
 
 
-תרביץ עט על ברכות התפילין בארץ ישראל ובבבל (ד' רוזנטל)
+תרביץ עט > על ברכות התפילין בארץ ישראל ובבבל (ד' רוזנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 389
@@ -3131,7 +3131,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/389](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/389)
 
 
-תרביץ עט 'עד דלא ייבה לא ייבה' (ש' נאה)
+תרביץ עט > 'עד דלא ייבה לא ייבה' (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 390
@@ -3139,7 +3139,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/390](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/390)
 
 
-תרביץ עט על ברכת המצוות בארץ ישראל ובבבל (ב' קצוף)
+תרביץ עט > על ברכת המצוות בארץ ישראל ובבבל (ב' קצוף)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 391
@@ -3147,7 +3147,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/391](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/391)
 
 
-תרביץ פ כיוון התפילה אל הקודש: משנה כפשוטה והדיה בספרות התלמוד (ד' הנשקה)
+תרביץ פ > כיוון התפילה אל הקודש: משנה כפשוטה והדיה בספרות התלמוד (ד' הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 392
@@ -3155,7 +3155,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/392](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/392)
 
 
-תרביץ פא עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (מ' עסיס)
+תרביץ פא > עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 393
@@ -3163,7 +3163,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/393](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/393)
 
 
-תרביץ פב התהוותה של פסקה חדשה בין ברכת ירושלים לברכת 'הטוב והמטיב' בברכת המזון (א' ארליך וא' שמידמן)
+תרביץ פב > התהוותה של פסקה חדשה בין ברכת ירושלים לברכת 'הטוב והמטיב' בברכת המזון (א' ארליך וא' שמידמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 394
@@ -3171,7 +3171,7 @@ Roman Palestine 200-400: Money and Prices (ד' שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/394](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/394)
 
 
-JSIJ 9 הנוסח התימני למסכת סוכה (ר' שושטרי)
+JSIJ 9 > הנוסח התימני למסכת סוכה (ר' שושטרי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 395
@@ -3179,7 +3179,7 @@ JSIJ 9 הנוסח התימני למסכת סוכה (ר' שושטרי)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/395](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/395)
 
 
-JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים (ד' הנשקה)
+JSIJ 10 > 'דֹדיך מיין': משהו למסורות המקרא שלתנאים (ד' הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 396
@@ -3219,7 +3219,7 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/400](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Berakhot/s/Introduction/r/400)
 
 
-**יהושע**ב"ר משה**בוך**
+**יהושע** ב"ר משה **בוך**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Berakhot, Introduction 401
@@ -3350,9 +3350,9 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 
 המונח "**דלא כרבי פלוני**" מציין שדעה מסוימת חולקת על דעתו של חכם אחר נקוב שם (רבי פלוני). המונח יכול להיות מוסב על דברי תנאים (משניות וברייתות) או על דברי אמוראים (כמו כאן). בדרך כלל מוצע אחרי המונח מקור לשיטת רבי פלוני. בדרך כלל החכם הנזכר על ידי הביטוי ("רבי פלוני") הוא תנא, אולם במקום אחד (כאן) מדובר באמורא.
 המונח "**נשמעינה מן הדא**" מציע פשיטת בעיות. בדרך כלל השאלות הבאות לפני המונח מוצעות על ידי מונחי השאלה המקובלים בירושלמי, אבל לפעמים הן מוצעות ללא מונח (כמו כאן). טיבן של פשיטת הבעיות שמציע המונח משתנה ממקום למקום. לעיתים התשובה לבעיה מפורשת או כמעט מפורשת במקור שמציע המונח, אולם במקומות אחרים פשיטת הבעיה מבוססת על דיוק או דיון במקור זה. במקומות אחדים באים אחרי המונח לשונות היסק המציעים את התשובה בצורה מפורשת, כגון "הדא אמרה", במיוחד כשהמונח מציע פשיטת בעיה המבוססת על מקור תנאי בצירוף דיון במקור.
-**המונח "הדא אמרה" מציע היסק מן האמור לפניו. לפעמים "הדא אמרה" בא אחרי "נשמעינה מן הדא", כדי להציע סוף פשיטת בעיה ("הטרמינולוגיה של הירושלמי").
+**המונח "הדא אמרה**" מציע היסק מן האמור לפניו. לפעמים "הדא אמרה" בא אחרי "נשמעינה מן הדא", כדי להציע סוף פשיטת בעיה ("הטרמינולוגיה של הירושלמי").
 
-**ב**ירושלמי ברכות** ד,ד אמרו: שמעון בר ווא בשם רבי יוחנן: הלואי שיתפלל אדם כל היום, למה? שאין תפילה מפסדת. - רבי זעירא בעא קומי רבי יוסי: לית מילתיה דרבי יוחנן אמרה: ספק נתפלל, ספק לא נתפלל - אל יתפלל?! ולא אגיבה. - אתא רבי אבהו בשם רבי יוחנן: ספק נתפלל, ספק לא נתפלל - אל יתפלל. - רבי חנינא לא אמר כן, אלא בעיין קומי רבי יוחנן: ספק נתפלל, ספק לא נתפלל. אמר לון: הלואי שמתפללין כל היום, למה? שאין תפילה מפסדת.
+ב**ירושלמי ברכות** ד,ד אמרו: שמעון בר ווא בשם רבי יוחנן: הלואי שיתפלל אדם כל היום, למה? שאין תפילה מפסדת. - רבי זעירא בעא קומי רבי יוסי: לית מילתיה דרבי יוחנן אמרה: ספק נתפלל, ספק לא נתפלל - אל יתפלל?! ולא אגיבה. - אתא רבי אבהו בשם רבי יוחנן: ספק נתפלל, ספק לא נתפלל - אל יתפלל. - רבי חנינא לא אמר כן, אלא בעיין קומי רבי יוחנן: ספק נתפלל, ספק לא נתפלל. אמר לון: הלואי שמתפללין כל היום, למה? שאין תפילה מפסדת.
 
 ראה פירושנו לירושלמי שם.
 
@@ -3527,9 +3527,9 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 ומצמצמים את תחולת הקביעה: **הדא דתימר** – זאת שאתה אומר (דבר זה שאתה אומר, שאדם זה חזקה ביום טבל), **- בההוא דאזיל ליה בקפונדרא** (בקופנדרא (מילה לטינית)) – בההוא (באותו אחד) שהולך לו (מראש הכרמל אל הים התיכון) בדרך קצרה (שהוא מקצר את הדרך מראש הכרמל אל הים התיכון)**, ברם ההוא** (בכתב יד רומי: 'כההוא'. וצריך לומר כמו ברש"ס: '**ב**ההוא') **דאזל ליה באיסרטא** (באיסטרטא (מילה יוונית ולטינית)) – אבל בההוא שהולך לו בדרך (בדרך סלולה, שהוא מאריך את הדרך), **- לא בדה** (=בהדה) – לא בזאת (לא במקרה הזה נאמר שאדם זה חזקה ביום טבל, שכיוון שהאריך את הדרך, לא הספיק לטבול בעוד יום, וכיוון שלא טבל ביום, אינו אוכל בתרומתו בערב)**.**
 
 המונח "**הדא דתימר**" מצמצם תחולת הקביעה שעליה הוא מוסב למקרה מסוים. המונח יכול להיות מוסב על מקורות תנאיים או על מקורות אמוראיים או סתמיים.
-**המונח "לא בדא" מציין שקביעה קודמת אינה תופסת במקרה המצוין מיד לפניו. המונח בא ברגיל במסגרת צמצום תחולתו של דין מסוים למקרה מסוים. ברגיל המונח בא בסוף המשפט, בלי תוספת ביאור איזה דין תופס במקרה שאליו הוא מתייחס ("הטרמינולוגיה של הירושלמי").
+**המונח "לא בדא**" מציין שקביעה קודמת אינה תופסת במקרה המצוין מיד לפניו. המונח בא ברגיל במסגרת צמצום תחולתו של דין מסוים למקרה מסוים. ברגיל המונח בא בסוף המשפט, בלי תוספת ביאור איזה דין תופס במקרה שאליו הוא מתייחס ("הטרמינולוגיה של הירושלמי").
 
-**ב**בבלי שבת** לה,א אמרו: "רבי נחמיה אומר: כדי שיהלך אדם משתשקע החמה חצי מיל". - אמר רבי חנינא: הרוצה לידע שיעורו של רבי נחמיה, יניח חמה בראש הכרמל וירד ויטבול בים ויעלה, וזהו שיעורו של רבי נחמיה.
+ב**בבלי שבת** לה,א אמרו: "רבי נחמיה אומר: כדי שיהלך אדם משתשקע החמה חצי מיל". - אמר רבי חנינא: הרוצה לידע שיעורו של רבי נחמיה, יניח חמה בראש הכרמל וירד ויטבול בים ויעלה, וזהו שיעורו של רבי נחמיה.
 
 נדחקו רבותינו הראשונים להסכים דברי רבי חנינא בירושלמי לדבריו בבבלי, ולא עלתה בידם. ולפי פשוטם של דברים בוודאי יש חילוק גדול בין שני התלמודים, אולם נראה שלא נחלקו במסירת הדברים כפי שיצאו מפי רבי חנינא, אלא נחלקו בפירוש הדברים. הנוסח המקורי של מאמר זה של רבי חנינא הוא: זהו שיעורו של בין השמשות, אדם יורד מראש הכרמל וטובל ועולה. חכמי ארץ ישראל פירשו דבריו, שכיוון לומר שזמנו של בין השמשות שנחלקו בו רבי יהודה ורבי נחמיה על רבי יוסי הוא מן התחיל גלגל חמה לשקע עד שירד ויטבול ויעלה (ומה שאמר "התחיל גלגל...", לא שבין השמשות מתחיל טרם ששקעה השפה העליונה של גלגל החמה, שהכל מודים שכל זמן שעוד חלק של השמש לא שקע יום הוא, אלא שאם רוצה לטבול מבעוד יום עליו למהר ולרדת מן הכרמל קודם השקיעה וזהו בזמן שהשפה התחתונה מתחילה לשקוע), ואולם לפי הירושלמי רבי חנינא עצמו דעתו כרבי יוסי שבין השמשות כהרף עין, ועד שמשלים בין השמשות של רבי יהודה ורבי נחמיה עוד יום גמור הוא, ולכן כוהן טובל בו, וכשהשלים טבילתו כבר לילה גמור הוא ואוכל בתרומתו. ולפי פירושם ייחסו בירושלמי לרבי חנינא את המאמר "חזקה ביום טבל", שבין השמשות של רבי יהודה ורבי נחמיה לרבי יוסי יום הוא. אבל לפי פירושם של חכמי בבל, רבי חנינא כרבי נחמיה שבין השמשות ספק הוא כשיעור חצי מיל אחר השקיעה, ולזה כיוון באומרו "זהו שיעורו", כלומר שיעורו של רבי נחמיה, ולכן הוכרחו לומר שטובל ועולה הוא רק שיעור הזמן, ולא שטמא טובל באותו הזמן, שכבר הוא בין השמשות ("פירושים וחידושים בירושלמי").
 
@@ -3557,9 +3557,9 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 ומציעים קביעה חולקת: **רבי חזקיה** (אמורא ארץ ישראלי בדור הרביעי) **לא אמר כן** – לא אומר כך (כמו שאמר האמורא רבי יוסי)**, אלא כל הרף עין והרף עין שבחצי מיל דרבי נחמיה ספק הוא** – לדעת רבי יוסי, כל רגע ורגע במשך הזמן של הילוך חצי מיל לאחר ששקעה השמש הוא ספק האם הוא מן היום או מן הלילה, שיש במשך הזמן הזה הרף עין המבדיל בין היום ובין הלילה אלא שלא יכלו חכמים לעמוד עליו, ונמצא שחלק אחד ממשך הזמן הזה הוא יום וחלק אחר ממנו הוא לילה. אבל לדעת רבי נחמיה, משך הזמן הזה כולו הוא ספק אחד האם כולו יום והלילה מתחיל בסופו או שמא הלילה מתחיל בתחילתו וכולו לילה, שכל משך הזמן הזה דין אחד לו אלא שאין אנו יודעים האם הוא יום או לילה**.**
 
 המונח "**לא מסתברא**" מתפרש בתמיהה, לאמור, וכי לא מסתבר לומר כפי שנאמר בהמשך. משפטי "לא מסתברא" מבוססים על הסברה, ולכן מקורות ספרותיים אינם מובאים כתימוכין למשפטים הללו, ובדרך כלל אין התלמוד מפרט מדוע הקביעות הללו מסתברות.
-**המונח "לא אמר כן" מציע יחידה ספרותית המיוחסת לחכם נקוב שם, העוסקת בנושא שנידון לפני כן אך השונה בצורה כלשהי מן הדעה הקודמת בנושא זה ("הטרמינולוגיה של הירושלמי").
+**המונח "לא אמר כן**" מציע יחידה ספרותית המיוחסת לחכם נקוב שם, העוסקת בנושא שנידון לפני כן אך השונה בצורה כלשהי מן הדעה הקודמת בנושא זה ("הטרמינולוגיה של הירושלמי").
 
-**יש לפרש "אמר" שבלשון "לא אמר כן אלא" כבינוני של "אמר" בארמית (אומר), מכיוון שמופעים רבים מהם הם הערות של עורכי הסוגיות או התלמוד על מסורות אחרות בעניין, ומתאימה להן יותר צורת הבינוני ("אוצר לשונות ירושלמיים").
+יש לפרש "אמר" שבלשון "לא אמר כן אלא" כבינוני של "אמר" בארמית (אומר), מכיוון שמופעים רבים מהם הם הערות של עורכי הסוגיות או התלמוד על מסורות אחרות בעניין, ומתאימה להן יותר צורת הבינוני ("אוצר לשונות ירושלמיים").
 
 **אמר רבי תנחומא: לטיפה של דם...**
 לפי מה שפירשנו דברי רבי חנינא, הוא הולך בשיטת רבי יוסי שבין השמשות כהרף עין, ולכן נסמך למאמרו של רבי חנינא מאמרו של רבי תנחומא המסביר בדרך משל דעתו זו של רבי יוסי. ואחרי שהובאו דברי האמוראים ההולכים בשיטתו של רבי יוסי, שנו המקור ששאבו ממנו והיא הברייתא שנחלקו בה רבי נחמיה ורבי יוסי בשיעור בין השמשות. ומשום שהשתמש במשל של חרב, אמר גם כן "לטיפה של דם", שעל חודה של חרב נמצא דם ולא מים ("פירושים וחידושים בירושלמי").
@@ -3585,9 +3585,9 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 המונח "**קשייתה**" מציע בעיות, תמיהות או קושיות מסברה או ממקור ספרותי ששאל או הקשה החכם שהשתמש במונח. בדרך כלל המונח מציע קושיות - לרוב מסברה אך לעיתים על סמך מקור ספרותי - על מקורות תנאיים או אמוראיים. בדרך כלל מפורטות אחרי המונח התמיהות או הבעיות השייכות לעניין. במקום אחד (כאן) המונח מציע סוגיה שלמה.
 המונח "**כיי דתנינן תמן**" מציע משניות המסייעות בדרכים שונות למה שנאמר לפני המונח. לעיתים הסיוע מ"כיי דתנינן תמן" אינו מבוסס רק על המשנה שמציע המונח, אלא על מימרה אמוראית או סוגיה קצרה המובאת בסוגיה אחרי משנה זו (כמו כאן).
 המונח "**בעי**" רגיל להציע שאלות וקושיות, וכנראה גם קביעות.
-**המונח "מאן תנא" שואל איזה תנא עומד מאחורי קביעה תנאית עלומת שם. המונח יכול להיות מוסב על משניות או ברייתות. הסגנון המקובל אצל המונח הוא: "מאן תנא [מובאה, ולעיתים ניסוח אחר (כמו כאן), מן המקור התנאי שעליו מוסב המונח] - רבי פלוני". לעיתים (אבל לא תמיד, כמו כאן) מובא מקור ספרותי לדברי החכם ששמו מופיע אחרי המונח ("הטרמינולוגיה של הירושלמי").
+**המונח "מאן תנא**" שואל איזה תנא עומד מאחורי קביעה תנאית עלומת שם. המונח יכול להיות מוסב על משניות או ברייתות. הסגנון המקובל אצל המונח הוא: "מאן תנא [מובאה, ולעיתים ניסוח אחר (כמו כאן), מן המקור התנאי שעליו מוסב המונח] - רבי פלוני". לעיתים (אבל לא תמיד, כמו כאן) מובא מקור ספרותי לדברי החכם ששמו מופיע אחרי המונח ("הטרמינולוגיה של הירושלמי").
 
-**ב**משנה זבים** א,ה-ו שנינו: ראה אחת מרובה כשתיים (ראייה אחת שנמשכה כשיעור טבילה וסיפוג) - מטמא משכב ומושב (שהיא נחשבת כשתי ראיות, שכן שיעור זה נחשב הפסק בין תחילת הראייה לסופה) וצריך ביאת מים חיים (טבילה במים חיים כזב) ופטור מן הקורבן (שאין חיוב קורבן אלא ברואה שלוש ראיות). אמר רבי יוסי: לא אמרו "אחת מרובה" אלא אם כן יש בה כדי שלוש (ראיות, שנמשכה הראייה כשיעור שתי טבילות ושני סיפוגים, והיינו כדי הילוך מאה אמה מתחילת הראייה לסופה, שאז נחשב כזב גמור ואפילו לעניין קורבן. אבל הרואה אחת מרובה כשתיים - אינה נחלקת לשתי ראיות, אלא היא נחשבת כראייה אחת בלבד).
+ב**משנה זבים** א,ה-ו שנינו: ראה אחת מרובה כשתיים (ראייה אחת שנמשכה כשיעור טבילה וסיפוג) - מטמא משכב ומושב (שהיא נחשבת כשתי ראיות, שכן שיעור זה נחשב הפסק בין תחילת הראייה לסופה) וצריך ביאת מים חיים (טבילה במים חיים כזב) ופטור מן הקורבן (שאין חיוב קורבן אלא ברואה שלוש ראיות). אמר רבי יוסי: לא אמרו "אחת מרובה" אלא אם כן יש בה כדי שלוש (ראיות, שנמשכה הראייה כשיעור שתי טבילות ושני סיפוגים, והיינו כדי הילוך מאה אמה מתחילת הראייה לסופה, שאז נחשב כזב גמור ואפילו לעניין קורבן. אבל הרואה אחת מרובה כשתיים - אינה נחלקת לשתי ראיות, אלא היא נחשבת כראייה אחת בלבד).
 ראה אחת היום ואחת בין השמשות, אחת בין השמשות ואחת למחר - אם ידוע שמקצת הראייה מהיום ומקצתה למחר - ודאי לקורבן ולטומאה, אם ספק שמקצת הראיה מהיום ומקצתה למחר - ודאי לטומאה וספק לקורבן.
 ראה שני ימים בין השמשות - ספק לטומאה ולקורבן (הריהו ספק זב לטומאה וספק זב לקורבן, שמא הראייה הראשונה היתה בסוף היום של היום הראשון והראייה השנייה בתחילת הלילה של היום השלישי, והיום השני הפסיק ביניהן, ואין כאן טומאת זיבה כלל, ושמא יש כאן שתי ראיות בשני ימים רצופים, והריהו זב לטומאה ולא לקורבן, ושמא ראייה אחת היתה מקצתה ביום ומקצתה בלילה, שהיא נחשבת כשתי ראיות, ונמצא שיש כאן שלוש ראיות, והוא זב גמור. והואיל ויש כאן כל הספקות הללו, לפיכך הוא ספק לטומאה ולקורבן); אחת בין השמשות (ראה ראייה אחת בין השמשות) - ספק לטומאה (שמא אין כאן אלא ראייה אחת, ואינו אלא כבעל קרי, או שמא מקצתה בסוף היום ומקצתה בתחילת הלילה, ויש כאן שתי ראיות. לכן הריהו ספק זב לטומאה).
 וב**תוספתא זבים** א,יב-יג שנו: ראה אחת מרובה כשתיים, יש מתחילתה ועד סופה כדי טבילה וסיפוג - יש בידו שתי ראייות, אם לאו - אין בידו אלא אחת. ורבי יוסי אומר: אין בידו אלא אחת (הרואה אחת מרובה כשתיים - אינה נחלקת לשתי ראיות, אלא היא נחשבת כראייה אחת בלבד).
@@ -3632,9 +3632,9 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 המונח "**בעי**" רגיל להציע שאלות וקושיות.
 המונח "**כמה דתימר**" ("כמה דאת אמר") מציע במקומות רבים היסקים, בניחותא או בתמיהה, לאור מקור ספרותי או דעה אחרת הבאים אחרי המונח. כשהמונח מציע משפטים בתמיהה, אלה יכולים להיות קושיות; במקומות אחדים קושיות אלו באות בסגנון: "כמה דתימר... ואמור אוף הכא כן". המונח בהוראה זו יכול להציע ציטוטים או ניסוחים אחרים של מקורות תנאיים, אמוראיים או סתמיים.
 המונח "**ואמור אוף...**" ("ומר אוף") מציע קושיות ששיעורן, מדוע לא נאמר כפי שהוצע בהמשך, כפי שמתבקש לכאורה לאור דברים מקבילים שנאמרו לפני כן. במקומות אחדים המונח בא אחרי "כמה דתימר".
-**המונח "תני רבי פלוני" מציע ברייתות המיוחסות לחכמים נקובי שם. הסגנון "תני רבי ישמעאל" מציע ברייתות שמקורן ככל הנראה באוספים שנערכו בבית מדרשו של רבי ישמעאל ("הטרמינולוגיה של הירושלמי").
+**המונח "תני רבי פלוני**" מציע ברייתות המיוחסות לחכמים נקובי שם. הסגנון "תני רבי ישמעאל" מציע ברייתות שמקורן ככל הנראה באוספים שנערכו בבית מדרשו של רבי ישמעאל ("הטרמינולוגיה של הירושלמי").
 
-**ב**מכילתא דרבי ישמעאל** 'בוא' - מסכתא דפסחא פרשה ו נאמר: "והנותר ממנו עד בוקר באש תשרופו" - אני אקרא "והנותר ממנו באש תשרופו", "עד בוקר" למה נאמר? אלא בא הכתוב ליתן תחום לבוקרו של הבוקר.
+ב**מכילתא דרבי ישמעאל** 'בוא' - מסכתא דפסחא פרשה ו נאמר: "והנותר ממנו עד בוקר באש תשרופו" - אני אקרא "והנותר ממנו באש תשרופו", "עד בוקר" למה נאמר? אלא בא הכתוב ליתן תחום לבוקרו של הבוקר.
 
 ב**ויקרא רבה** כו,ד נאמר: תני: באחד בתקופת ניסן ובאחד בתקופת תשרי היום והלילה שווים למעלה (במערכת גרמי השמים), מיכן ואילך היום לווה מן הלילה והלילה לווה מן היום.
 
@@ -3922,7 +3922,7 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 
 **נראין כנרתקים**
 'כנרתקים' הוא שריד של הנוסח הנכון, אלא שנשתבש, וצריך לומר: 'כמין תרקיה', כעין נוסח בראשית רבה יב,יג (במימרה של רבי שמעון בן לקיש שהובאה גם בירושלמי בסמוך): "נראים כמין תרקיה", כלומר, כמין מגדל ומצודה, מוצקים וחזקים ("מחקרים בספרות התלמוד" ב, עמוד 307).
-גלגולי השיבוש: כמין תרקיה כמינתרקים כנתרקים (כך בקטעי מדרשים - גניזה (מאן) עמוד לח) כנרתקים.
+גלגולי השיבוש: כמין תרקיה > כמינתרקים > כנתרקים (כך בקטעי מדרשים - גניזה (מאן) עמוד לח) > כנרתקים.
 
 אבל הגרסה "נראין כנרתקים" נמצאת בדברי פייטנים, ואין ספק שפייטו על פי הגרסה בירושלמי שלפניהם.
 הפייטן אמיתי ב"יוצר" "אשנבי שחקים" ("אופן" לשמחת תורה): אֶשְׁנַבֵּי שְׁחָקִים נִרְאִים כְּנִרְתָּקִים וְכִרְאִי מוּצָקִים.
@@ -7972,10 +7972,10 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 
 הברייתא "אם רצה..." היא הברייתא שבשמחות י,א, ואולם מסדרי הירושלמי השמיטו ראש ברייתא זו, משום ששווה בעיקרו לראש המשנה שבה אנו עומדים. החילוף היותר חשוב שבין המשנה והברייתא הוא, שלפנינו במשנה לא נזכרו כל מצוות האמורות בתורה. וכבר טרחו ראשונים למצוא טעם לחילוף זה.
 וכדי לעמוד על עיקרם של דברים, עלינו לשים לב על חילוף הלשון שבין המקורות, שבמשנה נאמר "מוטל לפניו" ובברייתא שבשמחות "מוטל עליו". ובבבלי ברכות בראש הפרק נשאו ונתנו האם לפניו ממש או כל זמן שמוטל עליו לקוברו כמוטל לפניו דמי. ואין ספק שהמשנה דקדקה בלשונה ואמרה "מי שמתו מוטל לפניו", להשמיענו שהאונן פטור מקריאת "שמע" ומתפילה משום שהן צריכות כוונה, וכשמתו מוטל לפניו צער האבל גדול כל כך עד שאינו יכול לכוון. אומנם אין בזה טעם לפטור את האונן משאר מצוות שבתורה, שהכל מודים שאין צריכות כוונת הלב, ואף מי שאומר מצוות צריכות כוונה לא אמר שצריכות כוונת הלב אלא כוונה לצאת מה שאפשר גם כשמצטער באבלו. ולכן המשנה שנתה כאן "מי שמתו מוטל לפניו" שהוא פטור מקריאת "שמע" ומן התפילה, והברייתא בשמחות הוסיפה שכל זמן שמתו מוטל עליו, כלומר במי שהקבורה מוטלת עליו, פטור לא לבד מאלה שתי מצוות אלא גם מכל מצוות שבתורה.
-שלוש הלכות במת:**
-א**. העוסק במת, בין במת שלו בין במת של אחרים, פטור מקריאת "שמע" ומכל מצוות האמורות בתורה, לבבלי על פי הכלל העוסק במצווה פטור מן המצווה, ולירושלמי משום שנאמר "כל ימי חייך" - ימים שאת עסוק בהן בחיים.**
-ב**. מי שמתו מוטל לפניו פטור מקריאת "שמע" ומתפילה ואפילו בשעה שאינו עוסק בצורכי המת, משום שמצוות אלו צריכות כוונת הלב ומרוב צערו אינו יכול לכוון.**
-ג**. חוץ משתי הלכות אלה מצינו בברייתא שבשמחות י,א: "כל זמן שמתו מוטל עליו - פטור מקרית "שמע"... ומן כל מצוות האמורות בתורה, ואם רצה להחמיר על עצמו - הרי זה לא יחמיר". והפירוש של "מוטל עליו" תלוי בשני הטעמים שאמרו כאן בירושלמי, שלטעם אחד פירושו שחייב בקבורתו, ולטעם שני פירושו שמוטל עליו ממש שאין אחר שיטפל בו, ובלשון הירושלמי: "שאין לו מי שיישא משואו". ולטעם הראשון פטור משום כבודו של המת, שהרואים אותו מתעסק במצוות אחרות יחשדוהו שהוא מתעצל בקבורת קרובו המוטלת עליו, ויש בזה גנאי למת שיאמרו כמה גרוע אותו האיש שאפילו קרובו אינו חש לו. ולטעם השני פטור משום החשש שמא על ידי טרדתו במצוות אחרות יתאחר בקבורת קרובו המוטלת עליו. ובין לטעם זה בין לטעם זה יש בהם טעם לא רק לפוטרו מן המצוות אלא גם לאסור עליו אם רוצה להחמיר, שאין לו לאדם להתנהג בחסידות אם על ידי זה ייגרם ביזיון או ניבול למת. ולפי זה, אף ששני טעמים אלה בעיקרם נאמרו על הרישא של הברייתא "כל זמן שמתו מוטל עליו", מכל מקום נסדרו בירושלמי על הסיפא "אם רצה להחמיר", משום שהם כוללים גם את הטעם על הסיפא. ואולם יפה הקשו על הטעם "משום שאין לו מי שיישא משואו" מהברייתות על לולב ושופר, שהרי לפי טעם זה לא בלבד שרשאי להחמיר אלא שחייב בכל המצוות שבתורה כל זמן שאינו עוסק במת.
+שלוש הלכות במת:
+**א**. העוסק במת, בין במת שלו בין במת של אחרים, פטור מקריאת "שמע" ומכל מצוות האמורות בתורה, לבבלי על פי הכלל העוסק במצווה פטור מן המצווה, ולירושלמי משום שנאמר "כל ימי חייך" - ימים שאת עסוק בהן בחיים.
+**ב**. מי שמתו מוטל לפניו פטור מקריאת "שמע" ומתפילה ואפילו בשעה שאינו עוסק בצורכי המת, משום שמצוות אלו צריכות כוונת הלב ומרוב צערו אינו יכול לכוון.
+**ג**. חוץ משתי הלכות אלה מצינו בברייתא שבשמחות י,א: "כל זמן שמתו מוטל עליו - פטור מקרית "שמע"... ומן כל מצוות האמורות בתורה, ואם רצה להחמיר על עצמו - הרי זה לא יחמיר". והפירוש של "מוטל עליו" תלוי בשני הטעמים שאמרו כאן בירושלמי, שלטעם אחד פירושו שחייב בקבורתו, ולטעם שני פירושו שמוטל עליו ממש שאין אחר שיטפל בו, ובלשון הירושלמי: "שאין לו מי שיישא משואו". ולטעם הראשון פטור משום כבודו של המת, שהרואים אותו מתעסק במצוות אחרות יחשדוהו שהוא מתעצל בקבורת קרובו המוטלת עליו, ויש בזה גנאי למת שיאמרו כמה גרוע אותו האיש שאפילו קרובו אינו חש לו. ולטעם השני פטור משום החשש שמא על ידי טרדתו במצוות אחרות יתאחר בקבורת קרובו המוטלת עליו. ובין לטעם זה בין לטעם זה יש בהם טעם לא רק לפוטרו מן המצוות אלא גם לאסור עליו אם רוצה להחמיר, שאין לו לאדם להתנהג בחסידות אם על ידי זה ייגרם ביזיון או ניבול למת. ולפי זה, אף ששני טעמים אלה בעיקרם נאמרו על הרישא של הברייתא "כל זמן שמתו מוטל עליו", מכל מקום נסדרו בירושלמי על הסיפא "אם רצה להחמיר", משום שהם כוללים גם את הטעם על הסיפא. ואולם יפה הקשו על הטעם "משום שאין לו מי שיישא משואו" מהברייתות על לולב ושופר, שהרי לפי טעם זה לא בלבד שרשאי להחמיר אלא שחייב בכל המצוות שבתורה כל זמן שאינו עוסק במת.
 ומה שנראה לנו בפירוש הסוגיה "והתני פטור מנטילת לולב..." עד "מכיוון שהוא זקוק להביא לו ארון..." הוא, שגם בארץ ישראל היו נוהגים לקבור את המת ביום טוב על ידי עממים, וזהו שהקשו על הטעם "משום שאין לו מי שיישא משואו": ממה נפשך, אם יש לו עממים - הרי יש לו מי שיישא משאו והוא חייב במצוות, ואם אין לו עממים - הרי אי אפשר לו לקוברו ביום טוב, ואם כן אין חשש שיטריד את עצמו במצוות וישכח קבורת מתו. ואולם לא הקשו על הטעם "מפני כבודו של המת", שכבודו הוא שקרובו מפקח על הקבורה ואף כשאחרים עוסקים בה, וגם ביום טוב הרואה אותו עוסק במצוות יאמר שאינו חש לכבוד המת לפקח על העממים שעוסקים בו. והשיבו על הקושיה ואמרו: "מכיוון שהוא זקוק להביא לו ארון...", שאף שיש לו מי שיישא משאו לקבור את המת, שביום טוב אי אפשר לו לקבור את מתו בעצמו, מכל מקום הכנת הקבורה, להביא ארון ותכריכים, מוטלת עליו, ולכן פטור הוא ממצוות ביום טוב כבשאר הימים. ולחזק דבריהם, שלא רק הקבורה מוטלת על הקרוב אלא כל צורכי המת, הארון והתכריכים, הביאו המשנה שבשבת "מחשיכים על התחום...", שהתירו שבות של שבת החמורה כדי להביא ארון ותכריכים במוצאי שבת.
 ועד כאן לא אמרו אלא במת שנקבר ביום טוב על ידי עממים, שבין לטעם "מפני כבודו של המת" ובין לטעם "משום שאין לו מי שיישא משואו" יש טעם לפוטרו, אבל בשבת שאין קוברים את המת לא על ידי ישראל ולא על ידי עממים אין טעם לפוטרו. ואפילו ביום טוב לא אמרו שפטור אלא בשקוברים אותו בו ביום, אבל לא בשמשהים אותו למחרתו, אלא שאפשר שלטעם "מפני כבודו של המת" גם בשמשהים אותו פטור, שהרואה את קרובו של המת מתעסק במצוות והוא אינו יודע שמשהים את המת יחשדהו שמתעצל בקבורתו שאינו מפקח על העממים שמטפלים בו ("פירושים וחידושים בירושלמי").
 • • •
@@ -9893,7 +9893,7 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 
 אולי יש לתקן את הגרסה בסיפור שבבבלי כמו שהצענו בירושלמי, וכך יש לגרוס בבבלי: 'כיוון שהגיע לחצי החומה, נאץ (החזיר), והלך קולו בכל ארץ ישראל ארבע מאות פרסה'.
 בכמה מקומות בספרות חכמינו מצאנו שהיה קול הולך ארבעים פרסה או שהיה הולך ארבע מאות פרסה. בזה באו חכמינו ללמדנו שאותו הקול היה גדול ביותר ונשמע למרחוק. אפשר שהבדלי המרחקים בהילוך הקולות שאנו מוצאים בספרות חכמינו גרמו להבדל בין הירושלמי והבבלי לפי הגרסה שהצענו, שבירושלמי נקטו שקול החזיר הלך ארבעים פרסה, ובבבלי נקטו שקולו הלך ארבע מאות פרסה.
-בבראשית רבה צג,ז ובמקבילות נאמר: "בשעה שתפס יוסף את בנימין... מיד כעס יהודה ושאג בקול גדול והלך קולו ארבע מאות פרסה עד ששמע חושים בן דן וקפץ מארץ/בארץ כנען ובא אצל יהודה ושאגו שניהם וביקשה ארץ מצרים ליהפך". ייתכן שהלשון שנאמרה במדרש "הלך קולו ארבע מאות פרסה וקפץ מארץ/בארץ כנען", היא שהביאה לשיבוש הגרסה בירושלמי, וכך נראה להציע את גלגולי הגרסאות בירושלמי: **'**עד שנאץ החזיר והלך קולו ארבעים פרסה**'** **'**עד שנאץ החזיר והלך קולו ארבעים פרסה וקפץ מארץ/בארץ ישראל**'** **'**עד שנאץ/שנעץ החזיר וקפץ ארבעים פרסה מארץ/בארץ ישראל'.
+בבראשית רבה צג,ז ובמקבילות נאמר: "בשעה שתפס יוסף את בנימין... מיד כעס יהודה ושאג בקול גדול והלך קולו ארבע מאות פרסה עד ששמע חושים בן דן וקפץ מארץ/בארץ כנען ובא אצל יהודה ושאגו שניהם וביקשה ארץ מצרים ליהפך". ייתכן שהלשון שנאמרה במדרש "הלך קולו ארבע מאות פרסה וקפץ מארץ/בארץ כנען", היא שהביאה לשיבוש הגרסה בירושלמי, וכך נראה להציע את גלגולי הגרסאות בירושלמי: **'**עד שנאץ החזיר והלך קולו ארבעים פרסה**'** > **'**עד שנאץ החזיר והלך קולו ארבעים פרסה וקפץ מארץ/בארץ ישראל**'** > **'**עד שנאץ/שנעץ החזיר וקפץ ארבעים פרסה מארץ/בארץ ישראל'.
 אפשר שהגרסה בבבלי "ונזדעזעה ארץ ישראל ארבע מאות פרסה על ארבע מאות פרסה" היא העתקה בטעות של הנאמר בבבלי מגילה ג,א: "תרגום של נביאים - יונתן בן עוזיאל אמרו מפי חגי זכריה ומלאכי, ונזדעזעה ארץ ישראל ארבע מאות פרסה על ארבע מאות פרסה".
 • • •
 
@@ -10080,7 +10080,7 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 ומקשים: **והויין ליה** (בכתב יד רומי: 'והדלין', ובמקבילות: 'והיי דילון'. וצריך לומר על פי המקבילות: '**והיידילין'**. ההגהה 'לין' תחת 'לון', לפי שמדובר כאן בלשון רבות ("אוצר לשונות ירושלמיים")) **חמשין ותרתין!** – והרי הן חמישים ושתיים! (הרי ימיו של שמואל היו חמישים ושתיים שנה ולא חמישים שנה! - במסכת שמחות ג,ח ובירושלמי ביכורים ב,א ובבבלי מועד קטן כח,א אמרו, שמת לחמשים ושתיים שנה זו היא מיתתו של שמואל)
 ומתרצים: **אמר רבי יוסי בירבי בון** (מגדולי אמוראי ארץ ישראל בדור החמישי)**: שתים** (במקבילות: 'ושתים') **שגמלתו** – יש להוסיף לחמישים השנה שהיה שמואל בשילה שנתיים משנולד עד שסיימה חנה את תקופת היניקה של שמואל כשהיה תינוק והביאה אותו לשילה (כמו שכתוב בשמואל א א,כג-כד: "וַתֵּינֶק אֶת בְּנָהּ עַד גָּמְלָהּ אֹתוֹ, וַתַּעֲלֵהוּ עִמָּהּ כַּאֲשֶׁר גְּמָלַתּוּ... וַתְּבִאֵהוּ בֵית ה' שִׁלוֹ". זמן ההנקה הוא שתי שנים מיום שנולד הילד (משנה גיטין ז,ו)) (עד כאן הקטע המקביל בירושלמי ביכורים. - מקורו של הקטע בביכורים, וצוטט על ידי תלמוד ברכות מביכורים, ואין זה נוגע למקבילות שאנו דנים בהן, שהן העתקת סופרים מאוחרת ממקום למקום. אני נוטה לומר כך, מכיוון שבביכורים קדמה לו הפסקה: "לחמשים ושתים מיתת שמואל הנביא", שהיא פסקה מהברייתא שהובאה שם לעיל: "כהדא דתני: המת לחמשים שנה" וכו' ("סוגיות מקבילות בירושלמי", עמודים 18-19))**.**
 ומסיימים את הצעת הסתירה: **וכה אומרים** (במסירה שלפנינו: 'וכה אומ''. וצריך לומר כמו בכתב יד רומי: 'והכה הו' א'' (=**הוא אמר**), וכן הוא במקבילה בתעניות: 'וכא הוא אמ''. וברש"ס: 'וכא את אמ'') **הכ**י**ן?!** – וכאן (במאמרו לעיל) הוא (רבי לוי) אומר כך (שכל המרבה בתפילה נענה, שלא כדבריו בעניין חנה)?!
-**(אי אמרה** (בכתב יד רומי ובמקבילה בתעניות אין שתי מילים אלו, ואין לגרוס אותן. ואולי המילים 'אי אמרה' הן גרסה חלופית למילים 'הוא אמר' שנשתבשה (אי אמרה א' אמר = את אמר))**)**
+**(אי אמרה** (בכתב יד רומי ובמקבילה בתעניות אין שתי מילים אלו, ואין לגרוס אותן. ואולי המילים 'אי אמרה' הן גרסה חלופית למילים 'הוא אמר' שנשתבשה (אי אמרה < א' אמר = את אמר))**)**
 
 ומיישבים את הסתירה (בהצעת הבחנה בין מקרים): **כָּן** (כאן) **ליחיד** – במקור אחד מדובר במקרה של יחיד, שיחיד אין לו להרבות בתפילה, והוא מה שאמר רבי לוי, שחנה על ידי שריבתה בתפילה קיצרה את ימיו של שמואל**, כָּן לציבור** (בכתב יד רומי: 'כן ביחיד וכן בציבור', ובמקבילה: ''כאן ביחיד כאן בציבור') – במקור שני מדובר במקרה של רבים, שרבים יש להם להרבות בתפילה, והוא מה שאמר רבי לוי לעיל שכל המרבה בתפילה נענה, ולמד כך מהפסוק "תרבו תפילה" שהוא לשון רבים. לפי זה, תפילת נעילה, שהיא ריבוי בתפילה, אינה אלא בציבור ולא ביחיד**.**
 
@@ -10795,7 +10795,7 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 בכל ברכה שבתפילה יש אזכרה בחתימתה. נמצא שמניין האזכרות שבחתימת הברכות שבתפילה כמניין האזכרות שבמזמור זה.
 
 המאמר הבא של רבי חונה מוסב על טעמו של רבי יהושע בן לוי (כנגד שמונה עשר מזמורים שכתובים מראשו של תהילים עד "יענך ה' ביום צרה") ולא על טעמו של רבי לוי.
-**אמר רבי חונה** (רבי הונא, אמורא ארץ ישראלי בדור הרביעי)**: אם יאמר לך אדם:** – אם ישאל אותך: **שבע עשרה** מזמורים **אינון** (במקבילה בתעניות: 'הן', וב"שרידי הירושלמי" שם: 'אינין') – הם, ולא שמונה עשר הם (שבעה עשר מזמורים כתובים מראשו של תהילים עד "יענך ה' ביום צרה", שגם פרק ט ("למנצח על מות לבן מזמור לדוד") ופרק י ("למה ה' תעמוד ברחוק") נחשבים מזמור אחד **אמור לו:**– השב לו:**של**ה**מינין**(כינוי לכופרים וגם לנוצרים הראשונים)**כבר קבעו**(בכתב יד רומי נוסף 'אותה', ובמקבילה בתעניות: 'קבעוה')**חכמים**(בכתב יד רומי אין מילה זו)**ביבנה**(עיר במישור החוף בדרום) – אחרי שהחליטו חכמים על ברכת המינים שיש להוסיף אותה לברכות שבתפילה, שמונה עשרה ברכות הן בתפילה, אבל לפני כן לא היו בתפילה אלא שבע עשרה ברכות, כנגד שבעה עשר מזמורים שכתובים מראשו של תהילים עד "יענך ה' ביום צרה". הרי שטעמו של רבי יהושע בן לוי מתייחס למניין הברכות שתיקנו חכמים בתפילה במקורה, ולא נקט את המניין שמונה עשר אלא משום שכך הוא מניין הברכות המקובל**.** 
+**אמר רבי חונה** (רבי הונא, אמורא ארץ ישראלי בדור הרביעי)**: אם יאמר לך אדם:** – אם ישאל אותך: **שבע עשרה** מזמורים **אינון** (במקבילה בתעניות: 'הן', וב"שרידי הירושלמי" שם: 'אינין') – הם, ולא שמונה עשר הם (שבעה עשר מזמורים כתובים מראשו של תהילים עד "יענך ה' ביום צרה", שגם פרק ט ("למנצח על מות לבן מזמור לדוד") ופרק י ("למה ה' תעמוד ברחוק") נחשבים מזמור אחד **אמור לו:** – השב לו: **של** ה**מינין** (כינוי לכופרים וגם לנוצרים הראשונים) **כבר קבעו** (בכתב יד רומי נוסף 'אותה', ובמקבילה בתעניות: 'קבעוה') **חכמים** (בכתב יד רומי אין מילה זו) **ביבנה** (עיר במישור החוף בדרום) – אחרי שהחליטו חכמים על ברכת המינים שיש להוסיף אותה לברכות שבתפילה, שמונה עשרה ברכות הן בתפילה, אבל לפני כן לא היו בתפילה אלא שבע עשרה ברכות, כנגד שבעה עשר מזמורים שכתובים מראשו של תהילים עד "יענך ה' ביום צרה". הרי שטעמו של רבי יהושע בן לוי מתייחס למניין הברכות שתיקנו חכמים בתפילה במקורה, ולא נקט את המניין שמונה עשר אלא משום שכך הוא מניין הברכות המקובל**.** 
  
 ספר תהילים הוא אוסף של חיבורים פיוטיים. בלשון חכמינו כל החיבורים שבתהילים נקראים מזמורים. בספרים שלנו מספר המזמורים מאה וחמישים. במקורות חכמינו מצינו שיש מאה וארבעים ושבעה מזמורים בתהילים כנגד שנותיו של יעקב אבינו (ירושלמי שבת טז,א; מדרש תהילים כב,יט). ההבדל בשלושה מזמורים בין חכמינו ובין הספרים שלנו הוא משום שיש ששני מזמורים סמוכים בספרים שלנו נחשבים בספרים אחרים למזמור אחד. 
 שני המזמורים ט ו-י שבתהילים הם מעיקרם מזמור אחד שנתחלק לשניים. בלשונות שבמזמור י יש דמיונות רבים מאוד ללשונות שבמזמור ט. כמו כן, במזמור י נמשך סדר האל"ף בי"ת שנפסק במזמור ט. ועוד סיוע לכך, שאין מזמור י פותח בפסוק של כותרת, בעוד שרוב המזמורים שבספר הראשון שבתהילים פותחים בכותרות. ואומנם מצינו בדברי רש"י (בבלי מגילה יז,ב ד"ה 'בפרשה תשיעית אמרה') ותוספות (שם ד"ה 'ודוד') זכר לשיטה שחשבה את המזמורים ט ו-י למזמור אחד. וכן גם בתרגום היווני כתובים שני המזמורים האלה כמזמור אחד. 
@@ -12585,7 +12585,7 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 
 נינווה שבבבל היתה בירת ממלכת אשור בימי המקרא, סמוך לנהר חידקל, וחרבה כליל לפני חורבן בית ראשון. אולם לאחר כמה מאות שנים נתיישבה שוב. אף על פי כן, לא ייתכן שאנשי נינווה שבבבל באו ושאלו את רבי, כי רבי היה בארץ ישראל. כמו כן, בנינווה לא היו צריכים גשם, כי ישבה על מים, כמו שנאמר: "ונינווה כברכת מים" (נחום ב,ט), ולכן לא ייתכן שבנינווה שבבבל היו צריכים לעשות תענית על הגשמים.
 
-**תלמיד רמב"ן** (בבלי תענית טז,ב) גרס בירושלמי כאן 'בני ברבריא'. מכיון שזהו המעשה של בני נווה האמור בבבלי, יש לגרוס כך גם בבבלי. ביוחסי בני יפת נמנה 'תוגרמה' (בראשית י,ג; דברי הימים א א,ו). יש מחכמינו שזיהו את תוגרמה עם גרמניא (בראשית רבה לז,א). גם התרגום הארמי ליחזקאל (כז,יד; לח,ו) תרגם: 'תוגרמה' - 'גרממיא' (גרמניא). התרגום הארץ ישראלי על התורה והתרגום הארמי לדברי הימים תרגמו: 'תוגרמה' - 'ברבריא', וכוונתם לשבטי הגרמנים הפראים שהרומאים כינום ברברים. הרי ש'בני ברבריא' הם בני גרמניא, שבמקומם יורדים גשמים גם בקיץ, והם ששאלו את רבי, לפי הבבלי, בענין שאלת גשמים בקיץ. ברם אפשר ש'בני ברבריא' הוא שיבוש של 'בני נינוה' - נב, יר, נב, ור.
+**תלמיד רמב"ן** (בבלי תענית טז,ב) גרס בירושלמי כאן 'בני ברבריא'. מכיון שזהו המעשה של בני נווה האמור בבבלי, יש לגרוס כך גם בבבלי. ביוחסי בני יפת נמנה 'תוגרמה' (בראשית י,ג; דברי הימים א א,ו). יש מחכמינו שזיהו את תוגרמה עם גרמניא (בראשית רבה לז,א). גם התרגום הארמי ליחזקאל (כז,יד; לח,ו) תרגם: 'תוגרמה' - 'גרממיא' (גרמניא). התרגום הארץ ישראלי על התורה והתרגום הארמי לדברי הימים תרגמו: 'תוגרמה' - 'ברבריא', וכוונתם לשבטי הגרמנים הפראים שהרומאים כינום ברברים. הרי ש'בני ברבריא' הם בני גרמניא, שבמקומם יורדים גשמים גם בקיץ, והם ששאלו את רבי, לפי הבבלי, בענין שאלת גשמים בקיץ. ברם אפשר ש'בני ברבריא' הוא שיבוש של 'בני נינוה' - נ>ב, י>ר, נ>ב, ו>ר.
 
 לפי רבי יוסי בירושלמי, שליח הציבור אומר את שאלת הגשמים בשש הברכות שהוא מוסיף בתפילה. הברכה הנוספת השישית (האחרונה) היא תפילה על עצירת גשמים (ר"מ המאירי בבבלי תענית טז,ב). לכן נראה ששליח הציבור אומר את שאלת הגשמים בברכה זו.
 • • •
@@ -12628,7 +12628,7 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 מה פסיקת ההלכה במחלוקת התנאים במשנה בעניין הבדלה בתפילה? -
 **רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני) אמר **בשם רבי** (רבי יהודה הנשיא, תנא בדור החמישי)**: מטין** – את ההלכה, **(ב)[כ]רבי** (תוקן כמו שהוא בכתב יד רומי ובקטע בולוניה 1) **אל**י**עזר ביום טוב שחל להיות במוצאי שבת מיד** – נוטים לפסוק את ההלכה כדעת רבי אליעזר, שאומרים הבדלה בברכת הודאה שבתפילת שמונה עשרה, רק במוצאי שבת שחל בו יום טוב, שאומרים בו הבדלה להבדיל בין קדושת שבת החמורה לקדושת יום טוב הקלה, שמכיוון שאי אפשר לומר הבדלה ב"חונן הדעת" שכן אין ברכה זו כלולה בתפילת יום טוב, בעל כורחנו יש לפסוק כרבי אליעזר ("מטין כרבי פלוני" משמעו שפוסקים הלכה כדעה מסוימת לאדם שבא לשאול על כך, אך אין מפרסמים את הדבר ברבים)**.**
 
-המילה "מיד" שישנה גם בקטע בולוניה 1 אין לה שום מובן, והיא מיותרת, ואינה ברש"ס. ובכתב יד רומי: 'מייר'. ונראה שהיה כתוב על הגיליון 'מור'' = מורין, והוא נוסח חלופי במקום "מטין", ונשתבשה המילה המקוצרת (מור' מייר מיד) ונכנסה לתוך גוף הנוסח בסוף המאמר. וראה בבבלי המובא להלן שאף שם יש חילופי נוסח אלה. ב"פירושים וחידושים לירושלמי" כתב שהיה כתוב על הגיליון 'מוד'' = מודין. אלא שהמשך לשון המאמר מתאים למילה "מורין" ("מורין כרבי אליעזר ב..."), אך אינו מתאים למילה "מודין", שיש לתקן את הלשון ולומר "מודין חכמים לרבי אליעזר ב...").
+המילה "מיד" שישנה גם בקטע בולוניה 1 אין לה שום מובן, והיא מיותרת, ואינה ברש"ס. ובכתב יד רומי: 'מייר'. ונראה שהיה כתוב על הגיליון 'מור'' = מורין, והוא נוסח חלופי במקום "מטין", ונשתבשה המילה המקוצרת (מור' > מייר > מיד) ונכנסה לתוך גוף הנוסח בסוף המאמר. וראה בבבלי המובא להלן שאף שם יש חילופי נוסח אלה. ב"פירושים וחידושים לירושלמי" כתב שהיה כתוב על הגיליון 'מוד'' = מודין. אלא שהמשך לשון המאמר מתאים למילה "מורין" ("מורין כרבי אליעזר ב..."), אך אינו מתאים למילה "מודין", שיש לתקן את הלשון ולומר "מודין חכמים לרבי אליעזר ב...").
 ואפשר שהיה כתוב על הגיליון 'מוד'' = מודים, והוא פירוש למילה "בהודייה" שבדברי רבי אליעזר בפסקה מהמשנה שהובאה בירושלמי כאן, ואחר כך הוכנס בטעות על ידי המעתיקים לתוך נוסח הירושלמי שלא במקומו. תופעה דומה ביחס למילים אלו "הודייה" ו"מודים" מצויה בירושלמי ברכות א,ד: 'תנא רבי חלפתא בן שאול: הכל שוחחין עם שליח ציבור בהודאה. רבי זעירא אמר: ובלבד ב"מודים"' (ראה מה שכתבנו שם).
 
 **רבי יצחק ר**ו**בה** – הגדול (רבי יצחק בר אבדימי, אמורא ארץ ישראלי בדור הראשון) אמר **בשם רבי: הלכה כרבי אליעזר ביום טוב שחל להיות במוצאי שבת** (בכתב יד רומי נוסף 'מיד'. מילה זו נשתרבבה לכאן מלעיל בשל המילים הדומות) – פוסקים את ההלכה כדעת רבי אליעזר רק במוצאי שבת שחל בו יום טוב ("הלכה כרבי פלוני" משמעו שמפרסמים ברבים שהלכה כדיעה מסוימת)**.**
@@ -12830,7 +12830,7 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 ב**בבלי ברכות** לג,ב ו**מגילה** כה,א אמרו: "על קן ציפור יגיעו רחמיך". - מאי טעמא? - אמר עולא: פליגי בה תרי אמוראי במערבא (בארץ ישראל), רבי יוסי בר אבין ורבי יוסי בר זבידא; חד אמר: מפני שמטיל (מעורר) קנאה במעשה בראשית (בתוך מעשה בראשית, שאומר על זה הגיעו רחמיו ועל זה לא הגיעו, ועל ידי זה מעורר קנאה ביניהם), וחד אמר: מפני שעושה מידותיו של הקב"ה רחמים, ואינן אלא גזירות.
 
 שני אמוראי ארץ ישראל הנזכרים בבבלי, רבי יוסי בר אבין ורבי יוסי בר זבידא, הם שניים מהאמוראים הנזכרים בירושלמי, רבי יוסי בירבי בון ורבי יוסי. לפי הבבלי, שני האמוראים באו לתת טעם מדוע משתקים את האומר "על קן ציפור יגיעו רחמיך". ואילו לפי הירושלמי, רבי יוסי בא לפרש את דברי האומר כך, ורבי יוסי בירבי בון בא לשלול את דברי המתרגמים הנותנים טעם של רחמים למצוות "שילוח הקן" (לפי הגהתנו ופירושנו). לפי הירושלמי, הטעם שמשתקים את האומר כך נאמר להלן מפי רבי שמואל בר רב יצחק.
-הטעם הנזכר בבבלי "מפני שמטיל קנאה במעשה בראשית" אינו נזכר בירושלמי, וגם הטעם "מפני שעושה מידותיו של הקב"ה רחמים" אינו נזכר בירושלמי אלא נראה כהרכבה של המילים "מידותיו של הקב"ה" שבדברי רבי פינחס ורבי יוסי בשם רבי סימון עם המילים "שהן עושין גזירותיו של הקב"ה רחמים" שבדברי רבי יוסי בירבי בון. ברם נראה שיש להגיה בבבלי: 'מפני שעושה **מצוותיו** של הקב"ה רחמים' (מצותיו מדותיו). לפי הגהה זו בבבלי, טעם זה מתאים לדברי רבי יוסי בירבי בון בירושלמי, ו"מצוותיו" בבבלי הן הן "גזירותיו" בירושלמי (המילים "ואינן אלא גזירות" בבבלי הן תוספת מאוחרת על פי לשון דומה המצויה במקומות אחרים: "אלא גזירת המלך הוא", "אלא גזירתו של הקב"ה הוא"). ואם כן, מי שאמר את הטעם הזה בבבלי הוא רבי יוסי בר אבין. ומזה יוצא שמי שאמר את הטעם האחר בבבלי הוא רבי יוסי בר זבידא. ומעתה אפשר לשער שהביטוי "נותן קצבה" שבדברי רבי יוסי בירושלמי הפך לביטוי "מטיל קנאה" בבבלי (קצבה קנאה). הביטוי "מטיל קנאה" מופיע בעיקר בבבלי.
+הטעם הנזכר בבבלי "מפני שמטיל קנאה במעשה בראשית" אינו נזכר בירושלמי, וגם הטעם "מפני שעושה מידותיו של הקב"ה רחמים" אינו נזכר בירושלמי אלא נראה כהרכבה של המילים "מידותיו של הקב"ה" שבדברי רבי פינחס ורבי יוסי בשם רבי סימון עם המילים "שהן עושין גזירותיו של הקב"ה רחמים" שבדברי רבי יוסי בירבי בון. ברם נראה שיש להגיה בבבלי: 'מפני שעושה **מצוותיו** של הקב"ה רחמים' (מצותיו > מדותיו). לפי הגהה זו בבבלי, טעם זה מתאים לדברי רבי יוסי בירבי בון בירושלמי, ו"מצוותיו" בבבלי הן הן "גזירותיו" בירושלמי (המילים "ואינן אלא גזירות" בבבלי הן תוספת מאוחרת על פי לשון דומה המצויה במקומות אחרים: "אלא גזירת המלך הוא", "אלא גזירתו של הקב"ה הוא"). ואם כן, מי שאמר את הטעם הזה בבבלי הוא רבי יוסי בר אבין. ומזה יוצא שמי שאמר את הטעם האחר בבבלי הוא רבי יוסי בר זבידא. ומעתה אפשר לשער שהביטוי "נותן קצבה" שבדברי רבי יוסי בירושלמי הפך לביטוי "מטיל קנאה" בבבלי (קצבה > קנאה). הביטוי "מטיל קנאה" מופיע בעיקר בבבלי.
 
 לפי הבבלי, המזכיר בתפילתו קן ציפור בדרך תחנונים (שאומר: 'כרחמיך על קן ציפור, כך יגיעו רחמיך עליי' - "**י**גיעו" בזמן עתיד), משתקים אותו, מפני שעושה מצוותיו של הקב"ה רחמים, שכן בבבלי אמרו טעם זה בעניין תפילה. אבל לפי הירושלמי, לא במקרה הזה שנינו שמשתקים אותו, שלא אמרו בירושלמי טעם זה אלא בעניין תרגום המקרא אבל לא בעניין תפילה.
 
@@ -13302,7 +13302,7 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 
 
 כשם שכל המאכלים טעונים ברכה לפני אכילתם, כך כל המצוות טעונות ברכה לפני עשייתן.
-מספרים: **רבי חגיי ורבי ירמיה** (אמוראים ארץ ישראלים בדור השלישי והרביעי) **סלקון (לבי חנוותא) [למי חטאתה** (תוקן על פי כתב יד רומי, וכן מצא רש"ס בספר מדויק. השיבוש חטתא/חנותא הוא טעות של פירוד אותיות - טנו)**]** – עלו (באו) למי החטאת (למקום שבו נשמרו מי אפר הפרה האדומה ששימשו לטיהור טמאי מת)**. קפץ** – מיהר, הזדרז (בכתב יד רומי נוסף 'נסב' - לקח (ממי החטאת)) **רבי חגיי ובירך עליה**ו**ן** – עליהם (על מי החטאת לפני שהיזה מהם)**. אמר ליה** – אמר לו **רבי ירמיה: יאות עבדת** – יפה עשית (שבירכת עליהם)**, שכל המצות טעונות ברכה** – לפני עשייתן (או בשעת עשייתן. ראה ירושלמי להלן ט,ג)**.**
+מספרים: **רבי חגיי ורבי ירמיה** (אמוראים ארץ ישראלים בדור השלישי והרביעי) **סלקון (לבי חנוותא) [למי חטאתה** (תוקן על פי כתב יד רומי, וכן מצא רש"ס בספר מדויק. השיבוש חטתא/חנותא הוא טעות של פירוד אותיות - ט>נו)**]** – עלו (באו) למי החטאת (למקום שבו נשמרו מי אפר הפרה האדומה ששימשו לטיהור טמאי מת)**. קפץ** – מיהר, הזדרז (בכתב יד רומי נוסף 'נסב' - לקח (ממי החטאת)) **רבי חגיי ובירך עליה**ו**ן** – עליהם (על מי החטאת לפני שהיזה מהם)**. אמר ליה** – אמר לו **רבי ירמיה: יאות עבדת** – יפה עשית (שבירכת עליהם)**, שכל המצות טעונות ברכה** – לפני עשייתן (או בשעת עשייתן. ראה ירושלמי להלן ט,ג)**.**
 ושואלים: **ומניין שכל המצות טעונות ברכה** – לפני עשייתן**?**
 ומשיבים: **רבי תנחומא** (בר אבא, אמורא ארץ ישראלי בדור החמישי) אמר בשם **רבי אבא בר כהנא** (אמורא ארץ ישראלי בדור השלישי) שאמר **בשם רבי אלעזר** (בן פדת, אמורא בדור השני)**:** כתוב (בעלייתו של משה להר סיני): **"וְאֶתְּנָה לְךָ אֶת לֻחֹת הָאֶבֶן וְהַתּוֹרָה וְהַמִּצְוָה"** (שמות כד,יב) – ה' אמר למשה שיעלה להר וישהה בו, משום שהוא מבקש לתת לו לוחות עשויים מאבן שעליהם כתובות הוראות ומצוות, והכוונה לעשרת הדיברות, **- הקיש** (השווה, דימה) **תורה למצוה** (צריך לומר: 'הקיש מצוה לתורה', וכן הוא בכתב יד רומי, וכן גרסו כמה ראשונים) – הכתוב שהזכיר תורה ומצווה השווה אותם זה לזה**. מה תורה טעונה ברכה** – כשם שהקורא בתורה צריך לברך לפני קריאתה (ראה ירושלמי להלן ז,א)**, אף מצוה טעונה ברכה** – כך גם העושה מצווה צריך לברך לפני עשייתה**.**
 
@@ -14213,8 +14213,8 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 בבבלי הסתפקו על מה חלוקים בית שמאי. אם בית שמאי חלוקים על הרישא, יש לפרש את המשנה: בירך על הפת - לדעת תנא קמא פטר את הפרפראות ואת מעשה קדירה, ולדעת בית שמאי לא פטר את הפרפראות ולא את מעשה קדירה; בירך על הפרפראות - לדעת הכל לא פטר את הפת ולא את מעשה קדירה. ואם בית שמאי חלוקים על הסיפא, יש לפרש את המשנה: בירך על הפת - לדעת הכל פטר את הפרפראות ואת מעשה קדירה; בירך על הפרפראות - לדעת תנא קמא לא פטר את הפת אבל פטר את מעשה קדירה, ולדעת בית שמאי לא פטר את הפת ולא את מעשה קדירה.
 בירושלמי קבעו שבית שמאי חלוקים על הרישא, ויש לפרש את המשנה: בירך על הפת - לדעת בית הלל פטר את הפרפראות ואת מעשה קדירה, ולדעת בית שמאי לא פטר את מעשה קדירה (אבל פטר את הפרפראות, שלא כמו שאמרו בבבלי); בירך על הפרפראות - לדעת הכל לא פטר את הפת ולא את מעשה קדירה.
 
-לפי הירושלמי, נוסח המשנה המתוקן צריך להיות כך:**
-בירך על הפת - פטר את הפרפרת [ואת מעשה קדירה. בית שמי אומרים: לא מעשה קדירה]. בירך על הפרפרת - לא פטר את הפת ואף לא מעשה קדירה.**
+לפי הירושלמי, נוסח המשנה המתוקן צריך להיות כך:
+**בירך על הפת - פטר את הפרפרת [ואת מעשה קדירה. בית שמי אומרים: לא מעשה קדירה]. בירך על הפרפרת - לא פטר את הפת ואף לא מעשה קדירה.**
 נוסח המשנה שלפנינו נוצר כך: המילים "בית שמי אומרים" הועברו בטעות מהרישא לסיפא בשל דמיון סופות והוכנסו לפני המילים "אף לא מעשה קדירה", והמילים היתירות שברישא נמחקו.
 • • •
 מציעים שאלה: **רבי אבא** (אמורא ארץ ישראלי בדור הרביעי) **בריה ד-** – בנו של **רבי פפי בעי** – שואל (מסתפק)**: אהן דאכל סולת ובדעתיה מיכול פיתא** – זה שאכל סולת (תבשיל של סולת) ובדעתו לאכול פת (לאחר אכילת הסולת)**, מהו מברכה על סולתא בסופה?** – מהו לברך על הסולת בסופה? (מה הדין במקרה זה? האם צריך לברך לאחר אכילת הסולת, שכיוון שעדיין לא הגיע לאכילת הפת, אין ברכת המזון שמברך על הפת פוטרת את הסולת מברכה בסופה, או שמא אינו צריך לברך לאחר אכילת הסולת, שכיוון שבדעתו לאכול פת, ברכת המזון שמברך על הפת פוטרת את הסולת מברכה בסופה?)
@@ -14575,8 +14575,8 @@ JSIJ 10 'דֹדיך מיין': משהו למסורות המקרא שלתנאים
 ומשיבים (בהבאת מחלוקת אמוראים): **תרין אמורין** – שני אמוראים (נחלקו בפירוש דבר זה)**. חד אמר:** – (חכם) אחד אומר: **נתנו דעת** (בראשונים: 'דעתן', וכן נראה מכתב יד רומי. - שמו ליבם, ייחדו מחשבתם) **לאכול** – כאחת, אף על פי שעדיין לא התחילו לאכול, **- זהו בתחילה** – ובמקרה זה הם רשאים להיחלק עד שיתחילו לאכול**; אכלו כזית** – התחילו לאכול כאחת, **- זהו בסוף** – ובמקרה זה אין הם רשאים להיחלק**. וחרנה אמר:** – ו(החכם) האחר אומר: **אכלו כזית** – אפילו התחילו לאכול כאחת, **- זהו בתחילה** – ובמקרה זה הם רשאים להיחלק עד שיגמרו לאכול**; גמרו אכילתן** (בכתב יד רומי: 'סעודתן') – כאחת, **- זהו בסוף** – ובמקרה זה אין הם רשאים להיחלק**.**
 
 ב**בבלי ברכות** נ,א אמרו: "שלושה שאכלו כאחת - אינם רשאים ליחלק". - והא תנינא חדא זימנא: שלושה שאכלו כאחת - חייבים לזמן! (שאינם רשאים ליחלק ולברך בלא זימון. ולמה באה משנתנו להשמיע הלכה זו פעם נוספת?)
-אמר רבא אמר שמואל: הכי קתני (ההלכה שמשנה ד באה להשמיע היא): שלושה שישבו לאכול כאחת ועדיין לא אכלו (כלומר, אף על פי שעדיין לא אכלו) - אינם רשאים ליחלק (שכבר נתחייבו בזימון).**
-לישנא אחרינא:** אמר רבא אמר שמואל: הכי קתני: / לא נצרכה אלא לכדרבי אבא אמר שמואל: שלושה שישבו לאכול כאחת, אף על פי שלא אכלו מכיכר אחת / אף על פי שכל אחד ואחד אוכל בפני עצמו - אינם רשאים ליחלק.
+אמר רבא אמר שמואל: הכי קתני (ההלכה שמשנה ד באה להשמיע היא): שלושה שישבו לאכול כאחת ועדיין לא אכלו (כלומר, אף על פי שעדיין לא אכלו) - אינם רשאים ליחלק (שכבר נתחייבו בזימון).
+**לישנא אחרינא:** אמר רבא אמר שמואל: הכי קתני: / לא נצרכה אלא לכדרבי אבא אמר שמואל: שלושה שישבו לאכול כאחת, אף על פי שלא אכלו מכיכר אחת / אף על פי שכל אחד ואחד אוכל בפני עצמו - אינם רשאים ליחלק.
 אי נמי: כדרב הונא, דאמר רב הונא: שלושה בני אדם שבאים / שלושה שבאו משלוש חבורות (כגון שהיו ארבעה ארבעה בכל חבורה, ופרש אחד מכל חבורה ונצטרפו שלושה לחבורה אחת) - אינם רשאים ליחלק (שכבר הוקבעו לזימון).
 
 בבבלי הקשו שיש כפילות מיותרת של המקורות, ואילו בירושלמי הקשו שיש סתירה בין המקורות. יש ראשונים שפירשו את הקושיה בירושלמי כמו בבבלי, אבל המונח 'הכא את אמר... והכא את אמר...' בכל מקום בירושלמי מצביע על סתירה בין מקורות שונים ולא על כפילות מיותרת. מונחים אחרים בירושלמי מצביעים על כפילות מיותרת של מקורות: 'ולמה תנינתה תרין זמנין?' או 'ולא כבר תנינן?!'. וזהו שלא כמו שנכתב ב"הטרמינולוגיה של הירושלמי" (עמוד 204), שכאן נראה שלמונח 'הכא את אמר... והכא את אמר...' הוראה מיוחדת ולמעשה יחידאית: כאן הוא מצביע על כפילות מיותרת ולא על סתירה בין מקורות שונים.

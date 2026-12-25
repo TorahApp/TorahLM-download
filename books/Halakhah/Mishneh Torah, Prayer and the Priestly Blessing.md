@@ -2412,7 +2412,7 @@ Therefore, when a festival, Rosh Chodesh or Yom Kippur coincides with the Sabbat
 בְּשַׁבָּתוֹת וְיָמִים טוֹבִים כְּשֶׁגּוֹמֵר שְׁלִיחַ צִבּוּר תְּפִלַּת שַׁחֲרִית בְּקוֹל רָם אוֹמֵר קַדִּישׁ וְאַחַר כָּךְ (תהילים קמה א) ״תְּהִלָּה לְדָוִד״ וְכוּ׳‎ וְאוֹמֵר קַדִּישׁ. וּמִתְפַּלְּלִין מוּסָף בְּלַחַשׁ וְאַחַר כָּךְ מִתְפַּלֵּל מוּסָף בְּקוֹל רָם כְּדֶרֶךְ שֶׁעָשָׂה בְּשַׁחֲרִית. וְאוֹמֵר קַדִּישׁ אַחַר תְּפִלַּת מוּסָף וְהָעָם נִפְטָרִין. וְאֵין אוֹמְרִין קְדֻשָּׁה וְתַחֲנוּנִים אַחַר תְּפִלַּת שַׁחֲרִית כִּשְׁאָר הַיָּמִים אֶלָּא אוֹמֵר אוֹתָהּ קֹדֶם תְּפִלַּת הַמִּנְחָה. כֵּיצַד. קוֹרֵא תְּהִלָּה לְדָוִד וְאוֹמֵר סֵדֶר הַיּוֹם וְדִבְרֵי תַּחֲנוּנִים וְאוֹמֵר קַדִּישׁ וּמִתְפַּלְּלִין מִנְחָה וְחוֹזֵר וּמַשְׁמִיעַ תְּפִלַּת מִנְחָה בְּקוֹל רָם וְאוֹמֵר קַדִּישׁ:
 
 
-On the Sabbaths and the festivals, after the leader of the congregation completes the recitation of the *Shemoneh Esreh* of the morning service out loud, he recites *Kaddish* and afterwards, *Tehillah l'David*. He recites *Kaddish* [again] and [the congregation] recites *Musaf* in a hushed tone. Afterwards, he recites the *Musaf* *Shemoneh Esreh* out loud, in the same manner as the morning service. He recites *Kaddish* after *Musaf* and the people depart.
+On the Sabbaths and the festivals, after the leader of the congregation completes the recitation of the *Shemoneh Esreh* of the morning service out loud, he recites *Kaddish* and afterwards, *Tehillah l'David*. He recites *Kaddish* [again] and [the congregation] recites *Musaf* in a hushed tone. Afterwards, he recites the *Musaf Shemoneh Esreh* out loud, in the same manner as the morning service. He recites *Kaddish* after *Musaf* and the people depart.
 We do not recite *Kedushah* and supplicatory prayers after the morning service. Instead, we recite them before the *Minchah* service. What is implied? We recite *Tehillah l'David*, the order of the day, and supplicatory prayers. [The leader of the congregation] recites *Kaddish* and the *Minchah* service is recited [in a hushed tone.] Afterwards, [the leader of the congregation] repeats the service out loud, and then recites *Kaddish*.
 
 
@@ -3845,8 +3845,8 @@ Thus, there will be times when there is an interruption between the first [of th
 
 
 Each one of these four passages should be read from another Torah scroll, after reading the *sidrah* of that Sabbath from the scroll that was taken out first.
-If Rosh Chodesh Adar fell on the Sabbath and the *sidrah* to be read that week was *V'attah tetzaveh*, six people read from *V'attah tetzaveh* until *V'asita kiyor nechoshet*.The seventh person reads from the second scroll and repeats the reading of *Ki tissa* until *V'asita kiyor nechoshet.
-*
+If Rosh Chodesh Adar fell on the Sabbath and the *sidrah* to be read that week was *V'attah tetzaveh*, six people read from *V'attah tetzaveh* until *V'asita kiyor nechoshet*.The seventh person reads from the second scroll and repeats the reading of *Ki tissa* until *V'asita kiyor nechoshet.*
+
 If the *sidrah* to be read that week was *Ki tissa* itself, six people read from *Ki tissa* until *Vayakhel*. The seventh person reads from the second scroll and repeats the reading of *Ki tissa* until *V'asita kiyor nechoshet*.
 
 

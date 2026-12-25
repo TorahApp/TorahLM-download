@@ -10383,7 +10383,7 @@ Version (En): Sefaria Community Translation (Segments: 26)
 [https://torahapp.org/share/book/Seder%20HaDorot/s/Tanaim%20and%20Amoraim/r/1145:1](https://torahapp.org/share/book/Seder%20HaDorot/s/Tanaim%20and%20Amoraim/r/1145:1)
 
 
-**זכריה **רבי נחומי ברי' (ע"ש) ר' שמעון בן זכרי':
+**זכריה** רבי נחומי ברי' (ע"ש) ר' שמעון בן זכרי':
 
 
 ###### Seder HaDorot, Tanaim and Amoraim 1146:1
@@ -12059,7 +12059,7 @@ Version (En): Sefaria Community Translation (Segments: 26)
 [https://torahapp.org/share/book/Seder%20HaDorot/s/Tanaim%20and%20Amoraim/r/1342:1](https://torahapp.org/share/book/Seder%20HaDorot/s/Tanaim%20and%20Amoraim/r/1342:1)
 
 
-**חם **אבא בנו, עיין ר' חייא ברבה בר נחמני כי טעות הוא:
+**חם** אבא בנו, עיין ר' חייא ברבה בר נחמני כי טעות הוא:
 
 
 ###### Seder HaDorot, Tanaim and Amoraim 1343:1
@@ -14121,7 +14121,7 @@ Version (En): Sefaria Community Translation (Segments: 26)
 [https://torahapp.org/share/book/Seder%20HaDorot/s/Tanaim%20and%20Amoraim/r/1558:1](https://torahapp.org/share/book/Seder%20HaDorot/s/Tanaim%20and%20Amoraim/r/1558:1)
 
 
-**חסדא או רב חסדא** אבדימי בר חסדא. אבין ב"ח, שמואל ב"ח:br.[הגהות: b=""חסדא, א) נדה (מ"ט ב') א"ר חסא דבר זה רבינו הגדול (רבי) אמרו, נ"ל שצ"ל חסדא כי כן רגיל לומר וכ"ה בשס"ח. ב) בגיטין (ס"ב סע"א) רב הונא ורב יהודה יתבי נ"ל שצ"ל ורב חסדא וכ"ה בשס"ח:]
+**חסדא או רב חסדא** אבדימי בר חסדא. אבין ב"ח, שמואל ב"ח:<br.[הגהות: (b="")חסדא, א) נדה (מ"ט ב') א"ר חסא דבר זה רבינו הגדול (רבי) אמרו, נ"ל שצ"ל חסדא כי כן רגיל לומר וכ"ה בשס"ח. ב) בגיטין (ס"ב סע"א) רב הונא ורב יהודה יתבי נ"ל שצ"ל ורב חסדא וכ"ה בשס"ח:]
 
 
 ###### Seder HaDorot, Tanaim and Amoraim 1559:1
@@ -23153,7 +23153,7 @@ Version (En): Sefaria Community Translation (Segments: 26)
 [https://torahapp.org/share/book/Seder%20HaDorot/s/Tanaim%20and%20Amoraim/r/2513:1](https://torahapp.org/share/book/Seder%20HaDorot/s/Tanaim%20and%20Amoraim/r/2513:1)
 
 
-**מנימין **(ע"ל בנימין):
+**מנימין** (ע"ל בנימין):
 [הגהות: **מנימין,** כתובות (ס"א א') ובנימין בר איהי צ"ל מנימין וכ"ה בשס"ח:]
 
 
@@ -27595,7 +27595,7 @@ Version (En): Sefaria Community Translation (Segments: 26)
 [https://torahapp.org/share/book/Seder%20HaDorot/s/Tanaim%20and%20Amoraim/r/3017:1](https://torahapp.org/share/book/Seder%20HaDorot/s/Tanaim%20and%20Amoraim/r/3017:1)
 
 
-**פתר ראש **אביו של ר' יהושע (ע"ש):
+**פתר ראש** אביו של ר' יהושע (ע"ש):
 
 
 ###### Seder HaDorot, Tanaim and Amoraim 3018:1
@@ -28286,7 +28286,7 @@ Version (En): Sefaria Community Translation (Segments: 26)
 [https://torahapp.org/share/book/Seder%20HaDorot/s/Tanaim%20and%20Amoraim/r/3088:1](https://torahapp.org/share/book/Seder%20HaDorot/s/Tanaim%20and%20Amoraim/r/3088:1)
 
 
-**רבא בריה דרבה **שלח לרב יוסף ילמדנו רבינו שבת (קכ"ג א') יבמות (ע"ו א') כל האוהב ללמוד בהמון כו' יהבו רבנן עינייהו ברבא בריה דרבה מכות (י' ע"א) עיי' רבה בריה דרבא, וסתם רבה הוא בר נחמני א"כ רבא זה בריה דרבה בר נחמני ואינו רבא הנזכר לפני זה שהוא בן רבה ברב הונא דבמקומות הנ"ל קראו ברי' דרבה ברב הונא, והיוחסין שכח זכרו או שסבר אחד הוא ואין שני:
+**רבא בריה דרבה** שלח לרב יוסף ילמדנו רבינו שבת (קכ"ג א') יבמות (ע"ו א') כל האוהב ללמוד בהמון כו' יהבו רבנן עינייהו ברבא בריה דרבה מכות (י' ע"א) עיי' רבה בריה דרבא, וסתם רבה הוא בר נחמני א"כ רבא זה בריה דרבה בר נחמני ואינו רבא הנזכר לפני זה שהוא בן רבה ברב הונא דבמקומות הנ"ל קראו ברי' דרבה ברב הונא, והיוחסין שכח זכרו או שסבר אחד הוא ואין שני:
 
 
 ###### Seder HaDorot, Tanaim and Amoraim 3089:1
@@ -28702,7 +28702,7 @@ Version (En): Sefaria Community Translation (Segments: 26)
 [https://torahapp.org/share/book/Seder%20HaDorot/s/Tanaim%20and%20Amoraim/r/3137:2](https://torahapp.org/share/book/Seder%20HaDorot/s/Tanaim%20and%20Amoraim/r/3137:2)
 
 
-**יען **כי ב' הם כנ"ל אתה ראה וחכם לפי סדר הדורות.
+**יען** כי ב' הם כנ"ל אתה ראה וחכם לפי סדר הדורות.
 
 
 ###### Seder HaDorot, Tanaim and Amoraim 3137:3

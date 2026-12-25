@@ -36,7 +36,7 @@ Version (He): Vilna Edition (Segments: 15, License: Public Domain)
 [https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Eruvin/r/1b:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Eruvin/r/1b:1)
 
 
-**מהר"ם**
+**מהר"ם** 
 אע"ג דהשתא בטפחים עסקינן דהא סוף מבוי הוא ה"ק כיון דתחלתו הוא בא מן ההכשר דהוי ד' אמות דין מבוי:
 
 

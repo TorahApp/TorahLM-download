@@ -6169,7 +6169,7 @@ Version (He): Vilna Edition (Segments: 685, License: Public Domain)
 [https://torahapp.org/share/book/Rashi%20on%20Meilah/r/20a:9:1](https://torahapp.org/share/book/Rashi%20on%20Meilah/r/20a:9:1)
 
 
-וקא דייק**אבל בנאו ולבסוף הקדישו** - לאחר שהיה מחובר מאי לא מעל א"כ אמאי רהיט ותני הדר בבית של מערה של הקדש לא מעל:
+וקא דייק **אבל בנאו ולבסוף הקדישו** - לאחר שהיה מחובר מאי לא מעל א"כ אמאי רהיט ותני הדר בבית של מערה של הקדש לא מעל:
 
 
 

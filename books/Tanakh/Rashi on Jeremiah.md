@@ -7770,7 +7770,7 @@ We have come אתנו.
 [https://torahapp.org/share/book/Rashi%20on%20Jeremiah/r/17:2:2](https://torahapp.org/share/book/Rashi%20on%20Jeremiah/r/17:2:2)
 
 
-**וַאֲשֵׁרֵיהֶם.** אֲשֶׁר **עַל עֵץ רַעֲנָן.** **עַל עֵץ** – כְּמוֹ אֵצֶל, וְכֵן תִּרְגֵּם יוֹנָתָן: ״תְּחוֹת כָּל אִילָן עֲבוּף״:
+**וַאֲשֵׁרֵיהֶם.** אֲשֶׁר **עַל עֵץ רַעֲנָן. עַל עֵץ** – כְּמוֹ אֵצֶל, וְכֵן תִּרְגֵּם יוֹנָתָן: ״תְּחוֹת כָּל אִילָן עֲבוּף״:
 
 
 **and their asherim** which are by the green trees. **by...trees** like אֵצֶּל, by. And Jonathan renders in this manner. under every green tree.
@@ -9717,7 +9717,7 @@ We have come אתנו.
 [https://torahapp.org/share/book/Rashi%20on%20Jeremiah/r/23:9:1](https://torahapp.org/share/book/Rashi%20on%20Jeremiah/r/23:9:1)
 
 
-**לַנְּבִיאִים נִשְׁבַּר לִבִּי בְקִרְבִּי.** לְדִבְרֵי הַנְּבִיאִים, הָאוֹמְרִים **שָׁלוֹם יִהְיֶה לָכֶם**, **נִשְׁבַּר לִבִּי.** **רָחֲפוּ** – הוֹלְכִים וְנָעִים, כְּכַנְפֵי צִפּוֹר הַמְרַחֵף עַל קִנּוֹ; טְרַנְבְּלִיר״ט בְּלַעַז:
+**לַנְּבִיאִים נִשְׁבַּר לִבִּי בְקִרְבִּי.** לְדִבְרֵי הַנְּבִיאִים, הָאוֹמְרִים **שָׁלוֹם יִהְיֶה לָכֶם**, **נִשְׁבַּר לִבִּי. רָחֲפוּ** – הוֹלְכִים וְנָעִים, כְּכַנְפֵי צִפּוֹר הַמְרַחֵף עַל קִנּוֹ; טְרַנְבְּלִיר״ט בְּלַעַז:
 
 
 **Because of the prophets my heart is broken within me** Because of the words of the prophets who say, “You shall have peace,” my heart is broken. **shake** sway like the wings of a bird who hovers over his nest, (trenblent in O.F.) tremble.
@@ -13834,7 +13834,7 @@ We have come אתנו.
 [https://torahapp.org/share/book/Rashi%20on%20Jeremiah/r/43:9:1](https://torahapp.org/share/book/Rashi%20on%20Jeremiah/r/43:9:1)
 
 
-**וּטְמַנְתָּם בַּמֶּלֶט.** מ״ם זוֹ יְסוֹד נוֹפֵל הִיא בַּתֵּיבָה, כְּמוֹ מָקוֹם, מַעֲמָד, מַעֲשֶׂה; וִיסוֹדוֹ לָט, כְּמוֹ ״וַיָּלֶט פָּנָיו״ (מלכים א יט:יג): לְאַט אוֹתָהּ בְּתוֹךְ הַטִּיט **בַּמַּלְבֵּן.** **בַּמֶּלֶט** אַנְוְלוֹפְמַנְטוֹ בְּלַעַ״ז:
+**וּטְמַנְתָּם בַּמֶּלֶט.** מ״ם זוֹ יְסוֹד נוֹפֵל הִיא בַּתֵּיבָה, כְּמוֹ מָקוֹם, מַעֲמָד, מַעֲשֶׂה; וִיסוֹדוֹ לָט, כְּמוֹ ״וַיָּלֶט פָּנָיו״ (מלכים א יט:יג): לְאַט אוֹתָהּ בְּתוֹךְ הַטִּיט **בַּמַּלְבֵּן. בַּמֶּלֶט** אַנְוְלוֹפְמַנְטוֹ בְּלַעַ״ז:
 
 
 **and hide them in the mortar** Heb. במלט. This ‘mem’ is a defective radical in the word, like מקום, a place, מעמד, a stand, מעשה, a deed, and its root is לט, cf. “he wrapped (וילט) his face” (I Kings 19:13). Envelop them in the mortar in the framework. **in the mortar** (Envolopemant in O.F)

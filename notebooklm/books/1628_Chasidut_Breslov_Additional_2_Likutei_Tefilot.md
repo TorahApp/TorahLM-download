@@ -278,7 +278,7 @@ See our toil and look at our plight, and fulfil what is written: “For He has n
 יְהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, שׁוֹמֵעַ תְּפִלַּת עַמּוֹ יִשְׂרָאֵל בְּרַחֲמִים, שֶׁיֵּעוֹרְרוּ רַחֲמֶיךָ וַחֲסָדֶיךָ עָלֵינוּ לְמַעַנְךָ, וְתָכִין לְבָבֵנוּ לְהִתְפַּלֵּל לְפָנֶיךָ בְּכָל לֵב וָנֶפֶשׁ, וְתִהְיֶה תְפִלָּתֵנוּ שְׁגוּרָה בְּפִינוּ תָּמִיד, וְלֹא יִהְיֶה לָנוּ שׁוּם מוֹנֵעַ וְעִכּוּב וּבִלְבּוּל בִּתְפִלָּתֵנוּ.
 
 
-May it be will Your Will Lord Our God and God of our ancestors, who hears prayer of His People Israel in compassion, (the prayers) they awaken Your compassion and Your kindness upon us for Your sake, and prepares our hearts to pray before You with a complete heart and soul, and that our prayers should be regular in our mouths always, and there should not be any impediment, obstruction, or confusion in our prayers. Master of the Universe, "O shepherd of Israel who leads Joseph like a flock! You who are enthroned on the cherubim, (Cause to) Appear to us in Your great compassion Your holy light that draws on us holiness and purity, in order that we can compel, subdue, and break our evil inclination, and we should merit in Your abundant compassion and great kindness, that our children and us will guard the holy covenant, and help us always, and save us in Your all-encompassing compassion and great kindness from all types of damages of the covenant italic Chas V'Shalom, whether in thought, speech or deed, whether by mistake or intention, whether compelled by force or through desire, whether through the sense of sight, hearing, or all other senses. Through all of these let us be holy and pure in the holiness of the covenant without any damage or passing thought. For in Your great compassion You chose us from all nations, and elevate us from all languages, and separated us from all their impurities and from their abhorrences, as You wrote to us in Your Torah, "I have set you apart from other peoples to be Mine." (Lev. 20:26) And You call us Tzaddikim as is written: "And Your nation are all Tzaddikim" (Isaiah 60:21)
+May it be will Your Will Lord Our God and God of our ancestors, who hears prayer of His People Israel in compassion, (the prayers) they awaken Your compassion and Your kindness upon us for Your sake, and prepares our hearts to pray before You with a complete heart and soul, and that our prayers should be regular in our mouths always, and there should not be any impediment, obstruction, or confusion in our prayers. Master of the Universe, "O shepherd of Israel who leads Joseph like a flock! You who are enthroned on the cherubim, (Cause to) Appear to us in Your great compassion Your holy light that draws on us holiness and purity, in order that we can compel, subdue, and break our evil inclination, and we should merit in Your abundant compassion and great kindness, that our children and us will guard the holy covenant, and help us always, and save us in Your all-encompassing compassion and great kindness from all types of damages of the covenant (italic) Chas V'Shalom, whether in thought, speech or deed, whether by mistake or intention, whether compelled by force or through desire, whether through the sense of sight, hearing, or all other senses. Through all of these let us be holy and pure in the holiness of the covenant without any damage or passing thought. For in Your great compassion You chose us from all nations, and elevate us from all languages, and separated us from all their impurities and from their abhorrences, as You wrote to us in Your Torah, "I have set you apart from other peoples to be Mine." (Lev. 20:26) And You call us Tzaddikim as is written: "And Your nation are all Tzaddikim" (Isaiah 60:21)
 
 
 ###### Likutei Tefilot, Volume I 2:2
@@ -20533,7 +20533,7 @@ May the verse be realized in me, “You will be a beautiful crown in the hand of
 
 
 *Clapping Hands in Prayer / Redeeming Speech That Was in Exile*
-** Clapping hands in prayer spiritually prepares a person’s lungs to provide air and the potential words for his prayers. Moreover, that clapping prepares his mouth for prayer. **
+ Clapping hands in prayer spiritually prepares a person’s lungs to provide air and the potential words for his prayers. Moreover, that clapping prepares his mouth for prayer. 
 In the Egyptian exile, speech was in exile. The speech of prayer brings about redemption. And it is clapping that makes it possible for the mouth to receive words from the lungs.
 HaShem, my God and the God of my fathers, when I clap my hands in prayer, may I arouse the holy wings — which correspond to my lungs — to bring You whole and holy words.
 
@@ -20558,7 +20558,7 @@ And when I clap the five fingers of my right hand against the five fingers of my
 וּתְזַכֵּנוּ עַל־יְדֵי מְחָאַת כַּפַּיִם לְהַמְתִּיק כָּל הַדִּינִים שֶׁבָּעוֹלָם, וְנִזְכֶּה לְעוֹרֵר שְׁלֹשָׁה הַיָּדַיִם הַקְּדוֹשִׁים שֶׁלְּמַעְלָה שֶׁהֵם, יַד הַגְּדוֹלָה, וְיַד הַחֲזָקָה, וְיַד הָרָמָה, שֶׁהֵם שְׁלֹשָׁה שְׁמוֹתֶיךָ הַקְּדוֹשִׁים יקו"ק.
 
 
-*Clapping Hands in Prayer / Sweetening Heavenly Judgments / Improving Memory / Eliminating Dispute*
+*Clapping Hands in Prayer / Sweetening Heavenly Judgments / Improving Memory / Eliminating Dispute* 
 Clapping in prayer unites us with God. It sweetens Heavenly judgments, which is good for memory — because when a person mitigates such judgments, he progresses from a constricted consciousness to an expanded consciousness, and the latter does not forget. Also, when we clap our hands in prayer, we eliminate dispute — for the left hand is joined to the right and the right hand is joined to the left, and they unite as one.
 God, when I clap my hands in prayer, may I sweeten all the harsh judgments in the world and arouse the three holy “hands” in Heaven — the “great hand,” the “strong hand” and the “upraised hand” — which are the three holy names of God’s Name, *YHVH*.
 
@@ -20977,7 +20977,7 @@ The force (*ko’ach*) that a person invests in his prayer corresponds to the tw
 Through the vehicle of the Ten Utterances, God’s creative power expresses itself as kindness. This kindness is associated with the embrace of His right hand, which corresponds to the sukkah on the festival of Sukkot. Conversely, unholy words are associated with a “sukkah of the gentiles” and the embrace of the Other Side. Should the holy sukkah be damaged, then the gentiles gain power with their right hand of falsehood.
 When things go well, the three related elements — the holy sukkah, powerful prayer and the Land of Israel — are all beneficial for childbearing, deriving power from the “might of his deeds.”
 In the future, the gentiles will be tested by the mitzvah of sukkah, until they come to serve God with one accord and truth will gain ascendancy.
-**For Sukkot**
+**For Sukkot** 
 “You Who hears prayer, all flesh will come to You. HaShem, listen to my prayer; heed the voice of my pleading. HaShem, hear the voice of my pleas as I cry out to You, as I raise my hands to Your Holy Temple.”
 
 footnotes:
@@ -33615,7 +33615,7 @@ May they have no power whatsoever to harm us and take our money.
 וְזַכֵּנוּ לְהַרְבּוֹת בִּצְדָקָה תָמִיד, וְעַל־יְדֵי־זֶה תַּרְוִיחַ לָנוּ בְּכָל עֲסָקֵינוּ,
 
 
-**Overcoming Dishonesty and Gaining Abundance**
+**Overcoming Dishonesty and Gaining Abundance** 
 Help us always give a great deal of charity. As a result, may we prosper in all of our business dealings.
 
 
@@ -36433,7 +36433,7 @@ The second type of repentance is permanent. In this case, evil is entirely expel
 On the Shabbat, a Tzaddik repents completely and then he can see how small he is and how great the Jewish people are. That is why every true Tzaddik — principally Moses — dedicates himself to helping the Jewish people.
 When a person sees his lowliness, no one can deprive him of his livelihood by attempting to remove him from his place. Because he is humble to the point of nothingness, he has no characteristic corresponding to “place.”
 **Storm-Tossed by This World**
-**“I**have taken refuge in HaShem. How shall you say to my soul, flee to your mountain like a bird?” Yet although “I have been diligent, I remain like a bird alone on the roof. All day long my enemies revile me; those who are crazed against me curse me. I have eaten ashes like bread and mingled my drink with weeping, because of Your anger and Your wrath — for You lifted me up and then cast me down.”
+**“I** have taken refuge in HaShem. How shall you say to my soul, flee to your mountain like a bird?” Yet although “I have been diligent, I remain like a bird alone on the roof. All day long my enemies revile me; those who are crazed against me curse me. I have eaten ashes like bread and mingled my drink with weeping, because of Your anger and Your wrath — for You lifted me up and then cast me down.”
 
 
 ###### Likutei Tefilot, Volume I 81:2
@@ -37205,7 +37205,7 @@ When a person sins, he turns onto a desolate path that branches into various mis
 God calls him back immediately in a variety of ways. At first this person can repent and turn back easily, for he still recognizes God’s voice. But if he proceeds onto the desolate path and gets lost in its byways, he finds it hard to return to the proper, straight path. When God calls Him, he does not recognize God’s voice and so does not return.
 That is the difference between a young person and an old person. A young person who is not immured in his sins can more easily return to God than can an old person, for this young person is still close to God and has not forgotten His voice.
 **I Have Gone Astray**
-**“I**have gone astray like a lost sheep. Seek Your servant, for I have not forgotten Your commandments.”
+**“I** have gone astray like a lost sheep. Seek Your servant, for I have not forgotten Your commandments.”
 
 
 ###### Likutei Tefilot, Volume I 83:2
@@ -39232,7 +39232,7 @@ Joy is a structure that possesses its own anatomy of 248 limbs and 365 sinews (c
 To succeed in experiencing the entire structure of joy, a person must perform a great many mitzvot. The great joy of these mitzvot shines so brightly that it eradicates the obstacles that were created by his sins. This can even be experienced by a Jewish sinner — because, our sages state, even Jewish sinners are filled with mitzvot.
 The blemishes of this person’s sins had affected his soul, which is associated with speech. When the mitzvot that this person now performs eradicate those blemishes, he receives the power of speech and is able to confess his sins. Through his confession, the entire supernal realm of speech is rectified, and that causes a unification of God and His Divine Presence.
 **The Sadness Caused by Sins**
-**“I**will thank HaShem greatly with my mouth. In the midst of the multitudes, I will praise Him, for He stands at the right hand of the poor person to save him from those who judge his soul.”
+**“I** will thank HaShem greatly with my mouth. In the midst of the multitudes, I will praise Him, for He stands at the right hand of the poor person to save him from those who judge his soul.”
 
 
 ###### Likutei Tefilot, Volume I 89:2
@@ -39663,7 +39663,7 @@ One must apply this technique to himself as well. Even if he sees that he is fil
 A person who makes such tunes by gathering good points even from Jewish sinners is a Tzaddik. All of these good points desire to come to him and be absorbed into him. After he gathers them all, he stands and prays with them.
 Every generation has a great Tzaddik who corresponds to Moses. Just as Moses built the Tabernacle, this Tzaddik, too, builds a spiritual tabernacle, and from it, schoolchildren receive their breath, which is without sin.
 **God Knows Each Person from Before He Came into the World**
-**“I**will praise HaShem while I am alive; I will sing to my God with my being.”
+**“I** will praise HaShem while I am alive; I will sing to my God with my being.”
 
 
 ###### Likutei Tefilot, Volume I 90:2
@@ -43750,7 +43750,7 @@ May I always serve You in truth, whether in this world or in the World to Come. 
 *Suppressing One’s Desire to Engage in Dispute*
 A person must suppress his desire to engage in dispute. Then, after he passes away, it is as though he has not died, in the sense that people repeat his Torah teachings — particularly his *halakhic* (legal) rulings — in his name.
 **Eliminating Dispute and Living in Both Worlds**
-**“I**will dwell in Your tent forever; I will take refuge in the concealment of Your wings.”
+**“I** will dwell in Your tent forever; I will take refuge in the concealment of Your wings.”
 
 
 ###### Likutei Tefilot, Volume I 102:2
@@ -56696,7 +56696,7 @@ In Your vast compassion and kindness, You constantly broaden the narrow places. 
 וּתְזַכֵּנִי לְהִתְקָרֵב לְצַדִּיקִים אֲמִתִּיִּים, אֲשֶׁר אוֹר הִתְגַּלּוּת חִדּוּשֵׁי תוֹרָתָם נִמְשָׁךְ מִלְּמַעְלָה לְמַטָּה, שֶׁלְּמַעְלָה תּוֹרָתָם רְחָבָה וּגְבוֹהָה מְאֹד וּלְמַטָּה מִתְקַצֶּרֶת הַרְבֵּה, כְּדֵי לְהַכְנִיסָהּ בְּתוֹךְ לְבָבֵנוּ וְשִׂכְלֵנוּ לְכָל אֶחָד כָּרָאוּי לוֹ. וְתַרְחִיקֵנִי מֵהַהוֹפְכִים אָרְחוֹת יֹשֶׁר, אֲשֶׁר תּוֹרָתָם מִמַּטָּה לְמַעְלָה, שֶׁלְּמַטָּה מַרְחִיבִים אוֹתָהּ יוֹתֵר מִדַּי וּלְמַעְלָה הִיא קְצָרָה מְאֹד.
 
 
-**Torah Teachings That Possess the Light of Revelation**
+**Torah Teachings That Possess the Light of Revelation** 
 Help me come close to true Tzaddikim, whose original Torah teachings possess the light of revelation drawn down from above. Above, their Torah is expansive and lofty, but below it grows narrow so that it may enter every individual’s heart and mind in a way that is proper for him. Keep me far from people who distort straight ways, whose Torah comes from below to above, too wide below and very abbreviated above.
 
 

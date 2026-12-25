@@ -2200,8 +2200,8 @@ In the light of these axioms, what are we to make of the following figures, publ
 [https://torahapp.org/share/book/Will%20We%20Have%20Jewish%20Grandchildren%3F%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/s/Chapter%205%3B%20Priorities/r/32](https://torahapp.org/share/book/Will%20We%20Have%20Jewish%20Grandchildren%3F%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/s/Chapter%205%3B%20Priorities/r/32)
 
 
-*Charity* \ *Total Voluntary Income
-* \ (in thousands of pounds)
+*Charity* \ *Total Voluntary Income*
+ \ (in thousands of pounds)
 Jewish Philanthropic Association \ \ 24,662
 Society of Friends of Jewish Refugees \ 4,800
 Jewish National Fund \ 3,535
@@ -4842,7 +4842,7 @@ Jewish Educational Development Trust. *Securing our Future: Jewish Education in 
 [https://torahapp.org/share/book/Will%20We%20Have%20Jewish%20Grandchildren%3F%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/s/Bibliography/r/40](https://torahapp.org/share/book/Will%20We%20Have%20Jewish%20Grandchildren%3F%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/s/Bibliography/r/40)
 
 
-Johnson, Paul. *A* *History of the Jews*. London: Weidenfeld & Nicolson, 1987.
+Johnson, Paul. *A History of the Jews*. London: Weidenfeld & Nicolson, 1987.
 
 
 ###### Will We Have Jewish Grandchildren? Jewish Continuity and How to Achieve It, Bibliography 41

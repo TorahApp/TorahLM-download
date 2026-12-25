@@ -1803,7 +1803,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Maharam%20Schiff%20on%20Chullin/r/56b:5](https://torahapp.org/share/book/Maharam%20Schiff%20on%20Chullin/r/56b:5)
 
 
-ברש"י בד"ה **אדומין היו כו' [ואח"כ ציין ירוקים הוי כו'.**] רש"י מהופך וק"ל להגיה:
+ברש"י בד"ה **אדומין היו כו' [ואח"כ ציין ירוקים הוי כו'.** ] רש"י מהופך וק"ל להגיה:
 
 
 ###### Maharam Schiff on Chullin 56b:6

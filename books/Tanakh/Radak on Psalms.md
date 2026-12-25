@@ -226,7 +226,7 @@ Version (En): R. David Kimhi on the first book of Psalms, Translated by R.G. Fin
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/2:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/2:1:1)
 
 
-**למה רגשו גוים** זה המזמור הוא המזמור השני; וכן מצאנו אותו בכל הספרים המדויקים שהוא ראש מזמור. ובחשבון כותבין אותו שני; ומקצת מרבותינו אמרו (בבלי ברכות ט ב): כי **אשרי**ו**למה רגשו גוים** מזמור אחד הוא. ואמרו (שם י א): כל פרשה שהיתה חביבה על דוד פתח בה באשרי וסים בה באשרי; וזאת הפרשה פתח בה באשרי האיש וסים בה באשרי כל חוסי בו. וטעם למה נסמך מזמור זה למזמור זה לא נודע לנו, ולמה סדר אותם בסדר שהם מחוברים; כי אינם נסדרים על סדר המעשים. כי הנה המזמור השלישי הוא על דברי אבשלום ואחריו כמה מזמורים שהיו עניניהם קודם מעשה אבשלום זמן רב. והנה בסוף הספר מזמור קמ"ב: בהיותו במערה תפלה, שהיה בימי שאול; לפיכך לא נוכל לפרש כי נסדרו המזמורים על סדר המעשים. וזה המזמור חברו ואמרו דוד בתחלת מלכותו שנתקבלו עליו הגוים כמו שנאמר (שמואל ב ה יז): וישמעו פלשתים כי משחו את דוד למלך על ישראל ויעלו כל פלשתים לבקש את דוד. וזה שאמר: **למה רגשו**, שכל הפלשתים עלו. ו**רגשו** ענין קבוץ והמון רב, כמו מרגשת פעלי און (תהלים סד ג); ותרגום של והשבתי את המון מצרים (יחזקאל ל י): ואבטל ית איתרגושת מצראי.
+**למה רגשו גוים** זה המזמור הוא המזמור השני; וכן מצאנו אותו בכל הספרים המדויקים שהוא ראש מזמור. ובחשבון כותבין אותו שני; ומקצת מרבותינו אמרו (בבלי ברכות ט ב): כי **אשרי** ו**למה רגשו גוים** מזמור אחד הוא. ואמרו (שם י א): כל פרשה שהיתה חביבה על דוד פתח בה באשרי וסים בה באשרי; וזאת הפרשה פתח בה באשרי האיש וסים בה באשרי כל חוסי בו. וטעם למה נסמך מזמור זה למזמור זה לא נודע לנו, ולמה סדר אותם בסדר שהם מחוברים; כי אינם נסדרים על סדר המעשים. כי הנה המזמור השלישי הוא על דברי אבשלום ואחריו כמה מזמורים שהיו עניניהם קודם מעשה אבשלום זמן רב. והנה בסוף הספר מזמור קמ"ב: בהיותו במערה תפלה, שהיה בימי שאול; לפיכך לא נוכל לפרש כי נסדרו המזמורים על סדר המעשים. וזה המזמור חברו ואמרו דוד בתחלת מלכותו שנתקבלו עליו הגוים כמו שנאמר (שמואל ב ה יז): וישמעו פלשתים כי משחו את דוד למלך על ישראל ויעלו כל פלשתים לבקש את דוד. וזה שאמר: **למה רגשו**, שכל הפלשתים עלו. ו**רגשו** ענין קבוץ והמון רב, כמו מרגשת פעלי און (תהלים סד ג); ותרגום של והשבתי את המון מצרים (יחזקאל ל י): ואבטל ית איתרגושת מצראי.
 
 
 **Why do the nations rage:** – The Psalm is the second; and so we find it in all the more accurate books, that (these words) are the beginning of a Psalm. And in enumeration they inscribe it as the second. But some of our teachers have said (Babli, Berakhoth 9b) that Happy is and why do the nations rage form a single Psalm. And they have said (ibid. 10a) “Every section which was (specially) dear to David, he opened and closed with ‘Happy is (are).’ And this section he opened with ‘Happy is the man,’ and closed with ‘Happy are all they that put their trust in Him.’” The reason why this Psalm follows immediately the other is not known to us; nor why he arranged them in the order in which they are connected, for they are not arranged in historical order. For instance, the third Psalm is concerned with the affair of Absalom, and after it occur many Psalms whose subject-matter is earlier by a considerable period than the incident of Absalom. Notice also, at the end of the book, Psalm cxlii., “When he was in the cave; a Prayer,” (has reference to events) in the days of Saul. Therefore we cannot explain the arrangement of the Psalms according to the historical order.David composed and recited this Psalm in the opening of his reign, when the nations were gathered against him, as it is said (2 Sam. 5:17) “and when the Philistines heard that they had anointed David king over Israel all the Philistines went up to seek David.” And this is his meaning in saying Why do they tumultuously assemble (רגשׁו)? because all the Philistines had come up. And רגשה has the sense of gathering and great multitude, as (Ps. 64:3), “from the throng (רגשתי) of the workers of iniquity;” and the Targum of the passage (Ez. 30:10) “I will also make the multitude (המון) of Egypt cease,” is, “and I will make of no avail the raging (איהרגושת) of Egypt.”
@@ -556,7 +556,7 @@ Version (En): R. David Kimhi on the first book of Psalms, Translated by R.G. Fin
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/2:12:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/2:12:1)
 
 
-**נשקו בר** כמו וינשק לכל אחיו (בראשית מה טו). **ובר** כמו בן; וכן מה ברי ומה בר בטני (משלי לא ב). או פרושו מן לברי לבב (תהלים עג א) ואם יהיה ענינו בן יהיה פרושו: **נשקו** זה הבן שקראו האל בן כמו שאמר: **בני אתה.** וטעם **נשקו** כמו שהוא מנהג העבד לנשק יד האדון; ואם יהיה ענינו נקי פרושו: מה לכם ולי, כי אני **בר**לבב ואין בי עון שתבאו ותלחמו בי, אבל עליכם לנשק לי ולהודות שאני מלך במצות האל. ויתכן לפרש **בר** מן ברו לכם איש (שמואל א יז ח) על דרך: שאול בחיר יי' (שם ב כא ו).
+**נשקו בר** כמו וינשק לכל אחיו (בראשית מה טו). **ובר** כמו בן; וכן מה ברי ומה בר בטני (משלי לא ב). או פרושו מן לברי לבב (תהלים עג א) ואם יהיה ענינו בן יהיה פרושו: **נשקו** זה הבן שקראו האל בן כמו שאמר: **בני אתה.** וטעם **נשקו** כמו שהוא מנהג העבד לנשק יד האדון; ואם יהיה ענינו נקי פרושו: מה לכם ולי, כי אני **בר** לבב ואין בי עון שתבאו ותלחמו בי, אבל עליכם לנשק לי ולהודות שאני מלך במצות האל. ויתכן לפרש **בר** מן ברו לכם איש (שמואל א יז ח) על דרך: שאול בחיר יי' (שם ב כא ו).
 
 
 **Kiss the son:** – as (in the verse) “and he kissed all his brethren” (Gen. 45:15). And (the word) בר is the same as בן; and so “What, my son (בני)? ”; and “what, O son (בר) of my womb?” (Prov. 31:2). Or it may be interpreted by “the pure (ברי) of heart” (Ps. 73:1). If its meaning is “son,” this will be its interpretation: Kiss this son whom God has called “son,” as He says (above): Thou art My son. And the command is Kiss, because it is the custom for a servant to kiss the hand of the master. And if its meaning is “pure,” its interpretation is, “What have I to do with you, for I am pure in heart and there is no wickedness in me that ye should come and fight against me? Your duty is to kiss me and to confess that I am king by the command of God.” And בר may also be fittingly interpreted from (the verse) “Choose (ברו) you a man for you” (1 Sam. 17:8), upon the analogy of “Saul the chosen of the Lord” (2 Sam. 21:6).
@@ -578,7 +578,7 @@ Version (En): R. David Kimhi on the first book of Psalms, Translated by R.G. Fin
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/2:12:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/2:12:3)
 
 
-**ותאבדו דרך כי יבער כמעט אפו כמעט**שתעמדו על רשעכם **יבער אפו** עליכם, כלומר אם לא תשובו במהרה. ופרוש **ותאבדו דרך** כמו ודרך רשעים תאבד (תהלים א ו). והנה הדרך תאבד והם אבדים מצד דרכם שהיא אבדת, כמו נבלת עלה (ישעיהו א ל) שהעלים נבלים ותקרא האלה נבלת; וכן קרעי בגדים (שמואל ב יג, לב) ובמקומות אחרים: כי הבגדים קרועים ולא הם, ויקראו הם קרועים מצד בגדיהם שהם קרועים: וכן מגלחי זקן וקרעי בגדים (ירמיהו מא ה), והדומים להם. ואמר:
+**ותאבדו דרך כי יבער כמעט אפו כמעט** שתעמדו על רשעכם **יבער אפו** עליכם, כלומר אם לא תשובו במהרה. ופרוש **ותאבדו דרך** כמו ודרך רשעים תאבד (תהלים א ו). והנה הדרך תאבד והם אבדים מצד דרכם שהיא אבדת, כמו נבלת עלה (ישעיהו א ל) שהעלים נבלים ותקרא האלה נבלת; וכן קרעי בגדים (שמואל ב יג, לב) ובמקומות אחרים: כי הבגדים קרועים ולא הם, ויקראו הם קרועים מצד בגדיהם שהם קרועים: וכן מגלחי זקן וקרעי בגדים (ירמיהו מא ה), והדומים להם. ואמר:
 
 
 **and ye perish in the way, For His wrath will soon be kindled:** – Soon, because ye continue in your wickedness, His anger will burn upon you, as if to say, If ye do not quickly repent. And the interpretation of and ye perish in the way is as (in the verse) “and the way of the wicked shall perish” (Ps. 1:6). And behold the way perishes and they are perishing because of their way which is perishing, as “an oak fading as to its leaves” (Is. 1:30). Because the leaves are fading the oak is called a fading one. And so, “the torn of clothes” (2 Sam. 13:31(2)), and elsewhere, for the clothes are torn and not they (i.e. the wearers), and they are called torn because of their clothes which are torn. And so (Jer. 41:5), “Shaven as to their beards and rent of clothes” and other similar instances. And he says:
@@ -783,7 +783,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/3:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/3:5:1)
 
 
-**קולי אל יהוה אקרא קולי אל יי'**שאקרא לו מצרה.
+**קולי אל יהוה אקרא קולי אל יי'** שאקרא לו מצרה.
 
 
 **I cry unto the Lord with my voice:** – i.e. unto the Lord with my voice, for I cry to Him by reason of (my) distress.
@@ -866,7 +866,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/3:7:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/3:7:2)
 
 
-**אשר סביב שתו עלי:** **שתו** מלחמתם עלי. או פרוש **שתו:** נלחמו; וכן שת שתו השערה (ישעיהו כב ז); ישית בגאון גליך (איוב לה יא).
+**אשר סביב שתו עלי: שתו** מלחמתם עלי. או פרוש **שתו:** נלחמו; וכן שת שתו השערה (ישעיהו כב ז); ישית בגאון גליך (איוב לה יא).
 
 
 **That have set themselves (שתו) against me round about:** – They have set their battle in array against me. Or the interpretation of שתו may be “they have fought.” And so “they have taken their stand” (fought, שת שתו) “at the gate” (Is. 22:7); and “He will assail (ישית) thy waves with violence” (job 38:1 1).
@@ -880,7 +880,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/3:8:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/3:8:1)
 
 
-**קומה יהוה הושיעני אלהי קומה**הטעם מלרע; וכן כל קומה אשר בזה הספר זולתי וקומה בעזרתי (תהלים לה ב) שהוא מלעיל.
+**קומה יהוה הושיעני אלהי קומה** הטעם מלרע; וכן כל קומה אשר בזה הספר זולתי וקומה בעזרתי (תהלים לה ב) שהוא מלעיל.
 
 
 **Rise, O Lord; save me, O my God:** – קומה (Rise) has the accent milra', and so on every occasion where the word occurs in this book, with the exception of “and stand up (וקומה) for mine help” (Ps. 35:2), where it is milel.
@@ -1551,7 +1551,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/5:10:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/5:10:3)
 
 
-**קבר פתוח גרונם לשונם יחליקון:**כי מי שלא ישמר מהם וישמע אותם כשיחליקו לשונם ומדברים חלקות ונראים כאוהבים יפול בקברם, והוא מחשבת לבם, שהיא לרע. וכנה הדברים לגרון, כמו רוממות אל בגרונם (תהלים קמט ו), כי מקצת האותיות יאמרו בגרון. גם כל הדבור תחלתו מהגרון, כי הקול יוצא מהגרון ויגרום הדבור לפה. גם לפי שהגרון פתוח אל הקרבים שדמה אותם לקבר אמר: **גרונם**. ומלת **נכונה** תואר לנקבה, והמתואר חסר ופירושה: אמרה או דברה; וכן מאכלו בראה (חבקוק א טז); כעדר הקלובות (שיר ד ב); יענה עזות (משלי יח כג), והדומים להם.
+**קבר פתוח גרונם לשונם יחליקון:** כי מי שלא ישמר מהם וישמע אותם כשיחליקו לשונם ומדברים חלקות ונראים כאוהבים יפול בקברם, והוא מחשבת לבם, שהיא לרע. וכנה הדברים לגרון, כמו רוממות אל בגרונם (תהלים קמט ו), כי מקצת האותיות יאמרו בגרון. גם כל הדבור תחלתו מהגרון, כי הקול יוצא מהגרון ויגרום הדבור לפה. גם לפי שהגרון פתוח אל הקרבים שדמה אותם לקבר אמר: **גרונם**. ומלת **נכונה** תואר לנקבה, והמתואר חסר ופירושה: אמרה או דברה; וכן מאכלו בראה (חבקוק א טז); כעדר הקלובות (שיר ד ב); יענה עזות (משלי יח כג), והדומים להם.
 
 
 **An open sepulchre is their throat;** – **They make smooth their tongue:** – for he who is not on his guard against them and listens to them when they make smooth their tongue and flatter and appear as friends will fall into their pit (sepulchre); and this is the intention of their heart, which is for evil. And he attributes (the uttering of) words to the throat, as (in the passage): “Let the high praises of God be in their throat” (Ps. 149:6), for some letters are pronounced in the throat. Further, all speech has its beginning from the throat, for the voice proceeds from the throat and makes speech possible to the mouth. Moreover, because the throat is open to the inside, which he compares to a sepulchre, he says their throat. And the word נכונה (straightforwardness) is a feminine adjective, but the substantive is wanting, and we must supply (in thought) אמרה (“utterance”) or דברה (“word”); and so “his meat (m.) is fat” [בראה fem., i.e. “a fat thing,” Hab. 1:16]: “like a flock (of ewes) that are shorn” [lit. “of the shorn ones,” הקצובות, Cant. 4:2]; “he answereth roughly” [lit. “rough things,” עזות; Prov. 18:23]; and similar passages.
@@ -1590,7 +1590,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/5:12:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/5:12:1)
 
 
-**וישמחו כל חוסי בך לעולם ירננו**הפך האויבים שאינם חוסים בך; וכאשר תדיח אותם ישמחו החוסים בך. וטעם
+**וישמחו כל חוסי בך לעולם ירננו** הפך האויבים שאינם חוסים בך; וכאשר תדיח אותם ישמחו החוסים בך. וטעם
 
 
 **So shall all those that put their trust in Thee rejoice; They shall ever ring out their joy** – just the opposite of the enemies, who do not trust in Thee; and when Thou shalt thrust them out those who trust in Thee shall rejoice. And the sense of
@@ -1626,7 +1626,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/5:13:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/5:13:1)
 
 
-**כי אתה תברך צדיק יהוה**אז יעלצו בך כשתברך הצדיק ותדיח הרשע.
+**כי אתה תברך צדיק יהוה** אז יעלצו בך כשתברך הצדיק ותדיח הרשע.
 
 
 **For Thou shalt bless the righteous, O Lord:** – Then shall they rejoice in Thee when Thou dost bless the righteous and thrust out the wicked.
@@ -1654,7 +1654,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/6:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/6:1:1)
 
 
-**למנצח בנגינות על השמינית מזמור לדוד:**כבר פרשנו טעם **נגינות ושמינית** ושאר מיני הנגון במזמור בקראי ענני. ויש מפרשים (תרגום במקומו) **שמינית** כנור שהיו לו שמונה יתרים, ועל זה הנגון נאמר זה המזמור. והדרש (בבלי מנחות מג ב): על המילה שנתנה בשמינית; וזהו רחוק. והמזמור הזה אפשר שאמרו דוד על חליו, ואפשר גם כן שנאמר על לשון כל אדם המדוכא בחליים. כי הרבה מזמורים שהם תפלה ובקשה חברם דוד להיותם מזומנים לכל מתפלל; וכן דעתי בזה המזמור. ויש אומרים (אבן עזרא במקומו): כי נאמר על הגלות, כי ישראל בגלות כמו חולים ומדוכאים.
+**למנצח בנגינות על השמינית מזמור לדוד:** כבר פרשנו טעם **נגינות ושמינית** ושאר מיני הנגון במזמור בקראי ענני. ויש מפרשים (תרגום במקומו) **שמינית** כנור שהיו לו שמונה יתרים, ועל זה הנגון נאמר זה המזמור. והדרש (בבלי מנחות מג ב): על המילה שנתנה בשמינית; וזהו רחוק. והמזמור הזה אפשר שאמרו דוד על חליו, ואפשר גם כן שנאמר על לשון כל אדם המדוכא בחליים. כי הרבה מזמורים שהם תפלה ובקשה חברם דוד להיותם מזומנים לכל מתפלל; וכן דעתי בזה המזמור. ויש אומרים (אבן עזרא במקומו): כי נאמר על הגלות, כי ישראל בגלות כמו חולים ומדוכאים.
 
 
 **For the Chief Musician, with Neginoth, on the Sheminith. A Psalm of David.** – Already we have explained the sense of Neginoth and Sheminith and the other kinds of musical instruments in the Psalm Answer me when I call (Ps. iv.). There are some (Targum ad loc.) who interpret Sheminith as a lyre which had eight strings, and the Psalm as being recited to the accompaniment of this music. The Haggadic interpretation (Babli, Menahoth 43b) (applies it) to circumcision, which was performed on the eighth day, but this is far-fetched. This Psalm possibly was uttered by David with reference to his sickness; it is also possible likewise that it was uttered in the language of anyone crushed by sickness, for David composed many of the Psalms which combine prayer and supplication that they might be suitable for any suppliant; and such, I think, is the case in this Psalm. And some say (Ibn Ezra ad loc.) that it was uttered with reference to the Exile, for Israel in exile was like those who are sick and crushed.
@@ -1754,7 +1754,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/6:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/6:5:1)
 
 
-**שובה**הטעם מלרע. והם חמשה מלרע וזה אחד מהם.
+**שובה** הטעם מלרע. והם חמשה מלרע וזה אחד מהם.
 
 
 **Return (שוב֫ה):** – The accent is milra', of which this is one of five instances.
@@ -1818,7 +1818,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/6:8:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/6:8:1)
 
 
-**עששה**מגזרת עש יאכלם (ישעיהו נ ט) כאלו אמר רקבה.
+**עששה** מגזרת עש יאכלם (ישעיהו נ ט) כאלו אמר רקבה.
 
 
 **Decayed:** – (The word) עָשְֽׁשָׁה (“is moth-eaten”) is of the same origin (as עָשׁ, “moth”; cf) “the moth (עָשׁ) shall devour them” (Is. 1. 9), as if he had said “decays.”
@@ -1893,7 +1893,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/6:11:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/6:11:2)
 
 
-**ישבו יבשו רגע:**כשיראו שלא עלתה מחשבתם **ישבו** אלי להיות בשלום עמי ובאותו **רגע** תהיה להם בושת ממני.
+**ישבו יבשו רגע:** כשיראו שלא עלתה מחשבתם **ישבו** אלי להיות בשלום עמי ובאותו **רגע** תהיה להם בושת ממני.
 
 
 **They shall return, they shall be ashamed in a moment:** – When they see that their scheme has not come about, they shall return to me to be at peace with me, and in that moment there shall be shame to them because of me.
@@ -1910,7 +1910,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:1:1)
 
 
-**שגיון לדוד**כבר בארנו כי **שגיון** אחד ממיני הנגון. וכן אמר בתפלת חבקוק (ג א): על שגיונות.
+**שגיון לדוד** כבר בארנו כי **שגיון** אחד ממיני הנגון. וכן אמר בתפלת חבקוק (ג א): על שגיונות.
 
 
 **Shiggayon of David:** – We have already explained that Shiggayon is a kind of music. And so it says in the Prayer of Habakkuk (Hab. 3:1) “Set to Shigyonoth.”
@@ -1935,7 +1935,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:2:1)
 
 
-**יהוה אלהי בך חסיתי הושיעני מכל רדפי והצילני: בך חסיתי**ולא בעזרת אדם, לכן **הושיעני מכל רדפי** הנסמכים עם שאול.
+**יהוה אלהי בך חסיתי הושיעני מכל רדפי והצילני: בך חסיתי** ולא בעזרת אדם, לכן **הושיעני מכל רדפי** הנסמכים עם שאול.
 
 
 **O Lord my God, in Thee do I put my trust: Save me from all them that pursue me, and deliver me:** – In Thee do I put my trust and not in the help of man, therefore save me from all them that are allied with Saul who pursue me.
@@ -1949,7 +1949,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:3:1)
 
 
-**פן יטרף כאריה נפשי פרק ואין מציל:** זה לא יאמר על אויב אחר שהיה לו לדוד אלא על שאול שהיה מלך ועליו יאמר: **פרק ואין מציל.** ואמר: **כאריה**, כי הוא גבור שבחיות ונקרא מלך עליהן, ואם יפרוק **אין מציל. ופרק**מענין ופרקת עלו (בראשית כז מא).
+**פן יטרף כאריה נפשי פרק ואין מציל:** זה לא יאמר על אויב אחר שהיה לו לדוד אלא על שאול שהיה מלך ועליו יאמר: **פרק ואין מציל.** ואמר: **כאריה**, כי הוא גבור שבחיות ונקרא מלך עליהן, ואם יפרוק **אין מציל. ופרק** מענין ופרקת עלו (בראשית כז מא).
 
 
 **Lest he tear my soul like a lion, Rending in pieces while there is none to deliver.** – This could not be said of any other enemy of David except Saul, who was king; and of him it is said, Rending in pieces while there is none to deliver. And he says as a lion, because he is the mightiest among the beasts, and is called king over them, and if he rends there is none to deliver. And (the sense of) פרק (rending in pieces) is to be gathered from the sense (of the expression) in “and thou shall break in pieces (ופרקת) his yoke” (Gen. 27:41).
@@ -1963,7 +1963,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:4:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:4:1)
 
 
-**יהוה אלהי אם עשיתי זאת אם יש עול בכפי:** **אם זאת עשיתי** מה שהוא עושה לי. וזה הוא מה שהוא מפרש: **אם גמלתי שולמי רע** אם עשיתי בידי רע לאדם בעול ובחמס.
+**יהוה אלהי אם עשיתי זאת אם יש עול בכפי: אם זאת עשיתי** מה שהוא עושה לי. וזה הוא מה שהוא מפרש: **אם גמלתי שולמי רע** אם עשיתי בידי רע לאדם בעול ובחמס.
 
 
 **O Lord my God, if I have done this; If there be iniquity in my hands:** – If I have done this – that he does to me. And what this is he specifies: if I have requited evil unto him that was at peace with me, if I have done by my hand evil to a man in iniquity or in violence.
@@ -2049,7 +2049,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:7:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:7:2)
 
 
-**הנשא בעברות צוררי** בעברתך עליהם כמו שאמר, **באפך**או פרושו: **בעברות** שיש לצוררי עלי **הנשא**אתה עליהם והצילני מידם.
+**הנשא בעברות צוררי** בעברתך עליהם כמו שאמר, **באפך** או פרושו: **בעברות** שיש לצוררי עלי **הנשא** אתה עליהם והצילני מידם.
 
 
 **Lift up Thyself in rage (lit. rages, pi.) against my adversaries:** – In Thy rage (sing.) against them, as he says, in Thine anger; or its interpretation is “against the rage” (pl.) which my adversaries have against me, do Thou lift up Thyself against them and deliver me from their hand.
@@ -2074,7 +2074,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:8:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:8:1)
 
 
-**ועדת לאמים תסובבך ועליה למרום שובה:** אמר **עדת** בכלל ואמר **לאמים**בפרט. **עדת** היא עדת ישראל הכוללת אותם כלם; **לאמים** הם שנים עשר שבטי ישראל. ונקראו **לאמים** עמים וגוים כמו שאמר יצחק ליעקב: והיית לקהל עמים (בראשית כח ג); וכן אמר האל ליעקב (שם לה יא): גוי וקהל גוים יהיה ממך. הנה תראה כי קורא אותם עמים וגוים כנגד השבטים, וקורא אותם קהל ועדה; כי השנים עשר שבטים קהל אחד ועדה אחת. ואלו היה אומר **לאמים** על אמות העולם לא היה אומר **ועדת**; כי לא תכלול אותם עדה אחת, כי כל לאום ולאום עדה בפני עצמה. על כן טעו הנצרים המפרשים הפסוק על **ישו** ומפרשים **ועדת לאמים** על הגוים ששבו לאמונתו, ואומרים: **ועליה למרום שובה** לאות, כי ירד לקחת בשר. ואתה אמור להם תחלה: כי המזמור מפרש בראשו על מי נאמר. ועוד כי התפלה לשוא, אם הוא אלוה, ואם היתה תפלתו על הבשר, לא הועילה תפלתו. ואם יאמרו לך: כי כן היה רצונו שיתלה; אם כן סכל היה שהיה מתפלל על דבר שלא היה רוצה. ועוד, כי רוב המזמור מדבר על אויב אחד והוא אויבים רבים היו לו. ועל לקיחת הבשר כבר כתבתי לך במזמור השני מה שתשיב להם. ולפרושנו יהיה פרוש זה הפסוק כן: ידוע היה בישראל כי דוד נמשח למלך, והיה ידוע גם כן כי על פי יי' משחו שמואל. ובמקום שנמשח הכירו הכל כי לא עשה שמואל הדבר מדעתו; כי בבוא אליאב הגדול מאחיו אמר: אך נגד יי' משיחו (שמואל א טז ו), שהיה סבור כי הוא היה המלך, עד שאמר לו יי': אל תבט אל מראהו ואל גבה קומתו (שם שם ז); וכשבא הקטן אמר לו האל קום משחהו כי זה הוא (שם יב). אם כן הרודף אחרי דוד כרודף אחרי האל, והסובב עליו לתפשו כסובב האל יתברך. ומפני זה אמר: **תסובבך**, על דרך שאמר הנביא (זכריה ב יב): כי הנגע בכם כנגד בבבת עינו. כי כשיעבור האל על פשע האדם, כאלו ירד ממקום יכלתו וממכון משפטו, וכאשר יפקד עונו וישפטנו, כאלו יקום וינשא וישוב למרום למקום המשפט. וכך נאמר בנקמת פרעה (שמות טו א): כי גאה גאה.
+**ועדת לאמים תסובבך ועליה למרום שובה:** אמר **עדת** בכלל ואמר **לאמים** בפרט. **עדת** היא עדת ישראל הכוללת אותם כלם; **לאמים** הם שנים עשר שבטי ישראל. ונקראו **לאמים** עמים וגוים כמו שאמר יצחק ליעקב: והיית לקהל עמים (בראשית כח ג); וכן אמר האל ליעקב (שם לה יא): גוי וקהל גוים יהיה ממך. הנה תראה כי קורא אותם עמים וגוים כנגד השבטים, וקורא אותם קהל ועדה; כי השנים עשר שבטים קהל אחד ועדה אחת. ואלו היה אומר **לאמים** על אמות העולם לא היה אומר **ועדת**; כי לא תכלול אותם עדה אחת, כי כל לאום ולאום עדה בפני עצמה. על כן טעו הנצרים המפרשים הפסוק על **ישו** ומפרשים **ועדת לאמים** על הגוים ששבו לאמונתו, ואומרים: **ועליה למרום שובה** לאות, כי ירד לקחת בשר. ואתה אמור להם תחלה: כי המזמור מפרש בראשו על מי נאמר. ועוד כי התפלה לשוא, אם הוא אלוה, ואם היתה תפלתו על הבשר, לא הועילה תפלתו. ואם יאמרו לך: כי כן היה רצונו שיתלה; אם כן סכל היה שהיה מתפלל על דבר שלא היה רוצה. ועוד, כי רוב המזמור מדבר על אויב אחד והוא אויבים רבים היו לו. ועל לקיחת הבשר כבר כתבתי לך במזמור השני מה שתשיב להם. ולפרושנו יהיה פרוש זה הפסוק כן: ידוע היה בישראל כי דוד נמשח למלך, והיה ידוע גם כן כי על פי יי' משחו שמואל. ובמקום שנמשח הכירו הכל כי לא עשה שמואל הדבר מדעתו; כי בבוא אליאב הגדול מאחיו אמר: אך נגד יי' משיחו (שמואל א טז ו), שהיה סבור כי הוא היה המלך, עד שאמר לו יי': אל תבט אל מראהו ואל גבה קומתו (שם שם ז); וכשבא הקטן אמר לו האל קום משחהו כי זה הוא (שם יב). אם כן הרודף אחרי דוד כרודף אחרי האל, והסובב עליו לתפשו כסובב האל יתברך. ומפני זה אמר: **תסובבך**, על דרך שאמר הנביא (זכריה ב יב): כי הנגע בכם כנגד בבבת עינו. כי כשיעבור האל על פשע האדם, כאלו ירד ממקום יכלתו וממכון משפטו, וכאשר יפקד עונו וישפטנו, כאלו יקום וינשא וישוב למרום למקום המשפט. וכך נאמר בנקמת פרעה (שמות טו א): כי גאה גאה.
 
 
 **And the congregation of the peoples let it compass Thee about: And over it return Thou on high.** – He speaks of congregation (עדת) in a general, and of peoples (לאמים) in a specific, sense. The congregation is the congregation of Israel, which includes them all; the peoples (לאמים) are the twelve tribes of Israel. And they are called לאמים, i.e. peoples (עמים) and nations (גוים), as Isaac said to Jacob: “that thou mayest be a company of peoples (עֹמים קהל)” (Gen. 28:3). And so God says to Jacob (ibid. 35:11): “A nation and a company of nations (גוים קהל) shall be of thee.” So you see he calls them “peoples” (עמים) and “nations” (גוים) relative to the tribes; and he calls them a “company” (קהל) and a “congregation” (עדה), for the twelve tribes formed one company and one congregation. If he were using the word לאמים (“peoples”) of the nations of the world, he would not have made use of the expression congregation (ועדת), for a single congregation could not comprise them (all), because every single people (לאום) forms a congregation by itself in its own sight. Therefore the Nazarenes (Christians) have erred in interpreting the verse of Jesus, and explaining and the congregation of the peoples of the nations who have been converted to his faith, and who say that (the words) and over it return on high is an indication that he would come down (from heaven) to assume human flesh. Now say to them, in the first place, that the Psalm ex Psalm explains in its title about whom it was spoken; and then that the prayer would be in vain if he were God, while if his prayer had reference to the flesh (the Incarnation), it was unavailing. And if they say to you that such was his will that he should be hanged (reply) then, if so, it was foolish that he should pray for something he did not desire. And add that the greater part of the Psalm speaks of one enemy, while he had many enemies. And regarding the assumption of human flesh (the Incarnation), I have already written in the second Psalm how you should answer them. Now, according to our exposition, the interpretation of this verse will be as follows. It was known in Israel that David had been anointed to be king, and it was known likewise also that Samuel had anointed him at God's direction. And in the place where he had been anointed all recognised that Samuel had not done this of his own mind, for when Eliab, (David's) eldest brother, came he said, “Surely the Lord's anointed is before Him” (i Sam. 16:6), for he thought that he was to be the king until the Lord said to him: “Look not on his countenance nor on the height of his stature” (ibid. 5:7). And when the youngest came God said to him, “Arise, anoint him, for this is he” (ibid. 5:12). If so, he who pursued after David was as though he pursued after God, and he who surrounded him to capture him as one who surrounded God, who is blessed. And because of this he says, Let it compass thee about, after the manner of the prophet (Zech. 2:12), who says: “for he that toucheth you is as one who toucheth the apple of his eye.” And when he says, And over it return Thou on high, it is as he has (just before) said, Arise and lift up Thyself. And it is all figurative, for when God forgives man's transgression, it is as though He should descend from His place of power and His habitation of judgment. And when He visits man's iniquity and judges him, then it is as though He should rise and lift Himself up and return on high to the place of judgment. And so it is said of the vengeance on Pharaoh (Exod. 15:1), “for He is highly exalted.”
@@ -2113,7 +2113,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:10:1)
 
 
-**יגמר נא רע רשעים** אמר: **שהרע**שחושבים ושעושים **הרשעים יגמר** אותם ויכלה אותם.
+**יגמר נא רע רשעים** אמר: **שהרע** שחושבים ושעושים **הרשעים יגמר** אותם ויכלה אותם.
 
 
 **Oh let the wickedness of the wicked bring to an end:** – He says: the wickedness which the wicked plan and do, may it bring them to an end and destroy them.
@@ -2135,7 +2135,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:10:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:10:3)
 
 
-**ובחן לבות וכליות אהים צדיק:**הוא שהוא **בחן לבות** ויודע מחשבות האדם הוא יודע הצדיקים והרשעים; כי הרבה בני אדם מראים עצמם טובים ואינם כן. והוא **אלהים צדיק** רצונו לומר: שופט בצדק ויתן לכל אחד כפי דבריו ומחשבותיו, כי הוא יודע הכל.
+**ובחן לבות וכליות אהים צדיק:** הוא שהוא **בחן לבות** ויודע מחשבות האדם הוא יודע הצדיקים והרשעים; כי הרבה בני אדם מראים עצמם טובים ואינם כן. והוא **אלהים צדיק** רצונו לומר: שופט בצדק ויתן לכל אחד כפי דבריו ומחשבותיו, כי הוא יודע הכל.
 
 
 **For it is the righteous God who trieth the hearts and reins:** – He who tries the hearts and knows the thoughts of man knows the righteous and the wicked; for many of the sons of men make a show of being good when they are not so. And He is a righteous God – he means One who judges with equity, and assigns to everyone according to his ways and his thoughts, for He knows all.
@@ -2163,7 +2163,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:12:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:12:1)
 
 
-**אלהים שופט צדיק** כמו: **שפטני יי' כצדקי**(למעלה פסוק ט) ופרושו: **אלהים שופט הצדיק**כצדקתו והרשע כרשעתו וזהו שאמר:
+**אלהים שופט צדיק** כמו: **שפטני יי' כצדקי** (למעלה פסוק ט) ופרושו: **אלהים שופט הצדיק** כצדקתו והרשע כרשעתו וזהו שאמר:
 
 
 **God is a righteous Judge:** – as (in the verse) Judge me, O Lord, according to my righteousness (supra, 5:9); and its interpretation (is): God judges the righteous according to his righteousness and the wicked according to his wickedness, and this is what he means when he says:
@@ -2188,7 +2188,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:13:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:13:1)
 
 
-**אם לא ישוב חרבו ילטוש** כבר פרשנוהו דבק למעלה. ואמר: **כי לא ישוב** מרשעתו**וחרבו ילטוש** להמיתני.
+**אם לא ישוב חרבו ילטוש** כבר פרשנוהו דבק למעלה. ואמר: **כי לא ישוב** מרשעתו **וחרבו ילטוש** להמיתני.
 
 
 **If he will not turn (and) whets his sword:** – We have already explained the meaning as depending upon (the clause) above. And he says: when he (the wicked man) will not turn and whets his sword to slay me.
@@ -2213,7 +2213,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:14:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/7:14:1)
 
 
-**ולו הכין כלי מות חציו לדלקים יפעל: לו ולדלקים**עמו אחרי **הכין ופעל חצים** וכלי מות להרגני. ויש מפרשים **ולו** כמו בעבורו, כלומר: בעבור נפשו: כלומר החצים שהכין **לו** לנפשו הם, כי הוא ימות בהם. **ודלקים,** כמו כי דלקת אחרי (בראשית לא לו).
+**ולו הכין כלי מות חציו לדלקים יפעל: לו ולדלקים** עמו אחרי **הכין ופעל חצים** וכלי מות להרגני. ויש מפרשים **ולו** כמו בעבורו, כלומר: בעבור נפשו: כלומר החצים שהכין **לו** לנפשו הם, כי הוא ימות בהם. **ודלקים,** כמו כי דלקת אחרי (בראשית לא לו).
 
 
 **He hath also prepared him the instruments of death; And arrows for the pursuers doth he provide:** – For himself and those that pursue with him after me he has prepared and provided arrows and instruments of death to kill me. And some explain ולו, for himself as equivalent to בעבורו (on his own account), meaning“ on account of his own life,” as though saying, the arrows which he has prepared him are against his own life, for he shall die by them. And דלקים (pursuers) is used as (in the text): “that thou hast so hotly pursued (דלקת) after me” (Gen. 31:36).
@@ -2419,7 +2419,7 @@ Behold I have taught you what to reply to them in this Psalm, and you can add of
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/8:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/8:5:1)
 
 
-**מה אנוש כי תזכרנו ובן אדם כי תפקדנו:** ו**מה אנוש** הוא הפך **מה אדיר שמך**, כי הוא להגדלה וזה להקטנה. אמר: **כי אראה שמיך והירח והכוכבים**, שהם בריאות גדולות ומשכילות: **מה אנוש** כי זכרת אותו ואצלת עליו מהוד המשכילים העליונים שאינם גוף; כי אף אותם שהם גופות אני רואה גודל גופם וערכם, כי האנוש כאין נגדם! ואמר: **מעשה אצבעתיך**, ואמר: **אשר כוננתה** להכחיש הכופרים האומרים שהעולם קדמון; לפיכך אמר **מעשה** ו**כוננתה** שאתה חדשת אותם כלם. ואמר: **אראה**על **שמיך**, ואם אין נראה לנו אלא הסמוך לנו, לפי שהם זה ממול זה עד השמיני שהוא גלגל המזלות, ולפי שהם מזהירים כלם כמו הדבר אשר בתוך כלי הזכוכית שהוא נראה מבחוץ. וכתה החכם רבי אברהם בן עזרא, זכרו לברכה: כי אמר **אצבעתיך**, כי האצבעות עשרה והגלגלים עשרה: שבעה רקיעים שבהם שבעה ככבי לכת, וגלגל המזלות, וגלגל התשיעי למעלה מגלגל המזלות, והעשירי כסא הכבוד. **מה אנוש כי תזכרנו ובן אדם כי תפקדנו** כפל ענין במלות שונות. או רצונו לומר: **כי תזכרנו**, כי זכרתו בבריאתו שהאצלת מהודך עליו. **ותפקדנו**, כל הימים אשר הוא חי תשגיח עליו ובמעשיו לתת לאיש כדרכיו.
+**מה אנוש כי תזכרנו ובן אדם כי תפקדנו:** ו**מה אנוש** הוא הפך **מה אדיר שמך**, כי הוא להגדלה וזה להקטנה. אמר: **כי אראה שמיך והירח והכוכבים**, שהם בריאות גדולות ומשכילות: **מה אנוש** כי זכרת אותו ואצלת עליו מהוד המשכילים העליונים שאינם גוף; כי אף אותם שהם גופות אני רואה גודל גופם וערכם, כי האנוש כאין נגדם! ואמר: **מעשה אצבעתיך**, ואמר: **אשר כוננתה** להכחיש הכופרים האומרים שהעולם קדמון; לפיכך אמר **מעשה** ו**כוננתה** שאתה חדשת אותם כלם. ואמר: **אראה** על **שמיך**, ואם אין נראה לנו אלא הסמוך לנו, לפי שהם זה ממול זה עד השמיני שהוא גלגל המזלות, ולפי שהם מזהירים כלם כמו הדבר אשר בתוך כלי הזכוכית שהוא נראה מבחוץ. וכתה החכם רבי אברהם בן עזרא, זכרו לברכה: כי אמר **אצבעתיך**, כי האצבעות עשרה והגלגלים עשרה: שבעה רקיעים שבהם שבעה ככבי לכת, וגלגל המזלות, וגלגל התשיעי למעלה מגלגל המזלות, והעשירי כסא הכבוד. **מה אנוש כי תזכרנו ובן אדם כי תפקדנו** כפל ענין במלות שונות. או רצונו לומר: **כי תזכרנו**, כי זכרתו בבריאתו שהאצלת מהודך עליו. **ותפקדנו**, כל הימים אשר הוא חי תשגיח עליו ובמעשיו לתת לאיש כדרכיו.
 
 
 **What is man, that Thou art mindful of him? And the son of man, that Thou visitest him?** – What is man! is the antithesis of How Excellent is Thy Name! for the latter expression is intended to magnify, but this to depreciate. He says, When I consider Thy heavens, the moon and the stars, great creations and intelligences as they are, (I exclaim) What is man! that Thou dost remember him and hast imparted to him some of the glory of the higher incorporeal intelligences; for even in the case of those that are corporeal I see their great bodily size and relative superiority, and that man is as nothing compared with them. And he says, the work of Thy fingers, and also which Thou hast ordained, to confute the scoffers who say the world is eternal; therefore he says work and Thou hast ordained, for Thou didst make them all new. And he says: I will consider of Thy heavens, although only the nearest is visible to us, because they are concentric up to the eighth, which is the sphere of the Zodiac, and because they are all transparent, as an object in a glass vessel which is visible from outside. And the learned Rabbi Abraham ben Ezra, of blessed memory, has written that the Psalmist says Thy fingers because the fingers are ten in number and the spheres are ten – seven firmaments containing the seven planets, the sphere of the Zodiac, the ninth sphere above that of the Zodiac, and the tenth the Throne of Glory. What is man that Thou art mindful of him? And the son of man that Thou visitest him? repeating the idea with a change of terms. Or he means to say by that Thou art mindful of him, that Thou didst remember him at his creation and didst impart to him some of Thy glory. And Thou visitest him – all the days of his life Thou watchest over him and his deeds to reward every man according to his ways.
@@ -2650,7 +2650,7 @@ And he says **And also beasts of the field:** – meaning the wild creatures of 
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/9:5:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/9:5:2)
 
 
-**ישבת לכסא ישבת בכסא**המשפט אתה שאתה **שופט צדק:** לקחת משפטך ממנו שהיה מחרף מערכות אלהים חיים. ולמ"ד **לכסא** במקום בי"ת וכן למ"ד לפניכם לחרב (ויקרא כו ז) כמו בחרב; הרגתי לפצעי (בראשית ד כג).
+**ישבת לכסא ישבת בכסא** המשפט אתה שאתה **שופט צדק:** לקחת משפטך ממנו שהיה מחרף מערכות אלהים חיים. ולמ"ד **לכסא** במקום בי"ת וכן למ"ד לפניכם לחרב (ויקרא כו ז) כמו בחרב; הרגתי לפצעי (בראשית ד כג).
 
 
 **Thou didst take Thy seat in the throne:** – Thou satest on the throne of judgment, Thou who art **A judge of righteousness,** – to exact Thy judgment from him who reviled the armies of the living God. The lamedh of לכסא is used in the place of beth. And so also lamedh is used in the phrase לחרב לפניכם, “(they shall fall) before you by the sword” (Lev. 26:7), where לחרב is equivalent to בחרב; (and again in the verse) “I have slain (a man) by my wounding” (לפצעי, Gen. 4:23).
@@ -2725,7 +2725,7 @@ And he says, **Thou hast rebuked the nations** – these being the Philistines. 
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/9:8:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/9:8:1)
 
 
-**ויהיה לעולם ישב** אלה ואלה יאבדו; **ויי'** **לעולם ישב**ושופט אלה אלה. וזהו שאמר:
+**ויהיה לעולם ישב** אלה ואלה יאבדו; **ויי' לעולם ישב** ושופט אלה אלה. וזהו שאמר:
 
 
 **But the Lord sitteth enthroned for ever:** – These every one may perish; but the Lord sitteth enthroned for ever, and judges these every one. And this is what he means when he says:
@@ -2750,7 +2750,7 @@ And he says, **Thou hast rebuked the nations** – these being the Philistines. 
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/9:9:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/9:9:1)
 
 
-**והוא ישפט תבל בצדק ידין לאמים במישרים: תבל** הוא ארצות הישוב. אמר: כמו שישפט משפטי **בצדק** כן הוא שופט בכל עת ובכל זמן האמות **בצדק** **ובמישרים**; וכשתגבר אמה על אמה הכל הוא משפט מאתו.
+**והוא ישפט תבל בצדק ידין לאמים במישרים: תבל** הוא ארצות הישוב. אמר: כמו שישפט משפטי **בצדק** כן הוא שופט בכל עת ובכל זמן האמות **בצדק ובמישרים**; וכשתגבר אמה על אמה הכל הוא משפט מאתו.
 
 
 **And He shall judge the world in righteousness, He shall minister judgment to the people in equity.** – תבל (world) is the inhabited part. He says: As He will judge my cause in righteousness, so He judges the peoples in righteousness and in equity always and at all times; and when one people prevails over another it is (equally) a judgment from Him.
@@ -2906,7 +2906,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/9:15:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/9:15:1)
 
 
-**למען אספרה**כשאנצל משונאי אספרה
+**למען אספרה** כשאנצל משונאי אספרה
 
 
 **That I may recount:** – so that, when I am delivered from those that hate me, I may recount
@@ -2978,7 +2978,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/9:17:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/9:17:3)
 
 
-**בפעל כפיו נוקש רשע** זה גלית, כי בחרבו נהרג. ומלת **נוקש**בצר"י כמו בפת"ח, והוא מבנין נפעל מענין מוקשים. ויש לפרש הנו"ן שורש, והוא פעל עומד מענין וינקשו מבקשי נפשי (תהלים לח יג); ונוקש ויקש ענין אחד.
+**בפעל כפיו נוקש רשע** זה גלית, כי בחרבו נהרג. ומלת **נוקש** בצר"י כמו בפת"ח, והוא מבנין נפעל מענין מוקשים. ויש לפרש הנו"ן שורש, והוא פעל עומד מענין וינקשו מבקשי נפשי (תהלים לח יג); ונוקש ויקש ענין אחד.
 
 
 **The wicked is snared in the work of his own hands:** This (wicked one) is Goliath, for with his own sword was he killed. And the word נוֹקֵשׁ (snared) is written (here) with sere equivalent to pathah, and is the niphal form with the same root-meaning as מוֹקְשִׁים, snares. It is possible also to explain the nun as radical, and then it is an intransitive verb, of which the meaning can be exemplified in the verse: “they that seek my life laid snares (וינקשו)” (Ps. 38:13). And נוקשׁ and יקשׁ have the same meaning.
@@ -3048,7 +3048,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/9:20:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/9:20:1)
 
 
-**קומה יהוה** **קומה** מלרע. ואמר: קומה, כמו שאמר הנשא; והכל דרך משל שיקום לשפוט הרשעים.
+**קומה יהוה קומה** מלרע. ואמר: קומה, כמו שאמר הנשא; והכל דרך משל שיקום לשפוט הרשעים.
 
 
 **Arise, O Lord:** קומה, Arise, with the accent milra. And he says: “Arise.” as he says, “Lift up Thyself”; and all is figurative, (calling to God) that He should rise up to judge the wicked.
@@ -3095,7 +3095,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/9:21:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/9:21:2)
 
 
-**ידעו גוים אנוש המה סלה: ידעו**שהם **אנושים** ואין להם כח כנגד האל; כי **אנוש** נגזר מענין אנוש לשברך (ירמיהו ל יב).
+**ידעו גוים אנוש המה סלה: ידעו** שהם **אנושים** ואין להם כח כנגד האל; כי **אנוש** נגזר מענין אנוש לשברך (ירמיהו ל יב).
 
 
 **Let the nations know themselves to be but mortal. Selah:** – Let them know that they are mortal (men, אנושׁים) and have not strength as against God, for the sense of אנושׁ is derived from that (of אָנוּשׁ in the passage) (Jer. 30:12): “it is ill (אנושׁ) with thy bruise.”
@@ -3112,7 +3112,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:1:1)
 
 
-**למה יהוה תעמד ברחוק** המזמור הזה לא אמרו דוד על ענין אחד מיוחד, אלא תפלה היא שיתפלל בה כל אדם שהוא בצרה מאויבו. וספר בו דרכי הרשע בעשקו העני ואשר אין לו כח להנצל ממנו. ולפי שברוב לא יעשה העושק בפרהסיא ספר עשק עשק הרשע שיעשוק העני במארב ובמסתר, ואין לו דרך להשמר ממנו אלא על יי' עיניו. וספר מעשי הרשע ביחיד וברבים, כי הרשע הוא אחד ועוזריו הם רבים. וכלל בו גם כן העושר שעתידין אמות העולם לעשוק את ישראל בארצם; לפיכך אמר: **אבדו גוים מארצו** (טז). ואמר: **לערץ אנוש מן הארץ**(יח)**.**אמר: **למה יי' תעמד ברחוק?** כי כשתבוא העזרה מאתו לעני ולצועק כאלו הוא קרוב אליו ועוזרו, כמו שאמר (דברים ד ז) אשר לו אלהים קרבים אליו; ואמר (תהלים קמה יח): קרוב יי' לכל קראיו; וכשהאויב מתגבר כאלו האל ברחוק ומעלים עיניו מן העני, לפיכך אמר: **למה יי' תעמד ברחוק**. ובי"ת **ברחוק** עומד במקום שנים, רצוני לומר: במקום רחוק.
+**למה יהוה תעמד ברחוק** המזמור הזה לא אמרו דוד על ענין אחד מיוחד, אלא תפלה היא שיתפלל בה כל אדם שהוא בצרה מאויבו. וספר בו דרכי הרשע בעשקו העני ואשר אין לו כח להנצל ממנו. ולפי שברוב לא יעשה העושק בפרהסיא ספר עשק עשק הרשע שיעשוק העני במארב ובמסתר, ואין לו דרך להשמר ממנו אלא על יי' עיניו. וספר מעשי הרשע ביחיד וברבים, כי הרשע הוא אחד ועוזריו הם רבים. וכלל בו גם כן העושר שעתידין אמות העולם לעשוק את ישראל בארצם; לפיכך אמר: **אבדו גוים מארצו** (טז). ואמר: **לערץ אנוש מן הארץ** (יח)**.** אמר: **למה יי' תעמד ברחוק?** כי כשתבוא העזרה מאתו לעני ולצועק כאלו הוא קרוב אליו ועוזרו, כמו שאמר (דברים ד ז) אשר לו אלהים קרבים אליו; ואמר (תהלים קמה יח): קרוב יי' לכל קראיו; וכשהאויב מתגבר כאלו האל ברחוק ומעלים עיניו מן העני, לפיכך אמר: **למה יי' תעמד ברחוק**. ובי"ת **ברחוק** עומד במקום שנים, רצוני לומר: במקום רחוק.
 
 
 **Why standest Thou afar, O Lord?** – David did not utter this Psalm of any one particular occasion; it is rather a prayer which anyone who is in trouble by reason of an enemy might use. In it he tells of the ways of the wicked in his persecution of the poor and him who is helpless to escape him. And because usually the persecutor does not act openly, he tells of the persecution by the wicked, how he oppresses the poor by means of ambush and secret place; and that (the poor) has no means of safeguarding himself from him but (in turning) his eyes upon the Lord. And he tells of the deeds of the wicked individually and generally, for the wicked is one and his helpers many. And he includes in the Psalm likewise (a reference to) the persecution with which the nations of the world would persecute Israel in their land; therefore he says (5:16), the heathen are perished out of his land. And he says: that mortal man (shall no longer) oppress (5:18). He says: Why standest Thou afar, O Lord? For when help comes from Him to the poor and to him that crieth, it is as if He were nigh and helping him, as it says (Deut. 4:7): “that hath a God so nigh unto them”; and it says (Ps. 145:18): “The Lord is nigh unto all them that call upon Him”; and when the enemy prevails it is as if God were far away, and hiding His eyes from the poor – therefore he says: Why standest Thou afar, O Lord? And the beth of ברחוק stands really for two words; I mean רחוק במקום, “in a place afar.”
@@ -3281,7 +3281,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:5:5](https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:5:5)
 
 
-**יפיח בהם:**כמו נפיחת הפה הם לפניו. או הוא מענין פח ומוקש, כלומר שישים בהם פח ללכדם. וכן יפיחו קריה (משלי כט ח).
+**יפיח בהם:** כמו נפיחת הפה הם לפניו. או הוא מענין פח ומוקש, כלומר שישים בהם פח ללכדם. וכן יפיחו קריה (משלי כט ח).
 
 
 **he puffeth at them:** – They are as a puff of breath before him. Or it (יפיח) may be interpreted from the meaning (of פח) a trap and a snare: as if to say that he sets a trap among them to take them. And so “they bring a city into a snare (יפיחו)” (Prov. 29:8).
@@ -3306,7 +3306,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:6:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:6:2)
 
 
-**לדר ודר אשר לא ברע: לדר ודר**אחיה כי **לא** אהיה ולא אראה **ברע**; לפיכך אחיה זמן רב.
+**לדר ודר אשר לא ברע: לדר ודר** אחיה כי **לא** אהיה ולא אראה **ברע**; לפיכך אחיה זמן רב.
 
 
 **generation after generation not be in adversity:** – For generation after generation shall I live, for I shall not be in, nor see, adversity; therefore I shall live a long time.
@@ -3331,7 +3331,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:7:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:7:2)
 
 
-**תחת לשונו עמל ואון:** כשישבע בלשונו, **תחת לשונו** יש **עמל ואון**. והלב הוא **תחת**הלשון שהוא נסתר מהנגלה בלשון; וכן ורומם תחת לשוני (תהלים סו יז) הוא אומר על הלב. **ומלא** אינו אומר אלא פעל: כמו וכבוד יי' מלא את המשכן (שמות מ לד). מר: שהוא ממלא פיו **באלה**כדי שיאמין אדם בו, ומשקר בו.
+**תחת לשונו עמל ואון:** כשישבע בלשונו, **תחת לשונו** יש **עמל ואון**. והלב הוא **תחת** הלשון שהוא נסתר מהנגלה בלשון; וכן ורומם תחת לשוני (תהלים סו יז) הוא אומר על הלב. **ומלא** אינו אומר אלא פעל: כמו וכבוד יי' מלא את המשכן (שמות מ לד). מר: שהוא ממלא פיו **באלה** כדי שיאמין אדם בו, ומשקר בו.
 
 
 **Under his tongue is mischief and iniquity:** – When he takes an oath with his tongue, under his tongue is mischief and iniquity. The heart is under the tongue, hidden from what is revealed by the tongue. So also (in the verse) “high praise was under my tongue” (Ps. 66:17); he (the Psalmist) is speaking of the heart. And מלא (full) is not an adjective, but a verb, as: “and the glory of the Lord filled (מלא) the tabernacle” (Exod. 40:34). He says: he fills his mouth with swearing so that a man may trust him, and then he plays him false.
@@ -3345,7 +3345,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:8:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:8:1)
 
 
-**ישב במארב חצרים חצרים**הם ערי הפרזות שהן על הדרכים: כמו ובנתיה וחצריה (יהושע טו מה); חצרים תשב קדר (ישעיהו מב יא). על דרך: פרזות תשב ירושלם (זכריה ב ה).
+**ישב במארב חצרים חצרים** הם ערי הפרזות שהן על הדרכים: כמו ובנתיה וחצריה (יהושע טו מה); חצרים תשב קדר (ישעיהו מב יא). על דרך: פרזות תשב ירושלם (זכריה ב ה).
 
 
 **He sitteth in the places of ambush of the villages:** – The villages are the open towns which are upon the highways: as “her towns (lit. her daughters) and her villages” (Jos. 15:45); “the villages that Kedar doth inhabit” (Is. 42:11). Similarly we find (Zech. 2:8) “Jerusalem shall dwell as open regions.”
@@ -3395,7 +3395,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:10:1)
 
 
-**ודכה ¹ישח ודכה**כתיב בוא"ו וקרי ביו"ד, והוא"ו והיו"ד מתחלפין. אמר: כי עוד בענין אחר הוא דרך הרשע לתפוש העניים. יעשה עצמו **דכא ושח**. הוא וחבורתו יעשו עצמם חולים ומדוכאים כדי שלא ישמרו בני אדם מהם ויצאו עמהם בחבורה בדרך; וכשהם רחוקים מן הישוב מראים להם כחם ועצמם ותופשים אותם, וזה:
+**ודכה ¹ישח ודכה** כתיב בוא"ו וקרי ביו"ד, והוא"ו והיו"ד מתחלפין. אמר: כי עוד בענין אחר הוא דרך הרשע לתפוש העניים. יעשה עצמו **דכא ושח**. הוא וחבורתו יעשו עצמם חולים ומדוכאים כדי שלא ישמרו בני אדם מהם ויצאו עמהם בחבורה בדרך; וכשהם רחוקים מן הישוב מראים להם כחם ועצמם ותופשים אותם, וזה:
 
 footnotes:
 ¹ ידכה קרי.
@@ -3465,7 +3465,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:13:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:13:1)
 
 
-**על מה נאץ רשע אלהים אמר בלבו לא תדרש:**כי על מה הוא **מנאץ** אותך? אלא לפי ש**אמר בלבו**כי **לא תדרוש** ולא משגיח מה שהוא אומר ועושה.
+**על מה נאץ רשע אלהים אמר בלבו לא תדרש:** כי על מה הוא **מנאץ** אותך? אלא לפי ש**אמר בלבו** כי **לא תדרוש** ולא משגיח מה שהוא אומר ועושה.
 
 
 **Wherefore doth the wicked contemn God, (And) say in his heart, Thou wilt not require?** – For why is he despising Thee? Only because he says in his heart that Thou wilt not require, nor regard what he says and does.
@@ -3490,7 +3490,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:14:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:14:2)
 
 
-**כי אתה**בודאי
+**כי אתה** בודאי
 
 
 **For Thou** – assuredly
@@ -3501,7 +3501,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:14:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:14:3)
 
 
-**עמל וכעס תביט העמל והכעס**שעושה הרשע לעניים **תביטהו אתה.**
+**עמל וכעס תביט העמל והכעס** שעושה הרשע לעניים **תביטהו אתה.**
 
 
 **beholdest mischief and spite:** – The mischief and spite which the wicked exhibits towards the poor, Thou beholdest it.
@@ -3534,7 +3534,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:14:6](https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:14:6)
 
 
-**יתום אתה היית עוזר:**שהיית **עוזר**ה**יתום** ומי שאין לו כח, לפיכך הוא מיחל לך ועוזב דינו **עליך**. ו**חלכה** הה"א נוספת כמו שפרשנו (למעלה ח)
+**יתום אתה היית עוזר:** שהיית **עוזר** ה**יתום** ומי שאין לו כח, לפיכך הוא מיחל לך ועוזב דינו **עליך**. ו**חלכה** הה"א נוספת כמו שפרשנו (למעלה ח)
 
 
 **Thou hast been the helper of the fatherless:** – for Thou hast been the helper of the fatherless and the weak, therefore he waits for Thee and leaves his cause to Thee. And in חלכה the he is added, as we have (already) explained (supra, 5:8).
@@ -3548,7 +3548,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:15:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:15:1)
 
 
-**שבור זרוע רשע שבור זרועו**ותקפו
+**שבור זרוע רשע שבור זרועו** ותקפו
 
 
 **Break Thou the arm of the wicked:** – Break his arm and his strength.
@@ -3573,7 +3573,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:16:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:16:1)
 
 
-**יהוה מלך עולם ועד** כשתעשה משפט ברשעים העושקים ישראל בגלות אז תהיה **מלך עולם ועד**ואין מורה את פיך כמו שאמר (זכריה יד ט): והיה יי' למלך על כל הארץ; ואז
+**יהוה מלך עולם ועד** כשתעשה משפט ברשעים העושקים ישראל בגלות אז תהיה **מלך עולם ועד** ואין מורה את פיך כמו שאמר (זכריה יד ט): והיה יי' למלך על כל הארץ; ואז
 
 
 **The Lord is King for ever and ever:** – When Thou shalt execute judgment upon the wicked who oppress Israel in exile, then Thou shalt be King for ever and ever and none shall rebel against Thy word, as it says (Zech. 14:9), “And the Lord shall be King over all the earth ”; and then
@@ -3598,7 +3598,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:17:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:17:1)
 
 
-**תאות ענוים שמעת יהוה שמעת**כמו תשמע, ופרושו: **שמעת** תפלתם **כתאותם**. או פרושו: **שמעת תאותם** קודם שיוציאוה מפיהם, כמו שאמר (ישעיהו סה כד): והיה טרם יקרא ואני אעשה וגומר.
+**תאות ענוים שמעת יהוה שמעת** כמו תשמע, ופרושו: **שמעת** תפלתם **כתאותם**. או פרושו: **שמעת תאותם** קודם שיוציאוה מפיהם, כמו שאמר (ישעיהו סה כד): והיה טרם יקרא ואני אעשה וגומר.
 
 
 **Lord, Thou hast heard the desire of the meek:** – Thou hast heard is equivalent (here) to “Thou wilt hear,” and its interpretation (is) Thou hast heard their prayer according to their desire. Or its interpretation is: Thou didst hear their desire before they gave it expression, as it says (Is. 65:24): “And it shall come to pass that, before they call, I will answer”; and so on.
@@ -3634,7 +3634,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:18:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/10:18:1)
 
 
-**לשפט יתום ודך**ומה היה תפלתם? **לשפט יתום ודך.** ופרושו: לקחת משפטם מיד עושקיהם.
+**לשפט יתום ודך** ומה היה תפלתם? **לשפט יתום ודך.** ופרושו: לקחת משפטם מיד עושקיהם.
 
 
 **To judge the fatherless and the downtrodden:** – And what was their prayer? (For Thee) to judge the fatherless and downtrodden. And its interpretation is: to exact their judgment from their oppressors. For
@@ -3673,7 +3673,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:1:1)
 
 
-**למנצח לדוד ביהוה חסיתי איך תאמרו לנפשי נודו** **נודו** כתיב **ונודי** קרי. הכתיב כנגד הגוף והנפש, כלומר: כי אמרו שונאיו עליו, כי גופו יאבד, שימית אותו שאול, ונפשו גם כן, שהיו אומרים עליו שהוא רשע, ונפשו תאבד ותנוד, על דרך יקלענה בתוך כף הקלע (שמואל א כה כט); וקרי הוא על נפשו, כי היא המנהגת הגוף.
+**למנצח לדוד ביהוה חסיתי איך תאמרו לנפשי נודו נודו** כתיב **ונודי** קרי. הכתיב כנגד הגוף והנפש, כלומר: כי אמרו שונאיו עליו, כי גופו יאבד, שימית אותו שאול, ונפשו גם כן, שהיו אומרים עליו שהוא רשע, ונפשו תאבד ותנוד, על דרך יקלענה בתוך כף הקלע (שמואל א כה כט); וקרי הוא על נפשו, כי היא המנהגת הגוף.
 
 
 ###### Radak on Psalms 11:1:2
@@ -3681,7 +3681,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:1:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:1:2)
 
 
-**הרכם**איך תאמרו לה **שתנוד מהרכם** שבאה להמלט שם **בהר שלכם**? ו**הרכם** כמו מהרכם. וכן אלחנן בן דודו בית לחם (שם ב כג כד) כמו מבית לחם; עד יקם גוי איביו (יהושע י יג) כמו מאויביו. ואמר זה כנגד אויביו המגידים לשאול מקומו שהיה חושב להמלט באותו המקום, והם היו מגלים לשאול כמו שאמר ויגד לשאול כי בא דוד קעילה (שמואל א כג ז). ופרוש
+**הרכם** איך תאמרו לה **שתנוד מהרכם** שבאה להמלט שם **בהר שלכם**? ו**הרכם** כמו מהרכם. וכן אלחנן בן דודו בית לחם (שם ב כג כד) כמו מבית לחם; עד יקם גוי איביו (יהושע י יג) כמו מאויביו. ואמר זה כנגד אויביו המגידים לשאול מקומו שהיה חושב להמלט באותו המקום, והם היו מגלים לשאול כמו שאמר ויגד לשאול כי בא דוד קעילה (שמואל א כג ז). ופרוש
 
 
 ###### Radak on Psalms 11:1:3
@@ -3689,7 +3689,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:1:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:1:3)
 
 
-**צפור: כצפור הנודדת** מקן אל קן **ומהר**אל **הר**. וחסר כ"ף השמוש, כמו גור אריה יהודה (בראשית מט ט); יששכר חמר גרם (שם יד) והדומים להם. ואמר דוד כנגד השונאים המגלים אותו: **ביי' חסיתי** מכל מקום. אף על פי שאני בורח **ביי' חסיתי** שיושיעני; אבל אתם איך **תאמרו לנפשי שתנוד?**
+**צפור: כצפור הנודדת** מקן אל קן **ומהר** אל **הר**. וחסר כ"ף השמוש, כמו גור אריה יהודה (בראשית מט ט); יששכר חמר גרם (שם יד) והדומים להם. ואמר דוד כנגד השונאים המגלים אותו: **ביי' חסיתי** מכל מקום. אף על פי שאני בורח **ביי' חסיתי** שיושיעני; אבל אתם איך **תאמרו לנפשי שתנוד?**
 
 
 
@@ -3700,7 +3700,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:2:1)
 
 
-**כי הנה הרשעים ידרכון קשת**כמו שאתם מגלים עלי כן יגלו עלי האחרים שתנוס אליהם כי כן דרך הרשעים לדרוך **קשת**
+**כי הנה הרשעים ידרכון קשת** כמו שאתם מגלים עלי כן יגלו עלי האחרים שתנוס אליהם כי כן דרך הרשעים לדרוך **קשת**
 
 
 ###### Radak on Psalms 11:2:2
@@ -3708,7 +3708,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:2:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:2:2)
 
 
-**כוננו חצם על יתר** ולכונן**חצם על יתר**ה**קשת**.
+**כוננו חצם על יתר** ולכונן **חצם על יתר** ה**קשת**.
 
 
 ###### Radak on Psalms 11:2:3
@@ -3724,7 +3724,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:2:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:2:4)
 
 
-**לישרי לב:** כמוני היום שאין בי עון. ואמר **לירות** ואינם יורים, כי אינם מועילים מעשיהם ומחשבותם כי **ביי' חסיתי**. והדרש (בקצת שנוי לשון שוחר טוב במקומו) מפרש הענין הזה על ישראל. בשעה שגלו ישראל היו אמות העולם שמחים עליהם להגלותם ממקומם. **נודי** אין כתיב כאן אלא **נודו** כלפי מעלה וכלפי מטה. כלפי מעלה: כצפור נודדת מקנה כן איש נודד ממקומו (משלי כז ח); ואין איש אלא הקדוש ברוך הוא, שנאמר (שמות טו ג) יי' איש מלחמה, ואין מקומו אלא בית המקדש שנאמר (תהלים קלב יד) זאת מנוחתי עדי עד. כלפי מטה: ישראל. **כי הנה הרשעים, ידרכון קשת כוננו חצם על יתר.** ר' ברכיה בשם רבי אבא אמר: זה שבנא ויואח. מה עשו? כתבו אגרת והכוה בחץ ופשטוה לסנחריב בעד החלון, וכתוב בה: כל ישראל מבקשים להשלים לך; וישעיה וחזקיה אין מניחים אותם. **לירות במו אופל לישרי לב**לשבר שני **ישרי לב** חזקיה וישעיה.
+**לישרי לב:** כמוני היום שאין בי עון. ואמר **לירות** ואינם יורים, כי אינם מועילים מעשיהם ומחשבותם כי **ביי' חסיתי**. והדרש (בקצת שנוי לשון שוחר טוב במקומו) מפרש הענין הזה על ישראל. בשעה שגלו ישראל היו אמות העולם שמחים עליהם להגלותם ממקומם. **נודי** אין כתיב כאן אלא **נודו** כלפי מעלה וכלפי מטה. כלפי מעלה: כצפור נודדת מקנה כן איש נודד ממקומו (משלי כז ח); ואין איש אלא הקדוש ברוך הוא, שנאמר (שמות טו ג) יי' איש מלחמה, ואין מקומו אלא בית המקדש שנאמר (תהלים קלב יד) זאת מנוחתי עדי עד. כלפי מטה: ישראל. **כי הנה הרשעים, ידרכון קשת כוננו חצם על יתר.** ר' ברכיה בשם רבי אבא אמר: זה שבנא ויואח. מה עשו? כתבו אגרת והכוה בחץ ופשטוה לסנחריב בעד החלון, וכתוב בה: כל ישראל מבקשים להשלים לך; וישעיה וחזקיה אין מניחים אותם. **לירות במו אופל לישרי לב** לשבר שני **ישרי לב** חזקיה וישעיה.
 
 
 
@@ -3735,7 +3735,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:3:1)
 
 
-**כי השתות יהרסון**מה אם הצדיקים שהשתיתו עולמך, ומה אבן שתיה שממנה הושתת העולם עמדו הרשעים ופגרו אותה
+**כי השתות יהרסון** מה אם הצדיקים שהשתיתו עולמך, ומה אבן שתיה שממנה הושתת העולם עמדו הרשעים ופגרו אותה
 
 
 ###### Radak on Psalms 11:3:2
@@ -3754,7 +3754,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:4:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:4:1)
 
 
-**יהוה בהיכל קדשו היכל קדשו**הם השמים.
+**יהוה בהיכל קדשו היכל קדשו** הם השמים.
 
 
 ###### Radak on Psalms 11:4:2
@@ -3770,7 +3770,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:4:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:4:3)
 
 
-**עיניו יחזו עפעפיו יבחנו בני אדם:**על דרך כי רם יי' ושפל יראה (תהלים קלח ו) ויגמול לצדיק ולרשע לכל אחד ואחד כפי מעשיו.
+**עיניו יחזו עפעפיו יבחנו בני אדם:** על דרך כי רם יי' ושפל יראה (תהלים קלח ו) ויגמול לצדיק ולרשע לכל אחד ואחד כפי מעשיו.
 
 
 
@@ -3789,7 +3789,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:5:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:5:2)
 
 
-**ורשע ואהב חמס שנאה נפשו:**אבל **הרשע ואהב חמס שנאה נפשו** מלהוכיח, כי לא יקבל תוכחות עד בא עתו ויאבידנו מן העולם. וזהו שאמר:
+**ורשע ואהב חמס שנאה נפשו:** אבל **הרשע ואהב חמס שנאה נפשו** מלהוכיח, כי לא יקבל תוכחות עד בא עתו ויאבידנו מן העולם. וזהו שאמר:
 
 
 
@@ -3808,7 +3808,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:6:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:6:2)
 
 
-**אש וגפרית ורוח זלעפות זלעפות**הזי"ן בחיר"ק והעי"ן בקמ"ץ מן זלעפה אחזתני (תהלים קיט נג): ענין רעדה, או ענין שרפה.
+**אש וגפרית ורוח זלעפות זלעפות** הזי"ן בחיר"ק והעי"ן בקמ"ץ מן זלעפה אחזתני (תהלים קיט נג): ענין רעדה, או ענין שרפה.
 
 
 ###### Radak on Psalms 11:6:3
@@ -3827,7 +3827,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:7:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:7:1)
 
 
-**כי צדיק יהוה צדקות אהב צדקות**איש **צדקות** כמו ואני תפלה (שם קט ד)
+**כי צדיק יהוה צדקות אהב צדקות** איש **צדקות** כמו ואני תפלה (שם קט ד)
 
 
 ###### Radak on Psalms 11:7:2
@@ -3835,7 +3835,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:7:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/11:7:2)
 
 
-**ישר יחזו פנימו:** ואיש **ישר יחזו** פניו על דרך ופניתי אליכם (ויקרא כו ט). **פנימו** כמו פניו; וכן כי יסכן עלימו משכיל (איוב כב ב) כמו עליו. או פרוש **ישר יחזו פנימו:** על דרך אני בצדק אחזה פניך (תהלים יז טו). או פרוש **פנימו:** פניהם כמשמעו, כי מ"ם וא"ו לשון רבים. ופרושו: כי **פני** הצדיקים **יחזו**האל שהוא **ישר**. ובדרש (שוחר טוב בשנוי קצת): לא היה לו לומר אלא **ישרים יחזו** פניו, או **ישר**יחזה פניו: מהו **ישר יחזו פנימו**? אלא **לישרו**של עולם **יחזו פניהם** של **ישרים**.
+**ישר יחזו פנימו:** ואיש **ישר יחזו** פניו על דרך ופניתי אליכם (ויקרא כו ט). **פנימו** כמו פניו; וכן כי יסכן עלימו משכיל (איוב כב ב) כמו עליו. או פרוש **ישר יחזו פנימו:** על דרך אני בצדק אחזה פניך (תהלים יז טו). או פרוש **פנימו:** פניהם כמשמעו, כי מ"ם וא"ו לשון רבים. ופרושו: כי **פני** הצדיקים **יחזו** האל שהוא **ישר**. ובדרש (שוחר טוב בשנוי קצת): לא היה לו לומר אלא **ישרים יחזו** פניו, או **ישר** יחזה פניו: מהו **ישר יחזו פנימו**? אלא **לישרו** של עולם **יחזו פניהם** של **ישרים**.
 
 
 
@@ -3849,7 +3849,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/12:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/12:1:1)
 
 
-**למנצח על השמינית מזמור לדוד:** כבר פרשתי טעם **על השמינית**(תהלים ד); וזה המזמור נאמר ברוח הקדש על העתיד על דור שהיו מתגברים הרשעים על העניים ואמר:
+**למנצח על השמינית מזמור לדוד:** כבר פרשתי טעם **על השמינית** (תהלים ד); וזה המזמור נאמר ברוח הקדש על העתיד על דור שהיו מתגברים הרשעים על העניים ואמר:
 
 
 
@@ -3860,7 +3860,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/12:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/12:2:1)
 
 
-**הושיעה יהוה כי גמר חסיד כי פסו אמונים מבני אדם:**כלומר: **החסידים**ואנשי **האמונה גמרו ופסו**, ורוב אנשי הדור הזה הם רשעים, ויערימו סוד על העניים והחלושים; לפיכך צריך תשועת יי' להושיעם מידם.
+**הושיעה יהוה כי גמר חסיד כי פסו אמונים מבני אדם:** כלומר: **החסידים** ואנשי **האמונה גמרו ופסו**, ורוב אנשי הדור הזה הם רשעים, ויערימו סוד על העניים והחלושים; לפיכך צריך תשועת יי' להושיעם מידם.
 
 
 
@@ -3887,7 +3887,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/12:3:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/12:3:3)
 
 
-**בלב ולב ידברו:** שמראים עצמם בדבריהם **בלב**אחד לטובה, **ולבם** לרעה.
+**בלב ולב ידברו:** שמראים עצמם בדבריהם **בלב** אחד לטובה, **ולבם** לרעה.
 
 
 
@@ -3906,7 +3906,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/12:4:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/12:4:2)
 
 
-**לשון מדברת גדלות:** **גדלות:** דברות **גדולות**, או גבוהות; וכן כעדר הקצובות (שיר ד ב); מאכלו בראה (חבקוק א טז), והדומים להם.
+**לשון מדברת גדלות: גדלות:** דברות **גדולות**, או גבוהות; וכן כעדר הקצובות (שיר ד ב); מאכלו בראה (חבקוק א טז), והדומים להם.
 
 
 
@@ -3917,7 +3917,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/12:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/12:5:1)
 
 
-**אשר אמרו לשננו נגביר שפתינו אתנו מי אדון לנו: ללשננו**בעבור לשננו, כמו אמרי לי אחי הוא (בראשית כ יג).
+**אשר אמרו לשננו נגביר שפתינו אתנו מי אדון לנו: ללשננו** בעבור לשננו, כמו אמרי לי אחי הוא (בראשית כ יג).
 
 
 
@@ -3944,7 +3944,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/12:6:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/12:6:3)
 
 
-**עתה אקום יאמר יהוה**להושיעם; ו**יאמר יי'**הוא דרך נבואה
+**עתה אקום יאמר יהוה** להושיעם; ו**יאמר יי'** הוא דרך נבואה
 
 
 ###### Radak on Psalms 12:6:4
@@ -3952,7 +3952,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/12:6:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/12:6:4)
 
 
-**אשית בישע יפיח לו: אשית**העניים **בישע**מאשר **יפיח** להם, כלומר: אושיעם מאשר יציבו להם פחים ללכדם; וכן יפיחו קריה (משלי כט ח) יציבו פח.
+**אשית בישע יפיח לו: אשית** העניים **בישע** מאשר **יפיח** להם, כלומר: אושיעם מאשר יציבו להם פחים ללכדם; וכן יפיחו קריה (משלי כט ח) יציבו פח.
 
 
 
@@ -3971,7 +3971,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/12:7:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/12:7:2)
 
 
-**כסף צרוף בעליל לארץ** ו**ככסף**שהוא
+**כסף צרוף בעליל לארץ** ו**ככסף** שהוא
 
 
 ###### Radak on Psalms 12:7:3
@@ -4066,7 +4066,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/13:2:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/13:2:2)
 
 
-**עד אנה תסתיר את פניך ממני:** או יודע אתה בעניי ו**תסתיר פניך ממני**, שלא תרצה לפנות אלי. ובדרש (שוחר טוב בשנויים): זה הוא שאמר הכתוב (זכריה ז יג) ויהי כאשר קרא ולא שמעו כן יקראו ולא אשמע. אמר רבי יצחק: מדה כנגד מדה. אמר הקדוש ברוך הוא לפי שאמרתי ארבע פעמים עד אנה: עד אנה מאנתם (שמות טז כח); עד אנה ינאצני (במדבר יד יא); ועד אנה לא יאמינו בי (שם); עד מתי לעדה הראה הזאת (שם כז): כך אני עתיד למסור אתכם ביד ארבע מלכיות, ואתם תצעקו לפני ארבע פעמים: **עד אנה יי' תשכחני נצח**בבבל; **עד אנה תסתיר את פניך ממני** במדי; **עד אנה אשית עצות בנפשי**(למטה ג) ביון; **עד אנה ירום איבי עלי**(שם), באדום.
+**עד אנה תסתיר את פניך ממני:** או יודע אתה בעניי ו**תסתיר פניך ממני**, שלא תרצה לפנות אלי. ובדרש (שוחר טוב בשנויים): זה הוא שאמר הכתוב (זכריה ז יג) ויהי כאשר קרא ולא שמעו כן יקראו ולא אשמע. אמר רבי יצחק: מדה כנגד מדה. אמר הקדוש ברוך הוא לפי שאמרתי ארבע פעמים עד אנה: עד אנה מאנתם (שמות טז כח); עד אנה ינאצני (במדבר יד יא); ועד אנה לא יאמינו בי (שם); עד מתי לעדה הראה הזאת (שם כז): כך אני עתיד למסור אתכם ביד ארבע מלכיות, ואתם תצעקו לפני ארבע פעמים: **עד אנה יי' תשכחני נצח** בבבל; **עד אנה תסתיר את פניך ממני** במדי; **עד אנה אשית עצות בנפשי** (למטה ג) ביון; **עד אנה ירום איבי עלי** (שם), באדום.
 
 
 
@@ -4077,7 +4077,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/13:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/13:3:1)
 
 
-**עד אנה אשית עד אנה**אצטרך **להשית**
+**עד אנה אשית עד אנה** אצטרך **להשית**
 
 
 ###### Radak on Psalms 13:3:2
@@ -4101,7 +4101,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/13:3:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/13:3:4)
 
 
-**עד אנה ירום איבי עלי:**שהוא מושל בי?
+**עד אנה ירום איבי עלי:** שהוא מושל בי?
 
 
 
@@ -4112,7 +4112,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/13:4:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/13:4:1)
 
 
-**הביטה ענני יהוה אלהי** כנגד מה שאמר: **תסתיר את פניך ממני** אמר: **הביטה ענני יי' אלהי**; אתה **יי'** והיכלת בידך להושיעני, ואתה **אלהי**ושופט משפטי מיד **איבי**.
+**הביטה ענני יהוה אלהי** כנגד מה שאמר: **תסתיר את פניך ממני** אמר: **הביטה ענני יי' אלהי**; אתה **יי'** והיכלת בידך להושיעני, ואתה **אלהי** ושופט משפטי מיד **איבי**.
 
 
 ###### Radak on Psalms 13:4:2
@@ -4120,7 +4120,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/13:4:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/13:4:2)
 
 
-**האירה עיני פן אישן המות:** כי אני בחשכה בתרדמת הגלות והצרות, וקודם ש**אישן** שנת **המות ענני**ו**האירה עיני.**
+**האירה עיני פן אישן המות:** כי אני בחשכה בתרדמת הגלות והצרות, וקודם ש**אישן** שנת **המות ענני** ו**האירה עיני.**
 
 
 
@@ -4155,7 +4155,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/13:5:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/13:5:4)
 
 
-**כי גמל עלי:** ולא ישנתי שנת **המות.** ובדרש (שוחר טוב): כנגד ארבע צעקות ארבע נחמות: **ואני בחסדך בטחתי** בבבל; **יגל לבי בישועתך** במדי; **אשירה ליי'**ביון; **כי גמל עלי** באדום.
+**כי גמל עלי:** ולא ישנתי שנת **המות.** ובדרש (שוחר טוב): כנגד ארבע צעקות ארבע נחמות: **ואני בחסדך בטחתי** בבבל; **יגל לבי בישועתך** במדי; **אשירה ליי'** ביון; **כי גמל עלי** באדום.
 
 
 
@@ -4169,7 +4169,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:1:1)
 
 
-**למנצח לדוד**זה המזמור גם כן הוא על לשון הגלות.
+**למנצח לדוד** זה המזמור גם כן הוא על לשון הגלות.
 
 
 ###### Radak on Psalms 14:1:2
@@ -4177,7 +4177,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:1:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:1:2)
 
 
-**אמר נבל בלבו אין אלהים נבל**הוא מלך האמות שישראל בידן, וחושב **בלבו** בהרעו לישראל ובנגשו אותם, כי **אין אלהים**ואין שופט ודין בעולם לשלם לאיש כמעשהו.
+**אמר נבל בלבו אין אלהים נבל** הוא מלך האמות שישראל בידן, וחושב **בלבו** בהרעו לישראל ובנגשו אותם, כי **אין אלהים** ואין שופט ודין בעולם לשלם לאיש כמעשהו.
 
 
 ###### Radak on Psalms 14:1:3
@@ -4201,7 +4201,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:1:5](https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:1:5)
 
 
-**אין עשה טוב: אין**בהם אחד שי**עשה טוב** אלא כלם **השחיתו** מעשיהם, וכל מעשיהם הם לרעה, כי חשבו כי אין רואה יי'.
+**אין עשה טוב: אין** בהם אחד שי**עשה טוב** אלא כלם **השחיתו** מעשיהם, וכל מעשיהם הם לרעה, כי חשבו כי אין רואה יי'.
 
 
 
@@ -4212,7 +4212,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:2:1)
 
 
-**יהוה משמים השקיף על בני אדם** אף על פי שהוא גבה עליהם ונסתר מעיניהם הוא **משקיף**עליהם ומשגיח
+**יהוה משמים השקיף על בני אדם** אף על פי שהוא גבה עליהם ונסתר מעיניהם הוא **משקיף** עליהם ומשגיח
 
 
 ###### Radak on Psalms 14:2:2
@@ -4220,7 +4220,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:2:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:2:2)
 
 
-**לראות היש משכיל דרש את אלהים:** אם יש בהם **משכיל** אחד שידרוש **אלהים**, ויחשוב כי יש **אלהים**שופטים; והנה
+**לראות היש משכיל דרש את אלהים:** אם יש בהם **משכיל** אחד שידרוש **אלהים**, ויחשוב כי יש **אלהים** שופטים; והנה
 
 
 
@@ -4231,7 +4231,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:3:1)
 
 
-**הכל סר סר**מדרך הטובה. ויש מפרשים כמו סג כמו שאמר בספר השני (תהלים נג ד): כלו סג; והוא מן נסגו אחור (ישעיהו מבי ז), והענין אחד; והגימ"ל רי"ש בא"ת ב"ש ג"ר. ויש מפרשים ויבאש וסרי (שמות ז כא ומקומות אחרים). וכן אמר:
+**הכל סר סר** מדרך הטובה. ויש מפרשים כמו סג כמו שאמר בספר השני (תהלים נג ד): כלו סג; והוא מן נסגו אחור (ישעיהו מבי ז), והענין אחד; והגימ"ל רי"ש בא"ת ב"ש ג"ר. ויש מפרשים ויבאש וסרי (שמות ז כא ומקומות אחרים). וכן אמר:
 
 
 ###### Radak on Psalms 14:3:2
@@ -4247,7 +4247,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:3:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:3:3)
 
 
-**אין עשה טוב אין גם אחד:** אפילו **אחד;** וכן **גם**לרעהו ישנא רש (משלי יד כ).
+**אין עשה טוב אין גם אחד:** אפילו **אחד;** וכן **גם** לרעהו ישנא רש (משלי יד כ).
 
 
 
@@ -4258,7 +4258,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:4:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:4:1)
 
 
-**הלא ידעו כל פעלי און הלא**על דרך תימה: איך הם הכל סכלים **ולא ידעו!** ופרושו: אין להם דעה ובינה כשהם אומרים, כי אין רואה ואין יודע מעשיהם כל אלה שהם **פעלי און** ומריעים לישראל.
+**הלא ידעו כל פעלי און הלא** על דרך תימה: איך הם הכל סכלים **ולא ידעו!** ופרושו: אין להם דעה ובינה כשהם אומרים, כי אין רואה ואין יודע מעשיהם כל אלה שהם **פעלי און** ומריעים לישראל.
 
 
 ###### Radak on Psalms 14:4:2
@@ -4285,7 +4285,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:5:1)
 
 
-**שם פחדו פחד פחדו**כמו יפחדו. אמר: כי שם במקום גדולתם וגאותם יפחדו עוד **פחד** וידעו
+**שם פחדו פחד פחדו** כמו יפחדו. אמר: כי שם במקום גדולתם וגאותם יפחדו עוד **פחד** וידעו
 
 
 ###### Radak on Psalms 14:5:2
@@ -4323,7 +4323,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:7:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/14:7:1)
 
 
-**מי יתן מציון ישועת ישראל** לפי שציון ראש ממלכת ישראל, ושם שכן הכבוד, אומר: **כי מציון** תבוא **ישועת ישראל**. ואומר: **מי יתן** שיהיה בקרוב; או **מי יתן**שנזכה, ונראה הישועה
+**מי יתן מציון ישועת ישראל** לפי שציון ראש ממלכת ישראל, ושם שכן הכבוד, אומר: **כי מציון** תבוא **ישועת ישראל**. ואומר: **מי יתן** שיהיה בקרוב; או **מי יתן** שנזכה, ונראה הישועה
 
 
 ###### Radak on Psalms 14:7:2
@@ -4370,7 +4370,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/15:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/15:2:1)
 
 
-**הולך תמים** אם **תמים**הוא תאר רצונו לומר: **הולך** בדרך **תמים**, כמו הלך בדרך תמים הוא ישרתני (שם קא ו); ואם הוא שם, כמו אם באמת ובתמים (שופטים ט טז), רצונו לומר: הולך בתמימות, כמו ואני בתמי אלך (תהלים כו א): והענין אחד. וה**תמים** הוא מי שיתעסק בעניני העולם הזה בדרך תמימות, שלא יעמיק במחשבתו בתחבולות העולם.
+**הולך תמים** אם **תמים** הוא תאר רצונו לומר: **הולך** בדרך **תמים**, כמו הלך בדרך תמים הוא ישרתני (שם קא ו); ואם הוא שם, כמו אם באמת ובתמים (שופטים ט טז), רצונו לומר: הולך בתמימות, כמו ואני בתמי אלך (תהלים כו א): והענין אחד. וה**תמים** הוא מי שיתעסק בעניני העולם הזה בדרך תמימות, שלא יעמיק במחשבתו בתחבולות העולם.
 
 
 **He that walketh perfectly:** – If תמים (perfect) is an adjective, his meaning is, One who walks in a perfect way, as, “He that walketh in a perfect way, he shall minister unto me” (ibid. 101:6); while if it is a noun, (it is used) as (in the passage) “if in truth and perfectness (בתמים)” (Judges 9:16). He means: He who walks in perfectness (integrity), as, “But as for me I will walk in mine integrity (בתמי)” (Ps. 26:11). But in either case the meaning is the same. The perfect is he who occupies himself in the affairs of this world in the way of perfectness (integrity), who does not engage his deepest purpose in (the prosecution of) worldly schemes.
@@ -4392,7 +4392,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/15:2:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/15:2:3)
 
 
-**ודבר אמת בלבבו:** וזהו הלשון והלב. אמר: שהוא **דבר אמת**, לעולם לא ימצא שקר בדבריו. וה**אמת** שידבר בפיו הוא **בלבבו**, כי אינו אומר אחד בפה ואחד בלב. וכמו שדברי פיו **אמת** כן הן מחשבות **לבבו**. ויכלל גם כן בזה שאמר **ודבר אמת בלבבו** שיקיים מה שחשב **בלבבו** לעשות טובה; וזה בענין משא ומתן. כלומר: אין צריך לומר כי מה שמדבר בפיו מקים, אלא אפילו מה שחושב מקים וישים אמת מחשבתו. ויכלל בו גם כן גדל מציאות האל ויחודו שהוא **אמת**, **ודבר**אותו בפיו, וחושב אותו **בלבבו** להבינו על דרך המופת כמו שתורה אותו החכמה.
+**ודבר אמת בלבבו:** וזהו הלשון והלב. אמר: שהוא **דבר אמת**, לעולם לא ימצא שקר בדבריו. וה**אמת** שידבר בפיו הוא **בלבבו**, כי אינו אומר אחד בפה ואחד בלב. וכמו שדברי פיו **אמת** כן הן מחשבות **לבבו**. ויכלל גם כן בזה שאמר **ודבר אמת בלבבו** שיקיים מה שחשב **בלבבו** לעשות טובה; וזה בענין משא ומתן. כלומר: אין צריך לומר כי מה שמדבר בפיו מקים, אלא אפילו מה שחושב מקים וישים אמת מחשבתו. ויכלל בו גם כן גדל מציאות האל ויחודו שהוא **אמת**, **ודבר** אותו בפיו, וחושב אותו **בלבבו** להבינו על דרך המופת כמו שתורה אותו החכמה.
 
 
 **and speaketh truth in his heart:** – Now this one combines both speech and thought. He says that he speaketh truth, a lie will never be found in his words. And the truth he speaks with his mouth is in his heart, for he does not say one thing with his mouth and another in his heart; and as the words of his mouth are truth, so are the thoughts of his heart. And it is implied in this expression of his and speaketh truth in his heart that he carries into effect what he has purposed in his heart – i.e. to do good. And this, too, in the ordinary affairs of life, as though to say that there is no need to say that what he has actually said with his mouth he makes good; but even that what is in his mind only he brings to effect, and he makes truth his purpose. There is likewise also implied in it the greatness of God's existence and His unity, which is truth; and confessing (speaking) this with his mouth and thinking it in his heart (is calculated) to give him discernment in a wonderful way as wisdom teaches him.
@@ -4406,7 +4406,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/15:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/15:3:1)
 
 
-**לא רגל על לשנו** בזה הפסוק אמר מצות לא תעשה בלשון ובמעשה, אבל בלב לא היה צריך להזכיר כי כבר אמר: **ודבר אמת בלבבו;**ואם מחשבותיו אמת וצדק, אין רע במחשבותיו. ואמר: **לא רגל על לשנו** ולא אמר שאר מצות לא תעשה שהן בלשון, כמו לא תענה ברעך (שמות כ טז); אלהים לא תקלל (שם כב כז) והדומין להן, כי אמר אותה שהיא אמת, וכל שכן האחרות; כי הרכילות אף על פי שהיא אמת, יצא רע גדול ממנה. ולפיכך אמר **ודבר אמת בלבבו**, כי האמת שהיא רעה לא ידבר, והיא הרכילות.
+**לא רגל על לשנו** בזה הפסוק אמר מצות לא תעשה בלשון ובמעשה, אבל בלב לא היה צריך להזכיר כי כבר אמר: **ודבר אמת בלבבו;** ואם מחשבותיו אמת וצדק, אין רע במחשבותיו. ואמר: **לא רגל על לשנו** ולא אמר שאר מצות לא תעשה שהן בלשון, כמו לא תענה ברעך (שמות כ טז); אלהים לא תקלל (שם כב כז) והדומין להן, כי אמר אותה שהיא אמת, וכל שכן האחרות; כי הרכילות אף על פי שהיא אמת, יצא רע גדול ממנה. ולפיכך אמר **ודבר אמת בלבבו**, כי האמת שהיא רעה לא ידבר, והיא הרכילות.
 
 
 **He that slandereth not with his tongue:** – In this verse he specifies certain prohibitions both as regards speech and deed; but it was not necessary for him to mention (such) of the heart, for he has already said and speaketh truth in his heart, and if his thoughts are truth and righteousness, then there is no evil in his thoughts. He says he slandereth not with his tongue, but does not enunciate the rest of the prohibitions concerning speech, such as: “Thou shalt not bear (false witness) against thy neighbour” (Exod. 20:16); “Thou shalt not revile the judges” (ibid. 22:27); and the like, for he says that which is true, and as a matter of course the others (follow); for from tale-bearing, although its subject-matter may be true, great harm proceeds. And so he says, and speaketh truth in his heart, for the truth that is harmful he does not utter, and that is tale-bearing.
@@ -4417,7 +4417,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/15:3:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/15:3:2)
 
 
-**לא עשה לרעהו רעה ורעהו**ו**קרבו** הוא שיש לו משא ומתן עמו או שכנו. ובאמרו כי **לא עשה לרעהו רעה**אינו אומר, כי לאחרים עשה, אלא דבר הכתוב על ההוה; כמו ולא תונו איש את עמיתו (ויקרא כה יז), אינו אומר, כי מותר לו להונות אדם אחר שהוא נכרי שאינו עמיתו. וכן לא תענה ברעך עד שקר (שמות כ טז), אינו אומר, כי באחר שאינו רעו מותר להעיד עדות שקר; אלא לפי שמשאו ומתנו ועסקיו עמו. וכן הוא מנהג הלשון בהרבה מקומות. ובאמרו: **לא עשה לרעהו רעה** כלל כל מצות לא תעשה שבין אדם לחברו. ואמר בתורת הלשון:
+**לא עשה לרעהו רעה ורעהו** ו**קרבו** הוא שיש לו משא ומתן עמו או שכנו. ובאמרו כי **לא עשה לרעהו רעה** אינו אומר, כי לאחרים עשה, אלא דבר הכתוב על ההוה; כמו ולא תונו איש את עמיתו (ויקרא כה יז), אינו אומר, כי מותר לו להונות אדם אחר שהוא נכרי שאינו עמיתו. וכן לא תענה ברעך עד שקר (שמות כ טז), אינו אומר, כי באחר שאינו רעו מותר להעיד עדות שקר; אלא לפי שמשאו ומתנו ועסקיו עמו. וכן הוא מנהג הלשון בהרבה מקומות. ובאמרו: **לא עשה לרעהו רעה** כלל כל מצות לא תעשה שבין אדם לחברו. ואמר בתורת הלשון:
 
 
 **Nor doeth evil to his friend:** – His friend and his intimate is he with whom he has intercouse in the affairs of the world, or is his neighbour; and when he says, Nor doeth evil to his friend, he does not say that he does it to others, but the text speaks in accordance with usual custom. For instance, “And ye shall not wrong your neighbour” (Lev. 25:17) does not mean that one is free to wrong another, a stranger, who is not one's neighbour. And so again, “Thou shall not bear false witness against thy friend” (Exod. 20:16) does not say that one is free to bear false witness against another who is not one's friend; but (he says “friend”) because his general and business relations are with him. And such is frequently the idiom of the language. So when he says Nor doeth evil to his friend he includes all that is prohibited as between a man and his fellow. And he says of the law of the tongue:
@@ -4428,7 +4428,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/15:3:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/15:3:3)
 
 
-**וחרפה לא נשא על קרבו:**שלא חרף וגדף אדם, אף על פי שהוא גדפהו או הרע לו. ואמר: **נשא** בנטילת הלשון, כמו לא תשא את שם יי' אלהיך לשוא (שמות כ ז); לא תשא שמע שוא (שם כג א). ובאמרו: **קרבו** הוא הדין לאחר, אלא שדבר על ההוה כמו שפרשנו. **וקרבו** כמו **רעהו**, שהוא קרוב אליו במשאו ובמתנו, או שכנו קרוב מן השאר, כי דברי האדם ועסקיו ברוב עם אלו.
+**וחרפה לא נשא על קרבו:** שלא חרף וגדף אדם, אף על פי שהוא גדפהו או הרע לו. ואמר: **נשא** בנטילת הלשון, כמו לא תשא את שם יי' אלהיך לשוא (שמות כ ז); לא תשא שמע שוא (שם כג א). ובאמרו: **קרבו** הוא הדין לאחר, אלא שדבר על ההוה כמו שפרשנו. **וקרבו** כמו **רעהו**, שהוא קרוב אליו במשאו ובמתנו, או שכנו קרוב מן השאר, כי דברי האדם ועסקיו ברוב עם אלו.
 
 
 **Nor taketh up a reproach against his intimate:** – because he does not reproach nor revile a man even though the latter may have reviled or wronged him. He uses “taketh up” (נשׂא) of the lifting up of the tongue, as “Thou shall not take up (השא) the Name of the Lord thy God for falsehood” (Exod. 20:7); “Thou shall not take up a false report” (ibid, 23:1). When he says his intimate the same applies also to another, but he speaks in accordance with usual custom, as we have explained (above). And קרבו (his intimate) is equivalent to רעהו (his friend), because he is intimately associated with him in his ordinary dealings, or is his actual neighbour, nearer to him than the rest; for a man's intercourse and business are for the most part with such.
@@ -4453,7 +4453,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/15:4:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/15:4:2)
 
 
-**ואת יראי יהוה יכבד**הוא **נבזה בעיניו ומכבד יראי יי'**; כי כל הטובות שעשה הוא אינו חושבן לכלום נגד מה שחושב שיש לו לעשות, והטובות שיעשה זולתו יחשבן לדברים גדולים. ויחשוב שיש **ליראי יי'** זולתו מעלה עליו, ושהם יראים השם יותר ממנו ונותן להם מעלה עליו **ומכבד** אותם. ואמר עוד ממדותיו הטובות:
+**ואת יראי יהוה יכבד** הוא **נבזה בעיניו ומכבד יראי יי'**; כי כל הטובות שעשה הוא אינו חושבן לכלום נגד מה שחושב שיש לו לעשות, והטובות שיעשה זולתו יחשבן לדברים גדולים. ויחשוב שיש **ליראי יי'** זולתו מעלה עליו, ושהם יראים השם יותר ממנו ונותן להם מעלה עליו **ומכבד** אותם. ואמר עוד ממדותיו הטובות:
 
 
 **But he honoureth them that fear the Lord:** – He is despised in his own eyes, but he honoureth them that fear the Lord; for all the good things he has done he counts as nothing compared with what he considers he ought to do, while the good (works) another does he holds to be great things. He feels too that there are others among those who fear the Lord in a superior degree to himself, and that they fear the Name more than he, and so he imputes to them superiority over himself, and honours them. And he makes a further enumeration of his good qualities:
@@ -4503,7 +4503,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/15:5:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/15:5:2)
 
 
-**ושחד על נקי לא לקח**גם זה הממון ברצון הנותנו; ואם להטות דין כבר אמר: **לא עשה לרעהו רעה** וזה בכללו. אלא אפילו לא הטה הדין כי נקי הוא בדין, אלא שהנותן לא חשב כי יעשה כן, אף על פי כן לא לקח ממון מבעל דין לעולם, כמו שאמר שמואל הנביא לפי שהיה שופט את ישראל (שמואל א יב ג): את שור מי לקחתי וגומר.
+**ושחד על נקי לא לקח** גם זה הממון ברצון הנותנו; ואם להטות דין כבר אמר: **לא עשה לרעהו רעה** וזה בכללו. אלא אפילו לא הטה הדין כי נקי הוא בדין, אלא שהנותן לא חשב כי יעשה כן, אף על פי כן לא לקח ממון מבעל דין לעולם, כמו שאמר שמואל הנביא לפי שהיה שופט את ישראל (שמואל א יב ג): את שור מי לקחתי וגומר.
 
 
 **Nor taketh reward against the innocent:** – This also is money (taken) with the consent of him that gives it. If it is (intended) to pervert the course of justice, already he has said, Nor doeth evil to his friend, and this is included in it. But even if he has not perverted justice, but is innocent in judgment, save only that the (would-be) giver does not think that he will so act – yet he never takes money from the litigant, as Samuel the Prophet says – for he was judging Israel (i Sam. 12:3): “Whose ox have I taken?” etc.
@@ -4542,7 +4542,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/16:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/16:1:1)
 
 
-**מכתם לדוד**כבר כתבנו במזמור **בקראי ענני** (ד) טעם **מכתם**.
+**מכתם לדוד** כבר כתבנו במזמור **בקראי ענני** (ד) טעם **מכתם**.
 
 
 **A Mikhtam of David:** – We have already written in the Psalm “Hear me when I call” (iv.) of the meaning of the word Mikhtam.
@@ -4625,7 +4625,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/16:3:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/16:3:2)
 
 
-**ואדירי כל חפצי בם:** לאותם שהם **אדירי** לב מכל בני אדם, וטובים מהם, **חפצי בהם** להטיב להם, בעבור שהם שומרים ועושים מצותיך. ומפני זה קראם: **קדושים ואדירים**. ולפרוש הראשון יפרשו **לקדושים** כן: אינני ראוי לטובתך, אלא **לקדושים** היה ראויה טובתך. ולפי דעתי: טעם **לקדושים** דבק עם **אמרת ליי'**, כלומר אחרי שתאמרי **ליי'** כי הוא **אדוניך** תאמרי גם כן **לקדושים אשר בארץ המה**, שתכנעי לפניהם, ותתני להם מעלה עליך ותלמדי ממעשיהם; והכל לתכלית שתלמדי אהבת האל. ועל דרך הזה אמרו רבותינו, זכרם לברכה (בבלי פסחים כב ב): את יי' אלהיך תירא (דברים ו יג) לרבות תלמידי חכמים. ואמר: **אשר בארץ** כלומר, הקדושים שתמצאי בדרכך לכי אחרי עקבותיהם ותלמדי ממעשיהם. **ואדירי** איננו סמוך לפי דעתי, כי ימצאו כמותו כמו חלוני שקפים (מלכים א ו ד); נטעי נעמנים (ישעיהו יז י) והדומים להם. ופרוש **קדושים ואדירים**ש**כל חפצי בהם** לאהבה אותם וללכת בדרכיהם. **לקדושים אשר בארץ המה**: דרך ה**קדושים** עובדי האל אהבתי, ודרך זולתם שעובדים לאל אחר שנאתי; ואומר אני:
+**ואדירי כל חפצי בם:** לאותם שהם **אדירי** לב מכל בני אדם, וטובים מהם, **חפצי בהם** להטיב להם, בעבור שהם שומרים ועושים מצותיך. ומפני זה קראם: **קדושים ואדירים**. ולפרוש הראשון יפרשו **לקדושים** כן: אינני ראוי לטובתך, אלא **לקדושים** היה ראויה טובתך. ולפי דעתי: טעם **לקדושים** דבק עם **אמרת ליי'**, כלומר אחרי שתאמרי **ליי'** כי הוא **אדוניך** תאמרי גם כן **לקדושים אשר בארץ המה**, שתכנעי לפניהם, ותתני להם מעלה עליך ותלמדי ממעשיהם; והכל לתכלית שתלמדי אהבת האל. ועל דרך הזה אמרו רבותינו, זכרם לברכה (בבלי פסחים כב ב): את יי' אלהיך תירא (דברים ו יג) לרבות תלמידי חכמים. ואמר: **אשר בארץ** כלומר, הקדושים שתמצאי בדרכך לכי אחרי עקבותיהם ותלמדי ממעשיהם. **ואדירי** איננו סמוך לפי דעתי, כי ימצאו כמותו כמו חלוני שקפים (מלכים א ו ד); נטעי נעמנים (ישעיהו יז י) והדומים להם. ופרוש **קדושים ואדירים** ש**כל חפצי בהם** לאהבה אותם וללכת בדרכיהם. **לקדושים אשר בארץ המה**: דרך ה**קדושים** עובדי האל אהבתי, ודרך זולתם שעובדים לאל אחר שנאתי; ואומר אני:
 
 
 **And excellent ones all my delight is in them:** – To those who are most excellent of heart among all the children of men, and better than they – my delight is in them to do them good, because they keep and do Thy commandments. And for this reason he calls them holy and excellent. And, according to the former interpretation, they interpret for the holy ones (לקדושׁים) thus: “I am not worthy of Thy goodness, but for the holy ones Thy goodness is worthy.” In my opinion the words to the holy ones depend upon Thou hast said to the Lord, meaning, after thou hast said to the Lord that He is thy Sovereign Lord, thou shouldest say also to the holy ones which are in the earth that thou wilt humble thyself before them, and yield them superiority over thyself, and learn from their works; and all is with a view to perfection, that thou shouldest learn the love of God. And in this way our sages of blessed memory have said (Babli, Pesahim 22b): “‘Thou shall fear the Lord thy God’ (Deut. 6:13) – i.e. to multiply the disciples of the wise.” And he says, which are in the earth, meaning, Walk in the steps of the holy ones whom thou shalt find in thy way, and learn from their works. In my opinion וְאַדִּירֵי (excellent ones) is not construct, for similar examples are to be found, as שׁקופים חַלּוֹנֵי (windows narrow), (1 Kings 6:4); נעמנים נטעי (pleasant plants) (Is. 17:10); and such like. And the meaning of holy ones and excellent in whom is all my delight is that one should love them and walk in their ways – viz. of the holy ones which are in the earth; the way of the holy ones, the servants of God, I love, but the way of the others, who serve another god, I hate; and I say:
@@ -4650,7 +4650,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/16:4:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/16:4:2)
 
 
-**בל אסיך נסכיהם מדם** חלילה לי ש**אסיך נסכיהם**שהם **מדם**; על דרך והבאתם גזול (מלאכי א יג) כלומר: **נסכיהם**אינם יין אלא **דם**; כי העולם והנסכים עם מעשים רעים לא יועילו ולא יצילו, אבל ירעו, כמו שאמר: זבח רשעים תועבה (משלי כא כז).
+**בל אסיך נסכיהם מדם** חלילה לי ש**אסיך נסכיהם** שהם **מדם**; על דרך והבאתם גזול (מלאכי א יג) כלומר: **נסכיהם** אינם יין אלא **דם**; כי העולם והנסכים עם מעשים רעים לא יועילו ולא יצילו, אבל ירעו, כמו שאמר: זבח רשעים תועבה (משלי כא כז).
 
 
 **Their drink-offerings of blood will I not pour out:** – Far be it from me that I should pour out their drink-offerings which are of blood. (It is to be taken) on the analogy of “and ye have brought (that which was taken by) violence” (Mal. 1:13); as though meaning their drink-offerings are not wine, but blood; for burnt-offerings and drink-offerings with wicked works neither profit nor deliver, but harm, as it says: “the sacrifice of the wicked is an abomination” (Prov. 21:27).
@@ -4675,7 +4675,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/16:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/16:5:1)
 
 
-**יהוה מנת חלקי וכוסי**אין לי חלק אחר זולתו כמו אלה האנשים שחלקם ומנתם הכסף והזהב ופעמוני העולם, אבל אני **יי'** **מנת חלקי וכוסי.** והמנה והחלק והכוס והגורל אחד, אלא כפל הענין במלות שונות לחזק הדבר כמנהג הלשון; כלומר: כי בכל דברי ובכל עסקי הוא **חלקי** ואליו כונתי. ופרוש
+**יהוה מנת חלקי וכוסי** אין לי חלק אחר זולתו כמו אלה האנשים שחלקם ומנתם הכסף והזהב ופעמוני העולם, אבל אני **יי' מנת חלקי וכוסי.** והמנה והחלק והכוס והגורל אחד, אלא כפל הענין במלות שונות לחזק הדבר כמנהג הלשון; כלומר: כי בכל דברי ובכל עסקי הוא **חלקי** ואליו כונתי. ופרוש
 
 
 **The Lord is the portion of mine inheritance and my cup:** – I have no other portion beside Him as these men have, whose inheritance and portion is silver and gold and the pleasures of the world; but, as for me, the Lord is the portion of mine inheritance and my cup. The portion, the inheritance, the cup, and the lot are identical; it is simply a repetition of the idea with a change of terms to give emphasis, as is the custom of the language; the meaning being, in all my words and in all my affairs He is my inheritance and to Him is my devotion (directed). And the interpretation of
@@ -4700,7 +4700,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/16:6:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/16:6:1)
 
 
-**חבלים נפלו לי בנעימים** החלקים ש**נפלו לי**במקומות **נעימים נפלו לי**ובדעות טובות ונכונות.
+**חבלים נפלו לי בנעימים** החלקים ש**נפלו לי** במקומות **נעימים נפלו לי** ובדעות טובות ונכונות.
 
 
 **The lines have fallen for me in pleasant (places):** – The inheritances which have fallen to me have fallen for me in pleasant places, and in the possession of good and right knowledge.
@@ -4844,7 +4844,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/16:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/16:10:1)
 
 
-**כי לא תעזב נפשי לשאול לא תתן חסידך ¹ לראות שחת:** כי ידעתי כי באחזי בחיים, והוא הדרך הישרה שאני בה – וזה שאמר **חסידך** - ; ידעתי כי **לא תעזב נפשי** לרדת **שאול**עם הגוף אלא תקימנה אל כבודך. ובדרש (שוחר טוב): כל מי ששומע קללתו ושותק בדין שיקרא חסיד. **לא תתן** כפל הענין במלות שונות.
+**כי לא תעזב נפשי לשאול לא תתן חסידך ¹ לראות שחת:** כי ידעתי כי באחזי בחיים, והוא הדרך הישרה שאני בה – וזה שאמר **חסידך** - ; ידעתי כי **לא תעזב נפשי** לרדת **שאול** עם הגוף אלא תקימנה אל כבודך. ובדרש (שוחר טוב): כל מי ששומע קללתו ושותק בדין שיקרא חסיד. **לא תתן** כפל הענין במלות שונות.
 
 footnotes:
 ¹ נכתב בצדו במסורת שבין העמודים: חסׄ לׄ כך הוא בכתב יד שלפנינו.
@@ -4861,7 +4861,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/16:11:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/16:11:1)
 
 
-**תודיעני ארח חיים שבע שמחות את פניך נעמות בימינך נצח:** דרך תפלה שיודיעהו האל הדרך שיזכה בה לחיי העולם הבא, כלומר: שישכילהו ויבינהו הדרך ההיא שתחיה הנפש בהפרדה מהגוף ותזכה ל**שבע שמחות את פניך** ול**נעמות בימינך**; שאותן ה**שמחות**וה**נעמות** תהיינה **נצח** עד עולמי עד ואין להן הפסק; וזהו תענוג הנפש, וטעם **את פניך**ו**בימינך**, כי הפנים והימין הם הכבוד כמו ישבו ישרים את פניך (תהלים קמ יד); וכן בימין כתוב (שם קי א): שב לימיני.
+**תודיעני ארח חיים שבע שמחות את פניך נעמות בימינך נצח:** דרך תפלה שיודיעהו האל הדרך שיזכה בה לחיי העולם הבא, כלומר: שישכילהו ויבינהו הדרך ההיא שתחיה הנפש בהפרדה מהגוף ותזכה ל**שבע שמחות את פניך** ול**נעמות בימינך**; שאותן ה**שמחות** וה**נעמות** תהיינה **נצח** עד עולמי עד ואין להן הפסק; וזהו תענוג הנפש, וטעם **את פניך** ו**בימינך**, כי הפנים והימין הם הכבוד כמו ישבו ישרים את פניך (תהלים קמ יד); וכן בימין כתוב (שם קי א): שב לימיני.
 
 
 **Thou wilt shew me the path of life: In Thy presence is fulness of joy: At Thy right hand there are pleasures for evermore:** – (To be understood) as a prayer that God may teach him the way by which he may attain to the life of the world to come; meaning, that He will make him understand and discern the way in which the soul shall live when it is separated from the body and attain to fulness of joy in Thy presence and to pleasures at Thy right hand; for those joys and pleasures will be for evermore, for all eternity, and to them there shall be no end; and this is the soul's delight. The reason (for using the expressions) in Thy presence and at Thy right hand is: that the “presence” and “the right hand” are the Glory, as, “the upright shall dwell in Thy presence” (Ps. 140:14); and so it is written of the right hand (ibid. ex. 1): “Sit thou at My right hand.”
@@ -4878,7 +4878,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:1:1)
 
 
-**תפלה לדוד שמעה יהוה צדק הקשיבה רנתה האזינה תפלתי בלא שפתי מרמה: שמעה תפלתי**שהיא **בצדק, שמעה** אותה כי פי ולבי שוים; וזהו **צדק**, וזהו **בלא שפתי מרמה.** וכל הפסוק הוא כפל ענין במלות שונות. ו**רנתי** הוא כמו צעקתי, כי המתפלל פעמים צועק בקול רנה, ופעמים מתפלל בקול דממה. וכל לשון רנה הוא לשון צעקה: ויש מהם לשירה ולשמחה, ויש מהם להכרזה, ויש לתפלה ולבקשה, ויש לבכי ואנקה; וכל אחד יתפרש לפי מקומו.
+**תפלה לדוד שמעה יהוה צדק הקשיבה רנתה האזינה תפלתי בלא שפתי מרמה: שמעה תפלתי** שהיא **בצדק, שמעה** אותה כי פי ולבי שוים; וזהו **צדק**, וזהו **בלא שפתי מרמה.** וכל הפסוק הוא כפל ענין במלות שונות. ו**רנתי** הוא כמו צעקתי, כי המתפלל פעמים צועק בקול רנה, ופעמים מתפלל בקול דממה. וכל לשון רנה הוא לשון צעקה: ויש מהם לשירה ולשמחה, ויש מהם להכרזה, ויש לתפלה ולבקשה, ויש לבכי ואנקה; וכל אחד יתפרש לפי מקומו.
 
 
 **A Prayer of David. Hear right, Lord, attend unto my ringing cry: Give ear to my prayer, that goeth out of no feigned lips.** – Hear my prayer, which is (uttered) in righteousness; Hear it for my mouth and heart are at one; and this is the meaning of righteousness, and of no feigned lips. The whole verse is a repetition of the one idea in different terms. רנתי (my ringing cry) also is of the same meaning as צעקתי (my cry), for he who prays sometimes cries with a ringing voice and sometimes in a low tone. Every use of the expression רנה denotes a cry, such being employed sometimes of singing and rejoicing, sometimes of public announcement, sometimes of prayer and entreaty, and sometimes of weeping and groaning; and each (nuance) is distinct, according to its context.
@@ -4917,7 +4917,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:3:1)
 
 
-**בחנת לבי פקדת לילה צרפתני בל תמצא** באותו **הלילה בחנת**ו**פקדת לבי** ו**צרפתני** ולא מצאתני נקי. ואמר:
+**בחנת לבי פקדת לילה צרפתני בל תמצא** באותו **הלילה בחנת** ו**פקדת לבי** ו**צרפתני** ולא מצאתני נקי. ואמר:
 
 
 **Thou hast proved my heart; Thou hast visited me by night; Thou hast tried me, and findest nothing:** – In that night Thou didst prove, and visit my heart, and try me and didst not find me clean. And he says:
@@ -4953,7 +4953,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:4:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:4:2)
 
 
-**אני שמרתי ארחות פריץ:** כלומר: עשיתי כמעשה הרשע **והפריץ.** והחכם רבי אברהם בן עזרא פרש: **מלפניך משפטי יצא** שתענישני אם **עיניך** לא **תחזינה במישרים**; וכל זה רחוק בעיני. והקרוב אלי כי הוא כמו כי עשית משפטי ודיני (שם ט ה) שפרושו: שתקח משפטי מאויבי; וכן הוא **מלפניך משפטי יצא**, שתשפטני מאויבי. **עיניך תחזינה מישרים:** תראה **שהמישרים** עמי והעול והחמס עמהם. וכן רוב המזמור על האויבים כמו שאמר (למטה ז) ממתקוממים בימינך. ואמר (שם ט): מפני רשעים זו שדוני. תראה כי המזמור על אויביו ידבר, ובעבורם היה מבקש רחמים; ואמר שיראה האל יושר מעשיו, וכי אויביו שונאים אותו חנם. ואמר: **בחנת לבי** כי אתה בוחן לבבות וידעת אם דברי אמת. **פקדת לילה. ובלילה** בעת שיחשוב האדם בכמה ענינים שהוא פנוי מעסקי העולם ואין לו מעשה **בלילה** ובזמן שהוא ער הוא חושב, ואתה **פקדת** לבי ומחשבתי **וצרפתני** ולא מצאת בי רק טוב. וממחשבתי לא עבר דבר אלא כפי לבי, כמו שאמר: **בלא שפתי מרמה**; וזהו **שמתי בל יעבר פי.** וכמו שאני נזהר בעצמי כן אני מזהיר אחרים במה שאני רואה. וזהו שאמר: **לפעלות אדם בדבר שפתיך** במה שצוית והזהרת אני מתבונן **לפעלות אדם** ומונע מהם העברות. וזהו: **אני שמרתי אחרות פריץ**, מנעתי שלא ילך אדם **בארחות פריץ**ורשע. וכמוהו לשמר את דרך עץ החיים (בראשית ג כד), שלא ילך בה. וכן שמר הפרדס (נחמיה ב ח). ואמר שספר לפני האל יושר פיו ולבו ומעשיו התחנן לפני האל שיתמוך אשוריו שלא ימושו לפני אויביו ואמר:
+**אני שמרתי ארחות פריץ:** כלומר: עשיתי כמעשה הרשע **והפריץ.** והחכם רבי אברהם בן עזרא פרש: **מלפניך משפטי יצא** שתענישני אם **עיניך** לא **תחזינה במישרים**; וכל זה רחוק בעיני. והקרוב אלי כי הוא כמו כי עשית משפטי ודיני (שם ט ה) שפרושו: שתקח משפטי מאויבי; וכן הוא **מלפניך משפטי יצא**, שתשפטני מאויבי. **עיניך תחזינה מישרים:** תראה **שהמישרים** עמי והעול והחמס עמהם. וכן רוב המזמור על האויבים כמו שאמר (למטה ז) ממתקוממים בימינך. ואמר (שם ט): מפני רשעים זו שדוני. תראה כי המזמור על אויביו ידבר, ובעבורם היה מבקש רחמים; ואמר שיראה האל יושר מעשיו, וכי אויביו שונאים אותו חנם. ואמר: **בחנת לבי** כי אתה בוחן לבבות וידעת אם דברי אמת. **פקדת לילה. ובלילה** בעת שיחשוב האדם בכמה ענינים שהוא פנוי מעסקי העולם ואין לו מעשה **בלילה** ובזמן שהוא ער הוא חושב, ואתה **פקדת** לבי ומחשבתי **וצרפתני** ולא מצאת בי רק טוב. וממחשבתי לא עבר דבר אלא כפי לבי, כמו שאמר: **בלא שפתי מרמה**; וזהו **שמתי בל יעבר פי.** וכמו שאני נזהר בעצמי כן אני מזהיר אחרים במה שאני רואה. וזהו שאמר: **לפעלות אדם בדבר שפתיך** במה שצוית והזהרת אני מתבונן **לפעלות אדם** ומונע מהם העברות. וזהו: **אני שמרתי אחרות פריץ**, מנעתי שלא ילך אדם **בארחות פריץ** ורשע. וכמוהו לשמר את דרך עץ החיים (בראשית ג כד), שלא ילך בה. וכן שמר הפרדס (נחמיה ב ח). ואמר שספר לפני האל יושר פיו ולבו ומעשיו התחנן לפני האל שיתמוך אשוריו שלא ימושו לפני אויביו ואמר:
 
 
 **I have observed the ways of the violent:** – meaning, I have done according to the work of the wicked and the violent. The learned Rabbi Abraham ben Ezra expounds: “Let my sentence come forth from Thy presence so that Thou punish me if Thine eyes regard not the right!” But all this seems to me far-fetched, and to me it seems more probable that it should be taken as (ibid. 9:5) “For Thou hast maintained my right and my cause” of which the interpretation is: Thou shalt exact judgment for me from my enemies; and so, from Thy presence let my judgment come forth may mean that Thou wilt exact judgment for me from mine enemies. Thine eyes regard right: Thou seest that with me is right and with them wickedness and violence. And so the greater part of the Psalm has reference to (his) enemies, as he says (infra, 7), “From those that rise up against Thy right hand.” And he says (also) (ibid. 9): “From the wicked that spoil me.” You see that the Psalm speaks of his enemies, and it was on account of them he was seeking mercy; and he says that God will look upon the uprightness of his deeds and see that his enemies hate him without cause. He says also, Thou hast proved my heart, for Thou dost prove hearts, and knowest if my words are (those of) truth. Thou hast visited me in the night: and in the night – i.e. at a time when a man thinks of so many matters, when he is free from the business of the world and has no work to do – at night and at the time when he is awake and thinks – and Thou hast visited my heart and my thoughts, and hast tried me and found in me only good. And from my thoughts no word has proceeded save only according to the tenor of my heart, as he says: out of no feigned lips; and this is the meaning of I have resolved that my mouth shall not offend. And as I am strict with myself, so I warn others of what I see. This is the meaning of what he says: As for the works of man, by the word of Thy lips: in (the light of) what Thou hast commanded and warned, I am considering the works of man and keeping from them transgressions. And this is the meaning of: I have marked the paths of the violent: I have prevented a man from walking in the paths of the violent and wicked. And similarly, (שמר is used in the verse) “to keep (guard) the way of the tree of life” (Gen. 3:24), “so that one should not walk in it”; so also “the keeper of the park” (Neh. 2:8). After setting forth before God the uprightness of his mouth and heart and deeds, he supplicates God to support his steps lest they stumble before his enemies, and says:
@@ -4989,7 +4989,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:5:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:5:3)
 
 
-**בל נמטו פעמי:** ומלת **נמטו**מחלוקת בקריאתה: יש ספרים שהיא דגושה בטי"ת ¹, ואם כן היא מבעלי הכפל, ויש ספרים שאיננה דגושה, ואם כן היא מנחי העי"ן.
+**בל נמטו פעמי:** ומלת **נמטו** מחלוקת בקריאתה: יש ספרים שהיא דגושה בטי"ת ¹, ואם כן היא מבעלי הכפל, ויש ספרים שאיננה דגושה, ואם כן היא מנחי העי"ן.
 
 footnotes:
 ¹ וכן היא בכתב יד ישן נושן המסומן: Mm. 5 27 (משנת דתרטז); וגם כן בכתב יד המסומן Add. 652 (מסוף המאה השלש עשרה או מתחלת מאה הארבע עשרה למנין הרגיל) המונחים בבית עקד הספרים אשר למדרש החכמה פה.
@@ -5006,7 +5006,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:6:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:6:1)
 
 
-**אני קראתיך כי תענני אל**לפיכך **קראתיך** כי בטחתי בך שתענני ואתה יכול לעזרני. וזהו טעם
+**אני קראתיך כי תענני אל** לפיכך **קראתיך** כי בטחתי בך שתענני ואתה יכול לעזרני. וזהו טעם
 
 
 **I have called upon Thee, for Thou wilt answer me, God:** – Therefore I have called upon Thee because I trusted in Thee that Thou wouldest answer me and art able to help me. This also is the sense of
@@ -5031,7 +5031,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:7:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:7:1)
 
 
-**הפלה**הפרש, כמו והפליתי ביום ההוא (שמות ח יח); ונפלינו אני ועמך מכל העם (שם לג טז).
+**הפלה** הפרש, כמו והפליתי ביום ההוא (שמות ח יח); ונפלינו אני ועמך מכל העם (שם לג טז).
 
 
 **Make signal:** – make distinct, as, “and I will divide (make distinct) in that day” (Exod. 8:18); “and we be separated (made distinct), I and Thy people, from all the people” (ibid, 33:16).
@@ -5098,7 +5098,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:9:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:9:1)
 
 
-**מפני רשעים זו שדוני** שמרני מפני האויבים אשר שדדו אותי. ומלת **זו**כענין אשר; וכן זו חטאנו לו (ישעיהו מב כד).
+**מפני רשעים זו שדוני** שמרני מפני האויבים אשר שדדו אותי. ומלת **זו** כענין אשר; וכן זו חטאנו לו (ישעיהו מב כד).
 
 
 **From the wicked that spoil me:** – Keep me from the enemies who spoil me. The word זוּ is in meaning the same as אשר; and so (we find): “He against whom (זוּ) we have sinned” (Isaiah 42:24).
@@ -5123,7 +5123,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:10:1)
 
 
-**חלבמו סגרו פימו דברו בגאות:**רוב שמנם **סגר פיהם**, על כן **דברו בגאות** מרוב תענוגם.
+**חלבמו סגרו פימו דברו בגאות:** רוב שמנם **סגר פיהם**, על כן **דברו בגאות** מרוב תענוגם.
 
 
 **With their fat they have enclosed their mouth; they speak proudly.** – Their great sleekness has enclosed their mouth. By reason of their great luxury they speak proudly.
@@ -5148,7 +5148,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:11:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:11:2)
 
 
-**עתה סבבונו סבבוני**כתיב ביו"ד ¹ וקרי בוא"ו; והוא לשון רבים עליו ועל חבריו, שהתלקטו עמו בברחו מפני שאול, ולשון יחיד על עצמו, כי הוא העקר. ואמר: **אשרינו**, כשידעו דרכנו שאנחנו בה **עתה סבבונו**, תכף ילכו אחרינו ויסובבו עלינו.
+**עתה סבבונו סבבוני** כתיב ביו"ד ¹ וקרי בוא"ו; והוא לשון רבים עליו ועל חבריו, שהתלקטו עמו בברחו מפני שאול, ולשון יחיד על עצמו, כי הוא העקר. ואמר: **אשרינו**, כשידעו דרכנו שאנחנו בה **עתה סבבונו**, תכף ילכו אחרינו ויסובבו עלינו.
 
 footnotes:
 ¹ כך הוא לפנינו בכתב יד שלפנינו הכתיב בוא"ו.
@@ -5162,7 +5162,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:11:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:11:3)
 
 
-**עיניהם ישיתו לנטות בארץ: עיניהם ישיתו**על דרכנו **לנטות** לנו רשתם **בארץ** ללכדנו.
+**עיניהם ישיתו לנטות בארץ: עיניהם ישיתו** על דרכנו **לנטות** לנו רשתם **בארץ** ללכדנו.
 
 
 **They set their eyes to cast us down in the earth:** – They set their eyes upon our way to cast their net in the earth to take us.
@@ -5212,7 +5212,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:13:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:13:3)
 
 
-**פלטה נפשי מרשע חרבך: מרשע**שהוא **חרבך** כמו שנאמר (ישעיהו י ה): הוי אשור שבט אפי וגומר; כי החרב והפלטה ממנה מאתך הוא הכל. כמו שכתוב: מחצתי ואני ארפא (דברים לב לט).
+**פלטה נפשי מרשע חרבך: מרשע** שהוא **חרבך** כמו שנאמר (ישעיהו י ה): הוי אשור שבט אפי וגומר; כי החרב והפלטה ממנה מאתך הוא הכל. כמו שכתוב: מחצתי ואני ארפא (דברים לב לט).
 
 
 **Deliver my soul from the wicked, Thy sword:** – i.e. from the wicked which is Thy sword, as it is said (Isaiah 10:5): “Ho, Assyrian, the rod of Mine anger,” etc.; for the sword, and escape from it, is all from Thee; as it is written, “I have wounded, and I heal” (Deut. 32:39).
@@ -5226,7 +5226,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:14:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:14:1)
 
 
-**ממתים ידך יהוה**ופלטה נפשי **ממתים**שהם **ידך**, רצונו לומר מכתך, כמו היה יד יי' הויה (שמות ט ג). וכמו שקראם **חרבך** קראם **ידך**.
+**ממתים ידך יהוה** ופלטה נפשי **ממתים** שהם **ידך**, רצונו לומר מכתך, כמו היה יד יי' הויה (שמות ט ג). וכמו שקראם **חרבך** קראם **ידך**.
 
 
 **From men, Thy hand, O Lord:** – And deliver my soul from men who are Thy hand: he means, “(who are) Thy stroke,” as “Behold, the hand of the Lord is upon” (Exod. 9:3). Just as he speaks of them as Thy sword, he speaks of them as Thy hand.
@@ -5248,7 +5248,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:14:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:14:3)
 
 
-**חלקם בחיים וצפינך ¹ תמלא בטנם חלקם** הוא **בחיי** העולם הזה, כי לא יצפו לעולם הבא, אלא **שצפונך**וטובך **תמלא בטנם** בעולם הזה.
+**חלקם בחיים וצפינך ¹ תמלא בטנם חלקם** הוא **בחיי** העולם הזה, כי לא יצפו לעולם הבא, אלא **שצפונך** וטובך **תמלא בטנם** בעולם הזה.
 
 footnotes:
 ¹ וצפונך קרי.
@@ -5273,7 +5273,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:14:5](https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:14:5)
 
 
-**והניחו יתרם לעולליהם:**אחר מותם והם בני בניהם. ובדרש (בבלי ברכות סא ב): מפרש הפסוק על רבי עקיבא וחבריו הרוגי מלכות: אמרו מלאכי השרת לפני הקדוש ברוך הוא, רבונו של עולם, **ממתים ידך יי' ממתים מחלד?** אמר להם הקדוש, ברוך הוא, **חלקם בחיים:** חלקם בחיי העולם הבא!
+**והניחו יתרם לעולליהם:** אחר מותם והם בני בניהם. ובדרש (בבלי ברכות סא ב): מפרש הפסוק על רבי עקיבא וחבריו הרוגי מלכות: אמרו מלאכי השרת לפני הקדוש ברוך הוא, רבונו של עולם, **ממתים ידך יי' ממתים מחלד?** אמר להם הקדוש, ברוך הוא, **חלקם בחיים:** חלקם בחיי העולם הבא!
 
 
 **And they leave the rest of their substance for their babes:** – i.e. after their death, and these are their children's children. In the Haggadic interpretation (Babli, Berakhoth 61b) the verse is interpreted in reference to Rabbi Akiba and his companions, martyred under the Roman government: the ministering angels said before the Holy One – Blessed be He! – “Lord of the world, From men, Thy hand, O Lord, from men of the world?” The Holy One Blessed be He! answered them: “Their portion (is) in life; their portion is in the life of the world to come!”
@@ -5287,7 +5287,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:15:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:15:1)
 
 
-**אני בצדק אחזה פניך** אמר דוד: הרשעים אין להם חפץ בעולם הבא, ולא כך אני כי אני מצפה ומיחל לחזות **פניך** בעולם הבא. ומה שאמר: **אני בצדק**; כי **אני** מצפה ומיחל לחזות **פניך** לעולם הבא **בצדק**שאעשה בעולם הזה, לא לאכול ולהתענג כמוהם.
+**אני בצדק אחזה פניך** אמר דוד: הרשעים אין להם חפץ בעולם הבא, ולא כך אני כי אני מצפה ומיחל לחזות **פניך** בעולם הבא. ומה שאמר: **אני בצדק**; כי **אני** מצפה ומיחל לחזות **פניך** לעולם הבא **בצדק** שאעשה בעולם הזה, לא לאכול ולהתענג כמוהם.
 
 
 **As for me, I shall behold Thy face in righteousness:** – says David. The wicked have no delight in the world to come, but it is not so with me, for I am looking forward to and hoping to see Thy face in the world to come; and when he says As for me, in righteousness, (he means) for I am looking forward to and hoping to see Thy face in the world to come in (reward for the) righteousness I do in this world in not eating and living in luxury as they do.
@@ -5298,7 +5298,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:15:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/17:15:2)
 
 
-**אשבעה** אמר **אשבעה**כנגד **ישבעו בנים:** הם **ישבעו** בעולם הזה, ואני **אשבעה** לעולם הבא.
+**אשבעה** אמר **אשבעה** כנגד **ישבעו בנים:** הם **ישבעו** בעולם הזה, ואני **אשבעה** לעולם הבא.
 
 
 **I shall be satisfied:** – He says, I shall be satisfied, balancing Their children are satisfied: they shall be satisfied in this world, while I shall be satisfied in the world to come.
@@ -5361,7 +5361,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:1:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:1:4)
 
 
-**מכף כל איביו ומיד שאול:** כי **שאול**היה שקול כנגד **כל איביו.**
+**מכף כל איביו ומיד שאול:** כי **שאול** היה שקול כנגד **כל איביו.**
 
 
 
@@ -5391,7 +5391,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:3:1)
 
 
-**יהוה סלעי ומצודתי** כמו **הסלע והמצודה** שישגב האדם שם מפני איבו. אמר: אני אין לי **סלע ומצודה**להשגב בהם כי אם שמך, כמו שכתוב (משלי יח י) מגדל עז שם יי' בו ירוץ צדיק ונשגב.
+**יהוה סלעי ומצודתי** כמו **הסלע והמצודה** שישגב האדם שם מפני איבו. אמר: אני אין לי **סלע ומצודה** להשגב בהם כי אם שמך, כמו שכתוב (משלי יח י) מגדל עז שם יי' בו ירוץ צדיק ונשגב.
 
 
 ###### Radak on Psalms 18:3:2
@@ -5423,7 +5423,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:3:5](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:3:5)
 
 
-**מגני וקרן ישעי** דרך המקרא לכנות החזק ב**קרן**, כמו וקרני ראם קרניו (דברים לג יז); האיל בעל הקרנים (דניאל ח ו), לפי שהאיל והשור והראם חזקים בקרניהם שהם מנגחים בהם. ואמר: כי **האל מגני** שיגן בשמו מאיביו, והוא **קרני** שינגח בו אויביו **ויושע**מהם.
+**מגני וקרן ישעי** דרך המקרא לכנות החזק ב**קרן**, כמו וקרני ראם קרניו (דברים לג יז); האיל בעל הקרנים (דניאל ח ו), לפי שהאיל והשור והראם חזקים בקרניהם שהם מנגחים בהם. ואמר: כי **האל מגני** שיגן בשמו מאיביו, והוא **קרני** שינגח בו אויביו **ויושע** מהם.
 
 
 ###### Radak on Psalms 18:3:6
@@ -5494,7 +5494,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:6:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:6:2)
 
 
-**סבבוני קדמוני מוקשי מות:**שיצאו בפני. ודרש (שוחר טוב) מדבר על ארבע מלכיות: **אפפוני חבלי מות** בבבל; **ונחלי בליעל יבעתוני** במדי; **חבלי שאול סבבוני** ביון; **קדמוני מוקשי מות** באדום. למה כתב בראשונה וברביעית **מות**? שזו החריבה בית ראשון וזו החריבה בית שני.
+**סבבוני קדמוני מוקשי מות:** שיצאו בפני. ודרש (שוחר טוב) מדבר על ארבע מלכיות: **אפפוני חבלי מות** בבבל; **ונחלי בליעל יבעתוני** במדי; **חבלי שאול סבבוני** ביון; **קדמוני מוקשי מות** באדום. למה כתב בראשונה וברביעית **מות**? שזו החריבה בית ראשון וזו החריבה בית שני.
 
 
 
@@ -5505,7 +5505,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:7:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:7:1)
 
 
-**בצר לי אקרא יהוה ואל אלהי אשוע**בעת שהיה **צר לי** לא פניתי אל מושיע אחר זולתו.
+**בצר לי אקרא יהוה ואל אלהי אשוע** בעת שהיה **צר לי** לא פניתי אל מושיע אחר זולתו.
 
 
 ###### Radak on Psalms 18:7:2
@@ -5521,7 +5521,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:7:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:7:3)
 
 
-**ושועתי לפניו תבוא באזניו: שועתי**ששועתי **לפניו באה באזניו** מיד, והיה מסיעני ומושיעני.
+**ושועתי לפניו תבוא באזניו: שועתי** ששועתי **לפניו באה באזניו** מיד, והיה מסיעני ומושיעני.
 
 
 
@@ -5631,7 +5631,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:17:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:17:1)
 
 
-**ישלח ממרום יקחני ימשני ממים רבים: ותגעש ותרעש הארץ** מזה הפסוק (למעלה ח) עד **ישלח ממרום יקחני** (שם יז) יש מהפרשים (רש"י וזולתו) שפרשו שהם רמז על הנסים שעשה הקדוש, ברוך הוא, לישראל, ועל המופתים שחדש; וכן דעת המתרגם. ופרשו **ותגעש ותרעש הארץ** במהפכת סדום ועמרה; וכן **עלה עשן באפו**. והמתרגם פרש **עלה עשן באפו** על דבר פרעה; **ויט שמים וירד**במתן תורה; וכן דעת הדרש (שוחר טוב וזולתו); וכן הפסוקים שאחריהם: **וירעם בשמים יי'** ירמוז לברד שירד בימי יהושע; **ויראו אפיקי מים** רמז לקריעת ים סוף וירדן. ואמר: האל אשר עשה כל אלה הנפלאות יעשה גם עמי נפלאות; **ישלח ממרום יקחני!** והנכון לפי דרך הפשט כי כל אלו הפסוקים הם משל על איבי דוד וישראל, וכי יי' נלחם להם באיביהם, כי הצרה היא להם **רעש הארץ והשמים, וחשך, וערפל, וגחלים, ואש, וחצים, וברק;** והכל דרך משל. וכן תמצא במקרא בהרבה מקומות על הצרה: חשך, ואפלה, ענן, וערפל, וקדרות השמש, והירח והככבים. ומה שאמר: **ויט שמים וירד** כאלו הטה **שמים וירד**לכלותם במהרה; וזהו **וירכב על כרוב ויעף וידא על כנפי רוח**, רצונו לומר: מהירות הגזרה. וכן מצאנו במקום אחר בדברי רבותינו, זכרם לברכה (שוחר טוב): אמר רבי שמואל בר נחמני אין הרעש בא אלא על הפסק מלכות; וכן הוא אומר **ותרעש הארץ** ותחל כי קמה על בבל מחשבות יי' (ירמיהו נא כט). **עלה עשן באפו**, משל על חרות **אפו** באיבים כמו אז יעשן אף י' וקנאתו (דברים כט יט). **ואש מפיו תאכל, אש** שיצאה **מפיו תאכלם, וגחלים**שיצאו **ממנו בערו**אותם. **ויט שמים וירד**, כבר פרשנוהו. **וערפל תחת רגליו** שם להם **ערפל וחשך תחת רגליו**שדרכם **באפו. וירכב על כרוב,**פרשנוהו. **וידא**בדל"ת מן הקל כמו כאשר ידאה הנשר (שם כח מט); וענינו ויעף. ובשמואל (ב כב יא): וירא הרי"ש מבנין נפעל, כלומר היה נראה; והענין אחד. **ישת חשך סתרו**, רמז לצרות כמו שפרשנו, שהם להם **חשך**. או פרושו: כי האל המוריד להם הגזרות **ישת חשך סתרו סביבותיו סכתו**שלא יראוהו, כי נעלם מהם. **חשכת מים** ובשמואל (שם יב) חשרת מים שענינו קשור העננים מתרגום וחשקיהם (שמות כז י) חשוריהון ¹; והענין אחד, כי בהתקשר העננים זה בזה תהיה החשכה והחשרה מן המים שימלאו **עבי שחקים. מנגה נגדו, מנגה** שהוא לפניו אל אוהביו **עביו עברו** לאיביו, והוא **חשך ברד וגחלי אש;** כלומר: אותם העבים ממטירים על האיבים **ברד וגחלי אש**, על דרך ואש מתלקחת בתוך הברד (שם ט כד). **וירעם בשמים, הרעים בשמים** על האיבים ונתן **קלו** עליהם; והענין ששם מרך ויראה בלבבם ויראו ממנו כמו שירעד אדם ויבהל לקול הרעם. ואמר עוד: **ברד וגחלי אש**, כי עם הקולות יש מעשה הגזרות שיכלה אותם, שהם **כברד וגחלי אש. וישלח חציו ויפיצם, שלח חציו והפיץ** האיבים. **וברקים רב ויהמם, המם**האיבים **בברקים**ש**רב** עליהם. **ורב** מן וימררוהו ורבו (בראשית מט כג), ענינו ירה **חצים**; והוא פעל עבר מפעלי הכפל. **והחצים והברקים** הם הגזרות הקשות. **ויראו אפיקי מים**, הם עמקים מלאים מים, כמו לאפיקים ולגאיות (יחזקאל ו ג); על כל אפיקיו (ישעיהו ח ז). **והמים** הם הצרות והסכנות שהיה בהם; והתשועה מהן על שתי דרכים. האחת: כאדם הטובע במים רבים שירחיב האל המים ויראו **האפיקים ויגלו מוסדות תבל** שהיו מכוסים במים, וזהו בגערת יי' במים. וזו **מגערתך יי':** כמו ויגער בים סוף ויחרב (תהלים קו ט). וכן **מנשמת רוח אפיך**, שנשב בהם ויבשו, וזהו על דרך משל למפלת האיבים במלחמה; ודוד נושע. והתשועה לטובע במים בדרך אחרת: שיזדמן לו מי שימשהו מן המים. וכן תשועת דוד בלא מפלת איביו במלחמה, כמו בסלע המחלקות שנושע דוד ולא נפלו איביו; ועל זה אמר: **ישלח ממרום יקחני ימשני ממים רבים**. ועל זה אמר דוד והודה לאל על שהושיעו בשתי הדרכים.
+**ישלח ממרום יקחני ימשני ממים רבים: ותגעש ותרעש הארץ** מזה הפסוק (למעלה ח) עד **ישלח ממרום יקחני** (שם יז) יש מהפרשים (רש"י וזולתו) שפרשו שהם רמז על הנסים שעשה הקדוש, ברוך הוא, לישראל, ועל המופתים שחדש; וכן דעת המתרגם. ופרשו **ותגעש ותרעש הארץ** במהפכת סדום ועמרה; וכן **עלה עשן באפו**. והמתרגם פרש **עלה עשן באפו** על דבר פרעה; **ויט שמים וירד** במתן תורה; וכן דעת הדרש (שוחר טוב וזולתו); וכן הפסוקים שאחריהם: **וירעם בשמים יי'** ירמוז לברד שירד בימי יהושע; **ויראו אפיקי מים** רמז לקריעת ים סוף וירדן. ואמר: האל אשר עשה כל אלה הנפלאות יעשה גם עמי נפלאות; **ישלח ממרום יקחני!** והנכון לפי דרך הפשט כי כל אלו הפסוקים הם משל על איבי דוד וישראל, וכי יי' נלחם להם באיביהם, כי הצרה היא להם **רעש הארץ והשמים, וחשך, וערפל, וגחלים, ואש, וחצים, וברק;** והכל דרך משל. וכן תמצא במקרא בהרבה מקומות על הצרה: חשך, ואפלה, ענן, וערפל, וקדרות השמש, והירח והככבים. ומה שאמר: **ויט שמים וירד** כאלו הטה **שמים וירד** לכלותם במהרה; וזהו **וירכב על כרוב ויעף וידא על כנפי רוח**, רצונו לומר: מהירות הגזרה. וכן מצאנו במקום אחר בדברי רבותינו, זכרם לברכה (שוחר טוב): אמר רבי שמואל בר נחמני אין הרעש בא אלא על הפסק מלכות; וכן הוא אומר **ותרעש הארץ** ותחל כי קמה על בבל מחשבות יי' (ירמיהו נא כט). **עלה עשן באפו**, משל על חרות **אפו** באיבים כמו אז יעשן אף י' וקנאתו (דברים כט יט). **ואש מפיו תאכל, אש** שיצאה **מפיו תאכלם, וגחלים** שיצאו **ממנו בערו** אותם. **ויט שמים וירד**, כבר פרשנוהו. **וערפל תחת רגליו** שם להם **ערפל וחשך תחת רגליו** שדרכם **באפו. וירכב על כרוב,** פרשנוהו. **וידא** בדל"ת מן הקל כמו כאשר ידאה הנשר (שם כח מט); וענינו ויעף. ובשמואל (ב כב יא): וירא הרי"ש מבנין נפעל, כלומר היה נראה; והענין אחד. **ישת חשך סתרו**, רמז לצרות כמו שפרשנו, שהם להם **חשך**. או פרושו: כי האל המוריד להם הגזרות **ישת חשך סתרו סביבותיו סכתו** שלא יראוהו, כי נעלם מהם. **חשכת מים** ובשמואל (שם יב) חשרת מים שענינו קשור העננים מתרגום וחשקיהם (שמות כז י) חשוריהון ¹; והענין אחד, כי בהתקשר העננים זה בזה תהיה החשכה והחשרה מן המים שימלאו **עבי שחקים. מנגה נגדו, מנגה** שהוא לפניו אל אוהביו **עביו עברו** לאיביו, והוא **חשך ברד וגחלי אש;** כלומר: אותם העבים ממטירים על האיבים **ברד וגחלי אש**, על דרך ואש מתלקחת בתוך הברד (שם ט כד). **וירעם בשמים, הרעים בשמים** על האיבים ונתן **קלו** עליהם; והענין ששם מרך ויראה בלבבם ויראו ממנו כמו שירעד אדם ויבהל לקול הרעם. ואמר עוד: **ברד וגחלי אש**, כי עם הקולות יש מעשה הגזרות שיכלה אותם, שהם **כברד וגחלי אש. וישלח חציו ויפיצם, שלח חציו והפיץ** האיבים. **וברקים רב ויהמם, המם** האיבים **בברקים** ש**רב** עליהם. **ורב** מן וימררוהו ורבו (בראשית מט כג), ענינו ירה **חצים**; והוא פעל עבר מפעלי הכפל. **והחצים והברקים** הם הגזרות הקשות. **ויראו אפיקי מים**, הם עמקים מלאים מים, כמו לאפיקים ולגאיות (יחזקאל ו ג); על כל אפיקיו (ישעיהו ח ז). **והמים** הם הצרות והסכנות שהיה בהם; והתשועה מהן על שתי דרכים. האחת: כאדם הטובע במים רבים שירחיב האל המים ויראו **האפיקים ויגלו מוסדות תבל** שהיו מכוסים במים, וזהו בגערת יי' במים. וזו **מגערתך יי':** כמו ויגער בים סוף ויחרב (תהלים קו ט). וכן **מנשמת רוח אפיך**, שנשב בהם ויבשו, וזהו על דרך משל למפלת האיבים במלחמה; ודוד נושע. והתשועה לטובע במים בדרך אחרת: שיזדמן לו מי שימשהו מן המים. וכן תשועת דוד בלא מפלת איביו במלחמה, כמו בסלע המחלקות שנושע דוד ולא נפלו איביו; ועל זה אמר: **ישלח ממרום יקחני ימשני ממים רבים**. ועל זה אמר דוד והודה לאל על שהושיעו בשתי הדרכים.
 
 footnotes:
 ¹ בתרגום שלפנינו כתוב: וכבושיהון; ובלי ספק נסחת רבנו דוד היא הנכונה. ונעלמה מעיני כל חי בעל נ ת י נ ה ל ג ר ומעוף השמים (הנשר: רב נתן א ד ל ר) נסתרה.
@@ -5664,7 +5664,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:19:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:19:1)
 
 
-**יקדמוני ביום אידי**יונתן תרגם בספר שמואל (ב כב יט): יקדמוני ביום טלטולי. **אידי** טלטולי; כלומר: ביום שהיה לי **איד**, והייתי גולה ומטלטל, איבי היו מקדימים אותי ברעותם, כמו שעשו הזפים.
+**יקדמוני ביום אידי** יונתן תרגם בספר שמואל (ב כב יט): יקדמוני ביום טלטולי. **אידי** טלטולי; כלומר: ביום שהיה לי **איד**, והייתי גולה ומטלטל, איבי היו מקדימים אותי ברעותם, כמו שעשו הזפים.
 
 
 ###### Radak on Psalms 18:19:2
@@ -5683,7 +5683,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:20:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:20:1)
 
 
-**ויוציאני למרחב יחלצני כי חפץ בי: חלצני**מן הצרה שהייתי בה **והוציאני למרחב**.
+**ויוציאני למרחב יחלצני כי חפץ בי: חלצני** מן הצרה שהייתי בה **והוציאני למרחב**.
 
 
 
@@ -5694,7 +5694,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:21:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:21:1)
 
 
-**יגמלני יהוה כצדקי כבר ידי ישיב לי:** כי הוא ידע כי הצדק עמי והעול עם איבי, לפיכך **גמלני כצדקי והשיב לי כבר ידי**והושיעני מידם. ואמר **כבר ידי**, ענין נקי כפים (תהלים כד ד).
+**יגמלני יהוה כצדקי כבר ידי ישיב לי:** כי הוא ידע כי הצדק עמי והעול עם איבי, לפיכך **גמלני כצדקי והשיב לי כבר ידי** והושיעני מידם. ואמר **כבר ידי**, ענין נקי כפים (תהלים כד ד).
 
 
 
@@ -5705,7 +5705,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:22:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:22:1)
 
 
-**כי שמרתי דרכי יהוה**יש לפרש בכל המצות, כלומר אני **שמרתי דרכיו**והוא שמרני מאיבי.
+**כי שמרתי דרכי יהוה** יש לפרש בכל המצות, כלומר אני **שמרתי דרכיו** והוא שמרני מאיבי.
 
 
 ###### Radak on Psalms 18:22:2
@@ -5713,7 +5713,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:22:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:22:2)
 
 
-**ולא רשעתי מאלהי:**לא עשיתי ברשע ובזדון שיצאתי מדרכי יי' אלא אם כן הייתי שוגג. ויש לפרש גם כן על דבר שאול: **כי שמרתי דרכי יי' ולא רשעתי מאלהי,** שהייתי נדוף מפניו ונרדף ממנו ולא שלחתי בו יד כשהיה לאל ידי ויכלתי עליו כמו שאמר (שמואל א כו ט): כי מי שלח ידו במשיח יי' ונקה? כי עון היה לו אם היה הורגו אף על פי שהיה רודפו, כי שאול מלך היה.
+**ולא רשעתי מאלהי:** לא עשיתי ברשע ובזדון שיצאתי מדרכי יי' אלא אם כן הייתי שוגג. ויש לפרש גם כן על דבר שאול: **כי שמרתי דרכי יי' ולא רשעתי מאלהי,** שהייתי נדוף מפניו ונרדף ממנו ולא שלחתי בו יד כשהיה לאל ידי ויכלתי עליו כמו שאמר (שמואל א כו ט): כי מי שלח ידו במשיח יי' ונקה? כי עון היה לו אם היה הורגו אף על פי שהיה רודפו, כי שאול מלך היה.
 
 
 
@@ -5732,7 +5732,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:23:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:23:2)
 
 
-**וחקתיו לא אסיר מני:**שלא הייתי מפנה לבי לדברים אחרים, אלא כל זמן הייתי נשמר מכל עון בכל כחי.
+**וחקתיו לא אסיר מני:** שלא הייתי מפנה לבי לדברים אחרים, אלא כל זמן הייתי נשמר מכל עון בכל כחי.
 
 
 
@@ -5743,7 +5743,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:24:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:24:1)
 
 
-**משוה רגלי כאילות**אם הוצרכתי לברוח ולהמלט שם **רגלי כאילות.**
+**משוה רגלי כאילות** אם הוצרכתי לברוח ולהמלט שם **רגלי כאילות.**
 
 
 ###### Radak on Psalms 18:24:2
@@ -5751,7 +5751,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:24:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:24:2)
 
 
-**ועל במתי יעמידני:**ואחר כן במקום שהייתי נמלט שם, והם **במתי**, שם **יעמידני**בטוח.
+**ועל במתי יעמידני:** ואחר כן במקום שהייתי נמלט שם, והם **במתי**, שם **יעמידני** בטוח.
 
 
 
@@ -5789,7 +5789,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:26:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:26:2)
 
 
-**עם גבר תמים תתמם: גבר**איש, כתרגום איש (בראשית ב כד); וכן גבר, אלא שהוא משקל אחר. **ועם** איש **תמים** תראה תמימותך וישרך.
+**עם גבר תמים תתמם: גבר** איש, כתרגום איש (בראשית ב כד); וכן גבר, אלא שהוא משקל אחר. **ועם** איש **תמים** תראה תמימותך וישרך.
 
 
 
@@ -5819,7 +5819,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:28:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:28:1)
 
 
-**כי אתה עם עני תושיע**לעולם **אתה**סומך את **העניים** והנרדפים, **ותשפיל**הגבהים שהם קמים על **העניים**; וזהו שאמר:
+**כי אתה עם עני תושיע** לעולם **אתה** סומך את **העניים** והנרדפים, **ותשפיל** הגבהים שהם קמים על **העניים**; וזהו שאמר:
 
 
 ###### Radak on Psalms 18:28:2
@@ -5849,7 +5849,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:30:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:30:1)
 
 
-**כי בך ארץ גדוד**בעזרתך אשבר **גדודי**איבי. ו**אר**ו**ץ** משרש רצץ; ובא בשור"ק ¹ כמו (משלי כט ו) ירון ושמח; ישוד צהרים (תהלים צא ו). או פרושו: **ארץ** לקראת **גדוד** איבי ולא אירא מהם. וכן
+**כי בך ארץ גדוד** בעזרתך אשבר **גדודי** איבי. ו**אר**ו**ץ** משרש רצץ; ובא בשור"ק ¹ כמו (משלי כט ו) ירון ושמח; ישוד צהרים (תהלים צא ו). או פרושו: **ארץ** לקראת **גדוד** איבי ולא אירא מהם. וכן
 
 footnotes:
 ¹ לפנינו הרי"ש בקבו"ץ שפתים; ואולם בשור"ק היתה המלה מנקדת לראשונה.
@@ -5871,7 +5871,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:31:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:31:1)
 
 
-**האל תמים דרכו** הוא **אלי**שהיכלת בידו ומה שעושה עושה **בתמימות** וביושר, ומשלם לאיש כמעשהו והשיב לי כצדקתי ולאיבי כרשעתם.
+**האל תמים דרכו** הוא **אלי** שהיכלת בידו ומה שעושה עושה **בתמימות** וביושר, ומשלם לאיש כמעשהו והשיב לי כצדקתי ולאיבי כרשעתם.
 
 
 ###### Radak on Psalms 18:31:2
@@ -5879,7 +5879,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:31:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:31:2)
 
 
-**אמרת יהוה צרופה** **ואמרתו צרופה** שאין בכל משפטיו סיג אלא הכל על קו היושר והאמונה **צרוף** ומזקק מכל סיג.
+**אמרת יהוה צרופה ואמרתו צרופה** שאין בכל משפטיו סיג אלא הכל על קו היושר והאמונה **צרוף** ומזקק מכל סיג.
 
 
 ###### Radak on Psalms 18:31:3
@@ -5898,7 +5898,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:32:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:32:1)
 
 
-**האל המאזרני חיל**הוא בעל הכח והוא נותן כח.
+**האל המאזרני חיל** הוא בעל הכח והוא נותן כח.
 
 
 ###### Radak on Psalms 18:32:2
@@ -5906,7 +5906,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:32:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:32:2)
 
 
-**ויתן תמים דרכי:**נותן שלם **דרכי**שלא נפקד אחד מאנשי במלחמה.
+**ויתן תמים דרכי:** נותן שלם **דרכי** שלא נפקד אחד מאנשי במלחמה.
 
 
 
@@ -5917,7 +5917,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:35:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:35:1)
 
 
-**מלמד ידי למלחמה** כשהייתי מצליח במלחמה לא הייתי מתהלל בגבורתי, אלא שהוא היה **מלמד**ומרגיל **ידי למלחמה**.
+**מלמד ידי למלחמה** כשהייתי מצליח במלחמה לא הייתי מתהלל בגבורתי, אלא שהוא היה **מלמד** ומרגיל **ידי למלחמה**.
 
 
 ###### Radak on Psalms 18:35:2
@@ -5925,7 +5925,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:35:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:35:2)
 
 
-**ונחתה קשת נחושה זרועתי:**כל כך למד **ידי**עד שיפילו **קשת נחושה**מאיבי, והיתה נשברת **בזרועתי**; וזהו דרך הפלגה. או פרושו כאלו שברוה **זרועתי** כי לא תועיל להם קשתם עמי. ופרוש **נחושה**: חזקה **כנחושה** והוא הברזל החזק; וכן ואת ארצכם כנחשה (ויקרא כו יט). ובמדרש (שוחר טוב): שהיה דוד נוטל **קשת נחושה** וכופפה. דבר אחר: נוח לו לאדם לכוף **קשת נחושה** ולא לכוף זרועותיו ל דוד.
+**ונחתה קשת נחושה זרועתי:** כל כך למד **ידי** עד שיפילו **קשת נחושה** מאיבי, והיתה נשברת **בזרועתי**; וזהו דרך הפלגה. או פרושו כאלו שברוה **זרועתי** כי לא תועיל להם קשתם עמי. ופרוש **נחושה**: חזקה **כנחושה** והוא הברזל החזק; וכן ואת ארצכם כנחשה (ויקרא כו יט). ובמדרש (שוחר טוב): שהיה דוד נוטל **קשת נחושה** וכופפה. דבר אחר: נוח לו לאדם לכוף **קשת נחושה** ולא לכוף זרועותיו ל דוד.
 
 
 
@@ -5936,7 +5936,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:36:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:36:1)
 
 
-**ותתן לי מגן ישעך**בכל המלחמות **ישעך**היה לי **מגן**, שלא נגפתי באחת מכל המלחמות, ולא היה זה אלא
+**ותתן לי מגן ישעך** בכל המלחמות **ישעך** היה לי **מגן**, שלא נגפתי באחת מכל המלחמות, ולא היה זה אלא
 
 
 ###### Radak on Psalms 18:36:2
@@ -5944,7 +5944,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:36:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:36:2)
 
 
-**וימינך תסעדני**ש**ימינך תסעדני**
+**וימינך תסעדני** ש**ימינך תסעדני**
 
 
 ###### Radak on Psalms 18:36:3
@@ -5952,7 +5952,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:36:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:36:3)
 
 
-**וענותך תרבני:**כלומר **ענותך** וחסידותך עשתה זאת. כי לא הייתי ראוי לכך, אלא שחסידותך **הרבתה**אותי; כי אני הייתי בעם מעט ואיבי בעם רב, **וענותך הרבתה**אותי והייתי מנצח כאלו הייתי אני רב מהם. ואמר: **וענותך** דרך משל כאלו השפלת כבודך להשגיח בי.
+**וענותך תרבני:** כלומר **ענותך** וחסידותך עשתה זאת. כי לא הייתי ראוי לכך, אלא שחסידותך **הרבתה** אותי; כי אני הייתי בעם מעט ואיבי בעם רב, **וענותך הרבתה** אותי והייתי מנצח כאלו הייתי אני רב מהם. ואמר: **וענותך** דרך משל כאלו השפלת כבודך להשגיח בי.
 
 
 
@@ -6004,7 +6004,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:40:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:40:1)
 
 
-**ותאזרני חיל למלחמה אזרת**מתני **בחיל** ובכח.
+**ותאזרני חיל למלחמה אזרת** מתני **בחיל** ובכח.
 
 
 ###### Radak on Psalms 18:40:2
@@ -6012,7 +6012,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:40:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:40:2)
 
 
-**תכריע קמי תחתי:**ולא מעדתי, והם מעדו **והכרעתם תחתי.**
+**תכריע קמי תחתי:** ולא מעדתי, והם מעדו **והכרעתם תחתי.**
 
 
 
@@ -6053,7 +6053,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:43:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:43:1)
 
 
-**ואשחקם כעפר על פני רוח כטיט חצות אריקם: אריקם**הנח תמורת הדג"ש כי שרשו רקק מענין רקק הנזכר בדברי רבותינו, זכרם לברכה, (בבלי חולין כז ב): עוף הנברא מן הרקק. ופרושו: אשימם רקק, כמו **טיט חוצות.** או יהיה מענין רקוק בשר כמו ורקיקי מצות (שמות כט ב; ובמקומות אחרים).
+**ואשחקם כעפר על פני רוח כטיט חצות אריקם: אריקם** הנח תמורת הדג"ש כי שרשו רקק מענין רקק הנזכר בדברי רבותינו, זכרם לברכה, (בבלי חולין כז ב): עוף הנברא מן הרקק. ופרושו: אשימם רקק, כמו **טיט חוצות.** או יהיה מענין רקוק בשר כמו ורקיקי מצות (שמות כט ב; ובמקומות אחרים).
 
 
 
@@ -6064,7 +6064,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:44:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:44:1)
 
 
-**תפלטי מריבי עם** ובספר שמואל (ב כב מד): מריבי עמי. אמר: **תפלטני**ממלחמת שאול והסומכים את ידו מבני עמי, גם אבשלום ואשר עמו.
+**תפלטי מריבי עם** ובספר שמואל (ב כב מד): מריבי עמי. אמר: **תפלטני** ממלחמת שאול והסומכים את ידו מבני עמי, גם אבשלום ואשר עמו.
 
 
 ###### Radak on Psalms 18:44:2
@@ -6072,7 +6072,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:44:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:44:2)
 
 
-**תשימני לראש גוים מריבי עם**מלטתני ושמתני **לראש**אמות העולם.
+**תשימני לראש גוים מריבי עם** מלטתני ושמתני **לראש** אמות העולם.
 
 
 ###### Radak on Psalms 18:44:3
@@ -6107,7 +6107,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:45:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:45:2)
 
 
-**בני נכר יכחשו לי**מיראתם אותי **יכחשו**ויכזבו **לי.** אותם שהיו במלחמה נגדי יאמרו: לא נלחמנו עליך ולא היינו לנגדך. או פרושו: **יכחשו**לבני בריתם בעבורי כמו ארם שהיו בברית עם בני עמון; וכאשר ראו כי נגפו נאמר (שם ב י יט): וישלמו את ישראל ויעבדום ויראו ארם להושיע עוד את בני עמון.
+**בני נכר יכחשו לי** מיראתם אותי **יכחשו** ויכזבו **לי.** אותם שהיו במלחמה נגדי יאמרו: לא נלחמנו עליך ולא היינו לנגדך. או פרושו: **יכחשו** לבני בריתם בעבורי כמו ארם שהיו בברית עם בני עמון; וכאשר ראו כי נגפו נאמר (שם ב י יט): וישלמו את ישראל ויעבדום ויראו ארם להושיע עוד את בני עמון.
 
 
 
@@ -6126,7 +6126,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:46:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:46:2)
 
 
-**ויחרגו ממסגרותיהם:**אפילו במקום שהם נסגרים שם מפחדם, אפילו שם יפחדו. **ויחרגו** מתרגום ומחדרים אימה (דברים לב כה): ומתוניא חרגת מותא.
+**ויחרגו ממסגרותיהם:** אפילו במקום שהם נסגרים שם מפחדם, אפילו שם יפחדו. **ויחרגו** מתרגום ומחדרים אימה (דברים לב כה): ומתוניא חרגת מותא.
 
 
 
@@ -6148,7 +6148,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:48:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:48:1)
 
 
-**האל הנותן נקמות לי הנקמות** שאני נוקם מאיבי הוא **נותן** אותם **לי**, כלומר **נותן לי**הכח.
+**האל הנותן נקמות לי הנקמות** שאני נוקם מאיבי הוא **נותן** אותם **לי**, כלומר **נותן לי** הכח.
 
 
 ###### Radak on Psalms 18:48:2
@@ -6186,7 +6186,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:50:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:50:2)
 
 
-**אודך בגוים יהוה**לפני כל ה**גוים** שהם נשמעים אלי ועובדים אותי **אודה**, כי הגבורה והכח מאתך יי' הם לי
+**אודך בגוים יהוה** לפני כל ה**גוים** שהם נשמעים אלי ועובדים אותי **אודה**, כי הגבורה והכח מאתך יי' הם לי
 
 
 ###### Radak on Psalms 18:50:3
@@ -6205,7 +6205,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:51:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:51:1)
 
 
-**מגדל ישועות מגדל**ובספר שמואל (ב כב נא): מגדול, והוא תאר; והענין אחד.
+**מגדל ישועות מגדל** ובספר שמואל (ב כב נא): מגדול, והוא תאר; והענין אחד.
 
 
 Magdil ["{God} magnifies"] salvations. Magdil, and in the Book of (II) Samuel (22:51), [it is written as] migdol ["a tower"], and it is a descriptor--but the idea is one [and the same].
@@ -6224,7 +6224,7 @@ Magdil ["{God} magnifies"] salvations. Magdil, and in the Book of (II) Samuel (2
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:51:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/18:51:3)
 
 
-**לדוד ולזרעו עד עולם:**וכמו שהגדיל ישועותיו ועשה לו **חסד** כן יעשה **לזרעו עד עולם**.
+**לדוד ולזרעו עד עולם:** וכמו שהגדיל ישועותיו ועשה לו **חסד** כן יעשה **לזרעו עד עולם**.
 
 
 
@@ -6252,7 +6252,7 @@ Magdil ["{God} magnifies"] salvations. Magdil, and in the Book of (II) Samuel (2
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:2:1)
 
 
-**השמים מספרים כבוד אל**יש מפרשים (בעל התרגום וזולתו): כדרך או שיח לארץ ותרך (איוב יב ח); וכן שאל נא בהמות ותרך (שם ז); וכן **השמים מספרים**. כי מהנפלאות והמעשים הגדולים שאדם רואה בשמים יספר האדם כבוד האל; וזהו שאמר **אין אמר ואין דברים בלי נשמע קולם**, כלומר: לא שהם מספרים בדברים, אלא ממה שרואה אדם בהם **מספרים** בני אדם **כבוד אל**. ונוכל לפרש: **מספרים** על **השמים** ועל **הרקיע** עצמם, כי במהלכם ובסבובם על סדר נכון יראה כבוד האל יתברך; ואותו הוא הספור וההגדה, על דרך: השלח אמרתו ארץ עד מהרה ירוץ דברו (תהלים קמז טו). ומה שאמר: **אין אמר ואין דברים**, **אין דברים** כדברי בני אדם, אלא המעשה שיעשו הם הדברים והם הספור וההגדה; וכן אמר: **ובקצה תבל מליהם.** והרב מורה צדק, החכם הגדול רבנו משה פרש (מורה הנבוכים ב ה): **מספרים** על **השמים**. כי דעתו ודעת הפילוסופים, כי הגלגלים חיים משכילים עובדים לאל ומשבחים אותו שבח גדול ומהללים אותו מהללים עצומים וגדולים. ועל כן אמר: **השמים מספרים כבוד אל ומעשה ידיו מגיד הרקיע**, ועם כי הספור וההדה אינם בפה ובלשון; וזהו שאמר: **אין אמר ואין דברים בלי נשמע קולם**, אלא הספור וההגדה להם כמו ציור שיציר האדם בלבבו מדברי שבח והודאה מבלי שיוציאם בשפה.
+**השמים מספרים כבוד אל** יש מפרשים (בעל התרגום וזולתו): כדרך או שיח לארץ ותרך (איוב יב ח); וכן שאל נא בהמות ותרך (שם ז); וכן **השמים מספרים**. כי מהנפלאות והמעשים הגדולים שאדם רואה בשמים יספר האדם כבוד האל; וזהו שאמר **אין אמר ואין דברים בלי נשמע קולם**, כלומר: לא שהם מספרים בדברים, אלא ממה שרואה אדם בהם **מספרים** בני אדם **כבוד אל**. ונוכל לפרש: **מספרים** על **השמים** ועל **הרקיע** עצמם, כי במהלכם ובסבובם על סדר נכון יראה כבוד האל יתברך; ואותו הוא הספור וההגדה, על דרך: השלח אמרתו ארץ עד מהרה ירוץ דברו (תהלים קמז טו). ומה שאמר: **אין אמר ואין דברים**, **אין דברים** כדברי בני אדם, אלא המעשה שיעשו הם הדברים והם הספור וההגדה; וכן אמר: **ובקצה תבל מליהם.** והרב מורה צדק, החכם הגדול רבנו משה פרש (מורה הנבוכים ב ה): **מספרים** על **השמים**. כי דעתו ודעת הפילוסופים, כי הגלגלים חיים משכילים עובדים לאל ומשבחים אותו שבח גדול ומהללים אותו מהללים עצומים וגדולים. ועל כן אמר: **השמים מספרים כבוד אל ומעשה ידיו מגיד הרקיע**, ועם כי הספור וההדה אינם בפה ובלשון; וזהו שאמר: **אין אמר ואין דברים בלי נשמע קולם**, אלא הספור וההגדה להם כמו ציור שיציר האדם בלבבו מדברי שבח והודאה מבלי שיוציאם בשפה.
 
 
 **The heavens declare the glory of God:** – There are interpreters (Targumist and others) who take this as like “Or speak to the earth,and it shall teach thee” (Job 12:8), and “Ask now the beasts, and they shall teach thee” (ibid. 7); and so The heavens declare, for from the wonders and mighty works which man sees in the heavens he declares the glory of God. And this is what he (means when he) says: There is no speech nor words; Their voice cannot be heard, suggesting not that they declare in words, but from what man sees in them the sons of men declare the glory of God. We are able to explain declare with reference to the heavens and the firmament themselves, for by their course and circuit in an appointed order the glory of God – Blessed be He! – is seen; and that is the “declaring” and “telling,” on the analogy of “He sendeth out His commandment upon earth; His word runneth very swiftly.” (Ps. 147:15.) And when he says: There is no speech nor words (he means) no words like the words of men, but the work they do stands for the words, and constitutes the “declaring” and the “telling”; and so he says: And their speech to the end of the world. The great teacher of righteousness, the great sage our Rabbi Moses, has interpreted (Guide for the Perplexed, 2. 5) “declare” of the heavens, for his opinion and that of the Philosophers is that the spheres are living intelligences, serving God and praising Him with great praise, and singing His glory in great and mighty songs. And so he says: The heavens declare the glory of God; And the firmament telleth His handywork, notwithstanding that the “declaring” and the “telling” are not with mouth and tongue. This is what he (means when he) says: There is neither speech nor language; Their voice cannot be heard, but the “declaring” and the “telling” are to them like an image of the words and praises which a man forms in his mind without their actual issuing forth in speech.
@@ -6277,7 +6277,7 @@ Magdil ["{God} magnifies"] salvations. Magdil, and in the Book of (II) Samuel (2
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:3:1)
 
 
-**יום ליום יביע אמר ולילה ללילה יחוה דעת: יביע** ידבר, כמו הנה יביעון בפיהם (תהלים נט ח); תבענה שפתי (שם קיט קעא). ופרושו: **היום** הזה ידבר בעבור **היום**הבא אחריו, ו**הלילה**בעבור **הלילה** שיבא אחריו. כלומר: בסדר התנועות **ביום ובלילה** כמו שהיה מששת ימי בראשית כן הוא וכן יהיה לעולם, לא נשתנה ולא נתחלף דבר; אם כן **היום** הזה מגיד בעבור מחר כי ידוע כי כן יהיה.
+**יום ליום יביע אמר ולילה ללילה יחוה דעת: יביע** ידבר, כמו הנה יביעון בפיהם (תהלים נט ח); תבענה שפתי (שם קיט קעא). ופרושו: **היום** הזה ידבר בעבור **היום** הבא אחריו, ו**הלילה** בעבור **הלילה** שיבא אחריו. כלומר: בסדר התנועות **ביום ובלילה** כמו שהיה מששת ימי בראשית כן הוא וכן יהיה לעולם, לא נשתנה ולא נתחלף דבר; אם כן **היום** הזה מגיד בעבור מחר כי ידוע כי כן יהיה.
 
 
 **Day to day uttereth speech, And night unto night sheweth knowledge.** – יביע, uttereth, i.e. “speaks,” as “Behold, they utter (speak) (יביעון) ivith their mouth” (Ps. 59:8); “Let my lips utter (תנענה) praise” (ibid. 119:171). The interpretation of the verse is: To-day speaks for the sake of the day that comes after it, and to-night for the sake of the night which shall follow it; meaning, in the orderly sequence of the movements (of the heavenly bodies) by day and night as it has been since the six days of Creation, so it is now, and so it shall be for ever: nothing is changed or altered. If so, to-day tells for the sake of to-morrow, for it is certain that so it shall be.
@@ -6305,7 +6305,7 @@ Magdil ["{God} magnifies"] salvations. Magdil, and in the Book of (II) Samuel (2
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:5:1)
 
 
-**בכל הארץ יצא קום קום**בנינם; וכן קו לקו (ישעיהו כה יא), לפי שהבנין יעשה בהטית הקו. כלומר מעשה הגלגלים והככבים **יצא בכל הארץ**; וכן
+**בכל הארץ יצא קום קום** בנינם; וכן קו לקו (ישעיהו כה יא), לפי שהבנין יעשה בהטית הקו. כלומר מעשה הגלגלים והככבים **יצא בכל הארץ**; וכן
 
 
 **Their line is gone out through all the earth:** – Their line, i.e. (the line) of their construction; and so (in the verse) “line upon line” (Is. 28:10), because the structure is made by stretching out the line. He means that the work of the spheres and constellations has gone out into all the earth. And so
@@ -6377,7 +6377,7 @@ Magdil ["{God} magnifies"] salvations. Magdil, and in the Book of (II) Samuel (2
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:7:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:7:2)
 
 
-**ותקופתו על קצותם על**כל **קצות** השמים הוא מהלכו. ואמר: **ותקופתו** שפרושו: סבובו, כמו תקופת השנה (שמות לד כב), לפי שסובב הרוחות וישוב למקום זריחתו, כמו שאמר שלמה (קהלת א ו): הולך אל דרום וסובב אל צפון, שמהלכו ביום נראה ברוח דרום והולך למערב וסובב רוח צפון בלילה עד שישוב בבקר אל הרוח שזרח ממנו. וכן בדברי רבותינו, זכרם לברכה (בבלי ערובין נו א): הולך אל דרום ביום וסובב אל צפון בלילה. וזה למראית העין לבד, לפי שמהלכו נוטה לצד דרום, אבל לא ילך לפאת דרום. אך לפי חכמת התכונה לא נאמר זה בתקופת היום אלא בתקופת השנה שהוא אל דרום בימי החרף ובצפון בימי הקיץ, וזה נראה לעינים וידוע וברור. וכן בדברי רבותינו, זכרם לברכה, בפרקי רבי אליעזר (פרק ששי) הולך אל דרום בתקופת תשרי ובתקופת טבת, וסובב אל צפון בתקופת ניסן ובתקופת תמוז.
+**ותקופתו על קצותם על** כל **קצות** השמים הוא מהלכו. ואמר: **ותקופתו** שפרושו: סבובו, כמו תקופת השנה (שמות לד כב), לפי שסובב הרוחות וישוב למקום זריחתו, כמו שאמר שלמה (קהלת א ו): הולך אל דרום וסובב אל צפון, שמהלכו ביום נראה ברוח דרום והולך למערב וסובב רוח צפון בלילה עד שישוב בבקר אל הרוח שזרח ממנו. וכן בדברי רבותינו, זכרם לברכה (בבלי ערובין נו א): הולך אל דרום ביום וסובב אל צפון בלילה. וזה למראית העין לבד, לפי שמהלכו נוטה לצד דרום, אבל לא ילך לפאת דרום. אך לפי חכמת התכונה לא נאמר זה בתקופת היום אלא בתקופת השנה שהוא אל דרום בימי החרף ובצפון בימי הקיץ, וזה נראה לעינים וידוע וברור. וכן בדברי רבותינו, זכרם לברכה, בפרקי רבי אליעזר (פרק ששי) הולך אל דרום בתקופת תשרי ובתקופת טבת, וסובב אל צפון בתקופת ניסן ובתקופת תמוז.
 
 
 **And his circuit over the ends of it:** – Over all the ends of the heaven is his course. And he says: And his circuit, the interpretation being “his round,” as “the cycle (round) of the year” (Exod. 34:22), because he goes round the (four) quarters and returns to the place of his rising, as Solomon says (Koh. 1:6): “He goeth toward the south and roundeth unto the north” because his course in a day is seen in the south quarter, and he proceeds to the west, and rounds the north quarter at night until he returns in the morning to the quarter from which he rose. And so, in the words of our Rabbis of blessed memory (Babli, 'Erubin 56a), “He proceeds towards the south by day and goes round to the north at night.” This, however, is in appearance only; for his course inclines toward the south side, but does not go to the angle of the south. But according to Astronomy, this is not said of the cycle of the day, but of the year, because he (the sun) inclines southwards in winter and to the north in summer, and this is apparent to the eyes and clear and certain. And so, in the words of our Rabbis of blessed memory, in the Chapters of Rabbi Eliezer (ch. 6): “He goes towards the south in the Tekuphah of Tisri and in the Tekuphah of Tebeth, and goes round to the north at the Tekuphah of Nisan and the Tekuphah of Tammuz.”
@@ -6388,7 +6388,7 @@ Magdil ["{God} magnifies"] salvations. Magdil, and in the Book of (II) Samuel (2
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:7:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:7:3)
 
 
-**ואין נסתר מחמתו:** כי הוא השמש בכל העולם הוא; ואף על פי שאינו בשוה בכל מקום. ואמר: **ואין נסתר מחמתו**, ולא אמר: **ואין נסתר** ממאורו, כי יוכל האדם להסתר ממאורו ולא מחמו, כי אפילו בחדרי חדרים ישיגנו חמו. והחכם רבי אברהם בן עזרא פרש: **ואין נסתר מחמתו**, כי חם השמש בעולם כדמות חם הלב בגוף כראית חכמת התולדת, והנה הוא חיים לכל הגופות: אם כן פרושו: **אין נסתר**מתועלת **חמתו**.
+**ואין נסתר מחמתו:** כי הוא השמש בכל העולם הוא; ואף על פי שאינו בשוה בכל מקום. ואמר: **ואין נסתר מחמתו**, ולא אמר: **ואין נסתר** ממאורו, כי יוכל האדם להסתר ממאורו ולא מחמו, כי אפילו בחדרי חדרים ישיגנו חמו. והחכם רבי אברהם בן עזרא פרש: **ואין נסתר מחמתו**, כי חם השמש בעולם כדמות חם הלב בגוף כראית חכמת התולדת, והנה הוא חיים לכל הגופות: אם כן פרושו: **אין נסתר** מתועלת **חמתו**.
 
 
 **And there is nothing hid from the heat thereof:** – for it is the same sun in all the world, and that although he is not equally in every place. And he says: And there is nothing hid from the heat thereof, but does not say And there is nothing hid from the light thereof for man is able to hide from (the sun's) light, but not from his heat; even in his innermost chamber (the sun's) heat reaches him. And the learned Rabbi Abraham ben Ezra ex-pounds: And there is nothing hid from the heat thereof “for the sun gives heat in the world just as the heart produces warmth in the body, as Physiology proves; and he is (gives) life to all bodies.” If this is right, the interpretation will be: There is nothing hid from the benefit of his heat.
@@ -6402,7 +6402,7 @@ Magdil ["{God} magnifies"] salvations. Magdil, and in the Book of (II) Samuel (2
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:8:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:8:1)
 
 
-**תורת יהוה** מה שסמך ענין התורה לענין השמש? רצה לומר: כמו שהשמים והשמש והגלגלים מעידים ומספרים על כבוד האל ועל חכמתו, כן התורה והמצות אשר צוה לעמו ישראל מעידות על חכמתו ועל ישרו כמו שאמר (דברים ד ח): אשר לו חקים ומשטים צדיקם ככל התורה הזאת. ועוד אמר: כמו שהשמים והשמש מועילים לעולם ובהם העולם עומד כן **התורה**, שהיא **תמימה**והיא **משיבת נפש** וקיום הנפש בה כמו שקיום העולם בשמש; כי הנפש בגוף כמו הגר בארץ נכריה שאין לו עוזרים וסומכים, כי עוזרי הגוף רבים רודפים אחר התאוה והיא כיחידה ושבויה ביניהם. וכן אמר שלמה והמשיל אותה לאיש מסכן וחכם (קהלת ט טו). והנה **התורה משיבת הנפש** שמורה האדם הדרך הישרה ומסירה אותו מתאות העולם וממכשולות רבים. והנה היא **משיבה** את **הנפש** משביה וממאסרה אל תולדתה ואל מקום כבודה. וספר דוד בתורה ובמצות ובמשפטים על אמתתם ועל ישרם. **והתורה** היא תכונת המצוה היאך תעשה, והוא מענין ולא שמעתי בקול מורי (משלי ה יג); ולהורת נתן בלבו (שמות לה לד), שמורה על תכונת הדבר, כמו תורת הבהמה והעוף (ויקרא יא מו), תורת המצרע (שם יד ב); תורת הילדת (שם יב ז); תורת הזב (שם טו לב); תורת הנזיר (במדבר ו כא); ואף על פי כן הספר נקרא בשם **התורה** מבראשית עד לעיני כל ישראל כמו שכתוב (דברים לא ט): ויכתב משה את התורה הזאת; לקח את ספר התורה הזה (שם כו); כי ספר מעשה בראשית וספר ענין האבות, וכן ספר כל שאר הדברים כלם מורים על האל, כי הוא יוצר העולם ועל טובתו ועל ברואיו והשגחתו בטובים וברעים. והזכיר **המצות**, והוא מה שצוה האל לעשות בדרכי עבודת האל ואהבתו כאדון המצוה לעבדו. **והעדות** היא מה שהוא עדות בין ישראל לאל שקבלו הם אותו לאלה והוא קבלם לעם סגלה, כמו ארון העדת (שמות כה כב); אהל העדות (במדבר יז כג). כי המצות אשר צוו ישראל בהן הן עדות, והלחות שהיו בהם עשרת הדברים, שהם כל התורה כלה, והדברים ההם היו עדות גדולה לישראל בראותם כבודו על הר סיני בקולות ולפידים; והמראה הגדול ההוא הוא עדות להם ולבניהם עד עולם. וכן שמירת השבת והמועדים להם עדות ואות וזכרון; ושמטה ויובל הכל הוא עדות להם ולבניהם עד עולם, כמו שאמר כי לי כל הארץ (שמות יט ה); עבדי הם (ויקרא כה נה). ואמר: **פקודי יי'** על מצות השכל, שהאל הפקידם ונתנם בלב; והשכל מורה עליהם: ואמר: **היראה**, שהיא ראשית המצות ועקרן, כי העבד אם לא יירא האדון לא יעשה מצותו. והיראה הגמורה בסתר. ואמר: **המשפטים**, שהם הדינים בין אדם לחברו. והנה זכר לכן כל לשונות המצוה לבד **חקים**. והטעם כי אמר עליהן **תמימה,** **משיבת נפש, נאמנה, מחכימת פתי, ישרים, משמחי לב, ברה, מאירת עינים, טהורה, אמת, צדקו יחדיו, הנחמדים ומתוקים:** וכל זה לא יתכן לומר אלא על המצות שטעמן גלוי ונראה: והחקים כמו אכילת חזיר ולבישת שעטנז והדומין להן שאין טעמם גלוי לכל, איך יאמר עליהם **נחמדים ומתוקים וטהורים?** ואף על פי שהם כן למי שטעמם נראה לו, הנה אין טעמם נראה לרוב בני אדם. ואמר:
+**תורת יהוה** מה שסמך ענין התורה לענין השמש? רצה לומר: כמו שהשמים והשמש והגלגלים מעידים ומספרים על כבוד האל ועל חכמתו, כן התורה והמצות אשר צוה לעמו ישראל מעידות על חכמתו ועל ישרו כמו שאמר (דברים ד ח): אשר לו חקים ומשטים צדיקם ככל התורה הזאת. ועוד אמר: כמו שהשמים והשמש מועילים לעולם ובהם העולם עומד כן **התורה**, שהיא **תמימה** והיא **משיבת נפש** וקיום הנפש בה כמו שקיום העולם בשמש; כי הנפש בגוף כמו הגר בארץ נכריה שאין לו עוזרים וסומכים, כי עוזרי הגוף רבים רודפים אחר התאוה והיא כיחידה ושבויה ביניהם. וכן אמר שלמה והמשיל אותה לאיש מסכן וחכם (קהלת ט טו). והנה **התורה משיבת הנפש** שמורה האדם הדרך הישרה ומסירה אותו מתאות העולם וממכשולות רבים. והנה היא **משיבה** את **הנפש** משביה וממאסרה אל תולדתה ואל מקום כבודה. וספר דוד בתורה ובמצות ובמשפטים על אמתתם ועל ישרם. **והתורה** היא תכונת המצוה היאך תעשה, והוא מענין ולא שמעתי בקול מורי (משלי ה יג); ולהורת נתן בלבו (שמות לה לד), שמורה על תכונת הדבר, כמו תורת הבהמה והעוף (ויקרא יא מו), תורת המצרע (שם יד ב); תורת הילדת (שם יב ז); תורת הזב (שם טו לב); תורת הנזיר (במדבר ו כא); ואף על פי כן הספר נקרא בשם **התורה** מבראשית עד לעיני כל ישראל כמו שכתוב (דברים לא ט): ויכתב משה את התורה הזאת; לקח את ספר התורה הזה (שם כו); כי ספר מעשה בראשית וספר ענין האבות, וכן ספר כל שאר הדברים כלם מורים על האל, כי הוא יוצר העולם ועל טובתו ועל ברואיו והשגחתו בטובים וברעים. והזכיר **המצות**, והוא מה שצוה האל לעשות בדרכי עבודת האל ואהבתו כאדון המצוה לעבדו. **והעדות** היא מה שהוא עדות בין ישראל לאל שקבלו הם אותו לאלה והוא קבלם לעם סגלה, כמו ארון העדת (שמות כה כב); אהל העדות (במדבר יז כג). כי המצות אשר צוו ישראל בהן הן עדות, והלחות שהיו בהם עשרת הדברים, שהם כל התורה כלה, והדברים ההם היו עדות גדולה לישראל בראותם כבודו על הר סיני בקולות ולפידים; והמראה הגדול ההוא הוא עדות להם ולבניהם עד עולם. וכן שמירת השבת והמועדים להם עדות ואות וזכרון; ושמטה ויובל הכל הוא עדות להם ולבניהם עד עולם, כמו שאמר כי לי כל הארץ (שמות יט ה); עבדי הם (ויקרא כה נה). ואמר: **פקודי יי'** על מצות השכל, שהאל הפקידם ונתנם בלב; והשכל מורה עליהם: ואמר: **היראה**, שהיא ראשית המצות ועקרן, כי העבד אם לא יירא האדון לא יעשה מצותו. והיראה הגמורה בסתר. ואמר: **המשפטים**, שהם הדינים בין אדם לחברו. והנה זכר לכן כל לשונות המצוה לבד **חקים**. והטעם כי אמר עליהן **תמימה, משיבת נפש, נאמנה, מחכימת פתי, ישרים, משמחי לב, ברה, מאירת עינים, טהורה, אמת, צדקו יחדיו, הנחמדים ומתוקים:** וכל זה לא יתכן לומר אלא על המצות שטעמן גלוי ונראה: והחקים כמו אכילת חזיר ולבישת שעטנז והדומין להן שאין טעמם גלוי לכל, איך יאמר עליהם **נחמדים ומתוקים וטהורים?** ואף על פי שהם כן למי שטעמם נראה לו, הנה אין טעמם נראה לרוב בני אדם. ואמר:
 
 
 **The Law of the Lord:** – Why does he join the idea of the Law with that of the sun? His meaning is, that as the heavens and the sun and the spheres are witnessing to and declaring the glory of God and His wisdom, so the Law and the Commandments which He has commanded His people Israel witness to His wisdom and uprightness, as it says (Deut. 4:8), “(What great nation is there) that hath statutes and judgments so righteous as all this Law?” And further he says that as the heavens and the sun benefit the world, and through them the world continues to exist, so is the Law, which is perfect and restores the soul, and upon which (depends) the preservation of the soul as the preservation of the world (depends) upon the sun; for the soul in the body is as a stranger in a foreign land who has none to help or assist him, for the agents which minister to the body are for the most part such as follow after the appetites, and she (the soul) is as a solitary one and captive amongst them. So also says Solomon, who compares her to a poor wise man (Koh. 9:15). And notice the Law restoreth the soul in that it teaches man the right way and draws him away from worldly desires and from many stumbling-blocks. And notice it restoreth the soul from captivity and confinement to her (rightful) birth and the place of her glory. And David declares in respect of the Law and the commandments and the judgments, their truth and uprightness. Now the Law (תורה, lit. teaching) is the orderly setting forth of the commandment with reference to the manner of its performance; and this (may be understood) from the general sense of such passages as “I have not obeyed the voice of my teachers (מורי)” (Prov. 5:13); “and to teach (להורת) He hath put in his heart” (Exod. 35:34); for (the Torah) teaches the ordering of a thing, as “the law (Torah) of the beast and of the fowl” (Lev. 11:46); “the law of the leper” (ibid. 14:2); “the law of her that beareth” (ibid. 12:7); “the law of him that hath an issue” (ibid. 15:32); “the law of the Nazirite” (Num. 6:21). Nevertheless the book (itself) is called by the name of the Law (Torah) from Genesis to Deuteronomy, as is written (Deut. 31:9): “And Moses wrote this Law”; “Take this book of the Law” (ibid. 26); (this is) because it narrates the history of Creation and also narrates the affairs of the Fathers; it likewise sets forth every single one of the things which teach about God: that He is the founder of the world, of His goodness and of the beings created by Him, and His providence in the case both of the good and the evil. He mentions the commandments also – that is, what God commanded (man) to do in the ways of the service of God and love of Him, as of a master who gives commandment to his servant. And the testimony – that is, what was testimony between Israel and God, that they had accepted Him for (their) God, and He had accepted them for a peculiar people; cf “the ark of the testimony” (Exod. 25:22); “the tent of the testimony” (Num. 17:23). For the commandments about which Israel received commands – these are the testimony, and also the tables which had on them the Ten Words, which contain (are) the whole Law entirely; and these Words were a great testimony to Israel when they saw His glory on Mount Sinai in the thunderings and lightning; and that great sight was the testimony to them and their children for ever. So also the observance of the Sabbath and the festivals is to them a testimony and a sign and memorial; the (year of) release also, and the jubilee – all is a testimony to them and their children for ever; as it says, “for all the earth is Mine” (Exod. 19:5); “they are My servants” (Lev. 25:55). He says: the precepts of the Lord in respect of the commandments of the understanding which God has ordained and put in the heart; and about these the understanding teaches. He says fear because it is the beginning of the commandments and their root; for the servant, unless he fear the master, will not do his behests, and perfect fear is in secret. He says also judgments – that is, the rules (that are to be observed) between a man and his fellow. Now it is to be noticed he has mentioned for us all the different kinds of commandments except “statutes” (חקים). The reason is that he applies to them (such epithets as) perfect, restoring the soul, sure, making wise the simple, right, rejoicing the heart, pure, enlightening the eyes, clean, true, righteous altogether, to be desired, and sweet; all which it is only admissible to apply to the commandments whose reason is clear and apparent; whereas the “statutes,” such as those regarding the eating of swine's flesh and wearing mixed stuffs and the like, whose reason is not clear to all how could it be said of them that they are to be desired, are sweet and pure? And although they are such to him to whom their reasonableness is apparent, yet this is not apparent to the great majority of men. And he says:
@@ -6554,7 +6554,7 @@ Magdil ["{God} magnifies"] salvations. Magdil, and in the Book of (II) Samuel (2
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:11:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:11:1)
 
 
-**הנחמדים מזהב**אמר: כי דברי התורה והמצות הם **נחמדים** יותר **מזהב**
+**הנחמדים מזהב** אמר: כי דברי התורה והמצות הם **נחמדים** יותר **מזהב**
 
 
 **More to be desired are they than gold:** – He says that the words of the Law and the commandments are to be desired more than gold.
@@ -6626,7 +6626,7 @@ Magdil ["{God} magnifies"] salvations. Magdil, and in the Book of (II) Samuel (2
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:13:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:13:1)
 
 
-**שגיאות מי יבין מנסתרות נקני:**אמת הוא, כי לבי ורצוני אל מצותיך, אבל זה אני מבקש ממך שת**נקני מנסתרות**, כי **שגיאות מי יבין**, כי אין מי שידע ויבין הכל, כי במקומות **ישגה** ויהיה הדבר **נסתר**מעיניו; ועל זה אני מבקש ממך שלא תענישני על **הנסתרות** אלא **תנקני** מהם.
+**שגיאות מי יבין מנסתרות נקני:** אמת הוא, כי לבי ורצוני אל מצותיך, אבל זה אני מבקש ממך שת**נקני מנסתרות**, כי **שגיאות מי יבין**, כי אין מי שידע ויבין הכל, כי במקומות **ישגה** ויהיה הדבר **נסתר** מעיניו; ועל זה אני מבקש ממך שלא תענישני על **הנסתרות** אלא **תנקני** מהם.
 
 
 **Who can discern his errors? Clear Thou me from hidden faults.** – It is true that my heart and will are directed towards Thy commandments, but this I ask of Thee, that Thou clear me from hidden faults, for his errors who can discern? for there is no one who knows and discerns all, for somewhere or other he errs and the matter is hidden from his eyes; and for this I make request, that Thou punish me not for my hidden faults, but that Thou clear me from them.
@@ -6662,7 +6662,7 @@ Magdil ["{God} magnifies"] salvations. Magdil, and in the Book of (II) Samuel (2
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:14:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/19:14:3)
 
 
-**ונקיתי מפשע רב: הפשע** הוא יותר רע מהזדון, כי הזדון הוא מתאותו בדבר הוא עובר במזיד; אבל **הפשע רב** הוא המורד באדוניו, ויבזה מצותיו, ויעשה העברה, אף על פי שאינו מתאוה אליה. ומי שהוא רגיל **בזדונות** יבא לידי המרד; לפיכך אמר דוד: אם **תנקני מהשגיאות**, ותסיעני על **הזדונות**שלא **ימשלו בי**, אם כן לעולם לא אהיה מזיד: ואם לא אהיה מזיד עוד, בודאי לא אהיה פושע; וזהו שאמר: **ונקיתי מפשע רב.** ו**רב** ענינו: גדול, כי הגדול שבמעשים הרעים ובעברות הוא המרד. ואחר התפללו זה שאל מהאל שיקבל תפלתו.
+**ונקיתי מפשע רב: הפשע** הוא יותר רע מהזדון, כי הזדון הוא מתאותו בדבר הוא עובר במזיד; אבל **הפשע רב** הוא המורד באדוניו, ויבזה מצותיו, ויעשה העברה, אף על פי שאינו מתאוה אליה. ומי שהוא רגיל **בזדונות** יבא לידי המרד; לפיכך אמר דוד: אם **תנקני מהשגיאות**, ותסיעני על **הזדונות** שלא **ימשלו בי**, אם כן לעולם לא אהיה מזיד: ואם לא אהיה מזיד עוד, בודאי לא אהיה פושע; וזהו שאמר: **ונקיתי מפשע רב.** ו**רב** ענינו: גדול, כי הגדול שבמעשים הרעים ובעברות הוא המרד. ואחר התפללו זה שאל מהאל שיקבל תפלתו.
 
 
 **Then I shall be clear from great transgression:** – פשׁע (transgression) is worse than זדון (passion); seeing that the sins of passion arise from his appetite in unchastity, he is a transgressor in so far as he acts wilfully; but רב פשע (great transgression) implies one who rebels against his Lord, whose command he despises, and he commits the transgression although he has no actual desire thereto. Also he who is habituated in sins of passion will fall into rebellion; therefore, says David: If Thou wilt clear me from my errors and help me against sins of passion so that they have not dominion over me – if so, I shall never be a wilful sinner; and if I am no longer a wilful sinner, surely I shall not be a transgressor (פושׁע); and this is what (he means when) he says: Then I shall be clear from great transgression. And the meaning of רב here is “great,” for the greatest of evil deeds and transgressions is rebellion. And after he has made this the subject of his prayer, he asks God to receive his prayer.
@@ -6726,7 +6726,7 @@ Magdil ["{God} magnifies"] salvations. Magdil, and in the Book of (II) Samuel (2
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:1:1)
 
 
-**למנצח מזמור לדוד:**למ"ד **לדוד** פרשתיה (למעלה בהקדמה) בעבור דוד, כמו אמרי לי אחי הוא (בראשית כ יג). המשורר היה אומר אותו בעבור **דוד** בצאתו למלחמה ואמר:
+**למנצח מזמור לדוד:** למ"ד **לדוד** פרשתיה (למעלה בהקדמה) בעבור דוד, כמו אמרי לי אחי הוא (בראשית כ יג). המשורר היה אומר אותו בעבור **דוד** בצאתו למלחמה ואמר:
 
 
 
@@ -6753,7 +6753,7 @@ Magdil ["{God} magnifies"] salvations. Magdil, and in the Book of (II) Samuel (2
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:2:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:2:3)
 
 
-**שם אלהי יעקב:** אמר **אלהי יעקב**לפי שראה **יעקב** עצמו בצרות יותר מאברהם ויצחק. וכן אמרו בדרש (שוחר טוב; דברים רבה ב): אלהי אברהם, אלהי יצחק אין כתיב כאן אלא **אלהי יעקב**. ואמר ריש לקיש משל לאשה עוברה שהיתה מקשה ללדת אמרין לה לית אנו ידעין מה נימר ליך אלא מאן דעני לאימך בעידן קשיותה יעני יתיך בקשיותך. כן כתיב ביעקב לאל הענה אתי ביום צרתי (בראשית לה ב) ולכן אמר להם דוד לישראל מי שענה ליעקב אביכם הוא יענה לכם, הוי אומר **ישגבך שם אלהי יעקב**. ובמקום אחר הוא אומר (בבלי ברכות סד א): מכאן לבעל הקורה שיכנס בעביה של קורה. כן יעקב הוא אבינו לבד; אבל אברהם היה לו בן אחר והוא ישמעאל, ויצחק היה לו עשו. גם יתכן לפרש כי פרוש **אלהי יעקב** על כל ישראל, כי נקראו יעקב וישראל, כמו אל תירא עבדי יעקב (ירמיהו ל י); וכן במקומות רבים.
+**שם אלהי יעקב:** אמר **אלהי יעקב** לפי שראה **יעקב** עצמו בצרות יותר מאברהם ויצחק. וכן אמרו בדרש (שוחר טוב; דברים רבה ב): אלהי אברהם, אלהי יצחק אין כתיב כאן אלא **אלהי יעקב**. ואמר ריש לקיש משל לאשה עוברה שהיתה מקשה ללדת אמרין לה לית אנו ידעין מה נימר ליך אלא מאן דעני לאימך בעידן קשיותה יעני יתיך בקשיותך. כן כתיב ביעקב לאל הענה אתי ביום צרתי (בראשית לה ב) ולכן אמר להם דוד לישראל מי שענה ליעקב אביכם הוא יענה לכם, הוי אומר **ישגבך שם אלהי יעקב**. ובמקום אחר הוא אומר (בבלי ברכות סד א): מכאן לבעל הקורה שיכנס בעביה של קורה. כן יעקב הוא אבינו לבד; אבל אברהם היה לו בן אחר והוא ישמעאל, ויצחק היה לו עשו. גם יתכן לפרש כי פרוש **אלהי יעקב** על כל ישראל, כי נקראו יעקב וישראל, כמו אל תירא עבדי יעקב (ירמיהו ל י); וכן במקומות רבים.
 
 
 
@@ -6799,7 +6799,7 @@ Magdil ["{God} magnifies"] salvations. Magdil, and in the Book of (II) Samuel (2
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:4:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:4:2)
 
 
-**כל מנחתך ¹ ועלתך ידשנה ידשנה** הסגו"ל במקום קמ"ץ; וכן ואקראה לך (שמואל א כח טו). ופרוש **ידשנה:**ישימה דשן, כלומר: שישלח אש לשרפה ויקבלנה ברצון.
+**כל מנחתך ¹ ועלתך ידשנה ידשנה** הסגו"ל במקום קמ"ץ; וכן ואקראה לך (שמואל א כח טו). ופרוש **ידשנה:** ישימה דשן, כלומר: שישלח אש לשרפה ויקבלנה ברצון.
 
 footnotes:
 ¹ כך הוא בכתב יד שלפנינו.
@@ -6848,7 +6848,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:6:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:6:2)
 
 
-**ובשם אלהינו נדגל** כלומר: **בשמו**נרים נסנו **ודגלנו.**
+**ובשם אלהינו נדגל** כלומר: **בשמו** נרים נסנו **ודגלנו.**
 
 
 ###### Radak on Psalms 20:6:3
@@ -6875,7 +6875,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:7:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:7:2)
 
 
-**כי הושיע יהוה משיחו** כלומר: **משיחו**ומלכו הוא, והוא רוצה בו; ולא כמו שהיו אומרים עליו איביו, כי חוטא היה, ולא היה רוצה האל בו, כמו שהיו אומרים לו אין ישועתה לו באלהים סלה (תהלים ג ג). ועתה כשתושיעהו יודו כלם, כי **משיחו** הוא והוא מושיעו.
+**כי הושיע יהוה משיחו** כלומר: **משיחו** ומלכו הוא, והוא רוצה בו; ולא כמו שהיו אומרים עליו איביו, כי חוטא היה, ולא היה רוצה האל בו, כמו שהיו אומרים לו אין ישועתה לו באלהים סלה (תהלים ג ג). ועתה כשתושיעהו יודו כלם, כי **משיחו** הוא והוא מושיעו.
 
 
 ###### Radak on Psalms 20:7:3
@@ -6913,7 +6913,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:9:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:9:1)
 
 
-**המה כרעו ונפלו המה**שהיו **ברכב**ו**בסוסים כרעו ונפלו:**
+**המה כרעו ונפלו המה** שהיו **ברכב** ו**בסוסים כרעו ונפלו:**
 
 
 ###### Radak on Psalms 20:9:2
@@ -6921,7 +6921,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:9:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:9:2)
 
 
-**ואנחנו**שהיינו כנופלים לפניהם, כש**נזכיר שם אלהינו**
+**ואנחנו** שהיינו כנופלים לפניהם, כש**נזכיר שם אלהינו**
 
 
 ###### Radak on Psalms 20:9:3
@@ -6929,7 +6929,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:9:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:9:3)
 
 
-**קמנו ונתעודד:**פרושו נתגאה ונתרומם עליהם. **ונתעודד** כמו מעודד ענוים יי' (תהלים קמז ו).
+**קמנו ונתעודד:** פרושו נתגאה ונתרומם עליהם. **ונתעודד** כמו מעודד ענוים יי' (תהלים קמז ו).
 
 
 
@@ -6940,7 +6940,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/20:10:1)
 
 
-**יהוה הושיעה המלך יעננו ביום קראנו:**זהו שהיו אומרים וצועקים במלחמה, כמו שאמר: **ואנחנו בשם יי' אלהינו נזכיר;** שהיו אומרים: **יי' הושיעה המלך יעננו ביום קראנו.** ופרוש **המלך:** האל, שהוא מלך העולם, ובידו להושיענו.
+**יהוה הושיעה המלך יעננו ביום קראנו:** זהו שהיו אומרים וצועקים במלחמה, כמו שאמר: **ואנחנו בשם יי' אלהינו נזכיר;** שהיו אומרים: **יי' הושיעה המלך יעננו ביום קראנו.** ופרוש **המלך:** האל, שהוא מלך העולם, ובידו להושיענו.
 
 
 
@@ -6954,7 +6954,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:1:1)
 
 
-**למנצח מזמור לדוד:** גם זה המזמור נאמר על דוד; ויש אומרים (בעל התרגום, שוחר טוב וזולתם): שנאמר על המלך המשיח. אם הוא על דוד פרוש **לדוד**: על דוד, כמו שפרשנו למעלה (כ א): ואחד מן המשוררים אמרו עליו ברוח הקדש; ואם הוא על המלך המשיח, **לדוד** הוא כמשמעו, כי המזמור הוא לדוד שאמרו ברוח הקדש על המשיח בנו, והאיבים הם גוג ומגוג ומחנהו שיצורו על ירושלם. או יהיה **לדוד** על המשיח, כי הוא נקרא דוד כמו (יחזקאל לז כה): ודוד עבדי נשיא להם לעולם. והנצרים מפרשים אותו על ישו; ואתה תשיב להם בכל פסוק ופסוק. **יי' בעזך ישמח מלך:** הנה כי בלא עז האב לא יהיה עז לבן, ואם הוא חלש אינו אלה. וכן **תאות לבו נתתה לו, כי תקדמנו,** כל דבריו הם תלוים באחרים. ואמר: **חיים שאל ממך**; אם על הבשר לא האריך ימים, ואם על האלהות מה נתן לו? הלא כבר היו לו? ואמר: **גדול כבודו בישועתך**, אבל בלא **ישועתך** לא יהיה **גדול כבודו**, אם כן אינו אלה; ואם על הבשר לא היה אלא נקלה ונבזה. **כי המלך בטח ביי'**א על האלהות אין צורך לו לבטוח באחר, ואין צורך לו ל**חסד עליון שלא ימוט**, ואם על הבשר הרי נמוט, ותלוהו על המוט! וכן כל דברי המזמור.
+**למנצח מזמור לדוד:** גם זה המזמור נאמר על דוד; ויש אומרים (בעל התרגום, שוחר טוב וזולתם): שנאמר על המלך המשיח. אם הוא על דוד פרוש **לדוד**: על דוד, כמו שפרשנו למעלה (כ א): ואחד מן המשוררים אמרו עליו ברוח הקדש; ואם הוא על המלך המשיח, **לדוד** הוא כמשמעו, כי המזמור הוא לדוד שאמרו ברוח הקדש על המשיח בנו, והאיבים הם גוג ומגוג ומחנהו שיצורו על ירושלם. או יהיה **לדוד** על המשיח, כי הוא נקרא דוד כמו (יחזקאל לז כה): ודוד עבדי נשיא להם לעולם. והנצרים מפרשים אותו על ישו; ואתה תשיב להם בכל פסוק ופסוק. **יי' בעזך ישמח מלך:** הנה כי בלא עז האב לא יהיה עז לבן, ואם הוא חלש אינו אלה. וכן **תאות לבו נתתה לו, כי תקדמנו,** כל דבריו הם תלוים באחרים. ואמר: **חיים שאל ממך**; אם על הבשר לא האריך ימים, ואם על האלהות מה נתן לו? הלא כבר היו לו? ואמר: **גדול כבודו בישועתך**, אבל בלא **ישועתך** לא יהיה **גדול כבודו**, אם כן אינו אלה; ואם על הבשר לא היה אלא נקלה ונבזה. **כי המלך בטח ביי'** א על האלהות אין צורך לו לבטוח באחר, ואין צורך לו ל**חסד עליון שלא ימוט**, ואם על הבשר הרי נמוט, ותלוהו על המוט! וכן כל דברי המזמור.
 
 
 
@@ -6965,7 +6965,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:2:1)
 
 
-**יהוה בעזך ישמח מלך** העי"ן **בעזך** נקראת בקמ"ץ חטוף. **בעזך**שתתן לו, וכן
+**יהוה בעזך ישמח מלך** העי"ן **בעזך** נקראת בקמ"ץ חטוף. **בעזך** שתתן לו, וכן
 
 
 ###### Radak on Psalms 21:2:2
@@ -6992,7 +6992,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:3:1)
 
 
-**תאות לבו נתתה לו נתתה לו**כמו תתן לו, עבר במקום עתיד; וכן
+**תאות לבו נתתה לו נתתה לו** כמו תתן לו, עבר במקום עתיד; וכן
 
 
 ###### Radak on Psalms 21:3:2
@@ -7000,7 +7000,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:3:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:3:2)
 
 
-**וארשת שפתיו בל מנעת סלה:**כי כן המנהג בדברי הנבואה בהרבה מקומות, כמו שכתבנו (תהלים ג ה). **וארשת שפתיו** כמו מבטא **שפתי**, ואין לו חבר במקרא.
+**וארשת שפתיו בל מנעת סלה:** כי כן המנהג בדברי הנבואה בהרבה מקומות, כמו שכתבנו (תהלים ג ה). **וארשת שפתיו** כמו מבטא **שפתי**, ואין לו חבר במקרא.
 
 
 
@@ -7038,7 +7038,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:5:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:5:2)
 
 
-**ארך ימים עולם ועד:**חיי העולם הבא.
+**ארך ימים עולם ועד:** חיי העולם הבא.
 
 
 
@@ -7049,7 +7049,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:6:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:6:1)
 
 
-**גדול כבודו בישועתך**שכשתושיעהו מאיביו יגדל **כבודו** לעיני העמים.
+**גדול כבודו בישועתך** שכשתושיעהו מאיביו יגדל **כבודו** לעיני העמים.
 
 
 ###### Radak on Psalms 21:6:2
@@ -7068,7 +7068,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:7:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:7:1)
 
 
-**כי תשיתהו ברכות לעד ברכות**כמו והיה ברכה (שם יב ב). ואמר: **לעד** כי אפילו אחר מותו יתברכו בו, כמו בך יברך ישראל לאמר ישמך אלהים כאפרים וכמנשה (שם מח כ). או פרוש: **לעד** על זרעו, כי כמו שיתברכו בו יתברכו בזרעו, כמו שאר לאברהם והתברכו בזרעך (שם כבי ח).
+**כי תשיתהו ברכות לעד ברכות** כמו והיה ברכה (שם יב ב). ואמר: **לעד** כי אפילו אחר מותו יתברכו בו, כמו בך יברך ישראל לאמר ישמך אלהים כאפרים וכמנשה (שם מח כ). או פרוש: **לעד** על זרעו, כי כמו שיתברכו בו יתברכו בזרעו, כמו שאר לאברהם והתברכו בזרעך (שם כבי ח).
 
 
 ###### Radak on Psalms 21:7:2
@@ -7149,7 +7149,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:10:1)
 
 
-**תשיתמו כתנור אש** כמו **תנור**שיש בתוכו **אש** ועצים, והאש תאכל העצים, כן תשית אתה אותם
+**תשיתמו כתנור אש** כמו **תנור** שיש בתוכו **אש** ועצים, והאש תאכל העצים, כן תשית אתה אותם
 
 
 ###### Radak on Psalms 21:10:2
@@ -7184,7 +7184,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:11:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:11:1)
 
 
-**פרימו מארץ תאבד וזרעם מבני אדם:**שלא ישאר להם זכר.
+**פרימו מארץ תאבד וזרעם מבני אדם:** שלא ישאר להם זכר.
 
 
 
@@ -7195,7 +7195,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:12:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:12:1)
 
 
-**כי נטו עליך רעה חשבו מזמה בל יוכלו:**זה יהיה להם גמולם, לפי ש**נטו עליך** לעשות **רעה**אלו היה הכח בידם, ו**חשבו מזמה** שלא **יוכלו** להביאה לידי מעשה, כי היו באים להלחם **עליך** ולעשות לך **רעה**.
+**כי נטו עליך רעה חשבו מזמה בל יוכלו:** זה יהיה להם גמולם, לפי ש**נטו עליך** לעשות **רעה** אלו היה הכח בידם, ו**חשבו מזמה** שלא **יוכלו** להביאה לידי מעשה, כי היו באים להלחם **עליך** ולעשות לך **רעה**.
 
 
 
@@ -7206,7 +7206,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:13:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:13:1)
 
 
-**כי תשיתמו שכם כי**טעם למה שאמר: **בל יוכלו**. היאך לא **יוכלו? כי**אתה תשים אותם לחלק אחד כלם שלא יהיה להם כח להתערב עמך, אלא יהיו לעבר אחד כלם ואתה כנגדם.
+**כי תשיתמו שכם כי** טעם למה שאמר: **בל יוכלו**. היאך לא **יוכלו? כי** אתה תשים אותם לחלק אחד כלם שלא יהיה להם כח להתערב עמך, אלא יהיו לעבר אחד כלם ואתה כנגדם.
 
 
 ###### Radak on Psalms 21:13:2
@@ -7230,7 +7230,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:13:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:13:4)
 
 
-**על פניהם:**והוא כמו כוננו חצם על יתר (תהלים יא ב); וכן **במיתריך תכונן**חציך. והוא על דרך קצרה, כי כן מנהג המקרא במקום שהענין מובן.
+**על פניהם:** והוא כמו כוננו חצם על יתר (תהלים יא ב); וכן **במיתריך תכונן** חציך. והוא על דרך קצרה, כי כן מנהג המקרא במקום שהענין מובן.
 
 
 
@@ -7249,7 +7249,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:14:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/21:14:2)
 
 
-**נשירה ונזמרה גבורתך:** ו**בעזך** ו**בגבורתך** שתתן לנו **נשירה ונזמרה**לך ונודה לך כי מאתך הכל.
+**נשירה ונזמרה גבורתך:** ו**בעזך** ו**בגבורתך** שתתן לנו **נשירה ונזמרה** לך ונודה לך כי מאתך הכל.
 
 
 
@@ -7280,7 +7280,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:2:1)
 
 
-**אלי אלי למה עזבתני** והוא בלשון יחיד על עם ישראל יחד שהם כאיש אחד בגלות ובלב אחד. **אלי אלי**הכפל כדרך הקוראים והצועקים, כמו: ענני יי' ענני (מלכים א יחל ז); אברהם אברהם (בראשית כב יא); משה משה (שמות ג ד). ואמר: **אלי** כלומר: שהיית חזקי וצורי מקדם, ועתה למה עזבתני?
+**אלי אלי למה עזבתני** והוא בלשון יחיד על עם ישראל יחד שהם כאיש אחד בגלות ובלב אחד. **אלי אלי** הכפל כדרך הקוראים והצועקים, כמו: ענני יי' ענני (מלכים א יחל ז); אברהם אברהם (בראשית כב יא); משה משה (שמות ג ד). ואמר: **אלי** כלומר: שהיית חזקי וצורי מקדם, ועתה למה עזבתני?
 
 
 **My God, my God, why hast Thou forsaken me?** – (The address) in the singular refers to the people of Israel as a whole, for they were as one man in exile and of one mind. My God, my God: the repetition is after the manner of those who call out and cry, as: “Hear me, O Lord, hear me” (1 Kings 18:37); “Abraham, Abraham” (Gen. 22:11); “Moses, Moses” (Exod. 3:4). Israel says also אלי (my God or my Strength), meaning: Thou wast my Strength and my Rock before, and now, why hast Thou forsaken me?
@@ -7316,7 +7316,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:3:1)
 
 
-**אלהי אקרא יומם**ביום **ולא תענה**
+**אלהי אקרא יומם** ביום **ולא תענה**
 
 
 **my God, I call by day:** – i.e. in the day;
@@ -7327,7 +7327,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:3:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:3:2)
 
 
-**ולילה**ובלילה **אקרא**
+**ולילה** ובלילה **אקרא**
 
 
 **but Thou answerest not; And at night:** – and in the night I call;
@@ -7352,7 +7352,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:4:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:4:1)
 
 
-**ואתה קדוש יושב** ואיך **לא תענה**עתה ש**אתה קדוש יושב**וקים לעולם? **ואתה** היית פעמים רבות
+**ואתה קדוש יושב** ואיך **לא תענה** עתה ש**אתה קדוש יושב** וקים לעולם? **ואתה** היית פעמים רבות
 
 
 **And Thou continuest holy:** – How, then, is it that Thou dost not answer now, seeing that Thou continuest holy and abidest for ever? Thou hast been so often
@@ -7363,7 +7363,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:4:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:4:2)
 
 
-**תהלות ישראל:** שהיו מהללים אותך בהושיעך אותם מצרותם. כי התהלה וההודאה תהיה על הישועה. ואיך לא תושיענו עתה כי **אתה**קים לעד, וככחך אז כחך עתה? **יושב:**קים נצח, וכן אתה יי' לעולם תשב (איכה ה יט).
+**תהלות ישראל:** שהיו מהללים אותך בהושיעך אותם מצרותם. כי התהלה וההודאה תהיה על הישועה. ואיך לא תושיענו עתה כי **אתה** קים לעד, וככחך אז כחך עתה? **יושב:** קים נצח, וכן אתה יי' לעולם תשב (איכה ה יט).
 
 
 **(Thou) the praises of Israel:** – for they praised Thee when Thou didst deliver them out of their troubles. For praise and thanks-giving shall be (given) for deliverance. How is it that Thou dost not save him now? for Thou abided for ever, and as Thy power was then, so is Thy power now. (Thou) continuest, abidest that is, eternally; and so, “Thou, Lord, continuest for ever” (Lam. 5:19).
@@ -7377,7 +7377,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:5:1)
 
 
-**בך בטחו אבתינו בטחו**כי כמה פעמים **בטחו בך אבותינו**
+**בך בטחו אבתינו בטחו** כי כמה פעמים **בטחו בך אבותינו**
 
 
 **Our fathers trusted in Thee: They trusted:** – for many times did our fathers trust in Thee,
@@ -7413,7 +7413,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:6:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:6:2)
 
 
-**בך בטחו ולא בשו: לא יבשו**משברם.
+**בך בטחו ולא בשו: לא יבשו** משברם.
 
 
 **In Thee they trusted, and were not ashamed:** – They shall not be put to shame by reason of their ruin.
@@ -7427,7 +7427,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:7:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:7:1)
 
 
-**ואנכי תולעת אנכי**נבזה בעיני הגוים כמו ה**תולעת**
+**ואנכי תולעת אנכי** נבזה בעיני הגוים כמו ה**תולעת**
 
 
 **But I am a worm:** – I am despised in the sight of the nations as the worm,
@@ -7463,7 +7463,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:8:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:8:1)
 
 
-**כל ראי ילעיגו לי**כן הם ישראל, כי כל **רואי**הם **ילעיגו** להם
+**כל ראי ילעיגו לי** כן הם ישראל, כי כל **רואי**הם **ילעיגו** להם
 
 
 **All that see me laugh me to scorn:** – This is true of Israel, for all who see them laugh them to scorn;
@@ -7474,7 +7474,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:8:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:8:2)
 
 
-**יפטירו בשפה**ו**יפטירו** עליהם **בשפה**דברים של לעג וקלון.
+**יפטירו בשפה** ו**יפטירו** עליהם **בשפה** דברים של לעג וקלון.
 
 
 **They shoot out with the lip:** – and shoot out upon them with the lip words of mockery and insult;
@@ -7485,7 +7485,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:8:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:8:3)
 
 
-**יניעו ראש:**ו**יניעו ראש**עליהם. **יפטירו:** ישלחו הדברים בשפה, מן פוטר מים (משלי יז יד). והשלוח יבא במים, כמו המשלח מעינים (תהלים קד י); והשלוח יבא גם כן בדברים, כמו פיך שלחת ברעה (שם נ יט); ותרגום והאנשים שלחו (בראשית מד ג): וגובריא אתפטרו.
+**יניעו ראש:** ו**יניעו ראש** עליהם. **יפטירו:** ישלחו הדברים בשפה, מן פוטר מים (משלי יז יד). והשלוח יבא במים, כמו המשלח מעינים (תהלים קד י); והשלוח יבא גם כן בדברים, כמו פיך שלחת ברעה (שם נ יט); ותרגום והאנשים שלחו (בראשית מד ג): וגובריא אתפטרו.
 
 
 **They shake the head:** – and they shake the head at them. They shoot out (יפטירי): i-e. they send out words with the lip. (This meaning may be illustrated) from “the shooting out (פוטר) of water” (Prov. 17:14). “Sending out” applies also to water, as “He sendeth forth springs” (Ps. 104:10); and it applies also to words, as “Thou sendest out thy mouth to evil” (ibid. 1. 19). cf. also the Targum of שלחו והאנשׁים (and the men were sent away) (Gen. 44:3), which is אתפטרו וגובריא.
@@ -7510,7 +7510,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:9:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:9:2)
 
 
-**יפלטהו יצילהו כי חפץ בו: כי חפץ יי' בו**ושמע תפלתו. כמו אם חפץ בנו יי' (במדבר יד ח). או פרושו: **כי חפץ** האדם באל, כמו כי בי חשק ואפלטהו (תהלים צא יד). כלומר: זה ראינו ושמענו כמה פעמים, כי מי שמסבב דרכיו ותפלתו אל האל **יפלטהו**; אם כן למה לא תושיענו כי אנחנו עינינו אליך?
+**יפלטהו יצילהו כי חפץ בו: כי חפץ יי' בו** ושמע תפלתו. כמו אם חפץ בנו יי' (במדבר יד ח). או פרושו: **כי חפץ** האדם באל, כמו כי בי חשק ואפלטהו (תהלים צא יד). כלומר: זה ראינו ושמענו כמה פעמים, כי מי שמסבב דרכיו ותפלתו אל האל **יפלטהו**; אם כן למה לא תושיענו כי אנחנו עינינו אליך?
 
 
 **Him He will deliver, He will rescue him: seeing He delighteth in him:** – seeing that the Lord delighteth in him and hears his prayer, cf “If the Lord delight in us” (Num. 14:8). Or its interpretation may be: “seeing he, man, delighteth in God”; as “Because he has set his love upon Me, therefore will I deliver him” (Ps. 91:14). It is equivalent to saying: “Many a time have we seen and heard this, that when one turns his ways and prayer unto God, He delivers him. If this be so, why dost Thou not save us, for, as for ourselves, our eyes (look) unto Thee?”
@@ -7524,7 +7524,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:10:1)
 
 
-**כי אתה גחי מבטן מבטיחי על שדי אמי: גחי**מוציאי, כמו ותגח בנהרתיך (יחזקאל לב ב). אמר: איך לא תושיענו ואנחנו מודים אליך ויודעים ומכירים כי הכח מאתך ואתה העוזר והמוליד וה**מבטיח** התנוק **על שדי**ה**אם** שאין מחיתו אלא על ידי אחרים, ואתה **מבטיח**ו שיגדל מעט מעט ויוסיף בו כח והרגל עד שיבקש מחיתו מעצמו. וגדול האדם בחכמה נפלאה מ**שדי** ה**אם** עד שיגדל; והכל בכונת ה מ כ ו ן והנהגת המנהיג, ולא כדברי האומרים כי הכל בטבע ובמקרה בלא כונת מ כ ו ן והנהגת מנהיג: ואנחנו העם המודים בך.
+**כי אתה גחי מבטן מבטיחי על שדי אמי: גחי** מוציאי, כמו ותגח בנהרתיך (יחזקאל לב ב). אמר: איך לא תושיענו ואנחנו מודים אליך ויודעים ומכירים כי הכח מאתך ואתה העוזר והמוליד וה**מבטיח** התנוק **על שדי** ה**אם** שאין מחיתו אלא על ידי אחרים, ואתה **מבטיח**ו שיגדל מעט מעט ויוסיף בו כח והרגל עד שיבקש מחיתו מעצמו. וגדול האדם בחכמה נפלאה מ**שדי** ה**אם** עד שיגדל; והכל בכונת ה מ כ ו ן והנהגת המנהיג, ולא כדברי האומרים כי הכל בטבע ובמקרה בלא כונת מ כ ו ן והנהגת מנהיג: ואנחנו העם המודים בך.
 
 
 **Thou art He that drew me forth out of the womb; Thou didst make me trust upon my mother's breasts:** – גֹּחִי (that drew me forth) = מוֹצִיאִי (that caused me to issue forth), as “And thou didst burst forth (וַתָּנַח) with thy rivers” (Ezek. 32:2). He says: How is it that Thou dost not save us while we confess Thee and know and acknowledge that strength is from Thee, and that Thou art He that helps and brings to the birth and causes the babe, whose sustenance is received only at the hands of others, to trust upon its mother's breasts? And Thou art He who makes him trust also, so that gradually he will grow and his strength and (power of) use increase in him until he can seek his sustenance of himself, and the man is mature in marvellous wisdom – from his mother's breasts until he grows up. And all is by the direction of a Director and the guidance of a Guide, and not as is asserted by those who say that everything is by nature and chance, without the direction of a Director and the guidance of a Guide. We also are the people who confess Thee.
@@ -7577,7 +7577,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:12:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:12:2)
 
 
-**כי צרה קרובה**ואם תקרב תהיה רחוקה
+**כי צרה קרובה** ואם תקרב תהיה רחוקה
 
 
 **for trouble is near:** – but if Thou art near it will be far off.
@@ -7602,7 +7602,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:13:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:13:1)
 
 
-**סבבוני פרים**וזו היא ה**צרה קרובה**כי **סבבוני פרים**, והוא משל לאיבים הדשנים והתקיפים והרשעים. ופרוש
+**סבבוני פרים** וזו היא ה**צרה קרובה** כי **סבבוני פרים**, והוא משל לאיבים הדשנים והתקיפים והרשעים. ופרוש
 
 
 **Bulls have surrounded me:** – This is the trouble that is near at hand, that bulls have compassed me – a figure for lusty and powerful and wicked enemies. The interpretation of (רבים is)
@@ -7624,7 +7624,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:13:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:13:3)
 
 
-**אבירי בשן**ו**בשן** הוא מקום בארץ ישראל מקום מרעה דשן ושמן, והבהמות הרועות שם הן דשנות וחזקות. והמשיל הרשעים האבירים להן. וכן אמר (עמוס ד א) במשל פרות הבשן על הנשים העשקות דלים, הרצצות אביונים.
+**אבירי בשן** ו**בשן** הוא מקום בארץ ישראל מקום מרעה דשן ושמן, והבהמות הרועות שם הן דשנות וחזקות. והמשיל הרשעים האבירים להן. וכן אמר (עמוס ד א) במשל פרות הבשן על הנשים העשקות דלים, הרצצות אביונים.
 
 
 **strong ones of Bashan:** – Bashan is a district in the land of Israel, a district of fat and rich pasture, and the cattle that feed there are fat and strong. He compares the wicked enemies with them. And so it says (Amos 4:1) in a figure “kine of Bashan” with reference to the women who oppress the poor, who crush the needy.
@@ -7649,7 +7649,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:14:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:14:1)
 
 
-**פצו עלי פיהם**אלה הפרים הנזכרים **פצו עלי פיהם** וטורפים אותי, אף על פי שאין דרך הפרים לטרוף, אלה הפרים הם כמו
+**פצו עלי פיהם** אלה הפרים הנזכרים **פצו עלי פיהם** וטורפים אותי, אף על פי שאין דרך הפרים לטרוף, אלה הפרים הם כמו
 
 
 **They open their mouth against me:** – These bulls just mentioned open their mouth against me and tear me. Although it is not the way of bulls to tear, yet these bulls are like
@@ -7660,7 +7660,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:14:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:14:2)
 
 
-**אריה טרף ושאג:**ה**אריה**שהוא **טרף ושאג.**ו**אריה**חסר כ"ף הדמיון; וכן גור אריה יהודה (בראשית מט ט); יששכר חמר גרם (שם יד); נפתלי אילה שלחה (שם כא), והדומים להם. ושאגת האריה אחר שטרף לשמחה ולגאוה כמו שכתוב (עמוס ג ד): הישאג אריה ביער וטרף אין לו? היתן כפיר קולו ממענתו בלתי אם לכד? כן האיבים: אחר שהורגים ובוזזים אותנו הם שמחים וכמתהללים.
+**אריה טרף ושאג:** ה**אריה** שהוא **טרף ושאג.** ו**אריה** חסר כ"ף הדמיון; וכן גור אריה יהודה (בראשית מט ט); יששכר חמר גרם (שם יד); נפתלי אילה שלחה (שם כא), והדומים להם. ושאגת האריה אחר שטרף לשמחה ולגאוה כמו שכתוב (עמוס ג ד): הישאג אריה ביער וטרף אין לו? היתן כפיר קולו ממענתו בלתי אם לכד? כן האיבים: אחר שהורגים ובוזזים אותנו הם שמחים וכמתהללים.
 
 
 **A tearing and roaring lion:** – i.e. a lion which is tearing and roaring, אריה (lion) (here) lacks the kaph of comparison. Similarly we have, “Judah is a lion's whelp” (Gen. 49:9); “Issachar is a strong ass” (ibid. 14); “Naphtali is a hind let loose” (ibid. 21), and such like. The roaring of the lion after he has torn is for joy and pride, as (says) the text (Amos. 3:4): “Will a lion roar in the forest when he hath no prey? Will a young lion cry out of his den if he have taken nothing?” So it is with enemies; after killing and plundering us, they rejoice and behave as insolent boasters.
@@ -7674,7 +7674,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:15:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:15:1)
 
 
-**כמים נשפכתי** מפחדם **נשפכתי כמים**על דרך משל כאלו הייתי נמס.
+**כמים נשפכתי** מפחדם **נשפכתי כמים** על דרך משל כאלו הייתי נמס.
 
 
 **I am poured out like water:** – For fear of them I am, figuratively, poured out like water – as if I had been melted,
@@ -7721,7 +7721,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:16:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:16:1)
 
 
-**יבש כחרש כחי כחי**כתבו אדני אבי, זכרו לברכה, מדברי רבותינו, זכרם לברכה (בבלי בבא קמא ג ב): כיחו וניעו. ויש שפרשו (אחד מן הגאונים כפי עדות אבן עזרא): הפוך כמו חכי, כלומר: שלא אוכל לדבר, כמו שאמר **ולשוני מדבק מלקוחי.** והחכם רבי אברהם בן עזרא פרש: **כחי** כמשמעו, בעבור היות חיי האדם לתת התולדה הקושרת הכל והמעמדת הגוף כנה הלחה בשם כח; והנה **יבש** כאשר יקרה לזקן הבא בימים.
+**יבש כחרש כחי כחי** כתבו אדני אבי, זכרו לברכה, מדברי רבותינו, זכרם לברכה (בבלי בבא קמא ג ב): כיחו וניעו. ויש שפרשו (אחד מן הגאונים כפי עדות אבן עזרא): הפוך כמו חכי, כלומר: שלא אוכל לדבר, כמו שאמר **ולשוני מדבק מלקוחי.** והחכם רבי אברהם בן עזרא פרש: **כחי** כמשמעו, בעבור היות חיי האדם לתת התולדה הקושרת הכל והמעמדת הגוף כנה הלחה בשם כח; והנה **יבש** כאשר יקרה לזקן הבא בימים.
 
 
 **My strength is dried up like a potsherd:** – My revered father of blessed memory, quoting the words of our Rabbis of blessed memory (Babli, Baba Kamma 3b), wrote to כחי (= my strength), כיחי i.e. “his phlegm (כיחי) and his effort to remove it.” And some have explained it (one of the Geonim, according to the testimony of Ibn Ezra) as a metathesis equivalent to on (= my palate), as though he said, I am not able to speak, just as when he says “and my tongue cleaveth to my jaws.” The learned Rabbi Abraham ben Ezra expounds כחי (my strength) literally: “because man's life consists in the moisture implanted at birth which binds the whole together and sustains the body. He calls (this) moisture by the name strength (כח). And see (he says) it is dried up, as happens to an old man advanced in years.”
@@ -7732,7 +7732,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:16:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:16:2)
 
 
-**ולשוני מדבק מלקוחי** חסר למ"ד השמוש. ומשפטו **מדבק**ל**מלקוחי** כי **מדבק** קמו"ץ ואיננו סמוך. וה**מלקוחים** הם החניכים למעלה מהלשון ומתחתיה. ובא בדרך ולשונם לחכם דבקה (איוב כט י). ונקראו **מלקוחי**ם לפי שלוקחים המאכל בעת הלעיסה. ובדרש (שוחר טוב) **ולשוני מדבק מלקוחי** שנדבק לשוני לושטי. דבר אחר: שבטלתי משתי תורות, תורה שבכתב ותורה שבעל פה, שנאמר (משלי ד ב): כי לקח טוב נתתי לכם תורתי אל תעזבו, ורצונו לומר: בעבור שמד הגלות.
+**ולשוני מדבק מלקוחי** חסר למ"ד השמוש. ומשפטו **מדבק** ל**מלקוחי** כי **מדבק** קמו"ץ ואיננו סמוך. וה**מלקוחים** הם החניכים למעלה מהלשון ומתחתיה. ובא בדרך ולשונם לחכם דבקה (איוב כט י). ונקראו **מלקוחי**ם לפי שלוקחים המאכל בעת הלעיסה. ובדרש (שוחר טוב) **ולשוני מדבק מלקוחי** שנדבק לשוני לושטי. דבר אחר: שבטלתי משתי תורות, תורה שבכתב ותורה שבעל פה, שנאמר (משלי ד ב): כי לקח טוב נתתי לכם תורתי אל תעזבו, ורצונו לומר: בעבור שמד הגלות.
 
 
 **And my tongue cleaveth to my jaws (מדבק מלקוחי):** – The servile lamedhis wanting (here). The regular usage would be מדבק מלקוחי for מֻדְבָּק (cleaveth) has kames, and is not in construction with jaws. The jaws are the palates above and below the tongue. The expression is used (here) in the same way as “and their tongue cleaved to the roof of their mouth” (Job 29:10). The jaws (מלקוחים = “takers”) also are so called because they “take” the food during mastication. In the Haggadic interpretation (Shoher Too): “and my tongue cleaveth to my jaws” because my tongue cleaveth to my gullet (throat). Another interpretation: Because I have ceased from the two Laws, the written Law and the oral, 10 as it is said (Prov. 4:2): “For I give you good doctrine (לקח), forsake ye not my Law,” i.e. by reason of the persecution of the exile.
@@ -7743,7 +7743,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:16:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:16:3)
 
 
-**ולעפר מות**כלומר קרוב אני מהמות כאלו תכין אותי, ואני מוכן, להשימני בקבר שהוא **עפר**ה**מות.**
+**ולעפר מות** כלומר קרוב אני מהמות כאלו תכין אותי, ואני מוכן, להשימני בקבר שהוא **עפר** ה**מות.**
 
 
 **And in the dust of death:** – meaning, I am as near death as if Thou didst destine me, and I were destined, to be put in the grave, which is the dust of death.
@@ -7779,7 +7779,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:17:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:17:2)
 
 
-**כלבים** שאין לו דרך לנוס מפניהם. ופרוש **כי סבבוני כלבים**אחר המשל; והמליצה:
+**כלבים** שאין לו דרך לנוס מפניהם. ופרוש **כי סבבוני כלבים** אחר המשל; והמליצה:
 
 
 **dogs:** – from whom there is no way of escape. And (the clause) For dogs have surrounded me is to be explained after a figurative manner; and the metaphorical interpretation is
@@ -7804,7 +7804,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:18:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:18:1)
 
 
-**אספר כל עצמותי המה יביטו יראו בי:** ואם אבא לספר צרותי לפני גדוליהם ממה שיעשקוני קטניהם, **המה** הגדולים **יביטו** אלי, ו**יראו בי**בעין בזיון ושנאה. ו**יראו** כמו אל תראני שאני שחרחרת (שיר השירים א ו); לראוה בך (יחזקאל כה יז) שהוא ענין ראית בזיון ולעג. ו**עצמותי** כמו קרבו ריבכם יאמר יי' הגישו עצמותיכם (ישעיהו מא כא). ויש מפרשים **עצמותי** כמשמעו מן עצם ויפרשו **אספר** מענין מספר; ופרושו: מרוב כחישותי אוכל לספר **כל עצמותי** ו**המה יביטו יראו בי**, רצונו לומר: בבשרי ורע תארי וילעגו לי.
+**אספר כל עצמותי המה יביטו יראו בי:** ואם אבא לספר צרותי לפני גדוליהם ממה שיעשקוני קטניהם, **המה** הגדולים **יביטו** אלי, ו**יראו בי** בעין בזיון ושנאה. ו**יראו** כמו אל תראני שאני שחרחרת (שיר השירים א ו); לראוה בך (יחזקאל כה יז) שהוא ענין ראית בזיון ולעג. ו**עצמותי** כמו קרבו ריבכם יאמר יי' הגישו עצמותיכם (ישעיהו מא כא). ויש מפרשים **עצמותי** כמשמעו מן עצם ויפרשו **אספר** מענין מספר; ופרושו: מרוב כחישותי אוכל לספר **כל עצמותי** ו**המה יביטו יראו בי**, רצונו לומר: בבשרי ורע תארי וילעגו לי.
 
 
 **(If) I declare all my strong reasons (of complaint) They look and gaze upon me:** – Then if I come to declare my troubles before their great ones, arising from the way their underlings oppress me, they, the great ones, look at me and they gaze upon me with the eye of scorn and hatred. They look (upon me) is here used like “Look not upon me because I am swarthy” (Song of Songs 1:6); “that they may look at thee” (Ezek. 28:17), where the expression (ראוה) has the sense of looking at with contempt and mockery. עצמתי (my strong reasons) is used here as in “Produce your cause, saith the Lord, bring forth your strong reasons (עצמותיכם)” (Is. 41:21). There are, however, those who interpret עצמותי (here) quite literally as from עצם (bone), and explain אספר from the sense of מספר (number); and then its interpretation will be: Because of my great weakness I can count all my bones and they look and gaze upon me, meaning upon my flesh and woeful appearance, and they mock me.
@@ -7818,7 +7818,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:19:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:19:1)
 
 
-**יחלקו בגדי להם ועל לבושי יפילו גורל:**יקחו ממוננו ויגיע כפינו עד שאפילו **בגדינו ולבושנו יחלקו**ויקחו **להם** ו**יפילו גורל על**יהם.
+**יחלקו בגדי להם ועל לבושי יפילו גורל:** יקחו ממוננו ויגיע כפינו עד שאפילו **בגדינו ולבושנו יחלקו** ויקחו **להם** ו**יפילו גורל על**יהם.
 
 
 **They part my garments among them, And for my clothes do they cast lots:** – They take our money and the labour of our hands to such an extent that they even part our garments and our clothes and take them for themselves and cast lots for them.
@@ -7832,7 +7832,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:20:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:20:1)
 
 
-**ואתה יהוה**כשתראה הצרות האלה
+**ואתה יהוה** כשתראה הצרות האלה
 
 
 **But Thou, O Lord** – when Thou dost see these sorrows –
@@ -7854,7 +7854,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:20:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:20:3)
 
 
-**אילותי**וכחי ולא בטחתי אלא בך; על כן
+**אילותי** וכחי ולא בטחתי אלא בך; על כן
 
 
 **My succour,** – and my strength, and I have put my trust in Thee only; wherefore
@@ -7890,7 +7890,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:21:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:21:2)
 
 
-**מיד כלב יחידתי:** **כלב אריה**ו**ראמים** הם משל על מלכי אמות העולם, אשר אנחנו בגלות ביניהן. וכל אחד לפי גדלתו קורא אותו. ו**יחידתי** היא הנשמה שהיא יחידה שוכנת בבתי חומר, ואין דומה לה, כי הנפש המתאוה היא הגוף.
+**מיד כלב יחידתי: כלב אריה** ו**ראמים** הם משל על מלכי אמות העולם, אשר אנחנו בגלות ביניהן. וכל אחד לפי גדלתו קורא אותו. ו**יחידתי** היא הנשמה שהיא יחידה שוכנת בבתי חומר, ואין דומה לה, כי הנפש המתאוה היא הגוף.
 
 
 **My only one from the power of the dog:** – Dog, lion, and wild oxen are figurative for the kings of the nations of the world among whom we are in exile. And he describes each one in accordance with its importance (greatness). My only one is the spirit which is solitary dwelling in houses of clay, and there is nothing else like it; for the lustful soul (נפט) is the body.
@@ -7904,7 +7904,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:22:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:22:1)
 
 
-**הושיעני מפי אריה ומקרני רמים עניתני:**כי ה**ר**א**ם** ינגח בקרניו כמו שאמר (דברים לג יז): בהם עמים ינגח. ו**עניתני** כמו תענני ורבים כמוהו בדברי נבואה. או פרושו: כי פעמים רבות הושעתני מצרות גדולות שהתשועה מהן כמו הנושא **מקרני ר**א**מים**; וכמו שהוצאתני משאר גליות כן **הושיעני** עתה **מפי אריה.**
+**הושיעני מפי אריה ומקרני רמים עניתני:** כי ה**ר**א**ם** ינגח בקרניו כמו שאמר (דברים לג יז): בהם עמים ינגח. ו**עניתני** כמו תענני ורבים כמוהו בדברי נבואה. או פרושו: כי פעמים רבות הושעתני מצרות גדולות שהתשועה מהן כמו הנושא **מקרני ר**א**מים**; וכמו שהוצאתני משאר גליות כן **הושיעני** עתה **מפי אריה.**
 
 
 **Deliver me from the lion's mouth; Yea, from the horns of the wild oxen Thou hast answered me.** – The wild ox will gore with his horns, as it says (Deut. 33:17): “With them shall he gore peoples.” Thou hast answered me is equivalent to “Thou wilt answer me,” and of this there are many similar examples in the words of prophecy. Or its interpretation may be: Because Thou hast delivered me many times from great troubles, the deliverance from which was like being saved from the horns of the wild oxen; and as Thou didst bring me out from the other exiles, so save me now from the lion's mouth.
@@ -7932,7 +7932,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:24:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:24:1)
 
 
-**יראי יהוה הללוהו כל זרע יעקב כבדוהו**כך יאמרו בעת התשועה. ופרוש **יראי יי'** מישראל. והחלוק הזה כמו יראי יי' ברכו את יי' (תהלים קלה כ); בית הלוי (שם); בית אהרן (שם יט); בית ישראל (שם). והטעם כל אחד לפי מעלתו ושכלו ולפי קרבתו אל האל. והנה הזכיר בזה הפסוק האהבה והיראה, כי הכבוד הוא האהבה; והנה **יראי יי'** יגיעו מן היראה אל האהבה.
+**יראי יהוה הללוהו כל זרע יעקב כבדוהו** כך יאמרו בעת התשועה. ופרוש **יראי יי'** מישראל. והחלוק הזה כמו יראי יי' ברכו את יי' (תהלים קלה כ); בית הלוי (שם); בית אהרן (שם יט); בית ישראל (שם). והטעם כל אחד לפי מעלתו ושכלו ולפי קרבתו אל האל. והנה הזכיר בזה הפסוק האהבה והיראה, כי הכבוד הוא האהבה; והנה **יראי יי'** יגיעו מן היראה אל האהבה.
 
 
 **Ye that fear the Lord, praise Him; All ye of the seed of Jacob, glorify Him:** – So shall they say in the time of their deliverance. The interpretation of ye that fear the Lord is “ye of Israel,” and this division is like “Ye that fear the Lord, bless ye the Lord” (Ps. 135:20); “house of Levi” (ibid.); “house of Aaron” (ibid. 19); “house of Israel” (ibid.). The reason is that each separate one is mentioned according to its gradation and significance, and according to its relative nearness to God. Notice also that in this verse he mentions love and fear, for “glory” is equivalent to love, and those that fear the Lord from fear will attain to love.
@@ -7943,7 +7943,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:24:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:24:2)
 
 
-**וגורו ממנו כל זרע ישראל:** אם שלא הגיעו עדין אל האהבה. ובדרש (שוחר טוב בשנוי לשון קצת): רבי יהושע בן לוי אומר: **יראי יי'** אלו יראי שמים; רבי שמואל בר נחמני אומר: אלו גרי הצדק לעתיד לבא; ורבנן אמרי: **יראי יי'**אלו הכהנים, **כל זרע יעקב**אלו הלוים, **כל זרע ישראל** כמשמעו.
+**וגורו ממנו כל זרע ישראל:** אם שלא הגיעו עדין אל האהבה. ובדרש (שוחר טוב בשנוי לשון קצת): רבי יהושע בן לוי אומר: **יראי יי'** אלו יראי שמים; רבי שמואל בר נחמני אומר: אלו גרי הצדק לעתיד לבא; ורבנן אמרי: **יראי יי'** אלו הכהנים, **כל זרע יעקב** אלו הלוים, **כל זרע ישראל** כמשמעו.
 
 
 **And stand in awe of Him, all ye seed of Israel:** – i.e. those who have not yet attained to love. In the Haggadic interpretation (Shoher Tod, with a slight verbal alteration) (it is said): “Rabbi Joshua ben Levi says: Ye that fear the Lord – these are the fearers of Heaven; Rabbi Samuel bar Nahmani says: These are proselytes of righteousness in the age to come. Our Rabbis say: The fearers of the Lord are the priests, all the seed of Jacob are the Levites, and all the seed of Israel is to be understood literally.”
@@ -8026,7 +8026,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:26:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:26:2)
 
 
-**בקהל רב** מהאמות, **מאתך**היא כי אתה גרמת לי התהלה שהושעתני.
+**בקהל רב** מהאמות, **מאתך** היא כי אתה גרמת לי התהלה שהושעתני.
 
 
 **in the great congregation** – of the nations; it (my praise) is of Thee, for Thou hast been to me the occasion of praise because Thou didst deliver me.
@@ -8062,7 +8062,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:27:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:27:1)
 
 
-**יאכלו ענוים וישבעו יהללו יהוה דרשיו**ישראל שהם **ענוים**, כי הגוים היו גאים עד עת גאולת ישראל, וכן ישראל הם **דרשיו**, שהם דורשים אותו בגלות; וכשיהיו נגאלים **יאכלו וישבעו** משלל איביהם ויתענגו הפך ממה שהיו בגלות; ויאמרו להם:
+**יאכלו ענוים וישבעו יהללו יהוה דרשיו** ישראל שהם **ענוים**, כי הגוים היו גאים עד עת גאולת ישראל, וכן ישראל הם **דרשיו**, שהם דורשים אותו בגלות; וכשיהיו נגאלים **יאכלו וישבעו** משלל איביהם ויתענגו הפך ממה שהיו בגלות; ויאמרו להם:
 
 
 **The meek shall eat and be satisfied: They shall praise the Lord that seek after Him:** – i.e. Israel, because they are meek, for the Gentiles have been proud until the time of the redemption of Israel; so also Israel is identical with those that seek after Him, for they are seeking after Him in the exile; and when they are redeemed they shall eat and be satisfied with the spoil of their enemies, and delight themselves – the reverse of what they experienced in exile – and they shall say to them:
@@ -8073,7 +8073,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:27:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:27:2)
 
 
-**יחי לבבכם**ופרושו על דרך: ותחי רוח יעקב (שם מה כז), הפך וימת לבו (שמואל א כה לז); כי הרוח החיה היא בלב, וכשהאדם בצרה לבו מת, כמו שאמר (תהלים קט כב); וכשיצא מהצרה לרוחה הנה יחיה לבבו. וטעם
+**יחי לבבכם** ופרושו על דרך: ותחי רוח יעקב (שם מה כז), הפך וימת לבו (שמואל א כה לז); כי הרוח החיה היא בלב, וכשהאדם בצרה לבו מת, כמו שאמר (תהלים קט כב); וכשיצא מהצרה לרוחה הנה יחיה לבבו. וטעם
 
 
 **Let your heart live:** – the interpretation of which is on the lines of, “and the spirit of Jacob lived” (ibid. 45:27), the converse of “and his heart died” (1 Sam. 25:37); for the living spirit is in the heart, and when man is in trouble his heart dies, as he (the Psalmist) says (Ps. 109:22), and when he passes out from trouble to relief, behold, his heart lives. And the significance of
@@ -8123,7 +8123,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:29:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:29:1)
 
 
-**כי ליהוה המלוכה**אז יכירו כל הגוים **כי ליי' המלוכה**
+**כי ליהוה המלוכה** אז יכירו כל הגוים **כי ליי' המלוכה**
 
 
 **For the Kingdom is the Lord's:** – Then all the Gentiles shall recognise that the Kingdom is the Lord's.
@@ -8148,7 +8148,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:30:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:30:1)
 
 
-**אכלו וישתחוו כל דשני ארץ לפניו יכרעו כל יורדי עפר ונפשו לא חיה:**פרש אדני אבי, זכרו לברכה, הפסוק לשני פנים: כי הגוים שישבו אל יי' שהיו דשנים ורעננים כן יהיו עתה, כי האל יקבל אותם בתשובתם, וי**אכלו** **וישתחוו**לאל ויודו לו על כל הטובה; אבל יש מן הגוים שאפילו **יכרעו לפניו** לא יקבלם: אותם שהרגו ישראל, שהם **יורדי עפר**, כלומר שיהיו בגיהנם, ולא יחיה האל נפש אחד מהם, כמו שאמר הנביא (יואל ד כא): ונקיתי דמם לא נקיתי. כי כל הרעות שעשו לישראל יוכלו לתת תשלומים, כמו שאמר (ישעיהו ס יז): תחת הנחשת אביא זהב, אבל דם האדם לא יוכלו לשלם, לפיכך תהיה נפשם תחת נפשם; ונכון הוא זה הפרוש. אבל החכם רבי אברהם פרש בענין אחר כל הפסוק. ואמר: **דשני ארץ** הם המתענגים בעולם הזה לאכל כל דשן, ואם יתעדנו בעולם הזה, באחרית ימיהם **ישתחוו ויכרעו**לפני המלאך האוסף רוחם ולא יוכל אחד מהם להחיות את נפשו. וזהו רמז, כי תאבד נפשם בעולם הבא, הפך הענוים שאמר בהם: **יחי לבבכם לעד**. וזה שאמר: לפני המלאך האוסף רוחם הוא דרך דרש; וכן אמרו בדרש (בבלי נדה ל ב; שוחר טוב בקצת שנוי לשון): כי לי תכרע כל ברך (ישעיהו מה כג) זה יום המיתה, שנאמר: **לפניו יכרעו כל יורדי עפר.**
+**אכלו וישתחוו כל דשני ארץ לפניו יכרעו כל יורדי עפר ונפשו לא חיה:** פרש אדני אבי, זכרו לברכה, הפסוק לשני פנים: כי הגוים שישבו אל יי' שהיו דשנים ורעננים כן יהיו עתה, כי האל יקבל אותם בתשובתם, וי**אכלו וישתחוו** לאל ויודו לו על כל הטובה; אבל יש מן הגוים שאפילו **יכרעו לפניו** לא יקבלם: אותם שהרגו ישראל, שהם **יורדי עפר**, כלומר שיהיו בגיהנם, ולא יחיה האל נפש אחד מהם, כמו שאמר הנביא (יואל ד כא): ונקיתי דמם לא נקיתי. כי כל הרעות שעשו לישראל יוכלו לתת תשלומים, כמו שאמר (ישעיהו ס יז): תחת הנחשת אביא זהב, אבל דם האדם לא יוכלו לשלם, לפיכך תהיה נפשם תחת נפשם; ונכון הוא זה הפרוש. אבל החכם רבי אברהם פרש בענין אחר כל הפסוק. ואמר: **דשני ארץ** הם המתענגים בעולם הזה לאכל כל דשן, ואם יתעדנו בעולם הזה, באחרית ימיהם **ישתחוו ויכרעו** לפני המלאך האוסף רוחם ולא יוכל אחד מהם להחיות את נפשו. וזהו רמז, כי תאבד נפשם בעולם הבא, הפך הענוים שאמר בהם: **יחי לבבכם לעד**. וזה שאמר: לפני המלאך האוסף רוחם הוא דרך דרש; וכן אמרו בדרש (בבלי נדה ל ב; שוחר טוב בקצת שנוי לשון): כי לי תכרע כל ברך (ישעיהו מה כג) זה יום המיתה, שנאמר: **לפניו יכרעו כל יורדי עפר.**
 
 
 **All the fat ones of earth shall eat and worship: All that go down to the dust shall bow before Him, even he who cannot keep his soul alive.** – My revered father of blessed memory explained the verse as having two applications: that the Gentiles – those, that is, who are prosperous and flourishing and who turn to the Lord – shall remain so then, for God will accept them on their repentance, and they shall eat, and worship God, and praise Him for all the goodness; but there are some of the Gentiles whom He will not receive, even if they should bow before Him – those, namely, who have harried Israel; for they are those that go down to the dust, meaning they shall be in Gehenna; neither will God preserve alive the soul of one of them, as the Prophet says (Joel 4:21): “I will cleanse – (but of) their blood I do not cleanse.” For for all the evil things they have done to Israel they shall be able to give indemnity, as it says (Is. 60:17): “For brass I will bring gold”; but the blood of man they shall not be able to indemnify, therefore their life shall be (taken) in the place of their life: and this interpretation is correct. The learned Rabbi Abraham, however, has expounded the whole verse in another sense. He says: “the fat ones of the earth are those who enjoy themselves in this world, in eating every kind of delicacy; and if they have their delight in this world, in their latter days they shall worship and bow down before the angel who gathers their spirit, and not one of them shall be able to save his soul alive. And this is an intimation that their soul shall perish in the world to come, in contradistinction to the meek, of whom he says that their soul shall live for ever.” And what he says about (bowing down) “before the angel who gathers their spirit” is Midrashic (interpretation): and so they say in the Haggadic interpretation (Babli, Niddah 30 b; Shoher Tob, with a slight change): “For to Me every knee shall bow” (Is. 45:23) that is, at the day of death, as it is said, “before Him shall they bow, all that go down to the dust.”
@@ -8162,7 +8162,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:31:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:31:1)
 
 
-**זרע יעבדנו** אבל **זרע**ש**יעבדנו**, הם **זרע**ישראל שעובדים אותו תמיד.
+**זרע יעבדנו** אבל **זרע** ש**יעבדנו**, הם **זרע** ישראל שעובדים אותו תמיד.
 
 
 **A seed shall serve Him:** – Still there is a seed that shall serve Him – that is, the seed of Israel, who serve Him continually.
@@ -8173,7 +8173,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:31:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:31:2)
 
 
-**יספר לאדני לדור:**הוא יקרא **ויספר**בשם **אדני**, ויאמרו עליהם: עם יי'; כי אף על פי ששאר אמות **ישבו אל יי'**לא יקראו עם יי' אלא ישראל, והוא לבדו **יספר לאדני**לכל דור ודור.
+**יספר לאדני לדור:** הוא יקרא **ויספר** בשם **אדני**, ויאמרו עליהם: עם יי'; כי אף על פי ששאר אמות **ישבו אל יי'** לא יקראו עם יי' אלא ישראל, והוא לבדו **יספר לאדני** לכל דור ודור.
 
 
 **It shall he counted as the Lord's for the generation(s):** – It shall be called and counted by the name of the Lord, and men shall speak of them as “the people of the Lord”; for even though the rest of the nations should turn unto the Lord, only Israel shall be called “the people of the Lord,” and he alone shall be counted as the Lord's to all generations.
@@ -8187,7 +8187,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:32:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:32:1)
 
 
-**יבאו ויגידו** העולים מהגלות ש**יבאו**מ**כל אפסי ארץ יגידו**
+**יבאו ויגידו** העולים מהגלות ש**יבאו** מ**כל אפסי ארץ יגידו**
 
 
 **They shall come and shall declare:** – Those who come up from the exile, who shall come from all the ends of the earth, shall declare
@@ -8209,7 +8209,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:32:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:32:3)
 
 
-**נולד**מהם: לבניהם **יגידו צדקתו**
+**נולד** מהם: לבניהם **יגידו צדקתו**
 
 
 **born of them:** – to their children they shall declare His righteousness,
@@ -8220,7 +8220,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:32:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/22:32:4)
 
 
-**כי עשה:** שעשה להם, כי הם לא ראו את מעשה יי' אשר עשה עמהם ואבותם **יגידו** להם. וזה המזמור פרשו אותו הערלים על **ישו** , והוא מספר כל הרעות שעשו לו ישראל. והנה צועק הבן לאב מתוך הצרות ואומר: **אלי אלי למה עזבתני**, וכן כל המזמור. ושבשו מלת **כארי ידי ורגלי** ואמרו **כארי**: לשון כי יכרה איש בר (שמות כא לג), שתקעו מסמרים בידיו וברגליו כשתלו אותו. והטעה אותם הפסוק **ונפשו לא חיה**, ואמרו: כי זה הוא אלוה **שיכרעו לפניו כל יורדי עפר**, והוא לא רצה לחיות **נפשו**, כי בתנאי זה ירד לקחת בשר שיהרגו הבשר ויושעו בזה **יורדי** גהינם; לפיכך לא רצה לחיות את **נפשו** אלא מסר עצמו ביד ההורגים אותו. ועתה ישמיעו לאזנם מה שפיהם מדבר! הם אומרים כי לא רצה לחיות את **נפשו** ולהצילה מיד ההורגים אותו, אם כן למה היה צועק: **אלי אלי למה עזבתני רחוק מישועתי** והוא לא רצה להיות נושע? והלא שכח תנאו! ואמר: **ולא תענה** והוא לא רצה להיות נענה? ועוד אם הוא אלוה הוא עצמו יושיע עצמו ועוד שאמר: **תהלות ישראל** והם המריעים לו? והיאך אמר: שהם מהללים האל? ועוד אמר: **בך בטחו אבותינו:** ואם הוא כמו שהם אומרים, לא היה לו אלא אב אחד? ועוד האלוה יאמר על עצמו: שהוא **תולעת ולא איש!** והנה אמר: **גל אל יי' יפלטהו יצילהו;** אם על הבשר לא פלטהו ולא הצילהו, ואם על האלהות לא היה צריך הצלה. ואמר: **כי אתה גחי מבטן:** הוא עצמו הוא המוציא **מבטן**. ואמר: **אספרה שמך לאחי:** והאלוה אין לו אחים. והנה כזב. כי הספור וההלל וההודאה אחר ההצלה הם והנה הוא לא נצל. ואמר: **כל זרע יעקב כבדוהו.... כי לא בזה ולא שקץ ענות עני:** וישראל המריעים לו, ו**ענותו בזה**האב **ושקץ, והסתיר פניו ממנו, ובשועו אליו**לא **שמע.** הנה כל דבריו שקר. ואמר: **כל משפחות גוים**; והנה היהודים והישמעאלים לא יאמינו בו.
+**כי עשה:** שעשה להם, כי הם לא ראו את מעשה יי' אשר עשה עמהם ואבותם **יגידו** להם. וזה המזמור פרשו אותו הערלים על **ישו** , והוא מספר כל הרעות שעשו לו ישראל. והנה צועק הבן לאב מתוך הצרות ואומר: **אלי אלי למה עזבתני**, וכן כל המזמור. ושבשו מלת **כארי ידי ורגלי** ואמרו **כארי**: לשון כי יכרה איש בר (שמות כא לג), שתקעו מסמרים בידיו וברגליו כשתלו אותו. והטעה אותם הפסוק **ונפשו לא חיה**, ואמרו: כי זה הוא אלוה **שיכרעו לפניו כל יורדי עפר**, והוא לא רצה לחיות **נפשו**, כי בתנאי זה ירד לקחת בשר שיהרגו הבשר ויושעו בזה **יורדי** גהינם; לפיכך לא רצה לחיות את **נפשו** אלא מסר עצמו ביד ההורגים אותו. ועתה ישמיעו לאזנם מה שפיהם מדבר! הם אומרים כי לא רצה לחיות את **נפשו** ולהצילה מיד ההורגים אותו, אם כן למה היה צועק: **אלי אלי למה עזבתני רחוק מישועתי** והוא לא רצה להיות נושע? והלא שכח תנאו! ואמר: **ולא תענה** והוא לא רצה להיות נענה? ועוד אם הוא אלוה הוא עצמו יושיע עצמו ועוד שאמר: **תהלות ישראל** והם המריעים לו? והיאך אמר: שהם מהללים האל? ועוד אמר: **בך בטחו אבותינו:** ואם הוא כמו שהם אומרים, לא היה לו אלא אב אחד? ועוד האלוה יאמר על עצמו: שהוא **תולעת ולא איש!** והנה אמר: **גל אל יי' יפלטהו יצילהו;** אם על הבשר לא פלטהו ולא הצילהו, ואם על האלהות לא היה צריך הצלה. ואמר: **כי אתה גחי מבטן:** הוא עצמו הוא המוציא **מבטן**. ואמר: **אספרה שמך לאחי:** והאלוה אין לו אחים. והנה כזב. כי הספור וההלל וההודאה אחר ההצלה הם והנה הוא לא נצל. ואמר: **כל זרע יעקב כבדוהו.... כי לא בזה ולא שקץ ענות עני:** וישראל המריעים לו, ו**ענותו בזה** האב **ושקץ, והסתיר פניו ממנו, ובשועו אליו** לא **שמע.** הנה כל דבריו שקר. ואמר: **כל משפחות גוים**; והנה היהודים והישמעאלים לא יאמינו בו.
 
 
 **how He hath done:** – what He has done for them; for, because these will not have seen the work of the Lord that He did in the case of themselves and their fathers, they shall declare it to them. The uncircumcised have interpreted this Psalm of Jesus (in the sense that) it tells of all the evils which Israel did to him. Lo! the Son cries to the Father out of his troubles and says: My God, my God, why hast Thou forsaken me? and so all the Psalm. They corrupt the word כארי (as a lion) in the clause ורגלי ידי כארי (as a lion my hands and my feet), and read כארו (they pierce), giving it the meaning (of כרה in) “if a man shall dig (יכרה) a pit” (Exod. 21:33), because they drove nails through his hands and feet when they hanged him. Also the verse and his soul he hath not kept alive has led them astray, for they say that this one is God, before whom all who go down to the dust shall bow, and he did not wish to keep his soul alive, because he came down to assume (human) flesh conditionally that they might kill the flesh, and that by this those who go down to Gehenna might be saved. So, forsooth, he did not desire to keep his soul alive, but surrendered himself into the power of those who slew him. Now let them hear what is involved in their words! They say that he did not wish to keep his soul alive nor rescue it from the power of those who slew him. If so, why did he cry: My God, my God, why hast Thou forsaken me? (Why art Thou so) far from helping me? if he had no desire to be saved? Has he not forgotten the condition (of his taking flesh)? He says also: but Thou answerest not, and perhaps does not wish to be answered? And further, if he were really God, he would be able to save himself; and further, when he says the praises of Israel, when it is they who are doing him evil? How could he say that they are praising God? Once again he says: Our fathers trusted in Thee; and if he was what they allege, he had only one father. Again, this God says of himself that he is a worm and no man, forsooth! Lo! he says: One that is committed to the Lord, him He will deliver, He will rescue him. If (he spoke) of the (human) flesh. He did not deliver nor rescue him; and if of the Godhead, there was no need of rescue. He says also: But Thou art He that took me out of the womb i.e. he himself it was who brought out of the womb. And he says: I will declare Thy name to my brethren, although God has no brethren. And notice it is false, for the declaring and praising and thanksgiving are to follow the rescuing, and you know he was not rescued. He also says: All ye of the seed of Jacob, glorify Him.... For He hath not despised nor abhorred the affliction of the afflicted, while Israel it was who did him evil; and his affliction the Father despised and abhorred, and hid His face from him, and on his crying unto Him did not hearken. Behold, all his words are belied. Then he says, All the kindreds of the nations, while, as you see, the Jews and the Mohammedans do not believe in him.
@@ -8237,7 +8237,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/23:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/23:1:1)
 
 
-**מזמור לדוד:** המזמור הזה אמרו דוד על עצמו כשיצא מצרה לרוחה, או נאמר על ישראל שיאמרו כן בצאתם מהגלות, לפיכך סמכו למזמור שלמעלה מזה. ובדרש (שוחר טוב בקצת שנוי לשון) מפרש אותו על שני פנים: **בנאות דשא ירביצני** מדבר בדוד בשעה שהיה בורח מפני שאול. ומה כתוב שם (שמואל א כב ה)? וילך דוד ויבא יער חרת. ולמה נקרא שמו יער חרת שהיה מנוגב כחרת הזאת, והרטיבו הקדוש ברוך הוא מעין טובו של עולם הבא, שנאמר (תהלים סג ו): כמו חלב ודשן תשבע נפשי. **נפשי ישובב** זו המלכות שלא היתה לי זכות אלא **למען שמו. גם כי אלך בגיא צלמות**זה מדבר זיף.**לא אירא רע;**למה? **כי אתה עמדי.** **שבטך** אלו היסורים **ומשענתך**זו התורה ¹. **תערוך לפני שלחן** זו המלכות. **נגד צררי** דואג ואחיתפל. **דשנת בשמן ראשי.** יכול על ידי יסורין? תלמוד לומר: **אך טוב.** יכול בעולם הזה? תלמוד לומר: **אך טוב וחסד ירדפוני לארך ימים. בבית יי'**זה בית המקדש. ורבנן פתרי קריא בישראל: **בנאות דשא ירביצני** אני ארעה צאני ואני ארביצם (יחזקאל לד טו); **על מי מנוחת ינהלני** ועל הנחל יעלה על שפתו מזה ומזה... ועלהו לתרופה (שם מזי ב): רב ושמואל חד אמר לתרופיא יחד אמר להתיר פה של אלמים ורבי יוחנן אמר להתיר פה עקרות ¹ **נפשי ישובב** זה טובו של עולם הבא. ועתה אפרש המזמור על דרך פשוטו.
+**מזמור לדוד:** המזמור הזה אמרו דוד על עצמו כשיצא מצרה לרוחה, או נאמר על ישראל שיאמרו כן בצאתם מהגלות, לפיכך סמכו למזמור שלמעלה מזה. ובדרש (שוחר טוב בקצת שנוי לשון) מפרש אותו על שני פנים: **בנאות דשא ירביצני** מדבר בדוד בשעה שהיה בורח מפני שאול. ומה כתוב שם (שמואל א כב ה)? וילך דוד ויבא יער חרת. ולמה נקרא שמו יער חרת שהיה מנוגב כחרת הזאת, והרטיבו הקדוש ברוך הוא מעין טובו של עולם הבא, שנאמר (תהלים סג ו): כמו חלב ודשן תשבע נפשי. **נפשי ישובב** זו המלכות שלא היתה לי זכות אלא **למען שמו. גם כי אלך בגיא צלמות** זה מדבר זיף. **לא אירא רע;** למה? **כי אתה עמדי. שבטך** אלו היסורים **ומשענתך** זו התורה ¹. **תערוך לפני שלחן** זו המלכות. **נגד צררי** דואג ואחיתפל. **דשנת בשמן ראשי.** יכול על ידי יסורין? תלמוד לומר: **אך טוב.** יכול בעולם הזה? תלמוד לומר: **אך טוב וחסד ירדפוני לארך ימים. בבית יי'** זה בית המקדש. ורבנן פתרי קריא בישראל: **בנאות דשא ירביצני** אני ארעה צאני ואני ארביצם (יחזקאל לד טו); **על מי מנוחת ינהלני** ועל הנחל יעלה על שפתו מזה ומזה... ועלהו לתרופה (שם מזי ב): רב ושמואל חד אמר לתרופיא יחד אמר להתיר פה של אלמים ורבי יוחנן אמר להתיר פה עקרות ¹ **נפשי ישובב** זה טובו של עולם הבא. ועתה אפרש המזמור על דרך פשוטו.
 
 footnotes:
 ¹ ערבוב דברים יש כאן; ובטוח אני כי גם המדרש שלפנינו (שוחר טוב) הוא קטיעא בר שלם; וצריך עיון רב. והא לך, קורא יקר, התקון שתקנתי בדברי המדרש כפי מעוט הבנתי: המה ינחמני. יכול בלא יסורין לגמרי? תלמוד לומר אך. תערוך לפני שלחן זו המלכות. נגד צררי, זה דואג ואחיתפל. דשנת בשמן ראשי. יכול על ידי יסורין קשים? תלמוד לומר אך טוב וחסד. ושבתי בבית ה'. זה בית המקדש. יכול רק בעולם הזה? תלמוד לומר לארך ימים: בעולם הזה ובעולם הבא.
@@ -8279,7 +8279,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/23:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/23:3:1)
 
 
-**נפשי ישובב** יניח כמו הרועה הטוב שלא ייגע הצאן ולא ידחפן אלא ינהלן לאט כמו (ישעיהו מ יא): בזרעו יקבץ טלאים ובחיקו ישא עלות ינהל. **וישובב**מענין בשובה ונחת (שם ל טו).
+**נפשי ישובב** יניח כמו הרועה הטוב שלא ייגע הצאן ולא ידחפן אלא ינהלן לאט כמו (ישעיהו מ יא): בזרעו יקבץ טלאים ובחיקו ישא עלות ינהל. **וישובב** מענין בשובה ונחת (שם ל טו).
 
 
 ###### Radak on Psalms 23:3:2
@@ -8287,7 +8287,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/23:3:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/23:3:2)
 
 
-**ינחני במעגלי צדק**כמו הרועה הטוב שלא ינהג צאנו בהרים ולא יעבירן מהר אל הר ולא יטרידן ללכת מהר אל גבעה אלא במישור כן הוא **ינחני במעגלי**צדק; וכל זה **למען שמו:** לא שאני ראוי לכך.
+**ינחני במעגלי צדק** כמו הרועה הטוב שלא ינהג צאנו בהרים ולא יעבירן מהר אל הר ולא יטרידן ללכת מהר אל גבעה אלא במישור כן הוא **ינחני במעגלי** צדק; וכל זה **למען שמו:** לא שאני ראוי לכך.
 
 
 
@@ -8298,7 +8298,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/23:4:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/23:4:1)
 
 
-**גם כי אלך בגיא צלמות** גם אם יקרה לי שאהיה במקום סכנה שהוא דומה ל**גיא צלמות. גיא**ו**צלמות** הוא הקבר, שהוא מקום החשך כמו שאמר (איוב י כא): בטרם אלך ולא אשוב אל ארץ חשך וצלמות, לפיכך דמה הצרה לקבר. ולפי שהיה דוד פעמים רבות בסכנה אמר:
+**גם כי אלך בגיא צלמות** גם אם יקרה לי שאהיה במקום סכנה שהוא דומה ל**גיא צלמות. גיא** ו**צלמות** הוא הקבר, שהוא מקום החשך כמו שאמר (איוב י כא): בטרם אלך ולא אשוב אל ארץ חשך וצלמות, לפיכך דמה הצרה לקבר. ולפי שהיה דוד פעמים רבות בסכנה אמר:
 
 
 ###### Radak on Psalms 23:4:2
@@ -8314,7 +8314,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/23:4:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/23:4:3)
 
 
-**כי אתה עמדי כי**בטחתי ש**אתה עמדי** כמו עם כל דרשיך. ומאחר שהמשיל האל לרועה אמר:
+**כי אתה עמדי כי** בטחתי ש**אתה עמדי** כמו עם כל דרשיך. ומאחר שהמשיל האל לרועה אמר:
 
 
 ###### Radak on Psalms 23:4:4
@@ -8349,7 +8349,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/23:5:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/23:5:2)
 
 
-**דשנת בשמן ראשי השמן**הוא הלחות, ואם יהיה **הראש דשן**יהיה כן כל הגוף, ורצונו לומר: כי לא יחסר דבר כי כל מה שהוא צריך יזמין לו האל.
+**דשנת בשמן ראשי השמן** הוא הלחות, ואם יהיה **הראש דשן** יהיה כן כל הגוף, ורצונו לומר: כי לא יחסר דבר כי כל מה שהוא צריך יזמין לו האל.
 
 
 ###### Radak on Psalms 23:5:3
@@ -8392,7 +8392,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/23:6:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/23:6:4)
 
 
-**בבית יהוה לארך ימים:**ולהתבודד שם ואכין לבי ומחשבתי לעבודתך וליחודך. **ושבתי** מענין בשובה ונחת (ישעיהו ל טו): או הוא פרושו: ישבתי, כמשמעו, רצונו לומר: שיתמיד הליכתו שמה פעם אחר פעם. ופרוש **בבית יי':** מקום הארון. ופרוש **לארך ימים** כמו שאמר: **כל ימי חיי**; אך היה מבקש שחייו יהיו ארוכים לפי שנות האדם, וזהו: **לארך ימים.**
+**בבית יהוה לארך ימים:** ולהתבודד שם ואכין לבי ומחשבתי לעבודתך וליחודך. **ושבתי** מענין בשובה ונחת (ישעיהו ל טו): או הוא פרושו: ישבתי, כמשמעו, רצונו לומר: שיתמיד הליכתו שמה פעם אחר פעם. ופרוש **בבית יי':** מקום הארון. ופרוש **לארך ימים** כמו שאמר: **כל ימי חיי**; אך היה מבקש שחייו יהיו ארוכים לפי שנות האדם, וזהו: **לארך ימים.**
 
 
 
@@ -8406,7 +8406,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/24:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/24:1:1)
 
 
-**לדוד מזמור**זה המזמור חברו דוד שיאמרו אותו כשיכניסו הארון לבית קדש הקדשים. והיה זה אחר שהעלה עולה בהר המריה ונגלה אליו המקום וידע כי שם יהיה בית יי' כמו שכתוב בדברי הימים (א כב א). ואמר:
+**לדוד מזמור** זה המזמור חברו דוד שיאמרו אותו כשיכניסו הארון לבית קדש הקדשים. והיה זה אחר שהעלה עולה בהר המריה ונגלה אליו המקום וידע כי שם יהיה בית יי' כמו שכתוב בדברי הימים (א כב א). ואמר:
 
 
 **A Psalm of David:** – David composed this Psalm that they might recite it as they brought the ark to the Most Holy House. And this was after he had offered a burnt-offering on Mount Moriah, and the place had been revealed to him, and he knew that there would be (built) the House of the Lord, as it is written in the Books of Chronicles (I. 22:1). And he says:
@@ -8417,7 +8417,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/24:1:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/24:1:2)
 
 
-**ליהוה הארץ ומלואה תבל וישבי בה:** ואף על פי שכל **הארץ**היא **ליי'** זה ההר נקרא **הר יי'**ו**מקום קדשו**, כי הוא **מקום קדשו** באמת כי הוא מכון כנגד כסא הכבוד. ו**הארץ** היא כוללת כל **הארץ** כמו (בראשית א א): את השמים ואת הארץ. **ותבל** הוא מקומות הישוב. לפיכך אמר עם **הארץ: ומלואה**ועם **תבל: וישבי בה**.
+**ליהוה הארץ ומלואה תבל וישבי בה:** ואף על פי שכל **הארץ** היא **ליי'** זה ההר נקרא **הר יי'** ו**מקום קדשו**, כי הוא **מקום קדשו** באמת כי הוא מכון כנגד כסא הכבוד. ו**הארץ** היא כוללת כל **הארץ** כמו (בראשית א א): את השמים ואת הארץ. **ותבל** הוא מקומות הישוב. לפיכך אמר עם **הארץ: ומלואה** ועם **תבל: וישבי בה**.
 
 
 **The earth is the Lord's and the fulness thereof; The world and they that dwell therein:** – And although the earth is the Lord's, this mountain is called the mountain of the Lord and His Holy Place (specifically), because it is His Holy Place in truth, for it is a habitation (in the earth) corresponding to the Throne of Glory (in heaven). And the expression הארץ (the. earth) includes the whole of the earth, as (Gen. 1:1) “the heavens and the earth”; and the expression תבל (world) is equivalent to the inhabited parts; therefore, in connexion with earth, he uses the phrase its fulness, and with world (he uses) and those that dwell therein.
@@ -8431,7 +8431,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/24:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/24:2:1)
 
 
-**כי הוא על ימים יסדה ועל נהרות יכוננה:** וכונן **הארץ**על **ימים**ו**נהרות**לצורך הברואים עליה, אבל זה **ההר**לא כונן אותו לכל הברואים, ואף לא לכל בני אדם אלא **לנקי כפים ובר לבב** והוא זרע **יעקב**שהם **מבקשי יי'** ונצטוו שיהיו **נקי**י **כפים ובר**י **לבב**. וכן היו פעמים רבות כמו בימי יהושע ובימי הזקנים אשר האריכו ימים אחריו וכמו שאמר (יהושע כד לא): ויעבד ישראל את יי' כל ימי יהושע. וכן בימי השופטים כל ימי השופטים ¹ ובימי שמואל אמר (שמואל א ז ב): וינהו כל בית ישראל אחרי יי'. ובימי דוד ושלמה וכן בימי שאר המלכים שהיו טובים. ולא היה כזה באמה אחרת לעבוד את השם יחד, לפיכך אמר כי לא יעלה ל**הר יי'** הקדש הזה כי אם **דרשי יי'** והם בית **יעקב**. ובדרש (שוחר טוב בקצת שנוי לשון): **ליי' הארץ ומלואה** זו ארץ ישראל; **כי הוא על ימים יסדה ועל נהרות יכוננה** שיושבת על שבעה ימים ועל ארבעה נהרות ואלו הן שבעה ימים ¹: ימא רבא, ימה דסבכי, ימא דטבריא, ימא דמלחא, ימא דחולתא, ימא דחולייתא, ימא דשרייתי, ימא דאספמיא. ואלו הן ארבעה נהרות: ירדן וירמוך קרמיון ופיגא ¹. ופרוש **על ימים ועל נהרות:** סמוך לימים ונהרות כמו ועליו מטה מנשה (במדבר ב כ). ואמרו כי אין ישוב בעולם רחוק מן הים שמונה עשר יום, וזה לתועלת הלחות לברואים; וכן הנהרות לתועלת הברואים. וזהו כמו שאמר (ישעיהו מה יח): לשבת יצרה, שכונן אותה כדי שיחיו היצורים בה. והטעם כי היא מתחלה לא נבראת כך, אלא להיותה כלה תחת המים, כי המים היו סובבים אותה מכל צד, כמו שהאויר סובב המים מכל צד, והאש סובב האויר מכל צד. והנה הארץ תחת המים כפי הטבע שיתן בהם, ולא עשה כן בתחלה כדי להודיע כי הכל בידו והופך הטבעים כרצונו; והאל צוה שתהיה מחיצתה האחת מגלה לשבת היצורים בה ואמר (בראשית א ט): יקוו המים מתחת השמים אל מקום אחד ותראה היבשה.
+**כי הוא על ימים יסדה ועל נהרות יכוננה:** וכונן **הארץ** על **ימים** ו**נהרות** לצורך הברואים עליה, אבל זה **ההר** לא כונן אותו לכל הברואים, ואף לא לכל בני אדם אלא **לנקי כפים ובר לבב** והוא זרע **יעקב** שהם **מבקשי יי'** ונצטוו שיהיו **נקי**י **כפים ובר**י **לבב**. וכן היו פעמים רבות כמו בימי יהושע ובימי הזקנים אשר האריכו ימים אחריו וכמו שאמר (יהושע כד לא): ויעבד ישראל את יי' כל ימי יהושע. וכן בימי השופטים כל ימי השופטים ¹ ובימי שמואל אמר (שמואל א ז ב): וינהו כל בית ישראל אחרי יי'. ובימי דוד ושלמה וכן בימי שאר המלכים שהיו טובים. ולא היה כזה באמה אחרת לעבוד את השם יחד, לפיכך אמר כי לא יעלה ל**הר יי'** הקדש הזה כי אם **דרשי יי'** והם בית **יעקב**. ובדרש (שוחר טוב בקצת שנוי לשון): **ליי' הארץ ומלואה** זו ארץ ישראל; **כי הוא על ימים יסדה ועל נהרות יכוננה** שיושבת על שבעה ימים ועל ארבעה נהרות ואלו הן שבעה ימים ¹: ימא רבא, ימה דסבכי, ימא דטבריא, ימא דמלחא, ימא דחולתא, ימא דחולייתא, ימא דשרייתי, ימא דאספמיא. ואלו הן ארבעה נהרות: ירדן וירמוך קרמיון ופיגא ¹. ופרוש **על ימים ועל נהרות:** סמוך לימים ונהרות כמו ועליו מטה מנשה (במדבר ב כ). ואמרו כי אין ישוב בעולם רחוק מן הים שמונה עשר יום, וזה לתועלת הלחות לברואים; וכן הנהרות לתועלת הברואים. וזהו כמו שאמר (ישעיהו מה יח): לשבת יצרה, שכונן אותה כדי שיחיו היצורים בה. והטעם כי היא מתחלה לא נבראת כך, אלא להיותה כלה תחת המים, כי המים היו סובבים אותה מכל צד, כמו שהאויר סובב המים מכל צד, והאש סובב האויר מכל צד. והנה הארץ תחת המים כפי הטבע שיתן בהם, ולא עשה כן בתחלה כדי להודיע כי הכל בידו והופך הטבעים כרצונו; והאל צוה שתהיה מחיצתה האחת מגלה לשבת היצורים בה ואמר (בראשית א ט): יקוו המים מתחת השמים אל מקום אחד ותראה היבשה.
 
 footnotes:
 ¹ מספר שופטים (ב י זיח יט) נלמד ההפך; ודברי רבינו דוד המדקדק אינם מדקדקים כל כך במקום הזה; ואולי רצונו לומר: וכן בימי השופטים כל ימי השופטים הטובים; או: וכן בימי ה ז ק נ י ם כל ימי ה ז ק נ י ם.
@@ -8481,7 +8481,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/24:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/24:5:1)
 
 
-**ישא ברכה מאת יהוה וצדקה מאלהי ישעו: ישא**יקח כמו (רות א ד) וישאו להם נשים. **ברכה** על דרך קח נא ברכה מאת עבדך (מלכים ב ה טו). או פרוש: **ישא** אליו הנושא כמו (בראשית מג לד): וישא משאת מאת פניו להם. אותם שיעלו בבית יי' **ישאו ברכה מאת יי'** שיתן להם ברכתו וצדקתו ויושיעם מכל צרה וזהו: **מאלהי ישעו.**
+**ישא ברכה מאת יהוה וצדקה מאלהי ישעו: ישא** יקח כמו (רות א ד) וישאו להם נשים. **ברכה** על דרך קח נא ברכה מאת עבדך (מלכים ב ה טו). או פרוש: **ישא** אליו הנושא כמו (בראשית מג לד): וישא משאת מאת פניו להם. אותם שיעלו בבית יי' **ישאו ברכה מאת יי'** שיתן להם ברכתו וצדקתו ויושיעם מכל צרה וזהו: **מאלהי ישעו.**
 
 
 **Such an one shall receive a blessing from the Lord, And righteousness from the God of his salvation:** – Shall receive (ישׂא), i.e. shall take (יקח), as (Ruth 1:4), “And they took (וישׂאו) them wives.” A blessing on the analogy of (2 Kings 5:15), “Take now a blessing (present) from thy servant.” Or (the) interpretation may be, One shall take to him (a blessing), as (Gen. 43:34), “Messes from before him were taken to them” They who go up into the House of the Lord shall receive a blessing from the Lord, because He will give them His blessing and righteousness, and save them from all trouble, and this is from the God of his salvation.
@@ -8523,7 +8523,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/24:7:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/24:7:1)
 
 
-**שאו שערים ראשיכם**הדרש (שוחר טוב; בבלי שבת ל א; מועד קטן ט א; סנהדרין קז ב ומקומות אחרים) הוא ידוע, שדבקו השערים זה בזה בשעה שבקש שלמה להכניס הארון בבית קדש הקדשים. ולפי דרך הפשט נראה לומר דרך משל כמו (תהלים צו יא יב): ירעם הים ומלאו, יעלז שדי וכל אשר בו; וכן אמר: **שאו שערים ראשיכם.**
+**שאו שערים ראשיכם** הדרש (שוחר טוב; בבלי שבת ל א; מועד קטן ט א; סנהדרין קז ב ומקומות אחרים) הוא ידוע, שדבקו השערים זה בזה בשעה שבקש שלמה להכניס הארון בבית קדש הקדשים. ולפי דרך הפשט נראה לומר דרך משל כמו (תהלים צו יא יב): ירעם הים ומלאו, יעלז שדי וכל אשר בו; וכן אמר: **שאו שערים ראשיכם.**
 
 
 **Lift up your heads, O ye gates!** – In the Haggadic interpretation (Shoher Tob; Babli, Shabbath 30a; Moed Katon 9a; Sanhedrin 107 b, and in other places): “it is clear that the gates were fastened together when Solomon sought to bring in the ark into the house of the Holy of Holies.” According to the literal interpretation he seems to speak metaphorically, as (in Ps. xcvi. 2:12), “Let the sea roar and the fulness thereof; let the field exult and all that is in it.” And so he says, Lift tip your heads, O ye gates!
@@ -8534,7 +8534,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/24:7:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/24:7:2)
 
 
-**והנשאו פתחי עולם ויבוא מלך הכבוד:**כי **כבוד** גדול תקבלו היום ש**יבוא** בכם **מלך הכבוד**. ולפי ששכן **הכבוד** על הארון בין שני הכרובים קראו בשם יי' **מלך הכבוד**. וכן (שמואל ב ו ב): אשר נקרא שם שם יי' צבאות ישב הכרבים עליו. וכן נקרא (יהושע ג יא) אדון כל הארץ; וכן נאמר עליו (במדבר י לה): קומה יי'; (שם לו) שובה יי'; וכן אמר עליו (תהלים מז ו): עלה אלהים בתרועה. ואמר: **פתחי עולם** שעד עתה נסע הארון ממקום למקום. בא מן המדבר לגלגל, ומן הגלגל לשילה, ומן שילה לארץ פלשתים, ומארץ פלשתים לבית שמש, ומבית שמש לקרית יערים, ומקרית יערים לבית עובד אדום, ומבית עובד לעיר דוד. ועתה הכניסוהו במקום שיהיה שם לעולם, לפיכך אמר **פתחי עולם**. וכן אמר (מלכים א ח יג): מכון לשבתך עולמים. ושער יקרא האסקופה עם המזוזה כמו שהיא; ופתח יקרא מה שנשאר מן השער מן הדלתות ולחוץ. ולכך נקרא פתח, שהוא נפתח תמיד.
+**והנשאו פתחי עולם ויבוא מלך הכבוד:** כי **כבוד** גדול תקבלו היום ש**יבוא** בכם **מלך הכבוד**. ולפי ששכן **הכבוד** על הארון בין שני הכרובים קראו בשם יי' **מלך הכבוד**. וכן (שמואל ב ו ב): אשר נקרא שם שם יי' צבאות ישב הכרבים עליו. וכן נקרא (יהושע ג יא) אדון כל הארץ; וכן נאמר עליו (במדבר י לה): קומה יי'; (שם לו) שובה יי'; וכן אמר עליו (תהלים מז ו): עלה אלהים בתרועה. ואמר: **פתחי עולם** שעד עתה נסע הארון ממקום למקום. בא מן המדבר לגלגל, ומן הגלגל לשילה, ומן שילה לארץ פלשתים, ומארץ פלשתים לבית שמש, ומבית שמש לקרית יערים, ומקרית יערים לבית עובד אדום, ומבית עובד לעיר דוד. ועתה הכניסוהו במקום שיהיה שם לעולם, לפיכך אמר **פתחי עולם**. וכן אמר (מלכים א ח יג): מכון לשבתך עולמים. ושער יקרא האסקופה עם המזוזה כמו שהיא; ופתח יקרא מה שנשאר מן השער מן הדלתות ולחוץ. ולכך נקרא פתח, שהוא נפתח תמיד.
 
 
 **And be ye lift up, ye everlasting doors; that the King of Glory may come in:** – For great glory shall ye receive on the day when the King of Glory comes into you. And because the Glory rested on the ark, between the two cherubim, he calls it by the name of the Lord, the King of Glory. And so (2 Sam. 6:2), “Whereupon is called the Name, even the name of the Lord of Hosts that sitteth upon the cherubim.” And so it (the ark) is called (in Josh. 3:11) “The Lord of all the earth”; and so it is said of it (Num. 10:35) “Rise up, O Lord” (and ibid. 36) “Return, O Lord” And so he says of it (in Ps. 47:6) “God is gone up with a shout” And he says everlasting doors because hitherto the ark travelled from place to place. It came from the desert to Gilgal, and from Gilgal to Shiloh, and from Shiloh to the land of the Philistines, and from the land of the Philistines to Bethshemesh, and from Bethshemesh to Kirjath Je'arim, and from Kirjath Je'arim to the house of Obed Edom, and from the house of Obed to the City of David. And now they brought it into a place where it might remain for ever, and therefore he says everlasting doors. And so he says (in the verse) (i Kings 8:13), “A place for thee to dwell in for ever” And Sha'ar (gate) is the name for the threshold with the doorpost as it is; and pethach (door, lit. opening) is the name for that which is left from the gate, from the doors and outwards. And so it is called pethach, because it is open continually.
@@ -8573,7 +8573,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/24:9:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/24:9:1)
 
 
-**שאו שערים ראשיכם**הכפל כמנהג הלשון: כפל ענין במלות שונות. והחכם רבי אברהם בן עזרא כתב: כי זה הפסוק השני רמז לשוב **הכבוד** בבוא הגואל. ופרש:
+**שאו שערים ראשיכם** הכפל כמנהג הלשון: כפל ענין במלות שונות. והחכם רבי אברהם בן עזרא כתב: כי זה הפסוק השני רמז לשוב **הכבוד** בבוא הגואל. ופרש:
 
 
 **Lift up your head, O ye gates:** – The repetition is according to the idiom of the language; he repeats the thought with a change of terms. And the learned Rabbi Abraham ben Ezra wrote that this second verse hints to the return of the Glory at the coming of the Redeemer. And he expounds
@@ -8620,7 +8620,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/24:10:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/24:10:2)
 
 
-**יהוה צבאות הוא מלך הכבוד סלה:** שנראה בכבודו בבית עולמים. וכן אמר שלמה (מלכים א ח יב; [דברי הימים ו א]): יי' אמר לשכן [לשכון] בערפל. ואמר **יי' צבאות** לפי שכל **צבאות**ישראל היו באים בזה הבית ולא יקריבו אלא בו. ולפרוש החכם רבי אברהם בן עזרא הזכיר **גבור מלחמה**בראשונה כי בשכון הכבוד בין ישראל ישכנו לבטח ואין להם מלחמה ולא יפחדו מאיב כי **הכבוד** ילחם בעבור קדושיו, ולא הזכיר בשנית **גבור מלחמה** בעבור וכתתו חרבותם [חרבתיהם] לאתים (ישעיהו ב ד; [מיכה ד ג]), והארץ תשקוט מכל מלחמה. וטעם **יי' צבאות:** שיהיו אנשי הדור כמו מלאכי השם, כי נקרא יי' ככה בעבור צבא השמים.
+**יהוה צבאות הוא מלך הכבוד סלה:** שנראה בכבודו בבית עולמים. וכן אמר שלמה (מלכים א ח יב; [דברי הימים ו א]): יי' אמר לשכן [לשכון] בערפל. ואמר **יי' צבאות** לפי שכל **צבאות** ישראל היו באים בזה הבית ולא יקריבו אלא בו. ולפרוש החכם רבי אברהם בן עזרא הזכיר **גבור מלחמה** בראשונה כי בשכון הכבוד בין ישראל ישכנו לבטח ואין להם מלחמה ולא יפחדו מאיב כי **הכבוד** ילחם בעבור קדושיו, ולא הזכיר בשנית **גבור מלחמה** בעבור וכתתו חרבותם [חרבתיהם] לאתים (ישעיהו ב ד; [מיכה ד ג]), והארץ תשקוט מכל מלחמה. וטעם **יי' צבאות:** שיהיו אנשי הדור כמו מלאכי השם, כי נקרא יי' ככה בעבור צבא השמים.
 
 
 **The Lord of Hosts, He is the King of Glory. Selah:** – because He appeared in His glory in the House of Eternity. And so Solomon says (in the verse) (1 Kings 8:12; 2 Chron. 6:1): “The Lord hath said that He would dwell in the thick darkness.” And he says Lord of Hosts, because all the hosts of Israel were coming into this House and offered sacrifice only in it. And according to the interpretation of the learned Rabbi Abraham ben Ezra, (the Psalmist) mentions mighty in battle in the first instance because, while the Glory dwelt among Israel, they should dwell in peace and have no war and not fear an enemy, because the Glory would fight for His holy ones. And he does not mention mighty in battle in the second instance because of (the passage) (Isaiah 2:4; Mic. 4:3) “and they shall beat their swords into ploughshares,” and the land shall rest from all war. And the reason for Lord of Hosts is because the men of the generation shall be as the angels of the Name (i.e. God), for the Lord is called so because of the host of heaven.
@@ -8694,7 +8694,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:3:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:3:2)
 
 
-**יבשו הבוגדים ריקם:**אבל אותם האנשים שהם **בוגדים**בי וביראיך **ריקם** וחנם אותם **יבשו** מסברם, כי אין סברם ובטחונם בך. ובדרש (שוחר טוב): **גם כל קויך**אלו ישראל. אמר דוד: בשעה שאני עומד בתפלה לפניך, עלי ועל עמך ישראל אני מתפלל. אל תהי תפלתי מאוסה לפניך, מפני שעיני כל ישראל תלויות בי ועיני תלויות בך; אם אתה שומע תפלתי כאלו שמעת תפלתם.
+**יבשו הבוגדים ריקם:** אבל אותם האנשים שהם **בוגדים** בי וביראיך **ריקם** וחנם אותם **יבשו** מסברם, כי אין סברם ובטחונם בך. ובדרש (שוחר טוב): **גם כל קויך** אלו ישראל. אמר דוד: בשעה שאני עומד בתפלה לפניך, עלי ועל עמך ישראל אני מתפלל. אל תהי תפלתי מאוסה לפניך, מפני שעיני כל ישראל תלויות בי ועיני תלויות בך; אם אתה שומע תפלתי כאלו שמעת תפלתם.
 
 
 
@@ -8716,7 +8716,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:5:1)
 
 
-**הדריכני באמתך** והוא אמתת מציאותו. אמר בשאלה ראשונה: **הודיעני**שהיא חכמה שיוכל האדם לדעת אותה, והיא חכמת הטבע, וממנה ידע האדם הבורא, כי היא כסלם לידיעת חכמת האלהות, וממנה ידע האדם הבורא מה שיוכל לדעת והוא גוף; אבל אמתת מציאותו כמו שתשיג הנפש לא יוכל לדעת בעודו גוף, כמו שאמר (שם כ): כי לא יראני האדם וחי; לפיכך אמר: **הדריכני באמתך**כאדם המדריך הנער ללכת מעט מעט עד שירגיל וילך מעצמו. וכן פרוש
+**הדריכני באמתך** והוא אמתת מציאותו. אמר בשאלה ראשונה: **הודיעני** שהיא חכמה שיוכל האדם לדעת אותה, והיא חכמת הטבע, וממנה ידע האדם הבורא, כי היא כסלם לידיעת חכמת האלהות, וממנה ידע האדם הבורא מה שיוכל לדעת והוא גוף; אבל אמתת מציאותו כמו שתשיג הנפש לא יוכל לדעת בעודו גוף, כמו שאמר (שם כ): כי לא יראני האדם וחי; לפיכך אמר: **הדריכני באמתך** כאדם המדריך הנער ללכת מעט מעט עד שירגיל וילך מעצמו. וכן פרוש
 
 
 ###### Radak on Psalms 25:5:2
@@ -8740,7 +8740,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:5:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:5:4)
 
 
-**אותך קויתי כל היום:**כמו (תהלים טז ח): שויתי יי' לנגדי תמיד. ופרוש **קויתי כל היום:** כמו **כל** הימים; וכן (תהלים ל זכו): כל היום חונן ומלוה; וכן (שם עב טו): כל היום יברכנהו.
+**אותך קויתי כל היום:** כמו (תהלים טז ח): שויתי יי' לנגדי תמיד. ופרוש **קויתי כל היום:** כמו **כל** הימים; וכן (תהלים ל זכו): כל היום חונן ומלוה; וכן (שם עב טו): כל היום יברכנהו.
 
 
 
@@ -8805,7 +8805,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:8:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:8:1)
 
 
-**טוב וישר יהוה על כן יורה חטאים בדרך:** לפי שהוא **טוב וישר** לא ימאס החוטאים, אלא אם ירצו לשוב יקבלם ו**יורה** אותם **דרך** הישרה. ופרוש **בדרך**בפתחו"ת הבי"ת: הדרך הידועה; והיא דרך התשובה. והיא ידועה לבני אדם מימי בראשית שהורה האל דרך התשובה לקין החוטא ואמר לו: אם תיטיב שאת (בראשית ד ז).
+**טוב וישר יהוה על כן יורה חטאים בדרך:** לפי שהוא **טוב וישר** לא ימאס החוטאים, אלא אם ירצו לשוב יקבלם ו**יורה** אותם **דרך** הישרה. ופרוש **בדרך** בפתחו"ת הבי"ת: הדרך הידועה; והיא דרך התשובה. והיא ידועה לבני אדם מימי בראשית שהורה האל דרך התשובה לקין החוטא ואמר לו: אם תיטיב שאת (בראשית ד ז).
 
 
 
@@ -8838,7 +8838,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:10:1)
 
 
-**כל ארחות יהוה**כי**כל**דרכיו
+**כל ארחות יהוה** כי **כל** דרכיו
 
 
 ###### Radak on Psalms 25:10:2
@@ -8846,7 +8846,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:10:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:10:2)
 
 
-**חסד ואמת** והם **כל**הדרכים אשר צוה בתורתו ללכת בהם הן **חסד ואמת** אין בהן נפתל ועקש.
+**חסד ואמת** והם **כל** הדרכים אשר צוה בתורתו ללכת בהם הן **חסד ואמת** אין בהן נפתל ועקש.
 
 
 ###### Radak on Psalms 25:10:3
@@ -8854,7 +8854,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:10:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:10:3)
 
 
-**לנצרי בריתו ועדתיו:**לא למעקשי נכונה שלא יוכלו להכיר האמת. וכן הוא אומר (הושע יד י): כי ישרים דרכי יי' וצדיקים ילכו בם ופשעים יכשלו בם. והחכם הגדול הרב רבנו משה, זכרו לברכה, פרש הפסוק הזה (מורה הנבוכים ג יב ג): בהנהגת העולם. אמר החכמים החשובים כבר ידעו חכמת זה המציאות והבינוהו כמו שבאר דוד, עליו השלום, ואמר **כל ארחות יי' חסד ואמת לנצרי בריתו ועדתיו** אמר שהם אשר שמרו טבע המציאות ומצות התורה וידעו תכליתם התבאר להם צד ה**חסד** וה**אמת** בכל ולזה שמו תכליתם וזה מה שכוון בהם מאשר הם אדם והוא ההשגה מפני הכרחי הגוף יבקשו צרכיו ההכרחיים לחם לאכול ובגד ללבוש מבלתי מותר.
+**לנצרי בריתו ועדתיו:** לא למעקשי נכונה שלא יוכלו להכיר האמת. וכן הוא אומר (הושע יד י): כי ישרים דרכי יי' וצדיקים ילכו בם ופשעים יכשלו בם. והחכם הגדול הרב רבנו משה, זכרו לברכה, פרש הפסוק הזה (מורה הנבוכים ג יב ג): בהנהגת העולם. אמר החכמים החשובים כבר ידעו חכמת זה המציאות והבינוהו כמו שבאר דוד, עליו השלום, ואמר **כל ארחות יי' חסד ואמת לנצרי בריתו ועדתיו** אמר שהם אשר שמרו טבע המציאות ומצות התורה וידעו תכליתם התבאר להם צד ה**חסד** וה**אמת** בכל ולזה שמו תכליתם וזה מה שכוון בהם מאשר הם אדם והוא ההשגה מפני הכרחי הגוף יבקשו צרכיו ההכרחיים לחם לאכול ובגד ללבוש מבלתי מותר.
 
 
 
@@ -8892,7 +8892,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:12:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:12:1)
 
 
-**מי זה האיש ירא יהוה**מי שירצה להיות **ירא יי'**יכין לבבו
+**מי זה האיש ירא יהוה** מי שירצה להיות **ירא יי'** יכין לבבו
 
 
 ###### Radak on Psalms 25:12:2
@@ -8900,7 +8900,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:12:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:12:2)
 
 
-**יורנו בדרך יבחר:** כי האל יעזר אותו ו**יורנו בדרך**ש**יבחר** האל שילך בה האדם והיא הדרך הטובה. ויש מפרשים (רבי אברהם בן עזרא): ש**יבחר** האדם.
+**יורנו בדרך יבחר:** כי האל יעזר אותו ו**יורנו בדרך** ש**יבחר** האל שילך בה האדם והיא הדרך הטובה. ויש מפרשים (רבי אברהם בן עזרא): ש**יבחר** האדם.
 
 
 
@@ -8957,7 +8957,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:15:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:15:2)
 
 
-**כי הוא יוציא מרשת רגלי:** פרושו**מרשת**העונות או **מרשת** האויבים, לפי מחשבתם שהם חושבים ללכדני. ועל האויבים מאמות העולם דבר שהם אויבי ישראל, כמו שאמר בסוף המזמור. ועד הנה דבר בצרכי הנפש; ועתה ידבר בצרכי הגוף, שיצילהו מאויביו, כמו שדבר בהם בתחלת המזמור (פסוק ב) **אל יעלצו אויבי לי** כי גם הם מצרכי הנפש, כי אם יטרידוהו האויבים במלחמתם לא יהיה לו פנאי בצרכי הנפש.
+**כי הוא יוציא מרשת רגלי:** פרושו **מרשת** העונות או **מרשת** האויבים, לפי מחשבתם שהם חושבים ללכדני. ועל האויבים מאמות העולם דבר שהם אויבי ישראל, כמו שאמר בסוף המזמור. ועד הנה דבר בצרכי הנפש; ועתה ידבר בצרכי הגוף, שיצילהו מאויביו, כמו שדבר בהם בתחלת המזמור (פסוק ב) **אל יעלצו אויבי לי** כי גם הם מצרכי הנפש, כי אם יטרידוהו האויבים במלחמתם לא יהיה לו פנאי בצרכי הנפש.
 
 
 
@@ -8968,7 +8968,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:16:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:16:1)
 
 
-**פנה אלי וחנני כי יחיד ועני אני:**אף על פי שאני מלך ויש לי עם רב **יחיד ועני אני,** כי אינני בוטח ברב חיל אלא בגבורתך לבד. **ועני** פרושו נכנע כמו (איוב לו טו) יחלץ עני בעניו. כלומר: אף על פי שאני מלך איני מתגאה במלכותי, אבל אני שפל ונכנע. ובדרש (שוחר טוב בשנוי קצת): וכי יחיד היה דוד והלא כתיב (דברי הימים א ב טו) אצם הששי דוד השביעי וכן: וכי עני היה דוד? והלא כתיב (שם כב יד): והנה בעניי הכינותי לבית יי' זהב ככרים מאה אלף? אלא אמר דוד לפני הקדוש ברוך הוא: רבונו של עולם, לפי ששמתני מלך על בניך ועיניהם תלויות בי וכולם צריכים לי; ולפי שהם רבים, ואני עיני תלויות בך אני יחיד כנגדם, לפיכך אמר: **יחיד ועני אני.**
+**פנה אלי וחנני כי יחיד ועני אני:** אף על פי שאני מלך ויש לי עם רב **יחיד ועני אני,** כי אינני בוטח ברב חיל אלא בגבורתך לבד. **ועני** פרושו נכנע כמו (איוב לו טו) יחלץ עני בעניו. כלומר: אף על פי שאני מלך איני מתגאה במלכותי, אבל אני שפל ונכנע. ובדרש (שוחר טוב בשנוי קצת): וכי יחיד היה דוד והלא כתיב (דברי הימים א ב טו) אצם הששי דוד השביעי וכן: וכי עני היה דוד? והלא כתיב (שם כב יד): והנה בעניי הכינותי לבית יי' זהב ככרים מאה אלף? אלא אמר דוד לפני הקדוש ברוך הוא: רבונו של עולם, לפי ששמתני מלך על בניך ועיניהם תלויות בי וכולם צריכים לי; ולפי שהם רבים, ואני עיני תלויות בך אני יחיד כנגדם, לפיכך אמר: **יחיד ועני אני.**
 
 
 
@@ -9025,7 +9025,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:19:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:19:1)
 
 
-**ראה איבי כי רבו, ראה איבי:**פלשתים ואדום עמון מואב וארם.
+**ראה איבי כי רבו, ראה איבי:** פלשתים ואדום עמון מואב וארם.
 
 
 ###### Radak on Psalms 25:19:2
@@ -9044,7 +9044,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:20:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:20:1)
 
 
-**שמרה נפשי והצילני אל אבוש כי חסיתי בך: הצילני**מידם כי הם ארבים לנפשי לפי שלא הצליחו על ישראל מעת שמלכתי.
+**שמרה נפשי והצילני אל אבוש כי חסיתי בך: הצילני** מידם כי הם ארבים לנפשי לפי שלא הצליחו על ישראל מעת שמלכתי.
 
 
 
@@ -9055,7 +9055,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:21:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:21:1)
 
 
-**תם וישר יצרוני כי קויתיך:** עי עמי ה**תם** וה**ישר** ועמהם העול והחמס. וה**תם** וה**ישר** **יצרוני** מרעתם **כי**בכל צרותי **קויתיך.**
+**תם וישר יצרוני כי קויתיך:** עי עמי ה**תם** וה**ישר** ועמהם העול והחמס. וה**תם** וה**ישר יצרוני** מרעתם **כי** בכל צרותי **קויתיך.**
 
 
 
@@ -9066,7 +9066,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:22:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/25:22:1)
 
 
-**פדה אלהים**בין בחיי בין במותי, הנני מתפלל שתפדה
+**פדה אלהים** בין בחיי בין במותי, הנני מתפלל שתפדה
 
 
 ###### Radak on Psalms 25:22:2
@@ -9088,7 +9088,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/26:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/26:1:1)
 
 
-**לדוד שפטני יהוה שפטני**וראה אם לבבי ישר אליך וכפי לבבי **שפטני**.
+**לדוד שפטני יהוה שפטני** וראה אם לבבי ישר אליך וכפי לבבי **שפטני**.
 
 
 ###### Radak on Psalms 26:1:2
@@ -9096,7 +9096,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/26:1:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/26:1:2)
 
 
-**כי אני בתמי הלכתי וביהוה בטחתי לא אמעד:**כלומר בתם לבבי ובכל אשר היה לי **בטחתי ביי'**, לפיכך אין ראוי לי שאמעד. ובדרש (שוחר טוב בהפוך חלקי המאמר): כתוב אחד אומר **שפטני** וכתוב אחד אומר (תהלים קמג ב): ואל תבוא במשפט את עבדך? אמר דוד לפני הקדוש, ברוך הוא: בשעה שאתה דן את הרשעים **שפטני**; בשעה שאתה דן את הצדיקים אל תבוא במשפט את עבדך!
+**כי אני בתמי הלכתי וביהוה בטחתי לא אמעד:** כלומר בתם לבבי ובכל אשר היה לי **בטחתי ביי'**, לפיכך אין ראוי לי שאמעד. ובדרש (שוחר טוב בהפוך חלקי המאמר): כתוב אחד אומר **שפטני** וכתוב אחד אומר (תהלים קמג ב): ואל תבוא במשפט את עבדך? אמר דוד לפני הקדוש, ברוך הוא: בשעה שאתה דן את הרשעים **שפטני**; בשעה שאתה דן את הצדיקים אל תבוא במשפט את עבדך!
 
 
 
@@ -9148,7 +9148,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/26:4:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/26:4:1)
 
 
-**לא ישבתי עם מתי שוא**כדי שלא אלמד ממעשיהם ומדבריהם הרעים.
+**לא ישבתי עם מתי שוא** כדי שלא אלמד ממעשיהם ומדבריהם הרעים.
 
 
 ###### Radak on Psalms 26:4:2
@@ -9164,7 +9164,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/26:4:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/26:4:3)
 
 
-**לא אבוא:**לא נכנסתי עמהם במקום סתרם. ועוד כפל הענין במלות שונות, ואמר:
+**לא אבוא:** לא נכנסתי עמהם במקום סתרם. ועוד כפל הענין במלות שונות, ואמר:
 
 
 
@@ -9175,7 +9175,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/26:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/26:5:1)
 
 
-**שנאתי קהל מרעים ועם רשעים לא אשב:**ה**רשעים שנאתי**להתחבר עמהם ולשבת אתם, אבל מושבי בבית אלהי ושם אלך תמיד.
+**שנאתי קהל מרעים ועם רשעים לא אשב:** ה**רשעים שנאתי** להתחבר עמהם ולשבת אתם, אבל מושבי בבית אלהי ושם אלך תמיד.
 
 
 
@@ -9186,7 +9186,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/26:6:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/26:6:1)
 
 
-**ארחץ בנקיון כפי ואסבבה את מזבחך יהוה:** וכש**ארחץ בנקיון כפי**אז **אסבבה את מזבחך יי'** להקריב עם עולותי. לא כרשעים שמביאים עולות בידיהם וידיהם דמים מלאו; אבל אני **ארחץ בנקיון כפי** שלא יהיה בידי שום עון כשאבא להקריב עולות.
+**ארחץ בנקיון כפי ואסבבה את מזבחך יהוה:** וכש**ארחץ בנקיון כפי** אז **אסבבה את מזבחך יי'** להקריב עם עולותי. לא כרשעים שמביאים עולות בידיהם וידיהם דמים מלאו; אבל אני **ארחץ בנקיון כפי** שלא יהיה בידי שום עון כשאבא להקריב עולות.
 
 
 
@@ -9197,7 +9197,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/26:7:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/26:7:1)
 
 
-**לשמע בקול תודה ולספר כל נפלאותיך: לשמע**כמו להשמיע; וכן (ישעיהו כג יא): לשמד מעזניה כמו להשמיד. אמר: אבא בית מזבחותיך **ל**ה**שמ**י**ע** שם בפני קהל קדושים **תודה בקול** רם. והוא שיהיה מודה בפניהם על החסדים שעשה לו האל והצילו מכל צרה **ולספר כל**ה**נפלאות** שעשה עמו בעתות צרותיו.
+**לשמע בקול תודה ולספר כל נפלאותיך: לשמע** כמו להשמיע; וכן (ישעיהו כג יא): לשמד מעזניה כמו להשמיד. אמר: אבא בית מזבחותיך **ל**ה**שמ**י**ע** שם בפני קהל קדושים **תודה בקול** רם. והוא שיהיה מודה בפניהם על החסדים שעשה לו האל והצילו מכל צרה **ולספר כל** ה**נפלאות** שעשה עמו בעתות צרותיו.
 
 
 
@@ -9306,7 +9306,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:1:1)
 
 
-**לדוד יהוה אורי וישעי ממי אירא יהוה מעוז חיי ממי אפחד:** הואיל והוא **אורי וישעי ממי אירא?** אין לפחוד מאדם! ואמר: **אורי** כי הצרה דומה לחשכה והתשועה ממנה היא האורה. והוא **מעוז חיי** גם כן **ממי אפחד**שימיתני? כי כמו שישגב האדם במגדל להציל נפשו שלא ימיתוהו איביו כן נשגבתי אני בו ואין לי **ממי אפחד** עוד; כי הנשגב במגדל עוז עדין הוא **ירא** ופוחד פן יצורו עליו איביו ויכבשו המגדל ההוא, או יצורו עליו עד שימות שם ברעב ובצמא. מכל זה אין אני פוחד הואיל והאל **מעוז חיי**.
+**לדוד יהוה אורי וישעי ממי אירא יהוה מעוז חיי ממי אפחד:** הואיל והוא **אורי וישעי ממי אירא?** אין לפחוד מאדם! ואמר: **אורי** כי הצרה דומה לחשכה והתשועה ממנה היא האורה. והוא **מעוז חיי** גם כן **ממי אפחד** שימיתני? כי כמו שישגב האדם במגדל להציל נפשו שלא ימיתוהו איביו כן נשגבתי אני בו ואין לי **ממי אפחד** עוד; כי הנשגב במגדל עוז עדין הוא **ירא** ופוחד פן יצורו עליו איביו ויכבשו המגדל ההוא, או יצורו עליו עד שימות שם ברעב ובצמא. מכל זה אין אני פוחד הואיל והאל **מעוז חיי**.
 
 
 
@@ -9360,7 +9360,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:3:1)
 
 
-**אם תחנה עלי מחנה**אפילו **תחנה עלי מחנה** גדול ואני במעט עם
+**אם תחנה עלי מחנה** אפילו **תחנה עלי מחנה** גדול ואני במעט עם
 
 
 ###### Radak on Psalms 27:3:2
@@ -9376,7 +9376,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:3:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:3:3)
 
 
-**אם תקום עלי מלחמה בזאת** האמירה שאמרתי כי **יי' אורי וישעי**ו**מעוז חיי**
+**אם תקום עלי מלחמה בזאת** האמירה שאמרתי כי **יי' אורי וישעי** ו**מעוז חיי**
 
 
 ###### Radak on Psalms 27:3:4
@@ -9422,7 +9422,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:5:1)
 
 
-**כי יצפנני בסכה**כי עתה בהתעסקי בצרכי הגוף יעשה עמי טובה ויתן שאלתי ששאלתי ו**יצפנני בסכה** מזרם האיבים שלא ישיני וזהו:
+**כי יצפנני בסכה** כי עתה בהתעסקי בצרכי הגוף יעשה עמי טובה ויתן שאלתי ששאלתי ו**יצפנני בסכה** מזרם האיבים שלא ישיני וזהו:
 
 
 ###### Radak on Psalms 27:5:2
@@ -9438,7 +9438,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:5:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:5:3)
 
 
-**יסתירני בתר אהלו בצור ירוממני:**שלא תשיגני יד איבי.
+**יסתירני בתר אהלו בצור ירוממני:** שלא תשיגני יד איבי.
 
 
 
@@ -9457,7 +9457,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:6:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:6:2)
 
 
-**ואזבחה באהלו זבחי תרועה**כלומר **זבחי**ם עם **תרועה**ושבח והודאה שהצילני מאיבים רבים.
+**ואזבחה באהלו זבחי תרועה** כלומר **זבחי**ם עם **תרועה** ושבח והודאה שהצילני מאיבים רבים.
 
 
 ###### Radak on Psalms 27:6:3
@@ -9465,7 +9465,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:6:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:6:3)
 
 
-**אשירה ואזמרה ליהוה:**מכל זה החסד שהוא עושה עמי. אבל זאת השאלה הנזכרת אני שואל, ועל זה אמר:
+**אשירה ואזמרה ליהוה:** מכל זה החסד שהוא עושה עמי. אבל זאת השאלה הנזכרת אני שואל, ועל זה אמר:
 
 
 
@@ -9517,7 +9517,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:9:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:9:1)
 
 
-**אל תסתר פניך ממני פניך**ש**אבקש** אל **תסת**י**ר**ם **ממני.**
+**אל תסתר פניך ממני פניך** ש**אבקש** אל **תסת**י**ר**ם **ממני.**
 
 
 ###### Radak on Psalms 27:9:2
@@ -9525,7 +9525,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:9:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:9:2)
 
 
-**אל תט באף עבדך**אל **תט**ני ואל תטרידני בעסקי העולם הזה שהם **אף** וכעס למתעסק בהם, כמו שאמר (תהלים צ י): ורהבם עמל ואון.
+**אל תט באף עבדך** אל **תט**ני ואל תטרידני בעסקי העולם הזה שהם **אף** וכעס למתעסק בהם, כמו שאמר (תהלים צ י): ורהבם עמל ואון.
 
 
 ###### Radak on Psalms 27:9:3
@@ -9552,7 +9552,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:10:1)
 
 
-**כי אבי ואמי עזבוני ויהוה יאספני:** אחר שיצאתי מגבולם **אספ**ת**ני**אתה, כלומר: זמנת לי מחיתי וצרכי. ואחר שאני מעשה ידיך ו**אספ**ת**ני** עד הלום, **הורני יי' דרכך!**
+**כי אבי ואמי עזבוני ויהוה יאספני:** אחר שיצאתי מגבולם **אספ**ת**ני** אתה, כלומר: זמנת לי מחיתי וצרכי. ואחר שאני מעשה ידיך ו**אספ**ת**ני** עד הלום, **הורני יי' דרכך!**
 
 
 
@@ -9563,7 +9563,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:11:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:11:1)
 
 
-**הורני יהוה דרכך ונחני בארח מישור**כבר פרשנו ה**דרך** ו**ארח מישור**שהיה מבקש.
+**הורני יהוה דרכך ונחני בארח מישור** כבר פרשנו ה**דרך** ו**ארח מישור** שהיה מבקש.
 
 
 ###### Radak on Psalms 27:11:2
@@ -9582,7 +9582,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:12:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:12:1)
 
 
-**אל תתנני בנפש צרי**ברצון איבי ותאותם. כמו (בראשית כג ח): אם יש את נפשכם ורצונם שלא יהיה לי פנאי לעבודת האלהים, אלא שאתעסק כל ימי במלחמות בעמל הגוף
+**אל תתנני בנפש צרי** ברצון איבי ותאותם. כמו (בראשית כג ח): אם יש את נפשכם ורצונם שלא יהיה לי פנאי לעבודת האלהים, אלא שאתעסק כל ימי במלחמות בעמל הגוף
 
 
 ###### Radak on Psalms 27:12:2
@@ -9601,7 +9601,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:13:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:13:1)
 
 
-**לולא האמנתי לראות בטוב יהוה** הם היו בי **עדי שקר** ומדברי **חמס** וכמעט אבדתי מדבריהם **לולא**ש**האמנתי** בך ולא חששתי לדבריהם. ו**האמנתי**שיש לי תקוה ביי' ואראה בטובו לעולם הבא. וזהו
+**לולא האמנתי לראות בטוב יהוה** הם היו בי **עדי שקר** ומדברי **חמס** וכמעט אבדתי מדבריהם **לולא** ש**האמנתי** בך ולא חששתי לדבריהם. ו**האמנתי** שיש לי תקוה ביי' ואראה בטובו לעולם הבא. וזהו
 
 
 ###### Radak on Psalms 27:13:2
@@ -9639,7 +9639,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:14:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/27:14:3)
 
 
-**וקוה אל יהוה:**פעם שנית; רצונו לומר: שתהיה בו התקוה תמיד ולא תמוש מלבבו.
+**וקוה אל יהוה:** פעם שנית; רצונו לומר: שתהיה בו התקוה תמיד ולא תמוש מלבבו.
 
 
 
@@ -9669,7 +9669,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/28:1:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/28:1:3)
 
 
-**פן תחשה ממני ונמשלתי עם יורדי בור: פן** אהיה כמו הרשעים יורדי גיהנם שתלך באבדון נפשם במותם. ומלת **תחרש** כמו תשתוק, כלומר: שתעשה עצמך כ**חרש**שלא תשמע ולא תענני בתפלתי; וכן **פן תחשה**, כמו (קהלת ג ז): עת לחשות.
+**פן תחשה ממני ונמשלתי עם יורדי בור: פן** אהיה כמו הרשעים יורדי גיהנם שתלך באבדון נפשם במותם. ומלת **תחרש** כמו תשתוק, כלומר: שתעשה עצמך כ**חרש** שלא תשמע ולא תענני בתפלתי; וכן **פן תחשה**, כמו (קהלת ג ז): עת לחשות.
 
 
 
@@ -9821,7 +9821,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/28:8:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/28:8:2)
 
 
-**ומעוז ישועות משיחו הוא: משיחו**הוא אומר על עצמו שהוא **משיח יי'** כמו שאמר גם כן על עצמו (שם כג א); משיח אלהי יעקב. אמר: **יי'**יהיה **עז למו** לישראל כמו שהיה מעוזי בצאתי עמהם למלחמה. וא"ו **ומעוז** ענינה: כאשר, כמו (תהלים נט טז); אם לא ישבעו וילינו; וכן (שם סג ו): ושפתי רננות יהלל פי.
+**ומעוז ישועות משיחו הוא: משיחו** הוא אומר על עצמו שהוא **משיח יי'** כמו שאמר גם כן על עצמו (שם כג א); משיח אלהי יעקב. אמר: **יי'** יהיה **עז למו** לישראל כמו שהיה מעוזי בצאתי עמהם למלחמה. וא"ו **ומעוז** ענינה: כאשר, כמו (תהלים נט טז); אם לא ישבעו וילינו; וכן (שם סג ו): ושפתי רננות יהלל פי.
 
 
 
@@ -9832,7 +9832,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/28:9:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/28:9:1)
 
 
-**הושיעה את עמך וברך את נחלתך** **הושיע**ם מאיביהם **וברך א**ו**ת**ם במעשה ידיהם.
+**הושיעה את עמך וברך את נחלתך הושיע**ם מאיביהם **וברך א**ו**ת**ם במעשה ידיהם.
 
 
 ###### Radak on Psalms 28:9:2
@@ -9840,7 +9840,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/28:9:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/28:9:2)
 
 
-**ורעם**ענינו: כרעה עדרו ירעה (ישעיהו מ יא).
+**ורעם** ענינו: כרעה עדרו ירעה (ישעיהו מ יא).
 
 
 ###### Radak on Psalms 28:9:3
@@ -9848,7 +9848,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/28:9:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/28:9:3)
 
 
-**ונשאם**על העמים.
+**ונשאם** על העמים.
 
 
 ###### Radak on Psalms 28:9:4
@@ -9856,7 +9856,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/28:9:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/28:9:4)
 
 
-**עד העולם:**תפלתי עליהם בין בימי חיי בין אחרי מותי כל ימי **עולם**. ופרוש **עד העולם: עד**סוף**העולם.**
+**עד העולם:** תפלתי עליהם בין בימי חיי בין אחרי מותי כל ימי **עולם**. ופרוש **עד העולם: עד** סוף **העולם.**
 
 
 
@@ -9922,7 +9922,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/29:4:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/29:4:1)
 
 
-ואמר: **קול יי' בכח**, כלומר **קול יי'** בא **בכח על המים** ואחר כך בא **בהדר על**ישראל. כלומר כדי שלא ימותו ישראל מפני הקול החזק היוצא העבירו במים תחלה להתיש כחו שם ואחר כך בא לישראל **בהדר** שיוכלו לסבלו. ואף על פי כן נבהלו באותו הקול ואמרו (שמות כ יט): ואל ידבר עמנו אלהים פן נמות.
+ואמר: **קול יי' בכח**, כלומר **קול יי'** בא **בכח על המים** ואחר כך בא **בהדר על** ישראל. כלומר כדי שלא ימותו ישראל מפני הקול החזק היוצא העבירו במים תחלה להתיש כחו שם ואחר כך בא לישראל **בהדר** שיוכלו לסבלו. ואף על פי כן נבהלו באותו הקול ואמרו (שמות כ יט): ואל ידבר עמנו אלהים פן נמות.
 
 
 
@@ -9955,7 +9955,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/29:7:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/29:7:1)
 
 
-ואמר: **קול יי' חצב להבות אש**כמו שאמר (שם יח): את הקולת ואת הלפידם. ואמר: **קול יי' יחיל מדבר**, כי רעשו ההרים והמדברות. וכן האילות וחיות השדה חלו וכאבו לאותו הקול. ואמר: **ויחשף יערות**, כי בנפול ה**ארזים** הנה ה**יערות חש**ו**פ**ים. ואמר: **ובהיכלו כלו אמר כבוד**, בהר סיני. וחשבו אמות העולם כי היה משחית העולם כמו שעשה במבול. ואמרו מלאכי השרת: **יי' למבול ישב**, ונשבע שלא ישחית עוד העולם. וזה הקול שאתם שומעים הוא יי' שנותן תורה לעמו ישראל; וזהו שאמר: **יי' עז לעמו יתן** ואין עוז אלא תורה שנאמר (ישעיהו כז ה) או יחזק במעזי. והמפרשים פרשו המזמור דרך פשוטו על נפלאות הבורא הנראות בארץ. ו**בני אלים** הם הככבים, המלאכים הם **אלים**, והככבים כ**בני**ם להם. וכתב החכם רבי אברהם בן עזרא (במקומו אך בשנוים גדולים): כי הטעם להזכיר הככבים כי כפי מערכתם ירדו הגשמים בעזרת אלהי האלהים. ופרוש **אלים**: תקיפים. ודבר על המטר ואמר: **קול יי' על המים**. ורדת המטר הוא מהנפלאות הגדולות, כמו שכתוב (איוב ה ט): עשה גדלות ואין חקר; ואמר אחריו (שם י): הנתן מטר על פני ארץ ושלח מים על פני חוצות. ואמר אליהוא (שם לז ה): ירעם אל בקולו נפלאות עשה גדלות ולא נדע. והמטר יבא עם הרעים והברקים שהם **להבות אש** ואבני הברד ש**שובר**ים ה**ארזים**. או הרעש המרעיש ה**ארזים וירקידם כמו עגל.** והזכיר **לבנון ושרין** שהם בארץ ישראל. ודבר על ההוה ועל הקרוב; וכן דרך הלשון. וכן הרעש יחיל ה**מדבר**. והזכיר **מדבר קדש** שהוא מדבר גדול. והזכיר ה**אילות** כי לידתן קשה שרחמן צר, ומחזק הקול יפחדו ויחוללו ויפתח רחמן. **ויחשף יערות** בנפול ה**ארזים. ובהיכלו**השמים. **כלו אמר כבוד** כמו שאמר: **הבו ליי' בני אלים**. ואמר: **יי' למבול ישב**, כי במים השחית הרשעים שלא היו מכירים מלכותו. והוא **ישב מלך לעולם**. והשאיר נח ובניו שהיו צדיקים, וידעו הבאים אחריו כי הוא מושל עולם ובידו להמית ולהחיות. ואמר: **יי' עז לעמו יתן**, שיצילם מנזק הרעם והברקים והרעש ומכל צרה שתבוא בעולם. ולפי דעתי כי המזמור הזה לעתיד לימות המשיח. ו**בני אלים** הם ישראל שהם בני אברהם יצחק ויעקב. והמשיל מלכי האמות ל**ארזים** כמו שהוא מנהג הכתוב, כמו שנאמר (יחזקאל לא ג): הנה אשור ארז בלבנון, וכל הפרשה. וכן נמשלו להרים כמו שאמר (ישעיהו נד י): ההרים ימושו והגבעות תמוטינה והוא משל על מלכי האמות. וכן נמשל חרבן האמות לחורב המים לפי שהם שלוים ומלאים ושקטים בזה העולם מכל טוב כשמים לים מכסים. והמשיל חרבנם לחורב המים כמו שאמר (ירמיהו נא לו): והחרבתי את ימה; ואמר (ישעיהו יא טו): והחרים יי' את לשון ים מצרים. ואפשר שזה הוא כמשמעו כי כן יהיה לעתיד. ואמר: **קול יי' על המים** רצונו לומר: על שלות ועל שפע האמות ועל טובם הרב. ואמר כי **אל הכבוד**י**רעים** עליהם בקולו, רצונו לומר: ישחיתם. ואז יראה כבודו לנשארים ויאמרו עליו: **אל הכבוד! קול יי' בכח: קול יי'** יבא להם **בכח**ו ו**בהדר**ו ו**בכבוד**ו עד שיכירו כי כל כחם הבל ואין לאל ידם להנצל ממנו. ומה שהמשיל האבידו אותם ל**קול** לפי שה**קול** לא יראנו האדם ולא ירגישנו כי אם בשמע ויבהיל ויפיל וימית, כן ילחם יי' עליהם בלא חרב ובלא חנית. ויתכן לפרש הענין כמשמעו: כי במלחמת גוג ומגוג שילחם האל כתוב (יחזקאל לח כב): ונשפטתי עמו בדבר ובדם וגשם שוטף וגומר. ויהיה אותו ה**קול** לאמות העולם **בכח** שימיתם ויפילם, ויהיה לישראל **בהדר** שלא יזיקם. **קול יי' שבר ארזים** הם התקיפים והחזקים מהאמות. ואמר: **ארזי הלבנון** לפי שהוא יער בארץ ישראל ויש בו **ארזים** גבהים. ואף על פי שיש במקומות אחרים וחזקים גבהים כמוהו, או יותר מהם, הנביאים היו מדברים על ההוה ועל הקרוב אליהם. וכן אמר הנביא (שם לא ג) על מלך אשור: ארז בלבנון. וכן **לבנון ושרין** שהם הרים בארץ ישראל. וכן (תהלים פט יג): תבור וחרמון בשמך ירננו. **וירקידם כמו עגל:** ה**ארזים** **ירקד**ו **כמו עגל** שהוא קל בעודו קטן **ורוקד** ורץ. ורצונו לומר: שיפילם ויניעם ממקומם שיראה שי**רקד**ו מן קול הרעם. והרעש יעשה זה ל**ארזים** הגבוהים. וכן תהיה יד יי' בעמים החזקים כ**ארזים** וכהרים. וכן ההרים כמו **לבנון ושרין ירקידם.** וכן אמר על דרך משל גם כן (שם קיד ד): ההרים רקדו כאילים גבעות כבני צאן. **כמו בן ראמים** כי **כמו** ה**ראם** הקטן הוא קל ו**ר**ו**קד** כן יניע האמות ויטלטלן ממקומן. **קול יי' חצב להבות אש** כמו **קול** הרעש ש**חצב** בו **להבות** **אש** והם הברקים שישרפו כן יצא חרון אפו עליהן שישרפן ויכלן.
+ואמר: **קול יי' חצב להבות אש** כמו שאמר (שם יח): את הקולת ואת הלפידם. ואמר: **קול יי' יחיל מדבר**, כי רעשו ההרים והמדברות. וכן האילות וחיות השדה חלו וכאבו לאותו הקול. ואמר: **ויחשף יערות**, כי בנפול ה**ארזים** הנה ה**יערות חש**ו**פ**ים. ואמר: **ובהיכלו כלו אמר כבוד**, בהר סיני. וחשבו אמות העולם כי היה משחית העולם כמו שעשה במבול. ואמרו מלאכי השרת: **יי' למבול ישב**, ונשבע שלא ישחית עוד העולם. וזה הקול שאתם שומעים הוא יי' שנותן תורה לעמו ישראל; וזהו שאמר: **יי' עז לעמו יתן** ואין עוז אלא תורה שנאמר (ישעיהו כז ה) או יחזק במעזי. והמפרשים פרשו המזמור דרך פשוטו על נפלאות הבורא הנראות בארץ. ו**בני אלים** הם הככבים, המלאכים הם **אלים**, והככבים כ**בני**ם להם. וכתב החכם רבי אברהם בן עזרא (במקומו אך בשנוים גדולים): כי הטעם להזכיר הככבים כי כפי מערכתם ירדו הגשמים בעזרת אלהי האלהים. ופרוש **אלים**: תקיפים. ודבר על המטר ואמר: **קול יי' על המים**. ורדת המטר הוא מהנפלאות הגדולות, כמו שכתוב (איוב ה ט): עשה גדלות ואין חקר; ואמר אחריו (שם י): הנתן מטר על פני ארץ ושלח מים על פני חוצות. ואמר אליהוא (שם לז ה): ירעם אל בקולו נפלאות עשה גדלות ולא נדע. והמטר יבא עם הרעים והברקים שהם **להבות אש** ואבני הברד ש**שובר**ים ה**ארזים**. או הרעש המרעיש ה**ארזים וירקידם כמו עגל.** והזכיר **לבנון ושרין** שהם בארץ ישראל. ודבר על ההוה ועל הקרוב; וכן דרך הלשון. וכן הרעש יחיל ה**מדבר**. והזכיר **מדבר קדש** שהוא מדבר גדול. והזכיר ה**אילות** כי לידתן קשה שרחמן צר, ומחזק הקול יפחדו ויחוללו ויפתח רחמן. **ויחשף יערות** בנפול ה**ארזים. ובהיכלו** השמים. **כלו אמר כבוד** כמו שאמר: **הבו ליי' בני אלים**. ואמר: **יי' למבול ישב**, כי במים השחית הרשעים שלא היו מכירים מלכותו. והוא **ישב מלך לעולם**. והשאיר נח ובניו שהיו צדיקים, וידעו הבאים אחריו כי הוא מושל עולם ובידו להמית ולהחיות. ואמר: **יי' עז לעמו יתן**, שיצילם מנזק הרעם והברקים והרעש ומכל צרה שתבוא בעולם. ולפי דעתי כי המזמור הזה לעתיד לימות המשיח. ו**בני אלים** הם ישראל שהם בני אברהם יצחק ויעקב. והמשיל מלכי האמות ל**ארזים** כמו שהוא מנהג הכתוב, כמו שנאמר (יחזקאל לא ג): הנה אשור ארז בלבנון, וכל הפרשה. וכן נמשלו להרים כמו שאמר (ישעיהו נד י): ההרים ימושו והגבעות תמוטינה והוא משל על מלכי האמות. וכן נמשל חרבן האמות לחורב המים לפי שהם שלוים ומלאים ושקטים בזה העולם מכל טוב כשמים לים מכסים. והמשיל חרבנם לחורב המים כמו שאמר (ירמיהו נא לו): והחרבתי את ימה; ואמר (ישעיהו יא טו): והחרים יי' את לשון ים מצרים. ואפשר שזה הוא כמשמעו כי כן יהיה לעתיד. ואמר: **קול יי' על המים** רצונו לומר: על שלות ועל שפע האמות ועל טובם הרב. ואמר כי **אל הכבוד** י**רעים** עליהם בקולו, רצונו לומר: ישחיתם. ואז יראה כבודו לנשארים ויאמרו עליו: **אל הכבוד! קול יי' בכח: קול יי'** יבא להם **בכח**ו ו**בהדר**ו ו**בכבוד**ו עד שיכירו כי כל כחם הבל ואין לאל ידם להנצל ממנו. ומה שהמשיל האבידו אותם ל**קול** לפי שה**קול** לא יראנו האדם ולא ירגישנו כי אם בשמע ויבהיל ויפיל וימית, כן ילחם יי' עליהם בלא חרב ובלא חנית. ויתכן לפרש הענין כמשמעו: כי במלחמת גוג ומגוג שילחם האל כתוב (יחזקאל לח כב): ונשפטתי עמו בדבר ובדם וגשם שוטף וגומר. ויהיה אותו ה**קול** לאמות העולם **בכח** שימיתם ויפילם, ויהיה לישראל **בהדר** שלא יזיקם. **קול יי' שבר ארזים** הם התקיפים והחזקים מהאמות. ואמר: **ארזי הלבנון** לפי שהוא יער בארץ ישראל ויש בו **ארזים** גבהים. ואף על פי שיש במקומות אחרים וחזקים גבהים כמוהו, או יותר מהם, הנביאים היו מדברים על ההוה ועל הקרוב אליהם. וכן אמר הנביא (שם לא ג) על מלך אשור: ארז בלבנון. וכן **לבנון ושרין** שהם הרים בארץ ישראל. וכן (תהלים פט יג): תבור וחרמון בשמך ירננו. **וירקידם כמו עגל:** ה**ארזים ירקד**ו **כמו עגל** שהוא קל בעודו קטן **ורוקד** ורץ. ורצונו לומר: שיפילם ויניעם ממקומם שיראה שי**רקד**ו מן קול הרעם. והרעש יעשה זה ל**ארזים** הגבוהים. וכן תהיה יד יי' בעמים החזקים כ**ארזים** וכהרים. וכן ההרים כמו **לבנון ושרין ירקידם.** וכן אמר על דרך משל גם כן (שם קיד ד): ההרים רקדו כאילים גבעות כבני צאן. **כמו בן ראמים** כי **כמו** ה**ראם** הקטן הוא קל ו**ר**ו**קד** כן יניע האמות ויטלטלן ממקומן. **קול יי' חצב להבות אש** כמו **קול** הרעש ש**חצב** בו **להבות אש** והם הברקים שישרפו כן יצא חרון אפו עליהן שישרפן ויכלן.
 
 
 
@@ -9977,7 +9977,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/29:9:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/29:9:1)
 
 
-**קול יי' יחולל אילות** והם הקלים ברגליהם. והחזקים המשילם בארזים ובהרים, והקלים המשילם באילות ¹ שהן קלות ברגליהן; רוצה לומר: אז רוכבי הסוסים לא ימלטו ברגליהם כמו שאמר (עמוס ב טו): וקל ברגליו לא ימלט ורכב הסוס לא ימלט נפשו. או לפי שהמשיל ארץ העמים **למדבר** המשיל השוכים בה **לאילות**שהן שוכנות **מדבר. ויחשף** בסגו"ל אות הנוספת שלא כמנהג הפעלים אשר הם במשקל יפעול אלא בפת"ח, כמו יחלוף ויעבור והדומים. ופרוש **ויחשף:** כי בהפיל ה**ארזים** הנה והנה **היערות**ח**שופ**ים. **ובהיכלו כלו אמר כבוד. בהיכלו**בירושלם יתנו **כבוד** לאל ששפט את העמים והכניעם אותו היום.
+**קול יי' יחולל אילות** והם הקלים ברגליהם. והחזקים המשילם בארזים ובהרים, והקלים המשילם באילות ¹ שהן קלות ברגליהן; רוצה לומר: אז רוכבי הסוסים לא ימלטו ברגליהם כמו שאמר (עמוס ב טו): וקל ברגליו לא ימלט ורכב הסוס לא ימלט נפשו. או לפי שהמשיל ארץ העמים **למדבר** המשיל השוכים בה **לאילות** שהן שוכנות **מדבר. ויחשף** בסגו"ל אות הנוספת שלא כמנהג הפעלים אשר הם במשקל יפעול אלא בפת"ח, כמו יחלוף ויעבור והדומים. ופרוש **ויחשף:** כי בהפיל ה**ארזים** הנה והנה **היערות** ח**שופ**ים. **ובהיכלו כלו אמר כבוד. בהיכלו** בירושלם יתנו **כבוד** לאל ששפט את העמים והכניעם אותו היום.
 
 footnotes:
 ¹ אמר שלמה הקטן בן מאיר עטרת השלמים (זכרו לברכה!) אין שום ספק אצלי שהמשורר הקדוש הזה באמרו: יחולל אילות היתה כונתו למין ממיני העצים הקשים כמו אלה ואלון וכדומה (ולא לחיה הקלה ברגליה כי מה לה ולכפל במלות שונות: ויחשף יערות?); ויחולל כמו יחיל: ובזה יובן הדבר היטב. ואחרי ראי מצאתי כי כן פרש החכם Lowth, ובעקבותיו הלכו ידידי ותלמידי החכם Jennings והחכם Lowe.
@@ -9991,7 +9991,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/29:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/29:10:1)
 
 
-**יי' למבול ישב**ויאמרו הכל: **יי' למבול ישב**אלה הימים והם ימי ה**מבול**, כמו ש**ישב** על כסא המלוכה אז, שלא היו מכירים האל אנשי העולם, ויאמרו לאל סור ממנו ומה יפעל שדי למו (איוב כבי ז). וכשהביא עליהם את מי המבול והשחית העולם, נח ובניו שנשארו והבאים אחריהם הכירו כי ליי' המלוכה, והוא יושב על כסא המלוכה והוא ברא את העולם והוא משחיתו כשירצה, כן עתה לימות המשיח האמות שהרעו לישראל ולא יראו מהאל ולא הכירו אותו למלך ושהוא אדון העולם, כאשר יעשה להן משפט וישאיר בני ישראל ואשר ישובו לאל מהן, ידעו ויאמרו: **וישב יי' מלך לעולם.** וכן הוא אומר (זכריה יד ט): והיה יי' למלך על כל הארץ ביום ההוא יהיה יי' אחד ושמו אחד.
+**יי' למבול ישב** ויאמרו הכל: **יי' למבול ישב** אלה הימים והם ימי ה**מבול**, כמו ש**ישב** על כסא המלוכה אז, שלא היו מכירים האל אנשי העולם, ויאמרו לאל סור ממנו ומה יפעל שדי למו (איוב כבי ז). וכשהביא עליהם את מי המבול והשחית העולם, נח ובניו שנשארו והבאים אחריהם הכירו כי ליי' המלוכה, והוא יושב על כסא המלוכה והוא ברא את העולם והוא משחיתו כשירצה, כן עתה לימות המשיח האמות שהרעו לישראל ולא יראו מהאל ולא הכירו אותו למלך ושהוא אדון העולם, כאשר יעשה להן משפט וישאיר בני ישראל ואשר ישובו לאל מהן, ידעו ויאמרו: **וישב יי' מלך לעולם.** וכן הוא אומר (זכריה יד ט): והיה יי' למלך על כל הארץ ביום ההוא יהיה יי' אחד ושמו אחד.
 
 
 
@@ -10027,7 +10027,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/30:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/30:2:1)
 
 
-**ארוממך יהוה כי דליתני**שטבעתי בבור החטא ואתה העליתני ממנו.
+**ארוממך יהוה כי דליתני** שטבעתי בבור החטא ואתה העליתני ממנו.
 
 
 I WILL EXTOL YOU HASHEM FOR YOU HAVE RAISED ME UP- I was drowning in the pit of sin and you raised me from there.
@@ -10060,7 +10060,7 @@ AND HAS NOT MADE MY ENEMIES REJOICE OVER ME- for if You had not lifted me up and
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/30:3:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/30:3:2)
 
 
-**ותרפאני:**ש**רפא**ת אותי ממדוה הנפש. כי אף על פי שהענשתני בעולם הזה הכל הוא טוב בעיני כיון ש**רפא**ת נפשי שלא תרד לגיהנם.
+**ותרפאני:** ש**רפא**ת אותי ממדוה הנפש. כי אף על פי שהענשתני בעולם הזה הכל הוא טוב בעיני כיון ש**רפא**ת נפשי שלא תרד לגיהנם.
 
 
 
@@ -10071,7 +10071,7 @@ AND HAS NOT MADE MY ENEMIES REJOICE OVER ME- for if You had not lifted me up and
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/30:4:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/30:4:1)
 
 
-**יהוה העלית מן שאול נפשי חייתני מיורדי ¹ בור: שאול**ו**בור** פרושם: גיהנם; והוא משפט הרשעים. **מיורדי** כתיב כמו: ונמשלתי עם **י(ו)רדי בור**(תהלים כה א; שם קמג ז); וקרי **מירדי** והוא מקור; ונמשך הקמ"ץ תחת היו"ד כמו (שם לח כא): תחת רדופי טוב. ו**חייתני** רצונו לומר: הבדלתני מהם.
+**יהוה העלית מן שאול נפשי חייתני מיורדי ¹ בור: שאול** ו**בור** פרושם: גיהנם; והוא משפט הרשעים. **מיורדי** כתיב כמו: ונמשלתי עם **י(ו)רדי בור** (תהלים כה א; שם קמג ז); וקרי **מירדי** והוא מקור; ונמשך הקמ"ץ תחת היו"ד כמו (שם לח כא): תחת רדופי טוב. ו**חייתני** רצונו לומר: הבדלתני מהם.
 
 footnotes:
 ¹ יתיר ו.
@@ -10134,7 +10134,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/30:8:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/30:8:1)
 
 
-**יהוה ברצונך העמדתה להררי עז הסתרת פניך הייתי נבהל:** **להררי** פרושו: לשכלי, שהיה **הררי**, **העמדתה** בעזרתך ב**עז** שלא נכשלתי בהשגבי בו ולא היה כח ביד יצר הרע לקחתו מידי, כי במקום **עז** היה; אבל כש**הסתרת**ה **פניך** רגע ממני **הייתי נבהל** ונכשלתי במחשבתי וגבר יצרי על שכלי. לפיכך התפלל דוד ואמר (תהלים יט יד): גם מזדים חשך עבדך אל ימשלו בי, כמו שפרשנו. ו**עז** פרשנו אותו שם, והוא חסר בי"ת השמוש: ב**עז**. ואפשר שהוא תאר בשקל לחם חם (שמואל א כא ז); מעז לתם (משלי י כט).
+**יהוה ברצונך העמדתה להררי עז הסתרת פניך הייתי נבהל: להררי** פרושו: לשכלי, שהיה **הררי**, **העמדתה** בעזרתך ב**עז** שלא נכשלתי בהשגבי בו ולא היה כח ביד יצר הרע לקחתו מידי, כי במקום **עז** היה; אבל כש**הסתרת**ה **פניך** רגע ממני **הייתי נבהל** ונכשלתי במחשבתי וגבר יצרי על שכלי. לפיכך התפלל דוד ואמר (תהלים יט יד): גם מזדים חשך עבדך אל ימשלו בי, כמו שפרשנו. ו**עז** פרשנו אותו שם, והוא חסר בי"ת השמוש: ב**עז**. ואפשר שהוא תאר בשקל לחם חם (שמואל א כא ז); מעז לתם (משלי י כט).
 
 
 
@@ -10145,7 +10145,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/30:9:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/30:9:1)
 
 
-**אליך יהוה אקרא ואל יהוה אתחנן:**וכשגבר עלי החטא: מה עשיתי? **קרא**תי **אליך** כי ידעתי כי אין לי רפואה בלתך. וידעתי כי הייתי חיב מיתה בגיהנם והתחננתי **אליך** ואמרתי:
+**אליך יהוה אקרא ואל יהוה אתחנן:** וכשגבר עלי החטא: מה עשיתי? **קרא**תי **אליך** כי ידעתי כי אין לי רפואה בלתך. וידעתי כי הייתי חיב מיתה בגיהנם והתחננתי **אליך** ואמרתי:
 
 
 
@@ -10156,7 +10156,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/30:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/30:10:1)
 
 
-**מה בצע בדמי ברדתי אל שחת היודך עפר היגיד אמתך:** **בדמי** הוא נפשי כי הדם הוא הנפש, והנפש היא החיים הטבעיים. ובעבור כי הנפש המשכלת הנצחית שראה בה קראה בשמה ואמר: **מה בצע** בחיי אם ארד **אל שחת**? אם סופי לגהנם וארד במותי שמה למה לי חיים ולמה הבאתני בעולם אם לא לקנות העולם הבא! כי החטאים במותם לא ישאר אחריהם דבר חי, אלא הכל ירד לעפר כמו שאמר (קהלת יב ז): וישב העפר על הארץ כשהיה והרוח תשוב אל האלהים אשר נתנה. וה**עפר** לא **יודך** ולא **יגיד אמתך**, אלא הרוח שתשוב אל האלהים אשר נתנה. ואם לא זכתה בחיים לא תשוב אל האלהים. ואם תלח לי אודך בחיים ובמות. וכן פרשתי (שמואל ב יב יג): גם יי' העביר חטאתך לא תמות: מיתת הנפש. ויש מפרשים לא תמות: מיתת הגוף; וכן **מה בצע בדמי.**
+**מה בצע בדמי ברדתי אל שחת היודך עפר היגיד אמתך: בדמי** הוא נפשי כי הדם הוא הנפש, והנפש היא החיים הטבעיים. ובעבור כי הנפש המשכלת הנצחית שראה בה קראה בשמה ואמר: **מה בצע** בחיי אם ארד **אל שחת**? אם סופי לגהנם וארד במותי שמה למה לי חיים ולמה הבאתני בעולם אם לא לקנות העולם הבא! כי החטאים במותם לא ישאר אחריהם דבר חי, אלא הכל ירד לעפר כמו שאמר (קהלת יב ז): וישב העפר על הארץ כשהיה והרוח תשוב אל האלהים אשר נתנה. וה**עפר** לא **יודך** ולא **יגיד אמתך**, אלא הרוח שתשוב אל האלהים אשר נתנה. ואם לא זכתה בחיים לא תשוב אל האלהים. ואם תלח לי אודך בחיים ובמות. וכן פרשתי (שמואל ב יב יג): גם יי' העביר חטאתך לא תמות: מיתת הנפש. ויש מפרשים לא תמות: מיתת הגוף; וכן **מה בצע בדמי.**
 
 
 
@@ -10167,7 +10167,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/30:11:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/30:11:1)
 
 
-**שמע יהוה וחנני יהוה היה עזר לי:** קראתי אליך ואמרתי: **שמע יי' וחנני**; ואם מטה רגלי **היה עזר לי**והקימני וסלח **לי**
+**שמע יהוה וחנני יהוה היה עזר לי:** קראתי אליך ואמרתי: **שמע יי' וחנני**; ואם מטה רגלי **היה עזר לי** והקימני וסלח **לי**
 
 
 
@@ -10178,7 +10178,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/30:12:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/30:12:1)
 
 
-**הפכת מספדי למחול לי**שהייתי מתאבל על נפשי אם תאבד, ואתה בשרתני ואמרת לי על יד נביאך: גם יי' העביר חטאתך לא תמות (שם) הנה **הפכת מספדי למחול לי.**
+**הפכת מספדי למחול לי** שהייתי מתאבל על נפשי אם תאבד, ואתה בשרתני ואמרת לי על יד נביאך: גם יי' העביר חטאתך לא תמות (שם) הנה **הפכת מספדי למחול לי.**
 
 
 ###### Radak on Psalms 30:12:2
@@ -10311,7 +10311,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:5:1)
 
 
-**תוציאני מרשת זו טמנו לי**והנה הוא לא נלכד **ברשתם**ש**טמנו** לו; אלא אמר: **תוציאני**לפי מחשבתם שהם חושבים, כי כבר לכדוני לא אוכל להמלט מידם, כמו שאמרו הזפים (שמואל א כג כ): ולנו הסגירו ביד המלך. ופרוש: **מרשת** **זו** כמשמעו כי היתה **רשת**ם ידועה לכל. ויש מפרשים **זו** כמו אשר.
+**תוציאני מרשת זו טמנו לי** והנה הוא לא נלכד **ברשתם** ש**טמנו** לו; אלא אמר: **תוציאני** לפי מחשבתם שהם חושבים, כי כבר לכדוני לא אוכל להמלט מידם, כמו שאמרו הזפים (שמואל א כג כ): ולנו הסגירו ביד המלך. ופרוש: **מרשת זו** כמשמעו כי היתה **רשת**ם ידועה לכל. ויש מפרשים **זו** כמו אשר.
 
 
 ###### Radak on Psalms 31:5:2
@@ -10333,7 +10333,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:6:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:6:1)
 
 
-**בידך אפקיד רוחי**הם מארבים לנפשי, ואני **אפקיד**נה ל**ידך**, וידעתי שת**פדה אותי**.
+**בידך אפקיד רוחי** הם מארבים לנפשי, ואני **אפקיד**נה ל**ידך**, וידעתי שת**פדה אותי**.
 
 
 ###### Radak on Psalms 31:6:2
@@ -10387,7 +10387,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:8:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:8:2)
 
 
-**אשר ראית את עניי ידעת בצרות נפשי:** ופרוש **ראית**ו**ידעת: ראית**שפנית אלי להוציאני מן העני שהייתי בו ולא העלמת עיניך ממני, כמו (שמות ג ז): ראה ראיתי את עני עמי; וכן **ידעת** כשהיתה נפשי בצרות הכרת והשגחת עליה להיטיב לה, וכן (שם): כי ידעתי את מכאביו; (תהלים קמד ג): מה אדם ותדעהו; (דברים לד י): אשר ידעו יי'; (תהלים א ו): כי יודע יי' דרך צדיקים.
+**אשר ראית את עניי ידעת בצרות נפשי:** ופרוש **ראית** ו**ידעת: ראית** שפנית אלי להוציאני מן העני שהייתי בו ולא העלמת עיניך ממני, כמו (שמות ג ז): ראה ראיתי את עני עמי; וכן **ידעת** כשהיתה נפשי בצרות הכרת והשגחת עליה להיטיב לה, וכן (שם): כי ידעתי את מכאביו; (תהלים קמד ג): מה אדם ותדעהו; (דברים לד י): אשר ידעו יי'; (תהלים א ו): כי יודע יי' דרך צדיקים.
 
 
 
@@ -10406,7 +10406,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:9:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:9:2)
 
 
-**העמדת במרחב רגלי:**מן המצר שהיו בו העמדתן ¹ במרחב. וכל זה אודה לפניך כשאנצל מידם שלא אפחד עוד מהם. ועתה שב לתפלתו ואמר:
+**העמדת במרחב רגלי:** מן המצר שהיו בו העמדתן ¹ במרחב. וכל זה אודה לפניך כשאנצל מידם שלא אפחד עוד מהם. ועתה שב לתפלתו ואמר:
 
 footnotes:
 ¹ כנראה היתה לפני רבנו דוד, כלפני רוב המפרשים והמעתיקים, הנסחא: רַגְלָי; ולפנינו: רַגְלִי.
@@ -10420,7 +10420,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:10:1)
 
 
-**חנני יהוה כי צר לי עששה**מגזרת עש יאכלם (ישעיהו ג ט): כלומר נרקבה
+**חנני יהוה כי צר לי עששה** מגזרת עש יאכלם (ישעיהו ג ט): כלומר נרקבה
 
 
 ###### Radak on Psalms 31:10:2
@@ -10436,7 +10436,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:10:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:10:3)
 
 
-**עיני**מבכי
+**עיני** מבכי
 
 
 ###### Radak on Psalms 31:10:4
@@ -10444,7 +10444,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:10:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:10:4)
 
 
-**נפשי ובטני:**ירקבו גם כן מרעב ומצמא, כי פעמים רבות היה לו רעב וצמא בברחו, כמו שראינו שנתן לו אבימלך לחם קדש מפני רעבונו (שמואל א כא ד ה ו ז). ואמר: **נפשי** שהיא הנפש המתאוה לאכול; **ובטני** הקרבים שאוספים ומקבלים המאכל ובראשם האצטומכא כי בה הרעבון והשובע.
+**נפשי ובטני:** ירקבו גם כן מרעב ומצמא, כי פעמים רבות היה לו רעב וצמא בברחו, כמו שראינו שנתן לו אבימלך לחם קדש מפני רעבונו (שמואל א כא ד ה ו ז). ואמר: **נפשי** שהיא הנפש המתאוה לאכול; **ובטני** הקרבים שאוספים ומקבלים המאכל ובראשם האצטומכא כי בה הרעבון והשובע.
 
 
 
@@ -10455,7 +10455,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:11:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:11:1)
 
 
-**כי כלו ביגון חיי ושנותי באנחה**כי מהיום שהכה דוד הפלשתי שאמרו הנשים המשחקות: ודוד ברבבתיו (שם יח ז), נאמר (שם ט): ויהי שאול עון את דוד מהיום ההוא והלאה. ומאותו היום היה דוד **ביגון** ו**אנחה**, כי כפשע בינו ובין המות.
+**כי כלו ביגון חיי ושנותי באנחה** כי מהיום שהכה דוד הפלשתי שאמרו הנשים המשחקות: ודוד ברבבתיו (שם יח ז), נאמר (שם ט): ויהי שאול עון את דוד מהיום ההוא והלאה. ומאותו היום היה דוד **ביגון** ו**אנחה**, כי כפשע בינו ובין המות.
 
 
 ###### Radak on Psalms 31:11:2
@@ -10463,7 +10463,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:11:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:11:2)
 
 
-**כשל בעוני כחי**אמר כי **באנחה כשל כח**ו מפחדו מפני שאול, כי ה**אנחה** שוברת גופו של אדם (בבלי ברכות נח ב). ומה שאמר: **בעוני כחי** כאדם האומר: בעונותי אירע לי כך וכך.
+**כשל בעוני כחי** אמר כי **באנחה כשל כח**ו מפחדו מפני שאול, כי ה**אנחה** שוברת גופו של אדם (בבלי ברכות נח ב). ומה שאמר: **בעוני כחי** כאדם האומר: בעונותי אירע לי כך וכך.
 
 
 ###### Radak on Psalms 31:11:3
@@ -10471,7 +10471,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:11:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:11:3)
 
 
-**ועצמי עששו:**שהם כח האדם ומוסדות הגוף כאלו נרקבו.
+**ועצמי עששו:** שהם כח האדם ומוסדות הגוף כאלו נרקבו.
 
 
 
@@ -10506,7 +10506,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:12:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:12:4)
 
 
-**ראי בחוץ נדדו ממני:** מי ש**ר**ו**א**ה אותי מ**מידעי** בברחי **נדדו ממני**כלומר פוחדים ורועדים ממה שרואים **ממני** כי הרועד מתנודד גופו.
+**ראי בחוץ נדדו ממני:** מי ש**ר**ו**א**ה אותי מ**מידעי** בברחי **נדדו ממני** כלומר פוחדים ורועדים ממה שרואים **ממני** כי הרועד מתנודד גופו.
 
 
 
@@ -10517,7 +10517,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:13:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:13:1)
 
 
-**נשכחתי כמת מלב**כל כך**מידעי** פוחדים עלי עד שנתיאשו ממני ו**נשכחתי מלב**ם **כמת** שישתכח **מלב** אוהביו שאין להם תוחלת שישוב אליהם עוד.
+**נשכחתי כמת מלב** כל כך **מידעי** פוחדים עלי עד שנתיאשו ממני ו**נשכחתי מלב**ם **כמת** שישתכח **מלב** אוהביו שאין להם תוחלת שישוב אליהם עוד.
 
 
 ###### Radak on Psalms 31:13:2
@@ -10544,7 +10544,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:14:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:14:2)
 
 
-**מגור מסביב**כי אין **מגור** מפאה אחת שאשמר ממנה, אלא **מסביב**.
+**מגור מסביב** כי אין **מגור** מפאה אחת שאשמר ממנה, אלא **מסביב**.
 
 
 ###### Radak on Psalms 31:14:3
@@ -10552,7 +10552,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:14:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:14:3)
 
 
-**בהוסדם יחד עלי לקחת נפשי זממו:** שהם מתיעצים **יחד עלי**וחשבו **לקחת נפשי**. ולא ללכדני ו**לקחת** אותי לעבד, כי אם **לקחת נפשי.**
+**בהוסדם יחד עלי לקחת נפשי זממו:** שהם מתיעצים **יחד עלי** וחשבו **לקחת נפשי**. ולא ללכדני ו**לקחת** אותי לעבד, כי אם **לקחת נפשי.**
 
 
 
@@ -10582,7 +10582,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:16:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:16:1)
 
 
-**בידך עתתי**ה**עת**ים שהם חושבים ללכדני ולקחת אותי ואורבים לנפשי **בידך** הם, ולא בידם. לפיכך
+**בידך עתתי** ה**עת**ים שהם חושבים ללכדני ולקחת אותי ואורבים לנפשי **בידך** הם, ולא בידם. לפיכך
 
 
 ###### Radak on Psalms 31:16:2
@@ -10601,7 +10601,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:17:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:17:1)
 
 
-**האירה פניך על עבדך**כמו אל **עבדך.** וכן אמר (במדבר ו כה): יאר יי' פניו אליך. ואור הפנים היא הישועה וההצלחה.
+**האירה פניך על עבדך** כמו אל **עבדך.** וכן אמר (במדבר ו כה): יאר יי' פניו אליך. ואור הפנים היא הישועה וההצלחה.
 
 
 ###### Radak on Psalms 31:17:2
@@ -10628,7 +10628,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:18:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:18:2)
 
 
-**יבשו רשעים**אבל ה**רשעים יבשו** מתקותם, כי הם לא קראוך, ולא שמוך לנגדם.
+**יבשו רשעים** אבל ה**רשעים יבשו** מתקותם, כי הם לא קראוך, ולא שמוך לנגדם.
 
 
 ###### Radak on Psalms 31:18:3
@@ -10717,7 +10717,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:21:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:21:2)
 
 
-**בסתר פניך בסתר**רצונך, כי בפנותו אל האדם רוצה לומר שהוא רוצה בו וכשמעלים עיניו ממנו הוא שונאו. וכן אמר (שם יחי ז): ערף ולא פנים אראם ביום אידם.
+**בסתר פניך בסתר** רצונך, כי בפנותו אל האדם רוצה לומר שהוא רוצה בו וכשמעלים עיניו ממנו הוא שונאו. וכן אמר (שם יחי ז): ערף ולא פנים אראם ביום אידם.
 
 
 ###### Radak on Psalms 31:21:3
@@ -10733,7 +10733,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:21:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:21:4)
 
 
-**תצפנם בסכה מריב לשנות:** כמו שאמר: **דבת רבים** (פסוק יד); **הדברות על צדיק עתק**(פסוק יט).
+**תצפנם בסכה מריב לשנות:** כמו שאמר: **דבת רבים** (פסוק יד); **הדברות על צדיק עתק** (פסוק יט).
 
 
 
@@ -10744,7 +10744,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:22:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:22:1)
 
 
-**ברוך יהוה**ואז אשבח ואומר: **ברוך יי'!**
+**ברוך יהוה** ואז אשבח ואומר: **ברוך יי'!**
 
 
 ###### Radak on Psalms 31:22:2
@@ -10752,7 +10752,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:22:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:22:2)
 
 
-**כי הפליא חסדו לי**כי דבר פלא היתה הצלתו. ובדרך נבואה אמר זה.
+**כי הפליא חסדו לי** כי דבר פלא היתה הצלתו. ובדרך נבואה אמר זה.
 
 
 ###### Radak on Psalms 31:22:3
@@ -10806,7 +10806,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:24:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:24:2)
 
 
-**אמונים נצר יהוה**ש**נצר**ני מכל איבי. ו**אמונים** תאר כמו (תהלים יב ב): פסו אמונים.
+**אמונים נצר יהוה** ש**נצר**ני מכל איבי. ו**אמונים** תאר כמו (תהלים יב ב): פסו אמונים.
 
 
 ###### Radak on Psalms 31:24:3
@@ -10814,7 +10814,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:24:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/31:24:3)
 
 
-**ומשלם על יתר עשה גאוה:** ה**אמונים נצר**מיד הגאים המדברים ב**גאוה** כמו שאמר; והעושים ב**גאוה**ישפילם **ומשלם** להם **על יתר**ם ועל **גאו**תם.
+**ומשלם על יתר עשה גאוה:** ה**אמונים נצר** מיד הגאים המדברים ב**גאוה** כמו שאמר; והעושים ב**גאוה** ישפילם **ומשלם** להם **על יתר**ם ועל **גאו**תם.
 
 
 
@@ -10847,7 +10847,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:1:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:1:2)
 
 
-**אשרי נשוי פשע כסוי חטאה:**אמר: **אשרי**מי ש**נש**א האל על **פשע**ו ו**כס**ה את **חטא**תו בתשובה שישוב אל האל, ובעונש שיענישהו בעולם הזה, כי אין סליחת העון בלתי עונש מעט או רב; ולפי תשובתו יקל ענשו. והנה **אשרי**ו, שיהיה נקי מעון לעולם הבא. ומלת **נשוי** באה כדרך בעלי הה"א. וכן (יחזקאל לט כו): ונשו את כלמתם. ועוד כפל הענין ואמר:
+**אשרי נשוי פשע כסוי חטאה:** אמר: **אשרי** מי ש**נש**א האל על **פשע**ו ו**כס**ה את **חטא**תו בתשובה שישוב אל האל, ובעונש שיענישהו בעולם הזה, כי אין סליחת העון בלתי עונש מעט או רב; ולפי תשובתו יקל ענשו. והנה **אשרי**ו, שיהיה נקי מעון לעולם הבא. ומלת **נשוי** באה כדרך בעלי הה"א. וכן (יחזקאל לט כו): ונשו את כלמתם. ועוד כפל הענין ואמר:
 
 
 
@@ -10866,7 +10866,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:2:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:2:2)
 
 
-**ואין ברוחו רמיה:** כי אין תשובתו במרמה כאומר: אחטא ואשוב (משנת יומא ח ט), או שיהיה במחשבתו שישוב ויחטא. ואמר דוד זה על עצמו שהיה דואג על עוניו ואמר: **אשרי** מי שידע שהאל **נש**א עונו. ואדני אבי, זכרו לברכה, פרש הענין הזה כן. אמר: כי זכר שלש מדרגות שהצדיקים הם בהן. והחל במדרגה התחתונה, והוא **נשוי פשע**: והוא שחטא והעוה ועבר עברות, ואחר כן חזר בתשובה שלמה ונסלח לו. **כסוי חטאה**: שיש לו זכיות וצדקות הרבה ואין לו כי אם חטא קטן והוא **כסוי**, ואינו נראה בתוך צדקותיו. דומה כמו גרעין דוחן בתוך סאה של חטאים שמתכסה הגרעינה בהם שאינה נראית. **לא יחשוב יי' לו עון:** זה שלא חטא כלל, ואפילו על לבו לא עלה; וזהו: **ואין ברוחו רמיה**. ואמר: כי הקדים תחלה **נשוי פשע**בעבור כי רב הצדיקים במדרגה הזאת, ומעוטם **כסוי חטאה**, והמעט מן המעט **לא יחשב יי' לו עון.**
+**ואין ברוחו רמיה:** כי אין תשובתו במרמה כאומר: אחטא ואשוב (משנת יומא ח ט), או שיהיה במחשבתו שישוב ויחטא. ואמר דוד זה על עצמו שהיה דואג על עוניו ואמר: **אשרי** מי שידע שהאל **נש**א עונו. ואדני אבי, זכרו לברכה, פרש הענין הזה כן. אמר: כי זכר שלש מדרגות שהצדיקים הם בהן. והחל במדרגה התחתונה, והוא **נשוי פשע**: והוא שחטא והעוה ועבר עברות, ואחר כן חזר בתשובה שלמה ונסלח לו. **כסוי חטאה**: שיש לו זכיות וצדקות הרבה ואין לו כי אם חטא קטן והוא **כסוי**, ואינו נראה בתוך צדקותיו. דומה כמו גרעין דוחן בתוך סאה של חטאים שמתכסה הגרעינה בהם שאינה נראית. **לא יחשוב יי' לו עון:** זה שלא חטא כלל, ואפילו על לבו לא עלה; וזהו: **ואין ברוחו רמיה**. ואמר: כי הקדים תחלה **נשוי פשע** בעבור כי רב הצדיקים במדרגה הזאת, ומעוטם **כסוי חטאה**, והמעט מן המעט **לא יחשב יי' לו עון.**
 
 
 
@@ -10888,7 +10888,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:4:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:4:1)
 
 
-**כי יומם ולילה**ב**יום ולילה** אני דואג על עוני, וזהו שאמר:
+**כי יומם ולילה** ב**יום ולילה** אני דואג על עוני, וזהו שאמר:
 
 
 ###### Radak on Psalms 32:4:2
@@ -10912,7 +10912,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:4:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:4:4)
 
 
-**בחרבני קיץ סלה:**כי ב**קיץ** יתיבשו הענינים. ואף על פי שידע דוד ענשו על העון הגדול וקבל אותו בעולם הזה, אף על פי כן היה דואג עליו שמא לא נגמר מרוק העון בעולם הזה, ואולי יענש בו בעולם הבא.
+**בחרבני קיץ סלה:** כי ב**קיץ** יתיבשו הענינים. ואף על פי שידע דוד ענשו על העון הגדול וקבל אותו בעולם הזה, אף על פי כן היה דואג עליו שמא לא נגמר מרוק העון בעולם הזה, ואולי יענש בו בעולם הבא.
 
 
 
@@ -10923,7 +10923,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:5:1)
 
 
-**חטאתי אודיעך ועוני לא כסיתי** אף על פי שהוא יודע הנסתרות אמר: **אודיעך** כדרך לשון בני אדם, כלומר שאתודה עליו בפי לפניך ו**לא**א**כס**ה אותו.
+**חטאתי אודיעך ועוני לא כסיתי** אף על פי שהוא יודע הנסתרות אמר: **אודיעך** כדרך לשון בני אדם, כלומר שאתודה עליו בפי לפניך ו**לא** א**כס**ה אותו.
 
 
 ###### Radak on Psalms 32:5:2
@@ -10931,7 +10931,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:5:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:5:2)
 
 
-**אמרתי אודה עלי פשעי ליהוה ואתה נשאת עון חטאתי סלה: אמרתי**זה חשבתי: כי זה הטוב הוא לי אחר שחטאתי ש**א**ת**ודה עלי פשעי, ואתה,** בהתודותי לפניך ושובי בלב שלם, ת**שא עון חטאתי. נשאת** עבר במקום עתיד, וכמוהו רבים בדברי הנבואה. או אמר: **נשאת** דרך נבואה. וסמיכות **עון** ל**חטאתי** לגודל **חטאתי**, כמו (דניאל יב ב): אדמת עפר; (תהלים מ ג): מטיט היון.
+**אמרתי אודה עלי פשעי ליהוה ואתה נשאת עון חטאתי סלה: אמרתי** זה חשבתי: כי זה הטוב הוא לי אחר שחטאתי ש**א**ת**ודה עלי פשעי, ואתה,** בהתודותי לפניך ושובי בלב שלם, ת**שא עון חטאתי. נשאת** עבר במקום עתיד, וכמוהו רבים בדברי הנבואה. או אמר: **נשאת** דרך נבואה. וסמיכות **עון** ל**חטאתי** לגודל **חטאתי**, כמו (דניאל יב ב): אדמת עפר; (תהלים מ ג): מטיט היון.
 
 
 
@@ -10942,7 +10942,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:6:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:6:1)
 
 
-**על זאת יתפלל כל חסיד אליך** כיון שראו כי שמעת תפלתי ו**נשאת חטאתי יתפלל כל חסיד אליך**אם קרהו עון.
+**על זאת יתפלל כל חסיד אליך** כיון שראו כי שמעת תפלתי ו**נשאת חטאתי יתפלל כל חסיד אליך** אם קרהו עון.
 
 
 ###### Radak on Psalms 32:6:2
@@ -10950,7 +10950,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:6:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:6:2)
 
 
-**לעת מצא לעת**ש**ימצא** לבו פנוי, שיהיה לבו שלם בתשובה.
+**לעת מצא לעת** ש**ימצא** לבו פנוי, שיהיה לבו שלם בתשובה.
 
 
 ###### Radak on Psalms 32:6:3
@@ -10966,7 +10966,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:6:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:6:4)
 
 
-**אליו לא יגיעו:**כמו ש**לא** ה**גיעו** אלי.
+**אליו לא יגיעו:** כמו ש**לא** ה**גיעו** אלי.
 
 
 
@@ -10977,7 +10977,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:7:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:7:1)
 
 
-**אתה סתר לי מצר תצרני** כי **אתה**היית **סתר לי**ומצרות תצילני כל זמן שאני בהם מעונש עוני; ואף על פי כן לא נטשתני ביד איבי.
+**אתה סתר לי מצר תצרני** כי **אתה** היית **סתר לי** ומצרות תצילני כל זמן שאני בהם מעונש עוני; ואף על פי כן לא נטשתני ביד איבי.
 
 
 ###### Radak on Psalms 32:7:2
@@ -10985,7 +10985,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:7:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:7:2)
 
 
-**רני פלט תסובבני סלה:** **רנ**נות וצעקות של הצלה **תסובבני** כנגד האיבים שסבבוני.
+**רני פלט תסובבני סלה: רנ**נות וצעקות של הצלה **תסובבני** כנגד האיבים שסבבוני.
 
 
 
@@ -11015,7 +11015,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:9:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:9:1)
 
 
-**אל תהיו כסוס כפרד אין הבין במתג ורסן עדיו לבלום בל קרב אליך:**לא **תהיו** כמו הבהמה שאין בה תבונה ולא תדע אם תעשה רע ותזיק ולא תבין, וצריך **לבלום** פיה **במתג ורסן**שלא ת**קרב אליך** לנשוך אותך, שאין לה תבונה שתוסר ותוכח בדברים אם לא יעשו בה מעשה למנעה מן הרע; אבל אתם לא **תהיו** כן, אלא הבינו והתוכחו והתוסרו ושובו לאל ממעשיכם הרעים ויסלח לכם. וזכר ה**סוס** וה**פרד** שהם נרכבים, ויאחז הרוכב ה**רסן** שהוא בפיהם בידו לכבשם ולהנהיגם אל מקום שירצה, ולמנעם מן המקום שירצו הם ללכת, ולמנוע פיהם מלהזיק. ו**מתג ורסן** אחד; והוא כלי עשוי לבלום פי הבהמה, אלא שהם משונים זה מזה בתכונת מעשיהם. **עדיו:** פיו כמו (תהלים קג ה): המשביע בטוב עדיך.
+**אל תהיו כסוס כפרד אין הבין במתג ורסן עדיו לבלום בל קרב אליך:** לא **תהיו** כמו הבהמה שאין בה תבונה ולא תדע אם תעשה רע ותזיק ולא תבין, וצריך **לבלום** פיה **במתג ורסן** שלא ת**קרב אליך** לנשוך אותך, שאין לה תבונה שתוסר ותוכח בדברים אם לא יעשו בה מעשה למנעה מן הרע; אבל אתם לא **תהיו** כן, אלא הבינו והתוכחו והתוסרו ושובו לאל ממעשיכם הרעים ויסלח לכם. וזכר ה**סוס** וה**פרד** שהם נרכבים, ויאחז הרוכב ה**רסן** שהוא בפיהם בידו לכבשם ולהנהיגם אל מקום שירצה, ולמנעם מן המקום שירצו הם ללכת, ולמנוע פיהם מלהזיק. ו**מתג ורסן** אחד; והוא כלי עשוי לבלום פי הבהמה, אלא שהם משונים זה מזה בתכונת מעשיהם. **עדיו:** פיו כמו (תהלים קג ה): המשביע בטוב עדיך.
 
 
 
@@ -11026,7 +11026,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:10:1)
 
 
-**רבים מכאובים לרשע**שבוטח ברב חילו ולא הביט אל האל ולא הבין; בעונותיו ובחטאתיו **רבים מכאובים** באים לו ואין מי שיצילהו מהם;
+**רבים מכאובים לרשע** שבוטח ברב חילו ולא הביט אל האל ולא הבין; בעונותיו ובחטאתיו **רבים מכאובים** באים לו ואין מי שיצילהו מהם;
 
 
 ###### Radak on Psalms 32:10:2
@@ -11034,7 +11034,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:10:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:10:2)
 
 
-**והבוטח ביהוה**אבל מי שהוא **בוטח ביי'**, ויבין שאין לו משען בלעדיו, צריך לו לשוב מחטאיו ומהדברים אשר מנעהו, וישכיל כי הטוב והרע מאת האל יבאו לו לפי מעשיו **ובוטח** בו לבדו.
+**והבוטח ביהוה** אבל מי שהוא **בוטח ביי'**, ויבין שאין לו משען בלעדיו, צריך לו לשוב מחטאיו ומהדברים אשר מנעהו, וישכיל כי הטוב והרע מאת האל יבאו לו לפי מעשיו **ובוטח** בו לבדו.
 
 
 ###### Radak on Psalms 32:10:3
@@ -11061,7 +11061,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:11:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/32:11:2)
 
 
-**והרנינו כל ישרי לב: והרנינו** פעל יוצא. אתם **שמחו והרנינו**ל**כל** מי ש**לב**ו **ישר** וירצה לאחוז דרככם, בשרו אותו בטוב מאת האל ו**הרנינו** אותו.
+**והרנינו כל ישרי לב: והרנינו** פעל יוצא. אתם **שמחו והרנינו** ל**כל** מי ש**לב**ו **ישר** וירצה לאחוז דרככם, בשרו אותו בטוב מאת האל ו**הרנינו** אותו.
 
 
 
@@ -11117,7 +11117,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:3:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:3:2)
 
 
-**הטיבו נגן בתרועה:**בפה וביד השתדלו לרנן לו:
+**הטיבו נגן בתרועה:** בפה וביד השתדלו לרנן לו:
 
 
 
@@ -11169,7 +11169,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:6:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:6:2)
 
 
-**וברוח פיו כל צבאם:**והוא כפל דבר. וזה מחסדי האל שהמציא הברואים בטוב מה שיוכלו להיות כפי גזרת חכמתו כמו שנאמר (בראשית א לא): וירא אלהים את כל אשר עשה והנה טוב מאד. והנה ה**שמים** ו**כל צבאם נעשו בדבר**ו והארץ בכללם, כי לא יסוב הגלגל אלא על דבר עומד, והיא הארץ; וכל אשר בארץ תלוי בצבא השמים, כי הם המנהיגים ברצון האל.
+**וברוח פיו כל צבאם:** והוא כפל דבר. וזה מחסדי האל שהמציא הברואים בטוב מה שיוכלו להיות כפי גזרת חכמתו כמו שנאמר (בראשית א לא): וירא אלהים את כל אשר עשה והנה טוב מאד. והנה ה**שמים** ו**כל צבאם נעשו בדבר**ו והארץ בכללם, כי לא יסוב הגלגל אלא על דבר עומד, והיא הארץ; וכל אשר בארץ תלוי בצבא השמים, כי הם המנהיגים ברצון האל.
 
 
 
@@ -11218,7 +11218,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:9:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:9:1)
 
 
-**כי הוא אמר ויהיה הוא צוה ויעמוד:**אם תרצה תפרש אותו על הענין שקדם: על בריאת העולם; או על הענין הבא אחריו: **יי' הפיר עצת גוים.** אמר: כי הוא ברא את העולם, ובידו הכל, ואין כח באדם לשנות בעניני העולם ממה ש**הוא אמר**וצוה להיות, כן יהיה **ויעמד** ולא יוכל אדם לדחות גזרותיו הבאות עליו לא בכח ולא בעשר. ומה שיחשב הוא לעשות בתחבולותיו אם לא ירצה האל לא יהיה; וזהו שאמר:
+**כי הוא אמר ויהיה הוא צוה ויעמוד:** אם תרצה תפרש אותו על הענין שקדם: על בריאת העולם; או על הענין הבא אחריו: **יי' הפיר עצת גוים.** אמר: כי הוא ברא את העולם, ובידו הכל, ואין כח באדם לשנות בעניני העולם ממה ש**הוא אמר** וצוה להיות, כן יהיה **ויעמד** ולא יוכל אדם לדחות גזרותיו הבאות עליו לא בכח ולא בעשר. ומה שיחשב הוא לעשות בתחבולותיו אם לא ירצה האל לא יהיה; וזהו שאמר:
 
 
 
@@ -11229,7 +11229,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:10:1)
 
 
-**יהוה הפיר עצת גוים**אמר: **גוים** כלומר אפילו יהיו כל הגוים בעצה אחת ובהסכמה אחת **יי'** י**פר עצת**ם כמו שאמר (ישעיהו מ יז): כל הגוים אין נגדו. או אמר: **גוים** כנגד מה שעתיד לזכור (יב) **אשרי הגוי אשר יי' אלהיו**, כי שאר הגוים נותנים הכח לאלהים אחרים, והוא המונם. ומהם, והם היחידים, אומרים: כי אין השגחה וידיעה לאל במעשה האדם, לפיכך אמר: **יי' הפיר עצת גוים.** ואמר עוד:
+**יהוה הפיר עצת גוים** אמר: **גוים** כלומר אפילו יהיו כל הגוים בעצה אחת ובהסכמה אחת **יי'** י**פר עצת**ם כמו שאמר (ישעיהו מ יז): כל הגוים אין נגדו. או אמר: **גוים** כנגד מה שעתיד לזכור (יב) **אשרי הגוי אשר יי' אלהיו**, כי שאר הגוים נותנים הכח לאלהים אחרים, והוא המונם. ומהם, והם היחידים, אומרים: כי אין השגחה וידיעה לאל במעשה האדם, לפיכך אמר: **יי' הפיר עצת גוים.** ואמר עוד:
 
 
 ###### Radak on Psalms 33:10:2
@@ -11259,7 +11259,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:12:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:12:1)
 
 
-**אשרי הגוי אשר יהוה אלהיו**כי אינם מאמינם באלה האמונות הסכלות, אלא אומרים ומאמינים כי יי' הוא האלהים, שפרושו: שופט ומנהיג ומשגיח על הכל. ואמר: **אלהיו** כי הוא קבלו לאלהים. וכן:
+**אשרי הגוי אשר יהוה אלהיו** כי אינם מאמינם באלה האמונות הסכלות, אלא אומרים ומאמינים כי יי' הוא האלהים, שפרושו: שופט ומנהיג ומשגיח על הכל. ואמר: **אלהיו** כי הוא קבלו לאלהים. וכן:
 
 
 ###### Radak on Psalms 33:12:2
@@ -11267,7 +11267,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:12:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:12:2)
 
 
-**העם בחר לנחלה לו:**כי הוא קבלם לעם **נחלה**, כמו שאמר (דברים כו י זיח): את יי' האמרת היום להיות לך לאלהים... ויי' האמירך היום להיות לו לעם סגלה.... ונפרדו מהאמונות הרעות ונצטוו לקבל בדעתם ולהבין בשכלם, כי מאתו יבא להם הטוב ותמורתו, הכל לפי מעשיהם כמו שאמר (שם ה יח): וזכרת את יי' אלהיך כי הוא הנתן לך כח לעשות חיל. ואמר (שם יא יב): עיני יי' אלהיך בה מרשית השנה ועד אחרית שנה. ואמר בתמורתו (שם לב ל): איכה ירדף אחד אלף... אם לא כי צורם מכרם; כלומר כי לא יהיה הדבר הזה במקרה. וכן כל הברכות והקללות שיעדם הן יוצאות ממנהג העולם כדי שידעו כי הכלב כונה הוא מאתו; ו**הגוי** שיש לו אמונה זו **אשר**הו!
+**העם בחר לנחלה לו:** כי הוא קבלם לעם **נחלה**, כמו שאמר (דברים כו י זיח): את יי' האמרת היום להיות לך לאלהים... ויי' האמירך היום להיות לו לעם סגלה.... ונפרדו מהאמונות הרעות ונצטוו לקבל בדעתם ולהבין בשכלם, כי מאתו יבא להם הטוב ותמורתו, הכל לפי מעשיהם כמו שאמר (שם ה יח): וזכרת את יי' אלהיך כי הוא הנתן לך כח לעשות חיל. ואמר (שם יא יב): עיני יי' אלהיך בה מרשית השנה ועד אחרית שנה. ואמר בתמורתו (שם לב ל): איכה ירדף אחד אלף... אם לא כי צורם מכרם; כלומר כי לא יהיה הדבר הזה במקרה. וכן כל הברכות והקללות שיעדם הן יוצאות ממנהג העולם כדי שידעו כי הכלב כונה הוא מאתו; ו**הגוי** שיש לו אמונה זו **אשר**הו!
 
 
 
@@ -11308,7 +11308,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:15:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:15:2)
 
 
-**המבין אל כל מעשיהם:**ויש לפרש **היצר** כמו (זכריה יא יג): ואשליך אתו בית יי' אל היוצר שהוא כמו: האוצר. ואמר: כי הוא אוצר **יחד לבם**, כלומר באוצרו ובגנזיו הם כלם כמו שידוע ומוחזק לאדם מה שהוא באוצרו.
+**המבין אל כל מעשיהם:** ויש לפרש **היצר** כמו (זכריה יא יג): ואשליך אתו בית יי' אל היוצר שהוא כמו: האוצר. ואמר: כי הוא אוצר **יחד לבם**, כלומר באוצרו ובגנזיו הם כלם כמו שידוע ומוחזק לאדם מה שהוא באוצרו.
 
 
 
@@ -11319,7 +11319,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:16:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:16:1)
 
 
-**אין המלך נושע ברב חיל** ולא ברב **המלך** בודאי **נושע**ומנצח **ברב חיל**ותיו ובצבאותיו? אלא רצה לומר, כי יכירו בני אדם, כי הוא המשגיח עליהם, ו**מבין אל כל מעשיהם**, ומטיב ומריע למי שירצה: כי הנה תראה לפעמים, כי **המלך** שהוא הגדול שבבני אדם, ויש לו **רב חיל**, לא יושע, אלא יכשל עם כל חילותיו לפני עם מעט. ובמה יהיה זה, אם לא במעשה האדם שגיח? כי הנה מלך אשור, כי זמן שרצה האל בו, נצח כל העמים וכבש כל הרצות, והאל קראו (ישעיהו י ה): שבט אפי וזעמי, כאלו שולח אותו, ומצוה לעשות מה שהיה עושה; וכיון שהתגאה, ונתן הכח והתחבולה לעצמו, לא לאל, ואמר (שם יג): בכח ידי עשיתי ובחכמתי כי נבנותי, ובא לירושלם בחיל כבד, נאמר עליו (מלכים ב יט לה; ישעיהו לז לו): וישכימו בבקר והנה כלם פגרים מתים. הנה לא **נושע ברב חיל**ו, אבל נכשל כיון שקצף האל בו. וכמו זה רבים נכתבו בספרי הנבואה לאות ולעד.
+**אין המלך נושע ברב חיל** ולא ברב **המלך** בודאי **נושע** ומנצח **ברב חיל**ותיו ובצבאותיו? אלא רצה לומר, כי יכירו בני אדם, כי הוא המשגיח עליהם, ו**מבין אל כל מעשיהם**, ומטיב ומריע למי שירצה: כי הנה תראה לפעמים, כי **המלך** שהוא הגדול שבבני אדם, ויש לו **רב חיל**, לא יושע, אלא יכשל עם כל חילותיו לפני עם מעט. ובמה יהיה זה, אם לא במעשה האדם שגיח? כי הנה מלך אשור, כי זמן שרצה האל בו, נצח כל העמים וכבש כל הרצות, והאל קראו (ישעיהו י ה): שבט אפי וזעמי, כאלו שולח אותו, ומצוה לעשות מה שהיה עושה; וכיון שהתגאה, ונתן הכח והתחבולה לעצמו, לא לאל, ואמר (שם יג): בכח ידי עשיתי ובחכמתי כי נבנותי, ובא לירושלם בחיל כבד, נאמר עליו (מלכים ב יט לה; ישעיהו לז לו): וישכימו בבקר והנה כלם פגרים מתים. הנה לא **נושע ברב חיל**ו, אבל נכשל כיון שקצף האל בו. וכמו זה רבים נכתבו בספרי הנבואה לאות ולעד.
 
 
 ###### Radak on Psalms 33:16:2
@@ -11338,7 +11338,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:17:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:17:1)
 
 
-**שקר הסוס לתשועה**כי האל נתן לו הגבורה כמו שאמר (איוב לט יט): התתן לסוס גבורה, כמו שנתתי אני? וכשלא ירצה האל בגבורתו יכשילנו ולא יושע בו רוכבו.
+**שקר הסוס לתשועה** כי האל נתן לו הגבורה כמו שאמר (איוב לט יט): התתן לסוס גבורה, כמו שנתתי אני? וכשלא ירצה האל בגבורתו יכשילנו ולא יושע בו רוכבו.
 
 
 ###### Radak on Psalms 33:17:2
@@ -11387,7 +11387,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:20:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:20:1)
 
 
-**נפשנו חכתה ליהוה**לפיכך
+**נפשנו חכתה ליהוה** לפיכך
 
 
 ###### Radak on Psalms 33:20:2
@@ -11406,7 +11406,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:21:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/33:21:1)
 
 
-**כי בו ישמח לבנו** כשיצילנו מן הרעות **בו ישמח לבנו; כי**הכרנו, **כי** התשועה באה לנו מאתו,
+**כי בו ישמח לבנו** כשיצילנו מן הרעות **בו ישמח לבנו; כי** הכרנו, **כי** התשועה באה לנו מאתו,
 
 
 ###### Radak on Psalms 33:21:2
@@ -11439,7 +11439,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:1:1)
 
 
-**לדוד בשנותו את טעמו לפני אבימלך אבימלך**הוא אכיש מלך גת, ושנים שמות היו לו. או היה שם כנוי לכל מלך מפלשתים **אבימלך**, כי כן מצאנום בימי אברהם ובימי יצחק.
+**לדוד בשנותו את טעמו לפני אבימלך אבימלך** הוא אכיש מלך גת, ושנים שמות היו לו. או היה שם כנוי לכל מלך מפלשתים **אבימלך**, כי כן מצאנום בימי אברהם ובימי יצחק.
 
 
 ###### Radak on Psalms 34:1:2
@@ -11458,7 +11458,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:2:1)
 
 
-**אברכה את יהוה בכל עת תמיד תהלתו בפי:** כי **תמיד** הוא עשה לי נסים וחייב אני ל**ברכ**ו ול**הלל**ו **תמיד בכל עת**. ובדרש (שם): מה הוא **תמיד**? זהו שאמר הכתוב (קהלת ג יא): את הכל עשה יפה בעתו. אפילו השטות יפה בעתו (בעתה); הוי: **לדוד בשנותו את טעמו לפני אבימלך.** עשה עצמו כשוטה ושנה את עצמו **(טעמו)**וכתב על הדלתות: אכיש מלך גת חיב לי מאה רבוא זהובים.
+**אברכה את יהוה בכל עת תמיד תהלתו בפי:** כי **תמיד** הוא עשה לי נסים וחייב אני ל**ברכ**ו ול**הלל**ו **תמיד בכל עת**. ובדרש (שם): מה הוא **תמיד**? זהו שאמר הכתוב (קהלת ג יא): את הכל עשה יפה בעתו. אפילו השטות יפה בעתו (בעתה); הוי: **לדוד בשנותו את טעמו לפני אבימלך.** עשה עצמו כשוטה ושנה את עצמו **(טעמו)** וכתב על הדלתות: אכיש מלך גת חיב לי מאה רבוא זהובים.
 
 
 
@@ -11477,7 +11477,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:3:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:3:2)
 
 
-**ישמעו ענוים וישמחו:**ה**ענוים** ב**שמע**ם הצלתו **ישמחו**, אבל לא הגאים, שהיו שונאי דוד.
+**ישמעו ענוים וישמחו:** ה**ענוים** ב**שמע**ם הצלתו **ישמחו**, אבל לא הגאים, שהיו שונאי דוד.
 
 
 
@@ -11488,7 +11488,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:4:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:4:1)
 
 
-**גדלו ליהוה אתי ונרוממה שמו יחדו:**אמר כנגד ה**ענוים: גדלו ליי' אתי**על הישועה שהושיעני, ואני ואתם **יחדו נרוממה שמו**.
+**גדלו ליהוה אתי ונרוממה שמו יחדו:** אמר כנגד ה**ענוים: גדלו ליי' אתי** על הישועה שהושיעני, ואני ואתם **יחדו נרוממה שמו**.
 
 
 
@@ -11499,7 +11499,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:5:1)
 
 
-**דרשתי את יהוה וענני** כי בהיותו בין ידיהם היה בלבו **דרש את יי'**ומתחנן לפניו בלבבו שיצילהו מידם.
+**דרשתי את יהוה וענני** כי בהיותו בין ידיהם היה בלבו **דרש את יי'** ומתחנן לפניו בלבבו שיצילהו מידם.
 
 
 ###### Radak on Psalms 34:5:2
@@ -11507,7 +11507,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:5:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:5:2)
 
 
-**ומכל מגורותי הצילני:** מזו ומ**מגורת**שאול ששלח לביתו להמיתו, והטיל החנית כמה פעמים אליו להמיתו.
+**ומכל מגורותי הצילני:** מזו ומ**מגורת** שאול ששלח לביתו להמיתו, והטיל החנית כמה פעמים אליו להמיתו.
 
 
 
@@ -11567,7 +11567,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:9:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:9:2)
 
 
-**וראו**גם כן במראה השכל, או במראה העין ות**ראו** בעיניכם.
+**וראו** גם כן במראה השכל, או במראה העין ות**ראו** בעיניכם.
 
 
 ###### Radak on Psalms 34:9:3
@@ -11602,7 +11602,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:10:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:10:2)
 
 
-**כי אין מחסור ליראיו:** ואמר זה לפי שהוא היה גולה בין פלשתים ואין לו שם יודעים ומכירים אותו שיתנו לו לחם לאכול; ולפי ש**ירא** **את יי' לא חסר** טרפו.
+**כי אין מחסור ליראיו:** ואמר זה לפי שהוא היה גולה בין פלשתים ואין לו שם יודעים ומכירים אותו שיתנו לו לחם לאכול; ולפי ש**ירא את יי' לא חסר** טרפו.
 
 
 
@@ -11613,7 +11613,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:11:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:11:1)
 
 
-**כפירים רשו ורעבו ודרשי יהוה לא יחסרו כל טוב:**כי תראו, כי ה**כפירים** שיש להם גבורה בבקשת טרפם, פעמים **רשו ורעבו** ולא תועיל להם גבורתם. וכן אמר (איוב ד יא): ליש אבד מבלי טרף ובני לביא יתפרדו; אבל **דרשי יי' לא יחסרו כל טוב**.
+**כפירים רשו ורעבו ודרשי יהוה לא יחסרו כל טוב:** כי תראו, כי ה**כפירים** שיש להם גבורה בבקשת טרפם, פעמים **רשו ורעבו** ולא תועיל להם גבורתם. וכן אמר (איוב ד יא): ליש אבד מבלי טרף ובני לביא יתפרדו; אבל **דרשי יי' לא יחסרו כל טוב**.
 
 
 
@@ -11643,7 +11643,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:13:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:13:1)
 
 
-**מי האיש החפץ חיים אהב ימים לראות טוב:**כלומר: **מי** שירצה ב**חיים** וב**ימים** ש**ירא**ה בהם **טוב**ישמע **יראת יי'**ש**אלמד**נו. וה**חיים** ו**ימי** ה**טוב** הם בעולם הזה ובעולם הבא. ומה היא ה**ירא**ה?
+**מי האיש החפץ חיים אהב ימים לראות טוב:** כלומר: **מי** שירצה ב**חיים** וב**ימים** ש**ירא**ה בהם **טוב** ישמע **יראת יי'** ש**אלמד**נו. וה**חיים** ו**ימי** ה**טוב** הם בעולם הזה ובעולם הבא. ומה היא ה**ירא**ה?
 
 
 
@@ -11673,7 +11673,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:15:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:15:1)
 
 
-**סור מרע** רצונו לומר: **סור**מלעשות **רע**; ובכלל זה כל הלאוין אשר במעשה.
+**סור מרע** רצונו לומר: **סור** מלעשות **רע**; ובכלל זה כל הלאוין אשר במעשה.
 
 
 ###### Radak on Psalms 34:15:2
@@ -11697,7 +11697,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:15:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:15:4)
 
 
-**ורדפהו:** בלב, וזהו **יראת יי'**ש**למד**תי אתכם; כמו העבד שירא את אדניו ועושה מצותיו ונזהר שלא יעבור את פיו לכל אשר יצונו.
+**ורדפהו:** בלב, וזהו **יראת יי'** ש**למד**תי אתכם; כמו העבד שירא את אדניו ועושה מצותיו ונזהר שלא יעבור את פיו לכל אשר יצונו.
 
 
 
@@ -11727,7 +11727,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:17:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:17:1)
 
 
-**פני יהוה בעשי רע**ב**צדיקים** עיניו ושמירתו לטובה; ו**בעשי רע פני**ו
+**פני יהוה בעשי רע** ב**צדיקים** עיניו ושמירתו לטובה; ו**בעשי רע פני**ו
 
 
 ###### Radak on Psalms 34:17:2
@@ -11757,7 +11757,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:19:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:19:1)
 
 
-**קרוב יהוה לנשברי לב**לשמוע צעקתם ותפלתם.
+**קרוב יהוה לנשברי לב** לשמוע צעקתם ותפלתם.
 
 
 ###### Radak on Psalms 34:19:2
@@ -11776,7 +11776,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:20:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:20:1)
 
 
-**רבות רעות צדיק**כי פעמים **רבות** ינסה האל את ה**צדיק** לטובתו, ולהראות צדקתו לבני אדם כי לא ימוט לבו ולא יטה מדרך אמת מפני הצרה.
+**רבות רעות צדיק** כי פעמים **רבות** ינסה האל את ה**צדיק** לטובתו, ולהראות צדקתו לבני אדם כי לא ימוט לבו ולא יטה מדרך אמת מפני הצרה.
 
 
 ###### Radak on Psalms 34:20:2
@@ -11795,7 +11795,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:21:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:21:1)
 
 
-**שמר כל עצמותיו אחת מהנה לא נשברה:**כי ה**עצמות** מעמידי הגוף ויסודו. **נשברה**מלעיל והוא נפעל עבר; רוח נשברה (תהלים נא יט) מלרע והוא נפעל עומד.
+**שמר כל עצמותיו אחת מהנה לא נשברה:** כי ה**עצמות** מעמידי הגוף ויסודו. **נשברה** מלעיל והוא נפעל עבר; רוח נשברה (תהלים נא יט) מלרע והוא נפעל עומד.
 
 
 
@@ -11806,7 +11806,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:22:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:22:1)
 
 
-**תמותת רשע רעה**ה**רעה** שחושב ה**רשע** לעשות לצדיק, אותה **רעה תמ**י**ת**הו כמו שאמר (תהלים ז טז): ויפל בשחת יפעל.
+**תמותת רשע רעה** ה**רעה** שחושב ה**רשע** לעשות לצדיק, אותה **רעה תמ**י**ת**הו כמו שאמר (תהלים ז טז): ויפל בשחת יפעל.
 
 
 ###### Radak on Psalms 34:22:2
@@ -11814,7 +11814,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:22:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:22:2)
 
 
-**ושנאי צדיק יאשמו: יאשמו**האל"ף בשב"א לבדו והיא נקראת בתנועה קלה. וענינו מן שממה; וכן (הושע יד א): תאשם שמרון. ואשם ושמם כענין אחד.
+**ושנאי צדיק יאשמו: יאשמו** האל"ף בשב"א לבדו והיא נקראת בתנועה קלה. וענינו מן שממה; וכן (הושע יד א): תאשם שמרון. ואשם ושמם כענין אחד.
 
 
 
@@ -11833,7 +11833,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:23:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/34:23:2)
 
 
-**ולא יאשמו כל החוסים בו:** הרשעים **יאשמו ולא כל החוסים בו. יאשמו**האל"ף ¹ בשב"א והשי"ן בשב"א; הראשון נח והשני נע.
+**ולא יאשמו כל החוסים בו:** הרשעים **יאשמו ולא כל החוסים בו. יאשמו** האל"ף ¹ בשב"א והשי"ן בשב"א; הראשון נח והשני נע.
 
 footnotes:
 ¹ לפנינו האל"ף בלא שב"א.
@@ -11850,7 +11850,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:1:1)
 
 
-**לדוד ריבה יהוה את יריבי**גם זה המזמור אמר בברחו מפני שאול. **ריבה** מלרע צוי מבנין הפעיל; ומשפטו: ה**ריבה**. **יריבי** היו"ד נוספת כיו"ד יקום, יבול; וענינו מריבי. והוא תאר. וכן: (ישעיהו מט כה): ואת יריבך אנכי אריב.
+**לדוד ריבה יהוה את יריבי** גם זה המזמור אמר בברחו מפני שאול. **ריבה** מלרע צוי מבנין הפעיל; ומשפטו: ה**ריבה**. **יריבי** היו"ד נוספת כיו"ד יקום, יבול; וענינו מריבי. והוא תאר. וכן: (ישעיהו מט כה): ואת יריבך אנכי אריב.
 
 
 ###### Radak on Psalms 35:1:2
@@ -11869,7 +11869,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:2:1)
 
 
-**החזק מגן וצנה וקומה בעזרתי:**דרך משל כאדם האוחז כלי מלחמה בידו להלחם. **החזק** ענינו אחוז בחזקה ובזריזות; וכן (בראשית כא יח): והחזיקי את ידך בו. ויבא בקשר בי"ת ובלא בי"ת; והוא לשון אחיזה. **וקומה** מלעיל, ואין כמוהו בספר מלעיל.
+**החזק מגן וצנה וקומה בעזרתי:** דרך משל כאדם האוחז כלי מלחמה בידו להלחם. **החזק** ענינו אחוז בחזקה ובזריזות; וכן (בראשית כא יח): והחזיקי את ידך בו. ויבא בקשר בי"ת ובלא בי"ת; והוא לשון אחיזה. **וקומה** מלעיל, ואין כמוהו בספר מלעיל.
 
 
 
@@ -11888,7 +11888,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:3:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:3:2)
 
 
-**וסגר לקראת רדפי וסגר**שם כלי מכלי המלחמה. ויש מפרשים אותו כמשמעו ענין סגירה (רש"י ואבן עזרא), כלומר: **סגר** הדרך לקראתם ברדפם אחרי שלא ישיגוני.
+**וסגר לקראת רדפי וסגר** שם כלי מכלי המלחמה. ויש מפרשים אותו כמשמעו ענין סגירה (רש"י ואבן עזרא), כלומר: **סגר** הדרך לקראתם ברדפם אחרי שלא ישיגוני.
 
 
 ###### Radak on Psalms 35:3:3
@@ -11923,7 +11923,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:4:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:4:2)
 
 
-**יסגו אחור** ישובו **אחור**. וכן (תהלים מד יט): לא נסוג אחור לבנו. אמר: כשתבא לקראתם בחרב וב**חנית** הם ישובו **אחור**מרדוף אחרי.
+**יסגו אחור** ישובו **אחור**. וכן (תהלים מד יט): לא נסוג אחור לבנו. אמר: כשתבא לקראתם בחרב וב**חנית** הם ישובו **אחור** מרדוף אחרי.
 
 
 ###### Radak on Psalms 35:4:3
@@ -11942,7 +11942,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:5:1)
 
 
-**יהיו כמץ לפני רוח**ה**מץ** הוא התבן הדק והוא נדף לפני ה**רוח**.
+**יהיו כמץ לפני רוח** ה**מץ** הוא התבן הדק והוא נדף לפני ה**רוח**.
 
 
 ###### Radak on Psalms 35:5:2
@@ -11950,7 +11950,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:5:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:5:2)
 
 
-**ומלאך יהוה דוחה:** כי ה**מץ** פעמים יהיה לו מעמד לפני ה**רוח**, כשימצא גדר או דבר שיעמידנו; אבל הם לא יהיה להם מעמד, כי **מלאך יי'**י**דחה** אותם.
+**ומלאך יהוה דוחה:** כי ה**מץ** פעמים יהיה לו מעמד לפני ה**רוח**, כשימצא גדר או דבר שיעמידנו; אבל הם לא יהיה להם מעמד, כי **מלאך יי'** י**דחה** אותם.
 
 
 
@@ -11961,7 +11961,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:6:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:6:1)
 
 
-**יהי דרכם חשך וחלקלקות**שתים רעות; והשלישית:
+**יהי דרכם חשך וחלקלקות** שתים רעות; והשלישית:
 
 
 ###### Radak on Psalms 35:6:2
@@ -11969,7 +11969,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:6:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:6:2)
 
 
-**ומלאך יהוה רדפם:**כי ההולך בחשך יכשל באבן ובמכשול הדרך ויפול. וכן ההולך ב**חלקלקות** תמעדנה רגליו ויפול. ועם כל זה יוכל לילך בנחת ואולי ימלט; אבל אם אחר רודף אחריו, יצטרך לו ללכת במרוצה ועל כל פנים יפול.
+**ומלאך יהוה רדפם:** כי ההולך בחשך יכשל באבן ובמכשול הדרך ויפול. וכן ההולך ב**חלקלקות** תמעדנה רגליו ויפול. ועם כל זה יוכל לילך בנחת ואולי ימלט; אבל אם אחר רודף אחריו, יצטרך לו ללכת במרוצה ועל כל פנים יפול.
 
 
 
@@ -11988,7 +11988,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:7:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:7:2)
 
 
-**טמנו לי שחת רשתם**רצונו לומר: **שחת** ב**רשתם**; כלומר: שחפרו בור וכסו וטמנו פיו ב**רשת** כדי שאעבור עליו ולא ארגיש ואפול לתוכו, כמו שיעשו הצידים כשירצו לצוד חיות השדה שעושים בארות בארות בשדות וביערים ומכסים אותם ב**רשת**ות ועפר שלא ירגישו החיות מן הבור ויפלו לתוכם כשיעברו עליהם.
+**טמנו לי שחת רשתם** רצונו לומר: **שחת** ב**רשתם**; כלומר: שחפרו בור וכסו וטמנו פיו ב**רשת** כדי שאעבור עליו ולא ארגיש ואפול לתוכו, כמו שיעשו הצידים כשירצו לצוד חיות השדה שעושים בארות בארות בשדות וביערים ומכסים אותם ב**רשת**ות ועפר שלא ירגישו החיות מן הבור ויפלו לתוכם כשיעברו עליהם.
 
 
 ###### Radak on Psalms 35:7:3
@@ -11996,7 +11996,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:7:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:7:3)
 
 
-**חנם חפרו**על לא חמס בכפי חפרו ה**שחת** וטמנו ה**רשת** עם עפר כמו שפרשתי.
+**חנם חפרו** על לא חמס בכפי חפרו ה**שחת** וטמנו ה**רשת** עם עפר כמו שפרשתי.
 
 
 ###### Radak on Psalms 35:7:4
@@ -12004,7 +12004,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:7:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:7:4)
 
 
-**לנפשי:** כמו לגופי. והנכון **כי חנם**: אינני מקללם בחנם, אבל הם רדפוני **חנם** ו**טמנו לי רשת**ם ללכדני. ופרוש **שחת** ו**רשתם**: כי שני דברים הם כי ה**שחת** היא חפירה כמו (תהלים צד יג): עד יכרה לרשע שחת; וכן (יחזקאל יט ד): בשחתם נתפש; וכן יקרא הקבר **שחת** שהוא חפירה. ופרוש ה**שחת** וה**רשת**: ב**חנם טמנו לי**ה**רשת**שתהיה נלכד בה ו**חפרו לנפשי**ה**שחת** שאפול בו. ויש לפרש גם כן **שחת**כמו **רשת**. וכן (איכה ד כ): נלכד בשחיתותם; ובדברי רבותינו, זכרם לברכה (בבלי בבא קמא קיז א): האי שתא ¹ דהוו קא מינצו עלה בתרי; ושתא רצונם לומר: שיחתא, כי מנהגם להסתיר אותיות הגרון. וכן אמרו (בבלי בבא בתרא לט א): לא תפוק לכו שותר שהוא כמו שעותא; תרגום ויספר (בראשית כד סו ובכל מקום): ואשתעי. וסמיכות **שחת** ל**רשתם** לרב השתדלותם ללכדו. וכן בזאת הסמיכות מטיט היון (תהלים מ ג); אדמת עפר (דניאל יב ב). ואחר כן אמר: **חפרו לנפשי**, ש**חפרו** לי חפירה שאפול בה. והענין: כי בכל צד שיוכלו לחשוב תחבולות ולהתעולל עלילות ללכדני עשו כן.
+**לנפשי:** כמו לגופי. והנכון **כי חנם**: אינני מקללם בחנם, אבל הם רדפוני **חנם** ו**טמנו לי רשת**ם ללכדני. ופרוש **שחת** ו**רשתם**: כי שני דברים הם כי ה**שחת** היא חפירה כמו (תהלים צד יג): עד יכרה לרשע שחת; וכן (יחזקאל יט ד): בשחתם נתפש; וכן יקרא הקבר **שחת** שהוא חפירה. ופרוש ה**שחת** וה**רשת**: ב**חנם טמנו לי** ה**רשת** שתהיה נלכד בה ו**חפרו לנפשי** ה**שחת** שאפול בו. ויש לפרש גם כן **שחת** כמו **רשת**. וכן (איכה ד כ): נלכד בשחיתותם; ובדברי רבותינו, זכרם לברכה (בבלי בבא קמא קיז א): האי שתא ¹ דהוו קא מינצו עלה בתרי; ושתא רצונם לומר: שיחתא, כי מנהגם להסתיר אותיות הגרון. וכן אמרו (בבלי בבא בתרא לט א): לא תפוק לכו שותר שהוא כמו שעותא; תרגום ויספר (בראשית כד סו ובכל מקום): ואשתעי. וסמיכות **שחת** ל**רשתם** לרב השתדלותם ללכדו. וכן בזאת הסמיכות מטיט היון (תהלים מ ג); אדמת עפר (דניאל יב ב). ואחר כן אמר: **חפרו לנפשי**, ש**חפרו** לי חפירה שאפול בה. והענין: כי בכל צד שיוכלו לחשוב תחבולות ולהתעולל עלילות ללכדני עשו כן.
 
 footnotes:
 ¹ לפנינו הנסחא בתלמוד: ההוא שותא דהוו מנצו עלה בי תרי.
@@ -12026,7 +12026,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:8:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:8:2)
 
 
-**לא ידע לא**ירגיש בה עד ש**תבואהו** די שלא יוכל להמלט ממנה.
+**לא ידע לא** ירגיש בה עד ש**תבואהו** די שלא יוכל להמלט ממנה.
 
 
 ###### Radak on Psalms 35:8:3
@@ -12034,7 +12034,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:8:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:8:3)
 
 
-**ורשתו אשר טמן תלכדו בשואה יפל בה:**ב**רשת** ש**טמן** לי. וענין **שואה** כמו מהומה הבאה פתאום; וכן: ומשאת רשעים כי תבא (משלי ג כה).
+**ורשתו אשר טמן תלכדו בשואה יפל בה:** ב**רשת** ש**טמן** לי. וענין **שואה** כמו מהומה הבאה פתאום; וכן: ומשאת רשעים כי תבא (משלי ג כה).
 
 
 
@@ -12045,7 +12045,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:9:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:9:1)
 
 
-**ונפשי תגיל ביהוה**כשינקום לי מאיבי ויציל **נפשי** מהם שחשבו לקחתה **תגיל ביי'.**
+**ונפשי תגיל ביהוה** כשינקום לי מאיבי ויציל **נפשי** מהם שחשבו לקחתה **תגיל ביי'.**
 
 
 ###### Radak on Psalms 35:9:2
@@ -12053,7 +12053,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:9:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:9:2)
 
 
-**תשיש בישועתו:**שהושיעה מידם.
+**תשיש בישועתו:** שהושיעה מידם.
 
 
 
@@ -12064,7 +12064,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:10:1)
 
 
-**כל**זה איננו חטוף כחבריו אלא נקרא בקמ"ץ רחב, כמו כל אחי רש שנאהו (שם יט ז). והשאר שהם נקודים קמ"ץ הם חטו"פים כלם זולתי אלו השנים.
+**כל** זה איננו חטוף כחבריו אלא נקרא בקמ"ץ רחב, כמו כל אחי רש שנאהו (שם יט ז). והשאר שהם נקודים קמ"ץ הם חטו"פים כלם זולתי אלו השנים.
 
 
 ###### Radak on Psalms 35:10:2
@@ -12120,7 +12120,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:11:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:11:1)
 
 
-**יקומון עדי חמס אשר לא ידעתי ישאלוני:**היו לו בישראל שונאים, והיה בהם מי ש**שאל**ממנו ממון ב**עד** שקר. ואף על פי שלא מצאנו זה בספר שמואל, הנה ראינו שזכר זה ה**חמס** בין התלונות שהיו לו על שונאיו.
+**יקומון עדי חמס אשר לא ידעתי ישאלוני:** היו לו בישראל שונאים, והיה בהם מי ש**שאל** ממנו ממון ב**עד** שקר. ואף על פי שלא מצאנו זה בספר שמואל, הנה ראינו שזכר זה ה**חמס** בין התלונות שהיו לו על שונאיו.
 
 
 
@@ -12131,7 +12131,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:12:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:12:1)
 
 
-**ישלמוני רעה תחת טובה**ש**ישאלו**ממני ממון ש**לא ידעתי** מעולם שהיה להם אצלי דבר; ואני עשיתי עם אלה האנשים **טובה**, והם **ישלמוני רעה.**
+**ישלמוני רעה תחת טובה** ש**ישאלו** ממני ממון ש**לא ידעתי** מעולם שהיה להם אצלי דבר; ואני עשיתי עם אלה האנשים **טובה**, והם **ישלמוני רעה.**
 
 
 ###### Radak on Psalms 35:12:2
@@ -12139,7 +12139,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:12:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:12:2)
 
 
-**שכול לנפשי:**והדבר הזה כמות **לנפשי**. או פרושו: יקחו ממני ב**חמס** ויבקשו לקחת **נפשי** ויסובבו לה **שכול** אם יוכלו ללכדה.
+**שכול לנפשי:** והדבר הזה כמות **לנפשי**. או פרושו: יקחו ממני ב**חמס** ויבקשו לקחת **נפשי** ויסובבו לה **שכול** אם יוכלו ללכדה.
 
 
 
@@ -12150,7 +12150,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:13:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:13:1)
 
 
-**ואני בחלותם לבושי שק עניתי בצום נפשי**מספר ה**טובה**שהיה הוא מבקש ועושה להם. אמר: אם היה אחד מהם **ח**ו**ל**ה הייתי כואב ודואג ו**ל**ו**בש** **שק**ומת**ענ**ה בעבורו שירפאהו האל
+**ואני בחלותם לבושי שק עניתי בצום נפשי** מספר ה**טובה** שהיה הוא מבקש ועושה להם. אמר: אם היה אחד מהם **ח**ו**ל**ה הייתי כואב ודואג ו**ל**ו**בש שק** ומת**ענ**ה בעבורו שירפאהו האל
 
 
 ###### Radak on Psalms 35:13:2
@@ -12166,7 +12166,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:13:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:13:3)
 
 
-**על חיקי תשוב:** כלומר, ה**טוב** שהייתי מבקש עליהם יבוא עלי! שלא יחשב אדם כי בנראה הייתי עושה זה ומראה עצמי דואג עליהם, אבל בנסתר הייתי מתפלל עליהם בהפך ומבקש רעתם. על כן אמר **ותפלתי על חיקי תשוב**. ומה שאמר **עניתי בצום נפשי**, ובי"ת **בצום**פתוח"ה, כלומר **בצום**הידוע, והוא היום שיתענו בו קרובי החולה, גם אני **עניתי נפשי** עמהם, כאלו היה **אחי**וקרובי.
+**על חיקי תשוב:** כלומר, ה**טוב** שהייתי מבקש עליהם יבוא עלי! שלא יחשב אדם כי בנראה הייתי עושה זה ומראה עצמי דואג עליהם, אבל בנסתר הייתי מתפלל עליהם בהפך ומבקש רעתם. על כן אמר **ותפלתי על חיקי תשוב**. ומה שאמר **עניתי בצום נפשי**, ובי"ת **בצום** פתוח"ה, כלומר **בצום** הידוע, והוא היום שיתענו בו קרובי החולה, גם אני **עניתי נפשי** עמהם, כאלו היה **אחי** וקרובי.
 
 
 
@@ -12177,7 +12177,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:14:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:14:1)
 
 
-**כרע כאח לי התהלכתי**כן הייתי מ**תהלך קדר**על מי שהיה **ח**ו**ל**ה מהם כמו שעושה ה**רע** על **רע**ו **והאח**על **אח**יו
+**כרע כאח לי התהלכתי** כן הייתי מ**תהלך קדר** על מי שהיה **ח**ו**ל**ה מהם כמו שעושה ה**רע** על **רע**ו **והאח** על **אח**יו
 
 
 ###### Radak on Psalms 35:14:2
@@ -12185,7 +12185,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:14:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:14:2)
 
 
-**כאבל אם קדר שחותי:**או כמו שמת**אבל** הבן על **אמ**ו שמתה. ואמר **אם**, ולא אב, כי יותר כואב אדם על **אמ**ו שנוצר ממנה בבטנה והיניקתו וגמלתו וטפחתו עד שגדל; ואף אחר שגדל, ה**אם** היא מצויה בבית ומכינה לבן צרכו במאכל ובמשתה: כן **שחותי** ו**התהלכתי קדר**, כי ה**אבל** והמצטער הולך שחוח. וטעם **קדר**כי מפני היגון והאנחה ינוס זוהר פני אדם כי ית**קדר**ו פניו. או אמר **קדר** על המלבוש, כי האבל לובש שחורים. ואדני אבי, זכרו לברכה, פרש: **כאבל אם**כמו התינוק שמתה אמו ואין לו מינקת שהוא **קדר**.
+**כאבל אם קדר שחותי:** או כמו שמת**אבל** הבן על **אמ**ו שמתה. ואמר **אם**, ולא אב, כי יותר כואב אדם על **אמ**ו שנוצר ממנה בבטנה והיניקתו וגמלתו וטפחתו עד שגדל; ואף אחר שגדל, ה**אם** היא מצויה בבית ומכינה לבן צרכו במאכל ובמשתה: כן **שחותי** ו**התהלכתי קדר**, כי ה**אבל** והמצטער הולך שחוח. וטעם **קדר** כי מפני היגון והאנחה ינוס זוהר פני אדם כי ית**קדר**ו פניו. או אמר **קדר** על המלבוש, כי האבל לובש שחורים. ואדני אבי, זכרו לברכה, פרש: **כאבל אם** כמו התינוק שמתה אמו ואין לו מינקת שהוא **קדר**.
 
 
 
@@ -12196,7 +12196,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:15:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:15:1)
 
 
-**ובצלעי שמחו**אני דאגתי לחלים והם **שמחו**לחליי **ובצלעי**כשהייתי **צ**ו**לע** מכאב אברי
+**ובצלעי שמחו** אני דאגתי לחלים והם **שמחו** לחליי **ובצלעי** כשהייתי **צ**ו**לע** מכאב אברי
 
 
 ###### Radak on Psalms 35:15:2
@@ -12204,7 +12204,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:15:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:15:2)
 
 
-**ונאספו**היו **נאספ**ים לספר עלי ול**שמ**ו**ח**זה עם זה לחליי.
+**ונאספו** היו **נאספ**ים לספר עלי ול**שמ**ו**ח** זה עם זה לחליי.
 
 
 ###### Radak on Psalms 35:15:3
@@ -12212,7 +12212,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:15:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:15:3)
 
 
-**נאספו עלי נכים**אנשים פחותים: וכן: בני נבל גם בני בלי שם נכאו מן הארץ (איוב ל ח), כלומר שהם **נכים** ודחופים מפחיתותם. ופרוש
+**נאספו עלי נכים** אנשים פחותים: וכן: בני נבל גם בני בלי שם נכאו מן הארץ (איוב ל ח), כלומר שהם **נכים** ודחופים מפחיתותם. ופרוש
 
 
 ###### Radak on Psalms 35:15:4
@@ -12220,7 +12220,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:15:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:15:4)
 
 
-**ולא ידעתי לא ידעתי**למה **נאספו עלי**לשמוח לצרתי, כי אני לא גמלתי להם רעה.
+**ולא ידעתי לא ידעתי** למה **נאספו עלי** לשמוח לצרתי, כי אני לא גמלתי להם רעה.
 
 
 ###### Radak on Psalms 35:15:5
@@ -12228,7 +12228,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:15:5](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:15:5)
 
 
-**קרעו ולא דמו: קרעו**פיהם מרב השחוק **ולא**שתקו משחקם עלי. או יבא לשון הקריעה בענין הפתיחה בזה הדרך. כמו: תקרעי בפוך עיניך (ירמיהו ד ל); וכן: וקרע לו חלוני (שם כב יד). ויש מפרשים: כשידברו רעות בי כאלו קרעו בשרי. ואדני אבי, זכרו לברכה, פרש: **קרעו** מה שלא יכלו לתפור אם יתחרטו; וכן הוא דרך משל במעשים ובדברים רעים.
+**קרעו ולא דמו: קרעו** פיהם מרב השחוק **ולא** שתקו משחקם עלי. או יבא לשון הקריעה בענין הפתיחה בזה הדרך. כמו: תקרעי בפוך עיניך (ירמיהו ד ל); וכן: וקרע לו חלוני (שם כב יד). ויש מפרשים: כשידברו רעות בי כאלו קרעו בשרי. ואדני אבי, זכרו לברכה, פרש: **קרעו** מה שלא יכלו לתפור אם יתחרטו; וכן הוא דרך משל במעשים ובדברים רעים.
 
 
 
@@ -12239,7 +12239,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:16:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:16:1)
 
 
-**בחנפי לעגי מעוג** סמוך על סמוך כמו: נהרי נחלי דבש וחמאה (איוב כ יז); את מספר מפקד העם (שמואל ב כד ט); חכמי יעצי פרעה (ישעיהו יט יא) ושפני טמוני חול (דברים לג יט); ופרושו: אנשים **חנפ**ים ו**ל**ו**עג**ים, מתעסקים בדברים בטלים. פרוש **מעוג**: שיחה בטלה. ודומה לו בדברי רבותינו, זכרם לברכה (בבלי סנהדרין קא ב): ובגבולין ובלשון עגה. ובי"ת **בחנפי**כמו עם; וכן: בך צרינו ננגח (תהלים מד ו). ופרושו: אלה ה**נכים**י**אספו** עם **חנפ**ים ואנשי **לעג** ישחקו וי**חרק**ו **עלי שנימו**. והמפרשים (מנחם ואחרים) פרשו **מעוג**: לשון עגה; וכן: אם יש לי מעוג (מלכים א יז יב). ורצונו לומר: האנשים המתענגים ובעלי התאוות. או פרושו: על דרך משל יקרא העצה הרעה והמעשה הרע **מעוג**, כמו: אפרים היה עגה בלי הפוכה (הושע ז ח); וכן: מלוש בצק עד חמצתו (שם ד).
+**בחנפי לעגי מעוג** סמוך על סמוך כמו: נהרי נחלי דבש וחמאה (איוב כ יז); את מספר מפקד העם (שמואל ב כד ט); חכמי יעצי פרעה (ישעיהו יט יא) ושפני טמוני חול (דברים לג יט); ופרושו: אנשים **חנפ**ים ו**ל**ו**עג**ים, מתעסקים בדברים בטלים. פרוש **מעוג**: שיחה בטלה. ודומה לו בדברי רבותינו, זכרם לברכה (בבלי סנהדרין קא ב): ובגבולין ובלשון עגה. ובי"ת **בחנפי** כמו עם; וכן: בך צרינו ננגח (תהלים מד ו). ופרושו: אלה ה**נכים** י**אספו** עם **חנפ**ים ואנשי **לעג** ישחקו וי**חרק**ו **עלי שנימו**. והמפרשים (מנחם ואחרים) פרשו **מעוג**: לשון עגה; וכן: אם יש לי מעוג (מלכים א יז יב). ורצונו לומר: האנשים המתענגים ובעלי התאוות. או פרושו: על דרך משל יקרא העצה הרעה והמעשה הרע **מעוג**, כמו: אפרים היה עגה בלי הפוכה (הושע ז ח); וכן: מלוש בצק עד חמצתו (שם ד).
 
 
 ###### Radak on Psalms 35:16:2
@@ -12247,7 +12247,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:16:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:16:2)
 
 
-**חרק עלי שנימו:** **חרק** מקור; וענינו: שמח, שמ**חרק** אדם **שניו** בראותו נקמה מאיביו; וכן: ויחרקו שן (איכה ב טז).
+**חרק עלי שנימו: חרק** מקור; וענינו: שמח, שמ**חרק** אדם **שניו** בראותו נקמה מאיביו; וכן: ויחרקו שן (איכה ב טז).
 
 
 
@@ -12258,7 +12258,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:17:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:17:1)
 
 
-**אדני כמה תראה**עד **כמה תראה**בעניי ובלחצי מהם, כאלו אמר: עד מתי **תראה**בעניי ובלחצי. וכן: כמה נר רשעים ידעך (איוב כא יז).
+**אדני כמה תראה** עד **כמה תראה** בעניי ובלחצי מהם, כאלו אמר: עד מתי **תראה** בעניי ובלחצי. וכן: כמה נר רשעים ידעך (איוב כא יז).
 
 
 ###### Radak on Psalms 35:17:2
@@ -12301,7 +12301,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:18:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:18:2)
 
 
-**בעם עצום אהללך:**ו**קהל רב**, ו**עם עצום** בהיות כל ישראל כאחד.
+**בעם עצום אהללך:** ו**קהל רב**, ו**עם עצום** בהיות כל ישראל כאחד.
 
 
 
@@ -12312,7 +12312,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:19:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:19:1)
 
 
-**אל ישמחו לי איבי אל ישמחו**בעבורי עוד, כי הרבה **שמחו** עלי עד עתה **איבי**
+**אל ישמחו לי איבי אל ישמחו** בעבורי עוד, כי הרבה **שמחו** עלי עד עתה **איבי**
 
 
 ###### Radak on Psalms 35:19:2
@@ -12336,7 +12336,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:19:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:19:4)
 
 
-**יקרצו עין: יקרצו עין**זה לזה בלעגם עלי. ו**קר**י**צ**ת **עין** הוא נדנוד העינים ללעג ולבוז. וכן בענין הזה בשפתים: קרץ שפתיו (משלי טז ל); וכן: קורץ בעינו מלל ברגלו מרה באצבעתיו (שם ו יג).
+**יקרצו עין: יקרצו עין** זה לזה בלעגם עלי. ו**קר**י**צ**ת **עין** הוא נדנוד העינים ללעג ולבוז. וכן בענין הזה בשפתים: קרץ שפתיו (משלי טז ל); וכן: קורץ בעינו מלל ברגלו מרה באצבעתיו (שם ו יג).
 
 
 
@@ -12355,7 +12355,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:20:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:20:2)
 
 
-**ועל רגעי ארץ דברי מרמות יחשבון: ארץ**בסגו"ל ובאתנ"ח; והם ארבעה במסרה ¹. ויש מפרשים (דונש, רש"י, רבי משה הכהן גקטילא ואחרים): **רגעי** מן רגע הים (ירמיהו לא לה) שהוא ענין בקיעה; כן **רגעי ארץ** בקיעי **ארץ**, כלומר במקומות נסתרים; ואיננו נכון. כי למחשבה אין צריך מקום נסתר, אלא לדבור או למעשה. ויש מפרשים (רש"י וגם כן אחרים): **רגעי ארץ** מענין מרגוע, שהוא ענין מנוחה; ופרוש **רגעי ארץ**: ענוי ארץ. וקראם כן לפי שהענוים הם רפים ודעתם נוחה. ויש לפרש עוד **רגעי ארץ**: הדשנים והשאננים שהם במרגוע ונחת. ופרוש **ועל**: כמו ועם; וכן: ויבאו האנשים על הנשים (שמות לה כב). ופרושו: אלו החנפים והלועגים עם אלה הדשנים והשאננים הרשעים **יחשבון דברי מרמות** עלי; והם בנחת ואני בגולה ובצרה.
+**ועל רגעי ארץ דברי מרמות יחשבון: ארץ** בסגו"ל ובאתנ"ח; והם ארבעה במסרה ¹. ויש מפרשים (דונש, רש"י, רבי משה הכהן גקטילא ואחרים): **רגעי** מן רגע הים (ירמיהו לא לה) שהוא ענין בקיעה; כן **רגעי ארץ** בקיעי **ארץ**, כלומר במקומות נסתרים; ואיננו נכון. כי למחשבה אין צריך מקום נסתר, אלא לדבור או למעשה. ויש מפרשים (רש"י וגם כן אחרים): **רגעי ארץ** מענין מרגוע, שהוא ענין מנוחה; ופרוש **רגעי ארץ**: ענוי ארץ. וקראם כן לפי שהענוים הם רפים ודעתם נוחה. ויש לפרש עוד **רגעי ארץ**: הדשנים והשאננים שהם במרגוע ונחת. ופרוש **ועל**: כמו ועם; וכן: ויבאו האנשים על הנשים (שמות לה כב). ופרושו: אלו החנפים והלועגים עם אלה הדשנים והשאננים הרשעים **יחשבון דברי מרמות** עלי; והם בנחת ואני בגולה ובצרה.
 
 footnotes:
 ¹ (במקרא?); ואלה הם דברי המסרת: ד' פתחין באתנחתא; ופתחי"ן בלשון בעלי המסרת והבאים אחריהם מאות בשנים, הם: סגולי"ם.
@@ -12388,7 +12388,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:22:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:22:1)
 
 
-**ראיתה יהוה אל תחרש אל**תשתוק לצעקתי ו**אל** תעשה עצמך כ**חרש**, אלא ענני והושיעני כי אתה **ראיתה**לעגם ודבורם עלי.
+**ראיתה יהוה אל תחרש אל** תשתוק לצעקתי ו**אל** תעשה עצמך כ**חרש**, אלא ענני והושיעני כי אתה **ראיתה** לעגם ודבורם עלי.
 
 
 ###### Radak on Psalms 35:22:2
@@ -12407,7 +12407,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:23:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:23:1)
 
 
-**העירה והקיצה למשפטי אלהי ואדני לריבי:**כפל ענין במלות שונות לחזק. רצונו לומר: שלא תהיה כישן עוד, וקח **משפטי** ו**ריבי**מהם, כי אתה **אלהי**, ואין לי שופט אחר, שאתה **אדני**, והאדון ידרוש משפט עבדו.
+**העירה והקיצה למשפטי אלהי ואדני לריבי:** כפל ענין במלות שונות לחזק. רצונו לומר: שלא תהיה כישן עוד, וקח **משפטי** ו**ריבי** מהם, כי אתה **אלהי**, ואין לי שופט אחר, שאתה **אדני**, והאדון ידרוש משפט עבדו.
 
 
 
@@ -12418,7 +12418,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:24:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:24:1)
 
 
-**שפטני כצדקך יהוה אלהי**קח **משפטי**מהם ב**צדק**ת**ך** ובישרך, כי אתה יודע כי אתי האמת ועמם העול והחמס.
+**שפטני כצדקך יהוה אלהי** קח **משפטי** מהם ב**צדק**ת**ך** ובישרך, כי אתה יודע כי אתי האמת ועמם העול והחמס.
 
 
 ###### Radak on Psalms 35:24:2
@@ -12426,7 +12426,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:24:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:24:2)
 
 
-**ואל ישמחו לי: אל ישמחו**עוד **לי.**
+**ואל ישמחו לי: אל ישמחו** עוד **לי.**
 
 
 
@@ -12437,7 +12437,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:25:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:25:1)
 
 
-**אל יאמרו בלבם**אפילו **בלבם**לא יוכלו לשמוח עלי ול**אמר**
+**אל יאמרו בלבם** אפילו **בלבם** לא יוכלו לשמוח עלי ול**אמר**
 
 
 ###### Radak on Psalms 35:25:2
@@ -12445,7 +12445,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:25:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:25:2)
 
 
-**האח נפשנו**כלומר שמחנו **נפשנו**.
+**האח נפשנו** כלומר שמחנו **נפשנו**.
 
 
 ###### Radak on Psalms 35:25:3
@@ -12453,7 +12453,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:25:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:25:3)
 
 
-**אל יאמרו**ולא **יאמרו**, כמו שאומרים עתה:
+**אל יאמרו** ולא **יאמרו**, כמו שאומרים עתה:
 
 
 ###### Radak on Psalms 35:25:4
@@ -12472,7 +12472,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:26:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:26:1)
 
 
-**יבשו ויחפרו יחדו שמחי רעתי ילבשו בשת וכלמה יבשו ויחפרו**הכפל לחזק. ואמר: כמו שנאספו יחד עלי לשמוח כך **יבשו יחדו** מתקותם
+**יבשו ויחפרו יחדו שמחי רעתי ילבשו בשת וכלמה יבשו ויחפרו** הכפל לחזק. ואמר: כמו שנאספו יחד עלי לשמוח כך **יבשו יחדו** מתקותם
 
 
 ###### Radak on Psalms 35:26:2
@@ -12480,7 +12480,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:26:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:26:2)
 
 
-**המגדילים עלי:** **פיהם**, כמו שאמר: **וירחיבו עלי פיהם.**
+**המגדילים עלי: פיהם**, כמו שאמר: **וירחיבו עלי פיהם.**
 
 
 
@@ -12491,7 +12491,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:27:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:27:1)
 
 
-**ירנו וישמחו חפצי צדקי** הם **יבשו ויחפרו**שהם **שמחי רעתי**; ו**חפצי צדקי ירנו וישמחו**. ופרוש **צדקי**: ישרי, ומה שראוי לי.
+**ירנו וישמחו חפצי צדקי** הם **יבשו ויחפרו** שהם **שמחי רעתי**; ו**חפצי צדקי ירנו וישמחו**. ופרוש **צדקי**: ישרי, ומה שראוי לי.
 
 
 ###### Radak on Psalms 35:27:2
@@ -12499,7 +12499,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:27:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:27:2)
 
 
-**ויאמרו תמיד**הם ישבחו **תמיד**האל עלי **ויאמרו:**
+**ויאמרו תמיד** הם ישבחו **תמיד** האל עלי **ויאמרו:**
 
 
 ###### Radak on Psalms 35:27:3
@@ -12507,7 +12507,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:27:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/35:27:3)
 
 
-**יגדל יהוה החפץ שלום עבדו:** הוא דוד שרצה ב**שלומו**והצילהו משונאיו.
+**יגדל יהוה החפץ שלום עבדו:** הוא דוד שרצה ב**שלומו** והצילהו משונאיו.
 
 
 
@@ -12540,7 +12540,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:1:1)
 
 
-**למנצח לעבד יהוה לדוד:**לפי שמדבר ברשע שדעתו שאין לו אדון שיענישהו על הרע שעושה, לפיכך אמר: **לעבד יי'**, כי הוא עצת רשעים רחקה מנו, והוא **עבד יי'**באמת, ויודע שיש לו אדון גומל האדם על הטוב והרע.
+**למנצח לעבד יהוה לדוד:** לפי שמדבר ברשע שדעתו שאין לו אדון שיענישהו על הרע שעושה, לפיכך אמר: **לעבד יי'**, כי הוא עצת רשעים רחקה מנו, והוא **עבד יי'** באמת, ויודע שיש לו אדון גומל האדם על הטוב והרע.
 
 
 
@@ -12559,7 +12559,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:2:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:2:2)
 
 
-**אין פחד אלהים לנגד עיניו:**כלומר **אין** דבר **לנגד עיניך** שה**פחד** ממנו.
+**אין פחד אלהים לנגד עיניו:** כלומר **אין** דבר **לנגד עיניך** שה**פחד** ממנו.
 
 
 
@@ -12570,7 +12570,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:3:1)
 
 
-**כי החליק אליו בעיניו** מ**חליק אליו בעיניו**ומיפה לו המעשה.
+**כי החליק אליו בעיניו** מ**חליק אליו בעיניו** ומיפה לו המעשה.
 
 
 ###### Radak on Psalms 36:3:2
@@ -12578,7 +12578,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:3:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:3:2)
 
 
-**למצא עונו למצא**יפתנו לחפש המעשה הרע עד שימצאנו, כמו: לך מצא את החצים (שמואל א כ כא).
+**למצא עונו למצא** יפתנו לחפש המעשה הרע עד שימצאנו, כמו: לך מצא את החצים (שמואל א כ כא).
 
 
 ###### Radak on Psalms 36:3:3
@@ -12586,7 +12586,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:3:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:3:3)
 
 
-**לשנא:** מרוב התמדתו יקוץ בעברה וישנאנה. ויש לומר: יפתנו **למצא עונו לשנא**להפך, והוא הדרך הטוב. וכן: כי את יי' עזבו לשמר (הושע ד י), שפרושו: לשמר דרכי אלהים אחרים. ובדרש (שוחר טוב בשנוים): הרשעים מסתכלים בעיניהם, ומחפשים בידיהם, ומהרהרים בלבם **למצא** איזה **עון** שהקדוש, ברוך הוא **ש**ו**נא**, שיעשוהו. וכן הוא אומר (דברים יב לא): כי כל תועבת יי' אשר שנא עשו לאלהיהם.
+**לשנא:** מרוב התמדתו יקוץ בעברה וישנאנה. ויש לומר: יפתנו **למצא עונו לשנא** להפך, והוא הדרך הטוב. וכן: כי את יי' עזבו לשמר (הושע ד י), שפרושו: לשמר דרכי אלהים אחרים. ובדרש (שוחר טוב בשנוים): הרשעים מסתכלים בעיניהם, ומחפשים בידיהם, ומהרהרים בלבם **למצא** איזה **עון** שהקדוש, ברוך הוא **ש**ו**נא**, שיעשוהו. וכן הוא אומר (דברים יב לא): כי כל תועבת יי' אשר שנא עשו לאלהיהם.
 
 
 
@@ -12605,7 +12605,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:4:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:4:2)
 
 
-**חדל להשכיל** לקחת מוסר **להשכיל**לבו.
+**חדל להשכיל** לקחת מוסר **להשכיל** לבו.
 
 
 ###### Radak on Psalms 36:4:3
@@ -12632,7 +12632,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:5:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:5:2)
 
 
-**יתיצב על דרך לא טוב**לעשות **רע.** ואמר: **לא טוב** כדרך הלשון, כמו: אשר לא טהרה (בראשית ז ב). כי לא טהור (שמואל א כ כו): וכן: ההלכים הדרך לא טוב (ישעיהו סה ב) ואשר לא טוב עשה בתוך עמיו (יחזקאל יחי ח). ומאזני מרמה לא טוב (משלי כ כג); והדומים להם; או אמר כן כדי שלא יאמר **רע** שני פעמים סמוכים. או פרושו: כי אין בדרכו בשום צד טוב, כי כלו **רע**.
+**יתיצב על דרך לא טוב** לעשות **רע.** ואמר: **לא טוב** כדרך הלשון, כמו: אשר לא טהרה (בראשית ז ב). כי לא טהור (שמואל א כ כו): וכן: ההלכים הדרך לא טוב (ישעיהו סה ב) ואשר לא טוב עשה בתוך עמיו (יחזקאל יחי ח). ומאזני מרמה לא טוב (משלי כ כג); והדומים להם; או אמר כן כדי שלא יאמר **רע** שני פעמים סמוכים. או פרושו: כי אין בדרכו בשום צד טוב, כי כלו **רע**.
 
 
 ###### Radak on Psalms 36:5:3
@@ -12667,7 +12667,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:6:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:6:3)
 
 
-**אמונתך עד שחקים:** כי **חסד** האל, יתברך, גדול **עד**ל**שמים** וכן **אמונתו** כי **שמים** ו**שחקים** אחד הוא. וכן מנהג הלשון לשנות המלות במקום שיבא הכפל. וכן אמר בפסוק אחר בהגדילו החסד והאמת (תהלים נז יא): כי גדל עד שמים חסדך, ועד שחקים אמתך. ובהפליגו יותר אמר (שם קח ה): כי גדול מעל שמים חסדך. ופרוש **עד שחקים**: כמו מן הארץ עד לשמים. וכן אמר (שם קג יא): כי כגבה שמים על הארץ גבר חסדו על יראיו.
+**אמונתך עד שחקים:** כי **חסד** האל, יתברך, גדול **עד** ל**שמים** וכן **אמונתו** כי **שמים** ו**שחקים** אחד הוא. וכן מנהג הלשון לשנות המלות במקום שיבא הכפל. וכן אמר בפסוק אחר בהגדילו החסד והאמת (תהלים נז יא): כי גדל עד שמים חסדך, ועד שחקים אמתך. ובהפליגו יותר אמר (שם קח ה): כי גדול מעל שמים חסדך. ופרוש **עד שחקים**: כמו מן הארץ עד לשמים. וכן אמר (שם קג יא): כי כגבה שמים על הארץ גבר חסדו על יראיו.
 
 
 
@@ -12678,7 +12678,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:7:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:7:1)
 
 
-**צדקתך כהררי אל כהררי אל**ההרים הגבוהים. וכן מנהג הלשון כשרוצה להגדיל הדבר סומך אותו אל האל, כמו עיר גדולה לאלהים (יונה ג ג); ותהי לחרדת אלהים (שמואל א יד טו); מאפליה (ירמיהו ב לא); שלהבתיה (שיר ח ו); וענפיה ארזי אל (תהלים פ יא). ואמר: **צדקתך כהררי אל** לפי שאמר: **יי' בהשמים חסדך**. אמר: אף על פי ש**חסדך** גדול לכל לטובים ולרעים אתה מבדיל ביניהם בעת אשר תראה ותגדיל **צדקתך** לטובים **כהררי**ם הגבהים והגדולים כן גדולה **צדקתך** לטובים.
+**צדקתך כהררי אל כהררי אל** ההרים הגבוהים. וכן מנהג הלשון כשרוצה להגדיל הדבר סומך אותו אל האל, כמו עיר גדולה לאלהים (יונה ג ג); ותהי לחרדת אלהים (שמואל א יד טו); מאפליה (ירמיהו ב לא); שלהבתיה (שיר ח ו); וענפיה ארזי אל (תהלים פ יא). ואמר: **צדקתך כהררי אל** לפי שאמר: **יי' בהשמים חסדך**. אמר: אף על פי ש**חסדך** גדול לכל לטובים ולרעים אתה מבדיל ביניהם בעת אשר תראה ותגדיל **צדקתך** לטובים **כהררי**ם הגבהים והגדולים כן גדולה **צדקתך** לטובים.
 
 
 ###### Radak on Psalms 36:7:2
@@ -12686,7 +12686,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:7:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:7:2)
 
 
-**משפטיך תהום רבה**ותגדיל **משפטיך** לרשעים כשתראה עת שתביאם ב**משפטי**ם תשקיעם עד **תהום רבה**שלא יצאו משם לעולם. המשיל הטובה ל**הרי**ם שהוא מקום המשגב והמפלט מן האויב, כן טובת האל, יתברך, וישועתו, כמו שאמר (משלי יח י): מגדל עז שם יי'; סלעי ומצ(ו)דתי (שמואל ב כב ב; מזמור יח ג); העמדתי להררי עז (שם ל ח): עד שלא יוכלו בני אדם להסירה מן הטובים ולגזלה מהם. והמשיל הרעה ל**תהום רבה** שהוא מקום האבדון שלא ינצל אדם ממנו כמו שאמר (שם סט ב ג): כי באו מים עד נפש; טבעתי ביון מצולה ואין מעמד באתי במעמקי מים. ואמר:
+**משפטיך תהום רבה** ותגדיל **משפטיך** לרשעים כשתראה עת שתביאם ב**משפטי**ם תשקיעם עד **תהום רבה** שלא יצאו משם לעולם. המשיל הטובה ל**הרי**ם שהוא מקום המשגב והמפלט מן האויב, כן טובת האל, יתברך, וישועתו, כמו שאמר (משלי יח י): מגדל עז שם יי'; סלעי ומצ(ו)דתי (שמואל ב כב ב; מזמור יח ג); העמדתי להררי עז (שם ל ח): עד שלא יוכלו בני אדם להסירה מן הטובים ולגזלה מהם. והמשיל הרעה ל**תהום רבה** שהוא מקום האבדון שלא ינצל אדם ממנו כמו שאמר (שם סט ב ג): כי באו מים עד נפש; טבעתי ביון מצולה ואין מעמד באתי במעמקי מים. ואמר:
 
 
 ###### Radak on Psalms 36:7:3
@@ -12708,7 +12708,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:8:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:8:1)
 
 
-**מה יקר חסדך אלהים** אמר: החסד שתשוה בו לפעמים הטובים והרעים הוא בעולם הזה אבל בחסד העולם הבא לא יהיה לרעים חלק בו אלא כלו לטובים. וה**חסד** ההוא **יקר** ונכבד מחסד העולם הזה, שהוא טוב עובר; ואותו ה**חסד** הוא הטוב הקים והנצחי. וזהו שאמר: **מה יקר חסדך**. ומלת **מה**היא להגדלה כמו: מה רב טובך אשר צפנת ליראיך (תהלים לא כ). לחסד העולם הזה אמר (תהלים נז יא): עד שמים חסדך; אבל חסד העולם הבא אין לו שיעור, כמו שאמר הנביא (ישעיהו סד ג): עין לא ראתה אלהים זולתך.
+**מה יקר חסדך אלהים** אמר: החסד שתשוה בו לפעמים הטובים והרעים הוא בעולם הזה אבל בחסד העולם הבא לא יהיה לרעים חלק בו אלא כלו לטובים. וה**חסד** ההוא **יקר** ונכבד מחסד העולם הזה, שהוא טוב עובר; ואותו ה**חסד** הוא הטוב הקים והנצחי. וזהו שאמר: **מה יקר חסדך**. ומלת **מה** היא להגדלה כמו: מה רב טובך אשר צפנת ליראיך (תהלים לא כ). לחסד העולם הזה אמר (תהלים נז יא): עד שמים חסדך; אבל חסד העולם הבא אין לו שיעור, כמו שאמר הנביא (ישעיהו סד ג): עין לא ראתה אלהים זולתך.
 
 
 ###### Radak on Psalms 36:8:2
@@ -12776,7 +12776,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:12:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:12:1)
 
 
-**אל תבואני אל תבוא**לי; וכן תבואהו שואה (תהלים לה ח): תבוא לו. בקש: לא **תבוא** לי
+**אל תבואני אל תבוא** לי; וכן תבואהו שואה (תהלים לה ח): תבוא לו. בקש: לא **תבוא** לי
 
 
 ###### Radak on Psalms 36:12:2
@@ -12784,7 +12784,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:12:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:12:2)
 
 
-**רגל גאוה רגל**האויבים הבאים ב**גאוה** לטרדני במלחמה, ולא אהיה פנוי לעבודת האל.
+**רגל גאוה רגל** האויבים הבאים ב**גאוה** לטרדני במלחמה, ולא אהיה פנוי לעבודת האל.
 
 
 ###### Radak on Psalms 36:12:3
@@ -12792,7 +12792,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:12:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:12:3)
 
 
-**ויד רשעים אל תנדני:**ממקומי שאני מתבודד בו לדעת דרכיך. וזכר ה**רגל**וה**יד**, כי היו באים ב**רגל**ם ונלחמים ב**יד**ם.
+**ויד רשעים אל תנדני:** ממקומי שאני מתבודד בו לדעת דרכיך. וזכר ה**רגל** וה**יד**, כי היו באים ב**רגל**ם ונלחמים ב**יד**ם.
 
 
 
@@ -12803,7 +12803,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:13:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:13:1)
 
 
-**שם נפלו פעלי און נפלו**עבר במקום עתיד כמנהג הנבואות ודברי רוח הקדש; ופרושו: במקומם י**פלו**, שלא יהיה להם כח לבוא בארצנו ולהלחם עלינו.
+**שם נפלו פעלי און נפלו** עבר במקום עתיד כמנהג הנבואות ודברי רוח הקדש; ופרושו: במקומם י**פלו**, שלא יהיה להם כח לבוא בארצנו ולהלחם עלינו.
 
 
 ###### Radak on Psalms 36:13:2
@@ -12811,7 +12811,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:13:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/36:13:2)
 
 
-**דחו ולא יכלו קום:**תהיה להם **דח**יה ונפילה ש**לא** תהיה להם ת**קומ**ה ממנה עוד, הפך הצדיק שנאמר בו (משלי כד טז): כי שבע יפול צדיק וקם. ומלת **דחו** מלרע הרבי"ע בחי"ת והוא מבנין שלא נזכר שם פועלו מהדגוש; והוא על משקל כלו תפלות דוד (תהלים עב כ), אלא שאין החי"ת בדגש.
+**דחו ולא יכלו קום:** תהיה להם **דח**יה ונפילה ש**לא** תהיה להם ת**קומ**ה ממנה עוד, הפך הצדיק שנאמר בו (משלי כד טז): כי שבע יפול צדיק וקם. ומלת **דחו** מלרע הרבי"ע בחי"ת והוא מבנין שלא נזכר שם פועלו מהדגוש; והוא על משקל כלו תפלות דוד (תהלים עב כ), אלא שאין החי"ת בדגש.
 
 
 
@@ -12825,7 +12825,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:1:1)
 
 
-**לדוד אל תתחר במרעים**לכל השומע מוסרו אמר: **אל תתחר**. ולפי שזכר מחשבת הרשעים ומעשיהם אמר שלא יפותה אדם להם בראותו הצלחתם כי לא תעמוד כי אחריתם לרע. **אל תתחר** רצונו לומר **אל**תתערב. והוא בשקל תפעל, ושרשו תחר ¹ מענין ואיך תתחרה את הסוסים (ירמיהו יב ה); ולא מבנינו.
+**לדוד אל תתחר במרעים** לכל השומע מוסרו אמר: **אל תתחר**. ולפי שזכר מחשבת הרשעים ומעשיהם אמר שלא יפותה אדם להם בראותו הצלחתם כי לא תעמוד כי אחריתם לרע. **אל תתחר** רצונו לומר **אל** תתערב. והוא בשקל תפעל, ושרשו תחר ¹ מענין ואיך תתחרה את הסוסים (ירמיהו יב ה); ולא מבנינו.
 
 footnotes:
 ¹ ראה ספר השרשים לרבנו בשרש חרה.
@@ -12847,7 +12847,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:2:1)
 
 
-**כי כחציר מהרה ימלו ימלו**יכרתו; והוא מן הקל ושרשו נמל, והוא פעל עומד. וכן: ימל קצירו (איוב יח טז).
+**כי כחציר מהרה ימלו ימלו** יכרתו; והוא מן הקל ושרשו נמל, והוא פעל עומד. וכן: ימל קצירו (איוב יח טז).
 
 
 ###### Radak on Psalms 37:2:2
@@ -12855,7 +12855,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:2:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:2:2)
 
 
-**וכירק דשא יבולון: ירק**סמוך ל**דשא**; וכן: ירק עשב לאכלה (בראשית א ל). כילא יאכלו הבהמות העקר שבדשא ועשב, אלא הצומח מעל הארץ והוא הירוק והלח שבו. והוא היבש והוא הנובל במהרה; והעקר נשאר בארץ ויצמח אחר זה. והדבר הכלה במהרה נמשל כירוק שבו, כי העקר נשאר ימים רבים.
+**וכירק דשא יבולון: ירק** סמוך ל**דשא**; וכן: ירק עשב לאכלה (בראשית א ל). כילא יאכלו הבהמות העקר שבדשא ועשב, אלא הצומח מעל הארץ והוא הירוק והלח שבו. והוא היבש והוא הנובל במהרה; והעקר נשאר בארץ ויצמח אחר זה. והדבר הכלה במהרה נמשל כירוק שבו, כי העקר נשאר ימים רבים.
 
 
 
@@ -12866,7 +12866,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:3:1)
 
 
-**בטח ביהוה ועשה טוב שכן ארץ ורעה אמונה:**פרושו הפוך: **עשה טוב**ו**בטח ביי', ורעה אמונה**ו**שכן ארץ**: כי הגמול אחר מעשה הטוב. ויש לפרש כל הפוסק במעשה הטוב: אמר בפסוק הזה שלש תכונות האדם בטוב וברע והם הלב והיד והפה, **בטח ביי'** היא עבודת הלב שי**בטח ביי'**בכל לבו ויבין כי הוא העוזר והמכשיל, לא כ**מרעים עשי עולה** שאין בוטחים כי אם בעשרם ובכחם, כמו שהקדים במזמור שקדם (פסוק ב): אין פחד אלהים לנגד עיניו. **ועשה טוב:** הוא מעשה היד שיתן צדקה ויעשה מצות האל. **שכן ארץ ורעה אמונה:** בכל מקום שתשכון תלמד לרבים לעבוד את יי' כמו שעשה אברהם, שנאמר (בראשית יג ד): ויקרא שם אברם בשם יי'. היה מלמד לרבים דרך יי'. והמלמד בני אדם רעה אותם כמו שאמר (ירמיהו ג טו): ורעו אתכם דעה והשכיל; וכמו שאמר (משלי י כא): שפתי צדיק ירעו רבים. וזה עקר עבודת האל בפה. כי מה שצריך לעצמו בעבודת האל, יתברך, בפה כמו: יחוד השם והתפלות והתשבחות עקרם הוא הלב. ואפילו לא יוציאם בפיו יצא ידי חובתו; אבל למוד אחרים לא יתכן זולתי בפה. וא"ו **ורעה אמונה** כוא"ו וישא אברהם את עיניו (בראשית כב ד יג).
+**בטח ביהוה ועשה טוב שכן ארץ ורעה אמונה:** פרושו הפוך: **עשה טוב** ו**בטח ביי', ורעה אמונה** ו**שכן ארץ**: כי הגמול אחר מעשה הטוב. ויש לפרש כל הפוסק במעשה הטוב: אמר בפסוק הזה שלש תכונות האדם בטוב וברע והם הלב והיד והפה, **בטח ביי'** היא עבודת הלב שי**בטח ביי'** בכל לבו ויבין כי הוא העוזר והמכשיל, לא כ**מרעים עשי עולה** שאין בוטחים כי אם בעשרם ובכחם, כמו שהקדים במזמור שקדם (פסוק ב): אין פחד אלהים לנגד עיניו. **ועשה טוב:** הוא מעשה היד שיתן צדקה ויעשה מצות האל. **שכן ארץ ורעה אמונה:** בכל מקום שתשכון תלמד לרבים לעבוד את יי' כמו שעשה אברהם, שנאמר (בראשית יג ד): ויקרא שם אברם בשם יי'. היה מלמד לרבים דרך יי'. והמלמד בני אדם רעה אותם כמו שאמר (ירמיהו ג טו): ורעו אתכם דעה והשכיל; וכמו שאמר (משלי י כא): שפתי צדיק ירעו רבים. וזה עקר עבודת האל בפה. כי מה שצריך לעצמו בעבודת האל, יתברך, בפה כמו: יחוד השם והתפלות והתשבחות עקרם הוא הלב. ואפילו לא יוציאם בפיו יצא ידי חובתו; אבל למוד אחרים לא יתכן זולתי בפה. וא"ו **ורעה אמונה** כוא"ו וישא אברהם את עיניו (בראשית כב ד יג).
 
 
 
@@ -12896,7 +12896,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:5:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:5:2)
 
 
-**ובטח עליו**ולא **על**אחר
+**ובטח עליו** ולא **על** אחר
 
 
 ###### Radak on Psalms 37:5:3
@@ -12904,7 +12904,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:5:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:5:3)
 
 
-**והוא יעשה:** כי **הוא יעשה**וישלים הכל.
+**והוא יעשה:** כי **הוא יעשה** וישלים הכל.
 
 
 
@@ -12915,7 +12915,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:6:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:6:1)
 
 
-**והוציא כאור צדקך**יגלה לעולם **צדקך**כמו שה**אור** גלוי לעולם.
+**והוציא כאור צדקך** יגלה לעולם **צדקך** כמו שה**אור** גלוי לעולם.
 
 
 ###### Radak on Psalms 37:6:2
@@ -12934,7 +12934,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:7:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:7:1)
 
 
-**דום ליהוה**כמו: הוחיל **ליי'**; וכן: דמו עד הגיענו אליכם (שמואל א יד ט), וכן:
+**דום ליהוה** כמו: הוחיל **ליי'**; וכן: דמו עד הגיענו אליכם (שמואל א יד ט), וכן:
 
 
 ###### Radak on Psalms 37:7:2
@@ -12985,7 +12985,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:8:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:8:3)
 
 
-**אל תתחר אך להרע: אל**תתערב עם הרשעים **להרע** מעשך כמו ה**מרעים** בעבור שתראה הצלחתם. וטעם **אך** כאלו אמר עשה מה שתעשה; ומה שאמרתי: **אך** אל תתערב במעשה הרעה. וכן (במדבר יד ט): אך ביי' אל תמרדו.
+**אל תתחר אך להרע: אל** תתערב עם הרשעים **להרע** מעשך כמו ה**מרעים** בעבור שתראה הצלחתם. וטעם **אך** כאלו אמר עשה מה שתעשה; ומה שאמרתי: **אך** אל תתערב במעשה הרעה. וכן (במדבר יד ט): אך ביי' אל תמרדו.
 
 
 
@@ -13004,7 +13004,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:9:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:9:2)
 
 
-**וקוי יהוה**אך **קוי**השם יעמדו אחריהם.
+**וקוי יהוה** אך **קוי** השם יעמדו אחריהם.
 
 
 ###### Radak on Psalms 37:9:3
@@ -13012,7 +13012,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:9:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:9:3)
 
 
-**המה יירשו ארץ:** כענין: יכין וצדיק ילבש (איוב כז יז). ומלת: **וקוי** בהנעת הוא"ו שהיא עי"ן הפעל מן קוה, והיו"ד סמן הרבים; אבל **וקוי יי'**יחליפו כח (ישעיהו מ לא) בהנעת היו"ד שהיא במקום עי"ן הפעל והוא"ו למשוך כוא"ו שומרי, ויו"ד הרבים נפלה מהמכתב ¹.
+**המה יירשו ארץ:** כענין: יכין וצדיק ילבש (איוב כז יז). ומלת: **וקוי** בהנעת הוא"ו שהיא עי"ן הפעל מן קוה, והיו"ד סמן הרבים; אבל **וקוי יי'** יחליפו כח (ישעיהו מ לא) בהנעת היו"ד שהיא במקום עי"ן הפעל והוא"ו למשוך כוא"ו שומרי, ויו"ד הרבים נפלה מהמכתב ¹.
 
 footnotes:
 ¹ עין הספר השרשים לרבנו במקומו.
@@ -13034,7 +13034,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:10:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:10:2)
 
 
-**והתבוננת על מקומו ואיננו:**כשת**תבונן על מקומו איננו**, כלומר שת**תבונן** היטב אם נשאר לו שורש ועקר לא תמצא לו כי הכל הלך.
+**והתבוננת על מקומו ואיננו:** כשת**תבונן על מקומו איננו**, כלומר שת**תבונן** היטב אם נשאר לו שורש ועקר לא תמצא לו כי הכל הלך.
 
 
 
@@ -13045,7 +13045,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:11:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:11:1)
 
 
-**וענוים יירשו ארץ** **וענוים** שהיו בשפלות בפני ה**רשע**ים באבוד **רשע**ים הם **יירשו ארץ.**
+**וענוים יירשו ארץ וענוים** שהיו בשפלות בפני ה**רשע**ים באבוד **רשע**ים הם **יירשו ארץ.**
 
 
 ###### Radak on Psalms 37:11:2
@@ -13053,7 +13053,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:11:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:11:2)
 
 
-**והתענגו על רב שלום:**כי באבוד ה**רשע**ים **שלום** ושמחה בעולם, כמו שנאמר (משלי יא י): ובאבד רשעים רנה.
+**והתענגו על רב שלום:** כי באבוד ה**רשע**ים **שלום** ושמחה בעולם, כמו שנאמר (משלי יא י): ובאבד רשעים רנה.
 
 
 
@@ -13072,7 +13072,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:12:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:12:2)
 
 
-**רשע**לעשות רעות
+**רשע** לעשות רעות
 
 
 ###### Radak on Psalms 37:12:3
@@ -13080,7 +13080,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:12:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:12:3)
 
 
-**לצדיק וחרק עליו שניו:**וכשיראה שיכול לעשות לו **חרק עליו שניו**, כלומר כשיכול לומר לו: מצאתיך!
+**לצדיק וחרק עליו שניו:** וכשיראה שיכול לעשות לו **חרק עליו שניו**, כלומר כשיכול לומר לו: מצאתיך!
 
 
 
@@ -13099,7 +13099,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:13:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:13:2)
 
 
-**כי ראה כי יבא יומו:** כי בהתגאות ה**רשע** על ה**צדיק** אז **יבא**לו שכרו ושברו.
+**כי ראה כי יבא יומו:** כי בהתגאות ה**רשע** על ה**צדיק** אז **יבא** לו שכרו ושברו.
 
 
 
@@ -13235,7 +13235,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:21:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:21:2)
 
 
-**וצדיק חונן ונותן:** וה**צדיק** בהפך, כי **חונן** לבני אדם **ונותן**להם משלו, ואין צריך לומר כי מה ש**ילוה ישלם**. ופרוש **חונן ונותן** כמו (איוב יט כא): חנני חנני אתם רעי; אשר חנן אלהים (בראשית לג ה). וכפל המתן במלות שונות להרבות המתן שנותן פעם אחר פעם כמה ענינים. או פרוש **חונן**: מרחם. ואמר: כי הצדיק יש בו שתי מדות האלה הטובות: הרחמים והנדיבות.
+**וצדיק חונן ונותן:** וה**צדיק** בהפך, כי **חונן** לבני אדם **ונותן** להם משלו, ואין צריך לומר כי מה ש**ילוה ישלם**. ופרוש **חונן ונותן** כמו (איוב יט כא): חנני חנני אתם רעי; אשר חנן אלהים (בראשית לג ה). וכפל המתן במלות שונות להרבות המתן שנותן פעם אחר פעם כמה ענינים. או פרוש **חונן**: מרחם. ואמר: כי הצדיק יש בו שתי מדות האלה הטובות: הרחמים והנדיבות.
 
 
 
@@ -13262,7 +13262,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:22:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:22:3)
 
 
-**ומקלליו**והם **רשע**ים שעינם צרה, ואפילו מה ש**לו**ו **לא ישלמ**ו
+**ומקלליו** והם **רשע**ים שעינם צרה, ואפילו מה ש**לו**ו **לא ישלמ**ו
 
 
 ###### Radak on Psalms 37:22:4
@@ -13300,7 +13300,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:24:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:24:2)
 
 
-**לא יוטל**לגמרי כלומר **לא**ישלך לארץ,
+**לא יוטל** לגמרי כלומר **לא** ישלך לארץ,
 
 
 ###### Radak on Psalms 37:24:3
@@ -13343,7 +13343,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:25:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:25:4)
 
 
-**צדיק נעזב**לגמרי
+**צדיק נעזב** לגמרי
 
 
 ###### Radak on Psalms 37:25:5
@@ -13351,7 +13351,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:25:5](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:25:5)
 
 
-**וזרעו מבקש לחם: ולא זרעו**שי**בקש לחם** על הפתחים. **וזרעו** הבנים הקטנים שהניח אחריו לא י**עזב**ם האל, יתברך, בזכותו, אף על פי שיבא לו חסרון לא יבא לו חסרון רע כמו שיבא לרשע. ו**נעזב** הוא שיחסר לו לחם ושמלה. וכך בקש יעקב אבינו (בראשית כח כ): ונתן לי לחם לאכל ובגד ללבש, כלומר כדי חיותי לבד. ואמר לו האל, יתברך, (שם טו): כי לא אעזבך; נראה כי מי שחסר אלה נקרא **נעזב**.
+**וזרעו מבקש לחם: ולא זרעו** שי**בקש לחם** על הפתחים. **וזרעו** הבנים הקטנים שהניח אחריו לא י**עזב**ם האל, יתברך, בזכותו, אף על פי שיבא לו חסרון לא יבא לו חסרון רע כמו שיבא לרשע. ו**נעזב** הוא שיחסר לו לחם ושמלה. וכך בקש יעקב אבינו (בראשית כח כ): ונתן לי לחם לאכל ובגד ללבש, כלומר כדי חיותי לבד. ואמר לו האל, יתברך, (שם טו): כי לא אעזבך; נראה כי מי שחסר אלה נקרא **נעזב**.
 
 
 
@@ -13362,7 +13362,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:26:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:26:1)
 
 
-**כל היום**רוצה לומר: **כל הימ**ים; וכן: אותך קויתי כל היום (תהלים כה ה). כלומר: אפילו בעת דחקו הוא
+**כל היום** רוצה לומר: **כל הימ**ים; וכן: אותך קויתי כל היום (תהלים כה ה). כלומר: אפילו בעת דחקו הוא
 
 
 ###### Radak on Psalms 37:26:2
@@ -13405,7 +13405,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:27:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:27:2)
 
 
-**ושכן לעולם:** ובזה ת**שכ**ו**ן** **לעולם** כלומר: ת**שכ**ו**ן**בטח או פרושו בלא חסרון מלת בטח; כי האדם אשר הוא ב**רע** לא ישקוט ולא ינוח **לעולם** וינוד הנה והנה. ובכלל **סור מרע:** כל המצות לא תעשה; ובכלל **ועשה טוב**: כל מצות עשה: שאף על פי שי**סור** מדרך ה**רע** לא יהיה שלם אם לא **יעשה טוב** כמו שפרשנו בפסוק כי אם בתורת יי' חפצו (שם א ב). **ושכן** כמו ת**שכ**ו**ן**, כמו עלה... ומת (דברים לב מט נ).
+**ושכן לעולם:** ובזה ת**שכ**ו**ן לעולם** כלומר: ת**שכ**ו**ן** בטח או פרושו בלא חסרון מלת בטח; כי האדם אשר הוא ב**רע** לא ישקוט ולא ינוח **לעולם** וינוד הנה והנה. ובכלל **סור מרע:** כל המצות לא תעשה; ובכלל **ועשה טוב**: כל מצות עשה: שאף על פי שי**סור** מדרך ה**רע** לא יהיה שלם אם לא **יעשה טוב** כמו שפרשנו בפסוק כי אם בתורת יי' חפצו (שם א ב). **ושכן** כמו ת**שכ**ו**ן**, כמו עלה... ומת (דברים לב מט נ).
 
 
 
@@ -13416,7 +13416,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:28:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:28:1)
 
 
-**כי יהוה אהב משפט**וה**משפט** הוא מעשה היושר.
+**כי יהוה אהב משפט** וה**משפט** הוא מעשה היושר.
 
 
 ###### Radak on Psalms 37:28:2
@@ -13432,7 +13432,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:28:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:28:3)
 
 
-**לעולם נשמרו**כלומר לא יסלק שמירתו מהם, אלא דבקה בהם שמירתו תמיד;
+**לעולם נשמרו** כלומר לא יסלק שמירתו מהם, אלא דבקה בהם שמירתו תמיד;
 
 
 ###### Radak on Psalms 37:28:4
@@ -13440,7 +13440,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:28:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:28:4)
 
 
-**וזרע רשעים**ולא כן **זרע רשעים**, כי הוא
+**וזרע רשעים** ולא כן **זרע רשעים**, כי הוא
 
 
 ###### Radak on Psalms 37:28:5
@@ -13448,7 +13448,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:28:5](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:28:5)
 
 
-**נכרת:** בבא יומו. ואמר **זרע**כי בה**כרת**ם **יכרת זרע**ם עמהם. ואמר: **חסידיו**אחר שאמר **משפט**, וה**חסד** גדול מה**משפט** כי הוא לפנים משורת הדין? לפי שכשירגיל אדם את עצמו במעשה היושר וה**משפט** לא יטה מקו האמת, ועל כל פנים יבא למדת החסידות, שהיא גמילות הטובה אף למי שלא נתחייב לו.
+**נכרת:** בבא יומו. ואמר **זרע** כי בה**כרת**ם **יכרת זרע**ם עמהם. ואמר: **חסידיו** אחר שאמר **משפט**, וה**חסד** גדול מה**משפט** כי הוא לפנים משורת הדין? לפי שכשירגיל אדם את עצמו במעשה היושר וה**משפט** לא יטה מקו האמת, ועל כל פנים יבא למדת החסידות, שהיא גמילות הטובה אף למי שלא נתחייב לו.
 
 
 
@@ -13467,7 +13467,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:29:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:29:2)
 
 
-**וישכנו לעד עליה:**כפל לחזק שיהיה קיום והעמדה לטובתם ולמעלתם.
+**וישכנו לעד עליה:** כפל לחזק שיהיה קיום והעמדה לטובתם ולמעלתם.
 
 
 
@@ -13505,7 +13505,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:31:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:31:2)
 
 
-**לא תמעד אשריו:**אפילו אחת מ**אשריו**, ופרושו: רגליו.
+**לא תמעד אשריו:** אפילו אחת מ**אשריו**, ופרושו: רגליו.
 
 
 
@@ -13535,7 +13535,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:33:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:33:2)
 
 
-**ולא ירשיענו בהשפטו:**לפני המושל במה שהעלילו ה**רשע**, אלא יצא נקי וצדיק מלפניו, ולא תתקים מחשבת הרשע.
+**ולא ירשיענו בהשפטו:** לפני המושל במה שהעלילו ה**רשע**, אלא יצא נקי וצדיק מלפניו, ולא תתקים מחשבת הרשע.
 
 
 
@@ -13554,7 +13554,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:34:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:34:2)
 
 
-**ושמר דרכו** **ו**ת**שמ**ו**ר דרכו**שלא תסור מכל אשר צוה אותך:
+**ושמר דרכו ו**ת**שמ**ו**ר דרכו** שלא תסור מכל אשר צוה אותך:
 
 
 ###### Radak on Psalms 37:34:3
@@ -13562,7 +13562,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:34:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:34:3)
 
 
-**וירוממך לרשת ארץ בהכרת רשעים תראה:**כי ה**רשעים** אין להם העמדה וקיום; ואני **ראיתי** זה, לפיכך שמע אלי.
+**וירוממך לרשת ארץ בהכרת רשעים תראה:** כי ה**רשעים** אין להם העמדה וקיום; ואני **ראיתי** זה, לפיכך שמע אלי.
 
 
 
@@ -13573,7 +13573,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:35:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:35:1)
 
 
-**ראיתי רשע עריץ**כי אני **ראיתי רשע עריץ** וחזק והולך ומצליח; וזהו:
+**ראיתי רשע עריץ** כי אני **ראיתי רשע עריץ** וחזק והולך ומצליח; וזהו:
 
 
 ###### Radak on Psalms 37:35:2
@@ -13592,7 +13592,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:36:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:36:1)
 
 
-**ויעבר והנה איננו**ראיתי **אזרח ועריץ** ובמעט זמן פניתי אליו והנה **עבר**.
+**ויעבר והנה איננו** ראיתי **אזרח ועריץ** ובמעט זמן פניתי אליו והנה **עבר**.
 
 
 ###### Radak on Psalms 37:36:2
@@ -13611,7 +13611,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:37:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:37:1)
 
 
-**שמר תם וראה ישר כי אחרית לאיש שלום:** לא כן ה**תם** וה**ישר** כי **אחרית**ם **שלום**. ופרוש **לאיש: לאיש**כזה תביט ות**ראה** **כי אחרית**ו**שלום**.
+**שמר תם וראה ישר כי אחרית לאיש שלום:** לא כן ה**תם** וה**ישר** כי **אחרית**ם **שלום**. ופרוש **לאיש: לאיש** כזה תביט ות**ראה כי אחרית**ו **שלום**.
 
 
 
@@ -13633,7 +13633,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:39:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:39:1)
 
 
-**ותשועת צדיקים מיהוה מעוזם בעת צרה:**וה**צדיקים תשועת**ם **מיי'**, והוא **מעוזם בעת צרה**לפיכך לא יכשלו לעולם. ו**מעוזם** בוא"ו עם הדגש.
+**ותשועת צדיקים מיהוה מעוזם בעת צרה:** וה**צדיקים תשועת**ם **מיי'**, והוא **מעוזם בעת צרה** לפיכך לא יכשלו לעולם. ו**מעוזם** בוא"ו עם הדגש.
 
 
 
@@ -13644,7 +13644,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:40:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:40:1)
 
 
-**ויעזרם יהוה ויפלטם יפלטם מרשעים ויושיעם כי חסו בו: יעזרם**מה**רשעים ויפלטם** ויושיעם בעבור **כי חסו בו**. והכפל לרוב ה**עזר**ה והת**ש**ו**ע**ה. ושנה כמה פעמים זה הענין בזה המזמור כי **אחרית רשעים**לרע ולא תעמוד הצלחתם, ו**אחרית** ה**צדיקים** לטוב, בעבור שלא יתפתה אדם להצלחת ה**רשעים**; ובעבור שרוב בני אדם מתאוים להצלחתם ויעשו כמעשיהם לפיכך הזהיר כל כך.
+**ויעזרם יהוה ויפלטם יפלטם מרשעים ויושיעם כי חסו בו: יעזרם** מה**רשעים ויפלטם** ויושיעם בעבור **כי חסו בו**. והכפל לרוב ה**עזר**ה והת**ש**ו**ע**ה. ושנה כמה פעמים זה הענין בזה המזמור כי **אחרית רשעים** לרע ולא תעמוד הצלחתם, ו**אחרית** ה**צדיקים** לטוב, בעבור שלא יתפתה אדם להצלחת ה**רשעים**; ובעבור שרוב בני אדם מתאוים להצלחתם ויעשו כמעשיהם לפיכך הזהיר כל כך.
 
 
 
@@ -13658,7 +13658,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:1:1)
 
 
-**מזמור לדוד להזכיר:**אפשר כי מלת **להזכיר** הוא אחד מטעמי הנגינות, כמו שכתבנו במזמור הרביעי. ויש מפרשים **להזכיר** כמו להודות; וכן: הזכירו כי נשגב שמו (ישעיהו יב ד). ולפי דעתי כי המזמור הזה חברו דוד להתפלל בו כל איש מדכה בחליים ובצרת נפשו; וזהו **להזכיר** ולהודיע לכל אדם נדכה ונשבר שיתפלל בו.
+**מזמור לדוד להזכיר:** אפשר כי מלת **להזכיר** הוא אחד מטעמי הנגינות, כמו שכתבנו במזמור הרביעי. ויש מפרשים **להזכיר** כמו להודות; וכן: הזכירו כי נשגב שמו (ישעיהו יב ד). ולפי דעתי כי המזמור הזה חברו דוד להתפלל בו כל איש מדכה בחליים ובצרת נפשו; וזהו **להזכיר** ולהודיע לכל אדם נדכה ונשבר שיתפלל בו.
 
 
 
@@ -13704,7 +13704,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:3:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:3:2)
 
 
-**נחתו בי**מבנין נפעל; משפטו בתשלומו: נ**נחתו**; ולולא החי"ת שהיא גרונית היה נדגש, כמו: נצבו, נגשו.
+**נחתו בי** מבנין נפעל; משפטו בתשלומו: נ**נחתו**; ולולא החי"ת שהיא גרונית היה נדגש, כמו: נצבו, נגשו.
 
 
 ###### Radak on Psalms 38:3:3
@@ -13761,7 +13761,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:5:1)
 
 
-**כי עונתי עברו ראשי** המשיל **עונ**ו**תי**ו למים רבים ש**עברו** **ראש**ו והוא טובע בהם
+**כי עונתי עברו ראשי** המשיל **עונ**ו**תי**ו למים רבים ש**עברו ראש**ו והוא טובע בהם
 
 
 ###### Radak on Psalms 38:5:2
@@ -13823,7 +13823,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:7:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:7:2)
 
 
-**כל היום קדר הלכתי:** והפנים חשכו ו**קדר**ו. וטעם **כל היום:**כי אין לי מנוחה בשעה אחת מן **היום**, אלא **כל היום**אני חולה וכאב. ו**הלכתי** פעל עומד אף על פי שהוא מן הדגוש; ומורה על רב הפעלה.
+**כל היום קדר הלכתי:** והפנים חשכו ו**קדר**ו. וטעם **כל היום:** כי אין לי מנוחה בשעה אחת מן **היום**, אלא **כל היום** אני חולה וכאב. ו**הלכתי** פעל עומד אף על פי שהוא מן הדגוש; ומורה על רב הפעלה.
 
 
 
@@ -13834,7 +13834,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:8:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:8:1)
 
 
-**כי כסלי מלאו נקלה**ה**כסל**ים הם תחת המתנים מעל לעקרי הירכים, והם סמוכים לכליות ויקרה להם החלשות והחולי. ופרוש **נקלה**: נגע **נקלה** ונבזה, והוא חסר המתואר כמו כי חמודות אתה (דניאל ט כג); כעדר הקצובות (שיר ד ב), והדומים להם. ואדני אבי, זכרו לברכה, פרש: נקלה שם מענין קלוי באש (ויקרא ב יד). ואמר זה על רוב חמימות החולי כמו שאמר איוב (ו י): ואסלדה בחילה. והזכיר עוד:
+**כי כסלי מלאו נקלה** ה**כסל**ים הם תחת המתנים מעל לעקרי הירכים, והם סמוכים לכליות ויקרה להם החלשות והחולי. ופרוש **נקלה**: נגע **נקלה** ונבזה, והוא חסר המתואר כמו כי חמודות אתה (דניאל ט כג); כעדר הקצובות (שיר ד ב), והדומים להם. ואדני אבי, זכרו לברכה, פרש: נקלה שם מענין קלוי באש (ויקרא ב יד). ואמר זה על רוב חמימות החולי כמו שאמר איוב (ו י): ואסלדה בחילה. והזכיר עוד:
 
 
 ###### Radak on Psalms 38:8:2
@@ -13861,7 +13861,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:9:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:9:2)
 
 
-**ונדכיתי עד מאד שאגתי מנהמת לבי: שאגתי**בקולי וצעקתי **מ**רוב **נהמת לבי**ש**לבי נ**ו**הם** על החולי ועל הצרות.
+**ונדכיתי עד מאד שאגתי מנהמת לבי: שאגתי** בקולי וצעקתי **מ**רוב **נהמת לבי** ש**לבי נ**ו**הם** על החולי ועל הצרות.
 
 
 
@@ -13872,7 +13872,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:10:1)
 
 
-**אדני נגדך כל תאותי**לא נעלמה ממך **תאותי** שאני מ**תאו**ה לחיות מחליי. ולפי שאמר **שאגתי** הזכיר ה**תאו**ה שהיה בלב. אמר: בין א**שאג**, בין לא א**שאג** אתה יודע **תאות**לבי ו**נגדך** היא.
+**אדני נגדך כל תאותי** לא נעלמה ממך **תאותי** שאני מ**תאו**ה לחיות מחליי. ולפי שאמר **שאגתי** הזכיר ה**תאו**ה שהיה בלב. אמר: בין א**שאג**, בין לא א**שאג** אתה יודע **תאות** לבי ו**נגדך** היא.
 
 
 ###### Radak on Psalms 38:10:2
@@ -13926,7 +13926,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:12:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:12:3)
 
 
-**וקרבי מרחוק עמדו:** כפל ענין במלות שונות. **וקר**ו**בי** כמו **רעי**: נקרא ה**רע קרוב**שהוא **קרוב**אל **רע**ו בדעתו וברצונו, או אם יהיה עסק ביניהם, או אם יהיו שכנים, או שיהא שאר בשר.
+**וקרבי מרחוק עמדו:** כפל ענין במלות שונות. **וקר**ו**בי** כמו **רעי**: נקרא ה**רע קרוב** שהוא **קרוב** אל **רע**ו בדעתו וברצונו, או אם יהיה עסק ביניהם, או אם יהיו שכנים, או שיהא שאר בשר.
 
 
 
@@ -13937,7 +13937,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:13:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:13:1)
 
 
-**וינקשו מבקשי נפשי ודרשי רעתי דברו הוות ומרמות כל היום יהגו:**ה**אהב**ים וה**רע**ים **יעמדו מנגד** והאויבים **ידברו רעות**. ופרוש **וינקשו**: שמו מו**קש** ל**נפשי** ב**דבר**ים לספותה. ופרוש **מבקשי נפשי**: לספותה; וחסר לספותה. וכן: אשר יבקש את נפשי יבקש את נפשך (שמואל א כב כג). ו**הוות** לשון שברון וענינים רעים.
+**וינקשו מבקשי נפשי ודרשי רעתי דברו הוות ומרמות כל היום יהגו:** ה**אהב**ים וה**רע**ים **יעמדו מנגד** והאויבים **ידברו רעות**. ופרוש **וינקשו**: שמו מו**קש** ל**נפשי** ב**דבר**ים לספותה. ופרוש **מבקשי נפשי**: לספותה; וחסר לספותה. וכן: אשר יבקש את נפשי יבקש את נפשך (שמואל א כב כג). ו**הוות** לשון שברון וענינים רעים.
 
 
 
@@ -13948,7 +13948,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:14:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:14:1)
 
 
-**ואני כחרש ¹ לא אשמע** אני **אשמע**דבריהם על ידי ספור או **אשמע** מהם כי לא יתכסו ממני ואני **ש**ו**מע** ועושה עצמי **כחרש** כאלו אינני **שומע** מה שהם אומרים
+**ואני כחרש ¹ לא אשמע** אני **אשמע** דבריהם על ידי ספור או **אשמע** מהם כי לא יתכסו ממני ואני **ש**ו**מע** ועושה עצמי **כחרש** כאלו אינני **שומע** מה שהם אומרים
 
 footnotes:
 ¹ כך הוא לפנינו.
@@ -13959,7 +13959,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:14:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:14:2)
 
 
-**וכאלם לא יפתח פיו:** ושמתי גם כן עצמי **כאלם**ש**לא יפתח פיו**, כן אני שומע חרפתי ואינני משיב.
+**וכאלם לא יפתח פיו:** ושמתי גם כן עצמי **כאלם** ש**לא יפתח פיו**, כן אני שומע חרפתי ואינני משיב.
 
 
 
@@ -13978,7 +13978,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:16:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:16:2)
 
 
-**אתה תענה אדני אלהי:** וכמו ש**הוחלתי לך**כן **תענה** אותי כי **אתה אד**ו**ן** על הכל, ו**אתה אלהי** שתקח משפטי מהרשעים.
+**אתה תענה אדני אלהי:** וכמו ש**הוחלתי לך** כן **תענה** אותי כי **אתה אד**ו**ן** על הכל, ו**אתה אלהי** שתקח משפטי מהרשעים.
 
 
 
@@ -13989,7 +13989,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:17:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:17:1)
 
 
-**כי אמרתי**בלבי
+**כי אמרתי** בלבי
 
 
 ###### Radak on Psalms 38:17:2
@@ -13997,7 +13997,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:17:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:17:2)
 
 
-**פן ישמחו לי**אם לא תענני ותצילני מצרותי **ישמחו לי**באבדי, כי
+**פן ישמחו לי** אם לא תענני ותצילני מצרותי **ישמחו לי** באבדי, כי
 
 
 ###### Radak on Psalms 38:17:3
@@ -14016,7 +14016,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:18:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:18:1)
 
 
-**כי אני לצלע נכון**לפיכך אפחד שאמות מתוך חליי **כי אני נכון תמיד לצלע**שאלך **צ**ו**לע** מ**מכאובי**
+**כי אני לצלע נכון** לפיכך אפחד שאמות מתוך חליי **כי אני נכון תמיד לצלע** שאלך **צ**ו**לע** מ**מכאובי**
 
 
 ###### Radak on Psalms 38:18:2
@@ -14054,7 +14054,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:20:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:20:1)
 
 
-**ואיבי חיים עצמו**אני ב**מכאובי** תמיד והם ב**חיים עצ**ו**מ**ים וטובים.
+**ואיבי חיים עצמו** אני ב**מכאובי** תמיד והם ב**חיים עצ**ו**מ**ים וטובים.
 
 
 ###### Radak on Psalms 38:20:2
@@ -14073,7 +14073,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:21:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/38:21:1)
 
 
-**ומשלמי רעה תחת טובה ישטנוני תחת רדופי *) טוב:**עתה יספר איך **שנא**ים אותו בחנם: כי היה מן הדין שיאהבו אותי, כי אני הטיבותי להם והם י**שלמ**ו **לי רעה תחת טובה.** ולא אדע דבר למה **ישטנוני**, אם לא שמקנאים בי שאני **ר**ו**דף** ה**טוב** והם רודפים הרע, לפיכך **ישטנוני**. ומלת רדפי כתובה **רדופי**, רוצה לומר: שה**טוב רדופי** שאני רודף אחריו, וקרי **רדפי** והוא מקור על הפועל, ונמשכה הרי"ש בטעם כמו מיורדי בור (תהלים ל ד).
+**ומשלמי רעה תחת טובה ישטנוני תחת רדופי *) טוב:** עתה יספר איך **שנא**ים אותו בחנם: כי היה מן הדין שיאהבו אותי, כי אני הטיבותי להם והם י**שלמ**ו **לי רעה תחת טובה.** ולא אדע דבר למה **ישטנוני**, אם לא שמקנאים בי שאני **ר**ו**דף** ה**טוב** והם רודפים הרע, לפיכך **ישטנוני**. ומלת רדפי כתובה **רדופי**, רוצה לומר: שה**טוב רדופי** שאני רודף אחריו, וקרי **רדפי** והוא מקור על הפועל, ונמשכה הרי"ש בטעם כמו מיורדי בור (תהלים ל ד).
 
 
 
@@ -14142,7 +14142,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:2:1)
 
 
-**אמרתי אשמרה דרכי**חשבתי בלבי ש**אשמ**ו**ר דרכי**. רוצה לומר: מנהגי ועניני, כמו מעשות דרכיך (ישעיהו נח יג); דרכי ספרתי (תהלים קיט כו), והדומים להם.
+**אמרתי אשמרה דרכי** חשבתי בלבי ש**אשמ**ו**ר דרכי**. רוצה לומר: מנהגי ועניני, כמו מעשות דרכיך (ישעיהו נח יג); דרכי ספרתי (תהלים קיט כו), והדומים להם.
 
 
 ###### Radak on Psalms 39:2:2
@@ -14158,7 +14158,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:2:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:2:3)
 
 
-**בעד רשע לנגדי:** וכל שכן **בע**ו**ד** שה**רשע לנגדי** הבא לבקרני ולראות כאבי ואידי ש**אשמרה פי** מלדבר כאלו **מחסום**ב**פי**. כי אפילו שאגת החולה, שדרכו לצעוק ולנהום ב**פיו** מתוך החולי והצער, אני אשמור מזה **בע**ו**ד רשע לנגדי**שלא ישמח לי
+**בעד רשע לנגדי:** וכל שכן **בע**ו**ד** שה**רשע לנגדי** הבא לבקרני ולראות כאבי ואידי ש**אשמרה פי** מלדבר כאלו **מחסום** ב**פי**. כי אפילו שאגת החולה, שדרכו לצעוק ולנהום ב**פיו** מתוך החולי והצער, אני אשמור מזה **בע**ו**ד רשע לנגדי** שלא ישמח לי
 
 
 
@@ -14169,7 +14169,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:3:1)
 
 
-**נאלמתי דומיה נאלמתי**בשתיקה. כלומר כל כך אני שותק כאלו אני **אלם**.
+**נאלמתי דומיה נאלמתי** בשתיקה. כלומר כל כך אני שותק כאלו אני **אלם**.
 
 
 ###### Radak on Psalms 39:3:2
@@ -14177,7 +14177,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:3:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:3:2)
 
 
-**החשיתי מטוב**אפילו מדבר **טוב החשיתי.**
+**החשיתי מטוב** אפילו מדבר **טוב החשיתי.**
 
 
 ###### Radak on Psalms 39:3:3
@@ -14185,7 +14185,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:3:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:3:3)
 
 
-**וכאבי נעכר:**אף על פי ש**כאבי נעכר** ונשחת אני **חוסם** את פי מלדבר אפילו ה**טוב** כדי שלא יזדמן ל**פי** הרע מתוך צערי. ויש לפרש: **החשיתי מ**דבר **טוב** כי לא יבא לי **טוב** שאדבר עליו. או פרוש **החשיתי:** על מחשבות הלב, כי אין לי עוד תקוה בטוב, ו**החשיתי** והחרשתי ממנו. ובאמרו: **נעכר**, על הבשר, מקום ה**כאב**, אומר ולא על ה**כאב** עצמו.
+**וכאבי נעכר:** אף על פי ש**כאבי נעכר** ונשחת אני **חוסם** את פי מלדבר אפילו ה**טוב** כדי שלא יזדמן ל**פי** הרע מתוך צערי. ויש לפרש: **החשיתי מ**דבר **טוב** כי לא יבא לי **טוב** שאדבר עליו. או פרוש **החשיתי:** על מחשבות הלב, כי אין לי עוד תקוה בטוב, ו**החשיתי** והחרשתי ממנו. ובאמרו: **נעכר**, על הבשר, מקום ה**כאב**, אומר ולא על ה**כאב** עצמו.
 
 
 
@@ -14215,7 +14215,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:5:1)
 
 
-**הודיעני יהוה קצי ומדת ימי מה היא**כמו שאמר איוב (ו יא): ומה **קצי** כי אאריך. אם **קצי**ארוך כפי שנות האדם אסבול עד שתרפאני ואהיה אחר כך בריא; אבל אם מעט הם ימי אשאל ממך שאמות מהחלי מהרה, כי לא אוכל לסבול הצער הגדול מבלי תקוה אחריו בעולם הזה.
+**הודיעני יהוה קצי ומדת ימי מה היא** כמו שאמר איוב (ו יא): ומה **קצי** כי אאריך. אם **קצי** ארוך כפי שנות האדם אסבול עד שתרפאני ואהיה אחר כך בריא; אבל אם מעט הם ימי אשאל ממך שאמות מהחלי מהרה, כי לא אוכל לסבול הצער הגדול מבלי תקוה אחריו בעולם הזה.
 
 
 ###### Radak on Psalms 39:5:2
@@ -14223,7 +14223,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:5:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:5:2)
 
 
-**אדעה מה חדל אני: חדל**תואר, והשם (ישעיהו לח יא): עם יושבי **חדל**, שפרושו, זמן עולם הזה לאדם; ופרושו: כמה יהיה זמני בעולם הזה.
+**אדעה מה חדל אני: חדל** תואר, והשם (ישעיהו לח יא): עם יושבי **חדל**, שפרושו, זמן עולם הזה לאדם; ופרושו: כמה יהיה זמני בעולם הזה.
 
 
 
@@ -14258,7 +14258,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:6:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:6:4)
 
 
-**אך כל הבל כל אדם נצב סלה:**כי **הבל כל אדם**, מה ש**אדם נצב**בעולם הזה **הבל** הוא. ואמר: **כל הבל** רוצה לומר: המעט שב**הבל**, כאלו אמר: הבל הבלים (קהלת א ב). וכל זה כמו: כל מלאכה לא תעשו (ויקרא כג לא); כל חלב וכל דם (שם ג יז), והדומים להם
+**אך כל הבל כל אדם נצב סלה:** כי **הבל כל אדם**, מה ש**אדם נצב** בעולם הזה **הבל** הוא. ואמר: **כל הבל** רוצה לומר: המעט שב**הבל**, כאלו אמר: הבל הבלים (קהלת א ב). וכל זה כמו: כל מלאכה לא תעשו (ויקרא כג לא); כל חלב וכל דם (שם ג יז), והדומים להם
 
 
 
@@ -14277,7 +14277,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:7:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:7:2)
 
 
-**אך הבל יהמיון**ל**הבל** הם **ה**ו**מי**ם לאסוף ממון
+**אך הבל יהמיון** ל**הבל** הם **ה**ו**מי**ם לאסוף ממון
 
 
 ###### Radak on Psalms 39:7:3
@@ -14304,7 +14304,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:8:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:8:1)
 
 
-**ועתה מה קויתי אדני תוחלתי לך היא:**שאני בחליי **מה קויתי** אין ת**קותי**ו**תוחלתי** לאמר, אלא **לך היא**, ולא לרופאים.
+**ועתה מה קויתי אדני תוחלתי לך היא:** שאני בחליי **מה קויתי** אין ת**קותי** ו**תוחלתי** לאמר, אלא **לך היא**, ולא לרופאים.
 
 
 
@@ -14323,7 +14323,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:9:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:9:2)
 
 
-**הצילני**מהם שתכפרם לי.
+**הצילני** מהם שתכפרם לי.
 
 
 ###### Radak on Psalms 39:9:3
@@ -14342,7 +14342,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:10:1)
 
 
-**נאלמתי לא אפתח פי כי אתה עשית:**ואין לי על מי שאצעק חמס, כי לא באו לי המכאובים מיד בני אדם אלא מידך, לפיכך **נאלמתי** כי גם עליך אין לי לצעוק חמס **כי** הכל הוא סבת פשעי.
+**נאלמתי לא אפתח פי כי אתה עשית:** ואין לי על מי שאצעק חמס, כי לא באו לי המכאובים מיד בני אדם אלא מידך, לפיכך **נאלמתי** כי גם עליך אין לי לצעוק חמס **כי** הכל הוא סבת פשעי.
 
 
 
@@ -14353,7 +14353,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:11:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:11:1)
 
 
-**הסר מעלי נגעך**ה**נגע** אשר אתה מביא עלי. ואמר (תהלים לה יב): מנגד נגעי יעמדו: הנגע שיש לי. כי אותיות הכנוי תבאנה על הפועל ועל הפעול. וכן: ושמחתים בבית תפלתי (ישעיהו נו ז); שמעתי את תפלתך (מלכים א ט ג) וכמוהם רבים.
+**הסר מעלי נגעך** ה**נגע** אשר אתה מביא עלי. ואמר (תהלים לה יב): מנגד נגעי יעמדו: הנגע שיש לי. כי אותיות הכנוי תבאנה על הפועל ועל הפעול. וכן: ושמחתים בבית תפלתי (ישעיהו נו ז); שמעתי את תפלתך (מלכים א ט ג) וכמוהם רבים.
 
 
 ###### Radak on Psalms 39:11:2
@@ -14380,7 +14380,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:12:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:12:1)
 
 
-**בתוכחות על עון יסרת איש**כן דרכיך ל**יסר** בני אדם **על עונ**ם כמו שעשית לי, כמו שאמר: והוכח במכאוב על משכבו (איוב לג יט).
+**בתוכחות על עון יסרת איש** כן דרכיך ל**יסר** בני אדם **על עונ**ם כמו שעשית לי, כמו שאמר: והוכח במכאוב על משכבו (איוב לג יט).
 
 
 ###### Radak on Psalms 39:12:2
@@ -14396,7 +14396,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:12:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:12:3)
 
 
-**אך הבל כל אדם סלה:**כי **חמודו** ילך כאין.
+**אך הבל כל אדם סלה:** כי **חמודו** ילך כאין.
 
 
 
@@ -14407,7 +14407,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:13:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:13:1)
 
 
-**שמעה תפלתי יהוה ושועתי האזינה אל דמעתי אל תחרש**אחרי שקבלתי **תוכחות**יך וסבלתי יסוריך **שמעה תפלתי**שתנקני מפשעי ותרפאני.
+**שמעה תפלתי יהוה ושועתי האזינה אל דמעתי אל תחרש** אחרי שקבלתי **תוכחות**יך וסבלתי יסוריך **שמעה תפלתי** שתנקני מפשעי ותרפאני.
 
 
 ###### Radak on Psalms 39:13:2
@@ -14415,7 +14415,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:13:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:13:2)
 
 
-**כי גר אנכי עמך תושב ככל אבותי:**וכן אמר דוד בדברי הימים (א כט טו): **כי גר**ים אנחנו לפניך ו**תושב**ים **ככל אבותי**נו. והענין כי האדם בעולם הזה **כ**מו ה**גר** בארץ לא לו, כי נוסע תמיד ממקום למקום כי האדם בעולם הזה אין לו מעמד וקיום בו, כי כל יום הוא בדרך שיסע ממנה ולא ידע יומו. ויקרא גם כן: **תושב** לפי שהוא מתישב בעולם הזה כאלו יהיה בו לארך ימים. ובאמרו: **עמך** רוצה לומר: לפניך, להודיע כי ביד האל, יתברך, ומאתו הי**ש**י**ב**ה בעולם הזה והנסיעה ממנו. ובאמרו: **ככל אבותי**, **ככל אבותי**נו: להודיע כי הדורות האחרונים כראשונים דרך אחת להם, אין ביניהם שנוי אלא דור הלך ודור בא (קהלת א ד); כן היה וכן יהיה לעולם. וטעם מלות **כי גר**: אמר **שמעה תפלתי** לחיותי מחליי כי מעט הם ימי האדם בעולם הזה כי **כ**מו ה**גר** נחשב בעולם; לפיכך אמר אחר זה:
+**כי גר אנכי עמך תושב ככל אבותי:** וכן אמר דוד בדברי הימים (א כט טו): **כי גר**ים אנחנו לפניך ו**תושב**ים **ככל אבותי**נו. והענין כי האדם בעולם הזה **כ**מו ה**גר** בארץ לא לו, כי נוסע תמיד ממקום למקום כי האדם בעולם הזה אין לו מעמד וקיום בו, כי כל יום הוא בדרך שיסע ממנה ולא ידע יומו. ויקרא גם כן: **תושב** לפי שהוא מתישב בעולם הזה כאלו יהיה בו לארך ימים. ובאמרו: **עמך** רוצה לומר: לפניך, להודיע כי ביד האל, יתברך, ומאתו הי**ש**י**ב**ה בעולם הזה והנסיעה ממנו. ובאמרו: **ככל אבותי**, **ככל אבותי**נו: להודיע כי הדורות האחרונים כראשונים דרך אחת להם, אין ביניהם שנוי אלא דור הלך ודור בא (קהלת א ד); כן היה וכן יהיה לעולם. וטעם מלות **כי גר**: אמר **שמעה תפלתי** לחיותי מחליי כי מעט הם ימי האדם בעולם הזה כי **כ**מו ה**גר** נחשב בעולם; לפיכך אמר אחר זה:
 
 
 
@@ -14450,7 +14450,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:14:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/39:14:4)
 
 
-**ואינני:** כלומר: **אינני**שאוכל עוד לעשות רצונך. כי עולם הזה הוא עולם המעשה והעולם הבא הוא עולם השכר, אבל לא עולם המעשה כמו שאמר (שם ט י): כי אין מעשה וחשבון ודעת וחכמה בשאול אשר אתה הלך שמה. ואמרו רבותינו, זכרם לברכה (בבלי עירובין כב א): אשר אנכי מצוך היום לעשותם (דברים ז יא): היום לעשותם ולמחר ¹ לטול שכרם.
+**ואינני:** כלומר: **אינני** שאוכל עוד לעשות רצונך. כי עולם הזה הוא עולם המעשה והעולם הבא הוא עולם השכר, אבל לא עולם המעשה כמו שאמר (שם ט י): כי אין מעשה וחשבון ודעת וחכמה בשאול אשר אתה הלך שמה. ואמרו רבותינו, זכרם לברכה (בבלי עירובין כב א): אשר אנכי מצוך היום לעשותם (דברים ז יא): היום לעשותם ולמחר ¹ לטול שכרם.
 
 footnotes:
 ¹ לפנינו הנסחא בתלמוד: למחר לקבל שכרם.
@@ -14478,7 +14478,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:2:1)
 
 
-**קוה קויתי יהוה ויט אלי וישמע שועתי:**כמו ש**קויתי אליו** ש**יט**ה אזנו לתפלתי **וישמע שועתי** כן עשה. ופרוש **ויט אלי**, רוצה לומר: היה קרוב לי, כמו שכתוב (תהלים קמה יח): קרוב יי' לכל קראיו.
+**קוה קויתי יהוה ויט אלי וישמע שועתי:** כמו ש**קויתי אליו** ש**יט**ה אזנו לתפלתי **וישמע שועתי** כן עשה. ופרוש **ויט אלי**, רוצה לומר: היה קרוב לי, כמו שכתוב (תהלים קמה יח): קרוב יי' לכל קראיו.
 
 
 
@@ -14489,7 +14489,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:3:1)
 
 
-**ויעלני מבור שאון**וה**בור** הוא משל לחליים כמו הנופל ב**בור** שיפחד שיטבע במימיו או ב**טיט** אשר בו, כן החולה יפחד שימות מחליו. ופרוש מ**בור שאון: בור**שיש בו מים רבים, כמו: כ**שאון** מים כבירים (ישעיהו יז יב). ופרוש
+**ויעלני מבור שאון** וה**בור** הוא משל לחליים כמו הנופל ב**בור** שיפחד שיטבע במימיו או ב**טיט** אשר בו, כן החולה יפחד שימות מחליו. ופרוש מ**בור שאון: בור** שיש בו מים רבים, כמו: כ**שאון** מים כבירים (ישעיהו יז יב). ופרוש
 
 
 ###### Radak on Psalms 40:3:2
@@ -14497,7 +14497,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:3:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:3:2)
 
 
-**מטיט היון** **בור** שיש בו **טיט** רב. וסמיכות **טיט** אל **יון** כסמיכות אדמת עפר (דניאל יב ב); עפר ארץ (עמוס ב ז; איוב יד יט), ורוצה לומר: שיש בו מכל מיני **טיט** עב וקלוש.
+**מטיט היון בור** שיש בו **טיט** רב. וסמיכות **טיט** אל **יון** כסמיכות אדמת עפר (דניאל יב ב); עפר ארץ (עמוס ב ז; איוב יד יט), ורוצה לומר: שיש בו מכל מיני **טיט** עב וקלוש.
 
 
 ###### Radak on Psalms 40:3:3
@@ -14524,7 +14524,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:4:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:4:1)
 
 
-**ויתן בפי שיר חדש תהלה לאלהינו**בהצילו אותי **חדש**תי לו **שיר**והוא נ**תנ**ו **בפי** שעשה עמי חסד שאני חיב להודות לו. או פרוש **ויתן:** שיעזרני ב**שיר** שיצא מ**פי** שיר דברים טובים בענין רוח הקדש. וטעם **חדש**: להודיע כי חיב אדם ל**חדש שיר ותהלה** על כל נס ונס שעושה האלהים עמו. וטעם **לאלהינו**לשון רבים: שישבחו ויודו עמו כל יראיו וחסידיו.
+**ויתן בפי שיר חדש תהלה לאלהינו** בהצילו אותי **חדש**תי לו **שיר** והוא נ**תנ**ו **בפי** שעשה עמי חסד שאני חיב להודות לו. או פרוש **ויתן:** שיעזרני ב**שיר** שיצא מ**פי** שיר דברים טובים בענין רוח הקדש. וטעם **חדש**: להודיע כי חיב אדם ל**חדש שיר ותהלה** על כל נס ונס שעושה האלהים עמו. וטעם **לאלהינו** לשון רבים: שישבחו ויודו עמו כל יראיו וחסידיו.
 
 
 ###### Radak on Psalms 40:4:2
@@ -14532,7 +14532,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:4:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:4:2)
 
 
-**יראו רבים וייראו ויבטחו ביהוה:**וגם **רבים** אחרים מאשר לא היו יראי האל, יתברך, עד היום, כש**ראו** מה שעשה עמי שבו להיות **ירא**ים ממנו ו**ב**ו**טח**ים בו ויאמרו:
+**יראו רבים וייראו ויבטחו ביהוה:** וגם **רבים** אחרים מאשר לא היו יראי האל, יתברך, עד היום, כש**ראו** מה שעשה עמי שבו להיות **ירא**ים ממנו ו**ב**ו**טח**ים בו ויאמרו:
 
 
 
@@ -14543,7 +14543,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:5:1)
 
 
-**אשרי הגבר אשר שם יהוה מבטחו** כי ב**יי'** **שם מבטחו** לבדו,
+**אשרי הגבר אשר שם יהוה מבטחו** כי ב**יי' שם מבטחו** לבדו,
 
 
 ###### Radak on Psalms 40:5:2
@@ -14551,7 +14551,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:5:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:5:2)
 
 
-**ולא פנה אל רהבים ושטי כזב ולא פנה**אל אנשי ובעלי הכח והגאוה, **ולא פנה**אל אנשים שהם **שטי כזב**, רוצה לומר שהם נוטים אל דרך **כזב**, כמו הקוסמים ואינם **ב**ו**טח**ים באל אמת. ו**רהבים** שם תואר בשקל רשעים. **ושטי** מן: כי תשטה אשתו (במדבר ה יב); והם שני שרשים, וענין אחד, כי **שטי** משרש שוט בשקל גרי ביתי (איוב יט טו); ולשבי פשע (ישעיהו נט כ): ואלו היה משרש שטה היה פ"א הפעל בשב"א, כמו מן פנים פני, דוים דוי, בנים בני, ומן כלים כלי.
+**ולא פנה אל רהבים ושטי כזב ולא פנה** אל אנשי ובעלי הכח והגאוה, **ולא פנה** אל אנשים שהם **שטי כזב**, רוצה לומר שהם נוטים אל דרך **כזב**, כמו הקוסמים ואינם **ב**ו**טח**ים באל אמת. ו**רהבים** שם תואר בשקל רשעים. **ושטי** מן: כי תשטה אשתו (במדבר ה יב); והם שני שרשים, וענין אחד, כי **שטי** משרש שוט בשקל גרי ביתי (איוב יט טו); ולשבי פשע (ישעיהו נט כ): ואלו היה משרש שטה היה פ"א הפעל בשב"א, כמו מן פנים פני, דוים דוי, בנים בני, ומן כלים כלי.
 
 
 
@@ -14570,7 +14570,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:6:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:6:2)
 
 
-**אתה יהוה אלהי נפלאתיך ומחשבתיך אלינו**ה**נפלא**ו**ת** הן בשעת המעשה, וה**מחשב**ו**ת** טרם המעשה. ואמר על הבורא, יתברך, כאלו הוא חשב טרם המעשה, כי דברה תורה כלשון בני אדם (בבלי ברכות לא ב ובמקומות אחרים) וכן: הנה אנכי... וחשב עליכם מחשבה (ירמיהו יח יא). ואמר: **אלינו** כלומר: אליו ואל כל המיחלים לחסדו.
+**אתה יהוה אלהי נפלאתיך ומחשבתיך אלינו** ה**נפלא**ו**ת** הן בשעת המעשה, וה**מחשב**ו**ת** טרם המעשה. ואמר על הבורא, יתברך, כאלו הוא חשב טרם המעשה, כי דברה תורה כלשון בני אדם (בבלי ברכות לא ב ובמקומות אחרים) וכן: הנה אנכי... וחשב עליכם מחשבה (ירמיהו יח יא). ואמר: **אלינו** כלומר: אליו ואל כל המיחלים לחסדו.
 
 
 ###### Radak on Psalms 40:6:3
@@ -14578,7 +14578,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:6:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:6:3)
 
 
-**אין ערוך אליך** אין ל**ערוך אליך** וכנגדך כל ה**נפלא**ו**ת**ש**עשית** עמנו, כי **רבות** הן מל**ערכ**ן ומל**ספר**ן כמו שאמר:
+**אין ערוך אליך** אין ל**ערוך אליך** וכנגדך כל ה**נפלא**ו**ת** ש**עשית** עמנו, כי **רבות** הן מל**ערכ**ן ומל**ספר**ן כמו שאמר:
 
 
 ###### Radak on Psalms 40:6:4
@@ -14586,7 +14586,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:6:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:6:4)
 
 
-**אגידה ואדברה** כלומר **אגידה ואדברה**ה**נפלא**ו**ת**
+**אגידה ואדברה** כלומר **אגידה ואדברה** ה**נפלא**ו**ת**
 
 
 ###### Radak on Psalms 40:6:5
@@ -14594,7 +14594,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:6:5](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:6:5)
 
 
-**עצמו מספר:**או **אין ערוך**כמו: אין כמוך באלהים אדני ואין כמעשיך (תהלים פו ח); כי מי בשחק י**ערך** ליי' ידמה ליי' בבני אלים (שם פט ז).
+**עצמו מספר:** או **אין ערוך** כמו: אין כמוך באלהים אדני ואין כמעשיך (תהלים פו ח); כי מי בשחק י**ערך** ליי' ידמה ליי' בבני אלים (שם פט ז).
 
 
 
@@ -14605,7 +14605,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:7:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:7:1)
 
 
-**זבח ומנחה לא חפצת אזנים כרית לי עולה וחטאה לא שאלת:** ה**זבח**הוא **זבח** השלמים וה**מנחה** היא הסלת בלולה בשמן כמו שכתוב (ויקרא ג א; ב א–טז). וה**עולה** היא באה לכפר על מצות עשה שעבר עליהם **וחטאה** היא קרבן החטאת כמו שכתוב (שם א ג–יז; ד ב–יב). והנה אמר: **לא חפצת**ו**לא שאלת**; ונאמר בירמיהו (ז כב): כי לא דברתי את אבותיכם ולא צויתים ביום הוציאי אותם מארץ מצרים על דברי עולה וזבח; והנה מצאנו בתורה (במדבר כח ב ג): שמצוה על התמידים להקריבם בכל יום! התשובה בזאת השאלה: כי תחלת מצות האל לישראל לא היתה אלא שישמעו בקולו. וכן אמר במרה (שמות טו כו): אם שמוע תשמע לקול יי' אלהיך והישר בעיניו תעשה. וכשהתחילו לחטוא צוה אותם על הקרבנות, על קרבנות היחידים ועל קרבנות הצבור; על קרבנות היחידים שיקריבו אותם החוטאים, ועל קרבנות הצבור צוה שיהיו תמידים בכל יום, לפי שאי אפשר שלא יהיו בכל ישראל רבים חוטאים בכל יום ויהיו רבים בהם שלא ידעו מה הם חיבים מעצמם להקריב, ויהיו קרבנות הצבור כפרה להם בשובם מחטאם. ואלו לא חטאו ישראל במדבר לא צוה אותם האל, יתברך, על הקרבנות, כי מתחלה לא צוה אותם עליהם כמו שאמר ירמיהו (ז כג )¹ בסוף הפסוק ההוא: כי אם את הדבר הזה צויתי אותם לאמר שמעו בקולי. וכן בעשרת הדברים (שמות כ א–יז; דברים ה ו–יח) שהם כוללים כל התורה אין בהם זכר לקרבנות. ואם לא יחטא איש איננו צריך לקרבן, והוא טוב לפני יי', יתברך, יותר מאותו שהחוטא ומקריב, כמו שאמר שמואל (א טו כב): החפץ ליי' בעלות וזבחים כשמע בקול יי'? הנה שמע מזבח טוב! וכן אמר בזה המזמור: **זבח ומנחה לא חפצת... עולה וחטאה לא שאלת. אזנים כרית לי** כלומר: פתחת **לי** שאשמע לקולך. גם לגמול החסדים שעשית עמי **לא שאלת**ממני **עולה ומנחה**, אלא **לעשות רצונך**, וכן **חפצתי**. **כרית** מן כי יכרה איש בור (שמות כא לג).
+**זבח ומנחה לא חפצת אזנים כרית לי עולה וחטאה לא שאלת:** ה**זבח** הוא **זבח** השלמים וה**מנחה** היא הסלת בלולה בשמן כמו שכתוב (ויקרא ג א; ב א–טז). וה**עולה** היא באה לכפר על מצות עשה שעבר עליהם **וחטאה** היא קרבן החטאת כמו שכתוב (שם א ג–יז; ד ב–יב). והנה אמר: **לא חפצת** ו**לא שאלת**; ונאמר בירמיהו (ז כב): כי לא דברתי את אבותיכם ולא צויתים ביום הוציאי אותם מארץ מצרים על דברי עולה וזבח; והנה מצאנו בתורה (במדבר כח ב ג): שמצוה על התמידים להקריבם בכל יום! התשובה בזאת השאלה: כי תחלת מצות האל לישראל לא היתה אלא שישמעו בקולו. וכן אמר במרה (שמות טו כו): אם שמוע תשמע לקול יי' אלהיך והישר בעיניו תעשה. וכשהתחילו לחטוא צוה אותם על הקרבנות, על קרבנות היחידים ועל קרבנות הצבור; על קרבנות היחידים שיקריבו אותם החוטאים, ועל קרבנות הצבור צוה שיהיו תמידים בכל יום, לפי שאי אפשר שלא יהיו בכל ישראל רבים חוטאים בכל יום ויהיו רבים בהם שלא ידעו מה הם חיבים מעצמם להקריב, ויהיו קרבנות הצבור כפרה להם בשובם מחטאם. ואלו לא חטאו ישראל במדבר לא צוה אותם האל, יתברך, על הקרבנות, כי מתחלה לא צוה אותם עליהם כמו שאמר ירמיהו (ז כג )¹ בסוף הפסוק ההוא: כי אם את הדבר הזה צויתי אותם לאמר שמעו בקולי. וכן בעשרת הדברים (שמות כ א–יז; דברים ה ו–יח) שהם כוללים כל התורה אין בהם זכר לקרבנות. ואם לא יחטא איש איננו צריך לקרבן, והוא טוב לפני יי', יתברך, יותר מאותו שהחוטא ומקריב, כמו שאמר שמואל (א טו כב): החפץ ליי' בעלות וזבחים כשמע בקול יי'? הנה שמע מזבח טוב! וכן אמר בזה המזמור: **זבח ומנחה לא חפצת... עולה וחטאה לא שאלת. אזנים כרית לי** כלומר: פתחת **לי** שאשמע לקולך. גם לגמול החסדים שעשית עמי **לא שאלת** ממני **עולה ומנחה**, אלא **לעשות רצונך**, וכן **חפצתי**. **כרית** מן כי יכרה איש בור (שמות כא לג).
 
 footnotes:
 ¹ לפנינו הוא פסוק אחר לגמרי; ואולי עין כלחו הטעתו לרבנו המחבר והשב במהירות כי פסוק כב ופסוק כג פסוק אחד הם.
@@ -14619,7 +14619,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:8:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:8:1)
 
 
-**אז**בהרפאי מחליי ובהנצלי מצרותי
+**אז** בהרפאי מחליי ובהנצלי מצרותי
 
 
 ###### Radak on Psalms 40:8:2
@@ -14627,7 +14627,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:8:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:8:2)
 
 
-**אמרתי**בלבי כי **לא**ת**חפוץ זבח**או **מנחה**אלא **לעשות** מה שצויתני
+**אמרתי** בלבי כי **לא** ת**חפוץ זבח** או **מנחה** אלא **לעשות** מה שצויתני
 
 
 ###### Radak on Psalms 40:8:3
@@ -14635,7 +14635,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:8:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:8:3)
 
 
-**הנה באתי**לפניך
+**הנה באתי** לפניך
 
 
 ###### Radak on Psalms 40:8:4
@@ -14643,7 +14643,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:8:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:8:4)
 
 
-**במגלת ספר כתוב עלי:** ועל כל אחד מבני עמך. ו**הנה באתי** אני לקים כל מה ש**כתוב עלי**, ו**מגלת ספר**הוא ספר התורה. ואמר **כתוב** ואם על פי שזכר **מגל**ה, כי טעמו על **ספר** שהוא לשון זכר; וכן **ספר** התורה הזה (דברים לא כו ובמקומות אחרים), וגם ב**ספר** התורה הזאת (שם כה סא).
+**במגלת ספר כתוב עלי:** ועל כל אחד מבני עמך. ו**הנה באתי** אני לקים כל מה ש**כתוב עלי**, ו**מגלת ספר** הוא ספר התורה. ואמר **כתוב** ואם על פי שזכר **מגל**ה, כי טעמו על **ספר** שהוא לשון זכר; וכן **ספר** התורה הזה (דברים לא כו ובמקומות אחרים), וגם ב**ספר** התורה הזאת (שם כה סא).
 
 
 
@@ -14654,7 +14654,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:9:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:9:1)
 
 
-**לעשות רצונך אלהי חפצתי חפצי**ורצוני **לעשות רצונך.**
+**לעשות רצונך אלהי חפצתי חפצי** ורצוני **לעשות רצונך.**
 
 
 ###### Radak on Psalms 40:9:2
@@ -14662,7 +14662,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:9:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:9:2)
 
 
-**ותורתך בתוך מעי: בתוך**לבי, כי הלב בכלל ה**מעי**ם. ואמר: **בתוך מעי**, כלומר, שלא תסור מחשבתי ממנה.
+**ותורתך בתוך מעי: בתוך** לבי, כי הלב בכלל ה**מעי**ם. ואמר: **בתוך מעי**, כלומר, שלא תסור מחשבתי ממנה.
 
 
 
@@ -14689,7 +14689,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:10:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:10:3)
 
 
-**הנה שפתי לא אכלא לא**אמנע **שפתי**מלספר תמיד **צדקתך.**
+**הנה שפתי לא אכלא לא** אמנע **שפתי** מלספר תמיד **צדקתך.**
 
 
 ###### Radak on Psalms 40:10:4
@@ -14697,7 +14697,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:10:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:10:4)
 
 
-**יהוה אתה ידעת:**מה שאספר ב**שפתי** ידעו רבים, אבל מה שהוגה לבי ב**צדקתך אתה ידעת** ולא אחר זולתך; וזהו מה שאמר אחריו:
+**יהוה אתה ידעת:** מה שאספר ב**שפתי** ידעו רבים, אבל מה שהוגה לבי ב**צדקתך אתה ידעת** ולא אחר זולתך; וזהו מה שאמר אחריו:
 
 
 
@@ -14708,7 +14708,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:11:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:11:1)
 
 
-**צדקתך לא כסיתי בתוך לבי**כי אם האדם איננו חושב והוגה עליה תמיד הנה הוא מ**כס**ה אותה ומעלימה וזהו: **לא כסיתי בתוך לבי.** או פרוש **צדקתך לא כסיתי בתוך לבי:** כמו שהיא **בתוך לבי** כן אמרתי אותה לבני אדם, ו**לא כסיתי** אותה מהם; וזהו שאמר:
+**צדקתך לא כסיתי בתוך לבי** כי אם האדם איננו חושב והוגה עליה תמיד הנה הוא מ**כס**ה אותה ומעלימה וזהו: **לא כסיתי בתוך לבי.** או פרוש **צדקתך לא כסיתי בתוך לבי:** כמו שהיא **בתוך לבי** כן אמרתי אותה לבני אדם, ו**לא כסיתי** אותה מהם; וזהו שאמר:
 
 
 ###### Radak on Psalms 40:11:2
@@ -14716,7 +14716,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:11:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:11:2)
 
 
-**אמונתך ותשועתך אמרתי**ו**אמונת**האל **ותשועת**ו לחסידיו שמקים להם הבטחותיו הטובות. כי **אמונ**ה לשון קיום, כמו: ונאמן ביתך (שם ב ז טז); במקום נאמן (ישעיהו כב כג), והדומים להם. וזהו שאמר גם כן:
+**אמונתך ותשועתך אמרתי** ו**אמונת** האל **ותשועת**ו לחסידיו שמקים להם הבטחותיו הטובות. כי **אמונ**ה לשון קיום, כמו: ונאמן ביתך (שם ב ז טז); במקום נאמן (ישעיהו כב כג), והדומים להם. וזהו שאמר גם כן:
 
 
 ###### Radak on Psalms 40:11:3
@@ -14724,7 +14724,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:11:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:11:3)
 
 
-**לא כחדתי חסדך ואמתך**ה**אמת** היא קיום הטובה שהבטיח, וה**חסד** הוא יתרון הטובה על מה שהבטיח. ומלת
+**לא כחדתי חסדך ואמתך** ה**אמת** היא קיום הטובה שהבטיח, וה**חסד** הוא יתרון הטובה על מה שהבטיח. ומלת
 
 
 ###### Radak on Psalms 40:11:4
@@ -14751,7 +14751,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:12:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:12:1)
 
 
-**אתה יהוה לא תכלא רחמיך ממני חסדך ואמתך תמיד יצרוני:**כמו שהצלתני מזאת הצרה כן תצילני מכל צרה ו**לא** תמנע **רחמיך** **ממני** כשאצטרך אליהם, כי **תמיד** אני צריך אל **חסדך ואמתך** ש**יצרוני** כמו שאומר:
+**אתה יהוה לא תכלא רחמיך ממני חסדך ואמתך תמיד יצרוני:** כמו שהצלתני מזאת הצרה כן תצילני מכל צרה ו**לא** תמנע **רחמיך ממני** כשאצטרך אליהם, כי **תמיד** אני צריך אל **חסדך ואמתך** ש**יצרוני** כמו שאומר:
 
 
 
@@ -14762,7 +14762,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:13:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:13:1)
 
 
-**כי אפפו עלי רעות עד אין מספר אפפו:**הקיפו, כמו: כי אפפוני משברי מות (שמואל ב כב ה). כי בן האדם מזומן לפגעי הזמן והעולם ואין להם **מספר**, וראוי לאדם לפחד מהם שמא יגרום החטא (בבלי ברכות ד א) ואפילו, החסיד כי אדם אין צדיק בארץ אשר יעשה טוב ולא יחטא (קהלת ז כ), ולא יקרו לאדם הפגעים אם לא על ידי עון (בבלי שבת נה א), לפיכך אמר:
+**כי אפפו עלי רעות עד אין מספר אפפו:** הקיפו, כמו: כי אפפוני משברי מות (שמואל ב כב ה). כי בן האדם מזומן לפגעי הזמן והעולם ואין להם **מספר**, וראוי לאדם לפחד מהם שמא יגרום החטא (בבלי ברכות ד א) ואפילו, החסיד כי אדם אין צדיק בארץ אשר יעשה טוב ולא יחטא (קהלת ז כ), ולא יקרו לאדם הפגעים אם לא על ידי עון (בבלי שבת נה א), לפיכך אמר:
 
 
 ###### Radak on Psalms 40:13:2
@@ -14778,7 +14778,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:13:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:13:3)
 
 
-**ולא יכלתי לראות עצמו משערות ראשי לא**או**כל לראות עונ**ו**תי** כלם כי רבים המה. ומה שאמר:
+**ולא יכלתי לראות עצמו משערות ראשי לא** או**כל לראות עונ**ו**תי** כלם כי רבים המה. ומה שאמר:
 
 
 ###### Radak on Psalms 40:13:4
@@ -14797,7 +14797,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:14:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:14:1)
 
 
-**רצה יהוה**יהיה **רצ**ונך
+**רצה יהוה** יהיה **רצ**ונך
 
 
 ###### Radak on Psalms 40:14:2
@@ -14813,7 +14813,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:14:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:14:3)
 
 
-**יהוה לעזרתי חושה:**שתמהר **לעזרתי**.
+**יהוה לעזרתי חושה:** שתמהר **לעזרתי**.
 
 
 
@@ -14824,7 +14824,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:15:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:15:1)
 
 
-**יבשו ויחפרו יחד**ובזה **יבשו**האויבים
+**יבשו ויחפרו יחד** ובזה **יבשו** האויבים
 
 
 ###### Radak on Psalms 40:15:2
@@ -14832,7 +14832,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:15:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:15:2)
 
 
-**מבקשי נפשי**כאשר יראו שאתה עמדי ואין להם כח להזיקני. ומלת
+**מבקשי נפשי** כאשר יראו שאתה עמדי ואין להם כח להזיקני. ומלת
 
 
 ###### Radak on Psalms 40:15:3
@@ -14867,7 +14867,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:16:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:16:2)
 
 
-**על עקב בשתם**בשכר **בשתם** שהיו מ**ב**י**ש**ים אותי בעת צרתי. **עקב** פרושו: שכר, כמו: עקב תשמעון (דברים ז יב); עקב כי בזתני (שמואל ב יב י).
+**על עקב בשתם** בשכר **בשתם** שהיו מ**ב**י**ש**ים אותי בעת צרתי. **עקב** פרושו: שכר, כמו: עקב תשמעון (דברים ז יב); עקב כי בזתני (שמואל ב יב י).
 
 
 ###### Radak on Psalms 40:16:3
@@ -14894,7 +14894,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:17:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:17:2)
 
 
-**כל מבקשיך** **ישמחו.**
+**כל מבקשיך ישמחו.**
 
 
 ###### Radak on Psalms 40:17:3
@@ -14910,7 +14910,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:17:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:17:4)
 
 
-**אהבי תשועתך:**ו**מבקשיך** הם ה**אהב**ים **תשועתך**, שלא **יבקשו תשוע**ה ועזר מאחר.
+**אהבי תשועתך:** ו**מבקשיך** הם ה**אהב**ים **תשועתך**, שלא **יבקשו תשוע**ה ועזר מאחר.
 
 
 
@@ -14921,7 +14921,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:18:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:18:1)
 
 
-**ואני עני ואביון**אף על פי שדוד היה מלך, **עני ואביון** הוא בן אדם לרוב תצטרכו לעזרת האל, יתברך, ולתשועתו תמיד.
+**ואני עני ואביון** אף על פי שדוד היה מלך, **עני ואביון** הוא בן אדם לרוב תצטרכו לעזרת האל, יתברך, ולתשועתו תמיד.
 
 
 ###### Radak on Psalms 40:18:2
@@ -14929,7 +14929,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:18:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:18:2)
 
 
-**אדני יחשב לי עזרתי ומפלטי אתה יחשב**להטיב**לי**ול**עזר**ני ול**פלט**ני בעת צרה. וכבר פרשתי **יחשב לי** במלת **מחשבותיך**(פסוק ו). או פרוש **יחשב לי**: עניי שאני בו לכפרת **עונותי.** או פרושו מענין לא חשב אנוש (ישעיהו לג ה), כלומר: שאהיה בעיניך חשוב וטוב.
+**אדני יחשב לי עזרתי ומפלטי אתה יחשב** להטיב **לי** ול**עזר**ני ול**פלט**ני בעת צרה. וכבר פרשתי **יחשב לי** במלת **מחשבותיך** (פסוק ו). או פרוש **יחשב לי**: עניי שאני בו לכפרת **עונותי.** או פרושו מענין לא חשב אנוש (ישעיהו לג ה), כלומר: שאהיה בעיניך חשוב וטוב.
 
 
 ###### Radak on Psalms 40:18:3
@@ -14937,7 +14937,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:18:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/40:18:3)
 
 
-**אלהי אל תאחר:**כי מיד תושיעני כמו שאמר (פסוק יד): **לעזרתי חושה.**
+**אלהי אל תאחר:** כי מיד תושיעני כמו שאמר (פסוק יד): **לעזרתי חושה.**
 
 
 
@@ -14970,7 +14970,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:2:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:2:2)
 
 
-**ביום רעה** **ביום**שיכבד חליו והוא קרוב למות
+**ביום רעה ביום** שיכבד חליו והוא קרוב למות
 
 
 ###### Radak on Psalms 41:2:3
@@ -14978,7 +14978,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:2:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:2:3)
 
 
-**ימלטהו יהוה:** תפלה. וכן: **יי' ישמרהו** (פסוק ג); **יי' יסעדנו** (פסוק ד). ויעיד על זה הפרוש: **ואל תתנהו**(פסוק ג), כי מלת **אל** תחנה ובקשה, או דרך מצוה. ויתכן לפרש הפסוקים בענין הזה, כלומר, כי כן יעשה האל עם החולה שהוא **ימלטהו** ו**יסעד**הו **ויחיהו** (ג ד), ולא הרופאים, כי לא תועיל לו רפואתם אלא בעזר האלהים. ויהיה פרוש **ואל:** ולא, כמו: ודרך נתיבה אל מות ¹ (משלי יב כח). ואדני אבי, זכרו לברכה, פרש כי אלה הפסוקים דברי המבקר לנחם החולה. ויאמר לו: שלא יפחד מהחלי ויתחזק בלבו, כי **ביום רעה ימלטהו יי'**ו**ישמרהו**.
+**ימלטהו יהוה:** תפלה. וכן: **יי' ישמרהו** (פסוק ג); **יי' יסעדנו** (פסוק ד). ויעיד על זה הפרוש: **ואל תתנהו** (פסוק ג), כי מלת **אל** תחנה ובקשה, או דרך מצוה. ויתכן לפרש הפסוקים בענין הזה, כלומר, כי כן יעשה האל עם החולה שהוא **ימלטהו** ו**יסעד**הו **ויחיהו** (ג ד), ולא הרופאים, כי לא תועיל לו רפואתם אלא בעזר האלהים. ויהיה פרוש **ואל:** ולא, כמו: ודרך נתיבה אל מות ¹ (משלי יב כח). ואדני אבי, זכרו לברכה, פרש כי אלה הפסוקים דברי המבקר לנחם החולה. ויאמר לו: שלא יפחד מהחלי ויתחזק בלבו, כי **ביום רעה ימלטהו יי'** ו**ישמרהו**.
 
 footnotes:
 ¹ ראה ספר השרשים לרבנו המחבר.
@@ -14992,7 +14992,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:3:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:3:1)
 
 
-**יהוה ישמרהו ישמרהו**מן המות
+**יהוה ישמרהו ישמרהו** מן המות
 
 
 ###### Radak on Psalms 41:3:2
@@ -15000,7 +15000,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:3:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:3:2)
 
 
-**ויחיהו**וירפאהו שלא יאריך חליו.
+**ויחיהו** וירפאהו שלא יאריך חליו.
 
 
 ###### Radak on Psalms 41:3:3
@@ -15030,7 +15030,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:4:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:4:1)
 
 
-**יהוה יסעדנו על ערש דוי**אף על פי שהוא שוכב **על ערש דוי:** שיש לו מ**דוי**ם וחליים רעים, **יי' יסעדנו** שלא ימוט. או פרושו: שיתן לו כח להפך מצדו על צדו. ו**דוי** בשקל שם איל, סבך.
+**יהוה יסעדנו על ערש דוי** אף על פי שהוא שוכב **על ערש דוי:** שיש לו מ**דוי**ם וחליים רעים, **יי' יסעדנו** שלא ימוט. או פרושו: שיתן לו כח להפך מצדו על צדו. ו**דוי** בשקל שם איל, סבך.
 
 
 ###### Radak on Psalms 41:4:2
@@ -15049,7 +15049,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:5:1)
 
 
-**אני אמרתי יהוה חנני**עד זה הפסוק דברי המבקר; ומזה הפסוק עד: **ותציבני לפניך לעולם**(פסוק יג) הם דברי החולה. **אני**עיני לאל ו**אמר** לו: שי**חנני.** ואמר:
+**אני אמרתי יהוה חנני** עד זה הפסוק דברי המבקר; ומזה הפסוק עד: **ותציבני לפניך לעולם** (פסוק יג) הם דברי החולה. **אני** עיני לאל ו**אמר** לו: שי**חנני.** ואמר:
 
 
 ###### Radak on Psalms 41:5:2
@@ -15057,7 +15057,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:5:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:5:2)
 
 
-**רפאה נפשי כי חטאתי לך:** ולא אמר **רפאה**גופי, כי סבת חליו הם עונותיו; ואם ירפא האל הנפש מחליה, והוא בכפרת העונות, נרפא הגוף.
+**רפאה נפשי כי חטאתי לך:** ולא אמר **רפאה** גופי, כי סבת חליו הם עונותיו; ואם ירפא האל הנפש מחליה, והוא בכפרת העונות, נרפא הגוף.
 
 
 
@@ -15068,7 +15068,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:6:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:6:1)
 
 
-**אויבי יאמרו רע לי**כנגד הדברים שאמר המבקר הטוב אמר החולה: אתה אמרת טוב, אבל ידעתי כי **אויבי יאמרו רע** בעבורי, ו**יאמרו** הפך מה שאמרת; ו**יאמרו:**
+**אויבי יאמרו רע לי** כנגד הדברים שאמר המבקר הטוב אמר החולה: אתה אמרת טוב, אבל ידעתי כי **אויבי יאמרו רע** בעבורי, ו**יאמרו** הפך מה שאמרת; ו**יאמרו:**
 
 
 ###### Radak on Psalms 41:6:2
@@ -15076,7 +15076,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:6:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:6:2)
 
 
-**מתי ימות ואבד שמו:**כי חליי יאריך בעיניהם ויתאוו וישאלו שא**מות** בקרוב מן החלי.
+**מתי ימות ואבד שמו:** כי חליי יאריך בעיניהם ויתאוו וישאלו שא**מות** בקרוב מן החלי.
 
 
 
@@ -15087,7 +15087,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:7:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:7:1)
 
 
-**ואם בא לראות**ואם אחד מהם י**בא לראות**י ולבקרני,
+**ואם בא לראות** ואם אחד מהם י**בא לראות**י ולבקרני,
 
 
 ###### Radak on Psalms 41:7:2
@@ -15095,7 +15095,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:7:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:7:2)
 
 
-**שוא ידבר** שאם **ידבר**טוב בפיו אין טוב ב**לבו**, כי
+**שוא ידבר** שאם **ידבר** טוב בפיו אין טוב ב**לבו**, כי
 
 
 ###### Radak on Psalms 41:7:3
@@ -15103,7 +15103,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:7:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:7:3)
 
 
-**לבו יקבץ און לו יצא לחוץ ידבר:**ואדני אבי, זכרו לברכה, פרש **שוא ידבר:** כי **ידבר** אחת רכה ואחת קשה לשבר לבי, כמו שאמר אחד שנכנס לבקר את החולה ואמר לו: קשה עלי חליך, כי כבד הוא, כי מזה החלי מת אבי. **יקבץ און לו:** לעצמו הוא **ק**ו**בץ** **און**; ב**לבו**: שאינו מוציא בשפתיו, ואינו משמיע לאמרים בפני, אבל ב**חוץ ידבר** לאחרים ה**רע** שיהיה **ק**ו**בץ**ב**לבו**.
+**לבו יקבץ און לו יצא לחוץ ידבר:** ואדני אבי, זכרו לברכה, פרש **שוא ידבר:** כי **ידבר** אחת רכה ואחת קשה לשבר לבי, כמו שאמר אחד שנכנס לבקר את החולה ואמר לו: קשה עלי חליך, כי כבד הוא, כי מזה החלי מת אבי. **יקבץ און לו:** לעצמו הוא **ק**ו**בץ און**; ב**לבו**: שאינו מוציא בשפתיו, ואינו משמיע לאמרים בפני, אבל ב**חוץ ידבר** לאחרים ה**רע** שיהיה **ק**ו**בץ** ב**לבו**.
 
 
 
@@ -15114,7 +15114,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:8:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:8:1)
 
 
-**יחד עלי יתלחשו כל שנאי**כש**יצא לחוץ** המבקר הרע יתחבר עם שאר **שנאי**ו**יתלחשו**זה עם זה **עלי.** וה**לחש** הוא ה**דבור** בחשאי.
+**יחד עלי יתלחשו כל שנאי** כש**יצא לחוץ** המבקר הרע יתחבר עם שאר **שנאי** ו**יתלחשו** זה עם זה **עלי.** וה**לחש** הוא ה**דבור** בחשאי.
 
 
 ###### Radak on Psalms 41:8:2
@@ -15133,7 +15133,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:9:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:9:1)
 
 
-**דבר בליעל יצוק בו ואשר שכב לא יוסיף לקום:** וזהו מן הדברים הרעים שאומרים וחושבים **עלי**. ומה הם אומרים? **דבר בליעל יצוק בו**, פרושו: חלי קשה ורע דבק **בו**, ו**לא**י**קום** עוד ממ**שכב**ו כי ימות מהחלי, כי חלי קשה הוא. ופרוש **יצוק**: דבק, כמו: לבי **יצוק** כמו אבן ו**יצוק** כפלח תחתית (איוב מאט ז). או פרוש **דבר בליעל**: על העון, כלומר: עון גדול **יצוק בו** וראוי הוא לעונש גדול לפיכך **לא** י**קום** ממ**שכב**ו עוד.
+**דבר בליעל יצוק בו ואשר שכב לא יוסיף לקום:** וזהו מן הדברים הרעים שאומרים וחושבים **עלי**. ומה הם אומרים? **דבר בליעל יצוק בו**, פרושו: חלי קשה ורע דבק **בו**, ו**לא** י**קום** עוד ממ**שכב**ו כי ימות מהחלי, כי חלי קשה הוא. ופרוש **יצוק**: דבק, כמו: לבי **יצוק** כמו אבן ו**יצוק** כפלח תחתית (איוב מאט ז). או פרוש **דבר בליעל**: על העון, כלומר: עון גדול **יצוק בו** וראוי הוא לעונש גדול לפיכך **לא** י**קום** ממ**שכב**ו עוד.
 
 
 
@@ -15144,7 +15144,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:10:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:10:1)
 
 
-**גם איש שלומי אשר בטחתי בו**כל אלה דברי החולה, כי כל אדם יש לו **ש**ו**נא**ים, וכאשר יחלה ותמוט רגלו, אפילו אותם שהיה חושב לאוהבים שבו לאויבים ולאורבים, כמו שאמר תכתוב (משלי יט ז): כל אחי רש שנאהו.
+**גם איש שלומי אשר בטחתי בו** כל אלה דברי החולה, כי כל אדם יש לו **ש**ו**נא**ים, וכאשר יחלה ותמוט רגלו, אפילו אותם שהיה חושב לאוהבים שבו לאויבים ולאורבים, כמו שאמר תכתוב (משלי יט ז): כל אחי רש שנאהו.
 
 
 ###### Radak on Psalms 41:10:2
@@ -15152,7 +15152,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:10:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:10:2)
 
 
-**אוכל לחמי הגדיל עלי עקב:**ואפילו **אוכל לחמ**ו, שהוא **בוטח** בו יותר, גם הוא יבגוד בו. ופרוש **הגדיל עלי עקב:**כאלו אני מדרך רגלו כך הוא מת**גדל עלי**, ולא יבקרני כראוי.
+**אוכל לחמי הגדיל עלי עקב:** ואפילו **אוכל לחמ**ו, שהוא **בוטח** בו יותר, גם הוא יבגוד בו. ופרוש **הגדיל עלי עקב:** כאלו אני מדרך רגלו כך הוא מת**גדל עלי**, ולא יבקרני כראוי.
 
 
 
@@ -15163,7 +15163,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:11:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:11:1)
 
 
-**ואתה יהוה חנני והקימני**כי הם אומרים ש**לא**א**קום**; ו**אתה**ת**קימני**
+**ואתה יהוה חנני והקימני** כי הם אומרים ש**לא** א**קום**; ו**אתה** ת**קימני**
 
 
 ###### Radak on Psalms 41:11:2
@@ -15171,7 +15171,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:11:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:11:2)
 
 
-**ואשלמה להם:**מה שאמרו **רע עלי** בעודני חולה. ולא אמר שיעשה להם רע, שהרי אמר: ואחלצה צוררי ריקם (תהלים ז ה); אלא שהת**של**ו**ם** הוא: שלא ילבש שק בחלותם, ולא יתפלל עליהם, ולא יצר לצרותם. וראיתי בדברי הגאון (רבנו סעדיה ¹: **ואשלמה להם** טובות תחת רעות כמו שהיה מנהגו, כמו שאמר: ואני בחלותם לבושי שק (שם לה יג).
+**ואשלמה להם:** מה שאמרו **רע עלי** בעודני חולה. ולא אמר שיעשה להם רע, שהרי אמר: ואחלצה צוררי ריקם (תהלים ז ה); אלא שהת**של**ו**ם** הוא: שלא ילבש שק בחלותם, ולא יתפלל עליהם, ולא יצר לצרותם. וראיתי בדברי הגאון (רבנו סעדיה ¹: **ואשלמה להם** טובות תחת רעות כמו שהיה מנהגו, כמו שאמר: ואני בחלותם לבושי שק (שם לה יג).
 
 footnotes:
 ¹ ראה: Ewald, Ueber die arabisch geschriebenen Werke Jüdischer Sprachgelehrten (Stuttgart, 1844, Svo.) I, צד לד.
@@ -15185,7 +15185,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:12:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:12:1)
 
 
-**בזאת ידעתי כי חפצת בי כי לא יריע איבי עלי:**אם ת**קימני** א**דע** ואכיר **כי חפצת בי** שלא תרצה שי**ריע איבי עלי**, כמו שהיו אומרים שא**מות** מן החלי, והיו חושבים לשמוח ולהגדיל פיהם בשחוק עלי; וזהו פרוש **יריע**.
+**בזאת ידעתי כי חפצת בי כי לא יריע איבי עלי:** אם ת**קימני** א**דע** ואכיר **כי חפצת בי** שלא תרצה שי**ריע איבי עלי**, כמו שהיו אומרים שא**מות** מן החלי, והיו חושבים לשמוח ולהגדיל פיהם בשחוק עלי; וזהו פרוש **יריע**.
 
 
 
@@ -15212,7 +15212,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:13:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:13:3)
 
 
-**ותציבני** כלומר שת**קימני** **ותציבני**חי ובריא
+**ותציבני** כלומר שת**קימני ותציבני** חי ובריא
 
 
 ###### Radak on Psalms 41:13:4
@@ -15220,7 +15220,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:13:4](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:13:4)
 
 
-**לפניך** כלומר: לעבודתך. ואמר עבר במקום עתיד: **תמכת ותציבני**כמנהג. וטעם
+**לפניך** כלומר: לעבודתך. ואמר עבר במקום עתיד: **תמכת ותציבני** כמנהג. וטעם
 
 
 ###### Radak on Psalms 41:13:5
@@ -15239,7 +15239,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:14:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/41:14:1)
 
 
-**ברוך יהוה אלהי ישראל מהעולם ועד העולם אמן ואמן:**הם דברי המשורר. נותן הודאה ל**אל** בכלותו הספר כמו שהוא מנהג הסופרים. וכן עשה בתכלית ארבעת הספרים. ובתכלית הספר החמישי שהיא תכלית כל הספר נתן תהלה בשלשה עשר הלולים. ואמר: **ברוך יי' אלהי ישראל** שעזרני עד כה, **מהעולם ועד העולם:** מהזמן הראשון **עד** הזמן האחרון, כלומר כל הימים. **אמן ואמן:** קיום וקיום, כמו שעונה אדם **אמן**אחר הברכה לקים הברכה; כי **אמן** לשון קיום. וכן: ונאמן ביתך (שמואל ב ז טז); במקום נאמן (ישעיהו כב כג) והדומים להם.
+**ברוך יהוה אלהי ישראל מהעולם ועד העולם אמן ואמן:** הם דברי המשורר. נותן הודאה ל**אל** בכלותו הספר כמו שהוא מנהג הסופרים. וכן עשה בתכלית ארבעת הספרים. ובתכלית הספר החמישי שהיא תכלית כל הספר נתן תהלה בשלשה עשר הלולים. ואמר: **ברוך יי' אלהי ישראל** שעזרני עד כה, **מהעולם ועד העולם:** מהזמן הראשון **עד** הזמן האחרון, כלומר כל הימים. **אמן ואמן:** קיום וקיום, כמו שעונה אדם **אמן** אחר הברכה לקים הברכה; כי **אמן** לשון קיום. וכן: ונאמן ביתך (שמואל ב ז טז); במקום נאמן (ישעיהו כב כג) והדומים להם.
  שלים ולא שלימו רחמי שמיא.
 
 
@@ -16685,7 +16685,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/47:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/47:2:1)
 
 
-**כל**אומרים ישראל כל העמים יתקעו כף ושמחו עמנו כבר ידעתם כי הוא האלהים והוא המלך על כל הארץ:
+**כל** אומרים ישראל כל העמים יתקעו כף ושמחו עמנו כבר ידעתם כי הוא האלהים והוא המלך על כל הארץ:
 
 
 
@@ -17227,7 +17227,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/49:11:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/49:11:2)
 
 
-**וחילם.**שיתעסקו בו בעודם יעזבוהו לאחרים מה יועיל להם, והחכמה שהתעסקו בה החכמים תועיל להם אחר מיתה:
+**וחילם.** שיתעסקו בו בעודם יעזבוהו לאחרים מה יועיל להם, והחכמה שהתעסקו בה החכמים תועיל להם אחר מיתה:
 
 
 
@@ -20702,7 +20702,7 @@ for. You have been a refuge for me many times, therefore, I will call to you
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/62:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/62:2:1)
 
 
-**אך,**לא תוחיל אל אל אחר כי ממנו תהיה לי ישועתי:
+**אך,** לא תוחיל אל אל אחר כי ממנו תהיה לי ישועתי:
 
 
 ###### Radak on Psalms 62:2:2
@@ -22458,7 +22458,7 @@ Girded with might: He does not acquire His might from someone else when He needs
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/68:20:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/68:20:2)
 
 
-**יעמוס,**פירושו ישא וחסר ברכותיו או טובותיו ויתפרש החסרון לפי הענין, או פירוש יעמס לנו ישועתינו שזכר אחר כן, ופירושו האל יעמוס לנו ישועתינו ויום יום ברוך הוא:
+**יעמוס,** פירושו ישא וחסר ברכותיו או טובותיו ויתפרש החסרון לפי הענין, או פירוש יעמס לנו ישועתינו שזכר אחר כן, ופירושו האל יעמוס לנו ישועתינו ויום יום ברוך הוא:
 
 
 
@@ -24105,7 +24105,7 @@ Girded with might: He does not acquire His might from someone else when He needs
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/72:7:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/72:7:3)
 
 
-**בלי** ירח**,**כלומר כל זמן שהעולם קיים. אם על שלמה הוא על דרך הפלגה כמו שפירשנו. ואם על מלך המשיח הוא כמשמעו שכל ימי עולם יהיה שלום:
+**בלי** ירח**,** כלומר כל זמן שהעולם קיים. אם על שלמה הוא על דרך הפלגה כמו שפירשנו. ואם על מלך המשיח הוא כמשמעו שכל ימי עולם יהיה שלום:
 
 
 
@@ -25008,7 +25008,7 @@ And they will be satisfied with water. Without the specified detail, it means th
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/74:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/74:2:1)
 
 
-**זכור.** כמו שקניתם אז ממצרים כן תקנה אותם מבבל עוד וטעם קנית שהיו עובדים למצרים כאלו מכורים היו בידם:**שבט נחלתך.** זכר כל השבטים כאחד לפי שהיו מיוחדים במצרים בין עם אחד והם היו שם נחלת ה' קרואים בשמו, או אמר נחלתך באשר קנה אותם מבית עבדים נקראו נחלתו:
+**זכור.** כמו שקניתם אז ממצרים כן תקנה אותם מבבל עוד וטעם קנית שהיו עובדים למצרים כאלו מכורים היו בידם: **שבט נחלתך.** זכר כל השבטים כאחד לפי שהיו מיוחדים במצרים בין עם אחד והם היו שם נחלת ה' קרואים בשמו, או אמר נחלתך באשר קנה אותם מבית עבדים נקראו נחלתו:
 
 
 ###### Radak on Psalms 74:2:2
@@ -27210,7 +27210,7 @@ And they will be satisfied with water. Without the specified detail, it means th
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/78:63:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/78:63:2)
 
 
-**ובתולותיו** לא הוללו**,**כיון שמתו הבחורים לא נכנסו לחופה שהיו נשואות לבחורים שמתו אם היו חיים:
+**ובתולותיו** לא הוללו**,** כיון שמתו הבחורים לא נכנסו לחופה שהיו נשואות לבחורים שמתו אם היו חיים:
 
 
 ###### Radak on Psalms 78:63:3
@@ -28374,7 +28374,7 @@ And they will be satisfied with water. Without the specified detail, it means th
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/81:16:3](https://torahapp.org/share/book/Radak%20on%20Psalms/r/81:16:3)
 
 
-**ויהי** עתם לעולם**,**עת וזמן ברכתם שהוחל בטוב יהיה לעולם בלי הפסק אם היה שומע לקול ה':
+**ויהי** עתם לעולם**,** עת וזמן ברכתם שהוחל בטוב יהיה לעולם בלי הפסק אם היה שומע לקול ה':
 
 
 
@@ -28407,7 +28407,7 @@ And they will be satisfied with water. Without the specified detail, it means th
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/82:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/82:1:1)
 
 
-**מזמור.** זה המזמור נאמר על השופטים שהיו שופטים בעול אולי היה בימי יהושפט כי ראינו שהעמיד שופטי ארץ בכל ערי יהודה והזהירם מאד עליו כי היו שופטים קודם זה בעול: אמר**אלהים נצב בעדת אל.** כלומר כבודו עמהם להשגיח יותר משאר דיינים לפקוד עליהם כמעשיהם כמו שכתוב רק אתכם ידעתי מכל משפחות האדמה על כן אפקוד עליכם את כל עונותיכם:
+**מזמור.** זה המזמור נאמר על השופטים שהיו שופטים בעול אולי היה בימי יהושפט כי ראינו שהעמיד שופטי ארץ בכל ערי יהודה והזהירם מאד עליו כי היו שופטים קודם זה בעול: אמר **אלהים נצב בעדת אל.** כלומר כבודו עמהם להשגיח יותר משאר דיינים לפקוד עליהם כמעשיהם כמו שכתוב רק אתכם ידעתי מכל משפחות האדמה על כן אפקוד עליכם את כל עונותיכם:
 
 
 ###### Radak on Psalms 82:1:2
@@ -29283,7 +29283,7 @@ And they will be satisfied with water. Without the specified detail, it means th
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/85:11:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/85:11:2)
 
 
-**נשקו,**כלומר אחים ורעים כיון שיהיה אמת וצדק בבני אדם יהיה להם מהאל יתברך חסד ושלום:
+**נשקו,** כלומר אחים ורעים כיון שיהיה אמת וצדק בבני אדם יהיה להם מהאל יתברך חסד ושלום:
 
 
 
@@ -29640,7 +29640,7 @@ And they will be satisfied with water. Without the specified detail, it means th
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/87:1:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/87:1:1)
 
 
-**לבני.** כבר פירשתי בתחילת ספר השני טעם לבני קרח וזה המזמור על שבח ציון חברו דוד ונתנו לבני קרח לשורר, או חבר אותו על עצמו: ופירוש **יסודתו.** יסודת השיר בהררי קדש שהם ירושלים: ואמר**הררי.** לשון רבים כי הר ציון אחד והר המוריה שהוא הר הבית אחד או אמר כן בעבור ההרים הסמוכים לירושלים: והזכיר
+**לבני.** כבר פירשתי בתחילת ספר השני טעם לבני קרח וזה המזמור על שבח ציון חברו דוד ונתנו לבני קרח לשורר, או חבר אותו על עצמו: ופירוש **יסודתו.** יסודת השיר בהררי קדש שהם ירושלים: ואמר **הררי.** לשון רבים כי הר ציון אחד והר המוריה שהוא הר הבית אחד או אמר כן בעבור ההרים הסמוכים לירושלים: והזכיר
 
 
 
@@ -30773,7 +30773,7 @@ And they will be satisfied with water. Without the specified detail, it means th
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/89:45:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/89:45:2)
 
 
-**מגרתה,**כמו תרגום ויפול רוכבו אחור וימגר רוכביהון:
+**מגרתה,** כמו תרגום ויפול רוכבו אחור וימגר רוכביהון:
 
 
 
@@ -32068,7 +32068,7 @@ Good [It is good to praise the Name]: The Sabbath Day is better for praising the
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/94:17:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/94:17:1)
 
 
-**לולי, דומה,**כמו כרותה, או הוא שם כלומר שכנה במקום הכריתות והוא הקבר:
+**לולי, דומה,** כמו כרותה, או הוא שם כלומר שכנה במקום הכריתות והוא הקבר:
 
 
 ###### Radak on Psalms 94:17:2
@@ -32106,7 +32106,7 @@ Good [It is good to praise the Name]: The Sabbath Day is better for praising the
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/94:19:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/94:19:2)
 
 
-**תנחומיך. ישעשעו,**הנחמות הכתובות בדברי הנביאים הם ישעשעו וישמחו נפשי כי ידעי כי לא יעזבוני:
+**תנחומיך. ישעשעו,** הנחמות הכתובות בדברי הנביאים הם ישעשעו וישמחו נפשי כי ידעי כי לא יעזבוני:
 
 
 ###### Radak on Psalms 94:19:3
@@ -32869,7 +32869,7 @@ They did not recognize all the miracles that I made for them, and they feared en
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/98:2:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/98:2:1)
 
 
-**הודיע,**חצי הפסוק האחרון הוא פירוש חצי הפסוק הראשון:
+**הודיע,** חצי הפסוק האחרון הוא פירוש חצי הפסוק הראשון:
 
 
 
@@ -37597,7 +37597,7 @@ They did not recognize all the miracles that I made for them, and they feared en
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/112:5:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/112:5:1)
 
 
-**טוב,**ספר ממדת האדם הישר מדת הצדקה ואמר טוב איש כמו אשרי איש, ואמר שהוא חונן כלומר נותן לעניים ומלוה לעניים הצנועים שלא יקבלו מתנה:
+**טוב,** ספר ממדת האדם הישר מדת הצדקה ואמר טוב איש כמו אשרי איש, ואמר שהוא חונן כלומר נותן לעניים ומלוה לעניים הצנועים שלא יקבלו מתנה:
 
 
 ###### Radak on Psalms 112:5:2
@@ -40110,7 +40110,7 @@ There are manuscripts [of the book of Psalms] in which this verse [115:1] is not
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/119:89:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/119:89:2)
 
 
-**לעולם,**הפרטים אובדים והכללים עומדים:
+**לעולם,** הפרטים אובדים והכללים עומדים:
 
 
 
@@ -40566,7 +40566,7 @@ There are manuscripts [of the book of Psalms] in which this verse [115:1] is not
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/119:122:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/119:122:1)
 
 
-**ערוב,**כמו וערבה לה', אבל זה פעל יוצא כלומר היטיב והכשר עבדך לטוב שלא יעשקוני זדים:
+**ערוב,** כמו וערבה לה', אבל זה פעל יוצא כלומר היטיב והכשר עבדך לטוב שלא יעשקוני זדים:
 
 
 
@@ -42169,7 +42169,7 @@ There are manuscripts [of the book of Psalms] in which this verse [115:1] is not
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/128:3:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/128:3:2)
 
 
-**בניך כשתילי זיתים.** והמשיל אותם לזית כי עץ הזית אינו מקבל ההרכבה מעץ אחר והשתילים טובים בני אביהם כך הבנים שיולדו מאשה זאת לא יהיה בהם חשד ממזרות, כי אמם צנועה ולא נזקקה אלא לבעלה ועוד המשילם לזתים כי עץ הזתים יהיו ירוקים ולחים כל ימות השנה כך הם יהיו בהודם הטובים במעשיהם הטובות: ואמר**סביב לשלחנך.** שיהיו לפניך לשרתך בעת שתאכלס יהיו תמיד סביב לשולחנך שלא יהיו משולחים זוללים וסובאים אלא לא יאכלו ולא ישתו אלא על שולחנך:
+**בניך כשתילי זיתים.** והמשיל אותם לזית כי עץ הזית אינו מקבל ההרכבה מעץ אחר והשתילים טובים בני אביהם כך הבנים שיולדו מאשה זאת לא יהיה בהם חשד ממזרות, כי אמם צנועה ולא נזקקה אלא לבעלה ועוד המשילם לזתים כי עץ הזתים יהיו ירוקים ולחים כל ימות השנה כך הם יהיו בהודם הטובים במעשיהם הטובות: ואמר **סביב לשלחנך.** שיהיו לפניך לשרתך בעת שתאכלס יהיו תמיד סביב לשולחנך שלא יהיו משולחים זוללים וסובאים אלא לא יאכלו ולא ישתו אלא על שולחנך:
 
 
 
@@ -45575,7 +45575,7 @@ God is close to all who call Him. From whichever people that they may be, provid
 **רצון יראיו.** יקראוהו באמת ויעשה רצונם במה שיבקשו ממנו וישמע שועתם ויושיעם מצרה שתבא בעולם או שתבא להם לכפרת עונותם:
 
 
-**He will fulfil the desire of those who fear him (רצון יראיו)**: He will truly call upon Him and fulfill their desires in what they ask of Him. He will hear their cry and save them from distress that may come upon them in the world or that comes to them to atone for their sins.
+**He will fulfil the desire of those who fear him (רצון יראיו)** : He will truly call upon Him and fulfill their desires in what they ask of Him. He will hear their cry and save them from distress that may come upon them in the world or that comes to them to atone for their sins.
 
 
 

@@ -212,7 +212,7 @@ Mavoi, without many statements - ...in the same Mishnah.
 דלא שלטא בה עינא - שאינו רואה את הסכך וסוכה היינו סכך כשמה:
 
 
-That the eyes won't ''rule'' there- for they won't see the S'chach, And [this is important because] A sukkah IS its S'chach, like it sounds like. (meaning that the Hebrew words Sukkah - סוכה has the Shoresh of ס כ, implying that the Ikur point of a Sukkah is its S'chach spelled סכך).
+That the eyes won't ''rule'' there- for they won't see the S'chach, And [this is important because] A sukkah IS its S'chach, like it sounds like. (meaning that the Hebrew words Sukkah - סוכה has the Shoresh of ס & כ, implying that the Ikur point of a Sukkah is its S'chach spelled סכך).
 
 
 

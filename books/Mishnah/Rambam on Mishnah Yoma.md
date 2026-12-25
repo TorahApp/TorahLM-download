@@ -813,7 +813,7 @@ And the explanation of "שתיה" is foundation, and according to the truth the 
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Yoma/r/5:3:2](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Yoma/r/5:3:2)
 
 
-**כמצליף כמי שמלקה בשוט:**
+**כמצליף כמי שמלקה בשוט:** 
 והיה מחזיר פעמיים מלת אחת כדי שלא יטעה במנין. והיה מונה ההזאה הראשונה מכלל שבע של מטה והש"י אמר [שם] והזה באצבעו והיא ההזאה הראשונה ואח"כ מן הדם באצבעו ז' פעמים כך באה הקבלה וכאילו הוא העיקר:
 
 

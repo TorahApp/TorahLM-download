@@ -430,7 +430,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%201%3B%20The%20Call%20to%20Responsibility,_1%3B%20The%20Ethics%20of%20Responsibility/r/4](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%201%3B%20The%20Call%20to%20Responsibility,_1%3B%20The%20Ethics%20of%20Responsibility/r/4)
 
 
-**האתיקה של האחריות**היא מן הרעיונות הייחודיים והמאתגרים ביותר של היהדות. לפי רעיון זה, אלוהים מזמין אותנו להיות, כלשון חכמים, ״שותפים במעשה בראשית״. האלוהים שברא את העולם באהבה קורא לנו לברוא באהבה. האלוהים שנתן לנו את מתנת החירות מבקש מאיתנו להשתמש בה כדי לכבד את חירותו של זולתנו ולהעצימה. אלוהים, ה׳אחֵר׳ האולטימטיבי, מבקש מאיתנו להושיט את ידנו ל׳אחר׳ האנושי. אלוהים דומה למורה יותר מכפי שהוא דומה למאמן אישי: יותר משהוא עושה את רצוננו, הוא מלמד אותנו כיצד לעשות את רצונו שלו. החיים הם קריאתו של אלוהים לאחריות. זה נושאו של הספר שלפנינו.
+**האתיקה של האחריות** היא מן הרעיונות הייחודיים והמאתגרים ביותר של היהדות. לפי רעיון זה, אלוהים מזמין אותנו להיות, כלשון חכמים, ״שותפים במעשה בראשית״. האלוהים שברא את העולם באהבה קורא לנו לברוא באהבה. האלוהים שנתן לנו את מתנת החירות מבקש מאיתנו להשתמש בה כדי לכבד את חירותו של זולתנו ולהעצימה. אלוהים, ה׳אחֵר׳ האולטימטיבי, מבקש מאיתנו להושיט את ידנו ל׳אחר׳ האנושי. אלוהים דומה למורה יותר מכפי שהוא דומה למאמן אישי: יותר משהוא עושה את רצוננו, הוא מלמד אותנו כיצד לעשות את רצונו שלו. החיים הם קריאתו של אלוהים לאחריות. זה נושאו של הספר שלפנינו.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Part 1; The Call to Responsibility, 1; The Ethics of Responsibility 5
@@ -1002,7 +1002,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%201%3B%20The%20Call%20to%20Responsibility,_2%3B%20Faith%20as%20Protest/r/18](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%201%3B%20The%20Call%20to%20Responsibility,_2%3B%20Faith%20as%20Protest/r/18)
 
 
-הוא נולד מתוך האמונה שהעולם שהוליד אותנו אינו אדיש לקיומנו. שאין זה מקרה שרק אנו לבדנו, מכל צורות החיים, שואלים שאלות. יש משהו בלב ההוויה — משהו ש**הוא** לב ההוויה — המגיב לנו, בני האדם, ו**מלמד אותנו**לשאול שאלות. אנחנו כאן מפני שמישהו רצה שנהיה כאן. מישהו שזהותו או מהותו לא נעלמו מאיתנו; שכן במחווה של האנשה, שאין רדיקלית כמוה, התורה מספרת לנו ש**ה׳ מדַבר**. היקום אינו דומם. וממילותיו של מי שמדבר מתרקמת שאלה במוחו של מי שמאזין.
+הוא נולד מתוך האמונה שהעולם שהוליד אותנו אינו אדיש לקיומנו. שאין זה מקרה שרק אנו לבדנו, מכל צורות החיים, שואלים שאלות. יש משהו בלב ההוויה — משהו ש**הוא** לב ההוויה — המגיב לנו, בני האדם, ו**מלמד אותנו** לשאול שאלות. אנחנו כאן מפני שמישהו רצה שנהיה כאן. מישהו שזהותו או מהותו לא נעלמו מאיתנו; שכן במחווה של האנשה, שאין רדיקלית כמוה, התורה מספרת לנו ש**ה׳ מדַבר**. היקום אינו דומם. וממילותיו של מי שמדבר מתרקמת שאלה במוחו של מי שמאזין.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Part 1; The Call to Responsibility, 2; Faith as Protest 19
@@ -2302,7 +2302,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%201%3B%20The%20Call%20to%20Responsibility,_4%3B%20Love%20as%20Deed/r/52](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%201%3B%20The%20Call%20to%20Responsibility,_4%3B%20Love%20as%20Deed/r/52)
 
 
-״אענה לך, בני״, אמר הרבי. ״איך **יכול**המשיח לבוא? חשוב לרגע: אם הוא היה בחסידות אחת, בחסידות השנייה לא היו מכירים בו. אם הוא היה חסיד כלשהו, המתנגדים לא היו מכירים בו. אם הוא היה אורתודוכסי, הרפורמים לא היו מכירים בו. אם הוא היה דתי, החילונים לא היו מכירים בו. אז איך הוא יכול לבוא?
+״אענה לך, בני״, אמר הרבי. ״איך **יכול** המשיח לבוא? חשוב לרגע: אם הוא היה בחסידות אחת, בחסידות השנייה לא היו מכירים בו. אם הוא היה חסיד כלשהו, המתנגדים לא היו מכירים בו. אם הוא היה אורתודוכסי, הרפורמים לא היו מכירים בו. אם הוא היה דתי, החילונים לא היו מכירים בו. אז איך הוא יכול לבוא?
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Part 1; The Call to Responsibility, 4; Love as Deed 53
@@ -2493,7 +2493,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%201%3B%20The%20Call%20to%20Responsibility,_5%3B%20Sanctifying%20the%20Name/r/16](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%201%3B%20The%20Call%20to%20Responsibility,_5%3B%20Sanctifying%20the%20Name/r/16)
 
 
-ההבדל בין ויקרא ליחזקאל הוא שבספר ויקרא הדגש נמצא במילה ׳קידוש׳, ואילו בספר יחזקאל המילה החשובה היא ׳שֵם׳. לא אלוהים הוא שמקודש או מחולל — הדבר אינו אפשרי — אלא ׳שמו׳. שֵם, כמקובל בלשון המקרא, הוא מה שהיינו מכנים היום מוניטין, מעמד או תדמית. התורה, לכל אורכה, מייחסת לכך חשיבות של ממש. ה׳ אומר למשה: ״ואני אקשה את לב פרעה, והרביתי את אֹתֹתַי ואת מופתַי בארץ מצרים […] **ויָדעו מצרַים כי אני ה׳**״ (שמות ז, ג–ה). כשה׳ מצווה על משה לנטות ידו על ים סוף, לבקוע אותו לשניים ולעבור עם בני ישראל בחרָבה, הוא אומר: ״ואני הנני מחזק את לב מצרַים ויבֹאו אחריהם, וְאִכָּבְדָה בפרעה ובכל חילו ברכבו ובפרשו;**ויָדעו מצרַים כי אני ה׳**״ (שמות יד, יז–יח). משה משתמש באותו נימוק כשהוא מתפלל לה׳ שיסלח לעם לאחר חטא העגל: ״למה יאמרו מצרַים לאמֹר בְּרָעה הוציאָם להרֹג אֹתם בהרים ולכלֹתם מעל פני האדמה. שוב מחרון אפך והִנָחם על הרעה לעמך״ (שמות לב, יב). הוא נוקט היגיון דומה כשה׳ מאיים להכרית את עם ישראל לאחר המרד בעקבות חטא המרגלים: ״וְהֵמַתָּה את העם הזה כאיש אחד — ואמרו הגויִם אשר שמעו את שמעך לאמֹר: ׳מִבִּלתי יכֹלֶת ה׳ להביא את העם הזה אל הארץ אשר נשבע להם, וישחטם במדבר׳״ (במדבר יד, טו–טז). יש כאן קושי תאולוגי הטעון הסבר. מדוע עשוי אלוהים להיות מוטרד מהשאלה כיצד תופסות אותו אומות העולם? הרי האמת אינה תלויה בדעת הקהל, והאמונה אינה רדיפה אחר פופולריות. איזו חשיבות יש לשאלה אם הגויים מאמינים שה׳ חזק או חלש? נניח לכמה עמודים לשאלות הללו, בסיסיות ככל שתהיינה, וקודם שנחזור אליהן ניתן את לבנו לכך שיחזקאל הצביע על היבט נוסף של קידוש השם: מעמדו של ה׳ בעולם כפי שמעידה עליו ההיסטוריה של עַם הברית.
+ההבדל בין ויקרא ליחזקאל הוא שבספר ויקרא הדגש נמצא במילה ׳קידוש׳, ואילו בספר יחזקאל המילה החשובה היא ׳שֵם׳. לא אלוהים הוא שמקודש או מחולל — הדבר אינו אפשרי — אלא ׳שמו׳. שֵם, כמקובל בלשון המקרא, הוא מה שהיינו מכנים היום מוניטין, מעמד או תדמית. התורה, לכל אורכה, מייחסת לכך חשיבות של ממש. ה׳ אומר למשה: ״ואני אקשה את לב פרעה, והרביתי את אֹתֹתַי ואת מופתַי בארץ מצרים […] **ויָדעו מצרַים כי אני ה׳**״ (שמות ז, ג–ה). כשה׳ מצווה על משה לנטות ידו על ים סוף, לבקוע אותו לשניים ולעבור עם בני ישראל בחרָבה, הוא אומר: ״ואני הנני מחזק את לב מצרַים ויבֹאו אחריהם, וְאִכָּבְדָה בפרעה ובכל חילו ברכבו ובפרשו; **ויָדעו מצרַים כי אני ה׳**״ (שמות יד, יז–יח). משה משתמש באותו נימוק כשהוא מתפלל לה׳ שיסלח לעם לאחר חטא העגל: ״למה יאמרו מצרַים לאמֹר בְּרָעה הוציאָם להרֹג אֹתם בהרים ולכלֹתם מעל פני האדמה. שוב מחרון אפך והִנָחם על הרעה לעמך״ (שמות לב, יב). הוא נוקט היגיון דומה כשה׳ מאיים להכרית את עם ישראל לאחר המרד בעקבות חטא המרגלים: ״וְהֵמַתָּה את העם הזה כאיש אחד — ואמרו הגויִם אשר שמעו את שמעך לאמֹר: ׳מִבִּלתי יכֹלֶת ה׳ להביא את העם הזה אל הארץ אשר נשבע להם, וישחטם במדבר׳״ (במדבר יד, טו–טז). יש כאן קושי תאולוגי הטעון הסבר. מדוע עשוי אלוהים להיות מוטרד מהשאלה כיצד תופסות אותו אומות העולם? הרי האמת אינה תלויה בדעת הקהל, והאמונה אינה רדיפה אחר פופולריות. איזו חשיבות יש לשאלה אם הגויים מאמינים שה׳ חזק או חלש? נניח לכמה עמודים לשאלות הללו, בסיסיות ככל שתהיינה, וקודם שנחזור אליהן ניתן את לבנו לכך שיחזקאל הצביע על היבט נוסף של קידוש השם: מעמדו של ה׳ בעולם כפי שמעידה עליו ההיסטוריה של עַם הברית.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Part 1; The Call to Responsibility, 5; Sanctifying the Name 17
@@ -3050,7 +3050,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%201%3B%20The%20Call%20to%20Responsibility,_6%3B%20Mending%20the%20World/r/25](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%201%3B%20The%20Call%20to%20Responsibility,_6%3B%20Mending%20the%20World/r/25)
 
 
-הפרק הראשון בספר בראשית מציג את בריאת העולם בשבעה שלבים או שבעה ימים. הוא לא נכתב כמסמך פרוטו־מדעי, אלא כעדות רוחנית־מטפיזית שעניינה העיקרי הוא בַּ**סדר**. בשלושת הימים הראשונים אלוהים בורא סדרה של מתחמים (יום ולילה, שמים וארץ, ים ויבשה). בשלושת הימים הבאים הוא ממלא כל תחום בעצמים המתאימים (שמש וירח, עופות ודגים, חיות ואדם). התוצאה היא הרמוניה אונטולוגית — נקודת הדממה של העולם המסתובב⁷ — המבוטאת ביום השביעי, השבת, הדבר הראשון שאלוהים קידש. המילה ׳טוב׳ מופיעה בפרק שבע פעמים (חזרות של שלוש, חמש ושבע פעמים בתורה הן תמיד סמנים תמטיים). השורש בד״ל מופיע בפרק חמש פעמים. רבי שמשון רפאל הירש מציין שהביטוי ״טוב מאֹד״, המופיע בסוף היום השישי, הוא בעל ממד אקולוגי: כל אחד מהיבטיה של הבריאה היה טוב בפני עצמו; טוב **מאוד**הוא השילוב ההרמוני היוצר את השלם.⁸
+הפרק הראשון בספר בראשית מציג את בריאת העולם בשבעה שלבים או שבעה ימים. הוא לא נכתב כמסמך פרוטו־מדעי, אלא כעדות רוחנית־מטפיזית שעניינה העיקרי הוא בַּ**סדר**. בשלושת הימים הראשונים אלוהים בורא סדרה של מתחמים (יום ולילה, שמים וארץ, ים ויבשה). בשלושת הימים הבאים הוא ממלא כל תחום בעצמים המתאימים (שמש וירח, עופות ודגים, חיות ואדם). התוצאה היא הרמוניה אונטולוגית — נקודת הדממה של העולם המסתובב⁷ — המבוטאת ביום השביעי, השבת, הדבר הראשון שאלוהים קידש. המילה ׳טוב׳ מופיעה בפרק שבע פעמים (חזרות של שלוש, חמש ושבע פעמים בתורה הן תמיד סמנים תמטיים). השורש בד״ל מופיע בפרק חמש פעמים. רבי שמשון רפאל הירש מציין שהביטוי ״טוב מאֹד״, המופיע בסוף היום השישי, הוא בעל ממד אקולוגי: כל אחד מהיבטיה של הבריאה היה טוב בפני עצמו; טוב **מאוד** הוא השילוב ההרמוני היוצר את השלם.⁸
 
 footnotes:
 ⁷ על פי ת״ס אליוט 2008, קוורטט ראשון, חלק 2, עמ׳ 11. הערת המתרגם.
@@ -4756,7 +4756,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%201%3B%20The%20Call%20to%20Responsibility,_9%3B%20Responsibility%20for%20Society/r/46](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%201%3B%20The%20Call%20to%20Responsibility,_9%3B%20Responsibility%20for%20Society/r/46)
 
 
-אנו נושאים באחריות לכל מה שיכולנו למנוע ולא מנענו. הרמב״ם פסק זאת להלכה, אמנם בהקשר יהודי.²¹ כאשר הכישלון ודאי, אין חובה לנסות. כפי שאומר התלמוד, ״כשם שמצווה על אדם לומר דבר הנשמע, כך מצווה על אדם **שלא** לומר דבר**שאינו** נשמע״.²² אולם אם יש ולוּ אפשרות רחוקה שיקשיבו לו, אדם חייב להשמיע את מחאתו. אלוהים אומר זאת במפורש לנביא יחזקאל: ״בן אדם, שולח אני אותך אל בני ישראל, אל גויִם המורדים אשר מרדו בי, המה ואבותם פשעו בי עד עצם היום הזה, והבנים קשי פנים וחִזקֵי לב. אני שולח אותך אליהם, ואמרת אליהם, כה אמר ה׳ אלוהים. והמה, אם ישמעו ואם יחדלו כי בית מרי המה — וידעו כי נביא היה בתוכם״ (יחזקאל ב, ג–ה). אסור לנו להחריש לנוכח חטא ועוול. עלינו להשתמש בכל כוח ההשפעה שיש לנו. אם נצליח, שינינו משהו. אם ניכשל, מילאנו את חובתנו כשעשינו מה שיכולנו. הפילוסוף קרל יאספרס מגיע בספרו ׳שאלת האשמה׳ למסקנה דומה:
+אנו נושאים באחריות לכל מה שיכולנו למנוע ולא מנענו. הרמב״ם פסק זאת להלכה, אמנם בהקשר יהודי.²¹ כאשר הכישלון ודאי, אין חובה לנסות. כפי שאומר התלמוד, ״כשם שמצווה על אדם לומר דבר הנשמע, כך מצווה על אדם **שלא** לומר דבר **שאינו** נשמע״.²² אולם אם יש ולוּ אפשרות רחוקה שיקשיבו לו, אדם חייב להשמיע את מחאתו. אלוהים אומר זאת במפורש לנביא יחזקאל: ״בן אדם, שולח אני אותך אל בני ישראל, אל גויִם המורדים אשר מרדו בי, המה ואבותם פשעו בי עד עצם היום הזה, והבנים קשי פנים וחִזקֵי לב. אני שולח אותך אליהם, ואמרת אליהם, כה אמר ה׳ אלוהים. והמה, אם ישמעו ואם יחדלו כי בית מרי המה — וידעו כי נביא היה בתוכם״ (יחזקאל ב, ג–ה). אסור לנו להחריש לנוכח חטא ועוול. עלינו להשתמש בכל כוח ההשפעה שיש לנו. אם נצליח, שינינו משהו. אם ניכשל, מילאנו את חובתנו כשעשינו מה שיכולנו. הפילוסוף קרל יאספרס מגיע בספרו ׳שאלת האשמה׳ למסקנה דומה:
 
 footnotes:
 ²¹ רמב״ם, משנה תורה, דעות ו, ז. הנושא רחב מכדי שנוכל להקיפו פה; ראו Sacks 1981.
@@ -5046,7 +5046,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%202%3B%20The%20Theology%20of%20Responsibility,_10%3B%20The%20Birth%20of%20Responsibility/r/16](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%202%3B%20The%20Theology%20of%20Responsibility,_10%3B%20The%20Birth%20of%20Responsibility/r/16)
 
 
-את זאת אדם וחוה חווים ומכחישים בעת ובעונה אחת. הם הראשונים לגלות את החופש, וגם הראשונים לפחד ממנו ולבחור במה שאריך פרום כינה ״מנוס מחופֶשׁ״.⁷ החופש **אכן** מפחיד, משום שיש עמו אחריות. נוח ומנחם לחיות כבן חסותו של מישהו אחר; ליהנות מהאפשרות לומר ״זה לא באשמתי״; לצפות לישועה ממקום אחר. הידיעה שיש חוקים שאתה יכול להפר, ושעל הפרתם תישא באחריות, **היא**הגירוש מגן עדן, אובדן הילדות והתמימות; והידיעה הזו אינה יכולה שלא להכאיב. עומקו של הסיפור וקדמוניותו אינם נעוצים בכך שאדם וחוה חטאו (חטא בדרך כלל אינו קדמון), אלא בחשיפתו את הפסיכו־דינמיקה של הכּחש העצמי. האינסטינקט הראשון של אדם וחוה היה להכחיש שפעלו באופן חופשי. הם הכחישו את האחריות ה**אישית**.
+את זאת אדם וחוה חווים ומכחישים בעת ובעונה אחת. הם הראשונים לגלות את החופש, וגם הראשונים לפחד ממנו ולבחור במה שאריך פרום כינה ״מנוס מחופֶשׁ״.⁷ החופש **אכן** מפחיד, משום שיש עמו אחריות. נוח ומנחם לחיות כבן חסותו של מישהו אחר; ליהנות מהאפשרות לומר ״זה לא באשמתי״; לצפות לישועה ממקום אחר. הידיעה שיש חוקים שאתה יכול להפר, ושעל הפרתם תישא באחריות, **היא** הגירוש מגן עדן, אובדן הילדות והתמימות; והידיעה הזו אינה יכולה שלא להכאיב. עומקו של הסיפור וקדמוניותו אינם נעוצים בכך שאדם וחוה חטאו (חטא בדרך כלל אינו קדמון), אלא בחשיפתו את הפסיכו־דינמיקה של הכּחש העצמי. האינסטינקט הראשון של אדם וחוה היה להכחיש שפעלו באופן חופשי. הם הכחישו את האחריות ה**אישית**.
 
 footnotes:
 ⁷ פרום תשל״ז.
@@ -5206,7 +5206,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%202%3B%20The%20Theology%20of%20Responsibility,_10%3B%20The%20Birth%20of%20Responsibility/r/33](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%202%3B%20The%20Theology%20of%20Responsibility,_10%3B%20The%20Birth%20of%20Responsibility/r/33)
 
 
-לנוח, צדיק בפני עצמו, לא הייתה כל השפעה על בני זמנו. בכך נעוץ הכֶּשל שלו. הוא אינו מתערב בהם, אינו גוער בהם, אינו מדרבן אותם לתקן את דרכיהם. הוא אף אינו מתפלל למענם, אינו תוהה על מידת הצדק שבמבול כפי שעשה אחריו אברהם כאשר ערי הכיכר ותושביהן החוטאים עמדו בסכנה. המסורת היהודית דנה את נוח לכף חובה. לעומת נוח, שעליו נאמר ״איש צדיק **תמים** […] **את** **האלהים התהלך** נח״ (בראשית ו, ט), לאברהם אומר אלוהים ״**התהלך לפנַי** והיֵה **תמים**״ (בראשית יז, א). נוח, אומרים חכמינו, התהלך את האלוהים, כלומר **איתו** — ואילו אברהם התהלך צעד אחד **לפניו**. בפולקלור היהודי נוח נתפס כ״צדיק אִין פֶעלץ״: צדיק במעיל פרווה. יש שתי דרכים לחמם לילה קר: אפשר להתעטף במעיל פרווה, ואפשר להדליק תנור. התעטף במעיל — וחיממת את עצמך. הדלק תנור — וגם אחרים יתחממו. נוח, האיש הצדיק, לא פעל מתוך **אחריות קולקטיבית**.
+לנוח, צדיק בפני עצמו, לא הייתה כל השפעה על בני זמנו. בכך נעוץ הכֶּשל שלו. הוא אינו מתערב בהם, אינו גוער בהם, אינו מדרבן אותם לתקן את דרכיהם. הוא אף אינו מתפלל למענם, אינו תוהה על מידת הצדק שבמבול כפי שעשה אחריו אברהם כאשר ערי הכיכר ותושביהן החוטאים עמדו בסכנה. המסורת היהודית דנה את נוח לכף חובה. לעומת נוח, שעליו נאמר ״איש צדיק **תמים** […] **את האלהים התהלך** נח״ (בראשית ו, ט), לאברהם אומר אלוהים ״**התהלך לפנַי** והיֵה **תמים**״ (בראשית יז, א). נוח, אומרים חכמינו, התהלך את האלוהים, כלומר **איתו** — ואילו אברהם התהלך צעד אחד **לפניו**. בפולקלור היהודי נוח נתפס כ״צדיק אִין פֶעלץ״: צדיק במעיל פרווה. יש שתי דרכים לחמם לילה קר: אפשר להתעטף במעיל פרווה, ואפשר להדליק תנור. התעטף במעיל — וחיממת את עצמך. הדלק תנור — וגם אחרים יתחממו. נוח, האיש הצדיק, לא פעל מתוך **אחריות קולקטיבית**.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Part 2; The Theology of Responsibility, 10; The Birth of Responsibility 34
@@ -6280,7 +6280,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%202%3B%20The%20Theology%20of%20Responsibility,_13%3B%20The%20Monotheistic%20Imagination/r/8](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%202%3B%20The%20Theology%20of%20Responsibility,_13%3B%20The%20Monotheistic%20Imagination/r/8)
 
 
-התנ״ך, טוען מיילס, מציג דפוס עלילה שונה ביסודו. הדמויות האנושיות, ויותר מהן אלוהים עצמו, הן מורכבות. אי־אפשר לנבא מה תעשינה בכל מצב. אלוהים עשוי לפעול במידת הדין או במידת הרחמים, להעניש או למחול, לכעוס או להכיל. פעם אחת הוא עשוי לשלוח נביא שיזהיר מפני אסון קרב; פעם אחרת ישלח ביד אותו נביא שדר העולה על גדותיו מתקווה. התגלגלות המאורעות נעשית בלתי צפויה, תלויה לא בהתנגשות עיוורת של כוחות מנוגדים אלא ברגשות, בעמדות, בבחירות, ברצונות. בקצרה, אף שמיילס אינו מנסח זאת כך, הזמן המיתי פינה את מקומו לזמן ההיסטורי: הזמן כזירה לפועלים חופשיים המגיבים זה לזה כרצונם. הסיפר התנ״כי מתנהל כפי שמתנהלים חיינו: לעולם אינך יודע, ואינך **יכול**לדעת, לאן הדברים יגיעו.
+התנ״ך, טוען מיילס, מציג דפוס עלילה שונה ביסודו. הדמויות האנושיות, ויותר מהן אלוהים עצמו, הן מורכבות. אי־אפשר לנבא מה תעשינה בכל מצב. אלוהים עשוי לפעול במידת הדין או במידת הרחמים, להעניש או למחול, לכעוס או להכיל. פעם אחת הוא עשוי לשלוח נביא שיזהיר מפני אסון קרב; פעם אחרת ישלח ביד אותו נביא שדר העולה על גדותיו מתקווה. התגלגלות המאורעות נעשית בלתי צפויה, תלויה לא בהתנגשות עיוורת של כוחות מנוגדים אלא ברגשות, בעמדות, בבחירות, ברצונות. בקצרה, אף שמיילס אינו מנסח זאת כך, הזמן המיתי פינה את מקומו לזמן ההיסטורי: הזמן כזירה לפועלים חופשיים המגיבים זה לזה כרצונם. הסיפר התנ״כי מתנהל כפי שמתנהלים חיינו: לעולם אינך יודע, ואינך **יכול** לדעת, לאן הדברים יגיעו.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Part 2; The Theology of Responsibility, 13; The Monotheistic Imagination 9
@@ -7516,7 +7516,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%203%3B%20The%20Responsible%20Life,_16%3B%20Transforming%20Suffering/r/11](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%203%3B%20The%20Responsible%20Life,_16%3B%20Transforming%20Suffering/r/11)
 
 
-השלב השני היה אפתיה: השטחה גמורה של הרגשות. בלי אפתיה לא היה אפשר לשרוד כלל. האנשים הפכו לאוטומטים שחייהם אינם אלא התגלגלות מיום ליום. על השלב הזה שאל פראנקל שאלה מכרעת: האם נותר חופש כלשהו לאדם ששדדו ממנו הכול — את כבודו, את רכושו וגם את יכולתו להחליט? לקורבנותיהן של רדיפות היהודים הקודמות ניתנה בחירה: התנצרו או מותו! בשואה לא הייתה בחירה. **מה נשאר לך לאחר שאיבדת כל מה שאפשר לאבד?**פראנקל גילה שיש חופש אחד שלעולם אי־אפשר לקחת מאדם:
+השלב השני היה אפתיה: השטחה גמורה של הרגשות. בלי אפתיה לא היה אפשר לשרוד כלל. האנשים הפכו לאוטומטים שחייהם אינם אלא התגלגלות מיום ליום. על השלב הזה שאל פראנקל שאלה מכרעת: האם נותר חופש כלשהו לאדם ששדדו ממנו הכול — את כבודו, את רכושו וגם את יכולתו להחליט? לקורבנותיהן של רדיפות היהודים הקודמות ניתנה בחירה: התנצרו או מותו! בשואה לא הייתה בחירה. **מה נשאר לך לאחר שאיבדת כל מה שאפשר לאבד?** פראנקל גילה שיש חופש אחד שלעולם אי־אפשר לקחת מאדם:
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Part 3; The Responsible Life, 16; Transforming Suffering 12
@@ -7984,7 +7984,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%203%3B%20The%20Responsible%20Life,_17%3B%20The%20Chaos%20Theory%20of%20Virtue/r/11](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%203%3B%20The%20Responsible%20Life,_17%3B%20The%20Chaos%20Theory%20of%20Virtue/r/11)
 
 
-כשהאחים רועים את צאן אביהם הרחק מהבית, יעקב שולח את יוסף לראות בשלומם ובשלום הצאן. הפגישה בין האחים, אנו חשים כבר עכשיו, תהיה הרת גורל. האחים רואים את יוסף מרחוק, ומראה כותונת הפסים מעורר את זעמם. הם מבינים שעתה, הרחק מעין רואה, יוכלו להרוג את יוסף ולבדות סיפור שלא יהיה אפשר להפריך. רק אח אחד, ראובן, מוחה על כך. בצומת זה מואט מהלכו של הסיפור, להבטיח שנשים לב לכל פרט, ואז הסיפֵּר נוקט צעד שאין דומה לו במקרא כולו: הוא אומר דבר ש**אין** להבינו באופן מילולי. הוא אומר כך: ״וישמע ראובן **ויצִלהו** מידם״ (בראשית לז, כא). לאחר מכן, כמעט מיד, אנו מגלים שהוא לא הציל את יוסף. הוא ניסה, אבל לא הצליח. הכתוב עזב לרגע את מה שהיה כדי לספר לנו על מה שהיה יכול להיות. ראובן **התכוון**להציל את יוסף. הוא עשה מאמץ, אך המאמץ לא היה גדול דיו. בדרך מעודנת, אך כזו שאין לטעות בה, מספר לנו הכתוב על דבר שהוא גדול מראובן ומיוסף. הוא משמיע הצהרה על החיים המוסריים עצמם: לעולם איננו יודעים מה יהיו תוצאות מעשינו. ראובן הגיע ברגע ההוא אל סף הגבורה, אבל לא עבר את הסף. כישלונו שינה את כל תולדותיו של עם ישראל.
+כשהאחים רועים את צאן אביהם הרחק מהבית, יעקב שולח את יוסף לראות בשלומם ובשלום הצאן. הפגישה בין האחים, אנו חשים כבר עכשיו, תהיה הרת גורל. האחים רואים את יוסף מרחוק, ומראה כותונת הפסים מעורר את זעמם. הם מבינים שעתה, הרחק מעין רואה, יוכלו להרוג את יוסף ולבדות סיפור שלא יהיה אפשר להפריך. רק אח אחד, ראובן, מוחה על כך. בצומת זה מואט מהלכו של הסיפור, להבטיח שנשים לב לכל פרט, ואז הסיפֵּר נוקט צעד שאין דומה לו במקרא כולו: הוא אומר דבר ש**אין** להבינו באופן מילולי. הוא אומר כך: ״וישמע ראובן **ויצִלהו** מידם״ (בראשית לז, כא). לאחר מכן, כמעט מיד, אנו מגלים שהוא לא הציל את יוסף. הוא ניסה, אבל לא הצליח. הכתוב עזב לרגע את מה שהיה כדי לספר לנו על מה שהיה יכול להיות. ראובן **התכוון** להציל את יוסף. הוא עשה מאמץ, אך המאמץ לא היה גדול דיו. בדרך מעודנת, אך כזו שאין לטעות בה, מספר לנו הכתוב על דבר שהוא גדול מראובן ומיוסף. הוא משמיע הצהרה על החיים המוסריים עצמם: לעולם איננו יודעים מה יהיו תוצאות מעשינו. ראובן הגיע ברגע ההוא אל סף הגבורה, אבל לא עבר את הסף. כישלונו שינה את כל תולדותיו של עם ישראל.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Part 3; The Responsible Life, 17; The Chaos Theory of Virtue 12
@@ -8075,7 +8075,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%203%3B%20The%20Responsible%20Life,_17%3B%20The%20Chaos%20Theory%20of%20Virtue/r/21](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%203%3B%20The%20Responsible%20Life,_17%3B%20The%20Chaos%20Theory%20of%20Virtue/r/21)
 
 
-הפגישה בין יוסף לאחיו הייתה אפוא הרת משמעות לא רק ליוסף וליעקב, אלא גם לראובן ולמקומו במשפחה. ברגע המכריע, מצפונו לא בגד בו אבל נחישותו בגוד בגדה. במקום להציל את יוסף בגלוי ובמהירות, הוא ממציא תכסיס שיקנה לו זמן. בהיסוסו הוא איבד לא רק את יוסף. הוא איבד גם את ההזדמנות להיות לגיבור שהוא יכול והיה צריך להיות. זה היה רגע של תפנית היסטורית. לוּ פעל ראובן בהחלטיות, היה יוסף חוזר הביתה בשלום. הוא לא היה נמכר למצרים, **וכל מהלך המאורעות שהוביל לגלות ולשעבוד בני ישראל במצרים**לא היה יוצא לפועל. ההיסטוריה הייתה שונה לחלוטין. לעולם איננו יכולים לדעת את המהלכים החלופיים של ההיסטוריה, את ה׳מה־היה־אילו׳. אבל כאן, ובהדגשה רבה, מפנה המקרא את תשומת לבנו לרגע של בחירה. ראובן ידע מה עלול לקרות — הכתוב אינו משאיר מקום לספק בכך — אבל הוא השתהה, וברגע ההוא אבדה ההזדמנות לשנות את ההיסטוריה.
+הפגישה בין יוסף לאחיו הייתה אפוא הרת משמעות לא רק ליוסף וליעקב, אלא גם לראובן ולמקומו במשפחה. ברגע המכריע, מצפונו לא בגד בו אבל נחישותו בגוד בגדה. במקום להציל את יוסף בגלוי ובמהירות, הוא ממציא תכסיס שיקנה לו זמן. בהיסוסו הוא איבד לא רק את יוסף. הוא איבד גם את ההזדמנות להיות לגיבור שהוא יכול והיה צריך להיות. זה היה רגע של תפנית היסטורית. לוּ פעל ראובן בהחלטיות, היה יוסף חוזר הביתה בשלום. הוא לא היה נמכר למצרים, **וכל מהלך המאורעות שהוביל לגלות ולשעבוד בני ישראל במצרים** לא היה יוצא לפועל. ההיסטוריה הייתה שונה לחלוטין. לעולם איננו יכולים לדעת את המהלכים החלופיים של ההיסטוריה, את ה׳מה־היה־אילו׳. אבל כאן, ובהדגשה רבה, מפנה המקרא את תשומת לבנו לרגע של בחירה. ראובן ידע מה עלול לקרות — הכתוב אינו משאיר מקום לספק בכך — אבל הוא השתהה, וברגע ההוא אבדה ההזדמנות לשנות את ההיסטוריה.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Part 3; The Responsible Life, 17; The Chaos Theory of Virtue 22
@@ -8826,7 +8826,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%203%3B%20The%20Responsible%20Life,_19%3B%20Who%20Am%20I%3F/r/4](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%203%3B%20The%20Responsible%20Life,_19%3B%20Who%20Am%20I%3F/r/4)
 
 
-השאלה הראשונה הנשאלת בהרצאות ובספרים על אתיקה היא בדרך כלל ״למה להיות מוסרי?״ — כאילו המחסום הגדול ביותר בדרך למוסריות הוא אנוכיות, אגוצנטריות ואדישות. לי, לעומת זאת, יש הרגשה שהשאלה האמיתית היא ״למה אני?״ מי אני שאעשה את המעשה האצילי, את הפעולה האמיצה? אני רק אדם רגיל, לא אדם מהסוג שקוראים עליו בספרים. אולם האנשים הגדולים, הלמ״ד־ו״וניקים, המשנים את חייהם של אנשים ומתקנים את שבריו של העולם, **גם** **הם**אנשים רגילים החושבים שאין כל דבר מיוחד במה שהם ובמה שהם עושים.
+השאלה הראשונה הנשאלת בהרצאות ובספרים על אתיקה היא בדרך כלל ״למה להיות מוסרי?״ — כאילו המחסום הגדול ביותר בדרך למוסריות הוא אנוכיות, אגוצנטריות ואדישות. לי, לעומת זאת, יש הרגשה שהשאלה האמיתית היא ״למה אני?״ מי אני שאעשה את המעשה האצילי, את הפעולה האמיצה? אני רק אדם רגיל, לא אדם מהסוג שקוראים עליו בספרים. אולם האנשים הגדולים, הלמ״ד־ו״וניקים, המשנים את חייהם של אנשים ומתקנים את שבריו של העולם, **גם הם** אנשים רגילים החושבים שאין כל דבר מיוחד במה שהם ובמה שהם עושים.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Part 3; The Responsible Life, 19; Who Am I? 5
@@ -9577,7 +9577,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%203%3B%20The%20Responsible%20Life,_20%3B%20On%20Dreams%20and%20Responsibilities/r/39](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%203%3B%20The%20Responsible%20Life,_20%3B%20On%20Dreams%20and%20Responsibilities/r/39)
 
 
-• שהמקום שבו **מה שאנו רוצים להיות** נפגש עם**מה שצריך להיעשות**. הוא המקום שאלוהים רוצה שנהיה בו;
+• שהמקום שבו **מה שאנו רוצים להיות** נפגש עם **מה שצריך להיעשות**. הוא המקום שאלוהים רוצה שנהיה בו;
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Part 3; The Responsible Life, 20; On Dreams and Responsibilities 40
@@ -10088,7 +10088,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/34](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/34)
 
 
-כוכב, יהושע (מתרגם) (תשנ״ה): פרחים ממדינות הים: אנתולוגיה של השירה בלשון האנגלית, כרך ג: שירה אנגלית**,**תל אביב: אופיר.
+כוכב, יהושע (מתרגם) (תשנ״ה): פרחים ממדינות הים: אנתולוגיה של השירה בלשון האנגלית, כרך ג: שירה אנגלית**,** תל אביב: אופיר.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 35
@@ -10464,7 +10464,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/81](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/81)
 
 
-Abrahams, Israel (1932),*Jewish Life in the Middle Ag-es*, London: Edward Goldston.
+Abrahams, Israel (1932), *Jewish Life in the Middle Ag-es*, London: Edward Goldston.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 82
@@ -10560,7 +10560,7 @@ Berlin, Isaiah (2000), ‘My intellectual path’, in *The Power of Ideas*, Lond
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/93](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/93)
 
 
-Berman, Joshua (1955),*The Temple: Its Symbolism and Meaning Then and Now*, Northvale, NJ: Jason Aronson.
+Berman, Joshua (1955), *The Temple: Its Symbolism and Meaning Then and Now*, Northvale, NJ: Jason Aronson.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 94
@@ -10696,7 +10696,7 @@ Ewen, F. (1948), *Poetry and Prose of Heinrich Heine*, New York: Citadel Press.
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/110](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/110)
 
 
-Fackenheim, Emil (1982),*To Mend the World*, New York: Schocken.
+Fackenheim, Emil (1982), *To Mend the World*, New York: Schocken.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 111
@@ -10744,7 +10744,7 @@ Gilman, Sander L. (1986), *Jewish Self*־*Hatred*: *Anti*־*Semitism and the Hid
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/116](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/116)
 
 
-Girard, René (1978),*Violence and the Sacred*, Baltimore: Johns Hopkins University Press.
+Girard, René (1978), *Violence and the Sacred*, Baltimore: Johns Hopkins University Press.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 117
@@ -10768,7 +10768,7 @@ Girard, René (1986), *The Scapegoat*, Baltimore: Johns Hopkins University Press
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/119](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/119)
 
 
-Glatzer, Nahum (ed.) (1969),*The Dimensions of Job*, New York: Schocken.
+Glatzer, Nahum (ed.) (1969), *The Dimensions of Job*, New York: Schocken.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 120
@@ -10832,7 +10832,7 @@ Graff, Gil (1985), *Separation of Church and State: Dina de*־*Malkhuta Dina in 
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/127](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/127)
 
 
-Gray, John (1995),*Isaiah Berlin*, London: HarperCollins.
+Gray, John (1995), *Isaiah Berlin*, London: HarperCollins.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 128
@@ -10840,7 +10840,7 @@ Gray, John (1995),*Isaiah Berlin*, London: HarperCollins.
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/128](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/128)
 
 
-(2000),*The Two Faces of Liberalism*, New York: New Press.
+(2000), *The Two Faces of Liberalism*, New York: New Press.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 129
@@ -10872,7 +10872,7 @@ Hayward, John (ed.) (1930), *John Donne: Complete Poet-ry and Selected Prose*, L
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/132](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/132)
 
 
-(ed.) (1956),*The Penguin Book of English Verse*, London: Penguin.
+(ed.) (1956), *The Penguin Book of English Verse*, London: Penguin.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 133
@@ -10880,7 +10880,7 @@ Hayward, John (ed.) (1930), *John Donne: Complete Poet-ry and Selected Prose*, L
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/133](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/133)
 
 
-Hayek, Friedrich (1988),*The Fatal Conceit*, London: Routledge.
+Hayek, Friedrich (1988), *The Fatal Conceit*, London: Routledge.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 134
@@ -10952,7 +10952,7 @@ Joseph, Sandra (ed.) (1999), *A Voice for the Child*, London: Thorsons.
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/142](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/142)
 
 
-Kaufmann, Walter (1963),*The Faith of a Heretic*, New York: Anchor.
+Kaufmann, Walter (1963), *The Faith of a Heretic*, New York: Anchor.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 143
@@ -10968,7 +10968,7 @@ Kean, R., Van Zandt S. and Miller, N. (1996), ‘Exploring Fac-tors of Perceived
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/144](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/144)
 
 
-Keats, John (1999),*Letters 1814–1821*, Hyder Edward Rollins (ed.), Cambridge, MA: Harvard University Press.
+Keats, John (1999), *Letters 1814–1821*, Hyder Edward Rollins (ed.), Cambridge, MA: Harvard University Press.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 145
@@ -11008,7 +11008,7 @@ Landes, David (1998), *The Wealth and Poverty of Na-tions*, London: Little, Brow
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/149](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/149)
 
 
-Larkin, Philip (1988),*Collected Poems*, ed. Anthony Thwaite, London: Faber and Faber.
+Larkin, Philip (1988), *Collected Poems*, ed. Anthony Thwaite, London: Faber and Faber.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 150
@@ -11024,7 +11024,7 @@ Lasch, Christopher (1985), *The Minimal Self: Psychic Sur-vival in Troubled Time
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/151](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/151)
 
 
-Latané, Bibb and Darley, John M. (1968), ‘Group Inhibition of Bystander Intervention’, *Journal of Personality and Social Psychology*10: 215–221.
+Latané, Bibb and Darley, John M. (1968), ‘Group Inhibition of Bystander Intervention’, *Journal of Personality and Social Psychology* 10: 215–221.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 152
@@ -11056,7 +11056,7 @@ Lepper, H. (1996), *In Pursuit of Happiness and Satisfac-tion in Later Life: A S
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/155](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/155)
 
 
-Lifschitz, Judah (2003), *The Klausenberger Rebbe: The War Years*Southﬁeld, MI: Targum Press.
+Lifschitz, Judah (2003), *The Klausenberger Rebbe: The War Years* Southﬁeld, MI: Targum Press.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 156
@@ -11096,7 +11096,7 @@ Margalit, Avishai (1996), *The Decent Society*, Cam-bridge, MA: Harvard Universi
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/160](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/160)
 
 
-(2002),*The Ethics of Memory*, Cambridge, MA: Harvard University Press.
+(2002), *The Ethics of Memory*, Cambridge, MA: Harvard University Press.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 161
@@ -11152,7 +11152,7 @@ Paton, H. J. (1981), *The Moral Law: Kant’s Groundwork of the Metaphysic of Mo
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/167](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/167)
 
 
-Payne, Alexander (director) (2002),*About Schmidt*, New Line Cinema.
+Payne, Alexander (director) (2002), *About Schmidt*, New Line Cinema.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 168
@@ -11280,7 +11280,7 @@ Salamon, Julie (2003), *Rambam’s Ladder: A Meditation on Generosity and Why It
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/183](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/183)
 
 
-Sarna, Nahum (1970),*Understanding Genesis*, New York: Schocken.
+Sarna, Nahum (1970), *Understanding Genesis*, New York: Schocken.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 184
@@ -11368,7 +11368,7 @@ Taylor, Charles (1989), *Sources of the Self*, Cambridge: Cambridge University P
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/194](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/194)
 
 
-Tolstoy, Leo (1987),*A Confession and Other Religious Writings*, trans. Jane Kentish, London: Penguin.
+Tolstoy, Leo (1987), *A Confession and Other Religious Writings*, trans. Jane Kentish, London: Penguin.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 195
@@ -11400,7 +11400,7 @@ Turgel, Gena (1987), *I Light a Candle*, London: Grafton.
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/198](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/198)
 
 
-Urofsky, Melvin (1975), *American Zionism from Herzl to the Holocaust,*Garden City: Anchor Press.
+Urofsky, Melvin (1975), *American Zionism from Herzl to the Holocaust,* Garden City: Anchor Press.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 199
@@ -11424,7 +11424,7 @@ Warnock, Mary (1960), *Ethics Since 1900*, London: Oxford University Press.
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/201](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/201)
 
 
-Weiss, Raymond and Butterworth, Charles (1975), *Ethical Writings of Maimonides,*New York: Dover.
+Weiss, Raymond and Butterworth, Charles (1975), *Ethical Writings of Maimonides,* New York: Dover.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Bibliography 202
@@ -11456,5 +11456,5 @@ Wilson, James Q. (1993), *The Moral Sense*, New York: Free Press.
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/205](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Bibliography/r/205)
 
 
-Yeats, William Butler (1916),*Responsibilities and Other Poems*, London: Macmillan.
+Yeats, William Butler (1916), *Responsibilities and Other Poems*, London: Macmillan.
 

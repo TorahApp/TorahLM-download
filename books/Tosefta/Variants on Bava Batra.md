@@ -27,7 +27,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:1:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:1:1)
 
 
-**בור**| א באר.
+**בור** | א באר.
 
 
 ###### Variants on Bava Batra 1:1:2
@@ -35,7 +35,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:1:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:1:2)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Bava Batra 1:1:3
@@ -43,7 +43,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:1:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:1:3)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Bava Batra 1:1:4
@@ -51,7 +51,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:1:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:1:4)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 1:1:5
@@ -59,7 +59,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:1:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:1:5)
 
 
-**בידו**| א בידים.
+**בידו** | א בידים.
 
 
 ###### Variants on Bava Batra 1:1:6
@@ -67,7 +67,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:1:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:1:6)
 
 
-**חופר בארו מיכן**| א יחפור בורו מיכאן ד חופ' בארו מכאן.
+**חופר בארו מיכן** | א יחפור בורו מיכאן ד חופ' בארו מכאן.
 
 
 ###### Variants on Bava Batra 1:1:7
@@ -75,7 +75,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:1:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:1:7)
 
 
-**חופר בארו מיכן**| א יחפור בורו מיכן ד חופ' בארו מכאן.
+**חופר בארו מיכן** | א יחפור בורו מיכן ד חופ' בארו מכאן.
 
 
 ###### Variants on Bava Batra 1:1:8
@@ -83,7 +83,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:1:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:1:8)
 
 
-**זה**| א ד וזה.
+**זה** | א ד וזה.
 
 
 
@@ -94,7 +94,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:2:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:2:1)
 
 
-**ירקות**| א הירקות.
+**ירקות** | א הירקות.
 
 
 ###### Variants on Bava Batra 1:2:2
@@ -102,7 +102,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:2:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:2:2)
 
 
-**מכותלו**| ד מכותלן.
+**מכותלו** | ד מכותלן.
 
 
 ###### Variants on Bava Batra 1:2:3
@@ -110,7 +110,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:2:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:2:3)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Bava Batra 1:2:4
@@ -118,7 +118,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:2:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:2:4)
 
 
-**שלשה טפחים**| ד שלש' טפחין.
+**שלשה טפחים** | ד שלש' טפחין.
 
 
 ###### Variants on Bava Batra 1:2:5
@@ -126,7 +126,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:2:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:2:5)
 
 
-**מרחיקין - בסיד**| א ח'.
+**מרחיקין - בסיד** | א ח'.
 
 
 ###### Variants on Bava Batra 1:2:6
@@ -134,7 +134,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:2:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:2:6)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Bava Batra 1:2:7
@@ -142,7 +142,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:2:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:2:7)
 
 
-**מימי**| א ד מי.
+**מימי** | א ד מי.
 
 
 
@@ -153,7 +153,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:1)
 
 
-**את**| ד ח'.
+**את** | ד ח'.
 
 
 ###### Variants on Bava Batra 1:3:2
@@ -161,7 +161,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:2)
 
 
-**הריחים**| כ"ה ד. א הריחיים ב הרכב.
+**הריחים** | כ"ה ד. א הריחיים ב הרכב.
 
 
 ###### Variants on Bava Batra 1:3:3
@@ -169,7 +169,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:3)
 
 
-**שלשה**| ד שלש.
+**שלשה** | ד שלש.
 
 
 ###### Variants on Bava Batra 1:3:4
@@ -177,7 +177,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:4)
 
 
-**ארבע**| א ארבעה.
+**ארבע** | א ארבעה.
 
 
 ###### Variants on Bava Batra 1:3:5
@@ -185,7 +185,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:5)
 
 
-**של**| ד ושל.
+**של** | ד ושל.
 
 
 ###### Variants on Bava Batra 1:3:6
@@ -193,7 +193,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:6)
 
 
-**שלשה**| א שלושה.
+**שלשה** | א שלושה.
 
 
 ###### Variants on Bava Batra 1:3:7
@@ -201,7 +201,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:7)
 
 
-**האצטרוביל**| א האיצטרובל ד האסטרוביל.
+**האצטרוביל** | א האיצטרובל ד האסטרוביל.
 
 
 ###### Variants on Bava Batra 1:3:8
@@ -209,7 +209,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:8)
 
 
-**שהן**| ד שהוא.
+**שהן** | ד שהוא.
 
 
 ###### Variants on Bava Batra 1:3:9
@@ -217,7 +217,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:9)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Bava Batra 1:3:10
@@ -225,7 +225,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:10)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Bava Batra 1:3:11
@@ -233,7 +233,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:11)
 
 
-**שלשה**| א שלשה [טפחים] ד שלש [טפחין].
+**שלשה** | א שלשה [טפחים] ד שלש [טפחין].
 
 
 ###### Variants on Bava Batra 1:3:12
@@ -241,7 +241,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:12)
 
 
-**הכולייא**| א הכיליא ד הכלייה.
+**הכולייא** | א הכיליא ד הכלייה.
 
 
 ###### Variants on Bava Batra 1:3:13
@@ -249,7 +249,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:13)
 
 
-**ארבעה**| א ארבעה [טפחים] ד ארבע.
+**ארבעה** | א ארבעה [טפחים] ד ארבע.
 
 
 ###### Variants on Bava Batra 1:3:14
@@ -257,7 +257,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:3:14)
 
 
-**השפה**| ד הכפה.
+**השפה** | ד הכפה.
 
 
 
@@ -268,7 +268,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:1)
 
 
-**יטיל**| כ"ה א ד. ב יטול.
+**יטיל** | כ"ה א ד. ב יטול.
 
 
 ###### Variants on Bava Batra 1:4:2
@@ -276,7 +276,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:2)
 
 
-**מימי**| ד מי.
+**מימי** | ד מי.
 
 
 ###### Variants on Bava Batra 1:4:3
@@ -284,7 +284,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:3)
 
 
-**בתוך כותל**| א בתוך כותלו ד בכותלו.
+**בתוך כותל** | א בתוך כותלו ד בכותלו.
 
 
 ###### Variants on Bava Batra 1:4:4
@@ -292,7 +292,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:4)
 
 
-**מלבנים**| א מלבינים ד ח'.
+**מלבנים** | א מלבינים ד ח'.
 
 
 ###### Variants on Bava Batra 1:4:5
@@ -300,7 +300,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:5)
 
 
-**הרי**| ד ח'.
+**הרי** | ד ח'.
 
 
 ###### Variants on Bava Batra 1:4:6
@@ -308,7 +308,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:6)
 
 
-**באמת ביין**| ד בא מתכוין.
+**באמת ביין** | ד בא מתכוין.
 
 
 ###### Variants on Bava Batra 1:4:7
@@ -316,7 +316,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:7)
 
 
-**ולא רפת**| א ולא ברפת ד אבל לא ברפת.
+**ולא רפת** | א ולא ברפת ד אבל לא ברפת.
 
 
 ###### Variants on Bava Batra 1:4:8
@@ -324,7 +324,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:8)
 
 
-**ואע"פ**| א ד ואף (ד אף) על פי.
+**ואע"פ** | א ד ואף (ד אף) על פי.
 
 
 ###### Variants on Bava Batra 1:4:9
@@ -332,7 +332,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:9)
 
 
-**כמשביחו**| ד משביחוי.
+**כמשביחו** | ד משביחוי.
 
 
 ###### Variants on Bava Batra 1:4:10
@@ -340,7 +340,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:10)
 
 
-**קדמו**| א קדמה.
+**קדמו** | א קדמה.
 
 
 ###### Variants on Bava Batra 1:4:11
@@ -348,7 +348,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:11)
 
 
-**ורפת**| א רפת [ב (ונמחק)].
+**ורפת** | א רפת [ב (ונמחק)].
 
 
 ###### Variants on Bava Batra 1:4:12
@@ -356,7 +356,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:12)
 
 
-**איני**| כ"ה א. ד אינו ב אינו (ובתוך הוי"ו נקודה = איני).
+**איני** | כ"ה א. ד אינו ב אינו (ובתוך הוי"ו נקודה = איני).
 
 
 ###### Variants on Bava Batra 1:4:13
@@ -364,7 +364,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:13)
 
 
-**מקול הרחים**| א ח' ד מקול הרחיים.
+**מקול הרחים** | א ח' ד מקול הרחיים.
 
 
 ###### Variants on Bava Batra 1:4:14
@@ -372,7 +372,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:14)
 
 
-**רע**| א רעה. **התינוקות**| ד תינוקות.
+**רע** | א רעה. **התינוקות** | ד תינוקות.
 
 
 ###### Variants on Bava Batra 1:4:15
@@ -380,7 +380,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:15)
 
 
-**לשכנו**| א לשכינו.
+**לשכנו** | א לשכינו.
 
 
 ###### Variants on Bava Batra 1:4:16
@@ -388,7 +388,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:16)
 
 
-**רבן - לכופו**| כ"ה א ד. ב ח'.
+**רבן - לכופו** | כ"ה א ד. ב ח'.
 
 
 ###### Variants on Bava Batra 1:4:17
@@ -396,7 +396,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:17)
 
 
-**רבן**| א ורבן.
+**רבן** | א ורבן.
 
 
 ###### Variants on Bava Batra 1:4:18
@@ -404,7 +404,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:18)
 
 
-**גמליאל אומר לשכנו**| א גמל' אומ' לשכינו.
+**גמליאל אומר לשכנו** | א גמל' אומ' לשכינו.
 
 
 ###### Variants on Bava Batra 1:4:19
@@ -412,7 +412,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:19)
 
 
-**לפתחה**| א לפותחה.
+**לפתחה** | א לפותחה.
 
 
 ###### Variants on Bava Batra 1:4:20
@@ -420,7 +420,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:20](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:20)
 
 
-**יכולין**| ד יכולי'.
+**יכולין** | ד יכולי'.
 
 
 ###### Variants on Bava Batra 1:4:21
@@ -428,7 +428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:21](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:21)
 
 
-**מפני**| ד ח'.
+**מפני** | ד ח'.
 
 
 ###### Variants on Bava Batra 1:4:22
@@ -436,7 +436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:22](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:22)
 
 
-**עליהן**| ד עליהם.
+**עליהן** | ד עליהם.
 
 
 ###### Variants on Bava Batra 1:4:23
@@ -444,7 +444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:23](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:23)
 
 
-**לחלקו**| א לחולקו.
+**לחלקו** | א לחולקו.
 
 
 ###### Variants on Bava Batra 1:4:24
@@ -452,7 +452,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:24](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:24)
 
 
-**את התינוקות**| א תינוקות.
+**את התינוקות** | א תינוקות.
 
 
 ###### Variants on Bava Batra 1:4:25
@@ -460,7 +460,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:25](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:25)
 
 
-**ידיו**| א ידו.
+**ידיו** | א ידו.
 
 
 ###### Variants on Bava Batra 1:4:26
@@ -468,7 +468,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:26](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:26)
 
 
-**שמרבה עליהן**| ד שמרב' עליה'.
+**שמרבה עליהן** | ד שמרב' עליה'.
 
 
 ###### Variants on Bava Batra 1:4:27
@@ -476,7 +476,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:27](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:27)
 
 
-**יש לו - הדרך**| כ"ה א ד. ב ח'.
+**יש לו - הדרך** | כ"ה א ד. ב ח'.
 
 
 ###### Variants on Bava Batra 1:4:28
@@ -484,7 +484,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:28](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:28)
 
 
-**הרבים**| ד הרבי'.
+**הרבים** | ד הרבי'.
 
 
 ###### Variants on Bava Batra 1:4:29
@@ -492,7 +492,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:29](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:29)
 
 
-**לבנות על גביו**| ד לבנו' ע"ג.
+**לבנות על גביו** | ד לבנו' ע"ג.
 
 
 ###### Variants on Bava Batra 1:4:30
@@ -500,7 +500,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:30](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:30)
 
 
-**השותפין**| ד השותפי'.
+**השותפין** | ד השותפי'.
 
 
 ###### Variants on Bava Batra 1:4:31
@@ -508,7 +508,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:31](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:31)
 
 
-**הוא**| א ח'.
+**הוא** | א ח'.
 
 
 ###### Variants on Bava Batra 1:4:32
@@ -516,7 +516,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:32](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:32)
 
 
-**עושה לו**| כ"ה א ד. ב ח'.
+**עושה לו** | כ"ה א ד. ב ח'.
 
 
 ###### Variants on Bava Batra 1:4:33
@@ -524,7 +524,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:33](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:33)
 
 
-**לול**| ד לולו.
+**לול** | ד לולו.
 
 
 ###### Variants on Bava Batra 1:4:34
@@ -532,7 +532,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:34](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:4:34)
 
 
-**ופותחה**| ד לפותחה.
+**ופותחה** | ד לפותחה.
 
 
 
@@ -543,7 +543,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:5:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:5:1)
 
 
-**את הכותל**| א אֵת הַכוׁתל.
+**את הכותל** | א אֵת הַכוׁתל.
 
 
 ###### Variants on Bava Batra 1:5:2
@@ -551,7 +551,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:5:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:5:2)
 
 
-**יהא רואה**| א יִרְאה.
+**יהא רואה** | א יִרְאה.
 
 
 ###### Variants on Bava Batra 1:5:3
@@ -559,7 +559,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:5:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:5:3)
 
 
-**מלמטה**| א מלמטן.
+**מלמטה** | א מלמטן.
 
 
 ###### Variants on Bava Batra 1:5:4
@@ -567,7 +567,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:5:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:5:4)
 
 
-**יציץ**| ד יצוף.
+**יציץ** | ד יצוף.
 
 
 ###### Variants on Bava Batra 1:5:5
@@ -575,7 +575,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:5:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:5:5)
 
 
-**מכנגדן**| א מכנגדו.
+**מכנגדן** | א מכנגדו.
 
 
 ###### Variants on Bava Batra 1:5:6
@@ -583,7 +583,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:5:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:5:6)
 
 
-**יאפילו**| ד יאפיל.
+**יאפילו** | ד יאפיל.
 
 
 
@@ -594,7 +594,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:6:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:6:1)
 
 
-**לסיד**| א לסוד.
+**לסיד** | א לסוד.
 
 
 
@@ -605,7 +605,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:7:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:7:1)
 
 
-**את**| ד ואת.
+**את** | ד ואת.
 
 
 ###### Variants on Bava Batra 1:7:2
@@ -613,7 +613,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:7:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:7:2)
 
 
-**מחבירו**| ד מחברו.
+**מחבירו** | ד מחברו.
 
 
 ###### Variants on Bava Batra 1:7:3
@@ -621,7 +621,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:7:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:7:3)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Bava Batra 1:7:4
@@ -629,7 +629,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:7:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:7:4)
 
 
-**בונה**| ד בונ'.
+**בונה** | ד בונ'.
 
 
 ###### Variants on Bava Batra 1:7:5
@@ -637,7 +637,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:7:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:7:5)
 
 
-**שנמצא בין שני**| א הנמצא בין שתי ד הנמצא מן שתי.
+**שנמצא בין שני** | א הנמצא בין שתי ד הנמצא מן שתי.
 
 
 ###### Variants on Bava Batra 1:7:6
@@ -645,7 +645,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:7:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:7:6)
 
 
-**מחמשים**| א חמשים.
+**מחמשים** | א חמשים.
 
 
 
@@ -656,7 +656,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:8:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:8:1)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 1:8:2
@@ -664,7 +664,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:8:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:8:2)
 
 
-**רוח**| א הרוח.
+**רוח** | א הרוח.
 
 
 ###### Variants on Bava Batra 1:8:3
@@ -672,7 +672,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:8:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:8:3)
 
 
-**מרח'**| א ומרחיק ד מרחיק.
+**מרח'** | א ומרחיק ד מרחיק.
 
 
 ###### Variants on Bava Batra 1:8:4
@@ -680,7 +680,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:8:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:8:4)
 
 
-**חמשים**| ד חמשי'.
+**חמשים** | ד חמשי'.
 
 
 ###### Variants on Bava Batra 1:8:5
@@ -688,7 +688,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:8:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:8:5)
 
 
-**שהיא**| ד שאינ'.
+**שהיא** | ד שאינ'.
 
 
 ###### Variants on Bava Batra 1:8:6
@@ -696,7 +696,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:8:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:8:6)
 
 
-**תדירה**| א תדירא.
+**תדירה** | א תדירא.
 
 
 
@@ -707,7 +707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:1)
 
 
-**הכרשין**| א הכרישין.
+**הכרשין** | א הכרישין.
 
 
 ###### Variants on Bava Batra 1:9:2
@@ -715,7 +715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:2)
 
 
-**ואת - הדבורים**| כ"ה א ד. ב' ח' והושלם בגליון.
+**ואת - הדבורים** | כ"ה א ד. ב' ח' והושלם בגליון.
 
 
 ###### Variants on Bava Batra 1:9:3
@@ -723,7 +723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:3)
 
 
-**הדבורים**| ד הדבורין.
+**הדבורים** | ד הדבורין.
 
 
 ###### Variants on Bava Batra 1:9:4
@@ -731,7 +731,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:4)
 
 
-**ר'**| א ור'.
+**ר'** | א ור'.
 
 
 ###### Variants on Bava Batra 1:9:5
@@ -739,7 +739,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:5)
 
 
-**שאו'**| א שאומר.
+**שאו'** | א שאומר.
 
 
 ###### Variants on Bava Batra 1:9:6
@@ -747,7 +747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:6)
 
 
-**שעשית**| א ד שעשיתה.
+**שעשית** | א ד שעשיתה.
 
 
 ###### Variants on Bava Batra 1:9:7
@@ -755,7 +755,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:7)
 
 
-**וכן היה**| א ח'.
+**וכן היה** | א ח'.
 
 
 ###### Variants on Bava Batra 1:9:8
@@ -763,7 +763,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:8)
 
 
-**או'**| א ד אומ'.
+**או'** | א ד אומ'.
 
 
 ###### Variants on Bava Batra 1:9:9
@@ -771,7 +771,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:9)
 
 
-**ינשכו**| ד ינטשו.
+**ינשכו** | ד ינטשו.
 
 
 ###### Variants on Bava Batra 1:9:10
@@ -779,7 +779,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:10)
 
 
-**את**| א ח'.
+**את** | א ח'.
 
 
 ###### Variants on Bava Batra 1:9:11
@@ -787,7 +787,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:11)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 1:9:12
@@ -795,7 +795,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:9:12)
 
 
-**כלבים**| א חזירים (נקוד למחיקה) כלבים.
+**כלבים** | א חזירים (נקוד למחיקה) כלבים.
 
 
 
@@ -806,7 +806,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:10:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:10:1)
 
 
-**ר' נתן**| א ר' נר (נקוד למחיקה) ר' נתן.
+**ר' נתן** | א ר' נר (נקוד למחיקה) ר' נתן.
 
 
 ###### Variants on Bava Batra 1:10:2
@@ -814,7 +814,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:10:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:10:2)
 
 
-**אומ'**| ד אמר (רווח בין אל"ף למ"ם).
+**אומ'** | ד אמר (רווח בין אל"ף למ"ם).
 
 
 ###### Variants on Bava Batra 1:10:3
@@ -822,7 +822,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:10:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:10:3)
 
 
-**הכבשונות**| א הכבשנית.
+**הכבשונות** | א הכבשנית.
 
 
 ###### Variants on Bava Batra 1:10:4
@@ -830,7 +830,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:10:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:10:4)
 
 
-**עשרים**| א עֵשְרים.
+**עשרים** | א עֵשְרים.
 
 
 ###### Variants on Bava Batra 1:10:5
@@ -838,7 +838,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:10:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:10:5)
 
 
-**שמרחיקין**| ב (הרי"ש תלויה).
+**שמרחיקין** | ב (הרי"ש תלויה).
 
 
 ###### Variants on Bava Batra 1:10:6
@@ -846,7 +846,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:10:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:10:6)
 
 
-**מבורות**| א מן בארות.
+**מבורות** | א מן בארות.
 
 
 ###### Variants on Bava Batra 1:10:7
@@ -854,7 +854,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:10:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:10:7)
 
 
-**משיחין וממערות**| א מן שיחין ומן המערות ד ושיחין ומערות.
+**משיחין וממערות** | א מן שיחין ומן המערות ד ושיחין ומערות.
 
 
 
@@ -865,7 +865,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:1)
 
 
-**שהקיפתו**| א שהיקיפתו.
+**שהקיפתו** | א שהיקיפתו.
 
 
 ###### Variants on Bava Batra 1:11:2
@@ -873,7 +873,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:2)
 
 
-**בין משלש רוחות**| ב בין משלש רוחותיה (יו"ד וה"א נקודות למחיקה) א ובין מארבע רוחות (וי"ו ראשונה ותי"ו נקודות למחיקה) ובין משלש רוחות ד בין משלש רוחו'.
+**בין משלש רוחות** | ב בין משלש רוחותיה (יו"ד וה"א נקודות למחיקה) א ובין מארבע רוחות (וי"ו ראשונה ותי"ו נקודות למחיקה) ובין משלש רוחות ד בין משלש רוחו'.
 
 
 ###### Variants on Bava Batra 1:11:3
@@ -881,7 +881,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:3)
 
 
-**בין2**| א ובין.
+**בין2** | א ובין.
 
 
 ###### Variants on Bava Batra 1:11:4
@@ -889,7 +889,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:4)
 
 
-**יתר**| א ד [רחוק] (א יותר) יתר.
+**יתר** | א ד [רחוק] (א יותר) יתר.
 
 
 ###### Variants on Bava Batra 1:11:5
@@ -897,7 +897,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:5)
 
 
-**לכן**| א ד לכאן.
+**לכן** | א ד לכאן.
 
 
 ###### Variants on Bava Batra 1:11:6
@@ -905,7 +905,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:6)
 
 
-**ומחמשים**| ד ומחמשי'.
+**ומחמשים** | ד ומחמשי'.
 
 
 ###### Variants on Bava Batra 1:11:7
@@ -913,7 +913,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:7)
 
 
-**פחות מיכן**| ד פחו' מכן.
+**פחות מיכן** | ד פחו' מכן.
 
 
 ###### Variants on Bava Batra 1:11:8
@@ -921,7 +921,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:8)
 
 
-**אומ'**| א או' ד אומר.
+**אומ'** | א או' ד אומר.
 
 
 ###### Variants on Bava Batra 1:11:9
@@ -929,7 +929,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:9)
 
 
-**קברי**| א קיברי ד קבר.
+**קברי** | א קיברי ד קבר.
 
 
 ###### Variants on Bava Batra 1:11:10
@@ -937,7 +937,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:10)
 
 
-**וקבר**| ד וקב'.
+**וקבר** | ד וקב'.
 
 
 ###### Variants on Bava Batra 1:11:11
@@ -945,7 +945,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:11)
 
 
-**בירושלם**| ד בירושלים.
+**בירושלם** | ד בירושלים.
 
 
 ###### Variants on Bava Batra 1:11:12
@@ -953,7 +953,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:12)
 
 
-**נגע**| א ג (ונמחק) נגע.
+**נגע** | א ג (ונמחק) נגע.
 
 
 ###### Variants on Bava Batra 1:11:13
@@ -961,7 +961,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:13)
 
 
-**בהן**| א בהם.
+**בהן** | א בהם.
 
 
 ###### Variants on Bava Batra 1:11:14
@@ -969,7 +969,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:14)
 
 
-**אמ' להן**| א אמ' להם ד אמר להם.
+**אמ' להן** | א אמ' להם ד אמר להם.
 
 
 ###### Variants on Bava Batra 1:11:15
@@ -977,7 +977,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:15)
 
 
-**ראיה**| ד ראיי'.
+**ראיה** | ד ראיי'.
 
 
 ###### Variants on Bava Batra 1:11:16
@@ -985,7 +985,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:16)
 
 
-**מחילה**| א מחילות.
+**מחילה** | א מחילות.
 
 
 ###### Variants on Bava Batra 1:11:17
@@ -993,7 +993,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:17)
 
 
-**שם**| א ד להן.
+**שם** | א ד להן.
 
 
 ###### Variants on Bava Batra 1:11:18
@@ -1001,7 +1001,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:11:18)
 
 
-**טומאה**| א הטומאה.
+**טומאה** | א הטומאה.
 
 
 
@@ -1012,7 +1012,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:1)
 
 
-**הבור**| א העיר.
+**הבור** | א העיר.
 
 
 ###### Variants on Bava Batra 1:12:2
@@ -1020,7 +1020,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:2)
 
 
-**עשרים**| ד עשרי'.
+**עשרים** | ד עשרי'.
 
 
 ###### Variants on Bava Batra 1:12:3
@@ -1028,7 +1028,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:3)
 
 
-**בחרוב**| א בח ברוחב (נקוד למחיקה) בחרוב.
+**בחרוב** | א בח ברוחב (נקוד למחיקה) בחרוב.
 
 
 ###### Variants on Bava Batra 1:12:4
@@ -1036,7 +1036,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:4)
 
 
-**ובשקמה חמשים**| ד ובשקמ' חמשי'.
+**ובשקמה חמשים** | ד ובשקמ' חמשי'.
 
 
 ###### Variants on Bava Batra 1:12:5
@@ -1044,7 +1044,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:5)
 
 
-**מלמעלן**| א ד מלמעלה.
+**מלמעלן** | א ד מלמעלה.
 
 
 ###### Variants on Bava Batra 1:12:6
@@ -1052,7 +1052,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:6)
 
 
-**ובין - הצדדין**| ב ובין מלמטן ("מלמטן" נקוד למחיקה) מן הצדדין א ובין מלמטה ("מלמטה" נקוד למחיקה) מן הצד ד בין מן הצד.
+**ובין - הצדדין** | ב ובין מלמטן ("מלמטן" נקוד למחיקה) מן הצדדין א ובין מלמטה ("מלמטה" נקוד למחיקה) מן הצד ד בין מן הצד.
 
 
 ###### Variants on Bava Batra 1:12:7
@@ -1060,7 +1060,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:7)
 
 
-**או'**| א ד אומ'.
+**או'** | א ד אומ'.
 
 
 ###### Variants on Bava Batra 1:12:8
@@ -1068,7 +1068,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:8)
 
 
-**ר'**| א ור'.
+**ר'** | א ור'.
 
 
 ###### Variants on Bava Batra 1:12:9
@@ -1076,7 +1076,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:12:9)
 
 
-**ניתנו**| ד נתנו.
+**ניתנו** | ד נתנו.
 
 
 
@@ -1087,7 +1087,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:13:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:13:1)
 
 
-**אדן**| א ד אדם.
+**אדן** | א ד אדם.
 
 
 ###### Variants on Bava Batra 1:13:2
@@ -1095,7 +1095,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:13:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:13:2)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Bava Batra 1:13:3
@@ -1103,7 +1103,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:13:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:13:3)
 
 
-**ממנו**| ד הימנו.
+**ממנו** | ד הימנו.
 
 
 ###### Variants on Bava Batra 1:13:4
@@ -1111,7 +1111,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:13:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:13:4)
 
 
-**ואם רוצה**| א אם רצה.
+**ואם רוצה** | א אם רצה.
 
 
 ###### Variants on Bava Batra 1:13:5
@@ -1119,7 +1119,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:13:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:13:5)
 
 
-**גבוהה**| א ח'.
+**גבוהה** | א ח'.
 
 
 
@@ -1130,7 +1130,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:14:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:14:1)
 
 
-**גפנים**| ד בפנים.
+**גפנים** | ד בפנים.
 
 
 ###### Variants on Bava Batra 1:14:2
@@ -1138,7 +1138,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:14:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:14:2)
 
 
-**שרשין יוצאין**| ד שרשיו יוצאי'.
+**שרשין יוצאין** | ד שרשיו יוצאי'.
 
 
 ###### Variants on Bava Batra 1:14:3
@@ -1146,7 +1146,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:14:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:14:3)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Bava Batra 1:14:4
@@ -1154,7 +1154,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:14:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:14:4)
 
 
-**מעמיק**| א מעמיק [להן].
+**מעמיק** | א מעמיק [להן].
 
 
 
@@ -1165,7 +1165,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:1)
 
 
-**השרשין**| ד השורשין.
+**השרשין** | ד השורשין.
 
 
 ###### Variants on Bava Batra 1:15:2
@@ -1173,7 +1173,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:2)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Bava Batra 1:15:3
@@ -1181,7 +1181,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:3)
 
 
-**של בעל**| א [שלו ר' יהודה אומ' העולה מן הגזע שלו ומן הטרשין] של בעל.
+**של בעל** | א [שלו ר' יהודה אומ' העולה מן הגזע שלו ומן הטרשין] של בעל.
 
 
 ###### Variants on Bava Batra 1:15:4
@@ -1189,7 +1189,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:4)
 
 
-**הבית בית**| ד הבי' בי'.
+**הבית בית** | ד הבי' בי'.
 
 
 ###### Variants on Bava Batra 1:15:5
@@ -1197,7 +1197,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:5)
 
 
-**וכל**| א כל ד ובי'.
+**וכל** | א כל ד ובי'.
 
 
 ###### Variants on Bava Batra 1:15:6
@@ -1205,7 +1205,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:6)
 
 
-**המשקולת**| ד המשקלת.
+**המשקולת** | ד המשקלת.
 
 
 ###### Variants on Bava Batra 1:15:7
@@ -1213,7 +1213,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:7)
 
 
-**אבא - המשקולת**| א ח'.
+**אבא - המשקולת** | א ח'.
 
 
 ###### Variants on Bava Batra 1:15:8
@@ -1221,7 +1221,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:8)
 
 
-**המשקולת**| ד המשקלת.
+**המשקולת** | ד המשקלת.
 
 
 ###### Variants on Bava Batra 1:15:9
@@ -1229,7 +1229,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/1:15:9)
 
 
-**רע**| א רעה.
+**רע** | א רעה.
 
 
 
@@ -1243,7 +1243,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:1:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:1:1)
 
 
-**תדיר**| א [פירות] תדיר ד [פי'] תדיר.
+**תדיר** | א [פירות] תדיר ד [פי'] תדיר.
 
 
 ###### Variants on Bava Batra 2:1:2
@@ -1251,7 +1251,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:1:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:1:2)
 
 
-**בית הבעל**| ד [בית השלחין] בית הבעל.
+**בית הבעל** | ד [בית השלחין] בית הבעל.
 
 
 ###### Variants on Bava Batra 2:1:3
@@ -1259,7 +1259,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:1:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:1:3)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Bava Batra 2:1:4
@@ -1267,7 +1267,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:1:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:1:4)
 
 
-**באספמיה**| א [עמו] באיספמיא ד [בא] באספמיה.
+**באספמיה** | א [עמו] באיספמיא ד [בא] באספמיה.
 
 
 ###### Variants on Bava Batra 2:1:5
@@ -1275,7 +1275,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:1:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:1:5)
 
 
-**אם**| א ד [אבל] אם.
+**אם** | א ד [אבל] אם.
 
 
 ###### Variants on Bava Batra 2:1:6
@@ -1283,7 +1283,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:1:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:1:6)
 
 
-**כיון**| א כֵיוַן.
+**כיון** | א כֵיוַן.
 
 
 ###### Variants on Bava Batra 2:1:7
@@ -1291,7 +1291,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:1:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:1:7)
 
 
-**זו**| ד זה.
+**זו** | ד זה.
 
 
 
@@ -1302,7 +1302,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:2:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:2:1)
 
 
-**מחמת הלוקח**| כ"ה א ד. ב ח'.
+**מחמת הלוקח** | כ"ה א ד. ב ח'.
 
 
 ###### Variants on Bava Batra 2:2:2
@@ -1310,7 +1310,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:2:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:2:2)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Bava Batra 2:2:3
@@ -1318,7 +1318,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:2:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:2:3)
 
 
-**או' גזילה**| א אומר גזולה ד אומר גזילה.
+**או' גזילה** | א אומר גזולה ד אומר גזילה.
 
 
 ###### Variants on Bava Batra 2:2:4
@@ -1326,7 +1326,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:2:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:2:4)
 
 
-**זו**| ד זה.
+**זו** | ד זה.
 
 
 ###### Variants on Bava Batra 2:2:5
@@ -1334,7 +1334,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:2:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:2:5)
 
 
-**אינה**| כ"ה א ד. ב ח'.
+**אינה** | כ"ה א ד. ב ח'.
 
 
 
@@ -1345,7 +1345,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:3:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:3:1)
 
 
-**במתנה**| ד במתנ'.
+**במתנה** | ד במתנ'.
 
 
 ###### Variants on Bava Batra 2:3:2
@@ -1353,7 +1353,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:3:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:3:2)
 
 
-**שטר**| א השטר.
+**שטר** | א השטר.
 
 
 ###### Variants on Bava Batra 2:3:3
@@ -1361,7 +1361,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:3:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:3:3)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Bava Batra 2:3:4
@@ -1369,7 +1369,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:3:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:3:4)
 
 
-**ונטלתי**| ונטלתי (נקוד למחיקה) [אבל לא נַטַלתִי].
+**ונטלתי** | ונטלתי (נקוד למחיקה) [אבל לא נַטַלתִי].
 
 
 ###### Variants on Bava Batra 2:3:5
@@ -1377,7 +1377,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:3:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:3:5)
 
 
-**מעות**| ד מעו'.
+**מעות** | ד מעו'.
 
 
 ###### Variants on Bava Batra 2:3:6
@@ -1385,7 +1385,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:3:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:3:6)
 
 
-**פיסטיס**| א פסטים.
+**פיסטיס** | א פסטים.
 
 
 ###### Variants on Bava Batra 2:3:7
@@ -1393,7 +1393,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:3:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:3:7)
 
 
-**חזקה**| ד חזק'.
+**חזקה** | ד חזק'.
 
 
 
@@ -1404,7 +1404,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:4:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:4:1)
 
 
-**ועירער**| ד וערער.
+**ועירער** | ד וערער.
 
 
 ###### Variants on Bava Batra 2:4:2
@@ -1412,7 +1412,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:4:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:4:2)
 
 
-**הראשונות**| כ"ה א ד. ב האחרונות.
+**הראשונות** | כ"ה א ד. ב האחרונות.
 
 
 ###### Variants on Bava Batra 2:4:3
@@ -1420,7 +1420,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:4:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:4:3)
 
 
-**ובאחרונה**| א באחרונה.
+**ובאחרונה** | א באחרונה.
 
 
 ###### Variants on Bava Batra 2:4:4
@@ -1428,7 +1428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:4:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:4:4)
 
 
-**אמ'**| א ד אמר.
+**אמ'** | א ד אמר.
 
 
 ###### Variants on Bava Batra 2:4:5
@@ -1436,7 +1436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:4:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:4:5)
 
 
-**מכרתה**| ד מכרת.
+**מכרתה** | ד מכרת.
 
 
 ###### Variants on Bava Batra 2:4:6
@@ -1444,7 +1444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:4:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:4:6)
 
 
-**אתה נתתה**| ד ואתה נתת.
+**אתה נתתה** | ד ואתה נתת.
 
 
 ###### Variants on Bava Batra 2:4:7
@@ -1452,7 +1452,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:4:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:4:7)
 
 
-**שמקצתה בטילה**| א שבטלה מקצתה ד שמקצתה בטלה.
+**שמקצתה בטילה** | א שבטלה מקצתה ד שמקצתה בטלה.
 
 
 ###### Variants on Bava Batra 2:4:8
@@ -1460,7 +1460,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:4:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:4:8)
 
 
-**כולה בטילה**| א בטלה כולה ד כולה בטלה.
+**כולה בטילה** | א בטלה כולה ד כולה בטלה.
 
 
 
@@ -1471,7 +1471,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:1)
 
 
-**עריס נשבע**| א אריס נשבע ד ארי' ישבע.
+**עריס נשבע** | א אריס נשבע ד ארי' ישבע.
 
 
 ###### Variants on Bava Batra 2:5:2
@@ -1479,7 +1479,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:2)
 
 
-**שעריס**| ב [יצא] (נקוד למחיקה) שעריס א ד שאריס.
+**שעריס** | ב [יצא] (נקוד למחיקה) שעריס א ד שאריס.
 
 
 ###### Variants on Bava Batra 2:5:3
@@ -1487,7 +1487,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:3)
 
 
-**מעריסותו**| א ד מאריסותו.
+**מעריסותו** | א ד מאריסותו.
 
 
 ###### Variants on Bava Batra 2:5:4
@@ -1495,7 +1495,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:4)
 
 
-**אדם (ב"פ)**| א האדם.
+**אדם (ב"פ)** | א האדם.
 
 
 ###### Variants on Bava Batra 2:5:5
@@ -1503,7 +1503,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:5)
 
 
-**איפטרופוס**| א אפיטרופוס ד אפוטרו'.
+**איפטרופוס** | א אפיטרופוס ד אפוטרו'.
 
 
 ###### Variants on Bava Batra 2:5:6
@@ -1511,7 +1511,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:6)
 
 
-**שאפטרופוס**| א שאפיטרופוס ד שאפוטרופו'.
+**שאפטרופוס** | א שאפיטרופוס ד שאפוטרופו'.
 
 
 ###### Variants on Bava Batra 2:5:7
@@ -1519,7 +1519,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:7)
 
 
-**מאפטרופסותו**| א מאפיטרופסותו ד מאפיטרופוסתו.
+**מאפטרופסותו** | א מאפיטרופסותו ד מאפיטרופוסתו.
 
 
 ###### Variants on Bava Batra 2:5:8
@@ -1527,7 +1527,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:8)
 
 
-**אדם**| א האדם.
+**אדם** | א האדם.
 
 
 ###### Variants on Bava Batra 2:5:9
@@ -1535,7 +1535,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:9)
 
 
-**האדם**| ד אדם.
+**האדם** | ד אדם.
 
 
 ###### Variants on Bava Batra 2:5:10
@@ -1543,7 +1543,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:10)
 
 
-**מקבלין**| א מקבלי.
+**מקבלין** | א מקבלי.
 
 
 ###### Variants on Bava Batra 2:5:11
@@ -1551,7 +1551,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:11)
 
 
-**והשכיר**| ד והשכי'.
+**והשכיר** | ד והשכי'.
 
 
 ###### Variants on Bava Batra 2:5:12
@@ -1559,7 +1559,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:5:12)
 
 
-**להם1**| א להן.
+**להם1** | א להן.
 
 
 
@@ -1570,7 +1570,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:1)
 
 
-**להם2**| א ד להן.
+**להם2** | א ד להן.
 
 
 ###### Variants on Bava Batra 2:6:2
@@ -1578,7 +1578,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:2)
 
 
-**רואה**| א ראה.
+**רואה** | א ראה.
 
 
 ###### Variants on Bava Batra 2:6:3
@@ -1586,7 +1586,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:3)
 
 
-**אמ' - שלי**| א ח'.
+**אמ' - שלי** | א ח'.
 
 
 ###### Variants on Bava Batra 2:6:4
@@ -1594,7 +1594,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:4)
 
 
-**אמ'1**| ד אמר.
+**אמ'1** | ד אמר.
 
 
 ###### Variants on Bava Batra 2:6:5
@@ -1602,7 +1602,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:5)
 
 
-**אמ'2**| א א' ד אמר.
+**אמ'2** | א א' ד אמר.
 
 
 ###### Variants on Bava Batra 2:6:6
@@ -1610,7 +1610,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:6)
 
 
-**מכרתם**| ד מכרת.
+**מכרתם** | ד מכרת.
 
 
 ###### Variants on Bava Batra 2:6:7
@@ -1618,7 +1618,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:7)
 
 
-**במתנה**| ד במתנ'.
+**במתנה** | ד במתנ'.
 
 
 ###### Variants on Bava Batra 2:6:8
@@ -1626,7 +1626,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:8)
 
 
-**אינה**| ד אינ'.
+**אינה** | ד אינ'.
 
 
 ###### Variants on Bava Batra 2:6:9
@@ -1634,7 +1634,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:9)
 
 
-**אמרת**|א ד אמרת (א אמרתה) [לי].
+**אמרת** |א ד אמרת (א אמרתה) [לי].
 
 
 ###### Variants on Bava Batra 2:6:10
@@ -1642,7 +1642,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:6:10)
 
 
-**אתה אמרת**| א ואתה אמרתה [לי].
+**אתה אמרת** | א ואתה אמרתה [לי].
 
 
 
@@ -1653,7 +1653,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:7:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:7:1)
 
 
-**שלש**| ד שלשה.
+**שלש** | ד שלשה.
 
 
 ###### Variants on Bava Batra 2:7:2
@@ -1661,7 +1661,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:7:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:7:2)
 
 
-**אחת**| א ד אחת [הרי זו חזקה האב שנה והבן שנה].
+**אחת** | א ד אחת [הרי זו חזקה האב שנה והבן שנה].
 
 
 
@@ -1672,7 +1672,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:8:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:8:1)
 
 
-**זו חזקה**| א זה חזקה ד זו חזק'.
+**זו חזקה** | א זה חזקה ד זו חזק'.
 
 
 ###### Variants on Bava Batra 2:8:2
@@ -1680,7 +1680,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:8:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:8:2)
 
 
-**שנה**| א שנה [אחת].
+**שנה** | א שנה [אחת].
 
 
 
@@ -1691,7 +1691,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:1)
 
 
-**החזיק האב**| א החזיקה ד החזיק האד.
+**החזיק האב** | א החזיקה ד החזיק האד.
 
 
 ###### Variants on Bava Batra 2:9:2
@@ -1699,7 +1699,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:2)
 
 
-**שנייה**| ד השנייה.
+**שנייה** | ד השנייה.
 
 
 ###### Variants on Bava Batra 2:9:3
@@ -1707,7 +1707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:3)
 
 
-**שלישית**| א ד השלישית.
+**שלישית** | א ד השלישית.
 
 
 ###### Variants on Bava Batra 2:9:4
@@ -1715,7 +1715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:4)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Bava Batra 2:9:5
@@ -1723,7 +1723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:5)
 
 
-**עדיות**| ד עדויות.
+**עדיות** | ד עדויות.
 
 
 ###### Variants on Bava Batra 2:9:6
@@ -1731,7 +1731,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:6)
 
 
-**אחת**| א אחת [לְהַזַמַה (נקוד למחיקה)].
+**אחת** | א אחת [לְהַזַמַה (נקוד למחיקה)].
 
 
 ###### Variants on Bava Batra 2:9:7
@@ -1739,7 +1739,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:7)
 
 
-**שניה**| א שנייה [זוממת] ד שנייה.
+**שניה** | א שנייה [זוממת] ד שנייה.
 
 
 ###### Variants on Bava Batra 2:9:8
@@ -1747,7 +1747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:8)
 
 
-**שנה**| א ח'.
+**שנה** | א ח'.
 
 
 ###### Variants on Bava Batra 2:9:9
@@ -1755,7 +1755,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:9)
 
 
-**שלישית**| א [נמצאת] שלישית [זוממת].
+**שלישית** | א [נמצאת] שלישית [זוממת].
 
 
 ###### Variants on Bava Batra 2:9:10
@@ -1763,7 +1763,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:10)
 
 
-**היו**| א הרי ד היה.
+**היו** | א הרי ד היה.
 
 
 ###### Variants on Bava Batra 2:9:11
@@ -1771,7 +1771,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:9:11)
 
 
-**ונמצאו**| ד נמצא.
+**ונמצאו** | ד נמצא.
 
 
 
@@ -1782,7 +1782,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:1)
 
 
-**אמ' (ב"פ)**| ד אמר.
+**אמ' (ב"פ)** | ד אמר.
 
 
 ###### Variants on Bava Batra 2:10:2
@@ -1790,7 +1790,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:2)
 
 
-**בא**| א אמ (נקוד למחיקה) בא.
+**בא** | א אמ (נקוד למחיקה) בא.
 
 
 ###### Variants on Bava Batra 2:10:3
@@ -1798,7 +1798,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:3)
 
 
-**חלפתה**| א ד חלפתא.
+**חלפתה** | א ד חלפתא.
 
 
 ###### Variants on Bava Batra 2:10:4
@@ -1806,7 +1806,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:4)
 
 
-**שניה**| א ד שנייה.
+**שניה** | א ד שנייה.
 
 
 ###### Variants on Bava Batra 2:10:5
@@ -1814,7 +1814,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:5)
 
 
-**מהוא**| א מה הוא ד מהו.
+**מהוא** | א מה הוא ד מהו.
 
 
 ###### Variants on Bava Batra 2:10:6
@@ -1822,7 +1822,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:6)
 
 
-**אמ' (ב"פ)**| ד אמר.
+**אמ' (ב"פ)** | ד אמר.
 
 
 ###### Variants on Bava Batra 2:10:7
@@ -1830,7 +1830,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:7)
 
 
-**אני או'**| א ד [אף] אני אומר.
+**אני או'** | א ד [אף] אני אומר.
 
 
 ###### Variants on Bava Batra 2:10:8
@@ -1838,7 +1838,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:8)
 
 
-**אומ'**| א או' ד אומר.
+**אומ'** | א או' ד אומר.
 
 
 ###### Variants on Bava Batra 2:10:9
@@ -1846,7 +1846,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:9)
 
 
-**אינה**| ד אין.
+**אינה** | ד אין.
 
 
 ###### Variants on Bava Batra 2:10:10
@@ -1854,7 +1854,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:10)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Bava Batra 2:10:11
@@ -1862,7 +1862,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:11)
 
 
-**אומ'**| א חְזַקַה ד אומר.
+**אומ'** | א חְזַקַה ד אומר.
 
 
 ###### Variants on Bava Batra 2:10:12
@@ -1870,7 +1870,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:12)
 
 
-**נצבים**| א ד נציבים.
+**נצבים** | א ד נציבים.
 
 
 ###### Variants on Bava Batra 2:10:13
@@ -1878,7 +1878,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:13)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Bava Batra 2:10:14
@@ -1886,7 +1886,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:14)
 
 
-**וכלכלו וגו'**| א וכילכלו וגו' ד וכלכלו וגומר.
+**וכלכלו וגו'** | א וכילכלו וגו' ד וכלכלו וגומר.
 
 
 ###### Variants on Bava Batra 2:10:15
@@ -1894,7 +1894,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:15)
 
 
-**ואו'**| א מה תלמ' לומר ד ואומר.
+**ואו'** | א מה תלמ' לומר ד ואומר.
 
 
 ###### Variants on Bava Batra 2:10:16
@@ -1902,7 +1902,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:16)
 
 
-**ונציב**| א נציב.
+**ונציב** | א נציב.
 
 
 ###### Variants on Bava Batra 2:10:17
@@ -1910,7 +1910,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:17)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 2:10:18
@@ -1918,7 +1918,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:18)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 2:10:19
@@ -1926,7 +1926,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:10:19)
 
 
-**אפטרופוס**| א אפיטרופוס ד אפוטרופוס.
+**אפטרופוס** | א אפיטרופוס ד אפוטרופוס.
 
 
 
@@ -1937,7 +1937,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:1)
 
 
-**המחזיק**| א מחזיק.
+**המחזיק** | א מחזיק.
 
 
 ###### Variants on Bava Batra 2:11:2
@@ -1945,7 +1945,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:2)
 
 
-**נעל**| א ונעל.
+**נעל** | א ונעל.
 
 
 ###### Variants on Bava Batra 2:11:3
@@ -1953,7 +1953,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:3)
 
 
-**זו**| א ד זה.
+**זו** | א ד זה.
 
 
 ###### Variants on Bava Batra 2:11:4
@@ -1961,7 +1961,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:4)
 
 
-**אינה**| א ד הרי זו.
+**אינה** | א ד הרי זו.
 
 
 ###### Variants on Bava Batra 2:11:5
@@ -1969,7 +1969,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:5)
 
 
-**באחת**| א באחת [מהם].
+**באחת** | א באחת [מהם].
 
 
 ###### Variants on Bava Batra 2:11:6
@@ -1977,7 +1977,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:6)
 
 
-**אע"פ**| א אף על פי.
+**אע"פ** | א אף על פי.
 
 
 ###### Variants on Bava Batra 2:11:7
@@ -1985,7 +1985,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:7)
 
 
-**באחד**| ב באחד [מהם].
+**באחד** | ב באחד [מהם].
 
 
 ###### Variants on Bava Batra 2:11:8
@@ -1993,7 +1993,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:8)
 
 
-**בעבדים**| ד בעבדי'.
+**בעבדים** | ד בעבדי'.
 
 
 ###### Variants on Bava Batra 2:11:9
@@ -2001,7 +2001,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:9)
 
 
-**בכלים2**| ד בקרקעות.
+**בכלים2** | ד בקרקעות.
 
 
 ###### Variants on Bava Batra 2:11:10
@@ -2009,7 +2009,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:10)
 
 
-**בקרקעות**| ד בכלים.
+**בקרקעות** | ד בכלים.
 
 
 ###### Variants on Bava Batra 2:11:11
@@ -2017,7 +2017,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:11)
 
 
-**בקרקעות1**| ד בכלים.
+**בקרקעות1** | ד בכלים.
 
 
 ###### Variants on Bava Batra 2:11:12
@@ -2025,7 +2025,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:12)
 
 
-**בכלים**| ד בקרקעות.
+**בכלים** | ד בקרקעות.
 
 
 ###### Variants on Bava Batra 2:11:13
@@ -2033,7 +2033,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:13)
 
 
-**זכה3**| ד לא זכה.
+**זכה3** | ד לא זכה.
 
 
 ###### Variants on Bava Batra 2:11:14
@@ -2041,7 +2041,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:14)
 
 
-**זכה4**| א ד ח'.
+**זכה4** | א ד ח'.
 
 
 ###### Variants on Bava Batra 2:11:15
@@ -2049,7 +2049,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:15)
 
 
-**הלך**| א הִילֵך ד הילך.
+**הלך** | א הִילֵך ד הילך.
 
 
 ###### Variants on Bava Batra 2:11:16
@@ -2057,7 +2057,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:16)
 
 
-**לארכה**| א ד לאורכה.
+**לארכה** | א ד לאורכה.
 
 
 ###### Variants on Bava Batra 2:11:17
@@ -2065,7 +2065,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:17)
 
 
-**בין**| ד ובין.
+**בין** | ד ובין.
 
 
 ###### Variants on Bava Batra 2:11:18
@@ -2073,7 +2073,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:18)
 
 
-**לרחבה**| א לרוחבה.
+**לרחבה** | א לרוחבה.
 
 
 ###### Variants on Bava Batra 2:11:19
@@ -2081,7 +2081,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:19)
 
 
-**הרי - לרוחבה**| כ"ה בא (א הִילוּך...הִילְכו). ד הרי זה קנה הלכו בו שנים. ב ח'.
+**הרי - לרוחבה** | כ"ה בא (א הִילוּך...הִילְכו). ד הרי זה קנה הלכו בו שנים. ב ח'.
 
 
 ###### Variants on Bava Batra 2:11:20
@@ -2089,7 +2089,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:20](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:11:20)
 
 
-**וחכמים או'**| א וחכמ' אומ' ד וחכמים אומרים.
+**וחכמים או'** | א וחכמ' אומ' ד וחכמים אומרים.
 
 
 
@@ -2100,7 +2100,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:12:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:12:1)
 
 
-**ממנו**| א הימנו.
+**ממנו** | א הימנו.
 
 
 ###### Variants on Bava Batra 2:12:2
@@ -2108,7 +2108,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:12:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:12:2)
 
 
-**שכר - בכולן**| כ"ה בא ד. ב ח'.
+**שכר - בכולן** | כ"ה בא ד. ב ח'.
 
 
 ###### Variants on Bava Batra 2:12:3
@@ -2116,7 +2116,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:12:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:12:3)
 
 
-**ממנו**| א הימנו.
+**ממנו** | א הימנו.
 
 
 ###### Variants on Bava Batra 2:12:4
@@ -2124,7 +2124,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:12:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:12:4)
 
 
-**בכולן**| א בכולן [עשרה עבדים אף על פי שהחזיק באחד לא החזיק בכולן] (ונמחקה כל התוספת).
+**בכולן** | א בכולן [עשרה עבדים אף על פי שהחזיק באחד לא החזיק בכולן] (ונמחקה כל התוספת).
 
 
 ###### Variants on Bava Batra 2:12:5
@@ -2132,7 +2132,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:12:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:12:5)
 
 
-**בשכירה**| כ"ה בא ד. ב במכירה.
+**בשכירה** | כ"ה בא ד. ב במכירה.
 
 
 ###### Variants on Bava Batra 2:12:6
@@ -2140,7 +2140,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:12:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:12:6)
 
 
-**זו**| ד זה.
+**זו** | ד זה.
 
 
 
@@ -2151,7 +2151,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:1)
 
 
-**להם (ב"פ)**| א ד להן.
+**להם (ב"פ)** | א ד להן.
 
 
 ###### Variants on Bava Batra 2:13:2
@@ -2159,7 +2159,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:2)
 
 
-**אחריות**| ד אחריו'.
+**אחריות** | ד אחריו'.
 
 
 ###### Variants on Bava Batra 2:13:3
@@ -2167,7 +2167,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:3)
 
 
-**נקנין**| א ניקנין.
+**נקנין** | א ניקנין.
 
 
 ###### Variants on Bava Batra 2:13:4
@@ -2175,7 +2175,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:4)
 
 
-**כיצד אמ'**| ד כצד אמרו.
+**כיצד אמ'** | ד כצד אמרו.
 
 
 ###### Variants on Bava Batra 2:13:5
@@ -2183,7 +2183,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:5)
 
 
-**וקיבל**| ד וקבל.
+**וקיבל** | ד וקבל.
 
 
 ###### Variants on Bava Batra 2:13:6
@@ -2191,7 +2191,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:6)
 
 
-**להם**| א ד להן.
+**להם** | א ד להן.
 
 
 ###### Variants on Bava Batra 2:13:7
@@ -2199,7 +2199,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:7)
 
 
-**קורה - חזקה2**| כ"ה בד (ובא בשנויים). ב ח'.
+**קורה - חזקה2** | כ"ה בד (ובא בשנויים). ב ח'.
 
 
 ###### Variants on Bava Batra 2:13:8
@@ -2207,7 +2207,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:8)
 
 
-**קורה**| א קורא.
+**קורה** | א קורא.
 
 
 ###### Variants on Bava Batra 2:13:9
@@ -2215,7 +2215,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:9)
 
 
-**גביהן**| א גבן.
+**גביהן** | א גבן.
 
 
 ###### Variants on Bava Batra 2:13:10
@@ -2223,7 +2223,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:10)
 
 
-**תרנגולין**| א תרנוגלין.
+**תרנגולין** | א תרנוגלין.
 
 
 ###### Variants on Bava Batra 2:13:11
@@ -2231,7 +2231,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:11)
 
 
-**גב**| ד גג.
+**גב** | ד גג.
 
 
 ###### Variants on Bava Batra 2:13:12
@@ -2239,7 +2239,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:12)
 
 
-**זו**| א זה.
+**זו** | א זה.
 
 
 ###### Variants on Bava Batra 2:13:13
@@ -2247,7 +2247,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:13)
 
 
-**צינור**| א צינור בחצר.
+**צינור** | א צינור בחצר.
 
 
 ###### Variants on Bava Batra 2:13:14
@@ -2255,7 +2255,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:14)
 
 
-**חז'**| א ד חזקה.
+**חז'** | א ד חזקה.
 
 
 ###### Variants on Bava Batra 2:13:15
@@ -2263,7 +2263,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:15)
 
 
-**מקום - פ"ד שורה 6 ולא2**| ב ח'. ומכאן עפ"י ד.
+**מקום - פ"ד שורה 6 ולא2** | ב ח'. ומכאן עפ"י ד.
 
 
 ###### Variants on Bava Batra 2:13:16
@@ -2271,7 +2271,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:16)
 
 
-**חזק'**| א חזקה.
+**חזק'** | א חזקה.
 
 
 ###### Variants on Bava Batra 2:13:17
@@ -2279,7 +2279,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:17)
 
 
-**בחצר**| א שבחצר.
+**בחצר** | א שבחצר.
 
 
 ###### Variants on Bava Batra 2:13:18
@@ -2287,7 +2287,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:18)
 
 
-**אי'**| א אין (נקוד למחיקה) יש.
+**אי'** | א אין (נקוד למחיקה) יש.
 
 
 ###### Variants on Bava Batra 2:13:19
@@ -2295,7 +2295,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:19)
 
 
-**פרץ**| א פרץ את.
+**פרץ** | א פרץ את.
 
 
 ###### Variants on Bava Batra 2:13:20
@@ -2303,7 +2303,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:20](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:13:20)
 
 
-**יש**| א אין.
+**יש** | א אין.
 
 
 
@@ -2314,7 +2314,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:1)
 
 
-**איזו היא**| א איזה הוא.
+**איזו היא** | א איזה הוא.
 
 
 ###### Variants on Bava Batra 2:14:2
@@ -2322,7 +2322,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:2)
 
 
-**הצורי**| א הצורית.
+**הצורי** | א הצורית.
 
 
 ###### Variants on Bava Batra 2:14:3
@@ -2330,7 +2330,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:3)
 
 
-**לתוכה**| א בתוכה.
+**לתוכה** | א בתוכה.
 
 
 ###### Variants on Bava Batra 2:14:4
@@ -2338,7 +2338,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:4)
 
 
-**מלבין**| א מלבן.
+**מלבין** | א מלבן.
 
 
 ###### Variants on Bava Batra 2:14:5
@@ -2346,7 +2346,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:5)
 
 
-**צורת**| א צוּרַת.
+**צורת** | א צוּרַת.
 
 
 ###### Variants on Bava Batra 2:14:6
@@ -2354,7 +2354,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:6)
 
 
-**אומר**| א אומ'.
+**אומר** | א אומ'.
 
 
 ###### Variants on Bava Batra 2:14:7
@@ -2362,7 +2362,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:7)
 
 
-**פתחו**| א פיתחו.
+**פתחו** | א פיתחו.
 
 
 ###### Variants on Bava Batra 2:14:8
@@ -2370,7 +2370,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:8)
 
 
-**חברו**| א חבירו.
+**חברו** | א חבירו.
 
 
 ###### Variants on Bava Batra 2:14:9
@@ -2378,7 +2378,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:9)
 
 
-**חלון**| א חלונו.
+**חלון** | א חלונו.
 
 
 ###### Variants on Bava Batra 2:14:10
@@ -2386,7 +2386,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:10)
 
 
-**חברו (ב"פ)**| א חבירו.
+**חברו (ב"פ)** | א חבירו.
 
 
 ###### Variants on Bava Batra 2:14:11
@@ -2394,7 +2394,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:11)
 
 
-**פתחו**| א פיתחו.
+**פתחו** | א פיתחו.
 
 
 ###### Variants on Bava Batra 2:14:12
@@ -2402,7 +2402,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:14:12)
 
 
-**וחכמים**| א וחכמ'.
+**וחכמים** | א וחכמ'.
 
 
 
@@ -2413,7 +2413,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:1)
 
 
-**אבא**| א אבה.
+**אבא** | א אבה.
 
 
 ###### Variants on Bava Batra 2:15:2
@@ -2421,7 +2421,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:2)
 
 
-**אומר**| א אומ'.
+**אומר** | א אומ'.
 
 
 ###### Variants on Bava Batra 2:15:3
@@ -2429,7 +2429,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:3)
 
 
-**חצרו**| א חצירו.
+**חצרו** | א חצירו.
 
 
 ###### Variants on Bava Batra 2:15:4
@@ -2437,7 +2437,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:4)
 
 
-**חברו (ב"פ)**| א חבירו.
+**חברו (ב"פ)** | א חבירו.
 
 
 ###### Variants on Bava Batra 2:15:5
@@ -2445,7 +2445,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:5)
 
 
-**בחצרו**| א שבחצירו.
+**בחצרו** | א שבחצירו.
 
 
 ###### Variants on Bava Batra 2:15:6
@@ -2453,7 +2453,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:6)
 
 
-**למחו'**| א למחות.
+**למחו'** | א למחות.
 
 
 ###### Variants on Bava Batra 2:15:7
@@ -2461,7 +2461,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:7)
 
 
-**ע"י**| א על ידי.
+**ע"י** | א על ידי.
 
 
 ###### Variants on Bava Batra 2:15:8
@@ -2469,7 +2469,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:8)
 
 
-**בחצר**| א חצר.
+**בחצר** | א חצר.
 
 
 ###### Variants on Bava Batra 2:15:9
@@ -2477,7 +2477,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:9)
 
 
-**את**| א על ידי.
+**את** | א על ידי.
 
 
 ###### Variants on Bava Batra 2:15:10
@@ -2485,7 +2485,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:10)
 
 
-**השותפין**| א של שותפין.
+**השותפין** | א של שותפין.
 
 
 ###### Variants on Bava Batra 2:15:11
@@ -2493,7 +2493,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:11)
 
 
-**כיצד**| א ח'.
+**כיצד** | א ח'.
 
 
 ###### Variants on Bava Batra 2:15:12
@@ -2501,7 +2501,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:12)
 
 
-**מרחץ**| א מַרחץ.
+**מרחץ** | א מַרחץ.
 
 
 ###### Variants on Bava Batra 2:15:13
@@ -2509,7 +2509,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:13)
 
 
-**מרחצו**| א מרחיצו.
+**מרחצו** | א מרחיצו.
 
 
 ###### Variants on Bava Batra 2:15:14
@@ -2517,7 +2517,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:14)
 
 
-**חברו (ב"פ)**| א חבירו.
+**חברו (ב"פ)** | א חבירו.
 
 
 ###### Variants on Bava Batra 2:15:15
@@ -2525,7 +2525,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:15)
 
 
-**חנות בתוך**| א וחנות בצד.
+**חנות בתוך** | א וחנות בצד.
 
 
 ###### Variants on Bava Batra 2:15:16
@@ -2533,7 +2533,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:16)
 
 
-**הבאת**| א הבאתה עלי.
+**הבאת** | א הבאתה עלי.
 
 
 ###### Variants on Bava Batra 2:15:17
@@ -2541,7 +2541,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:17)
 
 
-**חברו**| א חבירו.
+**חברו** | א חבירו.
 
 
 ###### Variants on Bava Batra 2:15:18
@@ -2549,7 +2549,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:18)
 
 
-**ידו**| א ידיו.
+**ידו** | א ידיו.
 
 
 ###### Variants on Bava Batra 2:15:19
@@ -2557,7 +2557,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:19)
 
 
-**שיודיע**| א שיודע.
+**שיודיע** | א שיודע.
 
 
 ###### Variants on Bava Batra 2:15:20
@@ -2565,7 +2565,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:20](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:20)
 
 
-**הרבי'**| א הרבים.
+**הרבי'** | א הרבים.
 
 
 ###### Variants on Bava Batra 2:15:21
@@ -2573,7 +2573,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:21](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:21)
 
 
-**עוברת בתוך**| א עוברות בתוך שדהו.
+**עוברת בתוך** | א עוברות בתוך שדהו.
 
 
 ###### Variants on Bava Batra 2:15:22
@@ -2581,7 +2581,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:22](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:22)
 
 
-**ועמ' וגדרו**| א ועמד וגידרן.
+**ועמ' וגדרו** | א ועמד וגידרן.
 
 
 ###### Variants on Bava Batra 2:15:23
@@ -2589,7 +2589,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:23](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:23)
 
 
-**והעבירו**| א זה עומ' עובר.
+**והעבירו** | א זה עומ' עובר.
 
 
 ###### Variants on Bava Batra 2:15:24
@@ -2597,7 +2597,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:24](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:24)
 
 
-**חברו**| א חבירו.
+**חברו** | א חבירו.
 
 
 ###### Variants on Bava Batra 2:15:25
@@ -2605,7 +2605,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:25](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:25)
 
 
-**הבאת**| א הבאתה.
+**הבאת** | א הבאתה.
 
 
 ###### Variants on Bava Batra 2:15:26
@@ -2613,7 +2613,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:26](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:26)
 
 
-**כך עשה**| א אף אתה עושה.
+**כך עשה** | א אף אתה עושה.
 
 
 ###### Variants on Bava Batra 2:15:27
@@ -2621,7 +2621,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:27](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:27)
 
 
-**רבי יהוד' או'**| א ר' יהודה אומ'.
+**רבי יהוד' או'** | א ר' יהודה אומ'.
 
 
 ###### Variants on Bava Batra 2:15:28
@@ -2629,7 +2629,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:28](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:28)
 
 
-**שבררו**| א שביררו.
+**שבררו** | א שביררו.
 
 
 ###### Variants on Bava Batra 2:15:29
@@ -2637,7 +2637,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:29](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:15:29)
 
 
-**שבררו בררו**| א שביררו ביררו.
+**שבררו בררו** | א שביררו ביררו.
 
 
 
@@ -2648,7 +2648,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:16:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:16:1)
 
 
-**בחצרו**| א בחצירו.
+**בחצרו** | א בחצירו.
 
 
 ###### Variants on Bava Batra 2:16:2
@@ -2656,7 +2656,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:16:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:16:2)
 
 
-**חברו**| א חבירו.
+**חברו** | א חבירו.
 
 
 ###### Variants on Bava Batra 2:16:3
@@ -2664,7 +2664,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:16:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:16:3)
 
 
-**לחפור**| א להפוך.
+**לחפור** | א להפוך.
 
 
 ###### Variants on Bava Batra 2:16:4
@@ -2672,7 +2672,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:16:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:16:4)
 
 
-**אחרת**| א אחר.
+**אחרת** | א אחר.
 
 
 ###### Variants on Bava Batra 2:16:5
@@ -2680,7 +2680,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:16:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:16:5)
 
 
-**ידיו**| א ידו.
+**ידיו** | א ידו.
 
 
 
@@ -2691,7 +2691,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:1)
 
 
-**וגזוזטראית**| א וגזוזטראות.
+**וגזוזטראית** | א וגזוזטראות.
 
 
 ###### Variants on Bava Batra 2:17:2
@@ -2699,7 +2699,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:2)
 
 
-**בונ'**| א בונה.
+**בונ'** | א בונה.
 
 
 ###### Variants on Bava Batra 2:17:3
@@ -2707,7 +2707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:3)
 
 
-**מפיחין - אין2**| א מפייחין ואין מסיידין ואין.
+**מפיחין - אין2** | א מפייחין ואין מסיידין ואין.
 
 
 ###### Variants on Bava Batra 2:17:4
@@ -2715,7 +2715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:4)
 
 
-**מפח מסויד ומכוייר**| א מפוייחֵת ומִסויידֵת ומכויירֵת.
+**מפח מסויד ומכוייר** | א מפוייחֵת ומִסויידֵת ומכויירֵת.
 
 
 ###### Variants on Bava Batra 2:17:5
@@ -2723,7 +2723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:5)
 
 
-**הן בחזקתן**| א הוא בחזקתו.
+**הן בחזקתן** | א הוא בחזקתו.
 
 
 ###### Variants on Bava Batra 2:17:6
@@ -2731,7 +2731,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:6)
 
 
-**ומשייר**| א ומשייר בה.
+**ומשייר** | א ומשייר בה.
 
 
 ###### Variants on Bava Batra 2:17:7
@@ -2739,7 +2739,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:7)
 
 
-**מוע'**| א מועט.
+**מוע'** | א מועט.
 
 
 ###### Variants on Bava Batra 2:17:8
@@ -2747,7 +2747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:8)
 
 
-**עושה - לירושלים**| א ח'.
+**עושה - לירושלים** | א ח'.
 
 
 ###### Variants on Bava Batra 2:17:9
@@ -2755,7 +2755,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:9)
 
 
-**תכשיטה**| א תכשיטיה.
+**תכשיטה** | א תכשיטיה.
 
 
 ###### Variants on Bava Batra 2:17:10
@@ -2763,7 +2763,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:10)
 
 
-**שנאמר**| א שנ'.
+**שנאמר** | א שנ'.
 
 
 ###### Variants on Bava Batra 2:17:11
@@ -2771,7 +2771,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:11)
 
 
-**לשיני**| פ א לשוני.
+**לשיני** | פ א לשוני.
 
 
 ###### Variants on Bava Batra 2:17:12
@@ -2779,7 +2779,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:12)
 
 
-**וגומר**| א אם לא אזכר' אם לא אעלה את ירושלם.
+**וגומר** | א אם לא אזכר' אם לא אעלה את ירושלם.
 
 
 ###### Variants on Bava Batra 2:17:13
@@ -2787,7 +2787,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:13)
 
 
-**המתאבלין עליה**| א המתאבל על ירושלם.
+**המתאבלין עליה** | א המתאבל על ירושלם.
 
 
 ###### Variants on Bava Batra 2:17:14
@@ -2795,7 +2795,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:14)
 
 
-**שמחם עמה**| א שמח בה.
+**שמחם עמה** | א שמח בה.
 
 
 ###### Variants on Bava Batra 2:17:15
@@ -2803,7 +2803,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:15)
 
 
-**שנאמר**| א שנ'.
+**שנאמר** | א שנ'.
 
 
 ###### Variants on Bava Batra 2:17:16
@@ -2811,7 +2811,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/2:17:16)
 
 
-**אוהביה**| פ אהביה.
+**אוהביה** | פ אהביה.
 
 
 
@@ -2825,7 +2825,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:1)
 
 
-**החקוק'**|א חקוקה.
+**החקוק'** |א חקוקה.
 
 
 ###### Variants on Bava Batra 3:1:2
@@ -2833,7 +2833,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:2)
 
 
-**את1**| א לא את.
+**את1** | א לא את.
 
 
 ###### Variants on Bava Batra 3:1:3
@@ -2841,7 +2841,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:3)
 
 
-**הכריים**| א הכיריים.
+**הכריים** | א הכיריים.
 
 
 ###### Variants on Bava Batra 3:1:4
@@ -2849,7 +2849,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:4)
 
 
-**הריחים**| א הריחיים.
+**הריחים** | א הריחיים.
 
 
 ###### Variants on Bava Batra 3:1:5
@@ -2857,7 +2857,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:5)
 
 
-**אומר**| א אומ'.
+**אומר** | א אומ'.
 
 
 ###### Variants on Bava Batra 3:1:6
@@ -2865,7 +2865,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:6)
 
 
-**ואם אמר**| א אם אמ'.
+**ואם אמר** | א אם אמ'.
 
 
 ###### Variants on Bava Batra 3:1:7
@@ -2873,7 +2873,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:7)
 
 
-**שבתוכו**| א שבתוכה.
+**שבתוכו** | א שבתוכה.
 
 
 ###### Variants on Bava Batra 3:1:8
@@ -2881,7 +2881,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:8)
 
 
-**שאומר**| א שא'.
+**שאומר** | א שא'.
 
 
 ###### Variants on Bava Batra 3:1:9
@@ -2889,7 +2889,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:9)
 
 
-**לו**| א לא.
+**לו** | א לא.
 
 
 ###### Variants on Bava Batra 3:1:10
@@ -2897,7 +2897,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:10)
 
 
-**השידה**| א השיח.
+**השידה** | א השיח.
 
 
 ###### Variants on Bava Batra 3:1:11
@@ -2905,7 +2905,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:11)
 
 
-**הדותות והיציעים**| א היציעין ולא את הדותיות.
+**הדותות והיציעים** | א היציעין ולא את הדותיות.
 
 
 ###### Variants on Bava Batra 3:1:12
@@ -2913,7 +2913,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:12)
 
 
-**כתב**| א כתוב.
+**כתב** | א כתוב.
 
 
 ###### Variants on Bava Batra 3:1:13
@@ -2921,7 +2921,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:13)
 
 
-**מוכר**| א מכור.
+**מוכר** | א מכור.
 
 
 ###### Variants on Bava Batra 3:1:14
@@ -2929,7 +2929,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:14)
 
 
-**מכר - הבית2**| א ח'.
+**מכר - הבית2** | א ח'.
 
 
 ###### Variants on Bava Batra 3:1:15
@@ -2937,7 +2937,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:15)
 
 
-**את החצר**| א ח'.
+**את החצר** | א ח'.
 
 
 ###### Variants on Bava Batra 3:1:16
@@ -2945,7 +2945,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:16)
 
 
-**הפנימים**| א הפנימיים.
+**הפנימים** | א הפנימיים.
 
 
 ###### Variants on Bava Batra 3:1:17
@@ -2953,7 +2953,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:17)
 
 
-**החיצוניים**| א החיצונים.
+**החיצוניים** | א החיצונים.
 
 
 ###### Variants on Bava Batra 3:1:18
@@ -2961,7 +2961,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:18)
 
 
-**את1**| א לא את.
+**את1** | א לא את.
 
 
 ###### Variants on Bava Batra 3:1:19
@@ -2969,7 +2969,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:19)
 
 
-**הוילסאות**| א הויסלאות.
+**הוילסאות** | א הויסלאות.
 
 
 ###### Variants on Bava Batra 3:1:20
@@ -2977,7 +2977,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:20](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:20)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Bava Batra 3:1:21
@@ -2985,7 +2985,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:21](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:21)
 
 
-**החצר**| א חצר.
+**החצר** | א חצר.
 
 
 ###### Variants on Bava Batra 3:1:22
@@ -2993,7 +2993,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:22](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:22)
 
 
-**אצטבלן**| א איצטולין.
+**אצטבלן** | א איצטולין.
 
 
 ###### Variants on Bava Batra 3:1:23
@@ -3001,7 +3001,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:23](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:23)
 
 
-**לרבים**| א ולרבים.
+**לרבים** | א ולרבים.
 
 
 ###### Variants on Bava Batra 3:1:24
@@ -3009,7 +3009,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:24](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:24)
 
 
-**הפתוחו'**| א הפתוחות.
+**הפתוחו'** | א הפתוחות.
 
 
 ###### Variants on Bava Batra 3:1:25
@@ -3017,7 +3017,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:25](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:25)
 
 
-**אלו**| א אילו.
+**אלו** | א אילו.
 
 
 ###### Variants on Bava Batra 3:1:26
@@ -3025,7 +3025,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:26](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:1:26)
 
 
-**עמה**| א עימה.
+**עמה** | א עימה.
 
 
 
@@ -3036,7 +3036,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:1)
 
 
-**היצרין**| א היצידין.
+**היצרין** | א היצידין.
 
 
 ###### Variants on Bava Batra 3:2:2
@@ -3044,7 +3044,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:2)
 
 
-**את1**| א ואת.
+**את1** | א ואת.
 
 
 ###### Variants on Bava Batra 3:2:3
@@ -3052,7 +3052,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:3)
 
 
-**המפרכות**| א המפריכות.
+**המפרכות** | א המפריכות.
 
 
 ###### Variants on Bava Batra 3:2:4
@@ -3060,7 +3060,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:4)
 
 
-**את הסקין**| א לא את השקין.
+**את הסקין** | א לא את השקין.
 
 
 ###### Variants on Bava Batra 3:2:5
@@ -3068,7 +3068,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:5)
 
 
-**הריחים**| א הריחיים.
+**הריחים** | א הריחיים.
 
 
 ###### Variants on Bava Batra 3:2:6
@@ -3076,7 +3076,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:6)
 
 
-**אמר**| א אמ'.
+**אמר** | א אמ'.
 
 
 ###### Variants on Bava Batra 3:2:7
@@ -3084,7 +3084,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:7)
 
 
-**ומה**| א וכל מה.
+**ומה** | א וכל מה.
 
 
 ###### Variants on Bava Batra 3:2:8
@@ -3092,7 +3092,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:8)
 
 
-**מוכ'**| א מוכר.
+**מוכ'** | א מוכר.
 
 
 ###### Variants on Bava Batra 3:2:9
@@ -3100,7 +3100,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:9)
 
 
-**שאמר**| א שאמ'.
+**שאמר** | א שאמ'.
 
 
 ###### Variants on Bava Batra 3:2:10
@@ -3108,7 +3108,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:10)
 
 
-**ומה**| א וכל מה.
+**ומה** | א וכל מה.
 
 
 ###### Variants on Bava Batra 3:2:11
@@ -3116,7 +3116,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:11)
 
 
-**אני מוכר לך**| א ח'.
+**אני מוכר לך** | א ח'.
 
 
 ###### Variants on Bava Batra 3:2:12
@@ -3124,7 +3124,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:12)
 
 
-**הבור**| א הבאר.
+**הבור** | א הבאר.
 
 
 ###### Variants on Bava Batra 3:2:13
@@ -3132,7 +3132,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:13)
 
 
-**הרותיו'**| הדותיות.
+**הרותיו'** | הדותיות.
 
 
 ###### Variants on Bava Batra 3:2:14
@@ -3140,7 +3140,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:14)
 
 
-**המערו'**| א המערות.
+**המערו'** | א המערות.
 
 
 ###### Variants on Bava Batra 3:2:15
@@ -3148,7 +3148,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:15)
 
 
-**אמר**| א אמ'.
+**אמר** | א אמ'.
 
 
 ###### Variants on Bava Batra 3:2:16
@@ -3156,7 +3156,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:2:16)
 
 
-**ומה**| א וכל מה.
+**ומה** | א וכל מה.
 
 
 
@@ -3167,7 +3167,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:1)
 
 
-**הקמין**| א היְקמין.
+**הקמין** | א היְקמין.
 
 
 ###### Variants on Bava Batra 3:3:2
@@ -3175,7 +3175,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:2)
 
 
-**ובית האולייארין**| א בית האוליירין.
+**ובית האולייארין** | א בית האוליירין.
 
 
 ###### Variants on Bava Batra 3:3:3
@@ -3183,7 +3183,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:3)
 
 
-**הקמין**| א היקמין.
+**הקמין** | א היקמין.
 
 
 ###### Variants on Bava Batra 3:3:4
@@ -3191,7 +3191,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:4)
 
 
-**המגדלים**| א המגדלין.
+**המגדלים** | א המגדלין.
 
 
 ###### Variants on Bava Batra 3:3:5
@@ -3199,7 +3199,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:5)
 
 
-**שבתוכו**| א שבתוכה.
+**שבתוכו** | א שבתוכה.
 
 
 ###### Variants on Bava Batra 3:3:6
@@ -3207,7 +3207,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:6)
 
 
-**אמר**| א אמ'.
+**אמר** | א אמ'.
 
 
 ###### Variants on Bava Batra 3:3:7
@@ -3215,7 +3215,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:7)
 
 
-**ומה**| א וכל מה.
+**ומה** | א וכל מה.
 
 
 ###### Variants on Bava Batra 3:3:8
@@ -3223,7 +3223,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:8)
 
 
-**שאמרו**| א שאמ'.
+**שאמרו** | א שאמ'.
 
 
 ###### Variants on Bava Batra 3:3:9
@@ -3231,7 +3231,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:9)
 
 
-**הוא ומה**| א [הרי (נקוד למחיקה)] הוא [וכל] מה.
+**הוא ומה** | א [הרי (נקוד למחיקה)] הוא [וכל] מה.
 
 
 ###### Variants on Bava Batra 3:3:10
@@ -3239,7 +3239,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:10)
 
 
-**את הברכות**| א לא את הבריכות.
+**את הברכות** | א לא את הבריכות.
 
 
 ###### Variants on Bava Batra 3:3:11
@@ -3247,7 +3247,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:11)
 
 
-**מהן**| א מהם.
+**מהן** | א מהם.
 
 
 ###### Variants on Bava Batra 3:3:12
@@ -3255,7 +3255,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:12)
 
 
-**מים**| א ח'.
+**מים** | א ח'.
 
 
 ###### Variants on Bava Batra 3:3:13
@@ -3263,7 +3263,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:13)
 
 
-**בין2**| א ובין.
+**בין2** | א ובין.
 
 
 ###### Variants on Bava Batra 3:3:14
@@ -3271,7 +3271,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:14)
 
 
-**כנסת העצים**| א כְנִיסת עצים.
+**כנסת העצים** | א כְנִיסת עצים.
 
 
 ###### Variants on Bava Batra 3:3:15
@@ -3279,7 +3279,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:15)
 
 
-**אמר**| א אמ'.
+**אמר** | א אמ'.
 
 
 ###### Variants on Bava Batra 3:3:16
@@ -3287,7 +3287,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:16)
 
 
-**משמשי'**| א משמשיה.
+**משמשי'** | א משמשיה.
 
 
 ###### Variants on Bava Batra 3:3:17
@@ -3295,7 +3295,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:3:17)
 
 
-**הרי**| א ח'.
+**הרי** | א ח'.
 
 
 
@@ -3306,7 +3306,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:1)
 
 
-**השדה**| א השדה.
+**השדה** | א השדה.
 
 
 ###### Variants on Bava Batra 3:4:2
@@ -3314,7 +3314,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:2)
 
 
-**מכר את**| א מכר לא את ד כר מאת.
+**מכר את** | א מכר לא את ד כר מאת.
 
 
 ###### Variants on Bava Batra 3:4:3
@@ -3322,7 +3322,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:3)
 
 
-**השמירה**| א השומירה.
+**השמירה** | א השומירה.
 
 
 ###### Variants on Bava Batra 3:4:4
@@ -3330,7 +3330,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:4)
 
 
-**אומר**| א אמ'.
+**אומר** | א אמ'.
 
 
 ###### Variants on Bava Batra 3:4:5
@@ -3338,7 +3338,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:5)
 
 
-**מחיצת**| ד מחיצה א [את] מחיצת.
+**מחיצת** | ד מחיצה א [את] מחיצת.
 
 
 ###### Variants on Bava Batra 3:4:6
@@ -3346,7 +3346,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:6)
 
 
-**שהיא בי'**| א שהן בית.
+**שהיא בי'** | א שהן בית.
 
 
 ###### Variants on Bava Batra 3:4:7
@@ -3354,7 +3354,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:7)
 
 
-**מכר**| א מוכר.
+**מכר** | א מוכר.
 
 
 ###### Variants on Bava Batra 3:4:8
@@ -3362,7 +3362,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:8)
 
 
-**מחרו'**| א מחרוב.
+**מחרו'** | א מחרוב.
 
 
 ###### Variants on Bava Batra 3:4:9
@@ -3370,7 +3370,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:4:9)
 
 
-**שיקמה**| א השקמה.
+**שיקמה** | א השקמה.
 
 
 
@@ -3381,7 +3381,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:1)
 
 
-**וכל**| א כל.
+**וכל** | א כל.
 
 
 ###### Variants on Bava Batra 3:5:2
@@ -3389,7 +3389,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:2)
 
 
-**העיר**| א את העיר.
+**העיר** | א את העיר.
 
 
 ###### Variants on Bava Batra 3:5:3
@@ -3397,7 +3397,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:3)
 
 
-**אומר**| א או'.
+**אומר** | א או'.
 
 
 ###### Variants on Bava Batra 3:5:4
@@ -3405,7 +3405,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:4)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Bava Batra 3:5:5
@@ -3413,7 +3413,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:5)
 
 
-**היא**| א הוא.
+**היא** | א הוא.
 
 
 ###### Variants on Bava Batra 3:5:6
@@ -3421,7 +3421,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:6)
 
 
-**הרי**| א ח'.
+**הרי** | א ח'.
 
 
 ###### Variants on Bava Batra 3:5:7
@@ -3429,7 +3429,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:7)
 
 
-**שאמר**| א שאמ'.
+**שאמר** | א שאמ'.
 
 
 ###### Variants on Bava Batra 3:5:8
@@ -3437,7 +3437,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:8)
 
 
-**את שיריה**| א לא את שִירֵיה.
+**את שיריה** | א לא את שִירֵיה.
 
 
 ###### Variants on Bava Batra 3:5:9
@@ -3445,7 +3445,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:9)
 
 
-**הביברי'**| א הביברין.
+**הביברי'** | א הביברין.
 
 
 ###### Variants on Bava Batra 3:5:10
@@ -3453,7 +3453,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:10)
 
 
-**חייה**| א חיה.
+**חייה** | א חיה.
 
 
 ###### Variants on Bava Batra 3:5:11
@@ -3461,7 +3461,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:5:11)
 
 
-**עופו'**| א עופות.
+**עופו'** | א עופות.
 
 
 
@@ -3472,7 +3472,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:1)
 
 
-**הדוקרנין**| א הדוקרנים.
+**הדוקרנין** | א הדוקרנים.
 
 
 ###### Variants on Bava Batra 3:6:2
@@ -3480,7 +3480,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:2)
 
 
-**האבנים סוירות**| א אבנים סוורות.
+**האבנים סוירות** | א אבנים סוורות.
 
 
 ###### Variants on Bava Batra 3:6:3
@@ -3488,7 +3488,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:3)
 
 
-**לגדרו**| א לגדירו.
+**לגדרו** | א לגדירו.
 
 
 ###### Variants on Bava Batra 3:6:4
@@ -3496,7 +3496,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:4)
 
 
-**קירות**| א קורות.
+**קירות** | א קורות.
 
 
 ###### Variants on Bava Batra 3:6:5
@@ -3504,7 +3504,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:5)
 
 
-**או'**|א אומ'.
+**או'** |א אומ'.
 
 
 ###### Variants on Bava Batra 3:6:6
@@ -3512,7 +3512,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:6)
 
 
-**העושה**| א העשוי.
+**העושה** | א העשוי.
 
 
 ###### Variants on Bava Batra 3:6:7
@@ -3520,7 +3520,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:7)
 
 
-**ושאר**| א שאר.
+**ושאר** | א שאר.
 
 
 ###### Variants on Bava Batra 3:6:8
@@ -3528,7 +3528,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:8)
 
 
-**החרובין**| א החרובים.
+**החרובין** | א החרובים.
 
 
 ###### Variants on Bava Batra 3:6:9
@@ -3536,7 +3536,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:6:9)
 
 
-**כל**| א ח'.
+**כל** | א ח'.
 
 
 
@@ -3547,7 +3547,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:1)
 
 
-**הוא**| א הן.
+**הוא** | א הן.
 
 
 ###### Variants on Bava Batra 3:7:2
@@ -3555,7 +3555,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:2)
 
 
-**הוא**| א הן.
+**הוא** | א הן.
 
 
 ###### Variants on Bava Batra 3:7:3
@@ -3563,7 +3563,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:3)
 
 
-**או - בכולן**| א כיון שקנה אחד מהן זכו כולן.
+**או - בכולן** | א כיון שקנה אחד מהן זכו כולן.
 
 
 ###### Variants on Bava Batra 3:7:4
@@ -3571,7 +3571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:4)
 
 
-**שקבל**| א שקיבל.
+**שקבל** | א שקיבל.
 
 
 ###### Variants on Bava Batra 3:7:5
@@ -3579,7 +3579,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:5)
 
 
-**אומר**| א או'.
+**אומר** | א או'.
 
 
 ###### Variants on Bava Batra 3:7:6
@@ -3587,7 +3587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:6)
 
 
-**אומר**| א אומ'.
+**אומר** | א אומ'.
 
 
 ###### Variants on Bava Batra 3:7:7
@@ -3595,7 +3595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:7)
 
 
-**כל - אומ'**| כ"ה בא. ד ח'.
+**כל - אומ'** | כ"ה בא. ד ח'.
 
 
 ###### Variants on Bava Batra 3:7:8
@@ -3603,7 +3603,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:8)
 
 
-**אף**| א אם.
+**אף** | א אם.
 
 
 ###### Variants on Bava Batra 3:7:9
@@ -3611,7 +3611,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:9)
 
 
-**מורכב**| א המורכב.
+**מורכב** | א המורכב.
 
 
 ###### Variants on Bava Batra 3:7:10
@@ -3619,7 +3619,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/3:7:10)
 
 
-**שקמה**| א השקמה.
+**שקמה** | א השקמה.
 
 
 
@@ -3633,7 +3633,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:1)
 
 
-**האסקלה**| א האיסכלא.
+**האסקלה** | א האיסכלא.
 
 
 ###### Variants on Bava Batra 4:1:2
@@ -3641,7 +3641,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:2)
 
 
-**המי'**| א המים.
+**המי'** | א המים.
 
 
 ###### Variants on Bava Batra 4:1:3
@@ -3649,7 +3649,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:3)
 
 
-**הישוין**| א הישיוין.
+**הישוין** | א הישיוין.
 
 
 ###### Variants on Bava Batra 4:1:4
@@ -3657,7 +3657,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:4)
 
 
-**האיזקפה**| א האיסקופה.
+**האיזקפה** | א האיסקופה.
 
 
 ###### Variants on Bava Batra 4:1:5
@@ -3665,7 +3665,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:5)
 
 
-**הבצות**| א הבוצית.
+**הבצות** | א הבוצית.
 
 
 ###### Variants on Bava Batra 4:1:6
@@ -3673,7 +3673,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:6)
 
 
-**סימכוס**| א סומכוס.
+**סימכוס** | א סומכוס.
 
 
 ###### Variants on Bava Batra 4:1:7
@@ -3681,7 +3681,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:7)
 
 
-**הפרות**| א הפרות [מכר את הפרות].
+**הפרות** | א הפרות [מכר את הפרות].
 
 
 ###### Variants on Bava Batra 4:1:8
@@ -3689,7 +3689,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:8)
 
 
-**הצמד**| א העגלה (נקוד למחיקה) הַצֵמֵד.
+**הצמד** | א העגלה (נקוד למחיקה) הַצֵמֵד.
 
 
 ###### Variants on Bava Batra 4:1:9
@@ -3697,7 +3697,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:9)
 
 
-**לא2**| א ח'.
+**לא2** | א ח'.
 
 
 ###### Variants on Bava Batra 4:1:10
@@ -3705,7 +3705,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:10)
 
 
-**מכר1**| א מַכַר.
+**מכר1** | א מַכַר.
 
 
 ###### Variants on Bava Batra 4:1:11
@@ -3713,7 +3713,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:11)
 
 
-**הצמד**| א העגלה (נקוד למחיקה) הַצֵמֵד.
+**הצמד** | א העגלה (נקוד למחיקה) הַצֵמֵד.
 
 
 ###### Variants on Bava Batra 4:1:12
@@ -3721,7 +3721,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:1:12)
 
 
-**אומר**| א אומ'.
+**אומר** | א אומ'.
 
 
 
@@ -3732,7 +3732,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:1)
 
 
-**כיצד**| א ח'.
+**כיצד** | א ח'.
 
 
 ###### Variants on Bava Batra 4:2:2
@@ -3740,7 +3740,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:2)
 
 
-**וכליו**| א וכיליו.
+**וכליו** | א וכיליו.
 
 
 ###### Variants on Bava Batra 4:2:3
@@ -3748,7 +3748,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:3)
 
 
-**הקלקי**| א הקילקי.
+**הקלקי** | א הקילקי.
 
 
 ###### Variants on Bava Batra 4:2:4
@@ -3756,7 +3756,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:4)
 
 
-**החביק**| א החבק.
+**החביק** | א החבק.
 
 
 ###### Variants on Bava Batra 4:2:5
@@ -3764,7 +3764,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:5)
 
 
-**ולא את הקרקש**| א ח'. (מכאן שוב עפ"י ב).
+**ולא את הקרקש** | א ח'. (מכאן שוב עפ"י ב).
 
 
 ###### Variants on Bava Batra 4:2:6
@@ -3772,7 +3772,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:6)
 
 
-**פרומביא**| א הפרומביא.
+**פרומביא** | א הפרומביא.
 
 
 ###### Variants on Bava Batra 4:2:7
@@ -3780,7 +3780,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:7)
 
 
-**דוסיקה**| א הדיסקיא ד חסיקא.
+**דוסיקה** | א הדיסקיא ד חסיקא.
 
 
 ###### Variants on Bava Batra 4:2:8
@@ -3788,7 +3788,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:8)
 
 
-**השק**| ד הסק.
+**השק** | ד הסק.
 
 
 ###### Variants on Bava Batra 4:2:9
@@ -3796,7 +3796,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:9)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 4:2:10
@@ -3804,7 +3804,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:10)
 
 
-**נופצו ונותנו**| א נופצו ונותנין ד גיפצו ונותנו.
+**נופצו ונותנו** | א נופצו ונותנין ד גיפצו ונותנו.
 
 
 ###### Variants on Bava Batra 4:2:11
@@ -3812,7 +3812,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:11)
 
 
-**אמ'**| א ד אמר.
+**אמ'** | א ד אמר.
 
 
 ###### Variants on Bava Batra 4:2:12
@@ -3820,7 +3820,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:12)
 
 
-**לו**| ד ח'.
+**לו** | ד ח'.
 
 
 ###### Variants on Bava Batra 4:2:13
@@ -3828,7 +3828,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:2:13)
 
 
-**חמור**| א חמורי.
+**חמור** | א חמורי.
 
 
 
@@ -3839,7 +3839,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:3:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:3:1)
 
 
-**לחבירו**| ד לחברו א לחביריו.
+**לחבירו** | ד לחברו א לחביריו.
 
 
 ###### Variants on Bava Batra 4:3:2
@@ -3847,7 +3847,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:3:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:3:2)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Bava Batra 4:3:3
@@ -3855,7 +3855,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:3:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:3:3)
 
 
-**השירים**| א השיריים.
+**השירים** | א השיריים.
 
 
 ###### Variants on Bava Batra 4:3:4
@@ -3863,7 +3863,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:3:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:3:4)
 
 
-**הנזמים**| ד הנזמי'.
+**הנזמים** | ד הנזמי'.
 
 
 ###### Variants on Bava Batra 4:3:5
@@ -3871,7 +3871,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:3:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:3:5)
 
 
-**הטבעות**| ד הטבעו'.
+**הטבעות** | ד הטבעו'.
 
 
 ###### Variants on Bava Batra 4:3:6
@@ -3879,7 +3879,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:3:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:3:6)
 
 
-**אמ'**| א ד אמר.
+**אמ'** | א ד אמר.
 
 
 ###### Variants on Bava Batra 4:3:7
@@ -3887,7 +3887,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:3:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:3:7)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Bava Batra 4:3:8
@@ -3895,7 +3895,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:3:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:3:8)
 
 
-**מאה**| א של מאה.
+**מאה** | א של מאה.
 
 
 
@@ -3906,7 +3906,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:4:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:4:1)
 
 
-**הולד**| א הוולד.
+**הולד** | א הוולד.
 
 
 ###### Variants on Bava Batra 4:4:2
@@ -3914,7 +3914,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:4:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:4:2)
 
 
-**פרה - לך2**| א ח'.
+**פרה - לך2** | א ח'.
 
 
 ###### Variants on Bava Batra 4:4:3
@@ -3922,7 +3922,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:4:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:4:3)
 
 
-**הולד**| א הוולד.
+**הולד** | א הוולד.
 
 
 
@@ -3933,7 +3933,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:5:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:5:1)
 
 
-**לחבירו**| ד לחברו.
+**לחבירו** | ד לחברו.
 
 
 ###### Variants on Bava Batra 4:5:2
@@ -3941,7 +3941,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:5:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:5:2)
 
 
-**אמ'**| א ואמ'.
+**אמ'** | א ואמ'.
 
 
 ###### Variants on Bava Batra 4:5:3
@@ -3949,7 +3949,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:5:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:5:3)
 
 
-**שפחה זו**| א ח'.
+**שפחה זו** | א ח'.
 
 
 ###### Variants on Bava Batra 4:5:4
@@ -3957,7 +3957,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:5:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:5:4)
 
 
-**שעממת**| א שעייא ד שמעמי'.
+**שעממת** | א שעייא ד שמעמי'.
 
 
 ###### Variants on Bava Batra 4:5:5
@@ -3965,7 +3965,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:5:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:5:5)
 
 
-**היא**| הושלם עפ"י א ד. ב ח'.
+**היא** | הושלם עפ"י א ד. ב ח'.
 
 
 ###### Variants on Bava Batra 4:5:6
@@ -3973,7 +3973,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:5:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:5:6)
 
 
-**עם**| ד בין.
+**עם** | ד בין.
 
 
 ###### Variants on Bava Batra 4:5:7
@@ -3981,7 +3981,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:5:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:5:7)
 
 
-**אמ'**| א אם אמ' ד אמר.
+**אמ'** | א אם אמ' ד אמר.
 
 
 ###### Variants on Bava Batra 4:5:8
@@ -3989,7 +3989,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:5:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:5:8)
 
 
-**ומום**| א ומ (המ' אינה שלמה) ואין מום.
+**ומום** | א ומ (המ' אינה שלמה) ואין מום.
 
 
 
@@ -4000,7 +4000,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:1)
 
 
-**לחבירו**| ד לחברו.
+**לחבירו** | ד לחברו.
 
 
 ###### Variants on Bava Batra 4:6:2
@@ -4008,7 +4008,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:2)
 
 
-**ואמ'**| ד ואמר.
+**ואמ'** | ד ואמר.
 
 
 ###### Variants on Bava Batra 4:6:3
@@ -4016,7 +4016,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:3)
 
 
-**נגפנית היא**| א ח' ד נגפנת היא.
+**נגפנית היא** | א ח' ד נגפנת היא.
 
 
 ###### Variants on Bava Batra 4:6:4
@@ -4024,7 +4024,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:4)
 
 
-**רבצנית**| א בעטנית.
+**רבצנית** | א בעטנית.
 
 
 ###### Variants on Bava Batra 4:6:5
@@ -4032,7 +4032,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:5)
 
 
-**בעטנית**| א רבצנית.
+**בעטנית** | א רבצנית.
 
 
 ###### Variants on Bava Batra 4:6:6
@@ -4040,7 +4040,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:6)
 
 
-**והיה**| א היה.
+**והיה** | א היה.
 
 
 ###### Variants on Bava Batra 4:6:7
@@ -4048,7 +4048,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:7)
 
 
-**זו**| א ד זה.
+**זו** | א ד זה.
 
 
 ###### Variants on Bava Batra 4:6:8
@@ -4056,7 +4056,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:8)
 
 
-**טעות**| ד מעות.
+**טעות** | ד מעות.
 
 
 ###### Variants on Bava Batra 4:6:9
@@ -4064,7 +4064,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:9)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Bava Batra 4:6:10
@@ -4072,7 +4072,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:6:10)
 
 
-**ומום**| א ואין.
+**ומום** | א ואין.
 
 
 
@@ -4083,7 +4083,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:1)
 
 
-**עבד**| א עבדו.
+**עבד** | א עבדו.
 
 
 ###### Variants on Bava Batra 4:7:2
@@ -4091,7 +4091,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:2)
 
 
-**לחבירו**| ד לחברו.
+**לחבירו** | ד לחברו.
 
 
 ###### Variants on Bava Batra 4:7:3
@@ -4099,7 +4099,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:3)
 
 
-**קוביוסטוס**| ד קביוסטוס.
+**קוביוסטוס** | ד קביוסטוס.
 
 
 ###### Variants on Bava Batra 4:7:4
@@ -4107,7 +4107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:4)
 
 
-**גויל**| כ"ה ד. א [של] גויל ב גזול (נקוד למחיקה) גויל.
+**גויל** | כ"ה ד. א [של] גויל ב גזול (נקוד למחיקה) גויל.
 
 
 ###### Variants on Bava Batra 4:7:5
@@ -4115,7 +4115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:5)
 
 
-**את שובך**| א את השובך ד שובך.
+**את שובך** | א את השובך ד שובך.
 
 
 ###### Variants on Bava Batra 4:7:6
@@ -4123,7 +4123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:6)
 
 
-**יוניו**| א היונים ד יונין.
+**יוניו** | א היונים ד יונין.
 
 
 ###### Variants on Bava Batra 4:7:7
@@ -4131,7 +4131,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:7)
 
 
-**יונין**| א היונים.
+**יונין** | א היונים.
 
 
 ###### Variants on Bava Batra 4:7:8
@@ -4139,7 +4139,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:8)
 
 
-**שובך**| א השובך.
+**שובך** | א השובך.
 
 
 ###### Variants on Bava Batra 4:7:9
@@ -4147,7 +4147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:9)
 
 
-**דבורים1**| א הדבורים ד דבודין.
+**דבורים1** | א הדבורים ד דבודין.
 
 
 ###### Variants on Bava Batra 4:7:10
@@ -4155,7 +4155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:10)
 
 
-**מכר4**| ד מכור.
+**מכר4** | ד מכור.
 
 
 ###### Variants on Bava Batra 4:7:11
@@ -4163,7 +4163,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:11)
 
 
-**דבורים2**| ד דבורין.
+**דבורים2** | ד דבורין.
 
 
 ###### Variants on Bava Batra 4:7:12
@@ -4171,7 +4171,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:12)
 
 
-**אין רשיי**| א אינו רשאי ד אין דשאי.
+**אין רשיי** | א אינו רשאי ד אין דשאי.
 
 
 ###### Variants on Bava Batra 4:7:13
@@ -4179,7 +4179,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:13)
 
 
-**רשיי1**| א ד רשאי.
+**רשיי1** | א ד רשאי.
 
 
 ###### Variants on Bava Batra 4:7:14
@@ -4187,7 +4187,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:14)
 
 
-**בהן**| א בהם.
+**בהן** | א בהם.
 
 
 ###### Variants on Bava Batra 4:7:15
@@ -4195,7 +4195,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:15)
 
 
-**זתים**| א זיתים ד זיתי'.
+**זתים** | א זיתים ד זיתי'.
 
 
 ###### Variants on Bava Batra 4:7:16
@@ -4203,7 +4203,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:16)
 
 
-**אין רשיי2**| א אינו רשאי ד אין רשאי.
+**אין רשיי2** | א אינו רשאי ד אין רשאי.
 
 
 ###### Variants on Bava Batra 4:7:17
@@ -4211,7 +4211,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:17)
 
 
-**כולן**| א ד כולן [כאחד].
+**כולן** | א ד כולן [כאחד].
 
 
 ###### Variants on Bava Batra 4:7:18
@@ -4219,7 +4219,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:18)
 
 
-**גרופות**| א גרופיות.
+**גרופות** | א גרופיות.
 
 
 ###### Variants on Bava Batra 4:7:19
@@ -4227,7 +4227,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:19)
 
 
-**בארזים**| ד בארזין.
+**בארזים** | ד בארזין.
 
 
 ###### Variants on Bava Batra 4:7:20
@@ -4235,7 +4235,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:20](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:20)
 
 
-**ובדקלים**| ד ח'.
+**ובדקלים** | ד ח'.
 
 
 ###### Variants on Bava Batra 4:7:21
@@ -4243,7 +4243,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:21](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:21)
 
 
-**בזמורות**| ד בו מורות.
+**בזמורות** | ד בו מורות.
 
 
 ###### Variants on Bava Batra 4:7:22
@@ -4251,7 +4251,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:22](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:7:22)
 
 
-**ההגין**| א ההצין.
+**ההגין** | א ההצין.
 
 
 
@@ -4262,7 +4262,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:8:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:8:1)
 
 
-**בבהמה דקה**| א ח'.
+**בבהמה דקה** | א ח'.
 
 
 ###### Variants on Bava Batra 4:8:2
@@ -4270,7 +4270,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:8:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:8:2)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Bava Batra 4:8:3
@@ -4278,7 +4278,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:8:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:8:3)
 
 
-**הרגלים**| ד הרגלי'.
+**הרגלים** | ד הרגלי'.
 
 
 ###### Variants on Bava Batra 4:8:4
@@ -4286,7 +4286,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:8:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:8:4)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 
@@ -4297,7 +4297,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:1)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Bava Batra 4:9:2
@@ -4305,7 +4305,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:2)
 
 
-**כמלוא**| א מלא.
+**כמלוא** | א מלא.
 
 
 ###### Variants on Bava Batra 4:9:3
@@ -4313,7 +4313,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:3)
 
 
-**העורה**| א ד האורה.
+**העורה** | א ד האורה.
 
 
 ###### Variants on Bava Batra 4:9:4
@@ -4321,7 +4321,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:4)
 
 
-**אין**| א אינן ד אינו.
+**אין** | א אינן ד אינו.
 
 
 ###### Variants on Bava Batra 4:9:5
@@ -4329,7 +4329,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:5)
 
 
-**קנה2**| א היה.
+**קנה2** | א היה.
 
 
 ###### Variants on Bava Batra 4:9:6
@@ -4337,7 +4337,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:6)
 
 
-**שביניהן**| א שביניהם.
+**שביניהן** | א שביניהם.
 
 
 ###### Variants on Bava Batra 4:9:7
@@ -4345,7 +4345,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:7)
 
 
-**ממלוא**| א ממלא.
+**ממלוא** | א ממלא.
 
 
 ###### Variants on Bava Batra 4:9:8
@@ -4353,7 +4353,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:8)
 
 
-**העורה**| א ד האורה.
+**העורה** | א ד האורה.
 
 
 ###### Variants on Bava Batra 4:9:9
@@ -4361,7 +4361,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:9)
 
 
-**רשיי**| א ד רשאי.
+**רשיי** | א ד רשאי.
 
 
 ###### Variants on Bava Batra 4:9:10
@@ -4369,7 +4369,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:10)
 
 
-**נקצץ**| א ניקצץ.
+**נקצץ** | א ניקצץ.
 
 
 ###### Variants on Bava Batra 4:9:11
@@ -4377,7 +4377,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:11)
 
 
-**שיבש**| א שיבשה.
+**שיבש** | א שיבשה.
 
 
 ###### Variants on Bava Batra 4:9:12
@@ -4385,7 +4385,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:12)
 
 
-**הקרקע**| א קרקע.
+**הקרקע** | א קרקע.
 
 
 ###### Variants on Bava Batra 4:9:13
@@ -4393,7 +4393,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:13)
 
 
-**וחכמים או'**| א וחכמי' אומ' ד וחכמים אומר.
+**וחכמים או'** | א וחכמי' אומ' ד וחכמים אומר.
 
 
 ###### Variants on Bava Batra 4:9:14
@@ -4401,7 +4401,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:14)
 
 
-**שיקנה**| א שיקנו ד שקנה.
+**שיקנה** | א שיקנו ד שקנה.
 
 
 ###### Variants on Bava Batra 4:9:15
@@ -4409,7 +4409,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:9:15)
 
 
-**שביניהן**| א שביניהם.
+**שביניהן** | א שביניהם.
 
 
 
@@ -4420,7 +4420,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:10:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:10:1)
 
 
-**נקצץ**| א ניקצץ.
+**נקצץ** | א ניקצץ.
 
 
 ###### Variants on Bava Batra 4:10:2
@@ -4428,7 +4428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:10:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:10:2)
 
 
-**האילן**| ד האלן.
+**האילן** | ד האלן.
 
 
 ###### Variants on Bava Batra 4:10:3
@@ -4436,7 +4436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:10:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:10:3)
 
 
-**שיבש**| א שיבשה.
+**שיבש** | א שיבשה.
 
 
 ###### Variants on Bava Batra 4:10:4
@@ -4444,7 +4444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:10:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:10:4)
 
 
-**הקרקע**| א קרקע.
+**הקרקע** | א קרקע.
 
 
 
@@ -4455,7 +4455,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:11:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:11:1)
 
 
-**יהו (ב"פ)**| ד יהיו.
+**יהו (ב"פ)** | ד יהיו.
 
 
 ###### Variants on Bava Batra 4:11:2
@@ -4463,7 +4463,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:11:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:11:2)
 
 
-**קרובין**| א קרובים.
+**קרובין** | א קרובים.
 
 
 ###### Variants on Bava Batra 4:11:3
@@ -4471,7 +4471,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:11:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:11:3)
 
 
-**בכליו**| א בכיליו.
+**בכליו** | א בכיליו.
 
 
 ###### Variants on Bava Batra 4:11:4
@@ -4479,7 +4479,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:11:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:11:4)
 
 
-**רחוקין**| א רחוקים.
+**רחוקין** | א רחוקים.
 
 
 ###### Variants on Bava Batra 4:11:5
@@ -4487,7 +4487,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:11:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:11:5)
 
 
-**מיכן**| ד מכן.
+**מיכן** | ד מכן.
 
 
 ###### Variants on Bava Batra 4:11:6
@@ -4495,7 +4495,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:11:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:11:6)
 
 
-**יתר**| א יותר ד יתיר.
+**יתר** | א יותר ד יתיר.
 
 
 ###### Variants on Bava Batra 4:11:7
@@ -4503,7 +4503,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:11:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:11:7)
 
 
-**שלשתן**| ד שלשה.
+**שלשתן** | ד שלשה.
 
 
 ###### Variants on Bava Batra 4:11:8
@@ -4511,7 +4511,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:11:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:11:8)
 
 
-**שביניהן**| א שביניהם.
+**שביניהן** | א שביניהם.
 
 
 
@@ -4522,7 +4522,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:1)
 
 
-**ואת**| א ולא את.
+**ואת** | א ולא את.
 
 
 ###### Variants on Bava Batra 4:12:2
@@ -4530,7 +4530,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:2)
 
 
-**פודה פודה**| ד פדה פדה.
+**פודה פודה** | ד פדה פדה.
 
 
 ###### Variants on Bava Batra 4:12:3
@@ -4538,7 +4538,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:3)
 
 
-**שעורים**| ד שעורין.
+**שעורים** | ד שעורין.
 
 
 ###### Variants on Bava Batra 4:12:4
@@ -4546,7 +4546,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:4)
 
 
-**מכן**| א מיכן.
+**מכן** | א מיכן.
 
 
 ###### Variants on Bava Batra 4:12:5
@@ -4554,7 +4554,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:5)
 
 
-**יתר**| א יותר ד יתיר.
+**יתר** | א יותר ד יתיר.
 
 
 ###### Variants on Bava Batra 4:12:6
@@ -4562,7 +4562,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:6)
 
 
-**כן**| ד כך.
+**כן** | ד כך.
 
 
 ###### Variants on Bava Batra 4:12:7
@@ -4570,7 +4570,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:7)
 
 
-**שהקדישן**| א שהקדישם.
+**שהקדישן** | א שהקדישם.
 
 
 ###### Variants on Bava Batra 4:12:8
@@ -4578,7 +4578,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:8)
 
 
-**לא**| א ולא.
+**לא** | א ולא.
 
 
 ###### Variants on Bava Batra 4:12:9
@@ -4586,7 +4586,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:9)
 
 
-**את**| א ד לא את.
+**את** | א ד לא את.
 
 
 ###### Variants on Bava Batra 4:12:10
@@ -4594,7 +4594,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:10)
 
 
-**שביניהן**| א שביניהם.
+**שביניהן** | א שביניהם.
 
 
 ###### Variants on Bava Batra 4:12:11
@@ -4602,7 +4602,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:12:11)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 
@@ -4613,7 +4613,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:1)
 
 
-**נקצץ**| א ניקצץ.
+**נקצץ** | א ניקצץ.
 
 
 ###### Variants on Bava Batra 4:13:2
@@ -4621,7 +4621,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:2)
 
 
-**קרקע**| א הקרקע.
+**קרקע** | א הקרקע.
 
 
 ###### Variants on Bava Batra 4:13:3
@@ -4629,7 +4629,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:3)
 
 
-**בעל הכרם**| א שניהם.
+**בעל הכרם** | א שניהם.
 
 
 ###### Variants on Bava Batra 4:13:4
@@ -4637,7 +4637,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:4)
 
 
-**שנטעו**| א שחלקו.
+**שנטעו** | א שחלקו.
 
 
 ###### Variants on Bava Batra 4:13:5
@@ -4645,7 +4645,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:5)
 
 
-**מהן**| א מהם.
+**מהן** | א מהם.
 
 
 ###### Variants on Bava Batra 4:13:6
@@ -4653,7 +4653,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:6)
 
 
-**וקצץ**| א ונטע.
+**וקצץ** | א ונטע.
 
 
 ###### Variants on Bava Batra 4:13:7
@@ -4661,7 +4661,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:7)
 
 
-**שיבש**| א שיבשה.
+**שיבש** | א שיבשה.
 
 
 ###### Variants on Bava Batra 4:13:8
@@ -4669,7 +4669,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:8)
 
 
-**קרקע**| א כ (ונמחק) קרקע.
+**קרקע** | א כ (ונמחק) קרקע.
 
 
 ###### Variants on Bava Batra 4:13:9
@@ -4677,7 +4677,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:9)
 
 
-**ועמד**| א [שנים שנטעו את הכרם] ועמד ד עמד.
+**ועמד** | א [שנים שנטעו את הכרם] ועמד ד עמד.
 
 
 ###### Variants on Bava Batra 4:13:10
@@ -4685,7 +4685,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:10)
 
 
-**מהן**| א מהם.
+**מהן** | א מהם.
 
 
 ###### Variants on Bava Batra 4:13:11
@@ -4693,7 +4693,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:11)
 
 
-**קרקע**| א הקרקע.
+**קרקע** | א הקרקע.
 
 
 ###### Variants on Bava Batra 4:13:12
@@ -4701,7 +4701,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:13:12)
 
 
-**הכרם - בעל2**| א ד ח'.
+**הכרם - בעל2** | א ד ח'.
 
 
 
@@ -4712,7 +4712,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:14:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:14:1)
 
 
-**הכרם**| א ד את הכרם.
+**הכרם** | א ד את הכרם.
 
 
 ###### Variants on Bava Batra 4:14:2
@@ -4720,7 +4720,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:14:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:14:2)
 
 
-**ואחד**| כ"ה בא ד. ב ואת.
+**ואחד** | כ"ה בא ד. ב ואת.
 
 
 ###### Variants on Bava Batra 4:14:3
@@ -4728,7 +4728,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:14:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:14:3)
 
 
-**אמות**| ד אמו'.
+**אמות** | ד אמו'.
 
 
 ###### Variants on Bava Batra 4:14:4
@@ -4736,7 +4736,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:14:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:14:4)
 
 
-**השדה**| א שדה.
+**השדה** | א שדה.
 
 
 ###### Variants on Bava Batra 4:14:5
@@ -4744,7 +4744,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:14:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:14:5)
 
 
-**קבל**| א קיבל.
+**קבל** | א קיבל.
 
 
 ###### Variants on Bava Batra 4:14:6
@@ -4752,7 +4752,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:14:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:14:6)
 
 
-**נקצץ הכרם**| א ניקצץ הק (נקוד למחיקה) הכרם.
+**נקצץ הכרם** | א ניקצץ הק (נקוד למחיקה) הכרם.
 
 
 ###### Variants on Bava Batra 4:14:7
@@ -4760,7 +4760,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:14:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:14:7)
 
 
-**קרקע**| א הקרקע.
+**קרקע** | א הקרקע.
 
 
 ###### Variants on Bava Batra 4:14:8
@@ -4768,7 +4768,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:14:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:14:8)
 
 
-**בעל הכרם**| כ"ה בא ד. ב בעל הבית בעל הכרם.
+**בעל הכרם** | כ"ה בא ד. ב בעל הבית בעל הכרם.
 
 
 
@@ -4779,7 +4779,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:15:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:15:1)
 
 
-**לחבירו**| ד לחברו.
+**לחבירו** | ד לחברו.
 
 
 ###### Variants on Bava Batra 4:15:2
@@ -4787,7 +4787,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:15:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:15:2)
 
 
-**וכל**| א וְכֵן.
+**וכל** | א וְכֵן.
 
 
 ###### Variants on Bava Batra 4:15:3
@@ -4795,7 +4795,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:15:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:15:3)
 
 
-**מחבירו**| ד מחברו.
+**מחבירו** | ד מחברו.
 
 
 ###### Variants on Bava Batra 4:15:4
@@ -4803,7 +4803,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:15:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:15:4)
 
 
-**שעל**| כ"ה בא ד. ב [וכל המקבל מחבירו חצי שדה ליטע נותנין לו] (נקוד למחיקה) שעל.
+**שעל** | כ"ה בא ד. ב [וכל המקבל מחבירו חצי שדה ליטע נותנין לו] (נקוד למחיקה) שעל.
 
 
 ###### Variants on Bava Batra 4:15:5
@@ -4811,7 +4811,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:15:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:15:5)
 
 
-**קבל**| א קיבל.
+**קבל** | א קיבל.
 
 
 ###### Variants on Bava Batra 4:15:6
@@ -4819,7 +4819,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:15:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/4:15:6)
 
 
-**נקצץ**| א ניקצץ.
+**נקצץ** | א ניקצץ.
 
 
 
@@ -4833,7 +4833,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:1)
 
 
-**מדות**| א מידות.
+**מדות** | א מידות.
 
 
 ###### Variants on Bava Batra 5:1:2
@@ -4841,7 +4841,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:2)
 
 
-**בד"א**| א ד במה דברים אמורים.
+**בד"א** | א ד במה דברים אמורים.
 
 
 ###### Variants on Bava Batra 5:1:3
@@ -4849,7 +4849,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:3)
 
 
-**במדה**| א במידה.
+**במדה** | א במידה.
 
 
 ###### Variants on Bava Batra 5:1:4
@@ -4857,7 +4857,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:4)
 
 
-**שאינה**| כ"ה בא ד. ב ח'.
+**שאינה** | כ"ה בא ד. ב ח'.
 
 
 ###### Variants on Bava Batra 5:1:5
@@ -4865,7 +4865,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:5)
 
 
-**היתה**| ד היה.
+**היתה** | ד היה.
 
 
 ###### Variants on Bava Batra 5:1:6
@@ -4873,7 +4873,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:6)
 
 
-**בידו**| א בידוׁ [מֵידַה].
+**בידו** | א בידוׁ [מֵידַה].
 
 
 ###### Variants on Bava Batra 5:1:7
@@ -4881,7 +4881,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:7)
 
 
-**מהן**| א מהם.
+**מהן** | א מהם.
 
 
 ###### Variants on Bava Batra 5:1:8
@@ -4889,7 +4889,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:8)
 
 
-**ראשון**| א ד ראשון [ראשון].
+**ראשון** | א ד ראשון [ראשון].
 
 
 ###### Variants on Bava Batra 5:1:9
@@ -4897,7 +4897,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:9)
 
 
-**בד"א**| א במה דברים אמורים.
+**בד"א** | א במה דברים אמורים.
 
 
 ###### Variants on Bava Batra 5:1:10
@@ -4905,7 +4905,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:10)
 
 
-**שקיבל**| ד שקבל.
+**שקיבל** | ד שקבל.
 
 
 ###### Variants on Bava Batra 5:1:11
@@ -4913,7 +4913,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:11)
 
 
-**שיוציא**| א שיוצִיא.
+**שיוציא** | א שיוצִיא.
 
 
 ###### Variants on Bava Batra 5:1:12
@@ -4921,7 +4921,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:12)
 
 
-**הבעלים**| ד הבעלין.
+**הבעלים** | ד הבעלין.
 
 
 ###### Variants on Bava Batra 5:1:13
@@ -4929,7 +4929,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:13)
 
 
-**זה**| ד ח'.
+**זה** | ד ח'.
 
 
 ###### Variants on Bava Batra 5:1:14
@@ -4937,7 +4937,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:14)
 
 
-**שישכור**| א שישכיר [לו] ד שישכיר..
+**שישכור** | א שישכיר [לו] ד שישכיר..
 
 
 ###### Variants on Bava Batra 5:1:15
@@ -4945,7 +4945,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:1:15)
 
 
-**מקומו**| א מקומן.
+**מקומו** | א מקומן.
 
 
 
@@ -4956,7 +4956,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:1)
 
 
-**מטלטלין**| א מיטלטלין.
+**מטלטלין** | א מיטלטלין.
 
 
 ###### Variants on Bava Batra 5:2:2
@@ -4964,7 +4964,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:2)
 
 
-**הרבים**| א הבעלים.
+**הרבים** | א הבעלים.
 
 
 ###### Variants on Bava Batra 5:2:3
@@ -4972,7 +4972,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:3)
 
 
-**שניהם**| ד שניהן.
+**שניהם** | ד שניהן.
 
 
 ###### Variants on Bava Batra 5:2:4
@@ -4980,7 +4980,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:4)
 
 
-**שקיבל**| ד שקבל.
+**שקיבל** | ד שקבל.
 
 
 ###### Variants on Bava Batra 5:2:5
@@ -4988,7 +4988,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:5)
 
 
-**ברשות**| ד ברשו'.
+**ברשות** | ד ברשו'.
 
 
 ###### Variants on Bava Batra 5:2:6
@@ -4996,7 +4996,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:6)
 
 
-**הבעלין**| א ד הבעלים.
+**הבעלין** | א ד הבעלים.
 
 
 ###### Variants on Bava Batra 5:2:7
@@ -5004,7 +5004,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:7)
 
 
-**המופקד**| א המופקדין.
+**המופקד** | א המופקדין.
 
 
 ###### Variants on Bava Batra 5:2:8
@@ -5012,7 +5012,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:8)
 
 
-**מקומו**| א מקומן.
+**מקומו** | א מקומן.
 
 
 ###### Variants on Bava Batra 5:2:9
@@ -5020,7 +5020,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:9)
 
 
-**נתמלא**| א ד נתמלאת.
+**נתמלא** | א ד נתמלאת.
 
 
 ###### Variants on Bava Batra 5:2:10
@@ -5028,7 +5028,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:10)
 
 
-**המידה**| ד המדה.
+**המידה** | ד המדה.
 
 
 ###### Variants on Bava Batra 5:2:11
@@ -5036,7 +5036,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:11)
 
 
-**נשברה המדה**| א ח' ד נשברה מדה.
+**נשברה המדה** | א ח' ד נשברה מדה.
 
 
 ###### Variants on Bava Batra 5:2:12
@@ -5044,7 +5044,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:12)
 
 
-**המדה2**| א המידה ד מדה.
+**המדה2** | א המידה ד מדה.
 
 
 ###### Variants on Bava Batra 5:2:13
@@ -5052,7 +5052,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:13)
 
 
-**נשברה ללוקח**| א נשברה המידה נשברה ללוקח.
+**נשברה ללוקח** | א נשברה המידה נשברה ללוקח.
 
 
 ###### Variants on Bava Batra 5:2:14
@@ -5060,7 +5060,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:14)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 5:2:15
@@ -5068,7 +5068,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:15)
 
 
-**סירסור**| א ד סרסור.
+**סירסור** | א ד סרסור.
 
 
 ###### Variants on Bava Batra 5:2:16
@@ -5076,7 +5076,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:16)
 
 
-**ביניהן**| א ביניהם.
+**ביניהן** | א ביניהם.
 
 
 ###### Variants on Bava Batra 5:2:17
@@ -5084,7 +5084,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:17)
 
 
-**חבית**| א החבית.
+**חבית** | א החבית.
 
 
 ###### Variants on Bava Batra 5:2:18
@@ -5092,7 +5092,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:18)
 
 
-**לסירסור**| א ד לסרסור.
+**לסירסור** | א ד לסרסור.
 
 
 ###### Variants on Bava Batra 5:2:19
@@ -5100,7 +5100,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:19)
 
 
-**יהוד'**| א ד יהודה.
+**יהוד'** | א ד יהודה.
 
 
 ###### Variants on Bava Batra 5:2:20
@@ -5108,7 +5108,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:20](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:20)
 
 
-**התינוק**| א תינוק.
+**התינוק** | א תינוק.
 
 
 ###### Variants on Bava Batra 5:2:21
@@ -5116,7 +5116,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:21](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:21)
 
 
-**ואם - הצלוחית**| כ"ה בד. ב א ח'.
+**ואם - הצלוחית** | כ"ה בד. ב א ח'.
 
 
 ###### Variants on Bava Batra 5:2:22
@@ -5124,7 +5124,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:22](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:22)
 
 
-**כן**| ד ח'.
+**כן** | ד ח'.
 
 
 ###### Variants on Bava Batra 5:2:23
@@ -5132,7 +5132,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:23](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:23)
 
 
-**שלח**| א שילח [את].
+**שלח** | א שילח [את].
 
 
 ###### Variants on Bava Batra 5:2:24
@@ -5140,7 +5140,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:24](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:2:24)
 
 
-**חנוני**| א חנוני (ונמחק) נ חנוני.
+**חנוני** | א חנוני (ונמחק) נ חנוני.
 
 
 
@@ -5151,7 +5151,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:1)
 
 
-**צרכו**| א ד צורכו.
+**צרכו** | א ד צורכו.
 
 
 ###### Variants on Bava Batra 5:3:2
@@ -5159,7 +5159,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:2)
 
 
-**מדה (ב"פ)**| א המידה.
+**מדה (ב"פ)** | א המידה.
 
 
 ###### Variants on Bava Batra 5:3:3
@@ -5167,7 +5167,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:3)
 
 
-**צרכו**| א ד צורכו.
+**צרכו** | א ד צורכו.
 
 
 ###### Variants on Bava Batra 5:3:4
@@ -5175,7 +5175,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:4)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 5:3:5
@@ -5183,7 +5183,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:5)
 
 
-**המאזנים**| א מאזנים.
+**המאזנים** | א מאזנים.
 
 
 ###### Variants on Bava Batra 5:3:6
@@ -5191,7 +5191,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:6)
 
 
-**שני טפחים**| א טפחיים.
+**שני טפחים** | א טפחיים.
 
 
 ###### Variants on Bava Batra 5:3:7
@@ -5199,7 +5199,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:7)
 
 
-**ר'1**| ד רבי.
+**ר'1** | ד רבי.
 
 
 ###### Variants on Bava Batra 5:3:8
@@ -5207,7 +5207,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:8)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Bava Batra 5:3:9
@@ -5215,7 +5215,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:9)
 
 
-**המשקלות**| ד המשקלו'.
+**המשקלות** | ד המשקלו'.
 
 
 ###### Variants on Bava Batra 5:3:10
@@ -5223,7 +5223,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:10)
 
 
-**בשיעור**| א כשיעור ד כשעור.
+**בשיעור** | א כשיעור ד כשעור.
 
 
 ###### Variants on Bava Batra 5:3:11
@@ -5231,7 +5231,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:11)
 
 
-**לטמאו**| א לטומאתן ד לטמאן.
+**לטמאו** | א לטומאתן ד לטמאן.
 
 
 ###### Variants on Bava Batra 5:3:12
@@ -5239,7 +5239,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:12)
 
 
-**להכריעו**| א ד להכריען.
+**להכריעו** | א ד להכריען.
 
 
 ###### Variants on Bava Batra 5:3:13
@@ -5247,7 +5247,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:13)
 
 
-**מעשרה**| ד לעשרה.
+**מעשרה** | ד לעשרה.
 
 
 ###### Variants on Bava Batra 5:3:14
@@ -5255,7 +5255,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:14)
 
 
-**בעשרים**| א מעשרים ד לעשרים.
+**בעשרים** | א מעשרים ד לעשרים.
 
 
 ###### Variants on Bava Batra 5:3:15
@@ -5263,7 +5263,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:3:15)
 
 
-**ליבש**| א ד ביבש.
+**ליבש** | א ד ביבש.
 
 
 
@@ -5274,7 +5274,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:1)
 
 
-**והמוכר**| ד המוכר.
+**והמוכר** | ד המוכר.
 
 
 ###### Variants on Bava Batra 5:4:2
@@ -5282,7 +5282,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:2)
 
 
-**בקטליון**| א בקטלזון.
+**בקטליון** | א בקטלזון.
 
 
 ###### Variants on Bava Batra 5:4:3
@@ -5290,7 +5290,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:3)
 
 
-**שאחורי**| א ד שבאחורי.
+**שאחורי** | א ד שבאחורי.
 
 
 ###### Variants on Bava Batra 5:4:4
@@ -5298,7 +5298,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:4)
 
 
-**מיניקות**| א מניקת ד מניקות.
+**מיניקות** | א מניקת ד מניקות.
 
 
 ###### Variants on Bava Batra 5:4:5
@@ -5306,7 +5306,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:5)
 
 
-**זה**| א ד הן.
+**זה** | א ד הן.
 
 
 ###### Variants on Bava Batra 5:4:6
@@ -5314,7 +5314,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:6)
 
 
-**יהא**| א ח'.
+**יהא** | א ח'.
 
 
 ###### Variants on Bava Batra 5:4:7
@@ -5322,7 +5322,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:7)
 
 
-**מערה**| ד מער'.
+**מערה** | ד מער'.
 
 
 ###### Variants on Bava Batra 5:4:8
@@ -5330,7 +5330,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:8)
 
 
-**קריה**| א קודח ד קונח.
+**קריה** | א קודח ד קונח.
 
 
 ###### Variants on Bava Batra 5:4:9
@@ -5338,7 +5338,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:9)
 
 
-**האגן**| א האגד.
+**האגן** | א האגד.
 
 
 ###### Variants on Bava Batra 5:4:10
@@ -5346,7 +5346,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:4:10)
 
 
-**ושמן - מפשירין**| כ"ה בא ד. ב ושמן (הוי"ו תלויה) שקדש אין מפרישין.
+**ושמן - מפשירין** | כ"ה בא ד. ב ושמן (הוי"ו תלויה) שקדש אין מפרישין.
 
 
 
@@ -5357,7 +5357,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:1)
 
 
-**חנוני**| א החנוני.
+**חנוני** | א החנוני.
 
 
 ###### Variants on Bava Batra 5:5:2
@@ -5365,7 +5365,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:2)
 
 
-**רשיי**| א ד רשאי.
+**רשיי** | א ד רשאי.
 
 
 ###### Variants on Bava Batra 5:5:3
@@ -5373,7 +5373,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:3)
 
 
-**לא**| ד לו.
+**לא** | ד לו.
 
 
 ###### Variants on Bava Batra 5:5:4
@@ -5381,7 +5381,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:4)
 
 
-**להרתיע**| א להרתיח.
+**להרתיע** | א להרתיח.
 
 
 ###### Variants on Bava Batra 5:5:5
@@ -5389,7 +5389,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:5)
 
 
-**המדה**| א המידה.
+**המדה** | א המידה.
 
 
 ###### Variants on Bava Batra 5:5:6
@@ -5397,7 +5397,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:6)
 
 
-**להקפיעה**| א ד להקפיצה.
+**להקפיעה** | א ד להקפיצה.
 
 
 ###### Variants on Bava Batra 5:5:7
@@ -5405,7 +5405,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:7)
 
 
-**להטותה**| ד לנטותה.
+**להטותה** | ד לנטותה.
 
 
 ###### Variants on Bava Batra 5:5:8
@@ -5413,7 +5413,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:8)
 
 
-**ולא להושיבה**| א ח'.
+**ולא להושיבה** | א ח'.
 
 
 ###### Variants on Bava Batra 5:5:9
@@ -5421,7 +5421,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:9)
 
 
-**צדה**| א צידה.
+**צדה** | א צידה.
 
 
 ###### Variants on Bava Batra 5:5:10
@@ -5429,7 +5429,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:10)
 
 
-**יעשנה**| א ד יעשה.
+**יעשנה** | א ד יעשה.
 
 
 ###### Variants on Bava Batra 5:5:11
@@ -5437,7 +5437,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:11)
 
 
-**קנה**| ד קני.
+**קנה** | ד קני.
 
 
 ###### Variants on Bava Batra 5:5:12
@@ -5445,7 +5445,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:12)
 
 
-**וקצר**| ד וקצור.
+**וקצר** | ד וקצור.
 
 
 ###### Variants on Bava Batra 5:5:13
@@ -5453,7 +5453,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:13)
 
 
-**משל**| א ד מצד.
+**משל** | א ד מצד.
 
 
 ###### Variants on Bava Batra 5:5:14
@@ -5461,7 +5461,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:14)
 
 
-**אחר**| א ד אחד.
+**אחר** | א ד אחד.
 
 
 ###### Variants on Bava Batra 5:5:15
@@ -5469,7 +5469,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:5:15)
 
 
-**המחוק**| א המחק.
+**המחוק** | א המחק.
 
 
 
@@ -5480,7 +5480,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:1)
 
 
-**מערב**| א מעריב.
+**מערב** | א מעריב.
 
 
 ###### Variants on Bava Batra 5:6:2
@@ -5488,7 +5488,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:2)
 
 
-**יין**| א ד מים.
+**יין** | א ד מים.
 
 
 ###### Variants on Bava Batra 5:6:3
@@ -5496,7 +5496,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:3)
 
 
-**מי בלקיא**| ב מיבלקיא א מי כגלקיא ד מי בלקייא.
+**מי בלקיא** | ב מיבלקיא א מי כגלקיא ד מי בלקייא.
 
 
 ###### Variants on Bava Batra 5:6:4
@@ -5504,7 +5504,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:4)
 
 
-**מי מעין**| ב מימעין א מי מאון ד מי מעיין.
+**מי מעין** | ב מימעין א מי מאון ד מי מעיין.
 
 
 ###### Variants on Bava Batra 5:6:5
@@ -5512,7 +5512,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:5)
 
 
-**סלת**| א ד סולת.
+**סלת** | א ד סולת.
 
 
 ###### Variants on Bava Batra 5:6:6
@@ -5520,7 +5520,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:6)
 
 
-**בשמן**| כ"ה בא. ד בשמ' ב ח'.
+**בשמן** | כ"ה בא. ד בשמ' ב ח'.
 
 
 ###### Variants on Bava Batra 5:6:7
@@ -5528,7 +5528,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:7)
 
 
-**קומוץ**| א קמוץ ד חומץ.
+**קומוץ** | א קמוץ ד חומץ.
 
 
 ###### Variants on Bava Batra 5:6:8
@@ -5536,7 +5536,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:8)
 
 
-**חול**| ד חיל.
+**חול** | ד חיל.
 
 
 ###### Variants on Bava Batra 5:6:9
@@ -5544,7 +5544,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:9)
 
 
-**בפילון**| ב בפולון (והוי"ו קוצרה ע"י נקודה בתוכה ליו"ד) א בפיליון.
+**בפילון** | ב בפולון (והוי"ו קוצרה ע"י נקודה בתוכה ליו"ד) א בפיליון.
 
 
 ###### Variants on Bava Batra 5:6:10
@@ -5552,7 +5552,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:10)
 
 
-**סיקרא**| א סקרא.
+**סיקרא** | א סקרא.
 
 
 ###### Variants on Bava Batra 5:6:11
@@ -5560,7 +5560,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:11)
 
 
-**בציר**| כ"ה בא. ד בצור ב ח'.
+**בציר** | כ"ה בא. ד בצור ב ח'.
 
 
 ###### Variants on Bava Batra 5:6:12
@@ -5568,7 +5568,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:12)
 
 
-**וכוסבורין**| א וכוסברת ד וכסבורת.
+**וכוסבורין** | א וכוסברת ד וכסבורת.
 
 
 ###### Variants on Bava Batra 5:6:13
@@ -5576,7 +5576,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:6:13)
 
 
-**בפלפלין**| א ד בפילפלין.
+**בפלפלין** | א ד בפילפלין.
 
 
 
@@ -5587,7 +5587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:1)
 
 
-**מקפיח**| א ד מקנח.
+**מקפיח** | א ד מקנח.
 
 
 ###### Variants on Bava Batra 5:7:2
@@ -5595,7 +5595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:2)
 
 
-**מדותיו**| א מידותיו.
+**מדותיו** | א מידותיו.
 
 
 ###### Variants on Bava Batra 5:7:3
@@ -5603,7 +5603,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:3)
 
 
-**משתעשה**| א משתיעשה ד משעשה.
+**משתעשה** | א משתיעשה ד משעשה.
 
 
 ###### Variants on Bava Batra 5:7:4
@@ -5611,7 +5611,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:4)
 
 
-**שילו**| א ד שיליא.
+**שילו** | א ד שיליא.
 
 
 ###### Variants on Bava Batra 5:7:5
@@ -5619,7 +5619,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:5)
 
 
-**מדותיו**| מידותיו.
+**מדותיו** | מידותיו.
 
 
 ###### Variants on Bava Batra 5:7:6
@@ -5627,7 +5627,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:6)
 
 
-**ה'**| פ א ה' אלהיך.
+**ה'** | פ א ה' אלהיך.
 
 
 ###### Variants on Bava Batra 5:7:7
@@ -5635,7 +5635,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:7)
 
 
-**עושה**| פ עשה.
+**עושה** | פ עשה.
 
 
 ###### Variants on Bava Batra 5:7:8
@@ -5643,7 +5643,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:8)
 
 
-**אלה**| א אלה [כל עושה עול].
+**אלה** | א אלה [כל עושה עול].
 
 
 ###### Variants on Bava Batra 5:7:9
@@ -5651,7 +5651,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:9)
 
 
-**או' משום**| א אומ' משום ד אומר משם.
+**או' משום** | א אומ' משום ד אומר משם.
 
 
 ###### Variants on Bava Batra 5:7:10
@@ -5659,7 +5659,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:10)
 
 
-**או'2**| א אומ' ד אומר.
+**או'2** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 5:7:11
@@ -5667,7 +5667,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:7:11)
 
 
-**מאזני - לכם**| א מאזני צדק [אבני צדק איפת צדק והין צדק] יהיה לכם ד מאזני צדק וגומר.
+**מאזני - לכם** | א מאזני צדק [אבני צדק איפת צדק והין צדק] יהיה לכם ד מאזני צדק וגומר.
 
 
 
@@ -5678,7 +5678,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:1)
 
 
-**היה**| ד אדם.
+**היה** | ד אדם.
 
 
 ###### Variants on Bava Batra 5:8:2
@@ -5686,7 +5686,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:2)
 
 
-**לחבירו**| ד לחברו.
+**לחבירו** | ד לחברו.
 
 
 ###### Variants on Bava Batra 5:8:3
@@ -5694,7 +5694,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:3)
 
 
-**לגין וחצי לגין**| ד לגי' וחצי.
+**לגין וחצי לגין** | ד לגי' וחצי.
 
 
 ###### Variants on Bava Batra 5:8:4
@@ -5702,7 +5702,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:4)
 
 
-**וכשהוא**| א כשהוא.
+**וכשהוא** | א כשהוא.
 
 
 ###### Variants on Bava Batra 5:8:5
@@ -5710,7 +5710,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:5)
 
 
-**המדה הזאת**| א המידה.
+**המדה הזאת** | א המידה.
 
 
 ###### Variants on Bava Batra 5:8:6
@@ -5718,7 +5718,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:6)
 
 
-**מחול**| א מחל.
+**מחול** | א מחל.
 
 
 ###### Variants on Bava Batra 5:8:7
@@ -5726,7 +5726,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:7)
 
 
-**הקורטוב**| ד הקרטוב.
+**הקורטוב** | ד הקרטוב.
 
 
 ###### Variants on Bava Batra 5:8:8
@@ -5734,7 +5734,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:8)
 
 
-**הזה**| ד הוה.
+**הזה** | ד הוה.
 
 
 ###### Variants on Bava Batra 5:8:9
@@ -5742,7 +5742,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:9)
 
 
-**האמנת**| א אמנת.
+**האמנת** | א אמנת.
 
 
 ###### Variants on Bava Batra 5:8:10
@@ -5750,7 +5750,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:10)
 
 
-**המדות**| א המידות ד המדו'.
+**המדות** | א המידות ד המדו'.
 
 
 ###### Variants on Bava Batra 5:8:11
@@ -5758,7 +5758,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:11)
 
 
-**אלא**| ד ח'.
+**אלא** | ד ח'.
 
 
 ###### Variants on Bava Batra 5:8:12
@@ -5766,7 +5766,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:12)
 
 
-**והמקום ב"ה הוחל**| א והחל המקום ד והמקום הוחל.
+**והמקום ב"ה הוחל** | א והחל המקום ד והמקום הוחל.
 
 
 ###### Variants on Bava Batra 5:8:13
@@ -5774,7 +5774,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:8:13)
 
 
-**עליהן**| א עליהם.
+**עליהן** | א עליהם.
 
 
 
@@ -5785,7 +5785,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:1)
 
 
-**ולא**| א לא.
+**ולא** | א לא.
 
 
 ###### Variants on Bava Batra 5:9:2
@@ -5793,7 +5793,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:2)
 
 
-**של2**| א ושל.
+**של2** | א ושל.
 
 
 ###### Variants on Bava Batra 5:9:3
@@ -5801,7 +5801,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:3)
 
 
-**קיסטרון**| א קסטירון ד קיספורון.
+**קיסטרון** | א קסטירון ד קיספורון.
 
 
 ###### Variants on Bava Batra 5:9:4
@@ -5809,7 +5809,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:4)
 
 
-**לו**| ד לי.
+**לו** | ד לי.
 
 
 ###### Variants on Bava Batra 5:9:5
@@ -5817,7 +5817,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:5)
 
 
-**בפני**| א [והכרעה] בפני.
+**בפני** | א [והכרעה] בפני.
 
 
 ###### Variants on Bava Batra 5:9:6
@@ -5825,7 +5825,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:6)
 
 
-**מפני הכריעות**| א ח'.
+**מפני הכריעות** | א ח'.
 
 
 ###### Variants on Bava Batra 5:9:7
@@ -5833,7 +5833,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:7)
 
 
-**שוקל לו**| ד שקול לי.
+**שוקל לו** | ד שקול לי.
 
 
 ###### Variants on Bava Batra 5:9:8
@@ -5841,7 +5841,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:8)
 
 
-**שלשה רביעי ליטרא**| א ש שלשה ריבעי ליטרא ד שלש' רבעי ליטר'.
+**שלשה רביעי ליטרא** | א ש שלשה ריבעי ליטרא ד שלש' רבעי ליטר'.
 
 
 ###### Variants on Bava Batra 5:9:9
@@ -5849,7 +5849,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:9)
 
 
-**ליטר'**| א ד ליטרא.
+**ליטר'** | א ד ליטרא.
 
 
 ###### Variants on Bava Batra 5:9:10
@@ -5857,7 +5857,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:10)
 
 
-**ונוטל ממנה**| א וְנוׁטֵל ממנו.
+**ונוטל ממנה** | א וְנוׁטֵל ממנו.
 
 
 ###### Variants on Bava Batra 5:9:11
@@ -5865,7 +5865,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:11)
 
 
-**רבע**| א רובע ד רביע.
+**רבע** | א רובע ד רביע.
 
 
 ###### Variants on Bava Batra 5:9:12
@@ -5873,7 +5873,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:12)
 
 
-**היה**| ד הוה.
+**היה** | ד הוה.
 
 
 ###### Variants on Bava Batra 5:9:13
@@ -5881,7 +5881,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:13)
 
 
-**ממנו**| א ח'.
+**ממנו** | א ח'.
 
 
 ###### Variants on Bava Batra 5:9:14
@@ -5889,7 +5889,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:14)
 
 
-**שוקל**| א ד שוקל לו.
+**שוקל** | א ד שוקל לו.
 
 
 ###### Variants on Bava Batra 5:9:15
@@ -5897,7 +5897,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:15)
 
 
-**ממנה**| א ד ממנו.
+**ממנה** | א ד ממנו.
 
 
 ###### Variants on Bava Batra 5:9:16
@@ -5905,7 +5905,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:16)
 
 
-**תרקב1**| ד תרק'.
+**תרקב1** | ד תרק'.
 
 
 ###### Variants on Bava Batra 5:9:17
@@ -5913,7 +5913,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:17)
 
 
-**ארבעת**| ד מארבעת.
+**ארבעת** | ד מארבעת.
 
 
 ###### Variants on Bava Batra 5:9:18
@@ -5921,7 +5921,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:9:18)
 
 
-**קביים (ב"פ)**| ד קבים.
+**קביים (ב"פ)** | ד קבים.
 
 
 
@@ -5932,7 +5932,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:1)
 
 
-**אדם**| ד אד'.
+**אדם** | ד אד'.
 
 
 ###### Variants on Bava Batra 5:10:2
@@ -5940,7 +5940,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:2)
 
 
-**מדה1**| א מידה.
+**מדה1** | א מידה.
 
 
 ###### Variants on Bava Batra 5:10:3
@@ -5948,7 +5948,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:3)
 
 
-**חסירה**| ד חסרה.
+**חסירה** | ד חסרה.
 
 
 ###### Variants on Bava Batra 5:10:4
@@ -5956,7 +5956,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:4)
 
 
-**מדה2**| א ח'.
+**מדה2** | א ח'.
 
 
 ###### Variants on Bava Batra 5:10:5
@@ -5964,7 +5964,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:5)
 
 
-**יתירה**| ד יתרה.
+**יתירה** | ד יתרה.
 
 
 ###### Variants on Bava Batra 5:10:6
@@ -5972,7 +5972,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:6)
 
 
-**שמרמא**| ב מ (וסימן למחיקה) שמרמא א ד שמרמה.
+**שמרמא** | ב מ (וסימן למחיקה) שמרמא א ד שמרמה.
 
 
 ###### Variants on Bava Batra 5:10:7
@@ -5980,7 +5980,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:7)
 
 
-**בה אחרים**| א בה את אחרים ד בו את אחרי'.
+**בה אחרים** | א בה את אחרים ד בו את אחרי'.
 
 
 ###### Variants on Bava Batra 5:10:8
@@ -5988,7 +5988,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:8)
 
 
-**עושין**| א ד [הן] עושין.
+**עושין** | א ד [הן] עושין.
 
 
 ###### Variants on Bava Batra 5:10:9
@@ -5996,7 +5996,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:9)
 
 
-**רובע**| א רובע [וחצי רובע].
+**רובע** | א רובע [וחצי רובע].
 
 
 ###### Variants on Bava Batra 5:10:10
@@ -6004,7 +6004,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:10)
 
 
-**ועוכלא**| א ח'.
+**ועוכלא** | א ח'.
 
 
 ###### Variants on Bava Batra 5:10:11
@@ -6012,7 +6012,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:11)
 
 
-**ובלח**| ד ח'.
+**ובלח** | ד ח'.
 
 
 ###### Variants on Bava Batra 5:10:12
@@ -6020,7 +6020,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:12)
 
 
-**ושלישית**| ד ושלישת.
+**ושלישית** | ד ושלישת.
 
 
 ###### Variants on Bava Batra 5:10:13
@@ -6028,7 +6028,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:13)
 
 
-**הין (ב"פ)**| א ההין.
+**הין (ב"פ)** | א ההין.
 
 
 ###### Variants on Bava Batra 5:10:14
@@ -6036,7 +6036,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:14)
 
 
-**ולוג**| א לוג.
+**ולוג** | א לוג.
 
 
 ###### Variants on Bava Batra 5:10:15
@@ -6044,7 +6044,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:15)
 
 
-**ורביעית ושמינית**| א ורביעית לוג ושמינית לוג.
+**ורביעית ושמינית** | א ורביעית לוג ושמינית לוג.
 
 
 ###### Variants on Bava Batra 5:10:16
@@ -6052,7 +6052,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:16)
 
 
-**משמנה בשמינית**| א משמונה שבשמינית.
+**משמנה בשמינית** | א משמונה שבשמינית.
 
 
 ###### Variants on Bava Batra 5:10:17
@@ -6060,7 +6060,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:17)
 
 
-**וזהו**| א וזה הוא.
+**וזהו** | א וזה הוא.
 
 
 ###### Variants on Bava Batra 5:10:18
@@ -6068,7 +6068,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:10:18)
 
 
-**קורטוב**| ד קורט'.
+**קורטוב** | ד קורט'.
 
 
 
@@ -6079,7 +6079,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:11:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:11:1)
 
 
-**פרוטה**| ד פרוטו'.
+**פרוטה** | ד פרוטו'.
 
 
 ###### Variants on Bava Batra 5:11:2
@@ -6087,7 +6087,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:11:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:11:2)
 
 
-**אחד**| ד א'.
+**אחד** | ד א'.
 
 
 ###### Variants on Bava Batra 5:11:3
@@ -6095,7 +6095,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:11:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:11:3)
 
 
-**משמנה**| א ד משמונה (ד משמנה) [פרוטות]. ב ("פרוטות" נוספה בגליון).
+**משמנה** | א ד משמונה (ד משמנה) [פרוטות]. ב ("פרוטות" נוספה בגליון).
 
 
 ###### Variants on Bava Batra 5:11:4
@@ -6103,7 +6103,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:11:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:11:4)
 
 
-**אחד מעשרים**| ד א' מעשרי'.
+**אחד מעשרים** | ד א' מעשרי'.
 
 
 ###### Variants on Bava Batra 5:11:5
@@ -6111,7 +6111,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:11:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:11:5)
 
 
-**בדינר**| א ד לדינר.
+**בדינר** | א ד לדינר.
 
 
 
@@ -6122,7 +6122,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:1)
 
 
-**מעה**| ד מע'.
+**מעה** | ד מע'.
 
 
 ###### Variants on Bava Batra 5:12:2
@@ -6130,7 +6130,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:2)
 
 
-**פונדיונין**| ד פונדיו'.
+**פונדיונין** | ד פונדיו'.
 
 
 ###### Variants on Bava Batra 5:12:3
@@ -6138,7 +6138,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:3)
 
 
-**פונדיון שני איסרין**| ד פונדיו' שני איסרי'.
+**פונדיון שני איסרין** | ד פונדיו' שני איסרי'.
 
 
 ###### Variants on Bava Batra 5:12:4
@@ -6146,7 +6146,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:4)
 
 
-**איסר**| ד איס'.
+**איסר** | ד איס'.
 
 
 ###### Variants on Bava Batra 5:12:5
@@ -6154,7 +6154,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:5)
 
 
-**מסמסין**| א מִיסְמסין ד מסימסי'.
+**מסמסין** | א מִיסְמסין ד מסימסי'.
 
 
 ###### Variants on Bava Batra 5:12:6
@@ -6162,7 +6162,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:6)
 
 
-**מסמס**| א מִיסְמִס.
+**מסמס** | א מִיסְמִס.
 
 
 ###### Variants on Bava Batra 5:12:7
@@ -6170,7 +6170,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:7)
 
 
-**שני קונטרוסין**| א שני קונטרוׁנין ד ב' קונטריסין.
+**שני קונטרוסין** | א שני קונטרוׁנין ד ב' קונטריסין.
 
 
 ###### Variants on Bava Batra 5:12:8
@@ -6178,7 +6178,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:8)
 
 
-**קונטרס שתי**| א קונטרונק שני ד קונטריס שני.
+**קונטרס שתי** | א קונטרונק שני ד קונטריס שני.
 
 
 ###### Variants on Bava Batra 5:12:9
@@ -6186,7 +6186,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:9)
 
 
-**שמעון**| א שמע'.
+**שמעון** | א שמע'.
 
 
 ###### Variants on Bava Batra 5:12:10
@@ -6194,7 +6194,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:10)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 5:12:11
@@ -6202,7 +6202,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:11)
 
 
-**אחד משש**| א אחת משישה ד אחת משש.
+**אחד משש** | א אחת משישה ד אחת משש.
 
 
 ###### Variants on Bava Batra 5:12:12
@@ -6210,7 +6210,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:12)
 
 
-**מעה**| א למעה.
+**מעה** | א למעה.
 
 
 ###### Variants on Bava Batra 5:12:13
@@ -6218,7 +6218,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:13)
 
 
-**הניצין הדרס**| א הנצין להדרס ד הניצין הדריס.
+**הניצין הדרס** | א הנצין להדרס ד הניצין הדריס.
 
 
 ###### Variants on Bava Batra 5:12:14
@@ -6226,7 +6226,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:14)
 
 
-**שני שמינות הינץ**| א שני שמנין להינץ ד ב' שמינות חינץ.
+**שני שמינות הינץ** | א שני שמנין להינץ ד ב' שמינות חינץ.
 
 
 ###### Variants on Bava Batra 5:12:15
@@ -6234,7 +6234,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:15)
 
 
-**ושתי**| א שתי.
+**ושתי** | א שתי.
 
 
 ###### Variants on Bava Batra 5:12:16
@@ -6242,7 +6242,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:12:16)
 
 
-**שמין**| א לשמן.
+**שמין** | א לשמן.
 
 
 
@@ -6253,7 +6253,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:13:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:13:1)
 
 
-**מסתכרין**| א ד משתכרין.
+**מסתכרין** | א ד משתכרין.
 
 
 ###### Variants on Bava Batra 5:13:2
@@ -6261,7 +6261,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:13:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:13:2)
 
 
-**בביצים**| א בבצים.
+**בביצים** | א בבצים.
 
 
 ###### Variants on Bava Batra 5:13:3
@@ -6269,7 +6269,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:13:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:13:3)
 
 
-**בפירות**| ד בפירו'.
+**בפירות** | ד בפירו'.
 
 
 ###### Variants on Bava Batra 5:13:4
@@ -6277,7 +6277,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:13:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/5:13:4)
 
 
-**פעמים**| א ד פעמיים.
+**פעמים** | א ד פעמיים.
 
 
 
@@ -6291,7 +6291,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:1:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:1:1)
 
 
-**גינה לחבירו**| ד גנה לחברו.
+**גינה לחבירו** | ד גנה לחברו.
 
 
 ###### Variants on Bava Batra 6:1:2
@@ -6299,7 +6299,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:1:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:1:2)
 
 
-**זרעים הנאכלין**| א ח' ד זרעים הנאכלים.
+**זרעים הנאכלין** | א ח' ד זרעים הנאכלים.
 
 
 ###### Variants on Bava Batra 6:1:3
@@ -6307,7 +6307,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:1:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:1:3)
 
 
-**זרען ולא צימחו**| ד זרע ולא צמח.
+**זרען ולא צימחו** | ד זרע ולא צמח.
 
 
 ###### Variants on Bava Batra 6:1:4
@@ -6315,7 +6315,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:1:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:1:4)
 
 
-**יהודה**| ד יהוד'.
+**יהודה** | ד יהוד'.
 
 
 ###### Variants on Bava Batra 6:1:5
@@ -6323,7 +6323,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:1:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:1:5)
 
 
-**או'**| א אומ'.
+**או'** | א אומ'.
 
 
 ###### Variants on Bava Batra 6:1:6
@@ -6331,7 +6331,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:1:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:1:6)
 
 
-**אבל - הוצאה**| ד ולא דמי הוצא'.
+**אבל - הוצאה** | ד ולא דמי הוצא'.
 
 
 ###### Variants on Bava Batra 6:1:7
@@ -6339,7 +6339,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:1:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:1:7)
 
 
-**מבקשים אותם**| א מבקשין אתו.
+**מבקשים אותם** | א מבקשין אתו.
 
 
 
@@ -6350,7 +6350,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:2:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:2:1)
 
 
-**לחבירו**| ד לחברו.
+**לחבירו** | ד לחברו.
 
 
 ###### Variants on Bava Batra 6:2:2
@@ -6358,7 +6358,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:2:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:2:2)
 
 
-**טינופות**| א טינופת.
+**טינופות** | א טינופת.
 
 
 ###### Variants on Bava Batra 6:2:3
@@ -6366,7 +6366,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:2:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:2:3)
 
 
-**לסאה**| ד [פיגום] לסאה.
+**לסאה** | ד [פיגום] לסאה.
 
 
 ###### Variants on Bava Batra 6:2:4
@@ -6374,7 +6374,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:2:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:2:4)
 
 
-**שעורים**| ד שעורי'.
+**שעורים** | ד שעורי'.
 
 
 ###### Variants on Bava Batra 6:2:5
@@ -6382,7 +6382,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:2:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:2:5)
 
 
-**קטניות**| א קיטניות ד קטנית.
+**קטניות** | א קיטניות ד קטנית.
 
 
 ###### Variants on Bava Batra 6:2:6
@@ -6390,7 +6390,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:2:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:2:6)
 
 
-**לסאה**| ד ח'.
+**לסאה** | ד ח'.
 
 
 ###### Variants on Bava Batra 6:2:7
@@ -6398,7 +6398,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:2:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:2:7)
 
 
-**מארות למאה**| א מרים לסאה ד מארו' למאה.
+**מארות למאה** | א מרים לסאה ד מארו' למאה.
 
 
 
@@ -6409,7 +6409,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:3:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:3:1)
 
 
-**קנקנים**| א [למאה] קנקנים ד קנקני'.
+**קנקנים** | א [למאה] קנקנים ד קנקני'.
 
 
 ###### Variants on Bava Batra 6:3:2
@@ -6417,7 +6417,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:3:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:3:2)
 
 
-**נאות פיטסות**| א פוטסות נאות ד נאות פינוסו' פוניסות.
+**נאות פיטסות** | א פוטסות נאות ד נאות פינוסו' פוניסות.
 
 
 ###### Variants on Bava Batra 6:3:3
@@ -6425,7 +6425,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:3:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:3:3)
 
 
-**למאה**| א ח'.
+**למאה** | א ח'.
 
 
 ###### Variants on Bava Batra 6:3:4
@@ -6433,7 +6433,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:3:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:3:4)
 
 
-**יתיר**| א יותר.
+**יתיר** | א יותר.
 
 
 
@@ -6444,7 +6444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:4:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:4:1)
 
 
-**קנקנים מחבירו**| ד קנקנין מחברו.
+**קנקנים מחבירו** | ד קנקנין מחברו.
 
 
 ###### Variants on Bava Batra 6:4:2
@@ -6452,7 +6452,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:4:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:4:2)
 
 
-**פיטסות**| א פוטסות ד פינוסות.
+**פיטסות** | א פוטסות ד פינוסות.
 
 
 ###### Variants on Bava Batra 6:4:3
@@ -6460,7 +6460,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:4:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:4:3)
 
 
-**קנקנים**| ד קנקנין.
+**קנקנים** | ד קנקנין.
 
 
 
@@ -6471,7 +6471,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:5:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:5:1)
 
 
-**לחבירו**| ד לחברו.
+**לחבירו** | ד לחברו.
 
 
 ###### Variants on Bava Batra 6:5:2
@@ -6479,7 +6479,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:5:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:5:2)
 
 
-**נתיישן**| א מיושן.
+**נתיישן** | א מיושן.
 
 
 
@@ -6490,7 +6490,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:6:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:6:1)
 
 
-**המוכר מרתף לחבירו**| א המוכ' מרתיף לחברו.
+**המוכר מרתף לחבירו** | א המוכ' מרתיף לחברו.
 
 
 ###### Variants on Bava Batra 6:6:2
@@ -6498,7 +6498,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:6:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:6:2)
 
 
-**כוסות**| א קוססות.
+**כוסות** | א קוססות.
 
 
 
@@ -6509,7 +6509,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:7:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:7:1)
 
 
-**מוכר**| ד מוכ'.
+**מוכר** | ד מוכ'.
 
 
 ###### Variants on Bava Batra 6:7:2
@@ -6517,7 +6517,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:7:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:7:2)
 
 
-**אפי' חומץ הגיעו**| א אפילו חו (ונמחק) יין (נקוד למחיקה) חוׁמֵץ הגיעו ד אפילו חומץ הגעו.
+**אפי' חומץ הגיעו** | א אפילו חו (ונמחק) יין (נקוד למחיקה) חוׁמֵץ הגיעו ד אפילו חומץ הגעו.
 
 
 
@@ -6528,7 +6528,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:8:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:8:1)
 
 
-**מאה**| א [ר' שמעון בן אלעזר אומ'] מאה.
+**מאה** | א [ר' שמעון בן אלעזר אומ'] מאה.
 
 
 ###### Variants on Bava Batra 6:8:2
@@ -6536,7 +6536,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:8:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:8:2)
 
 
-**מוכר**| ד מכור.
+**מוכר** | ד מכור.
 
 
 ###### Variants on Bava Batra 6:8:3
@@ -6544,7 +6544,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:8:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:8:3)
 
 
-**באותו - הנמכר**| כ"ה בד ובא (בשינויים). ב ח'.
+**באותו - הנמכר** | כ"ה בד ובא (בשינויים). ב ח'.
 
 
 
@@ -6555,7 +6555,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:9:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:9:1)
 
 
-**חביות**| ד חביו'.
+**חביות** | ד חביו'.
 
 
 ###### Variants on Bava Batra 6:9:2
@@ -6563,7 +6563,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:9:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:9:2)
 
 
-**אלו**| א ח'.
+**אלו** | א ח'.
 
 
 ###### Variants on Bava Batra 6:9:3
@@ -6571,7 +6571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:9:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:9:3)
 
 
-**מרוב**| א כרוב.
+**מרוב** | א כרוב.
 
 
 ###### Variants on Bava Batra 6:9:4
@@ -6579,7 +6579,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:9:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:9:4)
 
 
-**באותה**| א באותו.
+**באותה** | א באותו.
 
 
 ###### Variants on Bava Batra 6:9:5
@@ -6587,7 +6587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:9:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:9:5)
 
 
-**חנות**| ד חנו'.
+**חנות** | ד חנו'.
 
 
 ###### Variants on Bava Batra 6:9:6
@@ -6595,7 +6595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:9:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:9:6)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Bava Batra 6:9:7
@@ -6603,7 +6603,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:9:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:9:7)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 
@@ -6614,7 +6614,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:10:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:10:1)
 
 
-**לעזר**| א ד אלעזר.
+**לעזר** | א ד אלעזר.
 
 
 ###### Variants on Bava Batra 6:10:2
@@ -6622,7 +6622,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:10:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:10:2)
 
 
-**לחבירו ונמצא**| ד לחברו ונמצ'.
+**לחבירו ונמצא** | ד לחברו ונמצ'.
 
 
 ###### Variants on Bava Batra 6:10:3
@@ -6630,7 +6630,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:10:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:10:3)
 
 
-**קוסס**| א קוסם.
+**קוסס** | א קוסם.
 
 
 ###### Variants on Bava Batra 6:10:4
@@ -6638,7 +6638,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:10:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:10:4)
 
 
-**הגיעו**| ד היגיעו.
+**הגיעו** | ד היגיעו.
 
 
 ###### Variants on Bava Batra 6:10:5
@@ -6646,7 +6646,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:10:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:10:5)
 
 
-**נסכו**| א ניסכו.
+**נסכו** | א ניסכו.
 
 
 ###### Variants on Bava Batra 6:10:6
@@ -6654,7 +6654,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:10:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:10:6)
 
 
-**מזבח**| א המזבח.
+**מזבח** | א המזבח.
 
 
 ###### Variants on Bava Batra 6:10:7
@@ -6662,7 +6662,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:10:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:10:7)
 
 
-**לוקה**| א סופג.
+**לוקה** | א סופג.
 
 
 
@@ -6673,7 +6673,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:11:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:11:1)
 
 
-**בין**| א מן.
+**בין** | א מן.
 
 
 ###### Variants on Bava Batra 6:11:2
@@ -6681,7 +6681,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:11:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:11:2)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Bava Batra 6:11:3
@@ -6689,7 +6689,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:11:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:11:3)
 
 
-**היא**| א ח'.
+**היא** | א ח'.
 
 
 
@@ -6700,7 +6700,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:12:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:12:1)
 
 
-**ממנו**| א ד הימנו.
+**ממנו** | א ד הימנו.
 
 
 ###### Variants on Bava Batra 6:12:2
@@ -6708,7 +6708,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:12:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:12:2)
 
 
-**מהן**| א מהם.
+**מהן** | א מהם.
 
 
 ###### Variants on Bava Batra 6:12:3
@@ -6716,7 +6716,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:12:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:12:3)
 
 
-**לחמריו**| כ"ה בד. א לחמרין ב לחביריו.
+**לחמריו** | כ"ה בד. א לחמרין ב לחביריו.
 
 
 ###### Variants on Bava Batra 6:12:4
@@ -6724,7 +6724,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:12:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:12:4)
 
 
-**ולפועליו**| א ולפועלין ד לפועליו.
+**ולפועליו** | א ולפועלין ד לפועליו.
 
 
 ###### Variants on Bava Batra 6:12:5
@@ -6732,7 +6732,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:12:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:12:5)
 
 
-**שיש**| א שיש [להם] ד שיש [לו].
+**שיש** | א שיש [להם] ד שיש [לו].
 
 
 ###### Variants on Bava Batra 6:12:6
@@ -6740,7 +6740,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:12:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:12:6)
 
 
-**טענת מזונות**| כ"ה בד. א מצב (נקוד למחיקה) מחנות ב טענת מזוזות.
+**טענת מזונות** | כ"ה בד. א מצב (נקוד למחיקה) מחנות ב טענת מזוזות.
 
 
 
@@ -6751,7 +6751,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:13:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:13:1)
 
 
-**הולך**| ד הילך.
+**הולך** | ד הילך.
 
 
 ###### Variants on Bava Batra 6:13:2
@@ -6759,7 +6759,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:13:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:13:2)
 
 
-**ולבית**| א או לבית ד ולבי'.
+**ולבית** | א או לבית ד ולבי'.
 
 
 ###### Variants on Bava Batra 6:13:3
@@ -6767,7 +6767,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:13:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:13:3)
 
 
-**היו בידיו**| א והיה בידו ד היה בידו.
+**היו בידיו** | א והיה בידו ד היה בידו.
 
 
 ###### Variants on Bava Batra 6:13:4
@@ -6775,7 +6775,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:13:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:13:4)
 
 
-**המתקרקש**| א המתקשקש.
+**המתקרקש** | א המתקשקש.
 
 
 ###### Variants on Bava Batra 6:13:5
@@ -6783,7 +6783,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:13:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:13:5)
 
 
-**הרי זה**| א ח'.
+**הרי זה** | א ח'.
 
 
 
@@ -6794,7 +6794,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:14:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:14:1)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 6:14:2
@@ -6802,7 +6802,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:14:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:14:2)
 
 
-**בחבירו**| ד בחברו.
+**בחבירו** | ד בחברו.
 
 
 ###### Variants on Bava Batra 6:14:3
@@ -6810,7 +6810,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:14:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:14:3)
 
 
-**חביות**| כ"ה בא ד. ב חנויות.
+**חביות** | כ"ה בא ד. ב חנויות.
 
 
 ###### Variants on Bava Batra 6:14:4
@@ -6818,7 +6818,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:14:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:14:4)
 
 
-**מתחלה**| מתחילה.
+**מתחלה** | מתחילה.
 
 
 ###### Variants on Bava Batra 6:14:5
@@ -6826,7 +6826,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:14:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:14:5)
 
 
-**שהיה**| ד שהי'.
+**שהיה** | ד שהי'.
 
 
 
@@ -6837,7 +6837,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:15:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:15:1)
 
 
-**לחבירו חבית**| ד לחברו חבי'.
+**לחבירו חבית** | ד לחברו חבי'.
 
 
 ###### Variants on Bava Batra 6:15:2
@@ -6845,7 +6845,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:15:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:15:2)
 
 
-**יין**| א מים.
+**יין** | א מים.
 
 
 
@@ -6856,7 +6856,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:16:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:16:1)
 
 
-**ואמ'**| ד ואמר.
+**ואמ'** | ד ואמר.
 
 
 ###### Variants on Bava Batra 6:16:2
@@ -6864,7 +6864,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:16:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:16:2)
 
 
-**ממני**| ד ממנו.
+**ממני** | ד ממנו.
 
 
 ###### Variants on Bava Batra 6:16:3
@@ -6872,7 +6872,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:16:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:16:3)
 
 
-**הרי אני**| א ד הריני.
+**הרי אני** | א ד הריני.
 
 
 ###### Variants on Bava Batra 6:16:4
@@ -6880,7 +6880,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:16:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:16:4)
 
 
-**דמיהן**| א [את] דמיהן.
+**דמיהן** | א [את] דמיהן.
 
 
 ###### Variants on Bava Batra 6:16:5
@@ -6888,7 +6888,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:16:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:16:5)
 
 
-**לך**| ד ח'.
+**לך** | ד ח'.
 
 
 ###### Variants on Bava Batra 6:16:6
@@ -6896,7 +6896,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:16:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:16:6)
 
 
-**הימנו**| א ממנו.
+**הימנו** | א ממנו.
 
 
 ###### Variants on Bava Batra 6:16:7
@@ -6904,7 +6904,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:16:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:16:7)
 
 
-**לשלם**| א ח'.
+**לשלם** | א ח'.
 
 
 ###### Variants on Bava Batra 6:16:8
@@ -6912,7 +6912,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:16:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:16:8)
 
 
-**בחזירה הרי הוא**| א בחזירה פטור מפני שהוא.
+**בחזירה הרי הוא** | א בחזירה פטור מפני שהוא.
 
 
 
@@ -6923,7 +6923,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:17:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:17:1)
 
 
-**סמכוס או'**| א סומכוס אומ' ד סומכוס אומר.
+**סמכוס או'** | א סומכוס אומ' ד סומכוס אומר.
 
 
 ###### Variants on Bava Batra 6:17:2
@@ -6931,7 +6931,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:17:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:17:2)
 
 
-**לחבירו**| ד לחברו.
+**לחבירו** | ד לחברו.
 
 
 ###### Variants on Bava Batra 6:17:3
@@ -6939,7 +6939,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:17:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:17:3)
 
 
-**בחמת**| א לחבית ד בחבית.
+**בחמת** | א לחבית ד בחבית.
 
 
 ###### Variants on Bava Batra 6:17:4
@@ -6947,7 +6947,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:17:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:17:4)
 
 
-**משמונה**| ד משמנה.
+**משמונה** | ד משמנה.
 
 
 ###### Variants on Bava Batra 6:17:5
@@ -6955,7 +6955,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:17:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:17:5)
 
 
-**בקדירה**| א לקדירה ד בקדרה.
+**בקדירה** | א לקדירה ד בקדרה.
 
 
 ###### Variants on Bava Batra 6:17:6
@@ -6963,7 +6963,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:17:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:17:6)
 
 
-**בטופיח**| א לטפיח.
+**בטופיח** | א לטפיח.
 
 
 
@@ -6974,7 +6974,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:1)
 
 
-**פרדסי**| א פרדס.
+**פרדסי** | א פרדס.
 
 
 ###### Variants on Bava Batra 6:18:2
@@ -6982,7 +6982,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:2)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Bava Batra 6:18:3
@@ -6990,7 +6990,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:3)
 
 
-**אמ'**| א מכר ד אמר.
+**אמ'** | א מכר ד אמר.
 
 
 ###### Variants on Bava Batra 6:18:4
@@ -6998,7 +6998,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:4)
 
 
-**שמו**| א ד שמא.
+**שמו** | א ד שמא.
 
 
 ###### Variants on Bava Batra 6:18:5
@@ -7006,7 +7006,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:5)
 
 
-**כרם**| ד כרמי.
+**כרם** | ד כרמי.
 
 
 ###### Variants on Bava Batra 6:18:6
@@ -7014,7 +7014,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:6)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Bava Batra 6:18:7
@@ -7022,7 +7022,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:7)
 
 
-**אמ'**| א מכר ד אמר.
+**אמ'** | א מכר ד אמר.
 
 
 ###### Variants on Bava Batra 6:18:8
@@ -7030,7 +7030,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:8)
 
 
-**שמו**| א שמא.
+**שמו** | א שמא.
 
 
 ###### Variants on Bava Batra 6:18:9
@@ -7038,7 +7038,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:9)
 
 
-**כור**| א [בית] כור ד [בית] כורא.
+**כור** | א [בית] כור ד [בית] כורא.
 
 
 ###### Variants on Bava Batra 6:18:10
@@ -7046,7 +7046,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:10)
 
 
-**כבית**| א כבן.
+**כבית** | א כבן.
 
 
 ###### Variants on Bava Batra 6:18:11
@@ -7054,7 +7054,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:11)
 
 
-**סאה**| א ח'.
+**סאה** | א ח'.
 
 
 ###### Variants on Bava Batra 6:18:12
@@ -7062,7 +7062,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:12)
 
 
-**ובין**| א בין.
+**ובין** | א בין.
 
 
 ###### Variants on Bava Batra 6:18:13
@@ -7070,7 +7070,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:18:13)
 
 
-**אמ'**| א ד אמר.
+**אמ'** | א ד אמר.
 
 
 
@@ -7081,7 +7081,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:19:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:19:1)
 
 
-**כור**| ד כורה.
+**כור** | ד כורה.
 
 
 ###### Variants on Bava Batra 6:19:2
@@ -7089,7 +7089,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:19:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:19:2)
 
 
-**סאה**| א סאה [הגיעו].
+**סאה** | א סאה [הגיעו].
 
 
 ###### Variants on Bava Batra 6:19:3
@@ -7097,7 +7097,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:19:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:19:3)
 
 
-**אין**| א שאין.
+**אין** | א שאין.
 
 
 ###### Variants on Bava Batra 6:19:4
@@ -7105,7 +7105,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:19:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:19:4)
 
 
-**עד**| א ח'.
+**עד** | א ח'.
 
 
 ###### Variants on Bava Batra 6:19:5
@@ -7113,7 +7113,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:19:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:19:5)
 
 
-**הגדר**| ד הגד'.
+**הגדר** | ד הגד'.
 
 
 
@@ -7124,7 +7124,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:1)
 
 
-**ולנכסין**| א מנכסים.
+**ולנכסין** | א מנכסים.
 
 
 ###### Variants on Bava Batra 6:20:2
@@ -7132,7 +7132,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:2)
 
 
-**משועבדין**| א משועבדים ד המשועבדין.
+**משועבדין** | א משועבדים ד המשועבדין.
 
 
 ###### Variants on Bava Batra 6:20:3
@@ -7140,7 +7140,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:3)
 
 
-**תיקון**| ד תקון.
+**תיקון** | ד תקון.
 
 
 ###### Variants on Bava Batra 6:20:4
@@ -7148,7 +7148,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:4)
 
 
-**גזל הימנו**| לקח ממנו.
+**גזל הימנו** | לקח ממנו.
 
 
 ###### Variants on Bava Batra 6:20:5
@@ -7156,7 +7156,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:5)
 
 
-**ואכלה**| ד ואכלם.
+**ואכלה** | ד ואכלם.
 
 
 ###### Variants on Bava Batra 6:20:6
@@ -7164,7 +7164,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:6)
 
 
-**הוא**| א ד היא.
+**הוא** | א ד היא.
 
 
 ###### Variants on Bava Batra 6:20:7
@@ -7172,7 +7172,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:7)
 
 
-**יוצא**| א יוצאה.
+**יוצא** | א יוצאה.
 
 
 ###### Variants on Bava Batra 6:20:8
@@ -7180,7 +7180,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:8)
 
 
-**לפניו**| א מלפניו.
+**לפניו** | א מלפניו.
 
 
 ###### Variants on Bava Batra 6:20:9
@@ -7188,7 +7188,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:9)
 
 
-**משועבדין**| א ד משועבדים.
+**משועבדין** | א ד משועבדים.
 
 
 ###### Variants on Bava Batra 6:20:10
@@ -7196,7 +7196,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:20:10)
 
 
-**אינו**| א אין.
+**אינו** | א אין.
 
 
 
@@ -7207,7 +7207,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:1)
 
 
-**והבנות**| א והבנות [מנכסים משועבדים].
+**והבנות** | א והבנות [מנכסים משועבדים].
 
 
 ###### Variants on Bava Batra 6:21:2
@@ -7215,7 +7215,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:2)
 
 
-**תיקון**| ד תקון.
+**תיקון** | ד תקון.
 
 
 ###### Variants on Bava Batra 6:21:3
@@ -7223,7 +7223,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:3)
 
 
-**הימנו**| א ממנו.
+**הימנו** | א ממנו.
 
 
 ###### Variants on Bava Batra 6:21:4
@@ -7231,7 +7231,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:4)
 
 
-**יוצא לפניו**| א יוצאה מלפניו.
+**יוצא לפניו** | א יוצאה מלפניו.
 
 
 ###### Variants on Bava Batra 6:21:5
@@ -7239,7 +7239,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:5)
 
 
-**משועבדין**| א משועבדים ד המשועבדים.
+**משועבדין** | א משועבדים ד המשועבדים.
 
 
 ###### Variants on Bava Batra 6:21:6
@@ -7247,7 +7247,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:6)
 
 
-**אינו**| א אין.
+**אינו** | א אין.
 
 
 ###### Variants on Bava Batra 6:21:7
@@ -7255,7 +7255,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:7)
 
 
-**מנכסין**| א ד מנכסים.
+**מנכסין** | א ד מנכסים.
 
 
 ###### Variants on Bava Batra 6:21:8
@@ -7263,7 +7263,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:8)
 
 
-**בד"א**| א ד במה דברים אמורים.
+**בד"א** | א ד במה דברים אמורים.
 
 
 ###### Variants on Bava Batra 6:21:9
@@ -7271,7 +7271,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:9)
 
 
-**או' (ב"פ)**| א ד אומר.
+**או' (ב"פ)** | א ד אומר.
 
 
 ###### Variants on Bava Batra 6:21:10
@@ -7279,7 +7279,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:21:10)
 
 
-**מחבירו עליו הראיה**| ד מחברו עליו הראייה.
+**מחבירו עליו הראיה** | ד מחברו עליו הראייה.
 
 
 
@@ -7290,7 +7290,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:22:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:22:1)
 
 
-**ואילו**| ד ואלו.
+**ואילו** | ד ואלו.
 
 
 ###### Variants on Bava Batra 6:22:2
@@ -7298,7 +7298,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:22:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:22:2)
 
 
-**אומ'**| א אומרין ד אומרים.
+**אומ'** | א אומרין ד אומרים.
 
 
 ###### Variants on Bava Batra 6:22:3
@@ -7306,7 +7306,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:22:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:22:3)
 
 
-**ורומן של כוכין**| ד כוכין של בנין.
+**ורומן של כוכין** | ד כוכין של בנין.
 
 
 ###### Variants on Bava Batra 6:22:4
@@ -7314,7 +7314,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:22:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:22:4)
 
 
-**טפחי'**| א ד טפחים.
+**טפחי'** | א ד טפחים.
 
 
 ###### Variants on Bava Batra 6:22:5
@@ -7322,7 +7322,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:22:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:22:5)
 
 
-**לגופה**| א לטפח ד לכיפה.
+**לגופה** | א לטפח ד לכיפה.
 
 
 
@@ -7333,7 +7333,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:1)
 
 
-**העושה**| ד עושה.
+**העושה** | ד עושה.
 
 
 ###### Variants on Bava Batra 6:23:2
@@ -7341,7 +7341,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:2)
 
 
-**מערה**| א המערה.
+**מערה** | א המערה.
 
 
 ###### Variants on Bava Batra 6:23:3
@@ -7349,7 +7349,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:3)
 
 
-**שש1**| א עושה שש ד ששה.
+**שש1** | א עושה שש ד ששה.
 
 
 ###### Variants on Bava Batra 6:23:4
@@ -7357,7 +7357,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:4)
 
 
-**מטה**| א מיטה.
+**מטה** | א מיטה.
 
 
 ###### Variants on Bava Batra 6:23:5
@@ -7365,7 +7365,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:5)
 
 
-**מיכן (ב"פ)**| ד מכאן.
+**מיכן (ב"פ)** | ד מכאן.
 
 
 ###### Variants on Bava Batra 6:23:6
@@ -7373,7 +7373,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:6)
 
 
-**ואחת מיכן**| א [ומלא מיטה] אחת מיכן.
+**ואחת מיכן** | א [ומלא מיטה] אחת מיכן.
 
 
 ###### Variants on Bava Batra 6:23:7
@@ -7381,7 +7381,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:7)
 
 
-**ופתוח**| א ד ופותח.
+**ופתוח** | א ד ופותח.
 
 
 ###### Variants on Bava Batra 6:23:8
@@ -7389,7 +7389,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:8)
 
 
-**ר' - רוחותיה**| א ח'.
+**ר' - רוחותיה** | א ח'.
 
 
 ###### Variants on Bava Batra 6:23:9
@@ -7397,7 +7397,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:9)
 
 
-**או**| ד אומר.
+**או** | ד אומר.
 
 
 ###### Variants on Bava Batra 6:23:10
@@ -7405,7 +7405,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:10)
 
 
-**ארבע**| ד ארבעה.
+**ארבע** | ד ארבעה.
 
 
 ###### Variants on Bava Batra 6:23:11
@@ -7413,7 +7413,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:11)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 6:23:12
@@ -7421,7 +7421,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:12)
 
 
-**שתיהן**| א ח'.
+**שתיהן** | א ח'.
 
 
 ###### Variants on Bava Batra 6:23:13
@@ -7429,7 +7429,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:13)
 
 
-**אמרו**| ד אמדו.
+**אמרו** | ד אמדו.
 
 
 ###### Variants on Bava Batra 6:23:14
@@ -7437,7 +7437,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:14)
 
 
-**איפשר**| א איפשי.
+**איפשר** | א איפשי.
 
 
 ###### Variants on Bava Batra 6:23:15
@@ -7445,7 +7445,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:23:15)
 
 
-**לכן**| ד לבן.
+**לכן** | ד לבן.
 
 
 
@@ -7456,7 +7456,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:24:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:24:1)
 
 
-**שאמ'**| א שא' ד שאמר.
+**שאמ'** | א שא' ד שאמר.
 
 
 ###### Variants on Bava Batra 6:24:2
@@ -7464,7 +7464,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:24:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:24:2)
 
 
-**ובין**| א בין.
+**ובין** | א בין.
 
 
 ###### Variants on Bava Batra 6:24:3
@@ -7472,7 +7472,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:24:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:24:3)
 
 
-**שאמ'**| ד שאמר.
+**שאמ'** | ד שאמר.
 
 
 ###### Variants on Bava Batra 6:24:4
@@ -7480,7 +7480,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:24:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:24:4)
 
 
-**עפר2**| ד אפר.
+**עפר2** | ד אפר.
 
 
 ###### Variants on Bava Batra 6:24:5
@@ -7488,7 +7488,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:24:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:24:5)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 
@@ -7499,7 +7499,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:1)
 
 
-**הן1**| א ד הין.
+**הן1** | א ד הין.
 
 
 ###### Variants on Bava Batra 6:25:2
@@ -7507,7 +7507,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:2)
 
 
-**הן2**| א הין ד והין.
+**הן2** | א הין ד והין.
 
 
 ###### Variants on Bava Batra 6:25:3
@@ -7515,7 +7515,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:3)
 
 
-**יתיר**| א יתר.
+**יתיר** | א יתר.
 
 
 ###### Variants on Bava Batra 6:25:4
@@ -7523,7 +7523,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:4)
 
 
-**אפי' פיחת**| א אפילו פחת ד אפילו פחות.
+**אפי' פיחת** | א אפילו פחת ד אפילו פחות.
 
 
 ###### Variants on Bava Batra 6:25:5
@@ -7531,7 +7531,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:5)
 
 
-**ומחצה**| ד ומחצ'.
+**ומחצה** | ד ומחצ'.
 
 
 ###### Variants on Bava Batra 6:25:6
@@ -7539,7 +7539,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:6)
 
 
-**לכור**| א ח'.
+**לכור** | א ח'.
 
 
 ###### Variants on Bava Batra 6:25:7
@@ -7547,7 +7547,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:7)
 
 
-**פחות מיכן**| ד פחו' מכן.
+**פחות מיכן** | ד פחו' מכן.
 
 
 ###### Variants on Bava Batra 6:25:8
@@ -7555,7 +7555,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:8)
 
 
-**או - כן**| א ח'.
+**או - כן** | א ח'.
 
 
 ###### Variants on Bava Batra 6:25:9
@@ -7563,7 +7563,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:9)
 
 
-**יתר**| ד יתיר.
+**יתר** | ד יתיר.
 
 
 ###### Variants on Bava Batra 6:25:10
@@ -7571,7 +7571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:10)
 
 
-**מה הוא**| א ד מהו.
+**מה הוא** | א ד מהו.
 
 
 ###### Variants on Bava Batra 6:25:11
@@ -7579,7 +7579,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:11)
 
 
-**הימנו**| ד המעות.
+**הימנו** | ד המעות.
 
 
 ###### Variants on Bava Batra 6:25:12
@@ -7587,7 +7587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:25:12)
 
 
-**בית - קרקע**| א ד ח'.
+**בית - קרקע** | א ד ח'.
 
 
 
@@ -7598,7 +7598,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:26:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:26:1)
 
 
-**אפלו**| א אפילו ד אפי'.
+**אפלו** | א אפילו ד אפי'.
 
 
 ###### Variants on Bava Batra 6:26:2
@@ -7606,7 +7606,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:26:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:26:2)
 
 
-**פחות**| א פחת ד פחו'.
+**פחות** | א פחת ד פחו'.
 
 
 ###### Variants on Bava Batra 6:26:3
@@ -7614,7 +7614,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:26:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:26:3)
 
 
-**שתות2**| ד שתו'.
+**שתות2** | ד שתו'.
 
 
 ###### Variants on Bava Batra 6:26:4
@@ -7622,7 +7622,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:26:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:26:4)
 
 
-**כשום**| ד שום.
+**כשום** | ד שום.
 
 
 ###### Variants on Bava Batra 6:26:5
@@ -7630,7 +7630,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:26:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:26:5)
 
 
-**מכן**| א מיכן.
+**מכן** | א מיכן.
 
 
 ###### Variants on Bava Batra 6:26:6
@@ -7638,7 +7638,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:26:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:26:6)
 
 
-**יתר**| א יותר.
+**יתר** | א יותר.
 
 
 
@@ -7649,7 +7649,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:1)
 
 
-**האומ'**| א האומר.
+**האומ'** | א האומר.
 
 
 ###### Variants on Bava Batra 6:27:2
@@ -7657,7 +7657,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:2)
 
 
-**לחבירו**| ד לחברו.
+**לחבירו** | ד לחברו.
 
 
 ###### Variants on Bava Batra 6:27:3
@@ -7665,7 +7665,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:3)
 
 
-**שדי**| א שדה.
+**שדי** | א שדה.
 
 
 ###### Variants on Bava Batra 6:27:4
@@ -7673,7 +7673,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:4)
 
 
-**ביניהן**| א ביניהם שדהו.
+**ביניהן** | א ביניהם שדהו.
 
 
 ###### Variants on Bava Batra 6:27:5
@@ -7681,7 +7681,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:5)
 
 
-**שדה**| א שדהו.
+**שדה** | א שדהו.
 
 
 ###### Variants on Bava Batra 6:27:6
@@ -7689,7 +7689,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:6)
 
 
-**ובית**| א בית.
+**ובית** | א בית.
 
 
 ###### Variants on Bava Batra 6:27:7
@@ -7697,7 +7697,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:7)
 
 
-**או' - שדי**| א לזה אמר חצי שדה ד אמ' לזה חצי שדי.
+**או' - שדי** | א לזה אמר חצי שדה ד אמ' לזה חצי שדי.
 
 
 ###### Variants on Bava Batra 6:27:8
@@ -7705,7 +7705,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:8)
 
 
-**או'**| א ד אמר.
+**או'** | א ד אמר.
 
 
 ###### Variants on Bava Batra 6:27:9
@@ -7713,7 +7713,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:9)
 
 
-**ובית**| א [שדה] בית ד [שדי] ובית.
+**ובית** | א [שדה] בית ד [שדי] ובית.
 
 
 ###### Variants on Bava Batra 6:27:10
@@ -7721,7 +7721,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:10)
 
 
-**ביניהן**| א ביניהם.
+**ביניהן** | א ביניהם.
 
 
 ###### Variants on Bava Batra 6:27:11
@@ -7729,7 +7729,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:27:11)
 
 
-**שדהו2**| ד שדה.
+**שדהו2** | ד שדה.
 
 
 
@@ -7740,7 +7740,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:28:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:28:1)
 
 
-**אמ' (ב"פ)**| א ד אמר.
+**אמ' (ב"פ)** | א ד אמר.
 
 
 ###### Variants on Bava Batra 6:28:2
@@ -7748,7 +7748,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:28:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:28:2)
 
 
-**ביניהן**| א ביניהם.
+**ביניהן** | א ביניהם.
 
 
 ###### Variants on Bava Batra 6:28:3
@@ -7756,7 +7756,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:28:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:28:3)
 
 
-**אני**| ד ח'.
+**אני** | ד ח'.
 
 
 ###### Variants on Bava Batra 6:28:4
@@ -7764,7 +7764,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:28:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:28:4)
 
 
-**נותן לו**| כ"ה בא ד. ב ח' והושלם בגליון.
+**נותן לו** | כ"ה בא ד. ב ח' והושלם בגליון.
 
 
 ###### Variants on Bava Batra 6:28:5
@@ -7772,7 +7772,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:28:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/6:28:5)
 
 
-**אני מוכר**| א ד ח'.
+**אני מוכר** | א ד ח'.
 
 
 
@@ -7786,7 +7786,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:1)
 
 
-**מחבירו**| ד מחברו.
+**מחבירו** | ד מחברו.
 
 
 ###### Variants on Bava Batra 7:1:2
@@ -7794,7 +7794,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:2)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Bava Batra 7:1:3
@@ -7802,7 +7802,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:3)
 
 
-**ונחלה**| כ"ה בא ד. ב תחילה.
+**ונחלה** | כ"ה בא ד. ב תחילה.
 
 
 ###### Variants on Bava Batra 7:1:4
@@ -7810,7 +7810,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:4)
 
 
-**משמשת**| א ממשמשת.
+**משמשת** | א ממשמשת.
 
 
 ###### Variants on Bava Batra 7:1:5
@@ -7818,7 +7818,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:5)
 
 
-**והולכת**| א ח'.
+**והולכת** | א ח'.
 
 
 ###### Variants on Bava Batra 7:1:6
@@ -7826,7 +7826,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:6)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Bava Batra 7:1:7
@@ -7834,7 +7834,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:7)
 
 
-**בן האחין**| א והאחין ד האחין.
+**בן האחין** | א והאחין ד האחין.
 
 
 ###### Variants on Bava Batra 7:1:8
@@ -7842,7 +7842,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:8)
 
 
-**והאחיות**| ד והאחות.
+**והאחיות** | ד והאחות.
 
 
 ###### Variants on Bava Batra 7:1:9
@@ -7850,7 +7850,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:9)
 
 
-**ומנחילין**| ד ומנחילי'.
+**ומנחילין** | ד ומנחילי'.
 
 
 ###### Variants on Bava Batra 7:1:10
@@ -7858,7 +7858,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:10)
 
 
-**הבאו**| א ד הבא.
+**הבאו** | א ד הבא.
 
 
 ###### Variants on Bava Batra 7:1:11
@@ -7866,7 +7866,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:11)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Bava Batra 7:1:12
@@ -7874,7 +7874,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:12)
 
 
-**אפי'**| א אף על פי ד אפילו.
+**אפי'** | א אף על פי ד אפילו.
 
 
 ###### Variants on Bava Batra 7:1:13
@@ -7882,7 +7882,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:13)
 
 
-**חזר**| א שחזר.
+**חזר** | א שחזר.
 
 
 ###### Variants on Bava Batra 7:1:14
@@ -7890,7 +7890,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:1:14)
 
 
-**כל**| א וכל.
+**כל** | א וכל.
 
 
 
@@ -7901,7 +7901,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:2:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:2:1)
 
 
-**חיה לומר**| ד חייה לומ'.
+**חיה לומר** | ד חייה לומ'.
 
 
 ###### Variants on Bava Batra 7:2:2
@@ -7909,7 +7909,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:2:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:2:2)
 
 
-**ראשון**| א ראשונה.
+**ראשון** | א ראשונה.
 
 
 ###### Variants on Bava Batra 7:2:3
@@ -7917,7 +7917,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:2:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:2:3)
 
 
-**יש**| א [אם] יש.
+**יש** | א [אם] יש.
 
 
 ###### Variants on Bava Batra 7:2:4
@@ -7925,7 +7925,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:2:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:2:4)
 
 
-**אינה**| ד [הרי זה] אינה.
+**אינה** | ד [הרי זה] אינה.
 
 
 ###### Variants on Bava Batra 7:2:5
@@ -7933,7 +7933,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:2:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:2:5)
 
 
-**לעזר**| א ד אלעזר.
+**לעזר** | א ד אלעזר.
 
 
 ###### Variants on Bava Batra 7:2:6
@@ -7941,7 +7941,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:2:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:2:6)
 
 
-**או'**| א אומ'.
+**או'** | א אומ'.
 
 
 ###### Variants on Bava Batra 7:2:7
@@ -7949,7 +7949,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:2:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:2:7)
 
 
-**עמדה**| א ד עומדה.
+**עמדה** | א ד עומדה.
 
 
 ###### Variants on Bava Batra 7:2:8
@@ -7957,7 +7957,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:2:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:2:8)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 
@@ -7968,7 +7968,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:1)
 
 
-**מתנה**| ד מיתה.
+**מתנה** | ד מיתה.
 
 
 ###### Variants on Bava Batra 7:3:2
@@ -7976,7 +7976,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:2)
 
 
-**אמ'**| א א' ד אמר.
+**אמ'** | א א' ד אמר.
 
 
 ###### Variants on Bava Batra 7:3:3
@@ -7984,7 +7984,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:3)
 
 
-**היו**| ד ח'.
+**היו** | ד ח'.
 
 
 ###### Variants on Bava Batra 7:3:4
@@ -7992,7 +7992,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:4)
 
 
-**אמ'**| א א' ד אמר.
+**אמ'** | א א' ד אמר.
 
 
 ###### Variants on Bava Batra 7:3:5
@@ -8000,7 +8000,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:5)
 
 
-**נאמן**| ד אינו נאמן.
+**נאמן** | ד אינו נאמן.
 
 
 ###### Variants on Bava Batra 7:3:6
@@ -8008,7 +8008,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:6)
 
 
-**היו - נאמן**| א ח'.
+**היו - נאמן** | א ח'.
 
 
 ###### Variants on Bava Batra 7:3:7
@@ -8016,7 +8016,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:7)
 
 
-**אמ' (ב"פ)**| ד אמר.
+**אמ' (ב"פ)** | ד אמר.
 
 
 ###### Variants on Bava Batra 7:3:8
@@ -8024,7 +8024,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:8)
 
 
-**מוחזקין**| ד מחזיקין.
+**מוחזקין** | ד מחזיקין.
 
 
 ###### Variants on Bava Batra 7:3:9
@@ -8032,7 +8032,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:9)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Bava Batra 7:3:10
@@ -8040,7 +8040,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:10)
 
 
-**בני**| ד בנו.
+**בני** | ד בנו.
 
 
 ###### Variants on Bava Batra 7:3:11
@@ -8048,7 +8048,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:11)
 
 
-**שאין**| א [היו מוחזקין בו] שאינו.
+**שאין** | א [היו מוחזקין בו] שאינו.
 
 
 ###### Variants on Bava Batra 7:3:12
@@ -8056,7 +8056,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:12)
 
 
-**אמ'**| א א' ד אמר.
+**אמ'** | א א' ד אמר.
 
 
 ###### Variants on Bava Batra 7:3:13
@@ -8064,7 +8064,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:13)
 
 
-**בנו**| א ד בני.
+**בנו** | א ד בני.
 
 
 ###### Variants on Bava Batra 7:3:14
@@ -8072,7 +8072,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:14)
 
 
-**אמ'**| א א' ד אמר.
+**אמ'** | א א' ד אמר.
 
 
 ###### Variants on Bava Batra 7:3:15
@@ -8080,7 +8080,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:15)
 
 
-**אחי**| א אחיו.
+**אחי** | א אחיו.
 
 
 ###### Variants on Bava Batra 7:3:16
@@ -8088,7 +8088,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:16)
 
 
-**אינו**| א ח'.
+**אינו** | א ח'.
 
 
 ###### Variants on Bava Batra 7:3:17
@@ -8096,7 +8096,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:17)
 
 
-**שהוא - נאמן2**| א ד ח'.
+**שהוא - נאמן2** | א ד ח'.
 
 
 ###### Variants on Bava Batra 7:3:18
@@ -8104,7 +8104,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:18)
 
 
-**היו - נאמן**| ד ח'.
+**היו - נאמן** | ד ח'.
 
 
 ###### Variants on Bava Batra 7:3:19
@@ -8112,7 +8112,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:19)
 
 
-**בנו**| א אחיו.
+**בנו** | א אחיו.
 
 
 ###### Variants on Bava Batra 7:3:20
@@ -8120,7 +8120,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:20](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:20)
 
 
-**אמ' עבדו**| א א' עבדי.
+**אמ' עבדו** | א א' עבדי.
 
 
 ###### Variants on Bava Batra 7:3:21
@@ -8128,7 +8128,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:21](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:21)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Bava Batra 7:3:22
@@ -8136,7 +8136,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:22](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:22)
 
 
-**שהוא**| א ד [היו מוחזקין בו] שהוא.
+**שהוא** | א ד [היו מוחזקין בו] שהוא.
 
 
 ###### Variants on Bava Batra 7:3:23
@@ -8144,7 +8144,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:23](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:23)
 
 
-**מיתה**| א ד מיתתו.
+**מיתה** | א ד מיתתו.
 
 
 ###### Variants on Bava Batra 7:3:24
@@ -8152,7 +8152,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:24](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:24)
 
 
-**בנו**| א ד בני.
+**בנו** | א ד בני.
 
 
 ###### Variants on Bava Batra 7:3:25
@@ -8160,7 +8160,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:25](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:25)
 
 
-**נאמן**| ב נאמנת (נקוד למחיקה) נאמן.
+**נאמן** | ב נאמנת (נקוד למחיקה) נאמן.
 
 
 ###### Variants on Bava Batra 7:3:26
@@ -8168,7 +8168,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:26](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:26)
 
 
-**המוכסין**| א המוכסים.
+**המוכסין** | א המוכסים.
 
 
 ###### Variants on Bava Batra 7:3:27
@@ -8176,7 +8176,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:27](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:27)
 
 
-**ואמ' בני**| ד ואמר בנו.
+**ואמ' בני** | ד ואמר בנו.
 
 
 ###### Variants on Bava Batra 7:3:28
@@ -8184,7 +8184,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:28](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:28)
 
 
-**ואמ'**| ד ואמר.
+**ואמ'** | ד ואמר.
 
 
 ###### Variants on Bava Batra 7:3:29
@@ -8192,7 +8192,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:29](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:29)
 
 
-**הוא2**| ד הו'.
+**הוא2** | ד הו'.
 
 
 ###### Variants on Bava Batra 7:3:30
@@ -8200,7 +8200,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:30](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:3:30)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 
@@ -8211,7 +8211,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:1)
 
 
-**לאחר**| א אחר.
+**לאחר** | א אחר.
 
 
 ###### Variants on Bava Batra 7:4:2
@@ -8219,7 +8219,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:2)
 
 
-**אביהן**| א ד אביהם.
+**אביהן** | א ד אביהם.
 
 
 ###### Variants on Bava Batra 7:4:3
@@ -8227,7 +8227,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:3)
 
 
-**ר' או'**| ד רבי אומר.
+**ר' או'** | ד רבי אומר.
 
 
 ###### Variants on Bava Batra 7:4:4
@@ -8235,7 +8235,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:4)
 
 
-**אומ'**| א או'.
+**אומ'** | א או'.
 
 
 ###### Variants on Bava Batra 7:4:5
@@ -8243,7 +8243,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:5)
 
 
-**הבכור**| א ד שהבכור.
+**הבכור** | א ד שהבכור.
 
 
 ###### Variants on Bava Batra 7:4:6
@@ -8251,7 +8251,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:6)
 
 
-**לאחר**| א אחר.
+**לאחר** | א אחר.
 
 
 ###### Variants on Bava Batra 7:4:7
@@ -8259,7 +8259,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:7)
 
 
-**אביהן**| א ד אביהם.
+**אביהן** | א ד אביהם.
 
 
 ###### Variants on Bava Batra 7:4:8
@@ -8267,7 +8267,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:8)
 
 
-**בשלהן**| ד כשלהן.
+**בשלהן** | ד כשלהן.
 
 
 ###### Variants on Bava Batra 7:4:9
@@ -8275,7 +8275,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:9)
 
 
-**ומושכרת**| ד ומושכר'.
+**ומושכרת** | ד ומושכר'.
 
 
 ###### Variants on Bava Batra 7:4:10
@@ -8283,7 +8283,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:10)
 
 
-**אחרים**| ד אחרי'.
+**אחרים** | ד אחרי'.
 
 
 ###### Variants on Bava Batra 7:4:11
@@ -8291,7 +8291,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:11)
 
 
-**ואין נוטל**| א ונוטל.
+**ואין נוטל** | א ונוטל.
 
 
 ###### Variants on Bava Batra 7:4:12
@@ -8299,7 +8299,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:4:12)
 
 
-**ובלחיים ובקיבה**| ד והלחיים והקבה.
+**ובלחיים ובקיבה** | ד והלחיים והקבה.
 
 
 
@@ -8310,7 +8310,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:5:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:5:1)
 
 
-**ר' או'**| ד רבי אומר.
+**ר' או'** | ד רבי אומר.
 
 
 ###### Variants on Bava Batra 7:5:2
@@ -8318,7 +8318,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:5:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:5:2)
 
 
-**פילפלו**| א ד פלפלו.
+**פילפלו** | א ד פלפלו.
 
 
 ###### Variants on Bava Batra 7:5:3
@@ -8326,7 +8326,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:5:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:5:3)
 
 
-**יתומין**| ד יתומים.
+**יתומין** | ד יתומים.
 
 
 ###### Variants on Bava Batra 7:5:4
@@ -8334,7 +8334,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:5:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:5:4)
 
 
-**לאחר**| א אחר.
+**לאחר** | א אחר.
 
 
 ###### Variants on Bava Batra 7:5:5
@@ -8342,7 +8342,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:5:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:5:5)
 
 
-**מיתת**| ד מיתה.
+**מיתת** | ד מיתה.
 
 
 ###### Variants on Bava Batra 7:5:6
@@ -8350,7 +8350,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:5:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:5:6)
 
 
-**אביהן**| א אביהם.
+**אביהן** | א אביהם.
 
 
 ###### Variants on Bava Batra 7:5:7
@@ -8358,7 +8358,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:5:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:5:7)
 
 
-**וחכמים או'**| א וחכמ' אומ' ד וחכמים אומרים.
+**וחכמים או'** | א וחכמ' אומ' ד וחכמים אומרים.
 
 
 ###### Variants on Bava Batra 7:5:8
@@ -8366,7 +8366,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:5:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:5:8)
 
 
-**בניין**| א בינין.
+**בניין** | א בינין.
 
 
 
@@ -8377,7 +8377,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:6:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:6:1)
 
 
-**נוטל**| א [אין] נוטל.
+**נוטל** | א [אין] נוטל.
 
 
 ###### Variants on Bava Batra 7:6:2
@@ -8385,7 +8385,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:6:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:6:2)
 
 
-**ירשו**| א ד ירש.
+**ירשו** | א ד ירש.
 
 
 ###### Variants on Bava Batra 7:6:3
@@ -8393,7 +8393,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:6:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:6:3)
 
 
-**הבכור**| א ד ח'.
+**הבכור** | א ד ח'.
 
 
 ###### Variants on Bava Batra 7:6:4
@@ -8401,7 +8401,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:6:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:6:4)
 
 
-**אמ'**| א ד אמר.
+**אמ'** | א ד אמר.
 
 
 ###### Variants on Bava Batra 7:6:5
@@ -8409,7 +8409,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:6:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:6:5)
 
 
-**איפשי**| ד אפשר.
+**איפשי** | ד אפשר.
 
 
 ###### Variants on Bava Batra 7:6:6
@@ -8417,7 +8417,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:6:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:6:6)
 
 
-**שלא**| ד מלא.
+**שלא** | ד מלא.
 
 
 
@@ -8428,7 +8428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:7:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:7:1)
 
 
-**כבמוחזק**| א כבמחוזק.
+**כבמוחזק** | א כבמחוזק.
 
 
 ###### Variants on Bava Batra 7:7:2
@@ -8436,7 +8436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:7:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:7:2)
 
 
-**אביו**| א אבי אביו.
+**אביו** | א אבי אביו.
 
 
 ###### Variants on Bava Batra 7:7:3
@@ -8444,7 +8444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:7:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:7:3)
 
 
-**ואין**| א ואינו.
+**ואין** | א ואינו.
 
 
 ###### Variants on Bava Batra 7:7:4
@@ -8452,7 +8452,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:7:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:7:4)
 
 
-**שנים מנכסי**| א שנים [בחיי אבי אביו (נקוד למחיקה)] בניכסי.
+**שנים מנכסי** | א שנים [בחיי אבי אביו (נקוד למחיקה)] בניכסי.
 
 
 ###### Variants on Bava Batra 7:7:5
@@ -8460,7 +8460,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:7:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:7:5)
 
 
-**אף**| א ח'.
+**אף** | א ח'.
 
 
 ###### Variants on Bava Batra 7:7:6
@@ -8468,7 +8468,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:7:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:7:6)
 
 
-**מנכסי**| א מניכסי.
+**מנכסי** | א מניכסי.
 
 
 
@@ -8479,7 +8479,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:8:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:8:1)
 
 
-**אביהן**| א אביהם.
+**אביהן** | א אביהם.
 
 
 ###### Variants on Bava Batra 7:8:2
@@ -8487,7 +8487,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:8:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:8:2)
 
 
-**מצרים**| ד מצרי'.
+**מצרים** | ד מצרי'.
 
 
 ###### Variants on Bava Batra 7:8:3
@@ -8495,7 +8495,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:8:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:8:3)
 
 
-**ליעזר בן יעקב או'**| א אליע' או' ד אליעזר בן יעקב אומר.
+**ליעזר בן יעקב או'** | א אליע' או' ד אליעזר בן יעקב אומר.
 
 
 ###### Variants on Bava Batra 7:8:4
@@ -8503,7 +8503,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:8:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:8:4)
 
 
-**אחי**| א אבי.
+**אחי** | א אבי.
 
 
 ###### Variants on Bava Batra 7:8:5
@@ -8511,7 +8511,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:8:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:8:5)
 
 
-**לעומדים**| א ח'.
+**לעומדים** | א ח'.
 
 
 ###### Variants on Bava Batra 7:8:6
@@ -8519,7 +8519,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:8:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:8:6)
 
 
-**ירש**| א יורש.
+**ירש** | א יורש.
 
 
 ###### Variants on Bava Batra 7:8:7
@@ -8527,7 +8527,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:8:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:8:7)
 
 
-**וחזר**| ד וחזד.
+**וחזר** | ד וחזד.
 
 
 
@@ -8538,7 +8538,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:1)
 
 
-**אחין**| א אחים.
+**אחין** | א אחים.
 
 
 ###### Variants on Bava Batra 7:9:2
@@ -8546,7 +8546,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:2)
 
 
-**מיוצאי**| ד מיצאי.
+**מיוצאי** | ד מיצאי.
 
 
 ###### Variants on Bava Batra 7:9:3
@@ -8554,7 +8554,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:3)
 
 
-**מצרים**| כ"ה בא ד. ב ח' ונוסף בגליון.
+**מצרים** | כ"ה בא ד. ב ח' ונוסף בגליון.
 
 
 ###### Variants on Bava Batra 7:9:4
@@ -8562,7 +8562,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:4)
 
 
-**יש לו**| ח'.
+**יש לו** | ח'.
 
 
 ###### Variants on Bava Batra 7:9:5
@@ -8570,7 +8570,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:5)
 
 
-**יש לו**| א ח'.
+**יש לו** | א ח'.
 
 
 ###### Variants on Bava Batra 7:9:6
@@ -8578,7 +8578,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:6)
 
 
-**ולפניהם**| ד ולפניהן.
+**ולפניהם** | ד ולפניהן.
 
 
 ###### Variants on Bava Batra 7:9:7
@@ -8586,7 +8586,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:7)
 
 
-**נטלו**| א ח'.
+**נטלו** | א ח'.
 
 
 ###### Variants on Bava Batra 7:9:8
@@ -8594,7 +8594,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:8)
 
 
-**לתך2**| ד ח'.
+**לתך2** | ד ח'.
 
 
 ###### Variants on Bava Batra 7:9:9
@@ -8602,7 +8602,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:9)
 
 
-**ואחד**| ד ואחר.
+**ואחד** | ד ואחר.
 
 
 ###### Variants on Bava Batra 7:9:10
@@ -8610,7 +8610,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:10)
 
 
-**בית**| א בתוך.
+**בית** | א בתוך.
 
 
 ###### Variants on Bava Batra 7:9:11
@@ -8618,7 +8618,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:11)
 
 
-**לאבתיהם**| א לאבותיהם.
+**לאבתיהם** | א לאבותיהם.
 
 
 ###### Variants on Bava Batra 7:9:12
@@ -8626,7 +8626,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:12)
 
 
-**והורישו**| ד והרישו.
+**והורישו** | ד והרישו.
 
 
 ###### Variants on Bava Batra 7:9:13
@@ -8634,7 +8634,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:13)
 
 
-**הבנים**| ד הבני'.
+**הבנים** | ד הבני'.
 
 
 ###### Variants on Bava Batra 7:9:14
@@ -8642,7 +8642,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:14)
 
 
-**לעזר אומ'**| א אלע' אומ' ד אלעזר או'.
+**לעזר אומ'** | א אלע' אומ' ד אלעזר או'.
 
 
 ###### Variants on Bava Batra 7:9:15
@@ -8650,7 +8650,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:15)
 
 
-**נתחלקה**| ד נתחלק'.
+**נתחלקה** | ד נתחלק'.
 
 
 ###### Variants on Bava Batra 7:9:16
@@ -8658,7 +8658,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:16)
 
 
-**מן היוצאין**| א מיוצאי.
+**מן היוצאין** | א מיוצאי.
 
 
 ###### Variants on Bava Batra 7:9:17
@@ -8666,7 +8666,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:17)
 
 
-**ממצרים**| א מצרים ד ממצרי'.
+**ממצרים** | א מצרים ד ממצרי'.
 
 
 ###### Variants on Bava Batra 7:9:18
@@ -8674,7 +8674,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:18)
 
 
-**ומן - מן**| א נוטל חלק אחד בערבות מואב.
+**ומן - מן** | א נוטל חלק אחד בערבות מואב.
 
 
 ###### Variants on Bava Batra 7:9:19
@@ -8682,7 +8682,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:19)
 
 
-**ומן - מואב**| ד העומדי' בערבו'.
+**ומן - מואב** | ד העומדי' בערבו'.
 
 
 ###### Variants on Bava Batra 7:9:20
@@ -8690,7 +8690,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:20](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:20)
 
 
-**נוטל**| ד [הוא] נוטל.
+**נוטל** | ד [הוא] נוטל.
 
 
 ###### Variants on Bava Batra 7:9:21
@@ -8698,7 +8698,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:21](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:21)
 
 
-**חלקין**| ד חלקי'.
+**חלקין** | ד חלקי'.
 
 
 ###### Variants on Bava Batra 7:9:22
@@ -8706,7 +8706,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:22](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:22)
 
 
-**מיוצאי מצרים**| ד כיוצאי מצרי'.
+**מיוצאי מצרים** | ד כיוצאי מצרי'.
 
 
 ###### Variants on Bava Batra 7:9:23
@@ -8714,7 +8714,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:23](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:23)
 
 
-**העומדין בערבות**| א העומדים בערבות ד העומדי' בערבו'.
+**העומדין בערבות** | א העומדים בערבות ד העומדי' בערבו'.
 
 
 ###### Variants on Bava Batra 7:9:24
@@ -8722,7 +8722,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:24](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:24)
 
 
-**ולא מיוצאי מצרים**| א ולא [היה] מיוצאי מצרים ד [מהעומדי' בערבו' מואב] ולא מיוצאי מצרים.
+**ולא מיוצאי מצרים** | א ולא [היה] מיוצאי מצרים ד [מהעומדי' בערבו' מואב] ולא מיוצאי מצרים.
 
 
 ###### Variants on Bava Batra 7:9:25
@@ -8730,7 +8730,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:25](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:25)
 
 
-**המתלוננים**| ד המתאוננים.
+**המתלוננים** | ד המתאוננים.
 
 
 ###### Variants on Bava Batra 7:9:26
@@ -8738,7 +8738,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:26](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:26)
 
 
-**חלק בארץ**| ד בארץ חלק.
+**חלק בארץ** | ד בארץ חלק.
 
 
 ###### Variants on Bava Batra 7:9:27
@@ -8746,7 +8746,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:27](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:27)
 
 
-**אבותיהן**| א ד אבותיהם.
+**אבותיהן** | א ד אבותיהם.
 
 
 ###### Variants on Bava Batra 7:9:28
@@ -8754,7 +8754,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:28](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:28)
 
 
-**אמות**| ד אבות.
+**אמות** | ד אבות.
 
 
 ###### Variants on Bava Batra 7:9:29
@@ -8762,7 +8762,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:29](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:29)
 
 
-**אמותיהן**| א אימותיהן ד ח'.
+**אמותיהן** | א אימותיהן ד ח'.
 
 
 ###### Variants on Bava Batra 7:9:30
@@ -8770,7 +8770,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:30](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:30)
 
 
-**שמעון בן לעזר או'**| א שמע' בן אלע' אומ' ד שמעון בן אלעזר אומר.
+**שמעון בן לעזר או'** | א שמע' בן אלע' אומ' ד שמעון בן אלעזר אומר.
 
 
 ###### Variants on Bava Batra 7:9:31
@@ -8778,7 +8778,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:31](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:31)
 
 
-**חלקים**| ד חלקין.
+**חלקים** | ד חלקין.
 
 
 ###### Variants on Bava Batra 7:9:32
@@ -8786,7 +8786,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:32](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:32)
 
 
-**שהן**| א שהיו.
+**שהן** | א שהיו.
 
 
 ###### Variants on Bava Batra 7:9:33
@@ -8794,7 +8794,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:33](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:9:33)
 
 
-**חלקן**| א חלקם.
+**חלקן** | א חלקם.
 
 
 
@@ -8805,7 +8805,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:1)
 
 
-**וחלק של מרגלים**| א מרגלים חלקם ד ח'.
+**וחלק של מרגלים** | א מרגלים חלקם ד ח'.
 
 
 ###### Variants on Bava Batra 7:10:2
@@ -8813,7 +8813,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:2)
 
 
-**המלוננים**| א המתלוננים ד המתאננים.
+**המלוננים** | א המתלוננים ד המתאננים.
 
 
 ###### Variants on Bava Batra 7:10:3
@@ -8821,7 +8821,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:3)
 
 
-**נפל לאמצע**| א נפלו באמצע.
+**נפל לאמצע** | א נפלו באמצע.
 
 
 ###### Variants on Bava Batra 7:10:4
@@ -8829,7 +8829,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:4)
 
 
-**והבנים**| ד והבני'.
+**והבנים** | ד והבני'.
 
 
 ###### Variants on Bava Batra 7:10:5
@@ -8837,7 +8837,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:5)
 
 
-**את הבת בנכסי**| א לבת בניכסי.
+**את הבת בנכסי** | א לבת בניכסי.
 
 
 ###### Variants on Bava Batra 7:10:6
@@ -8845,7 +8845,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:6)
 
 
-**קודם הבן**| א הבן קודם.
+**קודם הבן** | א הבן קודם.
 
 
 ###### Variants on Bava Batra 7:10:7
@@ -8853,7 +8853,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:7)
 
 
-**הבת**| ד ח'.
+**הבת** | ד ח'.
 
 
 ###### Variants on Bava Batra 7:10:8
@@ -8861,7 +8861,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:8)
 
 
-**או' משם**| א אומ' משום ד אמר משם.
+**או' משם** | א אומ' משום ד אמר משם.
 
 
 ###### Variants on Bava Batra 7:10:9
@@ -8869,7 +8869,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:9)
 
 
-**יהודה**| ד יהוד'.
+**יהודה** | ד יהוד'.
 
 
 ###### Variants on Bava Batra 7:10:10
@@ -8877,7 +8877,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:10)
 
 
-**איבוס**| א עכו ד איכוס.
+**איבוס** | א עכו ד איכוס.
 
 
 ###### Variants on Bava Batra 7:10:11
@@ -8885,7 +8885,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:11)
 
 
-**או' משום**| א אומ' משום ד אומר משם.
+**או' משום** | א אומ' משום ד אומר משם.
 
 
 ###### Variants on Bava Batra 7:10:12
@@ -8893,7 +8893,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:10:12)
 
 
-**הבת**| ד האב.
+**הבת** | ד האב.
 
 
 
@@ -8904,7 +8904,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:11:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:11:1)
 
 
-**האו'**| א האומ' ד האומר.
+**האו'** | א האומ' ד האומר.
 
 
 ###### Variants on Bava Batra 7:11:2
@@ -8912,7 +8912,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:11:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:11:2)
 
 
-**בני נכסיי**| א בניי נכסיי [בשוה] ד בני נכסי.
+**בני נכסיי** | א בניי נכסיי [בשוה] ד בני נכסי.
 
 
 
@@ -8923,7 +8923,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:12:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:12:1)
 
 
-**האומ'**| א האו' ד האומר.
+**האומ'** | א האו' ד האומר.
 
 
 ###### Variants on Bava Batra 7:12:2
@@ -8931,7 +8931,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:12:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:12:2)
 
 
-**לפלני**| א לפל' ד לפלוני.
+**לפלני** | א לפל' ד לפלוני.
 
 
 ###### Variants on Bava Batra 7:12:3
@@ -8939,7 +8939,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:12:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:12:3)
 
 
-**כראוי**| א בראוי ד בְרַאוי.
+**כראוי** | א בראוי ד בְרַאוי.
 
 
 ###### Variants on Bava Batra 7:12:4
@@ -8947,7 +8947,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:12:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:12:4)
 
 
-**נוטל**| א נוטלן ב ונוטל (הוי"ו נקודה למחיקה).
+**נוטל** | א נוטלן ב ונוטל (הוי"ו נקודה למחיקה).
 
 
 ###### Variants on Bava Batra 7:12:5
@@ -8955,7 +8955,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:12:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:12:5)
 
 
-**בבכורתו**| ד בבכרותו.
+**בבכורתו** | ד בבכרותו.
 
 
 ###### Variants on Bava Batra 7:12:6
@@ -8963,7 +8963,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:12:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:12:6)
 
 
-**ידו**| א וידו.
+**ידו** | א וידו.
 
 
 ###### Variants on Bava Batra 7:12:7
@@ -8971,7 +8971,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:12:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:12:7)
 
 
-**העליונה**| ד העליונ'.
+**העליונה** | ד העליונ'.
 
 
 ###### Variants on Bava Batra 7:12:8
@@ -8979,7 +8979,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:12:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:12:8)
 
 
-**רצה נוטלן ורצה**| א רצה נוטלן רצה ד רוצה נוטל ורוצה.
+**רצה נוטלן ורצה** | א רצה נוטלן רצה ד רוצה נוטל ורוצה.
 
 
 
@@ -8990,7 +8990,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:1)
 
 
-**האומ'**| א ד האומר.
+**האומ'** | א ד האומר.
 
 
 ###### Variants on Bava Batra 7:13:2
@@ -8998,7 +8998,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:2)
 
 
-**פלנית לפלני'**| א פלונית לפלנית ד פלונית לפלונית.
+**פלנית לפלני'** | א פלונית לפלנית ד פלונית לפלונית.
 
 
 ###### Variants on Bava Batra 7:13:3
@@ -9006,7 +9006,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:3)
 
 
-**בראוי**| א בְראוי ד כראוי.
+**בראוי** | א בְראוי ד כראוי.
 
 
 ###### Variants on Bava Batra 7:13:4
@@ -9014,7 +9014,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:4)
 
 
-**נוטלתה**| ד נוטלת.
+**נוטלתה** | ד נוטלת.
 
 
 ###### Variants on Bava Batra 7:13:5
@@ -9022,7 +9022,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:5)
 
 
-**בכתובתה**| א ח' ד בכתובת'.
+**בכתובתה** | א ח' ד בכתובת'.
 
 
 ###### Variants on Bava Batra 7:13:6
@@ -9030,7 +9030,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:6)
 
 
-**ידה**| א וידה.
+**ידה** | א וידה.
 
 
 ###### Variants on Bava Batra 7:13:7
@@ -9038,7 +9038,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:7)
 
 
-**העליונה**| ד העליונ'.
+**העליונה** | ד העליונ'.
 
 
 ###### Variants on Bava Batra 7:13:8
@@ -9046,7 +9046,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:8)
 
 
-**רוצה נוטלתה**| רצת נוטלתה ד רוצ' נוטלת.
+**רוצה נוטלתה** | רצת נוטלתה ד רוצ' נוטלת.
 
 
 ###### Variants on Bava Batra 7:13:9
@@ -9054,7 +9054,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:13:9)
 
 
-**רוצה2**| א רצת.
+**רוצה2** | א רצת.
 
 
 
@@ -9065,7 +9065,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:1)
 
 
-**האומר**| א האומ'.
+**האומר** | א האומ'.
 
 
 ###### Variants on Bava Batra 7:14:2
@@ -9073,7 +9073,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:2)
 
 
-**דינר**| א ח'.
+**דינר** | א ח'.
 
 
 ###### Variants on Bava Batra 7:14:3
@@ -9081,7 +9081,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:3)
 
 
-**לפל'**| ד לפלוני.
+**לפל'** | ד לפלוני.
 
 
 ###### Variants on Bava Batra 7:14:4
@@ -9089,7 +9089,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:4)
 
 
-**חובי**| א חוׁבִי.
+**חובי** | א חוׁבִי.
 
 
 ###### Variants on Bava Batra 7:14:5
@@ -9097,7 +9097,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:5)
 
 
-**בחובו**| א ח'.
+**בחובו** | א ח'.
 
 
 ###### Variants on Bava Batra 7:14:6
@@ -9105,7 +9105,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:6)
 
 
-**לו**| א ח' ד כראוי לו.
+**לו** | א ח' ד כראוי לו.
 
 
 ###### Variants on Bava Batra 7:14:7
@@ -9113,7 +9113,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:7)
 
 
-**נוטלו**| א נוטלן.
+**נוטלו** | א נוטלן.
 
 
 ###### Variants on Bava Batra 7:14:8
@@ -9121,7 +9121,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:8)
 
 
-**עוד מאתים דינר**| א חוב מאתים דינר (נקוד למחיקה) חוׁבוׁ.
+**עוד מאתים דינר** | א חוב מאתים דינר (נקוד למחיקה) חוׁבוׁ.
 
 
 ###### Variants on Bava Batra 7:14:9
@@ -9129,7 +9129,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:9)
 
 
-**בחובו**| ד בחובו [בחובו].
+**בחובו** | ד בחובו [בחובו].
 
 
 ###### Variants on Bava Batra 7:14:10
@@ -9137,7 +9137,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:14:10)
 
 
-**חובו**| ד בחובו.
+**חובו** | ד בחובו.
 
 
 
@@ -9148,7 +9148,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:15:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:15:1)
 
 
-**עשויה הפותיקי**| א הפ (ונמחק) ועשויה הפותיקי ד עשויה אפותיקי.
+**עשויה הפותיקי** | א הפ (ונמחק) ועשויה הפותיקי ד עשויה אפותיקי.
 
 
 ###### Variants on Bava Batra 7:15:2
@@ -9156,7 +9156,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:15:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:15:2)
 
 
-**בכתובתה**| א בכתובת'.
+**בכתובתה** | א בכתובת'.
 
 
 ###### Variants on Bava Batra 7:15:3
@@ -9164,7 +9164,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:15:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:15:3)
 
 
-**ואמ'**| א אמ' ד ואמר.
+**ואמ'** | א אמ' ד ואמר.
 
 
 ###### Variants on Bava Batra 7:15:4
@@ -9172,7 +9172,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:15:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:15:4)
 
 
-**פלנית**| כ"ה בא. ב פלנית (התי"ו נוקדה למחיקה) ד פלונית.
+**פלנית** | כ"ה בא. ב פלנית (התי"ו נוקדה למחיקה) ד פלונית.
 
 
 ###### Variants on Bava Batra 7:15:5
@@ -9180,7 +9180,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:15:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:15:5)
 
 
-**לפל'**| א ד לפלנית.
+**לפל'** | א ד לפלנית.
 
 
 ###### Variants on Bava Batra 7:15:6
@@ -9188,7 +9188,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:15:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:15:6)
 
 
-**בכתובתה**| בכתובת'.
+**בכתובתה** | בכתובת'.
 
 
 ###### Variants on Bava Batra 7:15:7
@@ -9196,7 +9196,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:15:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:15:7)
 
 
-**ולפ'**| א ולפלוני א ולפלני.
+**ולפ'** | א ולפלוני א ולפלני.
 
 
 ###### Variants on Bava Batra 7:15:8
@@ -9204,7 +9204,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:15:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:15:8)
 
 
-**נתקבלו**| א ד נתקבלו [שלהן].
+**נתקבלו** | א ד נתקבלו [שלהן].
 
 
 
@@ -9215,7 +9215,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:16:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:16:1)
 
 
-**האומ'**| א האו' ד האומר.
+**האומ'** | א האו' ד האומר.
 
 
 ###### Variants on Bava Batra 7:16:2
@@ -9223,7 +9223,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:16:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:16:2)
 
 
-**לפל' בנכסי**| א לפל' בנכסיי ד ח'.
+**לפל' בנכסי** | א לפל' בנכסיי ד ח'.
 
 
 ###### Variants on Bava Batra 7:16:3
@@ -9231,7 +9231,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:16:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:16:3)
 
 
-**יירש**| ד ירש.
+**יירש** | ד ירש.
 
 
 ###### Variants on Bava Batra 7:16:4
@@ -9239,7 +9239,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:16:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:16:4)
 
 
-**האומ' יירשני פל'**| א האו' יירשני פלוני ד האומר יורישנו פלני.
+**האומ' יירשני פל'** | א האו' יירשני פלוני ד האומר יורישנו פלני.
 
 
 ###### Variants on Bava Batra 7:16:5
@@ -9247,7 +9247,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:16:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:16:5)
 
 
-**אמ'**| א א' ד אמר.
+**אמ'** | א א' ד אמר.
 
 
 ###### Variants on Bava Batra 7:16:6
@@ -9255,7 +9255,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:16:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:16:6)
 
 
-**נכסיי לפל'**| א נכסיי לפלוני ד נכסי לפלני.
+**נכסיי לפל'** | א נכסיי לפלוני ד נכסי לפלני.
 
 
 
@@ -9266,7 +9266,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:17:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:17:1)
 
 
-**מכן ומכן**| א מיכן ומיכן ד מכאן ומכאן.
+**מכן ומכן** | א מיכן ומיכן ד מכאן ומכאן.
 
 
 ###### Variants on Bava Batra 7:17:2
@@ -9274,7 +9274,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:17:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:17:2)
 
 
-**ומתנה**| ד מתנה.
+**ומתנה** | ד מתנה.
 
 
 ###### Variants on Bava Batra 7:17:3
@@ -9282,7 +9282,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:17:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:17:3)
 
 
-**שום**| א שם.
+**שום** | א שם.
 
 
 
@@ -9293,7 +9293,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:18:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:18:1)
 
 
-**ברוקה**| א ברוקא.
+**ברוקה** | א ברוקא.
 
 
 ###### Variants on Bava Batra 7:18:2
@@ -9301,7 +9301,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:18:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:18:2)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Bava Batra 7:18:3
@@ -9309,7 +9309,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:18:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:18:3)
 
 
-**לו (ב"פ)**| א ח'.
+**לו (ב"פ)** | א ח'.
 
 
 ###### Variants on Bava Batra 7:18:4
@@ -9317,7 +9317,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:18:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:18:4)
 
 
-**דבריו**| ד [אין] דבריו.
+**דבריו** | ד [אין] דבריו.
 
 
 ###### Variants on Bava Batra 7:18:5
@@ -9325,7 +9325,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:18:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:18:5)
 
 
-**אמ'**| א ד אמר.
+**אמ'** | א ד אמר.
 
 
 ###### Variants on Bava Batra 7:18:6
@@ -9333,7 +9333,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:18:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:18:6)
 
 
-**הבנים**| ד הבני'.
+**הבנים** | ד הבני'.
 
 
 ###### Variants on Bava Batra 7:18:7
@@ -9341,7 +9341,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:18:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:18:7)
 
 
-**הבנות**| ד הבנו'.
+**הבנות** | ד הבנו'.
 
 
 ###### Variants on Bava Batra 7:18:8
@@ -9349,7 +9349,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:18:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/7:18:8)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 
@@ -9363,7 +9363,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:1)
 
 
-**לאחד**| ד לאחר.
+**לאחד** | ד לאחר.
 
 
 ###### Variants on Bava Batra 8:1:2
@@ -9371,7 +9371,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:2)
 
 
-**בהן**| א בהם.
+**בהן** | א בהם.
 
 
 ###### Variants on Bava Batra 8:1:3
@@ -9379,7 +9379,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:3)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Bava Batra 8:1:4
@@ -9387,7 +9387,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:4)
 
 
-**שאמ'**| ד שאמר.
+**שאמ'** | ד שאמר.
 
 
 ###### Variants on Bava Batra 8:1:5
@@ -9395,7 +9395,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:5)
 
 
-**איפשי בהן**| א איפשי בהם ד אפשי בהן.
+**איפשי בהן** | א איפשי בהם ד אפשי בהן.
 
 
 ###### Variants on Bava Batra 8:1:6
@@ -9403,7 +9403,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:6)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Bava Batra 8:1:7
@@ -9411,7 +9411,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:7)
 
 
-**בתרומה**| ד בתרומ'.
+**בתרומה** | ד בתרומ'.
 
 
 ###### Variants on Bava Batra 8:1:8
@@ -9419,7 +9419,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:8)
 
 
-**שמעון בן גמליאל**| א שמע' בן גמל'.
+**שמעון בן גמליאל** | א שמע' בן גמל'.
 
 
 ###### Variants on Bava Batra 8:1:9
@@ -9427,7 +9427,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:9)
 
 
-**אומ'**| א או' ד אומר.
+**אומ'** | א או' ד אומר.
 
 
 ###### Variants on Bava Batra 8:1:10
@@ -9435,7 +9435,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:10)
 
 
-**כיון שאמ'**| ד כהן שאמר.
+**כיון שאמ'** | ד כהן שאמר.
 
 
 ###### Variants on Bava Batra 8:1:11
@@ -9443,7 +9443,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:1:11)
 
 
-**בהן היורשין**| א בהם יורשין.
+**בהן היורשין** | א בהם יורשין.
 
 
 
@@ -9454,7 +9454,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:2:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:2:1)
 
 
-**ובין**| א בין.
+**ובין** | א בין.
 
 
 ###### Variants on Bava Batra 8:2:2
@@ -9462,7 +9462,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:2:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:2:2)
 
 
-**להן בערכים**| א להם בערכאים ד להם בערבים.
+**להן בערכים** | א להם בערכאים ד להם בערבים.
 
 
 ###### Variants on Bava Batra 8:2:3
@@ -9470,7 +9470,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:2:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:2:3)
 
 
-**זכת להן הערכיים**| א זכה להם הערכיים ד זכתה להן הערבים.
+**זכת להן הערכיים** | א זכה להם הערכיים ד זכתה להן הערבים.
 
 
 
@@ -9481,7 +9481,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:3:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:3:1)
 
 
-**מהן ובין**| א מהם בין.
+**מהן ובין** | א מהם בין.
 
 
 ###### Variants on Bava Batra 8:3:2
@@ -9489,7 +9489,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:3:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:3:2)
 
 
-**להן1 - הערכיים**| א להם בערכאין זכה להם הערכיין.
+**להן1 - הערכיים** | א להם בערכאין זכה להם הערכיין.
 
 
 ###### Variants on Bava Batra 8:3:3
@@ -9497,7 +9497,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:3:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:3:3)
 
 
-**זכת**| ד זכתה.
+**זכת** | ד זכתה.
 
 
 
@@ -9508,7 +9508,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:1)
 
 
-**האומ' תנו נכסיי לפל'**| א האומ' שדה פלונ' לפל' ד האומר תנו שדה לפלני.
+**האומ' תנו נכסיי לפל'** | א האומ' שדה פלונ' לפל' ד האומר תנו שדה לפלני.
 
 
 ###### Variants on Bava Batra 8:4:2
@@ -9516,7 +9516,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:2)
 
 
-**פל' לפל'**| ד פלני לפלני.
+**פל' לפל'** | ד פלני לפלני.
 
 
 ###### Variants on Bava Batra 8:4:3
@@ -9524,7 +9524,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:3)
 
 
-**ואם2 - לפלני**| א ד ח'.
+**ואם2 - לפלני** | א ד ח'.
 
 
 ###### Variants on Bava Batra 8:4:4
@@ -9532,7 +9532,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:4)
 
 
-**[מת2]**| ב ח' (והושלם עפ"י ספר ההשלמה ועוד, ראה בפירוש הארוך).
+**[מת2]** | ב ח' (והושלם עפ"י ספר ההשלמה ועוד, ראה בפירוש הארוך).
 
 
 ###### Variants on Bava Batra 8:4:5
@@ -9540,7 +9540,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:5)
 
 
-**הראשון אוכל פירות**| ד ח'.
+**הראשון אוכל פירות** | ד ח'.
 
 
 ###### Variants on Bava Batra 8:4:6
@@ -9548,7 +9548,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:6)
 
 
-**לשיני**| ד לשני.
+**לשיני** | ד לשני.
 
 
 ###### Variants on Bava Batra 8:4:7
@@ -9556,7 +9556,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:7)
 
 
-**השיני - לשלישי**| כ"ה בא ד (בד בשינויים). ב ח'.
+**השיני - לשלישי** | כ"ה בא ד (בד בשינויים). ב ח'.
 
 
 ###### Variants on Bava Batra 8:4:8
@@ -9564,7 +9564,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:8)
 
 
-**השיני אוכל פירות**| ד השני אוכל פירו'.
+**השיני אוכל פירות** | ד השני אוכל פירו'.
 
 
 ###### Variants on Bava Batra 8:4:9
@@ -9572,7 +9572,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:9)
 
 
-**ואם מת**| ד ח'.
+**ואם מת** | ד ח'.
 
 
 ###### Variants on Bava Batra 8:4:10
@@ -9580,7 +9580,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:10)
 
 
-**השיני**| ד השני.
+**השיני** | ד השני.
 
 
 ###### Variants on Bava Batra 8:4:11
@@ -9588,7 +9588,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:11)
 
 
-**ימות**| ד מת.
+**ימות** | ד מת.
 
 
 ###### Variants on Bava Batra 8:4:12
@@ -9596,7 +9596,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:12)
 
 
-**הראשון2**| ד ח'.
+**הראשון2** | ד ח'.
 
 
 ###### Variants on Bava Batra 8:4:13
@@ -9604,7 +9604,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:13)
 
 
-**אוכל פירות**| ד אוכל פירותיו.
+**אוכל פירות** | ד אוכל פירותיו.
 
 
 ###### Variants on Bava Batra 8:4:14
@@ -9612,7 +9612,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:14)
 
 
-**מת1 - פירות**| כ"ה בא ד (בד בשינויים). ב ח'.
+**מת1 - פירות** | כ"ה בא ד (בד בשינויים). ב ח'.
 
 
 ###### Variants on Bava Batra 8:4:15
@@ -9620,7 +9620,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:15)
 
 
-**מת1**| ד ואם מת.
+**מת1** | ד ואם מת.
 
 
 ###### Variants on Bava Batra 8:4:16
@@ -9628,7 +9628,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:16)
 
 
-**השיני (ב"פ)**| ד השני.
+**השיני (ב"פ)** | ד השני.
 
 
 ###### Variants on Bava Batra 8:4:17
@@ -9636,7 +9636,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:17)
 
 
-**הנותן**| א נותן.
+**הנותן** | א נותן.
 
 
 ###### Variants on Bava Batra 8:4:18
@@ -9644,7 +9644,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:18)
 
 
-**מוכר קרקע ואוכל פירות**| א מוכר פירות ואוכל קרקע.
+**מוכר קרקע ואוכל פירות** | א מוכר פירות ואוכל קרקע.
 
 
 ###### Variants on Bava Batra 8:4:19
@@ -9652,7 +9652,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:19)
 
 
-**דברי ר'**| א דברי רבי ד ח'.
+**דברי ר'** | א דברי רבי ד ח'.
 
 
 ###### Variants on Bava Batra 8:4:20
@@ -9660,7 +9660,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:20](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:20)
 
 
-**רבן - גמליאל**| א ר' שמעון בן אלעזר.
+**רבן - גמליאל** | א ר' שמעון בן אלעזר.
 
 
 ###### Variants on Bava Batra 8:4:21
@@ -9668,7 +9668,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:21](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:21)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Bava Batra 8:4:22
@@ -9676,7 +9676,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:22](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:4:22)
 
 
-**אכילת**| אוכלת.
+**אכילת** | אוכלת.
 
 
 
@@ -9687,7 +9687,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:5:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:5:1)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Bava Batra 8:5:2
@@ -9695,7 +9695,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:5:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:5:2)
 
 
-**כאחת**| א כאחד ד כאח'.
+**כאחת** | א כאחד ד כאח'.
 
 
 ###### Variants on Bava Batra 8:5:3
@@ -9703,7 +9703,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:5:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:5:3)
 
 
-**מהן**| א מהם.
+**מהן** | א מהם.
 
 
 ###### Variants on Bava Batra 8:5:4
@@ -9711,7 +9711,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:5:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:5:4)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Bava Batra 8:5:5
@@ -9719,7 +9719,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:5:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:5:5)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Bava Batra 8:5:6
@@ -9727,7 +9727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:5:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:5:6)
 
 
-**אחוה**| כ"ה בד. ב אחזה א אחווה.
+**אחוה** | כ"ה בד. ב אחזה א אחווה.
 
 
 ###### Variants on Bava Batra 8:5:7
@@ -9735,7 +9735,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:5:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:5:7)
 
 
-**חבירו**| א ח' ד חברו.
+**חבירו** | א ח' ד חברו.
 
 
 
@@ -9746,7 +9746,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:1)
 
 
-**מי שיצא**| משיצא.
+**מי שיצא** | משיצא.
 
 
 ###### Variants on Bava Batra 8:6:2
@@ -9754,7 +9754,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:2)
 
 
-**עמו**| א ד ועמו.
+**עמו** | א ד ועמו.
 
 
 ###### Variants on Bava Batra 8:6:3
@@ -9762,7 +9762,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:3)
 
 
-**אח ואמ'**| ד אחד ואמר.
+**אח ואמ'** | ד אחד ואמר.
 
 
 ###### Variants on Bava Batra 8:6:4
@@ -9770,7 +9770,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:4)
 
 
-**לי**| ד לו.
+**לי** | ד לו.
 
 
 ###### Variants on Bava Batra 8:6:5
@@ -9778,7 +9778,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:5)
 
 
-**אחין ולפניהן**| א אחים ולפניהם.
+**אחין ולפניהן** | א אחים ולפניהם.
 
 
 ###### Variants on Bava Batra 8:6:6
@@ -9786,7 +9786,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:6)
 
 
-**נותנין לו כלום**| ד נותני' לו כלו'.
+**נותנין לו כלום** | ד נותני' לו כלו'.
 
 
 ###### Variants on Bava Batra 8:6:7
@@ -9794,7 +9794,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:7)
 
 
-**להן**| א לו.
+**להן** | א לו.
 
 
 ###### Variants on Bava Batra 8:6:8
@@ -9802,7 +9802,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:8)
 
 
-**הוא**| א הוא [הוא].
+**הוא** | א הוא [הוא].
 
 
 ###### Variants on Bava Batra 8:6:9
@@ -9810,7 +9810,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:6:9)
 
 
-**מביאין לאמצע וחולקין**| א מביאין וחולקין למדינת הים.
+**מביאין לאמצע וחולקין** | א מביאין וחולקין למדינת הים.
 
 
 
@@ -9821,7 +9821,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:7:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:7:1)
 
 
-**מי שיצא**| ד משיצאו.
+**מי שיצא** | ד משיצאו.
 
 
 ###### Variants on Bava Batra 8:7:2
@@ -9829,7 +9829,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:7:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:7:2)
 
 
-**שמת**| א מת.
+**שמת** | א מת.
 
 
 
@@ -9840,7 +9840,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:8:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:8:1)
 
 
-**נכנסין**| ד נכנסי'.
+**נכנסין** | ד נכנסי'.
 
 
 ###### Variants on Bava Batra 8:8:2
@@ -9848,7 +9848,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:8:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:8:2)
 
 
-**שומעין**| א ושומעין.
+**שומעין** | א ושומעין.
 
 
 ###### Variants on Bava Batra 8:8:3
@@ -9856,7 +9856,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:8:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:8:3)
 
 
-**מלפנים**| א ד מבפנים.
+**מלפנים** | א ד מבפנים.
 
 
 
@@ -9867,7 +9867,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:9:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:9:1)
 
 
-**בריא**| ד ברי.
+**בריא** | ד ברי.
 
 
 ###### Variants on Bava Batra 8:9:2
@@ -9875,7 +9875,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:9:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:9:2)
 
 
-**מתנה**| א במתנה.
+**מתנה** | א במתנה.
 
 
 ###### Variants on Bava Batra 8:9:3
@@ -9883,7 +9883,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:9:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:9:3)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Bava Batra 8:9:4
@@ -9891,7 +9891,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:9:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:9:4)
 
 
-**הכותב**| א ד הכותב [נכסיו].
+**הכותב** | א ד הכותב [נכסיו].
 
 
 ###### Variants on Bava Batra 8:9:5
@@ -9899,7 +9899,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:9:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:9:5)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Bava Batra 8:9:6
@@ -9907,7 +9907,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:9:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:9:6)
 
 
-**מתנה**| ד מיתה.
+**מתנה** | ד מיתה.
 
 
 
@@ -9918,7 +9918,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:1)
 
 
-**דייתיקי**| ד דייתקי.
+**דייתיקי** | ד דייתקי.
 
 
 ###### Variants on Bava Batra 8:10:2
@@ -9926,7 +9926,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:2)
 
 
-**מתנה**| ד מתנ'.
+**מתנה** | ד מתנ'.
 
 
 ###### Variants on Bava Batra 8:10:3
@@ -9934,7 +9934,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:3)
 
 
-**לחזו'**| א ד לחזור.
+**לחזו'** | א ד לחזור.
 
 
 ###### Variants on Bava Batra 8:10:4
@@ -9942,7 +9942,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:4)
 
 
-**בו**| א בה.
+**בו** | א בה.
 
 
 ###### Variants on Bava Batra 8:10:5
@@ -9950,7 +9950,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:5)
 
 
-**איזו היא דיותיקי**| א איזו היא דייתיקי ד איזה הוא דייתיקו.
+**איזו היא דיותיקי** | א איזו היא דייתיקי ד איזה הוא דייתיקו.
 
 
 ###### Variants on Bava Batra 8:10:6
@@ -9958,7 +9958,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:6)
 
 
-**דא**| ד ח'.
+**דא** | ד ח'.
 
 
 ###### Variants on Bava Batra 8:10:7
@@ -9966,7 +9966,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:7)
 
 
-**לי**| א ח'.
+**לי** | א ח'.
 
 
 ###### Variants on Bava Batra 8:10:8
@@ -9974,7 +9974,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:8)
 
 
-**ולהיות**| ד ולהיו'.
+**ולהיות** | ד ולהיו'.
 
 
 ###### Variants on Bava Batra 8:10:9
@@ -9982,7 +9982,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:9)
 
 
-**יינתנו נכסיי לפלני**| א ינתנו נכסיי לפלני ד ינתנו נכסי לפלני.
+**יינתנו נכסיי לפלני** | א ינתנו נכסיי לפלני ד ינתנו נכסי לפלני.
 
 
 ###### Variants on Bava Batra 8:10:10
@@ -9990,7 +9990,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:10)
 
 
-**אי זו**| א ד איזו.
+**אי זו** | א ד איזו.
 
 
 ###### Variants on Bava Batra 8:10:11
@@ -9998,7 +9998,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:11)
 
 
-**מתנה**| ד מתנ'.
+**מתנה** | ד מתנ'.
 
 
 ###### Variants on Bava Batra 8:10:12
@@ -10006,7 +10006,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:12)
 
 
-**היום**| ד היו'.
+**היום** | ד היו'.
 
 
 ###### Variants on Bava Batra 8:10:13
@@ -10014,7 +10014,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:13)
 
 
-**יינתנו**| א ד ינתנו.
+**יינתנו** | א ד ינתנו.
 
 
 ###### Variants on Bava Batra 8:10:14
@@ -10022,7 +10022,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:14)
 
 
-**נכסיו**| א נכסיי ד ח'.
+**נכסיו** | א נכסיי ד ח'.
 
 
 ###### Variants on Bava Batra 8:10:15
@@ -10030,7 +10030,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:10:15)
 
 
-**לפלני**| א ד לפלוני.
+**לפלני** | א ד לפלוני.
 
 
 
@@ -10041,7 +10041,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:11:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:11:1)
 
 
-**דיותיקי**| א דייתיקי.
+**דיותיקי** | א דייתיקי.
 
 
 ###### Variants on Bava Batra 8:11:2
@@ -10049,7 +10049,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:11:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:11:2)
 
 
-**ובין2**| א בין.
+**ובין2** | א בין.
 
 
 
@@ -10060,7 +10060,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:12:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:12:1)
 
 
-**אפטרופסין**| א אפיטרופין ד אפוטרופין.
+**אפטרופסין** | א אפיטרופין ד אפוטרופין.
 
 
 ###### Variants on Bava Batra 8:12:2
@@ -10068,7 +10068,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:12:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:12:2)
 
 
-**בנכסי**| ד בנכסו.
+**בנכסי** | ד בנכסו.
 
 
 ###### Variants on Bava Batra 8:12:3
@@ -10076,7 +10076,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:12:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:12:3)
 
 
-**יתומין**| א יתומים.
+**יתומין** | א יתומים.
 
 
 ###### Variants on Bava Batra 8:12:4
@@ -10084,7 +10084,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:12:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:12:4)
 
 
-**בהן**| א בהם.
+**בהן** | א בהם.
 
 
 ###### Variants on Bava Batra 8:12:5
@@ -10092,7 +10092,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:12:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:12:5)
 
 
-**יתומין1**| ד יתומים.
+**יתומין1** | ד יתומים.
 
 
 ###### Variants on Bava Batra 8:12:6
@@ -10100,7 +10100,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:12:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:12:6)
 
 
-**יכול**| א ד יכולין.
+**יכול** | א ד יכולין.
 
 
 ###### Variants on Bava Batra 8:12:7
@@ -10108,7 +10108,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:12:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:12:7)
 
 
-**בהן**| א בהם.
+**בהן** | א בהם.
 
 
 
@@ -10119,7 +10119,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:13:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:13:1)
 
 
-**אפטרופוס**| ד אפוטרופוס.
+**אפטרופוס** | ד אפוטרופוס.
 
 
 ###### Variants on Bava Batra 8:13:2
@@ -10127,7 +10127,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:13:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:13:2)
 
 
-**יתומין2**| א ד יתומים.
+**יתומין2** | א ד יתומים.
 
 
 ###### Variants on Bava Batra 8:13:3
@@ -10135,7 +10135,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:13:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:13:3)
 
 
-**שמינוהו**| א מינוהו ב (הוי"ו הראשונה תלויה).
+**שמינוהו** | א מינוהו ב (הוי"ו הראשונה תלויה).
 
 
 ###### Variants on Bava Batra 8:13:4
@@ -10143,7 +10143,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:13:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:13:4)
 
 
-**לא**| ד ח'.
+**לא** | ד ח'.
 
 
 ###### Variants on Bava Batra 8:13:5
@@ -10151,7 +10151,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:13:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:13:5)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Bava Batra 8:13:6
@@ -10159,7 +10159,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:13:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:13:6)
 
 
-**אף שמינוהו**| א אף מי שמינוהו ד אף שמנוה.
+**אף שמינוהו** | א אף מי שמינוהו ד אף שמנוה.
 
 
 
@@ -10170,7 +10170,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:1)
 
 
-**אפטרופין**| א אפיטרופין ד אפוטרופין.
+**אפטרופין** | א אפיטרופין ד אפוטרופין.
 
 
 ###### Variants on Bava Batra 8:14:2
@@ -10178,7 +10178,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:2)
 
 
-**מנכסי**| א ד על נכסי.
+**מנכסי** | א ד על נכסי.
 
 
 ###### Variants on Bava Batra 8:14:3
@@ -10186,7 +10186,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:3)
 
 
-**יתומים**| א יתומין.
+**יתומים** | א יתומין.
 
 
 ###### Variants on Bava Batra 8:14:4
@@ -10194,7 +10194,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:4)
 
 
-**לולב**| א ולולב.
+**לולב** | א ולולב.
 
 
 ###### Variants on Bava Batra 8:14:5
@@ -10202,7 +10202,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:5)
 
 
-**להם**| א בהם.
+**להם** | א בהם.
 
 
 ###### Variants on Bava Batra 8:14:6
@@ -10210,7 +10210,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:6)
 
 
-**ונביאים**| ד ונביאם.
+**ונביאים** | ד ונביאם.
 
 
 ###### Variants on Bava Batra 8:14:7
@@ -10218,7 +10218,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:7)
 
 
-**הקצוב**| א הכתוב.
+**הקצוב** | א הכתוב.
 
 
 ###### Variants on Bava Batra 8:14:8
@@ -10226,7 +10226,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:8)
 
 
-**מן**| ד ח'.
+**מן** | ד ח'.
 
 
 ###### Variants on Bava Batra 8:14:9
@@ -10234,7 +10234,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:9)
 
 
-**התורה אינן**| א ד התורה [אבל אין פודין להן (ד פורין עליהן) שבויין ואין פוסקין (ד פוסקי') עליהן צדקה בבית הכנסת (ד הכנסת לעניים) דבר שאינו קצוב מן התורה].
+**התורה אינן** | א ד התורה [אבל אין פודין להן (ד פורין עליהן) שבויין ואין פוסקין (ד פוסקי') עליהן צדקה בבית הכנסת (ד הכנסת לעניים) דבר שאינו קצוב מן התורה].
 
 
 ###### Variants on Bava Batra 8:14:10
@@ -10242,7 +10242,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:10)
 
 
-**אינן**| א אין.
+**אינן** | א אין.
 
 
 ###### Variants on Bava Batra 8:14:11
@@ -10250,7 +10250,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:11)
 
 
-**עבדים**| ד עבדיהם.
+**עבדים** | ד עבדיהם.
 
 
 ###### Variants on Bava Batra 8:14:12
@@ -10258,7 +10258,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:12)
 
 
-**ור' או' אומ'**| א ר' אומ' אומר ד ר' אומ' או'.
+**ור' או' אומ'** | א ר' אומ' אומר ד ר' אומ' או'.
 
 
 ###### Variants on Bava Batra 8:14:13
@@ -10266,7 +10266,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:14:13)
 
 
-**בשנותן**| א שנותן [את] ד שנותן.
+**בשנותן** | א שנותן [את] ד שנותן.
 
 
 
@@ -10277,7 +10277,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:1)
 
 
-**מוכרין**| ד מוכרי'.
+**מוכרין** | ד מוכרי'.
 
 
 ###### Variants on Bava Batra 8:15:2
@@ -10285,7 +10285,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:2)
 
 
-**ולהוציא**| א ד [להכניס] ולהוציא.
+**ולהוציא** | א ד [להכניס] ולהוציא.
 
 
 ###### Variants on Bava Batra 8:15:3
@@ -10293,7 +10293,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:3)
 
 
-**ליתומים**| א יתומין.
+**ליתומים** | א יתומין.
 
 
 ###### Variants on Bava Batra 8:15:4
@@ -10301,7 +10301,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:4)
 
 
-**אפטרופין**| א אפיטרופין ד אפוטרופוס.
+**אפטרופין** | א אפיטרופין ד אפוטרופוס.
 
 
 ###### Variants on Bava Batra 8:15:5
@@ -10309,7 +10309,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:5)
 
 
-**היתומין**| א ד היתומים.
+**היתומין** | א ד היתומים.
 
 
 ###### Variants on Bava Batra 8:15:6
@@ -10317,7 +10317,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:6)
 
 
-**רבן - גמליאל**| ד רשב"ג.
+**רבן - גמליאל** | ד רשב"ג.
 
 
 ###### Variants on Bava Batra 8:15:7
@@ -10325,7 +10325,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:7)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 8:15:8
@@ -10333,7 +10333,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:8)
 
 
-**אין ליתומין**| א אף (נקוד למחיקה) אֵין לַיתומִים.
+**אין ליתומין** | א אף (נקוד למחיקה) אֵין לַיתומִים.
 
 
 ###### Variants on Bava Batra 8:15:9
@@ -10341,7 +10341,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:9)
 
 
-**להן**| ד להם.
+**להן** | ד להם.
 
 
 ###### Variants on Bava Batra 8:15:10
@@ -10349,7 +10349,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:15:10)
 
 
-**אפטרופין**| א אפיטרופין ד אפוטרופין.
+**אפטרופין** | א אפיטרופין ד אפוטרופין.
 
 
 
@@ -10360,7 +10360,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:16:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:16:1)
 
 
-**גמליאל או'**| א גמל' אומ' ד גמליאל אומר.
+**גמליאל או'** | א גמל' אומ' ד גמליאל אומר.
 
 
 
@@ -10371,7 +10371,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:17:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:17:1)
 
 
-**אפטרופין**| א אפיטרופין.
+**אפטרופין** | א אפיטרופין.
 
 
 ###### Variants on Bava Batra 8:17:2
@@ -10379,7 +10379,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:17:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:17:2)
 
 
-**לכתחלה**| א לכתחילה.
+**לכתחלה** | א לכתחילה.
 
 
 ###### Variants on Bava Batra 8:17:3
@@ -10387,7 +10387,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:17:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:17:3)
 
 
-**מינה**| ד מנה.
+**מינה** | ד מנה.
 
 
 ###### Variants on Bava Batra 8:17:4
@@ -10395,7 +10395,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:17:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:17:4)
 
 
-**אביהן**| א אביהם.
+**אביהן** | א אביהם.
 
 
 ###### Variants on Bava Batra 8:17:5
@@ -10403,7 +10403,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:17:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:17:5)
 
 
-**אפטרופוס**| א [אותן] אפיטרופין ד [אותו] אפוטרופין.
+**אפטרופוס** | א [אותן] אפיטרופין ד [אותו] אפוטרופין.
 
 
 
@@ -10414,7 +10414,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:1)
 
 
-**לי**| ד לו.
+**לי** | ד לו.
 
 
 ###### Variants on Bava Batra 8:18:2
@@ -10422,7 +10422,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:2)
 
 
-**פל'**| א ד פלוני.
+**פל'** | א ד פלוני.
 
 
 ###### Variants on Bava Batra 8:18:3
@@ -10430,7 +10430,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:3)
 
 
-**העדים**| ד העדי'.
+**העדים** | ד העדי'.
 
 
 ###### Variants on Bava Batra 8:18:4
@@ -10438,7 +10438,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:4)
 
 
-**ראיה**| ד ראייה.
+**ראיה** | ד ראייה.
 
 
 ###### Variants on Bava Batra 8:18:5
@@ -10446,7 +10446,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:5)
 
 
-**או' או'**| א או' אומ' ד אומר אומר.
+**או' או'** | א או' אומ' ד אומר אומר.
 
 
 ###### Variants on Bava Batra 8:18:6
@@ -10454,7 +10454,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:6)
 
 
-**שלא יחתומו**| א לא יחתמו.
+**שלא יחתומו** | א לא יחתמו.
 
 
 ###### Variants on Bava Batra 8:18:7
@@ -10462,7 +10462,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:7)
 
 
-**מבית דין**| ד מב"ד.
+**מבית דין** | ד מב"ד.
 
 
 ###### Variants on Bava Batra 8:18:8
@@ -10470,7 +10470,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:8)
 
 
-**אין**| ד אינו.
+**אין** | ד אינו.
 
 
 ###### Variants on Bava Batra 8:18:9
@@ -10478,7 +10478,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:9)
 
 
-**שיביא**| א להביא.
+**שיביא** | א להביא.
 
 
 ###### Variants on Bava Batra 8:18:10
@@ -10486,7 +10486,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:10)
 
 
-**ראיה**| ד ראייה.
+**ראיה** | ד ראייה.
 
 
 ###### Variants on Bava Batra 8:18:11
@@ -10494,7 +10494,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:11)
 
 
-**קטנים וגדולים**| א גדולים וקטנים ד גדולים וקטני'.
+**קטנים וגדולים** | א גדולים וקטנים ד גדולים וקטני'.
 
 
 ###### Variants on Bava Batra 8:18:12
@@ -10502,7 +10502,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:12)
 
 
-**קטנים**| א ח' ד גדולים.
+**קטנים** | א ח' ד גדולים.
 
 
 ###### Variants on Bava Batra 8:18:13
@@ -10510,7 +10510,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:13)
 
 
-**ניזונין**| ד נזונין.
+**ניזונין** | ד נזונין.
 
 
 ###### Variants on Bava Batra 8:18:14
@@ -10518,7 +10518,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:14)
 
 
-**ניזונין**| ד נזונים.
+**ניזונין** | ד נזונים.
 
 
 ###### Variants on Bava Batra 8:18:15
@@ -10526,7 +10526,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:15)
 
 
-**שניזונתם**| א שניזנתם ד שנזונתם.
+**שניזונתם** | א שניזנתם ד שנזונתם.
 
 
 ###### Variants on Bava Batra 8:18:16
@@ -10534,7 +10534,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:16)
 
 
-**אביהן**| א אביהם.
+**אביהן** | א אביהם.
 
 
 ###### Variants on Bava Batra 8:18:17
@@ -10542,7 +10542,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:17)
 
 
-**אפלו**| א ד אפילו.
+**אפלו** | א ד אפילו.
 
 
 ###### Variants on Bava Batra 8:18:18
@@ -10550,7 +10550,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:18)
 
 
-**להן עבדים**| א להם [אביהם] עבדים ד להם עבדי'.
+**להן עבדים** | א להם [אביהם] עבדים ד להם עבדי'.
 
 
 ###### Variants on Bava Batra 8:18:19
@@ -10558,7 +10558,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:18:19)
 
 
-**אילו**| א אלו.
+**אילו** | א אלו.
 
 
 
@@ -10569,7 +10569,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:1)
 
 
-**וקטנות**| ד וקטנו'.
+**וקטנות** | ד וקטנו'.
 
 
 ###### Variants on Bava Batra 8:19:2
@@ -10577,7 +10577,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:2)
 
 
-**גדולות**| א ח' ד גדולו'.
+**גדולות** | א ח' ד גדולו'.
 
 
 ###### Variants on Bava Batra 8:19:3
@@ -10585,7 +10585,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:3)
 
 
-**ניזונות**| ד ניזונית.
+**ניזונות** | ד ניזונית.
 
 
 ###### Variants on Bava Batra 8:19:4
@@ -10593,7 +10593,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:4)
 
 
-**לא - אביהן**| כ"ה בא ד (בא בשינויים). ב ח'.
+**לא - אביהן** | כ"ה בא ד (בא בשינויים). ב ח'.
 
 
 ###### Variants on Bava Batra 8:19:5
@@ -10601,7 +10601,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:5)
 
 
-**נזונות**| א ניזונות.
+**נזונות** | א ניזונות.
 
 
 ###### Variants on Bava Batra 8:19:6
@@ -10609,7 +10609,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:6)
 
 
-**שנזנתם**| א שניזנתם.
+**שנזנתם** | א שניזנתם.
 
 
 ###### Variants on Bava Batra 8:19:7
@@ -10617,7 +10617,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:7)
 
 
-**בחיי אביהן**| א ח'.
+**בחיי אביהן** | א ח'.
 
 
 ###### Variants on Bava Batra 8:19:8
@@ -10625,7 +10625,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:8)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Bava Batra 8:19:9
@@ -10633,7 +10633,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/8:19:9)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 
@@ -10647,7 +10647,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:1:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:1:1)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 9:1:2
@@ -10655,7 +10655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:1:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:1:2)
 
 
-**גזירות**| ד גזרות.
+**גזירות** | ד גזרות.
 
 
 ###### Variants on Bava Batra 9:1:3
@@ -10663,7 +10663,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:1:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:1:3)
 
 
-**הכותב**| א [אמ'] הכותב.
+**הכותב** | א [אמ'] הכותב.
 
 
 ###### Variants on Bava Batra 9:1:4
@@ -10671,7 +10671,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:1:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:1:4)
 
 
-**בשם**| א בשום.
+**בשם** | א בשום.
 
 
 ###### Variants on Bava Batra 9:1:5
@@ -10679,7 +10679,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:1:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:1:5)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Bava Batra 9:1:6
@@ -10687,7 +10687,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:1:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:1:6)
 
 
-**כופין1**| א כו (ונמחק) כופין.
+**כופין1** | א כו (ונמחק) כופין.
 
 
 ###### Variants on Bava Batra 9:1:7
@@ -10695,7 +10695,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:1:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:1:7)
 
 
-**התנה**| א ד היתנה.
+**התנה** | א ד היתנה.
 
 
 ###### Variants on Bava Batra 9:1:8
@@ -10703,7 +10703,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:1:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:1:8)
 
 
-**מתחלה**| א מתחילה.
+**מתחלה** | א מתחילה.
 
 
 
@@ -10714,7 +10714,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:1)
 
 
-**חבירו1**| ד חברו.
+**חבירו1** | ד חברו.
 
 
 ###### Variants on Bava Batra 9:2:2
@@ -10722,7 +10722,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:2)
 
 
-**וקיים מאחריו**| א מקיימני אחריו.
+**וקיים מאחריו** | א מקיימני אחריו.
 
 
 ###### Variants on Bava Batra 9:2:3
@@ -10730,7 +10730,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:3)
 
 
-**הנושא**| א שנושא.
+**הנושא** | א שנושא.
 
 
 ###### Variants on Bava Batra 9:2:4
@@ -10738,7 +10738,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:4)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Bava Batra 9:2:5
@@ -10746,7 +10746,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:5)
 
 
-**ואונות**| א והאונות ד ואונאות.
+**ואונות** | א והאונות ד ואונאות.
 
 
 ###### Variants on Bava Batra 9:2:6
@@ -10754,7 +10754,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:6)
 
 
-**יוצאין**| א יוצאות.
+**יוצאין** | א יוצאות.
 
 
 ###### Variants on Bava Batra 9:2:7
@@ -10762,7 +10762,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:7)
 
 
-**אמ'**| א ד אמר.
+**אמ'** | א ד אמר.
 
 
 ###### Variants on Bava Batra 9:2:8
@@ -10770,7 +10770,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:8)
 
 
-**משל1 - או**| א ח'.
+**משל1 - או** | א ח'.
 
 
 ###### Variants on Bava Batra 9:2:9
@@ -10778,7 +10778,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:9)
 
 
-**או - הן**| ד ח'.
+**או - הן** | ד ח'.
 
 
 ###### Variants on Bava Batra 9:2:10
@@ -10786,7 +10786,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:10)
 
 
-**משל בית2**| א מבית.
+**משל בית2** | א מבית.
 
 
 ###### Variants on Bava Batra 9:2:11
@@ -10794,7 +10794,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:11)
 
 
-**אמה**| א אִימַא.
+**אמה** | א אִימַא.
 
 
 ###### Variants on Bava Batra 9:2:12
@@ -10802,7 +10802,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:12)
 
 
-**מפורש כפירושו**| ד כמפורש בפירושו.
+**מפורש כפירושו** | ד כמפורש בפירושו.
 
 
 ###### Variants on Bava Batra 9:2:13
@@ -10810,7 +10810,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:13)
 
 
-**שנשאה**| כ"ה בא ד. ב שנתנה.
+**שנשאה** | כ"ה בא ד. ב שנתנה.
 
 
 ###### Variants on Bava Batra 9:2:14
@@ -10818,7 +10818,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:14)
 
 
-**ונתנה**| א ושנתנה.
+**ונתנה** | א ושנתנה.
 
 
 ###### Variants on Bava Batra 9:2:15
@@ -10826,7 +10826,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:15)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Bava Batra 9:2:16
@@ -10834,7 +10834,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:16)
 
 
-**ששטרות ואונות יוצאין**| א שהשטרות והאונות יוצאות ד שהשטרות ואואנו' יוצאי'.
+**ששטרות ואונות יוצאין** | א שהשטרות והאונות יוצאות ד שהשטרות ואואנו' יוצאי'.
 
 
 ###### Variants on Bava Batra 9:2:17
@@ -10842,7 +10842,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:17)
 
 
-**של**| א כשל.
+**של** | א כשל.
 
 
 ###### Variants on Bava Batra 9:2:18
@@ -10850,7 +10850,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:18)
 
 
-**משל בית**| א מבית.
+**משל בית** | א מבית.
 
 
 ###### Variants on Bava Batra 9:2:19
@@ -10858,7 +10858,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:19)
 
 
-**אבי אבא**| א אבא הן.
+**אבי אבא** | א אבא הן.
 
 
 ###### Variants on Bava Batra 9:2:20
@@ -10866,7 +10866,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:20](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:20)
 
 
-**אמה**| א אימא.
+**אמה** | א אימא.
 
 
 ###### Variants on Bava Batra 9:2:21
@@ -10874,7 +10874,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:21](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:2:21)
 
 
-**מפורש כפירושו**| א מפורש כפירושה ד כמפורש בפירושו.
+**מפורש כפירושו** | א מפורש כפירושה ד כמפורש בפירושו.
 
 
 
@@ -10885,7 +10885,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:1)
 
 
-**שני1**| ד ח'.
+**שני1** | ד ח'.
 
 
 ###### Variants on Bava Batra 9:3:2
@@ -10893,7 +10893,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:2)
 
 
-**במחבה1**| א ד במחבא.
+**במחבה1** | א ד במחבא.
 
 
 ###### Variants on Bava Batra 9:3:3
@@ -10901,7 +10901,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:3)
 
 
-**וילדו**| ד ולדו.
+**וילדו** | ד ולדו.
 
 
 ###### Variants on Bava Batra 9:3:4
@@ -10909,7 +10909,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:4)
 
 
-**במחבה2**| א במחבא ד במחבא.
+**במחבה2** | א במחבא ד במחבא.
 
 
 ###### Variants on Bava Batra 9:3:5
@@ -10917,7 +10917,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:5)
 
 
-**שתיהן**| א שניהם ד שתיה'.
+**שתיהן** | א שניהם ד שתיה'.
 
 
 ###### Variants on Bava Batra 9:3:6
@@ -10925,7 +10925,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:6)
 
 
-**כזכר1**| א בזכר.
+**כזכר1** | א בזכר.
 
 
 ###### Variants on Bava Batra 9:3:7
@@ -10933,7 +10933,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:7)
 
 
-**השיני**| א שיני ד השני.
+**השיני** | א שיני ד השני.
 
 
 ###### Variants on Bava Batra 9:3:8
@@ -10941,7 +10941,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:8)
 
 
-**ונוטלין**| ד נוטלין.
+**ונוטלין** | ד נוטלין.
 
 
 ###### Variants on Bava Batra 9:3:9
@@ -10949,7 +10949,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:9)
 
 
-**כזכר - חלק**| כ"ה בא ד (בא בשינויים). ב ח'.
+**כזכר - חלק** | כ"ה בא ד (בא בשינויים). ב ח'.
 
 
 ###### Variants on Bava Batra 9:3:10
@@ -10957,7 +10957,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:10)
 
 
-**כזכר2**| א בזכר ונקבה.
+**כזכר2** | א בזכר ונקבה.
 
 
 ###### Variants on Bava Batra 9:3:11
@@ -10965,7 +10965,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:11)
 
 
-**שניהם**| א שניהן.
+**שניהם** | א שניהן.
 
 
 ###### Variants on Bava Batra 9:3:12
@@ -10973,7 +10973,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:12)
 
 
-**כזכר**| א בזכר.
+**כזכר** | א בזכר.
 
 
 ###### Variants on Bava Batra 9:3:13
@@ -10981,7 +10981,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:13)
 
 
-**השני**| א השיני.
+**השני** | א השיני.
 
 
 ###### Variants on Bava Batra 9:3:14
@@ -10989,7 +10989,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:3:14)
 
 
-**כנקיבה**| א בנקבה ד כנקבה.
+**כנקיבה** | א בנקבה ד כנקבה.
 
 
 
@@ -11000,7 +11000,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:4:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:4:1)
 
 
-**האומ'**| א ד האומר.
+**האומ'** | א ד האומר.
 
 
 ###### Variants on Bava Batra 9:4:2
@@ -11008,7 +11008,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:4:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:4:2)
 
 
-**תטול**| א תיִטוׁל ד תיטול.
+**תטול** | א תיִטוׁל ד תיטול.
 
 
 ###### Variants on Bava Batra 9:4:3
@@ -11016,7 +11016,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:4:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:4:3)
 
 
-**נוטלת**| א נוטֵלת (התי"ו נקודה למחיקה).
+**נוטלת** | א נוטֵלת (התי"ו נקודה למחיקה).
 
 
 ###### Variants on Bava Batra 9:4:4
@@ -11024,7 +11024,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:4:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:4:4)
 
 
-**נקבה**| א נקיבה.
+**נקבה** | א נקיבה.
 
 
 ###### Variants on Bava Batra 9:4:5
@@ -11032,7 +11032,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:4:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:4:5)
 
 
-**אם2**| ד ואם.
+**אם2** | ד ואם.
 
 
 
@@ -11043,7 +11043,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:5:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:5:1)
 
 
-**האומ'**| א ד האומר.
+**האומ'** | א ד האומר.
 
 
 ###### Variants on Bava Batra 9:5:2
@@ -11051,7 +11051,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:5:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:5:2)
 
 
-**אשתי זכר**| ד זכר אשתי.
+**אשתי זכר** | ד זכר אשתי.
 
 
 ###### Variants on Bava Batra 9:5:3
@@ -11059,7 +11059,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:5:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:5:3)
 
 
-**יטול**| א נוטל.
+**יטול** | א נוטל.
 
 
 ###### Variants on Bava Batra 9:5:4
@@ -11067,7 +11067,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:5:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:5:4)
 
 
-**נקיבה**| א ד נקבה.
+**נקיבה** | א ד נקבה.
 
 
 ###### Variants on Bava Batra 9:5:5
@@ -11075,7 +11075,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:5:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:5:5)
 
 
-**נקיבה**| א ד נקבה.
+**נקיבה** | א ד נקבה.
 
 
 ###### Variants on Bava Batra 9:5:6
@@ -11083,7 +11083,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:5:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:5:6)
 
 
-**ירוש' - הזכר**| א ד ח'.
+**ירוש' - הזכר** | א ד ח'.
 
 
 
@@ -11094,7 +11094,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:1)
 
 
-**האומ'**| א ד האומר.
+**האומ'** | א ד האומר.
 
 
 ###### Variants on Bava Batra 9:6:2
@@ -11102,7 +11102,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:2)
 
 
-**מאתים**| ד מאתי'.
+**מאתים** | ד מאתי'.
 
 
 ###### Variants on Bava Batra 9:6:3
@@ -11110,7 +11110,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:3)
 
 
-**לפל'**| א ד לפלוני.
+**לפל'** | א ד לפלוני.
 
 
 ###### Variants on Bava Batra 9:6:4
@@ -11118,7 +11118,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:4)
 
 
-**לפל'1**| א לפלוני ד לפלני.
+**לפל'1** | א לפלוני ד לפלני.
 
 
 ###### Variants on Bava Batra 9:6:5
@@ -11126,7 +11126,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:5)
 
 
-**לפל'2**| א ד לפלוני.
+**לפל'2** | א ד לפלוני.
 
 
 ###### Variants on Bava Batra 9:6:6
@@ -11134,7 +11134,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:6)
 
 
-**או'**| א אומ' ד אומרין.
+**או'** | א אומ' ד אומרין.
 
 
 ###### Variants on Bava Batra 9:6:7
@@ -11142,7 +11142,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:7)
 
 
-**כולם**| א כולן.
+**כולם** | א כולן.
 
 
 ###### Variants on Bava Batra 9:6:8
@@ -11150,7 +11150,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:8)
 
 
-**חולקין בשוה**| ד חולקי' בשווה.
+**חולקין בשוה** | ד חולקי' בשווה.
 
 
 ###### Variants on Bava Batra 9:6:9
@@ -11158,7 +11158,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:9)
 
 
-**יצאת**| א ד יצאת [עליהן].
+**יצאת** | א ד יצאת [עליהן].
 
 
 ###### Variants on Bava Batra 9:6:10
@@ -11166,7 +11166,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:10)
 
 
-**עליהן**| א ד ח'.
+**עליהן** | א ד ח'.
 
 
 ###### Variants on Bava Batra 9:6:11
@@ -11174,7 +11174,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:11)
 
 
-**בשוה**| ד בשווה.
+**בשוה** | ד בשווה.
 
 
 ###### Variants on Bava Batra 9:6:12
@@ -11182,7 +11182,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:12)
 
 
-**אמ'**| א ד אמר.
+**אמ'** | א ד אמר.
 
 
 ###### Variants on Bava Batra 9:6:13
@@ -11190,7 +11190,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:13)
 
 
-**לפל' (ג"פ)**| א לפלוני ד לפלני.
+**לפל' (ג"פ)** | א לפלוני ד לפלני.
 
 
 ###### Variants on Bava Batra 9:6:14
@@ -11198,7 +11198,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:14)
 
 
-**אומרין**| א ח' ד אומרים.
+**אומרין** | א ח' ד אומרים.
 
 
 ###### Variants on Bava Batra 9:6:15
@@ -11206,7 +11206,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:6:15)
 
 
-**לו**| א ד בהן.
+**לו** | א ד בהן.
 
 
 
@@ -11217,7 +11217,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:1)
 
 
-**האומ'**| א ד האומר.
+**האומ'** | א ד האומר.
 
 
 ###### Variants on Bava Batra 9:7:2
@@ -11225,7 +11225,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:2)
 
 
-**לי**| ד לו.
+**לי** | ד לו.
 
 
 ###### Variants on Bava Batra 9:7:3
@@ -11233,7 +11233,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:3)
 
 
-**פל'1**| א ד פלוני.
+**פל'1** | א ד פלוני.
 
 
 ###### Variants on Bava Batra 9:7:4
@@ -11241,7 +11241,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:4)
 
 
-**פל2**| ד פלני.
+**פל2** | ד פלני.
 
 
 ###### Variants on Bava Batra 9:7:5
@@ -11249,7 +11249,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:5)
 
 
-**פל' ופל'**| א פלוני ופל' ד פלוני ופלוני.
+**פל' ופל'** | א פלוני ופל' ד פלוני ופלוני.
 
 
 ###### Variants on Bava Batra 9:7:6
@@ -11257,7 +11257,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:6)
 
 
-**דינר**| א ח'.
+**דינר** | א ח'.
 
 
 ###### Variants on Bava Batra 9:7:7
@@ -11265,7 +11265,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:7)
 
 
-**ואע"פ**| א ד ואף על פי.
+**ואע"פ** | א ד ואף על פי.
 
 
 ###### Variants on Bava Batra 9:7:8
@@ -11273,7 +11273,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:8)
 
 
-**אמ'**| א ד אמר.
+**אמ'** | א ד אמר.
 
 
 ###### Variants on Bava Batra 9:7:9
@@ -11281,7 +11281,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:9)
 
 
-**יטול פל'**| א ד [ואחר כך] יטול פלוני.
+**יטול פל'** | א ד [ואחר כך] יטול פלוני.
 
 
 ###### Variants on Bava Batra 9:7:10
@@ -11289,7 +11289,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:7:10)
 
 
-**ואם**| ד אם.
+**ואם** | ד אם.
 
 
 
@@ -11300,7 +11300,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:1)
 
 
-**האומ'**| א ד האומר.
+**האומ'** | א ד האומר.
 
 
 ###### Variants on Bava Batra 9:8:2
@@ -11308,7 +11308,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:2)
 
 
-**לפל' (ב"פ)**| א ד לפלוני.
+**לפל' (ב"פ)** | א ד לפלוני.
 
 
 ###### Variants on Bava Batra 9:8:3
@@ -11316,7 +11316,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:3)
 
 
-**מאות**| ד מאו'.
+**מאות** | ד מאו'.
 
 
 ###### Variants on Bava Batra 9:8:4
@@ -11324,7 +11324,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:4)
 
 
-**דינר**| א ח'.
+**דינר** | א ח'.
 
 
 ###### Variants on Bava Batra 9:8:5
@@ -11332,7 +11332,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:5)
 
 
-**וחמש - לפלני**| ד ח'.
+**וחמש - לפלני** | ד ח'.
 
 
 ###### Variants on Bava Batra 9:8:6
@@ -11340,7 +11340,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:6)
 
 
-**דינר**| א ח'.
+**דינר** | א ח'.
 
 
 ###### Variants on Bava Batra 9:8:7
@@ -11348,7 +11348,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:7)
 
 
-**לפלני**| א לפלוני.
+**לפלני** | א לפלוני.
 
 
 ###### Variants on Bava Batra 9:8:8
@@ -11356,7 +11356,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:8)
 
 
-**ופל'**| א ח' ד ופלני.
+**ופל'** | א ח' ד ופלני.
 
 
 ###### Variants on Bava Batra 9:8:9
@@ -11364,7 +11364,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:9)
 
 
-**יירש שאר נכסי**| א וירש שאר נכסיו ד יורש נכסיי.
+**יירש שאר נכסי** | א וירש שאר נכסיו ד יורש נכסיי.
 
 
 ###### Variants on Bava Batra 9:8:10
@@ -11372,7 +11372,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:10)
 
 
-**יצאת**| א יצא.
+**יצאת** | א יצא.
 
 
 ###### Variants on Bava Batra 9:8:11
@@ -11380,7 +11380,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:11)
 
 
-**כופין**| א גובה ד גובין.
+**כופין** | א גובה ד גובין.
 
 
 ###### Variants on Bava Batra 9:8:12
@@ -11388,7 +11388,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:8:12)
 
 
-**שאר**| א ח'.
+**שאר** | א ח'.
 
 
 
@@ -11399,7 +11399,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:9:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:9:1)
 
 
-**האומ'**| א ד האומר.
+**האומ'** | א ד האומר.
 
 
 ###### Variants on Bava Batra 9:9:2
@@ -11407,7 +11407,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:9:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:9:2)
 
 
-**ראיה**| ד ראייה.
+**ראיה** | ד ראייה.
 
 
 ###### Variants on Bava Batra 9:9:3
@@ -11415,7 +11415,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:9:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:9:3)
 
 
-**בדייני**| א בעניי (נקוד למחיקה) בְדַייַני.
+**בדייני** | א בעניי (נקוד למחיקה) בְדַייַני.
 
 
 ###### Variants on Bava Batra 9:9:4
@@ -11423,7 +11423,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:9:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:9:4)
 
 
-**ראיה**| ד ראייה.
+**ראיה** | ד ראייה.
 
 
 
@@ -11434,7 +11434,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:10:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:10:1)
 
 
-**האומ'**| א האו'.
+**האומ'** | א האו'.
 
 
 ###### Variants on Bava Batra 9:10:2
@@ -11442,7 +11442,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:10:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:10:2)
 
 
-**נכסיי**| ד נכסי.
+**נכסיי** | ד נכסי.
 
 
 ###### Variants on Bava Batra 9:10:3
@@ -11450,7 +11450,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:10:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:10:3)
 
 
-**לפל' ופל' עבדי**| א לפלוני ופלוני עבדיי א לפלני ופלני עבדי.
+**לפל' ופל' עבדי** | א לפלוני ופלוני עבדיי א לפלני ופלני עבדי.
 
 
 ###### Variants on Bava Batra 9:10:4
@@ -11458,7 +11458,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:10:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:10:4)
 
 
-**נכסיי לפל'**| ד נכסי לפלני.
+**נכסיי לפל'** | ד נכסי לפלני.
 
 
 ###### Variants on Bava Batra 9:10:5
@@ -11466,7 +11466,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:10:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:10:5)
 
 
-**נכסיי לפל'**| א נכסיי לפלוני א נכסי לפלני.
+**נכסיי לפל'** | א נכסיי לפלוני א נכסי לפלני.
 
 
 ###### Variants on Bava Batra 9:10:6
@@ -11474,7 +11474,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:10:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:10:6)
 
 
-**זכו בנכסים**| ד זכו [עצמן] בנכסין.
+**זכו בנכסים** | ד זכו [עצמן] בנכסין.
 
 
 ###### Variants on Bava Batra 9:10:7
@@ -11482,7 +11482,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:10:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:10:7)
 
 
-**וקנו**| א קנו.
+**וקנו** | א קנו.
 
 
 
@@ -11493,7 +11493,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:1)
 
 
-**האומ'**| א ד האומר.
+**האומ'** | א ד האומר.
 
 
 ###### Variants on Bava Batra 9:11:2
@@ -11501,7 +11501,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:2)
 
 
-**נכסיי**| ד נכסי.
+**נכסיי** | ד נכסי.
 
 
 ###### Variants on Bava Batra 9:11:3
@@ -11509,7 +11509,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:3)
 
 
-**לפל'**| ד לפלני.
+**לפל'** | ד לפלני.
 
 
 ###### Variants on Bava Batra 9:11:4
@@ -11517,7 +11517,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:4)
 
 
-**לשיני**| ד לשני.
+**לשיני** | ד לשני.
 
 
 ###### Variants on Bava Batra 9:11:5
@@ -11525,7 +11525,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:5)
 
 
-**שיני**| ד שני.
+**שיני** | ד שני.
 
 
 ###### Variants on Bava Batra 9:11:6
@@ -11533,7 +11533,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:6)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 9:11:7
@@ -11541,7 +11541,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:7)
 
 
-**נכסיי**| ד נכסי.
+**נכסיי** | ד נכסי.
 
 
 ###### Variants on Bava Batra 9:11:8
@@ -11549,7 +11549,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:8)
 
 
-**לפל'**| ד לפלוני.
+**לפל'** | ד לפלוני.
 
 
 ###### Variants on Bava Batra 9:11:9
@@ -11557,7 +11557,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:9)
 
 
-**מרובו**| א ד מריבוא.
+**מרובו** | א ד מריבוא.
 
 
 ###### Variants on Bava Batra 9:11:10
@@ -11565,7 +11565,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:10)
 
 
-**שבהן**| א שבהם.
+**שבהן** | א שבהם.
 
 
 ###### Variants on Bava Batra 9:11:11
@@ -11573,7 +11573,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:11)
 
 
-**אמ'**| א א'.
+**אמ'** | א א'.
 
 
 ###### Variants on Bava Batra 9:11:12
@@ -11581,7 +11581,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:12)
 
 
-**פל'**| א פלוני ד פלנית.
+**פל'** | א פלוני ד פלנית.
 
 
 ###### Variants on Bava Batra 9:11:13
@@ -11589,7 +11589,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:13)
 
 
-**פל'**| א פלונית ד פלנית.
+**פל'** | א פלונית ד פלנית.
 
 
 ###### Variants on Bava Batra 9:11:14
@@ -11597,7 +11597,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:14)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Bava Batra 9:11:15
@@ -11605,7 +11605,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:15)
 
 
-**שדה**| א השדה.
+**שדה** | א השדה.
 
 
 ###### Variants on Bava Batra 9:11:16
@@ -11613,7 +11613,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:16)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Bava Batra 9:11:17
@@ -11621,7 +11621,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:11:17)
 
 
-**נכוחים**| פ ד נכחים.
+**נכוחים** | פ ד נכחים.
 
 
 
@@ -11632,7 +11632,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:12:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:12:1)
 
 
-**האומ'**| ד האומר.
+**האומ'** | ד האומר.
 
 
 ###### Variants on Bava Batra 9:12:2
@@ -11640,7 +11640,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:12:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:12:2)
 
 
-**תנו**| א ד נתתי.
+**תנו** | א ד נתתי.
 
 
 ###### Variants on Bava Batra 9:12:3
@@ -11648,7 +11648,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:12:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:12:3)
 
 
-**פל' לפל'**| ד פלנית לפלני.
+**פל' לפל'** | ד פלנית לפלני.
 
 
 ###### Variants on Bava Batra 9:12:4
@@ -11656,7 +11656,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:12:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:12:4)
 
 
-**לו נתונה**| ד לי נתונ'.
+**לו נתונה** | ד לי נתונ'.
 
 
 ###### Variants on Bava Batra 9:12:5
@@ -11664,7 +11664,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:12:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:12:5)
 
 
-**הרי היא שלו**| א לא אמ' כלום.
+**הרי היא שלו** | א לא אמ' כלום.
 
 
 
@@ -11675,7 +11675,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:1)
 
 
-**פל'1**| א פלוני ד פלני.
+**פל'1** | א פלוני ד פלני.
 
 
 ###### Variants on Bava Batra 9:13:2
@@ -11683,7 +11683,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:2)
 
 
-**בנכסיי1**| ד נכסי ב [יטול פל' ויזכה ("ויזכה" מסומן למחיקה)] בנכסיי.
+**בנכסיי1** | ד נכסי ב [יטול פל' ויזכה ("ויזכה" מסומן למחיקה)] בנכסיי.
 
 
 ###### Variants on Bava Batra 9:13:3
@@ -11691,7 +11691,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:3)
 
 
-**ויקנה פל'**| א יקנה פלוני ד ויקנה פלני.
+**ויקנה פל'** | א יקנה פלוני ד ויקנה פלני.
 
 
 ###### Variants on Bava Batra 9:13:4
@@ -11699,7 +11699,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:4)
 
 
-**בנכסיי2**| ד ח'.
+**בנכסיי2** | ד ח'.
 
 
 ###### Variants on Bava Batra 9:13:5
@@ -11707,7 +11707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:5)
 
 
-**ויזכה - בנכסיי2**| א ד ויחלוק פל' (ד פלוני) בנכסיי (ד בנכסי) ויזכה פל' (ד פלני) בנכסיי (ד בנכסי).
+**ויזכה - בנכסיי2** | א ד ויחלוק פל' (ד פלוני) בנכסיי (ד בנכסי) ויזכה פל' (ד פלני) בנכסיי (ד בנכסי).
 
 
 ###### Variants on Bava Batra 9:13:6
@@ -11715,7 +11715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:6)
 
 
-**כמתנה**| א מתנה ד במתנה.
+**כמתנה** | א מתנה ד במתנה.
 
 
 ###### Variants on Bava Batra 9:13:7
@@ -11723,7 +11723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:7)
 
 
-**תנתן**| א תינתן.
+**תנתן** | א תינתן.
 
 
 ###### Variants on Bava Batra 9:13:8
@@ -11731,7 +11731,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:8)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Bava Batra 9:13:9
@@ -11739,7 +11739,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:9)
 
 
-**וחכמים**| א וחכמ'.
+**וחכמים** | א וחכמ'.
 
 
 ###### Variants on Bava Batra 9:13:10
@@ -11747,7 +11747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:13:10)
 
 
-**או'**| א אומ' ד אומרים.
+**או'** | א אומ' ד אומרים.
 
 
 
@@ -11758,7 +11758,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:1)
 
 
-**האומ'**| א האו' ד האומר.
+**האומ'** | א האו' ד האומר.
 
 
 ###### Variants on Bava Batra 9:14:2
@@ -11766,7 +11766,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:2)
 
 
-**פל'**| א ד פלוני.
+**פל'** | א ד פלוני.
 
 
 ###### Variants on Bava Batra 9:14:3
@@ -11774,7 +11774,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:3)
 
 
-**עבדי**| ד עבדו.
+**עבדי** | ד עבדו.
 
 
 ###### Variants on Bava Batra 9:14:4
@@ -11782,7 +11782,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:4)
 
 
-**הרי**| א והרי.
+**הרי** | א והרי.
 
 
 ###### Variants on Bava Batra 9:14:5
@@ -11790,7 +11790,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:5)
 
 
-**חורין יעשהו**| א חורין [הרי הוא בן חורין] יעשה ד חורין [הרי בן חורין] יעשיהו.
+**חורין יעשהו** | א חורין [הרי הוא בן חורין] יעשה ד חורין [הרי בן חורין] יעשיהו.
 
 
 ###### Variants on Bava Batra 9:14:6
@@ -11798,7 +11798,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:6)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Bava Batra 9:14:7
@@ -11806,7 +11806,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:7)
 
 
-**או'**| א אומ' ד אומרים.
+**או'** | א אומ' ד אומרים.
 
 
 ###### Variants on Bava Batra 9:14:8
@@ -11814,7 +11814,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:8)
 
 
-**גמליאל אומ'**| א גמל' אומ' ד גמליאל אומר.
+**גמליאל אומ'** | א גמל' אומ' ד גמליאל אומר.
 
 
 ###### Variants on Bava Batra 9:14:9
@@ -11822,7 +11822,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:9)
 
 
-**דיותימין**| א דייתיקי.
+**דיותימין** | א דייתיקי.
 
 
 ###### Variants on Bava Batra 9:14:10
@@ -11830,7 +11830,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/9:14:10)
 
 
-**זה**| א ד זו.
+**זה** | א ד זו.
 
 
 
@@ -11844,7 +11844,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:1)
 
 
-**האומ'**| א ד האומר.
+**האומ'** | א ד האומר.
 
 
 ###### Variants on Bava Batra 10:1:2
@@ -11852,7 +11852,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:2)
 
 
-**נתתי**| א ח'.
+**נתתי** | א ח'.
 
 
 ###### Variants on Bava Batra 10:1:3
@@ -11860,7 +11860,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:3)
 
 
-**פל' לפל'**| ד פלני לפלני.
+**פל' לפל'** | ד פלני לפלני.
 
 
 ###### Variants on Bava Batra 10:1:4
@@ -11868,7 +11868,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:4)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 10:1:5
@@ -11876,7 +11876,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:5)
 
 
-**כלום**| א ח'.
+**כלום** | א ח'.
 
 
 ###### Variants on Bava Batra 10:1:6
@@ -11884,7 +11884,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:6)
 
 
-**אמר**| א א'.
+**אמר** | א א'.
 
 
 ###### Variants on Bava Batra 10:1:7
@@ -11892,7 +11892,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:7)
 
 
-**זכה**| א זיכה.
+**זכה** | א זיכה.
 
 
 ###### Variants on Bava Batra 10:1:8
@@ -11900,7 +11900,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:8)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Bava Batra 10:1:9
@@ -11908,7 +11908,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:9)
 
 
-**ונתתי לו**| א ח'.
+**ונתתי לו** | א ח'.
 
 
 ###### Variants on Bava Batra 10:1:10
@@ -11916,7 +11916,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:10)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Bava Batra 10:1:11
@@ -11924,7 +11924,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:11)
 
 
-**האומר - עדים**| כ"ה בא ד (בא בשינויים). ב ח'.
+**האומר - עדים** | כ"ה בא ד (בא בשינויים). ב ח'.
 
 
 ###### Variants on Bava Batra 10:1:12
@@ -11932,7 +11932,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:12)
 
 
-**פלני**| א פלוני.
+**פלני** | א פלוני.
 
 
 ###### Variants on Bava Batra 10:1:13
@@ -11940,7 +11940,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:13)
 
 
-**אומר**| א או'.
+**אומר** | א או'.
 
 
 ###### Variants on Bava Batra 10:1:14
@@ -11948,7 +11948,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:14)
 
 
-**אמר1**| א א'.
+**אמר1** | א א'.
 
 
 ###### Variants on Bava Batra 10:1:15
@@ -11956,7 +11956,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:15)
 
 
-**אמר2**| א אמ'.
+**אמר2** | א אמ'.
 
 
 ###### Variants on Bava Batra 10:1:16
@@ -11964,7 +11964,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:1:16)
 
 
-**אומר**| א או'.
+**אומר** | א או'.
 
 
 
@@ -11975,7 +11975,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:1)
 
 
-**משרת**| א כשרת ד יורשת.
+**משרת** | א כשרת ד יורשת.
 
 
 ###### Variants on Bava Batra 10:2:2
@@ -11983,7 +11983,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:2)
 
 
-**והשביחה**| א ד [ועמדה] והשביחה.
+**והשביחה** | א ד [ועמדה] והשביחה.
 
 
 ###### Variants on Bava Batra 10:2:3
@@ -11991,7 +11991,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:3)
 
 
-**והביאוה לבית דין**| א והבאתם לבית הריבוי ד והביאונים לידי הריבוי.
+**והביאוה לבית דין** | א והבאתם לבית הריבוי ד והביאונים לידי הריבוי.
 
 
 ###### Variants on Bava Batra 10:2:4
@@ -11999,7 +11999,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:4)
 
 
-**הרי זו**| א ד ח'.
+**הרי זו** | א ד ח'.
 
 
 ###### Variants on Bava Batra 10:2:5
@@ -12007,7 +12007,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:5)
 
 
-**שם**| א להם.
+**שם** | א להם.
 
 
 ###### Variants on Bava Batra 10:2:6
@@ -12015,7 +12015,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:6)
 
 
-**להן**| כ"ה בא ד. ב שם.
+**להן** | כ"ה בא ד. ב שם.
 
 
 ###### Variants on Bava Batra 10:2:7
@@ -12023,7 +12023,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:7)
 
 
-**אין**| א אינה.
+**אין** | א אינה.
 
 
 ###### Variants on Bava Batra 10:2:8
@@ -12031,7 +12031,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:8)
 
 
-**גובה**| א ד גובה [כתובתה].
+**גובה** | א ד גובה [כתובתה].
 
 
 ###### Variants on Bava Batra 10:2:9
@@ -12039,7 +12039,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:2:9)
 
 
-**אלא לפי חשבון**| א ח'.
+**אלא לפי חשבון** | א ח'.
 
 
 
@@ -12050,7 +12050,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:3:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:3:1)
 
 
-**ולאחד מהן**| כ"ה בא ד. ב ולאחר זמן.
+**ולאחד מהן** | כ"ה בא ד. ב ולאחר זמן.
 
 
 ###### Variants on Bava Batra 10:3:2
@@ -12058,7 +12058,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:3:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:3:2)
 
 
-**בניו**| א בַנִים.
+**בניו** | א בַנִים.
 
 
 ###### Variants on Bava Batra 10:3:3
@@ -12066,7 +12066,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:3:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:3:3)
 
 
-**והביאוהו**| א ד והביאום.
+**והביאוהו** | א ד והביאום.
 
 
 ###### Variants on Bava Batra 10:3:4
@@ -12074,7 +12074,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:3:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:3:4)
 
 
-**לו**| א ח'.
+**לו** | א ח'.
 
 
 ###### Variants on Bava Batra 10:3:5
@@ -12082,7 +12082,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:3:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:3:5)
 
 
-**בני**| א בניי.
+**בני** | א בניי.
 
 
 ###### Variants on Bava Batra 10:3:6
@@ -12090,7 +12090,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:3:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:3:6)
 
 
-**תנו**| א ד תן.
+**תנו** | א ד תן.
 
 
 
@@ -12101,7 +12101,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:1)
 
 
-**האחין - לאמצע**| א ח'.
+**האחין - לאמצע** | א ח'.
 
 
 ###### Variants on Bava Batra 10:4:2
@@ -12109,7 +12109,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:2)
 
 
-**האחין**| ד האחים.
+**האחין** | ד האחים.
 
 
 ###### Variants on Bava Batra 10:4:3
@@ -12117,7 +12117,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:3)
 
 
-**והשביחום השביחו**| ד והשביחו השיבחו.
+**והשביחום השביחו** | ד והשביחו השיבחו.
 
 
 ###### Variants on Bava Batra 10:4:4
@@ -12125,7 +12125,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:4)
 
 
-**אפי'**| ד אפילו.
+**אפי'** | ד אפילו.
 
 
 ###### Variants on Bava Batra 10:4:5
@@ -12133,7 +12133,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:5)
 
 
-**פסל**| ד ספל.
+**פסל** | ד ספל.
 
 
 ###### Variants on Bava Batra 10:4:6
@@ -12141,7 +12141,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:6)
 
 
-**השביחו**| ד [מה] שהשביחו.
+**השביחו** | ד [מה] שהשביחו.
 
 
 ###### Variants on Bava Batra 10:4:7
@@ -12149,7 +12149,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:7)
 
 
-**האחין**| א האחים.
+**האחין** | א האחים.
 
 
 ###### Variants on Bava Batra 10:4:8
@@ -12157,7 +12157,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:8)
 
 
-**אחד**| ד אחת.
+**אחד** | ד אחת.
 
 
 ###### Variants on Bava Batra 10:4:9
@@ -12165,7 +12165,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:9)
 
 
-**מהן**| א מהם.
+**מהן** | א מהם.
 
 
 ###### Variants on Bava Batra 10:4:10
@@ -12173,7 +12173,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:10)
 
 
-**זוז**| ד ח'.
+**זוז** | ד ח'.
 
 
 ###### Variants on Bava Batra 10:4:11
@@ -12181,7 +12181,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:11)
 
 
-**ללמוד (ב"פ)**| ד ללמד.
+**ללמוד (ב"פ)** | ד ללמד.
 
 
 ###### Variants on Bava Batra 10:4:12
@@ -12189,7 +12189,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:12)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Bava Batra 10:4:13
@@ -12197,7 +12197,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:13)
 
 
-**כאן**| א בן חורין ד כן.
+**כאן** | א בן חורין ד כן.
 
 
 ###### Variants on Bava Batra 10:4:14
@@ -12205,7 +12205,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:14)
 
 
-**הייתי2**| א ח'.
+**הייתי2** | א ח'.
 
 
 ###### Variants on Bava Batra 10:4:15
@@ -12213,7 +12213,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:15)
 
 
-**ניזון**| ד נזון.
+**ניזון** | ד נזון.
 
 
 ###### Variants on Bava Batra 10:4:16
@@ -12221,7 +12221,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:16)
 
 
-**אומ'**| א אומרין ד אומרים.
+**אומ'** | א אומרין ד אומרים.
 
 
 ###### Variants on Bava Batra 10:4:17
@@ -12229,7 +12229,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:17)
 
 
-**אילו היית כאן**| א אם הייתה בן חורין ד אלו הייתי כאן.
+**אילו היית כאן** | א אם הייתה בן חורין ד אלו הייתי כאן.
 
 
 ###### Variants on Bava Batra 10:4:18
@@ -12237,7 +12237,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:18)
 
 
-**היית ניזון**| א הייתה ניזון ד הייתי נזון.
+**היית ניזון** | א הייתה ניזון ד הייתי נזון.
 
 
 ###### Variants on Bava Batra 10:4:19
@@ -12245,7 +12245,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:19)
 
 
-**שניזנתה ניזנתה**| א שניזונת ניזונת ד שנזנתה נזנתה.
+**שניזנתה ניזנתה** | א שניזונת ניזונת ד שנזנתה נזנתה.
 
 
 ###### Variants on Bava Batra 10:4:20
@@ -12253,7 +12253,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:20](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:20)
 
 
-**מטיל**| א ד משל.
+**מטיל** | א ד משל.
 
 
 ###### Variants on Bava Batra 10:4:21
@@ -12261,7 +12261,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:21](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:4:21)
 
 
-**לעצמך**| א ד עצמך.
+**לעצמך** | א ד עצמך.
 
 
 
@@ -12272,7 +12272,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:5:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:5:1)
 
 
-**האחין**| א האחים.
+**האחין** | א האחים.
 
 
 ###### Variants on Bava Batra 10:5:2
@@ -12280,7 +12280,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:5:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:5:2)
 
 
-**אפומלוטוס**| א אפימליטיס ד אפולמוטוס.
+**אפומלוטוס** | א אפימליטיס ד אפולמוטוס.
 
 
 ###### Variants on Bava Batra 10:5:3
@@ -12288,7 +12288,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:5:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:5:3)
 
 
-**נפל**| א ד נפל [נפל].
+**נפל** | א ד נפל [נפל].
 
 
 ###### Variants on Bava Batra 10:5:4
@@ -12296,7 +12296,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:5:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:5:4)
 
 
-**אם**| א ד ואם.
+**אם** | א ד ואם.
 
 
 
@@ -12307,7 +12307,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:6:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:6:1)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Bava Batra 10:6:2
@@ -12315,7 +12315,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:6:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:6:2)
 
 
-**שמעון**| א שמע'.
+**שמעון** | א שמע'.
 
 
 ###### Variants on Bava Batra 10:6:3
@@ -12323,7 +12323,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:6:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:6:3)
 
 
-**במי דברים אמורים**| א במה דברים אמורים ד בד"א.
+**במי דברים אמורים** | א במה דברים אמורים ד בד"א.
 
 
 ###### Variants on Bava Batra 10:6:4
@@ -12331,7 +12331,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:6:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:6:4)
 
 
-**קיצבה**| ד קצבה.
+**קיצבה** | ד קצבה.
 
 
 ###### Variants on Bava Batra 10:6:5
@@ -12339,7 +12339,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:6:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:6:5)
 
 
-**קיצבה**| ד קיצב'.
+**קיצבה** | ד קיצב'.
 
 
 ###### Variants on Bava Batra 10:6:6
@@ -12347,7 +12347,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:6:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:6:6)
 
 
-**נתרפא**| א מתרפא.
+**נתרפא** | א מתרפא.
 
 
 
@@ -12358,7 +12358,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:1)
 
 
-**להן**| ד להם.
+**להן** | ד להם.
 
 
 ###### Variants on Bava Batra 10:7:2
@@ -12366,7 +12366,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:2)
 
 
-**הוצאה**| א היצאה.
+**הוצאה** | א היצאה.
 
 
 ###### Variants on Bava Batra 10:7:3
@@ -12374,7 +12374,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:3)
 
 
-**מן האמצע**| כ"ה בא ד. ב ח'.
+**מן האמצע** | כ"ה בא ד. ב ח'.
 
 
 ###### Variants on Bava Batra 10:7:4
@@ -12382,7 +12382,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:4)
 
 
-**מביאין**| א נותנין.
+**מביאין** | א נותנין.
 
 
 ###### Variants on Bava Batra 10:7:5
@@ -12390,7 +12390,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:5)
 
 
-**שהוא**| ד שהו'.
+**שהוא** | ד שהו'.
 
 
 ###### Variants on Bava Batra 10:7:6
@@ -12398,7 +12398,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:6)
 
 
-**ולבניהם**| ד ולבניהן.
+**ולבניהם** | ד ולבניהן.
 
 
 ###### Variants on Bava Batra 10:7:7
@@ -12406,7 +12406,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:7)
 
 
-**אילו**| א זה ד הן.
+**אילו** | א זה ד הן.
 
 
 ###### Variants on Bava Batra 10:7:8
@@ -12414,7 +12414,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:8)
 
 
-**שלח**| א שילח.
+**שלח** | א שילח.
 
 
 ###### Variants on Bava Batra 10:7:9
@@ -12422,7 +12422,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:9)
 
 
-**כשהוא1**| א ד כשהיא.
+**כשהוא1** | א ד כשהיא.
 
 
 ###### Variants on Bava Batra 10:7:10
@@ -12430,7 +12430,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:10)
 
 
-**כשהוא2**| א כשהיא ד וכשהיא.
+**כשהוא2** | א כשהיא ד וכשהיא.
 
 
 ###### Variants on Bava Batra 10:7:11
@@ -12438,7 +12438,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:7:11)
 
 
-**נגבית2**| ד ח'.
+**נגבית2** | ד ח'.
 
 
 
@@ -12449,7 +12449,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:8:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:8:1)
 
 
-**בה**| א בהן.
+**בה** | א בהן.
 
 
 ###### Variants on Bava Batra 10:8:2
@@ -12457,7 +12457,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:8:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:8:2)
 
 
-**ריבית**| ד רבית.
+**ריבית** | ד רבית.
 
 
 ###### Variants on Bava Batra 10:8:3
@@ -12465,7 +12465,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:8:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:8:3)
 
 
-**דברים**| ד דברי'.
+**דברים** | ד דברי'.
 
 
 ###### Variants on Bava Batra 10:8:4
@@ -12473,7 +12473,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:8:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:8:4)
 
 
-**ריבית**| ד רבית.
+**ריבית** | ד רבית.
 
 
 ###### Variants on Bava Batra 10:8:5
@@ -12481,7 +12481,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:8:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:8:5)
 
 
-**השמטה משמטה**| א השמיטה משמטתה ד השביעית משמטתה.
+**השמטה משמטה** | א השמיטה משמטתה ד השביעית משמטתה.
 
 
 ###### Variants on Bava Batra 10:8:6
@@ -12489,7 +12489,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:8:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:8:6)
 
 
-**נוטל פי**| א נוטל [בה] פי ד נוטל בה.
+**נוטל פי** | א נוטל [בה] פי ד נוטל בה.
 
 
 
@@ -12500,7 +12500,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:1)
 
 
-**עשה**| ד עושה.
+**עשה** | ד עושה.
 
 
 ###### Variants on Bava Batra 10:9:2
@@ -12508,7 +12508,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:2)
 
 
-**בצנעה**| בצינעא.
+**בצנעה** | בצינעא.
 
 
 ###### Variants on Bava Batra 10:9:3
@@ -12516,7 +12516,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:3)
 
 
-**עמו**| א עמי.
+**עמו** | א עמי.
 
 
 ###### Variants on Bava Batra 10:9:4
@@ -12524,7 +12524,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:4)
 
 
-**בפומבי2**| ד בפמבי.
+**בפומבי2** | ד בפמבי.
 
 
 ###### Variants on Bava Batra 10:9:5
@@ -12532,7 +12532,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:5)
 
 
-**בפומבי2**| א שושבינות ד ח'.
+**בפומבי2** | א שושבינות ד ח'.
 
 
 ###### Variants on Bava Batra 10:9:6
@@ -12540,7 +12540,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:6)
 
 
-**לומ'**| א ד לומר.
+**לומ'** | א ד לומר.
 
 
 ###### Variants on Bava Batra 10:9:7
@@ -12548,7 +12548,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:7)
 
 
-**כדרך שעשית עמי**| א בבתולה אני עושה עמך ד כדרך שעשית עמו בבתולה.
+**כדרך שעשית עמי** | א בבתולה אני עושה עמך ד כדרך שעשית עמו בבתולה.
 
 
 ###### Variants on Bava Batra 10:9:8
@@ -12556,7 +12556,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:8)
 
 
-**כך - בבתולה**| א כדרך שעשיתה עמי בבתולה.
+**כך - בבתולה** | א כדרך שעשיתה עמי בבתולה.
 
 
 ###### Variants on Bava Batra 10:9:9
@@ -12564,7 +12564,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:9)
 
 
-**באשה אחת**| א בשתי נשים.
+**באשה אחת** | א בשתי נשים.
 
 
 ###### Variants on Bava Batra 10:9:10
@@ -12572,7 +12572,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:10)
 
 
-**בשתי נשים**| א באשה אחת.
+**בשתי נשים** | א באשה אחת.
 
 
 ###### Variants on Bava Batra 10:9:11
@@ -12580,7 +12580,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:11)
 
 
-**לומר**| א ד לומר [לו].
+**לומר** | א ד לומר [לו].
 
 
 ###### Variants on Bava Batra 10:9:12
@@ -12588,7 +12588,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:9:12)
 
 
-**לכשתשא אשה**| א כשתינשא באשה.
+**לכשתשא אשה** | א כשתינשא באשה.
 
 
 
@@ -12599,7 +12599,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:1)
 
 
-**סבלונות**| א ד סיבלונות.
+**סבלונות** | א ד סיבלונות.
 
 
 ###### Variants on Bava Batra 10:10:2
@@ -12607,7 +12607,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:2)
 
 
-**אחרים**| ד אחרי'.
+**אחרים** | ד אחרי'.
 
 
 ###### Variants on Bava Batra 10:10:3
@@ -12615,7 +12615,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:3)
 
 
-**והסבלונות**| ד והסיבלונות.
+**והסבלונות** | ד והסיבלונות.
 
 
 ###### Variants on Bava Batra 10:10:4
@@ -12623,7 +12623,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:4)
 
 
-**והסבלונות קיימות במקומן**| א ח'.
+**והסבלונות קיימות במקומן** | א ח'.
 
 
 ###### Variants on Bava Batra 10:10:5
@@ -12631,7 +12631,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:5)
 
 
-**סבלונות**| א ד סיבלונות.
+**סבלונות** | א ד סיבלונות.
 
 
 ###### Variants on Bava Batra 10:10:6
@@ -12639,7 +12639,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:6)
 
 
-**לישתמש**| א ד להשתמש.
+**לישתמש** | א ד להשתמש.
 
 
 ###### Variants on Bava Batra 10:10:7
@@ -12647,7 +12647,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:7)
 
 
-**להן**| א בהם ד בהן.
+**להן** | א בהם ד בהן.
 
 
 ###### Variants on Bava Batra 10:10:8
@@ -12655,7 +12655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:8)
 
 
-**לישתמש**| א ד להשתמש.
+**לישתמש** | א ד להשתמש.
 
 
 ###### Variants on Bava Batra 10:10:9
@@ -12663,7 +12663,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:9)
 
 
-**מיתה**| א ד מתה.
+**מיתה** | א ד מתה.
 
 
 ###### Variants on Bava Batra 10:10:10
@@ -12671,7 +12671,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:10)
 
 
-**דברים**| א ח'.
+**דברים** | א ח'.
 
 
 ###### Variants on Bava Batra 10:10:11
@@ -12679,7 +12679,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:11)
 
 
-**שדרכן**| א שדרכה.
+**שדרכן** | א שדרכה.
 
 
 ###### Variants on Bava Batra 10:10:12
@@ -12687,7 +12687,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:12)
 
 
-**לישתמש**| א ד להשתמש.
+**לישתמש** | א ד להשתמש.
 
 
 ###### Variants on Bava Batra 10:10:13
@@ -12695,7 +12695,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:13)
 
 
-**צריך להחזיר**| ד צרי' להחזי'.
+**צריך להחזיר** | ד צרי' להחזי'.
 
 
 ###### Variants on Bava Batra 10:10:14
@@ -12703,7 +12703,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:14)
 
 
-**בהן**| א ח'.
+**בהן** | א ח'.
 
 
 ###### Variants on Bava Batra 10:10:15
@@ -12711,7 +12711,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:10:15)
 
 
-**בחייה האב**| א בחיי האב.
+**בחייה האב** | א בחיי האב.
 
 
 
@@ -12722,7 +12722,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:1)
 
 
-**ברי**| א ד בריא.
+**ברי** | א ד בריא.
 
 
 ###### Variants on Bava Batra 10:11:2
@@ -12730,7 +12730,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:2)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Bava Batra 10:11:3
@@ -12738,7 +12738,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:3)
 
 
-**קיימת**| א מתקיימת.
+**קיימת** | א מתקיימת.
 
 
 ###### Variants on Bava Batra 10:11:4
@@ -12746,7 +12746,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:4)
 
 
-**מי1**| כ"ה בא. ב ד ח'.
+**מי1** | כ"ה בא. ב ד ח'.
 
 
 ###### Variants on Bava Batra 10:11:5
@@ -12754,7 +12754,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:5)
 
 
-**מיד**| ד מיד [מיד].
+**מיד** | ד מיד [מיד].
 
 
 ###### Variants on Bava Batra 10:11:6
@@ -12762,7 +12762,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:6)
 
 
-**והן אין**| א ואין הן.
+**והן אין** | א ואין הן.
 
 
 ###### Variants on Bava Batra 10:11:7
@@ -12770,7 +12770,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:7)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Bava Batra 10:11:8
@@ -12778,7 +12778,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:8)
 
 
-**אם היה**| כ"ה בא ד. ב ח'.
+**אם היה** | כ"ה בא ד. ב ח'.
 
 
 ###### Variants on Bava Batra 10:11:9
@@ -12786,7 +12786,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:9)
 
 
-**ראיה1**| ד ראי'.
+**ראיה1** | ד ראי'.
 
 
 ###### Variants on Bava Batra 10:11:10
@@ -12794,7 +12794,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:10)
 
 
-**ברי (ב"פ)**| א ד בריא.
+**ברי (ב"פ)** | א ד בריא.
 
 
 ###### Variants on Bava Batra 10:11:11
@@ -12802,7 +12802,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:11)
 
 
-**הוא צריך**| ד צריך הוא.
+**הוא צריך** | ד צריך הוא.
 
 
 ###### Variants on Bava Batra 10:11:12
@@ -12810,7 +12810,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:12)
 
 
-**ראיה2**| ד ראייה.
+**ראיה2** | ד ראייה.
 
 
 ###### Variants on Bava Batra 10:11:13
@@ -12818,7 +12818,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:11:13)
 
 
-**שהיה**| א שהוא.
+**שהיה** | א שהוא.
 
 
 
@@ -12829,7 +12829,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:1)
 
 
-**המסכין**| א הס (נוקד למחיקה) המסכן ד המסוכן.
+**המסכין** | א הס (נוקד למחיקה) המסכן ד המסוכן.
 
 
 ###### Variants on Bava Batra 10:12:2
@@ -12837,7 +12837,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:2)
 
 
-**שחלק**| א שחילק.
+**שחלק** | א שחילק.
 
 
 ###### Variants on Bava Batra 10:12:3
@@ -12845,7 +12845,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:3)
 
 
-**ברי**| א ד בריא.
+**ברי** | א ד בריא.
 
 
 ###### Variants on Bava Batra 10:12:4
@@ -12853,7 +12853,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:4)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Bava Batra 10:12:5
@@ -12861,7 +12861,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:5)
 
 
-**ובשטר**| ד בשטר.
+**ובשטר** | ד בשטר.
 
 
 ###### Variants on Bava Batra 10:12:6
@@ -12869,7 +12869,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:6)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Bava Batra 10:12:7
@@ -12877,7 +12877,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:7)
 
 
-**אליעזר**| א אלִיעֵזר.
+**אליעזר** | א אלִיעֵזר.
 
 
 ###### Variants on Bava Batra 10:12:8
@@ -12885,7 +12885,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:8)
 
 
-**מעשה**| ד מעש'.
+**מעשה** | ד מעש'.
 
 
 ###### Variants on Bava Batra 10:12:9
@@ -12893,7 +12893,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:9)
 
 
-**וביקש ליתנם במתנה**| ד [והי'] מבקש ליתנ' במתנ'.
+**וביקש ליתנם במתנה** | ד [והי'] מבקש ליתנ' במתנ'.
 
 
 ###### Variants on Bava Batra 10:12:10
@@ -12901,7 +12901,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:10)
 
 
-**לו**| ד ח'.
+**לו** | ד ח'.
 
 
 ###### Variants on Bava Batra 10:12:11
@@ -12909,7 +12909,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:11)
 
 
-**אין את**| א אין אתה ד אי אתה.
+**אין את** | א אין אתה ד אי אתה.
 
 
 ###### Variants on Bava Batra 10:12:12
@@ -12917,7 +12917,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:12)
 
 
-**מפני**| א לפי.
+**מפני** | א לפי.
 
 
 ###### Variants on Bava Batra 10:12:13
@@ -12925,7 +12925,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:13)
 
 
-**שאין לך קרקע**| ד שאי' לך קרק'.
+**שאין לך קרקע** | ד שאי' לך קרק'.
 
 
 ###### Variants on Bava Batra 10:12:14
@@ -12933,7 +12933,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:14)
 
 
-**אחד**| ד א'.
+**אחד** | ד א'.
 
 
 ###### Variants on Bava Batra 10:12:15
@@ -12941,7 +12941,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:15)
 
 
-**סמוך לירושלם**| א בירושלם [עמד וקנה סלע אחד סמוך לירושלם] ד סמוך לירושלי'.
+**סמוך לירושלם** | א בירושלם [עמד וקנה סלע אחד סמוך לירושלם] ד סמוך לירושלי'.
 
 
 ###### Variants on Bava Batra 10:12:16
@@ -12949,7 +12949,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:16)
 
 
-**לפלני - חביות**| א ועמו מאה צאן ומאה חביות של יין נתונות לפל' ד ועמו מאה חביות של יין נתונות לפלוני.
+**לפלני - חביות** | א ועמו מאה צאן ומאה חביות של יין נתונות לפל' ד ועמו מאה חביות של יין נתונות לפלוני.
 
 
 ###### Variants on Bava Batra 10:12:17
@@ -12957,7 +12957,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:17)
 
 
-**לפל' - חביות**| א ועמו מאה צאן ועמו (נקוד למחיקה) ומאה חביות של יין נתונות לפלוני ד ועמו מאה חביות של יין נתונות לפלוני.
+**לפל' - חביות** | א ועמו מאה צאן ועמו (נקוד למחיקה) ומאה חביות של יין נתונות לפלוני ד ועמו מאה חביות של יין נתונות לפלוני.
 
 
 ###### Variants on Bava Batra 10:12:18
@@ -12965,7 +12965,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:18)
 
 
-**וקיימו**| א [מזרחו של זה ועמו מאה צאן ומאה חביות של יין נתונות לפלוני] וקיימו.
+**וקיימו** | א [מזרחו של זה ועמו מאה צאן ומאה חביות של יין נתונות לפלוני] וקיימו.
 
 
 ###### Variants on Bava Batra 10:12:19
@@ -12973,7 +12973,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:19)
 
 
-**חכמים**| ד ח'.
+**חכמים** | ד ח'.
 
 
 ###### Variants on Bava Batra 10:12:20
@@ -12981,7 +12981,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:20](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:20)
 
 
-**בד"א**| א במה דברים אב (ונמחק) ד במה דברים אמורים.
+**בד"א** | א במה דברים אב (ונמחק) ד במה דברים אמורים.
 
 
 ###### Variants on Bava Batra 10:12:21
@@ -12989,7 +12989,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:21](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:21)
 
 
-**בשבת לא**| א לא בשבת.
+**בשבת לא** | א לא בשבת.
 
 
 ###### Variants on Bava Batra 10:12:22
@@ -12997,7 +12997,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:22](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:22)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Bava Batra 10:12:23
@@ -13005,7 +13005,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:23](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:23)
 
 
-**בחול**| א בשבת.
+**בחול** | א בשבת.
 
 
 ###### Variants on Bava Batra 10:12:24
@@ -13013,7 +13013,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:24](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:24)
 
 
-**בשבת**| א בחול.
+**בשבת** | א בחול.
 
 
 ###### Variants on Bava Batra 10:12:25
@@ -13021,7 +13021,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:25](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:25)
 
 
-**דברי - בחול**| א ח'.
+**דברי - בחול** | א ח'.
 
 
 ###### Variants on Bava Batra 10:12:26
@@ -13029,7 +13029,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:26](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:26)
 
 
-**או'1**| ד ח'.
+**או'1** | ד ח'.
 
 
 ###### Variants on Bava Batra 10:12:27
@@ -13037,7 +13037,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:27](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:27)
 
 
-**או'2**| אומר.
+**או'2** | אומר.
 
 
 ###### Variants on Bava Batra 10:12:28
@@ -13045,7 +13045,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:28](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:28)
 
 
-**או'**| אומר.
+**או'** | אומר.
 
 
 ###### Variants on Bava Batra 10:12:29
@@ -13053,7 +13053,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:29](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:12:29)
 
 
-**וחומר**| ד וחומ'.
+**וחומר** | ד וחומ'.
 
 
 
@@ -13064,7 +13064,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:13:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:13:1)
 
 
-**הבית**| ד המת.
+**הבית** | ד המת.
 
 
 ###### Variants on Bava Batra 10:13:2
@@ -13072,7 +13072,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:13:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:13:2)
 
 
-**ואילו ואילו**| ד אלו ואלו.
+**ואילו ואילו** | ד אלו ואלו.
 
 
 ###### Variants on Bava Batra 10:13:3
@@ -13080,7 +13080,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:13:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:13:3)
 
 
-**אילו ואילו**| ד אלו ואלו.
+**אילו ואילו** | ד אלו ואלו.
 
 
 ###### Variants on Bava Batra 10:13:4
@@ -13088,7 +13088,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:13:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:13:4)
 
 
-**אמ'**| א אמר.
+**אמ'** | א אמר.
 
 
 ###### Variants on Bava Batra 10:13:5
@@ -13096,7 +13096,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:13:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:13:5)
 
 
-**הלל**| א הילל.
+**הלל** | א הילל.
 
 
 ###### Variants on Bava Batra 10:13:6
@@ -13104,7 +13104,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:13:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/10:13:6)
 
 
-**שהנכסים**| ד שהנכסין.
+**שהנכסים** | ד שהנכסין.
 
 
 
@@ -13118,7 +13118,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:1)
 
 
-**שכתב**| א שכתבו ד שכת'.
+**שכתב** | א שכתבו ד שכת'.
 
 
 ###### Variants on Bava Batra 11:1:2
@@ -13126,7 +13126,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:2)
 
 
-**עדיו**| א עידיו.
+**עדיו** | א עידיו.
 
 
 ###### Variants on Bava Batra 11:1:3
@@ -13134,7 +13134,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:3)
 
 
-**מקושר שכתוב**| א ומקושר שכתבו ד מקוש' שכת'.
+**מקושר שכתוב** | א ומקושר שכתבו ד מקוש' שכת'.
 
 
 ###### Variants on Bava Batra 11:1:4
@@ -13142,7 +13142,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:4)
 
 
-**שניהן**| א שניהם.
+**שניהן** | א שניהם.
 
 
 ###### Variants on Bava Batra 11:1:5
@@ -13150,7 +13150,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:5)
 
 
-**ר' חנניה**| ד רבי חנניא.
+**ר' חנניה** | ד רבי חנניא.
 
 
 ###### Variants on Bava Batra 11:1:6
@@ -13158,7 +13158,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:6)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Bava Batra 11:1:7
@@ -13166,7 +13166,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:7)
 
 
-**שכת'**| א שקשור ד שכתוב.
+**שכת'** | א שקשור ד שכתוב.
 
 
 ###### Variants on Bava Batra 11:1:8
@@ -13174,7 +13174,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:8)
 
 
-**השיב**| א הושיב.
+**השיב** | א הושיב.
 
 
 ###### Variants on Bava Batra 11:1:9
@@ -13182,7 +13182,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:9)
 
 
-**על**| א על [דברי].
+**על** | א על [דברי].
 
 
 ###### Variants on Bava Batra 11:1:10
@@ -13190,7 +13190,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:10)
 
 
-**חנינא**| א חנניה ד חנניא.
+**חנינא** | א חנניה ד חנניא.
 
 
 ###### Variants on Bava Batra 11:1:11
@@ -13198,7 +13198,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:11)
 
 
-**גמליאל**| ד גמלי'.
+**גמליאל** | ד גמלי'.
 
 
 ###### Variants on Bava Batra 11:1:12
@@ -13206,7 +13206,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:12)
 
 
-**הוא אם**| ד הו' ואם.
+**הוא אם** | ד הו' ואם.
 
 
 ###### Variants on Bava Batra 11:1:13
@@ -13214,7 +13214,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:13)
 
 
-**אי זהו מקושר**| א ח' ד איזה הוא מקושר.
+**אי זהו מקושר** | א ח' ד איזה הוא מקושר.
 
 
 ###### Variants on Bava Batra 11:1:14
@@ -13222,7 +13222,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:14)
 
 
-**המלוה**| א הלווה.
+**המלוה** | א הלווה.
 
 
 ###### Variants on Bava Batra 11:1:15
@@ -13230,7 +13230,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:15)
 
 
-**ושם הלוה**| א שם המלוה ד ושם הלווה.
+**ושם הלוה** | א שם המלוה ד ושם הלווה.
 
 
 ###### Variants on Bava Batra 11:1:16
@@ -13238,7 +13238,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:16)
 
 
-**מקום המוכר**| א [שם הלוקח] שם המוכר ד [מקום הלוקח] מקו' המוכר.
+**מקום המוכר** | א [שם הלוקח] שם המוכר ד [מקום הלוקח] מקו' המוכר.
 
 
 ###### Variants on Bava Batra 11:1:17
@@ -13246,7 +13246,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:17)
 
 
-**מקום3**| ד מקו'.
+**מקום3** | ד מקו'.
 
 
 ###### Variants on Bava Batra 11:1:18
@@ -13254,7 +13254,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:18)
 
 
-**קושרו**| א קושרן.
+**קושרו** | א קושרן.
 
 
 ###### Variants on Bava Batra 11:1:19
@@ -13262,7 +13262,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:1:19)
 
 
-**והעדים**| ד והעדי'.
+**והעדים** | ד והעדי'.
 
 
 
@@ -13273,7 +13273,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:1)
 
 
-**של שטר**| ד שלשטר.
+**של שטר** | ד שלשטר.
 
 
 ###### Variants on Bava Batra 11:2:2
@@ -13281,7 +13281,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:2)
 
 
-**פל'1**| א ד פלוני.
+**פל'1** | א ד פלוני.
 
 
 ###### Variants on Bava Batra 11:2:3
@@ -13289,7 +13289,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:3)
 
 
-**פלנית**| א ד פלוני.
+**פלנית** | א ד פלוני.
 
 
 ###### Variants on Bava Batra 11:2:4
@@ -13297,7 +13297,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:4)
 
 
-**בחדש פל' בשנה פל'**| א בחודש פל' בשנת פל' ד בחדש פלוני בשנה פלונית.
+**בחדש פל' בשנה פל'** | א בחודש פל' בשנת פל' ד בחדש פלוני בשנה פלונית.
 
 
 ###### Variants on Bava Batra 11:2:5
@@ -13305,7 +13305,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:5)
 
 
-**פל'**| ד פלוני.
+**פל'** | ד פלוני.
 
 
 ###### Variants on Bava Batra 11:2:6
@@ -13313,7 +13313,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:6)
 
 
-**שם היום בו**| א ד בו שם היום.
+**שם היום בו** | א ד בו שם היום.
 
 
 ###### Variants on Bava Batra 11:2:7
@@ -13321,7 +13321,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:7)
 
 
-**התחתונ'**| א ד התחתונה.
+**התחתונ'** | א ד התחתונה.
 
 
 ###### Variants on Bava Batra 11:2:8
@@ -13329,7 +13329,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:8)
 
 
-**כתוב**| א ד כתב.
+**כתוב** | א ד כתב.
 
 
 ###### Variants on Bava Batra 11:2:9
@@ -13337,7 +13337,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:9)
 
 
-**בו**| ד ח'.
+**בו** | ד ח'.
 
 
 ###### Variants on Bava Batra 11:2:10
@@ -13345,7 +13345,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:10)
 
 
-**אותו**| א אותה.
+**אותו** | א אותה.
 
 
 ###### Variants on Bava Batra 11:2:11
@@ -13353,7 +13353,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:11)
 
 
-**חדש**| א שבת ד חודש.
+**חדש** | א שבת ד חודש.
 
 
 ###### Variants on Bava Batra 11:2:12
@@ -13361,7 +13361,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:12)
 
 
-**לא כת' בו - שנה1**| א ח'.
+**לא כת' בו - שנה1** | א ח'.
 
 
 ###### Variants on Bava Batra 11:2:13
@@ -13369,7 +13369,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:13)
 
 
-**כת'**| ד כתב.
+**כת'** | ד כתב.
 
 
 ###### Variants on Bava Batra 11:2:14
@@ -13377,7 +13377,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:14)
 
 
-**חדש**| ד חודש.
+**חדש** | ד חודש.
 
 
 ###### Variants on Bava Batra 11:2:15
@@ -13385,7 +13385,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:15)
 
 
-**כת' בו**| א כתב בו [שם] ד [היה] כתוב בו [שם].
+**כת' בו** | א כתב בו [שם] ד [היה] כתוב בו [שם].
 
 
 ###### Variants on Bava Batra 11:2:16
@@ -13393,7 +13393,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:16)
 
 
-**היה**| א היתה.
+**היה** | א היתה.
 
 
 ###### Variants on Bava Batra 11:2:17
@@ -13401,7 +13401,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:17)
 
 
-**כת'**| א כתב ד כתוב.
+**כת'** | א כתב ד כתוב.
 
 
 ###### Variants on Bava Batra 11:2:18
@@ -13409,7 +13409,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:18)
 
 
-**דהב**| א זהב.
+**דהב** | א זהב.
 
 
 ###### Variants on Bava Batra 11:2:19
@@ -13417,7 +13417,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:19)
 
 
-**דינר**| כ"ה בד. בא ח'. ב שני דינרין.
+**דינר** | כ"ה בד. בא ח'. ב שני דינרין.
 
 
 ###### Variants on Bava Batra 11:2:20
@@ -13425,7 +13425,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:20](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:20)
 
 
-**של**| א ח'.
+**של** | א ח'.
 
 
 ###### Variants on Bava Batra 11:2:21
@@ -13433,7 +13433,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:21](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:21)
 
 
-**דהב**| א זהב.
+**דהב** | א זהב.
 
 
 ###### Variants on Bava Batra 11:2:22
@@ -13441,7 +13441,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:22](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:22)
 
 
-**בשני**| ד כשני.
+**בשני** | ד כשני.
 
 
 ###### Variants on Bava Batra 11:2:23
@@ -13449,7 +13449,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:23](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:23)
 
 
-**כסף**| ד דהב.
+**כסף** | ד דהב.
 
 
 ###### Variants on Bava Batra 11:2:24
@@ -13457,7 +13457,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:24](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:24)
 
 
-**דינרין2**| ד דינרי'.
+**דינרין2** | ד דינרי'.
 
 
 ###### Variants on Bava Batra 11:2:25
@@ -13465,7 +13465,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:25](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:25)
 
 
-**ודינר של זהב**| א ח' ד כדינר של זהב.
+**ודינר של זהב** | א ח' ד כדינר של זהב.
 
 
 ###### Variants on Bava Batra 11:2:26
@@ -13473,7 +13473,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:26](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:26)
 
 
-**היה כת' - כסף1**| א ח'.
+**היה כת' - כסף1** | א ח'.
 
 
 ###### Variants on Bava Batra 11:2:27
@@ -13481,7 +13481,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:27](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:27)
 
 
-**כת' בו**| ד כתוב.
+**כת' בו** | ד כתוב.
 
 
 ###### Variants on Bava Batra 11:2:28
@@ -13489,7 +13489,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:28](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:28)
 
 
-**כשני**| א בשני.
+**כשני** | א בשני.
 
 
 ###### Variants on Bava Batra 11:2:29
@@ -13497,7 +13497,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:29](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:29)
 
 
-**דינרין**| ד כסף דינרין.
+**דינרין** | ד כסף דינרין.
 
 
 ###### Variants on Bava Batra 11:2:30
@@ -13505,7 +13505,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:30](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:30)
 
 
-**פחות**| א פחו'.
+**פחות** | א פחו'.
 
 
 ###### Variants on Bava Batra 11:2:31
@@ -13513,7 +13513,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:31](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:31)
 
 
-**דאינון**| ד דאינין.
+**דאינון** | ד דאינין.
 
 
 ###### Variants on Bava Batra 11:2:32
@@ -13521,7 +13521,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:32](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:32)
 
 
-**דיחמי**| א דחמי.
+**דיחמי** | א דחמי.
 
 
 ###### Variants on Bava Batra 11:2:33
@@ -13529,7 +13529,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:33](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:33)
 
 
-**של**| א ד ח'.
+**של** | א ד ח'.
 
 
 ###### Variants on Bava Batra 11:2:34
@@ -13537,7 +13537,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:34](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:34)
 
 
-**דריאבון**| א דריכון.
+**דריאבון** | א דריכון.
 
 
 ###### Variants on Bava Batra 11:2:35
@@ -13545,7 +13545,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:35](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:35)
 
 
-**שדריאבון**| א שדריכון.
+**שדריאבון** | א שדריכון.
 
 
 ###### Variants on Bava Batra 11:2:36
@@ -13553,7 +13553,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:36](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:36)
 
 
-**שוה**| א ח'.
+**שוה** | א ח'.
 
 
 ###### Variants on Bava Batra 11:2:37
@@ -13561,7 +13561,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:37](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:37)
 
 
-**ונותן**| א והנותן.
+**ונותן** | א והנותן.
 
 
 ###### Variants on Bava Batra 11:2:38
@@ -13569,7 +13569,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:38](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:38)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Bava Batra 11:2:39
@@ -13577,7 +13577,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:39](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:39)
 
 
-**ואמ'**| א ד ואמר.
+**ואמ'** | א ד ואמר.
 
 
 ###### Variants on Bava Batra 11:2:40
@@ -13585,7 +13585,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:40](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:40)
 
 
-**דהב**| ד זהב.
+**דהב** | ד זהב.
 
 
 ###### Variants on Bava Batra 11:2:41
@@ -13593,7 +13593,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:41](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:41)
 
 
-**של**| א ח'.
+**של** | א ח'.
 
 
 ###### Variants on Bava Batra 11:2:42
@@ -13601,7 +13601,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:42](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:42)
 
 
-**דריאבון**| א דרייכון.
+**דריאבון** | א דרייכון.
 
 
 ###### Variants on Bava Batra 11:2:43
@@ -13609,7 +13609,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:43](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:2:43)
 
 
-**שדריאבון שוה**| א שדרייכון שווה.
+**שדריאבון שוה** | א שדרייכון שווה.
 
 
 
@@ -13620,7 +13620,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:1)
 
 
-**בבל**| ד בבבל.
+**בבל** | ד בבבל.
 
 
 ###### Variants on Bava Batra 11:3:2
@@ -13628,7 +13628,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:2)
 
 
-**כסף**| א שטר.
+**כסף** | א שטר.
 
 
 ###### Variants on Bava Batra 11:3:3
@@ -13636,7 +13636,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:3)
 
 
-**ארץ1**| ד בארץ.
+**ארץ1** | ד בארץ.
 
 
 ###### Variants on Bava Batra 11:3:4
@@ -13644,7 +13644,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:4)
 
 
-**ישראל1**| א ישר'.
+**ישראל1** | א ישר'.
 
 
 ###### Variants on Bava Batra 11:3:5
@@ -13652,7 +13652,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:5)
 
 
-**כסף2**| ב שטר (נקוד למחיקה ונכתב בגליון) כסף.
+**כסף2** | ב שטר (נקוד למחיקה ונכתב בגליון) כסף.
 
 
 ###### Variants on Bava Batra 11:3:6
@@ -13660,7 +13660,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:6)
 
 
-**ישראל2**| א ד ישר'.
+**ישראל2** | א ד ישר'.
 
 
 ###### Variants on Bava Batra 11:3:7
@@ -13668,7 +13668,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:7)
 
 
-**היה - ישראל**| א ח'.
+**היה - ישראל** | א ח'.
 
 
 ###### Variants on Bava Batra 11:3:8
@@ -13676,7 +13676,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:8)
 
 
-**כת'**| ד כתוב.
+**כת'** | ד כתוב.
 
 
 ###### Variants on Bava Batra 11:3:9
@@ -13684,7 +13684,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:9)
 
 
-**ישראל**| ד ישר'.
+**ישראל** | ד ישר'.
 
 
 ###### Variants on Bava Batra 11:3:10
@@ -13692,7 +13692,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:10)
 
 
-**כת'**| א כתוב ד כתב.
+**כת'** | א כתוב ד כתב.
 
 
 ###### Variants on Bava Batra 11:3:11
@@ -13700,7 +13700,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:11)
 
 
-**בו**| ד ח'.
+**בו** | ד ח'.
 
 
 ###### Variants on Bava Batra 11:3:12
@@ -13708,7 +13708,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:12)
 
 
-**הרי זה**| א ח'.
+**הרי זה** | א ח'.
 
 
 ###### Variants on Bava Batra 11:3:13
@@ -13716,7 +13716,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:3:13)
 
 
-**כל**| א בכל.
+**כל** | א בכל.
 
 
 
@@ -13727,7 +13727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:1)
 
 
-**שכת' (ב"פ)**| א ד שכתוב.
+**שכת' (ב"פ)** | א ד שכתוב.
 
 
 ###### Variants on Bava Batra 11:4:2
@@ -13735,7 +13735,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:2)
 
 
-**לוה פל' מן פל'**| א ליווה פלוני מפלוני ד לווה פלוני מן פלוני.
+**לוה פל' מן פל'** | א ליווה פלוני מפלוני ד לווה פלוני מן פלוני.
 
 
 ###### Variants on Bava Batra 11:4:3
@@ -13743,7 +13743,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:3)
 
 
-**ובין**| א בין.
+**ובין** | א בין.
 
 
 ###### Variants on Bava Batra 11:4:4
@@ -13751,7 +13751,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:4)
 
 
-**פל' לויתי מן פל'**| א פלוני בן פלוני לויתי מפלוני ד פלוני לויתי מן פלוני.
+**פל' לויתי מן פל'** | א פלוני בן פלוני לויתי מפלוני ד פלוני לויתי מן פלוני.
 
 
 ###### Variants on Bava Batra 11:4:5
@@ -13759,7 +13759,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:5)
 
 
-**אותות**| א אותיות.
+**אותות** | א אותיות.
 
 
 ###### Variants on Bava Batra 11:4:6
@@ -13767,7 +13767,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:6)
 
 
-**חנן**| א חננ (נקוד למחיקה) חנן.
+**חנן** | א חננ (נקוד למחיקה) חנן.
 
 
 ###### Variants on Bava Batra 11:4:7
@@ -13775,7 +13775,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:7)
 
 
-**ובין**| א בין.
+**ובין** | א בין.
 
 
 ###### Variants on Bava Batra 11:4:8
@@ -13783,7 +13783,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:8)
 
 
-**מקימין (ב"פ)**| א ד מקיימין.
+**מקימין (ב"פ)** | א ד מקיימין.
 
 
 ###### Variants on Bava Batra 11:4:9
@@ -13791,7 +13791,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:9)
 
 
-**על שני אותות**| א ועל שתי אותיות ד על שני אותיות.
+**על שני אותות** | א ועל שתי אותיות ד על שני אותיות.
 
 
 ###### Variants on Bava Batra 11:4:10
@@ -13799,7 +13799,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:10)
 
 
-**ואי זהו**| א ד ואיזהו.
+**ואי זהו** | א ד ואיזהו.
 
 
 ###### Variants on Bava Batra 11:4:11
@@ -13807,7 +13807,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:11)
 
 
-**קיומו**| א קייומו.
+**קיומו** | א קייומו.
 
 
 ###### Variants on Bava Batra 11:4:12
@@ -13815,7 +13815,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:12)
 
 
-**פל'**| א ד פלוני.
+**פל'** | א ד פלוני.
 
 
 ###### Variants on Bava Batra 11:4:13
@@ -13823,7 +13823,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:13)
 
 
-**מן פל'**| א מפלוני ד מן פלני ופלני.
+**מן פל'** | א מפלוני ד מן פלני ופלני.
 
 
 ###### Variants on Bava Batra 11:4:14
@@ -13831,7 +13831,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:14)
 
 
-**ופל' לוה הימנו**| א או אני פלוני בן פלוני (אות מחוקה) ופל' ופל' ליווה הימנו ד ופלוני לווה המנו.
+**ופל' לוה הימנו** | א או אני פלוני בן פלוני (אות מחוקה) ופל' ופל' ליווה הימנו ד ופלוני לווה המנו.
 
 
 ###### Variants on Bava Batra 11:4:15
@@ -13839,7 +13839,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:15)
 
 
-**קישרו**| א קישור ד קושרו.
+**קישרו** | א קישור ד קושרו.
 
 
 ###### Variants on Bava Batra 11:4:16
@@ -13847,7 +13847,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:4:16)
 
 
-**והעדים**| א ועדים.
+**והעדים** | א ועדים.
 
 
 
@@ -13858,7 +13858,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:5:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:5:1)
 
 
-**אשה**| א האשה.
+**אשה** | א האשה.
 
 
 ###### Variants on Bava Batra 11:5:2
@@ -13866,7 +13866,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:5:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:5:2)
 
 
-**מדעת**| ד מדע'.
+**מדעת** | ד מדע'.
 
 
 ###### Variants on Bava Batra 11:5:3
@@ -13874,7 +13874,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:5:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:5:3)
 
 
-**אשה**| א האשה.
+**אשה** | א האשה.
 
 
 ###### Variants on Bava Batra 11:5:4
@@ -13882,7 +13882,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:5:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:5:4)
 
 
-**שחרור**| א [כותבין שטר] שיחרור ד [כותבי'] שחרו'.
+**שחרור** | א [כותבין שטר] שיחרור ד [כותבי'] שחרו'.
 
 
 ###### Variants on Bava Batra 11:5:5
@@ -13898,7 +13898,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:5:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:5:6)
 
 
-**מדעת**| ד מדע'.
+**מדעת** | ד מדע'.
 
 
 ###### Variants on Bava Batra 11:5:7
@@ -13906,7 +13906,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:5:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:5:7)
 
 
-**אלא**| ד שלא.
+**אלא** | ד שלא.
 
 
 ###### Variants on Bava Batra 11:5:8
@@ -13914,7 +13914,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:5:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:5:8)
 
 
-**אונקלסיא**| א אנקלסיא ד אונק לסיא.
+**אונקלסיא** | א אנקלסיא ד אונק לסיא.
 
 
 
@@ -13925,7 +13925,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:6:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:6:1)
 
 
-**הפותיקאות**| א והפותיקאות.
+**הפותיקאות** | א והפותיקאות.
 
 
 ###### Variants on Bava Batra 11:6:2
@@ -13933,7 +13933,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:6:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:6:2)
 
 
-**הנותן**| א שניהם (נמחק) הנותן.
+**הנותן** | א שניהם (נמחק) הנותן.
 
 
 ###### Variants on Bava Batra 11:6:3
@@ -13941,7 +13941,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:6:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:6:3)
 
 
-**שטרי מקח - המקבל**| א ח'.
+**שטרי מקח - המקבל** | א ח'.
 
 
 ###### Variants on Bava Batra 11:6:4
@@ -13949,7 +13949,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:6:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:6:4)
 
 
-**שטרי עדים**| ד ח'.
+**שטרי עדים** | ד ח'.
 
 
 ###### Variants on Bava Batra 11:6:5
@@ -13957,7 +13957,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:6:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:6:5)
 
 
-**עריסיות**| ד אר סיות.
+**עריסיות** | ד אר סיות.
 
 
 ###### Variants on Bava Batra 11:6:6
@@ -13965,7 +13965,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:6:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:6:6)
 
 
-**וקבלת**| ד וקבלה.
+**וקבלת** | ד וקבלה.
 
 
 
@@ -13976,7 +13976,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:7:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:7:1)
 
 
-**גזרי דינין ופרוסבלין**| א גיזרי דינין ופרוסבולין ד גזרידין ופרוסבלין.
+**גזרי דינין ופרוסבלין** | א גיזרי דינין ופרוסבולין ד גזרידין ופרוסבלין.
 
 
 ###### Variants on Bava Batra 11:7:2
@@ -13984,7 +13984,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:7:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:7:2)
 
 
-**שניהן**| א שניהם.
+**שניהן** | א שניהם.
 
 
 ###### Variants on Bava Batra 11:7:3
@@ -13992,7 +13992,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:7:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:7:3)
 
 
-**ור' או' אומ'**| א ור' אומ' אומר ד רבי אומ' אומ'.
+**ור' או' אומ'** | א ור' אומ' אומר ד רבי אומ' אומ'.
 
 
 ###### Variants on Bava Batra 11:7:4
@@ -14000,7 +14000,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:7:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:7:4)
 
 
-**פרוסבול**| א פרוזבולין ד בפרוסבול.
+**פרוסבול** | א פרוזבולין ד בפרוסבול.
 
 
 ###### Variants on Bava Batra 11:7:5
@@ -14008,7 +14008,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:7:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:7:5)
 
 
-**הלוה**| א המלוה ד הלווה.
+**הלוה** | א המלוה ד הלווה.
 
 
 
@@ -14019,7 +14019,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:8:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:8:1)
 
 
-**את השטר**| א שטרות.
+**את השטר** | א שטרות.
 
 
 ###### Variants on Bava Batra 11:8:2
@@ -14027,7 +14027,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:8:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:8:2)
 
 
-**מעברית**| א מעיברית.
+**מעברית** | א מעיברית.
 
 
 ###### Variants on Bava Batra 11:8:3
@@ -14035,7 +14035,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:8:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:8:3)
 
 
-**ליונית**| א ד ליוונית.
+**ליונית** | א ד ליוונית.
 
 
 ###### Variants on Bava Batra 11:8:4
@@ -14043,7 +14043,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:8:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:8:4)
 
 
-**ומיונית**| א ומיוונית.
+**ומיונית** | א ומיוונית.
 
 
 ###### Variants on Bava Batra 11:8:5
@@ -14051,7 +14051,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:8:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:8:5)
 
 
-**לעברית**| א לעיברית.
+**לעברית** | א לעיברית.
 
 
 ###### Variants on Bava Batra 11:8:6
@@ -14059,7 +14059,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:8:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:8:6)
 
 
-**קיום**| א קייום ד קיו'.
+**קיום** | א קייום ד קיו'.
 
 
 ###### Variants on Bava Batra 11:8:7
@@ -14067,7 +14067,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:8:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:8:7)
 
 
-**בית דין**| א ח'.
+**בית דין** | א ח'.
 
 
 
@@ -14078,7 +14078,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:1)
 
 
-**נימוק**| א נמחק ד נימחק.
+**נימוק** | א נמחק ד נימחק.
 
 
 ###### Variants on Bava Batra 11:9:2
@@ -14086,7 +14086,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:2)
 
 
-**שהרקיב**| א שהרקיע.
+**שהרקיב** | א שהרקיע.
 
 
 ###### Variants on Bava Batra 11:9:3
@@ -14094,7 +14094,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:3)
 
 
-**מביאו - קיום**| ד ח'.
+**מביאו - קיום** | ד ח'.
 
 
 ###### Variants on Bava Batra 11:9:4
@@ -14102,7 +14102,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:4)
 
 
-**ועושה**| א ועושין.
+**ועושה** | א ועושין.
 
 
 ###### Variants on Bava Batra 11:9:5
@@ -14110,7 +14110,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:5)
 
 
-**בית דין קיום**| א קייום בית דין.
+**בית דין קיום** | א קייום בית דין.
 
 
 ###### Variants on Bava Batra 11:9:6
@@ -14118,7 +14118,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:6)
 
 
-**נימוק - דין1**| א ח'.
+**נימוק - דין1** | א ח'.
 
 
 ###### Variants on Bava Batra 11:9:7
@@ -14126,7 +14126,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:7)
 
 
-**לבית**| ד לבי'.
+**לבית** | ד לבי'.
 
 
 ###### Variants on Bava Batra 11:9:8
@@ -14134,7 +14134,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:8)
 
 
-**מביא**| א מביאין.
+**מביא** | א מביאין.
 
 
 ###### Variants on Bava Batra 11:9:9
@@ -14142,7 +14142,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:9)
 
 
-**קיום2**| א קייום.
+**קיום2** | א קייום.
 
 
 ###### Variants on Bava Batra 11:9:10
@@ -14150,7 +14150,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:10)
 
 
-**אי זהו**| א ד איזהו.
+**אי זהו** | א ד איזהו.
 
 
 ###### Variants on Bava Batra 11:9:11
@@ -14158,7 +14158,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:11)
 
 
-**פל' (ג"פ)**| ד פלוני.
+**פל' (ג"פ)** | ד פלוני.
 
 
 ###### Variants on Bava Batra 11:9:12
@@ -14166,7 +14166,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:12)
 
 
-**מתכוונת**| א מכוונת.
+**מתכוונת** | א מכוונת.
 
 
 ###### Variants on Bava Batra 11:9:13
@@ -14174,7 +14174,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:13)
 
 
-**ראיה**| ד ראייה.
+**ראיה** | ד ראייה.
 
 
 ###### Variants on Bava Batra 11:9:14
@@ -14182,7 +14182,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:14)
 
 
-**צריך להביא**| א אין גובה עד שיביא.
+**צריך להביא** | א אין גובה עד שיביא.
 
 
 ###### Variants on Bava Batra 11:9:15
@@ -14190,7 +14190,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:9:15)
 
 
-**ראיה**| ד ראייה.
+**ראיה** | ד ראייה.
 
 
 
@@ -14201,7 +14201,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:1)
 
 
-**מחק**| ד מחוק.
+**מחק** | ד מחוק.
 
 
 ###### Variants on Bava Batra 11:10:2
@@ -14209,7 +14209,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:2)
 
 
-**שטר**| א ד [ואם החזירו למטה אפילו מגופו כשר (ד כשר)] שטר.
+**שטר** | א ד [ואם החזירו למטה אפילו מגופו כשר (ד כשר)] שטר.
 
 
 ###### Variants on Bava Batra 11:10:3
@@ -14217,7 +14217,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:3)
 
 
-**עדיו**| א ד עידיו.
+**עדיו** | א ד עידיו.
 
 
 ###### Variants on Bava Batra 11:10:4
@@ -14225,7 +14225,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:4)
 
 
-**שאילת (ב"פ)**| ד שאלת.
+**שאילת (ב"פ)** | ד שאלת.
 
 
 ###### Variants on Bava Batra 11:10:5
@@ -14233,7 +14233,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:5)
 
 
-**דבר**| א דבר [אחד].
+**דבר** | א דבר [אחד].
 
 
 ###### Variants on Bava Batra 11:10:6
@@ -14241,7 +14241,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:6)
 
 
-**מעניינו**| א ד מעיניינו.
+**מעניינו** | א ד מעיניינו.
 
 
 ###### Variants on Bava Batra 11:10:7
@@ -14249,7 +14249,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:7)
 
 
-**שטר כשר**| א שטר [כתבו עדיו בדף זה וחתמו עידיו בדף השיני פסול החזיר בו דבר אחד או שני דברים מעיניינו של שטר] כשר ד שטר כשר [כתבו בדף זה וחתמו עדיו בדף השני פסול].
+**שטר כשר** | א שטר [כתבו עדיו בדף זה וחתמו עידיו בדף השיני פסול החזיר בו דבר אחד או שני דברים מעיניינו של שטר] כשר ד שטר כשר [כתבו בדף זה וחתמו עדיו בדף השני פסול].
 
 
 ###### Variants on Bava Batra 11:10:8
@@ -14257,7 +14257,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:8)
 
 
-**שני**| א שְנֵי.
+**שני** | א שְנֵי.
 
 
 ###### Variants on Bava Batra 11:10:9
@@ -14265,7 +14265,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:9)
 
 
-**שיטין**| ד שטין.
+**שיטין** | ד שטין.
 
 
 ###### Variants on Bava Batra 11:10:10
@@ -14273,7 +14273,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:10)
 
 
-**מיכן**| ד מכאן.
+**מיכן** | ד מכאן.
 
 
 ###### Variants on Bava Batra 11:10:11
@@ -14281,7 +14281,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:11)
 
 
-**יהו**| ד יהיו.
+**יהו** | ד יהיו.
 
 
 ###### Variants on Bava Batra 11:10:12
@@ -14289,7 +14289,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:12)
 
 
-**עדים**| א ח' ד עדיו.
+**עדים** | א ח' ד עדיו.
 
 
 ###### Variants on Bava Batra 11:10:13
@@ -14297,7 +14297,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:13)
 
 
-**נקרין**| א נקראין.
+**נקרין** | א נקראין.
 
 
 ###### Variants on Bava Batra 11:10:14
@@ -14305,7 +14305,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:14)
 
 
-**אלעזר**| א אלע' ד אליעזר.
+**אלעזר** | א אלע' ד אליעזר.
 
 
 ###### Variants on Bava Batra 11:10:15
@@ -14313,7 +14313,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:15)
 
 
-**אומ'**| א או' ד אומר.
+**אומ'** | א או' ד אומר.
 
 
 ###### Variants on Bava Batra 11:10:16
@@ -14321,7 +14321,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:16)
 
 
-**שיטה**| ד שטה.
+**שיטה** | ד שטה.
 
 
 ###### Variants on Bava Batra 11:10:17
@@ -14329,7 +14329,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:17)
 
 
-**דוסתאי**| ד דוסתיי.
+**דוסתאי** | ד דוסתיי.
 
 
 ###### Variants on Bava Batra 11:10:18
@@ -14337,7 +14337,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:18)
 
 
-**ינאי**| ד יינאי.
+**ינאי** | ד יינאי.
 
 
 ###### Variants on Bava Batra 11:10:19
@@ -14345,7 +14345,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:10:19)
 
 
-**אומ'**| א אמר.
+**אומ'** | א אמר.
 
 
 
@@ -14356,7 +14356,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:11:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:11:1)
 
 
-**הראשונים קרובין**| א הראשונים קרובים ד הראשוני' קרובי'.
+**הראשונים קרובין** | א הראשונים קרובים ד הראשוני' קרובי'.
 
 
 ###### Variants on Bava Batra 11:11:2
@@ -14364,7 +14364,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:11:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:11:2)
 
 
-**עדות**| א העדות.
+**עדות** | א העדות.
 
 
 ###### Variants on Bava Batra 11:11:3
@@ -14372,7 +14372,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:11:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:11:3)
 
 
-**עדים**| א עדות.
+**עדים** | א עדות.
 
 
 ###### Variants on Bava Batra 11:11:4
@@ -14380,7 +14380,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:11:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:11:4)
 
 
-**בחמשה2**| א מחמשה.
+**בחמשה2** | א מחמשה.
 
 
 ###### Variants on Bava Batra 11:11:5
@@ -14388,7 +14388,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:11:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:11:5)
 
 
-**נתקרע2**| א ד נקרע.
+**נתקרע2** | א ד נקרע.
 
 
 ###### Variants on Bava Batra 11:11:6
@@ -14396,7 +14396,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:11:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:11:6)
 
 
-**נימוק**| ד מחוק.
+**נימוק** | ד מחוק.
 
 
 ###### Variants on Bava Batra 11:11:7
@@ -14404,7 +14404,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:11:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:11:7)
 
 
-**נימוק**| א נמחק.
+**נימוק** | א נמחק.
 
 
 ###### Variants on Bava Batra 11:11:8
@@ -14412,7 +14412,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:11:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:11:8)
 
 
-**ניטשטש**| ד שנטשטש.
+**ניטשטש** | ד שנטשטש.
 
 
 
@@ -14423,7 +14423,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:12:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:12:1)
 
 
-**האחין**| א האחים.
+**האחין** | א האחים.
 
 
 ###### Variants on Bava Batra 11:12:2
@@ -14431,7 +14431,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:12:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:12:2)
 
 
-**יאמר**| ד יאמ'.
+**יאמר** | ד יאמ'.
 
 
 ###### Variants on Bava Batra 11:12:3
@@ -14439,7 +14439,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:12:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:12:3)
 
 
-**כנגדך**| א כנגדו ד כנגדן.
+**כנגדך** | א כנגדו ד כנגדן.
 
 
 ###### Variants on Bava Batra 11:12:4
@@ -14447,7 +14447,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:12:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:12:4)
 
 
-**ומרחיץ**| ד ומרחץ.
+**ומרחיץ** | ד ומרחץ.
 
 
 ###### Variants on Bava Batra 11:12:5
@@ -14455,7 +14455,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:12:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:12:5)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Bava Batra 11:12:6
@@ -14463,7 +14463,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:12:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:12:6)
 
 
-**לאמצע**| א מן האמצע.
+**לאמצע** | א מן האמצע.
 
 
 ###### Variants on Bava Batra 11:12:7
@@ -14471,7 +14471,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:12:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:12:7)
 
 
-**אביהן שכר**| א אביהם לַשַכר.
+**אביהן שכר** | א אביהם לַשַכר.
 
 
 ###### Variants on Bava Batra 11:12:8
@@ -14479,7 +14479,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:12:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:12:8)
 
 
-**הגת**| א גת.
+**הגת** | א גת.
 
 
 
@@ -14490,7 +14490,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:1)
 
 
-**האומ'**| א האו' ד האומר.
+**האומ'** | א האו' ד האומר.
 
 
 ###### Variants on Bava Batra 11:13:2
@@ -14498,7 +14498,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:2)
 
 
-**טבי**| ד טבין.
+**טבי** | ד טבין.
 
 
 ###### Variants on Bava Batra 11:13:3
@@ -14506,7 +14506,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:3)
 
 
-**אותו**| א ד ח'.
+**אותו** | א ד ח'.
 
 
 ###### Variants on Bava Batra 11:13:4
@@ -14514,7 +14514,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:4)
 
 
-**שניהן**| א שניהם.
+**שניהן** | א שניהם.
 
 
 ###### Variants on Bava Batra 11:13:5
@@ -14522,7 +14522,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:5)
 
 
-**משניהן**| א משניהם.
+**משניהן** | א משניהם.
 
 
 ###### Variants on Bava Batra 11:13:6
@@ -14530,7 +14530,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:6)
 
 
-**מהן**| א מהם.
+**מהן** | א מהם.
 
 
 ###### Variants on Bava Batra 11:13:7
@@ -14538,7 +14538,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:7)
 
 
-**לומ'**| א ד לומר.
+**לומ'** | א ד לומר.
 
 
 ###### Variants on Bava Batra 11:13:8
@@ -14546,7 +14546,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:8)
 
 
-**ולזה לא**| א ולומר (נקוד למחיקה) וְלא (נימחק ושוב נוקד להדגשה) לזה.
+**ולזה לא** | א ולומר (נקוד למחיקה) וְלא (נימחק ושוב נוקד להדגשה) לזה.
 
 
 ###### Variants on Bava Batra 11:13:9
@@ -14554,7 +14554,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:9)
 
 
-**שניהם חולקין בשוה**| ד שניה' חולקי' בשווה.
+**שניהם חולקין בשוה** | ד שניה' חולקי' בשווה.
 
 
 ###### Variants on Bava Batra 11:13:10
@@ -14562,7 +14562,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:10)
 
 
-**שניהם**| ד שניהן.
+**שניהם** | ד שניהן.
 
 
 ###### Variants on Bava Batra 11:13:11
@@ -14570,7 +14570,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:11)
 
 
-**בשוה**| ד בשווה.
+**בשוה** | ד בשווה.
 
 
 ###### Variants on Bava Batra 11:13:12
@@ -14578,7 +14578,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:12)
 
 
-**שטר**| א ח'.
+**שטר** | א ח'.
 
 
 ###### Variants on Bava Batra 11:13:13
@@ -14586,7 +14586,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:13)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Bava Batra 11:13:14
@@ -14594,7 +14594,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:14)
 
 
-**שחיב**| א שהוא חייב ד שחייב.
+**שחיב** | א שהוא חייב ד שחייב.
 
 
 ###### Variants on Bava Batra 11:13:15
@@ -14602,7 +14602,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:15)
 
 
-**לו2**| א ח'.
+**לו2** | א ח'.
 
 
 ###### Variants on Bava Batra 11:13:16
@@ -14610,7 +14610,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:16)
 
 
-**שלי היא1**| א ד ח'.
+**שלי היא1** | א ד ח'.
 
 
 ###### Variants on Bava Batra 11:13:17
@@ -14618,7 +14618,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:17](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:17)
 
 
-**היא2**| א הוא.
+**היא2** | א הוא.
 
 
 ###### Variants on Bava Batra 11:13:18
@@ -14626,7 +14626,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:18](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:18)
 
 
-**ממני**| ד ממנו.
+**ממני** | ד ממנו.
 
 
 ###### Variants on Bava Batra 11:13:19
@@ -14634,7 +14634,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:19](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:19)
 
 
-**שטרו - פרוע**| א שטרות של יוׁסֵף בן שִמְע' פרועין.
+**שטרו - פרוע** | א שטרות של יוׁסֵף בן שִמְע' פרועין.
 
 
 ###### Variants on Bava Batra 11:13:20
@@ -14642,7 +14642,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:20](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:20)
 
 
-**גובה2**| ד גוב'.
+**גובה2** | ד גוב'.
 
 
 ###### Variants on Bava Batra 11:13:21
@@ -14650,7 +14650,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:21](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:21)
 
 
-**מדעת**| ד מדע'.
+**מדעת** | ד מדע'.
 
 
 ###### Variants on Bava Batra 11:13:22
@@ -14658,7 +14658,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:22](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:13:22)
 
 
-**הלוה**| א ד הלווה.
+**הלוה** | א ד הלווה.
 
 
 
@@ -14669,7 +14669,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:14:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:14:1)
 
 
-**האומ'**| א האו' ד האומר.
+**האומ'** | א האו' ד האומר.
 
 
 ###### Variants on Bava Batra 11:14:2
@@ -14677,7 +14677,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:14:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:14:2)
 
 
-**שטרותיי**| א שטרותיו ד שטרותי.
+**שטרותיי** | א שטרותיו ד שטרותי.
 
 
 ###### Variants on Bava Batra 11:14:3
@@ -14685,7 +14685,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:14:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:14:3)
 
 
-**ידוע**| א יודע.
+**ידוע** | א יודע.
 
 
 ###### Variants on Bava Batra 11:14:4
@@ -14693,7 +14693,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:14:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:14:4)
 
 
-**אי זו היא**| א איזהו ד איזה הוא.
+**אי זו היא** | א איזהו ד איזה הוא.
 
 
 ###### Variants on Bava Batra 11:14:5
@@ -14701,7 +14701,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:14:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:14:5)
 
 
-**השטרות**| א שטרות.
+**השטרות** | א שטרות.
 
 
 ###### Variants on Bava Batra 11:14:6
@@ -14709,7 +14709,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:14:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:14:6)
 
 
-**המלוה1**| א מלוה.
+**המלוה1** | א מלוה.
 
 
 
@@ -14720,7 +14720,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:1](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:1)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Bava Batra 11:15:2
@@ -14728,7 +14728,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:2](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:2)
 
 
-**אמ'**| א א'.
+**אמ'** | א א'.
 
 
 ###### Variants on Bava Batra 11:15:3
@@ -14736,7 +14736,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:3](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:3)
 
 
-**שיפרע**| א שאפרע.
+**שיפרע** | א שאפרע.
 
 
 ###### Variants on Bava Batra 11:15:4
@@ -14744,7 +14744,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:4](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:4)
 
 
-**שירצה**| א שארצה.
+**שירצה** | א שארצה.
 
 
 ###### Variants on Bava Batra 11:15:5
@@ -14752,7 +14752,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:5](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:5)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Bava Batra 11:15:6
@@ -14760,7 +14760,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:6](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:6)
 
 
-**ידי**| א יד.
+**ידי** | א יד.
 
 
 ###### Variants on Bava Batra 11:15:7
@@ -14768,7 +14768,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:7](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:7)
 
 
-**מאחד**| כ"ה בא ד. ב ח'.
+**מאחד** | כ"ה בא ד. ב ח'.
 
 
 ###### Variants on Bava Batra 11:15:8
@@ -14776,7 +14776,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:8](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:8)
 
 
-**אמ'**| א א' ד אמר.
+**אמ'** | א א' ד אמר.
 
 
 ###### Variants on Bava Batra 11:15:9
@@ -14784,7 +14784,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:9](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:9)
 
 
-**שאפרע**| א שיפרע.
+**שאפרע** | א שיפרע.
 
 
 ###### Variants on Bava Batra 11:15:10
@@ -14792,7 +14792,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:10](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:10)
 
 
-**מידי**| ד מיד.
+**מידי** | ד מיד.
 
 
 ###### Variants on Bava Batra 11:15:11
@@ -14800,7 +14800,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:11](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:11)
 
 
-**הרי זה**| א ח'.
+**הרי זה** | א ח'.
 
 
 ###### Variants on Bava Batra 11:15:12
@@ -14808,7 +14808,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:12](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:12)
 
 
-**כתב**| ד כתב [בו].
+**כתב** | ד כתב [בו].
 
 
 ###### Variants on Bava Batra 11:15:13
@@ -14816,7 +14816,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:13](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:13)
 
 
-**כבר**| א ח'.
+**כבר** | א ח'.
 
 
 ###### Variants on Bava Batra 11:15:14
@@ -14824,7 +14824,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:14](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:14)
 
 
-**הימנו**| א ממך.
+**הימנו** | א ממך.
 
 
 ###### Variants on Bava Batra 11:15:15
@@ -14832,7 +14832,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:15](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:15)
 
 
-**הרי זה**| א ח'.
+**הרי זה** | א ח'.
 
 
 ###### Variants on Bava Batra 11:15:16
@@ -14840,5 +14840,5 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:16](https://torahapp.org/share/book/Variants%20on%20Bava%20Batra/r/11:15:16)
 
 
-**סליק - דסייען**| א סליק פירקא וסליק בבא בתרא ד סליק פירקא וסליקא לה תוספתא ממסכת בבא בתרא.
+**סליק - דסייען** | א סליק פירקא וסליק בבא בתרא ד סליק פירקא וסליקא לה תוספתא ממסכת בבא בתרא.
 

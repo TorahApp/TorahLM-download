@@ -5537,8 +5537,8 @@ Version (He): Wikisource (Segments: 982, License: unknown)
 
 
 צום קול ממון 
-**וּתְשׁוּבָה וּתְפִלָּה וּצְדָקָה 
-**מַעֲבִירִין אֶת־רֽוֹעַ הַגְּזֵרָה:
+**וּתְשׁוּבָה וּתְפִלָּה וּצְדָקָה** 
+מַעֲבִירִין אֶת־רֽוֹעַ הַגְּזֵרָה:
 
 
 ###### Machzor Yom Kippur Edot HaMizrach, Mussaf, Story of Rabbi Amnon of Mainz 5

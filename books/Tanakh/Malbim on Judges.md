@@ -33,7 +33,7 @@ Version (En): Trans. Betzalel Avraham Feinstein, 2026 (Segments: 590)
 **(א-ג) למה לא שאלו זאת עד עתה מי העולה בתחלה? ולמה אמר לשמעון ולא לשבט אחר?**
 
 
-Malbim on Judges — **The Questions** **(1–3) Why had they not asked until now, “Who shall go up first?” And why did he say to Shimon rather than to another tribe?**
+Malbim on Judges — **The Questions (1–3) Why had they not asked until now, “Who shall go up first?” And why did he say to Shimon rather than to another tribe?**
 
 
 ###### Malbim on Judges 1:1:2
@@ -98,7 +98,7 @@ Malbim on Judges — **The Questions** **(1–3) Why had they not asked until no
 **(ד) אחר שאמר שנתן ה' את הכנעני בידם ויכום בבזק איך אמר שוב שלחמו ושהכו את הכנעני?**
 
 
-**The Questions** **(4) After stating that Hashem delivered the Canaanite into their hand and they defeated them at Bezek, how can it then say again that they fought and struck the Canaanite?**
+**The Questions (4) After stating that Hashem delivered the Canaanite into their hand and they defeated them at Bezek, how can it then say again that they fought and struck the Canaanite?**
 
 
 ###### Malbim on Judges 1:4:2
@@ -190,7 +190,7 @@ Malbim on Judges — **The Questions** **(1–3) Why had they not asked until no
 **(ח-כב) שאל מהרי"א אם היה הכוונה לזכור כאן המלחמות שעשו בני יהודה אחרי מות יהושע מה ראה לזכור אחריו מלחמת חברון ודביר וענין עכסה וכבר נזכר לכידת חברון בספר יהושע ושם יחסה אל כלב?, ולמה זכר שנית ענין עכסה, ולמה חזר שנית שנתנו לכלב את חברון? במ"ש ואת היבוסי לא יכלו בני בנימין להורישם יקשה מג' פנים.**
 
 
-**The Questions** **(8–22) The Abarbanel asked: If the intention here was to recount the wars that the children of Judah waged after the death of Joshua, why did it see fit to mention afterward the war of Hebron and Debir and the matter of Achsah, when the capture of Hebron has already been recorded in the Book of Joshua, and there it is attributed to Caleb? And why is the matter of Achsah mentioned a second time? And why does it again state that Hebron was given to Caleb? With regard to what is written, “But the Jebusite the children of Benjamin could not dispossess,” this raises difficulty in three respects.**
+**The Questions (8–22) The Abarbanel asked: If the intention here was to recount the wars that the children of Judah waged after the death of Joshua, why did it see fit to mention afterward the war of Hebron and Debir and the matter of Achsah, when the capture of Hebron has already been recorded in the Book of Joshua, and there it is attributed to Caleb? And why is the matter of Achsah mentioned a second time? And why does it again state that Hebron was given to Caleb? With regard to what is written, “But the Jebusite the children of Benjamin could not dispossess,” this raises difficulty in three respects.**
 
 
 ###### Malbim on Judges 1:8:2
@@ -386,7 +386,7 @@ As our Sages said in the Midrash: “One to whom the secrets of the upper and th
 **(כג) לאיזה צורך ספר זאת? ודי שיאמר שכבשו עיר בית אל?**
 
 
-**The Questions** **(23) Why was it necessary to recount this? Would it not have been enough simply to state that they captured the city of Bethel?**
+**The Questions (23) Why was it necessary to recount this? Would it not have been enough simply to state that they captured the city of Bethel?**
 
 
 ###### Malbim on Judges 1:23:2
@@ -451,7 +451,7 @@ As our Sages said in the Midrash: “One to whom the secrets of the upper and th
 **(כז) הלא כבר אמר זה בספר יהושע סי' י"ז:**
 
 
-**The Questions** **(27) Was this not already mentioned in the Book of Joshua (ch. 17)?**
+**The Questions (27) Was this not already mentioned in the Book of Joshua (ch. 17)?**
 
 
 ###### Malbim on Judges 1:27:2
@@ -580,7 +580,7 @@ As our Sages said in the Midrash: “One to whom the secrets of the upper and th
 **(ב) למה בא אעלה אתכם עתיד במקום עבר?: (יא) למה חזר פה הספור ממיתת יהושע והזקנים שכבר נזכר בסוף יהודע?-מן פסוק יא עד סוף הקאפטיל באו דברים מכופלים ומיותרים ורובם אין להם שייכות לכאן כלל:**
 
 
-**The Questions** **(2) Why does the phrase “I will bring you up” appear in the future tense rather than in the past? (11) Why does it revert here to recount the death of Joshua and the elders, which has already been recorded at the end of the Book of Joshua? — From verse 11 until the end of the chapter there are duplications and apparent redundancies, most of which seem to bear no direct connection to this context.**
+**The Questions (2) Why does the phrase “I will bring you up” appear in the future tense rather than in the past? (11) Why does it revert here to recount the death of Joshua and the elders, which has already been recorded at the end of the Book of Joshua? — From verse 11 until the end of the chapter there are duplications and apparent redundancies, most of which seem to bear no direct connection to this context.**
 
 
 ###### Malbim on Judges 2:1:2
@@ -1458,7 +1458,7 @@ And then **“I will draw toward you”** — through Hashem’s Providence, He 
 **(ח) איך אמר אם לא תלכי לא אלך אחר שדברה אליו בשם ה' והממרה פי נביא חייב מיתה, ומז"ש כי לא תהיה תפארתך וכו'?**
 
 
-**The Questions** **(8) How was it possible for him to say, “If you will not go with me, I will not go,” once she had spoken to him in the name of Hashem — since one who rebels against a prophet’s command is deserving of death? And what is the meaning of, “For the honor shall not be yours,” etc.?**
+**The Questions (8) How was it possible for him to say, “If you will not go with me, I will not go,” once she had spoken to him in the name of Hashem — since one who rebels against a prophet’s command is deserving of death? And what is the meaning of, “For the honor shall not be yours,” etc.?**
 
 
 ###### Malbim on Judges 4:8:2
@@ -2231,7 +2231,7 @@ There is a difference between “boshesh” (tarrying) and “achar” (being la
 **(ג-ה) למה כפל, ועלה מדין, ועלו עליו, ויחנו עליהם, וכן כל הדברים כפולים:**
 
 
-**The Questions** **(3–5) Why does the text repeat itself — “Midian went up,” “they came up against him,” “they encamped against them”? And similarly, why are the details described in seemingly redundant phrases?**
+**The Questions (3–5) Why does the text repeat itself — “Midian went up,” “they came up against him,” “they encamped against them”? And similarly, why are the details described in seemingly redundant phrases?**
 
 
 ###### Malbim on Judges 6:3:2
@@ -2432,7 +2432,7 @@ There is a difference between “boshesh” (tarrying) and “achar” (being la
 **(יד) מדוע אמר ויפן אליו ה', ולא אמר שפנה אליו המלאך שדבר עמו עד הנה:**
 
 
-**The Questions** **(14) Why does the verse state, “And Hashem turned to him,” rather than saying that the angel — who had been speaking with him up to this point — turned to him?**
+**The Questions (14) Why does the verse state, “And Hashem turned to him,” rather than saying that the angel — who had been speaking with him up to this point — turned to him?**
 
 
 ###### Malbim on Judges 6:14:2
@@ -2488,7 +2488,7 @@ but you shall strike Midian as though he were a single man.
 **(יז) האות היה צריך על שיקיים הבטחתו להושיעם לא על שהוא מדבר עמו, שע"ז אין צריך אות, ואיך היה לו אות ע"י שהביא מנחה:**
 
 
-**The Questions** **(17) The sign was needed in order to confirm that He would fulfill His promise to save them — not to prove that He was speaking with him, for that requires no sign. And how could bringing a gift serve as a sign?**
+**The Questions (17) The sign was needed in order to confirm that He would fulfill His promise to save them — not to prove that He was speaking with him, for that requires no sign. And how could bringing a gift serve as a sign?**
 
 
 ###### Malbim on Judges 6:17:2
@@ -3741,7 +3741,7 @@ Questions: (5–17) What did he say to the men of Sukkot, and why did the office
 **(ח-טו) מה רצה במשל הזה? למה תפס הגפן והזית והתאנה מכל עצי פרי? למה בתאנה וגפן אמר לכי מלכי ובזית אמר מלכה בלא מלת לכה, למה בכולם אמר ויאמרו העצים ואצל האטד אמר ויאמרו כל העצים?**
 
 
-**Questions****(8–15) What did he intend with this parable? Why did he choose the vine, the olive, and the fig from among all the fruit trees? Why, regarding the fig and the vine, did he say “Come, reign,” but regarding the olive he said “Reign” without the word “come”? Why in all the cases did it say “the trees said,” yet with the bramble it says “all the trees said”?**
+**Questions(8–15) What did he intend with this parable? Why did he choose the vine, the olive, and the fig from among all the fruit trees? Why, regarding the fig and the vine, did he say “Come, reign,” but regarding the olive he said “Reign” without the word “come”? Why in all the cases did it say “the trees said,” yet with the bramble it says “all the trees said”?**
 
 
 ###### Malbim on Judges 9:8:2
@@ -6683,8 +6683,8 @@ In those days there was no king. The episode that follows was due to the absence
 [https://torahapp.org/share/book/Malbim%20on%20Judges/r/18:7:1](https://torahapp.org/share/book/Malbim%20on%20Judges/r/18:7:1)
 
 
-**השאלות
-(ז) כולו כפול ומלת יורש עצר אין לו פירוש. ומז"ש ואין מכלים דבר בארץ?:**
+**השאלות**
+**(ז) כולו כפול ומלת יורש עצר אין לו פירוש. ומז"ש ואין מכלים דבר בארץ?:**
 
 
 **Questions (7): The entire verse appears repetitive, and the phrase “possessor of restraint” (yoresh ‘etzer) has no clear meaning. And what is meant by “and there was none who would shame them for anything in the land”?**
@@ -6797,7 +6797,7 @@ In those days there was no king. The episode that follows was due to the absence
 **(טו - כ) למה כפל ויבואו בית הנער ויעלו חמשת האנשים וכו' ואלה באו בית מיכה? וכפל לקחו את הפסל, ויקחו את הפסל, ובפסוק כ' ויקח את האפוד וכ"ז דברים מיותרים, וגם הדברים בלתי מסודרים כנראה לכל מעיין?**
 
 
-**Questions** **(15–20) Why does it repeat: “They came to the house of the young man” and again “the five men went up” and “these came into the house of Micah”? Why does it repeat: “they took the carved image” and again “they took the carved image,” and in verse 20 “he took the ephod”? All these phrases seem redundant, and the sequence of events appears disordered to any careful reader?**
+**Questions (15–20) Why does it repeat: “They came to the house of the young man” and again “the five men went up” and “these came into the house of Micah”? Why does it repeat: “they took the carved image” and again “they took the carved image,” and in verse 20 “he took the ephod”? All these phrases seem redundant, and the sequence of events appears disordered to any careful reader?**
 
 
 ###### Malbim on Judges 18:15:2
@@ -7024,7 +7024,7 @@ They answered him **that he should keep silent, lest he gather his own life and 
 **(י) מ"ש שעמו צמד חמורים ופילגשו הוא למותר שכבר אמר בפסוק ג' ונערו עמו וצמד חמורים, ולמה לא הזכיר פה את נערו?:**
 
 
-"**Questions** **(10) What is meant by stating that with him were a pair of donkeys and his concubine?** This appears unnecessary, for it was already said in verse 3, “and his servant was with him, and a pair of donkeys.” And why is his servant not mentioned here?"
+"**Questions (10) What is meant by stating that with him were a pair of donkeys and his concubine?** This appears unnecessary, for it was already said in verse 3, “and his servant was with him, and a pair of donkeys.” And why is his servant not mentioned here?"
 
 
 ###### Malbim on Judges 19:10:2
@@ -7050,7 +7050,7 @@ They answered him **that he should keep silent, lest he gather his own life and 
 **(יב) כפל עיר נכרי אשר לא מב"י:**
 
 
-"**Questions** **(12) Why the repetition: “a foreign city” — “which is not of the children of Israel”?**"
+"**Questions (12) Why the repetition: “a foreign city” — “which is not of the children of Israel”?**"
 
 
 ###### Malbim on Judges 19:12:2
@@ -7118,7 +7118,7 @@ They answered him **that he should keep silent, lest he gather his own life and 
 **(יח) למה שנה שנית ואלך עד בית לחם? ולמה אמר ואת בית ה' אני הולך?:**
 
 
-**Questions** **(18) Why does he repeat a second time, “and I am going to Bethlehem”? And why does he say, “and I am going to the House of Hashem”?**
+**Questions (18) Why does he repeat a second time, “and I am going to Bethlehem”? And why does he say, “and I am going to the House of Hashem”?**
 
 
 ###### Malbim on Judges 19:18:2
@@ -7172,7 +7172,7 @@ And lest you think that you will need to provide fodder for the donkeys, therefo
 **(כב) מה ההבדלים בין מעשה הגבעה ובין מעשה סדום? שכפי הנראה שני המעשים דומים מכל צד:**
 
 
-**Questions** **(22) What are the differences between the incident of Gibeah and the incident of Sodom? For at first glance, the two events appear similar in every respect.**
+**Questions (22) What are the differences between the incident of Gibeah and the incident of Sodom? For at first glance, the two events appear similar in every respect.**
 
 
 ###### Malbim on Judges 19:22:2
@@ -7226,7 +7226,7 @@ And lest you think that you will need to provide fodder for the donkeys, therefo
 **(כט) למה נתחה לעצמיה ושלח הנתחים בכל גבול ישראל, הכי לא היה די אם היה שולח סיפור המעשה לבד?**
 
 
-**Questions** **(29) Why did he cut her into pieces and send the parts throughout all the borders of Israel? Would it not have been sufficient to send only a report of what had occurred?**
+**Questions (29) Why did he cut her into pieces and send the parts throughout all the borders of Israel? Would it not have been sufficient to send only a report of what had occurred?**
 
 
 ###### Malbim on Judges 19:29:2
@@ -7256,7 +7256,7 @@ And lest you think that you will need to provide fodder for the donkeys, therefo
 **(ל) למה כפל לא נהיתה, ולא נראתה? וכפל שימו, עוצו, דברו:**
 
 
-**Questions** **(30) Why does it repeat “it has not happened” and “it has not been seen”? And why the repetition: “consider,” “take counsel,” “speak”?**
+**Questions (30) Why does it repeat “it has not happened” and “it has not been seen”? And why the repetition: “consider,” “take counsel,” “speak”?**
 
 
 ###### Malbim on Judges 19:30:2
@@ -7281,11 +7281,11 @@ And lest you think that you will need to provide fodder for the donkeys, therefo
 [https://torahapp.org/share/book/Malbim%20on%20Judges/r/20:1:1](https://torahapp.org/share/book/Malbim%20on%20Judges/r/20:1:1)
 
 
-**השאלות
-(א) למה התקבצו ישראל למלחמה טרם ידעו היטב גוף המעשה? מה להם לכלל ישראל בזה והלא כל שבט היה לו ב"ד מיוחד לדון את אנשי שבטו? ולמה לא שלחו שבני בנימין יבערו החוטאים, שעליהם מוטל זאת, והם יאמרו תנו את האנשים ונמיתם?**
+**השאלות**
+**(א) למה התקבצו ישראל למלחמה טרם ידעו היטב גוף המעשה? מה להם לכלל ישראל בזה והלא כל שבט היה לו ב"ד מיוחד לדון את אנשי שבטו? ולמה לא שלחו שבני בנימין יבערו החוטאים, שעליהם מוטל זאת, והם יאמרו תנו את האנשים ונמיתם?**
 
 
-**Questions** **(1) Why did Israel assemble for war before they fully knew the details of the incident? What concern was this to all of Israel, since each tribe had its own court to judge the members of its tribe? And why did they not first send a demand that the tribe of Benjamin remove the offenders—saying, “Deliver the men, and we will put them to death”?**
+**Questions (1) Why did Israel assemble for war before they fully knew the details of the incident? What concern was this to all of Israel, since each tribe had its own court to judge the members of its tribe? And why did they not first send a demand that the tribe of Benjamin remove the offenders—saying, “Deliver the men, and we will put them to death”?**
 
 
 ###### Malbim on Judges 20:1:2
@@ -7311,7 +7311,7 @@ And lest you think that you will need to provide fodder for the donkeys, therefo
 **(ב - ג) למה רצו להמיתם ולא היו שם עדים והתראה? בפרט להאומר (סנהדרין כא א) דפילגש היא בלא קידושין. ומה שמתה היה מפני חולשתה לא שכוונו להמיתה. ולמה שפכו חמתם על כל שבט בנימין? מ"ש בפסוק ג' וישמעו בני בנימין, אין מקומו שם כלל:**
 
 
-**Questions** **(2–3) Why did they seek to put them to death when there were no witnesses and no prior warning? Especially according to the opinion (Sanhedrin 21a) that a concubine is without kiddushin. And her death was due to her weakness, not because they intended to kill her. Why then did they pour out their wrath upon the entire tribe of Benjamin? And the statement in verse 3, “And the children of Benjamin heard,” does not seem to belong there at all—why is it placed in that context?**
+**Questions (2–3) Why did they seek to put them to death when there were no witnesses and no prior warning? Especially according to the opinion (Sanhedrin 21a) that a concubine is without kiddushin. And her death was due to her weakness, not because they intended to kill her. Why then did they pour out their wrath upon the entire tribe of Benjamin? And the statement in verse 3, “And the children of Benjamin heard,” does not seem to belong there at all—why is it placed in that context?**
 
 
 ###### Malbim on Judges 20:2:2
@@ -7488,15 +7488,15 @@ And lest you think that you will need to provide fodder for the donkeys, therefo
 
 
 **Questions**
- **(18–29) Why were Israel defeated twice before Benjamin, even though they went to contend Hashem’s cause and to be zealous for His honor? And if they inquired twice through the judgment of the Urim, how was it that the inquiry was not fulfilled and they fell slain?
+ **(18–29) Why were Israel defeated twice before Benjamin, even though they went to contend Hashem’s cause and to be zealous for His honor? And if they inquired twice through the judgment of the Urim, how was it that the inquiry was not fulfilled and they fell slain?**
 
- After it says in verse 22 that the men of Israel strengthened themselves and again set the battle in array, how does the following verse say that they went up to Bethel and sat there—had they not already been before Gibeah and arranged the battle there?
+ **After it says in verse 22 that the men of Israel strengthened themselves and again set the battle in array, how does the following verse say that they went up to Bethel and sat there—had they not already been before Gibeah and arranged the battle there?**
 
- Why in the second instance did they ask in the wording “Shall I again draw near?” and in the third instance did they ask, “Shall I again go out?”
+ **Why in the second instance did they ask in the wording “Shall I again draw near?” and in the third instance did they ask, “Shall I again go out?”**
 
- Why in the second instance does it say, “And the children of Israel went up and wept,” whereas in the third instance it says, “And all the children of Israel and all the people went up”? And why does it add that they fasted and offered burnt offerings?
+ **Why in the second instance does it say, “And the children of Israel went up and wept,” whereas in the third instance it says, “And all the children of Israel and all the people went up”? And why does it add that they fasted and offered burnt offerings?**
 
- The statement in verses 27–28—“And there was the Ark of the Covenant… and Phinehas…”—would seem to belong earlier, in verse 18, when they inquired the first time. And why is the phrase “in those days” repeated?**
+ **The statement in verses 27–28—“And there was the Ark of the Covenant… and Phinehas…”—would seem to belong earlier, in verse 18, when they inquired the first time. And why is the phrase “in those days” repeated?**
 
 
 ###### Malbim on Judges 20:18:2
@@ -7583,7 +7583,7 @@ The third distinction: our Sages (Yoma 73b) and the commentators explain that in
 **(ל - מו) הנה זכר שתי פעמים שנפלו מבנימין כ"ה אלף, וזכר שתי פעמים שהפך איש ישראל ושתי פעמים שהכו בני בנימין בהם כשלשים איש ושתי פעמים שעלה משאת עשן מן העיר ושתי פעמים מן האורב, וכל הסדר מבולבל ומעורב, והיתורים אין מספר למו, והנה בני בנימין היו כ"ו אלף וז' מאות ולא נפלו רק כ"ה אלף ומאה, ושש מאות נשארו וחסרו אלף איש:**
 
 
-**Questions** **(30–46) It is stated twice that twenty-five thousand of Benjamin fell. It is stated twice that the men of Israel turned back. Twice it says that the children of Benjamin struck about thirty men among them. Twice it mentions that a column of smoke rose from the city, and twice that it rose from the ambush. The entire sequence appears confused and intermingled, and the repetitions are numerous beyond count. Furthermore, the children of Benjamin numbered twenty-six thousand seven hundred, yet only twenty-five thousand one hundred fell, and six hundred remained—leaving one thousand unaccounted for.**
+**Questions (30–46) It is stated twice that twenty-five thousand of Benjamin fell. It is stated twice that the men of Israel turned back. Twice it says that the children of Benjamin struck about thirty men among them. Twice it mentions that a column of smoke rose from the city, and twice that it rose from the ambush. The entire sequence appears confused and intermingled, and the repetitions are numerous beyond count. Furthermore, the children of Benjamin numbered twenty-six thousand seven hundred, yet only twenty-five thousand one hundred fell, and six hundred remained—leaving one thousand unaccounted for.**
 
 
 ###### Malbim on Judges 20:30:2
@@ -7748,11 +7748,11 @@ It relates that at first the children of Benjamin were drawn away from the city.
 [https://torahapp.org/share/book/Malbim%20on%20Judges/r/21:1:1](https://torahapp.org/share/book/Malbim%20on%20Judges/r/21:1:1)
 
 
-**השאלות
-(א) למה נשבעו (אחר כל ההרג והאבדון הגדול הזה) שלא יתנו להם נשים? ואם נשבעו איך התחרטו תיכף? סדר הכתובים מבולבל מאד, התחיל מענין השבועה על נשותיהם ואח"כ ידבר איך נתחרטו ע"מ שעשו לבנימין, ואח"כ ידבר בדרישת מי שלא באו למלחמה, וחזר לדבר מה שנתחרטו על בנימין, וחזר לדבר על אנשי יבש שלא באו למלחמה, וחזר לומר והעם נחם לבנימין, שהם דברים כפולים ובלתי מסודרים, שהיה ראוי להזכיר מה שהתחרטו לבנימין בפ"ע ומה שהתרעמו ושעשו לאנשי יבש גלעד בפ"ע, ולמה כפל כל דבר שלא לצורך? מ"ש ירושת פלטה לבנימין ולא ימחה שבט מישראל אין לו ביאור, ובפרט שאין חשש עוד שימחה, שהלא כבר לקחו ד' מאות נשים, ומדוע אמר שלשה פעמים ויאמרו, ויאמרו זקני העדה וכו', ויאמרו ירושת פלטה וכו', ויאמרו הנה חג ה'? ודברי פסוק כ"ב סתומים וחתומים:**
+**השאלות**
+**(א) למה נשבעו (אחר כל ההרג והאבדון הגדול הזה) שלא יתנו להם נשים? ואם נשבעו איך התחרטו תיכף? סדר הכתובים מבולבל מאד, התחיל מענין השבועה על נשותיהם ואח"כ ידבר איך נתחרטו ע"מ שעשו לבנימין, ואח"כ ידבר בדרישת מי שלא באו למלחמה, וחזר לדבר מה שנתחרטו על בנימין, וחזר לדבר על אנשי יבש שלא באו למלחמה, וחזר לומר והעם נחם לבנימין, שהם דברים כפולים ובלתי מסודרים, שהיה ראוי להזכיר מה שהתחרטו לבנימין בפ"ע ומה שהתרעמו ושעשו לאנשי יבש גלעד בפ"ע, ולמה כפל כל דבר שלא לצורך? מ"ש ירושת פלטה לבנימין ולא ימחה שבט מישראל אין לו ביאור, ובפרט שאין חשש עוד שימחה, שהלא כבר לקחו ד' מאות נשים, ומדוע אמר שלשה פעמים ויאמרו, ויאמרו זקני העדה וכו', ויאמרו ירושת פלטה וכו', ויאמרו הנה חג ה'? ודברי פסוק כ"ב סתומים וחתומים:**
 
 
-**Questions** **(1) Why did they swear—after all the killing and the great destruction—that they would not give them wives? And if they swore, how did they immediately regret it? The order of the verses is very confused: it begins with the matter of the oath regarding their daughters, then speaks of how they regretted what they had done to Benjamin; afterward it discusses the inquiry concerning those who did not come to the war; then it returns to their regret for Benjamin; then again to the men of Jabesh-Gilead who did not come to the war; and again it states that the people relented concerning Benjamin. These matters appear repetitive and disordered. It would have been appropriate to address separately their regret for Benjamin and separately their grievance and actions against the men of Jabesh-Gilead. Why is each matter repeated unnecessarily? The phrase “an inheritance of survivors for Benjamin, that a tribe not be blotted out from Israel” is unclear—especially since there no longer seemed to be a danger of extinction, for they had already taken four hundred women. Why does it say three times “and they said”—“and the elders of the congregation said,” “and they said, a surviving inheritance…,” and “and they said, behold, there is a feast…”? And the words of verse 22 are obscure and difficult to understand.**
+**Questions (1) Why did they swear—after all the killing and the great destruction—that they would not give them wives? And if they swore, how did they immediately regret it? The order of the verses is very confused: it begins with the matter of the oath regarding their daughters, then speaks of how they regretted what they had done to Benjamin; afterward it discusses the inquiry concerning those who did not come to the war; then it returns to their regret for Benjamin; then again to the men of Jabesh-Gilead who did not come to the war; and again it states that the people relented concerning Benjamin. These matters appear repetitive and disordered. It would have been appropriate to address separately their regret for Benjamin and separately their grievance and actions against the men of Jabesh-Gilead. Why is each matter repeated unnecessarily? The phrase “an inheritance of survivors for Benjamin, that a tribe not be blotted out from Israel”** is unclear—especially since there no longer seemed to be a danger of extinction, for they had already taken four hundred women. Why does it say three times “and they said”—“and the elders of the congregation said,” “and they said, a surviving inheritance…,” and “and they said, behold, there is a feast…”? And the words of verse 22 are obscure and difficult to understand.
 
 
 ###### Malbim on Judges 21:1:2

@@ -29,7 +29,7 @@ Version (En): Commentary on the Torah by Ramban (Nachmanides). Translated and an
 בְּשֵׁם הָאֵל הַגָּדוֹל וְהַנּוֹרָא. אַתְחִיל לִכְתֹּב חִדּוּשִׁים בְּפֵרוּשׁ הַתּוֹרָה. בְּאֵימָה בְּיִרְאָה בִּרְתֵת בְּזִיעַ בְּמוֹרָא. מִתְפַּלֵּל וּמִתְוַדֶּה בְּלֵב נִדְכֶּה וְנֶפֶשׁ שְׁבוּרָה. שׁוֹאֵל סְלִיחָה מְבַקֵּשׁ מְחִילָה וְכַפָּרָה. בְּקִידָה בִּבְרִיכָה בְּהִשְׁתַּחֲוָיָה. עַד שֶׁיִּתְפַּקְּקוּ כָּל חֻלְיוֹת שֶׁבַּשִּׁדְרָה. וְנַפְשִׁי יוֹדַעַת מְאֹד יְדִיעָה בְּרוּרָה. שֶׁאֵין בֵּיצַת הַנְּמָלָה כְּנֶגֶד הַגַּלְגַּל הָעֶלְיוֹן צְעִירָה. כַּאֲשֶׁר חָכְמָתִי קְטַנָּה וְדַעְתִּי קְצָרָה כְּנֶגֶד סִתְרֵי תּוֹרָה. הַצְּפוּנִים בְּבֵיתָהּ הַטְּמוּנִים בְּחַדְרָהּ. כִּי כָל יְקָר וְכָל פֶּלֶא. כָּל סוֹד עָמֹק וְכָל חָכְמָה מְפֹאָרָה. כָּמוּס עִמָּהּ חָתוּם בְּאוֹצָרָהּ. בְּרֶמֶז בְּדִבּוּר בִּכְתִיבָה וּבַאֲמִירָה. כַּאֲשֶׁר אָמַר הַנָּבִיא הַמְפֹאָר בִּלְבוּשׁ מַלְכוּת וְהָעֲטָרָה. מְשִׁיחַ אֱלֹהֵי יַעֲקֹב וּנְעִים הַזְּמִירָה. לְכָל תִּכְלָה רָאִיתִי קֵץ. רְחָבָה מִצְוָתְךָ מְאֹד. וְנֶאֱמַר פְּלָאוֹת עֵדְוֹתֶיךָ עַל כֵּן נְצָרָתַם נַפְשִׁי.
 
 
-In the name of *the great G-d, and the fearful*,¹ I will begin to write novel interpretations On the explanation of the Torah, With terror, with fear, With trembling, with sweat, with dread,² Praying and confessing With a humble heart and a broken spirit, Asking forgiveness, Seeking pardon and atonement,³ With bowing to the ground, With kneeling, with prostration, Until all the vertebrae of the spine Seem to be loosened.⁴ *And that my soul knoweth right well*,⁵ In clear awareness, That the egg of the ant is not as small In comparison to the outermost sphere As is my little wisdom And brief knowledge Against the hidden matters of the Torah⁶ That lie hidden in her house, Concealed in her room; For every precious thing and every wonder, Every profound mystery and all glorious wisdom Are stored up with her, Sealed up in her treasure By a hint, by a word, In writing and in speaking; Just as the prophet — who was adorned With royal garments and a crown, The annointed of the G-d of Jacob,⁷ The author of the sweetest of songs — said: *I have seen an end* *To every purpose;* *But Thy commandment* *Is exceedingly broad*,⁸ And it is said, *Thy testimonies are wonderful;* *Therefore doth my soul keep them*.⁹
+In the name of *the great G-d, and the fearful*,¹ I will begin to write novel interpretations On the explanation of the Torah, With terror, with fear, With trembling, with sweat, with dread,² Praying and confessing With a humble heart and a broken spirit, Asking forgiveness, Seeking pardon and atonement,³ With bowing to the ground, With kneeling, with prostration, Until all the vertebrae of the spine Seem to be loosened.⁴ *And that my soul knoweth right well*,⁵ In clear awareness, That the egg of the ant is not as small In comparison to the outermost sphere As is my little wisdom And brief knowledge Against the hidden matters of the Torah⁶ That lie hidden in her house, Concealed in her room; For every precious thing and every wonder, Every profound mystery and all glorious wisdom Are stored up with her, Sealed up in her treasure By a hint, by a word, In writing and in speaking; Just as the prophet — who was adorned With royal garments and a crown, The annointed of the G-d of Jacob,⁷ The author of the sweetest of songs — said: *I have seen an end To every purpose; But Thy commandment Is exceedingly broad*,⁸ And it is said, *Thy testimonies are wonderful; Therefore doth my soul keep them*.⁹
 
 footnotes:
 ¹ Daniel 9:4. It could not be Deuteronomy 10:17 since there the attribute mighty is mentioned. It is possible that the author chose the verse from Daniel rather than that of Deuteronomy in order to allude to the rest of the verse there: And I prayed unto the Eternal my G-d, and made confession and said, O, Eternal the great and fearful G-d, and Who keepest the covenant and mercy with them that love Thee and keep Thy commandments. There is thus here an allusion to a prayer for G-d’s mercy in the author’s work before him.
@@ -74,7 +74,7 @@ footnotes:
 וְהָאֵל אֲשֶׁר מִמֶּנּוּ לְבַדּוֹ אִירָא. יַצִּילֵנִי מִיּוֹם עֶבְרָה. יַחְשְׂכֵנִי מִשְּׁגִיאוֹת וּמִכָּל חֵטְא וַעֲבֵרָה. וְיַדְרִיכֵנִי בְּדֶרֶךְ יְשָׁרָה. וְיִפְתַּח לָנוּ שַׁעֲרֵי אוֹרָה. וִיזַכֵּנוּ לְיוֹם הַבְּשׂוֹרָה. כְּדִכְתִיב מַה נָּאווּ עַל הֶהָרִים רַגְלֵי מְבַשֵּׂר. מַשְׁמִיעַ שָׁלוֹם מְבַשֵּׂר טוֹב מַשְׁמִיעַ יְשׁוּעָה. אֹמֵר לְצִיּוֹן מָלַךְ אֱלֹהָיִךְ.
 
 
-And G-d Whom alone I shall fear He shall save me from *the day of wrath*.²⁰ He shall keep me from mistakes And from all sin and transgression, And He shall lead me in the straight way And open for us the gates of light, And He shall deem us worthy To see the day of tidings,²¹ As it is written: *How beautiful upon the mountains* *Are the feet of the messenger of good tidings* *That announceth peace*, *The harbinger of good tidings* *That announceth salvation*, *That saith to Zion:* *‘Thy G-d reigneth.’*²²
+And G-d Whom alone I shall fear He shall save me from *the day of wrath*.²⁰ He shall keep me from mistakes And from all sin and transgression, And He shall lead me in the straight way And open for us the gates of light, And He shall deem us worthy To see the day of tidings,²¹ As it is written: *How beautiful upon the mountains Are the feet of the messenger of good tidings That announceth peace*, *The harbinger of good tidings That announceth salvation*, *That saith to Zion: ‘Thy G-d reigneth.’*²²
 
 footnotes:
 ²⁰ Zephaniah 1:15.
@@ -104,7 +104,7 @@ footnotes:
 צִדְקָתְךָ צֶדֶק לְעוֹלָם וְתוֹרָתְךָ אֱמֶת (תהלים קיט קמב).
 
 
-*Thy righteousness* *Is an everlasting righteousness*, *And Thy law is truth*.²⁴
+*Thy righteousness Is an everlasting righteousness*, *And Thy law is truth*.²⁴
 
 footnotes:
 ²⁴ Ibid., Verse 142.
@@ -118,7 +118,7 @@ footnotes:
 צֶדֶק עֵדְוֹתֶיךָ לְעוֹלָם הֲבִינֵנִי וְאֶחְיֶה (תהלים קיט קמד).
 
 
-*Thy testimonies are righteous forever;* *Give me understanding*, *And I shall live*.²⁵
+*Thy testimonies are righteous forever; Give me understanding*, *And I shall live*.²⁵
 
 footnotes:
 ²⁵ Ibid., Verse 144. (See my Hebrew commentary, p. 20, for the reason why Ramban mentions these three verses from Psalms.)
@@ -3026,7 +3026,7 @@ footnotes:
 [https://torahapp.org/share/book/Ramban%20on%20Genesis/r/7:18:1](https://torahapp.org/share/book/Ramban%20on%20Genesis/r/7:18:1)
 
 
-וְטַעַם **וַיִּגְבְּרוּ הַמַּיִם** **וְהַמַּיִם גָּבְרוּ**, שֶׁנִּתְרַבּוּ מְאֹד, כִּי לָרִבּוּי הַגָּדוֹל יִקְרָא הַלָּשׁוֹן גְּבוּרָה, וְכֵן "וּפִשְׁעֵיהֶם כִּי יִתְגַּבָּרוּ" (איוב לו ט), רַבּוּ מְאֹד, "גָּבַר חַסְדּוֹ עַל יְרֵאָיו" (תהלים קג יא), גָּדַל, וְכֵן "וְאִם בִּגְבוּרֹת שְׁמוֹנִים שָׁנָה" (שם צ י), בְּרִבּוּי גָּדוֹל. וְיִתָּכֵן כִּי טַעַם "וַיִּגְבְּרוּ" שֶׁהָיוּ בָּאִים בְּשֶׁטֶף וְעוֹקְרִים הָאִילָנוֹת וּמַפִּילִים הַבִּנְיָנִים, כִּי לְכֹחַ יִקְרְאוּ גְּבוּרָה בַּעֲבוּר כִּי הַגְּבוּרָה בְּכֹחַ, וְכֵן "גַּם גָּבְרוּ חָיִל" (איוב כא ז) "וְהִגְבִּיר בְּרִית לָרַבִּים שָׁבוּעַ אֶחָד" (דניאל ט כז), יַעֲמִידֶנּוּ בְּחֹזֶק. וּלְשׁוֹן חֲכָמִים (תענית ב) גְּבוּרַת גְּשָׁמִים, מִפְּנֵי שֶׁיּוֹרְדִין בִּגְבוּרָה. וְאֶפְשָׁר שֶׁיִּהְיֶה מִזֶּה "וְאִם בִּגְבוּרֹת שְׁמוֹנִים שָׁנָה", שֶׁאִם הָיוּ עַצְמוֹתָיו וְגוּפוֹ חֲזָקִים וְהוּא בַּעַל כֹּחַ יִחְיֶה שְׁמוֹנִים. וְאִם כֵּן יִהְיֶה פֵּרוּשׁ גָּבְרוּ עַל הָאָרֶץ, שֶׁהָיוּ בִּגְבוּרָתָם כֻּלָּם אַף עַל הֶהָרִים הַגְּבוֹהִים וְשׁוֹטְפִים אוֹתָם:
+וְטַעַם **וַיִּגְבְּרוּ הַמַּיִם וְהַמַּיִם גָּבְרוּ**, שֶׁנִּתְרַבּוּ מְאֹד, כִּי לָרִבּוּי הַגָּדוֹל יִקְרָא הַלָּשׁוֹן גְּבוּרָה, וְכֵן "וּפִשְׁעֵיהֶם כִּי יִתְגַּבָּרוּ" (איוב לו ט), רַבּוּ מְאֹד, "גָּבַר חַסְדּוֹ עַל יְרֵאָיו" (תהלים קג יא), גָּדַל, וְכֵן "וְאִם בִּגְבוּרֹת שְׁמוֹנִים שָׁנָה" (שם צ י), בְּרִבּוּי גָּדוֹל. וְיִתָּכֵן כִּי טַעַם "וַיִּגְבְּרוּ" שֶׁהָיוּ בָּאִים בְּשֶׁטֶף וְעוֹקְרִים הָאִילָנוֹת וּמַפִּילִים הַבִּנְיָנִים, כִּי לְכֹחַ יִקְרְאוּ גְּבוּרָה בַּעֲבוּר כִּי הַגְּבוּרָה בְּכֹחַ, וְכֵן "גַּם גָּבְרוּ חָיִל" (איוב כא ז) "וְהִגְבִּיר בְּרִית לָרַבִּים שָׁבוּעַ אֶחָד" (דניאל ט כז), יַעֲמִידֶנּוּ בְּחֹזֶק. וּלְשׁוֹן חֲכָמִים (תענית ב) גְּבוּרַת גְּשָׁמִים, מִפְּנֵי שֶׁיּוֹרְדִין בִּגְבוּרָה. וְאֶפְשָׁר שֶׁיִּהְיֶה מִזֶּה "וְאִם בִּגְבוּרֹת שְׁמוֹנִים שָׁנָה", שֶׁאִם הָיוּ עַצְמוֹתָיו וְגוּפוֹ חֲזָקִים וְהוּא בַּעַל כֹּחַ יִחְיֶה שְׁמוֹנִים. וְאִם כֵּן יִהְיֶה פֵּרוּשׁ גָּבְרוּ עַל הָאָרֶץ, שֶׁהָיוּ בִּגְבוּרָתָם כֻּלָּם אַף עַל הֶהָרִים הַגְּבוֹהִים וְשׁוֹטְפִים אוֹתָם:
 
 
 AND THE WATERS PREVAILED (‘Vayigb’ru’). AND THE WATERS ‘GAVRU’ (PREVAILED). This means that they increased exceedingly, for the Hebrew language calls great abundance *gvurah* (strength, power). So too, *And their transgressions which ‘yithgavru’ (have prevailed)*,⁹⁰ meaning increased exceedingly; *His mercy ‘gavar’ (has prevailed) toward them that fear Him*,⁹¹ meaning increased. And so also: *If ‘bigvuroth’ four-score years*,⁹² meaning with great abundance.

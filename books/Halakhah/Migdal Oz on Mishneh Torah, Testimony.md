@@ -872,9 +872,9 @@ Version (He): Friedberg Edition (Segments: 136, License: Public Domain)
 [https://torahapp.org/share/book/Migdal%20Oz%20on%20Mishneh%20Torah%2C%20Testimony/r/13:4:1](https://torahapp.org/share/book/Migdal%20Oz%20on%20Mishneh%20Torah%2C%20Testimony/r/13:4:1)
 
 
-**ולעולם שלישי בראשון כו' עד מפני שהוא שלישי בראשון. בבבא בתרא פרק יש נוחלין**
-**(דף קכ"ח)**
-**ובסנהדרין פרק זה בורר מייתי לבתרייתא:**
+**ולעולם שלישי בראשון כו' עד מפני שהוא שלישי בראשון. בבבא בתרא פרק יש נוחלין** 
+ **(דף קכ"ח)** 
+ **ובסנהדרין פרק זה בורר מייתי לבתרייתא:**
 
 
 ###### Migdal Oz on Mishneh Torah, Testimony 13:4:2

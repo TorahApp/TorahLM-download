@@ -35,7 +35,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:1:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:1:2)
 
 
-**ונשמר.**למעוטי הפקר:
+**ונשמר.** למעוטי הפקר:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:1:3
@@ -59,7 +59,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:1:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:1:5)
 
 
-**וכל**שאין תחילתו אוכל אבל סופו אוכל מפרש בירו' (הל' א) כהדא דתניא מאימתי כל הפירות חייב במעשר התאנים משיבחילו:
+**וכל** שאין תחילתו אוכל אבל סופו אוכל מפרש בירו' (הל' א) כהדא דתניא מאימתי כל הפירות חייב במעשר התאנים משיבחילו:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:1:6
@@ -67,7 +67,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:1:6](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:1:6)
 
 
-**תנא**בתוספתא (פ"א) כל שתחלתו אוכל ב] כגון המקיים ירק לזרע חייב בתחלתו ופטור בסופו כל שאין תחלתו אוכל וסופו אוכל כגון פירות האילן פטור בתחלתו וחייב בסופו:
+**תנא** בתוספתא (פ"א) כל שתחלתו אוכל ב] כגון המקיים ירק לזרע חייב בתחלתו ופטור בסופו כל שאין תחלתו אוכל וסופו אוכל כגון פירות האילן פטור בתחלתו וחייב בסופו:
 
 
 
@@ -78,7 +78,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:2:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:2:1)
 
 
-**משיבחילו.**תחלת בישולן קרי בוחל כדאמרינן בסוף יוצא דופן (נדה מז.) בוחל אלו ימי הנעורים כדתנן התאנים משיבחילו ואמר רבה בר בר חנה משילבין ראשיהן:
+**משיבחילו.** תחלת בישולן קרי בוחל כדאמרינן בסוף יוצא דופן (נדה מז.) בוחל אלו ימי הנעורים כדתנן התאנים משיבחילו ואמר רבה בר בר חנה משילבין ראשיהן:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:2:2
@@ -86,7 +86,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:2:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:2:2)
 
 
-**אבשים**הם ענבים ואית דגרסי הבאושים מלשון ויעש באושים (ישעיהו ה׳:ב׳) בירו' (הל' ב) גרסינן הענבים והבאושים משיבאישו רבי זירא בשם רבי יוסי משיקראו באושה רבי בון בר נורי ורבי תנחום בר עילאי בשם רבי נחום בר נדמאי והוא שתהיה חרצינה שלהן נראית בחוץ :
+**אבשים** הם ענבים ואית דגרסי הבאושים מלשון ויעש באושים (ישעיהו ה׳:ב׳) בירו' (הל' ב) גרסינן הענבים והבאושים משיבאישו רבי זירא בשם רבי יוסי משיקראו באושה רבי בון בר נורי ורבי תנחום בר עילאי בשם רבי נחום בר נדמאי והוא שתהיה חרצינה שלהן נראית בחוץ :
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:2:3
@@ -94,7 +94,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:2:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:2:3)
 
 
-**האוג.**פרי אדום:
+**האוג.** פרי אדום:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:2:4
@@ -102,7 +102,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:2:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:2:4)
 
 
-**משימסו.**ומפרש בירושל' (שם) ר' זעירא בשם רבי יסא משיתמעך האוכל תחת ידו ורבי יהודה בן פזי בשם ריב"ל משיכניסו מחצה רבי יונה בעי דילמא מן רבנן דאגדתא את שמע לה מן הדא אחינו המסו את לבבנו (דברים א׳:כ״ח) פלגון לבבן:
+**משימסו.** ומפרש בירושל' (שם) ר' זעירא בשם רבי יסא משיתמעך האוכל תחת ידו ורבי יהודה בן פזי בשם ריב"ל משיכניסו מחצה רבי יונה בעי דילמא מן רבנן דאגדתא את שמע לה מן הדא אחינו המסו את לבבנו (דברים א׳:כ״ח) פלגון לבבן:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:2:5
@@ -145,7 +145,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:3:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:3:1)
 
 
-**משינקדו**חרובין בגמר בישולן הן שחורין מפרש בירושלמי (שם) משיעשו נקודות נקודות שחורות:
+**משינקדו** חרובין בגמר בישולן הן שחורין מפרש בירושלמי (שם) משיעשו נקודות נקודות שחורות:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:3:2
@@ -161,7 +161,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:3:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:3:3)
 
 
-**משיקרהו.**פירות הללו כשהן בוסר מכוסין בשערות דקות וכשמתחילין להתבשל מתקרחין מעט מעט ובגמר בישולן נופל הכל והן לבנים ובירו' (שם) א"ר חנינא בר פפא משיעשו קרחות קרחות לבנות:
+**משיקרהו.** פירות הללו כשהן בוסר מכוסין בשערות דקות וכשמתחילין להתבשל מתקרחין מעט מעט ובגמר בישולן נופל הכל והן לבנים ובירו' (שם) א"ר חנינא בר פפא משיעשו קרחות קרחות לבנות:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:3:4
@@ -196,7 +196,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:4:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:4:2)
 
 
-**תפוחים**ואתרוגים פירות אילן ואף הן חייבין בקוטנן [ירושל' הל' ג']. רבי שמעון יודה לרבי עקיבא ור"ע לא יודה לר"ש ובפרק לולב הגזול (סוכה לו.) אמר עד כאן לא קאמר רבי עקיבא הכא אלא דבעינן הדר וליכא אבל התם כרבנן סבירא ליה ועד כאן לא קאמר ר' שמעון התם דכתיב עשר תעשר את כל תבואת זרעך כדרך שבני אדם מוציאים לזריעה אבל הכא כרבנן סבירא ליה ואתרוגים קטנים אין הנטועים צומחים אבל בתפוחים לא פליגי דאף על פי שלא בישלו כל צרכן ובקטני קטנים אפילו בתפוחים פליג הואיל וטעמא משום דמוציאין לזריעה הוא וטעמא דתנא קמא כדתני רישא כל שתחלתו אוכל וסופו אוכל:
+**תפוחים** ואתרוגים פירות אילן ואף הן חייבין בקוטנן [ירושל' הל' ג']. רבי שמעון יודה לרבי עקיבא ור"ע לא יודה לר"ש ובפרק לולב הגזול (סוכה לו.) אמר עד כאן לא קאמר רבי עקיבא הכא אלא דבעינן הדר וליכא אבל התם כרבנן סבירא ליה ועד כאן לא קאמר ר' שמעון התם דכתיב עשר תעשר את כל תבואת זרעך כדרך שבני אדם מוציאים לזריעה אבל הכא כרבנן סבירא ליה ואתרוגים קטנים אין הנטועים צומחים אבל בתפוחים לא פליגי דאף על פי שלא בישלו כל צרכן ובקטני קטנים אפילו בתפוחים פליג הואיל וטעמא משום דמוציאין לזריעה הוא וטעמא דתנא קמא כדתני רישא כל שתחלתו אוכל וסופו אוכל:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:4:3
@@ -204,7 +204,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:4:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:4:3)
 
 
-**החייב**בשקדים המרים תנן התם בגמרא דחולין (כה:) שקדים המרים הקטנים חייבין גדולים פטורין מתוקים גדולים חייבין קטנים פטורים רבי ישמעאל אומר משום אביו זה וזה לפטור ואמרי לה זה וזה לחיוב:
+**החייב** בשקדים המרים תנן התם בגמרא דחולין (כה:) שקדים המרים הקטנים חייבין גדולים פטורין מתוקים גדולים חייבין קטנים פטורים רבי ישמעאל אומר משום אביו זה וזה לפטור ואמרי לה זה וזה לחיוב:
 
 
 
@@ -223,7 +223,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:5:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:5:2)
 
 
-**משיפקסו.**בפרק הפועלים (בבא מציעא פח:) אמר רב אשי משינטל פקס שלהן שיער הצומח בהן כעין נוצה כשהן קטנים וכשמתגדלים הרבה נושר מאליהם וכשתולשן בינונים עדיין נוצה עליהן והמוכרן בשוק מסיר הנוצה ונקרא פקס ופעמים שנמכרין בפיקוסן משום הכי תני ואם אינו מפקס ובפ"ב דעוקצין (מ"א) קרי ליה כשות של קישות ובפרק הפועלים (בבא מציעא פח:) פריך הכא לר' ינאי דאמר אין הטבל מתחייב במעשר עד שיראה פני הבית ולר' יוחנן דאמר אפילו חצר קובעת והכא משיפקסו מאי לאו אפי' בשדה ומשני לא בבית והשתא כולה מתניתין דפרקין דגורנן למעשר בבית לרבי ינאי ולחצר לרבי יוחנן ואם תאמר כשיפקסו בבית להוי כמכניס התבואה במוץ שלה דפטר רבי אושעיא בפרק קמא דפסחים (דף ט.) ואפילו חזר ומירחן בבית לא דמי כלל דהתם בעינן שיראו פני הבית בכניסתן וכל זמן שהן במוץ ליכא ראיה אבל הכא דאיירי אף על פי שלא נטל פקס שלהן תדע דהא קתני ואם אינו מפקס משיעמיד ערימה ומיהו קשה היכי מיתוקמא מתני' בבית הא קתני סיפא בד"א במוליך לשוק אבל במוליך לבית אוכל עראי עד שיגיע לביתו אלמא מוליך בשוק מחייב בירק משיאגד בלא ראיית פני הבית ולמאי דמסיק התם דלא אמרו אלא בזיתים וענבים ניחא:
+**משיפקסו.** בפרק הפועלים (בבא מציעא פח:) אמר רב אשי משינטל פקס שלהן שיער הצומח בהן כעין נוצה כשהן קטנים וכשמתגדלים הרבה נושר מאליהם וכשתולשן בינונים עדיין נוצה עליהן והמוכרן בשוק מסיר הנוצה ונקרא פקס ופעמים שנמכרין בפיקוסן משום הכי תני ואם אינו מפקס ובפ"ב דעוקצין (מ"א) קרי ליה כשות של קישות ובפרק הפועלים (בבא מציעא פח:) פריך הכא לר' ינאי דאמר אין הטבל מתחייב במעשר עד שיראה פני הבית ולר' יוחנן דאמר אפילו חצר קובעת והכא משיפקסו מאי לאו אפי' בשדה ומשני לא בבית והשתא כולה מתניתין דפרקין דגורנן למעשר בבית לרבי ינאי ולחצר לרבי יוחנן ואם תאמר כשיפקסו בבית להוי כמכניס התבואה במוץ שלה דפטר רבי אושעיא בפרק קמא דפסחים (דף ט.) ואפילו חזר ומירחן בבית לא דמי כלל דהתם בעינן שיראו פני הבית בכניסתן וכל זמן שהן במוץ ליכא ראיה אבל הכא דאיירי אף על פי שלא נטל פקס שלהן תדע דהא קתני ואם אינו מפקס משיעמיד ערימה ומיהו קשה היכי מיתוקמא מתני' בבית הא קתני סיפא בד"א במוליך לשוק אבל במוליך לבית אוכל עראי עד שיגיע לביתו אלמא מוליך בשוק מחייב בירק משיאגד בלא ראיית פני הבית ולמאי דמסיק התם דלא אמרו אלא בזיתים וענבים ניחא:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:5:3
@@ -239,7 +239,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:5:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:5:4)
 
 
-**משישלק.**שילוק לאבטיח כפיקוס לקישואין ובירו' (הל' ד') קאמר מן די ירים פקסוסיה או די ירים שליקוקי':
+**משישלק.** שילוק לאבטיח כפיקוס לקישואין ובירו' (הל' ד') קאמר מן די ירים פקסוסיה או די ירים שליקוקי':
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:5:5
@@ -247,7 +247,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:5:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:5:5)
 
 
-**מוקצה.**שמגדישין אותן למכור בשוק:
+**מוקצה.** שמגדישין אותן למכור בשוק:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:5:6
@@ -255,7 +255,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:5:6](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:5:6)
 
 
-**משיאגד.**מפרש בירושלמי (שם) אגדו צינוק גדול בשדה והיה עתיד לאוגדו צינוק קטן לשוק נטבל:
+**משיאגד.** מפרש בירושלמי (שם) אגדו צינוק גדול בשדה והיה עתיד לאוגדו צינוק קטן לשוק נטבל:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:5:7
@@ -271,7 +271,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:5:8](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:5:8)
 
 
-**כלכלה**ליקט ירק ומכניס בכלכלה:
+**כלכלה** ליקט ירק ומכניס בכלכלה:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:5:9
@@ -279,7 +279,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:5:9](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:5:9)
 
 
-**שיחפה**מנהגן לכסות יש נוהגין לכסות ויש שאין נוהגין לכסות ויש שנוהגין למלאות הכלי כגון בכפר קטן שאין כלכלה מליאה נמכרת בו ביום:
+**שיחפה** מנהגן לכסות יש נוהגין לכסות ויש שאין נוהגין לכסות ויש שנוהגין למלאות הכלי כגון בכפר קטן שאין כלכלה מליאה נמכרת בו ביום:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:5:10
@@ -306,7 +306,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:6:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:6:2)
 
 
-**משיפקל.**כמו משיקלף שמסיר הקליפה ויש מפרשים משיעשה אותם אגודה ובירושלמי (שם) מפרש מן דיורים פודגרה שעוקרים הבצלים עם השרשים ואח"כ מסירין מעליהם הקליפות הרעים והשרשים ובעוקצים (פ"ב משנה ה) תנן התחיל לפרק באגוזים ולפקל בבצלים:
+**משיפקל.** כמו משיקלף שמסיר הקליפה ויש מפרשים משיעשה אותם אגודה ובירושלמי (שם) מפרש מן דיורים פודגרה שעוקרים הבצלים עם השרשים ואח"כ מסירין מעליהם הקליפות הרעים והשרשים ובעוקצים (פ"ב משנה ה) תנן התחיל לפרק באגוזים ולפקל בבצלים:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:6:3
@@ -314,7 +314,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:6:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:6:3)
 
 
-**משימרח.**אחר שמסירין המוץ מן התבואה צוברין אותה במקום אחד בגורן ומייפה פני הצבור ומחליקין אותו והוא המרוח:
+**משימרח.** אחר שמסירין המוץ מן התבואה צוברין אותה במקום אחד בגורן ומייפה פני הצבור ומחליקין אותו והוא המרוח:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:6:4
@@ -322,7 +322,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:6:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:6:4)
 
 
-**משיכבור.**לפי שאין קוצרין קטניות אלא עוקרין אותן ומתערב עמהן עפר וכוברין אותן בכברה:
+**משיכבור.** לפי שאין קוצרין קטניות אלא עוקרין אותן ומתערב עמהן עפר וכוברין אותן בכברה:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:6:5
@@ -354,7 +354,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:6:8](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:6:8)
 
 
-**ואוכל.**אכילת עראי דלא הוקבעו:
+**ואוכל.** אכילת עראי דלא הוקבעו:
 
 
 
@@ -365,7 +365,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:7:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:7:1)
 
 
-**משיקפה.**משמסיר החרצנין והזגין מלמעלה בתוך בור של יין דבקיפוי דבור איירי כדמסקינן בפרק רבי ישמעאל (עבודה זרה נו.):
+**משיקפה.** משמסיר החרצנין והזגין מלמעלה בתוך בור של יין דבקיפוי דבור איירי כדמסקינן בפרק רבי ישמעאל (עבודה זרה נו.):
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:7:2
@@ -373,7 +373,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:7:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:7:2)
 
 
-**עוקה.**גומא שלפני הבור והשמן מתכנס ונצלל שם:
+**עוקה.** גומא שלפני הבור והשמן מתכנס ונצלל שם:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:7:3
@@ -381,7 +381,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:7:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:7:3)
 
 
-**עקל.**של בית הבד:
+**עקל.** של בית הבד:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:7:4
@@ -389,7 +389,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:7:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:7:4)
 
 
-**הסמל.**מפרש בפרק המוכר את הבית (בבא בתרא דף סז:) מפרכתא (יב):
+**הסמל.** מפרש בפרק המוכר את הבית (בבא בתרא דף סז:) מפרכתא (יב):
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:7:5
@@ -397,7 +397,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:7:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:7:5)
 
 
-**מבין**הפסים שמן היוצא מבין הנסרים:
+**מבין** הפסים שמן היוצא מבין הנסרים:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:7:6
@@ -405,7 +405,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:7:6](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:7:6)
 
 
-**חמיטה.**עוגה דקה בעודה חמה כשיצא מן התנור מחליקין פניה בשמן ובריש טבול יום (מ"א) שנינו האופה חמיטה על גבי חמיטה ואע"ג דחמה היא לא מבשל יותר וכן לתמחוי אע"פ שהוא חם דכלי שני אין מבשל:
+**חמיטה.** עוגה דקה בעודה חמה כשיצא מן התנור מחליקין פניה בשמן ובריש טבול יום (מ"א) שנינו האופה חמיטה על גבי חמיטה ואע"ג דחמה היא לא מבשל יותר וכן לתמחוי אע"פ שהוא חם דכלי שני אין מבשל:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:7:7
@@ -413,7 +413,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:7:7](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:7:7)
 
 
-**אבל**לא לקדרה ולא לאילפס כשהן מרותחין (יג) דכיון שמתבשל שם חשוב כגמר מלאכה כאילו ירד לעוקה אי נמי אתי למיכל אכילת קבע:
+**אבל** לא לקדרה ולא לאילפס כשהן מרותחין (יג) דכיון שמתבשל שם חשוב כגמר מלאכה כאילו ירד לעוקה אי נמי אתי למיכל אכילת קבע:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:7:8
@@ -432,7 +432,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:8:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:8:1)
 
 
-**העיגול.**של דבלה:
+**העיגול.** של דבלה:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:8:2
@@ -440,7 +440,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:8:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:8:2)
 
 
-**משיחליקנו.**שמחליק פניו מלמעלה במשקים ויקבע למעשר ואסור באכילת עראי:
+**משיחליקנו.** שמחליק פניו מלמעלה במשקים ויקבע למעשר ואסור באכילת עראי:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:8:3
@@ -472,7 +472,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:8:6](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:8:6)
 
 
-**משידוש.**מייבשין התאנים בחמה ואח"כ דשין אותן במקלות ומרכיבין אותן בידיהן ועושה אותן חבית או מגורה והמגורה הוא כלי שעושין בו העיגול ומשדש בחבית ועגול במגורה אסור לאכול מהן עראי:
+**משידוש.** מייבשין התאנים בחמה ואח"כ דשין אותן במקלות ומרכיבין אותן בידיהן ועושה אותן חבית או מגורה והמגורה הוא כלי שעושין בו העיגול ומשדש בחבית ועגול במגורה אסור לאכול מהן עראי:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 1:8:7
@@ -480,7 +480,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:8:7](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/1:8:7)
 
 
-**בירושלמי**(הל' ה) מפרש משום דקסבר לא עליון צריך לתחתון ולא תחתון לעליון ור' יוסי דשרי סבר דצריך זה לזה ולא נגמרה מלאכתן עדיין ומסיק רבי אליעזר דתנא קמא רבי מאיר היא דלא תיסבר סתמא ורבי יוסי והלכה כסתמא לפום כן צריך מימר ר' מאיר היא דרבי מאיר ור' יוסי הלכה כרבי יוסי:
+**בירושלמי** (הל' ה) מפרש משום דקסבר לא עליון צריך לתחתון ולא תחתון לעליון ור' יוסי דשרי סבר דצריך זה לזה ולא נגמרה מלאכתן עדיין ומסיק רבי אליעזר דתנא קמא רבי מאיר היא דלא תיסבר סתמא ורבי יוסי והלכה כסתמא לפום כן צריך מימר ר' מאיר היא דרבי מאיר ור' יוסי הלכה כרבי יוסי:
 
 
 
@@ -502,7 +502,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/2:1:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/2:1:2)
 
 
-**מתקנין**ודאי שהנותן אינו מעשר דסבור הוא שיאכלו בשוק ולא בעי עשורי והשתא דהכניסו לבית והוקבעו חייב:
+**מתקנין** ודאי שהנותן אינו מעשר דסבור הוא שיאכלו בשוק ולא בעי עשורי והשתא דהכניסו לבית והוקבעו חייב:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 2:1:3
@@ -591,7 +591,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/2:4:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/2:4:2)
 
 
-**קודם**גורנו למעשר הפריש תרומה גדולה ר"א אוסר לאכול מהן עראי עד שיפריש כל מעשר שבהן דנטבלו לפי שתרומה טובלת:
+**קודם** גורנו למעשר הפריש תרומה גדולה ר"א אוסר לאכול מהן עראי עד שיפריש כל מעשר שבהן דנטבלו לפי שתרומה טובלת:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 2:4:3
@@ -653,7 +653,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/2:6:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/2:6:3)
 
 
-**כופף**ואוכל עץ שהאבטיח מחובר כופף אותו שיגיע האבטיח לפיו ונושך ואוכל שאם היה תולשו מתחייב ולא דמיא הך מילתא לפלוגתא דרבי טרפון ור' עקיבא דגפן שהיה נטועה לחצר לקמן בפ' שלישי (משנה ט):
+**כופף** ואוכל עץ שהאבטיח מחובר כופף אותו שיגיע האבטיח לפיו ונושך ואוכל שאם היה תולשו מתחייב ולא דמיא הך מילתא לפלוגתא דרבי טרפון ור' עקיבא דגפן שהיה נטועה לחצר לקמן בפ' שלישי (משנה ט):
 
 
 ###### Rash MiShantz on Mishnah Maasrot 2:6:4
@@ -661,7 +661,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/2:6:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/2:6:4)
 
 
-**שקנה**במחובר לקרקע ונעשה כבעל הגינה דתנן לעיל בפ"ק (מ"ה) דאוכל מהן עראי עד שמגיע לביתו ועוד דתנן לקמן (פ"ה מ"א) [לקח] במחובר לקרקע פטור:
+**שקנה** במחובר לקרקע ונעשה כבעל הגינה דתנן לעיל בפ"ק (מ"ה) דאוכל מהן עראי עד שמגיע לביתו ועוד דתנן לקמן (פ"ה מ"א) [לקח] במחובר לקרקע פטור:
 
 
 
@@ -688,7 +688,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/2:7:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/2:7:3)
 
 
-**התנה**שיאכל בנו בשכרו בסוף פרק הפועלים (בבא מציעא צב:) רוצה לדקדק מיכן דפועל משל שמים אוכל דאי משלו אוכל בנו אמאי חייב ומשני רבינא משום דמחזי כמקח:
+**התנה** שיאכל בנו בשכרו בסוף פרק הפועלים (בבא מציעא צב:) רוצה לדקדק מיכן דפועל משל שמים אוכל דאי משלו אוכל בנו אמאי חייב ומשני רבינא משום דמחזי כמקח:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 2:7:4
@@ -715,7 +715,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/2:8:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/2:8:1)
 
 
-**לבסים.**מין תאנים:
+**לבסים.** מין תאנים:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 2:8:2
@@ -723,7 +723,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/2:8:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/2:8:2)
 
 
-**בנות**שוח פירשתי במס' דמאי (פ"א מ"א) ובירושלמי פריך אמאי איצטרי' מתני' הא תנינן בהשוכר את הפועלים (צא:) היה עושה בתאנים לא יאכל בענבים וכו' ותני עלה היה עושה בייחור זה לא יאכל בייחור אחר ומשני לכאן צריך שיהיו שתיהן בייחור אחד כגון שלבסים ותאנים מורכבין בייחור אחד ובירו' (שם) דריש לה מדכתיב (דברים כ״ג:כ״ה) כי תבא בכרם רעך ואכלת ענבים כנפשך שבעך וכי אין אנו יודעין שאין בכרם אלא ענבים מה ת"ל ואכלת ענבים אלא מכאן שאם היה עושה בתאנים לא יאכל בענבים בענבים לא יאכל בתאנים כנפשך כל דבר שיצר תאב שבעך שלא יאכל ומקיא:
+**בנות** שוח פירשתי במס' דמאי (פ"א מ"א) ובירושלמי פריך אמאי איצטרי' מתני' הא תנינן בהשוכר את הפועלים (צא:) היה עושה בתאנים לא יאכל בענבים וכו' ותני עלה היה עושה בייחור זה לא יאכל בייחור אחר ומשני לכאן צריך שיהיו שתיהן בייחור אחד כגון שלבסים ותאנים מורכבין בייחור אחד ובירו' (שם) דריש לה מדכתיב (דברים כ״ג:כ״ה) כי תבא בכרם רעך ואכלת ענבים כנפשך שבעך וכי אין אנו יודעין שאין בכרם אלא ענבים מה ת"ל ואכלת ענבים אלא מכאן שאם היה עושה בתאנים לא יאכל בענבים בענבים לא יאכל בתאנים כנפשך כל דבר שיצר תאב שבעך שלא יאכל ומקיא:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 2:8:3
@@ -739,7 +739,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/2:8:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/2:8:4)
 
 
-**וכן**אם זה נוטל מזה תאנים לקצות וזה מזה לקצות היינו כמקח וחייב ואמרינן בירושלמי (שם) א"ר אלעזר רבי מאיר היא דרבי מאיר אמר מקח טובל בפירות שלא נגמרה מלאכתן א"ר אלעזר רבי מאיר ורבי אליעזר אמרו דבר אחד כמו דרבי אליעזר אמר תרומה טובלת בפירות שלא נגמרה מלאכתן כך אמר ר' מאיר מקח טובל בדבר שלא נגמרה מלאכתו ודרבי אליעזר בפירקין דלעיל (מ"ד):
+**וכן** אם זה נוטל מזה תאנים לקצות וזה מזה לקצות היינו כמקח וחייב ואמרינן בירושלמי (שם) א"ר אלעזר רבי מאיר היא דרבי מאיר אמר מקח טובל בפירות שלא נגמרה מלאכתן א"ר אלעזר רבי מאיר ורבי אליעזר אמרו דבר אחד כמו דרבי אליעזר אמר תרומה טובלת בפירות שלא נגמרה מלאכתן כך אמר ר' מאיר מקח טובל בדבר שלא נגמרה מלאכתו ודרבי אליעזר בפירקין דלעיל (מ"ד):
 
 
 ###### Rash MiShantz on Mishnah Maasrot 2:8:5
@@ -804,7 +804,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:2:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:2:3)
 
 
-**מוקצה.**כרי של תאנים ופריך בירושלמי (שם) ניחא לא מן הסל ולא מן הקופה ולא מן המוקצה אמאי כדמר תמן מלקט אחת אחת ואוכל ואם צירף חייב אף הכא כן ומשני א"ר יצחק מוקצה עשו אותו כמצרף:
+**מוקצה.** כרי של תאנים ופריך בירושלמי (שם) ניחא לא מן הסל ולא מן הקופה ולא מן המוקצה אמאי כדמר תמן מלקט אחת אחת ואוכל ואם צירף חייב אף הכא כן ומשני א"ר יצחק מוקצה עשו אותו כמצרף:
 
 
 
@@ -842,7 +842,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:4:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:4:1)
 
 
-**קציצות.**שם הכלי שקוצצין בו תאנים נקרא מוקצה כדתנן בפ"ח דשביעית (משנה ו) והוא כלי ברזל ועל כן קוראין אותם קציצות ושוטחין אותן בשדה ליבש:
+**קציצות.** שם הכלי שקוצצין בו תאנים נקרא מוקצה כדתנן בפ"ח דשביעית (משנה ו) והוא כלי ברזל ועל כן קוראין אותם קציצות ושוטחין אותן בשדה ליבש:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 3:4:2
@@ -858,7 +858,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:4:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:4:3)
 
 
-**ופטורין**מן המעשר כהפקר:
+**ופטורין** מן המעשר כהפקר:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 3:4:4
@@ -914,7 +914,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:4:10](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:4:10)
 
 
-**שהיא**מחזיר את המותר למוקצה כל היכא דמותרו חוזר לא נטבל כדאמרינן בסוף פרק המביא (דף לה):
+**שהיא** מחזיר את המותר למוקצה כל היכא דמותרו חוזר לא נטבל כדאמרינן בסוף פרק המביא (דף לה):
 
 
 
@@ -992,7 +992,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:6:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:6:4)
 
 
-**מרפסת.**לפני העלייה ויש עליות פתוחות לה ומחצר עולין בסולם למרפסת:
+**מרפסת.** לפני העלייה ויש עליות פתוחות לה ומחצר עולין בסולם למרפסת:
 
 
 
@@ -1003,7 +1003,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:7:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:7:1)
 
 
-**צריפין.**בית שגגו וקירותיו שוין צר מלמעלה מרחיב והולך עד הארץ בגג המשפע ורגילין לעשותן ממורביות של ערבה:
+**צריפין.** בית שגגו וקירותיו שוין צר מלמעלה מרחיב והולך עד הארץ בגג המשפע ורגילין לעשותן ממורביות של ערבה:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 3:7:2
@@ -1011,7 +1011,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:7:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:7:2)
 
 
-**בורגנין.**כמין שובכין. עשויין בשדות לאצור בהן תבואה:
+**בורגנין.** כמין שובכין. עשויין בשדות לאצור בהן תבואה:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 3:7:3
@@ -1019,7 +1019,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:7:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:7:3)
 
 
-**אלקטיות.**מלשון קייטא תרגום קיץ בתים העשויין מחוץ לעיר להתקרר בהן לקיץ כדכתיב (שופטים ג׳:כ׳) עלית המקרה תרגום בית קייטא ים כנרת תרגומו ים גינוסר (במדבר ל״ד:י״א) ויש שם גנות ופרדסין מתוך שפירותיה מתוקין ועושין שם סוכות ואף על פי שיש שם ריחים ותרנגולים פטורה דלאו בית דירה היא ובירושלמי (שם) בעי מהו שיטבלו לבעל הבורגנין ומסיק מן מה דתני בית ספר ובית גמרא טובלין לסופר למשנה אבל לא לאחרים הדא אמרה שהן טובלין לבעל הבורגנין:
+**אלקטיות.** מלשון קייטא תרגום קיץ בתים העשויין מחוץ לעיר להתקרר בהן לקיץ כדכתיב (שופטים ג׳:כ׳) עלית המקרה תרגום בית קייטא ים כנרת תרגומו ים גינוסר (במדבר ל״ד:י״א) ויש שם גנות ופרדסין מתוך שפירותיה מתוקין ועושין שם סוכות ואף על פי שיש שם ריחים ותרנגולים פטורה דלאו בית דירה היא ובירושלמי (שם) בעי מהו שיטבלו לבעל הבורגנין ומסיק מן מה דתני בית ספר ובית גמרא טובלין לסופר למשנה אבל לא לאחרים הדא אמרה שהן טובלין לבעל הבורגנין:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 3:7:4
@@ -1035,7 +1035,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:7:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:7:5)
 
 
-**שאינה**דירת החמה ודירת הגשמים כי הך דיוצרין דאפילו פנימית אינה דירת הגשמים:
+**שאינה** דירת החמה ודירת הגשמים כי הך דיוצרין דאפילו פנימית אינה דירת הגשמים:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 3:7:6
@@ -1054,7 +1054,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:8:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:8:1)
 
 
-**תאנה.**האילן קרי תאנה:
+**תאנה.** האילן קרי תאנה:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 3:8:2
@@ -1062,7 +1062,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:8:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:8:2)
 
 
-**עומדת**בחצר החייבת:
+**עומדת** בחצר החייבת:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 3:8:3
@@ -1078,7 +1078,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:8:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:8:4)
 
 
-**בירושלמי**(הל' ד) רבי אליעזר ברבי שמעון שלשה בימינו ושלשה בשמאלו [ושלשה בפיו] רבי אליעזר ב"ר שמעון על ידי שהיה אכלן הוה מעשר בגרמיה:
+**בירושלמי** (הל' ד) רבי אליעזר ברבי שמעון שלשה בימינו ושלשה בשמאלו [ושלשה בפיו] רבי אליעזר ב"ר שמעון על ידי שהיה אכלן הוה מעשר בגרמיה:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 3:8:5
@@ -1097,7 +1097,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:9:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:9:1)
 
 
-**בחצר**החייבת:
+**בחצר** החייבת:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 3:9:2
@@ -1105,7 +1105,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:9:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:9:2)
 
 
-**נוטל**את האשכול ואוכל כדרכו ואינו צריך לגרגר וכן ברמון ואבטיח תולש אחד ואוכל כדרכו ואין צריך לפרר הרמון ולספות באבטיח ובירושלמי (שם) אמר רבי זעירא בשם רבי יוחנן רבי טרפון כרבי אליעזר דמסכת תרומות בפרק ח' (משנה ג) דתנן היה אוכל באשכול ונכנס מגינה לחצר רבי אליעזר אומר יגמור אף הכא רבי טרפון דעבד עוקצת האשכול כתחלתו דטעמא דרבי אליעזר משום שבו התחיל בהיתר וכן רבי טרפון עביד אכילה שיש בה ב' וג' אכילות באכילה והדר מסיק אמר רבי נתן לא שרבי אליעזר אומר שהתחיל בו בהיתר אלא שרבי אליעזר אומר ימתין עד שתצא שבת או עד שיוציא חוץ לחצר ויגמור וכן מסקנא בסוף המביא:
+**נוטל** את האשכול ואוכל כדרכו ואינו צריך לגרגר וכן ברמון ואבטיח תולש אחד ואוכל כדרכו ואין צריך לפרר הרמון ולספות באבטיח ובירושלמי (שם) אמר רבי זעירא בשם רבי יוחנן רבי טרפון כרבי אליעזר דמסכת תרומות בפרק ח' (משנה ג) דתנן היה אוכל באשכול ונכנס מגינה לחצר רבי אליעזר אומר יגמור אף הכא רבי טרפון דעבד עוקצת האשכול כתחלתו דטעמא דרבי אליעזר משום שבו התחיל בהיתר וכן רבי טרפון עביד אכילה שיש בה ב' וג' אכילות באכילה והדר מסיק אמר רבי נתן לא שרבי אליעזר אומר שהתחיל בו בהיתר אלא שרבי אליעזר אומר ימתין עד שתצא שבת או עד שיוציא חוץ לחצר ויגמור וכן מסקנא בסוף המביא:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 3:9:3
@@ -1121,7 +1121,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:9:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:9:4)
 
 
-**[כוסבר.**הוא] זרע גד:
+**[כוסבר.** הוא] זרע גד:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 3:9:5
@@ -1137,7 +1137,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:9:6](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:9:6)
 
 
-**מקרטם.**תולש:
+**מקרטם.** תולש:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 3:9:7
@@ -1156,7 +1156,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:10:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:10:1)
 
 
-**בחצר**החייבת:
+**בחצר** החייבת:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 3:10:2
@@ -1188,7 +1188,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:10:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:10:5)
 
 
-**עומדת.**בארץ ישראל:
+**עומדת.** בארץ ישראל:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 3:10:6
@@ -1204,7 +1204,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:10:7](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/3:10:7)
 
 
-**ובבתי**ערי חומה הכל הולך אחר העיקר סתם מתניתין ר' מאיר דתנן בפרק המוכר שדהו וכו' (דף לב). כל שהוא לפנים מן החומה הרי הוא כבתי ערי חומה חוץ מן השדות ר"מ אומר אף השדות ערי מקלט הכל הולך אחר הנוף כדאמר בפרק ואלו הן הגולין (דף יב.) אילן שהוא עומד בתוך התחום ונופו נוטה חוץ לתחום או עומד חוץ לתחום ונופו נוטה לתוך התחום הכל הולך אחר הנוף ומסיק רב אשי אף אחר הנוף דלא מיבעי עיקרו בפנים ונופו לחוץ כי היכי דבעיקרו לא מצי קטיל ליה בנופו נמי לא מצי קטיל ליה דשדי נופו בתר עיקרו אלא אפילו עיקרו בחוץ ונופו לפנים נמי כי היכי דבנופו לא מצי קטיל ליה בעיקרו נמי לא מצי קטיל ליה דשדי עיקרו בתר נופו לחומרא:
+**ובבתי** ערי חומה הכל הולך אחר העיקר סתם מתניתין ר' מאיר דתנן בפרק המוכר שדהו וכו' (דף לב). כל שהוא לפנים מן החומה הרי הוא כבתי ערי חומה חוץ מן השדות ר"מ אומר אף השדות ערי מקלט הכל הולך אחר הנוף כדאמר בפרק ואלו הן הגולין (דף יב.) אילן שהוא עומד בתוך התחום ונופו נוטה חוץ לתחום או עומד חוץ לתחום ונופו נוטה לתוך התחום הכל הולך אחר הנוף ומסיק רב אשי אף אחר הנוף דלא מיבעי עיקרו בפנים ונופו לחוץ כי היכי דבעיקרו לא מצי קטיל ליה בנופו נמי לא מצי קטיל ליה דשדי נופו בתר עיקרו אלא אפילו עיקרו בחוץ ונופו לפנים נמי כי היכי דבנופו לא מצי קטיל ליה בעיקרו נמי לא מצי קטיל ליה דשדי עיקרו בתר נופו לחומרא:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 3:10:8
@@ -1226,7 +1226,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:1:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:1:1)
 
 
-**הכובש**זיתים או ירקות שכבשן ביין או בשמן הכבישה קובעת וכן שליקה באור או מליחה ובירושלמי (הל' א) חשיב ו' דברים שהן טובלין אור טובל וכן מקח ומלח ושבת תרומה חצר בית שמירה טובלת אמר ר' יוחנן מקח ושבת אינן תורה רבי אמי בשם ריש לקיש המחוור מכולן זו חצר בית שמירה הכובש עד שיכבוש כל צרכו השולק עד שישלוק כל צרכו נשמעיניה מן הדא מהבהב שבלין באור נטבלו בלא כן אינן מחוסרות מלאכה על ידי האור שנייא היא שהוא גמר מלאכה:
+**הכובש** זיתים או ירקות שכבשן ביין או בשמן הכבישה קובעת וכן שליקה באור או מליחה ובירושלמי (הל' א) חשיב ו' דברים שהן טובלין אור טובל וכן מקח ומלח ושבת תרומה חצר בית שמירה טובלת אמר ר' יוחנן מקח ושבת אינן תורה רבי אמי בשם ריש לקיש המחוור מכולן זו חצר בית שמירה הכובש עד שיכבוש כל צרכו השולק עד שישלוק כל צרכו נשמעיניה מן הדא מהבהב שבלין באור נטבלו בלא כן אינן מחוסרות מלאכה על ידי האור שנייא היא שהוא גמר מלאכה:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 4:1:2
@@ -1242,7 +1242,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:1:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:1:3)
 
 
-**מטבל.**בחומץ או בציר:
+**מטבל.** בחומץ או בציר:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 4:1:4
@@ -1250,7 +1250,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:1:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:1:4)
 
 
-**הפוצע**בזיתים למתקן שיצא המרירות שלהן:
+**הפוצע** בזיתים למתקן שיצא המרירות שלהן:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 4:1:5
@@ -1258,7 +1258,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:1:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:1:5)
 
 
-**הסוחט**זיתים על בשרו משום סיכה לא נטבלו בכך אא"כ סחט לתוך ידו דידו נחשבת כבור קטן וחייב:
+**הסוחט** זיתים על בשרו משום סיכה לא נטבלו בכך אא"כ סחט לתוך ידו דידו נחשבת כבור קטן וחייב:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 4:1:6
@@ -1285,7 +1285,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:2:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:2:1)
 
 
-**תינוקות**בסוף פרק המביא (לד:) מייתי לה תינוקות רבותא אשמעינן דיש להן מחשבה ע"י מעשה המוכיח כדאמר בפ"א דחולין (דף יג.):
+**תינוקות** בסוף פרק המביא (לד:) מייתי לה תינוקות רבותא אשמעינן דיש להן מחשבה ע"י מעשה המוכיח כדאמר בפ"א דחולין (דף יג.):
 
 
 ###### Rash MiShantz on Mishnah Maasrot 4:2:2
@@ -1293,7 +1293,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:2:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:2:2)
 
 
-**[שטמנו].**בשדה דאי בבית בלא שבת קובעת ובירושלמי (הל' ב) מוקי לה אביי בשלקטום עם דמדומי חמה והוכיח מעשה שלהם על מחשבתן שליקטום לשבת דקסבר אין שבת קובעת אלא בשנלקט לשם שבת ופלוגתא דרבי יוחנן וריש לקיש לעיל פ"ב (הל' ג) בירושלמי דגרסינן פירות שליקטן שלא לצורך שבת וקידשה עליהן שבת רבי יוחנן אמר שבת טובלת ריש לקיש אמר אין שבת טובלת ופריך ולית הדא פליגא על ר' יוחנן דר' יוחנן אמר שבת טובלת מפני שלקטום לשבת הא אם לקטום שלא לשבת לא דרבי יוחנן אמר שבת טובלת בכל ענין ומתני' משמע דווקא שליקטום תינוקות לצורך שבת ומשני ר' יונה בשם ר' המנונא אפי' לקטום לשבת אוכל מהן עראי מערב שבת כלומר הא דנקט מתניתין שטמנו לשבת לאשמעינן דאפי' הכי לא אסרו אלא למוצאי שבת והדר קאמר אפילו על ריש לקיש לית הא פליגא ולא תינוקות אינון ואפילו ליקטום לשבת כמו שליקטום שלא לשבת אמר רבי יוסי בשם רבי הילא תפתר בשליקטום עם דמדומי חמה דהוכיח מעשה שלהן על מחשבתן:
+**[שטמנו].** בשדה דאי בבית בלא שבת קובעת ובירושלמי (הל' ב) מוקי לה אביי בשלקטום עם דמדומי חמה והוכיח מעשה שלהם על מחשבתן שליקטום לשבת דקסבר אין שבת קובעת אלא בשנלקט לשם שבת ופלוגתא דרבי יוחנן וריש לקיש לעיל פ"ב (הל' ג) בירושלמי דגרסינן פירות שליקטן שלא לצורך שבת וקידשה עליהן שבת רבי יוחנן אמר שבת טובלת ריש לקיש אמר אין שבת טובלת ופריך ולית הדא פליגא על ר' יוחנן דר' יוחנן אמר שבת טובלת מפני שלקטום לשבת הא אם לקטום שלא לשבת לא דרבי יוחנן אמר שבת טובלת בכל ענין ומתני' משמע דווקא שליקטום תינוקות לצורך שבת ומשני ר' יונה בשם ר' המנונא אפי' לקטום לשבת אוכל מהן עראי מערב שבת כלומר הא דנקט מתניתין שטמנו לשבת לאשמעינן דאפי' הכי לא אסרו אלא למוצאי שבת והדר קאמר אפילו על ריש לקיש לית הא פליגא ולא תינוקות אינון ואפילו ליקטום לשבת כמו שליקטום שלא לשבת אמר רבי יוסי בשם רבי הילא תפתר בשליקטום עם דמדומי חמה דהוכיח מעשה שלהן על מחשבתן:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 4:2:3
@@ -1355,7 +1355,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:4:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:4:3)
 
 
-**[על**החמין] שמזג היין בחמין ומפרש בירושלמי (שם) א"ר יותנן שהיא קבע:
+**[על** החמין] שמזג היין בחמין ומפרש בירושלמי (שם) א"ר יותנן שהיא קבע:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 4:4:4
@@ -1390,7 +1390,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:5:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:5:3)
 
 
-**ירקה**פטור הזרע לעולם חשוב אבל ירקה לא אלא אם כן החשיבו:
+**ירקה** פטור הזרע לעולם חשוב אבל ירקה לא אלא אם כן החשיבו:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 4:5:4
@@ -1398,7 +1398,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:5:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:5:4)
 
 
-**זירין**של שבת זמורות ובפ"ק דמסכת ע"ג (ז.) מוקי לה בדגנוניתא:
+**זירין** של שבת זמורות ובפ"ק דמסכת ע"ג (ז.) מוקי לה בדגנוניתא:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 4:5:5
@@ -1406,7 +1406,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:5:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:5:5)
 
 
-**ירוש'**(הל' ה) שבת שזרעה לזרע מתעשרת זרע ואינה מתעשרת ירק זרעה לירק מתעשרת ירק וזרע ואינה מתעשרת זירין זרעה לזירין מתעשרת זרע וירק וזירין והתניא אין לך מתעשרת זרע וירק:
+**ירוש'** (הל' ה) שבת שזרעה לזרע מתעשרת זרע ואינה מתעשרת ירק זרעה לירק מתעשרת ירק וזרע ואינה מתעשרת זירין זרעה לזירין מתעשרת זרע וירק וזירין והתניא אין לך מתעשרת זרע וירק:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 4:5:6
@@ -1414,7 +1414,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:5:6](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:5:6)
 
 
-**אלא**שחלים וגרגיר בלבד פי' דאמרינן בפרק בכל מערבין (עירובין דף כח:) זרעו לירק מתעשרת ירק וזרע זרעו לזרע מתעשרת זרע וירק כלומר ירק וזרע הירק עיקר ואפי' בזרע אזלינן בתר לקיטה כירק זרע וירק הזרע עיקר ואזלינן בתר השרשה כפרגין ושומשמין בפרק קמא דראש השנה (דף יג:) :
+**אלא** שחלים וגרגיר בלבד פי' דאמרינן בפרק בכל מערבין (עירובין דף כח:) זרעו לירק מתעשרת ירק וזרע זרעו לזרע מתעשרת זרע וירק כלומר ירק וזרע הירק עיקר ואפי' בזרע אזלינן בתר לקיטה כירק זרע וירק הזרע עיקר ואזלינן בתר השרשה כפרגין ושומשמין בפרק קמא דראש השנה (דף יג:) :
 
 
 
@@ -1433,7 +1433,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:6:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:6:2)
 
 
-**וחרדל**ופול הלבן ותלתן חשובין אוכל:
+**וחרדל** ופול הלבן ותלתן חשובין אוכל:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 4:6:3
@@ -1441,7 +1441,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:6:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/4:6:3)
 
 
-**צלף**הוא נצפא הוא פרחא כדאמרינן בפרק כיצד מברכין תמרות הן לולבין וכשהן רכין אוכלין אותן והוא עיקר העץ שגדל בו הפרי ואביונות הן עיקר הפרי שמברכין עליו בורא פרי העץ והקפרס הוא שומר לפרי שומר אביונות ונקרא ניצא דפרחא ומברכין עליו נמי בורא פרי העץ ולרבי עקיבא לא חשיבי ליה אלא אביונות:
+**צלף** הוא נצפא הוא פרחא כדאמרינן בפרק כיצד מברכין תמרות הן לולבין וכשהן רכין אוכלין אותן והוא עיקר העץ שגדל בו הפרי ואביונות הן עיקר הפרי שמברכין עליו בורא פרי העץ והקפרס הוא שומר לפרי שומר אביונות ונקרא ניצא דפרחא ומברכין עליו נמי בורא פרי העץ ולרבי עקיבא לא חשיבי ליה אלא אביונות:
 
 
 
@@ -1506,7 +1506,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:2:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:2:3)
 
 
-**בירושל'**(שם) א"ר מנא לא שנו אלא לזרע אבל לאכול פטור כלומר אין צריך לעשר בעת תלישת' שעתיד לעשרה כשיבא לאכול ורבי חייא בשם ר' יוחנן אמר לא שנא לזרע ולא שנא לאכול חייב מפני שהוא גרנן בעת תלישתן באו לחיוב ומפרש רבי חנינא טעם דרבי יוחנן מפני שהוא מכניסן מן השני לעני ומן העני לשני כלומר פעמים שתולשן בשנה שניה ונוטען ועתה חוזר ותולשן בשלישית ונמצא מוציאן ממעשר שני ומביאן למעשר עני אי נמי פעמים שתולשן בשלישית ונוטען וחוזר ותולשן ברביעית משום הכי מעשר השתא:
+**בירושל'** (שם) א"ר מנא לא שנו אלא לזרע אבל לאכול פטור כלומר אין צריך לעשר בעת תלישת' שעתיד לעשרה כשיבא לאכול ורבי חייא בשם ר' יוחנן אמר לא שנא לזרע ולא שנא לאכול חייב מפני שהוא גרנן בעת תלישתן באו לחיוב ומפרש רבי חנינא טעם דרבי יוחנן מפני שהוא מכניסן מן השני לעני ומן העני לשני כלומר פעמים שתולשן בשנה שניה ונוטען ועתה חוזר ותולשן בשלישית ונמצא מוציאן ממעשר שני ומביאן למעשר עני אי נמי פעמים שתולשן בשלישית ונוטען וחוזר ותולשן ברביעית משום הכי מעשר השתא:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 5:2:4
@@ -1549,7 +1549,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:3:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:3:2)
 
 
-**ואמרינן**(הל' ב) בירושלמי תני רבי שמעון מתיר שהוא אומר לו הרי מכרתי את שלי צא ותבע את שלך עבר ומכר מעשר את שהוא אוכל ואינו מעשר מה שהוא מוכר ואין אנו אחראין לרמאין והך סיפא כרבנן:
+**ואמרינן** (הל' ב) בירושלמי תני רבי שמעון מתיר שהוא אומר לו הרי מכרתי את שלי צא ותבע את שלך עבר ומכר מעשר את שהוא אוכל ואינו מעשר מה שהוא מוכר ואין אנו אחראין לרמאין והך סיפא כרבנן:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 5:3:3
@@ -1568,7 +1568,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:4:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:4:1)
 
 
-**תבנו**שנידושו ופעמים יש בהן חטין:
+**תבנו** שנידושו ופעמים יש בהן חטין:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 5:4:2
@@ -1576,7 +1576,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:4:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:4:2)
 
 
-**גפתו.**פסולת של זיתים:
+**גפתו.** פסולת של זיתים:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 5:4:3
@@ -1600,7 +1600,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:4:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:4:5)
 
 
-**קוטעין.**שבולות קטועות שלא נידושו:
+**קוטעין.** שבולות קטועות שלא נידושו:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 5:4:6
@@ -1608,7 +1608,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:4:6](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:4:6)
 
 
-**צדדין.**צידי הכרי:
+**צדדין.** צידי הכרי:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 5:4:7
@@ -1659,7 +1659,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:5:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:5:5)
 
 
-**בד"א.**דאזלינן בתר [עונת] מעשרות:
+**בד"א.** דאזלינן בתר [עונת] מעשרות:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 5:5:6
@@ -1686,7 +1686,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:6:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:6:1)
 
 
-**המתמד.**נותן מים בחרצנים או בשמרים ולכשיחמיץ תוסס נעשה יין והכא במתמד בשמרין פליגא כדאמרינן בריש אלו עוברין (פסחים דף מב:) הא בדרווקא הא בדפורצני:
+**המתמד.** נותן מים בחרצנים או בשמרים ולכשיחמיץ תוסס נעשה יין והכא במתמד בשמרין פליגא כדאמרינן בריש אלו עוברין (פסחים דף מב:) הא בדרווקא הא בדפורצני:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 5:6:2
@@ -1729,7 +1729,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:7:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:7:1)
 
 
-**שלנו.**לינת לילה:
+**שלנו.** לינת לילה:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 5:7:2
@@ -1756,7 +1756,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 204, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:8:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Maasrot/r/5:8:2)
 
 
-**בכי.**שם מקום כמו רכפא אי נמי כל האוכלן יורדות [עיניו] דמעה כדאמר בירושלמי (הל' ג) אי זהו שום בכי כל שאין לו אלא חור אחד מקיף את העמוד ובתוספתא (פרק ג) קתני דור אחד דשום שלנו יש לו דרא לפנים מדרא רשב"ג אומר כל שאין לו אלא קליפה אחת אי זהו בצל של רכפא כל שעוקצו נמעך לתוכו רבן שמעון בן גמליאל אומר כל שאין לו ארס אלו הן גריסי הקלקין אותן המרובעין אלו הן עדשים המצריות כל שגלגליהן חדים רשב"ג אומר כל שאין להם צרורות אלו הן הקריקם כל שעוקציהן מעוטין והלקטיהם מרובים מה דמי לה א"ר יוסי כגון אילן קונייתא:
+**בכי.** שם מקום כמו רכפא אי נמי כל האוכלן יורדות [עיניו] דמעה כדאמר בירושלמי (הל' ג) אי זהו שום בכי כל שאין לו אלא חור אחד מקיף את העמוד ובתוספתא (פרק ג) קתני דור אחד דשום שלנו יש לו דרא לפנים מדרא רשב"ג אומר כל שאין לו אלא קליפה אחת אי זהו בצל של רכפא כל שעוקצו נמעך לתוכו רבן שמעון בן גמליאל אומר כל שאין לו ארס אלו הן גריסי הקלקין אותן המרובעין אלו הן עדשים המצריות כל שגלגליהן חדים רשב"ג אומר כל שאין להם צרורות אלו הן הקריקם כל שעוקציהן מעוטין והלקטיהם מרובים מה דמי לה א"ר יוסי כגון אילן קונייתא:
 
 
 ###### Rash MiShantz on Mishnah Maasrot 5:8:3

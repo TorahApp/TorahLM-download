@@ -32474,7 +32474,7 @@ Version (En): Sefaria Community Translation (Segments: 323)
 דרך סטיו - מקום איצטבאות שיושבים סוחרים ושם כרמלית עליה דלאו להילוכה הוא כרה"ר:
 
 
-The way of benches place of benches that merchants are sitting and there it has the name carmelit on it and it's not walking in the public domain.
+The way of benches > place of benches that merchants are sitting and there it has the name carmelit on it and it's not walking in the public domain.
 
 
 ###### Rashi on Shabbat 5b:9:4
@@ -32485,7 +32485,7 @@ The way of benches place of benches that merchants are sitting and there it has 
 חייב - הואיל ולא עמד בסטיו לפוש אין כאן הנחה אלא בפלטיא:
 
 
-liable since you are not standing in the place of benches and not REST there with a rest on the ground but rather in the square
+liable > since you are not standing in the place of benches and not REST there with a rest on the ground but rather in the square
 
 
 ###### Rashi on Shabbat 5b:9:5
@@ -32507,7 +32507,7 @@ liable since you are not standing in the place of benches and not REST there wit
 היכא אשכחן כה"ג - דמפסקא רשותא אחריתי מיחייב דילמא לא חייב' רחמנא אלא במוציא מרה"י לר"ה בהדיא:
 
 
-where do we find a case as such there is another domain as INTERVAL in between and this makes you LIABLE? Perhaps the torah would only make you liable if you explcictely from a private to a public domain
+where do we find a case as such > there is another domain as INTERVAL in between and this makes you LIABLE? Perhaps the torah would only make you liable if you explcictely from a private to a public domain
 
 
 
@@ -32524,7 +32524,7 @@ where do we find a case as such there is another domain as INTERVAL in between a
 מידי דהוה אמעביר חפץ בר"ה - יותר מד' אמות וכל כמה דלא מנח ליה פטור וכי אנחיה חייב ואע"ג דאיפסיק הילוכא ביני וביני:
 
 
-It's LIKE one who is carying the object into the public domain more than 4 amos and AS LONG AS that he doesn't put it down, he would be exempt and when he puts it down he is liable and even though IN BETWEEN (the two places) walking between (the place he picked it up) and between (the place he put it down).
+It's LIKE one who is carying the object into the public domain > more than 4 amos and AS LONG AS that he doesn't put it down, he would be exempt and when he puts it down he is liable and even though IN BETWEEN (the two places) walking between (the place he picked it up) and between (the place he put it down).
 
 
 
@@ -32538,7 +32538,7 @@ It's LIKE one who is carying the object into the public domain more than 4 amos 
 מתחלת ד' לסוף ד' - אמות מצומצמות:
 
 
-4 amos form beginning to end EXACT? amot
+4 amos form beginning to end> EXACT? amot
 
 
 
@@ -32566,7 +32566,7 @@ if he would take it outside the 4 amot and put it here, that's moving it 4 compl
 אצדי ר"ה - מרה"י לר"ה כגון חצר שנפרץ לר"ה דהוי מקום המחיצה צדי ר"ה ופליגי בה ר' אליעזר ורבנן בעירובין בפ' כל גגות ואמרי רבנן דלאו כר"ה דמו ואפ"ה כי אפיק מרה"י לר"ה דרך שם חייב:
 
 
-on the side of the public domain from private domain to public domain for example a courtyard that is BROKEN UP (open) on one end to public domain that is the place where the wall would have been is considered sides of the public domain. They argued about it rebbi eliezer and the rabbi's in eruvin (perek col gaggot) and the rabbi's say because there is not considered like a reshut harabim and even so where you take out from private domain to public domain that way you are liable.
+on the side of the public domain> from private domain to public domain for example a courtyard that is BROKEN UP (open) on one end to public domain that is the place where the wall would have been is considered sides of the public domain. They argued about it rebbi eliezer and the rabbi's in eruvin (perek col gaggot) and the rabbi's say because there is not considered like a reshut harabim and even so where you take out from private domain to public domain that way you are liable.
 
 
 
@@ -32588,7 +32588,7 @@ on the side of the public domain from private domain to public domain for exampl
 היכא דאיכא חיפופי - נועצים יתדות קטנות לפני הכותל שיחופו שם עגלות וקרונות ולא יחופו בכותל ויפילוהו:
 
 
-where they are stakes that you BANG small nails in front of the wall they should up against the waggons and the carriages and we don't want these vehicles to rub up against the wall and knock it down
+where they are stakes > that you BANG small nails in front of the wall they should up against the waggons and the carriages and we don't want these vehicles to rub up against the wall and knock it down
 
 
 ###### Rashi on Shabbat 6a:7:3
@@ -32833,7 +32833,7 @@ batel to the private domain and the public domain
 ובלבד שלא יטול כו' - דמזלזל באיסורי שבת לכתחלה לגרום הוצאה מרה"י לרה"ר וגזירה דילמא אתי לאקולי ולאפוקי להדיא מרה"י לרה"ר:
 
 
-as long as you are not taking etc you would treat the ossur of shabbos LIGHTLY lechatchila, to cause tohe carrying private domain to private domain and it;s decreed against, perhaps i would come to be mekel and take out directly from private doain to public domain.
+as long as you are not taking etc > you would treat the ossur of shabbos LIGHTLY lechatchila, to cause tohe carrying private domain to private domain and it;s decreed against, perhaps i would come to be mekel and take out directly from private doain to public domain.
 
 
 
@@ -32889,7 +32889,7 @@ opposite sides of the public domain
 לחי מכאן ולחי מכאן - בשתי פאות של אחד מן הבתים להיכר בעלמא דקסבר רבי יהודה ב' מחיצות הוו רה"י מדאורייתא והא איכא שתי מחיצות מעלייתא מחיצות של ב' בתים:
 
 
-a stick on each side on two corners of one of the houses (ie. the corners of house), to remind you MERELY. Because rabbi yehuda is holding 2 walls is already considered by the torah private domain and but in here there are walls that are very valid/good that are considered as walls of the two houses
+a stick on each side > on two corners of one of the houses (ie. the corners of house), to remind you MERELY. Because rabbi yehuda is holding 2 walls is already considered by the torah private domain and but in here there are walls that are very valid/good that are considered as walls of the two houses
 
 
 
@@ -32939,7 +32939,7 @@ full fledged (the top of the wall in the beraita is only full fledged private do
 מפסקתן - לפסי ביראות בפרק ב' דעירובין דהקילו חכמים משום עולי רגלים בבור בר"ה והבור עצמה רה"י שהיא עמוקה י' ורחבה ד' והממלא מתוכה ומניח על שפתה חייב והקילו חכמים לעשות ד' פסין וביניהן י' אמות דהוי חללו רה"י למלאות מן הבור וקאמר ר' יהודה אם היתה דרך רה"ר מפסקתן יסלקנה מביניהן דאתו רבים ומבטלי מחיצתה והתם רמינן דרבי יהודה אדרבי יהודה דלעיל דאמר נושא ונותן באמצע דלא אתו רבים ומבטלין מחיצות ורבנן אדרבנן ומשנינן לה:
 
 
-Interposing (went in the middle) through the LITTLE WALLS in perek B in eruvin the SAGES are mekel because the people went up for the festivals in the waterpit in the public domain and the waterpit a private domain that has a depth of 10 and width of 4 and and if you fill up from it and place the water on the side of the pit you are liable and the sages were mekel to make 4 little corners/walls in between which is 10 amot that is INSIDE a private domain to fill up from the pit and said rabbi yehuda if there was INTERPOSING, you move the public domain where the public comes from from between these walls, because IF YOU NOT It would nulify the walls and over there we are ask a stira on rabbi yehuda above that that you can put and carry in between two houses that over the public would go through and not nullify the walls (even if the public goes through it is still private domain) and we ask a stira from rabannan on rabannan (because here they allow it to carry 4 amot or more as it's a yachid even though the public passes and over there not) and the gemora gives an answer.
+Interposing (went in the middle)> through the LITTLE WALLS in perek B in eruvin the SAGES are mekel because the people went up for the festivals in the waterpit in the public domain and the waterpit a private domain that has a depth of 10 and width of 4 and and if you fill up from it and place the water on the side of the pit you are liable and the sages were mekel to make 4 little corners/walls in between which is 10 amot that is INSIDE a private domain to fill up from the pit and said rabbi yehuda if there was INTERPOSING, you move the public domain where the public comes from from between these walls, because IF YOU NOT It would nulify the walls and over there we are ask a stira on rabbi yehuda above that that you can put and carry in between two houses that over the public would go through and not nullify the walls (even if the public goes through it is still private domain) and we ask a stira from rabannan on rabannan (because here they allow it to carry 4 amot or more as it's a yachid even though the public passes and over there not) and the gemora gives an answer.
 
 
 ###### Rashi on Shabbat 6b:3:2
@@ -33119,7 +33119,7 @@ Interposing (went in the middle) through the LITTLE WALLS in perek B in eruvin t
 כדעולא - דאמר מחיצה היא לקרות רה"י אלא שמחוסרת דירה לכך אסורה לטלטל מדרבנן והא דקתני רה"ר לטומאה כגון שיש פתחים במחיצותיה ונכנסין בזו ויוצאין בזו:
 
 
-ulla (עולא) because it says why is it called a private domain etc.? what's the reason he doesn't say that for example it has walls and it's a full fledged private domain what the BERAITA is saying. AND he GOES after his OWN SAYING that he says that if you throw into it you are liable
+ulla (עולא) > because it says why is it called a private domain etc.? what's the reason he doesn't say that for example it has walls and it's a full fledged private domain what the BERAITA is saying. AND he GOES after his OWN SAYING that he says that if you throw into it you are liable
 
 
 ###### Rashi on Shabbat 7a:2:2
@@ -33130,7 +33130,7 @@ ulla (עולא) because it says why is it called a private domain etc.? what's t
 עולא - דאמר אמאי קרי לה רה"י כו' מ"ט לא אמר כגון דאית לה מחיצות ורה"י גמורה קאמר וניזיל בתר שמעתיה דאמר הזורק לתוכו חייב:
 
 
-(ורב אשי) rav ashi to tell you that it teaches private domain. AND if it would have been A CARMELIT (ie. with no walls) the tana would not call it a private domain,
+(ורב אשי) rav ashi > to tell you that it teaches private domain. AND if it would have been A CARMELIT (ie. with no walls) the tana would not call it a private domain,
 
 
 ###### Rashi on Shabbat 7a:2:3
@@ -33152,7 +33152,7 @@ ulla (עולא) because it says why is it called a private domain etc.? what's t
 אטו כולהו - הנך ים ובקעה ואיסטוונית לא זו היא כרמלית דהוזכר במנין רשויות הא קתני אינו לא כרה"י ולא כרה"ר ואין מוציאין כו' ש"מ זו היא רשות שלישי:
 
 
-(אטו כולהו) Aren't they all these, the sea, the valley and the benches all carmelis that it's mentioned in the counting of domains? But it was taught not like private domain not like public domain, and you can't take out, etc.. we learn from this, it's the third domain
+(אטו כולהו) Aren't they all> these, the sea, the valley and the benches all carmelis that it's mentioned in the counting of domains? But it was taught not like private domain not like public domain, and you can't take out, etc.. we learn from this, it's the third domain
 
 
 ###### Rashi on Shabbat 7a:3:2
@@ -33163,7 +33163,7 @@ ulla (עולא) because it says why is it called a private domain etc.? what's t
 לא נצרכה - כרמלית דקתני אלא לאוסופי כרמלית אחריתי כגון קרן זוית שנכנס בו בית לתוכו והניח מקרקעו לרה"ר:
 
 
-(לא נצרכה) we only need to mention carmelit that is is taught rather to include another kind of carmelis for example keren zavis (corner) that the house enters into (the public domain) and he LEFT OVER some of his ground to be used a public domain
+(לא נצרכה) we only need to mention> carmelit that is is taught rather to include another kind of carmelis for example keren zavis (corner) that the house enters into (the public domain) and he LEFT OVER some of his ground to be used a public domain
 
 
 ###### Rashi on Shabbat 7a:3:3
@@ -33174,7 +33174,7 @@ ulla (עולא) because it says why is it called a private domain etc.? what's t
 לא ניחא תשמישתיה - שאין יכולין להכנס לה להדיא דרך הילוכו אי נמי בית שפניו עומד באלכסון שזויתו אחת סמוכה לרה"ר והשניה משוכה מרה"ר ולפנים זוית הבולטת מעכבת את הרבים מליכנס בהדי' בתוך כניסה של זוית האחרת:
 
 
-(לא ניחא תשמישתיה) not pleasant to use it that you not able to enter in it explicitely by the way of going. Alternatively the front of the house stands DIAGONAL that one of its's corners adjacent to the public domain and the second corner is pulling from the public domain and in front of the corner sticks out HOLDS BACK the public from GOING in explicitely (straight) to the area of the corner (that is pulled back)
+(לא ניחא תשמישתיה) not pleasant to use it > that you not able to enter in it explicitely by the way of going. Alternatively the front of the house stands DIAGONAL that one of its's corners adjacent to the public domain and the second corner is pulling from the public domain and in front of the corner sticks out HOLDS BACK the public from GOING in explicitely (straight) to the area of the corner (that is pulled back)
 
 
 
@@ -33305,7 +33305,7 @@ ulla (עולא) because it says why is it called a private domain etc.? what's t
 אילימא דאי איכא מחיצה י' כו' - כגון בקעה המוקפת גדר והיא יתירה על בית סאתים ולא הוקפה לדירה:
 
 
-...if you say that if it has a walls for example a valley that is surrounded by a fence and has more than two sea contained in it and it's not surrounded for someone to live there
+...if you say that if it has a walls> for example a valley that is surrounded by a fence and has more than two sea contained in it and it's not surrounded for someone to live there
 
 
 ###### Rashi on Shabbat 7a:8:4

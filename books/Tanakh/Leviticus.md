@@ -189,7 +189,7 @@ And the sons of Aaron, the priests [(in their "priesthood." If they officiate in
 [https://torahapp.org/share/book/Leviticus/r/1:9](https://torahapp.org/share/book/Leviticus/r/1:9)
 
 
-וְקִרְבּ֥וֹ וּכְרָעָ֖יו יִרְחַ֣ץ בַּמָּ֑יִם וְהִקְטִ֨יר הַכֹּהֵ֤ן אֶת־הַכֹּל֙ הַמִּזְבֵּ֔חָה עֹלָ֛ה אִשֵּׁ֥ה רֵֽיחַ־נִיח֖וֹחַ לַֽיהֹוָֽה׃{ס}
+וְקִרְבּ֥וֹ וּכְרָעָ֖יו יִרְחַ֣ץ בַּמָּ֑יִם וְהִקְטִ֨יר הַכֹּהֵ֤ן אֶת־הַכֹּל֙ הַמִּזְבֵּ֔חָה עֹלָ֛ה אִשֵּׁ֥ה רֵֽיחַ־נִיח֖וֹחַ לַֽיהֹוָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -269,7 +269,7 @@ And he shall cut it into its pieces, and its head, and its suet; and the Cohein 
 [https://torahapp.org/share/book/Leviticus/r/1:13](https://torahapp.org/share/book/Leviticus/r/1:13)
 
 
-וְהַקֶּ֥רֶב וְהַכְּרָעַ֖יִם יִרְחַ֣ץ בַּמָּ֑יִם וְהִקְרִ֨יב הַכֹּהֵ֤ן אֶת־הַכֹּל֙ וְהִקְטִ֣יר הַמִּזְבֵּ֔חָה עֹלָ֣ה ה֗וּא אִשֵּׁ֛ה רֵ֥יחַ נִיחֹ֖חַ לַיהֹוָֽה׃{פ}
+וְהַקֶּ֥רֶב וְהַכְּרָעַ֖יִם יִרְחַ֣ץ בַּמָּ֑יִם וְהִקְרִ֨יב הַכֹּהֵ֤ן אֶת־הַכֹּל֙ וְהִקְטִ֣יר הַמִּזְבֵּ֔חָה עֹלָ֣ה ה֗וּא אִשֵּׁ֛ה רֵ֥יחַ נִיחֹ֖חַ לַיהֹוָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -349,7 +349,7 @@ And he shall remove its crop with its entrails, and he shall cast it beside the 
 [https://torahapp.org/share/book/Leviticus/r/1:17](https://torahapp.org/share/book/Leviticus/r/1:17)
 
 
-וְשִׁסַּ֨ע אֹת֣וֹ בִכְנָפָיו֮ לֹ֣א יַבְדִּיל֒ וְהִקְטִ֨יר אֹת֤וֹ הַכֹּהֵן֙ הַמִּזְבֵּ֔חָה עַל־הָעֵצִ֖ים אֲשֶׁ֣ר עַל־הָאֵ֑שׁ עֹלָ֣ה ה֗וּא אִשֵּׁ֛ה רֵ֥יחַ נִיחֹ֖חַ לַיהֹוָֽה׃{ס}
+וְשִׁסַּ֨ע אֹת֣וֹ בִכְנָפָיו֮ לֹ֣א יַבְדִּיל֒ וְהִקְטִ֨יר אֹת֤וֹ הַכֹּהֵן֙ הַמִּזְבֵּ֔חָה עַל־הָעֵצִ֖ים אֲשֶׁ֣ר עַל־הָאֵ֑שׁ עֹלָ֣ה ה֗וּא אִשֵּׁ֛ה רֵ֥יחַ נִיחֹ֖חַ לַיהֹוָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -412,7 +412,7 @@ And he shall bring it to the sons of Aaron, the Cohanim, and he (the Cohein) sha
 [https://torahapp.org/share/book/Leviticus/r/2:3](https://torahapp.org/share/book/Leviticus/r/2:3)
 
 
-וְהַנּוֹתֶ֙רֶת֙ מִן־הַמִּנְחָ֔ה לְאַהֲרֹ֖ן וּלְבָנָ֑יו קֹ֥דֶשׁ קׇֽדָשִׁ֖ים מֵאִשֵּׁ֥י יְהֹוָֽה׃{ס}
+וְהַנּוֹתֶ֙רֶת֙ מִן־הַמִּנְחָ֔ה לְאַהֲרֹ֖ן וּלְבָנָ֑יו קֹ֥דֶשׁ קׇֽדָשִׁ֖ים מֵאִשֵּׁ֥י יְהֹוָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -432,7 +432,7 @@ And what is left from the meal-offering shall be for Aaron [(i.e., for the high-
 [https://torahapp.org/share/book/Leviticus/r/2:4](https://torahapp.org/share/book/Leviticus/r/2:4)
 
 
-וְכִ֥י תַקְרִ֛ב קׇרְבַּ֥ן מִנְחָ֖ה מַאֲפֵ֣ה תַנּ֑וּר סֹ֣לֶת חַלּ֤וֹת מַצֹּת֙ בְּלוּלֹ֣ת בַּשֶּׁ֔מֶן וּרְקִיקֵ֥י מַצּ֖וֹת מְשֻׁחִ֥ים בַּשָּֽׁמֶן׃{ס}
+וְכִ֥י תַקְרִ֛ב קׇרְבַּ֥ן מִנְחָ֖ה מַאֲפֵ֣ה תַנּ֑וּר סֹ֣לֶת חַלּ֤וֹת מַצֹּת֙ בְּלוּלֹ֣ת בַּשֶּׁ֔מֶן וּרְקִיקֵ֥י מַצּ֖וֹת מְשֻׁחִ֥ים בַּשָּֽׁמֶן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -472,7 +472,7 @@ And if a meal-offering (baked) on a griddle is your offering, of fine flour mixe
 [https://torahapp.org/share/book/Leviticus/r/2:6](https://torahapp.org/share/book/Leviticus/r/2:6)
 
 
-פָּת֤וֹת אֹתָהּ֙ פִּתִּ֔ים וְיָצַקְתָּ֥ עָלֶ֖יהָ שָׁ֑מֶן מִנְחָ֖ה הִֽוא׃{ס}
+פָּת֤וֹת אֹתָהּ֙ פִּתִּ֔ים וְיָצַקְתָּ֥ עָלֶ֖יהָ שָׁ֑מֶן מִנְחָ֖ה הִֽוא׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -612,7 +612,7 @@ As a first-offering [the two loaves of Atzereth (Shavuoth), which are of leaven,
 [https://torahapp.org/share/book/Leviticus/r/2:13](https://torahapp.org/share/book/Leviticus/r/2:13)
 
 
-וְכׇל־קׇרְבַּ֣ן מִנְחָתְךָ֮ בַּמֶּ֣לַח תִּמְלָח֒ וְלֹ֣א תַשְׁבִּ֗ית מֶ֚לַח בְּרִ֣ית אֱלֹהֶ֔יךָ מֵעַ֖ל מִנְחָתֶ֑ךָ עַ֥ל כׇּל־קׇרְבָּנְךָ֖ תַּקְרִ֥יב מֶֽלַח׃{ס}
+וְכׇל־קׇרְבַּ֣ן מִנְחָתְךָ֮ בַּמֶּ֣לַח תִּמְלָח֒ וְלֹ֣א תַשְׁבִּ֗ית מֶ֚לַח בְּרִ֣ית אֱלֹהֶ֔יךָ מֵעַ֖ל מִנְחָתֶ֑ךָ עַ֥ל כׇּל־קׇרְבָּנְךָ֖ תַּקְרִ֥יב מֶֽלַח׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -672,7 +672,7 @@ And you shall put oil upon it, and you shall put frankincense upon it; it is a m
 [https://torahapp.org/share/book/Leviticus/r/2:16](https://torahapp.org/share/book/Leviticus/r/2:16)
 
 
-וְהִקְטִ֨יר הַכֹּהֵ֜ן אֶת־אַזְכָּרָתָ֗הּ מִגִּרְשָׂהּ֙ וּמִשַּׁמְנָ֔הּ עַ֖ל כׇּל־לְבֹנָתָ֑הּ אִשֶּׁ֖ה לַיהֹוָֽה׃{פ}
+וְהִקְטִ֨יר הַכֹּהֵ֜ן אֶת־אַזְכָּרָתָ֗הּ מִגִּרְשָׂהּ֙ וּמִשַּׁמְנָ֔הּ עַ֖ל כׇּל־לְבֹנָתָ֑הּ אִשֶּׁ֖ה לַיהֹוָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -775,7 +775,7 @@ And the two kidneys and the fat which is upon them, which is on the loins; and t
 [https://torahapp.org/share/book/Leviticus/r/3:5](https://torahapp.org/share/book/Leviticus/r/3:5)
 
 
-וְהִקְטִ֨ירוּ אֹת֤וֹ בְנֵֽי־אַהֲרֹן֙ הַמִּזְבֵּ֔חָה עַל־הָ֣עֹלָ֔ה אֲשֶׁ֥ר עַל־הָעֵצִ֖ים אֲשֶׁ֣ר עַל־הָאֵ֑שׁ אִשֵּׁ֛ה רֵ֥יחַ נִיחֹ֖חַ לַֽיהֹוָֽה׃{פ}
+וְהִקְטִ֨ירוּ אֹת֤וֹ בְנֵֽי־אַהֲרֹן֙ הַמִּזְבֵּ֔חָה עַל־הָ֣עֹלָ֔ה אֲשֶׁ֥ר עַל־הָעֵצִ֖ים אֲשֶׁ֣ר עַל־הָאֵ֑שׁ אִשֵּׁ֛ה רֵ֥יחַ נִיחֹ֖חַ לַֽיהֹוָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -895,7 +895,7 @@ And the two kidneys and the fat which is upon them, which is on the loins; and t
 [https://torahapp.org/share/book/Leviticus/r/3:11](https://torahapp.org/share/book/Leviticus/r/3:11)
 
 
-וְהִקְטִיר֥וֹ הַכֹּהֵ֖ן הַמִּזְבֵּ֑חָה לֶ֥חֶם אִשֶּׁ֖ה לַיהֹוָֽה׃{פ}
+וְהִקְטִיר֥וֹ הַכֹּהֵ֖ן הַמִּזְבֵּ֑חָה לֶ֥חֶם אִשֶּׁ֖ה לַיהֹוָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1015,7 +1015,7 @@ And the Cohein shall smoke them upon the altar, the food of a fire-offering for 
 [https://torahapp.org/share/book/Leviticus/r/3:17](https://torahapp.org/share/book/Leviticus/r/3:17)
 
 
-חֻקַּ֤ת עוֹלָם֙ לְדֹרֹ֣תֵיכֶ֔ם בְּכֹ֖ל מוֹשְׁבֹֽתֵיכֶ֑ם כׇּל־חֵ֥לֶב וְכׇל־דָּ֖ם לֹ֥א תֹאכֵֽלוּ׃{פ}
+חֻקַּ֤ת עוֹלָם֙ לְדֹרֹ֣תֵיכֶ֔ם בְּכֹ֖ל מוֹשְׁבֹֽתֵיכֶ֑ם כׇּל־חֵ֥לֶב וְכׇל־דָּ֖ם לֹ֥א תֹאכֵֽלוּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1158,7 +1158,7 @@ And the Cohein shall dip his finger into the blood, and he shall sprinkle from t
 [https://torahapp.org/share/book/Leviticus/r/4:7](https://torahapp.org/share/book/Leviticus/r/4:7)
 
 
-וְנָתַן֩ הַכֹּהֵ֨ן מִן־הַדָּ֜ם עַל־קַ֠רְנ֠וֹת מִזְבַּ֨ח קְטֹ֤רֶת הַסַּמִּים֙ לִפְנֵ֣י יְהֹוָ֔ה אֲשֶׁ֖ר בְּאֹ֣הֶל מוֹעֵ֑ד וְאֵ֣ת**׀** כׇּל־דַּ֣ם הַפָּ֗ר יִשְׁפֹּךְ֙ אֶל־יְסוֹד֙ מִזְבַּ֣ח הָעֹלָ֔ה אֲשֶׁר־פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+וְנָתַן֩ הַכֹּהֵ֨ן מִן־הַדָּ֜ם עַל־קַ֠רְנ֠וֹת מִזְבַּ֨ח קְטֹ֤רֶת הַסַּמִּים֙ לִפְנֵ֣י יְהֹוָ֔ה אֲשֶׁ֖ר בְּאֹ֣הֶל מוֹעֵ֑ד וְאֵ֣ת **׀** כׇּל־דַּ֣ם הַפָּ֗ר יִשְׁפֹּךְ֙ אֶל־יְסוֹד֙ מִזְבַּ֣ח הָעֹלָ֔ה אֲשֶׁר־פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1258,7 +1258,7 @@ And the skin of the bullock and all its flesh, with its head and with its legs, 
 [https://torahapp.org/share/book/Leviticus/r/4:12](https://torahapp.org/share/book/Leviticus/r/4:12)
 
 
-וְהוֹצִ֣יא אֶת־כׇּל־הַ֠פָּ֠ר אֶל־מִח֨וּץ לַֽמַּחֲנֶ֜ה אֶל־מָק֤וֹם טָהוֹר֙ אֶל־שֶׁ֣פֶךְ הַדֶּ֔שֶׁן וְשָׂרַ֥ף אֹת֛וֹ עַל־עֵצִ֖ים בָּאֵ֑שׁ עַל־שֶׁ֥פֶךְ הַדֶּ֖שֶׁן יִשָּׂרֵֽף׃{פ}
+וְהוֹצִ֣יא אֶת־כׇּל־הַ֠פָּ֠ר אֶל־מִח֨וּץ לַֽמַּחֲנֶ֜ה אֶל־מָק֤וֹם טָהוֹר֙ אֶל־שֶׁ֣פֶךְ הַדֶּ֔שֶׁן וְשָׂרַ֥ף אֹת֛וֹ עַל־עֵצִ֖ים בָּאֵ֑שׁ עַל־שֶׁ֥פֶךְ הַדֶּ֖שֶׁן יִשָּׂרֵֽף׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1378,7 +1378,7 @@ And the Cohein shall dip his finger from the blood, and he shall sprinkle seven 
 [https://torahapp.org/share/book/Leviticus/r/4:18](https://torahapp.org/share/book/Leviticus/r/4:18)
 
 
-וּמִן־הַדָּ֞ם יִתֵּ֣ן**׀** עַל־קַרְנֹ֣ת הַמִּזְבֵּ֗חַ אֲשֶׁר֙ לִפְנֵ֣י יְהֹוָ֔ה אֲשֶׁ֖ר בְּאֹ֣הֶל מוֹעֵ֑ד וְאֵ֣ת כׇּל־הַדָּ֗ם יִשְׁפֹּךְ֙ אֶל־יְסוֹד֙ מִזְבַּ֣ח הָעֹלָ֔ה אֲשֶׁר־פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+וּמִן־הַדָּ֞ם יִתֵּ֣ן **׀** עַל־קַרְנֹ֣ת הַמִּזְבֵּ֗חַ אֲשֶׁר֙ לִפְנֵ֣י יְהֹוָ֔ה אֲשֶׁ֖ר בְּאֹ֣הֶל מוֹעֵ֑ד וְאֵ֣ת כׇּל־הַדָּ֗ם יִשְׁפֹּךְ֙ אֶל־יְסוֹד֙ מִזְבַּ֣ח הָעֹלָ֔ה אֲשֶׁר־פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1438,7 +1438,7 @@ And he shall do with this bullock as he did with the bullock of the sin-offering
 [https://torahapp.org/share/book/Leviticus/r/4:21](https://torahapp.org/share/book/Leviticus/r/4:21)
 
 
-וְהוֹצִ֣יא אֶת־הַפָּ֗ר אֶל־מִחוּץ֙ לַֽמַּחֲנֶ֔ה וְשָׂרַ֣ף אֹת֔וֹ כַּאֲשֶׁ֣ר שָׂרַ֔ף אֵ֖ת הַפָּ֣ר הָרִאשׁ֑וֹן חַטַּ֥את הַקָּהָ֖ל הֽוּא׃{פ}
+וְהוֹצִ֣יא אֶת־הַפָּ֗ר אֶל־מִחוּץ֙ לַֽמַּחֲנֶ֔ה וְשָׂרַ֣ף אֹת֔וֹ כַּאֲשֶׁ֣ר שָׂרַ֔ף אֵ֖ת הַפָּ֣ר הָרִאשׁ֑וֹן חַטַּ֥את הַקָּהָ֖ל הֽוּא׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1538,7 +1538,7 @@ And the Cohein shall take of the blood of the sin-offering with his finger and h
 [https://torahapp.org/share/book/Leviticus/r/4:26](https://torahapp.org/share/book/Leviticus/r/4:26)
 
 
-וְאֶת־כׇּל־חֶלְבּוֹ֙ יַקְטִ֣יר הַמִּזְבֵּ֔חָה כְּחֵ֖לֶב זֶ֣בַח הַשְּׁלָמִ֑ים וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן מֵחַטָּאת֖וֹ וְנִסְלַ֥ח לֽוֹ׃{פ}
+וְאֶת־כׇּל־חֶלְבּוֹ֙ יַקְטִ֣יר הַמִּזְבֵּ֔חָה כְּחֵ֖לֶב זֶ֣בַח הַשְּׁלָמִ֑ים וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן מֵחַטָּאת֖וֹ וְנִסְלַ֥ח לֽוֹ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1638,7 +1638,7 @@ And the Cohein shall take of its blood with his finger and he shall place it on 
 [https://torahapp.org/share/book/Leviticus/r/4:31](https://torahapp.org/share/book/Leviticus/r/4:31)
 
 
-וְאֶת־כׇּל־חֶלְבָּ֣הּ יָסִ֗יר כַּאֲשֶׁ֨ר הוּסַ֣ר חֵ֘לֶב֮ מֵעַ֣ל זֶ֣בַח הַשְּׁלָמִים֒ וְהִקְטִ֤יר הַכֹּהֵן֙ הַמִּזְבֵּ֔חָה לְרֵ֥יחַ נִיחֹ֖חַ לַיהֹוָ֑ה וְכִפֶּ֥ר עָלָ֛יו הַכֹּהֵ֖ן וְנִסְלַ֥ח לֽוֹ׃{פ}
+וְאֶת־כׇּל־חֶלְבָּ֣הּ יָסִ֗יר כַּאֲשֶׁ֨ר הוּסַ֣ר חֵ֘לֶב֮ מֵעַ֣ל זֶ֣בַח הַשְּׁלָמִים֒ וְהִקְטִ֤יר הַכֹּהֵן֙ הַמִּזְבֵּ֔חָה לְרֵ֥יחַ נִיחֹ֖חַ לַיהֹוָ֑ה וְכִפֶּ֥ר עָלָ֛יו הַכֹּהֵ֖ן וְנִסְלַ֥ח לֽוֹ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1718,7 +1718,7 @@ And the Cohein shall take from the blood of the sin-offering with his finger and
 [https://torahapp.org/share/book/Leviticus/r/4:35](https://torahapp.org/share/book/Leviticus/r/4:35)
 
 
-וְאֶת־כׇּל־חֶלְבָּ֣הּ יָסִ֗יר כַּאֲשֶׁ֨ר יוּסַ֥ר חֵֽלֶב־הַכֶּ֘שֶׂב֮ מִזֶּ֣בַח הַשְּׁלָמִים֒ וְהִקְטִ֨יר הַכֹּהֵ֤ן אֹתָם֙ הַמִּזְבֵּ֔חָה עַ֖ל אִשֵּׁ֣י יְהֹוָ֑ה וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן עַל־חַטָּאת֥וֹ אֲשֶׁר־חָטָ֖א וְנִסְלַ֥ח לֽוֹ׃{פ}
+וְאֶת־כׇּל־חֶלְבָּ֣הּ יָסִ֗יר כַּאֲשֶׁ֨ר יוּסַ֥ר חֵֽלֶב־הַכֶּ֘שֶׂב֮ מִזֶּ֣בַח הַשְּׁלָמִים֒ וְהִקְטִ֨יר הַכֹּהֵ֤ן אֹתָם֙ הַמִּזְבֵּ֔חָה עַ֖ל אִשֵּׁ֣י יְהֹוָ֑ה וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן עַל־חַטָּאת֥וֹ אֲשֶׁר־חָטָ֖א וְנִסְלַ֥ח לֽוֹ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1801,7 +1801,7 @@ Or if he touch the uncleanliness of man [(The allusion is to dead body uncleanli
 [https://torahapp.org/share/book/Leviticus/r/5:4](https://torahapp.org/share/book/Leviticus/r/5:4)
 
 
-א֣וֹ נֶ֡פֶשׁ כִּ֣י תִשָּׁבַע֩ לְבַטֵּ֨א בִשְׂפָתַ֜יִם לְהָרַ֣ע**׀** א֣וֹ לְהֵיטִ֗יב לְ֠כֹ֠ל אֲשֶׁ֨ר יְבַטֵּ֧א הָאָדָ֛ם בִּשְׁבֻעָ֖ה וְנֶעְלַ֣ם מִמֶּ֑נּוּ וְהוּא־יָדַ֥ע וְאָשֵׁ֖ם לְאַחַ֥ת מֵאֵֽלֶּה׃
+א֣וֹ נֶ֡פֶשׁ כִּ֣י תִשָּׁבַע֩ לְבַטֵּ֨א בִשְׂפָתַ֜יִם לְהָרַ֣ע **׀** א֣וֹ לְהֵיטִ֗יב לְ֠כֹ֠ל אֲשֶׁ֨ר יְבַטֵּ֧א הָאָדָ֛ם בִּשְׁבֻעָ֖ה וְנֶעְלַ֣ם מִמֶּ֑נּוּ וְהוּא־יָדַ֥ע וְאָשֵׁ֖ם לְאַחַ֥ת מֵאֵֽלֶּה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1921,7 +1921,7 @@ And he shall sprinkle from the blood of the sin-offering on the wall of the alta
 [https://torahapp.org/share/book/Leviticus/r/5:10](https://torahapp.org/share/book/Leviticus/r/5:10)
 
 
-וְאֶת־הַשֵּׁנִ֛י יַעֲשֶׂ֥ה עֹלָ֖ה כַּמִּשְׁפָּ֑ט וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן מֵחַטָּאת֥וֹ אֲשֶׁר־חָטָ֖א וְנִסְלַ֥ח לֽוֹ׃{ס}
+וְאֶת־הַשֵּׁנִ֛י יַעֲשֶׂ֥ה עֹלָ֖ה כַּמִּשְׁפָּ֑ט וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן מֵחַטָּאת֥וֹ אֲשֶׁר־חָטָ֖א וְנִסְלַ֥ח לֽוֹ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1961,7 +1961,7 @@ And if his hand does not attain to two turtle-doves or to two young pigeons, the
 [https://torahapp.org/share/book/Leviticus/r/5:12](https://torahapp.org/share/book/Leviticus/r/5:12)
 
 
-וֶהֱבִיאָהּ֮ אֶל־הַכֹּהֵן֒ וְקָמַ֣ץ הַכֹּהֵ֣ן׀מִ֠מֶּ֠נָּה מְל֨וֹא קֻמְצ֜וֹ אֶת־אַזְכָּרָתָהּ֙ וְהִקְטִ֣יר הַמִּזְבֵּ֔חָה עַ֖ל אִשֵּׁ֣י יְהֹוָ֑ה חַטָּ֖את הִֽוא׃
+וֶהֱבִיאָהּ֮ אֶל־הַכֹּהֵן֒ וְקָמַ֣ץ הַכֹּהֵ֣ן ׀ מִ֠מֶּ֠נָּה מְל֨וֹא קֻמְצ֜וֹ אֶת־אַזְכָּרָתָהּ֙ וְהִקְטִ֣יר הַמִּזְבֵּ֔חָה עַ֖ל אִשֵּׁ֣י יְהֹוָ֑ה חַטָּ֖את הִֽוא׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1981,7 +1981,7 @@ And he shall bring it to the Cohein, and the Cohein shall take a fistful from it
 [https://torahapp.org/share/book/Leviticus/r/5:13](https://torahapp.org/share/book/Leviticus/r/5:13)
 
 
-וְכִפֶּר֩ עָלָ֨יו הַכֹּהֵ֜ן עַל־חַטָּאת֧וֹ אֲשֶׁר־חָטָ֛א מֵֽאַחַ֥ת מֵאֵ֖לֶּה וְנִסְלַ֣ח ל֑וֹ וְהָיְתָ֥ה לַכֹּהֵ֖ן כַּמִּנְחָֽה׃{ס}
+וְכִפֶּר֩ עָלָ֨יו הַכֹּהֵ֜ן עַל־חַטָּאת֧וֹ אֲשֶׁר־חָטָ֛א מֵֽאַחַ֥ת מֵאֵ֖לֶּה וְנִסְלַ֣ח ל֑וֹ וְהָיְתָ֥ה לַכֹּהֵ֖ן כַּמִּנְחָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2041,7 +2041,7 @@ A soul, if he change [something from sacred to profane] and sin unwittingly [by 
 [https://torahapp.org/share/book/Leviticus/r/5:16](https://torahapp.org/share/book/Leviticus/r/5:16)
 
 
-וְאֵ֣ת אֲשֶׁר֩ חָטָ֨א מִן־הַקֹּ֜דֶשׁ יְשַׁלֵּ֗ם וְאֶת־חֲמִֽישִׁתוֹ֙ יוֹסֵ֣ף עָלָ֔יו וְנָתַ֥ן אֹת֖וֹ לַכֹּהֵ֑ן וְהַכֹּהֵ֗ן יְכַפֵּ֥ר עָלָ֛יו בְּאֵ֥יל הָאָשָׁ֖ם וְנִסְלַ֥ח לֽוֹ׃{פ}
+וְאֵ֣ת אֲשֶׁר֩ חָטָ֨א מִן־הַקֹּ֜דֶשׁ יְשַׁלֵּ֗ם וְאֶת־חֲמִֽישִׁתוֹ֙ יוֹסֵ֣ף עָלָ֔יו וְנָתַ֥ן אֹת֖וֹ לַכֹּהֵ֑ן וְהַכֹּהֵ֗ן יְכַפֵּ֥ר עָלָ֛יו בְּאֵ֥יל הָאָשָׁ֖ם וְנִסְלַ֥ח לֽוֹ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2101,7 +2101,7 @@ And he shall bring a ram without blemish, from the flock, by your valuation [see
 [https://torahapp.org/share/book/Leviticus/r/5:19](https://torahapp.org/share/book/Leviticus/r/5:19)
 
 
-אָשָׁ֖ם ה֑וּא אָשֹׁ֥ם אָשַׁ֖ם לַיהֹוָֽה׃{פ}
+אָשָׁ֖ם ה֑וּא אָשֹׁ֥ם אָשַׁ֖ם לַיהֹוָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2241,7 +2241,7 @@ And his guilt-offering shall he bring to the L-rd, a ram without blemish from th
 [https://torahapp.org/share/book/Leviticus/r/5:26](https://torahapp.org/share/book/Leviticus/r/5:26)
 
 
-וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן לִפְנֵ֥י יְהֹוָ֖ה וְנִסְלַ֣ח ל֑וֹ עַל־אַחַ֛ת מִכֹּ֥ל אֲשֶֽׁר־יַעֲשֶׂ֖ה לְאַשְׁמָ֥ה בָֽהּ׃{פ}
+וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן לִפְנֵ֥י יְהֹוָ֖ה וְנִסְלַ֣ח ל֑וֹ עַל־אַחַ֛ת מִכֹּ֥ל אֲשֶֽׁר־יַעֲשֶׂ֖ה לְאַשְׁמָ֥ה בָֽהּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2367,7 +2367,7 @@ And the fire of the altar shall be burning in it; it shall not go out. And the C
 [https://torahapp.org/share/book/Leviticus/r/6:6](https://torahapp.org/share/book/Leviticus/r/6:6)
 
 
-אֵ֗שׁ תָּמִ֛יד תּוּקַ֥ד עַל־הַמִּזְבֵּ֖חַ לֹ֥א תִכְבֶּֽה׃{ס}
+אֵ֗שׁ תָּמִ֛יד תּוּקַ֥ד עַל־הַמִּזְבֵּ֖חַ לֹ֥א תִכְבֶּֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2467,7 +2467,7 @@ It shall not be baked with leaven, their portion [(Even what is left over may no
 [https://torahapp.org/share/book/Leviticus/r/6:11](https://torahapp.org/share/book/Leviticus/r/6:11)
 
 
-כׇּל־זָכָ֞ר בִּבְנֵ֤י אַהֲרֹן֙ יֹֽאכְלֶ֔נָּה חׇק־עוֹלָם֙ לְדֹרֹ֣תֵיכֶ֔ם מֵאִשֵּׁ֖י יְהֹוָ֑ה כֹּ֛ל אֲשֶׁר־יִגַּ֥ע בָּהֶ֖ם יִקְדָּֽשׁ׃{פ}
+כׇּל־זָכָ֞ר בִּבְנֵ֤י אַהֲרֹן֙ יֹֽאכְלֶ֔נָּה חׇק־עוֹלָם֙ לְדֹרֹ֣תֵיכֶ֔ם מֵאִשֵּׁ֖י יְהֹוָ֑ה כֹּ֛ל אֲשֶׁר־יִגַּ֥ע בָּהֶ֖ם יִקְדָּֽשׁ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2567,7 +2567,7 @@ And The Cohein that is anointed from his sons in his place shall offer it, a sta
 [https://torahapp.org/share/book/Leviticus/r/6:16](https://torahapp.org/share/book/Leviticus/r/6:16)
 
 
-וְכׇל־מִנְחַ֥ת כֹּהֵ֛ן כָּלִ֥יל תִּהְיֶ֖ה לֹ֥א תֵאָכֵֽל׃{פ}
+וְכׇל־מִנְחַ֥ת כֹּהֵ֛ן כָּלִ֥יל תִּהְיֶ֖ה לֹ֥א תֵאָכֵֽל׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2707,7 +2707,7 @@ Every male among the Cohanim may eat it; it is holy of holies.
 [https://torahapp.org/share/book/Leviticus/r/6:23](https://torahapp.org/share/book/Leviticus/r/6:23)
 
 
-וְכׇל־חַטָּ֡את אֲשֶׁר֩ יוּבָ֨א מִדָּמָ֜הּ אֶל־אֹ֧הֶל מוֹעֵ֛ד לְכַפֵּ֥ר בַּקֹּ֖דֶשׁ לֹ֣א תֵאָכֵ֑ל בָּאֵ֖שׁ תִּשָּׂרֵֽף׃{פ}
+וְכׇל־חַטָּ֡את אֲשֶׁר֩ יוּבָ֨א מִדָּמָ֜הּ אֶל־אֹ֧הֶל מוֹעֵ֛ד לְכַפֵּ֥ר בַּקֹּ֖דֶשׁ לֹ֣א תֵאָכֵ֑ל בָּאֵ֖שׁ תִּשָּׂרֵֽף׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2910,7 +2910,7 @@ And every meal-offering that is baked in the oven, and all that is made in the s
 [https://torahapp.org/share/book/Leviticus/r/7:10](https://torahapp.org/share/book/Leviticus/r/7:10)
 
 
-וְכׇל־מִנְחָ֥ה בְלוּלָֽה־בַשֶּׁ֖מֶן וַחֲרֵבָ֑ה לְכׇל־בְּנֵ֧י אַהֲרֹ֛ן תִּהְיֶ֖ה אִ֥ישׁ כְּאָחִֽיו׃{פ}
+וְכׇל־מִנְחָ֥ה בְלוּלָֽה־בַשֶּׁ֖מֶן וַחֲרֵבָ֑ה לְכׇל־בְּנֵ֧י אַהֲרֹ֛ן תִּהְיֶ֖ה אִ֥ישׁ כְּאָחִֽיו׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2950,7 +2950,7 @@ And this is the law of the sacrifice of peace-offerings which one shall offer to
 [https://torahapp.org/share/book/Leviticus/r/7:12](https://torahapp.org/share/book/Leviticus/r/7:12)
 
 
-אִ֣ם עַל־תּוֹדָה֮ יַקְרִיבֶ֒נּוּ֒ וְהִקְרִ֣יב**׀** עַל־זֶ֣בַח הַתּוֹדָ֗ה חַלּ֤וֹת מַצּוֹת֙ בְּלוּלֹ֣ת בַּשֶּׁ֔מֶן וּרְקִיקֵ֥י מַצּ֖וֹת מְשֻׁחִ֣ים בַּשָּׁ֑מֶן וְסֹ֣לֶת מֻרְבֶּ֔כֶת חַלֹּ֖ת בְּלוּלֹ֥ת בַּשָּֽׁמֶן׃
+אִ֣ם עַל־תּוֹדָה֮ יַקְרִיבֶ֒נּוּ֒ וְהִקְרִ֣יב **׀** עַל־זֶ֣בַח הַתּוֹדָ֗ה חַלּ֤וֹת מַצּוֹת֙ בְּלוּלֹ֣ת בַּשֶּׁ֔מֶן וּרְקִיקֵ֥י מַצּ֖וֹת מְשֻׁחִ֣ים בַּשָּׁ֑מֶן וְסֹ֣לֶת מֻרְבֶּ֔כֶת חַלֹּ֖ת בְּלוּלֹ֥ת בַּשָּֽׁמֶן׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3030,7 +3030,7 @@ And the flesh of the sacrifice of his thanksgiving peace-offerings [(to include 
 [https://torahapp.org/share/book/Leviticus/r/7:16](https://torahapp.org/share/book/Leviticus/r/7:16)
 
 
-וְאִם־נֶ֣דֶר**׀** א֣וֹ נְדָבָ֗ה זֶ֚בַח קׇרְבָּנ֔וֹ בְּי֛וֹם הַקְרִיב֥וֹ אֶת־זִבְח֖וֹ יֵאָכֵ֑ל וּמִֽמׇּחֳרָ֔ת וְהַנּוֹתָ֥ר מִמֶּ֖נּוּ יֵאָכֵֽל׃
+וְאִם־נֶ֣דֶר **׀** א֣וֹ נְדָבָ֗ה זֶ֚בַח קׇרְבָּנ֔וֹ בְּי֛וֹם הַקְרִיב֥וֹ אֶת־זִבְח֖וֹ יֵאָכֵ֑ל וּמִֽמׇּחֳרָ֔ת וְהַנּוֹתָ֥ר מִמֶּ֖נּוּ יֵאָכֵֽל׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3130,7 +3130,7 @@ And the soul that eats flesh of the sacrifice of the peace-offerings which is th
 [https://torahapp.org/share/book/Leviticus/r/7:21](https://torahapp.org/share/book/Leviticus/r/7:21)
 
 
-וְנֶ֜פֶשׁ כִּֽי־תִגַּ֣ע בְּכׇל־טָמֵ֗א בְּטֻמְאַ֤ת אָדָם֙ א֣וֹ**׀** בִּבְהֵמָ֣ה טְמֵאָ֗ה א֚וֹ בְּכׇל־שֶׁ֣קֶץ טָמֵ֔א וְאָכַ֛ל מִבְּשַׂר־זֶ֥בַח הַשְּׁלָמִ֖ים אֲשֶׁ֣ר לַיהֹוָ֑ה וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מֵעַמֶּֽיהָ׃{פ}
+וְנֶ֜פֶשׁ כִּֽי־תִגַּ֣ע בְּכׇל־טָמֵ֗א בְּטֻמְאַ֤ת אָדָם֙ א֣וֹ **׀** בִּבְהֵמָ֣ה טְמֵאָ֗ה א֚וֹ בְּכׇל־שֶׁ֣קֶץ טָמֵ֔א וְאָכַ֛ל מִבְּשַׂר־זֶ֥בַח הַשְּׁלָמִ֖ים אֲשֶׁ֣ר לַיהֹוָ֑ה וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מֵעַמֶּֽיהָ׃ {פ}
 ¹
 
 footnotes:
@@ -3254,7 +3254,7 @@ And all blood you shall not eat, in all of your habitations [(the interdict bein
 [https://torahapp.org/share/book/Leviticus/r/7:27](https://torahapp.org/share/book/Leviticus/r/7:27)
 
 
-כׇּל־נֶ֖פֶשׁ אֲשֶׁר־תֹּאכַ֣ל כׇּל־דָּ֑ם וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מֵֽעַמֶּֽיהָ׃{פ}
+כׇּל־נֶ֖פֶשׁ אֲשֶׁר־תֹּאכַ֣ל כׇּל־דָּ֑ם וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מֵֽעַמֶּֽיהָ׃ {פ}
 ¹
 
 footnotes:
@@ -3398,7 +3398,7 @@ He who offers the blood of the peace-offerings and the fat, of the sons of Aaron
 [https://torahapp.org/share/book/Leviticus/r/7:34](https://torahapp.org/share/book/Leviticus/r/7:34)
 
 
-כִּי֩ אֶת־חֲזֵ֨ה הַתְּנוּפָ֜ה וְאֵ֣ת**׀** שׁ֣וֹק הַתְּרוּמָ֗ה לָקַ֙חְתִּי֙ מֵאֵ֣ת בְּנֵֽי־יִשְׂרָאֵ֔ל מִזִּבְחֵ֖י שַׁלְמֵיהֶ֑ם וָאֶתֵּ֣ן אֹ֠תָ֠ם לְאַהֲרֹ֨ן הַכֹּהֵ֤ן וּלְבָנָיו֙ לְחׇק־עוֹלָ֔ם מֵאֵ֖ת בְּנֵ֥י יִשְׂרָאֵֽל׃
+כִּי֩ אֶת־חֲזֵ֨ה הַתְּנוּפָ֜ה וְאֵ֣ת **׀** שׁ֣וֹק הַתְּרוּמָ֗ה לָקַ֙חְתִּי֙ מֵאֵ֣ת בְּנֵֽי־יִשְׂרָאֵ֔ל מִזִּבְחֵ֖י שַׁלְמֵיהֶ֑ם וָאֶתֵּ֣ן אֹ֠תָ֠ם לְאַהֲרֹ֨ן הַכֹּהֵ֤ן וּלְבָנָיו֙ לְחׇק־עוֹלָ֔ם מֵאֵ֖ת בְּנֵ֥י יִשְׂרָאֵֽל׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3478,7 +3478,7 @@ This is the law of the burnt-offering, of the meal-offering, and of the sin-offe
 [https://torahapp.org/share/book/Leviticus/r/7:38](https://torahapp.org/share/book/Leviticus/r/7:38)
 
 
-אֲשֶׁ֨ר צִוָּ֧ה יְהֹוָ֛ה אֶת־מֹשֶׁ֖ה בְּהַ֣ר סִינָ֑י בְּי֨וֹם צַוֺּת֜וֹ אֶת־בְּנֵ֣י יִשְׂרָאֵ֗ל לְהַקְרִ֧יב אֶת־קׇרְבְּנֵיהֶ֛ם לַיהֹוָ֖ה בְּמִדְבַּ֥ר סִינָֽי׃{פ}
+אֲשֶׁ֨ר צִוָּ֧ה יְהֹוָ֛ה אֶת־מֹשֶׁ֖ה בְּהַ֣ר סִינָ֑י בְּי֨וֹם צַוֺּת֜וֹ אֶת־בְּנֵ֣י יִשְׂרָאֵ֗ל לְהַקְרִ֧יב אֶת־קׇרְבְּנֵיהֶ֛ם לַיהֹוָ֖ה בְּמִדְבַּ֥ר סִינָֽי׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3521,7 +3521,7 @@ And the L-rd spoke to Moses, saying:
 [https://torahapp.org/share/book/Leviticus/r/8:2](https://torahapp.org/share/book/Leviticus/r/8:2)
 
 
-קַ֤ח אֶֽת־אַהֲרֹן֙ וְאֶת־בָּנָ֣יו אִתּ֔וֹ וְאֵת֙ הַבְּגָדִ֔ים וְאֵ֖ת שֶׁ֣מֶן הַמִּשְׁחָ֑ה וְאֵ֣ת**׀** פַּ֣ר הַֽחַטָּ֗את וְאֵת֙ שְׁנֵ֣י הָֽאֵילִ֔ים וְאֵ֖ת סַ֥ל הַמַּצּֽוֹת׃
+קַ֤ח אֶֽת־אַהֲרֹן֙ וְאֶת־בָּנָ֣יו אִתּ֔וֹ וְאֵת֙ הַבְּגָדִ֔ים וְאֵ֖ת שֶׁ֣מֶן הַמִּשְׁחָ֑ה וְאֵ֣ת **׀** פַּ֣ר הַֽחַטָּ֗את וְאֵת֙ שְׁנֵ֣י הָֽאֵילִ֔ים וְאֵ֖ת סַ֥ל הַמַּצּֽוֹת׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3941,7 +3941,7 @@ And he presented the second ram, the ram of investiture (miluim) [the ram of she
 [https://torahapp.org/share/book/Leviticus/r/8:23](https://torahapp.org/share/book/Leviticus/r/8:23)
 
 
-וַיִּשְׁחָ֓ט**׀** וַיִּקַּ֤ח מֹשֶׁה֙ מִדָּמ֔וֹ וַיִּתֵּ֛ן עַל־תְּנ֥וּךְ אֹֽזֶן־אַהֲרֹ֖ן הַיְמָנִ֑ית וְעַל־בֹּ֤הֶן יָדוֹ֙ הַיְמָנִ֔ית וְעַל־בֹּ֥הֶן רַגְל֖וֹ הַיְמָנִֽית׃
+וַיִּשְׁחָ֓ט **׀** וַיִּקַּ֤ח מֹשֶׁה֙ מִדָּמ֔וֹ וַיִּתֵּ֛ן עַל־תְּנ֥וּךְ אֹֽזֶן־אַהֲרֹ֖ן הַיְמָנִ֑ית וְעַל־בֹּ֤הֶן יָדוֹ֙ הַיְמָנִ֔ית וְעַל־בֹּ֥הֶן רַגְל֖וֹ הַיְמָנִֽית׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4001,7 +4001,7 @@ And he took the fat and the fat-tail and all the fat on the innards and the lobe
 [https://torahapp.org/share/book/Leviticus/r/8:26](https://torahapp.org/share/book/Leviticus/r/8:26)
 
 
-וּמִסַּ֨ל הַמַּצּ֜וֹת אֲשֶׁ֣ר**׀** לִפְנֵ֣י יְהֹוָ֗ה לָ֠קַ֠ח חַלַּ֨ת מַצָּ֤ה אַחַת֙ וְֽחַלַּ֨ת לֶ֥חֶם שֶׁ֛מֶן אַחַ֖ת וְרָקִ֣יק אֶחָ֑ד וַיָּ֙שֶׂם֙ עַל־הַ֣חֲלָבִ֔ים וְעַ֖ל שׁ֥וֹק הַיָּמִֽין׃
+וּמִסַּ֨ל הַמַּצּ֜וֹת אֲשֶׁ֣ר **׀** לִפְנֵ֣י יְהֹוָ֗ה לָ֠קַ֠ח חַלַּ֨ת מַצָּ֤ה אַחַת֙ וְֽחַלַּ֨ת לֶ֥חֶם שֶׁ֛מֶן אַחַ֖ת וְרָקִ֣יק אֶחָ֑ד וַיָּ֙שֶׂם֙ עַל־הַ֣חֲלָבִ֔ים וְעַ֖ל שׁ֥וֹק הַיָּמִֽין׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4201,7 +4201,7 @@ And at the door of the tent of meeting shall you sit day and night seven days. A
 [https://torahapp.org/share/book/Leviticus/r/8:36](https://torahapp.org/share/book/Leviticus/r/8:36)
 
 
-וַיַּ֥עַשׂ אַהֲרֹ֖ן וּבָנָ֑יו אֵ֚ת כׇּל־הַדְּבָרִ֔ים אֲשֶׁר־צִוָּ֥ה יְהֹוָ֖ה בְּיַד־מֹשֶֽׁה׃{ס}
+וַיַּ֥עַשׂ אַהֲרֹ֖ן וּבָנָ֑יו אֵ֚ת כׇּל־הַדְּבָרִ֔ים אֲשֶׁר־צִוָּ֥ה יְהֹוָ֖ה בְּיַד־מֹשֶֽׁה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4747,7 +4747,7 @@ And a fire came out from before the L-rd and it consumed them, and they died bef
 [https://torahapp.org/share/book/Leviticus/r/10:3](https://torahapp.org/share/book/Leviticus/r/10:3)
 
 
-וַיֹּ֨אמֶר מֹשֶׁ֜ה אֶֽל־אַהֲרֹ֗ן הוּא֩ אֲשֶׁר־דִּבֶּ֨ר יְהֹוָ֤ה׀לֵאמֹר֙ בִּקְרֹבַ֣י אֶקָּדֵ֔שׁ וְעַל־פְּנֵ֥י כׇל־הָעָ֖ם אֶכָּבֵ֑ד וַיִּדֹּ֖ם אַהֲרֹֽן׃
+וַיֹּ֨אמֶר מֹשֶׁ֜ה אֶֽל־אַהֲרֹ֗ן הוּא֩ אֲשֶׁר־דִּבֶּ֨ר יְהֹוָ֤ה ׀ לֵאמֹר֙ בִּקְרֹבַ֣י אֶקָּדֵ֔שׁ וְעַל־פְּנֵ֥י כׇל־הָעָ֖ם אֶכָּבֵ֑ד וַיִּדֹּ֖ם אַהֲרֹֽן׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4807,7 +4807,7 @@ And they drew near, and they carried them in their [the dead ones'] tunics [(The
 [https://torahapp.org/share/book/Leviticus/r/10:6](https://torahapp.org/share/book/Leviticus/r/10:6)
 
 
-וַיֹּ֣אמֶר מֹשֶׁ֣ה אֶֽל־אַהֲרֹ֡ן וּלְאֶלְעָזָר֩ וּלְאִֽיתָמָ֨ר׀בָּנָ֜יו רָֽאשֵׁיכֶ֥ם אַל־תִּפְרָ֣עוּ**׀** וּבִגְדֵיכֶ֤ם לֹֽא־תִפְרֹ֙מוּ֙ וְלֹ֣א תָמֻ֔תוּ וְעַ֥ל כׇּל־הָעֵדָ֖ה יִקְצֹ֑ף וַאֲחֵיכֶם֙ כׇּל־בֵּ֣ית יִשְׂרָאֵ֔ל יִבְכּוּ֙ אֶת־הַשְּׂרֵפָ֔ה אֲשֶׁ֖ר שָׂרַ֥ף יְהֹוָֽה׃
+וַיֹּ֣אמֶר מֹשֶׁ֣ה אֶֽל־אַהֲרֹ֡ן וּלְאֶלְעָזָר֩ וּלְאִֽיתָמָ֨ר ׀ בָּנָ֜יו רָֽאשֵׁיכֶ֥ם אַל־תִּפְרָ֣עוּ **׀** וּבִגְדֵיכֶ֤ם לֹֽא־תִפְרֹ֙מוּ֙ וְלֹ֣א תָמֻ֔תוּ וְעַ֥ל כׇּל־הָעֵדָ֖ה יִקְצֹ֑ף וַאֲחֵיכֶם֙ כׇּל־בֵּ֣ית יִשְׂרָאֵ֔ל יִבְכּוּ֙ אֶת־הַשְּׂרֵפָ֔ה אֲשֶׁ֖ר שָׂרַ֥ף יְהֹוָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4827,7 +4827,7 @@ And Moses said to Aaron and to Elazar and to Ithamar, his sons: Your hair do not
 [https://torahapp.org/share/book/Leviticus/r/10:7](https://torahapp.org/share/book/Leviticus/r/10:7)
 
 
-וּמִפֶּ֩תַח֩ אֹ֨הֶל מוֹעֵ֜ד לֹ֤א תֵֽצְאוּ֙ פֶּן־תָּמֻ֔תוּ כִּי־שֶׁ֛מֶן מִשְׁחַ֥ת יְהֹוָ֖ה עֲלֵיכֶ֑ם וַֽיַּעֲשׂ֖וּ כִּדְבַ֥ר מֹשֶֽׁה׃{פ}
+וּמִפֶּ֩תַח֩ אֹ֨הֶל מוֹעֵ֜ד לֹ֤א תֵֽצְאוּ֙ פֶּן־תָּמֻ֔תוּ כִּי־שֶׁ֛מֶן מִשְׁחַ֥ת יְהֹוָ֖ה עֲלֵיכֶ֑ם וַֽיַּעֲשׂ֖וּ כִּדְבַ֥ר מֹשֶֽׁה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4867,7 +4867,7 @@ And the L-rd spoke to Aaron, saying:
 [https://torahapp.org/share/book/Leviticus/r/10:9](https://torahapp.org/share/book/Leviticus/r/10:9)
 
 
-יַ֣יִן וְשֵׁכָ֞ר אַל־תֵּ֣שְׁתְּ**׀** אַתָּ֣ה**׀** וּבָנֶ֣יךָ אִתָּ֗ךְ בְּבֹאֲכֶ֛ם אֶל־אֹ֥הֶל מוֹעֵ֖ד וְלֹ֣א תָמֻ֑תוּ חֻקַּ֥ת עוֹלָ֖ם לְדֹרֹתֵיכֶֽם׃
+יַ֣יִן וְשֵׁכָ֞ר אַל־תֵּ֣שְׁתְּ **׀** אַתָּ֣ה **׀** וּבָנֶ֣יךָ אִתָּ֗ךְ בְּבֹאֲכֶ֛ם אֶל־אֹ֥הֶל מוֹעֵ֖ד וְלֹ֣א תָמֻ֑תוּ חֻקַּ֥ת עוֹלָ֖ם לְדֹרֹתֵיכֶֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4907,7 +4907,7 @@ So that you distinguish between the holy and the profane [(If a Cohein ministers
 [https://torahapp.org/share/book/Leviticus/r/10:11](https://torahapp.org/share/book/Leviticus/r/10:11)
 
 
-וּלְהוֹרֹ֖ת אֶת־בְּנֵ֣י יִשְׂרָאֵ֑ל אֵ֚ת כׇּל־הַ֣חֻקִּ֔ים אֲשֶׁ֨ר דִּבֶּ֧ר יְהֹוָ֛ה אֲלֵיהֶ֖ם בְּיַד־מֹשֶֽׁה׃{פ}
+וּלְהוֹרֹ֖ת אֶת־בְּנֵ֣י יִשְׂרָאֵ֑ל אֵ֚ת כׇּל־הַ֣חֻקִּ֔ים אֲשֶׁ֨ר דִּבֶּ֧ר יְהֹוָ֛ה אֲלֵיהֶ֖ם בְּיַד־מֹשֶֽׁה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4927,7 +4927,7 @@ And to teach the children of Israel all the statutes that the L-rd spoke to them
 [https://torahapp.org/share/book/Leviticus/r/10:12](https://torahapp.org/share/book/Leviticus/r/10:12)
 
 
-וַיְדַבֵּ֨ר מֹשֶׁ֜ה אֶֽל־אַהֲרֹ֗ן וְאֶ֣ל אֶ֠לְעָזָ֠ר וְאֶל־אִ֨יתָמָ֥ר׀בָּנָיו֮ הַנּֽוֹתָרִים֒ קְח֣וּ אֶת־הַמִּנְחָ֗ה הַנּוֹתֶ֙רֶת֙ מֵאִשֵּׁ֣י יְהֹוָ֔ה וְאִכְל֥וּהָ מַצּ֖וֹת אֵ֣צֶל הַמִּזְבֵּ֑חַ כִּ֛י קֹ֥דֶשׁ קׇֽדָשִׁ֖ים הִֽוא׃
+וַיְדַבֵּ֨ר מֹשֶׁ֜ה אֶֽל־אַהֲרֹ֗ן וְאֶ֣ל אֶ֠לְעָזָ֠ר וְאֶל־אִ֨יתָמָ֥ר ׀ בָּנָיו֮ הַנּֽוֹתָרִים֒ קְח֣וּ אֶת־הַמִּנְחָ֗ה הַנּוֹתֶ֙רֶת֙ מֵאִשֵּׁ֣י יְהֹוָ֔ה וְאִכְל֥וּהָ מַצּ֖וֹת אֵ֣צֶל הַמִּזְבֵּ֑חַ כִּ֛י קֹ֥דֶשׁ קׇֽדָשִׁ֖ים הִֽוא׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4967,7 +4967,7 @@ And you shall eat it in a holy place, for it is your portion and the portion of 
 [https://torahapp.org/share/book/Leviticus/r/10:14](https://torahapp.org/share/book/Leviticus/r/10:14)
 
 
-וְאֵת֩ חֲזֵ֨ה הַתְּנוּפָ֜ה וְאֵ֣ת**׀** שׁ֣וֹק הַתְּרוּמָ֗ה תֹּֽאכְלוּ֙ בְּמָק֣וֹם טָה֔וֹר אַתָּ֕ה וּבָנֶ֥יךָ וּבְנֹתֶ֖יךָ אִתָּ֑ךְ כִּֽי־חׇקְךָ֤ וְחׇק־בָּנֶ֙יךָ֙ נִתְּנ֔וּ מִזִּבְחֵ֥י שַׁלְמֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃
+וְאֵת֩ חֲזֵ֨ה הַתְּנוּפָ֜ה וְאֵ֣ת **׀** שׁ֣וֹק הַתְּרוּמָ֗ה תֹּֽאכְלוּ֙ בְּמָק֣וֹם טָה֔וֹר אַתָּ֕ה וּבָנֶ֥יךָ וּבְנֹתֶ֖יךָ אִתָּ֑ךְ כִּֽי־חׇקְךָ֤ וְחׇק־בָּנֶ֙יךָ֙ נִתְּנ֔וּ מִזִּבְחֵ֥י שַׁלְמֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5007,7 +5007,7 @@ The shok of the lifting and the breast of the waving, upon the fire-offerings of
 [https://torahapp.org/share/book/Leviticus/r/10:16](https://torahapp.org/share/book/Leviticus/r/10:16)
 
 
-וְאֵ֣ת**׀** שְׂעִ֣יר הַֽחַטָּ֗את דָּרֹ֥שׁ דָּרַ֛שׁ מֹשֶׁ֖ה וְהִנֵּ֣ה שֹׂרָ֑ף וַ֠יִּקְצֹ֠ף עַל־אֶלְעָזָ֤ר וְעַל־אִֽיתָמָר֙ בְּנֵ֣י אַהֲרֹ֔ן הַנּוֹתָרִ֖ם לֵאמֹֽר׃
+וְאֵ֣ת **׀** שְׂעִ֣יר הַֽחַטָּ֗את דָּרֹ֥שׁ דָּרַ֛שׁ מֹשֶׁ֖ה וְהִנֵּ֣ה שֹׂרָ֑ף וַ֠יִּקְצֹ֠ף עַל־אֶלְעָזָ֤ר וְעַל־אִֽיתָמָר֙ בְּנֵ֣י אַהֲרֹ֔ן הַנּוֹתָרִ֖ם לֵאמֹֽר׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5027,7 +5027,7 @@ And for the goat of the sin-offering [the goat of the additional offerings of th
 [https://torahapp.org/share/book/Leviticus/r/10:17](https://torahapp.org/share/book/Leviticus/r/10:17)
 
 
-מַדּ֗וּעַ לֹֽא־אֲכַלְתֶּ֤ם אֶת־הַחַטָּאת֙ בִּמְק֣וֹם הַקֹּ֔דֶשׁ כִּ֛י קֹ֥דֶשׁ קׇֽדָשִׁ֖ים הִ֑וא וְאֹתָ֣הּ**׀** נָתַ֣ן לָכֶ֗ם לָשֵׂאת֙ אֶת־עֲוֺ֣ן הָעֵדָ֔ה לְכַפֵּ֥ר עֲלֵיהֶ֖ם לִפְנֵ֥י יְהֹוָֽה׃
+מַדּ֗וּעַ לֹֽא־אֲכַלְתֶּ֤ם אֶת־הַחַטָּאת֙ בִּמְק֣וֹם הַקֹּ֔דֶשׁ כִּ֛י קֹ֥דֶשׁ קׇֽדָשִׁ֖ים הִ֑וא וְאֹתָ֣הּ **׀** נָתַ֣ן לָכֶ֗ם לָשֵׂאת֙ אֶת־עֲוֺ֣ן הָעֵדָ֔ה לְכַפֵּ֥ר עֲלֵיהֶ֖ם לִפְנֵ֥י יְהֹוָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5087,7 +5087,7 @@ And Aaron spoke ["with heart"] to Moses [(knowing that Moses' words were really 
 [https://torahapp.org/share/book/Leviticus/r/10:20](https://torahapp.org/share/book/Leviticus/r/10:20)
 
 
-וַיִּשְׁמַ֣ע מֹשֶׁ֔ה וַיִּיטַ֖ב בְּעֵינָֽיו׃{פ}
+וַיִּשְׁמַ֣ע מֹשֶׁ֔ה וַיִּיטַ֖ב בְּעֵינָֽיו׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5150,7 +5150,7 @@ Speak to the children of Israel, saying [(All of the above were made equal in th
 [https://torahapp.org/share/book/Leviticus/r/11:3](https://torahapp.org/share/book/Leviticus/r/11:3)
 
 
-כֹּ֣ל**׀** מַפְרֶ֣סֶת פַּרְסָ֗ה וְשֹׁסַ֤עַת שֶׁ֙סַע֙ פְּרָסֹ֔ת מַעֲלַ֥ת גֵּרָ֖ה בַּבְּהֵמָ֑ה אֹתָ֖הּ תֹּאכֵֽלוּ׃
+כֹּ֣ל **׀** מַפְרֶ֣סֶת פַּרְסָ֗ה וְשֹׁסַ֤עַת שֶׁ֙סַע֙ פְּרָסֹ֔ת מַעֲלַ֥ת גֵּרָ֖ה בַּבְּהֵמָ֑ה אֹתָ֖הּ תֹּאכֵֽלוּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5610,7 +5610,7 @@ And everyone that carries of their carcass shall wash his clothing, and he shall
 [https://torahapp.org/share/book/Leviticus/r/11:26](https://torahapp.org/share/book/Leviticus/r/11:26)
 
 
-לְֽכׇל־הַבְּהֵמָ֡ה אֲשֶׁ֣ר הִוא֩ מַפְרֶ֨סֶת פַּרְסָ֜ה וְשֶׁ֣סַע**׀** אֵינֶ֣נָּה שֹׁסַ֗עַת וְגֵרָה֙ אֵינֶ֣נָּה מַעֲלָ֔ה טְמֵאִ֥ים הֵ֖ם לָכֶ֑ם כׇּל־הַנֹּגֵ֥עַ בָּהֶ֖ם יִטְמָֽא׃
+לְֽכׇל־הַבְּהֵמָ֡ה אֲשֶׁ֣ר הִוא֩ מַפְרֶ֨סֶת פַּרְסָ֜ה וְשֶׁ֣סַע **׀** אֵינֶ֣נָּה שֹׁסַ֗עַת וְגֵרָה֙ אֵינֶ֣נָּה מַעֲלָ֔ה טְמֵאִ֥ים הֵ֖ם לָכֶ֑ם כׇּל־הַנֹּגֵ֥עַ בָּהֶ֖ם יִטְמָֽא׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5630,7 +5630,7 @@ By [touching (24)] every beast whose hoof is parted but is not cloven-footed, [l
 [https://torahapp.org/share/book/Leviticus/r/11:27](https://torahapp.org/share/book/Leviticus/r/11:27)
 
 
-וְכֹ֣ל**׀** הוֹלֵ֣ךְ עַל־כַּפָּ֗יו בְּכׇל־הַֽחַיָּה֙ הַהֹלֶ֣כֶת עַל־אַרְבַּ֔ע טְמֵאִ֥ים הֵ֖ם לָכֶ֑ם כׇּל־הַנֹּגֵ֥עַ בְּנִבְלָתָ֖ם יִטְמָ֥א עַד־הָעָֽרֶב׃
+וְכֹ֣ל **׀** הוֹלֵ֣ךְ עַל־כַּפָּ֗יו בְּכׇל־הַֽחַיָּה֙ הַהֹלֶ֣כֶת עַל־אַרְבַּ֔ע טְמֵאִ֥ים הֵ֖ם לָכֶ֑ם כׇּל־הַנֹּגֵ֥עַ בְּנִבְלָתָ֖ם יִטְמָ֥א עַד־הָעָֽרֶב׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5650,7 +5650,7 @@ And all that walk upon their soles [e.g., dog, bear, cat], among all animals whi
 [https://torahapp.org/share/book/Leviticus/r/11:28](https://torahapp.org/share/book/Leviticus/r/11:28)
 
 
-וְהַנֹּשֵׂא֙ אֶת־נִבְלָתָ֔ם יְכַבֵּ֥ס בְּגָדָ֖יו וְטָמֵ֣א עַד־הָעָ֑רֶב טְמֵאִ֥ים הֵ֖מָּה לָכֶֽם׃{ס}
+וְהַנֹּשֵׂא֙ אֶת־נִבְלָתָ֔ם יְכַבֵּ֥ס בְּגָדָ֖יו וְטָמֵ֣א עַד־הָעָ֑רֶב טְמֵאִ֥ים הֵ֖מָּה לָכֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5730,7 +5730,7 @@ These are what are unclean to you among all that creep. Everyone who touches the
 [https://torahapp.org/share/book/Leviticus/r/11:32](https://torahapp.org/share/book/Leviticus/r/11:32)
 
 
-וְכֹ֣ל אֲשֶׁר־יִפֹּל־עָלָיו֩ מֵהֶ֨ם׀בְּמֹתָ֜ם יִטְמָ֗א מִכׇּל־כְּלִי־עֵץ֙ א֣וֹ בֶ֤גֶד אוֹ־עוֹר֙ א֣וֹ שָׂ֔ק כׇּל־כְּלִ֕י אֲשֶׁר־יֵעָשֶׂ֥ה מְלָאכָ֖ה בָּהֶ֑ם בַּמַּ֧יִם יוּבָ֛א וְטָמֵ֥א עַד־הָעֶ֖רֶב וְטָהֵֽר׃
+וְכֹ֣ל אֲשֶׁר־יִפֹּל־עָלָיו֩ מֵהֶ֨ם ׀ בְּמֹתָ֜ם יִטְמָ֗א מִכׇּל־כְּלִי־עֵץ֙ א֣וֹ בֶ֤גֶד אוֹ־עוֹר֙ א֣וֹ שָׂ֔ק כׇּל־כְּלִ֕י אֲשֶׁר־יֵעָשֶׂ֥ה מְלָאכָ֖ה בָּהֶ֑ם בַּמַּ֧יִם יוּבָ֛א וְטָמֵ֥א עַד־הָעֶ֖רֶב וְטָהֵֽר׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5790,7 +5790,7 @@ Of all food which may be eaten, that on which water comes shall be unclean: and 
 [https://torahapp.org/share/book/Leviticus/r/11:35](https://torahapp.org/share/book/Leviticus/r/11:35)
 
 
-וְ֠כֹ֠ל אֲשֶׁר־יִפֹּ֨ל מִנִּבְלָתָ֥ם׀עָלָיו֮ יִטְמָא֒ תַּנּ֧וּר וְכִירַ֛יִם יֻתָּ֖ץ טְמֵאִ֣ים הֵ֑ם וּטְמֵאִ֖ים יִהְי֥וּ לָכֶֽם׃
+וְ֠כֹ֠ל אֲשֶׁר־יִפֹּ֨ל מִנִּבְלָתָ֥ם ׀ עָלָיו֮ יִטְמָא֒ תַּנּ֧וּר וְכִירַ֛יִם יֻתָּ֖ץ טְמֵאִ֣ים הֵ֑ם וּטְמֵאִ֖ים יִהְי֥וּ לָכֶֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5850,7 +5850,7 @@ And if there fall of their carcass on any variety of seed which is to be sown, i
 [https://torahapp.org/share/book/Leviticus/r/11:38](https://torahapp.org/share/book/Leviticus/r/11:38)
 
 
-וְכִ֤י יֻתַּן־מַ֙יִם֙ עַל־זֶ֔רַע וְנָפַ֥ל מִנִּבְלָתָ֖ם עָלָ֑יו טָמֵ֥א ה֖וּא לָכֶֽם׃{ס}
+וְכִ֤י יֻתַּן־מַ֙יִם֙ עַל־זֶ֔רַע וְנָפַ֥ל מִנִּבְלָתָ֖ם עָלָ֑יו טָמֵ֥א ה֖וּא לָכֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5930,7 +5930,7 @@ And every creeping thing that creeps upon the earth is detestable [(to exclude t
 [https://torahapp.org/share/book/Leviticus/r/11:42](https://torahapp.org/share/book/Leviticus/r/11:42)
 
 
-כֹּל֩ הוֹלֵ֨ךְ עַל־גָּח֜וֹן וְכֹ֣ל**׀** הוֹלֵ֣ךְ עַל־אַרְבַּ֗ע עַ֚ד כׇּל־מַרְבֵּ֣ה רַגְלַ֔יִם לְכׇל־הַשֶּׁ֖רֶץ הַשֹּׁרֵ֣ץ עַל־הָאָ֑רֶץ לֹ֥א תֹאכְל֖וּם כִּי־שֶׁ֥קֶץ הֵֽם׃
+כֹּל֩ הוֹלֵ֨ךְ עַל־גָּח֜וֹן וְכֹ֣ל **׀** הוֹלֵ֣ךְ עַל־אַרְבַּ֗ע עַ֚ד כׇּל־מַרְבֵּ֣ה רַגְלַ֔יִם לְכׇל־הַשֶּׁ֖רֶץ הַשֹּׁרֵ֣ץ עַל־הָאָ֑רֶץ לֹ֥א תֹאכְל֖וּם כִּי־שֶׁ֥קֶץ הֵֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5990,7 +5990,7 @@ For I am the Lord your God: you shall therefore sanctify yourselves, and you sha
 [https://torahapp.org/share/book/Leviticus/r/11:45](https://torahapp.org/share/book/Leviticus/r/11:45)
 
 
-כִּ֣י**׀** אֲנִ֣י יְהֹוָ֗ה הַֽמַּעֲלֶ֤ה אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם לִהְיֹ֥ת לָכֶ֖ם לֵאלֹהִ֑ים וִהְיִיתֶ֣ם קְדֹשִׁ֔ים כִּ֥י קָד֖וֹשׁ אָֽנִי׃
+כִּ֣י **׀** אֲנִ֣י יְהֹוָ֗ה הַֽמַּעֲלֶ֤ה אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם לִהְיֹ֥ת לָכֶ֖ם לֵאלֹהִ֑ים וִהְיִיתֶ֣ם קְדֹשִׁ֔ים כִּ֥י קָד֖וֹשׁ אָֽנִי׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6030,7 +6030,7 @@ This is the law of the beast and the bird and of every living creature that swar
 [https://torahapp.org/share/book/Leviticus/r/11:47](https://torahapp.org/share/book/Leviticus/r/11:47)
 
 
-לְהַבְדִּ֕יל בֵּ֥ין הַטָּמֵ֖א וּבֵ֣ין הַטָּהֹ֑ר וּבֵ֤ין הַֽחַיָּה֙ הַֽנֶּאֱכֶ֔לֶת וּבֵין֙ הַֽחַיָּ֔ה אֲשֶׁ֖ר לֹ֥א תֵאָכֵֽל׃{פ}
+לְהַבְדִּ֕יל בֵּ֥ין הַטָּמֵ֖א וּבֵ֣ין הַטָּהֹ֑ר וּבֵ֤ין הַֽחַיָּה֙ הַֽנֶּאֱכֶ֔לֶת וּבֵין֙ הַֽחַיָּ֔ה אֲשֶׁ֖ר לֹ֥א תֵאָכֵֽל׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6153,7 +6153,7 @@ And if a female she bear, then she shall be unclean two weeks, as in her menstru
 [https://torahapp.org/share/book/Leviticus/r/12:6](https://torahapp.org/share/book/Leviticus/r/12:6)
 
 
-וּבִמְלֹ֣את**׀** יְמֵ֣י טׇהֳרָ֗הּ לְבֵן֮ א֣וֹ לְבַת֒ תָּבִ֞יא כֶּ֤בֶשׂ בֶּן־שְׁנָתוֹ֙ לְעֹלָ֔ה וּבֶן־יוֹנָ֥ה אוֹ־תֹ֖ר לְחַטָּ֑את אֶל־פֶּ֥תַח אֹֽהֶל־מוֹעֵ֖ד אֶל־הַכֹּהֵֽן׃
+וּבִמְלֹ֣את **׀** יְמֵ֣י טׇהֳרָ֗הּ לְבֵן֮ א֣וֹ לְבַת֒ תָּבִ֞יא כֶּ֤בֶשׂ בֶּן־שְׁנָתוֹ֙ לְעֹלָ֔ה וּבֶן־יוֹנָ֥ה אוֹ־תֹ֖ר לְחַטָּ֑את אֶל־פֶּ֥תַח אֹֽהֶל־מוֹעֵ֖ד אֶל־הַכֹּהֵֽן׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6193,7 +6193,7 @@ And he shall offer it [the sin-offering (Only the sin-offering is indispensable 
 [https://torahapp.org/share/book/Leviticus/r/12:8](https://torahapp.org/share/book/Leviticus/r/12:8)
 
 
-וְאִם־לֹ֨א תִמְצָ֣א יָדָהּ֮ דֵּ֣י שֶׂה֒ וְלָקְחָ֣ה שְׁתֵּֽי־תֹרִ֗ים א֤וֹ שְׁנֵי֙ בְּנֵ֣י יוֹנָ֔ה אֶחָ֥ד לְעֹלָ֖ה וְאֶחָ֣ד לְחַטָּ֑את וְכִפֶּ֥ר עָלֶ֛יהָ הַכֹּהֵ֖ן וְטָהֵֽרָה׃{פ}
+וְאִם־לֹ֨א תִמְצָ֣א יָדָהּ֮ דֵּ֣י שֶׂה֒ וְלָקְחָ֣ה שְׁתֵּֽי־תֹרִ֗ים א֤וֹ שְׁנֵי֙ בְּנֵ֣י יוֹנָ֔ה אֶחָ֥ד לְעֹלָ֖ה וְאֶחָ֣ד לְחַטָּ֑את וְכִפֶּ֥ר עָלֶ֛יהָ הַכֹּהֵ֖ן וְטָהֵֽרָה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6256,7 +6256,7 @@ A man, if there be in the skin of his flesh se'eth (a rising) or sapachath or ba
 [https://torahapp.org/share/book/Leviticus/r/13:3](https://torahapp.org/share/book/Leviticus/r/13:3)
 
 
-וְרָאָ֣ה הַכֹּהֵ֣ן אֶת־הַנֶּ֣גַע בְּעֽוֹר־הַ֠בָּשָׂ֠ר וְשֵׂעָ֨ר בַּנֶּ֜גַע הָפַ֣ךְ**׀** לָבָ֗ן וּמַרְאֵ֤ה הַנֶּ֙גַע֙ עָמֹק֙ מֵע֣וֹר בְּשָׂר֔וֹ נֶ֥גַע צָרַ֖עַת ה֑וּא וְרָאָ֥הוּ הַכֹּהֵ֖ן וְטִמֵּ֥א אֹתֽוֹ׃
+וְרָאָ֣ה הַכֹּהֵ֣ן אֶת־הַנֶּ֣גַע בְּעֽוֹר־הַ֠בָּשָׂ֠ר וְשֵׂעָ֨ר בַּנֶּ֜גַע הָפַ֣ךְ **׀** לָבָ֗ן וּמַרְאֵ֤ה הַנֶּ֙גַע֙ עָמֹק֙ מֵע֣וֹר בְּשָׂר֔וֹ נֶ֥גַע צָרַ֖עַת ה֑וּא וְרָאָ֥הוּ הַכֹּהֵ֖ן וְטִמֵּ֥א אֹתֽוֹ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6356,7 +6356,7 @@ And if the mispachath spreads in the skin after he has shown himself to the Cohe
 [https://torahapp.org/share/book/Leviticus/r/13:8](https://torahapp.org/share/book/Leviticus/r/13:8)
 
 
-וְרָאָה֙ הַכֹּהֵ֔ן וְהִנֵּ֛ה פָּשְׂתָ֥ה הַמִּסְפַּ֖חַת בָּע֑וֹר וְטִמְּא֥וֹ הַכֹּהֵ֖ן צָרַ֥עַת הִֽוא׃{פ}
+וְרָאָה֙ הַכֹּהֵ֔ן וְהִנֵּ֛ה פָּשְׂתָ֥ה הַמִּסְפַּ֖חַת בָּע֑וֹר וְטִמְּא֥וֹ הַכֹּהֵ֖ן צָרַ֥עַת הִֽוא׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6536,7 +6536,7 @@ Or if the healthy flesh recede and it return to white, then he shall come to the
 [https://torahapp.org/share/book/Leviticus/r/13:17](https://torahapp.org/share/book/Leviticus/r/13:17)
 
 
-וְרָאָ֙הוּ֙ הַכֹּהֵ֔ן וְהִנֵּ֛ה נֶהְפַּ֥ךְ הַנֶּ֖גַע לְלָבָ֑ן וְטִהַ֧ר הַכֹּהֵ֛ן אֶת־הַנֶּ֖גַע טָה֥וֹר הֽוּא׃{פ}
+וְרָאָ֙הוּ֙ הַכֹּהֵ֔ן וְהִנֵּ֛ה נֶהְפַּ֥ךְ הַנֶּ֖גַע לְלָבָ֑ן וְטִהַ֧ר הַכֹּהֵ֛ן אֶת־הַנֶּ֖גַע טָה֥וֹר הֽוּא׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6616,7 +6616,7 @@ And the Cohein shall see, and, behold, its appearance is lower than the skin, an
 [https://torahapp.org/share/book/Leviticus/r/13:21](https://torahapp.org/share/book/Leviticus/r/13:21)
 
 
-וְאִ֣ם**׀** יִרְאֶ֣נָּה הַכֹּהֵ֗ן וְהִנֵּ֤ה אֵֽין־בָּהּ֙ שֵׂעָ֣ר לָבָ֔ן וּשְׁפָלָ֥הֿ אֵינֶ֛נָּה מִן־הָע֖וֹר וְהִ֣יא כֵהָ֑ה וְהִסְגִּיר֥וֹ הַכֹּהֵ֖ן שִׁבְעַ֥ת יָמִֽים׃
+וְאִ֣ם **׀** יִרְאֶ֣נָּה הַכֹּהֵ֗ן וְהִנֵּ֤ה אֵֽין־בָּהּ֙ שֵׂעָ֣ר לָבָ֔ן וּשְׁפָלָ֥הֿ אֵינֶ֛נָּה מִן־הָע֖וֹר וְהִ֣יא כֵהָ֑ה וְהִסְגִּיר֥וֹ הַכֹּהֵ֖ן שִׁבְעַ֥ת יָמִֽים׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6656,7 +6656,7 @@ And if it spread in the skin, then the Cohein shall declare him unclean; it [the
 [https://torahapp.org/share/book/Leviticus/r/13:23](https://torahapp.org/share/book/Leviticus/r/13:23)
 
 
-וְאִם־תַּחְתֶּ֜יהָ תַּעֲמֹ֤ד הַבַּהֶ֙רֶת֙ לֹ֣א פָשָׂ֔תָה צָרֶ֥בֶת הַשְּׁחִ֖ין הִ֑וא וְטִהֲר֖וֹ הַכֹּהֵֽן׃{ס}
+וְאִם־תַּחְתֶּ֜יהָ תַּעֲמֹ֤ד הַבַּהֶ֙רֶת֙ לֹ֣א פָשָׂ֔תָה צָרֶ֥בֶת הַשְּׁחִ֖ין הִ֑וא וְטִהֲר֖וֹ הַכֹּהֵֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6716,7 +6716,7 @@ Then the Cohein shall see it, and, behold, if the hair has turned white in the b
 [https://torahapp.org/share/book/Leviticus/r/13:26](https://torahapp.org/share/book/Leviticus/r/13:26)
 
 
-וְאִ֣ם**׀** יִרְאֶ֣נָּה הַכֹּהֵ֗ן וְהִנֵּ֤ה אֵֽין־בַּבַּהֶ֙רֶת֙ שֵׂעָ֣ר לָבָ֔ן וּשְׁפָלָ֥הֿ אֵינֶ֛נָּה מִן־הָע֖וֹר וְהִ֣וא כֵהָ֑ה וְהִסְגִּיר֥וֹ הַכֹּהֵ֖ן שִׁבְעַ֥ת יָמִֽים׃
+וְאִ֣ם **׀** יִרְאֶ֣נָּה הַכֹּהֵ֗ן וְהִנֵּ֤ה אֵֽין־בַּבַּהֶ֙רֶת֙ שֵׂעָ֣ר לָבָ֔ן וּשְׁפָלָ֥הֿ אֵינֶ֛נָּה מִן־הָע֖וֹר וְהִ֣וא כֵהָ֑ה וְהִסְגִּיר֥וֹ הַכֹּהֵ֖ן שִׁבְעַ֥ת יָמִֽים׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6756,7 +6756,7 @@ And the Cohein shall see him on the seventh day. If it has spread in the skin, t
 [https://torahapp.org/share/book/Leviticus/r/13:28](https://torahapp.org/share/book/Leviticus/r/13:28)
 
 
-וְאִם־תַּחְתֶּ֩יהָ֩ תַעֲמֹ֨ד הַבַּהֶ֜רֶת לֹא־פָשְׂתָ֤ה בָעוֹר֙ וְהִ֣וא כֵהָ֔ה שְׂאֵ֥ת הַמִּכְוָ֖ה הִ֑וא וְטִֽהֲרוֹ֙ הַכֹּהֵ֔ן כִּֽי־צָרֶ֥בֶת הַמִּכְוָ֖ה הִֽוא׃{פ}
+וְאִם־תַּחְתֶּ֩יהָ֩ תַעֲמֹ֨ד הַבַּהֶ֜רֶת לֹא־פָשְׂתָ֤ה בָעוֹר֙ וְהִ֣וא כֵהָ֔ה שְׂאֵ֥ת הַמִּכְוָ֖ה הִ֑וא וְטִֽהֲרוֹ֙ הַכֹּהֵ֔ן כִּֽי־צָרֶ֥בֶת הַמִּכְוָ֖ה הִֽוא׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6936,7 +6936,7 @@ Then the Cohein shall see him, and, behold, the nethek has spread in the skin, t
 [https://torahapp.org/share/book/Leviticus/r/13:37](https://torahapp.org/share/book/Leviticus/r/13:37)
 
 
-וְאִם־בְּעֵינָיו֩ עָמַ֨ד הַנֶּ֜תֶק וְשֵׂעָ֨ר שָׁחֹ֧ר צָֽמַח־בּ֛וֹ נִרְפָּ֥א הַנֶּ֖תֶק טָה֣וֹר ה֑וּא וְטִהֲר֖וֹ הַכֹּהֵֽן׃{ס}
+וְאִם־בְּעֵינָיו֩ עָמַ֨ד הַנֶּ֜תֶק וְשֵׂעָ֨ר שָׁחֹ֧ר צָֽמַח־בּ֛וֹ נִרְפָּ֥א הַנֶּ֖תֶק טָה֣וֹר ה֑וּא וְטִהֲר֖וֹ הַכֹּהֵֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6976,7 +6976,7 @@ And a man or a woman, if there be in the skin of their flesh white spots,
 [https://torahapp.org/share/book/Leviticus/r/13:39](https://torahapp.org/share/book/Leviticus/r/13:39)
 
 
-וְרָאָ֣ה הַכֹּהֵ֗ן וְהִנֵּ֧ה בְעוֹר־בְּשָׂרָ֛ם בֶּהָרֹ֖ת כֵּה֣וֹת לְבָנֹ֑ת בֹּ֥הַק ה֛וּא פָּרַ֥ח בָּע֖וֹר טָה֥וֹר הֽוּא׃{ס}
+וְרָאָ֣ה הַכֹּהֵ֗ן וְהִנֵּ֧ה בְעוֹר־בְּשָׂרָ֛ם בֶּהָרֹ֖ת כֵּה֣וֹת לְבָנֹ֑ת בֹּ֥הַק ה֛וּא פָּרַ֥ח בָּע֖וֹר טָה֥וֹר הֽוּא׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7096,7 +7096,7 @@ He is a leprous man; he is unclean. The Cohein shall declare him unclean, unclea
 [https://torahapp.org/share/book/Leviticus/r/13:45](https://torahapp.org/share/book/Leviticus/r/13:45)
 
 
-וְהַצָּר֜וּעַ אֲשֶׁר־בּ֣וֹ הַנֶּ֗גַע בְּגָדָ֞יו יִהְי֤וּ פְרֻמִים֙ וְרֹאשׁוֹ֙ יִהְיֶ֣ה פָר֔וּעַ וְעַל־שָׂפָ֖ם יַעְטֶ֑ה וְטָמֵ֥א׀טָמֵ֖א יִקְרָֽא׃
+וְהַצָּר֜וּעַ אֲשֶׁר־בּ֣וֹ הַנֶּ֗גַע בְּגָדָ֞יו יִהְי֤וּ פְרֻמִים֙ וְרֹאשׁוֹ֙ יִהְיֶ֣ה פָר֔וּעַ וְעַל־שָׂפָ֖ם יַעְטֶ֑ה וְטָמֵ֥א ׀ טָמֵ֖א יִקְרָֽא׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7116,7 +7116,7 @@ And the leper in whom the plague-spot is found, his clothes shall be rent and hi
 [https://torahapp.org/share/book/Leviticus/r/13:46](https://torahapp.org/share/book/Leviticus/r/13:46)
 
 
-כׇּל־יְמֵ֞י אֲשֶׁ֨ר הַנֶּ֥גַע בּ֛וֹ יִטְמָ֖א טָמֵ֣א ה֑וּא בָּדָ֣ד יֵשֵׁ֔ב מִח֥וּץ לַֽמַּחֲנֶ֖ה מוֹשָׁבֽוֹ׃{ס}
+כׇּל־יְמֵ֞י אֲשֶׁ֨ר הַנֶּ֥גַע בּ֛וֹ יִטְמָ֖א טָמֵ֣א ה֑וּא בָּדָ֣ד יֵשֵׁ֔ב מִח֥וּץ לַֽמַּחֲנֶ֖ה מוֹשָׁבֽוֹ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7176,7 +7176,7 @@ Or in the warp or in the woof, of linen or of wool, or in [unworked] skin or in 
 [https://torahapp.org/share/book/Leviticus/r/13:49](https://torahapp.org/share/book/Leviticus/r/13:49)
 
 
-וְהָיָ֨ה הַנֶּ֜גַע יְרַקְרַ֣ק**׀** א֣וֹ אֲדַמְדָּ֗ם בַּבֶּ֩גֶד֩ א֨וֹ בָע֜וֹר אֽוֹ־בַשְּׁתִ֤י אוֹ־בָעֵ֙רֶב֙ א֣וֹ בְכׇל־כְּלִי־ע֔וֹר נֶ֥גַע צָרַ֖עַת ה֑וּא וְהׇרְאָ֖ה אֶת־הַכֹּהֵֽן׃
+וְהָיָ֨ה הַנֶּ֜גַע יְרַקְרַ֣ק **׀** א֣וֹ אֲדַמְדָּ֗ם בַּבֶּ֩גֶד֩ א֨וֹ בָע֜וֹר אֽוֹ־בַשְּׁתִ֤י אוֹ־בָעֵ֙רֶב֙ א֣וֹ בְכׇל־כְּלִי־ע֔וֹר נֶ֥גַע צָרַ֖עַת ה֑וּא וְהׇרְאָ֖ה אֶת־הַכֹּהֵֽן׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7236,7 +7236,7 @@ And he shall see the plague-spot on the seventh day. If the plague-spot has spre
 [https://torahapp.org/share/book/Leviticus/r/13:52](https://torahapp.org/share/book/Leviticus/r/13:52)
 
 
-וְשָׂרַ֨ף אֶת־הַבֶּ֜גֶד א֥וֹ אֶֽת־הַשְּׁתִ֣י**׀** א֣וֹ אֶת־הָעֵ֗רֶב בַּצֶּ֙מֶר֙ א֣וֹ בַפִּשְׁתִּ֔ים א֚וֹ אֶת־כׇּל־כְּלִ֣י הָע֔וֹר אֲשֶׁר־יִהְיֶ֥ה ב֖וֹ הַנָּ֑גַע כִּֽי־צָרַ֤עַת מַמְאֶ֙רֶת֙ הִ֔וא בָּאֵ֖שׁ תִּשָּׂרֵֽף׃
+וְשָׂרַ֨ף אֶת־הַבֶּ֜גֶד א֥וֹ אֶֽת־הַשְּׁתִ֣י **׀** א֣וֹ אֶת־הָעֵ֗רֶב בַּצֶּ֙מֶר֙ א֣וֹ בַפִּשְׁתִּ֔ים א֚וֹ אֶת־כׇּל־כְּלִ֣י הָע֔וֹר אֲשֶׁר־יִהְיֶ֥ה ב֖וֹ הַנָּ֑גַע כִּֽי־צָרַ֤עַת מַמְאֶ֙רֶת֙ הִ֔וא בָּאֵ֖שׁ תִּשָּׂרֵֽף׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7296,7 +7296,7 @@ Then the Cohein shall command, and they shall wash what contains the plague-spot
 [https://torahapp.org/share/book/Leviticus/r/13:55](https://torahapp.org/share/book/Leviticus/r/13:55)
 
 
-וְרָאָ֨ה הַכֹּהֵ֜ן אַחֲרֵ֣י**׀** הֻכַּבֵּ֣ס אֶת־הַנֶּ֗גַע וְ֠הִנֵּ֠ה לֹֽא־הָפַ֨ךְ הַנֶּ֤גַע אֶת־עֵינוֹ֙ וְהַנֶּ֣גַע לֹֽא־פָשָׂ֔ה טָמֵ֣א ה֔וּא בָּאֵ֖שׁ תִּשְׂרְפֶ֑נּוּ פְּחֶ֣תֶת הִ֔וא בְּקָרַחְתּ֖וֹ א֥וֹ בְגַבַּחְתּֽוֹ׃
+וְרָאָ֨ה הַכֹּהֵ֜ן אַחֲרֵ֣י **׀** הֻכַּבֵּ֣ס אֶת־הַנֶּ֗גַע וְ֠הִנֵּ֠ה לֹֽא־הָפַ֨ךְ הַנֶּ֤גַע אֶת־עֵינוֹ֙ וְהַנֶּ֣גַע לֹֽא־פָשָׂ֔ה טָמֵ֣א ה֔וּא בָּאֵ֖שׁ תִּשְׂרְפֶ֑נּוּ פְּחֶ֣תֶת הִ֔וא בְּקָרַחְתּ֖וֹ א֥וֹ בְגַבַּחְתּֽוֹ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7376,7 +7376,7 @@ And the garment, or the warp, or the woof, or any article of skin which you shal
 [https://torahapp.org/share/book/Leviticus/r/13:59](https://torahapp.org/share/book/Leviticus/r/13:59)
 
 
-זֹ֠את תּוֹרַ֨ת נֶֽגַע־צָרַ֜עַת בֶּ֥גֶד הַצֶּ֣מֶר**׀** א֣וֹ הַפִּשְׁתִּ֗ים א֤וֹ הַשְּׁתִי֙ א֣וֹ הָעֵ֔רֶב א֖וֹ כׇּל־כְּלִי־ע֑וֹר לְטַהֲר֖וֹ א֥וֹ לְטַמְּאֽוֹ׃{פ}
+זֹ֠את תּוֹרַ֨ת נֶֽגַע־צָרַ֜עַת בֶּ֥גֶד הַצֶּ֣מֶר **׀** א֣וֹ הַפִּשְׁתִּ֗ים א֤וֹ הַשְּׁתִי֙ א֣וֹ הָעֵ֔רֶב א֖וֹ כׇּל־כְּלִי־ע֑וֹר לְטַהֲר֖וֹ א֥וֹ לְטַמְּאֽוֹ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7499,7 +7499,7 @@ And the Cohein shall command and he shall slaughter one bird into an earthen ves
 [https://torahapp.org/share/book/Leviticus/r/14:6](https://torahapp.org/share/book/Leviticus/r/14:6)
 
 
-אֶת־הַצִּפֹּ֤ר הַֽחַיָּה֙ יִקַּ֣ח אֹתָ֔הּ וְאֶת־עֵ֥ץ הָאֶ֛רֶז וְאֶת־שְׁנִ֥י הַתּוֹלַ֖עַת וְאֶת־הָאֵזֹ֑ב וְטָבַ֨ל אוֹתָ֜ם וְאֵ֣ת**׀** הַצִּפֹּ֣ר הַֽחַיָּ֗ה בְּדַם֙ הַצִּפֹּ֣ר הַשְּׁחֻטָ֔ה עַ֖ל הַמַּ֥יִם הַֽחַיִּֽים׃
+אֶת־הַצִּפֹּ֤ר הַֽחַיָּה֙ יִקַּ֣ח אֹתָ֔הּ וְאֶת־עֵ֥ץ הָאֶ֛רֶז וְאֶת־שְׁנִ֥י הַתּוֹלַ֖עַת וְאֶת־הָאֵזֹ֑ב וְטָבַ֨ל אוֹתָ֜ם וְאֵ֣ת **׀** הַצִּפֹּ֣ר הַֽחַיָּ֗ה בְּדַם֙ הַצִּפֹּ֣ר הַשְּׁחֻטָ֔ה עַ֖ל הַמַּ֥יִם הַֽחַיִּֽים׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7779,7 +7779,7 @@ And the Cohein shall offer up the sin-offering, and he shall atone for the one t
 [https://torahapp.org/share/book/Leviticus/r/14:20](https://torahapp.org/share/book/Leviticus/r/14:20)
 
 
-וְהֶעֱלָ֧ה הַכֹּהֵ֛ן אֶת־הָעֹלָ֥ה וְאֶת־הַמִּנְחָ֖ה הַמִּזְבֵּ֑חָה וְכִפֶּ֥ר עָלָ֛יו הַכֹּהֵ֖ן וְטָהֵֽר׃{ס}
+וְהֶעֱלָ֧ה הַכֹּהֵ֛ן אֶת־הָעֹלָ֥ה וְאֶת־הַמִּנְחָ֖ה הַמִּזְבֵּ֑חָה וְכִפֶּ֥ר עָלָ֛יו הַכֹּהֵ֖ן וְטָהֵֽר׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7939,7 +7939,7 @@ And the Cohein shall sprinkle with his right finger from the oil that is on his 
 [https://torahapp.org/share/book/Leviticus/r/14:28](https://torahapp.org/share/book/Leviticus/r/14:28)
 
 
-וְנָתַ֨ן הַכֹּהֵ֜ן מִן־הַשֶּׁ֣מֶן**׀** אֲשֶׁ֣ר עַל־כַּפּ֗וֹ עַל־תְּנ֞וּךְ אֹ֤זֶן הַמִּטַּהֵר֙ הַיְמָנִ֔ית וְעַל־בֹּ֤הֶן יָדוֹ֙ הַיְמָנִ֔ית וְעַל־בֹּ֥הֶן רַגְל֖וֹ הַיְמָנִ֑ית עַל־מְק֖וֹם דַּ֥ם הָאָשָֽׁם׃
+וְנָתַ֨ן הַכֹּהֵ֜ן מִן־הַשֶּׁ֣מֶן **׀** אֲשֶׁ֣ר עַל־כַּפּ֗וֹ עַל־תְּנ֞וּךְ אֹ֤זֶן הַמִּטַּהֵר֙ הַיְמָנִ֔ית וְעַל־בֹּ֤הֶן יָדוֹ֙ הַיְמָנִ֔ית וְעַל־בֹּ֥הֶן רַגְל֖וֹ הַיְמָנִ֑ית עַל־מְק֖וֹם דַּ֥ם הָאָשָֽׁם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8019,7 +8019,7 @@ What his means suffice for, one for a sin-offering; the other, for a burnt-offer
 [https://torahapp.org/share/book/Leviticus/r/14:32](https://torahapp.org/share/book/Leviticus/r/14:32)
 
 
-זֹ֣את תּוֹרַ֔ת אֲשֶׁר־בּ֖וֹ נֶ֣גַע צָרָ֑עַת אֲשֶׁ֛ר לֹֽא־תַשִּׂ֥יג יָד֖וֹ בְּטׇהֳרָתֽוֹ׃{פ}
+זֹ֣את תּוֹרַ֔ת אֲשֶׁר־בּ֖וֹ נֶ֣גַע צָרָ֑עַת אֲשֶׁ֛ר לֹֽא־תַשִּׂ֥יג יָד֖וֹ בְּטׇהֳרָתֽוֹ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8399,7 +8399,7 @@ And he shall slaughter one bird into a vessel over living water.
 [https://torahapp.org/share/book/Leviticus/r/14:51](https://torahapp.org/share/book/Leviticus/r/14:51)
 
 
-וְלָקַ֣ח אֶת־עֵֽץ־הָ֠אֶ֠רֶז וְאֶת־הָ֨אֵזֹ֜ב וְאֵ֣ת**׀** שְׁנִ֣י הַתּוֹלַ֗עַת וְאֵת֮ הַצִּפֹּ֣ר הַֽחַיָּה֒ וְטָבַ֣ל אֹתָ֗ם בְּדַם֙ הַצִּפֹּ֣ר הַשְּׁחוּטָ֔ה וּבַמַּ֖יִם הַֽחַיִּ֑ים וְהִזָּ֥ה אֶל־הַבַּ֖יִת שֶׁ֥בַע פְּעָמִֽים׃
+וְלָקַ֣ח אֶת־עֵֽץ־הָ֠אֶ֠רֶז וְאֶת־הָ֨אֵזֹ֜ב וְאֵ֣ת **׀** שְׁנִ֣י הַתּוֹלַ֗עַת וְאֵת֮ הַצִּפֹּ֣ר הַֽחַיָּה֒ וְטָבַ֣ל אֹתָ֗ם בְּדַם֙ הַצִּפֹּ֣ר הַשְּׁחוּטָ֔ה וּבַמַּ֖יִם הַֽחַיִּ֑ים וְהִזָּ֥ה אֶל־הַבַּ֖יִת שֶׁ֥בַע פְּעָמִֽים׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8519,7 +8519,7 @@ And for a se'eth and for a sapachath and for a bahereth.
 [https://torahapp.org/share/book/Leviticus/r/14:57](https://torahapp.org/share/book/Leviticus/r/14:57)
 
 
-לְהוֹרֹ֕ת בְּי֥וֹם הַטָּמֵ֖א וּבְי֣וֹם הַטָּהֹ֑ר זֹ֥את תּוֹרַ֖ת הַצָּרָֽעַת׃{פ}
+לְהוֹרֹ֕ת בְּי֥וֹם הַטָּמֵ֖א וּבְי֣וֹם הַטָּהֹ֑ר זֹ֥את תּוֹרַ֖ת הַצָּרָֽעַת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8802,7 +8802,7 @@ And when the zav is cleansed of his flux [i.e., when his flux ceases], then he s
 [https://torahapp.org/share/book/Leviticus/r/15:14](https://torahapp.org/share/book/Leviticus/r/15:14)
 
 
-וּבַיּ֣וֹם הַשְּׁמִינִ֗י יִֽקַּֽח־לוֹ֙ שְׁתֵּ֣י תֹרִ֔ים א֥וֹ שְׁנֵ֖י בְּנֵ֣י יוֹנָ֑ה וּבָ֣א**׀** לִפְנֵ֣י יְהֹוָ֗ה אֶל־פֶּ֙תַח֙ אֹ֣הֶל מוֹעֵ֔ד וּנְתָנָ֖ם אֶל־הַכֹּהֵֽן׃
+וּבַיּ֣וֹם הַשְּׁמִינִ֗י יִֽקַּֽח־לוֹ֙ שְׁתֵּ֣י תֹרִ֔ים א֥וֹ שְׁנֵ֖י בְּנֵ֣י יוֹנָ֑ה וּבָ֣א **׀** לִפְנֵ֣י יְהֹוָ֗ה אֶל־פֶּ֙תַח֙ אֹ֣הֶל מוֹעֵ֔ד וּנְתָנָ֖ם אֶל־הַכֹּהֵֽן׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8822,7 +8822,7 @@ And on the eighth day, he shall take for himself two turtle-doves or two young p
 [https://torahapp.org/share/book/Leviticus/r/15:15](https://torahapp.org/share/book/Leviticus/r/15:15)
 
 
-וְעָשָׂ֤ה אֹתָם֙ הַכֹּהֵ֔ן אֶחָ֣ד חַטָּ֔את וְהָאֶחָ֖ד עֹלָ֑ה וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן לִפְנֵ֥י יְהֹוָ֖ה מִזּוֹבֽוֹ׃{ס}
+וְעָשָׂ֤ה אֹתָם֙ הַכֹּהֵ֔ן אֶחָ֣ד חַטָּ֔את וְהָאֶחָ֖ד עֹלָ֑ה וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן לִפְנֵ֥י יְהֹוָ֖ה מִזּוֹבֽוֹ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8882,7 +8882,7 @@ And every garment and all skin upon which there shall be semen shall be washed i
 [https://torahapp.org/share/book/Leviticus/r/15:18](https://torahapp.org/share/book/Leviticus/r/15:18)
 
 
-וְאִשָּׁ֕ה אֲשֶׁ֨ר יִשְׁכַּ֥ב אִ֛ישׁ אֹתָ֖הּ שִׁכְבַת־זָ֑רַע וְרָחֲצ֣וּ בַמַּ֔יִם וְטָמְא֖וּ עַד־הָעָֽרֶב׃{פ}
+וְאִשָּׁ֕ה אֲשֶׁ֨ר יִשְׁכַּ֥ב אִ֛ישׁ אֹתָ֖הּ שִׁכְבַת־זָ֑רַע וְרָחֲצ֣וּ בַמַּ֔יִם וְטָמְא֖וּ עַד־הָעָֽרֶב׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9002,7 +9002,7 @@ And if [he lies or sits] on the (i.e., her) bed [or on her seat, even without di
 [https://torahapp.org/share/book/Leviticus/r/15:24](https://torahapp.org/share/book/Leviticus/r/15:24)
 
 
-וְאִ֡ם שָׁכֹב֩ יִשְׁכַּ֨ב אִ֜ישׁ אֹתָ֗הּ וּתְהִ֤י נִדָּתָהּ֙ עָלָ֔יו וְטָמֵ֖א שִׁבְעַ֣ת יָמִ֑ים וְכׇל־הַמִּשְׁכָּ֛ב אֲשֶׁר־יִשְׁכַּ֥ב עָלָ֖יו יִטְמָֽא׃{ס}
+וְאִ֡ם שָׁכֹב֩ יִשְׁכַּ֨ב אִ֜ישׁ אֹתָ֗הּ וּתְהִ֤י נִדָּתָהּ֙ עָלָ֔יו וְטָמֵ֖א שִׁבְעַ֣ת יָמִ֑ים וְכׇל־הַמִּשְׁכָּ֛ב אֲשֶׁר־יִשְׁכַּ֥ב עָלָ֖יו יִטְמָֽא׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9182,7 +9182,7 @@ This is the law of the zav [of only one "sighting"] and of one [i.e., he is like
 [https://torahapp.org/share/book/Leviticus/r/15:33](https://torahapp.org/share/book/Leviticus/r/15:33)
 
 
-וְהַדָּוָה֙ בְּנִדָּתָ֔הּ וְהַזָּב֙ אֶת־זוֹב֔וֹ לַזָּכָ֖ר וְלַנְּקֵבָ֑ה וּלְאִ֕ישׁ אֲשֶׁ֥ר יִשְׁכַּ֖ב עִם־טְמֵאָֽה׃{פ}
+וְהַדָּוָה֙ בְּנִדָּתָ֔הּ וְהַזָּב֙ אֶת־זוֹב֔וֹ לַזָּכָ֖ר וְלַנְּקֵבָ֑ה וּלְאִ֕ישׁ אֲשֶׁ֥ר יִשְׁכַּ֖ב עִם־טְמֵאָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9445,7 +9445,7 @@ And he shall take a full coal-pan of coals of fire from off the [outer] altar be
 [https://torahapp.org/share/book/Leviticus/r/16:13](https://torahapp.org/share/book/Leviticus/r/16:13)
 
 
-וְנָתַ֧ן אֶֽת־הַקְּטֹ֛רֶת עַל־הָאֵ֖שׁ לִפְנֵ֣י יְהֹוָ֑ה וְכִסָּ֣ה**׀** עֲנַ֣ן הַקְּטֹ֗רֶת אֶת־הַכַּפֹּ֛רֶת אֲשֶׁ֥ר עַל־הָעֵד֖וּת וְלֹ֥א יָמֽוּת׃
+וְנָתַ֧ן אֶֽת־הַקְּטֹ֛רֶת עַל־הָאֵ֖שׁ לִפְנֵ֣י יְהֹוָ֑ה וְכִסָּ֣ה **׀** עֲנַ֣ן הַקְּטֹ֗רֶת אֶת־הַכַּפֹּ֛רֶת אֲשֶׁ֥ר עַל־הָעֵד֖וּת וְלֹ֥א יָמֽוּת׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9525,7 +9525,7 @@ And he shall make atonement for the holy place from the uncleanlinesses of the c
 [https://torahapp.org/share/book/Leviticus/r/16:17](https://torahapp.org/share/book/Leviticus/r/16:17)
 
 
-וְכׇל־אָדָ֞ם לֹא־יִהְיֶ֣ה**׀** בְּאֹ֣הֶל מוֹעֵ֗ד בְּבֹא֛וֹ לְכַפֵּ֥ר בַּקֹּ֖דֶשׁ עַד־צֵאת֑וֹ וְכִפֶּ֤ר בַּעֲדוֹ֙ וּבְעַ֣ד בֵּית֔וֹ וּבְעַ֖ד כׇּל־קְהַ֥ל יִשְׂרָאֵֽל׃
+וְכׇל־אָדָ֞ם לֹא־יִהְיֶ֣ה **׀** בְּאֹ֣הֶל מוֹעֵ֗ד בְּבֹא֛וֹ לְכַפֵּ֥ר בַּקֹּ֖דֶשׁ עַד־צֵאת֑וֹ וְכִפֶּ֤ר בַּעֲדוֹ֙ וּבְעַ֣ד בֵּית֔וֹ וּבְעַ֖ד כׇּל־קְהַ֥ל יִשְׂרָאֵֽל׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9725,7 +9725,7 @@ And he who sends the he-goat to Azazel shall wash his clothes and bathe his fles
 [https://torahapp.org/share/book/Leviticus/r/16:27](https://torahapp.org/share/book/Leviticus/r/16:27)
 
 
-וְאֵת֩ פַּ֨ר הַֽחַטָּ֜את וְאֵ֣ת**׀** שְׂעִ֣יר הַֽחַטָּ֗את אֲשֶׁ֨ר הוּבָ֤א אֶת־דָּמָם֙ לְכַפֵּ֣ר בַּקֹּ֔דֶשׁ יוֹצִ֖יא אֶל־מִח֣וּץ לַֽמַּחֲנֶ֑ה וְשָׂרְפ֣וּ בָאֵ֔שׁ אֶת־עֹרֹתָ֥ם וְאֶת־בְּשָׂרָ֖ם וְאֶת־פִּרְשָֽׁם׃
+וְאֵת֩ פַּ֨ר הַֽחַטָּ֜את וְאֵ֣ת **׀** שְׂעִ֣יר הַֽחַטָּ֗את אֲשֶׁ֨ר הוּבָ֤א אֶת־דָּמָם֙ לְכַפֵּ֣ר בַּקֹּ֔דֶשׁ יוֹצִ֖יא אֶל־מִח֣וּץ לַֽמַּחֲנֶ֑ה וְשָׂרְפ֣וּ בָאֵ֔שׁ אֶת־עֹרֹתָ֥ם וְאֶת־בְּשָׂרָ֖ם וְאֶת־פִּרְשָֽׁם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9865,7 +9865,7 @@ And he shall make atonement for the sanctity of the holy place. And for the tent
 [https://torahapp.org/share/book/Leviticus/r/16:34](https://torahapp.org/share/book/Leviticus/r/16:34)
 
 
-וְהָֽיְתָה־זֹּ֨את לָכֶ֜ם לְחֻקַּ֣ת עוֹלָ֗ם לְכַפֵּ֞ר עַל־בְּנֵ֤י יִשְׂרָאֵל֙ מִכׇּל־חַטֹּאתָ֔ם אַחַ֖ת בַּשָּׁנָ֑ה וַיַּ֕עַשׂ כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃{פ}
+וְהָֽיְתָה־זֹּ֨את לָכֶ֜ם לְחֻקַּ֣ת עוֹלָ֗ם לְכַפֵּ֞ר עַל־בְּנֵ֤י יִשְׂרָאֵל֙ מִכׇּל־חַטֹּאתָ֔ם אַחַ֖ת בַּשָּׁנָ֑ה וַיַּ֕עַשׂ כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10188,7 +10188,7 @@ And every soul that eats neveilah (carcass) or treifah (what is "torn") [(Script
 [https://torahapp.org/share/book/Leviticus/r/17:16](https://torahapp.org/share/book/Leviticus/r/17:16)
 
 
-וְאִם֙ לֹ֣א יְכַבֵּ֔ס וּבְשָׂר֖וֹ לֹ֣א יִרְחָ֑ץ וְנָשָׂ֖א עֲוֺנֽוֹ׃{פ}
+וְאִם֙ לֹ֣א יְכַבֵּ֔ס וּבְשָׂר֖וֹ לֹ֣א יִרְחָ֑ץ וְנָשָׂ֖א עֲוֺנֽוֹ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10291,7 +10291,7 @@ My judgments shall you do [("judgments"): "just" things, which, even if they had
 [https://torahapp.org/share/book/Leviticus/r/18:5](https://torahapp.org/share/book/Leviticus/r/18:5)
 
 
-וּשְׁמַרְתֶּ֤ם אֶת־חֻקֹּתַי֙ וְאֶת־מִשְׁפָּטַ֔י אֲשֶׁ֨ר יַעֲשֶׂ֥ה אֹתָ֛ם הָאָדָ֖ם וָחַ֣י בָּהֶ֑ם אֲנִ֖י יְהֹוָֽה׃{ס}
+וּשְׁמַרְתֶּ֤ם אֶת־חֻקֹּתַי֙ וְאֶת־מִשְׁפָּטַ֔י אֲשֶׁ֨ר יַעֲשֶׂ֥ה אֹתָ֛ם הָאָדָ֖ם וָחַ֣י בָּהֶ֑ם אֲנִ֖י יְהֹוָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10311,7 +10311,7 @@ And you shall keep My statutes and My judgments [(including what may be deduced,
 [https://torahapp.org/share/book/Leviticus/r/18:6](https://torahapp.org/share/book/Leviticus/r/18:6)
 
 
-אִ֥ישׁ אִישׁ֙ אֶל־כׇּל־שְׁאֵ֣ר בְּשָׂר֔וֹ לֹ֥א תִקְרְב֖וּ לְגַלּ֣וֹת עֶרְוָ֑ה אֲנִ֖י יְהֹוָֽה׃{ס}
+אִ֥ישׁ אִישׁ֙ אֶל־כׇּל־שְׁאֵ֣ר בְּשָׂר֔וֹ לֹ֥א תִקְרְב֖וּ לְגַלּ֣וֹת עֶרְוָ֑ה אֲנִ֖י יְהֹוָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10331,7 +10331,7 @@ A man, to all the kin of his flesh shall not draw near [(lo tikrevu, plural, wom
 [https://torahapp.org/share/book/Leviticus/r/18:7](https://torahapp.org/share/book/Leviticus/r/18:7)
 
 
-עֶרְוַ֥ת אָבִ֛יךָ וְעֶרְוַ֥ת אִמְּךָ֖ לֹ֣א תְגַלֵּ֑ה אִמְּךָ֣ הִ֔וא לֹ֥א תְגַלֶּ֖ה עֶרְוָתָֽהּ׃{ס}
+עֶרְוַ֥ת אָבִ֛יךָ וְעֶרְוַ֥ת אִמְּךָ֖ לֹ֣א תְגַלֵּ֑ה אִמְּךָ֣ הִ֔וא לֹ֥א תְגַלֶּ֖ה עֶרְוָתָֽהּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10351,7 +10351,7 @@ The nakedness of your father [i.e., your father's wife] and the nakedness of you
 [https://torahapp.org/share/book/Leviticus/r/18:8](https://torahapp.org/share/book/Leviticus/r/18:8)
 
 
-עֶרְוַ֥ת אֵֽשֶׁת־אָבִ֖יךָ לֹ֣א תְגַלֵּ֑ה עֶרְוַ֥ת אָבִ֖יךָ הִֽוא׃{ס}
+עֶרְוַ֥ת אֵֽשֶׁת־אָבִ֖יךָ לֹ֣א תְגַלֵּ֑ה עֶרְוַ֥ת אָבִ֖יךָ הִֽוא׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10371,7 +10371,7 @@ The nakedness of the wife of your father, [even after his death], you shall not 
 [https://torahapp.org/share/book/Leviticus/r/18:9](https://torahapp.org/share/book/Leviticus/r/18:9)
 
 
-עֶרְוַ֨ת אֲחֽוֹתְךָ֤ בַת־אָבִ֙יךָ֙ א֣וֹ בַת־אִמֶּ֔ךָ מוֹלֶ֣דֶת בַּ֔יִת א֖וֹ מוֹלֶ֣דֶת ח֑וּץ לֹ֥א תְגַלֶּ֖ה עֶרְוָתָֽן׃{ס}
+עֶרְוַ֨ת אֲחֽוֹתְךָ֤ בַת־אָבִ֙יךָ֙ א֣וֹ בַת־אִמֶּ֔ךָ מוֹלֶ֣דֶת בַּ֔יִת א֖וֹ מוֹלֶ֣דֶת ח֑וּץ לֹ֥א תְגַלֶּ֖ה עֶרְוָתָֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10391,7 +10391,7 @@ The nakedness of your sister, the daughter of your father, [even by a woman that
 [https://torahapp.org/share/book/Leviticus/r/18:10](https://torahapp.org/share/book/Leviticus/r/18:10)
 
 
-עֶרְוַ֤ת בַּת־בִּנְךָ֙ א֣וֹ בַֽת־בִּתְּךָ֔ לֹ֥א תְגַלֶּ֖ה עֶרְוָתָ֑ן כִּ֥י עֶרְוָתְךָ֖ הֵֽנָּה׃{ס}
+עֶרְוַ֤ת בַּת־בִּנְךָ֙ א֣וֹ בַֽת־בִּתְּךָ֔ לֹ֥א תְגַלֶּ֖ה עֶרְוָתָ֑ן כִּ֥י עֶרְוָתְךָ֖ הֵֽנָּה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10411,7 +10411,7 @@ The nakedness of the daughter of your son [(even) by a woman that you ravished] 
 [https://torahapp.org/share/book/Leviticus/r/18:11](https://torahapp.org/share/book/Leviticus/r/18:11)
 
 
-עֶרְוַ֨ת בַּת־אֵ֤שֶׁת אָבִ֙יךָ֙ מוֹלֶ֣דֶת אָבִ֔יךָ אֲחוֹתְךָ֖ הִ֑וא לֹ֥א תְגַלֶּ֖ה עֶרְוָתָֽהּ׃{ס}
+עֶרְוַ֨ת בַּת־אֵ֤שֶׁת אָבִ֙יךָ֙ מוֹלֶ֣דֶת אָבִ֔יךָ אֲחוֹתְךָ֖ הִ֑וא לֹ֥א תְגַלֶּ֖ה עֶרְוָתָֽהּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10431,7 +10431,7 @@ The nakedness of the daughter of your father's wife, [one fit to be a "wife," no
 [https://torahapp.org/share/book/Leviticus/r/18:12](https://torahapp.org/share/book/Leviticus/r/18:12)
 
 
-עֶרְוַ֥ת אֲחוֹת־אָבִ֖יךָ לֹ֣א תְגַלֵּ֑ה שְׁאֵ֥ר אָבִ֖יךָ הִֽוא׃{ס}
+עֶרְוַ֥ת אֲחוֹת־אָבִ֖יךָ לֹ֣א תְגַלֵּ֑ה שְׁאֵ֥ר אָבִ֖יךָ הִֽוא׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10451,7 +10451,7 @@ The nakedness of the sister of your father you shall not reveal; she is the kin 
 [https://torahapp.org/share/book/Leviticus/r/18:13](https://torahapp.org/share/book/Leviticus/r/18:13)
 
 
-עֶרְוַ֥ת אֲחֽוֹת־אִמְּךָ֖ לֹ֣א תְגַלֵּ֑ה כִּֽי־שְׁאֵ֥ר אִמְּךָ֖ הִֽוא׃{ס}
+עֶרְוַ֥ת אֲחֽוֹת־אִמְּךָ֖ לֹ֣א תְגַלֵּ֑ה כִּֽי־שְׁאֵ֥ר אִמְּךָ֖ הִֽוא׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10471,7 +10471,7 @@ The nakedness of the sister of your mother you shall not reveal; for she is the 
 [https://torahapp.org/share/book/Leviticus/r/18:14](https://torahapp.org/share/book/Leviticus/r/18:14)
 
 
-עֶרְוַ֥ת אֲחִֽי־אָבִ֖יךָ לֹ֣א תְגַלֵּ֑ה אֶל־אִשְׁתּוֹ֙ לֹ֣א תִקְרָ֔ב דֹּדָֽתְךָ֖ הִֽוא׃{ס}
+עֶרְוַ֥ת אֲחִֽי־אָבִ֖יךָ לֹ֣א תְגַלֵּ֑ה אֶל־אִשְׁתּוֹ֙ לֹ֣א תִקְרָ֔ב דֹּדָֽתְךָ֖ הִֽוא׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10491,7 +10491,7 @@ The nakedness of the brother of your father you shall not reveal; to his wife do
 [https://torahapp.org/share/book/Leviticus/r/18:15](https://torahapp.org/share/book/Leviticus/r/18:15)
 
 
-עֶרְוַ֥ת כַּלָּֽתְךָ֖ לֹ֣א תְגַלֵּ֑ה אֵ֤שֶׁת בִּנְךָ֙ הִ֔וא לֹ֥א תְגַלֶּ֖ה עֶרְוָתָֽהּ׃{ס}
+עֶרְוַ֥ת כַּלָּֽתְךָ֖ לֹ֣א תְגַלֵּ֑ה אֵ֤שֶׁת בִּנְךָ֙ הִ֔וא לֹ֥א תְגַלֶּ֖ה עֶרְוָתָֽהּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10511,7 +10511,7 @@ The nakedness of your daughter-in-law you shall not reveal. She is the wife of y
 [https://torahapp.org/share/book/Leviticus/r/18:16](https://torahapp.org/share/book/Leviticus/r/18:16)
 
 
-עֶרְוַ֥ת אֵֽשֶׁת־אָחִ֖יךָ לֹ֣א תְגַלֵּ֑ה עֶרְוַ֥ת אָחִ֖יךָ הִֽוא׃{ס}
+עֶרְוַ֥ת אֵֽשֶׁת־אָחִ֖יךָ לֹ֣א תְגַלֵּ֑ה עֶרְוַ֥ת אָחִ֖יךָ הִֽוא׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10791,7 +10791,7 @@ For all who do any of these abominations, the souls [(male and female are implie
 [https://torahapp.org/share/book/Leviticus/r/18:30](https://torahapp.org/share/book/Leviticus/r/18:30)
 
 
-וּשְׁמַרְתֶּ֣ם אֶת־מִשְׁמַרְתִּ֗י לְבִלְתִּ֨י עֲשׂ֜וֹת מֵחֻקּ֤וֹת הַתּֽוֹעֵבֹת֙ אֲשֶׁ֣ר נַעֲשׂ֣וּ לִפְנֵיכֶ֔ם וְלֹ֥א תִֽטַּמְּא֖וּ בָּהֶ֑ם אֲנִ֖י יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃{פ}
+וּשְׁמַרְתֶּ֣ם אֶת־מִשְׁמַרְתִּ֗י לְבִלְתִּ֨י עֲשׂ֜וֹת מֵחֻקּ֤וֹת הַתּֽוֹעֵבֹת֙ אֲשֶׁ֣ר נַעֲשׂ֣וּ לִפְנֵיכֶ֔ם וְלֹ֥א תִֽטַּמְּא֖וּ בָּהֶ֑ם אֲנִ֖י יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11237,7 +11237,7 @@ And he (the man who lay with her) shall bring his guilt-offering to the L-rd, to
 [https://torahapp.org/share/book/Leviticus/r/19:22](https://torahapp.org/share/book/Leviticus/r/19:22)
 
 
-וְכִפֶּר֩ עָלָ֨יו הַכֹּהֵ֜ן בְּאֵ֤יל הָֽאָשָׁם֙ לִפְנֵ֣י יְהֹוָ֔ה עַל־חַטָּאת֖וֹ אֲשֶׁ֣ר חָטָ֑א וְנִסְלַ֣ח ל֔וֹ מֵחַטָּאת֖וֹ אֲשֶׁ֥ר חָטָֽא׃{פ}
+וְכִפֶּר֩ עָלָ֨יו הַכֹּהֵ֜ן בְּאֵ֤יל הָֽאָשָׁם֙ לִפְנֵ֣י יְהֹוָ֔ה עַל־חַטָּאת֖וֹ אֲשֶׁ֣ר חָטָ֑א וְנִסְלַ֣ח ל֔וֹ מֵחַטָּאת֖וֹ אֲשֶׁ֥ר חָטָֽא׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11437,7 +11437,7 @@ Do not turn to the ovoth [a ba'al ov is a wizard who speaks from his armpits], a
 [https://torahapp.org/share/book/Leviticus/r/19:32](https://torahapp.org/share/book/Leviticus/r/19:32)
 
 
-מִפְּנֵ֤י שֵׂיבָה֙ תָּק֔וּם וְהָדַרְתָּ֖ פְּנֵ֣י זָקֵ֑ן וְיָרֵ֥אתָ מֵּאֱלֹהֶ֖יךָ אֲנִ֥י יְהֹוָֽה׃{ס}
+מִפְּנֵ֤י שֵׂיבָה֙ תָּק֔וּם וְהָדַרְתָּ֖ פְּנֵ֣י זָקֵ֑ן וְיָרֵ֥אתָ מֵּאֱלֹהֶ֖יךָ אֲנִ֥י יְהֹוָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11477,7 +11477,7 @@ And if there dwell among you a stranger in your land, you shall not oppress him 
 [https://torahapp.org/share/book/Leviticus/r/19:34](https://torahapp.org/share/book/Leviticus/r/19:34)
 
 
-כְּאֶזְרָ֣ח מִכֶּם֩ יִהְיֶ֨ה לָכֶ֜ם הַגֵּ֣ר**׀** הַגָּ֣ר אִתְּכֶ֗ם וְאָהַבְתָּ֥ לוֹ֙ כָּמ֔וֹךָ כִּֽי־גֵרִ֥ים הֱיִיתֶ֖ם בְּאֶ֣רֶץ מִצְרָ֑יִם אֲנִ֖י יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃
+כְּאֶזְרָ֣ח מִכֶּם֩ יִהְיֶ֨ה לָכֶ֜ם הַגֵּ֣ר **׀** הַגָּ֣ר אִתְּכֶ֗ם וְאָהַבְתָּ֥ לוֹ֙ כָּמ֔וֹךָ כִּֽי־גֵרִ֥ים הֱיִיתֶ֖ם בְּאֶ֣רֶץ מִצְרָ֑יִם אֲנִ֖י יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11537,7 +11537,7 @@ Just balances, just stones [(against which things are weighed)], a just ephah [d
 [https://torahapp.org/share/book/Leviticus/r/19:37](https://torahapp.org/share/book/Leviticus/r/19:37)
 
 
-וּשְׁמַרְתֶּ֤ם אֶת־כׇּל־חֻקֹּתַי֙ וְאֶת־כׇּל־מִשְׁפָּטַ֔י וַעֲשִׂיתֶ֖ם אֹתָ֑ם אֲנִ֖י יְהֹוָֽה׃{פ}
+וּשְׁמַרְתֶּ֤ם אֶת־כׇּל־חֻקֹּתַי֙ וְאֶת־כׇּל־מִשְׁפָּטַ֔י וַעֲשִׂיתֶ֖ם אֹתָ֑ם אֲנִ֖י יְהֹוָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11580,7 +11580,7 @@ And the L-rd spoke to Moses, saying:
 [https://torahapp.org/share/book/Leviticus/r/20:2](https://torahapp.org/share/book/Leviticus/r/20:2)
 
 
-וְאֶל־בְּנֵ֣י יִשְׂרָאֵל֮ תֹּאמַר֒ אִ֣ישׁ אִישׁ֩ מִבְּנֵ֨י יִשְׂרָאֵ֜ל וּמִן־הַגֵּ֣ר**׀** הַגָּ֣ר בְּיִשְׂרָאֵ֗ל אֲשֶׁ֨ר יִתֵּ֧ן מִזַּרְע֛וֹ לַמֹּ֖לֶךְ מ֣וֹת יוּמָ֑ת עַ֥ם הָאָ֖רֶץ יִרְגְּמֻ֥הוּ בָאָֽבֶן׃
+וְאֶל־בְּנֵ֣י יִשְׂרָאֵל֮ תֹּאמַר֒ אִ֣ישׁ אִישׁ֩ מִבְּנֵ֨י יִשְׂרָאֵ֜ל וּמִן־הַגֵּ֣ר **׀** הַגָּ֣ר בְּיִשְׂרָאֵ֗ל אֲשֶׁ֨ר יִתֵּ֧ן מִזַּרְע֛וֹ לַמֹּ֖לֶךְ מ֣וֹת יוּמָ֑ת עַ֥ם הָאָ֖רֶץ יִרְגְּמֻ֥הוּ בָאָֽבֶן׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11640,7 +11640,7 @@ And if the people of the land avert, avert their eyes from that man [(If they av
 [https://torahapp.org/share/book/Leviticus/r/20:5](https://torahapp.org/share/book/Leviticus/r/20:5)
 
 
-וְשַׂמְתִּ֨י אֲנִ֧י אֶת־פָּנַ֛י בָּאִ֥ישׁ הַה֖וּא וּבְמִשְׁפַּחְתּ֑וֹ וְהִכְרַתִּ֨י אֹת֜וֹ וְאֵ֣ת**׀** כׇּל־הַזֹּנִ֣ים אַחֲרָ֗יו לִזְנ֛וֹת אַחֲרֵ֥י הַמֹּ֖לֶךְ מִקֶּ֥רֶב עַמָּֽם׃
+וְשַׂמְתִּ֨י אֲנִ֧י אֶת־פָּנַ֛י בָּאִ֥ישׁ הַה֖וּא וּבְמִשְׁפַּחְתּ֑וֹ וְהִכְרַתִּ֨י אֹת֜וֹ וְאֵ֣ת **׀** כׇּל־הַזֹּנִ֣ים אַחֲרָ֗יו לִזְנ֛וֹת אַחֲרֵ֥י הַמֹּ֖לֶךְ מִקֶּ֥רֶב עַמָּֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12080,7 +12080,7 @@ And you shall be holy unto Me, for I, the L-rd, am holy; and I have set you apar
 [https://torahapp.org/share/book/Leviticus/r/20:27](https://torahapp.org/share/book/Leviticus/r/20:27)
 
 
-וְאִ֣ישׁ אֽוֹ־אִשָּׁ֗ה כִּי־יִהְיֶ֨ה בָהֶ֥ם א֛וֹב א֥וֹ יִדְּעֹנִ֖י מ֣וֹת יוּמָ֑תוּ בָּאֶ֛בֶן יִרְגְּמ֥וּ אֹתָ֖ם דְּמֵיהֶ֥ם בָּֽם׃{פ}
+וְאִ֣ישׁ אֽוֹ־אִשָּׁ֗ה כִּי־יִהְיֶ֨ה בָהֶ֥ם א֛וֹב א֥וֹ יִדְּעֹנִ֖י מ֣וֹת יוּמָ֑תוּ בָּאֶ֛בֶן יִרְגְּמ֥וּ אֹתָ֖ם דְּמֵיהֶ֥ם בָּֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12263,7 +12263,7 @@ And you shall make him holy, [perforce. (If he refuses to divorce her, lash him 
 [https://torahapp.org/share/book/Leviticus/r/21:9](https://torahapp.org/share/book/Leviticus/r/21:9)
 
 
-וּבַת֙ אִ֣ישׁ כֹּהֵ֔ן כִּ֥י תֵחֵ֖ל לִזְנ֑וֹת אֶת־אָבִ֙יהָ֙ הִ֣יא מְחַלֶּ֔לֶת בָּאֵ֖שׁ תִּשָּׂרֵֽף׃{ס}
+וּבַת֙ אִ֣ישׁ כֹּהֵ֔ן כִּ֥י תֵחֵ֖ל לִזְנ֑וֹת אֶת־אָבִ֙יהָ֙ הִ֣יא מְחַלֶּ֔לֶת בָּאֵ֖שׁ תִּשָּׂרֵֽף׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12283,7 +12283,7 @@ And the [betrothed or married] daughter of a man who is a Cohein, if she profane
 [https://torahapp.org/share/book/Leviticus/r/21:10](https://torahapp.org/share/book/Leviticus/r/21:10)
 
 
-וְהַכֹּהֵן֩ הַגָּד֨וֹל מֵאֶחָ֜יו אֲֽשֶׁר־יוּצַ֥ק עַל־רֹאשׁ֣וֹ**׀** שֶׁ֤מֶן הַמִּשְׁחָה֙ וּמִלֵּ֣א אֶת־יָד֔וֹ לִלְבֹּ֖שׁ אֶת־הַבְּגָדִ֑ים אֶת־רֹאשׁוֹ֙ לֹ֣א יִפְרָ֔ע וּבְגָדָ֖יו לֹ֥א יִפְרֹֽם׃
+וְהַכֹּהֵן֩ הַגָּד֨וֹל מֵאֶחָ֜יו אֲֽשֶׁר־יוּצַ֥ק עַל־רֹאשׁ֣וֹ **׀** שֶׁ֤מֶן הַמִּשְׁחָה֙ וּמִלֵּ֣א אֶת־יָד֔וֹ לִלְבֹּ֖שׁ אֶת־הַבְּגָדִ֑ים אֶת־רֹאשׁוֹ֙ לֹ֣א יִפְרָ֔ע וּבְגָדָ֖יו לֹ֥א יִפְרֹֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12383,7 +12383,7 @@ A widow, and a divorced woman, and a chalalah [a woman born of those unfit for t
 [https://torahapp.org/share/book/Leviticus/r/21:15](https://torahapp.org/share/book/Leviticus/r/21:15)
 
 
-וְלֹֽא־יְחַלֵּ֥ל זַרְע֖וֹ בְּעַמָּ֑יו כִּ֛י אֲנִ֥י יְהֹוָ֖ה מְקַדְּשֽׁוֹ׃{ס}
+וְלֹֽא־יְחַלֵּ֥ל זַרְע֖וֹ בְּעַמָּ֑יו כִּ֛י אֲנִ֥י יְהֹוָ֖ה מְקַדְּשֽׁוֹ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12563,7 +12563,7 @@ But to the parocheth [to sprinkle the seven sprinklings] and to the [outer] alta
 [https://torahapp.org/share/book/Leviticus/r/21:24](https://torahapp.org/share/book/Leviticus/r/21:24)
 
 
-וַיְדַבֵּ֣ר מֹשֶׁ֔ה אֶֽל־אַהֲרֹ֖ן וְאֶל־בָּנָ֑יו וְאֶֽל־כׇּל־בְּנֵ֖י יִשְׂרָאֵֽל׃{פ}
+וַיְדַבֵּ֣ר מֹשֶׁ֔ה אֶֽל־אַהֲרֹ֖ן וְאֶל־בָּנָ֑יו וְאֶֽל־כׇּל־בְּנֵ֖י יִשְׂרָאֵֽל׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12626,7 +12626,7 @@ Speak to Aaron and to his sons that they separate themselves [in the days of the
 [https://torahapp.org/share/book/Leviticus/r/22:3](https://torahapp.org/share/book/Leviticus/r/22:3)
 
 
-אֱמֹ֣ר אֲלֵהֶ֗ם לְדֹרֹ֨תֵיכֶ֜ם כׇּל־אִ֣ישׁ**׀** אֲשֶׁר־יִקְרַ֣ב מִכׇּל־זַרְעֲכֶ֗ם אֶל־הַקֳּדָשִׁים֙ אֲשֶׁ֨ר יַקְדִּ֤ישׁוּ בְנֵֽי־יִשְׂרָאֵל֙ לַֽיהֹוָ֔ה וְטֻמְאָת֖וֹ עָלָ֑יו וְנִכְרְתָ֞ה הַנֶּ֧פֶשׁ הַהִ֛וא מִלְּפָנַ֖י אֲנִ֥י יְהֹוָֽה׃
+אֱמֹ֣ר אֲלֵהֶ֗ם לְדֹרֹ֨תֵיכֶ֜ם כׇּל־אִ֣ישׁ **׀** אֲשֶׁר־יִקְרַ֣ב מִכׇּל־זַרְעֲכֶ֗ם אֶל־הַקֳּדָשִׁים֙ אֲשֶׁ֨ר יַקְדִּ֤ישׁוּ בְנֵֽי־יִשְׂרָאֵל֙ לַֽיהֹוָ֔ה וְטֻמְאָת֖וֹ עָלָ֑יו וְנִכְרְתָ֞ה הַנֶּ֧פֶשׁ הַהִ֛וא מִלְּפָנַ֖י אֲנִ֥י יְהֹוָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12886,7 +12886,7 @@ And they shall not profane the holy things of the children of Israel [by feeding
 [https://torahapp.org/share/book/Leviticus/r/22:16](https://torahapp.org/share/book/Leviticus/r/22:16)
 
 
-וְהִשִּׂ֤יאוּ אוֹתָם֙ עֲוֺ֣ן אַשְׁמָ֔ה בְּאׇכְלָ֖ם אֶת־קׇדְשֵׁיהֶ֑ם כִּ֛י אֲנִ֥י יְהֹוָ֖ה מְקַדְּשָֽׁם׃{פ}
+וְהִשִּׂ֤יאוּ אוֹתָם֙ עֲוֺ֣ן אַשְׁמָ֔ה בְּאׇכְלָ֖ם אֶת־קׇדְשֵׁיהֶ֑ם כִּ֛י אֲנִ֥י יְהֹוָ֖ה מְקַדְּשָֽׁם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13066,7 +13066,7 @@ And [an animal whose membrum or testicles are] bruised [by hand] or crushed, or 
 [https://torahapp.org/share/book/Leviticus/r/22:25](https://torahapp.org/share/book/Leviticus/r/22:25)
 
 
-וּמִיַּ֣ד בֶּן־נֵכָ֗ר לֹ֥א תַקְרִ֛יבוּ אֶת־לֶ֥חֶם אֱלֹהֵיכֶ֖ם מִכׇּל־אֵ֑לֶּה כִּ֣י מׇשְׁחָתָ֤ם בָּהֶם֙ מ֣וּם בָּ֔ם לֹ֥א יֵרָצ֖וּ לָכֶֽם׃{ס}
+וּמִיַּ֣ד בֶּן־נֵכָ֗ר לֹ֥א תַקְרִ֛יבוּ אֶת־לֶ֥חֶם אֱלֹהֵיכֶ֖ם מִכׇּל־אֵ֑לֶּה כִּ֣י מׇשְׁחָתָ֤ם בָּהֶם֙ מ֣וּם בָּ֔ם לֹ֥א יֵרָצ֖וּ לָכֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13226,7 +13226,7 @@ And you shall not profane My holy name [by wittingly transgressing My words], an
 [https://torahapp.org/share/book/Leviticus/r/22:33](https://torahapp.org/share/book/Leviticus/r/22:33)
 
 
-הַמּוֹצִ֤יא אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם לִהְי֥וֹת לָכֶ֖ם לֵאלֹהִ֑ים אֲנִ֖י יְהֹוָֽה׃{פ}
+הַמּוֹצִ֤יא אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם לִהְי֥וֹת לָכֶ֖ם לֵאלֹהִ֑ים אֲנִ֖י יְהֹוָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13289,7 +13289,7 @@ Speak to the children of Israel and say to them: The festivals of the L-rd, whic
 [https://torahapp.org/share/book/Leviticus/r/23:3](https://torahapp.org/share/book/Leviticus/r/23:3)
 
 
-שֵׁ֣שֶׁת יָמִים֮ תֵּעָשֶׂ֣ה מְלָאכָה֒ וּבַיּ֣וֹם הַשְּׁבִיעִ֗י שַׁבַּ֤ת שַׁבָּתוֹן֙ מִקְרָא־קֹ֔דֶשׁ כׇּל־מְלָאכָ֖ה לֹ֣א תַעֲשׂ֑וּ שַׁבָּ֥ת הִוא֙ לַֽיהֹוָ֔ה בְּכֹ֖ל מוֹשְׁבֹֽתֵיכֶֽם׃{פ}
+שֵׁ֣שֶׁת יָמִים֮ תֵּעָשֶׂ֣ה מְלָאכָה֒ וּבַיּ֣וֹם הַשְּׁבִיעִ֗י שַׁבַּ֤ת שַׁבָּתוֹן֙ מִקְרָא־קֹ֔דֶשׁ כׇּל־מְלָאכָ֖ה לֹ֣א תַעֲשׂ֑וּ שַׁבָּ֥ת הִוא֙ לַֽיהֹוָ֔ה בְּכֹ֖ל מוֹשְׁבֹֽתֵיכֶֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13389,7 +13389,7 @@ On the first day, a calling of holiness shall it be for you; all work of labor y
 [https://torahapp.org/share/book/Leviticus/r/23:8](https://torahapp.org/share/book/Leviticus/r/23:8)
 
 
-וְהִקְרַבְתֶּ֥ם אִשֶּׁ֛ה לַיהֹוָ֖ה שִׁבְעַ֣ת יָמִ֑ים בַּיּ֤וֹם הַשְּׁבִיעִי֙ מִקְרָא־קֹ֔דֶשׁ כׇּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֥א תַעֲשֽׂוּ׃{פ}
+וְהִקְרַבְתֶּ֥ם אִשֶּׁ֛ה לַיהֹוָ֖ה שִׁבְעַ֣ת יָמִ֑ים בַּיּ֤וֹם הַשְּׁבִיעִי֙ מִקְרָא־קֹ֔דֶשׁ כׇּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֥א תַעֲשֽׂוּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13509,7 +13509,7 @@ And its [libation] meal-offering, two-tenths [(double the normal amount)] of fin
 [https://torahapp.org/share/book/Leviticus/r/23:14](https://torahapp.org/share/book/Leviticus/r/23:14)
 
 
-וְלֶ֩חֶם֩ וְקָלִ֨י וְכַרְמֶ֜ל לֹ֣א תֹֽאכְל֗וּ עַד־עֶ֙צֶם֙ הַיּ֣וֹם הַזֶּ֔ה עַ֚ד הֲבִ֣יאֲכֶ֔ם אֶת־קׇרְבַּ֖ן אֱלֹהֵיכֶ֑ם חֻקַּ֤ת עוֹלָם֙ לְדֹרֹ֣תֵיכֶ֔ם בְּכֹ֖ל מֹשְׁבֹֽתֵיכֶֽם׃{ס}
+וְלֶ֩חֶם֩ וְקָלִ֨י וְכַרְמֶ֜ל לֹ֣א תֹֽאכְל֗וּ עַד־עֶ֙צֶם֙ הַיּ֣וֹם הַזֶּ֔ה עַ֚ד הֲבִ֣יאֲכֶ֔ם אֶת־קׇרְבַּ֖ן אֱלֹהֵיכֶ֑ם חֻקַּ֤ת עוֹלָם֙ לְדֹרֹ֣תֵיכֶ֔ם בְּכֹ֖ל מֹשְׁבֹֽתֵיכֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13569,7 +13569,7 @@ Until [but not including] the morrow of the seventh week, the fiftieth day, shal
 [https://torahapp.org/share/book/Leviticus/r/23:17](https://torahapp.org/share/book/Leviticus/r/23:17)
 
 
-מִמּוֹשְׁבֹ֨תֵיכֶ֜ם תָּבִ֣יאּוּ**׀** לֶ֣חֶם תְּנוּפָ֗ה שְׁ֚תַּיִם שְׁנֵ֣י עֶשְׂרֹנִ֔ים סֹ֣לֶת תִּהְיֶ֔ינָה חָמֵ֖ץ תֵּאָפֶ֑ינָה בִּכּוּרִ֖ים לַֽיהֹוָֽה׃
+מִמּוֹשְׁבֹ֨תֵיכֶ֜ם תָּבִ֣יאּוּ **׀** לֶ֣חֶם תְּנוּפָ֗ה שְׁ֚תַּיִם שְׁנֵ֣י עֶשְׂרֹנִ֔ים סֹ֣לֶת תִּהְיֶ֔ינָה חָמֵ֖ץ תֵּאָפֶ֑ינָה בִּכּוּרִ֖ים לַֽיהֹוָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13629,7 +13629,7 @@ And you shall offer one kid of the goats as a sin-offering and two one-year-old 
 [https://torahapp.org/share/book/Leviticus/r/23:20](https://torahapp.org/share/book/Leviticus/r/23:20)
 
 
-וְהֵנִ֣יף הַכֹּהֵ֣ן׀אֹתָ֡ם עַל֩ לֶ֨חֶם הַבִּכֻּרִ֤ים תְּנוּפָה֙ לִפְנֵ֣י יְהֹוָ֔ה עַל־שְׁנֵ֖י כְּבָשִׂ֑ים קֹ֛דֶשׁ יִהְי֥וּ לַיהֹוָ֖ה לַכֹּהֵֽן׃
+וְהֵנִ֣יף הַכֹּהֵ֣ן ׀ אֹתָ֡ם עַל֩ לֶ֨חֶם הַבִּכֻּרִ֤ים תְּנוּפָה֙ לִפְנֵ֣י יְהֹוָ֔ה עַל־שְׁנֵ֖י כְּבָשִׂ֑ים קֹ֛דֶשׁ יִהְי֥וּ לַיהֹוָ֖ה לַכֹּהֵֽן׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13649,7 +13649,7 @@ And the Cohein shall lift them with the first-bread, a lifting before the L-rd. 
 [https://torahapp.org/share/book/Leviticus/r/23:21](https://torahapp.org/share/book/Leviticus/r/23:21)
 
 
-וּקְרָאתֶ֞ם בְּעֶ֣צֶם**׀** הַיּ֣וֹם הַזֶּ֗ה מִֽקְרָא־קֹ֙דֶשׁ֙ יִהְיֶ֣ה לָכֶ֔ם כׇּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֣א תַעֲשׂ֑וּ חֻקַּ֥ת עוֹלָ֛ם בְּכׇל־מוֹשְׁבֹ֥תֵיכֶ֖ם לְדֹרֹֽתֵיכֶֽם׃
+וּקְרָאתֶ֞ם בְּעֶ֣צֶם **׀** הַיּ֣וֹם הַזֶּ֗ה מִֽקְרָא־קֹ֙דֶשׁ֙ יִהְיֶ֣ה לָכֶ֔ם כׇּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֣א תַעֲשׂ֑וּ חֻקַּ֥ת עוֹלָ֛ם בְּכׇל־מוֹשְׁבֹ֥תֵיכֶ֖ם לְדֹרֹֽתֵיכֶֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13669,7 +13669,7 @@ And you shall call out on this self-same day; a holy calling shall there be for 
 [https://torahapp.org/share/book/Leviticus/r/23:22](https://torahapp.org/share/book/Leviticus/r/23:22)
 
 
-וּֽבְקֻצְרְכֶ֞ם אֶת־קְצִ֣יר אַרְצְכֶ֗ם לֹֽא־תְכַלֶּ֞ה פְּאַ֤ת שָֽׂדְךָ֙ בְּקֻצְרֶ֔ךָ וְלֶ֥קֶט קְצִירְךָ֖ לֹ֣א תְלַקֵּ֑ט לֶֽעָנִ֤י וְלַגֵּר֙ תַּעֲזֹ֣ב אֹתָ֔ם אֲנִ֖י יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃{פ}
+וּֽבְקֻצְרְכֶ֞ם אֶת־קְצִ֣יר אַרְצְכֶ֗ם לֹֽא־תְכַלֶּ֞ה פְּאַ֤ת שָֽׂדְךָ֙ בְּקֻצְרֶ֔ךָ וְלֶ֥קֶט קְצִירְךָ֖ לֹ֣א תְלַקֵּ֑ט לֶֽעָנִ֤י וְלַגֵּר֙ תַּעֲזֹ֣ב אֹתָ֔ם אֲנִ֖י יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13729,7 +13729,7 @@ Speak to the children of Israel, saying: On the seventh month, on the first day 
 [https://torahapp.org/share/book/Leviticus/r/23:25](https://torahapp.org/share/book/Leviticus/r/23:25)
 
 
-כׇּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֣א תַעֲשׂ֑וּ וְהִקְרַבְתֶּ֥ם אִשֶּׁ֖ה לַיהֹוָֽה׃{ס}
+כׇּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֣א תַעֲשׂ֑וּ וְהִקְרַבְתֶּ֥ם אִשֶּׁ֖ה לַיהֹוָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13869,7 +13869,7 @@ All work you shall not do [(This posits transgression of numerous negative comma
 [https://torahapp.org/share/book/Leviticus/r/23:32](https://torahapp.org/share/book/Leviticus/r/23:32)
 
 
-שַׁבַּ֨ת שַׁבָּת֥וֹן הוּא֙ לָכֶ֔ם וְעִנִּיתֶ֖ם אֶת־נַפְשֹׁתֵיכֶ֑ם בְּתִשְׁעָ֤ה לַחֹ֙דֶשׁ֙ בָּעֶ֔רֶב מֵעֶ֣רֶב עַד־עֶ֔רֶב תִּשְׁבְּת֖וּ שַׁבַּתְּכֶֽם׃{פ}
+שַׁבַּ֨ת שַׁבָּת֥וֹן הוּא֙ לָכֶ֔ם וְעִנִּיתֶ֖ם אֶת־נַפְשֹׁתֵיכֶ֑ם בְּתִשְׁעָ֤ה לַחֹ֙דֶשׁ֙ בָּעֶ֔רֶב מֵעֶ֣רֶב עַד־עֶ֔רֶב תִּשְׁבְּת֖וּ שַׁבַּתְּכֶֽם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14109,7 +14109,7 @@ So that your generations know that in succoth [clouds of glory] did I cause the 
 [https://torahapp.org/share/book/Leviticus/r/23:44](https://torahapp.org/share/book/Leviticus/r/23:44)
 
 
-וַיְדַבֵּ֣ר מֹשֶׁ֔ה אֶֽת־מֹעֲדֵ֖י יְהֹוָ֑ה אֶל־בְּנֵ֖י יִשְׂרָאֵֽל׃{פ}
+וַיְדַבֵּ֣ר מֹשֶׁ֔ה אֶֽת־מֹעֲדֵ֖י יְהֹוָ֑ה אֶל־בְּנֵ֖י יִשְׂרָאֵֽל׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14192,7 +14192,7 @@ Outside the parocheth, [which is before] the Testimony [i.e., the ark], in the t
 [https://torahapp.org/share/book/Leviticus/r/24:4](https://torahapp.org/share/book/Leviticus/r/24:4)
 
 
-עַ֚ל הַמְּנֹרָ֣ה הַטְּהֹרָ֔ה יַעֲרֹ֖ךְ אֶת־הַנֵּר֑וֹת לִפְנֵ֥י יְהֹוָ֖ה תָּמִֽיד׃{פ}
+עַ֚ל הַמְּנֹרָ֣ה הַטְּהֹרָ֔ה יַעֲרֹ֖ךְ אֶת־הַנֵּר֑וֹת לִפְנֵ֥י יְהֹוָ֖ה תָּמִֽיד׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14292,7 +14292,7 @@ On the day of Sabbath, on the day of Sabbath, he shall arrange it before the L-r
 [https://torahapp.org/share/book/Leviticus/r/24:9](https://torahapp.org/share/book/Leviticus/r/24:9)
 
 
-וְהָֽיְתָה֙ לְאַהֲרֹ֣ן וּלְבָנָ֔יו וַאֲכָלֻ֖הוּ בְּמָק֣וֹם קָדֹ֑שׁ כִּ֡י קֹ֩דֶשׁ֩ קׇֽדָשִׁ֨ים ה֥וּא ל֛וֹ מֵאִשֵּׁ֥י יְהֹוָ֖ה חׇק־עוֹלָֽם׃{ס}
+וְהָֽיְתָה֙ לְאַהֲרֹ֣ן וּלְבָנָ֔יו וַאֲכָלֻ֖הוּ בְּמָק֣וֹם קָדֹ֑שׁ כִּ֡י קֹ֩דֶשׁ֩ קׇֽדָשִׁ֨ים ה֥וּא ל֛וֹ מֵאִשֵּׁ֥י יְהֹוָ֖ה חׇק־עוֹלָֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14352,7 +14352,7 @@ And the son of the Israelite woman indited the [ineffable] Name [the Tetragramma
 [https://torahapp.org/share/book/Leviticus/r/24:12](https://torahapp.org/share/book/Leviticus/r/24:12)
 
 
-וַיַּנִּיחֻ֖הוּ בַּמִּשְׁמָ֑ר לִפְרֹ֥שׁ לָהֶ֖ם עַל־פִּ֥י יְהֹוָֽה׃{פ}
+וַיַּנִּיחֻ֖הוּ בַּמִּשְׁמָ֑ר לִפְרֹ֥שׁ לָהֶ֖ם עַל־פִּ֥י יְהֹוָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14572,7 +14572,7 @@ One judgment shall there be for you; for proselyte as for born-Jew shall it be, 
 [https://torahapp.org/share/book/Leviticus/r/24:23](https://torahapp.org/share/book/Leviticus/r/24:23)
 
 
-וַיְדַבֵּ֣ר מֹשֶׁה֮ אֶל־בְּנֵ֣י יִשְׂרָאֵל֒ וַיּוֹצִ֣יאוּ אֶת־הַֽמְקַלֵּ֗ל אֶל־מִחוּץ֙ לַֽמַּחֲנֶ֔ה וַיִּרְגְּמ֥וּ אֹת֖וֹ אָ֑בֶן וּבְנֵֽי־יִשְׂרָאֵ֣ל עָשׂ֔וּ כַּֽאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃{פ}
+וַיְדַבֵּ֣ר מֹשֶׁה֮ אֶל־בְּנֵ֣י יִשְׂרָאֵל֒ וַיּוֹצִ֣יאוּ אֶת־הַֽמְקַלֵּ֗ל אֶל־מִחוּץ֙ לַֽמַּחֲנֶ֔ה וַיִּרְגְּמ֥וּ אֹת֖וֹ אָ֑בֶן וּבְנֵֽי־יִשְׂרָאֵ֣ל עָשׂ֔וּ כַּֽאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14715,7 +14715,7 @@ And the resting of the land [i.e., your "non-guarded" (hefker) land] shall be fo
 [https://torahapp.org/share/book/Leviticus/r/25:7](https://torahapp.org/share/book/Leviticus/r/25:7)
 
 
-וְלִ֨בְהֶמְתְּךָ֔ וְלַֽחַיָּ֖ה אֲשֶׁ֣ר בְּאַרְצֶ֑ךָ תִּהְיֶ֥ה כׇל־תְּבוּאָתָ֖הּ לֶאֱכֹֽל׃{ס}
+וְלִ֨בְהֶמְתְּךָ֔ וְלַֽחַיָּ֖ה אֲשֶׁ֣ר בְּאַרְצֶ֑ךָ תִּהְיֶ֥ה כׇל־תְּבוּאָתָ֖הּ לֶאֱכֹֽל׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14895,7 +14895,7 @@ According to the number of years after the Jubilee year shall you buy from your 
 [https://torahapp.org/share/book/Leviticus/r/25:16](https://torahapp.org/share/book/Leviticus/r/25:16)
 
 
-לְפִ֣י**׀** רֹ֣ב הַשָּׁנִ֗ים תַּרְבֶּה֙ מִקְנָת֔וֹ וּלְפִי֙ מְעֹ֣ט הַשָּׁנִ֔ים תַּמְעִ֖יט מִקְנָת֑וֹ כִּ֚י מִסְפַּ֣ר תְּבוּאֹ֔ת ה֥וּא מֹכֵ֖ר לָֽךְ׃
+לְפִ֣י **׀** רֹ֣ב הַשָּׁנִ֗ים תַּרְבֶּה֙ מִקְנָת֔וֹ וּלְפִי֙ מְעֹ֣ט הַשָּׁנִ֔ים תַּמְעִ֖יט מִקְנָת֑וֹ כִּ֚י מִסְפַּ֣ר תְּבוּאֹ֔ת ה֥וּא מֹכֵ֖ר לָֽךְ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15015,7 +15015,7 @@ I shall command My blessing for you in the sixth year, and it shall produce the 
 [https://torahapp.org/share/book/Leviticus/r/25:22](https://torahapp.org/share/book/Leviticus/r/25:22)
 
 
-וּזְרַעְתֶּ֗ם אֵ֚ת הַשָּׁנָ֣ה הַשְּׁמִינִ֔ת וַאֲכַלְתֶּ֖ם מִן־הַתְּבוּאָ֣ה יָשָׁ֑ן עַ֣ד**׀** הַשָּׁנָ֣ה הַתְּשִׁיעִ֗ת עַד־בּוֹא֙ תְּב֣וּאָתָ֔הּ תֹּאכְל֖וּ יָשָֽׁן׃
+וּזְרַעְתֶּ֗ם אֵ֚ת הַשָּׁנָ֣ה הַשְּׁמִינִ֔ת וַאֲכַלְתֶּ֖ם מִן־הַתְּבוּאָ֣ה יָשָׁ֑ן עַ֣ד **׀** הַשָּׁנָ֣ה הַתְּשִׁיעִ֗ת עַד־בּוֹא֙ תְּב֣וּאָתָ֔הּ תֹּאכְל֖וּ יָשָֽׁן׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15055,7 +15055,7 @@ And the land shall not be sold in perpetuity [(a negative commandment directed t
 [https://torahapp.org/share/book/Leviticus/r/25:24](https://torahapp.org/share/book/Leviticus/r/25:24)
 
 
-וּבְכֹ֖ל אֶ֣רֶץ אֲחֻזַּתְכֶ֑ם גְּאֻלָּ֖ה תִּתְּנ֥וּ לָאָֽרֶץ׃{ס}
+וּבְכֹ֖ל אֶ֣רֶץ אֲחֻזַּתְכֶ֑ם גְּאֻלָּ֖ה תִּתְּנ֥וּ לָאָֽרֶץ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15135,7 +15135,7 @@ Then he shall reckon the years of its sale [i.e., the value of the yearly crops 
 [https://torahapp.org/share/book/Leviticus/r/25:28](https://torahapp.org/share/book/Leviticus/r/25:28)
 
 
-וְאִ֨ם לֹֽא־מָצְאָ֜ה יָד֗וֹ דֵּי֮ הָשִׁ֣יב לוֹ֒ וְהָיָ֣ה מִמְכָּר֗וֹ בְּיַד֙ הַקֹּנֶ֣ה אֹת֔וֹ עַ֖ד שְׁנַ֣ת הַיּוֹבֵ֑ל וְיָצָא֙ בַּיֹּבֵ֔ל וְשָׁ֖ב לַאֲחֻזָּתֽוֹ׃{ס}
+וְאִ֨ם לֹֽא־מָצְאָ֜ה יָד֗וֹ דֵּי֮ הָשִׁ֣יב לוֹ֒ וְהָיָ֣ה מִמְכָּר֗וֹ בְּיַד֙ הַקֹּנֶ֣ה אֹת֔וֹ עַ֖ד שְׁנַ֣ת הַיּוֹבֵ֑ל וְיָצָא֙ בַּיֹּבֵ֔ל וְשָׁ֖ב לַאֲחֻזָּתֽוֹ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15255,7 +15255,7 @@ And if a man purchase [a house or a city] of the Levites, then the selling of th
 [https://torahapp.org/share/book/Leviticus/r/25:34](https://torahapp.org/share/book/Leviticus/r/25:34)
 
 
-וּֽשְׂדֵ֛ה מִגְרַ֥שׁ עָרֵיהֶ֖ם לֹ֣א יִמָּכֵ֑ר כִּֽי־אֲחֻזַּ֥ת עוֹלָ֛ם ה֖וּא לָהֶֽם׃{ס}
+וּֽשְׂדֵ֛ה מִגְרַ֥שׁ עָרֵיהֶ֖ם לֹ֣א יִמָּכֵ֑ר כִּֽי־אֲחֻזַּ֥ת עוֹלָ֛ם ה֖וּא לָהֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15335,7 +15335,7 @@ Your money you shall not give him on interest, and on increase you shall not giv
 [https://torahapp.org/share/book/Leviticus/r/25:38](https://torahapp.org/share/book/Leviticus/r/25:38)
 
 
-אֲנִ֗י יְהֹוָה֙ אֱלֹ֣הֵיכֶ֔ם אֲשֶׁר־הוֹצֵ֥אתִי אֶתְכֶ֖ם מֵאֶ֣רֶץ מִצְרָ֑יִם לָתֵ֤ת לָכֶם֙ אֶת־אֶ֣רֶץ כְּנַ֔עַן לִהְי֥וֹת לָכֶ֖ם לֵאלֹהִֽים׃{ס}
+אֲנִ֗י יְהֹוָה֙ אֱלֹ֣הֵיכֶ֔ם אֲשֶׁר־הוֹצֵ֥אתִי אֶתְכֶ֖ם מֵאֶ֣רֶץ מִצְרָ֑יִם לָתֵ֤ת לָכֶם֙ אֶת־אֶ֣רֶץ כְּנַ֔עַן לִהְי֥וֹת לָכֶ֖ם לֵאלֹהִֽים׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15495,7 +15495,7 @@ And also of the sons of the sojourners, who sojourn among you, [who came from ro
 [https://torahapp.org/share/book/Leviticus/r/25:46](https://torahapp.org/share/book/Leviticus/r/25:46)
 
 
-וְהִתְנַחַלְתֶּ֨ם אֹתָ֜ם לִבְנֵיכֶ֤ם אַחֲרֵיכֶם֙ לָרֶ֣שֶׁת אֲחֻזָּ֔ה לְעֹלָ֖ם בָּהֶ֣ם תַּעֲבֹ֑דוּ וּבְאַ֨חֵיכֶ֤ם בְּנֵֽי־יִשְׂרָאֵל֙ אִ֣ישׁ בְּאָחִ֔יו לֹא־תִרְדֶּ֥ה ב֖וֹ בְּפָֽרֶךְ׃{ס}
+וְהִתְנַחַלְתֶּ֨ם אֹתָ֜ם לִבְנֵיכֶ֤ם אַחֲרֵיכֶם֙ לָרֶ֣שֶׁת אֲחֻזָּ֔ה לְעֹלָ֖ם בָּהֶ֣ם תַּעֲבֹ֑דוּ וּבְאַ֨חֵיכֶ֤ם בְּנֵֽי־יִשְׂרָאֵל֙ אִ֣ישׁ בְּאָחִ֔יו לֹא־תִרְדֶּ֥ה ב֖וֹ בְּפָֽרֶךְ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15718,7 +15718,7 @@ You shall make no idols, nor shall you erect a carved idol, or a pillar, nor sha
 [https://torahapp.org/share/book/Leviticus/r/26:2](https://torahapp.org/share/book/Leviticus/r/26:2)
 
 
-אֶת־שַׁבְּתֹתַ֣י תִּשְׁמֹ֔רוּ וּמִקְדָּשִׁ֖י תִּירָ֑אוּ אֲנִ֖י יְהֹוָֽה׃{פ}
+אֶת־שַׁבְּתֹתַ֣י תִּשְׁמֹ֔רוּ וּמִקְדָּשִׁ֖י תִּירָ֑אוּ אֲנִ֖י יְהֹוָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15938,7 +15938,7 @@ And I will walk [in Gan Eden] in your midst [as one of you, and you will not be 
 [https://torahapp.org/share/book/Leviticus/r/26:13](https://torahapp.org/share/book/Leviticus/r/26:13)
 
 
-אֲנִ֞י יְהֹוָ֣ה אֱלֹֽהֵיכֶ֗ם אֲשֶׁ֨ר הוֹצֵ֤אתִי אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם מִֽהְיֹ֥ת לָהֶ֖ם עֲבָדִ֑ים וָאֶשְׁבֹּר֙ מֹטֹ֣ת עֻלְּכֶ֔ם וָאוֹלֵ֥ךְ אֶתְכֶ֖ם קֽוֹמְמִיּֽוּת׃{פ}
+אֲנִ֞י יְהֹוָ֣ה אֱלֹֽהֵיכֶ֗ם אֲשֶׁ֨ר הוֹצֵ֤אתִי אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם מִֽהְיֹ֥ת לָהֶ֖ם עֲבָדִ֑ים וָאֶשְׁבֹּר֙ מֹטֹ֣ת עֻלְּכֶ֔ם וָאוֹלֵ֥ךְ אֶתְכֶ֖ם קֽוֹמְמִיּֽוּת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16198,7 +16198,7 @@ And I will bring upon you a sword [i.e., an army], avenging the vengeance of [i.
 [https://torahapp.org/share/book/Leviticus/r/26:26](https://torahapp.org/share/book/Leviticus/r/26:26)
 
 
-בְּשִׁבְרִ֣י לָכֶם֮ מַטֵּה־לֶ֒חֶם֒ וְ֠אָפ֠וּ עֶ֣שֶׂר נָשִׁ֤ים לַחְמְכֶם֙ בְּתַנּ֣וּר אֶחָ֔ד וְהֵשִׁ֥יבוּ לַחְמְכֶ֖ם בַּמִּשְׁקָ֑ל וַאֲכַלְתֶּ֖ם וְלֹ֥א תִשְׂבָּֽעוּ׃{ס}
+בְּשִׁבְרִ֣י לָכֶם֮ מַטֵּה־לֶ֒חֶם֒ וְ֠אָפ֠וּ עֶ֣שֶׂר נָשִׁ֤ים לַחְמְכֶם֙ בְּתַנּ֣וּר אֶחָ֔ד וְהֵשִׁ֥יבוּ לַחְמְכֶ֖ם בַּמִּשְׁקָ֑ל וַאֲכַלְתֶּ֖ם וְלֹ֥א תִשְׂבָּֽעוּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16598,7 +16598,7 @@ And I will remember for them the covenant of the first ones [the tribes], whom I
 [https://torahapp.org/share/book/Leviticus/r/26:46](https://torahapp.org/share/book/Leviticus/r/26:46)
 
 
-אֵ֠לֶּה הַֽחֻקִּ֣ים וְהַמִּשְׁפָּטִים֮ וְהַתּוֹרֹת֒ אֲשֶׁר֙ נָתַ֣ן יְהֹוָ֔ה בֵּינ֕וֹ וּבֵ֖ין בְּנֵ֣י יִשְׂרָאֵ֑ל בְּהַ֥ר סִינַ֖י בְּיַד־מֹשֶֽׁה׃{פ}
+אֵ֠לֶּה הַֽחֻקִּ֣ים וְהַמִּשְׁפָּטִים֮ וְהַתּוֹרֹת֒ אֲשֶׁר֙ נָתַ֣ן יְהֹוָ֔ה בֵּינ֕וֹ וּבֵ֖ין בְּנֵ֣י יִשְׂרָאֵ֑ל בְּהַ֥ר סִינַ֖י בְּיַד־מֹשֶֽׁה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16761,7 +16761,7 @@ And if from sixty years and above: If a male, then the valuation shall be fiftee
 [https://torahapp.org/share/book/Leviticus/r/27:8](https://torahapp.org/share/book/Leviticus/r/27:8)
 
 
-וְאִם־מָ֥ךְ הוּא֙ מֵֽעֶרְכֶּ֔ךָ וְהֶֽעֱמִידוֹ֙ לִפְנֵ֣י הַכֹּהֵ֔ן וְהֶעֱרִ֥יךְ אֹת֖וֹ הַכֹּהֵ֑ן עַל־פִּ֗י אֲשֶׁ֤ר תַּשִּׂיג֙ יַ֣ד הַנֹּדֵ֔ר יַעֲרִיכֶ֖נּוּ הַכֹּהֵֽן׃{ס}
+וְאִם־מָ֥ךְ הוּא֙ מֵֽעֶרְכֶּ֔ךָ וְהֶֽעֱמִידוֹ֙ לִפְנֵ֣י הַכֹּהֵ֔ן וְהֶעֱרִ֥יךְ אֹת֖וֹ הַכֹּהֵ֑ן עַל־פִּ֗י אֲשֶׁ֤ר תַּשִּׂיג֙ יַ֣ד הַנֹּדֵ֔ר יַעֲרִיכֶ֖נּוּ הַכֹּהֵֽן׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16921,7 +16921,7 @@ And if the consecrator [himself] would redeem his house, then he shall add a fif
 [https://torahapp.org/share/book/Leviticus/r/27:16](https://torahapp.org/share/book/Leviticus/r/27:16)
 
 
-וְאִ֣ם**׀** מִשְּׂדֵ֣ה אֲחֻזָּת֗וֹ יַקְדִּ֥ישׁ אִישׁ֙ לַֽיהֹוָ֔ה וְהָיָ֥ה עֶרְכְּךָ֖ לְפִ֣י זַרְע֑וֹ זֶ֚רַע חֹ֣מֶר שְׂעֹרִ֔ים בַּחֲמִשִּׁ֖ים שֶׁ֥קֶל כָּֽסֶף׃
+וְאִ֣ם **׀** מִשְּׂדֵ֣ה אֲחֻזָּת֗וֹ יַקְדִּ֥ישׁ אִישׁ֙ לַֽיהֹוָ֔ה וְהָיָ֥ה עֶרְכְּךָ֖ לְפִ֣י זַרְע֑וֹ זֶ֚רַע חֹ֣מֶר שְׂעֹרִ֔ים בַּחֲמִשִּׁ֖ים שֶׁ֥קֶל כָּֽסֶף׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**

@@ -1610,7 +1610,7 @@ footnotes:
 footnotes:
 ¹ A1 declares to be a nazir, A2 hears A1 and says “so am I”, A3 hears A2 and says “so am I”, A4 hears A3 and says “so am I”.
 ² If the first went to an Elder who dissolved his vow, the others did refer to a non-existent vow; their vows are non-existent. Cf. Mishnah Nedarim 9:7.
-³ In general, if Ai had his vow dissolved, automatically all vows of persons Aj, j  i, are dissolved.
+³ In general, if Ai had his vow dissolved, automatically all vows of persons Aj, j > i, are dissolved.
 ⁴ Even though the initiative is his, it does not limit his power to dissolve his wife’s vows (cf. Nedarim Chapter 10).
 ⁵ Nobody can dissolve his own vow. If he could dissolve his wife’s vow, his own would be dissolved, as explained in the second sentence of this Mishnah.
 

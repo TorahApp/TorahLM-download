@@ -29,7 +29,7 @@ Version (En): The Way of The Baal Shem Tov. Adapted into English by Rabbi Amiram
 **צוואת הריב"ש ע"ה.** להיות תמים בעבודתו יתברך עבודה תמה ועיקר שלא לשכוח הדברים. ועיקר ללמוד בכל יום שיעור מוסר הן רב הן מעט.
 
 
-Rabbi Yisrael Baal Shem, peace be upon him, taught us to be wholehearted in our service of *HaShem*, blessed is He and to serve Him with simplicity.¹ Of primary importance is not to forget the Commandments we received directly from *HaShem*at *Chorev*² (*Aseret HaDvarim-עשרת הדברים*),³ and to study teachings of *Mussar*, that deal with developing good character traits and right conduct, on a daily basis, whether one studies a little or a lot.
+Rabbi Yisrael Baal Shem, peace be upon him, taught us to be wholehearted in our service of *HaShem*, blessed is He and to serve Him with simplicity.¹ Of primary importance is not to forget the Commandments we received directly from *HaShem* at *Chorev*² (*Aseret HaDvarim-עשרת הדברים*),³ and to study teachings of *Mussar*, that deal with developing good character traits and right conduct, on a daily basis, whether one studies a little or a lot.
 
 footnotes:
 ¹ Deuteronomy 18:13 and Rashi there.
@@ -45,7 +45,7 @@ footnotes:
 ולראות א"ע תמיד להדבק א"ע במדות טובות והנהגות ישרות ושלא יניח שום יום מעשיית מצוה הן קלה הן חמורה. וסימנך הוי זהיר במצוה קלה כבחמורה פירש זהיר מלשון והמשכילים יזהירו. ר"ל הנשמה תזהיר ותאיר ממצוה קלה כבחמורה כי רחמנא ליבא בעי:
 
 
-Make sure to always adhere to good character traits and right conduct and do not let a day go by without doing a *mitzvah*-commandment, be it a minor *mitzvah* or a major one. The mnemonic by which to remember this is the verse,⁴ “Be as radiant-*Zahir*-*זהיר* from a minor *mitzvah* as from a major one.” The word *Zahir*-*זהיר,*which is usually translated as “careful,” is related, in its root, to the terminology of the verse,⁵ “And they that are wise will be radiant-*Yazhiru*-*יזהירו*as the radiance-*Zohar-זהר*of the firmament.” This is to say that the soul should be as radiant and illuminated by the performance of a minor *mitzvah* as from a major one, for “the Merciful One desires the heart.”⁶
+Make sure to always adhere to good character traits and right conduct and do not let a day go by without doing a *mitzvah*-commandment, be it a minor *mitzvah* or a major one. The mnemonic by which to remember this is the verse,⁴ “Be as radiant-*Zahir*-*זהיר* from a minor *mitzvah* as from a major one.” The word *Zahir*-*זהיר,* which is usually translated as “careful,” is related, in its root, to the terminology of the verse,⁵ “And they that are wise will be radiant-*Yazhiru*-*יזהירו* as the radiance-*Zohar-זהר* of the firmament.” This is to say that the soul should be as radiant and illuminated by the performance of a minor *mitzvah* as from a major one, for “the Merciful One desires the heart.”⁶
 
 footnotes:
 ⁴ Mishnah Avot 2:1
@@ -95,7 +95,7 @@ footnotes:
 וכל האדם צריך לעבוד השי"ת בכל כחו שהכל הוא צורך מפני שהשי"ת רוצה שיעבדו אותו בכל האופנים.
 
 
-Every person must serve *HaShem*, blessed is He, with all his strength and all his aspects. For, *HaShem*desires that we serve Him with all aspects of our being, in every manner, for it all has profound purpose.
+Every person must serve *HaShem*, blessed is He, with all his strength and all his aspects. For, *HaShem* desires that we serve Him with all aspects of our being, in every manner, for it all has profound purpose.
 
 
 ###### Tzava'at HaRivash 3:2
@@ -387,7 +387,7 @@ footnotes:
 זאת ועוד שנית ליזהר בטבילה בכל עת ולכוון במקוה הכוונה השייכה למקוה.
 
 
-Secondly, but of equal importance, be careful to immerse in the *Mikvah*(ritual pool) regularly, and to have the intentions that relate to ritual immersion in mind.
+Secondly, but of equal importance, be careful to immerse in the *Mikvah* (ritual pool) regularly, and to have the intentions that relate to ritual immersion in mind.
 
 
 ###### Tzava'at HaRivash 15:3
@@ -465,7 +465,7 @@ The Baal Shem Tov, of blessed memory, was extremely careful in this, to such an 
 **לא להניח שום יום** בלא מצוה הן קלה הן חמורה כמו שאמרו רז"ל הוי זהיר במצוה קלה כבחמורה. זהיר מלשון והמשכילים יזהירו וכו' דהיינו שהנשמ' תאיר ותזהיר ממצוה קלה כבחמורה כי רחמנ' ליבא בעי.
 
 
-Do not let a day to pass without fulfilling a *Mitzvah*-commandment, whether it is a minor *mitzvah* or a major one, like our sages, of blessed memory, stated,²⁷ “Be as radiant-*Zahir*-*זהיר* with a minor *mitzvah* as with a major one.” Though the word *Zahir*-*זהיר*is usually translated as “careful,” it is of the same root, as in the verse,²⁸ “And they that are wise will be radiant-*Yazhiru*-*יזהירו*like the Zohar*-זהר*-radiance of the firmament.” In other words, the soul should be as radiant and illuminated from the performance of a minor *mitzvah* as a major one, for “the Merciful One seeks the heart.”²⁹
+Do not let a day to pass without fulfilling a *Mitzvah*-commandment, whether it is a minor *mitzvah* or a major one, like our sages, of blessed memory, stated,²⁷ “Be as radiant-*Zahir*-*זהיר* with a minor *mitzvah* as with a major one.” Though the word *Zahir*-*זהיר* is usually translated as “careful,” it is of the same root, as in the verse,²⁸ “And they that are wise will be radiant-*Yazhiru*-*יזהירו* like the Zohar*-זהר*-radiance of the firmament.” In other words, the soul should be as radiant and illuminated from the performance of a minor *mitzvah* as a major one, for “the Merciful One seeks the heart.”²⁹
 
 footnotes:
 ²⁷ Mishnah Avot 2:1
@@ -529,7 +529,7 @@ footnotes:
 **לשמור שבת כהלכתו** בכל דקדוקי' ופרטי' וסימנך תשב אנוש עד דכא. תשב אותיות שבת אנוש היינו אפילו עובד ע"ז כדור אנוש.
 
 
-Keep the Shabbat strictly, according to the *Halachah*,³⁶ with all its details and specifics. The mnemonic by which to remember this, is the verse,³⁷ “You turn back-*Tashev*-*תשב*man-*Enosh*-*אנוש* into pulp.” The word “You turn back-*Tashev*-*תשב*” consists of the same letters as, “Shabbat-*שבת*.” The word used for man here is, “*Enosh*-*אנוש*” indicating that, “Even if he is an idolater, like the generation of *Enosh,*he will be forgiven.”³⁸
+Keep the Shabbat strictly, according to the *Halachah*,³⁶ with all its details and specifics. The mnemonic by which to remember this, is the verse,³⁷ “You turn back-*Tashev*-*תשב* man-*Enosh*-*אנוש* into pulp.” The word “You turn back-*Tashev*-*תשב*” consists of the same letters as, “Shabbat-*שבת*.” The word used for man here is, “*Enosh*-*אנוש*” indicating that, “Even if he is an idolater, like the generation of *Enosh,* he will be forgiven.”³⁸
 
 footnotes:
 ³⁶ Torah law
@@ -834,7 +834,7 @@ footnotes:
 **צריך לילך ממדריגה למדריגה בתפלה** שלא יפסיד כל כחו בתחלת התפלה רק יתחיל במתון ובאמצע התפלה ידבק בדביקות גדול אז יהי' יכול לומר אפילו במרוצה התיבות של התפלה.
 
 
-It is important to gradually ascend from level to level in prayer,⁵³ so that all your strength is not exhausted at the beginning of your prayers. Rather, begin with moderation, and then, in the middle of your prayers, bond yourself with great adhesion to *HaShem*through the words of prayer. You will then even be able to say the words of prayer quickly, without breaking your bond.
+It is important to gradually ascend from level to level in prayer,⁵³ so that all your strength is not exhausted at the beginning of your prayers. Rather, begin with moderation, and then, in the middle of your prayers, bond yourself with great adhesion to *HaShem* through the words of prayer. You will then even be able to say the words of prayer quickly, without breaking your bond.
 
 footnotes:
 ⁵³ See Kuntres Inyan Tefilah by Rabbi DovBer of Lubavitch, translated as Praying with Passion.
@@ -923,7 +923,7 @@ At times a person is able to pray very quickly because his heart is burning with
 בתפלה בלחש כשהוא מדבק עצמו למעלה אז זוכה ומעלין אותו יותר למעלה באותה תפלה כמ"ש רז"ל הבא לטהר מסייעין אותו וע"י התפלה זו זוכה שידבק במחשבתו למעלה. ומכח זה יוכל לבא עוד למדריגה יותר גדולה אפילו שלא בשעת התפלה שיהא דבוק למעלה:
 
 
-If a person bonds himself to *HaShem*above during the silent prayer,⁵⁷ he could then merit to be elevated even higher during that prayer, as our sages, of blessed memory, taught,⁵⁸ “One who comes to purify himself is granted assistance.” Thus, through the strength of this prayer, in which he merits to attain adhesion of thought to *HaShem* above, he can merit to attain an even greater level, which is to be in a state of adhesion-*Dveikut*to *HaShem*above, even while not engaged in prayer.
+If a person bonds himself to *HaShem* above during the silent prayer,⁵⁷ he could then merit to be elevated even higher during that prayer, as our sages, of blessed memory, taught,⁵⁸ “One who comes to purify himself is granted assistance.” Thus, through the strength of this prayer, in which he merits to attain adhesion of thought to *HaShem* above, he can merit to attain an even greater level, which is to be in a state of adhesion-*Dveikut* to *HaShem* above, even while not engaged in prayer.
 
 footnotes:
 ⁵⁷ The Shemonah Esreh silent prayer also called the Amidah-standing prayer.
@@ -941,7 +941,7 @@ footnotes:
 **לא יאמר הרבה תהלים קודם התפלה** שלא יחליש גופו ולא יוכל אח"כ לומר העיקר ר"ל חובת היום דהיינו זמירות וק"ש ותפלה בדביקות גדול מחמת שהפסיד כחו קודם התפלה בשאר דברים. רק תחלה יאמר העיקר בדביקות אם יתן לו השי"ת עוד כח יאמר תהלים ושיר השירים בדביקות.
 
 
-Before praying, do not recite many Psalms with great adhesion to *HaShem*, because by doing so you weaken your body and will thus be unable to recite the essential, obligatory prayers of the day with great adhesion, namely, the verses of song, the *Shema* and the *Amidah*prayer. By doing so, you would be exhausting your strength with other things before beginning the prayers. Instead, first recite the primary prayers with adhesion-*Dveikut* to *HaShem* and then, if *HaShem*, blessed is He, grants you additional strength, recite Psalms and the Song of Songs with adhesion to Him afterwards.
+Before praying, do not recite many Psalms with great adhesion to *HaShem*, because by doing so you weaken your body and will thus be unable to recite the essential, obligatory prayers of the day with great adhesion, namely, the verses of song, the *Shema* and the *Amidah* prayer. By doing so, you would be exhausting your strength with other things before beginning the prayers. Instead, first recite the primary prayers with adhesion-*Dveikut* to *HaShem* and then, if *HaShem*, blessed is He, grants you additional strength, recite Psalms and the Song of Songs with adhesion to Him afterwards.
 
 
 
@@ -1015,7 +1015,7 @@ footnotes:
 **יחשוב קודם התפלה** שהוא מוכן למות באותה התפלה מחמת הכוונה. ויש מכוונים כ"כ עד שפעמים בטבע הי' יכול למות בב' או בג' תיבות שאומר לפניו יתברך.
 
 
-Before praying, think to yourself that you are prepared to die during prayer due to the intense adhesion of your mind to *HaShem*.⁶² There are those who pray with such great intention that, at times, according to the natural order, they could have died just by saying two or three words in *HaShem’s*presence, blessed is He.
+Before praying, think to yourself that you are prepared to die during prayer due to the intense adhesion of your mind to *HaShem*.⁶² There are those who pray with such great intention that, at times, according to the natural order, they could have died just by saying two or three words in *HaShem’s* presence, blessed is He.
 
 footnotes:
 ⁶² See Shaarei Orah of Rabbi Yosef Gikatilla, Chapter 1.
@@ -1316,7 +1316,7 @@ footnotes:
 ואפי' נכשל בעבירה לא ירבה בעצבות שיבוטל העבודה. רק שיעצב על העבירה ויחזור לשמוח בהבורא ית' כיון שהוא מתחרט בחרטה גמורה ובדעתו שלא ישוב לכסלתו בשום פעם.
 
 
-Even if you actually did stumble and sin, God forbid, do not be overly depressed over it, thereby tearing down everything you have accomplished and giving up on yourself, because this causes you to refrain from progressing in your service of *HaShem,*blessed is He. Instead, be upset and ashamed about the sin before the Creator, beg Him to remove your wickedness, resolve never to revert to this foolishness again and return to rejoicing in *HaShem,* the Creator, blessed is He.
+Even if you actually did stumble and sin, God forbid, do not be overly depressed over it, thereby tearing down everything you have accomplished and giving up on yourself, because this causes you to refrain from progressing in your service of *HaShem,* blessed is He. Instead, be upset and ashamed about the sin before the Creator, beg Him to remove your wickedness, resolve never to revert to this foolishness again and return to rejoicing in *HaShem,* the Creator, blessed is He.
 
 
 ###### Tzava'at HaRivash 46:3
@@ -1327,7 +1327,7 @@ Even if you actually did stumble and sin, God forbid, do not be overly depressed
 ואפילו כשיודע בודאי שאינו יוצא בדבר אחד מחמת מניעות הרבה לא יהי' עצב ויחשוב שהבורא ית' בוחן לבות וכליות שהוא יודע שרצונו לעשות מן המובחר רק שאינו יכול. ויחזק עצמו לשמוח בהבורא ית'.
 
 
-Even if you know, for certain, that you did not fulfill your obligation in a given matter, due to numerous obstacles, do not be depressed. Consider that *HaShem,*the Creator, blessed is He, “Examines the heart and innards”⁷⁸ and that He knows that you wanted to do your best but were unable. You should thus strengthen yourself and rejoice in the Creator, blessed is He.
+Even if you know, for certain, that you did not fulfill your obligation in a given matter, due to numerous obstacles, do not be depressed. Consider that *HaShem,* the Creator, blessed is He, “Examines the heart and innards”⁷⁸ and that He knows that you wanted to do your best but were unable. You should thus strengthen yourself and rejoice in the Creator, blessed is He.
 
 footnotes:
 ⁷⁸ Psalms 7:10
@@ -1341,7 +1341,7 @@ footnotes:
 וכמ"ש עת לעשות לד' הפרו תורתך שפעמים יש מצוה שיש בה קצת נדנוד עבירה אל ישגיח על היצה"ר שרוצה לבטלו מלעשות המצוה ויאמר ליצר הלא אין כוונתי באותה המצוה רק אני רוצה לעשות נחת רוח להבורא ית' במצוה זו ובזה יסתלק היצה"ר ממנו בעז"ה אבל מ"מ צריך להבחין בשכלו אם יעשה המצוה הזאת אם לא.
 
 
-The verse states,⁷⁹ “It is a time to do for *HaShem*, they have abrogated Your Torah.” It is explained⁸⁰ that there are times in which the fulfillment of a *mitzvah* may contain an admixture of sin, but that, nevertheless, one must pay no heed to the evil inclination who wishes to prevent him from fulfilling it. Under such circumstances, tell the evil inclination: “In fulfilling this commandment, my intention was certainly not to anger the Creator, blessed is He, nor was it for my own honor. Had I known that the Creator does not desire that I do this, I would certainly not have done it. My only desire is to give satisfaction of spirit to *HaShem*, the Creator, blessed is He, through the fulfillment of this *mitzvah*.” With this, the evil inclination will withdraw from you, with *HaShem’s*help. Nonetheless, before doing something, use your intellect to discern whether or not you should do it.
+The verse states,⁷⁹ “It is a time to do for *HaShem*, they have abrogated Your Torah.” It is explained⁸⁰ that there are times in which the fulfillment of a *mitzvah* may contain an admixture of sin, but that, nevertheless, one must pay no heed to the evil inclination who wishes to prevent him from fulfilling it. Under such circumstances, tell the evil inclination: “In fulfilling this commandment, my intention was certainly not to anger the Creator, blessed is He, nor was it for my own honor. Had I known that the Creator does not desire that I do this, I would certainly not have done it. My only desire is to give satisfaction of spirit to *HaShem*, the Creator, blessed is He, through the fulfillment of this *mitzvah*.” With this, the evil inclination will withdraw from you, with *HaShem’s* help. Nonetheless, before doing something, use your intellect to discern whether or not you should do it.
 
 footnotes:
 ⁷⁹ Psalms 119:126
@@ -1632,7 +1632,7 @@ footnotes:
 לפעמים כשהאדם דבוק בעולם העליון בבורא יתברך צריך לשמור עצמו שלא יעשה שום תנועה אפילו בגופו שלא יבטל הדביקות שלו.
 
 
-At times, when a person is in a state of adhesion (*Dveikut*) to the Upper World, to the Creator, blessed is He, he must guard himself from making any movement at all, even the slightest movement of his body, so as not to cause his bond to *HaShem*to cease.
+At times, when a person is in a state of adhesion (*Dveikut*) to the Upper World, to the Creator, blessed is He, he must guard himself from making any movement at all, even the slightest movement of his body, so as not to cause his bond to *HaShem* to cease.
 
 
 
@@ -1646,7 +1646,7 @@ At times, when a person is in a state of adhesion (*Dveikut*) to the Upper World
 וא"א להתפלל בכונה כי אם על ידי חיזוק. וצריך לבקש מהשי"ת סיוע ועזר.
 
 
-It is impossible to pray with great intention except by being strengthened. Therefore, before prayer, one must request help and assistance from *HaShem,*blessed is He.
+It is impossible to pray with great intention except by being strengthened. Therefore, before prayer, one must request help and assistance from *HaShem,* blessed is He.
 
 
 
@@ -1702,7 +1702,7 @@ On the other hand, “If I am for myself,” in other words, “If I consider my
 **כשרוצה להיות בהתבודדות**. צריך להיות עמו עוד חבר אחד אבל אדם אחד לבד הוא בסכנה אלא יהיו שנים בחדר אחד וכ"א יתבודד בעצמו עם הבורא ית'.
 
 
-If you wish to seclude (*Hitbodedut*) yourself with *HaShem,*you should have a friend with you. However, secluding yourself alone is dangerous. Rather, two people should be present in a single room, each one secluding himself with the Creator, blessed is He.
+If you wish to seclude (*Hitbodedut*) yourself with *HaShem,* you should have a friend with you. However, secluding yourself alone is dangerous. Rather, two people should be present in a single room, each one secluding himself with the Creator, blessed is He.
 
 
 ###### Tzava'at HaRivash 63:2
@@ -1763,7 +1763,7 @@ Hide your deeds so that it will not appear to others that you are acting in a wa
 מתחלה כשרוצה להתפלל יהי' ביראה שהוא השער לכנוס לפניו ית' ויאמר בלבו למי אני רוצה לדבק א"ע להבורא בדיבורו כל העולמות ומהווה אותם ומקיים אותם. ויתבונן בגדלותו וברוממותו ואח"כ יכול להיות בעולמות העליונים:
 
 
-Initially, when you want to pray, it should be with fear, for this the entrance gate to *HaShem’s*presence, blessed is He. Say in your heart, “Who do I wish to bond to? To the One who creates all worlds out of nothing with His speech, who brings them into being and sustains them.” Contemplate His greatness and exaltedness and then you will be able to enter the Upper Worlds.¹⁰⁰
+Initially, when you want to pray, it should be with fear, for this the entrance gate to *HaShem’s* presence, blessed is He. Say in your heart, “Who do I wish to bond to? To the One who creates all worlds out of nothing with His speech, who brings them into being and sustains them.” Contemplate His greatness and exaltedness and then you will be able to enter the Upper Worlds.¹⁰⁰
 
 footnotes:
 ¹⁰⁰ Mishneh Torah, Hilchot Yesodei HaTorah 2:1-2 & 4:12; Talmud Bavli Brachot 28b; Shulchan Aruch, Orach Chayim 98:1
@@ -1840,7 +1840,7 @@ If you are in a diminished state of consciousness (*Katnut*) but are nonetheless
 הדביקות הוא כשאומר תיבה הוא מאריך באותה תיבה הרבה שמחמת דביקות אינו רוצה לפרוד עצמו מהתיבה ולכך מאריך באותה תיבה:
 
 
-When in a state of adhesion-*Dveikut*to *HaShem,* every word of prayer you say can become very elongated, because you are so bonded to it that you do not want to pull yourself away from it. It thus becomes elongated.¹⁰⁴
+When in a state of adhesion-*Dveikut* to *HaShem,* every word of prayer you say can become very elongated, because you are so bonded to it that you do not want to pull yourself away from it. It thus becomes elongated.¹⁰⁴
 
 footnotes:
 ¹⁰⁴ This does not necessarily mean elongation the words in speech alone, but in thought and all of one’s faculties.  In other words, this is adhesion to the great illumination of the intent contained in the words and letters of the prayer, which act as vessels for the light.  For example, our sages, of blessed memory stated, (Brachot 13b), “Whosoever lengthens the word “One-Echad-אחד” (of the Shema recital), his days and years will be extended,” referring to the contemplation and adhesion to the unity of HaShem in the heavens, the earth and the four directions of the world.
@@ -1996,10 +1996,10 @@ footnotes:
 [https://torahapp.org/share/book/Tzava%27at%20HaRivash/r/75:1](https://torahapp.org/share/book/Tzava%27at%20HaRivash/r/75:1)
 
 
-**ריב"ש ע"ה אמר**צוהר תעשה לתיבה שתהא התיבה מצהיר עכ"ד.
+**ריב"ש ע"ה אמר** צוהר תעשה לתיבה שתהא התיבה מצהיר עכ"ד.
 
 
-Rabbi Yisrael Baal Shem Tov said: The verse states,¹¹⁵ “Make a light (*Tzohar-צהר*) for the ark (*Teivah-תיבה*).” That is, the word-*Teivah*-*תיבה*that you speak, should illuminate-*Matzhir*-*מצהיר*all things.¹¹⁶
+Rabbi Yisrael Baal Shem Tov said: The verse states,¹¹⁵ “Make a light (*Tzohar-צהר*) for the ark (*Teivah-תיבה*).” That is, the word-*Teivah*-*תיבה* that you speak, should illuminate-*Matzhir*-*מצהיר* all things.¹¹⁶
 
 footnotes:
 ¹¹⁵ Genesis 6:16
@@ -2256,7 +2256,7 @@ footnotes:
 **ויחשוב שהכל בין עולם הגלגלים בין עולם המלאכים ועולם הכסא הכל כאין נגדו ית'** שכולם הם בתוך החלל צימצום אורו שצימצם עצמו והכל נעשה בדיבור אחד וא"כ למה לו למשוך אחר שום תאוה שיש באותן העולמות שהכל אינו רק דיבור אחד ממנו ית' ומוטב לדבק עצמו למעלה בהעולמות בבורא יתברך שהוא העיקר ולא לדבק בטפל.
 
 
-Contemplate that everything is as nothing before *HaShem*, blessed is He, whether it is the world of the Celestial Spheres (*Galgalim*), the world of the angelic beings or the world of the Throne of Glory. All are as nothing before *HaShem*, blessed is He, for all are in the empty space where His light is constricted, in that He constricted (*Tzimtzum*) the revelation of Himself, and all were created with a single utterance.¹³⁸ This being so, why pursue any of the lusts of these worlds, since they all are merely one utterance of *HaShem*, blessed is He. Better to bond yourself to *HaShem,*the Creator, blessed is He, who is higher than all the worlds. His existence is essential, so why cleave to the nonessential?
+Contemplate that everything is as nothing before *HaShem*, blessed is He, whether it is the world of the Celestial Spheres (*Galgalim*), the world of the angelic beings or the world of the Throne of Glory. All are as nothing before *HaShem*, blessed is He, for all are in the empty space where His light is constricted, in that He constricted (*Tzimtzum*) the revelation of Himself, and all were created with a single utterance.¹³⁸ This being so, why pursue any of the lusts of these worlds, since they all are merely one utterance of *HaShem*, blessed is He. Better to bond yourself to *HaShem,* the Creator, blessed is He, who is higher than all the worlds. His existence is essential, so why cleave to the nonessential?
 
 footnotes:
 ¹³⁸ The first utterance of creation, “In the beginning God created the heavens and the earth,” is a general utterance that contained all of existence as one undifferentiated whole.
@@ -2270,7 +2270,7 @@ footnotes:
 וזה כוונת הזוהר זכאין אינון צדיקיא דידעין לשוואה רעותהן לעילא לגבי מלכא עילאה ולאו לגבי עלמא דא ובסופא בטילא דיליה שסוף כל העולמות לחריב ויחשוב תמיד וידבק עצמו בבורא יתברך באהבה גמורה שהוא טוב יותר מכל דבר שבעולם שכל דבר טוב שבעולם הכל מושרש בו יתברך:
 
 
-This is the meaning of the statement in Zohar,¹³⁹ “Happy are the righteous-*Tzaddikim* who know to attach the desire of their hearts to the Supernal and Holy King. For, all the desires of their hearts are not for matters of this world and its vain lusts,” because, ultimately, all the worlds will be destroyed.¹⁴⁰ Therefore, always have it in mind to bond to *HaShem,*the Creator, blessed is He, with absolute and total love. Love Him more than anything in the world,¹⁴¹ because any good thing that exists in the world is all rooted in Him, blessed is He.
+This is the meaning of the statement in Zohar,¹³⁹ “Happy are the righteous-*Tzaddikim* who know to attach the desire of their hearts to the Supernal and Holy King. For, all the desires of their hearts are not for matters of this world and its vain lusts,” because, ultimately, all the worlds will be destroyed.¹⁴⁰ Therefore, always have it in mind to bond to *HaShem,* the Creator, blessed is He, with absolute and total love. Love Him more than anything in the world,¹⁴¹ because any good thing that exists in the world is all rooted in Him, blessed is He.
 
 footnotes:
 ¹³⁹ Zohar Vol. 2, 134b
@@ -2360,7 +2360,7 @@ If, at first, you are unable to pray to *HaShem* with fervor (*Hitlahavut*), beg
 דיש ז' מחשבות ולא יותר וזהו ז' ימי הבנין ובכל אחת יש ערב ובוקר, ערב לשון תערובות שחשב מחשבה חיצונה, ובוקר לשון בקרת שמבקר את השי"ת.
 
 
-For, there are seven general categories of thought, and no more, corresponding to the seven days of creation, each of which possess the aspects of evening (*Erev-ערב*) and morning (*Boker-בקר*).¹⁴⁶ The term evening-*Erev*-*ערב* shares the same root as admixtures-*Ta’aruvot*-*תערובות*, in that there is an admixture of foreign thoughts in your mind. The term morning-*Boker*-*בקר*shares the same root as visiting-*Bikur*-*ביקור*, in that you are visiting and seeking *HaShem*, blessed is He.
+For, there are seven general categories of thought, and no more, corresponding to the seven days of creation, each of which possess the aspects of evening (*Erev-ערב*) and morning (*Boker-בקר*).¹⁴⁶ The term evening-*Erev*-*ערב* shares the same root as admixtures-*Ta’aruvot*-*תערובות*, in that there is an admixture of foreign thoughts in your mind. The term morning-*Boker*-*בקר* shares the same root as visiting-*Bikur*-*ביקור*, in that you are visiting and seeking *HaShem*, blessed is He.
 
 footnotes:
 ¹⁴⁶ Genesis 1; Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Volume 2, pg. 320 and on, and the notes there.
@@ -2483,7 +2483,7 @@ Likewise, in the matter of glorification (*Hitpa’arut*), if people honor and g
 **צריך לרחם על השכינה שמדבר דיבורים** ופורט אותם מהשי"ת דהטבעיות כשמדבר שתפול עליו יראה דהא עולם הדיבור הוא עולם היראה אמנם כשמדבר באהבה ויראה תפול עליו יראה כשילך להלאה יבא להתלהבות גדול ע"כ:
 
 
-Have compassion for the Divine Presence (*Shechinah*) and do not speak words that are disconnected from *HaShem,*blessed is He. The natural outcome of speaking in the presence of *HaShem*is that the fear of *HaShem*will fall upon you, for the world of speech is the world of fear of *HaShem*. Thus, if you speak before Him with love and fear, you will be overcome by fear, but if you continue in this way, you will come to an arousal of great fervor (*Hitlahavut*) thereby.
+Have compassion for the Divine Presence (*Shechinah*) and do not speak words that are disconnected from *HaShem,* blessed is He. The natural outcome of speaking in the presence of *HaShem* is that the fear of *HaShem* will fall upon you, for the world of speech is the world of fear of *HaShem*. Thus, if you speak before Him with love and fear, you will be overcome by fear, but if you continue in this way, you will come to an arousal of great fervor (*Hitlahavut*) thereby.
 
 
 
@@ -2581,7 +2581,7 @@ footnotes:
 לפי זה אם ניתן כח מעיקרא בקליפה ואח"כ נולד לו בן אזי הזה הבן כמו הענפים הנ"ל שעיקר הכח הוא בהם והבן הוא כמו יתרון וזהו והניחו יתרם לעולליהם.
 
 
-Accordingly, if during conception, one’s main strength is invested in the external husks of *Kelipah*, and a child is subsequently born of this, then the external husks are likened to the first child, so to speak, and the child that is born is secondary to them and derives its vitality from them. In other words, by doing so, you invest your primary strength into the external husks, whereas the child that is born is merely additional-*Yitron*-*יתרון*to it. This, then, explains the continuation of the verse, “and bequeath the leftover-*Yitron*-*יתרון* to their babies.”
+Accordingly, if during conception, one’s main strength is invested in the external husks of *Kelipah*, and a child is subsequently born of this, then the external husks are likened to the first child, so to speak, and the child that is born is secondary to them and derives its vitality from them. In other words, by doing so, you invest your primary strength into the external husks, whereas the child that is born is merely additional-*Yitron*-*יתרון* to it. This, then, explains the continuation of the verse, “and bequeath the leftover-*Yitron*-*יתרון* to their babies.”
 
 
 ###### Tzava'at HaRivash 90:5
@@ -2592,7 +2592,7 @@ Accordingly, if during conception, one’s main strength is invested in the exte
 אלא כך יש להתנהג בהסתכלות. אם הסתכל בפתע פתאום על אשה יפה. יחשוב במחשבתו מאין לה זה היופי הלא אם היתה מתה לא הי' לה זה הפנים א"כ מנין לה זה היופי ע"כ זה בא לה מכח אלוקי המתפשט בה הוא נתן לה כח היופי והאדמימות נמצא שורש היופי הוא כח אלוקי ולמה לי למשוך אחר החלק טוב לי להתדבק בשרשא ועקרא דכל עלמין ששם כל היפויין.
 
 
-Instead, the following is how you should conduct your faculty of sight: If you inadvertently see a beautiful woman, contemplate to yourself, “Where does her beauty come from? If she were a corpse, her face would not be beautiful, but the opposite. This being the case, her beauty is not her own, but rather, what gives her beauty of form and complexion, is the Godly vitality that enlivens her. Clearly, the root of her beauty is the Godly vitality. Why then should I be drawn after that which is secondary? Better to adhere to the root and source of all worlds, that is, He who is the source of all beauty and from Whom all beauty is found, *HaShem,*blessed is He.”
+Instead, the following is how you should conduct your faculty of sight: If you inadvertently see a beautiful woman, contemplate to yourself, “Where does her beauty come from? If she were a corpse, her face would not be beautiful, but the opposite. This being the case, her beauty is not her own, but rather, what gives her beauty of form and complexion, is the Godly vitality that enlivens her. Clearly, the root of her beauty is the Godly vitality. Why then should I be drawn after that which is secondary? Better to adhere to the root and source of all worlds, that is, He who is the source of all beauty and from Whom all beauty is found, *HaShem,* blessed is He.”
 
 
 ###### Tzava'at HaRivash 90:6
@@ -2773,7 +2773,7 @@ footnotes:
 וכשאומר לב"א יקשור עצמו במחשבה תחילה בבורא ית' ונשמת חבירו ג"כ בבורא מקושרת שכל אדם אינו חי רק משפעתו הנשפע בכל הבריות.
 
 
-When you speak *HaShem’s* Torah to others, begin by connecting yourself, in thought, to *HaShem,*blessed is He, and realize that, like you, the soul of your friend is also connected to *HaShem*. For, every person only lives from *HaShem’s* influence of lifeforce, the lifeforce in all creatures.
+When you speak *HaShem’s* Torah to others, begin by connecting yourself, in thought, to *HaShem,* blessed is He, and realize that, like you, the soul of your friend is also connected to *HaShem*. For, every person only lives from *HaShem’s* influence of lifeforce, the lifeforce in all creatures.
 
 
 ###### Tzava'at HaRivash 93:2
@@ -2784,7 +2784,7 @@ When you speak *HaShem’s* Torah to others, begin by connecting yourself, in th
 ויחשוב שאין אומר אלו הדברים רק לפני הבורא ית' לעשות לו נחת רוח ואין אני מדבר זה לפני חבירי שמה לי נ"מ בשבחו או בגנותו:
 
 
-In your mind, consider yourself to be speaking in *HaShem’s*presence only, blessed is He, to give Him satisfaction of spirit, and think to yourself, “I am not saying these words to impress my fellow, for what difference would his praise or ridicule make to me?”
+In your mind, consider yourself to be speaking in *HaShem’s* presence only, blessed is He, to give Him satisfaction of spirit, and think to yourself, “I am not saying these words to impress my fellow, for what difference would his praise or ridicule make to me?”
 
 
 
@@ -2798,7 +2798,7 @@ In your mind, consider yourself to be speaking in *HaShem’s*presence only, ble
 **בכל דרכיך דעהו. זהו כלל גדול.** דעהו לשון חיבור ההי' בוי"ו בכל מעשיו אפילו בדברים גשמיים שעושה.
 
 
-“In all your ways, know Him-*Da’ehu-דעהו.*” This is a very great principle. The word *Da’ehu-דעהו*, means bonding-*דע* the second *Hey-ה* of *HaShem’s*name- *יהו"ה*to the *Vav*-*ו*of His name, in all your actions, even physical actions. That is, bonding the Holy One, blessed is He (*ו*) and His Divine presence-*Shechinah* (*ה*) in everything you do.
+“In all your ways, know Him-*Da’ehu-דעהו.*” This is a very great principle. The word *Da’ehu-דעהו*, means bonding-*דע* the second *Hey-ה* of *HaShem’s* name- *יהו"ה* to the *Vav*-*ו* of His name, in all your actions, even physical actions. That is, bonding the Holy One, blessed is He (*ו*) and His Divine presence-*Shechinah* (*ה*) in everything you do.
 
 
 
@@ -2812,7 +2812,7 @@ In your mind, consider yourself to be speaking in *HaShem’s*presence only, ble
 צריך שתהי' עבודתו לצורך גבוה לבד ולא כוונת ד"א אפילו המעט מן המעט לא תהי' לכוונת עצמו רק לש"ש:
 
 
-Another important principle: Your service of *HaShem*should be only for the sake of *HaShem*above and not for any other reason whatsoever, such as self-interest. Even the tiniest bit should not be for self-interest, but only for the sake of Heaven.
+Another important principle: Your service of *HaShem* should be only for the sake of *HaShem* above and not for any other reason whatsoever, such as self-interest. Even the tiniest bit should not be for self-interest, but only for the sake of Heaven.
 
 
 
@@ -2896,7 +2896,7 @@ footnotes:
 **כל חכם יעשה בדעת** פירוש מי שהוא חכם יעשה אפי' משא ומתן שלו בדעת. וכסיל אפילו כשהוא פרנס או ראש אולת הוא.
 
 
-It states,¹⁷³ “Every clever person acts with knowledge, but the fool broadcasts (*Yifros*-*יפרוש*) his foolishness.” The explanation is that a wise person even conducts his mundane affairs, such as business transactions, with knowledge-*Da’at*. The term knowledge-*Da’at*-*דעת* refers to adhesion to *HaShem*, blessed is He, as it states,¹⁷⁴ “and Adam knew-*Yada*-*ידע* Eve.” It also states,¹⁷⁵ “Know-*Da*-*דע*the God of your father, and serve Him with a complete heart,” meaning, cleave to the God of your father always, in all your deeds. The fool, however, conducts himself foolishly, so that even if he separates himself-*Parush*-*פרוש* from matters of this world, by praying and studying Torah constantly, he remains a fool. For, he studies and prays without adhesion (*Dveikut*) to *HaShem*, the Creator, blessed is He, but only for his self-aggrandizement, so that he should be called rabbi. He thus remains a fool.
+It states,¹⁷³ “Every clever person acts with knowledge, but the fool broadcasts (*Yifros*-*יפרוש*) his foolishness.” The explanation is that a wise person even conducts his mundane affairs, such as business transactions, with knowledge-*Da’at*. The term knowledge-*Da’at*-*דעת* refers to adhesion to *HaShem*, blessed is He, as it states,¹⁷⁴ “and Adam knew-*Yada*-*ידע* Eve.” It also states,¹⁷⁵ “Know-*Da*-*דע* the God of your father, and serve Him with a complete heart,” meaning, cleave to the God of your father always, in all your deeds. The fool, however, conducts himself foolishly, so that even if he separates himself-*Parush*-*פרוש* from matters of this world, by praying and studying Torah constantly, he remains a fool. For, he studies and prays without adhesion (*Dveikut*) to *HaShem*, the Creator, blessed is He, but only for his self-aggrandizement, so that he should be called rabbi. He thus remains a fool.
 
 footnotes:
 ¹⁷³ Proverbs 13:16
@@ -2985,7 +2985,7 @@ Consider yourself as an instrument in the hand of *HaShem.* For example, the cra
 כך הוא יעשה וכל אבריו הם רק כלים שהוא צריך לאכול ואי אפשר כי אם על ידי אבריו ולא יאכל לשם תאותו ולא יאהב שום דבר רק ה' ומצוותיו.
 
 
-This being the case, consider all your limbs and organs to be instruments in the service of *HaShem,*blessed is He. For example, to serve *HaShem* you need to eat, which is only possible through the medium of the organs of your digestive system. However, eat to serve *HaShem*with a healthy body, rather than to satisfy your lust. Instead, love nothing but *HaShem*, blessed is He, and His *mitzvot,* and all your actions will be for His sake only.
+This being the case, consider all your limbs and organs to be instruments in the service of *HaShem,* blessed is He. For example, to serve *HaShem* you need to eat, which is only possible through the medium of the organs of your digestive system. However, eat to serve *HaShem* with a healthy body, rather than to satisfy your lust. Instead, love nothing but *HaShem*, blessed is He, and His *mitzvot,* and all your actions will be for His sake only.
 
 
 ###### Tzava'at HaRivash 101:5
@@ -2996,7 +2996,7 @@ This being the case, consider all your limbs and organs to be instruments in the
 וכך צריך הזיווג לקיום הדור ואי אפשר כי אם על ידי זיווג זכר ונקבה. ועכשיו שהוא והיא רק ככלים לא יזווג לשם תאותו ולא יאהב שום דבר רק ה' ומצותיו. ויאהוב את אשתו כמו שאוהב את התפילין בלבד רק שהם מצות ד'.
 
 
-The same is true of marital relations, which are necessary to fulfill the *mitzvah*of establishing the next generation. This is only possible through relations between male and female. However, since both you and your wife are instruments in the hands of *HaShem*, the marital relations should be for the love of *HaShem*and His *mitzvot,*blessed is He, rather than to fulfill lust. Therefore, your love of your wife should be like your love of your *Tefillin*, through which you bind your heart and mind to *HaShem*. That is, bonding to your wife during marital relations is compared to binding the *Tefillin*to your arm and head, thereby bonding your heart and mind to *HaShem,* blessed is He, and both are His *mitzvot.*
+The same is true of marital relations, which are necessary to fulfill the *mitzvah* of establishing the next generation. This is only possible through relations between male and female. However, since both you and your wife are instruments in the hands of *HaShem*, the marital relations should be for the love of *HaShem* and His *mitzvot,* blessed is He, rather than to fulfill lust. Therefore, your love of your wife should be like your love of your *Tefillin*, through which you bind your heart and mind to *HaShem*. That is, bonding to your wife during marital relations is compared to binding the *Tefillin* to your arm and head, thereby bonding your heart and mind to *HaShem,* blessed is He, and both are His *mitzvot.*
 
 
 ###### Tzava'at HaRivash 101:6
@@ -3262,7 +3262,7 @@ footnotes:
 פירוש כי לעבוד את ד' בהתלהבות זה דביקות גמור בו יתברך וזה א"א להיות תמיד רק מטי ולא מטי כדרך אש פירוש כמו באש שאם מנפחין אותו תחילה הוא מכבה ואח"כ יגדל האש ואש גופא יורד מעלה ומטה ומתנענע כן ההתלהבות הוא במטי ולא מטי כי תענוג תמידי אינו תענוג.
 
 
-The explanation is as follows: Serving *HaShem* with passion involves total adhesion to *HaShem*, blessed is He. However, it is impossible to always be on this level of adhesion. One is only capable of, “reaching it, but not reaching it” (*Mati V’Lo Mati*), like fire. That is, it is like fire, which when fanned, first seems to be extinguished, but then bursts into greater flames. Fire flickers, ascending and descending, and is in constant motion. In the same way, serving *HaShem*with passion is in a way of, “reaching it, but not reaching it” (*Mati V’Lo Mati*), because being in¹⁸⁷ “a constant state of pleasure is not pleasurable.”
+The explanation is as follows: Serving *HaShem* with passion involves total adhesion to *HaShem*, blessed is He. However, it is impossible to always be on this level of adhesion. One is only capable of, “reaching it, but not reaching it” (*Mati V’Lo Mati*), like fire. That is, it is like fire, which when fanned, first seems to be extinguished, but then bursts into greater flames. Fire flickers, ascending and descending, and is in constant motion. In the same way, serving *HaShem* with passion is in a way of, “reaching it, but not reaching it” (*Mati V’Lo Mati*), because being in¹⁸⁷ “a constant state of pleasure is not pleasurable.”
 
 footnotes:
 ¹⁸⁷ Moreh Nevuchim 3:24
@@ -3352,7 +3352,7 @@ An analogy can be taken from ice, as follows: If there is extreme cold which the
 כן אנו רואים שאדם פעם עובד ופעם אינו עובד בודאי שלא עבד עדיין כראוי שאם פעם אחד הי' עובד כראוי אז הי' עובד תמיד:
 
 
-Similarly, if you see in yourself that sometimes you serve *HaShem*with adhesion and sometimes you do not, know with certainty, that until this point, you have not served *HaShem*as fitting. For if you truly served Him as fitting, even once, you would always serve Him this way.
+Similarly, if you see in yourself that sometimes you serve *HaShem* with adhesion and sometimes you do not, know with certainty, that until this point, you have not served *HaShem* as fitting. For if you truly served Him as fitting, even once, you would always serve Him this way.
 
 
 
@@ -3531,7 +3531,7 @@ footnotes:
 **"רבי אומר איזה דרך ישרה שיבור לו אדם".** פירוש איזה דרך ישרה מאיזה מדות ימנע עצמו ממנו. שיבור לשון ריקות ע"ז אמר כל שהוא תפארת לעושיה ר"ל שעושה המצוה בסתר ואין אדם יודע ממנה. אבל אם סובר הוא במחשבתו שעובד ד' ואצלו הוא התפארות. וכ"ש שתפארת לו מן האדם ר"ל שהעושה המצוה לקבל תפארת מן האדם שיאמרו עליו זה הוא ירא אלקים. מכ"ז ימנע א"ע.
 
 
-It states in the Mishnah,¹⁹⁸ “Rebbi said: which is the straight path that a person should choose for himself? That which is honorable to himself and brings him honor from others. Be careful with a light *mitzvah* as with a major one, for you do not know the reward of the *mitzvot*.” The explanation is as follows: “Which is the straight path that a person should choose-*שיבור*” may be interpreted as, “Which is the straight path that a person should avoid,” for the term *SheYavor*-*שיבור* also means, “empty,” as in the verse,¹⁹⁹ “And the pit-*בור*was empty,” which is to be avoided. It then continues and answers, “That which honorable to himself.” That is, he does the *mitzvah* in a hidden manner so that others should not know about it, but in his heart, he thinks to himself that he is an exemplary servant of *HaShem*, and is proud of it. This is certainly so regarding a person who does *mitzvot* openly, “to bring honor from others.” This refers to a person who fulfills *the mitzvot* openly to receive honor from others, that is, so that others should consider him to be God fearing. Both these characteristics must be avoided.
+It states in the Mishnah,¹⁹⁸ “Rebbi said: which is the straight path that a person should choose for himself? That which is honorable to himself and brings him honor from others. Be careful with a light *mitzvah* as with a major one, for you do not know the reward of the *mitzvot*.” The explanation is as follows: “Which is the straight path that a person should choose-*שיבור*” may be interpreted as, “Which is the straight path that a person should avoid,” for the term *SheYavor*-*שיבור* also means, “empty,” as in the verse,¹⁹⁹ “And the pit-*בור* was empty,” which is to be avoided. It then continues and answers, “That which honorable to himself.” That is, he does the *mitzvah* in a hidden manner so that others should not know about it, but in his heart, he thinks to himself that he is an exemplary servant of *HaShem*, and is proud of it. This is certainly so regarding a person who does *mitzvot* openly, “to bring honor from others.” This refers to a person who fulfills *the mitzvot* openly to receive honor from others, that is, so that others should consider him to be God fearing. Both these characteristics must be avoided.
 
 footnotes:
 ¹⁹⁸ Mishnah Avot 2:1
@@ -3546,7 +3546,7 @@ footnotes:
 ואם תעשה זה אזי הוי זהיר וכו' שאז אין אתה יודע מתן שכרן של מצות אלא תעשה שיהי' נ"ר לבורא ית' בלי שום תשלום גמול מלקבל התפארות. שאם תרצה לקבל התפארות תדקדק במצוה אם הוא קלה. שאם הוא חמורה תקבל התפארות ואם הוא קלה לא תעשה אותה:
 
 
-If you follow this advice, you will, “be as careful with a light commandment as with a major one.” For, “You do not know the reward of the *mitzvot*,” meaning that you will not take the reward of the *mitzvot* into consideration, but do them solely to give satisfaction to your Creator, *HaShem,* blessed is He. However, if you are looking for honor, you will examine whether it is a light *mitzvah*or not and you will do a major one, because you think it will give you more honor.
+If you follow this advice, you will, “be as careful with a light commandment as with a major one.” For, “You do not know the reward of the *mitzvot*,” meaning that you will not take the reward of the *mitzvot* into consideration, but do them solely to give satisfaction to your Creator, *HaShem,* blessed is He. However, if you are looking for honor, you will examine whether it is a light *mitzvah* or not and you will do a major one, because you think it will give you more honor.
 
 
 
@@ -3616,7 +3616,7 @@ In other words, the term, “Three books-*Sefarim*” here, refers to speech.
 **"ואלה שמות בני ישראל", בשם ריב"ש זלל"ה:** ע"פ שנאמר שמו את ירושלים לעיים נתנו את נבלת עבדיך מאכל לעוף השמים. ר"ל כי בעוה"ז גלות בא לעולם בשביל ששמו את ירושלים לעיים. כלומר כשבא לאדם איזה יראה או איזה שלימות במעשה המצוה באה לו מזה גבהות. וזהו שמו את ירושלים לעיים. פירוש שמו את יראה שלם שיהא לעיים ל' גל גבוה וגדול. ואם עושה איזה עובדא כמו תורה או תפלה עושה אותה לנבל וכינור כלומר בלא דחילא ורחימא רק כמנגן עלי כינור ונבל וזה גורם ח"ו שעבודה שלו הולך אל הקליפות וז"ש מאכל לעוף השמים שהם הקליפות הנקרא כך ומי גורם זה מחמת שעשה עובדא שלו לנבל וז"ש נבלת עבדיך מאכל לעוף השמים ולחיות הארץ.
 
 
-The verse states,²⁰³ “And these are the names of the Children of Israel who came to Egypt with Jacob, each man and his household came. Reuven, Shimon, Levi etc.” Rabbi Yisroel Baal Shem, may his memory bring eternal blessing, explained the following verse,²⁰⁴ “O God! The nations have entered Your inheritance. They have defiled the Sanctuary of Your Holiness, they have turned Yerushalayim into heaps of rubble. They have given the corpse of Your servants as food for the birds of the sky, the flesh of Your devout ones to the beasts of the earth.” This means as follows: In this world, exile is brought to the world because, “They have turned Yerushalayim-*ירושלם* into heaps of rubble.” In other words, when a person comes to attain fear-*Yirah*-*יראה* or otherwise becomes perfected-*Shalem*-*שלם*in the fulfillment of a *mitzvah*, and he thereby becomes prideful, he is taking his perfected fear-*Yirah Shalem*-*יראה שלם* and turning it into heaps of rubble. That is, the term, “heaps of rubble-*Eeyeem*-*עיים*” refers to large and high heaps. If he then studies Torah or prays, he turns his Torah and prayers into a lyre-*Naval-נבל* or a harp. In other words, he does so without love and fear of *HaShem*. Instead, it is like someone playing music on his lyre-*Naval*. This causes all his service to go to the external forces of impurity (*Kelipot*), God forbid. About this the verse continues, “They have given the corpse-*Nivlat-נבלת* of Your servants as food for the birds of the sky,” which refers to the external forces of impurity (*Kelipot*). This, then, explains the verse, “They have given the corpse-*Nivlat-נבלת* of Your servants as food for the birds of the sky, the flesh of Your devout ones to the beasts of the earth.”
+The verse states,²⁰³ “And these are the names of the Children of Israel who came to Egypt with Jacob, each man and his household came. Reuven, Shimon, Levi etc.” Rabbi Yisroel Baal Shem, may his memory bring eternal blessing, explained the following verse,²⁰⁴ “O God! The nations have entered Your inheritance. They have defiled the Sanctuary of Your Holiness, they have turned Yerushalayim into heaps of rubble. They have given the corpse of Your servants as food for the birds of the sky, the flesh of Your devout ones to the beasts of the earth.” This means as follows: In this world, exile is brought to the world because, “They have turned Yerushalayim-*ירושלם* into heaps of rubble.” In other words, when a person comes to attain fear-*Yirah*-*יראה* or otherwise becomes perfected-*Shalem*-*שלם* in the fulfillment of a *mitzvah*, and he thereby becomes prideful, he is taking his perfected fear-*Yirah Shalem*-*יראה שלם* and turning it into heaps of rubble. That is, the term, “heaps of rubble-*Eeyeem*-*עיים*” refers to large and high heaps. If he then studies Torah or prays, he turns his Torah and prayers into a lyre-*Naval-נבל* or a harp. In other words, he does so without love and fear of *HaShem*. Instead, it is like someone playing music on his lyre-*Naval*. This causes all his service to go to the external forces of impurity (*Kelipot*), God forbid. About this the verse continues, “They have given the corpse-*Nivlat-נבלת* of Your servants as food for the birds of the sky,” which refers to the external forces of impurity (*Kelipot*). This, then, explains the verse, “They have given the corpse-*Nivlat-נבלת* of Your servants as food for the birds of the sky, the flesh of Your devout ones to the beasts of the earth.”
 
 footnotes:
 ²⁰³ Exodus 1:1-2
@@ -3660,7 +3660,7 @@ footnotes:
 אבל הצדיק הב' הוא נמשל לתמר העוש' פירות. וזהו כתמר יפרח כלו' שהוא מוציא יקר מזולל ומפרי' ומרבה הטוב בעולם וזה שאז"ל מקום שבעלי תשובה עומדים אין צדיקים גמורים וכו' ר"ל שזה הצדיק הב' הנזכר הוא הנקרא בעל תשובה פי' שהוא בעל ואדון אל התשובה כי הוא החזירם למוטב ורבים השיב מעון וגרם תשובה בעולם שכרו כפולה ומכופלת הרבה יותר מצדיק הראשון הנ"ל אף שגם הוא צדיק גמור:
 
 
-However, the second kind of *Tzaddik* produces fruit, as indicated by the words, “He flourishes like the date-palm.” In other words, “he brings an honorable person out from a glutton,”²⁰⁷ increasing goodness in the world and causing it to flourish. About this kind of *Tzaddik* our sages, of blessed memory, stated,²⁰⁸ “In the place where penitents (*Baalei Teshuvah*) stand, even the perfectly righteous cannot stand.” In other words, this kind of *Tzaddik* is called a “Master of Repentance – *Ba’al Teshuvah*. The term master-*Ba’al*-*בעל* means that he has mastered repentance and returns the multitudes to goodness, distancing them from sin, and he thus brings about repentance in the world at large. Even though the first kind of *Tzaddik*receives great reward, the reward of this second kind *of Tzaddik* is doubled and quadrupled to a far greater degree.
+However, the second kind of *Tzaddik* produces fruit, as indicated by the words, “He flourishes like the date-palm.” In other words, “he brings an honorable person out from a glutton,”²⁰⁷ increasing goodness in the world and causing it to flourish. About this kind of *Tzaddik* our sages, of blessed memory, stated,²⁰⁸ “In the place where penitents (*Baalei Teshuvah*) stand, even the perfectly righteous cannot stand.” In other words, this kind of *Tzaddik* is called a “Master of Repentance – *Ba’al Teshuvah*. The term master-*Ba’al*-*בעל* means that he has mastered repentance and returns the multitudes to goodness, distancing them from sin, and he thus brings about repentance in the world at large. Even though the first kind of *Tzaddik* receives great reward, the reward of this second kind *of Tzaddik* is doubled and quadrupled to a far greater degree.
 
 footnotes:
 ²⁰⁷ Jeremiah 15:19
@@ -3678,7 +3678,7 @@ footnotes:
 **גם זה הוא כלל גדול כשיבא לאדם מצוה במחשבה אל ימנע לעשותה משום יוהרא** או משום איזה פני' בה. כידוע מתוך שלא לשמה כו'. כי גם במעשה טובה נפעל למעלה כלי טוב ומחשבה נעשה פנימית הכלי:
 
 
-This is a very important principle: If it enters your mind to do a specific *mitzvah,*do not refrain from doing it because of not wanting to be seen as aggrandizing yourself or other self-interests, for certainly, from the “inner aspect-*toch*-*תוך*” of not doing it for the sake of *HaShem,* you will come to do it for the sake of *HaShem*,²⁰⁹ As our sages said, “A person should always engage in Torah and the fulfillment of the commandments-*Mitzvot*, even if he does not do so for the sake of *HaShem*. For, from the “inner aspect-*toch-תוך*” of doing them not for the sake of *HaShem*, he comes to do them for the sake of *HaShem*.” For, the good deed, of doing the mitzvah itself, also effects good vessels Above, and in thought, the “inner aspect-*toch-תוך*” of the vessels is made. That is, in his heart of hearts, every Jew desires to serve *HaShem* for His sake only.
+This is a very important principle: If it enters your mind to do a specific *mitzvah,* do not refrain from doing it because of not wanting to be seen as aggrandizing yourself or other self-interests, for certainly, from the “inner aspect-*toch*-*תוך*” of not doing it for the sake of *HaShem,* you will come to do it for the sake of *HaShem*,²⁰⁹ As our sages said, “A person should always engage in Torah and the fulfillment of the commandments-*Mitzvot*, even if he does not do so for the sake of *HaShem*. For, from the “inner aspect-*toch-תוך*” of doing them not for the sake of *HaShem*, he comes to do them for the sake of *HaShem*.” For, the good deed, of doing the mitzvah itself, also effects good vessels Above, and in thought, the “inner aspect-*toch-תוך*” of the vessels is made. That is, in his heart of hearts, every Jew desires to serve *HaShem* for His sake only.
 
 footnotes:
 ²⁰⁹ Talmud Bavli, Pesachim 50b
@@ -3695,7 +3695,7 @@ footnotes:
 **ראשית דבר צ"ל הבחירה.** ואחר הבחירה צ"ל פיו ולשונו שוין להאמין באמונה שלימה בלי שום פני' שמכה"כ ובכל דבר יש חיותו ית'. לפיכך כל אהבה ויראה וכל שאר מדות הכל הוא ממנו ית' אפי' דברים רעים שבעולם. לכן אין רשאי לאהוב ולירא ולהתפאר ולנצח וכל שאר מדות חוץ ממנו ית'. כי ראוי לחשוב באותה דבר שאני מתירא ממנו או אוהב הדבר ראוי לחשוב מהיכן באה כאן היראה או האהבה הלא הכל ממנו ית' שנתן היראה והאהבה אפילו בדברים רעים. למשל חיות רעות או מכל המדות שנפלו בעת השבירה ולפיכך אין היראה כי אם ממנו ית' ולמה לי לירא מניצוץ א' ממנו שבבחינה רעה. כי טוב לקשר אותו ביראה גדולה. וכן באהבה, וכן בכל המדות. להוציא משם הניצוץ ולהעלותו אל שורשו.
 
 
-First and foremost, choose goodness, believing with full faith and without reservation that,²¹⁰ “The whole earth is full of His glory,” and that the vitality of *HaShem,*blessed is He, is manifest in everything, bringing it all into existence and vitalizing it. Having chosen this,²¹¹ your mouth and your heart must be equal. Therefore, realize that all love and fear, and all other qualities, even all bad things in the world, are all from *HaShem*, blessed is He. Contemplate, that if this is so, “What right do I have to attribute love, fear, beauty, victory or any other attribute, to anyone or anything other than Him, blessed is He? Rather, if I fear or love something, I should consider where this fear or love is coming from. Is not everything from *HaShem,*blessed is He? He even placed fear and love in bad things, such as wild animals, or fear of all the Divine attributes that fell into negativity with the shattering of the vessels. This being the case, the fear is actually of Him, blessed is He. Why then should I fear a tiny spark of Him that is in an aspect of bad? Better that I connect myself to the greater fear, that is, fear of *HaShem,* blessed is He and blessed is His name.” This principle likewise applies to love and all other emotions; to bring the Divine spark out from there and to uplift it to its root in *HaShem.* For this is our purpose, to uplift what was shattered, back to its root.
+First and foremost, choose goodness, believing with full faith and without reservation that,²¹⁰ “The whole earth is full of His glory,” and that the vitality of *HaShem,* blessed is He, is manifest in everything, bringing it all into existence and vitalizing it. Having chosen this,²¹¹ your mouth and your heart must be equal. Therefore, realize that all love and fear, and all other qualities, even all bad things in the world, are all from *HaShem*, blessed is He. Contemplate, that if this is so, “What right do I have to attribute love, fear, beauty, victory or any other attribute, to anyone or anything other than Him, blessed is He? Rather, if I fear or love something, I should consider where this fear or love is coming from. Is not everything from *HaShem,* blessed is He? He even placed fear and love in bad things, such as wild animals, or fear of all the Divine attributes that fell into negativity with the shattering of the vessels. This being the case, the fear is actually of Him, blessed is He. Why then should I fear a tiny spark of Him that is in an aspect of bad? Better that I connect myself to the greater fear, that is, fear of *HaShem,* blessed is He and blessed is His name.” This principle likewise applies to love and all other emotions; to bring the Divine spark out from there and to uplift it to its root in *HaShem.* For this is our purpose, to uplift what was shattered, back to its root.
 
 footnotes:
 ²¹⁰ Isaiah 6:3
@@ -3710,7 +3710,7 @@ footnotes:
 וכן כשמדבר אל יחשוב שהוא המדבר אלא החיות שבו הוא הבורא ית' המדבר בו והוא המעלה הדיבור אל שורשו. ובזה גם כן נכלל השתוות. כי כן הדיבור ג"כ אצל חבירי כמו אצלי הכל מאתו ית'.
 
 
-So also, when you speak, do not think that you are the speaker. Rather, the vitality that is vested in you, that is, *HaShem,*the Creator, blessed is He, is speaking through you. Through this, you uplift speech to its root in *HaShem,*blessed is He. In this, there also is the aspect of equanimity, for you will come to realize that, “My friend has the power of speech just like me, and it thus is all from *HaShem*, blessed is He.”
+So also, when you speak, do not think that you are the speaker. Rather, the vitality that is vested in you, that is, *HaShem,* the Creator, blessed is He, is speaking through you. Through this, you uplift speech to its root in *HaShem,* blessed is He. In this, there also is the aspect of equanimity, for you will come to realize that, “My friend has the power of speech just like me, and it thus is all from *HaShem*, blessed is He.”
 
 
 ###### Tzava'at HaRivash 127:3
@@ -3721,7 +3721,7 @@ So also, when you speak, do not think that you are the speaker. Rather, the vita
 וכן בעת האכילה יהי' מחשבתו להוציא החיות שבה להעלותה למעלה בעבודת הבורא ית'. וכן בכל שאר דברים הכל יהי' מחשבתו לעשות כדי לקשר עצמו למעלה:
 
 
-Likewise, when eating, your thought should be to extract the vitality in the food and to uplift it to the service of *HaShem,* the Creator, blessed is He. The same is true of everything you do. Your sole consideration in doing it should be to bond yourself to *HaShem*above.
+Likewise, when eating, your thought should be to extract the vitality in the food and to uplift it to the service of *HaShem,* the Creator, blessed is He. The same is true of everything you do. Your sole consideration in doing it should be to bond yourself to *HaShem* above.
 
 
 
@@ -3735,7 +3735,7 @@ Likewise, when eating, your thought should be to extract the vitality in the foo
 **טעם למדת אהבה ויראה** מפני שאם לא הי' לאדם כ"א האהבה של השי"ת. הי' האדם רגיל תמיד עם השי"ת וגם הי' נטבע באדם אהבה ונעשה לו טבע. אך מכח היראה שעמה הוא ירא לגשת:
 
 
-The reason both love and fear of *HaShem,*blessed is He, are necessary, is as follows: If a person only had love of *HaShem*, blessed is He, he would become accustomed to always be with *HaShem*, blessed is He. The love would thus become so embedded in him that it would become natural and familiar to him. However, through fear of *HaShem* that is joined to love of Him, he fears approaching. This will suffice for the understanding.
+The reason both love and fear of *HaShem,* blessed is He, are necessary, is as follows: If a person only had love of *HaShem*, blessed is He, he would become accustomed to always be with *HaShem*, blessed is He. The love would thus become so embedded in him that it would become natural and familiar to him. However, through fear of *HaShem* that is joined to love of Him, he fears approaching. This will suffice for the understanding.
 
 
 
@@ -3806,7 +3806,7 @@ This is why when we do good, the bad also becomes good. However, if we sin, God 
 **"כל ימי עני רעים"** על פי מה שאמרו רז"ל אין עני אלא מן הדעת כך פירושו. כל ימי עני שהוא בדעת רעים ר"ל שאין תפלתו ולמודו נחשבת כלל לפניו ית' כי בוודאי הם בלא דחילא ורחימא ולא פרחת לעילא.
 
 
-It states in Proverbs,²¹⁵ “All the days of the poor are bad.” This may be understood in accordance with what our sages, of blessed memory, stated,²¹⁶ “There is no one poorer than a person who lacks knowledge of *HaShem*-*Da’at*.”²¹⁷ We may therefore understand the verse in Proverbs to mean, “All the days of a person who is poor in the knowledge of *HaShem*-*Da’at* are bad.” That is, *HaShem,*blessed is He, takes no notice of his prayer and Torah study, for certainly they lack love of *HaShem* and fear of *HaShem*, and thus do not ascend to *HaShem* above.²¹⁸
+It states in Proverbs,²¹⁵ “All the days of the poor are bad.” This may be understood in accordance with what our sages, of blessed memory, stated,²¹⁶ “There is no one poorer than a person who lacks knowledge of *HaShem*-*Da’at*.”²¹⁷ We may therefore understand the verse in Proverbs to mean, “All the days of a person who is poor in the knowledge of *HaShem*-*Da’at* are bad.” That is, *HaShem,* blessed is He, takes no notice of his prayer and Torah study, for certainly they lack love of *HaShem* and fear of *HaShem*, and thus do not ascend to *HaShem* above.²¹⁸
 
 footnotes:
 ²¹⁵ Proverbs 15:15
@@ -3856,7 +3856,7 @@ footnotes:
 וא"ל עפי' מש"כ בזוהר והאלקים נסה את אברהם הול"ל נסה אברהם.
 
 
-This may be explained according to the statement in Zohar²²³ on the verse,²²⁴ “And God tested (*Nissah*-*נסה*) Avraham.” The verse uses the term tested-*Nissah-נסה*which shares the same root as in the verse, “lift up a sign-*Hareemoo Ness*-*הרימו נס*,” and is a term of exaltedness and elevation. However, we must also examine the words, “*Et Avraham*-*את אברהם*,” which includes the seemingly superfluous word “*Et*-*את*,” though the verse could have stated, “And God tested Avraham-*נסה אברהם*.”
+This may be explained according to the statement in Zohar²²³ on the verse,²²⁴ “And God tested (*Nissah*-*נסה*) Avraham.” The verse uses the term tested-*Nissah-נסה* which shares the same root as in the verse, “lift up a sign-*Hareemoo Ness*-*הרימו נס*,” and is a term of exaltedness and elevation. However, we must also examine the words, “*Et Avraham*-*את אברהם*,” which includes the seemingly superfluous word “*Et*-*את*,” though the verse could have stated, “And God tested Avraham-*נסה אברהם*.”
 
 footnotes:
 ²²³ Zohar Vol. 1, 119b
@@ -3992,7 +3992,7 @@ footnotes:
 **לפעמים שוכב במטה** ונראה לב"א שהוא ישן והוא באותה שעה מתבודד עצמו עם הבורא ית'.
 
 
-At times, a person could be laying in his bed and it appears to others that he is sleeping, but all the while he is secluding himself with *HaShem,*blessed is He, and bonding to Him.
+At times, a person could be laying in his bed and it appears to others that he is sleeping, but all the while he is secluding himself with *HaShem,* blessed is He, and bonding to Him.
 
 
 
@@ -4006,7 +4006,7 @@ At times, a person could be laying in his bed and it appears to others that he i
 זהו מדריגה גדולה שיראה תמיד הבורא ית' בעין שכלו כמו שמסתכל על אדם א' ויחשוב שהבורא ית' מסתכל גם כן עליו כמו אדם אחר שמסתכל עליו כשיהי' תמיד במחשבה זכה וברורה:
 
 
-It is a very great level of attainment to constantly see the Creator, blessed is He, with your mind’s eye, as if you are looking at someone. Consider too, that *HaShem*sees you as well, like someone who is looking at you. This level can be attained if a person’s thoughts are in a constant state of purity and clarity.
+It is a very great level of attainment to constantly see the Creator, blessed is He, with your mind’s eye, as if you are looking at someone. Consider too, that *HaShem* sees you as well, like someone who is looking at you. This level can be attained if a person’s thoughts are in a constant state of purity and clarity.
 
 
 
@@ -4137,7 +4137,7 @@ Always be joyful. Contemplate and have complete faith that the Divine Presence i
 **"גדול ד' ומהולל מאד בעיר אלקינו הר קדשו".**וא"ל עפי' מ"ש ישראל אשר בך אתפאר. שיש להשי"ת התפארות גדול ותענוג ושיעשוע ממעשי הצדיק עם תורתו ותפלתו. ואר"ז בראתי יצה"ר בראתי תבלין זו התורה. ר"ל מאד גדולה אהבתך וחיבתך אלינו. אתה בראת היצה"ר ואתה בראת התורה ואתה נותן בנו כח לכבוש היצ"ה ולמתקו ע"י התורה כמו תבלין לקדירה נמצא הכל ממך ומשלך ומכוחך פעלנו כ"ז ואע"פ כן יש לך תענוג גדול מזה ואתה מתפאר בנו כאילו עשינו הדבר מעוצם ידינו ובזה ניכר אהבה עזה וחיבה יתירה נודע לנו שנקראנו בני' למקום.
 
 
-It states,²⁴² “Great is *HaShem*and much praised, in the city of our God, the mountain of His Holiness.” This verse may be understood based on the verse,²⁴³ “You are My servant; Israel, in whom I take glory.” That is, the Holy One, blessed is He, derives abundant glory, pleasure and delight, from the deeds of a *Tzaddik* and from his Torah study and prayers. Our sages, of blessed memory, stated,²⁴⁴ “The Holy One, blessed is He, said to the Jewish people: ‘My children, I have created an evil inclination and I have created the Torah as its antidote.’” In other words, “Your love and affection for us is very great! You created the evil inclination and You created the Torah. Through the Torah You gave us the power to conquer the evil inclination and to sweeten him, like a chef who adds spices to the pot. Everything is from You and is Yours, and it is only by Your power that we have the ability to accomplished all this. Even so, You have great delight and pride in our doing so, as if we accomplished it on our own. Through this great kindness we recognize Your great love and affection for us, for You have called us, ‘The children of the Ever Present One.’”²⁴⁵
+It states,²⁴² “Great is *HaShem* and much praised, in the city of our God, the mountain of His Holiness.” This verse may be understood based on the verse,²⁴³ “You are My servant; Israel, in whom I take glory.” That is, the Holy One, blessed is He, derives abundant glory, pleasure and delight, from the deeds of a *Tzaddik* and from his Torah study and prayers. Our sages, of blessed memory, stated,²⁴⁴ “The Holy One, blessed is He, said to the Jewish people: ‘My children, I have created an evil inclination and I have created the Torah as its antidote.’” In other words, “Your love and affection for us is very great! You created the evil inclination and You created the Torah. Through the Torah You gave us the power to conquer the evil inclination and to sweeten him, like a chef who adds spices to the pot. Everything is from You and is Yours, and it is only by Your power that we have the ability to accomplished all this. Even so, You have great delight and pride in our doing so, as if we accomplished it on our own. Through this great kindness we recognize Your great love and affection for us, for You have called us, ‘The children of the Ever Present One.’”²⁴⁵
 
 footnotes:
 ²⁴² Psalms 48:2
@@ -4223,7 +4223,7 @@ footnotes:
 והמשך הפסו' הוא כך גדול ד' ומהולל מאד כלומר עלינו לגדלו ולהללו על כל טוב אשר הוא גומל אותנו כי כל הגדלות והתפארות שיש לו ית' מעבודתינו הכל הוא בעיר לשון התעורר' אלקינו שהוא המעורר אותנו ונתן לנו כח לעבדו ולהתגבר כמשרז"ל אלמלא הקב"ה עוזרו כו' ואע"פ כן יש לו ית' תענוג והתפארות ומשלם לנו שכר גדול משלם כאילו עשינו הכל מעצמינו אבל באמת העבודה האמיתית הי' צריכה שתהי' מחמת התעוררות עצמינו שאנחנו חלק אלוקי ממעל וזהו בעיר פי' בהתעוררינו חלק אלוקות שבתוכינו וזהו אלקינו וכו':
 
 
-Thus, the above-mentioned verse,²⁵⁴ “Great is *HaShem*and much praised, in the city of our God, the mountain of His Holiness,” may be understood as follows: We must praise and magnify *HaShem*, blessed is He, for all of the goodness He has bestowed upon us. All the great pride He derives from our service is in the city-*Eer*-*עיר*, which is a term of awakening-*Hitorerut*-*התעוררות*to “our God.” In other words, it is He, *HaShem,*our God, who awakens us, and gives us the strength to serve Him and overpower the evil inclination. This is as stated,²⁵⁵ “If the Holy One, blessed is He, would not assist, a person would be incapable of overpowering the evil inclination.” Nevertheless, even though the power to conquer the evil inclination comes from the assistance of *HaShem*, blessed is He, He nonetheless, derives great pride and pleasure from this and gives us abundant reward, as if we did it all on our own. However, in reality, true service of *HaShem* must be through our own self-awakening, in that we are a “part of Godliness from Above.”²⁵⁶ This is the meaning of, “The city of our God-*Eer Elohei”nu-*עיר אלהינ״ו.” That is, “an awakening-*Hitorerut*-התעוררות of our good inclination, which is the part of Godliness within us.”
+Thus, the above-mentioned verse,²⁵⁴ “Great is *HaShem* and much praised, in the city of our God, the mountain of His Holiness,” may be understood as follows: We must praise and magnify *HaShem*, blessed is He, for all of the goodness He has bestowed upon us. All the great pride He derives from our service is in the city-*Eer*-*עיר*, which is a term of awakening-*Hitorerut*-*התעוררות* to “our God.” In other words, it is He, *HaShem,* our God, who awakens us, and gives us the strength to serve Him and overpower the evil inclination. This is as stated,²⁵⁵ “If the Holy One, blessed is He, would not assist, a person would be incapable of overpowering the evil inclination.” Nevertheless, even though the power to conquer the evil inclination comes from the assistance of *HaShem*, blessed is He, He nonetheless, derives great pride and pleasure from this and gives us abundant reward, as if we did it all on our own. However, in reality, true service of *HaShem* must be through our own self-awakening, in that we are a “part of Godliness from Above.”²⁵⁶ This is the meaning of, “The city of our God-*Eer Elohei”nu-*עיר אלהינ״ו.” That is, “an awakening-*Hitorerut*-התעוררות of our good inclination, which is the part of Godliness within us.”
 
 footnotes:
 ²⁵⁴ Psalms 48:2

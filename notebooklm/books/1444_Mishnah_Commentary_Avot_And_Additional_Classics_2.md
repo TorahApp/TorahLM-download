@@ -4097,7 +4097,7 @@ And each one (Sage) added to fix up a person in all of his parts, until these th
 [https://torahapp.org/share/book/Derekh%20Chayyim/r/3:3:8](https://torahapp.org/share/book/Derekh%20Chayyim/r/3:3:8)
 
 
-**ויש לך** להבין עוד בחכמה איך שנים הם רבוי, ולא יתאחדו, ושלשה יש להם התאחדות כאילו הם דבר אחד, ולכך יבא מספר שלשה תמיד על דבר שיש להם חבור ביחד, ולא כן שנים. וזה תוכל להבין בצורה, כאשר תניח שני קוים זה אצל זה, אין זה נראה כאחד כלל, בעבור שלא יתאחדו הקוים כמו זה , הרי אין כאן דבר אחד. אבל כאשר אתה מניח שלשה קוים* כמו זה , הרי הקוים הם מתאחדים, ודבר זה נקרא דבר אחד. ולפיכך בשנים אין צירוף, ולא כן בשלשה, כי מספר זה יש צירוף.
+**ויש לך** להבין עוד בחכמה איך שנים הם רבוי, ולא יתאחדו, ושלשה יש להם התאחדות כאילו הם דבר אחד, ולכך יבא מספר שלשה תמיד על דבר שיש להם חבור ביחד, ולא כן שנים. וזה תוכל להבין בצורה, כאשר תניח שני קוים זה אצל זה, אין זה נראה כאחד כלל, בעבור שלא יתאחדו הקוים כמו זה >, הרי אין כאן דבר אחד. אבל כאשר אתה מניח שלשה קוים* כמו זה , הרי הקוים הם מתאחדים, ודבר זה נקרא דבר אחד. ולפיכך בשנים אין צירוף, ולא כן בשלשה, כי מספר זה יש צירוף.
 
 
 ###### Derekh Chayyim 3:3:9
@@ -14883,7 +14883,7 @@ The eighteenth, with faith in the sages, because when one believes in the statem
 **הי"ט,** בקבלת היסורין. כי כאשר מקבל יסורין ראוי לתורה. וכך אמרו בפרק קמא דברכות (ה.), שלש מתנות טובות נתנו לישראל, וכולם לא נתנו אלא על ידי יסורין; התורה, דכתיב (תהלים צד, יב) "אשרי הגבר אשר תיסרנו יה ומתורתך תלמדנו וכו'", וכמו שהתבאר בהקדמה, וכמו שיתבאר בנתיבות עולם. כי התורה בפרט הוא השכל והחכמה שאינה מדה גופנית, ולפיכך אין אדם מגיע אל המעלה הבלתי גופנית רק בהתמעט הגופנית. והיסורין ממעטין הגופני, עד שאפשר לו להגיע אל מדריגה השכלית. וזה שאמר כאן "קבלת יסורין", שמקבל עליו התמעט הגוף החמרי, ולסלק על ידי זה פחיתותו. כי היסורין מסלקין פחיתות* הגוף, וכמו שאמרו שם (ברכות ה.), אמר ריש לקיש, נאמר ברית במלח (במדבר יח, יט) "ברית מלח עולם", ונאמר ברית ביסורין (דברים כח, סט) "אלה דברי הברית", מה ברית האמור במלח ממתיק הבשר, אף ברית האמור ביסורין ממרקין עונותיו של אדם, עד כאן. ובאור זה, כי כשם שהמלח ממתיק הבשר, כך היסורין ממרקין פחיתות גופו ובשרו, עד שהוא ראוי למדה השכלית.
 
 
-The nineteenth: acceptance of afflictions, because when one accepts afflictions, one is suited for Torah, and that is what they said in the first chapter of Brachot (Bavli Brachot 5a:20-21): Three good gifts were given to Israel, and all of them were not given except at the hands of afflictions... Torah... as it is written (Psalms 94:12) 'happy is the one whom God afflicts, and from your Torah teach' c. and as we discussed in the introduction and in the Netivot Olam (Netiv Hayisurin 2:1). Because Torah is particular to the intellect, and wisdom is not a bodily feature, and therefore one can only reach the non-bodily heights by reducing the bodily, and afflictions reduce the bodily until one is able to reach the intellectual level, and that is why it says here acceptance of affliction, that one accepts on oneself the reduction of the material body, and to banish thus its inferiority. Because afflictions banish the body, like they said there (Bavli Brachot 5a:19) Reish Lakish said, it says a covenant of salt of the world and it says a covenant of afflictions, these are the words of covenant, what is covenant that is said of salt: sweetens (mtk root) the meat/flesh, so too covenant that is said of afflictions scours (mrk root) the inferiority of one's body and one's flesh/meat until one is suited for the intellectual quality.
+The nineteenth: acceptance of afflictions, because when one accepts afflictions, one is suited for Torah, and that is what they said in the first chapter of Brachot (Bavli Brachot 5a:20-21): Three good gifts were given to Israel, and all of them were not given except at the hands of afflictions... Torah... as it is written (Psalms 94:12) 'happy is the one whom God afflicts, and from your Torah teach' &c. and as we discussed in the introduction and in the Netivot Olam (Netiv Hayisurin 2:1). Because Torah is particular to the intellect, and wisdom is not a bodily feature, and therefore one can only reach the non-bodily heights by reducing the bodily, and afflictions reduce the bodily until one is able to reach the intellectual level, and that is why it says here acceptance of affliction, that one accepts on oneself the reduction of the material body, and to banish thus its inferiority. Because afflictions banish the body, like they said there (Bavli Brachot 5a:19) Reish Lakish said, it says a covenant of salt of the world and it says a covenant of afflictions, these are the words of covenant, what is covenant that is said of salt: sweetens (mtk root) the meat/flesh, so too covenant that is said of afflictions scours (mrk root) the inferiority of one's body and one's flesh/meat until one is suited for the intellectual quality.
 
 
 ###### Derekh Chayyim 6:6:30
@@ -15893,7 +15893,7 @@ And it is because we said before this (Derekh Chayim 6:7) that one who occupies 
 **פירוש דבר זה** מה שאמר שהיה מהלך בדרך יחידי, והרי הוא מחויב לעסוק בתורה כאשר הוא יחידי, כמו שאמרו במסכת עירובין (נד.), אמר רבי יהושע בן לוי, המהלך בדרך ואין לו לויה, יעסוק בתורה, שנאמר (משלי א, ט) "כי לוית חן הם לראשך וכו'". הרי שמי שהוא מהלך בדרך יחידי צריך לעסוק בתורה. וכאשר הוא עוסק בתורה בדרך יחידי, הוא עוסק בתורה בהתבודדות יתירה, לא כמי שעוסק בביתו, אף על גב שהוא לומד בעסק רב, אין זה התבודדות כמו מי שהוא עוסק בדרך יחידי, שהוא מתבודד לגמרי, ומתוך זה מחשבתו דבוקה בתורה לגמרי. ואמר לשון "מהלך בדרך", ולא "הולך בדרך", כי כך הלשון כמו שאמרו* (עירובין נד.) "המהלך בדרך ואין לו לויה", "מהלך כרוכב דמי", ובכל מקום כך הוא, כי "הולך" שם התואר הוא, אבל "מהלך" אינו תואר.
 
 
-**The explanation of this thing is that,** that which he said was that he was walking (*mehalekh*) on the road alone, such that he would certainly be obligated to occupy himself with Torah - as he was alone. It is like they said in Eruvin 54a, "Rabbi Yehoshua ben Levi said, "One who is walking on the road and does not have accompaniment (*levayah*) should occupy himself with Torah, as it is stated (Proverbs 1:9), 'For they shall be a graceful wreath (*livyat chen*) for your head, etc.'" Then you should note that one who is walking on the road alone needs to occupy himself with Torah. And when he occupies himself with Torah on the road alone, he occupies himself with Torah with heightened concentration; not like when he is occupied [with it] in his house. Even though he studies [there] with great industriousness, it is not like the concentration of one who is occupied with it on the road alone; for he is concentrating completely. And as a result of this, his thought is completely absorbed in Torah. And he used the expression,"*mehalekh*on the road" - and not, "*holekh*on the road" - because that is the expression [commonly used in the Talmud]. It is like they said, "One who is *mehalekh*on the road and does not have accompaniment"; "one who rides is similar to one who is *mehalekh*" (Kiddushin 33b). And it is like this in every place [in the Talmud], because *holekh* is [also] an adjective, whereas *mehalekh* is [never] an adjective.
+**The explanation of this thing is that,** that which he said was that he was walking (*mehalekh*) on the road alone, such that he would certainly be obligated to occupy himself with Torah - as he was alone. It is like they said in Eruvin 54a, "Rabbi Yehoshua ben Levi said, "One who is walking on the road and does not have accompaniment (*levayah*) should occupy himself with Torah, as it is stated (Proverbs 1:9), 'For they shall be a graceful wreath (*livyat chen*) for your head, etc.'" Then you should note that one who is walking on the road alone needs to occupy himself with Torah. And when he occupies himself with Torah on the road alone, he occupies himself with Torah with heightened concentration; not like when he is occupied [with it] in his house. Even though he studies [there] with great industriousness, it is not like the concentration of one who is occupied with it on the road alone; for he is concentrating completely. And as a result of this, his thought is completely absorbed in Torah. And he used the expression,"*mehalekh* on the road" - and not, "*holekh* on the road" - because that is the expression [commonly used in the Talmud]. It is like they said, "One who is *mehalekh* on the road and does not have accompaniment"; "one who rides is similar to one who is *mehalekh*" (Kiddushin 33b). And it is like this in every place [in the Talmud], because *holekh* is [also] an adjective, whereas *mehalekh* is [never] an adjective.
 
 
 ###### Derekh Chayyim 6:9:4
@@ -16961,89 +16961,11 @@ And its completion shall be on the first working day - may He command peace and 
 
 ---
 
-# Lechem Shamayim on Mishnah Kinnim
+# Lechem Shamayim on Mishnah Horayot
 
-לחם שמים על משנה קינים
+לחם שמים על משנה הוריות
 
-Link: [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Kinnim](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Kinnim)
-
-פירוש למשנה ולהלכות בית הבחירה להרמב״ם שנכתב על ידי רבי יעקב עמדין (יַעְבֵ"ץ) במאה ה-18 בגרמניה
-
-18th-century Mishnah commentary by Rabbi Yaakov Emden.
-
-Sections: Chapter-Mishnah-Comment
-
-Location: Mishnah/Acharonim on Mishnah/Lechem Shamayim/Seder Kodashim
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Jerusalem, 1978 (Segments: 6, License: PD)
-
-
-## Chapter 1
-
-
-### Mishnah 1
-
-###### Lechem Shamayim on Mishnah Kinnim 1:1:1
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Kinnim/r/1:1:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Kinnim/r/1:1:1)
-
-
-**עולת**העוף למעלן יש לתת בו סימן קצר וכולל יותר משל המפרש. והוא לזכור רק שלשה עיינין. ממילא ידעינן ההפך במקביל. וק"ל.
-
-
-###### Lechem Shamayim on Mishnah Kinnim 1:1:2
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Kinnim/r/1:1:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Kinnim/r/1:1:2)
-
-
-**אחד חטאת** לשון זכר. קאי על העוף. ולקמן קרי לה פרידה.
-
-
-
-### Mishnah 2
-
-###### Lechem Shamayim on Mishnah Kinnim 1:2:1
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Kinnim/r/1:2:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Kinnim/r/1:2:1)
-
-
-**שתי קנים** לשון חכמים הוא. ובתורה קן לשון זכר הוא.
-
-
-###### Lechem Shamayim on Mishnah Kinnim 1:2:2
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Kinnim/r/1:2:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Kinnim/r/1:2:2)
-
-
-**שנתערבה בחובה** כלומר בשתי קנין סתומות של חובה. **גופי** הלכות קונין יש לדקדק בהן הרבה. אלא לפי שאין בהן מקרא ולא תלמוד. אלא דבר מועט. לא ראיתי להעמיק העיון בהן בסברות חלושות. עד ירחיב ה' לי. אדברה וירוח לי.
-
-
-###### Lechem Shamayim on Mishnah Kinnim 1:2:3
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Kinnim/r/1:2:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Kinnim/r/1:2:3)
-
-
-**בסיום**המסכתא **כל זמן שמזקינים דעתם מתיישבת** עיין רע"ב ותי"ט מ"ש בשם הר"מ. ואינו נוח לי. והרי הוא סותר בזה מ"ש בה"ל דעות. עיין תא ד' לנוה חכם שלנו. והוא אמנם דבר ידוע. בהחלש הגוף. יחלשו כחות הנפש כמו כן ובהכרח יסבלו גם החושים הפנימים בטול מלאכתם. כאשר ירבצו החושים החיצונים תחת משאם. שהם נקשרים זה בזה. **אכן** זקני תורה עוד ינובון בשיבה טובה. דשנים ורעננים ושכלם שלם דומה לענבים בשולות. מלא מדרישת החכמה ונסיונות הזמנים. שבלו בהם ימיהם. לכן רוב שנים יודיעו חכמה לחכמים. ותושיה לרוב יודיעו זקנים מלאי ימים. משא"כ זקני ע"ה שכלו ימיהם בהבל. השחיתו גופם ושכלם. לכן מתטפשים בהתמעט כחם נפשם באה בכבל. ידאגו לימי הרעה בבוא להם חבל ולב חכמים שהיה תמיד בבית אבל. והכינו צידה לרוב לא ימותו כמות נבל. יקוו לאור באור החיים הנצחיים בלי צער. לא יכשל עוד כח הסבל. לכן בזקנותם דעתם מתיישבת עליהם ישלחו שרשיהם על יובל. ועליהם לא יבל.
-
-
-###### Lechem Shamayim on Mishnah Kinnim 1:2:4
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Kinnim/r/1:2:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Kinnim/r/1:2:4)
-
-
-ברוך שעזרני לסיים סדר קדשים. ועבודות סדורות. ערוכות ושמורות. בחצרות קטורות. דביר ועזרות. ולהאיר המנורות. והיו למאורות. הוא יעזרנו על דבר כבוד שמו החל וגמור גם. סדר טהרות. להשכיל להבין ולהורות. ללמוד וללמד לשעה ולדורות. ונזכה ונשוב לשקוד על משמרת הטהרה על אדמת הקודש בימינו בקרוב. לראות כהנים בעבודה ולוים על דוכן וישראל במשמרות. אמן כן יאמר ה' להחזיר מהרה העטרות.
-
-
-
----
-
-# Lechem Shamayim on Mishnah Moed Katan
-
-לחם שמים על משנה מועד קטן
-
-Link: [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan)
+Link: [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot)
 
 פירוש למשנה ולהלכות בית הבחירה להרמב״ם שנכתב על ידי רבי יעקב עמדין (יַעְבֵ"ץ) במאה ה-18 בגרמניה
 
@@ -17051,11 +16973,11 @@ Link: [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%2
 
 Sections: Chapter-Mishnah-Comment
 
-Location: Mishnah/Acharonim on Mishnah/Lechem Shamayim/Seder Moed
+Location: Mishnah/Acharonim on Mishnah/Lechem Shamayim/Seder Nezikin
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Jerusalem, 1978 (Segments: 36, License: PD)
+Version (He): Jerusalem, 1978 (Segments: 21, License: PD)
 
 
 ## Chapter 1
@@ -17063,143 +16985,53 @@ Version (He): Jerusalem, 1978 (Segments: 36, License: PD)
 
 ### Mishnah 1
 
-###### Lechem Shamayim on Mishnah Moed Katan 1:1:1
+###### Lechem Shamayim on Mishnah Horayot 1:1:1
 
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:1:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:1:1)
-
-
-**שיצא בתחלה.**ואין חוששין שיפלו גדותיו ואתי לתקן במועד. דאי נמי נפיל ואתי לתקוניה שרי. כדתנן במ"ז דבסמוך. כך נ"ל:
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/1:1:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/1:1:1)
 
 
-###### Lechem Shamayim on Mishnah Moed Katan 1:1:2
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:1:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:1:2)
+**ע"פ** רע"ב ד"ה הורו. עד עפ"י ב"ד (רוב) יושבי. כצ"ל. **עיין** לתי"ט עד אלא הני היא דאקרו קהל כו'.
 
 
-משנה לחם
-**בתי"ט**לא מצאתי מקרא זה. עיין בחידושי גמרא.
+###### Lechem Shamayim on Mishnah Horayot 1:1:2
+
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/1:1:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/1:1:2)
 
 
-###### Lechem Shamayim on Mishnah Moed Katan 1:1:3
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:1:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:1:3)
-
-
-משנה לחם
-**שם**ובמועד. ולפי שאין במשנה לשון חולו של מועד כו'. **אשתמיטיה** מ"ב פ"ד דמגלה.
+**נ"ל** מכאן יצא לו לרמב"ם. מ"ש בענין סמיכה בזה"ז. ועמ"ש בס"ד רפ"ק דסנהדרין.
 
 
 
 ### Mishnah 2
 
-###### Lechem Shamayim on Mishnah Moed Katan 1:2:1
+###### Lechem Shamayim on Mishnah Horayot 1:2:1
 
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:2:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:2:1)
-
-
-**ומתקנין את המקולקלות.**כתב בתי"ט ז"ל ול"ד למעיין שיצא בתחלה דלעיל דחיישינן שיפלו גדותיו ואתי לתקן. דתיקונא דהתם עשייה בתחלה היא עכ"ל:
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/1:2:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/1:2:1)
 
 
-###### Lechem Shamayim on Mishnah Moed Katan 1:2:2
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:2:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:2:2)
+**ר"ש פוטר** אולי הוא רשב"ן תלמידו של ריב"ז. לא רשב"א.
 
 
-**ולא**ידענא מאי קאמר מר. דאע"ג דהאידנא הוא דיצא בתחלה. אפ"ה לכי נפיל והדר מתקן ליה. לאו בתחלה הוא זה פשוט: ו
+
+### Mishnah 4
+
+###### Lechem Shamayim on Mishnah Horayot 1:4:1
+
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/1:4:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/1:4:1)
 
 
-###### Lechem Shamayim on Mishnah Moed Katan 1:2:3
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:2:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:2:3)
-
-
-**מ"מ**לא קשיא מידי. ואגב ריהטא כתב כך דהא לעיל נמי לא חיישינן באמת. אלא דסד"א למיחש. קמ"ל דלא. מהאי טעמא דהא באמת שרי לתקן. כדכתיבנא לעיל והוא ברור:
-
-
-###### Lechem Shamayim on Mishnah Moed Katan 1:2:4
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:2:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:2:4)
-
-
-**ומתקנין את קלקולי המים וחוטטין אותן.**כתב בתי"ט ונ"ל דפרושי קמפרש דהא דאמרן ומתקנין היינו חוטטין שהוא מלאכת הדיוט דאלת"ה לישנא יתירא הוא דודאי דחטיטה בכלל מתקנין הוא עכ"ל:
-
-
-###### Lechem Shamayim on Mishnah Moed Katan 1:2:5
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:2:5](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:2:5)
-
-
-**ולא**נמלט מדוחק דאכתי מתקנין לישנא יתירא הוא אליביה. אבל באמת לאו דיוקא הוא. דאין החטיטה בכלל מ"ש מתקנין. שהתיקון אינו אלא להסיר הקלקולים. המונעים ומפסידים המים המכונסים. והחטיטה יתרה עליה. שהיא לנקות ולהוציא כל מה שנפל לתוכן מצרורות וקסמין כדפריש הרע"ב. ואע"פ שאין מעכבים הנאת המים ושתייתן. ואין צורך כל כך להסירן משם:
-
-
-###### Lechem Shamayim on Mishnah Moed Katan 1:2:6
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:2:6](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:2:6)
-
-
-**וא"כ**איכא למימר דאשמעינן רבותא. לא זו שמתקנין אותן עד שיוסר הקלקול. ויהיו ראויין להספיק מים בטוב. אלא אפי' טירחא יתרה שאינה צריכה כל כך. כגון לחטטן ולנקרן היטב. אף שבלא זאת ראויין הן לתשמיש. גם זה התירו בצרכי רבים. וכן נראה יותר לפי שהחטיטה היא תוס' תיקון וההעמק בדבר. כמו שאמרו בגיד הנשה [חולין דף צ"ב ע"ב] צרי' לחטט אחריו וק"ל:
+**או שלא היה מופלא של ב"ד שם** עתי"ט בשם הר"מ. **ש"מ** דס"ל מופלא אינו מן המנין. **והשתא** מצינן למימר דאתיא מתני' אפי' כר"י (דרפ"ק דסנהדרין) דמודה נמי ר"י דהוה אחד מופלא ע"ג השבעים. והוא אב"ד. וכ"כ תו' בסנהדרין (יו"ב) ד"ה אחד ממונה כו'. ועיין עוד תו' דסוכה (נא"ב) ומ"ש שם בחי"ג בס"ד. ולרבנן דר"י. ע"ב סנהדרין היו עם המופלא. שהוא האב"ד. או הנשיא שלהם. ואינו מן החשבון. והיינו דתנן בפ"ק דזבחים אמר ב"ע מקובלני מפי ע"ב זקנים.
 
 
 
 ### Mishnah 5
 
-###### Lechem Shamayim on Mishnah Moed Katan 1:5:1
+###### Lechem Shamayim on Mishnah Horayot 1:5:1
 
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:5:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:5:1)
-
-
-**ר"מ אומר רואין.**עמ"ש בחי' בגמרא פ' ואלו מגלחין. ובזבחים פ' טבול יום. במאמר מי ראה נגעי מרים וצריך לפנים:
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/1:5:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/1:5:1)
 
 
-###### Lechem Shamayim on Mishnah Moed Katan 1:5:2
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:5:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:5:2)
-
-
-משנה לחם
-**בתחלה**עמ"ש בס"ד בשי"ע.
-
-
-###### Lechem Shamayim on Mishnah Moed Katan 1:5:3
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:5:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:5:3)
-
-
-משנה לחם
-**לא יעורר על מתו** פשוט דהיינו דווקא מתו שחייב להתאבל עליו. משו"ה לא קתני על מת. ועמ"ש בס"ד בסוף דרוש הספד. שקראתיו שאגת אריה.
-
-
-
-### Mishnah 7
-
-###### Lechem Shamayim on Mishnah Moed Katan 1:7:1
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:7:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:7:1)
-
-
-משנה לחם
-**אין נושאין**אף בלי סעודה. **אבל** מארסין ובלבד שלא יעשה סעודה.
-
-
-###### Lechem Shamayim on Mishnah Moed Katan 1:7:2
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:7:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:7:2)
-
-
-משנה לחם
-**ועושה אשה תכשיטיה**ע"פ רע"ב. ומעברת סכין ע"פ שלמטה. **צ"ל** אחר שגבהו בנות ציון. עחי"ג פכ"ג דן.
-
-
-
-### Mishnah 10
-
-###### Lechem Shamayim on Mishnah Moed Katan 1:10:1
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:10:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/1:10:1)
-
-
-משנה לחם
-**וכל כבשין** לענין מ"ש תי"ט בשם הר"מ בחבו'. **עמ"ש** בס"ד רפ"ד דמעשרות.
+**שאף אלו כו'.** עתי"ט. **ועיין** מ"ש בחי"ג סוטה (יז"א).
 
 
 
@@ -17208,191 +17040,147 @@ Version (He): Jerusalem, 1978 (Segments: 36, License: PD)
 
 ### Mishnah 3
 
-###### Lechem Shamayim on Mishnah Moed Katan 2:3:1
+###### Lechem Shamayim on Mishnah Horayot 2:3:1
 
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/2:3:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/2:3:1)
-
-
-**וכולן אם כיוונו מלאכתן במועד יאבדו.**פירש הרע"ב וכן הרמב"ם ז"ל ב"ד מאבדין אותו ממון ועושין אותו הפקר. וקשיא מנלן להפקיר דלישנא דיאבדו לא משמע אלא שיהא מונח בלי מלאכה ויאבד. ונ"מ דאולי לא תאבד ויעשם לאחר המועד עכ"ל בתי"ט. ועוד הוסיף לתמוה על רש"י שהחמיר יותר שאסור ליהנות מהן:
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/2:3:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/2:3:1)
 
 
-###### Lechem Shamayim on Mishnah Moed Katan 2:3:2
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/2:3:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/2:3:2)
+**אין חייבין כו' אלא כו' עם שגגת המעשה כו'.** ואילו משיח לא קתני. משום פלוגתא דרבי ורבנן.
 
 
-**ומשמע**מלשונו זה דמאן דס"ל ב"ד מפקירין אותה מלאכה. אפי' בכיוון מלאכתו בלבד. דהיינו מה שהניחה עוד למועד. ועל המחשבה הוא נענש. אע"פ שנמנע ולא עשאה במועד. תאבד ולא תיעשה אפי' אחר המועד:
+
+### Mishnah 5
+
+###### Lechem Shamayim on Mishnah Horayot 2:5:1
+
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/2:5:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/2:5:1)
 
 
-###### Lechem Shamayim on Mishnah Moed Katan 2:3:3
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/2:3:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/2:3:3)
+**ע"פ** רע"ב שכתב ואין הנכה כו' אלא כהן משוח ונשיא חייבין כו'.
 
 
-**וזה**דבר בטל ומי ראה או שמע כזאת. ולא אמרה אדם מעולם. שגם הרמב"ם המחמיר וסובר שהולכת לאיבוד לגמרי. לא אמר כן אלא בעבר ועשאה במועד. וצירף המחשבה למעשה. אבל שיהא נדון בב"ד על הכוונה. ואפי' מחשבתו ניכרת שרצה לעשותה במועד. והזמין עצמו לכך. ומנעוהו ולא הוציא מחשבתו לפועל. בין בטובה בין ע"י כפייה. שאע"פ שלא באה המחשבה לידי מעשה. תאסר מלאכתו לעולם. לא זו ולא כיוצא בה שמענו.
+###### Lechem Shamayim on Mishnah Horayot 2:5:2
+
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/2:5:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/2:5:2)
 
 
-###### Lechem Shamayim on Mishnah Moed Katan 2:3:4
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/2:3:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/2:3:4)
+**כ"ג** איתיה בעולה ויורד. דמתמנה בפה. כמו שמסתלק בזה. **כמ"ש** תו' (יומא יב"ב) וכן נשיא שעבר. ע"ש ולקמן. ותדע איך ומי הנשיא שעובר.
 
 
-**ומחמת**הכוונה והמחשבה הרעה אינו נקנס אליבא דכ"ע. אלא שלא תתקיים כוונתו לגמור מלאכתו במועד. אפי' מה שהיה מותר לו בלא מתכוין. עכשיו נאסרה עליו מכל וכל. אבל לא לאוסרה עליו עולמית. אף לאחר המועד. שבזה גם רש"י והר"מ ז"ל מודים. והוא דבר פשוט וברור:
+###### Lechem Shamayim on Mishnah Horayot 2:5:3
+
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/2:5:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/2:5:3)
 
 
-###### Lechem Shamayim on Mishnah Moed Katan 2:3:5
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/2:3:5](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/2:3:5)
-
-
-**ואין**בין דברי הרמ"ך והרמב"ם אלא שהרמ"ך סובר דיאבדו דתנן. שמונעין אותו מלעשותה. ומתוך כך תאבד מעצמה. אבל בידים אין מאבדין. אפי' עבר ועשה. והרמב"ם ס"ל בעבר ועשה. מאבדין אותה בידים. וזה דבר מוכרח. ושיטתו היא הנכונה. ולדברי הרמ"ך נמצא חוטא נשכר וצ"ע:
-
-
-###### Lechem Shamayim on Mishnah Moed Katan 2:3:6
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/2:3:6](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/2:3:6)
-
-
-משנה לחם
-**בלח"ש**ס"פ שמעני ודאיבעיא לן בכיוון מלאכתו במועד ומת אם קנסו בנו אחריו. היינו לבטלו ממנה במועד. אע"פ שהרי הוא אנוס. ולא כיוונה הוא למועד.
-
-
-###### Lechem Shamayim on Mishnah Moed Katan 2:3:7
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/2:3:7](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/2:3:7)
-
-
-משנה לחם
-**שם**ס"פ וצ"ע. ועמו"ק עוד בענין אם קנסו בנו אחריו.
+**והמשיח מביאין שעירה** לרבי. בשגגת מעשה כהדיוט. ולרבנן. עם העלם דבר. כשאר מצות.
 
 
 
 ## Chapter 3
 
 
-### Mishnah 3
+### Mishnah 2
 
-###### Lechem Shamayim on Mishnah Moed Katan 3:3:1
+###### Lechem Shamayim on Mishnah Horayot 3:2:1
 
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:3:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:3:1)
-
-
-**ואלו כותבין במועד כו' מתנה.**כתב הרע"ב אי לא כתיב לה מפסיד המקבל דשמא יחזור בו הנותן. וכתב תי"ט לא חזרה ממש דהא מתנת בריא בלא קנין לא סגי. אלא שיחזור ממה שהיה ויאמר לא כך היה עכ"ל:
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:2:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:2:1)
 
 
-###### Lechem Shamayim on Mishnah Moed Katan 3:3:2
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:3:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:3:2)
-
-
-**ואיני**מבין לשונו זה. דאי בדקיימי עדי קנין. ליחזי היכי קאמרי סהדי. ואיך יחזור ממה שהיה לפי שיטתו. ואי בדליתינהו. יאמר להד"מ ויחזור חזרה ממש:
-
-
-###### Lechem Shamayim on Mishnah Moed Katan 3:3:3
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:3:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:3:3)
-
-
-**והאמת**לדעתי דחיישינן שיחזור בו חזרה גמורה. ואע"ג דבמתנת בריא דאית בה קנין עסקינן. מה בכך אפ"ה מצי מיהדר ביה. לדעת רשומי הפוסקים. דאע"ג דסתם קנין לכתיבה עומד. ולא צריך אימלוכי. מ"מ אם מוחה הנותן קודם הכתיבה יכול לחזור בו:
-
-
-###### Lechem Shamayim on Mishnah Moed Katan 3:3:4
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:3:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:3:4)
-
-
-**ולכ"ע**בשטר חוזר. אע"פ שאין זוכה במתנה. דשיעבוד צריך לימלך כבפ"ק דמציעא. וכאותה שאמרו בקידושין. שני שדות הן זכו בשדה זו לפלוני חוזר בשטר. אע"פ שאינו חוזר בשדה. דמצי למימר לא ניחא לי דליפשו שטרי עלואי. והא ודאי אית ליה פסידא למקבל. אם יחזור בו הנותן. מלכתוב לו השטר באחריות. ותו דילמא מיתו סהדי:
+**וכן הנשיא שעבר מגדולתו** מוקי ליה בגמרא שנצטרע. כדאשכחן בעוזיה. והיינו משום דמצורע חשוב כמת. **נראה** דבאופן אחר לא משכחינן דעבר מגדולתו. אפילו העבירוהו. כענין שאירע באמציה. שהיה תפוס ביד יואש מי"ש. וכן כשקשרו עליו וינס לכישה. מלך עוזיה בנו במקומו ט"ו שנה. אעפ"כ דין נשיא היה לו. וכן אתה מוצא ביהואחז יהויכין צדקיהו. שהועברו מגדולתם. בודאי מעלת נשיאותם לא עברה בשביל כך. שאין אדם יכול להפקיעה מהם כל ימי חייהם. **גם** נ"ל. זהו דווקא. במלכי בית דוד שניתנה לו המלכות ולזרעו ברית מלח עולם. משא"כ במלכי ישראל. אע"פ שבעודם בגדולתם. דין נשיא להם. כמ"ש בגמ' אבל משעברו. עברו. והרי הן כהדיוט לעולם.
 
 
 
 ### Mishnah 4
 
-###### Lechem Shamayim on Mishnah Moed Katan 3:4:1
+###### Lechem Shamayim on Mishnah Horayot 3:4:1
 
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:4:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:4:1)
-
-
-**אין כותבין שטרי חוב במועד.**כתב הרע"ב הואיל ויכול לכותבו לאחר המועד. ופירש בתי"ט דהכא מסתמא ליכא למיחש שמא יאמר לא כך היה כיון שהלוהו לא יהיה לוה רשע ולא ישלם עכ"ל:
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:4:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:4:1)
 
 
-###### Lechem Shamayim on Mishnah Moed Katan 3:4:2
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:4:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:4:2)
+**אין בין כהן משיח כו'.** עמ"ש בס"ד מ"ו פ"ב דמכות.
 
 
-**זהו**דוחק מבואר והנסיון יוכיח ההפך. וכל אשראי ספק אתי ואפי' באגב גבייה בעי. כל שכן בע"פ:
+###### Lechem Shamayim on Mishnah Horayot 3:4:2
+
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:4:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:4:2)
 
 
-###### Lechem Shamayim on Mishnah Moed Katan 3:4:3
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:4:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:4:3)
-
-
-**אלא**תהא במאמינו. דיקא נמי דקתני סיפא ואם אינו מאמינו. ותו דאפי' לא הימניה. אלא אדעתא דנכתוב ליה שטרא. אי דאמר ליה על מנת כן אני מלווך. נהדרו זוזי למרייהו. כי לא איצטריכו ליה להיאך. ואי דלא אמר ליה על מנת. אלא סתמא אוזפיה. ודאי לא מצי הדר ביה. דהאי אמר ליה מאי אית לי למיעבד. אנא הא קאימנא. ורבנן הוא דמעכבי עילואי למכתב שטרא:
-
-
-###### Lechem Shamayim on Mishnah Moed Katan 3:4:4
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:4:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:4:4)
-
-
-**והשתא**אע"ג דבודאי איכא למיחש לפסידא בגווני טובא. אפ"ה אנן לא חיישינן ליה. דאיהו דאפסיד אנפשיה. דהוה ליה שלא להלוות עד אחר המועד. מאחר שאינו לוה לצורך המועד וק"ל:
-
-
-###### Lechem Shamayim on Mishnah Moed Katan 3:4:5
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:4:5](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:4:5)
-
-
-**ואם אינו מאמינו.**ולוה צריך למעות לצורך י"ט. אי נמי אפי' שלא לצורך המועד. ואינו מוצא אח"כ מי שילוונו. דהו"ל כדבר האבוד:
-
-
-###### Lechem Shamayim on Mishnah Moed Katan 3:4:6
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:4:6](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:4:6)
-
-
-משנה לחם
-**בספר עזרא**חברו פט"ו דכלים **בין** לגרסת הספר. ובין למאן דגרס העזרה. אין להפליא אם היו צריכין להגיהו. כי עם היותו ודאי נכתב מתחלה בדיוק כהלכתו. ולא היה צריך לתקנו בחסרות ויתרות. וכ"ש באותיות ופרשיות וכל דקדוקי סופרים. בלי ספק היא היתה תורת ה' תמימה. מום אין בה. אלא שיד הזמן אולי שלטה בו. שנטשטשו אותיות. או קפצה מעליהן הדיו. **אבל** גרסת העזרה היא עיקר. כמ"ש בכלים בכה"ס בלי נ"א. עם שקרוב הדבר. שס"ת של עזרה בב"ש. של עזרא היה שכתבו או הגיהו כתקנו.
-
-
-###### Lechem Shamayim on Mishnah Moed Katan 3:4:7
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:4:7](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:4:7)
-
-
-משנה לחם
-**הסמוכות למטה** מוכח בהדיא שאין לבטל הנשים מלצאת. וכ"ה בהדיא בגמרא פ"ב דסנהדרין מקום שנהגו כו'. ומפרש התם טעמא. **עמ"ש** בס"ד בי"ד (סשנ"ט) ובמו"ק א"ח (סימן שי"א).
-
-
-
-### Mishnah 5
-
-###### Lechem Shamayim on Mishnah Moed Katan 3:5:1
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:5:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:5:1)
-
-
-**עיין**פי' הרע"ב שכתב ז"נ ובכפיית המטה שתהיינה המטות כפויות ע"ג קרקע וישן בהם. בתשו' הריב"ש מפורש היטב ענין כפיית המטה ע"ג קרקע. דהיינו לפי שהיו מטותיהן עומדות על רגליהם. ואין להם נקליטין למעלה. וכשכופין אותן נמצא גב המטה מושכב שטוח ע"ג קרקע. וצריך הוא לשכב עליה דווקא. ולא על מטה זקופה. וזה מבואר שאסור לאבל לישן במטה עכשיו שלא נהגו בכפיית המטה. מיהא ודאי לא סגי אלא ע"ג קרקע דווקא. וכמ"ש בתשו' והוא פשוט מאד. וכ"כ גם האחרונים ז"ל. ולא נסתפק בה אדם מעולם. ולהוציא מדעת א' מהמתחסדים שפטפט כנגד זה:
+**ואין בין כהן משמש לכהן שעבר** עיין בס' באר שבע שהאריך בלשון הגמרא כשאמרו משוח קודם למרובה. היאך אפשר דלהוו בזמן אחד. ועיין בלח"ש פ"ק דיומא. ועתה ראיתי להרב הנ"ל שנגע ג"כ בזה ודחהו. דא"כ לא נקרא משוח. אלא כהן שעבר כו'. ואת"ל הא דקאמר משוח קודם למרובה איירי לאחר יוה"כ כו'. והא דקאמר מרובה קודם למשוח שעבר מחמת קריו איירי ביה"כ עצמו. גם זה א"א דא"כ לא הי"ל לקרותו להראשון משוח ולשני מרובה אלא הו"ל לקרותו לראשון כהן משמש. ולשני כהן שעבר. **ולענ"ד** מה שדחה. הוא האמת. ואין בו שום דוחק כל עיקר. ואי משום כהן שעבר. לא קשיא מידי. דכהן שעבר פירושו. שהועבר מן הכהונה גדולה לגמרי. כגון מחמת חולי או זקנה שאינו יכול לשמש עוד. והוצרכו למנות אחר תחתיו בחייו. או מחמת אלמות המלכים. שאפשר ארע בבית ראשון ג"כ. כמו שהיה מצוי בבית שני. זה פשוט. **מעתה** בכדי טרח בס' הנ"ל בכל שקלא וטריא אריכא ההוא. ולא אסיק מניה אלא כדמסיק תעלא מבי כרבא.
 
 
 
 ### Mishnah 7
 
-###### Lechem Shamayim on Mishnah Moed Katan 3:7:1
+###### Lechem Shamayim on Mishnah Horayot 3:7:1
 
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:7:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:7:1)
-
-
-**ואין אומרים ברכת אבלים.**עמ"ש רפ"ד דמגילה בלע המות לנצח וגו':
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:1)
 
 
-###### Lechem Shamayim on Mishnah Moed Katan 3:7:2
-
-[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:7:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Moed%20Katan/r/3:7:2)
+**האיש קודם להחיות** והאשה לכסות כו'. להיות מסיק ב"י דה"פ. להצילם אם טובעים בנהר. ונקט כסות וה"ה לאכילה דחד טעמא הוא ע"כ.
 
 
-סליקא לה מסכת מועד קטן בס"ד
+###### Lechem Shamayim on Mishnah Horayot 3:7:2
+
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:2)
+
+
+**ר"ל** שאין דרכה של אשה לחזר על הפתחים. כמו האיש. **מיהו** נ"ל פשוט דהיינו כשאין שם סכנת נפש. אבל אם יש פקוח נפש בדבר. כגון שצריך לפרנס איש ואשה כאחת. אם לא ימותו ברעבון. ואין שם כדי לפרנס שניהם. או שהם חולים. וצריך להאכילם. כה"ג ודאי האיש קודם. ובכלל להחיות הוא דהוי.
+
+
+###### Lechem Shamayim on Mishnah Horayot 3:7:3
+
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:3)
+
+
+**ולהוציאה מבית השבי** עיין אבן בוחן.
+
+
+###### Lechem Shamayim on Mishnah Horayot 3:7:4
+
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:4)
+
+
+**בזמן ששניהם עומדים לקלקלה** מזומנים לכך. **אע"ג** דשבי כולהו איתנהו ביה מסתמא. א"ה לא דמי להיכא דידעינן בודאי דרוצים לקלקלו.
+
+
+###### Lechem Shamayim on Mishnah Horayot 3:7:5
+
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:5](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:5)
+
+
+**א"נ** השתא מיירי בנכרים שבקשו מישראל. לתת להם איש או אשה לקלקל עמהם. נותנין להם אשה קודם. דומיא דמעשה שהיה בפלגש בגבעה (ולמדנוה ג"כ מן התורה. ע"פ המחשבה עכ"פ) **ואע"ג** דתנן התם אל ימסרו להם נפש אחת מישראל. היינו בשוין. ר"ל שכולן נשים. או כולם אנשים. דמאי חזית דדמא דהיאך סומק טפי כו'. אבל איש קודם לאשה מטעם הירושלמי. **וא"ת** למאי צריך לטעמא דאין דרכו בכך. תיפוק ליה דאיהו חמיר. **וי"ל** לא נצרכה אלא לנערה המאורסה. אע"ג דחמירא וגורם ממזרות (אע"פ שהולד כשר אליבא דהילכתא) **גם** יש לחוש שנאסרת על בעלה. כשנמסרת ברצון. **א"נ** שאני הכא. דאיירי כשיד גוים תקיפה על עצמן. ואין ספוק בידינו לפדות אלא אחד. והתם בתרומות בלמסור בידים עסקינן. דכה"ג דילמא לא שנא איש או אשה. לעולם אין מוסרין. אע"ג דתנן התם נשים. אורחא דמילתא הוא דנקט ומעשה שהיה. מאן לימא דשפיר עבד.
+
+
+###### Lechem Shamayim on Mishnah Horayot 3:7:6
+
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:6](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:6)
+
+
+**לקלקלה** פירש רע"ב לביאה כו'. **כלומר** האשה לביאה. והאיש למשכב זכור. דכה"ג שניהם קרקע עולם נחשבים. **ונ"ל** שהוא הדין לאיש שרוצים לאנסו שיבוא על הערוה (וכותית בכלל. כמ"ש בס"ד בפנת אבן בוחן) וכן האשה. אע"ג דלכאורה כה"ג הו"ל האיש דרכו בכך. פשיטא שהאיש קודם. או משום הך טעמא גופא דירושלמי. שאין דרכו בכך. כי האיש דרכו לכבוש. ולא להכבש. ואם משום שקדושתו מרובה. **ועוד** דשאני אשה דקרקע עולם. ובאיש אין קשוי אלא לדעת. ואפילו המוקשה. מיהת איש חמיר.
+
+
+###### Lechem Shamayim on Mishnah Horayot 3:7:7
+
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:7](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:7)
+
+
+**וממזר לנתין** זה בא מטפה כשרה כו'. ואפילו ממזרת שילדה מעבד ונכרי שהולד ממזר ע"כ.
+
+
+###### Lechem Shamayim on Mishnah Horayot 3:7:8
+
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:8](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:8)
+
+
+**ונ"ל** ההיא לאו משום צד עבדות שבו. שהיא טפה פסולה. היא גרמה לו. דהא קיי"ל עבד וגוי הבא על בת ישראל. הולד כשר אפילו מאשת איש. דרחמנא אפקריה לזרעיה. וכמאן דליתיה דמי. א"כ אין כאן שום טפה פסולה מצד זה. רק מצד אמו. שהולד כמותה. ולא גרע מנה. דמהני לה שבאה מטפה כשרה. **מ"מ** נ"ל דבן הישראלית מגוי ועבד. וישראל גמור. הישראל הוא קודם לכל דבר. דהא קיי"ל מזהמין את הולד ופסול לכהונה. נמצאת קדושת ישראל מרובה. אע"פ שזולת זה גם הראשון דינו כישראל לכל דבריו.
+
+
+###### Lechem Shamayim on Mishnah Horayot 3:7:9
+
+[https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:9](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Horayot/r/3:7:9)
+
+
+ברוך שעזרני לסיים סדר נזיקין. ויצילני ממעיקין ומזיקין. ויעזרני על דבר כבוד שמו ותורתו להתחיל סדר קדשים. ולגמור כל הש"ס בבאורים ישרים הכרחיים ולמלאות החסר בפירושים. ולהרים מכרם חמד המשנה כל אבני מכשול בהבנה ולהכות בסלעי העיון הקשים. ויזובו מים צלולים מים קרים נוזלים יבכר פירות לחדשים. והיה פריו למאכל ועלהו לתרופה להשביע נפש שוקקה ולרוות כל צמא למים לשמוע כלמודים דבר ה' דורשים יומם ולילה ולא חשים.
 
 
 
@@ -17437,7 +17225,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 
 
 משנה לחם
-**החטים והשעורים והכוסמין**כ"ה נוסח תי"ט. **ותימה**דאזיל בתר איפכא. דאי לשון תורה נקיט תנא דידן. אי הכי ודאי איבעי ליה למיתני כולהו במ"ם. וכדאיתא בנוסח משנה שבתלמוד בבלי. ואי נסיב לשון חכמים כי אורחיה. לאחלופי מ"ם הרבים בנו"ן הכי נמי ניתני חטין ושעורין. וכדגרס בירושלמי. ואי איתא דאיכא הכא לפלוגי בגירסא. איפכא מסתברא וה"ג. החטין והשעורים וכוסמים. דהויא מילתא מציעתא. וזכר למקרא. כתוב הדר הוא ביחזקאל (ד) דכתיבי הנך תלתא גבי הדדי. ונסיב חטין לחוד בנו"ן. ושארא במ"ם. הילכך מאן דתני הכי. לא משתבש. ומ"ד בחד מתרי לישני דלעיל. לא משתבש. אבל השונה כמ"ש בס' התי"ט. ודאי הדווקנין תופסין אותו על כך.
+**החטים והשעורים והכוסמין** כ"ה נוסח תי"ט. **ותימה** דאזיל בתר איפכא. דאי לשון תורה נקיט תנא דידן. אי הכי ודאי איבעי ליה למיתני כולהו במ"ם. וכדאיתא בנוסח משנה שבתלמוד בבלי. ואי נסיב לשון חכמים כי אורחיה. לאחלופי מ"ם הרבים בנו"ן הכי נמי ניתני חטין ושעורין. וכדגרס בירושלמי. ואי איתא דאיכא הכא לפלוגי בגירסא. איפכא מסתברא וה"ג. החטין והשעורים וכוסמים. דהויא מילתא מציעתא. וזכר למקרא. כתוב הדר הוא ביחזקאל (ד) דכתיבי הנך תלתא גבי הדדי. ונסיב חטין לחוד בנו"ן. ושארא במ"ם. הילכך מאן דתני הכי. לא משתבש. ומ"ד בחד מתרי לישני דלעיל. לא משתבש. אבל השונה כמ"ש בס' התי"ט. ודאי הדווקנין תופסין אותו על כך.
 
 
 
@@ -17448,7 +17236,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/1:3:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/1:3:1)
 
 
-**עמ"ש**בס"ד מ"ה פ"ק דתרומות:
+**עמ"ש** בס"ד מ"ה פ"ק דתרומות:
 
 
 
@@ -17463,7 +17251,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 
 
 משנה לחם
-**ר"ע פוטר**צל"ע אי מיירי נמי ביצאו אחר שנתחייבו. מי גרע ממוכר פירותיו לגוי. אחר שבאו לעונת המעשרות. ועל פי מ"ש בס"ד רפ"ב דדמאי. ניחא. דודאי לא איירי הכא. אלא בדיגון גוי. ע"ש. **ואתי**שפיר נמי דלא קתני הוציאום. דמשמע בכונה להפקיע ממעשר. יצאו קתני מאליהן. שלא לדעת ישראל (דכותה ספ"ג דיבמות דייקינן בגירסא. דהחליפו הוה משמע במתכוין. ושנינן תני הוחלפו. דמשמע באונס. כל פועל. פועל ברצון ובחירה מן הסתם. וכל נפעל. אינו נקשר לרצונו. אבל מקבל הפעולה בהכרח ע"פ הרוב). **וי"ל**רישא נמי נקטה שנכנסו. לרבותא. דאפ"ה חייבין. וסתמו כפירושו. דאיירי ודאי בגמרו בא"י ביד ישראל. דאטו מי עדיפי מפירות הארץ בארץ. והשתא ניחא טפי. דסיפא דומיא דרישא. הכל הולך אחר הגמר.
+**ר"ע פוטר** צל"ע אי מיירי נמי ביצאו אחר שנתחייבו. מי גרע ממוכר פירותיו לגוי. אחר שבאו לעונת המעשרות. ועל פי מ"ש בס"ד רפ"ב דדמאי. ניחא. דודאי לא איירי הכא. אלא בדיגון גוי. ע"ש. **ואתי** שפיר נמי דלא קתני הוציאום. דמשמע בכונה להפקיע ממעשר. יצאו קתני מאליהן. שלא לדעת ישראל (דכותה ספ"ג דיבמות דייקינן בגירסא. דהחליפו הוה משמע במתכוין. ושנינן תני הוחלפו. דמשמע באונס. כל פועל. פועל ברצון ובחירה מן הסתם. וכל נפעל. אינו נקשר לרצונו. אבל מקבל הפעולה בהכרח ע"פ הרוב). **וי"ל** רישא נמי נקטה שנכנסו. לרבותא. דאפ"ה חייבין. וסתמו כפירושו. דאיירי ודאי בגמרו בא"י ביד ישראל. דאטו מי עדיפי מפירות הארץ בארץ. והשתא ניחא טפי. דסיפא דומיא דרישא. הכל הולך אחר הגמר.
 
 
 
@@ -17496,7 +17284,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 
 
 משנה לחם
-**האשה יושבת**התחיל בדין האשה. לפי שעליה הדבר מוטל. שהיא חייבת במלאכת אפית הפת. כדתנן מ"ה פ"ה דכתובות. ולכן היא נענשת על עון חלה. כמ"ש ספ"ב דשבת. **ונ"ל** שהמצוה שלה היא. שהנשים נצטוו עליה ביחוד (מלבד טעם הנ"ל. שעוסקת בתקון הלחם. לתת טרף לביתה. כבר אמרו רז"ל שנצטוותה האשה במצות חלה. לפי שאיבדה חלתו של עולם) למאי נפקא מנה לעשרה זהובים דשכר מצוה וברכה. ולא מיבעיא אחר שקדם ונטל חלה מעיסתה. ברשות בעלה. שאע"פ שחלתו חלה ודאי. חייב לשלם לה עשרה זהובים. אלא אפילו בעלה גופיה. דעסה דידיה היא. נמי מיחייב אי קדים ועביד. דמצוה לאשה היא. דזכי לה רחמנא. ועלה דידה רמיא. וכמו שסובלת העונש בגללה. כך בדין הוא שתהא נוטלת השכר לעצמה. הכין חזי לי בס"ד. **מנה** שמעת תו. דהיכא דליתה לאשה. לא מיבעיא לאהדורי בתר איתתא למיסב חלתא. (לא כמו שחושבין ההמון בטעות) אלא מצוה דבעל העסה היא. ויש לו לקיימה בעצמו. אע"ג דמצי משוי שליח. מיהת מצוה בו. מבשלוחו. ולענין נוסח הברכה עמש"ל פ"א מ"א.
+**האשה יושבת** התחיל בדין האשה. לפי שעליה הדבר מוטל. שהיא חייבת במלאכת אפית הפת. כדתנן מ"ה פ"ה דכתובות. ולכן היא נענשת על עון חלה. כמ"ש ספ"ב דשבת. **ונ"ל** שהמצוה שלה היא. שהנשים נצטוו עליה ביחוד (מלבד טעם הנ"ל. שעוסקת בתקון הלחם. לתת טרף לביתה. כבר אמרו רז"ל שנצטוותה האשה במצות חלה. לפי שאיבדה חלתו של עולם) למאי נפקא מנה לעשרה זהובים דשכר מצוה וברכה. ולא מיבעיא אחר שקדם ונטל חלה מעיסתה. ברשות בעלה. שאע"פ שחלתו חלה ודאי. חייב לשלם לה עשרה זהובים. אלא אפילו בעלה גופיה. דעסה דידיה היא. נמי מיחייב אי קדים ועביד. דמצוה לאשה היא. דזכי לה רחמנא. ועלה דידה רמיא. וכמו שסובלת העונש בגללה. כך בדין הוא שתהא נוטלת השכר לעצמה. הכין חזי לי בס"ד. **מנה** שמעת תו. דהיכא דליתה לאשה. לא מיבעיא לאהדורי בתר איתתא למיסב חלתא. (לא כמו שחושבין ההמון בטעות) אלא מצוה דבעל העסה היא. ויש לו לקיימה בעצמו. אע"ג דמצי משוי שליח. מיהת מצוה בו. מבשלוחו. ולענין נוסח הברכה עמש"ל פ"א מ"א.
 
 
 
@@ -17507,7 +17295,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/2:4:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/2:4:1)
 
 
-**הסל מצרפן.**מלשון הרע"ב נראה דר"א תרתי בעי נגיעה וצירוף סל. והכי מסיק נמי הר"ש. ופירוש זה יתכן לשני הגירסות. דאי גרסינן אף הרודה הכי פירושו אף שלא נשכו רק נגעו ורודה ונותן לסל מצרפן. ולמאן דגרס הרודה ה"ק נשיכה לחוד לא מהניא. אלא אע"פ שנשכו צריך נמי צירוף סל. וכתב בתי"ט שכ"ה גם בסמ"ג ולזה הסכים הב"ח בא"ח סי' תנ"ז. ודלא כחתנו הרב בט"ז ז"ל שם. דדחיק לפרושי לשון הסמ"ג והטור דלא בעי נגיעה בהדדי. אלא נגיעה ע"י כלי דבתר אפיה סגי לענין צירוף לכשיעור חלה ע"ש. והמעיין בדברי הר"ש והרע"ב כאן יראה שהדברים כמשמען כמו שסובר הרב חותנו ז"ל. ואני תמה מאד איך אפשר להעלות על הדעת דצירוף סל דבתר אפייה מהני לחייב בחלה. דהא דלא כהילכתא דקיי"ל גלגול מחייב ופוטר בחלה כדלקמן פ"ג. ואפילו כר"ע דאמר הכל הולך אחר הקרימה בתנור לא קיי"ל. כ"ש דליכא למימר דדי בצירוף סל בלי נגיעת העסות. כיון דאזלינן בתר גלגול לכל דבר. א"כ מאי מהני צירוף סל. הלא בשעת חובתה היתה פטורה ודוק. וכבר זכרתי זה בס"ד בהלכות פסח והוספתי לדקדק מלשון הגמ' דנהוג למיפא קפיזא ולא קאמר למילש וק"ל:
+**הסל מצרפן.** מלשון הרע"ב נראה דר"א תרתי בעי נגיעה וצירוף סל. והכי מסיק נמי הר"ש. ופירוש זה יתכן לשני הגירסות. דאי גרסינן אף הרודה הכי פירושו אף שלא נשכו רק נגעו ורודה ונותן לסל מצרפן. ולמאן דגרס הרודה ה"ק נשיכה לחוד לא מהניא. אלא אע"פ שנשכו צריך נמי צירוף סל. וכתב בתי"ט שכ"ה גם בסמ"ג ולזה הסכים הב"ח בא"ח סי' תנ"ז. ודלא כחתנו הרב בט"ז ז"ל שם. דדחיק לפרושי לשון הסמ"ג והטור דלא בעי נגיעה בהדדי. אלא נגיעה ע"י כלי דבתר אפיה סגי לענין צירוף לכשיעור חלה ע"ש. והמעיין בדברי הר"ש והרע"ב כאן יראה שהדברים כמשמען כמו שסובר הרב חותנו ז"ל. ואני תמה מאד איך אפשר להעלות על הדעת דצירוף סל דבתר אפייה מהני לחייב בחלה. דהא דלא כהילכתא דקיי"ל גלגול מחייב ופוטר בחלה כדלקמן פ"ג. ואפילו כר"ע דאמר הכל הולך אחר הקרימה בתנור לא קיי"ל. כ"ש דליכא למימר דדי בצירוף סל בלי נגיעת העסות. כיון דאזלינן בתר גלגול לכל דבר. א"כ מאי מהני צירוף סל. הלא בשעת חובתה היתה פטורה ודוק. וכבר זכרתי זה בס"ד בהלכות פסח והוספתי לדקדק מלשון הגמ' דנהוג למיפא קפיזא ולא קאמר למילש וק"ל:
 
 
 ###### Lechem Shamayim on Mishnah Challah 2:4:2
@@ -17516,7 +17304,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 
 
 משנה לחם
-**הרודה**מלשון מקרא רדה הדבש. ענין לקיחה והורדת הדבר הנדבק. מן הדופן שהוא דבוק בו. כענין הדבש בכורתו. שנדבק בדופנותיה. וכן היתה אפית הפת בימיהם. ע"י הדבקה בתנור.
+**הרודה** מלשון מקרא רדה הדבש. ענין לקיחה והורדת הדבר הנדבק. מן הדופן שהוא דבוק בו. כענין הדבש בכורתו. שנדבק בדופנותיה. וכן היתה אפית הפת בימיהם. ע"י הדבקה בתנור.
 
 
 
@@ -17527,7 +17315,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/2:5:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/2:5:1)
 
 
-**וגזל ביד כהן.**צ"ע מאי שנא מהא דתנן התם בבכורות פ"ח [דנ"א ע"א] כתב ליתן לו ח' סלעים. חייב ליתן לו ובנו אינו פדוי. והא התם נמי נפיק מניה חורבא דאתי למימר דבנו פדוי:
+**וגזל ביד כהן.** צ"ע מאי שנא מהא דתנן התם בבכורות פ"ח [דנ"א ע"א] כתב ליתן לו ח' סלעים. חייב ליתן לו ובנו אינו פדוי. והא התם נמי נפיק מניה חורבא דאתי למימר דבנו פדוי:
 
 
 ###### Lechem Shamayim on Mishnah Challah 2:5:2
@@ -17535,7 +17323,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/2:5:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/2:5:2)
 
 
-**וי"ל**דהתם לא חיישינן להכי כיון דכי משלם לו מן התורה בנו פדוי. ואדרבה משו"ה הפקיעו ממונו. כדי שלא יאמרו פודין בשטרות ודוק:
+**וי"ל** דהתם לא חיישינן להכי כיון דכי משלם לו מן התורה בנו פדוי. ואדרבה משו"ה הפקיעו ממונו. כדי שלא יאמרו פודין בשטרות ודוק:
 
 
 ###### Lechem Shamayim on Mishnah Challah 2:5:3
@@ -17544,7 +17332,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 
 
 משנה לחם
-**וקפשה**פירש ר"מ כמו וכבשה. וכתב שכן באה זאת המלה במקומות בע"א. **ואנכי** לא ידעתי אנה כ"א במקרא פ"א הכפישני. בחלוף אותיות החך.
+**וקפשה** פירש ר"מ כמו וכבשה. וכתב שכן באה זאת המלה במקומות בע"א. **ואנכי** לא ידעתי אנה כ"א במקרא פ"א הכפישני. בחלוף אותיות החך.
 
 
 
@@ -17568,7 +17356,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 
 
 משנה לחם
-**עיין**מ"ש רפ"ד דטבול יום בס"ד.
+**עיין** מ"ש רפ"ד דטבול יום בס"ד.
 
 
 ###### Lechem Shamayim on Mishnah Challah 2:8:2
@@ -17591,7 +17379,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/3:1:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/3:1:1)
 
 
-**ותטמטם.**לא הבנתי מ"ש התי"ט בענין זאת המלה. כי ידוע שענין טמטום וטמום א' הם אעפ"י שהם משקלות שונים שהרבה דוגמתן וק"ל. והטומטום נקרא כך ע"ש שהוא אטום ואינו ניכר בין נקבה לזכר.
+**ותטמטם.** לא הבנתי מ"ש התי"ט בענין זאת המלה. כי ידוע שענין טמטום וטמום א' הם אעפ"י שהם משקלות שונים שהרבה דוגמתן וק"ל. והטומטום נקרא כך ע"ש שהוא אטום ואינו ניכר בין נקבה לזכר.
 
 
 ###### Lechem Shamayim on Mishnah Challah 3:1:2
@@ -17600,7 +17388,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 
 
 משנה לחם
-**בלח"ש**סד"ה ותטמטם. ניכר. נ"ב בין נקבה לזכר.
+**בלח"ש** סד"ה ותטמטם. ניכר. נ"ב בין נקבה לזכר.
 
 
 
@@ -17611,7 +17399,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/3:6:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/3:6:1)
 
 
-**ואם ספק חייב.**עמ"ש התי"ט ומ"ש בס"ד ריש דמאי.
+**ואם ספק חייב.** עמ"ש התי"ט ומ"ש בס"ד ריש דמאי.
 
 
 ###### Lechem Shamayim on Mishnah Challah 3:6:2
@@ -17631,7 +17419,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/3:10:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/3:10:1)
 
 
-**הטבל.**למ"ש התוס' [ע"ז ד' ע"ג ע"ב ד"ה טבל] דלא הוי דבר שיש לו מתירין כשאין הבעלים. עמ"ש בס"ד בי"ד סי' קכ"ב:
+**הטבל.** למ"ש התוס' [ע"ז ד' ע"ג ע"ב ד"ה טבל] דלא הוי דבר שיש לו מתירין כשאין הבעלים. עמ"ש בס"ד בי"ד סי' קכ"ב:
 
 
 
@@ -17645,7 +17433,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/4:6:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/4:6:1)
 
 
-**להיות מפריש עליה והולך.**פשוט שמ"ש הרע"ב בשיטת הר"ש ז"ל אמרה למילתיה. ולא ידעתי כוונת התי"ט שתמה עליו. ועמ"ש בס"ד פ"ק דדמאי מ"ג:
+**להיות מפריש עליה והולך.** פשוט שמ"ש הרע"ב בשיטת הר"ש ז"ל אמרה למילתיה. ולא ידעתי כוונת התי"ט שתמה עליו. ועמ"ש בס"ד פ"ק דדמאי מ"ג:
 
 
 
@@ -17664,7 +17452,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/4:8:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/4:8:2)
 
 
-**נקל**לתרץ דהוה אמינא אדרבה זבין וזבו' עדיפי. דשאני ב"ק דמצי טביל. משא"כ זבין וזבות דלא מהני בהו טבילה. סד"א כי ליכא טהור וטבול יום אלא הני. לא תלך החלה לשרפה. אלא אכלי להו הני בטומאה. כיון דבאל"ה החלה טמאה היא. והטבילה חומרא דרבנן היא. היכא דאפשר כבב"ק. משו"ה אע"ג דהא תני ליה ב"ק. אצטריך ליה לאשמועינן נמי בהני. והוא דבר הגון מאד דכוותיה אשכחן ספ"ג דברכות [ד' כ"ו ע"א] גדולה מזו. דאע"ג דגזרו טבילה לב"ק. לא אחמירו בה גבי זבין וזבות ודוק:
+**נקל** לתרץ דהוה אמינא אדרבה זבין וזבו' עדיפי. דשאני ב"ק דמצי טביל. משא"כ זבין וזבות דלא מהני בהו טבילה. סד"א כי ליכא טהור וטבול יום אלא הני. לא תלך החלה לשרפה. אלא אכלי להו הני בטומאה. כיון דבאל"ה החלה טמאה היא. והטבילה חומרא דרבנן היא. היכא דאפשר כבב"ק. משו"ה אע"ג דהא תני ליה ב"ק. אצטריך ליה לאשמועינן נמי בהני. והוא דבר הגון מאד דכוותיה אשכחן ספ"ג דברכות [ד' כ"ו ע"א] גדולה מזו. דאע"ג דגזרו טבילה לב"ק. לא אחמירו בה גבי זבין וזבות ודוק:
 
 
 
@@ -17675,7 +17463,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/4:10:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/4:10:1)
 
 
-**מאלכסנדריא.**זו אינה אלכסנדריא שבמצרים. שבכל מקום שמזכיר אותה קוראה אלכסנדריא של מצרים כמו בפ' החליל. ואחרת היתה בא"י על שפת הים ומכבוש ראשון היא:
+**מאלכסנדריא.** זו אינה אלכסנדריא שבמצרים. שבכל מקום שמזכיר אותה קוראה אלכסנדריא של מצרים כמו בפ' החליל. ואחרת היתה בא"י על שפת הים ומכבוש ראשון היא:
 
 
 
@@ -17686,7 +17474,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/4:11:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Challah/r/4:11:1)
 
 
-**מאפמיא.**בפירוש הרא"ש הנדפס בש"ס החדשים ראיתי כאן דבר זר מאד. שנתחלף לו אפמיא זו באספמיא. שהיא ספרד ח"ל גמור. ורחוקים זה מזה כרחוק מזרח ממערב. ופשוט שהוא שיבוש ולא יצא דבר זה מפי הרא"ש רק מאיזה תלמיד טועה שהעתיק הספר והוסיף מדעתו. ואין בזה ספק כי מה ענין ספרד לסוריא. אף שעתידה גם היא להיות מכלל א"י. לחד פירושא במ"ר על קיני קניזי קדמוני. יהר"צ שנזכה ונירשם ב"ב ונביא מהם ביכורים ומעשר שני:
+**מאפמיא.** בפירוש הרא"ש הנדפס בש"ס החדשים ראיתי כאן דבר זר מאד. שנתחלף לו אפמיא זו באספמיא. שהיא ספרד ח"ל גמור. ורחוקים זה מזה כרחוק מזרח ממערב. ופשוט שהוא שיבוש ולא יצא דבר זה מפי הרא"ש רק מאיזה תלמיד טועה שהעתיק הספר והוסיף מדעתו. ואין בזה ספק כי מה ענין ספרד לסוריא. אף שעתידה גם היא להיות מכלל א"י. לחד פירושא במ"ר על קיני קניזי קדמוני. יהר"צ שנזכה ונירשם ב"ב ונביא מהם ביכורים ומעשר שני:
 
 
 ###### Lechem Shamayim on Mishnah Challah 4:11:2
@@ -17695,7 +17483,7 @@ Version (He): Jerusalem, 1978 (Segments: 26, License: PD)
 
 
 משנה לחם
-**מאפמיא**אין זו שום אחת מאותן שתי אפמיות הנזכרות בגמרא רפ"י יוחסין. דהנהו בדגלת (שהוא חדקל) איתנהו. וזאת אפמיא דסוריא. על נהר פרת עומדת. ועדיין היא ידועה בשם זה (כל זה צריך להציג לפני מ"ש כבר בלח"ש בדבור זה. וצריך למחוק משם תיבת מאפמיא תחלת הדבור. וכצ"ל ובפירוש הרא"ש כו').
+**מאפמיא** אין זו שום אחת מאותן שתי אפמיות הנזכרות בגמרא רפ"י יוחסין. דהנהו בדגלת (שהוא חדקל) איתנהו. וזאת אפמיא דסוריא. על נהר פרת עומדת. ועדיין היא ידועה בשם זה (כל זה צריך להציג לפני מ"ש כבר בלח"ש בדבור זה. וצריך למחוק משם תיבת מאפמיא תחלת הדבור. וכצ"ל ובפירוש הרא"ש כו').
 
 
 
@@ -17730,7 +17518,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:1)
 
 
-**הקלין שבדמאי.**לשון הרע"ב שהקלו חכמים על הפירות הללו וכו' דאית בהו תרי ספיקי. והא דבעינן תרי ספיקי. ולא סגי בספק נתעשרו. אע"ג דרוב ע"ה מעשרין [שבת ד' י"ג] וכודאי דמי דלא חיישינן למיעוטא בכל דוכתא כמ"ש גם בתי"ט בשם התו'. ומה שכתבו ז"ל הוא דחוק קצת. ואי איכא למימר דלא חשיב רובא. הכי הוא דאיכא למימר. משום דהוי רובא דליתא קמן לא אזלינן בתריה.
+**הקלין שבדמאי.** לשון הרע"ב שהקלו חכמים על הפירות הללו וכו' דאית בהו תרי ספיקי. והא דבעינן תרי ספיקי. ולא סגי בספק נתעשרו. אע"ג דרוב ע"ה מעשרין [שבת ד' י"ג] וכודאי דמי דלא חיישינן למיעוטא בכל דוכתא כמ"ש גם בתי"ט בשם התו'. ומה שכתבו ז"ל הוא דחוק קצת. ואי איכא למימר דלא חשיב רובא. הכי הוא דאיכא למימר. משום דהוי רובא דליתא קמן לא אזלינן בתריה.
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:2
@@ -17738,7 +17526,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:2)
 
 
-**אבל**הנראה לי עיקר כמ"ש בחי' בפ"ק דשבת (שבת ד' י"ג) דטעמא רבא איכא במילתא דלא אזול הכא בתר רובא לשווייה כודאי דהפירות מתחלתן אינן מעושרין. וקיי"ל [חולין ד' פ"ו] סמוך מיעוטא לחזקה ואיתרע ליה רובא:
+**אבל** הנראה לי עיקר כמ"ש בחי' בפ"ק דשבת (שבת ד' י"ג) דטעמא רבא איכא במילתא דלא אזול הכא בתר רובא לשווייה כודאי דהפירות מתחלתן אינן מעושרין. וקיי"ל [חולין ד' פ"ו] סמוך מיעוטא לחזקה ואיתרע ליה רובא:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:3
@@ -17746,7 +17534,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:3)
 
 
-**והשתא**דאתינן להכי בדין הוא דלהוי נמי כודאי טבל. אלא משום דאע"ג דחזקה שאינן מעושרין הויא חזקה מעליא. אכתי לא מהניא לאורועי לרובא דהא מסייעא ליה נמי חזקה דלא הוטבלו ולא נתחייבו מעולם ודוק:
+**והשתא** דאתינן להכי בדין הוא דלהוי נמי כודאי טבל. אלא משום דאע"ג דחזקה שאינן מעושרין הויא חזקה מעליא. אכתי לא מהניא לאורועי לרובא דהא מסייעא ליה נמי חזקה דלא הוטבלו ולא נתחייבו מעולם ודוק:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:4
@@ -17754,7 +17542,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:4)
 
 
-**נובלות התמרה.**כתב הרע"ב תמרים שאינן מתבשלין באילן וכו'. וי"א תמרים שהפילן הרוח קודם בישול עכ"ל. אפירושא קמא עמ"ש בס"ד פ"ו דברכות מ"ג. והא דהכא מספקא ליה והתם פשיטא ליה דבושלי כומרא נינהו לפום מאי דכתיבנא התם. היינו משום דהכין מסקינן בגמרא. דהתם בנובלות סתמא כ"ע ל"פ דבושלי כומרא נינהו. כי פליגי בנובלות תמרה דהכא. ולא איפסיקא הילכתא לענין משנתינו משו"ה ספוקי מספקא ליה:
+**נובלות התמרה.** כתב הרע"ב תמרים שאינן מתבשלין באילן וכו'. וי"א תמרים שהפילן הרוח קודם בישול עכ"ל. אפירושא קמא עמ"ש בס"ד פ"ו דברכות מ"ג. והא דהכא מספקא ליה והתם פשיטא ליה דבושלי כומרא נינהו לפום מאי דכתיבנא התם. היינו משום דהכין מסקינן בגמרא. דהתם בנובלות סתמא כ"ע ל"פ דבושלי כומרא נינהו. כי פליגי בנובלות תמרה דהכא. ולא איפסיקא הילכתא לענין משנתינו משו"ה ספוקי מספקא ליה:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:5
@@ -17762,7 +17550,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:5](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:5)
 
 
-**אבל**להרמב"ם בפירושו מיפשט פשיטא ליה הכא כמ"ד תמרי דזיקא. ויאות דהא סליק בקושיא מ"ד הכא נמי בושלי כומרא. אע"ג דנקטינן כללא דמשום קושיא לא דחינן מימרא מהלכה. היינו היכא דליכא פלוגתא במילתא. אבל הכא דאיכא דפליג וסבר דתמרי דזיקא נינהו הא מסתברא כוותיה:
+**אבל** להרמב"ם בפירושו מיפשט פשיטא ליה הכא כמ"ד תמרי דזיקא. ויאות דהא סליק בקושיא מ"ד הכא נמי בושלי כומרא. אע"ג דנקטינן כללא דמשום קושיא לא דחינן מימרא מהלכה. היינו היכא דליכא פלוגתא במילתא. אבל הכא דאיכא דפליג וסבר דתמרי דזיקא נינהו הא מסתברא כוותיה:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:6
@@ -17770,7 +17558,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:6](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:6)
 
 
-**ובכיצד**מברכין [ד' מ' ע"ב] פריך תלמודא אליבא דמ"ד תמרי דזיקא מדתנן הקלין שבדמאי ספיקן הוא דפטור הא ודאן חייב. ואי תמרי דזיקא ודאן אמאי חייב הפקירא נינהו. ומשני שעשאן. גורן דאמר מר הלקט השכחה והפאה שעשאן גורן הוקבעו. ואיכא למידק בה דפריך ודאן אמאי חייב. ואמאי לא נהי דודאן לא קאי אלא לענין מעשר כלומר שודאי לא נתעשרו. אבל לענין הפקר לא קמיירי דמ"מ אין ודאן שמור. אפ"ה מידי ספיקא לא נפקא דאיכא לספוקי בהו מיהת בשמור. והא בעינן תרי ספיקי בקלין שבדמאי וליכא. וא"כ אע"ג דסתמייהו הפקירא נינהו. כיון דאיכא נמי לספוקי בהו בשמור ובדלא אפקרינהו מספיקא לא נפקי ומחייבי בודאן שלא נתעשרו. וא"ה מאי פריך ודאן אמאי חייב. וכ"ש אם נאמר שהקושיא היא אפי' אודאן שמור. דלא חשיבי בהכי כיון דכ"ע אפקורי מפקרי להו. שאין לה מקום לפום רהיטא. דמכיון שמשתמרין אצלו לאו הפקרא נינהו:
+**ובכיצד** מברכין [ד' מ' ע"ב] פריך תלמודא אליבא דמ"ד תמרי דזיקא מדתנן הקלין שבדמאי ספיקן הוא דפטור הא ודאן חייב. ואי תמרי דזיקא ודאן אמאי חייב הפקירא נינהו. ומשני שעשאן. גורן דאמר מר הלקט השכחה והפאה שעשאן גורן הוקבעו. ואיכא למידק בה דפריך ודאן אמאי חייב. ואמאי לא נהי דודאן לא קאי אלא לענין מעשר כלומר שודאי לא נתעשרו. אבל לענין הפקר לא קמיירי דמ"מ אין ודאן שמור. אפ"ה מידי ספיקא לא נפקא דאיכא לספוקי בהו מיהת בשמור. והא בעינן תרי ספיקי בקלין שבדמאי וליכא. וא"כ אע"ג דסתמייהו הפקירא נינהו. כיון דאיכא נמי לספוקי בהו בשמור ובדלא אפקרינהו מספיקא לא נפקי ומחייבי בודאן שלא נתעשרו. וא"ה מאי פריך ודאן אמאי חייב. וכ"ש אם נאמר שהקושיא היא אפי' אודאן שמור. דלא חשיבי בהכי כיון דכ"ע אפקורי מפקרי להו. שאין לה מקום לפום רהיטא. דמכיון שמשתמרין אצלו לאו הפקרא נינהו:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:7
@@ -17778,7 +17566,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:7](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:7)
 
 
-**ואין**לומר משום דס"ל דאינן ראיין למאכל אדם כלל ואפי' אי לא אפקרינהו והן נשמרין אצלו בטלה דעתו דלעולם לא חזו. וא"כ אפי' ודאי נשמרין וודאי טבלים פטורים. והכי נמי פריך דלא שייך למתנינהו גבי דמאי דאפי' בודאי פטורין. הא ליתא דא"כ מאי קמשני בשעשאן גורן הא אמרת דבטלה דעתו דלאו מידי חזו. ואטו כי עשה גורן בדבר שאינו אוכל מי מיחייב בפאה ובמעשרות:
+**ואין** לומר משום דס"ל דאינן ראיין למאכל אדם כלל ואפי' אי לא אפקרינהו והן נשמרין אצלו בטלה דעתו דלעולם לא חזו. וא"כ אפי' ודאי נשמרין וודאי טבלים פטורים. והכי נמי פריך דלא שייך למתנינהו גבי דמאי דאפי' בודאי פטורין. הא ליתא דא"כ מאי קמשני בשעשאן גורן הא אמרת דבטלה דעתו דלאו מידי חזו. ואטו כי עשה גורן בדבר שאינו אוכל מי מיחייב בפאה ובמעשרות:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:8
@@ -17786,7 +17574,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:8](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:8)
 
 
-**לכן**נ"ל דהכי פירושא ודאי דתרתי ספיקי בעינן והני נמי אי איכא לספוקי בהו בנשמרין. הכי נמי דמחייבי אע"ג דסתמא הפקרא הוו. דמ"מ ודאן חייב דלא בטלה דעתו אם חשב עליהן לשומרן דודאי חזו לאכילה אע"ג דלא חשיבי כולי האי. ובחד ספיקא לא מקילינן בדמאי. והא דפריך ודאן נמי ליפטר. היינו משום דקס"ד דליכא לספוקינהו בנשמרין כלל כי אמרת תמרי דזיקא. כי איך אפשר להושיב שומרים לרוח שיפילם. וגם אינן חשובין כל כך לשכור להם שומרים. או להקיפן חומה וגדר. וכיון דסתמייהו לאו בחזקת שימור קיימי. לא חשיב תו ספק לגמרי. ולעולם הו"ל כודאי הפקר אע"ג דלא בטלה דעת האוכלן דודאי אוכל הוו אלא דלא חשיבי להיות משומרין. ואם נשמרין הן בודאי חייבין. אבל מן הסתם אין לספקן בשמורין. דהוה מידי דלא אפשר אלא בדרך רחוק וכה"ג לא הוי ספק. משו"ה אפי' ודאן טבל שלא נתעשרו ליפטרו. מטעם הפקר שגם דבר שהוא אוכל פטור בבא מן ההפקר. ומשני דאפ"ה מתחייב בודאן ולא מהני טעם ההפקר בשעשאן גורן דמיחלף בשאר טבל. וכמו דלא מהני בלקט ופאה אע"ג דפטירי מדאורייתא מטעם הפקר. בשעשה מהן גורן חייב. הכי נמי לא שנא:
+**לכן** נ"ל דהכי פירושא ודאי דתרתי ספיקי בעינן והני נמי אי איכא לספוקי בהו בנשמרין. הכי נמי דמחייבי אע"ג דסתמא הפקרא הוו. דמ"מ ודאן חייב דלא בטלה דעתו אם חשב עליהן לשומרן דודאי חזו לאכילה אע"ג דלא חשיבי כולי האי. ובחד ספיקא לא מקילינן בדמאי. והא דפריך ודאן נמי ליפטר. היינו משום דקס"ד דליכא לספוקינהו בנשמרין כלל כי אמרת תמרי דזיקא. כי איך אפשר להושיב שומרים לרוח שיפילם. וגם אינן חשובין כל כך לשכור להם שומרים. או להקיפן חומה וגדר. וכיון דסתמייהו לאו בחזקת שימור קיימי. לא חשיב תו ספק לגמרי. ולעולם הו"ל כודאי הפקר אע"ג דלא בטלה דעת האוכלן דודאי אוכל הוו אלא דלא חשיבי להיות משומרין. ואם נשמרין הן בודאי חייבין. אבל מן הסתם אין לספקן בשמורין. דהוה מידי דלא אפשר אלא בדרך רחוק וכה"ג לא הוי ספק. משו"ה אפי' ודאן טבל שלא נתעשרו ליפטרו. מטעם הפקר שגם דבר שהוא אוכל פטור בבא מן ההפקר. ומשני דאפ"ה מתחייב בודאן ולא מהני טעם ההפקר בשעשאן גורן דמיחלף בשאר טבל. וכמו דלא מהני בלקט ופאה אע"ג דפטירי מדאורייתא מטעם הפקר. בשעשה מהן גורן חייב. הכי נמי לא שנא:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:9
@@ -17794,7 +17582,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:9](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:9)
 
 
-**ונמצאת**למד שזו שהוצרכנו לשינויא דעשאן גורן היינו דווקא אליבא דמ"ד תמרי דזיקא דלא חשיב ספק שמור דידהו ספק. אבל למ"ד בושלי כומרא דבני שימור נינהו דברשותיה דבע"ה קיימי ואוכל הן אלא שאינן חשובין. וכ"ש למי שמפרש שמתבשלין בכומר שסופן אוכל ופירי גמור. רק מ"מ אינן חשובין דפשיטא דחשיב ספק שמור דידהו ספק גמור. ומשו"ה לדידיה ניחא דודאן חייב. ולא אצטרכינן אליביה לאוקמה בשעשאן גורן. ואפ"ה ודאן שפיר מיתסר דאכתי פש חד ספיקא דספק שמור. ספק מעליא הוא. ומנה דאע"ג דאיכא אינשי דנשמרין הן אצלן. אפ"ה הוו קלין שבדמאי דכל כמה דלא ידעינן בודאי שנשמרין הן. לא מיקרו אלא ספק. ולא בעינן עד דידע שבאין מן ההפקר דווקא. אלא בסתמא ספיקא חשיבי ולקולא נמי אמרינן הכי. ולעולם למ"ד בושלי כומרא נמי הו"ל תרי ספיקי ושרו עד דידעינן ודאי דטיבלן:
+**ונמצאת** למד שזו שהוצרכנו לשינויא דעשאן גורן היינו דווקא אליבא דמ"ד תמרי דזיקא דלא חשיב ספק שמור דידהו ספק. אבל למ"ד בושלי כומרא דבני שימור נינהו דברשותיה דבע"ה קיימי ואוכל הן אלא שאינן חשובין. וכ"ש למי שמפרש שמתבשלין בכומר שסופן אוכל ופירי גמור. רק מ"מ אינן חשובין דפשיטא דחשיב ספק שמור דידהו ספק גמור. ומשו"ה לדידיה ניחא דודאן חייב. ולא אצטרכינן אליביה לאוקמה בשעשאן גורן. ואפ"ה ודאן שפיר מיתסר דאכתי פש חד ספיקא דספק שמור. ספק מעליא הוא. ומנה דאע"ג דאיכא אינשי דנשמרין הן אצלן. אפ"ה הוו קלין שבדמאי דכל כמה דלא ידעינן בודאי שנשמרין הן. לא מיקרו אלא ספק. ולא בעינן עד דידע שבאין מן ההפקר דווקא. אלא בסתמא ספיקא חשיבי ולקולא נמי אמרינן הכי. ולעולם למ"ד בושלי כומרא נמי הו"ל תרי ספיקי ושרו עד דידעינן ודאי דטיבלן:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:10
@@ -17802,7 +17590,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:10](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:10)
 
 
-**וא"כ**תמה על עצמך עמ"ש בתי"ט בד"ה ונובלות תמרה ז"ל מ"ש הרע"ב ותולשים אותם ר"ל הזוכים מן ההפקר עכ"ל. דמשמע שלא בא אלא לומר שצריך שנדע שאותן הזוכים מן ההפקר תלשום ולא נשמרו ביד בעלים (ואל"ה מאי קאמר). ולא היא דא"כ אין כאן ספק דהא ודאי הפקר הוו. ופשיטא צריכא למימר דפטורין הקלין דמתני'. אפי' חמורין בכה"ג פטירי וזה פשוט. אלא לא בא הרע"ב כ"א לומר איך תיקון גמר פריין ולא נ"מ מידי מי הוא התולשן דלא ידעינן בהו וליכא למיקם עלה דמספקא מילתא. וספיקן נמי שריין רצוני בספק אם נתלשו מן ההפקר או לא ודוק:
+**וא"כ** תמה על עצמך עמ"ש בתי"ט בד"ה ונובלות תמרה ז"ל מ"ש הרע"ב ותולשים אותם ר"ל הזוכים מן ההפקר עכ"ל. דמשמע שלא בא אלא לומר שצריך שנדע שאותן הזוכים מן ההפקר תלשום ולא נשמרו ביד בעלים (ואל"ה מאי קאמר). ולא היא דא"כ אין כאן ספק דהא ודאי הפקר הוו. ופשיטא צריכא למימר דפטורין הקלין דמתני'. אפי' חמורין בכה"ג פטירי וזה פשוט. אלא לא בא הרע"ב כ"א לומר איך תיקון גמר פריין ולא נ"מ מידי מי הוא התולשן דלא ידעינן בהו וליכא למיקם עלה דמספקא מילתא. וספיקן נמי שריין רצוני בספק אם נתלשו מן ההפקר או לא ודוק:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:11
@@ -17810,7 +17598,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:11](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:11)
 
 
-**וביהודה האוג.**הא דמפלגינן הכא בין יהודה לשאר ארצות. ובפ"ק דפאה [משנה ה'] תנן סתמא האוג והחרובין חייבין בפאה. ותנן התם בפ' בא סימן [ד' נ' ע"א] כל שחייב בפאה חייב במעשרות דמעשר חמיר שיש בו מה שאין בפאה ותנאי דנשמר איתיה בפאה כמו במעשרות:
+**וביהודה האוג.** הא דמפלגינן הכא בין יהודה לשאר ארצות. ובפ"ק דפאה [משנה ה'] תנן סתמא האוג והחרובין חייבין בפאה. ותנן התם בפ' בא סימן [ד' נ' ע"א] כל שחייב בפאה חייב במעשרות דמעשר חמיר שיש בו מה שאין בפאה ותנאי דנשמר איתיה בפאה כמו במעשרות:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:12
@@ -17818,7 +17606,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:12](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:12)
 
 
-**אפ"ה**לק"מ דהא איכא המפקיר כרמו והשכים ובצרו דחייב בפאה ופטור ממעשרות [נדה ד' נ"א ע"א] כדאייתינן לעיל ריש פאה דרחמנא רבינהו למ"ע בתעזוב יתירא. משא"כ במעשר. ודילמא מכללא דריבויא דתעזוב איתרבו נמי הקלין שבדמאי דאף על גב דרובא דהפקירא נינהו ופטירי ממעשר. במ"ע מיחייבי. דמאי טעמא מרבינן לזוכה בהפקרו משום דאינו הפקר גמור ודאי. (עיין נדרים דמ"ד ודוק) דהא הפקר גמור ומואלט ודאי מיפטר כדאי' ריש פאה. והאי משום דספק הוא מייתינן ליה לחיובא. ה"ה דמרבי לכל דדמי לי' דהיינו הקלין דמתני' דאף דרובן מן ההפקר מידי ספק לא יצאו כדכת' לעיל. וכיון שאינן הפקר ודאי מסתברא לרבויינהו בקרא דתעזוב ולחיובינהו במ"ע והא דהתם בגמ' פ' בא סימן [ד' נ' ע"א] אמרינן דמין החייב בפאה חייב במעשרות. הכי נמי הוא דעכ"פ מין האוג חייב במעשר בשאר ארצות מיהא. לבר מיהודה דלא חשיב כלל. מ"מ ביהודה אף על גב דלא מיחיוב במעשר דרובו הפקר בפאה חייב מטעם הנז'. וגם זה ברור:
+**אפ"ה** לק"מ דהא איכא המפקיר כרמו והשכים ובצרו דחייב בפאה ופטור ממעשרות [נדה ד' נ"א ע"א] כדאייתינן לעיל ריש פאה דרחמנא רבינהו למ"ע בתעזוב יתירא. משא"כ במעשר. ודילמא מכללא דריבויא דתעזוב איתרבו נמי הקלין שבדמאי דאף על גב דרובא דהפקירא נינהו ופטירי ממעשר. במ"ע מיחייבי. דמאי טעמא מרבינן לזוכה בהפקרו משום דאינו הפקר גמור ודאי. (עיין נדרים דמ"ד ודוק) דהא הפקר גמור ומואלט ודאי מיפטר כדאי' ריש פאה. והאי משום דספק הוא מייתינן ליה לחיובא. ה"ה דמרבי לכל דדמי לי' דהיינו הקלין דמתני' דאף דרובן מן ההפקר מידי ספק לא יצאו כדכת' לעיל. וכיון שאינן הפקר ודאי מסתברא לרבויינהו בקרא דתעזוב ולחיובינהו במ"ע והא דהתם בגמ' פ' בא סימן [ד' נ' ע"א] אמרינן דמין החייב בפאה חייב במעשרות. הכי נמי הוא דעכ"פ מין האוג חייב במעשר בשאר ארצות מיהא. לבר מיהודה דלא חשיב כלל. מ"מ ביהודה אף על גב דלא מיחיוב במעשר דרובו הפקר בפאה חייב מטעם הנז'. וגם זה ברור:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:13
@@ -17826,7 +17614,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:13](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:13)
 
 
-**אלא**שאין צורך בכך דמאן דמותיב הכי לא חש לקמחיה דמאי שיאטה דפאה הכא. דקלין דמתניתין דפטירי הוא דתנן והיינו דווקא בספיקן. אבל ודאן חייבין כדאייתינן לעיל ודווקא בתמרי דזיקא אוקימנא בשעשאן גורן. משא"כ בבושלי כומרא וה"ה לכל הני שארא דמתני' דודאן חייב בלי ספק אע"ג דספקן פטור. והיינו דמקילינן הכא באוג שביהודה. משום דאיכא תרי ספיקי ומסייעא נמי רובא דע"ה מעשרין. דבדין הוא מדאורייתא ודאן נמי פטירי ואפי' של שאר ארצות. אלא דרבנן הוא דאחמירו טפי במעשרות. משו"ה מסתייה לאחמורי בודאן. אבל התם בפאה מי לא עסקינן בודאי. ספק מאן דכר שמיה. דלא נקיט תנא אלא הפירות שחייבין בפאה בידוע שלא הופרשה מהן עדיין. ובספק לא קמיירי:
+**אלא** שאין צורך בכך דמאן דמותיב הכי לא חש לקמחיה דמאי שיאטה דפאה הכא. דקלין דמתניתין דפטירי הוא דתנן והיינו דווקא בספיקן. אבל ודאן חייבין כדאייתינן לעיל ודווקא בתמרי דזיקא אוקימנא בשעשאן גורן. משא"כ בבושלי כומרא וה"ה לכל הני שארא דמתני' דודאן חייב בלי ספק אע"ג דספקן פטור. והיינו דמקילינן הכא באוג שביהודה. משום דאיכא תרי ספיקי ומסייעא נמי רובא דע"ה מעשרין. דבדין הוא מדאורייתא ודאן נמי פטירי ואפי' של שאר ארצות. אלא דרבנן הוא דאחמירו טפי במעשרות. משו"ה מסתייה לאחמורי בודאן. אבל התם בפאה מי לא עסקינן בודאי. ספק מאן דכר שמיה. דלא נקיט תנא אלא הפירות שחייבין בפאה בידוע שלא הופרשה מהן עדיין. ובספק לא קמיירי:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:14
@@ -17834,7 +17622,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:14](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:14)
 
 
-**(ונ"ל**פשוט דספק ספקא במתנות עניים כהאי גוונא דאמרן. ודאי להקל דאפי' בספק א' הוה לן למיזל לקולא כמו במעשר עני. אי לאו קרא דהנח להם משלך או מדכתיב תעזוב יתירא. או דילמא בלא"ה נמי מדינא ספק כזה במתנות עניים להחמיר. ול"ד לשאר ספק כדבעינן למימר בס"ד. ולא אצטריך קרא אלא לכדפרישנא פ"ז דפאה. מיהא הא פשיטא טובא דבחד ספקא אזלינן לחומרא גבי מתנות עניים ובתרי ספיקי לקולא. ואין צריך אפילו להפרישן שאין טובלין כל זה ברור בס"ד. משו"ה לא נחית לפלוגי התם בין אוג שביהודה לשאר ארצות. שאין ספק בעולם שהאוג של כל הארצות חייב בפאה):
+**(ונ"ל** פשוט דספק ספקא במתנות עניים כהאי גוונא דאמרן. ודאי להקל דאפי' בספק א' הוה לן למיזל לקולא כמו במעשר עני. אי לאו קרא דהנח להם משלך או מדכתיב תעזוב יתירא. או דילמא בלא"ה נמי מדינא ספק כזה במתנות עניים להחמיר. ול"ד לשאר ספק כדבעינן למימר בס"ד. ולא אצטריך קרא אלא לכדפרישנא פ"ז דפאה. מיהא הא פשיטא טובא דבחד ספקא אזלינן לחומרא גבי מתנות עניים ובתרי ספיקי לקולא. ואין צריך אפילו להפרישן שאין טובלין כל זה ברור בס"ד. משו"ה לא נחית לפלוגי התם בין אוג שביהודה לשאר ארצות. שאין ספק בעולם שהאוג של כל הארצות חייב בפאה):
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:15
@@ -17842,7 +17630,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:15](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:15)
 
 
-**ואע"פ**שהוא ספק הפקר שאין זה הספק פוטר ממ"ע אי משום דנפקא לן מקרא להחמיר בספק מתנות עניים אי נמי אפילו מסברא דלענין זה הוו להו עניים מוחזקים דדין שותף אית להו. והא ודאי לא יהיב להו דידהו. והו"ל כמו הפקדת אצלי ואיני יודע אם שלך הוא אם לא דודאי עליו להביא ראיה שאינו של המפקיד [עיין ברמב"ם הל' שאלה ופקדון, פ"ה הל' ו'] ומשו"ה קיי"ל ספק לקט לקט אפי' במידי דמספקא לן אי אית ליה לעני גביה מידי. כי הא דתנן בפאה פ"ז מ"ד. ולא אמרינן בכה"ג המע"ה. כדאמרינן במ"ע דדמאי וכדאמינא אנא לעיל בספק הופרש ממנו פאה. (מלבד מה שכבר חילקנו בין שני ספיקות וספק אחד ובמעשר עני של דמאי נמי לעולם איתנהו לתרי ספיקי ודוק. י"ל עוד) דהיינו טעמא דספק הפרשה מוציא מידי חזקת העניים. דשמא כבר הופרש ממנו חלק עניים קודם שהגיע ליד הלוקח. להכי מצי למדחינהו ואמ' להו זילו אייתו ראי' דאית לכו מידי גבאי ושקליתו ואי לא לא כיון דלא מציתו לאתויי ראי' דיהבתון ניהלי מידי מדילכון. הדר הו"ל כאומר איני יודע אם הפקדת אצלי דמיפטר. וה"נ אזיל ליה חזקת עניים ועליהם להביא ראיה. משא"כ בודאי לא הופרש חלק עניי' והספק בא מצד אחר לא הורע כח עניים והרי הן בחזקתן (שזכו להן משמי' שבכל שדה קבוע חלקי של עניים עד שיוודע לך שאינו דוק) ואינו יכול להפקיען אם לא שיביא ראיה. לכן בספק הפקר ודכוותה שבודאי לא הופרש חלק עניים. על בעה"ב להביא ראיה שאין לעניים בו זכות משו"ה מיחייב. ועמ"ש מי"א פ"ד דפאה. והיינו טעמא דגבי פאה תנן [פ"א משנה ה'] סתמא דהאוג בכל מקום חייב לפי שהוא ספק אח' של תורה. אב"א קרא אב"א סברא. ודוק היטב שבזה יתיישבו הרבה דברים הנראים כסותרים. וחזרו להיות ברורים. כעצם השמים מטוהרים:
+**ואע"פ** שהוא ספק הפקר שאין זה הספק פוטר ממ"ע אי משום דנפקא לן מקרא להחמיר בספק מתנות עניים אי נמי אפילו מסברא דלענין זה הוו להו עניים מוחזקים דדין שותף אית להו. והא ודאי לא יהיב להו דידהו. והו"ל כמו הפקדת אצלי ואיני יודע אם שלך הוא אם לא דודאי עליו להביא ראיה שאינו של המפקיד [עיין ברמב"ם הל' שאלה ופקדון, פ"ה הל' ו'] ומשו"ה קיי"ל ספק לקט לקט אפי' במידי דמספקא לן אי אית ליה לעני גביה מידי. כי הא דתנן בפאה פ"ז מ"ד. ולא אמרינן בכה"ג המע"ה. כדאמרינן במ"ע דדמאי וכדאמינא אנא לעיל בספק הופרש ממנו פאה. (מלבד מה שכבר חילקנו בין שני ספיקות וספק אחד ובמעשר עני של דמאי נמי לעולם איתנהו לתרי ספיקי ודוק. י"ל עוד) דהיינו טעמא דספק הפרשה מוציא מידי חזקת העניים. דשמא כבר הופרש ממנו חלק עניים קודם שהגיע ליד הלוקח. להכי מצי למדחינהו ואמ' להו זילו אייתו ראי' דאית לכו מידי גבאי ושקליתו ואי לא לא כיון דלא מציתו לאתויי ראי' דיהבתון ניהלי מידי מדילכון. הדר הו"ל כאומר איני יודע אם הפקדת אצלי דמיפטר. וה"נ אזיל ליה חזקת עניים ועליהם להביא ראיה. משא"כ בודאי לא הופרש חלק עניי' והספק בא מצד אחר לא הורע כח עניים והרי הן בחזקתן (שזכו להן משמי' שבכל שדה קבוע חלקי של עניים עד שיוודע לך שאינו דוק) ואינו יכול להפקיען אם לא שיביא ראיה. לכן בספק הפקר ודכוותה שבודאי לא הופרש חלק עניים. על בעה"ב להביא ראיה שאין לעניים בו זכות משו"ה מיחייב. ועמ"ש מי"א פ"ד דפאה. והיינו טעמא דגבי פאה תנן [פ"א משנה ה'] סתמא דהאוג בכל מקום חייב לפי שהוא ספק אח' של תורה. אב"א קרא אב"א סברא. ודוק היטב שבזה יתיישבו הרבה דברים הנראים כסותרים. וחזרו להיות ברורים. כעצם השמים מטוהרים:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:16
@@ -17850,7 +17638,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:16](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:16)
 
 
-**מעתה**מ"ש בתי"ט צריך לומר דלא נחית התם בפאה לחלק בין הארצות עכ"ל. לא דק במ"כ דתנא דווקנא הוא דלא נחית התם לחלק משום דסתמא כפירושו בכל ענין מיירי דחייב בפאה כדפרישנא. דבחד ספיקא אף בדמאי חייב לעשר. כ"ש במתנות עניי' דכתיב תעזוב יתירא:
+**מעתה** מ"ש בתי"ט צריך לומר דלא נחית התם בפאה לחלק בין הארצות עכ"ל. לא דק במ"כ דתנא דווקנא הוא דלא נחית התם לחלק משום דסתמא כפירושו בכל ענין מיירי דחייב בפאה כדפרישנא. דבחד ספיקא אף בדמאי חייב לעשר. כ"ש במתנות עניי' דכתיב תעזוב יתירא:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:17
@@ -17858,7 +17646,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:17](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:17)
 
 
-**הגם**הלום ראיתי ונוראות נפלאתי במ"ש הרמב"ם ז"ל פי"ג מהל' מעשר [הל' א'] שאפי' אמרו לו שאינן מעושרין אעפ"כ פטורין הקלין הללו שבמשנתנו עד שיוודע שהן מן השמור וסמך בזה על הירו'. ותימה גדולה אמאי שביק לתלמודא דידץ דמסייע לר"ל ופשיטא ליה דודאן חייב כדאייתינן והו"ל מחלוקת בגמרא דבני מערבא וסתם בתלמודא דילן ודאי עדיף. וכ"ש דפשטא דמתני' כר"ל דייקא דהא שבדמאי תנן
+**הגם** הלום ראיתי ונוראות נפלאתי במ"ש הרמב"ם ז"ל פי"ג מהל' מעשר [הל' א'] שאפי' אמרו לו שאינן מעושרין אעפ"כ פטורין הקלין הללו שבמשנתנו עד שיוודע שהן מן השמור וסמך בזה על הירו'. ותימה גדולה אמאי שביק לתלמודא דידץ דמסייע לר"ל ופשיטא ליה דודאן חייב כדאייתינן והו"ל מחלוקת בגמרא דבני מערבא וסתם בתלמודא דילן ודאי עדיף. וכ"ש דפשטא דמתני' כר"ל דייקא דהא שבדמאי תנן
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:18
@@ -17866,7 +17654,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:18](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:18)
 
 
-**ושמא**יש ליישב דאף הר"מ לא אייר בודאי. (דוק שכן משמע לשונו קצת) אלא שהמוכר ע"ה אמר לו אחר המכירה דקמ"ל דאין חוששין לו. וכך הוא הדין בכ"מ שאין עד א' נאמן באיסורין אלא במה שבידו [יבמות ד' פ"ח] וכ"ש הכא בקלין שבדמאי. דע"ה לא מצי משוי להו לחתיכה דאיסורא. ולא עוד שאפי' עדיין ישנם בידו. דילמא נמי לא מהימן אפי' להחמיר כיון דסהדותיה לאו כלום היא דלאו בר עדות הוא. ובתלמודא דילן דמסיק בפשיטות דודאן חייב. איכא לפרושי בלוקח מן הגוי או שלוקטן בפניו. שהרי ודאי לא נתעשרו. ומ"מ הלוקח אינו יודע אם המקום הפקר אם לאו:
+**ושמא** יש ליישב דאף הר"מ לא אייר בודאי. (דוק שכן משמע לשונו קצת) אלא שהמוכר ע"ה אמר לו אחר המכירה דקמ"ל דאין חוששין לו. וכך הוא הדין בכ"מ שאין עד א' נאמן באיסורין אלא במה שבידו [יבמות ד' פ"ח] וכ"ש הכא בקלין שבדמאי. דע"ה לא מצי משוי להו לחתיכה דאיסורא. ולא עוד שאפי' עדיין ישנם בידו. דילמא נמי לא מהימן אפי' להחמיר כיון דסהדותיה לאו כלום היא דלאו בר עדות הוא. ובתלמודא דילן דמסיק בפשיטות דודאן חייב. איכא לפרושי בלוקח מן הגוי או שלוקטן בפניו. שהרי ודאי לא נתעשרו. ומ"מ הלוקח אינו יודע אם המקום הפקר אם לאו:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:19
@@ -17874,7 +17662,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:19](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:19)
 
 
-**ובכן**עלה בידינו פסק הר"מ ז"ל כהוגן. וזה שלא כדברי הכ"מ. שחשב שסמך לו הרב ז"ל על הירו' בלבד. וכן הדברים מראים מדאיכפל לפרושי דאפי' אמר לו ע"ה כו' ומי סני למינקט לישנא קלילא דאפי' הודאי שבפירות הללו פטור כדאמר ר"י בירו'. אלא שכיון למצוא פשר דבר בין הירו' והבבלי ומוקי לודאי דהירו' באמירה גרידא דע"ה כנז':
+**ובכן** עלה בידינו פסק הר"מ ז"ל כהוגן. וזה שלא כדברי הכ"מ. שחשב שסמך לו הרב ז"ל על הירו' בלבד. וכן הדברים מראים מדאיכפל לפרושי דאפי' אמר לו ע"ה כו' ומי סני למינקט לישנא קלילא דאפי' הודאי שבפירות הללו פטור כדאמר ר"י בירו'. אלא שכיון למצוא פשר דבר בין הירו' והבבלי ומוקי לודאי דהירו' באמירה גרידא דע"ה כנז':
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:20
@@ -17882,7 +17670,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:20](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:20)
 
 
-**והחומץ שביהודה**עמ"ש בתי"ט והאמת מה שתירץ בתחל' שחששו בנסכים שמא נפלו לתוכו שעורים. אבל לא מפני שאין סומכין על הנס כמ"ש אח"ז. שבכאן ודאי היו סומכין על הנס. שהרי סמכו עליו והקילו באיסור טבל. על כרחך שהיו סומכין בזה על הנס הקבוע. שכל זמן שהיה הנס קבוע חזר אצלם למנהגו של עולם. ואין אומרין שלא לסמוך על הנס אלא כשאינו נס קבוע ודוק. וראייתו מפ"ק דיומא [ד' ב' ע"א] כבר דחיתי שם במקומו שאינה ראיה עמוד עליו:
+**והחומץ שביהודה** עמ"ש בתי"ט והאמת מה שתירץ בתחל' שחששו בנסכים שמא נפלו לתוכו שעורים. אבל לא מפני שאין סומכין על הנס כמ"ש אח"ז. שבכאן ודאי היו סומכין על הנס. שהרי סמכו עליו והקילו באיסור טבל. על כרחך שהיו סומכין בזה על הנס הקבוע. שכל זמן שהיה הנס קבוע חזר אצלם למנהגו של עולם. ואין אומרין שלא לסמוך על הנס אלא כשאינו נס קבוע ודוק. וראייתו מפ"ק דיומא [ד' ב' ע"א] כבר דחיתי שם במקומו שאינה ראיה עמוד עליו:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:21
@@ -17890,7 +17678,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:21](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:21)
 
 
-**והכסבר.**הא דאפסיק שביהודה בין חומץ לכסבר. לאו משום דכסבר בכל מקום כדכתב בתי"ט. דאי הכי הו"ל לתנא לאקדומיה ולמכלליה ברישא בהדי אינך דבכל מקום וכמ"ש הוא ז"ל עצמו. אף שהייתי יכול ליתן קצת טעם לסידורו עם שיהא מאותן שנוהגין בכל מקום. והיינו משום דמעיקרא חשיב אילנות ופרי העץ. הילכך אפסקי' לסדריה באותן שביהודה דמיירי נמי בהנך. והדר מיירי במין הזרע. מ"מ אינו נ"ל:
+**והכסבר.** הא דאפסיק שביהודה בין חומץ לכסבר. לאו משום דכסבר בכל מקום כדכתב בתי"ט. דאי הכי הו"ל לתנא לאקדומיה ולמכלליה ברישא בהדי אינך דבכל מקום וכמ"ש הוא ז"ל עצמו. אף שהייתי יכול ליתן קצת טעם לסידורו עם שיהא מאותן שנוהגין בכל מקום. והיינו משום דמעיקרא חשיב אילנות ופרי העץ. הילכך אפסקי' לסדריה באותן שביהודה דמיירי נמי בהנך. והדר מיירי במין הזרע. מ"מ אינו נ"ל:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:22
@@ -17898,7 +17686,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:22](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:22)
 
 
-**אלא**האמת כמ"ש הר"ש ז"ל דהנך תלתא ביהודה וכדאי' בירו'. ולא תקשי למאי אפסקיה שביהודה. דהיינו טעמא למימרא דחומץ דיהודה דהקלו בו דווק' שביהודה ר"ל כשהוא במקומו בארץ יהודה. אבל הוליכוהו לגליל או למקום אחר מתעשר דמאי אף שידוע שבא מיהודה. שלא במקומו לא הקלו בו משום דלא פלוג. ודינו כשאר חומץ דגליל ודשאר ארצות שנוהג בדמאי. דהא ביהודה גופה קולא היא דאקילו ביה דלהכי קרינהו הקלין שבדמאי. והבו דלא לוסיף עלייהו. משו"ה הפסיק הענין ואמר אצל חומץ שביהודה דווקא:
+**אלא** האמת כמ"ש הר"ש ז"ל דהנך תלתא ביהודה וכדאי' בירו'. ולא תקשי למאי אפסקיה שביהודה. דהיינו טעמא למימרא דחומץ דיהודה דהקלו בו דווק' שביהודה ר"ל כשהוא במקומו בארץ יהודה. אבל הוליכוהו לגליל או למקום אחר מתעשר דמאי אף שידוע שבא מיהודה. שלא במקומו לא הקלו בו משום דלא פלוג. ודינו כשאר חומץ דגליל ודשאר ארצות שנוהג בדמאי. דהא ביהודה גופה קולא היא דאקילו ביה דלהכי קרינהו הקלין שבדמאי. והבו דלא לוסיף עלייהו. משו"ה הפסיק הענין ואמר אצל חומץ שביהודה דווקא:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:23
@@ -17906,7 +17694,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:23](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:23)
 
 
-**ולא**הוצרך לומר כן באוג וכסבר. דפשיטא שאם הובאו לגליל ולמ"א ששוין הן לאוג וכסבר הגדלים בגליל ובאותו מקום שחייבין בדמאי דמאי אולמייהו דהני אי גדלי בגליל. טפי מהני דגדלי ביהודה. דהא ביהודה אינן חשובין לא מפני שגרועין משל מקומות אחרים. אלא מחמת ריבויים ביהודה לא היו נחשבים לכלום והיו מופקרים לפי שגדלים שם ביערים. משא"כ במקומות אחרים חשובים הם ונשמרים. לפיכך חייבין. ואין א"כ מקום לחלק בין באו מיהודה לגליל. ובין אותן שגדלו בגליל שהכל אחד ודאי לענין זה כיון שכאן נמצאו וכאן היו חשובים ולא מופקרים. אבל גבי חומץ דביהודה בא מן התמד. סד"א אפי' במקום אחר עומד הוא בהיתרו דהכי ודאי מסתברא לכאורה. להכי אצטריך דקמ"ל שביהודה דווקא הקלו בו לא זולת מטעמא דאמרן והרי זה נכון:
+**ולא** הוצרך לומר כן באוג וכסבר. דפשיטא שאם הובאו לגליל ולמ"א ששוין הן לאוג וכסבר הגדלים בגליל ובאותו מקום שחייבין בדמאי דמאי אולמייהו דהני אי גדלי בגליל. טפי מהני דגדלי ביהודה. דהא ביהודה אינן חשובין לא מפני שגרועין משל מקומות אחרים. אלא מחמת ריבויים ביהודה לא היו נחשבים לכלום והיו מופקרים לפי שגדלים שם ביערים. משא"כ במקומות אחרים חשובים הם ונשמרים. לפיכך חייבין. ואין א"כ מקום לחלק בין באו מיהודה לגליל. ובין אותן שגדלו בגליל שהכל אחד ודאי לענין זה כיון שכאן נמצאו וכאן היו חשובים ולא מופקרים. אבל גבי חומץ דביהודה בא מן התמד. סד"א אפי' במקום אחר עומד הוא בהיתרו דהכי ודאי מסתברא לכאורה. להכי אצטריך דקמ"ל שביהודה דווקא הקלו בו לא זולת מטעמא דאמרן והרי זה נכון:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:24
@@ -17914,7 +17702,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:24](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:1:24)
 
 
-**וכן**י"ל עוד ולמידק מנה איפכא נמי דלהכי תני שביהודה דדווקא חומץ של יהודה. אבל חומץ שהובא ליהודה ממקומות אחרים. חייב בדמאי. דזיל בתר טעמא. משו"ה אע"ג דהקילו ביהודה בחומץ של ארץ יהודה עצמה. לא התירו כל החומץ שנמצא בה. משא"כ באוג וכסבר שאפי' באו ליהודה מחוץ למדינה ממקו' שהן חשובין. מ"מ כאן ביהודה אינן חשובין והמוכר אינו חס עליהן לעשרן להכי לא תני בהו שביהודה. וגם זה טוב וישר:
+**וכן** י"ל עוד ולמידק מנה איפכא נמי דלהכי תני שביהודה דדווקא חומץ של יהודה. אבל חומץ שהובא ליהודה ממקומות אחרים. חייב בדמאי. דזיל בתר טעמא. משו"ה אע"ג דהקילו ביהודה בחומץ של ארץ יהודה עצמה. לא התירו כל החומץ שנמצא בה. משא"כ באוג וכסבר שאפי' באו ליהודה מחוץ למדינה ממקו' שהן חשובין. מ"מ כאן ביהודה אינן חשובין והמוכר אינו חס עליהן לעשרן להכי לא תני בהו שביהודה. וגם זה טוב וישר:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:25
@@ -17932,7 +17720,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**שם**בס"פ ודוק. נ"ב (עי"ל משום דכל פירות הללו אינן חייבין אלא מדבריהם. כי מן התורה אין חייב במעשרות. אלא דגן תירוש ויצהר).
+**שם** בס"פ ודוק. נ"ב (עי"ל משום דכל פירות הללו אינן חייבין אלא מדבריהם. כי מן התורה אין חייב במעשרות. אלא דגן תירוש ויצהר).
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:27
@@ -17941,7 +17729,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**ומי**שר"ל דהו"ל ע"ה קבוע. העיד על עצמו שאינו ת"ח. שהרי גזרו על הדמאי אף בפורש. ואפילו בנמצא בדרך.
+**ומי** שר"ל דהו"ל ע"ה קבוע. העיד על עצמו שאינו ת"ח. שהרי גזרו על הדמאי אף בפורש. ואפילו בנמצא בדרך.
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:1:28
@@ -17950,7 +17738,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**בלח"ש**אם חשב עליהן לשמרן. נ"ב (עיין ב"מ דכב"ב. וח"מ סר"ס).
+**בלח"ש** אם חשב עליהן לשמרן. נ"ב (עיין ב"מ דכב"ב. וח"מ סר"ס).
 
 
 
@@ -17962,7 +17750,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**א"ל חומש**עיין ר"ש.
+**א"ל חומש** עיין ר"ש.
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:2:2
@@ -17971,7 +17759,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**לאונן**עתי"ט מ"ש בשם הירושלמי. **וצ"ב** דהא ודאי אין אנינות בלי טומאה. אלא דטומאה שכיחא בכל גוונא. בין דמת. בין דשאר טומאות. משא"כ מיתה לא שכיחא. כדאמרינן ריש יומא טומאת ביתו שכיחא. טומאת מת לא שכיחא (אע"ג דלגבי נדרים מיקריא שכיחא. ע"ש) **אבל** עדיין לא נתיישב לי טעמו של הירושלמי כאן. מאחר שיש בו לאו של תורה בודאו. מדוע לא גזרו על ספקו. כדרכם ז"ל. לעשות משמרת. וכמצוה עליהם. אע"פ שספק זה קל. גם אנינות יש בה חשש כפול. דילמא אגב מרריה קנגע נמי. עמ"ש בס"ד רפ"ח דפסחים. והרי יש כאן איסור טומאה ואנינות. וצ"ע.
+**לאונן** עתי"ט מ"ש בשם הירושלמי. **וצ"ב** דהא ודאי אין אנינות בלי טומאה. אלא דטומאה שכיחא בכל גוונא. בין דמת. בין דשאר טומאות. משא"כ מיתה לא שכיחא. כדאמרינן ריש יומא טומאת ביתו שכיחא. טומאת מת לא שכיחא (אע"ג דלגבי נדרים מיקריא שכיחא. ע"ש) **אבל** עדיין לא נתיישב לי טעמו של הירושלמי כאן. מאחר שיש בו לאו של תורה בודאו. מדוע לא גזרו על ספקו. כדרכם ז"ל. לעשות משמרת. וכמצוה עליהם. אע"פ שספק זה קל. גם אנינות יש בה חשש כפול. דילמא אגב מרריה קנגע נמי. עמ"ש בס"ד רפ"ח דפסחים. והרי יש כאן איסור טומאה ואנינות. וצ"ע.
 
 
 
@@ -17982,7 +17770,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:1)
 
 
-**חלת ע"ה**שתיקן לו גבל חבר ורוצה ליתנה לכהן חבר פטור מלעשר עכ"ל הרע"ב ז"ל. רוצה לומר כהן המקבלה ממנו פטור מלעשרה דמאי (והיינו ע"פ דיבורו של ע"ה שאומר שעישר אותה עסה. משום דבחלה ודכוותה האמינוהו אע"ג דבעלמא לא מהני דאינו נאמן על הדמאי. כן כתב הרמב"ם ז"ל בחבורו [בפ' י"ג מהל' מעשר הל' י"ד]) אעפ"י שבודאי טבל צריך להפריש תרומה ומעשרות אף מן החלה כדכתב הר"ש בפ"ה [משנה א'] דמכילתין בשם הירושלמי. בדמאי הקלו אי מטעמא דרבי יוחנן אי מטעמא דר"א דאימת קדשים עליו.
+**חלת ע"ה** שתיקן לו גבל חבר ורוצה ליתנה לכהן חבר פטור מלעשר עכ"ל הרע"ב ז"ל. רוצה לומר כהן המקבלה ממנו פטור מלעשרה דמאי (והיינו ע"פ דיבורו של ע"ה שאומר שעישר אותה עסה. משום דבחלה ודכוותה האמינוהו אע"ג דבעלמא לא מהני דאינו נאמן על הדמאי. כן כתב הרמב"ם ז"ל בחבורו [בפ' י"ג מהל' מעשר הל' י"ד]) אעפ"י שבודאי טבל צריך להפריש תרומה ומעשרות אף מן החלה כדכתב הר"ש בפ"ה [משנה א'] דמכילתין בשם הירושלמי. בדמאי הקלו אי מטעמא דרבי יוחנן אי מטעמא דר"א דאימת קדשים עליו.
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:2
@@ -17990,7 +17778,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:2)
 
 
-**וצריך**שתדע שהנראה אלי והעולה בידי אחר עיון רב הוא זה. שר"י ור"א לא נחלקו בסברא דאימת קדשים עליו. גם לא באופן עשיית עסת החלה רצוני דלד"ה מיירי בעושה בטהרה. דנ"ל ודאי כ"ע לא פליגי דבעינן דווקא שיעשה בטהרה. ואף ר"א מודה בהא דמידי הוא טעמא דידיה אלא משום דאימת קדשים עליו ואינו נותן לכהן דבר שאינו מתוקן. הא לא שייך אלא בעושה בטהרה שמאכילה לכהן וירא להאכילו קדשים שאינן מתוקנים. אבל בעושה בטומאה דלשרפה אזלא החלה. ודאי דליכא למימר הכי. והא חזינן נמי דאין עליו אימת קדשים מאחר שעושה אותן בטומאה. אלא ע"כ ר"א מודה בהא וכי אמרה למילתיה בעושה בטהרה דווקא הוא דקאמר:
+**וצריך** שתדע שהנראה אלי והעולה בידי אחר עיון רב הוא זה. שר"י ור"א לא נחלקו בסברא דאימת קדשים עליו. גם לא באופן עשיית עסת החלה רצוני דלד"ה מיירי בעושה בטהרה. דנ"ל ודאי כ"ע לא פליגי דבעינן דווקא שיעשה בטהרה. ואף ר"א מודה בהא דמידי הוא טעמא דידיה אלא משום דאימת קדשים עליו ואינו נותן לכהן דבר שאינו מתוקן. הא לא שייך אלא בעושה בטהרה שמאכילה לכהן וירא להאכילו קדשים שאינן מתוקנים. אבל בעושה בטומאה דלשרפה אזלא החלה. ודאי דליכא למימר הכי. והא חזינן נמי דאין עליו אימת קדשים מאחר שעושה אותן בטומאה. אלא ע"כ ר"א מודה בהא וכי אמרה למילתיה בעושה בטהרה דווקא הוא דקאמר:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:3
@@ -17998,7 +17786,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:3)
 
 
-**ר' יוחנן**נמי עד כאן לא תאמר היא הדא היא הדא. אלא בעושה בטהרה מחמת אימת קדשים שעליו. אבל בעושה בטומאה או בלוקח תבואה מע"ה ועשאה עסה. כיון דלא שייך בכה"ג טעמא דאימת קדשים. אפי' ר"י מודה דלא היא הדא היא הדא שגם החלה אינה פטורה מן הדמאי וכמו שנבאר עוד בעזה"י (ודלא כהר"ש ז"ל בחלה פ"ד [משנה ו'] כאשר יבוא בסמוך) ובעושה בטומאה נמי אינה פטורה לר"י. דהא חזינן דליכא עליה אימת קדשים:
+**ר' יוחנן** נמי עד כאן לא תאמר היא הדא היא הדא. אלא בעושה בטהרה מחמת אימת קדשים שעליו. אבל בעושה בטומאה או בלוקח תבואה מע"ה ועשאה עסה. כיון דלא שייך בכה"ג טעמא דאימת קדשים. אפי' ר"י מודה דלא היא הדא היא הדא שגם החלה אינה פטורה מן הדמאי וכמו שנבאר עוד בעזה"י (ודלא כהר"ש ז"ל בחלה פ"ד [משנה ו'] כאשר יבוא בסמוך) ובעושה בטומאה נמי אינה פטורה לר"י. דהא חזינן דליכא עליה אימת קדשים:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:4
@@ -18006,7 +17794,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:4)
 
 
-**והכא**במאי קמיפלגי בלוקח עסה מע"ה ולא הפריש ממנה חלתה. אם הלוקח המפריש מחויב להפריש דמאי גם על החלה או לא. דר"א סבר משום דאימת קדשים עליו הוא דהקלו בחלת ע"ה. והיינו דווקא כשע"ה עצמו מפרישה ע"י גבל חבר דחזינן דאימת קדשים עליו פטור מן הדמאי:
+**והכא** במאי קמיפלגי בלוקח עסה מע"ה ולא הפריש ממנה חלתה. אם הלוקח המפריש מחויב להפריש דמאי גם על החלה או לא. דר"א סבר משום דאימת קדשים עליו הוא דהקלו בחלת ע"ה. והיינו דווקא כשע"ה עצמו מפרישה ע"י גבל חבר דחזינן דאימת קדשים עליו פטור מן הדמאי:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:5
@@ -18014,7 +17802,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:5](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:5)
 
 
-**אבל**ע"ה שעשה עסה למכור ובא חבר ולקחה ממנו עד שלא הופרש חלתה ממנה. כה"ג לא אמרינן אימת קדשים עליו שאפי' עשאה ע"י חבר לא מהני לפוטרה מן המעשרות. דאכתי לא הוה אימת קדשים עליו. שהרי לא הפריש חלתה. ואמרינן כי היכי דלא חייש להפריש החלה מן העסה. לא חייש נמי להוציא ממנה תרומה ומעשרות. והא דקעביד לה ע"י חבר כי היכי דלקפצו עלה זביני דגם חברים יקנוה ממנו. מיהת אדמאי לא מהימנינן ליה משום הכי. דמ"מ לא נפיק מחזקת ע"ה במה שעשאה בטהרה. שלא נתכוין אלא להשביח מקחו שימצא לוקחים רבים:
+**אבל** ע"ה שעשה עסה למכור ובא חבר ולקחה ממנו עד שלא הופרש חלתה ממנה. כה"ג לא אמרינן אימת קדשים עליו שאפי' עשאה ע"י חבר לא מהני לפוטרה מן המעשרות. דאכתי לא הוה אימת קדשים עליו. שהרי לא הפריש חלתה. ואמרינן כי היכי דלא חייש להפריש החלה מן העסה. לא חייש נמי להוציא ממנה תרומה ומעשרות. והא דקעביד לה ע"י חבר כי היכי דלקפצו עלה זביני דגם חברים יקנוה ממנו. מיהת אדמאי לא מהימנינן ליה משום הכי. דמ"מ לא נפיק מחזקת ע"ה במה שעשאה בטהרה. שלא נתכוין אלא להשביח מקחו שימצא לוקחים רבים:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:6
@@ -18022,7 +17810,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:6](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:6)
 
 
-**ור"י**דקאמר היא הדא היא הדא דלא גזרו על דברים הללו לא משוי לה כהילכתא בלא טעמא. אלא משום דס"ל כיון דטרח לעשותה בטהרה. אמרינן נמי מעשיה מוכיחין ומחשבתו דע"ה ניכרת דאימת קדשים עליו לפיכך עשאה בטהרה. והיא הדא שאפילו לקח עסה מע"ה פטורה דאגב דמהימן אטהרת קדשים מהימן נמי אדמאי שלהם. ולא חייש למיעוטא דאע"ג דאיכא למימר דהאי דעביד הכי כי היכי דלשכח אינש טובא דזבני מניה. אפ"ה לא שכיח כולי האי שיוציא ע"ה מעותיו על זה בשכר גבל. ובר מהא איכא טעמא אחרינא להא דר"י. מ"מ בהא בלחוד הוא דפליגי:
+**ור"י** דקאמר היא הדא היא הדא דלא גזרו על דברים הללו לא משוי לה כהילכתא בלא טעמא. אלא משום דס"ל כיון דטרח לעשותה בטהרה. אמרינן נמי מעשיה מוכיחין ומחשבתו דע"ה ניכרת דאימת קדשים עליו לפיכך עשאה בטהרה. והיא הדא שאפילו לקח עסה מע"ה פטורה דאגב דמהימן אטהרת קדשים מהימן נמי אדמאי שלהם. ולא חייש למיעוטא דאע"ג דאיכא למימר דהאי דעביד הכי כי היכי דלשכח אינש טובא דזבני מניה. אפ"ה לא שכיח כולי האי שיוציא ע"ה מעותיו על זה בשכר גבל. ובר מהא איכא טעמא אחרינא להא דר"י. מ"מ בהא בלחוד הוא דפליגי:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:7
@@ -18030,7 +17818,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:7](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:7)
 
 
-**אבל**עשה בטומאה אפי' חלת ע"ה עצמו שוין שאינה פטורה. שאפילו לר"א הרי אין אימת קדשים עליו. ור"י לית ליה היא הדא אלא בעושה בטהרה דווקא כדמפרש אליביה בירוש' בהדיא דבהכי איירי מתני'. וה"ה בלוקח תבואה מע"ה ועשה ממנה עסה שאין החלה פטורה ממעשרות אליבא דכ"ע. דלא מהני מה דעבד לה חבר בטהרה לאפוקה מחזקת דמאי. אלו דברים ברורים ומאירים בעזה"י:
+**אבל** עשה בטומאה אפי' חלת ע"ה עצמו שוין שאינה פטורה. שאפילו לר"א הרי אין אימת קדשים עליו. ור"י לית ליה היא הדא אלא בעושה בטהרה דווקא כדמפרש אליביה בירוש' בהדיא דבהכי איירי מתני'. וה"ה בלוקח תבואה מע"ה ועשה ממנה עסה שאין החלה פטורה ממעשרות אליבא דכ"ע. דלא מהני מה דעבד לה חבר בטהרה לאפוקה מחזקת דמאי. אלו דברים ברורים ומאירים בעזה"י:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:8
@@ -18038,7 +17826,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:8](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:8)
 
 
-**ובזה**פתחנו שער גדול כפתחו של אולם להבין המשניות כולם שראינום בענין זה ויש בהם מבוכה גדולה ודלת ההבנה נעולה. לפי מה שכתוב בפירושו של הר"ש ז"ל. דבריש פ"ה [משנה א'] אמאי דפריך התם בירוש' וחלה חייבת בדמאי ממתניתין דהכא. כתב שם הר"ש ז"ל והיה יכול לחלק בין הפרישה ע"ה להפריש' חבר וכה"ג מחלק ר"א לעיל. אלא משום דסוגיא זו כר"י עכ"ל:
+**ובזה** פתחנו שער גדול כפתחו של אולם להבין המשניות כולם שראינום בענין זה ויש בהם מבוכה גדולה ודלת ההבנה נעולה. לפי מה שכתוב בפירושו של הר"ש ז"ל. דבריש פ"ה [משנה א'] אמאי דפריך התם בירוש' וחלה חייבת בדמאי ממתניתין דהכא. כתב שם הר"ש ז"ל והיה יכול לחלק בין הפרישה ע"ה להפריש' חבר וכה"ג מחלק ר"א לעיל. אלא משום דסוגיא זו כר"י עכ"ל:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:9
@@ -18046,7 +17834,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:9](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:9)
 
 
-**ולענ"ד**לא הבנתי זה דהיכי איכא לאוקמה לההיא בהפרישה חבר אפילו אליבא דר"א דבמאי קמיירי אי בנחתום חבר נמי. א"ה קשיא אדפריך מדיוקא קלישא. אדרבה תקשי ליה טפי אליבא דר"א דאפי' חלה גופה לא ליבעי לאפרושי אי לוקח מנחתום חבר איירי (והו"ל להר"ש ז"ל למידק כה"ג) דהא איהו ז"ל גופיה כתב בחלה פ"ד [משנה ו'] דאפי' ע"ה לא נחשדו עליה כמו שלא נחשדו על תרומה גדולה לפי שהיא במיתה וכן החלה היא כמותה לענין זה. כ"ש חבר דחזקה שאינו מוציא דבר שאינו מתוקן מתחת ידו [פסחים ד' ט'] שאפי' החלה עצמה לא היה צריך להפרישה אי בלוקח מנחתום חבר עסקינן. ובמעשרות דחלה עצמה פשיטא דלא מיחייב. ואי בלוקח מנחתום ע"ה משתעי התם דבהכי הוי מצי לחלק אליבא דר"א דבכה"ג חייב. א"כ היינו נמי דקמשני הירוש' אלא כר"י כאן בעושה בטומאה כאן בעושה בטהרה. ומשמע דשם בפ"ה בנחתום ע"ה קמיירי כדנימא בסמוך בס"ד. ולא ידענא לפ"ז מנ"ל להר"ש דהך שינויא לא אתי אפי' אליבא דר"א. דהיינו הך דהיה יכול לחלק דקאמר הר"ש ותירוץ זה עולה לשניהם:
+**ולענ"ד** לא הבנתי זה דהיכי איכא לאוקמה לההיא בהפרישה חבר אפילו אליבא דר"א דבמאי קמיירי אי בנחתום חבר נמי. א"ה קשיא אדפריך מדיוקא קלישא. אדרבה תקשי ליה טפי אליבא דר"א דאפי' חלה גופה לא ליבעי לאפרושי אי לוקח מנחתום חבר איירי (והו"ל להר"ש ז"ל למידק כה"ג) דהא איהו ז"ל גופיה כתב בחלה פ"ד [משנה ו'] דאפי' ע"ה לא נחשדו עליה כמו שלא נחשדו על תרומה גדולה לפי שהיא במיתה וכן החלה היא כמותה לענין זה. כ"ש חבר דחזקה שאינו מוציא דבר שאינו מתוקן מתחת ידו [פסחים ד' ט'] שאפי' החלה עצמה לא היה צריך להפרישה אי בלוקח מנחתום חבר עסקינן. ובמעשרות דחלה עצמה פשיטא דלא מיחייב. ואי בלוקח מנחתום ע"ה משתעי התם דבהכי הוי מצי לחלק אליבא דר"א דבכה"ג חייב. א"כ היינו נמי דקמשני הירוש' אלא כר"י כאן בעושה בטומאה כאן בעושה בטהרה. ומשמע דשם בפ"ה בנחתום ע"ה קמיירי כדנימא בסמוך בס"ד. ולא ידענא לפ"ז מנ"ל להר"ש דהך שינויא לא אתי אפי' אליבא דר"א. דהיינו הך דהיה יכול לחלק דקאמר הר"ש ותירוץ זה עולה לשניהם:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:10
@@ -18054,7 +17842,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:10](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:10)
 
 
-**וזה**שלא כדברי הר"ש בפ"ב [משנה ב'] דמייתי נמי להך שינויא דר"י. וכתב ותימה מאי קשיא ליה דהכא בנחתום חבר והתם בלוקח מנחתום ע"ה. וצ"ל דמשמע ליה דנחתום דהכא ודהתם שוין בנחתום חבר עכ"ד. (וזה בהפך מדברי התוספות פ"ק דיומא [ד' ח' ע"ב ד"ה תנן] דבריהם תמוהים לענ"ד. ידקדק המעיין במה שכתבתי שאין לי להאריך יותר) וא"א לשמוע דבר זה שכתב שם דהכא והכא בנחתום חבר וכאן בעושה בטומאה פירוש בחבר שלקח פירות מע"ה שהוכשרו ונטמאו:
+**וזה** שלא כדברי הר"ש בפ"ב [משנה ב'] דמייתי נמי להך שינויא דר"י. וכתב ותימה מאי קשיא ליה דהכא בנחתום חבר והתם בלוקח מנחתום ע"ה. וצ"ל דמשמע ליה דנחתום דהכא ודהתם שוין בנחתום חבר עכ"ד. (וזה בהפך מדברי התוספות פ"ק דיומא [ד' ח' ע"ב ד"ה תנן] דבריהם תמוהים לענ"ד. ידקדק המעיין במה שכתבתי שאין לי להאריך יותר) וא"א לשמוע דבר זה שכתב שם דהכא והכא בנחתום חבר וכאן בעושה בטומאה פירוש בחבר שלקח פירות מע"ה שהוכשרו ונטמאו:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:11
@@ -18062,7 +17850,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:11](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:11)
 
 
-**והוא**תימה גדולה דא"כ לאו חבר הוא דהא תנן בפרקין [פ' ב' משנה ג'] אינו לוקח מע"ה לח. ואי עושה בטומאה אטו חבר קרי ליה ר"י בתמיה. הרי שהדברים בתכלית הערבוב והבלבול וההסתבכות רב מאד:
+**והוא** תימה גדולה דא"כ לאו חבר הוא דהא תנן בפרקין [פ' ב' משנה ג'] אינו לוקח מע"ה לח. ואי עושה בטומאה אטו חבר קרי ליה ר"י בתמיה. הרי שהדברים בתכלית הערבוב והבלבול וההסתבכות רב מאד:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:12
@@ -18070,7 +17858,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:12](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:12)
 
 
-**(וא"ל**דחבר דהר"ש בנאמן על המעשרות ולא על הטהרות מיירי. דהא הר"ש חבר נקט ואתא והאי לאו חבר הוא. ותו נ"ל פשוט דאע"ג דהנאמן על המעשרות אינו צריך להיות נאמן על הטהרות. היינו דווקא אטהרה דחולין דאע"ג דאסור לגרום טומאה לחולין שבא"י. אפ"ה לא מפסיד בכך נאמנותו על המעשרות. אבל לטמא קדשים בידים לא. דאי חזינן ליה דמטמא תרומה וחלה. ודאי דתו לא מהימן לגמרי אפי' על המעשרות. ואע"ג דהחולין כבר נטמאו ביד ע"ה. הא לא קיי"ל כר"ע דרפ"ב דחלה [משנה ג'] אלא יעשנה קבים ואל יעשנה בטומאה):
+**(וא"ל** דחבר דהר"ש בנאמן על המעשרות ולא על הטהרות מיירי. דהא הר"ש חבר נקט ואתא והאי לאו חבר הוא. ותו נ"ל פשוט דאע"ג דהנאמן על המעשרות אינו צריך להיות נאמן על הטהרות. היינו דווקא אטהרה דחולין דאע"ג דאסור לגרום טומאה לחולין שבא"י. אפ"ה לא מפסיד בכך נאמנותו על המעשרות. אבל לטמא קדשים בידים לא. דאי חזינן ליה דמטמא תרומה וחלה. ודאי דתו לא מהימן לגמרי אפי' על המעשרות. ואע"ג דהחולין כבר נטמאו ביד ע"ה. הא לא קיי"ל כר"ע דרפ"ב דחלה [משנה ג'] אלא יעשנה קבים ואל יעשנה בטומאה):
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:13
@@ -18078,7 +17866,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:13](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:13)
 
 
-**ותו**איכא למידק היכי ניחא ליה להר"ש בשינויא דר"י כאן בטומאה כאן בטהרה. וליקשי הר"ש במשנת הנחתומים לא חייבו אותן וכו' דפ"ב [משנה ד'] נמי. כדדייק ריש פ"ה מדקתני כדי תרומת מעשר וחלה משמע שהחלה עצמה מתוקנת מן המעשרות. וקשיא דר"י אדר"י דהא בפ"ב [משנה ד'] תנן נמי כה"ג הנחתומים חייבו אותן להפריש כדי תרומת מעשר וחלה דמשמע נמי הכי (מדקתני כדי תרומה ברישא דמהכי קדייק נמי בפ"ה [משנה א'] ודוק) שחלה עצמה צריכה תיקון. ואי עושה בטהרה הא אמר ר"י היא הדא היא הדא. שאפי' לקח מע"ה פטורה החלה. ואפי' תימא דבפ"ב מיירי בלוקח תבואה מע"ה. הא שמעינן ליה להר"ש אליבא דר"י לא שני לן דאפי' הלוקח תבואה מע"ה. ועושה ממנה עסה החלה פטורה. דאהא נמי אמר ר"י היא הדא כדכתב הר"ש במס' חלה פ"ד [משנה ו']. א"כ לא משני ר"י מידי:
+**ותו** איכא למידק היכי ניחא ליה להר"ש בשינויא דר"י כאן בטומאה כאן בטהרה. וליקשי הר"ש במשנת הנחתומים לא חייבו אותן וכו' דפ"ב [משנה ד'] נמי. כדדייק ריש פ"ה מדקתני כדי תרומת מעשר וחלה משמע שהחלה עצמה מתוקנת מן המעשרות. וקשיא דר"י אדר"י דהא בפ"ב [משנה ד'] תנן נמי כה"ג הנחתומים חייבו אותן להפריש כדי תרומת מעשר וחלה דמשמע נמי הכי (מדקתני כדי תרומה ברישא דמהכי קדייק נמי בפ"ה [משנה א'] ודוק) שחלה עצמה צריכה תיקון. ואי עושה בטהרה הא אמר ר"י היא הדא היא הדא. שאפי' לקח מע"ה פטורה החלה. ואפי' תימא דבפ"ב מיירי בלוקח תבואה מע"ה. הא שמעינן ליה להר"ש אליבא דר"י לא שני לן דאפי' הלוקח תבואה מע"ה. ועושה ממנה עסה החלה פטורה. דאהא נמי אמר ר"י היא הדא כדכתב הר"ש במס' חלה פ"ד [משנה ו']. א"כ לא משני ר"י מידי:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:14
@@ -18086,7 +17874,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:14](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:14)
 
 
-**איברא**לפום מאי דפרישנא בס"ד הכל ניחא ולית בה ספיקא דמתני' דהכא נמי דיקא. דהנחתומים שחייבו אותן חכמים להפריש תרומת מעשר וחלה בנחתום חבר עסקינן התם. והיינו דשני ר"י כאן בעושה בטהרה דחבר ודאי עושה בטהרה הוא. ובלוקח תבואה של דמאי מע"ה איירי. דר"י בהא מודה שחלתו אינה פטורה כדאמרן. משו"ה מיחייבי הנחתומים לתקן דמאי ולהפריש החלה. ואף היא עצמה צריכה להתקן שאינה נפטרת בכה"ג כדלעיל. וחבר צריך לעשר את שהוא מוכר:
+**איברא** לפום מאי דפרישנא בס"ד הכל ניחא ולית בה ספיקא דמתני' דהכא נמי דיקא. דהנחתומים שחייבו אותן חכמים להפריש תרומת מעשר וחלה בנחתום חבר עסקינן התם. והיינו דשני ר"י כאן בעושה בטהרה דחבר ודאי עושה בטהרה הוא. ובלוקח תבואה של דמאי מע"ה איירי. דר"י בהא מודה שחלתו אינה פטורה כדאמרן. משו"ה מיחייבי הנחתומים לתקן דמאי ולהפריש החלה. ואף היא עצמה צריכה להתקן שאינה נפטרת בכה"ג כדלעיל. וחבר צריך לעשר את שהוא מוכר:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:15
@@ -18094,7 +17882,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:15](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:15)
 
 
-**ברם**בפ"ה בעושה בטומאה איירי. דהיינו ע"ה בלי ספק מאחר שעושה בטומאה שאפי' לוקח פירות טמאין מע"ה איננו חבר כדכתיבנא לעיל (כ"ש המטמא תרומה וחלה בידיו דאליבא דכ"ע ע"ה הוי ודוק) משו"ה לא מהימן גם אהפרשת חלה. דכיון שעושה בטומאה לא מיבעיא דמחשד חשיד על הדמאי. אלא אפי' חלה דחמירא כי תרומה ששתיהן במיתה. אפ"ה לא מהימנינן ליה עלה. דלא דמיא לתרומה דמצי להפרישה בטהרה ביבש. משא"כ בחלה שחיובה בא משיטיל את המים שנטמאה העסה. הורע כחה אצל ע"ה שאינו נאמן עליה בעושה עסה בטומאה מדלא זהיר בה. ולכן הלוקח חייב להפרישה ולהוציא מעשרות על העסה כולה. חוץ ממעשר שני שפטרו בנחתומין מטעם שארז"ל ביומא [ד' ט' ע"א] וזה ברור מאד:
+**ברם** בפ"ה בעושה בטומאה איירי. דהיינו ע"ה בלי ספק מאחר שעושה בטומאה שאפי' לוקח פירות טמאין מע"ה איננו חבר כדכתיבנא לעיל (כ"ש המטמא תרומה וחלה בידיו דאליבא דכ"ע ע"ה הוי ודוק) משו"ה לא מהימן גם אהפרשת חלה. דכיון שעושה בטומאה לא מיבעיא דמחשד חשיד על הדמאי. אלא אפי' חלה דחמירא כי תרומה ששתיהן במיתה. אפ"ה לא מהימנינן ליה עלה. דלא דמיא לתרומה דמצי להפרישה בטהרה ביבש. משא"כ בחלה שחיובה בא משיטיל את המים שנטמאה העסה. הורע כחה אצל ע"ה שאינו נאמן עליה בעושה עסה בטומאה מדלא זהיר בה. ולכן הלוקח חייב להפרישה ולהוציא מעשרות על העסה כולה. חוץ ממעשר שני שפטרו בנחתומין מטעם שארז"ל ביומא [ד' ט' ע"א] וזה ברור מאד:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:16
@@ -18102,7 +17890,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:16](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:16)
 
 
-**והשתא**שינויא דר"י התם בפ"ה ובפ"ב דלק' אתיא ככ"ע. ור"י תרגמה נמי אליבא דר"א. דלר' אושעיא נמי לא מצינן לחלק בין הפרישה חבר ולאוקמה לההיא דפ"ה בהכי. דמ"מ היכי מיירי התם אליביה. אי בעושה בטומאה הא לאו חבר הוא. ומאי איריא דמפרישה חבר לעצמו. אפי' הפרישה ע"ה לית ליה לר"א דאימת קדשים עליו כי לא עביד להו בטהרה וחלה עצמה צריכה תיקון כדפרישנא. ואי בעושה בטהרה הא שמעינן ליה לר"א דאימת קדשים עליו בסתמא. וכ"ש כשעושה בטהרה דלית דין ולית דיין. דאפי' להר"ש אליבא דר"א לא ליבעי אפי' לאפרושי חלה לחודה דהא מהימן עלה כ"ש לתקוני לה מן הדמאי נמי. ובנחתום חבר נמי לא מצית לאוקמה דחבר אינו מוציא מתחת ידו דבר שאינו מתוקן. ונחתום חיובי מיחייב לעשר ולתקן הכל לא הלוקח הא ע"כ בנחתו' ע"ה איירי התם:
+**והשתא** שינויא דר"י התם בפ"ה ובפ"ב דלק' אתיא ככ"ע. ור"י תרגמה נמי אליבא דר"א. דלר' אושעיא נמי לא מצינן לחלק בין הפרישה חבר ולאוקמה לההיא דפ"ה בהכי. דמ"מ היכי מיירי התם אליביה. אי בעושה בטומאה הא לאו חבר הוא. ומאי איריא דמפרישה חבר לעצמו. אפי' הפרישה ע"ה לית ליה לר"א דאימת קדשים עליו כי לא עביד להו בטהרה וחלה עצמה צריכה תיקון כדפרישנא. ואי בעושה בטהרה הא שמעינן ליה לר"א דאימת קדשים עליו בסתמא. וכ"ש כשעושה בטהרה דלית דין ולית דיין. דאפי' להר"ש אליבא דר"א לא ליבעי אפי' לאפרושי חלה לחודה דהא מהימן עלה כ"ש לתקוני לה מן הדמאי נמי. ובנחתום חבר נמי לא מצית לאוקמה דחבר אינו מוציא מתחת ידו דבר שאינו מתוקן. ונחתום חיובי מיחייב לעשר ולתקן הכל לא הלוקח הא ע"כ בנחתו' ע"ה איירי התם:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:17
@@ -18110,7 +17898,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:17](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:17)
 
 
-**ותו**אכתי ההיא דפ"ב לא מיתרצא דההיא ע"כ בנחתומין חברים מיתוקמא דצייתי לן ועבדי מה דחייבינהו חכמים. ואי בטומאה (בר ממאי דאמרן דלא הוי חבר) מ"ש הך מהא דפ"ה דלוקח מפריש. והכא נחתום:
+**ותו** אכתי ההיא דפ"ב לא מיתרצא דההיא ע"כ בנחתומין חברים מיתוקמא דצייתי לן ועבדי מה דחייבינהו חכמים. ואי בטומאה (בר ממאי דאמרן דלא הוי חבר) מ"ש הך מהא דפ"ה דלוקח מפריש. והכא נחתום:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:18
@@ -18118,7 +17906,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:18](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:18)
 
 
-**אלא**מאי אית לך למימר פשיטא דלר"א נמי ההיא בעושה בטהרה. ודפ"ה בע"ה דעושה בטומאה מוקי לה ר"א וכוותיה דר"י. דטעמיה דר"א לא שייך בנחתומים בין דפ"ב בין דפ"ה. דהכא בחבר עסקינן ולא שייך טעמיה דאימת קדשים. והכי נמי לית להך טעמא בלוקח תבואה מע"ה. והתם נמי במוכר ע"ה העושה בטומאה עסקינן דלית ליה לר"א כה"ג טעמא דאימת קדשי'. וניחא ליה תרווייהו מתניית' דמשנה ראשונה משו"ה חלה עצמה חייבת בדמאי וכן השנייה מה"ט חייבת. משום דבתרוייהו אזיל ליה טעמא דאימת קדשים. אלא שבראשונה אמרו מוכר מפריש דמיירי בנחתום חבר. ובאחרונה לוקח מפריש דהנחתום ע"ה. והכא והכ' ממ"ש פטירי מטעמא דגמר' דילן מתוך שפרהדרין חובטין אותן. הדין הוא תריצתא דמילתא אליבא דר"א. כדמשני ר"י כאן בעושה בטומאה כאן בעושה בטהרה:
+**אלא** מאי אית לך למימר פשיטא דלר"א נמי ההיא בעושה בטהרה. ודפ"ה בע"ה דעושה בטומאה מוקי לה ר"א וכוותיה דר"י. דטעמיה דר"א לא שייך בנחתומים בין דפ"ב בין דפ"ה. דהכא בחבר עסקינן ולא שייך טעמיה דאימת קדשים. והכי נמי לית להך טעמא בלוקח תבואה מע"ה. והתם נמי במוכר ע"ה העושה בטומאה עסקינן דלית ליה לר"א כה"ג טעמא דאימת קדשי'. וניחא ליה תרווייהו מתניית' דמשנה ראשונה משו"ה חלה עצמה חייבת בדמאי וכן השנייה מה"ט חייבת. משום דבתרוייהו אזיל ליה טעמא דאימת קדשים. אלא שבראשונה אמרו מוכר מפריש דמיירי בנחתום חבר. ובאחרונה לוקח מפריש דהנחתום ע"ה. והכא והכ' ממ"ש פטירי מטעמא דגמר' דילן מתוך שפרהדרין חובטין אותן. הדין הוא תריצתא דמילתא אליבא דר"א. כדמשני ר"י כאן בעושה בטומאה כאן בעושה בטהרה:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:19
@@ -18126,7 +17914,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:19](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:19)
 
 
-**ור"י**אע"ג דפליג עליה ואמר היא הדא היא הדא וס"ל דאפי' לוקח עסה מע"ה חלתה פטורה מן הדמאי. כי קאמר למילתיה עושה בטהרה ע"י חבר דבהכי אוקימנא מתני' דהכא אליביה ומשום מגו כדפרישית. משא"כ בפ"ה דמוקי לה בע"ה העושה בטומאה אפי' לר"י לא מהימן לא אחלה ולא אדמאי. ודברים הללו מחוורים כשמלה חדשה. ברורים וחלקים כמראה הלטושה. ואפי' בדקינן לה בשמשא. לא משכחינן מורשא:
+**ור"י** אע"ג דפליג עליה ואמר היא הדא היא הדא וס"ל דאפי' לוקח עסה מע"ה חלתה פטורה מן הדמאי. כי קאמר למילתיה עושה בטהרה ע"י חבר דבהכי אוקימנא מתני' דהכא אליביה ומשום מגו כדפרישית. משא"כ בפ"ה דמוקי לה בע"ה העושה בטומאה אפי' לר"י לא מהימן לא אחלה ולא אדמאי. ודברים הללו מחוורים כשמלה חדשה. ברורים וחלקים כמראה הלטושה. ואפי' בדקינן לה בשמשא. לא משכחינן מורשא:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:20
@@ -18134,7 +17922,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:20](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:20)
 
 
-**ומה**מאד נפלאתי על גדולת מעלת הגאון הר"ש ז"ל [בפ' ה' משנה א'] בזה מי הכריחו ליכנס לכך ולחלק בין השוים בדבר זר במ"כ שהחבר יעשה בטומאה. ואי משום לישנא דתלמודא דעושה בטומאה ובטהרה קשיתיה. דהו"ל למימר כאן בחבר כאן בע"ה. וכן כתב הוא ז"ל בפירושו בפ"ב [משנה ד'] וז"ל ותימה מאי קשיא ליה דכאן נחתום חבר ושם נחתום ע"ה:
+**ומה** מאד נפלאתי על גדולת מעלת הגאון הר"ש ז"ל [בפ' ה' משנה א'] בזה מי הכריחו ליכנס לכך ולחלק בין השוים בדבר זר במ"כ שהחבר יעשה בטומאה. ואי משום לישנא דתלמודא דעושה בטומאה ובטהרה קשיתיה. דהו"ל למימר כאן בחבר כאן בע"ה. וכן כתב הוא ז"ל בפירושו בפ"ב [משנה ד'] וז"ל ותימה מאי קשיא ליה דכאן נחתום חבר ושם נחתום ע"ה:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:21
@@ -18142,7 +17930,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:21](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:21)
 
 
-**ואין**כאן תימה כלל שהדבר ברור מאד דלא הוי מצי לשנויי הכי לגמרי אליבא דר"י. לפמ"ש הר"ש ז"ל עצמו דהא אית ליה לר"י היא הדא שאפילו לקח עסת ע"ה החלה פטורה ומאי מהני אי הוה מתרץ כאן בע"ה. הא ס"ל בלוקח מע"ה נמי לפטורא. לפיכך הוכרח לומר כאן בעושה בטומאה כלומר דאע"ג דע"ה הוא ובהכי איירי התם בלי ספק. מ"מ אי הוה עושה בטהרה (ר"ל ע"י חבר) אפ"ה מיפטרא. אלא הכא במאי עסקינן בע"ה העושה בטומא'. ור"י לא פטר ללוקח מע"ה אלא בשעשה ע"ה עסתו ע"י חבר בטהרה. דבהכי מוקי לה ר"י הך דהכא כדאייתי הר"ש ז"ל גופיה. וא"א לי לצייר איך נעלם זה מהר"ש ז"ל. על כן לבי אומר לי שלא יצא דבר זה מפה קדוש הר"ש ז"ל. אולי איזה תלמיד טועה כתבו על הגליון שהדבר מוכרח בעצמו ואין לנטות ימין ושמאל כמבואר למעיין מעט:
+**ואין** כאן תימה כלל שהדבר ברור מאד דלא הוי מצי לשנויי הכי לגמרי אליבא דר"י. לפמ"ש הר"ש ז"ל עצמו דהא אית ליה לר"י היא הדא שאפילו לקח עסת ע"ה החלה פטורה ומאי מהני אי הוה מתרץ כאן בע"ה. הא ס"ל בלוקח מע"ה נמי לפטורא. לפיכך הוכרח לומר כאן בעושה בטומאה כלומר דאע"ג דע"ה הוא ובהכי איירי התם בלי ספק. מ"מ אי הוה עושה בטהרה (ר"ל ע"י חבר) אפ"ה מיפטרא. אלא הכא במאי עסקינן בע"ה העושה בטומא'. ור"י לא פטר ללוקח מע"ה אלא בשעשה ע"ה עסתו ע"י חבר בטהרה. דבהכי מוקי לה ר"י הך דהכא כדאייתי הר"ש ז"ל גופיה. וא"א לי לצייר איך נעלם זה מהר"ש ז"ל. על כן לבי אומר לי שלא יצא דבר זה מפה קדוש הר"ש ז"ל. אולי איזה תלמיד טועה כתבו על הגליון שהדבר מוכרח בעצמו ואין לנטות ימין ושמאל כמבואר למעיין מעט:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:22
@@ -18150,7 +17938,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:22](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:22)
 
 
-**אחר**שביררנו כל זה מעתה נחזור עמ"ש בתי"ט בזה"ל ולכאורה מוקמי להו הכא בשתיקן לו גבל חבר כי היכי דלא תקשי אדפ"ה דלוקח מנחתום מפריש אף חלה (לשונו זה מוטעה ויש לתקנו וכצ"ל מפריש אף מן החלה ודוק) וכו'. אלא שממה שפירשו אוכיח דמפרשי למתני' אליבא דרבי אלעזר (גם כאן הלשון משובש וטעות המדפיסים היא שצ"ל ר' אושעיא והיה כתוב בר"ת ר"א. וכן בכל הדבור צריך לתקן כן) וכו'. הילכך נראה שמה שמפרשים בכאן שתיקן לו חבר דאל"ה החלה טמאה עכ"ל:
+**אחר** שביררנו כל זה מעתה נחזור עמ"ש בתי"ט בזה"ל ולכאורה מוקמי להו הכא בשתיקן לו גבל חבר כי היכי דלא תקשי אדפ"ה דלוקח מנחתום מפריש אף חלה (לשונו זה מוטעה ויש לתקנו וכצ"ל מפריש אף מן החלה ודוק) וכו'. אלא שממה שפירשו אוכיח דמפרשי למתני' אליבא דרבי אלעזר (גם כאן הלשון משובש וטעות המדפיסים היא שצ"ל ר' אושעיא והיה כתוב בר"ת ר"א. וכן בכל הדבור צריך לתקן כן) וכו'. הילכך נראה שמה שמפרשים בכאן שתיקן לו חבר דאל"ה החלה טמאה עכ"ל:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:23
@@ -18158,7 +17946,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:23](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:23)
 
 
-**ולא**אוכל לדעת כוונתו מה תקן בזה דהא איהו ז"ל קאי בשטת הר"ש דפ"ה דלקמן דאליבא דר' אושעיא לא הקשה דהכא בהפרישה ע"ה. ולעולם אפי' עושה בטומאה פטורה. ולפ"ז כי הויא טמאה מאי הוי. אי משום דאסורה באכילה. אטו בהיתר אכילה עסקינן הכא. הא לא קמשמע לן הכא אלא לענין הדמאי שפטורה מחמתו ותהוי נמי טמאה. מי לא מיבעי לתנא לאשמועינן כה"ג דחלה פטורה אע"ג דהעסה חייבת בו. דהא פשיטא דאין חילוק לענין מעשרות בין פירות טמאין בין טהורין. כמו שאין חילוק גם בעסה שחייבת בחלה אף על פי שנטמאה:
+**ולא** אוכל לדעת כוונתו מה תקן בזה דהא איהו ז"ל קאי בשטת הר"ש דפ"ה דלקמן דאליבא דר' אושעיא לא הקשה דהכא בהפרישה ע"ה. ולעולם אפי' עושה בטומאה פטורה. ולפ"ז כי הויא טמאה מאי הוי. אי משום דאסורה באכילה. אטו בהיתר אכילה עסקינן הכא. הא לא קמשמע לן הכא אלא לענין הדמאי שפטורה מחמתו ותהוי נמי טמאה. מי לא מיבעי לתנא לאשמועינן כה"ג דחלה פטורה אע"ג דהעסה חייבת בו. דהא פשיטא דאין חילוק לענין מעשרות בין פירות טמאין בין טהורין. כמו שאין חילוק גם בעסה שחייבת בחלה אף על פי שנטמאה:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:24
@@ -18166,7 +17954,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:24](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:24)
 
 
-**ואי**משום דבלא"ה הרי היא חלה וניתנת לכהן להסקה. מהיכי תיתי לחייבה בדמאי דלענין מאי ניבעי לאפרושי לתרומת מעשר ממנה. אי משו"ה לא איריא דא"כ בטהורה נמי נימא הכי ויאכלנה כהן כולה בטהרה. דהרי קדושת חלה ותרומה אחת היא:
+**ואי** משום דבלא"ה הרי היא חלה וניתנת לכהן להסקה. מהיכי תיתי לחייבה בדמאי דלענין מאי ניבעי לאפרושי לתרומת מעשר ממנה. אי משו"ה לא איריא דא"כ בטהורה נמי נימא הכי ויאכלנה כהן כולה בטהרה. דהרי קדושת חלה ותרומה אחת היא:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:25
@@ -18174,7 +17962,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:25](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:25)
 
 
-**ונשמעינה**מהדא דפ"ה דדייקינן שחלה עצמה צריכה תיקון אע"ג דאוקימנא לה בעושה בטומאה. הא קמן דאפילו טמאה צריכה תיקון מן המעשרות. ואין לומר דהתם הא דצריכה תיקון הוא כדי לתקן שאר העסה. דאי משום הא לא אצטריך דודאי העסה כבר מתוקנת היא בין הפריש החלה קודם ואח"כ המעשרות בין להפך. שהרי הופרש ממנה חלתה ומעשרות הראויים לה ודוק היטב שאין ספק בכך.
+**ונשמעינה** מהדא דפ"ה דדייקינן שחלה עצמה צריכה תיקון אע"ג דאוקימנא לה בעושה בטומאה. הא קמן דאפילו טמאה צריכה תיקון מן המעשרות. ואין לומר דהתם הא דצריכה תיקון הוא כדי לתקן שאר העסה. דאי משום הא לא אצטריך דודאי העסה כבר מתוקנת היא בין הפריש החלה קודם ואח"כ המעשרות בין להפך. שהרי הופרש ממנה חלתה ומעשרות הראויים לה ודוק היטב שאין ספק בכך.
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:26
@@ -18182,7 +17970,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:26](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:26)
 
 
-**אלא**מאי אית לך למימר לעולם צריך להפריש המעשרות מן החלה בין טמאה בין טהורה כדי לקיים מצות המעשרות. וה"ה למעשרות שצריכין תיקון מן החלה כדאיתא בירו' חלה לא תאכל עד שיוציא עליה מעשרות. מעשרות ותרומה לא יאכל עד שיוציא עליהן חלה. ואפי' הולכין להסקה צריך לקיים מצות הפרשה. ותו דנ"מ נמי משום מעשר דשאר כל אדם חייבין להפרישו מן הדמאי אע"פ שהנחתומים פטורים ממנו. והכא בכל אדם מיירי. ועוד שיש חלה דרבנן שנאכלת לטבול יום מה שאין כן בתרומה. עכ"פ אין ספק שצריך לתקן הטמאה כמו הטהורה. א"כ מה נפקא מנה אי נמי טמאה היא הא צרי' לאשמועינן דפטורה מן הדמאי. על כן אין הבנה לדברי בתי"ט הללו:
+**אלא** מאי אית לך למימר לעולם צריך להפריש המעשרות מן החלה בין טמאה בין טהורה כדי לקיים מצות המעשרות. וה"ה למעשרות שצריכין תיקון מן החלה כדאיתא בירו' חלה לא תאכל עד שיוציא עליה מעשרות. מעשרות ותרומה לא יאכל עד שיוציא עליהן חלה. ואפי' הולכין להסקה צריך לקיים מצות הפרשה. ותו דנ"מ נמי משום מעשר דשאר כל אדם חייבין להפרישו מן הדמאי אע"פ שהנחתומים פטורים ממנו. והכא בכל אדם מיירי. ועוד שיש חלה דרבנן שנאכלת לטבול יום מה שאין כן בתרומה. עכ"פ אין ספק שצריך לתקן הטמאה כמו הטהורה. א"כ מה נפקא מנה אי נמי טמאה היא הא צרי' לאשמועינן דפטורה מן הדמאי. על כן אין הבנה לדברי בתי"ט הללו:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:27
@@ -18190,7 +17978,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:27](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/1:3:27)
 
 
-**אמנם**מה שפירשו המפרשים כאן בגבל חבר לפום מאי דפרישנא אתי שפיר. דודאי צריך לומר כן דגם ר' אושעיא הכי ס"ל. דאל"כ אינה פטורה חלתו של ע"ה אפי' הפרישה הוא עצמו. דלא אמרינן אימת קדשים עליו כי עביד לה בטומאה. ואעפ"י שלפי שיטת הר"ש ז"ל בפ"ה א"א לומר כן הוא הדבר אשר דיברתי שהלשון הכתוב שם בפירושו אינו ממנו ז"ל. רק איזה גליון מתלמיד א' שלא הבין דעתו. שהרי כאן סותר מ"ש שם. אבל דברים שאמר כאן הן הן הדברים שנאמרו למשה בסיני ואין לזוז מהם בשהם נכונים מאד. וביותר לפי מה שהכרחנו חיוב אמיתותם ושכל המשניות הנזכרות והנאמר עליהם בירו' מסכימי' לדעת זו והכל מתוקן יפה. כל אמרת אלוהי צרופה:
+**אמנם** מה שפירשו המפרשים כאן בגבל חבר לפום מאי דפרישנא אתי שפיר. דודאי צריך לומר כן דגם ר' אושעיא הכי ס"ל. דאל"כ אינה פטורה חלתו של ע"ה אפי' הפרישה הוא עצמו. דלא אמרינן אימת קדשים עליו כי עביד לה בטומאה. ואעפ"י שלפי שיטת הר"ש ז"ל בפ"ה א"א לומר כן הוא הדבר אשר דיברתי שהלשון הכתוב שם בפירושו אינו ממנו ז"ל. רק איזה גליון מתלמיד א' שלא הבין דעתו. שהרי כאן סותר מ"ש שם. אבל דברים שאמר כאן הן הן הדברים שנאמרו למשה בסיני ואין לזוז מהם בשהם נכונים מאד. וביותר לפי מה שהכרחנו חיוב אמיתותם ושכל המשניות הנזכרות והנאמר עליהם בירו' מסכימי' לדעת זו והכל מתוקן יפה. כל אמרת אלוהי צרופה:
 
 
 ###### Lechem Shamayim on Mishnah Demai 1:3:28
@@ -18217,7 +18005,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**פטור מן הדמאי**הא מן הודאי. חייב. **ומילתא**דפשיטא היא. דהא לפחות דין סוריא הוא. מכזיב ולהלן. ע"ש. ובפירוש אמרו פ"ז דגטין. שחייבת במעשר כא"י. וכן שנינו שלהי חלה. הקונה בסוריא כקונה בפרורי בירושלם. ואצ"ל מה שהוא בא"י ממש. אלא שאינו מכבוש עזרא כבית שאן וחברותיה. דעדיפי מסוריא בלי ספק. כמ"ש בחי"ג בס"ד בפ"ק דחולין. ובגדר ישוב א"י (במו"ק א"ח סש"ו) **שמא** יש לדרוש סמוכין בשתי בבות הללו. והכא אדלעיל קאי. משום דתני הלוקח לזרע כו' פטור. דוק מנה. הא לוקח לאכילה. חייב. עלה קאי. כלומר הני מלי בא"י גמורה. אבל מכזיב ולהלן. שדינה כסוריא מד"ס. לחייב במעשר של ודאי. היינו בתבואת זרעו של ישראל בעל הקרקע. אבל בלוקח דמאי גופיה (דהוי דרבנן אף בא"י) בסוריא פטור בכל גוונא.
+**פטור מן הדמאי** הא מן הודאי. חייב. **ומילתא** דפשיטא היא. דהא לפחות דין סוריא הוא. מכזיב ולהלן. ע"ש. ובפירוש אמרו פ"ז דגטין. שחייבת במעשר כא"י. וכן שנינו שלהי חלה. הקונה בסוריא כקונה בפרורי בירושלם. ואצ"ל מה שהוא בא"י ממש. אלא שאינו מכבוש עזרא כבית שאן וחברותיה. דעדיפי מסוריא בלי ספק. כמ"ש בחי"ג בס"ד בפ"ק דחולין. ובגדר ישוב א"י (במו"ק א"ח סש"ו) **שמא** יש לדרוש סמוכין בשתי בבות הללו. והכא אדלעיל קאי. משום דתני הלוקח לזרע כו' פטור. דוק מנה. הא לוקח לאכילה. חייב. עלה קאי. כלומר הני מלי בא"י גמורה. אבל מכזיב ולהלן. שדינה כסוריא מד"ס. לחייב במעשר של ודאי. היינו בתבואת זרעו של ישראל בעל הקרקע. אבל בלוקח דמאי גופיה (דהוי דרבנן אף בא"י) בסוריא פטור בכל גוונא.
 
 
 
@@ -18229,7 +18017,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**ומברכין עליו** בה"מ. מסיים הר"ש דטעונה כוס. **נראה**שכוונתו בזה ליישב הלשון לפי פירוש זה. דאבה"מ קאי דווקא. ומשום דמדאורייתא הוא. אבל ברכת הנהנין שלפניה. דמדרבנן היא. אינו מברך. אי הכי הול"ל ומברכין לאחריו. מאי עליו דקאמר. משמע לפניו. ורצה לתקן זה. דעליו אכוס קאי. שאם היה כוס של דמאי. מברך עליו בה"מ. היינו עליו. כדרך הלשון בכמה מקומות. **ולפ"ז**י"ל דמברך עליו גם ברכת היין לפניו. וה"ק. מתוך שצריך הוא לכוס של ברכה. מברך עליו בה"מ של תורה. וממילא מברך על היין לפניו. **או** דילמא אין הכי נמי דלא מברך אלא בה"מ דאורייתא. ואינו מברך על היין כלל. לפירוש זה הראשון. ועיין פירוש שני בהר"ש.
+**ומברכין עליו** בה"מ. מסיים הר"ש דטעונה כוס. **נראה** שכוונתו בזה ליישב הלשון לפי פירוש זה. דאבה"מ קאי דווקא. ומשום דמדאורייתא הוא. אבל ברכת הנהנין שלפניה. דמדרבנן היא. אינו מברך. אי הכי הול"ל ומברכין לאחריו. מאי עליו דקאמר. משמע לפניו. ורצה לתקן זה. דעליו אכוס קאי. שאם היה כוס של דמאי. מברך עליו בה"מ. היינו עליו. כדרך הלשון בכמה מקומות. **ולפ"ז** י"ל דמברך עליו גם ברכת היין לפניו. וה"ק. מתוך שצריך הוא לכוס של ברכה. מברך עליו בה"מ של תורה. וממילא מברך על היין לפניו. **או** דילמא אין הכי נמי דלא מברך אלא בה"מ דאורייתא. ואינו מברך על היין כלל. לפירוש זה הראשון. ועיין פירוש שני בהר"ש.
 
 
 
@@ -18243,7 +18031,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/2:1:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/2:1:1)
 
 
-**ואלו מתעשרין דמאי בכל מקום.**כ' הר"ש אפי' מכזיב ולהלן. גם הרמב"ם פירש בין בא"י בין בח"ל. וז"ל בתי"ט. וא"כ פירות א"י שיצאו לח"ל חייבין בתרומות ובמעשרות. ובחיבור פסק [בפ"א מהל' תרומות הל' כ"ב] דפטורים אפי' מדבריהם עכ"ל:
+**ואלו מתעשרין דמאי בכל מקום.** כ' הר"ש אפי' מכזיב ולהלן. גם הרמב"ם פירש בין בא"י בין בח"ל. וז"ל בתי"ט. וא"כ פירות א"י שיצאו לח"ל חייבין בתרומות ובמעשרות. ובחיבור פסק [בפ"א מהל' תרומות הל' כ"ב] דפטורים אפי' מדבריהם עכ"ל:
 
 
 ###### Lechem Shamayim on Mishnah Demai 2:1:2
@@ -18251,7 +18039,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/2:1:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/2:1:2)
 
 
-**ולדבריו**צ"ל דהכא בפלוגתא לא קמיירי כי היכי דלא תיקשי דברי הרמב"ם בפירושו וחיבורו אהדדי. אלא לאו משום דהכא לא נחית לפלוגי בין א"י לח"ל דפליגי בה תנאי בפ"ב דחלה [משנה א']. ותנא דידן אשמועינן דהני חייבין. למר כדאית ליה אפי' בח"ל. ולמר בכל מקום בא"י דווקא. ולא תידוק מהכא מידי דס"ל בפירו' שיצאו לח"ל חייבין. דמתני' דהכא תיתי ככ"ע. ולא מצינן למימר דהתם בחלה מדאו' פטורין. ואפ"ה רבנן גזור עלייהו. והכא מדרבנן הוא דחייבין אפילו בדמאי. דהא הרמב"ם אפילו ודאי לגמרי פטר בח"ל אף מדבריהם:
+**ולדבריו** צ"ל דהכא בפלוגתא לא קמיירי כי היכי דלא תיקשי דברי הרמב"ם בפירושו וחיבורו אהדדי. אלא לאו משום דהכא לא נחית לפלוגי בין א"י לח"ל דפליגי בה תנאי בפ"ב דחלה [משנה א']. ותנא דידן אשמועינן דהני חייבין. למר כדאית ליה אפי' בח"ל. ולמר בכל מקום בא"י דווקא. ולא תידוק מהכא מידי דס"ל בפירו' שיצאו לח"ל חייבין. דמתני' דהכא תיתי ככ"ע. ולא מצינן למימר דהתם בחלה מדאו' פטורין. ואפ"ה רבנן גזור עלייהו. והכא מדרבנן הוא דחייבין אפילו בדמאי. דהא הרמב"ם אפילו ודאי לגמרי פטר בח"ל אף מדבריהם:
 
 
 ###### Lechem Shamayim on Mishnah Demai 2:1:3
@@ -18259,7 +18047,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/2:1:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/2:1:3)
 
 
-**איברא**דלהר"ש איכא לשנויי דשאני הני דמתוך חשיבותן ניכרין שאין כיוצא בהן בח"ל. לפיכך גזרו עליהן אפילו דמאי. ולא תשמע מנה מידי לשאר כל הפירות הבאין מא"י לח"ל. ודילמא אף הרמב"ם אית ליה הכי ומחלק נמי כה"ג:
+**איברא** דלהר"ש איכא לשנויי דשאני הני דמתוך חשיבותן ניכרין שאין כיוצא בהן בח"ל. לפיכך גזרו עליהן אפילו דמאי. ולא תשמע מנה מידי לשאר כל הפירות הבאין מא"י לח"ל. ודילמא אף הרמב"ם אית ליה הכי ומחלק נמי כה"ג:
 
 
 ###### Lechem Shamayim on Mishnah Demai 2:1:4
@@ -18267,7 +18055,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/2:1:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/2:1:4)
 
 
-**ואיכא**למידק שאר פירות נמי אמאי פטורי אפילו מדרבנן אטו מי גריעי מפירות ח"ל עצמן דמצינו דחייבין כדמשמע מאיסורייתא דחרדלא וכמה דוכתי כדאייתי הר"ש בפרק קמא דמכילתין. ואפי' למה שפירש שם הר"ש בשם ר"ת [פ"א משנה ג'] דפירות ח"ל בודאן דווקא הוא דגזר לא ניחא. דהא להרמב"ם אפי' בודאי פטורין פירות א"י שיצאו לשם. ומי לא עדיפי מפירות ח"ל עצמה דמחייבי בודאי כדאמרן:
+**ואיכא** למידק שאר פירות נמי אמאי פטורי אפילו מדרבנן אטו מי גריעי מפירות ח"ל עצמן דמצינו דחייבין כדמשמע מאיסורייתא דחרדלא וכמה דוכתי כדאייתי הר"ש בפרק קמא דמכילתין. ואפי' למה שפירש שם הר"ש בשם ר"ת [פ"א משנה ג'] דפירות ח"ל בודאן דווקא הוא דגזר לא ניחא. דהא להרמב"ם אפי' בודאי פטורין פירות א"י שיצאו לשם. ומי לא עדיפי מפירות ח"ל עצמה דמחייבי בודאי כדאמרן:
 
 
 ###### Lechem Shamayim on Mishnah Demai 2:1:5
@@ -18275,7 +18063,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/2:1:5](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/2:1:5)
 
 
-**ונ"ל**ליישב דהא דחייבין פירות ח"ל מדבריהם אינו אלא בנתמרחו ביד ישראל. ודפטרינן פירות א"י שיצאו. בדיגון גוי איירי. דאע"ג דבא"י מיחייבי [גיטין ד' מ"ז ע"א] דאין קנין לגוי בא"י לפטור מן המעשרות. היינו דוקא בדוכתייהו. אבל לכשיצאו מיפטרי דאפי' דישראל מדאורייתא מיהת מיפטר משום דרשה דשמה. ודגוי כי נפקו להו אפילו מדבריהם לא גזרו בהו דלא דמו לשל ישראל בח"ל. ושמא לפי שרוב הפירות היוצאין מא"י של גויים הן. פטרום לגמרי דאזלינן בתר רובא:
+**ונ"ל** ליישב דהא דחייבין פירות ח"ל מדבריהם אינו אלא בנתמרחו ביד ישראל. ודפטרינן פירות א"י שיצאו. בדיגון גוי איירי. דאע"ג דבא"י מיחייבי [גיטין ד' מ"ז ע"א] דאין קנין לגוי בא"י לפטור מן המעשרות. היינו דוקא בדוכתייהו. אבל לכשיצאו מיפטרי דאפי' דישראל מדאורייתא מיהת מיפטר משום דרשה דשמה. ודגוי כי נפקו להו אפילו מדבריהם לא גזרו בהו דלא דמו לשל ישראל בח"ל. ושמא לפי שרוב הפירות היוצאין מא"י של גויים הן. פטרום לגמרי דאזלינן בתר רובא:
 
 
 ###### Lechem Shamayim on Mishnah Demai 2:1:6
@@ -18283,7 +18071,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/2:1:6](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/2:1:6)
 
 
-**ולא**תקשי ממתני' דידים [פ' ד' משנה ג'] דאשכחן מצרים ובבל ועמון ומואב דחייבין במעשרות. והרי הם ח"ל ממש. שאין דנין ממעשה ישן מעשה זקנים ונביאים. ואותן מדינות קרובות מאד לא"י. משא"כ של שאר כל ח"ל שמא פטור לגמרי. ואפילו למאן דמחייב בכל מקום מדרבנן דווקא בשל ישראל דמיחלף בטבל גמור בא"י. ולא בשל גוי וה"ה בפירות א"י היוצאים לשם דפטורין אפילו מדרבנן. גם בודאי דלא מיחלפי כדאמרן ודמתני' דחייבין אפילו בדמאי. אי בעית אימא משום מינכרי גזרו בהו בכל ח"ל נמי. או דילמא ה"נ לא גזרו עלייהו אלא ביצאו לארצות הקרובות כסוריא ועמון ומואב. ואצטריך לאשמועינן משום דקמ"ל דאפילו ספיקן חייבין ומתעשרין דמאי בכל המקומות הנז'. ושמא אפילו בידוע שהן מירוח הגוי ודוק היטב:
+**ולא** תקשי ממתני' דידים [פ' ד' משנה ג'] דאשכחן מצרים ובבל ועמון ומואב דחייבין במעשרות. והרי הם ח"ל ממש. שאין דנין ממעשה ישן מעשה זקנים ונביאים. ואותן מדינות קרובות מאד לא"י. משא"כ של שאר כל ח"ל שמא פטור לגמרי. ואפילו למאן דמחייב בכל מקום מדרבנן דווקא בשל ישראל דמיחלף בטבל גמור בא"י. ולא בשל גוי וה"ה בפירות א"י היוצאים לשם דפטורין אפילו מדרבנן. גם בודאי דלא מיחלפי כדאמרן ודמתני' דחייבין אפילו בדמאי. אי בעית אימא משום מינכרי גזרו בהו בכל ח"ל נמי. או דילמא ה"נ לא גזרו עלייהו אלא ביצאו לארצות הקרובות כסוריא ועמון ומואב. ואצטריך לאשמועינן משום דקמ"ל דאפילו ספיקן חייבין ומתעשרין דמאי בכל המקומות הנז'. ושמא אפילו בידוע שהן מירוח הגוי ודוק היטב:
 
 
 
@@ -18295,7 +18083,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**ולא מארחו בכסותו**וא"ת וכי יארחנו ערום. **דוק** הכי. אבל מארחו אצלו בכסות של חבר.
+**ולא מארחו בכסותו** וא"ת וכי יארחנו ערום. **דוק** הכי. אבל מארחו אצלו בכסות של חבר.
 
 
 ###### Lechem Shamayim on Mishnah Demai 2:3:2
@@ -18304,7 +18092,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**מ"ש**תי"ט בד"ה להיות חבר. וא"ל ולחלק כו' דהא דא"צ לקבל טעמא מפני שאנו מאמינים לו. וא"כ הרגל למה. **זו** אינה סברא. שהרי אפי' כ"ג היה צריך הרגל תחלה שלא יטעה. כאותה ששנינו. כל ז"י הוא זורק ומעבירין לפניו אילים כו' כדי שיהא מכיר ורגיל. כ"ש שיש לחוש במי שאינו מדקדק ולא מכיר עד עתה. שלא ישכח לפרוש ולהזהר מע"ה. שהיה רגיל עמו עד הנה. הלא ודאי צריך הוא חנוך תחלה.
+**מ"ש** תי"ט בד"ה להיות חבר. וא"ל ולחלק כו' דהא דא"צ לקבל טעמא מפני שאנו מאמינים לו. וא"כ הרגל למה. **זו** אינה סברא. שהרי אפי' כ"ג היה צריך הרגל תחלה שלא יטעה. כאותה ששנינו. כל ז"י הוא זורק ומעבירין לפניו אילים כו' כדי שיהא מכיר ורגיל. כ"ש שיש לחוש במי שאינו מדקדק ולא מכיר עד עתה. שלא ישכח לפרוש ולהזהר מע"ה. שהיה רגיל עמו עד הנה. הלא ודאי צריך הוא חנוך תחלה.
 
 
 ###### Lechem Shamayim on Mishnah Demai 2:3:3
@@ -18313,7 +18101,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**שם**בתי"ט. אע"פ שת"ח צריך קבלה (א"צ הרגל) כו'. כך צ"ל.
+**שם** בתי"ט. אע"פ שת"ח צריך קבלה (א"צ הרגל) כו'. כך צ"ל.
 
 
 
@@ -18324,7 +18112,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/2:4:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/2:4:1)
 
 
-**הנחתומים**עיין מ"ש לעיל פ"א מ"א בס"ד דשם תמצא מבואר ענין משנה זו באריכות כל הצורך בעזה"י:
+**הנחתומים** עיין מ"ש לעיל פ"א מ"א בס"ד דשם תמצא מבואר ענין משנה זו באריכות כל הצורך בעזה"י:
 
 
 ###### Lechem Shamayim on Mishnah Demai 2:4:2
@@ -18332,7 +18120,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/2:4:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/2:4:2)
 
 
-**הסיטונות**כוונת הרע"ב פשוטה דשמעינן במתני' תרתי גווני משפיעין במדה גסה. אשמעינן סיטונות שאינן בעלי שדות עצמן ואינם אלא לוקחים מבעלי תבואה בני הכפרים דאפ"ה הו"ל דין משפיעין במדה גסה. ותו קמ"ל מוכרי תבואה שהן האיכרים בעלי הקרקעות עצמן שהתבואה שמוכרין גדלה בשדותיהם. אע"פ שאין להם הרבה כל כך כמו הסיטון שהוא הסוחר הגדול. מ"מ יש להם דין הנז'. דחנוונים מיהת לא הוו ודוק:
+**הסיטונות** כוונת הרע"ב פשוטה דשמעינן במתני' תרתי גווני משפיעין במדה גסה. אשמעינן סיטונות שאינן בעלי שדות עצמן ואינם אלא לוקחים מבעלי תבואה בני הכפרים דאפ"ה הו"ל דין משפיעין במדה גסה. ותו קמ"ל מוכרי תבואה שהן האיכרים בעלי הקרקעות עצמן שהתבואה שמוכרין גדלה בשדותיהם. אע"פ שאין להם הרבה כל כך כמו הסיטון שהוא הסוחר הגדול. מ"מ יש להם דין הנז'. דחנוונים מיהת לא הוו ודוק:
 
 
 
@@ -18346,7 +18134,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/3:1:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/3:1:1)
 
 
-**ר"ג הי' מאכיל את פועליו דמאי.**אע"ג דכתב הרע"ב אין הל' כר"ג. גראה ודאי דלאו משנה שאינה צריכה היא. וח"ו לומר שהתנא נתכוין לספר בגנותו של ר"ג. (דלא דמי להא דתנן התם [שבת ד' נ"ד ע"ב] פרתו של ראב"ע היתה יוצאה ברצועה שבין קרניה. דהתם כדקתני טעמא בהדיא שלא ברצון חכמים. ואמרינן עלה לא פרתו הוא. אלא מתוך שלא מיחה בשכונתו. וקמ"ל דמי שיש בידו למחות ואינו מוחה נתפש ע"י כך. מיהא ראב"ע גופיה לא עביד מידי חלילה. ולא עבר על דברי חבריו וק"ל. משא"כ כאן דר"ג איהו ניהו דעבד שלא כהלכה לכאורה ולא אשמעינן תנא מידי. א"א לומר כן. וכ"ש בר"ג דנשיא היה ועשיר וחסיד גדול. ואשכחן ביה דמופלג במדות חסידות וותרנות הוה בפ' הריבית [בבא מציעא ע"ד ע"ב] ואדרבא אמרינן בעלמא מעשה רב בכה"ג:
+**ר"ג הי' מאכיל את פועליו דמאי.** אע"ג דכתב הרע"ב אין הל' כר"ג. גראה ודאי דלאו משנה שאינה צריכה היא. וח"ו לומר שהתנא נתכוין לספר בגנותו של ר"ג. (דלא דמי להא דתנן התם [שבת ד' נ"ד ע"ב] פרתו של ראב"ע היתה יוצאה ברצועה שבין קרניה. דהתם כדקתני טעמא בהדיא שלא ברצון חכמים. ואמרינן עלה לא פרתו הוא. אלא מתוך שלא מיחה בשכונתו. וקמ"ל דמי שיש בידו למחות ואינו מוחה נתפש ע"י כך. מיהא ראב"ע גופיה לא עביד מידי חלילה. ולא עבר על דברי חבריו וק"ל. משא"כ כאן דר"ג איהו ניהו דעבד שלא כהלכה לכאורה ולא אשמעינן תנא מידי. א"א לומר כן. וכ"ש בר"ג דנשיא היה ועשיר וחסיד גדול. ואשכחן ביה דמופלג במדות חסידות וותרנות הוה בפ' הריבית [בבא מציעא ע"ד ע"ב] ואדרבא אמרינן בעלמא מעשה רב בכה"ג:
 
 
 ###### Lechem Shamayim on Mishnah Demai 3:1:2
@@ -18354,7 +18142,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/3:1:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/3:1:2)
 
 
-**לכן**נראה יותר נכון דר"ג לא עביד דלא כהילכתא. וסעודתן שהיה חייב להן כפי מנהג המדינה פשיטא שלא היה נותן להם דמאי. לא נצרכה אלא להעדפה ר"ל יותר מכדי חיובו. אי נמי מקום שנהגו שלא לזון כלל הוה. ולא היו עושין אלא בשכרן בלבד. ור"ג בתורת צדקה הוא דיהיב להו ושרי. וקמ"ל דלא תימא אתי לאחלופי בפועלים דעלמא שסעודתן על בע"ה. דסברי נמי דשרי להאכילן דמאי. להכי אצטריך למימרא דלהא לא חיישי' ושרי כה"ג. אע"ג דכשחייב במזונותיהן קיי"ל דאסור כדכתב הרע"ב. משום דפורע חובו בדמאי. מ"מ ר"ג כדינא עבד והילכתא היא ולא משנה שאינה צריכה:
+**לכן** נראה יותר נכון דר"ג לא עביד דלא כהילכתא. וסעודתן שהיה חייב להן כפי מנהג המדינה פשיטא שלא היה נותן להם דמאי. לא נצרכה אלא להעדפה ר"ל יותר מכדי חיובו. אי נמי מקום שנהגו שלא לזון כלל הוה. ולא היו עושין אלא בשכרן בלבד. ור"ג בתורת צדקה הוא דיהיב להו ושרי. וקמ"ל דלא תימא אתי לאחלופי בפועלים דעלמא שסעודתן על בע"ה. דסברי נמי דשרי להאכילן דמאי. להכי אצטריך למימרא דלהא לא חיישי' ושרי כה"ג. אע"ג דכשחייב במזונותיהן קיי"ל דאסור כדכתב הרע"ב. משום דפורע חובו בדמאי. מ"מ ר"ג כדינא עבד והילכתא היא ולא משנה שאינה צריכה:
 
 
 ###### Lechem Shamayim on Mishnah Demai 3:1:3
@@ -18362,7 +18150,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/3:1:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/3:1:3)
 
 
-**ובמאי**דכתיבנא יש ליישב דקדוקו של הרמב"ם במשנתינו דתני מאכילין ולא קתני אוכלין. ונ"ל דהיינו טעמיה דאוכלין פשיטא וכ"ש הוא דאם הן עניים שאין להם מה לאכול כ"א דמאי צריכא למימר דפטורין מן הדמאי דכעין פקוח נפש הוי ואפילו דבר איסור גמור מותר אם גבר עליהן הרעבון. כ"ש דמאי שאינו אלא חומרא דרבנן דמן התורה שרי. משום דרוב ע"ה מעשרין [שבת ד' י"ג ע"א] ובמקום צערא ודאי לא גזור. אלא מאכילין איצטריכא ליה. דמשמע שמאכילין אותן אע"פ שאין צריכין כל כך מפני הרעבון. רק שאחרים מאכילין אותן לשבעה יותר מכדי צרכן. (דכשהעני אוכל משלו אינו אוכל כדי שביעה. רק להחיות נפשו בצמצום) דאפ"ה שרי:
+**ובמאי** דכתיבנא יש ליישב דקדוקו של הרמב"ם במשנתינו דתני מאכילין ולא קתני אוכלין. ונ"ל דהיינו טעמיה דאוכלין פשיטא וכ"ש הוא דאם הן עניים שאין להם מה לאכול כ"א דמאי צריכא למימר דפטורין מן הדמאי דכעין פקוח נפש הוי ואפילו דבר איסור גמור מותר אם גבר עליהן הרעבון. כ"ש דמאי שאינו אלא חומרא דרבנן דמן התורה שרי. משום דרוב ע"ה מעשרין [שבת ד' י"ג ע"א] ובמקום צערא ודאי לא גזור. אלא מאכילין איצטריכא ליה. דמשמע שמאכילין אותן אע"פ שאין צריכין כל כך מפני הרעבון. רק שאחרים מאכילין אותן לשבעה יותר מכדי צרכן. (דכשהעני אוכל משלו אינו אוכל כדי שביעה. רק להחיות נפשו בצמצום) דאפ"ה שרי:
 
 
 ###### Lechem Shamayim on Mishnah Demai 3:1:4
@@ -18371,7 +18159,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**עמש"ל**מ"ב פ"ו דפאה.
+**עמש"ל** מ"ב פ"ו דפאה.
 
 
 ###### Lechem Shamayim on Mishnah Demai 3:1:5
@@ -18380,7 +18168,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**והרוצה לתקן יתקן**ערע"ב בשם פיר"מ. אבל הפירות שבאו לידם. חייבין הם לעשרם. **שמעתי**ולא אבין לו. כי אם חייבין הם. אין הדבר תלוי ברצון. ותנא הרוצה קאמר. נתן הדבר לבחירה. והרי פירושו של ר"מ מבואר הסתירה גם מ"ש שאם נפל לאחד חלק טוב ובאו ברשותו כו'. נגלה הבטול. מאותה ששנינו מפנין דמאי. וק"ל.
+**והרוצה לתקן יתקן** ערע"ב בשם פיר"מ. אבל הפירות שבאו לידם. חייבין הם לעשרם. **שמעתי** ולא אבין לו. כי אם חייבין הם. אין הדבר תלוי ברצון. ותנא הרוצה קאמר. נתן הדבר לבחירה. והרי פירושו של ר"מ מבואר הסתירה גם מ"ש שאם נפל לאחד חלק טוב ובאו ברשותו כו'. נגלה הבטול. מאותה ששנינו מפנין דמאי. וק"ל.
 
 
 
@@ -18392,7 +18180,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**לא ישליך עד שיעשר**כתב הר"ש בירושלמי לא נמצא עושה תקלה לבאים אחריו. פירוש שיסברו הכל דמאי ויפרישו ממה שתיקן זה. שהוא פטור. על השאר שהוא חייב. **לא** נתברר לי מה הוקשה לו. שאם יסברו שהוא דמאי. לא יבואו להפרישו על הודאי. ולא על הדמאי. שיפסידו בחנם. ויצטרכו להפריש שנית. **ושמא** ט"ס יש בפירוש הר"ש. וצ"ל שיסברו שהוא ודאי. **וגם**צ"ע. מהיכא תיתי ניחוש לטועים. כי לכאורה הנמצא. ספק הוא. ודין דמאי יש לו לכל דבר. דאטו מי גרע מפירותיו של ע"ה. כ"ש הני דאיכא למימר נמי דילמא מחבר נפל. **וי"ל** דגרע ודאי מפירות ע"ה. דהא קאמר דמתוקנין הן. ורוב ע"ה מעשרין. ובנמצא ליכא למימר הכי. דאפילו תימא מחבר נפל. אכתי לית ליה חזקת מעושר. דילמא מקמי דמטי לחיוב מעשר. נפל מניה בדרך הליכתו משדה לבית. שלא נתחייב לעשר עדיין. **וכ"ש**דהא איכא למתלי נמי ברובא דעלמא. דע"ה נינהו. ורוב הפירות והתבואה משלהם היא. שהם עובדי האדמה. וסמוך מעוטא דאין מעשרין. לחזקת הפירות. משו"ה בודאי סתם פירות הנמצאים בדרך. בחזקת טבל הם. וכדתנן בסמוך לא יצניע עד שיעשר. **ותירוצא**דהירושלמי. לא נתחוור לנו כלל. ובתי"ט העתיקו ולא פירשו לנו.
+**לא ישליך עד שיעשר** כתב הר"ש בירושלמי לא נמצא עושה תקלה לבאים אחריו. פירוש שיסברו הכל דמאי ויפרישו ממה שתיקן זה. שהוא פטור. על השאר שהוא חייב. **לא** נתברר לי מה הוקשה לו. שאם יסברו שהוא דמאי. לא יבואו להפרישו על הודאי. ולא על הדמאי. שיפסידו בחנם. ויצטרכו להפריש שנית. **ושמא** ט"ס יש בפירוש הר"ש. וצ"ל שיסברו שהוא ודאי. **וגם** צ"ע. מהיכא תיתי ניחוש לטועים. כי לכאורה הנמצא. ספק הוא. ודין דמאי יש לו לכל דבר. דאטו מי גרע מפירותיו של ע"ה. כ"ש הני דאיכא למימר נמי דילמא מחבר נפל. **וי"ל** דגרע ודאי מפירות ע"ה. דהא קאמר דמתוקנין הן. ורוב ע"ה מעשרין. ובנמצא ליכא למימר הכי. דאפילו תימא מחבר נפל. אכתי לית ליה חזקת מעושר. דילמא מקמי דמטי לחיוב מעשר. נפל מניה בדרך הליכתו משדה לבית. שלא נתחייב לעשר עדיין. **וכ"ש** דהא איכא למתלי נמי ברובא דעלמא. דע"ה נינהו. ורוב הפירות והתבואה משלהם היא. שהם עובדי האדמה. וסמוך מעוטא דאין מעשרין. לחזקת הפירות. משו"ה בודאי סתם פירות הנמצאים בדרך. בחזקת טבל הם. וכדתנן בסמוך לא יצניע עד שיעשר. **ותירוצא** דהירושלמי. לא נתחוור לנו כלל. ובתי"ט העתיקו ולא פירשו לנו.
 
 
 
@@ -18404,7 +18192,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**המוצא פירות**עמש"ל מ"ב בס"ד. **ועדיין** צריך לפרש דאינו מעשר אלא דמאי. וצ"ע.
+**המוצא פירות** עמש"ל מ"ב בס"ד. **ועדיין** צריך לפרש דאינו מעשר אלא דמאי. וצ"ע.
 
 
 ###### Lechem Shamayim on Mishnah Demai 3:3:2
@@ -18413,7 +18201,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**לא יחזיר עד שיעשר** דמכי אגבהינהו נעשו שלו. **וא"ת**כיון דהגבהה קונה בכל מקום. היאך יכול לחזור בו. **דילמא** איירי שהמוכר אינו מקפיד ומוחל. ובדררא דממונא לא עסקינן הכא. לפיכך קיצר. וקמ"ל דאפ"ה לענין איסורא הוו כשלו. **א"נ** לענין קנייה אה"נ לא נתחייב. דמיירי בדלא אמר ליה משוך וקני. וכיון דסתמא אגבהינהו. ואורחייהו דאינשי לאהדורי זימנין טובא. משו"ה לא גמר ומקנה. ואפ"ה לענין איסורא חמור.
+**לא יחזיר עד שיעשר** דמכי אגבהינהו נעשו שלו. **וא"ת** כיון דהגבהה קונה בכל מקום. היאך יכול לחזור בו. **דילמא** איירי שהמוכר אינו מקפיד ומוחל. ובדררא דממונא לא עסקינן הכא. לפיכך קיצר. וקמ"ל דאפ"ה לענין איסורא הוו כשלו. **א"נ** לענין קנייה אה"נ לא נתחייב. דמיירי בדלא אמר ליה משוך וקני. וכיון דסתמא אגבהינהו. ואורחייהו דאינשי לאהדורי זימנין טובא. משו"ה לא גמר ומקנה. ואפ"ה לענין איסורא חמור.
 
 
 ###### Lechem Shamayim on Mishnah Demai 3:3:3
@@ -18422,7 +18210,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**בתי"ט**ד"ה שאינו מחוסר. עיין שהאריך בדבר פשוט. **וי"ל** בו דבר הגון. כי גם תתחסר בחי"ת. כמשמעו בלי או. ג"כ יש לו מקום. לפי שאמרו מלח ממון חסר. הרי שעכ"פ צריך הממון להתחסר באופן אחד. ומוטב שיתחסר במעשר. שהוא מלח שלו ומקיימו. ממה שיתחסר בזולת.
+**בתי"ט** ד"ה שאינו מחוסר. עיין שהאריך בדבר פשוט. **וי"ל** בו דבר הגון. כי גם תתחסר בחי"ת. כמשמעו בלי או. ג"כ יש לו מקום. לפי שאמרו מלח ממון חסר. הרי שעכ"פ צריך הממון להתחסר באופן אחד. ומוטב שיתחסר במעשר. שהוא מלח שלו ומקיימו. ממה שיתחסר בזולת.
 
 
 ###### Lechem Shamayim on Mishnah Demai 3:3:4
@@ -18431,7 +18219,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**ער"ש**שהביא תוספתא. בן חבר שהוה הולך אצל אבי אמו ע"ה. **משמע** שלא היה ת"ח חושש. לישא בתו של ע"ה. אע"ג דאמרינן בפ' א"ע. ולא ישא בתו של ע"ה ועל בנותיהן ה"א ארור שוכב עם כל בהמה. **י"ל** שאם נשא אותה מחמת דוחק. מ"מ לא הפסיד חזקת חבר בכך. **מיהו** במתניתין הכא. לא תני לה בהדי מילי דהמקבל עליו להיות חבר. ש"מ דלית לן בה בדיעבד (או מחמת דחק. דהוי כדיעבד) והיינו משום דאין מתנאי החבר אלא שיזהר מטומאה. ועל אשתו יוכל להשגיח להזהר מטומאתה. **וההיא** דפא"ע לא משום לתא דטומאה נגעו בה. אלא משום פריצותא. דכוותה איתא בפכ"מ גבי יושבי צריפין. ועל נשותיהן אומר ארור שוכב עם כל בהמה. וכדמפרש התם. **יוצא** דידן בשאר מילי דת"ח לא קאיירי. כדאמר לר"י לא באו אלו לכלל. **ולר"י** הא לא אצטריכא ליה. כיון דתני מילי דקילי מנה.
+**ער"ש** שהביא תוספתא. בן חבר שהוה הולך אצל אבי אמו ע"ה. **משמע** שלא היה ת"ח חושש. לישא בתו של ע"ה. אע"ג דאמרינן בפ' א"ע. ולא ישא בתו של ע"ה ועל בנותיהן ה"א ארור שוכב עם כל בהמה. **י"ל** שאם נשא אותה מחמת דוחק. מ"מ לא הפסיד חזקת חבר בכך. **מיהו** במתניתין הכא. לא תני לה בהדי מילי דהמקבל עליו להיות חבר. ש"מ דלית לן בה בדיעבד (או מחמת דחק. דהוי כדיעבד) והיינו משום דאין מתנאי החבר אלא שיזהר מטומאה. ועל אשתו יוכל להשגיח להזהר מטומאתה. **וההיא** דפא"ע לא משום לתא דטומאה נגעו בה. אלא משום פריצותא. דכוותה איתא בפכ"מ גבי יושבי צריפין. ועל נשותיהן אומר ארור שוכב עם כל בהמה. וכדמפרש התם. **יוצא** דידן בשאר מילי דת"ח לא קאיירי. כדאמר לר"י לא באו אלו לכלל. **ולר"י** הא לא אצטריכא ליה. כיון דתני מילי דקילי מנה.
 
 
 
@@ -18443,7 +18231,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**חטים**בין מתוקנין. בין טבולים. וכן מ"ש פירותיו. לא שנא מעושרים. או שאינן מעושרים. הכל בחזקתו אצל ע"ה. ואצל עכו"ם חזר הכל דמאי בטוחן. ובמפקיד אליבא דר"ש.
+**חטים** בין מתוקנין. בין טבולים. וכן מ"ש פירותיו. לא שנא מעושרים. או שאינן מעושרים. הכל בחזקתו אצל ע"ה. ואצל עכו"ם חזר הכל דמאי בטוחן. ובמפקיד אליבא דר"ש.
 
 
 
@@ -18454,7 +18242,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/3:6:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/3:6:1)
 
 
-**הנותן לחמותו מעשר.**פסק הרע"ב על פי פי' הר"מ כרבי יהודה ודבריו נראין מאד (אע"פ שהר"מ חזר בו בחיבור [פ' י"א מהל' מעשר הל' י"ב]) מדמותבינן מנה פ"ק דחולין [ד' ו' ע"א] ומוכח התם בהדיא דסתמא דתלמודא דידן ס"ל דקיי"ל הכי כר"י. ותו אפילו אליבא דהירו' דרבנן פליגי עליה. הא לא פליגי במשנה ואדרבה ת"ק נמי הכי ס"ל וסתמא מעליא נמי הוי. ואפילו תימא כולה ר"י היא הא ליכא מאן דפליג עליה. והו"ל סתמא במתניתין ומחלוקת בברייתא דהלכה כסתם משנה. כאשר כבר רמזתי זה במקומות אחרים באורך בעזה"י. ועיין לקמן פ"ו מ"ב דאע"ג דר"י מוסיף את"ק הילכתא כוותיה. ודי בזה שאין תפיסה על פסקו של הרע"ב הלזה:
+**הנותן לחמותו מעשר.** פסק הרע"ב על פי פי' הר"מ כרבי יהודה ודבריו נראין מאד (אע"פ שהר"מ חזר בו בחיבור [פ' י"א מהל' מעשר הל' י"ב]) מדמותבינן מנה פ"ק דחולין [ד' ו' ע"א] ומוכח התם בהדיא דסתמא דתלמודא דידן ס"ל דקיי"ל הכי כר"י. ותו אפילו אליבא דהירו' דרבנן פליגי עליה. הא לא פליגי במשנה ואדרבה ת"ק נמי הכי ס"ל וסתמא מעליא נמי הוי. ואפילו תימא כולה ר"י היא הא ליכא מאן דפליג עליה. והו"ל סתמא במתניתין ומחלוקת בברייתא דהלכה כסתם משנה. כאשר כבר רמזתי זה במקומות אחרים באורך בעזה"י. ועיין לקמן פ"ו מ"ב דאע"ג דר"י מוסיף את"ק הילכתא כוותיה. ודי בזה שאין תפיסה על פסקו של הרע"ב הלזה:
 
 
 ###### Lechem Shamayim on Mishnah Demai 3:6:2
@@ -18462,7 +18250,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/3:6:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/3:6:2)
 
 
-**ולא**דמי לההיא דפא"ט [ד' נ"ו ע"ב] בנטלה הנוצה דפסקו הפוסקים דלא כר"י בי"ד סימן נ"ט. ע"ש ודוק דאדרבה איכא לסיועי לן מהתם:
+**ולא** דמי לההיא דפא"ט [ד' נ"ו ע"ב] בנטלה הנוצה דפסקו הפוסקים דלא כר"י בי"ד סימן נ"ט. ע"ש ודוק דאדרבה איכא לסיועי לן מהתם:
 
 
 ###### Lechem Shamayim on Mishnah Demai 3:6:3
@@ -18470,7 +18258,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/3:6:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/3:6:3)
 
 
-**ועיין**בהגהותי לכללי הש"ס ובהגהות הב"י בא"ע סימן ב' שלפעמים אפילו כשאומר התלמוד שלנו זו דברי פלוני אבל חכ"א. אעפ"כ סתם משנה לא זזה ממקומה ולא הורע כחה לענין פסק הלכה:
+**ועיין** בהגהותי לכללי הש"ס ובהגהות הב"י בא"ע סימן ב' שלפעמים אפילו כשאומר התלמוד שלנו זו דברי פלוני אבל חכ"א. אעפ"כ סתם משנה לא זזה ממקומה ולא הורע כחה לענין פסק הלכה:
 
 
 ###### Lechem Shamayim on Mishnah Demai 3:6:4
@@ -18478,7 +18266,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/3:6:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/3:6:4)
 
 
-**ואי**נמי תמצי לומר כדעת הרב"י שם. דבכל דוכתא כי קאמר תלמודא כה"ג. לאפוקי מדברי היחיד ולאוקמי למתנית' כיחידאה דלא כהילכתא אתא. א"כ הא הכא נמי איתא כה"ג בגמ' דבכורות ספ"ד [ד' ל' ע"א] דאמתני' דחשוד על המעשרות דאינו חשוד על השביעית. דאמרינן עלה זו דברי ר"ע סתימתאה. אבל חכמים (מאן נינהו ר' יהודה) ס"ל דחשוד וקי"ל כוותיה. ונראה שזה נעלם מהרבתי"ט כאן שנסתייע משם:
+**ואי** נמי תמצי לומר כדעת הרב"י שם. דבכל דוכתא כי קאמר תלמודא כה"ג. לאפוקי מדברי היחיד ולאוקמי למתנית' כיחידאה דלא כהילכתא אתא. א"כ הא הכא נמי איתא כה"ג בגמ' דבכורות ספ"ד [ד' ל' ע"א] דאמתני' דחשוד על המעשרות דאינו חשוד על השביעית. דאמרינן עלה זו דברי ר"ע סתימתאה. אבל חכמים (מאן נינהו ר' יהודה) ס"ל דחשוד וקי"ל כוותיה. ונראה שזה נעלם מהרבתי"ט כאן שנסתייע משם:
 
 
 ###### Lechem Shamayim on Mishnah Demai 3:6:5
@@ -18486,7 +18274,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/3:6:5](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/3:6:5)
 
 
-**ואולי**דעת הרבתי"ט כדעתינו בכיוצא בזה. דלא אתי לאפוקי למתני' מהילכתא כנז'. משו"ה קסבר דאכתי אלים סתמא דהתם. אבל א"כ כ"ש שיש לנו לומר כן בירושלמי. ומאי חזית דסמכת הכא ארבנן דמייתי הירו' למיפלג אסתם מתני' דהכא. אדרבה סמוך אחכמים דתלמודא דידן דעדיף דעליה סמכינן טפי וזה ודאי תימא עליו ז"ל:
+**ואולי** דעת הרבתי"ט כדעתינו בכיוצא בזה. דלא אתי לאפוקי למתני' מהילכתא כנז'. משו"ה קסבר דאכתי אלים סתמא דהתם. אבל א"כ כ"ש שיש לנו לומר כן בירושלמי. ומאי חזית דסמכת הכא ארבנן דמייתי הירו' למיפלג אסתם מתני' דהכא. אדרבה סמוך אחכמים דתלמודא דידן דעדיף דעליה סמכינן טפי וזה ודאי תימא עליו ז"ל:
 
 
 ###### Lechem Shamayim on Mishnah Demai 3:6:6
@@ -18495,7 +18283,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**בלח"ש**בסוף פיסקא המסיימת לענין פסק הלכה. נ"ב (ומצינו עוד סוגיא כיוצא בה. שאומר האמורא זו דברי פלוני. אבל חכ"א כו'. ואין בו שום נפקותא לדינא. רק שינוי בלשון ארוך וקצר. כדאיתא בבתרא דנדרים. אמתניתין דתשע נערות).
+**בלח"ש** בסוף פיסקא המסיימת לענין פסק הלכה. נ"ב (ומצינו עוד סוגיא כיוצא בה. שאומר האמורא זו דברי פלוני. אבל חכ"א כו'. ואין בו שום נפקותא לדינא. רק שינוי בלשון ארוך וקצר. כדאיתא בבתרא דנדרים. אמתניתין דתשע נערות).
 
 
 
@@ -18521,7 +18309,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/4:2:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/4:2:1)
 
 
-**לא יאכל עד שיעשר.**פשוט כמ"ש בתי"ט. ולא הבנתי מה שכתב ז"ל. וא"ל דלעיל בלקח ואין לו מה יאכל עכ"ל:
+**לא יאכל עד שיעשר.** פשוט כמ"ש בתי"ט. ולא הבנתי מה שכתב ז"ל. וא"ל דלעיל בלקח ואין לו מה יאכל עכ"ל:
 
 
 ###### Lechem Shamayim on Mishnah Demai 4:2:2
@@ -18529,7 +18317,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/4:2:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/4:2:2)
 
 
-**ותמה**על עצמך האיך אפשר להעלות כן על הדעת ומה צורך ללמדו ממ"ש הרמב"ם [בפ' י"ב מהל' מעשר הל' ג'] דאם אין לו מה יאכל מי אצטריך לאשמעינן דבשבת שואלו ואוכלו על פיו. ובלי שאלה ובחול נמי מי איכא למימר דאסיר. אטו מי גרע מאכסניא [פ' ג' משנה א'] דמאכילין אותן דמאי:
+**ותמה** על עצמך האיך אפשר להעלות כן על הדעת ומה צורך ללמדו ממ"ש הרמב"ם [בפ' י"ב מהל' מעשר הל' ג'] דאם אין לו מה יאכל מי אצטריך לאשמעינן דבשבת שואלו ואוכלו על פיו. ובלי שאלה ובחול נמי מי איכא למימר דאסיר. אטו מי גרע מאכסניא [פ' ג' משנה א'] דמאכילין אותן דמאי:
 
 
 ###### Lechem Shamayim on Mishnah Demai 4:2:3
@@ -18567,7 +18355,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/4:4:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/4:4:1)
 
 
-**עמ"ש**בס"ד פרק קמא דביצה:
+**עמ"ש** בס"ד פרק קמא דביצה:
 
 
 
@@ -18578,7 +18366,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/4:6:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/4:6:1)
 
 
-**הרי זה נאמן.**כתב הרע"ב קולא מפני חיי נפש. וז"ל התי"ט ומתני' דריש פרקין [משנה א'] מוכחת נמי הכי דאינו נאמן אף על של אחרים עכ"ל:
+**הרי זה נאמן.** כתב הרע"ב קולא מפני חיי נפש. וז"ל התי"ט ומתני' דריש פרקין [משנה א'] מוכחת נמי הכי דאינו נאמן אף על של אחרים עכ"ל:
 
 
 ###### Lechem Shamayim on Mishnah Demai 4:6:2
@@ -18586,7 +18374,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/4:6:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/4:6:2)
 
 
-**ולא**דמי לגמרי דמתני' דלעיל בודאי א"נ איירי. כדאיתא התם והכא דילמא האי דקמסהיד איהו גופיה נאמן הוא. דהא אינו מכיר אדם שם. אלא שעל עצמו אינו נאמן. מאחר שלא הוחזק ע"פ אחרים. והיינו דקרו ליה הר"ש והרע"ב חשוד. ר"ל מספק לפי שאינו מוחזק לנאמן ות"ל:
+**ולא** דמי לגמרי דמתני' דלעיל בודאי א"נ איירי. כדאיתא התם והכא דילמא האי דקמסהיד איהו גופיה נאמן הוא. דהא אינו מכיר אדם שם. אלא שעל עצמו אינו נאמן. מאחר שלא הוחזק ע"פ אחרים. והיינו דקרו ליה הר"ש והרע"ב חשוד. ר"ל מספק לפי שאינו מוחזק לנאמן ות"ל:
 
 
 ###### Lechem Shamayim on Mishnah Demai 4:6:3
@@ -18595,7 +18383,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**ישן** לא הבינותי קושית התו' שהביא תי"ט כאן. כי לא ידעתי היכן נזכר שאסור למכור חדש. **ואע"פ**שחבר אסור להוציא מת"י דבר שאינו מתוקן. היינו במה שבידו לתקנו. וכה"ג אפילו לנפשיה לא שרי לשהויה. דמשו"ה חבר שהניח מלאה פירות. אפילו הן בני יומן. הרי הן בחזקת מתוקנין. **אבל** מה שאינו בידו. כחדש. מאי אית ליה למעבד. הא קא"ל דחדש הוא. ולשהייה עד דמטי זימנא דהתרא. וכדמשהי לנפשיה. שרי נמי לחבריה. **ובחדש** לא גזרינן. דמיבדל בדיל מניה. **ואי** משום דקוצר לפני העומר. הרי שנינו קוצרין בית השלחן שבעמקים.
+**ישן** לא הבינותי קושית התו' שהביא תי"ט כאן. כי לא ידעתי היכן נזכר שאסור למכור חדש. **ואע"פ** שחבר אסור להוציא מת"י דבר שאינו מתוקן. היינו במה שבידו לתקנו. וכה"ג אפילו לנפשיה לא שרי לשהויה. דמשו"ה חבר שהניח מלאה פירות. אפילו הן בני יומן. הרי הן בחזקת מתוקנין. **אבל** מה שאינו בידו. כחדש. מאי אית ליה למעבד. הא קא"ל דחדש הוא. ולשהייה עד דמטי זימנא דהתרא. וכדמשהי לנפשיה. שרי נמי לחבריה. **ובחדש** לא גזרינן. דמיבדל בדיל מניה. **ואי** משום דקוצר לפני העומר. הרי שנינו קוצרין בית השלחן שבעמקים.
 
 
 
@@ -18609,7 +18397,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:1:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:1:1)
 
 
-**עמ"ש**פ"ק מ"ג בס"ד:
+**עמ"ש** פ"ק מ"ג בס"ד:
 
 
 ###### Lechem Shamayim on Mishnah Demai 5:1:2
@@ -18617,7 +18405,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:1:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:1:2)
 
 
-**הרי זה בצד זה.**ז"ל בתי"ט ולא ידעתי למה אומר כאן בצד זה ולא בצפונו או בדרומו כדלק' עכ"ל. נראה שכסבור היה דבצפונו ודרומו של ככר איירי לקמן דמשו"ה קשיא ליה ז"ל. כאן בא' ממאה של תרומת מעשר ג"כ יקבע מקום בא' מרוחות הככר שהוא מקום ידוע. אכן אם יש לייחס רוח ידוע לככר וכל דבר המיטלטל אנכי לא ידעתי. כי הוא מסיבות מתהפך מרוח אל רוח. ואיך נוכל לסמן הרוח לדבר שאינו קבוע והוא מתגלגל ורוח עברה בו לא נודע מקומו איה:
+**הרי זה בצד זה.** ז"ל בתי"ט ולא ידעתי למה אומר כאן בצד זה ולא בצפונו או בדרומו כדלק' עכ"ל. נראה שכסבור היה דבצפונו ודרומו של ככר איירי לקמן דמשו"ה קשיא ליה ז"ל. כאן בא' ממאה של תרומת מעשר ג"כ יקבע מקום בא' מרוחות הככר שהוא מקום ידוע. אכן אם יש לייחס רוח ידוע לככר וכל דבר המיטלטל אנכי לא ידעתי. כי הוא מסיבות מתהפך מרוח אל רוח. ואיך נוכל לסמן הרוח לדבר שאינו קבוע והוא מתגלגל ורוח עברה בו לא נודע מקומו איה:
 
 
 ###### Lechem Shamayim on Mishnah Demai 5:1:3
@@ -18625,7 +18413,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:1:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:1:3)
 
 
-**ועל**דעתי פשוט הוא שפי' בצפונו ובדרומו של אותו מקום והצד שכבר נסמן לאחד ממאה של תרומת מעשר. שכינוי צפונו ודרומו שב אל מקום א' ממאה המסומן. וכך הוא עושה מתחלה קובע מקום לא' ממאה. ע"י סימן או רושם. באיזה צד שיהיה. ולא שייך לומר לצפון ולדרום כי אין לכוין בו הרוחות. אלא אומר הרי זה מראה באצבעו על אותו צד ומקום שקבע לו ע"י היכר איזה רושם או סימן ידוע בו. ואח"כ אומר מעשר שני בצפונו של זה הצד הקבוע לת"מ והמסומן כבר. בהגבלת שטח מיוחד בו מכוון אל הרוחות באופן שלא יתחלפו לו. שהצפון והדרום קבועים אצלו. שע"י קביעות איזה צד שיהיה הנה קנה הככר סימני הרוחות בערך ובחינת אותו צד שהוקבע ונרשם בו. משא"כ מתחלה אין לו ימין ושמאל וגם אפילו היו רוחותיו קבועים. אין זה קביעות מקום כשיקבענו לרוח צפונו או דרומו שהוא מקום רחב. ואין כולם נקבע וזה פשוט וברור. עמ"ש לקמן רפ"ז:
+**ועל** דעתי פשוט הוא שפי' בצפונו ובדרומו של אותו מקום והצד שכבר נסמן לאחד ממאה של תרומת מעשר. שכינוי צפונו ודרומו שב אל מקום א' ממאה המסומן. וכך הוא עושה מתחלה קובע מקום לא' ממאה. ע"י סימן או רושם. באיזה צד שיהיה. ולא שייך לומר לצפון ולדרום כי אין לכוין בו הרוחות. אלא אומר הרי זה מראה באצבעו על אותו צד ומקום שקבע לו ע"י היכר איזה רושם או סימן ידוע בו. ואח"כ אומר מעשר שני בצפונו של זה הצד הקבוע לת"מ והמסומן כבר. בהגבלת שטח מיוחד בו מכוון אל הרוחות באופן שלא יתחלפו לו. שהצפון והדרום קבועים אצלו. שע"י קביעות איזה צד שיהיה הנה קנה הככר סימני הרוחות בערך ובחינת אותו צד שהוקבע ונרשם בו. משא"כ מתחלה אין לו ימין ושמאל וגם אפילו היו רוחותיו קבועים. אין זה קביעות מקום כשיקבענו לרוח צפונו או דרומו שהוא מקום רחב. ואין כולם נקבע וזה פשוט וברור. עמ"ש לקמן רפ"ז:
 
 
 ###### Lechem Shamayim on Mishnah Demai 5:1:4
@@ -18633,7 +18421,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:1:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:1:4)
 
 
-**בצפונו או בדרומו.**קראי הכי כתיבי צפונה ונגבה צפון וימין אתה בראתם אע"פ שהצפון שמאל היינו נמי טעמא כדי לפנות לימין וק"ל. ומ"ש תי"ט אין לו טעם:
+**בצפונו או בדרומו.** קראי הכי כתיבי צפונה ונגבה צפון וימין אתה בראתם אע"פ שהצפון שמאל היינו נמי טעמא כדי לפנות לימין וק"ל. ומ"ש תי"ט אין לו טעם:
 
 
 
@@ -18644,7 +18432,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:2:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:2:1)
 
 
-**נוטל א' משלשים ושלש ושליש.**שחולק המאה לשלשה חלקים ומכל חלק נוטל עשירי' העשירית וכו' וזה קל יותר משאם יקח ג' חלקים ממאה שיצטרך לחלוק הצבור למאה חלקים עכ"ל בתי"ט:
+**נוטל א' משלשים ושלש ושליש.** שחולק המאה לשלשה חלקים ומכל חלק נוטל עשירי' העשירית וכו' וזה קל יותר משאם יקח ג' חלקים ממאה שיצטרך לחלוק הצבור למאה חלקים עכ"ל בתי"ט:
 
 
 ###### Lechem Shamayim on Mishnah Demai 5:2:2
@@ -18652,7 +18440,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:2:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:2:2)
 
 
-**ולא**הבנתיו כלל קולא דידיה היכי. וכמאן אמר למלתיה אי כאבא אלעזר ובאומד או במודד בדקדוק. הא ודאי החלוקה הראשונה שחולק לשלשה חלקים תחלה והאחרת הפרטית ליקח עשירית העשירית. שוין הן בענין זה שכמו שזו באומד זו באומד. ואם זו במדידה גם זו במדידה. א"כ הלא נראה לחוש בהפך שהדרך שזכר הרב והחזיקו לקל. כבד הרבה מהאחר. כי צריך לחלק מתחלה חלוקה א' בין באומד בין בדיוק לג' חלקים שוים. ושוב צריך לחלוקה שניה. לחלק כל אחד מאותן ג"ח למאה חלקים. כדי ליטול מכל א' מן הג' עשירי' העשירי'. שלא יוודע באמת כי אם ע"י חלוקה למאה באומד או בדיוק. ואם יקח ג"ח ממאה לא יצטרך לחלוק הצבור רק פ"א למאה חלקים. מה שיצטרך לפי דרכו ז"ל לעשות כן ג' פעמים. והקל שבכולן בלי ספק הוא הדרך הג' וכפשט המשנה שחולק הצבור לל"ג ושליש חלקים ונוטל חלק א'. ולא ידעתי מה הצריכו להרב לכל זה להוציא המשנה ממשמעותה שהוא לבדו היותר קל בודאי:
+**ולא** הבנתיו כלל קולא דידיה היכי. וכמאן אמר למלתיה אי כאבא אלעזר ובאומד או במודד בדקדוק. הא ודאי החלוקה הראשונה שחולק לשלשה חלקים תחלה והאחרת הפרטית ליקח עשירית העשירית. שוין הן בענין זה שכמו שזו באומד זו באומד. ואם זו במדידה גם זו במדידה. א"כ הלא נראה לחוש בהפך שהדרך שזכר הרב והחזיקו לקל. כבד הרבה מהאחר. כי צריך לחלק מתחלה חלוקה א' בין באומד בין בדיוק לג' חלקים שוים. ושוב צריך לחלוקה שניה. לחלק כל אחד מאותן ג"ח למאה חלקים. כדי ליטול מכל א' מן הג' עשירי' העשירי'. שלא יוודע באמת כי אם ע"י חלוקה למאה באומד או בדיוק. ואם יקח ג"ח ממאה לא יצטרך לחלוק הצבור רק פ"א למאה חלקים. מה שיצטרך לפי דרכו ז"ל לעשות כן ג' פעמים. והקל שבכולן בלי ספק הוא הדרך הג' וכפשט המשנה שחולק הצבור לל"ג ושליש חלקים ונוטל חלק א'. ולא ידעתי מה הצריכו להרב לכל זה להוציא המשנה ממשמעותה שהוא לבדו היותר קל בודאי:
 
 
 ###### Lechem Shamayim on Mishnah Demai 5:2:3
@@ -18660,7 +18448,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:2:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:2:3)
 
 
-**זה שעשיתי מעשר.**לשון הרע"ב בסוף הדבור אע"פ שהיה ראוי להיות חסר מעט בעין יפה הוא מפריש ושרי עכ"ל. ור"ל חסר מעט פחות א' ממאה שבשני השלישים שהפריש לתרומה גדולה. ושרי ר"ל שלא תאמר דהוה ליה מרבה בתרומה שמעשרותיו מקולקלין להכי קאמר דשרי אליבא דאבא אלעזר ב"ג וכנ"ל:
+**זה שעשיתי מעשר.** לשון הרע"ב בסוף הדבור אע"פ שהיה ראוי להיות חסר מעט בעין יפה הוא מפריש ושרי עכ"ל. ור"ל חסר מעט פחות א' ממאה שבשני השלישים שהפריש לתרומה גדולה. ושרי ר"ל שלא תאמר דהוה ליה מרבה בתרומה שמעשרותיו מקולקלין להכי קאמר דשרי אליבא דאבא אלעזר ב"ג וכנ"ל:
 
 
 ###### Lechem Shamayim on Mishnah Demai 5:2:4
@@ -18680,7 +18468,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:8:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:8:1)
 
 
-**אע"פ שאמרו אין אדם רשאי למכור טבל אלא לצורך.**לפי' התי"ט קשה דמשמע דה"ק לא שאדם רשאי ליקח טבל. וא"כ הכי הו"ל למיתני אע"פ שאמרו אין אדם רשאי ליקח וכו' ועוד היכן מצינו שאסור ליקח את הטבל. שלא חששו אלא במוכר שמא ישכח ולא יודיעהו שהוא טבל. אבל הלוקח בחזקת טבל הוא לוקח לא שייך לאסור והכי מוכח בכמה דוכתי דשרי. וגם משמע שהוא נתינת טעם למה שאמר מעשר מזה ע"ז. ומה טעם בזה:
+**אע"פ שאמרו אין אדם רשאי למכור טבל אלא לצורך.** לפי' התי"ט קשה דמשמע דה"ק לא שאדם רשאי ליקח טבל. וא"כ הכי הו"ל למיתני אע"פ שאמרו אין אדם רשאי ליקח וכו' ועוד היכן מצינו שאסור ליקח את הטבל. שלא חששו אלא במוכר שמא ישכח ולא יודיעהו שהוא טבל. אבל הלוקח בחזקת טבל הוא לוקח לא שייך לאסור והכי מוכח בכמה דוכתי דשרי. וגם משמע שהוא נתינת טעם למה שאמר מעשר מזה ע"ז. ומה טעם בזה:
 
 
 ###### Lechem Shamayim on Mishnah Demai 5:8:2
@@ -18688,7 +18476,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:8:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:8:2)
 
 
-**אבל**לפע"ד פירושו כך שאע"פ שאמרו שאין רשאין למכור את הטבל אלא לצורך. וזה שמכרו לו שלא לצורך נחוש לו שמא אינו טבל באמת. שהרי א"כ לא היה מוכרו לו שלא לצורך וסתמא בחבר איירי שאינו מוכר הטבל. והכא במאי עסקינן בקונה התבואה בגורן קודם שהוקבעה למעשר. שהיא בחזקת שאינו מעשר עדיין. והקונה קונה אותה בחזקת שהיא טבל. דלא חיישינן שמא תיקנם המוכר קודם מירוח. אע"פ שיש קצת הוכחה לזה שאיך ימכור טבל שלא לצורך אעפ"כ מעשר מזה על זה כטבל ודאי. ואע"פ שלא הודיעהו דמוקמינן לתבואה אחזקתה ואין דרך חברים לתקנה לפני גמר מלאכתה:
+**אבל** לפע"ד פירושו כך שאע"פ שאמרו שאין רשאין למכור את הטבל אלא לצורך. וזה שמכרו לו שלא לצורך נחוש לו שמא אינו טבל באמת. שהרי א"כ לא היה מוכרו לו שלא לצורך וסתמא בחבר איירי שאינו מוכר הטבל. והכא במאי עסקינן בקונה התבואה בגורן קודם שהוקבעה למעשר. שהיא בחזקת שאינו מעשר עדיין. והקונה קונה אותה בחזקת שהיא טבל. דלא חיישינן שמא תיקנם המוכר קודם מירוח. אע"פ שיש קצת הוכחה לזה שאיך ימכור טבל שלא לצורך אעפ"כ מעשר מזה על זה כטבל ודאי. ואע"פ שלא הודיעהו דמוקמינן לתבואה אחזקתה ואין דרך חברים לתקנה לפני גמר מלאכתה:
 
 
 ###### Lechem Shamayim on Mishnah Demai 5:8:3
@@ -18696,7 +18484,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:8:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:8:3)
 
 
-**וניחא**נמי דלא תידוק למאי אצטריך כלל למתני הך בבא. דהא ממילא שמעינן לה מהני דלעיל וכ"ש דהא השתא בלוקח מחברים מיירי. ואם הודיעוהו ללוקח שהוא טבל מאי קמ"ל דמעשר מזה ע"ז צריכא למימר ודוק. ובכן יובן לשון המשנה כמשמעו בלי תוספת ומגרעת. ונכון הדבר:
+**וניחא** נמי דלא תידוק למאי אצטריך כלל למתני הך בבא. דהא ממילא שמעינן לה מהני דלעיל וכ"ש דהא השתא בלוקח מחברים מיירי. ואם הודיעוהו ללוקח שהוא טבל מאי קמ"ל דמעשר מזה ע"ז צריכא למימר ודוק. ובכן יובן לשון המשנה כמשמעו בלי תוספת ומגרעת. ונכון הדבר:
 
 
 
@@ -18707,7 +18495,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:9:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/5:9:1)
 
 
-**על של עכו"ם.**עיין ריש פרקין דלקמן:
+**על של עכו"ם.** עיין ריש פרקין דלקמן:
 
 
 ###### Lechem Shamayim on Mishnah Demai 5:9:2
@@ -18716,7 +18504,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**שם** ד"ה אע"פ כו' לא שאדם רשאי ליקח טבל ע"כ. נ"ב (ומי שיתעקש לומר שלא כיון התי"ט לכך. לא אריב עמו).
+ **שם** ד"ה אע"פ כו' לא שאדם רשאי ליקח טבל ע"כ. נ"ב (ומי שיתעקש לומר שלא כיון התי"ט לכך. לא אריב עמו).
 
 
 ###### Lechem Shamayim on Mishnah Demai 5:9:3
@@ -18725,7 +18513,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**על של עכו"ם** עיין רע"ב שכתב ואינה הלכה כו'. הא אם נמכרה. צמותה היא. **קשיא** לי אמאי לא נפרש קרא לא תמכר. לא תוכל להמכר. דכל מאי דאמר רחמנא לא תעביד. אי עביד. לא מהני. **אטו**ר"מ ומחלוקתו בדאביי ורבא קמפלגי. והא שנינן דאביי ורבא גופייהו לא פליגי אלא בריבית קצוצה. ואי איתא. ליפלגו נמי בהא.
+**על של עכו"ם** עיין רע"ב שכתב ואינה הלכה כו'. הא אם נמכרה. צמותה היא. **קשיא** לי אמאי לא נפרש קרא לא תמכר. לא תוכל להמכר. דכל מאי דאמר רחמנא לא תעביד. אי עביד. לא מהני. **אטו** ר"מ ומחלוקתו בדאביי ורבא קמפלגי. והא שנינן דאביי ורבא גופייהו לא פליגי אלא בריבית קצוצה. ואי איתא. ליפלגו נמי בהא.
 
 
 
@@ -18737,7 +18525,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**בלח"ש**ד"ה המעשרות. ואפילו אתני עלייהו בפירוש. לא הוי תנאי ע"כ. נ"ב (למ"ד על מנת שיורא הוי. כדס"ל נמי לתנא דברייתא דאייתינן לקמן. וכדאיתא התם ברא"ש וק"ל).
+**בלח"ש** ד"ה המעשרות. ואפילו אתני עלייהו בפירוש. לא הוי תנאי ע"כ. נ"ב (למ"ד על מנת שיורא הוי. כדס"ל נמי לתנא דברייתא דאייתינן לקמן. וכדאיתא התם ברא"ש וק"ל).
 
 
 
@@ -18749,7 +18537,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**שנו ב"ה לוקח**ונתקשה בתי"ט ממ"ש. צ"ל ממ"ז. וצ"ע כאן.
+**שנו ב"ה לוקח** ונתקשה בתי"ט ממ"ש. צ"ל ממ"ז. וצ"ע כאן.
 
 
 
@@ -18763,7 +18551,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:1:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:1:1)
 
 
-**מן העכו"ם ומן הכותי**איכא למימר סירכיה דפרקין [בפ' ה' משנה ט'] דלעיל דסליק מניה נקיט. דהוצרך שם להקדים עכו"ם לכותי אי משום רבותא. אי משום דשל עכו"ם ושל ישראל שוין לגמרי. משא"כ בשל כותי דלא שוו להדדי. ותו משום פלוגתא דר"א ורבנן נטר לה עד לסיפא. משו"ה הכא נמי תפיס לסדריה דלעיל באיידי. אי נמי הכא לא זו אף זו קתני לא מיבעיא עכו"ם. אפי' כותי דבר מעשרות הוא קודם גזרה אפ"ה מחלק ונותן לו. ודקתני ישראל ברישא דאיהו ודאי בעי לאקדומי. ועוד לרבותא נקטיה. ותו משום דקבעי למתני יחלק לפניהם (עמ"ש הר"מ הובא בתי"ט) והא לא שייך בעכו"ם דמאי איכפת לן ביה. להכי מיתני ליה שפיר כותי בסוף דעליה קאי יחלק לפניהם דאבתריה וק"ל:
+**מן העכו"ם ומן הכותי** איכא למימר סירכיה דפרקין [בפ' ה' משנה ט'] דלעיל דסליק מניה נקיט. דהוצרך שם להקדים עכו"ם לכותי אי משום רבותא. אי משום דשל עכו"ם ושל ישראל שוין לגמרי. משא"כ בשל כותי דלא שוו להדדי. ותו משום פלוגתא דר"א ורבנן נטר לה עד לסיפא. משו"ה הכא נמי תפיס לסדריה דלעיל באיידי. אי נמי הכא לא זו אף זו קתני לא מיבעיא עכו"ם. אפי' כותי דבר מעשרות הוא קודם גזרה אפ"ה מחלק ונותן לו. ודקתני ישראל ברישא דאיהו ודאי בעי לאקדומי. ועוד לרבותא נקטיה. ותו משום דקבעי למתני יחלק לפניהם (עמ"ש הר"מ הובא בתי"ט) והא לא שייך בעכו"ם דמאי איכפת לן ביה. להכי מיתני ליה שפיר כותי בסוף דעליה קאי יחלק לפניהם דאבתריה וק"ל:
 
 
 
@@ -18774,7 +18562,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:3:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:3:1)
 
 
-**בתי"ט**ד"ה שע"מ כן באו. במ"ב צריך לתקן ובהכי קני כדתנן מ"ז פ"ה דב"ב:
+**בתי"ט** ד"ה שע"מ כן באו. במ"ב צריך לתקן ובהכי קני כדתנן מ"ז פ"ה דב"ב:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:3:2
@@ -18783,7 +18571,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 
 
 משנה לחם
-**באחרונה**עתי"ט. **וי"ל** גם את השלישי. וזה האחרון עצמו (עם שאינו מוכרח כל כך) וע"פ שלשה יקום. החוט המשולש לא במהרה ינתק.
+**באחרונה** עתי"ט. **וי"ל** גם את השלישי. וזה האחרון עצמו (עם שאינו מוכרח כל כך) וע"פ שלשה יקום. החוט המשולש לא במהרה ינתק.
 
 
 
@@ -18794,7 +18582,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:4:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:4:1)
 
 
-**המעשרות לבעלים.**דכיון דשדה של בעלים מקום מעשר שיורי שייריה לשון הר"ש והרע"ב ז"ל. רוצים לומר אע"ג דליכא למימר דשייר מעשרות גופייהו לעצמו דהא עדיין לא באו לעולם ואפי' אתני עלייהו בפירוש לא הוי תנאה. דאין אדם קונה ולא מקנה דבר שלא בא לעולם [בבא בתרא ד' ס"ג ע"א] אלא משום דמקום מעשר ודאי שייר דהוא דבר שישנו בעולם:
+**המעשרות לבעלים.** דכיון דשדה של בעלים מקום מעשר שיורי שייריה לשון הר"ש והרע"ב ז"ל. רוצים לומר אע"ג דליכא למימר דשייר מעשרות גופייהו לעצמו דהא עדיין לא באו לעולם ואפי' אתני עלייהו בפירוש לא הוי תנאה. דאין אדם קונה ולא מקנה דבר שלא בא לעולם [בבא בתרא ד' ס"ג ע"א] אלא משום דמקום מעשר ודאי שייר דהוא דבר שישנו בעולם:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:4:2
@@ -18802,7 +18590,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:4:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:4:2)
 
 
-**והכא**לא בעי לאתנויי בהדיא כדבעי במוכר שדהו כדאי' בגמ' דפ' המוכר את הבית [ד' ס"ג ע"א]. דהכא לא מידי זבין ואומדנא הוא אפי' לא גלי דעתי' בהדיא. אמרינן ודאי שייריה לנפשיה:
+**והכא** לא בעי לאתנויי בהדיא כדבעי במוכר שדהו כדאי' בגמ' דפ' המוכר את הבית [ד' ס"ג ע"א]. דהכא לא מידי זבין ואומדנא הוא אפי' לא גלי דעתי' בהדיא. אמרינן ודאי שייריה לנפשיה:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:4:3
@@ -18810,7 +18598,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:4:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:4:3)
 
 
-**ואע"ג**דאמרינן דשייר לעצמו גוף הקרקע שגדלים בו המעשרות. אעפ"כ נפטרו בהם הפירות של חלק האריס. דלא שייר לעצמו רק זכות טובת הנאה שיש במעשרות אלו דזכי בהו אגב קרקע דשייר מקומן לכך:
+**ואע"ג** דאמרינן דשייר לעצמו גוף הקרקע שגדלים בו המעשרות. אעפ"כ נפטרו בהם הפירות של חלק האריס. דלא שייר לעצמו רק זכות טובת הנאה שיש במעשרות אלו דזכי בהו אגב קרקע דשייר מקומן לכך:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:4:4
@@ -18818,7 +18606,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:4:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:4:4)
 
 
-**וגדולה**מזו במוכר שדהו הנז'. דמעשרות של מוכר הן לעולם. דאע"ג דודאי מכר גוף הקרקע. וצריך לומר דמקום מעשר שייר לעצמו שלא מכרו לו. מאחר שהתנה עליו. אעפ"כ אין הלוקח צריך לעשר פירותיו מאותה שדה. שנפטרין הן ע"י המעשרות ששייר המוכר לעצמו. דצ"ל ג"כ שלא שייר לעצמו רק כח טובת ההנאה שבמעשרות. שיזכה בהן ע"י הקרקע מקום המעשרות. מ"מ כל הקרקע קנויה ללוקח וק"ל וע"ש בתו'. ועיין מ"ש בס"ד בחידושי לי"ד סימן ס"א על הט"ז:
+**וגדולה** מזו במוכר שדהו הנז'. דמעשרות של מוכר הן לעולם. דאע"ג דודאי מכר גוף הקרקע. וצריך לומר דמקום מעשר שייר לעצמו שלא מכרו לו. מאחר שהתנה עליו. אעפ"כ אין הלוקח צריך לעשר פירותיו מאותה שדה. שנפטרין הן ע"י המעשרות ששייר המוכר לעצמו. דצ"ל ג"כ שלא שייר לעצמו רק כח טובת ההנאה שבמעשרות. שיזכה בהן ע"י הקרקע מקום המעשרות. מ"מ כל הקרקע קנויה ללוקח וק"ל וע"ש בתו'. ועיין מ"ש בס"ד בחידושי לי"ד סימן ס"א על הט"ז:
 
 
 
@@ -18829,7 +18617,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:7:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:7:1)
 
 
-**וחלקו בכל מקום שהוא.**עמ"ש בס"ד לקמן מי"ב:
+**וחלקו בכל מקום שהוא.** עמ"ש בס"ד לקמן מי"ב:
 
 
 
@@ -18840,7 +18628,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:8:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:8:1)
 
 
-**שנים שקבלו שדה באריסות.**לפירושן של הר"ש והרע"ב במשנתינו הכא נמי בא' מעשר וא' שאינו מעשר איירי. ואמתני' דלעיל דסליק מנה קאי דתנן בהדיא א' מעשר וא' שאינו מעשר ומשום דעלה קאי לא הוצרך להאריך בחנם. וקמ"ל הכא דכי חלקו שדה בקמותיה במין א' אמרינן יש ברירה וזהו חלקו המגיעו:
+**שנים שקבלו שדה באריסות.** לפירושן של הר"ש והרע"ב במשנתינו הכא נמי בא' מעשר וא' שאינו מעשר איירי. ואמתני' דלעיל דסליק מנה קאי דתנן בהדיא א' מעשר וא' שאינו מעשר ומשום דעלה קאי לא הוצרך להאריך בחנם. וקמ"ל הכא דכי חלקו שדה בקמותיה במין א' אמרינן יש ברירה וזהו חלקו המגיעו:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:8:2
@@ -18848,7 +18636,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:8:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:8:2)
 
 
-**אע"ג**דממתני' דבתרה שמעינן הא דיש ברירה בכה"ג. וסיפא נמי לא צריכא דהא   נמי מהתם איכא למשמע דבשני מינין אין ברירה [רש"י חגיגה ד' כ"ה ע"ב] א"כ כולה כדי נסבה. דאע"ג דמשנה ט' דלקמן ודאי צריכה כדכתב הר"ש דבעי לאשמועינן לח ויבש בחבר וע"ה דאסור נמי משום שני מינין דאמרינן אין ברירה. מ"מ קשיא לכאורה לשתוק מהך בבא קמייתא לגמרי דממילא שמעת לה מהך בתרייתא:
+**אע"ג** דממתני' דבתרה שמעינן הא דיש ברירה בכה"ג. וסיפא נמי לא צריכא דהא   נמי מהתם איכא למשמע דבשני מינין אין ברירה [רש"י חגיגה ד' כ"ה ע"ב] א"כ כולה כדי נסבה. דאע"ג דמשנה ט' דלקמן ודאי צריכה כדכתב הר"ש דבעי לאשמועינן לח ויבש בחבר וע"ה דאסור נמי משום שני מינין דאמרינן אין ברירה. מ"מ קשיא לכאורה לשתוק מהך בבא קמייתא לגמרי דממילא שמעת לה מהך בתרייתא:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:8:3
@@ -18856,7 +18644,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:8:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:8:3)
 
 
-**נ"ל**דמצרך צריכי דהך דהכא אתיא לאשמועינן אע"ג דקבלו ג"כ השדה בקמותיה באריסות או שנשתתפו. וסד"א כיון דמעיקרא כבר גדלו הפירות קודם שנשתתפו או שקבלו. דבהכי מיירי לדעתי שהגיעו הפירות ליקצר וליבצר ברשויות חלוקות קודם שיתוף. דהיינו נמי דנקט חטים ויין אע"ג דאכתי מחוברים נינהו לדידהו. ומ"ט קרי להו הכי. אלא לומר שכבר הן פירות גמורות ועומדות ליקצר. דבעלמא קיי"ל כקצור דמי. קמ"ל דאפ"ה לענין זה חשיב כנשתתפו קודם שגדלו הפירות ואית בהו ברירה במין א'. לומר זהו חלקו המגיעו. ולא חשיב כהוכר חלקן ואח"כ נתערבו:
+**נ"ל** דמצרך צריכי דהך דהכא אתיא לאשמועינן אע"ג דקבלו ג"כ השדה בקמותיה באריסות או שנשתתפו. וסד"א כיון דמעיקרא כבר גדלו הפירות קודם שנשתתפו או שקבלו. דבהכי מיירי לדעתי שהגיעו הפירות ליקצר וליבצר ברשויות חלוקות קודם שיתוף. דהיינו נמי דנקט חטים ויין אע"ג דאכתי מחוברים נינהו לדידהו. ומ"ט קרי להו הכי. אלא לומר שכבר הן פירות גמורות ועומדות ליקצר. דבעלמא קיי"ל כקצור דמי. קמ"ל דאפ"ה לענין זה חשיב כנשתתפו קודם שגדלו הפירות ואית בהו ברירה במין א'. לומר זהו חלקו המגיעו. ולא חשיב כהוכר חלקן ואח"כ נתערבו:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:8:4
@@ -18864,7 +18652,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:8:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:8:4)
 
 
-**והכא**רישא אצטריכא ליה. דמבתרייתא לא שמעינן לה דהתם ירושה היא. ואע"פ שירשו פירות גמורים ואפילו תלושים ממש איכא למימר דיש ברירה משום דלא הוכר בהם חלוקה מעולם. ולא דמי כלל למתני' דהכא דאיירי בשכבר הוכר חלק כל א' בשלו קודם שנתערבו. וקס"ד כה"ג לא נימא דיש ברירה וזהו חלקו המגיעו אפי' במין א' אע"פ שעדיין הוא מחובר. מאחר שכבר נגמר ביד כל א' חלקו. ונקט נמי ירשו באיידי לאשמועינן דשוין הן בזה. ואפ"ה מיבעי ליה למתני בתרייתא משום סיפא כנז' כך נ"ל נכון מאד בס"ד:
+**והכא** רישא אצטריכא ליה. דמבתרייתא לא שמעינן לה דהתם ירושה היא. ואע"פ שירשו פירות גמורים ואפילו תלושים ממש איכא למימר דיש ברירה משום דלא הוכר בהם חלוקה מעולם. ולא דמי כלל למתני' דהכא דאיירי בשכבר הוכר חלק כל א' בשלו קודם שנתערבו. וקס"ד כה"ג לא נימא דיש ברירה וזהו חלקו המגיעו אפי' במין א' אע"פ שעדיין הוא מחובר. מאחר שכבר נגמר ביד כל א' חלקו. ונקט נמי ירשו באיידי לאשמועינן דשוין הן בזה. ואפ"ה מיבעי ליה למתני בתרייתא משום סיפא כנז' כך נ"ל נכון מאד בס"ד:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:8:5
@@ -18872,7 +18660,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:8:5](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:8:5)
 
 
-**ומ"ש**בתי"ט בדעת הרמב"ם דהך קמיית' משמע ליה דמיירי אפילו בשני חברים. אע"פ שסימנים מצא לו מסידורו של הרמב"ם. אינו מוכרח ודברי הכ"מ [פ' ט' הל' מעשר הל' י"ג] עיקר. כי איני מוצא טעם וריח לאסור כה"ג משום שאין מוכרין את הטבל. שלא נאמר אלא במוכר בדמים דילמא אתי לאינשויי. משא"כ בב' שירשו ונשתתפו ושניהם חברים. אפי' בשני מינין למה לא יבררו וק"ל שהוא פשוט מאד שאין מקום לדבר זה. וע"כ אין לנו אלא כמ"ש הכ"מ והרע"ב. ועיין עוד לקמן מ"ט:
+**ומ"ש** בתי"ט בדעת הרמב"ם דהך קמיית' משמע ליה דמיירי אפילו בשני חברים. אע"פ שסימנים מצא לו מסידורו של הרמב"ם. אינו מוכרח ודברי הכ"מ [פ' ט' הל' מעשר הל' י"ג] עיקר. כי איני מוצא טעם וריח לאסור כה"ג משום שאין מוכרין את הטבל. שלא נאמר אלא במוכר בדמים דילמא אתי לאינשויי. משא"כ בב' שירשו ונשתתפו ושניהם חברים. אפי' בשני מינין למה לא יבררו וק"ל שהוא פשוט מאד שאין מקום לדבר זה. וע"כ אין לנו אלא כמ"ש הכ"מ והרע"ב. ועיין עוד לקמן מ"ט:
 
 
 
@@ -18883,7 +18671,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:1)
 
 
-**חבר וע"ה שירשו.**עמ"ש בס"ד במשנ' דלעיל. והוי יודע שבחגיגה פירש"י [ד' כ"ה ע"ב] לכולה מתניתין משום טומאה וטהרה. וחטים בחטים תרווייהו תלושים נינהו כפשטא. שהחבר רוצה ליקח החטים שבאותו מקום הידוע לו שלא הוכשרו ולא נטמאו והאחרים נטמאו. ובזה מבואר הלשון כמשמעו ואין צורך להוציאו מפשוטו. וגם אין טעם לברירת החטים במחובר (ע"פ דרך הר"ש):
+**חבר וע"ה שירשו.** עמ"ש בס"ד במשנ' דלעיל. והוי יודע שבחגיגה פירש"י [ד' כ"ה ע"ב] לכולה מתניתין משום טומאה וטהרה. וחטים בחטים תרווייהו תלושים נינהו כפשטא. שהחבר רוצה ליקח החטים שבאותו מקום הידוע לו שלא הוכשרו ולא נטמאו והאחרים נטמאו. ובזה מבואר הלשון כמשמעו ואין צורך להוציאו מפשוטו. וגם אין טעם לברירת החטים במחובר (ע"פ דרך הר"ש):
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:9:2
@@ -18891,7 +18679,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:2)
 
 
-**ולפי**דרכו (של רש"י) למדנו טעם אחר בצריכות הבבא הקודמת. דלפי' רש"י ההיא דלעיל נמי דכוותה כולה בתלושין קמיירי ובחבר וע"ה כי הכא. ומיצרך צריכי אליביה הכי דההיא קמייתא מפרש לה בקבלו וירשו או נשתתפו בשדה כשהיתה ריקנית. קודם שגדלו הפירות שלא הוכר בהן חלוקה מעולם וקמ"ל בסיפא דאפ"ה בשני מינין כיון דהשתא בשעת חלוקה. כשגמרו ונתלשו חלוקין הן למיניהם אמרינן דאין ברירה. ובתריי' מיירי בירשו פירות תלושין סד"א אפילו בחטים וחטים דמין א' הוא נימא אין ברירה. משום דמיחזי כשני מינין מאחר שכבר גמרו ונתלשו קודם שבאו לידן והא' טמא והב' טהור. נראין כמחליפין וליתסר. קמ"ל ברישא דמ"מ אמרינן במין א' יש ברירה. והשתא דאתינן להכי ירשו דרישא נמי דייק טפי ולא באיידי נסיב ליה תנא. דתרתי נינהו לעיל מיירי בירשו שדה בורה וגדלו בה פירות ברשותן. ואצטריך ליה משום סיפא. והכא בירשו תלושין ורישא אצטריכא ליה כדאמרן והרי זה נכון מאד:
+**ולפי** דרכו (של רש"י) למדנו טעם אחר בצריכות הבבא הקודמת. דלפי' רש"י ההיא דלעיל נמי דכוותה כולה בתלושין קמיירי ובחבר וע"ה כי הכא. ומיצרך צריכי אליביה הכי דההיא קמייתא מפרש לה בקבלו וירשו או נשתתפו בשדה כשהיתה ריקנית. קודם שגדלו הפירות שלא הוכר בהן חלוקה מעולם וקמ"ל בסיפא דאפ"ה בשני מינין כיון דהשתא בשעת חלוקה. כשגמרו ונתלשו חלוקין הן למיניהם אמרינן דאין ברירה. ובתריי' מיירי בירשו פירות תלושין סד"א אפילו בחטים וחטים דמין א' הוא נימא אין ברירה. משום דמיחזי כשני מינין מאחר שכבר גמרו ונתלשו קודם שבאו לידן והא' טמא והב' טהור. נראין כמחליפין וליתסר. קמ"ל ברישא דמ"מ אמרינן במין א' יש ברירה. והשתא דאתינן להכי ירשו דרישא נמי דייק טפי ולא באיידי נסיב ליה תנא. דתרתי נינהו לעיל מיירי בירשו שדה בורה וגדלו בה פירות ברשותן. ואצטריך ליה משום סיפא. והכא בירשו תלושין ורישא אצטריכא ליה כדאמרן והרי זה נכון מאד:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:9:3
@@ -18899,7 +18687,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:3)
 
 
-**ואיכא**למידק לפ"ז מאי לח ויבש דתני בסיפא דהוו שני מינין. אי בפירות מוכשרין וכו' קשיא לרישא דחשיב להו מין א':
+**ואיכא** למידק לפ"ז מאי לח ויבש דתני בסיפא דהוו שני מינין. אי בפירות מוכשרין וכו' קשיא לרישא דחשיב להו מין א':
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:9:4
@@ -18907,7 +18695,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:4)
 
 
-**ועוד**יש להקשות דלפירוש הר"ש והרע"ב לח ויבש מהכשר קמיירי. משמע דאפילו במין א' של חטים או של שעורים לא יאמר לו טול אתה הלח המוכשר ואני היבש שאינו מוכשר. והו"ל למתני ולמפלג בהדיא ברישא בד"א בשניהם לח וכו' מלבד מה שכבר דקדקנו שלפי דרכם אין טעם בברירת החטים דרישא ומהיכי תיתי לא כיון דלית בהו קפידא כלל. אבל באמת צריך אני להודיעך ששטת המפרשים הנז' במשנתינו תמוהה בעיני מאד בהא דמפרשי לח ויבש בהכשר שהוציאו הלשון ממשמעותו בחנם. ואע"ג דלישנא דמתני' פ"ב דלעיל הכי הוא. אטו בחדא מחיתא מחיתינ'. דהכא ע"כ לא מצית אמרת הכי. דאם איתא אמאי לא יאמר טול אתה הלח. והא מ"ט ליתסר. דלא דמי למאי דתנינן ואינו מוכר לח ויבש [פ' ב' משנה ג'] דהתם בטהרות עסקינן שאינו רשאי למוסרן לע"ה שיגרום להם טומאה. והרי אפילו יבש ג"כ אסור ליתן לו. אבל הכא הלח מע"ה קאתי. והא איטמי ליה. משו"ה אדרבה עדיף טפי דניסב חבר ליבש דידוע לו שטהור. ולא יחלוק בלח לגמרי. דהרי שנינו ואינו לוקח ממנו לח [פ' ב' משנה ג'] והיא פליאה נשגבה לא אוכל לה לשטתם ז"ל:
+**ועוד** יש להקשות דלפירוש הר"ש והרע"ב לח ויבש מהכשר קמיירי. משמע דאפילו במין א' של חטים או של שעורים לא יאמר לו טול אתה הלח המוכשר ואני היבש שאינו מוכשר. והו"ל למתני ולמפלג בהדיא ברישא בד"א בשניהם לח וכו' מלבד מה שכבר דקדקנו שלפי דרכם אין טעם בברירת החטים דרישא ומהיכי תיתי לא כיון דלית בהו קפידא כלל. אבל באמת צריך אני להודיעך ששטת המפרשים הנז' במשנתינו תמוהה בעיני מאד בהא דמפרשי לח ויבש בהכשר שהוציאו הלשון ממשמעותו בחנם. ואע"ג דלישנא דמתני' פ"ב דלעיל הכי הוא. אטו בחדא מחיתא מחיתינ'. דהכא ע"כ לא מצית אמרת הכי. דאם איתא אמאי לא יאמר טול אתה הלח. והא מ"ט ליתסר. דלא דמי למאי דתנינן ואינו מוכר לח ויבש [פ' ב' משנה ג'] דהתם בטהרות עסקינן שאינו רשאי למוסרן לע"ה שיגרום להם טומאה. והרי אפילו יבש ג"כ אסור ליתן לו. אבל הכא הלח מע"ה קאתי. והא איטמי ליה. משו"ה אדרבה עדיף טפי דניסב חבר ליבש דידוע לו שטהור. ולא יחלוק בלח לגמרי. דהרי שנינו ואינו לוקח ממנו לח [פ' ב' משנה ג'] והיא פליאה נשגבה לא אוכל לה לשטתם ז"ל:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:9:5
@@ -18915,7 +18703,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:5](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:5)
 
 
-**ועוד**שהוא נגד תלמוד ערוך הנ"ל דמייתינן עלה ברייתא דקתני ואותו חבר שורף את הלח וכו' [חגיגה ד' כ"ה] ותמה על עצמך במאי עסקינן אליבייהו אי בחולין אטו לא סגי דלא שורף. חולין טמאין נינהו והרי יכול למוכרן למי שאינו אוכל חולין בטהרה. או חזו ליה דמשייר להו לימי טומאתו. ואי בטבל הא קיי"ל דאין מדליקין בטבל טמא [שבת ד' כ"ו ע"א] שאין לו היתר הנאה בתרומה טמאה אלא משעת הרמה ואילך:
+**ועוד** שהוא נגד תלמוד ערוך הנ"ל דמייתינן עלה ברייתא דקתני ואותו חבר שורף את הלח וכו' [חגיגה ד' כ"ה] ותמה על עצמך במאי עסקינן אליבייהו אי בחולין אטו לא סגי דלא שורף. חולין טמאין נינהו והרי יכול למוכרן למי שאינו אוכל חולין בטהרה. או חזו ליה דמשייר להו לימי טומאתו. ואי בטבל הא קיי"ל דאין מדליקין בטבל טמא [שבת ד' כ"ו ע"א] שאין לו היתר הנאה בתרומה טמאה אלא משעת הרמה ואילך:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:9:6
@@ -18923,7 +18711,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:6](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:6)
 
 
-**הא**ע"כ מיירי בתרומה ומאי לח לח ממש דהיינו תרומת יין ושמן מן היקב ויבש יבש ממש ר"ל זיתי שמן וענבים העומדות לדרוך דאכתי טהורין הן ולא נגמרה מלאכתן למעשר. וקמ"ל השתא רבותא דאע"ג דתרווייהו בחד מינא זית ושמן נמי הוי כתרי מיני. כיון דהא' משקה והב' אוכל והלח תרומה והיבש חולין. והתרומה בחזקת טמאה היא כיון שהיתה בידי ע"ה שאינו נאמן עליה אם לא בשעת הגתות והבדים:
+**הא** ע"כ מיירי בתרומה ומאי לח לח ממש דהיינו תרומת יין ושמן מן היקב ויבש יבש ממש ר"ל זיתי שמן וענבים העומדות לדרוך דאכתי טהורין הן ולא נגמרה מלאכתן למעשר. וקמ"ל השתא רבותא דאע"ג דתרווייהו בחד מינא זית ושמן נמי הוי כתרי מיני. כיון דהא' משקה והב' אוכל והלח תרומה והיבש חולין. והתרומה בחזקת טמאה היא כיון שהיתה בידי ע"ה שאינו נאמן עליה אם לא בשעת הגתות והבדים:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:9:7
@@ -18931,7 +18719,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:7](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:7)
 
 
-**ותו**דיקא נמי דבתרומה מיירי מדבעי למיפשט התם [חגיגה כ"ה ע"א] בעבר וקבל דאסור. דאל"כ שורף למה יניחנה עד הגת הבאה. ותקשי מאי ס"ד דבחולין ודאי לא שמעינן בשום דוכתא דע"ה נאמן עליה אפילו בשעת הגתות. דדווקא גבי תרומה אמרו כן. ואפ"ה בעינן נמי דווקא דלימא ע"ה שהיא טהורה. משא"כ בחולין שירשם בסתם כי הכא. מי שמעת לה דליהוו בחזקת טהרה כשבאו מע"ה וגם אינו מעיד עליהם. אף בדבר שיש לו גת מנין לנו והרי כל שהונח ברשות ע"ה אפילו שעה א' הוא בחזקת טמא. כ"ש חולין דפשיטא שאינו נזהר מדבר המטמאן ומאי תהני ליה גת. אלא לאו דמיירי בתרומה כדפרישית. וסא"ד דמיירי בדבר שיש לו גת משו"ה קסבר למפשט מנה. ודחינן לה דילמא בדבר שאין לו גת איירי במתני' והיינו בתרומת דגן ושכר תאנים דהוא לח ויבש דתנן. ובעיא לא איפשיטא. אבל בחולין לא משתעי כלל ומיפשט פשיטא דלא מהני בהו מידי כאמור. עיין היטב.
+**ותו** דיקא נמי דבתרומה מיירי מדבעי למיפשט התם [חגיגה כ"ה ע"א] בעבר וקבל דאסור. דאל"כ שורף למה יניחנה עד הגת הבאה. ותקשי מאי ס"ד דבחולין ודאי לא שמעינן בשום דוכתא דע"ה נאמן עליה אפילו בשעת הגתות. דדווקא גבי תרומה אמרו כן. ואפ"ה בעינן נמי דווקא דלימא ע"ה שהיא טהורה. משא"כ בחולין שירשם בסתם כי הכא. מי שמעת לה דליהוו בחזקת טהרה כשבאו מע"ה וגם אינו מעיד עליהם. אף בדבר שיש לו גת מנין לנו והרי כל שהונח ברשות ע"ה אפילו שעה א' הוא בחזקת טמא. כ"ש חולין דפשיטא שאינו נזהר מדבר המטמאן ומאי תהני ליה גת. אלא לאו דמיירי בתרומה כדפרישית. וסא"ד דמיירי בדבר שיש לו גת משו"ה קסבר למפשט מנה. ודחינן לה דילמא בדבר שאין לו גת איירי במתני' והיינו בתרומת דגן ושכר תאנים דהוא לח ויבש דתנן. ובעיא לא איפשיטא. אבל בחולין לא משתעי כלל ומיפשט פשיטא דלא מהני בהו מידי כאמור. עיין היטב.
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:9:8
@@ -18939,7 +18727,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:8](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:8)
 
 
-**ומכאן**אתה למד למ"ש בתי"ט בד"ה טול אתה הלח שאם הניח עד הגת בדבר שיש לו גת רשאי לחלוף כן וכו'. דמשמע אפילו בלח ויבש של דמאי או של חולין כדסבירא ליה בפירושא דמתני'. יכול לחלוף המוכשר בשאינו מוכשר. הא ליתא דודאי לחולין דע"ה או דמאי שלו. לא מהניא גת להוציאן מחזקת טומאתן ואין בזה ספק. גם בלא"ה דבריו סותרין זה את זה. דאיהו ז"ל ס"ל דלקושטא מוקמינן הכי בדבר שאין לו גת ולאו דיחויא בעלמא הוא. א"כ ממילא נפשטה הבעיא. והוא ז"ל תופס החבל בתרין ראשין לומר שהבעיא לא נפשטא. אף לפי האוקימתא הנז' עם שהיא אמיתית לדעתו. ולא ידענא מאן פלג ליה ואין זו מסוגיא דתלמודא. ועוד אפילו לא נאמר ולא פשיט מנה תלמודא בהדיא ראוי היה ליאמר ולפשוט לה מסברא. ולאו כל דכן הוא אם בחולין נאמן ק"ו לתרומה ואם בסתם כך במפרש לא כל שכן דשרי בעבר וקיבל ודוק היטב:
+**ומכאן** אתה למד למ"ש בתי"ט בד"ה טול אתה הלח שאם הניח עד הגת בדבר שיש לו גת רשאי לחלוף כן וכו'. דמשמע אפילו בלח ויבש של דמאי או של חולין כדסבירא ליה בפירושא דמתני'. יכול לחלוף המוכשר בשאינו מוכשר. הא ליתא דודאי לחולין דע"ה או דמאי שלו. לא מהניא גת להוציאן מחזקת טומאתן ואין בזה ספק. גם בלא"ה דבריו סותרין זה את זה. דאיהו ז"ל ס"ל דלקושטא מוקמינן הכי בדבר שאין לו גת ולאו דיחויא בעלמא הוא. א"כ ממילא נפשטה הבעיא. והוא ז"ל תופס החבל בתרין ראשין לומר שהבעיא לא נפשטא. אף לפי האוקימתא הנז' עם שהיא אמיתית לדעתו. ולא ידענא מאן פלג ליה ואין זו מסוגיא דתלמודא. ועוד אפילו לא נאמר ולא פשיט מנה תלמודא בהדיא ראוי היה ליאמר ולפשוט לה מסברא. ולאו כל דכן הוא אם בחולין נאמן ק"ו לתרומה ואם בסתם כך במפרש לא כל שכן דשרי בעבר וקיבל ודוק היטב:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:9:9
@@ -18947,7 +18735,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:9](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:9:9)
 
 
-**אלא**האמת כמ"ש דהכא נמי בתרומה עסקינן. והך אוקימתא אימא לאו דווקא דאיכא למימר דיחויא בעלמא קדחי כדאשכחן טובא כה"ג. היינו טעמיה דרמב"ם דמשמע ליה דלא נפשטה בעיא דעבר וקיבל. וכ"ש ביורש שאינו רשאי להניחה עד הגת ולחלוף בדבר שיש לו גת אפילו בתרומה וכ"ש בדמאי זה ברור ומוכרח בס"ד:
+**אלא** האמת כמ"ש דהכא נמי בתרומה עסקינן. והך אוקימתא אימא לאו דווקא דאיכא למימר דיחויא בעלמא קדחי כדאשכחן טובא כה"ג. היינו טעמיה דרמב"ם דמשמע ליה דלא נפשטה בעיא דעבר וקיבל. וכ"ש ביורש שאינו רשאי להניחה עד הגת ולחלוף בדבר שיש לו גת אפילו בתרומה וכ"ש בדמאי זה ברור ומוכרח בס"ד:
 
 
 
@@ -18958,7 +18746,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:11:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:11:1)
 
 
-**שהפה שאסר הוא הפה שהתיר.**לשון הרע"ב מגו דאי בעי אמר של ח"ל הן והיה נאמן כדתנן בפ"ק [מ"ג] מכזיב ולהלן נאמן. והקשה עליו בתי"ט דלא תנן התם אלא פטור נאמן מנלן:
+**שהפה שאסר הוא הפה שהתיר.** לשון הרע"ב מגו דאי בעי אמר של ח"ל הן והיה נאמן כדתנן בפ"ק [מ"ג] מכזיב ולהלן נאמן. והקשה עליו בתי"ט דלא תנן התם אלא פטור נאמן מנלן:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:11:2
@@ -18966,7 +18754,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:11:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:11:2)
 
 
-**ואין**כאן קושיא כלל דהא ודאי מכללא שמעת לה דכיון דפטור אפילו מן הסתם כשלא אמר לו המוכר מח"ל הם. כ"ש שהוא נאמן עליהם באומר שמח"ל הם. אטו בדיבורו מיגרע גרע להו. וזה תימא על בתי"ט שהניח בקושיא מה שהוא פשוט ולאו ק"ו הוא. ואע"פ שאינו לשון המשנה ממש הרי הוא כמפורש כיון דאתי במכ"ש:
+**ואין** כאן קושיא כלל דהא ודאי מכללא שמעת לה דכיון דפטור אפילו מן הסתם כשלא אמר לו המוכר מח"ל הם. כ"ש שהוא נאמן עליהם באומר שמח"ל הם. אטו בדיבורו מיגרע גרע להו. וזה תימא על בתי"ט שהניח בקושיא מה שהוא פשוט ולאו ק"ו הוא. ואע"פ שאינו לשון המשנה ממש הרי הוא כמפורש כיון דאתי במכ"ש:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:11:3
@@ -18974,7 +18762,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:11:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:11:3)
 
 
-**ובאמת**הך מגו נמי לאו בדווקא נסבי ליה הר"ש והרע"ב דה"ה נמי דאיכא מגו דאי בעי שתיק, אלא בשיגרא דלישנא קאמרי הכי איידי דבקושטא מיירי באומר דבר לחובתו. קמ"ל רבותא דאפילו תימא שכך הוא דרכן של מוכרי' להודיע מקום גידולן של פירות אפ"ה אית ליה מגו וק"ל:
+**ובאמת** הך מגו נמי לאו בדווקא נסבי ליה הר"ש והרע"ב דה"ה נמי דאיכא מגו דאי בעי שתיק, אלא בשיגרא דלישנא קאמרי הכי איידי דבקושטא מיירי באומר דבר לחובתו. קמ"ל רבותא דאפילו תימא שכך הוא דרכן של מוכרי' להודיע מקום גידולן של פירות אפ"ה אית ליה מגו וק"ל:
 
 
 
@@ -18985,7 +18773,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:12:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:12:1)
 
 
-**לוקח סתם ופטור.**משום דיש ברירה בדרבנן כדכתבו הרע"ב וכ"מ [פ"י הלכה ח']. ונתקשה בתי"ט ממ"ז ממ"ש דלעיל דאוקמה הרע"ב כמ"ד אין ברירה אפילו בדרבנן דלפ"ז סתרן אהדדי הנך תרתי מתנייתי. וע"ז כתב ז"ל ואולי יש לתרץ דשאני לעיל כשהיו שותפין בקמותיה וקצרוה בשותפות כדמוקי במ"ח שעכשיו עשו מעשה המורה שרוצים לעמוד בשותפות ולכך אין ברירה אפילו למ"ד יש ברירה בדרבנן עכ"ל:
+**לוקח סתם ופטור.** משום דיש ברירה בדרבנן כדכתבו הרע"ב וכ"מ [פ"י הלכה ח']. ונתקשה בתי"ט ממ"ז ממ"ש דלעיל דאוקמה הרע"ב כמ"ד אין ברירה אפילו בדרבנן דלפ"ז סתרן אהדדי הנך תרתי מתנייתי. וע"ז כתב ז"ל ואולי יש לתרץ דשאני לעיל כשהיו שותפין בקמותיה וקצרוה בשותפות כדמוקי במ"ח שעכשיו עשו מעשה המורה שרוצים לעמוד בשותפות ולכך אין ברירה אפילו למ"ד יש ברירה בדרבנן עכ"ל:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:12:2
@@ -18993,7 +18781,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:12:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:12:2)
 
 
-**ונפלאתי**על הרב ז"ל מאד בזה מי הכניסו לכל הדוחק הלז. היכן יש לנו כיוצא בו שנלך אחר המחשבה שלאחר חלוקה לענין ברירה. ומה לנו עם שותפותם שלאחר מכן. אלמלא לא היו שותפין מקודם שהוא המבוקש אצל ברירת הפירות המתחלקים ביניהם. אם היו בהם שותפין מקודם שחלקום או לא. אבל שנלך אחר השותפות שיעשו עוד הפעם אחר שחלקו. הלא אלה בלי ספק דברים בטלים במ"כ ויפה כתב אולי לשון מסופק עלובה עסה כו' שלא החליט תירוצו לאמת כי אין לו רגלים בודאי מלבד שהוא דבר בדוי כמ"ש עוד:
+**ונפלאתי** על הרב ז"ל מאד בזה מי הכניסו לכל הדוחק הלז. היכן יש לנו כיוצא בו שנלך אחר המחשבה שלאחר חלוקה לענין ברירה. ומה לנו עם שותפותם שלאחר מכן. אלמלא לא היו שותפין מקודם שהוא המבוקש אצל ברירת הפירות המתחלקים ביניהם. אם היו בהם שותפין מקודם שחלקום או לא. אבל שנלך אחר השותפות שיעשו עוד הפעם אחר שחלקו. הלא אלה בלי ספק דברים בטלים במ"כ ויפה כתב אולי לשון מסופק עלובה עסה כו' שלא החליט תירוצו לאמת כי אין לו רגלים בודאי מלבד שהוא דבר בדוי כמ"ש עוד:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:12:3
@@ -19001,7 +18789,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:12:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:12:3)
 
 
-**וגם**במ"כ ערבב עלינו את השמועות במה שכ' דשאני לעיל (ור"ל מ"ז) כשהיו שותפין בקמותיה וכו' כדמוקי במ"ח והא בורכא דההיא דמ"ז לא מוקי לה כדמוקי למ"ח שהם רחוקים בענינן דמ"ז לאו בשותפין בשדה בקמותיה מוקי לה. אלא בנשתתפו בבצירה אחר שכבר הוכר חלקו של כל אחד וא' מה שגדל אצלו בקמה שלו ברשותו המיוחד. ומ"ח מיירי בשותפים בקמותיה. וע"כ כל דבריו הללו במ"כ בדויים הם. דלעיל מ"ז לא היו שותפין קודם הבצירה. וגם אפילו אחר הבציר' אין שום הוכחה שתתקיים שותפותם. רק בענין הבצירה לבדה נשתתפו הפעם להקל מלאכתם וטרחתם לעשותה גם יחד איש את אחיו יעזורו באופן שלא תכבד עליהם העבודה:
+**וגם** במ"כ ערבב עלינו את השמועות במה שכ' דשאני לעיל (ור"ל מ"ז) כשהיו שותפין בקמותיה וכו' כדמוקי במ"ח והא בורכא דההיא דמ"ז לא מוקי לה כדמוקי למ"ח שהם רחוקים בענינן דמ"ז לאו בשותפין בשדה בקמותיה מוקי לה. אלא בנשתתפו בבצירה אחר שכבר הוכר חלקו של כל אחד וא' מה שגדל אצלו בקמה שלו ברשותו המיוחד. ומ"ח מיירי בשותפים בקמותיה. וע"כ כל דבריו הללו במ"כ בדויים הם. דלעיל מ"ז לא היו שותפין קודם הבצירה. וגם אפילו אחר הבציר' אין שום הוכחה שתתקיים שותפותם. רק בענין הבצירה לבדה נשתתפו הפעם להקל מלאכתם וטרחתם לעשותה גם יחד איש את אחיו יעזורו באופן שלא תכבד עליהם העבודה:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:12:4
@@ -19009,7 +18797,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:12:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:12:4)
 
 
-**ואשוב**אתפלא כל הטורח הזה למה הלא ברור מאד דלק"מ. שהרי יפה פירשו לעיל הר"ש והרע"ב דאיברא הא דאמרינן אין ברירה במ"ז משום דאיירי בהוכרו ולבסוף נתערבו בתלוש. משא"כ בשלא הוכרו מעולם אמרינן לעולם יש ברירה בדרבנן. והיינו טעמא דמ"ח דאמרינן יש ברירה משום דמוקמי לה בשותפים במחובר מעיקרא שלא הוכרו חלקיהם מעולם:
+**ואשוב** אתפלא כל הטורח הזה למה הלא ברור מאד דלק"מ. שהרי יפה פירשו לעיל הר"ש והרע"ב דאיברא הא דאמרינן אין ברירה במ"ז משום דאיירי בהוכרו ולבסוף נתערבו בתלוש. משא"כ בשלא הוכרו מעולם אמרינן לעולם יש ברירה בדרבנן. והיינו טעמא דמ"ח דאמרינן יש ברירה משום דמוקמי לה בשותפים במחובר מעיקרא שלא הוכרו חלקיהם מעולם:
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:12:5
@@ -19017,7 +18805,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:12:5](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:12:5)
 
 
-**(וגם**לעיל במ"ז בחנם טרח הרב בתי"ט שכתב דמ"ש הרע"ב בדרבנן יש ברירה אתיא כר"א. ולא היא דודאי שמעתתייהו דהרע"ב והר"ש בהא כר"י נמי אזלא. דלא ס"ל אין ברירה אלא במעורב בשותפות מעיקרו וכנז'. אבל בניכר ואח"כ נתערב מודה דיש ברירה. ובהכי אתיין שפיר כל הני מתני' דסברי יש ברירה אליבא דר"י דוק ותשכח):
+**(וגם** לעיל במ"ז בחנם טרח הרב בתי"ט שכתב דמ"ש הרע"ב בדרבנן יש ברירה אתיא כר"א. ולא היא דודאי שמעתתייהו דהרע"ב והר"ש בהא כר"י נמי אזלא. דלא ס"ל אין ברירה אלא במעורב בשותפות מעיקרו וכנז'. אבל בניכר ואח"כ נתערב מודה דיש ברירה. ובהכי אתיין שפיר כל הני מתני' דסברי יש ברירה אליבא דר"י דוק ותשכח):
 
 
 ###### Lechem Shamayim on Mishnah Demai 6:12:6
@@ -19025,7 +18813,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:12:6](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/6:12:6)
 
 
-**והכא**נמי דכוותה בלקח סתם הוה ליה מעורב מתחלתו. וכה"ג אית ברירה בדרבנן אליבא דכ"ע. אף למ"ד אין ברירה אפי' בדרבנן. כדס"ל נמי לסיפא דמתני' דאם אמר זה שלי ונתערבו חייב לעשר. דקיי"ל אין ברירה בדרבנן בכה"ג דנתערבו אחר כך. והרי זה מבואר מאד:
+**והכא** נמי דכוותה בלקח סתם הוה ליה מעורב מתחלתו. וכה"ג אית ברירה בדרבנן אליבא דכ"ע. אף למ"ד אין ברירה אפי' בדרבנן. כדס"ל נמי לסיפא דמתני' דאם אמר זה שלי ונתערבו חייב לעשר. דקיי"ל אין ברירה בדרבנן בכה"ג דנתערבו אחר כך. והרי זה מבואר מאד:
 
 
 
@@ -19039,7 +18827,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:1:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:1:1)
 
 
-**בצפונו או בדרומו.**עמ"ש פ"ה מ"א. ומשם תבין כי מ"ש בתי"ט בסמוך בד"ה ומעשר שני בפיו דבכוס לא שייך כ"ה צפונו ודרומו. לפי שגם פה הבין צפונו ודרומו של הקערה ושל הכוס. לכן אמר דבכוס לא שייך כ"ה ולא ידעתי למה לא שייך כמו בככר לפ"ד. אכן נודע האמת כאשר אמרנו שם שצפונו ודרומו של אחד ממאה המסומן לת"מ קאמר. שמפני זה כאן שקבע כל מה שבשולי הכוס לתרומת מעשר אין כאן כלום לצפון ודרום התרומה שיוכל לקובעו מעשר שכל השטח התחתון לד' רוחותיו כבר הוקבע. ולא נשאר מקום למעשר אם לא בגובהו של כוס וק"ל:
+**בצפונו או בדרומו.** עמ"ש פ"ה מ"א. ומשם תבין כי מ"ש בתי"ט בסמוך בד"ה ומעשר שני בפיו דבכוס לא שייך כ"ה צפונו ודרומו. לפי שגם פה הבין צפונו ודרומו של הקערה ושל הכוס. לכן אמר דבכוס לא שייך כ"ה ולא ידעתי למה לא שייך כמו בככר לפ"ד. אכן נודע האמת כאשר אמרנו שם שצפונו ודרומו של אחד ממאה המסומן לת"מ קאמר. שמפני זה כאן שקבע כל מה שבשולי הכוס לתרומת מעשר אין כאן כלום לצפון ודרום התרומה שיוכל לקובעו מעשר שכל השטח התחתון לד' רוחותיו כבר הוקבע. ולא נשאר מקום למעשר אם לא בגובהו של כוס וק"ל:
 
 
 
@@ -19050,7 +18838,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:3:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:3:1)
 
 
-**פועל שאינו מאמין לבע"ה.**משנה זו צריכה ביאור דהאי פועל היכי דמי הא ודאי לאו בפועל במחובר מיירי שאוכל מן התורה. דהא ודאי אינו מעושר עדיין. ומה שייך לומר שאינו מאמין והדבר ידוע שהוא טבל ודאי בידו. ואעפ"כ אוכל ופטור מכל המעשרות. לפי שאוכל מן התורה ואינו כמקח כדאי' פ"ז דמציעא [ד' פ"ז ע"ב]. וע"כ פשיטא דבתלוש מיירי. ודיקא נמי דנקט גרוגרת דהיינו תלוש. ואי בדבר שאינו גמר מלאכה. הא נמי אוכל מן התורה ופטור:
+**פועל שאינו מאמין לבע"ה.** משנה זו צריכה ביאור דהאי פועל היכי דמי הא ודאי לאו בפועל במחובר מיירי שאוכל מן התורה. דהא ודאי אינו מעושר עדיין. ומה שייך לומר שאינו מאמין והדבר ידוע שהוא טבל ודאי בידו. ואעפ"כ אוכל ופטור מכל המעשרות. לפי שאוכל מן התורה ואינו כמקח כדאי' פ"ז דמציעא [ד' פ"ז ע"ב]. וע"כ פשיטא דבתלוש מיירי. ודיקא נמי דנקט גרוגרת דהיינו תלוש. ואי בדבר שאינו גמר מלאכה. הא נמי אוכל מן התורה ופטור:
 
 
 ###### Lechem Shamayim on Mishnah Demai 7:3:2
@@ -19058,7 +18846,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:3:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:3:2)
 
 
-**ואי**בדבר שנגמרה מלאכתו. הלא אינו אוכל אלא בשקצץ לו מזונות ואי הכי מאי דעתיה דר"י דאמר לא יחשוך מפני שתנאי ב"ד הוא שתהא ת"מ משל בע"ה. וכוותיה קיי"ל. הא שמעינן התם במסכת מעשרות דכה"ג פועל חייב לעשר [פ' ב' משנה ז']. דסתמא תנן פועל חייב:
+**ואי** בדבר שנגמרה מלאכתו. הלא אינו אוכל אלא בשקצץ לו מזונות ואי הכי מאי דעתיה דר"י דאמר לא יחשוך מפני שתנאי ב"ד הוא שתהא ת"מ משל בע"ה. וכוותיה קיי"ל. הא שמעינן התם במסכת מעשרות דכה"ג פועל חייב לעשר [פ' ב' משנה ז']. דסתמא תנן פועל חייב:
 
 
 ###### Lechem Shamayim on Mishnah Demai 7:3:3
@@ -19066,7 +18854,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:3:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:3:3)
 
 
-**והכי**נמי מסתברא דמשל פועל הוא. כיון דאינו חייב לעשר אלא ע"י צירוף. אבל אוכל א' א' מן הסל ופטור. אפי' בדבר שנגמרה מלאכתו ואף בשהתנה. ומי הכריחו לצרף ולהביאן לידי חיוב מעשרות. משו"ה ודאי דכה"ג כל המעשרות משל פועל. וכן מצאתי ג"כ בדברי הה"מ. בפי"א מהל' שכירות בשם הרמב"ן [נ"ל דצ"ל בפ' י"ב מהל' שכירות הל' י'] דפועל חייב לעשר משלו והוא ברור:
+**והכי** נמי מסתברא דמשל פועל הוא. כיון דאינו חייב לעשר אלא ע"י צירוף. אבל אוכל א' א' מן הסל ופטור. אפי' בדבר שנגמרה מלאכתו ואף בשהתנה. ומי הכריחו לצרף ולהביאן לידי חיוב מעשרות. משו"ה ודאי דכה"ג כל המעשרות משל פועל. וכן מצאתי ג"כ בדברי הה"מ. בפי"א מהל' שכירות בשם הרמב"ן [נ"ל דצ"ל בפ' י"ב מהל' שכירות הל' י'] דפועל חייב לעשר משלו והוא ברור:
 
 
 ###### Lechem Shamayim on Mishnah Demai 7:3:4
@@ -19074,7 +18862,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:3:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:3:4)
 
 
-**ולמה**א"כ כאן התנו ב"ד שתהא ת"מ משל בע"ה. ולאו ק"ו הוא דהא התם ודאי טבל וקיי"ל משל פועל כ"ש הכא דבדמאי עסקינן שהוא ספק מעושר. היאך נחייב לבע"ה. וכ"ש דליכא לאוקמי במאכיל פועליו בדרך מתנה. דהא פשיטא דפועל חייב לעשר מה שהוא אוכל בודאי טבל. ובדמאי כה"ג פטור מלעשר. דקיי"ל מאכילין את העניים דמאי [פ' ג' משנה א']:
+**ולמה** א"כ כאן התנו ב"ד שתהא ת"מ משל בע"ה. ולאו ק"ו הוא דהא התם ודאי טבל וקיי"ל משל פועל כ"ש הכא דבדמאי עסקינן שהוא ספק מעושר. היאך נחייב לבע"ה. וכ"ש דליכא לאוקמי במאכיל פועליו בדרך מתנה. דהא פשיטא דפועל חייב לעשר מה שהוא אוכל בודאי טבל. ובדמאי כה"ג פטור מלעשר. דקיי"ל מאכילין את העניים דמאי [פ' ג' משנה א']:
 
 
 ###### Lechem Shamayim on Mishnah Demai 7:3:5
@@ -19082,7 +18870,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:3:5](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:3:5)
 
 
-**ונ"ל**דמיירי במקום שנהגו לזון את הפועלים. ובעושין בתלוש בדבר שנגמרה מלאכתו. ולא שאוכלין מאותו המין כדאיירי במס' מעשרות והתם במתנה עם בע"ה שיאכל מאותו המין ולא ממנהג מדינה דאם צירף חייב לעשר משלו אע"ג דאתני. מאחר שלא התנה כ"א לאכול בתאנים או בזיתים ששכרו לעשות מלאכתו בהם. שאם היה אוכל א' א' בתנאו היה פטור. איהו דאפסיד אנפשיה ורצה ליזוק. משא"כ כאן שמזנותיו על בע"ה. והוא נותן לו הרבה גרוגרות במזונו. שכבר נגמרה מלאכתן ונידושו במגורה. שאפילו אוכל א' א' חייבין בודאי. וכיון שאינו אוכל מן התורה. בע"ה חייב לעשר אכילת הפועל שהוא חייב בה. ואינו רשאי לפרוע חובו בטבל. ופועל אדעתא דהכי נחית שיאכלנו מתוקן. משו"ה בדין הוא דמ"ש נמי משל בע"ה. דבודאי טבל פשיטא דהכי הוא דצריך לתקנו כהלכתו. קודם שיאכילנו לפועל שמזונותיו עליו. אלא משום דבדמאי עסקינן. המע"ה. לכך פטור ממ"ש שהרי הוא אומר שתיקנו. ומ"מ ת"מ שהיא רק א' ממאה רמו עליה ב"ד בכה"ג דמהלכות מדינה אכיל ומצו לחיוביה בהכי. כנ"ל נכון ודוק היטב. ולא ידעתי מדוע המפרשים עזבוה ערומה מבלי ביאור:.
+**ונ"ל** דמיירי במקום שנהגו לזון את הפועלים. ובעושין בתלוש בדבר שנגמרה מלאכתו. ולא שאוכלין מאותו המין כדאיירי במס' מעשרות והתם במתנה עם בע"ה שיאכל מאותו המין ולא ממנהג מדינה דאם צירף חייב לעשר משלו אע"ג דאתני. מאחר שלא התנה כ"א לאכול בתאנים או בזיתים ששכרו לעשות מלאכתו בהם. שאם היה אוכל א' א' בתנאו היה פטור. איהו דאפסיד אנפשיה ורצה ליזוק. משא"כ כאן שמזנותיו על בע"ה. והוא נותן לו הרבה גרוגרות במזונו. שכבר נגמרה מלאכתן ונידושו במגורה. שאפילו אוכל א' א' חייבין בודאי. וכיון שאינו אוכל מן התורה. בע"ה חייב לעשר אכילת הפועל שהוא חייב בה. ואינו רשאי לפרוע חובו בטבל. ופועל אדעתא דהכי נחית שיאכלנו מתוקן. משו"ה בדין הוא דמ"ש נמי משל בע"ה. דבודאי טבל פשיטא דהכי הוא דצריך לתקנו כהלכתו. קודם שיאכילנו לפועל שמזונותיו עליו. אלא משום דבדמאי עסקינן. המע"ה. לכך פטור ממ"ש שהרי הוא אומר שתיקנו. ומ"מ ת"מ שהיא רק א' ממאה רמו עליה ב"ד בכה"ג דמהלכות מדינה אכיל ומצו לחיוביה בהכי. כנ"ל נכון ודוק היטב. ולא ידעתי מדוע המפרשים עזבוה ערומה מבלי ביאור:.
 
 
 
@@ -19093,7 +18881,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:5:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:5:1)
 
 
-**היו לו תאנים.**קמ"ל דאפי' היו לו בביתו. שהי"ל שהות הרבה לתקנו קודם השבת אלא ששכח. לא אמרינן פושע הוא וליקנסיה:
+**היו לו תאנים.** קמ"ל דאפי' היו לו בביתו. שהי"ל שהות הרבה לתקנו קודם השבת אלא ששכח. לא אמרינן פושע הוא וליקנסיה:
 
 
 
@@ -19112,7 +18900,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:7:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:7:2)
 
 
-**ואמנם**מ"ש הרבתי"ט בד"ה חולין מתוקנים והרישא נמי במתוקנים. לא כך אני אומר אלא דרישא נמי דוקא. ר"ל בכל גוונא בין במתוקנים בין שלא במתוקנים כפי' הרמב"ם. דמ"מ לא הפסיד מחמת הטבל אלא אחד ודוק:
+**ואמנם** מ"ש הרבתי"ט בד"ה חולין מתוקנים והרישא נמי במתוקנים. לא כך אני אומר אלא דרישא נמי דוקא. ר"ל בכל גוונא בין במתוקנים בין שלא במתוקנים כפי' הרמב"ם. דמ"מ לא הפסיד מחמת הטבל אלא אחד ודוק:
 
 
 ###### Lechem Shamayim on Mishnah Demai 7:7:3
@@ -19120,549 +18908,7 @@ Version (He): Jerusalem, 1978 (Segments: 156, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:7:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Demai/r/7:7:3)
 
 
-**עיין**ברש"י ריש פ' ראשית הגז (דקל"ה ע"ב) דמייתי תוספתא דטבל וחולין שנתערבו וכו' נוטל מן החולין כפי תרומת מעשר שבטבל. וכתב ע"ז ואיני יודע מהו. וע"פ מה שפירשו כאן במשנתנו הדבר מבואר. שכשנוטל מאה וא' הרי נוטל א' מן החולין כפי ת"מ של טבל. וכן לעולם נוטל לפי חשבון המעורב. כדי שיגיע מהחולין א' ממאה לת"מ של טבל וכמפורש כאן:
-
-
-
----
-
-# Eliyahu Rabbah on Mishnah Oktzin
-
-אליהו רבא על משנה עוקצים
-
-Link: [https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-18th-century commentary on Seder Tahorot (Purity), entitled Eliyahu Rabbah.
-
-Sections: Chapter-Mishnah-Paragraph
-
-Location: Mishnah/Acharonim on Mishnah/Gra/Seder Tahorot
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Vilna, 1901 (Segments: 8, License: unknown)
-
-
-## Chapter 1
-
-
-### Mishnah 1
-
-###### Eliyahu Rabbah on Mishnah Oktzin 1:1:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/1:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/1:1:1)
-
-
-**והעמוד שהוא מכוון כנגד האוכל.** השורש העב שהוא באמצע השרשים הדקין והוא מתעקם והולך. וכשהוא נגד האוכל אפילו יבש מצטרף וכשאינו כנגד האוכל לח אינו מצטרף כדקתני סיפא:
-
-
-###### Eliyahu Rabbah on Mishnah Oktzin 1:1:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/1:1:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/1:1:2)
-
-
-**שורש צנון גדול.** שורש גדול של צנון:
-
-
-
-### Mishnah 6
-
-###### Eliyahu Rabbah on Mishnah Oktzin 1:6:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/1:6:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/1:6:1)
-
-
-**רבי יוסי אומר אף עוקץ דלעת.** מצטרף דחזי נמי לאוכל עם הדלעת כדתניא בתוספתא ר' יוסי אומר עוקץ דלעת טמא מפני שנשלק עמה. ופליג אדרבנן בתרתי דרבנן סברי עד טפח הוי יד ומטמא טפי אפילו יד לא הוי ועד טפח נמי מיטמא ומטמא משום יד אבל אצטרופי לא מצטרף ורבי יוסי סבר אפילו טפי מטפח אצטרופי נמי מצטרף הואיל וחזי למיכל עם הדלעת:
-
-
-
-## Chapter 2
-
-
-### Mishnah 1
-
-###### Eliyahu Rabbah on Mishnah Oktzin 2:1:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/2:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/2:1:1)
-
-
-**כל זמן שהיא לפני התגר טמאה.** דניחא ליה לתגר שיהו אוחזין בכשות כי היכי דלא לטנפי לכשות והוי יד:
-
-
-
-### Mishnah 2
-
-###### Eliyahu Rabbah on Mishnah Oktzin 2:2:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/2:2:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/2:2:1)
-
-
-**כל הגלעינין מיטמאו' ומטמאות ומצטרפות גרסינן.** לפיכך לא גרסינן:
-
-
-###### Eliyahu Rabbah on Mishnah Oktzin 2:2:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/2:2:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/2:2:2)
-
-
-ה"ג וכן הסיאה והאזוב והקורנית ול"ג כגון:
-
-
-
-### Mishnah 3
-
-###### Eliyahu Rabbah on Mishnah Oktzin 2:3:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/2:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/2:3:1)
-
-
-**ונמוק מן האמצע אינו מצטרף.** אפילו השלם שמכאן ומכאן אינו חבור הואיל והנימוק מפסיקן. כדתניא בתוספתא נימוק האמצעי והצדדין קיימין אין הצדדין חבור זה לזה:
-
-
-
-## Chapter 3
-
-
-### Mishnah 7
-
-###### Eliyahu Rabbah on Mishnah Oktzin 3:7:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/3:7:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Oktzin/r/3:7:1)
-
-
-**קור הרי הוא כעץ לכל דבר כו'.** היינו דאמרינן בגמרא דעירובין [דף כח ב] ואע"ג דקלסיה שמואל לרב יהודה הלכתא כוותיה דשמואל משום דסתם מתני' כר' יהודה דאמר קור ה"ה כעץ לכל דבר ואמרינן א"ב ברכה:
-
-
-
----
-
-# Eliyahu Rabbah on Mishnah Yadayim
-
-אליהו רבא על משנה ידים
-
-Link: [https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-18th-century commentary on Seder Tahorot (Purity), entitled Eliyahu Rabbah.
-
-Sections: Chapter-Mishnah-Paragraph
-
-Location: Mishnah/Acharonim on Mishnah/Gra/Seder Tahorot
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Vilna, 1901 (Segments: 20, License: unknown)
-
-
-## Chapter 1
-
-
-### Mishnah 1
-
-###### Eliyahu Rabbah on Mishnah Yadayim 1:1:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:1:1)
-
-
-**מרביעית נותנין לידים לאחד אף לשנים.** אם יש רביעית מים בכלי נותנין אף לשנים ואע"ג דלכל חד בציר ליה מרביעית מ"מ הראשון הואיל ובכלי איכא רביעית מצי שייר ליה מיניה לשני והשני הואיל ואתי משירי טהרה שפיר דמי וכן במחצית לוג כו' אע"ג דליכא רביעית לכל חד:
-
-
-###### Eliyahu Rabbah on Mishnah Yadayim 1:1:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:1:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:1:2)
-
-
-**רבי יוסי אומר כו'.** ר"י פליג אשירי טהרה וקסבר רביעית לכל חד בעינן ובתוספתא תנא דלא פליג ר' יוסי אלא לשתי ידיו אבל לידו אחת מודה דשירי טהרה מהני. דתניא רבי יוסי אומר לשתי ידיו צריך שיטול מרביעית לידו אחת אפילו נטל משירי רביעית כשר. והא דאמרי' בשבת (דף ס"ב ב') המזלזל בנט"י אמר רבא לא אמרן אלא דלא משא ידיה כלל אבל משא ולא משא לית לן בה ופירש"י משא ולא משא שאינו רוחץ ומשפשף יפה אלא מעט מים כגון רביעית מצומצם. ולא מיחוורא מאחר דקא משא כי שיעורא דרבנן ברביעית מאי משא ולא משא הוא אלא משא ולא משא הוא כגון דמשא מרביעית שלמה ושייר מיניה לשני כי הא דתנן הכא נותנין לאחד אף לשני והיינו נושא ולא משא הואיל ולא קיהיב כולה רביעית:
-
-
-###### Eliyahu Rabbah on Mishnah Yadayim 1:1:3
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:1:3](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:1:3)
-
-
-**מוסיפין על השנים.** דתנא רישא מרביעית נותנין לאחד אף לשנים ומחצי לוג שלשה וארבעה ומלוג לחמשה ולי' ולמאה. קתני הכא אם השנים האלו שנטלו משירי רביעית אם לא הגיעו משירי טהרה עד הפרק. יכולין להוסיף מים אחרים. אף שלא באו משירי טהרה ואין בהן רביעית:
-
-
-###### Eliyahu Rabbah on Mishnah Yadayim 1:1:4
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:1:4](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:1:4)
-
-
-**ואין מוסיפין על הראשונים.** אם הראשוני' שנטלו מרביעית ומחצי לוג ומלוג ולא נתן על הידים כל הרביעית ששיירו ממנו לשנים א"ל הגיעו עד הפרק אין מוסיפין עליהן מים אחרים אלא צריכין ליטול שוב מרביעית שלם או משירי טהרה:
-
-
-
-### Mishnah 2
-
-###### Eliyahu Rabbah on Mishnah Yadayim 1:2:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:2:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:2:1)
-
-
-**ואין מצילין מיד כלי חרס.** גרסינן. כלומר להציל מחמת תוך תוכו:
-
-
-
-### Mishnah 3
-
-###### Eliyahu Rabbah on Mishnah Yadayim 1:3:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:3:1)
-
-
-**המים שנפסלו משתית הבהמה.** מחמת מרירות דמחמת טיט אפילו בקרקע פסולין ומחמת סרחון אין נפסלין משתית בהמה ועוף וכן אמרינן בירושלמי. שמעון התימני אומר אם נתכוין גרסינן. דצריך כוונה למלאכה אבל בלא כוונה כשרין:
-
-
-
-### Mishnah 5
-
-###### Eliyahu Rabbah on Mishnah Yadayim 1:5:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:5:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/1:5:1)
-
-
-**רבי יוסי פוסל בשני אלו.** בקוף ובמטה חבית על צדה דלא חשיב להו כח גברא. אבל מודה במניח חבית בין ברכיו דהוי כח גברא. כדתניא בתוספתא ומודה ר"י שמניח חבית בין ברכיו או בין אציליו ונטל שידיו טהורות:
-
-
-
-## Chapter 2
-
-
-### Mishnah 1
-
-###### Eliyahu Rabbah on Mishnah Yadayim 2:1:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/2:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/2:1:1)
-
-
-**נטל לידו אחת משטיפה אחת ידו טהורה.** ור' מאיר מטמא לשני ידיו משטיפה אחת עד שיטול מרביעית הכי גרסינן. כלומר במקום שצריך ליטול רק ידו אחת ונטל מכלי שיש בו רביעית ולא נתן על ידו כל הרביעית אלא שייר הימנו ולא עשה רק שטיפה אחת ידו טהורה ור"מ מטמא אפילו לידו אחת עד שיתן עליו רביעית שלם או שתי שטיפות:
-
-
-###### Eliyahu Rabbah on Mishnah Yadayim 2:1:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/2:1:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/2:1:2)
-
-
-**לשני ידיו משטיפה אחת.** דברי הכל עד שיטול מרביעית כלומר עד שיטול כל הרביעית שלם או אם שייר הימנו יעשה ב' שטיפות. ומשנה ראשונה ששנה מרביעית נותנין אף לשנים בשתי שטיפות. שלשני ידיו צריך או ב' שטיפות או כל הרביעית:
-
-
-
-### Mishnah 3
-
-###### Eliyahu Rabbah on Mishnah Yadayim 2:3:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/2:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/2:3:1)
-
-
-**את הראשונים ואת השניים חוץ לפרק כו'.** שיצאו מן הפרק לחוץ וחזרו ליד טמאין שמים הראשונים נטמאו לפנים מהפרק וכשיצאו חוץ לפרק נשארו בטומאתן והמים השניים שיצאו אח"כ חוץ לפרק אינם מטהרים את הראשונים שהמים השניים אין מטהרין אלא עד הפרק ונטמאו השניים בהראשונים וכשחזרו אח"כ ליד לפנים מהפרק טמאה היד מהן:
-
-
-###### Eliyahu Rabbah on Mishnah Yadayim 2:3:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/2:3:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/2:3:2)
-
-
-**נטל את הראשונים בידו אחת.** כפירוש הרמב"ם:
-
-
-
-## Chapter 3
-
-
-### Mishnah 2
-
-###### Eliyahu Rabbah on Mishnah Yadayim 3:2:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/3:2:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/3:2:1)
-
-
-**אין שני עושה שני.** אבל מודים חכמים שעושה שלישי לפסול את הקדשים והשתא לרבנן אין הפוסל את התרומה מטמא אלא יד אחת ולקדשים. אבל לתרומה אפילו יד אחת אינו מטמא ולר' יהושע דס"ל שני עושה שני מטמא את הידים אפילו הן מאה וכולן שניות לתרומה:
-
-
-###### Eliyahu Rabbah on Mishnah Yadayim 3:2:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/3:2:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/3:2:2)
-
-
-**אין דנין ד"ת מד"ס.** ור"י סבר דנין ד"ת מד"ס וגמר מכתבי הקודש שהשני עושה שני. וד"ס הוא כל שלא נכתב בפירוש בתורה אע"פ שהוא הלכה למשה מסיני. וחכמים דהכא היינו ר"א. ור"א ור"י אזדו לטעמייהו דטהרות (פ"ח) כדפרישנא התם. והיינו דתנן בנזיר (פ"ו ד') אר"ע דנתי לפני ר"א מה אם עצם כשעורה שאינו מטמא אדם באהל הנזיר מגלח על מגעו ועל משאו רביעית דם שמטמא אדם באהל א"ד שיהא הנזיר מגלח על מגעו ועל משאו א"ל מ"ז עקיבא אין דנין כאן מק"ו כשבאתי והרצתי לפני ר' יהושע א"ל יפה אמרת אלא כן אמרו הלכה. ומה בין ר"א לר"י ור"א נמי א"ל אין דנין כאן מק"ו לפי שהיא הלכה אלא ר"א א"ל אין למדין ק"ו מהלכה כלל ואפילו לא הוה הלכה ארביעית דם אלא אעצם כשעורה שהנזיר מגלח עליו אין דנין רביעית דם הימנו שאין דנין ק"ו מהלכה וכדאר"א הכא אין דנין מד"ס ור"י א"ל יפה אמרת דבעלמא דנין ק"ו מהלכה כדאר"י הכא אלא כן אמרו הלכה שבפירוש אמרו הלכה על רביעית דם שאע"פ שמטמא באהל אין הנזיר מגלח עליו:
-
-
-
-### Mishnah 3
-
-###### Eliyahu Rabbah on Mishnah Yadayim 3:3:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/3:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/3:3:1)
-
-
-**רש"א רצועות תפילין אינן מיטמאות כו'.** תניא בתוספתא ר"ש בן יהודה אומר משום ר"ש הנוגע ברצועה טהור עד שיגע בקציצה ר' יוסי אומר משום ר' שמעון הנוגע בקציצה טהור עד שיגע במזוזה. כלומר בפרשיות עצמן:
-
-
-
-### Mishnah 5
-
-###### Eliyahu Rabbah on Mishnah Yadayim 3:5:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/3:5:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/3:5:1)
-
-
-**מפי ע"ב זקנים.** גרסינן:
-
-
-
-## Chapter 4
-
-
-### Mishnah 2
-
-###### Eliyahu Rabbah on Mishnah Yadayim 4:2:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:2:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:2:1)
-
-
-**מפי ע"ב זקנים.** גרסינן:
-
-
-
-### Mishnah 3
-
-###### Eliyahu Rabbah on Mishnah Yadayim 4:3:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:3:1)
-
-
-**אני לא שניתי מסדר השנים.** דכתיב בקרא שנה השלישית וכן הששית מעשר עני אבל בכל שאר השנים מעשר שני:
-
-
-###### Eliyahu Rabbah on Mishnah Yadayim 4:3:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:3:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:3:2)
-
-
-**נעשים מעשר עני.** נעשים משמע שאף אם ספק הוא בידינו נעשים מעשר עני והיינו דא"ל ראב"ע הרי אתה כמהנן כו' שאתה אומר משום ספק נעשים מעשר עני ודילמא קבעו בה חכמים מע"ש ונמצאת מפסיד נפשות שקובע אתה את השמים:
-
-
-
-### Mishnah 4
-
-###### Eliyahu Rabbah on Mishnah Yadayim 4:4:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:4:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:4:1)
-
-
-**א"ל ר"ג כו' לא יבא עמוני ומואבי גם דור עשירי.** הא דמייתי נמי סיפא דקרא גם דור עשירי היינו משום דבעמון ומואב כתיב עד עולם ובממזר לא כתיב עד עולם. משום דעמון ומואב הוא על דבר אשר לא קדמו והוא אותו הדור שהיה בימי משה בלבד להכי כתיב עד עולם שלעולם לא יבואו. אבל ממזר לא חלוק כלל והיינו דמייתי ר"ג כולא קרא למימר דלעולם הן אסורין:
-
-
-###### Eliyahu Rabbah on Mishnah Yadayim 4:4:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:4:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Yadayim/r/4:4:2)
-
-
-סליק מסכת ידים
-
-
-
----
-
-# Eliyahu Rabbah on Mishnah Tevul Yom
-
-אליהו רבא על משנה טבול יום
-
-Link: [https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-18th-century commentary on Seder Tahorot (Purity), entitled Eliyahu Rabbah.
-
-Sections: Chapter-Mishnah-Paragraph
-
-Location: Mishnah/Acharonim on Mishnah/Gra/Seder Tahorot
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Vilna, 1901 (Segments: 18, License: unknown)
-
-
-## Chapter 1
-
-
-### Mishnah 1
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 1:1:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/1:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/1:1:1)
-
-
-**מקרצות כו'.** והא דלא חשיב נמי חלות בהדייהו בחד בבא. משום דחלות במכנס ע"מ להפריש הוא דפליגי ב"ה ואמרו אינו חבור אבל מכנס ע"מ שלא להפריש מודו כדקתני סיפא ובמקרצות וככרות אפילו מכנס ע"מ שלא להפריש קא סברי ב"ה דאינו חבור. תדע דקתני סיפא חלות ע"מ שלא להפריש וכל הנך בבי בגוונא דמודו ב"ה ולא קתני נמי מקרצות וככרות ע"מ שלא להפריש בהדייהו מכלל דמקרצו' וככרות אפי' ע"מ שלא להפריש נמי פליגי בית הלל:
-
-
-
-### Mishnah 5
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 1:5:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/1:5:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/1:5:1)
-
-
-**השעורה כו' בזמן שאינם קלופים.** כו' אם נגע בקליפה אינו חבור ולא נטמאת השעורה והכוסמת וכל הנך. והני דומיא דכולהו פירקא דקמיירי לענין חבור והכי תניא בתוספתא המכנס חלות בין להפרישן בין שלא להפרישן פרשו ואח"כ נשכן נפסלת במנין מוסיף עליהן האורז וגריס של טפוח בזמן שאין קלופין רש"א אף פולין הגמלונין כיוצא בהן טהורין באב הטומאה ואצ"ל בטבול יום דר"מ וחכ"א טהורין בט"י וטמאין בכל הטומאות מוסיף עליהן האורז וגריס של טפוח בזמן שהן קלופין והתבלין והשניניות חבור בט"י ואצ"ל בכל הטומאות משמע דכולא חד טעמא משום חבור:
-
-
-
-## Chapter 2
-
-
-### Mishnah 3
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 2:3:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:1)
-
-
-**המקפה של תרומה כו' שנגע טבול יום במקצתן כו'.** אפילו לא נגע אלא במקצת השום והשמן פסל כל המקפה וכל השום והשמן אפילו מה שבצד השני של המקפה. דשום ושמן בטיל לגבי מקפה של תרומה והוי כאילו כולו תרומה וכולו אחד:
-
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 2:3:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:2)
-
-
-**המקפה של חולין כו'.** לא בטיל המקפה לגבי שום ושמן ולא הוי המקפה כאילו הוא תרומה ואין טבול יום יכול לפוסלה ואפילו נעשית על טהרת תרומה אין ט"י פוסל חולין שנעשו על טהרת תרומה כדתניא בתוספתא חומר בידים מבטבול יום שפוסלות את החולין שנעשו ע"ט תרומה. והלכך אפילו השום ושמן עצמן שהן של תרומה לא פסל אלא מקום מגעו אבל מה שבצד השני של המקפה לא פסל שהמקפה של חולין מפסקת ביניהן:
-
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 2:3:3
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:3](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:3)
-
-
-**מפני שהוא רוצה בפיזורו.** ואפילו הן גוש לא הוי חבור שכל שדוכן ניחא ליה הפזור:
-
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 2:3:4
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:4](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:4)
-
-
-**וכן שאר כל הנדוכין שדכן במשקין גרסינן.** כלומר בהנך שאני לן בין גוש למפוזר כמו בשום:
-
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 2:3:5
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:5](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:3:5)
-
-
-**אבל את שדרכו לדוך במשקין ודכן שלא במשקין והן גוש.** כלומר אע"פ שהן גוש הרי אלו כעגולי דבלה שאינו חבור כהרמב"ם וכדתניא בתוספת' עגולי דבלה שנפלו משקין על מקצתה הרי זה קוצה ממנו עובי שלש אצבעות על רוחב מלא קציעה דר"י וחכמים אומרים אין נוטל אלא מקום המשקה בלבד:
-
-
-
-### Mishnah 4
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 2:4:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:4:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:4:1)
-
-
-**כל מקום שהולך השמן פסל.** ר"א בן יהודה איש ברתותא הוא דאמר מי פירות עושה חבור. דתנן (פ"ג ד') עיסה שהוכשרה במשקה ונילושה במי פירות ר"א בן ברתותא אומר משום ר' יהושע פסל את כולה רע"א משמו לא פסל אלא מקום מגעו:
-
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 2:4:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:4:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:4:2)
-
-
-**חתיכה וכל העולים עמה חבור.** גרסינן ולא גרסינן בדברי ת"ק זה לזה:
-
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 2:4:3
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:4:3](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:4:3)
-
-
-**מעשה קדרה וקטניות.** גרסינן:
-
-
-
-### Mishnah 6
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 2:6:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:6:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:6:1)
-
-
-**חבית ששקעה כו'.** חבית ריקנית שנפלה לתוך בור של יין של תרומה:
-
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 2:6:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:6:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:6:2)
-
-
-**מן השפה ולפנים.** כל היין שנכנס לתוך החבית אם נגע טבול יום במקצתו כל מה שבחבית טמא שהוא חבור:
-
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 2:6:3
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:6:3](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:6:3)
-
-
-**מן השפה ולחוץ.** הוא היין שבבור אינו חבור אלא היין שבחבית ואם נגע טבול יום ביין שבחבית היין שבבור טהור:
-
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 2:6:4
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:6:4](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:6:4)
-
-
-**אפילו ע"ג רום קומה.** ששקעה החבית לקרקע הבור ויין הרבה צף ע"פ החבית ונגע כנגד פיה חבור להיין שבתוך החבית:
-
-
-
-### Mishnah 8
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 2:8:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:8:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/2:8:1)
-
-
-שנקב מבפנים ומבחוץ בין מלמעלן בין מלמטן זה כנגד זה גרסינן:
-
-
-
-## Chapter 3
-
-
-### Mishnah 3
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 3:3:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/3:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/3:3:1)
-
-
-**רבי יוסי אומר חוט וכל שנקלף עמו.** אפילו מן השפה ולפנים אינו חבור אלא כל שנקלף עמו. וכדתניא בתוספתא ר' יוסי אומר אף מן השפה ולפנים כל שנקלף עמו חבור וכל שאין נקלף עמו אין חבור:
-
-
-
-## Chapter 4
-
-
-### Mishnah 2
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 4:2:1
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/4:2:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/4:2:1)
-
-
-**לשה את העיסה.** קמ"ל אפילו לכתחלה מותרת ללוש ולא חיישינן שמא תגע בחלה אחר שתקרא לה שם וכן בעריבה:
-
-
-###### Eliyahu Rabbah on Mishnah Tevul Yom 4:2:2
-
-[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/4:2:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tevul%20Yom/r/4:2:2)
-
-
-סליק מסכת טבול יום
+**עיין** ברש"י ריש פ' ראשית הגז (דקל"ה ע"ב) דמייתי תוספתא דטבל וחולין שנתערבו וכו' נוטל מן החולין כפי תרומת מעשר שבטבל. וכתב ע"ז ואיני יודע מהו. וע"פ מה שפירשו כאן במשנתנו הדבר מבואר. שכשנוטל מאה וא' הרי נוטל א' מן החולין כפי ת"מ של טבל. וכן לעולם נוטל לפי חשבון המעורב. כדי שיגיע מהחולין א' ממאה לת"מ של טבל וכמפורש כאן:
 
 
 
@@ -20744,6 +19990,412 @@ Version (He): Vilna, 1901 (Segments: 50, License: unknown)
 
 
 **ואין לנו כיוצא בו.** שיהא הדם מטמא כבשר ובשיעורו:
+
+
+
+---
+
+# Eliyahu Rabbah on Mishnah Niddah
+
+אליהו רבא על משנה נדה
+
+Link: [https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+18th-century commentary on Seder Tahorot (Purity), entitled Eliyahu Rabbah.
+
+Sections: Chapter-Mishnah-Paragraph
+
+Location: Mishnah/Acharonim on Mishnah/Gra/Seder Tahorot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Vilna, 1901 (Segments: 35, License: unknown)
+
+
+## Chapter 1
+
+
+### Mishnah 1
+
+###### Eliyahu Rabbah on Mishnah Niddah 1:1:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:1:1)
+
+
+**והמשמשת בעדים.** היא הבדיקה שלאחר תשמיש דתנן משמשת בשני עדים אחד לו ואחד לה קתני העד שלה הרי זה כפקידה. והא דקתני עדים קמ"ל אותו העד שלה שבשעת מעשה יש עדים שהוא לאחר תשמיש שיש שני עדים אחד לו ואחד לה הוא דהוי כפקידה אבל העד שלה שאין בשעת מעשה אלא עד אחד כגון בדיקה שלפני תשמיש דתנן הצנועות מתקנות להן שלישי לא הוי כפקידה כדאמר רב יהודה אמר רב עד שלפני תשמיש אינו ממעט כפקידה מתוך שמהומה לביתה אינה בודקת בחורין ובסדקין:
+
+
+
+### Mishnah 2
+
+###### Eliyahu Rabbah on Mishnah Niddah 1:2:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:2:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:2:1)
+
+
+**אינה מונה אלא משעה שראתה.** דסד"א תיהוי מקולקלת ממעת לעת כרואה כתם דתנן הרואה כתם הרי זו מקולקלת (פ"ו י"ג) ה"נ לא ידעה פתח נדתה ואימת קא מתחיל י"א יום שבין נדה לנדה אי מתחיל לאחר ז' ימים ממעת לעת דממעת לעת חזאתה אי מתחיל לאחר ז' ימים מהשתא. קמ"ל אינה מונה אלא משעה שראתה:
+
+
+
+### Mishnah 3
+
+###### Eliyahu Rabbah on Mishnah Niddah 1:3:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:3:1)
+
+
+**אבל הלכה כר"א.** לאו ר' יהושע קאמר לה אלא סתם מתני' היא דקאמרה לה:
+
+
+
+### Mishnah 4
+
+###### Eliyahu Rabbah on Mishnah Niddah 1:4:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:4:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:4:1)
+
+
+**הכי גרסי' מניקה עד שתגמול את בנה נתנה (את) בנה למניקה גמלתו או מת מטמאה מעת לעת דברי רבי מאיר וחכ"א דיה שעתה.** ודברי רבי מאיר אכולהו וקאמר מניקה עד שתגמול את בנה ואפילו מניקה והולכת ארבע וחמש שנים ואם אינה מניקה אלא שנתנה (את) בנה למניקה או גמלתו או מת אפי' בתוך כ"ד חדש מטמאה מעת לעת. קסבר דם נעכר ונעשה חלב. וחכ"א דיה שעתה כל כ"ד חודש בין מניקה ובין שאינה מניקה כל כ"ד חדש דיה שעתה לאחר מכן מטמאה מעת לעת. קסברי יולדת אבריה מתפרקין ואין דמה חוזר עד כ"ד חדש. והכי תניא בתוספתא מניקה שמת לה בנה בתוך כ"ד חדש מטמאה מעת לעת לפיכך אם מניקתו והולכת אפי' ארבע וחמש שנים דיה שעתה דברי רבי מאיר. רבי יוסי ור"ש אומרים דיה שעתה כל כ"ד חודש לפיכך אם מניקתו והולכת אפילו ארבע וחמש שנים אין לה אלא כ"ד חודש. והכי מייתי לה בגמרא:
+
+
+
+### Mishnah 6
+
+###### Eliyahu Rabbah on Mishnah Niddah 1:6:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:6:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/1:6:1)
+
+
+**ואם ראתה הראשונה מאונס.** תניא בתוספתא ואיזהו מאונס פיהקה וראתה קפצה וראתה הכתה בעלה וראתה נשאת משא כבד וראתה זהו אונס:
+
+
+
+## Chapter 2
+
+
+### Mishnah 3
+
+###### Eliyahu Rabbah on Mishnah Niddah 2:3:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/2:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/2:3:1)
+
+
+**איזה אחר זמן כדי שתרד כו'.** כלומר איזה אחר. אחר זמן שאחר זמן אותו יום טמאים מספק ופטורין מקרבן וקאמר איזה אחר אחר זמן שלא תטמא עוד את בועלה כדי שתרד מן המטה ותדיח פניה וזהו אח"כ שנחלקו עליו ר"ע וחכמים. והכי מפרש לה למתני' בגמ' משום דקשיא ליה תוספתא דתניא בכדי שתושיט ידה תחת הכר טמאין מספק ופטורין מקרבן ואם שהתה בכדי שתרד מן המטה ותדיח פניה וכן כששהתה מעל"ע נחלקו ר"ע וחכמים:
+
+
+
+### Mishnah 4
+
+###### Eliyahu Rabbah on Mishnah Niddah 2:4:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/2:4:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/2:4:1)
+
+
+**או תשמש לאור הנר.** מסקינן בגמרא אימא תבדוק לאור הנר:
+
+
+
+### Mishnah 6
+
+###### Eliyahu Rabbah on Mishnah Niddah 2:6:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/2:6:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/2:6:1)
+
+
+**אם אינו מטמא כו' מטמא משום משקה.** כלומר משום מעינות הנדה כמו רוקה ומימי רגליה:
+
+
+###### Eliyahu Rabbah on Mishnah Niddah 2:6:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/2:6:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/2:6:2)
+
+
+**לא כך ולא כך.** לא משום כתם ולא משום מעינותיה:
+
+
+
+## Chapter 3
+
+
+### Mishnah 2
+
+###### Eliyahu Rabbah on Mishnah Niddah 3:2:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/3:2:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/3:2:1)
+
+
+**אדומים.** אכולהו אשערה ואקליפה ואעפר ואיבחושים שהיו אדומים:
+
+
+###### Eliyahu Rabbah on Mishnah Niddah 3:2:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/3:2:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/3:2:2)
+
+
+**כמין דגים וכו' שיש ארבעה מיני שרצים המפורשין בתורה.** שרץ העוף ושרץ המים ושרץ הארץ הן שנים את שפרים ורבים ואת שאינם פרים ורבים כגון תולעים ודומיהם שנבראים מן האדמה. וכולן שנויין במשנה. דגים הן שרץ המים שכל שבמים נקראים דגים. וחגבים הן שרצי העוף שקצים הן שרץ האדמה שפרים ורבים. ורמשים הן אותן שאין פרים ורבים. והכי תניא בת"כ לכל שרץ אין לי אלא אותן שפרים ורבים שאינן פרים ורבים מנין ת"ל הרומש על הארץ:
+
+
+
+## Chapter 4
+
+
+### Mishnah 1
+
+###### Eliyahu Rabbah on Mishnah Niddah 4:1:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/4:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/4:1:1)
+
+
+**מטמאין משכב תחתון כעליון.** אפי' עשר מצעות זו על גבי זו מטמאין המשכב התחתון כעליון ששוכב עליו:
+
+
+###### Eliyahu Rabbah on Mishnah Niddah 4:1:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/4:1:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/4:1:2)
+
+
+**מפני שהן בועלי נדות.** ובנשואים שנו:
+
+
+###### Eliyahu Rabbah on Mishnah Niddah 4:1:3
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/4:1:3](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/4:1:3)
+
+
+**והן יושבות על כל דם ודם.** ולא קתני שהן. דתרתי קתני מפני שהן בועלי נדות משום שיום שפוסקת בו זיבה מונה למנין שבעה דסברי מקצת היום ככולו ואנן שבעה נקיים שלמים בעינן ועוד שהן יושבות על כל דם ודם ומשלימות דם אדום לדם ירוק שאם רואה דם ירוק מתחלת למנות שבעה ימי נדה ואם רואה באותן הימים דם אדום משלימים לדם ירוק ומדם אדום ליכא ז':
+
+
+
+### Mishnah 3
+
+###### Eliyahu Rabbah on Mishnah Niddah 4:3:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/4:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/4:3:1)
+
+
+**ב"ש אומרים כרוקה וכמימיה רגלי'.** דגזור אטו יולדת בזוב והיינו דקתני סיפא ומודים ביולדת בזוב ומאי נפקא לן מיניה אם מודי ב"ש אלא סיפא לגלויי רישא וה"ט דב"ש דאמרו כרוקה וכמימי רגלי' משום גזרה דיולדת בזוב ומטמא לח ואינו מטמא יבש דעבוד רבנן הכירא:
+
+
+
+## Chapter 5
+
+
+### Mishnah 3
+
+###### Eliyahu Rabbah on Mishnah Niddah 5:3:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:3:1)
+
+
+**מטמא בזיבה וכו'.** כאן שנה ג' מיני טומאות טומאת זיבה היוצאת מן הגוף. וטומאת נגעים שעל הגוף וטומאת מת שהיא טומאת מגע:
+
+
+###### Eliyahu Rabbah on Mishnah Niddah 5:3:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:3:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:3:2)
+
+
+**כחתן שלם.** שהחתן דרך להתאבל עליו מאד וקאמר שעל התינוק מתאבלין בכל דיני אבלות כמו שמתאבלין על חתן גמור:
+
+
+
+### Mishnah 4
+
+###### Eliyahu Rabbah on Mishnah Niddah 5:4:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:4:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:4:1)
+
+
+**וחייבין עליה משום אשת איש.** אם בא אחר על היבמה הזו שהיא בת ג' ויום א' והיבם בא עליה חייב משום א"א שקנינו קנין גמור. אבל בן ט' שנים ויום אחד שבא על יבמתו דקתני סיפא קנאה לא קתני חייבין עליה משום א"א שאין קנינו קנין גמור לחייב עליה משום א"א כדקתני סיפא ואינו נותן גט עד שיגדיל:
+
+
+###### Eliyahu Rabbah on Mishnah Niddah 5:4:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:4:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:4:2)
+
+
+**לטמא משכב תחתון כעליון.** שאפי' עשר מצעות זו ע"ג זו מטמא משכב התחתון כהעליון ששוכב עליו:
+
+
+
+### Mishnah 5
+
+###### Eliyahu Rabbah on Mishnah Niddah 5:5:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:5:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:5:1)
+
+
+**ונסקלת על ידו.** וקשיא רישא גבי תינוקת נמי ליתני ובהמה נסקל על ידה. שאם בא עליה בהמה נסקל על ידו. ונראה לי דתנן (סנהדרין דף נ"ד) אם אדם חטא בהמה מה חטאה אלא לפי שבאת לאדם תקלה ע"י לפיכך אמר הכתוב תסקל. ד"א שלא תהא בהמה עוברת בשוק ויאמרו זו היא שנסקל פלוני על ידה. בעי רב המנונא (שם נ"ה) ישראל הבא על הבהמה בשוגג מהו. תקלה וקלון בעינן והכא קלון איכא תקלה ליכא או דלמא קלון אע"פ שאין תקלה. ואמר רב יוסף ת"ש דתנן בקטנה בת ג' שנים ויום אחד ואם בא עליה אחד מכל העריות מומתין ע"י ואפילו בהמה והא הכא דקלון איכא תקלה ליכא וקתני מומתין ומשנינן כיון דמזידה היא תקלה נמי איכא ורחמנא הוא דחס עלה ואמר רבא תש' בן תשע שנים ויום אחד פוסל את הבהמה ונסקלת על ידו והא הכא תקלה ליכא וקתני נסקלת ומשנינן כיון דמזיד הוא תקלה נמי איכא ורחמנא הוא דחס עילויה עליה דידיה חס רחמנא אבהמה לא חס רחמנא. וקשיא לן וכי מאחר דמשנינן בקטנה כיון דמזידה היא תקלה נמי איכא מאי הדר רבא ופשיט לה מקטן בקטן נמי ל"ש. וניחא לן קסבר רבא האי שינויא דקטנה דיחויא בעלמא הוא דאיכא למימר ואם בא עליה אחד מכל עריות דקתני היינו חוץ מבהמה דקטנה לאו מזידה היא כדאמרינן בעלמא פתוי קטנה אונס וא"נ מדעתה עשתה היא כמפותה והוי אונס והיינו דפשיט ליה מקטן דקתני בהדיא ונסקלת על ידו ומשני כיון דמזיד הוא תקלה נמי איכא והשתא איכא למימר מתני' דלא קתני בקטנה ובהמה נסקל על ידה משום דלא פסיקא ליה דאימא הואיל ופתוי קטנה אונס הוא אינו נסקל אבל בקטן ודאי נסקלת דזכר לא אנוס דאין קישוי אלא לדעת:
+
+
+
+### Mishnah 7
+
+###### Eliyahu Rabbah on Mishnah Niddah 5:7:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:7:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:7:1)
+
+
+**פגה בוחל וצמל.** שהאשה כל זמן שהיא בבית אביה נמשלת כתאנה והיינו דכתיב נוצר תאנה יאכל פריה אביה שנוצרה אוכל פירותיה מציאתה ומעשה ידיה ומוכרה. ופירותיה הן כתאנה שנלקטין מעט מעט ואין לקיטתן כאחת כך אביה אוכל פירותיה מעט מעט מה שמוצאת ומה שעושה ומרוחת מעט מעט ומוכר אותה לשנה ונוטל שכר שנה או שנתים וכשהיא בבית בעלה נמשלת כגפן שנאמר אשתך כגפן פוריה וכמו שהגפן אינו אלא לפירות כך אשה אינו אלא לבנים והיינו דתנן נשים בבתוליהן כגפנים. נמצא ד' זמנים באשה. קטנה. נערה. ובוגרת. וכשהיא נשואה נקראת על שם בעלה. אך בתוס' ה"א אשה על שם איש שאם הוא חכם נקראת היא חכמה בעלה עשיר היא נקראת עשירה. חסיד נקראת חסידה. נקב"ה סי'. נער"ה קטנ"ה בוגר"ת ה"א:
+
+
+
+### Mishnah 8
+
+###### Eliyahu Rabbah on Mishnah Niddah 5:8:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:8:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:8:1)
+
+
+**איזהו סימניה.** סימני נערות. דתנן (ר"פ דלקמן) בא סימן התחתון עד שלא בא העליון. מכדי סימן התחתון ודאי סימני נערה דסימן התחתון בבוגרת ליכא אי אמרת בשלמא סימן העליון נמי בנערה היינו דקתני בא התחתון עד שלא בא העליון אלא אי אמרת העליון בבוגרת מאי בא תחתון עד שלא בא העליון פשיטא דסימני נערה מקמי סימני בוגרת קאתי:
+
+
+
+### Mishnah 9
+
+###### Eliyahu Rabbah on Mishnah Niddah 5:9:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:9:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/5:9:1)
+
+
+**בן כ' שנה כו' והוא סריס.** זה הכלל עד בן י"ג שנה ויום אחד אפילו אם הביא שתי שערות אינן אלא שומא והרי הוא קטן לכל דבר ואפי' אם נשארו אותן השערות שהביא לפני י"ג ויום אחד עד לאחר י"ג ויום אחד אינן אלא שומא. בן י"ג שנה ויום אחד אם הביא ב' שערות הרי הוא כגדול לכל דבר לא הביא ב' שערות אע"פ שנראו בו סימני סריס הרי הוא כקטן לכל דבר עד שיהא בן עשרים שנה. בן כ' שנה הביא שתי שערות אם נראו בו כל סימני סריס בידוע שהוא סריס והרי הוא גדול למפרע מי"ג שנה ויום א' ואילך. לא נראה בו כל סימני סריס אע"פ שיש בו מקצת סימני סריס הרי הוא כגדול מכאן ולהבא ועד כ' הוא כקטן. לא הביא ב' שערות אם נראו בו אפילו מקצת סימני סריס בידוע שהוא סריס והרי הוא כגדול למפרע מי"ג שנים ויום אחד לא נראו בו סימני סריס כלל ולא הביא ב' שערות הרי הוא כקטן עד שיעברו רוב שנותיו שהוא ל"ה שנים ויום אחד. ואם הוא בן ל"ה ויום אחד אע"פ שאין בו לא סימני סריס ולא ב' שערות בידוע שהוא סריס:
+
+
+
+## Chapter 7
+
+
+### Mishnah 3
+
+###### Eliyahu Rabbah on Mishnah Niddah 7:3:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:3:1)
+
+
+**מבין ישראל ומבין הכותי'.** כלומר כתמים הנמצאים בעיר שישראלים וכותים דרים בה ואין שם נכרים. ר"מ מטמא חוששין שמא של כותים נדות הן שנחשדו הכותים על כתמיהם וחכמי' מטהרים שלא נחשדו הכותי' על כתמיהם ותולים בדם חיה ובהמה:
+
+
+
+### Mishnah 4
+
+###### Eliyahu Rabbah on Mishnah Niddah 7:4:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:4:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:4:1)
+
+
+**טהורין.** שחזקת בנות ישראל מצניעין כתמיהם שלא יטמא אדם בהן:
+
+
+###### Eliyahu Rabbah on Mishnah Niddah 7:4:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:4:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:4:2)
+
+
+**חוץ מן הנמצאים בחדרים.** שמא הצניעו שם:
+
+
+###### Eliyahu Rabbah on Mishnah Niddah 7:4:3
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:4:3](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:4:3)
+
+
+**ובסביבות בית הטומאות.** שמחזיקין אותו בטומאה ואין הולכין שם טהורין חוששין שמא זרקו לשם:
+
+
+
+### Mishnah 5
+
+###### Eliyahu Rabbah on Mishnah Niddah 7:5:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:5:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/7:5:1)
+
+
+**פרעות.** קוצים וברקנים יוצאים מן הגדר כדפרישית באהלות:
+
+
+
+## Chapter 8
+
+
+### Mishnah 1
+
+###### Eliyahu Rabbah on Mishnah Niddah 8:1:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/8:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/8:1:1)
+
+
+**עקבה.** הוא כף הרגל הנוגע בקרקע כשעומדת. ופעמים שהוא כנגד המקור כשיושבת וכופשת את רגליה תחתיה ויושבת עליהם הוא כנגד המקור:
+
+
+
+## Chapter 9
+
+
+### Mishnah 5
+
+###### Eliyahu Rabbah on Mishnah Niddah 9:5:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/9:5:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/9:5:1)
+
+
+**תחת הפנימית.** כו'. פריך בגמרא מ"ש רישא דלא מפליג ומ"ש סיפא דקמפליג א"ר אמי במשולבות. ופי' רש"י רישא במשולבות שהן תכופות ודבוקות יחד וסיפא בשאינן דבוקות. ואנן לא מסתבר לן לאפלוגי בכה"ג מאחר דשכבי בהדדי מ"ש תכופות ומ"ש אינן תכופות. ותו מ"ש סיפא דקתני נמי בדקו שתים ומצאו טהורות ומ"ש רישא דלא קתני אלא בדקה אחת ומצאה טמאה ולא קתני נמי בדקו שתים ומצאו טמאות הן טמאות והשלישי' טהורה. אלא רבי אמי הכי קאמר סיפא במשולבות שהן שוכבות בבת אחת והיינו דמפליג בין נמצאת תחת הפנימית ובין נמצאת תחת החיצונה ובין תחת האמצעית ורישא בזו אחר זו דומיא דחלוק דבזו אחר זו ואח"כ כשעמדה השלישית נמצא דם במטה כולן טמאות והיינו נמי דלא קתני בדקו שתים ומצאו טמאות הן טמאות והשלישי' טהורה כדא"ר יהודה אמר רב ארישא והוא שבדקה עצמה בשיעור וסת ולא יותר משיעור וסת הילכך בדקה אחת מהן משכחת לה בשיעור וסת כגון שבדק' האחרונה סמוך לעמידתה מן המטה אלא בדקו שתים לא משכחת לה בשיעור וסת אפי' בשתים האחרונות דמתני' באחר שנמצא הדם על המטה עמדו ובדקו והדם הוא נמצא אחר שעמדה השלישית והא מפסקא שכיבה דשלישית ועמידתה בין עמידה דאמצעית לבדיקתה ואיכא טפי משיעור וסת:
+
+
+
+### Mishnah 7
+
+###### Eliyahu Rabbah on Mishnah Niddah 9:7:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/9:7:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/9:7:1)
+
+
+**חלוקת נפש.** שנחלקה מנפשה כלומר מעצמה ולא בידי אדם וכן פירשו הגאונים:
+
+
+
+### Mishnah 11
+
+###### Eliyahu Rabbah on Mishnah Niddah 9:11:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/9:11:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/9:11:1)
+
+
+**נשים בבתוליהן כגפנים.** כללא קא כייל ברישא לפרושי טעמא דב"ה דפרקא דלקמן. דתנן ב"ה אומרים עד שתחיה המכה ולא תלינן לדידהו בימים כי היכי דתלי ב"ש בד' לילות ולא תלינן נמי בשינוי מראה למימר כי אשתנו דמיה למראה אחרת פסקו דם בתולים מינה ואתחיל דם נדה. להכי קא כייל כללא ברישא נשים בבתוליהן כגפנים יש גפן שיינה אדום ויש שיינה שחור כך יש אשה שדם בתוליה שחור ויש שדם בתוליה אדום הלכך שינוי מראה בדמים לאו כלום הוא שדם בתולים עצמן משתנין. ויש שיינה מרובה ויש שיינה מועט כך יש אשה שדם בתוליה מרובה ויש שדם בתוליה מועט הלכך לב"ה ימים לא מעלין ולא מורידין אלא עד שתחי' המכה. ואתא רבי יהודה וקאמר כיון שהנשים משתנין דם בתולים לטהר מנלן שמא אותה האשה אין לה דם בתולים כלל ודם נדה הוא וקמפרק לה משום שכל גפן יש לה יין כך כל אשה יש לה דם בתולים ושאין בה יין הרי זה דורקטי דור קטוע שאין לה לא דם נדה ולא דם בתולים ואם אין לה דם בתולים דם נדה נמי אין לה:
+
+
+
+## Chapter 10
+
+
+### Mishnah 3
+
+###### Eliyahu Rabbah on Mishnah Niddah 10:3:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/10:3:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/10:3:1)
+
+
+**רבי יהושע אומר אין להם אלא יום ראשון ושביעי בלבד.** קסבר מדאורייתא היא בחזקת טהרה אלא רבנן הוא דגזור ולא גזרו אלא אימים שלא בדקו עצמן מידי דהוה אנזיר שהלך לבית הפרס אין עולה לו אותו היום למנין ואין סותר את הקודמין כדתנן בנזיר (פ"ו ג). משום דמדרבנן הוא לא סתר את הקודמין ועולין לו הקודמין למנין ה"נ הואיל ומדרבנן היא אע"ג דימים שבינתים דלא בדקו אין עולין להן מ"מ אינו סותר את הראשון ועולה הוא לו:
+
+
+
+### Mishnah 6
+
+###### Eliyahu Rabbah on Mishnah Niddah 10:6:1
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/10:6:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/10:6:1)
+
+
+**בראשונה כו' מערה מים לפסח.** אבל במים שבכלי אסורה ליגע שהיא טבולת יום ארוך כדכתיב בכל קדש לא תגע ואע"ג דמים חולין הן ואין טבול יום פוסל את החולין חולין שנעשו על טהרת הקדש כקדש דמי לטמא קדש גמור וטבול יום מטמא משקה קדש ה"נ מטמאה את המשקין לטמא את הפסח שהוא קדש כשידיח בהמים את הפסח. ולערות המים היא מותרת ולא חיישינן אימא איכא משקה טופח על הכלי דאין משקה הנפסל בטבול יום מטמאה כלי כדתנן (פרה פרק ח ו) כל הפוסל את התרומה מטמא משקין להיות תחלה חוץ מטבול יום. ומשקה שהיא תחלה מטמא כלי כדאמרינן בכמה דוכתי אבל משקה שנפסל מטבול יום אינו מטמא כלי:
+
+
+###### Eliyahu Rabbah on Mishnah Niddah 10:6:2
+
+[https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/10:6:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Niddah/r/10:6:2)
+
+
+**חזרו לומר הרי הוא כמגע טמא מת לקדשים.** כלומר ואסורה לערות מים לפסח שהיא כמגע טמא מת לקדשים שהוא ראשון וחוששין שמא יש משקה טופח על הכלי והוא שיהא ראשונה עושה את המשקה טופח תחלה ומשקה טופח חוזר ומטמא את הכלי והכלי את המים שבתוכה ומים שבתוכה את הפסח כשידיח בהן. דכל שסופו לקדשים כגון זה שידיח בהמים שבתוך הכלי את הפסח עשאוה כמגע טמא מת. מיהא בכלי דאיכא למיחש למשקה טופח הוא דאינה מערה אבל בכלי נגוב דליכא למיחש למשקה טופח מערה. דאין כלי מקבל טומאה אלא מאב הטומאה או ממשקה שהוא תחלה. וב"ש אומרים אף כטמא מת שהוא אב הטומאה ואפי' בכלי נגוב אינה מערה. ובגמרא הכי גרסינן מערה אין נוגע לא אלמא חולין שנעשו על טהרת הקדש כקדש דמי סיפא חזרו לומר הרי הוא כמגע טמא מת לקדשים לקדשים אין לחולין לא אלמא חולין שנעשו על טהר' הקדש לאו כקדש דמי. ולא גרסינן אימא סיפא. דלאו קושיא היא וסיפא לא קסתיר לה לרישא אלא פרושי הוא דקאזיל וקמפרש רישא וסיפא ותרוייהו חדא היא. והכי קאמר מדקתני מערה מכלל דנוגע לא אלמא חולין שנעשו על טהרת הקדש כקדש דמיא לענין קדש גמור. דמטמאה במגעה המים והמים יטמאו הפסח כשידיח בהן. וסיפא קתני הרי הוא כמגע טמא מת לקדשים לקדשים אין לחולין לא אלמא לאו כקדש דמי אלא היכא דסופן לקדשים כגון הכא שידיח בהן את הפסח אבל היכא דאין סופן לקדשים הן עצמן לאו כקדש דמיין למימני בהו שלישי ורביעי כי היכי דמנינן בקדש וכדתנן בטהרות (פ"ב ח) וחולין שנעשו ע"ג קדש ה"א כחולין וכדפרשינן התם דהוא לענין עצמם בשאין סופן ליגע בקדש. והא דאמרי' בגמרא מתני' אבא שאול היא לאו אשקלא וטריא דלעיל קאי אלא מלתא באפי נפשה היא דמתני' אבא שאול היא ואבא שאול פליג אדר' מאיר וחכמים דפרה (פי"א):
 
 
 

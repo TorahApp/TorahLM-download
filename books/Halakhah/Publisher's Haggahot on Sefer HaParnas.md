@@ -24,7 +24,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/1](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/1)
 
 
-**נאכל.**עי' תשובת מהרי"ל סי' צ"ה:
+**נאכל.** עי' תשובת מהרי"ל סי' צ"ה:
 
 
 
@@ -35,7 +35,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/2](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/2)
 
 
-**כ"פ בספר התרומות סי' כ"ז וז"ל ומיהו אם נתערבה בשאר ביצים אינה בטילה ברוב עיי"ש.**וכמו ליטרא קציעות דהוה דרבנן ואפילו באלף לא בטל ע"ש ועי' יבמות פ' ע"א בתוס' ד"ה מאי ובב"י סי' ק"א ד"ה ומיהו. ובירושלמי תרומות דף ל"ז במה"פ ד"ה דג:
+**כ"פ בספר התרומות סי' כ"ז וז"ל ומיהו אם נתערבה בשאר ביצים אינה בטילה ברוב עיי"ש.** וכמו ליטרא קציעות דהוה דרבנן ואפילו באלף לא בטל ע"ש ועי' יבמות פ' ע"א בתוס' ד"ה מאי ובב"י סי' ק"א ד"ה ומיהו. ובירושלמי תרומות דף ל"ז במה"פ ד"ה דג:
 
 
 
@@ -46,7 +46,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/3](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/3)
 
 
-**דלא כירושלמי תרומות פ' בצל דף ל"ח א'.**שמחלק בין קלופות ובין שאינן קלופות. ועי' בתו"ח כלל ס"ג דין א' ובמנח"י שם אות ג':
+**דלא כירושלמי תרומות פ' בצל דף ל"ח א'.** שמחלק בין קלופות ובין שאינן קלופות. ועי' בתו"ח כלל ס"ג דין א' ובמנח"י שם אות ג':
 
 
 
@@ -57,7 +57,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/4](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/4)
 
 
-**כפי' הערוך**ע"ש בתוס' ד"ה גיעולי:
+**כפי' הערוך** ע"ש בתוס' ד"ה גיעולי:
 
 
 
@@ -68,7 +68,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/5](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/5)
 
 
-**ז"ל**הרשב"א בתוה"ב דף פ"ה ב' ויש לי לדקדק כשנמצא בא' מן המקומות שאין הביצה כולה אסורה מפני מה זורק הדם והלא הביצה מוכח' עליו ומאי שנא מדם דגים שכנסו שמותר ביש בו קשקשים. ונראה לי שבדם בצים החמירו לאסרו כל שהוא בעין הואיל ויש בה דמים אסורין דבר תורה וע"ש בבדק הבית ובמש"ה ובתוס' חולין ס"ד ב' ד"ה והוא ובסמ"ג לאווין קל"ב דף כ"ט א' כתב שהדם מותר אף מדברי סופרים ע"ש ומסיק ויש שאין רוצין לסמוך ע"ז וקולפין מקום הדם אף כשנמצא במקום אחר בביצה עכ"ל:
+**ז"ל** הרשב"א בתוה"ב דף פ"ה ב' ויש לי לדקדק כשנמצא בא' מן המקומות שאין הביצה כולה אסורה מפני מה זורק הדם והלא הביצה מוכח' עליו ומאי שנא מדם דגים שכנסו שמותר ביש בו קשקשים. ונראה לי שבדם בצים החמירו לאסרו כל שהוא בעין הואיל ויש בה דמים אסורין דבר תורה וע"ש בבדק הבית ובמש"ה ובתוס' חולין ס"ד ב' ד"ה והוא ובסמ"ג לאווין קל"ב דף כ"ט א' כתב שהדם מותר אף מדברי סופרים ע"ש ומסיק ויש שאין רוצין לסמוך ע"ז וקולפין מקום הדם אף כשנמצא במקום אחר בביצה עכ"ל:
 
 
 
@@ -79,7 +79,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/6](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/6)
 
 
-**[באותה כף ואסרן]**כן הגי' בספר התרומה סי' ל"ה והאי אם כו' עד ששים כו' ליתא שם
+**[באותה כף ואסרן]** כן הגי' בספר התרומה סי' ל"ה והאי אם כו' עד ששים כו' ליתא שם
 
 
 
@@ -90,7 +90,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/7](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/7)
 
 
-**(והשאר יש מתירין ע"י ס')**וכ"כ בסה"ת סי' ל"ה ויש אוסרים הוא סברת רבינו יצחק ב"ר אשר הלוי שם ועי"ש ובסמ"ג לאווין קל"ב מבואר הטעם:
+**(והשאר יש מתירין ע"י ס')** וכ"כ בסה"ת סי' ל"ה ויש אוסרים הוא סברת רבינו יצחק ב"ר אשר הלוי שם ועי"ש ובסמ"ג לאווין קל"ב מבואר הטעם:
 
 
 
@@ -101,7 +101,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/8](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/8)
 
 
-**זבובים**מהר"ם רוטענבערג סי' קמ"ג ועי' תשובות מהרי"ל סי' פ"ה.
+**זבובים** מהר"ם רוטענבערג סי' קמ"ג ועי' תשובות מהרי"ל סי' פ"ה.
 
 
 
@@ -112,7 +112,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/9](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/9)
 
 
-**(או ביין)**כצ"ל מסה"ת.
+**(או ביין)** כצ"ל מסה"ת.
 
 
 
@@ -123,7 +123,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/10](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/10)
 
 
-**או**(כלי של איסור שניתחב בה) כן הגי' בסה"ת סי' ע"ד.
+**או** (כלי של איסור שניתחב בה) כן הגי' בסה"ת סי' ע"ד.
 
 
 
@@ -134,7 +134,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/11](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/11)
 
 
-**ואם**רוצה להתיר התבשיל בשביל שהי' הקדירה אינה בת יומא.
+**ואם** רוצה להתיר התבשיל בשביל שהי' הקדירה אינה בת יומא.
 
 
 
@@ -145,7 +145,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/12](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/12)
 
 
-**אם**הוחמו הובא בתוס' ע"ז דף ע"ו א ד"ה בת.
+**אם** הוחמו הובא בתוס' ע"ז דף ע"ו א ד"ה בת.
 
 
 
@@ -156,7 +156,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/13](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/13)
 
 
-**שבלוע**בקדירה וכן פסק בסה"ת סי' מ"ח.
+**שבלוע** בקדירה וכן פסק בסה"ת סי' מ"ח.
 
 
 
@@ -167,7 +167,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/14](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/14)
 
 
-**[אין**ס' ונתן]:
+**[אין** ס' ונתן]:
 
 
 
@@ -178,7 +178,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/15](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/15)
 
 
-**גי'**סה"ת לחותכו.
+**גי'** סה"ת לחותכו.
 
 
 
@@ -189,7 +189,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/16](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/16)
 
 
-**כחל.**חולין ק"ט בין כחל כו' שם קי"ז א' יעו"ש ברא"ש סי' כ"ה ־
+**כחל.** חולין ק"ט בין כחל כו' שם קי"ז א' יעו"ש ברא"ש סי' כ"ה ־
 
 
 
@@ -200,7 +200,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/17](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/17)
 
 
-**לשפוך**עי' תשובות מהרי"ל בסי' כ"ו:
+**לשפוך** עי' תשובות מהרי"ל בסי' כ"ו:
 
 
 
@@ -211,7 +211,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/18](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/18)
 
 
-**חטה**מהר"ם רוטענבערג סי' קע"ב:
+**חטה** מהר"ם רוטענבערג סי' קע"ב:
 
 
 
@@ -222,7 +222,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/19](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/19)
 
 
-**דכה"ג**ודאי אמרינן ריחא מלתא הוא.
+**דכה"ג** ודאי אמרינן ריחא מלתא הוא.
 
 
 
@@ -233,7 +233,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/20](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/20)
 
 
-**כגי'**סה"ת וסמ"ג לאוין.
+**כגי'** סה"ת וסמ"ג לאוין.
 
 
 
@@ -244,7 +244,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/21](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/21)
 
 
-**צ"ע**באו"ח סי' ש"א סעיף ל"ג.
+**צ"ע** באו"ח סי' ש"א סעיף ל"ג.
 
 
 
@@ -255,7 +255,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/22](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/22)
 
 
-**מומר**כ"פ ר"ב בספר התרומה סי' קכ"ח ובסמ"ג עשין נו"ן ובמרדכי פ' המגרש סי' ת"נ ועי' בכלבו סי' ע"ו.
+**מומר** כ"פ ר"ב בספר התרומה סי' קכ"ח ובסמ"ג עשין נו"ן ובמרדכי פ' המגרש סי' ת"נ ועי' בכלבו סי' ע"ו.
 
 
 
@@ -266,7 +266,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/23](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/23)
 
 
-**עי'**מהרי"ק שורש כ"ט ענף ד'.
+**עי'** מהרי"ק שורש כ"ט ענף ד'.
 
 
 
@@ -277,7 +277,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/24](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/24)
 
 
-**ירושלמי**פרק המגרש הלכה טי"ת רב ירמיה בשם רב ישראל שעיסו במעשה גוים פסול [פי' ר"ב בסה"ת סי' קכ"ח וז"ל היכא שהישראלים מעשין ומכריחין אותו ליתן את הגט כיון שהדיינים הם גוים הגט פסול אפילו הדק אמת כגון] כאומר אינו זן ומפרנס תני רב חייה ונכרים שעיסו במעשה ישראל כשר בשאומר אינו זן ואיני מפרנס כ"ה ג"י ספר התרומה (והסמ"ג עשין שם) ופי' היכא שהנכרים מכריחין ליתן גט במעשה ישראל כלומר לעשות בדייני ישראל כשר כיון שהדיינים ישראלים והדין אמת באומר איני זן ואיני מפרנס ע"כ ועי' תוס' בתרא דף מ"ח ע"א ד"ה גט ובגיטין דף פ"ח ע"ב ד"ה נכרים חובטין ועי' רש"א ורש"ל בגיטין שם ובשיורי קרבן על הירושלמי שם וכולם לא זכרו דדברי המרדכי הוא ממש לשון ספר התרומה הנ"ל וגירסתו דלא גריס בירושלמי תיבת "אפילו" לא בדרב ולא בדשמואל ושכ"ה גי' הסמ"ג שם וצ"ע בזה.
+**ירושלמי** פרק המגרש הלכה טי"ת רב ירמיה בשם רב ישראל שעיסו במעשה גוים פסול [פי' ר"ב בסה"ת סי' קכ"ח וז"ל היכא שהישראלים מעשין ומכריחין אותו ליתן את הגט כיון שהדיינים הם גוים הגט פסול אפילו הדק אמת כגון] כאומר אינו זן ומפרנס תני רב חייה ונכרים שעיסו במעשה ישראל כשר בשאומר אינו זן ואיני מפרנס כ"ה ג"י ספר התרומה (והסמ"ג עשין שם) ופי' היכא שהנכרים מכריחין ליתן גט במעשה ישראל כלומר לעשות בדייני ישראל כשר כיון שהדיינים ישראלים והדין אמת באומר איני זן ואיני מפרנס ע"כ ועי' תוס' בתרא דף מ"ח ע"א ד"ה גט ובגיטין דף פ"ח ע"ב ד"ה נכרים חובטין ועי' רש"א ורש"ל בגיטין שם ובשיורי קרבן על הירושלמי שם וכולם לא זכרו דדברי המרדכי הוא ממש לשון ספר התרומה הנ"ל וגירסתו דלא גריס בירושלמי תיבת "אפילו" לא בדרב ולא בדשמואל ושכ"ה גי' הסמ"ג שם וצ"ע בזה.
 
 
 
@@ -288,7 +288,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/25](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/25)
 
 
-**עי'**תוס' עירוכין כ"א ב' ד"ה האי ועי' ספר המנהיג סי' קנ"ב ובסה"ת שם.
+**עי'** תוס' עירוכין כ"א ב' ד"ה האי ועי' ספר המנהיג סי' קנ"ב ובסה"ת שם.
 
 
 
@@ -299,7 +299,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/26](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/26)
 
 
-**כן**הוא בירושלמי גיטין פ"ז סוף הלכה א' ועי' בבלי שם דף ע' ב' בתוס' ד"ה כודקין ועי' ב"ש סי' קכ"א סק"ה.
+**כן** הוא בירושלמי גיטין פ"ז סוף הלכה א' ועי' בבלי שם דף ע' ב' בתוס' ד"ה כודקין ועי' ב"ש סי' קכ"א סק"ה.
 
 
 
@@ -310,7 +310,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/27](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/27)
 
 
-**גיטין**דף ע"ב וכגי' האשר"י שם סי' ב' וכן הוא גי' הרי"ף שם.
+**גיטין** דף ע"ב וכגי' האשר"י שם סי' ב' וכן הוא גי' הרי"ף שם.
 
 
 
@@ -321,7 +321,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/28](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/28)
 
 
-**שם**ע"א י"א ועי"ש תוס' ד"ה אלא.
+**שם** ע"א י"א ועי"ש תוס' ד"ה אלא.
 
 
 
@@ -332,7 +332,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/29](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/29)
 
 
-**היינו**דווקא בגוסס המדבר וכמפורש בסמוך להדיא והוא אומר אחריו כו' וכיון שמדבר בטוב ודעתו מיושבת עליו שפיר נותן גט שהרי הוא כחי לכל דבריו כדאיתא במס' שמחות פ"א הל"א הגוסס הרי הוא כחי לכל דבר ובפ"ק דעירוכין דף ו' כ' גוסס גודר ומעריך ועי' סה"ת סי' ק"ל ובסמ"ג עשין נ' באורך ועי' תוס' קדושין דף ע"ח ב' בד"ה לא ועי' ר"ן שבועות פ"ד במשנה כפרו שניהן.
+**היינו** דווקא בגוסס המדבר וכמפורש בסמוך להדיא והוא אומר אחריו כו' וכיון שמדבר בטוב ודעתו מיושבת עליו שפיר נותן גט שהרי הוא כחי לכל דבריו כדאיתא במס' שמחות פ"א הל"א הגוסס הרי הוא כחי לכל דבר ובפ"ק דעירוכין דף ו' כ' גוסס גודר ומעריך ועי' סה"ת סי' ק"ל ובסמ"ג עשין נ' באורך ועי' תוס' קדושין דף ע"ח ב' בד"ה לא ועי' ר"ן שבועות פ"ד במשנה כפרו שניהן.
 
 
 
@@ -343,7 +343,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/30](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/30)
 
 
-**גיטין**ע"ה ב' אתקין שמואל כו' ועי' סה"ת סי' ק"ל.
+**גיטין** ע"ה ב' אתקין שמואל כו' ועי' סה"ת סי' ק"ל.
 
 
 
@@ -354,7 +354,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/31](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/31)
 
 
-**כן**הוא בסה"ת סי' ק"י בסמ"ג עשין שם.
+**כן** הוא בסה"ת סי' ק"י בסמ"ג עשין שם.
 
 
 
@@ -365,7 +365,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/32](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/32)
 
 
-**גיטין**דף ה' סע"ב ועי"ש תוס' ד"ה אפילו.
+**גיטין** דף ה' סע"ב ועי"ש תוס' ד"ה אפילו.
 
 
 
@@ -376,7 +376,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/33](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/33)
 
 
-**שם**דף י"ט ב' ועי' סה"ת סי' קכ"ב.
+**שם** דף י"ט ב' ועי' סה"ת סי' קכ"ב.
 
 
 
@@ -387,7 +387,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/34](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/34)
 
 
-**כ"כ**בסה"ת דף מ"ג ובסמ"ג בסדר הגט שלו.
+**כ"כ** בסה"ת דף מ"ג ובסמ"ג בסדר הגט שלו.
 
 
 
@@ -398,7 +398,7 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/35](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/35)
 
 
-**עי'**תוס' גיטין י"ט ב' ד"ה צריכא בסה"ד.
+**עי'** תוס' גיטין י"ט ב' ד"ה צריכא בסה"ד.
 
 
 
@@ -409,5 +409,5 @@ Version (He): Sefer ha-Parnas, Vilna, 1891 (Segments: 36, License: Public Domain
 [https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/36](https://torahapp.org/share/book/Publisher%27s%20Haggahot%20on%20Sefer%20HaParnas/r/36)
 
 
-**גיטין**דף ע"ז ע"א:
+**גיטין** דף ע"ז ע"א:
 

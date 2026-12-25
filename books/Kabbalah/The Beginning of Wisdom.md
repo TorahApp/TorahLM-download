@@ -288,7 +288,7 @@ footnotes:
 [יד] ספירת מלכות, הוא הנהגה להשגיח בתחתונים, ולגלות מלכותו בעולם שתהי׳ שכינתו יתברך בעולם, (פירוש, שיהי׳ נודע שהוא שוכן בקרבם) ושיקבל מעשי המצות שלהם ותפלתם, ולעשות שיקבלו התחתונים עול מלכותו עליהם כו׳ (עיין בפירוש הגר"א ז"ל על רעיא מהימנא סוף חלק א', מהזוהר במהדורה תנינא ד"ה ויחלום כו'), (וע"ע בספר קנאת ה׳ צבאות חלק א', נתבאר גם כן ענין עשר ספירות ולמה הם עשר, ע"ש).
 
 
-14. *Malchut* is the medium for Divine Providence through which the kingdom of *HaShem-*יהו"ה and His Indwelling Presence – the *Shechinah,*will be realized and accepted by all. This *Sefirah* has a dual function; it is a conduit that accepts man’s good deeds and prayers, and responds by transmitting Divine influence upon them.¹⁹
+14. *Malchut* is the medium for Divine Providence through which the kingdom of *HaShem-*יהו"ה and His Indwelling Presence – the *Shechinah,* will be realized and accepted by all. This *Sefirah* has a dual function; it is a conduit that accepts man’s good deeds and prayers, and responds by transmitting Divine influence upon them.¹⁹
 
 footnotes:
 ¹⁹ Commentary of the GRA on Raaya Mehemna, end of Part One of Zohar, second edition, starting with the word Vayachalom-ויחלם. Also see Sefer Kinat HaShem Tzvaot of the Ramchal, Part One, which explains the reason for ten sefirot.
@@ -478,7 +478,7 @@ footnotes:
 [כז] ובזה מבואר מה שכתבנו למעלה (בשם המשנת חסידים והגר"א ז"ל) שבבחינת הפנימית נחשב כתר ולא דעת, ובבחינת החיצונית לא נחשב כתר רק נחשב דעת במקומו, והכתר נחשב רק בבחינת שורש לבד וכנ"ל. [ולכן נקרא כתר אַיִן לפי שבהתגלות כמעט איננה לפי השגתנו, וכן נקרא רישא דאין כדלקמן]. ונחשב סדר הספירות חכמה, בינה, דעת, חסד כו׳, וכן כתב הגר"א ז"ל בהתחלת ספר ספרא דצניעותא (שהשירותא), פירוש, ההתחלה בגלוי, הוא מחכמה.
 
 
-27. This explains the above statement that *Keter* is counted regarding the inner aspect, but regarding the external aspect, *Daat* is counted instead, and *Keter* is only considered to be the root. *Keter* is therefore called *Ein* – Nothingness and *Raysha D'Ein*- The Primal Nothingness, because we comprehend almost nothing of it. Accordingly, the GR"A³³ states that, “revelation begins with *Chochmah*.” The order of the *Sefirot* would then be: *Chochmah*, *Binah*, *Daat*, *Chesed*, etc.
+27. This explains the above statement that *Keter* is counted regarding the inner aspect, but regarding the external aspect, *Daat* is counted instead, and *Keter* is only considered to be the root. *Keter* is therefore called *Ein* – Nothingness and *Raysha D'Ein* - The Primal Nothingness, because we comprehend almost nothing of it. Accordingly, the GR"A³³ states that, “revelation begins with *Chochmah*.” The order of the *Sefirot* would then be: *Chochmah*, *Binah*, *Daat*, *Chesed*, etc.
 
 footnotes:
 ³³ Commenting on beginning of Sifra D’Tznuta page 1.
@@ -506,10 +506,10 @@ footnotes:
 [כט] העולה מכל הנ"ל, שהעשר ספירות הנ"ל בדרך כלל נחלקו לחמשה מיני הנהגות כוללות, וכל אחד נקרא עוד בשם בפני עצמה. כתר נקרא ארך אנפין, חכמה נקרא אבא, בינה נקראת אימא, הששה ספירות חסד גבורה ת"ת נצח הוד יסוד שהם בכלל הנהגת המשפט כנ"ל נקרא זעיר אנפין, מלכות נקרא נוקבא 'וכמו שנתבאר טעמם (שנקראו בשמות אלו).
 
 
-29. The *Sefirot* can therefore be categorized into five general modes of conduct (*Partzufim*): *Arich Anpin*- Patient, for *Keter*,
+29. The *Sefirot* can therefore be categorized into five general modes of conduct (*Partzufim*): *Arich Anpin* - Patient, for *Keter*,
 *Abba* – Father, for *Chochmah*,
 *Imma* – Mother, for *Binah*,
-*Zeir Anpin*- Short Tempered, for the six *Sefirot Chesed*, *Gevurah*, *Tiferet*, *Netzach*, *Hod*, and *Yesod* (which collectively constitute the System of Justice) and,
+*Zeir Anpin* - Short Tempered, for the six *Sefirot Chesed*, *Gevurah*, *Tiferet*, *Netzach*, *Hod*, and *Yesod* (which collectively constitute the System of Justice) and,
 *Nukvah* – The Female, for *Malchut*.
 
 
@@ -586,7 +586,7 @@ and the Glans (*Ateret Habrit*) – to *Malchut*.
 [לג] ולפעמים נקראו הספירות עצמן גם כן באותן השמות של איברי האדם שמרמזין עליהם בדרך משל. כתר נקרא גלגלתא, חכמה בינה מוחין, חסד זרוע ימין, וכן כולם (עיין בכל ספרי קבלת האמת). והדבר פשוט מאד שהם רק שמות לבד שנקראו ההנהגות בשמות אלו בדרך משל, אבל חלילה להעלות על הדעת ח"ו שיש שם שום תמונה ח"ו, שזה כפירה ח"ו, והוא פשוט מאד. ועיין כל זה בהודעה והאזהרה בהעץ חיים החדשים. [ובספר האילן הגדול הנדפס מחדש, ובספר מקדש מלך, ושערי קדושה להררח"ו ז"ל בסופו עיי"ש, ובהקדמה שניה על תיקוני זוהר בתפלת אליהו הנביא].
 
 
-33. Kabbalah sometimes refers to the *Sefirot* by the names of their corresponding limbs in man. For example, *Keter* is called *Gulgalta –*Skull; *Chochmah* and *Binah* are called *Mochin*- The Brains; *Chesed* is called The Right Arm, etc. Obviously, these names are allegorical. It should not, heaven forbid, enter one’s mind that any image or form exists, for this would certainly be an absolute error, constituting a complete denial of the truth of Torah.³⁶
+33. Kabbalah sometimes refers to the *Sefirot* by the names of their corresponding limbs in man. For example, *Keter* is called *Gulgalta –* Skull; *Chochmah* and *Binah* are called *Mochin* - The Brains; *Chesed* is called The Right Arm, etc. Obviously, these names are allegorical. It should not, heaven forbid, enter one’s mind that any image or form exists, for this would certainly be an absolute error, constituting a complete denial of the truth of Torah.³⁶
 
 footnotes:
 ³⁶ See Sefer Etz Chayim Chaddashim, Sefer HaIlan HaGadol, Sefer Mikdash Melech, and Sefer Shaarei Kedusha of Rabbi Chaim Vital, translated as Gates of Holiness, and the second introduction to Tikkunei Zohar.
@@ -681,7 +681,7 @@ footnotes:
 [לח] ונקראו חלקי ספירות הכתר, בשמות הדברים שמרמזים עליהם, ועל דרך הנ"ל. ולכן, כשנזכר בדרך משל, פה, תדע שהוא מלכות שבכתר, וכן כולם. ובזה תבין מה שתמצא לפעמים נאמר שהעטרה נגד מלכות, ולפעמים נקרא הפה מלכות. ועתה יובן, כי מה שנקרא הפה מלכות הוא נגד מלכות שכתר. וכן בשאר דברים וכנ"ל.
 
 
-38. Kabbalah sometimes refers to the subdivisions of *Keter* by the names of their corresponding parts in the head. For example: *Peh* – Mouth, refers to *Malchut* of *Keter*. This explains why *Malchut* is sometimes called *Peh* – Mouth, and sometimes *Atara -* Glans. The term *Peh*- Mouth, refers to the particular *Sefirah* of *Malchut* of *Keter*, whereas *Atara*- Glans, refers to the general *Sefirah* of *Malchut*. This principle applies to all the general and particular *Sefirot*.
+38. Kabbalah sometimes refers to the subdivisions of *Keter* by the names of their corresponding parts in the head. For example: *Peh* – Mouth, refers to *Malchut* of *Keter*. This explains why *Malchut* is sometimes called *Peh* – Mouth, and sometimes *Atara -* Glans. The term *Peh* - Mouth, refers to the particular *Sefirah* of *Malchut* of *Keter*, whereas *Atara* - Glans, refers to the general *Sefirah* of *Malchut*. This principle applies to all the general and particular *Sefirot*.
 
 
 ###### The Beginning of Wisdom 2:6
@@ -784,7 +784,7 @@ footnotes:
 [מה] ולפי שהעיקר בהנהגה הם החסד והדין (והרחמים הוא הממוזג משניהם) לכן נחשבו לפעמים רק תרין רישין. ובאשר שגם הדין הכונה לטובה, לכן נחשב לפעמים רק אחד, לפי שבכלל הוא הכל לטובה. ובהנהגת הכתר נקרא בזוהר עתיקא קדישא. (ועיין שם בזוהר האזינו באדרא זוטא רפ"ח ע"ב). וחכמה שבכתר הנ"ל – רישא תנינא הנ"ל – נקרא חכמה סתימאה, וגם נקרא מוחא סתימאה (ועיין שם בקל"ח פתחי חכמה ס' צ"ה), גם נקרא בוצינא דקרדנותא (כן כתב הגר"א ז"ל בספר יהל אור התחלת בראשית, ע"ש הטעם), גם נקראו בחינות ראשונות שבכתר: אור קדמון, אור צח, אור מצוחצח.
 
 
-45. They are also called *Ohr Kadmon* – The Primal Light, *Ohr Tzach* – The Brilliant Light, and *Ohr Metzuchtzach* – The Radiant Light. The Zohar⁴⁵ sometimes refers to *Keter* of *Keter* as *Atika Kadisha* – The Transcendent Holy One, and to *Chochmah* of *Keter* as *Chochmah Stima'ah* – The Hidden Chochmah, *Mocha Stima'ah*- The Hidden Brain,⁴⁶ or *Botzinah D'Kardenuta* – The Black Flame.⁴⁷ Because Kindness and Judgment are the more essential conducts (Mercy, being a conditioning of the two) sometimes only they are enumerated. Furthermore, sometimes only one head is enumerated, since Judgment too, is ultimately for good.
+45. They are also called *Ohr Kadmon* – The Primal Light, *Ohr Tzach* – The Brilliant Light, and *Ohr Metzuchtzach* – The Radiant Light. The Zohar⁴⁵ sometimes refers to *Keter* of *Keter* as *Atika Kadisha* – The Transcendent Holy One, and to *Chochmah* of *Keter* as *Chochmah Stima'ah* – The Hidden Chochmah, *Mocha Stima'ah* - The Hidden Brain,⁴⁶ or *Botzinah D'Kardenuta* – The Black Flame.⁴⁷ Because Kindness and Judgment are the more essential conducts (Mercy, being a conditioning of the two) sometimes only they are enumerated. Furthermore, sometimes only one head is enumerated, since Judgment too, is ultimately for good.
 
 footnotes:
 ⁴⁵ See Zohar Haazinu pg. 288b
@@ -973,7 +973,7 @@ footnotes:
 [נח] וכן בפרטים של איברי האדם, ובכל עניני טבעיות שבראו השם יתברך, וכל סדר טבעי בריאותו – כמו עיבור, יניקה, קטנות, וגדלות, וכדומה, וכל הזמנים שמתארך כל דבר בו. כל הנ"ל, מרמזים הכל על ענינים גדולים בעניני ההנהגה. ונקראו גם כן כללי ההנהגה בשמות דברים שמרמזים עליהם. ובכלל כל הנמצא באדם, הכל יש בהם רמז בסתרי ההנהגה ודרכי השם יתברך. (וע"ע לקמן, וספר קל"ח פתחי חכמה סי' ע"א וקכ"ב, ע"ש).
 
 
-58. Furthermore, all man’s organs, natural characteristics and life stages, such as: Embryonic (*Ibur*)*,*Infancy (*Yenika*), Childhood (*Katnut*), and, Adulthood (*Gadlut*), etc. hint at great matters in *HaShem’s-יהו"ה* conduct. These conducts are called by the names of the stages corresponding to them. Generally, everything that is found in man hints at *HaShem’s-*יהו"ה hidden conduct toward Creation. In addition, this principle applies to the passage of time in general.⁵⁸
+58. Furthermore, all man’s organs, natural characteristics and life stages, such as: Embryonic (*Ibur*)*,* Infancy (*Yenika*), Childhood (*Katnut*), and, Adulthood (*Gadlut*), etc. hint at great matters in *HaShem’s-יהו"ה* conduct. These conducts are called by the names of the stages corresponding to them. Generally, everything that is found in man hints at *HaShem’s-*יהו"ה hidden conduct toward Creation. In addition, this principle applies to the passage of time in general.⁵⁸
 
 footnotes:
 ⁵⁸ Klach Pitchei Chochmah, #71 and 122.
@@ -1108,7 +1108,7 @@ footnotes:
 [סה] ובזה יש לתרץ מה שנמצא בעץ חיים, ששם אהי"ה מורה על דין יותר משם הוי"ה. וקשה, הא שם אהי"ה הוא על הנהגת הכתר שהוא יותר רחמים מתפארת, ושם הוי"ה הוא בתפארת כנ"ל. ולהנ"ל ניחא, ששם אהי"ה מורה שיהי׳ לעתיד ולא עכשיו. ולכן על זמן של עכשיו מורה דין, ובזמן העתיד אז יהי׳ הנהגת הכתר בהתגלות, שהוא רחמים גמורים. משא"כ הוי"ה, מורה גם עכשיו רחמים.
 
 
-65. *Eheyeh-*אהי״ה represents *Keter* and *Arich Anpin,*which is great and unqualified mercy, whereas *HaShem-*יהו"ה represents *Tiferet* and *Zeir Anpin*, which is the system of justice and qualified mercy. However, Etz Chayim states that *Eheyeh-*אהי״ה is more severe than the name *HaShem-*יהו"ה. That is, since *Eheyeh-*אהי״ה is presently withheld and will only be revealed in the coming world, the world as it is today, receives greater mercy from the name *HaShem-*יהו"ה than from *Eheyeh-*אהי״ה, which is almost entirely concealed. Its very concealment is its severity.
+65. *Eheyeh-*אהי״ה represents *Keter* and *Arich Anpin,* which is great and unqualified mercy, whereas *HaShem-*יהו"ה represents *Tiferet* and *Zeir Anpin*, which is the system of justice and qualified mercy. However, Etz Chayim states that *Eheyeh-*אהי״ה is more severe than the name *HaShem-*יהו"ה. That is, since *Eheyeh-*אהי״ה is presently withheld and will only be revealed in the coming world, the world as it is today, receives greater mercy from the name *HaShem-*יהו"ה than from *Eheyeh-*אהי״ה, which is almost entirely concealed. Its very concealment is its severity.
 
 
 ###### The Beginning of Wisdom 3:7
@@ -1212,7 +1212,7 @@ footnotes:
 [ע] והנה הארבעה מילואי שם הוי"ה הנ"ל: ע"ב, ס"ג, מ"ה, ב"ן, הם גם כן נגד הספירות כדרך ארבעה אותיות של שם הוי"ה הנ"ל. מילוי ע"ב כנגד חכמה, מילוי ס"ג נגד בינה, מילוי מ"ה נגד ששה ספירות חג"ת נה"י, מילוי ב"ן נגד מלכות.
 
 
-70. The expansions of *HaShem-*יהו"ה, (*Av-*ע״ב-72, *Sag*-ס״ג-63, *Mah-*מ״ה-45, and *Ban*-ב״ן-52) correspond to the five Statures (*Partzufim)*⁸³**which are represented by the name *HaShem-*יהו"ה;
+70. The expansions of *HaShem-*יהו"ה, (*Av-*ע״ב-72, *Sag*-ס״ג-63, *Mah-*מ״ה-45, and *Ban*-ב״ן-52) correspond to the five Statures (*Partzufim)*⁸³ which are represented by the name *HaShem-*יהו"ה;
 *Av-*ע״ב-72 corresponds to *Keter* and *Chochmah*, represented by the tip and body of the Yod-י.
 *Sag-*ס״ג-63 corresponds to *Binah*, represented by the first Hey-ה.
 *Mah*-מ״ה-45 corresponds to the six *Sefirot* of *Zeir Anpin* represented by the Vav-ו.
@@ -2042,7 +2042,7 @@ footnotes:
 
 114. For example, *Chesed* of *Arich Anpin* (*Keter*) which is great mercy, is enclothed within *Abba* (*Chochmah*), *Gevurah* of *Arich Anpin* is enclothed in *Imma* (*Binah*), and *Tiferet*, *Netzach*, *Hod*, and *Yesod* of *Arich Anpin* are enclothed in *Zeir Anpin* etc. as follows;
 
-***Arich Anpin*** **Enclothing** ***Partzuf*** *Chessed* *Chochmah* *Abba* *Gevurah* *Binah* *Imma* *Tiferet, Netzach, Hod, Yesod* *Six Sefirot*of *Zeir Anpin* *Zeir Anpin* *Malchut* *Malchut* *Nukvah*
+***Arich Anpin* Enclothing *Partzuf*** *Chessed Chochmah Abba Gevurah Binah Imma Tiferet, Netzach, Hod, Yesod Six Sefirot* of *Zeir Anpin Zeir Anpin Malchut Malchut Nukvah*
 
 The upper three *Sefirot* of *Arich Anpin*, are absolutely concealed and beyond grasp and as such, cannot be enclothed in the lesser *Sefirot*.
 
@@ -2182,7 +2182,7 @@ footnotes:
 [קכא] ואחר כך שיתף עם ההנהגה מדת הרחמים. היינו, שיצא אחר כך הנהגה של שם מ"ה – היינו מדת הרחמים, ונשתתף ונתחבר עם הנהגת הב"ן – הדין הנ"ל, ונעשה על ידי זה תיקונים בהנהגה שאפשר להתקיים, ושיסובב הנהגה באופן שיגיע לתכלית טוב. ונקרא זאת עולם התיקון. (ונתבאר עולם התיקון בקל"ח פתחי חכמה מסימן ס"א והלאה ע"ש).
 
 
-121. After the shattering of these vessels, the aspect of Mercy-*Rachamim*, which is the conduct of *Mah*-מ״ה-45, was introduced and superimposed upon that of *Ban-*ב״ן-52, in order to soften its severity and to lead to the eventual rectification and complete goodness, which is *HaShem’s-*יהו"ה ultimate intent in Creation. This process is called the world of *Tikkun –*Repair (עולם התיקון).¹⁶¹
+121. After the shattering of these vessels, the aspect of Mercy-*Rachamim*, which is the conduct of *Mah*-מ״ה-45, was introduced and superimposed upon that of *Ban-*ב״ן-52, in order to soften its severity and to lead to the eventual rectification and complete goodness, which is *HaShem’s-*יהו"ה ultimate intent in Creation. This process is called the world of *Tikkun –* Repair (עולם התיקון).¹⁶¹
 
 footnotes:
 ¹⁶¹ Klach Pitchei Chochmah, Petach 61.
@@ -2210,7 +2210,7 @@ footnotes:
 [קכג] וכן בהנהגת הששה ספירות שנקרא הנהגת הזעיר אנפין, שהוא הנהגת המשפט, גם על זה נאמר: "אל תבוא במשפט את עבדך". אך לפעמים, אם יש זכות לתחתונים, משתתף עם הנהגת הז"א הנהגת הג' ראשונות, שהם רחמים, כמו שכתבנו למעלה, ואז טוב וברכה לעולם. וזה נקרא שמתלבש הנהגת הג' הראשונות בהנהגת הז"א, ונקרא גם כן שיתוף הנ"ל.
 
 
-123. The principle of rectification also applies to the six *Sefirot* of *Zeir Anpin.*Through the merit of mankind, the three upper, intellectual *Sefirot* (*Keter*, *Chochmah*, and *Binah*) – Great Mercies, are invested within *Zeir Anpin*, thus affecting its maturation, resulting in goodness and blessing to the world. This is alluded to in the verse,¹⁶³ “Do not come in judgment with your servant.” (*Mishpat*-Justice refers *Zeir Anpin*).¹⁶⁴ This concept is also called *Shituf-*Joining. *Keter*, *Chochmah*, and *Binah* join with *Zeir Anpin*.
+123. The principle of rectification also applies to the six *Sefirot* of *Zeir Anpin.* Through the merit of mankind, the three upper, intellectual *Sefirot* (*Keter*, *Chochmah*, and *Binah*) – Great Mercies, are invested within *Zeir Anpin*, thus affecting its maturation, resulting in goodness and blessing to the world. This is alluded to in the verse,¹⁶³ “Do not come in judgment with your servant.” (*Mishpat*-Justice refers *Zeir Anpin*).¹⁶⁴ This concept is also called *Shituf-*Joining. *Keter*, *Chochmah*, and *Binah* join with *Zeir Anpin*.
 
 footnotes:
 ¹⁶³ Psalms 143:2.
@@ -2225,7 +2225,7 @@ footnotes:
 [קכד] והנה בהשתתפות הבינה בהנהגת הז"א, לא כולה משתתפת. רק חלק עשירית ממנה, שהוא בחינת מלכות דבינה. ולכן נקראת מלכות דבינה בשם בפני עצמה – שנקראת תבונה. וגם זאת התבונה מתחלקת לעשר ספירות גם כן.
 
 
-124. However, when *Binah* is joined with *Zeir Anpin*, only *Malchut* of *Binah*, its tenth part, does so. It therefore receives a distinct designation as a separate Stature-*Partzuf* containing ten sefirot, and is called*Tevunah*(תבונה).
+124. However, when *Binah* is joined with *Zeir Anpin*, only *Malchut* of *Binah*, its tenth part, does so. It therefore receives a distinct designation as a separate Stature-*Partzuf* containing ten sefirot, and is called *Tevunah* (תבונה).
 
 
 ###### The Beginning of Wisdom 6:7
@@ -2304,7 +2304,7 @@ footnotes:
 [קל] וכשיש עוד זכות, אז גם מחכמה בא השיתוף להנהגת הז"א, הכל כנ"ל אצל בינה, ומלכות דחכמה משתתפת בו, על דרך שכתבנו בתבונה. ונקרא מלכות דחכמה גם כן שם בפני עצמו, ישראל סבא. ובמדרגה טובה משתתף כל המלכות דחכמה, היינו כל הישראל סבא על דרך שלשה בחינות הנ"ל – פנימי, ושני מקיפין כנ"ל, שהם שלשה בחינות צל"מ כנ"ל. וכשלא זוכין ובא במדרגה נמוכה, בא השיתוף רק מלכות דישראל סבא הנ"ל, ונקרא ישראל סבא שני. והכל על דרך שכתבנו בתבונה שניה של בינה – גם כן בשלשה בחינות הנ"ל וכנ"ל. ופשוט ששיתוף החכמה הוא יותר במעלה מבינה כנ"ל, ונצרך לזכות יותר.
 
 
-130. If mankind achieves greater merit, then a Joining-*Shituf*is affected between the level of *Malchut* of *Chochmah*, and *Zeir Anpin*. This too becomes a distinct *Partzuf* called *Yisrael Saba* (ישראל סבא), and similar to *Tevunah*, joins in an aspect of *Tzelem-*צלם*,*that is, one inner light and two encompassing ones. But when mankind is not so meritorious, only the *Malchut* of *Yisroel Saba*influences *Zeir Anpin*. This is called the Second *Yisroel Saba* (ישראל סבא שני),¹⁷² and also influences *Zeir Anpin* through the three aspects of *Tzelem-*צלם. Certainly, the influence of *Chochmah* is higher than that of *Binah* and requires greater merit.
+130. If mankind achieves greater merit, then a Joining-*Shituf* is affected between the level of *Malchut* of *Chochmah*, and *Zeir Anpin*. This too becomes a distinct *Partzuf* called *Yisrael Saba* (ישראל סבא), and similar to *Tevunah*, joins in an aspect of *Tzelem-*צלם*,* that is, one inner light and two encompassing ones. But when mankind is not so meritorious, only the *Malchut* of *Yisroel Saba* influences *Zeir Anpin*. This is called the Second *Yisroel Saba* (ישראל סבא שני),¹⁷² and also influences *Zeir Anpin* through the three aspects of *Tzelem-*צלם. Certainly, the influence of *Chochmah* is higher than that of *Binah* and requires greater merit.
 
 footnotes:
 ¹⁷² Malchut of Malchut of Chochmah.
@@ -2439,7 +2439,7 @@ footnotes:
 3. The Gaseous Membrane-*Krooma D'Avirah*
 4. The White Hair of the Head-*Amar Nakki*
 5. The Primal Desire or Will-*Ra'ava D'Ra'avin* (which is revealed in prayer) and is also called "The Forehead of Will"-*Metzach Ratzon*
-6. Conscious Supervision-*Ashgacha P'Kicha-*Also called- The Eye-*Aiyna*
+6. Conscious Supervision-*Ashgacha P'Kicha-* Also called- The Eye-*Aiyna*
 7. The Two Nostrils-*Trayn Nukvin D'Pardashka*- Also called- The Nose-*Chutmah.*¹⁸⁸
 All these terms indicate types of influences¹⁸⁹ from *Keter* of *Keter* and, as such, are exceedingly hidden. They are collectively called The Seven of The Skull-*Shiva D'Gulgalta*.
 
@@ -2490,9 +2490,9 @@ footnotes:
 1. *Mi E-l Kamocha* – Who is a God like You
 2. *Nos'eh Avon* – Who pardons iniquity
 3. *V'Over Al Peshah* – and forgives transgression
-4. *L'She'erit Nachalato*- for the remnant of His Heritage
+4. *L'She'erit Nachalato* - for the remnant of His Heritage
 5. *Lo Hechezik La'ad Apo* – He does not maintain His wrath forever
-6. *Ki Chafetz Chesed Hu*- for He desires to do Kindness
+6. *Ki Chafetz Chesed Hu* - for He desires to do Kindness
 7. *Yashuv Yerachamenu* – He will again show us mercy
 8. *Yichbosh Avonoteinu* – He will suppress our iniquities
 9. *Vetashlich BiMtzulot Yam Kol Chatotam* – and You will cast all their sins into the depths of the sea
@@ -2513,7 +2513,7 @@ footnotes:
 [קמב] תיקון נוצר חסד הנ"ל נקרא מזל עליון, ותיקון ונקה נקרא מזל תחתון (והם היותר עקרים בהי"ג מדות הנ"ל). ונקראו מזל, לפי שהם הנהגות לטובה, גם בלא זכות לפעמים, וכמו שכתוב: "וחנותי את אשר (אני) אחון" – אף על פי שאינו הגון. ונקרא מזל, שיורד למטה גם אם לא בא זכות מלמטה. ועל בחינה זו אמרו: בני, חיי ומזוני, לאו בזכותא תליא מלתא, אלא במזלא תליא מלתא. המזלא הוא ההנהגה הזאת, שהוא לפעמים גם בלא זכות, ולא נודע זאת לנו. (עיין זוהר נשא קל"ד א', ופקודי רנ"ד ע"ב).
 
 
-142. *Notzer Chesed* is called the “Upper *Mazal*” and *V'Nakeh* is called the “Lower *Mazal*” and, as such, they sometimes influence jointly. These two are the most essential of the thirteen attributes. They are called *Mazal*-מזל in that they are good influences that flow down-*Nozel-*נוזל from *HaShem-*יהו"ה, blessed is He,**and are non-reactive to human deed,¹⁹⁵ as written,¹⁹⁶ “I will be gracious to whomever I will be gracious.” The word *Mazal*-מזל is of the same root as *Nozel*-נוזל, which means to flow down. Concerning this the sages stated “Procreation, Health, and Livelihood are not determined by merit, but rather by *Mazal*.”¹⁹⁷
+142. *Notzer Chesed* is called the “Upper *Mazal*” and *V'Nakeh* is called the “Lower *Mazal*” and, as such, they sometimes influence jointly. These two are the most essential of the thirteen attributes. They are called *Mazal*-מזל in that they are good influences that flow down-*Nozel-*נוזל from *HaShem-*יהו"ה, blessed is He, and are non-reactive to human deed,¹⁹⁵ as written,¹⁹⁶ “I will be gracious to whomever I will be gracious.” The word *Mazal*-מזל is of the same root as *Nozel*-נוזל, which means to flow down. Concerning this the sages stated “Procreation, Health, and Livelihood are not determined by merit, but rather by *Mazal*.”¹⁹⁷
 
 footnotes:
 ¹⁹⁵ See Talmud Bavli, Brachot 7a.
@@ -2563,7 +2563,7 @@ footnotes:
 [קמה] ענין לאה ורחל שנאמר בבחינת מלכות, כתב הגר"א ז"ל בליקוטיו שבסוף ספר ספרא דצניעותא: לפי שיש שני בחינות במלכותו יתברך, הא' מצד שאנו ממליכין אותו, שזהו תכלית כל העבודה [פירוש, שאנו מקבלים עול מלכותו, אפילו שאינו עושה לנו נסים, וכמו שאמרו חז"ל (ראש השנה טז, א): אמרו לפני מלכיות כדי שתמליכוני עליכם, ופירוש מלוכה, היינו שמקבלים עבודתו ברצון טוב, כמו שכתב הגר"א ז"ל במשלי], וזאת נקראת רחל. אבל בחינה השניה, כשנתגלה מלכותו בעולם מצד אותות, כמו במצרים ולעתיד לבוא, והוא גאותו של הקב"ה, והוא נקרא גם כן ענו כידוע, וכמו שאמרו: כל מקום שאתה מוצא גדולתו וכו'. וכן בז"א ב' בחינות, מציאותו יתברך שאנו דבוקים בו, ומודים במציאותו, זהו יעקב [פירוש, שמתנהג הנהגת שכר ועונש, באופן שאינו ניכר ההנהגה כל כך שהוא מהשם יתברך, רק אנו יודעין ומאמינים בזה שהוא ממנו]. והבחינה השנית מצד הגלותו כנ"ל, עכ"ל הגר"א ז"ל שם. ובחינה שניה נקרא ישראל. והעיקר היא הנהגה מצד הגלותו כנ"ל. אבל בבחינת מלכות, יותר עיקר הנהגה שנקרא רחל. וכן כתב הגר"א ז"ל שם עיין שם באורך (ועיין ביאורי הגר"א על רעיא מהימנא שבסוף ח"א מהזוהר ויחלום כו' ע"ש).
 
 
-145. The GR"A explains²⁰¹ that the reason for these two aspects of Rachel and Leah in *Malchut* is because there are two aspects of *HaShem’s-*יהו"ה kingdom. One aspect is our acceptance of the yoke of His kingdom willingly²⁰² and faithfully without the force of miracles, as stated,²⁰³ “Say *Malchuyot*(the verses of *HaShem’s-*יהו"ה Kingship) before me, so that you coronate Me as your King.” This is the ultimate goal of our service of *HaShem-*יהו"ה and is called Rachel. The second aspect is the revelation of His kingdom by force of miracles, as in the exodus from Egypt, and as will come about in the coming future. This aspect displays *HaShem’s-*יהו"ה splendor. He nonetheless is called, “Humble” for,²⁰⁴ “Wherever His greatness is, so is His humility.” This aspect is called Leah.
+145. The GR"A explains²⁰¹ that the reason for these two aspects of Rachel and Leah in *Malchut* is because there are two aspects of *HaShem’s-*יהו"ה kingdom. One aspect is our acceptance of the yoke of His kingdom willingly²⁰² and faithfully without the force of miracles, as stated,²⁰³ “Say *Malchuyot* (the verses of *HaShem’s-*יהו"ה Kingship) before me, so that you coronate Me as your King.” This is the ultimate goal of our service of *HaShem-*יהו"ה and is called Rachel. The second aspect is the revelation of His kingdom by force of miracles, as in the exodus from Egypt, and as will come about in the coming future. This aspect displays *HaShem’s-*יהו"ה splendor. He nonetheless is called, “Humble” for,²⁰⁴ “Wherever His greatness is, so is His humility.” This aspect is called Leah.
 There are also two aspects of *Zeir Anpin*. Our adherence and acknowledgment of *HaShem’s-*יהו"ה existence on the basis of faith, is called *Yaakov*, that is, though it is not readily apparent, we recognize and believe that *HaShem-*יהו"ה is the source of all reward and punishment.
 The second aspect represents the revelation of *HaShem-*יהו"ה as the source of everything, and is called *Yisrael*. The essential quality in *Zeir Anpin* is that of *Yisrael* – revelation, while the essential aspect in *Malchut* is that of *Rachel* – acceptance.²⁰⁵
 
@@ -2670,10 +2670,10 @@ footnotes:
 
 
 152. There are four spiritual Worlds;
-Emanation – *Atzilut*– אצילות
-Creation – *Briyah –*בריאה
-Formation – *Yetzirah –*יצירה
-Action – *Asiyah –*עשיה.
+Emanation – *Atzilut* – אצילות
+Creation – *Briyah –* בריאה
+Formation – *Yetzirah –* יצירה
+Action – *Asiyah –* עשיה.
 The first and highest of the created worlds is *Briyah*, since *Atzilut*, being an emanation of Godliness is an extension of Him, in a sense, like the light of a luminary relative to its source in the luminary. The world of *Briyah* is feminine relative to *Atzilut*.²¹² Before the sin of Adam, the two were in a state of *Zivug*, which is the union of the male and female aspects, in which the one gives and the other receives. Adam’s sin resulted in their separation. This is the meaning of the statement in Zohar that the *Matronita* separated from her husband.
 
 152b. *Briyah* is called *Matronita* – Mother, since it is the highest and first of the created worlds that issue from her. Similarly, the Torah often compares the relationship of *HaShem-*יהו"ה and the Jewish people to that of man and wife.²¹³
@@ -2719,9 +2719,9 @@ footnotes:
 [קנה] וכתבנו למעלה שהמלכות לפעמים במצב לא טוב, ששכינתו מסתלקת מתחתונים, ואז נקרא שהיא רק כנקודה אחת. ולפעמים, כשמלכותו מתגלה בכל התרי"ג חלקי הבריאה, אז נאמר שהיא פרצוף שלם לכל תרי"ג, וכמו שכתבנו לעיל (פרק ב סעיף י"ח וכו'). לכן יש באדם גם כן בזה רמזי עטרת הברית, הוא רמז למלכות כשהיא במדרגה הקטנה וכנ"ל, וכמו שכתבנו לעיל (פרק א סימן ל"ב ע"ש). וגם היה רמז בבריאת אדם הראשון, שהיתה אשה דבוקה מאחוריו – הוא רמז על הנהגת המלכות כשמתפשטת לכל חלקי הבריאה, ונקראת פרצוף כנ"ל. וכן בענין מה שהיה באדם הראשון, שמתחלה היתה עמו מאחוריו, ואחר כך ננסרה ממנו להיות בפני עצמה, ובאה אחר כך אליו פנים בפנים כו' – יש בזה רמזים הרבה בסתרי ההנהגה. גם יש בזה רמז להמטרוניתא הנ"ל, שהוא עולם הבריאה הנ"ל. וכן באשתו של אדם הראשון יש רמז למטרוניתא הנ"ל, שהוא עולם הנפרדים וכנ"ל )ועיין בכללי חכמת האמת להרמ"ח לוצאטו ז"ל, שנדפס סוף ספר מלחמת משה, ד"ה ענין אחור באחור ופנים בפנים והנסירה כו', ועיין קל"ח פתחי חכמה סימן קל"ה ע"ש).
 
 
-155. When, as a result of man's deeds, *Malchut* is in a diminished state and the Indwelling Presence of *HaShem-*יהו"ה (*Shechinah*) is concealed from mankind, it is similar to a solitary point. Conversely, when the Indwelling Presence of *HaShem-*יהו"ה (*Shechinah*) is revealed throughout the 613 components of Creation, *Malchut* is considered to be a complete *Partzuf*– Stature, comprised of 613 parts.²¹⁶ There are several aspects in man that correlate to the various states of *Malchut*. The Glans alludes to *Malchut* in its diminished state.²¹⁷
+155. When, as a result of man's deeds, *Malchut* is in a diminished state and the Indwelling Presence of *HaShem-*יהו"ה (*Shechinah*) is concealed from mankind, it is similar to a solitary point. Conversely, when the Indwelling Presence of *HaShem-*יהו"ה (*Shechinah*) is revealed throughout the 613 components of Creation, *Malchut* is considered to be a complete *Partzuf* – Stature, comprised of 613 parts.²¹⁶ There are several aspects in man that correlate to the various states of *Malchut*. The Glans alludes to *Malchut* in its diminished state.²¹⁷
 
-155b. The state in which Adam and Eve were originally attached to each other back-to-back, alludes to *Malchut* in a fuller state affecting the entire creation as a *Partzuf* – Stature. Their separation and relating face to face, as well as their previous state of attachment, parallel the union and separation of the world of *Briah* – *Matronita*, which is the world of separation – *Olam HaPirud,*with that of *Atzilut*. Furthermore, there are many profound concepts that are alluded to in these matters.²¹⁸
+155b. The state in which Adam and Eve were originally attached to each other back-to-back, alludes to *Malchut* in a fuller state affecting the entire creation as a *Partzuf* – Stature. Their separation and relating face to face, as well as their previous state of attachment, parallel the union and separation of the world of *Briah* – *Matronita*, which is the world of separation – *Olam HaPirud,* with that of *Atzilut*. Furthermore, there are many profound concepts that are alluded to in these matters.²¹⁸
 
 footnotes:
 ²¹⁶ See Ch. 2:52
@@ -2760,7 +2760,7 @@ footnotes:
 [קנז] והנהגת הנצחיות שאחר אלף העשירי, אין לנו שום השגה בהם, והיא תכלית הכל. ונקרא להנהגת הנצחיות ההיא שם בפני עצמו, בשם אדם קדמון. לפי שההנהגה כוללת על כל תרי"ג חלקי הבריאה, לכן נקרא אדם. ונקרא קדמון, לפי שהיא ראשונה במעלה, וראשונה ועיקר – כי כל ההנהגות שיהיו עד אז, הכל המה אך הכנות להנהגת הנצחיות הנ"ל. והיא העיקר, וסוף מעשה במחשבה תחלה, והיא ברצון הראשונה.
 
 
-157. The eternal conduct, following the conclusion of the tenth millennium, is totally beyond our comprehension. It is the culmination and ultimate purpose of all creation and is called *Adam Kadmon* – Primal Man; *Adam –*Man, because it embodies and fulfills all 613 components of Creation and is therefore a full stature. *Kadmon -* Primal, because it is *HaShem’s-*יהו"ה original and essential intent in the creation of the world, all other conducts being merely preparatory stages to its ultimate fulfillment, as stated, “The last deed was first in thought.”
+157. The eternal conduct, following the conclusion of the tenth millennium, is totally beyond our comprehension. It is the culmination and ultimate purpose of all creation and is called *Adam Kadmon* – Primal Man; *Adam –* Man, because it embodies and fulfills all 613 components of Creation and is therefore a full stature. *Kadmon -* Primal, because it is *HaShem’s-*יהו"ה original and essential intent in the creation of the world, all other conducts being merely preparatory stages to its ultimate fulfillment, as stated, “The last deed was first in thought.”
 
 
 ###### The Beginning of Wisdom 8:3
@@ -2800,7 +2800,7 @@ footnotes:
 
 
 160. The four expansions of the name *HaShem-*יהו"ה correspond to the elements of Torah script and the millennia, as follows;²²⁶
-*AV*-ע״ב-72 *Taamim* – Cantillations Tenth Millennium *SAG*-ס״ג-63 *Nekudim* – Vowels Ninth, Eighth, and Seventh Millennium *MAH*-מ״ה-45 *Tagin* – Crownlets *Tikkun* *BAN*-ב״ן-52 *Otiyot* – Letters *Tohu*
+*AV*-ע״ב-72 *Taamim* – Cantillations Tenth Millennium *SAG*-ס״ג-63 *Nekudim* – Vowels Ninth, Eighth, and Seventh Millennium *MAH*-מ״ה-45 *Tagin* – Crownlets *Tikkun BAN*-ב״ן-52 *Otiyot* – Letters *Tohu*
 
 footnotes:
 ²²⁶ See Pitchei Chochmah V’Da’at 4:24.
@@ -2861,7 +2861,7 @@ footnotes:
 [קסד] לכן, בדרך משל, נחלק הענפים הנ"ל – החמשה הנהגות הנ"ל – באופן זה: הנהגת אלף התשיעי – הוא בחינת שמיעה ואוזן, הנהגת אלף השמיני – בחינת ריח וחוטם, הנהגת אלף השביעי – בחינת דיבור ופה, הנהגת הדין של שם ב"ן הנ"ל של עולם התוהו – בחינת ראייה ועין, הנהגת השם מ"ה שנתוסף אחר כך – שיתוף הרחמים ועולם התיקון – הוא בחינת הארת המצח הנ"ל (לפי שהוא בא בתוספות וכנ"ל. כל הנ"ל הם ענפי הנהגה שנקרא אדם קדמון. ונקראו בשמות הנ"ל בדרך משל, וכמו שמפורש בעץ חיים ריש שער אח"פ (עץ חיים שער אוזן חוטם פה פרק א), שהוא רק משל לשׂבר את האוזן ע"ש).
 
 
-164. These five branches or conducts which emanate from *Adam Kadmon* may therefore be ordered as follows; The ninth millennium corresponds to the ears and hearing. The eighth millennium corresponds to the nose and smell. The seventh millennium corresponds to the mouth and speech. The name of *Ban*-ב"ן-52 which is the World**of*Tohu* and the conduct of Judgment, corresponds to the eyes and sight. The name of *Mah-*מ"ה-45 which is the world of *Tikkun* and the conduct of Mercy, corresponds to the radiance²³² of the forehead.²³³
+164. These five branches or conducts which emanate from *Adam Kadmon* may therefore be ordered as follows; The ninth millennium corresponds to the ears and hearing. The eighth millennium corresponds to the nose and smell. The seventh millennium corresponds to the mouth and speech. The name of *Ban*-ב"ן-52 which is the World of *Tohu* and the conduct of Judgment, corresponds to the eyes and sight. The name of *Mah-*מ"ה-45 which is the world of *Tikkun* and the conduct of Mercy, corresponds to the radiance²³² of the forehead.²³³
 
 footnotes:
 ²³² This is allegorical, as stated in Etz Chaim, Shaar Ozen Chotem Peh.
@@ -2895,7 +2895,7 @@ f) Superaddition of *Tikkun* to this world – General name of 45 – General cr
 
 166. The Talmud in Sanhedrin states,²³⁴ that in the seventh millennium the, “Holy One blessed is He, will make wings for the Righteous.” Though this will be a period of great spirituality, the world will not yet be renewed.
 
-166b. This stage is called the World of *Akudim* – The Bundled World, in which the lights of all ten Sefirot are bundled together in only one vessel, comparable to a mouth.²³⁵ The matter of the spreading forth and withdrawal of the lights, which is called “Going and not Going” (*Mati V’Lo Mati*- מטי ולא מטי), also applies to this level.
+166b. This stage is called the World of *Akudim* – The Bundled World, in which the lights of all ten Sefirot are bundled together in only one vessel, comparable to a mouth.²³⁵ The matter of the spreading forth and withdrawal of the lights, which is called “Going and not Going” (*Mati V’Lo Mati* - מטי ולא מטי), also applies to this level.
 
 footnotes:
 ²³⁴ Talmud Bavli, Sanhedrin 92b.
@@ -3028,7 +3028,7 @@ footnotes:
 176. All the Divine conducts unfolded from this Ray in the following order;
 1. *Adam Kadmon* – The Eternal Conduct;
 2. His Branches – i.e.;
-A. *AV*-ע"ב – Skull Hair
+A. *AV*-ע"ב – Skull & Hair
 B. *SAG*-ס"ג – Ears – Hearing, Nose – Smell, Mouth – Speaking (World of Akudim – Bundles)
 C. *BAN*-ב"ן – Eyes – Sight, The world of Tohu, The world of Points (Din – Judgment)
 D. *MAH*-מ"ה – Radiance of the Forehead, The world of Tikkun (The Joining of the conduct of mercy – *MAH*-מ״ה with Judgment – *BAN*-ב״ן.)
@@ -3176,7 +3176,7 @@ footnotes:
 5. Brilliance – *Nogah*,
 6. The Midst of the Heavens – *Etzem HaShamayim,*
 7. The Sapphire Stone – *Livnat HaSapir*.
-These palaces are the abodes of the entities that are called spirits – *Roochin*, Lights – *Nehorin* and the Holy Chayot – *Chayot HaKodesh,*each with its specific function. All this is expounded upon at length in the Zohar and Pardes Rimonim.²⁵²
+These palaces are the abodes of the entities that are called spirits – *Roochin*, Lights – *Nehorin* and the Holy Chayot – *Chayot HaKodesh,* each with its specific function. All this is expounded upon at length in the Zohar and Pardes Rimonim.²⁵²
 
 footnotes:
 ²⁵² Zohar Pekudei, 245a-262; Zohar Bereshit p.41b-45b; Also see Pardes Rimonim, Shaar HaHeichalot.
@@ -3215,7 +3215,7 @@ footnotes:
 [קפז] היכל השני נקרא היכל עצם השמים, נגד ספירת ההוד. ושם ממונים על הרוגי בית דין, ליתן להם תנחומים, לפי שנתכפר עוונם בעונש הבית דין. ועל הנהרגים מאומות העולם, לחוקקם לזכרון להנקם עבורם. והמדקדקים עם הצדיקים כחוט השערה, והממונים על המבעט ברבותיו ומשתמש בתלמיד חכם, ולשלם שכר טוב לרודפי החכמה, וממונים על עוד דברים. ונתבאר בזוהר פקודי (רמ"ו, רמ"ז). ונקרא היכל הנביאים.
 
 
-187. The second palace is called, The Midst of the Heavens – *Etzem HaShamayim*. It corresponds to the *Sefirah* of *Hod*. In this palace are angels who comfort the souls of those who died by the hands of the court – *Beit Din,*since their sins were atoned for through their death, and who engrave the memory of those who died at the hands of the nations, to avenge their blood. Also, they scrutinize the deeds of the righteous to a hair’s breadth. Furthermore, they facilitate the generous reward of those who pursue wisdom and the punishment of those who rebel against their teachers or exploit the sages, etc. This is the palace of the prophets – *Heichal HaNevi'im*.²⁵⁴
+187. The second palace is called, The Midst of the Heavens – *Etzem HaShamayim*. It corresponds to the *Sefirah* of *Hod*. In this palace are angels who comfort the souls of those who died by the hands of the court – *Beit Din,* since their sins were atoned for through their death, and who engrave the memory of those who died at the hands of the nations, to avenge their blood. Also, they scrutinize the deeds of the righteous to a hair’s breadth. Furthermore, they facilitate the generous reward of those who pursue wisdom and the punishment of those who rebel against their teachers or exploit the sages, etc. This is the palace of the prophets – *Heichal HaNevi'im*.²⁵⁴
 
 footnotes:
 ²⁵⁴ Zohar Pekudei, 246-247.
@@ -3378,7 +3378,7 @@ footnotes:
 [קצה] והמשכן הי׳ נגד היכל הרצון, והיכל קדשי קדשים. ובמשכן עשרה דברים, נגד העשר ספירות: כרובים, כפורת, ארון – נגד כתר, חכמה, בינה; ונגד היכל קדק"ד. מנורה מימין – נגד חסד, שלחן בצפון – נגד גבורה, מזבח הזהב באמצע – נגד ת"ת, כיור וכנו – נגד נצח והוד, מזבח העולה – נגד יסוד, החצר והקלעים – נגד מלכות (הגר"א ז"ל בהיכלות פקודי שם רנ"ה ד"ה על כל אינון כו׳).
 
 
-195. The Tabernacle – *Mishkan*[that Moshe built in the desert] corresponded to the palaces of Desire and Holy of Holies. Within the Tabernacle were ten articles which corresponded to the ten *Sefirot* as follows; The *Cherubs*, the Ark-cover and the Ark corresponded to *Keter*, *Chochmah* and *Binah* and to the palace of the Holy of Holies. On the south, was the Candelabra – *Menorah,* corresponding to *Chesed*. On the north was the Table – *Shulchan,* corresponding to *Gevurah*. In the middle was the Golden Alter – *Mizbeach Hazahav,*corresponding to *Tiferet*. The Washstand and its Base corresponded to *Netzach* and *Hod*. The Sacrificial Alter – *Mizbeach HaOlah,* corresponded to *Yesod* and the Court – *Chatzer*and Hangings – *Kla'im,*corresponded to *Malchut*.²⁷⁰
+195. The Tabernacle – *Mishkan* [that Moshe built in the desert] corresponded to the palaces of Desire and Holy of Holies. Within the Tabernacle were ten articles which corresponded to the ten *Sefirot* as follows; The *Cherubs*, the Ark-cover and the Ark corresponded to *Keter*, *Chochmah* and *Binah* and to the palace of the Holy of Holies. On the south, was the Candelabra – *Menorah,* corresponding to *Chesed*. On the north was the Table – *Shulchan,* corresponding to *Gevurah*. In the middle was the Golden Alter – *Mizbeach Hazahav,* corresponding to *Tiferet*. The Washstand and its Base corresponded to *Netzach* and *Hod*. The Sacrificial Alter – *Mizbeach HaOlah,* corresponded to *Yesod* and the Court – *Chatzer* and Hangings – *Kla'im,* corresponded to *Malchut*.²⁷⁰
 
 footnotes:
 ²⁷⁰ GRA on Heichalot Pekudei p. 255.
@@ -3531,7 +3531,7 @@ footnotes:
 [רד] ובדרך כלל אמרו, שהבריאה היא יותר על פי הנהגות הבינה – שהיא נגד ה׳ ראשונה שבשם. והיצירה על פי הנהגת הששה ספירות, שהם חג"ת נה"י, שנקרא הנהגת הזעיר אנפין – נגד ו׳ שבשם [כנ"ל בפרקים הקודמים]. והעשיה על פי הנהגת המלכות – שהיא נגד ה׳ אחרונה שבשם.
 
 
-204. Generally, the world of *Briyah* is influenced by the conduct of *Binah*, corresponding to *Imma* and the first *Hey-*ה of the Name *HaShem-*יהו"ה. The world of *Yetzirah* is primarily influenced by the conduct of the six *Sefirot* (*Chesed*, *Gevurah*, *Tiferet*, *Netzach*, *Hod*, *Yesod*) corresponding to *Zeir Anpin*and the letter *Vav-*ו of the Name *HaShem*-יהו״ה. The world of *Asiyah* is primarily influenced by the conduct of *Malchut*, corresponding to *Nukvah* and the last letter *Hey-*ה of His Name.
+204. Generally, the world of *Briyah* is influenced by the conduct of *Binah*, corresponding to *Imma* and the first *Hey-*ה of the Name *HaShem-*יהו"ה. The world of *Yetzirah* is primarily influenced by the conduct of the six *Sefirot* (*Chesed*, *Gevurah*, *Tiferet*, *Netzach*, *Hod*, *Yesod*) corresponding to *Zeir Anpin* and the letter *Vav-*ו of the Name *HaShem*-יהו״ה. The world of *Asiyah* is primarily influenced by the conduct of *Malchut*, corresponding to *Nukvah* and the last letter *Hey-*ה of His Name.
 
 
 ###### The Beginning of Wisdom 9:24
@@ -3706,7 +3706,7 @@ footnotes:
 [רטו] והשלוחים הנ"ל, מהם להסית לחטוא, ומהם בא היצר הרע והגורמים עוד להחטיא ולטמא – כמו שאמרו (ביומא ל"ט ע"א): אדם מטמא עצמו מלמטה, מטמאין אותו מלמעלה – ולעשות שיהיה החטאים מתוק וערב להאדם, למען ימשכו האדם לחטא, וכמו שכתוב: "מים גנובים ימתקו" (וקורא זאת בזוהר – עינוגא דטינופין). ולכל זה נבראו, והם עושים שליחותם למה שנוצרו. ולפי שזה הוא טוב להצדיקים, לפי שעל ידי זה יגדל שכרם כאשר יכבשו היצר הרע שדומה להם כהר, ולפום צערא אגרא. וכמבואר בזוהר תרומה קס"ג באריכות, במשל על בן המלך, שקרא המלך לזונה, ושלח לה שתפתה את בנו. ובאם ישמע לה, אז יותן לה כל הטוב שהיה ראוי לו להשיג. ובאם לא ישמע לה, אז ישיג הבן שכר גדול מאד, וגם היא תשיג שכר, שעל ידה השיג השכר הטוב מה שרבתה לפתותו ומכל מקום לא שמע לה, יעויין שם בזוהר באריכות. וכוונת האב היה לטובת הבן, ע"ש. והיא בפיתויה עושה שליחות המלך, ע"ש. וכן אמרו (ש"ס סנהדרין ס"ד).
 
 
-215. The agents of *Sitra Achara* have three functions: The first is to seduce man to sin, through which he becomes impure, as stated in Gemara (Yoma),²⁹¹ “When man acts impurely below, He is made impure from above.” These forces, from which the *Yetzer Hara –*Evil inclination stems, draw man toward sin by causing it to appear sweet and pleasant [in his eyes], as stated,²⁹² “Stolen waters are sweet.” The Zohar refers to this as “The pleasure for impurities.” Nonetheless the purpose of their creation was to bring merit to the righteous. Through conquering the evil inclination, which seems insurmountable, the righteous are rewarded in direct proportion to their effort, as stated,²⁹³ “According to the difficulty is the reward.” All this is explained at length in the Zohar²⁹⁴ through the allegory of the king who sent a harlot to seduce his son. He stipulated to her that if she succeeds, all the goodness that would have rightly been given to his son would be hers instead. But, if he shunned her advances, the prince would receive great reward and she too would be rewarded, since through her great efforts he merited this goodness. Throughout, the intent of the father was for the good of his son. Even the Harlot, though she appeared in the guise of a temptress, was the king’s agent and secretly desired the prince’s success.²⁹⁵
+215. The agents of *Sitra Achara* have three functions: The first is to seduce man to sin, through which he becomes impure, as stated in Gemara (Yoma),²⁹¹ “When man acts impurely below, He is made impure from above.” These forces, from which the *Yetzer Hara –* Evil inclination stems, draw man toward sin by causing it to appear sweet and pleasant [in his eyes], as stated,²⁹² “Stolen waters are sweet.” The Zohar refers to this as “The pleasure for impurities.” Nonetheless the purpose of their creation was to bring merit to the righteous. Through conquering the evil inclination, which seems insurmountable, the righteous are rewarded in direct proportion to their effort, as stated,²⁹³ “According to the difficulty is the reward.” All this is explained at length in the Zohar²⁹⁴ through the allegory of the king who sent a harlot to seduce his son. He stipulated to her that if she succeeds, all the goodness that would have rightly been given to his son would be hers instead. But, if he shunned her advances, the prince would receive great reward and she too would be rewarded, since through her great efforts he merited this goodness. Throughout, the intent of the father was for the good of his son. Even the Harlot, though she appeared in the guise of a temptress, was the king’s agent and secretly desired the prince’s success.²⁹⁵
 
 footnotes:
 ²⁹¹ Talmud Bavli, Yoma, 39a.
@@ -3797,7 +3797,7 @@ footnotes:
 
 221. In regard to the “created” realms of holiness, only three levels exist. However, they have the benefit of *HaShem’s-*יהו"ה influence and revelation, which rests upon them from His Divine conduct (*Atzilut*). The *Sitra Achara,* on the other hand, does not receive such influence from above.
 
-221b. Rather, an additional world of *Sitra Achara*, called *Atzilut* of *Kelipah* was created as a counterpart to *Atzilut* of *Kedusha*(holiness), so that *Sitra Achara* and *Kedusha* would have the same number of corresponding parts. However, unlike *Atzilut* of *Kedusha*, which represents *HaShem’s-*יהו"ה Divine conducts, *Atzilut* of *Kelipah* is merely a created world and, as such, they are not comparable³⁰³.
+221b. Rather, an additional world of *Sitra Achara*, called *Atzilut* of *Kelipah* was created as a counterpart to *Atzilut* of *Kedusha* (holiness), so that *Sitra Achara* and *Kedusha* would have the same number of corresponding parts. However, unlike *Atzilut* of *Kedusha*, which represents *HaShem’s-*יהו"ה Divine conducts, *Atzilut* of *Kelipah* is merely a created world and, as such, they are not comparable³⁰³.
 
 footnotes:
 ³⁰³ Klach Pitchei Chochmah, Petach 30.
@@ -3834,7 +3834,7 @@ footnotes:
 *Tzalmavet* – the shadow of death
 *Eretz Tachteet* – the netherworld
 
-223b. These, in turn, correspond to the seven names of the *Yetzer Hara*(the evil inclination) as follows:³⁰⁶
+223b. These, in turn, correspond to the seven names of the *Yetzer Hara* (the evil inclination) as follows:³⁰⁶
 *Ra* – The evil one
 *Tameh* – The impure one
 *Soneh* – The enemy

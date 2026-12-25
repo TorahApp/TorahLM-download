@@ -2446,7 +2446,7 @@ This, then, is the interpretation of that which is written: “Let the waters sw
 פִּקּוּדָא שְׁתִיתָאָה לְאִתְעַסְּקָא בִּפְרִיָּה וּרְבִיָּה. דְּכָל מָאן דְּאִתְעַסַּק בִּפְרִיָּה וּרְבִיָּה, גָּרִים (וישב קפ"ו ע"ב) לְהַהוּא נָהָר לְמֶהוֵי נְבִיעַ תָּדִיר וְלָא יִפָּסְקוּן מֵימוֹי. וְיַמָּא אִתְמַלְיָיא בְּכָל סִטְרִין. (קנ"ב א) וְנִשְׁמָתִין חַדְתִּין מִתְחַדְּשָׁן וְנָפְקִין מֵהַהוּא אִילָנָא. וְחֵילִין סַגִּיאִין אִתְרַבִּיאוּ לְעֵילָא בַּהֲדֵי אִנּוּן נִשְׁמָתִין. הֲדָא הוּא דִכְתִיב, (בראשית א׳:כ׳) יִשְׁרְצוּ הַמַּיִם שֶׁרֶץ נֶפֶשׁ חַיָּה, דָּא בְּרִית קַיָּימָא קַדִּישָׁא נְהָר דְּנָגִיד וְנָפִיק, וּמַיָא דִילֵיהּ אִתְרַבִּיאוּ וְרַחֲשִׁין רִחֲשָׁא וְרִבּוּיָא דְּנִשְׁמָתֵיה לְהַהִיא חַיָּה.
 
 
-The *sixth precept* is to be fruitful and multiply. For he who performs this precept causes the stream (of existence) to be perennially flowing so that its waters never fail, and the sea is full on every side, and new souls are created and emerge from the “tree” (of life) and the celestial hosts are increased in company with those souls. This is implied in the words: *Let the waters swarm* *with the movement of living souls*. This is an allusion to the holy and imperishable covenant, to the perennially rushing stream, the waters of which continually swell and produce new swarms of souls for that “living” (*hayah*).
+The *sixth precept* is to be fruitful and multiply. For he who performs this precept causes the stream (of existence) to be perennially flowing so that its waters never fail, and the sea is full on every side, and new souls are created and emerge from the “tree” (of life) and the celestial hosts are increased in company with those souls. This is implied in the words: *Let the waters swarm with the movement of living souls*. This is an allusion to the holy and imperishable covenant, to the perennially rushing stream, the waters of which continually swell and produce new swarms of souls for that “living” (*hayah*).
 
 
 ###### Zohar, Introduction 26:2
@@ -12591,7 +12591,7 @@ R. Simeon was once travelling in company with his son R. Eleazar and R. Jose and
 פָּתַח רַבִּי שִׁמְעוֹן וְאָמַר (קהלת י׳:ג׳) גַּם בַּדֶּרֶךְ כְּשֶׁהַסָּכָל הוֹלֵךְ לִבּוֹ חָסֵר וְגו'. כַּד בַּר נָשׁ בָּעֵי לְאַתְקָנָא אָרְחֵיהּ קַמֵּי קוּדְשָׁא בְּרִיךְ הוּא. עַד לָא יִפּוּק לְאָרְחָא בָּעֵי לְאַמְלָכָא בֵּיהּ וּלְצַלֵּי קַמֵּיהּ עַל אָרְחֵיהּ. כְּמָה דְּתָנִינָן דִּכְתִיב, (תהילים פ״ה:י״ד) צֶדֶק לְפָנָיו יְהַלֵּךְ וְיָשֵׂם לְדֶרֶךְ פְּעָמָיו. דְּהָא שְׁכִינְתָּא לָא אִתְפָּרְשָׁא מִנֵּיהּ.
 
 
-R. Simeon thereupon commenced a discourse on the text: *Also* *when the fool walketh by the way, his understanding faileth him*, etc. (Eccl. 10, 3). He said: ‘If a man desires that his journey should be agreeable in the sight of God, he should, before he starts, take counsel of God and offer the appropriate prayer, according to the Rabbinical dictum based on the verse, “When righteousness goeth before him, then he shall set his feet on the way” (Ps. 85, 14), for then the Shekinah is not parted from him.
+R. Simeon thereupon commenced a discourse on the text: *Also when the fool walketh by the way, his understanding faileth him*, etc. (Eccl. 10, 3). He said: ‘If a man desires that his journey should be agreeable in the sight of God, he should, before he starts, take counsel of God and offer the appropriate prayer, according to the Rabbinical dictum based on the verse, “When righteousness goeth before him, then he shall set his feet on the way” (Ps. 85, 14), for then the Shekinah is not parted from him.
 
 
 ###### Zohar, Bereshit 102:9
@@ -16658,7 +16658,7 @@ Mankind are here called “sons of Adam”, because it was Adam, the first man, 
 רַבִּי שִׁמְעוֹן פָּתַח (ואמר) (יחזקאל מ״ו:א׳) כֹּה אָמַר יְיָ אֱלֹהִים שַׁעַר הֶחָצֵר הַפְּנִימִית הַפּוֹנֶה קָדִים יִהְיֶה סָגוּר שֵׁשֶׁת יְמֵי הַמַּעֲשֶׂה וּבְיוֹם הַשַּׁבָּת יִפָּתֵחַ וּבְיוֹם הַחֹדֶשׁ יִפָּתֵחַ. הַאי קְרָא אִית לְאִסְתַּכָּלָא בֵּיהּ. וְאִיהוּ רָזָא כְּמָה דְאִתְּמָר. יִהְיֶה סָגוּר שֵׁשֶׁת יְמֵי הַמַּעֲשֶׂה. אַמַּאי (וביום השבת יפתח וביום החדש יפתח וגו'. אמאי יהיה סגור כל אנון יומין דששת ימי המעשה).
 
 
-R. Simeon began his discourse with the verse: *Thus* *saith the Lord God: The gate of the inner court that looketh towards the east shall be shut the six working days; but on the Sabbath day it shall be opened, and in the day of the new moon it shall be opened* (Ezek. 46, 1). He said: ‘If this verse is attentively considered, it is found to contain an allusion with which we are familiar. The reason why the gate is to be shut on the six working days is in order that the profane should not make use of the sacred;
+R. Simeon began his discourse with the verse: *Thus saith the Lord God: The gate of the inner court that looketh towards the east shall be shut the six working days; but on the Sabbath day it shall be opened, and in the day of the new moon it shall be opened* (Ezek. 46, 1). He said: ‘If this verse is attentively considered, it is found to contain an allusion with which we are familiar. The reason why the gate is to be shut on the six working days is in order that the profane should not make use of the sacred;
 
 
 ###### Zohar, Noach 43:2
@@ -30116,7 +30116,7 @@ Observe this. It is written: “And Solomon’s wisdom excelled the wisdom of al
 רִבִּי חִזְקִיָּה פָּתַח וְאָמַר, (ישעיהו מ״ב:כ״ד) מִי נָתַן לִמְשִׁיסָה יַעֲקֹב וְיִשְׂרָאֵל לְבוֹזְזִים הֲלא יְיָ וְגו'. תָּא חֲזֵי, מִזִּמְנָא דְּאִתְחָרַב בֵּי מַקְדְּשָׁא בִּרְכָאן לָא שַׁרְיָין בְּעַלְמָא וְאִתְמְנָעוּ, כִּבְיָכוֹל אִתְמְנָעוּ מֵעֵילָא וְתַתָּא, וְכָל אִינוּן שְׁאָר דַּרְגִּין תַּתָּאִין מִתְתַּקְפֵי וְאָזְלֵי וְשָׁלְטֵי עֲלַיְיהוּ דְיִשְׂרָאֵל בְּגִין דְּאִינוּן גָּרְמוּ בְּחוֹבַיְיהוּ.
 
 
-R. Hizkiah discoursed on the verse: *Who gave Jacob* *for a spoil, and Israel to the robbers? Did not the Lord, he against whom we have sinned, and in whose ways they would not walk?* (Is. 42, 24). ‘Observe,’ he said, ‘that since the destruction of the Temple, blessings have been withdrawn from the world, if one might say so, both on high and here below, so that all the lower grades are reinforced and exercise dominion over Israel on account of their sins.
+R. Hizkiah discoursed on the verse: *Who gave Jacob for a spoil, and Israel to the robbers? Did not the Lord, he against whom we have sinned, and in whose ways they would not walk?* (Is. 42, 24). ‘Observe,’ he said, ‘that since the destruction of the Temple, blessings have been withdrawn from the world, if one might say so, both on high and here below, so that all the lower grades are reinforced and exercise dominion over Israel on account of their sins.
 
 
 ###### Zohar, Chayei Sara 27:2
@@ -32490,7 +32490,7 @@ AND JACOB WENT OUT PROM BEER-SHEBA AND WENT TOWARD HARAN. R. Hiya drew a paralle
 [https://torahapp.org/share/book/Zohar/s/Vayetzei/r/1:2](https://torahapp.org/share/book/Zohar/s/Vayetzei/r/1:2)
 
 
-**וְתָּא חֲזֵי, שִׁמְשָׁא אַף עַל גַּב דְּנָהִיר לְכָל עַלְמָא, מַטְלָנוֹי בִּתְרֵין סִטְרִין אִינוּן, כְּמָה דְאַתְּ אָמֵר, (קהלת א׳:ו׳) הוֹלֵךְ אֶל דָּרוֹם וְסוֹבֵב אֶל צָפוֹן, בְּגִין דְּדָא יָמִינָא וְדָא שְׂמָאלָא. (ובגין) וְנָגִיד וְנָפִיק כָּל יוֹמָא מִסִּטְרָא דְּמִזְרָח, וְאָזִיל לְסִטְרָא דְּדָרוֹם, (נ"א דמערב) וּלְבָתַר לְסִטְרָא דְּצָפוֹן, וּמִסִּטְרָא דְּצָפוֹן לְסִטְרָא דְּמַעֲרָב, וּכְדֵין שִׁמְשָׁא אִתְכְּנִישׁ, וְאָזִיל לְגַבֵּי מַעֲרָב. נָפִיק מִמִּזְרָח דִּכְתִיב, (בראשית כ״ח:י׳) וַיֵּצֵא יַעֲקֹב מִבְּאֵר שָׁבַע. וְאָזִיל לְמַעֲרָב דִּכְתִיב וַיֵּלֶךְ חָרָנָה.
+וְתָּא חֲזֵי, שִׁמְשָׁא אַף עַל גַּב דְּנָהִיר לְכָל עַלְמָא, מַטְלָנוֹי בִּתְרֵין סִטְרִין אִינוּן, כְּמָה דְאַתְּ אָמֵר, (קהלת א׳:ו׳) הוֹלֵךְ אֶל דָּרוֹם וְסוֹבֵב אֶל צָפוֹן, בְּגִין דְּדָא יָמִינָא וְדָא שְׂמָאלָא. (ובגין) וְנָגִיד וְנָפִיק כָּל יוֹמָא מִסִּטְרָא דְּמִזְרָח, וְאָזִיל לְסִטְרָא דְּדָרוֹם, (נ"א דמערב) וּלְבָתַר לְסִטְרָא דְּצָפוֹן, וּמִסִּטְרָא דְּצָפוֹן לְסִטְרָא דְּמַעֲרָב, וּכְדֵין שִׁמְשָׁא אִתְכְּנִישׁ, וְאָזִיל לְגַבֵּי מַעֲרָב. נָפִיק מִמִּזְרָח דִּכְתִיב, (בראשית כ״ח:י׳) וַיֵּצֵא יַעֲקֹב מִבְּאֵר שָׁבַע. וְאָזִיל לְמַעֲרָב דִּכְתִיב וַיֵּלֶךְ חָרָנָה.
 
 
 Observe that although the sun illumines all quarters of the world, yet he travels only in two directions, as we read: “He goeth toward the South, and turneth about unto the North” (Eccles. 1, 6), one being the right and the other the left. Every day, too, he emerges from the East, turns to the South, then to the North, then toward the Western side, and finally is gathered unto the West. As the sun emerges from the East, so Jacob went out from Beer-sheba, and as the sun turns toward the West, so Jacob went toward Haran.’
@@ -32884,7 +32884,7 @@ The younger son then began to discourse thus: And he lighted upon the place, and
 [https://torahapp.org/share/book/Zohar/s/Vayetzei/r/7:3](https://torahapp.org/share/book/Zohar/s/Vayetzei/r/7:3)
 
 
-** בָּכָה רִבִּי יִצְחָק, (ד"א ל"ג וחייך) וְחָדֵי, אָמַר מַרְגְּלָאן אִלֵּין תְּחוֹת יְדַיְיכוּ, וְלָא אֵזִיל בַּתְרַיְיכוּ. אָמְרוּ לֵיהּ אַתְּ תֵּזִיל לְאוֹרְחָךְ, וְאֲנַן נֵיעוּל לְמָתָא לְהִלּוּלָא דְהַאי בְּרִי. אָמַר רִבִּי יִצְחָק, הַשְׁתָּא אִית לִי לְמֵהַךְ לְאָרְחִי. אָזִיל לֵיהּ, וְסִדֵּר מִלִּין קַמֵּיהּ דְּרִבִּי שִׁמְעוֹן. אָמַר רִבִּי שִׁמְעוֹן וַדַּאי שַׁפִּיר קָאֲמְרוּ, וְכֹלָּא בְּקוּדְשָׁא בְּרִיךְ הוּא אִתְּמָר. אָמַר, מִלִּין אִלֵּין, מִבְּנֵי בְּנוֹי דְּרִבִּי צָדוֹק חֲלָשָׁא נִינְהוּ. מַאי טַעְמָא אִקְּרֵי חֲלָשָׁא, בְּגִין דְּאַרְבָּעִין שְׁנִין אִתְעַנֵּי עַל יְרוּשְׁלֵם, דְּלָא יִתְחְרַב בְּיוֹמוֹי, וְהֲוָה פָּרִישׁ עַל כָּל מִלָּה וּמִלָּה דְאוֹרַיְיתָא, רָזִין עִלָּאִין, וְיָהִיב בְּהוּ אָרְחָא לִבְנֵי עָלְמָא, לְאִתְנַהֲגָא בְּהוּ.
+בָּכָה רִבִּי יִצְחָק, (ד"א ל"ג וחייך) וְחָדֵי, אָמַר מַרְגְּלָאן אִלֵּין תְּחוֹת יְדַיְיכוּ, וְלָא אֵזִיל בַּתְרַיְיכוּ. אָמְרוּ לֵיהּ אַתְּ תֵּזִיל לְאוֹרְחָךְ, וְאֲנַן נֵיעוּל לְמָתָא לְהִלּוּלָא דְהַאי בְּרִי. אָמַר רִבִּי יִצְחָק, הַשְׁתָּא אִית לִי לְמֵהַךְ לְאָרְחִי. אָזִיל לֵיהּ, וְסִדֵּר מִלִּין קַמֵּיהּ דְּרִבִּי שִׁמְעוֹן. אָמַר רִבִּי שִׁמְעוֹן וַדַּאי שַׁפִּיר קָאֲמְרוּ, וְכֹלָּא בְּקוּדְשָׁא בְּרִיךְ הוּא אִתְּמָר. אָמַר, מִלִּין אִלֵּין, מִבְּנֵי בְּנוֹי דְּרִבִּי צָדוֹק חֲלָשָׁא נִינְהוּ. מַאי טַעְמָא אִקְּרֵי חֲלָשָׁא, בְּגִין דְּאַרְבָּעִין שְׁנִין אִתְעַנֵּי עַל יְרוּשְׁלֵם, דְּלָא יִתְחְרַב בְּיוֹמוֹי, וְהֲוָה פָּרִישׁ עַל כָּל מִלָּה וּמִלָּה דְאוֹרַיְיתָא, רָזִין עִלָּאִין, וְיָהִיב בְּהוּ אָרְחָא לִבְנֵי עָלְמָא, לְאִתְנַהֲגָא בְּהוּ.
 
 
 R. Isaac wept for joy, and said: ‘Seeing that such pearls are in your possession, how can I help following you?’ The man said to him: ‘You must leave us, as we have to go to the town to celebrate the wedding of this my son.’ R. Isaac then said: ‘I must then needs go my own way.’¹ He then went and repeated the expositions he had heard to R. Simeon, who remarked: ‘They indeed spoke well, and all they said about God has been affirmed by us. Moreover, these expositions come from the mouths of the descendants of R. Zadok the invalid. He was called invalid because he fasted forty years, praying that Jerusalem should not be destroyed in his life-time. He used to discover within each word of the Torah profound lessons, from which he deduced the proper rules for the conduct of life.’
@@ -32939,7 +32939,7 @@ footnotes:
 [https://torahapp.org/share/book/Zohar/s/Vayetzei/r/8:4](https://torahapp.org/share/book/Zohar/s/Vayetzei/r/8:4)
 
 
-** תָּא חֲזֵי וַיַּחֲלוֹם, וְכִי יַעֲקֹב קַדִּישָׁא, דְּאִיהוּ שְׁלֵימָא דְּאֲבָהָן, בְּחֶלְמָא אִתְגְּלִי עֲלוֹי, וּבַאֲתַר דָּא קַדִּישָׁא לָא חָמָא (ליה) אֶלָּא (קס"ה) בְּחֶלְמָא. אֶלָּא יַעֲקֹב בְּהַהוּא זִמְנָא לָא הֲוָה נָסִיב, וְיִצְחָק הֲוָה קַיָּים. וְאִי תֵימָא וְהָא לְבָתַר דְּאִתְנָסִיב כְּתִיב וָאֵרֶא בַּחֲלוֹם. תַּמָּן אֲתַר גָּרִים, וְיִצְחָק הֲוָה קַיָּים, וְעַל דָּא כְּתִיב בֵּיהּ חֲלוֹם.
+תָּא חֲזֵי וַיַּחֲלוֹם, וְכִי יַעֲקֹב קַדִּישָׁא, דְּאִיהוּ שְׁלֵימָא דְּאֲבָהָן, בְּחֶלְמָא אִתְגְּלִי עֲלוֹי, וּבַאֲתַר דָּא קַדִּישָׁא לָא חָמָא (ליה) אֶלָּא (קס"ה) בְּחֶלְמָא. אֶלָּא יַעֲקֹב בְּהַהוּא זִמְנָא לָא הֲוָה נָסִיב, וְיִצְחָק הֲוָה קַיָּים. וְאִי תֵימָא וְהָא לְבָתַר דְּאִתְנָסִיב כְּתִיב וָאֵרֶא בַּחֲלוֹם. תַּמָּן אֲתַר גָּרִים, וְיִצְחָק הֲוָה קַיָּים, וְעַל דָּא כְּתִיב בֵּיהּ חֲלוֹם.
 
 
 AND HE DREAMED. It may be asked, how came Jacob, the holy man, the perfection of the Patriarchs, to have a vision only in a dream, and that in such a holy spot? The reason is that Jacob at that time was not yet married, and that Isaac was still alive. It is true that we find him subsequently saying: “and I saw in a dream” (Gen. 31, 10), at a time when he was already married. But that was due to the inferiority of the place, as well as to the fact that Isaac was still alive.
@@ -33350,7 +33350,7 @@ Hence so long as the sages cling to the Torah, Samael has no power over them, as
 [https://torahapp.org/share/book/Zohar/s/Vayetzei/r/13:3](https://torahapp.org/share/book/Zohar/s/Vayetzei/r/13:3)
 
 
-** ** אָמַר רִבִּי יֵיסָא, כֹּלָּא יָדְעִין דָּא, וְהָכִי הוּא, דִּכְתִיב, (תהילים קכ״ז:א׳) אִם ה' לֹא יִשְׁמָר עִיר שָׁוְא שָׁקַד שׁוֹמֵר, אִלֵּין אִנּוּן דְּמִשְׁתַּדְּלִין בְּאוֹרַיְיתָא, קַרְתָּא קַדִּישָׁא קָיְימָא עֲלַיְיהוּ, וְלָא עַל גַּבְרִין תַּקִּיפִין דְּעָלְמָא, הַיְינוּ דִכְתִיב אִם ה' לא יִשְׁמָר עִיר וְגו'.
+אָמַר רִבִּי יֵיסָא, כֹּלָּא יָדְעִין דָּא, וְהָכִי הוּא, דִּכְתִיב, (תהילים קכ״ז:א׳) אִם ה' לֹא יִשְׁמָר עִיר שָׁוְא שָׁקַד שׁוֹמֵר, אִלֵּין אִנּוּן דְּמִשְׁתַּדְּלִין בְּאוֹרַיְיתָא, קַרְתָּא קַדִּישָׁא קָיְימָא עֲלַיְיהוּ, וְלָא עַל גַּבְרִין תַּקִּיפִין דְּעָלְמָא, הַיְינוּ דִכְתִיב אִם ה' לא יִשְׁמָר עִיר וְגו'.
 
 
 Said R. Jesse: ‘We all know this, and so it is written: “Except the Lord keep the city, the watchman waketh in vain” (Ps. 127, 1), as much as to say: “It is those who labour in the Torah who preserve the Holy City, and not the warriors and men of might”.’
@@ -33405,7 +33405,7 @@ Why, it may be asked, was not Elijah when he fled also met by the well? The reas
 [https://torahapp.org/share/book/Zohar/s/Vayetzei/r/14:5](https://torahapp.org/share/book/Zohar/s/Vayetzei/r/14:5)
 
 
-** ** וַיַּרְא וְהִנֵּה בְאֵר בַּשָּׂדֶה, רָזָא אִיהוּ, דְּחָמָא הַאי בְּאֵר לְעֵילָא, דָּא כְּגַוְונָא דָא, כְּתִיב, (בראשית כ״ט:ב׳) שְׁלשָׁה עֶדְרִי צֹאן רוֹבְצִים עָלֶיהָ, אִי אִינוּן שְׁלשָׁה, אַמַּאי כְּתִיב, (בראשית כ״ט:ב׳) וְנֶאֶסְפוּ שָׁמָּה כָּל הָעֲדָרִים. אֶלָּא, אִינוּן שְׁלשָׁה, דָּרוֹם, מִזְרָח, צָפוֹן. דָּרוֹם מֵהַאי סִטְרָא, וְצָפוֹן מֵהַאי סִטְרָא, וּמִזְרָח בֵּינַיְיהוּ, וְאִלֵּין קָיְימִין עַל הַאי בְּאֵר וְאֲחִידָן לֵיהּ, וּמַלְיָין לֵיהּ. מַאי טַעְמָא, בְּגִין, (בראשית כ״ט:ב׳) כִּי מִן הַבְּאֵר הַהִיא יַשְׁקוּ הָעֲדָרִים. הַיְינוּ דִכְתִיב, (תהילים ק״ד:י״א) יַשְׁקוּ כָּל חַיְתוֹ שָׂדָי.
+וַיַּרְא וְהִנֵּה בְאֵר בַּשָּׂדֶה, רָזָא אִיהוּ, דְּחָמָא הַאי בְּאֵר לְעֵילָא, דָּא כְּגַוְונָא דָא, כְּתִיב, (בראשית כ״ט:ב׳) שְׁלשָׁה עֶדְרִי צֹאן רוֹבְצִים עָלֶיהָ, אִי אִינוּן שְׁלשָׁה, אַמַּאי כְּתִיב, (בראשית כ״ט:ב׳) וְנֶאֶסְפוּ שָׁמָּה כָּל הָעֲדָרִים. אֶלָּא, אִינוּן שְׁלשָׁה, דָּרוֹם, מִזְרָח, צָפוֹן. דָּרוֹם מֵהַאי סִטְרָא, וְצָפוֹן מֵהַאי סִטְרָא, וּמִזְרָח בֵּינַיְיהוּ, וְאִלֵּין קָיְימִין עַל הַאי בְּאֵר וְאֲחִידָן לֵיהּ, וּמַלְיָין לֵיהּ. מַאי טַעְמָא, בְּגִין, (בראשית כ״ט:ב׳) כִּי מִן הַבְּאֵר הַהִיא יַשְׁקוּ הָעֲדָרִים. הַיְינוּ דִכְתִיב, (תהילים ק״ד:י״א) יַשְׁקוּ כָּל חַיְתוֹ שָׂדָי.
 
 
 So when it says that “Jacob looked, and behold, a well in the field”, there is here an inner meaning, to wit, that he discerned the supernal well which corresponds to the well below. This is borne out by the next words: THREE FLOCKS OF SHEEP LYING THERE BY IT. Since they were only three, why is it written, “And thither were all the flocks gathered”? But in truth the three allude to the South, the East, and the North, the South on one side, the North on the other, and the East between them, all three standing by that well, holding fast to it and filling it. Why all this? FOR OUT OF THAT WELL THEY WATERED THE FLOCKS , the allusion being the same as in the text: “They give drink to all the *Hayyoth* of the field” (Ps. 104, 11).
@@ -34010,7 +34010,7 @@ We can now understand why it says here that “Leah was hated”. This seems str
 [https://torahapp.org/share/book/Zohar/s/Vayetzei/r/19:4](https://torahapp.org/share/book/Zohar/s/Vayetzei/r/19:4)
 
 
-** תָּא חֲזֵי, עַלְמָא תַּתָּאָה בְּאִתְגַּלְּיָא אִיהוּ, וְהוּא שֵׁירוּתָא דְּכֹלָּא, לְסַלְּקָא בְּדַרְגּוֹי. כְּמָה דְחָכְמָה עִלָּאָה הוּא שֵׁירוּתָא דְּכֹלָּא, הָכִי נָמֵי עַלְמָא תַּתָּאָה, חָכְמָה אִיהוּ, וְהִיא שֵׁירוּתָא דְכֹלָּא. וּבְגִין כָּךְ, קָרֵינָן אַתָּה, (שמות קל"ח ע"ב) בְּגִין דְּאִיהוּ שְׁמִטָּה, וְאִתְגַּלְּיָא.
+תָּא חֲזֵי, עַלְמָא תַּתָּאָה בְּאִתְגַּלְּיָא אִיהוּ, וְהוּא שֵׁירוּתָא דְּכֹלָּא, לְסַלְּקָא בְּדַרְגּוֹי. כְּמָה דְחָכְמָה עִלָּאָה הוּא שֵׁירוּתָא דְּכֹלָּא, הָכִי נָמֵי עַלְמָא תַּתָּאָה, חָכְמָה אִיהוּ, וְהִיא שֵׁירוּתָא דְכֹלָּא. וּבְגִין כָּךְ, קָרֵינָן אַתָּה, (שמות קל"ח ע"ב) בְּגִין דְּאִיהוּ שְׁמִטָּה, וְאִתְגַּלְּיָא.
 
 
 Now the lower world is intelligible, and is the starting point for the ascending grades. Just as the Supernal Wisdom is a starting point of the whole, so is the lower world also a manifestation of Wisdom, and a starting point of the whole. This world, therefore, is named “Thou” (attah), being symbolic of the Sabbatical year, and is intelligible,
@@ -34109,7 +34109,7 @@ Observe now that the Heavenly Throne consists of our three patriarchs, to whom K
 [https://torahapp.org/share/book/Zohar/s/Vayetzei/r/20:7](https://torahapp.org/share/book/Zohar/s/Vayetzei/r/20:7)
 
 
-** וּכְתִיב (ס"א דא בתר דא דכתיב) (בראשית כ״ט:ל״ה) הַפַּעַם אוֹדֶה אֶת ה' וְגו' (בראשית כ״ט:ל״ה) וַתַּעֲמֹד מִלֶּדֶת, בְּגִין דְּהָכָא אִשְׁתַּכְלָלוּ אַרְבַּע סָמְכִין. הַפַּעַם אוֹדֶה אֶת ה', מַאי טַעֲמָא אָמְרָה אוֹדֶה אֶת ה' בְּהַאי, וְלָאו בְּכֻלְּהוּ. אֶלָּא מֵהָכָא, כָּל זִמְנָא דִּכְנֶסֶת יִשְׂרָאֵל בְּגָלוּתָא, שְׁמָא קַדִּישָׁא לָאו שְׁלִים הוּא. תָּא חֲזֵי, אַף עַל גַּב דִּתְלַת בְּנִין הֲווּ עַד דְּאוֹלִידַת לִיהוּדָה, לָא שְׁלִים כֻּרְסְיָיא. וּבְגִינֵי כָּךְ הַפַּעַם אוֹדֶה אֶת ה', וְלָא בְּכֻלְּהוּ, וְעַל דָּא וַתַּעֲמֹד מִלֶּדֶת. מַאי (קפ"ו ע"א) וַתַּעֲמֹד, דְּקָיְימָא כֻּרְסְיָיא עַל סַמְכוֹהִי.
+וּכְתִיב (ס"א דא בתר דא דכתיב) (בראשית כ״ט:ל״ה) הַפַּעַם אוֹדֶה אֶת ה' וְגו' (בראשית כ״ט:ל״ה) וַתַּעֲמֹד מִלֶּדֶת, בְּגִין דְּהָכָא אִשְׁתַּכְלָלוּ אַרְבַּע סָמְכִין. הַפַּעַם אוֹדֶה אֶת ה', מַאי טַעֲמָא אָמְרָה אוֹדֶה אֶת ה' בְּהַאי, וְלָאו בְּכֻלְּהוּ. אֶלָּא מֵהָכָא, כָּל זִמְנָא דִּכְנֶסֶת יִשְׂרָאֵל בְּגָלוּתָא, שְׁמָא קַדִּישָׁא לָאו שְׁלִים הוּא. תָּא חֲזֵי, אַף עַל גַּב דִּתְלַת בְּנִין הֲווּ עַד דְּאוֹלִידַת לִיהוּדָה, לָא שְׁלִים כֻּרְסְיָיא. וּבְגִינֵי כָּךְ הַפַּעַם אוֹדֶה אֶת ה', וְלָא בְּכֻלְּהוּ, וְעַל דָּא וַתַּעֲמֹד מִלֶּדֶת. מַאי (קפ"ו ע"א) וַתַּעֲמֹד, דְּקָיְימָא כֻּרְסְיָיא עַל סַמְכוֹהִי.
 
 
 Hence the significance of the passage: “This time will I praise the Lord. Therefore she called his name Judah. And she left off bearing”, the reason being that now all the four supports of the Heavenly Throne were completed. (Why did she say: “this time will I praise the Lord” in regard to this son and not in regard to any of the others? The truth is that we learn from here that as long as the Community of Israel is in exile the Divine Name remains incomplete.) Observe that with the birth of three sons the Heavenly Throne was not yet made complete until Judah was born; hence only then Leah said, “This time will I praise the Lord”, and not in regard to any of the other sons; and hence again the term *vatha’amod* (and she left off, lit. stood), implying that the Heavenly Throne stood then firm on its supports.
@@ -34175,7 +34175,7 @@ R. Abba came up and kissed him and said: ‘This is a real difficulty, since it 
 [https://torahapp.org/share/book/Zohar/s/Vayetzei/r/20:13](https://torahapp.org/share/book/Zohar/s/Vayetzei/r/20:13)
 
 
-** תָּא חֲזֵי בְּהַאי עַלְמָא תַּתָּאָה, צַדִּיק (שמות רנ"ט ע"א) בֵּיהּ עָיִיל וּמִנֵּיהּ נָפִיק, כַּד עֲיִּיל, אִיהוּ בְּרָזָא דְיוֹסֵף הַצַּדִּיק, כַּד נָפִיק בְּרָזָא דְּבִנְיָמִין הֲדָא הוּא דִכְתִיב, (בראשית ל״ה:י״ח) וַיְהִי בְּצֵאת נַפְשָׁהּ כִּי מֵתָה, מַאן נַפְשָׁהּ, דָּא צַדִּיק דְּנָפִיק מִנָּהּ.
+תָּא חֲזֵי בְּהַאי עַלְמָא תַּתָּאָה, צַדִּיק (שמות רנ"ט ע"א) בֵּיהּ עָיִיל וּמִנֵּיהּ נָפִיק, כַּד עֲיִּיל, אִיהוּ בְּרָזָא דְיוֹסֵף הַצַּדִּיק, כַּד נָפִיק בְּרָזָא דְּבִנְיָמִין הֲדָא הוּא דִכְתִיב, (בראשית ל״ה:י״ח) וַיְהִי בְּצֵאת נַפְשָׁהּ כִּי מֵתָה, מַאן נַפְשָׁהּ, דָּא צַדִּיק דְּנָפִיק מִנָּהּ.
 
 
 Now the Righteous One is both in and out of this lower world. When he enters it he does so as symbolised by Joseph the righteous; and when he leaves it he does so as symbolised by Benjamin. Hence it says in connection with the birth of Benjamin: “And it came to pass as her soul (*nafshah*) was in departing-for she died”, where “her soul” alludes to the Righteous One that was departing, to wit, Benjamin.
@@ -34411,7 +34411,7 @@ R. Jose then took the passage: “This time will I praise the Lord.” ‘Was it
 [https://torahapp.org/share/book/Zohar/s/Vayetzei/r/23:1](https://torahapp.org/share/book/Zohar/s/Vayetzei/r/23:1)
 
 
-** (בראשית ל׳:י״ד) וַיֵּלֶךְ רְאוּבֵן בִּימֵי קְצִיר חִטִּים וַיִּמְצָא דוּדָאִים בַּשָּׂדֶה. רִבִּי יִצְחָק פָּתַח וְאָמַר, (תהילים ק״ד:כ״ד) מָה רַבּוּ מַעֲשֶׂיךָ ה' כֻּלָּם בְּחָכְמָה עָשִׂיתָ מָלְאָה הָאָרֶץ קִנְיָנֶךָ. הַאי קְרָא אוּקְמוּהָ, בְּכַמָּה אֲתַר. אֶלָּא, מַאן יָכִיל לְמִמְנֵי עוֹבָדוֹי דְקוּדְשָׁא בְּרִיךְ הוּא. דְּהָא כַּמָּה חֵילִין וּמַשִּׁרְיָין, מְשַׁנְיָין דָּא מִן דָּא, דְּלֵית לוֹן חוּשְׁבְּנָא. וְכֻלְּהוּ בְּזִמְנָא חָדָא, כְּמַרְזְפָא דְּאַפִּיק זִיקִין לְכָל סִטְרִין בְּזִמְנָא חָדָא. כָּךְ קוּדְשָׁא בְּרִיךְ הוּא, אַפִּיק כַּמָּה זִינִין וּמַשִּׁרְיָין מְשַׁנְיָין דָּא מִן דָּא, דְּלֵית לוֹן חוּשְׁבְּנָא וְכֻלְּהוּ בְּזִמְנָא חָדָא.
+(בראשית ל׳:י״ד) וַיֵּלֶךְ רְאוּבֵן בִּימֵי קְצִיר חִטִּים וַיִּמְצָא דוּדָאִים בַּשָּׂדֶה. רִבִּי יִצְחָק פָּתַח וְאָמַר, (תהילים ק״ד:כ״ד) מָה רַבּוּ מַעֲשֶׂיךָ ה' כֻּלָּם בְּחָכְמָה עָשִׂיתָ מָלְאָה הָאָרֶץ קִנְיָנֶךָ. הַאי קְרָא אוּקְמוּהָ, בְּכַמָּה אֲתַר. אֶלָּא, מַאן יָכִיל לְמִמְנֵי עוֹבָדוֹי דְקוּדְשָׁא בְּרִיךְ הוּא. דְּהָא כַּמָּה חֵילִין וּמַשִּׁרְיָין, מְשַׁנְיָין דָּא מִן דָּא, דְּלֵית לוֹן חוּשְׁבְּנָא. וְכֻלְּהוּ בְּזִמְנָא חָדָא, כְּמַרְזְפָא דְּאַפִּיק זִיקִין לְכָל סִטְרִין בְּזִמְנָא חָדָא. כָּךְ קוּדְשָׁא בְּרִיךְ הוּא, אַפִּיק כַּמָּה זִינִין וּמַשִּׁרְיָין מְשַׁנְיָין דָּא מִן דָּא, דְּלֵית לוֹן חוּשְׁבְּנָא וְכֻלְּהוּ בְּזִמְנָא חָדָא.
 
 
 AND REUBEN WENT IN THE DAYS OF WHEAT HARVEST, AND FOUND MANDRAKES IN THE FIELD. R. Isaac discoursed on the verse: *How manifold are thy works, O Lord! In wisdom hast thou made them all; the earth is full of thy creatures* (Ps. 104, 24). ‘Who’, he said, ‘can count the works of the Almighty, inasmuch as there are hosts upon hosts, and legions upon legiouls of beings, each differing from the other, all existing simultaneously? For just as the one hammer-blow causes sparks to fly off in all directions, so God brought into being simultaneously manifold species and hosts, each differing from the other, without number.
@@ -34455,7 +34455,7 @@ Then it continued its radiation, and the Artificer made it into a light without 
 [https://torahapp.org/share/book/Zohar/s/Vayetzei/r/23:5](https://torahapp.org/share/book/Zohar/s/Vayetzei/r/23:5)
 
 
-** וְהַאי נְהוֹרָא דְּלָא נָהִיר, בְּקִשּׁוּרָא דִלְעֵילָא, אַפִּיק כָּל חֵילִין וּמַשִּׁרְיָין לְזִינִין סַגִּיאִין, הֲדָא הוּא דִכְתִיב מָה רַבּוּ מַעֲשֶׂיךָ ה' כֻּלָּם בְּחָכְמָה עָשִׂיתָ וְגו'.
+וְהַאי נְהוֹרָא דְּלָא נָהִיר, בְּקִשּׁוּרָא דִלְעֵילָא, אַפִּיק כָּל חֵילִין וּמַשִּׁרְיָין לְזִינִין סַגִּיאִין, הֲדָא הוּא דִכְתִיב מָה רַבּוּ מַעֲשֶׂיךָ ה' כֻּלָּם בְּחָכְמָה עָשִׂיתָ וְגו'.
 
 
 Now it is that light without illumination which through its attachment to the upper world brought into being all those legions and hosts of existences, all the multitudinous species, of which it is written, “How manifold are thy works, etc.”
@@ -35793,7 +35793,7 @@ as has been already explained. Now from these operations of Wisdom blessings flo
 [https://torahapp.org/share/book/Zohar/s/Vayetzei/r/33:1](https://torahapp.org/share/book/Zohar/s/Vayetzei/r/33:1)
 
 
-** רִבִּי יֵיסָא זוּטָא הֲוָה שְׁכִיחַ קַמֵּיהּ דְּרִבִּי שִׁמְעוֹן, אָמַר לֵיהּ. הַאי דִכְתִיב (משלי י׳:ו׳) בְּרָכוֹת לְרֹאשׁ צַדִּיק, לַצַדִּיק מִבָּעֵי לֵיהּ, מַאי לְרֹאשׁ צַדִּיק. אָמַר לֵיהּ, רֹאשׁ צַדִּיק דָּא הִיא עֲטָרָה קַדִּישָׁא, וְאוּקְמוּהָ. תוּ, רֹאשׁ צַדִּיק, דָּא יַעֲקֹב, דְּאִיהוּ נָטִיל בִּרְכָאן, וְנָגִיד לוֹן לַצַדִּיק, וּמִתַּמָּן אִזְדְּרִיקוּ לְכָל עֵיבָר, וּמִתְבָּרְכָן כֻּלְּהוּ עַלְמִין.
+רִבִּי יֵיסָא זוּטָא הֲוָה שְׁכִיחַ קַמֵּיהּ דְּרִבִּי שִׁמְעוֹן, אָמַר לֵיהּ. הַאי דִכְתִיב (משלי י׳:ו׳) בְּרָכוֹת לְרֹאשׁ צַדִּיק, לַצַדִּיק מִבָּעֵי לֵיהּ, מַאי לְרֹאשׁ צַדִּיק. אָמַר לֵיהּ, רֹאשׁ צַדִּיק דָּא הִיא עֲטָרָה קַדִּישָׁא, וְאוּקְמוּהָ. תוּ, רֹאשׁ צַדִּיק, דָּא יַעֲקֹב, דְּאִיהוּ נָטִיל בִּרְכָאן, וְנָגִיד לוֹן לַצַדִּיק, וּמִתַּמָּן אִזְדְּרִיקוּ לְכָל עֵיבָר, וּמִתְבָּרְכָן כֻּלְּהוּ עַלְמִין.
 
 
 R. Jesse the Younger was a frequent visitor at the school of R. Simeon. Referring one day to the verse: “Blessings are upon the head of the righteous” (Prov. 10, 6), he asked: ‘Why does it say “upon the head of the righteous”, and not simply “upon the righteous”?’ R. Simeon in answer said: ‘This is an allusion to the Holy Crown, as has been explained elsewhere. Or again, the “head of the righteous” can be an allusion to Jacob, who received the blessings and transmitted them to the Righteous One, from whom they were diffused to all sides, so that all worlds were blessed.
@@ -35859,7 +35859,7 @@ As for the words “nor his seed begging bread”, the meaning is that when the 
 [https://torahapp.org/share/book/Zohar/s/Vayetzei/r/34:3](https://torahapp.org/share/book/Zohar/s/Vayetzei/r/34:3)
 
 
-** אָמַר לֵיהּ, וּבְזִמְנָא דְגָלוּתָא לָאו הָכִי. אָמַר לֵיהּ זַרְעוֹ כְּתִיב, וְלָאו אִיהוּ. אֵימָתַי נָפִיק, כַּד נוּקְבָא בְּדִבּוּקָא חַד עִם דְּכוּרָא. וְאִי תֵימָא לא רָאִיתִי צַדִּיק נֶעֱזָב, בְּזִמְנָא דְגָלוּתָא מַאי הִיא.
+אָמַר לֵיהּ, וּבְזִמְנָא דְגָלוּתָא לָאו הָכִי. אָמַר לֵיהּ זַרְעוֹ כְּתִיב, וְלָאו אִיהוּ. אֵימָתַי נָפִיק, כַּד נוּקְבָא בְּדִבּוּקָא חַד עִם דְּכוּרָא. וְאִי תֵימָא לא רָאִיתִי צַדִּיק נֶעֱזָב, בְּזִמְנָא דְגָלוּתָא מַאי הִיא.
 
 
 R. Jesse remarked: ‘This surely is not the case during the time of exile.’ R. Simeon rejoined: ‘As regards the seed it is, since it is written “his seed” but not he himself; that is, the outpouring of the blessings only occurs when there is close union of the female with the male. It may be asked then, does the assertion, “and I have not seen a righteous forsaken” apply to the time of exile?
@@ -39923,7 +39923,7 @@ BEING SEVENTEEN YEARS OLD. R. Abba said: This number of seventeen is significant
 רִבִּי חִיָּיא פָּתַח וְאָמַר, (איוב לה) לָכֵן אַנְשֵׁי לֵבָב שִׁמְעוּ לִי חָלִלָה לָאֵל מֵרְשַׁע וְשַׁדַּי מֵעָוֶל. כִּי פֹעַל אָדָם יְשַׁלֶּם לוֹ וּכְאֹרַח אִישׁ יַמְצִאֶנּוּ. תָּא חֲזֵי, כַּד בָּרָא קוּדְשָׁא בְּרִיךְ הוּא עַלְמָא, עֲבַד לֵיהּ עַל דִּינָא, וְעַל דִּינָא אִתְקַיַּים. וְכָל עוֹבָדִין דְּעַלְמָא אִינוּן קָיְימִין בְּדִינָא. בַּר דְּקוּדְשָׁא בְּרִיךְ הוּא בְּגִין לְקַיְימָא עַלְמָא וְלָא יִתְאֲבִיד, פָּרִישׂ עֲלֵיהּ רַחֲמֵי, וְאִינוּן רַחֲמֵי מְעַכְּבֵי לְדִינָא דְּלָא יִשְׁתְּצֵי עַלְמָא, וְעַל רַחֲמֵי אִתְנַהִיג עַלְמָא וְאִתְקְיַּים בְּגִינִיהּ.
 
 
-R. Hiya discoursed on the text: *Therefore hearken unto me, ye men of understanding: Far be it from God that he should do wickedness; and from the Almighty that he should commit iniquity. For the work* *of man will he requite unto him, and cause every man to find according to his ways* (Job 34, 10-11). ‘God,’ he said, ‘in creating the world, meant it to be based on justice, and all that is done in the world would be weighed in the scales of justice, were it not that, to save the world from perishing, God screened it with mercy, which tempers pure justice and prevents it from destroying the world. The world is thus governed in mercy and thereby is able to endure.
+R. Hiya discoursed on the text: *Therefore hearken unto me, ye men of understanding: Far be it from God that he should do wickedness; and from the Almighty that he should commit iniquity. For the work of man will he requite unto him, and cause every man to find according to his ways* (Job 34, 10-11). ‘God,’ he said, ‘in creating the world, meant it to be based on justice, and all that is done in the world would be weighed in the scales of justice, were it not that, to save the world from perishing, God screened it with mercy, which tempers pure justice and prevents it from destroying the world. The world is thus governed in mercy and thereby is able to endure.
 
 
 ###### Zohar, Vayeshev 3:2

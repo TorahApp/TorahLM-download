@@ -9337,7 +9337,7 @@ A Song for Tu BiShevat - the mnemonic is I will bless the Lord, (*Avarekh Ya-h*)
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20I/r/56:81](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20I/r/56:81)
 
 
-**(יו״ד)** **יַחֵ֥ל** יִשְׂרָאֵ֗ל אֶל־יְ֫הֹוָ֥ה כִּֽי־עִם־יְהֹוָ֥ה הַחֶ֑סֶד וְהַרְבֵּ֖ה עִמּ֣וֹ פְדֽוּת׃
+**(יו״ד) יַחֵ֥ל** יִשְׂרָאֵ֗ל אֶל־יְ֫הֹוָ֥ה כִּֽי־עִם־יְהֹוָ֥ה הַחֶ֑סֶד וְהַרְבֵּ֖ה עִמּ֣וֹ פְדֽוּת׃
 
 
 ###### Leshon Chakhamim, Part I 56:82
@@ -9401,7 +9401,7 @@ A Song for Tu BiShevat - the mnemonic is I will bless the Lord, (*Avarekh Ya-h*)
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20I/r/56:89](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20I/r/56:89)
 
 
-**(ה״י)** **הָאִ֣ירָה** פָ֭נֶיךָ עַל־עַבְדֶּ֑ךָ ה֖וֹשִׁיעֵ֣נִי בְחַסְדֶּֽךָ׃
+**(ה״י) הָאִ֣ירָה** פָ֭נֶיךָ עַל־עַבְדֶּ֑ךָ ה֖וֹשִׁיעֵ֣נִי בְחַסְדֶּֽךָ׃
 
 
 ###### Leshon Chakhamim, Part I 56:90
@@ -29427,7 +29427,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/12:3](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/12:3)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**בִּזְכוּת** אברהם אוהבך שאמר יֻקַּֽח־נָ֣א מְעַט־מַ֔יִם. **מַ**לֵּא **יָ**דֵֽינוּ **מִ**בִּרְכוֹתֶֽיךָ, **מֵ**עֹֽשֶׁר **מַ**תְּנוֹת **יָ**דֶֽיךָ: (ר״ת מי״ם)
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, **בִּזְכוּת** אברהם אוהבך שאמר יֻקַּֽח־נָ֣א מְעַט־מַ֔יִם. **מַ**לֵּא **יָ**דֵֽינוּ **מִ**בִּרְכוֹתֶֽיךָ, **מֵ**עֹֽשֶׁר **מַ**תְּנוֹת **יָ**דֶֽיךָ: (ר״ת מי״ם)
 
 
 ###### Leshon Chakhamim, Part II 12:4
@@ -29539,7 +29539,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/12:17](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/12:17)
 
 
-**בִּזְכוּת** הנס שנעשה בצור שכתוב בו הִנְנִ֣י עֹמֵד֩ לְפָנֶ֨יךָ שָּׁ֥ם ׀ עַֽל־הַצּוּר֮ בְּחֹרֵב֒ וְהִכִּ֣יתָ בַצּ֗וּר וְיָצְא֥וּ מִמֶּ֛נּוּ מַ֖יִם,**מַ**לֵּא **יָ**דֵֽינוּ **מִ**בִּרְכוֹתֶֽיךָ, **מֵ**עֹֽשֶׁר **מַ**תְּנוֹת **יָ**דֶֽיךָ:
+**בִּזְכוּת** הנס שנעשה בצור שכתוב בו הִנְנִ֣י עֹמֵד֩ לְפָנֶ֨יךָ שָּׁ֥ם ׀ עַֽל־הַצּוּר֮ בְּחֹרֵב֒ וְהִכִּ֣יתָ בַצּ֗וּר וְיָצְא֥וּ מִמֶּ֛נּוּ מַ֖יִם, **מַ**לֵּא **יָ**דֵֽינוּ **מִ**בִּרְכוֹתֶֽיךָ, **מֵ**עֹֽשֶׁר **מַ**תְּנוֹת **יָ**דֶֽיךָ:
 
 
 ###### Leshon Chakhamim, Part II 12:18

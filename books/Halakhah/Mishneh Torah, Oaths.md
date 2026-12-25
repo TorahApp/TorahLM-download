@@ -589,7 +589,7 @@ Similarly, one is not liable for oaths involving exaggerations or unintentional 
 שְׁבוּעָה שֶׁל שְׁגָגוֹת כֵּיצַד. אִם שְׁבוּעַת הָעֵדוּת אוֹ הַפִּקָּדוֹן הִיא כְּגוֹן שֶׁשָּׁגַג בְּפִקָּדוֹן וּבְעֵדוּת שֶׁהוּא פָּטוּר מִכְּלוּם כְּמוֹ שֶּׁבֵּאַרְנוּ. וְאִם שְׁבוּעַת שָׁוְא הִיא כְּגוֹן שֶׁנִּשְׁבַּע שֶׁלֹּא יִלְבַּשׁ תְּפִלִּין וְלֹא יָדַע שֶׁהַתְּפִלִּין מִצְוָה. וְאִם שְׁבוּעַת שֶׁקֶר הִיא כְּגוֹן שֶׁנִּשְׁבַּע שֶׁלֹּא אָכַל וְנִזְכַּר שֶׁאָכַל. אוֹ שֶׁנִּשְׁבַּע שֶׁלֹּא יֹאכַל וְשָׁכַח וְאָכַל. אוֹ שֶׁלֹּא תֵּהָנֶה אִשְׁתּוֹ לוֹ מִפְּנֵי שֶׁגָּנְבָה כִּיסוֹ אוֹ שֶׁהִכְּתָה אֶת בְּנוֹ וְנוֹדַע שֶׁלֹּא גָּנְבָה וְשֶׁלֹּא הִכְּתָה. וְכֵן כָּל כַּיּוֹצֵא בָּזֶה:
 
 
-What is meant by an oath taken inadvertently? With regard to a*sh'vuat hapikadon* or a *sh'vuat ha'edut*, it refers to a situation where the person forgot about the entrusted article or the testimony. He is entirely exempt, as we explained. 
+What is meant by an oath taken inadvertently? With regard to a *sh'vuat hapikadon* or a *sh'vuat ha'edut*, it refers to a situation where the person forgot about the entrusted article or the testimony. He is entirely exempt, as we explained. 
 With regard to an oath taken in vain, it refers to a situation where the person took an oath not to wear *tefilin*, but did not know that *tefilin* are a mitzvah. With regard to a false oath, it refers to a situation where the person took an oath that he did not eat and then remembered that he did in fact eat, he took an oath that he would not eat and then forgot and ate, he took an oath that he would not give any satisfaction to his wife because she stole his wallet or beat his son and afterwards, he found out that she did not steal it or beat him. Similar concepts apply in all analogous situations.
 
 
@@ -1082,7 +1082,7 @@ footnotes:
 שְׁבוּעָה שֶׁלֹּא אָכַלְתִּי וְהוּא אָכַל דְּבָרִים שֶׁאֵינָן רְאוּיִין לַאֲכִילָה אוֹ נְבֵלוֹת וּטְרֵפוֹת חַיָּב שֶׁאֲכִילָתָן שְׁמָהּ אֲכִילָה שֶׁכְּבָר הֵן חֲשׁוּבִין אֶצְלוֹ שֶׁהֲרֵי אֲכָלָן. אֲבָל לְהַבָּא שֶׁנִּשְׁבַּע שֶׁלֹּא יֹאכַל וְנִקְרָה מִקְרֶה וַאֲכָלָן אֵינָהּ אֲכִילָה כְּמוֹ שֶׁבֵּאַרְנוּ:
 
 
-[When a person said: "I am taking] an oath that I did not eat," and he ate articles that were not fit to be eaten or he partook of a *nevelah* or a*trefe*, he is liable. Eating them is considered eating, because they are important to him, as evidenced by his having eaten them.¹⁶ With regard to the future, by contrast, i.e., he took an oath that he would not eat and then in an extraordinary instance, he ate them, this is not considered eating, as we explained [above].
+[When a person said: "I am taking] an oath that I did not eat," and he ate articles that were not fit to be eaten or he partook of a *nevelah* or a *trefe*, he is liable. Eating them is considered eating, because they are important to him, as evidenced by his having eaten them.¹⁶ With regard to the future, by contrast, i.e., he took an oath that he would not eat and then in an extraordinary instance, he ate them, this is not considered eating, as we explained [above].
 
 footnotes:
 ¹⁶ Even before he took his oath.
@@ -1144,7 +1144,7 @@ footnotes:
 שְׁבוּעָה שֶׁלֹּא אֹכַל תְּמָרִים וּנְבֵלוֹת וּטְרֵפוֹת וְאָכַל כְּזַיִת נְבֵלָה אוֹ טְרֵפָה חַיָּב אַף מִשּׁוּם שְׁבוּעַת בִּטּוּי שֶׁהֲרֵי כָּלַל דְּבָרִים הָאֲסוּרִין עִם דְּבָרִים הַמֻּתָּרִין. וּמִתּוֹךְ שֶׁחָלָה שְׁבוּעָה עַל הַתְּמָרִים חָלָה עַל דְּבָרִים הָאֲסוּרִים כְּמוֹ שֶׁבֵּאַרְנוּ:
 
 
-[When a person says: "I am taking] an oath that I will not eat dates, a *nevelah* or a *trefe*," and he ate an olive-sized portion of a*nevelah* or a *trefe*, he is liable also²⁵ for [taking] a [false] *sh'vuat bitui*.²⁶ For he included forbidden entities together with permitted entities. Since the oath took effect with regard to the dates, it also takes effect with regard to the forbidden entities, as we explained.²⁷
+[When a person says: "I am taking] an oath that I will not eat dates, a *nevelah* or a *trefe*," and he ate an olive-sized portion of a *nevelah* or a *trefe*, he is liable also²⁵ for [taking] a [false] *sh'vuat bitui*.²⁶ For he included forbidden entities together with permitted entities. Since the oath took effect with regard to the dates, it also takes effect with regard to the forbidden entities, as we explained.²⁷
 
 footnotes:
 ²⁵ I.e., in addition to violating the prohibition against forbidden foods.
@@ -1241,7 +1241,7 @@ footnotes:
 
 
 When a person takes an oath to fulfill a mitzvah and fails to fulfill it, he is not liable for not fulfilling a *sh'vuat bitui*.⁴²
-What is implied? A person took an oath to make a *lulav* or a*sukkah*, to give charity, or to testify on behalf [of a colleague] if he knew testimony [that could affect him]. If he did not make [these articles], give [the charity], or testify, he is exempt for [not fulfilling his] *sh'vuat bitui*. For a *sh'vuat bitui* takes effect only with regard to matters left to one's choice - [i.e., matters that] if he wants to, he may perform and if he does not want to, he need not perform, as implied by [Leviticus 5:4]: "whether he will do harm or do good."
+What is implied? A person took an oath to make a *lulav* or a *sukkah*, to give charity, or to testify on behalf [of a colleague] if he knew testimony [that could affect him]. If he did not make [these articles], give [the charity], or testify, he is exempt for [not fulfilling his] *sh'vuat bitui*. For a *sh'vuat bitui* takes effect only with regard to matters left to one's choice - [i.e., matters that] if he wants to, he may perform and if he does not want to, he need not perform, as implied by [Leviticus 5:4]: "whether he will do harm or do good."
 Therefore whenever anyone takes an oath to harm another person, he is exempt from a *sh'vuat bitui*, e.g., he takes an oath to strike so-and-so, to curse him, steal his money, or deliver him to the control of a man of force. [The rationale is that] he is commanded not to do [these things]. It appears to me that he is liable for lashes for taking an oath in vain.⁴³
 
 footnotes:

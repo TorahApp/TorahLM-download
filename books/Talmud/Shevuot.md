@@ -4678,7 +4678,7 @@ The Gemara asks: **And what is the measure of** that **tarrying? Rabbi Yitzḥak
 תָּנוּ רַבָּנַן: קִידָּה – עַל אַפַּיִם, וְכֵן הוּא אוֹמֵר: ״וַתִּקֹּד בַּת שֶׁבַע אַפַּיִם אֶרֶץ״. כְּרִיעָה – עַל בִּרְכַּיִם, וְכֵן הוּא אוֹמֵר: ״מִכְּרֹעַ עַל בִּרְכָּיו״. הִשְׁתַּחֲוָאָה – זוֹ פִּישּׁוּט יָדַיִם וְרַגְלַיִם, וְכֵן אוֹמֵר: ״הֲבוֹא נָבוֹא אֲנִי וְאִמְּךָ וְאַחֶיךָ לְהִשְׁתַּחֲוֹת לְךָ אָרְצָה״.
 
 
-The Gemara discusses the different forms of bowing in greater detail. **The Sages taught:** The term ***kidda*** indicates falling **upon** one’s **face, and so** the verse **states: “Then Bathsheba bowed [*vatikkod*] with her face to the ground”** (I Kings 1:31). ***Keria*** means descending **upon** one’s **knees, and so** the verse **states** with regard to Solomon: “He rose from before the altar of the Lord, **from kneeling [*mikero’a*] upon his knees”** (I Kings 8:54). ***Hishtaḥava’a*, this** is prostrating oneself while **spreading**one’s **arms and legs** in total submission, **and so** the verse **states** that Jacob asked, in response to Joseph’s relating of his dream: **“Shall I and your mother and your brothers indeed come to bow down [*lehishtaḥavot*] to you to the ground”** (Genesis 37:10), i.e., spread out completely on the ground.
+The Gemara discusses the different forms of bowing in greater detail. **The Sages taught:** The term ***kidda*** indicates falling **upon** one’s **face, and so** the verse **states: “Then Bathsheba bowed [*vatikkod*] with her face to the ground”** (I Kings 1:31). ***Keria*** means descending **upon** one’s **knees, and so** the verse **states** with regard to Solomon: “He rose from before the altar of the Lord, **from kneeling [*mikero’a*] upon his knees”** (I Kings 8:54). ***Hishtaḥava’a*, this** is prostrating oneself while **spreading** one’s **arms and legs** in total submission, **and so** the verse **states** that Jacob asked, in response to Joseph’s relating of his dream: **“Shall I and your mother and your brothers indeed come to bow down [*lehishtaḥavot*] to you to the ground”** (Genesis 37:10), i.e., spread out completely on the ground.
 
 
 ###### Shevuot 16b:10
@@ -6548,7 +6548,7 @@ If he said: On my **oath I will not eat, and he ate foods that are inedible or d
 **גְּמָ׳** אָמַר רַבִּי חִיָּיא בַּר אָבִין אָמַר שְׁמוּאֵל: ״שְׁבוּעָה שֶׁלֹּא אוֹכַל״, וְשָׁתָה – חַיָּיב. אִיבָּעֵית אֵימָא סְבָרָא, וְאִיבָּעֵית אֵימָא קְרָא.
 
 
-**GEMARA:** **Rabbi Ḥiyya bar Avin says** that **Shmuel says:** If one said: On my **oath I will not eat, and** then **he drank,** he is **liable. If you wish,** you may **propose a logical argument** for this ruling, **and if you wish,** you may **cite a verse** to explain it.
+**GEMARA: Rabbi Ḥiyya bar Avin says** that **Shmuel says:** If one said: On my **oath I will not eat, and** then **he drank,** he is **liable. If you wish,** you may **propose a logical argument** for this ruling, **and if you wish,** you may **cite a verse** to explain it.
 
 
 ###### Shevuot 22b:17
@@ -8445,7 +8445,7 @@ The Rabbis **said to him: No, if you said** that one is liable **for** breaking 
 **גְּמָ׳** תָּנוּ רַבָּנַן: יָכוֹל נִשְׁבַּע לְבַטֵּל אֶת הַמִּצְוָה וְלֹא בִּיטֵּל, יְהֵא חַיָּיב? תַּלְמוּד לוֹמַר: ״לְהָרַע אוֹ לְהֵיטִיב״ – מָה הֲטָבָה רְשׁוּת, אַף הֲרָעָה רְשׁוּת; אוֹצִיא נִשְׁבַּע לְבַטֵּל אֶת הַמִּצְוָה וְלֹא בִּיטֵּל, שֶׁהוּא פָּטוּר.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: One **might** have thought that when **one takes an oath to refrain** from performing **a mitzva and he does not refrain, he would be liable** to bring an offering for an oath on an utterance. To counter this, **the verse states: “To do evil, or to do good”** (Leviticus 5:4). **Just as doing good** is referring to an oath about **an optional** action, **so too, doing evil** is referring to an oath about **an optional** action. **I will** therefore **exclude** from liability one who **takes an oath to refrain from** performing **a mitzva and does not refrain,** so **that he is exempt** from bringing the offering.
+**GEMARA: The Sages taught** in a *baraita*: One **might** have thought that when **one takes an oath to refrain** from performing **a mitzva and he does not refrain, he would be liable** to bring an offering for an oath on an utterance. To counter this, **the verse states: “To do evil, or to do good”** (Leviticus 5:4). **Just as doing good** is referring to an oath about **an optional** action, **so too, doing evil** is referring to an oath about **an optional** action. **I will** therefore **exclude** from liability one who **takes an oath to refrain from** performing **a mitzva and does not refrain,** so **that he is exempt** from bringing the offering.
 
 
 ###### Shevuot 27a:5
@@ -9062,7 +9062,7 @@ Avimi asked him further: If one said: On my **oath I will not eat ten and** on m
 **מַתְנִי׳** אֵיזוֹ הִיא שְׁבוּעַת שָׁוְא? נִשְׁבַּע לְשַׁנּוֹת אֶת הַיָּדוּעַ לָאָדָם – אָמַר עַל הָעַמּוּד שֶׁל אֶבֶן שֶׁהוּא שֶׁל זָהָב, וְעַל הָאִישׁ שֶׁהוּא אִשָּׁה, וְעַל הָאִשָּׁה שֶׁהִיא אִישׁ;
 
 
-**MISHNA:** **Which** oath **is an oath** taken **in vain,** mentioned in the previous mishna (27b)? It is when one **takes an oath to deny that which is known to people** to be true, for example, one **says about a stone column that it is** made **of gold, or about a man that he is a woman, or about a woman that she is a man.**
+**MISHNA: Which** oath **is an oath** taken **in vain,** mentioned in the previous mishna (27b)? It is when one **takes an oath to deny that which is known to people** to be true, for example, one **says about a stone column that it is** made **of gold, or about a man that he is a woman, or about a woman that she is a man.**
 
 
 ###### Shevuot 29a:3
@@ -9318,7 +9318,7 @@ With regard to **both this,** an oath on an utterance, **and that,** an oath tak
 **גְּמָ׳** אָמַר שְׁמוּאֵל: כׇּל הָעוֹנֶה ״אָמֵן״ אַחַר שְׁבוּעָה – כְּמוֹצִיא שְׁבוּעָה בְּפִיו דָּמֵי, דִּכְתִיב: ״וְאָמְרָה הָאִשָּׁה אָמֵן אָמֵן״.
 
 
-**GEMARA:** **Shmuel says: Anyone who answers amen after** being administered **an oath is like one who expresses an oath with his** own **mouth, as it is written** in the context of the oath administered to a *sota*, a woman suspected by her husband of having been unfaithful: **“And the woman shall say: Amen, amen”** (Numbers 5:22).
+**GEMARA: Shmuel says: Anyone who answers amen after** being administered **an oath is like one who expresses an oath with his** own **mouth, as it is written** in the context of the oath administered to a *sota*, a woman suspected by her husband of having been unfaithful: **“And the woman shall say: Amen, amen”** (Numbers 5:22).
 
 
 ###### Shevuot 29b:10
@@ -9406,7 +9406,7 @@ The Gemara asks: **But** since his statement can be derived from tannaitic sourc
 מַתְנִי׳ **שְׁבוּעַת הָעֵדוּת** נוֹהֶגֶת בַּאֲנָשִׁים וְלֹא בְּנָשִׁים, בִּרְחוֹקִין וְלֹא בִּקְרוֹבִין, בִּכְשֵׁרִין וְלֹא בִּפְסוּלִין; וְאֵינָהּ נוֹהֶגֶת אֶלָּא בִּרְאוּיִן לְהָעִיד.
 
 
-**MISHNA:** **The oath of testimony is practiced with regard to men but not with regard to women, with regard to non-relatives** of the litigants **but not with regard to relatives, with regard to** those **fit** to testify **but not with regard to** those **unfit** to testify due to a transgression that they performed. **And** the oath of testimony **is practiced only with regard to** those **fit to testify.**
+**MISHNA: The oath of testimony is practiced with regard to men but not with regard to women, with regard to non-relatives** of the litigants **but not with regard to relatives, with regard to** those **fit** to testify **but not with regard to** those **unfit** to testify due to a transgression that they performed. **And** the oath of testimony **is practiced only with regard to** those **fit to testify.**
 
 
 ###### Shevuot 30a:2
@@ -10097,7 +10097,7 @@ If **there were two sets of witnesses** that took the oath of testimony, and **t
 **גְּמָ׳** אָמַר שְׁמוּאֵל: רָאוּהוּ שֶׁרָץ אַחֲרֵיהֶן, אָמְרוּ לוֹ: ״מָה אַתָּה רָץ אַחֲרֵינוּ? שְׁבוּעָה שֶׁאֵין אָנוּ יוֹדְעִין לָךְ עֵדוּת״ – פְּטוּרִין, עַד שֶׁיִּשְׁמְעוּ מִפִּיו. מַאי קָא מַשְׁמַע לַן? תְּנֵינָא: שִׁילַּח בְּיַד עַבְדּוֹ, אוֹ שֶׁאָמַר לָהֶן הַנִּתְבָּע: ״מַשְׁבִּיעַ אֲנִי עֲלֵיכֶם, שֶׁאִם אַתֶּם יוֹדְעִין לוֹ עֵדוּת – שֶׁתָּבוֹאוּ וּתְעִידוּהוּ״ – הֲרֵי אֵלּוּ פְּטוּרִים,
 
 
-**GEMARA:** **Shmuel says:** If the witnesses **saw** the plaintiff **pursuing them,** and **they said to him:** For **what** reason **are you pursuing us?** On our **oath we do not know** any **testimony on your** behalf, they are **exempt, until they will hear** a demand to testify directly **from his mouth.** The Gemara asks: **What is** Shmuel **teaching us? We learn** this in a mishna (35a): If the plaintiff **sent** a request for testimony **with his servant, or** if **the respondent said to** the potential witnesses: **I administer an oath to you that if you know** any **testimony on behalf of** the plaintiff, i.e., my opponent in the litigation, **you will come and testify on his behalf,** and they took a false oath that they have no knowledge of the incident, **they are exempt,**
+**GEMARA: Shmuel says:** If the witnesses **saw** the plaintiff **pursuing them,** and **they said to him:** For **what** reason **are you pursuing us?** On our **oath we do not know** any **testimony on your** behalf, they are **exempt, until they will hear** a demand to testify directly **from his mouth.** The Gemara asks: **What is** Shmuel **teaching us? We learn** this in a mishna (35a): If the plaintiff **sent** a request for testimony **with his servant, or** if **the respondent said to** the potential witnesses: **I administer an oath to you that if you know** any **testimony on behalf of** the plaintiff, i.e., my opponent in the litigation, **you will come and testify on his behalf,** and they took a false oath that they have no knowledge of the incident, **they are exempt,**
 
 
 
@@ -10634,7 +10634,7 @@ In a case where the plaintiff said to the witnesses: **I administer an oath to y
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: מַשְׁבִּיעַ עֵדֵי קְנָס, מַהוּ?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: In a case where **one administers an oath to witnesses concerning a fine** if they do not come and testify that one performed an action that renders him liable to pay a sum fixed by the Torah as penalty for that action, **what is** the *halakha*? Is it like any other case of an oath administered to witnesses in monetary matters or not?
+**GEMARA: A dilemma was raised before** the Sages: In a case where **one administers an oath to witnesses concerning a fine** if they do not come and testify that one performed an action that renders him liable to pay a sum fixed by the Torah as penalty for that action, **what is** the *halakha*? Is it like any other case of an oath administered to witnesses in monetary matters or not?
 
 
 ###### Shevuot 33a:9
@@ -12654,7 +12654,7 @@ If the claimant **said to him: You injured me and caused me a wound, and** the d
 **גְּמָ׳** רַב אַחָא בַּר הוּנָא וְרַב שְׁמוּאֵל בְּרֵיהּ דְּרַבָּה בַּר בַּר חָנָה וְרַב יִצְחָק בְּרֵיהּ דְּרַב יְהוּדָה, תְּנוֹ שְׁבוּעוֹת בֵּי רַבָּה. פְּגַע בְּהוּ רַב כָּהֲנָא, אָמַר
 
 
-**GEMARA:** **Rav Aḥa bar Huna and Rav Shmuel, son of Rabba bar bar Ḥana, and Rav Yitzḥak, son of Rav Yehuda, studied** tractate ***Shevuot*** in **the study hall of Rabba. Rav Kahana encountered them** and inquired with regard to a matter in the mishna. He **said**
+**GEMARA: Rav Aḥa bar Huna and Rav Shmuel, son of Rabba bar bar Ḥana, and Rav Yitzḥak, son of Rav Yehuda, studied** tractate ***Shevuot*** in **the study hall of Rabba. Rav Kahana encountered them** and inquired with regard to a matter in the mishna. He **said**
 
 
 
@@ -13488,7 +13488,7 @@ If one **claimed** that another owes **him vessels and land, and** the defendant
 **גְּמָ׳** הֵיכִי מַשְׁבְּעִינַן לֵיהּ? אָמַר רַב יְהוּדָה אָמַר רַב: מַשְׁבִּיעִין אוֹתוֹ בִּשְׁבוּעָה הָאֲמוּרָה בְּתוֹרָה, דִּכְתִיב: ״וְאַשְׁבִּיעֲךָ בַּה׳ אֱלֹהֵי הַשָּׁמַיִם״.
 
 
-**GEMARA:** **How** does the court **administer an oath to** someone who is liable to take an oath? **Rav Yehuda says** that **Rav says:** The court **administers to him the oath stated in the Torah, as it is written** in Abraham’s instruction to his servant: **“And I will make you swear by the Lord, the God of heaven”** (Genesis 24:3).
+**GEMARA: How** does the court **administer an oath to** someone who is liable to take an oath? **Rav Yehuda says** that **Rav says:** The court **administers to him the oath stated in the Torah, as it is written** in Abraham’s instruction to his servant: **“And I will make you swear by the Lord, the God of heaven”** (Genesis 24:3).
 
 
 ###### Shevuot 38b:21
@@ -15107,7 +15107,7 @@ The Gemara asks: **But doesn’t Rav Huna say** that in the case of **a person o
 **מַתְנִי׳** וְאֵלּוּ דְּבָרִים שֶׁאֵין נִשְׁבָּעִין עֲלֵיהֶן: הָעֲבָדִים וְהַשְּׁטָרוֹת וְהַקַּרְקָעוֹת וְהַהֶקְדֵּשׁוֹת. אֵין בָּהֶן תַּשְׁלוּמֵי כֶפֶל וְלֹא תַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה, שׁוֹמֵר חִנָּם אֵינוֹ נִשְׁבָּע, נוֹשֵׂא שָׂכָר אֵינוֹ מְשַׁלֵּם.
 
 
-**MISHNA:** **And these are items concerning which one does not take an oath** by Torah law: Canaanite **slaves, and** financial **documents, and land, and consecrated** property. **In** a case where **these** items are stolen, **there is no payment of double** the principal, **nor is there payment of four or five** times the principal in a case where one stole a consecrated animal and slaughtered or sold it. **An unpaid bailee** who lost one of these items **does not take an oath** that he was not negligent in safeguarding it, and **a paid bailee does not pay** for the loss or theft of one of these items.
+**MISHNA: And these are items concerning which one does not take an oath** by Torah law: Canaanite **slaves, and** financial **documents, and land, and consecrated** property. **In** a case where **these** items are stolen, **there is no payment of double** the principal, **nor is there payment of four or five** times the principal in a case where one stole a consecrated animal and slaughtered or sold it. **An unpaid bailee** who lost one of these items **does not take an oath** that he was not negligent in safeguarding it, and **a paid bailee does not pay** for the loss or theft of one of these items.
 
 
 ###### Shevuot 42b:13
@@ -15151,7 +15151,7 @@ The Gemara asks: **But doesn’t Rav Huna say** that in the case of **a person o
 **גְּמָ׳** תַּשְׁלוּמֵי כֶפֶל מְנָלַן? דְּתָנוּ רַבָּנַן: ״עַל כׇּל דְּבַר פֶּשַׁע״ – כְּלָל; ״עַל שׁוֹר״ וְ״עַל חֲמוֹר״ וְ״עַל שֶׂה״ וְ״עַל שַׂלְמָה״ – פְּרָט; ״עַל כׇּל אֲבֵדָה״ – חָזַר וְכָלַל.
 
 
-**GEMARA:** **From where do we** derive that one is exempt from the **payment of double** the principal with regard to the items mentioned in the mishna? It is **as the Sages taught** in a *baraita* with regard to the verse that discusses double payment: “For every matter of trespass, whether it be for an ox, for a donkey, for a sheep, for clothing, or for any manner of lost thing…he shall pay double to his neighbor” (Exodus 22:8). This verse is expounded in the following manner: The phrase **“for every matter of trespass” is a generalization;** the phrase **“whether it be for an ox, for a donkey, for a sheep, for clothing” is a detail;** and when the verse states: **“Or for any manner of lost thing,” it then generalized again.**
+**GEMARA: From where do we** derive that one is exempt from the **payment of double** the principal with regard to the items mentioned in the mishna? It is **as the Sages taught** in a *baraita* with regard to the verse that discusses double payment: “For every matter of trespass, whether it be for an ox, for a donkey, for a sheep, for clothing, or for any manner of lost thing…he shall pay double to his neighbor” (Exodus 22:8). This verse is expounded in the following manner: The phrase **“for every matter of trespass” is a generalization;** the phrase **“whether it be for an ox, for a donkey, for a sheep, for clothing” is a detail;** and when the verse states: **“Or for any manner of lost thing,” it then generalized again.**
 
 
 ###### Shevuot 42b:17
@@ -15432,7 +15432,7 @@ If in that case the debtor said: **You lent me a *sela* on** the basis of that c
 **גְּמָ׳** אַהֵיָיא? אִילֵּימָא אַסֵּיפָא – וְתִיפּוֹק לֵיהּ דִּשְׁבוּעָה גַּבֵּי מַלְוֶה!
 
 
-**GEMARA:** **To which** case is the final statement in the mishna, which says the creditor is the one who takes the oath, referring? **If we say** it is referring **to** the case in **the latter clause** of the mishna, where the debtor claims that the collateral was worth more than the loan, **derive** this *halakha* from the fact **that** the **oath is** anyway taken **by the creditor,** as he is the defendant in this case. The additional statement is superfluous.
+**GEMARA: To which** case is the final statement in the mishna, which says the creditor is the one who takes the oath, referring? **If we say** it is referring **to** the case in **the latter clause** of the mishna, where the debtor claims that the collateral was worth more than the loan, **derive** this *halakha* from the fact **that** the **oath is** anyway taken **by the creditor,** as he is the defendant in this case. The additional statement is superfluous.
 
 
 ###### Shevuot 43b:2
@@ -15699,7 +15699,7 @@ The Gemara rejects this suggestion: **No, actually,** the statement of Rabban Sh
 מַתְנִי׳ **כׇּל הַנִּשְׁבָּעִין** שֶׁבַּתּוֹרָה – נִשְׁבָּעִין וְלֹא מְשַׁלְּמִין. וְאֵלּוּ נִשְׁבָּעִין וְנוֹטְלִין: הַשָּׂכִיר, וְהַנִּגְזָל, וְהַנֶּחְבָּל, וְשֶׁכְּנֶגְדּוֹ חָשׁוּד עַל הַשְּׁבוּעָה, וְחֶנְוָנִי עַל פִּנְקָסוֹ.
 
 
-**MISHNA:** **All** those **who take an oath that** is legislated **by the Torah take an oath and do not pay.** By Torah law, one takes an oath only in order to exempt himself from a monetary claim. **And these** litigants **take** a rabbinically instituted **oath and receive** possession of the disputed funds or property, i.e., their claim is upheld by means of the oath, even though they are not in possession of the property in question: **A hired worker** who claims that he has not received his wages; **and one who was robbed** and sues the person who robbed him; **and one who was injured,** who claims compensation from the person who injured him; **and one whose opposing** litigant is **suspect with regard to the** taking of an **oath.** When a person suspected of taking false oaths is liable to take an oath in order to exempt himself, the claimant takes an oath instead and receives payment. **And a storekeeper** relying **on his ledger** also takes an oath and is paid.
+**MISHNA: All** those **who take an oath that** is legislated **by the Torah take an oath and do not pay.** By Torah law, one takes an oath only in order to exempt himself from a monetary claim. **And these** litigants **take** a rabbinically instituted **oath and receive** possession of the disputed funds or property, i.e., their claim is upheld by means of the oath, even though they are not in possession of the property in question: **A hired worker** who claims that he has not received his wages; **and one who was robbed** and sues the person who robbed him; **and one who was injured,** who claims compensation from the person who injured him; **and one whose opposing** litigant is **suspect with regard to the** taking of an **oath.** When a person suspected of taking false oaths is liable to take an oath in order to exempt himself, the claimant takes an oath instead and receives payment. **And a storekeeper** relying **on his ledger** also takes an oath and is paid.
 
 
 ###### Shevuot 44b:9
@@ -17120,7 +17120,7 @@ The Gemara asks: Isn’t **that taught explicitly** in a *baraita*? It teaches: 
 מַתְנִי׳ **אַרְבָּעָה שׁוֹמְרִין** הֵן: שׁוֹמֵר חִנָּם וְהַשּׁוֹאֵל, נוֹשֵׂא שָׂכָר וְהַשּׂוֹכֵר.
 
 
-**MISHNA:** **There are four** types of **bailees,** to whom different *halakhot* apply. They are as follows: **An unpaid bailee,** who receives no compensation for safeguarding the item in his care; **and a borrower,** who receives an item on loan for his own use without paying a rental fee; **a paid bailee,** who is paid a salary for safeguarding the deposited item; **and a renter,** i.e., one who pays a fee for the use of an item or animal.
+**MISHNA: There are four** types of **bailees,** to whom different *halakhot* apply. They are as follows: **An unpaid bailee,** who receives no compensation for safeguarding the item in his care; **and a borrower,** who receives an item on loan for his own use without paying a rental fee; **a paid bailee,** who is paid a salary for safeguarding the deposited item; **and a renter,** i.e., one who pays a fee for the use of an item or animal.
 
 
 ###### Shevuot 49a:5

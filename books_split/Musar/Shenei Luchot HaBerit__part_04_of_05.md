@@ -11892,7 +11892,7 @@ Commandment 400 deals with the rules governing the laws of inheritance.
 [https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Pinchas,_Ner%20Mitzvah/r/3](https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Pinchas,_Ner%20Mitzvah/r/3)
 
 
-**ת"א**מצות תמידין בכל יום.
+**ת"א** מצות תמידין בכל יום.
 
 
 Commandment 401 deals with the daily communal sacrifices to be offered in the Temple.
@@ -11914,7 +11914,7 @@ Commandment 402 deals with the additonal communal sacrifice to be offered on eac
 [https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Pinchas,_Ner%20Mitzvah/r/5](https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Pinchas,_Ner%20Mitzvah/r/5)
 
 
-**ת"ג**מצות קרבן מוסף בכל חודש וחודש.
+**ת"ג** מצות קרבן מוסף בכל חודש וחודש.
 
 
 Commandment 403 deals with the additional communal sacrifices to be offered on the first of each month.
@@ -12972,7 +12972,7 @@ Commandment 420 requires us to recite the קריאת שמע twice daily.
 [https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Vaetchanan,_Ner%20Mitzvah/r/9](https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Vaetchanan,_Ner%20Mitzvah/r/9)
 
 
-**תכ"א**לקשור תפילין ביד.
+**תכ"א** לקשור תפילין ביד.
 
 
 Commandment 421 instructs us to put phylacteries on our arm.
@@ -13027,7 +13027,7 @@ Commandment 425 forbids us to make covenants with any of the seven Canaanite nat
 [https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Vaetchanan,_Ner%20Mitzvah/r/14](https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Vaetchanan,_Ner%20Mitzvah/r/14)
 
 
-**תכ"ו**שלא לחון ולחמול על אחד מעובדי עבודה זרה, שנאמר (שם) ולא תחנם.
+**תכ"ו** שלא לחון ולחמול על אחד מעובדי עבודה זרה, שנאמר (שם) ולא תחנם.
 
 
 Commandment 426 forbids any display of kindness or mercy towards any idol worshippers. The Torah (7,2) writes: לא תחנם.
@@ -13038,7 +13038,7 @@ Commandment 426 forbids any display of kindness or mercy towards any idol worshi
 [https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Vaetchanan,_Ner%20Mitzvah/r/15](https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Vaetchanan,_Ner%20Mitzvah/r/15)
 
 
-**תכ"ז**שלא להתחתן בגוים:
+**תכ"ז** שלא להתחתן בגוים:
 
 
 Commandment 427 forbids intermarriage with any of these nations (7,23).
@@ -14832,7 +14832,7 @@ Commandment 453 provides a way to offer sacrifices that originate outside the Ho
 [https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Re%27eh,_Ner%20Mitzvah/r/20](https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Re%27eh,_Ner%20Mitzvah/r/20)
 
 
-**תנ"ד תנ"ה**שלא להוסיף אמצות תורה ולא לגרוע, שנאמר (דברים יג, א) לא תוסיף עליו ולא תגרע ממנו.
+**תנ"ד תנ"ה** שלא להוסיף אמצות תורה ולא לגרוע, שנאמר (דברים יג, א) לא תוסיף עליו ולא תגרע ממנו.
 
 
 Commandments 454 and 455 warn us neither to add nor to subtract from the commandments. The Torah (13,1) writes: "Neither add to it nor take away from it."
@@ -14865,7 +14865,7 @@ Commandment 457 prohibits the seducing of any Jew to serve idols. The Torah (13,
 [https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Re%27eh,_Ner%20Mitzvah/r/23](https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Re%27eh,_Ner%20Mitzvah/r/23)
 
 
-**תנ"ח**שלא לאהוב את המסית, שנאמר (שם ט) ולא תשמע אליו.
+**תנ"ח** שלא לאהוב את המסית, שנאמר (שם ט) ולא תשמע אליו.
 
 
 Commandment 458 forbids us to extend our love to a מסית, seducer, (in the sense of missionary for another religion). The Torah (13,9) writes: "and do not listen to him and show him no pity, etc.."
@@ -14953,7 +14953,7 @@ Commandment 465 prohibits the rebuilding of such a town. The Torah (13,17) state
 [https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Re%27eh,_Ner%20Mitzvah/r/31](https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Re%27eh,_Ner%20Mitzvah/r/31)
 
 
-**תס"ו**שלא להנות בממון עיר הנדחת, שנאמר (שם יח) ולא ידבק בידך מאומה.
+**תס"ו** שלא להנות בממון עיר הנדחת, שנאמר (שם יח) ולא ידבק בידך מאומה.
 
 
 Commandment 466 prohibits us from deriving any benefit from the property or belongings of any of the citizens of such a city. The Torah (13,18) writes: "Let nothing that has been doomed stick to your hand."
@@ -15063,7 +15063,7 @@ Commandments 475 and 476 provide for שמטת כספים, the relinquishing of o
 [https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Re%27eh,_Ner%20Mitzvah/r/41](https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Re%27eh,_Ner%20Mitzvah/r/41)
 
 
-**תע"ז**לנגוש את הנכרי, שנאמר (שם ג) את הנכרי תגוש.
+**תע"ז** לנגוש את הנכרי, שנאמר (שם ג) את הנכרי תגוש.
 
 
 Commandment 477 instructs us to dun the pagan (during that year if he has not repaid his debts to us). The Torah (15,3) writes: "You shall dun the stranger."
@@ -16025,7 +16025,7 @@ When the Torah goes on כברכת ה' אלוקיך this is a warning that we sho
 [https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Shoftim,_Ner%20Mitzvah/r/1](https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Torah%20Shebikhtav,_Shoftim,_Ner%20Mitzvah/r/1)
 
 
-זה שמו אשר יקראו לו**שש מעלות לכסא**:
+זה שמו אשר יקראו לו **שש מעלות לכסא**:
 
 
 This section is named **שש מעלות לכסא**.
@@ -24314,7 +24314,7 @@ footnotes:
 [https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Asara%20Hillulim,_Shaar%20HaYichud/r/5](https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Asara%20Hillulim,_Shaar%20HaYichud/r/5)
 
 
-**נמצא** **ש**מע ישראל י"י מחוייב המציאות היה הוה ויהיה:
+**נמצא ש**מע ישראל י"י מחוייב המציאות היה הוה ויהיה:
 
 
 ###### Shenei Luchot HaBerit, Asara Hillulim, Shaar HaYichud 6
@@ -24346,7 +24346,7 @@ footnotes:
 [https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Asara%20Hillulim,_Shaar%20HaYichud/r/9](https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Asara%20Hillulim,_Shaar%20HaYichud/r/9)
 
 
-**להתפלל לו לבדו** **ש**ומע תפלה עדיו יבואו כל בשר לעבדו ולא לזולתו אף להש"י מלאכי עליון מליצים בתפלתו:
+**להתפלל לו לבדו ש**ומע תפלה עדיו יבואו כל בשר לעבדו ולא לזולתו אף להש"י מלאכי עליון מליצים בתפלתו:
 
 
 ###### Shenei Luchot HaBerit, Asara Hillulim, Shaar HaYichud 10
@@ -24370,7 +24370,7 @@ footnotes:
 [https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Asara%20Hillulim,_Shaar%20HaYichud/r/12](https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Asara%20Hillulim,_Shaar%20HaYichud/r/12)
 
 
-**נבואת משה** **ע**בד ה' משה איש האלהים לא קם כמוהו ולא יקום:
+**נבואת משה ע**בד ה' משה איש האלהים לא קם כמוהו ולא יקום:
 
 
 ###### Shenei Luchot HaBerit, Asara Hillulim, Shaar HaYichud 13
@@ -24386,7 +24386,7 @@ footnotes:
 [https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Asara%20Hillulim,_Shaar%20HaYichud/r/14](https://torahapp.org/share/book/Shenei%20Luchot%20HaBerit/s/Asara%20Hillulim,_Shaar%20HaYichud/r/14)
 
 
-**לא תשתנה** **ע**די עד לא יחליף האל ולא ימיר דתו. כי הוא אמת ותורתו אשר נתן לעם מרעיתו:
+**לא תשתנה ע**די עד לא יחליף האל ולא ימיר דתו. כי הוא אמת ותורתו אשר נתן לעם מרעיתו:
 
 
 ###### Shenei Luchot HaBerit, Asara Hillulim, Shaar HaYichud 15

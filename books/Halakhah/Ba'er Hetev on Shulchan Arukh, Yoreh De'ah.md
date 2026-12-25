@@ -1482,7 +1482,7 @@ The Taz writes that there is also no issue of forbidding eating the limb of a li
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/16:1](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/16:1)
 
 
-**לאכול** **האחרון.** אבל הראשון מותר דהא בשעה ששחטו לא עביד איסורא. וכ' בש"ך והוא משום קנס ודוקא לדידיה אבל לאחרים מותר:
+**לאכול האחרון.** אבל הראשון מותר דהא בשעה ששחטו לא עביד איסורא. וכ' בש"ך והוא משום קנס ודוקא לדידיה אבל לאחרים מותר:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Yoreh De'ah 16:2
@@ -6216,7 +6216,7 @@ The Taz writes that there is also no issue of forbidding eating the limb of a li
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/58:5](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/58:5)
 
 
-**ואם** **הוכתה.** כ' הש"ך ואם הוכה עוף נגד הריאה שלו נראה שצריך בדיקה בריאה והלכך לדידן דאין אנו בקיאין טריפה:
+**ואם הוכתה.** כ' הש"ך ואם הוכה עוף נגד הריאה שלו נראה שצריך בדיקה בריאה והלכך לדידן דאין אנו בקיאין טריפה:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Yoreh De'ah 58:6
@@ -16930,7 +16930,7 @@ The Tur writes that there is no difference whether they are milking for themselv
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/135:18](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/135:18)
 
 
-**מעת** **לעת.** כב"י בשם תשובת הרא"ש ואם לא יוכל לצמצם ישהה המים בתוכו יותר מכ"ד שעות. עכ"ל הש"ך:
+**מעת לעת.** כב"י בשם תשובת הרא"ש ואם לא יוכל לצמצם ישהה המים בתוכו יותר מכ"ד שעות. עכ"ל הש"ך:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Yoreh De'ah 135:19
@@ -20613,7 +20613,7 @@ Sunk. Even in the heavens they are "sunk." The Shakh writes: "It appears that al
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/175:8](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/175:8)
 
 
-**אחת** **או ב'.** אפילו אין בידו לגמרו אלא בידי שמים ומחוסר ג' אסור אפילו בידו לגמרו. טור:
+**אחת או ב'.** אפילו אין בידו לגמרו אלא בידי שמים ומחוסר ג' אסור אפילו בידו לגמרו. טור:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Yoreh De'ah 175:9
@@ -22960,7 +22960,7 @@ Sunk. Even in the heavens they are "sunk." The Shakh writes: "It appears that al
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/192:6](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/192:6)
 
 
-**לאלמן.** דל"ת דבאלמן שבעל כבר לא תקיף יצרי' קמ"ל: **או** **בתולה כו'.** כלומר דגם בבתולה אחר שבעל בעילת מצוה מותר לייחד אע"פ שלא ראתה דם נדות דדם בתולים חמיר ליה כמו דם נדות. ש"ך:
+**לאלמן.** דל"ת דבאלמן שבעל כבר לא תקיף יצרי' קמ"ל: **או בתולה כו'.** כלומר דגם בבתולה אחר שבעל בעילת מצוה מותר לייחד אע"פ שלא ראתה דם נדות דדם בתולים חמיר ליה כמו דם נדות. ש"ך:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Yoreh De'ah 192:7
@@ -28814,7 +28814,7 @@ Sunk. Even in the heavens they are "sunk." The Shakh writes: "It appears that al
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/239:16](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/239:16)
 
 
-**ב'** **פעמים.** והש"ך כתב שאין דברי הרב מוכרחים שהוא למד זה מדין נזיר אבל אינו ענין לשם דדוקא בנזירות נפקא לן בש"ס מקרא דנזיר להזיר אבל בנדרים לא שייך זה וע"ש באריכות:
+**ב' פעמים.** והש"ך כתב שאין דברי הרב מוכרחים שהוא למד זה מדין נזיר אבל אינו ענין לשם דדוקא בנזירות נפקא לן בש"ס מקרא דנזיר להזיר אבל בנדרים לא שייך זה וע"ש באריכות:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Yoreh De'ah 239:17
@@ -29271,7 +29271,7 @@ Sunk. Even in the heavens they are "sunk." The Shakh writes: "It appears that al
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/242:32](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/242:32)
 
 
-**ארבעים** **שנה.** משמע מ' שנה משנולד וכ"פ רש"י והר"ן אבל התוספות (פ"ק דסוטה דף כ"ב ע"ב) פ' משנה שהתחיל ללמוד עד מ' שנה ולא משנה שנולד עכ"ל הש"ך:
+**ארבעים שנה.** משמע מ' שנה משנולד וכ"פ רש"י והר"ן אבל התוספות (פ"ק דסוטה דף כ"ב ע"ב) פ' משנה שהתחיל ללמוד עד מ' שנה ולא משנה שנולד עכ"ל הש"ך:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Yoreh De'ah 242:33
@@ -32976,7 +32976,7 @@ Sunk. Even in the heavens they are "sunk." The Shakh writes: "It appears that al
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/293:2](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/293:2)
 
 
-**עובד** **כוכבים.** והב"ח רוצה להוכיח מש"ס ר"ה דבשל עובד כוכבים אינו נוהג חדש והשיג עליו הט"ז ודחה דבריו ע"ש:
+**עובד כוכבים.** והב"ח רוצה להוכיח מש"ס ר"ה דבשל עובד כוכבים אינו נוהג חדש והשיג עליו הט"ז ודחה דבריו ע"ש:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Yoreh De'ah 293:3
@@ -37398,7 +37398,7 @@ Sunk. Even in the heavens they are "sunk." The Shakh writes: "It appears that al
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/364:6](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/364:6)
 
 
-**במקום** **שמצאו.** וא"צ להוליכו לקברות וכתב מהרש"ל ומה שהאידנא אין נזהרים בזה הוא לפי שאין הארץ שלנו ואין לנו רשות לקבור בכל מקום ואף אם נקבר אותו לשם יש לחוש שהעובדי כוכבים יוציאו אותו כדי לפשוט בגדיו מעליו או משום זלזול ע"כ מוליכין אותו לבה"ק מיוחד עכ"ל:
+**במקום שמצאו.** וא"צ להוליכו לקברות וכתב מהרש"ל ומה שהאידנא אין נזהרים בזה הוא לפי שאין הארץ שלנו ואין לנו רשות לקבור בכל מקום ואף אם נקבר אותו לשם יש לחוש שהעובדי כוכבים יוציאו אותו כדי לפשוט בגדיו מעליו או משום זלזול ע"כ מוליכין אותו לבה"ק מיוחד עכ"ל:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Yoreh De'ah 364:7
@@ -38048,7 +38048,7 @@ Sunk. Even in the heavens they are "sunk." The Shakh writes: "It appears that al
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/378:1](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/378:1)
 
 
-**אסור.**כתב הט"ז נראה דאם לא שלחו לו או שהוא יחידי בעיר אינו חייב לצער עצמו שלא לאכול כלל ומש"ה כתב המחבר דמצוה על שכניו שיאכילוהו שלא יאכל משלו דלכאורה הוא יתור לשון אלא הכוונה דעיקר מצוה על השכנים שלא יגרמו שיצטרך לאכול משלו עד כאן לשונו:
+**אסור.** כתב הט"ז נראה דאם לא שלחו לו או שהוא יחידי בעיר אינו חייב לצער עצמו שלא לאכול כלל ומש"ה כתב המחבר דמצוה על שכניו שיאכילוהו שלא יאכל משלו דלכאורה הוא יתור לשון אלא הכוונה דעיקר מצוה על השכנים שלא יגרמו שיצטרך לאכול משלו עד כאן לשונו:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Yoreh De'ah 378:2

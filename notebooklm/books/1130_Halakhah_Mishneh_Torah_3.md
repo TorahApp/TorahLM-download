@@ -475,7 +475,7 @@ footnotes:
 
 How many shofar blasts is a person required to hear on Rosh Hashanah?¹ Nine.²
 [This figure is derived³ as follows]: The Torah mentions the word תרועה [sounding the shofar] three times⁴ in association with Rosh Hashanah⁵ and the *Yovel*.⁶ Every תרועה must be preceded and followed by a [single] long blast.⁷ According to the oral tradition, we learned that⁸ - whether on Rosh Hashanah or on Yom Kippur of the *Yovel* - all the soundings of the shofar of the seventh month are a single entity.⁹
-Thus, nine shofar blasts must be sounded on both of them: *teki'ah*,¹⁰ *teru'ah,*¹¹*teki'ah;¹² teki'ah, teru'ah,* *teki'ah; teki'ah, teru'ah, teki'ah*.¹³
+Thus, nine shofar blasts must be sounded on both of them: *teki'ah*,¹⁰ *teru'ah,*¹¹ *teki'ah;¹² teki'ah, teru'ah, teki'ah; teki'ah, teru'ah, teki'ah*.¹³
 
 footnotes:
 ¹ according to Torah law?

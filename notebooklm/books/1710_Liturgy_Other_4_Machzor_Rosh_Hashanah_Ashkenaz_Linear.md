@@ -1832,7 +1832,7 @@ and brought us to this season.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha%20for%20Erev%20Rosh%20Hashana,_Ashrei/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha%20for%20Erev%20Rosh%20Hashana,_Ashrei/r/1)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי
+**אַשְׁרֵי** יוֹשְׁבֵי
 
 
 **Fortunate** are those who dwell
@@ -2459,7 +2459,7 @@ Praise God.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha%20for%20Erev%20Rosh%20Hashana,_Ashrei/r/59](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha%20for%20Erev%20Rosh%20Hashana,_Ashrei/r/59)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -2726,7 +2726,7 @@ and my mouth will declare Your praise.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha%20for%20Erev%20Rosh%20Hashana,_Amidah/r/6](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha%20for%20Erev%20Rosh%20Hashana,_Amidah/r/6)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 Blessed are You, Adonoy,
@@ -6073,7 +6073,7 @@ as in the days of old and in earlier years.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha%20for%20Erev%20Rosh%20Hashana,_Kedushah/r/279](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha%20for%20Erev%20Rosh%20Hashana,_Kedushah/r/279)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -6428,7 +6428,7 @@ and say, Amein.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha%20for%20Erev%20Rosh%20Hashana,_Aleinu/r/2](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha%20for%20Erev%20Rosh%20Hashana,_Aleinu/r/2)
 
 
-**עָלֵֽינוּ**לְשַׁבֵּֽחַ
+**עָלֵֽינוּ** לְשַׁבֵּֽחַ
 
 
 **It is** our obligation to praise
@@ -7135,7 +7135,7 @@ and His Name One.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha%20for%20Erev%20Rosh%20Hashana,_Mourner%27s%20Kaddish/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha%20for%20Erev%20Rosh%20Hashana,_Mourner%27s%20Kaddish/r/1)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -8061,7 +8061,7 @@ Adonoy—for the length of days.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Kabbalas%20Shabbos/r/57](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Kabbalas%20Shabbos/r/57)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -8372,7 +8372,7 @@ and say, Amein.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/2](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/2)
 
 
-**בָּרְכוּ**אֶת יְהֹוָה הַמְבֹרָךְ:
+**בָּרְכוּ** אֶת יְהֹוָה הַמְבֹרָךְ:
 
 
 **Bless** Adonoy Who is blessed.
@@ -8383,7 +8383,7 @@ and say, Amein.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/4](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/4)
 
 
-**בָּרוּךְ**יְהֹוָה הַמְבֹרָךְ
+**בָּרוּךְ** יְהֹוָה הַמְבֹרָךְ
 
 
 **Blessed** is Adonoy, Who is blessed
@@ -8405,7 +8405,7 @@ forever and ever.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/6](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/6)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy,
@@ -8670,7 +8670,7 @@ Who brings on evening.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/29](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/29)
 
 
-**אַהֲבַת**עוֹלָם
+**אַהֲבַת** עוֹלָם
 
 
 **[With]** an everlasting love⁵
@@ -9674,7 +9674,7 @@ as the heavens are above the earth.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/123](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/123)
 
 
-**וַֽיֹּאמֶר֯**יְ֯הֹוָה֯ אֶ֯ל־משֶׁה לֵּאמֹר:
+**וַֽיֹּאמֶר֯** יְ֯הֹוָה֯ אֶ֯ל־משֶׁה לֵּאמֹר:
 
 
 **And** Adonoy spoke to Moshe saying:
@@ -9971,7 +9971,7 @@ Adonoy, your God, is true.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/152](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/152)
 
 
-**וֶאֱמוּנָה**כָּל זֹאת
+**וֶאֱמוּנָה** כָּל זֹאת
 
 
 —**and faithful** is all this,⁶
@@ -10653,7 +10653,7 @@ Who has redeemed Yisrael.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/212](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/212)
 
 
-**הַשְׁכִּיבֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ לְשָׁלוֹם
+**הַשְׁכִּיבֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ לְשָׁלוֹם
 
 
 **Adonoy** our God; make us lie down in peace,¹⁷
@@ -11097,7 +11097,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/252](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/252)
 
 
-**תִּקְעוּ**בַחֹֽדֶשׁ שׁוֹפָר
+**תִּקְעוּ** בַחֹֽדֶשׁ שׁוֹפָר
 
 
 **Blow** the Shofar on the New Moon,
@@ -11147,7 +11147,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/257](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Borechu/r/257)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -11395,7 +11395,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Amidah/r/4](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Amidah/r/4)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy,
@@ -12351,7 +12351,7 @@ from the earth.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Amidah/r/87](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Amidah/r/87)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ
 
 
 **And You** Adonoy will reign alone
@@ -12450,7 +12450,7 @@ Praise God.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Amidah/r/96](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Amidah/r/96)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ
 
 
 **Holy** are You, and awesome is Your Name,
@@ -12560,7 +12560,7 @@ the King, the Holy One.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Amidah/r/106](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Amidah/r/106)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
 
 
 **You** chose us from [among] all the peoples;
@@ -12978,7 +12978,7 @@ Your people Yisrael with Your holiness.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Amidah/r/145](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Amidah/r/145)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
 
 
 **And** You gave us Adonoy, our God,
@@ -13088,7 +13088,7 @@ commemorating the exodus from Mitzrayim.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Amidah/r/158](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Amidah/r/158)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ
 
 
 **Our God** and God of our fathers,
@@ -13385,7 +13385,7 @@ Who is King, Gracious and Merciful.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Amidah/r/185](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Amidah/r/185)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ.
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ.
 
 
 **Our God** and God of our fathers,
@@ -15036,7 +15036,7 @@ as in the days of old and in earlier years.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Vayechulu/r/2](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Vayechulu/r/2)
 
 
-**וַיְכֻלּוּ**הַשָּׁמַֽיִם וְהָאָֽרֶץ
+**וַיְכֻלּוּ** הַשָּׁמַֽיִם וְהָאָֽרֶץ
 
 
 **The heavens** and the earth were completed
@@ -15644,7 +15644,7 @@ Sanctifier of Shabbos.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Magein%20Avos/r/38](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Magein%20Avos/r/38)
 
 
-**לְדָוִד**מִזְמוֹר
+**לְדָוִד** מִזְמוֹר
 
 
 **A Psalm** of Dovid:
@@ -15985,7 +15985,7 @@ He is the King of Glory, selah.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Magein%20Avos/r/70](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Magein%20Avos/r/70)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -16351,7 +16351,7 @@ and say, Amein.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Aleinu/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Aleinu/r/1)
 
 
-**עָלֵֽינוּ**לְשַׁבֵּֽחַ
+**עָלֵֽינוּ** לְשַׁבֵּֽחַ
 
 
 **It is** our obligation to praise
@@ -17066,7 +17066,7 @@ and His Name One.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Aleinu/r/66](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Aleinu/r/66)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -18001,7 +18001,7 @@ and hope to Adonoy.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Mourner%27s%20Kaddish/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Maariv,_Mourner%27s%20Kaddish/r/1)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -19513,7 +19513,7 @@ is forever and ever.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Upon%20Arising%20in%20the%20Morning/r/15](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Upon%20Arising%20in%20the%20Morning/r/15)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy
@@ -19673,7 +19673,7 @@ that depend on it. Amein, Selah.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Putting%20On%20the%20Tallis/r/2](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Putting%20On%20the%20Tallis/r/2)
 
 
-**בָּרְכִי נַפְשִׁי**אֶת־יְהֹוָה,
+**בָּרְכִי נַפְשִׁי** אֶת־יְהֹוָה,
 
 
 **My soul**, bless Adonoy,
@@ -19943,7 +19943,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Ma%20Tovu/r/2](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Ma%20Tovu/r/2)
 
 
-**מַה טֹּֽבוּ**אֹהָלֶֽיךָ יַעֲקֹב
+**מַה טֹּֽבוּ** אֹהָלֶֽיךָ יַעֲקֹב
 
 
 **How good** are your tents, Yaakov:
@@ -20130,7 +20130,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Adon%20Olam/r/2](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Adon%20Olam/r/2)
 
 
-**אֲדוֹן עוֹלָם**אֲשֶׁר מָלַךְ,
+**אֲדוֹן עוֹלָם** אֲשֶׁר מָלַךְ,
 
 
 Master of the Universe Who reigned
@@ -20359,7 +20359,7 @@ Adonoy is with me, I shall not fear.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Yigdal/r/3](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Yigdal/r/3)
 
 
-**יִגְדַּל**אֱלֹהִים חַי וְיִשְׁתַּבַּח,
+**יִגְדַּל** אֱלֹהִים חַי וְיִשְׁתַּבַּח,
 
 
 **Exalted** is the living God, and praised
@@ -20775,7 +20775,7 @@ Blessed forever is His praised Name.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Blessings%20Upon%20Arising/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Blessings%20Upon%20Arising/r/1)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed**¹³ are You, Adonoy¹⁴
@@ -20834,7 +20834,7 @@ concerning the washing of hands.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Blessings%20Upon%20Arising/r/6](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Blessings%20Upon%20Arising/r/6)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy,
@@ -21182,7 +21182,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Blessings%20of%20the%20Torah/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Blessings%20of%20the%20Torah/r/1)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy,
@@ -21789,7 +21789,7 @@ and the study of Torah is equal to them all.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Morning%20Blessings/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Morning%20Blessings/r/1)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy,
@@ -22805,7 +22805,7 @@ or not a fellow Jew.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/1)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ
 
 
 **Our God** and God of our fathers,
@@ -22973,7 +22973,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/16](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/16)
 
 
-**וַיְהִי**אַחַר הַדְּבָרִים הָאֵֽלֶּה
+**וַיְהִי** אַחַר הַדְּבָרִים הָאֵֽלֶּה
 
 
 **After** these events,³⁸
@@ -24373,7 +24373,7 @@ and I will recall the land.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/140](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/140)
 
 
-**לְעוֹלָם**יְהֵא אָדָם יְרֵא שָׁמַֽיִם
+**לְעוֹלָם** יְהֵא אָדָם יְרֵא שָׁמַֽיִם
 
 
 **A person** should always be in fear of God,
@@ -24829,7 +24829,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/179](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/179)
 
 
-**לְפִיכָךְ**אֲנַֽחְנוּ חַיָּבִים
+**לְפִיכָךְ** אֲנַֽחְנוּ חַיָּבִים
 
 
 **Therefore,** we are obligated
@@ -25181,7 +25181,7 @@ among the multitudes.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/212](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/212)
 
 
-**אַתָּה הוּא**יְהֹוָה אֱלֹהֵֽינוּ
+**אַתָּה הוּא** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 **You are** Adonoy, our God,
@@ -25529,7 +25529,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Korbanos%20%28Sacrificial%20Offerings%29/r/4](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Korbanos%20%28Sacrificial%20Offerings%29/r/4)
 
 
-**וַיְדַבֵּר**יְהֹוָה אֶל־משֶׁה לֵּאמֹר:
+**וַיְדַבֵּר** יְהֹוָה אֶל־משֶׁה לֵּאמֹר:
 
 
 **And** Adonoy spoke to Moshe to say:
@@ -25719,7 +25719,7 @@ for all their generations.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Korbanos%20%28Sacrificial%20Offerings%29/r/23](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Korbanos%20%28Sacrificial%20Offerings%29/r/23)
 
 
-**וַיְדַבֵּר**יְהֹוָה אֶל־משֶׁה לֵּאמֹר:
+**וַיְדַבֵּר** יְהֹוָה אֶל־משֶׁה לֵּאמֹר:
 
 
 **And** Adonoy spoke to Moshe to say:
@@ -26041,7 +26041,7 @@ it may not be extinguished.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Korban%20Tamid%20%28Daily%20Offering%29/r/2](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Korban%20Tamid%20%28Daily%20Offering%29/r/2)
 
 
-**יְהִי רָצוֹן**מִלְּפָנֶֽיךָ,
+**יְהִי רָצוֹן** מִלְּפָנֶֽיךָ,
 
 
 **May** it be Your will,
@@ -26195,7 +26195,7 @@ as it is said:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Korban%20Tamid%20%28Daily%20Offering%29/r/18](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Korban%20Tamid%20%28Daily%20Offering%29/r/18)
 
 
-**וַיְדַבֵּר**יְהֹוָה אֶל־משֶׁה לֵּאמֹר:
+**וַיְדַבֵּר** יְהֹוָה אֶל־משֶׁה לֵּאמֹר:
 
 
 **And** Adonoy spoke to Moshe to say:
@@ -26636,7 +26636,7 @@ its blood all around the Altar.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Korban%20Tamid%20%28Daily%20Offering%29/r/58](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Korban%20Tamid%20%28Daily%20Offering%29/r/58)
 
 
-**יְהִי רָצוֹן**מִלְּפָנֶֽיךָ,
+**יְהִי רָצוֹן** מִלְּפָנֶֽיךָ,
 
 
 **May** it be Your will,
@@ -26749,7 +26749,7 @@ and according to its laws.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/1)
 
 
-**אַתָּה הוּא**יְהֹוָה אֱלֹהֵֽינוּ
+**אַתָּה הוּא** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 **You are** Adonoy, our God,
@@ -26826,7 +26826,7 @@ as it is written in Your Torah:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/9](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/9)
 
 
-**וַיֹּֽאמֶר**יְהֹוָה אֶל־משֶׁה
+**וַיֹּֽאמֶר** יְהֹוָה אֶל־משֶׁה
 
 
 **And** Adonoy said to Moshe,
@@ -28312,7 +28312,7 @@ as in the days of old and in earlier years.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/146](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/146)
 
 
-**אַבַּיֵּי,**הֲוָה מְסַדֵּר
+**אַבַּיֵּי,** הֲוָה מְסַדֵּר
 
 
 Abbaye listed
@@ -28792,7 +28792,7 @@ all the offerings [of the day.]
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/193](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/193)
 
 
-**אָֽנָּא, בְּכֹֽחַ**גְּדֻלַּת יְמִינְךָ
+**אָֽנָּא, בְּכֹֽחַ** גְּדֻלַּת יְמִינְךָ
 
 
 Please, by the force of Your great right hand,
@@ -29370,7 +29370,7 @@ and its libation.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/248](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/248)
 
 
-**אֵיזֶהוּ מְקוֹמָן**שֶׁל זְבָחִים
+**אֵיזֶהוּ מְקוֹמָן** שֶׁל זְבָחִים
 
 
 **Where** are the offerings slaughtered
@@ -31125,7 +31125,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/400](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/400)
 
 
-**רַבִּי יִשְׁמָעֵאל**אוֹמֵר
+**רַבִּי יִשְׁמָעֵאל** אוֹמֵר
 
 
 **Rabbi Yishmael** says:
@@ -31678,7 +31678,7 @@ and in earlier years.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Kaddish%20d%27Rabanan/r/4](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Kaddish%20d%27Rabanan/r/4)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified¹²⁹ be His great Name
@@ -32611,7 +32611,7 @@ Adonoy, my God, forever will I thank You.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Mourner%27s%20Kaddish/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Mourner%27s%20Kaddish/r/1)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -33319,7 +33319,7 @@ King, Who is extolled with praises.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Hodu/r/2](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Hodu/r/2)
 
 
-**הוֹדוּ**לַיהֹוָה קִרְאוּ בִּשְׁמוֹ
+**הוֹדוּ** לַיהֹוָה קִרְאוּ בִּשְׁמוֹ
 
 
 **Give thanks** to Adonoy, proclaim His Name;
@@ -36061,7 +36061,7 @@ who take refuge in Him.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Hodu/r/242](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Hodu/r/242)
 
 
-**תְּפִלָּה לְמשֶׁה**אִישׁ־הָאֱלֹהִים
+**תְּפִלָּה לְמשֶׁה** אִישׁ־הָאֱלֹהִים
 
 
 **A prayer of Moshe,** the man of God:
@@ -37787,7 +37787,7 @@ Praise God.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Hodu/r/397](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Hodu/r/397)
 
 
-**הוֹדוּ**לַיהֹוָה כִּי־טוֹב
+**הוֹדוּ** לַיהֹוָה כִּי־טוֹב
 
 
 **Thank** Adonoy for He is good,
@@ -38423,7 +38423,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Hodu/r/455](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Hodu/r/455)
 
 
-**רַנְּנוּ**צַדִּיקִים בַּיהֹוָה
+**רַנְּנוּ** צַדִּיקִים בַּיהֹוָה
 
 
 **Joyfully exult** in Adonoy—righteous ones—
@@ -39445,7 +39445,7 @@ in Whom there is no injustice.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Hodu/r/546](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Hodu/r/546)
 
 
-**יְהֹוָה**מָלָךְ
+**יְהֹוָה** מָלָךְ
 
 
 **Adonoy** had begun His reign
@@ -39635,7 +39635,7 @@ Adonoy—for the length of days.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Yehi%20Kevod/r/2](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Yehi%20Kevod/r/2)
 
 
-**יְהִי כְבוֹד**יְהֹוָה לְעוֹלָם
+**יְהִי כְבוֹד** יְהֹוָה לְעוֹלָם
 
 
 **The glory** of Adonoy will endure forever;
@@ -40124,7 +40124,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Yehi%20Kevod/r/43](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Yehi%20Kevod/r/43)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי
+**אַשְׁרֵי** יוֹשְׁבֵי
 
 
 **Fortunate** are those who dwell
@@ -43312,7 +43312,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Shiras%20Hayam/r/3](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Shiras%20Hayam/r/3)
 
 
-**וַיּֽוֹשַׁע יְהֹוָה**בַּיּוֹם הַהוּא
+**וַיּֽוֹשַׁע יְהֹוָה** בַּיּוֹם הַהוּא
 
 
 **On that day,¹⁵⁹ Adonoy delivered**
@@ -43428,7 +43428,7 @@ and that Moshe was His servant.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Shiras%20Hayam/r/13](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Shiras%20Hayam/r/13)
 
 
-**אָז יָשִׁיר**משֶׁה וּבְנֵי יִשְׂרָאֵל
+**אָז יָשִׁיר** משֶׁה וּבְנֵי יִשְׂרָאֵל
 
 
 **Then Moshe** and the Children of Yisrael sang
@@ -46454,7 +46454,7 @@ from all its iniquities.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/52](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/52)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -46663,7 +46663,7 @@ which we utter in the world—and say Amein.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/74](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/74)
 
 
-**בָּרְכוּ**אֶת יְהֹוָה הַמְבֹרָךְ:
+**בָּרְכוּ** אֶת יְהֹוָה הַמְבֹרָךְ:
 
 
 **Bless** Adonoy Who is blessed.
@@ -46674,7 +46674,7 @@ which we utter in the world—and say Amein.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/76](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/76)
 
 
-**בָּרוּךְ**יְהֹוָה הַמְבֹרָךְ
+**בָּרוּךְ** יְהֹוָה הַמְבֹרָךְ
 
 
 **Blessed** is Adonoy, Who is blessed
@@ -46811,7 +46811,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/91](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/91)
 
 
-**הַמֵּאִיר**לָאָֽרֶץ
+**הַמֵּאִיר** לָאָֽרֶץ
 
 
 **He illuminates** the earth
@@ -48714,7 +48714,7 @@ and proclaim the sovereignty of—
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Eil%20Adon/r/85](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Eil%20Adon/r/85)
 
 
-**אֶת שֵׁם**הָאֵל הַמֶּֽלֶךְ
+**אֶת שֵׁם** הָאֵל הַמֶּֽלֶךְ
 
 
 **the Name** of the Almighty, the King,
@@ -48858,7 +48858,7 @@ and reverently exclaim:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Eil%20Adon/r/97](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Eil%20Adon/r/97)
 
 
-**קָדוֹשׁ**קָדוֹשׁ, קָדוֹשׁ
+**קָדוֹשׁ** קָדוֹשׁ, קָדוֹשׁ
 
 
 “**Holy,** holy, holy
@@ -48995,7 +48995,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Eil%20Adon/r/110](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Eil%20Adon/r/110)
 
 
-**לָאֵל**בָּרוּךְ
+**לָאֵל** בָּרוּךְ
 
 
 To the Blessed Almighty,
@@ -50631,7 +50631,7 @@ as the heavens are above the earth.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Recitation%20of%20Shema/r/79](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Recitation%20of%20Shema/r/79)
 
 
-**וַֽיֹּאמֶר֯**יְ֯הֹוָה֯ אֶ֯ל־משֶׁה לֵּאמֹר:
+**וַֽיֹּאמֶר֯** יְ֯הֹוָה֯ אֶ֯ל־משֶׁה לֵּאמֹר:
 
 
 **And** Adonoy spoke to Moshe saying:
@@ -51371,7 +51371,7 @@ there is no God but You.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Recitation%20of%20Shema/r/147](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Recitation%20of%20Shema/r/147)
 
 
-**עֶזְרַת**אֲבוֹתֵֽינוּ
+**עֶזְרַת** אֲבוֹתֵֽינוּ
 
 
 **The help⁸² of our fathers**
@@ -52200,7 +52200,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/4](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/4)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy,
@@ -53146,7 +53146,7 @@ from the earth.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/86](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/86)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ
 
 
 **And You** Adonoy will reign alone
@@ -53245,7 +53245,7 @@ throughout all generations. Praise God.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/95](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/95)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ
 
 
 **Holy** are You, and awesome is Your Name,
@@ -53355,7 +53355,7 @@ the King, the Holy One.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/105](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/105)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
 
 
 **You** chose us from [among] all the peoples;
@@ -53443,7 +53443,7 @@ You have pronounced upon us.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/113](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/113)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
 
 
 **And** You gave us Adonoy, our God,
@@ -53553,7 +53553,7 @@ commemorating the exodus from Mitzrayim.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/126](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/126)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ
 
 
 **Our God** and God of our fathers,
@@ -53850,7 +53850,7 @@ Who is King, Gracious and Merciful.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/153](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/153)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ.
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ.
 
 
 **Our God** and God of our fathers,
@@ -55578,7 +55578,7 @@ and my mouth will declare Your praise.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/5](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/5)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy,
@@ -60308,7 +60308,7 @@ from the earth.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/80](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/80)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ
 
 
 **And You** Adonoy will reign alone
@@ -60418,7 +60418,7 @@ Praise God.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/90](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/90)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ
 
 
 **Holy** are You, and awesome is Your Name,
@@ -60520,7 +60520,7 @@ the King, the Holy One.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Sancification%20of%20the%20Day/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Sancification%20of%20the%20Day/r/1)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
 
 
 **You** chose us from [among] all the peoples;
@@ -60619,7 +60619,7 @@ You have pronounced upon us.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Sancification%20of%20the%20Day/r/10](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Sancification%20of%20the%20Day/r/10)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
 
 
 **And** You gave us Adonoy, our God,
@@ -60729,7 +60729,7 @@ commemorating the exodus from Mitzrayim.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Sancification%20of%20the%20Day/r/23](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Sancification%20of%20the%20Day/r/23)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ
 
 
 **Our God** and God of our fathers,
@@ -61026,7 +61026,7 @@ Who is King, Gracious and Merciful.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Sancification%20of%20the%20Day/r/50](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Sancification%20of%20the%20Day/r/50)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ.
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ.
 
 
 **Our God** and God of our fathers,
@@ -63855,7 +63855,7 @@ and deliver us.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Avinu%20Malkenu/r/117](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Avinu%20Malkenu/r/117)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -65063,7 +65063,7 @@ from all its iniquities.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/49](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/49)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -65272,7 +65272,7 @@ which we utter in the world—and say Amein.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/71](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/71)
 
 
-**בָּרְכוּ**אֶת יְהֹוָה הַמְבֹרָךְ:
+**בָּרְכוּ** אֶת יְהֹוָה הַמְבֹרָךְ:
 
 
 **Bless** Adonoy Who is blessed.
@@ -65283,7 +65283,7 @@ which we utter in the world—and say Amein.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/73](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/73)
 
 
-**בָּרוּךְ**יְהֹוָה הַמְבֹרָךְ
+**בָּרוּךְ** יְהֹוָה הַמְבֹרָךְ
 
 
 **Blessed** is Adonoy, Who is blessed
@@ -65305,7 +65305,7 @@ forever and ever.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/76](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/76)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy,
@@ -65444,7 +65444,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/90](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/90)
 
 
-**הַמֵּאִיר**לָאָֽרֶץ
+**הַמֵּאִיר** לָאָֽרֶץ
 
 
 **He illuminates** the earth
@@ -66110,7 +66110,7 @@ and proclaim the sovereignty of—
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/147](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/147)
 
 
-**אֶת שֵׁם**הָאֵל הַמֶּֽלֶךְ
+**אֶת שֵׁם** הָאֵל הַמֶּֽלֶךְ
 
 
 **the Name** of the Almighty, the King,
@@ -66254,7 +66254,7 @@ and reverently exclaim:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/159](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/159)
 
 
-**קָדוֹשׁ**קָדוֹשׁ, קָדוֹשׁ
+**קָדוֹשׁ** קָדוֹשׁ, קָדוֹשׁ
 
 
 “**Holy,** holy, holy
@@ -66391,7 +66391,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/172](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/172)
 
 
-**לָאֵל**בָּרוּךְ
+**לָאֵל** בָּרוּךְ
 
 
 To the Blessed Almighty,
@@ -68027,7 +68027,7 @@ as the heavens are above the earth.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Recitation%20of%20Shema/r/79](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Recitation%20of%20Shema/r/79)
 
 
-**וַֽיֹּאמֶר֯**יְ֯הֹוָה֯ אֶ֯ל־משֶׁה לֵּאמֹר:
+**וַֽיֹּאמֶר֯** יְ֯הֹוָה֯ אֶ֯ל־משֶׁה לֵּאמֹר:
 
 
 **And** Adonoy spoke to Moshe saying:
@@ -68767,7 +68767,7 @@ there is no God but You.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Recitation%20of%20Shema/r/147](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Recitation%20of%20Shema/r/147)
 
 
-**עֶזְרַת**אֲבוֹתֵֽינוּ
+**עֶזְרַת** אֲבוֹתֵֽינוּ
 
 
 **The help⁶³ of our fathers**
@@ -69607,7 +69607,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/4](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/4)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy,
@@ -70564,7 +70564,7 @@ from the earth.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/87](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/87)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ
 
 
 **And You** Adonoy will reign alone
@@ -70663,7 +70663,7 @@ throughout all generations. Praise God.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/96](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/96)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ
 
 
 **Holy** are You, and awesome is Your Name,
@@ -70773,7 +70773,7 @@ the King, the Holy One.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/106](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/106)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
 
 
 **You** chose us from [among] all the peoples;
@@ -70861,7 +70861,7 @@ You have pronounced upon us.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/114](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/114)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
 
 
 **And** You gave us Adonoy, our God,
@@ -70938,7 +70938,7 @@ commemorating the exodus from Mitzrayim.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/121](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/121)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ
 
 
 **Our God** and God of our fathers,
@@ -71235,7 +71235,7 @@ Who is King, Gracious and Merciful.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/148](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/148)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ.
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ.
 
 
 **Our God** and God of our fathers,
@@ -72831,7 +72831,7 @@ and my mouth will declare Your praise.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/5](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/5)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy,
@@ -79483,7 +79483,7 @@ from the earth.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/80](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/80)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ
 
 
 **And You** Adonoy will reign alone
@@ -79582,7 +79582,7 @@ throughout all generations. Praise God.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/89](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/89)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ
 
 
 **Holy** are You, and awesome is Your Name,
@@ -79684,7 +79684,7 @@ the King, the Holy One.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Sancification%20of%20the%20Day/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Sancification%20of%20the%20Day/r/1)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
 
 
 **You** chose us from [among] all the peoples;
@@ -79772,7 +79772,7 @@ You have pronounced upon us.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Sancification%20of%20the%20Day/r/9](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Sancification%20of%20the%20Day/r/9)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
 
 
 **And** You gave us Adonoy, our God,
@@ -79849,7 +79849,7 @@ commemorating the exodus from Mitzrayim.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Sancification%20of%20the%20Day/r/16](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Sancification%20of%20the%20Day/r/16)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ
 
 
 **Our God** and God of our fathers,
@@ -80146,7 +80146,7 @@ Who is King, Gracious and Merciful.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Sancification%20of%20the%20Day/r/43](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Sancification%20of%20the%20Day/r/43)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ.
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ.
 
 
 **Our God** and God of our fathers,
@@ -82898,7 +82898,7 @@ and deliver us.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Avinu%20Malkenu/r/120](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Avinu%20Malkenu/r/120)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -84900,7 +84900,7 @@ in beneficent measure,
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Reading%20of%20the%20Torah,_Berich%20Shemei/r/80](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Reading%20of%20the%20Torah,_Berich%20Shemei/r/80)
 
 
-**וְיַעֲזוֹר**וְיָגֵן וְיוֹשִֽׁיעַ
+**וְיַעֲזוֹר** וְיָגֵן וְיוֹשִֽׁיעַ
 
 
 **May** He help, shield, and deliver
@@ -85617,7 +85617,7 @@ and to glorify it.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Reading%20of%20the%20Torah,_Berachos%20for%20the%20Haftarah/r/3](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Reading%20of%20the%20Torah,_Berachos%20for%20the%20Haftarah/r/3)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy,
@@ -85852,7 +85852,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Reading%20of%20the%20Torah,_Haftarah%20for%20the%20Second%20Day%20of%20Rosh%20Hashana/r/7](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Reading%20of%20the%20Torah,_Haftarah%20for%20the%20Second%20Day%20of%20Rosh%20Hashana/r/7)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy,
@@ -86488,7 +86488,7 @@ of Yisrael and the Day of Remembrance.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Reading%20of%20the%20Torah,_Yekum%20Purkon/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Reading%20of%20the%20Torah,_Yekum%20Purkon/r/1)
 
 
-**יְקוּם פֻּרְקָן**מִן שְׁמַיָּא
+**יְקוּם פֻּרְקָן** מִן שְׁמַיָּא
 
 
 **May** there arise deliverance from Heaven—
@@ -88790,7 +88790,7 @@ Praise God.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Sounding%20of%20the%20Shofar/r/151](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Sounding%20of%20the%20Shofar/r/151)
 
 
-**יְהַלְלוּ**אֶת־שֵׁם יְהֹוָה
+**יְהַלְלוּ** אֶת־שֵׁם יְהֹוָה
 
 
 **They** will praise the Name of Adonoy
@@ -90465,7 +90465,7 @@ Who hears prayers.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Hineni/r/71](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Hineni/r/71)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -90735,7 +90735,7 @@ and my mouth will declare Your praise.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/6](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/6)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy,
@@ -91671,7 +91671,7 @@ from the earth.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/89](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/89)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ
 
 
 **And You** Adonoy will reign alone¹⁵
@@ -91784,7 +91784,7 @@ Praise God.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/99](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/99)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ
 
 
 **Holy** are You, and awesome is Your Name,
@@ -91889,7 +91889,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/108](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/108)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
 
 
 **You** chose us from [among] all the peoples;¹⁸
@@ -92003,7 +92003,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/117](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/117)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
 
 
 **And** You gave us Adonoy, our God,
@@ -92130,7 +92130,7 @@ the exodus from Mitzrayim.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/131](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/131)
 
 
-**וּמִפְּנֵי**חֲטָאֵֽינוּ
+**וּמִפְּנֵי** חֲטָאֵֽינוּ
 
 
 **But because** of our sins,
@@ -92727,7 +92727,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/187](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/187)
 
 
-**וּבַחֹֽדֶשׁ**הַשְּׁבִיעִי
+**וּבַחֹֽדֶשׁ** הַשְּׁבִיעִי
 
 
 **And** in the seventh month,
@@ -93184,7 +93184,7 @@ a commemoration of the work of creation.)
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/232](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/232)
 
 
-**עָלֵֽינוּ**לְשַׁבֵּֽחַ
+**עָלֵֽינוּ** לְשַׁבֵּֽחַ
 
 
 **It is** our obligation to praise
@@ -94424,7 +94424,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/342](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/342)
 
 
-**וּבְתוֹרָתְךָ**כָּתוּב לֵאמֹר:
+**וּבְתוֹרָתְךָ** כָּתוּב לֵאמֹר:
 
 
 **And** in Your Torah it is written:
@@ -94471,7 +94471,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/346](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/346)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ.
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ.
 
 
 **Our God** and God of our fathers,
@@ -94889,7 +94889,7 @@ of Yisrael and the Day of Remembrance.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/388](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/388)
 
 
-**אַתָּה**זוֹכֵר
+**אַתָּה** זוֹכֵר
 
 
 **You** remember
@@ -96333,7 +96333,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/513](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/513)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ
 
 
 **Our God** and God of our fathers
@@ -96798,7 +96798,7 @@ Who remembers the covenant.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/556](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/556)
 
 
-**אַתָּה נִגְלֵֽיתָ**בַּעֲנַן כְּבוֹדֶֽךָ
+**אַתָּה נִגְלֵֽיתָ** בַּעֲנַן כְּבוֹדֶֽךָ
 
 
 **You were revealed** in Your cloud of glory
@@ -97273,7 +97273,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/597](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/597)
 
 
-**וּבְדִבְרֵי**קָדְשְׁךָ כָּתוּב לֵאמֹר:
+**וּבְדִבְרֵי** קָדְשְׁךָ כָּתוּב לֵאמֹר:
 
 
 **And** in Your holy words it is written:
@@ -97929,7 +97929,7 @@ with Your peace.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/652](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/652)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ
 
 
 **Our God** and God of our fathers,
@@ -98317,7 +98317,7 @@ with compassion.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/687](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Amidah/r/687)
 
 
-**רְצֵה**יְהֹוָה אֱלֹהֵֽינוּ
+**רְצֵה** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 **Be pleased,** Adonoy, our God,
@@ -99618,7 +99618,7 @@ and my mouth will declare Your praise.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/5](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/5)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy,
@@ -100227,7 +100227,7 @@ Resurrector of the dead.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/63](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/63)
 
 
-**יִמְלֹךְ**יְהֹוָה לְעוֹלָם
+**יִמְלֹךְ** יְהֹוָה לְעוֹלָם
 
 
 **Adonoy** will reign forever;
@@ -101509,7 +101509,7 @@ and You record the decree of their judgment.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/183](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/183)
 
 
-**בְּרֹאשׁ הַשָּׁנָה**יִכָּתֵבוּן
+**בְּרֹאשׁ הַשָּׁנָה** יִכָּתֵבוּן
 
 
 **On Rosh Hashana** their decree is inscribed,
@@ -102041,7 +102041,7 @@ the Almighty, the living and everlasting God.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/232](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/232)
 
 
-**אֵין קִצְבָה**לִשְׁנוֹתֶיֽךָ.
+**אֵין קִצְבָה** לִשְׁנוֹתֶיֽךָ.
 
 
 **There** is no end to Your years
@@ -102831,7 +102831,7 @@ Who is King, Great and Holy!
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/52](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/52)
 
 
-**חֲמֹל**עַל מַעֲשֶֽׂיךָ
+**חֲמֹל** עַל מַעֲשֶֽׂיךָ
 
 
 **Have** compassion upon Your works,
@@ -102947,7 +102947,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/62](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/62)
 
 
-**וּבְכֵן**יִתְקַדַּשׁ שִׁמְךָ
+**וּבְכֵן** יִתְקַדַּשׁ שִׁמְךָ
 
 
 **And thus** may Your Name be hallowed
@@ -103046,7 +103046,7 @@ and Your Sanctuary.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/71](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/71)
 
 
-**עוֹד**יִזְכָּר לָֽנוּ
+**עוֹד** יִזְכָּר לָֽנוּ
 
 
 **It** will yet be remembered on our behalf,—
@@ -103162,7 +103162,7 @@ for this day is holy to our Master.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/81](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/81)
 
 
-**בְּאֵין**מֵלִיץ
+**בְּאֵין** מֵלִיץ
 
 
 **When** there is no one to plead
@@ -104524,7 +104524,7 @@ from the earth.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/206](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/206)
 
 
-**וְיֶאֱתָֽיוּ**כֹל לְעָבְדֶּֽךָ
+**וְיֶאֱתָֽיוּ** כֹל לְעָבְדֶּֽךָ
 
 
 **And** all shall come to serve You
@@ -104967,7 +104967,7 @@ the crown of sovereignty.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/246](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/246)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ
 
 
 **And You** Adonoy will reign alone
@@ -105066,7 +105066,7 @@ throughout all generations. Praise God.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/255](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/255)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ
 
 
 **Holy** are You, and awesome is Your Name,
@@ -105176,7 +105176,7 @@ the King, the Holy One.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/265](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/265)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
 
 
 **You** chose us from [among] all the peoples;
@@ -105275,7 +105275,7 @@ You have pronounced upon us.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/274](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/274)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
 
 
 **And** You gave us Adonoy, our God,
@@ -105385,7 +105385,7 @@ commemorating the exodus from Mitzrayim.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/287](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/287)
 
 
-**וּמִפְּנֵי**חֲטָאֵֽינוּ
+**וּמִפְּנֵי** חֲטָאֵֽינוּ
 
 
 **But because** of our sins,
@@ -105979,7 +105979,7 @@ and its libation; [wine offering].)
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/343](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/343)
 
 
-**וּבַחֹֽדֶשׁ**הַשְּׁבִיעִי
+**וּבַחֹֽדֶשׁ** הַשְּׁבִיעִי
 
 
 **And** in the seventh month,
@@ -106444,7 +106444,7 @@ a commemoration of the work of creation.)
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/2](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/2)
 
 
-**עָלֵֽינוּ**לְשַׁבֵּֽחַ
+**עָלֵֽינוּ** לְשַׁבֵּֽחַ
 
 
 **It is** our obligation to praise
@@ -107584,7 +107584,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/106](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/106)
 
 
-**אוֹחִֽילָה לָאֵל.**אֲחַלֶּה פָנָיו.
+**אוֹחִֽילָה לָאֵל.** אֲחַלֶּה פָנָיו.
 
 
 **I hope** in Almighty, I implore His Presence,
@@ -107738,7 +107738,7 @@ Adonoy, my Rock and my Redeemer.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/121](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/121)
 
 
-**עַל כֵּן**נְקַוֶּה לְךָ
+**עַל כֵּן** נְקַוֶּה לְךָ
 
 
 **We therefore** put our hope in You,
@@ -108123,7 +108123,7 @@ the tribes of Yisrael were united.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/156](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/156)
 
 
-**וּבְדִבְרֵי**קָדְשְׁךָ כָּתוּב לֵאמֹר:
+**וּבְדִבְרֵי** קָדְשְׁךָ כָּתוּב לֵאמֹר:
 
 
 **And** in Your holy words it is written:
@@ -108574,7 +108574,7 @@ Adonoy will be One and His Name One.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/197](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/197)
 
 
-**וּבְתוֹרָתְךָ**כָּתוּב לֵאמֹר:
+**וּבְתוֹרָתְךָ** כָּתוּב לֵאמֹר:
 
 
 **And** in Your Torah it is written:
@@ -108618,7 +108618,7 @@ Adonoy is One!”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/201](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/201)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ.
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ.
 
 
 **Our God** and God of our fathers,
@@ -109259,7 +109259,7 @@ our acknowledgments of Your sovereignty.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Zikhronot/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Zikhronot/r/1)
 
 
-**אַתָּה**זוֹכֵר
+**אַתָּה** זוֹכֵר
 
 
 **You** remember
@@ -110238,7 +110238,7 @@ and the land [of Yisrael] I will remember.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Zikhronot/r/90](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Zikhronot/r/90)
 
 
-**וּבְדִבְרֵי**קָדְשְׁךָ כָּתוּב לֵאמֹר:
+**וּבְדִבְרֵי** קָדְשְׁךָ כָּתוּב לֵאמֹר:
 
 
 **And** in Your holy words it is written:
@@ -110634,7 +110634,7 @@ says Adonoy.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Zikhronot/r/126](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Zikhronot/r/126)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ
 
 
 **Our God** and God of our fathers
@@ -111327,7 +111327,7 @@ our prayers of remembrance.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Shofarot/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Shofarot/r/1)
 
 
-**אַתָּה נִגְלֵֽיתָ**בַּעֲנַן כְּבוֹדֶֽךָ
+**אַתָּה נִגְלֵֽיתָ** בַּעֲנַן כְּבוֹדֶֽךָ
 
 
 **You were revealed** in Your cloud of glory
@@ -111767,7 +111767,7 @@ and stood from afar.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Shofarot/r/41](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Shofarot/r/41)
 
 
-**וּבְדִבְרֵי**קָדְשְׁךָ כָּתוּב לֵאמֹר:
+**וּבְדִבְרֵי** קָדְשְׁךָ כָּתוּב לֵאמֹר:
 
 
 **And** in Your holy words it is written:
@@ -112383,7 +112383,7 @@ with Your peace.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Shofarot/r/97](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Shofarot/r/97)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ
 
 
 **Our God** and God of our fathers,
@@ -113175,7 +113175,7 @@ Who returns His Divine Presence to Tziyon.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Avodah/r/20](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Avodah/r/20)
 
 
-**וְתֵעָרֵב**לְפָנֶֽיךָ עֲתִירָתֵֽנוּ
+**וְתֵעָרֵב** לְפָנֶֽיךָ עֲתִירָתֵֽנוּ
 
 
 **May** our prayer be sweet unto You
@@ -115371,7 +115371,7 @@ a land flowing with milk and honey.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Avodah/r/237](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Avodah/r/237)
 
 
-**שִׂים שָׁלוֹם**טוֹבָה וּבְרָכָה
+**שִׂים שָׁלוֹם** טוֹבָה וּבְרָכָה
 
 
 **Grant peace,** goodness, and blessing,
@@ -116295,7 +116295,7 @@ with peace.)
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Avodah/r/325](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Avodah/r/325)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -118113,7 +118113,7 @@ Adonoy will bless His people with peace.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kaddish%20d%27Rabanan/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kaddish%20d%27Rabanan/r/1)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -118567,7 +118567,7 @@ for us and for all Yisrael,
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Aleinu/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Aleinu/r/1)
 
 
-**עָלֵֽינוּ**לְשַׁבֵּֽחַ
+**עָלֵֽינוּ** לְשַׁבֵּֽחַ
 
 
 **It is** our obligation to praise
@@ -119285,7 +119285,7 @@ and His Name One.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Song%20of%20the%20Day/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Song%20of%20the%20Day/r/1)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -122242,7 +122242,7 @@ and my mouth will declare Your praise.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/6](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/6)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy,
@@ -123186,7 +123186,7 @@ from the earth.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/90](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/90)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ
 
 
 **And You** Adonoy will reign alone¹⁵
@@ -123288,7 +123288,7 @@ throughout all generations. Praise God.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/99](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/99)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ
 
 
 **Holy** are You, and awesome is Your Name,
@@ -123393,7 +123393,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/108](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/108)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
 
 
 **You** chose us from [among] all the peoples;¹⁸
@@ -123507,7 +123507,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/117](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/117)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
 
 
 **And** You gave us Adonoy, our God,
@@ -123579,7 +123579,7 @@ commemorating the exodus from Mitzrayim.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/123](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/123)
 
 
-**וּמִפְּנֵי**חֲטָאֵֽינוּ
+**וּמִפְּנֵי** חֲטָאֵֽינוּ
 
 
 **But because** of our sins,
@@ -124074,7 +124074,7 @@ as it is said:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/168](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/168)
 
 
-**וּבַחֹֽדֶשׁ**הַשְּׁבִיעִי
+**וּבַחֹֽדֶשׁ** הַשְּׁבִיעִי
 
 
 **And** in the seventh month,
@@ -124421,7 +124421,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/202](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/202)
 
 
-**עָלֵֽינוּ**לְשַׁבֵּֽחַ
+**עָלֵֽינוּ** לְשַׁבֵּֽחַ
 
 
 **It is** our obligation to praise
@@ -125650,7 +125650,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/311](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/311)
 
 
-**וּבְתוֹרָתְךָ**כָּתוּב לֵאמֹר:
+**וּבְתוֹרָתְךָ** כָּתוּב לֵאמֹר:
 
 
 **And** in Your Torah it is written:
@@ -125697,7 +125697,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/315](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/315)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ.
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ.
 
 
 **Our God** and God of our fathers,
@@ -126016,7 +126016,7 @@ of Yisrael and the Day of Remembrance.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/345](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/345)
 
 
-**אַתָּה**זוֹכֵר
+**אַתָּה** זוֹכֵר
 
 
 **You** remember
@@ -127438,7 +127438,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/468](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/468)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ
 
 
 **Our God** and God of our fathers
@@ -127903,7 +127903,7 @@ Who remembers the covenant.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/511](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/511)
 
 
-**אַתָּה נִגְלֵֽיתָ**בַּעֲנַן כְּבוֹדֶֽךָ
+**אַתָּה נִגְלֵֽיתָ** בַּעֲנַן כְּבוֹדֶֽךָ
 
 
 **You were revealed** in Your cloud of glory
@@ -128378,7 +128378,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/552](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/552)
 
 
-**וּבְדִבְרֵי**קָדְשְׁךָ כָּתוּב לֵאמֹר:
+**וּבְדִבְרֵי** קָדְשְׁךָ כָּתוּב לֵאמֹר:
 
 
 **And** in Your holy words it is written:
@@ -129034,7 +129034,7 @@ with Your peace.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/607](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Amidah/r/607)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ
 
 
 **Our God** and God of our fathers,
@@ -130690,7 +130690,7 @@ and my mouth will declare Your praise.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/5](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/5)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה
+**בָּרוּךְ** אַתָּה יְהֹוָה
 
 
 **Blessed** are You, Adonoy,
@@ -132508,7 +132508,7 @@ the Almighty, the living and everlasting God.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/175](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/175)
 
 
-**אֵין קִצְבָה**לִשְׁנוֹתֶיֽךָ.
+**אֵין קִצְבָה** לִשְׁנוֹתֶיֽךָ.
 
 
 **There** is no end to Your years
@@ -133298,7 +133298,7 @@ Who is King, Great and Holy!
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/52](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/52)
 
 
-**חֲמֹל**עַל מַעֲשֶֽׂיךָ
+**חֲמֹל** עַל מַעֲשֶֽׂיךָ
 
 
 **Have** compassion upon Your works,
@@ -133629,7 +133629,7 @@ for this day is holy to our Master.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/81](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/81)
 
 
-**בְּאֵין**מֵלִיץ
+**בְּאֵין** מֵלִיץ
 
 
 **When** there is no one to plead
@@ -134991,7 +134991,7 @@ from the earth.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/205](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/205)
 
 
-**וְיֶאֱתָֽיוּ**כֹּל לְעָבְדֶּֽךָ
+**וְיֶאֱתָֽיוּ** כֹּל לְעָבְדֶּֽךָ
 
 
 **And** all shall come to serve You
@@ -135431,7 +135431,7 @@ the crown of sovereignty.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/245](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/245)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ
 
 
 **And You** Adonoy will reign alone
@@ -135541,7 +135541,7 @@ Praise God.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/255](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/255)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ
 
 
 **Holy** are You, and awesome is Your Name,
@@ -135651,7 +135651,7 @@ the King, the Holy One.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/265](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/265)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
 
 
 **You** chose us from [among] all the peoples;
@@ -135750,7 +135750,7 @@ You have pronounced upon us.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/274](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/274)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
 
 
 **And** You gave us Adonoy, our God,
@@ -135816,7 +135816,7 @@ commemorating the exodus from Mitzrayim.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/280](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/280)
 
 
-**וּמִפְּנֵי**חֲטָאֵֽינוּ
+**וּמִפְּנֵי** חֲטָאֵֽינוּ
 
 
 **But because** of our sins,
@@ -136311,7 +136311,7 @@ as it is said:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/325](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/325)
 
 
-**וּבַחֹֽדֶשׁ**הַשְּׁבִיעִי
+**וּבַחֹֽדֶשׁ** הַשְּׁבִיעִי
 
 
 **And** in the seventh month,
@@ -136655,7 +136655,7 @@ an offering consumed by fire to Adonoy.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/2](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/2)
 
 
-**עָלֵֽינוּ**לְשַׁבֵּֽחַ
+**עָלֵֽינוּ** לְשַׁבֵּֽחַ
 
 
 **It is** our obligation to praise
@@ -137777,7 +137777,7 @@ those who seek You, God of Yisrael.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/106](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/106)
 
 
-**אוֹחִֽילָה לָאֵל.**אֲחַלֶּה פָנָיו.
+**אוֹחִֽילָה לָאֵל.** אֲחַלֶּה פָנָיו.
 
 
 **I hope** in Almighty, I implore His Presence,
@@ -137931,7 +137931,7 @@ Adonoy, my Rock and my Redeemer.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/121](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/121)
 
 
-**עַל כֵּן**נְקַוֶּה לְךָ
+**עַל כֵּן** נְקַוֶּה לְךָ
 
 
 **We therefore** put our hope in You,
@@ -138316,7 +138316,7 @@ the tribes of Yisrael were united.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/156](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/156)
 
 
-**וּבְדִבְרֵי**קָדְשְׁךָ כָּתוּב לֵאמֹר:
+**וּבְדִבְרֵי** קָדְשְׁךָ כָּתוּב לֵאמֹר:
 
 
 **And** in Your holy words it is written:
@@ -138767,7 +138767,7 @@ Adonoy will be One and His Name One.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/197](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/197)
 
 
-**וּבְתוֹרָתְךָ**כָּתוּב לֵאמֹר:
+**וּבְתוֹרָתְךָ** כָּתוּב לֵאמֹר:
 
 
 **And** in Your Torah it is written:
@@ -138811,7 +138811,7 @@ Adonoy is One!”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/201](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/201)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ.
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ.
 
 
 **Our God** and God of our fathers,
@@ -139364,7 +139364,7 @@ our acknowledgments of Your sovereignty.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Zikhronot/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Zikhronot/r/1)
 
 
-**אַתָּה**זוֹכֵר
+**אַתָּה** זוֹכֵר
 
 
 **You** remember
@@ -140332,7 +140332,7 @@ and the land [of Yisrael] I will remember.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Zikhronot/r/89](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Zikhronot/r/89)
 
 
-**וּבְדִבְרֵי**קָדְשְׁךָ כָּתוּב לֵאמֹר:
+**וּבְדִבְרֵי** קָדְשְׁךָ כָּתוּב לֵאמֹר:
 
 
 **And** in Your holy words it is written:
@@ -140728,7 +140728,7 @@ says Adonoy.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Zikhronot/r/125](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Zikhronot/r/125)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ
 
 
 **Our God** and God of our fathers
@@ -141421,7 +141421,7 @@ our prayers of remembrance.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Shofarot/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Shofarot/r/1)
 
 
-**אַתָּה נִגְלֵֽיתָ**בַּעֲנַן כְּבוֹדֶֽךָ
+**אַתָּה נִגְלֵֽיתָ** בַּעֲנַן כְּבוֹדֶֽךָ
 
 
 **You were revealed** in Your cloud of glory
@@ -141861,7 +141861,7 @@ and stood from afar.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Shofarot/r/41](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Shofarot/r/41)
 
 
-**וּבְדִבְרֵי**קָדְשְׁךָ כָּתוּב לֵאמֹר:
+**וּבְדִבְרֵי** קָדְשְׁךָ כָּתוּב לֵאמֹר:
 
 
 **And** in Your holy words it is written:
@@ -142466,7 +142466,7 @@ with Your peace.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Shofarot/r/96](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Shofarot/r/96)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ
 
 
 **Our God** and God of our fathers,
@@ -143225,7 +143225,7 @@ Who returns His Divine Presence to Tziyon.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Avodah/r/20](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Avodah/r/20)
 
 
-**וְתֵעָרֵב**לְפָנֶֽיךָ עֲתִירָתֵֽנוּ
+**וְתֵעָרֵב** לְפָנֶֽיךָ עֲתִירָתֵֽנוּ
 
 
 **May** our prayer be sweet unto You
@@ -146656,7 +146656,7 @@ with peace.)
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Avodah/r/353](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Avodah/r/353)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -148474,7 +148474,7 @@ Adonoy will bless His people with peace.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kaddish%20d%27Rabanan/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kaddish%20d%27Rabanan/r/1)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -148928,7 +148928,7 @@ for us and for all Yisrael,
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Aleinu/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Aleinu/r/1)
 
 
-**עָלֵֽינוּ**לְשַׁבֵּֽחַ
+**עָלֵֽינוּ** לְשַׁבֵּֽחַ
 
 
 **It is** our obligation to praise
@@ -149646,7 +149646,7 @@ and His Name One.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Song%20of%20the%20Day/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Song%20of%20the%20Day/r/1)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -151582,7 +151582,7 @@ Adonoy,—for the length of days.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Song%20of%20the%20Day/r/174](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Song%20of%20the%20Day/r/174)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -153406,7 +153406,7 @@ Praise God.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Ashrei/r/59](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Ashrei/r/59)
 
 
-**וּבָא לְצִיּוֹן**גּוֹאֵל
+**וּבָא לְצִיּוֹן** גּוֹאֵל
 
 
 **The Redeemer** shall come to Tziyon
@@ -154677,7 +154677,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Ashrei/r/168](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Ashrei/r/168)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -154941,7 +154941,7 @@ answer me with the truth of Your deliverance.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Ashrei/r/195](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Ashrei/r/195)
 
 
-**וַיְהִי בִּנְסֹֽעַ**הָאָרֹן
+**וַיְהִי בִּנְסֹֽעַ** הָאָרֹן
 
 
 And whenever the Ark traveled
@@ -156294,7 +156294,7 @@ to make the Torah great and to glorify it.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Berich%20Shemei/r/129](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Berich%20Shemei/r/129)
 
 
-**חזן: יְהַלְלוּ אֶת־שֵׁם יְהֹוָה**
+**חזן: יְהַלְלוּ** אֶת־שֵׁם יְהֹוָה
 
 
 **They** will praise the Name of Adonoy
@@ -156921,7 +156921,7 @@ renew our days as of old.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Berich%20Shemei/r/189](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Berich%20Shemei/r/189)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -158335,7 +158335,7 @@ from the earth.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Kedushah/r/71](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Kedushah/r/71)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ
 
 
 **And You** Adonoy will reign alone
@@ -158445,7 +158445,7 @@ Praise God.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Kedushah/r/81](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Kedushah/r/81)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ
 
 
 **Holy** are You, and awesome is Your Name,
@@ -158544,7 +158544,7 @@ the King, the Holy One.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Kedushah/r/90](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Kedushah/r/90)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים.
 
 
 **You** chose us from [among] all the peoples;
@@ -158632,7 +158632,7 @@ You have pronounced upon us.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Kedushah/r/98](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Kedushah/r/98)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ
 
 
 **And** You gave us Adonoy, our God,
@@ -158742,7 +158742,7 @@ commemorating the exodus from Mitzrayim.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Kedushah/r/111](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Kedushah/r/111)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ
 
 
 **Our God** and God of our fathers,
@@ -159039,7 +159039,7 @@ Who is King, Gracious and Merciful.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Kedushah/r/138](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Kedushah/r/138)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ.
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ.
 
 
 **Our God** and God of our fathers,
@@ -162155,7 +162155,7 @@ and deliver us.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Avinu%20Malkenu/r/119](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Avinu%20Malkenu/r/119)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name
@@ -162521,7 +162521,7 @@ and say, Amein.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Aleinu/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Aleinu/r/1)
 
 
-**עָלֵֽינוּ**לְשַׁבֵּֽחַ
+**עָלֵֽינוּ** לְשַׁבֵּֽחַ
 
 
 **It is** our obligation to praise
@@ -163239,7 +163239,7 @@ and His Name One.”
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Mourner%27s%20Kaddish/r/1](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Mourner%27s%20Kaddish/r/1)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 **Exalted** and sanctified be His great Name

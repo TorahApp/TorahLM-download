@@ -2152,7 +2152,7 @@ Version (He): Piotrkow, 1907-1911 (Segments: 14298, License: Public Domain)
 [https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Introduction/r/267](https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Introduction/r/267)
 
 
-23) השלישי מאותיות **אהו״י** הוא **ו״ו**במלואו, והוא כפול בשני ווי״ן.
+23) השלישי מאותיות **אהו״י** הוא **ו״ו** במלואו, והוא כפול בשני ווי״ן.
 
 
 ###### Mechokekei Yehudah; Yahel Ohr, Introduction 268
@@ -10201,7 +10201,7 @@ Version (He): Piotrkow, 1907-1911 (Segments: 14298, License: Public Domain)
 [https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Genesis/r/4:120:1](https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Genesis/r/4:120:1)
 
 
-(קכ) במקום ה"א השרש **אבי** במקום **אבה**:
+(קכ) במקום ה"א השרש **אבי** במקום **אבה** :
 
 
 ###### Mechokekei Yehudah; Yahel Ohr, Genesis 4:121:1
@@ -10209,7 +10209,7 @@ Version (He): Piotrkow, 1907-1911 (Segments: 14298, License: Public Domain)
 [https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Genesis/r/4:121:1](https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Genesis/r/4:121:1)
 
 
-(קכא) שגם מלת **אח** לא תסמוך כי אם ביו"ד **אחי**:
+(קכא) שגם מלת **אח** לא תסמוך כי אם ביו"ד **אחי** :
 
 
 ###### Mechokekei Yehudah; Yahel Ohr, Genesis 4:122:1
@@ -13425,7 +13425,7 @@ Version (He): Piotrkow, 1907-1911 (Segments: 14298, License: Public Domain)
 [https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Genesis/r/8:67:1](https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Genesis/r/8:67:1)
 
 
-(סז) כי שרשו **יחל**:
+(סז) כי שרשו **יחל** :
 
 
 ###### Mechokekei Yehudah; Yahel Ohr, Genesis 8:68:1
@@ -40194,7 +40194,7 @@ Version (He): Piotrkow, 1907-1911 (Segments: 14298, License: Public Domain)
 [https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/1:123:1](https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/1:123:1)
 
 
-(קכג) הח' ז"ל יבאר איך הוא הפך המנהג, כי כל כינוי נִי רפה כמו מלת **אני, נחני**:
+(קכג) הח' ז"ל יבאר איך הוא הפך המנהג, כי כל כינוי נִי רפה כמו מלת **אני, נחני** :
 
 
 ###### Mechokekei Yehudah; Yahel Ohr, Exodus 1:124:1
@@ -40210,7 +40210,7 @@ Version (He): Piotrkow, 1907-1911 (Segments: 14298, License: Public Domain)
 [https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/1:125:1](https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/1:125:1)
 
 
-(קכה) כי הראו מִמֶנְנִי בנון **מן**, ובנון של כנוי ני:
+(קכה) כי הראו מִמֶנְנִי בנון **מן** , ובנון של כנוי ני:
 
 
 ###### Mechokekei Yehudah; Yahel Ohr, Exodus 1:126:1
@@ -43170,7 +43170,7 @@ Version (He): Piotrkow, 1907-1911 (Segments: 14298, License: Public Domain)
 [https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/2:202:1](https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/2:202:1)
 
 
-(רב) מלת **אם**חסרה בכל הספרים והדפוסים שראיתי, אך אנכי כן הגהתי, וכן צריך להיות בבירור (רי"ר):
+(רב) מלת **אם** חסרה בכל הספרים והדפוסים שראיתי, אך אנכי כן הגהתי, וכן צריך להיות בבירור (רי"ר):
 
 
 ###### Mechokekei Yehudah; Yahel Ohr, Exodus 2:203:1
@@ -45232,7 +45232,7 @@ Version (He): Piotrkow, 1907-1911 (Segments: 14298, License: Public Domain)
 [https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/3:245:1](https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/3:245:1)
 
 
-(רמה) ר"ל כי מספר חמשה ומעלה וסוף תשבורת, מספר המעוקב על מספר ב' המרובעים, ר"ל מרובע ששה שהוא **לו**, ומרובע כפלו, ר"ל כפל ששה שהוא **יב**, ומרובעו **קמד** מחוברים (ר"ל **יב** פעמים **יב** הם **קמד**) יעלה **קפ** (ר"ל אם תצרף **לו** עם מספר **קמד** הם **קפ**), ומספר מעוקב ששה על הדרך שאמרנו הוא **ריו** (ר"ל **וי"ו** פעמים **לו** עולה למספר **ריו**), נמצא כי מספר **ריו** שהוא מספר המעוקב עודף על מספר **קפ** שהוא מספר **ב** המרובעים ששית המספר והוא מספר **לו**, וזה הערך בעצמו הוא הערך אשר למספר ששה עם החמשה, ועל דרך הששה כל המספרים אשר למעלה ממנו, הנה מספר חמשה אמצעי כי בו יתקבצו הסגולות הנזכרות כי לא יוסיף מספר שני מרובעיו על מעוקבו, ולא מעוקבו על שני מרובעיו שום דבר, כי הכאת חמשה בחמשה הוא **כה**, והכאת עשרה בעשרה מאה, הנה המקובץ משניהם **קכה,** מעוקב חמשה הוא **קכה**, כי אם תכה הצלע שהוא חמשה בעצמו יעלה **כה**, ואם תכה המרובע שהוא **כה** בשרשו שהוא חמשה, יהיה המעוקב **קכה** הנה הכל שוה, ולכן נכון הוא מה שאמר, כי חמשה אמצעי הוא בחשבון:
+(רמה) ר"ל כי מספר חמשה ומעלה וסוף תשבורת, מספר המעוקב על מספר ב' המרובעים, ר"ל מרובע ששה שהוא **לו**, ומרובע כפלו, ר"ל כפל ששה שהוא **יב**, ומרובעו **קמד** מחוברים (ר"ל **יב** פעמים **יב** הם **קמד**) יעלה **קפ** (ר"ל אם תצרף **לו** עם מספר **קמד** הם **קפ**), ומספר מעוקב ששה על הדרך שאמרנו הוא **ריו** (ר"ל **וי"ו** פעמים **לו** עולה למספר **ריו**), נמצא כי מספר **ריו** שהוא מספר המעוקב עודף על מספר **קפ** שהוא מספר **ב** המרובעים ששית המספר והוא מספר **לו** , וזה הערך בעצמו הוא הערך אשר למספר ששה עם החמשה, ועל דרך הששה כל המספרים אשר למעלה ממנו, הנה מספר חמשה אמצעי כי בו יתקבצו הסגולות הנזכרות כי לא יוסיף מספר שני מרובעיו על מעוקבו, ולא מעוקבו על שני מרובעיו שום דבר, כי הכאת חמשה בחמשה הוא **כה**, והכאת עשרה בעשרה מאה, הנה המקובץ משניהם **קכה,** מעוקב חמשה הוא **קכה**, כי אם תכה הצלע שהוא חמשה בעצמו יעלה **כה**, ואם תכה המרובע שהוא **כה** בשרשו שהוא חמשה, יהיה המעוקב **קכה** הנה הכל שוה, ולכן נכון הוא מה שאמר, כי חמשה אמצעי הוא בחשבון:
 
 
 ###### Mechokekei Yehudah; Yahel Ohr, Exodus 3:246:1
@@ -45240,7 +45240,7 @@ Version (He): Piotrkow, 1907-1911 (Segments: 14298, License: Public Domain)
 [https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/3:246:1](https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/3:246:1)
 
 
-(רמו) כי ששיתו **א**, שלישיתו **ב**, ומחציתו **ג**, ס"ה ששה, ובשאר המספרים איננו כן:
+(רמו) כי ששיתו **א** , שלישיתו **ב** , ומחציתו **ג**, ס"ה ששה, ובשאר המספרים איננו כן:
 
 
 ###### Mechokekei Yehudah; Yahel Ohr, Exodus 3:247:1
@@ -67672,7 +67672,7 @@ Version (He): Piotrkow, 1907-1911 (Segments: 14298, License: Public Domain)
 [https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/15:270:1](https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/15:270:1)
 
 
-(רע) והדגש להתבלע הנו"ן של השרש ששרשו **נלן**:
+(רע) והדגש להתבלע הנו"ן של השרש ששרשו **נלן** :
 
 
 ###### Mechokekei Yehudah; Yahel Ohr, Exodus 15:271:1
@@ -107304,7 +107304,7 @@ Version (He): Piotrkow, 1907-1911 (Segments: 14298, License: Public Domain)
 [https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/33:147:1](https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/33:147:1)
 
 
-(קמז) חוץ מהשמש והירח פי' כשיתחברו יעלו לכ"ו דרכים, שיש חמש חיבורים בהם, המחברת הראשונה **שצמנך** הרי היא על דרך האחד, ומחברת השנית היא על עשרה דרכים כזה **שצ שמ שנ שך צמ צנ צך מנ מך נך**, הרי עשרה דרכים במחברת השני אותיות, ומחברת ג' היא שלשה אותיות יש להם ג"כ עשרה דרכים **שצמ שצג שצך שמנ שמך שנך צמך צמג צנך מנך** ומחברת הד' מתחברת על חמש דרכים כזה **שצמן שצמך**   **שצנך שמנך צמנך**, הרי חמשה דרכים, בין הכל כ"ו דרכים:
+(קמז) חוץ מהשמש והירח פי' כשיתחברו יעלו לכ"ו דרכים, שיש חמש חיבורים בהם, המחברת הראשונה **שצמנך** הרי היא על דרך האחד, ומחברת השנית היא על עשרה דרכים כזה **שצ שמ שנ שך צמ צנ צך מנ מך נך**, הרי עשרה דרכים במחברת השני אותיות, ומחברת ג' היא שלשה אותיות יש להם ג"כ עשרה דרכים **שצמ שצג שצך שמנ שמך שנך צמך צמג צנך מנך** ומחברת הד' מתחברת על חמש דרכים כזה **שצמן שצמך   שצנך שמנך צמנך**, הרי חמשה דרכים, בין הכל כ"ו דרכים:
 
 
 ###### Mechokekei Yehudah; Yahel Ohr, Exodus 33:148:1

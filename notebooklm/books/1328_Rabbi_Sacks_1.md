@@ -7695,7 +7695,7 @@ The chapter on Pesaḥ has a slightly different structure, and functions as an e
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Introduction/r/28](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Introduction/r/28)
 
 
-When *Covenant & Conversation* *Family Edition* was launched for 5779 (in October 2018), and again when the *Ceremony & Celebration Family Edition* was launched for 5781 (September 2020), Rabbi Sacks made videos to explain the vision behind the projects. Here are excerpts from these transcripts:
+When *Covenant & Conversation Family Edition* was launched for 5779 (in October 2018), and again when the *Ceremony & Celebration Family Edition* was launched for 5781 (September 2020), Rabbi Sacks made videos to explain the vision behind the projects. Here are excerpts from these transcripts:
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Introduction 29
@@ -7703,7 +7703,7 @@ When *Covenant & Conversation* *Family Edition* was launched for 5779 (in Octobe
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Introduction/r/29](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Introduction/r/29)
 
 
-*I have called these essays Covenant & Conversation because this for me is the essence of what Torah learning is –* *throughout the ages and for us now. The text of the Torah is our covenant with God; the interpretation of this text has been the subject of an ongoing conversation that began at Sinai and has never ceased. Every age has added its commentaries, and so must ours. That is what I have tried to do each week through my Covenant & Conversation essays.*
+*I have called these essays Covenant & Conversation because this for me is the essence of what Torah learning is – throughout the ages and for us now. The text of the Torah is our covenant with God; the interpretation of this text has been the subject of an ongoing conversation that began at Sinai and has never ceased. Every age has added its commentaries, and so must ours. That is what I have tried to do each week through my Covenant & Conversation essays.*
 *That is why I am so excited by the new Family Edition of Covenant & Conversation. The Family Edition is an accompanying resource which will take the core ideas from the main Covenant & Conversation essay for each parasha, and present them in a simpler fashion, as a way of engaging older children and teenagers.*
 *We hope you’ll find this a useful resource to deepen your understanding of the covenant of our Torah, but of equal importance to engage in a meaningful conversation about our Torah with our children and the next generation. Participating in that conversation, and encouraging your children to participate with you, is a major part of what it is to be a Jew, because we are the people who never stopped learning the Book of Life, our most precious gift from the God of Life. There is nothing more beautiful or life affirming than learning Torah with your children. Give them the space not only to be your students, but also to be your teachers, and they will grow tall. That’s how we can truly secure the Jewish future.*
 *A framework for engaging with these ideas and enhancing discussion around the Shabbat table. That is what the Shabbat table is really all about.*
@@ -8294,7 +8294,7 @@ The discovery of ancient manuscripts in the Cairo Geniza suggests, however, that
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Rosh%20HaShana,_Deep%20Diving%20into%20the%20Tefilla%20of%20the%20Day%3B%20UNetaneh%20Tokef/r/6](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Rosh%20HaShana,_Deep%20Diving%20into%20the%20Tefilla%20of%20the%20Day%3B%20UNetaneh%20Tokef/r/6)
 
 
-2. *Why is it*teshuva, tefilla, *and*tzedaka*that can avert God’s evil decree?*
+2. *Why is it* teshuva, tefilla, *and* tzedaka *that can avert God’s evil decree?*
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Rosh HaShana, Deep Diving into the Tefilla of the Day; UNetaneh Tokef 7
@@ -8890,7 +8890,7 @@ After the destruction of the Second Temple, everything changed. There was no lon
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Yom%20Kippur,_Yom%20Kippur%20in%20a%20Nutshell/r/5](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Yom%20Kippur,_Yom%20Kippur%20in%20a%20Nutshell/r/5)
 
 
-2. *How did Yom Kippur change after the*ĥurban*(destruction of the Temple)? What are the advantages of each approach?*
+2. *How did Yom Kippur change after the* ĥurban *(destruction of the Temple)? What are the advantages of each approach?*
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Yom Kippur, Yom Kippur in a Nutshell 6
@@ -9324,7 +9324,7 @@ Public confession, however, is not enough. As we recite the long checklist of si
 
 
 ❖ **Points to Ponder**
-1.*Why dwell on our sins? Why not just focus on being better in the future?*
+1. *Why dwell on our sins? Why not just focus on being better in the future?*
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Yom Kippur, Deep Diving into the Tefilla of the Day; Viduy (Confession) 12
@@ -9332,7 +9332,7 @@ Public confession, however, is not enough. As we recite the long checklist of si
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Yom%20Kippur,_Deep%20Diving%20into%20the%20Tefilla%20of%20the%20Day%3B%20Viduy%20%28Confession%29/r/12](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Yom%20Kippur,_Deep%20Diving%20into%20the%20Tefilla%20of%20the%20Day%3B%20Viduy%20%28Confession%29/r/12)
 
 
-2. *Why do you think the*Viduy *is written in alphabetical order (see the story below for a connected idea)?*
+2. *Why do you think the* Viduy *is written in alphabetical order (see the story below for a connected idea)?*
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Yom Kippur, Deep Diving into the Tefilla of the Day; Viduy (Confession) 13
@@ -9340,7 +9340,7 @@ Public confession, however, is not enough. As we recite the long checklist of si
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Yom%20Kippur,_Deep%20Diving%20into%20the%20Tefilla%20of%20the%20Day%3B%20Viduy%20%28Confession%29/r/13](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Yom%20Kippur,_Deep%20Diving%20into%20the%20Tefilla%20of%20the%20Day%3B%20Viduy%20%28Confession%29/r/13)
 
 
-3.*If this public* Viduy*is more symbolic rather than an actual confession of our sins, when do we consider our actual sins and mistakes on Yom Kippur?*
+3. *If this public* Viduy *is more symbolic rather than an actual confession of our sins, when do we consider our actual sins and mistakes on Yom Kippur?*
 
 
 
@@ -11929,7 +11929,7 @@ So as we celebrate Ḥanukka, spare a thought for the real victory, which was no
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Hanukka,_The%20Second%20Night,_A%20Hanukka%20Message/r/9](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Hanukka,_The%20Second%20Night,_A%20Hanukka%20Message/r/9)
 
 
-2. *How can* shalom bayit*(peace in the home) also help bring* shalom*(peace) into the wider world?*
+2. *How can* shalom bayit *(peace in the home) also help bring* shalom *(peace) into the wider world?*
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Hanukka, The Second Night, A Hanukka Message 10
@@ -12447,7 +12447,7 @@ In 2013, the tallest *Ḥanukkiya* in Europe (more than thirty feet tall!) was c
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Hanukka,_The%20Third%20Night,_It%20Once%20Happened/r/8](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Hanukka,_The%20Third%20Night,_It%20Once%20Happened/r/8)
 
 
-1. *Does the lighting of giant* Ḥanukkiyot*throughout the world make you uncomfortable or proud?*
+1. *Does the lighting of giant* Ḥanukkiyot *throughout the world make you uncomfortable or proud?*
 
 
 
@@ -13062,7 +13062,7 @@ The symbol of Hanukka is the *chanukiah* we light for eight days in memory of th
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Hanukka,_The%20Fifth%20Night,_From%20the%20Thought%20of%20Rabbi%20Sacks/r/2](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Hanukka,_The%20Fifth%20Night,_From%20the%20Thought%20of%20Rabbi%20Sacks/r/2)
 
 
-**“Why Hanukka Is the Perfect Festival for Religious Freedom,”** ***The Washington Post* (December 7, 2015)**
+**“Why Hanukka Is the Perfect Festival for Religious Freedom,” *The Washington Post* (December 7, 2015)**
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Hanukka, The Fifth Night, From the Thought of Rabbi Sacks 3
@@ -13178,7 +13178,7 @@ Translated it reads:
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Hanukka,_The%20Fifth%20Night,_It%20Once%20Happened/r/12](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Hanukka,_The%20Fifth%20Night,_It%20Once%20Happened/r/12)
 
 
-*In 5692 the* Ḥanukkiya*is in exile, it stands in the window / It challenges the party flag that doesn’t yet rule / “Judah die!” it says / And Grandma’s rhyme responds / In its own tongue, without despair: So the flag says, but our candle answers and declares / “Judah will live forever.”*
+*In 5692 the* Ḥanukkiya *is in exile, it stands in the window / It challenges the party flag that doesn’t yet rule / “Judah die!” it says / And Grandma’s rhyme responds / In its own tongue, without despair: So the flag says, but our candle answers and declares / “Judah will live forever.”*
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Hanukka, The Fifth Night, It Once Happened 13
@@ -13186,7 +13186,7 @@ Translated it reads:
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Hanukka,_The%20Fifth%20Night,_It%20Once%20Happened/r/13](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Hanukka,_The%20Fifth%20Night,_It%20Once%20Happened/r/13)
 
 
-*In 5770 the* Ḥanukkiya*stands in the window once again / Facing the flag of the ruling State / The descendant Akiva, named for his great-grandfather / Salutes through the window and lights the* Ḥanukkiya*/ Grandmother, give thanks above and say a prayer / That “the Redeemer will come to Zion” and not delay.*
+*In 5770 the* Ḥanukkiya *stands in the window once again / Facing the flag of the ruling State / The descendant Akiva, named for his great-grandfather / Salutes through the window and lights the* Ḥanukkiya */ Grandmother, give thanks above and say a prayer / That “the Redeemer will come to Zion” and not delay.*
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Hanukka, The Fifth Night, It Once Happened 14
@@ -13483,7 +13483,7 @@ Whenever I visit a Jewish school today, I see on the smiling faces of the childr
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Hanukka,_The%20Sixth%20Night,_From%20the%20Thought%20of%20Rabbi%20Sacks/r/4](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Hanukka,_The%20Sixth%20Night,_From%20the%20Thought%20of%20Rabbi%20Sacks/r/4)
 
 
-***Credo*,*The Times* (December 8, 2012)**
+***Credo*, *The Times* (December 8, 2012)**
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Hanukka, The Sixth Night, From the Thought of Rabbi Sacks 5
@@ -14706,7 +14706,7 @@ Bereshit chapter 1 is only one side of the complex biblical equation. It is bala
 
 
 ☛ **REFLECT**
-*How is seeing our relationship with nature through the terms* le’ovda*and* leshomra*like borrowing your parents’ car?*
+*How is seeing our relationship with nature through the terms* le’ovda *and* leshomra *like borrowing your parents’ car?*
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Tu BiShvat, Tu BiShvat for Our Time 18
@@ -14889,7 +14889,7 @@ Shabbat reminds us that the universe is a creation – meaning that ultimately i
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Tu%20BiShvat,_From%20the%20Thought%20of%20Rabbi%20Sacks/r/8](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Tu%20BiShvat,_From%20the%20Thought%20of%20Rabbi%20Sacks/r/8)
 
 
-2. *How do the mitzvot of Shabbat,*Shemitta, *and*Yovel*help to protect the environment?*
+2. *How do the mitzvot of Shabbat,* Shemitta, *and* Yovel *help to protect the environment?*
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Tu BiShvat, From the Thought of Rabbi Sacks 9
@@ -16212,7 +16212,7 @@ This is the beginning of the Seder narrative, known as *Maggid*, from the word �
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Pesah,_Ha%20Lahma%20Anya,_Further%20Thoughts/r/4](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Pesah,_Ha%20Lahma%20Anya,_Further%20Thoughts/r/4)
 
 
-1.*Why is it important to share your Seder table with people from outside your close family?*
+1. *Why is it important to share your Seder table with people from outside your close family?*
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Pesah, Ha Lahma Anya, Further Thoughts 5
@@ -16274,7 +16274,7 @@ Primo Levi survived Auschwitz. In his book *If This Is a Man*, he describes his 
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Pesah,_Ha%20Lahma%20Anya,_A%20Story%20for%20the%20Night%20of%20Stories/r/4](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Pesah,_Ha%20Lahma%20Anya,_A%20Story%20for%20the%20Night%20of%20Stories/r/4)
 
 
-*It was the first human gesture that occurred among us. I believe that that moment can be dated as the beginning of the change by which we who had not died slowly changed from* Haftlinge*[prisoners] to men again.*
+*It was the first human gesture that occurred among us. I believe that that moment can be dated as the beginning of the change by which we who had not died slowly changed from* Haftlinge *[prisoners] to men again.*
 
 
 
@@ -16316,7 +16316,7 @@ The Torah has two words for inheritance, *yerusha* and *naḥala*, and they repr
 
 
 ☛ **REFLECT**
-*How does* Ma Nishtana*and the role of children asking questions affect your experience of the Seder?*
+*How does* Ma Nishtana *and the role of children asking questions affect your experience of the Seder?*
 
 
 
@@ -16353,7 +16353,7 @@ Religious faith has often been seen as naive, blind, accepting. That is not the 
 
 
 **QUESTIONS TO ASK AT YOUR SEDER**
-1.*Why do you think we encourage children to ask questions on Seder night?*
+1. *Why do you think we encourage children to ask questions on Seder night?*
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Pesah, Ma Nishtana, Further Thoughts 5
@@ -16483,7 +16483,7 @@ To be a Jew is to know that over and above history is the task of memory. As Jac
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Pesah,_Avadim%20Hayinu,_Further%20Thoughts/r/5](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Pesah,_Avadim%20Hayinu,_Further%20Thoughts/r/5)
 
 
-1. *Why does the Haggada say, “*We*were slaves in Egypt”? Were you a slave in Egypt?*
+1. *Why does the Haggada say, “*We *were slaves in Egypt”? Were you a slave in Egypt?*
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Pesah, Avadim Hayinu, Further Thoughts 6
@@ -16959,7 +16959,7 @@ That is what Pesaḥ was during more than eighteen centuries of exile and disper
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Pesah,_Dayeinu,_Further%20Thoughts/r/7](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Pesah,_Dayeinu,_Further%20Thoughts/r/7)
 
 
-2.*What do you see as the message behind listing these fifteen stages in* Dayeinu*?*
+2. *What do you see as the message behind listing these fifteen stages in* Dayeinu*?*
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Pesah, Dayeinu, Further Thoughts 8
@@ -17097,7 +17097,7 @@ In the Torah, the festival we call *Pesaḥ* is consistently described as *Ḥag
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Pesah,_Pesah,%20Matza,%20Maror,_Further%20Thoughts/r/5](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Pesah,_Pesah,%20Matza,%20Maror,_Further%20Thoughts/r/5)
 
 
-2. *Do any other* Ḥagim*have a similar aspect to them?*
+2. *Do any other* Ḥagim *have a similar aspect to them?*
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Pesah, Pesah, Matza, Maror, Further Thoughts 6
@@ -17907,7 +17907,7 @@ While the physical redemption ended with the liberation from slavery and leaving
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Pesah,_Educational%20Companion%20to%20the%20Questions/r/25](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Pesah,_Educational%20Companion%20to%20the%20Questions/r/25)
 
 
-***PESAḤ***,**MATZA*, MAROR***
+***PESAḤ***, **MATZA*, MAROR***
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Pesah, Educational Companion to the Questions 26
@@ -19618,7 +19618,7 @@ And they say, “Look at the Holy of Holies – it’s all in ruins! A fox is wa
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Yom%20Yerushalayim,_It%20Once%20Happened/r/6](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Yom%20Yerushalayim,_It%20Once%20Happened/r/6)
 
 
-And R. Akiva says, “Because there were two prophets who gave prophecies. One, Mikha, saw the city in its destruction and another one, Zekharya, saw it rebuilt, and saw it as a place where ‘*od yeshvu zekeinim* *uzekeinot birḥovot Yerushalayim*,’ where old men and women would sit at peace in the streets of Jerusalem, and the streets would be filled with the sounds of children playing.
+And R. Akiva says, “Because there were two prophets who gave prophecies. One, Mikha, saw the city in its destruction and another one, Zekharya, saw it rebuilt, and saw it as a place where ‘*od yeshvu zekeinim uzekeinot birḥovot Yerushalayim*,’ where old men and women would sit at peace in the streets of Jerusalem, and the streets would be filled with the sounds of children playing.
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Yom Yerushalayim, It Once Happened 7
@@ -20046,7 +20046,7 @@ And may we remember that, as well as giving us a covenant at *Har Sinai*, God ga
 
 
 ☛ **REFLECT**
-*Why are laws not enough? Why do we need to also remember to be kind? How will you show* Ḥesed*to someone today?*
+*Why are laws not enough? Why do we need to also remember to be kind? How will you show* Ḥesed *to someone today?*
 
 
 
@@ -20146,7 +20146,7 @@ Judaism is, from beginning to end, the story of a love: God’s love for a small
 
 
 ❖ **Points to Ponder**
-1. *What are the thematic connections between* Megillat Rut*and Shavuot?*
+1. *What are the thematic connections between* Megillat Rut *and Shavuot?*
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Shavuot, Deep Diving into Megillat Rut 13
@@ -20162,7 +20162,7 @@ Judaism is, from beginning to end, the story of a love: God’s love for a small
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Shavuot,_Deep%20Diving%20into%20Megillat%20Rut/r/14](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Shavuot,_Deep%20Diving%20into%20Megillat%20Rut/r/14)
 
 
-3.*How is this connected to*Megillat Rut?
+3. *How is this connected to*Megillat Rut?
 
 
 
@@ -20577,7 +20577,7 @@ Refrigerate for at least 90 minutes, until you are ready to serve your cake.
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Shavuot,_A%20Quick%20Quiz/r/7](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Shavuot,_A%20Quick%20Quiz/r/7)
 
 
-7. What is a*Tikkun Leil Shavuot,* and what is behind this custom?
+7. What is a *Tikkun Leil Shavuot,* and what is behind this custom?
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Shavuot, A Quick Quiz 8
@@ -21230,7 +21230,7 @@ Jews are the people who refused to be comforted because they never gave up hope.
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/The%20Three%20Weeks,_From%20the%20Thought%20of%20Rabbi%20Sacks/r/2](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/The%20Three%20Weeks,_From%20the%20Thought%20of%20Rabbi%20Sacks/r/2)
 
 
-**From “Refusing Comfort, Keeping Hope,”*in Covenant & Conversation: Genesis, Vayeshev,* 257**
+**From “Refusing Comfort, Keeping Hope,” *in Covenant & Conversation: Genesis, Vayeshev,* 257**
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, The Three Weeks, From the Thought of Rabbi Sacks 3
@@ -29165,7 +29165,7 @@ God wanted us never to take security for granted. Civilizations, as the historia
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Sukkot%3B%20Season%20of%20Joy,_What%20Is%20a%20Sukka%3F/r/30](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Sukkot%3B%20Season%20of%20Joy,_What%20Is%20a%20Sukka%3F/r/30)
 
 
-הדרך היחידה לברוח מכך היא להזכיר לעצמנו, שבוע אחד בשנה, מאין באנו ואיך חיינו פעם. **אלה** **הימים שהקב"ה עצמו שכן בקרבנו בתוך בית עראי נייד**. הוא לא היה עשוי לבנים או אבן אלא יריעות ומתלים. אבל הוא היה מלא בענני הכבוד. כאשר ה' אומר למשה "וְעָשׂוּ לִי מִקְדָּשׁ וְשָׁכַנְתִּי בְּתוֹכָם" (שמות כה, ח), זו הפעם הראשונה שהשורש שכ"נ מופיע בקשר לקב"ה. בהקשר זה, המילה משונה מאוד. שכנות היא סמיכות, מגורים בקרבה. אנו זוכרים למשל כיצד אמר ה' למשה בסנה הבוער כי כאשר בני ישראל יעזבו את מצרים עליהם לשאול כלים "אִשָּׁה מִשְּׁכֶנְתָּהּ" (שם ג, כב). אז התגלה ה' באותות ובמופתים ובניסים. אך משבנו בני ישראל את המשכן וה' שכן שם בענן הכבוד, **הוא היה קרוב אל עמו כמו השכן מן הדלת ממול**.
+הדרך היחידה לברוח מכך היא להזכיר לעצמנו, שבוע אחד בשנה, מאין באנו ואיך חיינו פעם. **אלה הימים שהקב"ה עצמו שכן בקרבנו בתוך בית עראי נייד**. הוא לא היה עשוי לבנים או אבן אלא יריעות ומתלים. אבל הוא היה מלא בענני הכבוד. כאשר ה' אומר למשה "וְעָשׂוּ לִי מִקְדָּשׁ וְשָׁכַנְתִּי בְּתוֹכָם" (שמות כה, ח), זו הפעם הראשונה שהשורש שכ"נ מופיע בקשר לקב"ה. בהקשר זה, המילה משונה מאוד. שכנות היא סמיכות, מגורים בקרבה. אנו זוכרים למשל כיצד אמר ה' למשה בסנה הבוער כי כאשר בני ישראל יעזבו את מצרים עליהם לשאול כלים "אִשָּׁה מִשְּׁכֶנְתָּהּ" (שם ג, כב). אז התגלה ה' באותות ובמופתים ובניסים. אך משבנו בני ישראל את המשכן וה' שכן שם בענן הכבוד, **הוא היה קרוב אל עמו כמו השכן מן הדלת ממול**.
 
 
 The only way to avoid this is, for one week in every year, to remind yourself of where you came from and how you once lived. *Those were the days when God Himself lived in your midst in a temporary, portable dwelling*. It was made not of bricks or stone but of hangings and drapes. But it was full of the clouds of glory. The word *Mishkan*, from the root *sh-kh-n*, means “to dwell.” When God says to Moses, “Make Me a sanctuary that I may dwell [*shakhanti*] among them” (Ex. 25:8), this is the first time we have heard the verb in connection with God. It is, in this context, a very odd word. Recall that God told Moses at the burning bush that when the Israelites were about to leave Egypt, each woman should “ask of her neighbor [*mishekhenta*]” (Ex. 3:22). A *shakhen* is a neighbor. There were times when God revealed Himself in signs, wonders and miracles. But when the Israelites made the *Mishkan* and God dwelled there in clouds of glory*, He was as close to the people as a next-door neighbor*.
@@ -29894,7 +29894,7 @@ footnotes:
 ⁶⁰ סדר טרוייש, ד.
 
 
-No sooner had this custom developed than there was a feeling that it would be wrong to conclude the Torah without also immediately beginning it again. This was expressed in the form of the idea that Satan (prosecuting counsel in the heavenly court) might bring an accusation against the Jewish people that having reached the end of the book, they stopped at that point (*Seder Trois*, 4). Thus it became the norm to begin again with the opening of *Parashat* *Bereshit*. How this was to be done became the subject of many different customs. Some said the Genesis passage by heart. Others read it from a second *Sefer Torah*. In some places only one person was called to the two readings; in others two were called, one for the end, the other for the beginning, but without a blessing in between. The first said the blessing before reading, the second the blessing after. Eventually a consensus emerged. There would be two separate *aliyot*, one for the close of Deuteronomy, the other for the opening of Genesis.
+No sooner had this custom developed than there was a feeling that it would be wrong to conclude the Torah without also immediately beginning it again. This was expressed in the form of the idea that Satan (prosecuting counsel in the heavenly court) might bring an accusation against the Jewish people that having reached the end of the book, they stopped at that point (*Seder Trois*, 4). Thus it became the norm to begin again with the opening of *Parashat Bereshit*. How this was to be done became the subject of many different customs. Some said the Genesis passage by heart. Others read it from a second *Sefer Torah*. In some places only one person was called to the two readings; in others two were called, one for the end, the other for the beginning, but without a blessing in between. The first said the blessing before reading, the second the blessing after. Eventually a consensus emerged. There would be two separate *aliyot*, one for the close of Deuteronomy, the other for the opening of Genesis.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Sukkot; Season of Joy, Simhat Torah 9

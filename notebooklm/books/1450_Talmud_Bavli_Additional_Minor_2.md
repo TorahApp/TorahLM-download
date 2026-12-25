@@ -19304,11 +19304,11 @@ amazing history
 
 ---
 
-# Chiddushei Anshei Shem on Megillah
+# Hagahot MeAlfas Yashan on Beitzah
 
-חידושי אנשי שם על מגילה
+הגהות מאלפס ישן על ביצה
 
-Link: [https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah)
+Link: [https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Beitzah](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Beitzah)
 
 דיוני חז״ל בנושאי הלכה, מוסר ותנ"ך שהתקיימו במשך דורות. בנויים כהרחבות על המשנה ושזורים בהם סיפורי אגדה.
 
@@ -19316,227 +19316,51 @@ Link: [https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megilla
 
 Sections: Daf-Comment
 
-Location: Talmud/Bavli/Rishonim on Talmud/Rif/Commentary/Chiddushei Anshei Shem
+Location: Talmud/Bavli/Rishonim on Talmud/Rif/Commentary/Hagahot MeAlfas Yashan
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Vilna Edition (Segments: 12, License: Public Domain)
+Version (He): Vilna Edition (Segments: 4, License: Public Domain)
 
 
 ## Daf 1a
 
-###### Chiddushei Anshei Shem on Megillah 1a:1
+###### Hagahot MeAlfas Yashan on Beitzah 1a:1
 
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/1a:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/1a:1)
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Beitzah/r/1a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Beitzah/r/1a:1)
 
 
-**מהר"ן שפירא**
- בב"י סי' תקפ"ח האריך בזה להקשות עליו מסוגיות הגמ' ע"ש ואני אומר דדברי הר"ן הם כפי המסקנת הגמ' בשושן שאני הואיל ונעשה בו נס א"כ היה לנו לתלות את הכל בשושן אף שיש לנו ג"ש וגמר הג"ש מרביה מ"מ צריכין אנו ליתן טעם למה תקנו כן:
+בכל האלפסין הישני' נקראת המסכת זו יום טוב:
 
 
 
-## Daf 2a
+## Daf 8b
 
-###### Chiddushei Anshei Shem on Megillah 2a:1
+###### Hagahot MeAlfas Yashan on Beitzah 8b:1
 
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/2a:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/2a:1)
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Beitzah/r/8b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Beitzah/r/8b:1)
 
 
-**מהר"ן שפירא**
- הן אמת שגם באשר"י איתא ממש כל זה והאלוף מהור"ר שכנא ז"ל לא הגיה מידי מ"מ נ"ל שיש כאן ט"ס דהא הנס שנעשה בו היינו הא דמבואר בכתוב שהיו עושין מלחמה גם בי"ד ונחו בט"ו ונ"ל דצריך להפוך הדבר וכצ"ל קורין בט"ו מ"ט הואיל ונעשה בו נס דכתיב והיהודים אשר בשושן כו' ונחו בט"ו בו אמר ריב"ל וכו' וכן הגהתי באשר"י וכן הוא משמעות לשון רש"י בגמ' בהא דאמר הואיל ונעשה בו נס ע"ש:
+בא"י ליתא כ"ז ונכתב על הגליון:
 
 
 
-## Daf 3b
+## Daf 18a
 
-###### Chiddushei Anshei Shem on Megillah 3b:1
+###### Hagahot MeAlfas Yashan on Beitzah 18a:1
 
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/3b:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/3b:1)
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Beitzah/r/18a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Beitzah/r/18a:1)
 
 
-**מהר"ן שפירא**
- לשון הב"י בא"ח סי' תרצ"ה וקשה דא"כ לא היו מקיימין משלוח מנות איש לרעהו וא"ת שהיו משלחין א"כ מאי אתא לאשמעינן עכ"ל ואני אומר דודאי היו משלחין מנות בלאו הכי ואתא לאשמעינן בזה שעשו כן לשמחה יתירה כדי להרבות בשמחה בסעודת מרעים ולא שיהא משמח כל איש ואיש בביתו לבדו ומזה נראה שנשתרבב המנהג שהולכים בחבורות מרעים מבית לבית ואוכלי' ושותין וק"ל וגי' הר"ן פי' בענין אחר:
+נ"ב והטיח:
 
 
+###### Hagahot MeAlfas Yashan on Beitzah 18a:2
 
-## Daf 4a
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Beitzah/r/18a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Beitzah/r/18a:2)
 
-###### Chiddushei Anshei Shem on Megillah 4a:1
 
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/4a:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/4a:1)
-
-
-**מהר"ם**
- והיינו דלא כרב אשי משום דאמר בפ' סדר תעניות כיצד השתא דאתית להכי כו' משום דלדחויה דרב אשי איתמר דאמר שאין איסור לפניהם ולאחריהם אלא תענית לחודיה ואין אסור בהספד אלא יו"ט עצמו ליתא אלא תענית והספד דין אחד להם ומיהו שפיר מייתי ראיה מדרב אשי דסוגיין כרב אשי ותענית י"ג משום זמן קהלה דנקהלו על נפשם. ר"ת בשם השאילתות:
-
-
-
-## Daf 6b
-
-###### Chiddushei Anshei Shem on Megillah 6b:1
-
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/6b:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/6b:1)
-
-
-**מהר"ם**
- ונ"ל שאם גי' ההלכות כן הוא ראיה לפי' האשר"י שפי' דמלתא דרבא אכולה מתני' קאי דלא כרש"י וכמו שבן כרך כשדעתו לעמוד בעיר ליל י"ד ומקצת היום קרוי פרוז יום ה"נ בן עיר שדעתו לעמוד בכרך ליל י"ד ומקצת היום כיון שסלק ממנו זמן חובת עירו אף שביום ט"ו יחזור לעירו קרוי מוקף יום וקורא בחמשה עשר:
-
-
-
-## Daf 7b
-
-###### Chiddushei Anshei Shem on Megillah 7b:1
-
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/7b:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/7b:1)
-
-
-**מהר"ם**
- או מטעמא דמכר ס"ת ישן שלא היה ראוי לקרות בו ובדין מכר או משום דלא ליתי למטעי לומר בה המכר בטל וחוזר המקח ומש"ה איצטריך למינקט ברישא דאפ"ה מכרו תורה לא יקחו ספרים:
-
-
-###### Chiddushei Anshei Shem on Megillah 7b:2
-
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/7b:2](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/7b:2)
-
-
-נראה דה"נ הוה מצי למנקט דאע"פ שמכרוהו כדין מכירתן אינה מכירה וספרים הוא דלא יקחו הא תורה שפיר דמי ומכרן קיים:
-
-
-
-## Daf 8a
-
-###### Chiddushei Anshei Shem on Megillah 8a:1
-
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/8a:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/8a:1)
-
-
-**מהר"ן שפירא**
- ט"ס יש כאן דבלא"ה דבריו סותרין זה את זה דלעיל אמר דאפילו במעמד אנשי העיר א"א שתפקיע קדושתו בכדי גם מסיק ע"ז ומש"ה אמרי' במתנה וכו' אמאי תפקע קדושתו וכאן אמר דמתפקע בכדי אלא ודאי יש כאן דילוג וצ"ל הכי ומיהו אין להם כח בקדושת בהכ"נ להפקיע בכדי וכו':
-
-
-
-## Daf 12b
-
-###### Chiddushei Anshei Shem on Megillah 12b:1
-
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/12b:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/12b:1)
-
-
-**מהר"ם**
- רש"י פי' בין הראשון לשני ששמעו את הראשון קורא שלשה ויצאו מבהכ"נ ויאמרו לא יקרא שלישי אלא שנים ושמא סובר הר"ן שלישי דולג:
-
-
-
-## Daf 14b
-
-###### Chiddushei Anshei Shem on Megillah 14b:1
-
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/14b:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/14b:1)
-
-
-**מהר"ם**
- משך דבריו הלכך ליעכבו עד דנפיק ס"ת והוי אחוריה כו' ובא"ח סי' קמ"ט הביא פי' הגאון וגורס לעכבו לס"ת עד דנפיק כו':
-
-
-
-## Daf 15a
-
-###### Chiddushei Anshei Shem on Megillah 15a:1
-
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/15a:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/15a:1)
-
-
-**מהר"ם**
- בסדר המשנה שלפנינו גם באשר"י אינו כתוב גם רש"י שהעתיק ברי"ף סתרו (וכן בס"י העבירו ע"ז קולמוס):
-
-
-###### Chiddushei Anshei Shem on Megillah 15a:2
-
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/15a:2](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Megillah/r/15a:2)
-
-
-בפירש"י לפנינו לא כתוב כן אלא ה"ג לה משום כבוד להעביר לפני התיבה הואיל וממציא עצמו לדבר שאינו כבודו תקנו לו זו לכבודו. משום אנצויי הדבר בא לידי מחלוקת אני מפטיר ואתה תעבור לפני התיבה. ולפי גירסא זו של רש"י משמע דמאי טעמא ארישא קאי מאי טעמא המפטיר בנביא הוא הפורס על שמע ועובר לפני התיבה ולפי גי' רש"י הכתובה כאן בהרי"ף קאי מאי טעמא אסיפא מאי טעמא אם היה קטן אביו או רבו עוברין על ידו:
-
-
-
----
-
-# Chiddushei Anshei Shem on Yoma
-
-חידושי אנשי שם על יומא
-
-Link: [https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Yoma](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Yoma)
-
-דיוני חז״ל בנושאי הלכה, מוסר ותנ"ך שהתקיימו במשך דורות. בנויים כהרחבות על המשנה ושזורים בהם סיפורי אגדה.
-
-11th-century code that presents practical legal conclusions of talmudic passages and served later authorities as a basis for determining law.
-
-Sections: Daf-Comment
-
-Location: Talmud/Bavli/Rishonim on Talmud/Rif/Commentary/Chiddushei Anshei Shem
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Vilna Edition (Segments: 5, License: Public Domain)
-
-
-## Daf 1b
-
-###### Chiddushei Anshei Shem on Yoma 1b:1
-
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Yoma/r/1b:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Yoma/r/1b:1)
-
-
-**מהר"ן שפירא**
- ויש להקשות לפי זה מאי פריך בגמ' דף ה' על הא דתניא באותה ברייתא ובכור ומעשר ופסח ומקשה פסח זימנא קביעא ליה אי אקרביה אקרביה ואי לא אקרביה אדחי ליה ואמאי פריך לתרץ הלא לא קאמר שלא יעבור על שום אחד מהם בבל תאחר עד ג' רגלים ושמא אתי לאשמועינן דבפסח נמי עובר בבל תאחר מיד כמו הצדקה וי"ל דשאני צדקה אף אם עובר מיד מ"מ קאי בכל יום ויום באיסור בל תאחר דעדיין זמנו הוא לכך שייך לומר דקאי בבל תאחר משא"כ צדקה דבג' רגלים נמי עובר ולכך שייך לומר גביה דבג' רגלים נמי עובר וכמ"ש הר"ן אח"כ דבצדקה נמי קושטא דמלתא היא וכו' ודו"ק:
-
-
-
-## Daf 3a
-
-###### Chiddushei Anshei Shem on Yoma 3a:1
-
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Yoma/r/3a:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Yoma/r/3a:1)
-
-
-**מהר"ן**
- אפשר לומר דר"ל ובמה תזכרו לפני לטובה בשופר הגדול וזה דוחק קצת ואפשר דר"ל ובאיזה זכות תזכו שיעלו זכרונכם לטובה בשופר בזכות שמקיימין מצות שופר אבל בספרי משמע בהדיא דר"ל שופר של חירות והביאו בפי' של מוסף דר"ה:
-
-
-
-## Daf 4a
-
-###### Chiddushei Anshei Shem on Yoma 4a:1
-
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Yoma/r/4a:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Yoma/r/4a:1)
-
-
-**מהר"ן שפירא**
- עיין תשובת מהר"ם אלשקר סי' ל"ה מ"ש על זה:
-
-
-
-## Daf 9a
-
-###### Chiddushei Anshei Shem on Yoma 9a:1
-
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Yoma/r/9a:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Yoma/r/9a:1)
-
-
-**מהר"ם**
- כתובים קרי דברי קדושה שנאמרו ברוח הקדש נביאים דברי קבלה שכן קבלו מפי הגבורה ומפני זה קדושת הנביאים חמורה מן הכתובים וצ"ע בחדושי הר"ן ר"פ בני העיר:
-
-
-
-## Daf 11a
-
-###### Chiddushei Anshei Shem on Yoma 11a:1
-
-[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Yoma/r/11a:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Yoma/r/11a:1)
-
-
-**מהר"ם**
- צ"ע כי לכאורה בשאילתות שלנו אינו מוכיח בפירוש כדעת א' מהם שמביא סוגיית הגמ' בלשונה פ' בא:
+נ"ב משום:
 
 
 
@@ -19854,6 +19678,159 @@ footnotes:
 
 **מהר"ם**
  דחד שינויא הוא דמרבינן מהכנף מין כנף צמר לבן במקום צמר תכלת והיכא דהוי תרי שינויי פשתן לבן במקום צמר ותכלת כולי האי ליכא למימר דמרבינן מהכנף מין כנף הלכך אפילו בסדין ליכא למרביה מהכנף מין כנף דכי רבי רחמנא מין כנף במקום תכלת הוא דרבי:
+
+
+
+---
+
+# Chiddushei Anshei Shem on Taanit
+
+חידושי אנשי שם על תענית
+
+Link: [https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit)
+
+דיוני חז״ל בנושאי הלכה, מוסר ותנ"ך שהתקיימו במשך דורות. בנויים כהרחבות על המשנה ושזורים בהם סיפורי אגדה.
+
+11th-century code that presents practical legal conclusions of talmudic passages and served later authorities as a basis for determining law.
+
+Sections: Daf-Comment
+
+Location: Talmud/Bavli/Rishonim on Talmud/Rif/Commentary/Chiddushei Anshei Shem
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Vilna Edition (Segments: 12, License: Public Domain)
+
+
+## Daf 2a
+
+###### Chiddushei Anshei Shem on Taanit 2a:1
+
+[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/2a:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/2a:1)
+
+
+**ד"ת**
+ דע שהסימן שאנו נותנים בך יברך ישראל שאף שבכ"ב לנועמברי היא השאלה (כי) לפעמים תפול בכ"ג וזה כשתקופת תשרי בשלשה שעות כי זאת התקופה היא תקופת שמואל וכבר האריך בזה ר"ש בר צמח:
+
+
+
+## Daf 3a
+
+###### Chiddushei Anshei Shem on Taanit 3a:1
+
+[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/3a:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/3a:1)
+
+
+**מהר"ם**
+ ומיהו לדברי כולן ודאי אינו מתפלל תפלת תענית ערבית של כניסתו אבל בערבית כניסת תענית שקבל דין הוא שמתפלל תפלת תענית אלא שהיה נראה שלא להתפלל ענינו אלא לאחר שכבר הפסיק מלאכול ואין לשון הר"ן משמע כן:
+
+
+
+## Daf 5b
+
+###### Chiddushei Anshei Shem on Taanit 5b:1
+
+[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/5b:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/5b:1)
+
+
+**מהר"ם**
+ צ"ע בספר הזהר פרשת ויחי דף קי"ט ובסדר אחרי מות דף ל"ב משמע כפשוטו שמוציאין התיבה עם ס"ת:
+
+
+
+## Daf 6a
+
+###### Chiddushei Anshei Shem on Taanit 6a:1
+
+[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/6a:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/6a:1)
+
+
+**מהר"ן שפירא**
+ ומהכא לא משמע דלאו על גאולת גלות כו' כנ"ל להגיה וז"ל הגמ' במגילה דף ט"ז על הא דאמר למה תיקנו ראה נא בברכה שביעית ומשני מתוך שעתידים ליגאל בשביעית תיקנוה בשביעית ופי' רש"י ז"ל ואף על גב דהאי גאולה לאו גאולה דגלות הוא אלא שיגאלנו מן הצרות הבאות עלינו תמיד דהא ברכות מקיבוץ ובנין ירושלים כל אחד ואחד ברכה לעצמה לבד מגאולה זו אפ"ה כיון דשם גאולה עליה קבעוה בשביעית עכ"ל והנה מ"ש הר"ן מתחלה ברכה זו לפי מה שפירש"י בגמ' אין וכו' בגמרא ג"כ ט"ס דלא נמצא בזה כלל ברש"י בגמ' וצ"ל במגילה במקום בגמ' ומ"ש הר"ן ומהכא משמע וכו' בודאי ג"כ ט"ס דהא מהכא אדרבא משמע דעיקרה לאו אגאולת גלות קאי דהא מרבי' בה בסליחו' ובקשת רחמים על הגשמי' וכמ"ש הרי"ף לפני זה ולכן נ"ל להגיה ומהכא משמע דלאו על גאולת גלות קאי מהכא משמע דלא קאי דוקא אגאולת גלות ודו"ק:
+
+
+
+## Daf 7a
+
+###### Chiddushei Anshei Shem on Taanit 7a:1
+
+[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/7a:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/7a:1)
+
+
+**מהר"ן שפירא**
+ לא שחיוב כך הוא להתענות בה"ב אלא שאם ירצו יכולין לגזור בהם תענית משא"כ בראשונות ודו"ק:
+
+
+###### Chiddushei Anshei Shem on Taanit 7a:2
+
+[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/7a:2](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/7a:2)
+
+
+ר"ל דזה פשיטא דלא נאסרו במגילת תענית ימים שלפניהם ולאחריהם עד שנתקנו כל הימים טובים הכתובים בו ואח"כ אמר. דכולהו אסורים (צריכין) לפניהם ולאתריה' א"כ הא דפשוט בירושל' לית הוא עצמו אסור וכו' צריכין לומר מכאן דבגזירת מרדכי נאסר וק"ל:
+
+
+###### Chiddushei Anshei Shem on Taanit 7a:3
+
+[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/7a:3](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/7a:3)
+
+
+ומה שמקשה בירושלמי לית הוא עצמו אסור כבר היה יכול לתרץ באמת הוא עצמו אסור משום לפניהם ולאחריהם אלא שחידש לנו לאסור יום שלפני נקנור שהוא היה (יום) קודם טורינוס כמו שכתב הר"ן בתחלה אלא דעדיף מתרץ דאפי' באותו יום עצמו יש לנו נפקותא ודו"ק:
+
+
+###### Chiddushei Anshei Shem on Taanit 7a:4
+
+[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/7a:4](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/7a:4)
+
+
+ר"ל בשביל שמודיעים לכל שאנו יושבין בתענית בר"ח אנחנו נופלין על אפינו והוא ענין בפני עצמו והקשה רב אסי וכי לא ידעי' דהוי תעניתא בתמיה ומשני להודיעך שקורין וכו' כלומר מש"ה נופלין על פניהם להודיעך שלא יקראו בר"ח אלא ברכות וקללות כמו שפי' הר"ן אח"כ ע"י דאינון עבדין דהוא ריש ירתא כו' ר"ל מאחר שישראל עושין ר"ח טוב לקרות בפ' ר"ח ושאר כל המקומות ר"ל בכל מקום שמתענים בכל השנה לבד מר"ח קורין ברכות וקללות ודו"ק:
+
+
+
+## Daf 8a
+
+###### Chiddushei Anshei Shem on Taanit 8a:1
+
+[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/8a:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/8a:1)
+
+
+**מהר"ן שפירא**
+ כ"פ רש"י בגמ' אבל הרמב"ן פירש ירקון נמי אתבואה וכן פירש"י פרשת כי תבוא וז"ל ירקון יובש ופני התבואה מכסיפין ונהפכו לירקון וא"כ דברי רש"י סתרי אהדדי:
+
+
+
+## Daf 8b
+
+###### Chiddushei Anshei Shem on Taanit 8b:1
+
+[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/8b:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/8b:1)
+
+
+**מהר"ן שפירא**
+ ר"ל מאחר שנפשוט בגמרא אליבא דרבי עקיבא דאין מתריעין אפילו בחול מכ"ש שלא יתענו דלר"ע ק"ל מתענים שהרי אמרו משמו במתנית' דסביבותי' מתריעין ואין להקשות הא מבואר במתני' דאפילו סביבותי' מתריעות לר"ע גבי דבר דכבר מוכרחין לומר שמיושב במ"ש הר"ן אח"כ שכתב ומיהו ה"מ לומר כו' ר"ל שפשוט בעיניו שמתריעין על דבר רק שאין מתריעין עליה ברצופה ר"ל כמה פעמים בזה אחר זה כמו שעושין בעיר שהקיפוה עכו"ם וממילא יתריעו אפילו בשבת דז"א אלא מתריעין בדילוג ב' וה' וזה שאמרו בגמ' דאין מתריעין אפי' בחול היינו ר"ל ברצופין דשלא יבואו להתרעה גם בשבת מאתר דהצרה היא בכל יום ויום והצלתם נחפזת ובאמת אין הצרה כ"כ מסוכנת להתריע עליה בשבת ולכך אין מתריעין ברצופה כל עיקר אפילו בחול ומסיק אח"כ הר"ן ומיהו אותה העיר מתענה ומתרעת ר"ל בדרך סתם דהתרעה דהיינו ב' ה' וב' כמבואר לעיל בר"ן בדף שלפני זה וסביבותי' מתענות ולא מתריעות לדידן וכו' ודו"ק:
+
+
+
+## Daf 9a
+
+###### Chiddushei Anshei Shem on Taanit 9a:1
+
+[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/9a:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/9a:1)
+
+
+**מהר"ן שפירא**
+ אע"ג דדחי שם בגמרא הא דרב אשי וקאמר הא דלא חשיב הפרש כ"ד ברכות משום דסמיך אמה דחשיב לה באידך פירקא מ"מ ש"מ דבנעילה שוין הן מדלא חשיב לה התם ההפרש שביניהם ולא מייתי ראיה מרב אשי אלא דלא תימא דתני ושייר ודו"ק:
+
+
+
+## Daf 10a
+
+###### Chiddushei Anshei Shem on Taanit 10a:1
+
+[https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/10a:1](https://torahapp.org/share/book/Chiddushei%20Anshei%20Shem%20on%20Taanit/r/10a:1)
+
+
+**מהר"ן שפירא**
+ דברים הללו אינם בגמרא ולא בשום פוסק וטעות מבואר הוא ונ"ל שמן אמר שמואל עד כפיית המטה הוא הגה"ה ואותו המגי"ה היה שמו שמואל וכן מצינו איזה פעמים הגה"ה באלפס בשם שמואלה מגי"ה ומ"מ צריך להגי"ה הכי אמר שמואל לא הודו לו חכמים אע"ג דעשאוהו כמי שמתו מוטל לפניו ונוהג אבלות ואינו חייב בכפיית המטה וכמו שמבואר בר"ן. והא דאמר עשאוהו כמי שמתו מוטל לפניו היינו כדברי ר' יהודה בר אילעי וכמו שכתב הרי"ף עמוד ב והאי הגה"ה קאי אמתני' דאמר לא הודו לו חכמים ואח"כ צריך להיות אמר רב יהודה אמר רב לא שנו כו' ודו"ק:
 
 
 

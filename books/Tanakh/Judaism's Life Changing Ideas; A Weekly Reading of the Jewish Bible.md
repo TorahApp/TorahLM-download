@@ -2929,7 +2929,7 @@ footnotes:
 So a reasonable case could be made that Joseph was the first economist. But why the predominance of Jews in economics in the modern age? I do not want to argue that Jews created capitalism. They didn’t. Max Weber famously argued that it was the Protestant (primarily Calvinist) ethic that shaped “the spirit of capitalism.”³ Rodney Stark argued that it was the Catholic Church that did so, prior to the Reformation.⁴ The author of the first great text of market economics, Adam Smith’s *The Wealth of Nations* (1776), was a leading member of the Scottish Enlightenment whose religious views hovered between conventional Christianity and Deism. Those who have claimed a special kinship between Jews and capitalism – most notably Karl Marx and Werner Sombart – tended to like neither Jews nor capitalism.
 
 footnotes:
-³ Max Weber, The Protestant Ethic and the Spirit of Capitalism (London: G. Allen  Unwin, 1930).
+³ Max Weber, The Protestant Ethic and the Spirit of Capitalism (London: G. Allen & Unwin, 1930).
 ⁴ Rodney Stark, The Victory of Reason: How Christianity Led to Freedom, Capitalism and Western Success (New York: Random House, 2007).
 
 
@@ -3936,7 +3936,7 @@ footnotes:
 Patterns of behaviour are shaped by neural pathways connecting different parts of the brain, but not all of them are good for us. So, for instance, we might turn to drugs, or binge eating, or thrill-seeking to distract us from some of the unhappy chemicals – fears and anxieties, for instance – that are also part of the architecture of the brain. The more often we do so, the more myelin gets wrapped around the pathway, and the more rapid and instinctive the behaviour. So the more often we behave in certain ways, the harder it is to break the habit and create a new and different pathway. To do so requires the acquisition of new habits, acted on consistently for an extended period of time. Current scientific thinking suggests that a minimum of sixty-six days is needed to form a new habit.⁸
 
 footnotes:
-⁸ One easily accessible recent book on the subject is Loretta Graziano Breunin, Habits of a Happy Brain: Retrain Your Brain to Boost Your Serotonin, Dopamine, Oxytocin,  Endorphin Levels (Avon, MA: Adams Media, 2016).
+⁸ One easily accessible recent book on the subject is Loretta Graziano Breunin, Habits of a Happy Brain: Retrain Your Brain to Boost Your Serotonin, Dopamine, Oxytocin, & Endorphin Levels (Avon, MA: Adams Media, 2016).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Va'era; Free Will, Use It or Lose It 10
@@ -5028,7 +5028,7 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Teruma%3B%20Why%20We%20Value%20What%20We%20Make/r/3](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Teruma%3B%20Why%20We%20Value%20What%20We%20Make/r/3)
 
 
-אריאלי רצה לבחון את הערך המוסף הזה: האם יש בו ממש? ובאיזו מידה? הוא ביקש ממתנדבים לבנות דגמים משוכללים של אוריגמי, קיפול נייר. ואז הוא שאל אותם כמה הם מוכנים לשלם כדי לקבל את מה שיצרו. התשובה הממוצעת הייתה 25 סנט. הוא שאל אנשים אחרים מאותה סביבה כמה הם מוכנים לשלם כדי לקנות את היצירות. התשובה הממוצעת הייתה 5 סנט. כלומר אנשים מוכנים לשלם על דבר שהם עשו בעצמם פי חמישה ממה שהם היו מוכנים לשלם על חפץ זהה שהם לא עשו. מסקנותיו היו: **המאמץ שאנו משקיעים בחפץ מסוים משנה לא רק אותו; הוא משנה גם אותנו**ואת האופן שאנו מעריכים בו את העצם. וכן: **ככל שעמלנו יותר, כך גדלה אהבתנו לפרי עמלנו**.²
+אריאלי רצה לבחון את הערך המוסף הזה: האם יש בו ממש? ובאיזו מידה? הוא ביקש ממתנדבים לבנות דגמים משוכללים של אוריגמי, קיפול נייר. ואז הוא שאל אותם כמה הם מוכנים לשלם כדי לקבל את מה שיצרו. התשובה הממוצעת הייתה 25 סנט. הוא שאל אנשים אחרים מאותה סביבה כמה הם מוכנים לשלם כדי לקנות את היצירות. התשובה הממוצעת הייתה 5 סנט. כלומר אנשים מוכנים לשלם על דבר שהם עשו בעצמם פי חמישה ממה שהם היו מוכנים לשלם על חפץ זהה שהם לא עשו. מסקנותיו היו: **המאמץ שאנו משקיעים בחפץ מסוים משנה לא רק אותו; הוא משנה גם אותנו** ואת האופן שאנו מעריכים בו את העצם. וכן: **ככל שעמלנו יותר, כך גדלה אהבתנו לפרי עמלנו**.²
 
 footnotes:
 ² דן אריאלי, לא רציונלי אבל לא נורא, מאנגלית: לי מיכאל ברגר, אור יהודה: כנרת, זמורה ביתן, דביר, תשע״א. להרצאת TED של אריאלי בנושא ראו https://www.ted.com/talks/dan_ariely_what_makes_us_feel_good_about_our_work.
@@ -5164,7 +5164,7 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Teruma%3B%20Why%20We%20Value%20What%20We%20Make/r/13](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Teruma%3B%20Why%20We%20Value%20What%20We%20Make/r/13)
 
 
-התשובה פשוטה. אומנם, אלוהים הוא אשר קידש את יום השבת, עוד בשחר הזמנים.⁷ אבל חכמי ישראל הם אשר ״עשו סייג לתורה״ והוסיפו דינים, תקנות ומנהגים להגן על השבת ולשמר את רוחה.⁸ כמעט כל דור תרם משהו למורשת השבת — ולו גם זמירה אחת, או אפילו מנגינה אחת חדשה למילות זמירה ישנה. הביטוי ״לעשות שבת״ אינו סלנגי כפי שהוא נשמע, ואינו מקרי; התורה אומרת ״וְשָׁמְרוּ בְנֵי יִשְׂרָאֵל אֶת הַשַּׁבָּת **לַעֲשׂוֹת אֶת הַשַּׁבָּת** **לְדֹרֹתָם**בְּרִית עוֹלָם״ (שמות לא, טז). אנו ממשיכים ויוצרים את השבת, דור אחר דור. עם ישראל לא ברא את קדושת השבת, אבל הוא שותף בבריאת יופייה של השבת, בעיצוב הַדְרַת הקודש שלה. דבריו של אריאלי נכונים אפוא לגבי השבת כפי שהם נכונים לגבי המשכן: כגודל המאמץ שאנו משקיעים בדבר שאנו עושים כן גודל אהבתנו לו.
+התשובה פשוטה. אומנם, אלוהים הוא אשר קידש את יום השבת, עוד בשחר הזמנים.⁷ אבל חכמי ישראל הם אשר ״עשו סייג לתורה״ והוסיפו דינים, תקנות ומנהגים להגן על השבת ולשמר את רוחה.⁸ כמעט כל דור תרם משהו למורשת השבת — ולו גם זמירה אחת, או אפילו מנגינה אחת חדשה למילות זמירה ישנה. הביטוי ״לעשות שבת״ אינו סלנגי כפי שהוא נשמע, ואינו מקרי; התורה אומרת ״וְשָׁמְרוּ בְנֵי יִשְׂרָאֵל אֶת הַשַּׁבָּת **לַעֲשׂוֹת אֶת הַשַּׁבָּת לְדֹרֹתָם** בְּרִית עוֹלָם״ (שמות לא, טז). אנו ממשיכים ויוצרים את השבת, דור אחר דור. עם ישראל לא ברא את קדושת השבת, אבל הוא שותף בבריאת יופייה של השבת, בעיצוב הַדְרַת הקודש שלה. דבריו של אריאלי נכונים אפוא לגבי השבת כפי שהם נכונים לגבי המשכן: כגודל המאמץ שאנו משקיעים בדבר שאנו עושים כן גודל אהבתנו לו.
 
 footnotes:
 ⁷ זאת בניגוד למועדים, שתאריכם תלוי בלוח השנה הנקבע בידי הסנהדרין. הבדל זה בין השבת למועדים משתקף בתפילות.
@@ -6027,7 +6027,7 @@ The answer is deep and life-transforming, but to reach it we have to note some s
 **בראשית א–ב שמות לט–מ**
 
 
-**Genesis 1–2** **Exodus 39–40**
+**Genesis 1–2 Exodus 39–40**
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Pekudei; Making Space 8
@@ -6035,7 +6035,7 @@ The answer is deep and life-transforming, but to reach it we have to note some s
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Pekudei%3B%20Making%20Space/r/8](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Pekudei%3B%20Making%20Space/r/8)
 
 
-וַיַּרְא אֱ־לֹהִים אֶת כָּל אֲשֶׁר עָשָׂה**וְהִנֵּה**טוֹב מְאֹד (א, לא) **וַיַּרְא** מֹשֶׁה אֶת כָּל הַמְּלָאכָה, **וְהִנֵּה**עָשׂוּ אֹתָהּ; כַּאֲשֶׁר צִוָּה ה׳ כֵּן עָשׂוּ (לט, מג)
+וַיַּרְא אֱ־לֹהִים אֶת כָּל אֲשֶׁר עָשָׂה **וְהִנֵּה** טוֹב מְאֹד (א, לא) **וַיַּרְא** מֹשֶׁה אֶת כָּל הַמְּלָאכָה, **וְהִנֵּה** עָשׂוּ אֹתָהּ; כַּאֲשֶׁר צִוָּה ה׳ כֵּן עָשׂוּ (לט, מג)
 
 
 And God *saw* all that He had made and *behold* it was very good. (1:31) Moses *saw* all the skilled work and *behold* they had done it; as God had commanded it they had done it. (39:43)
@@ -6046,7 +6046,7 @@ And God *saw* all that He had made and *behold* it was very good. (1:31) Moses *
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Pekudei%3B%20Making%20Space/r/9](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Pekudei%3B%20Making%20Space/r/9)
 
 
-**וַיְכֻלּוּ**הַשָּׁמַיִם וְהָאָרֶץ וְכָל צְבָאָם (ב, א) **וַתֵּכֶל**כָּל עֲבֹדַת מִשְׁכַּן אֹהֶל מוֹעֵד (לט, לב)
+**וַיְכֻלּוּ** הַשָּׁמַיִם וְהָאָרֶץ וְכָל צְבָאָם (ב, א) **וַתֵּכֶל** כָּל עֲבֹדַת מִשְׁכַּן אֹהֶל מוֹעֵד (לט, לב)
 
 
 The heavens and earth and all their array were *completed*. (2:1) All the work of the Tabernacle of the Tent of Meeting was *completed*. (39:32)
@@ -6057,7 +6057,7 @@ The heavens and earth and all their array were *completed*. (2:1) All the work o
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Pekudei%3B%20Making%20Space/r/10](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Pekudei%3B%20Making%20Space/r/10)
 
 
-**וַיְכַל**אֱ־לֹהִים בַּיּוֹם הַשְּׁבִיעִי**מְלַאכְתּוֹ**אֲשֶׁר עָשָׂה (ב, ב) **וַיְכַל** מֹשֶׁה אֶת הַ**מְּלָאכָה** (מ, לג)
+**וַיְכַל** אֱ־לֹהִים בַּיּוֹם הַשְּׁבִיעִי **מְלַאכְתּוֹ** אֲשֶׁר עָשָׂה (ב, ב) **וַיְכַל** מֹשֶׁה אֶת הַ**מְּלָאכָה** (מ, לג)
 
 
 And God *completed* all the *work* that He had done. (2:2) And Moses *completed* the *work*. (40:33)
@@ -6068,7 +6068,7 @@ And God *completed* all the *work* that He had done. (2:2) And Moses *completed*
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Pekudei%3B%20Making%20Space/r/11](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Pekudei%3B%20Making%20Space/r/11)
 
 
-**וַיְבָרֶךְ**אֱ־לֹהִים... (ב, ג) **וַיְבָרֶךְ**אֹתָם מֹשֶׁה... (לט, מג) ...
+**וַיְבָרֶךְ** אֱ־לֹהִים... (ב, ג) **וַיְבָרֶךְ** אֹתָם מֹשֶׁה... (לט, מג) ...
 
 
 And God *blessed*… (2:3) And Moses *blessed*… (39:43)
@@ -6079,7 +6079,7 @@ And God *blessed*… (2:3) And Moses *blessed*… (39:43)
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Pekudei%3B%20Making%20Space/r/12](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Pekudei%3B%20Making%20Space/r/12)
 
 
-**וַיְקַדֵּשׁ**אֹתוֹ (ב, ג) **וְקִדַּשְׁתָּ** אֹתוֹ וְאֶת כָּל כֵּלָיו (מ, ט)
+**וַיְקַדֵּשׁ** אֹתוֹ (ב, ג) **וְקִדַּשְׁתָּ** אֹתוֹ וְאֶת כָּל כֵּלָיו (מ, ט)
 
 
 And *sanctified* it. (2:3) And you shall *sanctify* it and all its vessels. (40:9)
@@ -6492,7 +6492,7 @@ footnotes:
 But in the darkness, I had acquired a sense of my own unique mission in the world. I knew then, as I know now, that I must have been preserved for some reason, however small; it is something that only I can do, and it is vitally important that I do it…. In the solitary darkness of the “pit” where men had abandoned me, He was there. When I did not know His name, He was there; God was there.³
 
 footnotes:
-³ Viktor Frankl, The Unconscious God (New York: Simon  Schuster, 1975), 11.
+³ Viktor Frankl, The Unconscious God (New York: Simon & Schuster, 1975), 11.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayikra; The Call 18
@@ -6616,7 +6616,7 @@ This is a life-changing idea. For each of us God may have a task: work to perfor
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Tzav%3B%20Giving%20Thanks/r/2](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Tzav%3B%20Giving%20Thanks/r/2)
 
 
-המילים הראשונות שלֻמַּדנו לומר בכל בוקר, עם ההתעוררות ממש, הן ״מודה אני״. **עוד לפני התודעה** — **באה התודה.**הפועל ״מודה״ בא אפילו לפני ה״אני״, שלא כרגיל בעברית. ה**יהדות**כרוכה בעקבה ב**הודיה**. ההודיה כתפיסת עולם היא רעיון שבכוחו לרומם את חיינו; והמחקר המדעי מן העת האחרונה מספק לכך תימוכין מפתיעים.
+המילים הראשונות שלֻמַּדנו לומר בכל בוקר, עם ההתעוררות ממש, הן ״מודה אני״. **עוד לפני התודעה** — **באה התודה.** הפועל ״מודה״ בא אפילו לפני ה״אני״, שלא כרגיל בעברית. ה**יהדות** כרוכה בעקבה ב**הודיה**. ההודיה כתפיסת עולם היא רעיון שבכוחו לרומם את חיינו; והמחקר המדעי מן העת האחרונה מספק לכך תימוכין מפתיעים.
 
 
 The first words we are taught to say each morning, immediately on waking, are *Modeh/Modah ani*, “I give thanks.” We thank before we think. Note that the normal word order is inverted: *Modeh ani*, not *Ani modeh*, so that in Hebrew the “thanks” comes before the “I.” Judaism is “gratitude with attitude.” And this, according to recent scientific research, really is a life-enhancing idea.
@@ -6880,7 +6880,7 @@ If so, according to Rashi on this *parasha*, you are in very good company indeed
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Shemini%3B%20When%20Weakness%20Becomes%20Strength/r/4](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Shemini%3B%20When%20Weakness%20Becomes%20Strength/r/4)
 
 
-**״קְרַב אֶל הַמִּזְבֵּחַ**וַעֲשֵׂה אֶת חַטָּאתְךָ וְאֶת עֹלָתֶךָ וְכַפֵּר בַּעַדְךָ וּבְעַד הָעָם וַעֲשֵׂה אֶת קָרְבַּן הָעָם וְכַפֵּר בַּעֲדָם כַּאֲשֶׁר צִוָּה ה׳״ (ויקרא ט, ז).
+**״קְרַב אֶל הַמִּזְבֵּחַ** וַעֲשֵׂה אֶת חַטָּאתְךָ וְאֶת עֹלָתֶךָ וְכַפֵּר בַּעַדְךָ וּבְעַד הָעָם וַעֲשֵׂה אֶת קָרְבַּן הָעָם וְכַפֵּר בַּעֲדָם כַּאֲשֶׁר צִוָּה ה׳״ (ויקרא ט, ז).
 
 
 Come near to the altar and offer your sin offering and your burnt offering, and make atonement for yourself and the people; sacrifice the offering that is for the people and make atonement for them, as the Lord has commanded. (Lev. 9:7)
@@ -6891,7 +6891,7 @@ Come near to the altar and offer your sin offering and your burnt offering, and 
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Shemini%3B%20When%20Weakness%20Becomes%20Strength/r/5](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Shemini%3B%20When%20Weakness%20Becomes%20Strength/r/5)
 
 
-חכמינו תמהו על הציווי ״קרַב״, שכן משתמע ממנו שעד כה רחק אהרן מהמזבח. מדוע רחק? מסביר רש״י: ״שהיה אהרן **בוש וירא**לגשת. אמר לו משה, ׳למה אתה בוש? לכך נבחרתָ׳״.
+חכמינו תמהו על הציווי ״קרַב״, שכן משתמע ממנו שעד כה רחק אהרן מהמזבח. מדוע רחק? מסביר רש״י: ״שהיה אהרן **בוש וירא** לגשת. אמר לו משה, ׳למה אתה בוש? לכך נבחרתָ׳״.
 
 
 The Sages were puzzled by the instruction, “Come near.” This seems to imply that Aaron had until then kept a distance from the altar. Why so? Rashi gives the following explanation: Aaron was ashamed and fearful of approaching the altar. Moses said to him: “Why are you ashamed? It was for this that you were chosen.”
@@ -8360,7 +8360,7 @@ And we need, from time to time, to step back from the ceaseless pressures of wor
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Emor%3B%20In%20the%20Diary/r/12](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Emor%3B%20In%20the%20Diary/r/12)
 
 
-רוב האנשים, או לפחות רוב האנשים החושבים, יודעים כמובן שהדברים הללו חשובים. אבל בידיעה אין די. יש בחיינו רכיבים הנעשים ממשיים כאשר אנו **חיים** אותם, ולא כאשר אנו רק **יודעים**אותם. ומשום כך הם צריכים להופיע ביומן שלנו, לא רק ברשימת המטלות.
+רוב האנשים, או לפחות רוב האנשים החושבים, יודעים כמובן שהדברים הללו חשובים. אבל בידיעה אין די. יש בחיינו רכיבים הנעשים ממשיים כאשר אנו **חיים** אותם, ולא כאשר אנו רק **יודעים** אותם. ומשום כך הם צריכים להופיע ביומן שלנו, לא רק ברשימת המטלות.
 
 
 Doubtless, most people – at least, most reflective people – know that these things are important. But knowing is not enough. These are elements of life that become real when we *live* them, not just when we *know* them. That is why they have to be in the diary, not just on a to-do list.
@@ -8674,7 +8674,7 @@ Finally, though, and most profoundly, comes the theological dimension. For it is
 
 
 וְהָאָרֶץ לֹא תִמָּכֵר לִצְמִתֻת **כִּי לִי הָאָרֶץ** כִּי גֵרִים וְתוֹשָׁבִים אַתֶּם עִמָּדִי. (כה, כג)
-וְכִי יָמוּךְ אָחִיךָ עִמָּךְ וְנִמְכַּר לָךְ לֹא תַעֲבֹד בּוֹ עֲבֹדַת עָבֶד... **כִּי עֲבָדַי** **הֵם** אֲשֶׁר הוֹצֵאתִי אֹתָם מֵאֶרֶץ מִצְרָיִם, לֹא יִמָּכְרוּ מִמְכֶּרֶת עָבֶד. לֹא תִרְדֶּה בוֹ בְּפָרֶךְ וְיָרֵאתָ מֵאֱ־לֹהֶיךָ. (כה, לט–מג)
+וְכִי יָמוּךְ אָחִיךָ עִמָּךְ וְנִמְכַּר לָךְ לֹא תַעֲבֹד בּוֹ עֲבֹדַת עָבֶד... **כִּי עֲבָדַי הֵם** אֲשֶׁר הוֹצֵאתִי אֹתָם מֵאֶרֶץ מִצְרָיִם, לֹא יִמָּכְרוּ מִמְכֶּרֶת עָבֶד. לֹא תִרְדֶּה בוֹ בְּפָרֶךְ וְיָרֵאתָ מֵאֱ־לֹהֶיךָ. (כה, לט–מג)
 
 
 The land shall not be sold in perpetuity, for the land is Mine: you are strangers and sojourners with Me. (v. 23) 
@@ -9081,7 +9081,7 @@ In fact, though, the opposite is the case. The mood of Numbers is palpably darke
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Bemidbar%3B%20The%20Two%20Journeys/r/6](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Bemidbar%3B%20The%20Two%20Journeys/r/6)
 
 
-המסע **מ־**תמיד קל יותר מהמסע **אל־**.
+המסע **מ־** תמיד קל יותר מהמסע **אל־**.
 
 
 The journey *from* is always easier than the journey *to*.
@@ -9211,7 +9211,7 @@ In 1991 we did not yet have smartphones or computerised diaries. I used a pocket
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Bemidbar%3B%20The%20Two%20Journeys/r/17](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Bemidbar%3B%20The%20Two%20Journeys/r/17)
 
 
-נסיעה **מ־**היא קלה. ידעתי שאני צריך לסתום חורים בהשכלה שלי בתחומי הקודש ובתחומי החול. ידעתי שיש לי הרגלים רעים שאני צריך לרפא; אני עדיין עובד על זה. אבל האתגר האמיתי הוא לדעת לאן ה׳ רוצה שאסע. איזו משימה מוטל עלינו לעשות בעולם, בזמן הזה ובמקום הזה ובכישורים שיש לנו? התשובה לכך היא היעד שאנו מקלידים במערכת הניווט הלוויינית שלנו במסע שנקרא ״החיים״.
+נסיעה **מ־** היא קלה. ידעתי שאני צריך לסתום חורים בהשכלה שלי בתחומי הקודש ובתחומי החול. ידעתי שיש לי הרגלים רעים שאני צריך לרפא; אני עדיין עובד על זה. אבל האתגר האמיתי הוא לדעת לאן ה׳ רוצה שאסע. איזו משימה מוטל עלינו לעשות בעולם, בזמן הזה ובמקום הזה ובכישורים שיש לנו? התשובה לכך היא היעד שאנו מקלידים במערכת הניווט הלוויינית שלנו במסע שנקרא ״החיים״.
 
 
 Travelling *from* is easy. I knew I had to overcome my ignorance, Jewish and secular. I knew I had bad habits I had to cure – I am still working on them. But the real challenge is to know where God wants us to travel to. What task were we put in the world, in this time and place, with these gifts, to do? The answer to that constitutes the destination we key in to our satellite navigation system for the journey called life.
@@ -10696,7 +10696,7 @@ Given, though, the return of anti-Semitism, it is worth reflecting on one partic
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Balak%3B%20A%20People%20That%20Dwells%20Alone/r/9](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Balak%3B%20A%20People%20That%20Dwells%20Alone/r/9)
 
 
-הנצי״ב קורא אפוא את הפסוק כך: ״**עם**ישראל, כשהוא **לבדד** ואינו מתערב עמהם, **ישכון** במנוחה ובכבוד;... **ובגוים**, כאשר הוא רוצה להיות מעורב עמם, **לא יתחשב**: אינו נחשב בעינם להתחשב כלל לאדם״.²
+הנצי״ב קורא אפוא את הפסוק כך: ״**עם** ישראל, כשהוא **לבדד** ואינו מתערב עמהם, **ישכון** במנוחה ובכבוד;... **ובגוים**, כאשר הוא רוצה להיות מעורב עמם, **לא יתחשב**: אינו נחשב בעינם להתחשב כלל לאדם״.²
 
 footnotes:
 ² העמק דבר, במדבר כג, ט.
@@ -12198,7 +12198,7 @@ At the most basic level, *Shema* represents that aspect of Judaism that was most
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ekev%3B%20Listen,%20Really%20Listen/r/12](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ekev%3B%20Listen,%20Really%20Listen/r/12)
 
 
-**רְאֵה**, אָנֹכִי נֹתֵן לִפְנֵיכֶם הַיּוֹם בְּרָכָה וּקְלָלָה. אֶת הַבְּרָכָה אֲשֶׁר**תִּשְׁמְעוּ** אֶל מִצְו‍ֹת ה׳ אֱ־לֹהֵיכֶם אֲשֶׁר אָנֹכִי מְצַוֶּה אֶתְכֶם הַיּוֹם; וְהַקְּלָלָה אִם לֹא **תִשְׁמְעוּ**אֶל מִצְו‍ֹת ה׳ אֱ־לֹהֵיכֶם... (דברים יא, כו–כח)
+**רְאֵה**, אָנֹכִי נֹתֵן לִפְנֵיכֶם הַיּוֹם בְּרָכָה וּקְלָלָה. אֶת הַבְּרָכָה אֲשֶׁר **תִּשְׁמְעוּ** אֶל מִצְו‍ֹת ה׳ אֱ־לֹהֵיכֶם אֲשֶׁר אָנֹכִי מְצַוֶּה אֶתְכֶם הַיּוֹם; וְהַקְּלָלָה אִם לֹא **תִשְׁמְעוּ** אֶל מִצְו‍ֹת ה׳ אֱ־לֹהֵיכֶם... (דברים יא, כו–כח)
 
 
 *See* (*re’eh*), I am setting before you today a blessing and a curse – the blessing if you listen (*tishme’u*) to the commands of the Lord your God that I am giving you today; the curse if you do not listen (*lo tishme’u*) to the commands of the Lord your God. (Deut. 11:26–28)
@@ -12262,7 +12262,7 @@ God, in making human beings “in His image,” was creating otherness. And the 
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ekev%3B%20Listen,%20Really%20Listen/r/17](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ekev%3B%20Listen,%20Really%20Listen/r/17)
 
 
-על כן כָּפַל משה, לאות הדגשה, את הפועל ״שמע״ בפתח אותה פרשייה המשובצת בפרשתנו ומוכרת לנו כפרשייה השנייה בקריאת שמע: ״וְהָיָה אִם**שָׁמֹעַ תִּשְׁמְעוּ**אֶל מִצְוֹתַי אֲשֶׁר אָנֹכִי מְצַוֶּה אֶתְכֶם הַיּוֹם לְאַהֲבָה אֶת ה׳ אֱ־לֹהֵיכֶם וּלְעָבְדוֹ בְּכָל לְבַבְכֶם וּבְכָל נַפְשְׁכֶם״ (דברים יא, יג). אם שמוע תשמעו: אם אכן תקיימו. אם באמת־באמת תקשיבו.
+על כן כָּפַל משה, לאות הדגשה, את הפועל ״שמע״ בפתח אותה פרשייה המשובצת בפרשתנו ומוכרת לנו כפרשייה השנייה בקריאת שמע: ״וְהָיָה אִם **שָׁמֹעַ תִּשְׁמְעוּ** אֶל מִצְוֹתַי אֲשֶׁר אָנֹכִי מְצַוֶּה אֶתְכֶם הַיּוֹם לְאַהֲבָה אֶת ה׳ אֱ־לֹהֵיכֶם וּלְעָבְדוֹ בְּכָל לְבַבְכֶם וּבְכָל נַפְשְׁכֶם״ (דברים יא, יג). אם שמוע תשמעו: אם אכן תקיימו. אם באמת־באמת תקשיבו.
 
 
 Hence the urgency behind Moses’ double emphasis in this *parasha*, the opening line of the second paragraph of the *Shema*: “If you indeed heed (*shamo’a tishme’u*) My commands with which I charge you today, to love the Lord your God and worship Him with all your heart and with all your soul” (Deut. 11:13). A more forceful translation might be: “If you listen – and I mean really listen.”
@@ -12372,7 +12372,7 @@ footnotes:
 In May 1944, at the age of sixteen, Edith Eger, together with her mother, father, and sister Magda, along with twelve thousand other Jews from her town, Kosice, in Hungary, were first interned and then taken to Auschwitz.¹ Her parents were killed immediately. When she asked an inmate of the concentration camp when she would see her mother again, the woman pointed to the smoke rising from a chimney in the distance, and said, “She is burning there. Talk about her in the past tense.” Somehow Edith survived not only the horrors of Auschwitz but also the death march that killed almost all her companions. When she was eventually discovered by American GIs, lying beneath a pile of corpses, she had typhoid fever, pneumonia, pleurisy, and a broken back.
 
 footnotes:
-¹ This opening section is taken from my book Morality: Restoring the Common Good in Divided Times (London: Hodder  Stoughton, 2020).
+¹ This opening section is taken from my book Morality: Restoring the Common Good in Divided Times (London: Hodder & Stoughton, 2020).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Re'eh; The Choice 3
@@ -12856,7 +12856,7 @@ Transformation: Fundamental to Judaism is the idea of servant leadership. There 
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Shofetim%3B%20To%20Lead%20Is%20to%20Serve/r/20](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Shofetim%3B%20To%20Lead%20Is%20to%20Serve/r/20)
 
 
-שכחת דבר זה גרמה למה שאפשר לראותו, במבט לאחור, כהחלטה הפוליטית הרת האסון ביותר בתולדות ישראל. אחרי מות שלמה באו נציגי העם לרחבעם בנו וביקשוהו להקל את הנטל שמפעלי הבנייה של שלמה העמיסו על העם. המלך שאל את יועצי אביו הזקנים מה כדאי לו לעשות. הם אמרו לו להיעתר לבקשה: ״אִם הַיּוֹם תִּהְיֶה **עֶבֶד** לָעָם הַזֶּה **וַעֲבַדְתָּם**וַעֲנִיתָם וְדִבַּרְתָּ אֲלֵיהֶם דְּבָרִים טוֹבִים, וְהָיוּ לְךָ **עֲבָדִים** כָּל הַיָּמִים״ (מלכים א׳ יב, ז). שימו לב להופעתו המשולשת של השורש עב״ד בפסוק. רחבעם התעלם מעצתם. הוא העדיף את עצת חבריו הצעירים להכביד את העול על העם. הממלכה התפצלה, ולא התאחדה עוד לעולם.
+שכחת דבר זה גרמה למה שאפשר לראותו, במבט לאחור, כהחלטה הפוליטית הרת האסון ביותר בתולדות ישראל. אחרי מות שלמה באו נציגי העם לרחבעם בנו וביקשוהו להקל את הנטל שמפעלי הבנייה של שלמה העמיסו על העם. המלך שאל את יועצי אביו הזקנים מה כדאי לו לעשות. הם אמרו לו להיעתר לבקשה: ״אִם הַיּוֹם תִּהְיֶה **עֶבֶד** לָעָם הַזֶּה **וַעֲבַדְתָּם** וַעֲנִיתָם וְדִבַּרְתָּ אֲלֵיהֶם דְּבָרִים טוֹבִים, וְהָיוּ לְךָ **עֲבָדִים** כָּל הַיָּמִים״ (מלכים א׳ יב, ז). שימו לב להופעתו המשולשת של השורש עב״ד בפסוק. רחבעם התעלם מעצתם. הוא העדיף את עצת חבריו הצעירים להכביד את העול על העם. הממלכה התפצלה, ולא התאחדה עוד לעולם.
 
 
 Failure to remember this caused what, in retrospect, can be seen as the single most disastrous political decision in Jewish history. After the death of Solomon, the people came to Rehoboam, his son, asking him to lighten the load that Solomon’s projects had imposed on the people. The king asked his father’s advisers what he should do. They told him to accede to their request: “If today you will be a *servant* to these people and *serve* them and give them a favourable answer, they will always be your *servants*” (I Kings 12:7). Note the threefold appearance of the word “serve” in this verse. Rehoboam ignored their advice. The kingdom split and the nation never fully recovered.
@@ -13063,7 +13063,7 @@ footnotes:
 The man who has done more than anyone else to chart the fate of social capital in modern times is Harvard sociologist Robert Putnam. In a famous article, “Bowling Alone,” and the subsequent book of the same title,⁵ he drew attention to the sharp loss of social capital in modern times. It was symbolised by the fact that more people than ever were going ten-pin bowling, but fewer than ever were joining bowling teams. Hence “bowling alone,” which seemed to epitomise the individualism of contemporary society and its corollary: loneliness.
 
 footnotes:
-⁵ Robert Putnam, Bowling Alone: The Collapse and Revival of American Community (New York: Simon  Schuster, 2000).
+⁵ Robert Putnam, Bowling Alone: The Collapse and Revival of American Community (New York: Simon & Schuster, 2000).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ki Tetzeh; Social Capital and Fallen Donkeys 10
@@ -13080,7 +13080,7 @@ footnotes:
 Ten years later, in an equally fascinating study, *American Grace*,⁶ he argued that in fact social capital was alive and well in the United States, but in specific locations, namely religious communities: places of worship that still bring people together in shared belonging and mutual responsibility.
 
 footnotes:
-⁶ Robert Putnam, David E. Campbell, and Shaylyn Romney Garrett, American Grace: How Religion Divides and Unites Us (New York: Simon  Schuster, 2010).
+⁶ Robert Putnam, David E. Campbell, and Shaylyn Romney Garrett, American Grace: How Religion Divides and Unites Us (New York: Simon & Schuster, 2010).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ki Tetzeh; Social Capital and Fallen Donkeys 11
@@ -13981,7 +13981,7 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayelekh%3B%20The%20Second%20Mountain/r/12](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayelekh%3B%20The%20Second%20Mountain/r/12)
 
 
-מעל לכול, כנושא מרכזי המציץ מכל החרכים ומכל הזוויות, הוא מזהיר את העם הצעיר העומד לרשת את הארץ שהאתגר הקשה ביותר יגיע אליו לא מן הכישלון אלא מן ההצלחה; לא מן העבדות אלא מתוך החירות; לא מִפַּת העוני אלא מפיתויי העושר. **זכרו**, הוא אומר להם שוב ושוב; **שמעו** בקול ה׳; **שמחו**במה שהוא נתן לכם. אלו הם פועלי המפתח בחומש הזה, והם המערכת החיסונית היעילה ביותר שפותחה עד היום מפני הניוון והשקיעה שפקדו כמעט כל ציוויליזציה משחר האנושות ואילך.
+מעל לכול, כנושא מרכזי המציץ מכל החרכים ומכל הזוויות, הוא מזהיר את העם הצעיר העומד לרשת את הארץ שהאתגר הקשה ביותר יגיע אליו לא מן הכישלון אלא מן ההצלחה; לא מן העבדות אלא מתוך החירות; לא מִפַּת העוני אלא מפיתויי העושר. **זכרו**, הוא אומר להם שוב ושוב; **שמעו** בקול ה׳; **שמחו** במה שהוא נתן לכם. אלו הם פועלי המפתח בחומש הזה, והם המערכת החיסונית היעילה ביותר שפותחה עד היום מפני הניוון והשקיעה שפקדו כמעט כל ציוויליזציה משחר האנושות ואילך.
 
 
 Above all, coming at the subject from every conceivable direction, he warns the young people who will enter and inherit the land, that the real challenge will not be failure but success; not slavery but freedom; not the bread of affliction but the temptations of affluence. Remember, he says again and again; listen to the voice of God; rejoice in what He has given you. These are the key verbs of the book, and they remain the most powerful immune-system ever developed against the decadence and decline that has affected every civilisation since the dawn of time.
@@ -14138,7 +14138,7 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Haazinu%3B%20Emotional%20Intelligence/r/7](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Haazinu%3B%20Emotional%20Intelligence/r/7)
 
 
-על כך הוסיפו סאלוביי ומאייר את שלהם. הם הראו כי היכולת שלנו להבין רגשות ולהיענות לרגשות, לא רק רגשות שלנו אלא גם של זולתנו, היא רכיב חיוני בהצלחה בתחומים רבים, ובעצם בכל מה שכרוך בהתנהלות במרחב האנושי. האנושיות שלנו מורכבת גם מאופן ההרגשה שלנו, לא רק מאופן החשיבה שלנו. וחשוב אף יותר, אם רצוננו ליצור קשר משמעותי עם הזולת, עלינו להיות מסוגלים להבין איך אנשים **אחרים** מרגישים; זהו כישרון האמפתיה. זאת כוונת התורה באומרה ״וְגֵר לֹא תִלְחָץ,**וְאַתֶּם יְדַעְתֶּם אֶת נֶפֶשׁ הַגֵּר**כִּי גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם״ (שמות כג, ט).
+על כך הוסיפו סאלוביי ומאייר את שלהם. הם הראו כי היכולת שלנו להבין רגשות ולהיענות לרגשות, לא רק רגשות שלנו אלא גם של זולתנו, היא רכיב חיוני בהצלחה בתחומים רבים, ובעצם בכל מה שכרוך בהתנהלות במרחב האנושי. האנושיות שלנו מורכבת גם מאופן ההרגשה שלנו, לא רק מאופן החשיבה שלנו. וחשוב אף יותר, אם רצוננו ליצור קשר משמעותי עם הזולת, עלינו להיות מסוגלים להבין איך אנשים **אחרים** מרגישים; זהו כישרון האמפתיה. זאת כוונת התורה באומרה ״וְגֵר לֹא תִלְחָץ, **וְאַתֶּם יְדַעְתֶּם אֶת נֶפֶשׁ הַגֵּר** כִּי גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם״ (שמות כג, ט).
 
 
 What Salovey and Mayer did was to show that our ability to understand and respond to not only our own emotions but also those of others is an essential element of success in many fields, indeed of human interaction in general. There are fundamental elements of our humanity that have to do with the way we feel, not just the way we think. Even more importantly, we need to understand how *other people* feel – the gift of empathy – if we are to form a meaningful bond with them. That is what the Torah is referring to when it says, “Do not oppress a stranger because *you know what it feels like* to be a stranger” (Ex. 23:9).

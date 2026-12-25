@@ -29,7 +29,7 @@ Version (En): Translated by C. M. M. Brady (Segments: 154)
 אָמַר יִרְמְיָהוּ נְבִיָּא וְכַהֲנָא רַבָּא אֵיכְדֵין יִתְגָּזַר עַל יְרוּשְׁלֵם וְעַל עַמָּהָא לְאִתְדָנָא בְּתֵירוּכִין וּלְמִסְפֵּד עִלַּוֵיהוֹן אֵיכָה הֵיכְמָא דְאִתְדְנוּ אָדָם וְחַוָה דְאִיתְרְכוּ מִגִּינְתָא דְעֵדֶן וְאַסְפִּיד מָרֵי עַלְמָא עֲלַוֵיהוֹן אֵיכָה עֲנַת מִדַּת דִינָא וְכֵן אֲמָרַת עַל סְגִיאוּת חוֹבָאָה אִשְׁתְּדוּד דִּי בְגַוָהָא וּבְגִין כֵּן תְּהֵי יָתְבָה בִלְחוֹדָהָא כִּגְבַר דְמַכְתַּשׁ סְגִירוּ עַל בּסְרֵיהּ דִּי בִלְחוֹדֵיהּ יָתֵיב וְקַרְתָּא הֲוָת מַלְיָא אוֹכְלוֹסִין וְעַמְּמִין סַגִּיאִין אִתְרוֹקִינַת מִנְהוֹן וַהֲוָת דַמְיָא כְאַרְמְלָא וְדִי מִתְרַבְרְבָא בְעַמְמַיָּא וְשַׁלִּיטַיָּא בְאַפַרְכַיָּא וַהֲווֹ מַסְקִין לָהּ מִסִּין הַדְרַת לְמֶהֱוֵי מַכִּיכָא וּלְמִתַּן כְּרַגָּא לְהוֹן בָּתַר דְנָא:
 
 
-Jeremiah the Prophet and High Priest said, “**How** was it decreed that Jerusalem and her people should be punished with banishment and that they should be mourned with 'ekah. Just as when Adam and Eve were punished and expelled from the Garden of Eden and the Master of the Universe mourned them with 'ekah?” The Attribute of Justice replied and said, “Because of the greatness of her rebellious sin that was within her, thus she will **dwell alone** as a man plagued with leprosy upon his skin who sits alone. And **the city that was full** of crowds and many **peoples** has been emptied of them and **she has become like a widow. She who was great among the nations and a ruler over provinces**that**had** brought her **tribute** has become lowly again and gives head tax to them from thereafter.”
+Jeremiah the Prophet and High Priest said, “**How** was it decreed that Jerusalem and her people should be punished with banishment and that they should be mourned with 'ekah. Just as when Adam and Eve were punished and expelled from the Garden of Eden and the Master of the Universe mourned them with 'ekah?” The Attribute of Justice replied and said, “Because of the greatness of her rebellious sin that was within her, thus she will **dwell alone** as a man plagued with leprosy upon his skin who sits alone. And **the city that was full** of crowds and many **peoples** has been emptied of them and **she has become like a widow. She who was great among the nations and a ruler over provinces** that **had** brought her **tribute** has become lowly again and gives head tax to them from thereafter.”
 
 
 ###### Aramaic Targum to Lamentations 1:2
@@ -51,7 +51,7 @@ When Moses the Prophet sent messengers to spy out the land, the messengers retur
 אִיזִילוּ בֵּית יְהוּדָה בְּגָלוּתָא עַל דַהֲווֹ מְעַנִּין יַתְמִין וְאַרְמְלָן וְעַל סְגִיאוּת פּוּלְחָנָא דַהֲווֹ מְפַלְחִין בַּאֲחוּהוֹן בְּנֵי יִשְׂרָאֵל דְאִזְדַבְּנוּ לְהוֹן וְלָא קָרוּ חֵירוּתָה לְעַבְדֵיהוֹן וְאַמְהַתהוֹן דַהֲווֹ מִזַּרְעֲיַת יִשְׂרָאֵל וּבְגִין כֵּן אַף אִנּוּן אִתְמְסָרוּ בְּיַד עַמְמַיָּא וּכְנִשְׁתָּא דְבֵית יְהוּדָה יָתְבָא בְּגוֹ עַמְמַיָּא וְלָא אַשְׁכָּחוּ נְיָחָא מִפּוּלְחָנָא קַשְׁיָא דְשַׁעְבִּידוּ יָתָה וְכָל דַהֲוָה רָדִיף יָתָהּ אַדְבִּיקוּ יָתָהּ כַּד הִיא מִתְחַבְּאָה בֵּין תְּחוּמַיָּא וְאָעִיקוּ לָהּ:
 
 
-The House of **Judah went into exile because they were oppressing** the orphans and the widows and because of **the great servitude** to which they were subjecting their brothers, the sons of Israel, who had been sold to them. And they did not declare freedom to their servants and handmaids who were of the seed of Israel. As a result they themselves were delivered into the hand of the nations. And the Congregation of the House of Judah **dwells among the nations and finds no rest** from the hard labor to which they subject her. **All who pursued her overtook her**as she was hiding**in the border regions** and they persecuted her.
+The House of **Judah went into exile because they were oppressing** the orphans and the widows and because of **the great servitude** to which they were subjecting their brothers, the sons of Israel, who had been sold to them. And they did not declare freedom to their servants and handmaids who were of the seed of Israel. As a result they themselves were delivered into the hand of the nations. And the Congregation of the House of Judah **dwells among the nations and finds no rest** from the hard labor to which they subject her. **All who pursued her overtook her** as she was hiding **in the border regions** and they persecuted her.
 
 
 ###### Aramaic Targum to Lamentations 1:4
@@ -73,7 +73,7 @@ All the while that Jerusalem was built, the sons of Israel refused to go up to b
 הֲווּ מְעִיקָהָא מִתְמַנָּן עֲלָהָא לְרֵישִׁין וּבַעֲלֵי דְבָבָהָא הֲווּ יַתְבִין בְּשַׁלְוָה אֲרוּם יְיָ תְּבַר יָתָהּ עַל סַגִּיאַת מְרוֹדָהָא רַבְיָהָא אָזְלוּ בְּשִׁבְיָתָא קֳדָם מְעִיקָהָא:
 
 
-**Those who oppress her** were appointed over her **as leaders and her enemies**were dwelling at ease**since the LORD had broken her due to her great rebelliousness. Her children go before the oppressor into captivity.**
+**Those who oppress her** were appointed over her **as leaders and her enemies** were dwelling at ease **since the LORD had broken her due to her great rebelliousness. Her children go before the oppressor into captivity.**
 
 
 ###### Aramaic Targum to Lamentations 1:6
@@ -84,7 +84,7 @@ All the while that Jerusalem was built, the sons of Israel refused to go up to b
 וּנְפַק מִן כְּנִשְׁתָּא דְצִיּוֹן כָּל זִיוָהָא הֲווּ רַבְרְבָנָהָא מִסְתַּחֲרַן עַל מֵיכְלָא הֵיכְמָא דִמְסַחֲרַן אַיָּלַיָּא בְמַדְבְּרָא וְלָא אַשְׁכָּחוּ אֲתַר כָּשַׁר לְמִרְעֵהוֹן וַאֲזָלוּ בְתָשׁוּת כֹּחָא וְלָא הֲוָה לְהוֹן חֵילָא לְמֶעֱרוֹק לְאִשְׁתֵּזְבָא קֳדָם רָדֵף:
 
 
-**All the glory of the Congregation of Zion has gone out from her. Her nobles** were wandering for food, **like stags who**wander in the desert and **find no** suitable place for their **pasture. They went out** in great weakness and **they had no strength** to flee to safety (from) **before the pursuer.**
+**All the glory of the Congregation of Zion has gone out from her. Her nobles** were wandering for food, **like stags who** wander in the desert and **find no** suitable place for their **pasture. They went out** in great weakness and **they had no strength** to flee to safety (from) **before the pursuer.**
 
 
 ###### Aramaic Targum to Lamentations 1:7
@@ -95,7 +95,7 @@ All the while that Jerusalem was built, the sons of Israel refused to go up to b
 הֲוַת דְכִירָא יְרוּשְׁלֵם יוֹמִין קַדְמָאִין דִּי הֲוַת מְדוֹרָא בִכְרַכַּיָּא וּבְפַצִּיחִין תַּקִּיפִין וּמָרְדָא וְשָׁלְטָה בְּכָל עַלְמָא וְכָל רִיגוּגָהָא דַהֲווּ לָהּ עַלְמָא וְכָל רִיגוּגָהָא דַהֲווּ לָהּ מִן יוֹמִין קַדְמָאִין וְעַל חוֹבָא נְפַל עַמָּהּ בִּידוֹי דִנְבוּכַדְנֶצַּר רַשִּׁיעָא וְאָעִיק לְהוֹן וְלֵית דְסִיַּע לָהּ חֲזוּהָא מְעִיקַיָּא דְאָזְלָא בְשִׁבְיָתָא חַיְכוּ עַל טוֹבָהָא דִּי פְּסַק מִבֵּינָהָא:
 
 
-Jerusalem remembered the days of old, when she was surrounded by walled cities and strong open towns, **rebelling**and reigning over all the earth, and **all her lovely things which she had in earlier times.**But because of her sins, **her people fell into the hands**of the wicked Nebuchadnezzar and he oppressed them and **there was no one to save her. The persecutors watched**her go into captivity **and they laughed because**her good fortune had**ceased from her.**
+Jerusalem remembered the days of old, when she was surrounded by walled cities and strong open towns, **rebelling** and reigning over all the earth, and **all her lovely things which she had in earlier times.** But because of her sins, **her people fell into the hands** of the wicked Nebuchadnezzar and he oppressed them and **there was no one to save her. The persecutors watched** her go into captivity **and they laughed because** her good fortune had **ceased from her.**
 
 
 ###### Aramaic Targum to Lamentations 1:8
@@ -106,7 +106,7 @@ Jerusalem remembered the days of old, when she was surrounded by walled cities 
 חוֹבָא רַבָּא חָבַת יְרוּשְׁלֵם בְּגִין כֵּן בְּטִלְטוּל הֲוַת כָּל עַמְמַיָּא דַהֲווּ מְיַקְרִין לָהּ מִלְקַדְמִין נָהֲגוּ בָּהּ זִילוּתָא אֲרוּם חֲזוֹ בִּדְקָהָא בְרַם הִיא מִתְאַנְחָא וּרְתִיעַת לַאֲחוֹרָא:
 
 
-Jerusalem sinned a great sin, therefore she has become a wanderer. All the nations that **had honored her**in earlier times **treat her with contempt for they have seen her nakedness. But she groans and shrinks back.**
+Jerusalem sinned a great sin, therefore she has become a wanderer. All the nations that **had honored her** in earlier times **treat her with contempt for they have seen her nakedness. But she groans and shrinks back.**
 
 
 ###### Aramaic Targum to Lamentations 1:9
@@ -117,7 +117,7 @@ Jerusalem sinned a great sin, therefore she has become a wanderer. All the na
 סוֹאֲבוּת דַם רִיחוּקָהָא בְּשִׁיפּוּלָהָא לָא אִידְכִיאַת מִנָּהּ וְלָא תְהָת עַל חוֹבָאָה וְלָא דְכִירַת מַה דַעֲתִיד לְמֵיתֵי עֲלָהָא בְּסוֹף יוֹמַיָּא וּנְחָתַת וּנְפָלַת וַהֲוָת פְּרִישָׁן וְלֵית דְמַלֵּיל תַּנְחוּמִין לָהּ חֲזֵי יְיָ וּתְהֵי מִסְתַּכֵּל אֲרוּם אִתְרַבְרַב עָלַי בְּעֵל דְבָבָא:
 
 
-The impurity of the menstrual blood **in her skirts** has not been cleansed from her. And she did not regret her sins, nor **did she think of**what would befall her in **the end** of days. **And she went down**and fell and**was set aside.**And **there was no one to speak comfortingly to her. Look, O Lord**and see **for my enemies have exalted themselves over me.**
+The impurity of the menstrual blood **in her skirts** has not been cleansed from her. And she did not regret her sins, nor **did she think of** what would befall her in **the end** of days. **And she went down** and fell and **was set aside.** And **there was no one to speak comfortingly to her. Look, O Lord** and see **for my enemies have exalted themselves over me.**
 
 
 ###### Aramaic Targum to Lamentations 1:10
@@ -150,7 +150,7 @@ All the people of Jerusalem **groan** from hunger **and search for bread** t
 אַשְׁבְּעִית לְכוֹן כָּל דְעָבְרִין בְּאוֹרְחָא זוּרוּ הָכָא אִסְתַּכְּלוּ וַחֲזוּ אִין אִית כֵּיבָא כְּכֵיבִי דְאִסְתְּקִיף לִי דִתְבַר יְיָ יָתִי בְּיוֹם תְּקוֹף רוּגְזֵיהּ:
 
 
-I adjure you, all who pass by on the road, turn around here.**Look and see. Is there any pain like my pain, that which has been visited upon me because the Lord shattered me in the day of his great anger?**
+I adjure you, all who pass by on the road, turn around here. **Look and see. Is there any pain like my pain, that which has been visited upon me because the Lord shattered me in the day of his great anger?**
 
 
 ###### Aramaic Targum to Lamentations 1:13
@@ -161,7 +161,7 @@ I adjure you, all who pass by on the road, turn around here.**Look and see. Is 
 מִן שְׁמַיָּא שָׁלַח אֵשָׁתָא בִּכְרַכֵּי תַקִּיפִין וּכְבַשׁ יַתְהוֹן פָּרַשׂ מְצַדְּתָּא לְרַגְלַי אִרְתִּיעַנִּי קְדַל בַּעֲלֵי דְבָבִי יְהִיבַנִּי לְמֶהֱוֵי צַדְיָא כָּל יוֹמָא מְרַחֲקָא וְחַלִּישָׁא:
 
 
-From heaven he sent fire into my strong cities and conquered them. He spread a net for my feet. He caused me to shrink back before my enemies.**He caused me to be desolate all day, unclean and**weak.
+From heaven he sent fire into my strong cities and conquered them. He spread a net for my feet. He caused me to shrink back before my enemies. **He caused me to be desolate all day, unclean and** weak.
 
 
 ###### Aramaic Targum to Lamentations 1:14
@@ -183,7 +183,7 @@ From heaven he sent fire into my strong cities and conquered them. He spread a 
 כְנַשׁ כָּל תַּקִּיפַי יְיָ בֵּינִי אֲרַע זְמַן עָלַי לִתְבִירָא חֵיל עוּלֵימַי וְעָלוּ עַמְמַיָּא עַל גְזֵירַת מֵימְרָא דַייָ וְסָאִיבוּ בְתוּלְתָּא דְבֵית יְהוּדָה דִּי הֲוָה דִמְהוֹן דִבְתוּלְתְּהוֹן מִיתְשַׁד הֵיךְ כַּחֲמָר מִן מַעֲצַרְתָּא בְעִידַן דִגְּבַר מְבַעִיט יָת עִנְבִין חֲמַר עִינְבוֹהִי שַׁדְיָין:
 
 
-The Lord has crushed all my mighty ones within me; he has established a time against me to shatter the strength of**my young men.**The nations entered by the decree of the Memra of **the Lord** and defiled **the virgins of the House of Judah** until their blood of their virginity was caused to flow like wine from a wine **press** when a man is **treading** grapes and the wine of his grapes flows.
+The Lord has crushed all my mighty ones within me; he has established a time against me to shatter the strength of **my young men.** The nations entered by the decree of the Memra of **the Lord** and defiled **the virgins of the House of Judah** until their blood of their virginity was caused to flow like wine from a wine **press** when a man is **treading** grapes and the wine of his grapes flows.
 
 
 ###### Aramaic Targum to Lamentations 1:16
@@ -194,7 +194,7 @@ The Lord has crushed all my mighty ones within me; he has established a time ag
 עַל טַפְלַיָּא דְאִתְרַטְשׁוּ וְעַל נְשַׁיָּא מָעַדְיָתָא דְאִתְבְּקָעוּ כְּרֵיסֵיהוֹן אֲמָרַת כְּנִשְׁתָּא דְיִשְׂרָאֵל אֲנָא בַּכְיָא וּתְרֵין עֵינַי זַלְגִין דִמְעָתָא הֵיךְ מַבּוּעָא דְמַיָא אֲרוּם אִתְרָחַק מִינִי מְנַחֵם דִמְקַיֵּם יָתִי וּמַלֵּיל תַּנְחוּמִין עַל נַפְשִׁי הֲווֹ בְּנַי צַדְיָין אֲרוּם אִתְגַבֵּר עֲלֵיהוֹן בְּעֵיל דְבָבָא:
 
 
-**Because** of the infants who were smashed and the pregnant mothers whose bellies were ripped open, the Congregation of Israel said, **“I weep** and **my eyes flow with** tears, a spring of **water, for far from me is any comforter to revive**me and speak words of comfort for**my soul. My sons are desolate for the enemy has become master** over them.”
+**Because** of the infants who were smashed and the pregnant mothers whose bellies were ripped open, the Congregation of Israel said, **“I weep** and **my eyes flow with** tears, a spring of **water, for far from me is any comforter to revive** me and speak words of comfort for **my soul. My sons are desolate for the enemy has become master** over them.”
 
 
 ###### Aramaic Targum to Lamentations 1:17
@@ -274,7 +274,7 @@ Jerusalem said, when she was delivered into the hand of Nebuchadnezzar, **“I 
 אֵיכְדֵין יְקוּץ יְיָ בִּתְקוֹף רוּגְזֵיהּ יָת כְּנִשְׁתָּא דְצִיּוֹן טְלַק מִשְׁמַיָּא לְאַרְעָא תּוּשְׁבַּחְתָּא דְיִשְׂרָאֵל וְלָא דְכִיר בֵּית מוּקְדְּשָׁא דַהֲוָה גְלוּנְדְקָא דְרִגְלוֹהִי וְלָא חָס עֲלוֹהִי בְּיוֹם תְּקוֹף רְוּגְזֵיהּ:
 
 
-**How the Lord has detested the Congregation of Zion in his** fierce **anger. He threw down from the heavens to the earth the glory of Israel and he did not remember**the Temple that was**his footstool**nor did he spare it**in the day of his**fierce **anger.**
+**How the Lord has detested the Congregation of Zion in his** fierce **anger. He threw down from the heavens to the earth the glory of Israel and he did not remember** the Temple that was **his footstool** nor did he spare it **in the day of his** fierce **anger.**
 
 
 ###### Aramaic Targum to Lamentations 2:2
@@ -307,7 +307,7 @@ Jerusalem said, when she was delivered into the hand of Nebuchadnezzar, **“I 
 מָתַח קַשְׁתֵּיהּ וּרְגַם עָלַי גִירִין כִּבְעֵיל דְבָבָא אִתְעַתַּד עַל יַד יְמִינֵיהּ דִנְבוּכַדְנֶצַּר וְסַיְעֵיהּ כְּאִלּוּ הֲוָה מָעִיק לְעַמֵּיהּ יִשְׂרָאֵל וּקְטַל כָּל עוּלֵים וְכָל דִמְרַגְּגִין לַחֲזוֹ עֵינָא בְמַשְׁכַּן כְּנִשְׁתָּא דְצִיּוֹן שְׁדָא כְּבִיעוּר אֶשָּׁא רוּגְזֵיהּ:
 
 
-**He drew his bow** and shot arrows at me **like an enemy. He stood ready at the right**of Nebuchadnezzar and aided him **as if he**were**oppressing** his people, the House of Israel. **And he killed** every young man and **everything that was beautiful to see. In the tent of the Congregation of Zion he poured out** his anger **like a burning fire.**
+**He drew his bow** and shot arrows at me **like an enemy. He stood ready at the right** of Nebuchadnezzar and aided him **as if he** were **oppressing** his people, the House of Israel. **And he killed** every young man and **everything that was beautiful to see. In the tent of the Congregation of Zion he poured out** his anger **like a burning fire.**
 
 
 ###### Aramaic Targum to Lamentations 2:5
@@ -329,7 +329,7 @@ Jerusalem said, when she was delivered into the hand of Nebuchadnezzar, **“I 
 וְשֵׁרַשׁ כְּגִינְתָא בֵּית מוּקְדְשֵׁיהּ חִבֵּל אֲתַר מְזוּמָן לְכַפָּרָא עַל עַמֵּיהּ אִינְשֵׁי יְיָ בְּצִיּוֹן חֶדְוַת יוֹמָא טָבָא וְשַׁבְּתָא וּשְׁנָא בִתְקוֹף רוּגְזֵיהּ מַלְכָּא וְכַהֲנָא רַבָּא:
 
 
-**He uprooted his Temple like a garden. He razed the place appointed for the atonement of his people. The Lord has caused the joy of the festival and the Sabbath to be forgotten and in his fierce anger he hates the king and high priest.**
+**He uprooted his Temple like a garden. He razed the place appointed for the atonement of his people. The Lord has caused** the joy of **the festival and the Sabbath to be forgotten and in his fierce anger he hates the king and** high **priest.**
 
 
 ###### Aramaic Targum to Lamentations 2:7
@@ -340,7 +340,7 @@ Jerusalem said, when she was delivered into the hand of Nebuchadnezzar, **“I 
 אַשְׁלֵי יְיָ מַדְבְּחֵיהּ בְּעַט מַקְדְשֵׁיהּ מְסַר בְּיַד בְּעֵיל דְבָבָא שׁוּרֵי בִּירְנְיָתָהָא קָלָא יַהֲבוּ בְּבֵית מוּקְדְּשָׁא דַייָ כְּקַל עַמָּא בֵית יִשְׂרָאֵל דִמְצַלְיָין בְּגַוֵיהּ בְּיוֹמָא דְפִסְחָא:
 
 
-**The Lord has abandoned the house of his altar. He has trampled his Temple. He has handed over the walls of the forts to the enemy. They raised a shout in the Temple of the Lord like the shout of the people of the House of Israel praying in it on the day of Passover.**
+**The Lord has abandoned the house of his altar. He has trampled his Temple. He has handed over the walls of the forts to the enemy. They raised a shout in the Temple of the Lord like** the shout of the people of the House of Israel praying in it on **the day of Passover.**
 
 
 ###### Aramaic Targum to Lamentations 2:8
@@ -362,7 +362,7 @@ Jerusalem said, when she was delivered into the hand of Nebuchadnezzar, **“I 
 טָמְעוּ בְּאַרְעָא תַרְעָהָא (עַל דִּי נְכַסּוּ חֲזִירָא וְאוֹבִילוּ מִן דְמֵיהּ עִלַּוֵיהוֹן) הוֹבִיד וּתְבַר מְזוּזָתָהָא מַלְכָּהָא וְרַבְרְבָנָהָא גָלוּ בֵינֵי עַמְמַיָּא עַל דְלָא נָטְרוּ פִתְגָּמֵי אוֹרַיְיתָא כְּאִלּוּ לָא קַבִּילוּ יָתָהּ בְּטוּרָא דְסִינַי אַף נְבִיאָהָא אִתְמְנַע מִנְהוֹן רוּחַ נְבוּאַת קוּדְשָׁא וְלָא אִתְאַמַּר לְהוֹן פִּתְגַּם נְבוּאֲתָא מִן קֳדָם יְיָ:
 
 
-**Her gates have sunk into the earth**because they slaughtered a pig and brought its blood over them. **He has destroyed and shattered her doorposts. Her king and rulers were exiled among the nations**because they did not keep the decrees of Torah, as if they had not received it on Mount Sinai. **Even her prophets** had the holy spirit of prophecy withheld from them and they **were not told a word** of prophecy **from**before**the Lord.**
+**Her gates have sunk into the earth** because they slaughtered a pig and brought its blood over them. **He has destroyed and shattered her doorposts. Her king and rulers were exiled among the nations** because they did not keep the decrees of Torah, as if they had not received it on Mount Sinai. **Even her prophets** had the holy spirit of prophecy withheld from them and they **were not told a word** of prophecy **from** before **the Lord.**
 
 
 ###### Aramaic Targum to Lamentations 2:10
@@ -373,7 +373,7 @@ Jerusalem said, when she was delivered into the hand of Nebuchadnezzar, **“I 
 יַתְבִין עַל אַרְעָא שָׁתְקִין סָבֵי כְנִשְׁתָּא דְצִיּוֹן אֲסִיקוּ עֲפַר מַקְלָה עַל רֵישֵׁיהוֹן קְמַרוּ סַקִּין עַל בִּסְרְהוֹן אָחִיתוּ לְעַפְרָא דְאַרְעָא רֵישֵׁיהוֹן בְּתוּלְתַּיָא דִירוּשְׁלֵם:
 
 
-**The Elders of the Congregation of Zion sit on the ground in silence. They throw** wood**ashes upon their heads. They gird sackcloth** upon their bodies. **The virgins of Jerusalem bow their heads to**the dust of**the earth.**
+**The Elders of the Congregation of Zion sit on the ground in silence. They throw** wood**ashes upon their heads. They gird sackcloth** upon their bodies. **The virgins of Jerusalem bow their heads to** the dust of **the earth.**
 
 
 ###### Aramaic Targum to Lamentations 2:11
@@ -395,7 +395,7 @@ Jerusalem said, when she was delivered into the hand of Nebuchadnezzar, **“I 
 לְאִמְהוֹן אָמְרִין רוּבַיָּא דְיִשְׂרָאֵל אָן עִיבּוּר וַחֲמַר כַּד הֲווּ צַחֲיָין כִּקְטַל דְחַרְבָּא מִן צָחוּתָא בְּפַתְאַוַת קִרְיָתָא כַּד אִתְשַׁד נַפְשְׁהוֹן מִן כַּפְנָא לְגוֹ עֲטִיף אִמְהוֹן:
 
 
-The young men of Israel **ask their mother, “Where is the bread and wine?” as they thirst** in the same way **as one wounded**by the sword suffers from thirst **in the open places of the cities, as their life is poured out** from hunger **into their mother’s bosom.**
+The young men of Israel **ask their mother, “Where is the bread and wine?” as they thirst** in the same way **as one wounded** by the sword suffers from thirst **in the open places of the cities, as their life is poured out** from hunger **into their mother’s bosom.**
 
 
 ###### Aramaic Targum to Lamentations 2:13
@@ -406,7 +406,7 @@ The young men of Israel **ask their mother, “Where is the bread and wine?” 
 מָה אַסְעִיד בָּךְ וּמָה אֱהֵא מְדַמֵּי לָךְ כְּנִישְׁתָּא דִירוּשְׁלֵם מַה אַחְבִּיר לָךְ וֶאֱהֵי מְנַחֵם לִיךְ בְּתוּלְתָּא דִכְנִישְׁתָּא דְצִיּוֹן אֲרוּם סַגִּיא תִבְרִיךְ כִּסְגִיאוּת תְּבִיר גִלְלֵי יַמָּא רַבָּא בְּעִידַן נַחְשׁוּלֵיהּ וּמָן הוּא אַסְיָא דִּי יָסֵי יָתִיךְ מִן מְרָעַיִךְ:
 
 
-**What can I bring to bear witness to you? Or to what can I compare you, O Congregation of Jerusalem? How shall I befriend you that I may console you, O Virgin of the Congregation of Zion? For great is your breaking, as great as the breaking of the waves of the Great Sea during the season of their gales. And who is the doctor who can heal you of your affliction?**
+**What can I bring to bear witness to you? Or to what can I compare you, O Congregation of Jerusalem? How shall I befriend you that I may console you, O Virgin of the Congregation of Zion? For great is your breaking, as great as the** breaking of the waves of the Great **Sea** during the season of their gales. And who is the doctor **who can heal you** of your affliction?
 
 
 ###### Aramaic Targum to Lamentations 2:14
@@ -417,7 +417,7 @@ The young men of Israel **ask their mother, “Where is the bread and wine?” 
 נְבִיאֵי דִּי בֵינָךְ הִינוּן אִיתְנַבִּיאוּ לִיךְ שִׁיקְרָא וְלֵית מְשַׁשׁ לִנְבוּאַתְהוֹן וְלָא פַרְסִימוּ יָת פְּוּרְעֲנוּתָא דַעֲתִיד לְמֵיתֵי עָלַיךְ בִּגְלַל חוֹבַיִךְ לְאַהֲדָרוּתָךְ בִּתְיוּבְתָּא אֱלָהֵן נִבְּאוּ לִיךְ נְבוּאַת מַגָּן וּמִלֵּי טַעֲוָתָא:
 
 
-The false **prophets** within you, they **have seen falsehood for you** and there is **no substance** to their prophecies. **Nor did they make known** the punishment that would overtake you **as a result of your sin, in order to make you turn back in repentance.**Rather, **they prophesied to you vain prophecies and erring words.**
+The false **prophets** within you, they **have seen falsehood for you** and there is **no substance** to their prophecies. **Nor did they make known** the punishment that would overtake you **as a result of your sin, in order to make you turn back in repentance.** Rather, **they prophesied to you vain prophecies and erring words.**
 
 
 ###### Aramaic Targum to Lamentations 2:15
@@ -428,7 +428,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 שָׂפְקוּ עָלַיךְ יְדֵיהוֹן כָּל עוֹבְרֵי אוֹרְחָא שְׁרִיקוּ בְּסִפְוַתְהוֹן וְטַלְטִילוּ בְרֵישֵׁיהוֹן עַל כְּנִישְׁתָּא דִירוּשְׁלֵם אֲמָרוּ בְּפוּמְהוֹן הָדָא הִיא קַרְתָּא דַהֲווּ אָמְרִין אַבְהָתָן דְמִלְּקַדְמִין דְהִיא גְמִירַת נוֹאִי וּשׁוּפְרָא חֶדְוָה לְכָל יַתְבֵי אַרְעָא:
 
 
-**All those who passed by the way clapped their hands at you. They hissed**with their lips**and wagged their heads at the Congregation of Jerusalem.**They said with their mouths,**“Is this the city**which our fathers and elders of old**called the perfection of beauty**and loveliness;**the joy of all the earth**’s inhabitants?”
+**All those who passed by the way clapped their hands at you. They hissed** with their lips **and wagged their heads at the Congregation of Jerusalem.** They said with their mouths,**“Is this the city** which our fathers and elders of old **called the perfection of beauty** and loveliness; **the joy of all the earth**’s inhabitants?”
 
 
 ###### Aramaic Targum to Lamentations 2:16
@@ -450,7 +450,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 עָבַד יְיָ מַה דְחָשִׁיב גְמַר מֵימָר פּוּמֵיהּ דִּי פַקֵּיד לְמשֶׁה נְבִיָּא מִן יוֹמִין קַדְמָאִין דְאִי לָא נַטְרִין בְּנֵי יִשְׂרָאֵל יָת פִּקוּדַיָּא דַייָ עָתִיד לְאִתְפְּרַע מִנְהוֹן פַּגַּר וְלָא חָס וְאַחְדֵי עָלַיִךְ בְּעֵיל דְבָבָא אֲרֵים יְקַר מְעִיקַיִךְ:
 
 
-**The Lord has done what he planned. He completed the Memra of his mouth that he commanded to Moses the prophet long ago: that if the children of Israel did not keep the commandments of the Lord he was going to punish them. He destroyed and had no mercy. He has caused the enemy to rejoice over you for he has exalted your oppressors.**
+**The Lord has done what he planned. He completed the Memra of his mouth that he commanded** to Moses the prophet **long ago:** that if the children of Israel did not keep the commandments of the Lord he was going to punish them. **He destroyed and had no mercy. He has caused the enemy to rejoice over you for he has exalted your oppressors.**
 
 
 ###### Aramaic Targum to Lamentations 2:18
@@ -461,7 +461,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 צָוַח לִבְּהוֹן קֳדָם יְיָ דִרְחִים עֲלֵיהוֹן שׁוּרָא יְקָרָא דְצִיּוֹן זִילְגִי כְּנַחְלָא דִמְעִין יְמָם וְלֵילְיָא לָא תִתְּנִין תַּנְחוּמִין לְצַעֲרַיִךָ לְפַיְגָא צְלוֹתָא דִּי לָךְ וְלָא תִשְׁתּוֹק עֵינָךְ מִלְמִדְמָע:
 
 
-**The heart of Israel cried out before the Lord, to have mercy on them. O wall of the city of Zion, weep tears like a torrent day and night. Give no comfort to your sorrows, to slacken in the prayer that is yours. May your eyes not cease from weeping.**
+**The heart of Israel cried out before the Lord, to have mercy on them. O wall of the city of Zion, weep tears like a torrent day and night. Give no** comfort to your sorrows, to **slacken** in the prayer that is **yours. May your eyes not cease** from weeping.
 
 
 ###### Aramaic Targum to Lamentations 2:19
@@ -472,7 +472,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 קוּמִי כְנִשְׁתָּא דְיִשְׂרָאֵל דְשַׁרְיָא בְגָלוּתָא עֲסוֹקִי בְּמִשְׁנָה בְּלֵילְיָא אֲרוּם שְׁכִינְתָּא דַייָ שַׁרְיָא לְקִבְלִיךְ וּבְפִתְגָּמֵי אוֹרַיְיתָא כְּשֵׁירוּי שְׁפַרְפְּרָא שַׁדְיָא הֵיךְ מַיָּא עַקְמוּמִית לִבֵּיךְ וְהַדְרִי בִתְיוּבְתָּא וְצַלְאִי בְּבֵית כְּנִשְׁתָּא כָּל קֳבֵל אַפֵּי יְיָ טוּלִי לְוָתֵיהּ בִּצְלוֹ יָדַיִךְ עַל נַפְשַׁת עוּלֵמַיךְ דְצָחִין בְּכַפְנָא בְּרֵישׁ כָּל מָחוֹזִין:
 
 
-**Arise,**O Congregation of Israel dwelling in exile.**Busy yourself**with Mishnah**in the night,**for the Shekinah of the Lord is dwelling before you, and with the words of Torah **at the beginning** of the morning **watch. Pour out like water**the crookedness of**your heart**and turn in repentance. And pray in the synagogue **before the face of the Lord. Raise your hands to him in prayer for the life of your children**who thirst **with hunger at the head of every open market.**
+**Arise,** O Congregation of Israel dwelling in exile. **Busy yourself** with Mishnah **in the night,** for the Shekinah of the Lord is dwelling before you, and with the words of Torah **at the beginning** of the morning **watch. Pour out like water** the crookedness of **your heart** and turn in repentance. And pray in the synagogue **before the face of the Lord. Raise your hands to him in prayer for the life of your children** who thirst **with hunger at the head of every open market.**
 
 
 ###### Aramaic Targum to Lamentations 2:20
@@ -483,7 +483,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 חֲזֵי יְיָ וּתְהֵי מִסְתַּכֵּל מִן שְׁמַיָּא לְמַן אִיסְתַּקִיפְתָּא כִּדְנַן אִם חֲזֵי לִבְנָתָא דְיִשְׂרָאֵל לְמֵיכַל פֵּירֵי בִטְנֵיהוֹן עוּלְמַיָּא רְגִיגְתָא דַהֲווּ מְלַפְפִין בִּסְדִינִין דְמֵלָתֵיהּ עֲנַת מִדַּת דִינָא וְכֵן אֲמָרַת אִם חֲזֵי לְמִקְטַל בְּבֵית מוּקְדְּשָׁא דַייָ כַּהֲנָא וּנְבִיָּא כְּמָה דִקְטַלְתּוּן יָת זְכַרְיָה בַּר עִידּוֹ כַּהֲנָא רַבָּא וּנְבִיָּא מְהֵימָן בְּבֵית מוּקְדְשָׁא דַייָ בְּיוֹמָא דְכִפּוּרַיָּא עַל דְאוֹכַח יַתְכוֹן דְלָא תַעַבְדוּן דְבִישׁ קֳדַם יְיָ:
 
 
-**See, O Lord, and observe**from heaven**against whom you have turned. Thus is it**right for the **daughters** of Israel **to eat the fruit** of their wombs due to starvation, the lovely **boys wrapped** in fine linen? The Attribute of Justice replied, and said, **“Is it right to kill priest and prophet in the Temple of the LORD,** as when you killed Zechariah son of Iddo, the High Priest and faithful prophet in the Temple of the Lord on the Day of Atonement because he admonished you not to do evil before the Lord?”
+**See, O Lord, and observe** from heaven **against whom you have turned. Thus is it** right for the **daughters** of Israel **to eat the fruit** of their wombs due to starvation, the lovely **boys wrapped** in fine linen? The Attribute of Justice replied, and said, **“Is it right to kill priest and prophet in the Temple of the LORD,** as when you killed Zechariah son of Iddo, the High Priest and faithful prophet in the Temple of the Lord on the Day of Atonement because he admonished you not to do evil before the Lord?”
 
 
 ###### Aramaic Targum to Lamentations 2:21
@@ -494,7 +494,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 דְמָכוּ עַל אַרְעָא בִּמְחוֹזִין עוּלֵימַיָּא וְסָבַיָּא דַהֲווּ רְגִילִין לְמִשְׁכּוֹב עַל כָּרִין דְמִילַת וְעַל עַרְסִין דְשֵׁן דְפִיל בְתוּלָתַי וְרוּבַי נְפַלּוּ קְטִילִין בְּחַרְבָּא קְטַלְתָּא בְיוֹם רוּגְזָךְ נְכִיסְתָּא וְלָא חַסְתָּא:
 
 
-**The young and the old**who were accustomed to recline on pillows of fine wool and upon ivory couches **were prostrate on the earth of the open markets. My virgins and youths have fallen,**killed**by the sword. You have killed in the day of your anger; you have slaughtered and shown no pity.**
+**The young and the old** who were accustomed to recline on pillows of fine wool and upon ivory couches **were prostrate on the earth of the open markets. My virgins and youths have fallen,** killed **by the sword. You have killed in the day of your anger; you have slaughtered and shown no pity.**
 
 
 ###### Aramaic Targum to Lamentations 2:22
@@ -505,7 +505,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 תְהֵי קָרֵי חֵירוּתָא לְעַמָּךְ בֵּית יִשְׂרָאֵל עַל יַד מְשִׁיחָא הֵיכְמָא דַעֲבַדְתְּ עַל יַד משֶׁה וְאַהֲרֹן בְּיוֹמָא דְפִסְחָא דְאִתְכַּנְשִׁין עוּלֵימֵי חֲזוֹר חֲזוֹר מִן כָּל אָתַר דְאִתְבַּדְרוּ תַמָּן בְּיוֹמָא תְקִיף רוּגְזָךְ יְיָ וְלָא הֲוָה בְהוֹן שֵׁיזְבָא וּשְׁאָרָא דְלָפִיפִית בִּסְדִינִין וְדִרְבֵּיתִי בְּתַפְנוּקֵי מַלְכִין בַּעֲלֵי דְבָבִי שֵׁיצִיאוּנוּן:
 
 
-**You will declare** freedom to your people, the House of Israel, by the hand of King Messiah just as you did by the hand of Moses and Aaron**on the day when you brought Israel up from Egypt.**My children will gather**all around,**from every place to which they had been scattered**in the day of your**fierce**anger, O Lord, and there was no escape for them nor any survivors**of those whom I had**wrapped**in fine linen.**And my enemies destroyed those whom I had raised**in royal comfort.
+**You will declare** freedom to your people, the House of Israel, by the hand of King Messiah just as you did by the hand of Moses and Aaron **on the day when you brought Israel up from Egypt.** My children will gather **all around,** from every place to which they had been scattered **in the day of your** fierce **anger, O Lord, and there was no escape for them nor any survivors** of those whom I had **wrapped** in fine linen. **And my enemies destroyed those whom I had raised** in royal comfort.
 
 
 
@@ -519,7 +519,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 אֲנָא גַבְרָא דַחֲזָא עָנְיִי בְּחוּטְרָא דְרָדֵי בְּרוּגְזֵיהּ:
 
 
-**I am**that **man who has seen affliction by the rod**that chastises in **his anger.**
+**I am** that **man who has seen affliction by the rod** that chastises in **his anger.**
 
 
 ###### Aramaic Targum to Lamentations 3:2
@@ -541,7 +541,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 בְּרַם בִּי יָתוֹב יְגַלְגֵל עָלַי מְחָתֵיהּ כָּל יוֹמָא:
 
 
-**Indeed, against me he will turn, heaping**upon **me his blows all day.**
+**Indeed, against me he will turn, heaping** upon **me his blows all day.**
 
 
 ###### Aramaic Targum to Lamentations 3:4
@@ -552,7 +552,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 עָתַק בִּסְרִי מִמְכְתָּשִׁין וּמַשְׁכִי מִן מְחָתָא תְּבַר גַרְמַי:
 
 
-**My flesh is worn out**from beatings, **my skin**from the blow. **He has shattered my bones.**
+**My flesh is worn out** from beatings, **my skin** from the blow. **He has shattered my bones.**
 
 
 ###### Aramaic Targum to Lamentations 3:5
@@ -563,7 +563,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 בָּנָה עָלַי כַּרְכּוֹמִין וְאַקֵּף קַרְתָּא וַעֲקַר רֵישֵׁי עַמְמַיָּא וְשַׁלְהֵי אִנּוּן:
 
 
-**He has built**siege works **and surrounded**the city. He has uprooted **the heads**of the people **and wearied**them.
+**He has built** siege works **and surrounded** the city. He has uprooted **the heads** of the people **and wearied** them.
 
 
 ###### Aramaic Targum to Lamentations 3:6
@@ -574,7 +574,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 בְּבֵית יִסּוּרִין דַחֲשׁוֹכָא אוֹתְבַנִּי כְּמֵיתִין דְאָזְלִין לְעַלְמָא אוֹחֲרָן:
 
 
-**He has caused me to dwell in a dark**prison **like the dead**who have gone to the other **world.**
+**He has caused me to dwell in a dark** prison **like the dead** who have gone to the other **world.**
 
 
 ###### Aramaic Targum to Lamentations 3:7
@@ -585,7 +585,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 סָגַר בַּתְרַי בְּגִין דְלָא אֶפּוֹק מִן טְרִיקָא יְקַר עַל רִגְלַי כְּבָלִין דִנְחָשָׁא:
 
 
-**He has locked me in**so that **I cannot go out**from the prison. **He has put heavy brass**fetters on my feet.
+**He has locked me in** so that **I cannot go out** from the prison. **He has put heavy brass** fetters on my feet.
 
 
 ###### Aramaic Targum to Lamentations 3:8
@@ -596,7 +596,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 אַף אֲרוּם אֶצְוַח וַאֲצַלֵּי אִסְתַּתִּים בֵּית צְלוֹתִי:
 
 
-**Even when I cry out and pray**the house of **my prayer is blocked.**
+**Even when I cry out and pray** the house of **my prayer is blocked.**
 
 
 ###### Aramaic Targum to Lamentations 3:9
@@ -607,7 +607,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 סָגַר אוֹרְחָי בְּמַרְמֵירִין פְּסִילָן שְׁבִילַי סְרַךְ:
 
 
-**He has closed my paths with hewn**marble **stones. He has confounded my paths.**
+**He has closed my paths with hewn** marble **stones. He has confounded my paths.**
 
 
 ###### Aramaic Targum to Lamentations 3:10
@@ -618,7 +618,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 דוּבָּא מְכַמֵּן הוּא לִי אַרְיָא דְמִיטַמַּר בִּכְבִישָׁא:
 
 
-**He is a bear lying in wait for me, a lion**hiding **in a hallow.**
+**He is a bear lying in wait for me, a lion** hiding **in a hallow.**
 
 
 ###### Aramaic Targum to Lamentations 3:11
@@ -662,7 +662,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 הֲוֵיתִי חוֹכָא לְכָל פְּרִיצֵי עַמִּי וּמְזַמְרָן עֲלַי כָּל יוֹמָא:
 
 
-**I have become a laughing stock to all**the degenerate **of my people; they mock me in song all day.**
+**I have become a laughing stock to all** the degenerate **of my people; they mock me in song all day.**
 
 
 ###### Aramaic Targum to Lamentations 3:15
@@ -673,7 +673,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 אַשְׂבִּיעַנִּי מְרִירַת חֵיוָן אַרְוָנִי גִידָא:
 
 
-**He has sated me with gall**of snakes **and made me drunk with wormwood.**
+**He has sated me with gall** of snakes **and made me drunk with wormwood.**
 
 
 ###### Aramaic Targum to Lamentations 3:16
@@ -695,7 +695,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 וְקָצַת מִלְמִשְׁאַל שְׁלַם נַפְשִׁי אַנְשִׁיתִי טִיבוּתָא:
 
 
-**And my soul shrinks from**asking for **peace; I have forgotten goodness.**
+**And my soul shrinks from** asking for **peace; I have forgotten goodness.**
 
 
 ###### Aramaic Targum to Lamentations 3:18
@@ -706,7 +706,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 וַאֲמַרִית אוֹבַד תּוּקְפִי וְטוּבָא דַהֲוֵיתִי אוֹרִיךְ מִן קֳדָם יְיָ:
 
 
-**And I said, “My strength is destroyed and**the goodness which **I had longed for from**before **the Lord.**
+**And I said, “My strength is destroyed and** the goodness which **I had longed for from** before **the Lord.**
 
 
 ###### Aramaic Targum to Lamentations 3:19
@@ -717,7 +717,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 אִדְכַּר עִנּוּי נַפְשִׁי וּמַה דְאַמְרִידוּ בִי סַנְאַי וְאַשְׁקִין יָתִי גִידִין וְרֵישֵׁי חִיוָן:
 
 
-**“Remember the affliction**of my soul and how my foes **embittered**me and caused me to drink **wormwood**and the **poison** of snakes.”
+**“Remember the affliction** of my soul and how my foes **embittered** me and caused me to drink **wormwood** and the **poison** of snakes.”
 
 
 ###### Aramaic Targum to Lamentations 3:20
@@ -728,7 +728,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 מִדְכַּר תִּדְכַּר וְתַצְלֵי עֲלַי נַפְשִׁי עַל סִיגוּפָא:
 
 
-**My soul surely will remember and bow down within me**due to affliction.
+**My soul surely will remember and bow down within me** due to affliction.
 
 
 ###### Aramaic Targum to Lamentations 3:21
@@ -739,7 +739,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 דָּא נֶחְמָתָא אָתִיב עַל לִבִּי בְּגִין כֵּן אוֹרִיךְ:
 
 
-**This**consolation **I call to mind, therefore I have hope:**
+**This** consolation **I call to mind, therefore I have hope:**
 
 
 ###### Aramaic Targum to Lamentations 3:22
@@ -761,7 +761,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 נִיסִין חַדְתִּין מַרְחִישׁ בְּצַפְרַיָּא סַגִּיאָה הִיא הֵיְמנוּתָךְ:
 
 
-He brings forth **new**wonders **in the mornings; great is your faithfulness.**
+He brings forth **new** wonders **in the mornings; great is your faithfulness.**
 
 
 ###### Aramaic Targum to Lamentations 3:24
@@ -783,7 +783,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 טַב יְיָ לְסוֹבְרִין לְפוּרְקָנֵיהּ לְנַפְשָׁא דִתְבַע אוּלְפָנֵיהּ:
 
 
-**The Lord is good to those who hope**for his salvation; **to the soul who seeks his**instruction.
+**The Lord is good to those who hope** for his salvation; **to the soul who seeks his** instruction.
 
 
 ###### Aramaic Targum to Lamentations 3:26
@@ -794,7 +794,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 טָב לְאוֹרָכָא וּלְמִשְׁתֵּק עַד דִמְטֵי פוּרְקָנָא דַייָ:
 
 
-**It is good to wait and be silent until the salvation of the Lord**comes.
+**It is good to wait and be silent until the salvation of the Lord** comes.
 
 
 ###### Aramaic Targum to Lamentations 3:27
@@ -805,7 +805,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 טָב הוּא לְגַבְרָא אֲרוּם יְאַלֵּף נַפְשֵׁיהּ לְסוֹבָרָא נִיר פִּקּוּדַיָּא בְּטַלְיוּתֵיהּ:
 
 
-**It is good for a man**to train his soul**to bear the yoke**of the commandments **in his youth.**
+**It is good for a man** to train his soul **to bear the yoke** of the commandments **in his youth.**
 
 
 ###### Aramaic Targum to Lamentations 3:28
@@ -816,7 +816,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 יְתִיב בִּלְחוֹדוֹהִי וְיִשְׁתּוֹק וְיִסְבּוֹל יְסוּרִין דְאָתִין עֲלוֹהִי בְּגִין יִחוּדָא דִשְׁמָא דַייָ דְמִשְׁתַּלְחִין לְאִתְפְּרַע מִינֵיהּ עַל חוֹבָא קַלִּילָא דְחַב בְּעַלְמָא הָדֵין עַד כַּד יָחוּס עֲלוֹהִי וְיִטְלִינוּן מִנֵּיהּ וִיקַבֵּל אַפֵּי שְׁלִים לְעַלְמָא דְאָתֵי:
 
 
-**Let him sit alone and be silent, bearing**the corrections which have come **upon him,** for the sake of the unity of the name of the Lord, which have been sent to punish him for the minor sins which he has committed in this world, until he have mercy upon him and lift them from him so that he may receive him perfected in the world to come.
+**Let him sit alone and be silent, bearing** the corrections which have come **upon him,** for the sake of the unity of the name of the Lord, which have been sent to punish him for the minor sins which he has committed in this world, until he have mercy upon him and lift them from him so that he may receive him perfected in the world to come.
 
 
 ###### Aramaic Targum to Lamentations 3:29
@@ -827,7 +827,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 יִּתֵּן בְּעַפְרָא פּוּמֵיהּ וְיִשְׁתַּטַּח קֳדָם רִבּוֹנֵיהּ מָאִים אִית סְבַר:
 
 
-**Let him put his mouth to the dust**and prostrate himself before his master **perhaps there is hope.**
+**Let him put his mouth to the dust** and prostrate himself before his master **perhaps there is hope.**
 
 
 ###### Aramaic Targum to Lamentations 3:30
@@ -838,7 +838,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 יוֹשִׁיט לְמָחֵיהּ לֵיהּ לִיסָתָא בְּגִין דַחַלְתָּא דַייָ יִסְבַּע קְלָנָא:
 
 
-**Let him turn his cheek to the one that smites,**for the sake of the fear of the Lord, **let him be filled with insult.**
+**Let him turn his cheek to the one that smites,** for the sake of the fear of the Lord, **let him be filled with insult.**
 
 
 ###### Aramaic Targum to Lamentations 3:31
@@ -849,7 +849,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 אֲרוּם לָא יִשְׁלֵי יְיָ לְעוֹבָדוֹי לְעַלָּם לְמִמְסָרִינוּן בִּידָא דְסַנְאֵיהוֹן:
 
 
-**For the Lord will not neglect**his servants **forever,**giving them over into the hand of their enemy.
+**For the Lord will not neglect** his servants **forever,** giving them over into the hand of their enemy.
 
 
 ###### Aramaic Targum to Lamentations 3:32
@@ -860,7 +860,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 אֲרוּם אֶלָהֵן בְּרֵישָׁא יִתְבַר וּבָתַר כֵּן יְתוּב וְיִרְחוּם לְצַדִּיקַיָּא בִּסְגִיאוּת טֵיבוּתֵיהּ:
 
 
-**But**first **he breaks**and afterwards he repents and **has mercy**on the righteous **in the abundance of his goodness.**
+**But** first **he breaks** and afterwards he repents and **has mercy** on the righteous **in the abundance of his goodness.**
 
 
 ###### Aramaic Targum to Lamentations 3:33
@@ -871,7 +871,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 אֲרוּם מִן בִּגְלַל דְלָא עַנֵּי גְבַר יָת נַפְשֵׁיהּ וְאַעְדֵי זְחוּחָה מִלִּבֵּיהּ בְּגִין כֵּן גָרַם לְאִסְתַּקְפָּא תְבִירָא בִּבְנֵי אֱנָשָׁא:
 
 
-**For**since man did not **afflict**his soul nor removed arrogance **from his heart,**therefore **he**caused **destruction**to come **upon the sons of men.**
+**For** since man did not **afflict** his soul nor removed arrogance **from his heart,** therefore **he** caused **destruction** to come **upon the sons of men.**
 
 
 ###### Aramaic Targum to Lamentations 3:34
@@ -882,7 +882,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 לְמַכְּכָא וּלְכַבְּשָׁא תְּחוֹת רִגְלוֹי כָּל אֲסִירֵי אַרְעָא:
 
 
-**Humbling**and subduing **all the prisoners of the earth under his feet,**
+**Humbling** and subduing **all the prisoners of the earth under his feet,**
 
 
 ###### Aramaic Targum to Lamentations 3:35
@@ -893,7 +893,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 לְמַצְלֵי דִין דִגְּבַר מִסְכֵּן כָּל קֳבֵיל אַפֵּי עִילָאָה:
 
 
-**And perverting the justice of a**poor **man in the presence of the Most High,**
+**And perverting the justice of a** poor **man in the presence of the Most High,**
 
 
 ###### Aramaic Targum to Lamentations 3:36
@@ -904,7 +904,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 לְסַרְכָא אֱנָשׁ מִסְכֵּן בְּמַצּוּתֵיהּ אֶפְשַׁר דְמִן קֳדָם יְיָ לָא יִתְגְּלֵי:
 
 
-**Confounding a**poor **man in his quarrels;**is it possible that this will not **be revealed before the Lord?**
+**Confounding a** poor **man in his quarrels;** is it possible that this will not **be revealed before the Lord?**
 
 
 ###### Aramaic Targum to Lamentations 3:37
@@ -915,7 +915,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 מָן הוּא אֵינַשׁ דַאֲמַר וַהֲוָה בִּישָׁתָא מִתְעַבְדָא בְּעַלְמָא אֱלָהֵן מִן בִּגְלַל דַעֲבָדוּ מָה דְלָא אִתְפְּקָדוּ מִן פּוּמָא דַייָ:
 
 
-**Who is the man who has spoken**and an evil thing had been done in the world, unless because they did that which they **were not commanded by**the mouth of **the Lord?**
+**Who is the man who has spoken** and an evil thing had been done in the world, unless because they did that which they **were not commanded by** the mouth of **the Lord?**
 
 
 ###### Aramaic Targum to Lamentations 3:38
@@ -937,7 +937,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 מַה מָמוֹן יִשְׁכַּח אֱנָשׁ דְיָחוֹב עַל יוֹמֵי חַיּוֹהִי גַבְרָא רַשִּׁיעָא עַל חוֹבוֹהִי:
 
 
-**What profit shall a man**find who sins all the days of **his life;**a wicked **man for his sins?**
+**What profit shall a man** find who sins all the days of **his life;** a wicked **man for his sins?**
 
 
 ###### Aramaic Targum to Lamentations 3:40
@@ -948,7 +948,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 נִבְלוֹשׁ אוֹרְחָנָא וּנְבַקֵּר וּנְתוּב בִּתְיוּבְתָּא קֳדָם יְיָ:
 
 
-**Let us search and examine our ways; and turn**in repentance **before the Lord.**
+**Let us search and examine our ways; and turn** in repentance **before the Lord.**
 
 
 ###### Aramaic Targum to Lamentations 3:41
@@ -959,7 +959,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 נְטוּל לִבְבָנָא בְרִיר וְנִרְמֵי חֲטוֹף וּגְזֵילָן מִן יְדָנָא וּנְתוּב קֳדָם יְיָ אֱלָהָנָא דִשְׁכִינְתֵּיהּ בִּשְׁמֵי מְרוֹמָא:
 
 
-**Let us lift our**cleansed **hearts**and cast away theft and robbery from **our hands.**And let us repent **before God** the dwelling of whose Shekinah is **in heaven** above.
+**Let us lift our** cleansed **hearts** and cast away theft and robbery from **our hands.** And let us repent **before God** the dwelling of whose Shekinah is **in heaven** above.
 
 
 ###### Aramaic Targum to Lamentations 3:42
@@ -970,7 +970,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 נַחְנָא מְרַדְנָא סַרָבְנָא וּמִן בִּגְלַל דְלָא הֲדַרְנָא לְוָתָךְ אַנְתְּ לָא שְׁבַקְתְּ:
 
 
-**We have rebelled and been disobedient**and since we did not return to you, **you have not forgiven.**
+**We have rebelled and been disobedient** and since we did not return to you, **you have not forgiven.**
 
 
 ###### Aramaic Targum to Lamentations 3:43
@@ -981,7 +981,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 טְלַלְתָּא עֲלָנָא בִרְגַז וּרְדַפְתָּנָא בְגָלוּתָא קְטַלְתָּא וְלָא חַסְתָּא:
 
 
-**You have covered**us **in anger and pursued us**in exile. **You have killed and have not pitied.**
+**You have covered** us **in anger and pursued us** in exile. **You have killed and have not pitied.**
 
 
 ###### Aramaic Targum to Lamentations 3:44
@@ -992,7 +992,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 טְלַלְתָּא שְׁמַיָּא בַעֲנָנֵי יְקָרֵי דִילָךְ מִן בִּגְלַל דְלָא תֶעֱבַר לְוָתָךְ צְלוֹתָנָא:
 
 
-**You have covered**the heavens **with your clouds**of glory so that our **prayers cannot cross to you.**
+**You have covered** the heavens **with your clouds** of glory so that our **prayers cannot cross to you.**
 
 
 ###### Aramaic Targum to Lamentations 3:45
@@ -1014,7 +1014,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 פְּתָחוּ עֲלָנָא פּוּמְהוֹן כָּל בַּעֲלֵי דְבָבָנָא לְמִגְזַר עֲלָנָא גְזֵירִין בִּישִׁין:
 
 
-**All our enemies have opened their mouths against us,**to announce evil decrees against us.
+**All our enemies have opened their mouths against us,** to announce evil decrees against us.
 
 
 ###### Aramaic Targum to Lamentations 3:47
@@ -1025,7 +1025,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 אֵימָתָא וְזִיעָא הֲוָה לָנָא מִנְהוֹן רְתִיתָא וּתְבִירָא:
 
 
-**Panic and fear have come upon us**because of them, **trembling and destruction**have seized us.
+**Panic and fear have come upon us** because of them, **trembling and destruction** have seized us.
 
 
 ###### Aramaic Targum to Lamentations 3:48
@@ -1047,7 +1047,7 @@ Like **streams of water my eyes flowed** with tears **because of the destruct
 עֵינִי זַלְגַת דִמְעָן וְלָא תִשְׁתּוֹק מִלְמִבְכֵּי מִדְלֵית פָאִיג עַתְקִי וּמַמְלַל תַּנְחוּמִין לִי:
 
 
-**My eye weeps**tears **and does not cease**from crying. **There is no respite**from my anguish or anyone to comfort me;
+**My eye weeps** tears **and does not cease** from crying. **There is no respite** from my anguish or anyone to comfort me;
 
 
 ###### Aramaic Targum to Lamentations 3:50
@@ -1058,7 +1058,7 @@ Like **streams of water my eyes flowed** with tears **because of the destruct
 כְּדוֹ דְיִסְתְּכֵי וְיֶחֱזֵי עוּלְבָּנִי יְיָ מִן שְׁמַיָּא:
 
 
-**Until the Lord looks out and sees**my humiliation **from heaven.**
+**Until the Lord looks out and sees** my humiliation **from heaven.**
 
 
 ###### Aramaic Targum to Lamentations 3:51
@@ -1069,7 +1069,7 @@ Like **streams of water my eyes flowed** with tears **because of the destruct
 בְּכוּתָא דְעֵינִי אִסְתַּקְפַת לִמְרַע נַפְשִׁי עַל חוּרְבַּן פִּילְכֵי דְעַמִּי וְנִווּל בְּנָתָא דִירוּשְׁלֵם קַרְתִּי:
 
 
-The weeping of **my eyes is the cause**of the affliction of **my soul /bover the destruction of the districts of my people and the humiliation of the daughters of Jerusalem, my city.**
+The weeping of **my eyes is the cause** of the affliction of **my soul(/b)over the destruction of the districts of my people and the humiliation of the daughters** of Jerusalem, **my city.**
 
 
 ###### Aramaic Targum to Lamentations 3:52
@@ -1102,7 +1102,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 שָׁטוּ מַיָּא עַל רֵישִׁי אֲמָרִית בְּמֵימְרִי אִתְגַזְרִית מִן עַלְמָא:
 
 
-**Waters flowed over my head. I said**in my word, **“I am cut off**from the world.”
+**Waters flowed over my head. I said** in my word, **“I am cut off** from the world.”
 
 
 ###### Aramaic Targum to Lamentations 3:55
@@ -1124,7 +1124,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 צְלוֹתִי קַבֵּילְתָּא בְּזִימְנָא הַהִיא וּכְעַן לָא תִכְסֵי אוּדְנָךְ מִלְקַבָּלָא צְלוֹתִי לְאַרְוָחוּתְנִי בְּגִין בָּעוּתִי:
 
 
-**You received my prayer**at that time, and now **do not cover your ears**from receiving my prayer **to give me relief**because of **my plea.**
+**You received my prayer** at that time, and now **do not cover your ears** from receiving my prayer **to give me relief** because of **my plea.**
 
 
 ###### Aramaic Targum to Lamentations 3:57
@@ -1135,7 +1135,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 קָרִיבְתָּא מַלְאָכָא לְשֵׁזְבוּתָנִי בְּיוֹמָא דְצַלִּיתִי לָךְ אָמַרְתְּ בְּמֵימְרָךְ לָא תִדְחָל:
 
 
-**You brought**the angel **near**to save me, **in the day that I prayed to you. You said**by your Memra, **“Do not fear.”**
+**You brought** the angel **near** to save me, **in the day that I prayed to you. You said** by your Memra, **“Do not fear.”**
 
 
 ###### Aramaic Targum to Lamentations 3:58
@@ -1146,7 +1146,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 נָצֵיתָא יְיָ לְעַבְדִין מְצוּתָא לְנַפְשִׁי פְּרֵיקְתָּא מִן יְדֵיהוֹן חַיָּי:
 
 
-**You have fought, O Lord,**against those who made **a quarrel with my soul. You delivered my life**from their hands.
+**You have fought, O Lord,** against those who made **a quarrel with my soul. You delivered my life** from their hands.
 
 
 ###### Aramaic Targum to Lamentations 3:59
@@ -1157,7 +1157,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 חֲזֵיתָא יְיָ סְרוֹל דִסְרִיכוּ לִי דוּן דִינִי:
 
 
-**You have seen, O Lord,**the wrong by which **they wronged me. Judge my case.**
+**You have seen, O Lord,** the wrong by which **they wronged me. Judge my case.**
 
 
 ###### Aramaic Targum to Lamentations 3:60
@@ -1168,7 +1168,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 גְלֵי קֳדָמָךְ כָּל נִקְמַתְהוֹן כָּל מְזִימַתְהוֹן עָלָי:
 
 
-**All their vengeance has been revealed**before you, **all their evil plans against me.**
+**All their vengeance has been revealed** before you, **all their evil plans against me.**
 
 
 ###### Aramaic Targum to Lamentations 3:61
@@ -1179,7 +1179,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 שְׁמִיעַ קֳדָמָךְ כְּסוּפֵיהוֹן יְיָ כָּל מְזִימַתְהוֹן עָלָי:
 
 
-**Their taunts were heard**before you, O Lord, all their evil plans against me.
+**Their taunts were heard** before you, O Lord, all their evil plans against me.
 
 
 ###### Aramaic Targum to Lamentations 3:62
@@ -1190,7 +1190,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 סִפְוַת קָמִין עָלַי וְהֶגְיוֹנְהוֹן עָלַי כָּל יוֹמָא:
 
 
-**The lips of the enemies**are against me **and their mutterings are against me all day.**
+**The lips of the enemies** are against me **and their mutterings are against me all day.**
 
 
 ###### Aramaic Targum to Lamentations 3:63
@@ -1212,7 +1212,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 תְּתִיב לְהוֹן גְמוּלָא בִישָׁא יְיָ כְּעוֹבָדֵי יְדֵיהוֹן:
 
 
-**May you return to them**evil **recompense, O Lord, according to the works of their hands.**
+**May you return to them** evil **recompense, O Lord, according to the works of their hands.**
 
 
 ###### Aramaic Targum to Lamentations 3:65
@@ -1223,7 +1223,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 תִּתֵּן לְהוֹן תְּבִירוּת לִבָּא וְשַׁלְאֲהוּתָךְ שַׁלְהֵי לְהוֹן:
 
 
-**May you give them brokenness of heart and may your**weariness **wear them out.**
+**May you give them brokenness of heart and may your** weariness **wear them out.**
 
 
 ###### Aramaic Targum to Lamentations 3:66
@@ -1234,7 +1234,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 תַּדְלְקִינוּן בְּרוּגְזָא וּתְשֵׁצִינוּן מִתְּחוֹת שְׁמֵי מְרוֹמָא דָייָ:
 
 
-**Pursue them in anger and destroy them from under the**high **heaven of the Lord.**
+**Pursue them in anger and destroy them from under the** high **heaven of the Lord.**
 
 
 
@@ -1248,7 +1248,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 אֵיכְדֵין (כָּהָה) עֲמָא דְהַב בֵּית מוּקְדְּשָׁא אִשְׁתַּנֵּי זִיו פַּלְטִין בְּחִיר מִשְׁתַּדְיָן מַרְגָלָאוָן קָדִּישִׁין בְּרֵישׁ כָּל מְחוֹזִין:
 
 
-**How the gold**of the Temple **has dimmed, the choice gold leaf has changed! The sacred jewels are scattered at the head of every street.**
+**How the gold** of the Temple **has dimmed, the choice gold leaf has changed! The sacred jewels are scattered at the head of every street.**
 
 
 ###### Aramaic Targum to Lamentations 4:2
@@ -1259,7 +1259,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 בְּנֵי צִיּוֹן יַקִּירִין דִמְתִילִין אִיקוּנֵיהוֹן לִדְּהַב טָב אֵיכְדֵין הֲווּ עַמְּמִין מְסַאֲבִין מָחֲתִין יַתְנוֹן מִלְקָבֵיל (ס"א בְּלִיקָבֵיל) עַרְסֵיהוֹן וּמִסְתַּכְּלִין בְּהוֹן בְּגִין דְּיֵלְדוּן נְשֵׁיהוֹן בְּנִין שַׁפָּרַיָּא כְּשׁוּפְרֵיהוֹן וְאִתְחַשְׁבוּ לְלָגִינִין דַחֲסַף עוֹבָדֵי יְדֵי פַחֲרָא:
 
 
-**The precious sons of Zion which were comparable**in their appearance to that of fine **gold,**how the unclean people brought them down near to their beds and stare at them, so that their wives might bear sons as beautiful as they and **they are considered as clay vessels the work of the hands of the potter.**
+**The precious sons of Zion which were comparable** in their appearance to that of fine **gold,** how the unclean people brought them down near to their beds and stare at them, so that their wives might bear sons as beautiful as they and **they are considered as clay vessels the work of the hands of the potter.**
 
 
 ###### Aramaic Targum to Lamentations 4:3
@@ -1270,7 +1270,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 אַף בְּנָתָא דְיִשְׂרָאֵל מְפַנְקְתָא לִבְנֵי עַמְמַיָּא דְדַמְיָּן לְחוּרְמָנָא טַלְעָן תְּדֵיהֶן וְרַבֵּי כְּנִשְׁתָּא דְעַמִּי מְסִירִין לְאַכְזְרָאִין וְאִמְהוֹן סַפְדָן עֲלֵיהוֹן כְּנַעֲמַיָּא בְּמַדְבְּרָא:
 
 
-**Even**the pampered daughters of Israel **untie their breasts**to the nations who are like **the basilisk. And the young men of the Congregation of my people**are handed over to **cruel men**and their mothers mourn over them **like ostriches in the desert.**
+**Even** the pampered daughters of Israel **untie their breasts** to the nations who are like **the basilisk. And the young men of the Congregation of my people** are handed over to **cruel men** and their mothers mourn over them **like ostriches in the desert.**
 
 
 ###### Aramaic Targum to Lamentations 4:4
@@ -1292,7 +1292,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 דַהֲווֹ רְגִילִין לְמֵיכַל תַּפְנוּקִין אִשְׁתְּמָמוּ בְּמָחוֹזִין דְאִתְרַבִּיאוּ עַל צְבַע זָהֳרִין גַפִיפוּ קִקְלָאתָן:
 
 
-**Those who**used to **eat delicacies were desolate in the markets. Those who were reared in**the color **crimson embrace dunghills.**
+**Those who** used to **eat delicacies were desolate in the markets. Those who were reared in** the color **crimson embrace dunghills.**
 
 
 ###### Aramaic Targum to Lamentations 4:6
@@ -1303,7 +1303,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 וּסְגִיַּת חוֹבַת כְּנִשְׁתָּא דְעַמִּי מִן חוֹבַת סְדוֹם דְאִתְהַפְּכַת כְּשַׁעֲתָא וְלָא שְׁרִיאוּ בָהּ נְבִיאַיָּא לְאִתְנַבָּאָה לְאַהַדְרוּתָהּ בִּתְיוּבְתָּא:
 
 
-**The sin of the Congregation of my people is greater than the sin of Sodom that was overthrown in a moment. And no**prophets **were left in her**to prophesy, to turn her back in **repentance.**
+**The sin of the Congregation of my people is greater than the sin of Sodom that was overthrown in a moment. And no** prophets **were left in her** to prophesy, to turn her back in **repentance.**
 
 
 ###### Aramaic Targum to Lamentations 4:7
@@ -1314,7 +1314,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 הֲווּ בְרִירָן נְזִירָהָא יַתִּיר מִתַּלְגָא שַׁעֲעוּ יַתִּיר מִן חֲלָבָאִ סַמִּיקוּ חֵיזוּ יַתִּיר מִן יוֹהֲרִין (ס"א מִזְהוֹרִין) וּכְשַׁבְזִיזָא פַּרְצוּפֵיהוֹן:
 
 
-**Her Nazarites were purer than snow, smoother than milk. Their appearance was ruddier than crimson and their faces**like **sapphires.**
+**Her Nazarites were purer than snow, smoother than milk. Their appearance was ruddier than crimson and their faces** like **sapphires.**
 
 
 ###### Aramaic Targum to Lamentations 4:8
@@ -1325,7 +1325,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 חָשַׁךְ מִן אוּכְמָתָא דְגָלוּתָא רֵיוְהוֹן לָא אִשְׁתְּמוֹדְעוּ בְּמָחוֹזִין אֲדַק מַשְׁכֵיהוֹן עַל גַרְמֵיהוֹן פְּרִיךְ הֲוָה כְּקֵיסָא:
 
 
-**Their appearance was darker than the blackness**of the exile; **they were not recognized in the markets. Their skin clung to their bones; brittle as a twig.**
+**Their appearance was darker than the blackness** of the exile; **they were not recognized in the markets. Their skin clung to their bones; brittle as a twig.**
 
 
 ###### Aramaic Targum to Lamentations 4:9
@@ -1336,7 +1336,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 מַעֲלֵי הֲווֹ קְטִילֵי סַיְיפָא יַתִּיר מִן קְטִילֵי כְפַן דִקְטִילֵי סַיְיפָא דָיְיבִין כַּד אִינוּן מְבַזְעִין כְּרֵיסֵיהוֹן מִן מָה דַאֲכַלוּ מֵעֲלַל חַקְלָא וּנְפִיחֵי כַפְנָא פָּרִיק כְּרֵיסֵיהוֹן מִן מֵיכְלָא:
 
 
-**Better were those who were slain by the sword than those who were slain by hunger,**for those slain by the sword **perished when pierced**in their bellies because they ate of **the gleanings of the field;**and those who were bloated from hunger; their bellies burst from food.
+**Better were those who were slain by the sword than those who were slain by hunger,** for those slain by the sword **perished when pierced** in their bellies because they ate of **the gleanings of the field;** and those who were bloated from hunger; their bellies burst from food.
 
 
 ###### Aramaic Targum to Lamentations 4:10
@@ -1347,7 +1347,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 יְדֵי נְשַׁיָּא דַהֲוָן מְרַחֲמִין עַל מִסְכֵּנִין בְּשִׁילוּ עוּלֵימֵיהוֹן הֲווֹ לְמִסְעַד לְהוֹן בְּיוֹם תְּבַר כַּפְנָא דִי אִתְבְּרַת כְּנִשְׁתָּא דְעַמִּי:
 
 
-**The hands of women**who were **merciful**towards the poor **boiled their young, they became sustenance for them when**the day of famine **broke,**when **the Congregation of my people**was destroyed.
+**The hands of women** who were **merciful** towards the poor **boiled their young, they became sustenance for them when** the day of famine **broke,** when **the Congregation of my people** was destroyed.
 
 
 ###### Aramaic Targum to Lamentations 4:11
@@ -1358,7 +1358,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 סַף יְיָ יָת חֵימְתֵיהּ שְׁדָא עַל יְרוּשְׁלֵם יָת תְּקוֹף רוּגְזֵיהּ וְאַסֵּיק בְּאוּר לַפִּיד אֶשָּׁתָא בְּצִיּוֹן וְאַכְלַת אַשְׁוָתָהָא:
 
 
-**The Lord has finished his anger; he has poured out his**fierce **wrath**upon Jerusalem **and he has brought up a**raging **fire in Zion, and it consumed her foundations.**
+**The Lord has finished his anger; he has poured out his** fierce **wrath** upon Jerusalem **and he has brought up a** raging **fire in Zion, and it consumed her foundations.**
 
 
 ###### Aramaic Targum to Lamentations 4:12
@@ -1369,7 +1369,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 לָא הֲווֹ מְהֵימְנִין מַלְכְּוַת אַרְעָא וְכָל דְיָירֵי תֵבֵל אֲרוּם יֵעוּל נְבוּכַדְנֶצַּר רַשִּׁיעָא וּנְבוּזַרְאֲדָן בְּעֵיל דְבָבָא לְנִכְסָא עַמָּא בֵּית יִשְׂרָאֵל בְּתַרְעַיָּא דִירוּשְׁלֵם:
 
 
-**The kingdoms of the earth did not believe, nor did those who dwell in the world, that**the wicked Nebuchadnezzar and Nebuzaradan**the enemy would enter**to slaughter the people of the House of Israel **in the gates of Jerusalem.**
+**The kingdoms of the earth did not believe, nor did those who dwell in the world, that** the wicked Nebuchadnezzar and Nebuzaradan **the enemy would enter** to slaughter the people of the House of Israel **in the gates of Jerusalem.**
 
 
 ###### Aramaic Targum to Lamentations 4:13
@@ -1380,7 +1380,7 @@ The weeping of **my eyes is the cause**of the affliction of **my soul /bover t
 עֲנַת מִדַּת הַדִּין וְכֵן אֲמָרַת לָא הֲוָת כָּל דָּא אֱלָהֵן מֵחוֹבַת נְבִיאָהָא דְמִנְבְּאָן לָהּ נְבִיאוּת שִׁיקְרָא וּמֵעַוְיַת כַּהֲנָהָא דְאַסִּיקוּ קְטוֹרֶת בּוּסְמִין לְטַעֲוָתָא וְאִינוּן גָרְמוּ לְאִתְשַׁד בְּגַוָהּ דַּם זַכָּאִין:
 
 
-The Attribute of Justice spoke up and said, “All this would not have happened but **for the sins of her prophets**who prophesied to her false prophesies **and the iniquity of her priests**who offered up burning incense to idols. They themselves caused **the blood of the innocent to be shed in her midst.”**
+The Attribute of Justice spoke up and said, “All this would not have happened but **for the sins of her prophets** who prophesied to her false prophesies **and the iniquity of her priests** who offered up burning incense to idols. They themselves caused **the blood of the innocent to be shed in her midst.”**
 
 
 ###### Aramaic Targum to Lamentations 4:14
@@ -1391,7 +1391,7 @@ The Attribute of Justice spoke up and said, “All this would not have happened 
 אִיתְטַלְטְלוּ עִוְרִין בְּמָחוֹזִין אִטַּנְפוּ בְדַם קְטוֹלִין בְּחַרְבָּא וְעַל דְלָא הֲווֹ יָכְלִין לְמֶחְמֵי קְרִיבוּ בִּלְבוּשֵׁיהוֹן:
 
 
-**The blind wandered about in the markets, defiled with the blood**of those slain by the sword and since **they could not**see **they touched their clothes.**
+**The blind wandered about in the markets, defiled with the blood** of those slain by the sword and since **they could not**see **they touched their clothes.**
 
 
 ###### Aramaic Targum to Lamentations 4:15
@@ -1402,7 +1402,7 @@ The Attribute of Justice spoke up and said, “All this would not have happened 
 זוּרוּ מִמְסַאֲבָא קְרוּ עַמְמַיָּא זוּרוּ זוּרוּ לָא תִקְרְבוּ בְהוֹן אֲרוּם אִתְקוֹטְטוּ אַף אִתְטַלְטְלוּ אֲמָרוּ בְּמֶהֱוֵיהוֹן בְּשַׁלְוַתְהוֹן דְבֵינֵי עַמְמַיָּא לָא יוֹסִיפוּן לְמֵידָר:
 
 
-**“Turn away from the unclean!” cried**the nations, **“Turn away, turn away! Do not touch them!” For they quarreled, indeed they wandered. They said,**when they were peacefully established **among the nations, “They shall not continue to dwell here.”**
+**“Turn away from the unclean!” cried** the nations, **“Turn away, turn away! Do not touch them!” For they quarreled, indeed they wandered. They said,** when they were peacefully established **among the nations, “They shall not continue to dwell here.”**
 
 
 ###### Aramaic Targum to Lamentations 4:16
@@ -1413,7 +1413,7 @@ The Attribute of Justice spoke up and said, “All this would not have happened 
 מִן קֳדָם אַפֵּי יְיָ אִתְפְּלִיגוּ לָא יוֹסִיף לְאִסְתַּכָּלָא בְּהוֹן בְּגִין כֵּן אוּמַיָּא רְשִׁיעַיָּא אַפֵּי כַהֲנַיָּא לָא סַבָּרוּ וְעִלַּוֵי סָבַיָּא לָא חָסוּ:
 
 
-**They were dispersed**from before **the face of the Lord, he no longer regarded them.**Therefore the wicked peoples **did not respect the priests nor did they spare the elders.**
+**They were dispersed** from before **the face of the Lord, he no longer regarded them.** Therefore the wicked peoples **did not respect the priests nor did they spare the elders.**
 
 
 ###### Aramaic Targum to Lamentations 4:17
@@ -1424,7 +1424,7 @@ The Attribute of Justice spoke up and said, “All this would not have happened 
 עוֹד סַפְאָן עֵינָנָא לְאִסְתַּכָּלָא לְסַיְיעָנָא דַהֲוֵינָא מְתִינָן לְנוּכְרָאֵי דְאִתְהַפִּיךְ לָנָא לְחַבַּלּוּ בְּסְכוּתָנָא דְאִסְתְּכֵינָא לְנוּכְרָאֵי דְאִנּוּן עַמָּא דְלָא יִפְרוֹק:
 
 
-**Our eyes still fail to see our help**which we expected to come from the Romans, but which turned **to naught** for us. **In hope we watched for the**Edomites who were a **nation that could not save.**
+**Our eyes still fail to see our help** which we expected to come from the Romans, but which turned **to naught** for us. **In hope we watched for the** Edomites who were a **nation that could not save.**
 
 
 ###### Aramaic Targum to Lamentations 4:18
@@ -1435,7 +1435,7 @@ The Attribute of Justice spoke up and said, “All this would not have happened 
 הִינוּן צָדִין שְׁבִילָנָא מִלְמֵיהַךְ לְרוֹחֲצָן בִּפְלָטְיָיתָנָא אָמַרְנָא קָרֵב סוֹפָנָא אִתְמְלִיאוּ יוֹמָנָא אֲרוּם מְטָא סוֹפָנָא:
 
 
-**They prowled our paths so that we could not walk**safely **in our open places.**We said, **“Our end is near; our days are fulfilled,” for our end had come.**
+**They prowled our paths so that we could not walk** safely **in our open places.** We said, **“Our end is near; our days are fulfilled,” for our end had come.**
 
 
 ###### Aramaic Targum to Lamentations 4:19
@@ -1446,7 +1446,7 @@ The Attribute of Justice spoke up and said, “All this would not have happened 
 קְלִילִין הֲווּ רָדְפָנָא יַתִּיר מִנִּשְׁרֵי שְׁמַיָּא עַל טוּרַיָּא אַדְלִיקוּ יָתָנָא בְמַדְבָּרָא כַּמָּנוּ לָנָא:
 
 
-**Our pursuers were swifter**than **the eagles of the heavens; unto the mountains they chased us, in the desert they lay in wait for us.**
+**Our pursuers were swifter** than **the eagles of the heavens; unto the mountains they chased us, in the desert they lay in wait for us.**
 
 
 ###### Aramaic Targum to Lamentations 4:20
@@ -1457,7 +1457,7 @@ The Attribute of Justice spoke up and said, “All this would not have happened 
 מַלְכָּא יֹאשִׁיָּהוּ דַהֲוָה חָבִיב לָנָא כְּנִשְׁמַת רוּחַ חַיִּין דִבְאַפָּנָא וַהֲוָה מִתְרַבֵּי בִמְשַׁח רְבוּתָא דַייָ אִתְחַד בְּמֵיצַד חִבּוּלֵיהוֹן דְמִצְרָאֵי דַהֲוֵינָא אָמְרִין עֲלוֹהִי בִּטְלַל זְכוּתֵיהּ נְחֵי בֵינֵי עַמְמַיָּא:
 
 
-King Josiah, who was as dear to us as the breath of **the spirit**of life in **our nostrils**and was anointed with **the anointing**oil **of the Lord, was entrapped**in Egypt’s **snare**of corruption. **It was he of whom we said, “In the shadow**of his merit **we will live among the nations.”**
+King Josiah, who was as dear to us as the breath of **the spirit** of life in **our nostrils** and was anointed with **the anointing** oil **of the Lord, was entrapped** in Egypt’s **snare** of corruption. **It was he of whom we said, “In the shadow** of his merit **we will live among the nations.”**
 
 
 ###### Aramaic Targum to Lamentations 4:21
@@ -1468,7 +1468,7 @@ King Josiah, who was as dear to us as the breath of **the spirit**of life in *
 חָדִיאִי וּבְדִיחִי בְּרַתָּא דֶאֱדוֹם דְיַתְבָא בְאַרְעָא דְעוּץ (בת"ק הגירסא חָדִיאִי וּבְדוֹחִי קַרְתָּא דְמִתְבַּנְיָא בְּאַרַע אַרְמֵנִיאָה) בְּסַגִּיאִין אוֹכְלוֹסִין דְמִן עַמָּא נוּכְרָאֵי אוֹף עָלַיךְ עָתִיד לְמֵיתֵי פּוּרְעֲנוּתָא וִיצַדְיָין יָתִיךְ פַּרְסֵי וּתְעִבַּר עָלַיִךְ כַּס דִלְווָט תִּרְוִי וְתִתְרוֹקְנִי:
 
 
-**Rejoice and be of good cheer**Constantinople, **city of**wicked **Edom, which is**built in the land of Armenia with crowds from the people of Edom. Retribution is about to come upon **even you,**and the Parkevi will destroy you and **the accursed cup shall pass**to you and **you shall become drunk and exposed.**
+**Rejoice and be of good cheer** Constantinople, **city of** wicked **Edom, which is** built in the land of Armenia with crowds from the people of Edom. Retribution is about to come upon **even you,** and the Parkevi will destroy you and **the accursed cup shall pass** to you and **you shall become drunk and exposed.**
 
 
 ###### Aramaic Targum to Lamentations 4:22
@@ -1479,7 +1479,7 @@ King Josiah, who was as dear to us as the breath of **the spirit**of life in *
 וּבָתַר כֵּן יְשַׁלֵּם עִוְיָתָךְ כְּנִשְׁתָּא דְצִיּוֹן וְתִתְפָּרְקִין עַל יְדֵי דְמַלְכָּא מְשִׁיחָא וְאֵלִיָּהוּ כַהֲנָא רַבָּא וְלָא יוֹסִף יְיָ תּוּב לְאַגְלוּתָךְ וּבְהַהִיא זִימְנָא אַסְעַר עִוְיָתָךְ בְּרַתָא דֶאֱדוֹם דְמִתְבַּנְיָא דִמְלֵאָה אוֹכְלוֹסִין וְיֵיתוּן פַּרְסָאֵי וִיעִקוּן לָךְ וְיִצְדוּן יָתָךְ אֲרוּם אִתְפַּרְסֵם קֳדָם יְיָ עַל חוֹבוֹתָיִךְ:
 
 
-And after this **your iniquity will be finished, O Congregation of Zion and**you will be freed by the hands of the King Messiah and Elijah he High Priest and **the Lord will no longer exile you.**And at that time **I will punish your iniquities,**wicked Rome, built in Italy and filled with crowds **of Edomites.**And the Persians will come and oppress you and destroy you because **your sins have been made known**before the Lord.
+And after this **your iniquity will be finished, O Congregation of Zion and** you will be freed by the hands of the King Messiah and Elijah he High Priest and **the Lord will no longer exile you.** And at that time **I will punish your iniquities,** wicked Rome, built in Italy and filled with crowds **of Edomites.** And the Persians will come and oppress you and destroy you because **your sins have been made known** before the Lord.
 
 
 
@@ -1493,7 +1493,7 @@ And after this **your iniquity will be finished, O Congregation of Zion and**yo
 הֲוֵי דְכִיר יְיָ מַה דְאִתְגָּזַר לְמֶהֱוֵי לָנָא אִסְתַּכֵּל מִן שְׁמַיָּא וַחֲזֵי יָת כְּסוּפָנָא:
 
 
-**Remember, O Lord, what**was decreed **to befall us; look**from heaven **and see our disgrace.**
+**Remember, O Lord, what** was decreed **to befall us; look** from heaven **and see our disgrace.**
 
 
 ###### Aramaic Targum to Lamentations 5:2
@@ -1515,7 +1515,7 @@ And after this **your iniquity will be finished, O Congregation of Zion and**yo
 הֲוֵינָן מְתִילִין לְיַתְמִין דְלֵית לְהוֹן אַבָּא אִמְהָתָנָא כְאַרְמְלָן דַאֲזָלוּ גַבְרֵיהוֹן בְּקִרְוֵי יַמָּא וּמְסַפְּקָא לְהוֹן אִם אִינוּן קַיָּימִין:
 
 
-**We have become**like **orphans who have no father, our mothers like widows**whose husbands have gone into the cities of the sea and it is uncertain if they are alive.
+**We have become** like **orphans who have no father, our mothers like widows** whose husbands have gone into the cities of the sea and it is uncertain if they are alive.
 
 
 ###### Aramaic Targum to Lamentations 5:4
@@ -1537,7 +1537,7 @@ And after this **your iniquity will be finished, O Congregation of Zion and**yo
 עַל פִּירְקַת צַוְורָנָא אִטְעֲנָנָא כַּד הֲוֵינָא אָזְלִין בְּשִׁבְיָתָא חֲמָא נְבוּכַדְנֶצַּר רַשִּׁיעָא סַרְכַיָּא דִבְנֵי יִשְׂרָאֵל דְאָזְלִין רֵיקָנִין פַּקֵּיד לְחַיָיטָא סִפְרֵי אוֹרַיְתָא וּלְמֶעְבַּד מִנְהוֹן גוֹאַלְקָן וּמַלִּיאוּ יָתְהוֹן מִן פְּרִידָא דִּי עַל סְפַר פְּרָת וּטְעָן יָתְהוֹן עַל צַוְורֵיהוֹן וּבֵי הִיא זִימְנָא לָעֵינָא וְלָא הֲוַת נְיָחָא לָנָא:
 
 
-**Upon**the bone of **our necks we were laden**when we went into exile. The wicked Nebuchadnezzar saw that the commanders of the Israelites were going without any load and he ordered that they sew Torah scrolls and make sacks out of them. And they filled them with pebbles from the edge of the Euphrates and they loaded them upon their necks. At that time **we were tired and there was no rest for us.**
+**Upon** the bone of **our necks we were laden** when we went into exile. The wicked Nebuchadnezzar saw that the commanders of the Israelites were going without any load and he ordered that they sew Torah scrolls and make sacks out of them. And they filled them with pebbles from the edge of the Euphrates and they loaded them upon their necks. At that time **we were tired and there was no rest for us.**
 
 
 ###### Aramaic Targum to Lamentations 5:6
@@ -1548,7 +1548,7 @@ And after this **your iniquity will be finished, O Congregation of Zion and**yo
 מִצְרַיִים יְהַבְנָא סְטַר (בת"ק סְעַד) לְאִתְפַּרְנְסָא תַמָּן וּלְאָתוּר לְמִסְבַּע לַחֲמָא:
 
 
-**We gave support to Egypt**so that we might be sustained there and to **Assyria so that we might have enough bread.**
+**We gave support to Egypt** so that we might be sustained there and to **Assyria so that we might have enough bread.**
 
 
 ###### Aramaic Targum to Lamentations 5:7
@@ -1559,7 +1559,7 @@ And after this **your iniquity will be finished, O Congregation of Zion and**yo
 אַבְהָתָנָא חָבוּ וְלֵיתְהוֹן בְּעַלְמָא וְנַחְנָא בַתְרֵיהוֹן עִוְיַיתְהוֹן סוֹבַרְנָא:
 
 
-**Our fathers sinned and are no longer**in the world, but **we have borne their iniquities**after them.
+**Our fathers sinned and are no longer** in the world, but **we have borne their iniquities** after them.
 
 
 ###### Aramaic Targum to Lamentations 5:8
@@ -1581,7 +1581,7 @@ The sons of Ham, who were given as **slaves** to the sons of Shem, **ruled ov
 בְּסַכְּנַת נַפְשָׁנָא נַיְיתָא לְחֵם פַּרְנָסוּתָנָא מִן קֳדָם קְטוֹל דְחַרְבָּא דְאָתֵי מִן סְטַר מַדְבְּרָא:
 
 
-**At**the risk **of our lives we gather bread**to sustain us **from before the**slaying **sword**that comes from across **the wilderness.**
+**At** the risk **of our lives we gather bread** to sustain us **from before the** slaying **sword** that comes from across **the wilderness.**
 
 
 ###### Aramaic Targum to Lamentations 5:10
@@ -1603,7 +1603,7 @@ The sons of Ham, who were given as **slaves** to the sons of Shem, **ruled ov
 נְשַׁיָּא דַהֲווּ נְסִיבָן לִגְבַר בְּצִיּוֹן אִתְעַנִּיאוּ מִן אֲרַמָאֵי וּבְתוּלְתַּיָא בְּקִירְוֵי יְהוּדָה מִן כַּשְׂדָאֵי:
 
 
-**Women**who were married to men **in Zion were raped**by Romans **and virgins in the cities of Judah**by Chaldeans.
+**Women** who were married to men **in Zion were raped** by Romans **and virgins in the cities of Judah** by Chaldeans.
 
 
 ###### Aramaic Targum to Lamentations 5:12
@@ -1625,7 +1625,7 @@ The sons of Ham, who were given as **slaves** to the sons of Shem, **ruled ov
 רוֹבִין רֵיחַיָּא נְטָלוּ וְטָלַיָּא בִּצְלִיבַת קֵיסָא תְקַלּוּ:
 
 
-**The young men carried millstones; and the boys staggered under**the beam of **wood.**
+**The young men carried millstones; and the boys staggered under** the beam of **wood.**
 
 
 ###### Aramaic Targum to Lamentations 5:14
@@ -1636,7 +1636,7 @@ The sons of Ham, who were given as **slaves** to the sons of Shem, **ruled ov
 סָבַיָּא מִתְּרַע סַנְהֶדְרִין אִתְבַּטְלוּ וְרוֹבִין מִן בֵּית זְמָרֵיהוֹן:
 
 
-**The elders ceased from the gates**of the Sanhedrin;**and the young men from their**houses of **music.**
+**The elders ceased from the gates** of the Sanhedrin; **and the young men from their** houses of **music.**
 
 
 ###### Aramaic Targum to Lamentations 5:15
@@ -1669,7 +1669,7 @@ The sons of Ham, who were given as **slaves** to the sons of Shem, **ruled ov
 עַל דֵין בֵּית מוּקְדְּשָׁא דְאִצְתְּדֵי הֲוָה חָלִישׁ לִבְבָנָא וְעַל אִלֵּין עַמָּא בֵית יִשְׂרָאֵל דְאָזְלוּ בְּגָלוּתָא מִתַּמָּן הֲווּ חֲשִׁיכַן עֵינָנָא:
 
 
-**Because of**our Temple, which is desolate, **our heart was weak. And because of these**people of the House of Israel who went into exile from there **our eyes have become dim.**
+**Because of** our Temple, which is desolate, **our heart was weak. And because of these** people of the House of Israel who went into exile from there **our eyes have become dim.**
 
 
 ###### Aramaic Targum to Lamentations 5:18
@@ -1691,7 +1691,7 @@ The sons of Ham, who were given as **slaves** to the sons of Shem, **ruled ov
 אַתְּ הוּא יְיָ לַעֲלַם בֵּית מוֹתְבָךְ בְּשְׁמֵי מְרוֹמָא כּוּרְסֵי יְקָרָךְ לְדָרֵי דָרַיָּא:
 
 
-**You are the Lord. Forever your dwelling**place is in the heavenly heights. **Your**glorious **throne is from generation to generation.**
+**You are the Lord. Forever your dwelling** place is in the heavenly heights. **Your** glorious **throne is from generation to generation.**
 
 
 ###### Aramaic Targum to Lamentations 5:20
@@ -1713,7 +1713,7 @@ The sons of Ham, who were given as **slaves** to the sons of Shem, **ruled ov
 אָתֵיב יְיָ יָתָנָא לְוָתָךְ וְנִיתּוּב בִּתְיוּבְתָּא שְׁלֵימְתָּא תְּחַדֵּת יוֹמָנָא לְטָב כִּזְמַן יוֹמַיָּא טָבַיָּא דַהֲווֹ מִלְקַדְמִין:
 
 
-**Restore us, O Lord, to yourself and we will return** in complete repentance. **May you renew our days**for good **as**the festival days **of old**
+**Restore us, O Lord, to yourself and we will return** in complete repentance. **May you renew our days** for good **as** the festival days **of old**
 
 
 ###### Aramaic Targum to Lamentations 5:22
@@ -1724,5 +1724,5 @@ The sons of Ham, who were given as **slaves** to the sons of Shem, **ruled ov
 אֲרוּם אֱלָהֵן מִיקָץ תֵּיקוּץ בָּנָא רְגִיזְתָּא עֲלָנָא עַד לַחֲדָא:
 
 
-**For you have utterly loathed us; you have been extremely angry with us.** ***Restore us, O Lord, to yourself and we will return** in complete repentance. **May you renew our days**for good **as**the festival days **of old***
+**For you have utterly loathed us; you have been extremely angry with us. *Restore us, O Lord, to yourself and we will return*** *in complete repentance. **May you renew our days** for good **as** the festival days **of old***
 

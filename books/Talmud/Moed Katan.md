@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English (Segments: 1023)
 **מַשְׁקִין בֵּית הַשְּׁלָחִין** בַּמּוֹעֵד וּבַשְּׁבִיעִית, בֵּין מִמַּעְיָין שֶׁיָּצָא בַּתְּחִילָּה, בֵּין מִמַּעְיָין שֶׁלֹּא יָצָא בַּתְּחִילָּה. אֲבָל אֵין מַשְׁקִין לֹא מִמֵּי הַגְּשָׁמִים, וְלֹא מִמֵּי הַקִּילוֹן.
 
 
-**MISHNA:** **One may irrigate a field that requires irrigation on** the intermediate days of **a Festival as well as during the Sabbatical Year, both from a newly emerged spring** that began to flow only during the Festival, **and from a spring that did not just emerge** and that has been flowing for some time. **However, one may not irrigate** a field **with rainwater** collected in a cistern, a procedure that requires excessive exertion, **or with water drawn with a shadoof [*kilon*],** a lever used to raise water with a bucket from deep down in a well.
+**MISHNA: One may irrigate a field that requires irrigation on** the intermediate days of **a Festival as well as during the Sabbatical Year, both from a newly emerged spring** that began to flow only during the Festival, **and from a spring that did not just emerge** and that has been flowing for some time. **However, one may not irrigate** a field **with rainwater** collected in a cistern, a procedure that requires excessive exertion, **or with water drawn with a shadoof [*kilon*],** a lever used to raise water with a bucket from deep down in a well.
 
 
 ###### Moed Katan 2a:2
@@ -1959,7 +1959,7 @@ The Sages, therefore, **ordained that** the agents of the court **should uproot*
 **מַתְנִי׳** רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב אוֹמֵר: מוֹשְׁכִין אֶת הַמַּיִם מֵאִילָן לְאִילָן, וּבִלְבַד שֶׁלֹּא יַשְׁקֶה אֶת כׇּל הַשָּׂדֶה. זְרָעִים שֶׁלֹּא שָׁתוּ לִפְנֵי הַמּוֹעֵד — לָא יַשְׁקֵם בַּמּוֹעֵד. וַחֲכָמִים מַתִּירִין בָּזֶה וּבָזֶה.
 
 
-**MISHNA:** **Rabbi Eliezer ben Ya’akov says:** In a field that is filled with trees, **one may draw water** via channels **from** one **tree to** another **tree** on the intermediate days of a Festival because trees are in dire need of water. **And** this is permitted **provided that** in doing so **he does not water the entire field.** With regard to **plants that were not watered prior to the Festival, one may not water them on** the intermediate days of **the Festival** because they do not need the water. **But the Rabbis permit** watering in **this** case, i.e., trees, **and that** case, i.e., plants.
+**MISHNA: Rabbi Eliezer ben Ya’akov says:** In a field that is filled with trees, **one may draw water** via channels **from** one **tree to** another **tree** on the intermediate days of a Festival because trees are in dire need of water. **And** this is permitted **provided that** in doing so **he does not water the entire field.** With regard to **plants that were not watered prior to the Festival, one may not water them on** the intermediate days of **the Festival** because they do not need the water. **But the Rabbis permit** watering in **this** case, i.e., trees, **and that** case, i.e., plants.
 
 
 ###### Moed Katan 6b:6
@@ -1970,7 +1970,7 @@ The Sages, therefore, **ordained that** the agents of the court **should uproot*
 **גְּמָ׳** אָמַר רַב יְהוּדָה: אִם הָיְתָה שָׂדֶה מְטוּנֶּנֶת — מוּתָּר. תַּנְיָא נָמֵי הָכִי: כְּשֶׁאָמְרוּ אָסוּר לְהַשְׁקוֹתָן בַּמּוֹעֵד, לֹא אָמְרוּ אֶלָּא בִּזְרָעִים שֶׁלֹּא שָׁתוּ מִלִּפְנֵי הַמּוֹעֵד, אֲבָל זְרָעִים שֶׁשָּׁתוּ לִפְנֵי הַמּוֹעֵד — מוּתָּר לְהַשְׁקוֹתָן בַּמּוֹעֵד.
 
 
-**GEMARA:** **Rav Yehuda said: If the field was moist [*metunenet*]** before the Festival but in the meantime it dried up, **it is permitted** to water the entire field even according to Rabbi Eliezer ben Ya’akov. **That** ruling **is also taught** in a *baraita*: **When they said** that **it is prohibited to water them on** the intermediate days of **a Festival, they said this only with regard to plants that were not watered** at all **before the Festival. However,** with regard to **plants that were** already **watered before the Festival** and had begun to grow, **it is permitted to water them on** the intermediate days of **the Festival** because failure to water them would lead to substantial financial loss.
+**GEMARA: Rav Yehuda said: If the field was moist [*metunenet*]** before the Festival but in the meantime it dried up, **it is permitted** to water the entire field even according to Rabbi Eliezer ben Ya’akov. **That** ruling **is also taught** in a *baraita*: **When they said** that **it is prohibited to water them on** the intermediate days of **a Festival, they said this only with regard to plants that were not watered** at all **before the Festival. However,** with regard to **plants that were** already **watered before the Festival** and had begun to grow, **it is permitted to water them on** the intermediate days of **the Festival** because failure to water them would lead to substantial financial loss.
 
 
 ###### Moed Katan 6b:7
@@ -2036,7 +2036,7 @@ The Gemara asks: **But isn’t it taught** in another *baraita*: **One may sprin
 **מַתְנִי׳** צָדִין אֶת הָאִישׁוּת וְאֶת הָעַכְבָּרִים מִשְּׂדֵה הָאִילָן וּמִשְּׂדֵה הַלָּבָן כְּדַרְכּוֹ בַּמּוֹעֵד וּבִשְׁבִיעִית. וַחֲכָמִים אוֹמְרִים: מִשְּׂדֵה הָאִילָן — כְּדַרְכּוֹ, וּמִשְּׂדֵה הַלָּבָן — שֶׁלֹּא כְּדַרְכּוֹ.
 
 
-**MISHNA:** **One may trap moles** [***ishut***] **and mice in an orchard and in a field of grain in his** usual **manner,** i.e., as he would trap them all year round, both **on** the intermediate days of **a Festival and during the Sabbatical Year. But the Rabbis say: In an orchard** he may trap them **in his** usual **manner, but in a field of grain,** where there is no danger of substantial financial loss, he may only trap them in a way that is **not his** usual **manner.**
+**MISHNA: One may trap moles** [***ishut***] **and mice in an orchard and in a field of grain in his** usual **manner,** i.e., as he would trap them all year round, both **on** the intermediate days of **a Festival and during the Sabbatical Year. But the Rabbis say: In an orchard** he may trap them **in his** usual **manner, but in a field of grain,** where there is no danger of substantial financial loss, he may only trap them in a way that is **not his** usual **manner.**
 
 
 ###### Moed Katan 6b:13
@@ -2226,7 +2226,7 @@ The Gemara clarifies: **Where** is the wall to which the mishna refers? **If we 
 **גְּמָ׳** תַּנְיָא, רַבִּי מֵאִיר אוֹמֵר: רוֹאִין אֶת הַנְּגָעִים לְהָקֵל, אֲבָל לֹא לְהַחְמִיר. רַבִּי יוֹסֵי אוֹמֵר: לֹא לְהָקֵל וְלֹא לְהַחְמִיר. שֶׁאִם אַתָּה נִזְקָק לוֹ לְהָקֵל — [אַתָּה] נִזְקָק לוֹ אַף לְהַחְמִיר.
 
 
-**GEMARA:** **It is taught** in a *baraita*: **Rabbi Meir says:** A priest **may examine** an individual showing **symptoms of leprosy on the intermediate days of a Festival** in order **to be lenient, but not** in order **to be stringent. Rabbi Yosei says:** The priest **may not** examine the symptoms **to be lenient or to be stringent.** The reasoning behind Rabbi Yosei’s opinion is **that if you attend to** the individual with the symptoms of leprosy **to be lenient, you must attend to him even to be stringent.** If the priest sees that the symptom is in fact leprosy, he must declare the affected person ritually impure rather than remain silent. Consequently, in order to avoid declaring that he has leprosy on the Festival, the priest should not examine him at all.
+**GEMARA: It is taught** in a *baraita*: **Rabbi Meir says:** A priest **may examine** an individual showing **symptoms of leprosy on the intermediate days of a Festival** in order **to be lenient, but not** in order **to be stringent. Rabbi Yosei says:** The priest **may not** examine the symptoms **to be lenient or to be stringent.** The reasoning behind Rabbi Yosei’s opinion is **that if you attend to** the individual with the symptoms of leprosy **to be lenient, you must attend to him even to be stringent.** If the priest sees that the symptom is in fact leprosy, he must declare the affected person ritually impure rather than remain silent. Consequently, in order to avoid declaring that he has leprosy on the Festival, the priest should not examine him at all.
 
 
 ###### Moed Katan 7a:14
@@ -2529,7 +2529,7 @@ If so, **from where** does Rava derive the *halakha* that a priest examines lepr
 **מַתְנִי׳** וְעוֹד אָמַר רַבִּי מֵאִיר: מְלַקֵּט אָדָם עַצְמוֹת אָבִיו וְאִמּוֹ, מִפְּנֵי שֶׁשִּׂמְחָה הִיא לוֹ.
 
 
-**MISHNA:** **Rabbi Meir also stated** another leniency concerning the *halakhot* of the intermediate days of a Festival: **A person may gather the bones of his father and mother** from their temporary graves on the intermediate days of a Festival. In ancient times, it was customary to first bury a corpse in a temporary grave. After the flesh had decomposed, the bones would be collected, placed in a coffin, and buried in a vault together with the bones of the deceased individual’s ancestors. This is permitted on the intermediate days of a Festival **because** the fact that one merited to bring the bones of his deceased parents to the graves of their ancestors **is** a source of **joy for him.**
+**MISHNA: Rabbi Meir also stated** another leniency concerning the *halakhot* of the intermediate days of a Festival: **A person may gather the bones of his father and mother** from their temporary graves on the intermediate days of a Festival. In ancient times, it was customary to first bury a corpse in a temporary grave. After the flesh had decomposed, the bones would be collected, placed in a coffin, and buried in a vault together with the bones of the deceased individual’s ancestors. This is permitted on the intermediate days of a Festival **because** the fact that one merited to bring the bones of his deceased parents to the graves of their ancestors **is** a source of **joy for him.**
 
 
 ###### Moed Katan 8a:13
@@ -2642,7 +2642,7 @@ It is **because the dead is not forgotten from the heart** and put out of mind *
 **מַתְנִי׳** אֵין חוֹפְרִין כּוּכִין וּקְבָרוֹת בַּמּוֹעֵד, אֲבָל מְחַנְּכִין אֶת הַכּוּכִין בַּמּוֹעֵד. וְעוֹשִׂין נִבְרֶכֶת בַּמּוֹעֵד, וְאָרוֹן עִם הַמֵּת בֶּחָצֵר. רַבִּי יְהוּדָה אוֹסֵר אֶלָּא אִם כֵּן יֵשׁ עִמּוֹ נְסָרִים.
 
 
-**MISHNA:** **One may not dig crypts or graves on** the intermediate days of **a Festival** in preparation for those who are still alive, **but one may adjust** previously dug **crypts on** the intermediate days of **a Festival** in order to receive a particular corpse. **And one may** also **construct** a laundry **pond on** the intermediate days of **a Festival** as it does not involve excessive effort. **And** one may also prepare **a coffin** if he is together **with the corpse in the** same **courtyard,** as in that case everyone knows that he is preparing the coffin for the deceased. **Rabbi Yehuda prohibits** making the coffin **unless** one **has** wooden **boards with him** that had already been cut before the Festival and that need only to be attached.
+**MISHNA: One may not dig crypts or graves on** the intermediate days of **a Festival** in preparation for those who are still alive, **but one may adjust** previously dug **crypts on** the intermediate days of **a Festival** in order to receive a particular corpse. **And one may** also **construct** a laundry **pond on** the intermediate days of **a Festival** as it does not involve excessive effort. **And** one may also prepare **a coffin** if he is together **with the corpse in the** same **courtyard,** as in that case everyone knows that he is preparing the coffin for the deceased. **Rabbi Yehuda prohibits** making the coffin **unless** one **has** wooden **boards with him** that had already been cut before the Festival and that need only to be attached.
 
 
 ###### Moed Katan 8b:3
@@ -2697,7 +2697,7 @@ It was taught in the mishna: **And** one may also prepare **a coffin** on the in
 **מַתְנִי׳** אֵין נוֹשְׂאִין נָשִׁים בַּמּוֹעֵד, לֹא בְּתוּלוֹת וְלֹא אַלְמָנוֹת, וְלֹא מְיַיבְּמִין — מִפְּנֵי שֶׁשִּׂמְחָה הִיא לוֹ. אֲבָל מַחְזִיר הוּא אֶת גְּרוּשָׁתוֹ.
 
 
-**MISHNA:** **One may not marry a woman on** the intermediate days of **a Festival, not virgins and not widows, and one may not perform levirate marriage** with his sister-in-law, if his brother died childless, **because it is** a **joyous** occasion **for him. However, one may remarry his divorced wife** on the intermediate days of a Festival, as this is not as great a joy for him.
+**MISHNA: One may not marry a woman on** the intermediate days of **a Festival, not virgins and not widows, and one may not perform levirate marriage** with his sister-in-law, if his brother died childless, **because it is** a **joyous** occasion **for him. However, one may remarry his divorced wife** on the intermediate days of a Festival, as this is not as great a joy for him.
 
 
 ###### Moed Katan 8b:8
@@ -3377,7 +3377,7 @@ The Gemara answers: **Yes,** indeed, according to this opinion, it is prohibited
 **מַתְנִי׳** מַעֲמִידִין תַּנּוּר וְכִירַיִם וְרֵיחַיִם בַּמּוֹעֵד. רַבִּי יְהוּדָה אוֹמֵר: אֵין מְכַבְּשִׁין אֶת הָרֵיחַיִם בַּתְּחִילָּה.
 
 
-**MISHNA:** **One may set up an oven, a stove, and a mill on** the intermediate days of **a Festival. Rabbi Yehuda says: One may not chisel millstones for the first time** on the intermediate days of a Festival.
+**MISHNA: One may set up an oven, a stove, and a mill on** the intermediate days of **a Festival. Rabbi Yehuda says: One may not chisel millstones for the first time** on the intermediate days of a Festival.
 
 
 ###### Moed Katan 10a:12
@@ -3636,7 +3636,7 @@ It was further related that **Rav Yehuda permitted Ami the oven maker to constru
 **מַתְנִי׳** עוֹשִׂין מַעֲקֶה לַגַּג וְלַמִּרְפֶּסֶת מַעֲשֵׂה הֶדְיוֹט, אֲבָל לֹא מַעֲשֵׂה אוּמָּן. שָׁפִין אֶת הַסְּדָקִין וּמַעֲגִילִין אוֹתָן בַּמַּעֲגִילָה, בַּיָּד וּבָרֶגֶל אֲבָל לֹא בְּמַחְלָצַיִם.
 
 
-**MISHNA:** **One may construct a railing for a roof or a balcony** if it is done in a nonprofessional manner, as **the work of a layman, but not** if it is done skillfully, as **the work of a craftsman. One may plaster the cracks** in an oven **and roll over them with a roller,** a wooden tool used to smooth out clay, **with a hand or a foot, but not with a presser,** a tool that is specially designed for this task.
+**MISHNA: One may construct a railing for a roof or a balcony** if it is done in a nonprofessional manner, as **the work of a layman, but not** if it is done skillfully, as **the work of a craftsman. One may plaster the cracks** in an oven **and roll over them with a roller,** a wooden tool used to smooth out clay, **with a hand or a foot, but not with a presser,** a tool that is specially designed for this task.
 
 
 ###### Moed Katan 11a:5
@@ -4101,7 +4101,7 @@ The *baraita* continues: **And one may not assist** gentile shepherds in pasturi
 **מַתְנִי׳** וְכֵן מִי שֶׁהָיָה יֵינוֹ בְּתוֹךְ הַבּוֹר וְאֵירְעוֹ אֵבֶל אוֹ אוֹנֶס אוֹ שֶׁהִטְעוּהוּ — זוֹלֵף וְגוֹמֵר וְגָף כְּדַרְכּוֹ, דִּבְרֵי רַבִּי יוֹסֵי. רַבִּי יְהוּדָה אוֹמֵר: עוֹשֶׂה לוֹ לִימּוּדִים בִּשְׁבִיל שֶׁלֹּא יַחְמִיץ.
 
 
-**MISHNA:** **And similarly,** with regard to **one whose wine was** already **in the** collection **pit** beside the wine press and needed to be removed lest it sour, **and mourning** for some close relative **or** some other **unavoidable accident befell him, or** his workers **misled him,** promising to come but failing to do so, during the intermediate days of the Festival **he may draw off** the wine **and complete** the process, **and** then **plug** each barrel of wine **in its** usual **manner;** this is **the statement of Rabbi Yosei. Rabbi Yehuda says: He should construct a wooden panel** to cover the collection pit **so that** the wine **will not sour.**
+**MISHNA: And similarly,** with regard to **one whose wine was** already **in the** collection **pit** beside the wine press and needed to be removed lest it sour, **and mourning** for some close relative **or** some other **unavoidable accident befell him, or** his workers **misled him,** promising to come but failing to do so, during the intermediate days of the Festival **he may draw off** the wine **and complete** the process, **and** then **plug** each barrel of wine **in its** usual **manner;** this is **the statement of Rabbi Yosei. Rabbi Yehuda says: He should construct a wooden panel** to cover the collection pit **so that** the wine **will not sour.**
 
 
 ###### Moed Katan 12a:13
@@ -4379,7 +4379,7 @@ It was further mentioned that **Rabbi Yannai had an orchard whose time** for har
 **מַתְנִי׳** מַכְנִיס אָדָם פֵּירוֹתָיו מִפְּנֵי הַגַּנָּבִים, וְשׁוֹלֶה פִּשְׁתָּנוֹ מִן הַמִּשְׁרָה בִּשְׁבִיל שֶׁלֹּא תֹּאבַד, וּבִלְבַד שֶׁלֹּא יְכַוֵּין אֶת מְלַאכְתּוֹ בַּמּוֹעֵד. וְכוּלָּן אִם כִּוְּונוּ מְלַאכְתָּן בַּמּוֹעֵד — יֹאבֵדוּ.
 
 
-**MISHNA:** **A person may bring his fruit in** from the field on the intermediate days of the Festival **because** he is concerned **about thieves, and he may draw his flax out of the soaking pool so that it is not ruined** from soaking too long in the water, **provided that he does not plan** from the outset to perform **his work on** the intermediate days of **the Festival. And** with regard to **all** of these cases, **if one planned** from the outset to perform **his labor on** the intermediate days of **the Festival,** the fruit of that labor **must be lost** and no benefit may be derived from it.
+**MISHNA: A person may bring his fruit in** from the field on the intermediate days of the Festival **because** he is concerned **about thieves, and he may draw his flax out of the soaking pool so that it is not ruined** from soaking too long in the water, **provided that he does not plan** from the outset to perform **his work on** the intermediate days of **the Festival. And** with regard to **all** of these cases, **if one planned** from the outset to perform **his labor on** the intermediate days of **the Festival,** the fruit of that labor **must be lost** and no benefit may be derived from it.
 
 
 ###### Moed Katan 12b:19
@@ -4503,7 +4503,7 @@ Rabbi Zeira **said to** Rabbi Yirmeya: **You** already **learned** the answer to
 **מַתְנִי׳** אֵין לוֹקְחִין בָּתִּים עֲבָדִים וּבְהֵמָה אֶלָּא לְצוֹרֶךְ הַמּוֹעֵד, אוֹ לְצוֹרֶךְ הַמּוֹכֵר שֶׁאֵין לוֹ מַה יֹּאכַל.
 
 
-**MISHNA:** **One may not purchase houses, slaves, and cattle** on the intermediate days of a Festival **unless** it is **for the sake of the Festival, or** to provide **for the needs of the seller who does not have anything to eat.**
+**MISHNA: One may not purchase houses, slaves, and cattle** on the intermediate days of a Festival **unless** it is **for the sake of the Festival, or** to provide **for the needs of the seller who does not have anything to eat.**
 
 
 ###### Moed Katan 13a:7
@@ -4514,7 +4514,7 @@ Rabbi Zeira **said to** Rabbi Yirmeya: **You** already **learned** the answer to
 **גְּמָ׳** בְּעָא מִינֵּיהּ רָבָא מֵרַב נַחְמָן: שְׂכַר פְּעוּלָּה שֶׁאֵין לוֹ מַה יֹּאכַל, מַהוּ? אֲמַר לֵיהּ, תְּנֵינָא: אוֹ לְצוֹרֶךְ הַמּוֹכֵר שֶׁאֵין לוֹ מַה יֹּאכַל. לְאֵתוֹיֵי מַאי? לָאו לְאֵתוֹיֵי שְׂכַר פְּעוּלָּה! אֲמַר לֵיהּ: לָא, פָּרוֹשֵׁי קָא מְפָרֵשׁ.
 
 
-**GEMARA:** **Rava asked Rav Naḥman: What is** the *halakha* with regard to **wages** for a worker **who does not have anything to eat?** Is it permitted to provide a poor worker with work on the intermediate days of the Festival? Rav Naḥman **said to him: We learned** this in the mishna: **Or** to provide **for the needs of the seller, if he has nothing to eat. What is added by** mentioning the condition that he has nothing to eat? Does it not **add** the case of **wages** and not only the case of one selling items he owns? Rava **said to him: No,** it **is** merely **explaining** what is meant by the needs of the seller.
+**GEMARA: Rava asked Rav Naḥman: What is** the *halakha* with regard to **wages** for a worker **who does not have anything to eat?** Is it permitted to provide a poor worker with work on the intermediate days of the Festival? Rav Naḥman **said to him: We learned** this in the mishna: **Or** to provide **for the needs of the seller, if he has nothing to eat. What is added by** mentioning the condition that he has nothing to eat? Does it not **add** the case of **wages** and not only the case of one selling items he owns? Rava **said to him: No,** it **is** merely **explaining** what is meant by the needs of the seller.
 
 
 ###### Moed Katan 13a:8
@@ -4591,7 +4591,7 @@ Rabbi Zeira **said to** Rabbi Yirmeya: **You** already **learned** the answer to
 **מַתְנִי׳** אֵין מְפַנִּין מִבַּיִת לְבַיִת, אֲבָל מְפַנֶּה הוּא לַחֲצֵרוֹ. אֵין מְבִיאִין כֵּלִים מִבֵּית הָאוּמָּן, אִם חוֹשֵׁשׁ לָהֶם — מְפַנָּן לְחָצֵר אַחֶרֶת.
 
 
-**MISHNA:** **One may not move** his possessions **from house to house** during the intermediate days of a Festival, **but he may move** them **to his courtyard** if that is necessary. **One may not bring** home **utensils from the house of a craftsman** after he has completed his work, but **if one is concerned about them** that if he leaves them in the craftsman’s house they are likely to be stolen, **he may move them to another courtyard.**
+**MISHNA: One may not move** his possessions **from house to house** during the intermediate days of a Festival, **but he may move** them **to his courtyard** if that is necessary. **One may not bring** home **utensils from the house of a craftsman** after he has completed his work, but **if one is concerned about them** that if he leaves them in the craftsman’s house they are likely to be stolen, **he may move them to another courtyard.**
 
 
 ###### Moed Katan 13a:15
@@ -4671,7 +4671,7 @@ The Gemara comments: **You have** adequately **explained** the contradiction bet
 **גְּמָ׳** פְּלִיגִי בַּהּ רַבִּי חִיָּיא בַּר אַבָּא וְרַבִּי אַסִּי, וְתַרְוַיְיהוּ מִשְּׁמֵיהּ דְּחִזְקִיָּה וְרַבִּי יוֹחָנָן. חַד אָמַר: ״מְחַפִּין״ אַקְלוֹשֵׁי, ״מְעַבִּין״ אַסְמוֹכֵי. וְחַד אָמַר: ״מְחַפִּין״ בֵּין אַקְלוֹשֵׁי בֵּין אַסְמוֹכֵי, ״מְעַבִּין״ — עוֹשֶׂה אוֹתוֹ כְּמִין כְּרִי. תַּנְיָא נָמֵי הָכִי: ״מְעַבִּין״ עוֹשֶׂה אוֹתוֹ כְּמִין כְּרִי, דִּבְרֵי רַבִּי יְהוּדָה.
 
 
-**GEMARA:** **Rabbi Ḥiyya bar Abba and Rabbi Asi disagree about** the following issue, **and both of them** assert their opinions **in the name of Ḥizkiyya and Rabbi Yoḥanan. One said: Cover** the figs means to **lightly** cover them with straw, and **condense** means to spread straw over them **densely. And** the other **one said: Cover** means to spread straw over them **whether lightly or densely,** and **condense** means to amass the figs into a pile, **making it as if** it were **a pile** of grain. **This is also taught** in a *baraita*: **One may condense,** i.e., amass the figs into a pile, **making it as if** it were **a pile** of grain. This is **the statement of Rabbi Yehuda.**
+**GEMARA: Rabbi Ḥiyya bar Abba and Rabbi Asi disagree about** the following issue, **and both of them** assert their opinions **in the name of Ḥizkiyya and Rabbi Yoḥanan. One said: Cover** the figs means to **lightly** cover them with straw, and **condense** means to spread straw over them **densely. And** the other **one said: Cover** means to spread straw over them **whether lightly or densely,** and **condense** means to amass the figs into a pile, **making it as if** it were **a pile** of grain. **This is also taught** in a *baraita*: **One may condense,** i.e., amass the figs into a pile, **making it as if** it were **a pile** of grain. This is **the statement of Rabbi Yehuda.**
 
 
 ###### Moed Katan 13b:5
@@ -4789,7 +4789,7 @@ The Gemara answers: This is **not difficult: This** *baraita* that prohibits sel
 **וְאֵלּוּ מְגַלְּחִין** בַּמּוֹעֵד: הַבָּא מִמְּדִינַת הַיָּם וּמִבֵּית הַשִּׁבְיָה, וְהַיּוֹצֵא מִבֵּית הָאֲסוּרִין, וְהַמְנוּדֶּה שֶׁהִתִּירוּ לוֹ חֲכָמִים, וְכֵן מִי שֶׁנִּשְׁאַל לְחָכָם וְהוּתַּר, וְהַנָּזִיר וְהַמְּצוֹרָע מִטּוּמְאָתוֹ לְטׇהֳרָתוֹ.
 
 
-**MISHNA:** **And these may shave** and cut their hair **on** the intermediate days of **a Festival: One who comes from a country overseas; and** one who is released **from a house of captivity; and one who comes out of prison** on the intermediate days of a Festival; **and one who had been ostracized** and therefore prohibited from cutting his hair, **and the Sages released him** from his decree of ostracism on the intermediate days of the Festival; **and similarly, one who** had vowed not to cut his hair and then **requested of a Sage** to dissolve his vow **and was released** from it on the intermediate days of the Festival; **and the nazirite** whose term of naziriteship ended on the intermediate days of a Festival; **and the leper** who needs to purify himself on the intermediate days and must shave his entire body in order to leave **his** state of ritual **impurity** and regain **his** ritual **purity.** Since these people were not able to cut their hair on the eve of the Festival, they are permitted to do so on the intermediate days of the Festival.
+**MISHNA: And these may shave** and cut their hair **on** the intermediate days of **a Festival: One who comes from a country overseas; and** one who is released **from a house of captivity; and one who comes out of prison** on the intermediate days of a Festival; **and one who had been ostracized** and therefore prohibited from cutting his hair, **and the Sages released him** from his decree of ostracism on the intermediate days of the Festival; **and similarly, one who** had vowed not to cut his hair and then **requested of a Sage** to dissolve his vow **and was released** from it on the intermediate days of the Festival; **and the nazirite** whose term of naziriteship ended on the intermediate days of a Festival; **and the leper** who needs to purify himself on the intermediate days and must shave his entire body in order to leave **his** state of ritual **impurity** and regain **his** ritual **purity.** Since these people were not able to cut their hair on the eve of the Festival, they are permitted to do so on the intermediate days of the Festival.
 
 
 ###### Moed Katan 13b:16
@@ -7019,7 +7019,7 @@ The Gemara answers: **A woman is not usually** found **in the study hall,** and 
 **מַתְנִי׳** וְאֵלּוּ כּוֹתְבִין בַּמּוֹעֵד: קִדּוּשֵׁי נָשִׁים וְגִיטִּין וְשׁוֹבָרִין. דְּיָיתֵיקֵי, מַתָּנָה וּפְרוֹזְבּוּלִין. אִיגְּרוֹת שׁוּם וְאִיגְּרוֹת מָזוֹן.
 
 
-**MISHNA:** **And these** are the documents that **may be written on** the intermediate days of **a Festival:** Documents of **betrothal of wives,** through which bridegrooms betroth their brides; **bills of divorce; receipts** for the repayment of debts; **wills [*deyateiki*];** deeds of **gift; *perozbolin*,** documents through which lenders authorize the courts to collect their loans on their behalf, thereby preventing the Sabbatical year from canceling their debts; **letters of valuation,** which were drawn up by the court when they valuated property and transferred it to the lender; and **letters of sustenance,** which were drawn up when one accepted upon himself to maintain another, e.g., his step-daughter.
+**MISHNA: And these** are the documents that **may be written on** the intermediate days of **a Festival:** Documents of **betrothal of wives,** through which bridegrooms betroth their brides; **bills of divorce; receipts** for the repayment of debts; **wills [*deyateiki*];** deeds of **gift; *perozbolin*,** documents through which lenders authorize the courts to collect their loans on their behalf, thereby preventing the Sabbatical year from canceling their debts; **letters of valuation,** which were drawn up by the court when they valuated property and transferred it to the lender; and **letters of sustenance,** which were drawn up when one accepted upon himself to maintain another, e.g., his step-daughter.
 
 
 ###### Moed Katan 18b:5
@@ -7041,7 +7041,7 @@ The list continues: **Documents of the ritual through which the brother-in-law f
 **גְּמָ׳** אָמַר שְׁמוּאֵל: מוּתָּר לְאָרֵס אִשָּׁה בְּחוּלּוֹ שֶׁל מוֹעֵד, שֶׁמָּא יִקְדְּמֶנּוּ אַחֵר. לֵימָא מְסַיַּיע לֵיהּ: וְאֵלּוּ כּוֹתְבִין בַּמּוֹעֵד — קִדּוּשֵׁי נָשִׁים,
 
 
-**GEMARA:** **Shmuel said: It is permitted to betroth** a woman **on the intermediate days of a Festival, lest another** come and betroth her **first.** The Gemara asks: **Let us say that** the mishna **supports** Shmuel, who said: **And these** are the documents that **may be drawn up on the** intermediate days of **a Festival: Documents of betrothal.**
+**GEMARA: Shmuel said: It is permitted to betroth** a woman **on the intermediate days of a Festival, lest another** come and betroth her **first.** The Gemara asks: **Let us say that** the mishna **supports** Shmuel, who said: **And these** are the documents that **may be drawn up on the** intermediate days of **a Festival: Documents of betrothal.**
 
 
 ###### Moed Katan 18b:7
@@ -7228,7 +7228,7 @@ The Gemara comments: **This applies only** if the rumor **did not stop in betwee
 **מַתְנִי׳** אֵין כּוֹתְבִין שְׁטָרֵי חוֹב בַּמּוֹעֵד. וְאִם אֵינוֹ מַאֲמִינוֹ, אוֹ שֶׁאֵין לוֹ מַה יֹּאכַל — הֲרֵי זֶה יִכְתּוֹב.
 
 
-**MISHNA:** **One may not write bills of debt on** the intermediate days of **a Festival. But if** the lender **does not trust** the borrower, and he is concerned that the borrower will later deny the loan, **or** if the scribe **has nothing to eat,** then **he may write** a bill of debt during the Festival week.
+**MISHNA: One may not write bills of debt on** the intermediate days of **a Festival. But if** the lender **does not trust** the borrower, and he is concerned that the borrower will later deny the loan, **or** if the scribe **has nothing to eat,** then **he may write** a bill of debt during the Festival week.
 
 
 ###### Moed Katan 18b:24
@@ -7264,7 +7264,7 @@ The Gemara comments: **This applies only** if the rumor **did not stop in betwee
 **גְּמָ׳** תָּנוּ רַבָּנַן: כּוֹתֵב אָדָם תְּפִילִּין וּמְזוּזוֹת לְעַצְמוֹ, וְטוֹוֶה עַל יְרֵיכוֹ תְּכֵלֶת לְצִיצִיתוֹ, וְלַאֲחֵרִים בְּטוֹבָה, דִּבְרֵי רַבִּי מֵאִיר. רַבִּי יְהוּדָה אוֹמֵר: מַעֲרִים, וּמוֹכֵר אֶת שֶׁלּוֹ, וְחוֹזֵר וְכוֹתֵב לְעַצְמוֹ. רַבִּי יוֹסֵי אוֹמֵר: כּוֹתֵב וּמוֹכֵר כְּדַרְכּוֹ כְּדֵי פַרְנָסָתוֹ.
 
 
-**GEMARA:** **The Sages taught** the following *baraita*: **A person may write phylacteries and *mezuzot* for himself and spin sky-blue** wool **for his fringes on his thigh. And for others** he may do these things **as a favor,** but not for payment. This is **the statement of Rabbi Meir. Rabbi Yehuda says:** If he initially made them for himself, **he may employ artifice, sell his own and** then **go back and write** new ones **for himself. Rabbi Yosei says: He may write and sell** them **in his** usual **manner,** in the amount that is **enough** to provide **for his livelihood.**
+**GEMARA: The Sages taught** the following *baraita*: **A person may write phylacteries and *mezuzot* for himself and spin sky-blue** wool **for his fringes on his thigh. And for others** he may do these things **as a favor,** but not for payment. This is **the statement of Rabbi Meir. Rabbi Yehuda says:** If he initially made them for himself, **he may employ artifice, sell his own and** then **go back and write** new ones **for himself. Rabbi Yosei says: He may write and sell** them **in his** usual **manner,** in the amount that is **enough** to provide **for his livelihood.**
 
 
 ###### Moed Katan 19a:3
@@ -7308,7 +7308,7 @@ The Gemara comments: **This applies only** if the rumor **did not stop in betwee
 **מַתְנִי׳** הַקּוֹבֵר אֶת מֵתוֹ שְׁלֹשָׁה יָמִים קוֹדֶם לָרֶגֶל — בָּטְלָה הֵימֶנּוּ גְּזֵרַת שִׁבְעָה. שְׁמוֹנָה — בָּטְלוּ הֵימֶנּוּ גְּזֵרַת שְׁלֹשִׁים.
 
 
-**MISHNA:** **One who buries his deceased** relative **three days before a pilgrimage Festival** has **the decree of** the **seven-**day period of mourning, i.e., the *halakhot* and prohibitions associated with that period, **nullified for him** by the Festival. He is not required to complete this seven-day mourning period after the Festival. If one buries his deceased relative **eight** days before a pilgrimage Festival, then **the decree of thirty** days **is nullified for him.** The restrictions that ordinarily apply during this thirty-day mourning period no longer apply after the Festival.
+**MISHNA: One who buries his deceased** relative **three days before a pilgrimage Festival** has **the decree of** the **seven-**day period of mourning, i.e., the *halakhot* and prohibitions associated with that period, **nullified for him** by the Festival. He is not required to complete this seven-day mourning period after the Festival. If one buries his deceased relative **eight** days before a pilgrimage Festival, then **the decree of thirty** days **is nullified for him.** The restrictions that ordinarily apply during this thirty-day mourning period no longer apply after the Festival.
 
 
 ###### Moed Katan 19a:7
@@ -10070,7 +10070,7 @@ The Gemara answers: **This is not difficult. This** *baraita*, which states that
 תָּנוּ רַבָּנַן: תְּחִילַּת קְרִיעָה — טֶפַח, וְתוֹסֶפֶת — שָׁלֹשׁ אֶצְבָּעוֹת, דִּבְרֵי רַבִּי מֵאִיר. רַבִּי יְהוּדָה אוֹמֵר: תְּחִילַּת קְרִיעָה — שָׁלֹשׁ אֶצְבָּעוֹת, וְתוֹסֶפֶת — כׇּל שֶׁהוּ.
 
 
-**The Sages taught** a *baraita*: **The initial rending is a handbreadth** in length,**and** the **extension,** if one is obligated to rend his garment for other deceased relatives and he wishes to use the same rent for this purpose, **is three fingerbreadths;** this is **the statement of Rabbi Meir. Rabbi Yehuda says:** The **initial rending is three fingerbreadths** in length, **and** its **extension is any amount,** with no minimum measure.
+**The Sages taught** a *baraita*: **The initial rending is a handbreadth** in length, **and** the **extension,** if one is obligated to rend his garment for other deceased relatives and he wishes to use the same rent for this purpose, **is three fingerbreadths;** this is **the statement of Rabbi Meir. Rabbi Yehuda says:** The **initial rending is three fingerbreadths** in length, **and** its **extension is any amount,** with no minimum measure.
 
 
 ###### Moed Katan 26b:5
@@ -10524,7 +10524,7 @@ The Gemara explains: **It is not difficult. Here,** the *baraita* is referring *
 **מַתְנִי׳** אֵין מוֹלִיכִין לְבֵית הָאֵבֶל, לֹא בְּטַבְלָא, וְלֹא בְּאִסְקוּטְלָא, וְלֹא בְּקָנוֹן, אֶלָּא בְּסַלִּים. וְאֵין אוֹמְרִים בִּרְכַּת אֲבֵלִים בַּמּוֹעֵד, אֲבָל עוֹמְדִין בְּשׁוּרָה וּמְנַחֲמִין, וּפוֹטְרִין אֶת הָרַבִּים.
 
 
-**MISHNA:** **One does not bring** the first meal after the burial **to the house of mourning on a small tray [*tavla*], in a bowl [*iskutla*], or in a narrow-mouthed basket [*kanon*], but rather in** ordinary **baskets. And the mourners’ blessing is not recited on** the intermediate days of **a Festival, but** the consolers may **stand in a row** when the mourners leave the cemetery **and console** them. **And** the mourners **dismiss the many** consolers, by telling them that they may return home after they have fulfilled the mitzva of consoling the mourners.
+**MISHNA: One does not bring** the first meal after the burial **to the house of mourning on a small tray [*tavla*], in a bowl [*iskutla*], or in a narrow-mouthed basket [*kanon*], but rather in** ordinary **baskets. And the mourners’ blessing is not recited on** the intermediate days of **a Festival, but** the consolers may **stand in a row** when the mourners leave the cemetery **and console** them. **And** the mourners **dismiss the many** consolers, by telling them that they may return home after they have fulfilled the mitzva of consoling the mourners.
 
 
 ###### Moed Katan 27a:21
@@ -10546,7 +10546,7 @@ The Gemara explains: **It is not difficult. Here,** the *baraita* is referring *
 **גְּמָ׳** תָּנוּ רַבָּנַן: בָּרִאשׁוֹנָה הָיוּ מוֹלִיכִין בְּבֵית הָאֵבֶל, עֲשִׁירִים — בִּקְלָתוֹת שֶׁל כֶּסֶף וְשֶׁל זָהָב, וַעֲנִיִּים — בְּסַלֵּי נְצָרִים שֶׁל עֲרָבָה קְלוּפָה, וְהָיוּ עֲנִיִּים מִתְבַּיְּישִׁים. הִתְקִינוּ שֶׁיְּהוּ הַכֹּל מְבִיאִין בְּסַלֵּי נְצָרִים שֶׁל עֲרָבָה קְלוּפָה, מִפְּנֵי כְּבוֹדָן שֶׁל עֲנִיִּים.
 
 
-**GEMARA:** **The Sages taught** the following *baraita*: **At first,** the meal after the burial **would be brought to the house of the mourner** in various ways. **The wealthy** would bring the meal **in baskets of silver and gold, and the poor** would bring it in **baskets of peeled willow branches. And the poor were embarrassed,** as everyone would see that they were poor. The Sages **instituted that everyone should bring** the meal **in baskets of peeled willow branches, due to the honor of the poor.**
+**GEMARA: The Sages taught** the following *baraita*: **At first,** the meal after the burial **would be brought to the house of the mourner** in various ways. **The wealthy** would bring the meal **in baskets of silver and gold, and the poor** would bring it in **baskets of peeled willow branches. And the poor were embarrassed,** as everyone would see that they were poor. The Sages **instituted that everyone should bring** the meal **in baskets of peeled willow branches, due to the honor of the poor.**
 
 
 ###### Moed Katan 27a:23
@@ -11072,7 +11072,7 @@ The Angel of Death **could not come near Rabbi Ḥiyya,** owing to his righteous
 **מַתְנִי׳** נָשִׁים בַּמּוֹעֵד מְעַנּוֹת, אֲבָל לֹא מְטַפְּחוֹת. רַבִּי יִשְׁמָעֵאל אוֹמֵר: הַסְּמוּכוֹת לַמִּטָּה מְטַפְּחוֹת.
 
 
-**MISHNA:** **On** the intermediate days of **a Festival women may wail** in grief over the deceased, **but they may not clap [*metapeḥot*]** their hands in mourning. **Rabbi Yishmael says: Those who are close to the bier may clap.**
+**MISHNA: On** the intermediate days of **a Festival women may wail** in grief over the deceased, **but they may not clap [*metapeḥot*]** their hands in mourning. **Rabbi Yishmael says: Those who are close to the bier may clap.**
 
 
 ###### Moed Katan 28b:2
@@ -11116,7 +11116,7 @@ In order to conclude on a positive note, the mishna says: **But with regard to t
 **גְּמָ׳** מַאי אֲמַרַן? אָמַר רַב: ״וַיי לְאָזְלָא, וַיי לַחֲבִילָא״.
 
 
-**GEMARA:** **What do** the women who wail over the dead **say? Rav said:** They say: **Woe over him who is** now **departing; woe over** him who is now returning **the pledge,** i.e., his soul, which had been deposited in his hands all the years of his life.
+**GEMARA: What do** the women who wail over the dead **say? Rav said:** They say: **Woe over him who is** now **departing; woe over** him who is now returning **the pledge,** i.e., his soul, which had been deposited in his hands all the years of his life.
 
 
 ###### Moed Katan 28b:6

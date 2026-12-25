@@ -2040,7 +2040,7 @@ When R. Hamnuna the Ancient used to come out fromthe river on a Friday afternoon
 כַּד נָהִיר יְמָמָא בְּיוֹמָא דְּשַׁבַּתָּא, סְלִיקוּ דְּחֶדְוָה סָלִיק (בראשית ח' ע"א) בְּכֻלְּהוּ עָלְמִין, בְּנַיְיחָא בְּחֶדְוָה. כְּדֵין (תהילים י״ט:ב׳) הַשָּׁמַיִם מְסַפְּרִים כְּבוֹד אֵל וּמַעֲשֵׂי יָדָיו מַגִּיד הָרָקִיעַ. מַאן שָׁמַיִם. אִלֵּין שָׁמַיִם, דִּשְׁמָא עִלָּאָה אִתְחָזֵי בְּהוּ, דִּשְׁמָא קַדִּישָׁא אִתְרְשִׁים בְּהוּ.
 
 
-And when the Sabbath day itself lightens, a spirit of tranquil joy ascends through all worlds. This is the significance of the Psalm (recited on Sabbath morning): *‘“The heavens tell the glory of God; and the firmament proclaims his handiwork.*” ‘What is meant by “Heaven”? That heaven in which the Supernal Name is made visible (*shama-yim-* heaven; shem-Name).
+And when the Sabbath day itself lightens, a spirit of tranquil joy ascends through all worlds. This is the significance of the Psalm (recited on Sabbath morning): *‘“The heavens tell the glory of God; and the firmament proclaims his handiwork.* ” ‘What is meant by “Heaven”? That heaven in which the Supernal Name is made visible (*shama-yim-* heaven; shem-Name).
 
 
 ###### Zohar, Terumah 16:2
@@ -6810,7 +6810,7 @@ R. Hiya and R. Jose were walking together. Said R. Jose: ‘Let us now think on 
 אֶלָּא כֻּלְּהוּ לִדְּרָשָׁא קָאֲתוּ, שְׁמַע יִשְׂרָאֵל דְּיִחוּדָא וַדַּאי הַאי לִדְּרָשָׁא קָא אַתְיָא, וְהָכָא רָמִיז וְאִתְחַזֵּי יִחוּדָא דְּחָכְמְתָא עִלָּאָה. שְׁמַע, ע' מֵאַתְוָון רַבְרְבָן אִיהִי, אֲמַאי. אֶלָּא רֶמֶז קָא רָמִיז בִּכְלָלָא חֲדָא, לְאַכְלְלָא עֵילָּא וְתַתָּא כַּחֲדָא בְּיִחוּדָא חֲדָא, (רט"ז ע"א) שְׁמַע: שֵׁם ע'. הָכָא אִתְכְּלִיל הַאי שֵׁם בְּאִינּוּן ע' (ק"ח ע"א) שְׁמָהָן עִלָּאִין, לְאַכְלְלָא לוֹן, דְּהָא שֵׁם אִתְבָּרְכָא מִנַּיְיהוּ, וְאִתְכְּלִיל בְּהוּ. וְאִצְטְרִיךְ לְאַכְלְלָא לוֹן כַּחֲדָא בְּיִחוּדָא חַד, וּלְשַׁוָּאָה רְעוּתֵיהּ בְּהוּ.
 
 
-The truth is that in all three passages it is meant to teach a special lesson. This is obvious in the case of the first, where the word “hear” indicates the unity in the supernal Wisdom of what is above and what is below. The word *Shema*‘ consists of *shem* (name) and ‘am (seventy), indicating the combination of this Name and the other seventy from whence it derives blessing. At the recitation of the *Shema’,*therefore, one must concentrate attention on this union of all the Divine names.
+The truth is that in all three passages it is meant to teach a special lesson. This is obvious in the case of the first, where the word “hear” indicates the unity in the supernal Wisdom of what is above and what is below. The word *Shema*‘ consists of *shem* (name) and ‘am (seventy), indicating the combination of this Name and the other seventy from whence it derives blessing. At the recitation of the *Shema’,* therefore, one must concentrate attention on this union of all the Divine names.
 
 
 ###### Zohar, Terumah 59:3
@@ -7614,7 +7614,7 @@ Therefore, concerning the Tabernacle it says: “And thou shalt make the Taberna
 וְתָּא חֲזֵי בַּמִשְׁכָּן מָה כְּתִיב, (שמות כ״ו:א׳) וְאֶת הַמִּשְׁכָּן תַּעֲשֶׂה עֶשֶׂר יְרִיעוֹת, עֶשֶׂר: בְּגִין דְּתִקּוּנָא דְּמַשְׁכְּנָא, (נ"א דשכינתא) בַּעֲשָׂרָה אִיהוּ, לְמֶהֱוֵי כְּדְקָא יֵאוֹת. עֶשֶׂר, מַאי טַעְמָא עֶשֶׂר, וְלָא עֲשָׂרָה. אֶלָּא עֶשֶׂר, בְּכָל אֲתָר אִיהוּ בְּלָא שְׁכִינְתָּא, דְּלָאו אִיהִי בְּחוּשְׁבָּנָא כְּגַוְונָא דָּא (מלכים א ז׳:כ״ה) עוֹמֵד עַל שְׁנֵי עָשָׂר בָּקָר, שְׁכִינְתָּא לָאו אִיהִי בְּחוּשְׁבָּנָא, דְּהָא אִיהִי קַיְּימָא לְעֵילָּא, דִּכְתִּיב, (מלכים א ז׳:כ״ה) וְהַיָּם עֲלֵיהֶם מִלְמָעְלָה. וּבְאִלֵּין דּוּכְתֵּי דִּרְמִיזֵי לְרָזָא דִּלְעֵילָּא דְּחָסֵר מִנְּהוֹן, (ס"א ה') הָא שְׁכִינְתָּא יַתִּיר עַל הַהוּא חוּשְׁבָּנָא, דְּלָאו אִיהִי בְּחוּשְׁבָּנָא.
 
 
-The shortened form of “ten” (‘*eser*) is used here in order to show that the Shekinah herself is not included in the ten, since she broods above the congregation. So it is in all places where a shortened form is used for “ten”, as, for instance, “It stood upon twelve (*shne ‘asar)*oxen” (I Kings 12, 25), where the Shekinah was not included in the number, for it says: “and the sea (i.e. the Shekinah) was set above them” (*Ibid.*).
+The shortened form of “ten” (‘*eser*) is used here in order to show that the Shekinah herself is not included in the ten, since she broods above the congregation. So it is in all places where a shortened form is used for “ten”, as, for instance, “It stood upon twelve (*shne ‘asar)* oxen” (I Kings 12, 25), where the Shekinah was not included in the number, for it says: “and the sea (i.e. the Shekinah) was set above them” (*Ibid.*).
 
 
 ###### Zohar, Terumah 71:2
@@ -8443,7 +8443,7 @@ And when man is privileged to eat in the presence of his Lord, he must show his 
 וּבְטוּבוֹ חָיִּינוּ, דָּא אִצְטְרִיךְ רְעוּתָא לְעֵילָּא לְגַבֵּי עַתִּיקָא דְּעַתִּיקִין, וְעַל דָּא אִיהִי בְּאֹרַח סָתִים. וּבְטוּבוֹ, וְלָא מִטּוּבוֹ, וּבְטוּבוֹ: דָּא יְמִינָא (ד"א זינה) עִלָּאָה. וּמִטּוּבוֹ: דָּא דַּרְגָּא אַחֲרָא, דְּאָתֵי מִסִּטְרָא דִּימִינָא, וְאִיהוּ דַּרְגָּא לְתַתָּא מִנֵּיהּ, בְּגִין דִּבְהַהוּא טוֹב אִתְבְּנִי עָלְמָא, וּבֵיהּ אִתְּזָן.
 
 
-This response calls for a specially earnest concentration on the part of all towards the Ancient of Ancients, for which reason His Name is not directly mentioned. “*In*whose goodness”, and not merely “*by*” or “*from*” whose goodness, that is to say, the Supernal Right Hand itself, while “*from* whose goodness” would symbolize a lower grade,¹ which emanates from that Right Hand. For by this “goodness” was the universe constructed, and by it is it sustained.
+This response calls for a specially earnest concentration on the part of all towards the Ancient of Ancients, for which reason His Name is not directly mentioned. “*In* whose goodness”, and not merely “*by*” or “*from*” whose goodness, that is to say, the Supernal Right Hand itself, while “*from* whose goodness” would symbolize a lower grade,¹ which emanates from that Right Hand. For by this “goodness” was the universe constructed, and by it is it sustained.
 
 footnotes:
 ¹ Zaddik.
@@ -10736,7 +10736,7 @@ Yud, from it go out Male and Female, Wav-Dalet [the name of the letter י is pro
 (בראשית ו׳:ב׳) וַיִּרְאוּ בְּנִי הָאֱלֹהִים אֶת בְּנוֹת הָאָדָם, הַיְינוּ דִּכְתִּיב, (יהושע ב׳:א׳) שְׁנַיִם אֲנָשִׁים מְרַגְּלִים חֶרֶשׁ לֵאמֹר, מַאי בְּנוֹת הָאָדָם. דִּכְתִּיב, (מלכים א ג׳:ט״ז) אָז תָּבֹאנָה שְׁתַּיִם נָשִׁים זוֹנוֹת אֶל הַמֶּלֶךְ. בְּגִינֵיהוֹן כְּתִיב, כִּי רְאוּ כִּי חָכְמַת אֱלהִים בְּקִרְבּוֹ וְגוֹ'. אָז תָּבֹאנָה וְלָא בְּקַדְמִיתָא. בְּקִיסְטְרָא דְּקִיטוּרֵי דְּפִיגָאן, תְּרֵין מִתְחַבְּקָן הֲווֹ לְעֵילָּא, לְתַתָּא נָחְתוּ יַרְתּוּ עַפְרָא, אִבֵּדוּ חוּלָקָא טָבָא דְּהֲוָה בְּהוּ. עָטָרָא דְבוּמְלָא (ס"א דחמלא') וְאִתְעַטָּר בְּקוּסְטָא דְּעִנְבָא.
 
 
-(Genesis 6:2) "And the sons of God saw the daughters of mankind/HaAdam..." This is what is written (Joshua 2:1): "...two men spying secretly, saying...". What is "daughters of mankind/HaAdam"? As is written (I Kings 3:16): "Then two prostituting women came to the king". Because of them it is written [I Kings 3:28]: "Because they saw that the wisdom of God [was] inside him etc.". "Then [they] came", and not in the beginning. In the fortification of the girdle of sources, two were embracing each other above, they descended downward [and] they inherited dust, they destroyed the good share that they had. The crown of unclear (other reading: of mercy) and they were crowned [other reading: it/he was crowned] with a chest of grape.
+(Genesis 6:2) "And the sons of God saw the daughters of mankind/HaAdam..." This is what is written (Joshua 2:1): "...two men spying secretly, saying...". What is "daughters of mankind/HaAdam"? As is written (I Kings 3:16): "Then two prostituting women came to the king". Because of them it is written [I Kings 3:28]: "Because they saw that the wisdom of God [was] inside him etc.". "Then [they] came", and not in the beginning. In the fortification of the girdle of sources, two were embracing each other above, they descended downward [and] they inherited dust, they destroyed the good share that they had. The crown of (unclear) (other reading: of mercy) and they were crowned [other reading: it/he was crowned] with a chest of grape.
 
 
 ###### Zohar, Sifra DiTzniuta 5:7
@@ -10791,7 +10791,7 @@ Chapter Five. (Isaiah 1:4) "Woe, nation that sins, a people heavy of iniquity, s
 יְהִי רָקִיעַ בְּתוֹךְ הַמַּיִם לְהַבְדִּיל בֵּין הַקֹּדֶשׁ וּבֵין קֹדֶשׁ הַקֳּדָשִׁים, עַתִּיקָא לִזְעֵירָא, אִתְפְּרַשׁ, וְאִתְדְּבַק. לָא אִתְפְּרַשׁ מַמָּשׁ פּוּמָא מְמַלֵּל רַבְרְבָן.
 
 
-"Let there be a firmament between the waters" [Genesis 1:6], to divide between the Holy and the Holy of Holies, the Ancient One to the Small One, it is divided and cleaved. It is not itself divided the : "mouth speaking grandly" [Daniel 7:8 7:20].
+"Let there be a firmament between the waters" [Genesis 1:6], to divide between the Holy and the Holy of Holies, the Ancient One to the Small One, it is divided and cleaved. It is not itself divided the : "mouth speaking grandly" [Daniel 7:8 & 7:20].
 
 
 ###### Zohar, Sifra DiTzniuta 6:4
@@ -20053,7 +20053,7 @@ footnotes:
 וַיִּפֶן אַחֲרָיו וַיִּרְאֵם, וַיִּפֶן אַחֲרָיו, דְּאִסְתָּכַּל לַאֲחוֹרָא, אִי יְהַדְרוּן בְּתִיוּבְתָּא, וְאִם לָאו. וַיִּרְאֵם, מַאי וַיִּרְאֵם. אִסְתָּכַּל בְּהוּ, דְּהָא לֵית זַרְעָא מְתַּתְקְנָא זַמִּין לְנָפְקָא מִנַּיְיהוּ, וְאוּקְמוּהָ. וַיִּרְאֵם, הָא אוּקְמוּהָ, דְּאִתְעָבֵידוּ בְּלֵילְיָא דְּכִפּוּרֵי. מִיַּד וַיְקַלְלֵם בְּשֵׁם יְיָ'.
 
 
-“And he looked behind him and saw them” (2 Kings 2, 24); that is, he surveyed their future to see whether they would ever turn back from their evil ways, “and he saw them” as being such that were not ever to bring forth any good seed. Again, “and he saw them”, that is, he recognized them as such as had been conceived on the night of the Day of Atonement;¹ straightway, therefore, “he cursed them in the name of the Lord” (*Ibid.)*.
+“And he looked behind him and saw them” (2 Kings 2, 24); that is, he surveyed their future to see whether they would ever turn back from their evil ways, “and he saw them” as being such that were not ever to bring forth any good seed. Again, “and he saw them”, that is, he recognized them as such as had been conceived on the night of the Day of Atonement;¹ straightway, therefore, “he cursed them in the name of the Lord” (*Ibid.)* .
 
 footnotes:
 ¹ When marital relations are forbidden.
@@ -22681,7 +22681,7 @@ But the Calf was the appropriate form. For from the side of gold there emerged t
 וְהַאי רוּחַ מִסְאֲבָא, אִיהוּ חִוְיָא בִּישָׁא. (ויחי רכ"ה ע"א) וְאִית מַאן דְּרָכִיב עָלֵיהּ, וְאִינּוּן דְּכַר וְנוּקְבָּא. וְאִקְרוּן אֵלֶּה, דְּאִינּוּן מִזְדַּמְּנִין בְּעָלְמָא, בְּכָל אִינּוּן סִטְרִין דִּלְהוֹן. וְרוּחַ קוּדְשָׁא אִקְרֵי זֹאת, דְּאִיהִי רָזָא דִּבְרִית, רְשִׁימָא קַדִּישָׁא דְּאִשְׁתְּכַח תָּדִיר עִמֵּיהּ דְּבַּר נָשׁ. וְכֵן (ישעיה כה) זֶה יְיָ', (שמות טו) זֶה אֵלִי, אֲבָל אִלֵּין אִקְרוּן אֵלֶּה, וְעַל דָּא כְּתִיב, אֵלֶּה אֱלהֶיךָ יִשְׂרָאֵל. וּבְגִין כָּךְ כְּתִיב, (ישעיהו מ״ט:ט״ו) גַּם (רכ"א ע"א) אֵלֶּה תִשְׁכַּחְנָה. וְאָנֹכִי רָזָא דְּזֹאת, לֹא אֶשְׁכָּחֵךְ. וּכְתִיב (איכה א׳:ט״ז) עַל אֵלֶּה אֲנִי בוֹכִיָּה, דְּהַהוּא חוֹבָה גָּרִים לְמִבְכֵּי לוֹן כַּמָה בִּכְיָין.
 
 
-The red side, the defiled spirit, is the same as the Evil Serpent. On him there rides a male-female being, called *eleh* (these), so called for the reason that they appear everywhere in various guises. On the opposite side is the Holy Spirit, called *zoth* (this)¹ , pointing to the emblem of the holy covenant which is always found on man. The others, however, are called “these”, wherefore it is written “yea, *these*¹ may forget, yet will not I forget thee” (Isa. 49, 15).
+The red side, the defiled spirit, is the same as the Evil Serpent. On him there rides a male-female being, called *eleh* (these), so called for the reason that they appear everywhere in various guises. On the opposite side is the Holy Spirit, called *zoth* (this)¹ , pointing to the emblem of the holy covenant which is always found on man. The others, however, are called “these”, wherefore it is written “yea, *these* ¹ may forget, yet will not I forget thee” (Isa. 49, 15).
 
 footnotes:
 ¹ Allusion to Isa. 59, 21: “this is My covenant with them”.
@@ -39714,7 +39714,7 @@ and below there go forth from it myriads who wander about the world until the tr
 דָּא עַרְסָא כָּלִיל לוֹן, דָּא עַרְסָא, רַגְלוֹהִי אֲחִידָן בְּאַרְבַּע סִטְרֵי עָלְמָא, כֹּלָּא עָאלִין בִּכְלָלָא, דְּאִשְׁתְּכַח לְעֵילָּא, וְאִשְׁתְּכַח לְתַתָּא, בַּשָׁמַיִם מִמַּעַל, וְעַל הָאָרֶץ מִתָּחַת, וְעַל דָּא כְּתִיב הִנֵּה. מַאי הִנֵּה. בְּגִין דִּזְמִינָא לְכֹלָּא לְעֵילָּא וְתַתָּא. וּרְשׁוּמָא הַאי עַרְסָא מִכֹּלָּא, אֲדֹנָ"י אִתְקְרֵי, רִבּוֹנָא דְּכֹלָּא, רְשִׁימָא בֵּין חַיָּילָהָא.
 
 
-This litter embraces them all. Its feet take hold of the four corners of the world; it is found in heaven above and in the earth below. It is called *Adonay,*the lord of all, this name being inscribed among its hosts.
+This litter embraces them all. Its feet take hold of the four corners of the world; it is found in heaven above and in the earth below. It is called *Adonay,* the lord of all, this name being inscribed among its hosts.
 
 
 ###### Zohar, Achrei Mot 11:14
@@ -40160,7 +40160,7 @@ The words “over him” mean that the sins shall all be left on the goat.’
 אָמַר לֵיהּ רִבִּי אַבָּא, אִי הָכִי וְהָא כְּתִיב וְלֹא יִזְבְּחוּ עוֹד אֶת זִבְחֵיהֶם לַשְּׂעִירִים, אָמַר לֵיהּ שָׁאנֵי הָכָא, דְּהָתָם לַשְּׂעִירִים הֲווֹ קְרֵבִין קָרְבְּנָא, וּבְגִין כָּךְ לָא כְּתִיב וְלֹא יִזְבְּחוּ עוֹד אֶת זִבְחֵיהֶם שְׂעִירִים, אֶלָּא לַשְּׂעִירִים, דְּהָתָם לַשְּׂעִירִים הֲווֹ עַבְדֵּי פּוּלְחָנָא, וְשׁוּלְטָנוּתָא. וְהָכָא וְנָשָׂא הַשָּׂעִיר עָלָיו אֶת כָּל עֲוֹנוֹתָם, וְקָרְבְּנָא לָא אִתְעָבִיד אֶלָּא לְּקוּדְשָׁא בְּרִיךְ הוּא. תָּא חֲזֵי, דִּבְגִינֵי קָרְבְּנָא מִתְבַּסְּמָן עִלָּאִין וְתַתָּאִין, וְדִינָא לָא שַׁרְיָא וְשַׁלְטָא עָלַיְיהוּ דְּיִשְׂרָאֵל.
 
 
-R. Abba asked how this could be reconciled with the verse which says, “And they shall no more sacrifice their sacrifices unto the he-goats after which they go a-whoring” (Lev. 17, 7). He replied: ‘It does not say there that they should not sacrifice he-goats, but *to*he-goats. So here, the goat bore on itself all their iniquities, but the offering was brought only to the Holy One, blessed be He, and through the offering upper and lower are appeased and judgement has no sway over Israel.
+R. Abba asked how this could be reconciled with the verse which says, “And they shall no more sacrifice their sacrifices unto the he-goats after which they go a-whoring” (Lev. 17, 7). He replied: ‘It does not say there that they should not sacrifice he-goats, but *to* he-goats. So here, the goat bore on itself all their iniquities, but the offering was brought only to the Holy One, blessed be He, and through the offering upper and lower are appeased and judgement has no sway over Israel.
 
 
 ###### Zohar, Achrei Mot 20:1

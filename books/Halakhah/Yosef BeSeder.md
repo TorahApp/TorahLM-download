@@ -40,7 +40,7 @@ Version (He): Avodat HaKodesh, Pressburg, 1859 (Segments: 73, License: Public Do
 [https://torahapp.org/share/book/Yosef%20BeSeder/r/1:3](https://torahapp.org/share/book/Yosef%20BeSeder/r/1:3)
 
 
-**א.** **נצור לשונך מרע** יזהר שלא לדבר לשון הרע שקר ליצנות חנופה כי אינו רואה פני שכינה. ופוגם ברית הלשון ודאי יבא לפגום ברית המעור:
+**א. נצור לשונך מרע** יזהר שלא לדבר לשון הרע שקר ליצנות חנופה כי אינו רואה פני שכינה. ופוגם ברית הלשון ודאי יבא לפגום ברית המעור:
 
 
 ###### Yosef BeSeder 1:4

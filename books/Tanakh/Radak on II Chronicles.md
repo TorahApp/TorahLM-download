@@ -236,7 +236,7 @@ Version (En): The Commentary of Radak to Chronicles: A Translation with Introduc
 **מכות לעבדיך.** כמו "מכלת לביתו" הכת' במלכים (מ"א ה,כה). וכתבו ר' יונה (ספר השרשים ערך "כתת") מן "כתת", רוצ' לומ': חטים טחונים. ואדני אבי ז"ל (ספר זכרון ע' 15) כתבו מן "נכת", מתרג' "וינשכו" (במ' כא,ו) – "ונכיתו": נשיכה לעבדיך, כאלו אמ' "מאכל". וזה היה מאכל כורתי העצים, ומה שזכר במלכים הוא מאכל לבית חירם, שכר עבדיו (מ"א ה,כ,כה):
 
 
-***Makkot*** **for your servants.** This is akin to “as food (*makkolet*) for his household” in Kings (*1* 5:25). R. Jonah [ibn Janaִh] (*Shorashim* כתת) writes that this is of the root *ktt* (=to grind), so that it means ground wheat. But my master, my father, of blessed memory (*Zikkaron* p. 15), writes that it is from *nkt*, as in *ve-nakkitu*, the Targum of *vaynashekhu* (=and they bit; Num 21:6). [So it means]: “a bite for your servants,” as if to say “food.” This was food for the woodcutters; but what is mentioned in Kings was food for Hiram’s household, compensation for the use of his servants (1 Kgs 5:20, 25).
+***Makkot* for your servants.** This is akin to “as food (*makkolet*) for his household” in Kings (*1* 5:25). R. Jonah [ibn Janaִh] (*Shorashim* כתת) writes that this is of the root *ktt* (=to grind), so that it means ground wheat. But my master, my father, of blessed memory (*Zikkaron* p. 15), writes that it is from *nkt*, as in *ve-nakkitu*, the Targum of *vaynashekhu* (=and they bit; Num 21:6). [So it means]: “a bite for your servants,” as if to say “food.” This was food for the woodcutters; but what is mentioned in Kings was food for Hiram’s household, compensation for the use of his servants (1 Kgs 5:20, 25).
 
 
 
@@ -799,7 +799,7 @@ Version (En): The Commentary of Radak to Chronicles: A Translation with Introduc
 **הוא מכלות זהב.** כמו "כלי זהב", כלומ': כל כלי המנורה הוא זהב. ויש מפרש' "מכלות זהב" כמו "כליל זהב", כלומ': זהב מזוקק הרבה. וכן בדברי רבותי' ז"ל (ב' מנ' כט,א): עשר מנורות עשה שלמה, וכל אחת ואחת הביא לה אלף זהב, והכניסוהו אלף פעמים לכור, והעמידוהו על ככר זהב:
 
 
-***Mikhlot* gold.**This is akin to “*kelei* (=items of) gold,” meaning: All the items on the lampstand were gold. But some explain “*mikhlot* gold” to mean “*kelil* (=of pure) gold”; that is, highly refined gold. [We find] the same in a rabbinic source (b. Menaḥot 29a): “Solomon made ten lampstands: for each one he brought one thousand [talents of] gold, and he placed it in a smelting pot one thousand times, turning it into one talent of gold.”
+***Mikhlot* gold.** This is akin to “*kelei* (=items of) gold,” meaning: All the items on the lampstand were gold. But some explain “*mikhlot* gold” to mean “*kelil* (=of pure) gold”; that is, highly refined gold. [We find] the same in a rabbinic source (b. Menaḥot 29a): “Solomon made ten lampstands: for each one he brought one thousand [talents of] gold, and he placed it in a smelting pot one thousand times, turning it into one talent of gold.”
 
 
 
@@ -956,7 +956,7 @@ Version (En): The Commentary of Radak to Chronicles: A Translation with Introduc
 **כי האמנם.** הה"א פתוחה כי היא לתמה, כלומ': באמת הוא ש**ישב אלהים** עם **האדם על הארץ**? זה לא יתכן להאמין – כי אתה תתברך ותתעלה על הכל! אין לך מקום שיכילך; כי אתה מקום העולם, ואין העולם מקומך. אם כן מה שבניתי הבית לך אינו אלא על דרך משל, שיהיה רצונך וכבודך נמצא ב**בית הזה לשמוע אל התפלה אשר** יתפללו ב**מקום הזה**. ואע"פ שבכל מקום הוא רצונו אל הצועק אליו בלב שלם לשמוע תפלתו, בקש שלמה מלפני השם שיהא המקום הזה הנבחר מסייע המתפלל בתפלתו כאלו הבית הוא מלאך מליץ, ותשמע תפלת כל מתפלל בבית הזה בקרוב יותר משיתפלל במקום אחר:
 
 
-**After all, *ha-umnam* (=is it really true that).** The *hei* has a *pataḥ* because it singals a rhetorical question. That is, is it really true that **God dwells** with **man on earth**? That is impossible to believe—for You are blessed and raised up over everything! You cannot have a place that contains You, because the world is contained in You, not You in the world. It is only in a metaphorical sense, then, that I built the Temple *for You*: it is so that Your glory should be in **this Temple**, along with Your readiness**to heed the prayers that** shall be offered to You **in this place**. Even though [God] readily heeds the prayers of those who cry out to Him with a sincere heart anywhere, Solomon requested of God that this chosen place help along the prayers of those who offer them, as though the Temple were a mediating angel: May You heed the prayers of all those who offer them in this Temple more quickly than those offered elsewhere.
+**After all, *ha-umnam* (=is it really true that).** The *hei* has a *pataḥ* because it singals a rhetorical question. That is, is it really true that **God dwells** with **man on earth**? That is impossible to believe—for You are blessed and raised up over everything! You cannot have a place that contains You, because the world is contained in You, not You in the world. It is only in a metaphorical sense, then, that I built the Temple *for You*: it is so that Your glory should be in **this Temple**, along with Your readiness **to heed the prayers that** shall be offered to You **in this place**. Even though [God] readily heeds the prayers of those who cry out to Him with a sincere heart anywhere, Solomon requested of God that this chosen place help along the prayers of those who offer them, as though the Temple were a mediating angel: May You heed the prayers of all those who offer them in this Temple more quickly than those offered elsewhere.
 
 
 
@@ -1757,7 +1757,7 @@ Version (En): The Commentary of Radak to Chronicles: A Translation with Introduc
 **אל יעצר עמך אנוש.** פי': אל ימלוך, כמו "יורש עצר" (שו' יח,ז); כלומ': לא יהיה הם ממשלה כנגדך. או פי': אל יעצר כח:
 
 
-***Al ya‘ṣor* any man with You.**This means: *Al yimlokh* (=there does not reign), as in *yoresh ‘eṣer* (=an heir to the kingship; Judg 18:7); that is, no others can contend with Your rule. Alternatively, it means: *Al ya‘ṣor koaḥ* (=there does not muster strength).
+***Al ya‘ṣor* any man with You.** This means: *Al yimlokh* (=there does not reign), as in *yoresh ‘eṣer* (=an heir to the kingship; Judg 18:7); that is, no others can contend with Your rule. Alternatively, it means: *Al ya‘ṣor koaḥ* (=there does not muster strength).
 
 
 
@@ -1917,7 +1917,7 @@ Version (En): The Commentary of Radak to Chronicles: A Translation with Introduc
 **לבן חיל.** כך היה שמו:
 
 
-**To *Ben-ḥayil* (=Man-of-strength).**That was his name.
+**To *Ben-ḥayil* (=Man-of-strength).** That was his name.
 
 
 
@@ -2402,7 +2402,7 @@ Version (En): The Commentary of Radak to Chronicles: A Translation with Introduc
 **והמשרתים ללוים.** הלמ"ד במקום ה"א הידיעה. וכן "אשר למלך נשען על ידו" (מ"ב ז,ב) – כמו המלך:
 
 
-***Ha-mesharetim la-Leviyyim* (=the ministering Levites).**The *lamed* is in place of a definite *hei*. The same is true for: “on whose arm *la-melekh* (=the king) was leaning” (2 Kgs 7:2)—it is akin to *ha-melekh*.
+***Ha-mesharetim la-Leviyyim* (=the ministering Levites).** The *lamed* is in place of a definite *hei*. The same is true for: “on whose arm *la-melekh* (=the king) was leaning” (2 Kgs 7:2)—it is akin to *ha-melekh*.
 
 
 ###### Radak on II Chronicles 23:6:2
@@ -2413,7 +2413,7 @@ Version (En): The Commentary of Radak to Chronicles: A Translation with Introduc
 **ישמרו משמרת.** פי': הכהנים והלוים ישמרו בתוך בית המקדש "כי קדש המה" – האולם וההיכל, ולא יכנסו שם ישראל, וכל עם ישראל ישמרו משמרת **יי'** מבחוץ:
 
 
-**Shall carry out the guard duty.** This means that the priests and the Levites shall guard the inside of the Temple—[that is], the porch and the Great Hall—“because they are sanctified,” and [non-Levite] Israelites may not enter them. But the *whole* nation shall carry out the guard duty of**the Lord** outside.
+**Shall carry out the guard duty.** This means that the priests and the Levites shall guard the inside of the Temple—[that is], the porch and the Great Hall—“because they are sanctified,” and [non-Levite] Israelites may not enter them. But the *whole* nation shall carry out the guard duty of **the Lord** outside.
 
 
 
@@ -2597,7 +2597,7 @@ Version (En): The Commentary of Radak to Chronicles: A Translation with Introduc
 **ארון אחד.** פי': ארון איש אחד. ופי' "ויעשו": שתקנו אותו לתת בו הכסף, כמו שאומ' במלכים "ויקב חור בדלתו" (מ"ב יב,י):
 
 
-***Aron eḥad*.**[This means]: *aron ish eḥad* (=someone’s box). *Vayya‘asu* means that they fixed it up so that the money could be placed in it, as it says in Kings, “and bored a hole in its lid” (2 Kgs 12:10).
+***Aron eḥad*.** [This means]: *aron ish eḥad* (=someone’s box). *Vayya‘asu* means that they fixed it up so that the money could be placed in it, as it says in Kings, “and bored a hole in its lid” (2 Kgs 12:10).
 
 
 
@@ -3101,7 +3101,7 @@ Version (En): The Commentary of Radak to Chronicles: A Translation with Introduc
 **והשיר משורר והחצצרות מחצצרים.** הצד"י השניה ב"מחצצרים" איננה נקראת. ופי' "השיר": בעל השיר משורר; או: לשון "משורר" על השיר – והוא פעל עומד – כאלו אמ' "משתורר". וכן "וחצצרות מחצצרים":
 
 
-**The song *meshorer* and the trumpets *maḥṣe rim* (מחצצרים; =were playing).** The second *ṣadei* in מחצצרים** is not pronounced. [When the text says] “the song,” it means that the *one designated for* song *meshorer* (=was singing). Alternatively, the word *meshorer* refers to the song, and it is an intransitive verb: it is as though the text had said *mishtorer* (=was being sung). The same applies for: “and the trumpets *maḥṣerim*.”
+**The song *meshorer* and the trumpets *maḥṣe rim* (מחצצרים; =were playing).** The second *ṣadei* in מחצצרים is not pronounced. [When the text says] “the song,” it means that the *one designated for* song *meshorer* (=was singing). Alternatively, the word *meshorer* refers to the song, and it is an intransitive verb: it is as though the text had said *mishtorer* (=was being sung). The same applies for: “and the trumpets *maḥṣerim*.”
 
 
 
@@ -3461,7 +3461,7 @@ Version (En): The Commentary of Radak to Chronicles: A Translation with Introduc
 **במפקד יחזקיהו.** במצות:
 
 
-***Be-mifqad* Hezekiah.**[This means]: by order of [Hezekiah].
+***Be-mifqad* Hezekiah.** [This means]: by order of [Hezekiah].
 
 
 
@@ -3855,7 +3855,7 @@ The same is true for: “**and *‘adarim* for the *averot* (***אורות***)**
 **ואשר המלך.** פי': ואשר צוה המלך ללכת עם חלקיהו לדרש את יי':
 
 
-***Va-asher ha-melekh*.**This means: *va-asher ṣivvah ha-melekh* (=and those whom the king *ordered*) to go with Hilkiah to seek the advice of the Lord.
+***Va-asher ha-melekh*.** This means: *va-asher ṣivvah ha-melekh* (=and those whom the king *ordered*) to go with Hilkiah to seek the advice of the Lord.
 
 
 ###### Radak on II Chronicles 34:22:2
@@ -3911,7 +3911,7 @@ The same is true for: “**and *‘adarim* for the *averot* (***אורות***)**
 **תנו את ארון הקדש.** אולי הוציאו מנשה משם כאשר שם הפסל בבית האלהים (דה"ב לג,ז). אבל יש תמה: היאך לא החזירו שם אחר הכנעו ושב בתשובה והסיר הסמל מבית יי' (שם פס' יב,טו)? ורבותי' ז"ל פרשוהו שצוה לגנוז הארון כדי שלא יגלה עם הגולה. ואמרו: אבן היתה בבית קדשי הקדשים במערבו, ועליה היה הארון מונח, ולפניו צנצנת המן ומטה אהרן; ובעת שבנה שלמה את הבית וידע שסופו לחרב, בנה מקום לגנוז בו הארון למטה במטמוניות עמוקות ועקלקלות, והאבן הזאת היתה מכסה למקום ההוא. ויאשיהו המלך צוה וגנזו הארון באותו מקום שבנה שלמה, שנ' "תנו את ארון הקדש" וגו', ונגנז עם הארון מטה אהרן וצנצנת המן ושמן המשחה:
 
 
-**Put the Holy Ark.** Perhaps Manasseh removed it from there when he placed the idol in the House of God (2 Chr 33:7). But there is a problem: How could he have failed to return it there after he had humbled himself and removed the image from the House of the Lord (ibid. vv. 12, 15)? Our Sages, of blessed memory (cf. b. Yoma 52b, Horayot 12a), explain that [Josiah] ordered that the Ark be hid away so that it not be taken away with the exile. They say that there was a stone in the Holy of Holies, at its west side: the Ark was placed on top of it, and the container of manna and the staff of Aaron in front of it. For when Solomon built the Temple knowing that it would eventually be destroyed, he built an area underneath in which to hide away the Ark—in deep and windy hidden compartments; and this stone was the cover for that place. So on King Josiah’s order, the Ark was hidden away in that area **that Solomon** had**built**—as it says, “Put the Holy Ark …”—and the staff of Aaron, the container of manna, and the anointing oil were hidden away with it.
+**Put the Holy Ark.** Perhaps Manasseh removed it from there when he placed the idol in the House of God (2 Chr 33:7). But there is a problem: How could he have failed to return it there after he had humbled himself and removed the image from the House of the Lord (ibid. vv. 12, 15)? Our Sages, of blessed memory (cf. b. Yoma 52b, Horayot 12a), explain that [Josiah] ordered that the Ark be hid away so that it not be taken away with the exile. They say that there was a stone in the Holy of Holies, at its west side: the Ark was placed on top of it, and the container of manna and the staff of Aaron in front of it. For when Solomon built the Temple knowing that it would eventually be destroyed, he built an area underneath in which to hide away the Ark—in deep and windy hidden compartments; and this stone was the cover for that place. So on King Josiah’s order, the Ark was hidden away in that area **that Solomon** had **built**—as it says, “Put the Holy Ark …”—and the staff of Aaron, the container of manna, and the anointing oil were hidden away with it.
 
 
 

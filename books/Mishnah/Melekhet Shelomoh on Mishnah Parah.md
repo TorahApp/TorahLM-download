@@ -35,7 +35,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:1:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:1:2)
 
 
-**ופרה בת שתים**מצינן למימר דבת שתים למעוטי נמי טפי כו'. ושמא דיעבד קאמר דכשרה עכ"ל הר"ש ז"ל: משמע דר"ל דפרה בת שתים לאו למעוטי טפי אפילו בדיעבד אלא דוקא לכתחלה שמא תשחיר ואי אתרמי שהביא בת שלשאו בת ד' אפילו מעוברת כשרה לדעתו בפ ' ר' אליעזר:
+**ופרה בת שתים** מצינן למימר דבת שתים למעוטי נמי טפי כו'. ושמא דיעבד קאמר דכשרה עכ"ל הר"ש ז"ל: משמע דר"ל דפרה בת שתים לאו למעוטי טפי אפילו בדיעבד אלא דוקא לכתחלה שמא תשחיר ואי אתרמי שהביא בת שלשאו בת ד' אפילו מעוברת כשרה לדעתו בפ ' ר' אליעזר:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 1:1:3
@@ -51,7 +51,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:1:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:1:4)
 
 
-**כשרה הזקנה**כך צ"ל דסתמא היא אליבא דכ"ע ומ"מ תימא לע"ד אמאי לא קתני הזקנה כשרה שהוא לשון מתיישב שפיר טפי וגם דודאי ליכא למיטעי דילמא ר"מ קאמ' לה וכדמתני' דבסמוך ואפשר דמשום פתח דבריך יאיר נקט כשרה ברישא ובהא נמי ניחא דקתני שמא תשחיר שלא תפסל ולא קתני שמא תשחיר ותפסל כנלע"ד: אמנם אח"כ מצאתי שכתב החכם הר' יהוסף ז"ל פי' ר' מאיר אומר אף בת חמש וכשרה היא אפי' הזקינה אלא שאין ממתינים לה וכו' ונראה לפרש עוד דהאי כשרה זקנה וכו' אמילתיה דר' מאיר לחוד קאי ולא קאי אליבא דכולי עלמא ע"כ:
+**כשרה הזקנה** כך צ"ל דסתמא היא אליבא דכ"ע ומ"מ תימא לע"ד אמאי לא קתני הזקנה כשרה שהוא לשון מתיישב שפיר טפי וגם דודאי ליכא למיטעי דילמא ר"מ קאמ' לה וכדמתני' דבסמוך ואפשר דמשום פתח דבריך יאיר נקט כשרה ברישא ובהא נמי ניחא דקתני שמא תשחיר שלא תפסל ולא קתני שמא תשחיר ותפסל כנלע"ד: אמנם אח"כ מצאתי שכתב החכם הר' יהוסף ז"ל פי' ר' מאיר אומר אף בת חמש וכשרה היא אפי' הזקינה אלא שאין ממתינים לה וכו' ונראה לפרש עוד דהאי כשרה זקנה וכו' אמילתיה דר' מאיר לחוד קאי ולא קאי אליבא דכולי עלמא ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 1:1:5
@@ -67,7 +67,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:1:6](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:1:6)
 
 
-**רביעי לאחרים במנין**פי' הרמב"ם ז"ל כשנטעו בזה הקרקע ד' פעמים נקרא רביעי ע"כ אלא שלשונו בדפוס כך כרם רביעי היא הנטיעה הרביעית מן הנטיעות אשר נטעו בזה הקרקע ע"כ.
+**רביעי לאחרים במנין** פי' הרמב"ם ז"ל כשנטעו בזה הקרקע ד' פעמים נקרא רביעי ע"כ אלא שלשונו בדפוס כך כרם רביעי היא הנטיעה הרביעית מן הנטיעות אשר נטעו בזה הקרקע ע"כ.
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 1:1:7
@@ -75,7 +75,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:1:7](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:1:7)
 
 
-**כיוצא בו אמר האוכל בבית המנוגע פרס משלשה לקב**כך צ"ל.
+**כיוצא בו אמר האוכל בבית המנוגע פרס משלשה לקב** כך צ"ל.
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 1:1:8
@@ -83,7 +83,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:1:8](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:1:8)
 
 
-**אמרו לו אמור משמנה עשרה וכו'**מחק הר' יהוסף ז"ל מלת אמור. וגם על מלת כיוצא בו אמר כתב בס"א ל"ג אמר ע"כ:
+**אמרו לו אמור משמנה עשרה וכו'** מחק הר' יהוסף ז"ל מלת אמור. וגם על מלת כיוצא בו אמר כתב בס"א ל"ג אמר ע"כ:
 
 
 
@@ -94,7 +94,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:2:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:2:1)
 
 
-**וחכמים אומרים אף בני שלש.**הר"ש והרא"ש ז"ל העלו מכח קושיית בקיאות דל"ג אף במילתייהו דרבנן ועוד פי' הרא"ש ז"ל דבלאו הכי קשה אי גרסי' אף דהא ר' יוסי הגלילי לא איירי בענין זקנה כדמשמע בת"כ הלכך נראה דל"ג אף ופליגי רבנן אר' יוסי בתחלת זמן הפר והיינו רבנן דת"כ ע"כ. ועיין שם בתוס' ובפי' הר"ש ז"ל.
+**וחכמים אומרים אף בני שלש.** הר"ש והרא"ש ז"ל העלו מכח קושיית בקיאות דל"ג אף במילתייהו דרבנן ועוד פי' הרא"ש ז"ל דבלאו הכי קשה אי גרסי' אף דהא ר' יוסי הגלילי לא איירי בענין זקנה כדמשמע בת"כ הלכך נראה דל"ג אף ופליגי רבנן אר' יוסי בתחלת זמן הפר והיינו רבנן דת"כ ע"כ. ועיין שם בתוס' ובפי' הר"ש ז"ל.
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 1:2:2
@@ -110,7 +110,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:2:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:2:3)
 
 
-**אף בני ד' ובני חמש כשרים אלא כו'.**כולה ר"מ קאמר לה:
+**אף בני ד' ובני חמש כשרים אלא כו'.** כולה ר"מ קאמר לה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 1:2:4
@@ -137,7 +137,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:3:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:3:2)
 
 
-**פלגס**נלע"ד נוטריקונו פלג ס' דהיינו שלשים יום שלימים ואעפ"כ אינו כשר משום דבעינן שלשים ואחד יום דבתר חדשיהם אזלינן ולא בתר חדשי לבנה וכדתנן ברישא דמתני' גבי שנים. וכן הוא הלשון שם ביד בהדיא בן שלשים יום.
+**פלגס** נלע"ד נוטריקונו פלג ס' דהיינו שלשים יום שלימים ואעפ"כ אינו כשר משום דבעינן שלשים ואחד יום דבתר חדשיהם אזלינן ולא בתר חדשי לבנה וכדתנן ברישא דמתני' גבי שנים. וכן הוא הלשון שם ביד בהדיא בן שלשים יום.
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 1:3:3
@@ -145,7 +145,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:3:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:3:3)
 
 
-**פרכדיגמא**אית דגרסי פרדגמא:
+**פרכדיגמא** אית דגרסי פרדגמא:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 1:3:4
@@ -153,7 +153,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:3:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:3:4)
 
 
-**הקריבו מביא עליו נסכי איל ולא עלה וכו'**כצ"ל: מנחות דף צ"א ובחולין דף כ"ג מרבי ליה ר' יוחנן לנסכי איל מקרא דכתיב או לאיל פי' או קדריש דמיותר הוא וס"ל לר' יוחנן דבריה בפני עצמו הוא ולא ספיקת ומש"ה איצטריך קרא לרבוייה ובר פדא אמר מייתי ומתנה:
+**הקריבו מביא עליו נסכי איל ולא עלה וכו'** כצ"ל: מנחות דף צ"א ובחולין דף כ"ג מרבי ליה ר' יוחנן לנסכי איל מקרא דכתיב או לאיל פי' או קדריש דמיותר הוא וס"ל לר' יוחנן דבריה בפני עצמו הוא ולא ספיקת ומש"ה איצטריך קרא לרבוייה ובר פדא אמר מייתי ומתנה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 1:3:5
@@ -161,7 +161,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:3:5](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:3:5)
 
 
-**בן שלשה עשר חדש ויום אחד ה"ז איל**וכשר עד כ"ד חדש כך כתוב בערוך ערך פרכדיגמא וכן כתוב ג"כ שם ביד:
+**בן שלשה עשר חדש ויום אחד ה"ז איל** וכשר עד כ"ד חדש כך כתוב בערוך ערך פרכדיגמא וכן כתוב ג"כ שם ביד:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 1:3:6
@@ -180,7 +180,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:4:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:4:1)
 
 
-**חטאות הצבור ועולותיהן**כצ"ל:
+**חטאות הצבור ועולותיהן** כצ"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 1:4:2
@@ -188,7 +188,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:4:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/1:4:2)
 
 
-**ואם הקריבום ביום השמיני**כצ"ל. דגריס רעז"ל. ואית דגרסי ואם הקריבם. וי"ס ואם הקריב.
+**ואם הקריבום ביום השמיני** כצ"ל. דגריס רעז"ל. ואית דגרסי ואם הקריבם. וי"ס ואם הקריב.
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 1:4:3
@@ -218,7 +218,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:1:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:1:1)
 
 
-**ר' אליעזר אומר פרת חטאת המעוברת**והקשה הר"ש ז"ל וא"ת מעוברת לר' אליעזר היכי משכחת לה האמר ריש פירקי' דלעיל פרה בת שתים ותנן בפ' הלוקח בהמה פרה וחמור בני שלש ודאי לכהן דבת שתים לא קילדה ולמאי דפרישית לעיל דבת שתים לאו למעוטי יתר ניחא ע"כ:
+**ר' אליעזר אומר פרת חטאת המעוברת** והקשה הר"ש ז"ל וא"ת מעוברת לר' אליעזר היכי משכחת לה האמר ריש פירקי' דלעיל פרה בת שתים ותנן בפ' הלוקח בהמה פרה וחמור בני שלש ודאי לכהן דבת שתים לא קילדה ולמאי דפרישית לעיל דבת שתים לאו למעוטי יתר ניחא ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 2:1:2
@@ -226,7 +226,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:1:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:1:2)
 
 
-**ר' אליעזר אומר אינה נלקחת וכו'**ע"ז פ' אין מעמידי' דף כ"ג תני שילא מ"ט דר"א דכתיב דבר אל בני ישראל ויקחו בני ישראל יקחו ולא העכו"ם יקחו ופרכי' התם והא קתנינן בברייתא במילתיה דר' אליעזר לשנה אחרת נולדה לו פרה אדומה לדמה בן נתינה בעדרו ונכנסו חכמי ישראל אצלו אמר להם יודע אני שאם אני מבקש מכם כל ממון שבעולם אתם נותנים לי עכשיו איני מבקש מכם אלא אותו ממון שהפסדתי בשביל אבא אלמא לית ליה קיחה לר' אליעזר ומשני ע"י תגרי ישראל זבון פי' רש"י ז"ל סרסור ישראל לקחם משלו מן העכו"ם לעצמו וחזר ומכרה לישראל ופרכי' לשילא דתני טעמא דר' אליעזר משום קיחה ור' אליעזר לא חייש לרביעה והתניא וכו' ומשנינן דר' אליעזר תרתי אית ליה קיחה ומש"ה בעינן תגרי וחייש נמי לרביעה וצריכה שימור דישראל משעה שנולדה. ועיין במ"ש שם ראש הפרק.
+**ר' אליעזר אומר אינה נלקחת וכו'** ע"ז פ' אין מעמידי' דף כ"ג תני שילא מ"ט דר"א דכתיב דבר אל בני ישראל ויקחו בני ישראל יקחו ולא העכו"ם יקחו ופרכי' התם והא קתנינן בברייתא במילתיה דר' אליעזר לשנה אחרת נולדה לו פרה אדומה לדמה בן נתינה בעדרו ונכנסו חכמי ישראל אצלו אמר להם יודע אני שאם אני מבקש מכם כל ממון שבעולם אתם נותנים לי עכשיו איני מבקש מכם אלא אותו ממון שהפסדתי בשביל אבא אלמא לית ליה קיחה לר' אליעזר ומשני ע"י תגרי ישראל זבון פי' רש"י ז"ל סרסור ישראל לקחם משלו מן העכו"ם לעצמו וחזר ומכרה לישראל ופרכי' לשילא דתני טעמא דר' אליעזר משום קיחה ור' אליעזר לא חייש לרביעה והתניא וכו' ומשנינן דר' אליעזר תרתי אית ליה קיחה ומש"ה בעינן תגרי וחייש נמי לרביעה וצריכה שימור דישראל משעה שנולדה. ועיין במ"ש שם ראש הפרק.
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 2:1:3
@@ -234,7 +234,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:1:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:1:3)
 
 
-**באים מהארץ ומחו"ל**עיין במ"ש במנחות ר"פ כל קרבנות בשם תוס' ז"ל. וצריך לומר דכל קרבנות הצבור דקתני משמש לפניו ולאחריו לפניו לפלוגתא דר' אליעזר וחכמים ולאחריו אליבא דכ"ע רצוני לומר הני תנאי דהכא אלא שיש תנאים אחרים דפליגי אהא כמו שכתבתי שם ר"פ כל קרבנות:
+**באים מהארץ ומחו"ל** עיין במ"ש במנחות ר"פ כל קרבנות בשם תוס' ז"ל. וצריך לומר דכל קרבנות הצבור דקתני משמש לפניו ולאחריו לפניו לפלוגתא דר' אליעזר וחכמים ולאחריו אליבא דכ"ע רצוני לומר הני תנאי דהכא אלא שיש תנאים אחרים דפליגי אהא כמו שכתבתי שם ר"פ כל קרבנות:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 2:1:4
@@ -253,7 +253,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:2:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:2:1)
 
 
-**פרה שקרניה וכו'**בכורות פ' מומין אלו ומפ' זעירי דהא דקתני יגוד מעילוי זכרותייהו קאמר פי' רש"י ז"ל שיש בחודו של קרן כשתים ושלש אצבעות שאין זכרות מגיע שם ואם השחרות אין מגיע עד מקום הזכרות יגוד אבל יותר מכאן מפסלא שאם יחתוך עד לשם הוא עושה אותה בעלת מום. ובערוך גריס יגור בריש פי' ינסר כמו מגוררות:
+**פרה שקרניה וכו'** בכורות פ' מומין אלו ומפ' זעירי דהא דקתני יגוד מעילוי זכרותייהו קאמר פי' רש"י ז"ל שיש בחודו של קרן כשתים ושלש אצבעות שאין זכרות מגיע שם ואם השחרות אין מגיע עד מקום הזכרות יגוד אבל יותר מכאן מפסלא שאם יחתוך עד לשם הוא עושה אותה בעלת מום. ובערוך גריס יגור בריש פי' ינסר כמו מגוררות:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 2:2:2
@@ -261,7 +261,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:2:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:2:2)
 
 
-**אינם פוסלים בפרה.**פי' במראה. תניא בתוספתא ר"מ אומר פרה שגלגל עיניה שחורים אם אין פרה אחרת כיוצא בה פסולה:
+**אינם פוסלים בפרה.** פי' במראה. תניא בתוספתא ר"מ אומר פרה שגלגל עיניה שחורים אם אין פרה אחרת כיוצא בה פסולה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 2:2:3
@@ -269,7 +269,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:2:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:2:3)
 
 
-**והננסת כשרה**פי' בערוך ננסת קצרה ודקה:
+**והננסת כשרה** פי' בערוך ננסת קצרה ודקה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 2:2:4
@@ -277,7 +277,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:2:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:2:4)
 
 
-**כל מקום שניטל ולא העלה וכו'**כך מ"מ:
+**כל מקום שניטל ולא העלה וכו'** כך מ"מ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 2:2:5
@@ -285,7 +285,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:2:5](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:2:5)
 
 
-**ולא העלה מקומו שער אדום פסולה**הא אם העלה שער אדום כשרה. ור' יהודה ס"ל דאפילו עלה אדום פסולה לפי שאינו עולה בו אדמימות גמורה אבל הוא שער לקוי הראב"ד ז"ל בהשגות בפ' ראשון דהלכות פרה אדומה סי' ב' ה' ו':
+**ולא העלה מקומו שער אדום פסולה** הא אם העלה שער אדום כשרה. ור' יהודה ס"ל דאפילו עלה אדום פסולה לפי שאינו עולה בו אדמימות גמורה אבל הוא שער לקוי הראב"ד ז"ל בהשגות בפ' ראשון דהלכות פרה אדומה סי' ב' ה' ו':
 
 
 
@@ -296,7 +296,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:3:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:3:1)
 
 
-**יוצא דופן ואתנן ומחיר פסולה ור' אלעזר מכשיר**ספ"ד דהלכות איסורי מזבח ונראה דגרסי' אלעזר בלתי יוד דבפ' כל האסורין אמר רב חסדא מאן חכמים דפליגי עליה דר' אלעזר ר' יוסי בר' יהודה היא. והכריח הר"ש ז"ל דלא פליג ר' אלעזר אלא אאתנן ומחיר וכן משמע ג"כ ממתני' דמפ' טעמא דאתנן ומחיר ולא מפ' טעמא דיוצא דופן:
+**יוצא דופן ואתנן ומחיר פסולה ור' אלעזר מכשיר** ספ"ד דהלכות איסורי מזבח ונראה דגרסי' אלעזר בלתי יוד דבפ' כל האסורין אמר רב חסדא מאן חכמים דפליגי עליה דר' אלעזר ר' יוסי בר' יהודה היא. והכריח הר"ש ז"ל דלא פליג ר' אלעזר אלא אאתנן ומחיר וכן משמע ג"כ ממתני' דמפ' טעמא דאתנן ומחיר ולא מפ' טעמא דיוצא דופן:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 2:3:2
@@ -304,7 +304,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:3:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:3:2)
 
 
-**בית ה' אלהיך ואין זו באה**כצ"ל:
+**בית ה' אלהיך ואין זו באה** כצ"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 2:3:3
@@ -320,7 +320,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:3:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:3:4)
 
 
-**עבר בה את הנהר.**שנעזר בה מעט בעת עברו הרמב"ם ז"ל ומתוך פי' רעז"ל משמע קצת דנתלה בזנבה ועבר בה את הנהר חדא מילתא וכן נמי משמע מלשון הרמב"ם ז"ל שם ביד שכתב נתלה בזנבה ועבר בה את הנהר ודוחק:
+**עבר בה את הנהר.** שנעזר בה מעט בעת עברו הרמב"ם ז"ל ומתוך פי' רעז"ל משמע קצת דנתלה בזנבה ועבר בה את הנהר חדא מילתא וכן נמי משמע מלשון הרמב"ם ז"ל שם ביד שכתב נתלה בזנבה ועבר בה את הנהר ודוחק:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 2:3:5
@@ -328,7 +328,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:3:5](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:3:5)
 
 
-**אבל קשרה במוסרה**שבת ר"פ במה בהמה (שבת בדף נ"ב) ונראה קצת כי שם היא ברייתא ואמרי' התם דלרב דס"ל דפרה מנטרא בלא אחיזת רצועה לענין שבת כמו שכתבתי שם סוף הפרק אעפ"כ גבי פרה אדומה לא הוי משאוי משום דדמיה יקרים ובעי נטירותא יתירתא משנולדה:
+**אבל קשרה במוסרה** שבת ר"פ במה בהמה (שבת בדף נ"ב) ונראה קצת כי שם היא ברייתא ואמרי' התם דלרב דס"ל דפרה מנטרא בלא אחיזת רצועה לענין שבת כמו שכתבתי שם סוף הפרק אעפ"כ גבי פרה אדומה לא הוי משאוי משום דדמיה יקרים ובעי נטירותא יתירתא משנולדה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 2:3:6
@@ -336,7 +336,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:3:6](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:3:6)
 
 
-**עשה לה סנדל בשביל שלא תחליק**פי' בערוך פרסותיה של פרה הן סדוקות וכשהיא הולכת בחלקלקות נופלת לפיכך עושין לה סנדל שלא תחליק:
+**עשה לה סנדל בשביל שלא תחליק** פי' בערוך פרסותיה של פרה הן סדוקות וכשהיא הולכת בחלקלקות נופלת לפיכך עושין לה סנדל שלא תחליק:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 2:3:7
@@ -344,7 +344,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:3:7](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:3:7)
 
 
-**זה הכלל וכו'.**ומצאתי שכתב הר' יהוסף ז"ל בירושלמי דייק מכאן דכל עבודה שהיא לצורך הקרבן אין בה מעילה ותימא דהתם לצודו [*) אינו מובן.] גיליון ע"כ:
+**זה הכלל וכו'.** ומצאתי שכתב הר' יהוסף ז"ל בירושלמי דייק מכאן דכל עבודה שהיא לצורך הקרבן אין בה מעילה ותימא דהתם לצודו [*) אינו מובן.] גיליון ע"כ:
 
 
 
@@ -355,7 +355,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:5:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:5:1)
 
 
-**היו בה שתי שערות שחורות או לבנות בתוך גומא א' פסולה**כך מ"מ וגם הרי"א ז"ל כן הגיה וגם מחק מלות היו בה דבסיפא:
+**היו בה שתי שערות שחורות או לבנות בתוך גומא א' פסולה** כך מ"מ וגם הרי"א ז"ל כן הגיה וגם מחק מלות היו בה דבסיפא:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 2:5:2
@@ -371,7 +371,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:5:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/2:5:3)
 
 
-**היו בה שתי שערות**בבכורות פ' הלוקח בהמה ברייתא (בכורות דף כ"ה) שתי שערות עיקרן מאדים וראשן משחיר ר' יוסי בן משולם אומר גוזז את הראש שמשחיר במספרים ומשייר מן המאדים ואילך ואינו חושש משום גיזה בקדשים:
+**היו בה שתי שערות** בבכורות פ' הלוקח בהמה ברייתא (בכורות דף כ"ה) שתי שערות עיקרן מאדים וראשן משחיר ר' יוסי בן משולם אומר גוזז את הראש שמשחיר במספרים ומשייר מן המאדים ואילך ואינו חושש משום גיזה בקדשים:
 
 
 
@@ -385,7 +385,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:1:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:1:1)
 
 
-**שבעת ימים וכו'.**ות"ק דר' יוסי היינו ר"א כדמוכח בברייתא בפסחים פ' כיצד צולין (פסחים דף ע"ח) וביומא פ"ק דף ח':
+**שבעת ימים וכו'.** ות"ק דר' יוסי היינו ר"א כדמוכח בברייתא בפסחים פ' כיצד צולין (פסחים דף ע"ח) וביומא פ"ק דף ח':
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 3:1:2
@@ -436,7 +436,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:2:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:2:1)
 
 
-**חצרות היו בירושלם וכו'**ר"פ שני דסוכה מסיים ר' יוסי אומר ממקומו היה משלשל וממלא מפני קבר התהום ופי' רש"י ז"ל שם מפני קבר התהום שמא יש כאן טומאה ע"כ. וקשה לע"ד דלפי פירושו שפירש טעמיה דת"ק דאמר ירדו לתוך המים ומלאום משום דקסבר מלוי בעינן ולא שישלשל בחבל כמו שאכתוב בסמוך ה"ל לפ' כאן טעמא דר' יוסי דס"ל שלשול בחבל קרי מלוי. ואי הוה גריס בהדיא במילתיה דר' יוסי מפני קבר התהום כדמשמע מלשונו א"כ אמאי לא פי' טעמו דת"ק הפך ממש מטעמו של ר' יוסי הא מדר' יוסי נשמע טעמו דת"ק וצ"ע לע"ד:
+**חצרות היו בירושלם וכו'** ר"פ שני דסוכה מסיים ר' יוסי אומר ממקומו היה משלשל וממלא מפני קבר התהום ופי' רש"י ז"ל שם מפני קבר התהום שמא יש כאן טומאה ע"כ. וקשה לע"ד דלפי פירושו שפירש טעמיה דת"ק דאמר ירדו לתוך המים ומלאום משום דקסבר מלוי בעינן ולא שישלשל בחבל כמו שאכתוב בסמוך ה"ל לפ' כאן טעמא דר' יוסי דס"ל שלשול בחבל קרי מלוי. ואי הוה גריס בהדיא במילתיה דר' יוסי מפני קבר התהום כדמשמע מלשונו א"כ אמאי לא פי' טעמו דת"ק הפך ממש מטעמו של ר' יוסי הא מדר' יוסי נשמע טעמו דת"ק וצ"ע לע"ד:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 3:2:2
@@ -476,7 +476,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:2:6](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:2:6)
 
 
-**ועל גביהן דלתות**בתוספתא ר' יהודה אומר שורים שכריסן רחבה כדי שלא יהו רגלי התינוקות יוצאין ומיטמאין בקבר התהום ופי' הר"ש ז"ל בפ' הישן מסקינן דקסבר ר' יהודה שלא היו מביאין דלתות כל עיקר מפני שדעתו של תינוק גסה עליו שמא יוציא ראשו או אחד מאבריו ויטמא בקבר התהום אלא מביא שורים המצריים שכריסותיהן רחבות ע"כ:
+**ועל גביהן דלתות** בתוספתא ר' יהודה אומר שורים שכריסן רחבה כדי שלא יהו רגלי התינוקות יוצאין ומיטמאין בקבר התהום ופי' הר"ש ז"ל בפ' הישן מסקינן דקסבר ר' יהודה שלא היו מביאין דלתות כל עיקר מפני שדעתו של תינוק גסה עליו שמא יוציא ראשו או אחד מאבריו ויטמא בקבר התהום אלא מביא שורים המצריים שכריסותיהן רחבות ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 3:2:7
@@ -484,7 +484,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:2:7](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:2:7)
 
 
-**וכוסות של אבן**כצ"ל:
+**וכוסות של אבן** כצ"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 3:2:8
@@ -492,7 +492,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:2:8](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:2:8)
 
 
-**ירדו ומלאום**פי' רש"י ז"ל דסבר האי תנא דמלוי מים ביד בעינן ולא שלשול בחבל ותוס' ז"ל חלקו עליו ריש פרק הישן שהקשו דבכולהו סתמי מוכחי במס' פרה שהיו מוליכים חבל כדי למלאת ואפילו נתמלא הכלי מאליו משמע דכשר המילוי כשוקו' שבסלע אין ממלאים בה היתה כו' כלי וחברה ממלאין ועוד תניא בתוס' דפרה אמרו לפני ר' עקיבא משום ר' ישמעאל כוסות של אבן היו תלויים בקרני שוורים כיון ששהו לשתות נתמלאו הכוסות אמר להם אל תתנו מקום לאפיקורסים לרדות אחריו ונראה לפ' דבהא פליגי ר' יוסי ורבנן דרבנן סברי משום ההוא פורתא לא חיישי' לקבר התהום ור' יוסי חייש ע"כ:
+**ירדו ומלאום** פי' רש"י ז"ל דסבר האי תנא דמלוי מים ביד בעינן ולא שלשול בחבל ותוס' ז"ל חלקו עליו ריש פרק הישן שהקשו דבכולהו סתמי מוכחי במס' פרה שהיו מוליכים חבל כדי למלאת ואפילו נתמלא הכלי מאליו משמע דכשר המילוי כשוקו' שבסלע אין ממלאים בה היתה כו' כלי וחברה ממלאין ועוד תניא בתוס' דפרה אמרו לפני ר' עקיבא משום ר' ישמעאל כוסות של אבן היו תלויים בקרני שוורים כיון ששהו לשתות נתמלאו הכוסות אמר להם אל תתנו מקום לאפיקורסים לרדות אחריו ונראה לפ' דבהא פליגי ר' יוסי ורבנן דרבנן סברי משום ההוא פורתא לא חיישי' לקבר התהום ור' יוסי חייש ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 3:2:9
@@ -511,7 +511,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:3:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:3:1)
 
 
-**מקל ומסכך**פי' או מסבך ובערוך נראה דגריס בהדיא או מסבך: ס"א מקל משובך:
+**מקל ומסכך** פי' או מסבך ובערוך נראה דגריס בהדיא או מסבך: ס"א מקל משובך:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 3:3:2
@@ -519,7 +519,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:3:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:3:2)
 
 
-**ונוטל ומקדש.**פי' ונוטל מן האפר שקלט המקל ומקדש כלומר שנוטל ונותן מן האפר על המים שבכוסות שיעור שיראה על פני המים:
+**ונוטל ומקדש.** פי' ונוטל מן האפר שקלט המקל ומקדש כלומר שנוטל ונותן מן האפר על המים שבכוסות שיעור שיראה על פני המים:
 
 
 
@@ -530,7 +530,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:5:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:5:1)
 
 
-**משלש משתים מאחת**כצ"ל:
+**משלש משתים מאחת** כצ"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 3:5:2
@@ -538,7 +538,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:5:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:5:2)
 
 
-**וחמש מעזרא ואילך**ר"מ לא מני וכו' לשון רעז"ל עד משום דס"ל שע"י פסול שאירע בראשונה נעשית השניה.
+**וחמש מעזרא ואילך** ר"מ לא מני וכו' לשון רעז"ל עד משום דס"ל שע"י פסול שאירע בראשונה נעשית השניה.
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 3:5:3
@@ -554,7 +554,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:5:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:5:4)
 
 
-**שמעון הצדיק**ירוש' דשקלים פ' התרומה דף מ"ח פ"א תניא שמעון הצדיק שתי פרות עשה לא בכבש שהוציא את זו הוציא את זו ואע"פ שיותר מששים ככרי זהב היו מוציאין בעשיית הכבש משום מעלה וסלסול בפרה היו עושין לכל א' כבש:
+**שמעון הצדיק** ירוש' דשקלים פ' התרומה דף מ"ח פ"א תניא שמעון הצדיק שתי פרות עשה לא בכבש שהוציא את זו הוציא את זו ואע"פ שיותר מששים ככרי זהב היו מוציאין בעשיית הכבש משום מעלה וסלסול בפרה היו עושין לכל א' כבש:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 3:5:5
@@ -562,7 +562,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:5:5](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:5:5)
 
 
-**אליהועיני בן הקוף**בויו ובערוך אליועיני בן הקייף וכן הגיה ה"ר יהוסף ז"ל:
+**אליהועיני בן הקוף** בויו ובערוך אליועיני בן הקייף וכן הגיה ה"ר יהוסף ז"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 3:5:6
@@ -570,7 +570,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:5:6](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:5:6)
 
 
-**ישמעאל בן פאבי**תניא בתוספתא ישמעאל בן פאבי שרף שתים אחת בטבולי יום ואתת שנעשית במעורבי שמש והיו דנים עליה להכשירה אמר להם מעשר נאכל לטבולי יום ותרומה נאכלת למעורבי שמש מעשר שהחמירו לאוכלו במעורבי שמש כ"ש שהוסיפו לו קדושה ועוד הוסיף לדון ולבסוף אמרו לו אם מקיימין אנו אותה אנו מוציאים שם רע על הראשונות שיהו אומרים טמאות היו גזרו עליו ושפכה יעשה אתרת בטבולי יום:
+**ישמעאל בן פאבי** תניא בתוספתא ישמעאל בן פאבי שרף שתים אחת בטבולי יום ואתת שנעשית במעורבי שמש והיו דנים עליה להכשירה אמר להם מעשר נאכל לטבולי יום ותרומה נאכלת למעורבי שמש מעשר שהחמירו לאוכלו במעורבי שמש כ"ש שהוסיפו לו קדושה ועוד הוסיף לדון ולבסוף אמרו לו אם מקיימין אנו אותה אנו מוציאים שם רע על הראשונות שיהו אומרים טמאות היו גזרו עליו ושפכה יעשה אתרת בטבולי יום:
 
 
 
@@ -581,7 +581,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:6:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:6:1)
 
 
-**וכבש היו עושין וכו'.**ור' יהודה פליג בתוספתא ואמר לא היה שם כבש אלא עמודים של שיש היו קבועים בארץ וכלונסות של ארז על גביהן. והפרה לא היתה צריכה לצאת בכבש לפי שאינה מקבלת טומאה אלא משום מעלה:
+**וכבש היו עושין וכו'.** ור' יהודה פליג בתוספתא ואמר לא היה שם כבש אלא עמודים של שיש היו קבועים בארץ וכלונסות של ארז על גביהן. והפרה לא היתה צריכה לצאת בכבש לפי שאינה מקבלת טומאה אלא משום מעלה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 3:6:2
@@ -589,7 +589,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:6:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:6:2)
 
 
-**שבו כהן השורף את הפרה וכו'**כך הנוסחא בקצת דפוסי' השורף בהא: הכי גרסי' מסעדיה המם בנקודת שבא והסמך קמוצה:
+**שבו כהן השורף את הפרה וכו'** כך הנוסחא בקצת דפוסי' השורף בהא: הכי גרסי' מסעדיה המם בנקודת שבא והסמך קמוצה:
 
 
 
@@ -600,7 +600,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:7:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:7:1)
 
 
-**לא היתה פרה רוצה לצאת וכו'**יומא פ' טרף בקלפי (יומא דף מ"ב) לא גרסי' ר' יוסי אלא רבי ע"ש אם יש טעות ויש סדרי משנה דגרסי' ר' עקיבא ואית דגרסי ר' יהודה:
+**לא היתה פרה רוצה לצאת וכו'** יומא פ' טרף בקלפי (יומא דף מ"ב) לא גרסי' ר' יוסי אלא רבי ע"ש אם יש טעות ויש סדרי משנה דגרסי' ר' עקיבא ואית דגרסי ר' יהודה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 3:7:2
@@ -608,7 +608,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:7:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:7:2)
 
 
-**ומטמאין היו וכו'.**ובזבחים בדף כ"א קתני הכי ומטמאין היו את הכהן השורף את הפרה ומטבילין אותו להוציא מלבן וכו':
+**ומטמאין היו וכו'.** ובזבחים בדף כ"א קתני הכי ומטמאין היו את הכהן השורף את הפרה ומטבילין אותו להוציא מלבן וכו':
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 3:7:3
@@ -635,7 +635,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:8:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:8:1)
 
 
-**ועצים מסודרין היו שם**כך מצאתי מוגה. ואורנים האלף בחולם כמו נטע אורן:
+**ועצים מסודרין היו שם** כך מצאתי מוגה. ואורנים האלף בחולם כמו נטע אורן:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 3:8:2
@@ -643,7 +643,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:8:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:8:2)
 
 
-**ומפתחין בה חלונות**ס"א ופותחין:
+**ומפתחין בה חלונות** ס"א ופותחין:
 
 
 
@@ -654,7 +654,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:10:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:10:1)
 
 
-**עץ ארז**זה עץ ארז זה הכוונה ליטול רשות אם ישליך אל תוך השרפה וכן קתני בתוספתא ר' אלעזר בר' צדוק מוסיף אשליך אשליך אשליך והן אומרים לו הן הן הן שלשה פעמים:
+**עץ ארז** זה עץ ארז זה הכוונה ליטול רשות אם ישליך אל תוך השרפה וכן קתני בתוספתא ר' אלעזר בר' צדוק מוסיף אשליך אשליך אשליך והן אומרים לו הן הן הן שלשה פעמים:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 3:10:2
@@ -670,7 +670,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:10:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:10:3)
 
 
-**שני תולעת זו שני תולעת זו**גרסי': ומצאתי סוף משנה והן אומרים לו הן הן הן. ונמחקו מלות שלשה פעמים על כל דבר ודבר מן הסיפא והשתא הוי דומיא דההיא דתנן בפרק ר' ישמעאל דמנחות סימן ג': וכן הגיה הר יהוסף ז"ל וכתב די"ס דלא גרסי הין השלישי ע"כ:
+**שני תולעת זו שני תולעת זו** גרסי': ומצאתי סוף משנה והן אומרים לו הן הן הן. ונמחקו מלות שלשה פעמים על כל דבר ודבר מן הסיפא והשתא הוי דומיא דההיא דתנן בפרק ר' ישמעאל דמנחות סימן ג': וכן הגיה הר יהוסף ז"ל וכתב די"ס דלא גרסי הין השלישי ע"כ:
 
 
 
@@ -681,7 +681,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:11:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/3:11:1)
 
 
-**בשירי הלשון**יומא ה' טרף בקלפי דף מ"ב פליגי בה ר"ש בן חלפתא ורבנן במשקל לשון פרה חד אמר משקל עשרה זוז וחד אמר משקל שקל: ובירוש' פ"ד דשקלים פליגי בה אמוראי ואיכא נמי מ"ד התם של פרה שני סלעים דהיינו שמנה זוזים: ושם ביד פ"ו פסק משקל חמש סלעים וכתב שם מהרי"ק ז"ל בפ' טרף בקלפי ואני הדיוט בעניות דעתי לא ראיתיו עד הנה בקשתיו שם ולא מצאתיו:
+**בשירי הלשון** יומא ה' טרף בקלפי דף מ"ב פליגי בה ר"ש בן חלפתא ורבנן במשקל לשון פרה חד אמר משקל עשרה זוז וחד אמר משקל שקל: ובירוש' פ"ד דשקלים פליגי בה אמוראי ואיכא נמי מ"ד התם של פרה שני סלעים דהיינו שמנה זוזים: ושם ביד פ"ו פסק משקל חמש סלעים וכתב שם מהרי"ק ז"ל בפ' טרף בקלפי ואני הדיוט בעניות דעתי לא ראיתיו עד הנה בקשתיו שם ולא מצאתיו:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 3:11:2
@@ -703,7 +703,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/4:1:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/4:1:1)
 
 
-**ר' אליעזר**ביוד. ברוב הספרים. ויש דפוסים בכולה מתני' אלעזר בלתי יו"ד:
+**ר' אליעזר** ביוד. ברוב הספרים. ויש דפוסים בכולה מתני' אלעזר בלתי יו"ד:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 4:1:2
@@ -711,7 +711,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/4:1:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/4:1:2)
 
 
-**ושלא בכ"ג פסולה**בתוספתא קתני דברי ר"מ ר' יוסי ב"ר יהודה ור"ש ור"א בן יעקב אומרים אפי' בכהן הדיוט וכמדומה לי שצריך להגיה בתוספתא ר' יוסי ור' יהודה ור"ש ור"א בן יעקב אומרים אפילו בכהן הדיוט וכן מצאתיו אחרי כן בכסף משנה ברייתא בשם ספרי שם פרק ראשון. ומשמע קצת מתוך פי' הרמב"ם ז"ל דגרסי' דברי ר"מ ור' יהודה מכשיר ומכל מקום דלא ממאן דגריס גם בהאי סיפא ור' אליעזר מכשיר או ר' אלעזר:
+**ושלא בכ"ג פסולה** בתוספתא קתני דברי ר"מ ר' יוסי ב"ר יהודה ור"ש ור"א בן יעקב אומרים אפי' בכהן הדיוט וכמדומה לי שצריך להגיה בתוספתא ר' יוסי ור' יהודה ור"ש ור"א בן יעקב אומרים אפילו בכהן הדיוט וכן מצאתיו אחרי כן בכסף משנה ברייתא בשם ספרי שם פרק ראשון. ומשמע קצת מתוך פי' הרמב"ם ז"ל דגרסי' דברי ר"מ ור' יהודה מכשיר ומכל מקום דלא ממאן דגריס גם בהאי סיפא ור' אליעזר מכשיר או ר' אלעזר:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 4:1:3
@@ -730,7 +730,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/4:2:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/4:2:1)
 
 
-**שרפה חוץ מגתה.**בירושלמי דתרומות פ' ששי דף מ"ד אמרי' שאם שרפה חוץ למקום שחיטתה שהיא פסולה ומפיק לה מקרא דכתיב על פרשה ישרוף דה"מ למכתב ופרשה ישרוף או עם פרשה ישרוף וכתב על למידרש דפרשה לשון פרישה מקום שפירש אותה אחר שהביאה מביתו אל מחוץ למחנה נכח המקדש ושחטה שם ישרוף אותה ולא במקום אחר ע"כ. והוא פי' הר"ש שיריליו ז"ל והר"ר אלעזר אזכרי ז"ל. וגם אם שחטה חוץ מגתה פסולה. ופי' הר"ש ז"ל חוץ מגתה מקום המוכן לה כנגד פתחו של היכל. ומיהו לר' אושעיא דאמר בר"פ בתרא דזבחים דשרפה שלא כנגד הפתח כשרה צ"ל דחוץ מגתה היינו לפנים מן החומה משום דבעי' והוציא אותה אל מחוץ למחנה וריש לקיש מפ' התם חוץ ממקום הבדוק לה כלומר שיש תחתיו חלל מפני קבר התהום ור' יוחנן פליג עליה משום דאין זה אלא מעלה בעלמא ע"כ:
+**שרפה חוץ מגתה.** בירושלמי דתרומות פ' ששי דף מ"ד אמרי' שאם שרפה חוץ למקום שחיטתה שהיא פסולה ומפיק לה מקרא דכתיב על פרשה ישרוף דה"מ למכתב ופרשה ישרוף או עם פרשה ישרוף וכתב על למידרש דפרשה לשון פרישה מקום שפירש אותה אחר שהביאה מביתו אל מחוץ למחנה נכח המקדש ושחטה שם ישרוף אותה ולא במקום אחר ע"כ. והוא פי' הר"ש שיריליו ז"ל והר"ר אלעזר אזכרי ז"ל. וגם אם שחטה חוץ מגתה פסולה. ופי' הר"ש ז"ל חוץ מגתה מקום המוכן לה כנגד פתחו של היכל. ומיהו לר' אושעיא דאמר בר"פ בתרא דזבחים דשרפה שלא כנגד הפתח כשרה צ"ל דחוץ מגתה היינו לפנים מן החומה משום דבעי' והוציא אותה אל מחוץ למחנה וריש לקיש מפ' התם חוץ ממקום הבדוק לה כלומר שיש תחתיו חלל מפני קבר התהום ור' יוחנן פליג עליה משום דאין זה אלא מעלה בעלמא ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 4:2:2
@@ -749,7 +749,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/4:3:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/4:3:1)
 
 
-**ולשתות מדמה כשרה.**כצ"ל וכמו שפי' רעז"ל. וכן גירסת הרמב"ם ז"ל ג"כ שם ביד פ"ד וז"ל שחטה ע"מ לאכול מבשרה או לשתות מדמה כשרה לפי שלא נאמר בה ריח ניחוח ע"כ. אמנם מתוך פירושו כאן במשנה משמע קצת שהיה גורס בתחלה בילדותו פסולה וז"ל ואשר חייב שנפסול אותה אם חשב לאכול ממנה ואפילו אצל חכמים לפי שלא בא לריח ניחוח ע"כ. ומ"מ יש ספק אצלי אם היה צריך להגיה לשונו ז"ל כך ואשר חייב שלא נפסול אותה אם חשב לאכול ממנה ואפילו אצל חכמים לפי שלא נאמר בה לריח ניחוח. אחר זמן רב בא לידי תוספות יום טוב והילך לשונו על מנת לאכול מבשרה וכו'. ר' אליעזר אומר אין מחשבה פוסלת כו' עד ומה מאד נדחק הכ"מ בפירוש ר"א דהכא בפ"ד מה"פ ובלי ספק דאשתמיטתיה פי' הר"ש והר"ב ז"ל ע"כ. ולע"ד נראה דתירוצו השני שכתב שם אינו דחוק וזה כל לשונו ומה שכתב ע"מ לאכול מבשרה וכו' שם שחטה ע"מ לאכול מבשרה או לשתות מדמה כשרה כך היא גירסת רבינו ז"ל ואע"ג דמסיים בה ר' אליעזר אומר אין מחשבה פוסלת בפרה צריך לומר דלאו אמאי דסמיך לי' קאי דא"כ היינו ת"ק אלא אריש פירקא קאי דקתני שחטה שלא לשמה וכו' פסולה. ועוד י"ל דת"ק לא מכשר אלא בע"מ לאכול מבשרה או לשתות מדמה משמע הא שאר מחשבות פוסלות בה ור' אליעזר פליג ואמר דאין שום מחשבה פוסלת בה ע"כ. וי"ס ר' אלעזר בלתי יו"ד:
+**ולשתות מדמה כשרה.** כצ"ל וכמו שפי' רעז"ל. וכן גירסת הרמב"ם ז"ל ג"כ שם ביד פ"ד וז"ל שחטה ע"מ לאכול מבשרה או לשתות מדמה כשרה לפי שלא נאמר בה ריח ניחוח ע"כ. אמנם מתוך פירושו כאן במשנה משמע קצת שהיה גורס בתחלה בילדותו פסולה וז"ל ואשר חייב שנפסול אותה אם חשב לאכול ממנה ואפילו אצל חכמים לפי שלא בא לריח ניחוח ע"כ. ומ"מ יש ספק אצלי אם היה צריך להגיה לשונו ז"ל כך ואשר חייב שלא נפסול אותה אם חשב לאכול ממנה ואפילו אצל חכמים לפי שלא נאמר בה לריח ניחוח. אחר זמן רב בא לידי תוספות יום טוב והילך לשונו על מנת לאכול מבשרה וכו'. ר' אליעזר אומר אין מחשבה פוסלת כו' עד ומה מאד נדחק הכ"מ בפירוש ר"א דהכא בפ"ד מה"פ ובלי ספק דאשתמיטתיה פי' הר"ש והר"ב ז"ל ע"כ. ולע"ד נראה דתירוצו השני שכתב שם אינו דחוק וזה כל לשונו ומה שכתב ע"מ לאכול מבשרה וכו' שם שחטה ע"מ לאכול מבשרה או לשתות מדמה כשרה כך היא גירסת רבינו ז"ל ואע"ג דמסיים בה ר' אליעזר אומר אין מחשבה פוסלת בפרה צריך לומר דלאו אמאי דסמיך לי' קאי דא"כ היינו ת"ק אלא אריש פירקא קאי דקתני שחטה שלא לשמה וכו' פסולה. ועוד י"ל דת"ק לא מכשר אלא בע"מ לאכול מבשרה או לשתות מדמה משמע הא שאר מחשבות פוסלות בה ור' אליעזר פליג ואמר דאין שום מחשבה פוסלת בה ע"כ. וי"ס ר' אלעזר בלתי יו"ד:
 
 
 
@@ -768,7 +768,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/4:4:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/4:4:2)
 
 
-**נמצאה חומרה קולה.**כצ"ל:
+**נמצאה חומרה קולה.** כצ"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 4:4:3
@@ -784,7 +784,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/4:4:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/4:4:4)
 
 
-**המלאכה פוסלת בה עד שתעשה אפר.**יש ספרים שאינם גורסין כל זה וכתב החכם הר"ם ז"ל נ"ל שהם יותר מדוייקים משום דאי גרסי ליה א"כ עד שתיעשה אפר קאי אכולהו ובספרי קתני דשרפתה כשרה בלילה. עכ"ל ז"ל:
+**המלאכה פוסלת בה עד שתעשה אפר.** יש ספרים שאינם גורסין כל זה וכתב החכם הר"ם ז"ל נ"ל שהם יותר מדוייקים משום דאי גרסי ליה א"כ עד שתיעשה אפר קאי אכולהו ובספרי קתני דשרפתה כשרה בלילה. עכ"ל ז"ל:
 
 
 
@@ -798,7 +798,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:1:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:1:1)
 
 
-**המביא כלי חרס וכו'.**שיעורו הרוצה לילך להביא כלי חרס וכו':
+**המביא כלי חרס וכו'.** שיעורו הרוצה לילך להביא כלי חרס וכו':
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:1:2
@@ -806,7 +806,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:1:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:1:2)
 
 
-**טובל ולן על הכבשן.**ואם לן עד שלא טבל פלוגתא בתוספתא רבי מטמא ור' יוסי ב"ר יהודה אומר אם לא היה בחזקת המשתמר טמא אע"פ שטבל אח"כ:
+**טובל ולן על הכבשן.** ואם לן עד שלא טבל פלוגתא בתוספתא רבי מטמא ור' יוסי ב"ר יהודה אומר אם לא היה בחזקת המשתמר טמא אע"פ שטבל אח"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:1:3
@@ -814,7 +814,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:1:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:1:3)
 
 
-**ר' יוסי אומר מן הסדר השלישי.**בתוספתא ר"ש ב"ר יהודה אומר משום ר"ש בש"א מן הסדר השלישי ובה"א מן הסדר השני זו משנה ראשונה רבותינו אומרים פותח ונוטל ואינו נמנע. והגיה הר"ר יהוסף ז"ל מסדר השני. מסדר השלישי:
+**ר' יוסי אומר מן הסדר השלישי.** בתוספתא ר"ש ב"ר יהודה אומר משום ר"ש בש"א מן הסדר השלישי ובה"א מן הסדר השני זו משנה ראשונה רבותינו אומרים פותח ונוטל ואינו נמנע. והגיה הר"ר יהוסף ז"ל מסדר השני. מסדר השלישי:
 
 
 
@@ -825,7 +825,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:2:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:2:1)
 
 
-**אם לאסוף.**כצ"ל. ואח"כ מצאתי שהגיה הר"ר יהוסף אשכנזי ז"ל אם הוסיף:
+**אם לאסוף.** כצ"ל. ואח"כ מצאתי שהגיה הר"ר יהוסף אשכנזי ז"ל אם הוסיף:
 
 
 
@@ -836,7 +836,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:3:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:3:1)
 
 
-**קירויה שהטבילוה וכו'.**וכתב הרא"ש ז"ל ומצאתי בפי' הרמב"ם ז"ל שהטבילוה במים שהן ראויין לקדש מקדשין בה עד שתיטמא אע"פ שדרך הקירוי' כשתמיד שואבין בה מים היא מתלחלחת ובולעת המים אפילו הכי מקדשים בה תמיד עד שתיטמא ולא חיישינן למים הנבלעים בתוכה דכיון שהם מים הראויין לקדש לא נפסלו מחמת שנבלעו אבל נטמאת פולטת מים טמאים ור' יהושע סבר אם יש לקדש בה קודם שנטמאת ולא נחוש למשקה שבתוכה אף אחר שנטמאת לא נחוש להן לפי שטהרו ואם נחוש להם אחר טומאה ולא נקדש בה מחמת המשקים אע"פ שטהרו א"כ אף קודם שנטמאת נמי ורבנן סברי דלא טהרו כיון שהיו בליעין בדופני הכלי ועל הגירסא הראשונה קשה דיש להחמיר במים שאינם ראויין לקדש כמו בטמאים דמים חיים בעינן ועוד שהיה לו לשנות שנגבה ע"כ. וכן מצאתי הגירסא ג"כ אני הדיוט בירושלמי דעירובין פ' כל גגות דף כ"ה ובס"פ חומר בקדש דף ע"ט ור' יוחנן ס"ל התם לחומרא אין מקדשין בה לא בתחלה ולא בסוף:
+**קירויה שהטבילוה וכו'.** וכתב הרא"ש ז"ל ומצאתי בפי' הרמב"ם ז"ל שהטבילוה במים שהן ראויין לקדש מקדשין בה עד שתיטמא אע"פ שדרך הקירוי' כשתמיד שואבין בה מים היא מתלחלחת ובולעת המים אפילו הכי מקדשים בה תמיד עד שתיטמא ולא חיישינן למים הנבלעים בתוכה דכיון שהם מים הראויין לקדש לא נפסלו מחמת שנבלעו אבל נטמאת פולטת מים טמאים ור' יהושע סבר אם יש לקדש בה קודם שנטמאת ולא נחוש למשקה שבתוכה אף אחר שנטמאת לא נחוש להן לפי שטהרו ואם נחוש להם אחר טומאה ולא נקדש בה מחמת המשקים אע"פ שטהרו א"כ אף קודם שנטמאת נמי ורבנן סברי דלא טהרו כיון שהיו בליעין בדופני הכלי ועל הגירסא הראשונה קשה דיש להחמיר במים שאינם ראויין לקדש כמו בטמאים דמים חיים בעינן ועוד שהיה לו לשנות שנגבה ע"כ. וכן מצאתי הגירסא ג"כ אני הדיוט בירושלמי דעירובין פ' כל גגות דף כ"ה ובס"פ חומר בקדש דף ע"ט ור' יוחנן ס"ל התם לחומרא אין מקדשין בה לא בתחלה ולא בסוף:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:3:2
@@ -852,7 +852,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:3:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:3:3)
 
 
-**קירויה**כהאי דתנינן הכא קירויה שהטבילוה במים שהן ראויין לקדש מקדשין בה עד שתטמא נטמאה אין מקדשין בה ר' יהושע אומר אם מקדשין בתחלה אף בסוף ואם אינם מקדשין בה בסוף אף לא בתחלה בין כך ובין כך לא יאסוף לתוכה מים מקודשין ר' יוחנן אמר חומרא אין מקדשין בה לא בתחלה ולא בסוף:
+**קירויה** כהאי דתנינן הכא קירויה שהטבילוה במים שהן ראויין לקדש מקדשין בה עד שתטמא נטמאה אין מקדשין בה ר' יהושע אומר אם מקדשין בתחלה אף בסוף ואם אינם מקדשין בה בסוף אף לא בתחלה בין כך ובין כך לא יאסוף לתוכה מים מקודשין ר' יוחנן אמר חומרא אין מקדשין בה לא בתחלה ולא בסוף:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:3:4
@@ -860,7 +860,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:3:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:3:4)
 
 
-**מבוי**כהאי דתנינן בפ' כל גגות וכן מבוי שניטלה קורתו או לחיו וכו' ר' יוחנן אמר חומרין אסורין בין בשבת זו בין בשבת הבאה ע"כ והתם מפרש נמי גר ועם הארץ מן הברייתות ור' יוחנן מחמיר כדאיתא התם:
+**מבוי** כהאי דתנינן בפ' כל גגות וכן מבוי שניטלה קורתו או לחיו וכו' ר' יוחנן אמר חומרין אסורין בין בשבת זו בין בשבת הבאה ע"כ והתם מפרש נמי גר ועם הארץ מן הברייתות ור' יוחנן מחמיר כדאיתא התם:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:3:5
@@ -868,7 +868,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:3:5](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:3:5)
 
 
-**וראיתי**שהגיה ה"ר יהוסף ז"ל שתיטמא:
+**וראיתי** שהגיה ה"ר יהוסף ז"ל שתיטמא:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:3:6
@@ -876,7 +876,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:3:6](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:3:6)
 
 
-**נטמאת וכו': אם מקדש הוא בה.**מחק מלת הוא:
+**נטמאת וכו': אם מקדש הוא בה.** מחק מלת הוא:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:3:7
@@ -884,7 +884,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:3:7](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:3:7)
 
 
-**אף בסוף יקדש בה.**מחק מלות יקדש בה:
+**אף בסוף יקדש בה.** מחק מלות יקדש בה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:3:8
@@ -892,7 +892,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:3:8](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:3:8)
 
 
-**בין כך ובין כך לא יוסיף בה מים מקודשים**ע"כ:
+**בין כך ובין כך לא יוסיף בה מים מקודשים** ע"כ:
 
 
 
@@ -903,7 +903,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:4:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:4:1)
 
 
-**שפופרת וכו'.**ובערוך בערך שפופרת פי' שפופרת שחתכה לחטאת פי' קנה חלול מתוקן להדליק בו אש של פרה וי"א שיש לו פקק מצד אחד שמתוקן להשים בו אפר פרה ע"כ:
+**שפופרת וכו'.** ובערוך בערך שפופרת פי' שפופרת שחתכה לחטאת פי' קנה חלול מתוקן להדליק בו אש של פרה וי"א שיש לו פקק מצד אחד שמתוקן להשים בו אפר פרה ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:4:2
@@ -911,7 +911,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:4:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:4:2)
 
 
-**ר' אליעזר אומר יטביל מיד**ואם כנס לתוכה מי חטאת או אפר חטאת עד שלא יטבילנה פלוגתא בתוספתא ר"ש מטהר וחכמים מטמאין:
+**ר' אליעזר אומר יטביל מיד** ואם כנס לתוכה מי חטאת או אפר חטאת עד שלא יטבילנה פלוגתא בתוספתא ר"ש מטהר וחכמים מטמאין:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:4:3
@@ -927,7 +927,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:4:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:4:4)
 
 
-**ר' יהושע אומר יטמא ויטביל.**ובכך איכא הכירא שפירא לצדוקים שהפרה נעשית בט"י שהרי טימא אותו טומאה גמורה הצריכה הערב שמש וכאן ישתמשו בה טבולת יום הוי היכר יפה דבענין אחר ליכא הכירא וכו' כדפי' רעז"ל:
+**ר' יהושע אומר יטמא ויטביל.** ובכך איכא הכירא שפירא לצדוקים שהפרה נעשית בט"י שהרי טימא אותו טומאה גמורה הצריכה הערב שמש וכאן ישתמשו בה טבולת יום הוי היכר יפה דבענין אחר ליכא הכירא וכו' כדפי' רעז"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:4:5
@@ -935,7 +935,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:4:5](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:4:5)
 
 
-**הכל כשרין לק"ש.**והכל לאתויי אשה וקטן ולענין הזאה תנן בס"פ בתרא דמכלתין דהוי איפכא דאשה פסולה להזות וקטן כשר להזות וכתבו תוס' ז"ל שם בפ' טרף בקלפי הכל כשרין לקדש פי' רש"י ז"ל המים על האפר ובמסכת פרה בכמה דוכתי משמע שהיו נותנין האפר על המים והא דכתיב ולקחו לטמא מעפר שרפת החטאת ונתן עליו מים חיים אל כלי דמשמע מים על האפר יש לפ' ונתן עליו בשבילו יתן מים חיים אל כלי ואדרבא משמע שהמים נוגעים בכלי והאפר נותן עליהם מלמעלה ע"כ:
+**הכל כשרין לק"ש.** והכל לאתויי אשה וקטן ולענין הזאה תנן בס"פ בתרא דמכלתין דהוי איפכא דאשה פסולה להזות וקטן כשר להזות וכתבו תוס' ז"ל שם בפ' טרף בקלפי הכל כשרין לקדש פי' רש"י ז"ל המים על האפר ובמסכת פרה בכמה דוכתי משמע שהיו נותנין האפר על המים והא דכתיב ולקחו לטמא מעפר שרפת החטאת ונתן עליו מים חיים אל כלי דמשמע מים על האפר יש לפ' ונתן עליו בשבילו יתן מים חיים אל כלי ואדרבא משמע שהמים נוגעים בכלי והאפר נותן עליהם מלמעלה ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:4:6
@@ -959,7 +959,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:4:8](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:4:8)
 
 
-**טהור להכשיר**את האשה דאי למעוטי טמא פשיטא דחטאת קרייה רחמנא ע"כ פי' לפירושו דאמרי' התם בפ' טרף בקלפי כל הפרשה כולה יש משמע מוציא מידי משמע ויש משמע ממילא פי' שאינו מוציא מיד משמע אחר אלא עומד במקומו ואינו מוציא מכלל משמע מקרא שלפניו ולפי סדורן יש לך להבין מי הוא המוציא מכלל חברו ומי משמע ממילא והתם דריש לכולה אבל אינך יכול לאחוז דרך אחד לכל המקראות שיהיו כולן מוציאין זה מיד זה או כולן מתקיימין ושוין זה אחר זה ע"ש עוד דאין להאריך כאן:
+**טהור להכשיר** את האשה דאי למעוטי טמא פשיטא דחטאת קרייה רחמנא ע"כ פי' לפירושו דאמרי' התם בפ' טרף בקלפי כל הפרשה כולה יש משמע מוציא מידי משמע ויש משמע ממילא פי' שאינו מוציא מיד משמע אחר אלא עומד במקומו ואינו מוציא מכלל משמע מקרא שלפניו ולפי סדורן יש לך להבין מי הוא המוציא מכלל חברו ומי משמע ממילא והתם דריש לכולה אבל אינך יכול לאחוז דרך אחד לכל המקראות שיהיו כולן מוציאין זה מיד זה או כולן מתקיימין ושוין זה אחר זה ע"ש עוד דאין להאריך כאן:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:4:9
@@ -967,7 +967,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:4:9](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:4:9)
 
 
-**חוץ מחש"ו.**ר' ישמעאל ס"ל בתוספתא דחש"ו שקדשו ואחרים רואין אותם קדושין כשר וה"נ אם הזו ואחרים רואין אותם הזאתם כשרה:
+**חוץ מחש"ו.** ר' ישמעאל ס"ל בתוספתא דחש"ו שקדשו ואחרים רואין אותם קדושין כשר וה"נ אם הזו ואחרים רואין אותם הזאתם כשרה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:4:10
@@ -975,7 +975,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:4:10](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:4:10)
 
 
-**ופוסל באשה.**דאם איתא וכו' לשון ר"ע ז"ל אמר המלקט והיינו נמי טעמא דפוסל באנדרוגינוס מפני שהוא ספק אשה:
+**ופוסל באשה.** דאם איתא וכו' לשון ר"ע ז"ל אמר המלקט והיינו נמי טעמא דפוסל באנדרוגינוס מפני שהוא ספק אשה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:4:11
@@ -991,7 +991,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:4:12](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:4:12)
 
 
-**וטומטום**קתני בתוספתא דפסול מפני שהוא ספק ערל והערל פסול לקדש. והקשו תוס' ז"ל שם בפ' טרף בקלפי תימה לי דהני תרי משניות דהכל כשרין לקדש ודהכל כשרין להזות מ"ש דבקדוש לא קתני טומטום בהדי אשה ואנדרוגינוס כדקתני גבי הזאה וי"ל דת"ק דר' יהודה נמי פסיל ליה לטומטום לקדש מפני שהוא ספק ערל וערל שקדש קדושו פסול אנדרוגינוס שקדש קדושו כשר מפני שהוא ספק אשה ר' יהודה פוסל באשה ובאנדרוגינוס ות"ק דר' יהודה דמתני' היינו ת"ק דר' יהודה דברייתא דבפ' הערל דס"ל כר' עקיבא דמרבי לערל כי טמא והא דלא קתני ת"ק חוץ מטומטום י"ל אין למדין מן הכללות אפילו במקום שנאמר בהן חוץ מחש"ו ושייר ערל וטמא וטומטום עכ"ל ז"ל:
+**וטומטום** קתני בתוספתא דפסול מפני שהוא ספק ערל והערל פסול לקדש. והקשו תוס' ז"ל שם בפ' טרף בקלפי תימה לי דהני תרי משניות דהכל כשרין לקדש ודהכל כשרין להזות מ"ש דבקדוש לא קתני טומטום בהדי אשה ואנדרוגינוס כדקתני גבי הזאה וי"ל דת"ק דר' יהודה נמי פסיל ליה לטומטום לקדש מפני שהוא ספק ערל וערל שקדש קדושו פסול אנדרוגינוס שקדש קדושו כשר מפני שהוא ספק אשה ר' יהודה פוסל באשה ובאנדרוגינוס ות"ק דר' יהודה דמתני' היינו ת"ק דר' יהודה דברייתא דבפ' הערל דס"ל כר' עקיבא דמרבי לערל כי טמא והא דלא קתני ת"ק חוץ מטומטום י"ל אין למדין מן הכללות אפילו במקום שנאמר בהן חוץ מחש"ו ושייר ערל וטמא וטומטום עכ"ל ז"ל:
 
 
 
@@ -1002,7 +1002,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:5:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:5:1)
 
 
-**אין מצילין בצמיד פתיל אלא כלים**דאם אינו כלי הוי כמו אוכלין שגבלן בטיט ומקבלין טומאה:
+**אין מצילין בצמיד פתיל אלא כלים** דאם אינו כלי הוי כמו אוכלין שגבלן בטיט ומקבלין טומאה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:5:2
@@ -1010,7 +1010,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:5:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:5:2)
 
 
-**שאין מצילין מיד כלי חרס אלא כלים.**לענין תוכו ולא תוך תוכו. אלא כלים אבל מחיצה לא מצלה. הרא"ש ז"ל. ונלע"ד דלהאי פירושא ניחא קצת דקתני שאין מצילין דאילו לפירוש שהעתיק רעז"ל ה"ל למיתני שאין ניצולין. וביד ר"פ ששי דהלכות פרה אדומה ס"ל דלאו דוקא קתני בכל הכלים מקדשין דה"ה למילוי והזיה:
+**שאין מצילין מיד כלי חרס אלא כלים.** לענין תוכו ולא תוך תוכו. אלא כלים אבל מחיצה לא מצלה. הרא"ש ז"ל. ונלע"ד דלהאי פירושא ניחא קצת דקתני שאין מצילין דאילו לפירוש שהעתיק רעז"ל ה"ל למיתני שאין ניצולין. וביד ר"פ ששי דהלכות פרה אדומה ס"ל דלאו דוקא קתני בכל הכלים מקדשין דה"ה למילוי והזיה:
 
 
 
@@ -1021,7 +1021,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:6:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:6:1)
 
 
-**ביצת היוצרים.**מה שפי' רעז"ל הוא פי' הערוך אבל הרמב"ם והרא"ש ז"ל פירשו היוצרים עושין חומר עגול כמין ביצה ומייבשו וכשרוצה לעשות ממנו כלי שורהו במים ויש לו בית קבול:
+**ביצת היוצרים.** מה שפי' רעז"ל הוא פי' הערוך אבל הרמב"ם והרא"ש ז"ל פירשו היוצרים עושין חומר עגול כמין ביצה ומייבשו וכשרוצה לעשות ממנו כלי שורהו במים ויש לו בית קבול:
 
 
 
@@ -1032,7 +1032,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:7:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:7:1)
 
 
-**אין ממלאין בה.**ס"א ממנה וכן כתוב בכל הספרים במתני' דבפ"ד דמס' מקואות:
+**אין ממלאין בה.** ס"א ממנה וכן כתוב בכל הספרים במתני' דבפ"ד דמס' מקואות:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:7:2
@@ -1051,7 +1051,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:9:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:9:1)
 
 
-**וכן שתי עריבות.**כלומר שתי חתיכות של עריבות:
+**וכן שתי עריבות.** כלומר שתי חתיכות של עריבות:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:9:2
@@ -1059,7 +1059,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:9:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/5:9:2)
 
 
-**וכן השוקת שנחלקה.**לשון הרמב"ם ז"ל שם ביד ונתן אפר בחלק אחד מהם המים שביניהם אינם מקודשין וכתוב שם בהשגות אמר אברהם איני יודע מה טיבו של חלק אחד בכאן שלא באה זו הפסקא אלא ללמד שאינו נעשה שוקת כלי בחיבור שתי אבנים או בחבור שתי חתיכות של עריבות או אפילו היה שוקת כלי ונחלק אע"פ שחברו אם לא חברם בסיד ובגבסיס כדי שינטלו כאחד אינו כלי לקדש בו ע"כ:
+**וכן השוקת שנחלקה.** לשון הרמב"ם ז"ל שם ביד ונתן אפר בחלק אחד מהם המים שביניהם אינם מקודשין וכתוב שם בהשגות אמר אברהם איני יודע מה טיבו של חלק אחד בכאן שלא באה זו הפסקא אלא ללמד שאינו נעשה שוקת כלי בחיבור שתי אבנים או בחבור שתי חתיכות של עריבות או אפילו היה שוקת כלי ונחלק אע"פ שחברו אם לא חברם בסיד ובגבסיס כדי שינטלו כאחד אינו כלי לקדש בו ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 5:9:3
@@ -1097,7 +1097,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/6:1:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/6:1:2)
 
 
-**לפי שאי אפשר.**היא גירסת הרמב"ם ז"ל ופירושו וכתב עליו הרא"ש ז"ל וקשיא לי אמאי לא עריב זקפה בהדי כיסה והגיף וגם התוספתא מוכחת כפי' הר"ש ז"ל ע"כ. ולדעת הרמב"ם ז"ל י"ל דלא כייל לה בהדי הנך משום דבעי למיתני בהדה זקפה לתוך ידו וכן מצאתי אח"כ שכתב מהרי"ק ז"ל בפ"א דהלכות פרה אדומה סי' ח':
+**לפי שאי אפשר.** היא גירסת הרמב"ם ז"ל ופירושו וכתב עליו הרא"ש ז"ל וקשיא לי אמאי לא עריב זקפה בהדי כיסה והגיף וגם התוספתא מוכחת כפי' הר"ש ז"ל ע"כ. ולדעת הרמב"ם ז"ל י"ל דלא כייל לה בהדי הנך משום דבעי למיתני בהדה זקפה לתוך ידו וכן מצאתי אח"כ שכתב מהרי"ק ז"ל בפ"א דהלכות פרה אדומה סי' ח':
 
 
 
@@ -1108,7 +1108,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/6:2:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/6:2:1)
 
 
-**היה קדוש צף וכו'.**ונלע"ד דאיצטריך ליה לתנא לאשמועי' פלוגתא דר"מ ור"ש אחכמים בתרתי רישא לאשמעינן כחן דחכמים דאפילו בצף על פני המים כל שנגע במים אין מקדשין בו וסיפא לאשמעינן כחן דר"מ ור"ש דאפילו בנמצא האפר למטן שרוי ביותר אפ"ה מנגב ומקדש ומשום דהלכה כחכמים משום הכי הרמב"ם ז"ל לא הביא ביד רק רישא דצף על פני המים לאשמעינן דכל שנגע במים אין מקדשין בו וכ"ש בנמצא אפר למטן דאין מנגבו לקדש בו:
+**היה קדוש צף וכו'.** ונלע"ד דאיצטריך ליה לתנא לאשמועי' פלוגתא דר"מ ור"ש אחכמים בתרתי רישא לאשמעינן כחן דחכמים דאפילו בצף על פני המים כל שנגע במים אין מקדשין בו וסיפא לאשמעינן כחן דר"מ ור"ש דאפילו בנמצא האפר למטן שרוי ביותר אפ"ה מנגב ומקדש ומשום דהלכה כחכמים משום הכי הרמב"ם ז"ל לא הביא ביד רק רישא דצף על פני המים לאשמעינן דכל שנגע במים אין מקדשין בו וכ"ש בנמצא אפר למטן דאין מנגבו לקדש בו:
 
 
 
@@ -1119,7 +1119,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/6:4:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/6:4:1)
 
 
-**ועלי אגוז.**בפ' שביעי דעדיות בעדות ר' צדוק על זוחלין שלקחן בעלה אגוז פי' הרמב"ם ז"ל דעלה אגוז היינו קליפה החיצונה הירוקה של האגוז ואשמועינן דלא הוי בית קבול וכן פי' שם ג"כ ר"ע ז"ל. ועיין על משנה זו בבית יוסף יורה דעה סי' ר"א רמ"ו ע"א ובתשובות הרא"ש ז"ל כלל ל"א סי' ד':
+**ועלי אגוז.** בפ' שביעי דעדיות בעדות ר' צדוק על זוחלין שלקחן בעלה אגוז פי' הרמב"ם ז"ל דעלה אגוז היינו קליפה החיצונה הירוקה של האגוז ואשמועינן דלא הוי בית קבול וכן פי' שם ג"כ ר"ע ז"ל. ועיין על משנה זו בבית יוסף יורה דעה סי' ר"א רמ"ו ע"א ובתשובות הרא"ש ז"ל כלל ל"א סי' ד':
 
 
 
@@ -1130,7 +1130,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/6:5:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/6:5:1)
 
 
-**או לתוך הגבי.**כך הגיה הר"ר יהוסף ז"ל ומחק המ"ם.
+**או לתוך הגבי.** כך הגיה הר"ר יהוסף ז"ל ומחק המ"ם.
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 6:5:2
@@ -1146,7 +1146,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/6:5:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/6:5:3)
 
 
-**פסולין לזבים לטבילה.**מפני שלא נתמלאו בכלי לא קאי אזבין דמים שאובים פסולים לכל הטמאים אלא שב אמצורעים:
+**פסולין לזבים לטבילה.** מפני שלא נתמלאו בכלי לא קאי אזבין דמים שאובים פסולים לכל הטמאים אלא שב אמצורעים:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 6:5:4
@@ -1154,7 +1154,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/6:5:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/6:5:4)
 
 
-**ולקדש בהן מי חטאת.**דבעינן שילקחו ממקורם בכלי דכתיב מים חיים אל כלי. הרמב"ם ז"ל. וכתב הר"ן ז"ל בפ' במה אשה דף קכ"ז דמדקתני הכא המפנה את המעין לתוך הגת או לתוך הגבים פסולים לזבים ולמצורעים ולקדש בהן מי חטאת אלמא לשאר כל אדם כשר אע"פ שהוא אשבורן ע"כ ועיין עוד במ"ש בשמו ז"ל ספ"ק דמקואות וגם שם בפרק חמישי סי' ד':
+**ולקדש בהן מי חטאת.** דבעינן שילקחו ממקורם בכלי דכתיב מים חיים אל כלי. הרמב"ם ז"ל. וכתב הר"ן ז"ל בפ' במה אשה דף קכ"ז דמדקתני הכא המפנה את המעין לתוך הגת או לתוך הגבים פסולים לזבים ולמצורעים ולקדש בהן מי חטאת אלמא לשאר כל אדם כשר אע"פ שהוא אשבורן ע"כ ועיין עוד במ"ש בשמו ז"ל ספ"ק דמקואות וגם שם בפרק חמישי סי' ד':
 
 
 
@@ -1168,7 +1168,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:1:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:1:1)
 
 
-**חמשה שמלאו חמש חביות**גרסי' דחבית לשון נקבה:
+**חמשה שמלאו חמש חביות** גרסי' דחבית לשון נקבה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 7:1:2
@@ -1176,7 +1176,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:1:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:1:2)
 
 
-**לקדשן חמשה קדושין.**פי' לקדש כל חבית בפני עצמו:
+**לקדשן חמשה קדושין.** פי' לקדש כל חבית בפני עצמו:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 7:1:3
@@ -1184,7 +1184,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:1:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:1:3)
 
 
-**ונמלכו לקדשן קדוש אחד.**פי' לערות שלשתן בכלי גדול ולקדש הכל בבת אחת כשרין. וכן נמי בתוספתא ר' יהודה:
+**ונמלכו לקדשן קדוש אחד.** פי' לערות שלשתן בכלי גדול ולקדש הכל בבת אחת כשרין. וכן נמי בתוספתא ר' יהודה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 7:1:4
@@ -1192,7 +1192,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:1:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:1:4)
 
 
-**ר' יהודה**אומר ממלא אדם חבית ממעין זה וחבית ממעין זה ונותן אותן בשוקת אלמא אין צריך למלאותו באותו שוקת עצמו. גליון ה"ר יהוסף ז"ל:
+**ר' יהודה** אומר ממלא אדם חבית ממעין זה וחבית ממעין זה ונותן אותן בשוקת אלמא אין צריך למלאותו באותו שוקת עצמו. גליון ה"ר יהוסף ז"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 7:1:5
@@ -1200,7 +1200,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:1:5](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:1:5)
 
 
-**ונמלך לקדשן קדוש אחד אין כשר אלא אחרון.**פי' אע"פ שנמלך אין כשר אלא אחרון. או. צריך למחוק מלת או:
+**ונמלך לקדשן קדוש אחד אין כשר אלא אחרון.** פי' אע"פ שנמלך אין כשר אלא אחרון. או. צריך למחוק מלת או:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 7:1:6
@@ -1219,7 +1219,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:2:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:2:1)
 
 
-**בין לו בין לאחר.**דאע"פ שאין מלאכת הקדוש פוסלת במים של אחר כיון שהוא ממלא המים פוסלן במלאכה אפילו הן של אחר. הרא"ש ז"ל. ועיין שם בהשגות פ"ז שהוא סובר שלא משום מלאכה הוא נפסל אלא משום היסח הדעת שהוא שרש פיסול המלאכה והוא נקרא על שמה וכל מקום שתמצא פיסול ע"ש מלאכה לא תתלה אותו אלא על היסח הדעת חוץ מן העושה מלאכה בגוף המים ובגוף האפר שנפסלין אפילו לא הסיח דעתו מהן מ"ט כתחלתה של פרה שהמלאכה פוסלת בה ויש לזה שורש וכו' ע"ש:
+**בין לו בין לאחר.** דאע"פ שאין מלאכת הקדוש פוסלת במים של אחר כיון שהוא ממלא המים פוסלן במלאכה אפילו הן של אחר. הרא"ש ז"ל. ועיין שם בהשגות פ"ז שהוא סובר שלא משום מלאכה הוא נפסל אלא משום היסח הדעת שהוא שרש פיסול המלאכה והוא נקרא על שמה וכל מקום שתמצא פיסול ע"ש מלאכה לא תתלה אותו אלא על היסח הדעת חוץ מן העושה מלאכה בגוף המים ובגוף האפר שנפסלין אפילו לא הסיח דעתו מהן מ"ט כתחלתה של פרה שהמלאכה פוסלת בה ויש לזה שורש וכו' ע"ש:
 
 
 
@@ -1230,7 +1230,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:3:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:3:1)
 
 
-**באחת ידו.**שפיר טפי הוה לן למיתני הכא וגם במתני' דלעיל בידו אחת וכן הוא גם כן בסדר טהרות אשר בו פי' רבינו שמשון ז"ל. וכן כתבתי לעיל בסמוך בשם תוי"ט שהיא גירסת מהר"ם ז"ל בכוליה פרקין. וכן הגיה ה"ר יהוסף ז"ל:
+**באחת ידו.** שפיר טפי הוה לן למיתני הכא וגם במתני' דלעיל בידו אחת וכן הוא גם כן בסדר טהרות אשר בו פי' רבינו שמשון ז"ל. וכן כתבתי לעיל בסמוך בשם תוי"ט שהיא גירסת מהר"ם ז"ל בכוליה פרקין. וכן הגיה ה"ר יהוסף ז"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 7:3:2
@@ -1238,7 +1238,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:3:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:3:2)
 
 
-**שלו פסול.**פי' הרמב"ם ז"ל שם פ"ח סי' ד' שהרי נפסלו המים של עצמו בעסק שנתקדש בקדוש חברו ע"כ. וכתב שם מהרי"ק ז"ל ורבינו שמשון ז"ל שפירש הטעם משום דשמא המלאכה קדמה לקדוש ונפסלו המים קודם שישליכו בהן האפר הוא כדרך רבינו אלא שרבינו ז"ל לא תלה הטעם בשמא כי התחלת ההשתדלות ודאי יהיה קודם ומאז חשיב מלאכה לפסול ע"כ:
+**שלו פסול.** פי' הרמב"ם ז"ל שם פ"ח סי' ד' שהרי נפסלו המים של עצמו בעסק שנתקדש בקדוש חברו ע"כ. וכתב שם מהרי"ק ז"ל ורבינו שמשון ז"ל שפירש הטעם משום דשמא המלאכה קדמה לקדוש ונפסלו המים קודם שישליכו בהן האפר הוא כדרך רבינו אלא שרבינו ז"ל לא תלה הטעם בשמא כי התחלת ההשתדלות ודאי יהיה קודם ומאז חשיב מלאכה לפסול ע"כ:
 
 
 
@@ -1249,7 +1249,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:4:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:4:1)
 
 
-**קדש לי ואקדש לך.**אשר קידש באחרונה הוא קדוש פסול לפי שהוא מקדש בשכר שפורע לראשון חובו בקדוש הזה שהוא תמורת מה שקדם הראשון וקדש לזה מימיו וקיימא לן דהנוטל שכר לקדש מימיו מי מערה ואפרו אפר מקלה ואם אמר איש לאיש מלא לי ואמלא לך הנה אשר מילא תחלה פסול להיות כוונתו בעת המלוי שימלא לו הוא תמורת מה שמילא לו והוי כאילו מילא לו ולאחר בבת אחת דתנן לעיל שהוא פסול ואשר ימלא באחרונה כשר לפי שהוא ממלא בשכר שהוא מותר למלאות בשכר:
+**קדש לי ואקדש לך.** אשר קידש באחרונה הוא קדוש פסול לפי שהוא מקדש בשכר שפורע לראשון חובו בקדוש הזה שהוא תמורת מה שקדם הראשון וקדש לזה מימיו וקיימא לן דהנוטל שכר לקדש מימיו מי מערה ואפרו אפר מקלה ואם אמר איש לאיש מלא לי ואמלא לך הנה אשר מילא תחלה פסול להיות כוונתו בעת המלוי שימלא לו הוא תמורת מה שמילא לו והוי כאילו מילא לו ולאחר בבת אחת דתנן לעיל שהוא פסול ואשר ימלא באחרונה כשר לפי שהוא ממלא בשכר שהוא מותר למלאות בשכר:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 7:4:2
@@ -1257,7 +1257,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:4:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:4:2)
 
 
-**קדש לי ואמלא לך שניהם כשרים.**שהמלאכה אינה פוסלת הקדוש והמלוי בשכר מותר. הרמב"ם ז"ל. וכתב מהרי"ק ז"ל שם פ"ח סימן ו' ואין להקשות גם קדוש ראשון הוא בשכר מה שקדש לו חבירו דשאני התם דבשעה שקדש לא נתן לו דבר אע"פ שאמר לתת לו לא מיקרי עושה בשכר ומאחר שנעשה הקדוש בהכשר אינו חוזר ונפסל כשיתן לו וכ"ש שכיון שהקדוש השני פסול נמצא שלא עשה לו כלום ואין כאן שכר ע"כ. והראב"ד ז"ל ס"ל דבכל הני הוי טעמא משום היסח הדעת כדכתיבנא:
+**קדש לי ואמלא לך שניהם כשרים.** שהמלאכה אינה פוסלת הקדוש והמלוי בשכר מותר. הרמב"ם ז"ל. וכתב מהרי"ק ז"ל שם פ"ח סימן ו' ואין להקשות גם קדוש ראשון הוא בשכר מה שקדש לו חבירו דשאני התם דבשעה שקדש לא נתן לו דבר אע"פ שאמר לתת לו לא מיקרי עושה בשכר ומאחר שנעשה הקדוש בהכשר אינו חוזר ונפסל כשיתן לו וכ"ש שכיון שהקדוש השני פסול נמצא שלא עשה לו כלום ואין כאן שכר ע"כ. והראב"ד ז"ל ס"ל דבכל הני הוי טעמא משום היסח הדעת כדכתיבנא:
 
 
 
@@ -1268,7 +1268,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:6:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:6:1)
 
 
-**זה הלך ליבנה.**אשלא כדרכו קאי:
+**זה הלך ליבנה.** אשלא כדרכו קאי:
 
 
 
@@ -1279,7 +1279,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:7:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:7:1)
 
 
-**המכנן את החבל על יד על יד**גרסי':
+**המכנן את החבל על יד על יד** גרסי':
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 7:7:2
@@ -1287,7 +1287,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:7:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:7:2)
 
 
-**ואם כננו באחרונה.**פי' הרמב"ם ז"ל אם שאב והשליך החבל בארץ עד שהעלה הדלי ואח"כ שב וקבץ החבל בידו חלק חלק פסול שהוא לקח השתדנות שאינו מכוונת השאיבה קודם שישליך האפר במים ע"כ:
+**ואם כננו באחרונה.** פי' הרמב"ם ז"ל אם שאב והשליך החבל בארץ עד שהעלה הדלי ואח"כ שב וקבץ החבל בידו חלק חלק פסול שהוא לקח השתדנות שאינו מכוונת השאיבה קודם שישליך האפר במים ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 7:7:3
@@ -1295,7 +1295,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:7:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:7:3)
 
 
-**אמר ר' יוסי לזה הכשירו וכו'.**מצאתי מנוקד הלמ"ד בשב"א:
+**אמר ר' יוסי לזה הכשירו וכו'.** מצאתי מנוקד הלמ"ד בשב"א:
 
 
 
@@ -1306,7 +1306,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:8:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:8:1)
 
 
-**המצניע את החבית וכו'.**לשון הרמב"ם ז"ל שם בפ"ז סי' י' הממלא ונותן לחבית עד שימלאנה מים והצניע את החבית שלא תשבר וכו' וכתב שם מהרי"ק ז"ל ר"ע ז"ל שפי' המצניע את החבית שדולה בה המים לשים בשוקת הוא על דרך פי' ר"ש ז"ל אבל רבינו מפ' שממלא כדי ליתן מים בחבית ונראה ששיעור דבריו כך הם ובשעה שהיה ממלא מים כדי ליתן בתוכה הצניעה שלא תשבר או כפאה על פיה כדי שתתנגב אם כוונתו בהצנעה זו או בכפייה זו כדי למלאת אותה כשר אבל אם היתה כוונתו להוליך את הקדוש פסול ע"כ:
+**המצניע את החבית וכו'.** לשון הרמב"ם ז"ל שם בפ"ז סי' י' הממלא ונותן לחבית עד שימלאנה מים והצניע את החבית שלא תשבר וכו' וכתב שם מהרי"ק ז"ל ר"ע ז"ל שפי' המצניע את החבית שדולה בה המים לשים בשוקת הוא על דרך פי' ר"ש ז"ל אבל רבינו מפ' שממלא כדי ליתן מים בחבית ונראה ששיעור דבריו כך הם ובשעה שהיה ממלא מים כדי ליתן בתוכה הצניעה שלא תשבר או כפאה על פיה כדי שתתנגב אם כוונתו בהצנעה זו או בכפייה זו כדי למלאת אותה כשר אבל אם היתה כוונתו להוליך את הקדוש פסול ע"כ:
 
 
 
@@ -1317,7 +1317,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:9:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:9:1)
 
 
-**א"ר יהודה זה הכלל וכו'.**משמע דר' יהודה לפרושי אתא והלכה כמותו וכן פסק הרמב"ם ז"ל שם רפ"ח. וכתב שם או הרג נחש ועקרב או נטל אוכלין מן השוק להצניעם הרי המים פסולין שהרי נתעסק בדבר אחר קודם שיתן האפר על המים אבל אם נטל האוכלין לאכלן ואכלן כשהוא מהלך או שהרג נחש ועקרב המעכבין אותו הרי המים כשרין שזה מצורך הולכת המים זה הכלל כל דבר שהוא משום מלאכה שעשהו קודם מתן האפר בין עמד בין לא עמד פסל ודבר שאינו משום מלאכה אם לא עמד כשר ואם עמד פסל ע"כ. והכריח שם מהרי"ק ז"ל הריגת נחש ועקרב חשיבא מלאכה ודאי וכיון שכן אפילו לא עמד פסל. ומ"ש רבינו ועמד לא קאי להרג נחש ועקרב ע"כ. עוד כתב על מה שכתב רבינו ז"ל אוכלין לאכלן ואכלן משמע לרבינו דלא חשיב מלאכה ומש"ה אם אכלן כשהוא מהלך כשר ויש לתמוה דהיאך אפשר דנטל אוכלין להצניען אע"פ שלא הצניען עדיין הויא מלאכה ונטל אוכלין ואכלן לא הויא מלאכה ואפשר דאכילה חשיבא צורך המלוי שאם רעב לא יהיה לו כח למלאת וכן כתב רבינו שמשון ז"ל בספ"ז דפרה וא"כ מה שאמר שזה מצורך הולכת המים קאי גם לאוכלן כשהוא מהלך עכ"ל ז"ל:
+**א"ר יהודה זה הכלל וכו'.** משמע דר' יהודה לפרושי אתא והלכה כמותו וכן פסק הרמב"ם ז"ל שם רפ"ח. וכתב שם או הרג נחש ועקרב או נטל אוכלין מן השוק להצניעם הרי המים פסולין שהרי נתעסק בדבר אחר קודם שיתן האפר על המים אבל אם נטל האוכלין לאכלן ואכלן כשהוא מהלך או שהרג נחש ועקרב המעכבין אותו הרי המים כשרין שזה מצורך הולכת המים זה הכלל כל דבר שהוא משום מלאכה שעשהו קודם מתן האפר בין עמד בין לא עמד פסל ודבר שאינו משום מלאכה אם לא עמד כשר ואם עמד פסל ע"כ. והכריח שם מהרי"ק ז"ל הריגת נחש ועקרב חשיבא מלאכה ודאי וכיון שכן אפילו לא עמד פסל. ומ"ש רבינו ועמד לא קאי להרג נחש ועקרב ע"כ. עוד כתב על מה שכתב רבינו ז"ל אוכלין לאכלן ואכלן משמע לרבינו דלא חשיב מלאכה ומש"ה אם אכלן כשהוא מהלך כשר ויש לתמוה דהיאך אפשר דנטל אוכלין להצניען אע"פ שלא הצניען עדיין הויא מלאכה ונטל אוכלין ואכלן לא הויא מלאכה ואפשר דאכילה חשיבא צורך המלוי שאם רעב לא יהיה לו כח למלאת וכן כתב רבינו שמשון ז"ל בספ"ז דפרה וא"כ מה שאמר שזה מצורך הולכת המים קאי גם לאוכלן כשהוא מהלך עכ"ל ז"ל:
 
 
 
@@ -1328,7 +1328,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:10:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:10:1)
 
 
-**ר' אליעזר אומר וכו'.**בתוספתא ר' יהודה אומר משמו עשה טמא מלאכה כשרין מפני שהן ברשות הבעלים עשו הבעלים מלאכה פסולים מפני שהם ברשות הטמא ונלע"ד דר' יהודה לא פליג את"ק דר' אליעזר אלא בא לפ' דברי ת"ק אליבא דר' אליעזר דכשהן ביד הטמא ל"מ אם לא עשה הטמא מלאכה שהן כשרין אלא אפילו עשה מלאכה כשרין הן דחשבינן להו ברשות הבעלים ואם עשו הבעלים מלאכה פסולין דלעולם חשבינן להו ברשות הבעלים בין לקולא בין לחומרא ומאי דקתני מפני שהם ברשות הטמא ר"ל אע"פ שהם ברשות הטמא אלא אגב דקתני רישא מפני נקט נמי בסיפא מפני או שמא צריך להגיה ג"כ מפני שהם ברשות הבעלים כך נלע"ד:
+**ר' אליעזר אומר וכו'.** בתוספתא ר' יהודה אומר משמו עשה טמא מלאכה כשרין מפני שהן ברשות הבעלים עשו הבעלים מלאכה פסולים מפני שהם ברשות הטמא ונלע"ד דר' יהודה לא פליג את"ק דר' אליעזר אלא בא לפ' דברי ת"ק אליבא דר' אליעזר דכשהן ביד הטמא ל"מ אם לא עשה הטמא מלאכה שהן כשרין אלא אפילו עשה מלאכה כשרין הן דחשבינן להו ברשות הבעלים ואם עשו הבעלים מלאכה פסולין דלעולם חשבינן להו ברשות הבעלים בין לקולא בין לחומרא ומאי דקתני מפני שהם ברשות הטמא ר"ל אע"פ שהם ברשות הטמא אלא אגב דקתני רישא מפני נקט נמי בסיפא מפני או שמא צריך להגיה ג"כ מפני שהם ברשות הבעלים כך נלע"ד:
 
 
 
@@ -1339,7 +1339,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:11:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:11:1)
 
 
-**והגביהו זה על זה.**להגביה על הכתף:
+**והגביהו זה על זה.** להגביה על הכתף:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 7:11:2
@@ -1347,7 +1347,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:11:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:11:2)
 
 
-**בקדוש אחד.**היו שניהם ממלאים לצורך קדוש אחד כשר שיכול וכו'. כך הגיה לשון ר"ע ז"ל החכם ה"ר סלימאן ז"ל:
+**בקדוש אחד.** היו שניהם ממלאים לצורך קדוש אחד כשר שיכול וכו'. כך הגיה לשון ר"ע ז"ל החכם ה"ר סלימאן ז"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 7:11:3
@@ -1355,7 +1355,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:11:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:11:3)
 
 
-**אם התנו ביניהם.**שאמר כל אחד לחבירו כשאגביה לך יהא שלי ושלך ברשותך וכן אמר לו האחר ונעשה כל אחד שומר לחבירו ושוב אינם נפסלים במלאכת הבעלים:
+**אם התנו ביניהם.** שאמר כל אחד לחבירו כשאגביה לך יהא שלי ושלך ברשותך וכן אמר לו האחר ונעשה כל אחד שומר לחבירו ושוב אינם נפסלים במלאכת הבעלים:
 
 
 
@@ -1366,7 +1366,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:12:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/7:12:1)
 
 
-**הפורץ על מנת לגדור.**לשון הרמב"ם ז"ל שם רפ"ח היה מהלך במים ופרץ בשעת הילוכו מקום שילך בו אע"פ שפרץ ע"מ לגדור כשר ואם גדר קודם שיתן האפר פסל וכן אם קצץ פירות לאכול אע"פ שכוונתו להקצות את השאר כשרין ואם הקצה קודם מתן האפר פסל ע"כ. ובתוספתא ר' יוסי אומר הפורץ ע"מ לגדור והתנה עמו שאם אגדור יהיו מימי לחברי כשר. דאזיל לטעמיה דתנן לעיל ר' יוסי אומר אף בשני קדושין כשר אם התנו ביניהם. ועוד אפשר לפרש אם התנה בעל הגדר נח היה מניחו נפרוץ הגדר אא"כ יחזור לגדור כשר דהרי הגדירה צורך מי חטאת היא שלא היה יכול לעבור בענין אחר וכן אומר היה ר' יוסי אם האכילו חבירו ע"מ לקצות כשר שהרי הקיצה צורך מי חטאת היא שמתחזק באכילה לישא מי החטאת ע"כ מהר"ש ז"ל:
+**הפורץ על מנת לגדור.** לשון הרמב"ם ז"ל שם רפ"ח היה מהלך במים ופרץ בשעת הילוכו מקום שילך בו אע"פ שפרץ ע"מ לגדור כשר ואם גדר קודם שיתן האפר פסל וכן אם קצץ פירות לאכול אע"פ שכוונתו להקצות את השאר כשרין ואם הקצה קודם מתן האפר פסל ע"כ. ובתוספתא ר' יוסי אומר הפורץ ע"מ לגדור והתנה עמו שאם אגדור יהיו מימי לחברי כשר. דאזיל לטעמיה דתנן לעיל ר' יוסי אומר אף בשני קדושין כשר אם התנו ביניהם. ועוד אפשר לפרש אם התנה בעל הגדר נח היה מניחו נפרוץ הגדר אא"כ יחזור לגדור כשר דהרי הגדירה צורך מי חטאת היא שלא היה יכול לעבור בענין אחר וכן אומר היה ר' יוסי אם האכילו חבירו ע"מ לקצות כשר שהרי הקיצה צורך מי חטאת היא שמתחזק באכילה לישא מי החטאת ע"כ מהר"ש ז"ל:
 
 
 
@@ -1380,7 +1380,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:1:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:1:1)
 
 
-**מפני שהם ברשותו של שני**לעיל אשמועי' כשמסרן הבעל לשומ' נכנס השומר תחת הבעל ונפסלין במלאכת השומר ולא במלאכת הבעלים והכא אשמועי' רבותא טפי אם השומרים רבים כל זמן באחד מהן טהור או עומד בלא מלאכה הוי כאילו נמסרו לו לבדו ואינם נפסלין במלאכת האחרים ולא בטומאתם אע"פ שלא מסרום האחרים לזה היחיד לשמרם הרא"ש ז"ל והוא פי' הרמב"ם ז"ל:
+**מפני שהם ברשותו של שני** לעיל אשמועי' כשמסרן הבעל לשומ' נכנס השומר תחת הבעל ונפסלין במלאכת השומר ולא במלאכת הבעלים והכא אשמועי' רבותא טפי אם השומרים רבים כל זמן באחד מהן טהור או עומד בלא מלאכה הוי כאילו נמסרו לו לבדו ואינם נפסלין במלאכת האחרים ולא בטומאתם אע"פ שלא מסרום האחרים לזה היחיד לשמרם הרא"ש ז"ל והוא פי' הרמב"ם ז"ל:
 
 
 
@@ -1391,7 +1391,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:2:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:2:1)
 
 
-**המקדש מי חטאת וכו'.**עד סוף סי' ז' ביארו יפה בעל הערוך בשם גאון אחד ז"ל בערך דרס השלישי. שאם נפלו משקים על הסנדל נטמא אע"פ שאלו המשקים נשמרו בטהרת חטאת גזרו עליהם שיטמאו כלים לחטאת אבל לא אדם מידי דהוה אמשקים טמאים שמטמאין כלים לתרומה אבל לא אדם כדאיתא בפ"ק דשבת אע"ג דאם נטמאו המשקים מטמאים אדם לחטאת כדתנן לקמן בפ"ט היינו משום דאין ראויין להזאה אבל כל זמן שהן ראויין אינם מטמאים את האדם תדע לך שהרי נושא מי חטאת שיש בהן כדי הזאה או נוגע בהן טמא והאדם המזה אע"פ שנושא מי חטאת טהור לחטאת דאם היה טמא לחטאת היה מטמא הצלוחית ותחזור הצלוחית ותטמא המים הכא נמי אע"ג דגזרו שהמשקים יטמאו כלי לחטאת לא גזרו שיטמאו את האדם אבל כשנטמאו כליו חזרו וטמאוהו הלכך לא ינעול את הסנדל והה"נ שצריך שיזהר שלא יפלו משקים על בגדיו דאי אפשר להיות ערום כמו שאפשר לו להיות בלא סנדל הרא"ש ז"ל.
+**המקדש מי חטאת וכו'.** עד סוף סי' ז' ביארו יפה בעל הערוך בשם גאון אחד ז"ל בערך דרס השלישי. שאם נפלו משקים על הסנדל נטמא אע"פ שאלו המשקים נשמרו בטהרת חטאת גזרו עליהם שיטמאו כלים לחטאת אבל לא אדם מידי דהוה אמשקים טמאים שמטמאין כלים לתרומה אבל לא אדם כדאיתא בפ"ק דשבת אע"ג דאם נטמאו המשקים מטמאים אדם לחטאת כדתנן לקמן בפ"ט היינו משום דאין ראויין להזאה אבל כל זמן שהן ראויין אינם מטמאים את האדם תדע לך שהרי נושא מי חטאת שיש בהן כדי הזאה או נוגע בהן טמא והאדם המזה אע"פ שנושא מי חטאת טהור לחטאת דאם היה טמא לחטאת היה מטמא הצלוחית ותחזור הצלוחית ותטמא המים הכא נמי אע"ג דגזרו שהמשקים יטמאו כלי לחטאת לא גזרו שיטמאו את האדם אבל כשנטמאו כליו חזרו וטמאוהו הלכך לא ינעול את הסנדל והה"נ שצריך שיזהר שלא יפלו משקים על בגדיו דאי אפשר להיות ערום כמו שאפשר לו להיות בלא סנדל הרא"ש ז"ל.
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 8:2:2
@@ -1407,7 +1407,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:2:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:2:3)
 
 
-**נפלו משקים על בשרו**היא פירושא דבבא קמייתא הר"ש ז"ל וכמו שפי' רעז"ל:
+**נפלו משקים על בשרו** היא פירושא דבבא קמייתא הר"ש ז"ל וכמו שפי' רעז"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 8:2:4
@@ -1415,7 +1415,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:2:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:2:4)
 
 
-**הרי זה אומר מטמאים לא טמאוני**הכא נראה דגרסי' לשון נקבה מטמאיך משום דכסות לשון נקבה:
+**הרי זה אומר מטמאים לא טמאוני** הכא נראה דגרסי' לשון נקבה מטמאיך משום דכסות לשון נקבה:
 
 
 
@@ -1426,7 +1426,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:3:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:3:1)
 
 
-**השורף פרה ופרים וכו'.**וכתב הר"ש ז"ל דפי' בערוך בערך דרס דערום העסוק בפרה וערום המשלח את השעיר וערום האוכל נבלת עוף טהור כולם טהורים ואם הם לבושים נטמאו והיינו שהאדם אומר לבגדיו מטמאיך לא טמאוני. ודבר תימה מנא ליה עכ"ל ז"ל:
+**השורף פרה ופרים וכו'.** וכתב הר"ש ז"ל דפי' בערוך בערך דרס דערום העסוק בפרה וערום המשלח את השעיר וערום האוכל נבלת עוף טהור כולם טהורים ואם הם לבושים נטמאו והיינו שהאדם אומר לבגדיו מטמאיך לא טמאוני. ודבר תימה מנא ליה עכ"ל ז"ל:
 
 
 
@@ -1437,7 +1437,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:4:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:4:1)
 
 
-**האוכל מנבלת העוף הטהור והיא בבית הבליעה**מטמא בגדים וזה מדרבנן הרמב"ם ז"ל ועיין במ"ש בהקדמת סדר זה:
+**האוכל מנבלת העוף הטהור והיא בבית הבליעה** מטמא בגדים וזה מדרבנן הרמב"ם ז"ל ועיין במ"ש בהקדמת סדר זה:
 
 
 
@@ -1448,7 +1448,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:5:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:5:1)
 
 
-**כל ולד הטומאות וכו'.**פ"ז דהלכות שאר אבות הטומאות סי' ב' ה' ושם כתב דאפילו משקים אינם מטמאין אא"כ נטמאו מחמת שרץ או שאר אבות מאבות הטומאות.
+**כל ולד הטומאות וכו'.** פ"ז דהלכות שאר אבות הטומאות סי' ב' ה' ושם כתב דאפילו משקים אינם מטמאין אא"כ נטמאו מחמת שרץ או שאר אבות מאבות הטומאות.
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 8:5:2
@@ -1467,7 +1467,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:6:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:6:1)
 
 
-**אין כלי חרש מטמא חברו**אבל כלי מתכות מטמא חברו אם נגע במת אבל כלי חרש אין נעשה אב הטומאה אף אם נגע במת:
+**אין כלי חרש מטמא חברו** אבל כלי מתכות מטמא חברו אם נגע במת אבל כלי חרש אין נעשה אב הטומאה אף אם נגע במת:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 8:6:2
@@ -1475,7 +1475,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:6:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:6:2)
 
 
-**מטמא את המשקים.**להיות תחלה כתב הרמב"ם ז"ל בהקדמתו לסדר זה אמרו תחלה ולא אמר ראשון בעבור שתחלה ר"ל דינו דין הראשון ואינו ראשון באמת ע"כ.
+**מטמא את המשקים.** להיות תחלה כתב הרמב"ם ז"ל בהקדמתו לסדר זה אמרו תחלה ולא אמר ראשון בעבור שתחלה ר"ל דינו דין הראשון ואינו ראשון באמת ע"כ.
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 8:6:3
@@ -1483,7 +1483,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:6:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:6:3)
 
 
-**ה"ז אומר**פי' הרי האוכל של חולין שנגע במשקה אומר למשקה מטמאיך וכו':
+**ה"ז אומר** פי' הרי האוכל של חולין שנגע במשקה אומר למשקה מטמאיך וכו':
 
 
 
@@ -1494,7 +1494,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:8:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:8:1)
 
 
-**כל הימים וכו'.**שבת פ"ח שרצים דף ק"ט וכתבו שם תוס' ז"ל ר' יוסי אומר כל המים מטהרין בזוחלין נראה לריב"א דטעמא משום דכל שעה הולכין ושבין מכאן לכאן והוו כזוחלין הלכך יש להם ליטהר בזוחלין כמו שאר נהרות אבל מים חיים אינם שהרי אינם נובעין הלכך מסתבר טפי מה שהכתוב קראן מקוה היינו לפסול אותן ממים חיים ע"כ:
+**כל הימים וכו'.** שבת פ"ח שרצים דף ק"ט וכתבו שם תוס' ז"ל ר' יוסי אומר כל המים מטהרין בזוחלין נראה לריב"א דטעמא משום דכל שעה הולכין ושבין מכאן לכאן והוו כזוחלין הלכך יש להם ליטהר בזוחלין כמו שאר נהרות אבל מים חיים אינם שהרי אינם נובעין הלכך מסתבר טפי מה שהכתוב קראן מקוה היינו לפסול אותן ממים חיים ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 8:8:2
@@ -1537,7 +1537,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:9:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:9:1)
 
 
-**מוכין לקויין.**הרא"ש ז"ל. אלו הן המוכין כצ"ל:
+**מוכין לקויין.** הרא"ש ז"ל. אלו הן המוכין כצ"ל:
 
 
 
@@ -1548,7 +1548,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:10:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:10:1)
 
 
-**מי קרמיון וכו'.**ופי' בערוך בערך קרמיון לשון שני קרמיון נהר הוא בדרך דמשק והוא אמנה פיגה הוא פרפר מי בצים מלשון בצותיו. ירמוך נהר הוא בדרך דמשק ע"כ:
+**מי קרמיון וכו'.** ופי' בערוך בערך קרמיון לשון שני קרמיון נהר הוא בדרך דמשק והוא אמנה פיגה הוא פרפר מי בצים מלשון בצותיו. ירמוך נהר הוא בדרך דמשק ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 8:10:2
@@ -1556,7 +1556,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:10:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:10:2)
 
 
-**אחד כשר ואחד פסול שנתערבו**מצד הנהר שהתחיל להתערב עם הפסול משם ולמטה אסור לקדש באותן המים אבל מן הצד האחר ולמעלה קודם מקום שהתחיל להתערב מותר לקדש באותם המים:
+**אחד כשר ואחד פסול שנתערבו** מצד הנהר שהתחיל להתערב עם הפסול משם ולמטה אסור לקדש באותן המים אבל מן הצד האחר ולמעלה קודם מקום שהתחיל להתערב מותר לקדש באותם המים:
 
 
 
@@ -1567,7 +1567,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:11:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:11:1)
 
 
-**ומערת פמייס**מ"מ פנייס:
+**ומערת פמייס** מ"מ פנייס:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 8:11:2
@@ -1575,7 +1575,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:11:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:11:2)
 
 
-**אמת המים הבאה מרחוק**הואיל ותחלתה מן המעין כשרה למלאת ממנה:
+**אמת המים הבאה מרחוק** הואיל ותחלתה מן המעין כשרה למלאת ממנה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 8:11:3
@@ -1583,7 +1583,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:11:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:11:3)
 
 
-**רי"א הרי היא בחזקתה ומותרת**כך מ"מ:
+**רי"א הרי היא בחזקתה ומותרת** כך מ"מ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 8:11:4
@@ -1591,7 +1591,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:11:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/8:11:4)
 
 
-**ר' עקיבא אומר אינו צריך להמתין**מוכח בתוספתא דלכ"ע אם ירד לבאר שטף של גשמים שהוא צריך להמתין עד שיחזרו המים לכמות שהיו ולשון הרמב"ם ז"ל נפל לתוכה שטף של גשמים ימתין עד שתצל ע"כ וכתב הר"י קורקוס ז"ל שהטעם מפני שמים במים מתערבין יותר עד כאן:
+**ר' עקיבא אומר אינו צריך להמתין** מוכח בתוספתא דלכ"ע אם ירד לבאר שטף של גשמים שהוא צריך להמתין עד שיחזרו המים לכמות שהיו ולשון הרמב"ם ז"ל נפל לתוכה שטף של גשמים ימתין עד שתצל ע"כ וכתב הר"י קורקוס ז"ל שהטעם מפני שמים במים מתערבין יותר עד כאן:
 
 
 
@@ -1605,7 +1605,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:2:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:2:1)
 
 
-**נפל לתוכה שקצים ורמשים וכו'.**ביד שם פ"ט סי' י"א י"ב וכתב או שנשתנו מראיהן פסולין אפילו היו יבשים ביותר כגון הנמלה והרירה והכנה שבתבואה ע"כ ודלא כר"ש ור' אליעזר בן יעקב. ונראה שהוא ז"ל גורם והרירה בשתי רישין שכך הוא שם בשלשה מיני דפוסים:
+**נפל לתוכה שקצים ורמשים וכו'.** ביד שם פ"ט סי' י"א י"ב וכתב או שנשתנו מראיהן פסולין אפילו היו יבשים ביותר כגון הנמלה והרירה והכנה שבתבואה ע"כ ודלא כר"ש ור' אליעזר בן יעקב. ונראה שהוא ז"ל גורם והרירה בשתי רישין שכך הוא שם בשלשה מיני דפוסים:
 
 
 
@@ -1616,7 +1616,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:3:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:3:1)
 
 
-**כל העופות פוסלין**בחולין פ' אלו טרפות (חולין דף ס"ב) וא"ר יוחנן בשם ר' חלפתא דקרצית הנמצאת בעמרים אינה פוסלת והא דלא תנא הכא חוץ מן היונה וקרצית משום דלא פסיקא ליה דקרצית פחותה מכזית פוסלת ומכזית ולמעלה הוא שאינה פוסלת:
+**כל העופות פוסלין** בחולין פ' אלו טרפות (חולין דף ס"ב) וא"ר יוחנן בשם ר' חלפתא דקרצית הנמצאת בעמרים אינה פוסלת והא דלא תנא הכא חוץ מן היונה וקרצית משום דלא פסיקא ליה דקרצית פחותה מכזית פוסלת ומכזית ולמעלה הוא שאינה פוסלת:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 9:3:2
@@ -1624,7 +1624,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:3:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:3:2)
 
 
-**חוץ מן היונה מפני שהיא מוצצת**שם בחולין אמרי' דתסיל מין יונה ופרכינן אי איתא דתסיל מין יונה ליתני חוץ מיונה ותסיל ומשנינן תסיל מוצץ ומקיא ואפילו הכי מין יונה הוא דהא מוצץ ושאר עופות אין מוצצין אלא שואבין בחרטום התחתון וכיון דתסיל מקיא פוסל מפני הקיאה המעורבת וה"ל כרוק בעלמא א"נ משום מלאכה ע"כ עם פי' רש"י ז"ל:
+**חוץ מן היונה מפני שהיא מוצצת** שם בחולין אמרי' דתסיל מין יונה ופרכינן אי איתא דתסיל מין יונה ליתני חוץ מיונה ותסיל ומשנינן תסיל מוצץ ומקיא ואפילו הכי מין יונה הוא דהא מוצץ ושאר עופות אין מוצצין אלא שואבין בחרטום התחתון וכיון דתסיל מקיא פוסל מפני הקיאה המעורבת וה"ל כרוק בעלמא א"נ משום מלאכה ע"כ עם פי' רש"י ז"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 9:3:3
@@ -1640,7 +1640,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:3:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:3:4)
 
 
-**מפני שהיא מלקת**קצת משמע מדברי רש"י ותוס' ז"ל דגם בחולדה גרסי' מפני שהיא מקיאה:
+**מפני שהיא מלקת** קצת משמע מדברי רש"י ותוס' ז"ל דגם בחולדה גרסי' מפני שהיא מקיאה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 9:3:5
@@ -1648,7 +1648,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:3:5](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:3:5)
 
 
-**רבן גמליאל אומר אף הנחש מפני שהוא מקיא:**ובירוש' דתרומות פ"ח דף מ"ו מייתי לה למילתיה דרבן גמליאל וכתב שם הר"ש שיריליו ז"ל ונ"ל לפ' טעמא כן משום דכתיב ונתן עליו מים חיים אל כלי ודרשי' בפ' כל שעה שתהא חיותן בכלי פי' בעינן דהמים ימלא בהם בכלי במקום חבורן דהיינו מקום חיותן שיהו חיים אצל הכלי שהוא מתמלא ובעינן נמי דבשעה שתולש המים באזוב שיהו המים בכלי דכיון דכתיב במים הידועים בשעת הזאה אלמא דגם בשעת הזאה בעינן ממים שיהא תלישתן משם בכלי ואילו נתלשו בדבר שאינו כלי פסולין דכלי כתיב וכיון דחולדה מלקקת הרי נתלשו המשקים משם ונופלים מפיה אל תוך הכלי הלכך משקים שבכלי זה פסולין לקדוש דיש שם תערובת הקיא דהרי יש כאן משקים שנתלשו שלא מן הכלי והיינו טעמא נמי דירד בה טל ומש"ה תניא בתוספתא ממלא אדם חבית ממעין זה וחבית ממעין זה ונותן אותם בשוקת א' ומקדש דהא התם לעולם נתקבלו בכלי וזה יותר נכון ממה שפי' רש"י ז"ל ושאר מפרשים עכ"ל ז"ל:
+**רבן גמליאל אומר אף הנחש מפני שהוא מקיא:** ובירוש' דתרומות פ"ח דף מ"ו מייתי לה למילתיה דרבן גמליאל וכתב שם הר"ש שיריליו ז"ל ונ"ל לפ' טעמא כן משום דכתיב ונתן עליו מים חיים אל כלי ודרשי' בפ' כל שעה שתהא חיותן בכלי פי' בעינן דהמים ימלא בהם בכלי במקום חבורן דהיינו מקום חיותן שיהו חיים אצל הכלי שהוא מתמלא ובעינן נמי דבשעה שתולש המים באזוב שיהו המים בכלי דכיון דכתיב במים הידועים בשעת הזאה אלמא דגם בשעת הזאה בעינן ממים שיהא תלישתן משם בכלי ואילו נתלשו בדבר שאינו כלי פסולין דכלי כתיב וכיון דחולדה מלקקת הרי נתלשו המשקים משם ונופלים מפיה אל תוך הכלי הלכך משקים שבכלי זה פסולין לקדוש דיש שם תערובת הקיא דהרי יש כאן משקים שנתלשו שלא מן הכלי והיינו טעמא נמי דירד בה טל ומש"ה תניא בתוספתא ממלא אדם חבית ממעין זה וחבית ממעין זה ונותן אותם בשוקת א' ומקדש דהא התם לעולם נתקבלו בכלי וזה יותר נכון ממה שפי' רש"י ז"ל ושאר מפרשים עכ"ל ז"ל:
 
 
 
@@ -1659,7 +1659,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:4:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:4:1)
 
 
-**על מי חטאת לשתותן. ר' אליעזר אומר פסל**גרסי' או ר' אליעזר פוסל אבל לא גרסי' ר' אליעזר אומר פסול דאין דרך בשום משנה או ברייתא למיתני ר' פלוני אומר חייב או ר' פלוני אומר פטור רק רבי פלוני פוטר ר' פלוני מחייב וכן גבי כשר ופסול וגבי אסור ומותר וגבי טמא וטהור ג"כ אין דרך לשנות רק מכשיר ופוסל אוסר ומתיר מטמא ומטהר אבל זאת מצאנו ראינו ר' פלוני אומר פטור מדיני אדם וחייב בדיני שמים וכגון ההיא דתניא בפ"ק דב"ק דף י' ושם ס"פ כיצד הרגל ובפ' הנשרפין (סנהדרין דף ע"ח) ובדוכתי אחריני הכוהו עשרה בני אדם בעשר מקלות בין בבת אחת בין בזה אחר זה כולן פטורין ר' יהודה בן בתירא אומר בזה אחר זה האחרון חייב מפני שקירב מיתתו ע"כ וכן בכמה ברייתות כיוצא באלו דכיון דת"ק פטר בשניהם שייך למיתני ר' פלוני אומר בהאי חייב ובהאי פטור או בהאי אסור ובהאי מותר או בהאי כשר ובהאי פסול או בהאי טמא ובהאי טהור. ואי משכחת שום משנה או ברייתא או תוספתא דקתני בה ר' פלוני אומר פטור וכו' צ"ע אם אינו טעות:
+**על מי חטאת לשתותן. ר' אליעזר אומר פסל** גרסי' או ר' אליעזר פוסל אבל לא גרסי' ר' אליעזר אומר פסול דאין דרך בשום משנה או ברייתא למיתני ר' פלוני אומר חייב או ר' פלוני אומר פטור רק רבי פלוני פוטר ר' פלוני מחייב וכן גבי כשר ופסול וגבי אסור ומותר וגבי טמא וטהור ג"כ אין דרך לשנות רק מכשיר ופוסל אוסר ומתיר מטמא ומטהר אבל זאת מצאנו ראינו ר' פלוני אומר פטור מדיני אדם וחייב בדיני שמים וכגון ההיא דתניא בפ"ק דב"ק דף י' ושם ס"פ כיצד הרגל ובפ' הנשרפין (סנהדרין דף ע"ח) ובדוכתי אחריני הכוהו עשרה בני אדם בעשר מקלות בין בבת אחת בין בזה אחר זה כולן פטורין ר' יהודה בן בתירא אומר בזה אחר זה האחרון חייב מפני שקירב מיתתו ע"כ וכן בכמה ברייתות כיוצא באלו דכיון דת"ק פטר בשניהם שייך למיתני ר' פלוני אומר בהאי חייב ובהאי פטור או בהאי אסור ובהאי מותר או בהאי כשר ובהאי פסול או בהאי טמא ובהאי טהור. ואי משכחת שום משנה או ברייתא או תוספתא דקתני בה ר' פלוני אומר פטור וכו' צ"ע אם אינו טעות:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 9:4:2
@@ -1667,7 +1667,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:4:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:4:2)
 
 
-**ואם גרגר כשר**פי' הרא"ש ז"ל ששפך מן הכלי באויר שלא נגע הכלי אל פיו כשר והרמב"ם ז"ל ג"כ פי' אם שפך המים מכלי מבלי שיקרב פיו עם פי הכלי לא פסל:
+**ואם גרגר כשר** פי' הרא"ש ז"ל ששפך מן הכלי באויר שלא נגע הכלי אל פיו כשר והרמב"ם ז"ל ג"כ פי' אם שפך המים מכלי מבלי שיקרב פיו עם פי הכלי לא פסל:
 
 
 
@@ -1678,7 +1678,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:5:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:5:1)
 
 
-**פרה ששתתה וכו'.**פ"ק דפסחים דף י"ז ותמהתי שלא הגיהו שם לא רש"ל ולא הרב בצלאל אשכנזי ז"ל מלות מעת לעת שאינם שם בגירסא שכך הלשון שם פרה של זבח או של חולין ששתתה מי חטאת ושחטה בעודן במעיה בשרה טמא וכו' ושמא דאף רש"י ז"ל לא הוה גריס לה ודומה שאותה היא ברייתא. ואיתא נמי בתוס' חולין פ' בהמה המקשה (חולין דף ע"ג:)
+**פרה ששתתה וכו'.** פ"ק דפסחים דף י"ז ותמהתי שלא הגיהו שם לא רש"ל ולא הרב בצלאל אשכנזי ז"ל מלות מעת לעת שאינם שם בגירסא שכך הלשון שם פרה של זבח או של חולין ששתתה מי חטאת ושחטה בעודן במעיה בשרה טמא וכו' ושמא דאף רש"י ז"ל לא הוה גריס לה ודומה שאותה היא ברייתא. ואיתא נמי בתוס' חולין פ' בהמה המקשה (חולין דף ע"ג:)
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 9:5:2
@@ -1713,7 +1713,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:6:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:6:1)
 
 
-**ולא ישיטם על פני המים**וחנניה פליג ואמר לא אסרו אלא בירדן ובספינה וכמעשה שהיה ובעי התם ביבמות נימא ר' חנניא בן עקביא ורבנן בפלוגתא דב"ש וב"ה קמיפלגי דב"ה ס"ל כר' חנניה בן עקביא כדתנן התם בה"א לא שמענו אלא בבאה מן הקציר ובאותה מדינה וכמעשה שהיה א"ל אחת הבאה מן הקציר וכו' ומשני אמרי לך רבנן אנן דאמרי' אף כב"ה אלא התם דטעמא משום דמרתתא במקום קרוב מרתתא במקום רחוק לא מרתתא אבל הכא מה לי ירדן מה לי שאר נהרות ור' חנניה בן עקביא אמר לך אנא דאמרי אף כב"ש ע"כ ל"ק ב"ש התם דנאמנת לומר מת בעלי אלא משום דאיהי דייקא ומנסבא מה לי מקום קרוב מה לי מקום רחוק אבל הכא משום מעשה שהיה בירדן ובספינה דהוה מעשה גזור רבנן בשאר נהרות דלא הוה מעשה לא גזור רבנן:
+**ולא ישיטם על פני המים** וחנניה פליג ואמר לא אסרו אלא בירדן ובספינה וכמעשה שהיה ובעי התם ביבמות נימא ר' חנניא בן עקביא ורבנן בפלוגתא דב"ש וב"ה קמיפלגי דב"ה ס"ל כר' חנניה בן עקביא כדתנן התם בה"א לא שמענו אלא בבאה מן הקציר ובאותה מדינה וכמעשה שהיה א"ל אחת הבאה מן הקציר וכו' ומשני אמרי לך רבנן אנן דאמרי' אף כב"ה אלא התם דטעמא משום דמרתתא במקום קרוב מרתתא במקום רחוק לא מרתתא אבל הכא מה לי ירדן מה לי שאר נהרות ור' חנניה בן עקביא אמר לך אנא דאמרי אף כב"ש ע"כ ל"ק ב"ש התם דנאמנת לומר מת בעלי אלא משום דאיהי דייקא ומנסבא מה לי מקום קרוב מה לי מקום רחוק אבל הכא משום מעשה שהיה בירדן ובספינה דהוה מעשה גזור רבנן בשאר נהרות דלא הוה מעשה לא גזור רבנן:
 
 
 
@@ -1724,7 +1724,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:7:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:7:1)
 
 
-**אפר כשר.**ובגמ' בכורות פ' הלוקח בהמה (בכורות דף כ"ג) וכתוב שם בתוס' חיצוניות אפר כשר פי' אפר פרה וי"ס דגרסי בשר בבית והיא היא ע"כ. ומשמע דהכי גריס הרשב"א ז"ל בתשובותיו סוף סימן תש"ל:
+**אפר כשר.** ובגמ' בכורות פ' הלוקח בהמה (בכורות דף כ"ג) וכתוב שם בתוס' חיצוניות אפר כשר פי' אפר פרה וי"ס דגרסי בשר בבית והיא היא ע"כ. ומשמע דהכי גריס הרשב"א ז"ל בתשובותיו סוף סימן תש"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 9:7:2
@@ -1740,7 +1740,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:7:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/9:7:3)
 
 
-**ר' אליעזר אומר מקדשים בכולן.**אזיל לטעמי' דאמר בריש פרקי' יזה שתי הזאות והזאה אינה צריכה שיעור:
+**ר' אליעזר אומר מקדשים בכולן.** אזיל לטעמי' דאמר בריש פרקי' יזה שתי הזאות והזאה אינה צריכה שיעור:
 
 
 
@@ -1784,7 +1784,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:1:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:1:1)
 
 
-**מדף לחטאת.**עד שיטבילם לשם מי חטאת:
+**מדף לחטאת.** עד שיטבילם לשם מי חטאת:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 10:1:2
@@ -1816,7 +1816,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:1:5](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:1:5)
 
 
-**ר' יהושע אומר מדף.**אם הסיט ודוקא בהיסט פליגי אבל לא במגע. הר"ש והרא"ש ז"ל:
+**ר' יהושע אומר מדף.** אם הסיט ודוקא בהיסט פליגי אבל לא במגע. הר"ש והרא"ש ז"ל:
 
 
 
@@ -1827,7 +1827,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:2:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:2:1)
 
 
-**שנגע במדף טמא.**עליונו של זב קרוי מדף כדתנן במסכת זבין המדף מלמעלן ותנן בפ' ששי דעדיות שהחי עושה משכב ומושב מתחתיו לטמא אדם ובגדים ועל גביו מדף לטמא אוכלין ומשקין:
+**שנגע במדף טמא.** עליונו של זב קרוי מדף כדתנן במסכת זבין המדף מלמעלן ותנן בפ' ששי דעדיות שהחי עושה משכב ומושב מתחתיו לטמא אדם ובגדים ועל גביו מדף לטמא אוכלין ומשקין:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 10:2:2
@@ -1835,7 +1835,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:2:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:2:2)
 
 
-**וברגלו טהור.**דלא גזור אלא דרך נגיעה:
+**וברגלו טהור.** דלא גזור אלא דרך נגיעה:
 
 
 
@@ -1846,7 +1846,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:3:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:3:1)
 
 
-**נגע בשרץ טהור.**דאין כלי חרס מיטמא מגבו ואפילו השרץ ע"ג הקלל טהור כיון דמונח במקום טהרה:
+**נגע בשרץ טהור.** דאין כלי חרס מיטמא מגבו ואפילו השרץ ע"ג הקלל טהור כיון דמונח במקום טהרה:
 
 
 
@@ -1857,7 +1857,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:4:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:4:1)
 
 
-**הטהור לחטאת שנגע בתנור בידו טמא וברגלו טהור.**פי' שנגע בתנור הקלו בתנור יותר מבשאר כלים לפי שאינו נעשה אב הטומאה ועשאוהו כאוכלין ומשקים. הרא"ש ז"ל והוא פי' הרמב"ם ז"ל. וז"ל הרמב"ם ז"ל שם פי"ג וכן אם נגע בידו בתנור וכיוצא בו משאר כלים שאינם טהורים נטמא כולו אבל אם נגע בהן ברגלו הרי הוא טהור לחטאת כמו שהיה ע"כ:
+**הטהור לחטאת שנגע בתנור בידו טמא וברגלו טהור.** פי' שנגע בתנור הקלו בתנור יותר מבשאר כלים לפי שאינו נעשה אב הטומאה ועשאוהו כאוכלין ומשקים. הרא"ש ז"ל והוא פי' הרמב"ם ז"ל. וז"ל הרמב"ם ז"ל שם פי"ג וכן אם נגע בידו בתנור וכיוצא בו משאר כלים שאינם טהורים נטמא כולו אבל אם נגע בהן ברגלו הרי הוא טהור לחטאת כמו שהיה ע"כ:
 
 
 
@@ -1868,7 +1868,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:5:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:5:1)
 
 
-**ר"ע מטמא.**דסבר קלוטה כמי שהונחה דמיא ומהאי טעמא נמי מחייב גבי זורק בשבת מרה"י לרה"י ורשות הרבים באמצע וחכמים פוטרים ורוצה לדקדק בזבחים פ' דם חטאת מזה דמי חטאת שנטמאו מטהרין שהרי נדה מזין עליה והיא טהורה אע"פ שנטמאו המים משבאו לאוירה ופריך מברייתא דקתני מודה ר"ע בהזאה שעברה ע"ג כלי חרס טמא או ע"ג משכב ומישב טמא שהיא טהורה שאין דבר טמא שמטמא למעלה כלמטה אלא כזית מן המת ושאר כל המאהילין לאתויי אבן המנוגעת אלמא דהזאה לא מטמאה באוירה של נדה ומסיק במי חטאת דכ"ע ל"פ דלאו כמונח דמי אלא בלגין הוא דגזר ר' עקיבא שמא יניחנו דרך העברתן אבל ההזאה שיצאה מידו מטהר ר' עקיבא. הר"ש והרא"ש ז"ל:
+**ר"ע מטמא.** דסבר קלוטה כמי שהונחה דמיא ומהאי טעמא נמי מחייב גבי זורק בשבת מרה"י לרה"י ורשות הרבים באמצע וחכמים פוטרים ורוצה לדקדק בזבחים פ' דם חטאת מזה דמי חטאת שנטמאו מטהרין שהרי נדה מזין עליה והיא טהורה אע"פ שנטמאו המים משבאו לאוירה ופריך מברייתא דקתני מודה ר"ע בהזאה שעברה ע"ג כלי חרס טמא או ע"ג משכב ומישב טמא שהיא טהורה שאין דבר טמא שמטמא למעלה כלמטה אלא כזית מן המת ושאר כל המאהילין לאתויי אבן המנוגעת אלמא דהזאה לא מטמאה באוירה של נדה ומסיק במי חטאת דכ"ע ל"פ דלאו כמונח דמי אלא בלגין הוא דגזר ר' עקיבא שמא יניחנו דרך העברתן אבל ההזאה שיצאה מידו מטהר ר' עקיבא. הר"ש והרא"ש ז"ל:
 
 
 
@@ -1879,7 +1879,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:6:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:6:1)
 
 
-**שנגע בשל קודש ובשל תרומה.**כצ"ל ורוצה לומר או בשל תרומה:
+**שנגע בשל קודש ובשל תרומה.** כצ"ל ורוצה לומר או בשל תרומה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 10:6:2
@@ -1887,7 +1887,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:6:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:6:2)
 
 
-**של חטאת בנייר ושל תרומה בידו שניהם טמאים**מ"מ של חטאת בנייר   ושל קדש בידו:
+**של חטאת בנייר ושל תרומה בידו שניהם טמאים** מ"מ של חטאת בנייר   ושל קדש בידו:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 10:6:3
@@ -1895,7 +1895,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:6:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/10:6:3)
 
 
-**הסיטו ר' יהושע מטמא.**דחשיב משא כמגע לענין מי חטאת בכוליה פרקין דהיינו נמי טעמא דהסיט אוכלין ומשקין דטמאין לר' יהושע לעיל בפרקין:
+**הסיטו ר' יהושע מטמא.** דחשיב משא כמגע לענין מי חטאת בכוליה פרקין דהיינו נמי טעמא דהסיט אוכלין ומשקין דטמאין לר' יהושע לעיל בפרקין:
 
 
 
@@ -1909,7 +1909,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:1:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:1:1)
 
 
-**צלוחית שהניחה וכו'.**ובגמרא חולין פ"ק דף ט' ברייתא דקתני התם ובא ומצאה מכוסה טמאה שאני אומר אדם נכנס לשם וכיסה והתם נקט לשון טמאה משום דפריש לן דטעמא הוי משום חששא דאדם טמא ועוד טעמי אחריני פירשו תוס' והר"ש ז"ל:
+**צלוחית שהניחה וכו'.** ובגמרא חולין פ"ק דף ט' ברייתא דקתני התם ובא ומצאה מכוסה טמאה שאני אומר אדם נכנס לשם וכיסה והתם נקט לשון טמאה משום דפריש לן דטעמא הוי משום חששא דאדם טמא ועוד טעמי אחריני פירשו תוס' והר"ש ז"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:1:2
@@ -1917,7 +1917,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:1:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:1:2)
 
 
-**אם יכולה החולדה לשתות.**אבל נגיעת בעל חי לא פסלה. וראיתי שכ' ה"ר יהוסף ז"ל בס"א היה כתוב דברי רבן גמליאל והיה פנוי בינו ובין מה שלאחריו ע"כ:
+**אם יכולה החולדה לשתות.** אבל נגיעת בעל חי לא פסלה. וראיתי שכ' ה"ר יהוסף ז"ל בס"א היה כתוב דברי רבן גמליאל והיה פנוי בינו ובין מה שלאחריו ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:1:3
@@ -1925,7 +1925,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:1:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:1:3)
 
 
-**שירד טל בה בלילה פסולה.**דלא כר' אליעזר דאמר לעיל רפ"ט יניחנה בחמה והטל עולה:
+**שירד טל בה בלילה פסולה.** דלא כר' אליעזר דאמר לעיל רפ"ט יניחנה בחמה והטל עולה:
 
 
 
@@ -1936,7 +1936,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:2:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:2:1)
 
 
-**כל הספק הטהור לתרומה טהור לחטאת.**כצ"ל:
+**כל הספק הטהור לתרומה טהור לחטאת.** כצ"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:2:2
@@ -1944,7 +1944,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:2:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:2:2)
 
 
-**תלויות.**ולא נאמר הואיל ונעשו על טהרת חטאת וכמו זה הספק בחטאת תשפך ג"כ אלו הטהרות ישרפו אין ראוי זה שאינו דומה שפיכת החטאת לשרפת הטהרות שאלו לא נעשו לאכילה ואלו נעשו לאכילה. הרמב"ם ז"ל:
+**תלויות.** ולא נאמר הואיל ונעשו על טהרת חטאת וכמו זה הספק בחטאת תשפך ג"כ אלו הטהרות ישרפו אין ראוי זה שאינו דומה שפיכת החטאת לשרפת הטהרות שאלו לא נעשו לאכילה ואלו נעשו לאכילה. הרמב"ם ז"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:2:3
@@ -1952,7 +1952,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:2:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:2:3)
 
 
-**הרפפות.**פי' בערוך ערך רף פי' מקום בילה שיש בו רפש וטיט וכתב עליו הר"ש ז"ל ודבריו תמוהים דהא לעיל בפ"ח תנן מי קרמיון ומי פיגה פסולין מפני שהם מי ביצים ע"כ. וגם ר"י ז"ל לא נהירא לי':
+**הרפפות.** פי' בערוך ערך רף פי' מקום בילה שיש בו רפש וטיט וכתב עליו הר"ש ז"ל ודבריו תמוהים דהא לעיל בפ"ח תנן מי קרמיון ומי פיגה פסולין מפני שהם מי ביצים ע"כ. וגם ר"י ז"ל לא נהירא לי':
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:2:4
@@ -1960,7 +1960,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:2:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:2:4)
 
 
-**והרעדות.**בערוך בערך רעד פי' מים שיוצאין מן הקרקע טפה טפה בחלישה בלא כח ע"כ. ובתוספתא ר' אליעזר אומר הרעדות טמאות לחטאת א"ר יהודה אף אני כך אמרתי אבל חברי גזרו עלי שאהא מורה בהם בטהרה ע"כ:
+**והרעדות.** בערוך בערך רעד פי' מים שיוצאין מן הקרקע טפה טפה בחלישה בלא כח ע"כ. ובתוספתא ר' אליעזר אומר הרעדות טמאות לחטאת א"ר יהודה אף אני כך אמרתי אבל חברי גזרו עלי שאהא מורה בהם בטהרה ע"כ:
 
 
 
@@ -1971,7 +1971,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:3:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:3:1)
 
 
-**והאוכלה חייב מיתה.**ואע"ג דדבילה טמאה היא ואמרינן בפ' כל הבשר אמר שמואל משום ר' אליעזר פרט לזו שמחוללת ועומדת הך מתני' דלא כוותיה ומתני' לאו דוקא שיהא חייב מיתה על תרומת דבילה דמעשר פירות דרבנן אלא לסימנא בעלמא נקטיה שאם היתה תרומת דגן תירוש ויצהר חייב מיתה א'ינ בתרומת בכורים דשבעת המינים דאורייתא הר"ש ותוס' ז"ל שם ובר"פ מעשר בהמה כתבוהו ג"כ. ועוד כתבו שם האוכלה במיתה לאו דוקא אלא איסור חמיר דרבנן כעין איסור מיתה ונ"מ לאלקוייה טפי משאר מלקיות או לקברו בין רשעים גמורים א"נ לסימנא וכו' וכן פי' ג"כ הר"ש ז"ל רפ"ק דמעשרות. ועיין במ"ש שם בשם ה"ר שלמה שיריליו ז"ל. וי"ס שכתוב בהן עיד חלוקה אחרת במתני' וזו היא אין בה כביצה המים טהורים והאוכלה חייב מיתה ר' יוסי אומר וכו' וכתב הר"א אשכנזי ז"ל צ"ע למה לא פליג ר' יוסי לעיל פרק עשירי סי' י' ע"כ. ואפשר לומר דהה"נ דבמחלוקת שנויה. ור"ש קאי בשיטת ר' יוסי דהכי תנינן בתוספתא ר' יוסי ור"ש אומרים אין הטהור לתרומה מטמא את מי חטאת ועיין במ"ש כסף משנה בשם הר"י קורקוס ז"ל שם בפי"ד:
+**והאוכלה חייב מיתה.** ואע"ג דדבילה טמאה היא ואמרינן בפ' כל הבשר אמר שמואל משום ר' אליעזר פרט לזו שמחוללת ועומדת הך מתני' דלא כוותיה ומתני' לאו דוקא שיהא חייב מיתה על תרומת דבילה דמעשר פירות דרבנן אלא לסימנא בעלמא נקטיה שאם היתה תרומת דגן תירוש ויצהר חייב מיתה א'ינ בתרומת בכורים דשבעת המינים דאורייתא הר"ש ותוס' ז"ל שם ובר"פ מעשר בהמה כתבוהו ג"כ. ועוד כתבו שם האוכלה במיתה לאו דוקא אלא איסור חמיר דרבנן כעין איסור מיתה ונ"מ לאלקוייה טפי משאר מלקיות או לקברו בין רשעים גמורים א"נ לסימנא וכו' וכן פי' ג"כ הר"ש ז"ל רפ"ק דמעשרות. ועיין במ"ש שם בשם ה"ר שלמה שיריליו ז"ל. וי"ס שכתוב בהן עיד חלוקה אחרת במתני' וזו היא אין בה כביצה המים טהורים והאוכלה חייב מיתה ר' יוסי אומר וכו' וכתב הר"א אשכנזי ז"ל צ"ע למה לא פליג ר' יוסי לעיל פרק עשירי סי' י' ע"כ. ואפשר לומר דהה"נ דבמחלוקת שנויה. ור"ש קאי בשיטת ר' יוסי דהכי תנינן בתוספתא ר' יוסי ור"ש אומרים אין הטהור לתרומה מטמא את מי חטאת ועיין במ"ש כסף משנה בשם הר"י קורקוס ז"ל שם בפי"ד:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:3:2
@@ -1979,7 +1979,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:3:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:3:2)
 
 
-**שהכניס ראשו ורובו לתוך מי חטאת נטמא.**משמע לי דהרא"ש ז"ל לא הוה גריס לתוך מי חטאת שכתב וקמ"ל דאם הכניס ראשו ורובו למים שאובין דעלמא נטמא וטימא את מי חטאת ע"כ:
+**שהכניס ראשו ורובו לתוך מי חטאת נטמא.** משמע לי דהרא"ש ז"ל לא הוה גריס לתוך מי חטאת שכתב וקמ"ל דאם הכניס ראשו ורובו למים שאובין דעלמא נטמא וטימא את מי חטאת ע"כ:
 
 
 
@@ -1990,7 +1990,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:4:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:4:1)
 
 
-**ואת החולין ואת המעשר.**נלע"ד דבדין הוא דהכא ה"ל למיתני ואת המעשר ואת החולין אלא אגב סיפא נקט חולין ברישא וגם אשגרת לישנא דכולהו מתנייתא:
+**ואת החולין ואת המעשר.** נלע"ד דבדין הוא דהכא ה"ל למיתני ואת המעשר ואת החולין אלא אגב סיפא נקט חולין ברישא וגם אשגרת לישנא דכולהו מתנייתא:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:4:2
@@ -2006,7 +2006,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:4:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:4:3)
 
 
-**וחכמים אומרים פוסל בקדש ומותר בחולין ובמעשר**ובברייתא ר"פ שני דמעילה פליג אבא שאול דס"ל דט"י תחלה לקדש ושלש מחלוקת בדבר וכמו שרמזתיו שם באותו פרק במשנה ראשונה וכתב הרא"ש ז"ל דהא דלא קאמר ופוסל את החולין ואת המעשר דלא שייך להזכיר פסול בחולין ע"כ ומשמע דקאי ארישא דמילתיה דר"מ דמודו בה ג"כ רבנן:
+**וחכמים אומרים פוסל בקדש ומותר בחולין ובמעשר** ובברייתא ר"פ שני דמעילה פליג אבא שאול דס"ל דט"י תחלה לקדש ושלש מחלוקת בדבר וכמו שרמזתיו שם באותו פרק במשנה ראשונה וכתב הרא"ש ז"ל דהא דלא קאמר ופוסל את החולין ואת המעשר דלא שייך להזכיר פסול בחולין ע"כ ומשמע דקאי ארישא דמילתיה דר"מ דמודו בה ג"כ רבנן:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:4:4
@@ -2014,7 +2014,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:4:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:4:4)
 
 
-**ואם בא אל המקדש וכו'**חייב משמע דהה"נ לאוכל קדש כמו שכתוב שם בהלכות פסולי המוקדשין יטעמא דאמרי' בנזיר ספ"ג מינים טמא יהיה לרבות טבול יום:
+**ואם בא אל המקדש וכו'** חייב משמע דהה"נ לאוכל קדש כמו שכתוב שם בהלכות פסולי המוקדשין יטעמא דאמרי' בנזיר ספ"ג מינים טמא יהיה לרבות טבול יום:
 
 
 
@@ -2025,7 +2025,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:5:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:5:1)
 
 
-**וחכמים אוסרים במעשר**הרמב"ם ז"ל מפ' דהאי מעשר היינו מעשר ראשון ועיין בפירושו לפ' שני דטהרות בבא דהראשון והשני השלישי שבקדש כי נראה שהוא טעות ושמא צריך להיות שם מעשר שני במקום מעשר ראשון והוא במה שכתב שם אמנם מעשר ראשון כבר קדם מחלוקת בו בי"א מפרה ע"כ:
+**וחכמים אוסרים במעשר** הרמב"ם ז"ל מפ' דהאי מעשר היינו מעשר ראשון ועיין בפירושו לפ' שני דטהרות בבא דהראשון והשני השלישי שבקדש כי נראה שהוא טעות ושמא צריך להיות שם מעשר שני במקום מעשר ראשון והוא במה שכתב שם אמנם מעשר ראשון כבר קדם מחלוקת בו בי"א מפרה ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:5:2
@@ -2033,7 +2033,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:5:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:5:2)
 
 
-**לאחר ביאתו מותר בכולן**דלא בעי הערב שמש. ואין למדין מכלל זה דאיכא מידי דטעון ביאת מים מד"ס ואינו פוסל את התרומה כגון כלים הנגמרים בטהרה ואונן ומחוסר כפורים דאיתא בפ' חומר בקדש דצריכין טבילה לקדש ולא לתרומה גם יש טומאה דרבנן דבעי הערב שמש כההיא דפסחים ס"פ האשה הפורש מן הערלה כפורש מן הקבר ובעי שלישי ושביעי וכ"ש דבעי הערב שמש וביומא פ' הוציאו לו גבי ישמעאל בן קמחית שספר עם ההגמון וניתז רוק מפיו על בגדיו ונכנס אחיו ושמש תחתיו וההיא דכהן השורף את הפרה שהיו אחיו הכהנים סומכים את ידיהם עליו לעשות היכרא לצדוקים שהיו אומרים במעורבי שמש היתה נעשית ויש לחלק בטומאות דגזרו רבנן אף לחולין בעו הערב שמש אבל היכא דלא גזרו אלא לקדש או לתרומה לא בעו הערב שמש כך פירשו הר"ש והרא"ש ז"ל במתני' וגם לקמן בפ"ק דמסכת טהרות:
+**לאחר ביאתו מותר בכולן** דלא בעי הערב שמש. ואין למדין מכלל זה דאיכא מידי דטעון ביאת מים מד"ס ואינו פוסל את התרומה כגון כלים הנגמרים בטהרה ואונן ומחוסר כפורים דאיתא בפ' חומר בקדש דצריכין טבילה לקדש ולא לתרומה גם יש טומאה דרבנן דבעי הערב שמש כההיא דפסחים ס"פ האשה הפורש מן הערלה כפורש מן הקבר ובעי שלישי ושביעי וכ"ש דבעי הערב שמש וביומא פ' הוציאו לו גבי ישמעאל בן קמחית שספר עם ההגמון וניתז רוק מפיו על בגדיו ונכנס אחיו ושמש תחתיו וההיא דכהן השורף את הפרה שהיו אחיו הכהנים סומכים את ידיהם עליו לעשות היכרא לצדוקים שהיו אומרים במעורבי שמש היתה נעשית ויש לחלק בטומאות דגזרו רבנן אף לחולין בעו הערב שמש אבל היכא דלא גזרו אלא לקדש או לתרומה לא בעו הערב שמש כך פירשו הר"ש והרא"ש ז"ל במתני' וגם לקמן בפ"ק דמסכת טהרות:
 
 
 
@@ -2044,7 +2044,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:6:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:6:1)
 
 
-**ואת המזה מי חטאת**כך צ"ל וביד פי"ג דהלכות פרה אדומה סימן ה': וז"ל כאשר הוא שם וכן מטמא את האזוב המוכשר ואת המים שנתמלאו ועדיין לא נתקדשו ואת הכלי הריקן הטהור לחטאת מטמא כל אחד מאלו במגע אבל לא במשא ע"כ:
+**ואת המזה מי חטאת** כך צ"ל וביד פי"ג דהלכות פרה אדומה סימן ה': וז"ל כאשר הוא שם וכן מטמא את האזוב המוכשר ואת המים שנתמלאו ועדיין לא נתקדשו ואת הכלי הריקן הטהור לחטאת מטמא כל אחד מאלו במגע אבל לא במשא ע"כ:
 
 
 
@@ -2055,7 +2055,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:7:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:7:1)
 
 
-**אזוב זה כשר**דהיינו אזוב סתם ולא שייך לאקשויי הכא כדאקשינן בפ' אלו טרפות עורב זה עורב אטו קמן קאי דהתם יש עורב אוכמא ועורב העמקי ועורב הבא בראשי יונים וכי קאמר זה עורב לא פירש את דבריו דס"ד דעורב העמקי דומה ממש לסתם עורב וא"כ מה שייך למימר זה עורב אם לא היה בידו כיון דאידך דומה לו ושמו כשמו אבל הכא דאזוב סתמא לא דמי לאינך מכיון דאמר אזוב זה כשר פירש דבריו דאזוב סתמא קתני דלית ליה שם לווי וה"נ אשכחן התם דקתני זה הנץ ולא פריך. הר"ש ז"ל עם ההגהה אשר עליו וכן רמזו ג"כ תוס' ז"ל שם בדף ס"ג:
+**אזוב זה כשר** דהיינו אזוב סתם ולא שייך לאקשויי הכא כדאקשינן בפ' אלו טרפות עורב זה עורב אטו קמן קאי דהתם יש עורב אוכמא ועורב העמקי ועורב הבא בראשי יונים וכי קאמר זה עורב לא פירש את דבריו דס"ד דעורב העמקי דומה ממש לסתם עורב וא"כ מה שייך למימר זה עורב אם לא היה בידו כיון דאידך דומה לו ושמו כשמו אבל הכא דאזוב סתמא לא דמי לאינך מכיון דאמר אזוב זה כשר פירש דבריו דאזוב סתמא קתני דלית ליה שם לווי וה"נ אשכחן התם דקתני זה הנץ ולא פריך. הר"ש ז"ל עם ההגהה אשר עליו וכן רמזו ג"כ תוס' ז"ל שם בדף ס"ג:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:7:2
@@ -2063,7 +2063,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:7:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:7:2)
 
 
-**אזוב יון**בנקודת חולם ביוד נראה דגריס לה בערוך ועיין עוד במ"ש בשבת פ"ח שרצים:
+**אזוב יון** בנקודת חולם ביוד נראה דגריס לה בערוך ועיין עוד במ"ש בשבת פ"ח שרצים:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:7:3
@@ -2071,7 +2071,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:7:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:7:3)
 
 
-**אזוב כוחלי**כצ"ל:
+**אזוב כוחלי** כצ"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:7:4
@@ -2079,7 +2079,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:7:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:7:4)
 
 
-**ר' אליעזר אומר אף לא על התמרות**נראה דר' אלעזר גרסי' בלי יוד: ובתוספתא קתני בתמרות ונכנס למקדש חייב דברי ר"מ וחכמים פוטרין:
+**ר' אליעזר אומר אף לא על התמרות** נראה דר' אלעזר גרסי' בלי יוד: ובתוספתא קתני בתמרות ונכנס למקדש חייב דברי ר"מ וחכמים פוטרין:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:7:5
@@ -2087,7 +2087,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:7:5](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:7:5)
 
 
-**גמלו**כמו גמרו ובתוספתא קתני גמרו הר"ש ז"ל:
+**גמלו** כמו גמרו ובתוספתא קתני גמרו הר"ש ז"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:7:6
@@ -2103,7 +2103,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:7:7](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:7:7)
 
 
-**אין חייבין על היונקות על ביאת המקדש**כ' התוי"ט ואיכא למידק אמאי לא תני ואם הזה כשר כדקתני בשל כו': [הגה"ה פי' דליתני ואם הזה ביונקות כשר]:
+**אין חייבין על היונקות על ביאת המקדש** כ' התוי"ט ואיכא למידק אמאי לא תני ואם הזה כשר כדקתני בשל כו': [הגה"ה פי' דליתני ואם הזה ביונקות כשר]:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:7:8
@@ -2111,7 +2111,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:7:8](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:7:8)
 
 
-**ר' אליעזר אומר אף בתמרות**ולשון התוספתא אין מזין לא בתמרות ולא ביונקות ואם הזה ביונקות ונכנס למקדש פטור בתמרות ונכנס למקדש חייב דברי ר"מ וחכמים אומרים בתמרות ונכנס למקדש פטור ביונקות ונכנס למקדש חייב ע"כ ונמצא ששלשה מחלוקת בדבר ואפשר דמשום הלשון של התוספתא נקט רבינו הקדוש ג"כ לשון קרוב לו במשנה:
+**ר' אליעזר אומר אף בתמרות** ולשון התוספתא אין מזין לא בתמרות ולא ביונקות ואם הזה ביונקות ונכנס למקדש פטור בתמרות ונכנס למקדש חייב דברי ר"מ וחכמים אומרים בתמרות ונכנס למקדש פטור ביונקות ונכנס למקדש חייב ע"כ ונמצא ששלשה מחלוקת בדבר ואפשר דמשום הלשון של התוספתא נקט רבינו הקדוש ג"כ לשון קרוב לו במשנה:
 
 
 
@@ -2122,7 +2122,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:8:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:8:1)
 
 
-**מנגבו והוא כשר.**להזאה:
+**מנגבו והוא כשר.** להזאה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:8:2
@@ -2130,7 +2130,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:8:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:8:2)
 
 
-**אע"פ שנגבו פסול**שהרי נטמא להזאה שכל המשקים וכל האוכלין וכל הכלים הרי הן כטמאים לענין מי חטאת:
+**אע"פ שנגבו פסול** שהרי נטמא להזאה שכל המשקים וכל האוכלין וכל הכלים הרי הן כטמאים לענין מי חטאת:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:8:3
@@ -2138,7 +2138,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:8:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:8:3)
 
 
-**כמלקט לאוכלין דברי ר"מ**בכל הספרים גרסי' ר' יהודה בלא ויו וכן נמי בתוספתא והוי ר"מ יחיד לגבי רבים וכן משמע מהרמב"ם ז"ל שכתב ואין הלכה כר"מ וכן פסק ג"כ ספי"א דהלכות פרה אדומה. ול"ג להו זוגי זוגי: ומ"מ כנלקט לאוכלין דברי ר"מ ר' יהודה ור' יוסי ור"ש אומרים כנלקט לעצים:
+**כמלקט לאוכלין דברי ר"מ** בכל הספרים גרסי' ר' יהודה בלא ויו וכן נמי בתוספתא והוי ר"מ יחיד לגבי רבים וכן משמע מהרמב"ם ז"ל שכתב ואין הלכה כר"מ וכן פסק ג"כ ספי"א דהלכות פרה אדומה. ול"ג להו זוגי זוגי: ומ"מ כנלקט לאוכלין דברי ר"מ ר' יהודה ור' יוסי ור"ש אומרים כנלקט לעצים:
 
 
 
@@ -2149,7 +2149,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:9:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:9:1)
 
 
-**שלשה קלחים.**שלשה שרשים ובכל שורש גבעול אחד ויבא בשלשה ענפים שלשה גבעולים ור' יהודה אומר שיצטרך שיהיה בכל קלח שלשה גבעולין. הרמב"ם ז"ל:
+**שלשה קלחים.** שלשה שרשים ובכל שורש גבעול אחד ויבא בשלשה ענפים שלשה גבעולים ור' יהודה אומר שיצטרך שיהיה בכל קלח שלשה גבעולין. הרמב"ם ז"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:9:2
@@ -2157,7 +2157,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:9:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:9:2)
 
 
-**מפסגו ואוגדו.**משמע מכאן דאגד בידי שמים שמיה אגד ועיין בהר"ן ז"ל פ"ק דסוכה גבי חבילי קש וחבילי עצים:
+**מפסגו ואוגדו.** משמע מכאן דאגד בידי שמים שמיה אגד ועיין בהר"ן ז"ל פ"ק דסוכה גבי חבילי קש וחבילי עצים:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 11:9:3
@@ -2165,7 +2165,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:9:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/11:9:3)
 
 
-**וגרדומיו.**כתבו הר"ש והרא"ש ז"ל גרדומו כמו גרדומיו והיינו שנשרו מן העלין ונשארו מקצתם ומדקאמר וגרדומיו כל שהוא אלמא דמתחלתו יש בו שיעור ולא אתפרש כמה ושיריו וגרדומיו תרי מילי נינהו דשיריו שני גבעולין וגרדומיו הגבעול בכל שהוא ולא הוי כי ההוא דתכלת גבי ציצית דאמרינן שיריו וגרדומיו כל שהוא ואמרינן מאי שיריו ומאי גרדומיו ומסיק דחדא קתני שירי גרדומיו כל שהוא ע"כ. וראיתי בקצת נוסחאות דל"ג במילתיה דר' יוסי רק ר' יוסי אומר מצות אזוב שלשה גבעולים וכו' וכן הגיה ה"ר יהוסף אשכנזי ז"ל וכ' כן מצאתי ע"כ:
+**וגרדומיו.** כתבו הר"ש והרא"ש ז"ל גרדומו כמו גרדומיו והיינו שנשרו מן העלין ונשארו מקצתם ומדקאמר וגרדומיו כל שהוא אלמא דמתחלתו יש בו שיעור ולא אתפרש כמה ושיריו וגרדומיו תרי מילי נינהו דשיריו שני גבעולין וגרדומיו הגבעול בכל שהוא ולא הוי כי ההוא דתכלת גבי ציצית דאמרינן שיריו וגרדומיו כל שהוא ואמרינן מאי שיריו ומאי גרדומיו ומסיק דחדא קתני שירי גרדומיו כל שהוא ע"כ. וראיתי בקצת נוסחאות דל"ג במילתיה דר' יוסי רק ר' יוסי אומר מצות אזוב שלשה גבעולים וכו' וכן הגיה ה"ר יהוסף אשכנזי ז"ל וכ' כן מצאתי ע"כ:
 
 
 
@@ -2179,7 +2179,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:1:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:1:1)
 
 
-**האזוב הקצר וכו'.**ופי' אזוב קצר שאינו מגיע לשולי הכלי אשר בו מי החטאת. וז"ל רש"י ז"ל שם פ' לולב הגזול אזוב קצר שהיו מביאים מי חטאת מעיר לעיר בשפופרת של קנים ארוכות ומצניעים אותן בהן לטהרת טמאים ומטבל האזוב ומזה ואם היה קצר כשמכניסה בפי השפופרת ואינו מגיע למים שבראש השני מספקו ומאריכו כדי ספוקו:
+**האזוב הקצר וכו'.** ופי' אזוב קצר שאינו מגיע לשולי הכלי אשר בו מי החטאת. וז"ל רש"י ז"ל שם פ' לולב הגזול אזוב קצר שהיו מביאים מי חטאת מעיר לעיר בשפופרת של קנים ארוכות ומצניעים אותן בהן לטהרת טמאים ומטבל האזוב ומזה ואם היה קצר כשמכניסה בפי השפופרת ואינו מגיע למים שבראש השני מספקו ומאריכו כדי ספוקו:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:1:2
@@ -2187,7 +2187,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:1:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:1:2)
 
 
-**ואוחז באזוב ומזה.**מפני שאם אחזו בספוקו הוא מנענע לכאן ולכאן ואינו מכוין להזות על הכלי ע"כ:
+**ואוחז באזוב ומזה.** מפני שאם אחזו בספוקו הוא מנענע לכאן ולכאן ואינו מכוין להזות על הכלי ע"כ:
 
 
 
@@ -2198,7 +2198,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:2:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:2:1)
 
 
-**מחט שהיא נתונה וכו'.**סנהדרין פ' הנשרפין (סנהדרין דף ע"ז) ושם פירש רב חיננא בר יהודה משמיה דרב דמצא קתני פי' רש"י ז"ל לאו לשון מצוי דהוי התזה קתני אלא לשון מציאה כלומר ההזאה נמצאת עליה ואין ידוע אם בתחלה הזה עליה או חזר מכח היתוז או שמא לא זה ולא זה אלא על החרס הזה והיה מדרון והלכה ההזאה על המחט דליכא כחו כלל. ונלע"ד דלא זו אף זו קתני ל"מ הזה על שני כלים דתרוייהו בעו הזאה מן האזוב ומהניא בהו הזאה לטהרתן דכיון דתרוייהו בעו הזאה. מן הספק הזאתו פסולה אלא אפילו מחט וחרש דמחט מהניא בה הזאה וחרש כיון דלאו בר הזאה הוא דהאי טהור הוא ה"א דהזאתו אפילו על הספק כשרה קמ"ל דהכא נמי פסולה ואפי' אם הוא כלי חרש שלם וטהור לחטאת כך נ"ל:
+**מחט שהיא נתונה וכו'.** סנהדרין פ' הנשרפין (סנהדרין דף ע"ז) ושם פירש רב חיננא בר יהודה משמיה דרב דמצא קתני פי' רש"י ז"ל לאו לשון מצוי דהוי התזה קתני אלא לשון מציאה כלומר ההזאה נמצאת עליה ואין ידוע אם בתחלה הזה עליה או חזר מכח היתוז או שמא לא זה ולא זה אלא על החרס הזה והיה מדרון והלכה ההזאה על המחט דליכא כחו כלל. ונלע"ד דלא זו אף זו קתני ל"מ הזה על שני כלים דתרוייהו בעו הזאה מן האזוב ומהניא בהו הזאה לטהרתן דכיון דתרוייהו בעו הזאה. מן הספק הזאתו פסולה אלא אפילו מחט וחרש דמחט מהניא בה הזאה וחרש כיון דלאו בר הזאה הוא דהאי טהור הוא ה"א דהזאתו אפילו על הספק כשרה קמ"ל דהכא נמי פסולה ואפי' אם הוא כלי חרש שלם וטהור לחטאת כך נ"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:2:2
@@ -2206,7 +2206,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:2:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:2:2)
 
 
-**צלוחית שפיה צר טובל ומעלה כדרכו.**ולא חיישינן שמא נדחק האזוב בפי הצלוחית שבתוכה המי חטאת ונסחטו לחוץ מים שהן בלועים בתוך האזוב ונתערבו במים הכשרים ור' יהודה חייש בהזאה שנייה שכבר נתרכך האזוב ומימיו נסחטין. הרא"ש ז"ל. והוא קרוב לפירוש שאכתוב בסמוך בשם הה"ר שלמה שיריליו ז"ל. וכן הוא ג"כ בפי' הר"ש ז"ל. והרמב"ם ז"ל פי' טובל ומעלה כדרכו ולא אמרינן אך אלה המים אשר עלו באזוב מן המים אשר בפי הכלי הן ומתוך צרות פה נדבק האזוב לו ואין זו טבילה אלא מסתמא מן המים אשר בכלי טבל ור' יהודה אומר שההזאה ראשונה לבד הוא אשר יזה מזה הכלי הצר לפי שבהזאה שנייה נדבק האזוב יותר לפי הכלי ומוציא מים מדופני הכלי ע"כ. פי' אבל ת"ק מכשיר בין בהזאה ראשונה בין בשניה והלכתא כוותיה שכן פסק בס"פ עשירי דהלכות פרה אדומה וע"ש בהשגה.
+**צלוחית שפיה צר טובל ומעלה כדרכו.** ולא חיישינן שמא נדחק האזוב בפי הצלוחית שבתוכה המי חטאת ונסחטו לחוץ מים שהן בלועים בתוך האזוב ונתערבו במים הכשרים ור' יהודה חייש בהזאה שנייה שכבר נתרכך האזוב ומימיו נסחטין. הרא"ש ז"ל. והוא קרוב לפירוש שאכתוב בסמוך בשם הה"ר שלמה שיריליו ז"ל. וכן הוא ג"כ בפי' הר"ש ז"ל. והרמב"ם ז"ל פי' טובל ומעלה כדרכו ולא אמרינן אך אלה המים אשר עלו באזוב מן המים אשר בפי הכלי הן ומתוך צרות פה נדבק האזוב לו ואין זו טבילה אלא מסתמא מן המים אשר בכלי טבל ור' יהודה אומר שההזאה ראשונה לבד הוא אשר יזה מזה הכלי הצר לפי שבהזאה שנייה נדבק האזוב יותר לפי הכלי ומוציא מים מדופני הכלי ע"כ. פי' אבל ת"ק מכשיר בין בהזאה ראשונה בין בשניה והלכתא כוותיה שכן פסק בס"פ עשירי דהלכות פרה אדומה וע"ש בהשגה.
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:2:3
@@ -2230,7 +2230,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:2:5](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:2:5)
 
 
-**לפניו והזה מן הצדדין.**ס"א על הצדדין:
+**לפניו והזה מן הצדדין.** ס"א על הצדדין:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:2:6
@@ -2238,7 +2238,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:2:6](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:2:6)
 
 
-**הזייתו כשרה.**דצדדין שלפניו חשובין כלפניו וכן צדדין שלאחריו חשובין כלאחריו, הרא"ש ז"ל. וזה לשון התוספתא לפניו והזה על הצדדין שלאחריו הזאתו כשרה ע"כ:
+**הזייתו כשרה.** דצדדין שלפניו חשובין כלפניו וכן צדדין שלאחריו חשובין כלאחריו, הרא"ש ז"ל. וזה לשון התוספתא לפניו והזה על הצדדין שלאחריו הזאתו כשרה ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:2:7
@@ -2246,7 +2246,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:2:7](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:2:7)
 
 
-**מזין על האדם ועל הכלים ואפילו הן מאה.**כל שנגע בו מן המים כל שהוא טהור והוא שיתכוון המזה להזות עליו. הרמב"ם ז"ל:
+**מזין על האדם ועל הכלים ואפילו הן מאה.** כל שנגע בו מן המים כל שהוא טהור והוא שיתכוון המזה להזות עליו. הרמב"ם ז"ל:
 
 
 
@@ -2257,7 +2257,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:3:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:3:1)
 
 
-**על דבר שאינו מקבל טומאה.**בהמה וכלי אבנים כדמפרש בסיפא:
+**על דבר שאינו מקבל טומאה.** בהמה וכלי אבנים כדמפרש בסיפא:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:3:2
@@ -2265,7 +2265,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:3:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:3:2)
 
 
-**אם יש באזוב לא ישנה.**להזות על הטמא אלא ינער המים ויטבול האזוב שנית דכיון דהזה על דבר שאינו מקבל טומאה נפסלו המים שנשארו באזוב ובפ"ק דיומא דריש להו מדכתיב והזה הטהור על הטמא דמצי למכתב והזה הטהור עליו מאי על הטמא לדברים המקבלים טומאה הוא דאתא דמכי מזה על דבר המקבל טומאה כשר המותר להזאה על דבר שאינו מקבל טומאה נפסל המותר להזאה. ואית דגרסי איפכא ברישא ישנה ובסיפא לא ישנה דאזלינן בתר כוונה ולא בתר הזאה ומסתברא דגרסינן בסיפא ישנה דקתני בתר הכי מים המנטפים כשרים משמע דעלה קאי והך משנה דלא כר' עקיבא דאיהו מוקי ליה לקרא בפ"ק דיומא לענין מוזה דעל טמא טהור ועל טהור טמא ואפילו תמצא לומר דלר' עקיבא כיון דמוזה טמא מזה נמי טמא דנחשב כנושא מי חטאת מ"מ משמע מתני' דאדם דומיא דבהמה כגון אדם טהור המים כשרין והמזה טהור, הר"ש והרא"ש ז"ל. אבל ר"ע ז"ל תפס פי' הרמב"ם ז"ל:
+**אם יש באזוב לא ישנה.** להזות על הטמא אלא ינער המים ויטבול האזוב שנית דכיון דהזה על דבר שאינו מקבל טומאה נפסלו המים שנשארו באזוב ובפ"ק דיומא דריש להו מדכתיב והזה הטהור על הטמא דמצי למכתב והזה הטהור עליו מאי על הטמא לדברים המקבלים טומאה הוא דאתא דמכי מזה על דבר המקבל טומאה כשר המותר להזאה על דבר שאינו מקבל טומאה נפסל המותר להזאה. ואית דגרסי איפכא ברישא ישנה ובסיפא לא ישנה דאזלינן בתר כוונה ולא בתר הזאה ומסתברא דגרסינן בסיפא ישנה דקתני בתר הכי מים המנטפים כשרים משמע דעלה קאי והך משנה דלא כר' עקיבא דאיהו מוקי ליה לקרא בפ"ק דיומא לענין מוזה דעל טמא טהור ועל טהור טמא ואפילו תמצא לומר דלר' עקיבא כיון דמוזה טמא מזה נמי טמא דנחשב כנושא מי חטאת מ"מ משמע מתני' דאדם דומיא דבהמה כגון אדם טהור המים כשרין והמזה טהור, הר"ש והרא"ש ז"ל. אבל ר"ע ז"ל תפס פי' הרמב"ם ז"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:3:3
@@ -2273,7 +2273,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:3:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:3:3)
 
 
-**על האדם וכו'.**תוס' שבת פ' במה בהמה (שבת דף נ"ב) וכמו שהעתקתיו שם ראש הפרק ומשמע מתוך דבריהם ז"ל שמפרשים מתני' כדעת הר"ש והרא"ש ז"ל:
+**על האדם וכו'.** תוס' שבת פ' במה בהמה (שבת דף נ"ב) וכמו שהעתקתיו שם ראש הפרק ומשמע מתוך דבריהם ז"ל שמפרשים מתני' כדעת הר"ש והרא"ש ז"ל:
 
 
 
@@ -2284,7 +2284,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:4:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:4:1)
 
 
-**שאין כ"ג חייב על ביאת מקדש.**וראיתי בקצת נוסחאות דפוס אלא שאין כ"ג חייב על ביאת מקדש וקדשיו. ולא נהירא מאחר דלא גרסינן על טומאת מקדש וקדשיו וקל להבין. אחר זמן מצאתי שהר"ר יוסף ז"ל הגיה על טומאת מקדש וקדשיו:
+**שאין כ"ג חייב על ביאת מקדש.** וראיתי בקצת נוסחאות דפוס אלא שאין כ"ג חייב על ביאת מקדש וקדשיו. ולא נהירא מאחר דלא גרסינן על טומאת מקדש וקדשיו וקל להבין. אחר זמן מצאתי שהר"ר יוסף ז"ל הגיה על טומאת מקדש וקדשיו:
 
 
 
@@ -2295,7 +2295,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:5:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:5:1)
 
 
-**אוחז הוא הטהור בקרדום הטמא.**ומיירי בשלא נטמא במת עצמו דא"כ ישוב הכנף ג"כ להיות אב הטומאה ומטמא את האדם:
+**אוחז הוא הטהור בקרדום הטמא.** ומיירי בשלא נטמא במת עצמו דא"כ ישוב הכנף ג"כ להיות אב הטומאה ומטמא את האדם:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:5:2
@@ -2303,7 +2303,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:5:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:5:2)
 
 
-**ומזה עליו.**נראה אפילו האוחז עצמו יכול להזות על הקורדום שמתחת אציליו של ידו האחרת או במרפקו או בין ברכיו דאי לא אתא תנא לאשמעינן רק דאע"פ שיש עליו וכו' ה"ל למיתני הטהור האוחז בקורדום וכו' ומתוך פי' הרמב"ם ז"ל נראה שהגירסא היא אע"פ שיש עליו וכו' וז"ל אם לקח איש טהור קרדום שנטמא והחזיקה בכנפו והזה עליו המזה מי חטאת אע"פ שעל זה הקרדום יש ממי חטאת כדי הזאה טהור הנושא וכו' וכן בס"פ בתרא דהלכות פרה אדומה כתב המגביה כלי שהוזה עליו והרי עליו המים כדי הזאה טהור שהמים שעשו מצותם אינם מטמאין ע"כ. אבל לשון בכנפו ומזה עליו משמע ויכול להזות עליו ואע"פ וכו' כאשר כתבתי לעיל בסמוך ושהן שני דינים. וברבינו שמשון ז"ל מצאתי כתוב בכנפו באחד מראשי הקרדום.
+**ומזה עליו.** נראה אפילו האוחז עצמו יכול להזות על הקורדום שמתחת אציליו של ידו האחרת או במרפקו או בין ברכיו דאי לא אתא תנא לאשמעינן רק דאע"פ שיש עליו וכו' ה"ל למיתני הטהור האוחז בקורדום וכו' ומתוך פי' הרמב"ם ז"ל נראה שהגירסא היא אע"פ שיש עליו וכו' וז"ל אם לקח איש טהור קרדום שנטמא והחזיקה בכנפו והזה עליו המזה מי חטאת אע"פ שעל זה הקרדום יש ממי חטאת כדי הזאה טהור הנושא וכו' וכן בס"פ בתרא דהלכות פרה אדומה כתב המגביה כלי שהוזה עליו והרי עליו המים כדי הזאה טהור שהמים שעשו מצותם אינם מטמאין ע"כ. אבל לשון בכנפו ומזה עליו משמע ויכול להזות עליו ואע"פ וכו' כאשר כתבתי לעיל בסמוך ושהן שני דינים. וברבינו שמשון ז"ל מצאתי כתוב בכנפו באחד מראשי הקרדום.
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:5:3
@@ -2322,7 +2322,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:6:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:6:1)
 
 
-**ומטמא את חברו וכו'.**אם יש בו כביצה כדקתני רישא:
+**ומטמא את חברו וכו'.** אם יש בו כביצה כדקתני רישא:
 
 
 
@@ -2333,7 +2333,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:7:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:7:1)
 
 
-**שנטמאו ידיו נטמא גופו.**כמו כן היא משנה בפ' אין דורשין והכא עיקר והתם אגב גררא נסבה הר"ש ז"ל:
+**שנטמאו ידיו נטמא גופו.** כמו כן היא משנה בפ' אין דורשין והכא עיקר והתם אגב גררא נסבה הר"ש ז"ל:
 
 
 
@@ -2344,7 +2344,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:8:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:8:1)
 
 
-**רובן.**הוא הגמי היוצא מן המים. והראב"ד ז"ל בהשגות פי"ב דהלכות פרה אדומה כתב כוש של רובן נ"ל של קבלי הספינות והוא מלשון ארבא א"נ חבלי הקשתים מלשון רובה קשת וכל אלה חבלים גסים ע"כ. וה"ר יהוסף ז"ל כתכ ס"א כוש של אבן רובן וכו' ע"כ:
+**רובן.** הוא הגמי היוצא מן המים. והראב"ד ז"ל בהשגות פי"ב דהלכות פרה אדומה כתב כוש של רובן נ"ל של קבלי הספינות והוא מלשון ארבא א"נ חבלי הקשתים מלשון רובה קשת וכל אלה חבלים גסים ע"כ. וה"ר יהוסף ז"ל כתכ ס"א כוש של אבן רובן וכו' ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:8:2
@@ -2352,7 +2352,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:8:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:8:2)
 
 
-**עור של עריסה.**חבור הוא לעריסה לטומאה ולטהרה:
+**עור של עריסה.** חבור הוא לעריסה לטומאה ולטהרה:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:8:3
@@ -2360,7 +2360,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:8:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:8:3)
 
 
-**המלבן וכו'.**כך נראה שצ"ל בפי' ר"ע ז"ל:
+**המלבן וכו'.** כך נראה שצ"ל בפי' ר"ע ז"ל:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:8:4
@@ -2368,7 +2368,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:8:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:8:4)
 
 
-**קדוחות וחרוקות.**מה שפי' ר'יע ז"ל הוא פי' הרמב"ם ז"ל אלא דמשמע שהוא גורס ריב"ן אומר אף החדוקות בדל"ת שלא פירש לשון ויחרקו שן. אבל הר"ש והרא"ש ז"ל פירשו קדוחות מלשון מקדח כשיד הכלי קצר ורוצין להאריכו נוקבין מקל אחד בראש עביו ומכניסין בנקב יד הכלי ויש עושים נקב ביד הכלי ומכניסין בו המקל. וקרוב לזה הוא פי' הערוך:
+**קדוחות וחרוקות.** מה שפי' ר'יע ז"ל הוא פי' הרמב"ם ז"ל אלא דמשמע שהוא גורס ריב"ן אומר אף החדוקות בדל"ת שלא פירש לשון ויחרקו שן. אבל הר"ש והרא"ש ז"ל פירשו קדוחות מלשון מקדח כשיד הכלי קצר ורוצין להאריכו נוקבין מקל אחד בראש עביו ומכניסין בנקב יד הכלי ויש עושים נקב ביד הכלי ומכניסין בו המקל. וקרוב לזה הוא פי' הערוך:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:8:5
@@ -2376,7 +2376,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:8:5](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:8:5)
 
 
-**חרוקות.**פירשו בשם הערוך מלשון ויחרקו שן כגון שאותו היד של כלי הוא פרקים. ונכפל לאחוריו ע"כ:
+**חרוקות.** פירשו בשם הערוך מלשון ויחרקו שן כגון שאותו היד של כלי הוא פרקים. ונכפל לאחוריו ע"כ:
 
 
 
@@ -2387,7 +2387,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:9:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:9:1)
 
 
-**שבקנתל.**בערוך פי' לחמר קורין בלשון ישמעאל נתאל פי' בשטגי ע"כ. והרמב"ם ז"ל פי' קנתל כלי מחובר מקנים יתרכב בה אלה הסלים עד שינטל הכל בפעם אחת:
+**שבקנתל.** בערוך פי' לחמר קורין בלשון ישמעאל נתאל פי' בשטגי ע"כ. והרמב"ם ז"ל פי' קנתל כלי מחובר מקנים יתרכב בה אלה הסלים עד שינטל הכל בפעם אחת:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:9:2
@@ -2395,7 +2395,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:9:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:9:2)
 
 
-**והמטה של טורבל.**היינו מוריגים. הכי מפרש לה בגמרא בפרק אין מעמידין דכ"ד ובפ' פרת חטאת דקט"ז ובפ' הקומץ רבה דכ"ב:
+**והמטה של טורבל.** היינו מוריגים. הכי מפרש לה בגמרא בפרק אין מעמידין דכ"ד ובפ' פרת חטאת דקט"ז ובפ' הקומץ רבה דכ"ב:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:9:3
@@ -2403,7 +2403,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:9:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:9:3)
 
 
-**חבור לטומאה וכו'.**בשבת פ' במה טומנין (שבת דף מ"ח) אלא דההיא דהתם משמע שהיא ברייתא וכמו שכתבו שם תוס' ז"ל משום דקתני בה חבור לטומאה עד שיתחיל להתיר ומשמע התם דמתני' ר"מ דסבר כל המחובר לו הרי הוא כמוה בההיא דבית הפך דבפ"ה דמסכת כלים וכתבו שם תוס' בשם ר"י ז"ל דשלל של כובסין ודאי לא הוי חבור אלא מדרבנן אפילו בשעת מלאכה שאינם צריכין זה לזה ולהכי מדמה לה לבית הפך ולבית התבלין שכל אחד הוא תשמיש בפני עצמו ולהכי אינו חבור להזאה כיון דמדאוריי' אינו חבור ע"כ. והתם בתוספתא איתא למתני':
+**חבור לטומאה וכו'.** בשבת פ' במה טומנין (שבת דף מ"ח) אלא דההיא דהתם משמע שהיא ברייתא וכמו שכתבו שם תוס' ז"ל משום דקתני בה חבור לטומאה עד שיתחיל להתיר ומשמע התם דמתני' ר"מ דסבר כל המחובר לו הרי הוא כמוה בההיא דבית הפך דבפ"ה דמסכת כלים וכתבו שם תוס' בשם ר"י ז"ל דשלל של כובסין ודאי לא הוי חבור אלא מדרבנן אפילו בשעת מלאכה שאינם צריכין זה לזה ולהכי מדמה לה לבית הפך ולבית התבלין שכל אחד הוא תשמיש בפני עצמו ולהכי אינו חבור להזאה כיון דמדאוריי' אינו חבור ע"כ. והתם בתוספתא איתא למתני':
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:9:4
@@ -2411,7 +2411,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:9:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:9:4)
 
 
-**ואינו חבור להזאה.**אלא צריך שיגעו המים מן המזה בכל סל וסל ובכל מפתח ומפתח ובכל קרן וקרן ובכל קורה וקורה ממטה זו המפוצלת. כך הוא לשון הרמב"ם ז"ל שם פי"ב סימן ו':
+**ואינו חבור להזאה.** אלא צריך שיגעו המים מן המזה בכל סל וסל ובכל מפתח ומפתח ובכל קרן וקרן ובכל קורה וקורה ממטה זו המפוצלת. כך הוא לשון הרמב"ם ז"ל שם פי"ב סימן ו':
 
 
 
@@ -2422,7 +2422,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:10:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:10:1)
 
 
-**בש"א חבור לטומאה ואינו חבור להזאה.**כתב הרמב"ם ז"ל שם בפי"ב הנה למדת שכל מקום שאתה שומע חבור לטומאה ואינו חבור להזאה אין זה אלא גזרה מדבריהם ע"כ:
+**בש"א חבור לטומאה ואינו חבור להזאה.** כתב הרמב"ם ז"ל שם בפי"ב הנה למדת שכל מקום שאתה שומע חבור לטומאה ואינו חבור להזאה אין זה אלא גזרה מדבריהם ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:10:2
@@ -2430,7 +2430,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:10:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:10:2)
 
 
-**ובה"א הזה על המיחם וכו'.**ר' יוסי פליג בתורפתא אתנא דמתני' וקאמר אלו דברי ב"ש דהזה על המיחם הזה על הכסוי הזה על הכסוי לא הזה על המיחם אבל בה"א כולן חבור אחד הן.
+**ובה"א הזה על המיחם וכו'.** ר' יוסי פליג בתורפתא אתנא דמתני' וקאמר אלו דברי ב"ש דהזה על המיחם הזה על הכסוי הזה על הכסוי לא הזה על המיחם אבל בה"א כולן חבור אחד הן.
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:10:3
@@ -2446,7 +2446,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:10:4](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:10:4)
 
 
-**הכל כשרין וכו'.**יומא פ' טרף בקלפי (יומא דף מ"ג) קאמר דר' יהודה פליג ומכשיר באשה ופוסל בקטן ובתוספתא אשכחן בהדיא דמכשיר   כמו שכתבתי לעיל פ"ה סי' ד' בשם תוס' והר"ש ז"ל ועיין במ"ש שם דצ"ע:
+**הכל כשרין וכו'.** יומא פ' טרף בקלפי (יומא דף מ"ג) קאמר דר' יהודה פליג ומכשיר באשה ופוסל בקטן ובתוספתא אשכחן בהדיא דמכשיר   כמו שכתבתי לעיל פ"ה סי' ד' בשם תוס' והר"ש ז"ל ועיין במ"ש שם דצ"ע:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:10:5
@@ -2454,7 +2454,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:10:5](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:10:5)
 
 
-**אם אחזה בידו אפילו וכו'.**תוס' ז"ל שם ביומא כתבו אשה מסעדתו בפ' בתרא דמס' פרה בתוספתא מפ' כיצד מסעדתו אוחזת לו המים אפילו בשעת הזאה ול"מ בשעת טבילת האזוב דהזאה חשיב טפי רבותא מטבילת האזוב משום דקרא דמכשרינן מיניה קטן בטבילה כתיב דכתיב וטבל במים איש טהור ודרשינן מיניה טהור להכשיר הקטן וילפינן הזאה מטבילה דאתקשו להדדי כדאיתא בס"פ שני דמגלה ובמתניתין דבפרק בתרא מסיים עלה ואם אחזה בידו אפילו בשעת הזאה פסול ור"י מסימפונט גמגם בזה דבתוספתא משמע דהזאה הוי רבותא טפי להכשיר וא"כ במתני' גבי פסול ה"ל למיתני אפילו בשעת טבילה. ונ"ל דלא קשיא דהא דפסלינן היכא דהאשה אחזה בידו היינו משום דהוי כאילו האשה עשתה אותו והא ודאי הוי פשוט לפסול אשה בטבילה מבהזאה דקרא דממעטינן מיניה אשה בטבילה כתיב ולגבי הכשר קטן הוי רבותא טפי בהזאה משום דקרא דמכשרי' מיני' קטן בטבילה כתיב עכ"ל ז"ל:
+**אם אחזה בידו אפילו וכו'.** תוס' ז"ל שם ביומא כתבו אשה מסעדתו בפ' בתרא דמס' פרה בתוספתא מפ' כיצד מסעדתו אוחזת לו המים אפילו בשעת הזאה ול"מ בשעת טבילת האזוב דהזאה חשיב טפי רבותא מטבילת האזוב משום דקרא דמכשרינן מיניה קטן בטבילה כתיב דכתיב וטבל במים איש טהור ודרשינן מיניה טהור להכשיר הקטן וילפינן הזאה מטבילה דאתקשו להדדי כדאיתא בס"פ שני דמגלה ובמתניתין דבפרק בתרא מסיים עלה ואם אחזה בידו אפילו בשעת הזאה פסול ור"י מסימפונט גמגם בזה דבתוספתא משמע דהזאה הוי רבותא טפי להכשיר וא"כ במתני' גבי פסול ה"ל למיתני אפילו בשעת טבילה. ונ"ל דלא קשיא דהא דפסלינן היכא דהאשה אחזה בידו היינו משום דהוי כאילו האשה עשתה אותו והא ודאי הוי פשוט לפסול אשה בטבילה מבהזאה דקרא דממעטינן מיניה אשה בטבילה כתיב ולגבי הכשר קטן הוי רבותא טפי בהזאה משום דקרא דמכשרי' מיני' קטן בטבילה כתיב עכ"ל ז"ל:
 
 
 
@@ -2465,7 +2465,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 271, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:11:1](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Parah/r/12:11:1)
 
 
-**טבל את האזוב ביום.**רש"י ז"ל פי' בס"פ שני דמגלה דהא דקתני התם ולא טובלין ולא מזין בטבילת גוף האדם מיירי ודקאמר בגמרא דאתקש טבילה להזאה היינו דאתקש למים דכתיב בסיפיה דקרא ורחץ במים ע"כ. וכתבו שם תוס' ז"ל דהא דתנן הכא דהוא עצמו טובל בלילה ומזה ביום שתי טבילות יש אחת קודם הזאה כדי לקבל הזאה וההיא כשרה בלילה אבל שאחר הזאה ליטהר מטומאה שיש אחריה הערב שמש אינה כשרה אלא ביום וה"נ משמע בפרק שני דכריתות דאיכא טבילה לפני הזאה דקאמרינן מה אבותיכם לא נכנסו לברית אלא במילה וטבילה והרצאת דמים והרצאת דמים נפקא לן מויזרוק את הדם וטבילה נפקא לן משום דגמירי דאין הזאה בלא טבילה לפניה כדי לקבל ההזאה והזאת פרה במקום אותה הזאה עומדת וא"כ צריך טבילה לפניה וגם צריך טבילה לאחריה דהא בספרי קתני שאם הקדים טבילה להזאה לא עשה ולא כלום אלמא שיש טבילה לאחר הזאה ע"כ. ור"ת ז"ל ג"כ היה אומר דאבל הוא עצמו טובל בלילה דהך טבילה לאו ליטהר מטומאתו דההיא בתר הזאה כתיבא אלא כדי לקבל הזאה ע"כ. וכתבו הר"ש והרא"ש ז"ל דכדבריו רישמע בתוספתא. ועיין עוד בפי' הר"ש ז"ל. ותוס' ז"ל הביאוה בפ' החולץ (יבמות דף מ"ו) ובשבת פ"ח שרצים דף קי"א כתבו ג"כ הם ז"ל לתרץ קושיא אחרת שהקשו שם דאפשר דהכא מיירי בטבילה דלאחר הזאה כדאמרינן בספרי הקדים טבילה להזאה לא עשה ולא כלום משמע דאיכא טבילה לאחר הזאה ע"כ:
+**טבל את האזוב ביום.** רש"י ז"ל פי' בס"פ שני דמגלה דהא דקתני התם ולא טובלין ולא מזין בטבילת גוף האדם מיירי ודקאמר בגמרא דאתקש טבילה להזאה היינו דאתקש למים דכתיב בסיפיה דקרא ורחץ במים ע"כ. וכתבו שם תוס' ז"ל דהא דתנן הכא דהוא עצמו טובל בלילה ומזה ביום שתי טבילות יש אחת קודם הזאה כדי לקבל הזאה וההיא כשרה בלילה אבל שאחר הזאה ליטהר מטומאה שיש אחריה הערב שמש אינה כשרה אלא ביום וה"נ משמע בפרק שני דכריתות דאיכא טבילה לפני הזאה דקאמרינן מה אבותיכם לא נכנסו לברית אלא במילה וטבילה והרצאת דמים והרצאת דמים נפקא לן מויזרוק את הדם וטבילה נפקא לן משום דגמירי דאין הזאה בלא טבילה לפניה כדי לקבל ההזאה והזאת פרה במקום אותה הזאה עומדת וא"כ צריך טבילה לפניה וגם צריך טבילה לאחריה דהא בספרי קתני שאם הקדים טבילה להזאה לא עשה ולא כלום אלמא שיש טבילה לאחר הזאה ע"כ. ור"ת ז"ל ג"כ היה אומר דאבל הוא עצמו טובל בלילה דהך טבילה לאו ליטהר מטומאתו דההיא בתר הזאה כתיבא אלא כדי לקבל הזאה ע"כ. וכתבו הר"ש והרא"ש ז"ל דכדבריו רישמע בתוספתא. ועיין עוד בפי' הר"ש ז"ל. ותוס' ז"ל הביאוה בפ' החולץ (יבמות דף מ"ו) ובשבת פ"ח שרצים דף קי"א כתבו ג"כ הם ז"ל לתרץ קושיא אחרת שהקשו שם דאפשר דהכא מיירי בטבילה דלאחר הזאה כדאמרינן בספרי הקדים טבילה להזאה לא עשה ולא כלום משמע דאיכא טבילה לאחר הזאה ע"כ:
 
 
 ###### Melekhet Shelomoh on Mishnah Parah 12:11:2

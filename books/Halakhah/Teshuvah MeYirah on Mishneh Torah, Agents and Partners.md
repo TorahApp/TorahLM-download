@@ -27,8 +27,8 @@ Version (He): Friedberg Edition (Segments: 3, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Agents%20and%20Partners/r/5:10:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Agents%20and%20Partners/r/5:10:1)
 
 
-**ונראה**
-**לי שאם הפסיד הפסיד לעצמו וכו'.**
+**ונראה** 
+ **לי שאם הפסיד הפסיד לעצמו וכו'.**
 
 
 
@@ -42,8 +42,8 @@ Version (He): Friedberg Edition (Segments: 3, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Agents%20and%20Partners/r/6:5:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Agents%20and%20Partners/r/6:5:1)
 
 
-**אבל**
-**וכו' שיראה לי שכל שירויח וכו'.**
+**אבל** 
+ **וכו' שיראה לי שכל שירויח וכו'.**
 
 
 
@@ -57,6 +57,6 @@ Version (He): Friedberg Edition (Segments: 3, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Agents%20and%20Partners/r/7:1:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Agents%20and%20Partners/r/7:1:1)
 
 
-**ויראה**
-**לי שהוא משלם וכו'.**
+**ויראה** 
+ **לי שהוא משלם וכו'.**
 

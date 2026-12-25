@@ -76,8 +76,8 @@ Koren Jerusalem
 [https://torahapp.org/share/book/Community%20of%20Faith/s/Foreword/r/1](https://torahapp.org/share/book/Community%20of%20Faith/s/Foreword/r/1)
 
 
-***Foreword
-Rabbi Dr. Dov Lerner***
+***Foreword***
+***Rabbi Dr. Dov Lerner***
 
 
 ###### Community of Faith, Foreword 2
